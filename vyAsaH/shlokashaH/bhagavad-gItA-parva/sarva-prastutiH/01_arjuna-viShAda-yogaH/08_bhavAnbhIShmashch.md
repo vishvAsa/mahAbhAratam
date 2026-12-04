@@ -16,9 +16,17 @@ title = "08 भवान्भीष्मश्च कर्णश्च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/08_bhavAnbhIShmashch.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः।  
 अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च॥1.8॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+भवान्भीष्मश्च कर्णश्च कृपः शल्यो जयद्रथः
+अश्वत्थामा विकर्णश्च सौमदत्तिश्च वीर्यवान् ॥1.8॥
+</details>
 </details>
 
 </div>
@@ -26,7 +34,7 @@ title = "08 भवान्भीष्मश्च कर्णश्च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/08_bhavAnbhIShmashch.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>
@@ -52,6 +60,7 @@ Thyself, Bhīshma and Karṇa, Kṛipa and Samitiñjaya, Aṣvatthāma and Vikar
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/08_bhavAnbhIShmashch.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 1.8 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
@@ -70,53 +79,74 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.8॥ तानेव स्वसेनानिविष्टान्पुरुषधौरेयानात्मीयभयपरिहारार्थं परिगणयति
-**भवानित्यादिना।**
+॥1.8॥ तानेव स्वसेनानिविष्टान् पुरुषधौरेयानात्मीय-भय-परिहारार्थं परिगणयति
+**भवान् इत्यादिना।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥1.8॥ विकर्णः स्वभ्राता। सौमदत्तिर्भूरिश्रवाः। जयद्रथपदस्थानेतथैव च इति
-क्वचित्पाठः।
+॥1.8॥ विकर्णः स्वभ्राता।  
+सौमदत्तिर् भूरि-श्रवाः।  
+जयद्-रथ-पद-स्थानेतथैव च इति
+क्वचित् पाठः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥1.8॥ तानेव विशिष्टान् स्वसेनानायकान् परिगणयति **भवानित्यादिना।**
-समितिं संग्रामं जयतीति तथा। समितिंजयपदं मध्यमणिन्यायेनोभयत्र संबध्यते।
-कर्णात्मश्चात्परिगणनेन कृपाश्वत्थाम्नोः कोपो माभूदिति तयोर्विशेषणत्वेन
-समितिंजयपदोपादानम्। विकर्णः स्वभ्राता। सौमदत्तिर्भूरिश्रवाः।
+समितिं संग्रामं जयतीति तथा।  
+समितिंजय-पदं मध्यमणिन्यायेनोभयत्र संबध्यते।
+कर्णात्मश्चात्परिगणनेन कृपाश्वत्थाम्नोः कोपो माभूदिति तयोर् विशेषणत्वेन
+समितिंजय-पदोपादानम्।  
+विकर्णः स्वभ्राता।  
+सौमदत्तिर् भूरि-श्रवाः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥ 1.8यद्येवं परबलमितप्रभूतं दृष्ट्वा भीतोऽसि हन्त तर्हि संधिरेव
+॥ 1.8यद्य् एवं पर-बलम् इत-प्रभूतं दृष्ट्वा भीतो ऽसि हन्त तर्हि संधिर् एव
 परैरिष्यतां किं विग्रहाग्रहेणेत्याचार्याभिप्रायमाशङ्क्याह।
-तुशब्देनान्तरूत्पन्नमपि भयं तिरोद्धानो धृष्टतामात्मनो द्योतयति। अस्माकं
+तुशब्देनान्तरूत्पन्नम् अपि भयं तिरोद्धानो धृष्टतामात्मनो द्योतयति।  
+अस्माकं
 सर्वेषां मध्ये ये विशिष्टाः सर्वेभ्यः
-समुत्कर्षजुषस्तान्मयोच्यमानान्निबोध निश्चयेन मद्वचनादवधारयेति भौवादिकस्य
-परस्मैपदिनो बुधे रूपम्। ये च मम सैन्यस्य नायका मुख्या
-नेतारस्तानसंज्ञार्थं असंख्येषु तेषु मध्ये कतिचिन्नामभिर्गृहीत्वा
-परिशिष्टानुपलक्षयितुं ते तुभ्यं ब्रवीमि न त्वज्ञातं किंचिदपि तव
-ज्ञापयामीति। द्विजोत्तमेति विशेषणेनाचार्यं स्तुवन्स्वकार्ये तदाभिमुख्यं
-संपादयति। दौष्ट्यपक्षे द्विजोत्तमेति ब्राह्मणत्वात्तावद्युद्धाकुशलस्त्वं
-तेन त्वयि विमुखेऽपि भीष्मप्रभृतीनां क्षत्रियप्रवराणां सत्त्वान्नास्माकं
-महती क्षतिरित्यर्थः। संज्ञार्थमिति प्रियशिष्याणां पाण्डवानां चमूं
-दृष्टवा हर्षेण व्याकुलमनसस्तव स्वीयवीरविस्मृतिर्माभूदिति ममेयमुक्तिरिति
-भावः। तत्र विशिष्टान् गणयति भवान् द्रोणः भीष्मः कर्णः कृपश्च। समितिं
-संग्रामं जयतीति समितिंजय इति कृपविशेषणं कर्णादनन्तरं गण्यमानत्वेन तस्य
-कोपमाशङ्क्य तन्निरासार्थम्। एते चत्वारः सर्वतो विशिष्टाः। नायकान् गणयति
-अश्वत्थामा द्रोणपुत्रः। भीष्मापेक्षयाचार्यस्य
-प्रथमगणनवद्विकर्णाद्यपेक्षया तत्पुत्रस्य प्रथमगणनमाचार्यपरितोषार्थम्।
-विकर्णः स्वभ्राता कनीयान्। सौमदत्तिः सोमदत्तस्य पुत्रः
-श्रेष्टत्वाद्भूरिश्रवाः। जयद्रथः सिन्धुराजः। सिन्धुराजस्तथैव चइति
-क्वचित्पाठः। किमेतावन्त एव नायका नेत्याह अन्ये च शल्यकृतवर्मप्रभृतयो
-मदर्थे मत्प्रयोजनाय जीवितमपि त्यक्तुमध्यवसिता इत्यर्थेन त्यक्तजीविता
-इत्यनेन स्वस्मिन्ननुरागातिशयस्तेषां कथ्यते। एंव स्वसैन्यबाहुल्यं तस्य
-स्वस्मिन्भक्तिः शौर्यं युद्धोद्योगो युद्धकौशलं च दर्शितं शूरा
-इत्यादिविशेषणैः।
+समुत्कर्ष-जुषस्तान् मयोच्यमानान्निबोध निश्चयेन  
+मद्-वचनाद् अवधारयेति भौवादिकस्य
+परस्मैपदिनो बुधे रूपम्।  
+ये च मम सैन्यस्य नायका मुख्या
+नेतारस् तान-संज्ञार्थं असंख्येषु तेषु मध्ये कतिचिन्नामभिर् गृहीत्वा
+परिशिष्टानुपलक्षयितुं ते तुभ्यं ब्रवीमि न त्वज्ञातं किंचिद् अपि तव
+ज्ञापयामीति।  
+द्विजोत्तमेति विशेषणेनाचार्यं स्तुवन्स्वकार्ये तदाभिमुख्यं
+संपादयति।  
+दौष्ट्य-पक्षे द्विजोत्तमेति ब्राह्मणत्वात्तावद् युद्धाकुशलस्त्वं
+तेन त्वयि विमुखे ऽपि भीष्म-प्रभृतीनां क्षत्रिय-प्रवराणां सत्त्वान्नास्माकं
+महती क्षतिर् इत्यर्थः।  
+संज्ञार्थम् इति प्रिय-शिष्याणां पाण्डवानां चमूं
+दृष्टवा हर्षेण व्याकुल-मनसस् तव स्वीय-वीर–विस्मृतिर्माभूदिति ममेयमुक्तिर् इति
+भावः।  
+तत्र विशिष्टान् गणयति भवान् द्रोणः भीष्मः कर्णः कृपश् च।  
+समितिं
+संग्रामं जयतीति समितिंजय इति कृप-विशेषणं कर्णाद् अनन्तरं गण्यमानत्वेन तस्य
+कोपम् आशङ्क्य तन्-निरासार्थम्।  
+एते चत्वारः सर्वतो विशिष्टाः।  
+नायकान् गणयति
+अश्वत्थामा द्रोण-पुत्रः।  
+भीष्मापेक्षया चार्यस्य
+प्रथम-गणनवद् विकर्णाद्य्-अपेक्षया  
+तत्पुत्रस्य प्रथम-गणनम् आचार्य-परितोषार्थम्।
+विकर्णः स्वभ्राता कनीयान्।  
+सौमदत्तिः सोमदत्तस्य पुत्रः
+श्रेष्टत्वाद् भूरि-श्रवाः।  
+जयद्-रथः सिन्धुराजः।  
+सिन्धुराजस् तथैव च इति
+क्वचित् पाठः।  
+किम् एतावन्त एव नायका नेत्य् आह अन्ये च शल्य-कृत-वर्म-प्रभृतयो
+मद्-अर्थे मत्-प्रयोजनाय जीवितम् अपि त्यक्तुम् अध्यवसिता इत्य् अर्थेन त्यक्त-जीविता
+इत्य्-अनेन स्वस्मिन्ननुरागातिशयस्तेषां कथ्यते।  
+एंव स्व-सैन्य-बाहुल्यं तस्य
+स्वस्मिन्भक्तिः शौर्यं युद्धोद्योगो युद्ध-कौशलं च दर्शितं शूरा
+इत्यादि-विशेषणैः।
 </details>
-
 
 <details><summary>रामरायः - ८</summary>
 
@@ -132,13 +162,17 @@ starts from 2.10.
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-भवानिति । भवान्, भीष्मः, कर्णः, कृपः कृपाचार्यः, समितिं वीराणामपि युद्धक्रियां जयतीति समितिंजयो युद्धे दुर्जयोऽश्वत्थामा, विकर्णश्च, सौमदत्तिः सोमदत्तस्यापत्यं भूरिश्रवाः ।
+भवान् इति ।  
+भवान्, भीष्मः, कर्णः, कृपः कृपाचार्यः, समितिं वीराणाम् अपि  
+युद्ध-क्रियां जयतीति समितिंजयो युद्धे दुर्जयो ऽश्वत्थामा, विकर्णश् च, सौमदत्तिः सोमदत्तस्यापत्यं भूरि-श्रवाः ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-भवान्द्रोण इत्यारभ्य सौमदत्त्यन्ताः प्रख्यातपराक्रमा इत्यर्थः ।  
-स्वसेनायाः परिशिष्टसंख्यानं निरस्यति- अन्ये चेति ।
+भवान्द्रोण इत्य् आरभ्य सौमदत्त्य्-अन्ताः  
+प्रख्यात-पराक्रमा इत्य् अर्थः ।  
+स्वसेनायाः परिशिष्ट-संख्यानं निरस्यति- अन्ये चेति ।
+</details>
 </details>
 </details>
 
@@ -359,3 +393,27 @@ Yourself, and Bhîshma, and Karna, and Kripa the victor of (many) battles; Asvat
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P25]] SLOKAM 8  
+भवान् भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः।  
+अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च॥  
+bhavAn bhIshmaSca karNaSca krpaSca samitinjaya: ।  
+aSvatthAmA vikarNaSca saumadatti: tathA eva ca ॥  
+Meaning:  
+
+Yourself, BhIshma, KarNa, KrpA, who always wins in battle, aSvatthAmA, VikarNa and the son of SomadattA.
+
+Comments: Duryodhana mentions the name of DroNa first to show respect and to please him.
+
+BhIshma the great grandfather of PaaNDavAs and KauravAs, who was called BhIshma because of his formidable vow that he would not ascend the throne and would forever serve the throne of HastinApura, though he was the crown prince of king Santanu, in order to fulfill the wish of the father of Satyavati whom Santanu wanted to marry. The PaaNDavAs and Kauravas were the descendents of Santanu and Satyavati.
+
+Karna – though he was the son of Kunti, he was abandoned by her for fear of ridicule from the society since she had him by the grace of the Sun, playfully using the mantra the sage DurvAsa instructed her when she was a young girl. The charioteer of DhrtarAshTra found him and KarNa came to be known as his son. He learnt the skill of archery from ParasurAma and seeing his valour Duryodhana made him his close friend, to use him against PaaNDavAs. KarNa, though he came to know later about his true identity remained with the side of [[P26]] Duryodhana out of loyalty.
+
+krpA – Brother in law of DroNa, patronized by king Santanu. He was the former AcAryA of the princes before DroNa and taught them archery and other battle skills.
+
+aSvatthAmA – the son of DroNa, a great warrior and student of his father vikarNa – one of the hundred sons of DhrtarAshTra and the only son who followed dharma.
+
+saumadatti – son of SomadattA, named BhUriSravas also a great warrior.
+</details>

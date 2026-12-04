@@ -16,9 +16,17 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अफलाकाङ्क्षिभिर्यज्ञो विधिदृष्टो य इज्यते।  
 यष्टव्यमेवेति मनः समाधाय स सात्त्विकः॥17.11॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+अफलाकाङ्क्षिभिर्यज्ञो विधिदृष्टो य इज्यते।  
+यष्टव्यमित्येव मनः समाधाय स सात्त्विकः॥17.11॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,233 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.11॥ फलाकाङ्क्षारहितैः पुरुषैः **विधिदृष्टः** शास्त्रदृष्टः मन्त्रद्रव्यक्रियादिभिर् युक्तः। **यष्टव्यम् एव इति** भगवदाराधनत्वेन स्वयम्प्रयोजनतया यष्टव्यम् इति **मनः समाधाय यो यज्ञ इज्यते स सात्त्विकः।**
+॥17.11॥ फलाकाङ्क्षा-रहितैः पुरुषैर्
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥17.11॥ अफलस्य कस्यचिद् आकाङ्क्षा-प्रतीति-व्युदासायाऽऽह -- **फलाकाङ्क्षा-रहितैर्** इति।  
+परमात्म-प्रीत्य्-अतिरिक्त-निरपेक्षैर् इत्य् अर्थः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**विधिदृष्टः** शास्त्र-दृष्टः, मन्त्र-द्रव्य-क्रियादिभिर् युक्तः।
 
-॥17.11॥ अफलस्य कस्यचिदाकाङ्क्षाप्रतीतिव्युदासायाऽऽह -- फलाकाङ्क्षारहितैरिति। परमात्मप्रीत्यतिरिक्तनिरपेक्षैरित्यर्थः। विधिदृष्टः इत्युक्ते प्रजापतिना दृष्टत्वं प्रतीयेत स हि सर्वेषां यज्ञानां द्रष्टेत्यामनन्ति न चात्र प्रजापतिदृष्टत्वोक्त्याऽनुष्ठाने कश्चिदुपकारः अतो विधायकशास्त्रमेवात्र विधिशब्देन विवक्षितमित्याहशास्त्रदृष्ट इति। शास्त्रैकप्रमाणतया प्रसिद्धे शास्त्रदृष्टत्वोक्तिरनपेक्षितेत्यत्र यथाशास्त्रकरणादवैकल्यं; तद्विवक्षितमाह -- मन्त्रेति। यज देवपूजायाम् \[धा.पा.1।1027\] इति धात्वर्थानुसारेणाऽऽह -- भगवदाराधनत्वेनेति। अवधारणाभिप्रेतमाह -- स्वयम्प्रयोजनतयेति। अयमभिप्रायः -- यद्यपि प्रयोजनमनुद्दिश्य न प्रवृत्तिः; तथापि प्रागुक्तसुहृत्समाराधनन्यायेन यज्ञादिप्रवृत्तेरेव प्रयोजनत्वाभिसन्धिः सम्भवति -- इति। मनः समाधायेति प्रकारान्तराद्विनिवार्य प्रस्तुतप्रक्रियायामेकाग्रं कृत्वेत्यर्थः। यज्ञ इज्यते यज्ञः क्रियत इत्यर्थः।
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+"**विधिदृष्ट**" इत्य् उक्ते प्रजापतिना दृष्टत्वं प्रतीयेत;  
+स हि सर्वेषां यज्ञानां द्रष्टेत्य् आमनन्ति।  
+न चात्र प्रजापति-दृष्टत्वोक्त्या ऽनुष्ठाने कश्चिद् उपकारः।  
+अतो विधायक-शास्त्रम् एवात्र विधि-शब्देन विवक्षितम् इत्याह -- **शास्त्र-दृष्ट** इति।  
+शास्त्रैक-प्रमाणतया प्रसिद्धे शास्त्र-दृष्टत्वोक्तिर् अनपेक्षितेत्य् अत्र यथा-शास्त्र-करणाद् अवैकल्यं, तद्-विवक्षितम् आह -- **मन्त्रेति**।
+</details>
 </details>
 
+**यष्टव्यम् एवेति** भगवद्-आराधनत्वेन स्वयम्-प्रयोजनतया यष्टव्यम् इति **मनः समाधाय यो यज्ञ इज्यते, स सात्त्विकः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.11 That sacrifice is marked by Sattva which is offered by those desiring no fruits, with the 'conviction', i.e., with the idea that it ought to be performed or that it should be offered for its own sake as worship of the Lord as enjoined in the injunctions of the Sastras, i.e., with hymns, right materials and proper rituals.
+That sacrifice is marked by Sattva which is offered by those desiring no fruits, with the 'conviction', i.e., with the idea that it ought to be performed or that it should be offered for its own sake as worship of the Lord as enjoined in the injunctions of the Sastras, i.e., with hymns, right materials and proper rituals.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"यज देव-पूजायाम्" \[धा.पा.1।1027\] इति धात्व्-अर्थानुसारेणाऽऽह -- **भगवद्-आराधनत्वेनेति**।  
+अवधारणाभिप्रेतम् आह -- **स्वयम्-प्रयोजनतयेति**।  
+अयम् अभिप्रायः --  
+यद्यपि प्रयोजनम् अनुद्दिश्य न प्रवृत्तिः,  
+तथापि प्राग्-उक्त-सुहृत्-समाराधन-न्यायेन यज्ञादि-प्रवृत्तेर् एव प्रयोजनत्वाभिसन्धिः सम्भवति -- इति।  
+
+**मनः समाधायेति** प्रकारान्तराद् विनिवार्य प्रस्तुत-प्रक्रियायाम् एकाग्रं कृत्वेत्य् अर्थः।  
+**यज्ञ इज्यते** यज्ञः क्रियत इत्य् अर्थः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 That Law-sanctioned Sacrifice (yajña) is Sātvika, which is done regardless of fruit, with such resolve of mind as: '(this) ought to be done.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P23]] Sloka 17.11 17.11 Page 23 of 48
+
+[[P24]] अफलाकाङ्क्षिभिर्यज्ञो  
+अफलाकाङ्क्षिभिर्यज्ञो विधिदृष्टो  
+विधिदृष्टो  
+विधिदृष्टो य इज्यते  
+इज्यते  
+इज्यते ।  
+यष्टव्य  
+मेवेति  
+मेवेति मनः  
+मनः  
+मनः समाधाय  
+समाधाय  
+समाधाय स सात्त्विकः  
+सात्त्विकः  
+सात्त्विकः ।।।।।।।। 11 ॥  
+अफलाकाङ्क्षिभि: By those adhikaris who do not expect any fruits यष्टव्य  
+मेव इति yaaga has to be  
+performed because it is a form of worship of Bhagavan मन: समाधाय thus having a proper  
+conviction of mind य: विधिदृष्ट: यज्ञ्: इज्यते whichever yaaga that is ordained in shastra is performed  
+स: सात्त्विक: that is saatvika yaaga.  
+फलाकाᮗक्षारहितैः  
+फलाकाᮗक्षारहितैः पुरुषैः  
+पुरुषैः  
+पुरुषैः विधिदृष्टः  
+विधिदृष्टः  
+विधिदृष्टः - शास्त्रदृष्टः  
+शास्त्रदृष्टः  
+शास्त्रदृष्टः मन्त्र  
+मन्त्र  
+क्रियादिभिः  
+क्रियादिभिः युक्तः  
+युक्तः  
+, य  
+म्  
+यष्टव्य  
+म् एव  
+एव  
+एव इति  
+इति  
+इति - भगवदाराधनत्वेन  
+भगवदाराधनत्वेन  
+भगवदाराधनत्वेन स्  
+वयंप्रयोजनतयास्  
+वयंप्रयोजनतया यष्टव्य  
+म्  
+यष्टव्य  
+म् इति  
+इति  
+इति मनः  
+मनः  
+मनः समाधाय  
+समाधाय  
+समाधाय यो  
+यो  
+यो यज्ञ  
+यज्ञ  
+यज्ञ इज्यते  
+इज्यते  
+इज्यते स: सात्त्विकः  
+सात्त्विकः  
+सात्त्विकः ।  
+फलाकाᮗक्षारहितैः  
+फलाकाᮗक्षारहितैः पुरुषैः  
+पुरुषैः  
+पुरुषैः विधिदृष्टः  
+विधिदृष्टः  
+विधिदृष्टः – It is vidhidrushta by those persons who do not expect any fruits,  
+
+It is vidhidrushta by those persons who do not expect any fruits,
+
+शास्त्रदृष्टः  
+शास्त्रदृष्टः मन्त्र  
+मन्त्र  
+क्रियादिभिः  
+क्रियादिभिः युक्तः  
+युक्तः  
+
+, - vidhidrushta means performed with mantra, dravya or vidhidrushta means performed with mantra, dravya or substances and kriya or or the processes to be performed substances and kriya or or the processes to be performed – all these as enjoined in all these as enjoined in all these as enjoined in the shastra.
+
+the shastra.
+
+य  
+म्  
+यष्टव्य  
+म् एव  
+एव  
+एव इति  
+इति  
+इति - भगवदाराधनत्वेन  
+भगवदाराधनत्वेन  
+भगवदाराधनत्वेन स्वयंप्रयोजनतयास्  
+वयंप्रयोजनतयास्  
+वयंप्रयोजनतया यष्टव्य  
+म्  
+यष्टव्य  
+म् इति  
+इति  
+इति - यष्टव्य  
+म्  
+यष्टव्य  
+म् एव  
+एव  
+एव इति  
+इति  
+
+means means this yaaga is a this yaaga is a form of worship of Bhagavan, it has to be done only to please Bhagavan,
+
+मनः  
+मनः समाधाय  
+समाधाय  
+समाधाय यो  
+यो  
+यो यज्ञ  
+यज्ञ  
+यज्ञ इज्यते  
+इज्यते  
+इज्यते स सात्त्विकः  
+सात्त्विकः  
+
+– with such a proper mindse with such a proper mindset whichever yaaga is performed, t whichever yaaga is performed, that is saatvika yajna.
+
+फलाकाᮗक्षारहितैः पुरुषैः – The sloka says अफलाकाङ्क्षिभि: - it is not अफल आकाङ्क्षिभि: - some liking  
+aphala – that is not the meaning is made clear in bhashya as फलाकाᮗक्षारहितैः. That means they  
+have no interest in anything other than परमात्मप्रीति – स्वप्रितये is what we say in sankalpa.  
+विधिदृष्टः - शास्त्रदृष्टः – The word विधि also means brahma. It is also said that Chaturmukha Brahma  
+
+oversees all yajnas. But performing Yajnas as being seen by Prajapati serves no specific
+
+purpose. So vidhi is taken as विधायकशास्त्र – hence शास्त्रदृष्टः – As per what is told in shastra.  
+मन्त्र  
+क्रियादिभिः युक्तः, - The Yajna and others are only to be understood from shastra. So  
+
+what is the need to say that again? if asked – one should not perform Yajnas with deficiencies
+
+and hence should follow what is ordained in shastra. That is explained in bhashya as मन्त्र  
+क्रियादिभिः युक्तः.  
+य  
+म् एव इति - भगवदाराधनत्वेन – As per the meaning of dhatu यज देवपूजायाम् – yaaga is performed  
+as भगवदाराधनत्वेन.  
+
+Page 24 of 48
+
+[[P25]] स्वयंप्रयोजनतया – The meaning of अवधारण एव in यष्टव्य  
+मेवेति is explained as स्वयंप्रयोजन. Performing  
+
+the yajna itself is the prayojana. Though no one does anything without some benefit
+
+प्रयोजनमनुद्दिश्य मन्दोऽपि न प्रवर्तते it is said – even then this is performed just as सुहृत्समाराधनन्यायेन  
+
+Swamy Deshikan says – when a person who is very dear to us comes home, we treat them with
+
+lot of love and care. Why do we do that? For no prayojana but only because they are our सुहृत्s –  
+
+suhrut means those who have good feelings about us in their mind. In the way – Bhagavan is
+
+निवास: शरणं सुहृत्. Performing this Yajna itself is the purpose here as it pleases Bhagavan.  
+यष्टव्य  
+म् इति मनः समाधाय यो यज्ञ इज्यते स सात्त्विकः – Withdrawing the mind from everything else and  
+concentrating on the Yajna being performed is मनस्समाधान told here. Samaadhaana means firm  
+
+resolve that I am not doing this for any benefit but only because it has to be done as svayam prayojana.
+
+Whatever saatvika is told thus – यष्टव्य  
+मेवेति इज्यते, दातव्य  
+मिति दीयते etc.  
+
+==== additional point ======= One important observation to show how Bhashyakarar follows Alwars – esp Nammalwar in
+
+several places can be seen - ज्ञानविधि पिऴैयामे अच्युतन् तन्नै मेवितोऴऴुम् (5-2-9) Nammalwar Pashuram  
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +269,14 @@ That Law-sanctioned Sacrifice (yajña) is Sātvika, which is done regardless of 
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.11॥ --,**अफलाकाङ्क्षिभिः** अफलार्थिभिः **यज्ञः विधि-दृष्टः** शास्त्र-चोदनाद् ऋष्टो **यः** यज्ञः **इज्यते** निर्वर्त्यते; **यष्टव्यम् एवेति**  
+यज्ञ-स्वरूप-निर्वर्तनम् एव कार्यम् इति **मनः समाधाय;**  
+न अनेन पुरुषार्थो मम कर्तव्यः इत्य्-एवं निश्चित्य; **सः सात्त्विकः** यज्ञः उच्यते॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.11॥ --,**अफलाकाङ्क्षिभिः** अफलार्थिभिः **यज्ञः विधिदृष्टः** शास्त्रचोदनादृष्टो **यः** यज्ञः **इज्यते** निर्वर्त्यते; **यष्टव्यमेवेति** यज्ञस्वरूपनिर्वर्तनमेव कार्यम् इति **मनः समाधाय;** न अनेन पुरुषार्थो मम कर्तव्यः इत्येवं निश्चित्य; **सः सात्त्विकः** यज्ञः उच्यते॥
@@ -80,49 +305,57 @@ sacrifice which is sattvikah, done through sattva.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.11॥ हानादानार्थमाहारत्रैविध्यमेवं विभज्य क्रमप्राप्तं
+॥17.11॥ हानादानार्थमाहारत्रैविध्यम् एवं विभज्य क्रम् अप्राप्तं
 यज्ञत्रैविध्यं कथयति -- **अथेति।** तत्र सात्त्विकं यज्ञं ज्ञापयति --
-**अफलेति।** फलाभिसन्धिं विना यज्ञस्वरूपमेव भाव्यमिति बुद्ध्या
-शास्त्रतोऽनुष्ठीयमानो यज्ञः सात्त्विक इत्यर्थः।
+**अफलेति।** फलाभिसन्धिं विना यज्ञ-स्वरूपम् एव भाव्यम् इति बुद्ध्या
+शास्त्रतो ऽनुष्ठीयमानो यज्ञः सात्त्विक इत्य् अर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.11॥ यज्ञत्रैविध्यमाह -- **अफलेति।** विधिदृष्टः आवश्यकतया विहितः।
-यष्टव्यमेव न तु यज्ञाद्दृष्टमदृष्टं वा फलं प्राप्तव्यमिति मनः समाधाय
+॥17.11॥ यज्ञत्रैविध्यम् आह -- **अफलेति।** विधि-दृष्टः आवश्यकतया विहितः।
+यष्टव्यम् एव न तु यज्ञाद् दृष्टम् अदृष्टं वा फलं प्राप्तव्यम् इति मनः समाधाय
 समाहितं कृत्वा यो यज्ञ इज्यते स सात्त्विकः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.11॥ एवमाहारत्रैक्धि्यं विभज्य क्रमप्राप्तं यज्ञत्रैविध्यं
-विभजन्नादावुपादेयं सात्त्विकं यज्ञमाह। अफलाकाङ्क्षिभिः
-फलकाङ्क्षावर्जितैरग्निष्टोंमादिः विधिदृष्टः शास्त्रचोदनादृष्टो यो यज्ञो
-यष्टव्यमेव यज्ञस्वरुपनिर्वर्तनमेव कर्तव्यमिति बुद्य्धा मनःसामधाय नानेन
+॥17.11॥ एवमाहारत्रैक्धि्यं विभज्य क्रम् अप्राप्तं यज्ञ-त्रैविध्यं
+विभजन्नादावुपादेयं सात्त्विकं यज्ञम् आह।  
+अफलाकाङ्क्षिभिः
+फल-काङ्क्षा-वर्जितैर् अग्निष्टोंमादिः  
+विधि-दृष्टः शास्त्र-चोदनादृष्टो यो यज्ञो
+यष्टव्यम् एव यज्ञस्वरुपनिर्वर्तनम् एव कर्तव्यम् इति बुद्य्धा मनः-सामधाय नानेन
 पुरुषार्थो मम कर्तव्य इति निश्चित्येज्यते निर्वर्त्यते स सात्त्विको यज्ञ
-उच्यते। स एव श्रेयोर्थिभिरुपादेय इत्यर्थः।
+उच्यते।  
+स एव श्रेयोर्थिभिर् उपादेय इत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.11॥ इदानीं क्रमप्राप्तं त्रिविधं यज्ञमाह -- अफलेत्यादिना।
-अग्निहोत्रदर्शपूर्णमासचातुर्मास्यपशुबन्धज्योतिष्टोमादिर्यज्ञो द्विविधः
-काम्यो नित्यश्च। फलनिश्चयेन चोदितः काम्यः। सर्वाङ्गोपसंहारेणैव
-मुख्यकल्पेनानुष्ठेयः फलसंयोगं विना जीवनादिनिमित्तसंयोगेन
-चोदितसर्वाङ्गोपसंहारासंभवे
-प्रतिनिध्याद्युपादानेनामुख्यकल्पेनाप्यनुष्ठेयो नित्यः; तत्र
-सर्वाङ्गोपसंहारासंभवेऽपि प्रतिनिधिमुपादायावश्यं यष्टव्यमेव
-प्रत्यवायपरिहारायावश्यकजीवनादिनिमित्तेन चोदितत्वादिति मनः समाधाय
-निश्चित्याफलाकाङ्क्षिभिरन्तःकरणशुद्ध्यर्थितया
-काम्यप्रयोगविमुखैर्विधिदृष्टो यथाशास्त्रं निश्चितो यो यज्ञ
-इज्यतेऽनुष्ठीयते स यथाशास्त्रमन्तःकरणशुद्ध्यर्थमनुष्ठीयमानो नित्यप्रयोगः
+॥17.11॥ इदानीं क्रम् अप्राप्तं त्रिविधं यज्ञम् आह -- अफलेत्यादिना।
+अग्निहोत्र-दर्श-पूर्णमासचातुर्मास्य-पशुबन्ध-ज्योतिष्टोमादिर्यज्ञो द्वि-विधः
+काम्यो नित्यश् च।  
+फल-निश्चयेन चोदितः काम्यः।  
+सर्वाङ्गोपसंहारेणैव
+मुख्य-कल्पेनानुष्ठेयः फल-संयोगं विना जीवनादि-निमित्त-संयोगेन
+चोदित-सर्वाङ्गोपसंहारासंभवे
+प्रतिनिध्याद्य्-उपादानेनामुख्य-कल्पेनाप्य् अनुष्ठेयो नित्यः; तत्र
+सर्वाङ्गोपसंहारासंभवे ऽपि प्रतिनिधिमुपादायावश्यं यष्टव्यम् एव
+प्रत्यवाय-परिहारायावश्यक-जीवनादि-निमित्तेन चोदितत्वाद् इति मनः समाधाय
+निश्चित्या फला–काङ्क्षिभिर् अन्तःकरण-शुद्ध्य्-अर्थितया
+काम्य-प्रयोग-विमुखैर् विधि-दृष्टो यथाशास्त्रं निश्चितो यो यज्ञ
+इज्यते ऽनुष्ठीयते स यथा-शास्त्रम् अन्तःकरण-शुद्ध्य्-अर्थम् अनुष्ठीयमानो नित्य-प्रयोगः
 सात्त्विको ज्ञेयः।
 </details>
 
-
 <details><summary>रामरायः - ११</summary>
 
-अफलेति। अफलाकाङ्क्षिभिः यष्टव्यमेवेति मनः समाधाय विधिदृष्टो यो यज्ञ इज्यते स सात्त्विकः। यजेतेत्यादिविधिदर्शनात् केवलं मया यष्टव्यं, न तु फलमाकाङ्क्षितव्यमिति मनोनिश्चयपूर्वकं यथाविधि क्रियमाणो यज्ञः सात्त्विक इत्युच्यत इत्यर्थः॥११॥
+अफलेति।  
+अफलाकाङ्क्षिभिः यष्टव्यम् एवेति मनः समाधाय  
+विधि-दृष्टो यो यज्ञ इज्यते स सात्त्विकः।  
+यजेतेत्यादि-विधि-दर्शनात् केवलं मया यष्टव्यं,  
+न तु फलम् आकाङ्क्षितव्यम् इति मनो-निश्चय-पूर्वकं यथाविधि क्रियमाणो यज्ञः सात्त्विक इत्युच्यत इत्य् अर्थः॥११॥
 
 [[८३०]]
 </details>
@@ -139,8 +372,13 @@ That worship is Sâttvic which is offered by men desiring no fruit, as enjoined 
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अफलेति । फल्गुतया लीयन्त इति फलानि, तेषामाकाङ्क्षा फलाकाङ्क्षा, सा येषां न विद्यते ते अफलाकाङ्क्षिणः, तैरफलाकाङ्क्षिभिः पुरुषैरीश्वराराधनलक्षणनिष्कामधिया यज्ञकर्म यष्टव्यमेवेति मनः समाधाय विधिना ऽऽवश्यकतया दृष्टो विहितो यो यज्ञः इज्यते अनुष्ठीयते स सात्त्विको यज्ञः चित्तशुद्धिहेतुत्वात् ।  
-सात्त्विकयज्ञमुक्त्वा राजसयज्ञं दर्शयति—
+अफलेति ।  
+फल्गुतया लीयन्त इति फलानि, तेषामाकाङ्क्षा फलाकाङ्क्षा, सा येषां न विद्यते ते अफलाकाङ्क्षिणः,  
+तैर-फलाकाङ्क्षिभिः पुरुषैर् ईश्वराराधन-लक्षण-निष्काम् अधिया यज्ञ-कर्म  
+यष्टव्यम् एवेति मनः समाधाय विधिना ऽऽवश्यकतया दृष्टो विहितो यो यज्ञः इज्यते अनुष्ठीयते  
+स सात्त्विको यज्ञः चित्त-शुद्धि-हेतुत्वात् ।  
+सात्त्विक-यज्ञम् उक्त्वा राजस-यज्ञं दर्शयति—
+</details>
 </details>
 </details>
 
@@ -172,7 +410,7 @@ It is the Sâtvika yagna which is performed as prescribed in Sastra by those tha
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥17.11 -- 17.13॥ अफलेत्यादि परिचक्षते इत्यन्तम्। मनः समाधाय निश्चयेनानुसंधाय। दम्भार्थमपीति -- दंभः लोको +++(N लोके )+++ मामेवं -- विधं जानीयादिति। विधिहीनमिति -- शास्त्रोक्तक्रियाविहीनम् तदेवासृष्टान्नादिभिर्विशेषणैर्वितन्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -372,3 +610,17 @@ That sacrifice is good which, being prescribed in (scripture) ordinances, is per
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P158]] SLOKAM 11  
+अफलाकाङ्क्षिभिर्यज्ञो विधिदृष्टो य इज्यते।  
+यष्टव्यमेवेति मनः समाधाय स सात्त्विकः॥  
+aphala AkAnkshibhi: yaj~na: vidhi drshTa: ca ijyate ।  
+yashTavyam eva iti mana: samAdhAya sa sAttvika: ॥  
+Meaning:  
+
+The sAttvika yaj~na is the one which is done without expectation of fruit, aphala AkAnksha and as enjoined in the scriptures with the resolve that it has to be done.
+
+Comments: The yaj~na done by the sAttvik people are not for any personal gain but it is only for the welfare of the world and because they are enjoined in the SAstrAs. So there is no palAkAnksha but done as a duty according to the varNAsrama dharma.
+</details>

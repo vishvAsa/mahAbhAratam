@@ -16,9 +16,11 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/31_yajnashiShTAmRtab.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यज्ञशिष्टामृतभुजो यान्ति ब्रह्म सनातनम्।  
 नायं लोकोऽस्त्ययज्ञस्य कुतोऽन्यः कुरुसत्तम॥4.31॥
+</details>
 </details>
 
 </div>
@@ -26,21 +28,63 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/31_yajnashiShTAmRtab.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥4.31॥**यज्ञशिष्टा**मृतेन शरीरधारणं कुर्वन्त एव कर्मयोगे व्यापृताः **सनातनं** च **ब्रह्म यान्ति। अयज्ञस्य** महायज्ञादिपूर्वकनित्यनैमित्तिककर्मरहितस्य **न अयं लोकः** न प्राकृतलोकः प्राकृतलोकसम्बन्धिधर्मार्थकामाख्यः पुरुषार्थः न सिध्यति **कुतः** इतः **अन्यः** मोक्षाख्यः पुरुषार्थः। परमपुरुषार्थतया मोक्षस्य प्रस्तुतत्वात् तदितरपुरुषार्थःअयं लोक इति निर्दिश्यते स हि प्राकृतः।
+॥4.31॥
+
+**यज्ञ-शिष्टा**मृतेन शरीर-धारणं कुर्वन्त एव कर्म-योगे व्यापृताः **सनातनं** च **ब्रह्म यान्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Those who are engaged in Karma Yoga by sustaining their bodies only by the ambrosia of sacrificial remains will go to the eternal Brahman. 'Go to Brahman' here means realise the self which has Brahman for Its soul.
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**अयज्ञस्य** महा-यज्ञादि-पूर्वक--नित्य-नैमित्तिक-कर्म-रहितस्य **नायं लोकः** --  
+न प्राकृत-लोकः, प्राकृत-लोक-सम्बन्धि--धर्मार्थ-कामाख्यः पुरुषार्थो न सिध्यति;  
+**कुत** इतो **ऽन्यः** मोक्षाख्यः पुरुषार्थः?
 
-॥4.31॥ कर्मयोगावान्तरभेदनिष्ठत्वाभिमानेन सामान्यधर्मभूतनित्यनैमित्तिकादिपरित्यागिनः सकलपुरुषार्थानर्हतोच्यतेनायमित्यर्धेन। अयज्ञस्येति व्याख्येयं पदम्। नायं लोकः इत्यत्रायमिति निर्देशाभिप्रेतं दर्शयतिन प्राकृतलोक इति। लोकस्वरूपमात्रनिषेधभ्रमव्युदासायाहप्राकृतलोकसम्बन्धीति। अयं लोकः इति प्रत्यक्षसिद्धभूलोकपरत्वौचित्यात्कुतोऽन्यः इतीदं स्वर्गादिपरं किं न स्यात् इत्याशङ्क्याहपरमपुरुषार्थतयेति। अयज्ञस्य मोक्षाभावे प्रतिपादिते हि तदर्थं तदुपादानं स्यादिति भावः। मोक्षव्यतिरिक्तदृष्टानुश्रविकपुरुषार्थवर्गत्रयस्यायं लोक इति निर्देशहेतुभूतसाधारणोपाधिं प्रस्तुतपरमपुरुषार्थविरुद्धरूपत्वं च व्यञ्जयितुमाह स हि प्राकृत इति। प्रकृतिपरिणामविशेषरूपत्वात् तत्संसृष्टस्य प्राप्यत्वाच्च प्राकृतत्वोक्तिः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
 4.31 He 'who offers no sacrifices,' i.e., he who does not devote himself to obligatory and occasional actions, preceded by the performance of the
-'great sacrifices' etc., will not be able to achieve human ends which are associated with the material world and are called by the names of virtue, wealth and worldly satisfactions. How then can the man's supreme end called release (Moksa), which is other than these, be attained; As Moksa, man's supreme end, has been mentioned, other objectives different from it, are named 'this world.' That is, indeed, the material world.
+'great sacrifices' etc., will not be able to achieve human ends which are associated with the material world and are called by the names of virtue, wealth and worldly satisfactions. How then can the man's supreme end called release (Moksa), which is other than these, be attained;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+कर्म-योगावान्तर-भेद-निष्ठत्वाभिमानेन  
+सामान्य-धर्म-भूत--नित्य-नैमित्तिकादि-परित्यागिनः  
+सकल-पुरुषार्थानर्हतोच्यते -- **नायम्** इत्य् अर्धेन।
+
+**अयज्ञस्येति** व्याख्येयं पदम्।  
+**नायं लोक** इत्य् अत्र **अयम्** इति निर्देशाभिप्रेतं दर्शयति -- **न प्राकृत-लोक** इति।  
+लोक-स्वरूप-मात्र-निषेध-भ्रम-व्युदासायाह -- **प्राकृत-लोक-सम्बन्धीति**।
+
+**अयं लोक** इति प्रत्यक्ष-सिद्ध-भूलोक-परत्वौचित्यात्  
+**कुतो ऽन्य** इतीदं स्वर्गादि-परं किं न स्याद् इत्याशङ्क्याह -- **परम-पुरुषार्थतयेति**।  
+अयज्ञस्य मोक्षाभावे प्रतिपादिते हि तद्-अर्थं तद्-उपादानं स्याद् इति भावः।
+</details>
+</details>
+
+परम-पुरुषार्थतया मोक्षस्य प्रस्तुतत्वात्  
+तद्-इतर-पुरुषार्थो **ऽयं लोक** इति निर्दिश्यते, स हि प्राकृतः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+As Moksa, man's supreme end, has been mentioned, other objectives different from it, are named 'this world.' That is, indeed, the material world.
 \[Perhaps the idea is that all types of sacrificers should perform the Panca-Maha-Yajnas, and take the remnants of it as their daily food. Only in this way can we give some meaning to 'ambrosial food' connected with the performance of all the various kinds of sacrifice mentioned in the above verses.\]
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मोक्ष-व्यतिरिक्त--दृष्टानुश्रविक-पुरुषार्थ-वर्ग-त्रयस्य **अयं लोक** इति निर्देश-हेतु-भूत-साधारणोपाधिं  
+प्रस्तुत-परम-पुरुषार्थ-विरुद्ध-रूपत्वं च व्यञ्जयितुम् आह -- **स हि प्राकृत** इति।  
+प्रकृति-परिणाम-विशेष-रूपत्वात् तत्-संसृष्टस्य प्राप्यत्वाच् च प्राकृतत्वोक्तिः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -49,6 +93,107 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 
 'To the non-sacrificer, this world is not; whence the other (world), O Kuru-best!?'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P81]] Sloka 31
+
+नायं  
+नायं लोकोऽस्त्ययज्ञस्य  
+लोकोऽस्त्ययज्ञस्य  
+लोकोऽस्त्ययज्ञस्य कुतोऽन्यः  
+कुतोऽन्यः  
+कुतोऽन्यः कुरुसत्तम  
+कुरुसत्तम  
+कुरुसत्तम ।।।।।।।। 31 ॥  
+31 ॥  
+कुरुसत्तम Hey noble one of the Kuru clan, अयज्ञस्य for one who does not perform the Yajna of the  
+form of nitya and naimittika karmas अयं लोक: नास्ति this world itself is not attainable. अन्य: कुत:  
+
+where is the possibility of attaining the other Vaikuntha?
+
+अयज्ञस्य  
+अयज्ञस्य – महायज्ञादिपूर्वक  
+महायज्ञादिपूर्वक  
+महायज्ञादिपूर्वक – नित्यनैमित्तिककर्मरहि  
+नित्यनैमित्तिककर्मरहि  
+नित्यनैमित्तिककर्मरहितस्य  
+तस्य  
+तस्य, , , , न अयं  
+अयं  
+अयं लोकः  
+लोकः  
+लोकः न प्राकृतलोकः  
+प्राकृतलोकः  
+प्राकृतलोकः प्राकृतलोकसम्बन्धि  
+प्राकृतलोकसम्बन्धि  
+प्राकृतलोकसम्बन्धि-  
+धर्मार्थकामाख्य  
+धर्मार्थकामाख्य पुरुषार्थो  
+पुरुषार्थो  
+पुरुषार्थो न सिध्यति  
+सिध्यति  
+सिध्यति; ; ; ; कुतः  
+कुतः  
+कुतः इतः  
+इतः  
+इतः अन्यः  
+अन्यः  
+अन्यः मोक्षाख्यः  
+मोक्षाख्यः  
+मोक्षाख्यः पुरुषार्थः  
+पुरुषार्थः  
+पुरुषार्थः । परमपुरुषार्थतया  
+परमपुरुषार्थतया  
+परमपुरुषार्थतया मोक्षस्य  
+मोक्षस्य  
+मोक्षस्य प्रस्तुतत्वात्  
+प्रस्तुतत्वात्  
+तदितरपुरुषार्थः  
+तदितरपुरुषार्थः 'अयं  
+अयं  
+अयं लोकः  
+लोकः  
+लोकः' ' ' ' इति  
+इति  
+इति निर्दिश्यते  
+निर्दिश्यते  
+निर्दिश्यते । । । । स हि  
+हि  
+हि प्राकृतः  
+प्राकृतः  
+प्राकृतः ।  
+अयज्ञस्य means for one who is not performing the nitya naimittika karmas along with the five  
+Maha Yajnas, this world which is associated with Prakruti is not attainable. Meaning, the पुरुषार्थs  
+such as धर्म, अर्थ, काम associated with this material world (प्राकृतलोक) are not attainable. That being  
+the case, where is the possibility of attaining the पुरुषार्थ called Liberation (मोक्ष) which is different  
+from these. Since it was mentioned in the beginning that Moksha is परमपुरुषार्थ – ultimate benefit  
+to be attained, any other benefit than that is mentioned as ‘this world’. Other पुरुषार्थs are all  
+
+material benefits only.
+
+Page 81 of 105
+
+[[P82]] अयज्ञस्य – महायज्ञादिपूर्वक – नित्यनैमित्तिककर्मरहितस्य – If one who is performing one of the Karmayogas  
+feels proud that he is doing something great and leaves out the सामान्यधर्मs which are नित्य,  
+नैमित्तिक कर्मs – such a person would not be eligible for any पुरुषार्थ – even the material ones is told  
+
+here.
+
+न अयं लोकः न प्राकृतलोकः प्राकृतलोकसम्बन्धि-धर्मार्थकामाख्य पुरुषार्थो न सिध्यति – The पुरुषार्थs attainable in  
+this world are told here as ‘this world’ itself. So it is not negating the लोकस्वरूप alone but the  
+benefits attainable here such as धर्म, अर्थ and काम.  
+कुतः इतः अन्यः मोक्षाख्यः पुरुषार्थः । परमपुरुषार्थतया मोक्षस्य प्रस्तुतत्वात् – If it is asked why can’t the  
+meaning of अन्य: be स्वर्गलोक? Is answered in Bhashya. Because Moksha has been told as  
+परमपुरुषार्थ and if it is made clear that that is not attainable if one does not perform nitya  
+
+naimittika karmas only then, one would even be prompted to perform nitya, naimittika karmas etc. That is the meaning.
+
+तदितरपुरुषार्थः 'अयं लोकः' इति निर्दिश्यते । स हि प्राकृतः – Everything that is other than Moksha is  
+addressed as ‘अयं लोक:’ and to indicate that that is opposed to attainment of Moksha, Bhashya is  
+स हि प्राकृत:. These are all associated with Prakruti and attainment of these would lead to  
+attaining something material only and so they are called as प्राकृत.
+</details>
 </details>
 
 </div>
@@ -56,6 +201,16 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/31_yajnashiShTAmRtab.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥4.31॥ **यज्ञ-शिष्टामृत-भुजः** यज्ञानां शिष्टं यज्ञ-शिष्टं यज्ञ-शिष्टं च तत् अमृतं च यज्ञ-शिष्टामृतं तत् भुञ्जते इति यज्ञ-शिष्टामृत-भुजः।  
+यथोक्तान् यज्ञान् कृत्वा तच्छिष्टेन कालेन यथाविधि-चोदितम् अन्नम् अमृताख्यं भुञ्जते  
+इति यज्ञ-शिष्टामृत-भुजः **यान्ति** गच्छन्ति **ब्रह्म सनातनं** चिरन्तनं मुमुक्षवश् चेत् कालातिक्रमापेक्षया इति सामर्थ्यात् गम्यते।  
+**न अयं लोकः** सर्व-प्राणि-साधारणो ऽपि **अस्ति** यथोक्तानां यज्ञानां एको ऽपि यज्ञः यस्य नास्ति सः **अयज्ञः** तस्य।  
+**कुतः अन्यो** विशिष्ट-साधन-साध्यः **कुरु-सत्तम**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥4.31॥ **यज्ञशिष्टामृतभुजः** यज्ञानां शिष्टं यज्ञशिष्टं यज्ञशिष्टं च तत् अमृतं च यज्ञशिष्टामृतं तत् भुञ्जते इति यज्ञशिष्टामृतभुजः। यथोक्तान् यज्ञान् कृत्वा तच्छिष्टेन कालेन यथाविधिचोदितम् अन्नम् अमृताख्यं भुञ्जते इति यज्ञशिष्टामृतभुजः **यान्ति** गच्छन्ति **ब्रह्म सनातनं** चिरन्तनं मुमुक्षवश्चेत् कालातिक्रमापेक्षया इति सामर्थ्यात् गम्यते। **न अयं लोकः** सर्वप्राणिसाधारणोऽपि **अस्ति** यथोक्तानां यज्ञानां एकोऽपि यज्ञः यस्य नास्ति सः **अयज्ञः** तस्य। **कुतः अन्यो** विशिष्टसाधनसाध्यः **कुरुसत्तम**॥
@@ -100,57 +255,80 @@ among the Kurus!
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.31॥ यथोक्तयज्ञनिर्वर्तनानन्तरं क्षीणे कल्मषे किं स्यादित्याशङ्क्याह
-**एवमिति।** यथोक्तानां यज्ञानां मध्ये केनचिदपि यज्ञेनाविशेषितस्य
-पुरुषस्य प्रत्यवायं दर्शयति **नायमिति।** कथं
-यथोक्तयज्ञानुष्ठायिनामवशिष्टेन कालेन विहितान्नभुजां
-ब्रह्मप्राप्तिरित्याशङ्क्य मुमुक्षुत्वे सति चित्तशुद्धिद्वारेत्याह
-**मुमुक्षवश्चेदिति।** तत्किमिदानीं साक्षादेव मोक्षो विवक्षितः तथाच
-गतिश्रुतिविरोधः स्यादित्याशङ्क्य
-गतिनिर्देशसामर्थ्यात्क्रममुक्तिरत्राभिप्रेतेत्याह **कालातीति।** तृतीयं
-पादं व्याचष्टे **नायमिति।** विवक्षितं कैमुतिकन्यायमाह **कुत इति।**
-साधारणलोकाभावे पुनरसाधारणलोकप्राप्तिर्दूरनिरस्तेत्यर्थः। यथोक्तेऽर्थे
-बुद्धिसमाधानं कुरुकुलप्रधानस्यार्जुनस्यानायासलभ्यमिति वक्तुं
-कुरुसत्तमेत्युक्तम्।
+॥4.31॥ यथोक्त-यज्ञ-निर्वर्तनानन्तरं क्षीणे कल्मषे किं स्याद् इत्य् आशङ्क्याह
+**एवम् इति।** यथोक्तानां यज्ञानां मध्ये केनचिद् अपि यज्ञेनाविशेषितस्य
+पुरुषस्य प्रत्यवायं दर्शयति **नायम् इति।** कथं
+यथोक्त-यज्ञानुष्ठायिनामवशिष्टेन कालेन विहितान्नभुजां
+ब्रह्म-प्राप्तिर् इत्य् आशङ्क्य मुमुक्षुत्वे सति चित्त-शुद्धि-द्वारेत्याह
+**मुमुक्षवश् चेद् इति।** तत् किम् इदानीं साक्षाद् एव मोक्षो विवक्षितः तथाच
+गति-श्रुति-विरोधः स्याद् इत्य् आशङ्क्य
+गति-निर्देश-सामर्थ्यात्क्रममुक्तिरत्राभिप्रेतेत्याह **कालातीति।** तृतीयं
+पादं व्याचष्टे **नायम् इति।** विवक्षितं कैमुतिक-न्यायम् आह **कुत इति।**
+साधारण-लोकाभावे पुनर् असाधारण–लोक-प्राप्तिर् दूर-निरस्तेत्यर्थः।  
+यथोक्ते ऽर्थे
+बुद्धि-समाधानं कुरु-कुल-प्रधानस्यार्जुनस्यानायास-लभ्यम् इति वक्तुं
+कुरु-सत्तमेत्युक्तम्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥4.31॥ सर्वेषामेतेषां मध्येऽन्यतममप्यनुष्ठातुमशक्तं प्रति प्राह
-**यज्ञेति।** यज्ञाः पञ्चमहायज्ञास्तेभ्यः शिष्टमवशिष्टमन्नममृताख्यं ये
-भुञ्जते तेऽपि चित्तशुद्धिद्वारा सनातनं ब्रह्म यान्ति प्राप्नुवन्ति।
-अयज्ञस्य पूर्वोक्तेषु द्वादशस्वन्यतमो वा नित्याः पञ्च वा यस्य यज्ञा न
-सन्ति सोऽयज्ञस्तस्यायमपि लोको नास्ति अन्यः परलोक आत्मलोको वा कुतो भवेत्।
-न कुतश्चिदित्यर्थः।
+**यज्ञेति।** यज्ञाः पञ्च-महा-यज्ञास्तेभ्यः शिष्टम् अवशिष्टम् अन्नम् अमृताख्यं ये
+भुञ्जते ते ऽपि चित्त-शुद्धि-द्वारा सनातनं ब्रह्म यान्ति प्राप्नुवन्ति।
+अयज्ञस्य पूर्वोक्तेषु द्वादश-स्वन्यतमो वा नित्याः पञ्च वा यस्य यज्ञा न
+सन्ति सो ऽयज्ञस् तस्यायम् अपि लोको नास्ति अन्यः पर-लोक आत्म-लोको वा कुतो भवेत्।
+न कुतश्चिद् इत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥4.31॥ एवं यथोक्तान्यज्ञान्निर्वर्त्य तच्छिष्टेन कालेन
-यथाविधिचोदितमन्नं अमृताख्यं भूञ्जत इति यज्ञशिष्टामृतभुजः। यत्त्वन्ये
+॥4.31॥ एवं यथोक्तान्यज्ञान् निर्वर्त्य तच्छिष्टेन कालेन
+यथा-विधि-चोदितम् अन्नं अमृताख्यं भूञ्जत इति यज्ञ-शिष्टामृत-भुजः।  
+यत्त्वन्ये
 सर्वेषामप्येतेषां मध्येऽन्यतममप्यनुष्ठातुमशक्यं प्रति प्राह **यञ्जेति।**
-यज्ञाः पञ्चमहायज्ञास्तेभ्यः शिष्टमवशिष्टमन्नममृताख्यं ये भुञ्जत इत्यादि
-तच्चिन्त्यम्। श्रुतहानेरश्रुतकल्पनायाश्चान्याय्यत्वात्। पञ्चयज्ञानामपि
-दैवादिश्रौतस्मार्तयज्ञेष्वन्तर्भावाच्च। ब्रह्म सनातनं मोक्षाख्यं यान्ति।
-यथोक्तानां यज्ञानामेकोऽपि यज्ञो यस्य नास्ति सोऽयज्ञः तस्यायं लोकः
-सर्वप्राणिसाधारणोऽपि नास्ति। शुद्धचितेन श्रवणादिविशिष्टसाधनलभ्योऽन्यः
-सर्वलोकातीत आत्मस्वरुपस्तस्य कुतः। कुरुसत्तमेति संबोधयन् कुरवोऽपि
-यज्ञविद आसन् त्वं तु तेषु सत्तमः श्रेष्ठोऽतः त्वया यज्ञवित्त्वमवश्यं
-संपादनीयमिति सूचयति।
+यज्ञाः पञ्च-महा-यज्ञास्तेभ्यः शिष्टम् अवशिष्टम्  
+अन्नम् अमृताख्यं ये भुञ्जत इत्यादि
+तच्-चिन्त्यम्।  
+श्रुत-हानेर् अश्रुत-कल्पनायाश्चान्याय्यत्वात्।  
+पञ्च यज्ञानाम् अपि
+दैवादि-श्रौतस्मार्त-यज्ञेष्व् अन्तर्भावाच् च।  
+ब्रह्म सनातनं मोक्षाख्यं यान्ति।
+यथोक्तानां यज्ञानाम् एको ऽपि यज्ञो यस्य नास्ति सो ऽयज्ञः तस्यायं लोकः
+सर्व-प्राणि-साधारणो ऽपि नास्ति।  
+शुद्ध-चितेन श्रवणादि-विशिष्ट-साधन-लभ्यो ऽन्यः
+सर्व-लोकातीत आत्मस्वरुपस्तस्य कुतः।  
+कुरु-सत्तमेति संबोधयन् कुरवो ऽपि
+यज्ञ-विद आसन् त्वं तु तेषु सत्तमः श्रेष्ठो ऽतः त्वया यज्ञवित्त्वम् अवश्यं
+संपादनीयम् इति सूचयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥4.31॥ एवमन्वये गुणमुक्त्वा व्यतिरेके दोषमाहार्धेन उक्तानां यज्ञानां
-मध्येऽन्यतमोऽपि यज्ञो यस्य नास्ति सोऽयज्ञस्तस्यायमल्पसुखोऽपि मनुष्यलोको
-नास्ति सर्वनिन्द्यत्वात् कुतोऽन्यो विशिष्टसाधनसाध्यः परलोकः हे
-कुरुसत्तम।
+॥4.31॥ एवम् अन्वये गुणम् उक्त्वा व्यतिरेके दोषम् आहार्धेन उक्तानां यज्ञानां
+मध्ये ऽन्यतमो ऽपि यज्ञो यस्य नास्ति सो ऽयज्ञस् तस्यायम् अल्प-सुखो ऽपि मनुष्य-लोको
+नास्ति सर्व-निन्द्यत्वात् कुतो ऽन्यो विशिष्ट-साधन-साध्यः पर-लोकः हे
+कुरु-सत्तम।
 </details>
-
 
 <details><summary>रामरायः - ३१</summary>
 
-यज्ञेति। ननु दैवयज्ञस्यान्नमयत्वादाज्यमयत्वान्मांसमयत्वाद्वा तत्र हुतावशिष्टममृतशब्दवाच्यमन्नाज्यमांसान्यतमं लभ्यते भोक्तुं तत्कर्तुः; कथं पुनर्योगयज्ञादिषु भोक्तव्यलाभ इत्यत आह— तच्छिष्टेन कालेनेति। यज्ञशिष्टममृतं भुञ्जत इत्येकोऽर्थः। यज्ञशिष्ट- कालेन अमृतं भुञ्जत इत्यन्योऽर्थः। अतो नानुपपत्तिरित्यर्थः। यथोक्तयज्ञकारिणामपि सकामत्वे न ब्रह्मप्राप्तिरित्याह— मुमुक्षवश्चेदिति। ननु किं सहसा यान्ति, उत चिरकालेनेत्यत आह— कालेति। ज्ञानयज्ञनिष्ठानामचिरेणैव ब्रह्मप्राप्तिरन्येषां तु चित्तशुद्धिज्ञानप्राप्तिद्वारा चिरकालादेवेति भावः। ननु कथमिदं ज्ञायते? अत आह— सामर्थ्यादिति। ‘ब्रह्मविद् ब्रह्मैव भवति’ ‘तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेने’ति च श्रुतिसामर्थ्यादित्यर्थः। यद्वा ‘तेऽर्चिषमभिसम्भवन्ती’त्यादिगतिश्रुतिसामर्थ्यादि- त्यर्थः। अयं लोको मनुष्यलोको मनुष्यलोकाभावो नाम मनुष्यलोकभोग्यपशुकलत्रान्नाद्यभावः। अन्यः स्वर्गादिः। विशिष्टसाधनानि तत्तन्नियतयज्ञादिसाधनानि। कुरुश्रेष्ठस्यार्जुनस्य दर्शितयज्ञसम्पादनं सुलभमेवेति सूचयितुमाह— कुरुसत्तमेति॥३१॥
+यज्ञेति।  
+ननु दैवयज्ञस्यान् नमयत्वाद् आज्यमयत्वान्मांसमयत्वाद् वा तत्र हुतावशिष्टममृतशब्दवाच्यमन्नाज्यमांसान्यतमं लभ्यते भोक्तुं तत्कर्तुः; कथं पुनर् योगयज्ञादिषु भोक्तव्यलाभ इत्य् अत आह— तच्छिष्टेन कालेनेति।  
+यज्ञशिष्टम् अमृतं भुञ्जत इत्य् एको ऽर्थः।  
+यज्ञशिष्ट- कालेन अमृतं भुञ्जत इत्य् अन्यो ऽर्थः।  
+अतो नानुपपत्तिर् इत्यर्थः।  
+यथोक्त-यज्ञकारिणाम् अपि सकामत्वे  
+न ब्रह्मप्राप्तिरित्याह— मुमुक्षवश् चेद् इति।  
+ननु किं सहसा यान्ति, उत चिरकालेनेत्यत आह— कालेति।  
+ज्ञान-यज्ञ-निष्ठानाम् अचिरेणैव ब्रह्म-प्राप्तिर् अन्येषां तु चित्त–शुद्धि-ज्ञान–प्राप्ति-द्वारा चिर-कालाद् एवेति भावः।  
+ननु कथम् इदं ज्ञायते? अत आह— सामर्थ्याद् इति।  
+‘ब्रह्मविद् ब्रह्मैव भवति’ ‘तम् एतं वेदानुवचनेन  
+ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसा ऽनाशकेने’ति च श्रुति-सामर्थ्यादित्यर्थः।  
+यद् वा ‘तेऽर्चिषमभिसम्भवन्ती’त्यादिगतिश्रुतिसामर्थ्यादि- त्यर्थः।  
+अयं लोको मनुष्य-लोको मनुष्य-लोकाभावो नाम मनुष्य-लोक-भोग्यपशु-कलत्रान्नाद्य्-अभावः।  
+अन्यः स्वर्गादिः।  
+विशिष्ट-साधनानि तत्-तन्-नियत–यज्ञादि-साधनानि।  
+कुरु-श्रेष्ठस्यार्जुनस्य दर्शित-यज्ञ-सम्पादनं सुलभमेवेति सूचयितुमाह— कुरु-सत्तम् एति॥३१॥
 
 [[२४६]]
 </details>
@@ -162,8 +340,17 @@ Eating of ambrosia, the remnant of the sacrifice, they go to Eternal Brahman. Th
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यज्ञेति । यज्ञानां शिष्टं च तदमृतं चेति यज्ञशिष्टामृतम् , तद् भुञ्जत इति यज्ञशिष्टामृतभुजः यथोक्तयज्ञान् कृत्वा तच्छिष्टेन कालेन विधिचोदितान्नाख्यामृतभोक्तारः मुमुक्षवश्चेत् चित्तशुद्धिद्वारेण क्रमात् सनातनं ब्रह्म यान्ति । पूर्वोक्तयज्ञेष्वेको ऽपि यज्ञो येन नानुष्ठीयते तस्याधःपतनं प्रकटीकरोति — नायं लोको ऽस्तीति । क्षत्रियेषु कुरवः सन्तः भीष्मादयः, तेषु पाण्डवाः सत्तमाः, तेष्वर्जुनस्य भगवद्विभूतित्वेन सत्तमत्वात् हे कुरुसत्तम ! उक्तयज्ञानामेको ऽपि यज्ञो येन नानुष्ठीयते सो ऽयज्ञः । तस्य सर्वप्राणिसाधारणो ऽयं मनुष्यलोको ऽपि नास्ति । तद्विपरीतत्वेनान्यस्वभावकवलिताविद्याद्वयतत्कार्यत्वेन प्रसिद्धो ब्रह्मात्मलोकः क्रमादक्रमाद्वा कुतः कथं स्यादित्यर्थः ।  
-पूर्वोक्तयज्ञानां स्वकपोलकल्पितत्वात् न ते प्रमाणभूतवेदानुग्राह्या भवन्तीति तत्राह—
+यज्ञेति ।  
+यज्ञानां शिष्टं च तद् अमृतं चेति यज्ञ-शिष्टाम् ऋतम् , तद् भुञ्जत  
+इति यज्ञ-शिष्टामृत-भुजः यथोक्त-यज्ञान् कृत्वा  
+तच्छिष्टेन कालेन विधिचोदितान्नाख्यामृत-भोक्तारः मुमुक्षवश् चेत् चित्त-शुद्धि-द्वारेण क्रमात् सनातनं ब्रह्म यान्ति ।  
+पूर्वोक्त-यज्ञेष्व् एको ऽपि यज्ञो येन नानुष्ठीयते  
+तस्याधःपतनं प्रकटीकरोति — नायं लोको ऽस्तीति ।  
+क्षत्रियेषु कुरवः सन्तः भीष्मादयः, तेषु पाण्डवाः सत्तमाः, तेष्वर्जुनस्य भगवद्-विभूतित्वेन सत्तमत्वात् हे कुरु-सत्तम ! उक्त-यज्ञानाम् एको ऽपि यज्ञो येन नानुष्ठीयते सो ऽयज्ञः ।  
+तस्य सर्व-प्राणि-साधारणो ऽयं मनुष्य-लोको ऽपि नास्ति ।  
+तद् विपरीतत्वेनान्य-स्वभाव–कवलिताविद्या-द्वय तत्-कार्यत्वेन प्रसिद्धो ब्रह्मात्म-लोकः क्रमाद-क्रमाद् वा कुतः कथं स्याद् इत्यर्थः ।  
+पूर्वोक्तय-ज्ञानां स्व-कपोल-कल्पितत्वात् न ते प्रमाण-भूत-वेदानुग्राह्या भवन्तीति तत्राह—
+</details>
 </details>
 </details>
 
@@ -387,3 +574,23 @@ Those who eat the nectar-like leavings of the sacrifice repair to the eternal Br
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P316]] SLOKAM 31  
+यज्ञशिष्टामृतभुजो यान्ति ब्रह्म सनातनम्।  
+नायं लोकोऽस्त्ययज्ञस्य कुतोऽन्यः कुरुसत्तम॥  
+yaj~naSishTAmrta bhuja: yAnti brahma sanAtanam ।  
+na ayam loko asti ayaj~nasya kuta: anya: kurusattama ॥  
+Meaning:  
+
+Oh the greatest of kurus! Those who partake the nectar of the remnants of a yaj~na attain the supreme self. Even this world is not for those who do no sacrifice. How could there be other world for them?
+
+Comments: Unless all the actions are performed with the spirit of yaj~na and the result of actions are accepted as the prasAda or grace of the Lord and shared equally there is no way to get released from the bondage. On the other hand those who follow this discipline outlined above attain salvation.
+
+The statement that those who do not do all their activities in the spirit of yaj~na do not enjoy this world and hence also the other world should be understood properly. By 'this world' the experience as an embodied soul is meant. Unless one learns to act without selfish motive and as an offering to the Lord, all his actions are binding and will produce further births. Hence the other world, namely the freedom from bondage will not result from desire motivated actions.
+
+But a question arises that we normally see the people who have no devotion or spiritual outlook but are out and out materialistic do prosper and enjoy everything in this world and those who act selflessly often suffer. This is the [[P317]] result of their past karma not necessarily in this birth but in the previous birth. Present karma unless done with the spirit of yaj~na is bound to yield result but again not necessarily in this birth but may be in next birth. This holds true even for those who commit sin but are not punished and on the contrary have a good life.
+
+Those who know that all the pleasures are transitory and often followed by suffering wish to be free from the bondage of karma and for those the yaj~nAs specified in the foregoing slokAs are prescribed.
+</details>

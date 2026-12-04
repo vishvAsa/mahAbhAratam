@@ -16,9 +16,17 @@ title = "19 मूढग्राहेणात्मनो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 मूढग्राहेणात्मनो यत्पीडया क्रियते तपः।  
 परस्योत्सादनार्थं वा तत्तामसमुदाहृतम्॥17.19॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+मूढग्राहेणात्मनो यत्पीडया क्रियते तपः।  
+परस्योत्सादनार्थं वा तत्तामसमुदाहृतम्॥17.19॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,188 @@ title = "19 मूढग्राहेणात्मनो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.19॥ मूढाः -- अविवेकिनः **मूढग्राहेण** मूढैः कृतेन अभिनिविशेन आत्मनः शक्त्यादिकम् अपरीक्ष्य आत्म**पीडया यत् तपः क्रियते परस्य उत्सादनार्थं** च यत् तपः क्रियते; तत् **तामसम् उदाहृतम्।**
-</details>
+॥17.19॥ मूढाः -- अविवेकिनः,  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥17.19॥ अहितप्रवृत्तिहेतुभूतमूढत्वमहितेष्वेव हितत्वभ्रम इत्यभिप्रायेणाऽऽह -- अविवेकिन इति। मूढानामभिनिवेशेनेति समासार्थः। तत्र कर्तरि षष्ठीति सुव्यक्त्यर्थमाहमूढैः कृतेनाभिनिवेशेनेति। सामान्येनोक्तमनुष्ठातरि विशिष्याऽऽहआत्मनः शक्त्यादिकमपरीक्ष्येति। आदिशब्देन शास्त्रपर्युदस्तत्वम्;अशक्यानि दुरन्तानि समव्ययफलानि च। असाध्यानि च वस्तूनि नारभेत विचक्षणाः। इत्याद्युक्तविषयदोषाश्च सङ्गृहीताः। अयथाबलारम्भादिरिहात्मपीडा; तेनाल्पपीडाकरयथाबलवतादिव्यवच्छेदः। यथोक्तंसन्निरीक्ष्य बलाबलम् इति। स्मरन्ति चदेशं कालं तथाऽऽत्मानं द्रव्याद्रव्यं प्रयोजनम्। उपपत्तिमवस्थां च ज्ञात्वा शौचं समाचरेत् इत्यादि।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.19 Deluded persons are those who lack correct understanding. That austerity which is practised from deluded notion, viz., from the obstinate determination by deluded persons, by self-torture regardless of one's own capacity or which is performed for causing sufferings to others - that is said to be Tamasika.
+Deluded persons are those who lack correct understanding.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अहित-प्रवृत्ति-हेतु-भूत-मूढत्वम् अहितेष्व् एव हितत्व-भ्रम इत्य् अभिप्रायेणाऽऽह -- **अविवेकिन** इति।
+</details>
+</details>
+
+**मूढ-ग्राहेण** मूढैः कृतेनाभिनिवेशेन आत्मनः शक्त्यादिकम् अपरीक्ष्य आत्म-**पीडया यत् तपः क्रियते, परस्योत्सादनार्थं** च यत् तपः क्रियते, तत् **तामसम् उदाहृतम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+That austerity which is practised from deluded notion, viz., from the obstinate determination by deluded persons, by self-torture regardless of one's own capacity or which is performed for causing sufferings to others - that is said to be Tamasika.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मूढानाम् अभिनिवेशेनेति समासार्थः।  
+तत्र कर्तरि षष्ठीति सुव्यक्त्यर्थम् आह -- **मूढैः कृतेनाभिनिवेशेन** इति।  
+
+सामान्येनोक्तम् अनुष्ठातरि विशिष्याऽऽह -- **आत्मनः शक्त्यादिकम् अपरीक्ष्य** इति।  
+आदि-शब्देन शास्त्र-पर्युदस्तत्वम्,  
+
+> अशक्यानि दुरन्तानि सम-व्यय-फलानि च।  
+> असाध्यानि च वस्तूनि नारभेत विचक्षणाः।  
+
+इत्याद्य्-उक्त-विषय-दोषाश् च सङ्गृहीताः।  
+
+अयथा-बलारम्भादिर् इहात्म-पीडा; तेनाल्प-पीडाकर-यथा-बल-वतादि-व्यवच्छेदः।  
+यथोक्तं -- "सन्निरीक्ष्य बलाबलम्" इति। स्मरन्ति च --  
+
+> देशं कालं तथाऽऽत्मानं द्रव्याद्रव्यं प्रयोजनम्।  
+> उपपत्तिम् अवस्थां च ज्ञात्वा शौचं समाचरेत् इत्यादि।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That is declared as Tāmasa-Tapas which by the witless willed is done to torture self, or others to hurt.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P34]] Sloka 17.19 17.19
+
+मूढग्राहेणात्मनो  
+मूढग्राहेणात्मनो यत्पीडया  
+यत्पीडया  
+यत्पीडया क्रियते  
+क्रियते  
+क्रियते तपः  
+तपः  
+तपः ।  
+परस्योत्सादनार्थं  
+परस्योत्सादनार्थं वा  
+वा  
+वा तत्तामसमुदाहृतम्  
+तत्तामसमुदाहृतम्  
+तत्तामसमुदाहृतम् ।।।।।।।। 19 ॥  
+मूढग्राहेण With the sankalpa devoid of viveka or knowledge of discrimination आत्मनो पीडया  
+subjecting oneself to torture यत् तप: क्रियते whatever tapas is performed परस्य उत्सादनार्थं and for  
+destroying others whatever tapas is performed तत् तामसमुदाहृतम् such tapas is known as taamasa  
+
+tapas.
+
+मूढाः  
+मूढाः – अविवेकिनः  
+अविवेकिनः  
+, मूढग्राहेण  
+मूढग्राहेण  
+मूढग्राहेण - मूढैः  
+मूढैः  
+मूढैः कृतेन  
+कृतेन  
+कृतेन अभिनिवेशेन  
+अभिनिवेशेन  
+अभिनिवेशेन आत्मनः  
+त्मनः  
+त्मनः शक्त्यादिकम्  
+शक्त्यादिकम्  
+शक्त्यादिकम् अपरीक्ष्य  
+अपरीक्ष्य  
+अपरीक्ष्य आत्मपीडया  
+आत्मपीडया  
+आत्मपीडया यत्  
+यत्  
+यत् तपः  
+तपः  
+तपः क्रियते  
+क्रियते  
+
+,
+
+परस्य  
+परस्य उत्सादनार्थं  
+उत्सादनार्थं  
+उत्सादनार्थं च यत्  
+यत्  
+यत् क्रियते  
+क्रियते  
+क्रियते, , , , तत्  
+तत्  
+तत् तामसम्  
+तामसम्  
+तामसम् उदाहृतम्  
+उदाहृतम्  
+उदाहृतम् ।  
+मूढाः  
+मूढाः – अविवेकिनः  
+अविवेकिनः  
+, मूढग्राहेण  
+मूढग्राहेण  
+मूढग्राहेण - मूढैः  
+मूढैः  
+मूढैः कृतेन  
+कृतेन  
+कृतेन अभिनिवेशेन  
+अभिनिवेशेन  
+अभिनिवेशेन आत्मनः  
+आत्मनः  
+आत्मनः शक्त्यादिकम्  
+शक्त्यादिकम्  
+शक्त्यादिकम् अपरीक्ष्य  
+अपरीक्ष्य  
+अपरीक्ष्य आत्मपीडया  
+आत्मपीडया  
+आत्मपीडया यत्  
+यत्  
+यत् तपः  
+तपः  
+तपः क्रियते  
+क्रियते  
+क्रियते -  
+मूढा: means those who lack viveka or discriminatory knowledge. मूढग्राहेण – means with the wrong  
+
+notion of the deluded ones, performing tapas torturing oneself without understanding one’s own capabilities, whatever tapas is performed,
+
+परस्य  
+परस्य उत्सादनार्थं  
+उत्सादनार्थं  
+उत्सादनार्थं च यत्  
+यत्  
+यत् क्रियते  
+क्रियते  
+क्रियते, , , , तत्  
+तत्  
+तत् तामसम्  
+तामसम्  
+तामसम् उदाहृतम्  
+उदाहृतम्  
+
+– And tapas performed for causing suffering to others, such tapas is said to be taamasa tapas.
+
+आत्मन: शक्त्यादिकम् अपरीक्ष्य – Not considering one’s own capabilities. Here आदि in शक्त्यादिकम्  
+
+includes not having permission of shastras. And without thinking about the availability of
+
+material, people and other accesories for performing the tapas. It is said अशक्यानि दुरन्तानि  
+समव्य  
+यफलानि च । असाध्यानि च वस्तूनि नारभेत विचक्षणा: । All these are included in it.  
+आत्मपीडा – Starting to engage in something beyond one’s capability is aatmapeedaa. One  
+should examine capabilities and then only start any work – सन्निरीक्ष्य बलाबलम्. It is said how a  
+knowledgeable person should act – देशं कालं तथात्मानं द्रव्य  
+ाद्रव्यं  
+प्रयोजनम् । उपपत्तिमवस्थां च ज्ञात्वा शौचं  
+समाचरेत् ।. So this excludes vrata and others which cause little suffering to self, is within the  
+
+capability of self etc. Such vratas should be performed.
+
+Causing harm to others is अधर्म and so any act which causes harm to others is said to be  
+
+taamasa. Taamasaguna causes ignorance. Thinking dharma as adharma and so on. Page 34 of 48 [[P35]] Sloka
 </details>
 </details>
 
@@ -52,6 +224,12 @@ title = "19 मूढग्राहेणात्मनो"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.19॥ --,**मूढग्राहेण** अविवेकनिश्चयेन **आत्मनः पीडया यत् क्रियते तपः परस्य उत्सादनार्थं** विनाशार्थं **वा; तत् तामसं** तपः **उदाहृतम्**॥ इदानीं दानत्रैविध्यम् उच्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.19॥ --,**मूढग्राहेण** अविवेकनिश्चयेन **आत्मनः पीडया यत् क्रियते तपः परस्य उत्सादनार्थं** विनाशार्थं **वा; तत् तामसं** तपः **उदाहृतम्**॥ इदानीं दानत्रैविध्यम् उच्यते --,
@@ -83,31 +261,41 @@ of tamas. Now the classification of charity is being spoken of:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.19॥ मूढग्राहेणाविवेककृतेन दुराग्रहेण। आत्मनः शरीरस्य उत्सादनार्थं
+॥17.19॥ मूढग्राहेणाविवेक-कृतेन दुराग्रहेण।  
+आत्मनः शरीरस्य उत्सादनार्थं
 विनाशार्थम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.19॥ एवं राजसं तप उक्त्वा तामसं तदाह। मूढग्राहेण अविवेकनिश्चयेन
-यद्येते तपश्चरन्ति तर्ह्यहमप्येतत्तपसोऽधिकं
-करिष्यामीत्येवमादिरुपेणात्मनः पीडया परस्योत्सादनार्थं वा एतादृशोऽयं
-कायिकवाचिकमानसतपोयुक्तोऽतोऽस्याज्ञापालनेनास्मदीयं कार्यं सर्वं
-सेत्स्यतीति बुद्धिं राजादीनामुत्पाद्य परस्य शत्रोर्नाशार्थं वा यत्तपः
+॥17.19॥ एवं राजसं तप उक्त्वा तामसं तद् आह।  
+मूढ-ग्राहेण अविवेक-निश्चयेन
+यद्येते तपश्-चरन्ति तर्ह्य् अहम् अप्य् एतत्तपसो ऽधिकं
+करिष्यामीत्य्-एवमादिरुपेणात्मनः पीडया परस्योत्सादनार्थं वा एतादृशो ऽयं
+कायिक-वाचिक-मानसतपो-युक्तोऽतोऽस्याज्ञा-पालनेनास्मदीयं कार्यं सर्वं
+सेत्स्यतीति बुद्धिं राजादीनाम् उत्पाद्य  
+परस्य शत्रोर् नाशार्थं वा यत्तपः
 क्रियते तत्तामसमुदाहृतं शिष्टैः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.19॥ मूढेति। मूढग्राहेणावेवेकातिशयकृतेन दुराग्रहेणात्मनो
-देहेन्द्रियसंघातस्य पीडया यत्तपः क्रियते परस्योत्सादनार्थं वान्यस्य
-विनाशार्थमभिचाररूपं वा तत्तामसमुदाहृतं शिष्टैः।
+॥17.19॥ मूढेति।  
+मूढग्राहेणावेवेकातिशय-कृतेन दुराग्रहेणात्मनो
+देहेन्द्रिय-संघातस्य पीडया यत्तपः क्रियते परस्योत्सादनार्थं वान्यस्य
+विनाशार्थम् अभिचार-रूपं वा तत् ताम-समुदाहृतं शिष्टैः।
 </details>
-
 
 <details><summary>रामरायः - १९</summary>
 
-मूढग्राहेणेति। मूढग्राहेणात्मनः पीडया परस्योत्सादनार्थं वा यत् तपः क्रियते नरैस्तत् तामसमुदाहृतं शिष्टैः। मूढैरविवेक- निश्चयेन कृतं स्वशरीरेन्द्रियादिपीडकं परनाशफलकं च तपः तामसमित्यर्थः। अविवेकनिश्चयो मनुष्योऽहं ब्राह्मणोऽहमित्यादिरूपः। आत्मन आत्मत्वेन गृहीतस्य शरीरेन्द्रियादेः। वाशब्दो विकल्पार्थः। आत्मपीडाकरत्वेन परनाशकरत्वेन च तामसतपसो द्वैविध्यात् ॥१९॥
+मूढग्राहेणेति।  
+मूढग्राहेणात्मनः पीडया परस्योत्सादनार्थं वा यत् तपः क्रियते  
+नरैस् तत् ताम-समुदाहृतं शिष्टैः।  
+मूढैरविवेक- निश्चयेन कृतं स्व-शरीरेन्द्रियादि-पीडकं पर-नाश-फलकं च तपः तामसमित्य् अर्थः।  
+अविवेक-निश्चयो मनुष्यो ऽहं ब्राह्मणो ऽहमित्यादि-रूपः।  
+आत्मन आत्मत्वेन गृहीतस्य शरीरेन्द्रियादेः।  
+वाशब्दो विकल्पार्थः।  
+आत्म-पीडाकरत्वेन परनाशकरत्वेन च तामसतपसो द्वैविध्यात् ॥१९॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -117,14 +305,19 @@ That austerity which is practised out of a foolish notion, with self-torture, or
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-मूढग्राहेणेति । मूढग्राहेण अर्थानर्थस्वरूपानभिज्ञो मूढस्तस्य ग्राहस्त्वहमेव बुद्धिमानित्यभिनिवेशो मूढग्राहस्तेनात्यन्तमूढबुद्ध्या स्वस्य पीडया कायक्लेशेन यदुक्तं त्रिविधं तपः क्रियते कायक्लेशमात्रैकप्रयोजनं अथवा परस्योत्सादनार्थमाभिचारिकक्रियया शत्रुविनाशार्थं वा यत्करोति तत्तपस्तामसं तमःसंभावितश्रद्धानिष्पादितत्वात्तासममिति मुनिभिरुदाहृतमित्यर्थः ।  
+मूढग्राहेणेति ।  
+मूढ-ग्राहेण अर्थानर्थ-स्वरूपानभिज्ञो  
+मूढस् तस्य ग्राहस्त्व् अहम् एव बुद्धिमान्  
+इत्यभिनिवेशो मूढ-ग्राहस् तेनात्यन्त–मूढ-बुद्ध्या स्वस्य पीडया काय-क्लेशेन यद् उक्तं त्रि-विधं तपः क्रियते काय-क्लेश-मात्रैक-प्रयोजनं अथवा परस्योत्सादनार्थम् आभिचारिक-क्रियया शत्रु-विनाशार्थं वा यत्करोति तत्-तपस्-तामसं तमः-संभावितश्रद्धा-निष्पादितत्वात्ता-समम् इति मुनिभिर् उदाहृतमित्यर्थः ।  
 दानस्य त्रैविध्यमाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-मूढेति । मूढग्राहो ऽविवेकिनिश्चयः, तेन मूढग्राहेणात्मनः पीडया परस्योत्सादनार्थं नाशनाथं वा यत्क्रियते तत्तपः तामसमुदाहृतम् ।  
-दानस्यापि त्रैविध्यं यत्प्रतिज्ञातं तत्र सात्त्विकं दानं संक्षिपति—
+मूढेति ।  
+मूढ-ग्राहो ऽविवेकिनिश्चयः, तेन मूढग्राहेणात्मनः पीडया परस्योत्सादनार्थं नाशनाथं वा यत् क्रियते तत्-तपः ताम-समुदाहृतम् ।  
+दानस्यापि त्रैविध्यं यत् प्रतिज्ञातं तत्र सात्त्विकं दानं संक्षिपति—
+</details>
 </details>
 </details>
 
@@ -300,3 +493,17 @@ And that penance is described as dark, which is performed under a misguided conv
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P167]] SLOKAM 19  
+मूढग्राहेणात्मनो यत्पीडया क्रियते तपः।  
+परस्योत्सादनार्थं वा तत्तामसमुदाहृतम्॥  
+mUDha grAheNa Atmana: yat pIDayA kriyate tapa: ।  
+parasya utsAdana artham vA tat tAmasam udahrtam ॥  
+Meaning:  
+
+The austerity followed through obstinacy, tormenting one self or others, that is known as tAmasik.
+
+Comments Some indulge in yogic practices influenced by tAmasik impulses and follow austerities tormenting themselves. The tapas done by the asuras was of this kind. The purpose of their tapas was to torment the world later by acquiring supernatural powers. These are known as tAmasik. The violent methods of worship like inflicting injury on the body falls under this kind of tapas.
+</details>

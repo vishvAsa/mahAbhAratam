@@ -16,9 +16,17 @@ title = "04 यजन्ते सात्त्विका"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/04_yajante_sAttvikA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यजन्ते सात्त्विका देवान्यक्षरक्षांसि राजसाः।  
 प्रेतान्भूतगणांश्चान्ये यजन्ते तामसा जनाः॥17.4॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+यजन्ते सात्त्विका देवान्यक्षरक्षांसि राजसाः।  
+भूतप्रेतपिशाचांश्च यजन्ते तामसा जनाः॥17.4॥
+</details>
 </details>
 
 </div>
@@ -26,26 +34,286 @@ title = "04 यजन्ते सात्त्विका"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/04_yajante_sAttvikA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.4॥ सत्त्वगुणप्रचुराः सात्त्विक्या श्रद्धया युक्ता **देवान् यजन्ते।  
-        
-दुःखासम्भिन्नोत्कृष्टसुखहेतुभूतदेवयागविषया श्रद्धा सात्त्विकी इत्य् उक्तं भवति।** राजसा **जना** यक्षरक्षांसि **यजन्ते।** अन्ये तामसा जनाः प्रेतान् भूतगणान् यजन्ते। दुःखसम्भिन्नाल्पसुखजननी राजसी श्रद्धाः; दुःखप्राया अत्यल्पसुखजननी तासमी इत्यर्थः। एवं शास्त्रीयेष्व् एव यागादिषु श्रद्धायुक्तेषु गुणतः फलविशेषः। अशास्त्रीयेषु दानतपोयागप्रभृतिषु मदनुशासनविपरीतत्वेन न कश्चिद् अपि सुखलवः। अपि त्व् अनर्थ एव इति हृदि निहितं व्यञ्जयन् आह --
+॥17.4॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥17.4॥ प्रक्रान्त-श्रद्धायाः सात्त्विकत्वादि-विभागो ऽनन्तरं सात्त्विक-राजस-तामस-श्रद्धेयैः प्रदर्श्यत इत्य् अभिप्रायेणाऽऽह -- **तद् एव विवृणोतीति**।  
+तत् फल-विशेषणानां श्रद्धा-विशेषाणां श्रद्धा-विशेष-निबन्धनत्वम् इत्य् अर्थः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+सत्त्व-गुण-प्रचुराः सात्त्विक्या श्रद्धया युक्ता **देवान् यजन्ते।**
 
-॥17.4॥ प्रक्रान्तश्रद्धायाः सात्त्विकत्वादिविभागोऽनन्तरं सात्त्विकराजसतामसश्रद्धेयैः प्रदर्श्यत इत्यभिप्रायेणाऽऽह -- तदेव विवृणोतीति। तत् फलविशेषणानां श्रद्धाविशेषाणां श्रद्धाविशेषनिबन्धनत्वमित्यर्थः। पुरुषस्य सत्त्वादयो ह्युपचीयमानाः स्वानुरूपे विषये श्रद्धां जनयन्तीत्यभिप्रायेणाऽऽहसत्त्वगुणप्रचुरा इति। सर्वेषु त्रैगुण्यसंश्रितेषु केनचिद्विशेषेण निर्देशस्तत्प्राचुर्यात्। तत्र सात्त्विक्या श्रद्धयेति पुरुषस्य सात्त्विकत्वकथनेन अर्थसिद्धहेतुकथनम्। श्रद्धाया एव स्वरूपेण निर्दिष्टत्वात्तां श्रृणु इति श्रद्धास्वभावो हि ज्ञापयितुं विवक्षित इत्यभिप्रायेणाऽऽहदुःखासम्भिन्नेति। आराध्यसायुज्यादिर्हि आराधनानां फलमित्यभिप्रायेण दुःखासम्भिन्नत्वादिकथनम्। एवमुत्तरयोरपि भाव्यम्। तामसानामितरेभ्योऽत्यन्तवैधर्म्यज्ञापनायान्यशब्दः। भूतगणा रुद्रपार्षदादयः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.4 'Those who have abundance of Sattva ality and are conjoined with Sattvika faith worship the gods. The meaning is this: The faith in the worship (sacrifice) of the gods which causes supreme joy unmixed with pain is of Sattvika nature. The Rajasika types worship Yaksas and Raksasas. And the others, i.e., the Tamasika types, worship the departed ancestors and hosts of Bhutas. The faith born of Rajas brings about limited joy mixed with pain, while the faith born of Tamas gives rise to extremely limited joy which verges almost on pain. Therefore, there is difference in fruits according to the Gunas regarding sacrifices etc., which are enjoined in the Sastras and associated with faith. However, no happiness whatsoever will result from penances, sacrifices etc., not enjoined in the Sastras and therefore antagonistic to My ;ndment. On the contrary, calamity results from them. Sri Krsna proceeds to explain this more fully.
+'Those who have abundance of Sattva ality and are conjoined with Sattvika faith worship the gods.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पुरुषस्य सत्त्वादयो ह्य् उपचीयमानाः स्वानुरूपे विषये श्रद्धां जनयन्तीत्य् अभिप्रायेणाऽऽह -- **सत्त्व-गुण-प्रचुरा** इति।  
+सर्वेषु त्रैगुण्य-संश्रितेषु केनचिद् विशेषेण निर्देशस् तत्-प्राचुर्यात्।  
+तत्र **सात्त्विक्या श्रद्धयेति** पुरुषस्य सात्त्विकत्व-कथनेनार्थ-सिद्ध-हेतु-कथनम्।
+</details>
+</details>
+
+दुःखासम्भिन्नोत्कृष्ट-सुख-हेतु-भूत-देव-याग-विषया श्रद्धा सात्त्विकीत्य् उक्तं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The meaning is this: The faith in the worship (sacrifice) of the gods which causes supreme joy unmixed with pain is of Sattvika nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+श्रद्धाया एव स्वरूपेण निर्दिष्टत्वात् "**तां श्रृणु**" इति श्रद्धा-स्वभावो हि ज्ञापयितुं विवक्षित इत्य् अभिप्रायेणाऽऽह -- **दुःखासम्भिन्नेति**।  
+आराध्य-सायुज्यादिर् ह्य् आराधनानां फलम् इत्य् अभिप्रायेण दुःखासम्भिन्नत्वादि-कथनम्।  
+एवम् उत्तरयोर् अपि भाव्यम्।
+</details>
+</details>
+
+**राजसा** जना **यक्ष-रक्षांसि यजन्ते।**  
+**अन्ये** तामसा जनाः **प्रेतान् भूत-गणान् यजन्ते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The Rajasika types worship Yaksas and Raksasas. And the others, i.e., the Tamasika types, worship the departed ancestors and hosts of Bhutas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+तामसानाम् इतरेभ्यो ऽत्यन्त-वैधर्म्य-ज्ञापनायान्य-शब्दः।  
+भूत-गणा रुद्र-पार्षदादयः।
+</details>
+</details>
+
+दुःख-सम्भिन्नाल्प-सुख-जननी राजसी श्रद्धा;  
+दुःख-प्रायात्यल्प-सुख-जननी तामसीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The faith born of Rajas brings about limited joy mixed with pain, while the faith born of Tamas gives rise to extremely limited joy which verges almost on pain.
+</details>
+</details>
+
+एवं शास्त्रीयेष्व् एव यागादिषु श्रद्धायुक्तेषु गुणतः फल-विशेषः।  
+अशास्त्रीयेषु दान-तपो-याग-प्रभृतिषु मद्-अनुशासन-विपरीतत्वेन न कश्चिद् अपि सुख-लवः,  
+अपि त्व् अनर्थ एवेति हृदि निहितं व्यञ्जयन्न् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, there is difference in fruits according to the Gunas regarding sacrifices etc., which are enjoined in the Sastras and associated with faith. However, no happiness whatsoever will result from penances, sacrifices etc., not enjoined in the Sastras and therefore antagonistic to My ;ndment. On the contrary, calamity results from them. Sri Krsna proceeds to explain this more fully.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Those of Satvam worship the Devas; those of Rajas, the Yakshas and Rakshas; and then those of Tamas worship the Pretas and the hosts of the Bhūtas.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P8]] Sloka 17.4 17.4
+
+तद्  
+तद् एव  
+एव  
+एव विवृणोति  
+विवृणोति  
+विवृणोति –  
+
+Bhagavan details that only further.
+
+Page 8 of 48 [[P9]] After telling that Shraddhaa is of three types, saatvika, raajasa and taamasa and that the nature of fruits is dependent on the nature of shraddhaa one has. If one has saatvika shraddhaa fruits would also be according to that. That only is going to be explained further.
+
+यजन्ते  
+यजन्ते सात्त्विका  
+सात्त्विका  
+सात्त्विका देवान्यक्षरक्षांसि  
+देवान्यक्षरक्षांसि  
+देवान्यक्षरक्षांसि तामसाः  
+तामसाः  
+तामसाः ।  
+प्रेतान्भूतगणां  
+प्रेतान्भूतगणांश्च  
+ाश्चाश्चाश्चान्ये  
+न्ये  
+न्ये यजन्ते  
+यजन्ते  
+यजन्ते तामसा  
+तामसा  
+तामसा जनाः  
+जनाः  
+जनाः ।।।।।।।। 4 ॥  
+सात्त्विका: Those who have abundance of satva guna देवान् यजन्ते worship the devas. राजसा: Those  
+who have excess of rajo guna यक्षरक्षांसि worship yaksha and rakshasas अन्ये तामसा जना: Others  
+who have excess of taamasa gunas प्रेतान् भूतगणांश्च  
+यजन्ते worship pretas and bhutas.  
+सत्त्वगुणप्रचुराः  
+सत्त्वगुणप्रचुराः सात्त्विक्या  
+सात्त्विक्या  
+सात्त्विक्या श्रद्धया  
+श्रद्धया  
+श्रद्धया युक्ता  
+युक्ता  
+युक्ता देवान्  
+देवान्  
+देवान् यजन्ते  
+यजन्ते  
+यजन्ते । दुःखा  
+दुःखा  
+दुःखासंभिन्नोत्कृष्टसुखहेतुभूतदेव  
+संभिन्नोत्कृष्टसुखहेतुभूतदेव  
+संभिन्नोत्कृष्टसुखहेतुभूतदेव-यागविषया  
+यागविषया  
+यागविषया श्रद्धा  
+श्रद्धा  
+श्रद्धा सात्त्विकी  
+सात्त्विकी  
+सात्त्विकी इति  
+इति  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति । राजसा  
+राजसा  
+राजसा यक्षरक्षांसि  
+यक्षरक्षांसि  
+यक्षरक्षांसि यजन्ते  
+यजन्ते  
+यजन्ते । अन्ये  
+अन्ये  
+अन्ये तुतुतुतु तामसाः  
+तामसाः  
+तामसाः जनाः  
+जनाः  
+जनाः प्रेतान्  
+प्रेतान्  
+प्रेतान् भूतगणान्  
+भूतगणान्  
+भूतगणान् यजन्ते  
+यजन्ते  
+यजन्ते । दुःखसंभिन्नाल्पसुखजननी  
+दुःखसंभिन्नाल्पसुखजननी  
+राजसी  
+राजसी श्रद्धा  
+श्रद्धा  
+श्रद्धा, , , , दुःखप्राया  
+दुःखप्राया  
+दुःखप्राया अत्यल्पसुखजननी  
+अत्यल्पसुखजननी  
+अत्यल्पसुखजननी तामसी  
+तामसी  
+तामसी इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+सत्त्वगुणप्रचुराः  
+सत्त्वगुणप्रचुराः सात्त्वि  
+सात्त्वि  
+सात्त्विक्या  
+क्या  
+क्या श्रद्धया  
+श्रद्धया  
+श्रद्धया युक्ता  
+युक्ता  
+युक्ता देवान्  
+देवान्  
+देवान् यजन्ते  
+यजन्ते  
+यजन्ते – Those who have abundance of satvaguna will be  
+
+Those who have abundance of satvaguna will be endowed with saatvika shraddhaa and they worship the Devas through sacrifices etc.
+
+दुःखासंभिन्नोत्कृष्टसुखहेतुभूतदेव  
+दुःखासंभिन्नोत्कृष्टसुखहेतुभूतदेव-यागविषया  
+यागविषया  
+यागविषया श्रद्धा  
+श्रद्धा  
+श्रद्धा सात्त्विकी  
+सात्त्विकी  
+सात्त्विकी इति  
+इति  
+इति उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति – That mean  
+
+That mean That means the shraddha in s the shraddha in yaagas worshipping the host of Devas which leads to abundant happiness unmixed with sorrow is saatvika shraddhaa.
+
+राजसा  
+राजसा यक्षरक्षांसि  
+यक्षरक्षांसि  
+यक्षरक्षांसि यजन्ते  
+यजन्ते  
+यजन्ते – And those having abundan  
+
+And those having abundan And those having abundance of ce of ce of raajasa guna worship yakshas and raajasa guna worship yakshas and rakshasas.
+
+अन्ये  
+अन्ये तुतुतुतु तामसाः  
+तामसाः  
+तामसाः जनाः  
+जनाः  
+जनाः प्रेतान्  
+प्रेतान्  
+प्रेतान् भूतगणान्  
+भूतगणान्  
+भूतगणान् यजन्ते  
+यजन्ते  
+यजन्ते – While others who are of tamasic nature perform  
+
+While others who are of tamasic nature perform sacrifices worshipping pretas sacrifices worshipping pretas (the the the departed departed departed spirit we can say spirit we can say spirit we can say or the body in which a depart or the body in which a depart or the body in which a departed ed soul is invested soul is invested) and hosts of bhutas and hosts of bhutas and hosts of bhutas (ghosts)
+
+(ghosts)
+
+(ghosts).
+
+दुःखसंभिन्नाल्पसुखजननी  
+दुःखसंभिन्नाल्पसुखजननी राजसी  
+राजसी  
+राजसी श्रद्धा  
+श्रद्धा  
+श्रद्धा, , , , - Shraddhaa which is said to be raajasee is that which gives rise  
+
+Shraddhaa which is said to be raajasee is that which gives rise to very meager happiness mi to very meager happiness mixed with sorrow.
+
+xed with sorrow.
+
+दुःखप्राया  
+दुःखप्राया अत्यल्पसुखजननी  
+अत्यल्पसुखजननी  
+अत्यल्पसुखजननी तामसी  
+तामसी  
+तामसी इत्यर्थः  
+इत्यर्थः  
+
+– Taamasee shraddhaa is that which gives rise to very very little happiness with abundance of sorrow only.
+
+Page 9 of 48
+
+[[P10]] सात्त्विका: - While all are having the three gunas, addressing saatvikass or raajasaas etc  
+
+specifically is due to those having excess of that respective guna.
+
+दु:खासम्भिन्न – Those who worship Devas attain the fruit of the nature of सायुज्य with those  
+
+respective Devas who are worshipped. That is told as happiness not mixed with sorrow. So this
+
+is not आत्यन्तिकसुख which is moksha. Taamasa are different from satvikas and raajasas and that  
+is indicated in sloka as अन्ये. भूतगणs are the पार्षदs or members of the court of Rudra.  
+
+Slokas Slokas 17.5, 17.6
 </details>
 </details>
 
@@ -54,6 +322,17 @@ title = "04 यजन्ते सात्त्विका"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/04_yajante_sAttvikA.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.4॥ --,**यजन्ते** पूजयन्ति **सात्त्विकाः** सत्त्व-निष्ठाः **  
+देवान्; यक्ष-रक्षांसि राजसाः; प्रेतान् भूत-गणांश् च** सप्त-मातृकादींश्च **अन्ये यजन्ते तामसाः जनाः**॥  
+एवं कार्यतो निर्णीताः सत्त्वादि-निष्ठाः शास्त्र-विध्य्-उत्सर्गे।  
+तत्र कश्चिद् एव सहस्रेषु देव-पूजादि-परः सत्त्व-निष्ठो भवति; बाहुल्येन तु रजो-निष्ठाः  
+तमो-निष्ठाश्चैव प्राणिनो भवन्ति।  
+कथम् --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.4॥ --,**यजन्ते** पूजयन्ति **सात्त्विकाः** सत्त्वनिष्ठाः **देवान्; यक्षरक्षांसि राजसाः; प्रेतान् भूतगणांश्च** सप्तमातृकादींश्च **अन्ये यजन्ते तामसाः जनाः**॥ एवं कार्यतो निर्णीताः सत्त्वादिनिष्ठाः शास्त्रविध्युत्सर्गे। तत्र कश्चिदेव सहस्रेषु देवपूजादिपरः सत्त्वनिष्ठो भवति; बाहुल्येन तु रजोनिष्ठाः तमोनिष्ठाश्चैव प्राणिनो भवन्ति। कथम् --,
@@ -84,17 +363,18 @@ be sure, creatures are mostly rooted deeply in rajas or tamas. How;
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.4॥ तथापि कथं सत्त्वादिनिष्ठा यथोक्तस्य पुरुषस्य ज्ञातुं
-शक्येत्याशङ्क्याह -- **ततश्चेति।** अधिकृतस्य पुरुषस्य
-श्रद्धाप्रधानत्वादिति यावत्; देवा वस्वादयः; यक्षाः कुबेरादयः; रक्षांसि
-नैः तादयः; स्वधर्मात्प्रच्युता विप्रादयो देहपातादूर्ध्वं वायुदेहमापन्नाः
-प्रेताः। एभ्यश्च यथायथमाराध्यदेवादयः
-सात्त्विकराजसतामसान्प्रकामान्प्रयच्छन्तीति सामर्थ्यादवगन्तव्यम्।
+॥17.4॥ तथापि कथं सत्त्वादि-निष्ठा यथोक्तस्य पुरुषस्य ज्ञातुं
+शक्येत्याशङ्क्याह -- **ततश् चेति।** अधिकृतस्य पुरुषस्य
+श्रद्धा-प्रधानत्वाद् इति यावत्; देवा वस्वादयः; यक्षाः कुबेर् आदयः; रक्षांसि
+नैः तादयः; स्व-धर्मात् प्रच्युता विप्रादयो देह-पाताद् ऊर्ध्वं वायु-देहमापन्नाः
+प्रेताः।  
+एभ्यश्च यथायथमाराध्य-देवादयः
+सात्त्विक-राजस-तामसान् प्रकामान् प्रयच्छन्तीति सामर्थ्याद् अवगन्तव्यम्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.4॥ कुत एतदेवं कल्प्यते यस्मात्सात्त्विकादयो देवादीनेव यजन्ते इत्याह
+॥17.4॥ कुत एतद् एवं कल्प्यते यस्मात् सात्त्विकादयो देवादीनेव यजन्ते इत्य् आह
 -- **यजन्त इति।** यजन्ते पूजयन्ति।
 </details>
 
@@ -102,34 +382,48 @@ be sure, creatures are mostly rooted deeply in rajas or tamas. How;
 
 ॥17.4॥ एवं श्रद्धायाश्त्रैविध्येन पुरुषाणां त्रैविध्यं निरुप्य
 यथोक्तानां पुरुषाणां सत्त्वादिनिष्ठा कथं ज्ञातुं
-शक्येत्याकाङ्क्षापनुपत्तये देवादिपूजारुपकार्येण लिङ्गेन
-सानुमेयेत्याशयेनाह -- यजन्त इति। सात्त्विका सात्त्विकश्रद्धामयाः
-सत्त्वनिष्ठाः देवान्वस्वादीन्सात्त्विकान्यजन्ते पूजयन्ति। राजसाः
-कुबेरनिऋतिप्रमुखान्यक्षरक्षांसि राजसान्यजन्ते। अन्ये तामसा जना प्रेतान्।
-विप्रादयः स्वधर्मात्प्रच्युता देहपातादूर्ध्वं वायवीयं देहमापन्ना
-उल्कामुखकटपूतनादिसंज्ञाः प्रेता भवन्तीति मनूक्तान्पिशाचविशेषान् वा
-भूतगणांश्च सप्तमातृकादींश्च तामसान्यजन्ते। एवं पूजात्रैविध्येन जीवानां
-निष्ठात्रैविध्यं ज्ञातव्यमित्यर्थः।
+शक्येत्याकाङ्क्षापनुपत्तये देवादि-पूजारुपकार्येण लिङ्गेन
+सानुमेयेत्याशयेनाह -- यजन्त इति।  
+सात्त्विका सात्त्विकश्रद्धामयाः
+सत्त्व-निष्ठाः देवान् वस्वादीन् सात्त्विकान्यजन्ते पूजयन्ति।  
+राजसाः
+कुबेरनिऋति-प्रमुखान् यक्ष-रक्षांसि राजसान् यजन्ते।  
+अन्ये तामसा जना प्रेतान्।
+विप्रादयः स्व-धर्मात् प्रच्युता देह-पाताद् ऊर्ध्वं वायवीयं देहमापन्ना
+उल्कामुखकट-पूतनादि-संज्ञाः प्रेता भवन्तीति मनूक्तान् पिशाच-विशेषान् वा
+भूत-गणांश् च सप्तमातृकादींश्च तामसान्यजन्ते।  
+एवं पूजा-त्रैविध्येन जीवानां
+निष्ठा-त्रैविध्यं ज्ञातव्यम् इत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥17.4॥ श्रद्धा ज्ञाता सती निष्ठां ज्ञापयिष्यति केनोपायेन सा
-ज्ञायतामित्यपेक्षिते देवपूजादिकार्यलिङ्गेनानुमेयेत्याह -- यजन्त इति।
-जनाः शास्त्रीयविवेकहीनाः ये स्वाभाविक्या श्रद्धया देवान् रुद्रादीन्
-सात्त्विकान् यजन्ते तेऽन्ये सात्त्विका ज्ञेयाः। ये च यक्षान्कुबेरादीन्
-रक्षांसि च राक्षसान्निः ऋतिप्रभृतीन् राजसान्यजन्ते तेऽन्ये राजसा
-ज्ञेयाः। ये च प्रेतान् विप्रादयः स्वधर्मात्प्रच्युता देहपातादूर्ध्वं
-वायवीयं देहमापन्ना उल्कामुखकटपूतनादिसंज्ञाः प्रेता भवन्तीति
-मनूक्तान्पिशाचविशेषान्वा भूतगणांश्च सप्तमातृकादींश्च तामसान् ये यजन्ते
-तेऽन्ये तामसा ज्ञेयाः। अन्य इति पदं त्रिष्वपि वैलक्षण्यद्योतनार्थं
+ज्ञायतामित्य् अपेक्षिते देव-पूजादि-कार्य-लिङ्गेनानुमेयेत्याह -- यजन्त इति।
+जनाः शास्त्रीय-विवेक-हीनाः ये स्वाभाविक्या श्रद्धया देवान् रुद्रादीन्
+सात्त्विकान् यजन्ते ते ऽन्ये सात्त्विका ज्ञेयाः।  
+ये च यक्षान् कुबेरादीन्
+रक्षांसि च राक्षसान्निः ऋति-प्रभृतीन् राजसान् यजन्ते ते ऽन्ये राजसा
+ज्ञेयाः।  
+ये च प्रेतान् विप्रादयः स्व-धर्मात् प्रच्युता देह-पाताद् ऊर्ध्वं
+वायवीयं देहमापन्ना उल्कामुखकट-पूतनादि-संज्ञाः प्रेता भवन्तीति
+मनूक्तान् पिशाच-विशेषान् वा भूत-गणांश् च सप्तमातृकादींश्च तामसान् ये यजन्ते
+ते ऽन्ये तामसा ज्ञेयाः।  
+अन्य इति पदं त्रिष्वपि वैलक्षण्यद्योतनार्थं
 संबध्यते।
 </details>
 
-
 <details><summary>रामरायः - ४</summary>
 
-यजन्त इति। ततश्चेति। श्रद्धानुरूपत्वात् पुरुषप्रवृत्तेरित्यर्थः। कार्येणेति। सत्त्वादिनिष्ठाकार्यभूतया देवादिपूजयैव लिङ्गेन कार- णभूता सत्त्वादिनिष्ठा अनुमातुं शक् याऽनुमेया। अस्य सत्त्वनिष्ठाऽस्ति, देवपूजकत्वाद् , यः सत्त्वनिष्ठः स देवान् पूजयति, यो नैवं स नैवम् , यथा रजोनिष्ठस्तमोनिष्ठश्च देवान् न पूजयति, एवमादिप्रयोगा ऊह्याः। सत्त्वनिष्ठा इति। सात्त्विकश्रद्धायुक्ता इत्यर्थः। स्वधर्मात् प्रच्युता विप्रादयो देहपातादूर्ध्वं वायवीयं देहमापन्नाः प्रेता इत्युच्यन्ते॥४॥
+यजन्त इति।  
+ततश् चेति।  
+श्रद्धानुरूपत्वात् पुरुष-प्रवृत्तेर् इत्यर्थः।  
+कार्येणेति।  
+सत्त्वादि-निष्ठाकार्य-भूतया देवादि-पूजयैव लिङ्गेन कार- ण भूता सत्त्वादि-निष्ठा अनुमातुं शक् या ऽनुमेया।  
+अस्य सत्त्व-निष्ठा ऽस्ति, देव-पूजकत्वाद् , यः सत्त्व-निष्ठः स देवान् पूजयति, यो नैवं स नैवम् , यथा रजो-निष्ठस्तमो-निष्ठश् च देवान् न पूजयति, एवमादि-प्रयोगा ऊह्याः।  
+सत्त्व-निष्ठा इति।  
+सात्त्विक-श्रद्धा-युक्ता इत्य् अर्थः।  
+स्वधर्मात् प्रच्युता विप्रादयो देह-पाताद् ऊर्ध्वं वायवीयं देहमापन्नाः प्रेता इत्युच्यन्ते॥४॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -139,14 +433,24 @@ Sâttvic men worship the Gods ; Râjasic, the Yakshasfootnote{★ Gods : such as
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-यजन्त इति । सात्विकाः श्रोत्रिया देवसंपत्तिमन्तो देवानग्न्यादीन् वैदिकेन कर्मणा यजन्ते सात्विकया श्रद्धया । तदन्ये राजसास्तामसाश्चासुरसंपत्तिमन्तो राजस्या तामस्या च श्रद्धया यक्षरक्षांसि पिशाचान् भूतगणांश्च यजन्ते ।  
-राजसानां तामसानां चासुरमेव धर्म प्रतिपादयति—
+यजन्त इति ।  
+सात्विकाः श्रोत्रिया देव-संपत्तिमन्तो देवानग्न्यादीन् वैदिकेन कर्मणा यजन्ते सात्विकया श्रद्धया ।  
+तद् अन्ये राजसास् तामसाश् चासुर-संपत्तिमन्तो राजस्या तामस्या च श्रद्धया यक्ष-रक्षांसि पिशाचान् भूत-गणांश् च यजन्ते ।  
+राजसानां तामसानां चासुरम् एव धर्म प्रतिपादयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यजन्त इति । सत्त्वगुणप्रधानाः सात्त्विका जनाः सत्त्वप्रकृतीन्देवानेव यजन्ते । रजोगुणप्रधानाः राजसास्तु रजःप्रकृतीन्यक्षात्रक्षांसि च यजन्ते । एतेभ्यो ऽन्ये तु तामसाः प्रेतान् स्वाश्रमाचारभ्रंशतः प्रादुर्भूतवायुशरीरान् भूतगणान् ब्राह्म्यादिचामुण्डाऽन्तमातृकाऽऽदीन्यजन्ते । एवमुक्तप्रकारेण सत्त्वादि निष्ठाः स्वस्वकार्यलिङ्गेन द्रष्टव्याः । लोके तावत् सहस्रेषु कश्चिदेव सत्त्वनिष्ठो भूत्वा देवान् यजते । प्रायशो बाहुल्येन रजोनिष्ठास्तमोनिष्ठाश्च प्राणिनो भवन्तीति भावः ।  
-राजसतामसेषु पुनर्विशेषमाह—अशास्त्रविहितमिति द्वाभ्याम् ।
+यजन्त इति ।  
+सत्त्व-गुण-प्रधानाः सात्त्विका जनाः सत्त्व-प्रकृतीन् देवानेव यजन्ते ।  
+रजो-गुण-प्रधानाः राजसास् तु रजः-प्रकृतीन्यक्षात्रक्षांसि च यजन्ते ।  
+एतेभ्यो ऽन्ये तु तामसाः प्रेतान् स्वाश्रम् आचार-भ्रंशतः  
+प्रादुर्-भूत-वायु-शरीरान् भूत-गणान् ब्राह्म्यादि-चामुण्डाऽन्तमातृकाऽऽदीन्यजन्ते ।  
+एवम्-उक्त-प्रकारेण सत्त्वादि निष्ठाः स्वस्व-कार्य-लिङ्गेन द्रष्टव्याः ।  
+लोके तावत् सहस्रेषु कश्चिद् एव सत्त्व-निष्ठो भूत्वा देवान् यजते ।  
+प्रायशो बाहुल्येन रजो-निष्ठास्तमो-निष्ठाश् च प्राणिनो भवन्तीति भावः ।  
+राजस-तामसेषु पुनर्विशेषमाह—अशास्त्रविहितमिति द्वाभ्याम् ।
+</details>
 </details>
 </details>
 
@@ -183,7 +487,7 @@ state of being Bhutas, the spirits that are the attendants of god Śiva.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥17.4 -- 17.6॥ यजन्त इत्यादि आसुरनिश्चयानित्यन्तम्। अचेतनम् अविवेकित्त्वात्। मां च कर्शयन्तः शास्त्रार्थननुष्ठानात्। अत एव ते स्वबुद्धिविरचितां +++(N स्वबुद्धिविचारिताम् )+++ तपश्चर्यां कुर्वणाः प्रत्युत तामसाः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -406,3 +710,36 @@ Those of the quality of goodness worship the gods; those of the quality of passi
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P151]] SLOKAM 4  
+यजन्ते सात्त्विका देवान्यक्षरक्षांसि राजसाः।  
+प्रेतान्भूतगणांश्चान्ये यजन्ते तामसा जनाः॥  
+yajante sAttvikA: devAn yaksharakshAmsi rAjasA: ।  
+pretAn bhUtagaNAn ca anye yajante tAmasA: janA: ॥  
+Meaning:  
+
+Those predominantly sAttvik in nature offer sacrifice to the devAs, and the rAjasik to the supernatural beings and monsters. The tAmasic offer sacrifices to the ancestral spirits and ghosts.
+
+Comments: There are divine forces and demonic forces and also monstrous forces in the world and these are represented by devAs, yakshAs, rakshasAs and bhUtAs respectively. Sacrifices are also classified according to the three guNAs. Those which are done for the purpose of welfare of humanity propitiate sAttvik forms of divinity like Indra, varuNa etc. rAjasik are performed for power and wealth and they are directed towards the yakshAs and rAkshasAs, meaning those like kALi in her fierce form and the powers thus acquired are used to oppress others. The tAmasik are those which are like the abhicAra homAs, done for the destruction of others. They invoke evil forces of destruction. Even in the modern sense of the term, the yaj~na is any offering made by way of one's activities. Whatever the sAttvik people do is for the welfare of the world and the vibrations sent out by them attract similar vibrations in the universe and the acts gather strength and results in the welfare of all. On the other hand the vibrations sent out by the rAjasik attract similarand they become more passionate and powerful and tend to dominate the world. The tAmasika vibrations recoil on the one who sendseven though it causes some [[P152]] damage only to those who lack faith and are weak in mind. It cannot affect strong minded and those who believe in the divine protection and hence boomerangs on the one who sent it.
+
+KrshNa further explains the reason why the vast majority of people are attracted towards rAjasik and tAmasik only.
+
+[[P153]] SLOKAMS 5 & 6  
+अशास्त्रविहितं घोरं तप्यन्ते ये तपो जनाः।  
+दम्भाहङ्कारसंयुक्ताः कामरागबलान्विताः॥ ५॥  
+कर्षयन्तः शरीरस्थं भूतग्राममचेतसः।  
+मां चैवान्तः शरीरस्थं तान्विद्ध्यासुरनिश्चयान्॥ ६॥  
+asAstra vihitam ghoram tapyante ye tapo janA: ।  
+dambha ahankAra samyuktA: kAma rAga bala anvita: ॥5॥  
+karshayanta: SarIrastham bhUtagrAmam: ।  
+mAm ca eva anta: SarIrastham tAn viddhi Asura niScayAn ॥ 6 ॥  
+Meaning:  
+
+Those who follow the austerities not sanctioned by the SAstrA because of their vanity, ego and influenced by passion and power torment the elements in their bodies in a mindless manner, and Me also who is inside the body. Know them to be of Asurik resolve.
+
+Comments: Those who are moved by greed and desire and hungering for power resort to rAjasik rituals to attain these. They torment their bodies and thus persecute the Lord also who is inside them. This kind of people include asurAs such as HirNayakaSipu, RaavaNa etc. In modern days those who perform rituals for fame and power also come under this category. Those that perform abhicAra homAs propitiating the spirits come under tAmasik kind.
+
+Next KrshNa classifies the food also in to three kinds which are liked by sAttvik, rAjasik and tAmasik people and induces similar tendencies.
+</details>

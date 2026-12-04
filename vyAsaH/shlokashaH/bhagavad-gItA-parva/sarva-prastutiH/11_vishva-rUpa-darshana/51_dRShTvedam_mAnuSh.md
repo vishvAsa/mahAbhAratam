@@ -18,10 +18,12 @@ title = "51 दृष्ट्वेदम् मानुषम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अर्जुन उवाच  
 दृष्ट्वेदं मानुषं रूपं तवसौम्यं जनार्दन।  
 इदानीमस्मि संवृत्तः सचेताः प्रकृतिं गतः॥11.51॥
+</details>
 </details>
 
 </div>
@@ -29,24 +31,152 @@ title = "51 दृष्ट्वेदम् मानुषम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.51॥ अर्जुन उवाच -- अनवधिकातिशयसौन्दर्यसौकुमार्यलावण्यादियुक्तं तव एव असाधारणं मनुष्यत्वसंस्थानसंस्थितम् अति**सौम्यम् इदं तव रूपं दृष्ट्वा सचेताः संवृत्तो ऽस्मि; प्रकृतिं गतः** च।
-</details>
+॥11.51॥ अर्जुन उवाच -- अनवधिकातिशय-सौन्दर्य-सौकुमार्य-लावण्यादि-युक्तं तवैवासाधारणं मनुष्यत्व-संस्थान-संस्थितम् अति-**सौम्यम् इदं तव रूपं दृष्ट्वा सचेताः संवृत्तो ऽस्मि; प्रकृतिं गतश्** च।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.51॥ मानुषं रूपम् इत्यस्य कर्मजन्यप्राकृतरूपपरत्वभ्रमव्युदासायेदंशब्दाभिप्रेतं वदंस्तद्व्याचष्टेअनवधिकातिशयसौन्दर्येत्यादिना।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.51 Arjuna said Having beheld this pleasing and unie form of Yours, human in configuration, endowed with grace, tenderness, beauty etc., the excellence of which is infinite, I have now become composed, and I am restored to my normal nature.
+Arjuna said Having beheld this pleasing and unie form of Yours, human in configuration, endowed with grace, tenderness, beauty etc., the excellence of which is infinite, I have now become composed, and I am restored to my normal nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**मानुषं रूपम्** इत्य् अस्य कर्म-जन्य-प्राकृत-रूप-परत्व-भ्रम-व्युदासायेदं-शब्दाभिप्रेतं वदंस् तद् व्याचष्टे -- **अनवधिकातिशय-सौन्दर्येत्यादिना**।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Seeing this, Thy pleasing human Form, Janārdana!footnote{The 128th name of God; vide Sahasra-nāma-bhāshya.} I am now serene and restored to my normal self'.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P81]] Sloka 11.51
+
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+दृष्ट्वेदं  
+दृष्ट्वेदं मानुषं  
+मानुषं  
+मानुषं रूपं  
+रूपं  
+रूपं तव  
+तव  
+तव सौम्यं  
+सौम्यं  
+सौम्यं जनार्दन  
+जनार्दन  
+जनार्दन ।  
+इदानीमस्मि  
+इदानीमस्मि संवृत्तः  
+संवृत्तः  
+संवृत्तः सचेताः  
+सचेताः  
+सचेताः प्रकृति  
+प्रकृति  
+प्रकृति गतः  
+गतः  
+गतः ।।।।।।।। 51 ॥  
+51 ॥  
+जनार्दन Hey Janardana, तव सौम्यम् इदं your this pleasant मानुषं रूपं दृष्ट्वा human form, having seen  
+this, इदानीं now सचेता: becoming calm minded संवृत्त: feeling alive प्रकृतिङ्गत: अस्मि I have become  
+
+peaceful.
+
+अनवधिकातिशय  
+अनवधिकातिशय सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य सौकुमार्य  
+सौकुमार्य  
+सौकुमार्य ला  
+ला  
+लावण्यादियुक्तं  
+वण्यादियुक्तं  
+वण्यादियुक्तं तवैव  
+तवैव  
+तवैव असाधारणं  
+असाधारणं  
+असाधारणं मनुष्यत्वसंस्थान  
+मनुष्यत्वसंस्थान  
+मनुष्यत्वसंस्थान-संस्थितम्  
+संस्थितम्  
+संस्थितम् अतिसौम्यम्  
+अतिसौम्यम्  
+अतिसौम्यम् इदं  
+इदं  
+इदं तव  
+तव  
+तव रूपं  
+रूपं  
+दृष्ट्वा  
+दृष्ट्वा इदानीं  
+इदानीं  
+इदानीं सचेताः  
+सचेताः  
+सचेताः संवृत्तः  
+संवृत्तः  
+संवृत्तः अस्मि  
+अस्मि  
+अस्मि, , , , प्रकृति  
+प्रकृति  
+प्रकृति गतः  
+गतः  
+गतः च ।  
+अनवधिकातिशय  
+अनवधिकातिशय सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य सौकुमार्य  
+सौकुमार्य  
+सौकुमार्य लावण्यादियुक्तं  
+लावण्यादियुक्तं  
+लावण्यादियुक्तं तवैव  
+तवैव  
+तवैव असाधारणं  
+असाधारणं  
+असाधारणं – Your own unique form associated with  
+
+Your own unique form associated with unlimited beauty, tenderness, grandeur and others,
+
+मनुष्यत्वसंस्थान  
+मनुष्यत्वसंस्थान-संस्थितम्  
+संस्थितम्  
+संस्थितम् अतिसौम्यम्  
+अतिसौम्यम्  
+अतिसौम्यम् इदं  
+इदं  
+इदं तव  
+तव  
+तव रूपं  
+रूपं  
+रूपं दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा इदानीं  
+इदानीं  
+इदानीं सचेताः  
+सचेताः  
+सचेताः संवृत्तः  
+संवृत्तः  
+संवृत्तः अस्मि  
+अस्मि  
+अस्मि, , , , प्रकृति  
+प्रकृति  
+प्रकृति गतः  
+गतः  
+गतः च – present in  
+
+present in the form a human class, extremely pleasant, havi the form a human class, extremely pleasant, having seen such form of yours now, I feel alive ng seen such form of yours now, I feel alive with a peaceful mind. I have also got back to my original state of normalcy. Page 81 of 89
+
+[[P82]] मानुषं रूपम् – In order to indicate that this form which is like that of a human is not the material  
+form got out of Karma, the unique attributes such as अनवधिकातिशय सौन्दर्य etc are told in the  
+
+bhashya.
+
+Another commentator of this sloka says - इदं परमपदप्राप्तिकारणम्.
 </details>
 </details>
 
@@ -55,6 +185,13 @@ title = "51 दृष्ट्वेदम् मानुषम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.51॥ --,**दृष्ट्वा इदं मानुषं रूपं** मत्सखं प्रसन्नं **तव सौम्यं जनार्दन; इदानीम्;** अधुना **अस्मि संवृत्तः** संजातः। किम् **सचेताः** प्रसन्नचित्तः **प्रकृतिं** स्वभावं **गतश्च** अस्मि॥**श्रीभगवानुवाच
+--,**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.51॥ --,**दृष्ट्वा इदं मानुषं रूपं** मत्सखं प्रसन्नं **तव सौम्यं जनार्दन; इदानीम्;** अधुना **अस्मि संवृत्तः** संजातः। किम् **सचेताः** प्रसन्नचित्तः **प्रकृतिं** स्वभावं **गतश्च** अस्मि॥**श्रीभगवानुवाच
@@ -87,29 +224,34 @@ mind; and gatah, restored; prakrtim, to my own nature.
 <details><summary>नीलकण्ठः</summary>
 
 ॥11.51॥ ततो निर्भयः सन्नर्जुन उवाच -- **दृष्ट्वेति।** सचेता अव्याकुलः।
-प्रकृतिं गतः स्वास्थ्यं प्राप्तः। संवृत्तो जातोऽस्मि।
+प्रकृतिं गतः स्वास्थ्यं प्राप्तः।  
+संवृत्तो जातो ऽस्मि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.51॥ स्वभिलषितं रुपं दृष्ट्वार्जुन उवाच। दृष्ट्वेदं प्रत्यक्षं
+॥11.51॥ स्वभिलषितं रुपं दृष्ट्वार्जुन उवाच।  
+दृष्ट्वेदं प्रत्यक्षं
 मानुषं नराकारं मत्सखं सौभ्यं प्रसन्नं तव रुपं इदानीं सचेताः प्रसन्नमनाः
-प्रकृतिं स्वभावं गतः प्राप्तः संवृत्तः संजातोऽस्मि। जनार्दनेति संबोधयन्
-जनानसुरानर्दयति पीडयतीति जनार्दनस्तद्दर्शनजन्यं भियमिदानीं
-सौम्यरुपदर्शनेन निवृत्तामिति सूचयति।
+प्रकृतिं स्वभावं गतः प्राप्तः संवृत्तः संजातो ऽस्मि।  
+जनार्दनेति संबोधयन्
+जनान-सुरानर्दयति पीडयतीति जनार्दनस्तद्-दर्शन-जन्यं भियमिदानीं
+सौम्यरुपदर्शनेन निवृत्ताम् इति सूचयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.51॥ ततो निर्भयः सन् अर्जुन उवाच -- दृष्ट्वेति। इदानीं सचेताः
-भयकृतव्यामोहाभावेनाव्याकुलचित्तः संवृत्तोऽस्मि। तथा प्रकृतिं
-भयकृतव्यथाराहित्येन स्वास्थ्यं गतोस्मि स्पष्टमन्यत्।
+॥11.51॥ ततो निर्भयः सन् अर्जुन उवाच -- दृष्ट्वेति।  
+इदानीं सचेताः
+भय-कृत-व्यामोहाभावेनाव्याकुल-चित्तः संवृत्तो ऽस्मि।  
+तथा प्रकृतिं
+भय-कृतव्यथा-राहित्येन स्वास्थ्यं गतोस्मि स्पष्टम् अन्यत्।
 </details>
-
 
 <details><summary>रामरायः - ५१</summary>
 
-दृष्ट्वेति। हे जनार्दन ! इदानीं तव सौम्यं मानुषमिदं रूपं दृष्ट्वा सचेताः प्रकृतिं गतः संवृत्तोऽस्मि॥५१॥
+दृष्ट्वेति।  
+हे जनार्दन ! इदानीं तव सौम्यं मानुषम् इदं रूपं दृष्ट्वा सचेताः प्रकृतिं गतः संवृत्तो ऽस्मि॥५१॥
 
 [[५४९]]
 </details>
@@ -121,14 +263,19 @@ Arjuna said: Having seen this Thy gentle human form, O Janârdana, now I have gr
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-दृष्ट्वेति । सौम्यं शान्तं तवेदं रूपं दृष्ट्वेदानीं विकृतिं भयकम्पादिलक्षणां त्यक्त्वा प्रकृतिं स्वभावं गतोऽस्मि । सचेताः स्वस्थचित्तः संवृत्तो जातोऽस्मीत्यर्थः ।  
+दृष्ट्वेति ।  
+सौम्यं शान्तं त वेदं रूपं दृष्ट्वेदानीं विकृतिं भयकम्पादि-लक्षणां त्यक्त्वा प्रकृतिं स्वभावं गतो ऽस्मि ।  
+सचेताः स्वस्थ-चित्तः संवृत्तो जातो ऽस्मीत्यर्थः ।  
 प्रशान्तमर्जुनं दृष्ट्वा प्रह्लादयितुं श्रीभगवानुवाच—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-दृष्ट्वेति । हे जनार्दन ! तवेदं मत्सखत्वेन प्रसिद्धं सौम्यं मानुषं रूपं दृष्ट्वा ऽहं सचेताः प्रसन्नचित्तो भूत्वेदानीं संवृत्तः संजातस्मृतिः सन् प्रकृतिं स्वस्थचित्ततां गतो ऽस्मि ।  
-सर्वजनोपासनाहं स्वकं विश्वरूपं स्तुवन् श्रीभगवानुवाच—
+दृष्ट्वेति ।  
+हे जनार्दन ! त वेदं मत्-सखत्वेन प्रसिद्धं सौम्यं मानुषं रूपं दृष्ट्वा  
+ऽहं सचेताः प्रसन्न-चित्तो भूत्वेदानीं संवृत्तः संजात-स्मृतिः सन् प्रकृतिं स्वस्थ-चित्ततां गतो ऽस्मि ।  
+सर्व-जनोपासनाहं स्वकं विश्वरूपं स्तुवन् श्रीभगवानुवाच—
+</details>
 </details>
 </details>
 
@@ -311,3 +458,19 @@ O Ganardana! seeing this mild, human form of yours, I am new in my right mind, a
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P281]] SLOKAM 51  
+अर्जुन उवाच  
+दृष्ट्वेदं मानुषं रूपं तव सौम्यं जनार्दन।  
+इदानीमस्मि संवृत्तः सचेताः प्रकृतिं गतः॥  
+
+arjuna uvAca
+
+drshTva idam mAnusham rUpam tava saumyam janArdana ।  
+idAnIm asmi samvrtta: sacetA: prakrtim gata: ॥  
+Meaning:  
+
+Arjuna said – Having seen this pleasing human form of Yours, I have now become composed and am restored to my normal self.
+</details>

@@ -16,9 +16,11 @@ title = "14 असौ मया"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/14_asau_mayA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 असौ मया हतः शत्रुर्हनिष्ये चापरानपि।  
 ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी॥16.14॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,441 @@ title = "14 असौ मया"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/14_asau_mayA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥16.14॥**असौ मया** बलवता **हतः शत्रुः।** **अपरान् अपि** शत्रून् अहं शूरो धीरः **च हनिष्ये।** किमत्र मन्दधीभिर् दुर्बलैः परिकल्पितेन अदृष्टादिपरिकरेणतथा च **ईश्वरः** **अहं** स्वाधीनो ऽहम् अन्येषां च अहम् एव नियन्ता। **अहं भोगी** स्वत एव अहं भोगी; न अदृष्टादिभिः। **सिद्धो ऽहम्** -- स्वतः सिद्धो ऽहं न कस्माच्चिद् अदृष्टादेः। तथा स्वत एव **बलवान्** स्वत एव **सुखी।**
+॥16.14॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥16.14॥ एवम् इष्ट-प्राप्ताव् अभिप्राय उक्तः; अथानिष्ट-निवृत्ताव् उच्यते -- **असौ मयेति**।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**असौ मया** बलवता **हतः शत्रुः**।  
 
-॥16.14॥ एवमिष्टप्राप्तावभिप्राय उक्तः अथानिष्टनिवृत्तौ उच्यते -- असौ मयेति। अत्रमया इत्यादेः शत्रुहननोपयुक्तगुणवत्ताभिमानगर्भतामाह -- बलवतेति। शूरः व्याघ्रादिवत्परबलं तृणीकृत्य निर्भयप्रवेशशीलः;शूरं भीरुं कविं जडम् इति शूरस्य भीरुप्रतियोगिकत्वेन पाठात्। वीरोऽत्र पराक्रमे ग्लान्यादिविकाररहितः। प्रेक्षावदनन्तपुरुषप्रवृत्तिविषयादृष्टानादरेण स्वसामर्थ्यमात्रावलम्बने को हेतुः इत्यत्राऽऽहकिमत्रेति। मन्दधीभिरिति -- अयमभिप्रायः -- अर्थादिग्रहणलुब्धैः निगूढाभिप्रायैर्ग्रन्थैः प्रतारिता दानयज्ञादिषु प्रवृत्ताः सिद्धमप्यर्थं परित्यज्य कृपणा भवन्ति -- इति। दुर्बलैरिति -- प्रबलो हि न प्रतारयितुं शक्यते;न साम रक्षस्सु गुणाय कल्पते न दानमर्थोपहितेषु युज्यते। न भेदसाध्या बलदर्पिता जनाः पराक्रमस्त्वेष ममेति रोचते \[वा.रा.5।41।3\] इति न्यायादिति भावः। परिकल्पितेनेति -- न तु लोकायतशब्दविवक्षितप्रत्यक्षान्वयव्यतिरेकरूपप्रमाणसिद्धेनेत्यर्थः। एवमिष्टप्राप्त्यनिष्टपरिहारयोः स्वसामर्थ्यमात्राधीनत्वभ्रम उक्तः अतः स्वसामर्थ्यादावपि कारणभूतादृष्टादिनैरपेक्ष्यभ्रम उच्यतेईश्वरोऽहम् इत्यादिनेत्याह -- तथा चेति। सर्वेश्वरवदीशितव्यत्वाभावोऽप्यत्रेश्वरशब्देन विवक्षित इत्याह -- स्वाधीनोऽहमिति। स्वव्यतिरिक्तसमस्तनियन्तृत्वाभिमानोऽप्यत्राभिप्रेत इत्याह -- अन्येषां चेति। तवांसकूटे भूमण्डलम्; त्वं हि सर्वेषां नियन्ता इत्युक्ते तथाविधत्वाभिधानादेव हि तथाविधानां प्रीत्यादिसम्भवः। पूर्वापरानुगुण्यात्भोगी इति भोगसामर्थ्यपरं तत्राहं चेत् -- न धर्मस्वभावादेवम्भूत इत्यहंशब्दाभिप्रायमाह -- स्वत एवेति। सिद्धः ज्ञानाद्यतिशयसम्पन्न इत्यर्थः। सिद्धसमीहित इति वा। सुखीति -- पुत्रजन्मादिसुखयोगीत्यर्थः। भोगिसुखशब्दयोर्हेतुफलविवक्षया वा पौनरुक्त्यपरिहारः। एषामीश्वरत्वादीनामभिजनान्तानां भुक्तशिष्टकर्ममूलत्वं प्रागेव श्रुतिस्मृतिभिरुपपादितम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-16.14 This enemy has been slain by me, powerful as I am. I shall slay other enemies also - I who am heoric and valiant. What is the use of the conception of destiny, which is only an imagination of weak people of little understanding; Similarly: I am 'the lord,' viz., I am independent, and I am also the ruler of others. I am the 'enjoyer,' viz., I am the enjoyer through my own powers, and not through good fortune etc. I am 'successful,' viz., I am successful by myself and not through any destiny etc. Likewise, I am strong and happy by myself.
+This enemy has been slain by me, powerful as I am.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र **मया** इत्यादेः शत्रु-हननोपयुक्त-गुणवत्ताभिमान-गर्भताम् आह -- **बलवतेति**।
+</details>
+</details>
+
+**अपरान् अपि** शत्रून् अहं शूरो धीरश् **च हनिष्ये**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I shall slay other enemies also - I who am heoric and valiant.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**शूरः** व्याघ्रादिवत् पर-बलं तृणीकृत्य निर्भय-प्रवेश-शीलः; "शूरं भीरुं कविं जडम्" इति शूरस्य भीरु-प्रतियोगिकत्वेन पाठात्।  
+वीरो ऽत्र पराक्रमे ग्लान्यादि-विकार-रहितः।
+</details>
+</details>
+
+किम् अत्र मन्द-धीभिर् दुर्बलैः परिकल्पितेनादृष्टादि-परिकरेण।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+What is the use of the conception of destiny, which is only an imagination of weak people of little understanding;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रेक्षावद्-अनन्त-पुरुष-प्रवृत्ति-विषयादृष्टानादरेण स्व-सामर्थ्य-मात्रावलम्बने को हेतुः इत्य् अत्राऽऽह -- **किम् अत्रेति**।  
+**मन्द-धीभिर्** इति -- अयम् अभिप्रायः -- अर्थादि-ग्रहण-लुब्धैर् निगूढाभिप्रायैर् ग्रन्थैः प्रतारिता दान-यज्ञादिषु प्रवृत्ताः सिद्धम् अप्य् अर्थं परित्यज्य कृपणा भवन्ति -- इति।  
+**दुर्बलैर्** इति -- प्रबलो हि न प्रतारयितुं शक्यते;  
+
+> न साम रक्षस्सु गुणाय कल्पते न दानम् अर्थोपहितेषु युज्यते।  
+> न भेद-साध्या बल-दर्पिता जनाः पराक्रमस् त्व् एष ममेति रोचते \[वा.रा.5।41।3\]  
+
+इति न्यायाद् इति भावः।  
+**परिकल्पितेनेति** -- न तु लोकायत-शब्द-विवक्षित-प्रत्यक्षान्वय-व्यतिरेक-रूप-प्रमाण-सिद्धेनेत्य् अर्थः।
+</details>
+</details>
+
+तथा च -- **ईश्वरो ऽहं** स्वाधीनो ऽहम्, अन्येषां चाहम् एव नियन्ता।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Similarly: I am 'the lord,' viz., I am independent, and I am also the ruler of others.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एवम् इष्ट-प्राप्त्य्-अनिष्ट-परिहारयोः स्व-सामर्थ्य-मात्राधीनत्व-भ्रम उक्तः;  
+अतः स्व-सामर्थ्यादाव् अपि कारण-भूतादृष्टादि-नैरपेक्ष्य-भ्रम उच्यते -- **ईश्वरो ऽहम्** इत्यादिनेत्य् आह -- **तथा चेति**।  
+सर्वेश्वरवद् ईशितव्यत्वाभावो ऽप्य् अत्रेश्वर-शब्देन विवक्षित इत्याह -- **स्वाधीनो ऽहम्** इति।  
+स्व-व्यतिरिक्त-समस्त-नियन्तृत्वाभिमानो ऽप्य् अत्राभिप्रेत इत्याह -- **अन्येषां चेति**।  
+"तवांस-कूटे भू-मण्डलम्; त्वं हि सर्वेषां नियन्ता" इत्य् उक्ते तथा-विधत्वाभिधानाद् एव हि तथा-विधानां प्रीत्यादि-सम्भवः।
+</details>
+</details>
+
+**अहं भोगी** स्वत एवाहं भोगी; नादृष्टादिभिः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I am the 'enjoyer,' viz., I am the enjoyer through my own powers, and not through good fortune etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पूर्वापरानुगुण्याद् **भोगी** इति भोग-सामर्थ्य-परं;  
+तत्राहं चेत् -- न धर्म-स्वभावाद् एवम्-भूत इत्य् अहं-शब्दाभिप्रायम् आह -- **स्वत एवेति**।
+</details>
+</details>
+
+**सिद्धो ऽहम्** -- स्वतः सिद्धो ऽहं न कस्माच्चिद् अदृष्टादेः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I am 'successful,' viz., I am successful by myself and not through any destiny etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सिद्धः** ज्ञानाद्य्-अतिशय-सम्पन्न इत्य् अर्थः। सिद्ध-समीहित इति वा।
+</details>
+</details>
+
+तथा स्वत एव **बलवान्**, स्वत एव **सुखी**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Likewise, I am strong and happy by myself.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सुखीति** -- पुत्र-जन्मादि-सुख-योगीत्य् अर्थः।  
+भोगि-सुख-शब्दयोर् हेतु-फल-विवक्षया वा पौनरुक्त्य-परिहारः।  
+एषाम् ईश्वरत्वादीनाम् अभिजनान्तानां भुक्त-शिष्ट-कर्म-मूलत्वं प्राग् एव श्रुति-स्मृतिभिर् उपपादितम्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 (Say they): 'By me has this foe been slain; and others too I am going to slay. I am Lord, I am the enjoyer, I am self-existent, I am powerful and happy.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P30]] 16.14
+
+असौ  
+असौ मया  
+मया  
+मया हतः  
+हतः  
+हतः शत्रुर्हनिष्ये  
+शत्रुर्हनिष्ये  
+शत्रुर्हनिष्ये चापरानपि  
+चापरानपि  
+चापरानपि ।  
+असौ शत्रु: This enemy of mine मया हत: was killed by me who is powerful. अपरान् अपि हनिष्ये I will  
+
+only kill others also being all powerful.
+
+असौ  
+असौ मया  
+मया  
+मया बलवता  
+बलवता  
+बलवता हतः  
+हतः  
+हतः शत्रुः  
+शत्रुः  
+शत्रुः । अपरात्  
+अपरात्  
+अपरात् अपि  
+अपि  
+अपि शत्रून्  
+शत्रून्  
+शत्रून् अहं  
+अहं  
+अहं शूरो  
+शूरो  
+शूरो वीरश्च  
+वीरश्च  
+हनिष्ये  
+हनिष्ये  
+हनिष्ये । किमत्र  
+किमत्र  
+किमत्र मन्दधीभिः  
+मन्दधीभिः  
+मन्दधीभिः दुर्बलैः  
+दुर्बलैः  
+दुर्बलैः परिकल्पितेन  
+परिकल्पितेन  
+अदृ  
+अदृष्टष्टष्टष्टपरिकरेण  
+परिकरेण  
+परिकरेण?  
+
+?
+
+असौ  
+असौ मया  
+मया  
+मया बलवता  
+बलवता  
+बलवता हतः  
+हतः  
+हतः शत्रुः  
+शत्रुः  
+शत्रुः – This enemy also was killed by me only who is p  
+
+This enemy also was killed by me only who is p This enemy also was killed by me only who is powerful.
+
+owerful.
+
+अपरात्  
+अपरात् अपि  
+अपि  
+अपि शत्रून्  
+शत्रून्  
+शत्रून् अहं  
+अहं  
+अहं शूरो  
+शूरो  
+शूरो वीरश्च  
+वीरश्च  
+हनिष्ये  
+हनिष्ये  
+हनिष्ये – Being val  
+
+Being val Being valiant and powerful I will only kill other enemies ant and powerful I will only kill other enemies also.
+
+किमत्र  
+किमत्र मन्दधीभिः  
+मन्दधीभिः  
+मन्दधीभिः दुर्बलैः  
+दुर्बलैः  
+दुर्बलैः परिकल्पितेन  
+परिकल्पितेन  
+परिकल्पितेन अदृष्टपरिकरेण  
+अदृष्टपरिकरेण  
+अदृष्टपरिकरेण?  
+
+?
+
+? – Of what use is adrushta to me, which only the Of what use is adrushta to me, which only the weak and dull minded ones resort to.
+
+Page 30 of 52
+
+[[P31]] मया – These words indicate their arrogance with respect to killing enemies etc. They say they do  
+
+not need any other help and being powerful, they can kill their enemies solely by their own
+
+capability. One who is a शूर or valiant would break into the army of enemies just as a tiger  
+
+attacks its opponents without fear.
+
+मन्दधीभि: दुर्बलै: - The asuras say of others who follow yajna, daana etc – that they are following  
+
+something told in some text which teaches with hidden meanings and following them, they give up what is readily available. They say that powerful ones cannot be cheated by such teachings. Such is their audacity says Bhagavan.
+
+परिकल्पितेन – Imagined means the dull minded ones do not follow what is established by  
+
+chaarvaakaas – that pratyaksha is the only pramaana they say. Instead the dull minded ones follow shastra which has hidden meanings and get cheated.
+
+Why Bhagavan Krishna is teaching these qualities in so much detail is for all to understand the ways of asuras so that we don’t become like that.
+
+तथा  
+तथा च  
+
+In the same way,
+
+After telling that the asuras (means those who do not follow shastra) say इष्टप्राप्ति and  
+अनिष्टनिवारण is under their own control now it is going to be told that the asuras say that their  
+
+capability does not need any support from adrushta and such things.
+
+ईश्वरोऽहमहं  
+ईश्वरोऽहमहं भोगी  
+भोगी  
+भोगी सिद्धोऽहं  
+सिद्धोऽहं  
+सिद्धोऽहं बलवान्सुखी  
+बलवान्सुखी  
+बलवान्सुखी ।।।।।।।। 14 ॥  
+14 ॥  
+अहम् ईश्वर: I am my own Lord and am independent, अहं भोगी I am only the enjoyer. अहं सिद्ध: I have  
+attained my benefits without any one else’s help. बलवान् सुखी I am powerful and am happy by  
+
+myself.
+
+ईश्वरः  
+ईश्वरः अहं  
+अहं  
+अहं - स्वाधीनःस्  
+वाधीनःस्  
+वाधीनः अहम्  
+अहम्  
+अहम्, अन्येषां  
+अन्येषां  
+अन्येषां च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव नियन्ता  
+नियन्ता  
+नियन्ता । अहं  
+अहं  
+अहं भोगी  
+भोगी  
+भोगी - स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव अहं  
+अहं  
+अहं भोगी  
+भोगी  
+भोगी, , , , न अदृष्टादिभिः  
+अदृष्टादिभिः  
+अदृष्टादिभिः । सिद्धः  
+सिद्धः  
+अहम्  
+अहम् - स्वतःस्  
+वतःस्  
+वतः सिद्ध  
+सिद्ध  
+सिद्ध: : : : अहम्  
+अहम्  
+अहम्, न कस्माच्चिद्  
+कस्माच्चिद्  
+कस्माच्चिद् अदृष्टादेः  
+अदृष्टादेः  
+अदृष्टादेः । तथा  
+तथा  
+तथा स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव बल  
+बल  
+बलवा  
+वा  
+वान्न्न्न्, स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव सुखी  
+सुखी  
+सुखी ।  
+
+Page 31 of 52
+
+[[P32]] ईश्वरः  
+ईश्वरः अहं  
+अहं  
+अहं - स्वाधीनःस्  
+वाधीनःस्  
+वाधीनः अहम्  
+अहम्  
+अहम्, अन्येषां  
+अन्येषां  
+अन्येषां च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव नियन्ता  
+नियन्ता  
+नियन्ता – Bhashyakarar explains the full meaning of  
+
+Bhashyakarar explains the full meaning of these. I am the Lord means I have everything under my control. Not only that, I am only the controller of others also.
+
+अहं  
+अहं भोगी  
+भोगी  
+भोगी - स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव अहं  
+अहं  
+अहं भोगी  
+भोगी  
+भोगी, , , , न अदृष्टादिभिः  
+अदृष्टादिभिः  
+अदृष्टादिभिः – I am an enjoyer purely by my ow  
+
+I am an enjoyer purely by my ow I am an enjoyer purely by my own efforts and not by n efforts and not by any adrushta and other things.
+
+सिद्धः  
+सिद्धः अहम्  
+अहम्  
+अहम् - स्वतःस्  
+वतःस्  
+वतः सिद्ध  
+सिद्ध  
+सिद्ध: : : : अहम्  
+अहम्  
+अहम्, न कस्माच्चिद्  
+कस्माच्चिद्  
+कस्माच्चिद् अदृष्टादेः  
+अदृष्टादेः  
+अदृष्टादेः – I am  
+
+I am I am a a a a succe succe success ss ss because of ecause of ecause of myself and not myself and not because of adrushta and others.
+
+तथा  
+तथा स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव बलवान्  
+बलवान्  
+बलवान्, स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव सुखी  
+सुखी  
+सुखी – In the same way, I am strong and all powerful  
+
+In the same way, I am strong and all powerful In the same way, I am strong and all powerful by myself and by myself and am happy my myself.
+
+ईश्वरः अहं - स्वाधीनः अहम्, अन्येषां च अहम् एव नियन्ता – The word स्वाधीन implies that just as they do  
+not accept the existence of Ishvara, they do not accept ईशितव्य  
+
+also. They have the arrogance to think that they only control others also. The meaning is that if we tell them that ‘you are only controlling everything’ they feel very happy.
+
+अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः – Bhogee means भोगसामर्थ्य - capability to experience. अहं  
+भोगी means by myself and not due to the nature of dharma.  
+सिद्धः अहम् - स्वतः सिद्ध: अहम्, न कस्माच्चिद् अदृष्टादेः – सिद्ध: means ज्ञानाद्यतिशयसंपन्न: - I have great  
+
+knowledge etc. is the meaning. Or it may mean that I have attained all my desires.
+
+तथा स्वत एव बलवान्, स्वत एव सुखी – Sukhee means one who has happiness associated with पुत्रजन्म  
+
+- birth of child etc. There is no punarukti for bhogi and sukhi because bhogi means capability to
+
+experience and that is the cause and sukhee is the fruit of that. So one is हेतु and the other is  
+फल.  
+Swamy deshika makes a comment here – एषां ईश्वरत्वादीनाम् अभिजनान्तानां भुक्तशिष्टकर्ममूलत्वं प्रागेव  
+श्रुतिस्मृतिभि: उपपादितम् – The shruti and smrutis say that based on karma only one’s birth,  
+parents, education and all these are decided at the time of birth. Shruti says स्थाणुमन्ये अन्य्संयन्ति  
+यथा कर्म यथा श्रुतम् । and so on. But those of aasura svabhaava who do not believe in shastras  
+
+think they have everything under their control etc.
+
+Page 32 of 52
 </details>
 </details>
 
@@ -52,6 +471,17 @@ title = "14 असौ मया"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/14_asau_mayA.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥16.14॥ --,**असौ** देवदत्त-नामा **मया हतः** दुर्जयः **शत्रुः।  
+हनिष्ये च अपरान्** अन्यान् वराकान् **अपि।** किम् एते करिष्यन्ति  
+तपस्विनः सर्वथापि नास्ति मत्तुल्यः।  
+कथम् **ईश्वरः अहम्; अहं भोगी।** सर्व-प्रकारेण च **सिद्धः  
+अहं** संपन्नः पुत्रैः नप्तृभिः; न केवलं मानुषः; **  
+बलवान् सुखी** च अहम् एव अन्ये तु भूमिभारायावितीर्णाः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥16.14॥ --,**असौ** देवदत्तनामा **मया हतः** दुर्जयः **शत्रुः। हनिष्ये च अपरान्** अन्यान् वराकान् **अपि।** किम् एते करिष्यन्ति तपस्विनः सर्वथापि नास्ति मत्तुल्यः। कथम् **ईश्वरः अहम्; अहं भोगी।** सर्वप्रकारेण च **सिद्धः अहं** संपन्नः पुत्रैः नप्तृभिः; न केवलं मानुषः; **बलवान् सुखी** च अहमेव अन्ये तु भूमिभारायावितीर्णाः॥
@@ -90,40 +520,58 @@ be but a burden to the earth!
 
 <details><summary>नीलकण्ठः</summary>
 
-॥16.14॥ क्रोधपरायणत्वं कामपरायणत्वं च पूर्वोत्तराभ्यामर्थाभ्यामाह --
-**असाविति।** ईश्वरः समर्थः सर्वेषां निग्रहे। सिद्धः लब्धाखिलभोगसाधनः।
-बलवान् विषयोपभोगे समर्थः। अतएव सुखी।
+॥16.14॥ क्रोध-परायणत्वं काम-परायणत्वं च पूर्वोत्तराभ्यामर्थाभ्यामाह --
+**असाविति।** ईश्वरः समर्थः सर्वेषां निग्रहे।  
+सिद्धः लब्धाखिल-भोग-साधनः।
+बलवान् विषयोपभोगे समर्थः।  
+अतएव सुखी।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥16.14॥ यथोक्ते मदभिप्राये प्रतिबन्धकः शत्रुरपिन संभवतीत्याह। असौ
-देवदत्तो दुर्जयः शत्रुर्मया हतः हनिष्ये चापरानन्यान्वराकान्। ननु
+॥16.14॥ यथोक्ते मद्-अभिप्राये प्रतिबन्धकः शत्रुर् अपि न संभवतीत्याह।  
+असौ
+देवदत्तो दुर्जयः शत्रुर् मया हतः हनिष्ये चापरानन्यान्वराकान्।  
+ननु
 तपस्विनां सत्त्वे खतं सर्वेषां पराभवे तव सामर्थ्यमित्याशह्क्य किमते
-करिष्यन्ति तपस्विनो यतः सर्वथापि मत्तुल्यो नास्तीत्याह। ईश्वरऽहम्।
-ऐश्वर्यातिरेकमेव प्रकटयति। भोगी सर्वभोगो परकणवानहम्। सिद्धोऽहं
-पुत्रादिभिः संपन्नः। बलवान् न केवलं मानुषबलवान्सुखी चाहमेव।
+करिष्यन्ति तपस्विनो यतः सर्वथापि मत्तुल्यो नास्तीत्याह।  
+ईश्वर ऽहम्।
+ऐश्वर्यातिरेकम् एव प्रकटयति।  
+भोगी सर्व-भोगो परकणवान् अहम्।  
+सिद्धो ऽहं
+पुत्रादिभिः संपन्नः।  
+बलवान् न केवलं मानुष-बलवान् सुखी चाहमेव।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.14॥ एवं लोभं प्रपञ्च्य तदभिप्रायकथनेनैव तेषां क्रोधं प्रपञ्चयति --
-असाविति। असौ देवदत्तनामा मया हतः शत्रुरतिदुर्जयः अत इदानीमनायासेन
-हनिष्ये च हनिष्याम्यपरान्सर्वानपि शत्रून्। न कोऽपि
-मत्सकाशाज्जीविष्यतीत्यपेरर्थः। चकारान्न केवलं हनिष्यामि तान् किंतु तेषां
-दारधनादिकमपि ग्रहीष्यामीत्यभिप्रायः। कुतस्तवैतादृशं सामर्थ्यं
-त्वत्तुल्यानां त्वदधिकानां वा शत्रूणां संभवादित्यत आह -- ईश्वर इति।
-ईश्वरोऽहं न केवलं मानुषो येन मत्तुल्योऽधिको वा कश्चित्स्यात् किमेते
+॥16.14॥ एवं लोभं प्रपञ्च्य तद् अभिप्राय-कथनेनैव तेषां क्रोधं प्रपञ्चयति --
+असाविति।  
+असौ देवदत्त-नामा मया हतः शत्रुर् अतिदुर्जयः अत इदानीमनायासेन
+हनिष्ये च हनिष्याम्य-परान् सर्वान् अपि शत्रून्।  
+न को ऽपि
+मत्-सकाशाज्जीविष्यतीत्यपेरर्थः।  
+चकारान्न केवलं हनिष्यामि तान् किंतु तेषां
+दार-धनादिकम् अपि ग्रहीष्यामीत्य्-अभिप्रायः।  
+कुतस्तवैतादृशं सामर्थ्यं
+त्वत्-तुल्यानां त्वद्-अधिकानां वा शत्रूणां संभवादित्यत आह -- ईश्वर इति।
+ईश्वरो ऽहं न केवलं मानुषो येन मत्तुल्यो ऽधिको वा कश्चित् स्यात् किम् एते
 करिष्यन्ति वराकाः सर्वथा नास्ति मत्तुल्यः
-कश्चिदित्यनेनाभिप्रायेणेश्वरत्वं विवृणोति -- अहमित्यादि। यस्मादहं भोगी
-सर्वैर्भोगोपकरणैरुपेतः; सिद्धोऽहं पुत्रभृत्यादिभिः सहायैः संपन्नः;
-स्वतोऽपि बलवानत्योजस्वी; सुखी सर्वथा निरोगः।
+कश्चिद् इत्यनेनाभिप्रायेणेश्वरत्वं विवृणोति -- अहम् इत्यादि।  
+यस्माद् अहं भोगी
+सर्वैर्भोगोपकरणैर् उपेतः; सिद्धो ऽहं पुत्र-भृत्यादिभिः सहायैः संपन्नः;
+स्वतो ऽपि बल-वानत्योजस्वी; सुखी सर्वथा निरोगः।
 </details>
-
 
 <details><summary>रामरायः - १४</summary>
 
-असाविति। तपस्विनो दीनाः। एते शत्रवः। सिद्धः सम्पन्नः। कैरित्यत आह— पुत्रैरिति। पुत्रैः पौत्रैर्नप्तृभिश्चाहं सिद्धः; मानुषैः मनुष्यैः सिद्धः। पुत्रादिभिः केवलं न, किन्तु बलसुखाभ्यामपि सिद्ध एवेत्याह— बलवान् सुखी चेति॥१४॥
+असाविति।  
+तपस्विनो दीनाः।  
+एते शत्रवः।  
+सिद्धः सम्पन्नः।  
+कैरित्यत आह— पुत्रैर् इति।  
+पुत्रैः पौत्रैर्नप्तृभिश् चाहं सिद्धः; मानुषैः मनुष्यैः सिद्धः।  
+पुत्रादिभिः केवलं न, किन्तु बल-सुखाभ्याम् अपि सिद्ध एवेत्याह— बलवान् सुखी चेति॥१४॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -133,8 +581,13 @@ be but a burden to the earth!
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-असाविति । असौ दुर्जयो देवदत्तनामकः शत्रुर्मया हतः । तथाविधानपरानपि शत्रून् हनिष्ये, कस्यापि मत्त्तुल्यैश्वर्याभावादहमेवेश्वरः, तथा ऽहमेव भोगी स्याम्, अहमेव सिद्धपुरुषः, अतीव बलवानहम्, अतीव सुखीत्यादि मनोरज्यं करोतीत्यर्थः ।  
-सर्वप्रकारैः मत्तुल्यः को ऽपि नास्तीत्यभिमन्यत इत्याह—
+असाविति ।  
+असौ दुर्जयो देवदत्त-नामकः शत्रुर् मया हतः ।  
+तथा-विधानपरानपि शत्रून् हनिष्ये, कस्यापि मत्त्तुल्यैश्वर्याभावाद् अहम् एवेश्वरः,  
+तथा ऽहमेव भोगी स्याम्, अहम् एव सिद्ध-पुरुषः, अतीव बल-वानहम्, अतीव  
+सुखीत्यादि मनोरज्यं करोतीत्यर्थः ।  
+सर्व-प्रकारैः मत्तुल्यः को ऽपि नास्तीत्य्-अभिमन्यत इत्याह—
+</details>
 </details>
 </details>
 
@@ -166,7 +619,7 @@ be but a burden to the earth!
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥16.13 -- 16.16॥ इहमद्येत्यादि अशुचौ इत्यन्तम्। अनेकचित्ता +++(A अनेकचिन्ताः N अनेकचित्तविभ्रान्ताः)+++ इतिनिश्चयाभावात्। अशुचौ निरये; अवीच्यादौ; जन्ममरणसन्ताने च।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -308,3 +761,15 @@ the enjoyer; सिद्धः perfect; अहम् I; भोगी the enjoye
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P134]] SLOKAM 14  
+असौ मया हतः शत्रुर्हनिष्ये चापरानपि।  
+ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी॥  
+asau mayA hata: Satru: hanishye ca aparAn api ।  
+ISvaro aham aham bhogI siddha: aham balavAn sukhI ॥  
+Meaning:  
+
+"I have killed this enemy; I will kill the others also; I am the mighty Lord, the enjoyer; I am well established strong and happy".
+</details>

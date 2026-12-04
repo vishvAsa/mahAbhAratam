@@ -16,9 +16,11 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/05_karma-saMnyAsa-yogaH/10_brahmaNyAdhAya_ka.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।  
 लिप्यते न स पापेन पद्मपत्रमिवाम्भसा॥5.10॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,333 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/10_brahmaNyAdhAya_ka.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥5.10॥ ब्रह्मशब्देन प्रकृतिर् इह उच्यतेमम योनिर्महद्ब्रह्म (गीता 14।3) इति हि वक्ष्यते। इन्द्रियाणां प्रकृतिपरिणामविशेषरूपत्वेन इन्द्रियाकारेण अवस्थितायां प्रकृतौपश्यन् श्रृण्वन् इत्यादिना उक्तप्रकारेण **कर्मण्य् आधाय** फल**सङ्गं त्यक्त्वा**नैव किञ्चित् करोमि इति **यः** कर्माणि **करोति** **स** प्रकृतिसंसृष्टतया वर्तमानो ऽपि प्रकृत्यात्माभिमानरूपेण सम्बन्धहेतुना **पापेन न लिप्यते पद्मपत्रमिवाम्भसा** यथा पद्मपत्रम् अम्भसा संसृष्टम् अपि न लिप्यते तथा न लिप्यते इत्यर्थः।
+॥5.10॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥5.10॥ नन्व् एवं फलाभिसन्धि-पूर्वके ऽपि कर्मणि क्रियमाणे "**नैव किञ्चित् करोमि**" इति भावनया तत्-करणे ऽपि न दोषः स्यात्;  
+यदि च परमार्थतः स्वस्यैव कर्तृत्वं,  
+किं तस्योपाधिकत्वानुसन्धानेन प्रयोजनम्?  
+तथानुसन्धाने ऽपि प्रकृति-संसर्ग एवैनं देहात्म-भ्रमे निमज्जयेद् इति शङ्का निराक्रियते -- **ब्रह्मणी**ति श्लोकेन।  
+
+न तावद् अत्र ब्रह्म-शब्देन जीव उच्यते, तत्-कर्तृत्व-तिरस्कार-प्रकरणत्वात्।  
+नापि परं ब्रह्म, औपाधिकत्व-प्रतिपादन-प्रकरणे तद्-अनपेक्षणाद्,  
+अनन्तरं च "**सर्वकर्माणि मनसा**" \[5।13\] इति श्लोकेन देह-कर्तृत्वाभिसन्धानाभिधानात्।  
+
+अतः पूर्वोक्तस्यार्थस्याकाङ्क्षित-फल-निर्देश-परत्वोपपत्तेर्  
+ब्रह्म-शब्दो ऽत्रेन्द्रियाकार-परिणत-प्रकृति-गोचरः।  
+भवति हि प्रकृति-कार्ये ऽपि ब्रह्म-शब्द-प्रयोगः --
+
+> तस्माद् एतद् ब्रह्म नाम-रूपम् अन्नं जायते \[मुं.उ.1।1।9\]
+
+इति। तद् एतद् अखिलम् अभिप्रेत्याह -- **ब्रह्म-शब्देने**ति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+ब्रह्म-शब्देन प्रकृतिर् इहोच्यते --  
+"मम योनिर् महद् ब्रह्म" (गीता 14।3) इति हि वक्ष्यते।
 
-॥5.10॥ नन्वेवं फलाभिसन्धिपूर्वकेऽपि कर्मणि क्रियमाणेनैव किञ्चित्करोमि इति भावनया तत्करणेऽपि न दोषः स्यात् यदि च परमार्थतः स्वस्यैव कर्तृत्वं किं तस्योपाधिकत्वानुसन्धानेन प्रयोजनं तथानुसन्धानेऽपि प्रकृतिसंसर्ग एवैनं देहात्मभ्रमे निमज्जयेदिति शङ्का निराक्रियतेब्रह्मणि इति श्लोकेन। न तावदत्र ब्रह्मशब्देन जीव उच्यते तत्कर्तृत्वतिरस्कारप्रकरणत्वात्। नापि परं ब्रह्म औपाधिकत्वप्रतिपादनप्रकरणे तदनपेक्षणात् अनन्तरं चसर्वकर्माणि मनसा 5।13़ इति श्लोकेन देहकर्तृत्वाभिसन्धानाभिधानात्। अतः पूर्वोक्तस्यार्थस्य आकाङ्क्षितफलनिर्देशपरत्वोपपत्तेः ब्रह्मशब्दोऽत्रेन्द्रियाकारपरिणतप्रकृतिगोचरः। भवति हि प्रकृतिकार्येऽपि ब्रह्मशब्दप्रयोगः तस्मादेतद्ब्रह्म नामरूपमन्नं जायते मुं.उ.1।1।9 इति। तदेतदखिलमभिप्रेत्याह ब्रह्मशब्देनेति। ब्रह्मशब्दस्य प्रकृतौ प्रयोगं भगवद्गीतायामेवोदाहरति मम योनिरिति। भवतु प्रकृतौ ब्रह्मशब्दः प्रस्तुतस्य किमायातम् इति शङ्कायां पूर्वश्लोकार्थन्यायाभ्यामुपबृंहितं वाक्यार्थमाह इन्द्रियाणामिति। ननु बृहत्त्वगुणात्प्रयोगबलाच्च मूलप्रकृतिर्ब्रह्मशब्देनोच्यतां तत्र दर्शनश्रवणादिकर्तृत्वानुसन्धानमशक्यम् मूलप्रकृतिरूपे तद्धेतुत्वाभावादिति शङ्कानिराकरणायअवस्थितायामित्यन्तमुक्तम्। औपचारिकोऽपि कारणविषयः प्रयोगो द्रव्यैक्यात्कार्यमपि गोचरयेदिति भावः। कर्माणीति बहुवचनं पूर्वोक्तवैविध्यपरमिति प्रदर्शनायोक्तम्पश्यउच्छृण्वन्नित्याद्युक्तप्रकारेणेति। यः करोति इत्यात्मन्येव कर्तृत्वनिर्देशात्तदौपाधिकत्वस्मारणाय पूर्वोक्तमाकृष्टन्नैव किञ्चित्करोमीति। पापशब्दोत्र देहात्मभ्रमविषयःयोऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते। किं तेन न कृतं पापं चोरेणात्मापहारिणा म.भा.1।74।27 इत्यादिषु चात्मान्यथाज्ञानस्य पापत्वं प्रसिद्धम् आत्मनोऽकर्तृत्वानुसन्धानप्रकरणे तन्निवृत्तिरेव वक्तुमुचितेत्यभिप्रायेणप्रकृत्यात्माभिमानरूपेणेत्युक्तम्। बन्धहेतुनेति। तत्र पापलक्षणद्योतनम्। अलौकिकमनिष्टफलासाधारणकारणं हि पापम्। प्रयुक्तश्च पापशब्दोऽनेकेष्वर्थेषु यथा न सुकृतं न दुष्कृतं सर्वे पाप्मानोऽतो निवर्तन्ते छां.उ.8।4।1 इति। ननु पद्मपत्रमम्भसा संस्पृष्टं कथमत्र दृष्टान्तः इत्यत्राह यथेति। न संसर्गमात्रनिषेधायात्र दृष्टान्तः किन्तु यथा पद्मपत्रस्य जन्मस्थित्यादिकंसर्वमम्भस्येव तथापि न तत्कार्यक्लेशादिः तद्वत् प्रकृत्यधीनभोगस्थित्यादेरस्य तत्कार्यदेहात्मभ्रमादिर्न स्यादिति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-5.10 Here the term, Brahman denotes Prakrti. Later on Sri Krsna will say: 'The great Brahman is My womb' (14.3). Since Prakrti abides in the form of senses which are particular off-shoots of Prakrti, he who, as said in the passage beginning with 'Even though he is seeing, hearing ৷৷.' (5.8), understands that all actions proceed from Brahman (Prakrti); renounces all attachment while engaging himself in all actions, reflecting, 'I am doing nothing.' Such a person, though existing in contact with Prakrti, is not contaminated by sin which is the result of the wrong identification of the Atman with Prakrti and is the cause of bondage. Just as a lotus leaf is not wetted by water, actions do not affect or defile a person with sin, if he is free from such identification with the body.
+5.10 Here the term, Brahman denotes Prakrti. Later on Sri Krsna will say: 'The great Brahman is My womb' (14.3).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ब्रह्म-शब्दस्य प्रकृतौ प्रयोगं भगवद्-गीतायाम् एवोदाहरति -- **मम योनिर्** इति।
+</details>
+</details>
+
+इन्द्रियाणां प्रकृति-परिणाम-विशेष-रूपत्वेनेन्द्रियाकारेणावस्थितायां प्रकृतौ  
+"पश्यञ् छृण्वन्न्" इत्यादिनोक्त-प्रकारेण **कर्माण्य् आधाय**  
+फल-**सङ्गं त्यक्त्वा** "नैव किञ्चित् करोमी"ति **यः** कर्माणि **करोति**,
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Since Prakrti abides in the form of senses which are particular off-shoots of Prakrti, he who, as said in the passage beginning with 'Even though he is seeing, hearing ৷৷.' (5.8), understands that all actions proceed from Brahman (Prakrti); renounces all attachment while engaging himself in all actions, reflecting, 'I am doing nothing.'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+भवतु प्रकृतौ ब्रह्म-शब्दः, प्रस्तुतस्य किम् आयातम्?  
+इति शङ्कायां पूर्व-श्लोकार्थ-न्यायाभ्याम् उपबृंहितं वाक्यार्थम् आह -- **इन्द्रियाणाम्** इति।  
+
+ननु बृहत्त्व-गुणात् प्रयोग-बलाच् च मूल-प्रकृतिर् ब्रह्म-शब्देनोच्यतां,  
+तत्र दर्शन-श्रवणादि-कर्तृत्वानुसन्धानम् अशक्यं,  
+मूल-प्रकृति-रूपे तद्-धेतुत्वाभावाद् इति शङ्का-निराकरणाय **अवस्थितायाम्** इत्य् अन्तम् उक्तम्।  
+औपचारिको ऽपि कारण-विषयः प्रयोगो द्रव्यैक्यात् कार्यम् अपि गोचरयेद् इति भावः।  
+
+**कर्माणी**ति बहु-वचनं पूर्वोक्त-वैविध्य-परम् इति प्रदर्शनायोक्तं -- **पश्यञ् छृण्वन्न् इत्याद्य्-उक्त-प्रकारेणे**ति।  
+**यः करोती**त्य् आत्मन्य् एव कर्तृत्व-निर्देशात् तद्-औपाधिकत्व-स्मारणाय पूर्वोक्तम् आकृष्टं -- **नैव किञ्चित् करोमी**ति।
+</details>
+</details>
+
+**स** प्रकृति-संसृष्टतया वर्तमानो ऽपि प्रकृत्यात्माभिमान-रूपेण बन्ध-हेतुना **पापेन न लिप्यते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Such a person, though existing in contact with Prakrti, is not contaminated by sin which is the result of the wrong identification of the Atman with Prakrti and is the cause of bondage.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पाप-शब्दो ऽत्र देहात्म-भ्रम-विषयः --
+
+> यो ऽन्यथा सन्तम् आत्मानम् अन्यथा प्रतिपद्यते।  
+> किं तेन न कृतं पापं चोरेणात्मापहारिणा॥ \[म.भा.1।74।27\]
+
+इत्यादिषु चात्मान्यथा-ज्ञानस्य पापत्वं प्रसिद्धम्।  
+आत्मनो ऽकर्तृत्वानुसन्धान-प्रकरणे तन्-निवृत्तिर् एव वक्तुम् उचितेत्य् अभिप्रायेण **प्रकृत्यात्माभिमान-रूपेणे**त्य् उक्तम्।  
+
+**बन्ध-हेतुने**ति -- तत्र पाप-लक्षण-द्योतनम्।  
+अलौकिकम् अनिष्ट-फलासाधारण-कारणं हि पापम्।  
+प्रयुक्तश् च पाप-शब्दो ऽनेकेष्व् अर्थेषु --  
+यथा "न सुकृतं न दुष्कृतं, सर्वे पाप्मानो ऽतो निवर्तन्ते" \[छां.उ.8।4।1\] इति।
+</details>
+</details>
+
+**पद्म-पत्रम् इवाम्भसा** -- यथा पद्म-पत्रम् अम्भसा संसृष्टम् अपि न लिप्यते, तथा न लिप्यत इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Just as a lotus leaf is not wetted by water, actions do not affect or defile a person with sin, if he is free from such identification with the body.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ननु पद्म-पत्रम् अम्भसा संस्पृष्टं कथमत्र दृष्टान्तः?  
+इत्य् अत्राह -- **यथे**ति।  
+न संसर्ग-मात्र-निषेधायात्र दृष्टान्तः;  
+किन्तु यथा पद्म-पत्रस्य जन्म-स्थित्यादिकं सर्वम् अम्भस्य् एव,  
+तथापि न तत्-कार्य-क्लेशादिः;  
+तद्वत् प्रकृत्यधीन-भोग-स्थित्यादेर् अस्य तत्-कार्य-देहात्म-भ्रमादिर् न स्याद् इति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 Whoso performeth acts, ascribing them to matter (brahma), and abandoning all attachment, is not touched by sin, like unto the lotus-leaf unwetted by water.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P19]] Sloka 5.10
+
+Sloka 5.10 ब्र  
+ह्मण्याधायब्र  
+ह्मण्याधाय कर्माणि  
+कर्माणि  
+कर्माणि सङ्गं  
+सङ्गं  
+सङ्गं त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा करोति  
+करोति  
+करोति यः  
+यः  
+यः ।  
+लिप्यते  
+लिप्यते न स पापेन  
+पापेन  
+पापेन पद्मपत्रमिवाम्भसा  
+पद्मपत्रमिवाम्भसा  
+पद्मपत्रमिवाम्भसा ।।।।।।।। 10 ॥  
+10 ॥  
+य: One who ब्रह्मणि कर्माणि आधाय attributing the karmas or actions to Prakruti or matter, सङ्गं त्यक्त्वा  
+having renounced the desire in fruits of those actions करोति performs the actions स: such a one  
+पद्मपत्रम् अम्भसा इव just as the lotus leaf in the water पापेन न लिप्यते does not get tainted by sins. ब्र  
+ह्मशब्देनब्र  
+ह्मशब्देन प्रकृतिः  
+प्रकृतिः  
+प्रकृतिः इह  
+इह  
+इह उच्यते  
+उच्यते  
+उच्यते, ', ', ', 'मम  
+मम  
+मम योनिर्महद्ब्रह्म  
+योनिर्महद्ब्रह्म  
+योनिर्महद्ब्रह्म' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 14  
+
+14
+
+14।3)  
+
+3)
+
+3) इति  
+इति  
+इति हि  
+हि  
+हि वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते - The word ब्रह्म here means  
+
+prakruti or matter. It will be told later as ‘my cause is matter which is enormous’.
+
+इन्द्रि  
+इन्द्रियाणां  
+याणां  
+याणां प्रकृतिपरिणामविशेषरूपत्वेन  
+प्रकृतिपरिणामविशेषरूपत्वेन  
+प्रकृतिपरिणामविशेषरूपत्वेन इन्द्रियाकारेण  
+इन्द्रियाकारेण  
+इन्द्रियाकारेण अवस्थितायां  
+अवस्थितायां  
+अवस्थितायां प्रकृतौ  
+प्रकृतौ  
+प्रकृतौ 'पश्यन्  
+पश्यन्  
+पश्यन् श्रृण्वन्  
+श्रृण्वन्  
+श्रृण्वन्' ' ' ' इत्यादिना  
+इत्यादिना  
+इत्यादिना उक्तप्रकारेण  
+उक्तप्रकारेण  
+उक्तप्रकारेण कर्म  
+कर्म  
+कर्म ब्र  
+ह्मणिब्र  
+ह्मणि आधाय  
+आधाय  
+आधाय – The senses are all modifications of matter and matter is only existing in all these  
+forms and as told earlier पश्यन्, शृण्वन् etc, one should attribute the karma to matter addressed as  
+
+brahma here.
+
+फलसङ्गं  
+फलसङ्गं त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा 'नैव  
+नैव  
+नैव किंचित्िं  
+कचित्िं  
+कचित् करोमि  
+करोमि  
+करोमि' ' ' ' इति  
+इति  
+इति यः  
+यः  
+यः कर्माणि  
+कर्माणि  
+कर्माणि करोति  
+करोति  
+करोति, स प्रकृतिसंसृष्टतया  
+प्रकृतिसंसृष्टतया  
+प्रकृतिसंसृष्टतया वर्तमानः  
+वर्तमानः  
+वर्तमानः अपि  
+अपि  
+अपि – then having  
+
+given up attachment to fruits and reflecting that ‘I am not doing anything’ and does karmas, such a person even though is present being associated with matter
+
+प्रकृत्यात्माभिमानरूपेण  
+प्रकृत्यात्माभिमानरूपेण बन्धहेतुना  
+बन्धहेतुना  
+बन्धहेतुना पापेन  
+पापेन  
+पापेन न लिप्यते  
+लिप्यते  
+लिप्यते – does not get tainted by the sin which causes one to  
+
+get bound to samsara and which is of the form of thinking prakruti itself is Atman.
+
+पद्मपत्रमिवाम्भसा  
+पद्मपत्रमिवाम्भसा - यथा  
+यथा  
+यथा पद्मपत्रम्  
+पद्मपत्रम्  
+पद्मपत्रम् अम्भसा  
+अम्भसा  
+अम्भसा संसृष्टम्  
+संसृष्टम्  
+संसृष्टम् अपि  
+अपि  
+अपि न लिप्यते  
+लिप्यते  
+लिप्यते, , , , तथा  
+तथा  
+तथा न लिप्यते  
+लिप्यते  
+लिप्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – such a person does  
+
+not get tainted or gets associated with, just as a lotus leaf does not get tainted by water though it is in contact with water. That is the meaning.
+
+Page 19 of 63 [[P20]] A doubt arises here – though with desire for fruits, when one is performing karma, if one performs with the thought ‘I am not doing anything’, it should not be a defect? And, if in reality
+
+an individual Self only has doership, what is the use in thinking that it is due to उपाधि or a  
+
+limiting adjunct? And even if one is reflecting like that, will not mere association with prakruti
+
+itself make one be drowned in देहात्मभ्रमा? These doubts are cleared in this sloka. ब्र  
+ह्मशब्देन प्रकृतिः इह उच्यते, 'मम योनिर्महद्ब्रह्म' (गीता 14।3) इति हि वक्ष्यते – Here the word ब्रह्म does not  
+mean जीवात्मन् because the prakarana is about negation of doership for Jivatman. So attributing  
+
+doership cannot happen. Not even Parabrahman, because the prakarana is also talking about
+
+association with matter due to उपाधि and that does not apply to Paramatman. So brahma  
+
+shabda is taken to mean prakruti which is seen in its modifications of the forms of body, senses etc. The effects of Prakruti are also addressed as Brahma in upanishats. In mundaka upanishat,
+
+‘तस्मादेतद्ब्रह्म नामरूपमन्नं च जायते’ (मु.उ. 1-1-10). The meaning of ब्रह्म is अव्य  
+ाकृत or collectivity of  
+sentients and non-sentient in the unmanifested form. Through that all the भोग्य-भोक्तृरूप seen  
+
+here which has name and form are born. Keeping all these in mind, brahma shabda is interpreted as prakruti here. In Bhagavadgita itself it is used in 14th chapter which is quoted by Bhashyakarar here.
+
+इन्द्रियाणां प्रकृतिपरिणामविशेषरूपत्वेन इन्द्रियाकारेण अवस्थितायां प्रकृतौ – The explanation of the meanings  
+of previous sloka are given here. The word अवस्थितायाम् indicates the prakruti referred here is not  
+मूलप्रकृति but what is existing as modifications in the form of senses etc.  
+'पश्यन् श्रृण्वन्' इत्यादिना उक्तप्रकारेण – The word कर्माणि in mula sloka is in plural and so the varieties of  
+actions told earlier as पश्यन् etc is indicated.  
+कर्म ब्रह्मणि आधाय फलसङ्गं त्यक्त्वा 'नैव किंचित् करोमि' इति यः कर्माणि करोति, स प्रकृतिसंसृष्टतया वर्तमानः अपि –  
+The mula sloka says ‘करोति य:’ – indicating doership to Atman. In order to remind that such  
+doership is due to उपाधि, Bhashya again stresses ‘नैव किञ्चित् करोमि’ इति य: कर्माणि करोति. This  
+
+again stresses that fact that such doership is not in his essential nature. Page 20 of 63
+
+[[P21]] प्रकृत्यात्माभिमानरूपेण बन्धहेतुना पापेन न लिप्यते – The word पाप in लिप्यते न स पापेन – is about the wrong  
+thinking of body itself as the Self – देहात्मभ्रमविषय – that is a big sin. Swamy Deshika quotes from  
+
+Bharata here
+
+योऽन्यथा सन्तमात्मानम् अन्यथा प्रतिपाद्यते । िं  
+क तेन न कृतं पापं चोरेण आत्मापहारिणा ॥ (म.भा.उ. 42-35)  
+
+One who thinks that the Atman who is not existing as body but exists as Jnanakara, subservient to Lord etc thinks as body which is inert, and thinks JivAtman is the Lord, he is independent etc. what sins has he not committed? That means he would be committing all possible sins. Here
+
+the word पाप indicates that kind of sin. अनात्मनि आत्मबुद्धि: अस्वे स्वमिति या मति: (वि.पु). In this  
+
+prakarana this meaning only is most appropriate. Such sins cause one to get bound to samsara.
+
+Swamy Deshika gives the definition of पाप as अलौकिकम् अनिष्टफल-असाधारणकारणम् हि पापम्. In  
+Chandogya and Taittiriya kaathaka also it can be seen – ‘तस्यैवात्मा पदवित्तं विदित्वा । न कर्मणा लिप्यते  
+पापकेन’ and in Chandogya, ‘न सुकृतं न दुष्कृतं सर्वे पाप्मानोऽतो निवर्तन्ते’ (छा. 8-4-1) where it means both  
+
+punya and paapa as both bind one to samsara.
+
+पद्मपत्रमिवाम्भसा - यथा पद्मपत्रम् अम्भसा संसृष्टम् अपि न लिप्यते, तथा न लिप्यते इत्यर्थः – The example given  
+
+of a Lotus leaf is not just for showing the aspect of mere association but a Lotus leaf is born in water, grows in water, lives in water etc. and so everything happens in water itself for it. Even then it does not get tainted by any effects of water. In the same way, the Jivatman who is having enjoyment, existence etc under the influence of Matter does not get tainted by its effects such
+
+as देहात्मभ्रमे and so on. That is the भाव.
 </details>
 </details>
 
@@ -52,6 +363,15 @@ Whoso performeth acts, ascribing them to matter (brahma), and abandoning all att
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/10_brahmaNyAdhAya_ka.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥5.10॥ **ब्रह्मणि** ईश्वरे **आधाय** निक्षिप्य तदर्थं कर्म करोमि इति भृत्य इव स्वाम्य्-अर्थं सर्वाणि **कर्माणि** मोक्षे ऽपि फले **सङ्गं त्यक्त्वा  
+करोति यः** सर्व-कर्माणि **लिप्यते न स पापेन** न संबध्यते **पद्म-पत्रम् इव अम्भसा** उदकेन।  
+केवलं सत्त्व-शुद्धि-मात्रम् एव फलं तस्य कर्मणः स्यात्॥  
+यस्मात्
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥5.10॥ **ब्रह्मणि** ईश्वरे **आधाय** निक्षिप्य तदर्थं कर्म करोमि इति भृत्य इव स्वाम्यर्थं सर्वाणि **कर्माणि** मोक्षेऽपि फले **सङ्गं त्यक्त्वा करोति यः** सर्वकर्माणि **लिप्यते न स पापेन** न संबध्यते **पद्मपत्रमिव अम्भसा** उदकेन। केवलं सत्त्वशुद्धिमात्रमेव फलं तस्य कर्मणः स्यात्॥ यस्मात्
@@ -81,62 +401,85 @@ certainly accrue from such action will be the purification of the heart.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.10॥ तर्हि विद्वानिवाविद्वानपि कर्मणि न प्रवर्तेत
-पापोपहतिसंभवादित्याशङ्क्याह **यस्त्विति।** यथा भृत्यः स्वाम्यर्थं
-कर्माणि करोति न स्वफलमपेक्षते तथैव यो विद्वान्मोक्षेऽपि सङ्गं त्यक्त्वा
-भगवदर्थमेव सर्वाणि कर्माणि करोति न स स्वकर्मणा बध्यते। नहि
-पद्मपत्रमम्भसा संबध्यते तद्वदित्यर्थः।
+॥5.10॥ तर्हि विद्वानिवाविद्वान् अपि कर्मणि न प्रवर्तेत
+पापोपहति-संभवाद् इत्याशङ्क्याह **यस्त्विति।** यथा भृत्यः स्वाम्य्-अर्थं
+कर्माणि करोति न स्व-फलम् अपेक्षते  
+तथैव यो विद्वान् मोक्षे ऽपि सङ्गं त्यक्त्वा
+भगवद्-अर्थम् एव सर्वाणि कर्माणि करोति न स स्व-कर्मणा बध्यते।  
+नहि
+पद्म-पत्रमम्भसा संबध्यते तद्वद् इत्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥5.10॥**ब्रह्मणीति।** यतो विद्वानसङ्गत्वात्कुर्वन्नपि न लिप्यते
-तस्मादविद्वानपि ब्रह्मणि सर्वान्तर्यामिणि कर्माण्याधाय अयमेव कारयिता
-नत्वहं कर्तेति समर्प्य यः कर्माणि करोति सः पापेन न लिप्यतेऽम्भसा
-पद्मपत्रमिव।
+॥5.10॥**ब्रह्मणीति।** यतो विद्वान् असङ्गत्वात्कुर्वन्नपि न लिप्यते
+तस्मादविद्वान् अपि ब्रह्मणि सर्वान्तर्यामिणि कर्माण्याधाय अयम् एव कारयिता
+नत्वहं कर्तेति समर्प्य यः कर्माणि करोति सः पापेन न लिप्यते ऽम्भसा
+पद्म-पत्रम् इव।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥5.10॥ एवं तत्त्वविदो लौकिककर्मणा मुधा चेष्टामात्रेण लेपो
-नास्तीत्युक्तं इदानीमतत्त्वविविदो मुमुक्षोः का गतिरित्यपेक्षायामाह
-**ब्रह्मणीति।** ब्रह्मणि परमेश्वरे भृत्यइव स्वामिने तदर्थं करोमीति
-समर्प्य मोक्षेऽपि फले सङ्गं त्यक्त्वा यः सर्वाणि कर्माणि करोति सोऽम्भसा
-पद्मपत्रमिव पापेन न संबध्यते। मुमुक्षुं प्रति पुण्यस्यापि
-प्रतिबन्धकत्वात्पापेनेत्युक्तं इतरे तु विद्वत्परत्वेनैवं श्लोकं
-योजयन्ति। तथाहि तत्त्वविदो यो लोपः स किंस्वाभाविकेन्द्रियशरीरचेष्टाजन्य
-उत वैधेन्द्रियादिचेष्टाजन्यः। आद्यंप्रति द्वाभ्यामुक्त्वा द्वितीयं
-प्रत्याह **ब्रह्मणीति।** स किंवा तत्तत्कर्मजन्यसुकृतापूर्वलक्षणः
-किंवातत्तत्कर्मोपयोग्यर्थप्रतिग्रहादिजन्यदुरितापूर्वलक्षणः। नाद्य
+॥5.10॥ एवं तत्त्व-विदो लौकिक-कर्मणा मुधा चेष्टामात्रेण लेपो
+नास्तीत्युक्तं इदानीमतत्त्व-विविदो  
+मुमुक्षोः का गतिर् इत्यपेक्षायाम् आह
+**ब्रह्मणीति।** ब्रह्मणि परमेश्वरे भृत्य इव स्वामिने तदर्थं करोमीति
+समर्प्य मोक्षे ऽपि फले सङ्गं त्यक्त्वा  
+यः सर्वाणि कर्माणि करोति सो ऽम्भसा
+पद्म-पत्रम् इव पापेन न संबध्यते।  
+मुमुक्षुं प्रति पुण्यस्यापि
+प्रतिबन्धकत्वात्पापेनेत्य् उक्तं इतरे तु विद्वत्-परत्वेनैवं श्लोकं
+योजयन्ति।  
+तथाहि तत्त्व-विदो यो लोपः स किं-स्वाभाविकेन्द्रिय-शरीर-चेष्टाजन्य
+उत वैधेन्द्रियादि-चेष्टाजन्यः।  
+आद्यं-प्रति द्वाभ्याम् उक्त्वा द्वितीयं
+प्रत्याह **ब्रह्मणीति।** स किंवा तत् तत्-कर्म-जन्य–सुकृता-पूर्व-लक्षणः
+किंवातत्तत्-कर्मोपयोग्य्-अर्थ-प्रतिग्रहादि-जन्य–दुरितापूर्व-लक्षणः।  
+नाद्य
 प्रत्याह **ब्रह्मणीत्यादि।** ब्रह्मार्पणबुद्य्धा क्रियमाणेषु कर्मसु
-नापूर्वोत्पत्तिरिति भावः। न द्वितीय इत्याह **सङगंत्यक्त्वेति।**
-सङ्गमैहिकधनादिफलासङगं ततश्च न दुरितापूर्वोत्पत्तिरिति भावः।
-तद्विचार्यम्। बह्यार्पणबुद्य्धा कर्मकरणेऽतत्त्वविदो
-मुमुक्षोरेवाधिकारादन्यथानन्तरश्लोकेनासंगत्यापत्तेः। ननु कानि चेदृशानि
-कर्माणि यानि धनार्जनतया विनानुष्ठातुं शक्यानि सन्ति सत्त्वविशुद्धये
-भवन्तीत्याशङ्कां परिहरन् कर्मयोगानुष्ठाने शिष्टाचारं प्रमाणयति
-कायेनेतीति स्वपरग्रन्थविरोधाच्च। अवशिष्टं तु भाष्यानुरोधेनोपादेयं
-मोक्षफले सर्वफलानामन्तर्भावेन तदासक्तिवारणेन भाष्यकारैः
-सर्वफलासक्तेर्वारितत्वात्।
+नापूर्वोत्पत्तिर् इति भावः।  
+न द्वितीय इत्य् आह **सङगंत्यक्त्वेति।**
+सङ्ग-मैहिक-धनादि-फलासङगं ततश् च न दुरितापूर्वोत्पत्तिर् इति भावः।
+तद् विचार्यम्।  
+बह्यार्पणबुद्य्धा कर्म-करणे ऽतत्त्व-विदो
+मुमुक्षोर् एवाधिकाराद् अन्यथानन्तर-श्लोकेनासंगत्य् आपत्तेः।  
+ननु कानि चेदृशानि
+कर्माणि यानि धनार्जनतया विनानुष्ठातुं शक्यानि सन्ति सत्त्व-विशुद्धये
+भवन्तीत्याशङ्कां परिहरन् कर्म-योगानुष्ठाने शिष्टाचारं प्रमाणयति
+कायेनेतीति स्व-पर-ग्रन्थ-विरोधाच् च।  
+अवशिष्टं तु भाष्यानुरोधेनोपादेयं
+मोक्ष-फले सर्व-फलानाम् अन्तर्भावेन  
+तद् आसक्ति-वारणेन भाष्यकारैः
+सर्व-फला-सक्तेर् वारितत्वात्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥5.10॥ तर्ह्यविद्वान्कर्तृत्वाभिमानाल्लिप्येतैव तथाच कथं तस्य
-संन्यासपूर्विका ज्ञाननिष्ठा स्यादिति तत्राह ब्रह्मणि परमेश्वरे आधाय
-समर्प्य सङ्गं फलाभिलाषं त्यक्त्वेश्वरार्थं भृत्यइव स्वाम्यर्थं
-स्वफलनिरपेक्षतया करोमीत्यभिप्रायेण कर्माणि लौकिकानि वैदिकानि च करोति यो
-लिप्यते न स पापेन पापपुण्यात्मकेन कर्मणेति यावत्। यथा पद्मपत्रमुपरि
-प्रक्षिप्तेनाम्भसा न लिप्यते तद्वद्भगवदर्पणबुद्ध्यानुष्ठितं कर्म
-बुद्धिशुद्धिफलमेव स्यात्।
+॥5.10॥ तर्ह्यविद्वान् कर्तृत्वाभिमानाल्लिप्येतैव तथाच कथं तस्य
+संन्यास-पूर्विका ज्ञान-निष्ठा स्याद् इति  
+तत्राह ब्रह्मणि परमेश्वरे आधाय
+समर्प्य सङ्गं फलाभिलाषं त्यक्त्वेश्वरार्थं भृत्य इव स्वाम्य्-अर्थं
+स्व-फल-निरपेक्षतया करोमीत्य्-अभिप्रायेण कर्माणि लौकिकानि वैदिकानि च करोति यो
+लिप्यते न स पापेन पाप-पुण्यात्मकेन कर्मणेति यावत्।  
+यथा पद्म-पत्रम् उपरि
+प्रक्षिप्तेनाम्भसा न लिप्यते तद्वद् भगवद्-अर्पण-बुद्ध्यानुष्ठितं कर्म
+बुद्धि-शुद्धि-फलम् एव स्यात्।
 </details>
-
 
 <details><summary>रामरायः - १०</summary>
 
-ब्रह्मणीति। यः ब्रह्मणि आधाय सङ्गं त्यक्त्वा कर्माणि करोति, सः अम्भसा पद्मपत्रमिव पापेन न लिप्यते। ‘नैव किञ्चित् करोमीति युक्तो मन्येत तत्त्वविदि’त्यस्य ‘कर्माणि करोती’त्यस्य च एकपुरुषविषयत्वासम्भवादाह— यस्तु पुनरतत्त्वविदिति। आधाय न्यस्य, समर्प्येति यावत्। पापेन न लिप्यत इत्येवोक्तम् , न तु ब्रह्म प्राप्नोतीति। अत आह— केवलमिति। तस्येति। ईश्वरार्पणबुद्ध्या निःसङ्गं कृतस्येत्यर्थः। 
+ब्रह्मणीति।  
+यः ब्रह्मणि आधाय सङ्गं त्यक्त्वा कर्माणि करोति, सः अम्भसा पद्मपत्रम् इव पापेन न लिप्यते।  
+‘नैव किञ्चित् करोमीति युक्तो मन्येत तत्त्व-विदि’त्यस्य ‘कर्माणि करोती’त्यस्य च एकपुरुषविषयत्वासम्भवादाह— यस् तु पुनरतत्त्वविदिति।  
+आधाय न्यस्य, समर्प्येति यावत्।  
+पापेन न लिप्यत इत्येवोक्तम् , न तु ब्रह्म प्राप्नोतीति।  
+अत आह— केवलम् इति।  
+तस्येति।  
+ईश्वरार्पण-बुद्ध्या निःसङ्गं कृतस्येत्यर्थः। 
 
-यत्तु रामानुजः— ब्रह्मणि इन्द्रियाकारेणावस्थितायां प्रकृतौ कर्माण्याधायेति, तत्तुच्छम् ; इन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन्नित्यनेन पौनरुक्त्यात्॥१०॥
+यत्तु रामानुजः— ब्रह्मणि इन्द्रियाकारेणावस्थितायां प्रकृतौ कर्माण्य् आधायेति,  
+तत्तुच्छम् ; इन्द्रियाणीन्द्रियार्थेषु वर्तन्त  
+इति धारयन्नित्यनेन पौनरुक्त्यात्॥१०॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -146,14 +489,29 @@ He who does actions, offering them to Brahman, abandoning attachment, is not tai
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-ब्रह्मणीति । यस्तु मुमुक्षुरनात्मज्ञः सङ्गं सङ्गः फलकामस्तं त्यक्त्वा कर्मफले यत्र कुत्रापि काममकृत्वा संप्राप्तदुःखस्यापि निवृत्तिमकामयमानः सन् ब्रह्मणि सगुणे मयि परमेश्वरे सर्वाणि कर्माण्याधाय कर्तृत्वं कारयितृत्वं भोक्तृत्वं भोजयितृत्वं च स्थापयित्वा मदर्पणबुद्ध्या श्रद्धया भक्त्या च नित्यं नैमित्तिकं च कर्म करोति सोपि मद्भक्तः पापेन बन्धकेन यथा पापं जन्मादिबन्धकारणं तथा पुण्यमपि जन्मादिबन्धकारणमेव भवत्यतो वैदिकं कर्म जन्मादिबन्धहेतुत्वात्पापमित्युच्यते । तेन न लिप्यते पद्मपत्रमम्भसा यथा तथा मद्भक्तः कर्मणा न लिप्यत इत्यर्थः ।  
-नन्वकामनया कर्माणि कुर्वतां किं फलमित्याकाङ्क्षायामात्यन्तिकसंसारदुःखविध्वंसकविज्ञानजनयित्री चित्तशुद्धिरेव फलमिति ज्ञापयितुं मुमुक्षवश्चित्तशुद्ध्यर्थमेव कर्म कुर्वन्तीत्याह—
+ब्रह्मणीति ।  
+यस् तु मुमुक्षुरनात्मज्ञः सङ्गं सङ्गः फलकामस्तं त्यक्त्वा  
+कर्म-फले यत्र कुत्रापि कामम् अकृत्वा  
+संप्राप्त-दुःखस्यापि निवृत्तिमकामयमानः सन् ब्रह्मणि सगुणे मयि परमेश्वरे सर्वाणि कर्माण्याधाय कर्तृत्वं कारयितृत्वं भोक्तृत्वं भोजयितृत्वं च स्थापयित्वा  
+मद्-अर्पण-बुद्ध्या श्रद्धया भक्त्या च नित्यं नैमित्तिकं च कर्म करोति सोपि  
+मद्-भक्तः पापेन बन्धकेन यथा पापं जन्मादि-बन्ध-कारणं तथा पुण्यम् अपि जन्मादि-बन्ध-कारणम् एव भवत्य् अतो वैदिकं कर्म  
+जन्मादि-बन्ध-हेतुत्वात् पापमित्युच्यते ।  
+तेन न लिप्यते पद्म-पत्रमम्भसा यथा तथा मद्-भक्तः कर्मणा न लिप्यत इत्य् अर्थः ।  
+नन्वकामनया कर्माणि कुर्वतां किं फलमित्य् आकाङ्क्षायाम्  
+आत्यन्तिक-संसार-दुःख-विध्वंसक-विज्ञान-जनयित्री  
+चित्त-शुद्धिर् एव फलम् इति ज्ञापयितुं  
+मुमुक्षवश् चित्त-शुद्ध्य्-अर्थम् एव कर्म कुर्वन्तीत्याह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-ब्रह्मणीति । स्वाम्यर्थं भृत्यवत् यः कर्मठः परमेश्वराराधनार्थमेव सर्वं कर्म करोमीति ब्रह्मणि मनः समाधाय मोक्षफले ऽपि सङ्गं त्यक्त्वा सर्वाणि कर्माणि करोति, सो ऽयमम्भसा पद्मपत्रमिव पुण्यपापतन्मिश्रकर्मणा ज्ञानीव न लिप्यते । मत्प्रसादलब्धज्ञानतो निर्लेपो भवतीत्यर्थः ।  
-निष्कामकर्मानुष्ठातुः कर्मबन्धनाभावे शिष्टाचारं प्रमाणयति-
+ब्रह्मणीति ।  
+स्वाम्य्-अर्थं भृत्य्-अवत् यः कर्मठः परमेश्वराराधनार्थम् एव सर्वं कर्म  
+करोमीति ब्रह्मणि मनः समाधाय मोक्ष-फले ऽपि सङ्गं त्यक्त्वा सर्वाणि कर्माणि करोति, सो ऽयमम्भसा पद्म-पत्रम् इव  
+पुण्य-पाप-तन्-मिश्र-कर्मणा ज्ञानीव न लिप्यते ।  
+मत्-प्रसाद-लब्ध-ज्ञानतो निर्लेपो भवतीत्यर्थः ।  
+निष्काम् अकर्मानुष्ठातुः कर्म-बन्धनाभावे शिष्टाचारं प्रमाणयति-
+</details>
 </details>
 </details>
 
@@ -394,3 +752,23 @@ He who, casting off (all) attachment, performs actions dedicating them to Brahma
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P347]] SLOKAM 10  
+ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।  
+लिप्यते न स पापेन पद्मपत्रमिवाम्भसा॥  
+brahmaNyAdhAya karmANi sangam tyaktvA karoti ya: ।  
+lipyate na sa pApena padmapatram iva ambhasA ॥  
+Meaning:  
+
+One who acts without attachment reposing all actions in Brahman, is not tainted by sin like the lotus leaf by water.
+
+Comments The karma yogi acts without desire and attachment and offers all his actions to the Lord. He considers all the actions as the interaction between the guNas inside and guNas outside. Hence the result of actions producing sin or merit do not taint him and he remains like the lotus leaf which is not wetted by water on it.
+
+There may arise question that when the karma yogi acts without desire and attachment naturally he would not do anything that may result in sin. Hence why should it be said that sin will accrue to him?
+
+The Lord says in the 18th chapter, 'sarvArambha hi dosheNa dhUmena agni: iva AvrtA', meaning that all actions are covered with defects as the fire with smoke. It is possible to commit sin inadvertently causing harm to other beings in course of even daily actions like the imperceptible creatures may be killed by cooking, walking and other actions. Even those will not result in sin when one has renounced the agency of action.
+
+The word Brahman here is taken to mean Brahman or nArAyaNa because all the [[P348]] actions are done as an offering in the spirit of yaj~na. Ramanuja however explains the word as prkrti as mentioned in the fourteenth chapter as 'mama yoni: mahat brahma', meaning that the prakrti is the womb into which the Lord puts the seed of creation. The word AdhAya means reposing and as Brahman has no actions all the actions belong to prakrti. But the word has also another meaning to direct towards and this meaning has been accepted by Sankara and others according to which all actions of a karma yogi are directed towards Brahman as an offering and hence the word Brahman denotes only the Supreme Reality.
+</details>

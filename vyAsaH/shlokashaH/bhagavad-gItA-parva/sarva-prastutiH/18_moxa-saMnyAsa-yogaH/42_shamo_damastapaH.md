@@ -16,9 +16,17 @@ title = "42 शमो दमस्तपः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/42_shamo_damastapaH.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 शमो दमस्तपः शौचं क्षान्तिरार्जवमेव च।  
 ज्ञानं विज्ञानमास्तिक्यं ब्रह्मकर्म स्वभावजम्॥18.42॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+शमो दमस्तथा शौचम् क्षान्तिरार्जवमेव च।  
+ज्ञानं विज्ञानमास्तिक्यं ब्राह्मं कर्म स्वभावजम्॥18.42॥
+</details>
 </details>
 
 </div>
@@ -26,28 +34,267 @@ title = "42 शमो दमस्तपः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/42_shamo_damastapaH.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.42॥**शमः** बाह्येन्द्रियनियमनम्। **दमः** अन्तःकरणनियमनम्। **तपः** भोगनियमनरूपः शास्त्रसिद्धः कायक्लेशः। **शौचं** शास्त्रीयकर्मयोग्यता। **क्षान्तिः** परैः पीड्यमानस्य अप्य् अविकृतचित्तता। **आर्जवं** परेषु मनोऽनुरूपं बाह्यचेष्टाप्रकाशनम्। **ज्ञानं** परावरतत्त्वयाथात्म्यज्ञानम्। **विज्ञानं** परतत्त्वगतासाधारणविशेषविषयं ज्ञानम्। **आस्तिक्यं** वैदिकार्थस्य कृत्स्नस्य सत्यतानिश्चयः प्रकृष्टः; केनापि हेतुना चालयितुमशक्य इत्यर्थः। भगवान् पुरुषोत्तमो वासुदेवः परब्रह्मशब्दाभिधेयो निरस्तनिखिलदोषगन्धः स्वाभाविकानवधिकातिशयज्ञानशक्त्याद्यसङ्ख्येयकल्याणगुणगणो निखिलवेदवेदान्तवेद्यः स एव निखिलजगदेककारणं निखिलजगदाधारभूतो निखिलस्य स एव प्रवर्तयिता तदाराधनभूतं च कृत्स्नं वैदिकं कर्म; तैस् तैर् आराधितो धर्मार्थकाममोक्षाख्यं फलं प्रयच्छति; इत्य् अस्य अर्थस्य सत्यतानिश्चय आस्तिक्यम्। वेदैश्च सर्वैरहमेव वेद्यः। (गीता 15।15)अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते। (गीता 10।8)मयि सर्वमिदं प्रोतम्। (गीता 7।7)भोक्तारं यज्ञ तपसां ৷৷. ज्ञात्वा मां शान्तिमृच्छति॥ (गीता 5।29)मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय। (गीता 7।7)यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम्। स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः॥ (गीता 18।46)यो मामजमनादिं च वेत्ति लोकमहेश्वरम्। (गीता 10।3) इति ह्युच्यते। तद् एतद् ब्राह्मणस्य **स्वभावजं कर्म।**
+॥18.42॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥18.42॥ **शमो दम** इत्यादौ पूर्वं व्याख्यातानाम् अपि गुणानां पुनर्-व्याख्यानं  
+वर्णानुबन्धेन विधाने ऽवान्तर-विशेष-शङ्कापाकरणार्थं,  
+"**ब्राह्मं कर्म**" इत्य् उक्त-कर्मत्व-सिद्धये  
+नियमनादि-रूपेण पुरुष-व्यापार-साध्यत्व-ज्ञापनार्थं च।  
+अतः शौचादाव् अपि तद्-आपादनं ग्राह्यम्।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**शमः** बाह्येन्द्रिय-नियमनम्।  
+**दमः** अन्तःकरण-नियमनम्।  
+**तपः** भोग-नियमन-रूपः शास्त्र-सिद्धः काय-क्लेशः।  
+**शौचं** शास्त्रीय-कर्म-योग्यता।  
+**क्षान्तिः** परैः पीड्यमानस्याप्य् अ-विकृत-चित्तता।  
+**आर्जवं** परेषु मनोऽनुरूपं बाह्य-चेष्टा-प्रकाशनम्।  
+**ज्ञानं** परावर-तत्त्व-याथात्म्य-ज्ञानम्।  
+**विज्ञानं** पर-तत्त्व-गतासाधारण-विशेष-विषयं ज्ञानम्।
 
-॥18.42॥ शमो दमः इत्यादौ पूर्वं व्याख्यातनामपि गुणानां पुनर्व्याख्यानं वर्णानुबन्धेन विधानेऽवान्तरविशेषशङ्कापाकरणार्थम्ब्राह्मं कर्म इत्युक्तकर्मत्वसिद्धये; नियतनादिरूपेण पुरुषव्यापारसाध्यत्वज्ञापनार्थं च। अतः शौचावपि तदापादनं ग्राह्यम्। अस्ति मतिरस्येत्यास्तिकः तद्भाव आस्तिक्यं तच्चाप्रामाणिकेषु भवद्दोषाय प्रत्यक्षादिसिद्धे तु नासावतिशयः शास्त्रीयेष्वपि क्वाचित्कसंशयादौ कुदृष्टित्वप्रसङ्गः अतोवैदिकार्थस्य कृत्स्नस्येत्युक्तम्। सहपठितविज्ञानादेर्भेदज्ञापनाय सत्यतानिश्चयस्य प्रकृष्टत्वोक्तिः। तद्विवृणोति -- केनापीति। वैदिकस्य कृत्स्नस्येत्युक्तं कुदृष्ट्याद्यनमतवैदिकार्थसङ्ग्रहव्युदासाय प्राधान्येन सङ्कलय्य व्यनक्ति
--- भगवानित्यादिना। अत्र विशेषणानां प्रागेव व्याख्यातत्वादेह
-सर्ववेदसारतयोद्धृतस्यार्थस्य तदुपबृंहणेऽस्मिञ्ञ्छास्त्रे तथात्वेनैव प्रस्पष्टतामाह -- वेदैश्चेति। निखिलवेदवेदान्तवेद्य इत्युक्तार्थक्रमानुसारेण विप्रकीर्णवाक्योद्धारक्रमः। श्लोकार्थं निगमयति
--- तदेतदिति। ब्रह्मणः कर्म ब्राह्मम् ब्रह्मशब्दोऽत्र ब्राह्मणजातिपर
-इत्यभिप्रायेणाऽऽह -- ब्राह्मणस्येति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.42 'Sama' is the control of the external sense-organs. 'Dama' is the control of the mind. 'Tapas' is the chastisement of the body by controlling enjoyments, as enjoined by the Sastras. 'Sauca' is fitness for performing acts as enjoined by the Sastras. 'Ksanti' is preserving the composure of the mind, though injured by others. 'Arjava' is straightforwardness expressing itself in correct outward manifestation to others in consonance with one's own mind. 'Jnana' is knowledge about the real nature of the higher and lower truths. 'Vijnana' is the knowledge pertaining to exceptional attributes belonging to the Supreme Reality. 'Astikya' or faith is firm conviction in the truth of all things enjoined in the Vedas. The meaning is that it is unshakable by any reason whatever. 'Astikya' is positive conviction in the truth to the following effect: (1) The Lord Vasudeva, the Supreme Person, is signified by the term, Supreme Brahman. (2) He is devoid of even the slightest trace or evil. (3) He possesses countless hosts of auspicious and excellent attributes such as knowledge, strength etc., boundless and natural. (4) To reveal His nature is the sole purpose of the whole of Vedas and the Vedanta and He can be known only through them. (5) He is the sole cause of the universe (6) He is the foundation of the entire universe. (7) He is the actuator of all. (8) All actions taught in the Vedas form His worship. (9) When worshipped through them, He confers fruits known as Dharma, Artha, Kama and Moksa. That such is the meaning has been declared in the following text: 'Indeed I am to be known from all the Vedas' (15.15); 'I am the origin of all; from Me proced everything' (10.8), 'All this is strung on Me' (7.7), 'Knowing me as the enjoyer of all sacrifices and austerities ৷৷. he attains peace' (10.29), There is nothing greater than myself, Arjuna (7.7) 'He from whom proceeds the activity of all beings and by whom all this is pervaded - by worshipping Him with his duty, will a man reach perfection' (18.46); and 'He who knows Me as unborn, without a beginning and the great Lord of the worlds ৷৷.' (10.3) Such are the duties of the Brahmana arising from his inherent nature.
+'Sama' is the control of the external sense-organs. 'Dama' is the control of the mind. 'Tapas' is the chastisement of the body by controlling enjoyments, as enjoined by the Sastras. 'Sauca' is fitness for performing acts as enjoined by the Sastras. 'Ksanti' is preserving the composure of the mind, though injured by others. 'Arjava' is straightforwardness expressing itself in correct outward manifestation to others in consonance with one's own mind. 'Jnana' is knowledge about the real nature of the higher and lower truths. 'Vijnana' is the knowledge pertaining to exceptional attributes belonging to the Supreme Reality.
+</details>
+</details>
+
+**आस्तिक्यं** वैदिकार्थस्य कृत्स्नस्य सत्यता-निश्चयः प्रकृष्टः;  
+केनापि हेतुना चालयितुम् अशक्य इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Astikya' or faith is firm conviction in the truth of all things enjoined in the Vedas. The meaning is that it is unshakable by any reason whatever.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"अस्ति मतिर् अस्ये"त्य् आस्तिकः; तद्-भाव आस्तिक्यम्।  
+तच् चाप्रामाणिकेषु भवद् दोषाय;  
+प्रत्यक्षादि-सिद्धे तु नासाव् अतिशयः;  
+शास्त्रीयेष्व् अपि क्वाचित्क-संशयादौ कुदृष्टित्व-प्रसङ्गः --  
+अतो **वैदिकार्थस्य कृत्स्नस्येत्य्** उक्तम्।  
+
+सह-पठित-विज्ञानादेर् भेद-ज्ञापनाय  
+सत्यता-निश्चयस्य प्रकृष्टत्वोक्तिः।  
+तद् विवृणोति -- **केनापीति**।
+</details>
+</details>
+
+भगवान् पुरुषोत्तमो वासुदेवः पर-ब्रह्म-शब्दाभिधेयो  
+निरस्त-निखिल-दोष-गन्धः  
+स्वाभाविकानवधिकातिशय-ज्ञान-शक्त्याद्य्-असङ्ख्येय-कल्याण-गुण-गणो  
+निखिल-वेद-वेदान्त-वेद्यः,  
+स एव निखिल-जगद्-एक-कारणं  
+निखिल-जगद्-आधार-भूतो  
+निखिलस्य स एव प्रवर्तयिता,  
+तद्-आराधन-भूतं च कृत्स्नं वैदिकं कर्म;  
+तैस् तैर् आराधितो धर्मार्थ-काम-मोक्षाख्यं फलं प्रयच्छतीत्य्  
+अस्यार्थस्य सत्यता-निश्चय आस्तिक्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Astikya' is positive conviction in the truth to the following effect: (1) The Lord Vasudeva, the Supreme Person, is signified by the term, Supreme Brahman. (2) He is devoid of even the slightest trace or evil. (3) He possesses countless hosts of auspicious and excellent attributes such as knowledge, strength etc., boundless and natural. (4) To reveal His nature is the sole purpose of the whole of Vedas and the Vedanta and He can be known only through them. (5) He is the sole cause of the universe (6) He is the foundation of the entire universe. (7) He is the actuator of all. (8) All actions taught in the Vedas form His worship. (9) When worshipped through them, He confers fruits known as Dharma, Artha, Kama and Moksa.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**वैदिकस्य कृत्स्नस्येत्य्** उक्तं  
+कुदृष्ट्याद्य्-अनुमत-वैदिकार्थ-सङ्ग्रह-व्युदासाय  
+प्राधान्येन सङ्कलय्य व्यनक्ति -- **भगवान्** इत्यादिना।
+</details>
+</details>
+
+> वेदैश् च सर्वैर् अहम् एव वेद्यः। (गीता 15।15)  
+> अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते। (गीता 10।8)  
+> मयि सर्वम् इदं प्रोतम्। (गीता 7।7)  
+> भोक्तारं यज्ञ-तपसां ... ज्ञात्वा मां शान्तिम् ऋच्छति॥ (गीता 5।29)  
+> मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय। (गीता 7।7)  
+> यतः प्रवृत्तिर् भूतानां येन सर्वम् इदं ततम्।  
+> स्व-कर्मणा तम् अभ्यर्च्य सिद्धिं विन्दति मानवः॥ (गीता 18।46)  
+> यो माम् अजम् अनादिं च वेत्ति लोक-महेश्वरम्। (गीता 10।3)
+
+इति ह्य् उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+That such is the meaning has been declared in the following text: 'Indeed I am to be known from all the Vedas' (15.15); 'I am the origin of all; from Me proced everything' (10.8), 'All this is strung on Me' (7.7), 'Knowing me as the enjoyer of all sacrifices and austerities ৷৷. he attains peace' (10.29), There is nothing greater than myself, Arjuna (7.7) 'He from whom proceeds the activity of all beings and by whom all this is pervaded - by worshipping Him with his duty, will a man reach perfection' (18.46); and 'He who knows Me as unborn, without a beginning and the great Lord of the worlds ৷৷.' (10.3)
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र विशेषणानां प्राग् एव व्याख्यातत्वाद्  
+इह सर्व-वेद-सारतयोद्धृतस्यार्थस्य  
+तद्-उपबृंहणे ऽस्मिञ् शास्त्रे तथात्वेनैव प्रस्पष्टताम् आह -- **वेदैश् चेति**।  
+**निखिल-वेद-वेदान्त-वेद्य** इत्य्-उक्तार्थ-क्रमानुसारेण विप्रकीर्ण-वाक्योद्धार-क्रमः।
+</details>
+</details>
+
+तद् एतद् ब्राह्मणस्य **स्वभावजं कर्म**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Such are the duties of the Brahmana arising from his inherent nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+श्लोकार्थं निगमयति -- **तद् एतद्** इति।  
+ब्रह्मणः कर्म **ब्राह्मम्**;  
+ब्रह्म-शब्दो ऽत्र ब्राह्मण-जाति-पर इत्य् अभिप्रायेणाऽऽह -- **ब्राह्मणस्येति**।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Restraint, governance, austerity, purity, forgiveness, and uprightness; knowledge, wisdom, faith;—these are duties native to Brāhmaṇas.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P4]] Sloka 18.42
+
+शमो दम†तपः शौचं iािpतराजnवमेव च ।  
+„ानं वि„ानमाि†त´यं ‹ाŒं कमn †वभावजम् ।। 42 ॥  
+शम: Controlling external senses दम: controlling the organ, mind तप: bodily strain essential to  
+follow shastra शौचं eligibility to perform shaastreeya karmas iािpत: equanimity of mind आजnवमेव च  
+and straightforwardness „ानं knowledge of reality वि„ानम् knowledge of unique attributes of the  
+Supreme reality आि†त´यं firm understanding that the teachings of Vedas are true ‹ाŒं कमn  
+†वभावजम् these are the karmas born of the inherent nature of brahmanas.  
+शमः - बा«ेिp यनियमनम् । दमः - अpतःकरणनियमनम् । तपः - भोगनियमन‘पः शा¦सिƒः काय´लेशः । शौचं -  
+शा¦ीयकमnयोµयता । iािpतः - परैः पी¶मान†यापि अविकृतचि§ता । आजnवं - परेषु मनोऽनु‘पं बा«चेPा‡काशनम् ।  
+
+Page 4 of 91
+
+[[P5]] „ानं - परावरत‚वयाथा]·य„ानम् । वि„ानं - परत‚वगतासाधारणविशेषविषयं „ानम् । आि†त´यं - वैgदकाथn†य कृ]¸†य  
+स]यतानि¹यः ‡कृPः, केनापि हेतुना चालयितुमश´य इ]यथnः, भगवान् पु}षो§मो वासुदेवः पर‹Œशqदाभिधेयो  
+निर†तनिखिलदोषगpधः †वाभाविकानवधिकातिशय „ानश´]या•सं»येयक¥याणगुणगणो निखिलवेदवेदाpतवे•ः, स एव  
+निखिलजगदेककारणं निखिलजगदाधारभूत:, निखिल†य स एव ‡वतnयिता, तदाराधनभूतं च वैgदकं कृ]¸ं कमn, तैः तैः  
+आराधितो धमाnथnकाममोiा»यं फलं ‡य¼छति, इति अ†य अथn†य स]यतानि¹यः आि†त´यम् । 'वेदै¹ सव¾रहमेव वे•ः ।'  
+(15-15) 'अहं सवn†य ‡भवो म§ः सव• ‡वतnते ।' (10-8) 'मयि सवnमिदं ‡ोतम् ।' (7-7) 'भो•ारं य„तपसां......„ा]वा मां  
+शािpतमृ¼छति ।।' (5-29) 'म§ः परतरं नाpयÀ]कंचिदि†त धनंजय ।' (7-7) 'यतः ‡वृि§भूnतानां येन सवnमिदं ततम् ।  
+†वकमnणा तमÁय¼यn सिÀƒं विpदति मानवः ।।' (18-46) 'यो मामजमनाÃदं च वेि§ लोकमहे¯रम् ।' (10-3) इति Äयु¼यते  
+। तद् एतद् ‹ाŒण†य †वभावजं कमn ।  
+शमः - बा«ेिp यनियमनम् – शम: means control of external senses.  
+दमः - अpतःकरणनियमनम् – damah means control of internal sense organ which is the mind.  
+तपः - भोगनियमन‘पः शा¦सिƒः काय´लेशः – tapas means bodily strain of the form of controlling  
+
+experience of pleasures as per what is ordained in the shastra.
+
+शौचं - शा¦ीयकमnयोµयता – shaucha fitness to perform shastraaya karma.  
+iािpतः - परैः पी¶मान†यापि अविकृतचि§ता – kshaanti means being undisturbed in mind even though  
+
+being tortured by others.
+
+आजnवं - परेषु मनोऽनु‘पं बा«चेPा‡काशनम् – aarjava means having all external actions towards others,  
+
+aligned with the thoughts.
+
+„ानं - परावरत‚वयाथा]·य„ानम् – jnaana is true knowledge of the para and avara tatvas – higher and  
+
+lower realities.
+
+वि„ानं - परत‚वगतासाधारणविशेषविषयं „ानम् – vijnaana means knowledge of the unique  
+
+distinguishing characteristics found in the Supreme Reality.
+
+आि†त´यं - वैgदकाथn†य कृ]¸†य स]यतानि¹यः ‡कृPः, केनापि हेतुना चालयितुमश´य इ]यथnः – aastikya means  
+
+strong resolve that the entire teachings of Vedas are true. That means such firm resolve which is unshakable by any reason whatsoever. And the firm resolve about the truths is of the nature of: Page 5 of 91
+
+[[P6]] भगवान् पु}षो§मो वासुदेवः पर‹Œशqदाभिधेयो – Bhagavan Purushottama vasudeva who is denoted by  
+
+the term parabrahman,
+
+निर†तनिखिलदोषगpधः †वाभाविकानवधिकातिशय „ानश´]या•सं»येयक¥याणगुणगणो – is of the nature of  
+
+rejecting everything evil from far and being an abode to the host of natural unsurpassed glorious innumerable auspicious attributes such as knowledge, power and others.
+
+निखिलवेदवेदाpतवे•ः,- He is the ONE known from the entirety of Vedas and vedantas,  
+स एव निखिलजगदेककारणं – HE is only the sole cause of the entire universe,  
+निखिलजगदाधारभूत:,- HE is the support of the entire universe,  
+निखिल†य स एव ‡वतnयिता, - HE is the actuator or motivator of everything,  
+तदाराधनभूतं च वैgदकं कृ]¸ं कमn, - all the vaidika karmas are of the form of HIS worship,  
+तैः तैः आराधितो धमाnथnकाममोiा»यं फलं ‡य¼छति, - HE only bestows the fruits known as dharma, artha,  
+
+kaama and moksha being worshipped by those vaidika karmas,
+
+इति अ†य अथn†य स]यतानि¹यः आि†त´यम् – the firm conviction that these vedic teachings are all the  
+
+absolute truths is aastikya.
+
+And these are told as:
+
+'वेदै¹ सव¾रहमेव वे•ः ।' (15-15) – I am only known from all Vedas,  
+'अहं सवn†य ‡भवो म§ः सव• ‡वतnते ।' (10-8) – I am the cause of the entire world consisting of sentients  
+
+and non-sentients. Everything is functioning because of ME.
+
+'मयि सवnमिदं ‡ोतम् ।' (7-7) – All these are supported by ME.  
+'भो•ारं य„तपसां......„ा]वा मां शािpतमृ¼छति ।।' (5-29) – ‘Knowing ME who accepts the offerings of  
+
+Yajna, tapas etc, who is the Supreme Lord of all worlds, who is the dearest friend of all beings, a yogi or meditator attains peace.
+
+'म§ः परतरं नाpयÀ]कंचिदि†त धनंजय ।' (7-7) – Hey Arjuna, there is no other thing superior to ME.  
+
+Page 6 of 91
+
+[[P7]] 'यतः ‡वृि§भूnतानां येन सवnमिदं ततम् । †वकमnणा तमÁय¼यn सिÀƒं विpदति मानवः ।।' (18-46) – From whom  
+
+originate all beings, by whom all this is pervaded, by worshipping HIM by his karmas, a person attains the ultimate.
+
+'यो मामजमनाÃदं च वेि§ लोकमहे¯रम् ।' (10-3) इति Äयु¼यते – He who knows ME as the Supreme Lord  
+
+having no beginning, as unborn and supporter, controller and Overlord of all worlds’
+
+तद् एतद् ‹ाŒण†य †वभावजं कमn – That this is the karma born of the inherent nature of a brahmana.  
+शम: दम: - These were explained earlier itself but were told again to make it clear that there is no  
+
+difference in meaning when it is ordained for specific classes.
+
+नियमनम् – This word in Bhashya indicates that it is possible for one to control the senses with  
+
+effort.
+
+आि†त´यम् – अि†त मतिरि†त आि†तक: तÊाव: आि†त´यम् – If that is in respect of things that are  
+अ‡ामाणिक then it will be defective. In respect of pratyaksha vishayas there is nothing special.  
+Even in shaastreeya If some parts are doubtful it would lead to कुदृिP. So it is stated clearly as  
+entire Vedas - वैgदक†य कृ]¸†य – Entire Vedas are pramaana. Vedas consist of vidhi vakyas,  
+
+arthavada vakyas etc. Vidhi vakyas are those that enjoin some karma while arthavada vakyas are meant to glorify the karmas so that one can get motivated to perform them. Whether arthavada vakyas are also svatah pramaana or only as accessory to vidhi vakya etc is discussed and in our sidhanta all are equally valid – entire veda is svatah pramaana.
+
+Arthavaada vakyas also have equal validity. Veda vakyas such as वाय•ं ¯ेतमालभेत भूतिकामो  
+वायुव¾ iेपि‰ा देवता वायुमेव †वेन भागधेयेनोपधावति etc. In the same way aikya shrutis are pramaana  
+
+while bheda shrutis are to be taken in secondary sense etc. and nirguna vakyas overrule saguna vakyas and so on – all these views do not give equal validity to entire Vedas. We say if even one mantra of the Veda is taken as not valid, the validity of entire Vedas would be under doubt. So that is not possible as Vedas are valid in their entirety. And because they are apaurusheya, they are without the defects of an author and they cannot be stultified by any other pramaana such as pratyaksha, anumaana etc. So such firm understanding that the teachings of entire Vedas is true is aastikya told here.
+
+Page 7 of 91
+
+[[P8]] And what are those teachings which are true are also cleary summarized in bhashya as भगवान्  
+पु}षो§मो वासुदेवः पर‹Œशqदाभिधेयो – Veda says नारायण परं ‹Œ त‚वं नारायण: पर: and so on.  
+निर†तनिखिलदोषगpधः – अपहतपाÌमा विजरो विमृ]यु: and so on. †वाभाविकानवधिकातिशय  
+„ानश´]या•सं»येयक¥याणगुणगणो – परा†य शि•Íवnविधैव Dूयते †वाभाविक¢ „ानबलgvया च and so on.  
+निखिलवेदवेदाpतवे•ः, - सवÎ वेदा यŸैकं भविpत, सवÎ वेदा य]पदमामनिpत (तै.आ.). स एव निखिलजगदेककारणं  
+निखिलजगदाधारभूत:, निखिल†य स एव ‡वतnयिता – एष सवnभूताpतरा]मा अपहतपाÌमा gद•ो देव एको नारायण:  
+(सुबाल), तदाराधनभूतं च वैgदकं कृ]¸ं कमn, - स ‹Œा स शिव: सेp : सोiर: परमं †वराट् (महा), तैः तैः आराधितो  
+धमाnथnकाममोiा»यं फलं ‡य¼छति, इति अ†य अथn†य स]यतानि¹यः आि†त´यम्.  
+„ानं वि„ानम् – Because vijnaana is told alongside jnaana, it is explained as more profound.  
+वेदै¹ सव¾रहमेव वे•ः – The quintessence of all Vedas is taught in the same way in this gita shastra  
+
+also is indicated by this pramana.
+
+‹ाŒं कमn – The word ‹ाŒम् is ‹Œण: कमn – brahma denotes braahmana jaati.
 </details>
 </details>
 
@@ -56,6 +303,13 @@ title = "42 शमो दमस्तपः"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/42_shamo_damastapaH.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.42॥ --,**शमः दमश् च** यथा-व्याख्यातार्थौ; **तपः** यथोक्तं शारीरादि; **शौचं** व्याख्यातम्; **क्षान्तिः** क्षमा; **आर्जवम्** ऋजुता **एव च ज्ञानं विज्ञानम्; आस्तिक्यम्** आस्तिक-भावः श्रद्-दधानता आगमार्थेषु; **ब्रह्म-कर्म**  
+ब्राह्मण-जातेः कर्म **स्वभाव-जम्** -- यत् उक्तं स्वभाव-प्रभवैर् गुणैः प्रविभक्तानि इति तद् एवोक्तं स्वभाव-जम् इति॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.42॥ --,**शमः दमश्च** यथाव्याख्यातार्थौ; **तपः** यथोक्तं शारीरादि; **शौचं** व्याख्यातम्; **क्षान्तिः** क्षमा; **आर्जवम्** ऋजुता **एव च ज्ञानं विज्ञानम्; आस्तिक्यम्** आस्तिकभावः श्रद्दधानता आगमार्थेषु; **ब्रह्मकर्म** ब्राह्मणजातेः कर्म **स्वभावजम्** -- यत् उक्तं स्वभावप्रभवैर्गुणैः प्रविभक्तानि इति तदेवोक्तं स्वभावजम् इति॥
@@ -102,77 +356,155 @@ gunas born from Nature' (41).
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.42॥ ब्राह्मणकर्माण्याह -- **शम इति।** अन्तःकरणनिग्रहः शमः।
-बाह्येन्द्रियनिग्रहो दमः। तपः पूर्वोक्तं शारीरादिभेदेन त्रिविधम्। शौचं
-बाह्यं मृज्जलाभ्यां आभ्यन्तरं भावशुद्धिः। क्षान्तिः क्षमा।
-आर्जवमकौटिल्यम्। ज्ञानं शास्त्रीयं कर्म ब्रह्मविषयम्। विज्ञानं
-तदनुष्ठानानुभवात्मकम्। आस्तिक्यं श्रद्धा एतन्नवकं ब्रह्मकर्म
-ब्राह्मणत्वजात्यभिव्यञ्जकं कर्म। स्वभावजं प्राचीनधर्मसंस्कारजम्।
+॥18.42॥ ब्राह्मण-कर्माण्याह -- **शम इति।** अन्तःकरण-निग्रहः शमः।
+बाह्येन्द्रिय-निग्रहो दमः।  
+तपः पूर्वोक्तं शारीरादि-भेदेन त्रि-विधम्।  
+शौचं
+बाह्यं मृज्-जलाभ्यां आभ्यन्तरं भाव-शुद्धिः।  
+क्षान्तिः क्षमा।
+आर्जवमकौटिल्यम्।  
+ज्ञानं शास्त्रीयं कर्म ब्रह्म-विषयम्।  
+विज्ञानं
+तद् अनुष्ठानानुभवात्मकम्।  
+आस्तिक्यं श्रद्धा एतन्नवकं ब्रह्म-कर्म
+ब्राह्मणत्व–जात्य्-अभिव्यञ्जकं कर्म।  
+स्वभाव-जं प्राचीन-धर्म-संस्कार-जम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.42॥ कानि पुनस्तानि कर्माणीत्यपेक्षायां तानि व्युत्पादयितुमादौ
-ब्राह्मणस्य कर्माणि दर्शयति। शमः अन्तःकरणोपरमः। तमः बाह्यकरणोपरमः। तपः
-यथोक्तं शारीरादि। शौचं बाह्याभ्यन्तरभेदेन प्राग्व्याख्यातम्। क्षमा
-क्षान्तिः आक्रुष्टस्य ताडितस्य वा मनसि विकारराहित्यम्। आर्जवं ऋजुत्वम्।
-ज्ञानं शास्त्रीयं आत्मादिपदार्थज्ञानम्। विज्ञानं
-शास्त्रार्थस्यानुभवारुढतापादनम्। आस्तिक्यमास्तिकस्वभाव आगमोक्तार्थेषु
-श्रद्दधानता। ब्रह्मकर्म ब्राह्मणजातेः कर्म स्वभावजं स्वभावप्रभवेण गुणेन
-सत्त्वगुणेन प्रविभक्तमित्यर्थः।
+॥18.42॥ कानि पुनस्तानि कर्माणीत्यपेक्षायां तानि व्युत्पादयितुम् आदौ
+ब्राह्मणस्य कर्माणि दर्शयति।  
+शमः अन्तःकरणोपरमः।  
+तमः बाह्य-करणोपरमः।  
+तपः
+यथोक्तं शारीरादि।  
+शौचं बाह्याभ्यन्तर-भेदेन प्राग्-व्याख्यातम्।  
+क्षमा
+क्षान्तिः आक्रुष्टस्य ताडितस्य वा मनसि विकार-राहित्यम्।  
+आर्जवं ऋजुत्वम्।
+ज्ञानं शास्त्रीयं आत्मादि-पदार्थ-ज्ञानम्।  
+विज्ञानं
+शास्त्रार्थस्यानुभवारुढतापादनम्।  
+आस्तिक्यम् आस्तिक-स्वभाव आगमोक्तार्थेषु
+श्रद्दधानता।  
+ब्रह्म-कर्म ब्राह्मण-जातेः कर्म स्वभाव-जं स्वभाव-प्रभवेण गुणेन
+सत्त्व-गुणेन प्रविभक्तमित्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.42॥ तत्र ब्राह्मणस्य स्वाभाविकगुणकृतानि कर्माण्याह -- शम इति।
-शमोऽन्तःकरणोपरमः। दमो बाह्यकरणोपरमः प्रागुक्तः। तपः
-शारीरादिदेवद्विजगुरुप्राज्ञेत्यादावुक्तम्। शौचमपि बाह्याभ्यन्तरभेदेन
-प्रागुक्तम्। क्षान्तिः क्षमा आक्रुष्टस्य ताडितस्य वा मनसि विकारराहित्यं
-प्राग्व्याख्यातम्। आर्जवमकौटिल्यं प्रागुक्तम्। ज्ञानं
-साङ्गवेदतदर्थविषयम्। विज्ञानं कर्मकाण्डे यज्ञादिकर्मकौशल्यं;
-ब्रह्मकाण्डे ब्रह्मात्मैक्यानुभवः। आस्तिक्यं सात्त्विकी श्रद्धा
-प्रागुक्ता। एतच्छमादिनवकं स्वभावजं सत्त्वगुणस्वभावकृतं ब्रह्मकर्म
-ब्राह्मणजातेः कर्म। यद्यपि चतुर्णामपि वर्णानां सात्त्विकावस्थायामेते
-धर्माः संभवन्ति तथापि बाहुल्येन ब्राह्मणे संभवन्ति सत्त्वस्वभावत्वात्।
-तस्य सत्त्वोद्रेकदेशेन त्वन्यत्रापि कदाचिद्भवन्तीति शास्त्रान्तरे
-साधारणधर्मतयोक्ताः। तथाच विष्णुःक्षमा सत्यं दमः शौचं दानमिन्द्रियसंयमः।
-अहिंसा गुरुशुश्रूषा तीर्थानुसरणं दया॥ आर्जवं लोभशून्यत्वं
-देवब्राह्मणपूजनम्। अनभ्यसूया च तथा धर्मः सामान्य उच्यते॥
-सामान्यश्चतुर्णामपि वर्णानाम्। तथा प्रायेण चतुर्णामप्याश्रमाणामित्यर्थः।
-तथा बृहस्पतिःदया क्षमाऽनसूया च शौचानायासमङ्गलम्। अकार्पण्यमस्पृहत्वं
-सर्वसाधारणानि च॥ परे वा बन्धुवर्गे वा मित्रे द्वेष्टरि वा सदा। आपन्ने
-रक्षितव्यं तु दयैषा परिकीर्तिता॥ बाह्ये चाध्यात्मिके चैव दुःखे
-चोत्पादिते क्वचित्। न कुप्यति न वा हन्ति सा क्षमा परिकीर्तिता॥ न
-गुणान्गुणिनो हन्ति स्तौति मन्दगुणानपि। नान्यदोषेषु रमते साऽनसूया
-प्रकीर्तिता॥ अभक्ष्यपरिहारश्च संसर्गश्चाप्यनिर्गुणैः। स्वधर्मे च
-व्यवस्थानं शौचमेतत्प्रकीर्तितम्॥ शरीरं पीड्यते येन सुशुभेनापि कर्मणा।
-अत्यन्तं तन्न कर्तव्यमनायासः स उच्यते॥ प्रशस्ताचरणं
-नित्यमप्रशस्तविसर्जनम्। एतद्धि मङ्गलं प्रोक्तं
-मुनिभिस्तत्त्वदर्शिभिः॥ स्तोकादपि प्रदातव्यमदीनेनान्तरात्मा। अहन्यहनि
-यत्किंचिदकार्पण्यं हि तत्स्मृतम्॥ यथोत्पन्नेन संतोषः कर्तव्यो
-ह्यर्थवस्तुना। परस्याचिन्तयित्वार्थं साऽस्पृहा परिकीर्तिता॥ एत
-एवाष्टावात्मगुणत्वेन गौतमेन पठिताःअथाष्टावात्मगुणाः दया सर्वभूतेषु
-क्षान्तिरनसूया शौचमनायासो मङ्गलमकार्पण्यमस्पृहा इति। तथा महाभारतेसत्यं
-दमस्तपः शौचं संतोषो ह्रीः क्षमार्जवम्। ज्ञानं शमो दया ध्यानमेष धर्मः
-सनातनः॥ सत्यं भूतहितं प्रोक्तं मनसो दमनं दमः। तपः स्वधर्मवर्तित्वं शौचं
-संकरवर्जनम्। संतोषो विषयत्यागो ह्रीरकार्यनिवर्तनम्। क्षमा
-द्वन्द्वसहिष्णुत्वमार्जवं समचित्तता। ज्ञानं तत्त्वार्थसंबोधः
-शमश्चित्तप्रशान्तता। दया भूतहितैषित्वं ध्यानं निर्विषयं मनः॥ देवलःशौचं
-दानं तपः श्रद्धा गुरुसेवा क्षमा दया। विज्ञानं विनयः सत्यमिति
-धर्मसमुच्चयः॥ तथाव्रतोपवासनियमैः शरीरोत्तापनं तपः। प्रत्यंयो
-धर्मकार्येषु तया श्रद्धेत्युदाहृता॥ नास्ति ह्यश्रद्दधानस्य
-कर्मकृत्यप्रयोजनम्। यत्पुनर्वैदिकीनां च लौकिकीनां च सर्वशः॥ धारणं
-सर्वविद्यानां विज्ञानमिति कीर्त्यते। विनयं द्विविधं प्राहुः
-शश्वद्दमशमाविति॥ शेषं व्याख्यातप्रायमिति वचनानि न लिखितानि।
-याज्ञवल्क्यःइज्याचारदमाहिंसादानस्वाध्यायकर्मणाम्। अयं तु परमो धर्मो
-यद्योगेनात्मदर्शनम्॥ इति। इयं च सर्वा दैवीसंपत्प्राग्व्याख्याता
-ब्राह्मणस्य स्वाभाविकीतरेषां तु नैमित्तिकीति न विरोधः।
+॥18.42॥ तत्र ब्राह्मणस्य स्वाभाविक-गुण-कृतानि कर्माण्याह -- शम इति।
+शमो ऽन्तःकरणोपरमः।  
+दमो बाह्य-करणोपरमः प्राग् उक्तः।  
+तपः
+शारीरादिदेवद्-विजगुरु-प्राज्ञेत्यादावुक्तम्।  
+शौचम् अपि बाह्याभ्यन्तर-भेदेन
+प्राग् उक्तम्।  
+क्षान्तिः क्षमा आक्रुष्टस्य ताडितस्य वा मनसि विकार-राहित्यं
+प्राग्-व्याख्यातम्।  
+आर्जवमकौटिल्यं प्राग् उक्तम्।  
+ज्ञानं
+साङ्ग-वेद तद् अर्थ-विषयम्।  
+विज्ञानं कर्म-काण्डे यज्ञादि-कर्म-कौशल्यं;
+ब्रह्म-काण्डे ब्रह्मात्मैक्यानुभवः।  
+आस्तिक्यं सात्त्विकी श्रद्धा
+प्राग् उक्ता।  
+एतच्छमादिनवकं स्वभाव-जं सत्त्व-गुण-स्वभाव-कृतं ब्रह्मकर्म
+ब्राह्मण-जातेः कर्म।  
+यद्यपि चतुर्णाम् अपि वर्णानां सात्त्विकावस्थायाम् एते
+धर्माः संभवन्ति तथापि बाहुल्येन ब्राह्मणे संभवन्ति सत्त्व-स्वभावत्वात्।
+तस्य सत्त्वोद्रेक-देशेन त्वन्यत्रापि  
+कदाचिद्भवन्तीति शास्त्रान्तरे
+साधारणधर्मतयोक्ताः।  
+तथाच विष्णुः-क्षमा सत्यं दमः शौचं दानम् इन्द्रिय-संयमः।
+अहिंसा गुरु-शुश्रूषा तीर्थानुसरणं दया॥  
+आर्जवं लोभ-शून्यत्वं
+देव-ब्राह्मण-पूजनम्।  
+अनभ्यसूया च तथा धर्मः सामान्य उच्यते॥
+सामान्यश्चतुर्णाम् अपि वर्णानाम्।  
+तथा प्रायेण चतुर्णाम् अप्य् आश्रमाणाम् इत्यर्थः।
+तथा बृहस्-पतिःदया क्षमा ऽनसूया च शौचानायासमङ्गलम्।  
+अकार्पण्यमस्पृहत्वं
+सर्व-साधारणानि च॥  
+परे वा बन्धु-वर्गे वा मित्रे द्वेष्टरि वा सदा।  
+आपन्ने
+रक्षितव्यं तु दयैषा परिकीर्तिता॥  
+बाह्ये चाध्यात्मिके चैव दुःखे
+चोत्पादिते क्वचित्।  
+न कुप्यति न वा हन्ति सा क्षमा परिकीर्तिता॥  
+न
+गुणान् गुणिनो हन्ति स्तौति मन्द-गुणान् अपि।  
+नान्यदोषेषु रमते साऽनसूया
+प्रकीर्तिता॥  
+अभक्ष्य-परिहारश् च संसर्गश्चाप्यनिर्गुणैः।  
+स्वधर्मे च
+व्यवस्थानं शौचम् एतत् प्रकीर्तितम्॥  
+शरीरं पीड्यते येन सुशुभेनापि कर्मणा।
+अत्यन्तं तन् न कर्तव्यमनायासः स उच्यते॥  
+प्रशस्ताचरणं
+नित्यम् अप्रशस्त-विसर्जनम्।  
+एतद् धि मङ्गलं प्रोक्तं
+मुनिभिस् तत्त्व-दर्शिभिः॥  
+स्तोकाद् अपि प्रदातव्यमदीनेनान्तरात्मा।  
+अहन्यहनि
+यत्-किंचिद् अकार्पण्यं हि तत् स्मृतम्॥  
+यथोत्पन्नेन संतोषः कर्तव्यो
+ह्यर्थ-वस्तुना।  
+परस्याचिन्तयित्वार्थं साऽस्पृहा परिकीर्तिता॥  
+एत
+एवाष्टावात्म-गुणत्वेन गौतमेन पठिताःअथाष्टावात्म-गुणाः दया सर्व-भूतेषु
+क्षान्तिर् अनसूया शौच-मनायासो मङ्गलम् अकार्पण्यम् अस्पृहा इति।  
+तथा महा-भारते सत्यं
+दमस्-तपः शौचं संतोषो ह्रीः क्षमार्जवम्।  
+ज्ञानं शमो दया ध्यानम् एष धर्मः
+सनातनः॥  
+सत्यं भूत-हितं प्रोक्तं मनसो दमनं दमः।  
+तपः स्व-धर्म-वर्तित्वं शौचं
+संकर-वर्जनम्।  
+संतोषो विषय-त्यागो ह्रीरकार्य-निवर्तनम्।  
+क्षमा
+द्वन्द्व-सहिष्णुत्वम् आर्जवं समचित्तता।  
+ज्ञानं तत्त्वार्थ-संबोधः
+शमश्चित्त-प्रशान्तता।  
+दया भूत-हितैषित्वं ध्यानं निर्विषयं मनः॥  
+देवलः-शौचं
+दानं तपः श्रद्धा गुरुसेवा क्षमा दया।  
+विज्ञानं विनयः सत्यम् इति
+धर्म-समुच्चयः॥  
+तथाव्रतोपवास-नियमैः शरीरोत्तापनं तपः।  
+प्रत्यंयो
+धर्म-कार्येषु तया श्रद्धेत्युदाहृता॥  
+नास्ति ह्यश्रद्-दधानस्य
+कर्म-कृत्य्-अप्रयोजनम्।  
+यत् पुनर् वैदिकीनां च लौकिकीनां च सर्वशः॥  
+धारणं
+सर्व-विद्यानां विज्ञानम् इति कीर्त्यते।  
+विनयं द्वि-विधं प्राहुः
+शश्वद्-दमशमाविति॥  
+शेषं व्याख्यात-प्रायम् इति वचनानि न लिखितानि।
+याज्ञवल्क्यःइज्याचार-दमाहिंसादान-स्वाध्याय-कर्मणाम्।  
+अयं तु परमो धर्मो
+यद्योगेनात्म-दर्शनम्॥  
+इति।  
+इयं च सर्वा दैवी-संपत् प्राग् व्याख्याता
+ब्राह्मणस्य स्वाभाविकी तरेषां तु नैमित्तिकीति न विरोधः।
 </details>
-
 
 <details><summary>रामरायः - ४२</summary>
 
-शम इति। शम इत्यादिकमास्तिक् यान्तं ब्राह्मं स्वभावजं कर्म भवति। ब्राह्मणस्य शमादीनि स्वाभाविकानि कर्माणीत्यर्थः। सत्त्वगुणप्रयुक्तत्वाच्छमादीनामिति भावः। शमोऽन्तरिन्द्रियनिग्रहः, दमो बहिरिन्द्रियनिग्रहः, तपः ब्रह्मचर्यस्वाध्यायाभ्यसनमनः- प्रसादादिकम् , शौचं मृज्जलाभ्यां प्रक्षालनं बाह्यशौचम् , रागादिदोषापनयनमान्तरशौचम् , ज्ञानमात्मादिपदार्थज्ञानम् , विज्ञानं तस्यानुभवापादनम्। अस्ति दिष्टमिति मतिर्यस्य स आस्तिकः, तस्य भाव आस्तिक् यम्। श्रद्दधानता श्रद्धालुता। आगमार्थे शास्त्रोक्तार्थे, शास्त्रं हि प्रमाणमास्तिकानाम्। ‘ब्रह्मा विप्रः प्रजापति’रिति कोशाद् ब्रह्मा ब्राह्मणः तस्येदं ब्राह्मम्॥४२॥
+शम इति।  
+शम इत्य्-आदिकमास्तिक् यान्तं ब्राह्मं स्वभाव-जं कर्म भवति।  
+ब्राह्मणस्य शमादीनि स्वाभाविकानि कर्माणीत्यर्थः।  
+सत्त्व-गुण-प्रयुक्तत्वाच् छम् आदीनाम् इति भावः।  
+शमो ऽन्तरिन्द्रिय-निग्रहः, दमो बहिर्-इन्द्रिय-निग्रहः, तपः ब्रह्मचर्यस्वाध्यायाभ्यसनमनः-  
+प्रसादादिकम् , शौचं मृज्-जलाभ्यां प्रक्षालनं बाह्य-शौचम् , रागादि-दोषापनयनम् आन्तर-शौचम् , ज्ञानम्  
+आत्मादि-पदार्थज्ञानम् , विज्ञानं तस्यानुभवापादनम्।  
+अस्ति दिष्टम् इति मतिर् यस्य स आस्तिकः, तस्य भाव आस्तिक् यम्।  
+श्रद्दधानता श्रद्धालुता।  
+आगमार्थे शास्त्रोक्तार्थे, शास्त्रं हि प्रमाणमास्तिकानाम्।  
+‘ब्रह्मा विप्रः प्रजापति’रिति कोशाद् ब्रह्मा  
+ब्राह्मणः तस्येदं ब्राह्मम्॥४२॥
 
 [[८९७]]
 </details>
@@ -189,8 +521,20 @@ Serenity, self-restraint, austerity, purity, forgiveness, and also uprightness, 
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-शम इति । अन्तरिन्द्रियनिग्रहः शमः । बाह्येन्द्रियनिग्रहो दमः । कृच्छ्रचान्द्रायणादिकं तपः । बाह्यमाभ्यन्तरमिति द्विविधं शौचम् । सहन क्षान्तिः । सर्वत्रावक्रतै हिस्वार्जवमेव च । शास्त्रजन्यं ज्ञानम् । तदेव स्वानुभूतिरूढं चेद्विज्ञानम् । श्रुत्याचार्यवाक्यश्रद्धैवास्तिक्यम् । ब्राह्मणजातेः स्वभावजमेतत् ब्राह्मं कर्म स्वभावजं सहजमित्यर्थः । स्वभावप्रभवैर्गुणैरित्युक्तत्वात् ।  
+शम इति ।  
+अन्तरिन्द्रिय-निग्रहः शमः ।  
+बाह्येन्द्रिय-निग्रहो दमः ।  
+कृच्छ्र-चान्द्रायणादिकं तपः ।  
+बाह्यमाभ्यन्तरम् इति द्विविधं शौचम् ।  
+सहन क्षान्तिः ।  
+सर्वत्रावक्रतै हि स्वार्जवम् एव च ।  
+शास्त्र-जन्यं ज्ञानम् ।  
+तद् एव स्वानुभूति-रूढं चेद् विज्ञानम् ।  
+श्रुत्य्-आचार्य-वाक्य–श्रद्धैवास्तिक्यम् ।  
+ब्राह्मण-जातेः स्वभावजम् एतत् ब्राह्मं कर्म स्वभाव-जं सहजमित्य् अर्थः ।  
+स्वभाव-प्रभवैर् गुणैर् इत्युक्तत्वात् ।  
 क्षात्रस्वभावकर्माह—
+</details>
 </details>
 </details>
 
@@ -231,9 +575,7 @@ Devotion to the Supreme Being, control over the senses, austerity, purity, forgi
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥18.41 -- 18.60॥ एवमियता षण्णां प्रत्येकं त्रिस्वरूपत्वं धृत्यादीनां च प्रतिपादितम्। तन्मध्यात् सात्त्विके राशौ वर्तमानो दैवीं संपदं प्राप्त इह ज्ञाने योग्यः; त्वं च तथाविधः इत्यर्जुनः प्रोत्साहितः। अधुना तु इदमुच्यते
--- यदि तावदनया ज्ञानबुद्ध्या कर्मणि भवान् प्रवर्तते तदा
-स्वधर्मप्रवृत्त्या विज्ञानपूततया च न कर्मसंबन्धस्तव। अथैतन्नानुमन्यसे; तदवश्यं तव प्रवृत्त्या तावत् भाव्यम् जातेरेव तथाभावे स्थितत्वात्। यतः सर्वः स्वभावनियतः +++(S;;N स्वस्वभावनियतः )+++ कुतश्चिद्दोषात् तिरोहिततत्स्वभावः +++(S;;N -- हिततत्तत्स्वभावः )+++ कंचित्कालं भूत्वापि; तत्तिरोधायकविगमे स्वभावं व्यक्त्यापन्नं लभत एव। तथाहि एवंविधो वर्णनां स्वभावः। एवमवश्यंभाविन्यां प्रवृत्तौ ततः फलविभागिता भवेत्॥ तदाह -- ब्राह्मणेत्यादि अवशोऽपि तत् इत्यन्तम्। ब्राह्मणादीनां कर्मप्रविभागनिरूपणस्य स्वभावोऽश्यं नातिक्रामति,+++(S; ; N omit न and read अतिक्रामति )+++ इति क्षत्रियस्वभावस्य भवतोऽनिच्छतोऽपि प्रकृतिः स्वभावाख्या नियोक्तृताम् अव्यभिचारेण भजते। केवलं तया नियुक्तस्य पुण्यपापसंबन्धः। अतः मदभिहितविज्ञानप्रमाणपुरःसरीकारेण कर्माण्यनुतिष्ठ। तथा सति बन्धो निवर्त्स्यति। इत्यस्यार्थस्य परिकरघटनतात्पर्यं +++(S; ; N -- करबन्धघटन -- )+++ महावाक्यार्थस्य। अवान्तरवाक्यानां स्पष्टा ( ष्टो’ ) र्थः। समासेन +++(S omits समासेन )+++ ( श्लो. 50 ) संक्षेपेण। ज्ञानस्य; प्रागुक्तस्य। निष्ठां ( ष्ठा ) वाग्जालपरिहारेण निश्चितामाह। बुद्ध्या विशुद्धया इत्यादि सर्वमेतत् व्याख्यातप्रायमिति न पुनरायस्यते,+++(N -- रारभ्यते )+++।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -432,3 +774,17 @@ Tranquillity, restraint of the senses, penance, purity, forgiveness, straightfor
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P229]] SLOKAM 42  
+शमो दमस्तपः शौचं क्षान्तिरार्जवमेव च।  
+ज्ञानं विज्ञानमास्तिक्यं ब्रह्मकर्म स्वभावजम्॥  
+Sama: dama: tapa: Saucham kshAnti: Arjavam eva ca ।  
+j~nAnam vij~nAnam Astikyam brahmakarma svabhAvajam ॥  
+Meaning:  
+
+The nature of actions of a brAhmaNa is described as that consisting of control of senses and the mind, austerity, purity, forbearance, uprightness, knowledge, and application of it and faith.
+
+Comments: The strength of a brAhmaNa consists in these qualities. VasishTha brahmarshi could not be conquered by ViSvAmitra even though he did not fight back. kshAnti is the patience that comes from the mental strength. ViSvAmitra, being astounded by the power of VasishTha, said -dhik balam kshatriya balam brahmatejobalam balam Fie on the strength of a kshatriya, the power of a brAhmin is the real power.
+</details>

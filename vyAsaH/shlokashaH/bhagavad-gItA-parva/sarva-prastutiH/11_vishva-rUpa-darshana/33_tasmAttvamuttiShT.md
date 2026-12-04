@@ -16,11 +16,13 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/33_tasmAttvamuttiShT.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तस्मात्त्वमुत्तिष्ठ यशो लभस्व  
 जित्वा शत्रून् भुङ्क्ष्व राज्यं समृद्धम्।  
 मयैवैते निहताः पूर्वमेव  
 निमित्तमात्रं भव सव्यसाचिन्॥11.33॥
+</details>
 </details>
 
 </div>
@@ -28,24 +30,402 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/33_tasmAttvamuttiShT.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.33॥ **तस्मात् त्वं** तान् प्रति युद्धाय **उत्तिष्ठ;** तान् **शत्रून् जित्वा यशो लभस्व;** धर्म्यं **राज्यं** च समृद्धं भुङ्क्ष्व। **मया एव एते** कृतापराधाः **पूर्वम् एव निहताः;** हनने विनियुक्ताः; त्वं तु तेषां हनने **निमित्तमात्रं भव।** मया हन्यमानानां शस्त्रादिस्थानीयो भव; सव्यसाचिन्षच समवाये (धा॰ पा॰ 1।1022) सव्येन शरसचनशीलः सव्यसाची सव्येन अपि करेण शरसमवायकरः; करद्वयेन योद्धुं समर्थ इत्यर्थः।
+॥11.33॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.33॥ यदि मद्-उद्योगम् ऋते ऽपि धार्तराष्ट्रादयो न भविष्यन्ति तर्हि किम् अर्थं माम् उद्योजयसि? इत्य् अत्रोत्तरं -- **तस्मात् त्वम्** इति श्लोकः।  
+मद्-भक्तस्य ते जय-यशो-राज्यादि-लाभार्थं त्वद्-उद्योजनम् इति परिहाराशयः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**तस्मात् त्वं** तान् प्रति युद्धायोत्तिष्ठ;  
+तान् **शत्रून् जित्वा यशो लभस्व;**  
+धर्म्यं **राज्यं** च समृद्धं भुङ्क्ष्व।
 
-॥11.33॥ यदि मदुद्योगमृतेऽपि धार्तराष्ट्रादयो न भविष्यन्ति तर्हि किमर्थं मामुद्योजयसि इत्यत्रोत्तरन्तस्मात्त्वम् इति श्लोकः। मद्भक्तस्य ते जययशोराज्यादिलाभार्थं त्वदुद्योजनमिति परिहाराशयः। जित्वा शत्रून् इति यशोराज्ययोः साधारणहेतुः। वैषम्यनैर्घृण्यपरिहारेण जिघांसाहेतुप्रदर्शनार्थङ्कृतापराधा इत्युक्तम्। ननु पूर्वमेव निहता इति प्रत्यक्षविरुद्धं तथा सति तद्धननार्थं निमित्तमात्रं भवेत्युद्योजनं च व्यर्थमित्यत्राहहनने विनियुक्ता इति। हनने विनियोगस्तदर्थसङ्कल्पः हन्तव्यत्वेन सङ्कल्पिता इत्यर्थः। सङ्कल्पस्यामोघत्वात्फलसिद्ध्यविनाभावेन निहतत्वोक्तिः एवमपि निष्ठार्थो घटते ईश्वरसङ्कल्पप्रभृति फलपर्यन्ते क्रियासमुदाये सङ्कल्पांशस्य निष्पन्नत्वादेकदेशे च समुदायशब्दप्रयोगोपपत्तेः,स्थालीकाष्ठादिव्यापारेषु प्रत्येकं पचतिप्रयोगवत्। अत्राशंसायामादिकर्मणि क्त इत्येकेनिमित्तमात्रम् इत्युपादानत्वनिषेधः प्रतीयते तत्र च प्रसङ्गाभावात्प्रतिषेधोऽपि नोचित इत्यत्राहमया हन्यमानानामिति। मयैवोपकरणीकृतेन तत्प्रतिपत्तिमता भवता पापनैर्घृण्यपराजयादिशङ्का न कार्येति भावः। मात्रशब्दः प्राधान्यव्यवच्छेदार्थ इत्यभिप्रायेणाह -- शस्त्रादिस्थानीय इति। सव्यसाचिपदेन सम्बोधनं युद्धौपयिकासाधारणातिशयद्योतनार्थमित्यभिप्रायेण व्युत्पादयतिषच समवाय इत्यादिना। सव्यशब्दस्य करणार्थतां धातोः प्रकृतोचितं कर्मविशेषं ताच्छील्यार्थतां च प्रत्ययस्य दर्शयतिसव्येनेति। समवायोऽत्र शरसन्धानम्। परिसङ्ख्यान्यायात् दक्षिणेन शरसमवायं कर्तुमशक्त इति शङ्कामपनयन् सव्यशब्दस्य पादादिसाधारणस्य प्रस्तुतौपयिकं विशेष्यमप्याहसव्येनापि करेणेति। अयोगव्यवच्छेदार्थं सव्योपादानम्; न त्वन्ययोगव्यवच्छेदार्थमिति भावः। फलितमाह -- करद्वयेनेति। भूभारनिर्हरणार्थं तवेदृशं सामर्थ्यं मया सङ्कल्पितमिति समर्थशब्दाभिप्रायः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.33 Therefore, arise for fighting against them. Conering your enemies, win glory and enjoy a prosperous and righteous kingdom. All those who have sinned have been already annihilated by Me. Be you merely an instrument (Nimitta) of Mine in destroying them - just like a weapon in my hand, O Savyasacin! The root 'Sac' means 'fastening'. A 'savyasacin' is one who is capable of fixing or fastening the arrow even with his left hand. The meaning is that he is so dexterous that he can fight with a bow in each hand.
+Therefore, arise for fighting against them. Conering your enemies, win glory and enjoy a prosperous and righteous kingdom.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**जित्वा शत्रून्** इति यशो-राज्ययोः साधारण-हेतुः।
+</details>
+</details>
+
+**मयैवैते** कृतापराधाः **पूर्वम् एव निहताः;**  
+हनने विनियुक्ताः;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+All those who have sinned have been already annihilated by Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वैषम्य-नैर्घृण्य-परिहारेण जिघांसा-हेतु-प्रदर्शनार्थं **कृतापराधा** इत्य् उक्तम्।  
+ननु "**पूर्वम् एव निहता**" इति प्रत्यक्ष-विरुद्धं;  
+तथा सति तद्-धननार्थं "**निमित्त-मात्रं भव**" इत्य् उद्योजनं च व्यर्थम् इत्य् अत्राह -- **हनने विनियुक्ता** इति।  
+हनने विनियोगस् तद्-अर्थ-सङ्कल्पः -- हन्तव्यत्वेन सङ्कल्पिता इत्य् अर्थः।  
+सङ्कल्पस्यामोघत्वात् फल-सिद्ध्य्-अविनाभावेन निहतत्वोक्तिः;  
+एवम् अपि निष्ठार्थो घटते -- ईश्वर-सङ्कल्प-प्रभृति-फल-पर्यन्ते क्रिया-समुदाये सङ्कल्पांशस्य निष्पन्नत्वाद्, एक-देशे च समुदाय-शब्द-प्रयोगोपपत्तेः, स्थाली-काष्ठादि-व्यापारेषु प्रत्येकं पचति-प्रयोग-वत्।  
+अत्राशंसायाम् आदिकर्मणि क्त इत्य् एके।
+</details>
+</details>
+
+त्वं तु तेषां हनने **निमित्त-मात्रं भव।**  
+मया हन्यमानानां शस्त्रादि-स्थानीयो भव;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Be you merely an instrument (Nimitta) of Mine in destroying them - just like a weapon in my hand,
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**निमित्त-मात्रम्** इत्य् उपादानत्व-निषेधः प्रतीयते;  
+तत्र च प्रसङ्गाभावात् प्रतिषेधो ऽपि नोचित इत्य् अत्राह -- **मया हन्यमानानाम्** इति।  
+मयैवोपकरणी-कृतेन तत्-प्रतिपत्ति-मता भवता पाप-नैर्घृण्य-पराजयादि-शङ्का न कार्येति भावः।  
+मात्र-शब्दः प्राधान्य-व्यवच्छेदार्थ इत्य् अभिप्रायेणाह -- **शस्त्रादि-स्थानीय** इति।
+</details>
+</details>
+
+**सव्यसाचिन्।** षच समवाये (धा॰ पा॰ 1।1022) सव्येन शर-सचन-शीलः सव्यसाची;  
+सव्येनापि करेण शर-समवाय-करः;  
+कर-द्वयेन योद्धुं समर्थ इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+O Savyasacin! The root 'Sac' means 'fastening'. A 'savyasacin' is one who is capable of fixing or fastening the arrow even with his left hand. The meaning is that he is so dexterous that he can fight with a bow in each hand.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सव्यसाचि-पदेन सम्बोधनं युद्धौपयिकासाधारणातिशय-द्योतनार्थम् इत्य् अभिप्रायेण व्युत्पादयति -- **षच समवाय** इत्यादिना।  
+सव्य-शब्दस्य करणार्थतां, धातोः प्रकृतोचितं कर्म-विशेषं, ताच्छील्यार्थतां च प्रत्ययस्य दर्शयति -- **सव्येने**ति।  
+समवायो ऽत्र शर-सन्धानम्।  
+परिसङ्ख्या-न्यायाद् दक्षिणेन शर-समवायं कर्तुम् अशक्त इति शङ्काम् अपनयन् सव्य-शब्दस्य पादादि-साधारणस्य प्रस्तुतौपयिकं विशेष्यम् अप्य् आह -- **सव्येनापि करेणे**ति।  
+अयोग-व्यवच्छेदार्थं सव्योपादानं; न त्व् अन्य-योग-व्यवच्छेदार्थम् इति भावः।  
+फलितम् आह -- **कर-द्वयेने**ति।  
+भू-भार-निर्हरणार्थं तवेदृशं सामर्थ्यं मया सङ्कल्पितम् इति समर्थ-शब्दाभिप्रायः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘Therefore do thou arise, win renown, and by vanquishing thy foes, enjoy the prosperous kingdom. Already have these, by Myself, been slain; and (thou) Savya-sāchin!^1 be but the instrument.’^2
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P51]] Sloka 11.33
+
+तस्मा  
+तस्मात्त्वमुत्तिष्ठ  
+त्त्वमुत्तिष्ठ  
+त्त्वमुत्तिष्ठ यशो  
+यशो  
+यशो लभस्व  
+लभस्व  
+लभस्व जित्वा  
+जित्वा  
+जित्वा शत्रून्भुङ्क्ष्व  
+शत्रून्भुङ्क्ष्व  
+शत्रून्भुङ्क्ष्व राज्यं  
+राज्यं  
+राज्यं समृद्धम्  
+समृद्धम्  
+समृद्धम् ।  
+मयैवैते  
+मयैवैते निहताः  
+निहताः  
+निहताः पूर्वमेव  
+पूर्वमेव  
+पूर्वमेव निमित्तमात्रं  
+निमित्तमात्रं  
+निमित्तमात्रं भव  
+भव  
+भव सव्य  
+साचिन्  
+सव्य  
+साचिन् ।।।।।।।। 33 ॥  
+33 ॥  
+तस्मात् For that reason, त्वम् उत्तिष्ठ you get up. शत्रून् जित्वा यश: लभस्व Havingyou’re your enemies,  
+attain fame. समृद्धं राज्यम्ं भुङ्क्ष्व Enjoy the prosperous kingdom. एते All these पूर्वमेव मयैव निहता:  
+have been already killed by me. सव्य  
+साचिन् Hey Arjuna who is savyasaachi, निमित्तमात्रं भव you  
+
+become merely an instrument.
+
+तस्मात्  
+तस्मात् त्वम्  
+त्वम्  
+त्वम् तान्  
+तान्  
+तान् प्रति  
+प्रति  
+प्रति यद्धाय  
+यद्धाय  
+यद्धाय उत्तिष्ठ  
+उत्तिष्ठ  
+उत्तिष्ठ, , , , तान्  
+तान्  
+तान् शत्रून्  
+शत्रून्  
+शत्रून् जित्वा  
+जित्वा  
+जित्वा यशो  
+यशो  
+यशो लभस्व  
+लभस्व  
+लभस्व, , , , धर्म्यं  
+धर्म्यं  
+धर्म्यं राज्यं  
+राज्यं  
+राज्यं च समृद्धं  
+समृद्धं  
+समृद्धं भुङ्क्ष्व  
+भुङ्क्ष्व  
+भुङ्क्ष्व । मया  
+मया  
+मया एव  
+एव  
+एव एते  
+एते  
+कृतापराधाः  
+कृतापराधाः पूर्वम्  
+पूर्वम्  
+पूर्वम् एव  
+एव  
+एव निहताः  
+निहताः  
+निहताः - हनने  
+हनने  
+हनने विनियुक्ताः  
+विनियुक्ताः  
+विनियुक्ताः, , , , त्वं  
+त्वं  
+त्वं तुतुतुतु तेषां  
+तेषां  
+तेषां हनने  
+हनने  
+हनने निमित्तमात्रं  
+निमित्तमात्रं  
+निमित्तमात्रं भव  
+भव  
+भव; ; ; ; मया  
+मया  
+मया हन्यमानानां  
+हन्यमानानां  
+हन्यमानानां शस्त्रादिस्थानीयो  
+शस्त्रादिस्थानीयो  
+भव  
+भव । सव्य  
+साचिन्  
+सव्य  
+साचिन्; '; '; '; 'षच  
+षच  
+षच समवाये  
+समवाये  
+समवाये'('('('(धा  
+धा  
+धा. पा  
+पा  
+पा. 1-1-22)  
+
+22)
+
+22) सव्ये  
+न  
+सव्ये  
+न शरसचनशीलः  
+शरसचनशीलः  
+शरसचनशीलः सव्य  
+साची  
+सव्य  
+साची, , , , सव्ये  
+न  
+सव्ये  
+न अपि  
+अपि  
+अपि करेण  
+करेण  
+करेण शरसमवायकरः  
+शरसमवायकरः  
+शरसमवायकरः, , , ,  
+करद्वयेन  
+करद्वयेन योद्धुं  
+योद्धुं  
+योद्धुं समर्थ  
+समर्थ  
+समर्थ इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+तस्मात्  
+तस्मात् त्वम्  
+त्वम्  
+त्वम् तान्  
+तान्  
+तान् प्रति  
+प्रति  
+प्रति यद्धाय  
+यद्धाय  
+यद्धाय उत्तिष्ठ  
+उत्तिष्ठ  
+उत्तिष्ठ – उत्तिष्ठ  
+उत्तिष्ठ  
+उत्तिष्ठ means get up for war against your enemies,  
+
+means get up for war against your enemies,
+
+means get up for war against your enemies, तान्  
+तान्  
+तान् शत्रून्  
+शत्रून्  
+शत्रून् जित्वा  
+जित्वा  
+यशो  
+यशो लभस्व  
+लभस्व  
+लभस्व – having won over the enemies, attain fame.  
+
+having won over the enemies, attain fame.
+
+धर्म्यं  
+धर्म्यं राज्यं  
+राज्यं  
+राज्यं च समृद्धं  
+समृद्धं  
+समृद्धं भुङ्क्ष्व  
+भुङ्क्ष्व  
+भुङ्क्ष्व – Enjoy the righteous kingdom as much as you want.  
+
+Enjoy the righteous kingdom as much as you want.
+
+मया  
+मया एव  
+एव  
+एव एते  
+एते  
+एते कृतापराधाः  
+कृतापराधाः  
+कृतापराधाः पूर्वम्  
+पूर्वम्  
+पूर्वम् एव  
+एव  
+एव निहताः  
+निहताः  
+निहताः - हनने  
+हनने  
+हनने विनियुक्ताः  
+विनियुक्ताः  
+विनियुक्ताः, , , , - All these who have sinned have already  
+
+All these who have sinned have already been killed by me been killed by me – means have been ordered for destruction. means have been ordered for destruction.
+
+त्वं  
+त्वं तुतुतुतु तेषां  
+तेषां  
+तेषां हनने  
+हनने  
+हनने निमित्तमात्रं  
+निमित्तमात्रं  
+निमित्तमात्रं भव  
+भव  
+भव; ; ; ; - You become mere instrument in their killing.  
+
+You become mere instrument in their killing.
+
+मया  
+मया हन्यमानानां  
+हन्यमानानां  
+हन्यमानानां शस्त्रादिस्थानीयो  
+शस्त्रादिस्थानीयो  
+शस्त्रादिस्थानीयो भव  
+भव  
+भव – means for all those who are going to be destroyed, you take  
+
+means for all those who are going to be destroyed, you take the place of a weapon.
+
+सव्य  
+साचिन्  
+साचिन्; '; '; '; 'षच  
+षच  
+षच समवाये  
+समवाये  
+समवाये'('('('(धा  
+धा  
+धा. पा  
+पा  
+पा. 1-1.22)  
+
+22)
+
+22) सव्ये  
+न  
+सव्ये  
+न शरसचनशीलः  
+शरसचनशीलः  
+शरसचनशीलः सव्य  
+साची  
+सव्य  
+साची, , , , सव्ये  
+नव्येनव्येनव्येन अपि  
+अपि  
+अपि करेण  
+करेण  
+करेण शरसमवायकरः  
+शरसमवायकरः  
+शरसमवायकरः, , , ,  
+करद्वयेन  
+करद्वयेन योद्धुं  
+योद्धुं  
+योद्धुं समर्थ  
+समर्थ  
+समर्थ इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Hey Arjuna who is well known as Savyasachin. The root  
+
+Hey Arjuna who is well known as Savyasachin. The root
+
+Hey Arjuna who is well known as Savyasachin. The root षच  
+षच  
+षच has the  
+
+has the meaning of enjoining. Savya means left. One who can mount and shoot an arrow even with his Page 51 of 89 [[P52]] left hand is savyasachin. That means left hand is savyasachin. That means one who is capable of waging war using bow and arrow one who is capable of waging war using bow and arrow even with left hand.
+
+Here Arjuna may ask a question – if they cannot live even without my effort, whay are you motivating me to engage in that war? The answer is given here. I am making you, who is my dear devotee, to engage in this war so that you can win the war and attain fame, kingdom etc.
+
+Bhashya कृतापराधा: shows that Bhagavan does not have any defect of the nature of partialty or  
+cruelty – वैषम्य or नैर्घृण्य. Because they have sinned, they are being punished.  
+पूर्वमेव निहता: - Is this not against what is प्रत्यक्ष? Seen directly by Arjuna? If they have already  
+been killed, निमित्तमात्रं भव would not be appropriate. So bhashya explains this as हनने विन्युक्ता: -  
+
+Paramatman has willed that they be destroyed.
+
+निमित्तमात्रम् – Shows that Arjuna by himself cannot do killing etc. The word मात्रम् limits प्राधान्य for  
+Arjuna. शस्त्रादिस्थानीयो भव – It is not the weapon such as arrow, itself that kills but the warrior who  
+uses it to kill. This indicates that प्राधान्य is to the warrior who uses the weapon and not the  
+
+weapon itself.
+
+सव्य  
+साचिन् – This shows Arjuna has the extraordinary capability to wage this war. He can shoot  
+
+the arrow even with left hand.
+
+It also means that Bhagavan has graced him with such capability in order to use Arjuna in the
+
+act of भूभारावतरण.
 </details>
 </details>
 
@@ -54,6 +434,17 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/33_tasmAttvamuttiShT.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.33॥ --,**तस्मात् त्वम् उत्तिष्ठ** भीष्म-प्रभृतयः  
+अतिरथाः अजेयाः देवैर् अपि; अर्जुनेन जिताः  
+इति **यशः लभस्व** केवलं पुण्यैः हि तत् प्राप्यते।  
+**जित्वा शत्रून्** दुर्योधन-प्रभृतीन् **भुङ्क्ष्व राज्यं** समृद्धम् असपत्नम् अकण्टकम्।  
+**मया एव एते निहताः** निश्चयेन हताः प्राणैः वियोजिताः **पूर्वम् एव।  
+निमित्त-मात्रं भव** त्वं हे **सव्यसाचिन्;** सव्येन वामेनापि हस्तेन शराणां क्षेप्ता सव्यसाची इति उच्यते अर्जुनः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.33॥ --,**तस्मात् त्वम् उत्तिष्ठ** भीष्मप्रभृतयः अतिरथाः अजेयाः देवैरपि; अर्जुनेन जिताः इति **यशः लभस्व** केवलं पुण्यैः हि तत् प्राप्यते। **जित्वा शत्रून्** दुर्योधनप्रभृतीन् **भुङ्क्ष्व राज्यं** समृद्धम् असपत्नम् अकण्टकम्। **मया एव एते निहताः** निश्चयेन हताः प्राणैः वियोजिताः **पूर्वमेव। निमित्तमात्रं भव** त्वं हे **सव्यसाचिन्;** सव्येन वामेनापि हस्तेन शराणां क्षेप्ता सव्यसाची इति उच्यते अर्जुनः॥
@@ -99,44 +490,71 @@ arrows even with his left hand.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.33॥**तस्मादिति।** यस्मात्त्वां विनाप्येते मरिष्यन्ति
-तस्मात्त्वमुत्तिष्ठ युद्धाय। शेषं स्पष्टम्।
+॥11.33॥**तस्माद् इति।** यस्मात्त्वां विनाप्येते मरिष्यन्ति
+तस्मात्त्वमुत्तिष्ठ युद्धाय।  
+शेषं स्पष्टम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.33॥ यस्मात्त्वां विनाप्येते न भविष्यन्त्येव तस्मात्त्वमुत्तिष्ठ
-स्थित्वा युध्यस्व। ननु मामृतेऽपि कार्यनिर्वाहे किमर्थं युद्धाय मां
-नियोजयसीतिचेत् त्वदीययशःप्रख्यापनोयेत्याशयेनाह। यशो लभस्व देवैरपि
-जेतुमशक्या भीष्मादयोऽतिरथा अर्जुनेन जिता इति यशः
-मदाराधनादिजन्यपुण्यजनितं लभस्व। शत्रून्दुर्योधनादीन् जित्वा समृद्धं
-असपत्नमकण्टकं राज्यं बुङ्क्ष्व। एतेषां विजये तव परिश्रमो
-नास्तीत्याशयेनाह। एते तव शत्रुवः पूर्वमेव मयैव निश्चयेन हताः। ननु कथं
-स्थिता इतिचेत्तव यशोदानाय त्वां निमित्तीकर्तुमित्याशयेनाह। निमित्तमात्रं
-त्वं भव। हे स्व्यासाचिन् सव्येन वामेन हस्तेनापि बाणन्सचित्तुं संधातुं
-शीलमस्येति तथा तं संबोधयन्। निमित्तमात्रं भूत्वा सव्यसाचित्वं सार्थकं
+॥11.33॥ यस्मात्त्वां विनाप्येते न भविष्यन्त्य् एव तस्मात्त्वमुत्तिष्ठ
+स्थित्वा युध्यस्व।  
+ननु मामृते ऽपि कार्य-निर्वाहे किमर्थं युद्धाय मां
+नियोजयसीतिचेत् त्वदीययशः-प्रख्यापनोयेत्याशयेनाह।  
+यशो लभस्व देवैरपि
+जेतुम् अशक्या भीष्मादयो ऽतिरथा अर्जुनेन जिता इति यशः
+मद्-आराधनादि-जन्य-पुण्य-जनितं लभस्व।  
+शत्रून्दुर्योधनादीन् जित्वा समृद्धं
+असपत्नमकण्टकं राज्यं बुङ्क्ष्व।  
+एतेषां विजये तव परिश्रमो
+नास्तीत्याशयेनाह।  
+एते तव शत्रुवः पूर्वम् एव मयैव निश्चयेन हताः।  
+ननु कथं
+स्थिता इतिचेत्तव यशोदानाय त्वां निमित्तीकर्तुमित्याशयेनाह।  
+निमित्त-मात्रं
+त्वं भव।  
+हे स्व्यासाचिन् सव्येन वामेन हस्तेनापि बाणन्सचित्तुं संधातुं
+शीलम् अस्येति तथा तं संबोधयन्।  
+निमित्त-मात्रं भूत्वा सव्यसाचित्वं सार्थकं
 कुर्विति सूचयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.33॥ यस्मादेवं तस्मात्त्वद्व्यापारमन्तरेणापि यस्मादेते
-विनङ्क्ष्यन्त्येव तस्मात्त्वमुत्तिष्ठ उद्युक्तो भव युद्धाय। देवैरपि
-दुर्जया भीष्मद्रोणादयोऽतिरथा झटित्येवार्जुनेन निर्जिता इत्येवंभूतं यशो
-लभस्व। महद्भिः पुण्यैरेव हि यशो लभ्यते। अत्यन्ततश्च जित्वा
+॥11.33॥ यस्माद् एवं तस्मात् त्वद्-व्यापारमन्तरेणापि यस्माद् एते
+विनङ्क्ष्यन्त्य् एव तस्मात्त्वमुत्तिष्ठ उद्युक्तो भव युद्धाय।  
+देवैर् अपि
+दुर्जया भीष्मद्रोणादयो ऽतिरथा झटित्येवार्जुनेन निर्जिता इत्य्-एवं-भूतं यशो
+लभस्व।  
+महद्भिः पुण्यैर् एव हि यशो लभ्यते।  
+अत्यन्ततश् च जित्वा
 शत्रून्दुर्योधनादीन् भुङ्क्ष्व स्वोपसर्जनत्वेन भोग्यतां प्रापय समृद्धं
-राज्यमकण्टकम्। एते च तव शत्रवो मयैव कालात्मना निहताः संहतायुषः
-त्वदीययुद्धात्पूर्वमेव। केवलं तव यशोलाभाय रथान्न पातिताः। अतस्त्वं
-निमित्तमात्रं अर्जुनेनैते निर्जिता इति सार्वलौकिकव्यपदेशास्पदं भव। हे
+राज्यम् अकण्टकम्।  
+एते च तव शत्रवो मयैव कालात्मना निहताः संहतायुषः
+त्वदीय-युद्धात् पूर्वम् एव।  
+केवलं तव यशोलाभाय रथान् न पातिताः।  
+अतस्त्वं
+निमित्त-मात्रं अर्जुनेनैते निर्जिता इति सार्व-लौकिक-व्यपदेशास्पदं भव।  
+हे
 सव्यसाचिन् सव्येन वामेन हस्तेनापि शरान्सचितुं संधातुं शीलं यस्य तादृशस्य
-तव भीष्मद्रोणादिजयो नासंभावितस्तस्मात्त्वद्व्यापारानन्तरं मया
-रथात्पात्यमानेष्वेतेषु तवैव कर्तृत्वं लोकाः कल्पयिष्यन्तीत्यभिप्रायः।
+तव भीष्मद्रोणादि-जयो नासंभावितस् तस्मात् त्वद्-व्यापारानन्तरं मया
+रथात् पात्यमानेष्व् एतेषु तवैव कर्तृत्वं लोकाः कल्पयिष्यन्तीत्यभिप्रायः।
 </details>
-
 
 <details><summary>रामरायः - ३३</summary>
 
-यस्मादेवं मयैव कालेनैते हनिष्यन्ते, तस्मादित्यर्थः। तस्मात् त्वं युद्धायोत्तिष्ठ; यशो लभस्व; शत्रून् जित्वा अकण्टकं राज्यं भुङ्क्ष्व; शत्रून् जित्वा यशो लभस्वेति वा, काकाक्षिन्यायेन द्वयोः सम्बध्यत इति वा। एते धार्तराष्ट्रादयः मयैव पूर्वमेव त्वद्धननात् प्रागेवेत्यर्थः। निहताः। तच्च दर्शितं तवेति भावः। हे सव्यसाचिन् ! त्वं निमित्तमात्रं भव। दैवं तवानुकूलम् , तेषां तु प्रतिकूलम् , अतस्तवैव जयः स्यात्। तथापि न त्वयोदासितव्यम् , पौरुषं विना केवलदैवालम्बनस्य क्षुद्रजनविषयत्वाद् व्यर्थत्वाच्चेति भावः। तस्मादुत्तिष्ठ। सव्यसाचिनस्तवापि न दुष्करमिदं युद्धम् , किन्तु सुकरमेवेति भावः॥३३॥
+यस्माद् एवं मयैव कालेनैते हनिष्यन्ते, तस्माद् इत्यर्थः।  
+तस्मात् त्वं युद्धायोत्तिष्ठ; यशो लभस्व; शत्रून् जित्वा  
+अकण्टकं राज्यं भुङ्क्ष्व; शत्रून् जित्वा  
+यशो लभस्वेति वा, काकाक्षि-न्यायेन द्वयोः सम्बध्यत इति वा।  
+एते धार्तराष्ट्रादयः मयैव पूर्वम् एव त्वद्धननात् प्राग् एवेत्यर्थः।  
+निहताः।  
+तच् च दर्शितं तवेति भावः।  
+हे सव्यसाचिन् ! त्वं निमित्त-मात्रं भव।  
+दैवं तवानुकूलम् , तेषां तु प्रतिकूलम् , अतस्तवैव जयः स्यात्।  
+तथापि न त्वयोदासितव्यम् , पौरुषं विना केवल-दैवालम्बनस्य क्षुद्र-जन-विषयत्वाद् व्यर्थत्वाच् चेति भावः।  
+तस्मादुत्तिष्ठ।  
+सव्यसाचिनस्तवापि न दुष्करम् इदं युद्धम् , किन्तु सुकरम् एवेति भावः॥३३॥
 
 [[५३८]]
 </details>
@@ -148,13 +566,36 @@ Therefore do thou arise and obtain fame. Conquer the enemies and enjoy the unriv
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-तस्मादिति । महामृत्युना मयैव सर्वेष्वेतेषु म्रियमाणेषु सत्सु न योत्स्य इति तव प्रवृत्त्यभावो निष्फलो यस्मात्तस्मात्त्वमुत्तिष्ठ युद्धाय सन्नद्धो भव । यशो लभस्व देवानामप्यजय्यान् भीष्मादीनर्जुनो जितवानिति कीर्तिमाप्नुहि । शत्रून् दुर्योधनादीन् जित्वा शत्रुजयेन लब्धं समृद्धं सर्वैश्वर्यसंपन्नं राज्यं भुङ्क्ष्व । भीष्मादिष्वतिरथेषु सत्सु शत्रुजयो दुर्लभ एवेत्यर्जुनस्याशङ्कां निःशेषयितुमाह—मयैवेति । यद्यपि शस्त्रास्त्रबलपराक्रमसंपत्त्या भीष्मादयो दुर्जया एव तथाप्येते त्वत्प्रवृत्तेः पूर्वं मयैवेश्वरेण तेजोबलपौरुषमाकृष्य निःसारतां गमयित्वा निहताः जीर्णपर्णवत्पतनोन्मुखीकृता भवन्तीत्यर्थः । सव्येन वामहस्तेन शरान् संचितुं प्रयोक्तुं शीलमस्यास्तीति सव्यसाची तस्य संबुद्धौ हे सव्यसाचिन् पर्णपातने वायुवत्तेषां पातने त्वं निमित्तमात्रं भव । न तत्र तव प्रयत्नविशेषोऽस्तीत्यर्थः ।
+तस्माद् इति ।  
+महामृत्युना मयैव सर्वेष्व् एतेषु म्रियमाणेषु सत्सु न योत्स्य इति तव प्रवृत्त्य्-अभावो निष्फलो  
+यस्मात्तस्मात्त्वमुत्तिष्ठ युद्धाय सन्नद्धो भव ।  
+यशो लभस्व देवानाम् अप्य् अजय्यान् भीष्मादीन् अर्जुनो जितवान् इति कीर्तिम् आप्नुहि ।  
+शत्रून् दुर्योधनादीन् जित्वा शत्रु-जयेन लब्धं समृद्धं सर्वैश्वर्य-संपन्नं राज्यं भुङ्क्ष्व ।  
+भीष्मादिष्वतिरथेषु सत्सु शत्रु-जयो दुर्लभ एवेत्यर्जुनस्याशङ्कां निःशेषयितुमाह—मयैवेति ।  
+यद्यपि शस्त्रास्त्र-बल-पराक्रम् असंपत्त्या भीष्मादयो दुर्जया एव तथा प्येते त्वत्-प्रवृत्तेः पूर्वं मयैवेश्वरेण तेजो-बल-पौरुषमाकृष्य  
+निःसारतां गमयित्वा निहताः जीर्ण-पर्णवत् पतनोन्मुखी-कृता भवन्तीत्यर्थः ।  
+सव्येन वाम-हस्तेन शरान् संचितुं प्रयोक्तुं शीलमस्यास्तीति सव्यसाची तस्य संबुद्धौ हे सव्यसाचिन् पर्ण-पातने वायुवत्तेषां पातने त्वं निमित्त-मात्रं भव ।  
+न तत्र तव प्रयत्न-विशेषो ऽस्तीत्य्-अर्थः ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-तस्मादिति । यस्मान्मत्प्रातिकूल्येन त्वत्प्रवृत्तिं विना ऽपि भीष्मादयो मृतप्राया भवन्ति, तस्मात् युद्धाय त्वमुत्तिष्ठ युद्धोन्मुखीभवेत्यर्थः । तेषां त्वयैव निर्जितत्वात् तद्धनने को मे लाभः स्यादिति तत्राह—यश इति । भीष्मादीनां देवैरपि दुर्जयत्वात् तादृशा अपि ते अर्जुनेन निर्जिता इति यशो लभस्व । चिरकालानुष्ठितपुण्यैर्हि यशः प्राप्यते । राज्यलाभं विना केवलयशोलाभेन किं मे स्यादिति तत्राह—भुङ्क्ष्वेति । शत्रून् दुर्पोधनप्रभृतीन् जित्वा निष्कण्टकं यथा भवति तथा समृद्धं राज्यं भुङ्क्ष्व । भीष्मादिष्वतिरथेषु सत्सु कुतो मे जयाशा स्यादिति तत्राह—निहता इति । एते तव शत्रवो भीष्मादयस्त्वदीययुद्धप्रवृत्तेः पुरैव मयैव कालात्मना प्राणैर्वियोजिता इत्यर्थः । त्वयैव निहता मया हन्तुं नोचिता इति तत्राह— निमित्तेति । दक्षिणपाणिनेव सव्येनापि पाणिना बाणक्षेपणनिपुणत्वात् हे सव्यसाचिन्! मयैव ते निहता अपि तद्धनने निमित्तमात्रं भव ।  
-‘यद्वा जयेम यदि वा नो जयेयुः’ इत्यादिशङ्कां शातयति—
+तस्माद् इति ।  
+यस्मान् मत्-प्रातिकूल्येन त्वत्प्रवृत्तिं विना ऽपि भीष्मादयो मृत-प्राया भवन्ति,  
+तस्मात् युद्धाय त्वमुत्तिष्ठ युद्धोन्मुखी-भवेत्यर्थः ।  
+तेषां त्वयैव निर्जितत्वात् तद्धनने को मे लाभः स्याद् इति तत्राह—यश इति ।  
+भीष्मादीनां देवैर् अपि दुर्जयत्वात् तादृशा अपि ते अर्जुनेन निर्जिता इति यशो लभस्व ।  
+चिर-कालानुष्ठित-पुण्यैर् हि यशः प्राप्यते ।  
+राज्य-लाभं विना केवलयशोलाभेन किं मे स्याद् इति तत्राह—भुङ्क्ष्वेति ।  
+शत्रून् दुर्पोधन-प्रभृतीन् जित्वा निष्कण्टकं यथा भवति  
+तथा समृद्धं राज्यं भुङ्क्ष्व ।  
+भीष्मादिष्वतिरथेषु सत्सु कुतो मे जयाशा स्याद् इति तत्राह—निहता इति ।  
+एते तव शत्रवो भीष्मादयस्त्वदीययुद्ध-प्रवृत्तेः पुरैव मयैव कालात्मना प्राणैर् वियोजिता इत्य् अर्थः ।  
+त्वयैव निहता मया हन्तुं नोचिता इति तत्राह— निमित्तेति ।  
+दक्षिण-पाणिनेव सव्येनापि पाणिना बाण-क्षेपण-निपुणत्वात् हे सव्यसाचिन्! मयैव ते निहता  
+अपि तद्धनने निमित्त-मात्रं भव ।  
+‘यद् वा जयेम यदि वा नो जयेयुः’ इत्यादि-शङ्कां शातयति—
+</details>
 </details>
 </details>
 
@@ -351,3 +792,33 @@ Therefore, be up, obtain glory, and vanquishing (your) foes, enjoy a prosperous 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P250]] SLOKAM 33  
+तस्मात्त्वमुत्तिष्ठ यशो लभस्व  
+जित्वा शत्रून् भुङ्क्ष्व राज्यं समृद्धम्।  
+मयैवैते निहताः पूर्वमेव  
+निमित्तमात्रं भव सव्यसाचिन्॥  
+
+tasmAt tvam uttishTha yaSa: labhasva
+
+jitvA SatrUn bhunkshva rAjyam samrddham ।  
+
+mayA eva ete nihatA: pUrvam eva
+
+nimittamAtram bhava savyasAcin ॥  
+Meaning:  
+
+Therefore you get up and earn name a n d f a m e conquering your enemies and enjoy the kingdom of prosperity.
+
+These have been killed by Me already. You be just an instrument, Arjuna.
+
+[[P251]] Comments: Arjuna is made to realize that everything happens by the will of the Lord and we are only the instruments in His hands. This is the shattering blow to his ego which originally made him feel remorse for killing his kith and kin. The Lord says that all the kauravAs were already killed by Him, implying that when KrshNa sounded the pAncajanya, it was the death knell of the kauravAs. We decide our future by our own actions. As you sow, so you reap. But we do not know when and how we shall experience the result of our karma which is known only to the Lord. He is the dispenser of the fruits of karma as and when it becomes ripe.
+
+Here two questions may present to the mind. If all are the instruments in the hands of God, when one commits a sin, is it also the will of the Lord? Secondly when someone does something bad to us, is he also the instrument of the Lord? The wise act without attachment and as instruments of God and hence the result of their actions does not adhere to them. Naturally since they are devoid of desire which gives rise to attachment they will not commit any sin. A sin is committed not by the will of the Lord but by our own will. The divine will determines what should happen and when, in accordance with our karma. It is the divine justice and divine grace which punishes as well as rewards. This can be explained as follows. The mother or father gives the proper sense of what is right and what is wrong to the child. But the way the child acts depends on his own karma. And the parents punish or reward him accordingly. But both punishment and reward are out of love only. Similarly the retribution of the Lord is for redemption.
+
+When someone harms us it is also due to our karma and the divine hand could be seen behind it. But if we have faith in Him, He will protect us nevertheless. Yet the one who offends us out of malice will have to suffer the consequence. To us, it is the will of the Lord, but to him it is his own ill will. [[P252]] The Lord says to Arjuna, "You earn name and fame and enjoy the reward of getting the kingdom with prosperity by killing your enemies". The implication here is that whatever good things we get like fame, prosperity etc. is due to the will of the Lord. There is nothing to be elated about it. Also when we get misfortune it is the will of the Lord who is giving us the fruit of our actions but all the same the wise do not worry because they put the burden of protection on the Lord. As He had promised that he will look after the yogakshema of His devotees.
+
+Hence they remain “duhkheshu anudvignamanA: sukheshu vigataspraha:” (BG.2.56).
+</details>

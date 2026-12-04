@@ -16,9 +16,17 @@ title = "32 ये त्वेतदभ्यसूयन्तो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/32_ye_tvetadabhyasUy.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।  
 सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः॥3.32॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+ये त्वेतदभ्यसूयन्तो नानुवर्तन्ति मे मतम्।  
+सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः॥3.32॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,261 @@ title = "32 ये त्वेतदभ्यसूयन्तो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/03_karma-yogaH/32_ye_tvetadabhyasUy.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥3.32॥**ये त्व् एतत्** सर्वम् आत्मवस्तु मच्छरीरतया मदाधारं मच्छेषभूतं मदेकप्रवर्त्त्यम् इति **मे मतं न अनुतिष्ठन्ति** न एवम् अनुसन्धाय सर्वाणि कर्माणि कुर्वते ये च न श्रद्दधते ये च अभ्यसूयन्तो वर्तन्ते **तान्** सर्वेषु ज्ञानेषु विशेषेण मूढान् तत एव **नष्टान् अचेतसो विद्धि।** चेतःकार्यं हि वस्तुयाथात्म्यनिश्चयस् तदभावाद् अचेतसः विपरीतज्ञानाः सर्वत्र विमूढाश्च। एवं प्रकृतिसंसर्गिणस् तद्गुणोद्रेककृतं कर्तृत्वं तच्च परमपुरुषायत्तम् इत्य् अनुसन्धाय कर्मयोगयोग्येन ज्ञानयोगयोग्येन च कर्मयोगस्य सुशकत्वाद् अप्रमादत्वाद् अन्तर्गतात्मज्ञानतया निरपेक्षत्वाद् इतरस्य दुःशकत्वात् सप्रमादत्वात् शरीरधारणाद्यर्थतया कर्मापेक्षत्वात् कर्मयोग एव कर्तव्यः। व्यपदेश्यस्य तु विशेषतः स एव कर्तव्य इति च उक्तम्। अतः परम् अध्यायशेषेण ज्ञानयोगस्य दुःशकतया सप्रमादता उच्यते
+॥3.32॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥3.32॥ व्यतिरेक-निन्दयाप्य् उक्तार्थ-प्राशस्त्यातिरेक उच्यत इत्य् अभिप्रायेणाह -- **भगवद्** इति।  
+पूर्वोक्त-व्यतिरेक-रूपत्वाद् अभ्यसूयोक्तिर् अश्रद्धोपलक्षणतयेत्य् अभिप्रायेण **अश्रद्दधानानाम्** इत्याद्य् उक्तम्।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**ये त्व् एतत्** सर्वम् आत्म-वस्तु मच्-छरीरतया मद्-आधारं मच्-छेष-भूतं मद्-एक-प्रवर्त्यम् इति **मे मतं नानुतिष्ठन्ति** -- नैवम् अनुसन्धाय सर्वाणि कर्माणि कुर्वते,  
+ये च न श्रद्दधते, ये चाभ्यसूयन्तो वर्तन्ते --  
+**तान्** सर्वेषु ज्ञानेषु विशेषेण मूढान्, तत एव **नष्टान् अचेतसो विद्धि**।
 
-॥3.32॥ व्यतिरेकनिन्दयाऽप्युक्तार्थप्राशस्त्यातिरेक उच्यत इत्यभिप्रायेणाह भगवदिति। पूर्वोक्तव्यतिरेकरूपत्वादभ्यसूयोक्तिरश्रद्धोपलक्षणतयेत्यभिप्रायेणअश्रद्दधानानामित्याद्युक्तम्। आधेयं शेषभूतं विधेयमपि हि शरीरमित्यभिप्रायेणमदाधारमित्यादिपदत्रयं स्वरूपस्थितिप्रवृत्तितादधीन्यपरं च। परबुद्धिवृत्तिविशेषरूपं मतं कथमनुष्ठेयमननुष्ठेयं वा सिद्धवस्तुनि च कथमनुष्ठानम् इत्यत्राभिप्रेताध्याहारेणाह नैवमनुसन्धायेति। सर्वेषु ज्ञानेषु विशेषेण मूढान् इति यथावस्थितात्मस्वरूपानभिज्ञतयाअहं मम इत्यादिषु सर्वेषु ज्ञानेषु ज्ञातव्यवस्तूनां यथावस्थितस्वरूपप्रकारानभिज्ञानित्यर्थः। नष्टानिति पुरुषार्थातियोग्यानित्यर्थः। किं तत्त्वज्ञानरहितस्यान्तःकरणमपि नास्ति इत्यत्राह चेतःकार्यमिति। कार्यादर्शनात् कारणं नास्तीत्युपचर्यत इति भावः। फलितमाह विपरीतज्ञानाः सर्वत्र विमूढाश्चेति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-3.32 But those who do not follow this view of Mine, namely, that the self has Me for Its support, is subservient to Me and is actuated by Me only, i.e., those who do not perform all acts contemplating in this way as also those who have no faith in the meaning of the Sastras and calumniate them - know them to be extremely deluded and devoid of reasoning and knowledge and conseently completely lost. For, the function of the mind is the determination of the real nature of things, and in its absence, those mentioned above are devoid of reason, and therefore apostates in knowledge and extremely deluded in all ways. For one united with the Prakrti (body), the sense of agency results from the preponderance of the Gunas of Prakrti. But this agency really rests with the Supreme Person. Contemplating thus, Karma Yoga alone should be practised by both - those who are competent for Karma Yoga only and those who are competent for Jnana Yoga. The implied superiority of Karma Yoga has the following justifications; it is easy to perform, free from liability to lapse, and independent of anything else; it comprises the knowledge of the self also within its scope. On the other hand Jnana Yoga is difficult to practise, is not free from the liability to lapse, leaves one dependent on actions for the sustenance of the body etc. And for a distinguished perosn, this (i.e., Karma Yoga) is especially what ought to be practised. Next, till the end of this chapter, it is explained how Jnana Yoga, being difficult, is liable to lead to lapses.
+But those who do not follow this view of Mine, namely, that the self has Me for Its support, is subservient to Me and is actuated by Me only, i.e., those who do not perform all acts contemplating in this way as also those who have no faith in the meaning of the Sastras and calumniate them - know them to be extremely deluded and devoid of reasoning and knowledge and conseently completely lost.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+आधेयं शेष-भूतं विधेयम् अपि हि शरीरम् इत्य् अभिप्रायेण  
+**मद्-आधारम्** इत्यादि-पद-त्रयं स्वरूप-स्थिति-प्रवृत्ति-तादधीन्य-परं च।  
+
+> पर-बुद्धि-वृत्ति-विशेष-रूपं मतं  
+> कथम् अनुष्ठेयम् अननुष्ठेयं वा?  
+> सिद्ध-वस्तुनि च कथम् अनुष्ठानम्?
+
+इत्य् अत्राभिप्रेताध्याहारेणाह -- **नैवम् अनुसन्धायेति**।  
+
+**सर्वेषु ज्ञानेषु विशेषेण मूढान्** इति --  
+यथावस्थितात्म-स्वरूपानभिज्ञतया "अहं मम" इत्यादिषु सर्वेषु ज्ञानेषु  
+ज्ञातव्य-वस्तूनां यथावस्थित-स्वरूप-प्रकारानभिज्ञान् इत्य् अर्थः।  
+
+**नष्टान्** इति -- पुरुषार्थातियोग्यान् इत्य् अर्थः।
+</details>
+</details>
+
+चेतः-कार्यं हि वस्तु-याथात्म्य-निश्चयस्,  
+तद्-अभावाद् अचेतसो विपरीत-ज्ञानाः सर्वत्र विमूढाश् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+For, the function of the mind is the determination of the real nature of things, and in its absence, those mentioned above are devoid of reason, and therefore apostates in knowledge and extremely deluded in all ways.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> किं तत्त्व-ज्ञान-रहितस्यान्तःकरणम् अपि नास्ति?
+
+इत्य् अत्राह -- **चेतः-कार्यम्** इति।  
+कार्यादर्शनात् कारणं नास्तीत्य् उपचर्यत इति भावः।  
+फलितम् आह -- **विपरीत-ज्ञानाः सर्वत्र विमूढाश् चेति**।
+</details>
+</details>
+
+एवं प्रकृति-संसर्गिणस् तद्-गुणोद्रेक-कृतं कर्तृत्वं,  
+तच् च परम-पुरुषायत्तम् इत्य् अनुसन्धाय,  
+कर्म-योग-योग्येन ज्ञान-योग-योग्येन च  
+कर्म-योगस्य सुशकत्वाद् अप्रमादत्वाद् अन्तर्गतात्म-ज्ञानतया निरपेक्षत्वाद्,  
+इतरस्य दुःशकत्वात् सप्रमादत्वाच् छरीर-धारणाद्य्-अर्थतया कर्मापेक्षत्वात्  
+कर्म-योग एव कर्तव्यः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+For one united with the Prakrti (body), the sense of agency results from the preponderance of the Gunas of Prakrti. But this agency really rests with the Supreme Person. Contemplating thus, Karma Yoga alone should be practised by both - those who are competent for Karma Yoga only and those who are competent for Jnana Yoga. The implied superiority of Karma Yoga has the following justifications; it is easy to perform, free from liability to lapse, and independent of anything else; it comprises the knowledge of the self also within its scope. On the other hand Jnana Yoga is difficult to practise, is not free from the liability to lapse, leaves one dependent on actions for the sustenance of the body etc.
+</details>
+</details>
+
+व्यपदेश्यस्य तु विशेषतः स एव कर्तव्य इति चोक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+And for a distinguished perosn, this (i.e., Karma Yoga) is especially what ought to be practised.
+</details>
+</details>
+
+अतः परम् अध्याय-शेषेण ज्ञान-योगस्य दुःशकतया सप्रमादतोच्यते --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Next, till the end of this chapter, it is explained how Jnana Yoga, being difficult, is liable to lead to lapses.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'But whoso, blaspheming, carry not out this, My edict,—know them to be blind to all knowledge; and, bereft of understanding, (to be) lost.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P83]] Sloka 32
+
+भगवदभिमतम्  
+भगवदभिमतम् औपनिषदम्  
+औपनिषदम्  
+औपनिषदम् अर्थम्  
+अर्थम्  
+अर्थम् अननुतिष्ठताम्  
+अननुतिष्ठताम्  
+अननुतिष्ठताम् अश्रद्दधानाम्  
+अश्रद्दधानाम्  
+अश्रद्दधानाम् अभ्यसूयतां  
+अभ्यसूयतां  
+अभ्यसूयतां च दोषम्  
+दोषम्  
+दोषम् आह  
+आह  
+आह –  
+
+The importance of the teachings in previous sloka is again highlighted by ridiculing those who do not follow them. The following sloka, though addresses two of the categories told earlier,
+
+those who do not have अनुष्ठान and those who have असूया – these can happen mainly due to not  
+having श्रद्धा and hence that is indicated in bhashya as अश्रद्दधानाम्.  
+येयेयेये त्वेतदभ्यसूयन्तो  
+त्वेतदभ्यसूयन्तो  
+त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति  
+नानुतिष्ठन्ति  
+नानुतिष्ठन्ति मेमेमेमे मतम्  
+मतम्  
+मतम् ।  
+सर्वज्ञानविमूढांस्तान्  
+सर्वज्ञानविमूढांस्तान् विद्धि  
+विद्धि  
+विद्धि नष्टानचेतसः  
+नष्टानचेतसः  
+नष्टानचेतसः ।।।।।।।। 32 ॥  
+32 ॥  
+
+Page 83 of 110
+
+[[P84]] येतु Others who, एतत् अभ्यसूयन्त: being envious of this system of thought of mine मे मतं नानितिष्ठन्ति  
+do not put to practice these teachings of mine तान् सर्वज्ञानविमूढान् विद्धि know them as ignorant of  
+all knowledge नष्टान् and so, lost अचेतस: विद्धि and not having the knowledge of reality.  
+येयेयेये तुतुतुतु एतत्  
+एतत्  
+एतत् सर्वम्  
+सर्वम्  
+सर्वम् आत्मवस्तु  
+आत्मवस्तु  
+आत्मवस्तु मच्छरीरतया  
+मच्छरीरतया  
+मच्छरीरतया मदाधारं  
+मदाधारं  
+मदाधारं मच्छेषभूतं  
+मच्छेषभूतं  
+मच्छेषभूतं मदेकप्रवर्त्त्यम्  
+मदेकप्रवर्त्त्यम्  
+मदेकप्रवर्त्त्यम् इति  
+इति  
+इति मेमेमेमे मतं  
+मतं  
+मतं न अनुतिष्ठन्ति  
+अनुतिष्ठन्ति  
+अनुतिष्ठन्ति न एवम्  
+एवम्  
+अनुसन्धाय  
+अनुसन्धाय सर्वाणि  
+सर्वाणि  
+सर्वाणि कर्माणि  
+कर्माणि  
+कर्माणि कुर्वते  
+कुर्वते  
+कुर्वते, , , , येयेयेये च न श्रद्दधते  
+श्रद्दधते  
+श्रद्दधते, , , , येयेयेये च अभ्यसूयन्तो  
+अभ्यसूयन्तो  
+अभ्यसूयन्तो वर्तन्ते  
+वर्तन्ते  
+वर्तन्ते, , , , तान्  
+तान्  
+तान् सर्वेषु  
+सर्वेषु  
+सर्वेषु ज्ञानेषु  
+ज्ञानेषु  
+ज्ञानेषु विशेषेण  
+विशेषेण  
+विशेषेण मूढान्  
+मूढान्  
+मूढान् तत  
+तत  
+तत एव  
+एव  
+नष्टान्  
+नष्टान् अचेतसो  
+अचेतसो  
+अचेतसो विद्धि  
+विद्धि  
+विद्धि । चेतः  
+चेतः  
+चेतः कार्यं  
+कार्यं  
+कार्यं हि  
+हि  
+हि वस्तुयाथात्म्यनिश्च  
+यः  
+वस्तुयाथात्म्यनिश्च  
+यः, , , , तदभावाद्  
+तदभावाद्  
+तदभावाद् अचेतसः  
+अचेतसः  
+अचेतसः विपरीतज्ञानाः  
+विपरीतज्ञानाः  
+विपरीतज्ञानाः सर्वत्र  
+सर्वत्र  
+सर्वत्र विमूढाश्च  
+विमूढाश्च  
+।  
+ये तु एतत् सर्वम् आत्मवस्तु मच्छरीरतया मदाधारं मच्छेषभूतं मदेकप्रवर्त्त्यम् – The three words मदाधारं, मच्छेषभूतं,  
+मदेकप्रवर्त्यं are the three aspects defining शरीर – also told as आधेय, विधेय, शेषभूत. Means the स्वरूप,  
+स्थिति, प्रवृत्ति all are under HIS command and control. This is told by Sri Alavandar as स्वाधीन  
+त्रिविध चेतनाचेतन स्वरूप-स्थिति-प्रवृत्तिभेदम्.  
+इति मे मतं न अनुतिष्ठन्ति न एवम् अनुसन्धाय सर्वाणि कर्माणि कुर्वते – The performance of another person’s  
+मत – which is of the nature of the opinion or mental activities of another person is अनुसन्धान – as  
+told in Bhashya एवम् अनुसन्धाय सर्वाणि कर्माणिकुर्वते. That is a follower should contemplate or be firm  
+
+in his mind in that same way and do all acts.
+
+ये च न श्रद्दधते, ये च अभ्यसूयन्तो वर्तन्ते, तान् सर्वेषु ज्ञानेषु विशेषेण मूढान् – Because they do not have the  
+
+knowledge of the real nature of the Self, they do not know what is to be known in reality as the
+
+nature of objects in the usages such as अहं, मम etc. So they lack real knowledge in all the acts of  
+
+knowing, with respect to everything they do. Anything that one does, the real knowledge of who is doing, who is the benefactor of fruits, who owns the acts and so on is lacking for them. This is
+
+the explanation of mula sloka सर्वज्ञानविमूढान्.  
+तत एव नष्टान् अचेतसो विद्धि – They are lost – means they are not eligible for attaining any पुरुषार्थ –  
+
+attaining what is to be desired by people. They are without a mind – does it mean those who do
+
+not have the knowledge of the reality are without अन्त:करण or mind? Answer is-  
+चेतः कार्यं हि वस्तुयाथात्म्यनिश्च  
+यः, तदभावाद् अचेतसः विपरीतज्ञानाः सर्वत्र विमूढाश्च  
+
+– That is explained here. It
+
+is said so in गौणार्थ – secondary sense. Because of absence of effect, cause is also absent is  
+
+what is told here in secondary sense. The real function of the mind is not seen in them. The gist is that they are having wrong knowledge about everything. Those who have knowledge of reality Page 84 of 110
+
+[[P85]] (वस्तुयाथात्म्यनिश्च  
+य) are called बुद्धिवन्तs and those who do not have such knowledge are without  
+बुद्धि. That is the meaning here. If one is called knowledgeable, then such a person should have  
+
+the knowledge of reality – because that is the effect of the presence of mind or that is the function of the mind.
 </details>
 </details>
 
@@ -52,6 +297,18 @@ title = "32 ये त्वेतदभ्यसूयन्तो"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/32_ye_tvetadabhyasUy.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥3.32॥ **ये तु** तद् विपरीताः **एतत्** मम मतम् **अभ्यसूयन्तः  
+निन्दन्तः न अनुतिष्ठन्ति** नानुवर्तन्ते **  
+मे मतम्** सर्वेषु ज्ञानेषु विविधं मूढाः ते।  
+**सर्व-ज्ञान-विमूढान् तान् विद्धि** जानीहि **नष्टान्** नाशं गतान् **अचेतसः** अविवेकिनः॥  
+कस्मात् पुनः कारणात् त्वदीयं मतं नानुतिष्ठन्ति  
+पर-धर्मान् अनुतिष्ठन्ति स्व-धर्मं च नानुवर्तन्ते  
+त्वत्-प्रतिकूलाः कथं न बिभ्यति त्वच्छासनातिक्रम-दोषात् तत्राह
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥3.32॥ **ये तु** तद्विपरीताः **एतत्** मम मतम् **अभ्यसूयन्तः निन्दन्तः न अनुतिष्ठन्ति** नानुवर्तन्ते **मे मतम्** सर्वेषु ज्ञानेषु विविधं मूढाः ते। **सर्वज्ञानविमूढान् तान् विद्धि** जानीहि **नष्टान्** नाशं गतान् **अचेतसः** अविवेकिनः॥ कस्मात् पुनः कारणात् त्वदीयं मतं नानुतिष्ठन्ति परधर्मान् अनुतिष्ठन्ति स्वधर्मं च नानुवर्तन्ते त्वत्प्रतिकूलाः कथं न बिभ्यति त्वच्छासनातिक्रमदोषात् तत्राह
@@ -80,45 +337,59 @@ from transgressing Your ;ndments; As to that, the Lord says:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.32॥ भगवन्मताननुवर्तिनां प्रत्यवायित्वं प्रत्याययति **ये त्विति।**
-तद्विपरीतत्वं भगवन्मतानुवर्तिभ्यो वैपरीत्यंतदेव दर्शयति
-**एतदित्यादिना।** अभ्यसूयन्तस्तत्रासन्तमपि दोषमुद्भावयन्त इत्यर्थः।
-सर्वज्ञानानि सगुणनिर्गुणविषयाणि। प्रमाणप्रमेयप्रयोजनविभागतो विविधत्वम्।
+॥3.32॥ भगवन्-मताननुवर्तिनां प्रत्यवायित्वं प्रत्याययति **ये त्विति।**
+तद् विपरीतत्वं भगवन्-मतानुवर्तिभ्यो वैपरीत्यंतदेव दर्शयति
+**एतद् इत्य्-आदिना।** अभ्यसूयन्तस्तत्रासन्तम् अपि  
+दोषम् उद्भावयन्त इत्य् अर्थः।
+सर्व-ज्ञानानि सगुण-निर्गुण-विषयाणि।  
+प्रमाण-प्रमेय-प्रयोजन-विभागतो विविधत्वम्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.32॥ विपक्षे दोषमाह **येत्विति।** सर्वशब्द ईश्वरवाची। सर्वं समाप्नोषि
-ततोऽसि सर्वः इति निर्वचनात्। तस्य ज्ञाने विषये विशेषेण
-मूढान्पारोक्ष्येणापि ते ईश्वरमजानन्तो देहमात्रनिष्ठास्तान्
-नष्टान्स्वर्गापवर्गभ्रष्टान् अचेतसः विवेकशून्यान्।
+॥3.32॥ विपक्षे दोषम् आह **येत्विति।** सर्व-शब्द ईश्वर-वाची।  
+सर्वं समाप्नोषि
+ततो ऽसि सर्वः इति निर्वचनात्।  
+तस्य ज्ञाने विषये विशेषेण
+मूढान्पारोक्ष्येणापि ते ईश्वरम् अजानन्तो देह-मात्र-निष्ठास्तान्
+नष्टान् स्वर्गापवर्ग-भ्रष्टान् अचेतसः विवेक-शून्यान्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.32॥ येतु तद्विपरीताः श्रद्धाहीना एतन्मम मतमभ्यसूयन्तः गुणेऽपि
-दोषमारोप्य निन्दन्तः नानुतिष्ठन्ति तान् कर्मज्ञाने सगुणज्ञाने
-निर्गुणज्ञाने चेति सर्वेषु ज्ञानेषु विविधप्रमाणप्रमेयप्रयोजनविभागे
-मूढान् सर्वप्रकारेणायोग्यान् अचेतसोऽविवेकिनो दुष्टचेतसो नष्टान्
-सर्वपुरुषार्थेभ्यो भ्रष्टान् विद्धि। सर्वशब्द ईश्वरवाचीसर्वं समाप्नोषि
-ततोऽसि सर्वः इति निर्वचनात्। तस्य ज्ञाने इति व्याख्यानं तुक्तव्याख्याने
-ईश्वरज्ञानस्यान्तर्भावात् व्यर्थमेव लोकप्रसिद्धित्याग इत्यत उपेक्ष्यम्।
+॥3.32॥ येतु तद् विपरीताः श्रद्धाहीना एतन्-मम मतम् अभ्यसूयन्तः गुणे ऽपि
+दोषम् आरोप्य निन्दन्तः नानुतिष्ठन्ति  
+तान् कर्म-ज्ञाने सगुण-ज्ञाने
+निर्गुण-ज्ञाने चेति सर्वेषु ज्ञानेषु विविध-प्रमाण-प्रमेय-प्रयोजन-विभागे
+मूढान् सर्व-प्रकारेणायोग्यान् अचेतसो ऽविवेकिनो दुष्ट-चेतसो नष्टान्
+सर्व-पुरुषार्थेभ्यो भ्रष्टान् विद्धि।  
+सर्व-शब्द ईश्वर-वाचीसर्वं समाप्नोषि
+ततो ऽसि सर्वः इति निर्वचनात्।  
+तस्य ज्ञाने इति व्याख्यानं तुक्तव्याख्याने
+ईश्वर-ज्ञानस्यान्तर्भावात् व्यर्थम् एव लोक-प्रसिद्धित्याग इत्य् अत उपेक्ष्यम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.32॥ एवमन्वये गुणमुक्त्वा व्यतिरेके दोषमाह तुशब्दः
-श्रद्धावद्वैधर्म्यमश्रद्धां सूचयति। तेन ये नास्तिक्यादश्रद्दधाना
-अभ्यसूयन्तो दोषमुद्भावयन्तः एतन्मम मतं नानुवर्तन्ते तानचेतसो
-दुष्टचित्तान् अतएव सर्वज्ञानविमूढान् सर्वत्र कर्मणि ब्रह्मणि सगुणे
-निर्गुणे च यज्ज्ञानं तत्र विविधं प्रमाणतः प्रमेयतः प्रयोजनतश्च मूढान्
-सर्वप्रकारेणायोग्यान्नष्टान् सर्वपुरुषार्थभ्रष्टान्विद्धि जानीहि।
+॥3.32॥ एवम् अन्वये गुणम् उक्त्वा व्यतिरेके दोषम् आह तुशब्दः
+श्रद्धावद् वैधर्म्यम् अश्रद्धां सूचयति।  
+तेन ये नास्तिक्यादश्रद्-दधाना
+अभ्यसूयन्तो दोषम् उद्भावयन्तः एतन्-मम मतं नानुवर्तन्ते तान चेतसो
+दुष्ट-चित्तान् अतएव सर्व-ज्ञान-विमूढान् सर्वत्र कर्मणि ब्रह्मणि सगुणे
+निर्गुणे च यज्-ज्ञानं तत्र विविधं प्रमाणतः प्रमेयतः प्रयोजनतश् च मूढान्
+सर्व-प्रकारेणायोग्यान् नष्टान् सर्व-पुरुषार्थ-भ्रष्टान् विद्धि जानीहि।
 </details>
-
 
 <details><summary>रामरायः - ३२</summary>
 
-ये त्विति। तद्विपरीताः पूर्वोक्तकर्मयोगिपरीताः, न तु ज्ञानयोगिन इति भ्रमितव्यम् , व्याघातात्। किन्तु ज्ञानयोगिभ्यः कर्म- योगिभ्योऽपि भिन्ना इति बोध्यम्। सर्वज्ञानविमूढान् तानचेतसो नष्टान् विद्धीत्यन्वयः। सर्वज्ञानेषु विमूढाः सर्वज्ञानविषयक- मोहाक्रान्ताः, सर्वविधज्ञानशून्या इत्यर्थः। नाशं नरकप्राप्तिस्थावरादिजन्मप्राप्तिरूपमिति भावः॥३२॥
+ये त्विति।  
+तद् विपरीताः पूर्वोक्त-कर्म-योगि-परीताः,  
+न तु ज्ञानयोगिन इति भ्रमितव्यम् , व्याघातात्।  
+किन्तु ज्ञान-योगिभ्यः कर्म- योगिभ्यो ऽपि भिन्ना इति बोध्यम्।  
+सर्व-ज्ञान-विमूढान् तानचेतसो नष्टान् विद्धीत्य् अन्वयः।  
+सर्व-ज्ञानेषु विमूढाः सर्वज्ञानविषयक-  
+मोहाक्रान्ताः, सर्व-विध-ज्ञान-शून्या इत्य् अर्थः।  
+नाशं नरक-प्राप्ति-स्थावरादि-जन्म-प्राप्ति-रूपम् इति भावः॥३२॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -128,14 +399,32 @@ But those who, carping at this, My teaching, practise it not,—know them as del
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-ये त्विति । ये त्वविवेकिनो ब्राह्मणादयो दुरहंकारा एतदुक्तं ममेश्वरस्य मतं शासनमभ्यसूयन्तोऽत्यन्तं दूषयन्तः सन्तो नानुतिष्ठन्ति दुराग्रहेण मदाज्ञां न कुर्वते सर्वज्ञानविमूढान् सर्वात्मकत्वाद्व्रह्म सर्वमित्युच्यते, तद्विषयकं ज्ञानं सर्वज्ञानं तस्मिन् विषये विशिष्य मूढांस्तान्सर्वज्ञानविमूढान्, अचेतसो विचेतसोऽविवेकिनः, कर्म बहुसाधनसाध्यं क्लेशभूयिष्ठमदृष्टफलं चातस्तत्संन्यास एव परमसुखमित्येवं विपरीतबुद्धयस्तान् संन्यासानर्हानकर्मनिष्ठान् जनान्नष्टान् विनष्टपुण्यलोकान्विद्धि । स्वधर्मं परित्यज्य परधर्मे वर्तमानाः स्वयमेव विपरीतबुद्ध्या विनश्येयुरित्यर्थः ।  
-मम मतमनादृत्य कर्तव्यं कर्म संन्यस्य स्थाणुवत्तूष्णीमास्मह इति ये तु मन्यन्ते तेषां प्रकृत्यधीनानामचलिवा तूष्णीमासनं न घटते । ज्ञानिनामप्यजयायाः प्रकृतेर्मम मायाया निग्रहस्यातिदुष्करत्वादिति । ‘कार्यते ह्यवशः कर्म’ इति वचनार्थमेव पुनर्द्रढयति मूढानां कर्मणि नियमनार्थम्—
+ये त्विति ।  
+ये त्व-विवेकिनो ब्राह्मणादयो दुरहंकारा  
+एतद् उक्तं ममेश्वरस्य मतं शासनम् अभ्यसूयन्तो ऽत्यन्तं दूषयन्तः सन्तो नानुतिष्ठन्ति  
+दुराग्रहेण मदाज्ञां न कुर्वते सर्व-ज्ञान-विमूढान् सर्वात्मकत्वाद्व्रह्म  
+सर्वमित्युच्यते, तद् विषयकं ज्ञानं  
+सर्व-ज्ञानं तस्मिन् विषये विशिष्य मूढांस्तान्सर्व-ज्ञान-विमूढान्, अचेतसो विचेतसो ऽविवेकिनः, कर्म  
+बहु-साधन-साध्यं क्लेश-भूयिष्ठम् अदृष्ट-फलं चातस्तत्-संन्यास एव परम-सुखम् इत्येवं विपरीत-बुद्धयस्तान् संन्यासानर्हान-कर्म-निष्ठान् जनान्नष्टान् विनष्ट-पुण्य-लोकान् विद्धि ।  
+स्व-धर्मं परित्यज्य पर-धर्मे वर्तमानाः स्वयम् एव विपरीत-बुद्ध्या विनश्येयुर् इत्यर्थः ।  
+मम मतमनादृत्य कर्तव्यं कर्म संन्य् अस्य स्थाणुवत्तूष्णीमास्मह इति ये तु मन्यन्ते  
+तेषां प्रकृत्य्-अधीनानामचलिवा तूष्णीमासनं न घटते ।  
+ज्ञानिनाम् अप्य् अजयायाः प्रकृतेर् मम मायाया निग्रहस्यातिदुष्करत्वाद् इति ।  
+‘कार्यते ह्यवशः कर्म’ इति वचनार्थम् एव  
+पुनर् द्रढयति मूढानां कर्मणि नियमनार्थम्—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-ये त्विति । ये तु तद्विपरीताः एतन्मदीयं मतमभ्यसूयन्तः सन्तो नानुतिष्ठन्ति । तदनुष्ठानाभावाविर्भूतस्वबुद्धिदोषात् निर्दोषे मदीये मते ऽपि दोषमारोप्य यतो नानुवर्तन्ते तूलाविद्याऽऽवृतदृष्टित्वात् ; अतः अचेतसः सर्वेषु सगुणनिर्गुणात्मकविराड्ढिरण्यगर्भेशसाक्षिज्ञानेषु विक्षेपद्वयकबलितदृष्टित्वात् विमूढं चित्तं येषां तान् सर्वज्ञानविमूढानत एव नष्टान्विद्धि, नित्यप्रबोधाभावात् ।  
-केवलराजशासनमपि न केनापि लङ्घयितुं शक्यते ; यान्विना क्षणमात्रमपि जगच्चक्रं न चलति ऽभीषा ‘स्माद्वातः पवते’ इत्यादि श्रुत्यनुरोधेन तादृशा वातादयो ऽपि महाक्रोधवशंवदप्राणान्तिकदण्डोद्यतकरराजपरिसरवर्तिभृत्या इव नित्यं भीताः सन्तः अद्यापि यच्छासनं शिरसा धृत्वा स्वे स्वे कर्मणि प्रवर्तन्ते । एवं चण्डशासने त्वयि सति सर्वे त्वन्मतानुसारेण निष्कामाः सन्तः सर्वेन्द्रियनिग्रहपूर्वकं स्वधर्मानुष्ठानं विना परधर्मान् कस्मात्कुर्वन्तीति तत्राह—
+ये त्विति ।  
+ये तु तद् विपरीताः एतन्-मदीयं मतम् अभ्यसूयन्तः सन्तो नानुतिष्ठन्ति ।  
+तद् अनुष्ठानाभावाविर्भूतस्व-बुद्धि-दोषात् निर्दोषे मदीये मते ऽपि दोषम् आरोप्य  
+यतो नानुवर्तन्ते तूलाविद्याऽऽवृत-दृष्टित्वात् ; अतः अचेतसः सर्वेषु सगुण-निर्गुणात्मकविराड्ढिरण्य-गर्भेश-साक्षि-ज्ञानेषु विक्षेप-द्वयक-बलित-दृष्टित्वात् विमूढं चित्तं येषां तान् सर्व-ज्ञान-विमूढानत एव नष्टान् विद्धि, नित्य-प्रबोधाभावात् ।  
+केवल-राज-शासनम् अपि न केनापि लङ्घयितुं शक्यते ;  
+यान्विना क्षण-मात्रम् अपि जगच्-चक्रं न चलति ऽभीषा ऽस्माद्वातः पवतेऽ इत्यादि श्रुत्य्-अनुरोधेन तादृशा वातादयो ऽपि महा-क्रोध-वशंवदप्राणान्तिक-दण्डोद्यत-कर-राज-परिसर-वर्ति-भृत्या इव नित्यं भीताः सन्तः  
+अद्यापि यच्-छासनं शिरसा धृत्वा स्वे स्वे कर्मणि प्रवर्तन्ते ।  
+एवं चण्ड-शासने त्वयि सति सर्वे त्वन्-मतानुसारेण निष्कामाः सन्तः सर्वेन्द्रिय-निग्रह-पूर्वकं स्वधर्मानुष्ठानं विना पर-धर्मान् कस्मात् कुर्वन्तीति तत्राह—
+</details>
 </details>
 </details>
 
@@ -362,3 +651,17 @@ But those who carp at my opinion and do not act upon it, know them to be devoid 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P240]] SLOKAM 32  
+ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।  
+सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः॥  
+ye tu etat abhyasUyanta: na anutishThanti me matam ।  
+sarvaj~nAnavimUDhAn tAn viddhi nashTAn acetasa: ॥  
+Meaning:  
+
+Those who cavil and do not follow my teachings, Know them to be lost, devoid of all knowledge and insensate.
+
+Comments: Men are of two kinds. Those who believe in the scriptural teachings and those who do not! The former may find it difficult to follow the teachings such as karma yoga but believe that it is the right path and may strive towards it. KrshNa shows sympathy on such people which is displayed in the next sloka. The latter do not believe and do not want to follow the path for salvation and indulge in sensual pleasures. Such people have lost their reasoning and are no better than animals, overpowered with rajas and tamas. KrshNa describes about them in detail in a later chapter. Thus they are lost and proceed downwards in the ladder of evolution and may not try to elevate themselves for many lives until it is time for them to see the error of their ways.
+</details>

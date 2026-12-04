@@ -16,9 +16,17 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/12_bhakti-yogaH/10_abhyAse-pyasamart.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो भव।  
 मदर्थमपि कर्माणि कुर्वन् सिद्धिमवाप्स्यसि॥12.10॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+अभ्यासेऽप्यसमर्थः सन् मत्कर्मपरमो भव।  
+मदर्थमपि कर्माणि कुर्वन् सिद्धिमवाप्स्यसि॥12.10॥
+</details>
 </details>
 
 </div>
@@ -26,10 +34,11 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/12_bhakti-yogaH/10_abhyAse-pyasamart.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥12.10॥ अथ एवं-विध-स्मृत्य्-अभ्यासे **अप्य् असमर्थो ऽसि**
+॥12.10॥ अथैवं-विध-स्मृत्य्-अभ्यासे **अप्य् असमर्थो ऽसि**
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥12.10॥ चिराभ्यस्तेषु प्रत्यक्षेषु शीघ्रलभ्येषु भोग्येषु प्रसक्तस्य मनसो दुर्निग्रहत्वाद्  
@@ -41,10 +50,16 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 अथशब्दोऽत्रानुषक्तः।  
 **एवंविधत्वं** निरतिशय-प्रेम-गर्भत्वम्।
 </details>
+</details>
 
 **मत्कर्मपरमो भव** मदीयानि कर्माण्य् आलय-निर्माणोद्यान-करण-- प्रदीपारोपण-- मार्जनाभ्युक्षणोपलेपन-- पुष्पापहरण- पूजनोद्वर्तन-- नाम-कीर्तन-- प्रदक्षिण-नमस्कार-स्तुत्य्-आदीनि;  
-तान्य् अत्य्-अर्थ-प्रियत्वेन आचर।
+तान्य् अत्य्-अर्थ-प्रियत्वेनाचर।
 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+If you are incapable of practising remembrance in the above manner, then devote yourself to 'My deeds.' Such devotional acts consist in the construction of temples, laying out temple gardens, lighting up lamps therein, sweeping, sprinkling water and plastering the floor of holy shrines, gathering flowers, engaging in My worship, chanting My names, circumambulating My temples, praising Me, prostrating before Me etc. Do these with great affection.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -60,7 +75,6 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 इत्य् अभिप्रायेण - आलयनिर्माणेत्यादिकम् उक्तम्।
 </details>
 
-
 <details><summary>वेङ्कटनाथः</summary>
 
 परमशब्दाभिप्रेतम् आह - **तान्य् अत्यर्थप्रियत्वेनाचरेति**।  
@@ -69,13 +83,19 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 
 इति पूर्वश्लोकोक्ता प्राप्तिर् एवात्रापि  
 सिद्धि-शब्देन विवक्षितेति  
-तत्-स्थान-प्राप्त्या प्रतीयते।  
+तत्-स्थान-प्राप्त्या प्रतीयते।
 </details>
-
+</details>
 
 अत्यर्थप्रियत्वेन **मदर्थं कर्माणि कुर्वन्न् अपि**  
 अचिराद् अभ्यास-योग-पूर्विकां मयि स्थिरां चित्त-स्थितिं लब्ध्वा  
 मत्-प्राप्तिरूपां **सिद्धिम् अवाप्स्यसि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Even performing such works which are exceedingly dear to Me, you will, before long, get your mind steadily focused on Me as through the practice of repetitions, and will gain perfection through attaining Me.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -90,20 +110,223 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 इत्य् अभिप्रायेण अचिराद् इत्य् उक्तम्।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-[रामानुजीये संवलितम्। ]
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-12.10 If you are incapable of practising remembrance in the above manner, then devote yourself to 'My deeds.' Such devotional acts consist in the construction of temples, laying out temple gardens, lighting up lamps therein, sweeping, sprinkling water and plastering the floor of holy shrines, gathering flowers, engaging in My worship, chanting My names, circumambulating My temples, praising Me, prostrating before Me etc. Do these with great affection. Even performing such works which are exceedingly dear to Me, you will, before long, get your mind steadily focused on Me as through the practice of repetitions, and will gain perfection through attaining Me.
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'If for this effort also, thou art unfit, then devote thyself to My works. Doing works for My sake, thou shalt gain the Goal.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P18]] Sloka 12.10
+
+अभ्यासेऽप्यसमर्थोऽसि  
+अभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो  
+मत्कर्मपरमो  
+मत्कर्मपरमो भव  
+भव  
+भव ।  
+मदर्थमपि  
+मदर्थमपि कर्माणि  
+कर्माणि  
+कर्माणि कुर्वन्सिद्धिमवाप्स्यसि  
+कुर्वन्सिद्धिमवाप्स्यसि  
+कुर्वन्सिद्धिमवाप्स्यसि ।।।।।।।। 10 ॥  
+10 ॥  
+अभ्यासेऽपि असमर्थोऽसि If you are incapable of practicing this kind of repeated contemplation also  
+मत्कर्मपरम: भव engage single-mindedly in acts performed for my sake. मदर्थं कर्माणि कुर्वन्नपि सिद्धिम्  
+अवाप्स्यसि you will attain your purpose when engaged in karmas performed only for my  
+
+satisfaction.
+
+अथ  
+अथ एवंविध  
+एवंविध  
+एवंविध-स्मृत्यभ्यासेस्  
+मृत्यभ्यासेस्  
+मृत्यभ्यासे अपि  
+अपि  
+अपि असमर्थः  
+असमर्थः  
+असमर्थः असि  
+असि  
+असि, मत्कर्मपरमो  
+मत्कर्मपरमो  
+मत्कर्मपरमो भव  
+भव  
+भव - मदीयानि  
+मदीयानि  
+मदीयानि कर्माणि  
+कर्माणि  
+कर्माणि आलयनिर्माणोद्यानकरण  
+आलयनिर्माणोद्यानकरण  
+आलयनिर्माणोद्यानकरण-  
+प्रदीपारोपण  
+प्रदीपारोपण-मार्जनाभ्युक्षणोपलेपन  
+मार्जनाभ्युक्षणोपलेपन  
+मार्जनाभ्युक्षणोपलेपन-पुष्पाहरण  
+पुष्पाहरण  
+पुष्पाहरण-पूपूपूपूजाप्रव  
+जाप्रव  
+जाप्रवर्तन  
+र्तन  
+र्तन-नाम  
+नाम  
+नामसंसंसंसंकीर्तन  
+कीर्तन  
+कीर्तन-प्रदक्षिण  
+प्रदक्षिण  
+प्रदक्षिण-स्तुतिस्  
+तुतिस्  
+तुति-नमस्का  
+नमस्का  
+नमस्कारा  
+रारा  
+रादीनि  
+दीनि  
+दीनि, , , , तानि  
+तानि  
+अत्यर्थप्रियत्वेन  
+अत्यर्थप्रियत्वेन आचर  
+आचर  
+आचर । अत्यर्थप्रियत्वेन  
+अत्यर्थप्रियत्वेन  
+अत्यर्थप्रियत्वेन मदर्थं  
+मदर्थं  
+मदर्थं कर्माणि  
+कर्माणि  
+कर्माणि कुर्वन्  
+कुर्वन्  
+कुर्वन् अपि  
+अपि  
+अपि अचिराद्  
+अचिराद्  
+अचिराद् अभ्यासयोगपूर्विकां  
+अभ्यासयोगपूर्विकां  
+अभ्यासयोगपूर्विकां मयि  
+मयि  
+मयि स्थिरां  
+स्थिरां  
+स्थिरां चित्तस्थिति  
+चित्तस्थिति  
+लब्ध्वा  
+लब्ध्वा मत्प्राप्तिरूपां  
+मत्प्राप्तिरूपां  
+मत्प्राप्तिरूपां सिद्धिम्  
+सिद्धिम्  
+सिद्धिम् अवाप्स्यसि  
+अवाप्स्यसि  
+अवाप्स्यसि ।  
+अथ  
+अथ एवंविध  
+एवंविध  
+एवंविध-स्मृत्यभ्यासेस्  
+मृत्यभ्यासेस्  
+मृत्यभ्यासे अपि  
+अपि  
+अपि असमर्थः  
+असमर्थः  
+असमर्थः असि  
+असि  
+असि, , , , मत्कर्मपरमो  
+मत्कर्मपरमो  
+मत्कर्मपरमो भव  
+भव  
+भव – If you are incapable of practicing this  
+
+If you are incapable of practicing this If you are incapable of practicing this kind kind of repeated remembrance, i of repeated remembrance, involve in acts performed to please ME. nvolve in acts performed to please ME.
+
+मदीयानि  
+मदीयानि कर्माणि  
+कर्माणि  
+कर्माणि आलयनिर्माणोद्यानकरण  
+आलयनिर्माणोद्यानकरण  
+आलयनिर्माणोद्यानकरण-प्रदी  
+प्रदी  
+प्रदीपारोपण  
+पारोपण  
+पारोपण-मार्जनाभ्युक्षणोपलेपन  
+मार्जनाभ्युक्षणोपलेपन  
+मार्जनाभ्युक्षणोपलेपन-पुष्पाहरण  
+पुष्पाहरण  
+पुष्पाहरण-पूजाप्रवर्तन  
+पूजाप्रवर्तन  
+पूजाप्रवर्तन-नामसंकीर्तन  
+नामसंकीर्तन  
+नामसंकीर्तन-  
+प्रदक्षिण  
+प्रदक्षिण-स्तुतिस्  
+तुतिस्  
+तुति-नमस्कारादीनि  
+नमस्कारादीनि  
+नमस्कारादीनि, , , , तानि  
+तानि  
+तानि अत्यर्थप्रियत्वेन  
+अत्यर्थप्रियत्वेन  
+अत्यर्थप्रियत्वेन आचर  
+आचर  
+आचर – Perform acts associated with ME  
+
+Perform acts associated with ME Perform acts associated with ME - such as such as building my temple, laying out flower gardens, lighting lamps, cleaning temples, purifying by sprinkling sacred punyaha waters, sweeping temple floors, sprinkling sacred punyaha waters, sweeping temple floors, gathering gathering gathering flowers for worship, flowers for worship, involving in worship, chantin involving in worship, chanting the holy names of Bhagavan, circumambulating, praying, g the holy names of Bhagavan, circumambulating, praying, prostrating before ME etc prostrating before ME etc – doing all these with utter loving devotion towards ME. doing all these with utter loving devotion towards ME.
+
+Page 18 of 40
+
+[[P19]] अत्यर्थप्रियत्वेन  
+अत्यर्थप्रियत्वेन मदर्थं  
+मदर्थं  
+मदर्थं कर्माणि  
+कर्माणि  
+कर्माणि कुर्वन्  
+कुर्वन्  
+कुर्वन् अपि  
+अपि  
+अपि अचिराद्  
+अचिराद्  
+अचिराद् अभ्यासयोगपूर्विकां  
+अभ्यासयोगपूर्विकां  
+अभ्यासयोगपूर्विकां मयि  
+मयि  
+मयि स्थिरां  
+स्थिरां  
+स्थिरां चित्तस्थिति  
+चित्तस्थिति  
+चित्तस्थिति लब्ध्वा  
+लब्ध्वा  
+लब्ध्वा मत्प्राप्ति  
+मत्प्राप्ति  
+मत्प्राप्तिरूपां  
+रूपां  
+सिद्धिम्  
+सिद्धिम् अवाप्स्यसि  
+अवाप्स्यसि  
+अवाप्स्यसि – Even by performing all these acts for my sake with great loving devotion you  
+
+Even by performing all these acts for my sake with great loving devotion you will attain equanimity of mind preceded by the practice of repeated remembrance and then you will attain the benefit of the form of attaining ME.
+
+It as as though Arjuna is having doubts about practicing repeated remembrance of the most auspicious pure form of Bhagavan through the mind which is impossible to control. The mind is always wandering about sense objects which are directly perceived and easily available and it is used to engaging in such sense objects for long time. So it is not possible for one to practice even repeated remembrance of Bhagavan’s auspicious qualities and form etc. due to
+
+अनादिवासना in other aspects. So Krishna teaches Arjuna the means to अभ्यासयोग as the  
+
+performance of Bhagavat karmas.
+
+मत्कर्मपरमो भव – The karmas told here are qualified as मत्कर्म and hence they are the internal or  
+closely related means for Bhakti – अन्तरङ्गोपायs. Bhashyakarar lists the kainkaryas which are  
+well known and established in this shastra in सततं कीर्तयन्तो माम् etc. and also in इतिहास, पुराण and  
+भगवच्छास्त्रs. The word परम indicates that they have to performed with great love as they are  
+
+most dear to Lord.
+
+सिद्धिम् अवाप्स्यसि – What was told in previous sloka as मामिच्छाप्तुम् is told as सिद्धि here. These  
+कैङ्कर्यs of Bhagavan are परप्मरया उपायs or successively means to attainment of Bhagavan. That  
+means kainkaryas lead to attaining अभ्यासयोग which further leads to चित्तसमाधान which ultimately  
+
+leads to attainment of Bhagavan.
+
+Each and every karma told here are most sacred and while performing each one of them one
+
+should be contemplating on Bhagavan and that is why they lead very quickly to अभ्यास. That is  
+indicated as अचिरात् अभ्यासयोगपूर्विकाम्.
 </details>
 </details>
 
@@ -112,6 +335,15 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/12_bhakti-yogaH/10_abhyAse-pyasamart.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥12.10॥ **अभ्यासे अपि असमर्थः असि** अशक्तः असि;  
+तर्हि **मत्कर्मपरमः** भव मदर्थं कर्म मत्कर्म तत्परमः मत्कर्मपरमः; मत्कर्मप्रधानः इत्यर्थः। 
+
+अभ्यासेन विना **मदर्थमपि कर्माणि** केवलं **कुर्वन् सिद्धिं** सत्त्व-शुद्धि-योग-ज्ञान-प्राप्ति-द्वारेण **अवाप्स्यसि**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥12.10॥ **अभ्यासे अपि असमर्थः असि** अशक्तः असि;  
@@ -142,43 +374,71 @@ gradually aciring purification of mind, concentration and Knowledge.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.10॥ द्वैताभिनिवेशादभ्यासाधीने योगेऽपि सामर्थ्याभावे
-पुनरुपायान्तरमाह -- **अभ्यासेऽपीति।** अभ्यासयोगेन विना भगवदर्थं कर्माणि
-कुर्वाणस्य किं स्यादित्याशङ्क्याह -- **अभ्यासेनेति।**
-सिद्धिर्ब्रह्मभावः। अपिरुक्तव्यवधिसूचनार्थः।
+॥12.10॥ द्वैताभिनिवेशाद् अभ्यासाधीने योगे ऽपि सामर्थ्याभावे
+पुनर्-उपायान्तरम् आह -- **अभ्यासे ऽपीति।** अभ्यास-योगेन विना भगवद्-अर्थं कर्माणि
+कुर्वाणस्य किं स्याद् इत्य् आशङ्क्याह -- **अभ्यासेनेति।**
+सिद्धिर् ब्रह्म-भावः।  
+अपिरुक्त-व्यवधि-सूचनार्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥12.10॥**अभ्यासेऽपीति।** अभ्यासे पूर्वश्लोकोक्ते। मत्कर्मश्रवणं
-कीर्तनं विष्णोः स्मरणं पादसेवनम्। अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्
-इति नवविधभजनात्मकं भगवत्प्रीत्यर्थं कर्म मत्कर्मशब्दितं तदेव परममावश्यकं
-यस्य तादृशो भव। कर्माणि श्रवणादीनि। सिद्धिं सत्वशुद्धिम्।
+॥12.10॥**अभ्यासे ऽपीति।** अभ्यासे पूर्व-श्लोकोक्ते।  
+मत्-कर्म-श्रवणं
+कीर्तनं विष्णोः स्मरणं पाद-सेवनम्।  
+अर्चनं वन्दनं दास्यं सख्यम् आत्म-निवेदनम्
+इति नव-विध-भजनात्मकं भगवत्-प्रीत्य्-अर्थं कर्म मत्-कर्म-शब्दितं तद् एव परमम् आवश्यकं
+यस्य तादृशो भव।  
+कर्माणि श्रवणादीनि।  
+सिद्धिं सत्व-शुद्धिम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥12.10॥ सर्वतश्चित्तमाहृत्यैकात्मालम्बने पुनः पुनः स्थापनेऽशक्तं
-प्रत्यपायान्तरमाह। अभ्यासेऽप्यसमर्थोऽसि चेत् मदर्थमपि कर्म
-मत्प्रीत्यर्थं यत्कर्म तत्परमस्तत्प्रधानो भव। अभ्यासने विना मदर्थमपि
+॥12.10॥ सर्वतश् चित्तम् आहृत्यैकात्मालम्बने पुनः पुनः स्थापने ऽशक्तं
+प्रत्यपायान्तरम् आह।  
+अभ्यासेऽप्य-समर्थो ऽसि चेत् मद्-अर्थम् अपि कर्म
+मत्-प्रीत्य्-अर्थं यत् कर्म तत्-परमस् तत्-प्रधानो भव।  
+अभ्यासने विना मद्-अर्थम् अपि
 केवलं कुर्वन् सिद्धिं ब्रह्मस्वभावं मोक्षं
-सत्त्वशुद्धियोगज्ञानप्राप्तिद्वारा प्राप्स्यसीत्यर्थः।
+सत्त्व-शुद्धि-योग-ज्ञान–प्राप्ति-द्वारा प्राप्स्यसीत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥12.10॥ अभ्यासेऽपीति। मत्प्रीणनार्थं कर्म मत्कर्म
-श्रवणकीर्तनादिभागवतधर्मस्तत्परमस्तदेकनिष्ठो भव। अभ्यासासामर्थ्ये मदर्थं
-भागवतधर्मसंज्ञकानि कर्माण्यपि कुर्वन्सिद्धिं ब्रह्मभावलक्षणां
-सत्त्वशुद्धिं ज्ञानोत्पत्तिद्वारेणावाप्स्यसि।
+॥12.10॥ अभ्यासे ऽपीति।  
+मत्-प्रीणनार्थं कर्म मत्-कर्म
+श्रवण-कीर्तनादि-भागवत-धर्मस् तत्-परमस् तद् एक-निष्ठो भव।  
+अभ्यासासामर्थ्ये मदर्थं
+भागवत-धर्म-संज्ञकानि कर्माण्य् अपि कुर्वन्सिद्धिं ब्रह्म-भाव-लक्षणां
+सत्त्वशुद्धिं ज्ञानोत्पत्ति-द्वारेणावाप्स्यसि।
 </details>
-
 
 <details><summary>रामरायः - १०</summary>
 
-अभ्यास इति। मत्कर्म परमं प्रधानं यस्य स मत्कर्मपरमः, ईश्वरार्पणबुद्ध्या यज्ञादिविहितकर्मकारीत्यर्थः। सहजचपलस्य चित्तस्यैकत्रावस्थानरूपाभ्यासस्यापि दुष्करत्वाच्चित्तसमाधानं विनैव यज्ञादिकर्मणां सुकरत्वादभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो भवेत्युक्तम्। कर्मणां बन्धकत्वादुक्तं मत्कर्मेति। कर्माणि हि फलद्वारा बध्नन्ति पुरुषम्। यदि कर्मणां फलमीश्वरे समर्पितम् , तर्हि कर्माणि नैव बध्नन्ति तम्। 
+अभ्यास इति।  
+मत्कर्म परमं प्रधानं यस्य स मत्-कर्म-परमः,  
+ईश्वरार्पण-बुद्ध्या यज्ञादि-विहित-कर्म-कारीत्य् अर्थः।  
+सहज-चपलस्य चित्तस्यैकत्रावस्थान-रूपाभ्यासस्यापि दुष्करत्वाच् चित्त-समाधानं विनैव  
+यज्ञादि-कर्मणां सुकरत्वादभ्यासेऽप्य-समर्थो ऽसि मत्-कर्म-परमो भवेत्य् उक्तम्।  
+कर्मणां बन्धकत्वाद् उक्तं मत्कर्मेति।  
+कर्माणि हि फल-द्वारा बध्नन्ति पुरुषम्।  
+यदि कर्मणां फलम् ईश्वरे समर्पितम् , तर्हि कर्माणि नैव बध्नन्ति तम्। 
 
-ननु विश्वरूपोपासनादभ्याससाध्याद् भवति पुंसां सिद्धिः, किम्पुनः त्वत्कर्मकरणात्? अत आह— मदर्थमिति। मदर्थं कर्माणि कुर्वन्नपि सिद्धिमवाप्स्यसि। अपिशब्दात् किं पुनः मद्विश्वरूपोपासकः इति द्योत्यते। अभ्याससापेक्षत्वाद् विश्वरूपोपासनं दुष्करम् , तन्निरपेक्षत्वात् कर्म सुकरमिति सूचनायाह— अभ्यासेन विनेति। केवलमिति। फलसङ्गादिराहित्येनेत्यर्थः। यद्वा केवलं भक्तियोगा- संस्पृष्टत्वेनेत्यर्थः। अथवा विवेकादिराहित्येनेत्यर्थः। काऽसौ सिद्धिः? अत आह— सत्त्वेति। चित्तशुद्धिमित्यर्थः। अर्थान्तरमाह— मुक्तिमिति। कथं कर्मकरणान्मुक्तिः? अत आह— योगेति। चित्तसमाधानं योगः॥१०॥
+ननु विश्वरूपोपासनाद् अभ्यास-साध्याद् भवति पुंसां सिद्धिः, किम्पुनः  
+त्वत्-कर्मकरणात्? अत आह— मद्-अर्थम् इति।  
+मदर्थं कर्माणि कुर्वन्नपि सिद्धिमवाप्स्यसि।  
+अपि शब्दात् किं पुनः मद्-विश्वरूपोपासकः इति द्योत्यते।  
+अभ्यास-सापेक्षत्वाद् विश्वरूपोपासनं दुष्करम् , तन्-निरपेक्षत्वात् कर्म सुकरम् इति सूचनायाह— अभ्यासेन विनेति।  
+केवलम् इति।  
+फलसङ्गादिराहित्येनेत्य् अर्थः।  
+यद् वा केवलं भक्तियोगा- संस्पृष्टत्वेनेत्य् अर्थः।  
+अथवा विवेकादिराहित्येनेत्य् अर्थः।  
+काऽसौ सिद्धिः? अत आह— सत्त्वेति।  
+चित्तशुद्धिमित्यर्थः।  
+अर्थान्तरमाह— मुक्तिम् इति।  
+कथं कर्म-करणान् मुक्तिः? अत आह— योगेति।  
+चित्त-समाधानं योगः॥१०॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -188,14 +448,29 @@ gradually aciring purification of mind, concentration and Knowledge.
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-अभ्यासेऽपीति । अभ्यासेपि सजातीयप्रत्ययावृत्तिलक्षणाभ्यासेपि यदि त्वमसमर्थोऽशक्तोसि तर्हि त्वमभ्यासयोगमकृत्वैव नियमेन मत्कर्म वैदिकं लौकिकं च सर्वं कर्म मदर्थमेव न तु स्वार्थमीषदपि तत् परं प्रधानं तात्पर्येण कर्तव्यं नतु ध्यानादिकं यस्य स मत्कर्मपरमो भव । यथा राजार्थं भटस्तथा मदर्थमेव सर्वं कर्म कुर्वित्यर्थः । एवमीश्वरार्थमेव कर्म कुर्वतस्तदनुष्ठानस्य फलमाह—मदर्थमिति । नियमेन श्रद्धया च मदर्थमेव सर्वाणि कर्माणि कुर्वन्नपि तदनुष्ठानसंभावितचित्तशुद्धिजन्यद्वारा सिद्धिं कैवल्यसिद्धिं प्राप्स्यसीत्यर्थः । एतेनाङ्गस्येश्वरोद्देशेन सर्वकर्माचरणमभ्यासापेक्षया मुक्तेः सुखसाधनमिति सूचितं भवति ।  
-उक्तलक्षणकर्मानुष्ठानेऽप्यसमर्थस्यात्यन्तमन्दबुद्धेः साधनान्तरमाह सर्वदा मदुपासनमेव मुमुक्षोरवश्यं कर्तव्यमिति सूचयितुम्—
+अभ्यासे ऽपीति ।  
+अभ्यासेपि सजातीय-प्रत्ययावृत्ति-लक्षणाभ्यासेपि यदि त्वम् असमर्थो ऽशक्तोसि तर्हि त्वम् अभ्यास-योगम् अकृत्वैव नियमेन मत्कर्म वैदिकं लौकिकं च सर्वं कर्म  
+मद्-अर्थम् एव न तु स्वार्थम् ईषद् अपि तत् परं प्रधानं तात्पर्येण कर्तव्यं  
+न तु ध्यानादिकं यस्य स मत्-कर्म-परमो भव ।  
+यथा राजार्थं भटस् तथा मद्-अर्थम् एव सर्वं कर्म कुर्वित्यर्थः ।  
+एवम् ईश्वरार्थम् एव कर्म कुर्वतस्  
+तद् अनुष्ठानस्य फलमाह—मदर्थमिति ।  
+नियमेन श्रद्धया च मद्-अर्थम् एव सर्वाणि कर्माणि कुर्वन्नपि  
+तद् अनुष्ठान-संभावित-चित्त–शुद्धि-जन्य-द्वारा सिद्धिं कैवल्यसिद्धिं प्राप्स्यसीत्यर्थः ।  
+एतेनाङ्गस्येश्वरोद्देशेन सर्व-कर्माचरणमभ्यासापेक्षया मुक्तेः सुख-साधनम् इति सूचितं भवति ।  
+उक्त-लक्षण-कर्मानुष्ठानेऽप्य-समर्थस्य  
+अत्यन्त-मन्द-बुद्धेः साधनान्तरम् आह सर्वदा मद्-उपासनम् एव मुमुक्षोर् अवश्यं कर्तव्यम् इति सूचयितुम्—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अभ्यासेति । अभ्यासयोगे ऽप्यसमर्थो यदि भवसि तदा मदाराधनलक्षणस्वाश्रमोचितश्रुतिस्मृतिविहितनित्यनैमित्तिकोपवासपूजानमस्कारना - मसंकीर्तनादि कर्मैव परमं साधनं यस्य स त्वं मत्कर्मपरमो भव । त्वदर्थं कर्म कुर्वतः किं फलमिति तत्राह—अवाप्स्यसीति । मदर्थमेवंरूपं कर्म कुर्वंस्त्वं तदुदितचित्तशुद्धिप्राप्यज्ञानद्वारा सिद्धिं मुक्तिमवाप्स्यसि ।  
+अभ्यासेति ।  
+अभ्यास-योगे ऽप्यसमर्थो यदि भवसि तदा मद्-आराधन-लक्षण–स्वाश्रमोचित–श्रुति-स्मृति-विहित-नित्य-नैमित्तिकोपवास–पूजानमस्कारना - मसंकीर्तनादि कर्मैव परमं साधनं यस्य स त्वं मत्-कर्म-परमो भव ।  
+त्वद्-अर्थं कर्म कुर्वतः किं फलम् इति तत्राह—अवाप्स्यसीति ।  
+मद्-अर्थम् एवं-रूपं कर्म कुर्वंस्त्वं  
+तद् उदित-चित्त–शुद्धि-प्राप्य-ज्ञान-द्वारा सिद्धिं मुक्तिमवाप्स्यसि ।  
 मत्कर्मयोगमनुष्ठातुमप्यसमर्थस्योपायान्तरमादिशति—
+</details>
 </details>
 </details>
 
@@ -452,3 +727,40 @@ Even performing actions for (propitiating) me, you will attain perfection.
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P300]] SLOKAM 10  
+अभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो भव।  
+मदर्थमपि कर्माणि कुर्वन्सिद्धिमवाप्स्यसि॥  
+abhyAse api asamartha: asi matkarma parama: bhava ।  
+madartham api karmANi kurvan siddhim avApsyasi ॥  
+Meaning:  
+
+If you are not able to control your mind by practice, then do all actions as though they are Mine and do them for My sake.
+
+Comments: But this is easier said than done as KrshNa Himself accepted earlier the mind is most fickle and impossible to control,'mano durnigraham calam'. So what is the alternative? KrshNa says, 'Do not despair, if you are not able to practice control of the mind, do all your actions for My sake. matkarma paramo bhava, devote yourself to do My work'. Renounce the agency of action to Him, casting of the attitude of 'I' and 'Mine'. This is the same as that was expressed in the sloka 'yatkaroshi yadaSnasi' in chapter 9, sloka 27.
+
+There is a beautiful sloka in KulaSekhara AzhvAr's MukundamAla, garland for Mukunda.
+
+जिह्वे कीर्तय केशवं मुररिपुं चेतो भज श्रीधरं  
+पाणिद्वन्द्व समर्चयाच्युतकथाः श्रोत्रद्वय त्वं श्रृणु।  
+कृष्णं लोकय लोचनद्वय हरेर्गच्छांघ्रियुग्मालयं  
+[[P301]] जिघ्र घ्राण मुकुन्दपादतुळसीं मुर्धन् नमाधोक्षजम्॥  
+
+jihve kIrtaya keSavam muraripum ceto baja SrIdharam
+
+pANidvandva samarcaya acyutakathA: Srotra dvaya tvam SrNu ।  
+
+KrshNam lokaya locanadvaya hare: gacchAnghriyugma Alayam
+
+jighra ghrANa mukundapAda tuLasIm murdhan nama adhokshajam ॥  
+
+---MukundamAla, slokam 16
+
+Meaning:  
+
+Oh my tongue, sing the glory of keSava, the destroyer of the demon Mura, oh mind think about SrIdhara, my two hands, worship Him, my two ears hear the stories of acyuta, my two eyes, see KrshNa, my two feet go to the temple of Hari, oh nose smell the tuLasI offered to His feet and oh head, bow down to Him.
+
+If one can train his faculties this way it becomes easy to think of the Lord all the time. But caught in the samsAra is this possible? What about catering to the needs of oneself and one's family? If a man in his prime of life spends all his time in this manner who will feed him and his family? It may be alright for one who has finished his duties and leads a retired life. This may be the thought that comes uppermost in our minds. Even for those like us KrshNa provides a solution.
+</details>

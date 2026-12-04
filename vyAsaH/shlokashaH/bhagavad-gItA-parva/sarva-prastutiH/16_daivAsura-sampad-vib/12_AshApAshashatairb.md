@@ -16,9 +16,17 @@ title = "12 आशापाशशतैर्बद्धाः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 आशापाशशतैर्बद्धाः कामक्रोधपरायणाः।  
 ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्॥16.12॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+आशापाशशतैर्बद्धाः कामक्रोधपरायणाः।  
+ईहन्ते कामभोगार्थानन्यायेनार्थसञ्चयान्॥16.12॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,153 @@ title = "12 आशापाशशतैर्बद्धाः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥16.12॥**आशापाशशतैः** आशाख्यपाशशतैः **बद्धाः कामक्रोधपरायणाः** कामक्रोधैकनिष्ठाः। **कामभोगार्थम्** **अन्यायेन अर्थसञ्चयान्** प्रति **ईहन्ते।**
-</details>
+॥16.12॥ **आशा-पाश-शतैर्** आशाख्य-पाश-शतैर् **बद्धाः**,  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥16.12॥ चिन्ता कर्तव्यविषया; आशा तु फलविषया आशाविषयाणामसङ्ख्यातत्वात्तदाशानामपि शतशाखत्वेन तथात्वम्। कामक्रोधपरायणाः इत्यत्र क्रोधस्य परमप्राप्यतया तदभिमानविषयत्वाभावात् कामक्रोधयोरैकाग्र्यमात्रं विवक्षितमित्याह -- कामक्रोधैकनिष्ठा इति। अयनशब्दोऽत्र आश्रयपरः कामो हि विहन्यमानः क्रोधात्मना परिणमतीति प्राक्प्रपञ्चितस्मारणे \[3।37\] तात्पर्यान्न पुनरुक्तिः। कामोपभोगार्थमिति विषयानुभवार्थं परमनिश्श्रेयससाधनभूतपरमपुरुषसमाराधनार्थं यत्कर्तव्यं; हन्त तदनर्थावहातिक्षुद्रक्षणिकसुखाभासार्थमासीदिति भावः। अन्यायेनेति -- नहि यज्ञादिवन्न्यायार्जितैः कामोपभोगो निष्पाद्यत इति भावः। द्वितीयान्वयज्ञापनायाऽऽहप्रतीति। प्रवर्तन्ते ईहन्त इत्युभयमत्र समानविषयं; तत्र ईहया,निष्पादयन्तीति विवक्षितत्वात्अर्थसञ्चयान् इति द्वितीयान्वयः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-16.12 They are 'bound by hundreds of fetters of hope,' viz., bound by hundreds of fetters in the form of hope. They are given over to 'desire and anger,' viz., they are intent solely on desire and anger. To satisfy their sensual desires, they endeavour for wealth through immortal means.
+They are 'bound by hundreds of fetters of hope,' viz., bound by hundreds of fetters in the form of hope.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥16.12॥ चिन्ता कर्तव्य-विषया; आशा तु फल-विषया।  
+आशा-विषयाणाम् असङ्ख्यातत्वात् तद्-आशानाम् अपि शत-शाखत्वेन तथात्वम्।
+</details>
+</details>
+
+**काम-क्रोध-परायणाः** काम-क्रोधैक-निष्ठाः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They are given over to 'desire and anger,' viz., they are intent solely on desire and anger.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**काम-क्रोध-परायणाः** इत्य् अत्र क्रोधस्य परम-प्राप्यतया तद्-अभिमान-विषयत्वाभावात् काम-क्रोधयोर् ऐकाग्र्य-मात्रं विवक्षितम् इत्याह -- **काम-क्रोधैक-निष्ठा** इति।  
+अयन-शब्दो ऽत्र आश्रय-परः; कामो हि विहन्यमानः क्रोधात्मना परिणमतीति प्राक्-प्रपञ्चित-स्मारणे \[3।37\] तात्पर्यान् न पुनरुक्तिः।
+</details>
+</details>
+
+**काम-भोगार्थम् अन्यायेनार्थ-सञ्चयान्** प्रति **ईहन्ते**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+To satisfy their sensual desires, they endeavour for wealth through immortal means.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**कामोपभोगार्थम्** इति -- विषयानुभवार्थं परम-निश्श्रेयस-साधन-भूत-परम-पुरुष-समाराधनार्थं यत् कर्तव्यं;  
+हन्त तद् अनर्थावहाति-क्षुद्र-क्षणिक-सुखाभासार्थम् आसीद् इति भावः।  
+**अन्यायेनेति** -- न हि यज्ञादिवन् न्यायार्जितैः कामोपभोगो निष्पाद्यत इति भावः।  
+द्वितीयान्वय-ज्ञापनायाऽऽह -- **प्रतीति**।  
+"प्रवर्तन्ते" "ईहन्त" इत्य् उभयम् अत्र समान-विषयं;  
+तत्र ईहया निष्पादयन्तीति विवक्षितत्वाद् **अर्थ-सञ्चयान्** इति द्वितीयान्वयः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Bound by the bonds of a hundred hopes, and given up to lust and wrath, (they) un-justly yearn for hoarding up wealth to minister to gratify (their) lust.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P28]] 16.12
+
+आशापाशशतैर्बद्धाः  
+आशापाशशतैर्बद्धाः कामक्रोधपरायणाः  
+कामक्रोधपरायणाः  
+कामक्रोधपरायणाः ।  
+ईहन्ते  
+ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्  
+कामभोगार्थमन्यायेनार्थसञ्चयान्  
+कामभोगार्थमन्यायेनार्थसञ्चयान् ।।।।।।।। 12 ॥  
+12 ॥  
+आशापाशशतै: बद्धा: They are caught in hundreds of nets of desire कामक्रोधपरायणा: having resorted  
+to only kaama and krodha, कामभोगार्थम् अन्यायेन अर्थसञ्चयान् ईहन्ते they desire to acquire wealth  
+
+through unrighteous ways.
+
+आशापाशशतैः  
+आशापाशशतैः आशाख्यपाशशतैः  
+आशाख्यपाशशतैः  
+आशाख्यपाशशतैः बद्धाः  
+बद्धाः  
+बद्धाः कामक्रोधपरायणाः  
+कामक्रोधपरायणाः  
+कामक्रोधपरायणाः कामक्रोधैकनिष्ठाः  
+कामक्रोधैकनिष्ठाः  
+कामक्रोधैकनिष्ठाः । कामभोगार्थम्  
+कामभोगार्थम्  
+कामभोगार्थम् अन्यायेन  
+अन्यायेन  
+अन्यायेन अर्थसंचयान्  
+अर्थसंचयान्  
+अर्थसंचयान् प्रति  
+प्रति  
+ईहन्ते  
+ईहन्ते ।  
+आशापाशशतैः  
+आशापाशशतैः आशाख्यपाशश  
+आशाख्यपाशश  
+आशाख्यपाशशतैः  
+तैः  
+तैः बद्धाः  
+बद्धाः  
+बद्धाः – They are bound by hundreds of fetters called desire.  
+
+They are bound by hundreds of fetters called desire.
+
+कामक्रोधपरायणाः  
+कामक्रोधपरायणाः कामक्रोधैकनिष्ठाः  
+कामक्रोधैकनिष्ठाः  
+कामक्रोधैकनिष्ठाः – And they are single mindedly devoted to desire and anger alone.  
+
+And they are single mindedly devoted to desire and anger alone.
+
+कामभोगार्थम्  
+कामभोगार्थम् अन्यायेन  
+अन्यायेन  
+अन्यायेन अर्थसंचयान्  
+अर्थसंचयान्  
+अर्थसंचयान् प्रति  
+प्रति  
+प्रति ईहन्ते  
+ईहन्ते  
+ईहन्ते – In  
+
+In In order to enjoy sensual pleasures, they order to enjoy sensual pleasures, they order to enjoy sensual pleasures, they desire to desire to acquire wealth through wrong means.
+
+Earlier चिन्ता was told – and that is about what is to be done – कर्तव्य  
+विषय. And आशा or desire is  
+about fruits – फलविषय. Here शत means innumerable.  
+परायण means एकनिष्ठा – One should be भगवत्परायणs and those of aasura svabhaava are  
+कामक्रोधपरायणाs.  
+कामक्रोधपरायणा – means intent on kaama and krodha. The word अयन here means आश्रय. When  
+
+kaama gets obstructed, it leads to krodha is how it is explained. Page 28 of 52
+
+[[P29]] कामभोगार्थम् –when one should be intent on worship of Bhagavan for attaining moksha, they live  
+
+to experience sensual pleasures only which are short lived, appear to be pleasurable, meager etc. that is the bhaava.
+
+अन्यायेन अर्थसंचयान् – shruti says इन्द्र श्रेष्ठानि द्रविणानि देहि चित्ति दक्षस्य सुभगत्वमस्मे - श्रेष्ठ द्रविण is that  
+which is earned through righteous means. सौभाग्य comes when there is धनयोग and बुद्धियोग. One  
+
+of them is not there saubhaagya will not be there.
+
+Subhashita says – how much can one enjoy even if one earns lot of money – गोशतादपि गोक्षीरं  
+प्रस्थं ग्रामशतादपि । प्रासादादपि खट्वार्धं शेषं परविभूतये ।. But the aasura svabhaavas are after money,  
+
+wealth and are cought in the web of hundreds of desires.
 </details>
 </details>
 
@@ -52,6 +189,16 @@ title = "12 आशापाशशतैर्बद्धाः"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥16.12॥ --,**आशापाश-शतैः** आशा एव पाशाः तच्छतैः **बद्धाः** नियन्त्रिताः सन्तः सर्वतः आकृष्यमाणाः; **  
+काम-क्रोध-परायणाः** कामक्रोधौ परम्,अयनम् आश्रयः येषां ते कामक्रोध-परायणाः; **ईहन्ते** चेष्टन्ते **काम-भोगार्थं**  
+काम-भोग-प्रयोजनाय न धर्मार्थम्; **अन्यायेन**  
+परस्वाप-हरणादिना इत्य् अर्थः किम् **अर्थ-संचयान्** अर्थ-प्रचयान्॥  
+ईदृशश् च तेषाम् अभिप्रायः --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥16.12॥ --,**आशापाशशतैः** आशा एव पाशाः तच्छतैः **बद्धाः** नियन्त्रिताः सन्तः सर्वतः आकृष्यमाणाः; **कामक्रोधपरायणाः** कामक्रोधौ परम्,अयनम् आश्रयः येषां ते कामक्रोधपरायणाः; **ईहन्ते** चेष्टन्ते **कामभोगार्थं** कामभोगप्रयोजनाय न धर्मार्थम्; **अन्यायेन** परस्वापहरणादिना इत्यर्थः किम् **अर्थसंचयान्** अर्थप्रचयान्॥ ईदृशश्च तेषाम् अभिप्रायः --,
@@ -92,16 +239,19 @@ for righteous acts. Their intentions, too, are of this kind:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥16.12॥ अन्यायेन परवञ्चनादिना अर्थसंचयान् धनराशीन् ईहन्ते लिप्सन्ते।
+॥16.12॥ अन्यायेन पर-वञ्चनादिना अर्थ-संचयान् धन-राशीन् ईहन्ते लिप्सन्ते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥16.12॥ आसुरानेव पुनर्विशिष्टि। आशा अशक्योपायार्थविषया
-अनवगतोपायार्थविषया वा पार्थनास्ता एव बन्धनहेतुतत्वात्पाशाः। आशापाशानां
-शतैर्बद्धा एव सन्तः श्रेयसः प्रच्योव्येस्तत आकृष्यमाणाः कामक्रोधपरायणाः
-कामक्रोधौ परमयनं आश्रयो येषां ते। कामभोगार्थ कामभोगप्रयोजनाय नतु
-धर्मार्थमन्यायेन परस्वापहरणादिनार्थसंचयानर्थप्रचयान् ईहन्ते,चेष्टन्ते।
+॥16.12॥ आसुरानेव पुनर्विशिष्टि।  
+आशा अशक्योपायार्थ-विषया
+अनवगतोपायार्थ-विषया वा पार्थनास्ता एव बन्धन-हेतु-तत्वात् पाशाः।  
+आशापाशानां
+शतैर् बद्धा एव सन्तः श्रेयसः प्रच्योव्येस्तत आकृष्यमाणाः काम-क्रोध-परायणाः
+काम-क्रोधौ परमयनं आश्रयो येषां ते।  
+काम-भोगार्थ काम-भोग-प्रयोजनाय न तु
+धर्मार्थम् अन्यायेन परस्वाप-हरणादिनार्थ-संचयानर्थ-प्रचयान् ईहन्ते,चेष्टन्ते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
@@ -116,10 +266,28 @@ for righteous acts. Their intentions, too, are of this kind:
 तत्तृष्णानुवृत्तेर्विषयप्राप्तिवर्धमानतृष्णत्वरूपो लोभो दर्शितः।
 </details>
 
-
 <details><summary>रामरायः - १२</summary>
 
-आशेति। सर्वत इति। सर्वेषु विषयेष्वित्यर्थः। आकृष्यमाणा इति। आशापाशशतैरिति कर्तृ। तत्तद्विषयविषयास्तास्ता आशाः पुरुषं तत्तद्विषयान् प्रत्याकर्षन्तीत्ययमाशापाशबन्धो जीवस्येत्यर्थः। पुरुषस्य चेदमाकर्षणमन्तःकरणतादात्म्याध्यासप्रयुक्तमिति मन्तव्यम्। कामभोगो विषयानुभवः तस्मै कामभोगार्थम्। किमीहन्त इति पृच्छति—किमिति। प्रचयाः राशयः। अर्थाः धनानि। अर्थसञ्चयान् प्रतीहन्त इत्यन्वयः। अर्थसञ्चयसङ्ग्रहार्थं व्याप्रियन्त इत्यर्थः। यद्वा सञ्चयाः प्रचयाः, सञ्चयनानीत्यर्थः। अर्थान् सञ्चेतुं व्याप्रियन्त इत्यर्थः। ईहन्त इच्छन्तीत्यर्थे त्विच्छामात्रमेव; न तु तत्र प्रवृत्तिरिति सिध्येत् , तच्चानिष्टमिति बोध्यम्। कामोपभोगार्थमपि नामी न्यायेन कृष्यादिना धनं सञ्चिन्वन्तीत्याह— अन्यायेनेति। कञ्चिदन्यायविशेषं दर्शयति— परस्वेति। परस्वं परधनं तदपहरणं चौर्यादिना परस्वापहरणम्। आदिपदात् परक्षेत्रापहरणादिसङ्ग्रहः॥१२॥
+आशेति।  
+सर्वत इति।  
+सर्वेषु विषयेष्व् इत्यर्थः।  
+आकृष्यमाणा इति।  
+आशापाश-शतैर् इति कर्तृ।  
+तत् तद् विषय-विषयास्तास्ता आशाः पुरुषं तत् तद् विषयान् प्रत्याकर्षन्तीत्ययमाशापाश-बन्धो जीवस्येत्यर्थः।  
+पुरुषस्य चेदम् आकर्षणम् अन्तःकरण–तादात्म्याध्यास-प्रयुक्तम् इति मन्तव्यम्।  
+काम-भोगो विषयानुभवः तस्मै काम-भोगार्थम्।  
+किमीहन्त इति पृच्छति—किमिति।  
+प्रचयाः राशयः।  
+अर्थाः धनानि।  
+अर्थसञ्चयान् प्रतीहन्त इत्य् अन्वयः।  
+अर्थसञ्चय-सङ्ग्रहार्थं व्याप्रियन्त इत्य् अर्थः।  
+यद् वा सञ्चयाः प्रचयाः, सञ्चयनानीत्यर्थः।  
+अर्थान् सञ्चेतुं व्याप्रियन्त इत्यर्थः।  
+ईहन्त इच्छन्तीत्यर्थे त्विच्छा-मात्रम् एव; न तु तत्र प्रवृत्तिर् इति सिध्येत् , तच्चानिष्टम् इति बोध्यम्।  
+कामोपभोगार्थम् अपि नामी न्यायेन कृष्यादिना धनं सञ्चिन्वन्तीत्याह— अन्यायेनेति।  
+कञ्चिदन्याय-विशेषं दर्शयति— परस्वेति।  
+परस्वं पर-धनं तद् अपहरणं चौर्यादिना परस्वापहरणम्।  
+आदि-पदात् परक्षेत्रापहरणादि-सङ्ग्रहः॥१२॥
 
 [[८१६]]
 </details>
@@ -131,14 +299,23 @@ Bound by hundreds of bands of hope, given over to lust and wrath, they strive to
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-किंच—आशेति । आशापाशशतैर्बद्धाः आशा अप्राप्तार्थाभिलाषास्ता एव पाशा बन्धनरज्जवस्तेषां शतैर्बद्धाः । कामक्रोधपरायणाः आसुराः कामभोगार्थं कामानां स्त्रगादिविषयाणां भोगार्थमेव नतु दानार्थं नापि धर्मार्थं च । किंतु विषयानुभवायैव अन्यायेन शास्त्रविरुद्धेन मार्गेण कपटवञ्चनादिरूपेणार्थसंचयान् संपादानीहन्ते कुर्वन्तीत्यर्थः ।  
-अन्यायेनार्थसंपादनपराणामासुराणां हृदये संकल्पप्रकारमाह—
+किंच—आशेति ।  
+आशापाश-शतैर् बद्धाः आशा अप्राप्तार्थाभिलाषास्ता एव पाशा बन्धन-रज्जवस्तेषां शतैर् बद्धाः ।  
+काम-क्रोध-परायणाः आसुराः काम-भोगार्थं कामानां स्त्रगादि-विषयाणां  
+भोगार्थम् एव न तु दानार्थं नापि धर्मार्थं च ।  
+किंतु विषयानुभवायैव अन्यायेन शास्त्र-विरुद्धेन मार्गेण कपट-वञ्चनादि-रूपेणार्थ-संचयान् संपादानीहन्ते कुर्वन्तीत्यर्थः ।  
+अन्यायेनार्थ-संपादन-पराणाम् आसुराणां हृदये संकल्पप्रकारमाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-आशेति । आसुराः पुरुषाः, आशा एव पाशाः, तेषां शतैर्बद्धा इतस्तत आकृष्यमाणाः सन्तः, कामक्रोधौ परमयनं येषां ते कामक्रोधपरायणा भूत्वा, कामितविषयभोगार्थं कामभोगप्रयोजनाय न धर्मार्थम्, अन्यायेन चौर्यादिना ऽर्थानां संचयान्नाशीनीहन्ते इच्छन्ति ।  
-तेषां मनोरज्यप्रभावतो नरकप्राप्तिं प्रकटयति—इदमिति चतुर्भिः ।
+आशेति ।  
+आसुराः पुरुषाः, आशा एव पाशाः, तेषां शतैर् बद्धा  
+इतस् तत आकृष्यमाणाः सन्तः, काम-क्रोधौ परमयनं येषां  
+ते काम-क्रोध-परायणा भूत्वा, कामित-विषय-भोगार्थं  
+काम-भोग-प्रयोजनाय न धर्मार्थम्, अन्यायेन चौर्यादिना ऽर्थानां संचयान्नाशीनीहन्ते इच्छन्ति ।  
+तेषां मनोर् अज्य-प्रभावतो नरकप्राप्तिं प्रकटयति—इदमिति चतुर्भिः ।
+</details>
 </details>
 </details>
 
@@ -369,3 +546,15 @@ Indulging in boundless thoughts ending with death, given up to the enjoyment of 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P132]] SLOKAM 12  
+आशापाशशतैर्बद्धाः कामक्रोधपरायणाः।  
+ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्॥  
+AsA pASa Satai: baddhA: kAma krodha parAyaNA: ।  
+Ihante kAma bhoga artham anyAyena artha sancayAn ॥  
+Meaning:  
+
+Bound with hundreds of ropes of attachment, overpowered with desire and anger, they hanker for the fulfillment of desires and amass wealth through foul methods (like deceit and confiscation of the property of others). Comments: They pursue their desires, which are never satisfied, believe that their view alone is true, and filled with arrogance, hypocrisy and vanity they follow the path of unrighteousness. Their attitude is vividly described by the following slokAs.
+</details>

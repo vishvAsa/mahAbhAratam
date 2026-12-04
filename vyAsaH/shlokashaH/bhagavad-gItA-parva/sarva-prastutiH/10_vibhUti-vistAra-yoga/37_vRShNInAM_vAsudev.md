@@ -16,9 +16,11 @@ title = "37 वृष्णीनां वासुदेवोऽस्मि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनंजयः।  
 मुनीनामप्यहं व्यासः कवीनामुशना कविः॥10.37॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,213 @@ title = "37 वृष्णीनां वासुदेवोऽस्मि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.37॥ वसुदेवसूनुत्वम् अत्र विभूतिः; अर्थान्तराभावाद् एव। **पाण्डवानां धनञ्जयः** अर्जुनो ऽहम्; मुनयो मननेन अर्थयाथात्म्यदर्शिनः; तेषां **व्यासो ऽहं** कवयो विपश्चितः।
-</details>
+॥10.37॥ वसुदेव-सूनुत्वम् अत्र विभूतिः; अर्थान्तराभावाद् एव।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥10.37॥ वृष्णीनां वासुदेवोऽस्मि इत्यत्रापि रामवत्साक्षात्स्वावतारत्वादाहवसुदेवसूनुत्वमत्र विभूतिरिति। अर्थान्तराभावादेवेत्येवकारेण रामप्रसङ्गे हेतोः प्रागेवोक्तत्वं सूचितम्। ननु वसुदेवसूनुत्वमिति केयं विभूतिः नहि सूनुत्वमात्रेणातिशयः; अतिप्रसङ्गात् नच वसुदेवाख्यपितृविशेषसूनुत्वेन; तस्याप्यनेकसाधारणत्वेन निर्धारणायोगात् नच वासुदेवशब्दप्रसिद्धिमात्रेण; तावन्मात्रस्य अतिशयं प्रत्यप्रयोजकत्वात् नचेह वसुदेवसूनुत्वमुपदेश्यम्; अर्जुनस्य सम्प्रतिपन्नत्वादेव अतः साक्षादवतारत्वं नोचितम् अत एववृष्णीनामहमस्मि इति नोक्तमित्यत्रोच्यते -- वासुदेवशब्दोऽत्र लक्षणया वसुदेवगृहे चतुर्भुजतयाऽवतारप्रभृति अतिमानुषगुणविग्रहपराक्रमादिरूपमागोपालं प्रसिद्धमतिशयं लक्षयति। तस्य चार्जुनं प्रत्यभिधानं दृष्टान्तार्थम्। सर्वनाम्नो युष्मदस्मच्छब्दादपि साक्षान्नाम्नोऽत्यन्तासन्नत्वादिभिरतिशयोऽत्र विवक्षितः। धर्मे युधिष्ठिरस्य सर्वातिशायित्वात्; बले च भीमसेनस्य; आभिरूप्यादिषु च माद्रीसुतयोःअर्जुन इति प्रसिद्धनामधेयेन विशदीकरणम्। तेन स्वाभिमुखमर्जुनं प्रति त्वमिति निर्देशाभावात् किं धनञ्जयाख्योऽन्य इति शङ्काव्युदासः। नह्यत्र पारोक्ष्यप्रसङ्गः; अपरोक्षस्यैव सर्वस्यात्र सर्वदर्शिना वचनादिति। ऋषित्वं ह्यदृष्टविशेषादतीन्द्रियार्थदर्शित्वं तच्च प्रायशः प्रागेवोक्तम् अतोमुनीनाम् इत्यनेन तदतिरिक्तो निर्वचनबलात् एतमेव विदित्वा मुनिर्भवति \[ \] इतिश्रुत्यनुसाराच्च विवक्षित इत्यभिप्रायेणाहमुनयो मननेनात्मयाथात्म्यदर्शिन इति। तथाविधश्च भगवतो व्यासस्यातिशयस्तद्वाक्यैरेव सिद्धःआलोड्य सर्वशास्त्राणि विचार्य च पुनः पुनः। इदमेकं सुनिष्पन्नं ध्येयो नारायणः सदा \[गा.पु.पू.खं.222।1\] इत्यादिभिःतपोविशिष्टादपि वै वसिष्ठान्मुनिसक्त्मात्। मन्ये श्रेष्ठतमं त्वाद्य रहस्यज्ञानवेदनात् इति च। अयमपि,कश्चिद्विभवावतारो गण्यतेवेदविद्भगवान् कल्की पातालशयनः प्रभुः इति। कवीनामिति न निबन्धृत्वं विवक्षितम्; तथा सति वाल्मीकिप्रभृतेः सर्वातिशायित्वात् अतः क्रान्तदर्शी कविरिति विवक्षित इत्यभिप्रायेणाहकवयो विपश्चित इति। उशनसो विपश्चित्सु वैलक्षण्यं नीतिनिपुणत्वादिभिः। प्रसिद्धं ह्येतत्न कश्चिन्नोपनयते पुमानन्यत्र भार्गवात्। शेषसम्प्रतिपत्तिस्तु बुद्धिमत्स्ववतिष्ठते इत्यादिषु।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.37 Here the Supreme Vibhuti (manifestation) is that of being the son of Vasudeva, because no other meaning is possible. Of sons of Pandu, I am Dhananjaya or Arjuna. Of sages who perceive truth by meditation, I am Vyasa. The seers are those who are wise.
+Here the Supreme Vibhuti (manifestation) is that of being the son of Vasudeva, because no other meaning is possible.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.37॥ **वृष्णीनां वासुदेवो ऽस्मि** इत्य् अत्रापि रामवत् साक्षात् स्वावतारत्वाद् आह -- **वसुदेव-सूनुत्वम् अत्र विभूतिर्** इति।  
+**अर्थान्तराभावाद् एवेत्य्** एव-कारेण राम-प्रसङ्गे हेतोः प्राग् एवोक्तत्वं सूचितम्।  
+
+ननु वसुदेव-सूनुत्वम् इति केयं विभूतिः?  
+न हि सूनुत्व-मात्रेणातिशयः; अतिप्रसङ्गात्।  
+न च वसुदेवाख्य-पितृ-विशेष-सूनुत्वेन; तस्याप्य् अनेक-साधारणत्वेन निर्धारणायोगात्।  
+न च वासुदेव-शब्द-प्रसिद्धि-मात्रेण; तावन्-मात्रस्यातिशयं प्रत्यप्रयोजकत्वात्।  
+न चेह वसुदेव-सूनुत्वम् उपदेश्यम्; अर्जुनस्य सम्प्रतिपन्नत्वाद् एव।  
+अतः साक्षाद्-अवतारत्वं नोचितम्; अत एव "वृष्णीनाम् अहम् अस्मि" इति नोक्तम् इत्य् अत्रोच्यते --  
+वासुदेव-शब्दो ऽत्र लक्षणया वसुदेव-गृहे चतुर्भुजतयावतार-प्रभृत्य्-अतिमानुष-गुण-विग्रह-पराक्रमादि-रूपम् आगोपालं प्रसिद्धम् अतिशयं लक्षयति।  
+तस्य चार्जुनं प्रत्यभिधानं दृष्टान्तार्थम्।  
+सर्वनाम्नो युष्मद्-अस्मच्-छब्दाद् अपि साक्षान्-नाम्नो ऽत्यन्तासन्नत्वादिभिर् अतिशयो ऽत्र विवक्षितः।
+</details>
+</details>
+
+**पाण्डवानां धनञ्जयो** ऽर्जुनो ऽहम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of sons of Pandu, I am Dhananjaya or Arjuna.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+धर्मे युधिष्ठिरस्य सर्वातिशायित्वात्, बले च भीमसेनस्य, आभिरूप्यादिषु च माद्री-सुतयोः -- **अर्जुन** इति प्रसिद्ध-नामधेयेन विशदीकरणम्।  
+तेन स्वाभिमुखम् अर्जुनं प्रति त्वम् इति निर्देशाभावात् किं धनञ्जयाख्यो ऽन्य इति शङ्का-व्युदासः।  
+न ह्य् अत्र पारोक्ष्य-प्रसङ्गः; अपरोक्षस्यैव सर्वस्यात्र सर्व-दर्शिना वचनाद् इति।
+</details>
+</details>
+
+मुनयो मननेनार्थ-याथात्म्य-दर्शिनस् तेषां **व्यासो ऽहं**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of sages who perceive truth by meditation, I am Vyasa.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ऋषित्वं ह्य् अदृष्ट-विशेषाद् अतीन्द्रियार्थ-दर्शित्वम्, तच् च प्रायशः प्राग् एवोक्तम्;  
+अतो **मुनीनाम्** इत्य् अनेन तद्-अतिरिक्तो निर्वचन-बलात् "एतम् एव विदित्वा मुनिर् भवति" \[ \] इति श्रुत्य्-अनुसाराच् च विवक्षित इत्य् अभिप्रायेणाह -- **मुनयो मननेनात्म-याथात्म्य-दर्शिन** इति।  
+
+तथा-विधश् च भगवतो व्यासस्यातिशयस् तद्-वाक्यैर् एव सिद्धः --
+
+> आलोड्य सर्व-शास्त्राणि विचार्य च पुनः पुनः।  
+> इदम् एकं सुनिष्पन्नं ध्येयो नारायणः सदा ॥ \[गा.पु.पू.खं.222।1\]
+
+इत्यादिभिः --
+
+> तपो-विशिष्टाद् अपि वै वसिष्ठान् मुनि-सत्तमात्।  
+> मन्ये श्रेष्ठतमं त्वाद्य रहस्य-ज्ञान-वेदनात् ॥
+
+इति च।  
+अयम् अपि कश्चिद् विभवावतारो गण्यते --
+
+> वेद-विद् भगवान् कल्की पाताल-शयनः प्रभुः।
+
+इति।
+</details>
+</details>
+
+कवयो विपश्चितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The seers are those who are wise.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**कवीनाम्** इति न निबन्धृत्वं विवक्षितम्; तथा सति वाल्मीकि-प्रभृतेः सर्वातिशायित्वात्;  
+अतः क्रान्त-दर्शी कविर् इति विवक्षित इत्य् अभिप्रायेणाह -- **कवयो विपश्चित** इति।  
+
+उशनसो विपश्चित्सु वैलक्षण्यं नीति-निपुणत्वादिभिः।  
+प्रसिद्धं ह्य् एतत् --
+
+> न कश्चिन् नोपनयते पुमान् अन्यत्र भार्गवात्।  
+> शेष-सम्प्रतिपत्तिस् तु बुद्धि-मत्स्व् अवतिष्ठते॥
+
+इत्यादिषु।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Of the Vṛishṇisfootnote{See Geneal: Tree at end, Lec: I.} I am Vāsudeva; of the Pāṇḍavas, Dhanañjayafootnote{'The Conqueror of wealth'=Arjuna.}; of the Munīs also, I am Vyāsa; (and) of Sages, I am Uśanas.footnote{Uśanas=Śukra=the Son of Bhṛigu,=the priest, and preceptor of the Daityas.}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P69]] Sloka 10.37
+
+वृष्णीनां  
+वृष्णीनां वासुदेवोऽस्मि  
+वासुदेवोऽस्मि  
+वासुदेवोऽस्मि पाण्डवानाम्  
+पाण्डवानाम्  
+पाण्डवानाम् धनञ्जयः  
+धनञ्जयः  
+धनञ्जयः ।  
+मुनीनामप्यहं  
+मुनीनामप्यहं व्य  
+ासःव्य  
+ासः कवीनामुशना  
+कवीनामुशना  
+कवीनामुशना कविः  
+कविः  
+कविः ।।।।।।।। 37 ॥  
+37 ॥  
+वृष्णीनां वासुदेवोऽस्मि I am vaasudeva among those born in the Vrushni vamsha. पाण्डवानां धनञ्जय: I  
+am Dhananjaya among the sons of Pandava. मुनीनामपि अहं व्य  
+ास: I am Vyasa among sages.  
+कवीनाम् उशना कवि: Among poets, I am the poet named Ushanas.  
+वसुदेवसूनुत्वम्  
+वसुदेवसूनुत्वम् अत्रअत्रअत्रअत्र विभूतिः  
+विभूतिः  
+विभूतिः । । । । अर्थान्तराभावाद्  
+अर्थान्तराभावाद्  
+अर्थान्तराभावाद् एव  
+एव  
+एव । पाण्डवानां  
+पाण्डवानां  
+पाण्डवानां धनंजयः  
+धनंजयः  
+धनंजयः अर्जुनः  
+अर्जुनः  
+अर्जुनः अहम्  
+अहम्  
+अहम् । । । । मुनयो  
+मुनयो  
+मुनयो - मननेन  
+मननेन  
+आत्मयाथात्म्यदर्शिनः  
+आत्मयाथात्म्यदर्शिनः, , , , तेषां  
+तेषां  
+तेषां व्य  
+ासःव्य  
+ासः अहम्  
+अहम्  
+अहम् । कवयो  
+कवयो  
+कवयो विपश्चि  
+तः  
+विपश्चि  
+तः ।  
+
+The vibhuti here is being the son of Vasudeva. Because there is no other substance meaning that. Among Pandavas I am Dhananjaya that. Among Pandavas I am Dhananjaya – means I am Arjuna.
+
+means I am Arjuna.
+
+means I am Arjuna. मुनय  
+मुनय  
+मुनय: means those who have  
+
+: means those who have Page 69 of 77 [[P70]] realized the real nature of the Self. Among them I am Vyasa.
+
+realized the real nature of the Self. Among them I am Vyasa. कवय  
+कवय  
+कवय: : : : means knowledgeable ones.  
+
+means knowledgeable ones.
+
+Among them I am Shukra or Ushanas.
+
+वसुदेवसूनुत्वम् अत्र विभूतिः । अर्थान्तराभावाद् एव – Just as Srirama is the incarnation of Bhagavan,  
+Vaasudeva is also. So वसुदेव सूनुत्व is told to be the विभूति here. It is like राम: शस्त्रभृताम् अहम् (10-  
+
+31). The devine form which is seen as son of Vasudeva is HIS Vibhuti. Because there is no other being other than Krishna, the form seen as Krishna when incarnated as son of Vasudeva
+
+is HIS vibhuti is the bhaava. The word वासुदेव incidentally indicates the excellence of the form of  
+having manifested with four arms चतुर्भुजs in Vasudeva’s house, having revealed qualities  
+
+beyond human perception, super-human valour and so on. And having endowed with all these, mingled with cowherds and showing them all these. All these are the excellence told. So the
+
+word वासुदेव indicates all these in secondary sense.  
+पाण्डवानां धनञ्जय: - This also indicates Yudhishthira’s अतिशय in धर्म, भीमसेनs in बल, the  
+handsomeness of नकुल and सहदेव etc. That is why Krishna does not address Arjuna as त्वम् but  
+says by the well known name धनञ्जय. And it does not mean Dhananjaya is someone else.  
+मुनयो - मननेन आत्मयाथात्म्यदर्शिनः, तेषां व्य  
+ासः अहम् – Earlier ऋषिs are already addressed (देवर्षि, महर्षिs  
+etc). So the word मुनि here is to be taken in the sense of मननेन आत्मयाथात्म्यदर्शिन: as per what is  
+told in shrutis. Bruhadaranyaka says एतमेब विदित्वा मुनिर्भवति (बृ. 4-4-22). And the greatness of  
+Vyasa is well known as आलोढ्य सर्वशास्त्राणि विचार्य च पुन: पुन: । इदमेकं सुनिष्पन्नं ध्येयो नारायणो हरि:’,  
+‘तपोविशिष्टादपि वै वसिष्ठान्मुनिसत्तमात् । मन्ये श्रेष्ठतमं त्वाद्य रहस्यज्ञानवेदनात्’ (भा. आ. 1-93) etc. And Vyasa is  
+also counted as an avatara of Bhagavan. It is said ‘अचतुर्वदनो ब्रह्म द्विबाहुरपरो हरि: । अफाललोचन:  
+शम्भु: भगवान् बादरायण:’.  
+कवयो विपश्चि  
+तः – Here the word कवि does not indicate those who write poems. In that case  
+वाल्मीकि would have been mentioned. So it means here क्रान्तदर्शी – one who can see what is past  
+
+etc. Shkracharya who is called Ushanas is distinguished among the knowledgeable ones.
 </details>
 </details>
 
@@ -52,6 +243,14 @@ title = "37 वृष्णीनां वासुदेवोऽस्मि"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/37_vRShNInAM_vAsudev.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.37॥ --,**वृष्णीनां याद् अवानां** वासुदेवः **अस्मि** अयम् एव अहं त्वत्-सखा।  
+**पाण्डवानां धनं-जयः** त्वम् एव।  
+**मुनीनां** मननशीलानां सर्व-पदार्थ-ज्ञानिनाम् **अपि अहं व्यासः; कवीनां** क्रान्त-दर्शिनाम् **उशना कविः** अस्मि॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.37॥ --,**वृष्णीनां यादवानां** वासुदेवः **अस्मि** अयमेव अहं त्वत्सखा। **पाण्डवानां धनंजयः** त्वमेव। **मुनीनां** मननशीलानां सर्वपदार्थज्ञानिनाम् **अपि अहं व्यासः; कवीनां** क्रान्तदर्शिनाम् **उशना कविः** अस्मि॥
@@ -78,35 +277,60 @@ know the past, present and future), I am the omniscient Usanas
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.37॥ उशना शुक्रः; कविशब्दोऽत्र यौगिको न रूढः पौनरुक्त्यात्।
+॥10.37॥ उशना शुक्रः; कवि-शब्दो ऽत्र यौगिको न रूढः पौनरुक्त्यात्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.37॥ वृष्णीनां यादवानाम्। उशना शुक्रः।
+॥10.37॥ वृष्णीनां याद् अवानाम्।  
+उशना शुक्रः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.37॥ मुनीनां मौनशीलानां सकलपदार्थविदां कवीनां क्रान्तदर्शिनां उशना
+॥10.37॥ मुनीनां मौन-शीलानां सकल-पदार्थ-विदां कवीनां क्रान्त-दर्शिनां उशना
 शुक्रः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.37॥ साक्षादीश्वरस्यापि विभूतिमध्ये पाठस्तेन रूपेण चिन्तनार्थ इति
-प्रागेवोक्तम्। वृष्णीनां मध्ये वासुदेवो वसुदेवपुत्रत्वेन
-प्रसिद्धस्त्वदुपदेष्टायमहम्। तथा पाण्डवानां मध्ये धनंजयस्त्वमेवाहम्।
-मुनीनां मननशीलानामपि मध्ये वेदव्यासोऽहम्। कवीनां क्रान्तदर्शिनां
-सूक्ष्मार्थविवेकिनां मध्ये उशना कविरिति ख्यातः शुक्रोऽहम्।
+॥10.37॥ साक्षाद् ईश्वरस्यापि विभूति-मध्ये पाठस् तेन रूपेण चिन्तनार्थ इति
+प्राग् एवोक्तम्।  
+वृष्णीनां मध्ये वासुदेवो वसुदेव-पुत्रत्वेन
+प्रसिद्धस् त्वद्-उपदेष्टायम् अहम्।  
+तथा पाण्डवानां मध्ये धनं-जयस्त्वमेवाहम्।
+मुनीनां मनन-शीलानाम् अपि मध्ये वेद-व्यासो ऽहम्।  
+कवीनां क्रान्त-दर्शिनां
+सूक्ष्मार्थ-विवेकिनां मध्ये उशना कविर् इति ख्यातः शुक्रो ऽहम्।
 </details>
-
 
 <details><summary>रामरायः - ३७</summary>
 
-वृष्णीनामिति। वृष्णयो यादवाः। कोऽसौ वासुदेवः? अत आह— अयमेवेति। तव यस्मिन् सखेति बुद्धिः स वसुदेवसूनु- रित्यर्थः। रामावतारवत् कृष्णावतारस्यापीश्वरे कल्पितत्वादीश्वरविभूतित्वम्। धनं जयतीति धनञ्जयः इति व्युत्पत्त्या निखिलराज- विजयित्वरूपोत्कर्षः सिद्धोऽर्जुनस्येति द्योत्यते। कृष्णार्जुनयोर्नरनारायणावतारत्वेन कृष्णस्येवार्जुनस्यापि विष्ण्ववतारत्वाद् वा उत्कर्षः। नरनारायणौ हि विष्ण्वंशसम्भूतावृषी। 
+वृष्णीनाम् इति।  
+वृष्णयो याद् अवाः।  
+को ऽसौ वासुदेवः? अत आह— अयम् एवेति।  
+तव यस्मिन् सखेति बुद्धिः स वसुदेवसूनु- रित्यर्थः।  
+रामावतारवत् कृष्णावतारस्यापीश्वरे कल्पितत्वादीश्वर-विभूतित्वम्।  
+धनं जयतीति धनञ्जयः इति व्युत्पत्त्या निखिलराज-  
+विजयित्व-रूपोत्कर्षः सिद्धो ऽर्जुनस्येति द्योत्यते।  
+कृष्णार्जुनयोर् नर-नारायणावतारत्वेन कृष्णस्ये वार्जुनस्यापि  
+विष्ण्व्-अवतारत्वाद् वा उत्कर्षः।  
+नर-नारायणौ हि विष्ण्व्-अंश-सम्भूतावृषी। 
 
-अत्र वृष्णीनामहमिति, पाण्डवानां त्वमिति चोक्तेऽस्मत्त्वच्छब्दाभ्यां ग्रहणमात्मनः स्यात्। वासुदेवो धनञ्जयः इत्युक्ते तु यो वसुदेवाज्जातः स कार्यकरणसङ्घात एव वासुदेवशब्देन, येन शत्रूणां धनं जितं स सङ्घात एवार्जुनशब्देन च ग्राह्यः स्यात्। तयोश्च सङ्घातयोरीश्वरविभूतित्वं युक्तमीश्वरे कल्पितत्वाद् , आत्मनस्तु न युक्तमात्मन एवेश्वरत्वादिति बोध्यम्। मुनयो मननशीलाः सर्वपदार्थज्ञा वा। तेषां मध्ये व्यासः उत्कृष्टः, आत्मस्वरूपमननशीलत्वात् सूत्रपुराणादिप्रबन्धकर्तृत्वेन वेदविभाजनेन च सर्वज्ञत्वाच्च। वेदान् व्यस्यति विभजतीति हि व्यास इति व्युत्पत्तिः। ‘व्यासो नारायणो हरि’रिति नारायणांशत्वाद्वा व्यासस्योत्कर्षः। क्रान्तदर्शिनो दूरदृष्टयः। भूतभविष्यद्वृत्तान्तवेदनशीला इति यावत्। उशना शुक्रः कविरिति पर्यायाः। उशनाभिधः कविः शुक्रोऽहमित्यर्थः। शुक्रस्य विपश्चित्प्राथम्यं तु ‘न कश्चिन्नोपनयते पुमानन्यत्र भार्गवात्। शेषसम्प्रतिपत्तिस्तु बुद्धिमत्स्ववतिष्ठते’ इति प्रसिद्धम्। नीतिशास्त्रादिकर्तृत्वाच्च॥३७॥
+अत्र वृष्णीनाम् अहम् इति, पाण्डवानां त्वम् इति चोक्तेऽस्मत्त्वच्छब्दाभ्यां ग्रहणम् आत्मनः स्यात्।  
+वासुदेवो धनञ्जयः इत्य् उक्ते तु यो वसुदेवाज्जातः स कार्य-करण-सङ्घात एव वासुदेव-शब्देन, येन शत्रूणां धनं जितं स सङ्घात एवार्जुन-शब्देन च ग्राह्यः स्यात्।  
+तयोश् च सङ्घातयोर् ईश्वर-विभूतित्वं युक्तम् ईश्वरे कल्पितत्वाद् , आत्मनस् तु न युक्तमात्मन एवेश्वरत्वाद् इति बोध्यम्।  
+मुनयो मननशीलाः सर्व-पदार्थज्ञा वा।  
+तेषां मध्ये व्यासः उत्कृष्टः, आत्म-स्वरूपम् अनन-शीलत्वात् सूत्रपुराणादि-प्रबन्ध-कर्तृत्वेन वेद-विभाजनेन च सर्वज्ञत्वाच् च।  
+वेदान् व्यस्यति विभजतीति हि व्यास इति व्युत्पत्तिः।  
+‘व्यासो नारायणो हरि’रिति नारायणांशत्वाद् वा व्यासस्योत्कर्षः।  
+क्रान्त-दर्शिनो दूर-दृष्टयः।  
+भूत-भविष्यद् वृत्तान्त-वेदन-शीला इति यावत्।  
+उशना शुक्रः कविर् इति पर्यायाः।  
+उशनाभिधः कविः शुक्रोऽहमित्य् अर्थः।  
+शुक्रस्य विपश्चित् प्राथम्यं तु ‘न कश्चिन्नोपनयते पुमानन्यत्र भार्गवात्।  
+शेष-सम्प्रतिपत्तिस् तु बुद्धिमत्स्ववतिष्ठते’ इति प्रसिद्धम्।  
+नीति-शास्त्रादि-कर्तृत्वाच् च॥३७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -116,13 +340,21 @@ Of the Vrishnis I am Vâsudeva, of the Pândavas I am Dhananjaya, and of the sai
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-वृष्णीनामिति । कवीनां तत्त्वज्ञानां मध्ये उशना शुक्नोऽहम् ३७
+वृष्णीनाम् इति ।  
+कवीनां तत्त्व-ज्ञानां मध्ये उशना शुक्नोऽहम् ३७
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-वृष्णीनामिति । वृष्णीनां मध्ये वसुदेवस्यापत्यमहमस्मीत्याहवासुदेव इति । परमार्थतत्त्वोपदेष्टृत्वात् । पाण्डवानां त्वमेवाहमित्याहधनंजय इति । मुनीनां वेदार्थमननशीलानां व्यासो ऽप्यहमित्याहव्यास इति । कवीनां क्रान्तदर्शिनां शुक्नो ऽस्मीत्याह—उशना कविरिति । कविशब्दो ऽत्र यौगिको न रूढः ।  
-दण्डनीतिमौनज्ञानानि मदैश्वर्यत्वेनोपास्यानीत्याह—
+वृष्णीनाम् इति ।  
+वृष्णीनां मध्ये वसुदेवस्यापत्यम् अहमस्मीत्याहवासुदेव इति ।  
+परमार्थ-तत्त्वोपदेष्टृत्वात् ।  
+पाण्डवानां त्वमेवाहमित्याहधनं-जय इति ।  
+मुनीनां वेदार्थम् अनन-शीलानां व्यासो ऽप्यहमित्याहव्यास इति ।  
+कवीनां क्रान्त-दर्शिनां शुक्नो ऽस्मीत्याह—उशना कविर् इति ।  
+कविशब्दो ऽत्र यौगिको न रूढः ।  
+दण्डनीति मौन-ज्ञानानि मदैश्वर्यत्वेनोपास्यानीत्याह—
+</details>
 </details>
 </details>
 
@@ -343,3 +575,19 @@ I am Vâsudeva among the descendants of Vrishni, and Arguna among the Pândavas.
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P197]] SLOKAM 37  
+वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनञ्जयः।  
+मुनीनामप्यहं व्यासः कवीनामुशना कविः॥  
+vrshNInAm vAsudeva: asmi pANDavAnAm dhananjaya: ।  
+munInAm api aham vyAsa: kavInAm uSanA kavi: ॥  
+Meaning:  
+
+I am vAsudeva of VrishNi clan and arjuna of the PANDavAs. I am VyAsa among the sages and Sukra among the intuitive.
+
+Comments: Here 'I' means the supreme purusha and not KrshNa. KrshNa says that He is Lord nArayana Himself incarnated as vAsudeva, son of Vasudeva. dhananjaya is the name of Arjuna and even though he is the prominent of the pANDavAs because of his valour, the reference is here to his being born as rshi nara when the Lord incarnated as rshi nArAyaNa, in nara-nArAyaNa avatAra. KrshNa himself mentions this in MahAbhArata., narastvamasi durdharsha harinArAyaNohyaham, (MahA bhAratam-vanaparva) "You were rshi nara, Oh unconquerable one, and I was HarinArAyaNa" Sage VyAsa was the most prominent of the seers as he was the one who codified the VedAs and came to be known as VedavyAsa. It should be remembered that VyAsa gave the insight to Sanjaya to see what was happening in the battle field and hence Sanjaya reported as it happened. So this was not a self eulogy by VyAsa.
+
+uSanA is the name of SukracArya, the asuraguru. He was also called kavi as he was intuitive and skilled in mantrAs. He is also one of the nine grahAs, Sukra, whose another name is Kavi.
+</details>

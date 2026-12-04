@@ -16,9 +16,11 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/23_yotsyamAnAnavexe-.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः।  
 धार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः॥1.23॥
+</details>
 </details>
 
 </div>
@@ -26,16 +28,58 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/23_yotsyamAnAnavexe-.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 २५-तमस्य टीका दृश्या।
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
 
-॥ 1.23॥ अथ व्यवस्थितान् इत्यादेःकुरून् 1।25 इत्यन्तस्यार्थमाह अथेत्यादिना इति चावोचदित्यन्तेन। तत्र वाक्यत्रये प्रथमेन वाक्येनप्रियचिकीर्षवः इत्यन्तस्यार्थ उच्यते। व्यवस्थितान् इत्यत्र विशब्दसूचितविशेषव्यक्तयेयुयुत्सूनित्युक्तम्योद्धुकामानवस्थितान् इति ह्यनन्तरमप्युच्यते। कपिध्वजः इत्यत्र कपित्वमात्रप्रतिपन्नलाघवं निवारयितुं सौगन्धिकयात्रायां हनुमद्दत्तं वरं स्वरूपसन्दर्शनमात्रेण रक्षसामिव परेषां सङ्क्षोभं च सूचयितुंलङ्कादहनवानरध्वज इत्युक्तम्। अप्रच्युतस्वभावत्वप्रतिपादकाच्युतपदाभिप्रेतव्यञ्जनायज्ञानेत्यादिकम्। हृषीकेशपदव्याख्यापरावरेत्यादि। यद्वा सृष्ट्यादिकं वीर्यादिकं तदुपलक्षितं ज्ञानादिकमपि हृषीकेशशब्दार्थ एव। यथोक्तमहिर्बुध्न्यसंहितायां क्रीडया हृष्यति व्यक्तमीशः सन् सृष्टिरूपया। हृषीकेशत्वमीशत्वं देवत्वं चास्य तत्स्फुटम्॥ अविकारितया जुष्टो हृषीको वीर्यरूपया। ईशः स्वातन्त्र्ययोगेन नित्यं सृष्ट्यादिकर्मणि॥ ऐश्वर्यवीर्यरूपत्वं हृषीकेशत्वमुच्यते इति। आश्रितान् न च्यावयति अतश्च च्युतोऽस्य नास्तीत्यच्युतशब्दस्य काचिन्निरुक्तिः तां दर्शयति आश्रितवात्सल्येत्यादिना। स्वसारथ्येऽवस्थितमिति हृषीकेशतया सर्वेषां करणानां सर्वप्रकारनियमने स्थितस्य रथयुग्यमात्रनियमनं कियदिति भावः। निरीक्षे इत्यत्रोपसर्गार्थः यथावदिति दर्शितः। यावच्छब्दोऽत्र साकल्यवाची निरीक्षणकालावधिवाची वायावत्पुरानिपातयोर्लट् अष्टा.3।3।4 इति निरीक्षणस्य भविष्यत्वद्योतको वा। यैः सह मया योद्धव्यं तान्निरीक्षे इत्यत्र मया सह यैर्योद्धव्यं तानवेक्ष इति नोक्तम् अतःयोत्स्यमानान् इति श्लोकस्योत्थानन्धार्तराष्ट्रस्य दुर्बुद्धेः इति दुर्योधनादिदोष प्रख्यापनतात्पर्याच्च न पौनरुक्त्यम्। यद्वासेनयोरुभयोर्मध्ये इति पूर्वोक्तत्वात्सेनयोरुभयोरपि स्थितानपश्यत् 1।26 इति वक्ष्यमाणत्वाच्च स्वसेनास्थितस्वसहायविषयः पूर्वश्लोकः तत्र कैर्मया सह स्थित्वा परैर्योद्धव्यमित्यर्थः। उत्तरस्तु श्लोकः प्रतिसैन्यस्थितधार्तराष्ट्रसहायविषय इति व्यक्त एव। प्रागेव तेषां विदितत्वेऽपि  
-        
-इदानीन्तनसंरम्भादिविशेषदर्शनेन तत्तदुचितसाम्परायिकव्यापारसौकर्याय यथावद्दर्शनमिहार्जुनेनाकाङ्क्षितम्। सेनयोरुभर्योर्मध्ये
+॥1.23॥ **अथ व्यवस्थितान्** इत्यादेः **कुरून्** \[1।25\] इत्य् अन्तस्यार्थम् आह -- **अथेत्यादिना** **इति चावोचद्** इत्य् अन्तेन।  
+तत्र वाक्य-त्रये प्रथमेन वाक्येन **प्रिय-चिकीर्षवः** इत्य् अन्तस्यार्थ उच्यते।  
+
+**व्यवस्थितान्** इत्य् अत्र वि-शब्द-सूचित-विशेष-व्यक्तये **युयुत्सून्** इत्य् उक्तम् --  
+"योद्धु-कामान् अवस्थितान्" इति ह्य् अनन्तरम् अप्य् उच्यते।  
+
+**कपि-ध्वजः** इत्य् अत्र कपित्व-मात्र-प्रतिपन्न-लाघवं निवारयितुं  
+सौगन्धिक-यात्रायां हनुमद्-दत्तं वरं स्वरूप-सन्दर्शन-मात्रेण रक्षसाम् इव परेषां सङ्क्षोभं च सूचयितुं  
+**लङ्का-दहन-वानर-ध्वज** इत्य् उक्तम्।  
+
+अप्रच्युत-स्वभावत्व-प्रतिपादकाच्युत-पदाभिप्रेत-व्यञ्जनाय **ज्ञानेत्यादिकम्**।  
+
+हृषीकेश-पद-व्याख्या -- **परावरेत्यादि**।  
+यद् वा सृष्ट्यादिकं वीर्यादिकं तद्-उपलक्षितं ज्ञानादिकम् अपि हृषीकेश-शब्दार्थ एव।  
+यथोक्तम् अहिर्बुध्न्य-संहितायां --
+
+> क्रीडया हृष्यति व्यक्तम् ईशः सन् सृष्टि-रूपया।  
+> हृषीकेशत्वम् ईशत्वं देवत्वं चास्य तत् स्फुटम्॥  
+> अविकारितया जुष्टो हृषीको वीर्य-रूपया।  
+> ईशः स्वातन्त्र्य-योगेन नित्यं सृष्ट्यादि-कर्मणि॥  
+> ऐश्वर्य-वीर्य-रूपत्वं हृषीकेशत्वम् उच्यते
+
+इति।  
+
+"आश्रितान् न च्यावयति, अतश् च च्युतो ऽस्य नास्ति" इत्य् अच्युत-शब्दस्य काचिन् निरुक्तिः;  
+तां दर्शयति -- **आश्रित-वात्सल्येत्यादिना**।  
+
+**स्व-सारथ्येऽवस्थितम्** इति --  
+हृषीकेशतया सर्वेषां करणानां सर्व-प्रकार-नियमने स्थितस्य रथ-युग्य-मात्र-नियमनं कियद् इति भावः।  
+
+**निरीक्षे** इत्य् अत्रोपसर्गार्थः **यथावद्** इति दर्शितः।  
+यावच्-छब्दो ऽत्र साकल्य-वाची निरीक्षण-कालावधि-वाची वा,  
+"यावत्पुरानिपातयोर् लट्" \[अष्टा.3।3।4\] इति निरीक्षणस्य भविष्यत्व-द्योतको वा।  
+
+"यैः सह मया योद्धव्यं तान् निरीक्षे" इत्य् अत्र "मया सह यैर् योद्धव्यं तान् अवेक्ष" इति नोक्तम्;  
+अतः **योत्स्यमानान्** इति श्लोकस्योत्थानं,  
+"धार्तराष्ट्रस्य दुर्बुद्धेः" इति दुर्योधनादि-दोष-प्रख्यापन-तात्पर्याच् च न पौनरुक्त्यम्।  
+
+यद् वा "सेनयोर् उभयोर् मध्ये" इति पूर्वोक्तत्वात् "सेनयोर् उभयोर् अपि स्थितान् अपश्यत्" \[1।26\] इति वक्ष्यमाणत्वाच् च  
+स्व-सेना-स्थित--स्व-सहाय-विषयः पूर्व-श्लोकः -- तत्र "कैर् मया सह स्थित्वा परैर् योद्धव्यम्" इत्य् अर्थः।  
+उत्तरस् तु श्लोकः प्रति-सैन्य-स्थित--धार्तराष्ट्र-सहाय-विषय इति व्यक्त एव।  
+
+प्राग् एव तेषां विदितत्वे ऽपि  
+इदानीन्तन-संरम्भादि-विशेष-दर्शनेन तत्-तद्-उचित-साम्परायिक-व्यापार-सौकर्याय यथावद्-दर्शनम् इहार्जुनेनाकाङ्क्षितम्।  
+सेनयोर् उभयोर् मध्ये
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>
@@ -56,6 +100,7 @@ That I may cast my look on those who are going to fight,—come here, as they ar
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/23_yotsyamAnAnavexe-.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 1.23 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
@@ -74,46 +119,53 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.23॥ प्रतियोगिनामभावे कथं तव युद्धौत्सुक्यं फलवद्भवेदिति तत्राह
-**योत्स्यमानानिति।** ये केचिदेते राजानो नानादेशेभ्योऽत्र कुरुक्षेत्रे
-समवेतास्तानहं योत्स्यमानान्परिगृहीतप्रहरणोपायानतितरां
-संग्रामसमुत्सुकानुपलभे। तेन प्रतियोगिनां बाहुल्यमित्यर्थः। तेषामस्माभिः
-सह पूर्ववैराभावे कथं प्रतियोगित्वं प्रकल्प्यते तत्राह
-**धार्तराष्ट्रस्येति।** धृतराष्ट्रपुत्रस्य दुर्योधनस्य दुर्बुद्धेः
-स्वरक्षणोपायमप्रतिपद्यमानस्य युद्धाय संरम्भं कुर्वतो युद्धे युद्धभूमौ
-स्थित्वा प्रियं कर्तुमिच्छवो राजानः समागता दृश्यन्ते तेन
-तेषामौपाधिकमस्मत्प्रतियोगित्वमुपपन्नमित्यर्थः।
+॥1.23॥ प्रतियोगिनाम् अभावे कथं तव युद्धौत्सुक्यं फलवद् भवेद् इति तत्राह
+**योत्स्यमानान् इति।** ये केचिद् एते राजानो नानादेशेभ्यो ऽत्र कुरुक्षेत्रे
+सम-वेतास् तानहं योत्स्यमानान् परिगृहीत-प्रहरणोपायानतितरां
+संग्राम-समुत्सुकानुपलभे।  
+तेन प्रतियोगिनां बाहुल्यम् इत्यर्थः।  
+तेषामस्माभिः
+सह पूर्व-वैराभावे कथं प्रतियोगित्वं प्रकल्प्यते तत्राह
+**धार्तराष्ट्रस्येति।** धृतराष्ट्र-पुत्रस्य दुर्योधनस्य दुर्बुद्धेः
+स्व-रक्षणोपायमप्रतिपद्यमानस्य  
+युद्धाय संरम्भं कुर्वतो युद्धे युद्ध-भूमौ
+स्थित्वा प्रियं कर्तुम् इच्छवो राजानः समागता दृश्यन्ते तेन
+तेषामौपाधिकम् अस्मत्-प्रतियोगित्वमुपपन्नमित्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥1.23॥ योत्स्यमानान् न तु शान्तिकामान्। यतो दुर्बुद्धेः प्रियं
-चिकीर्षन्ति तेन तेषामपि तत्तुल्यत्वं सूचितम्।
+॥1.23॥ योत्स्यमानान् न तु शान्तिकामान्।  
+यतो दुर्बुद्धेः प्रियं
+चिकीर्षन्ति तेन तेषामपि तत्-तुल्यत्वं सूचितम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥1.23॥ योद्धुकामानवस्थितानित्युक्तं विवृणोति **योत्स्यमानानिति।**
-योत्स्यमानानहमवेक्षे उपलभे नतु संधिकामान् नापि धार्तराष्ट्रस्य
-दुर्बुद्धेर्बुद्धिनिवृत्त्यर्थमवस्थितान् प्रत्युत तस्य
-प्रियचिकीर्षूनित्याह। य एते योधा अत्र समरभूमौ समागताः दुर्योधनस्य
-दुष्टबुद्धेः प्रियं कर्तुमिच्छवो नतु समर्था इत्यर्थः।
+॥1.23॥ योद्धुकामानवस्थितान् इत्युक्तं विवृणोति **योत्स्यमानान् इति।**
+योत्स्यमानान् अहम् अवेक्षे उपलभे न तु संधि-कामान् नापि धार्तराष्ट्रस्य
+दुर्बुद्धेर् बुद्धि-निवृत्त्य्-अर्थम् अवस्थितान् प्रत्युत तस्य
+प्रिय-चिकीर्षूनित्याह।  
+य एते योधा अत्र समरभूमौ समागताः दुर्योधनस्य
+दुष्ट-बुद्धेः प्रियं कर्तुम् इच्छवो न तु समर्था इत्य् अर्थः।
 धार्तराष्ट्रस्येत्यनेन धृतराष्ट्रास्यापि दुर्बुद्धित्वं सूचयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥1.23॥ ननु बन्धव एव एते परस्परं संधिं कारयिष्यन्तीति कुतो
+॥1.23॥ ननु बन्धव एव एते परस्-परं संधिं कारयिष्यन्तीति कुतो
 युद्धमित्याशङ्क्याह य एते भीष्मद्रोणादयो धार्तराष्ट्रस्य दुर्योधनस्य
-दुर्बुद्धेः स्वरक्षणोपायमजानतः प्रियचिकीर्षवो युद्धे नतु
-दुर्बुद्ध्यपनयनादौ तान् योत्स्यमानानहमवेक्षे उपलभे नतु सन्धिकामान्। अतो
-युद्धाय तत्प्रतियोग्यवलोकनमुचितमेवेति भावः।
+दुर्बुद्धेः स्व-रक्षणोपायमजानतः प्रिय-चिकीर्षवो युद्धे न तु
+दुर्बुद्ध्य्-अपनयनादौ तान् योत्स्यमानान् अहम् अवेक्षे उपलभे न तु सन्धिकामान्।  
+अतो
+युद्धाय तत्-प्रतियोग्य्-अवलोकनम् उचितम् एवेति भावः।
 </details>
-
 
 <details><summary>रामरायः - २३</summary>
 
-योत्स्यमानानिति। युद्धे दुर्बुद्धेः धार्तराष्ट्रस्य दुर्योधनस्य प्रियचिकीर्षवः प्रियं कर्तुमिच्छवः सन्तः ये एते अत्र समागताः, योत्स्यमानान् युद्धं करिष्यतः तान् अहम् अवेक्षे पश्यामि॥२३॥
+योत्स्यमानान् इति।  
+युद्धे दुर्बुद्धेः धार्तराष्ट्रस्य दुर्योधनस्य प्रिय-चिकीर्षवः प्रियं कर्तुम् इच्छवः सन्तः  
+ये एते अत्र समागताः, योत्स्यमानान् युद्धं करिष्यतः तान् अहम् अवेक्षे पश्यामि॥२३॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -123,13 +175,23 @@ starts from 2.10.
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-योत्स्यमानानिति । दुर्बुद्धेरधर्मनिष्ठस्य धार्तराष्ट्रस्य धृतराष्ट्रपत्यस्य दुर्योधनस्य युद्धे प्रियचिकीर्षवः युद्धेनेष्टमर्थं संपादयितुकामाः सन्तोऽत्र कुरुक्षेत्रे ये वा एते समागतास्तान्योत्स्यमानान्सर्वानहमवेक्ष्ये । नाम रूपं कुलं च संबन्धं यथा ज्ञास्ये तथा रथं स्थापयेत्यर्थः ।
+योत्स्यमानान् इति ।  
+दुर्बुद्धेरधर्म-निष्ठस्य धार्तराष्ट्रस्य धृतराष्ट्र-पत्यस्य दुर्योधनस्य  
+युद्धे प्रिय-चिकीर्षवः युद्धेनेष्टम् अर्थं संपादयितु-कामाः सन्तो ऽत्र कुरुक्षेत्रे  
+ये वा एते समागतास्तान्योत्स्यमानान् सर्वान् अहम् अवेक्ष्ये ।  
+नाम रूपं कुलं च संबन्धं यथा ज्ञास्ये तथा रथं स्थापयेत्यर्थः ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-योत्स्यमानानिति । स्वरक्षणोपायमप्रतिपद्यमानस्यैव युद्धाय संरम्भं कुर्वतो दुर्बुद्धेः धार्तराष्ट्रस्य युद्धे ऽत्र युद्धभूमौ प्रियचिकीर्षवो ये केचित् एते राजानः समागताः तान् योत्स्यमानान् युद्धोद्युक्तान् अहमवेक्षे । नानादेशसमागतै राजभिरर्जुनस्य पूर्ववैराभावे ऽपि तेषां धार्तराष्ट्रप्रियंकरत्वाद् वैरित्वमुचितमेवेत्यर्थः ।  
-एवमर्जुनेन भगवान्प्रेरितो ऽप्यहिंसाशास्त्रार्थोपदेशेनार्जुनं युद्धान्निवर्तयिष्यतीति धृतराष्ट्राशयमाशङ्क्य भगवदवतारस्य भूभारहरणार्थकत्वान्मैवमिति मनसि निधाय संजय उवाच-एवमिति द्वाभ्याम् ।
+योत्स्य मानान् इति ।  
+स्वरक्षणोपायमप्रतिपद्यमानस्यैव युद्धाय संरम्भं कुर्वतो दुर्बुद्धेः धार्तराष्ट्रस्य युद्धे ऽत्र युद्ध-भूमौ प्रिय-चिकीर्षवो ये केचित् एते राजानः समागताः तान् योत्स्यमानान् युद्धोद्युक्तान् अहम् अवेक्षे ।  
+नाना-देश-समागतै राजभिर् अर्जुनस्य पूर्व-वैराभावे ऽपि तेषां धार्तराष्ट्र-प्रियंकरत्वाद् वैरित्वम् उचितम् एवेत्यर्थः ।  
+एवम् अर्जुनेन भगवान् प्रेरितो ऽप्यहिंसा-शास्त्रार्थोपदेशेनार्जुनं युद्धान्निवर्तयिष्यतीति  
+धृतराष्ट्र्-आशयम् आशङ्क्य भगवद्-अवतारस्य  
+भूभार-हरणार्थकत्वान्मैवम् इति मनसि निधाय  
+संजय उवाच एवमिति द्वाभ्याम् ।
+</details>
 </details>
 </details>
 
@@ -328,3 +390,66 @@ I will observe those who are assembled here and who are about to engage in battl
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P46]] SLOKAM 23  
+योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः।  
+धार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः॥  
+yotsyamAnAn avekshe aham ya ete atra samAgtA: ।  
+dhArtrAshThrasya durbuddhe: yuddhe priyacikIrshava: ॥  
+Meaning:  
+
+I wish to see those who have assembled here wishing to please the evil minded Duryodhana in this battle.
+
+Comments: These two slokAs makes the intention of Arjuna explicit showing that he was ready to fight and thought only of the misdeeds of Duryodhana and his brothers towards PaaNDavAs and he expresses his anger towards all those kings who have come here to fight for Duryodhana to please him though they all knew that he was doing adharma.
+
+aham avekshe - I will see yotsayamAnAm - those who wish to fight ya ete atra samAgatA: - these who have assembled here yuddhe priyacikIrshava: - wishing to do what pleases in the battle, dhArtarAshThrasya durbuddhe: - the evil minded Duryodhana
+
+[[P47]] SLOKAMS 24 & 25  
+सञ्जय उवाच  
+एवमुक्तो हृषीकेशो गुडाकेशेन भारत।  
+सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम्॥ २४॥  
+भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्।  
+उवाच पार्थ पश्यैतान् समवेतान् कुरूनिति॥ २५॥  
+
+sanjaya uvAca
+
+evam ukto hrshIekeSo guDAkeSena bhArata ।  
+senayo: ubhayo: madhye sthApayitvA rathottamam ॥ 24 ॥  
+bhIshma droNa pramukhatha: sarveshAm ca mahIkshitAm ।  
+uvAca pArtha paSya etAn samavetAn kurUn iti ॥ 25 ॥  
+Meaning:  
+
+Sanjaya said KrshNa thus addressed by Arjuna placed the chariot in between the two armies in front of all the kings with BhIshma and DroNa in front, said,"Arjuna, see the kauravas assembled here".
+
+Arjuna addressed KrshNa in sloka 21 as acyuta but Sanjaya refers to him as hrshIkeSa throughout to denote that He is the master of all feelings and emotions. (Feelings – sensual, emotions - mental)
+
+[[P48]] The name acyuta means He neither swerves from His assurances nor from His devotees, na cyuta: iti. KrshNa never swerved from His status as the ParamAtma and Arjuna was also aware of it though he forgot it at times due to familiarity as a child towards its illustrious father.
+
+Arjuna is referred to as guDAkeSa, which means 'the one who has conquered sleep'. This shows that Arjuna was always fully aware of himself and his prowess and not given to negligence any time. Sanjaya said this perhaps to remind to DhrtarAshTra of the glory of Arjuna.
+
+bhIshma DroNa pramukhata: - in front of BhIshma and DroNa sarveshAm ca mahIkshitAn - and all the kings.
+
+KrshNa purposely stood the chariot at the place where Arjuna could see BhIshma and DroNa because it was the Lord's intention, being HrshIkeSa, to create confusion in the mind of Arjuna by kindling the attachment for his great grandfather and guru, the real purpose being not to induce Arjuna to fight, which he would have definitely done so anyway but to give out the gItAmrta for the world. It is the will of the Lord whose krpA makes the dumb eloquent and the cripple to climb the mountain,
+
+मूकं करोति वाचालं पङ्गुं लङ्घयते गिरिम्।  
+यत्कृपा तमहं वन्दे परमानन्दमाधवम्॥  
+mUkam karoti vAcAlam pangum langhayate girim ।  
+yat krpA tam aham vande paramAnanda mAdhavam ॥  
+
+--Gita dhyAna Slokam Arjuna getting perturbed is of no consequence because the Lord could have got him out of it by a mere nod of His head and it does not require eighteen [[P49]] chapters of Gita. But He was also paramAnanda mAdhava, one who gives the supreme bliss and hence through Arjuna, like a mere calf to the cows of the Upanishads, the milk which was the essence of the Upanishads was given to the world and the people with pure minds, sudhI:, were the beneficiaries. Arjuna was not given brahmaj~nAna but as the Lord Himself says later, 'yAvAn artha udapAne sarvata: samplutodake' one takes only as much as he could as the well does when there is flood everywhere (the real meaning of this sloka will be explained later), Arjuna took as much as was needed at the time and was ready to do his duty as a kshatriya.
+
+[[P50]] SLOKAMS 26 & 27  
+तत्रापश्यत्स्थितान्पार्थः पित¨नथ पितामहान्।  
+आचार्यान्मातुलान्भ्रात¨न् पुत्रान्पौत्रान्सखींस्तथा॥ २६॥  
+tatra apaSyat sthitAn pArtha: pitRn atha pitAmahAn ।  
+AcAryAn mAtulAn bhrAtRn putrAn pautrAn sakhIn tathA ॥ 26 ॥  
+श्वशुरान् सुहृदश्चैव सेनयोरुभयोरपि।  
+त्ाान् समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान्॥ २७॥  
+SvaSurAn suhrda: ca eva senayo: ubhayo: api ।  
+tAn samIkshya ca kaunteya: sarvAn bandhUn avasthitAn ॥ 27॥  
+Meaning:  
+
+There Arjuna saw standing before him the fathers, grandfathers, gurus, uncles, brothers, sons, grandsons and friends, fathers-in law, close friends on both armies and seeing them all relatives stationed there,
+</details>

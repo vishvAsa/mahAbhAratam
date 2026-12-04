@@ -16,9 +16,11 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/12_aniShTamiShTam_mi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम्।  
 भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित्॥18.12॥
+</details>
 </details>
 
 </div>
@@ -26,32 +28,746 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/12_aniShTamiShTam_mi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.12॥**अनिष्टं** नरकादिफलम्; **इष्टं** स्वर्गादि; **मिश्रम्** अनिष्टसम्भिन्नं पुत्रपश्वन्नाद्य् एतत् **त्रिविधं कर्मणः फलम् अत्यागिनां** कर्तृत्वममताफलत्यागरहितानां प्रेत्य भवति प्रेत्य कर्मानुष्ठानोत्तरकालम् इत्यर्थः। **न तु सन्न्यासिनां क्वचित्** न तु कर्तृत्वादिपरित्यागिनां क्वचिद् अपि मोक्षविरोधि फलं भवति।  
-        
-एतद् उक्तं भवति -- यद्यप्य् अग्निहोत्र-महायज्ञादीनि नित्यान्य् एव;  
-तथापि जीवनाधिकारकामाधिकारयोर् इव मोक्षाधिकारे च विनियोगपृथक्त्वेन परिह्रियते;  
-मोक्षविनियोगश् च -- तमेतं वेदानुवचनेन ब्राह्मणाविविदिषन्ति यज्ञेन दानेन तपसानाशकेन (बृ॰ उ॰ 4।4।22) इत्यादिभिर् इति। तद् एवं क्रियमाणेष्व् एव कर्मसु कर्तृत्वादिपरित्यागः शास्त्रसिद्धः सन्न्यासः स एव च त्याग इत्य् उक्तः। इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि कर्तृत्वानुसन्धानेन आत्मन्य् अकर्तृत्वानुसन्धानप्रकारम् आह। तत एव फलकर्मणोर् अपि ममतापरित्यागो भवति इति। परमपुरुषो हि स्वकीयेन जीवात्मना स्वकीयैश् च करणकलेवरप्राणैः स्वलीलाप्रयोजनाय कर्माण्य् आरभते। अतो जीवात्मगतं क्षुन्निवृत्त्यादिकम् अपि फलं तत्साधनभूतं च कर्म परमपुरुषस्य एव --
+॥18.12॥  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥18.12॥ लौकिक-फल-साधन-कर्म-प्रक्रिययैव हि वैदिकानाम् अपि फल-साधनत्व-व्यवस्थापनम्।  
+लौकिकानि च कर्माणि फलेच्छाभावे ऽपि स्व-शक्त्य्-अनुरूपं फलन्ति।  
+एवं वैदिकेष्व् अपीत्य् अभिप्रायेण शङ्कते -- **नन्व्** इति।  
+
+"नन्व् अग्निहोत्रादीनां महायज्ञादीनां च विनियोग-पृथक्त्वेन आश्रमाङ्गत्व-स्वर्गाद्य्-अर्थत्वाविरोधात् स्वर्गाद्य्-अर्थतयाऽनुष्ठानं मा भूत्;  
+आश्रमार्थतयाऽनुष्ठाने तु को विरोधः" इत्य् अत्राऽऽह -- **नित्य-नैमित्तिकानाम् अपीति**।  
+
+बीजावापादि-दृष्टान्तेन "**अकुशलम्**" \[18।10\] इत्य् उक्तस्य प्रामादिकस्यापि बन्धकत्वं सूचितम्।  
+न हि भूमौ प्रमाद-निपतितं बीजं न फलति।  
+तस्माद् अमृत-रसार्थिनो विष-तरु-बीजावाप-तुल्यो ऽयं कर्म-कलाप इत्य् अभिप्रायेण फलितं स्वरूप-त्यागम् आह -- **अत** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**अनिष्टं** नरकादि-फलम्; **इष्टं** स्वर्गादि;  
+**मिश्रम्** अनिष्ट-सम्भिन्नं पुत्र-पश्व्-अन्नाद्य् --  
+एतत् **त्रिविधं कर्मणः फलम् अत्यागिनां** कर्तृत्व-ममता-फल-त्याग-रहितानां **प्रेत्य भवति** --  
+प्रेत्य कर्मानुष्ठानोत्तर-कालम् इत्य् अर्थः।  
+**न तु सन्न्यासिनां क्वचित्** -- न तु कर्तृत्वादि-परित्यागिनां क्वचिद् अपि मोक्ष-विरोधि फलं भवति।  
 
-॥18.12॥ लौकिकफलसाधनकर्मप्रक्रिययैव हि वैदिकानामपि फलसाधनत्वव्यवस्थापनम्। लौकिकानि च कर्माणि फलेच्छाभावेऽपि स्वशक्त्यनुरूपं फलन्ति। एवं वैदिकेष्वपीत्यभिप्रायेण शङ्कते -- नन्विति। नन्वग्निहोत्रादीनां महायज्ञादीनां च विनियोगपृथक्त्वेन आश्रमाङ्गत्वस्वर्गाद्यर्थत्वाविरोधात् स्वर्गाद्यर्थतयाऽनुष्ठानं मा भूत्; आश्रमार्थतयाऽनुष्ठाने तु को विरोधः इत्यत्राऽऽह -- नित्यनैमित्तिकानामपीति। बीजावापादिदृष्टान्तेनअकुशलम् \[18।10\] इत्युक्तस्य प्रामादिकस्यापि बन्धकत्वं सूचितम्। न हि भूमौ प्रमादनिपतितं बीजं न फलति ()। तस्मादमृतरसार्थिनो विषतरुबीजावापतुल्योऽयं कर्मकलाप इत्यभिप्रायेण फलितं स्वरूपत्यागमाह -- अत इति। अमुमुक्षूणामिदमनिष्टत्वादित्रैविध्यम्; मुमुक्ष्वपेक्षया स्वर्गादेरप्यनिष्टत्वादित्यभिप्रायेण नरकस्वर्गादिकथनम्। कारीर्यादिसाध्यवृष्ट्यादिफलानां जीवद्दशाभावित्वस्थितेः। प्रेत्य इति प्रदर्शनार्थम् अन्यथा तस्मिन्नेव शरीरे त्यागिनामपि त्रिविधस्यापि फलस्य आरम्भानुमतिप्रसङ्गात्न तु सन्न्यासिनां क्वचित् इति व्यतिरेकोक्त्या तस्यापि बाधाच्चेत्यभिप्रायेणाऽऽहकर्मानुष्ठानोत्तरकालमिति। अत्राप्यनिष्टफलानन्वयः पूर्वोक्तरीत्या प्रामादिककर्मविषयो भन्तव्यः। ,उक्तस्य चोद्यस्य प्रतिज्ञामात्रेणोत्तरमिदमुच्यते न तु कयाचिद्युक्त्येत्यत आह -- एतदुक्तमिति। विनियोगपृथक्त्वं विनियोजकवाक्यपृथक्त्वेन ग्राह्यम्। विनियोगात् पृथक्त्वेन ज्योतिष्टोमादिषु पापक्षयादिनानाफलत्वं सिद्धम्। परिह्रियते -- विरुद्धफलत्वचोद्यमिति शेषः। ननु तमेवं विद्वानमृत इह भवति। नान्यः पन्थाः \[यजुस्सं.31।18तै.आ.3।1।3त्रि.म.ना.4।3चित्त्यु.12।713।1महाना.3\] इति नियमनाद्वेदनमेव मोक्षसाधनतया विधीयते कर्म तु व्यवच्छिद्यते अतः कथं मोक्षाधिकारे विनियोगोक्तिः तत्राऽऽह -- मोक्षविनियोगश्चेति। असिना जिघांसति अश्वेन जिगमिषति इत्यादिष्विवार्थस्वभावादिहापीष्यमाणधात्वर्थकरणतयाऽन्वयः। अतो वेदनोत्पत्तिद्वारेण परम्परया साधनत्वान्मोक्षविनियोगः। अव्यवहितसाधनविवक्षया तु नान्यः पन्थाः \[श्वेता.3।86।15ना.प.9।1त्रि.म.ना.4।3महाना.3चित्त्यु.12।7\] इत्यादिभिर्निषेध इति भावः। एवं परिप्रश्नाभिप्रेतमन्यधापि प्रतिवक्तुमुपक्रमत इत्यभिप्रायेण सङ्गत्यर्थमुक्तमंशं निगमनच्छाययाऽनुवदति
--- तदेवमिति। तत् -- स्वरूपत्यागादेस्तामसत्वादित्यर्थः। एवं
-वर्णाश्रमादिनियतस्य दुस्त्यजत्वप्रकारेणेत्यर्थः। अस्मिन्नेव श्लोकेभवत्यत्यागिनां प्रेत्य न तु सन्न्यासिनां क्वचित् इति त्यागाभावविपर्ययस्य सन्न्यासशब्देनानुकथनात्त्यागसन्न्यासपृथक्त्वशङ्का च परिहृतेत्याह -- स एव च त्याग इति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.12 The 'undesirable result' is Naraka etc., 'the desirable' is heaven etc., 'the mixed' is sons, cows, food etc., which are combined with some undesirable results. Those who have not renounced, namely, those who are devoid of renunciation of agency, possessiveness and fruits - they meet with threefold conseences after death. The meaning of 'after death'
+The 'undesirable result' is Naraka etc., 'the desirable' is heaven etc., 'the mixed' is sons, cows, food etc., which are combined with some undesirable results. Those who have not renounced, namely, those who are devoid of renunciation of agency, possessiveness and fruits - they meet with threefold conseences after death. The meaning of 'after death'
 (Pretya) may be understood as subseent to the performance of actions.
-But 'to those who have renounced, none whatsoever,' viz., to those who have relinished the sense of agency etc., no such results antagonistic to release accrue. Here the purport is this: Agnihotra, the great sacrifices etc. are obligatory throughout life and are reired for attaining the objects of desire; but in regard to release their application is different. Though externally they appear to be the same in their nature in both the conditions, they are different in their fruits by virtue of difference in application. Their application to release is seen in such texts as 'The Brahmanas desire to know Him by the study of the Vedas, by sacrifices, by gifts, by austerities conjoined with fasting' (Br. U., 4.4.22). Here the performance of actions without sense of agency is enforced. Such giving up agency etc., are relevant only with regard to acts that are actually performed. Thus Sannyasa or renouncing of this kind is established in the Sastras. The same is also called Tyaga or giving up. Sri Krsna now explains the manner of realising that one is non-agent, by attributing all agency to God, who is the Supreme Person and the Inner Ruler, By cultivating this attitude, an aspirant can attain the renunciation of possessiveness with regard to actions and also their fruits. For it is the Supreme Person who performs all actions through the individual selves who belong to Him. The organs, bodies and Pranas of embodied beings are His. They exist for the sake of His own sport as the only purpose. Therefore, even the appeasement of hunger etc., and such other acts which affect the life of the individual souls and their works constitute only the means for accomplishing that purpose, namely, the sport of the Highest Purusa Himself. The purport of the argument is this: The analogy of seeds producing the tree and its fruits is not applicable to the actions of release-seekers. Their actions may look like those of fruit-seekers externally. But as mentally they do not entertain any such purpose, the conseence of their actions can be ite different. The purpose served by their actions is only affording sport for the Supreme Being.
+But 'to those who have renounced, none whatsoever,' viz., to those who have relinished the sense of agency etc., no such results antagonistic to release accrue.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अमुमुक्षूणाम् इदम् अनिष्टत्वादि-त्रैविध्यम्;  
+मुमुक्ष्व्-अपेक्षया स्वर्गादेर् अप्य् अनिष्टत्वाद् इत्य् अभिप्रायेण नरक-स्वर्गादि-कथनम्।  
+कारीर्यादि-साध्य-वृष्ट्य्-आदि-फलानां जीवद्-दशा-भावित्व-स्थितेः।  
+
+**प्रेत्य** इति प्रदर्शनार्थम् --  
+अन्यथा तस्मिन्न् एव शरीरे त्यागिनाम् अपि त्रिविधस्यापि फलस्यारम्भानुमति-प्रसङ्गात्  
+"**न तु सन्न्यासिनां क्वचित्**" इति व्यतिरेकोक्त्या तस्यापि बाधाच् चेत्य् अभिप्रायेणाऽऽह -- **कर्मानुष्ठानोत्तर-कालम्** इति।  
+अत्राप्य् अनिष्ट-फलानन्वयः पूर्वोक्त-रीत्या प्रामादिक-कर्म-विषयो मन्तव्यः।
+</details>
+</details>
+
+एतद् उक्तं भवति --  
+यद्यप्य् अग्निहोत्र-महायज्ञादीनि नित्यान्य् एव;  
+तथापि जीवनाधिकार-कामाधिकारयोर् इव मोक्षाधिकारे च विनियोग-पृथक्त्वेन परिह्रियते;  
+मोक्ष-विनियोगश् च --  
+
+> तम् एतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसानाशकेन (बृ॰ उ॰ 4।4।22)  
+
+इत्यादिभिर् इति।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Here the purport is this: Agnihotra, the great sacrifices etc. are obligatory throughout life and are reired for attaining the objects of desire; but in regard to release their application is different. Though externally they appear to be the same in their nature in both the conditions, they are different in their fruits by virtue of difference in application. Their application to release is seen in such texts as 'The Brahmanas desire to know Him by the study of the Vedas, by sacrifices, by gifts, by austerities conjoined with fasting' (Br. U., 4.4.22). Here the performance of actions without sense of agency is enforced.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"उक्तस्य चोद्यस्य प्रतिज्ञा-मात्रेणोत्तरम् इदम् उच्यते, न तु कयाचिद् युक्त्या" इत्य् अत आह -- **एतद् उक्तम्** इति।  
+विनियोग-पृथक्त्वं विनियोजक-वाक्य-पृथक्त्वेन ग्राह्यम्।  
+विनियोगात् पृथक्त्वेन ज्योतिष्टोमादिषु पापक्षयादि-नाना-फलत्वं सिद्धम्।  
+**परिह्रियते** -- विरुद्ध-फलत्व-चोद्यम् इति शेषः।  
+
+> ननु "तम् एवं विद्वान् अमृत इह भवति। नान्यः पन्थाः" \[यजुस्सं.31।18, तै.आ.3।1।3, त्रि.म.ना.4।3, चित्त्यु.12।7, 13।1, महाना.3\]  
+
+इति नियमनाद् वेदनम् एव मोक्ष-साधनतया विधीयते, कर्म तु व्यवच्छिद्यते; अतः कथं मोक्षाधिकारे विनियोगोक्तिः?  
+तत्राऽऽह -- **मोक्ष-विनियोगश् चेति**।  
+
+"असिना जिघांसति, अश्वेन जिगमिषति" इत्यादिष्व् इवार्थ-स्वभावाद् इहापीष्यमाण-धात्व्-अर्थ-करणतयाऽन्वयः।  
+अतो वेदनोत्पत्ति-द्वारेण परम्परया साधनत्वान् मोक्ष-विनियोगः।  
+अव्यवहित-साधन-विवक्षया तु "**नान्यः पन्थाः**" \[श्वेता.3।8, 6।15, ना.प.9।1, त्रि.म.ना.4।3, महाना.3, चित्त्यु.12।7\] इत्यादिभिर् निषेध इति भावः।
+</details>
+</details>
+
+तद् एवं क्रियमाणेष्व् एव कर्मसु कर्तृत्वादि-परित्यागः शास्त्र-सिद्धः सन्न्यासः स एव च त्याग इत्य् उक्तः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Such giving up agency etc., are relevant only with regard to acts that are actually performed. Thus Sannyasa or renouncing of this kind is established in the Sastras. The same is also called Tyaga or giving up.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एवं परिप्रश्नाभिप्रेतम् अन्यथापि प्रतिवक्तुम् उपक्रमत इत्य् अभिप्रायेण सङ्गत्य्-अर्थम् उक्तम् अंशं निगमन-च्छाययाऽनुवदति -- **तद् एवम्** इति।  
+**तत्** -- स्वरूप-त्यागादेस् तामसत्वाद् इत्य् अर्थः।  
+**एवं** -- वर्णाश्रमादि-नियतस्य दुस्त्यजत्व-प्रकारेणेत्य् अर्थः।  
+
+अस्मिन्न् एव श्लोके "**भवत्य् अत्यागिनां प्रेत्य न तु सन्न्यासिनां क्वचित्**" इति त्यागाभाव-विपर्ययस्य सन्न्यास-शब्देनानुकथनात्  
+त्याग-सन्न्यास-पृथक्त्व-शङ्का च परिहृतेत्याह -- **स एव च त्याग** इति।
+</details>
+</details>
+
+इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि कर्तृत्वानुसन्धानेनात्मन्य् अकर्तृत्वानुसन्धान-प्रकारम् आह।  
+तत एव फल-कर्मणोर् अपि ममता-परित्यागो भवतीति।  
+परम-पुरुषो हि स्वकीयेन जीवात्मना स्वकीयैश् च करण-कलेवर-प्राणैः स्व-लीला-प्रयोजनाय कर्माण्य् आरभते।  
+अतो जीवात्म-गतं क्षुन्-निवृत्त्यादिकम् अपि फलं तत्-साधन-भूतं च कर्म परम-पुरुषस्यैव --  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna now explains the manner of realising that one is non-agent, by attributing all agency to God, who is the Supreme Person and the Inner Ruler, By cultivating this attitude, an aspirant can attain the renunciation of possessiveness with regard to actions and also their fruits. For it is the Supreme Person who performs all actions through the individual selves who belong to Him. The organs, bodies and Pranas of embodied beings are His. They exist for the sake of His own sport as the only purpose. Therefore, even the appeasement of hunger etc., and such other acts which affect the life of the individual souls and their works constitute only the means for accomplishing that purpose, namely, the sport of the Highest Purusa Himself. The purport of the argument is this: The analogy of seeds producing the tree and its fruits is not applicable to the actions of release-seekers. Their actions may look like those of fruit-seekers externally. But as mentally they do not entertain any such purpose, the conseence of their actions can be ite different. The purpose served by their actions is only affording sport for the Supreme Being.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘Three-fold is the fruit of work: good, evil, and mixed, which befals, after death, to the non-renouncers, but never to the renouncers.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P29]] Sloka 18.12 18.12
+
+भाष्याव  
+भाष्यावतारिका  
+तारिका  
+तारिका -  
+ननु  
+ननु कर्माणि  
+कर्माणि  
+कर्माणि अग्निहोत्रदर्शपूर्णमास  
+अग्निहोत्रदर्शपूर्णमास  
+अग्निहोत्रदर्शपूर्णमास-ज्योतिष्टोमादीनि  
+ज्योतिष्टोमादीनि  
+ज्योतिष्टोमादीनि महायज्ञादीनि  
+महायज्ञादीनि  
+महायज्ञादीनि च स्वर्गादिफलसम्बन्धितयास्  
+वर्गादिफलसम्बन्धितयास्  
+वर्गादिफलसम्बन्धितया शास्त्रैः  
+शास्त्रैः  
+शास्त्रैः विधीयन्ते  
+विधीयन्ते  
+विधीयन्ते ।  
+नित्यनैमित्तिकानाम्  
+नित्यनैमित्तिकानाम् अपि  
+अपि  
+अपि ' ' ' 'प्राजापत्यं  
+प्राजापत्यं  
+प्राजापत्यं गृहस्थानाम्  
+गृहस्थानाम्  
+गृहस्थानाम्' (  
+
+' (' (
+
+' (वि  
+वि  
+वि. पुपुपुपु. 1  
+
+1 1-6-37)
+
+37)
+
+37) इत्यादिफलसम्बन्धितया  
+इत्यादिफलसम्बन्धितया  
+इत्यादिफलसम्बन्धितया एव  
+एव  
+एव हि  
+हि  
+हि चोदना  
+चोदना  
+चोदना । अतः  
+अतः  
+
+Page 29 of 83
+
+[[P30]] तत्तत्फलसाधनस्वभावतया  
+तत्तत्फलसाधनस्वभावतया अवगतानां  
+अवगतानां  
+अवगतानां कर्मणाम्  
+कर्मणाम्  
+कर्मणाम् अनुष्ठाने  
+अनुष्ठाने  
+अनुष्ठाने बीजावापादीनाम्  
+बीजावापादीनाम्  
+बीजावापादीनाम् इव  
+इव  
+इव अनभिसंहितफलस्य  
+अनभिसंहितफलस्य  
+अनभिसंहितफलस्य अपि  
+अपि  
+इष्टानिष्टरूपफलसम्बन्धः  
+इष्टानिष्टरूपफलसम्बन्धः अवर्जनीयः  
+अवर्जनीयः  
+अवर्जनीयः,अतो  
+अतो  
+अतो मोक्षविरोधिफलत्वेन  
+मोक्षविरोधिफलत्वेन  
+मोक्षविरोधिफलत्वेन मुमुक्षुणा  
+मुमुक्षुणा  
+मुमुक्षुणा न कर्म  
+कर्म  
+कर्म अनुष्ठेयम्  
+अनुष्ठेयम्  
+अनुष्ठेयम् इति  
+इति  
+इति, , , , अत  
+अत  
+अत उत्तरम्  
+उत्तरम्  
+उत्तरम् आह  
+आह  
+आह –  
+ननु  
+ननु कर्माणि  
+कर्माणि  
+कर्माणि अग्निहोत्रदर्शपूर्णमास  
+अग्निहोत्रदर्शपूर्णमास  
+अग्निहोत्रदर्शपूर्णमास-ज्योतिष्टोमादीनि  
+ज्योतिष्टोमादीनि  
+ज्योतिष्टोमादीनि महायज्ञादीनि  
+महायज्ञादीनि  
+महायज्ञादीनि च स्वर्गादिफलसम्बन्धितयास्  
+वर्गादिफलसम्बन्धितयास्  
+वर्गादिफलसम्बन्धितया शा  
+शा  
+शास्त्रैः  
+स्त्रैः  
+स्त्रैः विधीयन्ते  
+विधीयन्ते  
+विधीयन्ते –There  
+
+There can be an object here: karmas such as agnihotra, darshapurna maasa, jyotishtoma and other such karmas and also pancha maha yajna and others are ordained as being associated with svarga and such fruits in shastras.
+
+नित्यनैमित्तिकाना  
+नित्यनैमित्तिकानाम्म्म्म् अपि  
+अपि  
+अपि ' ' ' 'प्राजापत्यं  
+प्राजापत्यं  
+प्राजापत्यं गृहस्थानाम्  
+गृहस्थानाम्  
+गृहस्थानाम्' (  
+
+' (' (
+
+' (वि  
+वि  
+वि. पुपुपुपु. 1  
+
+1 1-6-37)
+
+37)
+
+37) इत्यादिफलसम्बन्धितया  
+इत्यादिफलसम्बन्धितया  
+इत्यादिफलसम्बन्धितया एव  
+एव  
+एव हि  
+हि  
+हि चोदना  
+चोदना  
+चोदना – Even  
+
+Even nitya and naimittika karmas are enjoined as being associated with attainment of prajapati loka and such fruits as in Vishnu Purana.
+
+अतः  
+अतः तत्तत्फलसाधनस्वभावतया  
+तत्तत्फलसाधनस्वभावतया  
+तत्तत्फलसाधनस्वभावतया अवगतानां  
+अवगतानां  
+अवगतानां कर्मणाम्  
+कर्मणाम्  
+कर्मणाम् अनुष्ठाने  
+अनुष्ठाने  
+अनुष्ठाने – So if such karmas which are known to be  
+
+So if such karmas which are known to be means to attain those respective fruits are performed,
+
+बीजावापादीनाम्  
+बीजावापादीनाम् इव  
+इव  
+इव अनभिसंहितफलस्य  
+अनभिसंहितफलस्य  
+अनभिसंहितफलस्य अपि  
+अपि  
+अपि इष्टानिष्टरूपफलसम्बन्धः  
+इष्टानिष्टरूपफलसम्बन्धः  
+इष्टानिष्टरूपफलसम्बन्धः अवर्जनीयः  
+अवर्जनीयः  
+अवर्जनीयः,- just like when  
+
+just like when just like when a seed is seed is sown it wil sown it will definitely grow to give fru definitely grow to give fru definitely grow to give fruits its its even though one did not wish so even though one did not wish so even though one did not wish so, in the same way even , in the same way even for one who is not interested in the fruits the accruing of desirable and undesirable fruits cannot be avoided,
+
+अतो  
+अतो मोक्षविरोधिफलत्वेन  
+मोक्षविरोधिफलत्वेन  
+मोक्षविरोधिफलत्वेन मुमुक्षुणा  
+मुमुक्षुणा  
+मुमुक्षुणा न कर्म  
+कर्म  
+कर्म अनुष्ठेयम्  
+अनुष्ठेयम्  
+अनुष्ठेयम् इति  
+इति  
+इति, , , , अत  
+अत  
+अत उत्तरम्  
+उत्तरम्  
+उत्तरम् आह  
+आह  
+आह – so because o  
+
+so because o so because of being assocated f being assocated with fruits that are opposed to moksha, a mumukshu should not perform karma itself. This objection is answered thus objection is answered thus - This objection is raised because of the thinking that even vaidika karmas will yield fruits whether the doer is interested or not just as laukika karmas do.
+
+And karmas such as agnihotra and mahayajnas can be performed just as ashrama karmas or for svarga and such fruits also. So even if they are not performed for gaining svarga and such fruits, but only as ashrama dharmas there will be some fruits as explained in
+
+bhashyaavataarikaa नित्यनैमित्तिकानाम् अपि 'प्राजापत्यं गृहस्थानाम्' (वि. पु. 1-6-37) इत्यादिफलसम्बन्धितया  
+एव हि चोदना. By citing the example of sowing seeds – बीजावापादीनामिव – even प्रामादिक कर्मs told  
+as अकुशलं कर्म can also bind one is indicated. By mistake also if a seed falls on ground, will it not  
+
+Page 30 of 83 [[P31]] grow to be a tree? So karmas in whatever way they are performed will bind one is the objection that is answered now as per bhashya avataarikaa.
+
+अनिष्टमिष्टं  
+अनिष्टमिष्टं मिश्रं  
+मिश्रं  
+मिश्रं च त्रिविधं  
+त्रिविधं  
+त्रिविधं कर्मणः  
+कर्मणः  
+कर्मणः फलम्  
+फलम्  
+फलम् ।  
+भवत्यत्यागिनां  
+भवत्यत्यागिनां प्रेत्य  
+प्रेत्य  
+प्रेत्य न तुतुतुतु स᳗यासिनां  
+स᳗यासिनां  
+स᳗यासिनां क्वचित्  
+क्वचित्  
+क्वचित् ।।।।।।।। 12 ॥  
+12 ॥  
+अत्यागिनां For those who have not renounced phala, sanga and kartrutva, कर्मण: फलं the fruits of  
+karmas performed by them प्रेत्य will after the performance of karma अनिष्टम् इष्टं मिश्रं च त्रिविधं भवति  
+
+will be of three kinds – fruits that are desirable, fruits that are undesirable and those that are
+
+mixed. संन्यासिनां तु While for those who have renounced the fruits, क्वचित् न those fruits would  
+
+never accrue.
+
+अनिष्टं  
+अनिष्टं - नरका  
+नरका  
+नरकादिफलम्  
+दिफलम्  
+दिफलम्, , , , इष्टंइष्टंइष्टंइष्टं - स्वर्गादिस्  
+वर्गादिस्  
+वर्गादि, , , , मिश्रम्  
+मिश्रम्  
+मिश्रम् - अनिष्टसंभिन्नं  
+अनिष्टसंभिन्नं  
+अनिष्टसंभिन्नं पुत्रपश्वन्ना  
+पुत्रपश्वन्ना  
+पुत्रपश्वन्नाद्याद्याद्याद्यादि  
+दि  
+दि, , , , एतत्  
+एतत्  
+एतत् त्रिविधं  
+त्रिविधं  
+त्रिविधं कर्मणः  
+कर्मणः  
+कर्मणः फलम्  
+फलम्  
+फलम्, अत्यागिनां  
+अत्यागिनां  
+अत्यागिनां -  
+कर्तृत्वममताफलत्यागरहितानां  
+कर्तृत्वममताफलत्यागरहितानां प्रेत्य  
+प्रेत्य  
+प्रेत्य भवति  
+भवति  
+भवति । प्रेत्य  
+प्रेत्य  
+प्रेत्य - कर्मा  
+र्मा  
+र्मानुष्ठानोत्तरकालम्  
+नुष्ठानोत्तरकालम्  
+नुष्ठानोत्तरकालम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । न तुतुतुतु संन्यासिनां  
+संन्यासिनां  
+संन्यासिनां क्वचित्  
+क्वचित्  
+क्वचित् - न तुतुतुतु  
+कर्तृत्वादिपरित्यागिनां  
+कर्तृत्वादिपरित्यागिनां क्वचिद्  
+क्वचिद्  
+क्वचिद् अपि  
+अपि  
+अपि मोक्षविरोधि  
+मोक्षविरोधि  
+मोक्षविरोधि फलं  
+फलं  
+फलं भवति  
+भवति  
+भवति । एतद्  
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति - यद्यपि  
+यद्यपि  
+यद्यपि अग्निहोत्रमहायज्ञादीनि  
+अग्निहोत्रमहायज्ञादीनि  
+अग्निहोत्रमहायज्ञादीनि नित्यानि  
+नित्यानि  
+एव  
+एव, , , , तथापि  
+तथापि  
+तथापि जीवनाधिकार  
+जीवनाधिकार  
+जीवनाधिकार-कामाधिकारयोः  
+कामाधिकारयोः  
+कामाधिकारयोः इव  
+इव  
+इव मोक्षाधिकारे  
+मोक्षाधिकारे  
+मोक्षाधिकारे च विनियोगपृथक्त्वेन  
+विनियोगपृथक्त्वेन  
+विनियोगपृथक्त्वेन परिह्रियते  
+परिह्रियते  
+परिह्रियते । मोक्षविनियोगः  
+मोक्षविनियोगः  
+मोक्षविनियोगः च -  
+'तमेतं  
+तमेतं  
+तमेतं वेदानुवचनेन  
+वेदानुवचनेन  
+वेदानुवचनेन ब्राह्मणाब्र  
+ाह्मणाब्र  
+ाह्मणा विविदिषन्ति  
+विविदिषन्ति  
+विविदिषन्ति यज्ञेन  
+यज्ञेन  
+यज्ञेन दानेन  
+दानेन  
+दानेन तपसाऽनाश  
+तपसाऽनाश  
+तपसाऽनाशकेन  
+केन  
+केन' (  
+
+' (' (
+
+' (बृबृबृबृ. उ. 4  
+
+4 4-4-22)
+
+22)
+
+22) इत्यादिभिः  
+इत्यादिभिः  
+इत्यादिभिः इति  
+इति  
+इति । तद्  
+तद्  
+तद् एवं  
+एवं  
+क्रियमाणेषु  
+क्रियमाणेषु एव  
+एव  
+एव कर्मसु  
+कर्मसु  
+कर्मसु कर्तृत्वादिपरित्यागः  
+कर्तृत्वादिपरित्यागः  
+कर्तृत्वादिपरित्यागः शास्त्रसिद्धः  
+शास्त्रसिद्धः  
+शास्त्रसिद्धः संन्यासः  
+संन्यासः  
+संन्यासः, , , , स एव  
+एव  
+एव च त्याग  
+त्याग  
+त्याग इति  
+इति  
+इति उक्तः  
+उक्तः  
+उक्तः ।  
+अनिष्टं  
+अनिष्टं - नरकादिफलम्  
+नरकादिफलम्  
+नरकादिफलम्, , , , इष्टंइष्टंइष्टंइष्टं - स्वर्गादिस्  
+वर्गादिस्  
+वर्गादि, , , , - anishta means naraka and such undesirable fruits, ishtam  
+
+anishta means naraka and such undesirable fruits, ishtam means svarga and s means svarga and such desirable fruits, uch desirable fruits,
+
+मिश्रम्  
+मिश्रम् - अनिष्टसंभिन्नं  
+अनिष्टसंभिन्नं  
+अनिष्टसंभिन्नं पुत्रपश्वन्नाद्यादि  
+पुत्रपश्वन्नाद्यादि  
+पुत्रपश्वन्नाद्यादि, , , , - mishram means putra, pashu, anna and such which are mixed  
+
+mishram means putra, pashu, anna and such which are mixed with desirable and undesirable effects,
+
+एतत्  
+एतत् त्रिविधं  
+त्रिविधं  
+त्रिविधं कर्मणः  
+कर्मणः  
+कर्मणः फलम्  
+फलम्  
+फलम्, अत्यागिनां  
+अत्यागिनां  
+अत्यागिनां - कर्तृत्वममताफलत्यागरहितानां  
+कर्तृत्वममताफलत्यागरहितानां  
+कर्तृत्वममताफलत्यागरहितानां प्रेत्य  
+प्रेत्य  
+प्रेत्य भवति  
+भवति  
+भवति – these  
+
+these these three kinds of fruits three kinds of fruits of karmas ensues to, atyaagis of karmas ensues to, atyaagis – means those who have not renounced doership, the idea of means those who have not renounced doership, the idea of possession and fruits in karmas,
+
+प्रेत्य  
+प्रेत्य भवति  
+भवति  
+भवति ।  
+। ।  
+। प्रेत्य  
+प्रेत्य  
+प्रेत्य – कर्मानुष्ठानोत्तरकालम्  
+कर्मानुष्ठानोत्तरकालम्  
+कर्मानुष्ठानोत्तरकालम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – when does that happen  
+
+when does that happen when does that happen – pretya. Pretya means pretya. Pretya means pretya. Pretya means at a at a titititime after completion of the karmas.
+
+me after completion of the karmas.
+
+न तुतुतुतु संन्यासिनां  
+संन्यासिनां  
+संन्यासिनां क्वचित्  
+क्वचित्  
+क्वचित् – for sanyaasis it never happens  
+
+for sanyaasis it never happens Page 31 of 83
+
+[[P32]] - न तुतुतुतु कर्तृत्वादिपरित्यागिनां  
+कर्तृत्वादिपरित्यागिनां  
+कर्तृत्वादिपरित्यागिनां क्वचिद्  
+क्वचिद्  
+क्वचिद् अपि  
+अपि  
+अपि मोक्षविरोधि  
+मोक्षविरोधि  
+मोक्षविरोधि फलं  
+फलं  
+फलं भवति  
+भवति  
+भवति – sanyaasis means those who have  
+
+sanyaasis means those who have renounced completely the idea of doership and others. For them fru renounced completely the idea of doership and others. For them fruits which are opposed to its which are opposed to moksha would never accrue.
+
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति – this is Bhashyakarar’s way of summarizing what was told so far in this sloka.  
+
+this is Bhashyakarar’s way of summarizing what was told so far in this sloka. This is also used when something told is going to be explained in detail. Here it is summarizing.
+
+यद्यपि  
+यद्यपि अग्नि  
+अग्नि  
+अग्निहोत्रमहायज्ञादीनि  
+होत्रमहायज्ञादीनि  
+होत्रमहायज्ञादीनि नित्यानि  
+नित्यानि  
+नित्यानि एव  
+एव  
+एव, , , , - Even though karmas such as agnihotra, maha yajnas and  
+
+Even though karmas such as agnihotra, maha yajnas and such karmas are nitya karmas only,
+
+तथापि  
+तथापि जीवनाधिकार  
+जीवनाधिकार  
+जीवनाधिकार-कामाधिकारयोः  
+कामाधिकारयोः  
+कामाधिकारयोः इव  
+इव  
+इव मोक्षाधिकारे  
+मोक्षाधिकारे  
+मोक्षाधिकारे च विनियोगपृथक्त्वेन  
+विनियोगपृथक्त्वेन  
+विनियोगपृथक्त्वेन परिह्रियते  
+परिह्रियते  
+परिह्रियते – even then the aspect  
+
+even then the aspect of those karmas being used for d of those karmas being used for different purposes is jjustified in respect of one desirous of ifferent purposes is jjustified in respect of one desirous of moksha just as it happens in respect of jeevanaadhikaara and kaamaadhikaara moksha just as it happens in respect of jeevanaadhikaara and kaamaadhikaara according to according to ‘viniyoga pruthaktva nyaaya’
+
+‘viniyoga pruthaktva nyaaya’ – difference in appication difference in appication difference in appication. That way the doubt is cleared.
+
+. That way the doubt is cleared.
+
+मोक्षविनियोगः  
+मोक्षविनियोगः च - ' ' ' 'तमेतं  
+तमेतं  
+तमेतं वेदानुवचनेन  
+वेदानुवचनेन  
+वेदानुवचनेन ब्राह्मणाब्र  
+ाह्मणाब्र  
+ाह्मणा विविदिषन्ति  
+विविदिषन्ति  
+विविदिषन्ति यज्ञेन  
+यज्ञेन  
+यज्ञेन दानेन  
+दानेन  
+दानेन तपसाऽनाशकेन  
+तपसाऽनाशकेन  
+तपसाऽनाशकेन' (  
+
+' (' (
+
+' (बृबृबृबृ. उ. 4  
+
+4 4-4-22)
+
+22)
+
+22) इत्यादिभिः  
+इत्यादिभिः  
+इति  
+इति – And the aspect of these karmas being used for the purpose of moksha is as told in shruti  
+
+And the aspect of these karmas being used for the purpose of moksha is as told in shruti ‘Brahmanas desire to know HIM through performance of Yajnas, daana ‘Brahmanas desire to know HIM through performance of Yajnas, daana and tapas done and tapas done and tapas done along along with anashana or with anashana or fasting fasting fasting’.’.’.’.
+
+तद्  
+तद् एवं  
+एवं  
+एवं क्रियमाणेषु  
+क्रियमाणेषु  
+क्रियमाणेषु एव  
+एव  
+एव कर्मसु  
+कर्मसु  
+कर्मसु – such being the case, in respect of karmas only which are being  
+
+such being the case, in respect of karmas only which are being performed,
+
+performed, तत्  
+तत्  
+तत् means because svarupa tyaaga is taamasa and  
+
+means because svarupa tyaaga is taamasa and
+
+means because svarupa tyaaga is taamasa and एवम्  
+एवम्  
+एवम् means due to  
+
+means due to varnaashrama dharmas being unavoida varnaashrama dharmas being unavoidable, ble,
+
+कर्तृत्वादिपरित्यागः  
+कर्तृत्वादिपरित्यागः शास्त्रसिद्धः  
+शास्त्रसिद्धः  
+शास्त्रसिद्धः संन्यासः  
+संन्यासः  
+संन्यासः, , , , - sanyaasa which is established in shastra is nothing but  
+
+sanyaasa which is established in shastra is nothing but renouncing doership and others in them.
+
+स एव  
+एव  
+एव च त्याग  
+त्याग  
+त्याग इति  
+इति  
+इति उक्तः  
+उक्तः  
+उक्तः – that only is told as tyaaga also.  
+
+that only is told as tyaaga also.
+
+that only is told as tyaaga also. Because sanyaasi is used in the sense of Because sanyaasi is used in the sense of being op being opposed to atyaagi. So conclusion in bhashya is posed to atyaagi. So conclusion in bhashya is
+
+posed to atyaagi. So conclusion in bhashya is स एव  
+एव  
+एव त्याग  
+त्याग  
+त्याग इति  
+इति  
+इति उक्त  
+उक्त  
+उक्त:.:.:.:.  
+नरकादिफलम् – For those who are not mumukshus, three kinds of fruits ensue which are those  
+
+that are desirable, those that are undesirable and those that are mixed. For mumukshus even fruits such as svarga and others are anishta only.
+
+प्रेत्य – The explanation is signification for this word. It is not ‘after death’ but subsequent to  
+
+completion of karma. This is known in several karmas. There is kaaareeri ishti which is Page 32 of 83 [[P33]] performed for getting rains. That may happen when the person who performed it is alive itself – that is after completion of karma. So pretya does not necessarily means after death but after completion of karma as explained.
+
+एतदुक्तं भवति – The answer to the doubt raised is given directly without use of any logic is  
+
+indicated by this.
+
+विनियोगपृथक्त्व न्याय – It is a rule which enjoins the use of the same object for different purposes.  
+The विनियोजक वाक्यs or the veda vakyas which pronounce the application of the karmas are  
+different also is to be observed here. Karmas such as ज्योतिष्टोम याग which is a सोमयाग – yield  
+
+different results such as destroying sins or bestowing svargas etc based on purpose of
+
+application of the same. That is called विनियोग पृथक्त्व.  
+मोक्षविनियोगश्च  
+– Shruti ordains that upaasanaa is means for moksha in statements such as ‘तमेवं  
+विद्वान् अमृत इह भवति । नान्य: पन्था विद्यतेऽयनाय’ etc. If a doubt is raised that where is karma enjoined  
+as means to moksha? The answer is – for उपासनोत्पत्ति that is fulfillment of upaasanaa, karma  
+becomes means or saadhana. So that way karma is also परम्परया साधन – successively means to  
+attaining moksha. That way, karmas are used for moksha. Upaasanaa is अव्य  
+वहित साधन and  
+karma becomes परम्परया साधन.  
+
+So karmas performed renouncing phala, sanga and kartrutva become means successively for moksha. When karmas are performed without renouncing these, they yield the three kinds of fruits – ishta, anishta and mishra.
+
+तथापि जीवनाधिकार-कामाधिकारयोः इव मोक्षाधिकारे च विनियोगपृथक्त्वेन परिह्रियते – this needs some  
+
+explanation. There should be adhikaara for performing any karma. Aadhikaara means
+
+ownership of fruits – फलस्वाम्य. One who is interested in attaining certain fruits becomes  
+
+adhikaari to perform certain karmas. Ofcourse the basic requirements are there such as vedaadhikaara etc. One should have studied Vedas and so on. If one is interested in svarga he can perform jyotishtoma – that is kaamaadhikaara. Desire to attain svarga is needed to perform
+
+that way. Some karmas such as agnihotra are also ordained to be performed lifelong. यावज्जीवम्  
+अग्निहोत्रम् जुहोति - means जुहुयात् – one should perform as long as one lives. So for this, living itself  
+
+Page 33 of 83 [[P34]] becomes adhikaara. The fact that one is alive means he becomes adhikaari to perform agnihotra. That is said to be jeevanaadhikaara. To live, one has to consume food, food has to be bhagavatprasaada and that needs sandhya and others. So, one has to perform them as daily duties.
+
+Sloka
 </details>
 </details>
 
@@ -60,6 +776,24 @@ But 'to those who have renounced, none whatsoever,' viz., to those who have reli
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/12_aniShTamiShTam_mi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.12॥ --,**अनिष्टं** नरकतिर्गयादि-लक्षणम्; **इष्टं**  
+देवादि-लक्षणम्; **मिश्रम्** इष्टानिष्ट-संयुक्तं  
+मनुष्य-लक्षणं **च;** तत् **त्रिविधं** त्रि-प्रकारं **कर्मणः,  
+धर्माधर्म-लक्षणस्य** फलं **बाह्यान्  
+एक-कारक-व्यापार-निष्पन्नं सत् अविद्याकृतम् इन्द्र-जालम् आयोपमं  
+महा-मोहकरं प्रत्यगात्मोपसर्पि इव -- फल्गुतया लयम् अदर्शनं गच्छतीति फल-निर्वचनम् -- तत् एतत् एवं-लक्षणं फलं** भवति  
+अत्यागिनाम् **अज्ञानां कर्मिणां अपरमार्थ-संन्यासिनां** प्रेत्य **शरीर-पातात् ऊर्ध्वम्।** न तु संन्यासिनां **परमार्थ-संन्यासिनां परमहंस-परिव्राजकानां  
+केवल-ज्ञान-निष्ठानां** क्वचित्।  
+**न हि केवल-सम्यग्-दर्शन-निष्ठा अविद्यादि-संसार-बीजं न उन्मूलयन्ति कदाचित् इत्य् अर्थः।  
+अतः परमार्थ-दर्शिनः एव अशेष-कर्म-संन्यासित्वं संभवति; अविद्याध्यारोपितत्वात् आत्मनि क्रिया-कारक-फलानाम् न तु अज्ञस्य अधिष्ठानादीनि  
+क्रिया-कर्तृकारकाणि आत्मत्वेनैव पश्यतः  
+अशेष-कर्म-संन्यासः संभवति॥  
+तद् एतत् उत्तरैः श्लोकैः दर्शयति --,**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.12॥ --,**अनिष्टं** नरकतिर्गयादिलक्षणम्; **इष्टं** देवादिलक्षणम्; **मिश्रम्** इष्टानिष्टसंयुक्तं मनुष्यलक्षणं **च;** तत् **त्रिविधं** त्रिप्रकारं **कर्मणः,धर्माधर्मलक्षणस्य** फलं **बाह्यानेककारकव्यापारनिष्पन्नं सत् अविद्याकृतम् इन्द्रजालमायोपमं महामोहकरं प्रत्यगात्मोपसर्पि इव -- फल्गुतया लयम् अदर्शनं गच्छतीति फलनिर्वचनम् -- तत् एतत् एवंलक्षणं फलं** भवति अत्यागिनाम् **अज्ञानां कर्मिणां अपरमार्थसंन्यासिनां** प्रेत्य **शरीरपातात् ऊर्ध्वम्।** न तु संन्यासिनां **परमार्थसंन्यासिनां परमहंसपरिव्राजकानां केवलज्ञाननिष्ठानां** क्वचित्। **न हि केवलसम्यग्दर्शननिष्ठा अविद्यादिसंसारबीजं न उन्मूलयन्ति कदाचित् इत्यर्थः। अतः परमार्थदर्शिनः एव अशेषकर्मसंन्यासित्वं संभवति; अविद्याध्यारोपितत्वात् आत्मनि क्रियाकारकफलानाम् न तु अज्ञस्य अधिष्ठानादीनि क्रियाकर्तृकारकाणि आत्मत्वेनैव पश्यतः अशेषकर्मसंन्यासः संभवति॥ तदेतत् उत्तरैः श्लोकैः दर्शयति --,**
@@ -141,145 +875,266 @@ shows in the following verses:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.12॥ एवंभूतस्य त्यागस्य फलमाह -- **अनिष्टमिति।** अनिष्टं
-नरकतिर्यगादिरूपम्; इष्टं देवतादिरूपम्; मिश्रं मानुषभाव इति कर्मणः
-कर्मजातीयस्य फलं त्रिविधं प्रेत्य मरणानन्तरमत्यागिनां
-पूर्वोक्तमुख्यसंन्यासहीनानां भवति मुख्यसंन्यासिनां तु क्वचित्तद्भवति।
-तेषां कर्तृत्वाभिमानाभावात्। अन्ये तु गौणसंन्यासिनामेवायं कर्मालेप
-इत्याहुः। तथा च व्याख्यातंकार्यमित्येव यत्कर्म इत्यत्र। अन्यथा
-संन्यासिनां गौणसंन्यासिनां च विशेषो न स्यात्। न चैवं मुख्यसंन्यासिनां
-गौणसंन्यासिनां चाविशेषापत्तिरिति वाच्यम्।
-उभयेषामुत्तरकर्माश्लेषसाम्येऽपि पूर्वकर्मदाहादाहकृतस्य विशेषस्य
-सत्त्वात्। गौणसंन्यासिनां जन्मान्तरादिकमपि पूर्वकर्मभिरेव भविष्यति
-आपस्तम्बोक्ताम्रनिदर्शनेन योगभ्रष्टगतिवन्नान्तरीयकं वा न तु तस्य प्रधानं
-फलं स्वर्गादिभवितुमर्हत्यनुद्दिष्टत्वादिति।
+॥18.12॥ एवं-भूतस्य त्यागस्य फलम् आह -- **अनिष्टम् इति।** अनिष्टं
+नरक-तिर्यगादि-रूपम्; इष्टं देवतादि-रूपम्; मिश्रं मानुष-भाव इति कर्मणः
+कर्म-जातीयस्य फलं त्रिविधं प्रेत्य मरणानन्तरमत्यागिनां
+पूर्वोक्त-मुख्य-संन्यास-हीनानां भवति मुख्य-संन्यासिनां तु क्वचित् तद् भवति।
+तेषां कर्तृत्वाभिमानाभावात्।  
+अन्ये तु गौण-संन्यासिनाम् एवायं कर्मालेप
+इत्य् आहुः।  
+तथा च व्याख्यातंकार्यमित्य् एव यत् कर्म इत्य्-अत्र।  
+अन्यथा
+संन्यासिनां गौण-संन्यासिनां च विशेषो न स्यात्।  
+न चैवं मुख्य-संन्यासिनां
+गौण-संन्यासिनां चाविशेषापत्तिर् इति वाच्यम्।
+उभयेषाम् उत्तर-कर्माश्लेष–साम्ये ऽपि पूर्व-कर्म-दाहाद् आहकृतस्य विशेषस्य
+सत्त्वात्।  
+गौण-संन्यासिनां जन्मान्तरादिकम् अपि  
+पूर्वकर्मभिर् एव भविष्यति
+आपस्तम्बोक्ताम्र-निदर्शनेन योग-भ्रष्ट-गतिवन्नान्तरीयकं वा न तु तस्य प्रधानं
+फलं स्वर्गादिभवितुमर्हत्य्–अनुद्दिष्टत्वाद् इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.12॥ अमुख्यसंन्यासापेक्षया मुख्यासंन्यासस्य विशिष्टं प्रयोजनं
-किमित्यागाङ्क्षायमाह -- अनिष्टं नरकतिर्यगादिलक्षणम्;,इष्टं
-देवादिलक्षणम्; मिश्रमिष्टानिष्टसंयुक्तं मनुष्यलक्षणं चैवं त्रिविधं
-त्रिप्रकारं कर्मणो धर्माधर्मलक्षणस्य फलं
-बाह्यनेककारकव्यापारनिष्पन्नत्वादनेकं अविद्याकृतत्वात्
-मिथ्याभूतमिन्द्रजालमायोपमं महामोहकरं प्रत्यगात्मोपसर्पीव फल्गुतया
-लयमदर्शनं गच्छतीति फलशब्दनिर्वचनात्। तदेवं त्रिविधं फलमत्यागिनामज्ञानां
-कर्मिणामपरमार्थसंन्यासिनां प्रेत्य शरीरपातादूर्ध्यवं भवति।
-फलाभिसंधिरहितानां कर्मणां देहपातादूर्ध्वं
-संचितादिक्रमानुरोधिफलस्यावश्यंभावादिति भावः। संन्यासिनां तु
-परमार्थसंन्यासिनां परमहंसपरिव्राजकानां
-केवलज्ञाननिष्ठानमुन्मूलिताविद्यादिसंसारबीजानां क्वचिद्देशे काले वा
-यथोक्तं फलं न भवति। अतः परमार्थतत्त्वविदः
-क्रियाकारकफलानामात्मन्यविद्याध्यारोपित्वदर्शिन एवाशेषकर्मसंन्यासित्वं
-संभवति; नत्वज्ञस्याधिष्ठानादीनि क्रियाकर्तॄणि कारकाण्यात्मत्वेन
-पश्यतोऽशेषकर्मसंन्यासित्वमिति भावः। यत्त्वपरे एवंभूतस्य कर्मफलत्यागस्य
-फलमाह। अनिष्टादिरुपं त्रिविधं फलमत्यागिनां सकामानामेव प्रेत्य परत्र
-भवति। तेषां त्रिविधकर्मसंभवात् नतु संन्यासिनां क्वचिदपि भवति।
-संन्याससिशब्देनात्र फलत्यागसाम्यात्क्रकृताः कर्मफलत्यगिनो गृह्यन्ते।
-अनाश्रितः कर्मफलं कार्यं कर्म करोति यः स संन्यासी य योगी चेत्येवमादौ च
-फलत्यागिषु संन्याससिशब्दप्रयोगदर्शनात्। तेषां सात्त्विंकानां पापासंभवात्
-ईश्वरार्पणेन च पुण्यफलस्य त्यक्तत्वात् त्रिविधमपि कर्मफलं न भवतीत्यर्थ
-इति वर्णयन्ति तन्नोपादेयम्। संन्याससिशब्दस्य परमार्थसंन्यासिना
-सर्वकर्मत्यागिनी मुख्यत्वात् कर्मिणि च फलत्यागसाम्येन गौणत्वात्
-मुख्यार्थस्य चेहाबाधात्तस्यैव संन्यासिशब्देन ग्रहणसंभवे
-गौणग्रहणस्यगौणग्रहणस्यगौणमुख्ययोर्मुख्ये कार्यसंप्रत्ययः इति
-शब्दमर्यादाऽपरिज्ञानविजृम्भितत्वात् सत्यां कारणमामग्र्यां कार्योत्पाद
-इत्यर्थमर्यादाऽज्ञानमूलकत्वाच्च ईश्वरार्पणेन त्यक्तकर्मफलस्यापि
+॥18.12॥ अमुख्य-संन्यासापेक्षया मुख्या-संन्यासस्य विशिष्टं प्रयोजनं
+किम् इत्य् आगाङ्क्षायम् आह -- अनिष्टं नरक-तिर्यगादि-लक्षणम्;,इष्टं
+देवादि-लक्षणम्; मिश्रम् इष्टानिष्ट-संयुक्तं मनुष्य-लक्षणं चैवं त्रि-विधं
+त्रि-प्रकारं कर्मणो धर्माधर्म-लक्षणस्य फलं
+बाह्यनेककारक-व्यापार-निष्पन्नत्वाद् अनेकं अविद्याकृतत्वात्
+मिथ्या-भूतम् इन्द्र-जालम् आयोपमं महा-मोहकरं प्रत्यगात्मोपसर्पीव फल्गुतया
+लयम् अदर्शनं गच्छतीति फल-शब्दनिर्वचनात्।  
+तद् एवं त्रि-विधं फलम् अत्यागिनाम् अज्ञानां
+कर्मिणामपरमार्थ-संन्यासिनां प्रेत्य शरीर-पातादूर्ध्यवं भवति।
+फलाभिसंधि-रहितानां कर्मणां देह-पाताद् ऊर्ध्वं
+संचितादि-क्रमानुरोधि-फलस्यावश्यं-भावाद् इति भावः।  
+संन्यासिनां तु
+परमार्थ-संन्यासिनां परमहंस-परिव्राजकानां
+केवल-ज्ञान-निष्ठानम् उन्मूलिताविद्यादि-संसार-बीजानां क्वचिद् देशे काले वा
+यथोक्तं फलं न भवति।  
+अतः परमार्थ-तत्त्व-विदः
+क्रिया-कारक-फलानामात्मन्य-विद्याध्यारोपित्वदर्शिन एवाशेष-कर्म-संन्यासित्वं
+संभवति; नत्व-ज्ञस्याधिष्ठानादीनि क्रियाकर्तॄणि कारकाण्यात्मत्वेन
+पश्यतो ऽशेषकर्म-संन्यासित्वम् इति भावः।  
+यत्त्व-परे एवं-भूतस्य कर्म-फल-त्यागस्य
+फलम् आह।  
+अनिष्टादिरुपं त्रिविधं फलम् अत्यागिनां सकामानाम् एव प्रेत्य परत्र
+भवति।  
+तेषां त्रिविध-कर्म-संभवात् न तु संन्यासिनां क्वचिद् अपि भवति।
+संन्याससि-शब्देनात्र फल-त्याग-साम्यात् क्र-कृताः  
+कर्म-फलत्यगिनो गृह्यन्ते।
+अनाश्रितः कर्म-फलं कार्यं कर्म करोति यः स संन्यासी य योगी चेत्य् एवमादौ च
+फलत्यागिषु संन्याससि-शब्द-प्रयोग-दर्शनात्।  
+तेषां सात्त्विंकानां पापासंभवात्
+ईश्वरार्पणेन च पुण्य-फलस्य त्यक्तत्वात् त्रि-विधम् अपि कर्म-फलं न भवतीत्यर्थ
+इति वर्णयन्ति तन्नोपादेयम्।  
+संन्याससि-शब्दस्य परमार्थ-संन्यासिना
+सर्व-कर्मत्यागिनी मुख्यत्वात् कर्मिणि च फल-त्याग-साम्येन गौणत्वात्
+मुख्यार्थस्य चेहाबाधात्तस्यैव संन्यासि-शब्दे न ग्रहण-संभवे
+गौण-ग्रहणस्य गौण-ग्रहणस्य गौणमुख्ययोर् मुख्ये कार्य-संप्रत्ययः इति
+शब्द-मर्यादा ऽपरिज्ञान-विजृम्भितत्वात् सत्यां कारणमामग्र्यां कार्योत्पाद
+इत्य् अर्थमर्यादा ऽज्ञान-मूलकत्वाच् च ईश्वरार्पणेन त्यक्त-कर्म-फलस्यापि
 सत्त्वशुद्य्धर्थं नित्यानि कर्माण्युतिष्ठतोऽन्तराले मृतस्य
-प्रागर्जितकर्मरुपकारणमामग्र्या त्रिविधशरीररुपकार्योत्पाद आवश्यक एवेति
+प्राग्-अर्जित-कर्मरुपकारणमाम् अग्र्या  
+त्रि-विध-शरीररुपकार्योत्पाद आवश्यक एवेति
 दिक्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.12॥ ननु देहभृतः परमात्मज्ञानशून्यस्य कर्मिणोऽपि
-कर्मफलाभिसन्धित्यागत्वेन गौणसंन्यासिनः परमात्मज्ञानवतो देहाभिमानरहितस्य
-सर्वकर्मत्यागिनो मुख्यसंन्यासिनश्च कः फले विशेषो यदलाभेन गौणत्वमेकस्य
-यल्लाभेन च मुख्यत्वमन्यस्य; कर्मफलत्यागित्वं तूभयोरपि तुल्यमित्यन्यो
-विशेषो वाच्यः उच्यते -- अनिष्टमिति। अत्यागिनां कर्मफलत्यागित्वेऽपि
-कर्मानुष्ठायिनामज्ञानां गौणसंन्यासिनां प्रेत्य विविदिषापर्यन्तं
-सत्त्वशुद्धेः प्रागेव मृतानां पूर्वकृतस्य कर्मणः फलं शरीरग्रहणं भवति।
-मायामयं फल्गुतया लयमदर्शनं गच्छतीति निरुक्तेः। कर्मण इति
-जात्यभिप्रायमेकवचनमेकस्य त्रिविधफलत्वानुपपत्तेः। तच्च फलं
-कर्मणस्त्रिविधत्वात्ति्रविधं पापस्यानिष्टं प्रतिकूलवेदनीयं
-नारकतिर्यगादिलक्षणं; पुण्यस्य इष्टमनुकूलवेदनीयं देवादिलक्षणं; मिश्रस्य
-तु पापपुण्ययुगलस्य मिश्रमिष्टानिष्टसंयुक्तं मानुष्यलक्षणमित्येवं
-त्रिविधमित्यनुवादो हेयत्वार्थः। एवं गौणसंन्यासिनां शरीरपातादूर्ध्वं
-शरीरान्तरग्रहणमावश्यकमित्युक्त्वा मुख्यसंन्यासिनां
-परमात्मसाक्षात्कारेणाविद्यातत्कार्यनिवृत्तौ विदेहकैवल्यमेवेत्याह -- नतु
-संन्यासिनां क्वचिदिति। परमात्मज्ञानवतां मुख्यसंन्यासिनां
-परमहंसपरिव्राजकानां प्रेत्य कर्मणः फलं शरीरग्रहणमनिष्टमिष्टं मिश्रं च
-क्वचिद्देशे काले वा न भवत्येवेत्यवधारणार्थस्तुशब्दः।
-ज्ञानेनाज्ञानस्योच्छेदे तत्कार्याणां कर्मणामुच्छिन्नत्वात्। तथाच
-श्रुतिःभिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः। क्षीयन्ते चास्य
-कर्माणि तस्मिन्दृष्टे परावरे इति। पारमर्षं च सूत्रन्तदधिगम
-उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात् इति परमात्मज्ञानादशेषकर्मक्षयं
-दर्शयति। तेन गौणसंन्यासिनां पुनः संसारः मुख्यसंन्यासिनां तु मोक्ष इति
-फले विशेष उक्तः। अत्र कश्चिदाहअनाश्रितः कर्मफलं कार्यं कर्म करोति यः। स
-संन्यासी च इत्यादौ कर्मफलत्यागिषु संन्यासिशब्दप्रयोगात्कर्मिण एवात्र
-फलत्यागसाम्यात्संन्यासिशब्देन गृह्यन्ते। तेषां च सात्त्विकानां
-नित्यकर्मानुष्ठानेन निषिद्धकर्मानुष्ठानेन च पापासंभवान्नानिष्टं फलं
-संभवति। नापीष्टं काम्याननुष्ठानात् ईश्वरार्पणेन फलस्य त्यक्तत्वाच्च।
-अतएव मिश्रमपि नेति त्रिविधधर्मफलासंभवः। अतएवोक्तंमोक्षार्थी न प्रवर्तेत
-तत्र काम्यनिषिद्धयोः। नित्यनैमित्तिके कुर्यात्प्रत्यवायजिहासया इति; स
+॥18.12॥ ननु देह-भृतः परमात्म-ज्ञान-शून्यस्य कर्मिणोऽपि
+कर्म-फलाभिसन्धित्यागत्वेन गौण-संन्यासिनः परमात्म-ज्ञानवतो देहाभिमान-रहितस्य
+सर्व-कर्म-त्यागिनो मुख्य-संन्यासिनश् च कः फले विशेषो यद् अलाभेन गौणत्वम् एकस्य
+यल्-लाभेन च मुख्यत्वम् अन्यस्य; कर्म-फल-त्यागित्वं तूभयोर् अपि तुल्यमित्यन्यो
+विशेषो वाच्यः उच्यते -- अनिष्टम् इति।  
+अत्यागिनां कर्म-फलत्यागित्वेऽपि
+कर्मानुष्ठायिनामज्ञानां गौण-संन्यासिनां प्रेत्य विविदिषापर्यन्तं
+सत्त्व-शुद्धेः प्राग् एव मृतानां पूर्व-कृतस्य कर्मणः फलं शरीर-ग्रहणं भवति।
+मायाम् अयं फल्गुतया लयम् अदर्शनं गच्छतीति निरुक्तेः।  
+कर्मण इति
+जात्य्-अभिप्रायमेकवचनम् एकस्य त्रि-विध-फलत्वानुपपत्तेः।  
+तच् च फलं
+कर्मणस्त्रिविधत्वात्ति्रविधं पापस्यानिष्टं प्रतिकूल-वेदनीयं
+नारक-तिर्यग्-आदि-लक्षणं; पुण्यस्य इष्टम् अनुकूल-वेदनीयं देवादि-लक्षणं; मिश्रस्य
+तु पाप-पुण्य-युगलस्य मिश्रम् इष्टानिष्ट-संयुक्तं मानुष्यलक्षणमित्य् एवं
+त्रि-विधम् इत्य् अनुवादो हेयत्वार्थः।  
+एवं गौण-संन्यासिनां शरीर-पाताद् ऊर्ध्वं
+शरीरान्तर-ग्रहणम् आवश्यकमित्य् उक्त्वा मुख्य-संन्यासिनां
+परमात्म-साक्षात्कारेणाविद्या तत्-कार्य-निवृत्तौ  
+विदेह-कैवल्यमेवेत्याह -- न तु
+संन्यासिनां क्वचिद् इति।  
+परमात्म-ज्ञानवतां मुख्य-संन्यासिनां
+परमहंस-परिव्राजकानां प्रेत्य कर्मणः फलं शरीर-ग्रहणम् अनिष्टमिष्टं मिश्रं च
+क्वचिद् देशे काले वा न भवत्येवेत्यवधारणार्थस्तु-शब्दः।
+ज्ञानेनाज्ञानस्योच्छेदे तत्-कार्याणां कर्मणामुच्छिन्नत्वात्।  
+तथाच
+श्रुतिःभिद्यते हृदय-ग्रन्थिश्छिद्यन्ते सर्व-संशयाः।  
+क्षीयन्ते चास्य
+कर्माणि तस्मिन् दृष्टे परावरे इति।  
+पारमर्षं च सूत्रन् तद् अधिगम
+उत्तर-पूर्वाघयोरश्लेष-विनाशौ तद् व्यपदेशात् इति परमात्म-ज्ञानाद् अशेष-कर्म-क्षयं
+दर्शयति।  
+तेन गौण-संन्यासिनां पुनः संसारः मुख्य-संन्यासिनां तु मोक्ष इति
+फले विशेष उक्तः।  
+अत्र कश्चिद् आहअनाश्रितः कर्म-फलं कार्यं कर्म करोति यः।  
+स
+संन्यासी च इत्यादौ कर्म-फलत्यागिषु संन्यासि-शब्द-प्रयोगात्कर्मिण एवात्र
+फल-त्याग-साम्यात् संन्यासि-शब्दे न गृह्यन्ते।  
+तेषां च सात्त्विकानां
+नित्य-कर्मानुष्ठानेन निषिद्ध-कर्मानुष्ठानेन च पापा-संभवान्नानिष्टं फलं
+संभवति।  
+नापीष्टं काम्यान् अनुष्ठानात् ईश्वरार्पणेन फलस्य त्यक्तत्वाच् च।
+अतएव मिश्रम् अपि नेति त्रिविध-धर्म-फला-संभवः।  
+अतएवोक्तं-मोक्षार्थी न प्रवर्तेत
+तत्र काम्य-निषिद्धयोः।  
+नित्य-नैमित्तिके कुर्यात् प्रत्यवायजिहासया इति; स
 वक्तव्यः शब्दस्यार्थस्य च मर्यादा न निरधारि भवतेति।
-तथाहिगौणमुख्ययोर्मुख्ये कार्यसंप्रत्ययः इति शब्दमर्यादा।
-यथाअमावास्यायामपराह्णे पिण्डपितृयज्ञेन चरन्ति इत्यत्रामावास्याशब्दः काले
-मुख्यस्तत्कालोत्पन्ने कर्मणि च गौणःय एवं विद्वानमावास्यां यजते इत्यादौ
-तत्रामावास्यामिति कर्मग्रहणे पितृयज्ञस्य तदङ्गत्वान्न फलं कल्पनीयमिति
-विधेर्लाघवमिति पूर्वपक्षितं कात्यायनेनाङ्गं वा समभिव्याहारादिति
-गौणार्थस्य मुख्यार्थोपस्थितिपूर्वकत्वान्मुख्यार्थस्य
-चेहाबाधादमावास्याशब्देन काल एव गृह्यते; फलकल्पनागौरवं तूत्तरकालीनं
-प्रमाणवत्त्वादङ्गीकार्यमिति सिद्धान्तितं जैमिनिनापितृयज्ञः
-स्वकालत्वादनङ्गं स्यात् इति। एवं स्थिते संन्यासिशब्दस्य सर्वकर्मत्यागिनि
-मुख्यत्वात्कर्मणि च फलत्यागसाम्येन गौणत्वान्मुख्यार्थस्य
-चेहाबाधात्तस्यैव संन्यासिशब्देन ग्रहणमिति शब्दमर्यादा सिद्धम्। सत्यां
-कारणसामग्र्यां कार्योत्पादइति चार्थमर्यादा। तथाहि ईश्वरार्पणेन
-त्यक्तकर्मफलस्यापि सत्त्वशुद्ध्यर्थं नित्यानि कर्माण्यनुतिष्ठतोऽन्तराले
-मृतस्य प्रागर्जितैः कर्मभिस्त्रिविधं शरीरग्रहणं केन वार्यते। यो वा
-एतदक्षरं गार्ग्यविदित्वाऽस्माल्लोकात्प्रैति स कृपणः इति श्रुतेः। अन्ततः
-सत्त्वशुद्धिफलज्ञानोत्पत्त्यर्थं तदधिकारिशरीरमपि तस्यावश्यकमेव। अतएव
-विविदिषासंन्यासिनः श्रवणादिकं कुर्वतोऽन्तराले मृतस्य
-योगभ्रष्टशब्दवाच्यस्यशुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते इत्यादिना
-ज्ञानाधिकारिशरीरप्राप्तिरवश्यंभाविनीति निर्णीतं षष्ठे। यत्र
-सर्वकर्मत्यागिनोऽप्यज्ञस्य शरीरग्रहणमावश्यकं तत्र,किं वक्तव्यमज्ञस्य
-कर्मिण इति। तस्मादज्ञस्यावश्यं शरीरग्रहणमित्यर्थमर्यादया सिद्धम्।
-पराक्रान्तं चैकभविकपक्षनिराकरणे सूरिभिः। तस्माद्यथोक्तं
-भगवत्पूज्यपादभाष्यकृतं व्याख्यानमेव ज्यायः। तद्रयमत्र निष्कर्षः।
-अकर्त्रभोक्तृपरमानन्दाद्वितीयसत्यस्वप्रकाशब्रह्मात्मसाक्षात्कारेण
-निर्विकल्पेन वेदान्तवाक्यजन्येन विचारनिश्चितप्रामाण्येन
-सर्वप्रकाराप्रामाण्यशङ्काशून्येन ब्रह्मात्मज्ञानेनात्माज्ञाननिवृत्तौ
-तत्कार्यकर्तृत्वाद्यभिमानरहितः परमार्थसंन्यासी सर्वकर्मोच्छेदाच्छुद्धः
-केवलः सन्नाविद्याकर्मादिनिमित्तं पुनः शरीरग्रहणमनुभवति सर्वभ्रमाणां
-कारणोच्छेदेनोच्छेदात्। यस्त्वविद्यावान्कर्तृत्वाद्यभिमानी देहभृत् स
-त्रिविधो रागादिदोषप्राबल्यात्काम्यनिषिद्धादियथेष्टकर्मानुष्ठायी
-मोक्षशास्त्रानधिकार्येकः; अपरस्तु यः
-प्राक्कृतसुकृतवशात्किंचित्प्रक्षीणरागादिदोषः सर्वाणि कर्माणि
-त्यक्तुमशक्नुवन्निषिद्धानि काम्यानि च परित्यज्य नित्यानि नैमित्तिकानि च
-कर्माणि फलाभिसंधित्यागेन सत्त्वशुद्ध्यर्थमनुतिष्ठन् गौणसंन्यासी
-मोक्षशास्त्राधिकारी द्वितीयः। स ततो
-नित्यनैमित्तिककर्मानुष्ठानेनान्तःकरणशुद्ध्या समुपजातविविदिषः श्रवणादिना
-वेदनं मोक्षसाधनं संपिपादयिषुः सर्वाणि कर्माणि विधितः परित्यज्य
-ब्रह्मनिष्ठं गुरुमुपसर्पति विविदिषासंन्यासिसमाख्यस्तृतीयः। तत्राद्यस्य
-संसारित्वं सर्वप्रसिद्धं; द्वितीयस्य तुअनिष्टं इत्यादिना व्याख्यातं;
-तृतीयस्य तुअयतिः श्रद्धयोपेतः इति प्रश्नमुत्थाप्य निर्णीतं षष्ठे अज्ञस्य
-संसारित्वं। ध्रुवं कारणसामग्र्याः सत्त्वात्। तत्तु कस्यचिज्ज्ञानाननुगुणं
-कस्यचिज्ज्ञानानुगुणमिति विशेषः। विज्ञस्य तु संसारकारणाभावात्स्वत एव
-कैवल्यमिति द्वौ पदार्थौ सूत्रितावस्मिञ्श्लोके।
+तथाहिगौणमुख्ययोर् मुख्ये कार्य-संप्रत्ययः इति शब्द-मर्यादा।
+यथाअमावास्यायामपराह्णे पिण्ड-पितृ-यज्ञेन चरन्ति इत्यत्रामावास्या-शब्दः काले
+मुख्यस्तत्कालोत्पन्ने कर्मणि च गौणःय  
+एवं विद्वानमावास्यां यजते इत्यादौ
+तत्रामावास्याम् इति कर्मग्रहणे पितृ-यज्ञस्य  
+तद् अङ्गत्वान्न फलं कल्पनीयम् इति
+विधेर् लाघवम् इति पूर्वपक्षितं कात्यायनेनाङ्गं वा समभिव्याहाराद् इति
+गौणार्थस्य मुख्यार्थोपस्थिति-पूर्वकत्वान्मुख्यार्थस्य
+चेहाबाधादम् आवास्या-शब्देन काल एव गृह्यते; फल-कल्पनागौरवं तूत्तर-कालीनं
+प्रमाणवत्त्वाद् अङ्गीकार्यम् इति सिद्धान्तितं जैमिनिनापितृ-यज्ञः
+स्वकालत्वाद् अनङ्गं स्यात् इति।  
+एवं स्थिते संन्यासि-शब्दस्य सर्व-कर्मत्यागिनि
+मुख्यत्वात् कर्मणि च फल-त्याग-साम्येन गौणत्वान् मुख्यार्थस्य
+चेहाबाधात्तस्यैव संन्यासि-शब्देन ग्रहणम् इति शब्द-मर्यादा सिद्धम्।  
+सत्यां
+कारण-सामग्र्यां कार्योत्पादइति चार्थमर्यादा।  
+तथाहि ईश्वरार्पणेन
+त्यक्त-कर्म-फलस्यापि सत्त्व-शुद्ध्य्-अर्थं नित्यानि कर्माण्य् अनुतिष्ठतोऽन्तराले
+मृतस्य प्रागर्जितैः कर्मभिस् त्रि-विधं शरीर-ग्रहणं केन वार्यते।  
+यो वा
+एतद् अक्षरं गार्ग्य-विदित्वाऽस्माल् लोकात् प्रैति स कृपणः इति श्रुतेः।  
+अन्ततः
+सत्त्व-शुद्धि-फल-ज्ञानोत्पत्त्य्-अर्थं तद् अधिकारि-शरीरम् अपि तस्यावश्यकम् एव।  
+अतएव
+विविदिषासंन्यासिनः श्रवणादिकं कुर्वतो ऽन्तराले मृतस्य
+योग-भ्रष्ट-शब्द-वाच्यस्य शुचीनां श्रीमतां गेहे  
+योग-भ्रष्टो ऽभिजायते इत्य्-आदिना
+ज्ञानाधिकारि-शरीर-प्राप्तिर् अवश्यं-भाविनीति निर्णीतं षष्ठे।  
+यत्र
+सर्व-कर्म-त्यागिनोऽप्यज्ञस्य शरीर-ग्रहणम् आवश्यकं तत्र,किं वक्तव्यम् अज्ञस्य
+कर्मिण इति।  
+तस्माद् अज्ञस्यावश्यं शरीरग्रहणमित्य् अर्थमर्यादया सिद्धम्।
+पराक्रान्तं चैकभविक-पक्ष-निराकरणे सूरिभिः।  
+तस्माद् यथोक्तं
+भगवत्-पूज्य-पाद-भाष्य-कृतं व्याख्यानम् एव ज्यायः।  
+तद् रयम् अत्र निष्कर्षः।
+अकर्त्र् अभोक्तृ-परम् आनन्दाद्वितीय-सत्यस्व-प्रकाश–ब्रह्मात्म-साक्षात्-कारेण
+निर्विकल्पेन वेदान्त-वाक्य-जन्येन विचार-निश्चित-प्रामाण्येन
+सर्व-प्रकाराप्रामाण्य-शङ्काशून्येन  
+ब्रह्मात्म-ज्ञानेनात्मा-ज्ञान-निवृत्तौ
+तत्-कार्य-कर्तृत्वाद्य्-अभिमान-रहितः  
+परमार्थ-संन्यासी सर्व-कर्मोच्छेदाच्छुद्धः
+केवलः सन्नाविद्या-कर्मादि-निमित्तं पुनः शरीर-ग्रहणम् अनुभवति सर्व-भ्रमाणां
+कारणोच्छेदेनोच्छेदात्।  
+यस्त्व-विद्यावान् कर्तृत्वाद्यभिमानी देहभृत् स
+त्रि-विधो रागादि-दोष-प्राबल्यात् काम्य-निषिद्धादि–यथेष्ट-कर्मानुष्ठायी
+मोक्ष-शास्त्रानधिकार्येकः; अपरस् तु यः
+प्राक्-कृत-सुकृत-वशात् किंचित्प्रक्षीणरागादि-दोषः सर्वाणि कर्माणि
+त्यक्तुम् अशक्नुवन्निषिद्धानि काम्यानि च परित्यज्य नित्यानि नैमित्तिकानि च
+कर्माणि फलाभिसंधि-त्यागेन सत्त्व-शुद्ध्यर्थमनुतिष्ठन् गौण-संन्यासी
+मोक्ष-शास्त्राधिकारी द्वितीयः।  
+स ततो
+नित्य-नैमित्तिक-कर्मानुष्ठानेनान्तःकरण-शुद्ध्या  
+सम् उपजात-विविदिषः श्रवणादिना
+वेदनं मोक्ष-साधनं संपिपादयिषुः सर्वाणि कर्माणि विधितः परित्यज्य
+ब्रह्म-निष्ठं गुरुम् उपसर्पति विविदिषा-संन्यासि-समाख्यस्-तृतीयः।  
+तत्राद्यस्य
+संसारित्वं सर्व-प्रसिद्धं; द्वितीयस्य तुअनिष्टं इत्य्-आदिना व्याख्यातं;
+तृतीयस्य तुअयतिः श्रद्धयोपेतः इति प्रश्नम्  
+उत्थाप्य निर्णीतं षष्ठे अज्ञस्य
+संसारित्वं।  
+ध्रुवं कारण-सामग्र्याः सत्त्वात्।  
+तत्तु कस्यचिज्ज्ञानाननुगुणं
+कस्यचिज्ज्ञानानुगुणम् इति विशेषः।  
+विज्ञस्य तु संसार-कारणाभावात्स्वत एव
+कैवल्यम् इति द्वौ पदार्थौ सूत्रितावस्मिञ्श्लोके।
 </details>
-
 
 <details><summary>रामरायः - १२</summary>
 
-अनिष्टमिति। अत्यागिनां प्रेत्य अनिष्टमिष्टं मिश्रं चेति त्रिविधं कर्मणः फलं भवति। संन्यासिनां तु क्वचिदपि तन्न भवति। यज्ञादिलक्षणं नित्यनैमित्तिककाम्यभेदभिन्नं धर्माख्यं कर्म यच्छास्त्रेण विहितं तस्य फलमिष्टम् , यत्पुनर्हिंसादिलक्षणं शास्त्रेण प्रतिषिद्धं कर्माधर्माख्यं तस्य फलमनिष्टम् , यत्कर्म धर्माधर्मोभयात्मकं तस्य फलं मिश्रम्। क्रियत इति कर्म। फलशब्दव्युत्पत्तिं दर्शयति— फलमित्यादिना। फल्गुतया लीयत इति फलम्। पृषोदरादित्वात् साधुः। फल्गुता तुच्छत्वम् , मिथ्यात्वमिति यावत्। कुतः फल्गुत्वम्? अत आह—अविद्याकृतमिति। अविद्या हि मिथ्याभूतमज्ञानम् , तत्कार्यत्वात् फलमपि मिथ्याभूतमेवेत्यर्थः। किमिव तुच्छम्? अत आह—इन्द्रजालमायोपममिति। इन्द्रजालाख्यमायाकृतगन्धर्वनगरादितुल्यमित्यर्थः। कुतोऽस्मिन् तुच्छे फले विदुषामप्यासक्तिः? अत आह—महामोहकरमिति। नन्वसङ्गस्यात्मनः फलेन सह सङ्गाभावात् कथमस्मिन् मोहः? अत आह—प्रत्यगात्मोपसर्पीवेति। प्रत्यगात्मानमुपसर्पति सम्बध्नातीति प्रत्यगात्मोपसर्पि। तदिव भासमानमिति शेषः। आत्मसङ्गीव भातीत्यर्थः। कथमस्य फलस्य निष्पत्तिः? अत आह—बाह्येति। बाह्यानामनेकानां कारकाणां व्यापारैः क्रियाभिर्निष्पन्नं निर्वृत्तम्। अत एव नेदं प्रत्यगात्मोपसर्पि वस्तुत इति भावः। एवं तुच्छत्वादेवास्य लयः, सर्पाभासादिवदित्याह—फल्गुतयेति। हेतौ तृतीया। लयशब्दार्थमाह—अदर्शनमिति। नाशमिति यावत्। गच्छति प्राप्नोति। लीयत इत्यस्यार्थकथनमिदं ‘लयं गच्छती’ति। फलनिर्वचनं फलशब्दनिरुक्तिः। न चैवं मोक्षः फलं नैव भवतीति वाच्यम् ; इष्टत्वात्। न हि वयं मोक्षं ब्रह्मभावलक्षणं फलं ब्रूमः, किन्तु नित्यसिद्ध एव स इति ब्रूमः। फलवत् प्राप्त इव भातीति फलत्वं मोक्षस्य, न तु वस्तुतः फलत्वम्। अत एव मोक्षस्य नित्यत्वव्यवहारः सङ्गच्छते। न चैवं सगुणमुक्तिक्षेत्रस्य हिरण्यगर्भलोकस्य कथं फलत्वमिति वाच्यम् ; तस्यापि मायामयत्वेन तुच्छत्वात् फलत्वमिति। तद्धि नित्यकर्मणः फलम् , ‘प्राजापत्यं गृहस्थाना’मिति शास्त्रात्। यद्वा सगुणोपासनस्य फलम्। उपासनं हि क्रियेति कर्मणः फलमिष्टमेव सगुणमुक्तिक्षेत्रम्। अत्यागिनामिति। कर्मफलत्यागिनामिति भ्रमव्युदासायाह—अपरमार्थसंन्यासिनामिति। स्वर्गादिलक्षणकर्मफलमात्रत्यागिनाम् इह जन्मनि ज्ञाननिष्ठायाः अप्राप्तौ जन्मान्तरस्यावश्यम्भावितया स्यादेवेष्टं मिश्रं वा कर्मफलमिति भावः। न हि फलत्यागमात्रान्मुक्तिः। न च ‘त्यागाच्छान्तिरनन्तर’मित्युक्तमिति वाच्यम् ; स्तुतिपरत्वात् तस्य। 
+अनिष्टम् इति।  
+अत्यागिनां प्रेत्य अनिष्टमिष्टं मिश्रं चेति त्रिविधं कर्मणः फलं भवति।  
+संन्यासिनां तु क्वचिद् अपि तन् न भवति।  
+यज्ञादि-लक्षणं नित्य-नैमित्तिक-काम्य-भेद-भिन्नं धर्माख्यं कर्म  
+यच् छास्त्रेण विहितं तस्य फलम् इष्टम् , यत् पुनर् हिंसादि-लक्षणं शास्त्रेण प्रतिषिद्धं कर्माधर्माख्यं तस्य फलमनिष्टम् , यत् कर्म  
+धर्माधर्मोभयात्मकं तस्य फलं मिश्रम्।  
+क्रियत इति कर्म।  
+फलशब्दव्युत्पत्तिं दर्शयति— फलमित्यादिना।  
+फल्गुतया लीयत इति फलम्।  
+पृषोदरादित्वात् साधुः।  
+फल्गुता तुच्छत्वम् , मिथ्यात्वम् इति यावत्।  
+कुतः फल्गुत्वम्? अत आह—अविद्याकृतमिति।  
+अविद्या हि मिथ्या-भूतम् अज्ञानम् , तत्-कार्यत्वात् फलम् अपि मिथ्या-भूतम् एवेत्यर्थः।  
+किम् इव तुच्छम्? अत आह—इन्द्रजालमायोपममिति।  
+इन्द्रजालाख्यमायाकृत-गन्धर्वनगरादितुल्यमित्यर्थः।  
+कुतो ऽस्मिन् तुच्छे फले विदुषाम् अप्य् आसक्तिः? अत आह—महामोहकरमिति।  
+नन्वसङ्गस्यात्मनः फलेन सह सङ्गाभावात् कथम् अस्मिन् मोहः?  
+अत आह—प्रत्यगात्मोपसर्पीवेति।  
+प्रत्यग्-आत्मानम् उपसर्पति सम्बध्नातीति प्रत्यगात्मोपसर्पि।  
+तद् इव भासमानम् इति शेषः।  
+आत्मसङ्गीव भातीत्यर्थः।  
+कथम् अस्य फलस्य निष्पत्तिः? अत आह—बाह्येति।  
+बाह्यानाम् अनेकानां कारकाणां व्यापारैः क्रियाभिर् निष्पन्नं निर्वृत्तम्।  
+अत एव नेदं प्रत्यगात्मोपसर्पि वस्तुत इति भावः।  
+एवं तुच्छत्वाद् एवास्य लयः, सर्पाभासादिवदित्याह—फल्गुतयेति।  
+हेतौ तृतीया।  
+लयशब्दार्थमाह—अदर्शनमिति।  
+नाशम् इति यावत्।  
+गच्छति प्राप्नोति।  
+लीयत इत्यस्यार्थ-कथनम् इदं ‘लयं गच्छती’ति।  
+फल-निर्वचनं फल-शब्दनिरुक्तिः।  
+न चैवं मोक्षः फलं नैव भवतीति वाच्यम् ; इष्टत्वात्।  
+न हि वयं मोक्षं ब्रह्म-भाव-लक्षणं फलं ब्रूमः, किन्तु नित्य-सिद्ध एव स इति ब्रूमः।  
+फलवत् प्राप्त इव भातीति फलत्वं मोक्षस्य, न तु वस्तुतः फलत्वम्।  
+अत एव मोक्षस्य नित्यत्व-व्यवहारः सङ्गच्छते।  
+न चैवं सगुणम् उक्ति-क्षेत्रस्य हिरण्य-गर्भ-लोकस्य कथं फलत्वम् इति वाच्यम् ; तस्यापि मायामयत्वेन तुच्छत्वात् फलत्वम् इति।  
+तद् धि नित्य-कर्मणः फलम् , ‘प्राजापत्यं गृहस्थाना’मिति शास्त्रात्।  
+यद् वा सगुणोपासनस्य फलम्।  
+उपासनं हि क्रियेति कर्मणः फलम् इष्टम् एव सगुणम् उक्ति-क्षेत्रम्।  
+अत्यागिनाम् इति।  
+कर्म-फल-त्यागिनाम् इति भ्रमव्युदासायाह—अपरमार्थसंन्यासिनामिति।  
+स्वर्गादि-लक्षण-कर्म-फल-मात्र-त्यागिनाम् इह जन्मनि ज्ञान-निष्ठायाः अप्राप्तौ जन्मान्तरस्यावश्यम्-भावितया स्याद् एवेष्टं मिश्रं वा कर्म-फलम् इति भावः।  
+न हि फल-त्याग-मात्रान्मुक्तिः।  
+न च ‘त्यागाच् छान्तिरनन्तर’मित्य्-उक्तम् इति वाच्यम् ; स्तुति-परत्वात् तस्य। 
 
 [[८६०]]
 
-कदा भवति कर्मिणां कर्मफलम्? अत आह—प्रेत्येति। शरीरं विहायेत्यर्थः। फलितमाह—शरीरपातादूर्ध्वमिति। प्रकृतदेहत्यागानन्तरमित्यर्थः। कुतो न संन्यासिनां कर्मफलमित्यत आह—न हीति। आदिपदाद् रागादिग्रहणम्। कदाचिदपि न नोन्मूलयन्ति हि, किन्तु सर्वदाऽप्यवश्यमुन्मूलयन्त्येवेत्यर्थः। सम्भाव्यनिषेधनिवर्तने द्वौ नञौ। हिः प्रसिद्धौ। हि यस्मान्न नोन्मूलयन्ति तस्मान्न कर्मफलमिति वा। उन्मूलयन्ति समूलं नाशयन्ति। 
+कदा भवति कर्मिणां कर्म-फलम्? अत आह—प्रेत्येति।  
+शरीरं विहायेत्यर्थः।  
+फलितमाह—शरीरपातादूर्ध्वमिति।  
+प्रकृत-देहत्यागानन्तरमित्यर्थः।  
+कुतो न संन्यासिनां कर्मफलमित्यत आह—न हीति।  
+आदि-पदाद् रागादि-ग्रहणम्।  
+कदाचिद् अपि न नोन्मूलयन्ति हि, किन्तु सर्वदाऽप्यवश्यमुन्मूलयन्त्य् एवेत्यर्थः।  
+सम्भाव्य-निषेध-निवर्तने द्वौ नञौ।  
+हिः प्रसिद्धौ।  
+हि यस्मान्न नोन्मूलयन्ति तस्मान्न कर्म-फलम् इति वा।  
+उन्मूलयन्ति समूलं नाशयन्ति। 
 
-अत एवेति। विद्यया साङ्ख्यैरविद्यादिसंसारबीजस्योन्मूलितत्वादेवेत्यर्थः। परमार्थदर्शिन एवेत्येवकारार्थमाह—न त्वज्ञस्येति। कस्मादज्ञस्य कर्मसंन्यासो न सम्भवतीत्यत आह— अधिष्ठानादीति। अधिष्ठानमादिर्येषां तान्यधिष्ठानादीनि, तानि च तानि क्रियाकर्तृ- कारकाणि च अधिष्ठानादिक्रियाकर्तृकारकाणि, ‘अधिष्ठानं तथा कर्ता’ इति श्लोकोक्तानि क्रियाकर्तृकारकाणीत्यर्थः। यद्यपि कर्तृकारका- णाम् अहङ्कारमनइन्द्रियशरीराणाम् आत्मत्वेन दर्शनं सम्भवति, ‘अहं करोमि, स्पृशामि, जिघ्रामि, गच्छामि, स्थूलोऽहं, कृशोऽहम्’ इत्यादिव्यवहारात्। क्रियाया आत्मत्वेन दर्शनं तु न सम्भवति[^१_८६२], ‘अहं गमन’मित्यादिव्यवहाराभावात् ; तथाप्यात्मीयत्वेन क्रियाया दर्शनसम्भवादुक्तम्—क्रियाकर्तृकारकाणीति। क्रियामात्मीयत्वेन कर्तृकारकाण्यात्मत्वेन च पश्यतः इत्यर्थः। अशेषकर्मसंन्यासो न सम्भवतीत्यन्वयः। तदेतदिति। अज्ञस्य कर्मसंन्यासासम्भवं, प्राज्ञस्य तत्सम्भवं चेत्यर्थः॥१२॥
+अत एवेति।  
+विद्यया साङ्ख्यैर् अविद्यादि-संसार-बीजस्योन्मूलितत्वाद् एवेत्यर्थः।  
+परमार्थदर्शिन एवेत्येवकारार्थमाह—न त्वज्ञस्येति।  
+कस्माद् अज्ञस्य कर्म-संन्यासो न सम्भवतीत्यत आह— अधिष्ठानादीति।  
+अधिष्ठानम् आदिर्येषां तान्य्-अधिष्ठानादीनि,  
+तानि च तानि क्रियाकर्तृ- कारकाणि च अधिष्ठानादि-क्रिया-कर्तृकारकाणि, ‘अधिष्ठानं  
+तथा कर्ता’ इति श्लोकोक्तानि क्रिया-कर्तृकारकाणीत्यर्थः।  
+यद्यपि कर्तृकारका- णाम् अहङ्कारमनइन्द्रिय-शरीराणाम् आत्मत्वेन दर्शनं सम्भवति, ‘अहं करोमि, स्पृशामि, जिघ्रामि, गच्छामि,  
+स्थूलो ऽहं, कृशो ऽहम्’ इत्यादि-व्यवहारात्।  
+क्रियाया आत्मत्वेन दर्शनं तु न सम्भवति[^१_८६२], ‘अहं गमन’  
+मित्यादि-व्यवहाराभावात् ; तथाप्यात्मीयत्वेन क्रियाया दर्शनसम्भवादुक्तम्—क्रियाकर्तृकारकाणीति।  
+क्रियामात्मीयत्वेन कर्तृकारकाण्यात्मत्वेन च पश्यतः इत्य् अर्थः।  
+अशेष-कर्म-संन्यासो न सम्भवतीत्यन्वयः।  
+तद् एतद् इति।  
+अज्ञस्य कर्म-संन्यासासम्भवं, प्राज्ञस्य तत्-सम्भवं चेत्य्-अर्थः॥१२॥
 
-[^१_८६२]:  आत्मत्वेन दर्शनं तादात्म्यदर्शनम् इति स्वीकारे क्रियायामपि तत् संभवतीति बोध्यम्। 
+[^१_८६२]:  आत्मत्वेन दर्शनं तादात्म्य-दर्शनम् इति स्वीकारे क्रियायाम् अपि तत् संभवतीति बोध्यम्। 
 
 [[८६२]]
 </details>
@@ -291,16 +1146,57 @@ The threefold fruit of action,—evil, good, and mixed,—accrues after death to
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-यत एवं ततः सर्वकर्माणि कृत्वा तानि तत्फलानि चेश्वरे त्यक्त्वा कामसंकल्पादिदोषशून्यत्वेन विशुद्धचित्ततया विज्ञातकूटस्थात्मस्वभावः सन् सर्वकर्माणि मनसेत्युक्तप्रकारेण कुशलानि अकुशलानि च सर्वाणि कर्माणि संन्यस्य निष्क्रियब्रह्मात्मना यस्तिष्ठति तस्यैव सर्वकर्मसंन्यासः सिध्यति कूटस्थासङ्गचिदात्मत्वविज्ञानवतः सर्वकर्मसंन्याससंभवाद्बहुजन्मसु सात्विककर्मानुष्ठानेन सत्त्वसमाविष्टस्य मेधाविनश्छिन्नसंशयस्य विदुषः कुशलाकुशलादिसर्वकर्मसंन्यासस्य प्रतिपादितत्वाच्च । अत उपक्रान्तस्यैव कर्मफलत्यागिनः स्वधर्मानुष्ठानसंभावितचित्तशुद्धिद्वारा संप्राप्तविज्ञानस्य सर्वकर्मसंन्यासित्वप्रतिपादनं युक्तमिति भाति । तथा प्रतिपादिते सत्यश्रद्धार्दुमेधाभ्यामीश्वरार्पणबुद्ध्या ये तु कर्म न कुर्वन्ति तेषां कल्पकोट्यापि चित्तशुद्धिर्ज्ञानं मोक्षश्च न सिद्ध्यति । येत्वकामनया श्रद्धाभक्तिभ्यामीश्वरप्रीतये वैदिकं कर्म कुर्वन्ति तेषां सत्वशुद्धिर्ज्ञानं नैष्कर्म्यं मोक्षश्च सिद्ध्यति । अतो मोक्षकर्मैर्विचक्षणैः सात्विकत्यागनिष्ठया स्वधर्मोऽनुष्ठातव्य इत्युपदेशः सेत्स्यति नान्यथेत्येव भाति । एवं तामसादित्यागवतामापाततोऽकर्मिणामपि कर्मित्वं सात्विकत्यागिनस्त्वकर्मित्वं च प्रतिपाद्य कर्मिणां कर्मफलमकर्मिणां तदभावं च प्रतिपादयति—
+यत एवं ततः सर्व-कर्माणि कृत्वा तानि तत्-फलानि चेश्वरे त्यक्त्वा  
+काम-संकल्पादि-दोष-शून्यत्वेन विशुद्ध-चित्ततया विज्ञात–कूट-स्थात्म-स्वभावः सन् सर्व-कर्माणि मनसेत्युक्त-प्रकारेण कुशलानि अकुशलानि च सर्वाणि कर्माणि संन्य् अस्य निष्क्रिय-ब्रह्मात्मना यस्तिष्ठति तस्यैव सर्व-कर्म-संन्यासः सिध्यति  
+कूट-स्थासङ्गचिद्-आत्मत्व-विज्ञानवतः सर्व-कर्म-संन्यास-संभवाद्बहुजन्मसु सात्विक-कर्मानुष्ठानेन सत्त्व-समाविष्टस्य मेधा-विनश्छिन्न-संशयस्य विदुषः  
+कुशलाकुशलादि-सर्व-कर्म-संन्यासस्य प्रतिपादितत्वाच् च ।  
+अत उपक्रान्तस्यैव कर्म-फल-त्यागिनः स्व-धर्मानुष्ठान-संभावित-चित्त–शुद्धि-द्वारा संप्राप्त-विज्ञानस्य  
+सर्व-कर्म-संन्यासित्व-प्रतिपादनं युक्तम् इति भाति ।  
+तथा प्रतिपादिते सत्य् अश्रद्धार्दुमेधाभ्यामीश्वरार्पण-बुद्ध्या ये तु कर्म न कुर्वन्ति  
+तेषां कल्पकोट्यापि चित्त-शुद्धिर् ज्ञानं मोक्षश् च न सिद्ध्यति ।  
+येत्व-कामनया श्रद्धा-भक्तिभ्याम् ईश्वर-प्रीतये वैदिकं कर्म कुर्वन्ति  
+तेषां सत्व-शुद्धिर् ज्ञानं नैष्कर्म्यं मोक्षश् च सिद्ध्यति ।  
+अतो मोक्ष-कर्मैर् विचक्षणैः सात्विक-त्यागनिष्ठया  
+स्व-धर्मो ऽनुष्ठातव्य इत्य् उपदेशः सेत्स्यति नान्यथेत्येव भाति ।  
+एवं तामसादि-त्यागवतामापाततो ऽकर्मिणाम् अपि कर्मित्वं  
+सात्विक-त्यागिनस्त्व-कर्मित्वं च प्रतिपाद्य  
+कर्मिणां कर्म-फलम् अकर्मिणां तद् अभावं च प्रतिपादयति—
 
-अनिष्टमिति । अनिष्टं पापकर्मफलं नाकत्वं तिर्यक्त्वं वा, पुण्यकर्मफलमिष्टं देवत्वं, मिश्रमुभयमिश्रफलं मनुष्यत्वं च ‘पुण्येन पुण्यलोकं नयति’ इत्यादिश्रुतिप्रसिद्धं त्रिविधं त्रिप्रकारकमपि कर्मफलमत्यागिनां कर्मतत्फलत्यागमकुर्वतां तामसादित्यागिनां प्रेत्य मरणादूर्ध्वं भवत्येव । वाचा त्यागेऽपि क्रियया कर्मणां त्यागाभावात्कृतानां कर्मणां फलावश्यंभावित्वाच्च त्रिविधं कर्मफलमत्यागिनां भवत्येव नतु संन्यासिनां, कर्मफलत्यागसंजातसत्वशुद्धिसंभावितात्मज्ञानेन संन्यस्ताकुशलादिसर्वकर्मणां यतीनां क्वचित्किंचिदपि संचितस्यागामिनो वान्यस्य वा पुण्यापुण्यलक्षणस्य कर्मणो ज्ञानाग्निदग्धस्वरूपस्य फलं न भवति । ‘सति कुड्ये चित्रकर्म’ इति न्यायेन स्वस्यैव सत्त्वाभावे फलदानासंभवादकर्मिणां विदुषां विदेहमुक्तिरेवेति सिद्धम् ।  
-ननु विदुषामपि संन्यासिनामकर्मित्वं न संभवति । ‘शिष्यादीनां तत्त्वोपदेशेन हितोपदेशेन वा पुण्यक्रियासंभवात्तथाहारादिषु क्वचिद्दुष्टान्नभक्षणेन वा संचारादिषु प्राणिपीडया वान्यथा वा पापक्रियासंभवाच्च तत्तत्क्रियाफलमिष्टानिष्टादिलक्षणं स्यादेवेति चेत्सत्यम् । महान्तो ब्रह्मविदो जीवन्मुक्ताः शिष्येभ्योऽन्येभ्यश्च वा साधुभ्यो ब्रह्मतत्त्वमुपदिशन्ति हितं च तेषां क्वचिदाहारादिषु दुष्टान्नसेवा च संभवति भ्रमप्रमादादिना क्वचित्प्राणिपीडा च । तथापि निरन्तरब्रह्मनिष्ठासंपन्नसम्यग्ज्ञानेन निष्कलं निष्क्रियं नित्यकूटस्थासङ्गचिद्रूपमेव परं ब्रह्माहमैइदमवेति स्वात्मना साक्षात्कृतवतां सदा तदात्मनैव तिष्ठतामधिष्ठानादिभ्यः क्रियाकर्तृकारकादिभ्यो भिन्नमेवात्मानमकर्त्तारमभोक्तारमाकाशवदक्रियं परिपूर्णमेव सर्वदा पश्यतां परमहंसपरिव्राजकानां स्वतोभिन्नैरेवाधिष्ठानादिभिः क्रियमाणपुण्यपापादिक्रियालेशसंबन्धासंभवात्तन्निमित्तकेष्टानिष्टफलं कल्पयितुं न शक्यते इति बोधयितुमादौ कर्मनिष्पत्तेः कारणान्याह—
+अनिष्टम् इति ।  
+अनिष्टं पाप-कर्म-फलं नाकत्वं तिर्यक्त्वं वा, पुण्य-कर्म-फलमिष्टं देवत्वं,  
+मिश्रम् उभय-मिश्र-फलं मनुष्यत्वं च ऽपुण्येन पुण्य-लोकं नयतिऽ इत्यादि-श्रुति-प्रसिद्धं त्रि-विधं त्रि-प्रकारकम् अपि कर्म-फलम् अत्यागिनां कर्म तत्-फल-त्यागमकुर्वतां  
+तामसादि-त्यागिनां प्रेत्य मरणाद् ऊर्ध्वं भवत्य् एव ।  
+वाचा त्यागे ऽपि क्रियया कर्मणां त्यागाभावात् कृतानां कर्मणां फलावश्यं-भावित्वाच् च त्रि-विधं कर्म-फलम्  
+अत्यागिनां भवत्य् एव न तु संन्यासिनां, कर्म-फल-त्याग-संजात-सत्व-शुद्धि-संभावितात्म-ज्ञानेन संन्यस्ताकुशलादि-सर्व-कर्मणां यतीनां क्वचित् किंचिद् अपि संचितस्यागामिनो वान्यस्य वा पुण्यापुण्य-लक्षणस्य कर्मणो ज्ञानाग्नि-दग्ध-स्वरूपस्य फलं न भवति ।  
+ऽसति कुड्ये चित्रकर्मऽ इति न्यायेन स्वस्यैव सत्त्वाभावे  
+फल-दानासंभवादकर्मिणां विदुषां विदेहमुक्तिर् एवेति सिद्धम् ।  
+ननु विदुषाम् अपि संन्यासिनामकर्मित्वं न संभवति ।  
+ऽशिष्यादीनां तत्त्वोपदेशेन हितोपदेशेन वा पुण्य-क्रिया-संभवात्तथाहारादिषु  
+क्वचिद्दुष्टान्न-भक्षणेन वा संचारादिषु  
+प्राणिपीडया वान्यथा वा पाप-क्रिया-संभवाच् च तत् तत्-क्रिया-फलम्  
+इष्टानिष्टादि-लक्षणं स्याद् एवेति चेत् सत्यम् ।  
+महान्तो ब्रह्म-विदो जीवन्-मुक्ताः शिष्येभ्यो ऽन्येभ्यश् च वा साधुभ्यो  
+ब्रह्म-तत्त्वम् उपदिशन्ति हितं च तेषां क्वचिदाहारादिषु दुष्टान्न सेवा च संभवति भ्रम-प्रमादादिना क्वचित् प्राणि-पीडा च ।  
+तथापि निरन्तर-ब्रह्म-निष्ठासंपन्न-सम्यग्-ज्ञानेन निष्कलं निष्क्रियं  
+नित्य-कूट-स्थासङ्गचिद्-रूपम् एव परं ब्रह्माहमैइदमवेति  
+स्वात्मना साक्षात्-कृतवतां सदा तद् आत्मनैव तिष्ठताम् अधिष्ठानादिभ्यः क्रिया-कर्तृकारकादिभ्यो भिन्नमेवात्मानमकर्त्तारमभोक्तारमाकाशवदक्रियं परिपूर्णम् एव  
+सर्वदा पश्यतां परमहंस-परिव्राजकानां स्वतोभिन्नैरेवाधिष्ठानादिभिः क्रियमाण-पुण्य-पापादि-क्रिया-लेश-संबन्धासंभवात्  
+तन्-निमित्तकेष्टानिष्ट-फलं कल्पयितुं न शक्यते  
+इति बोधयितुम् आदौ कर्म-निष्पत्तेः कारणान्याह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अनिष्टमिति । अत्यागिनामज्ञानां कर्मिणां प्रेत्य शरीरपातादूर्ध्वमनिष्टं तिर्यगादिलक्षणं नरकमिष्टं देवादिलक्षणम् इष्टानिष्टमिश्रं मानुषलक्षणं चेति बाह्यानेककारकव्यापाराधीनधर्माधर्मलक्षणस्य कर्मणः स्वप्नमायागन्धर्वनगरवत्फल्गुतया लयं गच्छतीति त्रिविधं फलं भवति । कर्मफलत्यागिनां चित्तशुद्धिद्वारा मोक्षहेतुज्ञानं भवति । परमार्थसंन्यासिनां तु परमहंसपरिव्राजकानां कर्मफलप्रवृत्तिः तन्निवृत्तिर्वा न क्वचिदपि संभवतीत्यर्थः ।  
-कर्म कुर्वतः कर्मफलं कथं न भवेदित्यपेक्षायां तत्फलसङ्गाभावात् तल्लेपो नास्तीत्याह—पञ्चैतानीति पञ्चभिः ।
+अनिष्टम् इति ।  
+अत्यागिनाम् अज्ञानां कर्मिणां प्रेत्य  
+शरीर-पाताद् ऊर्ध्वम् अनिष्टं तिर्यगादि-लक्षणं नरकमिष्टं देवादि-लक्षणम् इष्टानिष्ट-मिश्रं मानुष-लक्षणं चेति  
+बाह्यानेक-कारक-व्यापाराधीन-धर्माधर्म-लक्षणस्य कर्मणः स्वप्नमाया-गन्धर्व-नगरवत् फल्गुतया लयं गच्छतीति त्रिविधं फलं भवति ।  
+कर्म-फल-त्यागिनां चित्त-शुद्धि-द्वारा मोक्ष-हेतु-ज्ञानं भवति ।  
+परमार्थ-संन्यासिनां तु परम-हंस-परिव्राजकानां कर्म-फल-प्रवृत्तिः  
+तन्-निवृत्तिर् वा न क्वचिद् अपि संभवतीत्यर्थः ।  
+कर्म कुर्वतः कर्म-फलं कथं न भवेदित्यपेक्षायां  
+तत्फल-सङ्गाभावात् तल्लेपो नास्तीत्याह—पञ्चैतानीति पञ्चभिः ।
+</details>
 </details>
 </details>
 
@@ -1218,3 +2114,21 @@ The threefold fruit of action, agreeable, disagreeable, and mixed, accrues after
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P194]] SLOKAM 12  
+अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम्।  
+भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित्॥  
+anishTam ishTam miSram ca trividham karmaNa: phalam ।  
+bhavati atyAginAm pretya na tu sannyAsinAm kvacit ॥  
+Meaning:  
+
+The three kinds of results of karma are namely unpleasant, pleasant and mixed accrue after their death only to those who are not tyAgis but never to the renounced souls.
+
+Comments: The meaning of the above is that the fruits of karma adhere only to those who perform them with desire and attachment and not to those who have renounced the fruit and act without attachment.
+
+But what happens to the result of the karmAs of the renounced souls who realize Brahman and are not born again? Al the results of their good karmAs are spread out in the world and shared by the good souls.
+
+Then KrshNa analyses the work, karma itself to enable Arjuna to understand the effect of karma on sannyAsa. Though the terms tyAga and sannyAsa are used to denote j~nAna mArga and karma mArga respectively, as KrshNa himself has said in chapter 5, sloka 4, sAnkhyayogau prthak bAlA: pravadanti na paNDitA:, which means that only the ignorant speak of the sAnkhya and karma yoga as being distinct from each other and not the wise. One who follows either of these properly gets the result of both. Hence KrshNa is now describing the cause of karma and its fruits.
+</details>

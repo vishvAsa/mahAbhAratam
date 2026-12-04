@@ -16,9 +16,17 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः।  
 आचरत्यात्मनः श्रेयस्ततो याति परां गतिम्॥16.22॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः।  
+आचरत्यात्मनः श्रेयस्ततो याति परां गतिम्॥16.22॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,214 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥16.22॥**एतैः** कामक्रोधलोभैः **तमोद्वारैः** मद्विपरीतज्ञानहेतुभिः **विमुक्तः नर आत्मनः श्रेय आचरति।** लब्धमद्विषयज्ञानो मदानुकूल्ये प्रवर्तते **ततो** माम् एव **परां गतिं याति। शास्त्रानादरो ऽस्य नरकस्य प्रधानहेतुर् इत्य् आह --**
+॥16.22॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥16.22॥ त्याज्यस्य दोषोक्त्या त्यागो विहितः; त्यागस्यैवेदानीं फल-प्रवाह उच्यत **एतैर्** इति श्लोकेन।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**एतैः** काम-क्रोध-लोभैस् **तमो-द्वारैर्** मद्-विपरीत-ज्ञान-हेतुभिर् **विमुक्तो नर आत्मनः श्रेय आचरति** -- लब्ध-मद्-विषय-ज्ञानो मद्-आनुकूल्ये प्रवर्तते।
 
-॥16.22॥ त्याज्यस्य दोषोक्त्या त्यागो विहितः त्यागस्यैवेदानीं फलप्रवाह उच्यतेएतैः इति श्लोकेन। मद्विपरीतज्ञानहेतुभिरिति तमःफलोक्तिः तमश्शब्दो वाऽत्र तत्पर्यन्तलक्षकः तमोद्वारैर्विमुक्तत्वात्तमसाऽपि विमुच्यते श्रेयश्चरणं च तत्त्वज्ञानपूर्वकमित्यभिप्रायेणाऽऽहलब्धमद्विषयज्ञान इति। श्रेय आचरतीत्यनेन प्रागुक्तभगवत्प्रद्वेषादिनिवृत्तिर्विवक्षिता। श्रेयः प्रशस्तं तच्च सङ्ग्रहाद्भगवदानुकूल्यं; तदनुप्रवेशात्सर्वस्य शास्त्रीयस्येत्यभिप्रायेणाऽऽहमदानुकूल्य इति। ततः श्रेयश्चरणादेव हेतोरित्यर्थः। मामप्राप्यैव \[16।24\] इत्यादिपरामर्शादिह परगतिशब्दनिर्दिष्टः प्राप्यपर्यवसानभूमिः परमपुरुष इत्याह -- मामेव परां गतिमिति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-16.22 One who has been 'released from these three' - from desire, wrath and greed which constitute the gates of darkness causing erroneous knowledge of Myself -, he works for the good of the self. Gaining knowledge of Myself, he endevaours to be inclined towards Me. From there, he attains the supreme goal, which is Myself. Sri Krsna now teaches that the main cause of this Kind of degeneration is lack of reverence for the Sastras:
+One who has been 'released from these three' - from desire, wrath and greed which constitute the gates of darkness causing erroneous knowledge of Myself -, he works for the good of the self. Gaining knowledge of Myself, he endevaours to be inclined towards Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**मद्-विपरीत-ज्ञान-हेतुभिर्** इति तमः-फलोक्तिः;  
+तमश्-शब्दो वाऽत्र तत्-पर्यन्त-लक्षकः -- तमो-द्वारैर् विमुक्तत्वात् तमसा ऽपि विमुच्यते।  
+श्रेयश्-चरणं च तत्त्व-ज्ञान-पूर्वकम् इत्य् अभिप्रायेणाऽऽह -- **लब्ध-मद्-विषय-ज्ञान** इति।  
+श्रेय आचरतीत्य् अनेन प्राग्-उक्त-भगवत्-प्रद्वेषादि-निवृत्तिर् विवक्षिता।  
+श्रेयः प्रशस्तं; तच् च सङ्ग्रहाद् भगवद्-आनुकूल्यं, तद्-अनुप्रवेशात् सर्वस्य शास्त्रीयस्येत्य् अभिप्रायेणाऽऽह -- **मद्-आनुकूल्य** इति।
+</details>
+</details>
+
+**ततो** माम् एव **परां गतिं याति**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+From there, he attains the supreme goal, which is Myself.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**ततः** श्रेयश्-चरणाद् एव हेतोर् इत्य् अर्थः।
+
+> माम् अप्राप्यैव [16।20]
+
+इत्यादि-परामर्शाद् इह पर-गति-शब्द-निर्दिष्टः प्राप्य-पर्यवसान-भूमिः परम-पुरुष इत्याह -- **माम् एव परां गतिम्** इति।
+</details>
+</details>
+
+शास्त्रानादरो ऽस्य नरकस्य प्रधान-हेतुर् इत्य् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna now teaches that the main cause of this Kind of degeneration is lack of reverence for the Sastras:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'The man, Kaunteya! who, from these triple dark portals, is rescued, works for souls' good; thence to the Highest End doth he wend.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P45]] Sloka 16.22 16.22
+
+एतैर्विमुक्तः  
+एतैर्विमुक्तः कौन्तेय  
+कौन्तेय  
+कौन्तेय तमोद्वारैस्त्रिभिर्नरः  
+तमोद्वारैस्त्रिभिर्नरः  
+तमोद्वारैस्त्रिभिर्नरः ।  
+आचरत्यात्मनः  
+आचरत्यात्मनः श्रेयस्ततो  
+श्रेयस्ततो  
+श्रेयस्ततो याति  
+याति  
+याति परां  
+परां  
+परां गतिम्  
+गतिम्  
+गतिम् ।।।।।।।। 22 ॥  
+22 ॥  
+कौन्तेय Hey Arjuna, एतै: तमोद्वारै: from these gateways to darkness of knowledge त्रिभि: विमुक्त:  
+which are kaama, krodha and lobha, one who is liberated नर: such a person आत्मन: श्रेय: आचरति  
+does what is good to him. तत: Then परां गति याति he attains the supreme.  
+एतैः  
+एतैः - कामक्रोधलो  
+कामक्रोधलो  
+कामक्रोधलोभैः  
+भैः  
+भैः तमोद्वारैः  
+तमोद्वारैः  
+तमोद्वारैः - मद्विपरीतज्ञानहेतुभिः  
+मद्विपरीतज्ञानहेतुभिः  
+मद्विपरीतज्ञानहेतुभिः विमुक्तः  
+विमुक्तः  
+विमुक्तः नर  
+नर  
+नर आत्मनः  
+आत्मनः  
+आत्मनः श्रेय  
+श्रेय  
+श्रेय आचरति  
+आचरति  
+आचरति - लब्धमद्विषयज्ञानो  
+लब्धमद्विषयज्ञानो  
+मदानुकूल्ये  
+मदानुकूल्ये प्रयतते  
+यतते  
+यतते, , , , ततो  
+ततो  
+ततो माम्  
+माम्  
+माम् एव  
+एव  
+एव परां  
+परां  
+परां गति  
+गति  
+गति याति  
+याति  
+याति ।  
+एतैः  
+एतैः - कामक्रोधलोभैः  
+कामक्रोधलोभैः  
+कामक्रोधलोभैः तमोद्वारैः  
+तमोद्वारैः  
+तमोद्वारैः – By these, means the doorways to ignorance namely kaama, krodha  
+
+By these, means the doorways to ignorance namely kaama, krodha and lobha,
+
+मद्विपरी  
+मद्विपरीतज्ञानहेतुभिः  
+तज्ञानहेतुभिः  
+तज्ञानहेतुभिः विमुक्तः  
+विमुक्तः  
+विमुक्तः नर  
+नर  
+नर – one who is fully liberated from these causes of wrong knowledge  
+
+one who is fully liberated from these causes of wrong knowledge about ME,
+
+आत्मनः  
+आत्मनः श्रेय  
+श्रेय  
+श्रेय आचरति  
+आचरति  
+आचरति – endeavours  
+
+endeavours endeavours to do what is good for himself.
+
+to do what is good for himself.
+
+Page 45 of 52
+
+[[P46]] लब्धमद्विषयज्ञानो  
+लब्धमद्विषयज्ञानो मदानुकूल्ये  
+मदानुकूल्ये  
+मदानुकूल्ये प्रयतते  
+प्रयतते  
+प्रयतते, , , , - that means having attained knowledge of my natur  
+
+that means having attained knowledge of my natur that means having attained knowledge of my nature, he e, he endeavours to do everything favourable to ME.
+
+ततो  
+ततो माम्  
+माम्  
+माम् एव  
+एव  
+एव परां  
+परां  
+परां गति  
+गति  
+गति याति  
+याति  
+याति – then he will attain the ultimate goal, that is he will attain ME only.  
+
+then he will attain the ultimate goal, that is he will attain ME only. Bhagavan showed the defects in those which need to be renounced and ordained Arjuna to renounce them. Now HE is teaching the benefits of such tyaaga. One who is liberated from the gateways of tamas, also gets liberated from tamas.
+
+Tamodvaara – that causes vipareeta jnaana is tamas – satvaat sanjaayate jnaanam, tamastu ajnaanajam viddhi – due to tamas one thinks satya as asatya, dharma as adharma etc.
+
+लब्धमद्विषयज्ञानो – aacharane of shreyas is only after acquiring the knowledge of Bhagavan is the  
+
+meaning.
+
+श्रेय: आचरति – Here meaning of shreyas is भगवदानुकूल्य – that includes giving up भगवद् द्वेष etc. that  
+
+were told earlier.
+
+Shreyas – preyas – kathopanishat श्रेयश्च  
+प्रेयश्च  
+मनुष्यमेत: श्रेय आददानस्य साधुभवति – shreyas – that  
+
+which leads to realization of bhagavad jnaana. Preyas is pleasure principle. They both come and stand in front of man and beg him to take them – one should chose shreyas and not preyas.
+
+One who leaves kaama, krodha, lobha – attains shreyas and then attains paramatman. Prakrutim yaanti bhutani nigrahah kim karishyati – prakruti – sense objects pull one strongly. One should control oneself and help oneself. Indriyas are powerful – tayorna vashamaagaccet. Bhagavan does not push one into wrong path – chetana goes by himself – bhagavan has given mind, power to act, shastra, acharyas etc and helps one to move in the right path and gives him the freedom to think and act – if one goes in wrong way it is one’s own decision – to move to right path one should resolve firmly and follow shastra.
+
+परां गतिम् – The goal to be attained culminates in attainment of Bhagavan. Hence bhashya is  
+मामेव परमां गतिम्. Shruti says – सोऽध्वन: पारमाप्नोति तद्विष्णो: परमं पदम् – it is the end of the road which  
+
+Page 46 of 52
+
+[[P47]] is Vishnu’s Supreme Abode or parama pada. End of road means संसाराध्वपारभूतम् - end of the  
+
+road of samsara.
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +250,18 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥16.22॥ --,**एतैः विमुक्तः कौन्तेय तमोद्वारैः** तमसः नरकस्य दुःख-मोहात्मकस्य द्वाराणि कामादयः  
+तैः; एतैः **त्रिभिः** विमुक्तः **नरः आचरति** अनुतिष्ठति।  
+किम् **आत्मनः श्रेयः।** यत् प्रतिबद्धः पूर्वं न आचचार; तद् अपगमात् आचरति।  
+**ततः** तदाचरणात् **याति परां गतिं** मोक्षम् अपि इति॥  
+सर्वस्य एतस्य आसुरी-संपत्परिवर्जनस्य श्रेयआचरणस्य च शास्त्रं कारणम्।  
+शास्त्र-प्रमाणात् उभयं शक्यं कर्तुम्; न अन्यथा।  
+अतः --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥16.22॥ --,**एतैः विमुक्तः कौन्तेय तमोद्वारैः** तमसः नरकस्य दुःखमोहात्मकस्य द्वाराणि कामादयः तैः; एतैः **त्रिभिः** विमुक्तः **नरः आचरति** अनुतिष्ठति। किम् **आत्मनः श्रेयः।** यत्प्रतिबद्धः पूर्वं न आचचार; तदपगमात् आचरति। **ततः** तदाचरणात् **याति परां गतिं** मोक्षमपि इति॥ सर्वस्य एतस्य आसुरीसंपत्परिवर्जनस्य श्रेयआचरणस्य च शास्त्रं कारणम्। शास्त्रप्रमाणात् उभयं शक्यं कर्तुम्; न अन्यथा। अतः --,
@@ -85,44 +295,59 @@ not otherwise. Hence,
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.22॥ न केवलं श्रेयः समाचरन्नासुरीं च संपदं वर्जयन्मोक्षमेव
-सम्यग्धीद्वारा लभते किंतु लौकिकमपि सुखमित्यपेरर्थः।
+॥16.22॥ न केवलं श्रेयः समाचरन्नासुरीं च संपदं वर्जयन्मोक्षम् एव
+सम्यग्धीद्वारा लभते किंतु लौकिकम् अपि सुखमित्य् अपेरर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥16.22॥ कामादित्रयत्यागे किं स्यादत आह -- **एतैरिति।** तमोद्वारैः तमसो
-नरकस्य दुःखमोहात्मकस्य द्वारभूतैर्विमुक्तः सन्। आत्मनः श्रेयः कल्याणं
-भगवदाराधनादिकमाचरति। ततः परां गतिं मोक्षं याति तस्मात्कामादित्रयं
-त्यजेदिति।
+॥16.22॥ कामादि-त्रय-त्यागे किं स्याद् अत आह -- **एतैर् इति।** तमोद्वारैः तमसो
+नरकस्य दुःखमोहात्मकस्य द्वार-भूतैर् विमुक्तः सन्।  
+आत्मनः श्रेयः कल्याणं
+भगवद्-आराधनादिकमाचरति।  
+ततः परां गतिं मोक्षं याति तस्मात् कामादि-त्रयं
+त्यजेद् इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥16.22॥ एतैर्विमुक्तो लौकिकसुखोपभोगपूर्विकां परां गतिं यातीत्याह। एतैः
-कामादिभिस्त्रिभिस्तमसो नरकस्य दुःखमोहात्मकस्य द्वारैः श्रेयःप्रवृत्ति
-प्रतिबन्धकैर्विमुक्तो नर आत्मनः श्रेयः साधनं मदाराधनादिकं
-आचरत्यनुतिष्ठति। ततस्तदाचरणात् लौकिकसुखं भुक्त्वा परा गतिं मोक्षमपि याति
-गच्छति। यः कामादिभिर्विमुक्तः स एव नरः सार्थकनरजन्मा च इतरे पशवो
-निरर्थकनरजन्मानश्चेति सूचयितुं नर इत्युक्तम्। त्वं तु
-कामादिविनिर्मुक्तायाः कुन्त्याः पुत्रत्वाक्तैर्विमुक्तः सन लौकिकं सुखं
-भुक्त्वा परां गतिं गन्तुं योग्योऽसीते द्योतयन्नाह कौन्तेयेति।
+॥16.22॥ एतैर्विमुक्तो लौकिक-सुखोपभोगपूर्विकां परां गतिं यातीत्याह।  
+एतैः
+कामादिभिस्त्रिभिस्तमसो नरकस्य दुःखमोहात्मकस्य द्वारैः श्रेयः-प्रवृत्ति
+प्रतिबन्धकैर् विमुक्तो नर आत्मनः श्रेयः साधनं मदाराधनादिकं
+आचरत्य् अनुतिष्ठति।  
+ततस् तद् आचरणात् लौकिक-सुखं भुक्त्वा परा गतिं मोक्षम् अपि याति
+गच्छति।  
+यः कामादिभिर् विमुक्तः स एव नरः सार्थकनर-जन्मा च इतरे पशवो
+निरर्थक-नर-जन्मानश्चेति सूचयितुं नर इत्य् उक्तम्।  
+त्वं तु
+कामादि-विनिर्मुक्तायाः कुन्त्याः पुत्रत्वाक्तैर् विमुक्तः सन लौकिकं सुखं
+भुक्त्वा परां गतिं गन्तुं योग्यो ऽसीते द्योतयन्नाह कौन्तेयेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.22॥ एतत्त्रयं त्यजतः किं स्यादिति तत्राह -- एतैरिति। एतैः
-कामक्रोधलोभैस्त्रिभिस्तमोद्वारैर्नरकसाधनैर्विमुक्तो विरहितः पुरुष
-आचरत्यात्मनः श्रेयो यद्धितं वेदबोधितं हे कौन्तेय; पूर्वं हि
-कामादिप्रतिबद्धः श्रेयो नाचरति येन पुरुषार्थः सिध्येत् अश्रेयश्चाचरति
-येन निरयपातः स्यात्; अधुना तत्प्रतिबन्धरहितः सन्नश्रेयो नाचरति
-श्रेयश्चाचरति तत ऐहिकं सुखमनुभूय सम्यग्धीद्वारा याति परां गतिं मोक्षम्।
+॥16.22॥ एतत् त्रयं त्यजतः किं स्याद् इति तत्राह -- एतैर् इति।  
+एतैः
+काम-क्रोधलोभैस्त्रिभिस् तमोद्वारैर् नरक-साधनैर् विमुक्तो विरहितः पुरुष
+आचरत्य्-आत्मनः श्रेयो यद् धितं वेद-बोधितं हे कौन्तेय; पूर्वं हि
+कामादि-प्रतिबद्धः श्रेयो नाचरति येन पुरुषार्थः सिध्येत् अश्रेयश् चाचरति
+येन निरय-पातः स्यात्; अधुना तत् प्रतिबन्ध-रहितः सन्नश्रेयो नाचरति
+श्रेयश् चाचरति तत ऐहिकं सुखम् अनुभूय सम्यग्धीद्वारा याति परां गतिं मोक्षम्।
 </details>
-
 
 <details><summary>रामरायः - २२</summary>
 
-एतैरिति। नरः तमोद्वारैरेतैस्त्रिभिर्विमुक्तःसन्नात्मनः श्रेयः आचरति, ततः परां गतिं याति। यत्प्रतिबद्धः यैः कामादिभिः प्रति- बद्धः। तत् श्रेयः। तदपगमात् कामादिप्रतिबन्धापगमात्। आचरति श्रेय इति शेषः। तत इत्यस्यार्थमाह—तदाचरणादिति। श्रेयोऽनुष्ठानादित्यर्थः। परामुत्तमां गतिं देवत्वादिकं याति, मोक्षं च यातीत्याह— मोक्षमपीति। श्रेयोऽनुष्ठानस्य ज्ञानप्राप्तिद्वारा मोक्षस्यापि हेतुत्वादिति भावः॥२२॥
+एतैर् इति।  
+नरः तमो-द्वारैरेतैस्त्रिभिर् विमुक्तः-सन्नात्मनः श्रेयः आचरति, ततः परां गतिं याति।  
+यत् प्रतिबद्धः यैः कामादिभिः प्रति- बद्धः।  
+तत् श्रेयः।  
+तद् अपगमात् कामादि-प्रतिबन्धापगमात्।  
+आचरति श्रेय इति शेषः।  
+तत इत्यस्यार्थमाह—तदाचरणादिति।  
+श्रेयो ऽनुष्ठानादित्यर्थः।  
+परामुत्तमां गतिं देवत्वादिकं याति, मोक्षं च यातीत्याह— मोक्षम् अपीति।  
+श्रेयो ऽनुष्ठानस्य ज्ञान-प्राप्ति-द्वारा मोक्षस्यापि हेतुत्वाद् इति भावः॥२२॥
 
 [[८२१]]
 </details>
@@ -134,14 +359,27 @@ A man who is released from these, the three gates to darkness, O son of Kuntî, 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-एतैरिति । नरो मुमुक्षुरधिकारी ब्राह्मणादिर्विद्वान् तमोद्वारैः तमसो नरकस्य द्वारैर्द्वारभूतैस्त्रिभिरेतैः कामक्रोधलोभैर्विमुक्तो विशिष्य निर्मुक्तः सन्नात्मनः स्वस्य श्रेयःसाधनत्वं स्वाधिकारानुरूपं स्वाश्रमोचितं धर्मं वैदिकं वा श्रवणादिकं वा यदाचरति सम्यगनुतिष्ठति ततस्तेनैवानुष्ठानेन चित्तशुद्धिद्वारा समुत्पन्नात्मज्ञानेन परां गतिं विदेहमुक्तिं याति गच्छतीत्यर्थः ।  
-एवं दम्भदर्पातिमानाद्यासुरसंपत्तिमतां वेदशास्त्रविधिमुल्लङ्घय तदुक्तधर्माधर्मानुदयस्य तत्फलप्रदातारं चापीश्वरमनादृत्य यथेष्टं कामोपभोगेषु परस्वहरणादौ च प्रवृत्तानां पापिष्ठानां पुनरारोहवर्जितमधःपतनं प्रतिपाद्य स्वाज्ञानुल्लङ्घनाय पुनरपि य एवमेव प्रवर्तते सोप्यधोलोकमेव गच्छति न मुक्तिवार्तां स्वप्नेऽपि विन्दतीत्युक्तमेवार्थं द्रढयति-
+एतैर् इति ।  
+नरो मुमुक्षुर् अधिकारी ब्राह्मणादिर् विद्वान् तमोद्वारैः तमसो नरकस्य द्वारैर् द्वारभूतैस्त्रिभिर् एतैः  
+काम-क्रोध-लोभैर् विमुक्तो विशिष्य निर्मुक्तः सन्नात्मनः स्वस्य श्रेयः-साधनत्वं  
+स्वाधिकारानुरूपं स्वाश्रमोचितं धर्मं वैदिकं वा श्रवणादिकं वा यदाचरति सम्यग्-अनुतिष्ठति  
+ततस्तेनैवानुष्ठानेन चित्त-शुद्धि-द्वारा समुत्पन्नात्म-ज्ञानेन परां गतिं विदेहमुक्तिं याति गच्छतीत्यर्थः ।  
+एवं दम्भ-दर्पातिमानाद्यासुर-संपत्तिमतां वेद-शास्त्रविधिमुल्लङ्घय  
+तद् उक्त-धर्माधर्मानुदयस्य तत्-फल-प्रदातारं चापीश्वरमनादृत्य  
+यथेष्टं कामोपभोगेषु परस्व-हरणादौ च प्रवृत्तानां पापिष्ठानां पुनर् आरोह-वर्जितम् अधः-पतनं प्रतिपाद्य  
+स्वाज्ञानुल्लङ्घनाय पुनर् अपि य एवम् एव प्रवर्तते  
+सोप्यधोलोकम् एव गच्छति न मुक्ति-वार्तां स्वप्ने ऽपि विन्दतीत्युक्तमेवार्थं द्रढयति-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-एतैरिति । हे कौन्तेय ! तमसो नरकस्य नीचयोनिप्राप्तेरपि द्वारभूतैरेतैः त्रिभिः कामादिभिः विमुक्तः, तेन नरकानर्हत्वात् नरः स्वात्मनः श्रेयःसाधनं निष्कामकर्मतपोयोगभगवद्भक्त्यादिकमाचरति, ततस्तदनुष्ठानप्रभवप्रत्यगभिन्नब्रह्मज्ञानेन स्वाविद्यातत्कार्यलक्षणासुरीसंपदः परां गतिं मुक्तिं याति प्राप्नोति ।  
-सर्वासुरसंपत्त्यागहेतुनिःश्रेयससाधनाचरणस्य शास्त्रमूलकत्वात् तदेव प्रमाणम्, तद्व्यतिरेकेण कामकारेण वर्तमानस्य पूर्वविपरीतफलमाह-
+एतैर् इति ।  
+हे कौन्तेय ! तमसो नरकस्य नीच-योनि-प्राप्तेर् अपि  
+द्वार-भूतैर् एतैः त्रिभिः कामादिभिः विमुक्तः,  
+तेन नरकानर्हत्वात् नरः स्वात्मनः श्रेयः-साधनं निष्काम-कर्म-तपो-योग-भगवद्-भक्त्यादिकमाचरति,  
+ततस् तद् अनुष्ठान-प्रभव-प्रत्यग्-अभिन्न-ब्रह्म-ज्ञानेन स्वाविद्यातत्-कार्य-लक्षणासुरी-संपदः परां गतिं मुक्तिं याति प्राप्नोति ।  
+सर्वासुर् असंपत्त्याग-हेतु-निःश्रेयस-साधनाचरणस्य शास्त्र-मूलकत्वात् तद् एव प्रमाणम्, तद् व्यतिरेकेण काम-कारेण वर्तमानस्य पूर्वविपरीतफलमाह-
+</details>
 </details>
 </details>
 
@@ -362,3 +600,15 @@ Released from these three ways to darkness, O son of Kuntî! a man works out his
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P142]] SLOKAM 22  
+एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः।  
+आचरत्यात्मनः श्रेयस्ततो याति परां गतिम्॥  
+etai: vimukta: kaunteya: tribhi: nara: ।  
+Acarati Atmana: Sreya: tata: yAti parAm gatim ॥  
+Meaning:  
+
+Oh son of Kunti! Freed from these three which lead to darkness of ignorance and evil, one follows the path of glory and attains the Supreme state. Comments: How to get freed from these gateways to darkness? Only refuge is the SAstrAs because, ...
+</details>

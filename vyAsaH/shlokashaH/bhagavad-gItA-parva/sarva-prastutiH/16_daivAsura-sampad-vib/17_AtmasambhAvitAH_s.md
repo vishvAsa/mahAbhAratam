@@ -16,9 +16,11 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः।  
 यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम्॥16.17॥
+</details>
 </details>
 
 </div>
@@ -26,27 +28,343 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥16.17॥**आत्मसम्भाविताः** आत्मना एव सम्भाविता आत्मना एव आत्मानं सम्भावयन्ति इत्यर्थः। **स्तब्धाः** परिपूर्णं मन्यमाना न किञ्चित्कुर्वाणाः; कथम् **धनमानमदान्विताः** -- धनेन विद्याभिजनाभिमानेन च जनितमदान्विताः **नामयज्ञैः** नामप्रयोजनैर् यष्टा इति नाममात्रप्रयोजनैर् यज्ञैः **यजन्ते;** तद् अपि **दम्भेन** हेतुना यष्टृत्वख्यापनाय; **अविधिपूर्वकम्** अयथाचोदनं यजन्ते। ते च ईदृग्भूता यजन्ते इत्याह --
-</details>
+॥16.17॥ **आत्मसम्भाविताः** आत्मनैव सम्भाविताः -- आत्मनैवात्मानं सम्भावयन्तीत्य् अर्थः।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥16.17॥ आत्मसम्भाविताः इत्यत्र परसम्भावनाप्रसङ्गरहिततयाअब्भक्षः इतिवदवधारणगर्भतामाह -- आत्मनैव सम्भाविता इति। आत्मप्रशंसादिरूपदोषव्यक्त्यर्थमाहआत्मनैवात्मानमिति। परैः सम्भाविता अपि हि सन्तो लज्जन्ते। स्तब्धताहेतुः -- परिपूर्णं मन्यमाना इति। न किञ्चित्कुर्वाणा इति तुशब्दार्थः। किञ्चित् गुरुवन्दनादिकमपीत्यर्थः। धनादिदृष्टसम्पत्तिमदेन अदृष्टवैकल्यतिरस्कार इति वक्तुं पारलौकिकाप्रवृत्तिहेतुं शङ्कते -- कथमिति। विद्यामदो धनमदस्तृतीयोऽभिजनो मदः \[म.भा.5।34।44\] इति सन्नियोगशिष्टत्वाद्धनस्यात्रोक्तेश्च तत्समभिव्याहृतो मदहेतुर्मानो विद्याभिजननिबन्धन इत्याहविद्याभिजनाभिमानेन चेति। नामसम्बन्धिनो यज्ञा नामयज्ञाः सम्बन्धश्चात्र धर्मादिप्रयोजनाभिसन्धिव्युदासाय फलफलिभावेनेत्यभिप्रायेणाऽऽहनामप्रयोजनैरिति। कीर्त्यादिष्वपि नामशब्दप्रयोगात्तदभिसन्धेश्चदम्भेन इत्यादिना सिद्धेः सञ्ज्ञायां प्रसिद्धिप्रकर्षादपहासार्थत्वौचित्याच्चयष्टेति नाममात्रप्रयोजनैरित्युक्तम्। अत एवयज्ञसमाख्यामात्रं न तु वस्तुतोऽसौ यज्ञः इति व्याख्याऽपि मन्दा प्रदर्शिता अविधिपूर्वकत्वोक्त्यैव तदर्थसिद्धेश्च। दम्भेन हेतुनेत्यभिसन्धिविषयस्य हेतुत्वोक्तिः। यष्ट्टत्वख्यापनायेति तु विषयतः प्रयोजनतश्च तद्विवरणम्। विधिरत्र विधायकं वाक्यम्। तदुक्तप्रकारपरित्यागोऽत्राविधिपूर्वकत्वमित्याह
--- अयथाचोदनमिति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-16.17 They are held in 'high esteem by themselves'; the meaning is they are full of the sense of self-esteem. They feel self-sufficient, viz., regarding themselves as perfect, they do nothing. How; They are
-'possessed of the intoxication of wealth and pride,' viz., they are intoxicated by wealth and pride of wealth, learning and descent. They perform sacrifices in name only,' viz., they perform sacrifices for the fame of it, the purpose being gaining fame as the performers of sacrifice. These are performed for ostentation acutated with the motive of becoming famous as the performers of sacrifices and not in accordance with the proper rulesof the Sastras, viz., without regard to any
-;ndment. Sri Krsna says that they perform sacrifices in the following manner:
+They are held in 'high esteem by themselves'; the meaning is they are full of the sense of self-esteem.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥16.17॥ **आत्मसम्भाविता** इत्य् अत्र पर-सम्भावना-प्रसङ्ग-रहिततया "अब्भक्ष" इति-वद् अवधारण-गर्भताम् आह -- **आत्मनैव सम्भाविता** इति।  
+आत्म-प्रशंसादि-रूप-दोष-व्यक्त्य्-अर्थम् आह -- **आत्मनैवात्मानम्** इति।  
+परैः सम्भाविता अपि हि सन्तो लज्जन्ते।
+</details>
+</details>
+
+**स्तब्धाः** परिपूर्णं मन्यमाना न किञ्चित् कुर्वाणाः;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They feel self-sufficient, viz., regarding themselves as perfect, they do nothing.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+स्तब्धता-हेतुः -- **परिपूर्णं मन्यमाना** इति।  
+**न किञ्चित् कुर्वाणा** इति तु-शब्दार्थः।  
+किञ्चिद् गुरु-वन्दनादिकम् अपीत्य् अर्थः।
+</details>
+</details>
+
+कथम्? **धन-मान-मदान्विताः** -- धनेन विद्याभिजनाभिमानेन च जनित-मदान्विताः
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+How; They are 'possessed of the intoxication of wealth and pride,' viz., they are intoxicated by wealth and pride of wealth, learning and descent.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+धनादि-दृष्ट-सम्पत्ति-मदेनादृष्ट-वैकल्य-तिरस्कार इति वक्तुं पारलौकिकाप्रवृत्ति-हेतुं शङ्कते -- **कथम्** इति।
+
+> विद्या-मदो धन-मदस् तृतीयो ऽभिजनो मदः [म.भा.5।34।44]
+
+इति सन्नियोग-शिष्टत्वाद् धनस्यात्रोक्तेश् च  
+तत्-समभिव्याहृतो मद-हेतुर् मानो विद्याभिजन-निबन्धन इत्य् आह -- **विद्याभिजनाभिमानेन चेति**।
+</details>
+</details>
+
+**नाम-यज्ञैर्** नाम-प्रयोजनैर् "यष्टा" इति नाम-मात्र-प्रयोजनैर् यज्ञैर् **यजन्ते;**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They perform sacrifices in name only,' viz., they perform sacrifices for the fame of it, the purpose being gaining fame as the performers of sacrifice.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+नाम-सम्बन्धिनो यज्ञा नाम-यज्ञाः;  
+सम्बन्धश् चात्र धर्मादि-प्रयोजनाभिसन्धि-व्युदासाय फल-फलि-भावेनेत्य् अभिप्रायेणाऽऽह -- **नाम-प्रयोजनैर्** इति।  
+कीर्त्यादिष्व् अपि नाम-शब्द-प्रयोगात् तद्-अभिसन्धेश् च "दम्भेन" इत्यादिना सिद्धेः  
+सञ्ज्ञायां प्रसिद्धि-प्रकर्षाद् अपहासार्थत्वौचित्याच् च **यष्टेति नाम-मात्र-प्रयोजनैर्** इत्य् उक्तम्।  
+अत एव "यज्ञ-समाख्या-मात्रं न तु वस्तुतो ऽसौ यज्ञ" इति व्याख्या ऽपि मन्दा प्रदर्शिता,  
+अविधि-पूर्वकत्वोक्त्यैव तद्-अर्थ-सिद्धेश् च।
+</details>
+</details>
+
+तद् अपि **दम्भेन** हेतुना यष्टृत्व-ख्यापनाय,
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+These are performed for ostentation acutated with the motive of becoming famous as the performers of sacrifices
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**दम्भेन हेतुनेत्य्** अभिसन्धि-विषयस्य हेतुत्वोक्तिः।  
+**यष्टृत्व-ख्यापनायेति** तु विषयतः प्रयोजनतश् च तद्-विवरणम्।
+</details>
+</details>
+
+**अविधि-पूर्वकम्** अयथा-चोदनं यजन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+and not in accordance with the proper rulesof the Sastras, viz., without regard to any ;ndment.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+विधिर् अत्र विधायकं वाक्यम्।  
+तद्-उक्त-प्रकार-परित्यागो ऽत्राविधि-पूर्वकत्वम् इत्य् आह -- **अयथा-चोदनम्** इति।
+</details>
+</details>
+
+ते चेदृग्-भूता यजन्त इत्याह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna says that they perform sacrifices in the following manner:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Self-adulated, self-sufficient, and inflated with wealth and pride, are they. They perform name-sacrifices for show, with no rule conforming.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P35]] Sloka 16.17 16.17
+
+आत्मसम्भाविताः  
+आत्मसम्भाविताः स्तब्धास्  
+तब्धास्  
+तब्धा धनमानमदान्विताः  
+धनमानमदान्विताः  
+धनमानमदान्विताः ।  
+यजन्ते  
+यजन्ते नामयज्ञैस्ते  
+नामयज्ञैस्ते  
+नामयज्ञैस्ते दम्भेनाविधिपूर्वकम्  
+दम्भेनाविधिपूर्वकम्  
+दम्भेनाविधिपूर्वकम् ।।।।।।।। 17 ॥  
+17 ॥  
+आत्मसम्भाविता: Praising themselves, स्तब्धा: thinking they are paripoornas or complete  
+धनमानमदान्विता: being filled with arrogance due to the feeling of greatness of their wealth, birth  
+etc. ते नामयज्ञै: engaged in sacrifices which have only fame that ‘they have performed such  
+yagas’ as the benefit, दम्भेन for mere fame अविधिपूर्वकं यजन्ते they perform sacrifices in a way  
+
+opposed to what is ordained in shastras.
+
+Page 35 of 52
+
+[[P36]] आत्मना  
+आत्मना एव  
+एव  
+एव सम्भाविताः  
+सम्भाविताः  
+सम्भाविताः - आत्मना  
+आत्मना  
+आत्मना एव  
+एव  
+एव आत्मानं  
+आत्मानं  
+आत्मानं सम्भावयन्ति  
+सम्भावयन्ति  
+सम्भावयन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । स्तब्धाःस्  
+तब्धाःस्  
+तब्धाः - परिपूर्णं  
+परिपूर्णं  
+परिपूर्णं मन्यमाना  
+मन्यमाना  
+मन्यमाना न किञ्चित्कुर्वाणाः  
+किञ्चित्कुर्वाणाः  
+किञ्चित्कुर्वाणाः ।  
+कथम्  
+कथम्?  
+
+?
+
+? धनमानमदान्विताः  
+धनमानमदान्विताः  
+धनमानमदान्विताः - धनेन  
+धनेन  
+धनेन विद्या  
+विद्या  
+विद्या-अभिजनाभिमानेन  
+भिजनाभिमानेन  
+भिजनाभिमानेन च जनितमदान्वि  
+जनितमदान्वि  
+जनितमदान्विताः  
+ताः  
+ताः, , , , नामयज्ञैः  
+नामयज्ञैः  
+नामयज्ञैः - नामप्रयोजनैः  
+नामप्रयोजनैः  
+नामप्रयोजनैः यष्टा  
+यष्टा  
+यष्टा इति  
+इति  
+नाममात्रप्रयोजनैः  
+नाममात्रप्रयोजनैः यज्ञैः  
+यज्ञैः  
+यज्ञैः यजन्ते  
+यजन्ते  
+यजन्ते । तत्  
+तत्  
+तत् अपि  
+अपि  
+अपि दम्भेन  
+दम्भेन  
+दम्भेन हेतुना  
+हेतुना  
+हेतुना यष्टृत्वख्यापनाय  
+यष्टृत्वख्यापनाय  
+यष्टृत्वख्यापनाय, , , , अविधिपूर्वकम्  
+अविधिपूर्वकम्  
+अविधिपूर्वकम् - अयथाचोदनं  
+अयथाचोदनं  
+अयथाचोदनं यजन्ते  
+यजन्ते  
+यजन्ते ।  
+आत्मना  
+आत्मना एव  
+एव  
+एव सम्भाविताः  
+सम्भाविताः  
+सम्भाविताः - आत्मना  
+आत्मना  
+आत्मना एव  
+एव  
+एव आत्मानं  
+आत्मानं  
+आत्मानं सम्भावयन्ति  
+सम्भावयन्ति  
+सम्भावयन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – They praise themselves is the  
+
+They praise themselves is the meaning.
+
+meaning. स्  
+तस्तस्तस्तब्धाः  
+ब्धाः  
+ब्धाः - परिपूर्णं  
+परिपूर्णं  
+परिपूर्णं मन्यमाना  
+मन्यमाना  
+मन्यमाना न किञ्चित्कुर्वाणाः  
+किञ्चित्कुर्वाणाः  
+किञ्चित्कुर्वाणाः – Thinking they are complete they do not engage in  
+
+Thinking they are complete they do not engage in anything.
+
+कथम्  
+कथम्?  
+
+?
+
+? – How do they think they are complete.
+
+How do they think they are complete.
+
+धनमानमदान्विताः  
+धनमानमदान्विताः - धनेन  
+धनेन  
+धनेन विद्या  
+विद्या  
+विद्या-अभिजनाभिमानेन  
+अभिजनाभिमानेन  
+अभिजनाभिमानेन च जनितमदान्विताः  
+जनितमदान्विताः  
+जनितमदान्विताः, , , , - They  
+
+They They are are are intoxicat intoxicat intoxicated by ed by ed by wealth, wealth, knowle knowledge and clan in which they are born, dge and clan in which they are born,
+
+नामयज्ञैः  
+नामयज्ञैः - नामप्रयोजनैः  
+नामप्रयोजनैः  
+नामप्रयोजनैः यष्टा  
+यष्टा  
+यष्टा इति  
+इति  
+इति नाममात्रप्रयोजनैः  
+नाममात्रप्रयोजनैः  
+नाममात्रप्रयोजनैः यज्ञैः  
+यज्ञैः  
+यज्ञैः यजन्ते  
+यजन्ते  
+यजन्ते – Yajnas which have just fame as the  
+
+Yajnas which have just fame as the benefit, means sacrifices which will lead to the fame ‘he has performed such yajna’ benefit, means sacrifices which will lead to the fame ‘he has performed such yajna’ – they they perform such yajnas.
+
+तत्  
+तत् अपि  
+अपि  
+अपि दम्भेन  
+दम्भेन  
+दम्भेन हेतुना  
+हेतुना  
+हेतुना यष्टृत्वख्यापनाय  
+यष्टृत्वख्यापनाय  
+यष्टृत्वख्यापनाय, , , , - That also they perform with dambha  
+
+That also they perform with dambha That also they perform with dambha – for establishing the for establishing the fame that they have performed such yajnas,
+
+अविधिपूर्वकम्  
+अविधिपूर्वकम् - अयथाचोदनं  
+अयथाचोदनं  
+अयथाचोदनं यजन्ते  
+यजन्ते  
+यजन्ते – perform in a way opposed to what is ordained in the shastra.  
+
+perform in a way opposed to what is ordained in the shastra.
+
+आत्मनैवात्मानम् – The defect of the nature of self-praise is meant by this. The virtuous ones feel  
+ashamed even when others praise them while the asuras praise themselves. आत्मप्रशंसा is a दोष  
+– the is present in them Bhagavan says. स्  
+तब्धा: - When Shvetaketu returns after complting studies, Uddalaka addresses him – श्वेतकेतो स्  
+तब्धोऽसि । उत तमादेशमप्रक्ष्य: येन अश्रुतं श्रुतं भवति etc. Shvetaketu was having a look of one who feels  
+
+he is complete. Then he realizes he does not know and being of good nature requests his father to teach him about that aadesha. But those of asura svabhava do not even respect their gurus because they think they are complete in all aspects.
+
+Page 36 of 52
+
+[[P37]] विद्याभिजनाभिमानेन – It is said विद्यामदो धनमद: तृतीयोऽभिजनो मद: (भा.उ. 34-46). Accordingly, though  
+in the sloka धन is mentioned, मान is taken as अभिमान out of vidyaa and आभिजन्य as explained in  
+
+bhashya.
+
+नामयज्ञै: - नामसम्बन्धिनो यज्ञा: नामयज्ञा: - and that सम्बन्ध is not धर्मादिप्रयोजन but नामप्रयोजन as  
+explained in bhashya. And that fame is not of the form of कीर्ति etc but यष्टा इति नाममात्रप्रयोजनै:  
+
+bhashyakarar says. Fame of the form ‘he has performed this yajna’ that’s all. That is why it is
+
+further explained as दम्भेन हेतुना.  
+अविधिपूर्वकम् – vidhi is विधायकवाक्य. Because they reject what is told in vidhi, it becomes  
+अविधिपूर्वक. They perform yajnas only for the sake of getting fame, they think they are only doing  
+
+without Bhagavan’s help and so on …all these are avidhipurvaka. Vidhipurvaka is told in many
+
+ways such as ब्रह्मार्पणं ब्रह्महवि: ब्रह्माग्नौ ब्रह्मणा हुतम् । ब्रह्मैव तेन गन्तव्यं  
+ब्रह्मकर्मसमाधिना.  
+
+Sloka
 </details>
 </details>
 
@@ -55,6 +373,15 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/17_AtmasambhAvitAH_s.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥16.17॥ --,**आत्म-संभाविताः** सर्व-गुण-विशिष्टतया आत्मनैव संभाविताः आत्म-संभाविताः; न साधुभिः।  
+**स्तब्धाः** अप्रणतात्मानः।  
+**धन-मानमदान्विताः** धन-निमित्तः मानः मदश् च; ताभ्यां धन-मानमदाभ्याम् अन्विताः।  
+**यजन्ते नाम-यज्ञैः** नाम-मात्रैः यज्ञैः **ते दम्भेन** धर्म-ध्वजितया **अविधि-पूर्वकं** विधिविहिताङ्गेति-कर्तव्यता-रहितम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥16.17॥ --,**आत्मसंभाविताः** सर्वगुणविशिष्टतया आत्मनैव संभाविताः आत्मसंभाविताः; न साधुभिः। **स्तब्धाः** अप्रणतात्मानः। **धनमानमदान्विताः** धननिमित्तः मानः मदश्च; ताभ्यां धनमानमदाभ्याम् अन्विताः। **यजन्ते नामयज्ञैः** नाममात्रैः यज्ञैः **ते दम्भेन** धर्मध्वजितया **अविधिपूर्वकं** विधिविहिताङ्गेतिकर्तव्यतारहितम्॥
@@ -85,49 +412,74 @@ performance as enjoined.
 <details><summary>आनन्दगिरिः</summary>
 
 ॥16.17॥ ननु तेषामपि केषांचिद्वैदिके कर्मणि यागदानादौ
-प्रवृत्तिप्रतिपत्तेरयुक्तं वैतरण्यादौ पतनमिति चेत्तत्राह -- **आत्मेति।**
+प्रवृत्ति-प्रतिपत्तेर् अयुक्तं वैतरण्यादौ पतनम् इति चेत्तत्राह -- **आत्मेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥16.17॥ आत्मनैवात्मानं महान्तं मन्यन्ते ते आत्मसंभाविताः। स्तब्धाः
-अप्रणताः। धननिमित्तो मानो गर्वो मद उन्मत्तता ताभ्यामन्विताः
-धनमानमदान्विताः। नामयज्ञैर्नाममात्रैर्यज्ञैः। दम्भेन धर्मध्वजितया
-अविधिपूर्वकं यथोक्तधनज्ञानस्वयमृत्विक्पत्न्यादिशुद्धिरहितं यजन्ते।
+॥16.17॥ आत्मनैवात्मानं महान्तं मन्यन्ते ते आत्म-संभाविताः।  
+स्तब्धाः
+अप्रणताः।  
+धन-निमित्तो मानो गर्वो मद उन्मत्तता ताभ्याम् अन्विताः
+धनमानमदान्विताः।  
+नाम-यज्ञैर् नाम-मात्रैर् यज्ञैः।  
+दम्भेन धर्म-ध्वजितया
+अविधि-पूर्वकं यथोक्त-धन-ज्ञानस्वयमृत्विक्पत्न्यादि-शुद्धि-रहितं यजन्ते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥16.17॥ ननु तेषामपि केषांचिद्वैदिककर्मणि यागादौ प्रवृत्तिदर्शनात्कथं
-सर्वेषां वैतरण्यादौ पतनमिति चेतत्राह। आत्मसंभाविताः सर्वगुणविशिष्ट
-वयमित्यात्मनैवात्मनि संभाविताः पूज्यतां गताः नतु साधुभिः। स्तब्धाः
-अप्रणतात्मानोऽनम्राः। धनमानमदान्विताः धननिमित्तो मानो मदश्च ताभ्यां
-धनमानमदाभ्यां अन्विताः इदं भाष्यमुपलक्षणं धनमानोऽनम्राः। धनमानमदान्विताः
-धननिमित्तो मानो मदश्च ताभ्यां धनमामदाभ्यां अन्विताः इदं भाष्यमुपलक्षणं
-धनमाननिमित्तो यो मदः तेनान्विता इत्यस्यापि।
-नामयज्ञैर्नाममात्रैर्यज्ञैस्ते यजन्ते। यतो दम्भेन
-धर्मध्वजितयाऽविधिपूर्वकं विहितोङ्गेति कर्तव्यतापूर्वकं यथा न भवति
+॥16.17॥ ननु तेषामपि केषांचिद्-वैदिक-कर्मणि यागादौ प्रवृत्ति-दर्शनात् कथं
+सर्वेषां वैतरण्यादौ पतनम् इति चेतत्राह।  
+आत्म-संभाविताः सर्व-गुण-विशिष्ट
+वयम् इत्य् आत्मनैवात्मनि संभाविताः पूज्यतां गताः न तु साधुभिः।  
+स्तब्धाः
+अप्रणतात्मानो ऽनम्राः।  
+धनम् आनम् अदान्विताः धन-निमित्तो मानो मदश् च ताभ्यां
+धनम् आनम् अदाभ्यां अन्विताः इदं भाष्यम् उपलक्षणं धनमानो ऽनम्राः।  
+धनम् आनम् अदान्विताः
+धन-निमित्तो मानो मदश् च ताभ्यां धनम् आमदाभ्यां अन्विताः इदं भाष्यम् उपलक्षणं
+धनम् आन-निमित्तो यो मदः तेनान्विता इत्यस्यापि।
+नामयज्ञैर् नाम-मात्रैर् यज्ञैस् ते यजन्ते।  
+यतो दम्भेन
+धर्म-ध्वजितया ऽविधिपूर्वकं विहितोङ्गेति कर्तव्यता-पूर्वकं यथा न भवति
 तथेत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.17॥ ननु तेषामपि केषांचिद्वैदिके कर्मणि यागदानादौ
-प्रवृत्तिदर्शनादयुक्तं नरके पतनमिति नेत्याह -- आत्मेति। सर्वगुणविशिष्टा
-वयमित्यात्मनैव संभाविताः पूज्यतां प्रापिताः नतु साधुभिः कैश्चित्।
-स्तब्धा अनम्राः। यतो धनमानमदान्विताः धननिमित्तो यो मान आत्मनि
-पूज्यत्वातिशयाध्यासस्तन्निमित्तश्च यो मदः
-परस्मिन्गुर्वादावप्यपूज्यत्वाभिमानस्ताभ्यामन्वितास्ते
-नामयज्ञैर्नाममात्रैर्यज्ञैर्न तात्त्विकैर्दीक्षिताः
-सोमयाजीत्यादिनाममात्रसंपादकैर्वा यज्ञैरविधिपूर्वकं
-विहिताङ्गेतिकर्तव्यतारहितैर्दम्भेन धर्मध्वजितया नतु श्रद्धया,यजन्ते
-अतस्तत्फलभाजो न भवन्तीत्यर्थः।
+॥16.17॥ ननु तेषामपि केषांचिद्-वैदिके कर्मणि यागदानादौ
+प्रवृत्ति-दर्शनादयुक्तं नरके पतनम् इति नेत्याह -- आत्मेति।  
+सर्व-गुण-विशिष्टा
+वयम् इत्य् आत्मनैव संभाविताः पूज्यतां प्रापिताः न तु साधुभिः कैश्चित्।
+स्तब्धा अनम्राः।  
+यतो धनमानमदान्विताः धन-निमित्तो यो मान आत्मनि
+पूज्यत्वातिशयाध्यासस् तन्-निमित्तश् च यो मदः
+परस्मिन् गुर्वादावप्य् अपूज्यत्वाभिमानस्ताभ्यामन्वितास् ते
+नाम-यज्ञैर् नाम-मात्रैर् यज्ञैर् न तात्त्विकैर् दीक्षिताः
+सोमया-जीत्यादिनाममात्र-संपादकैर् वा यज्ञैरविधि-पूर्वकं
+विहिताङ्गेति-कर्तव्यता-रहितैर् दम्भेन  
+धर्म-ध्वजितया न तु श्रद्धया,यजन्ते
+अतस् तत्-फल-भाजो न भवन्तीत्यर्थः।
 </details>
-
 
 <details><summary>रामरायः - १७</summary>
 
-आत्मेति। आत्मसम्भाविताः स्तब्धाः धनमानमदान्वितास्ते दम्भेनाविधिपूर्वकं नामयज्ञैर्यजन्ते। आत्मसम्भाविता इति। सर्व- गुणविशिष्टोऽहमिति स्वयमेव स्वात्मानं श्लाघयन्त इत्यर्थः। आत्मनैव स्वेनैव। सम्भाविताः श्लाघिताः। अप्रणतात्मानः अप्रणतः प्रकर्षेणानतः आत्मा मनो देहो वा स्वभावो वा येषां ते तथोक्ताः। स्वप्नेऽपि नामीषां नम्रतेत्यर्थः। नाममात्रैरिति। धर्मतो नास्ति तेषा- मासुरजनक्रियमाणयज्ञानां यज्ञत्वं, किन्तु नामत एवेत्यर्थः। नाममात्रस्वरूपैरिति यावत्। विधिः शास्त्रं, तेन विहिता अङ्गानां यज्ञाङ्गानां यूपादीनां या इतिकर्तव्यता, इदमित्थं कर्तव्यमिति विधिस्तया रहितं यथा तथेति क्रियाविशेषणम्। विधिमतिक्रम्येति यावत्। स्वेच्छया अश्रद्धया यथाकथञ्चिद् यजन्त इति भावः॥१७॥
+आत्मेति।  
+आत्म-सम्भाविताः स्तब्धाः धनमानमदान्वितास्ते दम्भेनाविधि-पूर्वकं नामयज्ञैर् यजन्ते।  
+आत्म-सम्भाविता इति।  
+सर्व- गुण-विशिष्टोऽहमिति स्वयम् एव स्वात्मानं श्लाघयन्त इत्य् अर्थः।  
+आत्मनैव स्वेनैव।  
+सम्भाविताः श्लाघिताः।  
+अप्रणतात्मानः अप्रणतः प्रकर्षेणानतः आत्मा मनो देहो वा स्वभावो वा येषां ते तथोक्ताः।  
+स्वप्ने ऽपि नामीषां नम्रतेत्यर्थः।  
+नाम-मात्रैर् इति।  
+धर्मतो नास्ति तेषा- मासुर-जन-क्रियमाणय-ज्ञानां यज्ञत्वं, किन्तु नामत एवेत्यर्थः।  
+नाम-मात्र-स्वरूपैर् इति यावत्।  
+विधिः शास्त्रं, तेन विहिता अङ्गानां यज्ञाङ्गानां यूपादीनां या इतिकर्तव्यता,  
+इदम् इत्थं कर्तव्यम् इति विधिस्तया रहितं यथा तथेति क्रिया-विशेषणम्।  
+विधिमतिक्रम्येति यावत्।  
+स्वेच्छया अश्रद्धया यथा-कथञ्चिद् यजन्त इति भावः॥१७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -137,13 +489,22 @@ Self-honored, stubborn, filled with the pride and intoxication of wealth, they p
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-आत्मेति द्वाभ्याम् । धनमानमदान्विताः मानो गर्वः मदो मत्तता धनोत्कर्षसमुत्पन्नौ मानमदौ ताभ्यां समन्वितास्तत एवात्मसंभाविता आत्मना स्वेनैव नतु क्वचिदपि शिष्टैः संभाविताः बहुकृतास्तत एव स्तब्धा उद्धताः नम्रताशून्यास्ते आसुरा नामयज्ञैर्नाम्ना यज्ञैर्नतु वैदिकक्रियया लक्षणेन वा किंत्वभासयज्ञैरविधिपूर्वकं नियतकालमन्त्रहोमर्त्विग्विवर्जितं दम्भेन स्वमहत्त्वप्रसिद्धयै यजन्ते नत्वीश्वरप्रीतिसिद्धये ।
+आत्मेति द्वाभ्याम् ।  
+धनम् आनम् अदान्विताः मानो गर्वः मदो मत्तता धनोत्कर्ष-समुत्पन्नौ मानमदौ ताभ्यां समन्वितास्तत एवात्म-संभाविता आत्मना स्वेनैव न तु क्वचिद् अपि शिष्टैः संभाविताः बहु-कृतास्तत एव स्तब्धा उद्धताः  
+नम्रता-शून्यास् ते आसुरा नाम यज्ञैर् नाम्ना यज्ञैर्नतु वैदिक-क्रियया लक्षणेन वा किंत्व-भास-यज्ञैरविधि-पूर्वकं नियत-काल-मन्त्र-होमर्त्विग्विवर्जितं दम्भेन स्व-महत्त्व-प्रसिद्धयै यजन्ते न त्वीश्वर-प्रीति-सिद्धये ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-आत्मेति । आत्मसंभाविताः सर्वगुणविशिष्टा वयमित्यात्मनैवात्मानं स्तुवन्तो न तु सन्मार्गगामिभिः संभाविता वैदिका आसुराः, सकृन्नतिमात्रतः स्वाघहारिषु यदृच्छया प्राप्तेषु सत्स्वपि तेषु स्वाधिकत्वबुद्धिविकलत्वात् स्तब्धा अनम्रा अस्मानेते न नमन्तीति विक्षिप्तचित्ता भूत्वा धनेन संजातो यो मानो मदश्च ताभ्यामन्विताः सन्तः, नाममात्रेण ये यज्ञाः ते नामयज्ञाः दीक्षितः सोमयाजी वाजपेयीत्यादिनाममात्रसिद्धये दम्भेन न तु श्रद्धया अविधिपूर्वकं यथा भवति तथा नामयज्ञैः वाचारम्भणपर्यवसानैः यजन्ते । तादृशयज्ञफलं रौरवादावनुभवन्तीत्यर्थः ।  
-आसुरवैदिकानामविधिपूर्वकत्वमेव प्रपञ्चयति—
+आत्मेति ।  
+आत्म-संभाविताः सर्व-गुण-विशिष्टा वयम्  
+इत्य् आत्मनैवात्मानं स्तुवन्तो न तु सन्मार्ग-गामिभिः संभाविता वैदिका आसुराः, सकृन्नतिमात्रतः स्वाघहारिषु  
+यद् ऋच्छया प्राप्तेषु सत्स्वपि तेषु स्वाधिकत्व-बुद्धि-विकलत्वात् स्तब्धा अनम्रा अस्मानेते न न मन्तीति विक्षिप्त-चित्ता भूत्वा  
+धनेन संजातो यो मानो मदश् च ताभ्याम् अन्विताः सन्तः, नाम-मात्रेण ये यज्ञाः ते नाम-यज्ञाः दीक्षितः सोमयाजी वाजपेयीत्यादिनाममात्र-सिद्धये दम्भेन न तु श्रद्धया अविधि-पूर्वकं यथा भवति  
+तथा नाम-यज्ञैः वाचारम्भण-पर्यवसानैः यजन्ते ।  
+तादृश-यज्ञ-फलं रौरवादावनुभवन्तीत्यर्थः ।  
+आसुरवैदिकानामविधि-पूर्वकत्वम् एव प्रपञ्चयति—
+</details>
 </details>
 </details>
 
@@ -175,7 +536,7 @@ Erect in self-esteem, possessed with wealth, conceit and intoxicating pride, the
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥16.17 -- 16.20॥ आत्मसंभाविता इत्यादि गतिमित्यन्तम्। यज्ञैर्यजन्ते नाम; निष्फलमित्यर्थः। क्रोधेन हि सर्वं नश्यतीत्यर्थः। यद्वा नामयज्ञैः; संज्ञामात्रेणैव +++(S; omit एव)+++ ये यज्ञाः तैः +++(S; omit तैः)+++। अथवा -- नामार्थं प्रसिद्ध्यर्थं ये यज्ञाः +++(omits ये यज्ञाः)+++ -- येन +++(S omits येन)+++ यज्ञयाजी अयम् इति व्यपदेशो जायते -- ते दम्भपूर्वका एव; न तु फलन्ति। क्रोधादिरूषितत्वादेव लोकान् द्विषन्तो मामेव द्विषन्ति। अहं वासुदेवो हि सर्वावासः। आत्मनि च द्वेषवन्तः आत्मनो ( आत्मने) ह्यहितं निरयपातहेतुम् आचरन्ति +++(S उपाचरन्ति)+++। तांश्चाहम् आसुरीष्वेव योनिषु क्षिपामि।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -391,3 +752,15 @@ Honoured (only) by themselves, void of humility, and full of the pride and frenz
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P137]] SLOKAM 17  
+आत्मसंभाविताः स्तब्धा धनमानमदान्विताः।  
+यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम्॥  
+AtmasambhAvitA: stabdhA: dhana mAna mada anvitA: ।  
+yajante nAma yaj~nai: te dambhena avidhi pUrvakam ॥  
+Meaning:  
+
+Those who are self- conceited and stubborn, arrogant of wealth and power, perform yaj~nAs only in a name, with ostentation and against the rules. Comments: The yaj~na mentioned here is tAmasik which is described in the next chapter. The import here is that those with Asurik impulses even when they indulge in the vedic rites like yaj~na, it is only to show off their wealth and power and done without the necessary sanctity as they do not respect the rules or the elders who know them and also they show no regard to the priests who do it for them treating them only as paid servants. They do not have respect for anyone except themselves, AtmamasambhAvita. Filled with pride and arrogant of their wealth they do not listen to anyone who may try to advise them and remain obstinate, stabdhA:. Hence whatever they do whether it is vedic rites or work for the society, they do it only for publicity and do not get the result of the act because it is not done in the spirit of yaj~na.
+</details>

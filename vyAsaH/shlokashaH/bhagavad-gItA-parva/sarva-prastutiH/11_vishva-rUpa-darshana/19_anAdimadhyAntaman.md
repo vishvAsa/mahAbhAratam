@@ -16,11 +16,13 @@ title = "19 अनादिमध्यान्तमनन्तवीर्�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/19_anAdimadhyAntaman.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अनादिमध्यान्तमनन्तवीर्य  
 मनन्तबाहुं शशिसूर्यनेत्रम्।  
 पश्यामि त्वां दीप्तहुताशवक्त्रम्  
 स्वतेजसा विश्वमिदं तपन्तम्॥11.19॥
+</details>
 </details>
 
 </div>
@@ -28,26 +30,752 @@ title = "19 अनादिमध्यान्तमनन्तवीर्�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/19_anAdimadhyAntaman.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.19॥**अनादिमध्यान्तम्** आदिमध्यान्तरहितम्; **अनन्तवीर्यम्** अनवधिकातिशयवीर्यम्; वीर्यशब्दः प्रदर्शनार्थः; अनवधिकातिशयज्ञानबलैश्वर्यशक्तितेजसां निधिम् इत्यर्थः। **अनन्तबाहुम्** असङ्ख्येयबाहुम्; सोऽपि प्रदर्शनार्थः; अनन्तबाहूदरपादवक्त्रादिकम्; **शशिसूर्यनेत्रं** शशिवत् सूर्यवच् च प्रसादप्रतापयुक्तसर्वनेत्रम्; देवादीन् अनुकूलान् नमस्कारादि कुर्वाणान् प्रति प्रसादः; तद्विपरीतान् असुरराक्षसादीन् प्रति प्रतापःरक्षांसि भीतानि दिशो द्रवन्ति सर्वे नमस्यन्ति च सिद्धसङ्घाः॥ (गीता 11।36) इति हि वक्ष्यते।**दीप्तहुताशवक्त्रं** प्रदीप्तकालानलवत् संहारानुगुणवक्त्रम्; **स्वतेजसा विश्वम् इदं तपन्तम्** -- तेजः पराभिभवनसामर्थ्यम्; स्वकीयेन तेजसा विश्वम् इदं तपन्तं **त्वां पश्यामि।** एवम्भूतं सर्वस्य स्रष्टारम्; सर्वस्य आधारभूतं सर्वस्य प्रशासितारम्; सर्वस्य संहर्तारम्; ज्ञानाद्यपरिमितगुणसागरम्; आदिमध्यान्तरहितम् एवम्भूतदिव्यदेहं त्वां यथोपदेशं साक्षात्करोमि इत्यर्थः। एकस्मिन् दिव्यदेहे अनेकोदरादिकं कथम्इत्थम् उपपद्यतेएकस्मात् कटिप्रदेशाद् अनन्तपरिमाणाद् ऊर्ध्वम् उद्गता यथोदितदिव्योदरादयः; अधश्च यथोदितदिव्यपादाः; तत्र एकस्मिन् मुखे नेत्रद्वयम् इति च न विरोधः। एवम्भूतं त्वां दृष्ट्वा देवादयो ऽहं च प्रव्यथिता भवामि इत्य् आह --
-</details>
+॥11.19॥ **अनादि-मध्यान्तम्** आदि-मध्यान्त-रहितम्;
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.19॥ अनादिमध्यान्तम् इति नञस्तदन्यपरत्वेसर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन \[10।32\]अहमादिश्च मध्यं च भूतानामन्त एव च \[10।20\] इत्यादिभिर्विरुध्येत अतो निषेधपरतामाहआदिमध्यान्तरहितमिति। नान्तं न मध्यम् \[11।16\] इत्यादिकं स्वरूपविषयम् इदं तु विग्रहविषयमित्यपौनरुक्त्यम्। यद्वा उत्पत्तिस्थितिनाशरूपविकारनिषेधः क्वचित् अन्यत्र तत्तद्धेतुनिषेध इत्यादिरूपेण विभजनीयम्। अथवाऽत्र कालाभिमानिरूपदर्शनात्। अनादिर्भगवान्कालः \[वि.पु.1।2।26\] इत्यादिवत् कालाख्यविभूतिनित्यत्वविवक्षा। वीर्यस्यानन्त्यं नाम तारतम्यप्रयुक्तावच्छेदनिवृत्तिरित्यभिप्रायेणाह -- अनवधिकातिशयवीर्यमिति। निर्दिष्टमात्रपरत्वव्युदासाय सन्नियोगशिष्टानामन्यतरोक्तावितरदपि सिद्ध्यतीत्यभिप्रायेणाहवीर्यशब्दः प्रदर्शनार्थ इति। अनेकबाहुम् \[11।16\] इति बाहुनानात्वमात्रं पूर्वमुक्तम्अनन्तबाहुम् इति तु सङ्ख्यानिवृत्तिरुच्यत इत्यपौनरुक्त्यमित्यभिप्रायेणाहअसङ्ख्येयबाहुमिति। अनेकबाहूदरवक्त्रनेत्रम् \[11।16\] इति पूर्वसमादिष्टसमुदाये कस्यचिदसङ्ख्येयत्वविधानमितरेषामपि प्रदर्शनार्थमित्यभिप्रायेणाहसोऽपीति। शशिसूर्यनेत्रम् इत्यत्र चन्द्रसूर्ययोरेव न नेत्रत्वरूपणम्; रूपणप्रकरणाद्यभावात्; अस्य च रूपस्यानन्तनयनविशिष्टत्वात् अतः साधर्म्यमेव विवक्षितम्। तत्रापि केषाञ्चिच्छशितुल्यत्वं केषाञ्चित्सूर्यतुल्यत्वमिति विभाजकाभावात्सर्वेषामुभयतुल्यत्वं विवक्षितमित्याहशशिवदिति। युगपत्प्रसादप्रतापयोर्विरुद्धयोर्विषयं व्यवस्थापयतिदेवादीनिति। तदेव वक्ष्यमाणेन स्थापयतिरक्षांसीति। दीप्तानलार्कद्युतिम् \[11।16\] इति प्रागभिधानेऽपि पुनःदीप्तहुताशवक्त्रम् इति विशेषतोऽभिधानं वक्त्रसाध्यजगद्ग्रसनाख्यविशेषतात्पर्येणेत्यभिप्रायेणाहप्रदीप्तकालानलवदिति। संहारानुगुणेति। साधर्म्यकथनम्। अत्रहुताश एव वक्त्रम् इति परोक्तनिरसनायकालानलसन्निभानि \[11।25\] इति वक्ष्यमाणानुसन्धानेनकालानलवदित्युक्तम्। पावकश्च वसुगणेऽन्तर्भूतः पृथगुक्तः। विश्वमिदं तपन्तम् इति वचनादत्र तेजश्शब्देन अन्यानपेक्षत्वं न विवक्षितम्; प्रकृतानुपयोगात् अतस्तदुचितमर्थमाहतेजस इति। कालः पचति भूतानि इत्यादेः इदं निदानसूचनमित्यभिप्रायेणाहस्वकीयेनेति। पूर्वं श्रुतमनन्तरं दिव्यचक्षुषा साक्षात्कृतं सर्वमाकारं सङ्कलय्याहएवमिति। एकस्य देहस्य अनेकबाहुमुखादियोगः श्रुतपूर्वो दृष्टपूर्वश्च उदरादेरनेकत्वं तु कथम् इति चोदयतिएकस्मिन्निति। परिहरतिइत्थमिति। श्रुतानुरूपं सर्वमुपपादनीयमिति भावः। एकस्मादित्यादि। अयमभिप्रायः -- अनेकबाहूदरवक्त्रनेत्रम् इत्यवयवानेकत्वमात्रवचनाद्रूपमेकमिति गम्यते एकविग्रहविषयपूर्वापरपरामर्शाच्च। नचपश्य मे पार्थ रूपाणि \[11।5\] इत्युपक्रमादिहाष्यनेकविग्रहविषयमनेकोदरत्वादिकमिति वाच्यम्; तथा सतिअनेकविग्रहम् इत्येतावतो वक्तव्यत्वात्। नह्यनेकेषु शरीरेष्वनेकबाहूदरत्वादिकं विशेषतो वक्तव्यं न च भगवच्छास्त्रे अनेकोदरादिमद्रूपं न दृष्टमिति वाच्यं; तस्य शास्त्रस्येदानीं निश्शेषप्रवृत्त्यभावात् नारदादिदृष्टरूपाण्यपि तत्रेदानीं न पश्यामः इतोऽन्यथापि श्रीविश्वरूपं नारदेन दृष्टं ततोऽन्यदेव धृतराष्ट्रेण दृष्टम् अतो यथा संहिताभेदेन वराहनारसिंहादेरन्यथान्यथासन्निवेशवर्णभुजादिवैचित्र्यं; तद्वच्छ्रीविश्वरूपविग्रहेऽपि वचनबलादेव तथातथा वैचित्र्यमङ्गीकुर्मः अतः शाखामूलनानात्वेऽपि काण्डैक्याद्वृक्षैक्यवद्बाहूदरादिभेदेऽपि भेदोक्तिरहितकटिप्रदेशैक्यादिह रूपैक्यम् -- इति। एतच्च सर्वं यथोदितशब्देन सूचितम्। एकस्मिन्मुखे नेत्रद्वयमिति। एकैकस्मिन्नित्यर्थः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.19 I behold You as without beginning, middle and end. Your might is infinite, of unsurpassed excellence. Here the term 'might' is used for illustration. The meaning is that You are the sole repository of knowledge, strength, sovereignty, valour, power and glory, one whose excellence cannot be surpassed. Your arms are infinite, i.e., they are countless. This is also for illustration, implying that You have an infinite number of arms, stomachs, feet, mouths etc. The sun and moon are Your eyes; all Your eyes are like the moon and the sun, beaming with grace and power. The grace is directed towards the devotees like the gods who offer salutations etc., and power is directed against Asuras, Raksasas etc., who are opposed to these. For it will be said later on:
-'The Raksasas flee on all sides in fear, and all the hosts of Siddhas bow down to You' (11.36). Your mouth is emitting fire, namely, the fire appropriate for destroying all things, as the Fire of Time consumes the world at the time of dissolution. With Your own radiance You are warming the universe. By radiance (Tejas) is meant the poweer to vanish others.
-I behold You warming (or governing) the universe with Your own radiance. The meaning is this: 'I directly realise You' as taught before as the Creator of all, as the supporter of everything, as the sovereign over everything, as the destroyer of everything, as the ocean of knowledge and other infinite attributes, as without beginning, middle and end, and as possessing a divine body of this nature. How, in one divine body, can there be many stomachs etc.; This is possible in the following way: From a hip of infinite extent, stomachs etc., as described, branc off upwards. The divine feet etc., branch off downwards. So there is no contradiction in attributing a pair of eyes for each face. 'On perceiving You to be thus, the gods etc., and myself, have become frightened - says Arjuna in the following words:
+I behold You as without beginning, middle and end.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.19॥ **अनादि-मध्यान्तम्** इति नञस् तद्-अन्य-परत्वे
+
+> सर्गाणाम् आदिर् अन्तश् च मध्यं चैवाहम् अर्जुन \[10।32\]  
+> अहम् आदिश् च मध्यं च भूतानाम् अन्त एव च \[10।20\]
+
+इत्यादिभिर् विरुध्येत, अतो निषेध-परताम् आह -- **आदि-मध्यान्त-रहितम्** इति।  
+"नान्तं न मध्यम्" \[11।16\] इत्यादिकं स्वरूप-विषयम्, इदं तु विग्रह-विषयम् इत्य् अपौनरुक्त्यम्।  
+यद् वा उत्पत्ति-स्थिति-नाश-रूप-विकार-निषेधः क्वचिद्, अन्यत्र तत्-तद्-हेतु-निषेध इत्यादिरूपेण विभजनीयम्।  
+अथवा ऽत्र कालाभिमानि-रूप-दर्शनात् "अनादिर् भगवान् कालः" \[वि.पु.1।2।26\] इत्यादिवत् कालाख्य-विभूति-नित्यत्व-विवक्षा।
+</details>
+</details>
+
+**अनन्त-वीर्यम्** अनवधिकातिशय-वीर्यम्; वीर्य-शब्दः प्रदर्शनार्थः; अनवधिकातिशय-ज्ञान-बलैश्वर्य-शक्ति-तेजसां निधिम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Your might is infinite, of unsurpassed excellence. Here the term 'might' is used for illustration. The meaning is that You are the sole repository of knowledge, strength, sovereignty, valour, power and glory, one whose excellence cannot be surpassed.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वीर्यस्यानन्त्यं नाम तारतम्य-प्रयुक्तावच्छेद-निवृत्तिर् इत्य् अभिप्रायेणाह -- **अनवधिकातिशय-वीर्यम्** इति।  
+निर्दिष्ट-मात्र-परत्व-व्युदासाय सन्नियोग-शिष्टानाम् अन्यतरोक्ताव् इतरद् अपि सिद्ध्यतीत्य् अभिप्रायेणाह -- **वीर्य-शब्दः प्रदर्शनार्थ** इति।
+</details>
+</details>
+
+**अनन्त-बाहुम्** असङ्ख्येय-बाहुम्; सो ऽपि प्रदर्शनार्थः; अनन्त-बाहूदर-पाद-वक्त्रादिकम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Your arms are infinite, i.e., they are countless. This is also for illustration, implying that You have an infinite number of arms, stomachs, feet, mouths etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"अनेक-बाहुम्" \[11।16\] इति बाहु-नानात्व-मात्रं पूर्वम् उक्तम्, **अनन्त-बाहुम्** इति तु सङ्ख्या-निवृत्तिर् उच्यत इत्य् अपौनरुक्त्यम् इत्य् अभिप्रायेणाह -- **असङ्ख्येय-बाहुम्** इति।  
+"अनेक-बाहूदर-वक्त्र-नेत्रम्" \[11।16\] इति पूर्व-समादिष्ट-समुदाये कस्यचिद् असङ्ख्येयत्व-विधानम् इतरेषाम् अपि प्रदर्शनार्थम् इत्य् अभिप्रायेणाह -- **सो ऽपीति**।
+</details>
+</details>
+
+**शशि-सूर्य-नेत्रं** शशिवत् सूर्यवच् च प्रसाद-प्रताप-युक्त-सर्व-नेत्रम्;  
+देवादीन् अनुकूलान् नमस्कारादि कुर्वाणान् प्रति प्रसादः;  
+तद्-विपरीतान् असुर-राक्षसादीन् प्रति प्रतापः --
+
+> रक्षांसि भीतानि दिशो द्रवन्ति सर्वे नमस्यन्ति च सिद्ध-सङ्घाः॥ (गीता 11।36)
+
+इति हि वक्ष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The sun and moon are Your eyes; all Your eyes are like the moon and the sun, beaming with grace and power. The grace is directed towards the devotees like the gods who offer salutations etc., and power is directed against Asuras, Raksasas etc., who are opposed to these. For it will be said later on:
+'The Raksasas flee on all sides in fear, and all the hosts of Siddhas bow down to You' (11.36).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**शशि-सूर्य-नेत्रम्** इत्य् अत्र चन्द्र-सूर्ययोर् एव न नेत्रत्व-रूपणम्; रूपण-प्रकरणाद्य्-अभावात्; अस्य च रूपस्यानन्त-नयन-विशिष्टत्वात्, अतः साधर्म्यम् एव विवक्षितम्।  
+तत्रापि केषाञ्चिच् छशि-तुल्यत्वं केषाञ्चित् सूर्य-तुल्यत्वम् इति विभाजकाभावात् सर्वेषाम् उभय-तुल्यत्वं विवक्षितम् इत्याह -- **शशिवद्** इति।  
+युगपत् प्रसाद-प्रतापयोर् विरुद्धयोर् विषयं व्यवस्थापयति -- **देवादीन्** इति। तद् एव वक्ष्यमाणेन स्थापयति -- **रक्षांसीति**।
+</details>
+</details>
+
+**दीप्त-हुताश-वक्त्रं** प्रदीप्त-कालानलवत् संहारानुगुण-वक्त्रम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Your mouth is emitting fire, namely, the fire appropriate for destroying all things, as the Fire of Time consumes the world at the time of dissolution.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"दीप्तानलार्क-द्युतिम्" \[11।16\] इति प्राग् अभिधाने ऽपि पुनः **दीप्त-हुताश-वक्त्रम्** इति विशेषतो ऽभिधानं वक्त्र-साध्य-जगद्-ग्रसनाख्य-विशेष-तात्पर्येणेत्य् अभिप्रायेणाह -- **प्रदीप्त-कालानलवद्** इति। **संहारानुगुणेति** -- साधर्म्य-कथनम्।  
+अत्र "हुताश एव वक्त्रम्" इति परोक्त-निरसनाय "कालानल-सन्निभानि" \[11।25\] इति वक्ष्यमाणानुसन्धानेन **कालानलवद्** इत्य् उक्तम्। पावकश् च वसु-गणे ऽन्तर्भूतः पृथग् उक्तः।
+</details>
+</details>
+
+**स्व-तेजसा विश्वम् इदं तपन्तम्** -- तेजः पराभिभवन-सामर्थ्यम्; स्वकीयेन तेजसा विश्वम् इदं तपन्तं **त्वां पश्यामि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+With Your own radiance You are warming the universe. By radiance (Tejas) is meant the poweer to vanish others.
+I behold You warming (or governing) the universe with Your own radiance.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**विश्वम् इदं तपन्तम्** इति वचनाद् अत्र तेजश्-शब्देनान्यानपेक्षत्वं न विवक्षितम्; प्रकृतानुपयोगात्, अतस् तद्-उचितम् अर्थम् आह -- **तेजस** इति।  
+"कालः पचति भूतानि" इत्यादेर् इदं निदान-सूचनम् इत्य् अभिप्रायेणाह -- **स्वकीयेनेति**।
+</details>
+</details>
+
+एवम्-भूतं सर्वस्य स्रष्टारं, सर्वस्याधार-भूतं, सर्वस्य प्रशासितारं, सर्वस्य संहर्तारं, ज्ञानाद्य्-अपरिमित-गुण-सागरम्, आदि-मध्यान्त-रहितम् एवम्-भूत-दिव्य-देहं त्वां यथोपदेशं साक्षात्-करोमीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The meaning is this: 'I directly realise You' as taught before as the Creator of all, as the supporter of everything, as the sovereign over everything, as the destroyer of everything, as the ocean of knowledge and other infinite attributes, as without beginning, middle and end, and as possessing a divine body of this nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पूर्वं श्रुतम् अनन्तरं दिव्य-चक्षुषा साक्षात्-कृतं सर्वम् आकारं सङ्कलय्याह -- **एवम्** इति।
+</details>
+</details>
+
+एकस्मिन् दिव्य-देहे ऽनेकोदरादिकं कथम्?  
+इत्थम् उपपद्यते --  
+एकस्मात् कटि-प्रदेशाद् अनन्त-परिमाणाद् ऊर्ध्वम् उद्गता यथोदित-दिव्योदरादयः; अधश् च यथोदित-दिव्य-पादाः; तत्रैकस्मिन् मुखे नेत्र-द्वयम् इति च न विरोधः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+How, in one divine body, can there be many stomachs etc.; This is possible in the following way: From a hip of infinite extent, stomachs etc., as described, branc off upwards. The divine feet etc., branch off downwards. So there is no contradiction in attributing a pair of eyes for each face.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एकस्य देहस्यानेक-बाहु-मुखादि-योगः श्रुत-पूर्वो दृष्ट-पूर्वश् च, उदरादेर् अनेकत्वं तु कथम् इति चोदयति -- **एकस्मिन्न्** इति। परिहरति -- **इत्थम्** इति। श्रुतानुरूपं सर्वम् उपपादनीयम् इति भावः।  
+**एकस्माद्** इत्यादि। अयम् अभिप्रायः --  
+"अनेक-बाहूदर-वक्त्र-नेत्रम्" इत्य् अवयवानेकत्व-मात्र-वचनाद् रूपम् एकम् इति गम्यते, एक-विग्रह-विषय-पूर्वापर-परामर्शाच् च। न च "पश्य मे पार्थ रूपाणि" \[11।5\] इत्य् उपक्रमाद् इहाप्य् अनेक-विग्रह-विषयम् अनेकोदरत्वादिकम् इति वाच्यम्; तथा सति "अनेक-विग्रहम्" इत्य् एतावतो वक्तव्यत्वात्।  
+न ह्य् अनेकेषु शरीरेष्व् अनेक-बाहूदरत्वादिकं विशेषतो वक्तव्यं, न च भगवच्-छास्त्रे ऽनेकोदरादिमद्-रूपं न दृष्टम् इति वाच्यम्; तस्य शास्त्रस्येदानीं निश्शेष-प्रवृत्त्य्-अभावात्, नारदादि-दृष्ट-रूपाण्य् अपि तत्रेदानीं न पश्यामः, इतो ऽन्यथापि श्री-विश्वरूपं नारदेन दृष्टं, ततो ऽन्यद् एव धृतराष्ट्रेण दृष्टम्, अतो यथा संहिता-भेदेन वराह-नारसिंहादेर् अन्यथान्यथा-सन्निवेश-वर्ण-भुजादि-वैचित्र्यं; तद्वच् छ्री-विश्वरूप-विग्रहे ऽपि वचन-बलाद् एव तथा-तथा वैचित्र्यम् अङ्गीकुर्मः, अतः शाखा-मूल-नानात्वे ऽपि काण्डैक्याद् वृक्षैक्यवद् बाहूदरादि-भेदे ऽपि भेदोक्ति-रहित-कटि-प्रदेशैक्याद् इह रूपैक्यम् -- इति।  
+एतच् च सर्वं **यथोदित**-शब्देन सूचितम्।  
+**एकस्मिन् मुखे नेत्र-द्वयम्** इति -- एकैकस्मिन्न् इत्य् अर्थः।
+</details>
+</details>
+
+एवम्-भूतं त्वां दृष्ट्वा देवादयो ऽहं च प्रव्यथिता भवामीत्य् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'On perceiving You to be thus, the gods etc., and myself, have become frightened - says Arjuna in the following words:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘I see Thee, beginningless, middle-less and endless; of infinite energy; and of countless arms; having eyes like the moon and the sun; the mouth with burning fire; and Thy glorious light warming up the Kosmos.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P28]] Sloka 11.19
+
+अनादिमध्यान्तमनन्तवीर्यम्  
+अनादिमध्यान्तमनन्तवीर्यम् अनन्तबाहुं  
+अनन्तबाहुं  
+अनन्तबाहुं शशिसूर्यनेत्रम्  
+शशिसूर्यनेत्रम्  
+शशिसूर्यनेत्रम् ।  
+पश्यामि  
+पश्यामि त्वां  
+त्वां  
+त्वां दीप्तहुताशवक्त्रम्  
+दीप्तहुताशवक्त्रम्  
+दीप्तहुताशवक्त्रम् स्वतेजसास्  
+वतेजसास्  
+वतेजसा विश्वमिदं  
+विश्वमिदं  
+विश्वमिदं तपन्तम्  
+तपन्तम्  
+तपन्तम् ।।।।।।।। 19 ॥  
+19 ॥  
+अनादि-मध्यान्तम् One who has no beginning or middle or end, अनन्तवीर्यम् has unlimited valour  
+अनन्तबाहुं innumerable shoulders शशिसूर्यनेत्रं having the Sun and Moon as eyes दीप्तहुताशवक्त्रम्  
+having mouth like raging fire इदं विश्वं स्वतेजसा तपन्तं scorching this entire world with tejas त्वां  
+पश्यामि I am seeing you as such.  
+अनादिमध्यान्तम्  
+अनादिमध्यान्तम् – आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम् । । । । अनन्तवीर्यम्  
+अनन्तवीर्यम्  
+अनन्तवीर्यम् – अनवधिकातिशयवीर्यम्  
+अनवधिकातिशयवीर्यम्  
+अनवधिकातिशयवीर्यम्; ; ; ; वीर्यशब्दः  
+वीर्यशब्दः  
+वीर्यशब्दः प्रदर्शनार्थः  
+प्रदर्शनार्थः  
+प्रदर्शनार्थः । । । ।  
+अनवधिकातिशय  
+अनवधिकातिशय ज्ञानबलैश्वर्यवीर्यशक्तितेजसां  
+ज्ञानबलैश्वर्यवीर्यशक्तितेजसां  
+ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधिम्  
+निधिम्  
+निधिम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । अनन्तबाहुम्  
+अनन्तबाहुम्  
+अनन्तबाहुम् – असंख्येयबाहुम्  
+असंख्येयबाहुम्  
+असंख्येयबाहुम्; ; ; ; सोऽपि  
+सोऽपि  
+सोऽपि प्रदर्शनार्थः  
+प्रदर्शनार्थः  
+प्रदर्शनार्थः; ; ; ;  
+अनन्तबाहूदरपादवक्त्रादिकम्  
+अनन्तबाहूदरपादवक्त्रादिकम् । । । । शशिसूर्यनेत्रं  
+शशिसूर्यनेत्रं  
+शशिसूर्यनेत्रं - शशिवत्  
+शशिवत्  
+शशिवत् सूर्यवत्  
+सूर्यवत्  
+सूर्यवत् च प्रसादप्रतापयुक्तसर्वनेत्रम्  
+प्रसादप्रतापयुक्तसर्वनेत्रम्  
+प्रसादप्रतापयुक्तसर्वनेत्रम् । । । । देवादीन्  
+देवादीन्  
+देवादीन् अनुकूलान्  
+अनुकूलान्  
+नमस्कारादि  
+नमस्कारादि कुर्वाणान्  
+कुर्वाणान्  
+कुर्वाणान् प्रति  
+प्रति  
+प्रति प्रसादः  
+प्रसादः  
+प्रसादः । । । । तद्विपरीतान्  
+तद्विपरीतान्  
+तद्विपरीतान् असुरराक्षसादीन्  
+असुरराक्षसादीन्  
+असुरराक्षसादीन् प्रति  
+प्रति  
+प्रति प्रतापः  
+प्रतापः  
+प्रतापः; '; '; '; 'रक्षांसि  
+रक्षांसि  
+रक्षांसि भीतानि  
+भीतानि  
+भीतानि दिशो  
+दिशो  
+दिशो द्रवन्तिद्र  
+वन्तिद्र  
+वन्ति सर्वे  
+सर्वे  
+नमस्यन्ति  
+नमस्यन्ति च सिद्धसंघाः।।  
+सिद्धसंघाः।।  
+सिद्धसंघाः।।' (11  
+
+' (11 ' (11-36)
+
+36)
+
+36) इति  
+इति  
+इति हि  
+हि  
+हि वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते । दीप्तहुताशवक्त्रं  
+दीप्तहुताशवक्त्रं  
+दीप्तहुताशवक्त्रं - प्रदीप्तकालानलवत्  
+प्रदीप्तकालानलवत्  
+प्रदीप्तकालानलवत् संहारानुगुणवक्त्रम्  
+संहारानुगुणवक्त्रम्  
+संहारानुगुणवक्त्रम् । स्  
+वतेजसास्  
+वतेजसा विश्वम्  
+विश्वम्  
+विश्वम् इदं  
+इदं  
+इदं तपन्तम्  
+तपन्तम्  
+तपन्तम् - तेजः  
+तेजः  
+तेजः पराभिभवनसामर्थ्यम्  
+पराभिभवनसामर्थ्यम्  
+पराभिभवनसामर्थ्यम्; ; ; ; स्वकीयेनस्  
+वकीयेनस्  
+वकीयेन तेजसा  
+तेजसा  
+तेजसा विश्वम्  
+विश्वम्  
+विश्वम् इदं  
+इदं  
+इदं तपन्तं  
+तपन्तं  
+तपन्तं त्वां  
+त्वां  
+त्वां पश्यामि  
+पश्यामि  
+पश्यामि - एवंभूतं  
+एवंभूतं  
+सर्वस्य  
+सर्वस्य स्रष्टारम्  
+स्रष्टारम्  
+स्रष्टारम्, , , , सर्वस्य  
+सर्वस्य  
+सर्वस्य आधारभूतं  
+आधारभूतं  
+आधारभूतं, , , , सर्वस्य  
+सर्वस्य  
+सर्वस्य प्रशासितारम्  
+प्रशासितारम्  
+प्रशासितारम्, , , , सर्वस्य  
+सर्वस्य  
+सर्वस्य संहर्तारम्  
+संहर्तारम्  
+संहर्तारम्, , , , ज्ञानाद्यपरिमितगुण  
+ज्ञानाद्यपरिमितगुण  
+ज्ञानाद्यपरिमितगुण-सागरम्  
+सागरम्  
+सागरम्, , , ,  
+आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम् एवंभूतदिव्य  
+देहं  
+एवंभूतदिव्य  
+देहं त्वां  
+त्वां  
+त्वां यथोपदेशं  
+यथोपदेशं  
+यथोपदेशं साक्षात्करोमि  
+साक्षात्करोमि  
+साक्षात्करोमि इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् दिव्य  
+देहे  
+दिव्य  
+देहे अनेकोदरादिकं  
+अनेकोदरादिकं  
+अनेकोदरादिकं कथम्  
+कथम्  
+कथम्?  
+
+?
+
+इत्थम्  
+इत्थम् उपपद्यते  
+उपपद्यते  
+उपपद्यते - एकस्मात्  
+एकस्मात्  
+एकस्मात् कटिप्रदेशात्  
+कटिप्रदेशात्  
+कटिप्रदेशात् अनन्तपरिमाणाद्  
+अनन्तपरिमाणाद्  
+अनन्तपरिमाणाद् ऊर्ध्वम्  
+ऊर्ध्वम्  
+ऊर्ध्वम् उद्गता  
+उद्गता  
+उद्गता यथोदितोदरादयः  
+यथोदितोदरादयः  
+यथोदितोदरादयः, , , , अधश्च  
+अधश्च  
+यथोदितदिव्य  
+पादाः  
+पादाः, , , ,  
+तत्रतत्रतत्रतत्र एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् मुखे  
+मुखे  
+मुखे नेत्रद्वयम्  
+नेत्रद्वयम्  
+नेत्रद्वयम् इति  
+इति  
+इति च न विरोधः  
+विरोधः  
+विरोधः ।  
+
+Page 28 of 89
+
+[[P29]] अनादिमध्यान्तम्  
+अनादिमध्यान्तम् – आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम् – Means without beginning or middle or end.  
+
+Means without beginning or middle or end.
+
+Means without beginning or middle or end. अनन्तवीर्यम्  
+अनन्तवीर्यम्  
+अनन्तवीर्यम् –  
+अनवधिकातिशयवीर्यम्  
+अनवधिकातिशयवीर्यम् – one whose valour is of unlimited excellence;  
+
+one whose valour is of unlimited excellence;
+
+one whose valour is of unlimited excellence; वीर्यश  
+वीर्यश  
+वीर्यशब्दः  
+ब्दः  
+ब्दः प्रदर्शनार्थः  
+प्रदर्शनार्थः  
+प्रदर्शनार्थः – The word  
+
+The word
+
+वीर्य  
+वीर्य is indicative of all other attributes.  
+
+is indicative of all other attributes.
+
+is indicative of all other attributes. अनवधिकातिशय  
+अनवधिकातिशय  
+अनवधिकातिशय ज्ञानबलैश्वर्यवीर्यशक्तितेजसां  
+ज्ञानबलैश्वर्यवीर्यशक्तितेजसां  
+ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधिम्  
+निधिम्  
+निधिम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – An  
+
+An abode of unsurpassable knowledge, strength, sovereignty, valour, power, brilliance is the meaning.
+
+meaning. अनन्तबाहुम्  
+अनन्तबाहुम्  
+अनन्तबाहुम् – असंख्ये  
+असंख्ये  
+असंख्येयबाहुम्  
+यबाहुम्  
+यबाहुम्; ; ; ; - Infinite arms  
+
+Infinite arms Infinite arms – means one who has innumerable arms.
+
+means one who has innumerable arms.
+
+सोऽपि  
+सोऽपि प्रदर्शनार्थः  
+प्रदर्शनार्थः  
+प्रदर्शनार्थः – this is also for illustration.  
+
+this is also for illustration.
+
+this is also for illustration. अनन्तबाहूदरपादवक्त्रादिकम्  
+अनन्तबाहूदरपादवक्त्रादिकम्  
+अनन्तबाहूदरपादवक्त्रादिकम् – means one who has infinite  
+
+means one who has infinite arms, stomachs, feet, months etc.
+
+arms, stomachs, feet, months etc. शशिसूर्यनेत्रं  
+शशिसूर्यनेत्रं  
+शशिसूर्यनेत्रं - शशिवत्  
+शशिवत्  
+शशिवत् सूर्यवत्  
+सूर्यवत्  
+सूर्यवत् च प्रसादप्रतापयुक्तसर्वनेत्रम्  
+प्रसादप्रतापयुक्तसर्वनेत्रम्  
+प्रसादप्रतापयुक्तसर्वनेत्रम् – means one  
+
+means one whose all eyes are pleasant like the moon and burning like the Sun.
+
+whose all eyes are pleasant like the moon and burning like the Sun. देवादीन्  
+देवादीन्  
+देवादीन् अनुकूलान्  
+अनुकूलान्  
+अनुकूलान् नमस्कारादि  
+नमस्कारादि  
+कुर्वाणान्  
+कुर्वाणान् प्रति  
+प्रति  
+प्रति प्रसादः  
+प्रसादः  
+प्रसादः – being pleasant and gracing the Gods who do salutations etc. to HIM ।  
+being pleasant and gracing the Gods who do salutations etc. to HIM ।  
+तद्विपरीतान्  
+तद्विपरीतान् असुरराक्ष  
+असुरराक्ष  
+असुरराक्षसादीन्  
+सादीन्  
+सादीन् प्रति  
+प्रति  
+प्रति प्रतापः  
+प्रतापः  
+प्रतापः – showing anger towards asuras and rakshasas who are  
+
+showing anger towards asuras and rakshasas who are opposed to Gods. '
+
+opposed to Gods. 'रक्षांसि  
+रक्षांसि  
+रक्षांसि भीतानि  
+भीतानि  
+भीतानि दिशो  
+दिशो  
+दिशो द्रवन्तिद्र  
+वन्तिद्र  
+वन्ति सर्वे  
+सर्वे  
+सर्वे नमस्यन्ति  
+नमस्यन्ति  
+नमस्यन्ति च सिद्धसंघाः।।  
+सिद्धसंघाः।।  
+सिद्धसंघाः।।' (11  
+
+' (11 ' (11-36)
+
+36)
+
+36) इति  
+इति  
+इति हि  
+हि  
+हि वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते – It is  
+
+It is going to be told as The demons run helter skelter with fear and the g going to be told as The demons run helter skelter with fear and the group of siddhas prostrate to roup of siddhas prostrate to HIM.
+
+HIM. दीप्तहुताशवक्त्रं  
+दीप्तहुताशवक्त्रं  
+दीप्तहुताशवक्त्रं - प्रदीप्तकालानलवत्  
+प्रदीप्तकालानलवत्  
+प्रदीप्तकालानलवत् संहारानुगुणवक्त्रम्  
+संहारानुगुणवक्त्रम्  
+संहारानुगुणवक्त्रम् – having mouth appropriate for destruction  
+
+having mouth appropriate for destruction like the fire raging at the time of dissolution.
+
+like the fire raging at the time of dissolution. स्वतेजसास्  
+वतेजसास्  
+वतेजसा विश्वम्  
+विश्वम्  
+विश्वम् इदं  
+इदं  
+इदं तपन्तम्  
+तपन्तम्  
+तपन्तम् - तेजः  
+तेजः  
+तेजः पराभिभवनसामर्थ्यम्  
+पराभिभवनसामर्थ्यम्  
+पराभिभवनसामर्थ्यम्; The  
+
+; The word Tejas word Tejas here means the power capable of vanquishing others. here means the power capable of vanquishing others.
+
+here means the power capable of vanquishing others. स्वकीयेनस्  
+वकीयेनस्  
+वकीयेन तेजसा  
+तेजसा  
+तेजसा विश्वम्  
+विश्वम्  
+विश्वम् इदं  
+इदं  
+इदं तपन्तं  
+तपन्तं  
+त्वां  
+त्वां पश्यामि  
+पश्यामि  
+पश्यामि – I behold you, who with your radiance, are scorching this entire world.  
+
+I behold you, who with your radiance, are scorching this entire world.
+
+I behold you, who with your radiance, are scorching this entire world. एवंभूतं  
+एवंभूतं  
+एवंभूतं सर्वस्य  
+सर्वस्य  
+स्रष्टारम्  
+स्रष्टारम्, , , , - Being thus, the creator of everything,  
+
+Being thus, the creator of everything,
+
+Being thus, the creator of everything, सर्वस्य  
+सर्वस्य  
+सर्वस्य आधारभूतं  
+आधारभूतं  
+आधारभूतं, , , , - the support of everything,  
+
+the support of everything,
+
+the support of everything, सर्वस्य  
+सर्वस्य  
+प्रशासितारम्  
+प्रशासितारम्, , , , - the ruler of everyone,  
+
+the ruler of everyone,
+
+the ruler of everyone, सर्वस्य  
+सर्वस्य  
+सर्वस्य संहर्तारम्  
+संहर्तारम्  
+संहर्तारम्, , , , -the destroyer of everything,  
+
+the destroyer of everything,
+
+the destroyer of everything, ज्ञानाद्यपरिमितगुण  
+ज्ञानाद्यपरिमितगुण  
+ज्ञानाद्यपरिमितगुण-  
+सागरम्  
+सागरम्, , , , - an ocean of immeasurable attributes such as  
+
+an ocean of immeasurable attributes such as
+
+an ocean of immeasurable attributes such as ज्ञान  
+ज्ञान  
+ज्ञान and others,  
+
+and others,
+
+and others, आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम् –  
+
+without without beginning, middle or end, beginning, middle or end,
+
+beginning, middle or end, एवंभूतदिव्य  
+देहं  
+एवंभूतदिव्य  
+देहं – possessing such divine body,  
+
+possessing such divine body,
+
+possessing such divine body, त्वां  
+त्वां  
+त्वां यथोपदेशं  
+यथोपदेशं  
+साक्षात्करोमि  
+साक्षात्करोमि इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – I behold you with my eyes as taught.  
+
+I behold you with my eyes as taught.
+
+एकस्मिन्  
+एकस्मिन् दिव्य  
+देहे  
+दिव्य  
+देहे अनेकोदरादिकं  
+अनेकोदरादिकं  
+अनेकोदरादिकं कथम्  
+कथम्  
+कथम्?  
+
+?
+
+? – In one divine body how can many stomachs etc be present? In one divine body how can many stomachs etc be present?
+
+इत्थम्  
+इत्थम् उपपद्यते  
+उपपद्यते  
+उपपद्यते - एकस्मात्  
+एकस्मात्  
+एकस्मात् कटिप्रदेशात्  
+कटिप्रदेशात्  
+कटिप्रदेशात् अनन्तपरिमाणाद्  
+अनन्तपरिमाणाद्  
+अनन्तपरिमाणाद् ऊर्ध्वम्  
+ऊर्ध्वम्  
+ऊर्ध्वम् उद्गता  
+उद्गता  
+उद्गता यथोदितोदरादयः  
+यथोदितोदरादयः  
+यथोदितोदरादयः, , , , - this is how it  
+
+this is how it becomes reasonable becomes reasonable – above one hip portion which is of infinite proportion, many stomach and above one hip portion which is of infinite proportion, many stomach and others were extending as told,
+
+others were extending as told, अधश्च  
+अधश्च  
+यथोदितदिव्य  
+पादाः  
+यथोदितदिव्य  
+पादाः, , , , - and below  
+
+and below and below the hip portion also divine feet the hip portion also divine feet extended as taught;
+
+extended as taught; तत्रतत्रतत्रतत्र एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् मुखे  
+मुखे  
+मुखे नेत्रद्वयम्  
+नेत्रद्वयम्  
+नेत्रद्वयम् इति  
+इति  
+इति च न विरोधः  
+विरोधः  
+विरोधः – and in each face a pair of eyes. This  
+
+and in each face a pair of eyes. This way there is no contradiction.
+
+Page 29 of 89
+
+[[P30]] अनादिमध्यान्तम् – What is negated here is not something different from आदि, मध्य and अन्त. That  
+would be opposed to what Bhagavan said सर्गाणाम् आदिरन्तश्च  
+मध्यं चैवाहमर्जुन (10-32) and अहमादिश्च  
+मध्यं च भूतानामन्त एव च (10-20). So bhashya is आदिमध्यान्तरहितम्. What was told earlier as नान्तं न  
+मध्यं न पुनस्तवादिम् (11-16) is about essential nature. And what is told here is concerning  
+Bhagavan’s दिव्य  
+मङ्गलविग्रह. So there is no पुनरुक्तिदोष. Or they can also be explained thus – In  
+नान्तं न मध्यं न पुनस्तवादिम् modifications of the form of creation, sustenance and destruction are  
+
+negated and here what is negated is their cause. OR, it can also be taken to mean Bhagavan’s
+
+form as कालाभिमानिदेवता. It is said in Vishnu Purana अनादिर्भगवान्काल: (वि.पु. 1-2-26) – the enernity  
+of the vibhuti काल is intended.  
+अनन्तबाहुम् – Earlier it was told अनेकबाहूदर – the arms are many was told. Now the word अनन्त  
+shows they are innumerable. So there is no पुनरुक्ति. Hence bhashya is असंख्येयबाहुम्.  
+शशिसूर्यनेत्रम् – The eyes of Lord are not metaphorically told as sun and moon. That is because in  
+
+HIS Vishvarupa there exist innumerable eys and such metaphor does not fit into the context.
+
+What is intended here is समानधर्मत्व that is similarity in some attribute. It is also not meant that  
+some eyes are like the Sun and some like moon. So the meaning is that all eyes had साधर्म्य –  
+
+similarity in quality with Sun and the moon. Then if a doubt is raised as how can at the same time opposite qualities of Sun being fierce and Moon being pleasant exist in the same eye to which it is explained as that happens with respect to Gods and with respect demons at the same time.
+
+एवंभूतं सर्वस्य स्रष्टारम्, सर्वस्य आधारभूतं, सर्वस्य प्रशासितारम्, सर्वस्य संहर्तारम्, ज्ञानाद्यपरिमितगुण-सागरम्,  
+आदिमध्यान्तरहितम् एवंभूतदिव्य  
+देहं त्वां यथोपदेशं साक्षात्करोमि इत्यर्थः – This sentence explains that what  
+
+was heard earlier through Krishna’s teaching is the form perceived directly with the divine eyes granted to Arjuna.
+
+What was told as अनेक बाहूदर वक्त्रनेत्रम् earlier – there the manifold nature is told of the parts of  
+the body only and so the रूप or Form is one only. Earlier and later also what is talked about is  
+about one body only. Even what is told as पश्य मे पार्थ रूपाणि cannot be taken to mean many  
+bodies. If that was so, it would have been अनेक विग्रहम् but that is not how it is told. And in case of  
+
+Page 30 of 89 [[P31]] many bodies, there is no need to even say many arms, many stomachs etc. as it would have been understood. And one cannot argue that a form with many stomachs is not taught in
+
+भगवच्छास्त्र as that शास्त्र is not fully applicable here. Even what was seen by Narada and others  
+told there is not seen here. The विश्वरूप seens by each person is different. नारद and others saw  
+different kinds of HIS form. So just as in Bhagavan’s incarnations such as श्रीवराह, श्रीनृसिम्ह and  
+others there is variety in form, colour, arms and so on, even in the विग्रह of विश्वरूप as per the  
+
+pramanas the variety has to be accepted. So just as a tree which has several branches is still
+
+known as single tree because the stem is one, here also the कटिप्रदेश or hip which is not told to  
+
+be many is taken as one and so one form is to be understood. All these are indicated in the
+
+words of the sloka itself is indicated in bhashya by the word यथोदित उरादय:, दिव्य  
+पादा: in bhashya.  
+Sri Brahmanandagiribhashya quotes several shruti pramanas here. He says ब्रह्मत्वनिश्च  
+ये हेतुभूतं  
+तद्धर्मदर्शनं प्रमाणयति. अनादिमध्यान्तम् – आकाशवत्सर्वगतश्च  
+नित्य:, व्य  
+ाप्य नारायण: स्थित: (म.ना.). For  
+अनन्तवीर्यम् – विष्णोर्नुकं वीर्याणि प्रवोचम् (ऋक्सं. 2-2-24-1), अनन्तबाहु etc – विश्वतश्च  
+क्षुरुत विश्वतोमुखो (ऋ,  
+यजु.). शशिसूर्यनेत्रम् – चक्षो: सूर्ये अजायत (पु.सू.), दीप्तहुताशवक्त्रम् – मुखादिन्द्रश्च  
+ाग्निश्च  
+and स्वतेजसा विश्वमिदं  
+तपन्तम् – येन सूर्यस्तपति तेजसेद्ध:.
 </details>
 </details>
 
@@ -56,6 +784,15 @@ I behold You warming (or governing) the universe with Your own radiance. The mea
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/19_anAdimadhyAntaman.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.19॥ --,**अनादि-मध्यान्तम्** आदिश् च मध्यं च अन्तश् च न विद्यते  
+यस्य सः अयम् अनादि-मध्यान्तः तं त्वां अनादि-मध्यान्तम्; **अनन्त-वीर्यं** न तव वीर्यस्य अन्तः अस्ति इति अनन्त-वीर्यः  
+तं त्वाम् अनन्त-वीर्यम्; तथा **अनन्त-बाहुम्** अनन्ताः बाहवः यस्य तव सः त्वम्; अनन्त-बाहुः तं त्वाम् अनन्त-बाहुम्; **शशि-सूर्य-नेत्रं** शशिसूर्यौ नेत्रे यस्य तव सः त्वं शशिसूर्य-नेत्रः तं त्वां शशिसूर्य-नेत्रं चन्द्राद् इत्य् अनयनम्; **पश्यामि त्वां दीप्त-हुताश-वक्त्रं** दीप्तश् च असौ हुताशश् च वक्त्रं यस्य तव सः त्वं दीप्त-हुताश-वक्त्रः  
+तं त्वां दीप्त-हुताश-वक्त्रम्; **स्व-तेजसा विश्वम् इदं** समस्तं **तपन्तम्**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.19॥ --,**अनादिमध्यान्तम्** आदिश्च मध्यं च अन्तश्च न विद्यते यस्य सः अयम् अनादिमध्यान्तः तं त्वां अनादिमध्यान्तम्; **अनन्तवीर्यं** न तव वीर्यस्य अन्तः अस्ति इति अनन्तवीर्यः तं त्वाम् अनन्तवीर्यम्; तथा **अनन्तबाहुम्** अनन्ताः बाहवः यस्य तव सः त्वम्; अनन्तबाहुः तं त्वाम् अनन्तबाहुम्; **शशिसूर्यनेत्रं** शशिसूर्यौ नेत्रे यस्य तव सः त्वं शशिसूर्यनेत्रः तं त्वां शशिसूर्यनेत्रं चन्द्रादित्यनयनम्; **पश्यामि त्वां दीप्तहुताशवक्त्रं** दीप्तश्च असौ हुताशश्च वक्त्रं यस्य तव सः त्वं दीप्तहुताशवक्त्रः तं त्वां दीप्तहुताशवक्त्रम्; **स्वतेजसा विश्वम् इदं** समस्तं **तपन्तम्**॥
@@ -91,36 +828,49 @@ Universe; sva-tejasa, by Your own birlliance.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.19॥ एतदेवाह -- **अनादीति।** देशतः
-कालतश्चादिमध्यान्तहीनत्वादनादिमध्यान्तम्। दीप्तो हुताशो वक्त्रे यस्येति
-भास्वरदन्तत्वं व्यज्यते। स्वतेजसा चैतन्यज्योतिषा इदं विश्वं विश्वरूपं
-तपन्तं प्रकाशयन्तम्। अनादित्वादिसर्वविशेषणविशिष्टं विश्वं तपिकर्मीभूतं
-तापयन्तं त्वां परज्योतीरूपं पश्यामि जानामि। चित्रपटस्थानीयं विश्वरूपं
-सकलकारकात्मकधीवासनोपेतं येन ज्योतिषा प्रकाशते तदेव त्वमसीति जानामीति
+॥11.19॥ एतद् एवाह -- **अनादीति।** देशतः
+कालतश्चादिमध्यान्त-हीनत्वाद् अनादि-मध्यान्तम्।  
+दीप्तो हुताशो वक्त्रे यस्येति
+भास्वरद्-अन्तत्वं व्यज्यते।  
+स्व-तेजसा चैतन्य-ज्योतिषा इदं विश्वं विश्वरूपं
+तपन्तं प्रकाशयन्तम्।  
+अनादित्वादि-सर्व-विशेषण-विशिष्टं विश्वं तपिकर्मी-भूतं
+तापयन्तं त्वां पर-ज्योतीरूपं पश्यामि जानामि।  
+चित्र-पट-स्थानीयं विश्वरूपं
+सकल-कारकात्मकधीवासनोपेतं येन ज्योतिषा प्रकाशते तद् एव त्वम् असीति जानामीति
 भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥11.19॥ भगवतः परमरुपुषत्वं प्रकारान्तरेण निरुपयति -- अनादीति।
-आदिमध्यान्तवर्जितं अनन्ववीर्यं अपरिमितपराक्रमं यतोऽनन्ता बाहवो यस्य
-चन्द्रसूर्यौ नेत्रे दीप्तश्चासौ वह्निश्च वक्रं यस्य तम्। अतः स्वतेजसा
+आदि-मध्यान्त-वर्जितं अनन्ववीर्यं  
+अपरिमित-पराक्रमं यतो ऽनन्ता बाहवो यस्य
+चन्द्र-सूर्यौ नेत्रे दीप्तश्चासौ वह्निश् च वक्रं यस्य तम्।  
+अतः स्व-तेजसा
 इदं विश्वं संतापयन्तं त्वां पश्यामि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.19॥ किंच -- अनादीति। आदिरुत्पत्तिर्मध्यं स्थितिरन्तो
-विनाशस्तद्रहितं अनादिमध्यान्तं। अनन्तं वीर्यं प्रभावो यस्य तं। अनन्ता
-बाहवो यस्य तं। उपलक्षणमेतन्मुखादीनामपि। शशिसूर्यौ नेत्रे यस्य तं। दीप्तो
-हुताशो वक्त्रं यस्य; वक्त्रेषु यस्येति वा तं। स्वतेजसा विश्वमिदं तपन्तं
+॥11.19॥ किंच -- अनादीति।  
+आदिरुत्पत्तिर् मध्यं स्थितिर् अन्तो
+विनाशस् तद् रहितं अनादि-मध्यान्तं।  
+अनन्तं वीर्यं प्रभावो यस्य तं।  
+अनन्ता
+बाहवो यस्य तं।  
+उपलक्षणम् एतन्मुखादीनाम् अपि।  
+शशिसूर्यौ नेत्रे यस्य तं।  
+दीप्तो
+हुताशो वक्त्रं यस्य; वक्त्रेषु यस्येति वा तं।  
+स्व-तेजसा विश्वम् इदं तपन्तं
 संतापयन्तं त्वा त्वां पश्यामि।
 </details>
 
-
 <details><summary>रामरायः - १९</summary>
 
-अनादीति। अनादित्वादिविशेषणविशिष्टं त्वां पश्यामीत्यन्वयः॥१९॥
+अनादीति।  
+अनादित्वादि-विशेषण-विशिष्टं त्वां पश्यामीत्यन्वयः॥१९॥
 
 [[५३१]]
 </details>
@@ -132,11 +882,35 @@ I see Thee without beginning, middle or end, infinite in power, of manifold arms
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-त्वमिति । कालत्रये ऽपि न क्षरतीत्यक्षरम् । सर्वस्य क्षरत्वेन विभानात् अक्षरत्वं कुत इति तत्राह—परममिति । स्वांधिष्ठेयक्षरजातात् परत्वेन विभानादक्षरत्वमुपपद्यते । परमाक्षरस्य स्वेतरवस्तुशून्यत्वेन वेदितव्यता कुत इति तत्राह—वेदितव्यमिति । मुमुक्षुकोटिप्रत्यग्भेदेन वेदनीयत्वात् तादृशं परमाक्षरं मुमुक्षुकोटिवेदनीयं त्वमेवासि । परमाक्षरस्य विश्वाश्रयताऽनुपपत्तिमाशङ्क्य स्वज्ञदृष्ट्या तदभावे ऽपि स्वाज्ञदृष्ट्या तत्संभवात् । विश्वाश्रयो ऽपि त्वमेवेत्याह—निधानमिति । सर्वस्यास्य विश्वस्य परं प्रकृष्टं निधीयते ऽस्मिन् सर्वमिति निधानमधिष्ठानं त्वमेवासीत्यर्थः । नश्वरविश्वाधिष्ठानत्वे तथात्वं स्यादिति तत्राह—अव्यय इति । व्यावृत्तानुवृत्तयोः योगाभावेन स्वतः परतो वा न व्येतीत्यव्ययः त्वमसि । यत एवमतः शश्वद्भवः शाश्वतो नित्यो निष्ठाद्वयात्मको धर्मः, तस्य गोप्ता पालयिता ऽपि त्वमसीत्यर्थः । धर्मस्येदानींतनत्वेन तद्गोप्तृत्वे तथात्वं स्यादिति तत्राह—सनातन इति । धर्मस्यापि सनातनप्रभवत्वेन सनातनत्वात् सनातनश्चिरंतनः पुरुषस्त्वमेवासीति मे मम मतो निश्चय इत्यर्थः ।  
+त्वम् इति ।  
+काल-त्रये ऽपि न क्षरतीत्यक्षरम् ।  
+सर्वस्य क्षरत्वेन विभानात् अक्षरत्वं कुत इति तत्राह—परममिति ।  
+स्वांधिष्ठेयक्षर-जातात् परत्वेन विभानाद् अक्षरत्वम् उपपद्यते ।  
+परमाक्षरस्य स्वेतरवस्तु-शून्यत्वेन वेदितव्यता कुत इति तत्राह—वेदितव्यमिति ।  
+मुमुक्षु-कोटि-प्रत्यग्-भेदेन वेदनीयत्वात् तादृशं परमाक्षरं मुमुक्षु-कोटि-वेदनीयं त्वमेवासि ।  
+परमाक्षरस्य विश्वाश्रयताऽनुपपत्तिम् आशङ्क्य  
+स्वज्ञ-दृष्ट्या तद् अभावे ऽपि स्वाज्ञ-दृष्ट्या तत्-संभवात् ।  
+विश्वाश्रयो ऽपि त्वमेवेत्याह—निधानमिति ।  
+सर्वस्यास्य विश्वस्य परं प्रकृष्टं निधीयते ऽस्मिन् सर्वम् इति निधानम् अधिष्ठानं त्वमेवासीत्यर्थः ।  
+न श्वरविश्वाधिष्ठानत्वे तथात्वं स्याद् इति तत्राह—अव्यय इति ।  
+व्यावृत्तानुवृत्तयोः योगाभावेन स्वतः परतो वा न व्येतीत्यव्ययः त्वम् असि ।  
+यत एवम् अतः शश्वद्-भवः शाश्वतो नित्यो निष्ठाद्वयात्मको धर्मः,  
+तस्य गोप्ता पालयिता ऽपि त्वम् असीत्यर्थः ।  
+धर्मस्येदानींतनत्वेन तद् गोप्तृत्वे तथात्वं स्याद् इति तत्राह—सनातन इति ।  
+धर्मस्यापि सनातन-प्रभवत्वेन सनातनत्वात् सनातनश्चिरंतनः पुरुषस्त्वमेवासीति  
+मे मम मतो निश्चय इत्य् अर्थः ।  
 भगवन्तं निष्कलत्वेन स्तुत्वा पुनः सकलत्वेन विशिनष्टि—
 
-अनादीति । आदिमध्यान्ताः संभवस्थितिप्रलया यस्य न विद्यन्ते तमनादिमध्यान्तम् । न विद्यते अन्तः परिमितिः यत्संबन्धिनो वीर्यस्य पराक्रमस्याघटितघटनाचातुर्यस्य वा तमनन्तवीर्यम् । अनन्ता बाहवो यस्य तमनन्तबाहुम् । शशिसूर्यौ नेत्रे यस्य तं चन्द्रादित्यनयनम् । दीप्तश्चासौ हुताशश्च, स एव वक्त्रं यस्य तं दीप्तहुताशवक्त्रम् । स्वस्यापरिमिततेजसा परिदृश्यमानमिदं विश्वं तपन्तं संतापयन्तं त्वा त्वां पश्यामि ।  
-प्रकृतभगवद्रूपस्यापरिच्छिन्नतां प्रपञ्चयति—
+अनादीति ।  
+आदि-मध्यान्ताः संभव-स्थिति-प्रलया यस्य न विद्यन्ते तम् अनादि-मध्यान्तम् ।  
+न विद्यते अन्तः परिमितिः यत्-संबन्धिनो वीर्यस्य पराक्रमस्याघटित-घटना चातुर्यस्य वा तम् अनन्त-वीर्यम् ।  
+अनन्ता बाहवो यस्य तम् अनन्त-बाहुम् ।  
+शशिसूर्यौ नेत्रे यस्य तं चन्द्राद् इत्य् अनयनम् ।  
+दीप्तश् चासौ हुताशश् च, स एव वक्त्रं यस्य तं दीप्त-हुताश-वक्त्रम् ।  
+स्वस्यापरिमित-तेजसा परिदृश्यमानम् इदं विश्वं  
+तपन्तं संतापयन्तं त्वा त्वां पश्यामि ।  
+प्रकृत-भगवद्-रूपस्यापरिच्छिन्नतां प्रपञ्चयति—
+</details>
 </details>
 </details>
 
@@ -365,3 +1139,27 @@ I see you void of beginning, middle, end--of infinite power, of unnumbered arms,
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P229]] SLOKAM 19  
+अनादिमध्यान्तमनन्तवीर्य-  
+मनन्तबाहुं शशिसूर्यनेत्रम्।  
+पश्यामि त्वां दीप्तहुताशवक्त्रं  
+स्वतेजसा विश्वमिदं तपन्तम्॥  
+
+anAdi madhya antam anantavIryam
+
+ananta bAhum SaSisUrya netram ।  
+
+paSyAmi tvAm dIpta hutASa vaktram
+
+svatejasA viSvamidam tapantam ॥  
+Meaning:  
+
+I see You as one with no beginning, middle and end, possessing infinite power, with manifold arms and having the Sun and the Moon as Your eyes, Your mouth a flaming fire and You seem to scorch the whole Universe with Your effulgence. Comments: The words, beginning, middle and end are relative to time and hence when Arjuna sees the Lord in His cosmic form where the time and space do not exist there is no beginning, middle or end.
+
+The moon and the Sun are the main sources of light. The light denote the act of seeing as well as the objects of sight as both depend on light. Hence all the power behind the eyes of all and the objects of sight in the world are personified as the eyes of the Lord and denoted by the Sun and the Moon. [[P230]] The fire in the mouth of the Lord is the power of speech as well as the fire inside the beings by which one is able to digest the food as the Lord Himself says in a later chapter aham vaiSvAnaro bhUtvA prANinAm deham ASrita: (chapter 15.14).
+
+The Lord is the fire that warms the whole Universe so that the life is maintained. This Arjuna experiences as the heat that burns the whole world because he is seeing the whole fire of existence at once.
+</details>

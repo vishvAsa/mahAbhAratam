@@ -28,9 +28,11 @@ title = "32 मां हि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/32_mAM_hi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः।  
 स्त्रियो वैश्यास्तथा शूद्रास्तेऽपि यान्ति परां गतिम्॥9.32॥
+</details>
 </details>
 
 </div>
@@ -38,20 +40,12 @@ title = "32 मां हि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/32_mAM_hi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.32॥**स्त्रियो वैश्याः शूद्राः** च **पापयोनयो ऽपि मां व्यपाश्रित्य परां गतिं यान्ति।**
-</details>
+॥9.32॥
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
-
-> ऎऩ्ऱु भगवद्-आश्रयण-मात्रं सर्व-साधारणम् आग  
-शरण्यऩ् ताऩुम् अरुळिच् चॆय्दाऩ्।
-
-इति रहस्य-त्रय-सारे स्वतन्त्र-प्रपत्त्य्-अधिकार-प्रकरणे। 
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
 
 ॥9.32॥ "अपि चेत् सु-दुर्-आचारः" \[9।30\] इत्य् आगन्तुक-पापोक्तिः।
 
@@ -61,14 +55,27 @@ title = "32 मां हि"
 तत एव जात्याद्य्-उत्कर्षे भक्ति-पौष्कल्ये च  
 कैमुतिक-न्यायम् उक्त्वा  
 
-जात्य्-आदिभिर् उत्कृष्टस् त्वं  
-फले निस्सन्देह उपायम् आतिष्ठ  
+> जात्य्-आदिभिर् उत्कृष्टस् त्वं  
+> फले निस्सन्देह उपायम् आतिष्ठ
+
 इत्य् उच्यते --  
 "मां हि" इत्यादि-श्लोक-द्वयेन।
+</details>
+</details>
+
+**स्त्रियो वैश्याः शूद्राश्** च **पाप-योनयो ऽपि मां व्यपाश्रित्य परां गतिं यान्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Women, Vaisyas and Sudras, and even those who are of sinful birth, can attain the supreme state by taking refuge in Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 स्त्री-वैश्य-शूद्राणां  
 पर-गति-विरोधितया शङ्किताकारानुवादार्थः पाप-योनि-शब्दः।  
-तत्र "ये पाप-योनयो ऽपि स्युः" इत्य् अन्वयः।  
+तत्र "ये पाप-योनयो ऽपि स्युः" इत्य् अन्वयः।
 
 त्रैवर्णिकस्य विद्यादिमतो ऽपि वैश्यस्य  
 शूद्रादिभिः सह पाप-योनित्वेन परिगणनं  
@@ -79,14 +86,252 @@ title = "32 मां हि"
 तस्माद् "वाजपेय-याज्य् आर्त्विजीनः" इति क्षत्रियस्यापि श्रुतः।
 </details>
 
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>वेङ्कटनाथः - रहस्य-त्रय-सारः</summary>
 
-9.32 - 9.33 Women, Vaisyas and Sudras, and even those who are of sinful birth, can attain the supreme state by taking refuge in Me. How much more then the well-born Brahmanas and royal sages who are devoted to me! Therefore, roayl sage that you are, do worship Me, as you have come to this transient and joyless world stricken by the threefold afflictions. Sri Krsna now describes the nature of Bhakti:
+> ऎऩ्ऱु भगवद्-आश्रयण-मात्रं सर्व-साधारणम् आग  
+> शरण्यऩ् ताऩुम् अरुळिच् चॆय्दाऩ्।
+
+इति रहस्य-त्रय-सारे स्वतन्त्र-प्रपत्त्य्-अधिकार-प्रकरणे।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Be they the sin-born, women, vaiṣyas or śūdras, yet by trusting Me, even they shall go to the superior state.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P78]] Sloka 32, 33
+
+मां  
+मां हि  
+हि  
+हि पार्थ  
+पार्थ  
+पार्थ व्य  
+पाश्रित्यव्य  
+पाश्रित्य येऽपि  
+येऽपि  
+येऽपि स्युःस्  
+युःस्  
+युः पापयोनयः  
+पापयोनयः  
+पापयोनयः ।  
+स्त्रियो  
+स्त्रियो वैश्यास्तथा  
+वैश्यास्तथा  
+वैश्यास्तथा शूद्रास्तेऽपि  
+शूद्रास्तेऽपि  
+शूद्रास्तेऽपि यान्ति  
+यान्ति  
+यान्ति परां  
+परां  
+परां गतिम्  
+गतिम्  
+गतिम् ।।।।।।।। 32 ॥  
+32 ॥  
+32 ॥ िं  
+ककिंकिंकिं पुनर्ब्राह्मणाः  
+पुनर्ब्राह्मणाः  
+पुनर्ब्राह्मणाः पुण्या  
+पुण्या  
+पुण्या भक्ता  
+भक्ता  
+भक्ता राजर्षयस्तथा  
+राजर्षयस्तथा  
+राजर्षयस्तथा ।  
+अनित्यमसुखं  
+अनित्यमसुखं लोकमिमं  
+लोकमिमं  
+लोकमिमं प्राप्य  
+प्राप्य  
+प्राप्य भजस्व  
+भजस्व  
+भजस्व मा  
+मा  
+माम्म्म्म् ।।।।।।।। 33 ॥  
+33 ॥  
+पार्थ Hey Arjuna, स्त्रियो वैश्या: तथा शूद्रा: women, vaishyas and shudras येऽपि whoever it may be  
+पापयोनय: स्यु: are having sinful birth मां व्य  
+पाश्रित्य having taken refuge in ME तेऽपि even they परां गति  
+यान्ति attain supreme goal.  
+
+Page 78 of 88
+
+[[P79]] That being so, पुण्या: those of meritorious deeds भक्ता: and devotees ब्राह्मणा: who are Brahmanas  
+तथा राजर्षय: and in the same way Rajarshi’s किं पुन: will attain supreme goal, is there a need to tell  
+it explicitly? अनित्यम् इमं लोकं प्राप्य You who have attained this world which is impermanent and  
+without any comfort मां भजस्व worship ME.  
+स्त्रियो  
+स्त्रियो वैश्याः  
+वैश्याः  
+वैश्याः शूद्राः  
+शूद्राः  
+शूद्राः च पापयोनयः  
+पापयोनयः  
+पापयोनयः अपि  
+अपि  
+अपि मां  
+मां  
+मां व्य  
+पाश्रित्यव्य  
+पाश्रित्य परां  
+परां  
+परां गति  
+गति  
+गति यान्ति  
+यान्ति  
+यान्ति । किंकिंकिंकिं पुनः  
+पुनः  
+पुनः पुण्ययोनयो  
+पुण्ययोनयो  
+पुण्ययोनयो ब्राह्मणाःब्र  
+ाह्मणाःब्र  
+ाह्मणाः राजर्षयः  
+राजर्षयः  
+राजर्षयः च  
+मद्भक्तिम्  
+मद्भक्तिम् आश्रिताः  
+आश्रिताः  
+आश्रिताः । अतः  
+अतः  
+अतः त्वं  
+त्वं  
+त्वं राजर्षिः  
+राजर्षिः  
+राजर्षिः अस्थिरं  
+अस्थिरं  
+अस्थिरं तापत्रयाभिहत  
+तापत्रयाभिहत  
+तापत्रयाभिहततया  
+तया  
+तया असुखं  
+असुखं  
+असुखं च इमं  
+इमं  
+इमं लोकं  
+लोकं  
+लोकं प्राप्य  
+प्राप्य  
+प्राप्य वर्तमानो  
+वर्तमानो  
+वर्तमानो मां  
+मां  
+मां भजस्व  
+भजस्व  
+भजस्व ।  
+स्त्रियो  
+स्त्रियो वैश्याः  
+वैश्याः  
+वैश्याः शूद्राः  
+शूद्राः  
+शूद्राः च पापयोनयः  
+पापयोनयः  
+पापयोनयः अपि  
+अपि  
+अपि मां  
+मां  
+मां व्य  
+पाश्रित्यव्य  
+पाश्रित्य परां  
+परां  
+परां गति  
+गति  
+गति यान्ति  
+यान्ति  
+यान्ति । किंकिंकिंकिं पुनः  
+पुनः  
+पुनः पुण्ययोनयो  
+पुण्ययोनयो  
+पुण्ययोनयो ब्राह्मणाःब्र  
+ाह्मणाःब्र  
+ाह्मणाः राजर्षयः  
+राजर्षयः  
+राजर्षयः च  
+मद्भक्तिम्  
+मद्भक्तिम् आश्रिताः  
+आश्रिताः  
+आश्रिताः - Women, vaishyas and shudras even though are having sinful birth,  
+
+Women, vaishyas and shudras even though are having sinful birth, Women, vaishyas and shudras even though are having sinful birth, will attain will attain the supreme goal by taking refuge in ME. That being so is it needed to say that Brahmanas and Rajarshis who are of virtuous birth will attain ME having bhakti in ME.
+
+अतः  
+अतः त्वं  
+त्वं  
+त्वं राजर्षिः  
+राजर्षिः  
+राजर्षिः अस्थिरं  
+अस्थिरं  
+अस्थिरं तापत्रयाभिहततया  
+तापत्रयाभिहततया  
+तापत्रयाभिहततया असुखं  
+असुखं  
+असुखं च इमं  
+इमं  
+इमं लोकं  
+लोकं  
+लोकं प्राप्य  
+प्राप्य  
+प्राप्य वर्तमानो  
+वर्तमानो  
+वर्तमानो मां  
+मां  
+मां भजस्व  
+भजस्व  
+भजस्व – So, you, who is a  
+
+So, you, who is a Rajarshi and who have come to this world which is transcient and is without any sukha due to being hit by the three being hit by the three-fold afflictions, worship ME with love. fold afflictions, worship ME with love.
+
+In the sloka अपि चेत् सुदुराचार: (9-30), the aspect of sins that are not permanent but come and go  
+
+was taught. Not being like that, those who are born itself in a lowly birth, they also by just taking refuge in Bhagavan will attain the furits told earlier is told now. And for the same reason those who are born in virtuous births and worship Bhagavan with love will also attain HIM and this is understood and need not be told. These are explained in this sloka. So Krishna tells Arjuna that he has a virtuous birth and that he should adopt the means without having any doubt about the fruits.
+
+That there is some obstruction to women, vaishyas and shudras from attaining the supreme
+
+goal is told as पापयोनय:. To the doubt that how can a vaishya who is among the त्रैवर्णिकs and has  
+अधिकार for ब्रह्मोपासना be included here, answer is that they do not have अधिकार for सत्रयाग.  
+By the word राजर्षि, it is indicated that Arjuna has the capability to perform Bhakti.  
+The word प्राप्य indicates प्राप्य वर्तमान:. So it does not mean that one should put efforts to attain  
+this world which is impermanent and then do Bhajana. It is not a विधि but अनुवाद. It means you  
+who have come to this world and are here now perform Bhajana. It is said that रमणीयचरणा:  
+
+Page 79 of 88
+
+[[P80]] रमणीयां योनिमापद्येरन् ब्राह्मणयोनि वा etc. कपूयचरणा: कपूयां योनिमापद्येरन् श्वयोनि वा सूकरयोनि वा etc. So  
+
+you who have got a virtuous birth having done meritorious deeds, now do my bhajane is the
+
+meaning. अनित्य indicates that the nature of matter or प्रकृति is always undergoing changes –  
+सततविक्रिया is told for prakruti.  
+The word असुख is commented as तापत्रयाभिहततया – three types of तापs आदिभौतिक, आदिदैविक and  
+आध्यात्मिक etc. Even सांसारिकसुख is included as dukha only.  
+इमं लोकम् – Indicates अतिक्षुद्रत्व – that it is very meager.  
+So this way by showing again and again clearly the defects such as अनित्यत्व, असुखत्व, क्षुद्रत्व etc.  
+भजनवैमुख्य which is turning away from Bhajana is eliminated and one gets interested in Bhajana  
+
+and starts to worship Lord with love.
+
+In this sloka, our Acharyas give additional explanations. One is that it is said that स्त्रियो वैश्या: etc  
+to mainly highlight the merits of ब्राह्मणs and राजर्षिs. It is called नहिनिन्दान्याय – नहि निन्दा निन्द्यं  
+निन्दितुं प्रवर्तते अपि तु निन्दितादितरत् प्रशंसितुम्. The Purvapaksha that is told in our bhashyas is also  
+
+not to ridicule or show defects in other systems – that is not the main purpose but to highlight the good qualities of our system. In the same way it is to be treated here.
+
+Secondly, पापयोनयोऽपि is to be taken as separate group. पशु, पक्षि, सरीसृप etc are told to be  
+पापयोनिs. So स्त्रिय:, वैश्या:, शूद्रा:, पापयोनय: there are four categories told. By this पापयोनित्व is  
+eliminated for other categories. This is another way of explaining so as not to inflict पापयोनित्व to  
+
+all.
+
+====== additional points ========== Thirdly, it is said in Taittiriya AraNyaka
+
+स्त्रियस्सती: । ता उ मे पुंस आहु: । (1-41)  
+Bhatta Bhashkara Bhashya - स्त्रिय: एव अज्ञा एव सती: ता उ एव मे मम प्रसादेन मद्विभूतिज्ञाने सति पुंस आहु:  
+पावनस्वभावानेवाचक्षते मन्त्रदृशोऽपि, नाहमेव ।  
+
+Page 80 of 88 [[P81]] One who has the knowledge of the Real is called a Man even though such a person is by bodystructure a woman. One who does not have such knowledge is a woman even if bodily such a person looks a male.
 </details>
 </details>
 
@@ -95,6 +340,14 @@ title = "32 मां हि"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/32_mAM_hi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥9.32॥ --,**मां हि** यस्मात् **पार्थ व्यपाश्रित्य** माम् आश्रयत्वेन गृहीत्वा **  
+ये ऽपि स्युः** भवेयुः **पापयोनयः** पापा योनिः येषां ते पापयोनयः पाप-जन्मानः।  
+के ते इति; आह -- **स्त्रियः वैश्याः तथा शूद्राः ते ऽपि यान्ति** गच्छन्ति **परां** प्रकृष्टां **गतिम्**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥9.32॥ --,**मां हि** यस्मात् **पार्थ व्यपाश्रित्य** माम् आश्रयत्वेन गृहीत्वा **येऽपि स्युः** भवेयुः **पापयोनयः** पापा योनिः येषां ते पापयोनयः पापजन्मानः। के ते इति; आह -- **स्त्रियः वैश्याः तथा शूद्राः तेऽपि यान्ति** गच्छन्ति **परां** प्रकृष्टां **गतिम्**॥
@@ -127,44 +380,59 @@ taking shelter; mam, under Me-by accepting Me as their refuge.
 <details><summary>नीलकण्ठः</summary>
 
 ॥9.32॥ किं च हे पार्थ; हि प्रसिद्धं मां व्यपाश्रित्य आश्रित्य
-येऽत्यन्तं पापयोनयः स्त्र्यादयस्तेऽपि परां गतिं यान्ति।
+ये ऽत्यन्तं पापयोनयः स्त्र्यादयस्ते ऽपि परां गतिं यान्ति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.32॥ किंच हे पार्थ; येऽपि पापं योनिर्येषां ते पापयोनयः
-पापजन्मानस्तेऽपि मां वासुदेवं व्यपाश्रित्य ईश्वर एव भक्त्या
-प्रदादितोऽस्माकमुद्धर्तेत्याश्रयत्वेन गृहीत्वा परां प्रकृष्टां गतिं
-यान्ति गच्छन्ति। के ते पापयोनय इत्यत आह -- स्त्रियो वैश्यास्तथा शूद्रा
-इति। तत्र स्त्रीशूद्राणां वेदाध्ययनादावनधिकृतानां
-पापबाहुल्याल्लब्धस्त्रीजन्मानां पापयोनित्वं स्पष्टमेव। वैश्या अपि
-पूर्वजन्मनि ब्राह्मणाः क्षत्रिया वा पापकर्मणा वैश्ययोनिमापन्नाः
-कृष्यादिरता ग्राह्याः। ननु येऽपि स्युः पापयोनयोऽन्यत्यजास्तिर्यञ्जचो वा
-जातिदोषेण दुष्टाः तथा स्त्रियो वैश्यास्था शूद्रास्तेऽपि यान्ति परां
-गतिमित्याचार्यैः कुतो न व्याख्यातमिति चेदुच्यते। निकृष्टा अपि मां
-व्यपाश्रित्य परां गतिं यान्ति किं पुनरुत्कृष्टा इति ह्यर्थोऽत्र
-विवक्षितः। तत्र पापनिबन्धना निकृष्टता पुण्यनिमित्ता चोत्कृष्टता। तथाच
-स्त्रियादीनां निकृष्टत्वेन पापयोनित्वावश्यकत्वेनेदमेव पापयोनय इतिपदं
-स्त्रियातौ संबध्यते। अन्यथा पापयोनयोऽन्त्यजादयोऽपि ये स्युस्तेऽपि
-मामुपाश्रित्य परां गतिं यान्तीत्येतावतैव निर्वाहे स्त्रियाद्युपादानस्यि
-वैयर्थ्यं स्यादिति दिक्। त्वं तु मत्पैतृष्वस्त्रेयत्वादत्युत्कृष्ट इति
+॥9.32॥ किंच हे पार्थ; ये ऽपि पापं योनिर्येषां ते पापयोनयः
+पाप-जन्मानस्ते ऽपि मां वासुदेवं व्यपाश्रित्य ईश्वर एव भक्त्या
+प्रदादितो ऽस्माकमुद्धर्तेत्याश्रयत्वेन गृहीत्वा परां प्रकृष्टां गतिं
+यान्ति गच्छन्ति।  
+के ते पापयोनय इत्य् अत आह -- स्त्रियो वैश्यास् तथा शूद्रा
+इति।  
+तत्र स्त्री-शूद्राणां वेदाध्ययनादावनधिकृतानां
+पाप-बाहुल्याल्लब्धस्त्री-जन्मानां पाप-योनित्वं स्पष्टम् एव।  
+वैश्या अपि
+पूर्व-जन्मनि ब्राह्मणाः क्षत्रिया वा पाप-कर्मणा वैश्ययो निमापन्नाः
+कृष्यादि-रता ग्राह्याः।  
+ननु ये ऽपि स्युः पाप-योनयो ऽन्यत्यजास् तिर्यञ्जचो वा
+जाति-दोषेण दुष्टाः तथा स्त्रियो वैश्यास्था शूद्रास् ते ऽपि यान्ति परां
+गतिमित्याचार्यैः कुतो न व्याख्यातम् इति चेदुच्यते।  
+निकृष्टा अपि मां
+व्यपाश्रित्य परां गतिं यान्ति किं पुनर् उत्कृष्टा इति ह्यर्थो ऽत्र
+विवक्षितः।  
+तत्र पाप-निबन्धना निकृष्टता पुण्य-निमित्ता चोत्कृष्टता।  
+तथाच
+स्त्रियादीनां निकृष्टत्वेन पापयोनित्वावश्यकत्वेनेदम् एव पापयोनय इति पदं
+स्त्रियातौ संबध्यते।  
+अन्यथा पापयोनयो ऽन्त्यजादयो ऽपि ये स्युस् ते ऽपि
+माम् उपाश्रित्य परां गतिं यान्तीत्येतावतैव निर्वाहे स्त्रियाद्य्-उपादानस्यि
+वैयर्थ्यं स्याद् इति दिक्।  
+त्वं तु मत्पैतृष्वस्त्रेयत्वाद् अत्य् उत्कृष्ट इति
 सूचयन्त्संबोधयति पार्थेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.32॥ एवमागन्तुकदोषदुष्टानां भगवद्भक्तिप्रभावान्निस्तारमुक्त्वा
-स्वाभाविकदोषदुष्टानामपि तदाह -- हि निश्चितं हे पार्थ; मां व्यपाश्रित्य
-शरणमागत्य येऽपि स्युः पापयोनयोऽन्त्यजास्तिर्यञ्चो वा जातिदोषेण दुष्टाः;
-तथा वेदाध्ययनादिशून्यतया निकृष्टाः स्त्रियो वैश्याः कृष्यादिमात्ररताः
-तथा शूद्राः जातितोऽध्ययनाद्यभावेन च परमगत्ययोग्यास्तेऽपि यान्ति परां
-गतिं। अपिशब्दात्प्रागुक्तदुराचारा अपि।
+॥9.32॥ एवम् आगन्तुक-दोष-दुष्टानां भगवद्-भक्ति-प्रभावान् निस्तारम् उक्त्वा
+स्वाभाविक-दोष-दुष्टानाम् अपि तद् आह -- हि निश्चितं हे पार्थ; मां व्यपाश्रित्य
+शरणम् आगत्य ये ऽपि स्युः पाप-योनयो ऽन्त्यजास्तिर्यञ्चो वा जाति-दोषेण दुष्टाः;
+तथा वेदाध्ययनादि-शून्यतया निकृष्टाः  
+स्त्रियो वैश्याः कृष्यादि-मात्र-रताः
+तथा शूद्राः जातितोऽध्ययनाद्य्-अभावेन च परमगत्य-योग्यास् ते ऽपि यान्ति परां
+गतिं।  
+अपि शब्दात् प्राग्-उक्त-दुराचारा अपि।
 </details>
-
 
 <details><summary>रामरायः - ३२</summary>
 
-मामिति। ये पापयोनयः स्युः, ते स्त्रियो वैश्याः शूद्रा अपि हे पार्थ! मां व्यपाश्रित्य परां गतिं यान्ति। हि यस्मादेवं तस्मा- दीश्वरभक्तो न प्रणश्यतीति त्वमेव प्रतिजानीहि। शूद्राणां वेदेषु वैदिकेषु कर्मसु चानधिकारत्वात् पापजन्मत्वम्। वैश्यानां द्विजत्वेन तत्राधिकारेऽपि धान्यादिक्रयविक्रियवृत्त्या पापित्वं तेषाम्। कलौ वैश्यानां शूद्रप्रायत्वादिति वा॥३२॥
+माम् इति।  
+ये पापयोनयः स्युः, ते स्त्रियो वैश्याः शूद्रा अपि हे पार्थ! मां व्यपाश्रित्य परां गतिं यान्ति।  
+हि यस्माद् एवं तस्मा- दीश्वर-भक्तो न प्रणश्यतीति त्वम् एव प्रतिजानीहि।  
+शूद्राणां वेदेषु वैदिकेषु कर्मसु चानधिकारत्वात् पाप-जन्मत्वम्।  
+वैश्यानां द्विजत्वेन तत्राधिकारे ऽपि धान्यादि-क्रय-विक्रिय-वृत्त्या पापित्वं तेषाम्।  
+कलौ वैश्यानां शूद्र-प्रायत्वाद् इति वा॥३२॥
 
 [[४८९]]
 </details>
@@ -176,14 +444,32 @@ For, finding refuge in Me, they also who, O son of Pṛithâ, may be of a sinful
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-मां हीति द्वाभ्याम् । स्त्रियो वैश्यास्तथा शूद्रा येऽपि स्युरन्ये पापयोनयो नीचजन्मानो ये नीचकर्माणश्च म्लेच्छपुक्कसादयस्तेऽपि मां परमात्मानं सोपाधिकं निरुपाधिकं वा सद्गुरूपदेशजनितज्ञानेन व्यपाश्रित्य सम्यगुपास्य क्रमेण साक्षाद्वा परां गतिं परमपुरुषार्थं कैवल्यं प्राप्नुवन्तीत्यर्थः । हिशब्दः ‘किरातहूणान्ध्रपुलिन्दपुल्कसा आभीरकङ्का यवनाः खशादयः । येऽन्ये च पापा यदुपाश्रयाश्रयाः शुध्यन्ति तस्मै प्रभविष्णवे नमः’ इत्यादिशास्त्रप्रसिद्धियोतनार्थः । एतेन स्त्रीशूद्रादीनामपि शास्त्रप्रज्ञाशून्यानां ज्ञानतत्फलप्राप्तिप्रतिपादनेन ज्ञानस्यातिसुलभत्वं सूचितं भवति ।  
-श्रवणमननाद्ययोग्यानामनक्षरमुखानापि स्त्रीशूद्रादीनां ज्ञानतत्फलसिद्धौ किमुत वेदशास्त्राध्ययननिपुणानां सद्धर्मनिष्ठानां ब्राह्मणादीनां ज्ञानं तत्फलं च सेत्स्यतीति कैमुतिकन्यायेन ज्ञानस्यातिसुलभत्वं सूचयन् शुद्धात्मनः सदसद्विवेकिनो ब्राह्मणादीन् मुमुक्षून् ज्ञानतत्फलसंपादने प्रवर्तयितुमाह-
+मां हीति द्वाभ्याम् ।  
+स्त्रियो वैश्यास् तथा शूद्रा ये ऽपि स्युर् अन्ये पाप-योनयो नीचजन्मानो ये नीच-कर्माणश् च म्लेच्छ-पुक्कसादयस्ते ऽपि मां परमात्मानं सोपाधिकं निरुपाधिकं वा सद्-गुरूप-देश-जनित-ज्ञानेन व्यपाश्रित्य  
+सम्यग् उपास्य क्रमेण साक्षाद् वा परां गतिं परम-पुरुषार्थं कैवल्यं प्राप्नुवन्तीत्यर्थः ।  
+हि शब्दः ऽकिरात-हूणान्ध्र-पुलिन्द-पुल्कसा आभीर-कङ्का यवनाः खशादयः ।  
+ये ऽन्ये च पापा यद् उपाश्रयाश्रयाः शुध्यन्ति  
+तस्मै प्रभविष्णवे नमःऽ इत्यादि-शास्त्र-प्रसिद्धियोतनार्थः ।  
+एतेन स्त्री-शूद्रादीनाम् अपि शास्त्र-प्रज्ञा-शून्यानां ज्ञान तत्-फल-प्राप्ति-प्रतिपादनेन ज्ञानस्यातिसु-लभत्वं सूचितं भवति ।  
+श्रवण-मननाद्य-योग्यानाम् अन-क्षर-मुखानापि  
+स्त्री-शूद्रादीनां ज्ञान तत्-फल-सिद्धौ किमुत वेद-शास्त्राध्ययन-निपुणानां सद्-धर्म-निष्ठानां ब्राह्मणादीनां ज्ञानं  
+तत्फलं च सेत्स्यतीति कैमुतिक-न्यायेन  
+ज्ञानस्यातिसु-लभत्वं सूचयन् शुद्धात्मनः सदसद्-विवेकिनो ब्राह्मणादीन् मुमुक्षून् ज्ञान तत्-फल-संपादने प्रवर्तयितुमाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-मां हीति । हे पार्थ ! पापमेव योनिः स्वोत्पत्तौ कारणं येषां ते पापयोनयः निकृष्टजन्मभाज इत्यर्थः । के ते पापयोनय इति तत्राह — स्त्रिय इति । कृषिवाणिज्यादिकर्मकर्तारो वैश्याः वेदाध्ययनाधिकारताहेतूपनयनादिसंस्काररहिताः स्त्रियः तथाविधाः शूद्राः मद्भजनयुक्ताश्चेत् ते ऽपीति अपिशब्दस्वारस्यात् । ततो निकृष्टजन्मानो ऽपि महाभागवतसंसर्गलब्धभक्त्या सकलं निष्कलं वा ब्रह्मरूपं मां व्यपाश्रित्य ब्रह्मैवाहमहमेव ब्रह्मेत्यनन्यभक्तिं कृत्वा परां परमपुरुषार्थरूपां गतिं मुक्तिं यान्ति । भगवद्भक्तेः जातिकुलवैशिष्ट्यनियमाभावद्योतको हिशब्दः ।  
-यतः पापयोनयो ऽपि मामुपाश्रित्य परां गतिं यान्ति, अतः सत्कुलप्रसूताः सदाचारसंपन्नाः परां गतिं यान्तीति किं वक्तव्यमित्याह —
+मां हीति ।  
+हे पार्थ ! पापम् एव योनिः स्वोत्पत्तौ कारणं येषां ते पाप-योनयः निकृष्ट-जन्म-भाज इत्य् अर्थः ।  
+के ते पाप-योनय इति तत्राह — स्त्रिय इति ।  
+कृषि-वाणि-ज्यादिकर्म-कर्तारो वैश्याः वेदाध्ययनाधिकारताहेतूपनयनादि-संस्कार-रहिताः स्त्रियः तथाविधाः शूद्राः मद्-भजन-युक्ताश् चेत् ते ऽपीति अपि शब्द-स्वारस्यात् ।  
+ततो निकृष्ट-जन्मानो ऽपि महा-भागवत-संसर्ग-लब्ध-भक्त्या  
+सकलं निष्कलं वा ब्रह्म-रूपं मां व्यपाश्रित्य  
+ब्रह्मैवाहम् अहम् एव ब्रह्मेत्यनन्यभक्तिं कृत्वा  
+परां परम-पुरुषार्थ-रूपां गतिं मुक्तिं यान्ति ।  
+भगवद्-भक्तेः जाति-कुल-वैशिष्ट्य-नियमाभावद्योतको हि शब्दः ।  
+यतः पाप-योनयो ऽपि माम् उपाश्रित्य परां गतिं यान्ति, अतः सत्कुल-प्रसूताः सदाचार-संपन्नाः परां गतिं यान्तीति किं वक्तव्यमित्याह —
+</details>
 </details>
 </details>
 
@@ -470,3 +756,25 @@ For, O son of Prithâ! even those who are of sinful birth, women, Vaisyas; and S
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P137]] SLOKAM 32  
+मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः।  
+स्त्रियो वैश्यास्तथा शूद्रास्तेऽपि यान्ति परां गतिम्॥  
+mAm hi pArtha vyapASritya ye api syu: pApayonaya: ।  
+striyo vaiSyA: tathA SUdrA: te api yAnti parAm gatim ॥  
+Meaning:  
+
+Those who resort to Me Arjuna, even if they are of sinful birth, women or vaiSyAs or SUdrAs, they also attain the Supreme state.
+
+Comments: Of the four varNAs except Brahmins and kshatriyAs, the others including women are not qualified to study the VedAs and follow the scriptural disciplines outlined therein.
+
+This is the traditional explanation of this sloka. But let us see how far it is applicable to modern days. Even in olden days there were instances when women and people born in castes other than Brahmin or kshatriya, like Tirumazhisai AzvAr were learned in vedAs. GArgi, and the wives of the rshis like VasishTha were examples of this. Upanayanam and gAyatri were common to women in previous yugams and there are references to this in the itihAsAs and PurANAs. Some of the “rshis” of mantras (RishiNis) were women like LobhAmudrA. So instead of saying that they are not qualified, we can say that they do not have to learn the VedAs as they could get salvation simply by following their svadharma. The wife of a Brahmin and the butcher in the story of KauSika, the yogi are examples to this fact.
+
+KauSika, a yogi was doing penance under a tree and stork droppings fell on him. [[P138]] Angered he looked at the bird above and it was burnt to ashes. Arrogant with his power he went to a house or alms and the wife of the Brahmin was looking after her husband and delayed in coming out. The yogi stared at her and she said that she was not the stork. Surprised and humbled he begged her to instruct him and she told him to go to a man called dharmavyada and when he went there and found that he was a butcher. dharmavyada asked KauSika whether the Brahmin lady sent him. When Kausika asked him how did he get the power, dharmavyada replied that he knew nothing except doing his duty and serving his parents sincerely.
+
+The implication of this sloKam should however be well understood. The term woman signifies those who lack strength of mind and conviction necessary to follow the rigorous discipline of the VedAs. Similarly the vaiSya stand for the materially minded who would not have inclination to self control and the word sUdrAs imply those who are predominantly tAmasik.
+
+The main idea is that devotion and surrender is the only qualification to deserve the grace of the Lord irrespective of caste or sex.
+</details>

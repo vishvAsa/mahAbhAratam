@@ -16,9 +16,11 @@ title = "12 युक्तः कर्मफलम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/05_karma-saMnyAsa-yogaH/12_yuktaH_karmaphala.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम्।  
 अयुक्तः कामकारेण फले सक्तो निबध्यते॥5.12॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,392 @@ title = "12 युक्तः कर्मफलम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/12_yuktaH_karmaphala.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥5.12॥**युक्तः** आत्मव्यतिरिक्तफलेष्व् अचपल आत्मैकप्रवणः **कर्मफलं त्यक्त्वा** केवलात्मशुद्धये कर्मानुष्ठाय **नैष्ठिकीं शान्तिम् आप्नोति** स्थिराम् आत्मानुभवरूपां निर्वृतिम् आप्नोति। **अयुक्तः** आत्मव्यतिरिक्तफलेषु चपल आत्मावलोकनविमुखः **कामकारेण फले सक्तः** कर्माणि कुर्वन् नित्यं कर्मभिः **बध्यते** नित्यसंसारी भवति। अतः फलसङ्गरहित इन्द्रियाकारेण परिणतायां प्रकृतौ कर्माणि सन्न्यस्य आत्मनो बन्धमोचनाय एव कर्माणि कुर्वीत इत्य् उक्तं भवति। अथ देहाकारपरिणतायां प्रकृतौ कर्तृत्वसन्न्यास उच्यते
+॥5.12॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥5.12॥ एकस्यैव कर्मणो बन्ध-हेतुत्वं मोक्ष-हेतुत्वं च फल-सङ्ग-तद्-अभावादि-रूप-सहकारि-विशेषाद् युज्यत इतीमम् अर्थं विशदयति -- **युक्त** इति श्लोकेन।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**युक्त** आत्म-व्यतिरिक्त-फलेष्व् अचपल आत्मैक-प्रवणः,
 
-॥5.12॥ एकस्यैव कर्मणो बन्धहेतुत्वं मोक्षहेतुत्वं च फलसङ्गतदभावादिरूपसहकारिविशेषाद्युज्यत इतीममर्थं विशदयति युक्तः इति श्लोकेन। अत्र युक्तशब्देन समाहितचेतस्त्वमुच्यते। तच्चात्र फलान्तरविरक्तिपूर्वकमात्मप्रावण्यमेवेति व्यञ्जनाय आत्मव्यतिरिक्तेत्याद्युक्तम्। कर्मफलं त्यक्त्वेति वचनात्कर्मस्वरूपानुष्ठानं पूर्वोक्तमिहार्थसिद्धं दर्शितम्। नैष्ठिकीं शान्तिमित्यनेन साक्षान्मोक्षप्रतीतिः स्यात्। तद्व्युदासायाह स्थिरामिति। प्रकरणलब्धोऽयं विशेषः। निष्ठायां भवतीति नैष्ठिकी। कामकारेण इति न स्वैराचारो विवक्षितः तस्य दूरनिरस्तत्वात्। अतः कामकर्तृकम्प्रेरणं कामकारः तेन यथाभिमतफलसङ्गमात्रं विवक्षितमित्याह कामकारेण फले सक्त इति। निबध्यत इत्यत्रोपसर्गेण नितरां बन्धो विवक्षित इति दर्शयतिनित्यसंसारी भवतीति। वर्तमानव्यपदेशाद्वा तथा विवक्षा।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-5.12 A Yogin is one who has no hankering for fruits other than the self, and who is exclusively devoted to the self. If a man renounces the fruits of actions and performs actions merely for the purification of himself, he attains lasting peace, i.e., he attains bliss which is of the form of lasting experience of the self. The unsteady person is one who is inclined towards fruits other than the self. He has turned himself away from the vision of the self. Being impelled by desire, he becomes attached to fruits of actions, and remains bound for ever by them. That is, he becomes a perpetual Samsarin or one involved in transmigratory cycle endlessly. What is said is this: Free of attachment for fruits and attributing one's actions to Prakrti which has developed into the form of senses, one should perform actions merely to free the self from bondage. Next, the shifting of agency to Prakrti, from which the body has come into existence, is described:
+5.12 A Yogin is one who has no hankering for fruits other than the self, and who is exclusively devoted to the self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र **युक्त**-शब्देन समाहित-चेतस्त्वम् उच्यते।  
+तच् चात्र फलान्तर-विरक्ति-पूर्वकम् आत्म-प्रावण्यम् एवेति व्यञ्जनाय **आत्म-व्यतिरिक्ते**त्याद्य् उक्तम्।
+</details>
+</details>
+
+**कर्म-फलं त्यक्त्वा** केवलात्म-शुद्धये कर्मानुष्ठाय **नैष्ठिकीं शान्तिम् आप्नोति** -- स्थिराम् आत्मानुभव-रूपां निर्वृतिम् आप्नोति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+If a man renounces the fruits of actions and performs actions merely for the purification of himself, he attains lasting peace, i.e., he attains bliss which is of the form of lasting experience of the self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**कर्म-फलं त्यक्त्वे**ति वचनात् कर्म-स्वरूपानुष्ठानं पूर्वोक्तम् इहार्थ-सिद्धं दर्शितम्।  
+**नैष्ठिकीं शान्तिम्** इत्य् अनेन साक्षान् मोक्ष-प्रतीतिः स्यात्।  
+तद्-व्युदासायाह -- **स्थिराम्** इति।  
+प्रकरण-लब्धो ऽयं विशेषः।  
+निष्ठायां भवतीति नैष्ठिकी।
+</details>
+</details>
+
+**अयुक्त** आत्म-व्यतिरिक्त-फलेषु चपल आत्मावलोकन-विमुखः **काम-कारेण फले सक्तः** कर्माणि कुर्वन् नित्यं कर्मभिर् **बध्यते** -- नित्य-संसारी भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The unsteady person is one who is inclined towards fruits other than the self. He has turned himself away from the vision of the self. Being impelled by desire, he becomes attached to fruits of actions, and remains bound for ever by them. That is, he becomes a perpetual Samsarin or one involved in transmigratory cycle endlessly.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**काम-कारेणे**ति न स्वैराचारो विवक्षितः, तस्य दूर-निरस्तत्वात्।  
+अतः काम-कर्तृकं प्रेरणं काम-कारः;  
+तेन यथाभिमत-फल-सङ्ग-मात्रं विवक्षितम् इत्याह -- **काम-कारेण फले सक्त** इति।  
+**निबध्यत** इत्य् अत्रोपसर्गेण नितरां बन्धो विवक्षित इति दर्शयति -- **नित्य-संसारी भवती**ति।  
+वर्तमान-व्यपदेशाद् वा तथा विवक्षा।
+</details>
+</details>
+
+अतः फल-सङ्ग-रहित इन्द्रियाकारेण परिणतायां प्रकृतौ कर्माणि सन्न्यस्यात्मनो बन्ध-मोचनायैव कर्माणि कुर्वीतेत्य् उक्तं भवति।  
+
+अथ देहाकार-परिणतायां प्रकृतौ कर्तृत्व-सन्न्यास उच्यते --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+What is said is this: Free of attachment for fruits and attributing one's actions to Prakrti which has developed into the form of senses, one should perform actions merely to free the self from bondage. Next, the shifting of agency to Prakrti, from which the body has come into existence, is described:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'The yuktaḥ, forsaking actions' fruit, attains to everlasting rest. The a-yuktaḥ, prompted by lust, clings to fruit thereof, and remains bound.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P23]] Sloka 12
+
+युक्तः  
+युक्तः कर्मफलं  
+कर्मफलं  
+कर्मफलं त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा शान्तिमाप्नोति  
+शान्तिमाप्नोति  
+शान्तिमाप्नोति नैष्ठिकीम्  
+नैष्ठिकीम्  
+नैष्ठिकीम् ।  
+अयुक्तः  
+अयुक्तः कामकारेण  
+कामकारेण  
+कामकारेण फले  
+फले  
+फले सक्तो  
+सक्तो  
+सक्तो निबध्यते  
+निबध्यते  
+निबध्यते ।।।।।।।। 12 ॥  
+12 ॥  
+युक्त: A Karmayogi कर्मफलं त्यक्त्वा having given up desire in fruits of karma, नैष्ठिकᳵ शान्तिम् आप्नोति  
+attains the bliss of the form of experience of the Self. अयुक्त: One who is not established in  
+Karmayoga, कामकारेण फले सक्त: having desire in fruits due to the temptation of getting benefits  
+निबध्यते is bound by samsara.  
+
+Page 23 of 63
+
+[[P24]] युक्तः  
+युक्तः - आत्मव्य  
+तिरिक्तफ  
+आत्मव्य  
+तिरिक्तफलेषु  
+लेषु  
+लेषु अचपलः  
+अचपलः  
+अचपलः आत्मैकप्रवणः  
+आत्मैकप्रवणः  
+आत्मैकप्रवणः, कर्मफलं  
+कर्मफलं  
+कर्मफलं त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा केव  
+केव  
+केवलम्  
+लम्  
+लम् आत्मशुद्धये  
+त्मशुद्धये  
+त्मशुद्धये कर्मानुष्ठाय  
+कर्मानुष्ठाय  
+कर्मानुष्ठाय, नैष्ठिकᳵ  
+नैष्ठिकᳵ  
+नैष्ठिकᳵ शान्तिम्  
+शान्तिम्  
+आप्नोति  
+आप्नोति; ; ; ; स्थिराम्  
+स्थिराम्  
+स्थिराम् आत्मानुभवरूपां  
+आत्मानुभवरूपां  
+आत्मानुभवरूपां निर्वृतिम्  
+निर्वृतिम्  
+निर्वृतिम् आप्नोति  
+आप्नोति  
+आप्नोति । अयुक्तः  
+अयुक्तः  
+अयुक्तः आत्मव्य  
+तिरिक्तफलेषु  
+आत्मव्य  
+तिरिक्तफलेषु चपलः  
+चपलः  
+चपलः आत्मवलोकनविमुखः  
+आत्मवलोकनविमुखः  
+कामकारेण  
+कामकारेण फले  
+फले  
+फले सक्तः  
+सक्तः  
+सक्तः कर्माणि  
+कर्माणि  
+कर्माणि कुर्वन्  
+कुर्वन्  
+कुर्वन् नित्यं  
+नित्यं  
+नित्यं कर्मभिः  
+कर्मभिः  
+कर्मभिः बध्यते  
+बध्यते  
+बध्यते - नित्यसंसारी  
+नित्यसंसारी  
+नित्यसंसारी भवति  
+भवति  
+भवति । अतः  
+अतः  
+अतः फलसङ्गरहित  
+फलसङ्गरहित  
+फलसङ्गरहित: इन्द्रियाकारेण  
+इन्द्रियाकारेण  
+परिणतायां  
+परिणतायां प्रकृतौ  
+प्रकृतौ  
+प्रकृतौ कर्माणि  
+कर्माणि  
+कर्माणि संन्यस्य  
+संन्यस्य  
+संन्यस्य आत्मनो  
+आत्मनो  
+आत्मनो बन्धमोचनाय  
+बन्धमोचनाय  
+बन्धमोचनाय एव  
+एव  
+एव कर्माणि  
+कर्माणि  
+कर्माणि कुर्वीत  
+कुर्वीत  
+कुर्वीत इति  
+इति  
+इति उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति ।  
+युक्त: means one who does not have interest in anything other than the Atman, that is, one who is  
+steadfast in the contemplation of only in आत्मस्वरूप - the nature of the Self, performs karmas only  
+for the sake of purifying the Self by renouncing the fruits of actions, attains नैष्ठिकᳵ शान्तिम् –  
+means peace of the form of joyous experience of the Self which is steadfast or स्थिर. One who is  
+अयुक्त: - deeply interested or curious about fruits other than the experience of the Self, having  
+turned away from attaining the vision of the Self being prompted by काम or desires, having  
+
+attachment to the fruits, being continuously engaged in karmas, gets bound by such karmas for
+
+ever – meaning he becomes नित्यसंसारि. So, not having desire in the fruits of actions, having  
+attributed the actions to प्रकृति or matter which exists modified in the form of senses, perform  
+
+karmas only for the sake of getting the Self rid of the bondage. This is the gist of the teaching. The same karma can be the cause of bondage when performed with desire in fruits and can be the cause of liberation from bondage when performed without desire in fruits - is taught here.
+
+युक्तः - आत्मव्य  
+तिरिक्तफलेषु अचपलः आत्मैकप्रवणः – The meaning of युक्त: is equanimity of mind –  
+समाहितचेतस्त्वम्. That is nothing but deep interest in the experience of the Self while renouncing  
+
+every other fruit. So Bhashya is according to that.
+
+कर्मफलं त्यक्त्वा केवलम् आत्मशुद्धये कर्मानुष्ठाय – The अनुष्ठान of karmas was told earlier and that is here  
+अर्थसिद्ध – कर्मफलं त्यक्त्वा means performing Karma for the sake of purifying the Self is understood.  
+नैष्ठिकᳵ शान्तिम् आप्नोति; स्थिराम् आत्मानुभवरूपां निर्वृतिम् आप्नोति -  
+नैष्ठिकीम् – निष्ठायां भवाम् – नितरां स्थिति: निष्ठा. – Being firmly established in a particular state – being  
+steadfast we can say. The words नैष्ठिकᳵ शान्तिम् is not साक्षान्मोक्ष and that is indicated as स्थिराम्  
+आत्मानुभवरूपाम् निर्वृतिम्. That is according to context here.  
+
+Page 24 of 63
+
+[[P25]] शान्ति – आत्मानुभवरूप – does not get disturbed in any way – enjoys the bliss of experience of Self.  
+Like it is said earlier ‘तद्वत् कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न काम कामी’.  
+अयुक्तः आत्मव्य  
+तिरिक्तफलेषु चपलः आत्मवलोकनविमुखः कामकारेण फले सक्तः कर्माणि कुर्वन् नित्यं कर्मभिः बध्यते -  
+नित्यसंसारी भवति – The mula sloka has कामकारेण – that does not indicate स्वैरचार or doing anything  
+
+desired without any control but being deeply interested in fruits other than the experience of the
+
+Self. Performing acts for attaining desired fruits is the meaning – कामकारेण फले सक्त: is Bhashya.  
+The mula has निबध्यते – meaning नितरां बन्ध: - so bhashya is नित्यसंसारी भवति. Swamy Deshika  
+says वर्तमानव्य  
+पदेशाद्वा – because samsara is still continuing presently.  
+अतः फलसङ्गरहित: इन्द्रियाकारेण परिणतायां प्रकृतौ कर्माणि संन्यस्य आत्मनो बन्धमोचनाय एव कर्माणि कुर्वीत इति  
+उक्तं भवति – The summary of नैव किञ्चित् करोमीति युक्तो मन्येत तत्त्ववित् ।, till फले सक्तो निबध्यते is given  
+thus. This also indicates the सङ्गति - connection to next sloka.  
+फलान्तरसङ्गरहित: - one cannot say let me attain vision of self and also some other benefits – it is  
+not possible. One has to give up interest in everything other than achiving आत्मसाक्षात्कार. So  
+
+there can be no compromise here.
+
+===== additional notes======
+
+नित्यसंसारी – we do not accept in svarupa nityasamsara as it is possible for all Jivatmas to attain  
+
+Moksha sometime or other but if one is going on involving in wrong things for a long long time, he will keep going down and down and will remain in samsara for a very long time. Such persons are refered here. It is not that there is a reality called ‘Nityasamsara’ and that some people are bound to attain it. No. That is what is said in Dvaita darshana. We do not accept Nityasamsara in Svarupa.
+
+But if one is bent upon transgressing the shastras all the time and says ‘I will keep sinning’, Bhagavan says ‘Ok, stay in samsara as long as you keep commiting sins’. Paramatman does not stop him from doing whatever one desires because that is the freedom given to the
+
+Individual Self. That is why Krishna says ‘तयोर्नवशमागच्छेत्’ etc in many places meaning one has  
+
+Page 25 of 63 [[P26]] to make decisions oneself at the first moment and then Bhagavan will help him take it forward. This is a very important topic discussed in Brahmasutra bhashyas in detail.
+
+It could also be taken to imply वर्तमान व्य  
+पदेश - the present state which is being in samsara.  
+युक्तम् – ईश्वराय कर्माणि न मम फलाय – shankara bhashya, शान्ति he says moksha.  
+In our darshana, with karmayoga itself one cannot get moksha but one achieves आत्मसाक्षात्कार  
+only. So शान्ति in this context is to be taken to mean that only.  
+
+Page 26 of 63 [[P27]] Doubt Doubt -
+
+नैव  
+नैव किञ्चित्करोमीति  
+किञ्चित्करोमीति  
+किञ्चित्करोमीति युक्तो  
+युक्तो  
+युक्तो मन्येत  
+मन्येत  
+मन्येत तत्त्ववित्  
+तत्त्ववित्  
+तत्त्ववित् ।  
+पश्यन्शृण्वन्स्पृशन्जिघ्रन्नश्न  
+न्ग  
+न्गच्छन्स्वपन्श्वसन्  
+च्छन्स्वपन्श्वसन्  
+च्छन्स्वपन्श्वसन् ।।।।।।।। 8 ॥  
+8 ॥  
+प्रलपन्विसृजन्गृᳮन्नुन्मिषन्निमिषन्नपि  
+प्रलपन्विसृजन्गृᳮन्नुन्मिषन्निमिषन्नपि ।  
+इन्द्रियाणीन्द्रियार्थेषु  
+इन्द्रियाणीन्द्रियार्थेषु वर्तन्त  
+वर्तन्त  
+वर्तन्त इति  
+इति  
+इति धारयन्  
+धारयन्  
+धारयन् ।।।।।।।। 9 ॥  
+9 ॥  
+
+In this sloka, reflection on non In this sloka, reflection on non-doership is mainly stressed. So one may get a doubt doership is mainly stressed. So one may get a doubt doership is mainly stressed. So one may get a doubt – what if I what if I have desire in fruits but reflect th have desire in fruits but reflect that ‘I am not doing’?
+
+at ‘I am not doing’?
+
+at ‘I am not doing’? That is answered in the 10 That is answered in the 10 th thth sloka.
+
+sloka.
+
+ह्मण्याधायब्र  
+ह्मण्याधाय कर्माणि  
+कर्माणि  
+कर्माणि सङ्गं  
+सङ्गं  
+सङ्गं त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा करोति  
+करोति  
+करोति यः  
+यः  
+यः ।  
+लिप्यते  
+लिप्यते न स पापेन  
+पापेन  
+पापेन पद्मपत्रमिवाम्भसा  
+पद्मपत्रमिवाम्भसा  
+पद्मपत्रमिवाम्भसा ।।।।।।।। 10 ॥  
+10 ॥  
+इन्द्रियाणां  
+इन्द्रियाणां प्रकृतिपरिणामविशेषरूपत्वेन  
+प्रकृतिपरिणामविशेषरूपत्वेन  
+प्रकृतिपरिणामविशेषरूपत्वेन इन्द्रियाकारेण  
+इन्द्रियाकारेण  
+इन्द्रियाकारेण अवस्थितायां  
+अवस्थितायां  
+अवस्थितायां प्रकृतौ  
+प्रकृतौ  
+प्रकृतौ 'पश्यन्  
+पश्यन्  
+पश्यन् श्रृण्वन्  
+श्रृण्वन्  
+श्रृण्वन्' ' ' ' इत्यादिना  
+इत्यादिना  
+इत्यादिना उक्तप्रकारेण  
+क्तप्रकारेण  
+क्तप्रकारेण कर्म  
+कर्म  
+कर्म ब्र  
+ह्मणिब्र  
+ह्मणि आधाय  
+आधाय  
+आधाय फलसङ्गं  
+फलसङ्गं  
+फलसङ्गं त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा 'नैव  
+नैव  
+नैव किंचित्िं  
+कचित्िं  
+कचित् करोमि  
+करोमि  
+करोमि' ' ' ' इति  
+इति  
+इति यः  
+यः  
+यः कर्माणि  
+कर्माणि  
+कर्माणि करोति  
+करोति  
+करोति, , , , स प्रकृतिसंसृष्टतया  
+प्रकृतिसंसृष्टतया  
+प्रकृतिसंसृष्टतया वर्तमानः  
+वर्तमानः  
+वर्तमानः अपि  
+अपि  
+प्रकृत्यात्माभिमानरूपेण  
+प्रकृत्यात्माभिमानरूपेण बन्धहेतुना  
+बन्धहेतुना  
+बन्धहेतुना पापेन  
+पापेन  
+पापेन न लिप्यते  
+लिप्यते  
+लिप्यते – The senses are all modifications of matter and  
+matter is only existing in all these forms and as told earlier पश्यन्, शृण्वन् etc, one should attribute  
+
+the karma to matter addressed as brahma here. then having given up attachment to fruits and reflecting that ‘I am not doing anything’ and does karmas, such a person even though is present being associated with matter does not get tainted by the sin which binds one to samsara.
 </details>
 </details>
 
@@ -52,6 +422,16 @@ title = "12 युक्तः कर्मफलम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/12_yuktaH_karmaphala.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥5.12॥ **युक्तः** ईश्वराय कर्माणि करोमि न मम फलाय इत्य्-एवं समाहितः सन् **कर्म-फलं त्यक्त्वा** परित्यज्य शान्तिं मोक्षाख्याम् **आप्नोति नैष्ठिकीं** निष्ठायां भवां सत्त्व-शुद्धि-ज्ञान-प्राप्ति-सर्व-कर्म-संन्यास-ज्ञान-निष्ठाक्रमेणेति वाक्य-शेषः।  
+यस् तु पुनः अयुक्तः असमाहितः **कामकारेण** करणं कारः कामस्य कारः  
+कामकारः तेन कामकारेण काम-प्रेरिततय  
+इत्यर्थः मम फलाय इदं करोमि कर्म इत्य्-एवं **फले सक्तः निबध्यते।** अतः त्वं युक्तो भव इत्य् अर्थः॥  
+यस् तु परमार्थदर्शी सः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥5.12॥ **युक्तः** ईश्वराय कर्माणि करोमि न मम फलाय इत्येवं समाहितः सन् **कर्मफलं त्यक्त्वा** परित्यज्य शान्तिं मोक्षाख्याम् **आप्नोति नैष्ठिकीं** निष्ठायां भवां सत्त्वशुद्धिज्ञानप्राप्तिसर्वकर्मसंन्यासज्ञाननिष्ठाक्रमेणेति वाक्यशेषः। यस्तु पुनः अयुक्तः असमाहितः **कामकारेण** करणं कारः कामस्य कारः कामकारः तेन कामकारेण कामप्रेरिततयेत्यर्थः मम फलाय इदं करोमि कर्म इत्येवं **फले सक्तः निबध्यते।** अतः त्वं युक्तो भव इत्यर्थः॥ यस्तु परमार्थदर्शी सः
@@ -91,52 +471,76 @@ supreme Reality-
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.12॥ इतश्च सङ्गं त्यक्त्वा कर्मानुष्ठानं त्वया कर्तव्यमित्याह
-**यस्माच्चेति।** युक्तः सन्फलं त्यक्त्वा कर्म कुर्वन्मोक्षाख्यां शान्तिं
-यस्मादाप्नोति तस्माच्च त्वया सङ्गं त्यक्त्वा कर्म कर्तव्यमिति योजना।
-विपक्षे दोषमाह **अयुक्त इति।** युक्तत्वं व्याकरोति **ईश्वरायेति।** फलं
-परित्यज्य कर्म कुर्वन्निति शेषः। नैष्ठिकी शान्तिरित्येतदेव विशदयति
-**सत्त्वेति।** द्वितीयमर्धं विभजते **यस्त्विति।** असमाधाने दोषादर्जुनस्य
-नियोगं दर्शयति **अतस्त्वमिति।**
+॥5.12॥ इतश् च सङ्गं त्यक्त्वा कर्मानुष्ठानं त्वया कर्तव्यम् इत्याह
+**यस्माच् चेति।** युक्तः सन्फलं त्यक्त्वा  
+कर्म कुर्वन्मोक्षाख्यां शान्तिं
+यस्माद् आप्नोति तस्माच् च त्वया सङ्गं त्यक्त्वा कर्म कर्तव्यम् इति योजना।
+विपक्षे दोषम् आह **अयुक्त इति।** युक्तत्वं व्याकरोति **ईश्वरायेति।** फलं
+परित्यज्य कर्म कुर्वन्निति शेषः।  
+नैष्ठिकी शान्तिर् इत्य् एतद् एव विशदयति
+**सत्त्वेति।** द्वितीयमर्धं विभजते **यस्त्विति।** असमाधाने दोषाद् अर्जुनस्य
+नियोगं दर्शयति **अतस्त्वम् इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥5.12॥ किंच **युक्त इति।** युक्तो ब्रह्मण्याधाय
-कर्माणीत्यादिनोक्तलक्षणः कर्मणां फलं त्यक्त्वा ईश्वरे समर्प्य शान्तिं
-कैवल्यं नैष्ठिकीं सत्वशुद्ध्यादिक्रमप्राप्तब्रह्मनिष्ठाफलभूतां
-प्राप्नोति। अयुक्तस्तद्विपरीतः कामकारेण स्वैरवृत्त्या फले सक्तः सन्
+कर्माणीत्यादिनोक्त-लक्षणः कर्मणां फलं त्यक्त्वा ईश्वरे समर्प्य शान्तिं
+कैवल्यं नैष्ठिकीं सत्वशुद्ध्यादि-क्रम-प्राप्त-ब्रह्म-निष्ठा-फल-भूतां
+प्राप्नोति।  
+अयुक्तस् तद् विपरीतः काम-कारेण स्वैर-वृत्त्या फले सक्तः सन्
 नितरां बध्यते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥5.12॥ न केवलं सत्त्वशुद्य्धर्थमेव कर्माण्यनुष्ठेयान्यपितु परंपरया
+॥5.12॥ न केवलं सत्त्वशुद्य्धर्थम् एव कर्माण्य् अनुष्ठेयान्य् अपि तु परं-परया
 मोक्षायापीत्याह **युक्त इति।** युक्तः परमेश्वराय कर्माणि न मम
 फलायेत्येवं समाहितः सन् फर्मफलं परित्यज्य शान्तिं मोक्षाख्यां नैष्ठिकीं
-निष्ठायां भवां सत्त्वशुद्धिज्ञानप्राप्तिसर्वकर्मसंन्यासज्ञाननिष्ठाक्रमेण
-प्राप्नोति। विपक्षे दोषमाह। यस्तु पुनरयुक्तोऽसमाहितः कामकारेण
-कामप्रेरणया फलार्थमिदं कर्म करोमीत्येवं फले सक्तः स निबध्यतेऽतस्त्वं
+निष्ठायां भवां सत्त्व-शुद्धि-ज्ञान-प्राप्ति-सर्व-कर्म-संन्यास-ज्ञान-निष्ठाक्रमेण
+प्राप्नोति।  
+विपक्षे दोषम् आह।  
+यस् तु पुनर् अयुक्तो ऽसमाहितः काम-कारेण
+काम-प्रेरणया फलार्थम् इदं कर्म करो मीत्येवं फले सक्तः स निबध्यते ऽतस्त्वं
 युक्तः सन् कर्माणि कुर्वित्यभिप्रायः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥5.12॥ कर्तृत्वाभिमानसाम्येऽपि तेनैव कर्मणा कश्चिन्मुच्यते कश्चित्तु
-बध्यत इति वैषम्ये को हेतुरिति तत्राह युक्तः ईश्वरायैवैतानि कर्माणि न मभ
-फलायेत्येवमभिप्रायवान्कर्मफलं त्यक्त्वा कर्माणि कुर्वन् शान्तिं
-मोक्षाख्यामाप्नोति। नैष्ठिकीं सत्त्वशुद्धिं
-नित्यानित्यवस्तुविवेकसंन्यासज्ञाननिष्ठाक्रमेण जातामिति यावत्। यस्तु
-पुनरयुक्त ईश्वरायैवैतानि कर्माणि न मम फलायेत्यभिप्रायशून्यः स कामकारेण
+॥5.12॥ कर्तृत्वाभिमान-साम्ये ऽपि तेनैव कर्मणा कश्चिन्मुच्यते कश्चित् तु
+बध्यत इति वैषम्ये को हेतुर् इति तत्राह युक्तः  
+ईश्वरायैवैतानि कर्माणि न मभ
+फलायेत्येवम्-अभिप्रायवान् कर्म-फलं त्यक्त्वा कर्माणि कुर्वन् शान्तिं
+मोक्षा ख्यामाप्नोति।  
+नैष्ठिकीं सत्त्वशुद्धिं
+नित्यानित्यवस्तु-विवेक-संन्यास-ज्ञान-निष्ठाक्रमेण जाताम् इति यावत्।  
+यस् तु
+पुनर् अयुक्त ईश्वरायैवैतानि कर्माणि  
+न मम फलायेत्यभिप्राय-शून्यः स काम-कारेण
 कामतः प्रवृत्त्या मम फलायैवेदं कर्म करोमीति फले सक्तो निबध्यते
-कर्मभिर्नितरां संसारबन्धं प्राप्नोति। यस्मादेवं तस्मात्त्वमपि युक्तः
-सन्कर्माणि कुर्विति वाक्यशेषः।
+कर्मभिर् नितरां संसार-बन्धं प्राप्नोति।  
+यस्माद् एवं तस्मात्त्वम् अपि युक्तः
+सन्कर्माणि कुर्व् इति वाक्य-शेषः।
 </details>
-
 
 <details><summary>रामरायः - १२</summary>
 
-युक्त इति। निष्ठायां ज्ञाननिष्ठायामित्यर्थः। ननु कथं ज्ञाननिष्ठाभवमोक्षस्य कर्मयोगेन सिद्धिरत आह— सत्त्वशुद्धीति। कर्मयोगात् सत्त्वशुद्धिः, ततः परोक्षज्ञानप्राप्तिः, ततः सर्वकर्मसंन्यासः, ततोऽपरोक्षज्ञाननिष्ठा, ततो विदेहकैवल्यात्मको मोक्ष इत्यर्थः। वाक्यशेष इति। येनार्थः परिसमाप्यते पदेना\[ध्या\]हार्येण, स वाक्यशेष इत्युच्यते। असमाहित इति। फलाशाविक्षिप्तचित्त इत्यर्थः। कामकारः, कामस्य आशायाः कारः करणं कामकारः, तेन फलाशायुक्तत्वेनेत्यर्थः। निबध्यते कर्मभिर्जन्मादिरूपं संसारं प्राप्यत इत्यर्थः। किमनेन श्लोकेनोपदिष्टमर्जुनायेत्यत आह— अत इति। योगेन मुक्तिसत्त्वादयोगेन बन्धसत्त्वाच्चेत्यर्थः। त्वमिति मुक्तिकाम इत्यर्थः ॥१२॥
+युक्त इति।  
+निष्ठायां ज्ञान-निष्ठायाम् इत्य् अर्थः।  
+ननु कथं ज्ञान-निष्ठाभव-मोक्षस्य कर्मयोगेन सिद्धि-रत आह— सत्त्व-शुद्धीति।  
+कर्मयोगात् सत्त्व-शुद्धिः, ततः परोक्ष-ज्ञान-प्राप्तिः,  
+ततः सर्व-कर्मसंन्यासः, ततो ऽपरोक्षज्ञान-निष्ठा,  
+ततो विदेहकैवल्यात्मको मोक्ष इत्य् अर्थः।  
+वाक्यशेष इति।  
+येनार्थः परिसमाप्यते पदेना\[ध्या\]हार्येण, स वाक्यशेष इत्युच्यते।  
+असमाहित इति।  
+फलाशाविक्षिप्तचित्त इत्य् अर्थः।  
+कामकारः, कामस्य आशायाः कारः करणं कामकारः,  
+तेन फलाशायुक्तत्वेनेत्य् अर्थः।  
+निबध्यते कर्मभिर् जन्मादि-रूपं संसारं प्राप्यत इत्य् अर्थः।  
+किम् अनेन श्लोकेनोपदिष्टमर्जुनायेत्यत आह— अत इति।  
+योगेन मुक्तिसत्त्वाद् अयोगेन बन्धसत्त्वाच्चेत्यर्थः।  
+त्वम् इति मुक्तिकाम इत्य् अर्थः ॥१२॥
 
 [[२८१]]
 </details>
@@ -148,16 +552,47 @@ The steady-minded one, abandoning the fruit of action, attains the peace born of
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-युक्त इति । यस्तु सदसद्विवेकी मोक्षेच्छया कर्मफलं त्यक्त्वा स्वेनानुष्ठीयमानानां कर्मणां फलमनपेक्ष्य युक्तो भवति लाभालाभयोः सिद्धयसिद्धयोश्च समो भूत्वा परमेश्वरप्रीतय एव यः कर्म करोति स एव नैष्ठिकीं कर्मनिष्ठाजन्यां शान्तिं चित्तशुद्धिं प्राप्नोति । यद्वा । नैष्ठिकीं कर्मनिष्ठासमुत्पन्नचित्तशुद्धिसंभावितज्ञानप्रकाशितां शान्तिं मुक्तिं प्राप्नोति । यस्त्वविवेकी कामकारेण कामनया फले कर्मफले सक्त आसक्तः सन् न युक्त उक्तलक्षणकर्मानुष्ठानपरो न भवति स निबध्यते । ज्ञानानुत्पत्त्या जन्मादिबन्धवान् भवति ततस्त्वमुक्तलक्षणयोगयुक्तो भवेत्यर्थः । एतेन निष्कामेन कृतं कर्म मोक्षाय भवति सकामेन कृतं कर्म बन्धाय भवतीति सूचितम् ।  
-नन्वकामस्य कर्मयोगेनैव मुक्तिश्चेत्तर्हि सर्वैरप्यकामनया कर्मैव कर्तव्यं न तु संन्यास इत्याशङ्कायां न नित्यनैमित्तिकैरेवेति न्यायेन अकामनया कृतकर्मणां फलं चित्तशुद्धिस्तस्याः फलं ज्ञानं ज्ञानस्य सर्वकर्मसंन्यासः ‘नित्यनैमित्तिकैरेव कुर्वाणो दुरितक्षयम् । ज्ञानं च विमलीकुर्वन्नभ्यासेन च वासयेत् । अभ्यासात्पक्वविज्ञानः कैवल्यं लभते नरः ॥ ’ इति सदात्मनावस्थानं च फलमतो बहुजन्मकृतसुकृतपरिपाकात्संप्राप्तचित्तशुद्धेस्तस्यैव समुत्पन्नपरावरैकत्वविज्ञानस्य सर्वात्मदर्शिनो ब्रह्मविदः कर्मेपदपि न संभवति कारणाभावात्किंतु ब्रह्मविद्वर्यः सर्वाणि कर्माणि संन्यस्य स्वयमविक्रियब्रह्मात्मना तूष्णीं तिष्ठतीत्याह-
+युक्त इति ।  
+यस् तु सदसद्विवेकी मोक्षेच्छया कर्म-फलं त्यक्त्वा  
+स्वेनानुष्ठीयमानानां कर्मणां फलम् अनपेक्ष्य  
+युक्तो भवति लाभालाभयोः सिद्धय-सिद्धयोश् च समो भूत्वा  
+परमेश्वरप्रीतय एव यः कर्म करोति  
+स एव नैष्ठिकीं कर्म-निष्ठाजन्यां शान्तिं चित्तशुद्धिं प्राप्नोति ।  
+यद् वा ।  
+नैष्ठिकीं कर्म-निष्ठासमुत्पन्न-चित्त-शुद्धि-संभावित-ज्ञान-प्रकाशितां शान्तिं मुक्तिं प्राप्नोति ।  
+यस्त्वविवेकी काम-कारेण कामनया फले कर्म-फले सक्त आसक्तः सन् न युक्त उक्त-लक्षण-कर्मानुष्ठान-परो न भवति स निबध्यते ।  
+ज्ञानानुत्पत्त्या जन्मादि-बन्धवान् भवति  
+ततस्त्वम् उक्त-लक्षण-योग-युक्तो भवेत्य् अर्थः ।  
+एतेन निष्कामेन कृतं कर्म मोक्षाय भवति  
+सकामेन कृतं कर्म बन्धाय भवतीति सूचितम् ।  
+नन्व् अकामस्य कर्मयोगेनैव मुक्तिश् चेत् तर्हि सर्वैर् अप्य-कामनया कर्मैव कर्तव्यं  
+न तु संन्यास इत्य् आशङ्कायां न नित्य-नैमित्तिकैर् एवेति न्यायेन अकामनया कृत-कर्मणां फलं चित्त-शुद्धिस् तस्याः फलं ज्ञानं ज्ञानस्य सर्व-कर्म-संन्यासः  
+ऽनित्य-नैमित्तिकैर् एव कुर्वाणो दुरित-क्षयम् ।  
+ज्ञानं च विमलीकुर्वन्नभ्यासेन च वासयेत् ।  
+अभ्यासात् पक्व-विज्ञानः कैवल्यं लभते नरः ॥  
+ऽ इति सद्-आत्मनावस्थानं च फलमतो बहु-जन्म-कृत–सुकृत-परिपाकात्  
+संप्राप्त-चित्त-शुद्धेस् तस्यैव समुत्पन्नपरावरैकत्व-विज्ञानस्य  
+सर्वात्म-दर्शिनो ब्रह्म-विदः कर्मे पद् अपि न संभवति कारणाभावात्  
+किंतु ब्रह्म-विद्वर्यः सर्वाणि कर्माणि संन्य् अस्य स्वयम् अविक्रिय-ब्रह्मात्मना तूष्णीं तिष्ठतीत्याह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-युक्त इति । ईश्वराराधनार्थमिदं कर्म न मे तत्फलभोगायेति धिया युक्तः समाहितो योगी कर्मफलसङ्गं त्यक्त्वा नित्यादि कर्म कुर्वन् तदुदितां चित्तशुद्धिं प्राप्य ज्ञानद्वारा नैष्कर्म्यप्रभवत्वात् नैष्ठिकीमविद्याद्वयतत्कार्यशान्तिं कैवल्यमुक्तिमाप्नोति ।  
-‘तपसा प्राप्यते सत्त्वं सत्त्वात्संप्राप्यते मनः । मनसा प्राप्यते ह्यात्मा चात्मापत्त्या निवर्तते ॥ ’  
-इति श्रुतेः । अन्वयमुक्त्वा व्यतिरेकमाह — अयुक्त इति । कामस्य कर्मफलाभिलाषस्य करणं कामकारः, तेन कामकारेण स्वच्छन्दतः सर्वोत्तमेन मया कर्तव्यं कर्म भोक्तव्यं तत्फलमिति निश्चित्य तत्साधनीभूतकर्मानुष्ठानेन तत्फलमवश्यं साधयामीति कुबुद्धिमानयुक्तः मम पशुपुत्रस्वर्गादिफलायेदं कर्म करोमीति तत्फले ऽतीव सक्तो निबध्यते, यथा पशुः तृणेच्छया बध्यते तथा ऽयं कर्मठः फल्गुकर्मफलेच्छया बध्यते । यत एवमतः त्वं युक्तो भव सदेत्यर्थः ।  
-चित्तशुद्धिविकलस्यैवं तावत्केवलकर्मसंन्यासात्कर्मयोगो विशिष्यत इत्युक्त्वा विशुद्धचित्तस्य सर्वसंन्यास एव श्रेष्ठ इत्युपदिशति—
+युक्त इति ।  
+ईश्वराराधनार्थम् इदं कर्म न मे तत्-फलभोगायेति धिया युक्तः समाहितो योगी  
+कर्म-फल-सङ्गं त्यक्त्वा नित्यादि कर्म कुर्वन् तद् उदितां चित्तशुद्धिं प्राप्य  
+ज्ञान-द्वारा नैष्कर्म्य-प्रभवत्वात् नैष्ठिकीम-विद्या-द्वय तत्-कार्यशान्तिं कैवल्यमुक्तिम् आप्नोति ।  
+‘तपसा प्राप्यते सत्त्वं सत्त्वात् संप्राप्यते मनः ।  
+मनसा प्राप्यते ह्यात्मा चात्मापत्त्या निवर्तते ॥ ’  
+इति श्रुतेः ।  
+अन्वयम् उक्त्वा व्यतिरेकम् आह — अयुक्त इति ।  
+कामस्य कर्म-फलाभिलाषस्य करणं कामकारः,  
+तेन काम-कारेण स्वच्छन्दतः सर्वोत्तमेन मया कर्तव्यं कर्म भोक्तव्यं  
+तत् फलम् इति निश्चित्य तत्साधनी-भूत-कर्मानुष्ठानेन तत् फलम् अवश्यं साधयामीति कुबुद्धि-मान-युक्तः मम पशु-पुत्र-स्वर्गादि-फलायेदं कर्म करोमीति तत्-फले ऽतीव सक्तो निबध्यते, यथा पशुः तृणेच्छया बध्यते तथा ऽयं कर्मठः फल्गु-कर्म-फलेच्छया बध्यते ।  
+यत एवम् अतः त्वं युक्तो भव सदेत्यर्थः ।  
+चित्त-शुद्धि-विकलस्यैवं तावत् केवल-कर्म-संन्यासात् कर्मयोगो विशिष्यत इत्य् उक्त्वा  
+विशुद्ध-चित्तस्य सर्व-संन्यास एव श्रेष्ठ इत्युपदिशति—
+</details>
 </details>
 </details>
 
@@ -375,3 +810,17 @@ He who is possessed of devotion, abandoning the fruit of actions, attains the hi
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P350]] SLOKAM 12  
+युक्तः कर्मफलं त्यक्त्वा शान्तिमाßोति नैष्ठिकीम्।  
+अयुक्तः कामकारेण फले सक्तो निबध्यते॥  
+yukta: karmaphalam tyaktvA SAntim Apnoti naishThikIm ।  
+ayukta: kAmakAreNa phale sakta: nibadhyate ॥  
+Meaning:  
+
+The karma yogi giving up the attachment for the fruit of action attains lasting peace. But the one who is not attained yoga becomes attached to the fruit of action, motivated by desire, gets bound by his actions.
+
+Comments: Even a non-knower of truth, that is, brahmaj~nAna, if he acts with an attitude of surrender, without attachment, is not stained by karma like a lotus leaf by water because such yogis, with detachment, work for self purification, and attain liberation whereas the others who are attached to the results of action get bound by them.
+</details>

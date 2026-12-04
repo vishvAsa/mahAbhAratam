@@ -16,6 +16,7 @@ title = "03 न रूपमस्येह"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/03_na_rUpamasyeha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 न रूपमस्येह तथोपलभ्यते  
 नान्तो न चादिर्न च संप्रतिष्ठा।  
@@ -23,51 +24,150 @@ title = "03 न रूपमस्येह"
 मसङ्गशस्त्रेण दृढेन छित्त्वा॥15.3॥
 </details>
 
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+न रूपमस्येह तथोपलभ्यते  
+नान्तो न चादिर्न च संप्रतिष्ठा।  
+अश्वत्थमेनं सुविरूढमूल  
+मसंगशस्त्रेण शितेन छित्वा॥15.3॥
+</details>
+</details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/15_puruShottama-yogaH/03_na_rUpamasyeha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥15.3॥**अस्य** वृक्षस्य चतुर्मुखादित्वेन ऊर्ध्वमूलत्वं  
-तत्-सन्तान-परम्परया मनुष्याग्रत्वेन अधःशाखत्वं  
-मनुष्यत्वे कृतैः कर्ममिर् मूल-भूतैः पुनो ऽप्य् अधश् च ऊर्ध्वं च प्रसृतशाखत्वम्  
-इति यथा इदं **रूपं** निर्दिष्टं  
-**न** तथा, संसारिभिः **उपलभ्यते।**  
-मनुष्यो ऽहं देवदत्तस्य पुत्रो, यज्ञदत्तस्य पिता, तदनुरूप-परिग्रहश् च  
-इत्य् एतावन्मात्रम् उपलभ्यते।
+॥15.3॥
 
-तथा अस्य वृक्षस्य **अन्तो** विनाशो ऽपि  
-गुण-मय-भोगेष्व् असङ्गकृत इति **न उपलभ्यते**  
-तथा अस्य गुणसङ्ग एव आदिर्  
-इति न उपलभ्यते।
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
 
-तस्य **प्रतिष्ठा च** अनात्मन्य् आत्माभिमानरूपम् अज्ञानम् इति **न उपलभ्यते**  
-प्रतितिष्ठत्य् अस्मिन् एव इति ह्य् अज्ञानम् एवास्य प्रतिष्ठा।
-
-**एनम्** उक्तप्रकारं **सुविरूढमूलं** सुष्ठु विविधं रूढमूलम् **अश्वत्थं**  
-सम्यग्-ज्ञान-मूलेन **दृढेन** गुणमयभोगासङ्गाख्येन **शस्त्रेण छित्त्वा**…
+॥15.3॥ ननु सर्व-प्रत्यक्ष-सम्मते ऽस्मिन् संसारे "**यस् तं वेद**" इति कस्यचित् तद्-वेदनेन प्रशंसनम् अयुक्तम् इत्य् अत्रोच्यते -- **न रूपम् अस्ये**ति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**अस्य** वृक्षस्य चतुर्मुखादित्वेनोर्ध्व-मूलत्वं  
+तत्-सन्तान-परम्परया मनुष्याग्रत्वेनाधः-शाखत्वं  
+मनुष्यत्वे कृतैः कर्मभिर् मूल-भूतैः पुनर् अप्य् अधश् चोर्ध्वं च प्रसृत-शाखत्वम्  
+इति यथेदं **रूपं** निर्दिष्टं **न** तथा संसारिभिर् **उपलभ्यते।**
 
-॥15.3॥ ननु सर्वप्रत्यक्षसम्मतेऽस्मिन् संसारेयस्तं वेद इति कस्यचित्तद्वेदनेन प्रशंसनमयुक्तमित्यत्रोच्यतेन रूपमस्येति। नात्र रूपानुपलम्भवचनस्य रूपाभावे तात्पर्यं; निर्दिष्टरूपविरोधादित्यभिप्रायेणाह
--- अस्य वृक्षस्येति। सर्वेषां संसारोपलम्भे सत्यपि प्रकृताकारेण नोपलम्भ
-इति तथाशब्दाभिप्रेतं विवृणोति -- चतुर्मुखादित्वेनेत्यादिना। संसारिभिरिति
--- अपवर्गोपयुक्तज्ञानरहितैरिति भावः। संसारिष्वेव यस्तथा वेद; स
-मुक्तप्राय इति वा। कूटस्थपितृपुत्रादिरूपेण लोकेऽपि मूलशाखापल्लवादिकं दृश्यत इत्यत्राह -- मनुष्योऽहमिति। तेषां हेयस्यापि संसारस्योपादानोपयुक्तं ज्ञानमस्ति न तु हानार्थमिति भावः। नान्तः इत्यादावपि तथाशब्दस्यानुषङ्गमाह -- तथाऽस्येति। समभिव्याहृतासङ्गशस्त्रच्छेद्यत्वानुगुणमन्तशब्दार्थमाहविनाश इति। आत्यन्तिकप्रलय इहासङ्गनिष्पादितान्तशब्देन विवक्षितः तस्य च स्वरूपतः कारणतश्चानुपलम्भः नित्यप्रलयमात्रं हि संसारिभिर्दृश्यत इत्यभिप्रायेणाह
--- गुणमयभोगेष्वसङ्गकृत इति। भोगशब्दोऽत्र भोग्यपरः।
-प्रमाणसिद्धस्यान्तस्यादेः प्रतिष्ठायाश्च स्वरूपनिषेधभ्रमव्युदासायउपलभ्यते इतिपदमनुषञ्जितम्। गर्भादिरूपस्यावान्तरादेरुपलम्भात्प्रधानभूत आदिरिह विवक्षित इत्याह -- गुणसङ्ग एवेति। अत्र प्रतिष्ठाशब्देन परोक्तं परमात्माभिधानमयुक्तं; निस्सङ्गानां सङ्गविषयस्य तस्यासङ्गशस्त्रच्छेद्यवृक्षप्रतिष्ठात्वनिर्देशानौचित्यात् अत आदिभूतस्य सङ्गस्यापि निदानं क्षेत्रादिस्थानीयमज्ञानमिह अर्थौचित्यात्प्रतिष्ठोच्यत इत्याह -- अनात्मन्यात्माभिमानरूपमिति। एतेन सम्प्रतिष्ठा मध्यमिति व्याख्याऽपि निरस्ता। अज्ञाने कथं प्रतिष्ठाशब्दवृत्तिः इत्यत्राह -- प्रतितिष्ठतीति। अयं भावः -- मूलस्थितिभूमिः वृक्षस्य प्रतिष्ठा कर्म च संसारवृक्षस्य मूलत्वेनोक्तं तच्चअविद्यासञ्चितं कर्म \[वि.पु.2।13।70\] इति वचनादज्ञाने स्थितं; तदधीनत्वात्तदनुष्ठानस्य; ममकारस्यापि कर्महेतोरहङ्कार एव कन्द इति स इह संसारवृक्षप्रतिष्ठेति।  
-        
-एनम् इति सङ्गास्पदप्रकृतिवैचित्र्यपरामर्श इत्याह -- उक्तप्रकारमिति। सुष्ठुत्वं दृढनिरूढवासनत्वेनान्यैः छेत्तुमशक्यत्वम्। विविधत्वं प्रायश्चित्तादिभिरेकैकस्य कर्माख्यमूलस्य च्छेदेऽप्यनादिकालं मनोवाक्कायैर्बुद्धिपूर्वकमबुद्धिपूर्वकं च विधिनिषेधविषयविचित्रकर्मणामनन्तप्रकारसम्भृतत्वम्। असङ्गोऽपि कदाचित्तादात्विकव्याध्यादिक्लेशादपि भवति स तु न दृढः अतःसम्यग्ज्ञानमूलेनेत्युक्तम्। विषयत्यागदशायामिव आत्मान्वेषणदशायामप्यसङ्गोऽनुवर्तनीय इति ज्ञापनायततश्शब्दः। अत एवततः परम् इति परशब्दाध्याहारेण व्याख्यान्तरमयुक्तमित्यभिप्रायेणाह -- ततो विषयासङ्गाद्धेतोरिति। आत्मानमन्विच्छेत् \[जा.उ.6\] इत्यादिसूचनायाह -- अन्वेषणीयमिति। छन्दोनुरोधाय च्छान्दसन्निवर्तन्ति इति परस्मैपदमित्यभिप्रायेण स्वयमात्मनेपदं प्रायुङ्क्त।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-15.3 - 15.4 The form of this tree, having its origin above, i.e., in the four-faced Brahma and branches below in the sense that man forms the crest through continual lineage therefrom, and also having its branches extended above and below by actions done in the human state and forming secondary roots - that form of the tree is not understood by people immersed in Samsara. Only this much is perceived: 'I am a man, the son of Devadatta, the father of Yajnadatta; I have property appropriate to these conditions'. Likewise, it is not understood that its destruction can be brought about by detachment from enjoyments which are based on Gunas. Similarly it is not perceived that attachment to the Gunas alone is the beginning of this (tree). Again, it is not perceived that the basis of this tree is founded on ignorance which is the misconception of self as non-self. Ignorance alone is the basis of this tree, since in it alone the tree is fixed. This Asvattha, described above, firm-rooted, i.e., the roots of which are firm and manifold, is to be cut off by the strong axe of detachment, namely, detachment from the sense objects composed of the three Gunas. This can be forged through perfect knowledge. As one gains detachment from sense-objects, one should seek and find out the goal from which nobody ever returns. How does this attachment to sense-objects, which consists of the Gunas and erroneous knowledge forming its cause, cease to exist; Sri Krsna now answers: One should seek 'refuge (Prapadyet) in the Primal Person' alone in order to overcome this ignorance. One should seek refuge (Prapadyeta) in Him who is primal, namely, the beginning of all entities, as stated in the following text: 'With Me as the Lord, the Prakrti gives birth to all that which moves, and that which does not move' (9.10), 'I am the origin of all; from Me proceed everything' (10.8), and 'There is nothing higher than Me, O Arjuna' (7.7). From Me, the creator of everything, has streamed forth this ancient activity, continuing from time immermorial, of attachment to sense-objects consisting of Gunas. This has been declared already by Me: 'For this divine Maya of Mine consisting of the Gunas is hard to break through. But those who take refuge in me alone shall pass beyond this Maya' (7.14). Or a variant of this stanza is
-'prapadya iyatah pravrttih' (in place of 'prapadyet yatah pravrittih').
-This gives the sense that this discipline of taking refuge in the Supreme Person for dispelling of ignorance has continued from a distant past. The tendencies of ancient persons seeking liberation are also ancient. The purport is this: The ancient liberation-seekers, taking refuge in Me alone, were released from bondage. \[This can be taken to mean that Prapatti or taking refuge in the Lord had originated in the Bhakti tradition of the Sri-Vaisnavites from ancient sages i.e., from the Alvars who preceded Ramanuja by several centuries. It is not a creation of Ramanuja\].
+The form of this tree, having its origin above, i.e., in the four-faced Brahma and branches below in the sense that man forms the crest through continual lineage therefrom, and also having its branches extended above and below by actions done in the human state and forming secondary roots - that form of the tree is not understood by people immersed in Samsara.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+नात्र रूपानुपलम्भ-वचनस्य रूपाभावे तात्पर्यं;  
+निर्दिष्ट-रूप-विरोधाद् इत्य् अभिप्रायेणाह -- **अस्य वृक्षस्ये**ति।  
+सर्वेषां संसारोपलम्भे सत्य् अपि प्रकृताकारेण नोपलम्भ इति तथा-शब्दाभिप्रेतं विवृणोति -- **चतुर्मुखादित्वेने**त्यादिना।  
+**संसारिभिर्** इति -- अपवर्गोपयुक्त-ज्ञान-रहितैर् इति भावः।  
+संसारिष्व् एव यस् तथा वेद, स मुक्त-प्राय इति वा।
+</details>
+</details>
+
+मनुष्यो ऽहं देव-दत्तस्य पुत्रो, यज्ञ-दत्तस्य पिता, तद्-अनुरूप-परिग्रहश् चेत्य् एतावन्-मात्रम् उपलभ्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Only this much is perceived: 'I am a man, the son of Devadatta, the father of Yajnadatta; I have property appropriate to these conditions'.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+कूटस्थ-पितृ-पुत्रादि-रूपेण लोके ऽपि मूल-शाखा-पल्लवादिकं दृश्यत इत्य् अत्राह -- **मनुष्यो ऽहम्** इति।  
+तेषां हेयस्यापि संसारस्योपादानोपयुक्तं ज्ञानम् अस्ति, न तु हानार्थम् इति भावः।
+</details>
+</details>
+
+तथास्य वृक्षस्य **अन्तो** विनाशो ऽपि गुण-मय-भोगेष्व् असङ्ग-कृत इति **नोपलभ्यते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Likewise, it is not understood that its destruction can be brought about by detachment from enjoyments which are based on Gunas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**नान्त** इत्यादाव् अपि तथा-शब्दस्यानुषङ्गम् आह -- **तथास्ये**ति।  
+समभिव्याहृतासङ्ग-शस्त्र-च्छेद्यत्वानुगुणम् अन्त-शब्दार्थम् आह -- **विनाश** इति।  
+आत्यन्तिक-प्रलय इहासङ्ग-निष्पादितान्त-शब्देन विवक्षितः;  
+तस्य च स्वरूपतः कारणतश् चानुपलम्भः;  
+नित्य-प्रलय-मात्रं हि संसारिभिर् दृश्यत इत्य् अभिप्रायेणाह -- **गुण-मय-भोगेष्व् असङ्ग-कृत** इति।  
+भोग-शब्दो ऽत्र भोग्य-परः।  
+प्रमाण-सिद्धस्यान्तस्यादेः प्रतिष्ठायाश् च स्वरूप-निषेध-भ्रम-व्युदासाय **उपलभ्यते** इति पदम् अनुषञ्जितम्।
+</details>
+</details>
+
+तथास्य गुण-सङ्ग एवादिर् इति नोपलभ्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Similarly it is not perceived that attachment to the Gunas alone is the beginning of this (tree).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+गर्भादि-रूपस्यावान्तरादेर् उपलम्भात् प्रधान-भूत आदिर् इह विवक्षित इत्याह -- **गुण-सङ्ग एवे**ति।
+</details>
+</details>
+
+तस्य **प्रतिष्ठा चा**नात्मन्य् आत्माभिमान-रूपम् अज्ञानम् इति **नोपलभ्यते**;  
+प्रतितिष्ठत्य् अस्मिन्न् एवेति ह्य् अज्ञानम् एवास्य प्रतिष्ठा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Again, it is not perceived that the basis of this tree is founded on ignorance which is the misconception of self as non-self. Ignorance alone is the basis of this tree, since in it alone the tree is fixed.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र प्रतिष्ठा-शब्देन परोक्तं परमात्माभिधानम् अयुक्तं;  
+निस्सङ्गानां सङ्ग-विषयस्य तस्यासङ्ग-शस्त्र-च्छेद्य-वृक्ष-प्रतिष्ठात्व-निर्देशानौचित्यात्।  
+अत आदि-भूतस्य सङ्गस्यापि निदानं क्षेत्रादि-स्थानीयम् अज्ञानम् इहार्थौचित्यात् प्रतिष्ठोच्यत इत्याह -- **अनात्मन्य् आत्माभिमान-रूपम्** इति।  
+एतेन "सम्प्रतिष्ठा मध्यम्" इति व्याख्या ऽपि निरस्ता।  
+अज्ञाने कथं प्रतिष्ठा-शब्द-वृत्तिर् इत्य् अत्राह -- **प्रतितिष्ठती**ति।  
+अयं भावः -- मूल-स्थिति-भूमिर् वृक्षस्य प्रतिष्ठा;  
+कर्म च संसार-वृक्षस्य मूलत्वेनोक्तं, तच् च "अविद्या-सञ्चितं कर्म" \[वि.पु.2।13।70\] इति वचनाद् अज्ञाने स्थितं, तद्-अधीनत्वात् तद्-अनुष्ठानस्य;  
+ममकारस्यापि कर्म-हेतोर् अहङ्कार एव कन्द इति स इह संसार-वृक्ष-प्रतिष्ठेति।
+</details>
+</details>
+
+**एनम्** उक्त-प्रकारं **सुविरूढमूलं** सुष्ठु विविधं रूढ-मूलम् **अश्वत्थं**  
+सम्यग्-ज्ञान-मूलेन **दृढेन** गुण-मय-भोगासङ्गाख्येन **शस्त्रेण छित्त्वा**…
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+This Asvattha, described above, firm-rooted, i.e., the roots of which are firm and manifold, is to be cut off by the strong axe of detachment, namely, detachment from the sense objects composed of the three Gunas. This can be forged through perfect knowledge.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**एनम्** इति सङ्गास्पद-प्रकृति-वैचित्र्य-परामर्श इत्याह -- **उक्त-प्रकारम्** इति।  
+सुष्ठुत्वं दृढ-निरूढ-वासनत्वेनान्यैश् छेत्तुम् अशक्यत्वम्।  
+विविधत्वं प्रायश्चित्तादिभिर् एकैकस्य कर्माख्य-मूलस्य च्छेदे ऽप्य् अनादि-कालं मनो-वाक्-कायैर् बुद्धि-पूर्वकम् अबुद्धि-पूर्वकं च विधि-निषेध-विषय-विचित्र-कर्मणाम् अनन्त-प्रकार-सम्भृतत्वम्।  
+असङ्गो ऽपि कदाचित् तादात्विक-व्याध्यादि-क्लेशाद् अपि भवति;  
+स तु न दृढः;  
+अतः **सम्यग्-ज्ञान-मूलेने**त्य् उक्तम्।
+</details>
+
+<details><summary>वेङ्कटनाथः - उत्तर-श्लोकांश-व्याख्या (ततः पदं...)</summary>
+
+विषय-त्याग-दशायाम् इवात्मान्वेषण-दशायाम् अप्य् असङ्गो ऽनुवर्तनीय इति ज्ञापनाय ततश्-शब्दः।  
+अत एव "**ततः परम्**" इति पर-शब्दाध्याहारेण व्याख्यान्तरम् अयुक्तम् इत्य् अभिप्रायेणाह -- **ततो विषयासङ्गाद् धेतोर्** इति।  
+"आत्मानम् अन्विच्छेत्" \[जा.उ.6\] इत्यादि-सूचनायाह -- **अन्वेषणीयम्** इति।  
+छन्दोनुरोधाय च्छान्दसं **निवर्तन्ति** इति परस्मैपदम् इत्य् अभिप्रायेण स्वयम् आत्मनेपदं प्रायुङ्क्त।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -76,6 +176,1051 @@ This gives the sense that this discipline of taking refuge in the Supreme Person
 
 3½. 'Having by the mighty weapon of non-attachment, hewn down this firm-rooted Aṣvattha; / Then is that state to be sought after, reaching which they return not again.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P10]] Sloka 15.3
+
+न रूपमस्येह  
+रूपमस्येह  
+रूपमस्येह तथोपलभ्यते  
+तथोपलभ्यते  
+तथोपलभ्यते नान्तो  
+नान्तो  
+नान्तो न चादिर्न  
+चादिर्न  
+चादिर्न च संप्रतिष्ठा  
+संप्रतिष्ठा  
+संप्रतिष्ठा । (first half of sloka 3)  
+
+(first half of sloka 3)
+
+इह In this world अस्य रूपं the nature of this tree of samsara तथा न उपलभ्यते is not known as told  
+above. तथा In the same way, अन्त: न its end is also not known. आदि: न Its beginning is also not  
+known. सम्प्रतिष्ठाच न The support of that tree is also not known.  
+अस्य  
+अस्य - वृक्षस्य  
+वृक्षस्य  
+वृक्षस्य चतुर्मुखादित्वेन  
+चतुर्मुखादित्वेन  
+चतुर्मुखादित्वेन ऊर्ध्वमूलत्वं  
+ऊर्ध्वमूलत्वं  
+ऊर्ध्वमूलत्वं, तत्संतानपरम्परया  
+तत्संतानपरम्परया  
+तत्संतानपरम्परया मनुष्याग्रत्वेन  
+मनुष्याग्रत्वेन  
+मनुष्याग्रत्वेन अधःशाखत्वं  
+अधःशाखत्वं  
+अधःशाखत्वं, मनुष्यत्वे  
+मनुष्यत्वे  
+मनुष्यत्वे कृतैः  
+कृतैः  
+कृतैः कर्मभिः  
+कर्मभिः  
+मूलभूतैः  
+मूलभूतैः पुनः  
+पुनः  
+पुनः अपि  
+अपि  
+अपि अधः  
+अधः  
+अधः च ऊर्ध्वं  
+ऊर्ध्वं  
+ऊर्ध्वं च प्रसृतशाखत्वम्  
+प्रसृतशाखत्वम्  
+प्रसृतशाखत्वम् इति  
+इति  
+इति यथा  
+यथा  
+यथा इदं  
+इदं  
+इदं रूपं  
+रूपं  
+रूपं निर्दिष्टं  
+निर्दिष्टं  
+निर्दिष्टं, न तथा  
+तथा  
+तथा संसारिभिः  
+संसारिभिः  
+संसारिभिः उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते । 'मनुष्यः  
+मनुष्यः  
+अहं  
+अहं देवदत्तस्य  
+देवदत्तस्य  
+देवदत्तस्य पुत्रो  
+पुत्रो  
+पुत्रो यज्ञदत्तस्य  
+यज्ञदत्तस्य  
+यज्ञदत्तस्य पिता  
+पिता  
+पिता तदनुरूप  
+तदनुरूप  
+तदनुरूप परिग्रहः  
+परिग्रहः  
+परिग्रहः च' ' ' ' इति  
+इति  
+इति एतावन्मात्रम्  
+एतावन्मात्रम्  
+एतावन्मात्रम् उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते । तथा  
+तथा  
+तथा अस्य  
+अस्य  
+अस्य वृक्षस्य  
+वृक्षस्य  
+वृक्षस्य अन्तो  
+अन्तो  
+अन्तो -  
+विनाशः  
+विनाशः अपि  
+अपि  
+अपि गुणमयभोगेषु  
+गुणमयभोगेषु  
+गुणमयभोगेषु असङ्गकृतः  
+असङ्गकृतः  
+असङ्गकृतः इति  
+इति  
+इति न उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते । तथा  
+तथा  
+तथा अस्य  
+अस्य  
+अस्य गुणसङ्ग  
+गुणसङ्ग  
+गुणसङ्ग एव  
+एव  
+एव आदिः  
+आदिः  
+आदिः इति  
+इति  
+इति न उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते । तस्य  
+तस्य  
+प्रतिष्ठा  
+प्रतिष्ठा च अनात्मनि  
+अनात्मनि  
+अनात्मनि आत्माभिमानरूपम्  
+आत्माभिमानरूपम्  
+आत्माभिमानरूपम् अज्ञानम्  
+अज्ञानम्  
+अज्ञानम् इति  
+इति  
+इति न उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते । प्रतितिष्ठति  
+प्रतितिष्ठति  
+प्रतितिष्ठति अस्मिन्  
+अस्मिन्  
+अस्मिन् एव  
+एव  
+एव इति  
+इति  
+इति हि  
+हि  
+हि अज्ञानम्  
+अज्ञानम्  
+अज्ञानम् एव  
+एव  
+एव अस्य  
+अस्य  
+प्रतिष्ठा  
+प्रतिष्ठा ।  
+अस्य  
+अस्य - वृक्षस्य  
+वृक्षस्य  
+वृक्षस्य चतुर्मुखादित्वेन  
+चतुर्मुखादित्वेन  
+चतुर्मुखादित्वेन ऊर्ध्वमूलत्वं  
+ऊर्ध्वमूलत्वं  
+ऊर्ध्वमूलत्वं, - As Chaturmukha is the origin of this tree of samsara, it has  
+
+As Chaturmukha is the origin of this tree of samsara, it has its roots on top,
+
+तत्संतानपरम्परया  
+तत्संतानपरम्परया मनुष्याग्रत्वेन  
+मनुष्याग्रत्वेन  
+मनुष्याग्रत्वेन अधःशाखत्वं  
+अधःशाखत्वं  
+अधःशाखत्वं, - And it has its branches below having manushas at the tip  
+
+And it has its branches below having manushas at the tip with the continuing lineage, www.sadgopan.org Page 10 of 52
+
+[[P11]] मनुष्यत्वे  
+मनुष्यत्वे कृतैः  
+कृतैः  
+कृतैः कर्मभिः  
+कर्मभिः  
+कर्मभिः मूलभूतैः  
+मूलभूतैः  
+मूलभूतैः पुनः  
+पुनः  
+पुनः अपि  
+अपि  
+अपि अधः  
+अधः  
+अधः च ऊर्ध्वं  
+ऊर्ध्वं  
+ऊर्ध्वं च प्रसृतशाखत्वम्  
+प्रसृतशाखत्वम्  
+प्रसृतशाखत्वम् इति  
+इति  
+इति – and the karmas done as  
+
+and the karmas done as humans only have be humans only have become the roots and from that branches have spread downwards and come the roots and from that branches have spread downwards and upwards upwards,
+
+यथा  
+यथा इदं  
+इदं  
+इदं रूपं  
+रूपं  
+रूपं निर्दिष्टं  
+निर्दिष्टं  
+निर्दिष्टं, न तथा  
+तथा  
+तथा संसारिभिः  
+संसारिभिः  
+संसारिभिः उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते – in this way the nature of this as told earlier, samsaris  
+
+in this way the nature of this as told earlier, samsaris or wordly beings are not able to know as such.
+
+'मनुष्यः  
+मनुष्यः  
+मनुष्यः अहं  
+अहं  
+अहं देवदत्तस्य  
+देवदत्तस्य  
+देवदत्तस्य पुत्रो  
+पुत्रो  
+पुत्रो यज्ञदत्तस्य  
+यज्ञदत्तस्य  
+यज्ञदत्तस्य पिता  
+पिता  
+पिता तदनुरूप  
+तदनुरूप  
+तदनुरूप परिग्रहः  
+परिग्रहः  
+परिग्रहः च' ' ' ' इति  
+इति  
+इति एतावन्मात्रम्  
+एतावन्मात्रम्  
+एतावन्मात्रम् उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते – They are only  
+
+They are only able to know ‘I am man, son of Devadatta, father of yajnadatta and possess things accordingly’ – this much alone.
+
+this much alone.
+
+तथा  
+तथा अस्य  
+अस्य  
+अस्य वृक्षस्य  
+वृक्षस्य  
+वृक्षस्य अन्तो  
+अन्तो  
+अन्तो - विनाशः  
+विनाशः  
+विनाशः अपि  
+अपि  
+अपि गुणमयभोगेषु  
+गुणमयभोगेषु  
+गुणमयभोगेषु असङ्गकृतः  
+असङ्गकृतः  
+असङ्गकृतः इति  
+इति  
+इति न उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते – In the same way the end  
+
+In the same way the end of this tree of this tree – destruction also is possible only by not having attachment to experience of destruction also is possible only by not having attachment to experience of destruction also is possible only by not having attachment to experience of objects objects of of satva and other qualities satva and other qualities satva and other qualities – is also not known.
+
+is also not known.
+
+तथा  
+तथा अस्य  
+अस्य  
+अस्य गुणसङ्ग  
+गुणसङ्ग  
+गुणसङ्ग एव  
+एव  
+एव आदिः  
+आदिः  
+आदिः इति  
+इति  
+इति न उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते – In the same way, it als  
+
+In the same way, it als In the same way, it also has its beginning in o has its beginning in attachment to qualities is also not known.
+
+तस्य  
+तस्य प्रतिष्ठा  
+प्रतिष्ठा  
+प्रतिष्ठा च अनात्मनि  
+अनात्मनि  
+अनात्मनि आत्माभिमानरूपम्  
+आत्माभिमानरूपम्  
+आत्माभिमानरूपम् अज्ञानम्  
+अज्ञानम्  
+अज्ञानम् इति  
+इति  
+इति न उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते – Also, it has its base in the ignorance  
+
+Also, it has its base in the ignorance of the form of the egoistic feeling of self in what is not the self.
+
+प्रतितिष्ठति  
+प्रतितिष्ठति अस्मिन्  
+स्मिन्  
+स्मिन् एव  
+एव  
+एव इति  
+इति  
+इति हि  
+हि  
+हि अज्ञानम्  
+अज्ञानम्  
+अज्ञानम् एव  
+एव  
+एव अस्य  
+अस्य  
+अस्य प्रतिष्ठा  
+प्रतिष्ठा  
+प्रतिष्ठा – Ignorance is the substratum or base of this tree  
+
+Ignorance is the substratum or base of this tree from the
+
+from the व्यु  
+त्पत्तिव्यु  
+त्पत्ति or derivation of the word  
+
+or derivation of the word
+
+or derivation of the word प्रतिष्ठा  
+प्रतिष्ठा  
+प्रतिष्ठा as  
+
+as
+
+as प्रतितिष्ठति  
+प्रतितिष्ठति  
+प्रतितिष्ठति अस्मिन्नेव  
+अस्मिन्नेव  
+अस्मिन्नेव इति  
+इति  
+इति.  
+Earlier it was praised यस्तं वेद स वेदवित् – When the samsara is being directly perceived by all  
+
+praising a person who knows it as very rare – how is it right? This question is answered here.
+
+न रूपमस्य – Here it is not said that there is no form. The gist is though everyone is able to  
+
+perceive the samsara here, those who perceive the reality that it has chaturmukha as its beginning and through his continuing progeny has spread downward having branches and subbranches till humans – such ones are very rare.
+
+संसारिभि: - Means those who do not have the knowledge useful to attain moksha. Only a rare  
+
+one who knows it as told becomes similar to a liberated one. www.sadgopan.org Page 11 of 52
+
+[[P12]] मनुष्य: अहम् इति – This indicates that the people of the world have the knowledge to accept the  
+
+samsara which is disgusting while there is no one who has the knowledge to reject it.
+
+न च आदि: - The primary source is meant here.  
+सम्प्रतिष्ठा – The earth where the roots spread is said to tbe substratum for the tree. In the same  
+
+way, karma is told as the root for the tree of samsara.
+
+अविद्या सञ्चितं कर्म – As per this statement, the karma is established in ignorance. Because the  
+
+practice of karmas is due to this ignorance. The idea of selfishness also arises due to karma only. So ignorance of the form of having an idea of self in what is not the self only is said to be the substratum for the tree of samsara.
+
+Sloka 3 and first half of Sloka 4
+
+अश्वत्थमेनं  
+अश्वत्थमेनं सुविरूढमूलम्  
+सुविरूढमूलम्  
+सुविरूढमूलम् असङ्गशस्त्रेण  
+असङ्गशस्त्रेण  
+असङ्गशस्त्रेण दृढेन  
+दृढेन  
+दृढेन छित्त्वा  
+छित्त्वा  
+छित्त्वा ।।।।।।।। 3 ॥  
+3 ॥  
+ततः  
+ततः पदं  
+पदं  
+पदं तत्परिमार्गितव्य  
+म्  
+तत्परिमार्गितव्य  
+म् यस्मिन्गता  
+यस्मिन्गता  
+यस्मिन्गता न निवर्तन्ति  
+निवर्तन्ति  
+निवर्तन्ति भूयः  
+भूयः  
+भूयः । (first half of sloka 4)  
+
+(first half of sloka 4)
+
+एनं सुविरूढमूलम् अश्वत्थं This tree of samsara which has grown its roots in several ways दृढेन firmly  
+असङ्गशस्त्रेण with the weapon of the form of non-attachment in wordly aspects छित्त्वा having cut  
+off, तत: and because of that reason यस्मिन् पदे गता: those who have gone in that path भूय: न  
+निवर्तन्ते do not return to samsara again तत् पदं परिमार्गितव्य  
+म् that path has to be searched.  
+एनम्  
+एनम् - उक्तप्रकारं  
+उक्तप्रकारं  
+उक्तप्रकारं सुविरूढमूलं  
+सुविरूढमूलं  
+सुविरूढमूलं - सुष्ठुसुष्ठुसुष्ठुसुष्ठु विविधं  
+विविधं  
+विविधं रूढमूलम्  
+रूढमूलम्  
+रूढमूलम् अश्वत्थं  
+अश्वत्थं  
+अश्वत्थं सम्यग्ज्ञानमूलेन  
+सम्यग्ज्ञानमूलेन  
+सम्यग्ज्ञानमूलेन दृढेन  
+दृढेन  
+दृढेन गुणमयभोगासङ्गाख्येन  
+गुणमयभोगासङ्गाख्येन  
+गुणमयभोगासङ्गाख्येन शस्त्रेण  
+शस्त्रेण  
+छित्वा  
+छित्वा ततः  
+ततः  
+ततः - विषयासङ्गाद्  
+विषयासङ्गाद्  
+विषयासङ्गाद् हेतोः  
+हेतोः  
+हेतोः तत्  
+तत्  
+तत् पदं  
+पदं  
+पदं परिमार्गितव्य  
+म्  
+परिमार्गितव्य  
+म् - अन्वेषणीयम्  
+अन्वेषणीयम्  
+अन्वेषणीयम् यस्मिन्  
+यस्मिन्  
+यस्मिन् गता  
+गता  
+गता भूयः  
+भूयः  
+भूयः न निवर्तन्ते  
+निवर्तन्ते  
+निवर्तन्ते ।  
+एनम्  
+एनम् - उक्तप्रका  
+उक्तप्रका  
+उक्तप्रकारंरंरंरं सुविरूढमूलं  
+सुविरूढमूलं  
+सुविरूढमूलं - सुष्ठुसुष्ठुसुष्ठुसुष्ठु विविधं  
+विविधं  
+विविधं रूढमूलम्  
+रूढमूलम्  
+रूढमूलम् अश्वत्थं  
+अश्वत्थं  
+अश्वत्थं – The tree of samsara which has many types  
+
+The tree of samsara which has many types of firm and deep roots as told,
+
+सम्यग्ज्ञानमूलेन  
+सम्यग्ज्ञानमूलेन दृढेन  
+दृढेन  
+दृढेन गुणमयभोगासङ्गाख्येन  
+गुणमयभोगासङ्गाख्येन  
+गुणमयभोगासङ्गाख्येन शस्त्रेण  
+शस्त्रेण  
+शस्त्रेण छित्वा  
+छित्वा  
+छित्वा – cutting it off with the weapon of non  
+
+cutting it off with the weapon of non cutting it off with the weapon of nonattachment in the experience of o attachment in the experience of objects composed of the three qualities of satva and others, bjects composed of the three qualities of satva and others, firmly with true knowledge of discrimination, www.sadgopan.org Page 12 of 52
+
+[[P13]] ततः  
+ततः - विषयासङ्गाद्  
+विषयासङ्गाद्  
+विषयासङ्गाद् हेतोः  
+हेतोः  
+हेतोः तत्  
+तत्  
+तत् पदं  
+पदं  
+पदं परिमार्गितव्य  
+म्  
+परिमार्गितव्य  
+म् - अन्वेषणीयम्  
+अन्वेषणीयम्  
+अन्वेषणीयम् यस्मिन्  
+यस्मिन्  
+यस्मिन् गता  
+गता  
+गता भूयः  
+भूयः  
+भूयः न निवर्तन्ते  
+निवर्तन्ते  
+निवर्तन्ते – for the very  
+
+for the very reason of having renounced sense experienc reason of having renounced sense experiences, es, es, that place should be sought. That place having that place should be sought. That place having attained which there is no return to samsara has to be sought.
+
+एनम् - उक्तप्रकारं सुविरूढमूलं - सुष्ठु विविधं रूढमूलम् – By एनम् – The wonderful nature of prakruti which  
+causes attachment is meant here and that is indicated in bhashya as उक्त प्रकारम्.  
+सुविरूढमूलम् – That which is impossible to cut off as it is made of वासनाs which are rooted firmly.  
+विविधं रूढमूलम् - Different types of roots - means the samsara which is spread with its roots in  
+
+various ways caused by wonderful unending activities performed through mind, speech and body – knowingly or unknowingly.
+
+दृढेन शस्त्रेण – Non-attachment can happen sometimes temporarily due to diseases etc. That is not  
+
+firm or strong because when one becomes alright the attachment comes back. So it has to be
+
+cut off only through proper true knowledge told in bhashya as सम्यक् ज्ञानमूलेन.  
+ततः - विषयासङ्गाद् हेतोः तत् पदं परिमार्गितव्य  
+म् – This indicates that the असङ्ग or non-attachment  
+should continue in the state of आत्मान्वेषणे also just as it should be present while renouncing the  
+
+sense objects.
+
+अन्वेषणीयम् – Inline with what is said in Mahabharata – आत्मानमन्विच्छेत्.  
+कथम्  
+कथम् अनादिकालप्रवृत्तो  
+अनादिकालप्रवृत्तो  
+अनादिकालप्रवृत्तो गुणमयभोगसङ्गः  
+गुणमयभोगसङ्गः  
+गुणमयभोगसङ्गः तन्मूलं  
+तन्मूलं  
+तन्मूलं च विपरीतज्ञानं  
+विपरीतज्ञानं  
+विपरीतज्ञानं निवर्तते  
+निवर्तते  
+निवर्तते इत्यत  
+इत्यत  
+इत्यत आह  
+आह  
+आह –  
+
+How does the ignor How does the ignorance which has risen from the attachment to experience of gunas and which ance which has risen from the attachment to experience of gunas and which is continuing from time immemorial, be got rid of is taught here.
+
+Bhagavan said असङ्गशस्त्रेण दृढेन छित्त्वा, ततः पदं तत्परिमार्गितव्य  
+म् – the question is if such a weapon is  
+
+easily available only one can use it to cut off the tree of samsara. But it is so difficult to find, so how would one cut off the tree of samsara? That is answered here. Bhashyakarar gives that as the avatarikaa indicating this.
+
+Second half of Sloka 4
+
+तमेव  
+तमेव चाद्यं  
+चाद्यं  
+चाद्यं पुरुषं  
+पुरुषं  
+पुरुषं प्रपद्ये  
+प्रपद्ये  
+प्रपद्येत्त्त्त् यतः  
+यतः  
+यतः प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः प्रसृता  
+प्रसृता  
+प्रसृता पुराणी  
+पुराणी  
+पुराणी ।।।।।।।। 4 ॥  
+4 ॥  
+
+www.sadgopan.org Page 13 of 52
+
+[[P14]] यत: By whom पुराणी the beginningless प्रवृत्ति: functioning due to ignorance प्रसृता has spread आद्यं  
+that primeval cause तमेव पुरुषं that Purusha alone प्रपद्येत् has to be sought as refuge.  
+अज्ञाना  
+अज्ञानादिनिवृत्तये  
+दिनिवृत्तये  
+दिनिवृत्तये तम्  
+तम्  
+तम् एव  
+एव  
+एव च आद्यं  
+आद्यं  
+आद्यं - कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य आदिभूतम्  
+आदिभूतम्  
+आदिभूतम्, 'मयाध्यक्षेण  
+मयाध्यक्षेण  
+मयाध्यक्षेण प्रकृतिः  
+प्रकृतिः  
+प्रकृतिः सूयते  
+सूयते  
+सूयते सचराचरम्  
+सचराचरम्  
+सचराचरम् ।' (9  
+
+' (9 ' (9-10) ' 10) '
+
+10) 'अहं  
+अहं  
+अहं सर्वस्य  
+सर्वस्य  
+प्रभवो  
+प्रभवो मत्तः  
+मत्तः  
+मत्तः सर्वं  
+सर्वं  
+सर्वं प्रवर्तते  
+प्रवर्तते  
+प्रवर्तते ।।।।।।।।' (10  
+
+' (10 ' (10-8) ' 8) '
+
+8) 'मत्तः  
+मत्तः  
+मत्तः परतरं  
+परतरं  
+परतरं नान्यत्किचिदस्ति  
+नान्यत्किचिदस्ति  
+नान्यत्किचिदस्ति धनंजय  
+धनंजय  
+धनंजय ।' (7  
+
+' (7 ' (7-7)
+
+7)
+
+7) इत्यादिषु  
+इत्यादिषु  
+इत्यादिषु उक्तम्  
+उक्तम्  
+उक्तम् आद्यं  
+आद्यं  
+आद्यं पुरुषम्  
+पुरुषम्  
+पुरुषम् एव  
+एव  
+शरणं  
+शरणं प्रपद्ये  
+प्रपद्ये  
+प्रपद्येत्त्त्त् - तम्  
+तम्  
+तम् एव  
+एव  
+एव शरणं  
+शरणं  
+शरणं प्रपद्येत  
+प्रपद्येत  
+प्रपद्येत । यतः  
+यतः  
+यतः - यस्मात्  
+यस्मात्  
+यस्मात् कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य स्रष्टुः  
+स्रष्टुः  
+स्रष्टुः इयं  
+इयं  
+इयं गुणमय  
+गुणमय  
+गुणमय भोगसङ्ग  
+भोगसङ्ग  
+भोगसङ्ग प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः पुराणी  
+पुराणी  
+पुराणी - पुरातनी  
+पुरातनी  
+प्रसृता  
+प्रसृता । उक्तं  
+उक्तं  
+उक्तं हि  
+हि  
+हि मया  
+मया  
+मया एतत्  
+एतत्  
+एतत् पूर्वम्  
+पूर्वम्  
+पूर्वम् एव  
+एव  
+एव - 'दैवी  
+दैवी  
+दैवी ह्ये  
+षाह्ये  
+षा गुणमयी  
+गुणमयी  
+गुणमयी मम  
+मम  
+मम माया  
+माया  
+माया दुरत्यया  
+दुरत्यया  
+दुरत्यया । मामेव  
+मामेव  
+मामेव येयेयेये प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते मायामेतां  
+मायामेतां  
+मायामेतां तरन्ति  
+तरन्ति  
+तरन्ति तेतेतेते ।' ' ' '  
+
+(7 (7-14)
+
+14)
+
+14) इति  
+इति  
+इति । 'प्रप  
+प्रप  
+प्रपद्येद्येद्येद्येयतः  
+यतः  
+यतः प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः' ' ' ' इति  
+इति  
+इति वा  
+वा  
+वा पाठः  
+पाठः  
+पाठः । तम्  
+तम्  
+तम् एव  
+एव  
+एव च आद्यं  
+आद्यं  
+आद्यं पुरुषं  
+पुरुषं  
+पुरुषं प्रपद्य  
+प्रपद्य  
+प्रपद्य शरणमुपगम्य  
+शरणमुपगम्य  
+शरणमुपगम्य, इयतः  
+इयतः  
+इयतः अज्ञाननिवृत्त्यादेः  
+अज्ञाननिवृत्त्यादेः  
+कृत्स्नस्य  
+कृत्स्नस्य एतस्य  
+एतस्य  
+एतस्य साधनभूता  
+साधनभूता  
+साधनभूता प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः पुराणी  
+पुराणी  
+पुराणी - पुरातनी  
+पुरातनी  
+पुरातनी प्रसृता  
+प्रसृता  
+प्रसृता । पुरातनानां  
+पुरातनानां  
+पुरातनानां मुमुक्षूणां  
+मुमुक्षूणां  
+मुमुक्षूणां प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः पुराणी  
+पुराणी  
+पुराणी । पुरातना  
+पुरातना  
+पुरातना हि  
+हि  
+हि मुमुक्षवो  
+मुमुक्षवो  
+माम्  
+माम् एव  
+एव  
+एव शरणम्  
+शरणम्  
+शरणम् उपगम्य  
+उपगम्य  
+उपगम्य निर्मुक्तबन्धाः  
+निर्मुक्तबन्धाः  
+निर्मुक्तबन्धाः संजाता  
+संजाता  
+संजाता इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+अज्ञानादिनिवृत्तये  
+अज्ञानादिनिवृत्तये तम्  
+तम्  
+तम् एव  
+एव  
+एव च आद्यं  
+आद्यं  
+आद्यं - कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य आदिभूतम्  
+आदिभूतम्  
+आदिभूतम्, - In order to get rid of ignorance that purush who  
+
+In order to get rid of ignorance that purush who is prayed to, that primeval cause of everything,
+
+'मयाध्यक्षेण  
+मयाध्यक्षेण  
+मयाध्यक्षेण प्रकृतिः  
+प्रकृतिः  
+प्रकृतिः सूयते  
+सूयते  
+सूयते सचराचरम्  
+सचराचरम्  
+सचराचरम् ।' (9  
+
+' (9 ' (9-10) ' 10) '
+
+10) 'अहं  
+अहं  
+अहं सर्वस्य  
+सर्वस्य  
+सर्वस्य प्रभवो  
+प्रभवो  
+प्रभवो मत्तः  
+मत्तः  
+मत्तः सर्वं  
+सर्वं  
+सर्वं प्रवर्तते  
+प्रवर्तते  
+प्रवर्तते ।।।।।।।।' (10  
+
+' (10 ' (10-8) ' 8) '
+
+8) 'मत्तः  
+मत्तः  
+मत्तः परतरं  
+परतरं  
+नान्यत्किचिदस्ति  
+नान्यत्किचिदस्ति धनंजय  
+धनंजय  
+धनंजय ।' (7  
+
+' (7 ' (7-7)
+
+7)
+
+7) इत्यादिषु  
+इत्यादिषु  
+इत्यादिषु उक्तम्  
+उक्तम्  
+उक्तम् – praised as ‘the prakruti being presided by ME only  
+
+praised as ‘the prakruti being presided by ME only creates movables and immovables’, and ‘I am the source of everything and everything functions because of ME only’, and ‘Hey Dhan because of ME only’, and ‘Hey Dhananjaya, there is nothing greater than ME’ and so on, anjaya, there is nothing greater than ME’ and so on,
+
+आद्यं  
+आद्यं पुरुषम्  
+पुरुषम्  
+पुरुषम् एव  
+एव  
+एव शरणं  
+शरणं  
+शरणं प्रपद्येत्  
+प्रपद्येत्  
+प्रपद्येत् - तम्  
+तम्  
+तम् एव  
+एव  
+एव शरणं  
+शरणं  
+शरणं प्रपद्येत  
+प्रपद्येत  
+प्रपद्येत – That Primal Purusha only should be sought  
+
+That Primal Purusha only should be sought That Primal Purusha only should be sought – one one should surrended unto HIM only.
+
+यतः  
+यतः - यस्मात्  
+यस्मात्  
+यस्मात् कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य स्रष्टुः  
+स्रष्टुः  
+स्रष्टुः इयं  
+इयं  
+इयं गुणमय  
+गुणमय  
+गुणमय भोगसङ्ग  
+भोगसङ्ग  
+भोगसङ्ग प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः – From whom, who has created everything, this  
+
+From whom, who has created everything, this activity of the form of activity of the form of attachment attachment attachment to the e to the e to the experience xperience xperience arising from the abundance of gunas, arising from the abundance of gunas,
+
+पुराणी  
+पुराणी - पुरातनी  
+पुरातनी  
+पुरातनी प्रसृता  
+प्रसृता  
+प्रसृता – which is age old has spread widely, one should surrender unto that  
+
+which is age old has spread widely, one should surrender unto that Purusha only.
+
+उक्तं  
+उक्तं हि  
+हि  
+हि मया  
+मया  
+मया एतत् पूर्वम्  
+एतत् पूर्वम्  
+एतत् पूर्वम् एव  
+एव  
+एव - 'दैवी  
+दैवी  
+दैवी ह्ये  
+षाह्ये  
+षा गुणमयी  
+गुणमयी  
+गुणमयी मम  
+मम  
+मम माया  
+माया  
+माया दुरत्यया  
+दुरत्यया  
+दुरत्यया । मामेव  
+मामेव  
+मामेव येयेयेये प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते मायामेतां  
+मायामेतां  
+मायामेतां तरन्ति  
+तरन्ति  
+तरन्ति तेतेतेते ।' (7  
+
+' (7 ' (7-14)
+
+14)
+
+इति  
+इति – This I have told earlier itself as ‘This daivi maayaa made of triguna is impossible to cross  
+
+This I have told earlier itself as ‘This daivi maayaa made of triguna is impossible to cross over. Only those who surrender unto ME they cross over. Only those who surrender unto ME they cross over this maaya’. over this maaya’.
+
+'प्रपद्येयतः  
+प्रपद्येयतः  
+प्रपद्येयतः प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः' ' ' ' इति  
+इति  
+इति वा  
+वा  
+वा पाठः  
+पाठः  
+पाठः – It can also be taken as  
+
+It can also be taken as
+
+It can also be taken as प्रपद्येयतः  
+प्रपद्येयतः  
+प्रपद्येयतः. . . .  
+तम्  
+तम् एव  
+एव  
+एव च आद्यं  
+आद्यं  
+आद्यं पुरुषं  
+पुरुषं  
+पुरुषं प्रपद्य  
+प्रपद्य  
+प्रपद्य शरणमुपगम्य  
+शरणमुपगम्य  
+शरणमुपगम्य, - Having done prapatti in that primeval Purusha only, means  
+
+Having done prapatti in that primeval Purusha only, means having surrendered unto HIM only, www.sadgopan.org Page 14 of 52
+
+[[P15]] इयतः  
+इयतः अज्ञाननिवृत्त्यादेः  
+अज्ञाननिवृत्त्यादेः  
+अज्ञाननिवृत्त्यादेः कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य एतस्य  
+एतस्य  
+एतस्य साधनभूता  
+साधनभूता  
+साधनभूता – इयत  
+इयत  
+इयत: means that which is the means for getting rid of  
+
+: means that which is the means for getting rid of ignorance and everything else needed,
+
+प्रवृत्तिः  
+प्रवृत्तिः – that practice known as sharanagati,  
+
+that practice known as sharanagati,
+
+पुराणी  
+पुराणी - पुरातनी  
+पुरातनी  
+पुरातनी प्रसृता  
+प्रसृता  
+प्रसृता – Is in practice since very long time.  
+
+Is in practice since very long time.
+
+पुरातनानां  
+पुरातनानां मुमुक्षूणां  
+मुमुक्षूणां  
+मुमुक्षूणां प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः पुराणी  
+पुराणी  
+पुराणी – The practice of mumukshus of yore is known as  
+
+The practice of mumukshus of yore is known as
+
+The practice of mumukshus of yore is known as पुराणी  
+पुराणी  
+पुराणी.  
+पुरातना  
+पुरातना हि  
+हि  
+हि मुमुक्षवो  
+मुमुक्षवो  
+मुमुक्षवो माम्  
+माम्  
+माम् एव  
+एव  
+एव शरणम्  
+शरणम्  
+शरणम् उपगम्य  
+उपगम्य  
+उपगम्य निर्मुक्तबन्धाः  
+निर्मुक्तबन्धाः  
+निर्मुक्तबन्धाः संजाता  
+संजाता  
+संजाता इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – That means, mumukshus who  
+
+That means, mumukshus who were living long long back got rid of their bondage by surrendering unto ME onl were living long long back got rid of their bondage by surrendering unto ME only.y.y. y.
+
+अज्ञानादिनिवृत्तये – Considering the next sloka where it is said निर्मानमोहा:, bhashya says  
+अज्ञानादिनिवृत्तये.  
+तमेव चाद्यम् – By transgressing whose orders one is bound to samsara, the very same person  
+when pleased will get us released from the bondage. That is indicated by the अवधारण तम् एव and  
+Bhashyakarar picks the words of Bhagavan such as मया अध्यक्षेण, अहं सर्वस्य, मत्त: परतरम् etc. – one  
+has to surrender unto HIM only – तमेव शरणं प्रपद्येत.  
+यत: प्रवृत्ति: - To show that it is not mere creation related to creation of mahat and others, what all  
+was told earlier in the prapattivakya is reminded as उक्तं हि. Here other words of Bhagavan such  
+as ‘तेषामेवानुकम्पार्थम् अहमज्ञानजं तम: नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता’ (10-10), ‘मच्चित्त: सर्व दुर्गाणि  
+मत्प्रसादात् तरिष्यसि’ (18-58), मामेकं शरणं व्रज (18-66) and so on would also be relevant.  
+प्रपद्येद्य  
+त: - Has another पाठ प्रपद्येयत: which has to be split as प्रपद्य इयत: and not प्रपद्ये यत: as that  
+would be not proper to say प्रपद्ये in उत्तम पुरुष. And the usage प्रपद्येत् in parasmaipada is आर्षप्रयोग  
+just as छान्दस (in Vedas) and in bhashya given as प्रपद्येत. The meaning of इयत: is explained as  
+अज्ञाननिवृत्त्यादे: कृत्स्नस्य. Sharanagati is the साधन and elimination of ignorance and any other  
+obstruction and anything to be achieved is the साध्य. Thus the doubt how can this विपरीतज्ञान be  
+
+eliminated is answered by this directly.
+
+प्रसृता पुराणी – For ages, those desirous of liberation have surrecndered unto ME and got rid of  
+the bondage. This also establishes शिष्टाचार which is very important.  
+
+www.sadgopan.org Page 15 of 52 [[P16]] An important thing to be noted here is that for this sloka, all acharyas have extolled the greatness of prapatti and that without prapatti at the lotus feet of Bhagavan, nothing can be achieved is being stressed.
+</details>
 </details>
 
 </div>
@@ -83,6 +1228,19 @@ This gives the sense that this discipline of taking refuge in the Supreme Person
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/15_puruShottama-yogaH/03_na_rUpamasyeha.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥15.3॥ --,न रूपम् **अस्य इह** यथा उपवर्णितं **तथा** नैव **उपलभ्यते;**  
+स्वप्नमरीच्युदकमाया-गन्धर्वनगर-समत्वात् दृष्ट-नष्ट-स्वरूपो हि स इति अत एव **न अन्तः** न पर्यन्तः निष्ठा पर-समाप्तिर् वा विद्यते।  
+तथा **न च आदिः;** इतः आरभ्य अयं प्रवृत्तः इति न केनचित् गम्यते।  
+**न च संप्रतिष्ठा** स्थितिः मध्यम् अस्य न केनचित् उपलभ्यते।  
+**अश्वत्थम् एनं** यथोक्तं **सुविरूढ-मूलं** सुष्ठु विरूढानि विरोहं गतानि सुदृढानि मूलानि यस्य तम् एनं सुविरूढ-मूलम्; **असङ्ग-शस्त्रे**  
+ण असङ्गः पुत्रवित्तलोकैषणादिभ्यः व्युत्थानं  
+तेन असङ्ग-शस्त्रेण **दृढेन** परमात्माभिमुख्य-निश्चयदृढी-कृतेन पुनः पुनः विवेकाभ्यासाश्म-निशितेन **च्छित्वा**  
+संसार-वृक्षं सबीजम् उद्धृत्य॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥15.3॥ --,न रूपम् **अस्य इह** यथा उपवर्णितं **तथा** नैव **उपलभ्यते;** स्वप्नमरीच्युदकमायागन्धर्वनगरसमत्वात् दृष्टनष्टस्वरूपो हि स इति अत एव **न अन्तः** न पर्यन्तः निष्ठा परसमाप्तिर्वा विद्यते। तथा **न च आदिः;** इतः आरभ्य अयं प्रवृत्तः इति न केनचित् गम्यते। **न च संप्रतिष्ठा** स्थितिः मध्यम् अस्य न केनचित् उपलभ्यते। **अश्वत्थम् एनं** यथोक्तं **सुविरूढमूलं** सुष्ठु विरूढानि विरोहं गतानि सुदृढानि मूलानि यस्य तम् एनं सुविरूढमूलम्; **असङ्गशस्त्रे**ण असङ्गः पुत्रवित्तलोकैषणादिभ्यः व्युत्थानं तेन असङ्गशस्त्रेण **दृढेन** परमात्माभिमुख्यनिश्चयदृढीकृतेन पुनः पुनः विवेकाभ्यासाश्मनिशितेन **च्छित्वा** संसारवृक्षं सबीजम् उद्धृत्य॥
@@ -128,142 +1286,318 @@ detachment-.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.3॥ पुनःपुना रागादीना प्रवृत्तत्वेनानादित्वान्न संसारवृक्षः
-स्वयमुच्छिद्यते न चोच्छेत्तुं शक्यते केनापीत्याशङ्क्याह --
-**यस्त्विति।** यथा पूर्वं वर्णितं यथा च लोके प्रसिद्धं तथास्य रूपमिह
-शास्त्रादनुमीयते तथाचास्य ज्ञानापनोद्यत्वं युक्तमित्याह -- **यथेति।**
-तस्याप्रमितत्वे हेतुमाह -- **स्वप्नेति।** तस्य स्वप्नादिसमत्वे
-दृष्टनष्टस्वरूपत्वं हेतुं करोति -- **दृष्टेति।** इत्यमेयतेति शेषः।
-तमेवामेयत्वं हेतुं कृत्वावसानमपि तस्य न भातीत्याह -- **अत एवेति।**
-ज्ञानं विना भ्रान्तिवासनाकर्मणामन्योन्यनिमित्तत्वान्नावसानमस्तीत्यर्थः।
-इदंप्रथमत्वमपि नास्य परिच्छेत्तुं शक्यमित्याह -- **तथेति।**
-आद्यन्तवन्मध्यमपि नास्य प्रामाणिकमित्याह -- **मध्यमिति।**
-संसारवृक्षस्याश्वत्थशब्दितस्य क्षणभङ्गुरस्य
-स्वयमेवोच्छेदसंभवात्तदुच्छेदार्थं न प्रयतितव्यमित्याशङ्क्याह --
-**अश्वत्थमिति।** व्युत्थानं वैराग्यपूर्वकं पारिव्राज्यम्। दृढीकृतत्वमेव
-विवेकपूर्वकत्वेन स्फुटयति -- **पुनःपुनरिति।**
+॥15.3॥ पुनःपुना रागादीना प्रवृत्तत्वेनानादित्वान्न संसार-वृक्षः
+स्वयम् उच्छिद्यते न चोच्छेत्तुं शक्यते केनापीत्याशङ्क्याह --
+**यस्त्विति।** यथा पूर्वं वर्णितं यथा च लोके प्रसिद्धं तथास्य रूपम् इह
+शास्त्राद् अनुमीयते तथा चास्य ज्ञानापनोद्यत्वं युक्तम् इत्याह -- **यथेति।**
+तस्याप्रमितत्वे हेतुम् आह -- **स्वप्नेति।** तस्य स्वप्नादि-समत्वे
+दृष्ट-नष्ट-स्वरूपत्वं हेतुं करोति -- **दृष्टेति।** इत्यमेयतेति शेषः।
+तम् एवामेयत्वं हेतुं कृत्वावसानम् अपि तस्य न भातीत्याह -- **अत एवेति।**
+ज्ञानं विना भ्रान्ति-वासनाकर्मणाम् अन्योन्य-निमित्तत्वान्नावसानमस्तीत्यर्थः।
+इदं-प्रथमत्वम् अपि नास्य परिच्छेत्तुं शक्यमित्याह -- **तथेति।**
+आद्यन्तवन्मध्यम् अपि नास्य प्रामाणिकमित्याह -- **मध्यम् इति।**
+संसार-वृक्षस्याश्वत्थ-शब्दितस्य क्षण-भङ्गुर् अस्य
+स्वयम् एवोच्छेद-संभवात् तद् उच्छेदार्थं न प्रयतितव्यमित्याशङ्क्याह --
+**अश्वत्थम् इति।** व्युत्थानं वैराग्य-पूर्वकं पारिव्राज्यम्।  
+दृढी-कृतत्वम् एव
+विवेक-पूर्वकत्वेन स्फुटयति -- **पुनः-पुनर् इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥15.3॥ ननु श्वोऽपि स्थातुमनर्हश्चाव्ययश्चेत्युक्ते
-प्रतिक्षणविनाशिविज्ञानसंतानरूपो वा व्रीह्यादिवत्प्रवाहनित्यो वायं
-संसारस्तर्हि दुरुच्छेद्यो वासनानां कर्मणां च
-बीजाङ्कुरवदन्योन्यजन्महेतुत्वस्यावर्जनीयत्वादित्याशङ्क्य
-सत्त्वासत्त्वाभ्यामनिर्वचनीयोऽयमित्येवं पक्षमाश्रित्य परिहरति -- **न
-रूपमिति।** रज्जूरगस्येवास्य रूपं सम्यग्दृशा वीक्ष्यमाणं सन्नोपलभ्यते। इह
-जीवत्येव देहे। यथा पूर्वमज्ञानदशायां तथा नोपलभ्यते ज्ञानदशायाम्। तेनास्य
-मृषात्वमनुभवैकवेद्यमित्युक्तम्। एतेनानुपलभ्यरूपत्ववचनेन स्वप्रकाशानां
-विज्ञानानां रूपवतां बीजादीनां च सादृश्यस्य व्यावृत्तिः। तर्हि
-शशविषाणवत्तुच्छ एवायं स्यादित्यत आह -- **नान्तो न चादिरिति।** उपादानस्य
-मूलाज्ञानस्याद्यन्तशून्यत्वादयमप्याद्यन्तशून्य इत्यर्थः। तर्हि
-आत्मवदपरिहार्यः स्यादित्याशङ्क्याह -- **न च संप्रतिष्ठा।** अस्य
-प्रतिष्ठाख्यं लयस्थानं वृक्षस्य भूमिरिव नास्ति। न चायं ब्रह्मणो विकारो
-येन तत्रैव लीयेत। न चेष्टापत्तिः ब्रह्मणः कौटस्थ्यभङ्गापत्तेः। किं तर्हि
-तुच्छमज्ञानमस्योपादानं तस्मिंश्च ज्ञानेन विनष्टे समूलस्यास्योच्छेदो
-भवति। अज्ञानस्य च तुच्छत्वंतुच्छ्येनाभ्वपिहितं यदासीत् इत्यादिश्रुत्या।
-तत्कार्यस्य रज्जूरगादेः प्रलये तदनुपलम्भस्यानुभवेन च सिद्धम्। तस्मादस्य
-प्रतिष्ठा नोपलभ्यत इति युक्तमेवोक्तम्। तमेनमश्वत्थं वासनानां दार्ढ्यात्
-सुविरूढमूलं दृढतरमूलमपि असङ्गशस्त्रेण सङ्गो  
+॥15.3॥ ननु श्वो ऽपि स्थातुमनर्हश्चाव्ययश् चेत्युक्ते
+प्रतिक्षण-विनाशि-विज्ञान-संतान-रूपो वा व्रीह्यादिवत्प्रवाह-नित्यो वायं
+संसारस् तर्हि दुरुच्छेद्यो वासनानां कर्मणां च
+बीजाङ्कुर-वद् अन्योन्य-जन्म-हेतुत्वस्यावर्जनीयत्वाद् इत्याशङ्क्य
+सत्त्वासत्त्वाभ्यामनिर्वचनीयोऽयमित्य् एवं पक्षम् आश्रित्य परिहरति -- **न
+रूपम् इति।** रज्जूर् अगस्येवास्य रूपं सम्यग्-दृशा वीक्ष्यमाणं सन्नोपलभ्यते।  
+इह
+जीवत्य् एव देहे।  
+यथा पूर्वम् अज्ञान-दशायां तथा नोपलभ्यते ज्ञान-दशायाम्।  
+तेनास्य
+मृषात्वमनुभवैक-वेद्यमित्य् उक्तम्।  
+एतेनानुपलभ्य-रूपत्व-वचनेन स्वप्रकाशानां
+विज्ञानानां रूपवतां बीजादीनां च सादृश्यस्य व्यावृत्तिः।  
+तर्हि
+शश-विषाणवत् तुच्छ एवायं स्यादित्यत आह -- **नान्तो न चादिरिति।** उपादानस्य
+मूलाज्ञानस्याद्यन्त-शून्यत्वाद् अयम् अप्य् आद्यन्तशून्य इत्य् अर्थः।  
+तर्हि
+आत्मवद् अपरिहार्यः स्याद् इत्याशङ्क्याह -- **न च संप्रतिष्ठा।** अस्य
+प्रतिष्ठाख्यं लय-स्थानं वृक्षस्य भूमिर् इव नास्ति।  
+न चायं ब्रह्मणो विकारो
+येन तत्रैव लीयेत।  
+न चेष्टापत्तिः ब्रह्मणः कौटस्थ्यभङ्गापत्तेः।  
+किं तर्हि
+तुच्छम् अज्ञानम् अस्योपादानं तस्मिंश्च ज्ञानेन विनष्टे समूलस्यास्योच्छेदो
+भवति।  
+अज्ञानस्य च तुच्छत्वं-तुच्छ्येनाभ्वपिहितं यद् आसीत् इत्यादि-श्रुत्या।
+तत्कार्यस्य रज्जूरगादेः प्रलये तद् अनुपलम्भस्यानुभवेन च सिद्धम्।  
+तस्माद् अस्य
+प्रतिष्ठा नोपलभ्यत इति युक्तम् एवोक्तम्।  
+तम् एनम् अश्वत्थं वासनानां दार्ढ्यात्
+सुविरूढमूलं दृढतर-मूलम् अपि असङ्ग-शस्त्रेण सङ्गो  
   
-देहादितादात्म्यबुद्धिस्तद्वर्जनमसङ्गः स एव शस्त्रं तेन दृढेन परिपक्वेन
-छित्त्वा। ततः पदं तत्परिमार्गितव्यमित्युत्तरेणान्वयः। यद्यपि
-स्थूलसूक्ष्मयोः संसारयोरसङ्गः सुषुप्तौ स्वयमेव जायते तेन
-तन्मूलवासनाभिरप्यात्मनोऽसङ्गोऽनुमीयते तथापि वासनामूलस्याज्ञानस्य
-ज्ञानेनानुच्छेदान्नासङ्गधीर्दृढा भवति तस्मान्निर्विकल्पसमाध्यभ्यासेन
-कारणशरीरस्याप्यसङ्गः साध्यः। तेन चासङ्गशस्त्रेणास्य छेदो मूलोच्छेदो
-लवणोदकवद्रज्जूरगवद्वा प्रविलापनरूपः कर्तव्यः। न तु साङ्ख्यानामिव स्वरूपेण
-सतः परिवर्जनमात्रम्।
+देहादि-तादात्म्य-बुद्धिस् तद् वर्जनम् असङ्गः स एव शस्त्रं तेन दृढेन परिपक्वेन
+छित्त्वा।  
+ततः पदं तत्-परिमार्गितव्यमित्युत्तरेणान्वयः।  
+यद्यपि
+स्थूल-सूक्ष्मयोः संसारयोर् असङ्गः सुषुप्तौ स्वयम् एव जायते तेन
+तन्मूल-वासनाभिर् अप्य् आत्मनो ऽसङ्गो ऽनुमीयते  
+तथापि वासना-मूलस्याज्ञानस्य
+ज्ञानेनानुच्छेदान्नासङ्गधीर् दृढा भवति  
+तस्मान् निर्विकल्प-समाध्यभ्यासेन
+कारण-शरीरस्याप्यसङ्गः साध्यः।  
+तेन चासङ्ग-शस्त्रेणास्य छेदो मूलोच्छेदो
+लवणोदकवद् रज्जूर् अगवद्वा प्रविलापन-रूपः कर्तव्यः।  
+न तु साङ्ख्यानाम् इव स्व-रूपेण
+सतः परिवर्जन-मात्रम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥15.3॥ को अद्धा वेद क इह प्रवोचत्कृत आजाता कुत इयं विसृष्टिः।
-अर्वाग्देवा अस्य विसर्जनेनाथा को वेद यत आबभूव इत्यादिश्रुतिबोधितं
-संसारस्यानिर्वचनीयत्वं वदन्नास्य ज्ञानायोद्यतत्वं युक्तमपितुच्छेदायेति
-बोधयति -- नेति। अस्य वर्णितस्य संसारवृक्षस्य रुपमिह शास्त्रे यथा र्णितं
-तथा नैवोपलभ्यते। इह संसारे स्थितैः प्राणिभिरुधर्वमूलत्वादि यथा वर्णितं
-तथा नोपलभ्यत इति वा। दृष्टनष्टस्वरुपत्वेन
-स्वप्नमरीच्युदकमायागन्धर्वनगररज्जूरगशुक्तिरुप्यद्विजन्द्रसमत्वात्। एवंच
-यथा सत्त्वा सत्त्वाभ्यामनिर्वाच्यत्वात्स्वप्नादिकममेयं तथायं संसारोऽपीति
-भावः। अमेयत्वादेवास्य संसारस्यान्तः कदायं समाप्यत इति
-परिसमाप्तिर्नोपलभ्यते ज्ञानं विनाऽनन्तत्वात्। तथेत आरभ्यायं प्रवृत्त
-इत्यादिरस्य न चोपलभ्यते कैश्चिन्न गम्यते अनादित्वात्। नच संप्रतिष्ठा
-संस्थितिः। मध्यमस्य केनचिदुपलभ्यते। आद्यन्तज्ञानाधीनत्वादस्य तस्मादेनं
-यथोक्तमश्वत्थं संसारवृक्षं सर्वानर्थकरं सुष्टु विरुढानि विरोहं गतानि
-सुदृढानि मूलान्यविद्याकामकर्मवासनारुपाणि यस्य ते
-सुविरुढमूलत्वाद्दुरुच्छेदमसङ्गशस्त्रेण सङ्गस्य पुत्रवित्तलोकैषणादिरुपस्य
-परित्यागोऽसङ्गः स एव शस्त्रं संसारवृक्षच्छेदनसाधनं तेन दृढेन
-परमात्माभिमुख्यनिश्चयदृढीकृतेन पुनः पुनर्निवेकाब्यासशिलापादिततैक्ष्ण्येन
-छित्त्वा संसारवृक्षं समलमुत्कृत्य ततः पदं तत्परिमार्गितव्यमन्विष्य
-ज्ञातव्यमित्यर्थः। सोऽन्वेष्टव्यः स विजिज्ञासितव्यः इति श्रुतेः। किं
-तदिति तत्राह। यस्मिन्पदे परमं पदं तत्परिमार्गितव्यमन्विष्य
-ज्ञातव्यमित्यर्थः। सोऽन्वेष्टव्यः स विजज्ञासितव्यः इति श्रुतेः। किं तदिति
-तत्राह। यस्मिन्पदे गताः प्रविष्टा भूयः पुनर्न निवर्तन्ते संसाराय
-नावर्तन्तेन स पुनरावर्तते न स पुनरावर्तते इति श्रुतेः। तत्कथं
-परिमार्गितव्यमित्याकाङ्क्षायामाह -- तमिति। यः यच्छब्देनोक्तस्तमेवादौ
-भवमाद्यं पुरुषं पूर्णं प्रपद्ये शरणं कतोस्मीत्येवं तच्छरणतया
-परिमार्गितव्यमित्यर्थः। तथाच श्रुतिःयो ब्रह्माणं विदधाति पूर्वं यो वै
-वेदांश्च प्रहिणोति तस्मै। तं ह देवमात्मबुद्धिप्रकाशं मुमुक्षुर्वै शरणमहं
-प्रपद्ये। परीत्य भूतानि परीत्य लोकान्परीत्य सर्वाः प्रदिशो दिशश्च।
-उपस्थाय प्रतमजामृतस्यात्मनात्मानभिसंविवेष इत्याद्या। सर्वे;
-भूतेष्वहमस्मि सर्वाणि भूतानि च मयि सन्तीति परिज्ञाय। एवमग्रेऽपि प्रथमजां
-वाचं ऋतस्य श्रीविष्णोरात्मानं स्वरुपमभिसंविवेश आश्रितवानित्यर्थः। कोऽसौ
-पुरुष इति तत्राह। यतो यस्मान्मायामयस्य संसारवृक्षस्य प्रवृत्तिः प्रसृता
-निःसृता ऐन्द्रजालिकादिव मायामयवृक्षप्रवृत्तिः। इतआरभ्य प्रवृत्ता इति तु
-वक्तुं न शक्यत इत्याशयेनाह। पुराणी चिरंतनी। यत्तु संसारिणां
-मोक्षप्रवृत्तिसिद्धये स्वयमसंसार्यपि भगवान्साक्षात्कर्तव्यं प्राप्यं
-चाविद्यातीतमात्मानं स्वस्यापि प्राप्यस्थानत्वेनाऽऽकारेण प्रकटयति
-तमेवेति। यतः यत्र अपुराणी नूतनेति तन्नोषादेयम्। मत्तः परतरं
-नान्यत्किंचिदस्ति धनंजय। ब्राह्मणो हि प्रतिष्ठाहं -- शाश्वतस्यामृतस्य
-च। नान्तो न चादिः इत्यादिभगवद्वचनाननुरुपत्वात्।
+॥15.3॥ को अद्धा वेद क इह प्रवोचत् कृत आजाता कुत इयं विसृष्टिः।
+अर्वाग् देवा अस्य विसर्जनेनाथा को वेद यत आबभूव इत्यादि-श्रुति-बोधितं
+संसारस्यानिर्वचनीयत्वं वदन्नास्य ज्ञानायोद्यतत्वं युक्तम् अपि तुच्छेदायेति
+बोधयति -- नेति।  
+अस्य वर्णितस्य संसार-वृक्षस्य रुपम् इह शास्त्रे यथा र्णितं
+तथा नैवोपलभ्यते।  
+इह संसारे स्थितैः प्राणिभिरुधर्वमूलत्वादि यथा वर्णितं
+तथा नोपलभ्यत इति वा।  
+दृष्ट-नष्ट-स्वरुपत्वेन
+स्वप्नमरीच्य्-उदकम् आया-गन्धर्वनगर–रज्जूरगशुक्तिरुप्यद्विजन्द्रसमत्वात्।  
+एवंच
+यथा सत्त्वा सत्त्वाभ्यामनिर्वाच्यत्वात्  
+स्वप्नादिकममेयं तथायं संसारो ऽपीति
+भावः।  
+अमेयत्वाद् एवास्य संसारस्यान्तः कदायं समाप्यत इति
+परिसमाप्तिर्नोपलभ्यते ज्ञानं विनाऽनन्तत्वात्।  
+तथेत आरभ्यायं प्रवृत्त
+इत्य्-आदिर् अस्य न चोपलभ्यते कैश्चिन्न गम्यते अनादित्वात्।  
+न च संप्रतिष्ठा
+संस्थितिः।  
+मध्यम् अस्य केनचिद् उपलभ्यते।  
+आद्यन्त-ज्ञानाधीनत्वाद् अस्य तस्माद् एनं
+यथोक्तम् अश्वत्थं संसार-वृक्षं सर्वानर्थकरं सुष्टु विरुढानि विरोहं गतानि
+सुदृढानि मूलान्य-विद्या-काम-कर्म-वासनारुपाणि यस्य ते
+सुविरुढमूलत्वाद् दुरुच्छेदम् असङ्ग-शस्त्रेण सङ्गस्य पुत्र-वित्त–लोकैषणादिर् उपस्य
+परित्यागो ऽसङ्गः स एव शस्त्रं संसार-वृक्षच्छेदन-साधनं तेन दृढेन
+परमात्माभिमुख्य-निश्चय-दृढीकृतेन पुनः  
+पुनर्निवेकाब्यास-शिलापादिततैक्ष्ण्येन
+छित्त्वा संसार-वृक्षं समलम् उत्कृत्य  
+ततः पदं तत्-परिमार्गितव्यमन्विष्य
+ज्ञातव्यम् इत्यर्थः।  
+सो ऽन्वेष्टव्यः स विजिज्ञासितव्यः इति श्रुतेः।  
+किं
+तद् इति तत्राह।  
+यस्मिन् पदे परमं पदं तत्-परिमार्गितव्यमन्विष्य
+ज्ञातव्यम् इत्यर्थः।  
+सो ऽन्वेष्टव्यः स विजज्ञासितव्यः इति श्रुतेः।  
+किं तद् इति
+तत्राह।  
+यस्मिन् पदे गताः प्रविष्टा भूयः पुनर् न निवर्तन्ते संसाराय
+नावर्तन्तेन स पुनर्-आवर्तते न स पुनर्-आवर्तते इति श्रुतेः।  
+तत्-कथं
+परिमार्गितव्यमित्य् आकाङ्क्षायाम् आह -- तम् इति।  
+यः यच्छब्देनोक्तस्तमेवादौ
+भवमाद्यं पुरुषं पूर्णं प्रपद्ये शरणं कतो स्मीत्येवं तच्छरणतया
+परिमार्गितव्यमित्यर्थः।  
+तथाच श्रुतिःयो ब्रह्माणं विदधाति पूर्वं यो वै
+वेदांश्च प्रहिणोति तस्मै।  
+तं ह देवम् आत्म-बुद्धि-प्रकाशं मुमुक्षुर् वै शरणम् अहं
+प्रपद्ये।  
+परीत्य भूतानि परीत्य लोकान् परीत्य सर्वाः प्रदिशो दिशश् च।
+उपस्थाय प्रतम् अजामृतस्यात्मनात्मानभि-संविवेष इत्य्-आद्या।  
+सर्वे;
+भूतेष्व् अहम् अस्मि सर्वाणि भूतानि च मयि सन्तीति परिज्ञाय।  
+एवम् अग्रे ऽपि प्रथमजां
+वाचं ऋतस्य श्री-विष्णोर् आत्मानं स्वरुपमभिसंविवेश आश्रितवानित्यर्थः।  
+को ऽसौ
+पुरुष इति तत्राह।  
+यतो यस्मान् मायामयस्य संसार-वृक्षस्य प्रवृत्तिः प्रसृता
+निःसृता ऐन्द्र-जालिकाद् इव मायामय-वृक्ष-प्रवृत्तिः।  
+इत आरभ्य प्रवृत्ता इति तु
+वक्तुं न शक्यत इत्य् आशयेनाह।  
+पुराणी चिरंतनी।  
+यत् तु संसारिणां
+मोक्ष-प्रवृत्ति-सिद्धये स्वयम् असंसार्य् अपि भगवान् साक्षात्-कर्तव्यं प्राप्यं
+चाविद्यातीतमात्मानं स्वस्यापि प्राप्य-स्थानत्वेनाऽऽकारेण प्रकटयति
+तम् एवेति।  
+यतः यत्र अपुराणी नूतनेति तन्नोषादेयम्।  
+मत्तः परतरं
+नान्यत् किंचिद् अस्ति धनं-जय।  
+ब्राह्मणो हि प्रतिष्ठाहं -- शाश्वतस्यामृतस्य
+च।  
+नान्तो न चादिः इत्यादि-भगवद्-वचनाननुरुपत्वात्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥15.3॥ न रूपमिति। यस्त्वयं संसारवृक्षो वर्णित इह संसारे स्थितैः
-प्राणिभिरस्य संसारवृक्षस्य यथावर्णितमूर्ध्वमूलत्वादि तथा तेन प्रकारेण
-रूपं नोपलभ्यते स्वप्नमरीच्युदकमायागन्धर्वनगरवन्मृषात्वेन
-दृष्टनष्टस्वरूपत्वात्तस्य। अतएव तस्यान्तोऽवसानं नोपलभ्यते एतावता कालेन
-समाप्तिं गमिष्यतीत्यपर्यन्तत्वात्। न चास्यादिरुपलभ्यते इत आरभ्य प्रवृत्त
-इत्यनादित्वात्। नच संप्रतिष्ठा स्थितिर्मध्यस्योपलभ्यते
-आद्यन्तप्रतियोगिकत्वात्तस्य। यस्मादेवंभूतोऽयं संसारवृक्षो दुरुच्छेदः
-सर्वानर्थकरश्च तस्मादनाद्यज्ञानेन सुविरूढमूलमत्यन्तबद्धमूलं
-प्रागुक्तमश्वत्थमेनमसङ्गशस्त्रेण सङ्गः स्पृहा असङ्गः सङ्गविरोधि वैराग्यं
-पुत्रवित्तलोकैषणात्यागरूपं तदेव शस्त्रं रागद्वेषमयसंसारविरोधित्वात्
-तेनासङ्गशस्त्रेण दृढेन परमात्माज्ञानौत्सुक्यदृढीकृतेन पुनः
-पुनर्विवेकाभ्यासनिशितेन छित्त्वा समूलमुद्धृत्य वैराग्यशमदमादिसंपत्त्या
-सर्वकर्मसंन्यासं कृत्वेत्येतत्।
+॥15.3॥ न रूपम् इति।  
+यस्त्वयं संसार-वृक्षो वर्णित इह संसारे स्थितैः
+प्राणिभिर् अस्य संसार-वृक्षस्य यथावर्णितम् ऊर्ध्व-मूलत्वादि तथा तेन प्रकारेण
+रूपं नोपलभ्यते स्वप्नमरीच्य्-उदकम् आयागन्धर्वनगर-वन् मृषात्वेन
+दृष्ट-नष्ट-स्वरूपत्वात् तस्य।  
+अतएव तस्यान्तो ऽवसानं नोपलभ्यते एतावता कालेन
+समाप्तिं गमिष्यतीत्यपर्यन्तत्वात्।  
+न चास्यादिर् उपलभ्यते इत आरभ्य प्रवृत्त
+इत्य्-अनादित्वात्।  
+न च संप्रतिष्ठा स्थितिर् मध्यस्योपलभ्यते
+आद्यन्त-प्रतियोगिकत्वात् तस्य।  
+यस्माद् एवं-भूतो ऽयं संसार-वृक्षो दुरुच्छेदः
+सर्वानर्थ-करश् च तस्माद् अनाद्य्-अज्ञानेन  
+सुविरूढ-मूलम् अत्यन्त-बद्ध-मूलं
+प्राग्-उक्तम् अश्वत्थम् एनम् असङ्ग-शस्त्रेण सङ्गः स्पृहा असङ्गः सङ्गविरोधि वैराग्यं
+पुत्र-वित्त–लोकैषणात्याग-रूपं तद् एव शस्त्रं राग-द्वेषमय-संसार-विरोधित्वात्
+तेनासङ्ग-शस्त्रेण दृढेन परमात्माज्ञानौत्सुक्य-दृढीकृतेन पुनः
+पुनर्विवेकाभ्यास-निशितेन छित्त्वा समूलम् उद्धृत्य  
+वैराग्य-शमदमादि-संपत्त्या
+सर्व-कर्म-संन्यासं कृत्वेत्य् एतत्।
 </details>
-
 
 <details><summary>रामरायः - ३</summary>
 
-नेति। अस्य रूपमिह यथावर्णितमिति शेषः, तथा नोपलभ्यते। अस्यान्तो नास्ति, आदिर्नास्ति, सम्प्रतिष्ठा च नास्ति। सुविरूढमूलमेनमश्वत्थं दृढेनासङ्गशस्त्रेण छित्त्वा ततो यस्मिन् गताः भूयो न निवर्तन्ति, तत् पदं परिमार्गितव्यम्। नोपलभ्यत इति। संसारस्य रूपं न दृश्यत इत्यर्थः। विद्यावस्थायामिति भावः। अविद्यावस्थायामस्य सर्वैर्दृश्यमानत्वेनादृश्यमानत्वोक्तेर्विरुद्धत्वात्। यद्वा अस्य रूपं यथा सत्यमिवोपवर्णितम् , तथा सत्यतया नोपलभ्यते, किन्तु मिथ्यात्वेनैव दृश्यते। किमिवोपलभ्यते? अत आह— स्वप्नेति। यद्वा विद्यावस्थायां कुतो नोपलभ्यते? अत आह— स्वप्नेति। स्वप्नस्थरथादयः स्वप्नपदार्थाः। माया ऐन्द्रजालिकेन दर्शितो विग्रहादिः। कुतः संसारस्य स्वप्नादिसाम्यम्? अत आह— दृष्टेति। हि यस्मात् स संसारो दृष्टनष्टस्वरूपो यदा दृष्टं तदैव नष्टम् , पूर्वं दृष्टं पश्चान्नष्टं वा दृष्टनष्टं स्वरूपं यस्य स तथोक्तः। प्रतिभानसमयनियतसत्ताकः इत्यर्थः। स्वप्नादयश्च तादृशा एवेति स्वप्नादिसाम्यं संसारस्येति भावः। अत एव मिथ्यात्वादेवेत्यर्थः। व्यावहारिकसत्यस्य वस्तुनः स्वरूपं हि परिनिष्ठितं घटः सर्वथा सर्वदा च घट एव, न तु पट इति। प्रातिभासिकस्तु सर्पाभासादिः कदाचित् सर्पत्वेन दृश्यते, कदाचिद् दण्डत्वेन, कदाचिद् रज्जुत्वेनेति न तस्य परिनिष्ठितं स्वरूपमस्ति। तथा घटस्य मुद्गरप्रहारादिना समाप्तिरस्ति, सर्पाभासस्य तु न समाप्तिः। तदानीं रज्जुज्ञानेन समाप्तावपि पुनर्मन्दान्धकारे सा रज्जुः क्षिप्तोरगी भवेदेव। तथा व्यावहारिकस्य घटस्यादिरस्ति, अयं घटः इदानीं कुलालेन कृतः इति दर्शनात्। स्वाप्निकस्य तु नादिरुपलभ्यते। तथा व्यावहारिकस्य मध्यः उपलभ्यते, प्रातिभासिकस्य तु न, आद्यन्तज्ञानप्रयुक्तत्वान्मध्यज्ञानस्य। 
+नेति।  
+अस्य रूपम् इह यथावर्णितम् इति शेषः, तथा नोपलभ्यते।  
+अस्यान्तो नास्ति, आदिर् नास्ति, सम्प्रतिष्ठा च नास्ति।  
+सुविरूढ-मूलम् एनम् अश्वत्थं दृढेनासङ्ग-शस्त्रेण छित्त्वा  
+ततो यस्मिन् गताः भूयो न निवर्तन्ति, तत् पदं परिमार्गितव्यम्।  
+नोपलभ्यत इति।  
+संसारस्य रूपं न दृश्यत इत्य् अर्थः।  
+विद्यावस्थायाम् इति भावः।  
+अविद्यावस्थायाम् अस्य सर्वैर् दृश्यमानत्वेन  
+अदृश्यमानत्वोक्तेर्विरुद्धत्वात्।  
+यद् वा अस्य रूपं यथा सत्यम् इवोपवर्णितम् , तथा सत्यतया नोपलभ्यते, किन्तु मिथ्यात्वेनैव दृश्यते।  
+किमिवोपलभ्यते? अत आह— स्वप्नेति।  
+यद् वा विद्यावस्थायां कुतो नोपलभ्यते? अत आह— स्वप्नेति।  
+स्वप्न-स्थरथादयः स्वप्न-पदार्थाः।  
+माया ऐन्द्र-जालिकेन दर्शितो विग्रहादिः।  
+कुतः संसारस्य स्वप्नादि-साम्यम्? अत आह— दृष्टेति।  
+हि यस्मात् स संसारो दृष्ट-नष्ट-स्वरूपो यदा दृष्टं तदैव नष्टम् , पूर्वं दृष्टं पश्चान् नष्टं वा दृष्ट-नष्टं स्वरूपं यस्य स तथोक्तः।  
+प्रतिभान-समय-नियत-सत्ताकः इत्य् अर्थः।  
+स्वप्नादयश् च तादृशा एवेति स्वप्नादि-साम्यं संसारस्येति भावः।  
+अत एव मिथ्यात्वाद् एवेत्यर्थः।  
+व्यावहारिक-सत्यस्य वस्तुनः स्वरूपं हि परिनिष्ठितं घटः सर्वथा सर्वदा च घट एव, न तु पट इति।  
+प्रातिभासिकस्तु सर्पाभासादिः कदाचित् सर्पत्वेन दृश्यते,  
+कदाचिद् दण्डत्वेन, कदाचिद् रज्जुत्वेनेति न तस्य परिनिष्ठितं स्वरूपम् अस्ति।  
+तथा घटस्य मुद्गर-प्रहारादिना समाप्तिर् अस्ति, सर्पाभासस्य तु न समाप्तिः।  
+तदानीं रज्जु-ज्ञानेन समाप्ताव् अपि पुनर् मन्दान्धकारे सा रज्जुः क्षिप्तोरगी भवेद् एव।  
+तथा व्यावहारिकस्य घटस्यादिर् अस्ति, अयं घटः  
+इदानीं कुलालेन कृतः इति दर्शनात्।  
+स्वाप्निकस्य तु नादिर् उपलभ्यते।  
+तथा व्यावहारिकस्य मध्यः उपलभ्यते, प्रातिभासिकस्य तु न, आद्यन्त-ज्ञान-प्रयुक्तत्वान् मध्य-ज्ञानस्य। 
 
-एवं प्रातिभासिकस्य आद्यन्तमध्यानामनुपलम्भेनाभावे सिद्धे , संसारस्यापि स सिध्यति प्रातिभासिकत्वात्। अयं संसारोऽनुप- लभ्यमानादिमध्यान्तः, प्रातिभासिकत्वात् , स्वप्नपदार्थवदिति प्रयोगः। संसारः प्रातिभासिकः, दृष्टनष्टस्वरूपत्वात् , स्वप्नादिवदिति च। न च व्यावहारिकसंसारस्य कथं प्रातिभासिकत्वमिति वाच्यम् ; व्यवहारप्रतीत्योरविशेषात्। प्रातिभासिकत्वादेव हि संसारस्य सुषुप्तौ प्रतिभासाभावादभावः। न चैवं सर्पाभासवत् सर्वस्यापि प्रातिभासिकत्वे भ्रमप्रमाविवेकानुपपत्तिरिति वाच्यम् ; सिद्धान्ते सर्वस्यापि भ्रमत्वात्। अज्ञदृष्ट्या तु कल्पितः प्रातिभासिकव्यावहारिकभेदः, तत्त्वविद्दृष्ट्या तु ब्रह्मणोऽन्यस्य सर्वस्यापि कल्पितत्वेन प्रातिभासि- कत्वमेवेति न कश्चिद् दोषः। 
+एवं प्रातिभासिकस्य आद्यन्तमध्यानामनुपलम्भेनाभावे  
+सिद्धे , संसारस्यापि स सिध्यति प्रातिभासिकत्वात्।  
+अयं संसारोऽनुप- लभ्यमानादि-मध्यान्तः,  
+प्रातिभासिकत्वात् , स्वप्न-पदार्थवदिति प्रयोगः।  
+संसारः प्रातिभासिकः, दृष्ट-नष्ट-स्वरूपत्वात् , स्वप्नादिवदिति च।  
+न च व्यावहारिक-संसारस्य कथं प्रातिभासिकत्वम् इति वाच्यम् ; व्यवहार-प्रतीत्योर् अविशेषात्।  
+प्रातिभासिकत्वाद् एव हि संसारस्य सुषुप्तौ प्रतिभासाभावाद् अभावः।  
+न चैवं सर्पाभासवत् सर्वस्यापि प्रातिभासिकत्वे  
+भ्रम-प्रम् आविवेकानुपपत्तिर् इति वाच्यम् ; सिद्धान्ते सर्वस्यापि भ्रमत्वात्।  
+अज्ञ-दृष्ट्या तु कल्पितः प्रातिभासिक-व्यावहारिक-भेदः,  
+तत्त्वविद्-दृष्ट्या तु ब्रह्मणो ऽन्यस्य सर्वस्यापि कल्पितत्वेन प्रातिभासि- कत्वमेवेति न कश्चिद् दोषः। 
 
 [[७७७]]
 
-ननु अयं देहः इदानीं जातः, इदानीं वर्धते, इदानीं मृतः इति देहस्याद्यन्तमध्योपलम्भात् कथं प्रातिभासिकत्वमिति चेत्? उच्यते— संसारस्य वयमादिमध्यान्तानुपलम्भं ब्रूमः, न तु देहस्य। पूर्वपूर्वकर्मवशादुत्तरोत्तरदेहजन्ममरणलक्षणः संसारो ह्यनादि- रनन्तश्च। अत एवामध्यश्च। न चैवं व्यावहारिकदेहस्य कथं प्रातिभासिकत्वमिति वाच्यम् ; दृष्टनष्टस्वरूपत्वाद् देहस्य प्रातिभासिक- त्वम् , न त्वादिमध्यान्तानुपलम्भात्। न चानन्तस्य संसारस्य कथं देहवद् दृष्टनष्टस्वरूपत्वमिति वाच्यम् ; संसारस्य सुषुप्त्यादौ नाशदर्शनेन तथात्वात्। न च प्रबोधे पुनर्दृश्यत एवेति वाच्यम् ; प्रबोधे दृश्यमानस्य संसारान्तरत्वात्। पूर्वानुभूतसंसारो हि सुषुप्तौ नष्टः। सोऽयं संसारः इति प्रत्यभिज्ञा तु सेयं दीपज्वालेतिवत् साजात्यादिति। 
+ननु अयं देहः इदानीं जातः, इदानीं वर्धते,  
+इदानीं मृतः इति देहस्याद्य्-अन्त-मध्योपलम्भात् कथं प्रातिभासिकत्वम् इति चेत्? उच्यते— संसारस्य वयम् आदि-मध्यान्तानुपलम्भं ब्रूमः, न तु देहस्य।  
+पूर्व-पूर्व-कर्म-वशाद् उत्तरोत्तर-देह-जन्मम् अरण-लक्षणः संसारो ह्यनादि- रनन्तश्च।  
+अत एवामध्यश् च।  
+न चैवं व्यावहारिक-देहस्य कथं प्रातिभासिकत्वम् इति वाच्यम् ; दृष्ट-नष्ट-स्वरूपत्वाद्  
+देहस्य प्रातिभासिक- त्वम् , न त्वादिमध्यान्तानुपलम्भात्।  
+न चानन्तस्य संसारस्य कथं देहवद् दृष्ट-नष्ट-स्वरूपत्वम् इति वाच्यम् ; संसारस्य सुषुप्त्यादौ नाश-दर्शनेन तथात्वात्।  
+न च प्रबोधे पुनर्दृश्यत एवेति वाच्यम् ; प्रबोधे दृश्यमानस्य संसारान्तरत्वात्।  
+पूर्वानुभूत-संसारो हि सुषुप्तौ नष्टः।  
+सो ऽयं संसारः इति प्रत्यभिज्ञा तु सेयं दीप-ज्वालेतिवत् साजात्याद् इति। 
 
-नन्वज्ञानमूलोऽयं संसारः कथमनादिः स्यात्? अत आह— इत आरभ्येति। नास्य संसारस्य जन्माभावप्रयुक्तमनादित्वं वयं ब्रूमः, किं तर्ह्यज्ञायमानजन्मकालवत्त्वरूपमनादित्वमेवेति। 
+नन्वज्ञानमूलो ऽयं संसारः कथम् अनादिः स्यात्? अत आह— इत आरभ्येति।  
+नास्य संसारस्य जन्माभावप्रयुक्तमनादित्वं वयं ब्रूमः,  
+किं तर्ह्य् अज्ञायमान-जन्मकालवत्त्व-रूपम् अनादित्वमेवेति। 
 
-ननु न केनचिदवगम्यत इत्ययुक्तम् , ईश्वरेण तस्यावगम्यमानत्वाद् , अन्यथा तस्यासर्वज्ञत्वापत्तेरिति चेत् , मैवम् ; किमयमीश्वरश्चिन्मात्रः, उत मायामयः? यं त्वं सर्वज्ञं ब्रूषे, आद्ये, निर्धर्मकस्य न तस्य ज्ञातृत्वधर्मप्रसङ्गः। द्वितीये, सोऽपि कल्पित एव मायया संसारवदिति कथं तस्य मायामयसंसारादिपरिज्ञातृत्वम्?[^१_७७८] न चैवमीश्वरस्य सर्वज्ञत्वभङ्गप्रसङ्गः, यज्ज्ञातुं शक् यते तदपरि- ज्ञानस्यैव सर्वज्ञत्वभङ्गहेतुत्वात्। न च संसारस्रष्टुरीश्वरस्य कथं तदाद्यपरिज्ञातृत्वमिति वाच्यम् ; पूर्वपूर्वं संसारं दृष्ट्वा उत्तरोत्तरं संसारं सृष्टवानीश्वरः इत्यदोषात्। अन्यथा हि विषमसृष्टिप्रयुक्तवैषम्यादिदोषप्रसक्तिः स्यादीश्वरस्य। 
+ननु न केनचिद् अवगम्यत इत्ययुक्तम् , ईश्वरेण  
+तस्यावगम्यमानत्वाद् , अन्यथा तस्यासर्वज्ञत्वापत्तेर् इति चेत् , मैवम् ; किम् अयम् ईश्वरश्चिन्-मात्रः,  
+उत मायामयः? यं त्वं सर्वज्ञं ब्रूषे, आद्ये, निर्धर्मकस्य न तस्य ज्ञातृत्व-धर्म-प्रसङ्गः।  
+द्वितीये, सो ऽपि कल्पित एव मायया संसारवदिति कथं तस्य मायामय-संसारादि-परिज्ञातृत्वम्?[^१_७७८] न चैवमीश्वरस्य सर्वज्ञत्व–भङ्ग-प्रसङ्गः, यज्ज्ञातुं शक् यते तदपरि- ज्ञानस्यैव सर्वज्ञत्व–भङ्ग-हेतुत्वात्।  
+न च संसार-स्रष्टुर् ईश्वरस्य कथं  
+तदाद्य्-अपरिज्ञातृत्वम् इति वाच्यम् ; पूर्व-पूर्वं संसारं दृष्ट्वा  
+उत्तरोत्तरं संसारं सृष्ट-वानीश्वरः इत्य् अदोषात्।  
+अन्यथा हि विषम-सृष्टि-प्रयुक्त-वैषम्यादि-दोष-प्रसक्तिः स्याद् ईश्वरस्य। 
 
-किञ्च अज्ञानादपि वासनारूपेणाज्ञानेऽवस्थित एव संसारो जायते, नापूर्वः इति कृत्वा कथमज्ञानमूलकत्वमात्रेणेश्वरेण संसारस्यादिर्ज्ञातुं शक् येत? अभावादेवादेः। न ह्यविद्यमानशशशृङ्गापरिज्ञानमात्रेणेश्वरस्य सर्वज्ञत्वहानिः। एतत्संसारस्य हेतुस्तु न केवलमविद्या, किन्तु चिदविद्यासंयोगः। उक्तं हि क्षेत्रक्षेत्रज्ञसंयोगः संसारस्य कारणमिति। स च संयोगोऽनादिरिति तत्प्रयुक्तः संसारोऽप्यनादिरेव। यदैव संयोगस्तदैव हि संसारः प्रवृत्तः। तस्मात् कार्यत्वेऽप्यनादिरेव संसारः। ज्ञाननाश्यत्वादस्यानन्तत्वं तु व्यवहारसापेक्षम् , अथवा अविद्यासापेक्षमिति बोध्यम्। 
+किञ्च अज्ञानाद् अपि वासना-रूपेणाज्ञाने ऽवस्थित एव संसारो जायते, नापूर्वः इति कृत्वा  
+कथम् अज्ञान-मूलकत्वमात्रेणेश्वरेण संसारस्यादिर्ज्ञातुं शक् येत? अभावाद् एवादेः।  
+न ह्यविद्यमान-शश-शृङ्गा-परिज्ञानमात्रेणेश्वरस्य सर्वज्ञत्व-हानिः।  
+एतत्-संसारस्य हेतुस् तु न केवलम् अविद्या, किन्तु चिदविद्या-संयोगः।  
+उक्तं हि क्षेत्र-क्षेत्रज्ञ-संयोगः संसारस्य कारणम् इति।  
+स च संयोगो ऽनादिर् इति तत्-प्रयुक्तः संसारोऽप्यनादिर् एव।  
+यदैव संयोगस् तदैव हि संसारः प्रवृत्तः।  
+तस्मात् कार्यत्वेऽप्यनादिर् एव संसारः।  
+ज्ञान-नाश्यत्वाद् अस्यानन्तत्वं तु व्यवहार-सापेक्षम् , अथवा  
+अविद्या-सापेक्षम् इति बोध्यम्। 
 
-मूलानि रागद्वेषादिवासनाः। रागादिप्रयुक्तो हि संसारः। अथवा अज्ञानप्रयुक्तो रागद्वेषाद्यभिवर्धितश्च संसारः। मित्रशब्देन भार्या गृह्यते। भार्या हि भर्तुर्मित्रमिवेष्टप्रापिका, अनिष्टनिवारिका च। लोकैषणं नाम स्वर्गादिलोकप्राप्त्याशा। तेभ्यो व्युत्थानं नाम तत्परित्यागः। संन्यासः इति यावत्। ‘व्युत्थायाथ भिक्षाचर्यं चरन्ती’ति श्रुतेः। गृहस्थस्य हि पुत्रादिसङ्गो दुष्परिहर इति भावः। परमात्माभिमुख्यं परमात्मानुसन्धानप्रावण्यम् , तस्मिन् यो निश्चयोऽध्यवसायः तेन दृढीकृतेन। पुनःपुनर्विवेकाभ्यासः आत्मानात्म- विवेकस्यासकृदावर्तनम् अहमात्मा इदमनात्मेत्येवंरूपम् , तदेवाश्मा शाणोपलस्तेन निशितेन तीक्ष्णीकृतेन। सबीजं साज्ञानमूलम् [^२_७७८]उद्भिद्य उच्चैर्भित्त्वा। संन्यासाश्रमं स्वीकृत्य वैराग्यशमदमादिभिः रागद्वेषादीनि संसारवृक्षमूलानि छित्त्वा, आत्मानात्मविवेकज्ञानेन संसारवृक्षप्रधानमूलमज्ञानं च छित्त्वेत्यर्थः।  
+मूलानि राग-द्वेषादि-वासनाः।  
+रागादि-प्रयुक्तो हि संसारः।  
+अथवा अज्ञान-प्रयुक्तो रागद्वेषाद्यभिवर्धितश् च संसारः।  
+मित्र-शब्देन भार्या गृह्यते।  
+भार्या हि भर्तुर् मित्रमिवेष्टप्रापिका, अनिष्ट-निवारिका च।  
+लोकैषणं नाम स्वर्गादि-लोक-प्राप्त्याशा।  
+तेभ्यो व्युत्थानं नाम तत्-परित्यागः।  
+संन्यासः इति यावत्।  
+‘व्युत्थायाथ भिक्षाचर्यं चरन्ती’ति श्रुतेः।  
+गृहस्थस्य हि पुत्रादि-सङ्गो दुष्परिहर इति भावः।  
+परमात्माभिमुख्यं परमात्मानुसन्धान-प्रावण्यम् , तस्मिन् यो निश्चयो ऽध्यवसायः तेन दृढी-कृतेन।  
+पुनः-पुनर् विवेकाभ्यासः आत्मानात्म- विवेकस्यासकृदावर्तनम् अहम् आत्मा  
+इदम् अनात्मेत्येवं-रूपम् , तद् एवाश्मा शाणोपलस् तेन निशितेन तीक्ष्णीकृतेन।  
+सबीजं साज्ञानमूलम् [^२_७७८]उद्भिद्य उच्चैर् भित्त्वा।  
+संन्यासाश्रमं स्वीकृत्य वैराग्य-शम-दमादिभिः  
+रागद्वेषादीनि संसार-वृक्ष-मूलानि छित्त्वा,  
+आत्मानात्म-विवेक-ज्ञानेन संसार-वृक्ष-प्रधान-मूलम् अज्ञानं च छित्त्वेत्य् अर्थः।  
 
-[^१_७७८]: एतदुत्तरं टिप्पणीरूपः (संसारस्यादिर्जन्मेत्यर्थः।) इति कुण्डलितः पाठः मुद्रितपुस्तके उपलभ्यते। 
+[^१_७७८]: एतद् उत्तरं टिप्-पणीरूपः (संसारस्यादिर् जन्मेत्यर्थः।) इति कुण्डलितः पाठः  
+मुद्रित-पुस्तके उपलभ्यते। 
 
 [^२_७७८]: ‘उद्भिद्य’ इति रा.पा. भाति। 
 
 [[७७८]]
 
-यत्तु रामानुजः - अस्य वृक्षस्य चतुर्मुखादित्वेनोर्ध्वमूलत्वं, तत्सन्तानपरम्परया मनुष्याग्रत्वेनाधःशाखत्वं, मनुष्यत्वे कृतैः कर्मभिर्मूलभूतैः पुनरप्यधश्चोर्ध्वं च प्रसृतशाखत्वमिति यथेदं रूपं निर्दिष्टम् , न तथा संसारिभिरुपलभ्यते। मनुष्योऽहं देवदत्तस्य पुत्रो यज्ञदत्तस्य पिता तदनुरूपपरिग्रहश्चेत्येतावन्मात्रमुपलभ्यते। तथाऽस्य वृक्षस्यान्तो विनाशोऽपि गुणमयभोगेष्वसङ्गकृत इति नोपलभ्यते। तथाऽस्य गुणसङ्ग एवादिरिति नोपलभ्यते। तस्य प्रतिष्ठा चानात्मन्यात्माभिमानरूपमज्ञानमिति नोपलभ्यते। प्रतितिष्ठत्यस्मिन्नेवेति ह्यज्ञानमेवास्य प्रतिष्ठेति, तन्मन्दम् ; यदि संसारवृक्षस्य चतुर्मुख आदिः स्यात् , तर्हि स्थावरमेवाग्रं स्यात् , न तु मनुष्यः। तस्य ब्रह्मादिस्थावरान्तप्राणिवर्गमध्यस्थत्वात्। न च स्थावराणां ब्रह्मसन्तानपरम्परान्तःपातित्वं नास्तीति वाच्यम् ; ब्रह्मणः स्रष्टृत्वसङ्कोचस्यान्याय्यत्वात्। सर्वं जगत् सृष्टं हि चतुर्मुखेन प्रजापत्यादिद्वारा। न च मनुष्यत्वकृतकर्मवशादेव पश्वाद्यधःशाखप्रसार इति वाच्यम् ; मनुष्यसृष्टेः प्रागपि पश्वादिसृष्टिसम्भवात्। तथा संसारिभिरस्य रूपं नोपलभ्यते यथोक्तमित्यप्ययुक्तम् ; किमिमे संसारिणो वेदवेदाङ्गाध्ययनसम्पन्ना उत मूर्खाः? आद्ये, तैरेतज्ज्ञायत एव। द्वितीये, किं नास्तिकजनमतस्येह वर्णनेन फलम्? न च वेदवेदाङ्गादिविदो न संसारिण इति वाच्यम् ; यज्ञादिकर्मप्रवृत्त्यादिरूपसंसारस्य तेषु दर्शनात्। न चास्तिकेष्वप्यवेदविदो नैतज्जानन्तीति वाच्यम् ; किं तदपरिज्ञानप्रतिपादनादिह फलम्? तेभ्योऽप्यत्यन्तमूढो बालो ह्यात्मानं मनुष्य इति, देवदत्त इत्यपि च न जानातीति कथमुक्तं मनुष्य इत्यादिकमुपलभ्यत इति? तथा नान्त इत्यस्यान्तो गुणमयभोगासङ्गकृत इति नोपलभ्यत इत्यर्थस्य कथमागमः? न च तथेत्यस्यात्राप्यन्वयात् तदर्थागम इति वाच्यम् ; यथोक्तं तथेति हि तथाशब्दार्थः। रूपं तु पूर्वमुक्तमिति तत्र तथाशब्दान्वयो न्याय्यः। न हीह गुणमयभोगासङ्गादिकं वर्णितं प्राग् येनास्य तथाशब्देन ग्रहणं स्यात्। न च त्रयोदशाध्यायोक्तार्थस्येह ग्रहणं न्याय्यं व्यवहितत्वात्। तत्रापि गुणसङ्गः संसारकारणमित्येवोक्तम् , न त्वसङ्गस्तन्नाशकारणमिति। तत्त्विहैवोच्यते`–` ‘असङ्गशस्त्रेण दृढेन छित्त्वा’ इति। न चादिरित्यत्र तथाशब्दानुवर्तनेऽपि गुणसङ्ग आदिरित्यर्थस्यासिद्धिरेव। गुणसङ्गपदार्थवाचकत्वाभावात् तथाशब्दस्य। तथाशब्दो हि प्रकारवाची गुणसङ्गं न बोधयेत्। गुणसङ्ग इति पदस्याध्याहारस्त्वप्रमाणः। तं विनाऽप्यन्वयसम्भवे तदध्याहारस्या- युक्तत्वाच्च। सम्प्रतिष्ठेत्यत्राप्यज्ञानमेवेति पदकल्पनस्यापि मूलाद् बहिरयुक्तत्वादप्रमाणत्वाच्च।  
+यत्तु रामानुजः - अस्य वृक्षस्य चतुर्मुखादित्वेनोर्ध्व-मूलत्वं,  
+तत्-सन्तान-परम्परया मनुष्याग्रत्वेन  
+अधःशाखत्वं, मनुष्यत्वे कृतैः कर्मभिर् मूल-भूतैः पुनर् अप्य् अधश् चोर्ध्वं च प्रसृत-शाखत्वम् इति  
+यथेदं रूपं निर्दिष्टम् , न तथा संसारिभिर् उपलभ्यते।  
+मनुष्यो ऽहं देवदत्तस्य पुत्रो यज्ञ-दत्तस्य पिता तद् अनुरूप-परिग्रहश्चेत्येतावन्-मात्रम् उपलभ्यते।  
+तथाऽस्य वृक्षस्यान्तो विनाशो ऽपि गुणमय-भोगेष्व् असङ्गकृत इति नोपलभ्यते।  
+तथाऽस्य गुण-सङ्ग एवादिर् इति नोपलभ्यते।  
+तस्य प्रतिष्ठा चानात्मन्यात्माभिमान-रूपम् अज्ञानम् इति नोपलभ्यते।  
+प्रतितिष्ठत्यस्मिन्नेवेति ह्यज्ञानमेवास्य प्रतिष्ठेति,  
+तन्-मन्दम् ; यदि संसार-वृक्षस्य चतुर्-मुख आदिः स्यात् , तर्हि स्थावरम् एवाग्रं स्यात् , न तु मनुष्यः।  
+तस्य ब्रह्मादि-स्थावरान्त-प्राणिवर्गमध्यस्थत्वात्।  
+न च स्थावराणां ब्रह्म-सन्तान-परम्परान्तःपातित्वं नास्तीति वाच्यम् ; ब्रह्मणः स्रष्टृत्वसङ्कोचस्यान्याय्यत्वात्।  
+सर्वं जगत् सृष्टं हि चतुर्मुखेन प्रजापत्यादि-द्वारा।  
+न च मनुष्यत्व-कृत-कर्म-वशाद् एव पश्वाद्य्-अधःशाख-प्रसार इति वाच्यम् ; मनुष्य-सृष्टेः प्राग् अपि पश्वादिसृष्टि-सम्भवात्।  
+तथा संसारिभिर् अस्य रूपं नोपलभ्यते  
+यथोक्तम् इत्य् अप्य् अयुक्तम् ; किम् इमे संसारिणो वेद-वेदाङ्गाध्ययन-सम्पन्ना  
+उत मूर्खाः? आद्ये, तैरेतज्ज्ञायत एव।  
+द्वितीये, किं नास्तिक-जन-मतस्येह वर्णनेन फलम्? न च वेद-वेदाङ्गादि-विदो न संसारिण इति वाच्यम् ; यज्ञादि-कर्म-प्रवृत्त्यादि-रूप-संसारस्य तेषु दर्शनात्।  
+न चास्तिकेष्व् अप्य् अवेदविदो नैतज्जानन्तीति वाच्यम् ; किं तद् अपरिज्ञान-प्रतिपादनाद् इह फलम्? तेभ्योऽप्यत्यन्तमूढो बालो ह्यात्मानं मनुष्य  
+इति, देवदत्त इत्य् अपि च न जानातीति कथम् उक्तं मनुष्य इत्य्-आदिकमुपलभ्यत इति? तथा नान्त इत्यस्यान्तो गुणमयभोगासङ्गकृत इति नोपलभ्यत इत्य् अर्थस्य कथम् आगमः? न च तथेत्यस्यात्राप्यन्वयात् तद् अर्थागम इति वाच्यम् ; यथोक्तं तथेति हि तथा-शब्दार्थः।  
+रूपं तु पूर्वम् उक्तम् इति तत्र तथाशब्दान्वयो न्याय्यः।  
+न हीह गुणमयभोगासङ्गादिकं वर्णितं प्राग् येनास्य तथाशब्देन ग्रहणं स्यात्।  
+न च त्रयोदशाध्यायोक्तार्थस्येह ग्रहणं न्याय्यं व्यवहितत्वात्।  
+तत्रापि गुण-सङ्गः संसार-कारणमित्य् एवोक्तम् , न त्वसङ्गस् तन्-नाश-कारणम् इति।  
+तत्त्विहैवोच्यते`–` ‘असङ्ग-शस्त्रेण दृढेन छित्त्वा’ इति।  
+न चादिरित्यत्र तथाशब्दानुवर्तने ऽपि गुण-सङ्ग आदिर् इत्यर्थस्यासिद्धिर् एव।  
+गुण-सङ्ग-पदार्थ-वाचकत्वाभावात् तथाशब्दस्य।  
+तथा-शब्दो हि प्रकार-वाची गुण-सङ्गं न बोधयेत्।  
+गुण-सङ्ग इति पदस्याध्याहारस्त्वप्रमाणः।  
+तं विनाऽप्यन्वय-सम्भवे तदध्याहारस्या- युक्तत्वाच् च।  
+सम्प्रतिष्ठेत्यत्राप्यज्ञानमेवेति  
+पद-कल्पनस्यापि मूलाद् बहिर् अयुक्तत्वाद् अप्रमाणत्वाच् च।  
 
-एवम् अन्त इति, आदिरिति, सम्प्रतिष्ठेतीति शब्दत्रयकल्पनमपि गौरवावहत्वादयुक्तमेव। न ह्यन्तो नोपलभ्यत इति लघुवाक् यान्वयं विहाय, गुणमयभोगासङ्ग एवान्तः इति नोपलभ्यत इति गुरुवाक् यान्वयकल्पनं युक्तमिति कोऽपि विद्वान् प्रत्येति। युक्त एवायं रामानुजस्य यथाश्रुतार्थपरित्यागोऽपार्थकल्पनं च विशिष्टाद्वैताख्याश्रौतमताभिमानपिशाचग्रस्तस्येति॥ ३॥
+एवम् अन्त इति, आदिर् इति, सम्प्रतिष्ठेतीति  
+शब्द-त्रय-कल्पनम् अपि गौर-वावहत्वादयुक्तम् एव।  
+न ह्यन्तो नोपलभ्यत इति लघुवाक् यान्वयं विहाय,  
+गुणमय-भोगासङ्ग एवान्तः इति नोपलभ्यत इति गुरुवाक् यान्वय-कल्पनं युक्तम् इति को ऽपि विद्वान् प्रत्येति।  
+युक्त एवायं रामानुजस्य यथाश्रुतार्थ-परित्यागो ऽपार्थ-कल्पनं च विशिष्टाद्वैताख्याश्रौत-मताभिमान् अपिशाचग्रस्तस्येति॥ ३॥
 
 [[७७९]]
 </details>
@@ -281,8 +1615,21 @@ Its form is not perceived as such here, neither its end nor its origin nor its e
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-न रूपमिति । इह संसारचक्रे भ्रमद्भिः प्राणिभिः अस्य संसारवृक्षस्य रूपं यथा वर्णितम् ‘ऊर्ध्वमूलम्’ इत्यादिना तथा नोपलभ्यते स्वाप्निकप्रपञ्चवद् गन्धर्वनगरवच्चादृष्टदृष्टनष्टस्वरूपत्वात् । क्षणभङ्गुरत्वेन तत्साक्षात्काराभावे ऽपि तदन्तो द्रष्टुं शक्य इति तत्राह—नेति । अन्तो ऽवसानं समाप्तिः न विद्यते स्वाज्ञानकल्पितस्य स्वज्ञानेन विना समाप्त्यसंभवात् । अवसानस्यादर्शने ऽपि सादित्वं स्यादित्यत आह—न चेति । इत आरभ्य संसारवृक्षः प्रादुर्भूत इति केनापि निर्णतुमशक्यत्वात्तस्यानादित्वमित्यर्थः । तस्यानादित्वेन तत्प्रतिष्ठोपलब्धिगोचरः स्यादिति तत्राह—न चेति । स्वाज्ञानेन विना न चास्य प्रतिष्ठा स्थितिः केनचिदुपलभ्यते, स्वज्ञानसूर्योदये स्वाज्ञानप्रभवस्य संसारध्वान्तस्यादर्शनात् । तथा चेत् क्षणप्रध्वंसिनः संसारवृक्षस्य स्वत एव नाशसंभवात् तद्भेदने प्रयत्नो न कर्तव्य इत्याशङ्क्य रज्ज्वज्ञानोत्थसर्पाभासवदधिष्ठानज्ञानं विना यतो दुरुच्छेदो भवति, अतः तदधिष्ठानज्ञानमवष्टभ्य तदङ्गभूतविवेकवैराग्यशस्त्रेण च्छेत्तव्य इत्याह—छित्त्वेति । सुष्ठु विरूढानि सुदृढानि मूलानि यस्य तं सुविरूढमूलमेनं यथोक्तलक्षणमश्वत्थमिव संसाराभिधं कोमलार्द्रवृक्षं दारैषणाधनैषणालोकैषणातो व्युत्थानमसङ्गशस्त्रम्, तेनासङ्गशस्त्रेण ब्रह्मात्मभावदृढीकृतेन पुनः पुनः विवेकवैराग्याभ्यासोपलनिशितेन समूलं छित्त्वा तन्मूलं ब्रह्म ज्ञातव्यमित्यर्थः ।  
-संसारवृक्षोन्मूलनानन्तरं किं कर्तव्यमिति तत्राह—
+न रूपम् इति ।  
+इह संसार-चक्रे भ्रमद्भिः प्राणिभिः अस्य संसार-वृक्षस्य रूपं यथा वर्णितम् ‘ऊर्ध्वम् ऊलम्’ इत्य्-आदिना तथा नोपलभ्यते स्वाप्निक-प्रपञ्चवद् गन्धर्वनगर-वच्चादृष्ट-दृष्ट–नष्ट-स्वरूपत्वात् ।  
+क्षण-भङ्गुरत्वेन तत्-साक्षात्-काराभावे ऽपि तद् अन्तो द्रष्टुं शक्य इति तत्राह—नेति ।  
+अन्तो ऽवसानं समाप्तिः न विद्यते स्वाज्ञान-कल्पितस्य स्व-ज्ञानेन विना समाप्त्य्-असंभवात् ।  
+अवसानस्यादर्शने ऽपि सादित्वं स्यादित्यत आह—न चेति ।  
+इत आरभ्य संसार-वृक्षः प्रादुर्-भूत इति केनापि निर्णतुमशक्यत्वात्तस्यानादित्वमित्यर्थः ।  
+तस्यानादित्वेन तत्-प्रतिष्ठोपलब्धि-गोचरः स्याद् इति तत्राह—न चेति ।  
+स्वाज्ञानेन विना न चास्य प्रतिष्ठा स्थितिः  
+केनचिद् उपलभ्यते, स्व-ज्ञान-सूर्योदये स्वाज्ञान-प्रभवस्य संसार-ध्वान्तस्यादर्शनात् ।  
+तथा चेत् क्षण-प्रध्वंसिनः संसार-वृक्षस्य स्वत एव नाश-संभवात् तद् भेदने प्रयत्नो न कर्तव्य इत्य् आशङ्क्य रज्ज्वज्ञानोत्थसर्पाभासवद् अधिष्ठान-ज्ञानं विना यतो दुरुच्छेदो भवति, अतः तद् अधिष्ठान-ज्ञानम् अवष्टभ्य  
+तद् अङ्ग-भूत-विवेक-वैराग्य-शस्त्रेण च्छेत्तव्य इत्याह—छित्त्वेति ।  
+सुष्ठु विरूढानि सुदृढानि मूलानि यस्य तं सुविरूढ-मूलमेनं यथोक्त-लक्षणम् अश्वत्थम् इव संसाराभिधं कोमलार्द्र-वृक्षं दारैषणाधनैषणा-लोकैषणातो व्युत्थानम् असङ्ग-शस्त्रम्, तेनासङ्ग-शस्त्रेण ब्रह्मात्मभाव-दृढी-कृतेन पुनः पुनः विवेक-वैराग्याभ्यासोपल-निशितेन समूलं छित्त्वा  
+तन्मूलं ब्रह्म ज्ञातव्यम् इत्यर्थः ।  
+संसार-वृक्षोन्मूल-नानन्तरं किं कर्तव्यम् इति तत्राह—
+</details>
 </details>
 </details>
 
@@ -342,7 +1689,7 @@ Here the nature of this (the world-tree) is not perceived as it is, nor is that 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥15.3 -- 15.5॥ न रूपमित्यादि अव्ययं तदित्यन्तम्। तं छित्त्वेति। विशेष्ये क्रियाऽभिधीयमाना सामर्थ्यादत्र विशेषणपदमुपादत्ते दण्डी प्रैष्याननुब्रूयात् इति विधिवत्। तेन अधोरूढानि मूलानि अस्य छिन्द्यादिति। तत् पदं प्रशान्तम् अव्ययं पदं तदेव।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -672,3 +2019,28 @@ Its form is not thus known here, nor (its) end, nor beginning, nor support.
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P95]] SLOKAM 3  
+न रूपमस्येह तथोपलभ्यते  
+नान्तो न चादिर्न च संप्रतिष्ठा।  
+अश्वत्थमेनं सुविरूढमूलं  
+असङ्गशस्त्रेण दृढेन छित्त्वा॥  
+
+na rUpam asya iha tathA upalabhyate
+
+na anta: na ca adi: na ca sampratishThA ।  
+
+asvattham enam suvirUDha mUlam
+
+asanga SastreNa drDhena chittvA ॥  
+
+Meaning/Comments: This tree, says KrshNa is not seen at all and hence not understood. That is why it was said at the outset that one who knows this will understand the import of the VedAs. The human beings bound by their karma see them selves as identified with their body only and unaware that it is the guNAs which are responsible for their actions as explained in the previous chapter. So it is something like seeing only the branches and not the roots of the tree. This asvattha tree is suvirUDhamUlam, very deep rooted and it is not possible to cut it. A man bound by his karma is like one sitting on the branch of a tree and hence cutting it is not possible for him. So how to get free from bondage and samsAra?
+
+KrshNa gives the answer in the second line of the sloka. 'asanga SastreNa drDhena chittvA', one can only cut off this tree by the weapon of asanga, detachment.
+
+[[P96]] The shoots of the branches which make the tree grow are the sense objects which arouse desire and the activities motivated by desire are due to the guNAs. So the root cause of samsAra is the desire risen out of guNAs. Hence the axe that cuts the tree is detachment.
+
+KrshNa stops the previous sloka with an unfinished sentence, 'cutting the tree with the weapon of detachment', giving rise to the question, what next? The answer is given in the next sloka which is in relevance with the topic of this
+</details>

@@ -16,9 +16,11 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम्।  
 वसूनां पावकश्चास्मि मेरुः शिखरिणामहम्॥10.23॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,198 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.23॥**रुद्राणाम्** एकादशानां **शङ्करः** अहम् **अस्मि** **यक्षरक्षसां** वैश्रवणो ऽहम्; **वसूनाम्** अष्टानां **पावकः** अहम् **शिखरिणां** शिखरशोभिनां पर्वतानां मध्ये **मेरुर् अहम्।**
-</details>
+॥10.23॥ **रुद्राणाम्** एकादशानां **शङ्करो** ऽहम् **अस्मि।**
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥10.23॥ रुद्राणामिति। रुद्रेष्वेकस्य शङ्करसञ्ज्ञयैवोत्कर्षद्योतनम्। यक्षराक्षसजात्योरविदूरविप्रकर्षात्यक्षरक्षसामित्युक्तम्; न तु वित्तेशस्य राक्षसत्वगन्धः यद्वानक्षत्राणामहं शशी \[10।21\] इतिवज्जातिद्वयपतित्वमात्रमिह विवक्षितम्। वित्तेशसञ्ज्ञया च धनदस्यासाधारणैश्वर्योत्कर्षद्योतनम्। स्थावराणां हिमालयः \[10।25\] इति पर्वतमात्राणां परस्ताद्वक्ष्यमाणत्वात्मेरुः शिखरिणाम् इत्यत्र शिखरिशब्दः पर्वतविशेषोपलक्षकः। शक्तश्चायं शब्दो विशेषं दर्शयितुमित्यभिप्रायेणोक्तंशिखरशोभिनां पर्वतानामिति। प्रशंसापरः प्रत्यय इति भावः। प्रशस्तरत्नकाञ्चनादिमयशिखरविशेषयोगान्मेरोरतिशयः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.23 Of eleven Rudras I am Sankara. Of Yaksas and Raksasas I am Kubera, son of Visravas. Among the eight Vasus I am Agni. Of mountains, namely, of those mountains which shine with peaks, I am Meru.
+10.23 Of eleven Rudras I am Sankara.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.23॥ **रुद्राणाम्** इति। रुद्रेष्व् एकस्य शङ्कर-सञ्ज्ञयैवोत्कर्ष-द्योतनम्।
+</details>
+</details>
+
+**यक्ष-रक्षसां** वैश्रवणो ऽहम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of Yaksas and Raksasas I am Kubera, son of Visravas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+यक्ष-राक्षस-जात्योर् अविदूर-विप्रकर्षात् **यक्ष-रक्षसाम्** इत्य् उक्तम्; न तु वित्तेशस्य राक्षसत्व-गन्धः।  
+यद् वा "नक्षत्राणाम् अहं शशी" \[10।21\] इतिवज् जाति-द्वय-पतित्व-मात्रम् इह विवक्षितम्।  
+वित्तेश-सञ्ज्ञया च धनदस्यासाधारणैश्वर्योत्कर्ष-द्योतनम्।
+</details>
+</details>
+
+**वसूनाम्** अष्टानां **पावको** ऽहम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Among the eight Vasus I am Agni.
+</details>
+</details>
+
+**शिखरिणां** शिखर-शोभिनां पर्वतानां मध्ये **मेरुर् अहम्॥**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of mountains, namely, of those mountains which shine with peaks, I am Meru.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"स्थावराणां हिमालयः" \[10।25\] इति पर्वत-मात्राणां परस्ताद् वक्ष्यमाणत्वात् "**मेरुः शिखरिणाम्**" इत्य् अत्र शिखरि-शब्दः पर्वत-विशेषोपलक्षकः।  
+शक्तश् चायं शब्दो विशेषं दर्शयितुम् इत्य् अभिप्रायेणोक्तं -- **शिखर-शोभिनां पर्वतानाम्** इति।  
+प्रशंसा-परः प्रत्यय इति भावः।  
+प्रशस्त-रत्न-काञ्चनादि-मय-शिखर-विशेष-योगान् मेरोर् अतिशयः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Of the Rudras, I am Śaṅkara; of the Yakshas and Rakshas, I am Vitteṣa; of the Vasus, I am Pāvaka; of the mountains, I am Meru.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P55]] Sloka 10.23
+
+रुद्राणां  
+रुद्राणां शङ्करश्च  
+ास्मि  
+शङ्करश्च  
+ास्मि वित्तेशो  
+वित्तेशो  
+वित्तेशो यक्षरक्षसाम्  
+यक्षरक्षसाम्  
+यक्षरक्षसाम् ।  
+वसूनां  
+वसूनां पावकश्च  
+ास्मि  
+पावकश्च  
+ास्मि मेरुः  
+मेरुः  
+मेरुः शिखरिणामहम्  
+शिखरिणामहम्  
+शिखरिणामहम् ।।।।।।।। 23 ॥  
+23 ॥  
+रुद्राणां शङ्करश्च  
+अस्मि I am Shankara among the eleven Rudras. यक्षरक्षसां वित्तेश: I am Kubera the  
+son of Vishravas among Yaksha-Rakshasas. वसूनां पावकश्च  
+अस्मि Among the eight Vasus I am  
+agni. शिखरिणाम् अहं मेरु: Among the parvatas having peaks, I am the Meru.  
+रुद्राणाम्  
+रुद्राणाम् एकादशानां  
+एकादशानां  
+एकादशानां शङ्करः  
+शङ्करः  
+शङ्करः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि । यक्षरक्षसां  
+यक्षरक्षसां  
+यक्षरक्षसां वैश्रवणः  
+वैश्रवणः  
+वैश्रवणः अहम्  
+अहम्  
+अहम् । वसूनाम्  
+वसूनाम्  
+वसूनाम् अष्टानां  
+अष्टानां  
+अष्टानां पावकः  
+पावकः  
+पावकः अहम्  
+अहम्  
+अहम् । शिखरिणां  
+शिखरिणां  
+शिखरशोभिनां  
+शिखरशोभिनां पर्वतानां  
+पर्वतानां  
+पर्वतानां मध्ये  
+मध्ये  
+मध्ये मेरुः  
+मेरुः  
+मेरुः अहम्  
+अहम्  
+अहम् ।  
+
+Page 55 of 77
+
+[[P56]] रुद्राणाम्  
+रुद्राणाम् एकादशानां  
+एकादशानां  
+एकादशानां शङ्करः  
+शङ्करः  
+शङ्करः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि - I am Shankara among the eleven Rudras.  
+
+I am Shankara among the eleven Rudras.
+
+यक्षरक्षसां  
+यक्षरक्षसां वैश्रवणः  
+वैश्रवणः  
+वैश्रवणः अहम्  
+अहम्  
+अहम् - Among Yakshas and Rakshas, I am  
+
+Among Yakshas and Rakshas, I am Among Yakshas and Rakshas, I am Kubera the son of Vishravas. Kubera the son of Vishravas.
+
+वसूनाम्  
+वसूनाम् अष्टानां  
+अष्टानां  
+अष्टानां पावकः  
+पावकः  
+पावकः अहम्  
+अहम्  
+अहम् – Among the eight Vasus, I am Agni.  
+
+Among the eight Vasus, I am Agni.
+
+शिखरिणां  
+शिखरिणां शिखरशोभिनां  
+शिखरशोभिनां  
+शिखरशोभिनां पर्वतानां  
+पर्वतानां  
+पर्वतानां मध्ये  
+मध्ये  
+मध्ये मेरुः  
+मेरुः  
+मेरुः अहम्  
+अहम्  
+अहम् – Among the mountains which shine with peaks, I am  
+
+Among the mountains which shine with peaks, I am the Meru parvata.
+
+Shankara has excellence among the eleven Rudras. Vishnu Purana mentions the eleven
+
+Rudras as – हर, बहुरूप, त्र्यम्बक, अपराजित, वृषाकपि, शम्भु, कपर्दी, रैवत, मृगव्य  
+ाध, शर्व and कपाली (वि.पु. 1-  
+15-123,124). Among them, शम्भु indicates शङ्कर.  
+Kubera is not a Rakshasa but he is known as the Lord of Wealth – वित्तेश. So he can be told to  
+
+be the Lord of Yaksha and Rakshasa jaatis.
+
+Eight Vasus are mentioned as – आप:, ध्रुव:, सोम:, धर्म:, अनिल: (वायु), अनल: (अग्नि), प्रत्यूष: and प्रभास:  
+(वि.पु. 1-15-111).  
+मेरु: शिखरिणाम् – Later mountains without peaks are mentioned as स्थावराणां हिमालय:. So शिखरिणाम्  
+
+is taken to mean mountains which shine with high peaks. And among them Meru is superior due to having Golden peaks etc.
 </details>
 </details>
 
@@ -52,6 +228,15 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.23॥ --,**रुद्राणाम्** एकादशानां **शंकरश् च अस्मि।  
+वित्तेशः** कुबेरः **यक्ष-रक्षसां** यक्षाणां रक्षसां च।  
+**वसूनाम्** अष्टानां **पावकश् च अस्मि** अग्निः।  
+**मेरुः शिखरिणां** शिख-रवताम् **अहम्**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.23॥ --,**रुद्राणाम्** एकादशानां **शंकरश्च अस्मि। वित्तेशः** कुबेरः **यक्षरक्षसां** यक्षाणां रक्षसां च। **वसूनाम्** अष्टानां **पावकश्च अस्मि** अग्निः। **मेरुः शिखरिणां** शिखरवताम् **अहम्**॥
@@ -74,38 +259,50 @@ among the peaked mountains, I am Meru.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.23॥ मन्त्रब्राह्मणसमुदायानामृगादीनां मध्ये सामवेदोऽस्मीति।
-ध्यानान्तरमुदाहरति -- **वेदानामिति।** संघाते जीवाधिष्ठिते यावत्पञ्चत्वं
+॥10.23॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति।
+ध्यानान्तरमुदाहरति -- **वेदानाम् इति।** संघाते  
+जीवाधिष्ठिते यावत्-पञ्चत्वं
 सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.23॥ रुद्राणामेकादशानां; वसूनामष्टानां; शिखराणि रत्नविशेषास्तद्वतां
-मध्ये मेरुरहम्।
+॥10.23॥ रुद्राणाम् एकादशानां; वसूनाम् अष्टानां; शिखराणि रत्न-विशेषास् तद्वतां
+मध्ये मेरुर् अहम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥10.23॥ रुद्राणां
-वीरभद्रशेभुगिरिशाजैकपादाहिर्बुन्धयपिनाकिभवानीशकपालिदिक्पतिस्थाणुरुद्रसंज्ञानामेकादशानां
-शं करोतीति शंकरः। शुंभुश्चास्मि शं भवत्यस्मादिति व्युत्पत्तेः। वित्तेशः
-कुबेरः। वसूनां
-ध्रुवाध्वरापसोभानलानिलप्रत्यूषप्रभाससंज्ञानामष्टानामग्मिरस्मि।
-शिखरवतामत्युच्छ्रितानां मेरुरहम्।
+वीर-भद्रशेभुगिरिशाजैकपादाहिर्बुन्धय-पिनाकि-भवानीशक-पालिदिक्पति-स्थाणु-रुद्र-संज्ञानामेकादशानां
+शं करोतीति शंकरः।  
+शुंभुश्चास्मि शं भवत्य् अस्माद् इति व्युत्पत्तेः।  
+वित्तेशः
+कुबेरः।  
+वसूनां
+ध्रुवाध्वरापसोभानला-निल–प्रत्यूष-प्रभास-संज्ञानामष्टानामग्मिरस्मि।
+शिख-रवतामत्य्-उच्छ्रितानां मेरुर् अहम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.23॥ रुद्राणामेकादशानां मध्ये शंकरः वित्तेशो धनाध्यक्षः कुबेरः।
-यक्षरक्षसां यक्षाणां राक्षसानां च। वसूनामष्टानां पावकोऽग्निः। मेरुः
-सुमेरुः शिखरिणां शिखरवतामत्युच्छ्रितानां पर्वतानां च।
+॥10.23॥ रुद्राणाम् एकादशानां मध्ये शंकरः वित्तेशो धनाध्यक्षः कुबेरः।
+यक्ष-रक्षसां यक्षाणां राक्षसानां च।  
+वसूनाम् अष्टानां पावको ऽग्निः।  
+मेरुः
+सुमेरुः शिखरिणां शिख-रवतामत्य्-उच्छ्रितानां पर्वतानां च।
 </details>
-
 
 <details><summary>रामरायः - २३</summary>
 
-रुद्राणामिति। वित्तेशस्य यक्षत्वाद् राक्षसत्वयक्षत्वयोरवान्तरभेदे सत्यपि एकजातित्वाद् यक्षरक्षसां वित्तेश इत्युक्तम्। यद्वा एकस्मादेव सन्ध्यारूपात् पितामहशरीराद् यक्षरक्षसां जातत्वादुभयोरेकत्वेन निर्देशः। सशिखरा अशिखराश्चेति द्विविधाः पर्वताः। तत्र सशिखराणां पर्वतानां मध्ये मेरुरहम्। अशिखराणां मध्ये उत्कृष्टस्तु हिमालयः। स च ‘स्थावराणां हिमालयः’ इतीश्वरत्वेन वक्ष्यते ॥२३॥
+रुद्राणाम् इति।  
+वित्तेशस्य यक्षत्वाद् राक्षसत्व-यक्षत्वयोर् अवान्तर-भेदे सत्य् अपि  
+एक-जातित्वाद् यक्ष-रक्षसां वित्तेश इत्य् उक्तम्।  
+यद् वा एकस्माद् एव सन्ध्यारूपात् पितामह-शरीराद् यक्ष-रक्षसां जातत्वाद् उभयोर् एकत्वेन निर्देशः।  
+सशिखरा अशिखराश् चेति द्विविधाः पर्वताः।  
+तत्र सशिखराणां पर्वतानां मध्ये मेरुर् अहम्।  
+अशिखराणां मध्ये उत्कृष्टस्तु हिमालयः।  
+स च ‘स्थावराणां हिमालयः’ इतीश्वरत्वेन वक्ष्यते ॥२३॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -115,13 +312,27 @@ And of the Rudras I am Śaṅkara, of the Yakshas and Râkshasas the Lord of wea
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-रुद्राणामिति । रुद्राणामेकादशानां मध्ये शंकराख्यो यः कश्चिद्रुद्रः सोऽहं । वित्तेशः कुवेरः । वसूनां मध्ये पावकोऽग्निः । शिखरिणां शिखरवतामत्युन्नतानां मध्ये मेरुरहम् ।
+रुद्राणाम् इति ।  
+रुद्राणाम् एकादशानां मध्ये शंकराख्यो यः कश्चिद् रुद्रः सो ऽहं ।  
+वित्तेशः कुवेरः ।  
+वसूनां मध्ये पावको ऽग्निः ।  
+शिखरिणां शिख-रवतामत्युन्नतानां मध्ये मेरुर् अहम् ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-रुद्राणामिति । स्वस्वगणानामाध्यात्मिकादिरुजं द्रावयन्तीति रुद्राः । तेषामेकादशानां रुद्राणां मध्ये शंकरो नाम रुद्रो ऽस्मीत्याह—शंकरश्चास्मीति । सर्वेषां स्वरूपसुखं करोतीति शंकरः । यक्षरक्षसां क्रौर्यसामान्यात्तेषां कुबेरो ऽस्मीत्याह—वित्तेश इति । अष्टानां वसूनामग्निरहमस्मीत्याह— पावकश्चास्मीति । शिखराणि कूटशृङ्गाणि एषां सन्तीति शिखरिणः तेषामधिपो ऽस्मीत्याह—मेरुरिति । लोकत्रयाधारत्वात् ।  
-बृहस्पतिस्कन्दसागरा अपि मद्धिभूतित्वेनोपास्या इत्याह—
+रुद्राणाम् इति ।  
+स्व-स्वगणानामाध्यात्मिकादि-रुजं द्रावयन्तीति रुद्राः ।  
+तेषामेकादशानां रुद्राणां मध्ये शंकरो नाम  
+रुद्रो ऽस्मीत्याह—शंकरश्चास्मीति ।  
+सर्वेषां स्वरूप-सुखं करोतीति शंकरः ।  
+यक्ष-रक्षसां क्रौर्य-सामान्यात्तेषां कुबेरो ऽस्मीत्याह—वित्तेश इति ।  
+अष्टानां वसूनामग्निरहमस्मीत्याह— पावकश्चास्मीति ।  
+शिखराणि कूट-शृङ्गाणि एषां सन्तीति शिखरिणः  
+तेषामधिपो ऽस्मीत्याह—मेरुरिति ।  
+लोक-त्रयाधारत्वात् ।  
+बृहस्-पतिस्कन्द-सागरा अपि मद्धिभूतित्वेनोपास्या इत्याह—
+</details>
 </details>
 </details>
 
@@ -346,3 +557,17 @@ And I am Sankara among the Rudras, the lord of wealth among Yakshas and Rakshase
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P175]] SLOKAM 23  
+रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम्।  
+वसूनां पावकश्चास्मि मेरुः शिखरिणामहम्॥  
+rudrANAm Sankara: ca asmi vitta ISa: yaksharashasAm ।  
+vasUnAm pAvaka: ca asmi meru: SikhariNAm aham ॥  
+Meaning:  
+
+I am Sankara among the rudrAs and I am Kubera of the yakshAs. I am the Fire among the vasus and Meru among the mountains with peaks.
+
+Comments: RudrAs are eleven in number and Lord Siva or Sankara is the master of them. Kubera is the master of the yakshAs. The vasus are eight in number and pAvaka: meaning agni is one of them. He is the most prominent because he carries the havis to the devAs in the yaj~nAs and also said to be the mouth of the Lord, who is the bhoktA, enjoyer of all the offerings. Meru is the mythological mountain which is huge and its peaks are made of gold. Not all mountains have peaks, SikharAs, and among them the Meru is the loftiest and greatest.
+</details>

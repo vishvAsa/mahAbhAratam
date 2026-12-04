@@ -16,9 +16,17 @@ title = "23 यदि ह्यहम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/23_yadi_hyaham.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः।  
 मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः॥3.23॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः।  
+मम वर्त्मानुवर्तेरन् मनुष्याः पार्थ सर्वशः॥3.23॥
+</details>
 </details>
 
 </div>
@@ -26,8 +34,8 @@ title = "23 यदि ह्यहम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/03_karma-yogaH/23_yadi_hyaham.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
-
+<details><summary>रामानुजः</summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.23॥
@@ -35,12 +43,13 @@ title = "23 यदि ह्यहम्"
 > कर्तव्य-प्रयोजनयोर् अभावे किम्-अर्थं तर्हि कर्म क्रियते  
 
 इति शङ्कायाम् उच्यते —  
-"यदि ह्य् अहम्" इति।  
+"यदि ह्य् अहम्" इति।
 </details>
-
+</details>
 
 ॥3.23॥ अहं सर्वेश्वरः सत्यसङ्कल्पः स्व-सङ्कल्प-कृत-- जगद्-उदय-विभव-लय-लीलः  
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 पूर्व-श्लोकस् "त्रिषु लोकेषु" इति निर्देशात् सर्वावतार-परः,  
@@ -59,12 +68,13 @@ title = "23 यदि ह्यहम्"
 ज्ञान-प्रदानादि-द्वारा प्रवर्तनार्थं  
 जगद्-उपकृति-मर्त्यो जातो ऽपीत्य्-उक्तम्;  
 अन्यथा भूतावेश-न्यायेन प्रवर्तितानां शास्त्र-वश्यताभावात्  
-तत्-तद्-अनुष्ठानाधीनं फलं न स्यात्।  
+तत्-तद्-अनुष्ठानाधीनं फलं न स्यात्।
 </details>
-
+</details>
 
 स्व-च्छन्दतो जगद्-उपकृतये मर्त्यो जातो ऽपि  
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 "छन्दतः सम्प्रवर्तते" इत्याद्य्-अनुसारेणाह —  
@@ -85,19 +95,22 @@ title = "23 यदि ह्यहम्"
 
 इत्य्-आदिकम् अत्रानुसंहितम्।
 </details>
+</details>
 
+मनुष्येषु शिष्ट-जनाग्रेसर--वसु-देव-गृहे ऽवतीर्णस्  
 
-मनुष्येषु शिष्ट-जनाग्रेसर--वसु-देव-गृहे अवतीर्णस्  
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 अनुविधेयानुष्ठानत्व-सिद्ध्य्-अर्थं  
 हि-शब्द-द्योतित-- प्रसिद्धि-प्रकार-विवरणार्थं चोक्तं —  
-"मनुष्येषु" इत्यादि।  
+"मनुष्येषु" इत्यादि।
+</details>
 </details>
 
 तत्-कुलोचिते **कर्मणि**  
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 > ननु अयम् ईश्वरः कस्मिन् कर्मणि वर्तेत?  
@@ -115,26 +128,40 @@ title = "23 यदि ह्यहम्"
 प्राकृतम् एव विग्रहं तत्-तज्-जातीय-सन्निवेशं परिणमयति;  
 तत्र तत्-तज्-जातीयत्व-बुद्ध्या पुरुषाणाम् अनुविधेयानुष्ठानत्वं स्याद् इति।
 </details>
+</details>
 
+अतन्द्रितः सर्वदा **यदि न वर्तेयम्**
 
-अतन्द्रितः सर्वदा **यदि न वर्तेयम्**  
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+If I, the Lord of all, whose will is always true, whose sport consists in creation, sustentation and dissolution of universe at My will, even though I am born at My pleasure as a man to help the world - if, I thus incarnating in the family of Vasudeva who is the foremost among virtuous men, did not contine to work unwearied at all times suitable to that family,
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 "अतन्द्रितः" — अनुदासीनः।  
 "सर्वदा" इति जातुशब्दार्थः; "जातु अपि" इति हि तद्-अभिप्रायः।
 </details>
-
+</details>
 
 **मम** शिष्ट-जनाग्रेसर--वसु-देव-सूनोर् **वर्त्म**  
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
-अनुविधेयत्वोपयुक्तप्रकारविवक्षां "मम" इत्य् अत्रापि दर्शयति — "मम शिष्ट..." इति। 
+अनुविधेयत्वोपयुक्तप्रकारविवक्षां "मम" इत्य् अत्रापि दर्शयति — "मम शिष्ट..." इति।
+</details>
 </details>
 
 अकृत्स्न-विदः शिष्टाश् च  
-"सर्व-प्रकारेणायम् एव धर्म" इति **अनुवर्तन्ते**।  
+"सर्व-प्रकारेणायम् एव धर्म" इत्य् **अनुवर्तन्ते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+then, these men with incomplete knowledge would follow My path, thinking that the way adopted by the son of virtuous Vasudeva alone is the real way.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -143,14 +170,20 @@ title = "23 यदि ह्यहम्"
 इत्य्-अभिप्रायेणाह — "सर्वप्रकारेण" इति।  
 
 "अनुवर्तन्ते" — अनुवर्तेरन् इत्य्-अर्थः;  
-प्रसङ्ग-रूपस्यापि सिद्धवत्-काराभिप्रायेण वर्तमान-व्यपदेशः। 
+प्रसङ्ग-रूपस्यापि सिद्धवत्-काराभिप्रायेण वर्तमान-व्यपदेशः।
 </details>
-
+</details>
 
 ते च स्व-कर्तव्याननुष्ठानेन,  
 अकरणे प्रत्यवायेन च  
 आत्मानम् अनुपलभ्य  
 निरय-गामिनो भवेयुः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+And in place of winning the self, they would go to Naraka because of their failure to do what ought to be done and also because of the sin arising from non-performance of duty.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -159,15 +192,6 @@ title = "23 यदि ह्यहम्"
 अनिष्ट-प्रसङ्ग-परत्वायाह — ते च इति।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-3.23 If I, the Lord of all, whose will is always true, whose sport consists in creation, sustentation and dissolution of universe at My will, even though I am born at My pleasure as a man to help the world - if, I thus incarnating in the family of Vasudeva who is the foremost among virtuous men, did not contine to work unwearied at all times suitable to that family, then, these men with incomplete knowledge would follow My path, thinking that the way adopted by the son of virtuous Vasudeva alone is the real way. And in place of winning the self, they would go to Naraka because of their failure to do what ought to be done and also because of the sin arising from non-performance of duty.
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -181,6 +205,14 @@ title = "23 यदि ह्यहम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/23_yadi_hyaham.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥3.23॥ **यदि** हि पुनः **अहं** न **वर्तेय जातु** कदाचित् **कर्मणि  
+अतन्द्रितः** अनलसः सन् **मम** श्रेष्ठस्य सतः वर्त्म  
+मार्गम् **अनुवर्तन्ते मनुष्याः** हे **पार्थ सर्वशः** सर्व-प्रकारैः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥3.23॥ **यदि** हि पुनः **अहं** न **वर्तेय जातु** कदाचित् **कर्मणि अतन्द्रितः** अनलसः सन् **मम** श्रेष्ठस्य सतः वर्त्म मार्गम् **अनुवर्तन्ते मनुष्याः** हे **पार्थ सर्वशः** सर्वप्रकारैः॥
@@ -204,36 +236,50 @@ completely.-Tr.\]
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.23॥ लोकसंग्रहोऽपि न ते कर्तव्यो विफलत्वादित्याशङ्क्याह **यदि हीति।**
+॥3.23॥ लोक-संग्रहो ऽपि न ते कर्तव्यो विफलत्वाद् इत्य् आशङ्क्याह **यदि हीति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.23॥ यद्यहं कर्मणि न वर्तेयं तर्हि मनुष्याः ममैव वर्त्मानुवर्तन्ते
-अनुवर्तेरन्। कर्म न कुर्वीरन्नित्यर्थः। अतन्द्रितोऽनलसः। सर्वशः
-सर्वप्रकारैः।
+॥3.23॥ यद्य् अहं कर्मणि न वर्तेयं तर्हि मनुष्याः ममैव वर्त्मानुवर्तन्ते
+अनुवर्तेरन्।  
+कर्म न कुर्वीरन्नित्यर्थः।  
+अतन्द्रितो ऽनलसः।  
+सर्वशः
+सर्व-प्रकारैः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.23॥ यद्यमतन्द्रितोऽनलसः सन् कर्मणि कदाचिन्न वर्तेयं मम श्रेष्ठस्य
-वर्त्म भार्गमनुवर्तन्ते सर्वे मनुष्या अनुवर्तेरन्। इतरे जना अपि मम
-मार्गमनुवर्तन्ते त्वं संबन्धी नानुवर्तस इत्यत्याश्चर्यमिति
+॥3.23॥ यद् यमतन्द्रितो ऽनलसः सन् कर्मणि कदाचिन्न वर्तेयं मम श्रेष्ठस्य
+वर्त्म भार्गमनुवर्तन्ते सर्वे मनुष्या अनुवर्तेरन्।  
+इतरे जना अपि मम
+मार्गमनुवर्तन्ते त्वं संबन्धी नानुवर्तस इत्यत्य् आश्चर्यम् इति
 द्योतयन्संबोधयति **पार्थेति।**
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.23॥ लोकसंग्रहोऽपि न ते कर्तव्यो विफलत्वादित्याशङ्क्याह यदि
-पुनरहमतन्द्रियतोऽनलसः सन् कर्मणि जातु कदाचिन्न वर्तेयं नानुतिष्ठेयं
+॥3.23॥ लोक-संग्रहो ऽपि न ते कर्तव्यो विफलत्वाद् इत्याशङ्क्याह यदि
+पुनर् अहमतन्द्रियतो ऽनलसः सन् कर्मणि जातु  
+कदाचिन्न वर्तेयं नानुतिष्ठेयं
 कर्माणि तदा मम श्रेष्ठस्य सतो वर्त्म मार्गं हे पार्थ मनुष्याः
-कर्माधिकारिणः सन्तोऽनुवर्तन्तेऽनुवर्तेरन्। सर्वशः सर्वप्रकारैः।
+कर्माधिकारिणः सन्तो ऽनुवर्तन्ते ऽनुवर्तेरन्।  
+सर्वशः सर्व-प्रकारैः।
 </details>
-
 
 <details><summary>रामरायः - २३</summary>
 
-यदीति। ननु तव किं लोकसङ्ग्रहेण फलम्? अतो मा कुरुष्व त्वमपि कर्मेत्यत आह भगवान्— यदीति। यदि ह्यहमतन्द्रितः सन् जातु कर्मणि न वर्तेय इत्यन्वयः। अतन्द्रितः इत्यनेन कर्मत्यागे हेतुरलसत्वं सूचितम्। यद्यप्यात्मनिष्ठः पुरुष आत्मानन्दानुभव- पारवश्यादेव कर्म जहाति, न त्वालस्यात् , तथापि आलस्यप्रयुक्तः कर्मत्यागोऽनुचित इति बोधनायातन्द्रित इत्युक्तम्। ममेति। ज्ञान- बलादिभिरुत्कृष्टस्येत्यर्थः॥२३॥
+यदीति।  
+ननु तव किं लोक-सङ्ग्रहेण फलम्? अतो मा कुरुष्व  
+त्वम् अपि कर्मेत्यत आह भगवान्— यदीति।  
+यदि ह्यहमतन्द्रितः सन् जातु कर्मणि न वर्तेय इत्य् अन्वयः।  
+अतन्द्रितः इत्य्-अनेन कर्म-त्यागे हेतुर् अलसत्वं सूचितम्।  
+यद्यप्य् आत्मनिष्ठः पुरुष आत्मानन्दानुभव-  
+पार-वश्याद् एव कर्म जहाति, न त्वालस्यात् , तथापि आलस्य प्रयुक्तः  
+कर्म-त्यागो ऽनुचित इति बोधनायातन्द्रित इत्य् उक्तम्।  
+ममेति।  
+ज्ञान- बलादिभिर् उत्कृष्टस्येत्यर्थः॥२३॥
 
 [[१८०]]
 </details>
@@ -245,14 +291,27 @@ For, should I not ever engage in action, unwearied, men would in all matters fol
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-यदीति द्वाभ्याम् । अहं कृतार्थोऽस्मीति वा न कर्मणा मम साध्यमस्तीति वाप्यहमतन्द्रितः मन्त्रतन्त्रप्रयोगादावप्रमत्तो भूत्वा जातु कचित्कदाचिदपि कर्मणि विहिते न वर्तेयं यदि विहितकर्मकर्ता न स्यां चेत् मामकर्मार्णं दृष्ट्वा सर्वे मनुष्या अप्यकर्माणो भवेयुः । हि यस्मात्कारणान्मनुष्याः सर्वे भगवानयं सर्वज्ञ इति मयि सर्वज्ञत्वबुद्ध्या मम वर्त्म मदीयमेव मार्गमनुवर्तन्ते अश्रेष्ठस्य श्रेष्ठानुसारित्वनियमात् । मया कर्मणि त्यक्ते स्वयमपि कर्म त्यजेयुरित्यर्थः ।  
-ननु तैरपि कर्म त्यज्यतां ततः कोऽनर्थ इत्यत आह—
+यदीति द्वाभ्याम् ।  
+अहं कृतार्थो ऽस्मीति वा न कर्मणा मम साध्यमस्तीति वाप्य्  
+अहमतन्द्रितः मन्त्र-तन्त्र-प्रयोगादावप्रमत्तो भूत्वा जातु  
+कचित्कदाचिद् अपि कर्मणि विहिते न वर्तेयं यदि विहित-कर्मकर्ता न स्यां चेत् माम-कर्मार्णं दृष्ट्वा  
+सर्वे मनुष्या अप्य् अकर्माणो भवेयुः ।  
+हि यस्मात् कारणान् मनुष्याः सर्वे भगवान् अयं सर्वज्ञ इति मयि सर्वज्ञत्व-बुद्ध्या मम वर्त्म  
+मदीयम् एव मार्गमनुवर्तन्ते अश्रेष्ठस्य श्रेष्ठानुसारित्व-नियमात् ।  
+मया कर्मणि त्यक्ते स्वयम् अपि कर्म त्यजेयुरित्यर्थः ।  
+ननु तैरपि कर्म त्यज्यतां ततः को ऽनर्थ इत्य् अत आह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यदि हीति । हे पार्थ ! सम्यग्ज्ञानप्राप्य ईश्वरो ऽप्यहमतन्द्रितः अप्रमत्तः सन् जातु कदाचित् श्रौतस्मार्तकर्मणि न वर्तेय यदि, तदा मदनुष्ठानानुकारिणः त्रैवर्णिका भविष्यन्तीति मनुष्याः सर्वेश्वरस्य मम वर्त्म मार्गं सर्वशः सर्वप्रकारैरनुवर्तन्ते अनुकरिष्यन्तीति निश्चयद्योतको हिशब्दः ।  
-सर्वेश्वरस्य तव वर्त्मानुवर्तनं मनुष्याणामुचितमेव ; तत्र तेषां का हानिरिति तत्राह —
+यदि हीति ।  
+हे पार्थ ! सम्यग्-ज्ञान-प्राप्य ईश्वरो ऽप्यहमतन्द्रितः  
+अप्रमत्तः सन् जातु कदाचित् श्रौत-स्मार्त-कर्मणि न वर्तेय  
+यदि, तदा मद्-अनुष्ठानानुकारिणः त्रैवर्णिका भविष्यन्तीति मनुष्याः सर्वेश्वरस्य मम वर्त्म  
+मार्गं सर्वशः सर्व-प्रकारैर् अनुवर्तन्ते अनुकरिष्यन्तीति निश्चयद्योतको हि शब्दः ।  
+सर्वेश्वरस्य तव वर्त्मानुवर्तनं मनुष्याणाम् उचितम् एव ;  
+तत्र तेषां का हानिर् इति तत्राह —
+</details>
 </details>
 </details>
 
@@ -437,3 +496,15 @@ For should I at any time not engage without sloth in action, men would follow in
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P223]] SLOKAM 23  
+यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः।  
+मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः॥  
+yadi hi aham na varteyam jAtu karmaNi atandrita: ।  
+mama vartmAnuvartante manushyA: pArtha sarvaSa: ॥  
+Meaning:  
+
+If I do not act incessantly the people will follow me in all ways. Comments As the Lord of the universe, He had to guide and lead beings even by retribution so that they will eventually come to realize their real nature and be freed from ignorance and delusion. By saying that if He does not act the world will follow suit, KrshNa means that the mortals will not be guided towards the right path and will destroy themselves pursuing the sensual pleasure with no restraint. No one will be interested in doing anything but desire only the result without working for it. This is explained more fully in the next sloka.
+</details>

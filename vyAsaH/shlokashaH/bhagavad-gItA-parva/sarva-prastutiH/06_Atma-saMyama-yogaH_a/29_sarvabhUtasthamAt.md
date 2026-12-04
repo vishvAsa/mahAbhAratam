@@ -16,9 +16,11 @@ title = "29 सर्वभूतस्थमात्मानं"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/06_Atma-saMyama-yogaH_a/29_sarvabhUtasthamAt.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि।  
 ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः॥6.29॥
+</details>
 </details>
 
 </div>
@@ -26,27 +28,524 @@ title = "29 सर्वभूतस्थमात्मानं"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/29_sarvabhUtasthamAt.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥6.29॥ स्वात्मनः परेषां च भूतानां प्रकृतिवियुक्तस्वरूपाणां ज्ञानैकाकारतया साम्याद् वैषम्यस्य च प्रकृतिगतत्वाद् **योगयुक्तात्मा** प्रकृतिवियुक्तेष्व् आत्मसु **सर्वत्र** ज्ञानैकाकारतया **समदर्शनः सर्वभूतस्थं स्वात्मानं सर्वभूतानि च स्वात्मनि ईक्षते।** सर्वभूतसमानाकारं स्वात्मानं स्वात्मसमानाकाराणि च सर्वभूतानि पश्यति इत्यर्थः।  
-        
-एकस्मिन् आत्मनि दृष्टे सर्वस्य आत्मवस्तुनस् तत्साम्यात् सर्वम् आत्मवस्तु दृष्टं भवति इत्यर्थः। सर्वत्र समदर्शन इति वचनात्योऽयं योगस्त्वयाः प्रोक्तः साम्येन (गीता 6।33) इत्यनुभाषणाच्चनिर्दोषं हि समं ब्रह्म (गीता 5।19) इति वचनाच्च।
+॥6.29॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥6.29॥ एवं योगाभ्यास-विधिः प्रपञ्चितः --  
+"आत्म-लाभ-सुखं यावत् तावद् ध्यानम् उदाहृतम्" इत्याद्य्-उक्तं  
+फल-पर्यन्तत्वं चोक्तम्।  
+अथ चतुर्धा योगी प्रतिपाद्यत इति  
+चतुर्णां श्लोकानाम् अर्थम् आह -- **अथेति**।  
+सम-दर्शित्व-रूप--योग-विपाकस्य पर्व-क्रमेण तारतम्याच् चतुष्प्रकारत्वम्।  
+अत्र प्रथम-दशोच्यते -- **सर्व-भूत-स्थम्** इति श्लोकेन।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+स्वात्मनः परेषां च भूतानां प्रकृति-वियुक्त-स्वरूपाणां ज्ञानैकाकारतया साम्याद्  
+वैषम्यस्य च प्रकृति-गतत्वाद्  
 
-॥6.29॥ एवं योगाभ्यासविधिः प्रपञ्चितःआत्मलाभसुखं यावत्तावद्ध्यानमुदाहृतम् इत्याद्युक्तं फलपर्यन्तत्वं चोक्तम्। अथ चतुर्धा योगी प्रतिपाद्यत इति चतुर्णां श्लोकानामर्थमाह अथेति। समदर्शित्वरूपयोगविपाकस्य पर्वक्रमेण तारतम्याच्चतुष्प्रकारत्वम्। अत्र प्रथमदशोच्यते सर्वभूतस्थम् इति श्लोकेन। समदर्शनत्वोपपत्तये स्वरूपतः साम्यं प्रकारवैषम्यस्य चौपाधिकत्वं दर्शयतिस्वात्मन इत्यादिनागतत्वादित्यन्तेन। भूतशब्दोऽत्राचिद्विशिष्टचेतनवाचकोऽपिसत्यं भूतहितं प्रोक्तम् इत्यादिष्विव चेतनांशपरः। योगयुक्तात्मा योगविनियुक्तमनाः यद्वा योगसमधिगतात्मस्वरूप इत्यर्थः। योगयुक्तात्मत्वं समदर्शनत्वे हेतुः। समदर्शनत्वस्यैव प्रतियोगिविशेषनिर्देशेन प्रपञ्चनंसर्वभूतस्थमित्यादि। आत्मशब्दस्यात्रात्मसामान्यविषयत्वपरमात्मविषयत्वव्यावर्तनेन स्वपर्यायत्वद्योतेनायस्वात्मशब्दः। नन्वन्योन्याधाराधेयभावः कथमुपपद्यते कथं चाणोः स्वात्मनः सर्वभूतस्थत्वं विप्रकीर्णदेशावस्थितानां च सर्वभूतानां कथमेकदेशस्थिते स्वात्मनि स्थितिः अतोऽयमात्मशब्दः परमात्मविषयः स्यादिति तत्राह सर्वभूतसमानाकारमिति। नन्वसौ स्वात्ममात्रानुसन्धानरूपे योगे प्रवृत्तः कथं स्वगतसाम्यप्रतियोगितया स्वप्रतियोगिकसाम्याश्रयतया च स्वव्यतिरिक्तात्मवर्गमीक्षेत इत्यत्राह एकस्मिन्निति। एकजातीयेषु पदार्थेष्वेकव्यक्तिदर्शनेनैव स्थालीपुलाकन्यायात्तज्जातीयं सर्वमपि तथात्वेनानुसंहितं हि भवतीति भावः। सर्वभूतस्थम् इत्यादेः साम्यमेव विवक्षितमिति दशयितुमेतद्ग्रन्थैकदेशं पूर्वोत्तरप्रकरणग्रन्थं चोदाहरति सर्वत्रेति। अयमभिप्रायः सर्वत्र समदर्शनः इति सर्वेषामात्मनां परस्परसाम्यदर्शनमुच्यते तदेवसर्वभूतस्थम् इति प्रपञ्च्यते। अत एव च बाह्यभूतेष्वात्मतत्त्वस्य तस्मिंश्च तेषां स्थितिदर्शनमिहासङ्गतम्। न चेदं परमात्मयोगप्रकरणं येन तथाविधपरमात्मानुसन्धानमुपदिश्येत। न च जीवात्मयोगोपयुक्तं परमात्मध्यानमिदमुच्यते समाधिदशाभेदविषयत्वात्। न च जीवानां परमात्मनश्च साम्यमिहोच्यते तस्यापियो माम्
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-6.29 (i) On account of the similarity between one self and other selves when They are separated from Prakrti (i.e., the body), all selves are by Themselves only of the nature of knowledge. Inealities pertain only to Prakrti or the bodies they are embodied in. One whose mind is fixed in Yoga has the experience of the sameness of the nature of all the selves as centres of intelligence, the perceived difference being caused only by the body. When separated from the body all are alike because of their being forms of centres of intelligence. An enlightened Yogin therefore sees himself as abiding in all beings and all beings abiding in his self in the sense that he sees the similarity of the selves in himself and in every being. When one self is visualised, all selves become visulaised, because of the similarity of all selves. This is supported by the statements: 'He sees sameness everywhere' (6.29). The same is again referred to in, 'This Yoga of eality which has been declared by you'
+On account of the similarity between one self and other selves when They are separated from Prakrti (i.e., the body), all selves are by Themselves only of the nature of knowledge. Inealities pertain only to Prakrti or the bodies they are embodied in.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सम-दर्शनत्वोपपत्तये स्वरूपतः साम्यं  
+प्रकार-वैषम्यस्य चौपाधिकत्वं दर्शयति --  
+**स्वात्मन** इत्यादिना **गतत्वाद्** इत्य् अन्तेन।  
+भूत-शब्दो ऽत्राचिद्-विशिष्ट-चेतन-वाचको ऽपि  
+"सत्यं भूत-हितं प्रोक्तम्" इत्यादिष्व् इव चेतनांश-परः।
+</details>
+</details>
+
+**योग-युक्तात्मा** प्रकृति-वियुक्तेष्व् आत्मसु **सर्वत्र** ज्ञानैकाकारतया **सम-दर्शनः**  
+**सर्व-भूत-स्थं स्वात्मानं सर्व-भूतानि च स्वात्मनीक्षते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+One whose mind is fixed in Yoga has the experience of the sameness of the nature of all the selves as centres of intelligence, the perceived difference being caused only by the body. When separated from the body all are alike because of their being forms of centres of intelligence. An enlightened Yogin therefore sees himself as abiding in all beings and all beings abiding in his self
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**योग-युक्तात्मा** -- योग-विनियुक्त-मनाः,  
+यद् वा योग-समधिगतात्म-स्वरूप इत्य् अर्थः।  
+योग-युक्तात्मत्वं सम-दर्शनत्वे हेतुः।  
+सम-दर्शनत्वस्यैव प्रतियोगि-विशेष-निर्देशेन प्रपञ्चनं -- **सर्व-भूत-स्थम्** इत्यादि।  
+आत्म-शब्दस्यात्रात्म-सामान्य-विषयत्व--परमात्म-विषयत्व-व्यावर्तनेन  
+स्व-पर्यायत्व-द्योतनाय **स्वात्म**-शब्दः।
+</details>
+</details>
+
+सर्व-भूत-समानाकारं स्वात्मानं स्वात्म-समानाकाराणि च सर्व-भूतानि पश्यतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+in the sense that he sees the similarity of the selves in himself and in every being.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+नन्व् अन्योन्याधाराधेय-भावः कथम् उपपद्यते?  
+कथं चाणोः स्वात्मनः सर्व-भूत-स्थत्वं,  
+विप्रकीर्ण-देशावस्थितानां च सर्व-भूतानां कथम् एक-देश-स्थिते स्वात्मनि स्थितिः?  
+अतो ऽयम् आत्म-शब्दः परमात्म-विषयः स्याद् इति तत्राह -- **सर्व-भूत-समानाकारम्** इति।
+</details>
+</details>
+
+एकस्मिन्न् आत्मनि दृष्टे सर्वस्यात्म-वस्तुनस् तत्-साम्यात् सर्वम् आत्म-वस्तु दृष्टं भवतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+When one self is visualised, all selves become visulaised, because of the similarity of all selves.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+नन्व् असौ स्वात्म-मात्रानुसन्धान-रूपे योगे प्रवृत्तः  
+कथं स्व-गत-साम्य-प्रतियोगितया स्व-प्रतियोगिक-साम्याश्रयतया च  
+स्व-व्यतिरिक्तात्म-वर्गम् ईक्षेत इत्य् अत्राह -- **एकस्मिन्न्** इति।  
+एक-जातीयेषु पदार्थेष्व् एक-व्यक्ति-दर्शनेनैव  
+स्थाली-पुलाक-न्यायात् तज्-जातीयं सर्वम् अपि तथात्वेनानुसंहितं हि भवतीति भावः।
+</details>
+</details>
+
+"सर्वत्र सम-दर्शनः" इति वचनात्,
+
+> यो ऽयं योगस् त्वया प्रोक्तः साम्येन (गीता 6।33)
+
+इत्य् अनुभाषणाच् च,  
+"निर्दोषं हि समं ब्रह्म" (गीता 5।19) इति वचनाच् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+This is supported by the statements: 'He sees sameness everywhere' (6.29). The same is again referred to in, 'This Yoga of eality which has been declared by you'
 (6.33), and the statement 'The Brahman when uncontaminated is the same everywhere' (5.19).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सर्व-भूत-स्थम्** इत्यादेः साम्यम् एव विवक्षितम् इति दर्शयितुम्  
+एतद्-ग्रन्थैक-देशं पूर्वोत्तर-प्रकरण-ग्रन्थं चोदाहरति -- **सर्वत्रेति**।  
+अयम् अभिप्रायः -- "सर्वत्र सम-दर्शनः" इति सर्वेषाम् आत्मनां परस्पर-साम्य-दर्शनम् उच्यते,  
+तद् एव **सर्व-भूत-स्थम्** इति प्रपञ्च्यते।  
+अत एव च बाह्य-भूतेष्व् आत्म-तत्त्वस्य तस्मिंश् च तेषां स्थिति-दर्शनम् इहासङ्गतम्।  
+न चेदं परमात्म-योग-प्रकरणं, येन तथा-विध-परमात्मानुसन्धानम् उपदिश्येत।  
+न च जीवात्म-योगोपयुक्तं परमात्म-ध्यानम् इदम् उच्यते, समाधि-दशा-भेद-विषयत्वात्।  
+न च जीवानां परमात्मनश् च साम्यम् इहोच्यते,  
+तस्यापि "यो माम्" (6।30–31) इति विशेष-निर्देशायुक्ते श्लोक-द्वये प्रतिपादयितुम् उचितत्वात्।  
+अस्य परमात्म-विषयत्वे "यो माम्" इति श्लोक-द्वयेन मात्रया पौनरुक्त्यं च स्यात्।  
+"यो ऽयं योगः" (6।33) इत्य् एतद्-अनुवादे च साम्य-मात्रम् एवोच्यते, न तु परस्पराधाराधेय-भावः।  
+प्राग् अपि "विद्या-विनय..." (5।18) इत्यादौ साम्य-मात्रम् एवोक्तम्।  
+अतो ऽत्र जीवानां परस्पर-साम्यम् एव विवक्षितम् इति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'The meditation-absorbed equal-seer everywhere, perceives ātma abiding in all beings and all beings abiding in ātma.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P40]] Sloka 29
+
+अथ  
+अथ योगविपाकदशा  
+योगविपाकदशा  
+योगविपाकदशा चतुष्प्रकारा  
+चतुष्प्रकारा  
+चतुष्प्रकारा उच्यते  
+उच्यते  
+उच्यते –  
+
+Now the four stages in which meditation attains fruition is going to be told. Bhashyakarar gives unique explanation doing excellent
+
+Bhashyakarar gives unique explanation doing excellent समन्वय  
+समन्वय  
+समन्वय with the  
+
+with the
+
+with the शास्त्रार्थ  
+शास्त्रार्थ  
+शास्त्रार्थs as found in all  
+
+s as found in all
+
+प्रमाण  
+प्रमाणs. Known for his synthetic approach,  
+
+s. Known for his synthetic approach, s. Known for his synthetic approach, this interpretation of Bhashyakarar is a great this interpretation of Bhashyakarar is a great contribution to understanding the Bhagavad Gita.
+
+Here Bhashyakarar establishes four modes of attainment of the Vision of the Individual Self.
+
+जीवात्मसाक्षात्कार  
+जीवात्मसाक्षात्कार which is a necessary pre  
+
+which is a necessary pre which is a necessary pre-requisite to requisite to
+
+requisite to परमात्मसा  
+परमात्मसा  
+परमात्मसाक्षात्कार  
+क्षात्कार  
+क्षात्कार is very different from the  
+
+is very different from the vision of the Lord. The Individual Self does not have a form which can be seen just like the Supreme Self who has a divine auspicious form
+
+Supreme Self who has a divine auspicious form – दिव्य  
+मङ्गलविग्रह  
+दिव्य  
+मङ्गलविग्रह. So the vision of the Self is of  
+
+. So the vision of the Self is of the nature of
+
+the nature of समदर्शन  
+समदर्शन  
+समदर्शन or  
+
+or
+
+or साम्य  
+साम्य  
+साम्ययोग  
+योग  
+योग which is explained in great detail in the first six chapters. It is  
+
+which is explained in great detail in the first six chapters. It is said as
+
+said as ब्रह्मसंस्पर्शम्ब्र  
+ह्मसंस्पर्शम्ब्र  
+ह्मसंस्पर्शम् which is  
+
+which is
+
+which is आत्मानुभव  
+आत्मानुभव  
+आत्मानुभव and that has to be attained through  
+
+and that has to be attained through
+
+and that has to be attained through ध्यान  
+ध्यान  
+ध्यान or meditation with  
+
+or meditation with pure mind. The mind becomes pure when he meditates on the divine form of the pure mind. The mind becomes pure when he meditates on the divine form of the Lord and with Lord and with
+
+प्राणायाम  
+प्राणायाम, , , , आसन  
+आसन  
+आसन, , , , प्रत्याहार  
+प्रत्याहार  
+प्रत्याहार etc he does  
+
+etc he does
+
+etc he does आत्मचिन्तन  
+आत्मचिन्तन  
+आत्मचिन्तन and gets  
+
+and gets
+
+and gets सुखेन  
+सुखेन  
+सुखेन ब्रह्मसंस्पर्शम्ब्र  
+ह्मसंस्पर्शम्ब्र  
+ह्मसंस्पर्शम् – without effort gains the  
+
+without effort gains the experience of the Self.
+
+The final state of that vision is attained in four successive modes as taught here by Lord Krishna. The first Krishna. The first stage is when the Self realizes similarity in the essential nature with all stage is when the Self realizes similarity in the essential nature with all Individual Selves
+
+Individual Selves – आत्म  
+आत्म  
+आत्म-आत्म  
+आत्म  
+आत्म साम्य  
+साम्य  
+साम्य as the nature of all individual selves is pure consciousness all  
+
+as the nature of all individual selves is pure consciousness all are
+
+are ज्ञानस्वरूप  
+ज्ञानस्वरूप  
+ज्ञानस्वरूपs. The next stage is when the meditator realizes that the natur  
+
+s. The next stage is when the meditator realizes that the natur s. The next stage is when the meditator realizes that the nature of Individual Selves e of Individual Selves devoid of the defects of the nature of virtues and sins (
+
+devoid of the defects of the nature of virtues and sins (पुण्य  
+पुण्य  
+पुण्य-पाप  
+पाप  
+पाप रूप  
+रूप  
+रूप दोष  
+दोष  
+दोष), is similar to even that of  
+
+), is similar to even that of the Supreme Self in the aspect of being consciousness
+
+the Supreme Self in the aspect of being consciousness – आत्म  
+आत्म  
+आत्म-परमात्मसाम्य  
+परमात्मसाम्य  
+परमात्मसाम्य. The next stage is  
+
+. The next stage is when the Self realizes that All Selv when the Self realizes that All Selves being modes of Supreme Self ( es being modes of Supreme Self (
+
+es being modes of Supreme Self (परमात्मप्रकार  
+परमात्मप्रकार  
+परमात्मप्रकारs), they are  
+
+s), they are similar in that they are all one with Supreme as HIS mode. Paramatman being the
+
+similar in that they are all one with Supreme as HIS mode. Paramatman being the अन्तर्यामि  
+अन्तर्यामि  
+अन्तर्यामि in  
+
+in Page 40 of 78 [[P41]] all, all are HIS prakara and in that aspect all are equal. The fourth stage is when the Self realises th realises that the joy and sorrows are not connected to the nature of the Selves in the state of at the joy and sorrows are not connected to the nature of the Selves in the state of being dissociated with matter known as
+
+being dissociated with matter known as असम्बन्धसाम्य  
+असम्बन्धसाम्य  
+असम्बन्धसाम्य or analogy of non  
+
+or analogy of non or analogy of non-relation. When a relation. When a meditator on the nature of the Individual Self realizes this state he is said to ha meditator on the nature of the Individual Self realizes this state he is said to have attained the ve attained the vision of the Self or
+
+vision of the Self or आत्मसाक्षात्कार  
+आत्मसाक्षात्कार  
+आत्मसाक्षात्कार. This realization is not in mere words but in practice. Having  
+
+. This realization is not in mere words but in practice. Having known these truths from the Shastras through a preceptor and then doing continuous, conscious, concentrated ‘chintana’ or contemplation on conscious, concentrated ‘chintana’ or contemplation on these truths, one starts to realize the these truths, one starts to realize the same all the time. Then realizing the nature of the Self as subservient to the Supreme etc., he proceeds further to attain the vision of the Lord with utmost devotion. These aspects of self realization are explained realization are explained in detail in the next four slokas. Swamy Deshika summarises these in detail in the next four slokas. Swamy Deshika summarises these stages in four words thus stages in four words thus – Jnaanaikaakaaratayaa, nirdoshatayaa, brahma Jnaanaikaakaaratayaa, nirdoshatayaa, brahma Jnaanaikaakaaratayaa, nirdoshatayaa, brahma-tadguna tadguna tadgunasambandhena itara sambandhena itara-asambandhena. We can now take up the slokas and bhashya for study for asambandhena. We can now take up the slokas and bhashya for study for the same.
+
+सर्वभूतस्थमात्मानं  
+सर्वभूतस्थमात्मानं सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि चात्मनि  
+चात्मनि  
+चात्मनि ।  
+ईक्षते  
+ईक्षते योगयुक्तात्मा  
+योगयुक्तात्मा  
+योगयुक्तात्मा सर्वत्र  
+सर्वत्र  
+सर्वत्र समदर्शनः  
+समदर्शनः  
+समदर्शनः ।।।।।।।। 29 ॥  
+29 ॥  
+योगयुक्तात्मा One for whom meditation has matured sees आत्मानं सर्वभूतस्थं his own Self as similar to  
+selves in all sentients सर्वभूतानि all sentients च आत्मनि as though existing in Self सर्वत्र समदर्शन: ईक्षते  
+
+and so sees all sentients as equal being of the form consciousness. A yogi for whom yoga has attained fruition sees hisown self as existing in all and all selves as present in him and so sees all sentients as similar or equal being of the nature of
+
+consciousness. स्  
+वात्मनःस्  
+वात्मनः परेषां  
+परेषां  
+परेषां च भूतानां  
+भूतानां  
+भूतानां प्रकृतिवियुक्तस्वरूपाणां  
+प्रकृतिवियुक्तस्वरूपाणां  
+प्रकृतिवियुक्तस्वरूपाणां ज्ञानैकाकारतया  
+ज्ञानैकाकारतया  
+ज्ञानैकाकारतया साम्याद्  
+साम्याद्  
+साम्याद् – The essential nature of his own  
+
+The essential nature of his own Self and other selves when dissociated from matter is of the same form of consciousness and so h so has similarity, as similarity,
+
+वैषम्यस्य  
+वैषम्यस्य चप्रकृतिगतत्वाद्  
+चप्रकृतिगतत्वाद्  
+चप्रकृतिगतत्वाद् - the differences are due to matter or prakruti  
+
+the differences are due to matter or prakruti Page 41 of 78
+
+[[P42]] योगयुक्तात्मा  
+योगयुक्तात्मा प्रकृतिवियुक्तेषु  
+प्रकृतिवियुक्तेषु  
+प्रकृतिवियुक्तेषु आत्मसु  
+आत्मसु  
+आत्मसु सर्वत्र  
+सर्वत्र  
+सर्वत्र ज्ञानैकाकारतया  
+ज्ञानैकाकारतया  
+ज्ञानैकाकारतया समदर्शनः  
+समदर्शनः  
+समदर्शनः – so one who has acquired the  
+
+so one who has acquired the knowledge of the essential nature of the Self through meditation knowledge of the essential nature of the Self through meditation sees all sentients as similar in sees all sentients as similar in the aspect of their nature being of the form of consciousness alone
+
+सर्वभूतस्थं  
+सर्वभूतस्थं स्वात्मानंस्  
+वात्मानंस्  
+वात्मानं सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि च स्वात्मनिस्  
+वात्मनिस्  
+वात्मनि ईक्षते  
+ईक्षते  
+ईक्षते - सर्वभूतसमानाकारं  
+सर्वभूतसमानाकारं  
+सर्वभूतसमानाकारं स्वात्मानंस्  
+वात्मानंस्  
+वात्मानं स्वात्मसमानाकाराणिस्  
+वात्मसमानाकाराणिस्  
+वात्मसमानाकाराणि च सर्वभूतानि  
+सर्वभूतानि  
+पश्यति  
+पश्यति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – He sees his Self in a  
+
+He sees his Self in a He sees his Self in all sentients and sees all sentients in himself ll sentients and sees all sentients in himself ll sentients and sees all sentients in himself – meaning, he meaning, he sees his Self as being of the same nature of consciousness as those in all embodied souls and also the selves in all sentients as being of the same nature of consciousness as his own Self.
+
+एकस्मि  
+एकस्मिन्न्न्न् आत्मनि  
+आत्मनि  
+आत्मनि दृष्टेदृष्टेदृष्टेदृष्टे सर्वस्य  
+सर्वस्य  
+सर्वस्य आत्मवस्तुनः  
+आत्मवस्तुनः  
+आत्मवस्तुनः तत्साम्यात्  
+तत्साम्यात्  
+तत्साम्यात् सर्वम्  
+सर्वम्  
+सर्वम् आत्मवस्तु  
+आत्मवस्तु  
+आत्मवस्तु दृष्टंदृष्टंदृष्टंदृष्टं भवति  
+भवति  
+भवति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – That means when the  
+
+That means when the nature of one Self is known, the nature of all Selves would be known due to the fact all being similar in nature.
+
+‘सर्वत्र  
+सर्वत्र  
+सर्वत्र समदर्शनः  
+समदर्शनः  
+समदर्शनः’ (  
+
+’ (
+
+’ (याज्ञ  
+याज्ञ  
+याज्ञ) ) ) ) इति  
+इति  
+इति वच  
+वच  
+वचनात्  
+नात्  
+नात् 'योऽयं  
+योऽयं  
+योऽयं योगस्त्वया  
+योगस्त्वया  
+योगस्त्वया प्रोक्तः  
+प्रोक्तः  
+प्रोक्तः साम्येन  
+साम्येन  
+साम्येन' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 6।33)  
+
+33)
+
+33) इत्यनुभाषणाच्च  
+इत्यनुभाषणाच्च  
+इत्यनुभाषणाच्च 'निर्दोषं  
+निर्दोषं  
+निर्दोषं हि  
+हि  
+हि समं  
+समं  
+समं ब्र  
+ह्मब्र  
+ह्म' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 5।19)  
+
+19)
+
+19) इति  
+इति  
+इति वचनाच्च  
+वचनाच्च  
+वचनाच्च – This is true as it is told in Yoga Yajnyavalkyasmruti as ‘he sees  
+
+This is true as it is told in Yoga Yajnyavalkyasmruti as ‘he sees similarity in all’ and also retold in the 33 rd sloka as ‘Hey Madhusudan sloka as ‘Hey Madhusudan sloka as ‘Hey Madhusudana, the slayer of Madhu, this a, the slayer of Madhu, this Yoga which you told based on similarity’ and also as told ‘The individual selves are equal when freed from the defect of association with matter’ (5 freed from the defect of association with matter’ (5-19).
+
+19).
+
+The process of practicing Yoga was taught. It was also told that one has to meditate on the Self
+
+till the bliss of the vision of the Self is attained as per ‘आत्मलाभसुखं यावत् तावत् ध्यानमुदाहृतम्’. Now  
+the four modes of the state of perfection of समदर्शित्वयोग or the Yoga which gives the knowledge  
+
+of perceiving all selves as equal in their essential nature. The essential nature of individual selves is similar while the differences or inequalities in their
+
+modes are due to the limiting adjunct or उपाधि. स्  
+वात्मनः परेषां च भूतानां प्रकृतिवियुक्तस्वरूपाणां ज्ञानैकाकारतया साम्याद् वैषम्यस्य चप्रकृतिगतत्वाद् – The word  
+सर्वभूतस्थम् here though indicates the sentient qualified by अचित्, it is about the चेतनांश – the Self  
+
+who is a sentient.
+
+योगयुक्तात्मा प्रकृतिवियुक्तेषु आत्मसु सर्वत्र ज्ञानैकाकारतया समदर्शनः – One who has realized the nature of  
+the Self in योगसमाधि is योगयुक्तात्मा and this leads to समदर्शित्व.  
+
+Page 42 of 78
+
+[[P43]] सर्वभूतस्थं स्वात्मानं सर्वभूतानि च स्वात्मनि ईक्षते - सर्वभूतसमानाकारं स्वात्मानं स्वात्मसमानाकाराणि च सर्वभूतानि  
+पश्यति इत्यर्थः - The word आत्म in सर्वभूतस्थम् आत्मानम् does not talk of mere Self or Supreme Self.  
+This is addressing one’s own Self. This is indicated in Bhashya as स्वात्मानम् and स्वात्मनि. A  
+doubt may arise here – how is the relation of आधाराधेय – supporter and supported – applicable to  
+
+the Individual Self? The Self being atomic how can he be existing in all sentients? And, how can several sentients present in different places be present in the Self who is just located in one
+
+particular place? So should not the word आत्मा be taken to mean Paramatman? This is  
+answered in Bhashya as सर्वभूतसमानाकारम्.  
+एकस्मिन् आत्मनि दृष्टे सर्वस्य आत्मवस्तुनः तत्साम्यात् सर्वम् आत्मवस्तु दृष्टं भवति इत्यर्थः – Another doubt can be  
+
+– how can one who is just engaged in the contemplation of one’s own Self realize the similarity
+
+with all other Selves? That is answered here as एकस्मिन् आत्मनिइ दृष्टे – it is like the स्थालीपुलाकन्याय  
+
+– When there are innumerable members belonging to the same class, if one is known, all will be known just as if one grain of rice is checked to see if it is cooked, one can know that all are cooked.
+
+‘सर्वत्र समदर्शनः’ (याज्ञ) इति वचनात् 'योऽयं योगस्त्वया प्रोक्तः साम्येन' (गीता 6।33) इत्यनुभाषणाच्च 'निर्दोषं हि समं ब्र  
+ह्म' (गीता 5।19) इति वचनाच्च – To show that the words सर्वभूतस्थम् etc are meaning साम्य or similarity  
+
+only, several references from this same text are given both from previous sections and later sections.
+
+सर्वत्र समदर्शन: - This indicates perception of mutual similarity – परस्पर साम्यदर्शन. Because this is  
+जीवात्मयोगप्रकरण – meditation of the Individual Self, contemplation on the Supreme that is  
+परमात्मानुसन्धान is not taught here. Even meditating on Paramatman which is needed for  
+जीवात्मयोग is not told here because this is about the differences in the states of समाधि. Meditating  
+on the divine auspicious form of Lord was told as उपकरण or an accessory. Here what is taught is  
+the state of समाधि. Even in the sloka विद्याविनयसंपन्ने only साम्य or similarity was told. Hence there  
+is no scope for ऐक्य as it is clearly told as समदर्शन: and so mutual similarity of Individual Selves  
+
+only is intended here.
+
+Page 43 of 78
 </details>
 </details>
 
@@ -55,6 +554,17 @@ title = "29 सर्वभूतस्थमात्मानं"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/29_sarvabhUtasthamAt.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥6.29॥ **सर्व-भूतस्थं** सर्वेषु भूतेषु स्थितं स्वम् **आत्मानं  
+सर्व-भूतानि च आत्मनि** ब्रह्मादीनि स्तम्ब-पर्यन्तानि च सर्व-भूतानि आत्मनि एकतां गतानि **ईक्षते** पश्यति **  
+योग-युक्तात्मा** समाहितान्तःकरणः **सर्वत्र सम-दर्शनः** सर्वेषु  
+ब्रह्मादि-स्थावरान्तेषु विषमेषु सर्व-भूतेषु समं निर्विशेषं ब्रह्मात्मैकत्व-विषयं दर्शनं ज्ञानं  
+यस्य स सर्वत्र सम-दर्शनः॥  
+एतस्य आत्मैकत्व-दर्शनस्य फलम् उच्यते
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥6.29॥ **सर्वभूतस्थं** सर्वेषु भूतेषु स्थितं स्वम् **आत्मानं सर्वभूतानि च आत्मनि** ब्रह्मादीनि स्तम्बपर्यन्तानि च सर्वभूतानि आत्मनि एकतां गतानि **ईक्षते** पश्यति **योगयुक्तात्मा** समाहितान्तःकरणः **सर्वत्र समदर्शनः** सर्वेषु ब्रह्मादिस्थावरान्तेषु विषमेषु सर्वभूतेषु समं निर्विशेषं ब्रह्मात्मैकत्वविषयं दर्शनं ज्ञानं यस्य स सर्वत्र समदर्शनः॥ एतस्य आत्मैकत्वदर्शनस्य फलम् उच्यते
@@ -86,282 +596,488 @@ The fruit of this realization of the unity of the Self is being stated:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.29॥ योगमनुतिष्ठतो ब्रह्मभूतस्य
-सर्वानर्थनिवृत्तिनिरतिशयसुखप्राप्तिलक्षणो द्विविधो मोक्षो हेतुना केन
-स्यादिति शङ्कमानं प्रत्याह **इदानीमिति।** स्वमात्मानमीक्षत इति संबन्धः।
-सर्वभूतान्यपि तद्विशेषणत्वेन पश्यति चेन्न शुद्धवस्तुज्ञानमिति
-नाविद्यानिवृत्तिरित्याशङ्क्याह **सर्वभूतानीति।** उक्ते दर्शने
-चित्तसमाधानमुपायं दर्शयति **योगेति।** विषमेषूपाधिषु तदनुरोधाद्विषममेव
-दर्शनं तदुपदर्शितदर्शनप्रतिबन्धकं प्रत्युदस्यति **सर्वत्रेति।**
+॥6.29॥ योगम् अनुतिष्ठतो ब्रह्म-भूतस्य
+सर्वानर्थ-निवृत्ति-निरतिशय-सुख-प्राप्ति-लक्षणो द्विविधो मोक्षो हेतुना केन
+स्याद् इति शङ्कमानं प्रत्याह **इदानीम् इति।** स्वमात्मानमीक्षत इति संबन्धः।
+सर्व-भूतान्य् अपि तद् विशेषणत्वेन पश्यति चेन्न शुद्धवस्तु-ज्ञानम् इति
+नाविद्या-निवृत्तिर् इत्य् आशङ्क्याह **सर्व-भूतानीति।** उक्ते दर्शने
+चित्त-समाधानम् उपायं दर्शयति **योगेति।** विषमेषूपाधिषु तद् अनुरोधाद् विषमम् एव
+दर्शनं तद् उपदर्शित-दर्शन-प्रतिबन्धकं प्रत्युदस्यति **सर्वत्रेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥6.29॥ द्विविधस्यापि योगस्य फलमाह **सर्वेति।**सोपाधिर्निरुपाधिश्च
-द्वेधा ब्रह्मविदुच्यते। सोपाधिकः स्यात्सर्वात्मा निरुपाख्योऽनुपाधिकः।
-इति वार्तिकोक्तरीत्या संप्रज्ञाते आत्मनः सार्वात्म्यमनुभवन्योगी सर्वेषु
-भूतेषूपादानतया स्थितमात्मानमीक्षते पश्यति। तथा असंप्रज्ञाते सर्वाणि
-भूतानि ब्रह्मादिस्तम्बपर्यन्तान्यात्मन्येकतां गतानि
-रज्ज्वामिवाध्यस्तसर्पदण्डधारादीनि तद्वत्पश्यति। योगयुक्तात्मा योगेन
-समाहितचित्तः। अस्यैव व्युत्थानावस्थामाह **सर्वत्रेति।** सर्वेषु
-ब्रह्मादिस्थावरान्तेषु विषमेषु भूतेषु समं निर्विशेषं
-ब्रह्मात्मैकत्वविषयं दर्शनं यस्य स सर्वत्र समदर्शनः। तथा च श्रुतयःयस्तु
-सर्वाणि भूतान्यात्मन्येवानुपश्यति। सर्वभूतेषु चात्मानं ततो न
-विजुगुप्सते। सर्वस्यात्मा भवति। ब्रह्म दाशा ब्रह्म दासा ब्रह्मेमे कितवा
-उत। इदं सर्वं यदयमात्मा इत्यादय एतमर्थं प्रतिपादयन्ति। यत्तु यो
-योगयुक्तात्मा यो वा सर्वत्र समदर्शनः स आत्मानमीक्षत इति
-योगिसमदर्शिनावात्मेक्षणाधिकारिणावुक्तौ। यथाहि चित्तवृत्तिनिरोधः
-साक्षिसाक्षात्कारहेतुस्तथा जडविवेकेन सर्वानुस्यूतचैतन्यपृथक्करणमपि
-नावश्यं योग एवापेक्षित इति। तन्न। समाहितो भूत्वात्मन्येवात्मानं
-पश्यतिततस्तु तं पश्यति निष्कलं ध्यायमानः इत्यादिश्रुतिभिः
-समाधिध्यानापरपर्याययोगस्यैवात्मदर्शनहेतुत्वप्रतिपादनात्। तत्कारणं
-साङ्ख्ययोगाभिपन्नं विद्यामेतां योगविधिं च कृत्स्नम् इति लिङ्गाच्च
-ज्ञानयोगयोः समुच्चयावगमात्। न च श्रौतं
-यौक्तिकविवेकमात्राज्जडाजडयोर्देहात्मनोः पृथक्करणं संभवति। सोपाधिकस्य
-भ्रमस्योपाधिनिवृत्तिमन्तरेण निवृत्त्यसंभवात्। आदर्शाद्यनिवृत्तावपि
-प्रतिबिम्बादिभ्रमनिवृत्त्यापतेः। अतएवाधिष्ठानज्ञानदार्ढ्ये सति तत्र
-कल्पितस्य चित्तस्य तद्दृश्यस्य चादर्शनमनायासेनैवोपपद्यत इति निरस्तम्।
-योगं विनाधिष्ठानज्ञानस्यैवासंभवात्। यदाह दक्षःस्वसंवेद्यं हि
-तद्ब्रह्मकुमारी स्त्रीसुखं यथा। अयोगी नैव जानाति जात्यन्धो हि यथा घटम्।
-इति। यत्तूक्तं भगवत्पूज्यपादैःब्रह्मविदः कुत्रापि योगापेक्षां न
-व्युत्पादयांबभूवुः इति तत्अथातो ब्रह्मजिज्ञासा
-इत्यत्राथशब्दसूचितमुमुक्षुविशेषणीभूतसाधनचतुष्टयान्तर्गतं
-शमाद्युपेयसमाधिमदृष्ट्वोक्तमिति न दोषः। द्वौ क्रमाविति
-वसिष्ठवाक्यतात्पर्यं तु परस्परनिरपेक्षमार्गद्वयोपगमेनान्यः पन्था इति
-श्रुतिबाधापत्त्याप्रतिपत्तिक्रमभेदमात्रपरतया प्रागेव वर्णितमिति दिक्।
-किं च योगप्रकारेण योगानपेक्षमार्गान्तरप्रतिपादनमसंगतम्। न च तत्सूचकोऽत्र
-कश्चिच्छब्दो वर्तते। संभवति वा उक्तयुक्तेरतो यो वा समदर्शन इति
+॥6.29॥ द्वि-विधस्यापि योगस्य फलम् आह **सर्वेति।**सोपाधिर् निरुपाधिश् च
+द्वेधा ब्रह्म-विदुच्यते।  
+सोपाधिकः स्यात् सर्वात्मा निरुपाख्यो ऽनुपाधिकः।
+इति वार्तिकोक्त-रीत्या संप्रज्ञाते आत्मनः सार्वात्म्यमनुभवन्योगी सर्वेषु
+भूतेषूपादानतया स्थितम् आत्मानम् ईक्षते पश्यति।  
+तथा असंप्रज्ञाते सर्वाणि
+भूतानि ब्रह्मादि-स्तम्ब-पर्यन्तान्य् आत्मन्येकतां गतानि
+रज्ज्वामिवाध्यस्त-सर्प-दण्ड-धारादीनि तद्वत् पश्यति।  
+योग-युक्तात्मा योगेन
+समाहित-चित्तः।  
+अस्यैव व्युत्थानावस्थाम् आह **सर्वत्रेति।** सर्वेषु
+ब्रह्मादि-स्थावरान्तेषु विषमेषु भूतेषु समं निर्विशेषं
+ब्रह्मात्मैकत्व-विषयं दर्शनं यस्य स सर्वत्र सम-दर्शनः।  
+तथा च श्रुतयःयस्तु
+सर्वाणि भूतान्य् आत्मन्येवानुपश्यति।  
+सर्व-भूतेषु चात्मानं ततो न
+विजुगुप्सते।  
+सर्वस्यात्मा भवति।  
+ब्रह्म दाशा ब्रह्म दासा ब्रह्मेमे कितवा
+उत।  
+इदं सर्वं यद् अयम् आत्मा इत्यादय एतमर्थं प्रतिपादयन्ति।  
+यत् तु यो
+योग-युक्तात्मा यो वा सर्वत्र सम-दर्शनः स आत्मानमीक्षत इति
+योगि-सम-दर्शिनावात्मेक्षणाधिकारिणावुक्तौ।  
+यथाहि चित्त-वृत्ति-निरोधः
+साक्षि-साक्षात्-कार-हेतुस् तथा जड-विवेकेन सर्वानुस्यूत-चैतन्य-पृथक्-करणम् अपि
+नावश्यं योग एवापेक्षित इति।  
+तन् न।  
+समाहितो भूत्वात्मन्येवात्मानं
+पश्यति-ततस् तु तं पश्यति निष्कलं ध्यायमानः इत्यादि-श्रुतिभिः
+समाधिध्यानापर-पर्याय-योगस्यैवात्म-दर्शन-हेतुत्व-प्रतिपादनात्।  
+तत्-कारणं
+साङ्ख्य-योगाभिपन्नं विद्यामेतां योगविधिं च कृत्स्नम् इति लिङ्गाच् च
+ज्ञान-योगयोः समुच्चयावगमात्।  
+न च श्रौतं
+यौक्तिक-विवेक-मात्राज्जडाजडयोर् देहात्मनोः पृथक्-करणं संभवति।  
+सोपाधिकस्य
+भ्रमस्योपाधि-निवृत्तिम् अन्तरेण निवृत्त्य-संभवात्।  
+आदर्शाद्य् अनिवृत्ताव् अपि
+प्रतिबिम्बादि-भ्रम-निवृत्त्यापतेः।  
+अतएवाधिष्ठान-ज्ञान-दार्ढ्ये सति तत्र
+कल्पितस्य चित्तस्य तद् दृश्यस्य चादर्शनमनायासेनैवोपपद्यत इति निरस्तम्।
+योगं विनाधिष्ठान-ज्ञानस्यैवासंभवात्।  
+यद् आह दक्षःस्व-संवेद्यं हि
+तद् ब्रह्म-कुमारी स्त्री-सुखं यथा।  
+अयोगी नैव जानाति जात्यन्धो हि यथा घटम्।
+इति।  
+यत्तूक्तं भगवत्-पूज्य-पादैः-ब्रह्म-विदः कुत्रापि योगापेक्षां न
+व्युत्पादयांब-भूवुः इति तत्अथातो ब्रह्म-जिज्ञासा
+इत्य्-अत्राथ-शब्द-सूचित-मुमुक्षु-विशेषणी-भूत-साधन-चतुष्टयान्तर्गतं
+शमाद्य्-उपेय-समाधिमदृष्ट्वोक्तम् इति न दोषः।  
+द्वौ क्रमाव् इति
+वसिष्ठ-वाक्य-तात्पर्यं तु परस्पर-निरपेक्षमार्ग-द्वयोपगमेनान्यः पन्था इति
+श्रुति-बाधापत्त्या प्रतिपत्ति-क्रम-भेद-मात्र-परतया प्रागेव वर्णितम् इति दिक्।
+किं च योग-प्रकारेण योगान् अपेक्ष-मार्गान्तर-प्रतिपादनम् असंगतम्।  
+न च तत्-सूचको ऽत्र
+कश्चिच् छब्दो वर्तते।  
+संभवति वा उक्त-युक्तेरतो यो वा सम-दर्शन इति
 वापदाध्याहारोऽप्यसंगत इति दिक्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥6.29॥ इदानीं सर्वसंसारविच्छेदकारणं ब्रह्मात्मैकत्वदर्शनं योगस्य यत्फलं
-तद्दर्शयति। सर्वभूतस्थं सर्वेषु ब्रह्मादिस्तम्बपर्यन्तेषु स्वमात्मानं
-सर्वभूतानि चात्मनि एकतां गतानि योगयुक्तात्मा समाहितान्तःकरण ईक्षते
-पश्यति। सर्वेषु ब्रह्मदिस्थावरान्तेषु गुणरुपसंस्कारवस्तुविक्रियारहितं
-समं निर्विशेषब्रह्मात्मैक्यविषयं दर्शनं यस्य स कर्वत्र समदर्शनः।
-एतेनानेन श्लोकेन त्वंपदोपस्थितेर्द्वितीयेन
-तत्पदोपस्थितेस्तृतीयेनाखण्डार्थोपस्थितेर्वर्णनं प्रत्युक्तम्।
-अखण्डार्थसाक्षात्कारं विना तस्याहं न प्रणश्यामि स च मे न
-प्रणश्यतीतिफलानुपपत्तेः। यदपि चित्तवृत्तिनिरोधः साक्षिसाक्षात्कारहेतुः
-तथा जडविवेकेन सर्वानुस्यूतचैन्यपृथक्वरणमपि नावश्यं योग एवापेक्षितः।
-अतएवाह वसिष्ठःद्वौ क्रमौ चित्तनाशाय योगो ज्ञानं च राघव। योगो
-वृत्तिनिरोधो हि ज्ञानं सभ्यगवेक्षणम्॥ असाध्यः कस्यचिद्योगः
-कस्यचित्तत्वाविश्चयः। प्रकारौ द्वौ ततो देवो जगाद परमः शिवः॥ इति। तत्र
-प्रथमोपायं प्रपञ्चपरमार्थवादिनो हैरण्यगर्भादयः प्रेपेदिरे तेषां
+॥6.29॥ इदानीं सर्व-संसार-विच्छेद-कारणं ब्रह्मात्मैकत्व-दर्शनं योगस्य यत्फलं
+तद् दर्शयति।  
+सर्व-भूतस्थं सर्वेषु ब्रह्मादि-स्तम्ब-पर्यन्तेषु स्वम् आत्मानं
+सर्व-भूतानि चात्मनि एकतां गतानि योग-युक्तात्मा समाहितान्तःकरण ईक्षते
+पश्यति।  
+सर्वेषु ब्रह्मदिस्थावरान्तेषु गुणरुपसंस्कारवस्तु-विक्रिया-रहितं
+समं निर्विशेष-ब्रह्मात्मैक्य-विषयं दर्शनं यस्य स कर्वत्र सम-दर्शनः।
+एतेनानेन श्लोकेन त्वं-पदोपस्थितेर् द्वितीयेन
+तत्-पदोपस्थिते स्तृतीयेनाखण्डार्थोपस्थितेर् वर्णनं प्रत्युक्तम्।
+अखण्डार्थ-साक्षात्कारं विना तस्याहं न प्रणश्यामि स च मे न
+प्रणश्यतीति-फलानुपपत्तेः।  
+यद् अपि चित्त-वृत्ति-निरोधः साक्षि-साक्षात्-कार-हेतुः
+तथा जड-विवेकेन सर्वानुस्यूतचैन्यपृथक् वरणम् अपि नावश्यं योग एवापेक्षितः।
+अतए वाह वसिष्ठःद्वौ क्रमौ चित्त-नाशाय योगो ज्ञानं च राघव।  
+योगो
+वृत्ति-निरोधो हि ज्ञानं सभ्यगवेक्षणम्॥  
+असाध्यः कस्यचिद् योगः
+कस्यचित्तत्वाविश्चयः।  
+प्रकारौ द्वौ ततो देवो जगाद परमः शिवः॥  
+इति।  
+तत्र
+प्रथमोपायं प्रपञ्च-परमार्थ-वादिनो हैरण्य-गर्भादयः प्रेपेदिरे तेषां
 परमार्थस्य चित्तस्यादर्शने तिरोधानातिरिक्तोपायासंभवात्।
-श्रीभच्छंकरभगवत्पूज्यपादमतोपजीविनस्त्वैपनिषदाः प्रपञ्चानृतत्वादिनः
-द्वितीयमेवोपायमुपेयुः। तेषां ह्यधिष्ठानज्ञानदार्ढ्ये सति तत्र कल्पितस्य
-बाधितस्य चित्तस्य तद्दृश्यस्य चादर्शनमनायासेनैवोपपद्यते। अतएव
-भगवत्पूज्यपादाः कुत्रापि ब्रह्मविदां योगापेक्षां न व्युत्पदायांबभूवुः।
-अतएव चोपनिषदाः परमहंसाः श्रौते वेदान्तवाक्यविचारे एव गुरुमुपसृत्य
-प्रवर्तन्ते ब्रह्मसाक्षात्काराय नतु योगे विचारणैव चित्तदोषनिराकरणेन
-तस्यान्यथासिद्धत्वादिति तदप्युपेक्ष्यम्। आत्मा वा अरे द्रष्टव्यः
+श्रीभच्छंकर-भगवत्पूज्य-पाद-मतोपजीविनस्त्वैपनिषदाः प्रपञ्चानृतत्वादिनः
+द्वितीयमेवोपायमुपेयुः।  
+तेषां ह्यधिष्ठान-ज्ञान-दार्ढ्ये सति तत्र कल्पितस्य
+बाधितस्य चित्तस्य तद् दृश्यस्य चादर्शनमनायासेनैवोपपद्यते।  
+अतएव
+भगवत्पूज्य-पादाः कुत्रापि ब्रह्म-विदां योगापेक्षां न व्युत्पदायांब-भूवुः।
+अतएव चोपनिषदाः परमहंसाः श्रौते वेदान्त-वाक्य-विचारे एव गुरुम् उपसृत्य
+प्रवर्तन्ते ब्रह्म-साक्षात्-काराय न तु योगे  
+विचारणैव चित्तदोष-निराकरणेन
+तस्यान्यथा-सिद्धत्वाद् इति तद् अप्य् उपेक्ष्यम्।  
+आत्मा वा अरे द्रष्टव्यः
 श्रोतव्यो मन्तव्यो निदिध्यासितव्यः
 इतिश्रुत्याधिकारिविशेषणीभूतसाधनचतुष्टयान्तर्गतशमाद्युपेतसमाहितत्वोत्रभाविब्रह्मजिज्ञासायाम्अथोतो
-ब्रह्मजिज्ञासा िति सूत्रस्थाथशब्देन सूचितत्वाच्च। योगिसिद्य्धुत्तरं
-ब्रह्मदर्शनार्थं श्रुणादेरावश्यकत्वेन तथैव श्रवणादावधिकारसिद्ध्यार्थ
-चित्तशोधककर्मयोगवत्तन्निरोधकध्यानयोगस्याप्यावश्यकत्वेन च
-अथेत्यादेरसंगतत्वात्। यत्रतु श्रणादिकं विनैव तत्त्वसाक्षात्कारो दृश्यते
-यत्र चास्मिञ्चन्मनि ध्यानयोगस्याप्यावश्यकत्वेन च अथेत्यादेरसंगतत्वात्।
-यत्रतु श्रवणादिकं योगाद्यभ्यासश्च कल्प्यः। यदपि अतएवाह वसिष्ठ इत्यादि
-तदपि प्रकृतासंगतमेव साक्षिणि कल्पितं साक्ष्यमृतत्वान्नास्त्येव साक्ष्येव
-तु परमार्थसत्यः केवलो विद्यत िति विचारात्मकस्य सम्यगवेक्षणस्य
-चित्तैकाग्रतां विनानुपपत्तेः साधनचतुष्टसंपन्नस्यैव ब्रह्मविचारेऽधिकार
-इति जिज्ञासासूत्रे निर्णीतत्वात्। वाशिष्ठवचनं तु न साक्षिसाक्षात्कारे
-हेतुद्वयप्रतिपादनपरं किंतु चित्तानाशं चित्तैकाग्र्तोत्तरं
-क्रमद्वयकथनपरम्योगो वृत्तिनिरोधो हि ज्ञानं सम्यववेक्षणम् इत्यनेन
-वृत्तिनिरोधरुपेण समाधिनां चित्तं नाशनीयमथवा
-सम्यग्ज्ञानेनेत्युक्त्त्वात्। एतेनतमेव विदित्वातिमृत्युमेति नान्यः पन्था
-विद्यतेऽयनाय इति श्रुतिविरुद्धमिदं वासिष्ठोक्तमिति शङ्कापि निरस्ता।
-श्रुत्या मोक्षं प्रति साधनान्तरनिषेधोक्तेः जीवोपाधिभूतं चित्तं चेत्यं च
-विषयजातमात्मनि कल्पित्वादनृतमिति विचारात्मकसम्यगवेक्षणेन वृत्तिरिनोधेन
-वा चित्तनाशे विषयतश्चित्ते निवृत्ते सति परात्माभेदज्ञानस्य मोक्षं
-प्रत्यनन्यसाधनस्योत्पत्त्या मोक्ष इत्यविरोधात्। यदि तु योगस्य
-मोक्षासाधनत्वं स्वात्न्त्रयेण वसिष्ठाभिप्रेतं स्यात्तर्हि उपायद्वयकथनपरं
-वसिष्ठवाक्यंश्रीराम उवाचसम्यग्ज्ञानविलासेन वासनाविलायोदये।
-जीवन्मुक्तिपदे ब्रह्मन्नूनं विश्रान्तवानहम्॥ प्राणास्पन्दनिरोधेन
-वासनाविलयोदये। जीवन्मुक्तिपदे ब्रह्मन्वद विश्रम्यते कथम्।
-सुलभत्वाददुःखत्वात्कतरः शोभनोऽनयोः। येनावगतमात्रेण भूयः क्षोभो न बाधते॥
-इति रामचन्द्रप्रश्नानुसरणस्यावश्यकत्वात्। यदप्यतएव भगवत्पूज्यपादाः
-इत्यादि तत्रापि किं तत्त्वज्ञानोत्तरं योगापेक्षां न व्युत्पादयाबभूवुः उत
-ज्ञानसाधनत्वेन। नाद्यः। तथा जडविवेकेनेत्युपक्रमानुनरोधात्। न द्वितीयः।
-तस्मात्किमपि वक्तव्यं यदनन्तरं ब्रह्मजिज्ञासोपदिश्यत इति। उच्यते
-नित्यानित्यवस्तुविवेकः इहामुत्रार्थभोगविरागः शमदमादिसाधनसंपत्
-मुमुक्षुत्वं चेति। तेषु हि सत्सु प्रागपि धर्मजिज्ञासाया ऊर्ध्वं च शक्यते
-ब्रह्म जिज्ञासितुं ज्ञातुं च च विपर्यये इति जिज्ञासासूत्रेशान्तो दान्त
-उपरतस्तितिक्षुः समाहितो भूत्वात्मन्येवात्मानं पश्येत् इति
-श्रुत्युक्तशमादिपञ्चकस्यश्रद्धावित्तो भूत्वा िति
-श्रुत्यन्तरोक्तश्रद्धासहितस्य भाष्यकारैरुक्तत्वात्। नहि योगाभ्यासं विना
-शमादयः सिध्यन्ति। तदुक्तंतत्कारणं साङ्ख्ययोगाभिपन्नं ज्ञात्वा देवं
-मुच्यते सर्वपाशैः इति। तेषां प्रकृतानां कामानां कारणं साङ्ख्ययोगाभ्यां
-विवेकध्यानाभ्यामभिपन्नं प्रत्यक्तया प्राप्तं देवं ज्ञात्वा देवं मुच्यते
-सर्वपाशैः इति। तेषां प्रकृतानां कामानां कारणं साङ्ख्ययोगाभ्यां
-विवेकध्यानाभ्यामभिपन्नं प्रत्क्तया प्राप्तं देवं ज्ञात्वा
-सर्वपाशेरविद्यादिभिर्मुच्यत इत्यर्थः। तथाच श्वेताश्वतरोपनिषदपि
-ध्यानयोगस्य तत्त्वज्ञानकारणतां प्रतिपादयतित्रिरुन्नतं स्थाप्य समं शरीरं
-हृदीन्द्रियाणि मनसा संनिवेश्य। ब्रह्मोडुपेन प्रतरेत विद्वनस्त्रोतांसि
-सर्वाणि भयावहानि। प्राणान्प्रपीड्येहसुयुक्तचेष्टः क्षीणे प्राणे
-नासिकयोच्छ्वसीत। दुष्टाश्वयुक्तमिववाहमेनं विद्वान्मनो
-धारयेताप्रमत्तः॥ नीहारधूमार्कानिलानलानां खद्योतविद्युत्स्फुटिकशशीनाम्।
-एतानि रुपाणि पुरःसराणि ब्रह्मण्यभिव्यक्तिकराणि योगे॥ पृथ्वाप्यतेजोनिलखे
-समुत्थिते पञ्चमात्के योगगुणे प्रवृत्ते। न तस्य रोगो न जरा न मृत्युः
-प्राप्तस्य पञ्चाग्निमयं शरीरम्॥ लधुत्वमारोग्यमलोलुपत्वं वर्णप्रसादं
-स्वरशौष्ठवं च। गन्धः शभो मूत्रपुरीषमल्पं योगप्रवृत्तिंः प्रथमां
-वदन्ति॥ यथैव बिम्बं मृदयोपलिप्तं तेयोमयं भ्राजते तत्सुधान्तम्।
-तदात्मतत्त्वं प्रसमीक्ष्य देही एकः कृतार्थो भवते वीतशोकः॥ यदात्मतत्त्वेन
-तु ब्रह्मतत्त्वं दीपोपमेनेह युक्तः प्रपश्येत्। अर्जे ध्रुवं
-सर्वतत्त्वैर्विशुद्धं ज्ञात्वा देवं मुच्यते सर्वपाशैः॥ एषो हि देवः
-प्रदिशोनु सर्वाः पूर्वो  
+ब्रह्म-जिज्ञासा िति सूत्र-स्थाथशब्देन सूचितत्वाच् च।  
+योगिसिद्य्धुत्तरं
+ब्रह्म-दर्शनार्थं श्रुणादेर् आवश्यकत्वेन तथैव श्रवणादावधिकारसिद्ध्यार्थ
+चित्त-शोधक-कर्मयोगवत् तन्-निरोधक-ध्यान-योगस्याप्यावश्यकत्वेन च
+अथेत्यादेर् असंगतत्वात्।  
+यत्र तु श्रणादिकं विनैव तत्त्व-साक्षात्कारो दृश्यते
+यत्र चास्मिञ्चन्मनि ध्यान-योगस्याप्यावश्यकत्वेन च अथेत्यादेर् असंगतत्वात्।
+यत्र तु श्रवणादिकं योगाद्य् अभ्यासश् च कल्प्यः।  
+यद् अपि अतएवाह वसिष्ठ इत्यादि
+तद् अपि प्रकृता-संगतम् एव साक्षिणि कल्पितं साक्ष्य-मृतत्वान्नास्त्य् एव साक्ष्येव
+तु परमार्थ-सत्यः केवलो विद्यत िति विचारात्मकस्य सम्यगवेक्षणस्य
+चित्तैकाग्रतां विनानुपपत्तेः साधनचतुष्ट-संपन्नस्यैव ब्रह्म-विचारे ऽधिकार
+इति जिज्ञासासूत्रे निर्णीतत्वात्।  
+वाशिष्ठ-वचनं तु न साक्षि-साक्षात्कारे
+हेतु-द्वय-प्रतिपादन-परं किंतु चित्तानाशं चित्तैकाग्र्तोत्तरं
+क्रम-द्वय-कथन-परम्योगो वृत्ति-निरोधो हि ज्ञानं सम्यववेक्षणम् इत्य्-अनेन
+वृत्ति-निरोधरुपेण समाधिनां चित्तं नाशनीयम् अथवा
+सम्यग्-ज्ञानेनेत्य् उक्त्त्वात्।  
+एतेन तम् एव विदित्वातिमृत्युम् एति नान्यः पन्था
+विद्यते ऽयनाय इति श्रुति-विरुद्धम् इदं वासिष्ठोक्तम् इति शङ्कापि निरस्ता।
+श्रुत्या मोक्षं प्रति साधनान्तर-निषेधोक्तेः जीवोपाधि-भूतं चित्तं चेत्यं च
+विषय-जातमात्मनि कल्पित्वाद् अनृतम् इति विचारात्मक-सम्यगवेक्षणेन वृत्तिरिनोधेन
+वा चित्त-नाशे विषयतश्चित्ते निवृत्ते सति  
+परात्माभेद-ज्ञानस्य मोक्षं
+प्रत्यनन्य-साधनस्योत्पत्त्या मोक्ष इत्य् अविरोधात्।  
+यदि तु योगस्य
+मोक्षासाधनत्वं स्वात्न्त्रयेण वसिष्ठाभिप्रेतं स्यात्  
+तर्हि उपाय-द्वय–कथन-परं
+वसिष्ठ-वाक्यंश्रीराम उवाच-सम्यग्-ज्ञान-विलासेन वासना-विलायोदये।
+जीवन्मुक्ति-पदे ब्रह्मन्नूनं विश्रान्तवान् अहम्॥  
+प्राणास्पन्द-निरोधेन
+वासना-विलयोदये।  
+जीवन्मुक्ति-पदे ब्रह्मन् वद विश्रम्यते कथम्।
+सुलभत्वाद् अदुःखत्वात् कतरः शोभनो ऽनयोः।  
+येनावगत-मात्रेण भूयः क्षोभो न बाधते॥
+इति राम-चन्द्र-प्रश्नानुसरणस्यावश्यकत्वात्।  
+यद् अप्यतएव भगवत्पूज्य-पादाः
+इत्यादि तत्रापि किं तत्त्व-ज्ञानोत्तरं योगापेक्षां न व्युत्पादया बभूवुः उत
+ज्ञान-साधनत्वेन।  
+नाद्यः।  
+तथा जडविवेकेनेत्य् उपक्रमानुन-रोधात्।  
+न द्वितीयः।
+तस्मात् किम् अपि वक्तव्यं यद् अनन्तरं ब्रह्म-जिज्ञासोपदिश्यत इति।  
+उच्यते
+नित्यानित्यवस्तु-विवेकः इहामुत्रार्थ-भोग-विरागः शम-दमादि-साधन-संपत्
+मुमुक्षुत्वं चेति।  
+तेषु हि सत्सु प्राग् अपि धर्म-जिज्ञासाया ऊर्ध्वं च शक्यते
+ब्रह्म जिज्ञासितुं ज्ञातुं च च विपर्यये  
+इति जिज्ञासा-सूत्रेशान्तो दान्त
+उपरत-स्तितिक्षुः समाहितो भूत्वात्मन्येवात्मानं पश्येत् इति
+श्रुत्य्-उक्तशमादि-पञ्चकस्य श्रद्धावित्तो भूत्वा िति
+श्रुत्य्-अन्तरोक्तश्रद्धा-सहितस्य भाष्य-कारैर् उक्तत्वात्।  
+नहि योगाभ्यासं विना
+शमादयः सिध्यन्ति।  
+तदुक्तंतत्-कारणं साङ्ख्य-योगाभिपन्नं ज्ञात्वा देवं
+मुच्यते सर्व-पाशैः इति।  
+तेषां प्रकृतानां कामानां कारणं साङ्ख्य-योगाभ्यां
+विवेक-ध्यानाभ्यामभिपन्नं प्रत्यक्तया प्राप्तं देवं ज्ञात्वा देवं मुच्यते
+सर्व-पाशैः इति।  
+तेषां प्रकृतानां कामानां कारणं साङ्ख्य-योगाभ्यां
+विवेक-ध्यानाभ्यामभिपन्नं प्रत्क्तया प्राप्तं देवं ज्ञात्वा
+सर्व-पाशेर् अविद्यादिभिर्मुच्यत इत्यर्थः।  
+तथाच श्वेताश्वतरोपनिषद् अपि
+ध्यान-योगस्य तत्त्व-ज्ञान-कारणतां प्रतिपादयतित्रिर् उन्नतं स्थाप्य समं शरीरं
+हृदीन्द्रियाणि मनसा संनिवेश्य।  
+ब्रह्मोडुपेन प्रतरेत विद्वनस्त्रोतांसि
+सर्वाणि भयावहानि।  
+प्राणान् प्रपीड्येहसुयुक्त-चेष्टः क्षीणे प्राणे
+नासिकयोच्छ्वसीत।  
+दुष्टाश्व-युक्तम् इव वाहमेनं विद्वान् मनो
+धारयेताप्रमत्तः॥  
+नीहारधूमार्कानिलानलानां खद्योतविद्युत्स्फुटिक-शशीनाम्।
+एतानि रुपाणि पुरःसराणि ब्रह्मण्य्-अभिव्यक्ति-कराणि योगे॥  
+पृथ्वाप्य-तेजोनिलखे
+समुत्थिते पञ्चमात्के योग-गुणे प्रवृत्ते।  
+न तस्य रोगो न जरा न मृत्युः
+प्राप्तस्य पञ्चाग्निम् अयं शरीरम्॥  
+लधुत्वम् आरोग्यम् अलोलुपत्वं वर्ण-प्रसादं
+स्वरशौष्ठवं च।  
+गन्धः शभो मूत्र-पुरीषम् अल्पं योगप्रवृत्तिंः प्रथमां
+वदन्ति॥  
+यथैव बिम्बं मृदयोपलिप्तं तेयोमयं भ्राजते तत् सुधान्तम्।
+तद् आत्म-तत्त्वं प्रसमीक्ष्य देही एकः कृतार्थो भवते वीत-शोकः॥  
+यद् आत्म-तत्त्वेन
+तु ब्रह्म-तत्त्वं दीपोपमेनेह युक्तः प्रपश्येत्।  
+अर्जे ध्रुवं
+सर्व-तत्त्वैर् विशुद्धं ज्ञात्वा देवं मुच्यते सर्व-पाशैः॥  
+एषो हि देवः
+प्रदिशो नु सर्वाः पूर्वो  
   
-हि जातः स उ गर्भे यअन्तः। ए एव जातः स जनिष्यमाणः प्रत्यङ्जनास्तिष्ठति
-सर्वतोमुखः॥ यो देवोऽग्नौ योऽप्सु यो विश्वं भुवनमाविवेश य ओषदीषु यो
-वनस्पतिषु तस्मै देवाय नमः इति। त्रिरुन्नतमित्यत्र त्रीर्ण
-उरेग्रीवाशिरांसि उन्नतानि यस्मिञ्शरीरं तन्त्रयुन्तम्। त्रिरुन्नतमिति तु
-च्छान्दसम्। ब्रह्मोडुपेन तारप्लवेन स्त्रोतांसि
-सुरनरतिर्यवस्थावरादिभेदभिन्नानि संसारस्त्रोतांसि
-अनेनोपायसंसारदुःखमहोदधिं प्रतरेदति योग्याधिकारिणं श्रुतिरनुशास्ति।
-नीहारदिसदृशान्येतानि योगिनोऽनुभवसिद्धानि। एतानि बुद्धे रुपाणि योगे
-क्रियमाणे ब्रह्मण्यभिव्यक्तिकराणि ब्रह्मभिव्यक्तिकराणि द्योतकानि
-निवृत्त्याख्यं तच्छाक्तीश्च साक्षात्कारेणोपास्य तेनोपासनेन तद्वशीकरणे
-सति अनन्तरमाप्यं तन्मण्डलं प्रतिष्ठाख्यं तच्छक्तिं चाहंत्वेनाप्सु
-भावयित्वा तेन तद्वशीकरणेसति अनन्तरं तेजोभूतं तन्मण्डलं विद्याख्यं
-तच्छक्तिं चाहंतया चिन्तयित्वा तेन तद्वशीकरणं कृत्वा एवं पृथिव्यामप्सु
-तेजसि वायौ खे च क्रमेण समुत्थिते ध्यानेन तत्तत्प्रयुक्तकार्ययोग्यतया
-वशीकृते पञ्चात्मके योगगुणे प्रवृत्ते पृथिव्यासप्सु तेजसि वायौ खे च
-क्रमेण समुत्थि ते ध्यानेन तत्तत्प्रयुक्तकार्ययोग्यतया वशीकृते पञ्चात्मके
-योगगुणे प्रवृत्ते पृथिव्यादितन्मण्डलचच्छक्तीनां उत्तरोत्तरत्रयेण
-पूर्वपूर्वत्रग्रं वेष्ठितं बुद्धौ तत्सर्सं स्वाभेदेन चिन्तयित्वा
-तेनोपासनेन पञ्चात्मके योगुगुणे प्रवृत्ते भूतपञ्चकस्य
-यथेष्टविनियोज्यत्वयोग्यतालक्षणे गुणे तस्य योगिनः प्रवृत्तिनिष्पादितस्य
-योगिनो योगो ध्यानं तदेवाग्निर्योग्निस्तेन ध्यानेन वशीकृत्य पञ्चभूतात्मकं
-शरीरं प्राप्तस्य तदस्मीत्यभिमातुरुक्तफलं सिध्यति यथैव बिम्बमादर्शादि
-मृदयोपलिप्तं मृदया भृजया शुद्धिसाधनेन भस्मादिनोपलिप्तम्। जकारस्य दकारः।
-तेजोमयं पूर्वमेव प्रचुरतेजस्कं सुधान्तं भस्माद्युपलेपनेन भस्मादिमलेन
-ह्युपलिप्तेन महापाकृतपूर्वमलं तद्दर्पणादि भ्राजते दीप्यते तद्वत् सएव
-प्रत्यङ् जनास्तिष्ठति अनन्तसमष्टिव्यष्ट्यात्मककार्यकरणोपाधिषु एषु
-प्रत्यगन्तरत्वेंन जना इति शब्दाभिलाप्यो भूत्वा सएव परमात्मा तिष्ठतीति
-कठिनश्रुतीनामर्थः। एतदादिश्रुतीनांयोगी युञ्जीत सततमात्मानं रहसि स्थितः
-इत्याद्या गीतास्मृतयः। अतएव तासां स्मृतीनां मूलभूता एतदाद्याः श्रुतय एव
-यथायोगमुदाहार्याः। न योगस्मृतयः। गीतास्मृतीनां वेदमूलकत्वात्। तथाच
-साङ्ख्यस्मृतीनां योगस्मृतीनां तर्कस्मृतीनां च वेदविरोधनीनामेव प्रामाण्यं
-नेतरासाम्। तथाच प्रमाणलक्षणस्थं पारमर्षं सूत्रम्विरोधं त्वनपेक्षं
-स्यादसति ह्यनुमानम् इति। औदुम्बरीं स्पृष्ट्वोद्गायेत् इति
-प्रत्यक्षश्रुतिविरुद्धा सा सर्वा वेष्टयितव्येति स्मृतिर्मानं न वेति
-संशये मूलश्रुत्यनुमानान्मानमिति प्राप्ते राद्धान्तः कॢप्तश्रुतिविरोधे
-श्रुतिप्रामाण्यमनपेक्षमपेक्षाशून्यं हेयमिति यावत्। हे यतोऽसतिविरोधे
-श्रुत्यनुमानं भवति। अत्रतु विरोधे सति
-श्रुत्यनुमानायोगान्मूलाभावात्सर्ववेष्टनस्मृतिरप्रमाणमित्यर्थः। एवंच
-शमादिप्रत्रिपादकश्रुतेः श्वेताश्वतरोपनिषदोऽनुरोधिन्यो योगसमृतय प्रमाणम्।
+हि जातः स उ गर्भे यअन्तः।  
+ए एव जातः स जनिष्यमाणः प्रत्यङ्जनास्तिष्ठति
+सर्वतो-मुखः॥  
+यो देवो ऽग्नौ योऽप्सु यो विश्वं भुवनम् आविवेश य ओषदीषु यो
+वनस्पतिषु तस्मै देवाय नमः इति।  
+त्रिरुन्नतमित्य्-अत्र त्रीर्ण
+उरे-ग्रीवाशिरांसि उन्नतानि यस्मिञ्शरीरं तन्त्रयुन्तम्।  
+त्रिर् उन्नतम् इति तु
+च्छान्दसम्।  
+ब्रह्मोडुपेन तार-प्लवेन स्त्रोतांसि
+सुर-नर-तिर्यवस्थावरादि-भेद-भिन्नानि संसारस्त्रोतांसि
+अनेनोपाय-संसार-दुःख-महोदधिं प्रतरेदति योग्याधिकारिणं श्रुतिर् अनुशास्ति।
+नीहारदिसदृशान्येतानि योगिनो ऽनुभव-सिद्धानि।  
+एतानि बुद्धे रुपाणि योगे
+क्रियमाणे ब्रह्मण्य्-अभिव्यक्ति-कराणि ब्रह्मभिव्यक्ति-कराणि द्योतकानि
+निवृत्त्य्-आख्यं तच्छाक्तीश्च साक्षात्कारेणोपास्य तेनोपासनेन तद् वशीकरणे
+सति अनन्तरम् आप्यं तन्-मण्डलं प्रतिष्ठाख्यं तच्छक्तिं चाहंत्वेनाप्सु
+भावयित्वा तेन तद् वशीकरणे सति अनन्तरं तेजो-भूतं तन्-मण्डलं विद्याख्यं
+तच्छक्तिं चाहंतया चिन्तयित्वा तेन तद् वशीकरणं कृत्वा एवं पृथिव्यामप्सु
+तेजसि वायौ खे च क्रमेण समुत्थिते ध्यानेन तत् तत्-प्रयुक्त-कार्य-योग्यतया
+वशी-कृते पञ्चात्मके योग-गुणे प्रवृत्ते पृथिव्यासप्सु तेजसि वायौ खे च
+क्रमेण समुत्थि ते ध्यानेन तत् तत्-प्रयुक्त-कार्य-योग्यतया वशी-कृते पञ्चात्मके
+योग-गुणे प्रवृत्ते पृथिव्य्-आदि-तन्-मण्डलचच्छक्तीनां उत्तरोत्तर-त्रयेण
+पूर्व-पूर्वत्रग्रं वेष्ठितं बुद्धौ तत्सर्सं स्वाभेदेन चिन्तयित्वा
+तेनोपासनेन पञ्चात्मके योगुगुणे प्रवृत्ते भूत-पञ्चकस्य
+यथेष्ट-विनियोज्यत्व-योग्यता-लक्षणे गुणे तस्य योगिनः प्रवृत्ति-निष्पादितस्य
+योगिनो योगो ध्यानं तदेवाग्निर्योग्निस्तेन  
+ध्यानेन वशीकृत्य पञ्च-भूतात्मकं
+शरीरं प्राप्तस्य तद् अस्मीत्य्-अभिमातुर् उक्त-फलं सिध्यति यथैव बिम्बम् आदर्शादि
+मृदयोपलिप्तं मृदया भृजया शुद्धि-साधनेन भस्मादिनोपलिप्तम्।  
+जकारस्य दकारः।
+तेजोमयं पूर्वम् एव प्रचुर-तेजस्कं सुधान्तं  
+भस्माद्य्-उपलेपनेन भस्मादि-मलेन
+ह्युपलिप्तेन महा-पाकृत-पूर्वम् अलं  
+तद् दर्पणादि भ्राजते दीप्यते तद्वत् सएव
+प्रत्यङ् जनास् तिष्ठति अनन्त-समष्टि-व्यष्ट्य्-आत्मक-कार्य-करणोपाधिषु एषु
+प्रत्यग्-अन्तरत्वेंन जना इति शब्दाभिलाप्यो भूत्वा सएव परमात्मा तिष्ठतीति
+कठिन-श्रुतीनाम् अर्थः।  
+एतद् आदि-श्रुतीनांयोगी युञ्जीत सततम् आत्मानं रहसि स्थितः
+इत्य्-आद्या गीतास्मृतयः।  
+अतएव तासां स्मृतीनां मूल-भूता एतद् आद्याः श्रुतय एव
+यथा-योगम् उदाहार्याः।  
+न योग-स्मृतयः।  
+गीता-स्मृतीनां वेद-मूलकत्वात्।  
+तथाच
+साङ्ख्य-स्मृतीनां योग-स्मृतीनां तर्क-स्मृतीनां च वेद-विरोधनीनाम् एव प्रामाण्यं
+नेतरासाम्।  
+तथाच प्रमाणलक्षणस्थं पारमर्षं सूत्रम्विरोधं त्वनपेक्षं
+स्यादसति ह्यनुमानम् इति।  
+औदुम्बरीं स्पृष्ट्वोद्गायेत् इति
+प्रत्यक्ष-श्रुति-विरुद्धा सा सर्वा वेष्टयितव्येति स्मृतिर् मानं न वेति
+संशये मूल-श्रुत्य्-अनुमानान् मानम् इति प्राप्ते  
+राद्धान्तः कॢप्त-श्रुति-विरोधे
+श्रुति-प्रामाण्यम् अनपेक्षम् अपेक्षा-शून्यं हेयम् इति यावत्।  
+हे यतो ऽसतिविरोधे
+श्रुत्य्-अनुमानं भवति।  
+अत्र तु विरोधे सति
+श्रुत्य्-अनुमाना-योगान् मूलाभावात् सर्व-वेष्टन-स्मृतिर् अप्रमाणमित्य् अर्थः।  
+एवंच
+शमादि-प्रत्रिपादक-श्रुतेः श्वेताश्वतरोपनिषदो ऽनुरोधिन्यो योग-समृतय प्रमाणम्।
 तथाआत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यःततस्तु तं
-पश्यति निष्कलं ध्यायमानः इत्यादिश्रुत्युपबृंहणरुपाः
-ससाधनसमाधिनिरुपणपराश्च स्मृतयः। नास्तिकमतमिवास्तिकमतानां
-सर्वांशत्यागायोगात्। तथाचएतेन योगः प्रत्युक्तः इतिसूत्रस्थं भाष्यं एतेन
-साङ्ख्यस्मृतिप्रत्याख्यानेन योगस्य स्मृतिरपि प्रत्याख्यता
-द्रष्टव्येत्यतिदिशति। तत्रापि स्मृतिविरोधेन प्रधानं स्वतन्त्रमेव कारणं।
-महदादीनि च कार्याण्यलोकवेदप्रसिद्धानि कल्पयन्ते। नन्वेवंसति समानं
-न्याय्यत्वात्। पूर्वेणैव एतद्गतं किमर्थ पुनरतिदिश्यते। अस्ति
-तत्राभ्यधिकाशङ्का सम्यग्दर्शनाभ्युराो गि वेजे विहितःश्रोतव्यो मन्तव्यो
-निदिध्यासितव्यःइति। त्रिरुन्नतं स्थाप्य समं शरीरम् इत्यादिना
-आसनादिकल्पनापुरःसरं बहुप्रपञ्चं योगविधानं श्वेताश्वतरोपनिषदि दृश्यते।
-लिङ्गानि च वैदिकानि योगविषयाणि सहस्त्रश उपलभ्यन्तेतां योगिमिति मन्यन्ते
-स्तिरामिन्द्रियधारणां इतिविद्यामेतां योगविधिं च कृत्स्त्रम् इति
-चैवमादीनि। योगशास्त्रेऽपिअत तत्त्वदर्शनोपायो योगः इति
-सम्यग्दर्शनाभ्युपायत्नेनैव योगोऽङ्गीक्रियतेऽतः
-संप्रतिपन्नार्थैकदेशत्वादष्टकादिस्मृतिवद्योगस्मृतिरप्यनपवदनीया
-भविष्यतीति। इयमप्यधिकाशङ्कातिदेशेन निवर्त्यते।
-अर्थैकदेशसंप्रतिपत्तावप्यर्थैकदेशविप्रतिपत्तेः पूर्वोक्तया दर्शनात्।
-सतीष्वप्यध्यात्मविषयासु बह्वीषु स्मृतिषु साङ्ख्ययोगस्मृत्योरेव निराकशे
-यत्नः कृतः। साङ्ख्ययोगौ हि परमपुरुषार्थसाधनत्वेन लोके प्रख्यातौ शिष्टैश्च
-प्रगृहीतौ लिङ्गेनोपबृहितौ तत्कारणं साङ्ख्ययोगाभिपन्नंज्ञात्वा देवं
-मुच्यते सर्वपाशैः इति। निराकरणं तु न साङ्ख्यज्ञानेन वेदनिरपेक्षेण
-योगमार्गेण वा निःश्रेयसमधिगम्यते। श्रुतिर्हि
-वैदिकादात्मैकविज्ञानादन्यन्निःश्रेयससाधनं वारयति। तमेव
-विदित्वातिमृत्युमेति नान्यः पन्था विद्यतेऽन्याय इति। द्वैतिनो हि ते
-साङ्ख्ययोगाश्च नात्मैकत्वदर्शिनः। यत्तु दर्शनमुक्तं
-तत्कारणसाङ्ख्ययोगाभिपन्नमिति वैदिकमेव तत्र ज्ञानं ध्यानं च
-साङ्ख्ययोगशब्दाभ्यासभिलप्यते प्रत्यासत्तेरित्यवगन्तव्यम्। येन त्वंशेन न
-विरुध्यते तेनेष्टमेव साङ्ख्ययोगस्मृत्योः सावकाशत्वम्। तद्यथाअसङ्गो ह्ययं
-पुरुषः इत्येवमादिश्रुतिप्रसिद्धमेव पुरुषस्य विशुद्धत्वं
-निर्गुणपुरुषनिरुणेन साङ्ख्यैरुपगम्यते। तथायोगैरपिअत परिव्राट् विवर्णवासा
-मुण्योऽपरिग्रह इत्येवमादिश्रुतिप्रसिद्धमेव निवृत्तिनिष्ठत्वं
-प्रयज्याद्युपदेशेनाभ्युपगम्यते। एतेन सर्वाणि तर्कस्मरणानि
+पश्यति निष्कलं ध्यायमानः इत्यादि-श्रुत्य्-उपबृंहण-रुपाः
+ससाधन-समाधिनिरुपण-पराश् च स्मृतयः।  
+नास्तिक-मतमिवास्तिक-मतानां
+सर्वांश-त्यागा-योगात्।  
+तथाचएतेन योगः प्रत्युक्तः इति-सूत्रस्थं भाष्यं एतेन
+साङ्ख्य-स्मृति-प्रत्याख्यानेन योगस्य स्मृतिर् अपि प्रत्याख्यता
+द्रष्टव्येत्य्-अतिदिशति।  
+तत्रापि स्मृति-विरोधेन प्रधानं स्व-तन्त्रम् एव कारणं।
+महदादीनि च कार्याण्यलोक-वेद-प्रसिद्धानि कल्पयन्ते।  
+नन्व् एवं-सति समानं
+न्याय्यत्वात्।  
+पूर्वेणैव एतद् गतं किमर्थ पुनर् अतिदिश्यते।  
+अस्ति
+तत्राभ्यधिकाशङ्का सम्यग्दर्शनाभ्युराो गि वेजे विहितः-श्रोतव्यो मन्तव्यो
+निदिध्यासितव्यः इति।  
+त्रिर् उन्नतं स्थाप्य समं शरीरम् इत्य्-आदिना
+आसनादि-कल्पनापुरःसरं बहु-प्रपञ्चं योग-विधानं श्वेताश्वतरोपनिषदि दृश्यते।
+लिङ्गानि च वैदिकानि योग-विषयाणि सहस्त्रश उपलभ्यन्तेतां योगिम् इति मन्यन्ते
+स्तिराम् इन्द्रिय-धारणां इति विद्यामेतां योगविधिं च कृत्स्त्रम् इति
+चैवमादीनि।  
+योग-शास्त्रेऽपिअत तत्त्व-दर्शनोपायो योगः इति
+सम्यग्-दर्शनाभ्युपायत्नेनैव योगो ऽङ्गीक्रियते ऽतः
+संप्रतिपन्नार्थैक-देशत्वाद् अष्टकादि-स्मृतिवद्योग-स्मृतिर् अप्य् अनपवदनीया
+भविष्यतीति।  
+इयम् अप्य् अधिकाशङ्कातिदेशेन निवर्त्यते।
+अर्थैक-देश-संप्रतिपत्तावप्य् अर्थैक-देश-विप्रतिपत्तेः पूर्वोक्तया दर्शनात्।
+सतीष्वप्य् अध्यात्म-विषयासु बह्वीषु स्मृतिषु साङ्ख्य-योग-स्मृत्योर् एव निराकशे
+यत्नः कृतः।  
+साङ्ख्य-योगौ हि परम-पुरुषार्थ-साधनत्वेन लोके प्रख्यातौ शिष्टैश् च
+प्रगृहीतौ लिङ्गेनोपबृहितौ तत्-कारणं साङ्ख्य-योगाभिपन्नंज्ञात्वा देवं
+मुच्यते सर्व-पाशैः इति।  
+निराकरणं तु न साङ्ख्य-ज्ञानेन वेद-निरपेक्षेण
+योग-मार्गेण वा निःश्रेय-समधिगम्यते।  
+श्रुतिर् हि
+वैदिकाद् आत्मैक-विज्ञानाद् अन्यन्निःश्रेयस-साधनं वारयति।  
+तम् एव
+विदित्वातिमृत्युमेति नान्यः पन्था विद्यते ऽन्याय इति।  
+द्वैतिनो हि ते
+साङ्ख्य-योगाश् च नात्मैकत्व-दर्शिनः।  
+यत् तु दर्शनमुक्तं
+तत्-कारण-साङ्ख्य-योगाभिपन्नम् इति  
+वैदिकम् एव तत्र ज्ञानं ध्यानं च
+साङ्ख्य-योग-शब्दाभ्यासभिलप्यते प्रत्यासत्तेर् इत्य् अवगन्तव्यम्।  
+येन त्वंशेन न
+विरुध्यते तेनेष्टम् एव साङ्ख्य-योग-स्मृत्योः सावकाशत्वम्।  
+तद् यथा असङ्गो ह्ययं
+पुरुषः इत्य्-एवमादि-श्रुति-प्रसिद्धम् एव पुरुषस्य विशुद्धत्वं
+निर्गुण-पुरुष-निरुणेन साङ्ख्यैर् उपगम्यते।  
+तथायोगैरपिअत परिव्राट् विवर्णवासा
+मुण्यो ऽपरिग्रह इत्य्-एवमादि-श्रुति-प्रसिद्धम् एव निवृत्ति-निष्ठत्वं
+प्रयज्याद्य्-उपदेशेनाभ्युपगम्यते।  
+एतेन सर्वाणि तर्क-स्मरणानि
 प्रतिवक्तव्यानि तान्यपि तर्कोपपत्तिभ्यां
-तत्त्वज्ञानायोपकुर्वन्तीतिचेदुपकुर्वन्तु नाम। तत्त्ज्ञानं तु
-वेदान्तवाक्येभ्य एव भवतिनावेदविन्मनुते तं बृहन्तंतं त्वौपनिषदं पुरुषं
-पृच्छामि इत्येवमादिश्रुतिभ्यः। इति तस्मादेतद्भाष्यादुदाहृतश्रुतिभ्यो
-गीतास्मृतिभ्यश्च औपनिषदानां परमहंसानां चित्तदोषनिरासार्थं
-श्रुत्यविरोधित्त्वज्ञानसाधनभूतयोगाभ्यासे प्रवृत्तेरौचित्याच्च। अतएव
-चौपनिषदा इत्यसंगतमित्यलं विस्तरेण।
+तत्त्व-ज्ञानायोपकुर्वन्तीतिचेदुपकुर्वन्तु नाम।  
+तत्त्ज्ञानं तु
+वेदान्त-वाक्येभ्य एव भवतिना-वेदविन्मनुते तं बृहन्तंतं त्वौपनिषदं पुरुषं
+पृच्छामि इत्य्-एवमादि-श्रुतिभ्यः।  
+इति तस्माद् एतद् भाष्याद् उदाहृत-श्रुतिभ्यो
+गीतास्मृतिभ्यश् च औपनिषदानां परमहंसानां चित्त-दोष-निरासार्थं
+श्रुत्य्-अविरोधित्त्व-ज्ञान-साधन-भूत-योगाभ्यासे प्रवृत्तेर् औचित्याच् च।  
+अतएव
+चौपनिषदा इत्यसंगतमित्य् अलं विस्तरेण।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.29॥ तदेवं निरोधसमाधिना त्वंपदलक्ष्ये तत्पदलक्ष्ये च शुद्धे
-साक्षात्कृते तदैक्ययगोचरा तत्त्वमसीतिवेदान्तवाक्यजन्या
-निर्विकल्पकसाक्षात्काररूपा वृत्तिर्ब्रह्मविद्याभिधाना जायते। ततश्च
-कृत्स्नाऽविद्यातत्कार्यनिवृत्त्या ब्रह्मसुखमत्यन्तमश्नुत इत्युपपादयति
-त्रिभिः श्लोकैः। तत्र प्रथमं त्वंपदलक्ष्योपस्थितिमाह सर्वेषु भूतेषु
-स्थावरजङ्गमेषु शरीरेषु भोक्तृतया स्थितमेकमेव नित्यं विभुमात्मानं
-प्रत्यक्चेतनं साक्षिणं परमार्थसत्यमानन्दघनं
-साक्ष्येभ्योऽनृतजडपरिच्छिन्नदुःखरूपेभ्यो विवेकेनेक्षते साक्षात्करोति।
-तस्मिंश्चात्मनि साक्षिणि सर्वाणि भूतानि साक्ष्याण्याध्यासिकेन संबन्धेन
-भोग्यतया कल्पितानिसाक्षिसाक्ष्ययोः संबन्धान्तरानुपपत्तेर्मिथ्याभूतानि
-परिच्छिन्नानि जडानि दुःखात्मकानि साक्षिणो विवेकेनेक्षते। कः।
-योगयुक्तात्मा योगेन निर्विचारवैशारद्यरूपेण युक्तः प्रसादं प्राप्त
-आत्मान्तःकरणं यस्य स तथा। तथाच
-प्रागेवोक्तंनिर्विचारवैशारद्येऽध्यात्मप्रसादःऋतंभरा तत्र
-प्रज्ञाश्रुतानुमानप्रज्ञाभ्यामन्यविषया विशेषार्थत्वात् इति। तथाच
-शब्दानुमानागोचरयथार्थविशेषवस्तुगोचरयोगजप्रत्यक्षेण ऋतंभरसंज्ञेन
-युगपत्सूक्ष्मं व्यहितं विप्रकृष्टं च सर्वं तुल्यमेव पश्यतीति सर्वत्र समं
-दर्शनं यस्येति सर्वत्र समदर्शनः सन्नात्मानमनात्मानं च योगयुक्तात्मा
-यथावस्थितमीक्षत इति युक्तम्। अथवा यो योगयुक्तात्मा यो वा सर्वत्र
-समदर्शनः स आत्मानमीक्षत इति योगिसमदर्शिनावात्मेक्षणाधिकारिणावुक्तौ। यथा
-हि चित्तवृत्तिनिरोधः साक्षिसाक्षात्कारहेतुस्तथा जडविवेकेन
-सर्वानुस्यूतचैतन्यपृथक्करणमपि नावश्यं योग एवापेक्षितः। अतएवाह
-वसिष्ठःद्वौ क्रमौ चित्तनाशस्य योगो ज्ञानं च राघव। योगो वृत्तिनिरोधो हि
-ज्ञानं सम्यगवेक्षणम्॥ असाध्यः कस्यचिद्योगः कस्यचित्तत्त्वनिश्चयः।
-प्रकारौ द्वौ ततो देवो जगाद परमः शिवः॥ इति। चित्तनाशस्य साक्षिणः
-सकाशात्तदुपाधिभूतचित्तस्य पृथक्करणात्तददर्शनस्य। तस्योपायद्वयं
-एकोऽसंप्रज्ञातसमाधिः। संप्रज्ञातसमाधौ हि
-आत्मैकाकारवृत्तिप्रवाहयुक्तमन्तःकरणसत्त्वं साक्षिणानुभूयते
-निरुद्धसर्ववृत्तिकं तूपशान्तत्वान्नानुभूयत इति विशेषः। द्वितीयस्तु
-साक्षिणि कल्पितं साक्ष्यमनृतत्वान्नास्त्येव। साक्ष्येव तु परमार्थसत्यः
-केवलो विद्यत इति विचारः। तत्र प्रथममुपायं प्रपञ्चपरमार्थतावादिनो
-हैरण्यगर्भादयः प्रपेदिरे। तेषां परमार्थस्य चित्तस्यादर्शनेन साक्षिदर्शने
+॥6.29॥ तद् एवं निरोध-समाधिना त्वं-पद-लक्ष्ये तत्-पद-लक्ष्ये च शुद्धे
+साक्षात्-कृते तदैक्यय-गोचरा तत्त्वम् असीतिवेदान्त-वाक्य-जन्या
+निर्विकल्पक-साक्षात्-कार-रूपा वृत्तिर् ब्रह्म-विद्याभिधाना जायते।  
+ततश् च
+कृत्स्ना ऽविद्यातत्-कार्य-निवृत्त्या ब्रह्म-सुखमत्यन्तमश्नुत इत्य् उपपादयति
+त्रिभिः श्लोकैः।  
+तत्र प्रथमं त्वं-पद-लक्ष्योपस्थितिम् आह सर्वेषु भूतेषु
+स्थावर-जङ्गमेषु शरीरेषु भोक्तृतया स्थितम् एकम् एव नित्यं विभुमात्मानं
+प्रत्यक् चेतनं साक्षिणं परमार्थ-सत्यम् आनन्दघनं
+साक्ष्येभ्यो ऽनृतजड-परिच्छिन्न-दुःख-रूपेभ्यो विवेकेनेक्षते साक्षात्करोति।
+तस्मिंश्चात्मनि साक्षिणि सर्वाणि भूतानि  
+साक्ष्याण्याध्यासिकेन संबन्धेन
+भोग्यतया कल्पितानि साक्षि-साक्ष्ययोः संबन्धान्तरानुपपत्तेर् मिथ्या-भूतानि
+परिच्छिन्नानि जडानि दुःखात्मकानि साक्षिणो विवेकेनेक्षते।  
+कः।
+योग-युक्तात्मा योगेन निर्विचार-वैशारद्य-रूपेण युक्तः प्रसादं प्राप्त
+आत्मान्तः-करणं यस्य स तथा।  
+तथाच
+प्राग् एवोक्तं निर्विचार-वैशारद्ये ऽध्यात्म-प्रसादःऋतं-भरा तत्र
+प्रज्ञाश्रुतानुमान-प्रज्ञाभ्याम् अन्य-विषया विशेषार्थत्वात् इति।  
+तथाच
+शब्दानुमाना-गोचर-यथार्थ-विशेषवस्तु-गोचर-योग-जप्रत्यक्षेण ऋतंभर-संज्ञेन
+युगपत् सूक्ष्मं व्यहितं विप्रकृष्टं च सर्वं तुल्यम् एव पश्यतीति सर्वत्र समं
+दर्शनं यस्येति सर्वत्र सम-दर्शनः सन्नात्मानमनात्मानं च योग-युक्तात्मा
+यथावस्थितमीक्षत इति युक्तम्।  
+अथवा यो योग-युक्तात्मा यो वा सर्वत्र
+सम-दर्शनः स आत्मानमीक्षत इति योगि-सम-दर्शिनावात्मेक्षणाधिकारिणावुक्तौ।  
+यथा
+हि चित्त-वृत्ति-निरोधः साक्षि-साक्षात्-कार-हेतुस् तथा जड-विवेकेन
+सर्वानुस्यूत-चैतन्य-पृथक्-करणम् अपि नावश्यं योग एवापेक्षितः।  
+अतए वाह
+वसिष्ठःद्वौ क्रमौ चित्त-नाशस्य योगो ज्ञानं च राघव।  
+योगो वृत्ति-निरोधो हि
+ज्ञानं सम्यग् अवेक्षणम्॥  
+असाध्यः कस्यचिद् योगः कस्यचित् तत्त्व-निश्चयः।
+प्रकारौ द्वौ ततो देवो जगाद परमः शिवः॥  
+इति।  
+चित्त-नाशस्य साक्षिणः
+सकाशात् तद् उपाधि-भूत-चित्तस्य पृथक्-करणात्तददर्शनस्य।  
+तस्योपाय-द्वयं
+एको ऽसंप्रज्ञात-समाधिः।  
+संप्रज्ञात-समाधौ हि
+आत्मैकाकार-वृत्ति-प्रवाह-युक्तम् अन्तःकरण-सत्त्वं साक्षिणानुभूयते
+निरुद्ध-सर्व-वृत्तिकं तूपशान्तत्वान्नानुभूयत इति विशेषः।  
+द्वितीयस् तु
+साक्षिणि कल्पितं साक्ष्यम् अनृतत्वान्नास्त्य् एव।  
+साक्ष्येव तु परमार्थ-सत्यः
+केवलो विद्यत इति विचारः।  
+तत्र प्रथमम् उपायं प्रपञ्च-परमार्थतावादिनो
+हैरण्य-गर्भादयः प्रपेदिरे।  
+तेषां परमार्थस्य चित्तस्यादर्शनेन साक्षि-दर्शने
 निरोधातिरिक्तोपायासंभवात्।
-श्रीमच्छङ्करभगवत्पूज्यपादमतोपजीविनस्त्वौपनिषदाः प्रपञ्चानृतत्ववादिनो
-द्वितीयमेवोपायमुपेयुः। तेषां ह्यधिष्ठानज्ञानदार्ढ्ये सति तत्र कल्पितस्य
-बाधितस्य चित्तस्य तद्दृश्यस्य चादर्शनमनायासेनैवोपपद्यते। अतएव
-भगवत्पूज्यपादाः कुत्रापि ब्रह्मविदां योगापेक्षां न व्युत्पादयांबभूवुः।
-अतएव चौपनिषदाः परमहंसाः श्रौते वेदान्तवाक्यविचार एव गुरुमुपसृत्य
-प्रवर्तन्ते ब्रह्मसाक्षात्काराय नतु योगे विचारणैव चित्तदोषनिराकरणेन
-तस्यान्यथासिद्धत्वादिति कृतमधिकेन।
+श्रीमच्छङ्कर-भगवत्-पूज्य-पाद-मतोपजीविनस्त्व् औपनिषदाः प्रपञ्चानृतत्व-वादिनो
+द्वितीयमेवोपायमुपेयुः।  
+तेषां ह्यधिष्ठान-ज्ञान-दार्ढ्ये सति तत्र कल्पितस्य
+बाधितस्य चित्तस्य तद् दृश्यस्य चादर्शनमनायासेनैवोपपद्यते।  
+अतएव
+भगवत्पूज्य-पादाः कुत्रापि ब्रह्म-विदां योगापेक्षां न व्युत्पादयांबभूवुः।
+अतएव चौपनिषदाः परमहंसाः श्रौते वेदान्त-वाक्य-विचार एव गुरुम् उपसृत्य
+प्रवर्तन्ते ब्रह्म-साक्षात्काराय न तु योगे  
+विचारणैव चित्त-दोष-निराकरणेन
+तस्यान्यथा-सिद्धत्वाद् इति कृतम् अधिकेन।
 </details>
-
 
 <details><summary>रामरायः - २९</summary>
 
-सर्वेति। उत्कृष्टं फलमिति। एतेन पूर्वश्लोकोक्तं सुखं योगस्य न परमं फलम् , किन्त्ववान्तरफलमेवेति सूचितम्। आत्मानन्दानुभवशालिनोऽपि योगिनो ज्ञानाभावे पुनरुत्पत्तिप्रसङ्गात् , स्वानुभूयमानात्मानन्दस्यात्मत्वेन ज्ञानं विना तस्य कृत- कृत्यत्वाभावाच्च। तस्माद् यथा व्यवायस्य तात्कालिकसुखलाभोऽवान्तरफलं, पुत्रोत्पत्तिः प्रधानफलम् , तद्वद् योगस्य तात्कालिक- सुखलाभोऽवान्तरफलं, ज्ञानोत्पत्तिरेव प्रधानफलमिति। कीदृशं ज्ञानं योगस्य फलम्? अत आह— ब्रह्मात्मैकत्वदर्शनमिति। अहं ब्रह्मास्मीति ज्ञानमित्यर्थः। न ह्यस्माज्ज्ञानादन्यं\[न्यः\] सर्वसंसारविच्छेदे हेतुरस्तीत्याह— सर्वेति। अज्ञानकार्यस्य संसारस्य सम्यग्ज्ञानं विना न हि निवृत्तिः। अज्ञानकृतात्मानात्मतादात्म्याध्यासप्रयुक्तः स्थूलोऽहं, काणोऽहं, सुख्यहं, दुःख्यहमित्यादिसंसारः, अज्ञानकृत एव ईश्वराद्भिन्नोऽहं, ममेश्वरः शास्तेत्यादिसंसारश्च , अहं सच्चिदानन्दरूप आत्मा, न तु देहादिसङ्घातरूपः; अहं ब्रह्मैव, न तु तद्भिन्नः; ईश्वरश्च ब्रह्मैव, न तु तद्भिन्नः, चैतन्यरूपत्वात् ; एवं चाहमीश्वरादभिन्न एवेत्याकारकब्रह्मात्मैक्यज्ञानं विना नैव निवर्तते। न हि रज्जावारोपितः सर्पो रज्जुज्ञानं विना निवर्तते, येनात्मन्यारोपितः संसारः आत्मज्ञानं विना निवर्तेत। तस्माद् ब्रह्मात्मैकत्वज्ञानमेव संसारच्छेदकारणम् , न तु कर्मणाऽपि समुच्चयः, कर्मज्ञानयोः समुच्चयानुपपत्तेः, कर्मसंसारयोरविरोधाच्चेत्यसकृदुक्तं प्राक्। पुरुषः इति शेषः। योगयुक्तात्मा सन् , सर्वत्रसमदर्शनो भूत्वा, सर्वभूतस्थमात्मानं सर्वभूतानि आत्मनि च ईक्षते इत्यन्वयः। 
+सर्वेति।  
+उत्कृष्टं फलम् इति।  
+एतेन पूर्व-श्लोकोक्तं सुखं योगस्य न परमं फलम् , किन्त्व-वान्तर-फलम् एवेति सूचितम्।  
+आत्मानन्दानुभव-शालिनो ऽपि योगिनो ज्ञानाभावे  
+पुनर्-उत्पत्ति-प्रसङ्गात् , स्वानुभूयमानात्मानन्दस्यात्मत्वेन ज्ञानं विना तस्य कृत- कृत्यत्वाभावाच् च।  
+तस्माद् यथा व्यवायस्य तात्कालिक-सुखलाभो ऽवान्तर-फलं, पुत्रोत्पत्तिः प्रधान-फलम् , तद्वद् योगस्य तात्कालिक-  
+सुखलाभो ऽवान्तर-फलं, ज्ञानोत्पत्तिर् एव प्रधान-फलम् इति।  
+कीदृशं ज्ञानं योगस्य फलम्? अत आह— ब्रह्मात्मैकत्व-दर्शनम् इति।  
+अहं ब्रह्मास्मीति ज्ञानमित्य् अर्थः।  
+न ह्यस्माज्ज्ञानाद् अन्यं\[न्यः\] सर्व-संसार-विच्छेदे हेतुरस्तीत्याह— सर्वेति।  
+अज्ञान-कार्यस्य संसारस्य सम्यग्-ज्ञानं विना न हि निवृत्तिः।  
+अज्ञान-कृतात्मानात्म-तादात्म्याध्यास-प्रयुक्तः स्थूलो ऽहं, काणो ऽहं, सुख्यहं, दुःख्य् अहम् इत्यादि-संसारः,  
+अज्ञान-कृत एव ईश्वराद् भिन्नो ऽहं, ममेश्वरः शास्तेत्यादि-संसारश् च , अहं सच्चिद्-आनन्द-रूप आत्मा,  
+न तु देहादि-सङ्घात-रूपः; अहं ब्रह्मैव,  
+न तु तद् भिन्नः; ईश्वरश् च ब्रह्मैव,  
+न तु तद् भिन्नः, चैतन्य-रूपत्वात् ; एवं चाहमीश्वरादभिन्न एवेत्याकारक-ब्रह्मात्मैक्य-ज्ञानं विना नैव निवर्तते।  
+न हि रज्जावारोपितः सर्पो रज्जुज्ञानं विना निवर्तते,  
+येनात्मन्यारोपितः संसारः आत्म-ज्ञानं विना निवर्तेत।  
+तस्माद् ब्रह्मात्मैकत्व-ज्ञानम् एव  
+संसारच्छेदकारणम् , न तु कर्मणाऽपि समुच्चयः, कर्म-ज्ञानयोः समुच्चयानुपपत्तेः, कर्म-संसारयोर् अविरोधाच्चेत्यसकृद् उक्तं प्राक्।  
+पुरुषः इति शेषः।  
+योग-युक्तात्मा सन् , सर्वत्र समदर्शनो भूत्वा,  
+सर्व-भूत-स्थमात्मानं सर्व-भूतानि आत्मनि च ईक्षते इत्य् अन्वयः। 
 
-आत्मन्येकतां गतानि आत्माभेदं प्राप्तानि, यथा सर्पो रज्जावैक्यं गच्छति, तद्वत्। 
+आत्मन्येकतां गतानि आत्माभेदं प्राप्तानि, यथा सर्पो रज्जा-वैक्यं गच्छति, तद्वत्। 
 
-कार्यकारणसङ्घात इह भूतशब्देन विवक्षितः। ‘यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत् प्रयन्त्यभिसंविशन्ती’ति श्रुत्या भूतानां स्वोपादाने आत्मनि लयस्योक्तत्वात्। कार्यस्य घटादेः कारणे मृदादौ लयदर्शनात्। कार्यस्य कारणे लयो नाम कारणाभेदेनावस्थानमेव, न त्वन्यदिति सिद्धान्ताद् आत्मनि सर्वभूतलय एव सर्वभूतानामात्मन्येकत्वप्राप्तिरिति भावः। न च कथं प्रलयात् प्रागात्मनि सर्वभूतलय इति वाच्यम् , प्रलयेऽपि सूक्ष्मभूतसत्त्वात्। न प्रलये सर्वभूतानामात्मनि लयः, तथा सति ज्ञानं विनैव प्रलये सर्वमुक्तिप्रसङ्गात्। किन्तु परमार्थदशायामात्यन्तिकप्रलये मोक्षरूपे एव सर्वभूतलयः। प्रलयो हि चतुर्विधः— नित्यः, नैमित्तिकः, [^१_३४२]महान् , आत्यन्तिकश्चेति। तत्र सुषुप्तिर्नित्यप्रलयः; ब्रह्मणो निशायां नैमित्तिकप्रलयः; ब्रह्मणश्चतुर्मुखस्य द्विपरार्धावसाने महाप्रलयः; मोक्ष आत्यन्तिकप्रलयः। आत्मस्वरूपश्च मोक्ष एवेत्यात्मस्वरूपे सर्वभूतलय उचित एव। 
+कार्य-कारण-सङ्घात इह भूत-शब्देन विवक्षितः।  
+‘यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत् प्रयन्त्य् अभिसंविशन्ती’ति श्रुत्या  
+भूतानां स्वोपादाने आत्मनि लयस्योक्तत्वात्।  
+कार्यस्य घटादेः कारणे मृद्-आदौ लय-दर्शनात्।  
+कार्यस्य कारणे लयो नाम कारणाभेदेनावस्थानम् एव, न त्वन्यदिति  
+सिद्धान्ताद् आत्मनि सर्व-भूत-लय एव सर्व-भूतानाम् आत्मन्येकत्व-प्राप्तिर् इति भावः।  
+न च कथं प्रलयात् प्रागात्मनि सर्व-भूत-लय इति वाच्यम् , प्रलये ऽपि सूक्ष्म-भूत-सत्त्वात्।  
+न प्रलये सर्वभूतानामात्मनि लयः, तथा सति ज्ञानं विनैव प्रलये सर्व-मुक्ति-प्रसङ्गात्।  
+किन्तु परमार्थ-दशायाम् आत्यन्तिक-प्रलये मोक्ष-रूपे एव सर्व-भूत-लयः।  
+प्रलयो हि चतुर्विधः— नित्यः, नैमित्तिकः, [^१_३४२]महान् , आत्यन्तिकश् चेति।  
+तत्र सुषुप्तिर् नित्य-प्रलयः; ब्रह्मणो निशायां नैमित्तिक-प्रलयः; ब्रह्मणश्चतुर्मुखस्य द्विपरार्धावसाने  
+महा-प्रलयः; मोक्ष आत्यन्तिक-प्रलयः।  
+आत्मस्वरूपश् च मोक्ष एवेत्यात्म-स्वरूपे सर्व-भूतलय उचित एव। 
 
-एतेन - यः सर्वेषु भूतेषु वर्तते स आत्माऽहमेव, इमानि तु सर्वाणि भूतानि कालत्रयेऽपि मयि न सन्त्येवेति समदर्शी विद्वानीक्षते, पश्यति, जानातीत्यर्थः इति - सिद्धम्। 
+एतेन - यः सर्वेषु भूतेषु वर्तते स आत्मा ऽहमेव, इमानि तु सर्वाणि भूतानि काल-त्रये ऽपि मयि  
+न सन्त्य् एवेति समदर्शी विद्वान् ईक्षते, पश्यति, जानातीत्यर्थः इति - सिद्धम्। 
 
-ब्रह्मात्मनोरेकत्वमेव विषयो यस्मिन् तद् ब्रह्मात्मैकत्वविषयं दर्शनं ज्ञानं विषयीत्यर्थः। ज्ञानस्य विषयित्वं, ज्ञेयस्य विषयत्वं च न्यायमतप्रसिद्धं च। इदं च ज्ञानम् ‘अहं ब्रह्मास्मी’त्याकारकवृत्तिरूपम् , न तु चैतन्यरूपम् , तस्य निर्विशेषत्वेन निर्विषयत्वात्। 
+ब्रह्मात्मनोर् एकत्वम् एव विषयो  
+यस्मिन् तद् ब्रह्मात्मैकत्व-विषयं दर्शनं ज्ञानं विषयीत्यर्थः।  
+ज्ञानस्य विषयित्वं, ज्ञेयस्य विषयत्वं च न्याय-मत-प्रसिद्धं च।  
+इदं च ज्ञानम् ‘अहं ब्रह्मास्मी’त्याकारक-वृत्ति-रूपम् , न तु चैतन्य-रूपम् , तस्य निर्विशेषत्वेन निर्विषयत्वात्। 
 
-यत्तु रामानुजः— सर्वभूतसमानाकारं स्वात्मानं, स्वात्मसमानाकाराणि सर्वभूतानि च पश्यतीति, तत्तुच्छम् ; सर्वभूतस्थमिति आत्मनीति च सर्वभूतानामात्मनश्चाधिकरणत्वस्योक्तत्वात्। सर्वेषु भूतेषु तिष्ठतीति सर्वभूतस्थ इति हि समासः। अनेन च समासेन भूतानामधिकरणत्वं स्फुटमुक्तम्। आत्मनीति च अधिकरणे सप्तमी। आत्मनोऽधिकरणत्वं च स्फुटमुक्तम्। तदेवं स्फुटमुक्तस्या- धिकरणत्वस्य त्यागोऽप्रमाणमेव। न च कथमेकस्यैवात्मन आधारत्वमाधेयत्वं चेत्युभयं सम्पद्यत इति वाच्यम् ; आकाशे घटस्य, घटे आकाशस्य च सत्त्वदर्शनात् , एवमेवात्मनि भूतानां, भूतेषु चात्मनः सत्त्वानुमानस्य सुकरत्वात् ; ‘सर्वान्तरः सर्वाधारः’ इत्यादिशास्त्राच्च। जागरावस्थायां देहेष्वात्मसत्त्वस्य, स्वप्ने आत्मनि रथादिप्रपञ्चसत्त्वस्य च सर्वानुभवसिद्धत्वाच्च। न हि स्वप्ने आत्मातिरिक्तं रथाद्यधिकरणं किञ्चिदस्ति। 
+यत्तु रामानुजः— सर्व-भूत-समानाकारं स्वात्मानं, स्वात्म-समानाकाराणि  
+सर्व-भूतानि च पश्यतीति, तत्-तुच्छम् ; सर्व-भूतस्थमिति आत्मनीति च सर्व-भूतानाम् आत्मनश्चाधिकरणत्वस्योक्तत्वात्।  
+सर्वेषु भूतेषु तिष्ठतीति सर्व-भूतस्थ इति हि समासः।  
+अनेन च समासेन भूतानाम् अधिकरणत्वं स्फुटम् उक्तम्।  
+आत्मनीति च अधिकरणे सप्तमी।  
+आत्मनो ऽधिकरणत्वं च स्फुटम् उक्तम्।  
+तद् एवं स्फुटमुक्तस्या- धिकरणत्वस्य त्यागो ऽप्रमाणम् एव।  
+न च कथम् एकस्यैवात्मन आधारत्वमाधेयत्वं चेत्य्  
+उभयं सम्पद्यत इति वाच्यम् ; आकाशे घटस्य, घटे आकाशस्य च सत्त्व-दर्शनात् , एवमेवात्मनि भूतानां, भूतेषु चात्मनः सत्त्वानुमानस्य सुकरत्वात् ; ‘सर्वान्तरः सर्वाधारः’ इत्यादि-शास्त्राच् च।  
+जागरावस्थायां देहेष्व् आत्म-सत्त्वस्य, स्वप्ने आत्मनि रथादि-प्रपञ्च-सत्त्वस्य च सर्वानुभव-सिद्धत्वाच् च।  
+न हि स्वप्ने आत्मातिरिक्तं रथाद्य्-अधिकरणं किञ्चिद् अस्ति। 
 
-तस्मात् ‘सर्वभूतस्थमात्मान’मित्यस्य सर्वभूतसमानाकारमात्मानमिति, ‘सर्वभूतानि चात्मनी’त्यस्य स्वात्मसमानाकाराणि सर्वभूतानीति चार्थः स्वमताभिनिवेशकल्पितो मूलविरुद्ध इति स्वस्यापि विदितमेव रामानुजस्य। 
+तस्मात् ‘सर्व-भूत-स्थमात्मान’मित्यस्य  
+सर्व-भूत-समानाकारम् आत्मानम् इति, ‘सर्व-भूतानि चात्मनी’त्यस्य स्वात्म-समानाकाराणि  
+सर्व-भूतानीति चार्थः स्व-मताभिनिवेश-कल्पितो मूल-विरुद्ध  
+इति स्वस्यापि विदितम् एव रामानुजस्य। 
 
-किञ्च यदा सर्वभूतसमानाकारत्वं स्वात्मन उक्तम् , तदैव स्वात्मसमानाकारत्वं सर्वभूतानां सिद्धमेवेति पुनस्तद्वचनं व्यर्थमेव। अपि च भूतशब्दः महाभूतेषु प्राणिषु कार्येषु च प्रयुज्यते, न त्वात्मनि, भूतत्वाभावात् तस्य। न च प्राण्येवात्मेति वाच्यम् ; आत्मनः प्राणादिसम्बन्धाभावात्। न च प्राणोपाधिकत्वादात्मा प्राण्येवेति वाच्यम् , घटोपाधिकत्वादाकाशो घटीति वाच्यत्वापत्तेः। उपाधेरपरमार्थत्वात् परमार्थात्मतत्त्वस्य चेहोपदिश्यमानत्वात्। यद्यात्मनां बहुत्वं जात्येकत्वं च स्यात् तर्हि घटानामिवात्मनामपि परस्परसाम्यमज्ञेनापि विदितमेवेति व्यर्थोऽयमुपदेशः। नापि तेन किञ्चिदपि फलम्। 
+किञ्च यदा सर्व-भूत-समानाकारत्वं स्वात्मन उक्तम् , तदैव स्वात्म-समानाकारत्वं सर्वभूतानां सिद्धम् एवेति  
+पुनस् तद् वचनं व्यर्थम् एव।  
+अपि च भूत-शब्दः महाभूतेषु प्राणिषु कार्येषु च प्रयुज्यते,  
+न त्वात्मनि, भूतत्वाभावात् तस्य।  
+न च प्राण्येवात्मेति वाच्यम् ; आत्मनः प्राणादि-सम्बन्धाभावात्।  
+न च प्राणोपाधिकत्वाद् आत्मा प्राण्य् एवेति वाच्यम् , घटोपाधिकत्वाद् आकाशो घटीति वाच्यत्वापत्तेः।  
+उपाधेर् अपरमार्थत्वात् परमार्थात्म-तत्त्वस्य चेहोपदिश्यमानत्वात्।  
+यद्य् आत्मनां बहुत्वं जात्य्-एकत्वं च स्यात् तर्हि घटानाम् इवात्मनाम् अपि  
+परस्पर-साम्यमज्ञेनापि विदितम् एवेति व्यर्थो ऽयमुपदेशः।  
+नापि तेन किञ्चिद् अपि फलम्। 
 
-तस्माद् यदि भूतशब्द आत्मवाची, तर्हि आत्मन एवात्मस्थत्वमसम्भवि। यदि भूतशब्दो देहादिसङ्घातवाची, तर्हि तस्यात्मसमानाकारत्वमसम्भवि। देहादेर्जडत्वाद् आत्मनश्च चेतनत्वात्। अतस्तुच्छं रामानुजभाष्यम्॥२९॥
+तस्माद् यदि भूत-शब्द आत्म-वाची, तर्हि आत्मन एवात्मस्थत्वमसम्भवि।  
+यदि भूत-शब्दो देहादि-सङ्घातवाची, तर्हि तस्यात्म-समानाकारत्वमसम्भवि।  
+देहादेर् जडत्वाद् आत्मनश् च चेतनत्वात्।  
+अतस् तुच्छं रामानुज-भाष्यम्॥२९॥
 
-[^१_३४२]: महाप्रलयः। अयमेव प्राकृतप्रलयः इत्युच्यते द्र. वेदान्तपरिभाषा विषयपरिच्छेदः। एतेषु आत्यन्तिकप्रलये एव सर्वभूतानामात्मनि लयः। स एव निरवशेषः। ‘एवमेवास्य परिद्रष्टुरिमाः षोडश कलाः पुरुषायणाः पुरुषं प्राप्यास्तं गच्छन्ति, भिद्येते चासां नामरूपे, पुरुष इत्येवं प्रोच्यते, स एषोऽकलोऽमृतो भवति’ (प्र.उ. ६.५) श्रुतेः, ‘अविभागो वचनात्’ (ब्र.सू. ४-२-१६) इति सूत्राच्च। अन्यत्र तु मायोपहितब्रह्मणि लयः। स च सावशेषः। 
+[^१_३४२]: महा-प्रलयः।  
+अयम् एव प्राकृत-प्रलयः इत्युच्यते द्र. वेदान्त-परिभाषा विषय-परिच्छेदः।  
+एतेषु आत्यन्तिक-प्रलये एव सर्वभूतानामात्मनि लयः।  
+स एव निरवशेषः।  
+‘एवम् एवास्य परिद्रष्टुरिमाः षोडश कलाः पुरुषायणाः पुरुषं प्राप्यास्तं गच्छन्ति, भिद्येते चासां नाम-रूपे, पुरुष इत्य्-एवं प्रोच्यते,  
+स एषो ऽकलोऽमृतो भवति’ (प्र.उ. ६.५) श्रुतेः, ‘अविभागो वचनात्’ (ब्र.सू. ४-२-१६) इति सूत्राच् च।  
+अन्यत्र तु मायोपहित-ब्रह्मणि लयः।  
+स च सावशेषः। 
 
 [[३४२]]
 </details>
@@ -373,14 +1089,23 @@ The Self abiding in all beings, and all beings (abiding) in the Self, sees he wh
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-सर्वभूतस्थमिति । पुरुषं परमपुरुषार्थेन योजयति संघटयतीति योगः बहुजन्मकृतं पुण्यपुञ्जपरिपाकजन्यं प्रत्यग्दर्शनम् यस्मिन्सत्येवाप्रतिबन्धेन पुरुषस्य मोक्षस्तेन योगेन सम्यग्दर्शनेनैव युक्तः आत्मा मनो यस्य स योगयुक्तात्मा ब्रह्माकाराकारितान्तःकरणस्तत एव समदर्शनः समं समभावापन्नं विशेषग्रहणनिर्मुक्तं चिरकालयोगाभ्यासवशात्सर्वत्र सन्मात्रग्रहणशीलं दर्शनं यस्य स समदर्शनो ब्रह्मवित्तमः स्वयं सर्वभूतस्थं भवन्तीति भूतानि अधिष्ठानाग्रहणदोषेण ततः पृथक्सत्तावन्तीव प्रतीयमानान्यव्याकृतादीनि ब्रह्मादिस्तम्बान्तानि च यानि तेषु सर्वेषु भूतेषु ब्रह्माण्डे सूर्यवद्देहेषु प्रदीपवद् घटादिष्वाकाशवद्विकारात्मना तिष्ठतीति सर्वभूतस्थमात्मानं यथास्मिन् कार्यकारणसंघाते देहेन्द्रियप्राणमनोबुद्ध्यादीनां तद्धर्मतत्कर्मतदवस्थानां च साक्षित्वे सर्वप्रकाशकत्वेनाहमर्थतया निरभिमानेनाहं तिष्ठामि तथैव सर्वभूतेष्वपि भूततदवस्थातद्धर्मतत्कर्मादीनां साक्षित्वेन प्रकाशत्वेनाहमर्थत्वेनाविकारात्मनाहमेवैकरूपेण चैतन्यात्मना तिष्ठामीत्येवं भूतानुभूत्या स्वस्यैव सर्वत्र तथा स्थितिमनुभावयित्र्या स्वसद्भावं सर्वतो विनिश्चित्य सर्वभूतेषु प्रत्यग्रूपेण वर्तमानमात्मानं स्वमेकमेव समीक्षते सम्यगनुभवति । एवं सर्वभूतेष्वात्मैकत्वं विज्ञाय बाह्यनिर्विकल्पसमाधिनिष्ठानिष्पन्नाधिष्ठानयाथात्म्यविज्ञानबलेनात्मन्येव परिपूर्णे सच्चिदानन्दैकरसे निर्विकल्पे निराकारे निर्विशेषे स्वस्वरूपे सर्वभूतान्यव्याकृतादीनि स्थूलान्तानि सकार्याण्यात्ममात्राण्येव समीक्षते । यथाऽधिष्ठानविवेकविज्ञानेन घटशरावादीनि मृन्मात्राणि यथा जलतरङ्गफेनबुद्बुदादीनि मरुन्मात्राणि, यथा सर्पशिरडरःपृच्छादीनि रज्जुमात्राणि समीक्षते विवेकी पुरुषः, तथा ब्रह्मविदपि योगानुष्ठानसमुत्पन्नाप्रतिबद्धाद्वैतात्मविज्ञानबलेन सर्वाण्यपि च भूतान्यधिष्ठानाज्ञानतः प्रतीतान्यात्ममात्राण्येव समीक्षते । अहमेवेदं सर्वमिति सर्वमात्मानमेव साक्षादनुभवति नतु स्वस्मात्तेषां पृथक् सत्तां पश्यति, एवमाधाराधेयोभयात्मना प्रतीतमात्मानं नित्यशुद्धबुद्धमुक्तस्वभावमेकमेवाद्वितीयं निष्कलं निष्क्रियं शान्तमनन्तमपारसुखं पश्यति सर्वसंसारदुःखनिर्मुक्तमत इदमेव दर्शनं मुक्तेः परमकारणमिति सूचितं भवति । नतु योगः सांख्यं कर्म च स्तोत्रमन्त्रजपादि च । तथाच श्रुतिः- ‘सर्वभूतेषु चात्मानं सर्वभूतानि चात्मनि । संपश्यन् ब्रह्म परमं याति नान्येन हेतुना’ इति । एतेन संसारसागरनिमग्नात्मोद्धरणाय मुमुक्षोर्विदेहकैवल्यार्थिनः समाधिरवश्यं कर्तव्य इति सिद्धम् ।  
+सर्वभूतस्थमिति । पुरुषं परमपुरुषार्थेन योजयति संघटयतीति योगः बहुजन्मकृतं पुण्यपुञ्जपरिपाकजन्यं प्रत्यग्दर्शनम् यस्मिन्सत्येवाप्रतिबन्धेन पुरुषस्य मोक्षस्तेन योगेन सम्यग्दर्शनेनैव युक्तः आत्मा मनो यस्य स योगयुक्तात्मा ब्रह्माकाराकारितान्तःकरणस्तत एव समदर्शनः समं समभावापन्नं विशेषग्रहणनिर्मुक्तं चिरकालयोगाभ्यासवशात्सर्वत्र सन्मात्रग्रहणशीलं दर्शनं यस्य स समदर्शनो ब्रह्मवित्तमः स्वयं सर्वभूतस्थं भवन्तीति भूतानि अधिष्ठानाग्रहणदोषेण ततः पृथक्सत्तावन्तीव प्रतीयमानान्यव्याकृतादीनि ब्रह्मादिस्तम्बान्तानि च यानि तेषु सर्वेषु भूतेषु ब्रह्माण्डे सूर्यवद्देहेषु प्रदीपवद् घटादिष्वाकाशवद्विकारात्मना तिष्ठतीति सर्वभूतस्थमात्मानं यथास्मिन् कार्यकारणसंघाते देहेन्द्रियप्राणमनोबुद्ध्यादीनां तद्धर्मतत्कर्मतदवस्थानां च साक्षित्वे सर्वप्रकाशकत्वेनाहमर्थतया निरभिमानेनाहं तिष्ठामि तथैव सर्वभूतेष्वपि भूततदवस्थातद्धर्मतत्कर्मादीनां साक्षित्वेन प्रकाशत्वेनाहमर्थत्वेनाविकारात्मनाहमेवैकरूपेण चैतन्यात्मना तिष्ठामीत्येवं भूतानुभूत्या स्वस्यैव सर्वत्र तथा स्थितिमनुभावयित्र्या स्वसद्भावं सर्वतो विनिश्चित्य सर्वभूतेषु प्रत्यग्रूपेण वर्तमानमात्मानं स्वमेकमेव समीक्षते सम्यगनुभवति । एवं सर्वभूतेष्वात्मैकत्वं विज्ञाय बाह्यनिर्विकल्पसमाधिनिष्ठानिष्पन्नाधिष्ठानयाथात्म्यविज्ञानबलेनात्मन्येव परिपूर्णे सच्चिदानन्दैकरसे निर्विकल्पे निराकारे निर्विशेषे स्वस्वरूपे सर्वभूतान्यव्याकृतादीनि स्थूलान्तानि सकार्याण्यात्ममात्राण्येव समीक्षते । यथाऽधिष्ठानविवेकविज्ञानेन घटशरावादीनि मृन्मात्राणि यथा जलतरङ्गफेनबुद्बुदादीनि मरुन्मात्राणि, यथा सर्पशिरडरःपृच्छादीनि रज्जुमात्राणि समीक्षते विवेकी पुरुषः, तथा ब्रह्मविदपि योगानुष्ठानसमुत्पन्नाप्रतिबद्धाद्वैतात्मविज्ञानबलेन सर्वाण्यपि च भूतान्यधिष्ठानाज्ञानतः प्रतीतान्यात्ममात्राण्येव समीक्षते । अहमेवेदं सर्वमिति सर्वमात्मानमेव साक्षादनुभवति नतु स्वस्मात्तेषां पृथक् सत्तां पश्यति, एवमाधाराधेयोभयात्मना प्रतीतमात्मानं नित्यशुद्धबुद्धमुक्तस्वभावमेकमेवाद्वितीयं निष्कलं निष्क्रियं शान्तमनन्तमपारसुखं पश्यति सर्वसंसारदुःखनिर्मुक्तमत इदमेव दर्शनं मुक्तेः परमकारणमिति सूचितं भवति । नतु योगः सांख्यं कर्म च स्तोत्रमन्त्रजपादि च । तथाच श्रुतिः- ऽसर्वभूतेषु चात्मानं सर्वभूतानि चात्मनि । संपश्यन् ब्रह्म परमं याति नान्येन हेतुनाऽ इति । एतेन संसारसागरनिमग्नात्मोद्धरणाय मुमुक्षोर्विदेहकैवल्यार्थिनः समाधिरवश्यं कर्तव्य इति सिद्धम् ।  
 उक्तरीत्या स्वात्मनः सर्वभूतस्थत्वं सर्वभूताधारत्वं च पश्यतो ब्रह्मविदश्च स्वस्य च स्वरूपेणैकत्वं बोधयितुं स्वस्यापि सर्वभूतस्थत्वं सर्वभूताधिवासत्वं च सूचयन्नेवमीश्वरस्य स्वस्य च स्वरूपेणैकत्वमेवाप्रतिबद्धवृत्त्या पश्यतो ब्रह्मविद्यतेस्तद्दर्शनस्य फलमाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-सर्वेति । संप्रज्ञातसमाधियोगेन युक्तः आत्मा ऽन्तःकरणं यस्य सो ऽयं योगयुक्तात्मा योगी स्वाविद्याद्वयविजृम्भितानन्तकोटिपिण्डाण्डोपेतब्रह्माण्डपटलाढ्याविद्यापादे सर्वत्र सर्वदा निम्नोन्नतत्वेन विषमभावं गते ऽपि तस्य त्रिपाद्ब्रह्माव्यतिरिक्तत्वेन समं त्रिपाद्ब्रह्माहमस्मीति दर्शनं ज्ञानं यस्य सोऽयं समदर्शनो भूत्वा स्वमात्मानं सर्वभूतस्थं सर्वेषां भूतानां प्रत्यग्रूपत्वेन ब्रह्मादिस्तम्बान्तहृदयाम्बुजमध्यस्थं पुनर्विनिमयेन ब्रह्मादिस्तम्बान्तभूतानि स्वस्मिन्प्रत्यगभिन्ने परमात्मनि चाभेदेनेक्षते । तदा ऽसंप्रज्ञातसमाधियोगी भवति । निष्कामकर्मयोगानुष्ठानजनितचित्तशुद्धिगम्यप्रत्यगभिन्नब्रह्मज्ञानप्राप्ये मयि सर्वं वसत्यहं सर्वत्र वसामीति प्रबोधबलेनाविद्याद्वयनिवृत्तितो निरतिशयानन्दलक्षणो मोक्षो भवतीत्यर्थः ।  
-एवमात्मैकत्वदर्शनस्य फलमाह-
+सर्वेति ।  
+संप्रज्ञात-समाधियोगेन युक्तः आत्मा ऽन्तःकरणं यस्य सो ऽयं योग-युक्तात्मा योगी  
+स्वाविद्या-द्वय-विजृम्भितानन्त-कोटि-पिण्डाण्डोपेत-ब्रह्माण्ड-पटलाढ्या-विद्या-पादे सर्वत्र सर्वदा निम्नोन्नतत्वेन विषम-भावं गते ऽपि तस्य त्रिपाद् ब्रह्माव्यतिरिक्तत्वेन समं त्रिपाद् ब्रह्माहमस्मीति दर्शनं ज्ञानं यस्य सो ऽयं सम-दर्शनो भूत्वा  
+स्वम् आत्मानं सर्व-भूतस्थं सर्वेषां भूतानां प्रत्यग्-रूपत्वेन  
+ब्रह्मादि-स्तम्बान्त-हृदयाम्बुजमध्यस्थं पुनर् विनिमयेन  
+ब्रह्मादि-स्तम्बान्त-भूतानि स्वस्मिन् प्रत्यगभिन्ने परमात्मनि चाभेदेनेक्षते ।  
+तदा ऽसंप्रज्ञात-समाधियोगी भवति ।  
+निष्कामकर्म-योगानुष्ठान-जनित-चित्त-शुद्धि-गम्य-प्रत्यगभिन्न-ब्रह्म-ज्ञान-प्राप्ये  
+मयि सर्वं व सत्य् अहं सर्वत्र वसामीति प्रबोध-बलेनाविद्या-द्वय-निवृत्तितो निरतिशयानन्द-लक्षणो मोक्षो भवतीत्यर्थः ।  
+एवम् आत्मैकत्व-दर्शनस्य फलमाह-
+</details>
 </details>
 </details>
 

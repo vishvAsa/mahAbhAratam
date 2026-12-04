@@ -16,9 +16,11 @@ title = "13 विधिहीनमसृष्टान्नम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 विधिहीनमसृष्टान्नं मन्त्रहीनमदक्षिणम्।  
 श्रद्धाविरहितं यज्ञं तामसं परिचक्षते॥17.13॥
+</details>
 </details>
 
 </div>
@@ -26,25 +28,213 @@ title = "13 विधिहीनमसृष्टान्नम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.13॥**विधिहीनं** ब्राह्मणोक्तविधिहीनं सदाचारयुक्तैर् विधिविद्भिर् ब्राह्मणैर् यजस्य इत्य् उक्तिहीनम् इत्यर्थः। **असृष्टान्नम्** अचोदितद्रव्यम्। **मन्त्रहीनम् अदक्षिणं श्रद्धाविरहितं** च **यज्ञं तामसं परिचक्षते। अथ तपसो गुणतस् त्रैविध्यं वक्तुं तस्य शरीरवाङ्मनोभिर् निष्पाद्यतया तत्स्वरूपभेदं तावद् आह --**
-</details>
+॥17.13॥ **विधि-हीनं** ब्राह्मणोक्त-विधि-हीनं सदाचार-युक्तैर् विधि-विद्भिर् ब्राह्मणैर् "यजस्व" इत्य् उक्ति-हीनम् इत्य् अर्थः।  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥17.13॥ असृष्टान्नत्वमन्त्रहीनत्वाद्युक्त्यैव चोदितप्रकारविहीनत्वसिद्धेरत्रविधिहीनम् इत्ययथाशास्त्रत्वं न विवक्षितम् अन्यस्य चावश्यापेक्षितस्य हानिरिह सूचयितुमुचितेत्यभिप्रायेणाऽऽह -- ब्राह्मणोक्तिहीनमिति। शास्त्रोदित एवार्थः सद्भिरनुशिष्टोऽनुष्ठेय इतीममर्थं विवृणोति -- सदाचारेति। लोभातिशयाद्दक्षिणाया अप्यभावे अन्नदानाभावस्य कैमुत्यसिद्धत्वात्अदक्षिणम् इत्यनेनैवान्नादानादेरुपलक्षणात् असृष्टशब्दस्वारस्याद्दोषातिशयख्यापनोपयोगाच्च। असृष्टान्नशब्देन शूद्रप्रतिग्रहादिविवक्षामाहअचोदितद्रव्यमिति। यज्ञार्थं सृष्टमिह सृष्टशब्देन विवक्षितं न्यायागतमित्यर्थः। तदन्यदसृष्टं; यथा -- न यज्ञार्थं धनं शूद्राद्विप्रो भिक्षेत धर्मवित्। यजमानो हि भिक्षित्वा प्रेत्य चण्डालतां व्रजेत् इति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.13 They say that sacrifice is Tamasa, which is bereft of the authority of injunction of Brahmanas of learning and good conduct as 'Do this sacrifice,' which is 'Asrstanna' viz., which uses offerings
-(materials) not sanctioned by the Sastras; which is performed without recitation of hymns; and which is bereft of gifts and faith. Now, to explain the threefold division of austerities according to their source in the Gunas, Sri Krsna describes their differences in respect of the body, speech and mind:
+They say that sacrifice is Tamasa, which is bereft of the authority of injunction of Brahmanas of learning and good conduct as 'Do this sacrifice,'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+असृष्टान्नत्व-मन्त्र-हीनत्वाद्य्-उक्त्यैव चोदित-प्रकार-विहीनत्व-सिद्धेर् अत्र **विधि-हीनम्** इत्य् अयथा-शास्त्रत्वं न विवक्षितम्,  
+अन्यस्य चावश्यापेक्षितस्य हानिर् इह सूचयितुम् उचितेत्य् अभिप्रायेणाऽऽह -- **ब्राह्मणोक्ति-हीनम्** इति।  
+शास्त्रोदित एवार्थः सद्भिर् अनुशिष्टोऽनुष्ठेय इतीमम् अर्थं विवृणोति -- **सदाचारेति**।
+</details>
+</details>
+
+**असृष्टान्नम्** अचोदित-द्रव्यम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+which is 'Asrstanna' viz., which uses offerings
+(materials) not sanctioned by the Sastras;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+लोभातिशयाद् दक्षिणाया अप्य् अभावे अन्न-दानाभावस्य कैमुत्य-सिद्धत्वाद् **अदक्षिणम्** इत्य् अनेनैवान्नादानादेर् उपलक्षणात्,  
+असृष्ट-शब्द-स्वारस्याद् दोषातिशय-ख्यापनोपयोगाच् च।  
+
+असृष्टान्न-शब्देन शूद्र-प्रतिग्रहादि-विवक्षामाह -- **अचोदित-द्रव्यम्** इति।  
+यज्ञार्थं सृष्टम् इह सृष्ट-शब्देन विवक्षितं न्यायागतम् इत्य् अर्थः। तद्-अन्यद् असृष्टं; यथा --  
+
+> न यज्ञार्थं धनं शूद्राद् विप्रो भिक्षेत धर्म-वित्।  
+> यजमानो हि भिक्षित्वा प्रेत्य चण्डालतां व्रजेत् इति।
+</details>
+</details>
+
+**मन्त्र-हीनम् अदक्षिणं श्रद्धा-विरहितं** च **यज्ञं तामसं परिचक्षते।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+which is performed without recitation of hymns; and which is bereft of gifts and faith.
+</details>
+</details>
+
+अथ तपसो गुणतस् त्रैविध्यं वक्तुं तस्य शरीर-वाङ्-मनोभिर् निष्पाद्यतया तत्-स्वरूप-भेदं तावद् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Now, to explain the threefold division of austerities according to their source in the Gunas, Sri Krsna describes their differences in respect of the body, speech and mind:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That Yajña, they say, is Tāmasa, which is void of authority, which is devoid of earned food, devoid of Mantra and money-gifts; and devoid of faith.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P26]] Sloka 17.13 17.13
+
+विधिहीनमसृष्टा  
+विधिहीनमसृष्टान्नंन्नंन्नंन्नं मन्त्रहीनमदक्षिणम्  
+मन्त्रहीनमदक्षिणम्  
+मन्त्रहीनमदक्षिणम् ।  
+श्रद्धाविरहितं  
+श्रद्धाविरहितं यज्ञं  
+यज्ञं  
+यज्ञं तामसं  
+तामसं  
+तामसं परिचक्षते  
+परिचक्षते  
+परिचक्षते ।।।।।।।। 13 ॥  
+विधिहीनम् Not having permission of learned Brahmins असृष्टान्नं performed with substances not  
+permitted by Shastra मन्त्रहीनम् with mantras not ordained for yajnas अदक्षिणं bereft of proper  
+dakshinaa or gifts श्रद्धाविरहितं यज्ञं तामसं परिचक्षते such Yajna performed without shraddhaa is said  
+
+to be taamasa.
+
+विधिहीनं  
+विधिहीनं – ब्राह्मणोब्र  
+ाह्मणोब्र  
+ाह्मणोक्ति  
+क्ति  
+क्तिहिनं  
+हिनं  
+, सदाचारयुक्तैः  
+सदाचारयुक्तैः  
+सदाचारयुक्तैः विधिविद्भिः  
+विधिविद्भिः  
+विधिविद्भिः ब्राह्मणैःब्र  
+ाह्मणैःब्र  
+ाह्मणैः यजस्व  
+यजस्व  
+यजस्व इति  
+इति  
+इति उक्तिहीनम्  
+उक्तिहीनम्  
+उक्तिहीनम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । असृष्टान्नम्  
+असृष्टान्नम्  
+
+–
+
+अचोदितद्रव्य  
+म्  
+,मन्त्रहीनम्  
+न्त्रहीनम्  
+न्त्रहीनम् अदक्षिणं  
+अदक्षिणं  
+, श्रद्धाविरहितं  
+श्रद्धाविरहितं  
+श्रद्धाविरहितं च यज्ञं  
+यज्ञं  
+यज्ञं तामसं  
+तामसं  
+तामसं परिचक्षते  
+परिचक्षते  
+परिचक्षते ।  
+विधिहीनं  
+विधिहीनं – ब्राह्मणोब्र  
+ाह्मणोब्र  
+ाह्मणोक्ति  
+क्ति  
+क्तिहिनं  
+हिनं  
+
+, - Vidhiheenam means not having explicit permission of Brahmins for Vidhiheenam means not having explicit permission of Brahmins for going ahead with the yajna.
+
+सदाचारयुक्तैः  
+सदाचारयुक्तैः विधिविद्भिः  
+विधिविद्भिः  
+विधिविद्भिः ब्राह्मणैःब्र  
+ाह्मणैःब्र  
+ाह्मणैः यजस्व  
+यजस्व  
+यजस्व इति  
+इति  
+इति उक्तिहीनम्  
+उक्तिहीनम्  
+उक्तिहीनम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – That means Brahmins who are of good  
+
+That means Brahmins who are of good conduct, and Brahmvits not telling ‘go ahead and perform the Yajna’ when requested for permission.
+
+असृष्टान्नम्  
+– अचोदितद्रव्य  
+म्  
+अचोदितद्रव्य  
+
+– Performed with dravyas or substances which are not enjoined by shastra.
+
+मन्त्रहीनम्  
+मन्त्रहीनम् अदक्षि  
+अदक्षि  
+अदक्षिणंणंणंणं, - Without reciting mantras and without offering dakshina or gifts,  
+
+Without reciting mantras and without offering dakshina or gifts,
+
+श्रद्धाविरहितं  
+श्रद्धाविरहितं – devoid of shraddhaa  
+
+devoid of shraddhaa
+
+च यज्ञं  
+यज्ञं  
+यज्ञं तामसं  
+तामसं  
+तामसं परिचक्षते  
+परिचक्षते  
+
+– Such yajna is said to be taamasa yajna.
+
+Page 26 of 48 [[P27]] Taamasa Yajna is inferior to Raajasa and Saatvika yajnas. Saatvika yajna is ordained in Shastra. Raajasa yajna is also ordained in shastra but performed for own benefits. Taamasa is without vidhi – not ordained in shastra.
+
+विधिहीनम् – This does not mean अयथाशास्त्रत्व because that is told by मन्त्रहीनमदक्षिणम् etc. So this  
+means lack of something else which is necessary for Yajna – and that is explained as - ब्र  
+ाह्मणोक्तिहिनं, सदाचारयुक्तैः विधिविद्भिः ब्राह्मणैः यजस्व इति उक्तिहीनम् – that means what is ordained in  
+
+shastra only is to be performed with the permission of learned Brahmins. For any shastriya
+
+karma, before starting we seek permission from sadas – नम: सदसे नम: सदसस्पतये etc There should  
+be some learned Brahmins forming the sadas for any karma. It is said सदस्यं सप्तदशं समामनन्ति. We  
+request them in order to perform this karma मम योग्यतासिद्धिमनुग्रहाण – they say तथास्तु,  
+योग्यतासिद्धिरस्तु – with such explicit permission we should start the yajna. If such permission is  
+
+absent, such yajna becomes taamasa.
+
+असृष्टान्नम् – The word अदक्षिणम् itself indicates अन्नदान and others also. So this is not about  
+
+annadaana as explained in other commentaries. One should not take materials etc from those who have not earned them in the righteous manner for performing yajnas. So performing Yajnas
+
+with materials not ordained in shastra becomes taamasa. Meaning of सृष्टम् is यज्ञार्थं सृष्टम् – means  
+न्यायागतम् – earned through righteous means and includes whatever is received from others who  
+have earned thru righteous means. What is other than that is असृष्टम् – It is said in manusmruti न  
+यज्ञार्थं धनं शूद्राद्विप्रो भिक्षेत धर्मवित् । यजमानो हि भिक्षित्वा प्रेत्य चण्डालतां व्रजेत् (मनु. 11-24).  
+
+Sloka
 </details>
 </details>
 
@@ -53,6 +243,15 @@ title = "13 विधिहीनमसृष्टान्नम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.13॥ --,**विधि-हीनं** यथा-चोदित-विपरीतम्; **असृष्टान्नं** ब्राह्मणेभ्यो न सृष्टं न दत्तम् अन्नं यस्मिन् यज्ञे  
+सः असृष्टान्नः तम् असृष्टान्नम्; मन्त्र-हीनं मन्त्रतः स्वरतो वर्णतो वा वियुक्तं **मन्त्र-हीनम्; अदक्षिणम्** उक्त-दक्षिणा-रहितम्; **श्रद्धाविरहितं यज्ञं तामसं परिचक्षते** तमो-निर्वृत्तं कथयन्ति॥  
+अथ इदानीं तपः त्रि-विधम् उच्यते
+--,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.13॥ --,**विधिहीनं** यथाचोदितविपरीतम्; **असृष्टान्नं** ब्राह्मणेभ्यो न सृष्टं न दत्तम् अन्नं यस्मिन् यज्ञे सः असृष्टान्नः तम् असृष्टान्नम्; मन्त्रहीनं मन्त्रतः स्वरतो वर्णतो वा वियुक्तं **मन्त्रहीनम्; अदक्षिणम्** उक्तदक्षिणारहितम्; **श्रद्धाविरहितं यज्ञं तामसं परिचक्षते** तमोनिर्वृत्तं कथयन्ति॥ अथ इदानीं तपः त्रिविधम् उच्यते
@@ -88,38 +287,53 @@ stated the three kinds of austerity:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.13॥ विधिहीनं शास्त्रोक्तविधिहीनम्। असृष्टं न दत्तमन्नं यस्मिन् तं
+॥17.13॥ विधि-हीनं शास्त्रोक्त-विधि-हीनम्।  
+असृष्टं न दत्तमन्नं यस्मिन् तं
 असृष्टान्नम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.13॥ एवं फलाभिसंधिपूर्वकमनुष्ठीयमानत्वात् चित्तशुद्य्धजनकत्वेऽपि
-यथाशास्त्रमनुष्ठीयमानत्वात् स्वर्गादिफलोत्पादकं लोके
-धार्मिकत्वाख्यातिकरं च राजसयज्ञमुक्त्वा
-दृष्टादृष्टफलशून्यमयथाशास्त्रमनुष्ठीयमानं सर्वथा हेयं तामसं यज्ञमाह --
-विधिहीनं यथाचोदितविपरीतं शास्त्रोक्तविधितो विपर्ययेणानुष्ठीयमानं;
-असृष्टान्नं ब्राह्मणेभ्यो न सृष्टं न निष्पादितमन्नं यस्मिस्तं;
-मन्त्रहीनं स्वरतो वर्णतश्च मन्त्रैर्वियुक्तं; मन्त्रैर्वियुक्तं;
-अदक्षिणं यथोक्तदक्षिणावर्जितं श्रद्धया भक्त्यास्तिक्यलक्षणया विरहितं
+॥17.13॥ एवं फलाभिसंधि-पूर्वकम् अनुष्ठीयमानत्वात् चित्तशुद्य्धजनकत्वेऽपि
+यथा-शास्त्रम् अनुष्ठीयमानत्वात् स्वर्गादि-फलोत्पादकं लोके
+धार्मिकत्वाख्यातिकरं च राजस-यज्ञम् उक्त्वा
+दृष्टाद् ऋष्ट-फल-शून्यम् अयथा-शास्त्रम् अनुष्ठीयमानं सर्वथा हेयं तामसं यज्ञम् आह --
+विधि-हीनं यथाचोदित-विपरीतं शास्त्रोक्त-विधितो विपर्ययेणानुष्ठीयमानं;
+असृष्टान्नं ब्राह्मणेभ्यो न सृष्टं न निष्पादितम् अन्नं यस्मिस् तं;
+मन्त्र-हीनं स्वरतो वर्णतश् च मन्त्रैर् वियुक्तं; मन्त्रैर् वियुक्तं;
+अदक्षिणं यथोक्त-दक्षिणा-वर्जितं श्रद्धया भक्त्य्-आस्तिक्य-लक्षणया विरहितं
 यज्ञं तामसं परिचक्षते शिष्टाः कथयन्ति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.13॥ विधिहीनमिति। यथाशास्त्रबोधितविपरीतमन्नदानहीनं स्वरतो वर्णतश्च
-मन्त्रहीनं यथोक्तदक्षिणाहीनमृत्विग्द्वेषादिना श्रद्धारहितं तामसं यज्ञं
-परिचक्षते शिष्टाः। विधिहीनत्वाद्येकैकविशेषणः पञ्चविधः
-सर्वविशेषणसमुच्चयेन चैकविध इति षट् द्वित्रिचतुर्विशेषणसमुच्चयेन च बहवो
-भेदास्तामसयज्ञस्य ज्ञेयाः। राजसे यज्ञेऽन्तःकरणशुद्ध्यभावेऽपि
-फलोत्पादकमपूर्वमस्ति यथाशास्त्रमनुष्ठानात्; तामसे
-त्वयथाशास्त्रानुष्ठानान्न किमप्यपूर्वमस्तीत्यतिशयः।
+॥17.13॥ विधि-हीनम् इति।  
+यथा-शास्त्र-बोधित-विपरीतम् अन्न-दान-हीनं स्वरतो वर्णतश् च
+मन्त्र-हीनं यथोक्त-दक्षिणाहीनमृत्विग्-द्वेषादिना श्रद्धारहितं तामसं यज्ञं
+परिचक्षते शिष्टाः।  
+विधि-हीनत्वाद्य्-एकैक-विशेषणः पञ्चविधः
+सर्व-विशेषण-समुच्चयेन चैकविध इति षट् द्वित्रिचतुर्-विशेषण-समुच्चयेन च बहवो
+भेदास् तामसयज्ञस्य ज्ञेयाः।  
+राजसे यज्ञे ऽन्तःकरण-शुद्ध्य्-अभावे ऽपि
+फलोत्पादकम् अपूर्वम् अस्ति यथा-शास्त्रमनुष्ठानात्; तामसे
+त्वयथा-शास्त्रानुष्ठानान्न किम् अप्य् अपूर्वमस्तीत्यतिशयः।
 </details>
-
 
 <details><summary>रामरायः - १३</summary>
 
-विधिहीनमिति। चोदितमनतिक्रम्य वर्तमानं यथाचोदितं, तस्माद्विपरीतं यथाचोदितविपरीतं विधिविरुद्धमित्यर्थः। मन्त्रहीन- मिति। मन्त्रान् यद्यपि पठन्ति, तथापि स्वरवर्णविपर्ययेण पठन्ति, अत उक्तम्— मन्त्रहीनमिति। स्वरवर्णविपर्ययरहितमन्त्ररहित- मित्यर्थः। इदमेवाह— स्वरतो वर्णतश्च वियुक्तमिति। मन्त्रशब्दोऽत्र तद्गतस्वरवर्णपरः। यद्वा स्वरवर्णातिरिक्तमन्त्रपदार्थाभावात् स्वरयुक्तवर्णसमुदायो मन्त्रः। तेन हीनोऽयं यज्ञः स्वरतो वर्णतश्च वियुक्त इति। श्रद्धाविरहितमिति। तामसश्रद्धावत्त्वेऽप्येषां तामस- श्रद्धाया देवपूजायामनुपयुक्तत्वात् सात्त्विकश्रद्धायाश्चाभावादिति भावः। यद्वा भूतप्रेतादिपूजायामेवैषां तामसी श्रद्धा, न तु यज्ञे इति भावः॥१३॥
+विधि-हीनम् इति।  
+चोदितम् अनतिक्रम्य वर्तमानं यथाचोदितं, तस्माद् विपरीतं यथाचोदित–विपरीतं विधिविरुद्धमित्य् अर्थः।  
+मन्त्रहीन- मिति।  
+मन्त्रान् यद्यपि पठन्ति, तथापि स्वर-वर्ण-विपर्ययेण पठन्ति,  
+अत उक्तम्— मन्त्र-हीनम् इति।  
+स्वरवर्णविपर्ययरहितमन्त्ररहित- मित्य्-अर्थः।  
+इदमेवाह— स्वरतो वर्णतश् च वियुक्तम् इति।  
+मन्त्र-शब्दो ऽत्र तद् गत–स्वर-वर्ण-परः।  
+यद् वा स्वर-वर्णातिरिक्त-मन्त्र-पदार्थाभावात् स्वर-युक्त–वर्ण-समुदायो मन्त्रः।  
+तेन हीनो ऽयं यज्ञः स्वरतो वर्णतश् च वियुक्त इति।  
+श्रद्धाविरहितम् इति।  
+तामसश्रद्धावत्त्वेऽप्येषां तामस- श्रद्धाया देवपूजायामनुपयुक्तत्वात् सात्त्विक-श्रद्धायाश् चाभावाद् इति भावः।  
+यद् वा भूत-प्रेतादि-पूजायामेवैषां तामसी श्रद्धा, न तु यज्ञे इति भावः॥१३॥
 
 [[८३१]]
 </details>
@@ -131,14 +345,19 @@ They declare that worship to be Tâmasic which is contrary to the ordinances, in
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-विधिहीनमिति । स्पष्टोऽर्थः ।  
-शारीरादिभेदेन तपसस्त्रैविध्यमाह-
+विधि-हीनम् इति ।  
+स्पष्टो ऽर्थः ।  
+शारीरादि-भेदेन तपसस्त्रैविध्यमाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-विधिहीनमिति । चोदनास्पर्शानर्हत्वात् विधिहीनम्, ब्राह्मणादिभ्यो यस्मिन्यज्ञे ऽन्नमसृष्टमदत्तं सो ऽयमसृष्टान्नस्तम्, मन्त्रैर्हीनम्, तत्र हेतुरदक्षिणम् उक्तिमात्रदक्षिणं पश्चाद्दास्याम इति, अत एव श्रद्धाविरहितं च यज्ञं तामसमिति शिष्टाः परिचक्षते कथयन्ति । ऐहिकामुष्मिकफलवैरल्यात् राजसतामसयज्ञौ सात्त्विकैः त्याज्यावित्यर्थः ।  
-अथेदानीं शारीरादिभेदेन तपसस्त्रैविध्यमुच्यते—देवेति त्रिभिः ।
+विधि-हीनम् इति ।  
+चोदनास्पर्शानर्हत्वात् विधि-हीनम्, ब्राह्मणादिभ्यो  
+यस्मिन् यज्ञे ऽन्नमसृष्टमदत्तं सो ऽयमसृष्टान्नस्तम्, मन्त्रैर् हीनम्, तत्र हेतुरदक्षिणम् उक्ति-मात्र-दक्षिणं पश्चाद्दास्याम इति, अत एव श्रद्धाविरहितं च यज्ञं तामसम् इति शिष्टाः परिचक्षते कथयन्ति ।  
+ऐहिकामुष्मिक-फल-वैरल्यात् राजस-तामस-यज्ञौ सात्त्विकैः त्याज्यावित्यर्थः ।  
+अथेदानीं शारीरादि-भेदेन तपसस्त्रैविध्यमुच्यते—देवेति त्रिभिः ।
+</details>
 </details>
 </details>
 
@@ -170,7 +389,7 @@ They declare it Tâmasa Yagna—that which is performed without rules, without t
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥17.11 -- 17.13॥ अफलेत्यादि परिचक्षते इत्यन्तम्। मनः समाधाय निश्चयेनानुसंधाय। दम्भार्थमपीति -- दंभः लोको +++(N लोके )+++ मामेवं -- विधं जानीयादिति। विधिहीनमिति -- शास्त्रोक्तक्रियाविहीनम् तदेवासृष्टान्नादिभिर्विशेषणैर्वितन्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -352,3 +571,17 @@ They call that sacrifice dark, which is against the ordinances (of scripture), i
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P160]] SLOKAM 13  
+विधिहीनमसृष्टान्नं मन्त्रहीनमदक्षिणम्।  
+श्रद्धाविरहितं यज्ञं तामसं परिचक्षते॥  
+vidhihInam asrshTa annam mantrahInam adakshiNam ।  
+SraddhAvirahitam yaj~nam tAmasam paricakshate ॥  
+Meaning:  
+
+The tAmasic is the one done without scriptural sanction, with no offering of food, without proper chanting of mantrAs and without gifts to priests and without faith.
+
+Comments: This is exactly what was described in the previous chapter in sloka 16 as the one done by the Asurik. In modern days we find that in many places the rituals have become a matter of routine with the priests also becoming mercenary and the householders treat the rituals as a necessary evil to be done with as quickly as possible. It is better not to do the rituals at all rather than doing them without the proper respect to the mantrAs and the injunctions in the sAstrAs. To give dakshiNa or the gift to the priests and others if neglected or done without respect does not bring any result.
+</details>

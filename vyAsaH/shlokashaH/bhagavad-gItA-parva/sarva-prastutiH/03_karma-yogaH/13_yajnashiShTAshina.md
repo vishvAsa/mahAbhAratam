@@ -16,9 +16,11 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/13_yajnashiShTAshina.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः।  
 भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात्॥3.13॥
+</details>
 </details>
 
 </div>
@@ -26,39 +28,935 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/03_karma-yogaH/13_yajnashiShTAshina.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-तद् एव विवृणोति -
+तद् एव विवृणोति --
 
-॥3.13॥ इन्द्राद्यात्मना ऽवस्थित-परम-पुरुषाराधनार्थतयैव  
+॥3.13॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥3.13॥ पुनरुक्ति-परिहारायार्थान्तर-परत्व-व्युदासाय चाह -- **तद् एव विवृणोतीति**।  
+तत्र पूर्वार्धं "श्रेयः परम् अवाप्स्यथ" \[3।11\] इत्यस्य प्रकार-कथनम्,  
+उत्तरार्धं तु "**तैर् दत्तान्**" इत्य्-आद्य्-उक्त-चोरत्व-प्रपञ्चन-रूपम्।
+</details>
+</details>
+
+इन्द्राद्यात्मनावस्थित-परम-पुरुषाराधनार्थतयैव  
 द्रव्याण्य् उपादाय  
 विपच्य  
-तैर् यथावस्थितं परमपुरुषम् आराध्य  
-तच्छिष्टाशनेन ये शरीरयात्रां कुर्वते  
-ते त्व् अनादिकालोपार्जितैः **किल्बिषैः**  
-आत्म-याथात्म्यावलोकन-विरोधिभिः सर्वैर् विमुच्यन्ते। 
+तैर् यथावस्थितं परम-पुरुषम् आराध्य  
+तच्-छिष्टाशनेन ये शरीर-यात्रां कुर्वते
 
-**ये तु** परमपुरुषेणेन्द्राद्यात्मना स्वाराधनाय दत्तानाम्  
-आत्मार्थतयोपादाय विपच्याश्नन्ति  
-ते पापात्मानो **ऽघम्** एव भुञ्जते। 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
 
-अघपरिणामित्वाद् अघम् इत्य् उच्यते।  
-आत्मावलोकन-विमुखा नरकाय एव पच्यन्ते।
+यज्ञाकृष्ट-यष्टव्याद्याकार-विशेष-कथनम् -- **इन्द्राद्यात्मनेत्यादि**।  
+अवधारणेन केवलेन्द्राद्यर्थत्व-स्वार्थत्वयोर् व्यवच्छेदः।  
+द्रव्योपादान-पचन-दशयोर् अपि परम-पुरुषाराधनार्थत्व-बुद्धिः कार्येति ज्ञापनाय --  
+**द्रव्याण्य् उपादायेत्याद्य्** उक्तम्।  
+एतच् च "ये पचन्ति" इत्य् एतद्-व्यतिरेक-लब्धम्।  
+केवलेन्द्राद्याराधनस्यापि वस्तुतः परम-पुरुषाराधन-रूपत्वाद् अत्र तद्-व्यच्छेदाय  
+तत्तद्-देवता-यजनस्य परम-पुरुष-पर्यन्तत्व-सिद्धये च -- **यथावस्थितम्** इत्य् उक्तम्।
+
+यज्ञ-शिष्टम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञ-शिष्टाशिनः**।  
+राग-प्राप्त-शरीर-यात्रा यज्ञ-शिष्टेनैव कार्येति नियमः।  
+**सन्तः** यज्ञ-शिष्टाशिन एव वर्तमाना इत्य् अर्थः।  
+तद् एतद् उच्यते -- **शरीर-यात्रां कुर्वते** इति।  
+यद् वा **सन्तः** इति पदम् उत्तरार्धस्थ-पाप-शब्द-प्रति-स्थानीयत्वात् साधु-विषयम्।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+ते त्व् अनादि-कालोपार्जितैः **किल्बिषैः**  
+आत्म-याथात्म्यावलोकन-विरोधिभिः सर्वैर् विमुच्यन्ते।
 
-॥3.13॥ पुनरुक्तिपरिहारायार्थान्तरपरत्वव्युदासाय चाह तदेव विवृणोतीति। तत्र पूर्वार्धंश्रेयः परमवाप्स्यथ 3।11 इत्यस्य प्रकारकथनम् उत्तरार्धं तुतैर्दत्तान् इत्याद्युक्तचोरत्वप्रपञ्चनरूपम्। यज्ञाकृष्टयष्टव्याद्याकारविशेषकथनम् इन्द्राद्यात्मनेत्यादि। अवधारणेन केवलेन्द्राद्यर्थत्वस्वार्थत्वयोर्व्यवच्छेदः। द्रव्योपादानपचनदशयोरपि परमपुरुषाराधनार्थत्वबुद्धिः कार्येति ज्ञापनायद्रव्याण्युपादायेत्याद्युक्तम्। एतच्चये पचन्ति इत्येतद्व्यतिरेकलब्धम्। केवलेन्द्राद्याराधनस्यापि वस्तुतः परमपुरुषाराधनरूपत्वादत्र तद्व्यच्छेदाय तत्तद्देवतायजनस्य परमपुरुषपर्यन्तत्वसिद्धये चयथावस्थितमित्युक्तम्। यज्ञशिष्टममृताख्यमशितुं शीलं येषां ते यज्ञशिष्टाशिनः। रागप्राप्तशरीरयात्रा यज्ञशिष्टेनैव कार्येति नियमः। सन्तः यज्ञशिष्टाशिन एव वर्तमाना इत्यर्थः। तदेतदुच्यते शरीरयात्रां कुर्वते इति। यद्वासन्तः इति पदमुत्तरार्धस्थपापशब्दप्रतिस्थानीयत्वात् साधुविषयम्। उत्तरार्धवदत्रापि साध्यसाधनांशविभागद्योतनाय यत्तच्छब्दाभ्यां वाक्यभेदकरणम्। तुशब्देन सद्भ्यः पापानां विशेषे बोधिते तेभ्योऽपि सतां विशेषोऽर्थात्सिद्ध इति द्योतनायाहते त्वनादीति। अत्र चुल्ल्यादिपञ्चसूनाकृतपापमात्रस्य व्यवच्छेदार्थं सर्वशब्दबहुवचनाभ्यां प्रदर्शितं किल्बिषानन्त्यं समर्थयितुम्अनादिकालोपार्जितैरित्युक्तम्। द्विविधानि किल्बिषाणि प्राप्तिविरोधीनि उपायविरोधीनि चेति। तत्र प्राप्तिविरोधीनि भक्तियोगैकनिवर्त्यानि। तेभ्योऽत्र सर्वशब्दसङ्कोचमभिप्रेत्योक्तम्आत्मयाथात्म्यावलोकनविरोधिभिरिति। स्मरन्ति चज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः। यथादर्शतलप्रख्ये पश्यत्यात्मानमात्मनि म.भा.12।204।8 इति। एतेन विरोधित्वाविशेषात् सांसारिकपुण्यान्यप्यत्र किल्बिषशब्देनोच्यन्ते इत्यपि सूचितम्। पूर्वोत्तराघविघातिनो भक्तियोगाद्विशेषसूचनायउपार्जितेत्युक्तम्। आत्मकारणात् इत्यत्र कारणशब्दः प्रयोजनरूपहेतुत्वपर इति ज्ञापनायोक्तम्आत्मार्थतयेति। पचनमात्रस्याघभोजनत्वेन निन्दानुपपत्तेःआत्मकारणात्पचन्ति इत्यनेनार्थसिद्धमुक्तम्अश्नन्तीति। पुल्लिङ्गोऽत्र पापशब्दस्तद्गुणसारन्यायात् पापविशिष्टविषय इत्यभिप्रायेणोक्तम्पापात्मान इति पापस्वभावा इत्यर्थः। अघशब्दस्यभोज्यनिन्दार्थमौपचारिकत्वद्योतनायाघमेवेत्येवकार उक्तः। उपचारनिमित्तं सम्बन्धमाह अघपरिणामित्वादिति अघहेतुत्वादित्यर्थः। फलितमनिष्टद्वयमाह आत्मावलोकनविमुखा इति। आत्मार्थं पचमानस्य पूर्वकिल्बिषनिवृत्त्यभावादात्मावलोकनवैमुख्यम् उत्तरोत्तरकिल्विषहेतुत्वाच्च पुनर्नरकप्राप्तिरिति केवलाघो भवति केवलादी ऋक्सं.8।6।23।6तै.सं.2।8 इतिवचनाभिप्रेतमाहनरकायैवेति। न पुनरैहिकायोमुष्मिकाय वा सुखायेति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-3.13 Those persons who acire food materials solely for propitiating the Supreme Person abiding as the Self of Indra and other deities, and who, after cooking them, propitiate, through them, the Supreme Person as He is, and then sustain themselves on the remnants of oblations (made for such propitiation), they alone will be free of impurities which have resulted from beginningless evil and which are inimical to the vision of the self. But they are evil-minded, who acire for selfish use the things which the Supreme Being, abiding as the Self of Indra and other deities, has granted them for worshipping Him with, and use it all on the other hand for feeding themselves - they eat only sin. Turning away from the vision of the self, they cook only for being led to Naraka (for the expiation of the sin incurred thery). Sri Krsna says that, from the standpoint of the world as well as that of the scriptures, everything has its origin in sacrifice; and He speaks of the need for the performance of the sacrifices and of the blemish in not performing the same:
+3.13 Those persons who acire food materials solely for propitiating the Supreme Person abiding as the Self of Indra and other deities, and who, after cooking them, propitiate, through them, the Supreme Person as He is, and then sustain themselves on the remnants of oblations (made for such propitiation), they alone will be free of impurities which have resulted from beginningless evil and which are inimical to the vision of the self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उत्तरार्धवद् अत्रापि साध्य-साधनांश-विभाग-द्योतनाय यत्-तच्-छब्दाभ्यां वाक्य-भेद-करणम्।  
+तु-शब्देन सद्भ्यः पापानां विशेषे बोधिते तेभ्यो ऽपि सतां विशेषो ऽर्थात् सिद्ध इति द्योतनायाह -- **ते त्व् अनादीति**।  
+अत्र चुल्ल्यादि-पञ्च-सूना-कृत-पाप-मात्रस्य व्यवच्छेदार्थं  
+सर्व-शब्द-बहु-वचनाभ्यां प्रदर्शितं किल्बिषानन्त्यं समर्थयितुम् -- **अनादि-कालोपार्जितैर्** इत्य् उक्तम्।  
+द्वि-विधानि किल्बिषाणि -- प्राप्ति-विरोधीनि, उपाय-विरोधीनि चेति।  
+तत्र प्राप्ति-विरोधीनि भक्ति-योगैक-निवर्त्यानि।  
+तेभ्यो ऽत्र सर्व-शब्द-सङ्कोचम् अभिप्रेत्योक्तम् -- **आत्म-याथात्म्यावलोकन-विरोधिभिर्** इति।  
+
+स्मरन्ति च --
+
+> ज्ञानम् उत्पद्यते पुंसां क्षयात् पापस्य कर्मणः।  
+> यथादर्श-तल-प्रख्ये पश्यत्य् आत्मानम् आत्मनि \[म.भा.12।204।8\]
+
+इति।  
+एतेन विरोधित्वाविशेषात् सांसारिक-पुण्यान्य् अप्य् अत्र किल्बिष-शब्देनोच्यन्त इत्य् अपि सूचितम्।  
+पूर्वोत्तराघ-विघातिनो भक्ति-योगाद् विशेष-सूचनाय -- **उपार्जितेत्य्** उक्तम्।
+</details>
+</details>
+
+**ये तु** परम-पुरुषेणेन्द्राद्यात्मना स्वाराधनाय दत्तानाम्  
+आत्मार्थतयोपादाय विपच्याश्नन्ति  
+ते पापात्मानो **ऽघम्** एव भुञ्जते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+But they are evil-minded, who acire for selfish use the things which the Supreme Being, abiding as the Self of Indra and other deities, has granted them for worshipping Him with, and use it all on the other hand for feeding themselves - they eat only sin.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**आत्म-कारणात्** इत्य् अत्र कारण-शब्दः प्रयोजन-रूप-हेतुत्व-पर इति ज्ञापनायोक्तम् -- **आत्मार्थतयेति**।  
+पचन-मात्रस्याघ-भोजनत्वेन निन्दानुपपत्तेर् "**आत्म-कारणात् पचन्ति**" इत्य् अनेनार्थ-सिद्धम् उक्तम् -- **अश्नन्तीति**।  
+पुल्लिङ्गो ऽत्र पाप-शब्दस् तद्-गुण-सार-न्यायात् पाप-विशिष्ट-विषय इत्य् अभिप्रायेणोक्तम् -- **पापात्मान** इति; पाप-स्वभावा इत्य् अर्थः।  
+अघ-शब्दस्य भोज्य-निन्दार्थम् औपचारिकत्व-द्योतनायाघम् एवेत्य् एव-कार उक्तः।
+</details>
+</details>
+
+अघ-परिणामित्वाद् अघम् इत्य् उच्यते।  
+आत्मावलोकन-विमुखा नरकायैव पच्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Turning away from the vision of the self, they cook only for being led to Naraka (for the expiation of the sin incurred thery).
+
+Sri Krsna says that, from the standpoint of the world as well as that of the scriptures, everything has its origin in sacrifice; and He speaks of the need for the performance of the sacrifices and of the blemish in not performing the same:
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उपचार-निमित्तं सम्बन्धम् आह -- **अघ-परिणामित्वाद्** इति; अघ-हेतुत्वाद् इत्य् अर्थः।  
+फलितम् अनिष्ट-द्वयम् आह -- **आत्मावलोकन-विमुखा** इति।  
+आत्मार्थं पचमानस्य पूर्व-किल्बिष-निवृत्त्य्-अभावाद् आत्मावलोकन-वैमुख्यम्;  
+उत्तरोत्तर-किल्विष-हेतुत्वाच् च पुनर् नरक-प्राप्तिर् इति --
+
+> केवलाघो भवति केवलादी \[ऋक्सं.8।6।23।6, तै.सं.2।8\]
+
+इति वचनाभिप्रेतम् आह -- **नरकायैवेति**।  
+न पुनर् ऐहिकायामुष्मिकाय वा सुखायेति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'The partakers of Yajña-consecrated food are delivered from all evils. But those who cook for self-enjoyment,—sinners,—incur sin.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P44]] Sloka 13
+
+यज्ञशिष्टाशिनः  
+यज्ञशिष्टाशिनः सन्तो  
+सन्तो  
+सन्तो मुच्यन्ते  
+मुच्यन्ते  
+मुच्यन्ते सर्वकिल्बिषैः  
+र्वकिल्बिषैः  
+र्वकिल्बिषैः ।  
+भुञ्जते  
+भुञ्जते तेतेतेते त्वघं  
+त्वघं  
+त्वघं पापा  
+पापा  
+पापा येयेयेये पचन्त्यात्मकारणात्  
+पचन्त्यात्मकारणात्  
+पचन्त्यात्मकारणात् ।।।।।।।। 13 ॥  
+13 ॥  
+यज्ञशिष्टाशिन: सन्त: Those who carryon their living by partaking what is left over after offering to the  
+Lord in sacrifices सर्वकिल्बुषै: मुच्यन्ते they will get rid of all blimishes that are being accumulated  
+from beginningless time and which are opposed to attaining the vision of the Individual Self. ये  
+पापा: आत्मकारणात् पचन्ति Those sinners who cook food (given by परमपुरुष for His worship through  
+the Gods) for selfish needs and eat ते तु अघं भुञ्जते they eat sin only (meaning cook food for  
+
+attaining hell only being turned away from realizing the Self). Gist: Gist: Those who live only by partaking what is left over after offering to the Lord will get rid of all their accumulated blemishes which is stopping them from realizing the Individual Self. But those use all things given to them for worshipping the Lord for their own selfish needs, will only go to hell being turned away from realizing the Self. They eat sins means they eat food not offered to the Lord and so it becomes the cause of sin and hence called as sin itself.
+
+तद्  
+तद् एव  
+एव  
+एव विवृणोति  
+विवृणोति  
+विवृणोति -इन्द्राद्यात्मना  
+इन्द्राद्यात्मना  
+इन्द्राद्यात्मना अवस्थितपरमपुरुषाराधनार्थतया  
+अवस्थितपरमपुरुषाराधनार्थतया  
+अवस्थितपरमपुरुषाराधनार्थतया एव  
+एव  
+एव द्रव्य  
+ाणिद्रव्य  
+ाणि उपादाय  
+उपादाय  
+उपादाय विपच्य  
+विपच्य  
+विपच्य तैः  
+तैः  
+तैः यथावस्थितं  
+यथावस्थितं  
+परमपुरुषम्  
+परमपुरुषम् आराध्य  
+आराध्य  
+आराध्य तच्छिष्टाशनेन  
+तच्छिष्टाशनेन  
+तच्छिष्टाशनेन येयेयेये शरीरयात्रां  
+शरीरयात्रां  
+शरीरयात्रां कुर्वते  
+कुर्वते  
+कुर्वते, , , , तेतेतेते तुतुतुतु अनादिकालोपार्जितैः  
+अनादिकालोपार्जितैः  
+किल्बिषैःआत्मयाथात्म्यावलोकनविरोधिभिः  
+किल्बिषैःआत्मयाथात्म्यावलोकनविरोधिभिः सर्वैः  
+सर्वैः  
+सर्वैः मुच्यन्ते  
+मुच्यन्ते  
+मुच्यन्ते ।ये  
+।ये  
+।ये तुतुतुतु परमपुरुषे  
+परमपुरुषे  
+परमपुरुषेण इन्द्राद्यात्मना  
+इन्द्राद्यात्मना  
+इन्द्राद्यात्मना स्वाराधनायस्  
+वाराधनायस्  
+वाराधनाय दत्तानाम्  
+दत्तानाम्  
+आत्मार्थतया  
+आत्मार्थतया उपादाय  
+उपादाय  
+उपादाय विपच्य  
+विपच्य  
+विपच्य अश्नन्ति  
+अश्नन्ति  
+अश्नन्ति तेतेतेते पापात्मानः  
+पापात्मानः  
+पापात्मानः अघम्  
+अघम्  
+अघम् एव  
+एव  
+एव भुञ्जते  
+भुञ्जते  
+भुञ्जते । अघपरिणामित्वाद्  
+अघपरिणामित्वाद्  
+अघपरिणामित्वाद् अघम्  
+अघम्  
+अघम् इति  
+इति  
+इति उच्यते  
+उच्यते  
+उच्यते ।  
+आत्मावलोकन  
+आत्मावलोकन-विमुखा  
+विमुखा  
+विमुखा नरकाय  
+नरकाय  
+नरकाय एव  
+एव  
+एव पचन्ते  
+न्ते  
+न्ते ।  
+
+Page 44 of 110 [[P45]] Those who earn all things only for purposes of worshipping the Lord who is present as the inner controller of all the Gods such as Indra and others and then they prepare food from those things and with that they worship the Lord as He exists and then partake what is left over and this way they carry on their living will get rid of all the sins which are preventing them from attaining the vision of the Individual Self and which are being earned from beginningless time. But those who use the things which are given by the Lord who is present as inner-self of Indra and other Gods for purposes of HIS worship only, for their own selfish needs and cook food for themselves and live in that way, they are sinners and eat only sins – eat that which causes them to be sinners. Being turned away from self realization, they only go to hell.
+
+तद् एव विवृणोति – The same thing told earlier is being explained further. So there is no defect of  
+the nature of repetition (पुनरुक्ति). The for first half of this sloka explaines the meaning of ‘श्रेय:  
+परमवाप्स्यथ’ and the second half explaines the part ‘तैर्दत्तान् अप्रदायैभ्यो यो भुङ्क्ते स्तेन एव स:’.  
+इन्द्राद्यात्मना अवस्थितपरमपुरुषाराधनार्थतया एव – The अवधारण एव – stresses that it is not for either  
+mere Indra and other Gods or for selfish purposes but only for the sake of परमपुरुषाराधनार्थ –  
+
+purposes ofr worshipping the Supreme Lord who resides as the innder-self of Indra and other
+
+Gods also. द्रव्य  
+ाणि उपादाय विपच्य – These words in the Bhashya show that even while earning the things or  
+
+cooking etc one should have the idea that it is meant for worshipping the Lord.
+
+तैः यथावस्थितं परमपुरुषम् आराध्य – The mula sloka has ये पचन्ति आत्मकारणात् clearly telling that it  
+should not be done for one’s own purposes. The word यथावस्थितं परमपुरुषं in Bhashya indicates  
+
+that while worshipping mere Indra and other Gods also, one should have the idea that Supreme Lord is present as inner-self in all of them. Even though if one worships mere Indra and other Gods, it is in fact the worship of Supreme Self only if it is not done so, it would not be. So one should have an idea that HE is present as inner-self in those Gods also. That is the meaning of
+
+यथावस्थितं परमपुरुषम् आराध्य.  
+तच्छिष्टाशनेन ये शरीरयात्रां कुर्वते – The left over after offering to the Lord in the worship called Yajna  
+is called अमृत by Swamy Deshika. Those who are interested in taking only such food for living  
+
+Page 45 of 110
+
+[[P46]] are called यज्ञशिष्टाशिन:. The नियम is that even the maintenance of body which is based one’s  
+
+desire has to be done only by consuming food which is left over after offering to the Supreme
+
+Lord. The word सन्त: may also mean साधुs or सज्जनs as opposed to पापा: indicated in second part  
+
+of mula sloka.
+
+ते तु अनादिकालोपार्जितैः किल्बिषैःआत्मयाथात्म्यावलोकनविरोधिभिः सर्वैः विमुच्यन्ते – The separation of साध्य-  
+साधनांश is known from यत्-तत् shabdas indicated in Bhashya by ये-ते. So the first part of sloka has  
+two sentences (वाक्यs). Is is known from shastra that when food is offered to Lord and then  
+consumed, one gets rid of sins accumulated due to पञ्चसूनाs – that is by pounding, rinsing,  
+
+cooking etc grains we may torture so many living beings without our knowledge. It is said
+
+‘कण्डनी(separating chaff, filtering) पेषणी(grinding) चुल्ली (baking in oven) उदकुम्भी(boiling in water)  
+च मार्जनी(cleaning) । पञ्चसूना गृहस्थस्य ताभि: स्वर्गं न विन्दति’. Here it is not that alone but all the sins  
+accumulated from beginningless time is indicated by the word सर्व in सर्वकिल्बिषै:. And the sins are  
+also of two types – one that are blocking the performance of means (उपायविरोधि) and one from  
+getting the end fruits (प्राप्तिविरोधि). It is said ज्ञानमुत्पद्यते पुंसां क्षयात् पापस्य कर्मण: । यथाऽऽदर्शतलप्रख्ये  
+पश्यत्यात्मानमात्मना । (भा.मो.). The sins blocking प्राप्ति are got rid of by भक्तियोग and so the other part  
+is indicated here as आत्मयाथात्म्यावलोकनविरोधिभि: किल्बिषै:. Only after that can bhaktiyoga be  
+started. By this even the सांसारिकपुण्यs accumulated which are also opposed to one gaining  
+vision of Individual Self are also included in the word किल्बिषै:. Punyas such as svarga etc are  
+
+also blocking one from attaining the vision of Self and so they are also to be got rid of. The word
+
+उपार्जित is also significant here. It shows this is not talking about a Bhaktiyogi. For a Bhaktiyogi,  
+the उत्तराघ – sins which may come due to accidental mistakes will not taint (it is told उत्तरपूर्वाघयो:  
+अशेषविनाशौ in Brahmasutra). But for other it is not so. So from beginningless one would have  
+
+accumulated sins for acts done knowingly or unknowingly also.
+
+ये तु परमपुरुषेण इन्द्राद्यात्मना स्वाराधनाय दत्तानाम् आत्मार्थतया – The mula sloka has आत्मकारणात्. The  
+word कारणात् is meaning for one’s use and is indicated as आत्मार्थतया. It is प्रयोजनरूपहेतुपर.  
+उपादाय विपच्य अश्नन्ति ते पापात्मानः अघम् एव भुञ्जते – The mula sloka just says ये पचन्ति – one may get  
+a doubt if one simply cooks food why is it a sin. So the word आत्मकारणात् shows it is cooking for  
+
+Page 46 of 110
+
+[[P47]] one’s consumption and hence they are told as पापात्मान:. This means पापस्वभावा:. the word पापा:  
+is to be taken by तद्गुणसार न्याय – it causes papa and so they are called as पापा:.  
+अघपरिणामित्वाद् अघम् इति उच्यते - This indicates the meaning of अघं भुञ्जते – it is the cause of sin.  
+आत्मावलोकन-विमुखा नरकाय एव पच्यन्ते – Those who prepare food for selfish needs alone will get  
+two kinds of अनिष्टs – they will be turned away from attaining vision of Individual Self because the  
+
+sins committed earlier are not destroyed. Secondly, as this becomes the cause of sins in future,
+
+they will only go to hell. This is told in shruti also as केवलाघो भवति केवलादी (तै.ब्रा.2-8 and ऋग्वे). So  
+
+such a person will never get any happiness either here or in other worlds. Slokas 14, 15, 16
+
+अन्नाद्भवन्ति  
+अन्नाद्भवन्ति भूतानि  
+भूतानि  
+भूतानि पर्जन्यादन्नसम्भवः  
+पर्जन्यादन्नसम्भवः  
+पर्जन्यादन्नसम्भवः ।  
+यज्ञाद्भवति  
+यज्ञाद्भवति पर्जन्यो  
+पर्जन्यो  
+पर्जन्यो यज्ञः  
+यज्ञः  
+यज्ञः कर्मसमुद्भवः  
+कर्मसमुद्भवः  
+कर्मसमुद्भवः ।।।।।।।। 14 ॥  
+14 ॥  
+कर्म  
+कर्म ब्रह्मोद्भवंब्र  
+ह्मोद्भवंब्र  
+ह्मोद्भवं विद्धि  
+विद्धि  
+विद्धि ब्रह्माक्षरसमुद्भवम्ब्र  
+ह्माक्षरसमुद्भवम्ब्र  
+ह्माक्षरसमुद्भवम् ।  
+तस्मात्सर्वगतं  
+तस्मात्सर्वगतं ब्रह्मब्र  
+ह्मब्र  
+ह्म नित्यं  
+नित्यं  
+नित्यं यज्ञे  
+यज्ञे  
+यज्ञे प्रतिष्ठितम्  
+प्रतिष्ठितम्  
+प्रतिष्ठितम् ।।।।।।।। 15 ॥  
+15 ॥  
+एवं  
+एवं प्रवर्तितं  
+प्रवर्तितं  
+प्रवर्तितं चक्रं  
+चक्रं  
+चक्रं नानुवर्तयतीह  
+नानुवर्तयतीह  
+नानुवर्तयतीह यः  
+यः  
+यः ।  
+अघायुरिन्द्रियारामो  
+अघायुरिन्द्रियारामो मोघं  
+मोघं  
+मोघं पार्थ  
+पार्थ  
+पार्थ स जी  
+जी  
+जीवति  
+वति  
+वति ।।।।।।।। 16 ॥  
+16 ॥  
+अन्नात् भूतानि भवन्ति The bodies of beings are formed from food (अन्न), पर्जन्यात् अन्नसम्भव: food is  
+created from rains यज्ञात् पर्जन्यो भवति the clouds are formed from sacrifice यज्ञ: कर्मसमुद्भव: sacrifice  
+
+happens from karma of the nature of earning things and such actions.
+
+कर्म ब्रह्मोद्भवं विद्धि Actions such as earning are due to material body ब्रह्म अक्षरसमुद्भवम् The body is  
+obtained through the Individual Self तस्मात् सर्वगतं ब्रह्म So the body which is present in all eligible  
+ones नित्यं यज्ञे प्रतिष्ठितम् is always having sacrifice as the root cause.  
+एवं प्रवर्तितं चक्रं The cause-effect circle which is thus brought into existence by the Supreme Lord  
+य: न अनुवर्तति इह one who does not follow during performance of means पार्थ Hey Arjuna, स: अघायु:  
+
+Page 47 of 110 [[P48]] he becomes one who lives eating food without offering to the Lord and his life will be full of sins
+
+only इन्द्रियाराम: and so he will enjoy only the pleasures of the senses and will not be interested in  
+attaining the knowledge of the Individual Self मोघं जीवति and even though he tries to achieve  
+
+such knowledge, he will not be able to and his life will be wasted.
+
+The gist is given by Bhashyakarar thus: Living beings (Jivas with body) are called भूतs and they  
+
+are formed by food. Food itself is grown from rains and rains happen from sacrifices. The sacrifices are a collection of actions performed by a doer and such actions are done by a Jiva having a body. The body with a Jiva is again due to food and thus we can see the entire cycle. It is the duty of all to promote this cycle. One who does not do so being involved in consuming food which is not offered to the Lord and which is cooked only for selfish purpose such a person will only accumulate sins and his entire life will be wasted as he will only be immersed in the enjoyment of sensual pleasures and will be turned away from the thought of Individual Self.
+
+पुनरपि  
+पुनरपि लोकदृष्ट्या  
+लोकदृष्ट्या  
+लोकदृष्ट्या शास्त्रदृष्ट्या  
+शास्त्रदृष्ट्या  
+शास्त्रदृष्ट्या च सर्वस्य  
+सर्वस्य  
+सर्वस्य यज्ञमूलत्वं  
+यज्ञमूलत्वं  
+यज्ञमूलत्वं दर्शयित्वा  
+दर्शयित्वा  
+दर्शयित्वा यज्ञानुवर्तनस्य  
+यज्ञानुवर्तनस्य  
+यज्ञानुवर्तनस्य अवश्यकार्यताम्  
+अवश्यकार्यताम्  
+अवश्यकार्यताम् अननुवर्तने  
+अननुवर्तने  
+अननुवर्तने दोषं  
+दोषं  
+दोषं च आह  
+आह  
+आह –  
+अन्नात्  
+अन्नात् सर्वाणि  
+सर्वाणि  
+सर्वाणि भूतानि  
+भूतानि  
+भूतानि भवन्ति  
+भवन्ति  
+भवन्ति पर्जन्याद्  
+पर्जन्याद्  
+पर्जन्याद् च अन्नसंभवः  
+अन्नसंभवः  
+अन्नसंभवः इति  
+इति  
+इति सर्वलोकसाक्षिकम्  
+सर्वलोकसाक्षिकम्  
+सर्वलोकसाक्षिकम्; ; ; ; यज्ञात्  
+यज्ञात्  
+यज्ञात् पर्ज  
+पर्ज  
+पर्जन्य  
+न्य  
+न्य इति  
+इति  
+इति च शास्त्रेण  
+शास्त्रेण  
+शास्त्रेण अवगम्यते  
+अवगम्यते  
+अवगम्यते -  
+'अग्नौ  
+अग्नौ  
+अग्नौ प्रास्ताहुतिः  
+प्रास्ताहुतिः  
+प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते  
+सम्यगादित्यमुपतिष्ठते  
+सम्यगादित्यमुपतिष्ठते । आदित्याज्जायतेवृष्टिर्वृष्टेरन्नं  
+आदित्याज्जायतेवृष्टिर्वृष्टेरन्नं  
+आदित्याज्जायतेवृष्टिर्वृष्टेरन्नं ततः  
+ततः  
+ततः प्रजाः  
+प्रजाः  
+प्रजाः ।।।।।।।।' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. . . . पुपुपुपु.29  
+
+.29 .29-4, 4,
+
+4, मनु  
+मनु  
+मनु 3-76)  
+
+76)
+
+76) इत्यादिना  
+इत्यादिना  
+। यज्ञः  
+यज्ञः  
+यज्ञः च द्रव्य  
+ार्जनादिकर्तृपुद्रव्य  
+ार्जनादिकर्तृपुरुषव्य  
+ापार  
+रुषव्य  
+ापार-रूपकर्मसमुद्भवः  
+रूपकर्मसमुद्भवः  
+रूपकर्मसमुद्भवः ।  
+
+The offering made in Agni according to the Shastras reaches the Sun. From that Sun, rains happen.
+
+कर्म  
+कर्म ब्रह्मोद्भवम्ब्र  
+ह्मोद्भवम्ब्र  
+ह्मोद्भवम् । अत्रअत्रअत्रअत्र च ब्रह्मशब्दनिर्दिष्टंब्र  
+ह्मशब्दनिर्दिष्टंब्र  
+ह्मशब्दनिर्दिष्टं प्रकृतिपरिणामरूपं  
+प्रकृतिपरिणामरूपं  
+प्रकृतिपरिणामरूपं शरीरम्  
+शरीरम्  
+शरीरम् । 'तस्मादेतद्  
+तस्मादेतद्  
+तस्मादेतद् ब्रह्मब्र  
+ह्मब्र  
+ह्म नाम  
+नाम  
+नाम रूपमन्नं  
+रूपमन्नं  
+रूपमन्नं च जायते  
+जायते  
+जायते' (  
+
+' (' (
+
+' (मुमुमुमु0  
+
+0
+
+1।2।9)  
+
+9)
+
+9) इति  
+इति  
+इति हि  
+हि  
+हि ब्रह्मशब्देनब्र  
+ह्मशब्देनब्र  
+ह्मशब्देन प्रकृतिः  
+प्रकृतिः  
+प्रकृतिः निर्दिष्टा  
+निर्दिष्टा  
+निर्दिष्टा ।  
+
+‘From that Supreme Lord, ParamaPurusha, this matter and the anna having name and form are created’
+
+इहापि  
+इहापि 'मम  
+मम  
+मम योनिर्महद्ब्रह्म  
+योनिर्महद्ब्रह्म  
+योनिर्महद्ब्रह्म' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 14  
+
+14
+
+14।3)  
+
+3)
+
+3) इति  
+इति  
+इति हि  
+हि  
+हि वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते । Even here ‘The prakruti which is  
+
+Even here ‘The prakruti which is
+
+Even here ‘The prakruti which is महत्  
+महत्  
+महत् is mine and  
+
+is mine and the cau the cause for the entire world’.
+
+se for the entire world’.
+
+Page 48 of 110
+
+[[P49]] अतः  
+अतः कम  
+कर्म  
+कर्म ब्रह्मोद्भवम्ब्र  
+ह्मोद्भवम्ब्र  
+ह्मोद्भवम् इति  
+इति  
+इति प्रकृतिपरिणामरूपशरीरोद्भवं  
+प्रकृतिपरिणामरूपशरीरोद्भवं  
+प्रकृतिपरिणामरूपशरीरोद्भवं कर्म  
+कर्म  
+कर्म इत्युक्तं  
+इत्युक्तं  
+इत्युक्तं भवति  
+भवति  
+भवति । ब्रह्मब्र  
+ह्मब्र  
+ह्म अक्षरसमुद्भवम्  
+अक्षरसमुद्भवम्  
+अक्षरसमुद्भवम्, , , , इत्यत्र  
+इत्यत्र  
+अक्षरशब्दनिर्दिष्टो  
+अक्षरशब्दनिर्दिष्टो जीवात्मा  
+जीवात्मा  
+जीवात्मा, , , , अन्नपानादिना  
+अन्नपानादिना  
+अन्नपानादिना तृप्ताक्षराधिष्ठितं  
+तृप्ताक्षराधिष्ठितं  
+तृप्ताक्षराधिष्ठितं शरीरं  
+शरीरं  
+शरीरं कर्मणे  
+कर्मणे  
+कर्मणे प्रभवति  
+प्रभवति  
+प्रभवति, , , , इति  
+इति  
+इति कर्मसाधनभूतं  
+कर्मसाधनभूतं  
+कर्मसाधनभूतं शरीरम्  
+शरीरम्  
+अक्षरसमुद्भवम्  
+अक्षरसमुद्भवम् । तस्मात्  
+तस्मात्  
+तस्मात् सर्वगतं  
+सर्वगतं  
+सर्वगतं ब्रह्मब्र  
+ह्मब्र  
+ह्म सर्वाधिकारिगतं  
+सर्वाधिकारिगतं  
+सर्वाधिकारिगतं शरीरं  
+शरीरं  
+शरीरं नित्यं  
+नित्यं  
+नित्यं यज्ञे  
+यज्ञे  
+यज्ञे प्रतिष्ठितम्  
+प्रतिष्ठितम्  
+प्रतिष्ठितम् यज्ञमूलम्  
+यज्ञमूलम्  
+यज्ञमूलम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+एवं  
+एवं परमपुरुषेण  
+परमपुरुषेण  
+परमपुरुषेण प्रवर्तितम्  
+प्रवर्तितम्  
+प्रवर्तितम् इदं  
+इदं  
+इदं चक्रम्  
+चक्रम्  
+चक्रम् 'अन्नाद्  
+अन्नाद्  
+अन्नाद् भूतशब्दनिर्दिष्टानि  
+भूतशब्दनिर्दिष्टानि  
+भूतशब्दनिर्दिष्टानि सजीवानि  
+सजीवानि  
+सजीवानि शरीरीणि  
+शरीरीणि  
+शरीरीणि, , , , पर्जन्यादन्नम्  
+पर्जन्यादन्नम्  
+पर्जन्यादन्नम्, , , , यज्ञात्  
+यज्ञात्  
+यज्ञात् पर्जन्यः  
+पर्जन्यः  
+पर्जन्यः, , , , यज्ञश्च  
+यज्ञश्च  
+कर्तृव्य  
+ापा  
+ापाररूपात्  
+रूपात्  
+रूपात् कर्मणः  
+कर्मणः  
+कर्मणः, , , , कर्म  
+कर्म  
+कर्म च सजी  
+सजी  
+सजीवात्  
+वात्  
+वात् शरीरात्  
+शरीरात्  
+शरीरात्, , , , सजीवं  
+सजीवं  
+सजीवं शरीरं  
+शरीरं  
+शरीरं च पुनर  
+पुनर  
+पुनरप्यन्नात्  
+प्यन्नात्  
+प्यन्नात् - इति  
+इति  
+इति अन्योन्यकार्यकारणभावेन  
+अन्योन्यकार्यकारणभावेन  
+चक्रवत्  
+चक्रवत् परिवर्तमानम्  
+परिवर्तमानम्  
+परिवर्तमानम् । इह  
+इह  
+इह साधने  
+साधने  
+साधने वर्तमानो  
+वर्तमानो  
+वर्तमानो यः  
+यः  
+यः कर्मयोगाधिकारी  
+कर्मयोगाधिकारी  
+कर्मयोगाधिकारी ज्ञानयोगाधिकारी  
+ज्ञानयोगाधिकारी  
+ज्ञानयोगाधिकारी वा  
+वा  
+वा न अनुवर्तयति  
+अनुवर्तयति  
+अनुवर्तयति न प्रवर्तयति  
+प्रवर्तयति  
+प्रवर्तयति, , , ,  
+यज्ञशिष्टेन  
+यज्ञशिष्टेन देहधारणम्  
+देहधारणम्  
+देहधारणम् अकुर्वन्  
+अकुर्वन्  
+अकुर्वन् सः  
+सः  
+सः अघायुः  
+अघायुः  
+अघायुः भवति  
+भवति  
+भवति, , , , अघारम्भाय  
+अघारम्भाय  
+अघारम्भाय एव  
+एव  
+एव अस्य  
+अस्य  
+अस्य आयुः  
+आयुः  
+आयुः,अघपरिणतं  
+अघपरिणतं  
+अघपरिणतं वा  
+वा  
+वा, , , , उभयरूपं  
+उभयरूपं  
+उभयरूपं वा  
+वा  
+वा, , , , सः  
+सः  
+सः अघायुः  
+अघायुः  
+अघायुः ।  
+अत  
+अत एव  
+एव  
+एव इन्द्रियारामो  
+इन्द्रियारामो  
+इन्द्रियारामो भवति  
+भवति  
+भवति, , , , न आत्मारामः  
+आत्मारामः  
+आत्मारामः; ; ; ; इन्द्रियाणि  
+इन्द्रियाणि  
+इन्द्रियाणि एव  
+एव  
+एव अस्य  
+अस्य  
+अस्य उद्यानानि  
+उद्यानानि  
+उद्यानानि भवन्ति  
+भवन्ति  
+भवन्ति, , , , अयज्ञशिष्टवर्धितदेहमनस्त्वेन  
+अयज्ञशिष्टवर्धितदेहमनस्त्वेन  
+उद्रिक्तरजस्तमस्कः  
+उद्रिक्तरजस्तमस्कः आत्मावलोकनविमुखतया  
+आत्मावलोकनविमुखतया  
+आत्मावलोकनविमुखतया विषयभोगैकरतिः  
+विषयभोगैकरतिः  
+विषयभोगैकरतिः भवति  
+भवति  
+भवति, , , , अतो  
+अतो  
+अतो ज्ञानयोगादौ  
+ज्ञानयोगादौ  
+ज्ञानयोगादौ यतमानः  
+यतमानः  
+यतमानः अपि  
+अपि  
+अपि निष्फलप्रयत्नतया  
+निष्फलप्रयत्नतया  
+मोघं  
+मोघं पार्थ  
+पार्थ  
+पार्थ स जीवति  
+जीवति  
+जीवति ।  
+पुनरपि लोकदृष्ट्या शास्त्रदृष्ट्या च सर्वस्य यज्ञमूलत्वं दर्शयित्वा यज्ञानुवर्तनस्य अवश्यकार्यताम् अननुवर्तने दोषं च आह –  
+
+The meanings already explained are again established with valid reasons and hence it is told as
+
+पुनरपि.  
+
+Though from wordly point of view, it is not possible to show that everything is depending on sacrifice, but still including the view of the shastras supported by wordly view, it is possible to show and hence there is nothing wrong. And the aspects which are known from wordly view as well as from shastras are clearly differentiated. So it is made clear that it is the duty to promote the sacrifices and if it is not done what is the defect is also going to be told.
+
+अन्नात् सर्वाणि भूतानि भवन्ति पर्जन्याद् च अन्नसंभवः इति सर्वलोकसाक्षिकम्; – It is well known to all that  
+
+beings live on food and food is obtained from rains which are the effect of clouds.
+
+यज्ञात् पर्जन्य इति च शास्त्रेण अवगम्यते - 'अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायतेवृष्टिर्वृष्टेरन्नं ततः  
+प्रजाः ।।' (ब्र. पु.29-4, मनु) इत्यादिना – But the clouds which give rains are formed from sacrifices is  
+
+know only from shastras. The offering made in Agni reaches Aditya (Sun) properly. From Sun, rains are caused and from that food and from food people – as told in manu smruti. The fact of food being grown from rains and from food people are living is also well known and hence not specifically mentioned in Bhashya.
+
+Page 49 of 110
+
+[[P50]] यज्ञः च द्रव्य  
+ार्जनादिकर्तृपुरुषव्य  
+ापार-रूपकर्मसमुद्भवः – The mula sloka has कर्मसमुद्भव: - it may mean  
+
+karmas of the form of Punya and Paapa. But that is not the meaning here. Hence it is
+
+commented as द्रव्य  
+ार्जनादि-कर्तृपुरुष-व्य  
+ापाररूप-कर्मसमुद्भव:. Here the meaning is taken in primary  
+sense itself (मुख्यार्थ) and hence it is not through अपूर्व that is created from Yajna etc as told by  
+Mimamsakas which is refuted by this. By the word आदि in द्रव्य  
+ार्जनादि – पचन etc are all included.  
+कर्म ब्रह्मोद्भवम् – The mula sloka says कर्म ब्रह्मोद्भवम् – how can कर्म - actions which are the  
+
+transactions of a doer be told as born of Brahma? The actions are either from the Individual Self or from the body, senses etc. There is also no need here to specifically mention the common causal form of Brahman for everything. If Brahma here means Paramatman or the Individual
+
+Self, then since both are eternal entities, there can be no cause for these called अक्षर here. So it  
+
+cannot be either of them.
+
+The meanings given for Brahma as Veda and Akshara as Paramatman in Shankara Bhashya is not accepted here.
+
+अत्र च ब्रह्मशब्दनिर्दिष्टं प्रकृतिपरिणामरूपं शरीरम् – The words अत्र च indicate that though the word ब्रह्म  
+
+may mean in the primary sense Paramatman, here according to context it should be taken in secondary sense. The actions such as earning things etc is possible by an Individual Self
+
+having a body and the word अक्षर indicates the Individual Self, the body which is the effect of  
+matter is the meaning of the word ब्रह्म here.  
+'तस्मादेतद् ब्रह्म नाम रूपमन्नं च जायते' (मु0 1।1।9) इति हि ब्रह्मशब्देन प्रकृतिः निर्दिष्टा – Since the word Brahma  
+is given the meaning of body which is the effect of matter (प्रकृति), it would be a dravya – object.  
+So the relevant pramana is selected here. The meaning of this shruti vakya is that this ब्रह्म  
+called प्रधान or matter is transformed as an effect (कार्य) as the object of enjoyment for Individual  
+Selves (चेतनभोग्य) being differentiated into name and form (नामरूपविभक्त). The complete mantra  
+is ‘यस्सर्वज्ञ: सर्ववित् यस्य ज्ञानमयं तप: । तस्मादेतत् ब्रह्म’ – where Paramatman is separately mentioned  
+
+and hence from him this Brahma is born is told. It does not mean Jiva also as there is no direct
+
+connection to ‘नामरूपमन्नं च’. Then अन्न being born of Jiva cannot be explained meaningfully.  
+
+Page 50 of 110
+
+[[P51]] इहापि 'मम योनिर्महद्ब्रह्म' (गीता 14।3) इति हि वक्ष्यते – In 14th chapter here the word ब्रह्म is used to  
+mean matter clearly. That is due to मम and योनि: where Paramatan is separately told as मम.  
+अतः कर्म ब्रह्मोद्भवम् इति प्रकृतिपरिणामरूपशरीरोद्भवं कर्म इत्युक्तं भवति – So in order to explain ब्रह्म-  
+अक्षरसमुद्भवम्, the word ब्रह्म which is told as something created, it has to be the body which is the  
+effect of matter or प्रकृति. ब्र  
+ह्म अक्षरसमुद्भवम्, इत्यत्र अक्षरशब्दनिर्दिष्टो जीवात्मा – So the Self who is associated with the body is  
+told by the word अक्षर. The shruti and smruti pramanas for this are shown by Swamy Deshika –  
+क्षरं प्रधानममृताक्षरं हर: (श्वे.उ.), (भोग्यमात्मनो भोगार्थं हरतीति हर: जीव:), कूटस्थोऽक्षर उच्यते (5-13) etc.  
+अन्नपानादिना तृप्ताक्षराधिष्ठितं शरीरं कर्मणे प्रभवति – The cause-effect kind of relation told in mula sloka is  
+explained here. In ब्रह्माक्षरसमुद्भवम् - The body is not fully under the control of Jivatman. The body  
+
+is supported by the Individual Self who gets satisfaction by consuming food, drink etc. Such a body engages in actions.
+
+इति कर्मसाधनभूतं शरीरम् अक्षरसमुद्भवम् – So it is not mere body which is told to be created by  
+Jivatman but the meaning of कर्म ब्रह्मोद्भवम् is कर्मसाधनभूतम् – The body is the instrument using  
+
+which actions are performed. The body becomes an ainstrument for actions only because it is supported by the Self. And the Jivatman gets strength to support the body only by consuming food etc. So the body which is qualified as being an instrument of action is due to it being
+
+supported by Jivatman and hence it is told as अक्षरसमुद्भवम्.  
+तस्मात् सर्वगतं ब्रह्म सर्वाधिकारिगतं शरीरं नित्यं यज्ञे प्रतिष्ठितम् यज्ञमूलम् इत्यर्थः – So the कर्तव्य  
+
+of the Jivatman,
+
+who has to abide by the Shastra, in order to maintain this चक्र – circular chain. So the body which  
+
+is present for all Jivas who have not just eligibility got doing karmayoga but also Jnanayoga
+
+(सर्वाधिकारिगतं) is to be engaged in performance of यज्ञ always meaning it is having sacrifice as  
+
+the root cause.
+
+एवं परमपुरुषेण प्रवर्तितम् – Again it is made clear that what was told in सह यज्ञै:, देवान् भावयतानेन etc is  
+
+being done by none other than paramapurusha.
+
+Page 51 of 110
+
+[[P52]] इदं चक्रम् ‘अन्नाद् भूतशब्दनिर्दिष्टानि सजीवानि शरीरीणि,– Here the word भूतानि does not mean महाभूतs as  
+अन्न which is an effect is not the cause of the elements, not the भूत told along with भूत-वेताल etc  
+
+as it is irrelevant here and not even mere body because food cannot create mere body which is
+
+inert. Food helps create a body only if it is supported by a Jivatman and also the word शरीर has  
+other meanings where the causality of अन्न does not happen and it is also not mere Jivatman  
+who is by nature eternal. That is why it is told as सजीवानि शरीराणि which is जीवविशिष्ट-  
+अचित्परिणामविशेष.  
+पर्जन्यादन्नम्, यज्ञात् पर्जन्यः, यज्ञश्च  
+कर्तृव्य  
+ापाररूपात् कर्मणः, कर्म च सजीवात् शरीरात्, सजीवं शरीरं च पुनरप्यन्नात्’ -  
+इति अन्योन्यकार्यकारणभावेन चक्रवत् परिवर्तमानम् – The word चक्र is औपचारिक. It is seen as a circle. The  
+
+cycle is shown clearly here – From food bodies having a Jivatma are formed – food is created from rains from clouds – clouds from sacrifice – sacrifice from the actions of the doer, actions from the body having a Jivatman – body with Jivatman again from food. Thus there exists mutual cause-effect relation among them and they form a cycle. The cause-effect relation is not that they are directly the cause or effect in each link but keeping in mind some aspect of being cause and effect, it could be directly or
+
+through something else in between (परंपरया). The usage of word चक्र is औपचारिक, in a wordly  
+
+sense the chain of events happen in a circular fashion like a wheel.
+
+इह साधने वर्तमानो यः – The mula sloka has य: which may mean any person in this world. But  
+according to context here it is qualified as साधने वर्तमानो य: - because such a person is only is  
+
+being meant here.
+
+कर्मयोगाधिकारी ज्ञानयोगाधिकारी वा न अनुवर्तयति न प्रवर्तयति – The mula sloka has न अनुवर्तयति – the  
+
+word anuvartayati may also mean just making it happen without involving directly in it – through permitting such a thing – but that is not the meaning to be taken here is made clear in Bhashya
+
+as प्रवर्तयति – a sadhaka’s direct involvement is implied. So it is not mere अनुमन्तृत्व but प्रवर्तकत्व.  
+यज्ञशिष्टेन देहधारणम् अकुर्वन् सः अघायुः भवति, अघारम्भाय एव अस्य आयुः, अघपरिणतं वा, उभयरूपं वा, सः अघायुः  
+। अत एव इन्द्रियारामो भवति, न आत्मारामः; इन्द्रियाणि एव अस्य उद्यानानि भवन्ति, अयज्ञशिष्टवर्धितदेहमनस्त्वेन  
+उद्रिक्तरजस्तमस्कः आत्मावलोकनविमुखतया विषयभोगैकरतिः भवति – Here the significance of the usage of  
+
+Page 52 of 110
+
+[[P53]] word भवति three times is explained by Swamy Deshika. The meaning of words अघायु:,  
+इन्द्रियाराम:, मोघं जीवति are explained as three separate calamities and the earlier defects are  
+causes of subsequent ones. To indicate this, the word भवति is used thrice.  
+अघायु: - the inclusion of word आयु: in this indicates that the connection of the life of such a person  
+
+with sins is in three ways – it will be the cause of sins or will be an effect of sins or both. That is
+
+told in Bhashya as अघारम्भाय एव, अघपरिणतं वा, उभयरूपं वा.  
+अत एव इन्द्रियारामो भवति – Here अत एव means because of being an अघायु as told he becomes one  
+who is steeped in the enjoyments of senses. आराम means उद्यान or park. Senses are the place  
+
+where he finds joy and not in Atman.
+
+अयज्ञशिष्टवर्धितदेहमनस्त्वेन उद्रिक्तरजस्तमस्कः आत्मावलोकनविमुखतया विषयभोगैकरतिः भवति – If one gets a  
+doubt how can senses become the place of joy, the answer is given as the summary of ‘एवं  
+प्रवर्तितं चक्रं … till इन्द्रियाराम:’ as, because he lives with the food which is not offered to the Lord,  
+
+his tamas and rajas will become very high and his mind turns away from the meditation of Atman and he becomes steeped in the enjoyment of objects of the senses only.
+
+अतो – For the reason that such a person is deeply immersed in enjoyment of sense objects,  
+ज्ञानयोगादौ यतमानः अपि निष्फलप्रयत्नतया मोघं पार्थ स जीवति – The word स: is related to य: and applies  
+to one who is trying to start ज्ञानयोग also and such a person will not be able to achieve the  
+
+means and his life will be wasted as his efforts will be wasted.
 </details>
 </details>
 
@@ -67,6 +965,16 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/13_yajnashiShTAshina.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥3.13॥ देवयज्ञादीन् निर्वर्त्य तच्छिष्टम् अशनम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञ-शिष्टाशिनः सन्तः मुच्यन्ते सर्व-किल्बिषैः** सर्वपापैः चुल्ल्यादि-पञ्चसूना-कृतैः प्रमाद-कृत-हिंसादि-जनितैश् च अन्यैः।  
+ये तु आत्मंभरयः **भुञ्जते ते तु अघं** पापं  
+स्वयम् अपि **पापाः** **ये पचन्ति** पाकं निर्वर्तयन्ति **आत्म-कारणात्** आत्म-हेतोः॥  
+इतश् च अधिकृतेन कर्म कर्तव्यम् जगच्-चक्र-प्रवृत्ति-हेतुर् हि कर्म।  
+कथम् इति उच्यते
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥3.13॥ देवयज्ञादीन् निर्वर्त्य तच्छिष्टम् अशनम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञशिष्टाशिनः सन्तः मुच्यन्ते सर्वकिल्बिषैः** सर्वपापैः चुल्ल्यादिपञ्चसूनाकृतैः प्रमादकृतहिंसादिजनितैश्च अन्यैः। ये तु आत्मंभरयः **भुञ्जते ते तु अघं** पापं स्वयमपि **पापाः** **ये पचन्ति** पाकं निर्वर्तयन्ति **आत्मकारणात्** आत्महेतोः॥ इतश्च अधिकृतेन कर्म कर्तव्यम् जगच्चक्रप्रवृत्तिहेतुर्हि कर्म। कथमिति उच्यते
@@ -106,92 +1014,162 @@ answered:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.13॥ देवादिभ्यः संविभागमकृत्वा भुञ्जानानां प्रत्यवायित्वमुक्त्वा
-तदन्येषां सर्वदोषराहित्यं दर्शयति **ये** **पुनरिति।** यज्ञशिष्टाशिनो ये
-पुनस्ते तादृशाः सन्तः सर्वकिल्बिषैर्मुच्यन्त इति योजना।
-तैर्दत्तानित्यादिनोक्तं निगमयति **भुञ्जत इति।** देवयज्ञादीनित्यादिशब्देन
-पितृयज्ञो मनुष्ययज्ञो भूतयज्ञो ब्रह्मयज्ञश्चेति चत्वारो यज्ञा गृह्यन्ते
-चुल्लीशब्देन पिठरधारणाद्यर्थक्रियां कुर्वन्तो विन्यासविशेषवन्तस्त्रयो
-ग्रावाणो विवक्ष्यन्ते। आदिशब्देन कण्डनी पेषणी मार्जन्युदककुम्भश्चेत्येते
-हिंसाहेतवो गृहीतास्तान्येतानि पञ्च प्राणिनां सूनास्थानानि हिंसाकारणानि
-तत्प्रयुक्तैः सर्वैरपि बुद्ध्यबुद्धिपूर्वकैर्दुरितैर्मुच्यन्त इति
-संबन्धः। प्रमादो विचारव्यतिरेकेणाबुद्धिपूर्वकमुपनतं पादपातादिकर्म तेन
-प्राणिनां हिंसा संभाव्यते। आदिशब्देनाशुचिसंस्पर्शादि गृहीतं तदुत्थैश्च
-पापैर्महायज्ञकारिणो मुच्यन्ते। उक्तंहिकण्डनं पेषणं चुल्ली उदकुम्भश्च
-मार्जनी। पञ्च सूना गृहस्थस्य पञ्चयज्ञात्प्रणश्यति इति। पञ्च सूना
-गृहस्थस्य चुल्ली पेषण्यवस्करः। कण्डनी चैव कुम्भश्च बध्यन्ते यांस्तु
-वाहयन् इति च। अस्यायमर्थः या यथोक्ताः पञ्चसंख्याका गृहस्थस्य सूनास्ता यो
-वाहयन्नापादयन् वर्तते तेन प्राणिनो बुद्धिपूर्वकमबुद्धिपूर्वकं च बध्यन्ते
-तत्प्रयुक्तं सर्वमपि पापं महायज्ञानुष्ठानात्प्रणश्यतीति
-महायज्ञानुष्ठानस्तुत्यर्थम्। तदनुष्ठानविमुखान्निन्दति **ये त्विति।**
-आत्मंभरित्वमेव स्फोरयति **ये पचन्तीति।** स्वदेहेन्द्रियपोषणार्थमेव पाकं
-कुर्वतां देवयज्ञादिपराङ्मुखानां पापभूयस्त्वं दर्शयति **भुञ्जत इति।**
-पाठक्रमस्त्वर्थक्रमादपबाधनीयः।
+॥3.13॥ देवादिभ्यः संविभागम् अकृत्वा भुञ्जानानां प्रत्यवायित्वम् उक्त्वा
+तद् अन्येषां सर्व-दोष-राहित्यं दर्शयति **ये** **पुनर् इति।** यज्ञ-शिष्टाशिनो ये
+पुनस् ते तादृशाः सन्तः सर्व-किल्बिषैर्मुच्यन्त इति योजना।
+तैर्दत्तानित्यादिनोक्तं निगमयति **भुञ्जत इति।** देव-यज्ञादीन् इत्यादि-शब्देन
+पितृ-यज्ञो मनुष्य-यज्ञो भूत-यज्ञो ब्रह्म-यज्ञश् चेति चत्वारो यज्ञा गृह्यन्ते
+चुल्ली-शब्देन पिठर-धारणाद्य्-अर्थ-क्रियां कुर्वन्तो विन्यास-विशेष-वन्तस्त्रयो
+ग्रावाणो विवक्ष्यन्ते।  
+आदि-शब्देन कण्डनी पेषणी मार्जन्य्-उदक-कुम्भश् चेत्येते
+हिंसाहेतवो गृहीतास्तान्येतानि पञ्च प्राणिनां सूना-स्थानानि हिंसाकारणानि
+तत्-प्रयुक्तैः सर्वैर् अपि बुद्ध्य-बुद्धि-पूर्वकैर्दुरितैर्मुच्यन्त इति
+संबन्धः।  
+प्रमादो विचार-व्यतिरेकेणाबुद्धि-पूर्वकम् उपनतं पाद-पातादि-कर्म तेन
+प्राणिनां हिंसा संभाव्यते।  
+आदि-शब्देनाशुचि-संस्पर्शादि गृहीतं तदुत्थैश्च
+पापैर् महा-यज्ञकारिणो मुच्यन्ते।  
+उक्तंहिकण्डनं पेषणं चुल्ली उदकुम्भश् च
+मार्जनी।  
+पञ्च सूना गृहस्थस्य पञ्च यज्ञात् प्रणश्यति इति।  
+पञ्च सूना
+गृहस्थस्य चुल्ली पेषण्य्-अवस्करः।  
+कण्डनी चैव कुम्भश् च बध्यन्ते यांस्तु
+वाहयन् इति च।  
+अस्यायम् अर्थः या यथोक्ताः पञ्च-संख्याका गृहस्थस्य सूनास्ता यो
+वाहयन्नापादयन् वर्तते तेन प्राणिनो बुद्धि-पूर्वकम् अबुद्धि-पूर्वकं च बध्यन्ते
+तत्-प्रयुक्तं सर्वम् अपि पापं महा-यज्ञानुष्ठानात् प्रणश्यतीति
+महा-यज्ञानुष्ठानस्तुत्य्-अर्थम्।  
+तद् अनुष्ठान-विमुखान् निन्दति **ये त्विति।**
+आत्मंभरित्वम् एव स्फोरयति **ये पचन्तीति।** स्वदेहेन्द्रिय-पोषणार्थम् एव पाकं
+कुर्वतां देव-यज्ञादि-पराङ्मुखानां पाप-भूयस्त्वं दर्शयति **भुञ्जत इति।**
+पाठक्रमस्त्व्-अर्थ-क्रमादपबाधनीयः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.13॥ ये तु यज्ञशिष्टाशिनः वैश्वदेवाविशेषान्नभोजनशीलाः सन्तः
-ऋणापाकरणात् ते मुच्यन्ते सर्वकिल्बिषैः प्रमादकृतैर्विहिताकरणनिमित्तैः
-पञ्चसूनानिमित्तैर्वा। ये त्वात्मकारणात्स्वार्थमेव पचन्ति न तु
-पञ्चमहायज्ञार्थं ते पापाः स्वयं पापरूपा एव सन्तः पापमेव भुञ्जते। तथा च
-स्मृतिःकण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी। पञ्च सूना गृहस्थस्य ताभिः
-स्वर्गं न विन्दति। इतिपञ्चसूनाकृतं पापं पञ्चयज्ञैर्व्यपोहति इति च।
-श्रुतिश्चइदमेवास्य तत्साधारणमन्नं यदिदमद्यते स य एतदुपासते न स पाप्मनो
-व्यावर्तते मिश्रं ह्येतत् इति। मन्त्रवर्णोऽपिमोघमन्नं विन्दते अप्रचेताः
-सत्यं ब्रवीमि वध इत्स तस्य। नार्यमणं पुष्यति नो सखायं केवलाघो भवति
+॥3.13॥ ये तु यज्ञ-शिष्टाशिनः वैश्वदेवाविशेषान्नभो-जन-शीलाः सन्तः
+ऋणापाकरणात् ते मुच्यन्ते सर्व-किल्बिषैः प्रमाद-कृतैर् विहिताकरण-निमित्तैः
+पञ्चसूनानिमित्तैर् वा।  
+ये त्वात्म-कारणात् स्वार्थम् एव पचन्ति न तु
+पञ्च-महा-यज्ञार्थं ते पापाः स्वयं पाप-रूपा एव सन्तः पापम् एव भुञ्जते।  
+तथा च
+स्मृतिः-कण्डनी पेषणी चुल्ली उदकुम्भी च मार्जनी।  
+पञ्च सूना गृहस्थस्य ताभिः
+स्वर्गं न विन्दति।  
+इति पञ्च-सूनाकृतं पापं पञ्चयज्ञैर् व्यपोहति इति च।
+श्रुतिश् च इदम् एवास्य तत्-साधारणम् अन्नं यद् इदमद्यते स य एतद् उपासते न स पाप्मनो
+व्यावर्तते मिश्रं ह्येतत् इति।  
+मन्त्र-वर्णो ऽपिमोघम् अन्नं विन्दते अप्रचेताः
+सत्यं ब्रवीमि वध इत् स तस्य।  
+नार्यमणं पुष्यति नो सखायं केवलाघो भवति
 केवलादी इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.13॥ ये पुनर्यज्ञान्ब्रह्मयज्ञो देवयज्ञः पितृयज्ञस्तथैवच। भूतयज्ञो
-नृयज्ञश्च पञ्चयज्ञाः प्रकीर्तिताः॥ अध्यापनमध्ययनं चाद्यः होमो द्वितीयः
-तर्पणं श्राद्धं च तृतीयः भूतेभ्यो बलिप्रदानं चतुर्थः अतिथिपूजनं पञ्चमः
-इत्युक्तान्कृत्वा तच्छिष्टममृतमशितुं शीलं येषां ते सन्तः सर्वपापैःकण्डणी
-पेषणी चुल्ली उदकुम्भी च मार्जनी। पञ्चसूना गृहस्थस्य वर्तन्तेऽहरहः सदा
-इतिस्मृत्युक्तैः पञ्चसूनाकृतैरन्यैश्च मुच्यन्ते। ये त्वन्ये
-आत्मकारणात्स्वोदरपूरर्णार्थे नतु वैश्वदेवाद्यर्थं पाकं कुर्वन्ति ते तु
-पापं भुञ्जते। तुशब्दः पूर्वेभ्यो वैलक्षण्यार्थः। अवधारणां तुसर्वं वाक्यं
-सावधारणम् इति न्यायलब्धम्। एतेन तुशब्दोऽवधारण इत्याचार्यविरुद्धोक्तिः
+॥3.13॥ ये पुनर् यज्ञान् ब्रह्म-यज्ञो देव-यज्ञः पितृ-यज्ञस् तथैव च।  
+भूत-यज्ञो
+नृयज्ञश् च पञ्च यज्ञाः प्रकीर्तिताः॥  
+अध्यापनम् अध्ययनं चाद्यः होमो द्वितीयः
+तर्पणं श्राद्धं च तृतीयः भूतेभ्यो बलिप्रदानं चतुर्थः अतिथि-पूजनं पञ्चमः
+इत्य् उक्तान् कृत्वा तच्छिष्टममृतमशितुं शीलं येषां ते सन्तः सर्वपापैःकण्डणी
+पेषणी चुल्ली उदकुम्भी च मार्जनी।  
+पञ्चसूना गृहस्थस्य वर्तन्ते ऽहरहः सदा
+इति स्मृत्युक्तैः पञ्चसूना-कृतैरन्यैश्च मुच्यन्ते।  
+ये त्वन्ये
+आत्म-कारणात् स्वोदर-पूरर्णार्थे न तु वैश्वदेवाद्य्-अर्थं पाकं कुर्वन्ति ते तु
+पापं भुञ्जते।  
+तुशब्दः पूर्वेभ्यो वैलक्षण्यार्थः।  
+अवधारणां तु सर्वं वाक्यं
+सावधारणम् इति न्याय-लब्धम्।  
+एतेन तुशब्दो ऽवधारण इत्य् आचार्य-विरुद्धोक्तिः
 प्रत्युक्ता।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.13॥ ये तु वैश्वदेवादियज्ञावशिष्टममृतं येऽश्नन्ति ते सन्तः शिष्टा
-वेदोक्तकारित्वेन देवाद्यृणापाकरणात्। अतस्ते मुच्यन्ते।
-सर्वैर्विहिताकरणनिमित्तैः पूर्वकृतैश्च पञ्चसूनानिमित्तैः किल्बिषैः।
-भूतभाविपातकासंसर्गिणस्ते भवन्तीत्यर्थः। एवमन्वये भूतभाविपापाभावमुक्त्वा
-व्यतिरेके दोषमाह भुञ्जते इति। ते वैश्वदेवाद्यकारिणोऽघं पापमेव।
-तुशब्दोऽवधारणे। ये पापाः पञ्चसूनानिमित्तं प्रमादकृतहिंसानिमित्तं च
-कृतपापाः सन्तः आत्मकारणादेव पचन्ति नतु वैश्वदेवाद्यर्थम्। तथाच
-पञ्चसूनादिकृतपापे विद्यमानएव वैश्वदेवादिनित्यकर्माकरणनिमित्तमपरं
-पापमाप्नुवन्तीति भुञ्जते ते त्वघं पापा इत्युक्तम्। तथाच स्मृतिःकण्डणी
-पेषणी चुल्ली उदकुम्भी च मार्जनी। पञ्च सूना गृहस्थस्य ताभिः स्वर्गं न
-विन्दति इति। पञ्चसूनाकृतं पापं पञ्चयज्ञैर्व्यपोहति। इति च।
-श्रुतिश्चइदमेवास्य तत्साधारणमन्नं यदिदमद्यते स य एतदुपास्ते न स पाप्मनो
-व्यावर्तते मिश्रं ह्येतत् इति। मन्त्रवर्णोऽपिमोघमन्नं विन्दते अप्रचेताः
-सत्यं ब्रवीमि वध इत्स तस्य। नार्यमणं पुष्यति नो सखायं केवलाघो भवति
-केवलादी इति। इदं चोपलक्षणं पञ्चमहायज्ञानां स्मार्तानां श्रौतानां च
-नित्यकर्मणाम्। अधिकृतेन नित्यानि कर्माण्यवश्यमनुष्ठेयानीति
+॥3.13॥ ये तु वैश्वदेवादि-यज्ञावशिष्टम् अमृतं ये ऽश्नन्ति ते सन्तः शिष्टा
+वेदोक्त-कारित्वेन देवाद्यृणापाकरणात्।  
+अतस् ते मुच्यन्ते।
+सर्वैर्विहिताकरण-निमित्तैः पूर्व-कृतैश् च पञ्च-सूना-निमित्तैः किल्बिषैः।
+भूतभाविपातका-संसर्गिणस्ते भवन्तीत्यर्थः।  
+एवम् अन्वये भूतभाविपापाभावम् उक्त्वा
+व्यतिरेके दोषम् आह भुञ्जते इति।  
+ते वैश्वदेवाद्य-कारिणोऽघं पापम् एव।
+तुशब्दो ऽवधारणे।  
+ये पापाः पञ्च-सूना-निमित्तं प्रमाद-कृत-हिंसा-निमित्तं च
+कृत-पापाः सन्तः आत्म-कारणाद् एव पचन्ति न तु वैश्वदेवाद्य्-अर्थम्।  
+तथाच
+पञ्चसूनादि-कृत-पापे विद्यमानएव वैश्वदेवादि-नित्य-कर्माकरण-निमित्तम् अपरं
+पापम् आप्नुवन्तीति भुञ्जते ते त्वघं पापा इत्य् उक्तम्।  
+तथाच स्मृतिः-कण्डणी
+पेषणी चुल्ली उदकुम्भी च मार्जनी।  
+पञ्च सूना गृहस्थस्य ताभिः स्वर्गं न
+विन्दति इति।  
+पञ्चसूनाकृतं पापं पञ्चयज्ञैर् व्यपोहति।  
+इति च।
+श्रुतिश् च इदम् एवास्य तत्-साधारणम् अन्नं यद् इदमद्यते स य एतद् उपास्ते न स पाप्मनो
+व्यावर्तते मिश्रं ह्येतत् इति।  
+मन्त्र-वर्णो ऽपिमोघम् अन्नं विन्दते अप्रचेताः
+सत्यं ब्रवीमि वध इत्स तस्य।  
+नार्यमणं पुष्यति नो सखायं केवलाघो भवति
+केवलादी इति।  
+इदं चोपलक्षणं पञ्च-महा-यज्ञानां स्मार्तानां श्रौतानां च
+नित्य-कर्मणाम्।  
+अधिकृतेन नित्यानि कर्माण्य् अवश्यम् अनुष्ठेयानीति
 प्रजापतिवनार्थः।
 </details>
 
-
 <details><summary>रामरायः - १३</summary>
 
-यज्ञेति। यज्ञशब्दोऽत्र ब्रह्मयज्ञदेवयज्ञपितृयज्ञमनुष्ययज्ञभूतयज्ञाख्यपञ्चयज्ञपरः। सर्वशब्दस्वारस्यादाह— प्रमादेति। कुट्टनीति। गृहस्थस्य कुट्टन्यादयः पञ्च सूनाः पञ्च हिंसाः सन्ति। ताभिर्हेतुभिः गृहस्थः स्वर्गं न गच्छति। कुट्टनी— उलूखले धान्यं निक्षिप्य मुसलेनावहननसमये कीटादिनाशसम्भवात् तज्जन्या सूना कुट्टनीत्युच्यते। घरट्टोपलाभ्यां धान्यस्य पेषणसमये जाता सूना पेषणीत्युच्यते। चुल्ली— चुल्ल्यां काष्ठानि निक्षिप्य तत्राग्निं संयोज्य ओदनादिपचनसमये कीटादिनाशजन्या सूना चुल्ली। उदकुम्भी— कुम्भेन जलाहरणसमये जाता सूना जले पादप्रवेशादिना कुम्भनिक्षेपेण च क्षुद्रजन्तुनाशसम्भवात्। मार्जनी— मार्जन्या गृहभूमेर्मार्जनसमये जाता कीटादिनाशात् सूना मार्जनीत्युच्यते। 
+यज्ञेति।  
+यज्ञ-शब्दो ऽत्र ब्रह्म-यज्ञ–देव–यज्ञ-पितृ-यज्ञमनुष्य-यज्ञ-भूत–यज्ञाख्य–पञ्चयज्ञ-परः।  
+सर्वशब्दस्वारस्यादाह— प्रमादेति।  
+कुट्टनीति।  
+गृहस्थस्य कुट्टन्यादयः पञ्च सूनाः पञ्च हिंसाः सन्ति।  
+ताभिर्हेतुभिः गृहस्थः स्वर्गं न गच्छति।  
+कुट्टनी— उलूखले धान्यं निक्षिप्य मुसलेनावहननसमये कीटादि-नाश-सम्भवात् तज्-जन्या सूना कुट्टनीत्युच्यते।  
+घरट्टोपलाभ्यां धान्यस्य पेषण-समये जाता सूना पेषणीत्युच्यते।  
+चुल्ली— चुल्ल्यां काष्ठानि निक्षिप्य तत्राग्निं संयोज्य  
+ओदनादि-पचन-समये कीटादिनाश-जन्या सूना चुल्ली।  
+उदकुम्भी— कुम्भेन जला-हरण-समये जाता  
+सूना जले पाद-प्रवेशादिना कुम्भ-निक्षेपेण च क्षुद्र-जन्तु-नाश-सम्भवात्।  
+मार्जनी— मार्जन्या गृह-भूमेर् मार्जन-समये जाता  
+कीटादि-नाशात् सूना मार्जनीत्युच्यते। 
 
-यद्यप्येताः सूनाः न गृहस्थेन क्रियन्ते, किन्तु तत्पत्न्यैव, तथापि पत्नीकृतपाकसङ्क्रान्तास्ताः तदन्नभोजनाद् गृहस्थेऽपि सङ्क्रामन्ति। यद्वा भर्त्रा चोदितैव भार्या ताः करोतीति भर्तारं प्रेरकं सङ्क्रामन्ति। अथवा भर्तृभार्ययोरेकात्मकत्वात्। वस्तुतस्तु भर्त्रर्थमेव भार्या पाकं करोतीति सूना भर्तुरेव। भार्यायास्तु भर्तृभुक्तावशिष्टपाकाशनान्न दोष इति। एतास्तु पञ्च सूना वैश्वदेवाख्यान्नित्यकर्मणो निवर्तन्त इति धर्मशास्त्रम्। 
+यद्यप्य् एताः सूनाः न गृहस्थेन क्रियन्ते, किन्तु तत्-पत्न्यैव, तथापि पत्नी-कृत–पाक-सङ्क्रान्तास्ताः  
+तद् अन्न-भोजनाद् गृहस्थे ऽपि सङ्क्रामन्ति।  
+यद् वा भर्त्रा चोदितैव भार्या ताः करोतीति भर्तारं प्रेरकं सङ्क्रामन्ति।  
+अथवा भर्तृ-भार्ययोर् एकात्मकत्वात्।  
+वस्तुतस् तु भर्त्रर्थम् एव भार्या पाकं करोतीति सूना भर्तुर् एव।  
+भार्यायास् तु भर्तृ-भुक्ताव् अशिष्टपाकाशनान्न दोष इति।  
+एतास् तु पञ्च सूना वैश्वदेवाख्यान्नित्यकर्मणो निवर्तन्त इति धर्मशास्त्रम्। 
 
 [[१७०]]
 
-ननु कथं पञ्चसूनानिर्वर्त्यपक्वान्नस्य यज्ञशेषीकरणमात्रेण किल्बिषनाशकत्वमिति चेत्? उच्यते— प्रत्यहं देवार्थमेव पाकः कार्यः, न तु स्वार्थमिति विधौ स्थिते देवार्थं पाकाकरणस्य दुष्टत्वाद् हिंसाप्रायोऽपि पाको देवार्थं कर्तव्य एव, यथा हिंसात्मको ऽप्यग्निष्टोमः विहितत्वात् कर्तव्यः। स्वार्थं पाकस्तु स्वार्थं पशुविशसनवद् दुष्ट एव। पञ्चसूनानिर्वर्त्यमपि देवार्थं पक्वान्नं पुण्यमेव, विहितत्वाद् हिंसानिर्वर्त्ययज्ञपशुमांसवदिति सिद्धम्। एवं सति देवयज्ञावशिष्टस्यान्नस्य शास्त्रादायातं पुण्यत्वम् , लोकतश्च देवार्थं कृतत्वात् पाकस्य तत्सम्बन्धिदोषाणां न यजमानगामित्वमिति सिद्धम्। 
+ननु कथं पञ्चसूनानिर्वर्त्य् अपक्वान्नस्य  
+यज्ञ-शेषीकरण-मात्रेण किल्बिष-नाशकत्वम् इति चेत्? उच्यते— प्रत्यहं देवार्थम् एव पाकः कार्यः,  
+न तु स्वार्थम् इति विधौ स्थिते देवार्थं पाकाकरणस्य दुष्टत्वाद् हिंसा-प्रायो ऽपि पाको देवार्थं कर्तव्य एव, यथा हिंसात्मको ऽप्यग्निष्टोमः विहितत्वात् कर्तव्यः।  
+स्वार्थं पाकस् तु स्वार्थं पशु-विशसनवद् दुष्ट एव।  
+पञ्चसूनानिर्वर्त्यम् अपि देवार्थं पक्वान्नं पुण्यम् एव, विहितत्वाद् हिंसा निर्वर्त्य–यज्ञ–पशुमांसवदिति सिद्धम्।  
+एवं सति देव-यज्ञा-वशिष्टस्यान्नस्य शास्त्राद् आयातं पुण्यत्वम् , लोकतश् च देवार्थं कृतत्वात् पाकस्य  
+तत्-सम्बन्धि-दोषाणां न यजमान-गामित्वम् इति सिद्धम्। 
 
-ये तु देवार्थं न पचन्ति, किन्तु स्वार्थमेव ते पापिन एवेत्याह— अन्ये त्विति। अन्ये तु अयज्ञशिष्टाशिनस्त्वित्यर्थः। अस्यैव फलितमाह— आत्मम्भरा इति। स्वकुक्षिम्भरा इत्यर्थः। स्वयमपीति स्वत एवेत्यर्थः। अन्नभोजनात्प्रागपीति यावत्। पापवशादेवैतेषां यज्ञाकरणे बुद्ध्युदयादिति भावः। आत्महेतोः स्वकुक्षिपूरणार्थमित्यर्थः। 
+ये तु देवार्थं न पचन्ति, किन्तु स्वार्थम् एव ते पापिन एवेत्याह— अन्ये त्विति।  
+अन्ये तु अयज्ञ-शिष्टाशिनस्त्व् इत्य् अर्थः।  
+अस्यैव फलितमाह— आत्मम्भरा इति।  
+स्व-कुक्षिम्भरा इत्य् अर्थः।  
+स्वयम् अपीति स्वत एवेत्यर्थः।  
+अन्न-भोजनात् प्रागपीति यावत्।  
+पाप-वशादेवैतेषां यज्ञाकरणे बुद्ध्य्-उदयाद् इति भावः।  
+आत्म-हेतोः स्व-कुक्षि-पूरणार्थमित्य् अर्थः। 
 
-कुक्षिपूरणं येन केनाप्यन्नेन जायत एव, यज्ञशिष्टान्नेन तु पापनिवृत्तिः; अयज्ञशिष्टेन स्वार्थं पक्वेनान्नेन तु पापसञ्चयनमित्येता- वानेव भेदः। ततश्चैहिकं कुक्षिपूरणं आमुष्मिकं पुण्यं च यस्माद् भवति तदेव यज्ञशिष्टान्नं द्विजैः पापभीरुभिर्भोक्तव्यमित्यवश्यं कर्तव्यं यज्ञाख्यं कर्म॥१३॥
+कुक्षि-पूरणं येन केनाप्य् अन्नेन जायत एव, यज्ञ-शिष्टान्नेन तु पाप-निवृत्तिः;  
+अयज्ञ-शिष्टेन स्वार्थं पक्वेनान्नेन तु पापसञ्चयनमित्येता- वानेव भेदः।  
+ततश् चैहिकं कुक्षि-पूरणं आमुष्मिकं पुण्यं च यस्माद् भवति  
+तद् एव यज्ञ-शिष्टान्नं द्विजैः पाप-भीरुभिर् भोक्तव्यम्  
+इत्य् अवश्यं कर्तव्यं यज्ञाख्यं कर्म॥१३॥
 
 [[१७१]]
 </details>
@@ -203,16 +1181,41 @@ The righteous, who eat the remnant of the sacrifice, are freed from all sins; bu
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-यज्ञशिष्टाशिन इति । ब्राह्मणा यज्ञशिष्टाशिनः सन्तो ‘देवयज्ञः पितृयज्ञः’ इति श्रुत्युक्तपञ्चमहायज्ञाननुष्ठाय तच्छेषान्नभोजिनो भूत्वा सर्वकिल्बिषैः ‘कण्डनी पेषणी चुल्ली चोदकुम्भी च मार्जनी । पञ्च सूना गृहस्थस्य पञ्चयज्ञात्प्रणश्यति’ इति स्मृत्युक्तानि यानि बुद्धिपूर्वकं पाणिपादपातोत्पन्नानि यान्यवशेन प्राप्तानि तैरेतैः सर्वैः किल्बिषैर्मुच्यन्ते । तेषां मोक्षाच्चित्तशुद्धिस्तया ज्ञानं मुक्तिं च विन्दतीत्यर्थः । पञ्चमहायज्ञानकुर्वाणाः पापा ये ब्राह्मणा आत्मकारणात्स्वोदरपूर्तिहेतोरेव पचन्ति शूद्रवन्न देवार्थं वैश्वदेवार्थं पचन्ति देवेभ्यः पितृभ्यो ब्राह्मणेभ्यश्चादत्त्वा स्वयमेव भुञ्जते च ते तु पापमेवान्नरूपेण स्थितं भुञ्जते नत्वन्नम् । स्वदृष्ट्या तदन्नमिव भाति शास्त्रदृष्ट्या देवतादृष्ट्या च पापमेव भवति त एव पापिष्ठतमा इत्यर्थः । तथाच श्रुतिः ‘मोघमन्नं विन्दते अप्रचेताः’ ‘केवलाघो भवति केवलादी’ इति ‘एका क्रिया द्व्यर्थकरी बभूव’ इति न्यायेन मुमुक्षुणा श्रोत्रियेण क्रियमाणं कर्म सत्त्वशुद्धिद्वारा स्वस्य मोक्षहेतुर्भवति वृष्ट्यादिद्वारा जगत्स्थितिहेतुश्च भवत्यत उभयथापि कर्म कर्तव्यमेव ।  
-‘मुच्यन्ते सर्वकिल्विषैः’ इति ‘नैष्कर्म्यं पुरुषोऽश्नुते’ इति कर्मणो मोक्षहेतुत्वं प्रतिपादितम्, जगत्स्थितिहेतुत्वमिदानीं निरूप्यते-
+यज्ञ-शिष्टाशिन इति ।  
+ब्राह्मणा यज्ञ-शिष्टाशिनः सन्तो ऽदेवयज्ञः पितृयज्ञःऽ इति श्रुत्युक्त–पञ्च-महाय-ज्ञाननुष्ठाय  
+तच्छेषान्नभोजिनो भूत्वा सर्व-किल्बिषैः  
+ऽकण्डनी पेषणी चुल्ली चोद-कुम्भी च मार्जनी ।  
+पञ्च सूना गृहस्थस्य पञ्च यज्ञात्प्रणश्यतिऽ  
+इति स्मृत्य्-उक्तानि यानि बुद्धि-पूर्वकं पाणि-पाद-पातोत्पन्नानि यान्य् अवशेन प्राप्तानि तैरेतैः सर्वैः किल्बिषैर् मुच्यन्ते ।  
+तेषां मोक्षाच् चित्त-शुद्धिस् तया ज्ञानं मुक्तिं च विन्दतीत्यर्थः ।  
+पञ्च-महा-यज्ञान-कुर्वाणाः पापा ये ब्राह्मणा आत्म-कारणात्  
+स्वोदर-पूर्ति-हेतोर् एव पचन्ति शूद्रवन्न देवार्थं वैश्वदेवार्थं पचन्ति देवेभ्यः पितृभ्यो ब्राह्मणेभ्यश् चादत्त्वा  
+स्वयम् एव भुञ्जते च ते तु पापम् एवान्न-रूपेण स्थितं भुञ्जते नत्वन्नम् ।  
+स्व-दृष्ट्या तद् अन्नम् इव भाति शास्त्र-दृष्ट्या देवतादृष्ट्या च पापम् एव भवति  
+त एव पापिष्ठतमा इत्य् अर्थः ।  
+तथाच श्रुतिः ऽमोघम् अन्नं विन्दते अप्रचेताःऽ  
+ऽकेवलाघो भवति केवलादीऽ इति ऽएका क्रिया द्व्यर्थकरी बभूवऽ इति न्यायेन  
+मुमुक्षुणा श्रोत्रियेण क्रियमाणं कर्म  
+सत्त्व-शुद्धि-द्वारा स्वस्य मोक्ष-हेतुर् भवति  
+वृष्ट्यादि-द्वारा जगत्-स्थिति-हेतुश् च भवत्य् अत  
+उभयथापि कर्म कर्तव्यम् एव ।  
+ऽमुच्यन्ते सर्व-किल्विषैःऽ इति ऽनैष्कर्म्यं पुरुषोऽश्नुतेऽ इति कर्मणो मोक्ष-हेतुत्वं प्रतिपादितम्, जगत्-स्थिति-हेतुत्वम् इदानीं निरूप्यते-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यज्ञेति । ये कर्मण्यधिकृताः पुरुषाः देवपितृभूतमनुष्यब्रह्मयज्ञशिष्टमशनमशितुं शीलं येषां कर्मठानां ते यज्ञशिष्टाशिनः सन्तः पञ्चसूनासंभवैः सर्वैः किल्बिषैः पापैः मुच्यन्ते ।  
-‘खण्डिनी पेषिणी चुल्ली चोदकुम्भी च मार्जनी । पञ्चसूना गृहस्थस्य पञ्चयज्ञात्प्रणश्यति ॥ ’  
-इति स्मृतेः । यज्ञशिष्टाशिविपरीतानुदरंभरिणो दूषयति--भुञ्जते ते त्वघमिति । भोज्यवर्गं ये पचन्ति, किमर्थम् ? आत्मनः स्वशरीरस्य कारणात् पोषणार्थमुदरंभरित्वात् ते तु कर्मठाः पापा दुराचाराः सन्तो ऽघं पापं भुञ्जते रौरवादिनरकमनुभवन्तीत्यर्थः ।  
-इतश्च कर्मणो जगच्चक्रप्रवृत्तिहेतुत्वादप्यधिकृतेन कर्मैव कर्तव्यमित्याह--अन्नादिति त्रिभिः ।
+यज्ञेति ।  
+ये कर्मण्य् अधिकृताः पुरुषाः देव-पितृ-भूतमनुष्य-ब्रह्म-यज्ञ-शिष्टमशनमशितुं शीलं येषां कर्मठानां  
+ते यज्ञ-शिष्टाशिनः सन्तः पञ्च-सूना-संभवैः सर्वैः किल्बिषैः पापैः मुच्यन्ते ।  
+ऽखण्डिनी पेषिणी चुल्ली चोद-कुम्भी च मार्जनी ।  
+पञ्चसूना गृहस्थस्य पञ्च यज्ञात् प्रणश्यति ॥ ऽ  
+इति स्मृतेः ।  
+यज्ञ-शिष्टाशिविपरीतानुदरंभरिणो दूषयति--भुञ्जते ते त्वघम् इति ।  
+भोज्य-वर्गं ये पचन्ति, किमर्थम् ? आत्मनः स्व-शरीरस्य कारणात् पोषणार्थम् उदरं-भरित्वात्  
+ते तु कर्मठाः पापा दुराचाराः सन्तो ऽघं पापं भुञ्जते रौरवादिनरकमनुभवन्तीत्यर्थः ।  
+इतश् च कर्मणो जगच्-चक्र-प्रवृत्ति-हेतुत्वाद् अप्य् अधिकृतेन  
+कर्मैव कर्तव्यमित्याह--अन्नादिति त्रिभिः ।
+</details>
 </details>
 </details>
 
@@ -448,3 +1451,21 @@ The good, who eat the leavings of a sacrifice, are released from all sins. But t
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P208]] SLOKAM 13  
+यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः।  
+भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात्॥  
+yaj~naSishTASina: santa: mucyante sarvakilbishai: ।  
+bhunjate te tu agham pApA: ye pacanti AtmakAraNAt ॥  
+Meaning:  
+
+The good, who partake what remains of yaj~nA is freed from all sins but the one who cooks for himself consumes sins only.
+
+Comments: This has reference to the five yaj~nAs specified for the householders as it is tantamount to discharging the debt to the creations and the creator. The Lord has created the world of sentient and insentient beings and provided everything for men who are supposed to live in perfect coordination. As nothing is created by man, he is indebted to the world and nature for what he enjoys through sense gratification. Hence he has to discharge his duty to the world of beings and nature which is denoted by the five yaj~nAs mentioned in the commentary of the 11th sloka. After performing these without attachment as an offering to God, the householder has to enjoy what is left over. All worldly activities like agriculture, business and arts and crafts besides the Vedic karmAs of performing sacrifice etc. are riddled with faults. Even in the daily activities of the house, the usage of mortar, grindstone, stove, water tank, broomstick etc involve some himsa and we incur sin, not to speak of killing mosquitoes, cockroaches etc. The one who does the five yaj~nAs without selfish motive but for the welfare of all, being grateful for the gifts of nature and the divine, partakes whatever is left over as the blessing of the Lord, is [[P209]] freed from all sins of this sort.
+
+On the other hand, one who earns and accumulates money and possessions for himself and appropriates what is not due to him by right is the one mentioned here as 'ye pacanti AtmakAraNAt', one who cooks for himself. He is called sinner who eats sin by his actions.
+
+Why should one do these yaj~nAs? It is to preserve the wheel of creation. KrshNa explains this in the subsequent slokAs.
+</details>

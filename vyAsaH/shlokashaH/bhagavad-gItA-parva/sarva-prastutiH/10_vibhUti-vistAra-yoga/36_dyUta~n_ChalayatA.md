@@ -16,9 +16,11 @@ title = "36 द्यूतञ् छलयतामस्मि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम्।  
 जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम्॥10.36॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,156 @@ title = "36 द्यूतञ् छलयतामस्मि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.36॥ छलं कुर्वतां छलास्पदेष्व् अक्षादिलक्षणम् **द्यूतम्** अहम्। जेतॄणां **जयः** अस्मि; व्यवसायिनां **व्यवसायः,**अस्मि; सत्त्वतां सत्त्वं **महामनस्त्वम्।**
-</details>
+॥10.36॥ छलं कुर्वतां छलास्पदेष्व् अक्षादि-लक्षणं **द्यूतम्** अहम्।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥10.36॥ छलयताम् इत्यत्रतत्करोति इति णिजित्यभिप्रायेणछलं कुर्वतामित्युक्तम्। अक्षसञ्चारादिमात्रेण जयपराजयारोपादिह च्छलत्ववाचोयुक्तिरित्यभिप्रायेणअक्षादिलक्षणमित्युक्तम्। तेजस्तेजस्विनाम् इत्यादिवत्दीव्यतां द्यूतमहम् इत्यनभिधानात्छलयताम् इति छलकरणमात्रवचनाच्च छलस्थानान्तरेभ्यः क्रयविक्रयऋणदायसंवित्सङ्गरादिभ्यो द्यूतस्यातिशयितत्वं विवक्षितमित्यभिप्रायेणछलास्पदेष्वित्युक्तम्। वञ्चनास्पदेष्वित्यर्थः। अक्षादीत्यादिशब्देन सजीवनिर्जीवसमस्तद्यूतवर्गसङ्ग्रहः। यद्वा निर्जीवमात्रग्रहणायअक्षादिलक्षणमित्युक्तम्। तस्य चातिशयितत्वमनायासेन धर्माविरोधेनाभ्युपगमादेव समस्तधनहरणादेःशक्यत्वात्। तेजस्विसत्त्ववच्छब्दयोः पूर्वोत्तरयोस्तेजस्सत्त्वाभ्यामवरुद्धत्वात्तत्र जयव्यवसायशब्दयोरन्वयानौचित्यात्तदुचितौ जेतृव्यवसायिशब्दौ पूर्वापरच्छाययार्थाक्षिप्तावित्यभिप्रायेणजेतॄणां व्यवसायिनामिति चोक्तम्। द्रव्यासुव्यवसायेषु सत्त्वमस्त्री तु जन्तुषु \[अमरः3।3।212\] इत्यादिभिः सत्त्वशब्दस्यानेकार्थसिद्धेर्व्यवसायस्य चोक्तत्वात्सत्त्ववच्छब्दप्रसिद्ध्यनुरोधेनार्थविशेषं दर्शयतिसत्त्वं महामनस्त्वमिति। एतेन पराभिभवसामर्थ्यादिलक्षणात्तेजसोऽपि सत्त्वस्यात्र भेद उक्तः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.36 Of those who practise fraud with a view to defeat each other, I am gambling such a dice-play etc., I am the victory of those who achieve victory. I am the effort of those who make effort. I am the magnanimity of those who possess magnanimity of mind.
+Of those who practise fraud with a view to defeat each other, I am gambling such a dice-play etc.,
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.36॥ **छलयताम्** इत्य् अत्र "तत् करोति" इति णिज् इत्य् अभिप्रायेण **छलं कुर्वताम्** इत्य् उक्तम्।  
+अक्ष-सञ्चारादि-मात्रेण जय-पराजयारोपाद् इह च्छलत्व-वाचो-युक्तिर् इत्य् अभिप्रायेणाक्षादि-लक्षणम् इत्य् उक्तम्।  
+
+"**तेजस् तेजस्विनाम्**" इत्यादिवद् "दीव्यतां द्यूतम् अहम्" इत्य् अनभिधानात् **छलयताम्** इति छल-करण-मात्र-वचनाच् च छल-स्थानान्तरेभ्यः क्रय-विक्रय--ऋण-दाय--संवित्-सङ्गरादिभ्यो द्यूतस्यातिशयितत्वं विवक्षितम् इत्य् अभिप्रायेण **छलास्पदेष्व्** इत्य् उक्तम्।  
+वञ्चनास्पदेष्व् इत्य् अर्थः।  
+
+**अक्षादीत्यादि**-शब्देन सजीव-निर्जीव-समस्त-द्यूत-वर्ग-सङ्ग्रहः।  
+यद् वा निर्जीव-मात्र-ग्रहणायाक्षादि-लक्षणम् इत्य् उक्तम्।  
+तस्य चातिशयितत्वम् अनायासेन धर्माविरोधेनाभ्युपगमाद् एव समस्त-धन-हरणादेः शक्यत्वात्।
+</details>
+</details>
+
+जेतॄणां **जयो** ऽस्मि; व्यवसायिनां **व्यवसायो** ऽस्मि;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I am the victory of those who achieve victory. I am the effort of those who make effort.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+तेजस्वि-सत्त्ववच्-छब्दयोः पूर्वोत्तरयोस् तेजस्-सत्त्वाभ्याम् अवरुद्धत्वात् तत्र जय-व्यवसाय-शब्दयोर् अन्वयानौचित्यात् तद्-उचितौ जेतृ-व्यवसायि-शब्दौ पूर्वापर-च्छाययार्थाक्षिप्ताव् इत्य् अभिप्रायेण **जेतॄणां व्यवसायिनाम्** इति चोक्तम्।
+</details>
+</details>
+
+सत्त्ववतां सत्त्वं **महा-मनस्त्वम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I am the magnanimity of those who possess magnanimity of mind.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"द्रव्यासु-व्यवसायेषु सत्त्वम् अस्त्री तु जन्तुषु" \[अमरः 3।3।212\] इत्यादिभिः सत्त्व-शब्दस्यानेकार्थ-सिद्धेर् व्यवसायस्य चोक्तत्वात् सत्त्ववच्-छब्द-प्रसिद्ध्य्-अनुरोधेनार्थ-विशेषं दर्शयति -- **सत्त्वं महा-मनस्त्वम्** इति।  
+एतेन पराभिभव-सामर्थ्यादि-लक्षणात् तेजसो ऽपि सत्त्वस्यात्र भेद उक्तः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Of dupes, I am the gambling; of the illuminated, I (am) the lustre; I am victory; I am effort; and the goodness of the good.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P68]] Sloka 10.36
+
+Sloka 10.36 द्यू  
+तंद्यूतंद्यूतंद्यूतं छलयतामस्मि  
+छलयतामस्मि  
+छलयतामस्मि तेजस्तेजस्विनामहम्  
+तेजस्तेजस्विनामहम्  
+तेजस्तेजस्विनामहम् ।  
+जयोऽ  
+जयोऽस्मि  
+स्मि  
+स्मि व्य  
+वसायोऽस्मिव्य  
+वसायोऽस्मि सत्त्वं  
+सत्त्वं  
+सत्त्वं सत्त्ववतामहम्  
+सत्त्ववतामहम्  
+सत्त्ववतामहम् ।।।।।।।। 36 ॥  
+36 ॥  
+छलयतां Among those who cheat द्यूतम् अस्मि I am the game of chance played with dice or  
+gambling. तेजस्विनां तेज: अहम् I am the glory of the glorious ones. जयोऽस्मि I am the victory of those  
+who achieve victory व्य  
+वसायोऽस्मि I am the final resolution among of those who establish the  
+nature of realities. सत्ववतां सत्वम् अहम् I am the magnanimity of those who possess magnanimity  
+
+of mind.
+
+छलं  
+छलं कुर्वतां  
+कुर्वतां  
+कुर्वतां छलास्पदेषु  
+छलास्पदेषु  
+छलास्पदेषु अक्षादिलक्षणम्  
+अक्षादिलक्षणम्  
+अक्षादिलक्षणम् द्यूतम्द्यू  
+तम्द्यू  
+तम् अहम्  
+अहम्  
+अहम् । जेतॄणां  
+जेतॄणां  
+जेतॄणां जयः  
+जयः  
+जयः अस्मि  
+अस्मि  
+अस्मि । । । । व्य  
+वसायिनांव्य  
+वसायिनां व्य  
+वसायःव्य  
+वसायः अस्मि  
+अस्मि  
+अस्मि । । । । सत्त्ववतां  
+सत्त्ववतां  
+सत्त्ववतां सत्त्वं  
+सत्त्वं  
+- महामनस्त्वम्  
+महामनस्त्वम्  
+महामनस्त्वम् ।  
+
+Among those who cheat, of those which are prone to cheating, I am the gamble of the nature of those played with dice. I am the victory of those who are victorious. I am the firm resolve of th those who have the mind capable of making firm resolution. I am the ose who have the mind capable of making firm resolution. I am the
+
+ose who have the mind capable of making firm resolution. I am the सत्व  
+सत्व  
+सत्व or magnanimity of  
+
+or magnanimity of those who possess magnanimous mind.
+
+Page 68 of 77
+
+[[P69]] द्यूतम् – The word छल is used here to indicate games played with pawns and dice and where by  
+
+mere movement of the pawns, victory or loss is decided. That is indicated in bahshya as
+
+अक्षादिलक्षणम्. Instead of telling दीव्य  
+तां द्यूतम् Krishna says छलयतां द्य़ऴुतम्. So it indicates the अतिशय  
+or superiority of द्यूत compared to war, selling, buying, giving loan, dividing property and such  
+
+things. Here there is no war waged etc but by mere counting of numbers displayed on the dice, victory or loss is decided and hence it is of the nature of cheating it is said. This applies to all kinds of gambling. And it applies specially to gambling using pawns which are without life. The
+
+अतिशय comes because द्यूत is accepted as not against धर्म but can lead to loss of entire wealth  
+
+without effort. That is how Swamy Deshika explains this aspect.
+
+सत्त्वम् – There are many meanings to this word. It means व्य  
+वसाय, द्रव्य  
+, जन्तु etc. Because व्य  
+वसाय  
+is told earlier, this is given the meaning महामनस्त्व.  
+तेजस् – Is defined as पराभिभवन्सामर्थ्य. The very presence of one makes the enemy shiver with  
+fear. Example given is the way मारीच used to shiver at the very thought of श्रीराम.
 </details>
 </details>
 
@@ -52,6 +186,14 @@ title = "36 द्यूतञ् छलयतामस्मि"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.36॥ --,**द्यूतम्** अक्ष-देवनादि-लक्षणं **छलयतां** छलस्य कर्तॄणाम् **अस्मि।  
+तेजस्विनां तेजः अहम्।  
+जयः अस्मि** जेतॄणाम्; **व्यवसायः अस्मि** व्यवसायिनाम्; **सत्त्वं सत्त्ववतां** सात्त्विकानाम् **अहम्**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.36॥ --,**द्यूतम्** अक्षदेवनादिलक्षणं **छलयतां** छलस्य कर्तॄणाम् **अस्मि। तेजस्विनां तेजः अहम्। जयः अस्मि** जेतॄणाम्; **व्यवसायः अस्मि** व्यवसायिनाम्; **सत्त्वं सत्त्ववतां** सात्त्विकानाम् **अहम्**॥
@@ -79,10 +221,10 @@ sattvavatam, of those possessed of sattva.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.36॥ द्यूतमुक्तलक्षणं सर्वस्वापहारकारणमन्यापदेशेन पराभिप्रेतं
+॥10.36॥ द्यूतम् उक्त-लक्षणं सर्वस्वापहार-कारणम् अन्यापदेशेन पराभिप्रेतं
 निघ्नतां स्वाभिप्रेतं वा संपादयतामित्याह -- **छलस्येति।**
-तेजोऽप्रतिहताज्ञा; उत्कर्षो जयः; व्यवसायः फलहेतुरुद्यमः;
-धर्मज्ञानवैराग्यादि सत्त्वकार्यं सत्त्वम्।
+तेजो ऽप्रतिहताज्ञा; उत्कर्षो जयः; व्यवसायः फल-हेतुर् उद्यमः;
+धर्म-ज्ञान–वैराग्यादि सत्त्व-कार्यं सत्त्वम्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -92,24 +234,53 @@ sattvavatam, of those possessed of sattva.
 
 <details><summary>धनपतिः</summary>
 
-॥10.36॥ छलस्य परवञ्चनस्य कर्तॄणां मध्ये द्यूतं अक्षदेवनादिरुपम्।
-जेतॄणां जयस्य कर्तॄणाम्। व्यवसायो निश्चयः फलहेतुरुद्यमो वा।
+॥10.36॥ छलस्य पर-वञ्चनस्य कर्तॄणां मध्ये द्यूतं अक्षदेवनादिरुपम्।
+जेतॄणां जयस्य कर्तॄणाम्।  
+व्यवसायो निश्चयः फल-हेतुर् उद्यमो वा।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.36॥ छलयतां छलस्य परवञ्चनस्य कर्तॄणां संबन्धि
-द्यूतमक्षदेवनादिलक्षणं सर्वस्वापहारकारणमहमस्मि।
-तेजस्विनामत्युग्रप्रभावानां संबन्धि तेजोऽप्रतिहताज्ञत्वमहमस्मि। जेतॄणां
-पराजितापेक्षयोत्कर्षलक्षणो जयोऽस्मि। व्यवसायिनां व्यवसायः
-फलाव्यभिचार्युद्यमोऽहमस्मि। सत्त्ववतां सात्त्विकानां
-धर्मज्ञानवैराग्यैश्वर्यलक्षणं सत्त्वकार्यमेवात्र सत्त्वमहम्।
+॥10.36॥ छलयतां छलस्य पर-वञ्चनस्य कर्तॄणां संबन्धि
+द्यूतम् अक्ष-देवनादि-लक्षणं सर्वस्वाप-हार-कारणम् अहम् अस्मि।
+तेजस्विनाम् अत्युग्र-प्रभावानां संबन्धि  
+तेजो ऽप्रतिहताज्ञत्वम् अहम् अस्मि।  
+जेतॄणां
+पराजितापेक्षयोत्कर्ष-लक्षणो जयो ऽस्मि।  
+व्यवसायिनां व्यवसायः
+फला-व्यभिचार्य्-उद्यमो ऽहमस्मि।  
+सत्त्ववतां सात्त्विकानां
+धर्म-ज्ञान–वैराग्यैश्वर्य-लक्षणं सत्त्व-कार्यम् एवात्र सत्त्वम् अहम्।
 </details>
-
 
 <details><summary>रामरायः - ३६</summary>
 
-द्यूतमिति। छलं कुर्वन्तीति छलयन्तः तेषां छलयताम्। लक्षणया छलानां मध्ये द्यूतमस्मि। द्यूतलक्षणमाह— अक्षदेवनादि- लक्षणमिति। क्रयविक्रयऋणदायसंवित्सङ्गरादयश्छलानि, वञ्चनास्पदत्वात् तेषाम्। द्यूतस्य सर्वाधिकत्वं च क्षणादेव धर्मराजादीनां द्यूते पराजयेन निःस्वभवनाद् , दुर्योधनादीनां च राजराजीभवनाज्जयेनेति बोध्यम्। एवं धनापहरणफलकेषु वञ्चनाविषयेषु क्रयविक्रयादि- सर्वच्छलेषु द्यूतस्य प्रकृष्टत्वादेव ‘अक्षैर्मा दीव्यः’ इति श्रुतिर्द्यूतं निषेधति। तेजस्विनां यत् प्रधानं तेजः, जेतॄणां यः प्रधानो व्यवसायः, सत्त्ववतां यत् प्रधानं सत्त्वं तत् सर्वमहमस्मि। नात्र निर्धारणम् , किन्तु विभूतिमात्रकथनमेव। यद्वा तेजऔदार्यवैभवादीनां मध्ये तेजोऽहम् , जयापजययोर्मध्ये जयोऽहम् , सन्धिविग्रहयानयुद्धजयादिषु जेतृधर्मेषु जयोऽहमिति वा। व्यवसायः उद्योगः। उद्योगानुद्योगयोरुद्योगोऽहम् ; ‘उद्योगिनं पुरुषसिंहमुपैति लक्ष्मी’रित्युद्योगस्य प्रशंसितत्वात्। सङ्कल्पविकल्पनिश्चयादीनां मध्ये उद्योग उत्कृष्ट इति वा। अहमेवं करिष्यामीत्यादिसङ्कल्पादिभ्यः कर्मसु प्रवृत्तिरूपस्योद्योगस्य फलहेतुत्वेन प्रकृष्टत्वमिति बोध्यम्। सत्त्ववतां सत्त्वं सामर्थ्यम् , तच्च वाक्कायेन्द्रियमनोविषयत्वभेदेन चतुर्विधम्। ततश्च वाक्पाटव- कायपाटवेन्द्रियपाटवमनःपाटवानां मध्ये सत्त्वं मनःपाटवमहमस्मि। मनःपाटवस्यैव विद्यामोक्षादिहेतुत्वेनोत्कृष्टत्वात्। यद्वा सात्विकानां धर्मेषु सत्त्वादिषु सत्त्वमहम्। सत्त्वं शमदमादिलक्षणम्। आदिपदाद् यज्ञादिधर्मा ग्राह्याः। अथवा सत्त्वरजस्तमसां मध्ये सात्त्विकानां गुणो यः सत्त्वं सोऽहमेवेत्यर्थः। सत्त्वस्य च शमदमज्ञानादिहेतुत्वादुत्कृष्टत्वम् ॥३६॥
+द्यूतम् इति।  
+छलं कुर्वन्तीति छलयन्तः तेषां छलयताम्।  
+लक्षणया छलानां मध्ये द्यूतम् अस्मि।  
+द्यूतलक्षणमाह— अक्षदेवनादि- लक्षणम् इति।  
+क्रय-विक्रयऋण–दाय-संवित् सङ्गरादयश्छलानि, वञ्चनास्पदत्वात् तेषाम्।  
+द्यूतस्य सर्वाधिकत्वं च क्षणाद् एव  
+धर्म-राजादीनां द्यूते पराजयेन निःस्व-भवनाद् , दुर्योधनादीनां च राजराजीभवनाज्जयेनेति बोध्यम्।  
+एवं धनापहरण-फलकेषु वञ्चनाविषयेषु  
+क्रयविक्रयादि- सर्वच्छलेषु द्यूतस्य प्रकृष्टत्वाद् एव ‘अक्षैर् मा दीव्यः’ इति श्रुतिर्द्यूतं निषेधति।  
+तेजस्विनां यत् प्रधानं तेजः, जेतॄणां यः प्रधानो व्यवसायः, सत्त्ववतां यत् प्रधानं सत्त्वं तत् सर्वम् अहम् अस्मि।  
+नात्र निर्धारणम् , किन्तु विभूति-मात्र-कथनम् एव।  
+यद् वा तेजऔदार्य-वैभवादीनां मध्ये तेजो ऽहम् , जयापजययोर् मध्ये  
+जयो ऽहम् , सन्धि-विग्रहयान-युद्ध-जयादिषु जेतृ-धर्मेषु जयोऽहमिति वा।  
+व्यवसायः उद्योगः।  
+उद्योगानुद्योगयोर् उद्योगो ऽहम् ; ‘उद्योगिनं पुरुष-सिंहम् उपैति लक्ष्मी’  
+रित्य्-उद्योगस्य प्रशंसितत्वात्।  
+सङ्कल्प-विकल्प–निश्चयादीनां मध्ये उद्योग उत्कृष्ट इति वा।  
+अहम् एवं करिष्यामीत्यादि-सङ्कल्पादिभ्यः कर्मसु प्रवृत्ति-रूपस्योद्योगस्य फल-हेतुत्वेन प्रकृष्टत्वम् इति बोध्यम्।  
+सत्त्ववतां सत्त्वं सामर्थ्यम् , तच् च वाक्कायेन्द्रिय-मनो-विषयत्व-भेदेन चतुर्-विधम्।  
+ततश् च वाक्पाटव- काय-पाट-वेन्द्रिय–पाटवम् अनः-पाटवानां मध्ये सत्त्वं मनः-पाटवम् अहम् अस्मि।  
+मनः-पाटवस्यैव विद्या-मोक्षादि-हेतुत्वेनोत्कृष्टत्वात्।  
+यद् वा सात्विकानां धर्मेषु सत्त्वादिषु सत्त्वम् अहम्।  
+सत्त्वं शम-दम् आदि-लक्षणम्।  
+आदि-पदाद् यज्ञादि-धर्मा ग्राह्याः।  
+अथवा सत्त्व-रजस्-तमसां मध्ये सात्त्विकानां गुणो यः सत्त्वं सो ऽहमेवेत्यर्थः।  
+सत्त्वस्य च शम-दम-ज्ञानादि-हेतुत्वाद् उत्कृष्टत्वम् ॥३६॥
 
 [[५१८]]
 </details>
@@ -121,13 +292,26 @@ I am the gambling of the fraudulent, I am the splendour of the splendid, I am vi
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-द्यूतमिति । छलं कपटस्तं कुर्वतां मायया परस्वहारिणां मध्ये द्यूतमहं । सारिकाभिः क्रीडनं द्यूतं सर्वस्वहरणकारणम् । तेजः प्रागल्भ्यं तद्वतां तेजोऽहम् । जेतॄणां जयोऽहं । व्यवसायः उद्योगस्तद्वतां व्यवसायोहम् ।
+द्यूतम् इति ।  
+छलं कपटस् तं कुर्वतां मायया परस्वहारिणां मध्ये द्यूतम् अहं ।  
+सारिकाभिः क्रीडनं द्यूतं सर्वस्व-हरण-कारणम् ।  
+तेजः प्रागल्भ्यं तद्वतां तेजो ऽहम् ।  
+जेतॄणां जयो ऽहं ।  
+व्यवसायः उद्योगस्तद्वतां व्यवसायोहम् ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-द्यूतमिति । छलयतां मिथोवञ्चनापराणां संबन्धि द्यूतमहमस्मीत्याह-द्यूतमिति । सर्वस्वापहारहेतुत्वात् । तेजस्विनामाज्ञाधुरंधराणामप्रतिहता ऽऽज्ञा ऽहमित्याह-तेज इति । जयशालिनां संबन्धी जयोऽहमित्याह-जयो ऽस्मीति । व्यवसायिनामुद्यमो ऽस्मीत्याह-व्यवसाय इति । फलपर्यवसायित्वात् । सत्त्ववतां धर्मज्ञानवैराग्यादिसत्त्वकार्यमहमहमित्याह-सत्त्वमिति ।  
-वासुदेवधनंजयव्यासकवयो मद्भूतय इति ज्ञेया इत्याह-
+द्यूतम् इति ।  
+छलयतां मिथो-वञ्चनापराणां संबन्धि द्यूतमहमस्मीत्याह-द्यूतमिति ।  
+सर्वस्वापहार-हेतुत्वात् ।  
+तेजस्विनामाज्ञाधुरं-धराणामप्रतिहता ऽऽज्ञा ऽहमित्याह-तेज इति ।  
+जय-शालिनां संबन्धी जयोऽहमित्याह-जयो ऽस्मीति ।  
+व्यवसायिनाम् उद्यमो ऽस्मीत्याह-व्यवसाय इति ।  
+फल-पर्यवसायित्वात् ।  
+सत्त्ववतां धर्मज्ञानवैराग्यादिसत्त्वकार्यमहमहमित्याह-सत्त्वमिति ।  
+वासुदेव-धनं-जय-व्यासकवयो मद्भूतय इति ज्ञेया इत्याह-
+</details>
 </details>
 </details>
 
@@ -338,3 +522,17 @@ Of those who deceive I am gambling, I am the prowess of the powerful, I am victo
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P195]] SLOKAM 36  
+द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम्।  
+जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम्॥  
+dyUtam chalayatAm asmi teja: tejasasvinAm aham ।  
+jayo asmi vyasAyo asmi sattvam sattvavatAm aham ॥  
+Meaning:  
+
+I am the gambling among the fraudulent and the luminance of the luminous. I am the victory, endeavour and the goodness of the good.
+
+Comments: dyUtam is gambling. The Lord is in everything, meaning both good and bad. He is the witness self of everything, sentient and insentient like the sun who shines equally on pure as well as dirty place. A thing is evil not by itself but because of the use it is put to. Hence the evil impulses are bad and not the temptations by themselves. Moreover the karma of everyone leads them towards temptations which can be overcome only by the help of the Lord. The reason why KrshNa chose gambling of all the vices may be that it played havoc in the life of the PaNDavAs and also because it is a game of chance and hence denotes fate. tejas (luminance), jaya: (victory), vyavsAya (endeavour, goodness), sattva, these are the noble qualities which are the manifestations of the Lord, meaning that one could acquire them only through the grace of the Lord. [[P196]] “SrI vAsudeva”
+</details>

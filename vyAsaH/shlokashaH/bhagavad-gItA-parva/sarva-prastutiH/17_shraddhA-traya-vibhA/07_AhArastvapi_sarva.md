@@ -16,9 +16,11 @@ title = "07 आहारस्त्वपि सर्वस्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः।  
 यज्ञस्तपस्तथा दानं तेषां भेदमिमं श्रृणु॥17.7॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,331 @@ title = "07 आहारस्त्वपि सर्वस्य"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.7॥**आहारो ऽपि सर्वस्य** प्राणिजातस्य सत्त्वादिगुणत्रयान्वयेन **त्रिविधः प्रियो भवति।** तथा एव यज्ञो ऽपि त्रिविधः; **तथा तपो दानं च। तेषां भेदम् इमं श्रृणु** -- तेषाम् आहारयज्ञतपोदानानां सत्त्वादिगुणभेदेन इमम् उच्यमानं भेदं श्रृणु।
+॥17.7॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥17.7॥ एवम् उत्तरे प्रतिषेध-रूपे ऽर्थतः कण्ठोक्त्या च दत्ते  
+पुनर् आहारादि-त्रैविध्य-वर्णनम् अबुभुत्सितोपन्यासः स्याद्  
+इत्य् अत्राऽऽह -- **अथ प्रकृतम् एवे**ति।  
+
+अयम् अभिप्रायः --  
+अशास्त्रीयेषु सत्त्वादि-निष्ठा-मूल-फल-भेद-बुभुत्सिते  
+शास्त्रीयेष्व् एवायम् इति प्रत्युक्तम्।  
+तत्र श्रद्धा-तद्वतां श्रद्धेयानां च गुणतो विभाग उपन्यस्तः।  
+तच्-छ्रवणाद् एव तत्-तुल्य-योग-क्षेमेषु सर्वेषु बुभुत्सा बीभत्सोर् जायते।  
+अत एव तद्-भेदोपन्यास इति।  
+
+**प्रपञ्चयती**त्य् अनेन पौनरुक्त्य-शङ्का ऽपि परिहृता।  
+यज्ञ-तपः-प्रभृतिषु शास्त्रीयेषु तिष्ठत्सु राग-प्राप्तस्याहारस्य प्रथमोपदेशः केनाभिप्रायेण? इत्य् अत्राऽऽह -- **तत्रे**ति।  
+
+> वृद्धिः समानैः सर्वेषां विपरीतैर् विपर्ययः \[अ.हृ.सू.1।14\]
+
+इत्य् आयुर्वेदोक्त-न्याय-सञ्चाराद् आप्यायक-द्रव्य-गुणानुसारेणान्तःकरणादेः सत्त्वादि-वृद्धिः श्रौतीत्य् अभिप्रायेण **अन्नमयम्** इति।  
+आहारस्य सत्त्वस्य चात्र रजस्-तमो-राहित्यं शुद्धिः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**आहारो ऽपि सर्वस्य** प्राणि-जातस्य सत्त्वादि-गुण-त्रयान्वयेन **त्रिविधः प्रियो भवति।**  
 
-॥17.7॥ एवमुत्तरे प्रतिषेधरूपेऽर्थतः कण्ठोक्त्या च दत्ते पुनराहारादित्रैविध्यवर्णनमबुभुत्सितोपन्यासः स्यादित्यत्राऽऽह -- अथ प्रकृतमेवेति। अयमभिप्रायः -- अशास्त्रीयेषु सत्त्वादिनिष्ठामूलफलभेद बुभुत्सिते शास्त्रीयेष्वेवायमिति प्रत्युक्तम्। तत्र श्रद्धातद्वतां श्रद्धेयानां च गुणतो विभाग उपन्यस्तः। तच्छ्रवणादेव तत्तुल्ययोगक्षेमेषु सर्वेषु बुभुत्सा बीभत्सोर्जायते। अतएव तद्भेदोपन्यासः -- इति। प्रपञ्चयतीत्यनेन पौनरुक्त्यशङ्काऽपि परिहृता। यज्ञतपःप्रभृतिषु शास्त्रीयेषु तिष्ठत्सु रागप्राप्तस्याहारस्य प्रथमोपदेशः केनाभिप्रायेणेत्यत्राऽऽहतत्रेति। वृद्धिः समानैः सर्वेषां विपरीतैर्विपर्ययः \[अ.हृ.सू.1।14\] इत्यायुर्वेदोक्तन्यायसञ्चारादाप्यायकद्रव्यगुणानुसारेणान्तःकरणादेः सत्त्वादिवृद्धिः श्रौतीत्यभिप्रायेणअन्नमयमिति। आहारस्य सत्त्वस्य चात्र रजस्तमोराहित्यं शुद्धिः। अपिशब्दः प्रागुक्तश्रद्धेयदेवतादिभेदवत्सात्त्विकादिविभागानुकर्षणार्थः। पचाम्यन्नं चतुर्विधम् \[15।14\] इति प्रागुक्तचातुर्विध्याविरोधाय चतुर्विधेऽप्येतद्गुणकृतत्रैविध्यमिहोच्यत इत्यभिप्रायेणाऽऽह -- सत्त्वादिगुणत्रयान्वयेनेति। त्रिविधः इति सामान्यतो विभागेऽपि विशेषतो वक्ष्यमाणाकारापेक्षयेदमुच्यत इत्याहसत्त्वादिभेदेनेममिति। वक्ष्यमाणस्यात्रासत्त्या वर्तमानव्यपदेश इत्याहउच्यमानमिति। गुणानां स्वविशिष्टानुभवजनितवासनाद्वारा स्वानुरूपविषयरुचिजननात्तत्तदाहाराणां तत्तद्गुणविशिष्टप्रियत्वम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.7 Even the food which is dear to the host of all beings is of three kinds because of the association of the three Gunas consisting of Sattva etc. Similarly, sacrifices also are of three kinds. So too austerity and charity. Listen about this distinction, which is being described, about foods, sacrifices, austerities and gifts according to differences of Sattva etc.
+Even the food which is dear to the host of all beings is of three kinds because of the association of the three Gunas consisting of Sattva etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अपि**-शब्दः प्रागुक्त-श्रद्धेय-देवतादि-भेदवत् सात्त्विकादि-विभागानुकर्षणार्थः।  
+
+> पचाम्य् अन्नं चतुर्विधम् \[15।14\]
+
+इति प्रागुक्त-चातुर्विध्याविरोधाय चतुर्विधे ऽप्य् एतद्-गुण-कृत-त्रैविध्यम् इहोच्यत इत्य् अभिप्रायेणाऽऽह -- **सत्त्वादि-गुण-त्रयान्वयेने**ति।
+</details>
+</details>
+
+तथैव यज्ञो ऽपि त्रिविधः; **तथा तपो दानं च।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Similarly, sacrifices also are of three kinds. So too austerity and charity.
+</details>
+</details>
+
+**तेषां भेदम् इमं श्रृणु** -- तेषाम् आहार-यज्ञ-तपो-दानानां सत्त्वादि-गुण-भेदेनेमम् उच्यमानं भेदं श्रृणु।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Listen about this distinction, which is being described, about foods, sacrifices, austerities and gifts according to differences of Sattva etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**त्रिविध** इति सामान्यतो विभागे ऽपि विशेषतो वक्ष्यमाणाकारापेक्षयेदम् उच्यत इत्याह -- **सत्त्वादि-भेदेनेमम्** इति।  
+वक्ष्यमाणस्यात्रासत्त्या वर्तमान-व्यपदेश इत्याह -- **उच्यमानम्** इति।  
+
+गुणानां स्व-विशिष्टानुभव-जनित-वासना-द्वारा स्वानुरूप-विषय-रुचि-जननात् तत्तद्-आहाराणां तत्तद्-गुण-विशिष्ट-प्रियत्वम्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘To all (beings) food also is three-fold and liked (by them). So are Sacrifice, Austerity, Charity. Listen to this their distinction.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P13]] Sloka 17.7 17.7
+
+भाष्यावतारिका  
+भाष्यावतारिका -  
+अथ  
+अथ प्रकृतम्  
+प्रकृतम्  
+प्रकृतम् एव  
+एव  
+एव शास्त्रीयेषु  
+शास्त्रीयेषु  
+शास्त्रीयेषु यज्ञादिषु  
+यज्ञादिषु  
+यज्ञादिषु गुणतो  
+गुणतो  
+गुणतो विशेषं  
+विशेषं  
+विशेषं प्रपञ्चयति  
+प्रपञ्चयति  
+। तत्रतत्रतत्रतत्र आहारमूलत्वात्  
+आहारमूलत्वात्  
+आहारमूलत्वात् सत्त्वादिवृद्धेः  
+सत्त्वादिवृद्धेः  
+सत्त्वादिवृद्धेः, , , , आहारत्रैविध्यं  
+आहारत्रैविध्यं  
+आहारत्रैविध्यं प्रथमम्  
+प्रथमम्  
+उच्यते  
+उच्यते । 'अन्नमयं  
+अन्नमयं  
+अन्नमयं हि  
+हि  
+हि सोम्य  
+सोम्य  
+सोम्य मनः  
+मनः  
+मनः' (  
+
+' (' (
+
+' (छा  
+छा  
+. उ. 6-5-4) '  
+
+4) '
+
+4) 'आहारशुद्धौ  
+आहारशुद्धौ  
+आहारशुद्धौ सत्त्वशुद्धिः  
+सत्त्वशुद्धिः  
+सत्त्वशुद्धिः' (  
+
+' (' (
+
+' (छा  
+छा  
+. उ. 7-26  
+
+26 26-2)
+
+2)
+
+2) इति  
+इति  
+इति हि  
+हि  
+हि श्रूयते  
+श्रूयते  
+श्रूयते ।  
+
+Now Bhagavan starts to explain Now Bhagavan starts to explain in detail the differences based on sat in detail the differences based on sat in detail the differences based on satva and other gunas in va and other gunas in respect of what is being taught in this section, namely sacrifices and others as ordained in shastra. In that first the three varieties in aahaara are going to be told as aahaara is the cause of increase in satva and other gunas.
+
+of increase in satva and other gunas. This This This is also told in shruti as ‘Hey somya, mind gets is also told in shruti as ‘Hey somya, mind gets modified based on food taken’ and ‘when the food is pure, mind will be pure’ in chandogya upanishat.
+
+Arjuna actually asked Krishna to tell about the differences of the form of satva and others in
+
+what is अशास्त्रीय – karmas done in a way opposed to what is ordained in shastra. In answer to  
+
+that, Bhagavan started to tell the differences of the form of satva etc in what is shaastreeyaa Page 13 of 48 [[P14]] only. Now Bhagavan starts to teach the three types of food, daana, tapas etc just as Yaaga and others are of three kinds. So what is taught from now on is the three divisions of satva etc in aahaara, yajna, daana and tapas.
+
+विशेषं प्रपञ्चयति – Bhashya says प्रपञ्चयति – which shows there is no repetition पुनरुक्ति – as it is  
+
+detailed explaination that is done now.
+
+आहारास्त्वपि  
+आहारास्त्वपि सर्वस्य  
+सर्वस्य  
+सर्वस्य त्रिविधो  
+त्रिविधो  
+त्रिविधो भवति  
+भवति  
+भवति प्रियः  
+प्रियः  
+प्रियः ।  
+यज्ञस्तपस्तथा  
+यज्ञस्तपस्तथा दानं  
+दानं  
+दानं तेषां  
+तेषां  
+तेषां भेदमिमं  
+भेदमिमं  
+भेदमिमं शृणु  
+शृणु  
+शृणु ।।।।।।।। 7 ॥  
+आहारस्त्वपि Even the food consumed, सर्वस्य by all beings त्रिविध: is of three types प्रियो भवति that is  
+dear to them. तथा And in the same way, यज्ञ्: तप: दानं Yajna, tapas and daana also. तेषाम् इमं भेदं  
+शृणु Listen to this distinction in them.  
+आहा  
+आहारोऽ  
+रोऽ  
+रोऽपि  
+पि  
+पि सर्वस्य  
+सर्वस्य  
+सर्वस्य प्राणिजातस्य  
+प्राणिजातस्य  
+प्राणिजातस्य सत्त्वादिगुणत्रयान्वयेन  
+सत्त्वादिगुणत्रयान्वयेन  
+सत्त्वादिगुणत्रयान्वयेन त्रिविधः  
+त्रिविधः  
+त्रिविधः प्रियो  
+प्रियो  
+प्रियो भवति  
+भवति  
+भवति । तथा  
+तथा  
+तथा एव  
+एव  
+एव यज्ञः  
+यज्ञः  
+यज्ञः अपि  
+अपि  
+अपि त्रिविधः  
+त्रिविधः  
+त्रिविधः, , , , तथा  
+तथा  
+तथा तपो  
+तपो  
+दानं  
+दानं च । तेषां  
+तेषां  
+तेषां भेदम्  
+भेदम्  
+भेदम् इमं  
+इमं  
+इमं श्रृश्रृश्रृश्रृणुणुणुणु - तेषाम्  
+तेषाम्  
+तेषाम् आहारयज्ञतपोदानानां  
+आहारयज्ञतपोदानानां  
+आहारयज्ञतपोदानानां सत्त्वादिभेदेन  
+सत्त्वादिभेदेन  
+सत्त्वादिभेदेन इमम्  
+इमम्  
+इमम् उच्यमानं  
+उच्यमानं  
+उच्यमानं भेदं  
+भेदं  
+भेदं शृणु  
+शृणु  
+शृणु ।  
+आहा  
+आहारोऽ  
+रोऽ  
+रोऽपि  
+पि  
+पि सर्वस्य  
+सर्वस्य  
+सर्वस्य प्राणिजातस्य  
+प्राणिजातस्य  
+प्राणिजातस्य सत्त्वादिगुणत्रयान्वयेन  
+सत्त्वादिगुणत्रयान्वयेन  
+सत्त्वादिगुणत्रयान्वयेन त्रिविधः  
+त्रिविधः  
+त्रिविधः प्रियो  
+प्रियो  
+प्रियो भवति  
+भवति  
+भवति – Even the food becomes dear to  
+
+Even the food becomes dear to all beings due to being associated with qualities if satva and others.
+
+तथा  
+तथा एव  
+एव  
+एव यज्ञः  
+यज्ञः  
+यज्ञः अपि  
+अपि  
+अपि त्रिविधः  
+त्रिविधः  
+त्रिविधः, , , , तथा  
+तथा  
+तथा तपो  
+तपो  
+तपो दानं  
+दानं  
+दानं च – And in the same way Yajna is also of three kinds and  
+
+And in the same way Yajna is also of three kinds and also tapas and daana.
+
+तेषां  
+तेषां भेदम्  
+भेदम्  
+भेदम् इमं  
+इमं  
+इमं श्रृणु  
+श्रृणु  
+श्रृणु - तेषाम्  
+तेषाम्  
+तेषाम् आहारयज्ञतपोदानानां  
+आहारयज्ञतपोदानानां  
+आहारयज्ञतपोदानानां सत्त्वादिभेदेन  
+सत्त्वादिभेदेन  
+सत्त्वादिभेदेन इमम्  
+इमम्  
+इमम् उच्यमानं  
+उच्यमानं  
+उच्यमानं भेदं  
+भेदं  
+भेदं शृणु  
+शृणु  
+
+– Listen Listen to these to these differences that will be taught differences that will be taught now in food, yajna, tapas and daana based on the different now in food, yajna, tapas and daana based on the different gunas, satva, rajas and tamas.
+
+Purity comes to food when it is associated with राजस and तामस nature.  
+What was told earlier as four types of food – पचाम्यन्नं चतुर्विधम् (15-14) is not contradicting this as  
+
+these three varieties based on Gunas exist in all the four types of food told earlier. The fact that the quality of food taken influences the mind is established in the shruti itself is
+
+shown by quoting Chandogya shruti – अन्नमयं हि सोम्य मन:.  
+
+Page 14 of 48
+
+[[P15]] सत्त्वादिभेदेन इमम् उच्यमानं भेदं – What was generally told as of three types is made more specific  
+
+as satva, rajas and tamas.
+
+आहारोऽपि सर्वस्य प्राणिजातस्य सत्त्वादिगुणत्रयान्वयेन त्रिविधः प्रियो भवति – This aspect of food being dear  
+while qualified by satva and other gunas is explained by Swamy Deshikan as गुणानां  
+वविशिष्टानुभवजनित-वासनाद्वारा स्वानुरूपविषयरुचि-जननात्-तत्तदाहाराणां तत्तत् गुण-विशिष्टप्रियत्वम्. This  
+means all beings have reminiscent impressions which is – वासना. They have impressions  
+
+generated out of experiences when satva was high etc. When one has more of saatvika vaasanaa, they would like to consume saativa aahaara as it generates interest in those respective objects through saatvika vaasanaa etc. That is why beings prefer food qualified by specific gunas.
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +361,14 @@ title = "07 आहारस्त्वपि सर्वस्य"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/07_AhArastvapi_sarva.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.7॥ --,**आहारस्त्व् अपि सर्वस्य** भोक्तुः प्राणिनः **त्रिविधो भवति  
+प्रियः** इष्टः; तथा **यज्ञः** तथा **तपः; तथा दानम्।  
+तेषाम्** आहारादीनां **भेदम् इमं** वक्ष्यमाणं श्रृणु॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.7॥ --,**आहारस्त्वपि सर्वस्य** भोक्तुः प्राणिनः **त्रिविधो भवति प्रियः** इष्टः; तथा **यज्ञः** तथा **तपः; तथा दानम्। तेषाम्** आहारादीनां **भेदम् इमं** वक्ष्यमाणं श्रृणु॥
@@ -93,46 +410,64 @@ be stated.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.7॥ अत्र सात्त्विकानां श्रद्धाराध्याहारयज्ञतपोदानानां परिग्रहार्थं
-राजसतामसानां वर्जनार्थं च तेषां प्रत्येकं त्रैविध्यं विधीयते। तत्रापि
-श्रद्धात्रैविध्यं आराध्यत्रैविध्यं च प्रागेवोक्तम्। आहारादीनां
-त्रैविध्यं प्रतिज्ञापूर्वकमाह -- **आहारस्त्विति।** आह्रियत
-इत्याहारोऽन्नं। अतः परं प्रायेण पदार्थः स्पष्टस्तथापि
-क्वचित्क्वचित्किंचित्किंचिद्व्याख्यायते।
+॥17.7॥ अत्र सात्त्विकानां श्रद्धाराध्याहार-यज्ञतपोदानानां परिग्रहार्थं
+राजस-तामसानां वर्जनार्थं च तेषां प्रत्येकं त्रैविध्यं विधीयते।  
+तत्रापि
+श्रद्धा-त्रैविध्यं आराध्यत्रैविध्यं च प्राग् एवोक्तम्।  
+आहारादीनां
+त्रैविध्यं प्रतिज्ञा-पूर्वकम् आह -- **आहारस्त्व् इति।** आह्रियत
+इत्य्-आहारो ऽन्नं।  
+अतः परं प्रायेण पदार्थः स्पष्टस् तथापि
+क्वचित् क्वचित् किंचित्किंचिद्व्याख्यायते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.7॥ तत्तदाहरेषु प्रीत्यतिरेकेण सात्त्वित्वादिकं यज्ञादीनामपि
-सत्त्वादिगुणभेदेन त्रिविधात्वं च बुद्ध्वा सात्त्विका आहारादयो ग्राह्याः
-राजसास्तमसाश्च परिवर्ज्या इति बोधयितुमारभते -- आहार इत्यादिना। आह्नियते
-इत्याहारो भक्ष्यादिरुपः सर्वस्य सात्त्विकादिभेदभिन्नस्य प्राणिजातस्य
-भोक्तुराहारोऽपि त्रिविधस्त्रिप्रकारः प्रिय इष्टो भवति। तथा
-यज्ञस्त्रिविधः तथा दानं तेषामाहारादिनामिमं वक्ष्यमाणं भेदं शृणु।
+॥17.7॥ तत् तद् आहरेषु प्रीत्य्-अतिरेकेण सात्त्वित्वादिकं यज्ञादीनाम् अपि
+सत्त्वादि-गुण-भेदेन त्रिविधात्वं च बुद्ध्वा सात्त्विका आहारादयो ग्राह्याः
+राजसास्तमसाश् च परिवर्ज्या इति बोधयितुमारभते -- आहार इत्य्-आदिना।  
+आह्नियते
+इत्य् आहारो भक्ष्यादिरुपः सर्वस्य सात्त्विकादि-भेद-भिन्नस्य प्राणिजातस्य
+भोक्तुर् आहारो ऽपि त्रि-विधस् त्रि-प्रकारः प्रिय इष्टो भवति।  
+तथा
+यज्ञस् त्रि-विधः तथा दानं तेषामाहारादिनामिमं वक्ष्यमाणं भेदं शृणु।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.7॥ ये सात्त्विकास्ते देवा ये तु राजसास्तामसाश्च ते
-विपर्यस्तत्वादसुरा इति स्थिते सात्त्विकानामादानाय राजसतामसानां हानाय
-चाहारयज्ञतपोदानानां त्रैविध्यमाह -- आहारस्त्विति। न केवलं श्रद्धैव
-त्रिविधा; आहारोऽपि सर्वस्य प्रियस्त्रिविध एव भवति। सर्वस्य
-त्रिगुणात्मकत्वेन चतुर्थ्या विधाया असंभवात्। यथा दृष्टार्थ
-आहारस्त्रिविधस्तथा यज्ञतपोदानान्यदृष्टार्थान्यपि त्रिविधानि। तत्रयज्ञं
-व्याख्यास्यामो द्रव्यं देवता त्यागः इति कल्पकारैर्देवतोद्देशेन
-द्रव्यत्यागो यज्ञ इति निरुक्तः। स च यजतिना जुहोतिना च चोदितत्वेन यागो
-होमश्चेति द्विविधः। उत्तिष्ठद्धोमा वषट्कारप्रयोगान्ता
-याज्यापुरोनुवाक्यावन्तो यजतय उपविष्टहोमाः; स्वाहाकारप्रयोगान्ता
-याज्यापुरोनुवाक्यारहिता जुहोतयः इति कल्पकारैर्व्याख्यातो
-यज्ञशब्देनोक्तः। तपः कायेन्द्रियशोषणं,कृच्छ्रचान्द्रायणादि। दानं
-परस्वत्वापत्तिफलकः स्वस्वत्वत्यागस्तेषामाहारयज्ञतपोदानानां
-सात्त्विकराजसतामसभेदं मया व्याख्यायमानमिमं शृणु।
+॥17.7॥ ये सात्त्विकास् ते देवा ये तु राजसास् तामसाश् च ते
+विपर्यस् तत्वाद् असुरा इति स्थिते सात्त्विका-नामादानाय राजस-तामसानां हानाय
+चाहार-यज्ञतपोदानानां त्रैविध्यम् आह -- आहारस्त्व् इति।  
+न केवलं श्रद्धैव
+त्रिविधा; आहारो ऽपि सर्वस्य प्रियस् त्रि-विध एव भवति।  
+सर्वस्य
+त्रिगुणात्मकत्वेन चतुर्थ्या विधाया असंभवात्।  
+यथा दृष्टार्थ
+आहारस् त्रि-विधस् तथा यज्ञतपोदानान्यदृष्टार्थान्यपि त्रि-विधानि।  
+तत्र यज्ञं
+व्याख्यास्यामो द्रव्यं देवता त्यागः इति कल्प-कारैर् देवतोद्देशेन
+द्रव्यत्यागो यज्ञ इति निरुक्तः।  
+स च यजतिना जुहोतिना च चोदितत्वेन यागो
+होमश् चेति द्वि-विधः।  
+उत्तिष्ठद्धोमा वषट्कार-प्रयोगान्ता
+याज्यापुरोनुवाक्यावन्तो यजतय उपविष्ट-होमाः; स्वाहाकार-प्रयोगान्ता
+याज्यापुरोनुवाक्या-रहिता जुहोतयः इति कल्प-कारैर् व्याख्यातो
+यज्ञ-शब्देनोक्तः।  
+तपः कायेन्द्रिय-शोषणं,कृच्छ्र-चान्द्रायणादि।  
+दानं
+परस्वत्वापत्ति-फलकः स्व-स्वत्व-त्यागस्तेषाम् आहार-यज्ञ-तपोदानानां
+सात्त्विक-राजसताम् अस-भेदं मया व्याख्यायमानमिमं शृणु।
 </details>
-
 
 <details><summary>रामरायः - ७</summary>
 
-आहार इति। कथं नु नामेति। अतिप्रयासेनेत्यर्थः। सर्वस्यापि त्रिविध आहारस्तु प्रियो भवति। त्रिविधो यज्ञः प्रियो भवति। तथा त्रिविधं दानं प्रियं भवति। इमं तेषां भेदं शृणु॥७॥
+आहार इति।  
+कथं नु नामेति।  
+अतिप्रयासेनेत्य् अर्थः।  
+सर्वस्यापि त्रिविध आहारस् तु प्रियो भवति।  
+त्रिविधो यज्ञः प्रियो भवति।  
+तथा त्रिविधं दानं प्रियं भवति।  
+इमं तेषां भेदं शृणु॥७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -147,8 +482,13 @@ The food also which is dear to each is three-fold, as also worship, austerity an
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-आहारस्त्विति । सर्वस्य प्राणिजातस्याहारो ऽन्नादिः यथा त्रिविधः प्रियो भवति, तथा यज्ञतपोदानानि च त्रिविधानि भवन्ति । तेषां वक्ष्यमाणमिमं भेदं शृणु । श्रुत्वा सत्त्वाहारयज्ञतपोदानावष्टम्भेन रजस्तमोगुणवर्धकमाहारादिकं परित्यजेत्यर्थः ।  
-सात्त्विकमाहारं दर्शयति—
+आहारस्त्व् इति ।  
+सर्वस्य प्राणि-जातस्याहारो ऽन्नादिः यथा त्रि-विधः प्रियो भवति,  
+तथा यज्ञ-तपोदानानि च त्रि-विधानि भवन्ति ।  
+तेषां वक्ष्यमाणमिमं भेदं शृणु ।  
+श्रुत्वा सत्त्वाहार-यज्ञ-तपोदानावष्टम्भेन रजस्-तमो-गुण-वर्धक-माहारादिकं परित्यजेत्यर्थः ।  
+सात्त्विक-माहारं दर्शयति—
+</details>
 </details>
 </details>
 
@@ -180,7 +520,7 @@ Further, the favourite food of all is also of three kinds; so also their sacrifi
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥17.7 -- 17.10॥ आहारोऽपि सत्त्वादिभेदात् त्रिधा श्रद्धावत् +++(S omits श्रद्धावत् )+++ तथा,यज्ञतपोदानानि। तदुच्यते -- आहार इत्यादि तामसप्रियम् इत्यन्तम्। याता यामाः यस्य।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -372,3 +712,17 @@ The food also, which is liked by all, and likewise the sacrifice, the penance, a
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P154]] SLOKAM 7  
+आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः।  
+यज्ञस्तपस्तथा दानं तेषां भेदमिमं श्रृणु॥  
+AhAra: tu api sarvasya trividha: bhavati priya: ।  
+yaj~na: tapa: tathA dAnam teshAm bhedam imam srNu ॥  
+Meaning:  
+
+The food liked is also of three kinds and hear the difference in yaj~na, tapas and dAna likewise.
+
+Comments: The food, yaj~na, austerity and acts of charity also differ according to the three guNAs.
+</details>

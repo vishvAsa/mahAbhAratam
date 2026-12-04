@@ -16,11 +16,13 @@ title = "25 दंष्ट्राकरालानि च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 दंष्ट्राकरालानि च ते मुखानि  
 दृष्ट्वैव कालानलसन्निभानि।  
 दिशो न जाने न लभे च शर्म  
 प्रसीद देवेश जगन्निवास॥11.25॥
+</details>
 </details>
 
 </div>
@@ -28,24 +30,253 @@ title = "25 दंष्ट्राकरालानि च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.25॥ युगान्तकालानलवत् सर्वसंहारे प्रवृत्तान्य् अतिघोराणि तव **मुखानि दृष्ट्वा दिशो न जाने सुखं च न** **लभे।** जगतां **निवास देवेश** ब्रह्मादीनाम् ईश्वराणाम् अपि परममहेश्वरं मां प्रति प्रसन्नो भव यथा अहं प्रकृतिं गतो भवामि; तथा कुर्व् इत्यर्थः। एवं सर्वस्य जगतः स्वायत्तस्थितिप्रवृत्तित्वं दर्शयन् पार्थसारथी राजवेषच्छद्मना अवस्थितानां धार्त्तराष्ट्राणां यौधिष्ठिरेष्व् अनुप्रविष्टानां च असुरांशानां संहारेण भूभारावतरणं स्वमनीषितं स्वेन एव करिष्यमाणं पार्थाय दर्शयामास। स च पार्थो भगवतः स्रष्टृत्वादिकं सर्वैश्वर्यं साक्षात्कृत्य तस्मिन् एव भगवति सर्वात्मनि धार्तराष्ट्रादीनाम् उपसंहारम् अनागतम् अपि तत्प्रसादलब्धेन दिव्येन चक्षुषा पश्यन् इदं प्रोवाच --
+॥11.25॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.25॥ अवयवान्तरेभ्यो मुखानाम् अति-भीषणत्व-व्यञ्जनाय "**दंष्ट्रा**" इति श्लोकः,  
+स्वस्याति-भीतत्व-प्रदर्शनेन प्रसादनार्थं च।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+युगान्त-कालानलवत् सर्व-संहारे प्रवृत्तान्य् अति-घोराणि तव **मुखानि दृष्ट्वा दिशो न जाने सुखं च न लभे।**
 
-॥11.25॥ अवयवान्तरेभ्यो मुखानामतिभीषणत्वव्यञ्जनायदंष्ट्रा इति श्लोकः स्वस्यातिभीतत्वप्रदर्शनेन प्रसादनार्थं च। सर्वसंहारे प्रवृत्तानीति कालानलसाधर्म्योक्तिः। कालाभिमानिरूपतया तद्व्यापारानुबन्धसूचनं च। अतिघोराणीतिदंष्ट्राकरालानि इत्यस्यार्थः। करालशब्दो दन्तुरत्वं; विकृतत्वं; भीषणत्वं वाऽऽह। जगन्निवासशब्दे बहुव्रीहिविवक्षायाम्इहैकस्थम् \[11।7\] इत्यादिप्रकृतसर्वाधारत्वानुवादो न स्यात् तत्पुरुषविवक्षायां तु प्रकृतैकार्थ्यमित्यभिप्रायेणाह -- जगतां निवासेति। देवेशशब्देन तमीश्वराणां परमं महेश्वरम् \[श्वे.उ.6।7\] इति श्रुतिप्रसिद्धसर्वेश्वरेश्वरत्वं यथोपदेशं साक्षात्कृतमिति सूचितमित्यभिप्रायेणाहब्रह्मादीनामित्यादि। अनेन ब्रह्मादयोऽपि त्वां वीक्षितुं न शक्नुवन्ति; किमुताहं क्षुद्रजन्तुरित्यभिप्रेतमिति व्यञ्जयति। मां प्रतीति। किमर्जुने भगवतः क्रोधः येन प्रसादः प्रार्थ्यते इत्यत्र प्रसादफलमाहयथाहमिति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.25 Looking at Your mouths, extremely terrifying and like cosmic fire at the end of the universe, and operating for the destruction of everything, I have lost the sense of recognising the arters of the sky, nor do I feel happy and peaceful. O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even gods like Brahma! Be gracious unto me. The meaning is: 'Do act in such a way that I may attain my natural condition. Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upon Him for their existence and activities, showed to the son of Prtha (Arjuna) that what He wanted to do, making Arjuna a mere instrument of His, was to lighten the burden of the earth through the destruction of all those who were of Asuric manifestations and who, in the guise of kings, were presenting themselves as the sons of Dhrtarastra and their followers. Many such embodiments of Asuras were present also in the ranks of Yudhisthira's followers. And Arjuna, after having realised with the divine eyes, received through His grace, the complete manifestation of the Lord as the Creator etc., witnessed also the slaughter of the followers of the sons of Dhrtarastra etc., in that Lord Himself, who is the Self of all, even though it (the slaughter) had not happened actually according to human calculations. Arjuna continues:
+Looking at Your mouths, extremely terrifying and like cosmic fire at the end of the universe, and operating for the destruction of everything, I have lost the sense of recognising the arters of the sky, nor do I feel happy and peaceful.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सर्व-संहारे प्रवृत्तानीति** कालानल-साधर्म्योक्तिः।  
+कालाभिमानि-रूपतया तद्-व्यापारानुबन्ध-सूचनं च।  
+**अति-घोराणीति** "**दंष्ट्रा-करालानि**" इत्यस्यार्थः।  
+कराल-शब्दो दन्तुरत्वं विकृतत्वं भीषणत्वं वाऽऽह।
+</details>
+</details>
+
+जगतां **निवास देवेश** ब्रह्मादीनाम् ईश्वराणाम् अपि परम-महेश्वर! मां प्रति प्रसन्नो भव;  
+यथाहं प्रकृतिं गतो भवामि, तथा कुर्व् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even gods like Brahma! Be gracious unto me. The meaning is: 'Do act in such a way that I may attain my natural condition.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+जगन्-निवास-शब्दे बहुव्रीहि-विवक्षायाम् "**इहैकस्थम्**" \[11।7\] इत्यादि-प्रकृत-सर्वाधारत्वानुवादो न स्यात्;  
+तत्-पुरुष-विवक्षायां तु प्रकृतैकार्थ्यम् इत्य् अभिप्रायेणाह -- **जगतां निवासेति**।  
+
+देवेश-शब्देन "**तम् ईश्वराणां परमं महेश्वरम्**" \[श्वे॰ उ॰ 6।7\] इति श्रुति-प्रसिद्ध-सर्वेश्वरेश्वरत्वं  
+यथोपदेशं साक्षात्-कृतम् इति सूचितम् इत्य् अभिप्रायेणाह -- **ब्रह्मादीनाम् इत्यादि**।  
+अनेन ब्रह्मादयो ऽपि त्वां वीक्षितुं न शक्नुवन्ति, किम् उताहं क्षुद्र-जन्तुर् इत्य् अभिप्रेतम् इति व्यञ्जयति -- **मां प्रतीति**।  
+
+किम् अर्जुने भगवतः क्रोधः, येन प्रसादः प्रार्थ्यते इत्यत्र प्रसाद-फलम् आह -- **यथाहम्** इति।
+</details>
+</details>
+
+एवं सर्वस्य जगतः स्वायत्त-स्थिति-प्रवृत्तित्वं दर्शयन् पार्थ-सारथी राज-वेष-च्छद्मनावस्थितानां धार्त्तराष्ट्राणां  
+यौधिष्ठिरेष्व् अनुप्रविष्टानां चासुरांशानां संहारेण भू-भारावतरणं स्व-मनीषितं स्वेनैव करिष्यमाणं पार्थाय दर्शयामास।  
+स च पार्थो भगवतः स्रष्टृत्वादिकं सर्वैश्वर्यं साक्षात्-कृत्य  
+तस्मिन्न् एव भगवति सर्वात्मनि धार्तराष्ट्रादीनाम् उपसंहारम् अनागतम् अपि तत्-प्रसाद-लब्धेन दिव्येन चक्षुषा पश्यन्न् इदं प्रोवाच --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upon Him for their existence and activities, showed to the son of Prtha (Arjuna) that what He wanted to do, making Arjuna a mere instrument of His, was to lighten the burden of the earth through the destruction of all those who were of Asuric manifestations and who, in the guise of kings, were presenting themselves as the sons of Dhrtarastra and their followers. Many such embodiments of Asuras were present also in the ranks of Yudhisthira's followers. And Arjuna, after having realised with the divine eyes, received through His grace, the complete manifestation of the Lord as the Creator etc., witnessed also the slaughter of the followers of the sons of Dhrtarastra etc., in that Lord Himself, who is the Self of all, even though it (the slaughter) had not happened actually according to human calculations. Arjuna continues:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Beholding Thy Visages terrific with tushes, and flaming like the Fires of Time,footnote{The consuming Fires at cataclysmal periods.} I forget where I am, nor find comfort. Mercy, O God of gods! O Kosmos-Refuge!.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P39]] Sloka 11.25
+
+दंष्ट्राकरालानि  
+दंष्ट्राकरालानि च तेतेतेते मुखानि  
+मुखानि  
+मुखानि दृष्ट्वैव  
+दृष्ट्वैव  
+दृष्ट्वैव कालानलसन्निभानि  
+कालानलसन्निभानि  
+कालानलसन्निभानि ।  
+दिशो  
+दिशो न जाने  
+जाने  
+जाने न लभे  
+लभे  
+लभे च शर्म  
+शर्म  
+शर्म प्रसीद  
+प्रसीद  
+प्रसीद देवेश  
+देवेश  
+देवेश जगन्निवास  
+जगन्निवास  
+जगन्निवास ।।।।।।।। 25 ॥  
+25 ॥  
+ते दंष्ट्राकरालानि कालानलसंनिभानि मुखानि Your mouths which are fierce with protruding teeth and like  
+the blaze that arises during dissolution दृष्ट्वैव just by seeing them दिशो न जाने I have totally lost  
+the sense of direction – I don’t know where to go. शर्म च न लभे I do not feel comfortable or happy.  
+देवेश O Lord of Devas जगन्निवास the support of all worlds प्रसीद do grace me.  
+युगान्तकालानलवत्  
+युगान्तकालानलवत् सर्वसंहारे  
+सर्वसंहारे  
+सर्वसंहारे प्रवृत्तानि  
+प्रवृत्तानि  
+प्रवृत्तानि अतिघोराणि  
+अतिघोराणि  
+अतिघोराणि तव  
+तव  
+तव मुखानि  
+मुखानि  
+मुखानि दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा दिशो  
+दिशो  
+दिशो न जाने  
+जाने  
+जाने; ; ; ; सुखं  
+सुखं  
+सुखं च न लभे  
+लभे  
+लभे । जगतां  
+जगतां  
+जगतां निवास  
+निवास  
+निवास, , , ,  
+देवेश  
+देवेश - ब्रह्मादीनाम्ब्र  
+ह्मादीनाम्ब्र  
+ह्मादीनाम् ईश्वराणाम्  
+ईश्वराणाम्  
+ईश्वराणाम् अपि  
+अपि  
+अपि परममहेश्वर  
+परममहेश्वर  
+परममहेश्वर मां  
+मां  
+मां प्रति  
+प्रति  
+प्रति प्रसन्नो  
+प्रसन्नो  
+प्रसन्नो भव  
+भव  
+भव । यथा  
+यथा  
+यथा अहं  
+अहं  
+अहं प्रकृति  
+प्रकृति  
+प्रकृति गतो  
+गतो  
+गतो भवामि  
+भवामि  
+भवामि, , , , तथा  
+तथा  
+तथा कुरु  
+कुरु  
+कुरु इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+युगान्तकालानलवत्  
+युगान्तकालानलवत् सर्वसंहारे  
+सर्वसंहारे  
+सर्वसंहारे प्रवृत्तानि  
+प्रवृत्तानि  
+प्रवृत्तानि अतिघोराणि  
+अतिघोराणि  
+अतिघोराणि तव  
+तव  
+तव मुखानि  
+मुखानि  
+मुखानि दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा दिशो  
+दिशो  
+दिशो न जाने  
+जाने  
+जाने; ; ; ; सुखं  
+सुखं  
+सुखं च न लभे  
+लभे  
+लभे – Having seen  
+
+Having seen your mouths which are most fierce and engaged in devouring everything like the blazing fire that exists at the end o exists at the end of a Yuga, I have totally lost the sense of direction and am not at peace either. f a Yuga, I have totally lost the sense of direction and am not at peace either.
+
+जगतां  
+जगतां निवास  
+निवास  
+निवास, , , , देवेश  
+देवेश  
+देवेश - ब्रह्मादीनाम्ब्र  
+ह्मादीनाम्ब्र  
+ह्मादीनाम् ईश्वराणाम्  
+ईश्वराणाम्  
+ईश्वराणाम् अपि  
+अपि  
+अपि परममहेश्वर  
+परममहेश्वर  
+परममहेश्वर मां  
+मां  
+मां प्रति  
+प्रति  
+प्रति प्रसन्नो  
+प्रसन्नो  
+प्रसन्नो भव  
+भव  
+भव – O Lord who is the abode  
+
+O Lord who is the abode to all the worlds, O Lord of Devas to all the worlds, O Lord of Devas – means Supreme Lord of even means Supreme Lord of even
+
+means Supreme Lord of even चतु  
+चतु  
+चतुर्मुखब्रह्म  
+र्मुखब्रह्म  
+र्मुखब्रह्म and others who are  
+
+and others who are Rulers, be gracious unto me.
+
+यथा  
+यथा अहं  
+अहं  
+अहं प्रकृति  
+प्रकृति  
+प्रकृति गतो  
+गतो  
+गतो भवामि  
+भवामि  
+भवामि, , , , तथा  
+तथा  
+तथा कुरु  
+कुरु  
+कुरु इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – That means please do whatever makes me attain my  
+
+That means please do whatever makes me attain my earlier original state.
+
+Page 39 of 89 [[P40]] While Vishvarupi Bhagavan’s all parts were fierce, the mouths were most frightful is told here. And Arjuna pleads Bhagavan to grace HIM as he was extremely scared.
+
+देवेश – In order to show that Arjuna had the vivid perception of Bhagavan’s Supreme Lordship  
+which was taught to him as told in तमीश्वराणां परमं महेश्वरम् (श्वे. 6-7) and such shrutis, bhashya  
+explains this word as ब्रह्मादीनाम् ईश्वराणां अपि परम महेश्वर. That shows Arjuna’s feeling that when  
+
+such powerful Gods as Chaturmukha Brahma and others are not able to see your terrifying form, how can I who is so lowly compared to them.
+
+And Arjuna praying to Lord as प्रसीद does not indicate that Bhagavan was angry with him. So  
+that is very well explained in bhashya as यथाहं प्रकृति गतो भवामि तथा कुरु.
 </details>
 </details>
 
@@ -54,6 +285,19 @@ title = "25 दंष्ट्राकरालानि च"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/25_daMShTrAkarAlAni_.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.25॥ --,**दंष्ट्राकरालानि** दंष्ट्राभिः करालानि विकृतानि **ते तव मुखानि दृष्ट्वैव** उपलभ्य **  
+कालानल-संनिभानि** प्रलय-काले लोकानां दाहकः अग्निः कालानलः  
+तत्-सदृशानि कालानल-संनिभानि मुखानि दृष्ट्वेत्य् एतत्।  
+**दिशः** पूर्वापर-विवेकेन **न जाने** दिङ्मूढो जातः अस्मि।  
+अतः **न लभे च** न उपलभे च **शर्म** सुखम्।  
+अतः **प्रसीद** प्रसन्नो भव हे **देवेश; जगन्निवास**॥  
+येभ्यो मम पराजयाशङ्का या आसीत् सा च अपगता।  
+,यतः --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.25॥ --,**दंष्ट्राकरालानि** दंष्ट्राभिः करालानि विकृतानि **ते तव मुखानि दृष्ट्वैव** उपलभ्य **कालानलसंनिभानि** प्रलयकाले लोकानां दाहकः अग्निः कालानलः तत्सदृशानि कालानलसंनिभानि मुखानि दृष्ट्वेत्येतत्। **दिशः** पूर्वापरविवेकेन **न जाने** दिङ्मूढो जातः अस्मि। अतः **न लभे च** न उपलभे च **शर्म** सुखम्। अतः **प्रसीद** प्रसन्नो भव हे **देवेश; जगन्निवास**॥ येभ्यो मम पराजयाशङ्का या आसीत् सा च अपगता। ,यतः --,
@@ -86,38 +330,54 @@ offers, that too has cleared away, since-'
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.25॥ दृश्यमानेऽपि भगवद्देहे परितोषाद्यभावे कारणान्तरं
-प्रश्नपूर्वकमाह -- **कस्मादिति।** दृष्ट्वैवेत्येवकारेण
-प्राप्तिर्व्यावर्त्यते।
+॥11.25॥ दृश्यमाने ऽपि भगवद्-देहे परितोषाद्य्-अभावे कारणान्तरं
+प्रश्न-पूर्वकम् आह -- **कस्माद् इति।** दृष्ट्वैवेत्य् एव कारेण
+प्राप्तिर् व्यावर्त्यते।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.25॥ कालानलः प्रलयाग्निस्तत्तुल्यानि। प्रसीद प्रसन्नः सुखदो
-भवेत्यर्थः।
+॥11.25॥ कालानलः प्रलयाग्निस् तत्तुल्यानि।  
+प्रसीद प्रसन्नः सुखदो
+भवेत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.25॥ दंष्ट्राभिः करानि विकृतानि प्रलयकालाग्निसदृशानि च दृष्टैव नतु
-प्राप्य दिशः पूर्वापरविवेकेन न जानामि। शर्म सुखं च न लभे अतो हे देवेश हे
-जगन्निवास; प्रसीद प्रसन्नो भव। तव देवेशत्वं जगन्निवासत्वं च प्रत्यक्षेण
-मयोपलब्धं यदर्थं मम प्रार्थना आसीदिति द्योतनार्थं संबोधनद्वयम्।
+॥11.25॥ दंष्ट्राभिः करानि विकृतानि प्रलय-कालाग्नि-सदृशानि च दृष्टैव न तु
+प्राप्य दिशः पूर्वापर-विवेकेन न जानामि।  
+शर्म सुखं च न लभे अतो हे देवेश हे
+जगन्निवास; प्रसीद प्रसन्नो भव।  
+तव देवेशत्वं जगन्निवासत्वं च प्रत्यक्षेण
+मयोपलब्धं यदर्थं मम प्रार्थना आसीद् इति द्योतनार्थं संबोधन-द्वयम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.25॥ दंष्ट्रेति। दंष्ट्राभिः करालानि विकृतत्वेन भयंकराणि
-प्रलयकालानलसदृशानि च ते मुखानि दृष्ट्वैव नतु तानि प्राप्य भयवशेन दिशः
-पूर्वापरादिविवेकेन न जाने। अतो न लभे च शर्म सुखं त्वद्रूपदर्शनेऽपि। अतो
-हे देवेश हे जगन्निवास; प्रसीद प्रसन्नो भव मां प्रति यथा भयाभावेन
-त्वद्दर्शनजं सुखं प्राप्नुयामिति शेषः।
+॥11.25॥ दंष्ट्रेति।  
+दंष्ट्राभिः करालानि विकृतत्वेन भयंकराणि
+प्रलय-कालानल-सदृशानि च ते मुखानि दृष्ट्वैव न तु तानि प्राप्य भय-वशेन दिशः
+पूर्वापरादि-विवेकेन न जाने।  
+अतो न लभे च शर्म सुखं त्वद्-रूप-दर्शने ऽपि।  
+अतो
+हे देवेश हे जगन्-निवास; प्रसीद प्रसन्नो भव मां प्रति यथा भयाभावेन
+त्वद्-दर्शन-जं सुखं प्राप्नुयाम् इति शेषः।
 </details>
-
 
 <details><summary>रामरायः - २५</summary>
 
-दंष्ट्रेति। ननु कस्मात् तव धृतिशमयोरप्राप्तिरिति शङ्कायां तव रूपस्य भीषणत्वादेवेत्याह— दंष्ट्रेति। यद्यपि पूर्वश्लोके स्वेनैवोक्तमिदम् , तथाप्यर्जुनोऽव्यवस्थितचित्तत्वात् सम्भ्रमेण उक्तमेव पुनरपि वदतीति बोध्यम्। हे देवेश! जगन्निवास! दंष्ट्राकरालानि कालानलसन्निभानि ते मुखानि दृष्ट्वैव दिशोऽहं न जाने। शर्म च न लभे। तस्मात् प्रसीद। पूर्वापरविवेकेनेति। इयं दिक् पूर्वा, इयं तु पश्चिमेत्येवं विवेकेनेत्यर्थः। दिङ्मात्रज्ञानाभावे ‘दिशो न जाने’ इति वक्तुमेवासङ्गतत्वादिति भावः। दिङ्मूढः दिङ्मोहमापन्नः॥२५॥
+दंष्ट्रेति।  
+ननु कस्मात् तव धृतिशमयोर् अप्राप्तिर् इति शङ्कायां  
+तव रूपस्य भीषणत्वादेवेत्याह— दंष्ट्रेति।  
+यद्यपि पूर्वश्लोके स्वेनैवोक्तमिदम् , तथाप्य् अर्जुनो ऽव्यवस्थित-चित्तत्वात् सम्भ्रमेण उक्तम् एव पुनर् अपि वदतीति बोध्यम्।  
+हे देवेश! जगन्निवास! दंष्ट्राकरालानि  
+कालानल-सन्निभानि ते मुखानि दृष्ट्वैव दिशो ऽहं न जाने।  
+शर्म च न लभे।  
+तस्मात् प्रसीद।  
+पूर्वापरविवेकेनेति।  
+इयं दिक् पूर्वा, इयं तु पश्चिमेत्येवं विवेकेनेत्य् अर्थः।  
+दिङ्मात्र-ज्ञानाभावे ‘दिशो न जाने’ इति वक्तुम् एवासङ्गतत्वाद् इति भावः।  
+दिङ्मूढः दिङ्मोहम् आपन्नः॥२५॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -127,14 +387,26 @@ Having seen Thy mouths which are fearful with tusks and resemble Time's Fires, I
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-दंष्ट्रेति । जगतां निवासो यः स हे जगन्निवास, देवेश अन्यानपेक्षया स्वयमेव दीप्यते प्रकाशत इति देवः । स्वसन्निधानात्सर्वमीष्टे चेष्टयतीति ईशः । दिशो न जाने भयेन चित्तस्वास्थ्यजं शर्म सुखं च न लभे न प्राप्नोमि भीतोऽस्मि । प्रसीद प्रसन्नो भव । शिष्टं स्पष्टम् ।  
-यच्चान्यद्रक्ष्यसीति यदुक्तं स्वजयं परेषां पराजयं च द्रष्टासीति तदप्यत्र दृष्ट्वाह-
+दंष्ट्रेति ।  
+जगतां निवासो यः स हे जगन्निवास, देवेश अन्यानपेक्षया  
+स्वयम् एव दीप्यते प्रकाशत इति देवः ।  
+स्व-सन्निधानात् सर्वम् ईष्टे चेष्टयतीति ईशः ।  
+दिशो न जाने भयेन चित्त-स्वास्थ्यजं शर्म  
+सुखं च न लभे न प्राप्नोमि भीतो ऽस्मि ।  
+प्रसीद प्रसन्नो भव ।  
+शिष्टं स्पष्टम् ।  
+यच्चान्यद् रक्ष्यसीति यद् उक्तं स्वजयं परेषां पराजयं च द्रष्टासीति तद् अप्य् अत्र दृष्ट्वाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-दंष्ट्रेति । हे देवेश ! ते तव दंष्ट्राभिः करालानि विकृतानि प्रलयकाले लोकदाहकत्वेन प्रसिद्धः कालानलो ऽग्निः, तत्सदृशानि मुखानि दृष्ट्रैव पूर्वाग्नेयादिदिशो विदिशश्च न जाने । किं च मनःप्रसादलक्षणं शर्म सुखं न लभे । यत एवमतो जगन्निवास ! प्रसीद प्रसन्नो भव ।  
-अस्माकं जयः परेषां पराजयश्च विस्पष्टमवलोकित इत्याह—अमी इति पञ्चभिः ।
+दंष्ट्रेति ।  
+हे देवेश ! ते तव दंष्ट्राभिः करालानि विकृतानि प्रलय-काले लोक-दाहकत्वेन प्रसिद्धः  
+कालानलो ऽग्निः, तत्-सदृशानि मुखानि दृष्ट्रैव पूर्वाग्नेयादि-दिशो विदिशश् च न जाने ।  
+किं च मनः-प्रसाद-लक्षणं शर्म सुखं न लभे ।  
+यत एवम् अतो जगन्निवास ! प्रसीद प्रसन्नो भव ।  
+अस्माकं जयः परेषां पराजयश् च विस्पष्टम् अवलोकित इत्याह—अमी इति पञ्चभिः ।
+</details>
 </details>
 </details>
 
@@ -344,3 +616,58 @@ And seeing your mouths terrible by the jaws, and resembling the fire of destruct
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P238]] SLOKAM 25  
+दंष्ट्राकरालानि च ते मुखानि  
+दृष्ट्वैव कालानलसन्निभानि।  
+दिशो न जाने न लभे च शर्म  
+प्रसीद देवेश जगन्निवास॥  
+
+damshTrA karAlAni ca te mukhAni
+
+drshTA eva kAla anala sannibhAni ।  
+
+diSa: na jAne na labhe ca Sarma
+
+prasIda deveSa jagannivAsa ॥  
+Meaning:  
+
+Seeing Your mouths with fearful canine teeth looking like the fire of deluge, I do not know the directions nor do I attain peace. Be pleased Oh Lord of the devAs, Who is the abode of the Universe.
+
+Comments: The form in front of Arjuna was of the all consuming Time. The Lord Himself says later kAla: asmi lokakshayakrt, "I am the all consuming Time". The perception of Brahman is described by KrshNa Himself in chapter 13, sloka 13 as 'sarvata: pANipAdam tat sarvato akshi Siromukham', having hands and feet everywhere and gives even more detailed description of what has been shown as the Cosmic form which is not a form restricted by time and space however large it may seem by imagination. It extends beyond all conception. The all consuming Time is portrayed as fire that consumes everything. With no perception of time and space the directions disappear. Hence Arjuna is restive and agitated which he expresses as being devoid of peace.
+
+[[P239]] SLOKAMS 26 & 27  
+अमी च त्वां धृतराष्ट्रस्य पुत्राः  
+सर्वे सहैवावनिपालसङ्घैः।  
+भीष्मो द्रोणः सूतपुत्रस्तथासौ  
+सहास्मदीयैरपि योधमुख्यैः॥ २६॥  
+वक्त्राणि ते त्वरमाणा विशन्ति  
+दंष्ट्राकरालानि भयानकानि।  
+केचिद्विलग्ना दशनान्तरेषु  
+सन्दृश्यन्ते चूर्णितैरुत्तमाङ्गैः॥ २७॥  
+
+amI ca tvAm dhrtarAshTrasya putrA:
+
+sarve saha eva avanipAla sanghai:।  
+
+bhIshma: droNa: sUtaputra: tathA asau
+
+saha asmadIyai: api yodhamukhyai: ॥26॥  
+
+vaktrANi te tvaramANA: viSanti
+
+damshTrA karALAni ca bhyAnakAni ।  
+
+kecit vilagnA daSana antareshu
+
+sandrSyante cUrNitai: uttama angai: ॥27॥  
+[[P240]] Meaning:  
+
+These sons of dhrtarAshTra along with all the hosts of kings, BhIshma, droNa, and also this son of charioteer, KarNa, along with the warriors on our side, enter into Your mouth with fearful canine teeth, with haste and some are seen clinging to Your teeth with their heads cut to pieces. Comments: The sight presented here is fearful indeed! Arjuna starts seeing the result of the war which was foremost in his thought that made him refuse to fight and throw down his bow. He thought that he would be able to kill kauravAs including BhIshma and droNa which filled his heart with remorse. As KrshNa said to him that he will see what ever he wanted to see, now he is witnessing the result of the war and sees all the KauravAs, including BhIshma, droNa and the valiant KarNa entering the mouth of the Cosmic form representing time and space and the power of the Lord as kAlapurusha. He could now understand that the death of all these and also the warrior kings on his side and theirs, is a writing on the wall.
+
+These people seem to enter in to the mouth of their own accord and not being destroyed by the Lord, meaning that it is their own karma which brings their destruction and the Lord is only the dispenser of the result of karma. The comprehension of this destruction worked out by time and death as a mental picture could be unnerving indeed. The present past and the future is illustrated as some entering into the mouth of destruction fast while some cling to the teeth being pulverized slowly as though by a giant wheel of a machine, since death is not the same experience for all.
+
+The proof that the vision of the Lord in His entirety which is nothing but the brahmasAkshatkara, has not been brought out by the acquiring of brahmaj~nAna by Arjuna, but was only a momentous flash out of the mercy of the Lord, can be seen in his words. He says sUtaputra: tathA asau, also this son of charioteer, meaning KarNa. Arjuna was a bit jealous of KarNa who alone was [[P241]] his equal in valour. He tried to assuage his pride by calling him a sUtaputra. Even now when he sees that everything is but a part of the Lord, and equal in the face of Time the great leveler, he could not get free from his prejudice. The ego of Arjuna which has shrunk even now receives a shattering blow later when the Lord begins to speak, showing that Arjuna is only a pretext, nimittamAtram, by which the Lord is working out the destruction. In Gita we always find a contrast of the terrible truth set along with a more benign utterance. Here also in the next two slokAs we find an aesthetic description of the same scene in which VyAsa the poet comes to the uppermost.
+</details>

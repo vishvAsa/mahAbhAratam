@@ -16,9 +16,11 @@ title = "16 कर्मणः सुकृतस्याहुः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 कर्मणः सुकृतस्याहुः सात्त्विकं निर्मलं फलम्।  
 रजसस्तु फलं दुःखमज्ञानं तमसः फलम्॥14.16॥
+</details>
 </details>
 
 </div>
@@ -26,22 +28,43 @@ title = "16 कर्मणः सुकृतस्याहुः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥14.16॥  
-एवं सत्त्ववृद्धौ मरणम् उपगम्य  
-आत्मविदां कुले जातेन  
-अनुष्ठितस्य **सुकृतस्य** फलाभिसन्धि-रहितस्य+++(5)+++ मदाराधन-रूपस्य **कर्मणः फलं**  
-पुनो ऽपि ततो ऽधिकसत्त्वजनितं **निर्मलं** दुःखगन्धरहितं भवति;  
-इत्य् आहुः सत्त्वगुणपरिणामविदः। 
+एवं सत्त्व-वृद्धौ मरणम् उपगम्य  
+आत्म-विदां कुले जातेन  
+अनुष्ठितस्य **सुकृतस्य** फलाभिसन्धि-रहितस्य+++(5)+++ मद्-आराधन-रूपस्य **कर्मणः फलं**  
+पुनो ऽपि ततो ऽधिक-सत्त्व-जनितं **निर्मलं** दुःख-गन्ध-रहितं भवतीत्य्  
+आहुः सत्त्व-गुण-परिणाम-विदः।
 
-अन्त्यकालप्रवृद्धस्य **रजसस् तु फलं** फल-साधन-कर्म-सङ्गिकुले+++(5)+++ जन्म;  
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, the 'fruit of a good deed,' namely, disinterested work in the form of My worship, performed by one who dies when Sattva prevails - is birth in the family of those who know the self. There he acires more Sattva than before and the self becomes more pure, namely, devoid of the slightest vestige of suffering. So say those who know about the development of Sattva.
+</details>
+</details>
+
+अन्त्य-काल-प्रवृद्धस्य **रजसस् तु फलं** फल-साधन-कर्म-सङ्गि-कुले+++(5)+++ जन्म;  
 फलाभिसन्धि-पूर्वक-कर्मारम्भ--तत्-फलानुभव-पुनर्-जन्म--रजो-वृद्धि-फलाभिसन्धि-पूर्वक-कर्मारम्भ--परम्परा-रूपं  
-सांसारिकं दुख-प्रायम् एव  
-इत्य् आहुस् तद्-गुणयाथात्म्यविदः।
+सांसारिकं दुःख-प्रायम् एवेत्य्  
+आहुस् तद्-गुण-याथात्म्य-विदः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Samsara.' In consists in successive births in families attached to actions for the sake of fruits. Rirth of this type increases Rajas further, resulting in actions for gaining their fruits. So say those who know about the developments of this Guna.
+</details>
+</details>
 
 **अज्ञानं तमसः फलम्**  
-एवम् अन्तकालप्रवृद्धस्य तमसः फलम् अज्ञान-परम्परारूपम्।
+एवम् अन्त-काल-प्रवृद्धस्य तमसः फलम् अज्ञान-परम्परा-रूपम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Ignorance' is the result of Tamas. The fruit of Tamas dominating at the time of death, is successive conditions of ignorance. What are the results derived from Sattva etc.; To this, He answers:
+</details>
+</details>
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
@@ -49,14 +72,269 @@ title = "16 कर्मणः सुकृतस्याहुः"
 ॥14.16॥ No commentary.
 </details>
 
-<details><summary>आदिदेवानन्दः</summary>
-
-14.16 Thus, the 'fruit of a good deed,' namely, disinterested work in the form of My worship, performed by one who dies when Sattva prevails - is birth in the family of those who know the self. There he acires more Sattva than before and the self becomes more pure, namely, devoid of the slightest vestige of suffering. So say those who know about the development of Sattva. But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Samsara.' In consists in successive births in families attached to actions for the sake of fruits. Rirth of this type increases Rajas further, resulting in actions for gaining their fruits. So say those who know about the developments of this Guna. 'Ignorance' is the result of Tamas. The fruit of Tamas dominating at the time of death, is successive conditions of ignorance. What are the results derived from Sattva etc.; To this, He answers:
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'The fruit of good works, they (the wise) say, is Sātvika-purity; but pain is the fruit of Rajas, and unwisdom the fruit of Tamas.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P31]] Sloka 14.16
+
+कर्मणः  
+कर्मणः सुकृतस्याहुः  
+सुकृतस्याहुः  
+सुकृतस्याहुः सात्त्विकं  
+सात्त्विकं  
+सात्त्विकं निर्मलं  
+निर्मलं  
+निर्मलं फलम्  
+फलम्  
+फलम् ।  
+रजसस्तु  
+रजसस्तु फलम्  
+फलम्  
+फलम् दुःखमज्ञानं  
+दुःखमज्ञानं  
+दुःखमज्ञानं तमसः  
+तमसः  
+तमसः फलम्  
+फलम्  
+फलम् ।।।।।।।। 16 ॥  
+16 ॥  
+सुकृतस्य कर्मण: For good deeds सात्विकं निर्मलं फलम् the fruits are pure which increase the quality of  
+satva आहु: that is what the knowledgeable ones say. रजस: फलं तु while the fruits of rajas दु:खम् are  
+only grief they say. तमस: अज्ञानं फलम् the fruits of tamas are ignorance.  
+एवं  
+एवं सत्त्ववृद्धौ  
+सत्त्ववृद्धौ  
+सत्त्ववृद्धौ मरणम्  
+मरणम्  
+मरणम् उपगम्य  
+उपगम्य  
+उपगम्य आत्मविदां  
+आत्मविदां  
+आत्मविदां कुले  
+कुले  
+कुले जातेन  
+जातेन  
+जातेन अनुष्ठितस्य  
+अनुष्ठितस्य  
+अनुष्ठितस्य सुकृतस्य  
+सुकृतस्य  
+सुकृतस्य - फलाभिसन्धि  
+फलाभिसन्धि  
+फलाभिसन्धि-रहितस्य  
+रहितस्य  
+रहितस्य मदाराधनरूपस्य  
+मदाराधनरूपस्य  
+कर्मणः  
+कर्मणः फलं  
+फलं  
+फलं पुनः  
+पुनः  
+पुनः अपि  
+अपि  
+अपि ततः  
+ततः  
+ततः अधिकसत्त्वजनितं  
+अधिकसत्त्वजनितं  
+अधिकसत्त्वजनितं निर्मलं  
+निर्मलं  
+निर्मलं दुःखगन्धरहितं  
+दुःखगन्धरहितं  
+दुःखगन्धरहितं भवति  
+भवति  
+भवति, , , , इति  
+इति  
+इति आहुः  
+आहुः  
+आहुः, सत्त्वगुणपरिणामविदः  
+सत्त्वगुणपरिणामविदः  
+सत्त्वगुणपरिणामविदः ।  
+अन्त्यकालप्रवृ  
+अन्त्यकालप्रवृद्धस्य  
+द्धस्य  
+द्धस्य रजसः  
+रजसः  
+रजसः तुतुतुतु फलं  
+फलं  
+फलं फलसाधनकर्मसङ्गिकुले  
+फलसाधनकर्मसङ्गिकुले  
+फलसाधनकर्मसङ्गिकुले जन्म  
+जन्म  
+जन्म, , , , फलाभिसन्धिपूर्वक  
+फलाभिसन्धिपूर्वक  
+फलाभिसन्धिपूर्वक-कर्मारम्भ  
+कर्मारम्भ  
+कर्मारम्भ-तत्फलानुभवपुनर्जन्म  
+तत्फलानुभवपुनर्जन्म  
+तत्फलानुभवपुनर्जन्म-  
+रजोवृद्धि  
+रजोवृद्धि-फलाभिसन्धिपूर्वक  
+फलाभिसन्धिपूर्वक  
+फलाभिसन्धिपूर्वक कर्मारम्भपरम्परारूपं  
+कर्मारम्भपरम्परारूपं  
+कर्मारम्भपरम्परारूपं सांसारिक  
+सांसारिक  
+सांसारिक-दुःखप्रायम्  
+दुःखप्रायम्  
+दुःखप्रायम् एव  
+एव  
+एव इति  
+इति  
+इति आहुः  
+आहुः  
+आहुः तद्गुणयाथात्म्यविदः  
+तद्गुणयाथात्म्यविदः  
+तद्गुणयाथात्म्यविदः । अज्ञानं  
+अज्ञानं  
+तमसः  
+तमसः फलम्  
+फलम्  
+फलम् - एवम्  
+एवम्  
+एवम् अन्तकालप्रवृद्धस्य  
+अन्तकालप्रवृद्धस्य  
+अन्तकालप्रवृद्धस्य तमसः  
+तमसः  
+तमसः फलम्  
+फलम्  
+फलम् अज्ञान  
+अज्ञान  
+अज्ञानपरम्परारूपम्  
+परम्परारूपम्  
+परम्परारूपम् ।  
+एवं  
+एवं सत्त्ववृद्धौ  
+सत्त्ववृद्धौ  
+सत्त्ववृद्धौ मरणम्  
+मरणम्  
+मरणम् उपगम्य  
+उपगम्य  
+उपगम्य आत्मविदां  
+आत्मविदां  
+आत्मविदां कुले  
+कुले  
+कुले जातेन  
+जातेन  
+जातेन – Thus by one who has died while the quality of satva  
+
+Thus by one who has died while the quality of satva was high and born in the family of the knowlers of Atman,
+
+अनुष्ठितस्य  
+अनुष्ठितस्य सुकृतस्य  
+सुकृतस्य  
+सुकृतस्य - फलाभिसन्धि  
+फलाभिसन्धि  
+फलाभिसन्धि-रहितस्य  
+रहितस्य  
+रहितस्य मदाराधनरूपस्य  
+मदाराधनरूपस्य  
+मदाराधनरूपस्य कर्मणः  
+कर्मणः  
+कर्मणः – the good deed  
+
+the good deed the good deeds performed s performed s performed – means means karmas performed without any desire for fruits and as as forms of my worship, Page 31 of 53
+
+[[P32]] फलं  
+फलं पुनः  
+पुनः  
+पुनः अपि  
+अपि  
+अपि ततः  
+ततः  
+ततः अधिकसत्त्वजनितं  
+अधिकसत्त्वजनितं  
+अधिकसत्त्वजनितं निर्मलं  
+निर्मलं  
+निर्मलं दुःखगन्धरहितं  
+दुःखगन्धरहितं  
+दुःखगन्धरहितं भवति  
+भवति  
+भवति, , , , - the fruits of such good deeds would be  
+
+the fruits of such good deeds would be again of more quality of satva than what was present ear again of more quality of satva than what was present earlier, pure and without even any scent of lier, pure and without even any scent of grief.
+
+इति  
+इति आहुः  
+आहुः  
+आहुः, सत्त्वगुणपरिणामविदः  
+सत्त्वगुणपरिणामविदः  
+सत्त्वगुणपरिणामविदः – thus say those who know the effects of satva guna.  
+
+thus say those who know the effects of satva guna.
+
+अन्त्यकालप्रवृद्धस्य  
+अन्त्यकालप्रवृद्धस्य रजसः  
+रजसः  
+रजसः तुतुतुतु फलं  
+फलं  
+फलं फलसाधनकर्मसङ्गिकुले  
+फलसाधनकर्मसङ्गिकुले  
+फलसाधनकर्मसङ्गिकुले जन्म  
+जन्म  
+जन्म, , , , - While the fruits of increased quality of rajas  
+
+While the fruits of increased quality of rajas at the time of de at the time of death ath ath is birth in families who are involved in performance of karmas which yield is birth in families who are involved in performance of karmas which yield various fruits,
+
+फलाभिसन्धिपूर्वक  
+फलाभिसन्धिपूर्वक-कर्मारम्भ  
+कर्मारम्भ  
+कर्मारम्भ-तत्फलानुभवपुनर्जन्म  
+तत्फलानुभवपुनर्जन्म  
+तत्फलानुभवपुनर्जन्म-रजोवृद्धि  
+रजोवृद्धि  
+रजोवृद्धि-फलाभिसन्धिपूर्वक  
+फलाभिसन्धिपूर्वक  
+फलाभिसन्धिपूर्वक कर्मारम्भपरम्परारूपं  
+कर्मारम्भपरम्परारूपं  
+कर्मारम्भपरम्परारूपं सांसारिक  
+सांसारिक  
+सांसारिक-  
+दुःखप्रायम्  
+दुःखप्रायम् एव  
+एव  
+एव – Starting of karmas with desire in fruits  
+
+Starting of karmas with desire in fruits Starting of karmas with desire in fruits, then , then , then another birth to experience the fruits another birth to experience the fruits of those karmas, then again increase in rajas, again starting to engage n karmas with desire in fruits fruits – thus thus thus successive re successive re successive re-births keep births keep births keep happening, happening,
+
+इति  
+इति आहुः  
+आहुः  
+आहुः तद्गुणयाथात्म्यविदः  
+तद्गुणयाथात्म्यविदः  
+तद्गुणयाथात्म्यविदः – thus said those who are aware of  
+
+thus said those who are aware of thus said those who are aware of the effects of the quality of rajas. the effects of the quality of rajas.
+
+अज्ञानं  
+अज्ञानं तमसः  
+तमसः  
+तमसः फलम्  
+फलम्  
+फलम् - एवम्  
+एवम्  
+एवम् अन्तकालप्रवृद्धस्य  
+अन्तकालप्रवृद्धस्य  
+अन्तकालप्रवृद्धस्य तमसः  
+तमसः  
+तमसः फलम्  
+फलम्  
+फलम् अज्ञानपरम्परारूपम्  
+अज्ञानपरम्परारूपम्  
+अज्ञानपरम्परारूपम् – The fruits of tamas is  
+
+The fruits of tamas is ignorance. Thus the fruits of quality of tamas at the time of death is successive births of ignorance.
+
+In this sloka, the experience of those who die while their qualities of satva or rajas or tamas are pronounced at the time of death in further births is told.
+
+सुकृतस्य कर्मण: - The karmas which are performed without any desire for fruits and as worship of  
+Bhagavan are known as सुकृतs. As told earlier यत्करोषि यदश्नासि…तत्कुरुष्व मदर्पणम् (9-27), by  
+
+performing all karmas which are not prohibited by shastras as worship of Bhagavan, the quality of satva increases further. While those for whom rajas is high at the time of death would be caught in this cycle of births and will be experiencing the griefs of samsara in successive births. Due to some sukruta done knowingly or unknowingly if one gets the grace of Bhagavan and desires to get rid of this samsara, they would get rid of attachment to karmas with desire in fruits and perform the required means to attain moksha.
+
+Page 32 of 53 [[P33]] One who has excess of tamo guna cannot avoid births filled with ignorance and hence one should be very careful not to allow tamas to increase. That is the teaching here.
 </details>
 </details>
 
@@ -65,6 +343,17 @@ title = "16 कर्मणः सुकृतस्याहुः"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/16_karmaNaH_sukRtasy.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥14.16॥ --,**कर्मणः सुकृतस्य** सात्त्विकस्य इत्य् अर्थः; **  
+आहुः** शिष्टाः **सात्त्विकम्** एव **निर्मलं फलम्** इति।  
+**रजसस् तु फलं दुःखं** राजसस्य कर्मणः  
+इत्य् अर्थः; कर्माधिकारात् फलम् अपि दुःखम् एव; कारणानुरूप्यात् राजसम् एव।  
+तथा **अज्ञानं तमसः** तामसस्य कर्मणः अधर्मस्य पूर्ववत्॥  
+किं च गुणेभ्यो भवति --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥14.16॥ --,**कर्मणः सुकृतस्य** सात्त्विकस्य इत्यर्थः; **आहुः** शिष्टाः **सात्त्विकम्** एव **निर्मलं फलम्** इति। **रजसस्तु फलं दुःखं** राजसस्य कर्मणः इत्यर्थः; कर्माधिकारात् फलम् अपि दुःखम् एव; कारणानुरूप्यात् राजसमेव। तथा **अज्ञानं तमसः** तामसस्य कर्मणः अधर्मस्य पूर्ववत्॥ किं च गुणेभ्यो भवति --,
@@ -94,57 +383,97 @@ results from the alities;
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.16॥ भावानां फलमुक्त्वा सात्त्विकादीनां कर्मणां फलमाह --
+॥14.16॥ भावानां फलम् उक्त्वा सात्त्विकादीनां कर्मणां फलम् आह --
 **अतीतेति।** सुकृतस्य शोभनस्य कृतस्य पुण्यस्येत्यर्थः।
-सात्त्विकस्याशुद्धिरहितस्येति यावत्। सात्त्विकं सत्त्वेन निर्वृत्तं
-निर्मलं रजस्तमःसमुद्भवान्मलान्निष्क्रान्तम्। रजश्शब्दस्य राजसे कर्मणि
-कुतो वृत्तिस्तत्राह -- **कर्मेति।** दुःखमेव दुःखबहुलं सुखमेवेत्यर्थः।
-कथमित्थं व्याख्यायते तत्राह -- **कारणेति।** पापमिश्रस्य पुण्यस्य
-रजोनिमित्तस्य कारणत्वात्तदनुरोधात्फलमपि रजोनिमित्तं यथोक्तं
-युक्तमित्यर्थः। अज्ञानमविवेकप्रायं दुःखं तामसाधर्मफलमित्याह --
+सात्त्विकस्याशुद्धि-रहितस्येति यावत्।  
+सात्त्विकं सत्त्वेन निर्वृत्तं
+निर्मलं रजस्तमः-समुद्भवान् मलान् निष्क्रान्तम्।  
+रजश् शब्दस्य राजसे कर्मणि
+कुतो वृत्तिस्तत्राह -- **कर्मेति।** दुःखम् एव दुःख-बहुलं सुखम् एवेत्यर्थः।
+कथम् इत्थं व्याख्यायते तत्राह -- **कारणेति।** पाप-मिश्रस्य पुण्यस्य
+रजो-निमित्तस्य कारणत्वात् तद् अनुरोधात् फलम् अपि रजो-निमित्तं यथोक्तं
+युक्तमित्य् अर्थः।  
+अज्ञानम् अविवेक-प्रायं दुःखं तामसाधर्मफलमित्याह --
 **तथेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥14.16॥ सुकृतस्य सात्त्विकस्य कर्मणः फलं निर्मलं दुःखाज्ञानमलशून्यं
-सात्त्विकं ज्ञानवैराग्यादिकम्। रजसो राजसस्य कर्मणः फलं दुःखम्।
-तमसस्तामसस्य कर्मणः फलं अज्ञानम्। सात्विकादिकर्मलक्षणं चनियतं सङ्गरहितम्
-इत्यादिनाऽष्टादशे वक्ष्यति।
+सात्त्विकं ज्ञान–वैराग्यादिकम्।  
+रजसो राजसस्य कर्मणः फलं दुःखम्।
+तमसस् तामसस्य कर्मणः फलं अज्ञानम्।  
+सात्विकादि-कर्म-लक्षणं च नियतं सङ्ग-रहितम्
+इत्य्-आदिनाऽष्टादशे वक्ष्यति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.16॥ अतीतश्लोकयोः सत्त्वादीनां स्वानुरुपकर्मद्वारेण
-विचित्रफलहेतुत्वस्य प्रतिपादकयोरर्थं संक्षिप्याह। कर्मणः सुकृतस्य
-पुण्यस्य सात्त्विकस्य सत्त्वकार्यस्याशुद्धिरहितस्येत्यर्थः। सात्त्विकं
-सत्त्वेन निर्वृत्तमेव निर्मलं रजस्तमःसंक्षिप्याह। कर्मणः सुकृतस्य
-पुण्यस्य सात्त्विकस्य सत्त्वकार्यस्याशुद्धिरहितस्येत्यर्थः। सात्त्विकं
-सत्त्वेन निर्वृत्तमेव निर्मलं रजस्तमःसमुद्भवान्मलाद्रहितं स्वर्गलोकादिषु
-भोग्यं सुखं फलमाहुः शिष्टाः। रजसस्तु राजसस्य कर्मण इत्यर्थः। कर्मण इति
-प्रकान्तत्वात् मर्त्यलोके भुज्यमानं कारणानुरुपं राजसं दुःखमेव आहुः। तथा
-तमसस्तामसस्य कर्मणोऽधर्मस्य पश्वादियोनिषु परिदृश्यमानमज्ञानं फलमाहुः।
+॥14.16॥ अतीत-श्लोकयोः सत्त्वादीनां स्वानुरुपकर्म-द्वारेण
+विचित्र-फल-हेतुत्वस्य प्रतिपादकयोर् अर्थं संक्षिप्याह।  
+कर्मणः सुकृतस्य
+पुण्यस्य सात्त्विकस्य सत्त्व-कार्यस्याशुद्धि-रहितस्येत्यर्थः।  
+सात्त्विकं
+सत्त्वेन निर्वृत्तम् एव निर्मलं रजस्तमः-संक्षिप्याह।  
+कर्मणः सुकृतस्य
+पुण्यस्य सात्त्विकस्य सत्त्व-कार्यस्याशुद्धि-रहितस्येत्यर्थः।  
+सात्त्विकं
+सत्त्वेन निर्वृत्तम् एव निर्मलं रजस्तमः-समुद्भवान् मलाद् रहितं स्वर्ग-लोकादिषु
+भोग्यं सुखं फलम् आहुः शिष्टाः।  
+रजसस् तु राजसस्य कर्मण इत्य् अर्थः।  
+कर्मण इति
+प्रकान्तत्वात् मर्त्य-लोके भुज्यमानं कारणानुरुपं राजसं दुःखम् एव आहुः।  
+तथा
+तमसस् तामसस्य कर्मणो ऽधर्मस्य पश्वादियोनिषु परिदृश्यमानमज्ञानं फलम् आहुः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.16॥ इदानीं स्वानुरूपकर्मद्वारा सत्त्वादीनां विचित्रफलतां
+॥14.16॥ इदानीं स्वानुरूप-कर्म-द्वारा सत्त्वादीनां विचित्र-फलतां
 संक्षिप्याह -- सुकृतस्य सात्त्विकस्य कर्मणो धर्मस्य सात्त्विकं सत्त्वेन
-निर्वृत्तं निर्मलं रजस्तमोमलामिश्रितं सुखं फलमाहुः परमर्षयः। रजसो
-राजसस्य तु कर्मणः पापमिश्रस्य पुण्यस्य फलं राजसं दुःखं दुःखबहुलमल्पसुखं।
-कारणानुरूप्यात्कार्यस्य। अज्ञानमविवेकप्रायं दुःखं तामसं तमसस्तामसस्य
-कर्मणोऽधर्मस्य फलमाहुरित्यनुषज्यते। सात्त्विकादिकर्मलक्षणं चनियतं
-सङ्गरहितम् इत्यादिनाष्टादशे वक्ष्यति। अत्र रजस्तमःशब्दौ तत्कार्ये कर्मणि
-प्रयुक्तौ कार्यकरणयोरभेदोपचारातगोभिः श्रीणीत मत्सरम् इत्यत्र यथा
-गोशब्दस्तत्प्रभवे पयसि; यथावाधान्यमसि धिनुहि देवान् इत्यत्र
-धान्यशब्दस्तत्प्रभवे तण्डुले; तत्र पयस्तण्डुलयोरिवात्रापि कर्मणः
+निर्वृत्तं निर्मलं रजस्-तमो-मला-मिश्रितं सुखं फलम् आहुः परमर्षयः।  
+रजसो
+राजसस्य तु कर्मणः पाप-मिश्रस्य पुण्यस्य फलं राजसं दुःखं दुःख-बहुलम् अल्प-सुखं।
+कारणानुरूप्यात् कार्यस्य।  
+अज्ञानम् अविवेक-प्रायं दुःखं तामसं तमसस् तामसस्य
+कर्मणो ऽधर्मस्य फलमाहुरित्यनुषज्यते।  
+सात्त्विकादि-कर्म-लक्षणं च नियतं
+सङ्ग-रहितम् इत्यादि-नाष्टादशे वक्ष्यति।  
+अत्र रजस्तमः-शब्दौ तत्कार्ये कर्मणि
+प्रयुक्तौ कार्य-करणयोरभेदोपचारातगोभिः श्रीणीत मत्सरम् इत्य्-अत्र यथा
+गो-शब्दस् तत्-प्रभवे पयसि; यथा-वाधान्यम् असि धिनुहि देवान् इत्य्-अत्र
+धान्य-शब्दस् तत्-प्रभवे तण्डुले; तत्र पयस् तण्डुलयोरिवात्रापि कर्मणः
 प्रकृतत्वात्।
 </details>
 
-
 <details><summary>रामरायः - १६</summary>
 
-कर्मण इति। सुकृतस्य कर्मणः सात्त्विकं निर्मलं फलमाहुः। रजसस्तु दुःखं फलमाहुः। तमसस्त्वज्ञानं फलमाहुः। सात्त्विकस्य सत्त्वगुणप्रयुक्तस्य। सात्त्विकं सत्त्वप्रधानम् , अत एव निर्मलं फलं देवत्वादिलक्षणं सुखहेतुभूतम्। रजस इति। कर्मप्रकरणादत्र न गुणग्रहणं युक्तमित्याह— राजसस्येति। कर्माधिकारादिति। ‘रजः कर्मणि भारत’ इत्युक्तत्वादिति भावः। फलमपीति। यथा कर्मोपकरणादिसम्पादनादिना दुःखम् , तद्वत् तत्फलमपीत्यपेरर्थः। दुःखं दुःखकरमेवेत्यर्थः। तच्च फलं राजसमेव। कुतः? कारणानुरूप्यात्। कारणस्य कर्मणो राजसत्वात् तत्फलस्यापि राजसत्वमिति भावः। अधर्मस्येति। हिंसादिलक्षणस्येत्यर्थः। एतेन राजसं कर्म धर्मरूपमिति सूचितम्। पूर्ववदिति। तामसमेवेत्यर्थः। सात्त्विकं कर्म कृत्वा देवत्वादिलक्षणं सुखादिलक्षणं ज्ञानलक्षणं वा फलं लभन्ते। राजसं कर्म कृत्वा मनुष्यत्वलक्षणं विहितानुष्ठानरूपं दुःखात्मकं वा फलं लभन्ते। तामसं कर्म कृत्वा पशुत्वादिलक्षणं मोहाद्यात्मकं फलं लभन्ते। तत्र फलाभिसन्धिरहितं कर्म सात्त्विकम् , तद्युक्तं विहितं कर्म राजसम् , हिंसादिरूपं तु तामसमिति विवेकः॥१६॥
+कर्मण इति।  
+सुकृतस्य कर्मणः सात्त्विकं निर्मलं फलम् आहुः।  
+रजसस् तु दुःखं फलम् आहुः।  
+तमसस्त्व् अज्ञानं फलम् आहुः।  
+सात्त्विकस्य सत्त्वगुण-प्रयुक्तस्य।  
+सात्त्विकं सत्त्वप्रधानम् , अत एव निर्मलं फलं देवत्वादि-लक्षणं सुख-हेतु-भूतम्।  
+रजस इति।  
+कर्म-प्रकरणाद् अत्र न गुणग्रहणं युक्तमित्याह— राजसस्येति।  
+कर्माधिकाराद् इति।  
+‘रजः कर्मणि भारत’ इत्य्-उक्तत्वाद् इति भावः।  
+फलम् अपीति।  
+यथा कर्मोपकरणादि-सम्पादनादिना दुःखम् , तद्वत् तत्-फलम् अपीत्य्-अपेरर्थः।  
+दुःखं दुःखकरमेवेत्यर्थः।  
+तच् च फलं राजसम् एव।  
+कुतः? कारणानुरूप्यात्।  
+कारणस्य कर्मणो राजसत्वात् तत्-फलस्यापि राजसत्वम् इति भावः।  
+अधर्मस्येति।  
+हिंसादि-लक्षणस्येत्यर्थः।  
+एतेन राजसं कर्म धर्म-रूपम् इति सूचितम्।  
+पूर्ववद् इति।  
+तामसम् एवेत्यर्थः।  
+सात्त्विकं कर्म कृत्वा देवत्वादि-लक्षणं सुखादि-लक्षणं ज्ञान-लक्षणं वा फलं लभन्ते।  
+राजसं कर्म कृत्वा मनुष्यत्व-लक्षणं विहितानुष्ठान-रूपं दुःखात्मकं वा फलं लभन्ते।  
+तामसं कर्म कृत्वा पशुत्वादि-लक्षणं मोहाद्य्-आत्मकं फलं लभन्ते।  
+तत्र फलाभिसन्धि-रहितं कर्म सात्त्विकम् , तद् युक्तं विहितं  
+कर्म राजसम् , हिंसादि-रूपं तु तामसम् इति विवेकः॥१६॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -154,14 +483,22 @@ The fruit of good action, they say, is Sâttvic footnote{i. e., brought about by
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-कर्मण इति । सुकृतस्य शमदमश्रद्धादिसत्त्वगुणसंपत्त्या चेश्वरार्पणबुद्ध्या च सम्यगनुष्ठितस्य सात्त्विकस्य कर्मणः सात्त्विकं सत्त्वोपबृंहितं निर्मलं मलं दुःखं गुणवैषम्यकृतं ततो निर्गतं निर्मलं ब्राह्मं वैष्णवं वा सुखं फलमाहुर्मुउनयो वदन्ति । रजसो राजसस्य , रजोगुणप्रधानस्य कामसंकल्पादिपूर्वकं समनुष्ठितस्य कर्मणो दुःखं गमागमसंतापादिवुःखभूयिष्ठं स्वर्गसुखं फलं प्राहुः । तमसः तमोगुणनिष्पन्नस्य विधिनियमश्रद्धाशून्यस्य तामसस्य कर्मणस्त्वज्ञानं भोक्तृभोग्यगुणरसज्ञानशून्यं निद्रामयं सुखं फलं प्राहुरित्यर्थः ।  
-सत्त्वादिगुणानां कार्यान्तरमाह कार्येण कारणज्ञानाय-
+कर्मण इति ।  
+सुकृतस्य शम-दम् अश्रद्धादि-सत्त्व-गुण-संपत्त्या चेश्वरार्पण-बुद्ध्या च सम्यग्-अनुष्ठितस्य सात्त्विकस्य कर्मणः सात्त्विकं सत्त्वोपबृंहितं निर्मलं मलं दुःखं गुण-वैषम्य-कृतं ततो निर्गतं निर्मलं ब्राह्मं  
+वैष्णवं वा सुखं फलम् आहुर्मुउनयो वदन्ति ।  
+रजसो राजसस्य , रजो-गुण-प्रधानस्य काम-संकल्पादि-पूर्वकं समनुष्ठितस्य कर्मणो दुःखं गमागम-संतापादिवुःखभूयिष्ठं स्वर्ग-सुखं फलं प्राहुः ।  
+तमसः तमो-गुण-निष्पन्नस्य विधि-नियम-श्रद्धा-शून्यस्य तामसस्य कर्मणस् त्वज्ञानं भोक्तृ-भोग्य-गुण-रस-ज्ञान-शून्यं निद्रामयं सुखं फलं प्राहुर् इत्यर्थः ।  
+सत्त्वादि-गुणानां कार्यान्तरम् आह कार्येण कारणज्ञानाय-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-कर्मण इति । सुष्ठु कृतस्य निष्कामबुद्ध्या ऽनुष्ठितस्य कर्मणः सात्त्विकं चित्तनैर्मल्यं फलमिति विशुद्धचित्ता आहुः । रजसो राजसस्य कर्मणः प्रकृतत्वात् तत्फलं दुःखमाहुः । तमसस्तामसस्य कर्मणः अज्ञानं मूढत्वं फलमाहुः ।  
-सत्त्वादिकार्यं व्यनक्ति—
+कर्मण इति ।  
+सुष्ठु कृतस्य निष्कामबुद्ध्या ऽनुष्ठितस्य कर्मणः सात्त्विकं चित्त-नैर्मल्यं फलम् इति विशुद्ध-चित्ता आहुः ।  
+रजसो राजसस्य कर्मणः प्रकृतत्वात् तत्-फलं दुःखम् आहुः ।  
+तमसस्तामसस्य कर्मणः अज्ञानं मूढत्वं फलम् आहुः ।  
+सत्त्वादि-कार्यं व्यनक्ति—
+</details>
 </details>
 </details>
 
@@ -451,3 +788,19 @@ The fruit of meritorious action is said to be good, untainted; while the fruit o
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P76]] SLOKAM 16  
+कर्मणः सुकृतस्याहुः सात्त्विकं निर्मलं फलम्।  
+रजसस्तु फलं दुःखमज्ञानं तमसः फलम्॥  
+karmaNa: sukrtasya Ahu: sAttvikam nirmalam phalam ।  
+rajasa: tu phalam duhkham aj~nAnam tamasa: phalam ॥  
+Meaning:  
+
+The result of good actions is pure sattva, grief is the result of rajas and ignorance is the fruit of tamas.
+
+Comments: This and the two slokAs following this are a sort of summary of what has been said earlier. sukrta: refers to good and selfless actions which comes out of good thoughts. If the actions are to be good the thoughts have to be good. By thinking on the Lord and doing good to others, following the path laid out by the scriptures and cultivation the virtues of ahimsa, satyam etc. results in sattva and the mind becomes pure with evil impulses removed.
+
+For an ordinary individual who is engaged in desire motivated activities, the rajasik temperament produces only grief as the desires only grow by being fed, a fire. So he never acquires the mental peace which is the result of sattva. tamas on the other hand produces ignorance.
+</details>

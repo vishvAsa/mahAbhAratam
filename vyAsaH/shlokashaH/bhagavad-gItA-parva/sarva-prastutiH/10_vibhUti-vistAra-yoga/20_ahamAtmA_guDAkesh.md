@@ -16,9 +16,11 @@ title = "20 अहमात्मा गुडाकेश"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अहमात्मा गुडाकेश सर्वभूताशयस्थितः।  
 अहमादिश्च मध्यं च भूतानामन्त एव च॥10.20॥
+</details>
 </details>
 
 </div>
@@ -26,33 +28,797 @@ title = "20 अहमात्मा गुडाकेश"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.20॥ सर्वेषां भूतानाम् मम शरीरभूतानाम् आशये हृदये **अहम्** आत्मतया अव**स्थितः। आत्मा** हि नाम शरीरस्य सर्वात्मना आधारो नियन्ता शेषी च। तथा वक्ष्यते -- सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च (गीता 15।15)ईश्वरः सर्वभूतानां हृद्देशोऽर्जुन तिष्ठति। भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया॥ (गीता 18।61) इति। श्रूयते च -- यः सर्वेषु भूतेषु तिष्ठन्सर्वेभ्यो भूतेभ्योऽन्तरो यं सर्वाणि भूतानि न विदुः। यस्य सर्वाणि भूतानि शरीरं यः सर्वाणि भूतायन्तरो यमयति। एष त आत्मान्तर्याम्यमृतः (बृ॰ उ॰ 3।7।15) इतिय आत्मनि तिष्ठन् आत्मनोऽन्तरो यमात्मा न वेद यस्य आत्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः (श॰ प॰ 14।5।30) इति च। एवं सर्व**भूतानाम्** आत्मतया अवस्थितः **अहं** तेषाम् **आदिर् मध्यं च अन्तश् च;** तेषाम् उत्पत्तिस्थितिप्रलयहेतुर् इत्यर्थः। एवं भगवतः स्वविभूतिभूतेषु सर्वेष्व् आत्मतया अवस्थानं तत्तच्छब्दसामानाधिकरण्यनिर्देशहेतुं प्रतिपाद्य विभूतिविशेषां सामानाधिकरण्येन व्यपदिशति भगवत्य् आत्मतया अवस्थिते हि सर्वे शब्दास् तस्मिन् एव पर्यवस्यन्ति। यथा देवो मनुष्यः पक्षी वृक्ष इत्यादयः शब्दाः शरीराणि प्रतिपादयन्तस् तत्तदात्मनि पर्यवस्यन्ति।  
-        
-भगवतस् तत्तदात्मतया अवस्थानम् एव तत्तच्छब्दसामानाधिकरण्यनिबन्धनम्; इति विभूत्युपसंहारे वक्ष्यति -- न तदस्ति विना यत्स्यान्मया भूतं चराचरम्। (गीता 10।39) इति सर्वेषां स्वेन अविनाभाववचनात्। अविनाभावश्चनियाम्यतया इतिमत्तः सर्वं प्रवर्तते (गीता 10।8) इत्य् उपक्रमोदितम्।
+॥10.20॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+"विस्तरेणात्मनो योगं विभूतिं च" \[10।18\] इति पृष्टम् अर्थ-द्वयं विस्तरेण वक्तुं  
+तस्योत्तर-द्वयम् **अहम् आत्मा** इति श्लोकेन सङ्गृह्योच्यत इत्य् अभिप्रायेणाह -- **तत्रे**ति।  
+एतेन प्राग्-उक्तेषु वक्ष्यमाणेषु च सामानाधिकरण्य-निर्देशेषु यथा-सम्भवं निमित्त-द्वयम् उक्तं भवति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+सर्वेषां भूतानां मम शरीर-भूतानाम् आशये हृदये **अहम्** आत्मतयाव**स्थितः।**
 
-॥10.20॥ विस्तरेणात्मनो योगं विभूतिं च \[10।18\] इति पृष्टमर्थद्वयं विस्तरेण वक्तुं तस्योत्तरद्वयम्अहमात्मा इति श्लोकेन सङ्गृह्योच्यत इत्यभिप्रायेणाह -- तत्रेति। एतेन प्रागुक्तेषु वक्ष्यमाणेषु च सामानाधिकरण्यनिर्देशेषु यथासम्भवं निमित्तद्वयमुक्तं भवति। आत्मतयाऽवस्थित इति फलितान्वयप्रदर्शनम्। अनेकार्थोऽप्यात्मशब्दः शरीरप्रतिसम्बन्धिनि प्रसिद्धिप्राचुर्यात्प्रतिसम्बन्धिरूपं शरीरमपेक्षते ततश्च वृत्त्यन्तर्गतोऽपि भूतशब्दो बुद्ध्या निष्कृष्यान्वेतव्य इत्यभिप्रायेणसर्वेषां भूतानां मम शरीरभूतानामित्युक्तम्। ईश्वरस्य जीवशरीराणि भूतानि जीवांश्च प्रति कथमात्मत्वम् इत्यत्रात्मलक्षणं दर्शयति
--- आत्मा हीति। त्रयमप्येकं लक्षणमित्येके। तत्र श्रुत्याद्यनुसारेण
-जन्मादित्रयस्य ब्रह्मलक्षणत्व इव शङ्कितमात्रव्यवच्छेदार्थतया त्रयाणां साफल्यं भाव्यम्। लक्षणत्रयमिति चान्ये। तत्र त्वेवंविवेकः -- यस्य चैतन्यविशिष्टस्य यद्द्रव्यं सर्वात्मना स्वार्थे नियन्तुं धारयितुं च शक्यम् इत्यादि शरीरलक्षणवाक्यमपि भाव्यम्। शरीरलक्षणान्तराणि च तत्र तत्र विस्तरेण प्रतिक्षिप्तानि। चैतन्यविशिष्टं प्रत्यपृथक्सिद्धविशेषणभूतद्रव्यं शरीरमिति भाष्याभिप्रेतोमऽस्माकं निष्कर्षः। अत्र सर्वभूतशब्देन शरीरमात्रनिर्देशशङ्काव्युदासाय आशयशब्दस्य च हृदयविषयत्वव्यञ्जनायाधारत्वनियन्तृत्वादेरात्मलक्षणत्वसिद्ध्यर्थं चाहतथेति। सर्वस्य चाहम् \[15।15\] इत्यस्यानन्तरन्द्वाविमौ पुरुषौ \[15।16\] इत्युपक्रम्यक्षरः सर्वाणि भूतानि \[15।16\] इति वचनात्सर्वभूतशब्दोऽचिद्विशिष्टक्षेत्रज्ञपर इति निश्चीयते तद्वदत्रापि। तथा तस्मिन्नेव प्रकरणेउत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः \[15।17\] इत्युक्त्वायो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः \[15।17\] इत्युक्तम्। अत्रबिभर्तीश्वरः इत्याभ्याम् आधारत्वनियन्तृत्वे स्पष्टे ईश्वरशब्दरूढ्या च स्वामित्वसिद्धिः न खलु गरुडादिषु भुजङ्गादीन्नियच्छत्सु तदीश्वरशब्दः। ईश्वरशब्दस्याहंशब्दस्य चात्रैकविषयत्वं श्लोकद्वयोपादानेन दर्शितम्। अत्र हि सर्वभूतशब्दो जीवपर एवःभ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया \[18।61\] इत्यभिधानात्। भ्रामयन् इत्यनेन नियन्तृत्वादिसिद्धिः। हृद्देशस्थित्या चमयि सर्वमिदं प्रोतम् \[7।7\] इत्याद्युक्तधारकत्वादि सूचितमेव। एवं चिदचिदात्मकसमस्तवस्तुशरीरत्वं सर्वभूतशब्दान्वयेनैव वदन्तीं श्रुतिं दर्शयति -- यः सर्वेषु भूतेष्विति। चिदंशं प्रति शरीरित्वं प्रपञ्चयद्वाक्यमुपादत्तेय आत्मनीति। आत्मत्वेनावस्थानस्योपादानत्वनिमित्तत्वोपयोगात्पूर्वार्धेन सङ्गमयन्नुत्तरार्धं व्याख्याति -- एवमिति। एवमात्मतयाऽवस्थितोऽहमित्यनेन निर्विकारस्य स्वस्यैवोपादानत्वस्थापनम्। देशतः कालतो वा आदिमध्यान्तत्वमात्रमनुचितमिति तदुपचरितमाह -- तेषामुत्पत्तीति। ,
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.20 I am the Self dwelling in the heart of all beings who constitute My body. What is called 'Self' is in every way the supporter, controller and the principal of a body. It is further declared: 'And I am seated in the hearts of all; from Me are memory, knowledge and their removal'
+I am the Self dwelling in the heart of all beings who constitute My body.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**आत्मतयावस्थित** इति फलितान्वय-प्रदर्शनम्।  
+अनेकार्थो ऽप्य् आत्म-शब्दः शरीर-प्रतिसम्बन्धिनि प्रसिद्धि-प्राचुर्यात् प्रतिसम्बन्धि-रूपं शरीरम् अपेक्षते;  
+ततश् च वृत्त्य्-अन्तर्गतो ऽपि भूत-शब्दो बुद्ध्या निष्कृष्यान्वेतव्य इत्य् अभिप्रायेण **सर्वेषां भूतानां मम शरीर-भूतानाम्** इत्य् उक्तम्।
+</details>
+</details>
+
+**आत्मा** हि नाम शरीरस्य सर्वात्मना आधारो नियन्ता शेषी च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+What is called 'Self' is in every way the supporter, controller and the principal of a body.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ईश्वरस्य जीव-शरीराणि भूतानि जीवांश् च प्रति कथम् आत्मत्वम् इत्य् अत्रात्म-लक्षणं दर्शयति -- **आत्मा ही**ति।  
+त्रयम् अप्य् एकं लक्षणम् इत्य् एके।  
+तत्र श्रुत्याद्य्-अनुसारेण जन्मादि-त्रयस्य ब्रह्म-लक्षणत्व इव शङ्कित-मात्र-व्यवच्छेदार्थतया त्रयाणां साफल्यं भाव्यम्।  
+लक्षण-त्रयम् इति चान्ये।
+
+तत्र त्व् एवं विवेकः -- यस्य चैतन्य-विशिष्टस्य यद् द्रव्यं सर्वात्मना स्वार्थे नियन्तुं धारयितुं च शक्यम् इत्यादि शरीर-लक्षण-वाक्यम् अपि भाव्यम्।  
+शरीर-लक्षणान्तराणि च तत्र तत्र विस्तरेण प्रतिक्षिप्तानि।  
+चैतन्य-विशिष्टं प्रत्य् अपृथक्-सिद्ध-विशेषण-भूत-द्रव्यं शरीरम् इति भाष्याभिप्रेतो ऽस्माकं निष्कर्षः।
+</details>
+</details>
+
+तथा वक्ष्यते --
+
+> सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च (गीता 15।15)  
+> ईश्वरः सर्वभूतानां हृद्देशोऽर्जुन तिष्ठति।  
+> भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया॥ (गीता 18।61)
+
+इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+It is further declared: 'And I am seated in the hearts of all; from Me are memory, knowledge and their removal'
 (15.15), and 'The Lord dwells, O Arjuna in the heart of every being causing them to spin round and round by His power, as if set on a wheel'
-(18.61). The Srutis also declare: 'He who, dwelling in all beings, is within all beings, whom all beings do not know, whose body all beings are, who controls all beings from within, is your Inner Controller,
-immortal Self (Br. U., 3.7.15); and 'He who, dwelling in the self is within the self, whom the self does not know, whose body the self is, and who controls the self from within, He is your Inner Controller and Immortal Self' (Sata. Br., 14.5.30). Thus, I am the Self of all beings and I am their beginning, the middle and also the end. The meaning is that I am the cause of their origination, sustentation and dissolution. Thus, having explained that the Lord's immanence in all beings, which are His manifestations having Him, as their Self, is the ground for naming them in the manner of Samanadhikaranya or co-ordinate predication with Him (i.e., predication that they are He Himself), Sri Krsna proceeds to present some specific or distinguished manifestations in the same style of co-ordinate predication. As the Lord abides as the Self in all, the final significance of all terms culminates in Him. Terms such as god, man, bird, tree etc., though they signify the respective physical forms of those objects, they culminate through them in the selves in them as their final significance. Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as
+(18.61).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र सर्व-भूत-शब्देन शरीर-मात्र-निर्देश-शङ्का-व्युदासाय,  
+आशय-शब्दस्य च हृदय-विषयत्व-व्यञ्जनायाधारत्व-नियन्तृत्वादेर् आत्म-लक्षणत्व-सिद्ध्यर्थं चाह -- **तथे**ति।
+
+"सर्वस्य चाहम्" \[15।15\] इत्य् अस्यानन्तरं "द्वाव् इमौ पुरुषौ" \[15।16\] इत्य् उपक्रम्य "क्षरः सर्वाणि भूतानि" \[15।16\] इति वचनात्  
+सर्व-भूत-शब्दो ऽचिद्-विशिष्ट-क्षेत्रज्ञ-पर इति निश्चीयते; तद्-वद् अत्रापि।
+
+तथा तस्मिन्न् एव प्रकरणे --
+
+> उत्तमः पुरुषस् त्व् अन्यः परमात्मेत्य् उदाहृतः \[15।17\]
+
+इत्य् उक्त्वा --
+
+> यो लोक-त्रयम् आविश्य बिभर्त्य् अव्यय ईश्वरः \[15।17\]
+
+इत्य् उक्तम्।  
+अत्र **बिभर्तीश्वर** इत्याभ्याम् आधारत्व-नियन्तृत्वे स्पष्टे,  
+ईश्वर-शब्द-रूढ्या च स्वामित्व-सिद्धिः;  
+न खलु गरुडादिषु भुजङ्गादीन् नियच्छत्सु तद्-ईश्वर-शब्दः।  
+ईश्वर-शब्दस्याहं-शब्दस्य चात्रैक-विषयत्वं श्लोक-द्वयोपादानेन दर्शितम्।
+
+अत्र हि सर्व-भूत-शब्दो जीव-पर एव --
+
+> भ्रामयन् सर्व-भूतानि यन्त्रारूढानि मायया \[18।61\]
+
+इत्य् अभिधानात्।  
+**भ्रामयन्न्** इत्य् अनेन नियन्तृत्वादि-सिद्धिः।  
+हृद्-देश-स्थित्या च "मयि सर्वम् इदं प्रोतम्" \[7।7\] इत्याद्य्-उक्त-धारकत्वादि सूचितम् एव।
+</details>
+</details>
+
+श्रूयते च --
+
+> यः सर्वेषु भूतेषु तिष्ठन् सर्वेभ्यो भूतेभ्यो ऽन्तरो यं सर्वाणि भूतानि न विदुः।  
+> यस्य सर्वाणि भूतानि शरीरं यः सर्वाणि भूतान्य् अन्तरो यमयति।  
+> एष त आत्मान्तर्याम्य् अमृतः (बृ॰ उ॰ 3।7।15)
+
+इति,
+
+> य आत्मनि तिष्ठन्न् आत्मनो ऽन्तरो यम् आत्मा न वेद  
+> यस्य आत्मा शरीरं य आत्मानम् अन्तरो यमयति  
+> स त आत्मान्तर्याम्य् अमृतः (श॰ प॰ 14।5।30)
+
+इति च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The Srutis also declare: 'He who, dwelling in all beings, is within all beings, whom all beings do not know, whose body all beings are, who controls all beings from within, is your Inner Controller,
+immortal Self (Br. U., 3.7.15); and 'He who, dwelling in the self is within the self, whom the self does not know, whose body the self is, and who controls the self from within, He is your Inner Controller and Immortal Self' (Sata. Br., 14.5.30).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एवं चिद्-अचिद्-आत्मक-समस्त-वस्तु-शरीरत्वं सर्व-भूत-शब्दान्वयेनैव वदन्तीं श्रुतिं दर्शयति -- **यः सर्वेषु भूतेष्व्** इति।  
+चिद्-अंशं प्रति शरीरित्वं प्रपञ्चयद् वाक्यम् उपादत्ते -- **य आत्मनी**ति।
+</details>
+</details>
+
+एवं सर्व-**भूतानाम्** आत्मतयावस्थितो **ऽहं** तेषाम् **आदिर् मध्यं चान्तश् च;**  
+तेषाम् उत्पत्ति-स्थिति-प्रलय-हेतुर् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, I am the Self of all beings and I am their beginning, the middle and also the end. The meaning is that I am the cause of their origination, sustentation and dissolution.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+आत्मत्वेनावस्थानस्योपादानत्व-निमित्तत्वोपयोगात् पूर्वार्धेन सङ्गमयन्न् उत्तरार्धं व्याख्याति -- **एवम्** इति।  
+**एवम् आत्मतयावस्थितो ऽहम्** इत्य् अनेन निर्विकारस्य स्वस्यैवोपादानत्व-स्थापनम्।  
+देशतः कालतो वा, आदि-मध्यान्तत्व-मात्रम् अनुचितम् इति तद्-उपचरितम् आह -- **तेषाम् उत्पत्ती**ति।
+</details>
+</details>
+
+एवं भगवतः स्व-विभूति-भूतेषु सर्वेष्व् आत्मतयावस्थानं तत्तच्-छब्द-सामानाधिकरण्य-निर्देश-हेतुं प्रतिपाद्य  
+विभूति-विशेषान् सामानाधिकरण्येन व्यपदिशति --  
+भगवत्य् आत्मतयावस्थिते हि सर्वे शब्दास् तस्मिन्न् एव पर्यवस्यन्ति।  
+यथा देवो मनुष्यः पक्षी वृक्ष इत्यादयः शब्दाः शरीराणि प्रतिपादयन्तस् तत्तद्-आत्मनि पर्यवस्यन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, having explained that the Lord's immanence in all beings, which are His manifestations having Him, as their Self, is the ground for naming them in the manner of Samanadhikaranya or co-ordinate predication with Him (i.e., predication that they are He Himself), Sri Krsna proceeds to present some specific or distinguished manifestations in the same style of co-ordinate predication. As the Lord abides as the Self in all, the final significance of all terms culminates in Him. Terms such as god, man, bird, tree etc., though they signify the respective physical forms of those objects, they culminate through them in the selves in them as their final significance.
+</details>
+</details>
+
+भगवतस् तत्तद्-आत्मतयावस्थानम् एव तत्तच्-छब्द-सामानाधिकरण्य-निबन्धनम् इति विभूत्य्-उपसंहारे वक्ष्यति --
+
+> न तदस्ति विना यत्स्यान्मया भूतं चराचरम्। (गीता 10।39)
+
+इति सर्वेषां स्वेनाविनाभाव-वचनात्।  
+अविनाभावश् च नियाम्यतयेति "मत्तः सर्वं प्रवर्तते" (गीता 10।8) इत्य् उपक्रमोदितम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as
 'grammatical co-ordination.' It is a context in which a number of words,
 usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'I am the Soul, Guḍākeṣa!footnote{Lit: the Conqueror of Sleep (guḍāka = sleep).} enthroned in the hearts of all beings. I am the Beginning, the Middle as well as the End of all creatures.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P44]] Sloka 10.20
+
+तत्रतत्रतत्रतत्र सर्वभूतानां  
+सर्वभूतानां  
+सर्वभूतानां प्रवर्तनरूपं  
+प्रवर्तनरूपं  
+प्रवर्तनरूपं नियमनम्  
+नियमनम्  
+नियमनम् आत्मतया  
+आत्मतया  
+आत्मतया अवस्थाय  
+अवस्थाय  
+अवस्थाय इति  
+इति  
+इति इमम्  
+इमम्  
+इमम् अर्थं  
+अर्थं  
+अर्थं योगशब्दनिर्दिष्टं  
+योगशब्दनिर्दिष्टं  
+योगशब्दनिर्दिष्टं सर्वस्य  
+सर्वस्य  
+सर्वस्य स्रष्टृत्वं  
+स्रष्टृत्वं  
+स्रष्टृत्वं पालयितृत्वं  
+पालयितृत्वं  
+संहर्तृत्वं  
+संहर्तृत्वं च इति  
+इति  
+इति सुस्पष्टम्  
+सुस्पष्टम्  
+सुस्पष्टम् आह  
+आह  
+आह -  
+
+The ruler The rulership of Bhagavan of the nature of prompting all beings is by being the inner self of all is ship of Bhagavan of the nature of prompting all beings is by being the inner self of all is indicated by the word
+
+indicated by the word योग  
+योग  
+योग. The fact that this includes creating all beings, protecting them and  
+
+. The fact that this includes creating all beings, protecting them and withdrawing unto HIMSELF is made clear in the next sloka.
+
+Answering Arjuna’s query asking Krishna to instruct him in detail HIS योग and विभूति, Krishna  
+starts summarizing the same with this sloka अहमात्मा. In the सामानाधिकरण्य which is going to be  
+
+told further, both these are included.
+
+अहमात्मा  
+अहमात्मा गुडाकेश  
+गुडाकेश  
+गुडाकेश सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः ।  
+
+Page 44 of 77
+
+[[P45]] अहमादिश्च  
+हमादिश्च  
+मध्यं  
+मध्यं  
+मध्यं च भूतानामन्त  
+भूतानामन्त  
+भूतानामन्त एव  
+एव  
+एव च ।।।।।।।। 20 ॥  
+20 ॥  
+गुडाकेश Hey Arjuna, अहं सर्वभूताशयस्थित: आत्मा I am the Self residing in the heart of all beings.  
+अहमेव भूतानाम् आदिश्च  
+मध्यं च अन्त एव च I am only the cause of creation, sustenance and dissolution  
+
+of all beings.
+
+सर्वेषां  
+र्वेषां  
+र्वेषां भूतानाम्  
+भूतानाम्  
+भूतानाम् मम  
+मम  
+मम शरीरभूतानाम्  
+शरीरभूतानाम्  
+शरीरभूतानाम् आशये  
+आशये  
+आशये - हृदये  
+हृदये  
+हृदये अहम्  
+अहम्  
+अहम् आत्मतया  
+आत्मतया  
+आत्मतया अवस्थितः  
+अवस्थितः  
+अवस्थितः । आत्मा  
+आत्मा  
+आत्मा हि  
+हि  
+हि नाम  
+नाम  
+नाम शरीरस्य  
+शरीरस्य  
+शरीरस्य सर्वात्मना  
+सर्वात्मना  
+आधारो  
+आधारो नियन्ता  
+नियन्ता  
+नियन्ता शेषी  
+शेषी  
+शेषी च । तथा  
+तथा  
+तथा वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते - 'सर्वस्य  
+सर्वस्य  
+सर्वस्य चाहं  
+चाहं  
+चाहं हृदि  
+हृदि  
+हृदि सन्निविष्टो  
+सन्निविष्टो  
+सन्निविष्टो मत्तः  
+मत्तः  
+मत्तः स्मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनं च' (15  
+
+' (15 ' (15-15) ' 15) '
+
+15) 'ईश्वरः  
+ईश्वरः  
+सर्वभूतानां  
+सर्वभूतानां हृद्देशेऽर्जुन  
+हृद्देशेऽर्जुन  
+हृद्देशेऽर्जुन तिष्ठति  
+तिष्ठति  
+तिष्ठति । भ्रा  
+भ्रा  
+भ्रामयन्  
+मयन्  
+मयन् सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि यन्त्रारूढानि  
+यन्त्रारूढानि  
+यन्त्रारूढानि मायया  
+मायया  
+मायया ।।।।।।।।' (18  
+
+' (18 ' (18-61)
+
+61)
+
+61) इति  
+इति  
+इति । श्रूयते  
+श्रूयते  
+श्रूयते च - 'यः  
+यः  
+यः सर्वेषु  
+सर्वेषु  
+सर्वेषु भूतेषु  
+भूतेषु  
+तिष्ठन्  
+तिष्ठन् सर्वेभ्यो  
+सर्वेभ्यो  
+सर्वेभ्यो भूतेभ्योऽन्तरो  
+भूतेभ्योऽन्तरो  
+भूतेभ्योऽन्तरो यंयंयंयं सर्वाणि  
+सर्वाणि  
+सर्वाणि भूतानि  
+भूतानि  
+भूतानि न विदुः।  
+विदुः।  
+विदुः। यस्य  
+यस्य  
+यस्य सर्वाणि  
+सर्वाणि  
+सर्वाणि भूतानि  
+भूतानि  
+भूतानि शरीरं  
+शरीरं  
+शरीरं यः  
+यः  
+यः सर्वाणि  
+सर्वाणि  
+सर्वाणि भूतान्यन्तरो  
+भूतान्यन्तरो  
+भूतान्यन्तरो यमयति  
+यमयति  
+यमयति ।  
+एष  
+एष त आत्मान्तर्याम्यमृतः  
+आत्मान्तर्याम्यमृतः  
+आत्मान्तर्याम्यमृतः' (  
+
+' (' (
+
+' (बृबृबृबृ. उ. 5-7-15)  
+
+15)
+
+15) इति  
+इति  
+इति, ', ', ', 'य आत्म  
+आत्म  
+आत्मनि  
+नि  
+नि तिष्ठन्  
+तिष्ठन्  
+तिष्ठन् आत्मनोऽन्तरो  
+आत्मनोऽन्तरो  
+आत्मनोऽन्तरो यमात्मा  
+यमात्मा  
+यमात्मा न वेद  
+वेद  
+वेद यस्य  
+यस्य  
+यस्य आत्मा  
+आत्मा  
+आत्मा शरीरं  
+शरीरं  
+शरीरं य  
+आत्मानमन्तरो  
+आत्मानमन्तरो यमयति  
+यमयति  
+यमयति स त आत्मान्तर्याम्यमृतः  
+आत्मान्तर्याम्यमृतः  
+आत्मान्तर्याम्यमृतः' (  
+
+' (' (
+
+' (श. प. 14  
+
+14 14-5-30)
+
+30)
+
+30) इति  
+इति  
+इति च । एवं  
+एवं  
+एवं सर्वभूतानाम्  
+सर्वभूतानाम्  
+सर्वभूतानाम् आत्मतया  
+आत्मतया  
+आत्मतया अवस्थितः  
+अवस्थितः  
+अवस्थितः अहं  
+अहं  
+तेषाम्  
+तेषाम् आदिः  
+आदिः  
+आदिः मध्यं  
+मध्यं  
+मध्यं च अन्तः  
+अन्तः  
+अन्तः च, , , , तेषाम्  
+तेषाम्  
+तेषाम् उत्पत्तिस्थितिप्रलयहेतुः  
+उत्पत्तिस्थितिप्रलयहेतुः  
+उत्पत्तिस्थितिप्रलयहेतुः इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+सर्वेषां  
+सर्वेषां भूतानाम्  
+भूतानाम्  
+भूतानाम् मम शरीरभूतानाम्  
+शरीरभूतानाम्  
+शरीरभूतानाम् आशये  
+आशये  
+आशये - हृदये  
+हृदये  
+हृदये अहम्  
+अहम्  
+अहम् आत्मतया  
+आत्मतया  
+आत्मतया अवस्थितः  
+अवस्थितः  
+अवस्थितः - I am residing as the Self of all  
+
+I am residing as the Self of all beings who are my body.
+
+आत्मा  
+आत्मा हि  
+हि  
+हि नाम  
+नाम  
+नाम शरीरस्य  
+शरीरस्य  
+शरीरस्य सर्वात्मना  
+सर्वात्मना  
+सर्वात्मना आधारो  
+आधारो  
+आधारो नियन्ता  
+नियन्ता  
+नियन्ता शेषी  
+शेषी  
+शेषी च – Atma is one who in all ways is the support,  
+
+Atma is one who in all ways is the support, controller and master of the body.
+
+तथा  
+तथा वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते - 'सर्वस्य  
+सर्वस्य  
+सर्वस्य चाहं  
+चाहं  
+चाहं हृदि  
+हृदि  
+हृदि सन्निविष्टो  
+सन्निविष्टो  
+सन्निविष्टो मत्तः  
+मत्तः  
+मत्तः स्मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनं च' (15  
+
+' (15 ' (15-15) ' 15) '
+
+15) 'ईश्वरः  
+ईश्वरः  
+ईश्वरः सर्वभूतानां  
+सर्वभूतानां  
+सर्वभूतानां हृद्देशेऽर्जुन  
+हृद्देशेऽर्जुन  
+हृद्देशेऽर्जुन तिष्ठति  
+तिष्ठति  
+तिष्ठति ।  
+भ्रामयन्  
+भ्रामयन् सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि यन्त्रारूढानि  
+यन्त्रारूढानि  
+यन्त्रारूढानि मायया  
+मायया  
+मायया ।।।।।।।।' (18  
+
+' (18 ' (18-61)
+
+61)
+
+61) इति  
+इति  
+इति – The same is going to be told later as ‘I am  
+
+The same is going to be told later as ‘I am residing in the heart of all and memory residing in the heart of all and memory, knowledge, its removal are all due to ME’, ‘Hey Arjuna, , knowledge, its removal are all due to ME’, ‘Hey Arjuna, residing in the place of heart of all beings, Ishvara, makes them spin around being associated with matter, as if they are dolls mounted on a rotating machine’.
+
+श्रूयते  
+श्रूयते च - 'यः  
+यः  
+यः सर्वेषु  
+सर्वेषु  
+सर्वेषु भूतेषु  
+भूतेषु  
+भूतेषु तिष्ठन्  
+तिष्ठन्  
+तिष्ठन् सर्वेभ्यो  
+सर्वेभ्यो  
+सर्वेभ्यो भूतेभ्योऽन्तरो  
+भूतेभ्योऽन्तरो  
+भूतेभ्योऽन्तरो यंयंयंयं सर्वाणि  
+सर्वाणि  
+सर्वाणि भूतानि  
+भूतानि  
+भूतानि न विदुः।  
+विदुः।  
+विदुः। यस्य  
+यस्य  
+यस्य सर्वाणि  
+सर्वाणि  
+सर्वाणि भूतानि  
+भूतानि  
+भूतानि शरीरं  
+शरीरं  
+शरीरं यः  
+यः  
+सर्वाणि  
+सर्वाणि भूतान्यन्तरो  
+भूतान्यन्तरो  
+भूतान्यन्तरो यमयति  
+यमयति  
+यमयति । एष  
+एष  
+एष त आत्मान्तर्याम्यमृतः  
+आत्मान्तर्याम्यमृतः  
+आत्मान्तर्याम्यमृतः' (  
+
+' (' (
+
+' (बृबृबृबृ. उ. 5-7-15)  
+
+15)
+
+15) इति  
+इति  
+इति, , , , - Shruti also declares ‘One who  
+
+Shruti also declares ‘One who residing in all beings, is different from all beings, whom all be residing in all beings, is different from all beings, whom all beings do not know, for whom all ings do not know, for whom all beings are body, who rules all beings staying inside, HE only is your inner beings are body, who rules all beings staying inside, HE only is your inner-controller, HE is the controller, HE is the Self without blemish’., Page 45 of 77
+
+[[P46]] 'य आत्मनि  
+आत्मनि  
+आत्मनि तिष्ठन्  
+तिष्ठन्  
+तिष्ठन् आत्मनोऽन्तरो  
+आत्मनोऽन्तरो  
+आत्मनोऽन्तरो यमात्मा  
+यमात्मा  
+यमात्मा न वेद  
+वेद  
+वेद यस्य  
+यस्य  
+यस्य आत्मा  
+आत्मा  
+आत्मा शरीरं  
+शरीरं  
+शरीरं य आत्मानमन्तरो  
+आत्मानमन्तरो  
+आत्मानमन्तरो यमयति  
+यमयति  
+यमयति स त आत्मान्तर्याम्य  
+आत्मान्तर्याम्य  
+आत्मान्तर्याम्यमृतः  
+मृतः  
+मृतः' ' ' '  
+(श. प. 14  
+
+14 14-5-30)
+
+30)
+
+30) इति  
+इति  
+इति च – And also, ‘He who Residing in the Self, being different from Self, whom  
+
+And also, ‘He who Residing in the Self, being different from Self, whom the Self does not know, for whom the Self is the body, who rules over the Self being inside, HE is only your inner is only your inner-controller, the Self without any blemi controller, the Self without any blemi controller, the Self without any blemish’ ( sh’ (
+
+sh’ (शतपथ  
+शतपथ  
+शतपथ- 14  
+
+14 14-5-30).
+
+30).
+
+एवं  
+एवं सर्वभूतानाम्  
+सर्वभूतानाम्  
+सर्वभूतानाम् आत्मतया  
+आत्मतया  
+आत्मतया अवस्थितः  
+अवस्थितः  
+अवस्थितः अहं  
+अहं  
+अहं तेषाम्  
+तेषाम्  
+तेषाम् आदिः  
+आदिः  
+आदिः मध्यं  
+मध्यं  
+मध्यं च अन्तः  
+अन्तः  
+अन्तः च, , , , तेषाम्  
+तेषाम्  
+तेषाम् उत्पत्तिस्थितिप्रलयहेतुः  
+उत्पत्तिस्थितिप्रलयहेतुः  
+उत्पत्तिस्थितिप्रलयहेतुः इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः –  
+
+Thus being the Self of all beings I am their beginning, middle and end also. That means I am the cause of their creation, sus the cause of their creation, sustenance and dissolusion.
+
+tenance and dissolusion.
+
+What Arjuna asked – विस्तरेणात्मनो योगं विभूति च जनार्दन – Bhagavan’s Yoga and Vibhuti he wanted  
+
+to know in detail. Now Bhagavan starts to tell about HIS Yoga first and then the Vibhutis. Yoga
+
+is Bhagavan’s महिमा or it is अन्तर्गत असदृश सामर्थ्य of Lord or shakti which is natural. Upanishat  
+says – that is being explained first. Vibhuti is everything that is शेषभूत to HIM – there are those  
+which are मुख्य or prominent and those that are श्रेष्ठ – have excellence. From these two points of  
+
+view Vibhuti will be told from next sloka onwards.
+
+First HIS Yoga which is अद्वितीय असदृश सामर्थ्य is told which is HIS existence as आत्मा in all objects.  
+All the Upanishats tell about this special power, HIS असाधारणशक्ति – by which HE controls  
+everything from within as अन्तर्यामि. This is the message of all Upanishads.  
+ईशावास्योपनिषत् – यत् ते रूपं कल्याणतमं तत् ते पश्यामि योऽसावसौ पुरुष: सोऽहमस्मि – Meaning is - अहं शब्दो  
+अत्र जीवद्वारा तदन्तरात्मपर्यन्त: । अथ अन्तरात्मनो अहंग्रहणेन अनुसन्धानमाह । Asmi ultimately refers to the  
+
+Supreme Self through the Individual Self.
+
+केनोपनिशत् – भूतेषु भूतेषु विचित्य धीरा: - विचित्य – सर्वभूतस्थं परमात्मानं स्वेतरसमस्तवस्तुविलक्षणत्वेन निर्धार्य –  
+
+Sri Rangaramanuja Bhashya.
+
+कठोपनिषत् – तं दुर्धर्षं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम्, एष सर्वेषु भूतेषु गूढोऽत्मा न प्रकाशते  
+मुण्डकोपनिषत् – स एषोऽन्तश्च  
+रते बहुधा जायमान:, पश्यत्स्विहैव निहितं गुहायाम्  
+माण्डूक्योपनिषत् – एष सर्वेश्वर एष सर्वज्ञ एषोऽन्तर्याम्येष योनि: सर्वस्य प्रभवाप्ययौ हि भूतानाम्  
+
+Page 46 of 77
+
+[[P47]] तैत्तिरीय – तत्सृष्ट्वा, तदेवानुप्राविशत्, तदनुप्रविश्य, सच्चत्यच्चाभवत्, निरुक्तं चानिरुक्तं च, निलयनं चानिलयनं च,  
+विज्ञानं चाविज्ञानंच, सत्यं चानृतं च सत्यमभवत्  
+महानारायणोपनिषत् – योऽहमस्मि ब्रह्माहमस्मि, अणोरणीयान् महतो महीयान् आत्मा गुहायां निहितोऽस्य जन्तो:, अतश्च  
+विश्वा ओषधयो रसाश्च  
+येनैष भूतस्तिष्ठत्यन्तरात्मा, य आविवेश भुवनानि विश्वा, पति विश्वस्यात्मेश्वरम्, विश्वमेवेदं पुरुष:,  
+यच्च किञ्चित् जगत्यस्मिन् दृश्यते श्रूयतेऽपि वा, अन्तर्बहिश्च  
+तत्सर्वं व्य  
+ाप्य नारायण: स्थित:  
+श्वेताश्वतरोपनिषत् – सर्वाजीवे सर्वसंस्थे बृहन्ते तस्मिन् हंसो भ्राम्यते ब्रह्म चक्रे, (भ्रामयन् सर्वभूतानि यन्त्रारूढानि  
+मायया), एतत् ज्ञेयं नित्यमेवात्मसंस्थं नात: परं वेदितव्यं  
+हि किञ्चित्, (Brahman is dwelling eternally in the  
+Jivatman as the inner self), भोक्ता भोग्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्ममेतत् – everything is  
+
+summarized here.
+
+छान्दोग्योपनिषत् – Dahara vidya – This body is called ब्रह्मपुर – the city of Brahman. अथ यदिदमस्मिन् ब्र  
+ह्मपुरे दहरं पुण्डरीकं वेश्म, दहर: अस्मिन्नन्तराकाश:, तस्मिन् यदन्त: तदन्वेष्टव्यं  
+तद्वाव विजिज्ञासितव्य  
+म्, किं तदत्र  
+विद्यते यदन्वेष्टव्य  
+म् यद्वाव विजिज्ञासितव्य  
+म्, यावान् वा अयमाकाश: तावानेषोन्तर्हृदय आकाश:, उभे अस्मिन् द्य  
+ावापृथिवी अन्तरेव समाहिते, यच्चास्येहास्ति यच्च नास्ति सर्वं तत् अस्मिन् समाहितम्, एष आत्मा अपहतपाप्मा विजरो  
+विमृत्यु:..  
+Sadvidyaa – स य एषोणिमा, ऐतदात्म्यमिदं सर्वं, तत् सत्यम्, स आत्मा, तत्वमसि श्वेतकेतो  
+भूम विद्या – आत्मैवाधस्तात्, आत्मोपरिष्टात्, आत्मापश्च  
+ात्…आत्मैवेदं सर्वम्,  
+बृहदारण्यकोपनिषत् – ज्योतिर्ब्राह्मण – Yajnavalkya teaches Janaka. This has all the significant  
+teachings found in the Daharavidya of Chandogya. स वा एष महानज आत्मा योऽयं विज्ञानमय: य एष:  
+अन्तर्हृदय आकाश: तस्मिन् शेते सर्वस्य वशी सर्वस्य ईशान: सर्वस्य अधिपति: - Sri Rangaramanuja Bhashya –  
+तदन्तर्यामितया वर्तते इत्यर्थ: ।  
+In the मैत्रेयी ब्राह्मण – ब्रह्म तं परादादोऽन्यत्र आत्मनो ब्रह्म वेद । क्षत्रं तं परादाद्योऽन्यत्र आत्मन: क्षत्रं वेद, लोकास्तं  
+परादु:, देवास्तं परादु:, भूतानि तं परादु:…सर्वं तं परादाद्योऽन्यत्र आत्मन: सर्वं वेद । इदं ब्रह्म, इदं क्षत्रं इमे लोका: इमे  
+देवा: इमानि भूतानि इदं सर्वं यदयमात्मा । - Bhashya – सर्वस्य ब्रह्मात्मकत्वमेव स्वरूपम् । परादात् means oust or  
+reject such a person who thinks anything as अब्रह्मात्मक.  
+
+Page 47 of 77
+
+[[P48]] This Yoga of Brahman is सहज, स्वाभाविक and not acquired through some tapas or something like  
+that. Being present in everything and controlling everything from within is HIS अद्भुत शक्ति –  
+Everything is existing because of HIM – the existence or सत्ता is HIS स्वरूपाधीन. Everything  
+functions being under HIS सङ्कल्पाधीन. HE does सङ्कल्प that let these be नित्य let these be अनित्य,  
+let these be चेनत let these be अचेतन, let these be चर let these be अचर etc. So all these are due to  
+HIS sankalpa. Sri Kurattalwan says in श्रीवैकुण्ठस्तव – इच्छात एव तव् विश्वपदार्थसत्ता – everything  
+exists due to your सङ्कल्प. So one main learning for everyone from this is that our very  
+existence, our functioning are all under his control and bhashyakarar in his first work, वेदार्थसङ्ग्रह  
+in the मङ्गलश्लोक states as अशेषचिदचिद्वस्तु शेषिणे शेषशायिने । This is known from shruti only.  
+Everything is शेषभूत to HIM and HE is पति विश्वस्य Master of everything.  
+It is very difficult to understand this tatva of HIM being अन्तर्यामि and it is acquired through  
+आचार्योपदेश with great श्रद्धे. Then we realize that everything is meant for HIS sake. Our very  
+svarupa is to do अतिशय to शेषि. And HE is available very near to us in our very hearts. HE does  
+not control staying outside – वरुणो याति मध्ये सत्यनृते अवपश्यन् जनानाम् – That is HIS mahime which  
+
+is taught by Bhagavan here.
+
+Now let us look at some explanations from Tatparyachandrika.
+
+अहमात्मा – Though the word आत्मा has several meanings, it is well known as soul as related to  
+body and so in Bhashya आत्मा is associated with भूत and explained as सर्वेषां भूतानां मम  
+शरीरभूतानाम्. To the question how can Ishvara be the Self for the bodies of Jivas and also Jivas,  
+the answer is given with a definition of Atma – आत्मा हि नाम शरीरस्य सर्वात्मना आधार:, नियन्ता, शेषी.  
+
+There are two views with respect to this definition. Some opine that all three aspects namely
+
+आधारत्व, नियन्तृत्व and शेषित्व together define the Self. Some opine that each one of them is  
+sufficient. But Swamy Deshika opines that just like in जन्माद्यस्  
+य यत:, the विषयवाक्य यतो वा इमानि  
+भूतानि जायन्ते, येन जातानि जीवन्ति, यत् प्रयन्ति, अभिसंविशन्ति, तत् ब्रह्म is discussed and the doubt raised  
+
+– since Brahma is told only once, does it apply to all janma, sthiti, laya etc or there is a different
+
+person for each of these? It is decided that all put together is the लक्षण of Brahman. In the same  
+way it is to be taken in this aspect also. It is exactly as per what is told in Sribhashya – यस्य  
+चेतनस्य यत् द्रव्यं  
+सर्वात्मना स्वार्थे नियन्तुं धारयितुं च शक्यं तत् शेषतैकरसं च तत् तस्य शरीरम्. In this all are  
+
+Page 48 of 77
+
+[[P49]] included. Swamy Deshika gives an alternate definition giving the same meaning – चैतन्यविशिष्टं  
+प्रति अपृथक्सिद्ध विशेषणभूतद्रव्यं  
+शरीरम्.  
+सर्वभूताशयस्थित: - The sense of the word सर्वभूत is not limited to mere body but it is  
+अचिद्विशिष्टक्षेत्रज्ञपर. The word आशय means हृदय or heart. सर्वस्य चाहं हृदि सन्निविष्ट: (15-15) and  
+following it क्षर: सर्वाणि भूतानि (15-16), it is decided that सर्वभूत means the embodied soul. The next  
+sloka in 15th chapter, यो लोकत्रयमाविश्य बिभर्ति अव्य  
+य ईश्वर: (15-17) established clearly the आधारत्व  
+and नियन्तृत्व. And by the word ईश्वर: स्वामित्व is also established.  
+The word अहम् in सर्वस्य चाहम् and the word ईश्वर in ईश्वर: सर्वभूतानाम् apply to the same person. The  
+word सर्वभूतानि in भ्रामयन् सर्वभूतानि applies to जीव. These are all decided without any contradiction  
+
+to the fundamental realities.
+
+य: सर्वेषु भूतेषु तिष्ठन् – Here सर्वभूत indicates that the entire world consisting of चित् and अचित् is body  
+
+to Paramatman.
+
+The shruti vakya, य आत्मनि तिष्ठन् shows that Paramatman is शरीरि to even चेतन whether he is  
+associated with अचित् or not, in both states. चेतन is अपृथक्सिद्धविशेषण to paramatman and is HIS  
+शरीर.  
+एवम् सर्वभूतानाम् आत्मतया अवस्थितोऽहम् – This connects the first half of the sloka and second half.  
+By this it gets established that HE who is निर्विकारि is only the उपादानकारण also. The modifications  
+from the subtle state to gross state occurs only in the body which is चेतनाचेतन. In the चेतन वस्तु  
+there is modification in स्वभाव – धर्मभूतज्ञान which undergoes contraction and expansion due to  
+karma. In अचेतन there is स्वरूपविकार – modifications in essential nature. But Paramatman  
+remains unchanged always सत्यं च अनृतं च सत्यमभवत् – shruti says. So HE is the material cause  
+also for creation. That is told as सुकृत in Taittiriya – यद्वै तत् सुकृतम् – स्वस्य कार्यस्य स्वयमेव कारणम् इति  
+सुकृतम्. तदात्मानं स्वयमकुरुत – Brahmasutra says आत्मकृते:. So all these are to be understood here.  
+आदिश्च  
+मध्यं च अन्त एव च – This is not about just देशत: or कालत: and so explained as तेषां उत्पत्ति  
+स्थिति लय कारणम्.  
+
+Page 49 of 77
 </details>
 </details>
 
@@ -61,6 +827,17 @@ usually having varying denotations, are used to signify an identical object. Thi
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/20_ahamAtmA_guDAkesh.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.20॥ --,**अहम् आत्मा** प्रत्यगात्मा **गुडाकेश;** गुडाका निद्रा तस्याः ईशः गुडाकेशः; जित-निद्रः इत्यर्थः घन-केश इति वा।  
+सर्व-भूताशय-स्थितः सर्वेषां भूतानाम् आशये अन्तर्-हृदि स्थितः  
+अहम् आत्मा प्रत्यगात्मा नित्यं ध्येयः।  
+तदशक्तेन च उत्तरेषु भावेषु चिन्त्यः  
+अहम् यस्मात् **अहम् एव आदिः भूतानां** कारणं तथा **मध्यं च** स्थितिः **अन्तः** प्रलयश्**च**॥  
+एवं च ध्येयो ऽहम् --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.20॥ --,**अहम् आत्मा** प्रत्यगात्मा **गुडाकेश;** गुडाका निद्रा तस्याः ईशः गुडाकेशः; जितनिद्रः इत्यर्थः घनकेश इति वा। सर्वभूताशयस्थितः सर्वेषां भूतानाम् आशये अन्तर्हृदि स्थितः अहम् आत्मा प्रत्यगात्मा नित्यं ध्येयः। तदशक्तेन च उत्तरेषु भावेषु चिन्त्यः अहम् यस्मात् **अहम् एव आदिः भूतानां** कारणं तथा **मध्यं च** स्थितिः **अन्तः** प्रलयश्**च**॥ एवं च ध्येयोऽहम् --,
@@ -97,61 +874,106 @@ to be meditated upon thus also:'
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.20॥ विभूतिप्रदर्शने प्रस्तुते सत्यादावेव पारमार्थिकं पारमेश्वरं
-रूपं दर्शयितुं श्रोतुरर्जुनस्य मनःसमाधानार्थं यतते -- **तत्रेति।**
-सोपाधिकमपि काल्पनिकं परस्य रूपं पश्चाद्वक्ष्यमाणं श्रोतुं चित्तसमाधानं
-कर्तव्यमेवेत्याह -- **तावदिति।** आशेरतेऽस्मिन्विद्याकर्मपूर्वप्रज्ञा
-इत्याशयो हृदयं सर्वेषां भूतानां हृदयेऽन्तःस्थितो,यः प्रत्यगात्मा
-सोऽहमेवेति वाक्यार्थमाह -- **सर्वेषामिति।** यस्तु मन्दो मध्यमो वा
-परमात्मानमात्मत्वेन ध्यातुं नालं तं प्रत्याह -- **तदशक्तेनेति।**
-वक्ष्यमाणादित्यादिषु परस्य न ध्येयत्वमन्यदेव कारणं किंचित्तत्र तत्र
-ध्येयमित्याशङ्क्याह -- **यस्मादिति।** सर्वकारणत्वेन सर्वज्ञत्वेन
+रूपं दर्शयितुं श्रोतुरर्जुनस्य मनः-समाधानार्थं यतते -- **तत्रेति।**
+सोपाधिकम् अपि काल्पनिकं परस्य रूपं पश्चाद् वक्ष्यमाणं श्रोतुं चित्त-समाधानं
+कर्तव्यमेवेत्याह -- **तावद् इति।** आशेरते ऽस्मिन्विद्या-कर्मपूर्व-प्रज्ञा
+इत्य्-आशयो हृदयं सर्वेषां भूतानां हृदये ऽन्तः-स्थितो,यः प्रत्यगात्मा
+सो ऽहमेवेति वाक्यार्थम् आह -- **सर्वेषाम् इति।** यस् तु मन्दो मध्यमो वा
+परमात्मानमात्मत्वेन ध्यातुं नालं तं प्रत्याह -- **तद-शक्तेनेति।**
+वक्ष्यमाणादित्यादिषु परस्य न ध्येयत्वम् अन्यद् एव कारणं किंचित्तत्र तत्र
+ध्येयम् इत्य् आशङ्क्याह -- **यस्माद् इति।** सर्व-कारणत्वेन सर्वज्ञत्वेन
 सर्वेश्वरत्वेन च परस्य ध्येयत्वमत्रेप्सितं नान्यस्य
-कस्यचित्कारणस्यादित्यादिषु ध्येयतेत्यर्थः।
+कस्यचित् कारणस्यादित्यादिषु ध्येयतेत्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.20॥ संक्षेपेण योगमाह -- **अहमिति।** हे गुडाकेश हे जितनिद्र घनकेशेति
-वा। अहं वासुदेव आत्मा अततीत्यात्मा व्यापकः। अतएव सर्वेषां भूतानामाशयः
-एकीभावस्थानं जलानामिव कासारो जलाशयस्तद्वदहं सर्वभूताशयः। स्थितः
-अचलः। खर्परे शरि वा विसर्गलोपो वक्तव्यः इति वार्तिकेन पक्षे विसर्गलोपः।
-भाष्ये तु सर्वेषां भूतानामाशयेऽन्तर्हृदि स्थित इति व्याख्यातम्।
-सर्वभूताशयत्वादेवाहं आदिर्जन्मकारणम्। मध्यं स्थितिकारणम्। भूतानामन्तः
-लयस्थानम्। सर्वमिदं ब्रह्माण्डं मय्येवास्तीति भावः।
+॥10.20॥ संक्षेपेण योगम् आह -- **अहम् इति।** हे गुडाकेश हे जितनिद्र घनकेशेति
+वा।  
+अहं वासुदेव आत्मा अततीत्यात्मा व्यापकः।  
+अतएव सर्वेषां भूतानाम् आशयः
+एकीभावस्थानं जलानाम् इव कासारो जलाशयस्तद्वद् अहं सर्व-भूताशयः।  
+स्थितः
+अचलः।  
+खर्परे शरि वा विसर्गलोपो वक्तव्यः  
+इति वार्तिकेन पक्षे विसर्गलोपः।
+भाष्ये तु सर्वेषां भूतानाम् आशये ऽन्तर्हृदि स्थित इति व्याख्यातम्।
+सर्व-भूताशयत्वाद् एवाहं आदिर् जन्म-कारणम्।  
+मध्यं स्थिति-कारणम्।  
+भूतानाम् अन्तः
+लय-स्थानम्।  
+सर्वम् इदं ब्रह्माण्डं मय्येवास्तीति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥10.20॥ योगं विभूतिं च कथयेति त्वया पृष्टं तत्र प्रथमं तावन्मदीयं योगं
-श्रुणु। अहं वासुदेव आत्मा प्रत्यगात्मा सर्वेषां भूतानामाशयेऽन्तःकरणे
-स्थितः। एतज्जिताज्ञाननिद्रैरेव ज्ञातव्यमिति द्योतयन् संबोधयति -- हे
-गुडाकेशेति। एतदशक्तस्याह। अहमादिः कारणं भूतानां मध्यः स्थितिरन्तः
-प्रलयश्च। तथाच सर्वभूतान्तरात्मत्वेन
-ध्यातुमशक्तेनोत्पत्त्यादिकर्तृत्वेनाहं ध्येय इत्याशयः।
+श्रुणु।  
+अहं वासुदेव आत्मा प्रत्यगात्मा सर्वेषां भूतानाम् आशये ऽन्तःकरणे
+स्थितः।  
+एतज्-जिताज्ञान-निद्रैरेव ज्ञातव्यम् इति द्योतयन् संबोधयति -- हे
+गुडाकेशेति।  
+एतदशक्तस्याह।  
+अहमादिः कारणं भूतानां मध्यः स्थितिर् अन्तः
+प्रलयश् च।  
+तथाच सर्व-भूतान्तरात्मत्वेन
+ध्यातुम् अशक्तेनोत्पत्त्यादि-कर्तृत्वेनाहं ध्येय इत्य् आशयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.20॥ तत्र प्रथमं तावन्मुख्यं चिन्तनीयं शृणु -- सर्वभूतानामाशये
-हृद्देशेऽन्तर्यामिरूपेण प्रत्यगात्मरूपेण च स्थित आत्मा
-चैतन्यानन्दघनस्त्वयाहं वासुदेव एवेति ध्येयः। हे गुडाकेश जितनिद्रेति
-ध्यानसामर्थ्यं सूचयति। एवं ध्यानासामर्थ्ये तु वक्ष्यमाणानि ध्यानानि
-कार्याणि। तत्राप्यादौ ध्येयमाह -- अहमेवादिश्चोत्पत्तिः भूतानां प्राणिनां
-चेतनत्वेन लोके व्यवह्रियमाणानां; मध्यं च स्थितिः; अन्तश्च नाशः।
-सर्वचेतनवर्गाणामुत्पत्तिस्थितिनाशरूपेण तत्कारणरूपेण चाहमेव ध्येय
-इत्यर्थः।
+॥10.20॥ तत्र प्रथमं तावन्मुख्यं चिन्तनीयं शृणु -- सर्व-भूतानाम् आशये
+हृद्-देशे ऽन्तर्यामि-रूपेण प्रत्यगात्म-रूपेण च स्थित आत्मा
+चैतन्यानन्दघनस्त्वयाहं वासुदेव एवेति ध्येयः।  
+हे गुडाकेश जित-निद्रेति
+ध्यान-सामर्थ्यं सूचयति।  
+एवं ध्यानासामर्थ्ये तु वक्ष्यमाणानि ध्यानानि
+कार्याणि।  
+तत्राप्यादौ ध्येयम् आह -- अहम् एवादिश् चोत्पत्तिः भूतानां प्राणिनां
+चेतनत्वेन लोके व्यवह्रियमाणानां; मध्यं च स्थितिः; अन्तश् च नाशः।
+सर्व-चेतन-वर्गाणाम् उत्पत्ति-स्थिति-नाश-रूपेण  
+तत्-कारण-रूपेण चाहमेव ध्येय
+इत्य् अर्थः।
 </details>
-
 
 <details><summary>रामरायः - २०</summary>
 
-अहमिति। केषु केषु भावेषु कथं वा तव चिन्तनम्? इत्यर्जुनस्य यः प्रश्नः, तत्रोत्तरं तावद् वक्तीत्याह— तत्रेति। हे गुडाकेश! सर्वभूताशयस्थित आत्मा अहमेव। भूतानामादिः, मध्यम् , अन्तश्चाहमेव। ‘निद्रालस्ये गुडाके स्यादि’त्यभिधानादाह— गुडाका निद्रेति। जितनिद्र इति। परिभूततमोगुण इत्यर्थः। अत एव जितालस्योऽपि गुडाकेश इत्युच्यते। निद्रालस्ययोस्तमोगुणकार्यत्वात्। अर्थान्तरमाह— घनेति। वनवासादिषु तपश्चर्यया जटीभूतत्वेन गुडवद् घनाः केशा यस्य स गुडाकेशः। गुडकेश इति भवितव्ये पृषोदरादित्वादाकारः। हृदि \[गुहा\]पदार्थे प्रत्यग्रूपेणेश्वरो नित्यं ध्येय इत्ययं प्रथमः पक्षः। अत एव लीलाशुकः `–` ‘उपासतामात्मविदः पुराणाः परं पुमांसं निहितं गुहायाम्। वयं यशोदाशिशुबाललीलाकथासुधासिन्धुषु लीलयामः॥’ इत्यवोचत्। तदशक्तेनेति। तस्मिन् प्रत्यगात्मध्याने अशक्तेन असमर्थेन तूत्तरेषु वक्ष्यमाणेष्वादित्यादिष्वित्यर्थः। ननु कुतस्त्वमेव चिन्त्यः? इत्यत आह— अहमिति। मत्त एव भूतानि जायन्ते, मय्येव लीयन्ते, भूतानामन्तश्चाहमेव स्थित इत्यहमेव ध्येयः। ‘कश्चिद् ध्येयः कारणं तु ध्येयः’ इति श्रुतेः। मम कारणत्वात् , मद्भिन्नस्य सर्वस्य मदात्मकत्वाच्चेति भावः।  
+अहम् इति।  
+केषु केषु भावेषु कथं वा तव चिन्तनम्? इत्य् अर्जुनस्य यः प्रश्नः,  
+तत्रोत्तरं तावद् वक्तीत्याह— तत्रेति।  
+हे गुडाकेश! सर्व-भूताशय-स्थित आत्मा अहम् एव।  
+भूतानाम् आदिः, मध्यम् , अन्तश्चाहम् एव।  
+‘निद्रालस्ये गुडाके स्यादि’त्यभिधानादाह— गुडाका निद्रेति।  
+जितनिद्र इति।  
+परिभूततमो-गुण इत्य् अर्थः।  
+अत एव जितालस्यो ऽपि गुडाकेश इत्युच्यते।  
+निद्रालस्ययोस्तमो-गुण-कार्यत्वात्।  
+अर्थान्तरमाह— घनेति।  
+वन-वासादिषु तपश्चर्यया जटी-भूतत्वेन गुडवद् घनाः केशा यस्य स गुडाकेशः।  
+गुड-केश इति भवितव्ये पृषोदरादित्वाद् आकारः।  
+हृदि \[गुहा\]पदार्थे प्रत्यग्रूपेणेश्वरो नित्यं ध्येय इत्य् अयं प्रथमः पक्षः।  
+अत एव लीलाशुकः `–` ‘उपासताम् आत्म-विदः पुराणाः परं पुमांसं निहितं गुहायाम्।  
+वयं यशोदाशिशुबाल-लीला-कथासुधासिन्धुषु लीलयामः॥’ इत्य् अवोचत्।  
+तद-शक्तेनेति।  
+तस्मिन् प्रत्यगात्म-ध्याने अशक्तेन असमर्थेन तूत्तरेषु वक्ष्यमाणेष्वादित्यादिष्वित्यर्थः।  
+ननु कुतस्त्वम् एव चिन्त्यः? इत्यत आह— अहम् इति।  
+मत्त एव भूतानि जायन्ते, मय्येव लीयन्ते, भूतानाम् अन्तश्चाहम् एव स्थित इत्य् अहम् एव ध्येयः।  
+‘कश्चिद् ध्येयः कारणं तु ध्येयः’ इति श्रुतेः।  
+मम कारणत्वात् , मद्-भिन्नस्य सर्वस्य मद्-आत्मकत्वाच् चेति भावः।  
 
-रामानुजस्तु— ‘अहमात्मतया सर्वभूताशयस्थितः’ इति वदन् ‘प्रत्यगात्मनोऽप्यन्तःस्थितोऽयं परमात्मा’ इति बभाषे। ‘यः सर्वेषु भूतेषु तिष्ठन्’ ‘य आत्मनि तिष्ठन्’ इत्यन्तर्यामिब्राह्मणमत्र प्रमाणत्वेनोपन्यस्तवांश्च। तदेतद् मन्दम् ; प्रत्यगात्मनोऽन्यस्य परमात्मनो हृद्देशेऽनुपलम्भात्। मनआदिसर्वप्रपञ्चाभावसाक्षित्वेन स्वस्य प्रत्यगात्मन एव स्फुरणात् समाधौ। निरन्तरप्रज्ञानघने आत्मन्यन्यस्य वस्तुमनवकाशाच्च। [^१_५०६]ब्राह्मणे तु भूतशब्दः प्राणिपरः, आत्मशब्दस्तु बुद्धिपरः[^२_५०६] इति न तस्योक्तार्थे प्रामाण्यम्॥२०॥
+रामानुजस्तु— ‘अहम् आत्मतया सर्व-भूताशय-स्थितः’  
+इति वदन् ‘प्रत्यगात्मनोऽप्यन्तः-स्थितो ऽयं परमात्मा’ इति बभाषे।  
+‘यः सर्वेषु भूतेषु तिष्ठन्’ ‘य आत्मनि तिष्ठन्’ इत्यन्तर्यामि-ब्राह्मणम् अत्र प्रमाणत्वेनोपन्य-स्तवांश्च।  
+तद् एतद् मन्दम् ; प्रत्यगात्मनो ऽन्यस्य परमात्मनो हृद्-देशे ऽनुपलम्भात्।  
+मनआदि-सर्व-प्रपञ्चाभाव-साक्षित्वेन स्वस्य प्रत्यगात्मन एव स्फुरणात् समाधौ।  
+निरन्तर-प्रज्ञान-घने आत्मन्यन्यस्य वस्तुम् अनवकाशाच् च।  
+[^१_५०६]ब्राह्मणे तु भूत-शब्दः प्राणि-परः,  
+आत्म-शब्दस् तु बुद्धि-परः[^२_५०६] इति न तस्योक्तार्थे प्रामाण्यम्॥२०॥
 
-[^१_५०६]: अन्तर्यामिब्राह्मणे। 
+[^१_५०६]: अन्तर्यामि-ब्राह्मणे। 
 
-[^२_५०६]: ‘शारीरश्चोभयेऽपि हि भेदेनैनमधीयते’ ( ब्र.सू. १-२-२०) इति सूत्रभाष्ये तु ‘य आत्मनि तिष्ठन्’ इति आत्मपदस्य जीवपरत्वं व्याख्यातम्। तच्च बुद्ध्युपाधिकत्वाज्जीवस्येति संगमनीयम्। 
+[^२_५०६]: ‘शारीरश् चोभये ऽपि हि भेदेनैनम् अधीयते’ ( ब्र.सू. १-२-२०) इति सूत्र-भाष्ये तु ‘य आत्मनि तिष्ठन्’ इति आत्म-पदस्य जीव-परत्वं व्याख्यातम्।  
+तच् च बुद्ध्य्-उपाधिकत्वाज्जीवस्येति संगमनीयम्। 
 
 [[५०६]]
 </details>
@@ -163,14 +985,32 @@ I am the Self, O Guḍâkêśa, seated in the heart of all beings; I am the begi
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-अहमिति । गुडाका निद्रा तस्याः ईशः गुडाकेशः स्ववश चोओक् इत्यर्थः । हे गुडाकेश, सर्वभूताशयस्थितः सर्वेषां ब्रह्मादिस्तम्बान्तानां प्राणिनामा नये आसमन्तात्सर्वतः शेते शयान इव नैश्चल्येनात्मा तिष्ठति यत्र स आशयो बुद्धिगुहा तत्र स्वरूपत्वेन सर्वप्रकाशत्वेन साक्षित्वेन च तिष्ठतीति सर्वभूताशयस्थितः । सर्वभूताधिवासः कूटस्थासङ्गचिद्रूप आत्मा प्रत्यगात्माहं ब्रह्मविदां यतीनामुपास्य इत्यर्थः । ‘अन्तःशरीरे ज्योतिर्मयो हि शुभ्रो यं पश्यन्ति यतयः क्षीणदोषाः’ इत्यादिश्रुतेः एवं मुख्याधिकारिणामुपास्यं निरूप्य मध्यमाधिकारिणामुपास्यमाहअहमिति । भूतानामाकाशादीनामादिरुपादानमव्यक्तं तद्रूपश्च भूतानां मध्यं स्थितिव्यक्तस्वरूपश्च भूतानामन्त एव चान्तः प्रलयस्तद्रूपश्चाहमुपास्यः । प्रपञ्चकारणरूपेण च प्रपञ्चरूपेण च प्रपञ्चप्रलयरूपेणापि च स्थितोऽहं सगुणः परमात्मा मध्यमानामुपास्य इत्यर्थः ।  
-एवमुत्तममध्यमानामुपास्यभेदं निरूप्याऽधुनाधमानामुपासनार्थमात्मीयानेव विभूतिविशेषान्निरूपयति—
+अहम् इति ।  
+गुडाका निद्रा तस्याः ईशः गुडाकेशः स्ववश चोओक् इत्य्-अर्थः ।  
+हे गुडाकेश, सर्व-भूताशय-स्थितः सर्वेषां ब्रह्मादि-स्तम्बान्तानां प्राणिनामा नये आसमन्तात् सर्वतः शेते शयान इव नैश्चल्येनात्मा तिष्ठति यत्र स आशयो बुद्धि-गुहा तत्र स्वरूपत्वेन  
+सर्व-प्रकाशत्वेन साक्षित्वेन च तिष्ठतीति सर्व-भूताशय-स्थितः ।  
+सर्व-भूताधिवासः कूट-स्थासङ्गचिद्-रूप आत्मा  
+प्रत्यग्-आत्माहं ब्रह्म-विदां यतीनाम् उपास्य इत्य् अर्थः ।  
+ऽअन्तःशरीरे ज्योतिर् मयो हि शुभ्रो यं पश्यन्ति यतयः क्षीणदोषाःऽ इत्यादि-श्रुतेः  
+एवं मुख्याधिकारिणामुपास्यं निरूप्य मध्यमाधिकारिणामुपास्यमाहअहम् इति ।  
+भूतानाम् आकाशादीनामादिरुपादानमव्यक्तं तद् रूपश् च भूतानां मध्यं स्थिति-व्यक्त-स्वरूपश् च भूतानाम् अन्त एव चान्तः प्रलयस्तद्-रूपश्चाहमुपास्यः ।  
+प्रपञ्च-कारण-रूपेण च प्रपञ्च-रूपेण च प्रपञ्च-प्रलय-रूपेणापि च स्थितो ऽहं सगुणः परमात्मा मध्यमानाम् उपास्य इत्यर्थः ।  
+एवम् उत्तममध्यमानामुपास्यभेदं निरूप्याऽधुनाधमानामुपासनार्थमात्मीयानेव विभूतिविशेषान्निरूपयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अहमिति । हे गुडाकेश ! वासुदेवो ऽहं परमात्मा सर्वेषां भूतानामाशेरते ऽविद्याकामकर्मप्रभवाः प्रज्ञा यस्मिन्निति आशयो हृदयम्, तस्मिन् सर्वभूताशये अन्तर्हृदये तत्रत्यकामादिवृत्तिसहस्रभावाभावप्रकाशकप्रत्यगात्मत्वेन तिष्ठामीति सर्वभूताशयस्थितः । ‘सत्यं ज्ञानमनन्तं ब्रह्म’ इति श्रुत्यनुरोधेन स्वरूपलक्षणमुक्त्वा ‘यतो वा इमानि भूतानि जायन्ते’ इत्यादिश्रुत्यनुरोधिना तटस्थलक्षणेन ध्येयत्वमाह—अहमिति । ब्रह्मादिस्तम्बान्तभूतानामादिश्चोत्पत्तिकारणं मध्यं च स्थितिकारणम् अन्त एव च प्रलयकारणमहमेवेत्यर्थः ।  
-एवं स्वरूपतटस्थलक्षणाभ्यामुत्तमाधिकारिणां ध्येयो ऽहमित्युक्त्वा मध्यममन्दाधिकारिणां वक्ष्यमाणादित्यादिविभूतिषु तदधिष्ठानत्वेन तदन्तर्यामित्वेन च ध्येयो ऽहमित्याह—आदित्यानामित्यादि यावदध्यायपरिसमाप्ति ।
+अहम् इति ।  
+हे गुडाकेश ! वासुदेवो ऽहं परमात्मा सर्वेषां भूतानाम् आशेरते ऽविद्या-काम–कर्म-प्रभवाः प्रज्ञा  
+यस्मिन्निति आशयो हृदयम्, तस्मिन् सर्व-भूताशये अन्तर्-हृदये तत्रत्य-कामादि-वृत्ति-सहस्र-भावाभाव-प्रकाशक-प्रत्यगात्मत्वेन तिष्ठाम् ईति सर्व-भूताशय-स्थितः ।  
+‘सत्यं ज्ञानम् अनन्तं ब्रह्म’ इति श्रुत्य्-अनुरोधेन  
+स्वरूप-लक्षणम् उक्त्वा ‘यतो वा इमानि भूतानि जायन्ते’  
+इत्यादि-श्रुत्य्-अनुरोधिना तटस्थ-लक्षणेन ध्येयत्वमाह—अहमिति ।  
+ब्रह्मादि-स्तम्बान्त-भूतानाम् आदिश् चोत्पत्ति-कारणं मध्यं च स्थिति-कारणम् अन्त एव च प्रलय-कारणम् अहम् एवेत्यर्थः ।  
+एवं स्वरूप–तटस्थ-लक्षणाभ्याम् उत्तम् आधिकारिणां ध्येयो ऽहमित्य् उक्त्वा  
+मध्यम-मन्दाधिकारिणां वक्ष्यमाणाद् इत्यादि-विभूतिषु तद् अधिष्ठानत्वेन  
+तद् अन्तर्यामित्वेन च ध्येयो ऽहमित्याह—आदित्यानामित्यादि यावद् अध्याय-परिसमाप्ति ।
+</details>
 </details>
 </details>
 
@@ -422,3 +1262,28 @@ I am the self, O Gudâkesa! seated in the hearts of all beings. I am the beginni
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P169]] SLOKAM 20  
+अहमात्मा गुडाकेश सर्वभूताशयस्थितः।  
+अहमादिश्च मध्यं च भूतानामन्त एव च॥  
+ahamAtmA guDAkeSa sarvabhUtha ASayasthita: ।  
+aham Adi: ca madhyam ca bhUtAnAm anta eva ca ॥  
+
+“BhagavAn is the inner self of all”
+
+Meaning:  
+
+I am the inner self of all, Oh Arjuna, seated inside all beings. I am the beginning, middle and the end of all beings.
+
+[[P170]] Comments: The word guDAkeSa referring to Arjuna means the one who has conquered sleep. Arjuna during his tapas has conquered sleep and from then on he came to be called guDAkeSa. The significance of this name here is that just like he conquered sleep he should be able to conquer the ignorance also which is similar to sleep.
+
+aham AtmA sarvabhUta ASayasthita: - KrshNa explains here the reason why His manifestations are innumerable. He is the inner self of all and hence everything is His manifestation only. Hence the question of Arjuna 'keshu keshu ca bhAveshu cintyo asi' in which of the manifestation He is to be contemplated, is difficult to answer because the enumeration of the manifestations is not possible. KrshNa further explains His transcendence and immanence by saying that that he is the Adi, anta and madhya of all beings, being the creator, annihilator and the sustainer of all.
+
+As the Upanishad says, ‘yato vA imAni bhUtAni jAyante’, from whom all these beings originate, He is the Adi, beginning, ‘yena jAtAni jIvanti’, by whom those born are sustained by His being the inner self of all, He is the madhya, their middle and yasmin abhisamviSanti, in whom everything merges back, He is the anta, end.
+
+Then KrshNa starts listing the manifestations of divinity, by pointing out the prominent ones as there is no limit for them and hence an exhaustive enumeration is not possible. The Lord is in everything as its inner self, according to VisishTadvaita and Brahman is identical with the inner self in advaita. Hence the real entity is Brahman itself and hence all means only Brahman in essence.
+
+From the next sloka onwards, KrshNa explains the immanence of the Supreme Self by pointing out the prominent among all the entities and says that He is that.
+</details>

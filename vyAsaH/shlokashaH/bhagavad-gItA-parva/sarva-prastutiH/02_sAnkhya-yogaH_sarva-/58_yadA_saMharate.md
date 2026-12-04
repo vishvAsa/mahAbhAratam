@@ -16,9 +16,19 @@ title = "58 यदा संहरते"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/58_yadA_saMharate.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः।  
 इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता॥2.58॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः।  
+इन्द्रियाणीन्द्रियार्थेभ्यस् स्थितप्रज्ञस्तदोच्यते॥2.58॥
+
+(अभिनवगुप्तपाठे ६०)
+</details>
 </details>
 
 </div>
@@ -26,27 +36,209 @@ title = "58 यदा संहरते"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/58_yadA_saMharate.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥2.58॥**यदा इन्द्रियाणि** इन्द्रियार्थान् स्प्रष्टुम् उद्युक्तानि तदा एव कूर्मः **अङ्गानि इव इन्द्रियार्थेभ्यः सर्वशः** प्रतिसंहृत्य मन आत्मन्य् एव स्थापयति सोऽपि स्थितप्रज्ञः।  
-एवं चतुर्विधा ज्ञाननिष्ठा पूर्वपूर्वोत्तरोत्तरनिष्पाद्या इति प्रतिपादितम्। इदानीं ज्ञाननिष्ठाया दुष्प्रापतां तत्प्राप्त्युपायं च आह
+॥2.58॥ 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+अथ यतमान-सञ्ज्ञाख्या प्रथमा दशोच्यत इत्याह -- **ततो ऽर्वाचीन-दशेति**।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**यदेन्द्रियाणि** इन्द्रियार्थान् स्प्रष्टुम् उद्युक्तानि, तदैव कूर्मः **अङ्गानीव इन्द्रियार्थेभ्यः सर्वशः** प्रतिसंहृत्य  
+मन आत्मन्य् एव स्थापयति, सो ऽपि स्थितप्रज्ञः।  
 
-॥2.58॥ अथ यतमानसञ्ज्ञाख्या प्रथमा दशोच्यते इत्याह ततोऽर्वाचीनदशेति। प्रसक्तप्रतिषेधार्थमाह
-
-स्प्रष्टुमुद्युक्तानीति। तेन वार्धकरोगादिप्रयुक्ताशक्तिसुषुप्त्यादिकृतनिवृत्तिव्यवच्छेदः। तदैवेति भोगानन्तरनिवृत्तिव्युदासः। कूर्मोऽङ्गानीव इत्यनेनेन्द्रियाणां सङ्कल्पविशेषमात्रनियाम्यत्वमुच्यते। सर्वश इति विलोकनभाषणविलासपरिहासादिनिवृत्तिपरः विषयदोषदर्शनादिहेतुप्रकारपरो वा। प्रतिसंहृत्य इत्यनेनेन्द्रियनिरोधस्यात्ममननाङ्गता दर्शिता। अत्र च ज्ञाननिष्ठावस्थाविशेषप्रकरणे सुषुप्त्यादिविलक्षणव्यापारोपरतिः तत्साध्यात्मगोचरमनोवस्थापनपर्यन्ता विवक्षितेत्याह मन आत्मनीति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.58 When one is able to draw the senses away from the sense-objects on every side when the senses try to contact the sense-objects, just as a tortoise draws in its limbs, and is capable of fixing his mind on the self - he too is of firm wisdom. Thus there are four stages of devotion to knowledge, each stage being perfected through the succeeding stage. Now Sri Krsna speaks of the difficulty of the attainment of firm devotion to knowledge and the means of that attainment.
+When one is able to draw the senses away from the sense-objects on every side when the senses try to contact the sense-objects, just as a tortoise draws in its limbs, and is capable of fixing his mind on the self - he too is of firm wisdom.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रसक्त-प्रतिषेधार्थम् आह -- **स्प्रष्टुम् उद्युक्तानीति**।  
+तेन वार्धक-रोगादि-प्रयुक्ताशक्ति--सुषुप्त्यादि-कृत-निवृत्ति-व्यवच्छेदः।  
+**तदैवेति** भोगानन्तर-निवृत्ति-व्युदासः।  
+
+**कूर्मो ऽङ्गानीव** इत्य् अनेनेन्द्रियाणां सङ्कल्प-विशेष-मात्र-नियाम्यत्वम् उच्यते।  
+**सर्वश** इति विलोकन-भाषण-विलास-परिहासादि-निवृत्ति-परः, विषय-दोष-दर्शनादि-हेतु-प्रकार-परो वा।  
+**प्रतिसंहृत्य** इत्य् अनेनेन्द्रिय-निरोधस्यात्म-मननाङ्गता दर्शिता।  
+
+अत्र च ज्ञान-निष्ठावस्था-विशेष-प्रकरणे सुषुप्त्यादि-विलक्षण-व्यापारोपरतिः  
+तत्-साध्यात्म-गोचर-मनो-वस्थापन-पर्यन्ता विवक्षितेत्याह -- **मन आत्मनीति**।
+</details>
+</details>
+
+एवं चतुर्विधा ज्ञान-निष्ठा पूर्व-पूर्वोत्तरोत्तर-निष्पाद्या इति प्रतिपादितम्।  
+इदानीं ज्ञान-निष्ठाया दुष्प्रापतां तत्-प्राप्त्युपायं चाह --  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus there are four stages of devotion to knowledge, each stage being perfected through the succeeding stage. Now Sri Krsna speaks of the difficulty of the attainment of firm devotion to knowledge and the means of that attainment.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘His will is installed, who like the tortoise indrawing its limbs, abstracts the senses from their pursuit after objects of sense.’footnote{This stage is called Yatamāna Samjñā.}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P12]] Sloka 58
+
+ततः  
+अर्वाचीनदशा  
+अर्वाचीनदशामाह  
+माह  
+
+– The state which is previous to
+
+तिरेकसंज्ञा is told here. This is called  
+यतमानसंज्ञा.  
+यदा  
+संहरते  
+चायं  
+कूर्मोऽङ्गानीव  
+सर्वश  
+: ।  
+इन्द्रियाणीन्द्रियार्थेभ्य  
+: तस्य  
+प्रज्ञा  
+प्रतिष्ठिता  
+॥ 58 ॥ (यतमान  
+संज्ञा  
+
+)
+
+कूर्म: अङ्गानीव Just as a tortoise withdraws its limbs अयं this Jnaanayogi  
+यदा सर्वश: इन्द्रियार्थेभ्य: इन्द्रियाणि संहरते withdraws his senses from sense objects  
+from everywhere तस्य प्रज्ञा प्रतिष्ठिता then his prajna is steadfast and firm.  
+यदा  
+इन्द्रियाणि  
+इन्द्रियार्थान्  
+स्प्रष्टुम्स्  
+प्रष्टुम्स्  
+प्रष्टुम् उद्युक्तानि  
+तदा  
+एव  
+कूम  
+कूर्मं  
+: अङ्गानि  
+इव  
+इन्द्रियार्थेभ्यः  
+सर्वशः  
+प्रतिसंहृत्य  
+मन  
+आत्मनि  
+अवस्थापयति  
+सोऽपि  
+स्थितप्रज्ञः  
+। एवं  
+चतुर्विधा  
+ज्ञाननिष्ठा  
+पूर्वपूर्वा  
+उत्तरोत्तरनिष्पाद्या  
+।  
+
+When the senses begin to contact the objects at that instant itself one who withdraws them completely just as a tortoise withdraws its
+
+organs and makes them steadfast in the atman, is also a स्थितप्रज्ञ. This  
+way the four states of ज्ञाननिष्ठा are to be attained as told in  
+
+progressive order from the last.
+
+यदा  
+इन्द्रियाणि  
+इन्द्रियार्थान्  
+स्प्रष्टुम्स्  
+प्रष्टुम्स्  
+प्रष्टुम् उद्युक्तानि  
+- This is the first state called यतमान. Here  
+Bhashya says उद्युक्तानि and this separates this state from those where the  
+
+senses do not touch the objects such as when one is sick or weak or
+
+during सुषुप्ति etc. Hence it is told as ‘When senses are ready to contact  
+
+the objects’.
+
+तदा  
+एव  
+
+– Says at that Instant only and not after enjoying them for some time.
+
+कूम  
+कूर्म  
+: अङ्गानीव  
+
+– This shows the control of senses told here is through a
+
+सङ्कल्पविशेष.  
+
+Page 12 of 33
+
+[[P13]] सर्वश  
+
+: - This includes everything such as seeing, speaking and all those things.
+
+प्रतिसंहृत्य  
+मन  
+आत्म  
+आत्मनि  
+नि  
+अवस्थापयति  
+सोऽपि  
+स्थितप्रज्ञः  
+
+– This withdrawal of senses is
+
+different from what happens during सुषुप्ति and such states. This is an  
+accessory or अङ्ग to आत्ममनन is indicated by this. This should lead one  
+
+to establishing the mind in the atman.
+
+एवं  
+चतु  
+चतुर्विधा  
+र्विधा  
+ज्ञाननिष्ठा  
+पूर्वपूर्वा  
+उत्तरोत्तरनिष्पाद्या  
+So these four stages of ज्ञाननिष्ठा are as follows:  
+First stage is यतमान संज्ञा – In this state he withdraws the external  
+
+senses from their objects and makes his mind establish firmly in the atman.
+
+The second stage is
+
+तिरेकसंज्ञा – Even though the senses are controlled by  
+force, there will be some leftover राग-द्वेष and such a mind might divert  
+
+one towards the objects of senses at times. Or he may not be able to establish the mind in the atman only. So one has to try to control the
+
+राग-द्वेष which are still not mature or पक्व with औदासीन्य and not having  
+अभिनन्दन etc.  
+The third stage is एकेन्द्रियसंज्ञा – Due to वासना which remains due to the  
+experiences that have happened from beginningless time, the आत्मानुभवज्ञान  
+
+may get blocked. Then one has to keeping showing the joyous nature of the atman again and again and make it get interested in the atman. By
+
+this the net or trap of sense objects which has continued due to वासना  
+
+has to be slowly got rid of by such continued joy in the experience of the atman.
+
+The last stage is वशीकारसंज्ञा – In this state the entire वासना is  
+dissolved and there is not even any curiosity औत्सुक्य and one will get  
+परमवैराग्य. This state will lead one to the आत्मावलोकन called योग.  
+So, the four questions asked in the sloka स्थितप्रज्ञास्य का भाषा, किं प्रभाषेत,  
+किमासीत, व्रजेत किम् – are answered thus:  
+आत्मरतित्वं तस्य स्वरूपम्, 2. तस्य तदेकभाषणम्, 3. तदनुसन्धानरूपं तदासनम्, and 4. तत् प्राप्त्यर्थ-  
+प्रवृत्तिरूपं तस्य व्रजनम्.
 </details>
 </details>
 
@@ -55,6 +247,18 @@ title = "58 यदा संहरते"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/58_yadA_saMharate.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥2.58॥  
+  
+**यदा संहरते** सम्यग् उपसंहरते **च अयं** ज्ञान-निष्ठायां प्रवृत्तो यतिः **कूर्मः अङ्गानि** इव यथा कूर्मः भयात् स्वान्यङ्गानि उपसंहरति **  
+सर्वशः** सर्वतः एवं ज्ञान-निष्ठः **इन्द्रियाणि इन्द्रियार्थेभ्यः** सर्व-विषयेभ्यः उपसंहरते।  
+**तस्य प्रज्ञा प्रतिष्ठिता** इत्य्-उक्तार्थं वाक्यम्॥  
+तत्र विषयाननाहरतः आतुर् अस्यापि इन्द्रियाणि कूर्माङ्गानीव संह्रियन्ते  
+न तु तद् विषयो रागः स कथं संह्रियते इति उच्यते
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥2.58॥  
@@ -93,55 +297,65 @@ withdrawn is being stated:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.58॥ जिज्ञासोरेव कर्तव्यान्तरं सूचयति **किञ्चेति।** इन्द्रियाणां
-विषयेभ्यो वैमुख्यस्य प्रज्ञास्थैर्ये कारणत्वादादौ जिज्ञासुना
-तदनुष्ठेयमित्याह **यदेति।** मुमुक्षुणा मोक्षहेतुं प्रज्ञां
+॥2.58॥ जिज्ञासोर् एव कर्तव्यान्तरं सूचयति **किञ्चेति।** इन्द्रियाणां
+विषयेभ्यो वैमुख्यस्य प्रज्ञास्थैर्ये कारणत्वाद् आदौ जिज्ञासुना
+तद् अनुष्ठेयमित्याह **यद् एति।** मुमुक्षुणा मोक्षहेतुं प्रज्ञां
 प्रार्थयमानेन सर्वेभ्यो विषयेभ्यः सर्वाणीन्द्रियाणि विमुखानि
-कर्तव्यानीति श्लोकव्याख्यानेन कथयति **यदेत्यादिना।** उपसंहारः
-स्ववशत्वापादनं तस्य च सम्यक्त्वमतिदृढत्वम्। अयमिति
-प्रकृतस्थितप्रज्ञग्रहणं व्यावर्तयति **ज्ञाननिष्ठायामिति।**
-इन्द्रियोपसंहारस्य प्रलयरूपत्वं व्यावर्त्य संकोचात्मकत्वं दृष्टान्तेन
+कर्तव्यानीति श्लोक-व्याख्यानेन कथयति **यद् एत्यादिना।** उपसंहारः
+स्व-वशत्वापादनं तस्य च सम्यक्त्वमतिदृढत्वम्।  
+अयम् इति
+प्रकृत-स्थित-प्रज्ञ-ग्रहणं व्यावर्तयति **ज्ञान-निष्ठायाम् इति।**
+इन्द्रियोपसंहारस्य प्रलय-रूपत्वं व्यावर्त्य  
+संकोचात्मकत्वं दृष्टान्तेन
 दर्शयति **कूर्म इति।** दृष्टान्तं व्याकरोति **यथेति।**
-दार्ष्टान्तिके योजयन्ज्ञाननिष्ठापदं तत्र प्रवर्तयति **एवमिति।**
-इन्द्रियाणां विषयेभ्यो वैमुख्यकरणं प्रज्ञास्थैर्यहेतुरित्युक्तमुपसंहरति
+दार्ष्टान्तिके योजयन्ज्ञान-निष्ठापदं तत्र प्रवर्तयति **एवम् इति।**
+इन्द्रियाणां विषयेभ्यो वैमुख्य-करणं प्रज्ञास्थैर्य-हेतुर् इत्युक्तमुपसंहरति
 **तस्येति।  
 **
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.58॥ किमासीतेत्यस्योत्तरमाह **यदेति।** इन्द्रियार्थेभ्यः
-शब्दादिविषयेभ्यः प्रारब्धकर्मवशेन व्युत्थितोऽपि योगी
-द्वैतदर्शनादुद्विग्नः सन् निरोधसंस्कारप्राबल्यात्प्रीत्या
-समाधिमनुतिष्ठन्नेवास्ते इत्यर्थः। शेषं स्पष्टम्।
+॥2.58॥ किमासीतेत्यस्योत्तरम् आह **यद् एति।** इन्द्रियार्थेभ्यः
+शब्दादि-विषयेभ्यः प्रारब्ध-कर्म-वशेन व्युत्थितो ऽपि योगी
+द्वैत-दर्शनाद् उद्विग्नः सन् निरोध-संस्कार-प्राबल्यात् प्रीत्या
+समाधिमनुतिष्ठन्नेवास्ते इत्य् अर्थः।  
+शेषं स्पष्टम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.58॥ विचारादिनेन्द्रियनिग्रहार्थं स्थितप्रज्ञस्योपवेशनमिति
-तृतीयप्रश्नस्योत्तरं वक्तुं जितेन्द्रियत्वम्। तस्य लक्षणमाह **यदेति।**
-यथा कूर्मः कमठो भयादङ्गन्युपसंहरति तथा यदा ज्ञाननिष्ठो यतिः
-शब्दादिविषयेभ्यः इन्द्रियाण्युपसंहरति तदा तस्य प्रज्ञा प्रतिष्ठिता।
+॥2.58॥ विचारादिनेन्द्रिय-निग्रहार्थं स्थित-प्रज्ञस्योपवेशनम् इति
+तृतीय-प्रश्नस्योत्तरं वक्तुं जितेन्द्रियत्वम्।  
+तस्य लक्षणम् आह **यद् एति।**
+यथा कूर्मः कमठो भयादङ्गन्युपसंहरति तथा यदा ज्ञान-निष्ठो यतिः
+शब्दादि-विषयेभ्यः इन्द्रियाण्युपसंहरति  
+तदा तस्य प्रज्ञा प्रतिष्ठिता।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥2.58॥ इदानीं किमासीतेति प्रश्नस्योत्तरं वक्तुमारभते भगवान् षड्भिः
-श्लोकैः तत्र च प्रारब्धकर्मवशाद्व्युत्थानेन  
+श्लोकैः तत्र च प्रारब्ध-कर्म-वशाद् व्युत्थानेन  
   
-विक्षिप्तानीन्द्रियाणि पुनरुपसंहृत्य समाध्यर्थमेव
-स्थितप्रज्ञस्योपवेशनमिति दर्शयितुमाह अहं व्युत्थितः सर्वशः
-सर्वाणीन्द्रियाणि इन्द्रियार्थेभ्यः शब्दादिंभ्यः सर्वेभ्यः। च पुनरर्थे।
-यदा संहरते पुनरुपसंहरति संकोचयति। तत्र दृष्टान्तः कूर्मोऽङ्गानीव तदा
-तस्य प्रज्ञा प्रतिष्ठितेति स्पष्टम्। पूर्वश्लोकाभ्यां व्युत्थानदशायामपि
-सकलताभसवृत्त्यभाव उक्तः अधुना तु पुनः समाध्यवस्थायां सकलवृत्त्यभाव इति
+विक्षिप्तानीन्द्रियाणि पुनर् उपसंहृत्य समाध्य्-अर्थम् एव
+स्थित-प्रज्ञस्योपवेशनम् इति दर्शयितुम् आह अहं व्युत्थितः सर्वशः
+सर्वाणीन्द्रियाणि इन्द्रियार्थेभ्यः शब्दादिंभ्यः सर्वेभ्यः।  
+च पुनर् अर्थे।
+यदा संहरते पुनरुपसंहरति संकोचयति।  
+तत्र दृष्टान्तः कूर्मो ऽङ्गानीव तदा
+तस्य प्रज्ञा प्रतिष्ठितेति स्पष्टम्।  
+पूर्व-श्लोकाभ्यां व्युत्थान-दशायाम् अपि
+सकलताभस-वृत्त्य्-अभाव उक्तः अधुना तु पुनः समाध्यवस्थायां सकल-वृत्त्य्-अभाव इति
 विशेषः।
 </details>
 
-
 <details><summary>रामरायः - ५८</summary>
 
-यदेति। यदाऽयं कूर्मोऽङ्गानीव सर्वश इन्द्रियार्थेभ्यः इन्द्रियाणि संहरते च तदा तस्य प्रज्ञा प्रतिष्ठिता - इत्यन्वयः। इन्द्रियार्थेभ्य इति पञ्चमी। उपसंहरते प्रतिनिवर्तयति , इन्द्रियाणां विषयप्रावीण्यं \[विषयप्रावण्यं \]वारयतीत्यर्थः॥५८॥
+यद् एति।  
+यदाऽयं कूर्मो ऽङ्गानीव सर्वश इन्द्रियार्थेभ्यः इन्द्रियाणि संहरते च तदा तस्य प्रज्ञा प्रतिष्ठिता - इत्य् अन्वयः।  
+इन्द्रियार्थेभ्य इति पञ्चमी।  
+उपसंहरते प्रतिनिवर्तयति , इन्द्रियाणां विषय-प्रावीण्यं \[विषय-प्रावण्यं \]वारयतीत्यर्थः॥५८॥
 
 [[१२६]]
 </details>
@@ -149,6 +363,17 @@ withdrawn is being stated:
 <details><summary>Mahadeva Sastri</summary>
 
 When he completely withdraws the senses from sense-objects, as the tortoise (withdraws) its limbs from all sides, his knowledge is steady.
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> यदा संहरते चायं कूर्मो ऽङ्गानीव सर्वशः।  
+> इन्द्रियाणीन्द्रियार्थे भ्यस् तस्य प्रज्ञा प्रतिष्ठिता॥५८॥
+
+यथा कूर्म आनन्दितः स्वयम् एव स्वावयवान् प्रसारयतीच्छा-मात्रेण च पुनः स्वयम् एव संकोचयति  
+तथा यस्योक्ति-मात्रेण तद् अधीनानीन्द्रियाणि  
+तद् उक्तं साधयन्ति तस्य प्रज्ञा स्थितेत्यवगन्तव्यम्॥५८॥
+</details>
 </details>
 </details>
 
@@ -401,3 +626,21 @@ A man's mind is steady, when he withdraws his senses from (all) objects of sense
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P166]] SLOKAM 58  
+यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः।  
+इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता॥  
+yadA samharate ca ayam kUrma: angAnIva sarvasa: ।  
+indriyANi indriyArthebhya: tasya praj~nA pratishThitA ॥  
+Meaning:  
+
+When one withdraws his senses from sense objects on all sides like the tortoise withdraws its limbs, his wisdom is firm.
+
+Comments: A tortoise withdraws his limbs inside his shell when it suspects any danger. Likewise the sthitapraj~na withdraws his senses from the sense objects. This means as said earlier, the senses are in contact with sense objects as one cannot even if he is a sthitapraj~na, prevent the sense from functioning, as the eye will see and the ear will hear even for him. But as the mind is not in contact he is not affected by them. This is what is meant by withdrawing senses as the word sense organs is not used here. The senses mean the subtle indriyas which function through the mind which is also included as the sixth indriya by the upanishads.
+
+Thus the four states of j~nAnishTha, firmness of intellect that makes one a sthitapraj~na are described in the four slokAs from 55 to 58 in the reverse order. The state of withdrawal of senses is the lowest state when a man acquiring the knowledge of the supreme reality and about the transitory nature of all experience of the world withdraws his senses from the sense objects. This is what is outlined in the above sloka.
+
+[[P167]] Secondly he develops detachment towards people and things when pleasant or unpleasant occurrences do not bring him joy or aversion. This is the essence of
+</details>

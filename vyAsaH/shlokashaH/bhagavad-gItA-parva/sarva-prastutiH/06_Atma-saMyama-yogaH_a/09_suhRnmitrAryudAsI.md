@@ -16,9 +16,11 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/06_Atma-saMyama-yogaH_a/09_suhRnmitrAryudAsI.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु।  
 साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते॥6.9॥
+</details>
 </details>
 
 </div>
@@ -26,28 +28,237 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/09_suhRnmitrAryudAsI.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥6.9॥ वयोविशेषानङ्गीकारेण स्वहितैषिणः सुहृदः सवयसो हितैषिणो मित्राण्य् अरयो निमित्ततो ऽनर्थेच्छव उभयहेत्वभावाद् उभयरहिता उदासीना जन्मत एव उभयरहिता मध्यस्था जन्मत एव अनिष्टेच्छवो द्वेष्या जन्मत एव हितैषिणो बन्धवः साधवो धर्मशीलाः पापाः पापशीला आत्मैकप्रयोजनतया सुहृन्मित्रादिभिः प्रयोजनाभावाद् विरोधाभावाच्च तेषु **समबुद्धिः** योगाभ्यासार्हत्वे **विशिष्यते।**
+॥6.9॥ 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥6.9॥ "**सम-लोष्टाश्म-काञ्चनः**" \[6।8\] इत्य् अचेतनेषूक्त एवार्थश् चेतन-विषयतया प्रपञ्च्यत इत्य् अभिप्रायेणाह -- **तथा चेति**।  
+यद् वा सुहृदादिषु सम-बुद्धित्वस्य दुष्करतरत्वाद् अत्र **विशिष्यत** इत्य् उक्तेश् च सम-दर्शित्वातिशयो ऽत्र विवक्षितः;  
+तथा चापि चेत्य् अर्थः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+वयो-विशेषानङ्गीकारेण स्व-हितैषिणः **सुहृदः**,  
+सवयसो हितैषिणो **मित्राणि**,  
+**अरयो** निमित्ततो ऽनर्थेच्छवः,  
+उभय-हेत्व्-अभावाद् उभय-रहिता **उदासीनाः**,  
+जन्मत एवोभय-रहिता **मध्यस्थाः**,  
+जन्मत एवानिष्टेच्छवो **द्वेष्याः**,  
+जन्मत एव हितैषिणो **बन्धवः**,
 
-॥6.9॥ समलोष्टाश्मकाञ्चनः 6।8 इति अचेतनेषूक्त एवार्थश्चेतनविषयतया प्रपञ्च्यत इत्यभिप्रायेणाह तथा चेति। यद्वा सुहृदादिषु समबुद्धित्वस्य दुष्करतरत्वादत्रविशिष्यते इत्युक्तेश्च समदर्शित्वातिशयोऽत्र विवक्षितः तथाच अपिचेत्यर्थः सुहृन्मित्रबन्धुशब्दानाम् अरिद्वेष्यशब्दयोरुदासीनमध्यशब्दयोश्च पौनरुक्त्यमपाकर्तुं तत्तत्पदव्याख्या। बन्धुशब्दस्तावत्पित्रादिषु प्रसिद्धः मित्रशब्दश्च सवयस्सु अतः पारिशेष्यात्सुहृच्छब्दस्तदुभयव्यतिरिक्तविषय इत्यभिप्रायेणाह वयोविशेषानङ्गीकारेणेति। सवयस इत्यनेन मित्राणां क्रीडादिरूपप्रियैषित्वमप्यस्तीति सूचितम्। बन्धुशब्दासक्तेर्द्वेष्यशब्दस्तावत्सहजशत्रुविषयः प्राप्तः ततोऽत्रापि पारिशेष्यादरिशब्दं कृत्रिमशत्रुविषयमाह अरयो निमित्ततोऽनर्थेच्छव इति। मध्यस्थशब्दोऽपि द्वेष्यबन्धुशब्दासक्तेर्हेतुतो हिताहितप्रवृत्तियोग्येषु प्रयोगाभावाच्च जन्मत एवोभयरहितविषय उचितः। ततः परिशेषादौदासीन्यस्य प्रवृत्तिप्रतिसम्बन्धिकत्वेन तत्स्मारकत्वात्कारणागमे हिताहितप्रवृत्तियोग्यास्तदभावमात्रेण तद्रहिता उदासीना इत्यभिप्रायेणाह उभयेति। उभयं हितैषित्वमहितैषित्वं च जन्मतः सम्बन्धिनो बन्धव इत्येतावन्मात्रस्य दुर्योधनादिष्वतिव्याप्तेःजन्मत एव हितैषिणो बन्धव इत्युक्तम्। एवं स्वप्रतिसम्बन्धिनः पुरुषा उक्ताः अथ साधारण्येन श्लाघ्यत्वनिन्द्यत्वाद्याश्रयाः पुरुषाः साधुपापशब्दाभ्यामभिधीयन्त इत्यभिप्रायेणाह साधव इति। वाक्यार्थमाह आत्मैकेति। सुहृदादिभिः प्रयोजनाभावादितरैर्विरोधाभावाच्चेत्यर्थः। ननु युक्तं नाम सुहृदादिषु समबुद्धित्वं न तु साधुषु पापेषु च योगिनां समं प्रायोजनं सत्सङ्गमादेरसत्परित्यागादेश्च ज्ञानवृद्धिहेतुत्वेन तेषामवस्यापेक्षितत्वात्। उच्यते नेदानीमुपजीवकदशापन्नो योगी निर्दिश्यते किन्तु श्रुतसकलश्रोतव्यः कृतसकलकर्तव्यः साक्षात्कारात्यन्तयोग्यदशापन्नः तथाविधस्य च तस्य साधुभिः पापैश्च प्रयोजनाभावः समः केवलं योगोपयुक्तरहस्यस्थानादेरेवोपादेयत्वादिति भावः। योगाभ्यासार्हदशा हि प्रागप्युक्ता इयं तु तत्र काष्ठाप्राप्तावस्थेतिविशिष्यते इत्यस्य भावः। तदाह योगाभ्यासार्हत्वे विशिष्यते इति. अत्रविमुच्यते इति परैः (शं.) पठितात्पाठविकल्पादयमेव पाठ उचित इति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-6.9 'Well-wishers' (Suhrt) are those who wish one well, regardless of differences in age. 'Friends' (Mitra) are well-wisheres of eal age.
-'Foes' (Ari) are those who wish ill to one because of some particular cause. 'The indifferent' (Udasina) are those devoid of both friendship and hostility because of the absence of causes for both; 'neutrals'
-(Madhyastha) are those who are by their very nature incapable of both friendship and hostility. 'The hateful' are those who wish ill to one even from birth. 'Relations' are those who bear goodwill from birth.
-'The good' are those devoted to virtue. 'The sinful' are those given to sin. Because of the self being the only end of Yoga, and because of there being no gain and no opposition from well-wishers, friends, etc.,
-he who could regard them all with an eal eye as selves, excels in respect of fitness for the practice of Yoga.
+'Well-wishers' (Suhrt) are those who wish one well, regardless of differences in age. 'Friends' (Mitra) are well-wisheres of eal age. 'Foes' (Ari) are those who wish ill to one because of some particular cause. 'The indifferent' (Udasina) are those devoid of both friendship and hostility because of the absence of causes for both; 'neutrals' (Madhyastha) are those who are by their very nature incapable of both friendship and hostility. 'The hateful' are those who wish ill to one even from birth. 'Relations' are those who bear goodwill from birth.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सुहृन्-मित्र-बन्धु-शब्दानाम् अरि-द्वेष्य-शब्दयोर् उदासीन-मध्य-शब्दयोश् च पौनरुक्त्यम् अपाकर्तुं तत्तत्-पद-व्याख्या।  
+बन्धु-शब्दस् तावत् पित्रादिषु प्रसिद्धः, मित्र-शब्दश् च सवयस्सु;  
+अतः पारिशेष्यात् सुहृच्-छब्दस् तद्-उभय-व्यतिरिक्त-विषय इत्य् अभिप्रायेणाह -- **वयो-विशेषानङ्गीकारेणेति**।  
+**सवयस** इत्य् अनेन मित्राणां क्रीडादि-रूप-प्रियैषित्वम् अप्य् अस्तीति सूचितम्।
+
+बन्धु-शब्दासक्तेर् द्वेष्य-शब्दस् तावत् सहज-शत्रु-विषयः प्राप्तः;  
+ततो ऽत्रापि पारिशेष्याद् अरि-शब्दं कृत्रिम-शत्रु-विषयम् आह -- **अरयो निमित्ततो ऽनर्थेच्छव** इति।
+
+मध्यस्थ-शब्दो ऽपि द्वेष्य-बन्धु-शब्दासक्तेर् हेतुतो हिताहित-प्रवृत्ति-योग्येषु प्रयोगाभावाच् च जन्मत एवोभय-रहित-विषय उचितः।  
+ततः परिशेषाद् औदासीन्यस्य प्रवृत्ति-प्रतिसम्बन्धिकत्वेन तत्-स्मारकत्वात् कारणागमे हिताहित-प्रवृत्ति-योग्यास् तद्-अभाव-मात्रेण तद्-रहिता उदासीना इत्य् अभिप्रायेणाह -- **उभयेति**।  
+उभयं हितैषित्वम् अहितैषित्वं च।
+
+जन्मतः सम्बन्धिनो बन्धव इत्य् एतावन्-मात्रस्य दुर्योधनादिष्व् अतिव्याप्तेर् **जन्मत एव हितैषिणो बन्धव** इत्य् उक्तम्।
+</details>
+</details>
+
+**साधवो** धर्म-शीलाः,  
+**पापाः** पाप-शीलाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'The good' are those devoted to virtue. 'The sinful' are those given to sin.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एवं स्व-प्रतिसम्बन्धिनः पुरुषा उक्ताः;  
+अथ साधारण्येन श्लाघ्यत्व-निन्द्यत्वाद्याश्रयाः पुरुषाः साधु-पाप-शब्दाभ्याम् अभिधीयन्त इत्य् अभिप्रायेणाह -- **साधव** इति।
+</details>
+</details>
+
+आत्मैक-प्रयोजनतया सुहृन्-मित्रादिभिः प्रयोजनाभावाद् विरोधाभावाच् च तेषु **समबुद्धिः** योगाभ्यासार्हत्वे **विशिष्यते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Because of the self being the only end of Yoga, and because of there being no gain and no opposition from well-wishers, friends, etc., he who could regard them all with an eal eye as selves, excels in respect of fitness for the practice of Yoga.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वाक्यार्थम् आह -- **आत्मैकेति**।  
+सुहृदादिभिः प्रयोजनाभावाद् इतरैर् विरोधाभावाच् चेत्य् अर्थः।
+
+> ननु युक्तं नाम सुहृदादिषु सम-बुद्धित्वं,  
+> न तु साधुषु पापेषु च योगिनां समं प्रायोजनं,  
+> सत्-सङ्गमादेर् असत्-परित्यागादेश् च ज्ञान-वृद्धि-हेतुत्वेन तेषाम् अवस्यापेक्षितत्वात्।
+
+उच्यते -- नेदानीम् उपजीवक-दशापन्नो योगी निर्दिश्यते,  
+किन्तु श्रुत-सकल-श्रोतव्यः कृत-सकल-कर्तव्यः साक्षात्कारात्यन्त-योग्य-दशापन्नः;  
+तथाविधस्य च तस्य साधुभिः पापैश् च प्रयोजनाभावः समः,  
+केवलं योगोपयुक्त-रहस्य-स्थानादेर् एवोपादेयत्वाद् इति भावः।
+
+योगाभ्यासार्ह-दशा हि प्राग् अप्य् उक्ता;  
+इयं तु तत्र काष्ठा-प्राप्तावस्थेति **विशिष्यत** इत्य् अस्य भावः।  
+तदाह -- **योगाभ्यासार्हत्वे विशिष्यत** इति।  
+अत्र "**विमुच्यत**" इति परैः (शं.) पठितात् पाठ-विकल्पाद् अयम् एव पाठ उचित इति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'He is specially distinguished, who looks with equal eye on friends or comrades, foes or strangers, neutrals, born-enemies or kinsmen, on the virtuous or the vile.'footnote{Bhāgavata, IV-20-13: 'Samas samānottama-madhyamādhamaḥ.'}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P15]] Sloka 9
+
+तथा  
+तथा च -  
+सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु  
+सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु ।  
+साधुष्व  
+साधुष्वपि  
+पि  
+पि च पापेषु  
+पापेषु  
+पापेषु समबुद्धिर्विशिष्यते  
+समबुद्धिर्विशिष्यते  
+समबुद्धिर्विशिष्यते ।।।।।।।। 9 ॥  
+9 ॥  
+सुहृत् A well wisher, मित्रं friend of same age अरि: enemy उदासीन: one who is indifferent मध्यस्थ: one  
+who is by birth indifferent द्वेष्य: one who by birth wishes bad things बन्धुषु and in relatives who are  
+by birth well wishers साधुष्वपि the righteous पापेषु च and also in respect of sinners समबुद्धि:  
+विशिष्यते one who has equal mental disposal is exceptionally suited for practicing Yoga.  
+वयोविशेषानङ्गीकारेण  
+वयोविशेषानङ्गीकारेण स्वहितैषिणःस्  
+वहितैषिणःस्  
+वहितैषिणः सुहृदः  
+सुहृदः  
+सुहृदः, , , , सवयसो  
+सवयसो  
+सवयसो हितैषिणो  
+हितैषिणो  
+हितैषिणो मित्राणि  
+मित्राणि  
+मित्राणि, , , , अरयो  
+अरयो  
+अरयो निमित्ततः  
+निमित्ततः  
+निमित्ततःअनर्थेच्छवः  
+अनर्थेच्छवः  
+अनर्थेच्छवः, , , , उभयहेत्वभावाद्  
+उभयहेत्वभावाद्  
+उभयरहिता  
+उभयरहिता उदासीनाः  
+उदासीनाः  
+उदासीनाः, , , , जन्मत  
+जन्मत  
+जन्मत एव  
+एव  
+एव उभयरहिता  
+उभयरहिता  
+उभयरहिता मध्यस्थाः  
+मध्यस्थाः  
+मध्यस्थाः, , , , जन्मत  
+जन्मत  
+जन्मत एव  
+एव  
+एव अनिष्टेच्छवो  
+अनिष्टेच्छवो  
+अनिष्टेच्छवो द्वेष्याः  
+द्वेष्याः  
+द्वेष्याः, , , , जन्मत  
+जन्मत  
+जन्मत एव  
+एव  
+एव हितैषिणो  
+हितैषिणो  
+बान्धवा  
+बान्धवा:,  
+
+:,
+
+:, साधवो  
+साधवो  
+साधवो धर्मशीलाः  
+धर्मशीलाः  
+धर्मशीलाः, , , , पापाः  
+पापाः  
+पापाः पापशीलाः  
+पापशीलाः  
+पापशीलाः, , , , आत्मैकप्रयोजनतया  
+आत्मैकप्रयोजनतया  
+आत्मैकप्रयोजनतया सुहृन्मित्रादिभिः  
+सुहृन्मित्रादिभिः  
+सुहृन्मित्रादिभिः प्रयोजनाभावाद्  
+प्रयोजनाभावाद्  
+प्रयोजनाभावाद् विरोधाभावाच्च  
+विरोधाभावाच्च  
+तेषु  
+तेषु समबुद्धिः  
+समबुद्धिः  
+समबुद्धिः योगार्ह  
+योगार्ह  
+योगार्हत्वे  
+त्वे  
+त्वे विशिष्यते  
+विशिष्यते  
+विशिष्यते ।  
+
+Page 15 of 78
+
+[[P16]] सुहृत्  
+सुहृत् are those who are well wishers regardless of difference of age, friends are well wishers and  
+
+are those who are well wishers regardless of difference of age, friends are well wishers and of same age, enemies are those who for some reason wish ill, the indifferent are those who are devoid of both frie devoid of both friendship and illfeeling due dship and illfeeling due dship and illfeeling due to absence of cause for both, madhyasthas are to absence of cause for both, madhyasthas are those who by birth are devoid of friendship and ill those who by birth are devoid of friendship and ill feeling, the hateful are those who by birth feeling, the hateful are those who by birth wish ill,
+
+wish ill, बान्धवा  
+बान्धवा  
+बान्धवा: are those who are well wishers by birth, sadhus are those who are virtuous, the  
+
+: are those who are well wishers by birth, sadhus are those who are virtuous, the sinful are tho sinful are those given to sin. Being only interested in Self realization and for that reason not se given to sin. Being only interested in Self realization and for that reason not finding any gain from friends and others and no opposition from enemies and so on, one who has
+
+has समबुद्धि  
+समबुद्धि  
+समबुद्धि - equal mental disposition towards all of them is exceptionally fit a  
+
+equal mental disposition towards all of them is exceptionally fit a equal mental disposition towards all of them is exceptionally fit among those mong those eligible for the practice of attaining the vision of Self.
+
+What was told previously as समलोष्टाश्मकाञ्चन: - with respect to inert materials is being told in  
+respect of living beings or चेतनs. That is indicated in Bhashya as तथा च. The greatness of  
+समदर्शित्व is highlighted here.  
+वयोविशेषानङ्गीकारेण स्वहितैषिणः सुहृदः, सवयसो हितैषिणो मित्राणि, अरयो निमित्ततःअनर्थेच्छवः, उभयहेत्वभावाद्  
+उभयरहिता उदासीनाः, जन्मत एव उभयरहिता मध्यस्थाः, जन्मत एव अनिष्टेच्छवो द्वेष्याः, जन्मत एव हितैषिणो  
+बान्धवा:, साधवो धर्मशीलाः, पापाः पापशीलाः, आत्मैकप्रयोजनतया सुहृन्मित्रादिभिः प्रयोजनाभावाद् विरोधाभावाच्च  
+तेषु समबुद्धिः योगार्हत्वे विशिष्यते ।  
+The words सुहृत्, मित्र, बन्धु and अरि, द्वेष्य as well as उदासीन, मध्यस्थ have been commented in such  
+a way that there is no पुनरुक्ति or repetition.  
+
+The gist is that since for a Yogi who is only interested in attaining vision of Self, there is no particular gain by all these people towards that and there is no loss or opposition as well and so
+
+a Yogi has समबुद्धि towards all of them, meaning he treats them equally.  
+There may be a doubt here – साधुष्वपि च पापेषु – how can one treat these two as equal? One  
+should aspire for साधुसङ्ग – the company of the wise because it helps to enrich knowledge. For  
+
+this answer is – the Yogi told here is not in that stage. He is one who has heard shastras and has done his duties and is in a state where he is very fit for attaining the vision of the Self. For such a Yogi, there is no gain or loss from even the virtuous or sinners. For him a calm isolated place etc. are needed. So he has equal disposition towards all of them too is the bhava. The Page 16 of 78 [[P17]] state where one is fit for Yoga was told earlier also. What is told here is about a Yogi who is in a
+
+much more advanced state which is indicated as विशिष्यते.
 </details>
 </details>
 
@@ -56,6 +267,17 @@ he who could regard them all with an eal eye as selves, excels in respect of fit
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/09_suhRnmitrAryudAsI.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥6.9॥ सुहृत् इत्यादि-श्लोकार्धम् एकं पदम्।  
+**सुहृत्** इति प्रत्य्-उपकारम् अनपेक्ष्य उपकर्ता **मित्रं** स्नेहवान् **अरिः** शत्रुः **उदासीनः** न कस्यचित् पक्षं भजते **मध्यस्थः** यो विरुद्धयोः उभयोः हितैषी **द्वेष्यः** आत्मनः अप्रियः **बन्धुः** संबन्धी इत्य् एतेषु **साधुषु** शास्त्रानुवर्तिषु **  
+अपि च पापेषु** प्रतिषिद्धकारिषु सर्वेषु एतेषु **सम-बुद्धिः** कः किं-कर्मा इत्य् अव्यापृत-बुद्धिर् इत्यर्थः।  
+**विशिष्यते विमुच्यते इति वा पाठान्तरम्।  
+योगारूढानां सर्वेषाम् अयम् उत्तम इत्य् अर्थः॥  
+अत एवम् उत्तम-फल-प्राप्तये**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥6.9॥ सुहृत् इत्यादिश्लोकार्धम् एकं पदम्। **सुहृत्** इति प्रत्युपकारमनपेक्ष्य उपकर्ता **मित्रं** स्नेहवान् **अरिः** शत्रुः **उदासीनः** न कस्यचित् पक्षं भजते **मध्यस्थः** यो विरुद्धयोः उभयोः हितैषी **द्वेष्यः** आत्मनः अप्रियः **बन्धुः** संबन्धी इत्येतेषु **साधुषु** शास्त्रानुवर्तिषु **अपि च पापेषु** प्रतिषिद्धकारिषु सर्वेषु एतेषु **समबुद्धिः** कः किंकर्मा इत्यव्यापृतबुद्धिरित्यर्थः। **विशिष्यतेविमुच्यते इति वा पाठान्तरम्। योगारूढानां सर्वेषाम् अयम् उत्तम इत्यर्थः॥ अत एवमुत्तमफलप्राप्तये**
@@ -92,48 +314,60 @@ regard to all of them. Therefore, to acire this excellent result-
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.9॥ योगारूढस्य प्रशस्तत्वमभ्युपेत्य योगस्याङ्गान्तरं दर्शयति
+॥6.9॥ योगारूढस्य प्रशस्तत्वम् अभ्युपेत्य  
+योगस्याङ्गान्तरं दर्शयति
 **किञ्चेति।** परच्छेदः पदार्थोक्तिरिति व्याख्यानाङ्गं संपादयति
-**सुहृदितीति।** अरिर्नाम परोक्षमपकारकः प्रत्यक्षमप्रियो द्वेष्य इति
-विभागः। समबुद्धिरिति व्याचष्टे **कः किमिति।** प्रथमो हि प्रश्नो
-जातिगोत्रादिविषयो द्वितीयो व्यापारविषयः। उक्तप्रकारेणाव्यापृतबुद्धित्वे
-सर्वोत्कर्षो वा सर्वपायविमोक्षो वा सिध्यतीत्याह **विशिष्यत इति।**
-पाठद्वयेऽपि सिद्धमर्थं संगृह्य कथयति **योगारूढानामिति।**
+**सुहृदितीति।** अरिर् नाम परोक्षम् अपकारकः प्रत्यक्षम् अप्रियो द्वेष्य इति
+विभागः।  
+सम-बुद्धिर् इति व्याचष्टे **कः किम् इति।** प्रथमो हि प्रश्नो
+जातिगोत्रादि-विषयो द्वितीयो व्यापार-विषयः।  
+उक्त-प्रकारेणाव्यापृत-बुद्धित्वे
+सर्वोत्कर्षो वा सर्व-पाय-विमोक्षो वा सिध्यतीत्याह **विशिष्यत इति।**
+पाठद्वये ऽपि सिद्धम् अर्थं संगृह्य कथयति **योगा-रूढानाम् इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥6.9॥ समत्वमेव स्तौति **सुहृदिति।** सुहृत् प्रत्युपकारमनपेक्ष्योपकर्ता
-मित्रं स्नेहवान् अरिः शत्रुः उदासीन उभयत्र पक्षपातशून्यः मध्यस्थः
-उभयहितैषी द्वेष्य आत्मनोऽप्रियः बन्धुः संबन्धी तेषु साधुषु पुण्यकृत्सु
-पापेषु पापाचारेषु कस्य किं कर्मेत्यनालोचयन् तेषु सर्वेषु यः समबुद्धिः स
+॥6.9॥ समत्वम् एव स्तौति **सुहृद् इति।** सुहृत् प्रत्य्-उपकारमनपेक्ष्योपकर्ता
+मित्रं स्नेहवान् अरिः शत्रुः उदासीन उभयत्र पक्ष-पात-शून्यः मध्यस्थः
+उभयहितैषी द्वेष्य आत्मनो ऽप्रियः बन्धुः संबन्धी तेषु साधुषु पुण्यकृत्सु
+पापेषु पापाचारेषु कस्य किं कर्मेत्यनालोचयन् तेषु सर्वेषु यः सम-बुद्धिः स
 विशिष्यते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥6.9॥ न केवलं समलोष्टाश्मकाञ्चन एव अपितु सुहृदादिष्वपि समबुद्धिरित्याह
-**सुहृदिति।** सुहृत्प्रत्युपकारमनपेक्ष्योपकर्ता मित्रं स्नेहादिमपेक्ष्य
-तत्कर्ता अरिः शत्रुः खङ्गहस्तो मारणायोद्यतः उदासीनः पक्षपातशून्यः
-मध्यस्थो विरोधं कुर्वतोर्द्वयोरपि हितैषी द्वेष्योऽपकर्तृत्वाद्वेषविषयः
-बन्धुर्भ्रात्रादिः संबन्धीत्येतेषु साधुषु शास्त्रानुवर्तिष्वपिच पापेषु
-प्रतिषिद्धकारिषु सर्वेष्वेतेषु समबुद्धिः। कः सुहृदादिः
-किमुपकारादिकर्मकर्तेत्यव्यापृतबुद्धिरित्यर्थः। विशिष्यते सर्वतः श्रेष्ठो
-भवतीत्यर्थः। विमुच्यते इति वा पाठः।
+॥6.9॥ न केवलं समलोष्टाश्म-काञ्चन एव अपि तु सुहृदादिष्वपि सम-बुद्धिर् इत्याह
+**सुहृद् इति।** सुहृत्प्रत्य्-उपकारमनपेक्ष्योपकर्ता मित्रं स्नेहादिम् अपेक्ष्य
+तत्कर्ता अरिः शत्रुः खङ्ग-हस्तो मारणायोद्यतः उदासीनः पक्ष-पात-शून्यः
+मध्यस्थो विरोधं कुर्वतोर्द्वयोर् अपि हितैषी द्वेष्यो ऽपकर्तृत्वाद् वेष-विषयः
+बन्धुर् भ्रात्रादिः संबन्धीत्य् एतेषु साधुषु शास्त्रानुवर्तिष्वपि च पापेषु
+प्रतिषिद्धकारिषु सर्वेष्व् एतेषु सम-बुद्धिः।  
+कः सुहृदादिः
+किम् उपकारादि-कर्म-कर्तेत्यव्यापृत-बुद्धिर् इत्यर्थः।  
+विशिष्यते सर्वतः श्रेष्ठो
+भवतीत्यर्थः।  
+विमुच्यते इति वा पाठः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.9॥ सुहृन्मित्रादिषु समबुद्धिस्तु सर्वयोगिश्रेष्ठ इत्याह
-सुहृत्प्रत्युपकारमनपेक्ष्य पूर्वस्नेहं संबन्धं च विनैवोपकर्ता। मित्रं
-स्नेहेनोपकारकः। अरिः स्वकृतापकारमनपेक्ष्य स्वभावक्रौर्येणापकर्ता।
-उदासीनो विवदमानयोरुभयोरप्युपेक्षकः। मध्यस्थो विवदमानयोरुभयोरपि हितैषी।
-द्वेष्यः स्वकृतापकारमपेक्ष्यापकर्ता। बन्धुः संबन्धेनोपकर्ता। एतेषु
-साधुषु शास्त्रविहितकारिषु पापेषु शास्त्रप्रतिषिद्धकारिष्वपि।
-चकारादन्येषु च सर्वेषु समबुद्धिः कः कीदृक्कर्मेत्यव्यापृतबुद्धिः सर्वत्र
-रागद्वेषशून्यो विशिष्यते सर्वत उत्कृष्टो भवति। विमुच्यते इति वा पाठः।
+॥6.9॥ सुहृन्-मित्रादिषु सम-बुद्धिस् तु सर्व-योगि-श्रेष्ठ इत्य् आह
+सुहृत् प्रत्य्-उपकारम् अनपेक्ष्य  
+पूर्व-स्नेहं संबन्धं च विनैवोपकर्ता।  
+मित्रं
+स्नेहेनोपकारकः।  
+अरिः स्व-कृतापकारम् अनपेक्ष्य स्वभावक्रौर्येणापकर्ता।
+उदासीनो विवदमानयोर् उभयोर् अप्य् उपेक्षकः।  
+मध्यस्थो विवदमानयोर् उभयोर् अपि हितैषी।
+द्वेष्यः स्व-कृतापकारमपेक्ष्यापकर्ता।  
+बन्धुः संबन्धेनोपकर्ता।  
+एतेषु
+साधुषु शास्त्र-विहितकारिषु पापेषु शास्त्र-प्रतिषिद्ध-कारिष्वपि।
+चकाराद् अन्येषु च सर्वेषु सम-बुद्धिः कः कीदृक्-कर्मेत्यव्यापृत-बुद्धिः सर्वत्र
+राग-द्वेष-शून्यो विशिष्यते सर्वत उत्कृष्टो भवति।  
+विमुच्यते इति वा पाठः।
 </details>
-
 
 <details><summary>मूलम् - ९</summary>
 
@@ -149,15 +383,47 @@ He is esteemed, who is of the same mind to the good-hearted, friends, foes, the 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-सुहृदिति । सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु प्रत्युपकारमनपेक्ष्यैवोपकर्ता सुहृत् । ‘ददाति प्रतिगृह्णाति’ इत्याद्युक्तलक्षणलक्षितं मित्रम् । परोक्षाऽपरोक्षयोरपकर्ताऽरिः शत्रुः । अप्रियवादित्वात् द्वेष्टुं योग्यो द्वेष्यः । वादिप्रतिवादिनोः समो मध्यस्थः । सर्वत्रोपेक्षावानुदासीनः । बन्धवो बान्धवास्तेषु प्राणान्तयेपि ये स्वधर्मं न त्यजन्ति शास्त्रानुवर्तिनस्ते साधवस्तेष्वपि निषिद्धकारिणो दुराचाररताः पापास्तेषु च संन्यासात्पूर्वमुक्तगुणविशिष्टेष्वपि सुहृदादिपापिष्ठान्तेषु जनेषु योगारूढस्य ब्रह्मविदो यतेस्तत्तन्नामरूपजातिगुणक्रियाग्रहणेन विनैव समबुद्धिः सर्वत्र ब्रह्मबुद्धिर्विशिष्यते । क्वचिदापाततो मृदि घटबुद्धिवत्पदार्थबुद्धौ जातायामप्युत्तरक्षणे तां बाधित्वा घटे मृद्बुद्धिवत्सर्वत्र ब्रह्मबुद्धिरेव विशेषायते । ब्रह्मप्रत्यय एवाबाध्यमानः स्थिरीभवतीत्यर्थः । समबुद्धिविमुच्यत इति पाठे तु समबुद्धिरिति प्रथमान्तं पदं विशेषणम् । समा समाकारतामापन्ना सदा सर्वत्र ब्रह्ममात्रग्राहिणी बुद्धिर्यस्य स समबुद्धिर्विमुच्यते । सुहृदादिषु सर्वत्र सदा ब्रह्मैव यः पश्यति स मुक्तो भवतीत्यर्थः ।  
-यतो योगारूढस्यैवाप्रतिबद्धज्ञानं सर्वत्र ब्रह्मदर्शनं मुक्तिश्च नान्यस्यातो मुमुक्षुणा श्रवणमननाभ्यां विज्ञातात्मतत्त्वेन यतिनैतावन्मात्रेणैव कृतार्थोऽस्मीत्युऽस्मितां त्यक्त्वा ज्ञानस्याप्रतिबद्धत्वाय समाधिरवश्यं कर्तव्य इति तत्कर्तुः समाव्यङ्गानि सूचयन्समाधिं विदधाति—
+सुहृद् इति ।  
+सुहृन्-मित्रार्युदासीनम् अध्यस्थ–द्वेष्यबन्धुषु प्रत्य्-उपकारमनपेक्ष्यैवोपकर्ता सुहृत् ।  
+ऽददाति प्रतिगृह्णातिऽ इत्याद्य्-उक्त-लक्षण-लक्षितं मित्रम् ।  
+परोक्षा ऽपरोक्षयोर् अपकर्ताऽरिः शत्रुः ।  
+अप्रिय-वादित्वात् द्वेष्टुं योग्यो द्वेष्यः ।  
+वादि-प्रतिवादिनोः समो मध्यस्थः ।  
+सर्वत्रोपेक्षावान् उदासीनः ।  
+बन्धवो बान्धवास्तेषु प्राणान्तयेपि ये स्व-धर्मं न त्यजन्ति शास्त्रानुवर्तिनस् ते साधवस्तेष्व् अपि  
+निषिद्धकारिणो दुराचार-रताः पापास्तेषु च संन्यासात्  
+पूर्वम् उक्त-गुण-विशिष्टेष्व् अपि सुहृद्-आदि-पापिष्ठान्तेषु जनेषु  
+योगारूढस्य ब्रह्म-विदो यतेस्तत्तन्-नाम-रूप-जाति-गुण-क्रियाग्रहणेन विनैव सम-बुद्धिः सर्वत्र ब्रह्म-बुद्धिर् विशिष्यते ।  
+क्वचिद् आपाततो मृदि घट-बुद्धिवत्पदार्थ-बुद्धौ जातायामप्युत्तर-क्षणे तां बाधित्वा घटे  
+मृद्बुद्धिवत्सर्वत्र ब्रह्म-बुद्धिर् एव विशेषायते ।  
+ब्रह्म-प्रत्यय एवाबाध्यमानः स्थिरीभवतीत्यर्थः ।  
+सम-बुद्धि-विमुच्यत इति पाठे तु सम-बुद्धिर् इति प्रथमान्तं पदं विशेषणम् ।  
+समा समाकारतामापन्ना सदा सर्वत्र ब्रह्म-मात्र-ग्राहिणी बुद्धिर् यस्य स सम-बुद्धिर् विमुच्यते ।  
+सुहृदादिषु सर्वत्र सदा ब्रह्मैव यः पश्यति स मुक्तो भवतीत्यर्थः ।  
+यतो योगारूढस्यैवाप्रतिबद्ध-ज्ञानं सर्वत्र ब्रह्म-दर्शनं मुक्तिश् च नान्यस्यातो मुमुक्षुणा श्रवणम् अन-नाभ्यां विज्ञातात्म-तत्त्वेन  
+यतिनैतावन्मात्रेणैव कृतार्थोऽस्मीत्युऽस्मितां त्यक्त्वा  
+ज्ञानस्याप्रतिबद्धत्वाय समाधिर् अवश्यं कर्तव्य इति तत्-कर्तुः समाव्यङ्गानि सूचयन्समाधिं विदधाति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-सुहृदिति । पूर्वार्धमेकं पदम् । प्रत्युपकारनैरपेक्ष्येणोपकर्ता सुहृत् । स्नेहपाशत उपकर्ता मित्रम् । सदा रन्ध्रान्वेषणपूर्वकमपकार्यरिरः । स्वकार्याभा  
-वतः सर्वत्रोपेक्षावानुदासीनः । परस्परक्रौर्येण मिथो विवदमानयोः अपक्षपाती मध्यस्थः । स्वापकारित्वेन निग्रहीतव्यो द्वेष्यः । स्वापत्काले यथाबलं स्वापन्मोचको बन्धुः । तेषु सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु शास्त्रार्थानुकारिषु साधुष्वपि शास्त्रार्थप्रतिषिद्धकारिषु पापेषु च स्वात्तौपाधिकगुणवैचित्र्यादुच्चनीचभावं गतेष्वपि तदधिष्ठानचैतन्यस्य निरूपाधिकत्वेन निर्गुणत्वादिति भावनया समरागद्वेषमूलविषमभावविरला बुद्धिः यस्य सो ऽयं समबुद्धिः योगी योगारूढः साधकेभ्यो विशिष्यते । तत्साधनेभ्यो ऽन्तरङ्गसाधनानुष्ठातृत्वादित्यर्थः ।  
-एवंभूतसमत्वबुद्ध्युपैययोगलक्षणमाह—योगीति त्रयोविंशत्या श्लोकैः ।
+सुहृद् इति ।  
+पूर्वार्धमेकं पदम् ।  
+प्रत्य्-उपकारनैरपेक्ष्येणोपकर्ता सुहृत् ।  
+स्नेह-पाशत उपकर्ता मित्रम् ।  
+सदा रन्ध्रान्वेषण-पूर्वकम् अपकार्यरिरः ।  
+स्व-कार्याभा  
+वतः सर्वत्रोपेक्षावानुदासीनः ।  
+परस्पर-क्रौर्येण मिथो विवदमानयोः अपक्षपाती मध्यस्थः ।  
+स्वाप-कारित्वेन निग्रहीतव्यो द्वेष्यः ।  
+स्वापत्-काले यथाबलं स्वापन्-मोचको बन्धुः ।  
+तेषु सुहृन्-मित्रार्य्-उदासीनमध्यस्थ–द्वेष्यबन्धुषु शास्त्रार्थानुकारिषु  
+साधुष्वपि शास्त्रार्थ-प्रतिषिद्धकारिषु पापेषु च स्वात्तौपाधिक-गुण-वैचित्र्याद् उच्चनीच-भावं गतेष्व् अपि  
+तद् अधिष्ठान-चैतन्यस्य निरूपाधिकत्वेन निर्गुणत्वाद् इति भावनया समराग-द्वेष-मूल-विषम-भाव-विरला  
+बुद्धिः यस्य सो ऽयं सम-बुद्धिः योगी योगारूढः साधकेभ्यो विशिष्यते ।  
+तत्-साधनेभ्यो ऽन्तरङ्ग-साधनानुष्ठातृत्वादित्यर्थः ।  
+एवंभूतसमत्वबुद्ध्युपैययोगलक्षणमाह—योगीति त्रयो विंशत्या श्लोकैः ।
+</details>
 </details>
 </details>
 
@@ -442,3 +708,21 @@ And he is esteemed highest, who thinks alike about well-wishers, friends, and en
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P389]] SLOKAM 9  
+सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु।  
+साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते॥  
+suhrt mitra ari udAsIna madhyastha dveshya bandhushu ।  
+sAdhushu api ca pApeshu samabuddhi: viSishyate ॥  
+Meaning:  
+
+The yogi who has equanimity towards a well-wisher, friend, enemy, the indifferent, the neutral, those who hate and the relatives and also towards the good and the sinners, excels.
+
+Comments: In chapter two, sloka 48, KrshNa said 'samatvam yoga ucyate' - Yoga is equanimity. This is denoted by samabuddhi here. KrshNa was going to elaborate on the practice of the yoga of meditation for which the requisites have been described in the foregoing slokAs. After saying that one must have the same attitude towards the opposites and remain calm under all circumstances, now the concept is extended to include the nonchalance towards all, friend and foe!
+
+A suhrd is one who does good without expecting anything in return. While mitra is one who befriends for a purpose. ari is an enemy or adversary and udAsIna is an indifferent person. madhyastha is a mediator, dveshya is one who hates you and bandhu is a relation. In short he treats all alike without having likes and dislikes. It is interesting to note that the words mitra and ari are juxtaposed with one another and so are the words dveshya and bandhu. This implies that the pairs are interchangeable. A mitra who is friendly for some specific purpose can become an ari, an adversary when the purpose is not fulfilled. Similarly a [[P390]] bandhu will soon become dveshya. One who shows bitterness or hatred towards you is often a relative as we see around us in this world. As these characteristics belong to the non-self, the yogi, who is united with his Self is not bothered about it. He ignores the container and sees only the content 'suhrd!" (swAmi deSikan)
+
+So long KrshNa has been elaborating on the state of yogArUDha, the one who has scaled the heights of meditation. Now He starts to give the guidelines to reach that state, namely the discipline to be followed by an Arurukshu, one who is desirous of reaching that state.
+</details>

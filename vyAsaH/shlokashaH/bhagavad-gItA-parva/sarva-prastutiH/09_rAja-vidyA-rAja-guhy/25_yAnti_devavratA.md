@@ -16,9 +16,11 @@ title = "25 यान्ति देवव्रता"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/25_yAnti_devavratA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यान्ति देवव्रता देवान् पितॄन्यान्ति पितृव्रताः।  
 भूतानि यान्ति भूतेज्या यान्ति मद्याजिनोऽपि माम्॥9.25॥
+</details>
 </details>
 
 </div>
@@ -26,29 +28,584 @@ title = "25 यान्ति देवव्रता"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/25_yAnti_devavratA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 अहो महद् इदं वैचित्र्यं  
-यद् एकस्मिन् एव कर्मणि वर्तमानाः  
+यद् एकस्मिन्न् एव कर्मणि वर्तमानाः  
 सङ्कल्प-मात्र-भेदेन केचिद् अत्यल्प-फल-भागिनः, च्यवन-स्वभावाश् च भवन्ति;  
-केचन अनवधिकातिशयानन्द-परम-पुरुष-प्राप्ति-रूप-फल-भागिनो ऽपुनर्-आवर्त्तिनश् च भवन्ति; इत्य् आह --
+केचनानवधिकातिशयानन्द-परम-पुरुष-प्राप्ति-रूप-फल-भागिनो ऽपुनर्-आवर्त्तिनश् च भवन्ति; इत्य् आह --
 
-॥9.25॥ व्रतशब्दः सङ्कल्पवाची; **देवव्रताः** दर्शपौर्णमासादिभिः कर्मभिर् इन्द्रादीन् यजामः; इति इन्द्रादियजनसङ्कल्पाः; ये ते इन्द्रादि**देवान् यान्ति। ये च पितृयज्ञादिभिः पितॄन् यजामः; इति पितृयजनसङ्कल्पाः; ते** पितॄन् यान्ति। ये च यक्षरक्षः पिशाचादीनि भूतानि यजामः; इति भूतयजनसङ्कल्पाः; ते **भूतानि यान्ति। ये तु तैर् एव यज्ञैर् देवपितृभूतशरीरकं परमात्मानं भगवन्तं वासुदेवं यजाम इति मां यजन्ते ते** मद्याजिनः माम् एव यान्ति। देवादिव्रता देवादीन् प्राप्य तैः सह परिमितं भोगं भुक्त्वा तेषां विनाशकाले तैः सह विनष्टा भवन्ति मद्याजिनस् तु माम् अनादिनिधनं सर्वज्ञं सत्यसङ्कल्पम् अनवधिकातिशयासङ्ख्येयकल्याणगुणगणमहोदधिम् अनवधिकातिशयानन्दं प्राप्य न पुन निवर्तन्ते इत्यर्थः। मद्याजिनाम् अयम् अपि विशेषो ऽस्ति इत्य् आह --
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥9.25॥ एकस्यैव कर्मणः कथं भोग-मोक्ष-विरुद्ध-फल-साधनत्वम् इत्य् अत्र  
+सङ्कल्पाख्य-सहकारि-वैचित्र्यात् तद्-उपपत्तिर् इति  
+प्राप्य-वैषम्यं **यान्ति** इति श्लोकेन प्रदर्श्यत इत्य् अभिप्रायेणाह -- **अहो महद्** इति।  
+सङ्कल्प-भेदाद् विचित्र-फल-साधनत्वं ज्योतिष्टोमादिष्व् अपि सिद्धम्।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+॥9.25॥ व्रत-शब्दः सङ्कल्प-वाची;
 
-॥9.25॥ एकस्यैव कर्मणः कथं भोगमोक्षविरुद्धफलसाधनत्वम् इत्यत्र सङ्कल्पाख्यसहकारिवैचित्र्यात्तदुपपत्तिरिति प्राप्यवैषम्यंयान्ति इति श्लोकेन प्रदर्श्यत इत्यभिप्रायेणाहअहो महदिति। सङ्कल्पभेदाद्विचित्रफलसाधनत्वं ज्योतिष्टोमादिष्वपि सिद्धम्। व्रतशब्दः सङ्कल्पवाचीति अत्र सङ्कल्पविशेषाद्धि फलभेद इति भावः। देवव्रताः इत्यादौ यजनम्भूतेज्याः इत्यत्र व्रतं चापेक्षया मेलितम्। भूतशब्दस्यात्र प्राणिमात्रादिपरत्वव्युदासेन राजसतामसयाज्यवर्गप्रदर्शनाययक्षेत्यादिकम्। न देवयजनपितृयजनादिवत् क्रियास्वरूपभेदोऽत्रेति ज्ञापनायतैरेवेत्युक्तम्। वाक्यान्तरविहितदेवयजनाद्यनुवादेन फलविशेषोऽत्र प्रदर्श्यते; न तु ज्योतिष्टोमादिवाक्यवत्फलार्थोपायविधानं क्रियत इति ज्ञापनाय यत्तच्छब्दविन्यासेन व्याख्यातम्। देवेषु व्रतं येषां ते देवव्रताः भूतानुद्दिश्येज्या येषां ते भूतेज्याः। तत्तत्प्राप्यभेदवचनं तत्तत्समानदेशकालसमानभोगत्वार्थमिति दर्शयतिदेवादिव्रता इति। अनादिनिधनमित्यनेन प्राप्यानित्यत्वनिबन्धनायाः पुनरावृत्तेः प्रतिक्षेपःसर्वज्ञमित्यनेन विरोध्यज्ञाननिमित्तायाःसत्यसङ्कल्पमित्यनेन त्वशक्तिमूलाया भगवत्स्वातन्त्र्यशङ्क्तितायाश्च। भक्तान्नावर्तयेयम् इत्यपि सङ्कल्पोऽस्य सत्य इति भावः। स्वरूपतश्च परिमितत्वप्रयुक्तभोगाल्पत्वव्युदासायअनवधिकेत्यादि विशेषणद्वयम्। एतेनान्यवैतृष्ण्यहेतुतया स्वेच्छोपाधिकपुनरावृत्तिव्युदासः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-9.25 The term 'Vrata' in the text denotes will, intention or motive. Those who intend to worship gods, like Indra and others with the resolution, 'Let us worship Indra and other gods by ceremonies like the new moon and full moon sacrifices' - such worshippers go to Indra and other gods. Those who intend worshipping manes, resolving 'Let us worship the manes through sacrifices,' - such worshippers go to the manes or others resolving - 'Let us worship the Yaksas, Raksasas,' Pisacas and other evil spirits' - they go to them. But those who, with the same rites of worship, worship Me with the intention, 'Let us worship Lord Vasudeva, the Supreme Self, whose body is constituted of gods, the manes and the evil spirits' - they are My worshippers and they reach Me only. Those who intend worshipping gods etc., attain gods etc. After sharing limited enjoyment with them, they are destroyed with them when the time comes for their destruction. But My worshippers attain Me, who has no beginning or end, who is omniscient, whose will is unfailingly effective, who is a great ocean of innumerable auspicious attributes of unlimited excellence and whose bliss too is of limitless excellence. They do not return to Samsara. Such is the meaning. Sri Krsna continues to say, 'There is also another distinguishing characteristic of My worshippers.'
+The term 'Vrata' in the text denotes will, intention or motive.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**व्रत-शब्दः सङ्कल्प-वाची** इति -- अत्र सङ्कल्प-विशेषाद् धि फल-भेद इति भावः।
+</details>
+</details>
+
+**देवव्रताः** दर्श-पौर्णमासादिभिः कर्मभिर् इन्द्रादीन् यजामहे इति इन्द्रादि-यजन-सङ्कल्पा ये, ते इन्द्रादीन् **देवान् यान्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Those who intend to worship gods, like Indra and others with the resolution, 'Let us worship Indra and other gods by ceremonies like the new moon and full moon sacrifices' - such worshippers go to Indra and other gods.
+</details>
+</details>
+
+ये च पितृ-यज्ञादिभिः पितॄन् यजामहे इति पितृ-यजन-सङ्कल्पास् ते **पितॄन् यान्ति।**  
+ये च यक्ष-रक्षः-पिशाचादीनि भूतानि यजामहे इति भूत-यजन-सङ्कल्पास् ते **भूतानि यान्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Those who intend worshipping manes, resolving 'Let us worship the manes through sacrifices,' - such worshippers go to the manes or others resolving - 'Let us worship the Yaksas, Raksasas,' Pisacas and other evil spirits' - they go to them.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**देवव्रताः** इत्यादौ यजनं, **भूतेज्याः** इत्यत्र व्रतं चापेक्षया मेलितम्।  
+भूत-शब्दस्यात्र प्राणि-मात्रादि-परत्व-व्युदासेन राजस-तामस-याज्य-वर्ग-प्रदर्शनाय **यक्षेत्यादिकम्**।
+</details>
+</details>
+
+ये तु तैर् एव यज्ञैर् देव-पितृ-भूत-शरीरकं परमात्मानं भगवन्तं वासुदेवं यजामहे इति मां यजन्ते, ते **मद्याजिनो माम् एव यान्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+But those who, with the same rites of worship, worship Me with the intention, 'Let us worship Lord Vasudeva, the Supreme Self, whose body is constituted of gods, the manes and the evil spirits' - they are My worshippers and they reach Me only.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+न देव-यजन-पितृ-यजनादिवत् क्रिया-स्वरूप-भेदो ऽत्रेति ज्ञापनाय **तैर् एवेत्य्** उक्तम्।  
+वाक्यान्तर-विहित-देव-यजनाद्य्-अनुवादेन फल-विशेषो ऽत्र प्रदर्श्यते;  
+न तु ज्योतिष्टोमादि-वाक्यवत् फलार्थोपाय-विधानं क्रियत इति ज्ञापनाय यत्-तच्-छब्द-विन्यासेन व्याख्यातम्।  
+देवेषु व्रतं येषां ते **देवव्रताः**,  
+भूतान् उद्दिश्येज्या येषां ते **भूतेज्याः**।
+</details>
+</details>
+
+देवादि-व्रता देवादीन् प्राप्य तैः सह परिमितं भोगं भुक्त्वा तेषां विनाश-काले तैः सह विनष्टा भवन्ति;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Those who intend worshipping gods etc., attain gods etc. After sharing limited enjoyment with them, they are destroyed with them when the time comes for their destruction.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+तत्-तत्-प्राप्य-भेद-वचनं तत्-तत्-समान-देश-काल-समान-भोगत्वार्थम् इति दर्शयति -- **देवादिव्रता** इति।
+</details>
+</details>
+
+मद्याजिनस् तु माम् अनादि-निधनं सर्वज्ञं सत्य-सङ्कल्पम् अनवधिकातिशयासङ्ख्येय-कल्याण-गुण-गण-महोदधिम्  
+अनवधिकातिशयानन्दं प्राप्य न पुनर् निवर्तन्ते इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+But My worshippers attain Me, who has no beginning or end, who is omniscient, whose will is unfailingly effective, who is a great ocean of innumerable auspicious attributes of unlimited excellence and whose bliss too is of limitless excellence. They do not return to Samsara. Such is the meaning.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अनादि-निधनम्** इत्य् अनेन प्राप्यानित्यत्व-निबन्धनायाः पुनरावृत्तेः प्रतिक्षेपः;  
+**सर्वज्ञम्** इत्य् अनेन विरोध्य्-अज्ञान-निमित्तायाः;  
+**सत्य-सङ्कल्पम्** इत्य् अनेन त्व् अशक्ति-मूलाया भगवत्-स्वातन्त्र्य-शङ्कितायाश् च।  
+"भक्तान् नावर्तयेयम्" इत्य् अपि सङ्कल्पो ऽस्य सत्य इति भावः।  
+स्वरूपतश् च परिमितत्व-प्रयुक्त-भोगाल्पत्व-व्युदासाय **अनवधिकेत्यादि** विशेषण-द्वयम्।  
+एतेनान्य-वैतृष्ण्य-हेतुतया स्वेच्छोपाधिक-पुनरावृत्ति-व्युदासः।
+</details>
+</details>
+
+मद्याजिनाम् अयम् अपि विशेषो ऽस्तीत्य् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna continues to say, 'There is also another distinguishing characteristic of My worshippers.'
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'To the Devasfootnote{Celestial beings.} go the devotees of the Devas'; to the Pitṛisfootnote{The Manes or the Lords of ancestors next to the Rishis (vide Manu III-194 to 201).} go the devotees of the Pitṛis ; to the Bhūtas go the worshippers of the Bhūtas, and My worshippers indeed to Myself (go).'footnote{Vide Bhāg : III-32 to 35.}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P58]] Sloka 9.25
+
+अहो  
+अहो महद्  
+महद्  
+महद् इदंदंदंदं वैचित्र्यं  
+वैचित्र्यं  
+वैचित्र्यं यद्  
+यद्  
+यद् एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् एव  
+एव  
+एव कर्मणि  
+कर्मणि  
+कर्मणि वर्तमानाः  
+वर्तमानाः  
+वर्तमानाः संकल्पमात्रभेदेन  
+संकल्पमात्रभेदेन  
+संकल्पमात्रभेदेन केचिद्  
+केचिद्  
+केचिद् अत्यल्पफलभागिनः  
+अत्यल्पफलभागिनः  
+अत्यल्पफलभागिनः च्यवनस्वभावाः  
+च्यवनस्वभावाः  
+च भवन्ति  
+भवन्ति  
+भवन्ति, , , , केचन  
+केचन  
+केचन अनवधिकातिशयानन्दपरमपुरुषप्राप्ति  
+अनवधिकातिशयानन्दपरमपुरुषप्राप्ति  
+अनवधिकातिशयानन्दपरमपुरुषप्राप्ति-रूपफलभागिनः  
+रूपफलभागिनः  
+रूपफलभागिनः अपुनरावर्त्तिनः  
+अपुनरावर्त्तिनः  
+अपुनरावर्त्तिनः च भवन्ति  
+भवन्ति  
+भवन्ति, , , , इति  
+इति  
+इति आह  
+आह  
+आह –  
+
+This great wonder is most surprising! That is performing the This great wonder is most surprising! That is performing the same karma, due to the difference same karma, due to the difference in mere sankalpa, some become beneficiaries of very meager fruits and of the nature of falling down from their attainment while some get to attain the Supreme, down from their attainment while some get to attain the Supreme, Parama arama arama Purusha, which is of urusha, which is of the form of unsurpassed u the form of unsurpassed ultimate ltimate ltimate bliss and they attain the state of non bliss and they attain the state of non bliss and they attain the state of non-return to this world for return to this world for ever.
+
+The doubt here is how can the same karma be the means to enjoyments in this world and libration also? Answer is it becomes possible due to the wonderful nature of the sankalpa which differs for each. The difference in attainment is due to the difference in sankalpa. It is well established in Yagas such as Jyotishtoma and others that difference in sankalpa begets
+
+different results. ज्योतिष्टोमेन स्वर्गकामो यजेत it is said. One who desires to attain svarga needs to  
+
+perform Jyotishtoma yaga. But if one wants to perform the same without expecting anything, then the sankalpa has to be according to that and he will not get the fruits. The wonderful nature of sankalpa is such that the same karma can be performed for different results.
+
+यान्ति  
+यान्ति देवव्रता  
+देवव्रता  
+देवव्रता देवान्पितॄन्  
+देवान्पितॄन्  
+देवान्पितॄन् यान्ति  
+यान्ति  
+यान्ति पितृव्रताः  
+पितृव्रताः  
+पितृव्रताः ।  
+
+Page 58 of 88
+
+[[P59]] भूतानि  
+भूतानि यान्ति  
+यान्ति  
+यान्ति भूतेज्या  
+भूतेज्या  
+भूतेज्या यान्ति  
+यान्ति  
+यान्ति मद्याजिनोऽपि  
+मद्याजिनोऽपि  
+मद्याजिनोऽपि माम्  
+माम्  
+माम् ।।।।।।।। 25 ॥  
+25 ॥  
+देवव्रता: Those who perform Yagas keeping in mind the object of worship as Indra and other  
+Gods देवान् यान्ति they attain those respective Gods. पितृव्रता: Those who perform Yagas keeping  
+in mind the pitrus पितॄन् यान्ति they attain those respective pitrus. भूतेज्या: Those worshipping  
+bhutas भूतानि यान्ति attain those bhutas. मद्याजिन: While those who worship ME with the very  
+same Yagas माम् अपि यान्ति attain ME only.  
+व्रतशब्दः  
+व्रतशब्दः संकल्पवाची  
+संकल्पवाची  
+संकल्पवाची । देवव्रताः  
+देवव्रताः  
+देवव्रताः - दर्शपौर्णमासादिभिः  
+दर्शपौर्णमासादिभिः  
+दर्शपौर्णमासादिभिः कर्मभिः  
+कर्मभिः  
+कर्मभिः इन्द्रादीन्  
+इन्द्रादीन्  
+इन्द्रादीन् यजामहे  
+यजामहे  
+यजामहे इति  
+इति  
+इति इन्द्रादि  
+इन्द्रादि  
+इन्द्रादि-यजनसंकल्पाः  
+यजनसंकल्पाः  
+यजनसंकल्पाः येयेयेये, , , , तेतेतेते  
+इन्द्रादिदेवान्  
+इन्द्रादिदेवान् यान्ति  
+यान्ति  
+यान्ति । येयेयेये च पितृयज्ञादिभिः  
+पितृयज्ञादिभिः  
+पितृयज्ञादिभिः पितॄन्  
+पितॄन्  
+पितॄन् यजामहे  
+यजामहे  
+यजामहे इति  
+इति  
+इति पितृयजनसंकल्पाः  
+पितृयजनसंकल्पाः  
+पितृयजनसंकल्पाः, , , , तेतेतेते पितॄ  
+पितॄ  
+पितॄन्न्न्न् यान्ति  
+यान्ति  
+यान्ति । येयेयेये च  
+यक्षरक्षःपिशाचादीनि  
+यक्षरक्षःपिशाचादीनि भूतानि  
+भूतानि  
+भूतानि यजामहे  
+यजामहे  
+यजामहे इति  
+इति  
+इति भूतयजनसंकल्पाः  
+भूतयजनसंकल्पाः  
+भूतयजनसंकल्पाः, , , , तेतेतेते भूतानि  
+भूतानि  
+भूतानि यान्ति  
+यान्ति  
+यान्ति । येयेयेये तुतुतुतु तैः  
+तैः  
+तैः एव  
+एव  
+एव यज्ञैः  
+यज्ञैः  
+यज्ञैः देव  
+देव  
+देव पितृ  
+पितृ  
+पितृ भूत  
+भूत  
+भूत शरीरकं  
+शरीरकं  
+परमात्मानं  
+परमात्मानं भगवन्तं  
+भगवन्तं  
+भगवन्तं वासुदेवं  
+वासुदेवं  
+वासुदेवं यजामहे  
+यजामहे  
+यजामहे इति  
+इति  
+इति मां  
+मां  
+मां यजन्ते  
+यजन्ते  
+यजन्ते, , , , तेतेतेते मद्याजिनो  
+मद्याजिनो  
+मद्याजिनो माम्  
+माम्  
+माम् एव  
+एव  
+एव यान्ति  
+यान्ति  
+यान्ति । देवादिव्रता  
+देवादिव्रता  
+देवादिव्रता देवादीन्  
+देवादीन्  
+देवादीन् प्राप्य  
+प्राप्य  
+प्राप्य तैः  
+तैः  
+तैः सह  
+सह  
+परिमितं  
+परिमितं भोगं  
+भोगं  
+भोगं भुक्त्वा  
+भुक्त्वा  
+भुक्त्वा तेषां  
+तेषां  
+तेषां विनाशकाले  
+विनाशकाले  
+विनाशकाले तैः  
+तैः  
+तैः सह  
+सह  
+सह विनष्टा  
+विनष्टा  
+विनष्टा भवन्ति  
+भवन्ति  
+भवन्ति । मद्याजिनः  
+मद्याजिनः  
+मद्याजिनः तुतुतुतु माम्  
+माम्  
+माम् अनादिनिधनं  
+अनादिनिधनं  
+अनादिनिधनं सर्वज्ञं  
+सर्वज्ञं  
+सर्वज्ञं सत्यसंकल्पं  
+सत्यसंकल्पं  
+अनवधिकातिशयासंख्येयकल्याण  
+अनवधिकातिशयासंख्येयकल्याण-गुणगणमहोदधिम्  
+गुणगणमहोदधिम्  
+गुणगणमहोदधिम् अनवधिकातिशयानन्दं  
+अनवधिकातिशयानन्दं  
+अनवधिकातिशयानन्दं प्राप्य  
+प्राप्य  
+प्राप्य न पुनः  
+पुनः  
+पुनः निवर्तन्ते  
+निवर्तन्ते  
+निवर्तन्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+व्रतशब्दः  
+व्रतशब्दः संकल्पवाची  
+संकल्पवाची  
+संकल्पवाची – The word  
+
+The word
+
+The word व्रत  
+व्रत  
+व्रत here means  
+
+here means
+
+here means सङ्कल्प  
+सङ्कल्प  
+सङ्कल्प. . . . Before any karma, sankalpa is done.  
+
+Before any karma, sankalpa is done.
+
+There the person doing the sankalpa declares the purpose for which the karma is being done. The benefits or fruits would be according to what is desired and expressed thus. The karma itself does not give the fruits. The itself does not give the fruits. The deity who is worshipped, being pleased with the worship, deity who is worshipped, being pleased with the worship, bestows the fruits to the performer as desired.
+
+देवव्रताः  
+देवव्रताः - दर्शपौर्णमासादिभिः  
+दर्शपौर्णमासादिभिः  
+दर्शपौर्णमासादिभिः कर्मभिः  
+कर्मभिः  
+कर्मभिः इन्द्रादीन्  
+इन्द्रादीन्  
+इन्द्रादीन् यजामहे  
+यजामहे  
+यजामहे इति  
+इति  
+इति इन्द्रादि  
+इन्द्रादि  
+इन्द्रादि-यजनसंकल्पाः  
+यजनसंकल्पाः  
+यजनसंकल्पाः येयेयेये, , , , तेतेतेते इन्द्रादिदेवान्  
+इन्द्रादिदेवान्  
+इन्द्रादिदेवान् यान्ति  
+यान्ति  
+यान्ति –  
+
+Those who do sankalpa that they ar Those who do sankalpa that they are worshipping Indra and other deities with the karmas such e worshipping Indra and other deities with the karmas such as Darsha, Purnamasa and others attain the respective deities.
+
+येयेयेये च पितृयज्ञादिभिः  
+पितृयज्ञादिभिः  
+पितृयज्ञादिभिः पितॄन्  
+पितॄन्  
+पितॄन् यजामहे  
+यजामहे  
+यजामहे इति  
+इति  
+इति पितृयजनसंकल्पाः  
+पितृयजनसंकल्पाः  
+पितृयजनसंकल्पाः, , , , तेतेतेते पितॄन्  
+पितॄन्  
+पितॄन् यान्ति  
+यान्ति  
+यान्ति – Those who do sankalpa to  
+
+Those who do sankalpa to worship Pitrus with pitruyajna and worship Pitrus with pitruyajna and others, they attain Pitru saayujya. others, they attain Pitru saayujya.
+
+येयेयेये च यक्षरक्षःपिशाचादीनि  
+यक्षरक्षःपिशाचादीनि  
+यक्षरक्षःपिशाचादीनि भूतानि  
+भूतानि  
+भूतानि यजामहे  
+यजामहे  
+यजामहे इति  
+इति  
+इति भूतयजनसंकल्पाः  
+भूतयजनसंकल्पाः  
+भूतयजनसंकल्पाः, , , , तेतेतेते भूतानि  
+भूतानि  
+भूतानि यान्ति  
+यान्ति  
+यान्ति – The word  
+
+The word
+
+The word भूत  
+भूत  
+भूत in another  
+
+in another context means
+
+context means भूतं  
+भूतं  
+भूतं स्थावरजङ्गमम्स्  
+थावरजङ्गमम्स्  
+थावरजङ्गमम् – movables and immovables. But here it means the specific  
+
+movables and immovables. But here it means the specific class of beings such as
+
+class of beings such as यक्ष  
+यक्ष  
+यक्ष, , , , रक्षस्  
+रक्षस्  
+रक्षस्, , , , पिशाच  
+पिशाच  
+पिशाच and others. And those who decide that they want to  
+
+and others. And those who decide that they want to worship such bhutas attain the respective bhutas.
+
+Page 59 of 88
+
+[[P60]] येयेयेये तुतुतुतु तैः  
+तैः  
+तैः एव  
+एव  
+एव यज्ञैः  
+यज्ञैः  
+यज्ञैः देव  
+देव  
+देव पितृ  
+पितृ  
+पितृ भूत  
+भूत  
+भूत शरीरकं  
+शरीरकं  
+शरीरकं परमात्मानं  
+परमात्मानं  
+परमात्मानं भगवन्तं  
+भगवन्तं  
+भगवन्तं वासुदेवं  
+वासुदेवं  
+वासुदेवं यजामहे  
+यजामहे  
+यजामहे इति  
+इति  
+इति मां  
+मां  
+मां यजन्ते  
+यजन्ते  
+यजन्ते, , , , तेतेतेते मद्याजिनो  
+मद्याजिनो  
+मद्याजिनो माम्  
+माम्  
+माम् एव  
+एव  
+यान्ति  
+यान्ति – While those who d  
+
+While those who d While those who do sankalpa that we are worshipping Bhagavan Vasudeva who is o sankalpa that we are worshipping Bhagavan Vasudeva who is Paramatman, who has Devas, Pitrus and Bhutas as HIS body and perform the very same Yajnas, the become my worshippers even though they are performing devayajna etc. and attain ME only.
+
+देवादिव्रता  
+देवादिव्रता देवादीन्  
+देवादीन्  
+देवादीन् प्राप्य  
+प्राप्य  
+प्राप्य तैः  
+तैः  
+तैः सह  
+सह  
+सह परिमितं  
+परिमितं  
+परिमितं भोगं  
+भोगं  
+भोगं भुक्त्वा  
+भुक्त्वा  
+भुक्त्वा तेषां  
+तेषां  
+तेषां विनाशकाले  
+विनाशकाले  
+विनाशकाले तैः  
+तैः  
+तैः सह  
+सह  
+सह विनष्टा  
+विनष्टा  
+विनष्टा भवन्ति  
+भवन्ति  
+भवन्ति – Those who  
+
+Those who worship Devas with the sankalpa they are worshipping those respective Devas only, attain their lokas and having attained them they enjoy limited pleasures along lokas and having attained them they enjoy limited pleasures along with them and when the with them and when the devas etc perish, along with them their worshippers who have attained them also perish.
+
+मद्याजिनः  
+मद्याजिनः तुतुतुतु माम्  
+माम्  
+माम् अनादिनिधनं  
+अनादिनिधनं  
+अनादिनिधनं सर्वज्ञं  
+सर्वज्ञं  
+सर्वज्ञं सत्यसंकल्पं  
+सत्यसंकल्पं  
+सत्यसंकल्पं अनवधिकातिशयासंख्येयकल्याण  
+अनवधिकातिशयासंख्येयकल्याण  
+अनवधिकातिशयासंख्येयकल्याण-गुणगणमहोदधिम्  
+गुणगणमहोदधिम्  
+अनवधिकातिशयानन्दं  
+अनवधिकातिशयानन्दं प्राप्य  
+प्राप्य  
+प्राप्य न पुनः  
+पुनः  
+पुनः निवर्तन्ते  
+निवर्तन्ते  
+निवर्तन्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – While those who worship ME, they attain ME who is  
+
+While those who worship ME, they attain ME who is without beginning or end, omniscient, of True Willing, who is a great ocean of innumerable groups of unsurpassed auspicious qualities and having attained ME, they never return back to Samsara.
+
+व्रतशब्दः संकल्पवाची – The mula sloka says देवव्रता:, पितृव्रता: etc and so the word व्रत is about  
+
+sankalpa due to which the fruits can vary.
+
+देवव्रताः - दर्शपौर्णमासादिभिः कर्मभिः इन्द्रादीन् यजामहे इति इन्द्रादि-यजनसंकल्पाः ये, ते इन्द्रादिदेवान् यान्ति । ये च  
+पितृयज्ञादिभिः पितॄन् यजामहे इति पितृयजनसंकल्पाः, ते पितॄन् यान्ति । ये च यक्षरक्षःपिशाचादीनि भूतानि यजामहे इति  
+भूतयजनसंकल्पाः, ते भूतानि यान्ति – In देवव्रता: the worshipping is through यजन and in भूतेज्या: it is व्रत.  
+The word भूत does not mean just a being (as in भूतं स्थावरजङ्गमम्). It is about those who are  
+worshipped in तामस and राजस Pujas. That is indicated as यक्षरक्षःपिशाचादीनि in Bhashya.  
+ये तु तैः एव यज्ञैः – The nature of kriya (the way karmas are performed – like for Devas it is Yaga,  
+
+for Pitrus it can be shraadha etc and for Bhutas it is vratas) worship in case of Deva, Pitru and Bhutas differs. But in case of Paramatman, there is no such difference. The very same Yajnas Page 60 of 88 [[P61]] are performed with proper knowledge of Bhagavan’s antaryami svarupa. That is indicated as
+
+तैरेव यज्ञै:.  
+देव पितृ भूत शरीरकं परमात्मानं भगवन्तं वासुदेवं यजामहे इति मां यजन्ते, ते मद्याजिनो माम् एव यान्ति । देवादिव्रता  
+देवादीन् प्राप्य तैः सह परिमितं भोगं भुक्त्वा तेषां विनाशकाले तैः सह विनष्टा भवन्ति । मद्याजिनः तु माम् अनादिनिधनं  
+सर्वज्ञं सत्यसंकल्पं अनवधिकातिशयासंख्येयकल्याण-गुणगणमहोदधिम् अनवधिकातिशयानन्दं प्राप्य न पुनः निवर्तन्ते  
+इत्यर्थः - In fruits also of those who worship Deva, Pitru and Bhuta are different. They attain the  
+
+enjoyments equal to those Deva/Pitru/bhutas as long as those Deva, Pitru and Bhuta exist there.
+
+While those who worship Bhagavan who has all the Devas, Pitrus and Bhutas as HIS body, attain HIM only through the very same karmas.
+
+The word अनादिनिधनम् in bhashya indicates that the fruits are eternal. That प्राप्यनित्यत्व eliminates  
+
+the possibility of return to samsara. Bhagavan’s sankalpa that ‘I will not make such a devotee of
+
+MINE to go back to Samsara’ is true as HE is सत्यसङ्कल्प. The experience of joy is not meager  
+
+as the bliss of communion with Paramatman is by very nature unsurpassed and incomparable. And because the bliss is unsurpassed by nature, the attainer also by himself does not desire to
+
+come back. Either way it is अपुनरावृत्तिलक्षण.
 </details>
 </details>
 
@@ -57,6 +614,18 @@ title = "25 यान्ति देवव्रता"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/25_yAnti_devavratA.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+ये ऽपि अन्य-देवताभक्तिमत्त्वेन अविधि-पूर्वकं यजन्ते; तेषामपि याग-फलं अवश्यंभावि।  
+कथम् --,  
+॥9.25॥ --,**यान्ति** गच्छन्ति **देव-व्रताः** देवेषु व्रतं नियमो भक्तिश् च येषां ते देव-व्रताः **देवान्** यान्ति।  
+**पितॄन्** अग्निष्वात्तादीन् **यान्ति पितृ-व्रताः** श्राद्धादि-क्रिया-पराः पितृ-भक्ताः।  
+**भूतानि** विनायक-मातृगण-चतुर्-भगिन्यादीनि **यान्ति भूतेज्याः** भूतानां पूजकाः।  
+**यान्ति मद्याजिनः** मद्यजन-शीलाः वैष्णवाः **माम् एव** यान्ति।  
+समाने अपि आयासे माम् एव न भजन्ते अज्ञानात्; तेन ते अल्प-फल-भाजः भवन्ति इत्य् अर्थः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 येऽपि अन्यदेवताभक्तिमत्त्वेन अविधिपूर्वकं यजन्ते; तेषामपि यागफलं अवश्यंभावि। कथम् --,  
@@ -99,69 +668,92 @@ How;
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.25॥ यद्यन्यदेवताभक्ता भगवत्तत्त्वाज्ञानात्कर्मफलाच्च्यवन्ते तर्हि
-तेषां देवतान्तरयजनमकिंचित्करमित्याशङ्क्याह -- **येऽपीति।**
-देवतान्तरयाजिनामनावृत्तिफलाभावेऽपि
-तत्तद्देवतायागानुरूपफलप्राप्तिध्रौव्यान्न तदकिंचित्करमित्यर्थः।
-देवतान्तरयाजिनामावश्यकं तत्फलमाशङ्कापूर्वकमुदाहरति -- **कथमित्यादिना।**
-नियमो बल्युपहारप्रदक्षिणप्रह्वीभावादिरित्यर्थः।
-देवतान्तराराधनस्यान्तवत्फलमुक्त्वा भगवदाराधनस्यानन्तफलत्वमाह --
-**यान्तीति।** भगवदाराधनस्यानन्तफलत्वे देवतान्तराराधनं त्यक्त्वा
-भगवदाराधनमेव युक्तमायाससाभ्यात्फलातिरेकाच्चेत्याशङ्क्याह --
-**समानेऽपीति।** अज्ञानाधीनत्वेन देवतान्तराराधनवतां फलतो न्यूनतां दर्शयति
+॥9.25॥ यद्य् अन्य-देवता-भक्ता भगवत्-तत्त्वाज्ञानात् कर्म-फलाच् च्यवन्ते तर्हि
+तेषां देवतान्तर-यजनमकिंचित्करमित्याशङ्क्याह -- **ये ऽपीति।**
+देवतान्तर-याजिनाम् अनावृत्ति-फलाभावे ऽपि
+तत् तद् देवता-यागानुरूप-फल-प्राप्ति-ध्रौव्यान्न तदकिंचित्करमित्यर्थः।
+देवतान्तर-याजिनाम् आवश्यकं तत् फलम् आशङ्कापूर्वकमुदाहरति -- **कथम् इत्य्-आदिना।**
+नियमो बल्य्-उपहार-प्रदक्षिण-प्रह्वीभावादिर् इत्यर्थः।
+देवतान्तराराधनस्यान्तवत् फलम् उक्त्वा  
+भगवद्-आराधनस्यानन्त-फलत्वम् आह --
+**यान्तीति।** भगवद्-आराधनस्यानन्त-फलत्वे  
+देवतान्तराराधनं त्यक्त्वा
+भगवद्-आराधनम् एव युक्तम् आयास-साभ्यात् फलातिरेकाच्चेत्याशङ्क्याह --
+**समाने ऽपीति।** अज्ञानाधीनत्वेन देवतान्तराराधनवतां फलतो न्यूनतां दर्शयति
 -- **तेनेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.25॥ सर्वे भक्ता यथाभजनं प्राप्नुवन्ति स्वाराध्यसांनिध्यमित्याह --
-**यान्तीति।** भूतार्थमिज्या येषां ते भूतेज्याः।
+॥9.25॥ सर्वे भक्ता यथाभजनं प्राप्नुवन्ति स्वाराध्य-सांनिध्यमित्याह --
+**यान्तीति।** भूतार्थम् इज्या येषां ते भूतेज्याः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.25॥ अविधिपूर्वकं यजतामपि फलमवशयंभावीत्याह -- यान्तीति। देवव्रता
-देवेषु व्रतं बल्युपहारप्रदक्षिणाप्रह्वीभावादिरुपो नियमो भक्तिश्च येषां
-ते देवानुपास्यानिन्द्रवस्वादीन् यान्ति गच्छन्तितं यथायथोपासते तदेव भवति
-इति श्रुतेः। तथा पितृष्वग्निष्वात्तादिषु व्रतं श्राद्धादिक्रियानियमो
-भक्तिश्च येषां ते पितॄन्यान्ति। तथा भूतेषु
-विनायकमातृगणचतुःषष्टियोगिन्यादिषु इज्या पूजा येषां ते भूतयाजका भूतानि
-यान्ति। तथा मद्यजने मम पूजने शीलं येषां ते मामेव भगवन्तं वासुदेवं यान्ति
-आयासस्य समानत्वेऽप्यज्ञानान्मद्यजनमनल्पफलदं
-विहायान्यदेवादियजन्मङगीकुर्वन्ति तेनाल्पफलभाजो भवन्तीत्यहो लोकानां
-मौढ्यमित्यभिप्रायः।
+॥9.25॥ अविधि-पूर्वकं यजताम् अपि फलम् अवशयंभावीत्याह -- यान्तीति।  
+देव-व्रता
+देवेषु व्रतं बल्य्-उपहार-प्रदक्षिणा प्रह्वीभावादिरुपो नियमो भक्तिश् च येषां
+ते देवानुपास्यानिन्द्रवस्वादीन् यान्ति गच्छन्तितं यथायथोपासते तद् एव भवति
+इति श्रुतेः।  
+तथा पितृष्व् अग्निष्वात्तादिषु व्रतं श्राद्धादि-क्रिया-नियमो
+भक्तिश् च येषां ते पितॄन्यान्ति।  
+तथा भूतेषु
+विनायक-मातृगण-चतुः-षष्टि-योगिन्यादिषु इज्या पूजा येषां ते भूत-याजका भूतानि
+यान्ति।  
+तथा मद्-यजने मम पूजने शीलं येषां ते माम् एव भगवन्तं वासुदेवं यान्ति
+आयासस्य समानत्वेऽप्यज्ञानान् मद्-यजनम् अनल्प-फलदं
+विहायान्य-देवादिय-जन्मङगीकुर्वन्ति  
+तेनाल्पफल-भाजो भवन्तीत्यहो लोकानां
+मौढ्यमित्य् अभिप्रायः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.25॥ देवतान्तरयाजिनामनावृत्तिफलाभावेऽपि
-तत्तद्देवतायागानुरूपक्षुद्रफलावाप्तिर्ध्रुवेति वदन्भगवद्याजिनां तेभ्यो
-वैलक्षण्यमाह -- अविधिपूर्वकयाजिनो हि त्रिविधाः
-अन्तःकरणोपाधिगुणत्रयभेदात्। तत्र सात्त्विका देवव्रताः; देवा
-वसुरुद्रादित्यादयस्तत्संबन्धिव्रतं बल्युपहारप्रदक्षिणप्रह्वीभावादिरूपं
-पूजनं येषां ते तानेव देवान्यान्ति। तं यथायथोपासते तदेव भवति इति श्रुतेः।
-राजसास्तु पितृव्रताः श्राद्धादिक्रियाभिरग्निष्वात्तादीनां
-पितॄणामाराधकास्तानेव पितॄन्यान्ति। तथा तामसा भूतेज्या
-यक्षरक्षोविनायकमातृगणादीनां भूतानां पूजकास्तान्येव भूतानि यान्ति। अत्र
-देवपितृभूतशब्दानां तत्संबन्धिलक्षणयोष्ट्रमुखन्यायेन समासः।
-मध्यमपदलोपीसमासानङ्गीकारात्प्रकृतिविकृतिभावाभावेन च
-तादर्थ्यचतुर्थीसमासायोगात्। अन्ते च
-पूजावाचीज्याशब्दप्रयोगात्पूर्वपर्यायद्वयेऽपि व्रतशब्दः पूजापर एव। एवं
-देवतान्तराराधनस्य तत्तद्देवतारूपत्वमन्तवत्फलमुक्त्वा भगवदाराधनस्य
-भगवद्रूपत्वमनन्तं फलमाह -- मां भगवन्तं यष्टुं पूजयितुं शीलं येषां ते
-मद्याजिनः सर्वासु देवतासु भगवद्भावदर्शिनो भगवदाराधनपरायणा मां भगवन्तमेव
-यान्ति। समानेऽप्यज्ञानात् भगवन्तमन्तर्याणिमनन्तफलदमनाराध्य
-देवतान्तरमाराध्यान्तवत्फलं यान्तीत्यहो दुर्दैववैभवमज्ञानमित्यभिप्रायः।
+॥9.25॥ देवतान्तर-याजिनाम् अनावृत्ति-फलाभावे ऽपि
+तत् तद् देवता-यागानुरूप-क्षुद्र-फलावाप्तिर् ध्रुवेति वदन्भगवद्-याजिनां तेभ्यो
+वैलक्षण्यम् आह -- अविधि-पूर्वक-याजिनो हि त्रि-विधाः
+अन्तःकरणोपाधि-गुण-त्रय-भेदात्।  
+तत्र सात्त्विका देव-व्रताः; देवा
+वसु-रुद्रादित्यादयस्तत्संबन्धिव्रतं बल्य्-उपहार-प्रदक्षिण-प्रह्वीभावादि-रूपं
+पूजनं येषां ते तानेव देवान्यान्ति।  
+तं यथायथोपासते तद् एव भवति इति श्रुतेः।
+राजसास् तु पितृ-व्रताः श्राद्धादि-क्रियाभिर् अग्निष्वात्तादीनां
+पितॄणाम् आराधकास्तान् एव पितॄन्यान्ति।  
+तथा तामसा भूतेज्या
+यक्ष-रक्षो विनायक-मातृगणादीनां भूतानां पूजकास्तान्येव भूतानि यान्ति।  
+अत्र
+देव-पितृ-भूत-शब्दानां तत्संबन्धिलक्षण-योष्ट्र-मुख-न्यायेन समासः।
+मध्यम् अपदलोपीसमासानङ्गीकारात् प्रकृति-विकृति-भावाभावेन च
+तादर्थ्य-चतुर्थी-समासायोगात्।  
+अन्ते च
+पूजावाचीज्या-शब्द-प्रयोगात् पूर्व-पर्याय-द्वये ऽपि व्रत-शब्दः पूजापर एव।  
+एवं
+देवतान्तराराधनस्य तत् तद् देवता-रूपत्वम् अन्तवत् फलम् उक्त्वा भगवद्-आराधनस्य
+भगवद्-रूपत्वमनन्तं फलम् आह -- मां भगवन्तं यष्टुं पूजयितुं शीलं येषां ते
+मद्-याजिनः सर्वासु देवतासु भगवद्-भाव-दर्शिनो  
+भगवद्-आराधन-परायणा मां भगवन्तम् एव
+यान्ति।  
+समानेऽप्यज्ञानात् भगवन्तमन्तर्याणिम् अनन्त-फल-दमनाराध्य
+देवतान्तरमाराध्यान्तवत् फलं यान्तीत्यहो दुर्दैव-वैभवम् अज्ञानमित्य् अभिप्रायः।
 </details>
-
 
 <details><summary>रामरायः - २५</summary>
 
-यान्तीति। देवान् यान्ति देवलोकं गच्छन्तीत्यर्थः। एवमुत्तरत्रापि। वैष्णवा विष्णोरीश्वरस्यात्मनो भक्ताः। मां यान्ति ईश्वर- सायुज्यं लभन्त इत्यर्थः। ते देवादिभक्ता अल्पफलं क्षुद्रफलं स्वर्गादिकम् , नश्वरत्वात् तस्य। अनेन विष्णुभक्तानां विष्णुसायुज्यरूप- महाफलप्राप्तिरिति द्योतितम्। 
+यान्तीति।  
+देवान् यान्ति देव-लोकं गच्छन्तीत्यर्थः।  
+एवम् उत्तरत्रापि।  
+वैष्णवा विष्णोर् ईश्वरस्यात्मनो भक्ताः।  
+मां यान्ति ईश्वर- सायुज्यं लभन्त इत्य् अर्थः।  
+ते देवादि-भक्ता अल्प-फलं क्षुद्र-फलं स्वर्गादिकम् , नश्वरत्वात् तस्य।  
+अनेन विष्णु-भक्तानां विष्णुसायुज्यरूप-  
+महा-फल-प्राप्तिर् इति द्योतितम्। 
 
 [[४८५]]
 
-यत्तु रामानुजः - ‘देवव्रता देवान् यजामह इति सङ्कल्पशालिनः देवान् यान्ती’त्यादि। तन्मन्दम् ; सङ्कल्पमात्रेण क्रियाकरणं विना फलसिद्ध्ययोगात्। अन्यथा ‘अहं काशीं गमिष्यामी’ति सङ्कल्पवशादेव काशीगमनं विनाऽपि गङ्गास्नानविश्वेश्वरदर्शनादिजन्य- फलसिद्धिप्रसङ्गात्॥२५॥
+यत्तु रामानुजः - ‘देव-व्रता देवान् यजामह इति सङ्कल्प-शालिनः देवान् यान्ती’त्यादि।  
+तन् मन्दम् ; सङ्कल्प-मात्रेण क्रियाकरणं विना फलसिद्ध्ययोगात्।  
+अन्यथा ‘अहं काशीं गमिष्यामी’ति सङ्कल्प-वशाद् एव काशी-गमनं विनाऽपि गङ्गास्नानविश्वेश्वरदर्शनादिजन्य- फल-सिद्धि-प्रसङ्गात्॥२५॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -171,14 +763,44 @@ Votaries of the Gods go to the Gods; to the Pitṛis go the votaries of the Pit�
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-यान्तीति । देवव्रता देवेष्विन्द्रादिषु यज्ञदानादिनियमा व्रतं शिवविष्ण्वादिषु जपपूजोपवासादिनियमा व्रतं येषां ते देवव्रता देवयाजिनो देवानिन्द्रादीन् शिवविष्ण्वादींश्च यान्ति । तत्तत्पदं गच्छन्तीत्यर्थः । पितृव्रताः पितृषु व्रतं श्राद्धभूरिभोजनादिनियमो येषां ते पितृव्रताः पितॄनग्निष्वात्तादीन्यान्ति । भूतेज्याः भूतानि विनायकवेतालदुर्गाक्षेत्रपालयक्षिण्यादयस्तानि जपहोमबल्यादिभिर्ये यजन्ति ते भूतेज्या भूतानि यान्ति । मद्याजिनः मां सगुणं ब्रह्म ‘आदित्यो ब्रह्म मनो ब्रह्म सर्वं खल्विदं ब्रह्म’ इति ये भेदेनाभेदेन च यजन्ति ते मद्याजिनः सगुणोपासका अर्च्यार्चिरादिक्रमेण मां यान्ति । अत्रत्योऽपिशब्दो निर्गुणं परं ब्रह्म स्वात्मना ये विदुस्तेषामुत्क्रमणाभावं प्राप्यभावं च सूचयति । यद्वा मद्याजिनो निर्गुणोपासकाः सगुणोपासका अपि मामेव परं ब्रह्म साक्षात्क्रमेण च यान्ति मद्भावं भजन्तीत्यर्थः । यद्यपि विवेकवैराग्यसंन्यासशमदमादिसंपत्त्या वेदान्तश्रवणादिना ब्रह्मज्ञानं सुलभं तत्फलप्राप्तिश्च सुलभा गमनादिश्रमशून्या, तथापि नित्यश्रमसाध्यैर्जपहोमोपवासस्तोत्रपाठादिभिरतिदुष्करैः श्राद्धनियमैर्बह्वर्थव्ययैकप्रधानैर्देहायाससाध्यैश्च ऋतुयज्ञदानादिभिरुक्तरनुक्तैश्च क्रियाविशेषैर्बहुश्रममूलैर्लब्धव्यं यत्फलं तदल्पकालिकं क्षयिष्णु सप्रतियोगिकं पुनरावृत्तिकरं च भवति । पण्डितानामपि तत्रैव कामः संकल्पः प्रयत्नः प्रवृत्तिश्च दृश्यते नतु ज्ञाने ज्ञानशास्त्रे स्वल्पश्रमे नित्यफले अहो एषैव पारमेश्वरी माया जगन्मोहिनीति वयं मन्यामहे ।  
-नन्वधिकारिणां महात्मनां ब्रह्मज्ञानं सुलभं तत्फलमप्यनावृत्तिलक्षणमनन्तमखण्डानन्दमद्वयं मोक्षाख्यं चातिसुलभमेव भवति । तत्रानधिकारिणामतिमन्दप्रज्ञानां तु मुमुक्षूणां का वा गतिरित्याकाङ्क्षायां सतामारुरुक्षूणामपि भक्तानामहं सुलभ एवेत्याशयेनाह—
+यान्तीति ।  
+देव-व्रता देवेष्व् इन्द्रादिषु यज्ञ-दानादि-नियमा व्रतं शिव-विष्ण्वादिषु जप-पूजोपवासादि-नियमा व्रतं येषां ते देव-व्रता देव-याजिनो देवानिन्द्रादीन् शिव-विष्ण्वादींश्च यान्ति ।  
+तत् तत्-पदं गच्छन्तीत्यर्थः ।  
+पितृ-व्रताः पितृषु व्रतं श्राद्ध-भूरि-भोजनादि-नियमो येषां  
+ते पितृ-व्रताः पितॄनग्निष्वात्तादीन्यान्ति ।  
+भूतेज्याः भूतानि विनायक-वेताल-दुर्गाक्षेत्र-पाल-यक्षिण्यादयस्तानि  
+जप-होम-बल्यादिभिर्ये यजन्ति ते भूतेज्या भूतानि यान्ति ।  
+मद्याजिनः मां सगुणं ब्रह्म ऽआदित्यो ब्रह्म मनो ब्रह्म  
+सर्वं खल्व् इदं ब्रह्मऽ इति ये भेदेनाभेदेन च यजन्ति ते मद्याजिनः सगुणोपासका अर्च्यार्चिरादि-क्रमेण मां यान्ति ।  
+अत्रत्यो ऽपिशब्दो निर्गुणं परं ब्रह्म  
+स्वात्मना ये विदुस्तेषामुत्क्रमणाभावं प्राप्य-भावं च सूचयति ।  
+यद् वा मद्याजिनो निर्गुणोपासकाः सगुणोपासका अपि माम् एव परं ब्रह्म  
+साक्षात्-क्रमेण च यान्ति मद्-भावं भजन्तीत्यर्थः ।  
+यद्यपि विवेक-वैराग्य-संन्यास-शम-दमादि-संपत्त्या  
+वेदान्त-श्रवणादिना ब्रह्म-ज्ञानं सुलभं तत्-फल-प्राप्तिश् च सुलभा गमनादि-श्रम-शून्या, तथापि नित्य-श्रम-साध्यैर् जप-होमोपवास-स्तोत्र-पाठादिभिर् अतिदुष्करैः श्राद्ध-नियमैर् बह्वर्थ-व्ययैक-प्रधानैर् देहायास-साध्यैश् च ऋतु-यज्ञ-दानादिभिर् उक्तरनुक्तैश् च क्रिया-विशेषैर् बहुश्रम-मूलैर् लब्धव्यं यत् फलं तद् अल्प-कालिकं क्षयिष्णु सप्रतियोगिकं पुनर्-आवृत्तिकरं च भवति ।  
+पण्डितानाम् अपि तत्रैव कामः संकल्पः प्रयत्नः प्रवृत्तिश् च दृश्यते  
+न तु ज्ञाने ज्ञान-शास्त्रे स्वल्प-श्रमे नित्य-फले  
+अहो एषैव पारमेश्वरी माया जगन्-मोहिनीति वयं मन्यामहे ।  
+नन्व् अधिकारिणां महात्मनां ब्रह्म-ज्ञानं  
+सुलभं तत् फलम् अप्य् अनावृत्ति-लक्षणम् अनन्त-मखण्डानन्दमद्वयं मोक्षाख्यं चातिसुलभम् एव भवति ।  
+तत्रानधिकारिणामतिमन्द-प्रज्ञानां तु मुमुक्षूणां  
+का वा गतिर् इत्य् आकाङ्क्षायां सतामारुरुक्षूणाम् अपि भक्तानाम् अहं सुलभ एवेत्याशयेनाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यान्तीति । इन्द्रादिदेवेषु हविर्भागप्रदानादि व्रतं नियमो येषां ते देवव्रताः देवानन्तवतो यान्ति । पितृदेवतोद्देशेनाष्टकाऽन्वष्टकाऽऽदिषण्णवतिश्राद्धादि व्रतं येषां ते पितृव्रता अन्तवतो ऽग्निष्वात्तादिपितॄन्यान्ति । विनायकमातृकाऽऽदिभूतगणोद्देशेन यजनं कुर्वन्तीति भूतेज्या विनायकादिभूतानि यान्ति । देवपितृभूतादिषु मामन्तर्यामित्वेन ये यजन्ति मद्याजिनः ते ऽपि मां क्रमाद्यान्ति । यद्वा सर्वप्रत्यगभेदेन ये मां यजन्ति ते मद्याजिनः मामेव जीवन्मुक्तपटलगम्यं यान्ति । सद्योमुक्ता भवन्तीत्यर्थः ।  
-बहुलतरायासलभ्यदेवादिप्राप्तिफलमन्तवन्मत्प्राप्तिफलमनन्तमपि कर्तुमतिसुकरमित्युपदिशति-
+यान्तीति ।  
+इन्द्रादि-देवेषु हविर्-भाग-प्रदानादि व्रतं नियमो येषां ते देव-व्रताः देवानन्तवतो यान्ति ।  
+पितृ-देवतोद्देशेनाष्टका ऽन्वष्टकाऽऽदिषण्णवतिश्राद्धादि  
+व्रतं येषां ते पितृ-व्रता अन्तवतो ऽग्निष्वात्तादिपितॄन्यान्ति ।  
+विनायकमातृकाऽऽदि-भूतगणोद्देशेन यजनं कुर्वन्तीति  
+भूतेज्या विनायकादि-भूतानि यान्ति ।  
+देव-पितृ-भूतादिषु माम् अन्तर्यामित्वेन ये यजन्ति मद्याजिनः ते ऽपि मां क्रमाद्यान्ति ।  
+यद् वा सर्व-प्रत्यगभेदेन ये मां यजन्ति ते मद्याजिनः  
+माम् एव जीवन्मुक्त-पटल-गम्यं यान्ति ।  
+सद्यो मुक्ता भवन्तीत्यर्थः ।  
+बहुलतरायास-लभ्यदेवादि-प्राप्तिफलमन्तवन्मत्-प्राप्ति-फलम् अनन्तम् अपि कर्तुमतिसुकरमित्युपदिशति-
+</details>
 </details>
 </details>
 
@@ -453,3 +1075,23 @@ those who make vows to the manes go to the manes, those who worship the Bhûtas 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P125]] SLOKAM 25  
+यान्ति देवव्रता देवान्पित¨न्यान्ति पितृव्रताः।  
+भूतानि यान्ति भूतेज्या यान्ति मद्याजिनोऽपि माम्॥  
+yAnti devavratA devAn pitRn yAnti pitrvratA: ।  
+bhUtAni yAnti bhUtejyA yAnti madyAjina api mAm ॥  
+Meaning:  
+
+Those worship devAs will go to the worlds ordained by such ritualistic worship and get the results which are in the power of such deities to give. The worshippers of Pitrs reach the pitrs and the worshippers of demonic forces go to them. Those who worship Me, come to Me.
+
+Comments: The overall meaning of this sloka is that those who worship the devAs attain the realm of experience like that of the devAs. That is they go to heaven. When their merit is exhausted they return to earth. Those who do the srAddhA and other rituals pertaining to the pitrs go to pitrloka and they also return after their stay there. Those who worship the evil forces also go to their region and come back to reap the fruit of their acts. Only those who worship the Lord attains moksha and do not return to earth. But this sloka along with previous sloka 23rd, should be examined in the light of the 22nd, ananyA: cintayanto mAm, because of the word SraddhayAnvitA:, with full faith.
+
+It is explained in sloka 22nd that whatever one contemplates with involvement and dedication will provide results. The word deva refers to the power behind the indriyAs. Sun is the devatA of eyes, Indra of hands etc. Hence the devAs [[P126]] worshipped for the sake of sense satisfaction only. The sacrifice performed for wealth or power or even for attaining heaven which is only a realm of sensual experience ensures whatever one wishes for. This is the meaning of devAn devavratA yAnti. Alternatively it may mean that if one tries for sensual pursuits like acquiring wealth, and other possessions diligently, working for it with full faith and involvement with dedication will get it. The pitrs signify the culture and tradition and those who worship the pitrs are those who do the SrAddhas and other ritualistic ceremonies according to their varNAnasrama dharmam. They will reach the realm of pitrs and will be born as custodians of culture and tradition.
+
+The bhUtAs represent the elements and may refer to the secular sciences and pursuits like engineering or agriculture. Even these disciplines followed faithfully fetch results. If bhUtAs are understood as evil spirits, the followers will get results no doubt but will also be doomed for an eternity of damnation until they reform themselves. KrshNa says in a later chapter that he pushes them into Asuric wombs, kshipAmi ajasram aSubhAn AsyurIshu eva yonishu (BG:16.19).
+
+This also affirms what is said in the previous sloka, aham hi sarva yaj~nAnAm bhoktA ca prabhu:eva ca, because it is only the Lord who gives the result to all according to their actions. Without knowing this they resort to other means that will provide only temporary result causing their return into samsAra.
+</details>

@@ -16,9 +16,11 @@ title = "27 उच्चैःश्रवसमश्वानां"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 उच्चैःश्रवसमश्वानां विद्धि माममृतोद्भवम्।  
 ऐरावतं गजेन्द्राणां नराणां च नराधिपम्॥10.27॥
+</details>
 </details>
 
 </div>
@@ -26,19 +28,43 @@ title = "27 उच्चैःश्रवसमश्वानां"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.27॥ सर्वेषाम् **अश्वानां** मध्ये **अमृतमथनोद्भवम् उच्चैःश्रवसं मां विद्धि। गजेन्द्राणां** सर्वेषां मध्येर् अमृतमथनोद्भवम् **ऐरावतं** मां विद्धि। अमृतोद्भवम् इत्य् ऐरावतस्य अपि विशेषणम्। **नराणां** मध्ये राजानं मां विद्धि।
+॥10.27॥ सर्वेषाम् **अश्वानां** मध्ये **अमृत-मथनोद्भवम् उच्चैःश्रवसं मां विद्धि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.27॥ **अमृतोद्भवम्** इति जन्मतः प्रकर्ष-सूचनम्।  
+अमृतम् अत्र जलं मथ्यमानावस्था सुधैव वा।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**गजेन्द्राणां** सर्वेषां मध्ये ऽमृत-मथनोद्भवम् **ऐरावतं** मां विद्धि। अमृतोद्भवम् इत्य् ऐरावतस्यापि विशेषणम्।
 
-॥10.27॥ अमृतोद्भवम् इति जन्मतः प्रकर्षसूचनम्। अमृतमत्र जलं मथ्यमानावस्था सुधैव वा। गजेन्द्रशब्देन दिग्गजा विवक्षिताः। तेषु प्रधानतया दिक्पालेश्वरस्य शचीपतेरौपवाह्य ऐरावतः। अमृतोद्भवत्वं च काकाक्षिन्यायादैरावतेऽप्यन्वेतव्यम्। रथन्तरसामोद्भवत्वं वा द्रष्टव्यम्। नराधिपशब्देनैव निर्वाहकत्वलक्षणोऽतिशयः सिद्धः।
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+गजेन्द्र-शब्देन दिग्-गजा विवक्षिताः।  
+तेषु प्रधानतया दिक्-पालेश्वरस्य शची-पतेर् औपवाह्य ऐरावतः।  
+अमृतोद्भवत्वं च काकाक्षि-न्यायाद् ऐरावते ऽप्य् अन्वेतव्यम्।  
+रथन्तर-सामोद्भवत्वं वा द्रष्टव्यम्।
+</details>
 </details>
 
+**नराणां** मध्ये राजानं मां विद्धि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.26 - 10.29 Of trees I am Asvattha which is worthy of worship. Of celestial seers I am Narada. Kamadhuk is the divine cow. I am Kandarpa, the cause of progeny. Sarpas are single-headed snakes while Nagas are many-headed snakes. Aatic creatures are known as Yadamsi. Of them I am Varuna. Of subdures, I am Yama, the son of the sun-god.
+(Note: Ādidevānanda's combined summary for 10.26–10.29 omits verse 10.27.)
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+नराधिप-शब्देनैव निर्वाहकत्व-लक्षणो ऽतिशयः सिद्धः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -52,6 +78,14 @@ title = "27 उच्चैःश्रवसमश्वानां"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/27_uchchaiHshravasam.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.27॥ --,**उच्चैःश्रवसम् अश्वानां** उच्चैःश्रवाः नाम अश्वराजः तं **मां विद्धि** विजानीहि **अमृतोद्भवम्** अमृत-निमित्तम् अथनोद्भवम्।  
+**ऐरावतम्** इरावत्याः अपत्यं **गजेन्द्राणां** हस्तीश्वराणाम्; तम् मां विद्धि इति अनुवर्तते।  
+**नराणां च** मनुष्याणां **नराधिपं** राजानं मां विद्धि जानीहि॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.27॥ --,**उच्चैःश्रवसम् अश्वानां** उच्चैःश्रवाः नाम अश्वराजः तं **मां विद्धि** विजानीहि **अमृतोद्भवम्** अमृतनिमित्तमथनोद्भवम्। **ऐरावतम्** इरावत्याः अपत्यं **गजेन्द्राणां** हस्तीश्वराणाम्; तम् मां विद्धि इति अनुवर्तते। **नराणां च** मनुष्याणां **नराधिपं** राजानं मां विद्धि जानीहि॥
@@ -77,31 +111,42 @@ men.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.27॥ सर्ववृक्षाणामित्यत्र सर्वशब्देन वनस्पतयो गृह्यन्ते।
+॥10.27॥ सर्व-वृक्षाणामित्यत्र सर्व-शब्देन वनस्पतयो गृह्यन्ते।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.27॥ अमृतोद्भवममृतमथनावसरे उद्भवो यस्य तम्।
+॥10.27॥ अमृतोद्भवम् अमृतम् अथनावसरे उद्भवो यस्य तम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.27॥ अमृतोद्भवममृतथनोद्भवम्। इदं ऐरावतेऽपि संबन्धनीयम्। नराधिपं
+॥10.27॥ अमृतोद्भवम् अमृतथनोद्भवम्।  
+इदं ऐरावते ऽपि संबन्धनीयम्।  
+नराधिपं
 राजानम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.27॥ अश्वानां मध्ये उच्चैःश्रवसममृतमथनोद्भवमश्वं मां विद्धि। ऐरावतं
-गजममृतमथनोद्भवं गजेन्द्राणां मध्ये मां विद्धि। नराणां च मध्ये नराधिपं
-राजानं मां विद्धीत्यनुषज्यते।
+॥10.27॥ अश्वानां मध्ये उच्चैःश्रवसम् अमृतम् अथनोद्भवमश्वं मां विद्धि।  
+ऐरावतं
+गजम् अमृतम् अथनोद्भवं गजेन्द्राणां मध्ये मां विद्धि।  
+नराणां च मध्ये नराधिपं
+राजानं मां विद्धीत्य्-अनुषज्यते।
 </details>
-
 
 <details><summary>रामरायः - २७</summary>
 
-उच्चैःश्रवसमिति। क्षीरसमुद्रजातत्वेन्द्रवाहनत्वादिभिः उच्चैःश्रवस उत्कर्षः। अमृतोद्भवमिति पदं काकाक्षिन्यायेन उच्चैःश्रव- ऐरावतयोरन्वेति। तच्च प्राशस्त्यहेतुगर्भं विशेषणम्। अत्रामृतपदम् अमृतनिमित्तमथनलक्षकमित्याह— अमृतनिमित्तमथनोद्भवमिति। अमृतं सुधा, तदुपादानं समुद्रोऽपि लक्षणयाऽमृतमित्युच्यते। अमृतोद्भवं क्षीरसमुद्रजातमित्यर्थः। अमृतं मथ्यमानावस्था सुधा, तदुद्भवमिति वा वक्तुं शक्यते। इराः आपः, ता अस्याः सन्तीति इरावती गजीरूपिणी मेघबाला॥२७॥
+उच्चैःश्रवसम् इति।  
+क्षीर-समुद्र-जातत्वेन्द्र-वाहनत्वादिभिः उच्चैःश्रवस उत्कर्षः।  
+अमृतोद्भवम् इति पदं काकाक्षि-न्यायेन उच्चैःश्रव- ऐरावतयोर् अन्वेति।  
+तच् च प्राशस्त्य-हेतु-गर्भं विशेषणम्।  
+अत्रामृत-पदम् अमृतनिमित्तमथनलक्षकमित्याह— अमृत-निमित्तम् अथनोद्भवम् इति।  
+अमृतं सुधा, तद् उपादानं समुद्रो ऽपि लक्षणया ऽमृतमित्युच्यते।  
+अमृतोद्भवं क्षीर-समुद्र-जातम् इत्यर्थः।  
+अमृतं मथ्यमानावस्था सुधा, तद् उद्भवम् इति वा वक्तुं शक्यते।  
+इराः आपः, ता अस्याः सन्तीति इरावती गजीरूपिणी मेघ-बाला॥२७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -111,8 +156,14 @@ Know Me among horses as Uchchaissravas, born of Amrita, of lordly elephants the 
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-उच्चैःश्रवसमिति । अश्वानां मध्ये क्षीराब्धावमृतार्थे मथिते सति तस्मादुत्पन्नम् उच्चैःश्रवोनामकंमश्वं मां मद्भूतिं विद्धीत्याह — उच्चैःश्रवसमिति । गजेन्द्राणामिरावत्या अपत्यमहमस्मीत्याह — ऐरावतमिति । मद्भूतिं विद्धीत्यर्थः । नराणामधिपतिं मां विद्धीत्याह — नराधिपमिति ।  
-वज्रकामधुक्कंदर्पवासुकयो मद्विभूतय इत्यादिशति—
+उच्चैःश्रवसम् इति ।  
+अश्वानां मध्ये क्षीराब्धावमृतार्थे मथिते सति  
+तस्माद् उत्पन्नम् उच्चैःश्रवो-नामकंमश्वं मां मद्भूतिं विद्धीत्याह — उच्चैःश्रवसम् इति ।  
+गजेन्द्राणाम् इरावत्या अपत्यम् अहमस्मीत्याह — ऐरावतम् इति ।  
+मद्भूतिं विद्धीत्य्-अर्थः ।  
+नराणामधिपतिं मां विद्धीत्याह — नराधिपम् इति ।  
+वज्र-कामधुक्कंदर्प-वासुकयो मद्-विभूतय इत्यादिशति—
+</details>
 </details>
 </details>
 
@@ -291,3 +342,19 @@ Among horses know me to be Ukkaissravas, brought forth by (the labours for) the 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P181]] SLOKAM 27  
+उच्चैःश्रवसमश्वानां विद्धि माममृतोद्भवम्।  
+ऐरावतं गजेन्द्राणां नराणां च नराधिपम्॥  
+uccaiSravasam aSvAnAm vidhi mAm amrtodbhavam ।  
+airAvatam gajendrANAm narANAm ca narAdhipam ॥  
+Meaning:  
+
+I am the uccaiSravas among the horses, which originated with nectar. I am the airAvata among elephants and the King among men.
+
+Comments: uccaiSravas is the horse that came out of the Milky Ocean along with airAvata. when it was being churned for amrta. Both of them became the carriers of Indra. Hence KrshNa says, He is the uccaiSravas among horses and airAvata among the elephants.
+
+narAdhipa means a king. The righteous kings are supposed to be the representatives of the Lord.
+</details>

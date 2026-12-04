@@ -16,9 +16,11 @@ title = "13 तत्रैकस्थञ्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तत्रैकस्थं जगत्कृत्स्नं प्रविभक्तमनेकधा।  
 अपश्यद्देवदेवस्य शरीरे पाण्डवस्तदा॥11.13॥
+</details>
 </details>
 
 </div>
@@ -26,9 +28,36 @@ title = "13 तत्रैकस्थञ्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.13॥**तत्र** अनन्तायामविस्तारे अनन्तबाहूदरवक्त्रनेत्रे अपरिमिततेजस्के अपरिमितदिव्यायुधोपेते स्वोचितापरिमितदिव्यभूषणे दिव्यमाल्याम्बरधरे दिव्यगन्धानुलेपने अनन्ताश्चर्यमये **देवदेवस्य** दिव्ये **शरीरे अनेकधा प्रविभक्तं** ब्रह्मादिविविधविचित्रदेवतिर्यङ्मनुष्यस्थावरादिभोक्तृवर्गपृथिव्यन्तरिक्षस्वर्गपातालातलवितलसुतलादिभोगस्थानभोग्यभोगोपकरणभेदभिन्नं प्रकृतिपुरुषात्मकं **कृत्स्नं जगत्**अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते। (गीता 10।8)हन्त ते कथयिष्यामि विभूतीरात्मनः शुभाः। (गीता 10।19)अहमात्मा गु़डाकेश सर्वभूताशयस्थितः। (गीता 10।20)आदित्यानामहं विष्णुः (गीता 10।21) इत्यादिनान तदस्ति विना यत्स्यान्मया भूतं चराचरम्। (गीता 10।39)विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्॥ (गीता 10।42) इत्यन्तेन उदितम् **एकस्थम्** एकदेशस्थं **पाण्डवः** भगवत्प्रसादलब्धतद्दर्शनानुगुणदिव्यचक्षुः **अपश्यत्।**
+॥11.13॥ **तत्र** अनन्तायाम-विस्तारे, अनन्त-बाहूदर-वक्त्र-नेत्रे, अपरिमित-तेजस्के, अपरिमित-दिव्यायुधोपेते,  
+स्वोचितापरिमित-दिव्य-भूषणे, दिव्य-माल्याम्बर-धरे, दिव्य-गन्धानुलेपने, अनन्ताश्चर्य-मये, **देवदेवस्य** दिव्ये **शरीरे**  
+**अनेकधा प्रविभक्तं** ब्रह्मादि-विविध-विचित्र-देव-तिर्यङ्-मनुष्य-स्थावरादि-भोक्तृ-वर्ग--पृथिव्य्-अन्तरिक्ष-स्वर्ग-पातालातल-वितल-सुतलादि-भोग-स्थान--भोग्य--भोगोपकरण-भेद-भिन्नं प्रकृति-पुरुषात्मकं **कृत्स्नं जगत्**
+
+> अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते। (गीता 10।8)  
+> हन्त ते कथयिष्यामि विभूतीर् आत्मनः शुभाः। (गीता 10।19)  
+> अहम् आत्मा गुडाकेश सर्व-भूताशय-स्थितः। (गीता 10।20)  
+> आदित्यानाम् अहं विष्णुः (गीता 10।21)
+
+इत्यादिना
+
+> न तद् अस्ति विना यत् स्यान् मया भूतं चराचरम्। (गीता 10।39)  
+> विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत्॥ (गीता 10।42)
+
+इत्य्-अन्तेनोदितम्,  
+**एकस्थम्** एक-देश-स्थं **पाण्डवः** भगवत्-प्रसाद-लब्ध-तद्-दर्शनानुगुण-दिव्य-चक्षुर् **अपश्यत्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'There', in that unie and divine body of the God of gods - infinite in length and breadth, with innumerable hands, stomachs, faces and eyes, of immeasurable splendour, eipped with innumerable divine weapons, adorned with innumerable divine ornaments appropriate to itself and with divine garlands and raiments, fragrant with celestial perfumes and full of wonders , there Arjuna beheld with the appropriate divine eyes granted by the grace of the Lord, the 'entire universe' consisting of Prakrti (material Nature) and the selves, all remaining in 'one single spot,' namely, at one single point. He beheld 'the whole universe' with all its sub-divisions, differentiated into varied and wonderful classes of experiencing beings like Brahma, gods, animals, men, immovables etc., and the places, objects and means of experiences such as earth, ether, Rasatala, Atala, Vitala, Sutala etc. He beheld thus the entire universe as depicted in such texts as those starting with 'I am the origin of all; from Me proceed everything' (10.8),
+'Indeed I shall tell you, O Arjuna, My glorious self-manifestations'
+(10.9), 'I am the Self, O Arjuna, dwelling in the hearts of all beings'
+(10.20), and 'Of Adityas, I am Visnu' (10.21), and ending with 'Nothing that moves or does not move exists without Me' (10.39), and 'I remain,
+with a single fraction of Myself sustaining this whole universe'
+(10.42).
+</details>
+</details>
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
@@ -36,19 +65,425 @@ title = "13 तत्रैकस्थञ्"
 ॥11.13॥ No commentary.
 </details>
 
-<details><summary>आदिदेवानन्दः</summary>
-
-11.13 'There', in that unie and divine body of the God of gods - infinite in length and breadth, with innumerable hands, stomachs, faces and eyes, of immeasurable splendour, eipped with innumerable divine weapons, adorned with innumerable divine ornaments appropriate to itself and with divine garlands and raiments, fragrant with celestial perfumes and full of wonders , there Arjuna beheld with the appropriate divine eyes granted by the grace of the Lord, the 'entire universe' consisting of Prakrti (material Nature) and the selves, all remaining in 'one single spot,' namely, at one single point. He beheld 'the whole universe' with all its sub-divisions, differentiated into varied and wonderful classes of experiencing beings like Brahma, gods, animals, men, immovables etc., and the places, objects and means of experiences such as earth, ether, Rasatala, Atala, Vitala, Sutala etc. He beheld thus the entire universe as depicted in such texts as those starting with 'I am the origin of all; from Me proceed everything' (10.8),
-'Indeed I shall tell you, O Arjuna, My glorious self-manifestations'
-(10.9), 'I am the Self, O Arjuna, dwelling in the hearts of all beings'
-(10.20), and 'Of Adityas, I am Visnu' (10.21), and ending with 'Nothing that moves or does not move exists without Me' (10.39), and 'I remain,
-with a single fraction of Myself sustaining this whole universe'
-(10.42).
-</details>
-
 <details><summary>Govindacharya</summary>
 
 Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas, all the Kosmos, divided out in various ways.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P19]] Sloka 11.13
+
+तत्रैकस्थं  
+तत्रैकस्थं जगत्कृत्स्नं  
+जगत्कृत्स्नं  
+जगत्कृत्स्नं प्रविभक्तमनेकधा  
+प्रविभक्तमनेकधा  
+प्रविभक्तमनेकधा ।  
+अपश्यद्देवदेवस्य  
+अपश्यद्देवदेवस्य शरीरे  
+शरीरे  
+शरीरे पाण्डवस्तदा  
+पाण्डवस्तदा  
+पाण्डवस्तदा ।।।।।।।। 13 ॥  
+13 ॥  
+तदा At the time, तत्र in that Vishwarupa, देवदेवस्य शरीरे in the body of Paramatman who is the  
+Supreme God of even the Gods अनेकधा प्रविभक्तं कृत्स्नं जगत् the entire universe divided in many  
+many ways एकस्थं पाण्डव: अपश्यत् Arjuna saw existing in one part of Lord’s body.  
+
+Bhashya for this sloks is wonderful and runs like a gadya. What Arjuna saw is being explained by Bhashyakarar and we can see that Bhashyakarar is also seeing. Because the sloka looks very simple but the bhashya shows the wonderful nature of Krishna’s Vishwarupa. Every attribute described here is most enjoyable.
+
+तत्रतत्रतत्रतत्र अनन्तायामविस्तारे  
+अनन्तायामविस्तारे  
+अनन्तायामविस्तारे, , , , अनन्तबाहूदरवक्त्रनेत्रे  
+अनन्तबाहूदरवक्त्रनेत्रे  
+अनन्तबाहूदरवक्त्रनेत्रे, , , , अपरिमिततेजस्के  
+अपरिमिततेजस्के  
+अपरिमिततेजस्के, , , , अपरिमितदिव्य  
+ायुधोपेते  
+अपरिमितदिव्य  
+ायुधोपेते, , , , स्वोचितापरिमितस्  
+वोचितापरिमितस्  
+वोचितापरिमित  
+दिव्य  
+भूषणे  
+भूषणे, , , , दिव्य  
+माल्याम्बरधरे  
+दिव्य  
+माल्याम्बरधरे, , , , दिव्य  
+गन्धानुलेपने  
+दिव्य  
+गन्धानुलेपने, , , , अनन्ताश्च  
+र्यमये  
+अनन्ताश्च  
+र्यमये, , , , देवदेवस्य  
+देवदेवस्य  
+देवदेवस्य दिव्ये  
+दिव्ये  
+शरीरे  
+शरीरे  
+शरीरे अनेकधा  
+अनेकधा  
+अनेकधा प्रविभक्तं  
+प्रविभक्तं  
+प्रविभक्तं – ब्रह्मादिब्र  
+ह्मादिब्र  
+ह्मादि  
+विविध  
+विविध विचित्र  
+विचित्र  
+विचित्र देदेदेदेवतिर्यङ्मनुष्यस्थावरादि  
+वतिर्यङ्मनुष्यस्थावरादि  
+वतिर्यङ्मनुष्यस्थावरादि भोक्तृवर्ग  
+भोक्तृवर्ग  
+भोक्तृवर्ग- पृथिव्य  
+न्तरिक्ष  
+पृथिव्य  
+न्तरिक्ष स्वर्गपातालातलस्  
+वर्गपातालातलस्  
+वर्गपातालातल वितलसुतलादि  
+वितलसुतलादि  
+वितलसुतलादि भोगस्थान  
+भोगस्थान  
+भोगस्थान भोग्य  
+भोग्य  
+भोगोपकरणभेदभिन्नं  
+भोगोपकरणभेदभिन्नं प्रकृतिपुरुषात्मकं  
+प्रकृतिपुरुषात्मकं  
+प्रकृतिपुरुषात्मकं कृत्स्नं  
+कृत्स्नं  
+कृत्स्नं जगत्  
+जगत्  
+जगत्, ', ', ', 'अहं  
+अहं  
+अहं सर्वस्य  
+सर्वस्य  
+सर्वस्य प्रभवो  
+प्रभवो  
+प्रभवो मत्तः  
+मत्तः  
+मत्तः सर्वं  
+सर्वं  
+सर्वं प्रवर्तते  
+प्रवर्तते  
+प्रवर्तते ।' (10  
+
+' (10 ' (10-8) ' 8) '
+
+8) 'हन्त  
+हन्त  
+हन्त तेतेतेते कथयिष्यामि  
+कथयिष्यामि  
+विभूतीरात्मनः  
+विभूतीरात्मनः शुभाः  
+शुभाः  
+शुभाः ।' (10  
+
+' (10 ' (10-19) ' 19) '
+
+19) 'अहमात्मा  
+अहमात्मा  
+अहमात्मा गुडाकेश  
+गुडाकेश  
+गुडाकेश सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः ।' (10  
+
+' (10 ' (10-20) ' 20) '
+
+20) 'आदित्यानामहं  
+आदित्यानामहं  
+आदित्यानामहं विष्णुः  
+विष्णुः  
+विष्णुः' (10  
+
+' (10 ' (10-21)
+
+21)
+
+इत्यादिना  
+इत्यादिना, ', ', ', 'न तदस्ति  
+तदस्ति  
+तदस्ति विना  
+विना  
+विना यत्स्यान्यान्मया  
+यत्स्यान्यान्मया  
+यत्स्यान्यान्मया भूतं  
+भूतं  
+भूतं चराचरम्।  
+चराचरम्।  
+चराचरम्।' (10  
+
+' (10 ' (10-39) ' 39) '
+
+39) 'विष्टभ्याहमिदं  
+विष्टभ्याहमिदं  
+विष्टभ्याहमिदं कृत्स्नमेकांशेन  
+कृत्स्नमेकांशेन  
+कृत्स्नमेकांशेन स्थितो  
+स्थितो  
+स्थितो जगत्  
+जगत्  
+जगत् ।' (10  
+
+' (10 ' (10- 42)
+
+42) इत्यन्तेन  
+इत्यन्तेन  
+इत्यन्तेन उदितम्  
+उदितम्  
+उदितम्; ; ; ; एकस्थम्  
+एकस्थम्  
+एकस्थम् – एकदेशस्थं  
+एकदेशस्थं  
+एकदेशस्थं, , , , पाण्डवः  
+पाण्डवः  
+पाण्डवः भगवत्प्रसाद  
+भगवत्प्रसाद  
+भगवत्प्रसाद-लब्ध  
+लब्ध  
+लब्ध-तद्दर्शनानुगुण  
+तद्दर्शनानुगुण  
+तद्दर्शनानुगुण दिव्य  
+चक्षुः  
+दिव्य  
+चक्षुः अपश्यत्  
+अपश्यत्  
+अपश्यत् ।  
+तत्रतत्रतत्रतत्र अनन्तायामविस्तारे  
+अनन्तायामविस्तारे  
+अनन्तायामविस्तारे, , , , - In that body of the God of Gods whose length and breadth has no end,  
+
+In that body of the God of Gods whose length and breadth has no end,
+
+अनन्तबाहूदरवक्त्रनेत्रे  
+अनन्तबाहूदरवक्त्रनेत्रे, , , , - having endless arms, stomachs, faces and eyes,  
+
+having endless arms, stomachs, faces and eyes,
+
+having endless arms, stomachs, faces and eyes, अपरिमिततेजस्के  
+अपरिमिततेजस्के  
+अपरिमिततेजस्के, , , , - having  
+
+having immesurable resplend immesurable resplendence, ence,
+
+ence, अपरिमितदिव्य  
+ायुधोपेते  
+अपरिमितदिव्य  
+ायुधोपेते, , , , - equipped with divine weapons,  
+
+equipped with divine weapons,
+
+equipped with divine weapons, स्वोचितापरिमितस्  
+वोचितापरिमितस्  
+वोचितापरिमित  
+दिव्य  
+भूषणे  
+भूषणे, , , , - bedecked with countless divine ornaments most appropriate to itself,  
+
+bedecked with countless divine ornaments most appropriate to itself,
+
+bedecked with countless divine ornaments most appropriate to itself, दिव्य  
+माल्याम्बरधरे  
+दिव्य  
+माल्याम्बरधरे, , , ,  
+
+- adorned with divine garlands and raiments, adorned with divine garlands and raiments,
+
+adorned with divine garlands and raiments, दिव्य  
+गन्धानुलेपने  
+दिव्य  
+गन्धानुलेपने, , , , - fragrant wi  
+
+fragrant wi fragrant with divine perfumes, th divine perfumes,
+
+अनन्ताश्च  
+र्यमये  
+र्यमये, , , , - being full of endless wonders,  
+
+being full of endless wonders,
+
+being full of endless wonders, देवदेवस्य  
+देवदेवस्य  
+देवदेवस्य दिव्ये  
+दिव्ये  
+शरीरे  
+शरीरे – in that divine body of the God  
+
+in that divine body of the God of Gods, Page 19 of 89
+
+[[P20]] अनेकधा  
+अनेकधा प्रविभक्तं  
+प्रविभक्तं  
+प्रविभक्तं – divided in many ways,  
+
+divided in many ways,
+
+divided in many ways, ब्रह्मादिब्र  
+ह्मादिब्र  
+ह्मादि विविध  
+विविध  
+विविध विचित्र  
+विचित्र  
+विचित्र देवतिर्यङ्मनुष्यस्थावरादि  
+देवतिर्यङ्मनुष्यस्थावरादि  
+देवतिर्यङ्मनुष्यस्थावरादि भोक्तृवर्ग  
+भोक्तृवर्ग  
+भोक्तृवर्ग – starting  
+
+starting with Ch with Chaturmukha Brahma and consisting of varied and wonderful group of enjoyers such as aturmukha Brahma and consisting of varied and wonderful group of enjoyers such as Deva, Tiryak, Manushya, Sthavara etc.,
+
+पृथिव्य  
+न्तरिक्ष  
+न्तरिक्ष स्वर्गपातालातलस्  
+वर्गपातालातलस्  
+वर्गपातालातल वितलसुतलादि  
+वितलसुतलादि  
+वितलसुतलादि भोगस्थान  
+भोगस्थान  
+भोगस्थान, , , , भोग्य  
+भोग्य  
+भोग्य भोगोपकरणभेदभिन्नं  
+भोगोपकरणभेदभिन्नं  
+भोगोपकरणभेदभिन्नं – being varied and  
+
+being varied and differentiated into places of experien differentiated into places of experience, objects of experience, means of experience such as ce, objects of experience, means of experience such as Prithivi, Antariksha, Svarga, Paataala, Atala, Vitala, Sutala and others,
+
+Prithivi, Antariksha, Svarga, Paataala, Atala, Vitala, Sutala and others, प्रकृतिपुरुषात्मकं  
+प्रकृतिपुरुषात्मकं  
+प्रकृतिपुरुषात्मकं कृत्स्नं  
+कृत्स्नं  
+कृत्स्नं जगत्  
+जगत्  
+जगत्, , , , -  
+
+the entire universe of the form of Prakruti and Purusha, taught starting with '
+
+the entire universe of the form of Prakruti and Purusha, taught starting with 'अहं  
+अहं  
+अहं सर्वस्य  
+सर्वस्य  
+सर्वस्य प्रभवो  
+प्रभवो  
+प्रभवो मत्तः  
+मत्तः  
+सर्वं  
+सर्वं प्रवर्तते  
+प्रवर्तते  
+प्रवर्तते ।' (10  
+
+' (10 ' (10-8), ‘I am the origin of everything and everything is made to function by ME’, ' 8), ‘I am the origin of everything and everything is made to function by ME’, '
+
+8), ‘I am the origin of everything and everything is made to function by ME’, 'हन्त  
+हन्त  
+तेतेतेते कथयिष्यामि  
+कथयिष्यामि  
+कथयिष्यामि विभूतीरात्मनः  
+विभूतीरात्मनः  
+विभूतीरात्मनः शुभाः  
+शुभाः  
+शुभाः ।' (10  
+
+' (10 ' (10-19)
+
+19)
+
+19) – I will teach you my auspicious vibhutis’, ' I will teach you my auspicious vibhutis’, '
+
+I will teach you my auspicious vibhutis’, 'अहमात्मा  
+अहमात्मा  
+गुडाकेश  
+गुडाकेश सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः ।' (10  
+
+' (10 ' (10-20)
+
+20)
+
+20) – Hey Arjuna, I am the Self and am existing in the heart of all Hey Arjuna, I am the Self and am existing in the heart of all beings’ '
+
+beings’ 'आदित्यानामहं  
+आदित्यानामहं  
+आदित्यानामहं विष्णुः  
+विष्णुः  
+विष्णुः' (10  
+
+' (10 ' (10-21)
+
+21)
+
+21) – I am Vishnu among the twelve Adityas, I am Vishnu among the twelve Adityas,
+
+I am Vishnu among the twelve Adityas, इत्यादिना  
+इत्यादिना  
+इत्यादिना, , , , - and  
+
+and ending with, '
+
+ending with, 'न तदस्ति  
+तदस्ति  
+तदस्ति विना  
+विना  
+विना यत्स्यान्यान्मया  
+यत्स्यान्यान्मया  
+यत्स्यान्यान्मया भूतं  
+भूतं  
+भूतं चराचरम्।  
+चराचरम्।  
+चराचरम्।' (10  
+
+' (10 ' (10-39)
+
+39)
+
+39) – there is no movable or i there is no movable or i there is no movable or immovable mmovable being that does not have ME as the inner Self’, '
+
+being that does not have ME as the inner Self’, 'विष्टभ्याहमिदं  
+विष्टभ्याहमिदं  
+विष्टभ्याहमिदं कृत्स्नमेकांशेन  
+कृत्स्नमेकांशेन  
+कृत्स्नमेकांशेन स्थितो  
+स्थितो  
+स्थितो जगत्  
+जगत्  
+जगत् ।' (10  
+
+' (10 ' (10-42)
+
+42)
+
+42) – I I  
+
+exist as one part controlling and ruling over the entire world consisting of the sentient and non exist as one part controlling and ruling over the entire world consisting of the sentient and nonsentients,
+
+sentients, इत्यन्तेन  
+इत्यन्तेन  
+इत्यन्तेन उदितम्  
+उदितम्  
+उदितम्; ; ; ; - एकस्थम्  
+एकस्थम्  
+एकस्थम् – एकदेशस्थं  
+एकदेशस्थं  
+एकदेशस्थं, , , , - as existing in one part of the body,  
+
+as existing in one part of the body,
+
+as existing in one part of the body, पाण्डवः  
+पाण्डवः  
+भगवत्प्रसाद  
+भगवत्प्रसाद-लब्ध  
+लब्ध  
+लब्ध-तद्दर्शनानुगुण  
+तद्दर्शनानुगुण  
+तद्दर्शनानुगुण दिव्य  
+चक्षुः  
+दिव्य  
+चक्षुः अपश्यत्  
+अपश्यत्  
+अपश्यत् – Arjuna beheld having been granted the divine eyes  
+
+Arjuna beheld having been granted the divine eyes by Bhagavan with HIS divine grace.
 </details>
 </details>
 
@@ -57,6 +492,12 @@ Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas,
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.13॥ --,**तत्र** तस्मिन् विश्वरूपे एकस्मिन् स्थितम् **एकस्थं जगत् कृत्स्नं प्रविभक्तम् अनेकधा** देव-पितृ-मनुष्यादि-भेदैः **अपश्यत्** दृष्टवान् **देवदेवस्य** हरेः **शरीरे पाण्डवः** अर्जुनः **तदा**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.13॥ --,**तत्र** तस्मिन् विश्वरूपे एकस्मिन् स्थितम् **एकस्थं जगत् कृत्स्नं प्रविभक्तम् अनेकधा** देवपितृमनुष्यादिभेदैः **अपश्यत्** दृष्टवान् **देवदेवस्य** हरेः **शरीरे पाण्डवः** अर्जुनः **तदा**॥
@@ -80,52 +521,69 @@ human beings, and others; ekastham, united in the one (Consmic form).
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.13॥ न केवलमुक्तमेवार्जुनो दृष्टवान्किंतु तत्रैव विश्वरूपे सर्वं
-जगदेकस्मिन्नवस्थितमनुभूतवानित्याह -- **किञ्चेति।** तदा विश्वरूपस्य
-भगवद्रूपस्य दर्शनदशायामित्यर्थः।
+॥11.13॥ न केवलम् उक्तमेवार्जुनो दृष्टवान् किंतु तत्रैव विश्वरूपे सर्वं
+जगद् एकस्मिन्नवस्थितमनुभूतवानित्याह -- **किञ्चेति।** तदा विश्वरूपस्य
+भगवद्-रूपस्य दर्शन-दशायामित्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.13॥ इहैकस्थं जगत्कृत्स्नं पश्येति यत्प्राक् भगवतोक्तं
-तदप्यपश्यदित्याह -- **तत्रेति।** अनेकधा
-प्रविभक्तमित्येतद्वर्षासूत्थिततिंतिणीबीजे सूक्ष्मरूपेण तरुर्दृश्यते
-तद्वन्माभूदिति दर्शयितुं सावकाशं अनेकधा विभागयुक्तं विविक्तमपश्यत्।
-एकस्थमेकावयवस्थम्। अयमर्थः -- यदा भगवतश्चतुर्भुजं रूपं चिन्त्यते तत्र च
-चेतसि लब्धपदे सति क्रमशस्तदीयावयवांस्त्यक्त्वा मुखे स्मिते वा पदनखे वा
-चित्तं ध्रियते। तत्रापि लब्धपदे तस्मिंस्तदपि त्यक्त्वा विश्वरूपमारोहति।
-दिव्यं चक्षुरपि एवं सूक्ष्मतामापादितं मन एव। मनोऽस्य दैवं चक्षुः स एतेन
-दैवेन चक्षुषा मनसैतान्कामान्पश्यन्रमते इति श्रुतेः। कामान्विषयान्
-एतान्हार्दाकाशाख्यसगुणब्रह्मगतानिति श्रुतिपदयोरर्थः। यथोक्तं
-श्रीभागवतेतत्र लब्धपदं चित्तमाकृष्यैकत्र धारयेत्। नान्यानि चिन्तयेद्भूयः
-सुस्मितं भावयेन्मुखम्। तत्र लब्धपदं चित्तमाकृष्य व्योम्नि धारयेत्। तच्च
-त्यक्त्वा मदारोहो न किञ्चिदपि चिन्तयेत् इति। तत्र मूर्तौ एकत्र अङ्गे।
-व्योम्नि कारणे। मदारोहो निर्विकल्पे ब्रह्मण्यारूढः। तदिदमुक्तं देवदेवस्य
-शरीरे कृत्स्नं जगदेकस्थं पाण्डवोऽपश्यदिति।
+॥11.13॥ इहैकस्थं जगत् कृत्स्नं पश्येति यत् प्राक् भगवतोक्तं
+तद् अप्य् अपश्यद् इत्य् आह -- **तत्रेति।** अनेकधा
+प्रविभक्तमित्य् एतद् वर्षा-सूत्थिततिंतिणी-बीजे  
+सूक्ष्म-रूपेण तरुर्दृश्यते
+तद्वन्माभूदिति दर्शयितुं सावकाशं अनेकधा विभाग-युक्तं विविक्तम् अपश्यत्।
+एक-स्थमेकावयवस्थम्।  
+अयम् अर्थः -- यदा भगवतश् चतुर्-भुजं रूपं चिन्त्यते तत्र च
+चेतसि लब्ध-पदे सति क्रमशस्तदीयावयवांस्त्यक्त्वा मुखे स्मिते वा पदनखे वा
+चित्तं ध्रियते।  
+तत्रापि लब्ध-पदे तस्मिंस्तदपि त्यक्त्वा विश्वरूपम् आरोहति।
+दिव्यं चक्षुर् अपि एवं सूक्ष्मतामापादितं मन एव।  
+मनो ऽस्य दैवं चक्षुः स एतेन
+दैवेन चक्षुषा मनसैतान् कामान् पश्यन् रमते इति श्रुतेः।  
+कामान् विषयान्
+एतान्हार्दाकाशाख्य–सगुण-ब्रह्म-गतान् इति श्रुति-पदयोर् अर्थः।  
+यथोक्तं
+श्री-भागवते तत्र लब्ध-पदं चित्तम् आकृष्यैकत्र धारयेत्।  
+नान्यानि चिन्तयेद् भूयः
+सुस्मितं भावयेन्मुखम्।  
+तत्र लब्ध-पदं चित्तमाकृष्य व्योम्नि धारयेत्।  
+तच् च
+त्यक्त्वा मदारोहो न किञ्चिद् अपि चिन्तयेत् इति।  
+तत्र मूर्तौ एकत्र अङ्गे।
+व्योम्नि कारणे।  
+मदारोहो निर्विकल्पे ब्रह्मण्यारूढः।  
+तद् इदम् उक्तं देवदेवस्य
+शरीरे कृत्स्नं जगद्-एकस्थं पाण्डवो ऽपश्यदिति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.13॥ न केवलं विश्वरुपधरं देवमर्जुनो दृष्टवानपि तु देवस्य देहे एकस्थं
-सर्वं जगद्देवपितृमनुष्यादिभेदैरनेकप्रकारेण प्रकर्षेण विभागयुक्तं
-पाण्डवोऽर्जुनो दृष्ठवान्। अहो भगवद्भक्तस्यार्जुनस्य पुतः
-पाण्डोर्भाग्यातिशयः ईश्वविमुख्स्य दुर्योधनस्य पितुस्तवाभाग्यातिशयश्चेति
-पाण्डवपदेन ध्वनितम्।
+॥11.13॥ न केवलं विश्वरुपधरं देवमर्जुनो दृष्टवान् अपि तु देवस्य देहे एकस्थं
+सर्वं जगद्-देव-पितृ-मनुष्यादि-भेदैर् अनेक-प्रकारेण प्रकर्षेण विभाग-युक्तं
+पाण्डवो ऽर्जुनो दृष्ठवान्।  
+अहो भगवद्-भक्तस्यार्जुनस्य पुतः
+पाण्डोर् भाग्यातिशयः ईश्वविमुख्स्य  
+दुर्योधनस्य पितुस्तवाभाग्यातिशयश् चेति
+पाण्डव-पदेन ध्वनितम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.13॥ इहैकस्थं जगत्कृत्स्नं पश्याद्य सचराचरमिति
-भगवदाज्ञप्तमप्यनुभूतवानर्जुन इत्याह -- तत्रेति। एकस्थमेकत्र स्थितं
-जगत्कृत्स्नं प्रविभक्तमनेकधा देवपितृमनुष्यादिनानाप्रकारैः
-अपश्यद्देवदेवस्य भगवतः तत्र विश्वरूपे शरीरे पाण्डवोऽर्जुनस्तदा
-विश्वरूपाश्चर्यदर्शनदशायाम्।
+॥11.13॥ इहैकस्थं जगत् कृत्स्नं पश्याद् य सचराचरम् इति
+भगवद्-आज्ञप्तमप्यनुभूत-वानर्जुन इत्य् आह -- तत्रेति।  
+एक-स्थमेकत्र स्थितं
+जगत् कृत्स्नं प्रविभक्तम् अनेकधा देव-पितृ-मनुष्यादिनाना-प्रकारैः
+अपश्यद् देवदेवस्य भगवतः तत्र विश्वरूपे शरीरे पाण्डवो ऽर्जुनस्तदा
+विश्व-रूपाश्चर्य-दर्शन-दशायाम्।
 </details>
-
 
 <details><summary>रामरायः - १३</summary>
 
-तत्रेति। तदा पाण्डवो देवदेवस्य तत्र शरीरे एकस्थमनेकधा प्रविभक्तं कृत्स्नं जगदपश्यत्। एकस्थम् एकदेशस्थम्॥१३॥
+तत्रेति।  
+तदा पाण्डवो देवदेवस्य तत्र शरीरे  
+एक-स्थमनेकधा प्रविभक्तं कृत्स्नं जगद् अपश्यत्।  
+एकस्थम् एकदेशस्थम्॥१३॥
 
 [[५२८]]
 </details>
@@ -137,13 +595,16 @@ There, in the body of the God of Gods, the son of Pâṇḍu then beheld the who
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-तत्रेति । यदा यस्मिन् क्षणे दिव्यं चक्षुर्दत्तं तदैव पाण्डवो देव-
+तत्रेति ।  
+यदा यस्मिन् क्षणे दिव्यं चक्षुर्दत्तं तदैव पाण्डवो देव-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-तत्रेति । पाण्डवो ऽर्जुनस्तदा विश्वरूपदर्शनसमये देवदेवस्य विश्वरूपधरस्य भगवतः शरीरे तत्र शरीरैकदेशे तिष्ठतीत्येकस्थमनेकधा देवर्षिमनुष्यादिभेदतः प्रविभक्तं चेतनाचेतनात्मकं कृत्स्नं जगदपश्यत् सम्यगनुभूतवानित्यर्थः ।  
-तदपरोक्षानन्तरं किं कृतवानित्यपेक्षायामाह—
+तत्रेति ।  
+पाण्डवो ऽर्जुनस् तदा विश्वरूप-दर्शन-समये देवदेवस्य विश्वरूप-धरस्य भगवतः शरीरे तत्र शरीरैकदेशे तिष्ठतीत्येक-स्थमनेकधा देवर्षिमनुष्यादिभेदतः प्रविभक्तं चेतनाचेतनात्मकं कृत्स्नं जगदपश्यत् सम्यग् अनुभूतवानित्यर्थः ।  
+तद् अपरोक्षानन्तरं किं कृतवानित्यपेक्षायामाह—
+</details>
 </details>
 </details>
 
@@ -351,3 +812,17 @@ There the son of Pându then observed in the body of the god of gods the whole u
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P220]] SLOKAM 13  
+तत्रैकस्थं जगत्कृत्स्नं प्रविभक्तमनेकधा।  
+अपश्यद्देवदेवस्य शरीरे पाण्डवस्तदा॥  
+tatra ekastham jagat krtsnam pravibhaktam anekadhA ।  
+apaSyat deva devasya SarIre pANDava: tadA ॥  
+Meaning:  
+
+The son of pANDu, saw in the body of the Lord, the whole Universe in one place, distinguished in manifold forms.
+
+Comments: Sanjaya says that Arjuna saw the various entities of the Universe in one place that is the body of KrshNa. This, unless understood properly, will present a picture as though the body of KrshNa, no doubt expanded to fill the earth and sky, like a giant screen displayed the whole Universe, showing all beings. This is the common conception influenced by the films etc showing the viSvarUpa. The subsequent description of Arjuna also seem to conform to this picture. But we should bear in mind that both Sanjaya and Arjuna were trying to express something which eludes verbal expression.
+</details>

@@ -16,9 +16,11 @@ title = "30 मयि सर्वाणि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/30_mayi_sarvANi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा।  
 निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः॥3.30॥
+</details>
 </details>
 
 </div>
@@ -26,23 +28,82 @@ title = "30 मयि सर्वाणि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/03_karma-yogaH/30_mayi_sarvANi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 इदानीम् आत्मनां परम-पुरुष-शरीरतया  
 तन्-नियाम्यत्व-स्वरूप-निरूपणेन  
-भगवति पुरुषोत्तमे सर्वात्मभूते  
+भगवति पुरुषोत्तमे सर्वात्म-भूते  
 गुण-कृतं च कर्तृत्वम् आरोप्य  
-कर्मकर्तव्यतया उच्यते
+कर्म कर्तव्यतयोच्यते --
 
-॥3.30॥ **मयि** सर्वेश्वरे सर्वभूतान्तरात्मभूते  
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥3.30॥ अथ तद्-अनन्तरस्य "परात् तु तच्-छ्रुतेः" (ब्र.सू. 2।3।41) इत्य्-अधिकरणस्यार्थे  
+तत्-परो ऽयम् इत्य् अभिप्रायेणोत्तर-श्लोकम् अवतारयति -- **इदानीम्** इति।  
+
+नियाम्यतायाः स्वरूपत्वोक्तिः स्वरूप-निरूपकत्वात्।  
+भगवतीत्यादि-पद-त्रयेण **मयि** इत्य् अभिप्रेतस्योक्तिः।  
+**भगवतीति** नियन्तृत्वोपास्यत्व--फल-प्रदत्वाद्य्-उपयुक्त-कल्याण-गुण-जात-वति  
+हेय-प्रत्यनीके चेति भावः।  
+**पुरुषोत्तम** इति नियमनार्थानुप्रवेशादिनाप्य् अस्पृष्ट-हेय-प्रसक्तौ
+
+> उत्तमः पुरुषस् त्व् अन्यः (15।17)
+
+इति वक्ष्यमाण-प्रकार-वैलक्षण्यवतीति भावः।  
+**सर्वात्म-भूते गुण-कृतं** चेति --  
+त्रिगुणस्याचिद्-द्रव्यस्यापि सर्वात्म-भूतः स एव हि नियन्तेति भावः।
+
+एतेन
+
+> असक्त्या लोक-रक्षायै  
+> गुणेष्व् आरोप्य कर्तृताम्।  
+> सर्वेश्वरे वा न्यस्योक्ता  
+> तृतीये कर्म-कार्यता
+
+इति तृतीयाध्याय-गीतार्थ-सङ्ग्रह-श्लोके  
+तुल्य-विकल्पो नाभिमत इत्य् अपि सूचितं भवति।
+</details>
+</details>
+
+॥3.30॥ **मयि** सर्वेश्वरे सर्व-भूतान्तरात्म-भूते  
 **सर्वाणि कर्माण्य् अध्यात्म-चेतसा सन्न्यस्य  
 निराशीर् निर्ममो विगत-ज्वरः**  
-युद्धादिकं सर्वं चोदितं कर्म कुरुष्व। 
+युद्धादिकं सर्वं चोदितं कर्म कुरुष्व।
 
-आत्मनि यच् चेतः,  
-तद् **अध्य्-आत्म-चेतः** -  
-आत्म-स्वरूप-विषयेण श्रुति-शत-सिद्धेन ज्ञानेन  
-इत्य्-अर्थः।  
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Do all prescribed acts such as war etc., (here a duty) free from desire or selfishness and devoid of fear, with a mind focussed on the self. Surrender all acts to Me, the Lord of all, who constitutes the inner pervading Self of all beings.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**मयि** इत्य् अनेनाभिप्रेते सर्वेश्वरत्वे  
+हेतुतया सर्व-भूतान्तरात्म-भूतत्वोक्तिः।  
+"ईश्वरः सर्व-भूतानाम्" (18।61) इत्यादि वक्ष्यमाणं चानेन ख्यापितम्।  
+
+**सर्वाणि** इति स्वकृतानि गुण-कृतानि चेत्य् अर्थः।  
+**युध्यस्व** इत्य् एतच्-छास्त्रीयोपलक्षणम् इत्य् अभिप्रायेणोक्तं -- **युद्धादिकम्** इति।
+</details>
+</details>
+
+आत्मनि यच् चेतस्  
+तद् **अध्य्-आत्म-चेतः** --  
+आत्म-स्वरूप-विषयेण श्रुति-शत-सिद्धेन ज्ञानेनेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Adhyatma-cetas' is that mind which is focussed on the self by knowledge of the essential nature of the self as declared in hundreds of Vedic texts.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**आत्मनीति**, अध्यात्म इति सप्तम्य्-अर्थे समास इत्य् अर्थः।  
+अत्र चेतश्-शब्दस्य श्रुति-शत-सिद्ध--तत्त्वानुसन्धान-रूप-ज्ञान-गोचरतां व्यनक्ति -- **आत्म-स्वरूपेति**।
+</details>
+</details>
 
 > अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा॥  
 
@@ -54,208 +115,854 @@ title = "30 मयि सर्वाणि"
 > य आत्मानम् अन्तरो यमयति  
 > स त आत्मान्तर्याम्य् अमृतः (बृ॰ 5।7 मा॰ दि॰)
 
-इत्य्-एवम्-आद्याः श्रुतयः  
+इत्य् एवम्-आद्याः श्रुतयः  
 परम-पुरुष-प्रवर्त्यं तच्-छरीर-भूतम् एनम् आत्मानं,  
-परमपुरुषं च प्रवर्तयितारम् आचक्षते।  
-स्मृतयश्च "प्रशासितारं सर्वेषाम्" (मनु॰ 12।122) इत्याद्याः।   
+परम-पुरुषं च प्रवर्तयितारम् आचक्षते।
 
-> "सर्वस्य चाहं हृदि सन्निविष्टः" (गीता 15।15)  
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
 
-> ईश्वरः सर्वभूतानां  
-हृद्-देशेऽर्जुन तिष्ठति।  
-भ्रामयन् सर्वभूतानि  
-यन्त्रारूढानि मायया॥ (गीता 18।61) 
-
-इति वक्ष्यते।  
-
-अतो मच्-छरीरतया  
-मत्-प्रवर्त्यात्म-स्वरूपानुसन्धानेन  
-सर्वाणि कर्माणि मया +एव क्रियमाणानि  
-इति **मयि** परमपुरुषे **सन्न्यस्य**  
-तानि च केवलं मद्-आराधनानि +इति कृत्वा,  
-तत्-फले **निराशीः**,  
-तत एव तत्र कर्मणि ममता-रहितो **भूत्वा**  
-**विगतज्वरो** युद्धादिकं कुरुष्व।  
-+++(अत्र - "उत्तरोत्तरस्य च पूर्व-पूर्व-हेतुकतां पाठ-क्रम-सूचितां प्रकाशयति" इति वेङ्कटनाथः।)+++
-
-> स्वकीयेन ++++(जीव-)+++आत्मना कर्त्रा,  
-स्वकीयैर् एव करणैः / स्वकीयैश् चोपकरणैः,  
-स्वाराधनैक-प्रयोजनाय,  
-परमपुरुषः सर्वेश्वरः सर्वशेषी  
-स्वयम् एव स्वकर्माणि कारयति 
-
-इत्य् अनुसन्धाय,  
-
-> कर्मसु ममता-रहितः  
-प्राचीनेन +अनादिकाल-प्रवृत्तानन्त-पाप-सञ्चयेन  
-कथम् अहं भविष्यामि 
-
-इत्येवं भूतान्तर्ज्वर-विनिर्मुक्तः 
-
-> परम-पुरुष एव  
-कर्मभिर् आराधितो बन्धान् मोचयिष्यति 
-
-इति स्मरन्  
-सुखेन कर्म-योगम् एव कुरुष्व +इत्यर्थः। 
-
-> तम् ईश्वराणां परमं महेश्वरं  
-> तं देवतानां परमं च दैवतम्। (श्वेता 3।7)
-
-> पतिं विश्वस्य (म॰ ना॰ 3।1) 
-
-> पतिं पतीनाम् (श्वेता 6।7)
-
-इत्य्-आदि-श्रुति-सिद्धं हि  
-सर्वेश्वरत्वं, सर्व-शेषित्वं च। 
-
-ईश्वरत्वं नियन्तृत्वम्, शेषित्वं पतित्वम्।+++(5)+++
+That this individual self constitutes the body of the Supreme Self and is actuated by Him, is taught by Sruti texts like: 'He who has entered within, is the ruler of all beings and is the Self of all' (Tai. Ar., 3.11), 'Him who has entered inside and is the doer' (Ibid., 3.23), 'He who, dwelling in the self, is within the self, whom the Self does not know, whose body is the self, who controls the self from within - He is your internal ruler and Immortal Self' (Br. U., 3.7.22).
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+<details><summary>वेङ्कटनाथः</summary>
 
-॥3.30॥ अथ तद्-अनन्तरस्य "परात् तु तच्छ्रुतेः" ब्र.सू.2।3।41 इत्यधिकरणस्यार्थे तत्-परो ऽयम् इत्य् अभिप्रायेणोत्तर-श्लोकम् अवतारयति **इदानीमिति**।  
-
-नियाम्यतायाः स्वरूपत्वोक्तिः स्वरूप-निरूपकत्वात्।  
-भगवतीत्यादि-पद-त्रयेण **_मयि_** इत्यभिप्रेतस्योक्तिः।  
-**भगवतीति** नियन्तृत्वोपास्यत्व--फल-प्रदत्वाद्य्-उपयुक्त-कल्याण-गुण-जात-वति हेय-प्रत्यनीके चेति भावः।  
-**पुरुषोत्तम** इति  
-नियमनार्थानुप्रवेशादिनाऽप्य् अस्पृष्ट-हेय-प्रसक्तौ  
-उत्तमः पुरुषस् त्वन्यः 15।17  
-इति वक्ष्यमाण-प्रकार-वैलक्षण्यवतीति भावः।  
-**सर्वात्मभूते गुणकृतं** चेति
-त्रिगुणस्याचिद्-द्रव्यस्यापि सर्वात्म-भूतः  
-स एव हि नियन्तेति भावः।
-
-एतेन  
-
-> असक्त्या लोक-रक्षायै  
-गुणेष्व्-आरोप्य कर्तृताम्।  
-सर्वेश्वरे वा न्यस्योक्ता  
-तृतीये कर्मकार्यता 
-
-इति तृतीयाध्यायगीतार्थ-सङ्ग्रहश्लोके  
-तुल्य-विकल्पो नाभिमत  
-इत्यपि सूचितं भवति। 
-
-**_मयि_** इत्यनेनाभिप्रेते सर्वेश्वरत्वे  
-हेतुतया सर्व-भूतान्तरात्म-भूतत्वोक्तिः। ईश्वरः सर्वभूतानाम् 18।61  
-इत्यादि वक्ष्यमाणं  
-चानेन ख्यापितम्।  
-
-**_सर्वाणि_** इति स्वकृतानि गुणकृतानि चेत्यर्थः।  
-**_युध्यस्व_** इत्येतच्-छास्त्रीयोपलक्षणम् इत्य् अभिप्रायेणोक्तं **युद्धादिकम्** इति। 
-
-**आत्मनीति**, अध्यात्म इति सप्तम्यर्थे समास इत्यर्थः।  
-अत्र चेतश्-शब्दस्य श्रुति-शत-सिद्ध--तत्त्वानुसन्धान-रूप-ज्ञान-गोचरतां व्यनक्ति - **आत्मस्वरूपेति**।  
-श्रुति-शत-सिद्धं प्रकारं दर्शयति - **अन्तरिति**।
+श्रुति-शत-सिद्धं प्रकारं दर्शयति -- **अन्तरिति**।  
 
 अन्तः-प्रविष्टत्व-शासितृत्वाभ्यां  
 नृ-पादि--गगनादि-व्यावर्तकाभ्यां  
-सर्वात्मत्व-सिद्धिः। 
+सर्वात्मत्व-सिद्धिः।  
 
-**कर्तारम्** इति जीव-व्यापारेषु प्रयोजक-कर्तारम् इत्य् अर्थः  
+**कर्तारम्** इति जीव-व्यापारेषु प्रयोजक-कर्तारम् इत्य् अर्थः,  
 यद् वा प्रेरण-क्रिया-कर्तारम् इत्य् अर्थः।  
-तद् उच्यते - **प्रवर्तयितारम्** इति।
+तद् उच्यते -- **प्रवर्तयितारम्** इति।
+</details>
+</details>
 
-उपात्त-श्रुतीनाम् ऐदम्-पर्य-दृढीकरणाय  
-मन्व्-आद्य्-उपबृंहणानुग्रहम् आह **स्मृतयश्चेति**।
+स्मृतयश् च "प्रशासितारं सर्वेषाम्" (मनु॰ 12।122) इत्याद्याः।
 
-एतस्मिन्न् अपि शास्त्रे ऽभ्यास-लिङ्गायास्यैवार्थस्य वक्ष्यमाणताम् आह  
-**सर्वस्य चे**ति।  
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Smrti texts also speak in the same manner: 'Him who is the ruler of all' (Manu, 12.122).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उपात्त-श्रुतीनाम् ऐदम्पर्य-दृढीकरणाय  
+मन्व्-आद्य्-उपबृंहणानुग्रहम् आह -- **स्मृतयश् चेति**।
+</details>
+</details>
+
+> "सर्वस्य चाहं हृदि सन्निविष्टः" (गीता 15।15)  
+
+> ईश्वरः सर्व-भूतानां  
+> हृद्-देशे ऽर्जुन तिष्ठति।  
+> भ्रामयन् सर्व-भूतानि  
+> यन्त्रारूढानि मायया॥ (गीता 18।61)
+
+इति वक्ष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna will say later on: 'And I am seated in the hearts of all; from Me are memory, knowledge and the faculty of reason' (15.15); 'The Lord, O Arjuna, lives in the heart of everything causing them to spin round and round by His power, as if set on a wheel' (18.61).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एतस्मिन्न् अपि शास्त्रे ऽभ्यास-लिङ्गायास्यैवार्थस्य वक्ष्यमाणताम् आह -- **सर्वस्य चेति**।  
 "मयि सर्वाणि" इत्य् अस्याभिप्राय-व्यञ्जनाय  
 पार्थसारथेर् ईश्वरस्य प्रत्यक्-पराङ्-निर्देशयोर्  
-ईश्वरैक-विषयत्वं दर्शयितुं वचन-द्वयोपादानम्। 
+ईश्वरैक-विषयत्वं दर्शयितुं वचन-द्वयोपादानम्।
+</details>
+</details>
+
+अतो मच्-छरीरतया  
+मत्-प्रवर्त्यात्म-स्वरूपानुसन्धानेन  
+सर्वाणि कर्माणि मयैव क्रियमाणानीति **मयि** परम-पुरुषे **सन्न्यस्य**  
+तानि च केवलं मद्-आराधनानीति कृत्वा,  
+तत्-फले **निराशीः**,  
+तत एव तत्र कर्मणि ममता-रहितो **भूत्वा**  
+**विगत-ज्वरो** युद्धादिकं कुरुष्व।  
++++(अत्र - "उत्तरोत्तरस्य च पूर्व-पूर्व-हेतुकतां पाठ-क्रम-सूचितां प्रकाशयति" इति वेङ्कटनाथः।)+++
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Hence, dedicate to Me, the Supreme Person, all actions considering them as done by Me, by contemplating on the self as actuated by Me by reason of Its constituting My body. And do every thing, considering the actions as My worship only; becoming free from desire for fruits and therefore free from selfishness as regards actions, engage in acts like war etc., devoid of 'fever', i.e., the excitement caused by passions like anger.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 एवम्-अर्थ-स्वरूपम् उपपाद्य  
 तज्-ज्ञानस्य कर्तृत्व-सन्न्यास-हेतुतां सन्न्यस्य  
 "निराशीः निर्ममः" इति त्रयाणां पदानां  
 कर्तृत्व-त्याग--फल-त्याग--स्वकीयता-सङ्ग-त्याग-विषयतां +++(5)+++  
-उत्तरोत्तरस्य च पूर्व-पूर्व-हेतुकतां पाठ-क्रम-सूचितां प्रकाशयति  
-**अत** इति।  
-अस्यार्थस्य श्रुति-स्मृत्य्-अन्तरादि-सिद्धत्वाद् इत्य् अर्थः। 
+उत्तरोत्तरस्य च पूर्व-पूर्व-हेतुकतां पाठ-क्रम-सूचितां प्रकाशयति -- **अत** इति।  
+अस्यार्थस्य श्रुति-स्मृत्य्-अन्तरादि-सिद्धत्वाद् इत्य् अर्थः।  
 
-**मयैव क्रियमाणानी**ति  
+**मयैव क्रियमाणानीति** --  
 भृत्य-प्रवर्तकेन राज्ञेव  
 स-द्वारकम् अ-द्वारकं चेति भावः।  
-ऋत्विज इव परस्य कर्तृत्वेऽपि  
+ऋत्विज इव परस्य कर्तृत्वे ऽपि  
 स्वस्य फलाभि-सन्धिः स्याद् इति+++(4)+++  
-तन्-निरासाय "**निराशीर्**" इत्य् उक्तम् इत्य् अभिप्रायेणाह - "तानि चे"ति।  
+तन्-निरासाय **निराशीर्** इत्य् उक्तम् इत्य् अभिप्रायेणाह -- "तानि चे"ति।  
 
-**तत एवेति** -  
-फल-द्वारा हि कर्मणि  
-ममतामद्--अभिलषित-साधनत्वान्  
-"मद्-अर्थम् इदं कर्म" इति  
-कर्मण्यैश्वर्यबोधो ह्य् "अधिकार" इति भावः। 
+**तत एवेति** --  
+फल-द्वारा हि कर्मणि ममता  
+मद्-अभिलषित-साधनत्वान्  
+"मद्-अर्थम् इदं कर्म" इति कर्मण्य् ऐश्वर्य-बोधो ह्य् "अधिकार" इति भावः।
+</details>
+</details>
 
-> ननु यदीश्वरे कर्तृत्वं सन्न्यस्तं  
-कथं तर्हि युद्ध्यस्वेति  
-जीवः कर्तृतया निर्दिश्यते?  
-यदि चासौ निराशीः,  
-कथं परम-पुरुषाराधनरूपेऽपि कर्मणि प्रवर्तेत?  
-यदि च निर्ममः,  
-स कथं "ममेदं कर्म" इति बुध्यमानः कर्म कुर्यात्?  
-यदि च स्वव्यापारं नानुसन्धत्ते,  
-तदा त्याग-रूप-व्यापारम् अपि न मन्येत,  
-ततश्च विगतज्वर इत्य् अप्यनुपपन्नम् 
+> स्वकीयेन ++++(जीव-)+++आत्मना कर्त्रा,  
+> स्वकीयैर् एव करणैः / स्वकीयैश् चोपकरणैः,  
+> स्वाराधनैक-प्रयोजनाय,  
+> परम-पुरुषः सर्वेश्वरः सर्व-शेषी  
+> स्वयम् एव स्व-कर्माणि कारयति
 
-इत्य् आशङ्क्याह - **स्वकीयेनात्मना कर्त्रे**ति ।  
-स्व-शेष-भूतेन जीवेन प्रयोज्य-**कर्त्रेत्यर्थः** ।  
+इत्य् अनुसन्धाय,
 
-**स्वकीयैश् चोपकरणैर्** इति -  
-यदा ऽसौ जीवः पर-शेष-भूतः  
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Contemplate that the Supreme Person, Lord of all, Principal of all, gets done His own works only for the purpose of getting Himself worshipped with His own instruments, namely, the individual selves which belong to Him and are His agents.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> ननु यदीश्वरे कर्तृत्वं सन्न्यस्तं,  
+> कथं तर्हि युध्यस्वेति जीवः कर्तृतया निर्दिश्यते?  
+> यदि चासौ निराशीः, कथं परम-पुरुषाराधन-रूपे ऽपि कर्मणि प्रवर्तेत?  
+> यदि च निर्ममः, स कथं "ममेदं कर्म" इति बुध्यमानः कर्म कुर्यात्?  
+> यदि च स्व-व्यापारं नानुसन्धत्ते, तदा त्याग-रूप-व्यापारम् अपि न मन्येत,  
+> ततश् च विगत-ज्वर इत्य् अप्य् अनुपपन्नम्
+
+इत्य् आशङ्क्याह -- **स्वकीयेनात्मना कर्त्रेति**।  
+स्व-शेष-भूतेन जीवेन प्रयोज्य-**कर्त्रेत्य् अर्थः**।  
+
+**स्वकीयैश् चोपकरणैर्** इति --  
+यदा ऽसौ जीवः पर-शेष-भूतस्  
 तदा तस्य स्व-शेषतया  
-प्राग्-अभिमतं हविर्-आदिकम् अपि परशेष-भूतम् इति  
-कैम्-उतिक-न्याय-सिद्धम् इति भावः ।  
+प्राग्-अभिमतं हविर्-आदिकम् अपि पर-शेष-भूतम् इति  
+कैमुतिक-न्याय-सिद्धम् इति भावः।  
 
-**स्वाराधनैक-प्रयोजनाये**ति ।  
+**स्वाराधनैक-प्रयोजनायेति** --  
 शेषस्य शेषिण्य् +++(कर्तृत्व-फलयोः)+++ अतिशयाधानम् एव प्रयोजनम् इति भावः।  
-आह च वेदार्थसङ्ग्रहे - 
+आह च वेदार्थ-सङ्ग्रहे --
 
-> "+++(गर्भदासस्य स्वामिनीव)+++ परगतातिशयाधानेच्छयोपादेयत्वम् एव यस्य स्वरूपं,  
-> स शेषः, परः शेषी" 
+> "+++(गर्भ-दासस्य स्वामिनीव)+++ पर-गतातिशयाधानेच्छयोपादेयत्वम् एव यस्य स्वरूपं,  
+> स शेषः, परः शेषी"
 
 इति।  
 
-**स्वकीयेन** +इत्यादौ प्रमाण-सूचनाय  
-सर्वशेषीत्य्-आद्य् उक्तम्। 
+**स्वकीयेन** इत्यादौ प्रमाण-सूचनाय  
+सर्व-शेषीत्याद्य् उक्तम्।  
 
-**स्वयम् एवेत्यादि** -  
+**स्वयम् एवेत्यादि** --  
 आराध्य-भूत एवाराधनं कारयतीति भावः।  
 एव-कारेण प्रवर्तकान्तरं च व्युदस्तम्।  
 
-**कारयतीति** - सर्वेश्वरः सन्,  
-स्वेष्टं सर्वं स्वयम् एव कर्तुं शक्तोऽपि  
-स्वशेष-भूत-जीवानां शास्त्र-वश्यत्व--तत्-फल-भोक्तृत्वादि-सिद्ध्य्-अर्थं  
+**कारयतीति** -- सर्वेश्वरः सन्  
+स्वेष्टं सर्वं स्वयम् एव कर्तुं शक्तो ऽपि  
+स्व-शेष-भूत-जीवानां शास्त्र-वश्यत्व--तत्-फल-भोक्तृत्वादि-सिद्ध्य्-अर्थं  
 तान् कर्तॄन् कारयतीति भावः।
-
-प्राकरणिकं प्रतिषेध्य-ज्वर-विशेष-प्रसङ्गं दर्शयति **प्राचीनेत्यादिना**।  
-
-> अस्तु, श्रुति-सिद्धम् ईश्वरत्वम्।  
-कारयितृत्वस्य किम् आयातम्  
-
-इत्य्-अत्राह  
-
-**ईश्वरत्वं नियन्तृत्वम्** इति। 
-
-**शेषित्वं पतित्वम्** इति -  
-चेतन-गतं शेषित्वं पतित्वम् एवेति भावः। यद् वा 
-
-> श्रुति-भाष्य-पठितयोः शेषित्वेश्वरत्वयोः को भेदः?  
-
-इति शङ्काऽपाक्रियते -  
-**ईश्वरत्वं नियन्तृत्वम्** इत्यादिना।
+</details>
 </details>
 
+कर्मसु ममता-रहितः,
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-3.30 Do all prescribed acts such as war etc., (here a duty) free from desire or selfishness and devoid of fear, with a mind focussed on the self. Surrender all acts to Me, the Lord of all, who constitutes the inner pervading Self of all beings. 'Adhyatma-cetas' is that mind which is focussed on the self by knowledge of the essential nature of the self as declared in hundreds of Vedic texts. That this individual self constitutes the body of the Supreme Self and is actuated by Him, is taught by Sruti texts like: 'He who has entered within, is the ruler of all beings and is the Self of all' (Tai. Ar., 3.11), 'Him who has entered inside and is the doer' (Ibid., 3.23), 'He who, dwelling in the self, is within the self, whom the Self does not know, whose body is the self, who controls the self from within - He is your internal ruler and Immortal Self' (Br. U., 3.7.22). Smrti texts also speak in the same manner: 'Him who is the ruler of all' (Manu, 12.122). Sri Krsna will say later on: 'And I am seated in the hearts of all; from Me are memory, knowledge and the faculty of reason' (15.15); 'The Lord, O Arjuna, lives in the heart of everything causing them to spin round and round by His power, as if set on a wheel' (18.61). Hence, dedicate to Me, the Supreme Person, all actions considering them as done by Me, by contemplating on the self as actuated by Me by reason of Its constituting My body. And do every thing, considering the actions as My worship only; becoming free from desire for fruits and therefore free from selfishness as regards actions, engage in acts like war etc., devoid of 'fever', i.e., the excitement caused by passions like anger. Contemplate that the Supreme Person, Lord of all, Principal of all, gets done His own works only for the purpose of getting Himself worshipped with His own instruments, namely, the individual selves which belong to Him and are His agents. Become free from selfish attachment to action. Also be free from the feverish concern originating from such thoughts as 'What will become of me with an ancient, endless accumulation of evil arising from beginningless time;' Perform Karma Yoga with ease, for the Supreme Person Himself, worshipped by acts, will free you from bondage. His Lordship and Principalship over all are settled by Sruti texts like:
-'Him who is the supreme and great Lord of lords, Him the Supreme
-Divinity of divinities' (Sve. U., 6.7), 'The Lord of the Universe' (Tai. Na., 11.3), 'The Supreme Ruler of rulers' (Sve. U., 6.6-7). Isvaratva is the same as Sesitva, which means controllership. Sri Krsna declares that this alone is the essential meaning of the Upanisads:
+Become free from selfish attachment to action.
+</details>
+</details>
+
+> प्राचीनेनानादि-काल-प्रवृत्तानन्त-पाप-सञ्चयेन  
+> कथम् अहं भविष्यामि
+
+इत्य् एवं-भूतान्तर्ज्वर-विनिर्मुक्तः
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Also be free from the feverish concern originating from such thoughts as 'What will become of me with an ancient, endless accumulation of evil arising from beginningless time;'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्राकरणिकं प्रतिषेध्य-ज्वर-विशेष-प्रसङ्गं दर्शयति -- **प्राचीनेत्यादिना**।
+</details>
+</details>
+
+> परम-पुरुष एव  
+> कर्मभिर् आराधितो बन्धान् मोचयिष्यति
+
+इति स्मरन्  
+सुखेन कर्म-योगम् एव कुरुष्वेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Perform Karma Yoga with ease, for the Supreme Person Himself, worshipped by acts, will free you from bondage.
+</details>
+</details>
+
+> तम् ईश्वराणां परमं महेश्वरं  
+> तं देवतानां परमं च दैवतम्। (श्वेता 3।7)  
+
+> पतिं विश्वस्य (म॰ ना॰ 3।1)  
+
+> पतिं पतीनाम् (श्वेता 6।7)
+
+इत्य् आदि-श्रुति-सिद्धं हि  
+सर्वेश्वरत्वं, सर्व-शेषित्वं च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+His Lordship and Principalship over all are settled by Sruti texts like: 'Him who is the supreme and great Lord of lords, Him the Supreme Divinity of divinities' (Sve. U., 6.7), 'The Lord of the Universe' (Tai. Na., 11.3), 'The Supreme Ruler of rulers' (Sve. U., 6.6-7).
+</details>
+</details>
+
+ईश्वरत्वं नियन्तृत्वम्, शेषित्वं पतित्वम्।+++(5)+++
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Isvaratva is the same as Sesitva, which means controllership. Sri Krsna declares that this alone is the essential meaning of the Upanisads:
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> अस्तु, श्रुति-सिद्धम् ईश्वरत्वम्।  
+> कारयितृत्वस्य किम् आयातम्
+
+इत्य् अत्राह -- **ईश्वरत्वं नियन्तृत्वम्** इति।  
+
+**शेषित्वं पतित्वम्** इति --  
+चेतन-गतं शेषित्वं पतित्वम् एवेति भावः।  
+यद् वा
+
+> श्रुति-भाष्य-पठितयोः शेषित्वेश्वरत्वयोः को भेदः?
+
+इति शङ्काऽपाक्रियते --  
+**ईश्वरत्वं नियन्तृत्वम्** इत्यादिना।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘With mind, ātmā-absorbed, rest all works in Me. Rid of desire and ‘my-ness’, and of (mental) fever, fight.,
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P76]] Sloka 30
+
+इदानीम्  
+इदानीम् आत्मनां  
+आत्मनां  
+आत्मनां परमपुरुषशरीरतया  
+परमपुरुषशरीरतया  
+परमपुरुषशरीरतया तन्नियाम्यत्वस्वरूपनिरूपणेन  
+तन्नियाम्यत्वस्वरूपनिरूपणेन  
+तन्नियाम्यत्वस्वरूपनिरूपणेन भगवति  
+भगवति  
+भगवति पुरुषोत्तमे  
+पुरुषोत्तमे  
+पुरुषोत्तमे सर्वात्मभूते  
+सर्वात्मभूते  
+सर्वात्मभूते गुणकृतं  
+गुणकृतं  
+गुणकृतं च कर्तृत्वम्  
+कर्तृत्वम्  
+आरोप्य  
+आरोप्य कर्मकर्तव्य  
+ता  
+कर्मकर्तव्य  
+ता उच्य  
+च्य  
+च्यतेतेतेते –  
+The Brahmasutra कर्ता शास्त्रार्थवत्त्वात् establishes that Atman (Individual Self) has doership. The  
+next adhikarana starts with the sutra, परात् तु तत् श्रुते: (ब्र.सू.2-3-40). The meaning of that  
+adhikarana is going to be taught here. नियाम्यत्व is told as स्वरूप of all Atmans because it is their स्  
+वरूपनिरूपकधर्म – among the qualities which define the nature of Atman. All the Selves are like  
+sharira to paramapurusha. The definition of शरीर is यस्य चेतनस्य यत् द्रव्यं  
+सर्वात्मना स्वार्थे नियन्तुं धारयितुं  
+च शक्यं तत् शेषतैकस्वरूपं च तत् तस्य शरीरम् ; इतर: शरीरी । This शरीर-शरीरि भाव is called as प्रधानप्रतितन्त्र  
+
+in our siddhanta. That is something which is unique to our siddhanta.
+
+The word मयि in mula sloka is explained as भगवति सर्वात्मभूते पुरुषोत्तमे.  
+
+Page 76 of 110
+
+[[P77]] The word भगवति shows Lord’s उभयलिन्ङ्गत्व – that His nature is an abode to all auspicious  
+qualities and is opposed to any defects which are required for HIS नियन्तृत्व (controlling  
+everything), उपास्यत्व (being the object of meditation), फलप्रदत्व (bestower of all fruits).  
+पुरुषोत्तम: - Indicates that as it is going to be told later उत्तम: पुरुषस्त्वन्य: - meaning that though he is  
+present as the self of all having done अनुप्रवेश in order to control everything, he does not get  
+
+tainted by any of those defects and is different and distinct from enerything else.
+
+सर्वात्मभूते etc. – Shows that he is the controller of even अचित् द्रव्य  
+
+– inert matter which is called as
+
+त्रिगुण. By this, what is told by Yamunacharya as असक्त्या लोकरक्षायै… the last aspect told as सर्वेश्वरे  
+वा न्यस्योक्ता – is not an option which is equal to others. Because by the word मयि HIS  
+
+Overlordship is implied and so He being the inner-controller of all is understood. Also what is
+
+going to be told as ईश्वर: सर्वभूतानाम्… is also implied here.  
+मयि  
+मयि सर्वाणि  
+सर्वाणि  
+सर्वाणि कर्माणि  
+कर्माणि  
+कर्माणि स᳗यस्याध्यात्मचेतसा  
+स᳗यस्याध्यात्मचेतसा  
+स᳗यस्याध्यात्मचेतसा ।  
+निराशीर्निर्ममो  
+निराशीर्निर्ममो भूत्वा  
+भूत्वा  
+भूत्वा युध्यस्व  
+युध्यस्व  
+युध्यस्व विगतज्वरः  
+विगतज्वरः  
+विगतज्वरः ।।।।।।।। 30 ॥  
+0 ॥  
+मयि In Me, who is the inner-self of all सर्वाणि कर्माणि all the karmas or actions अध्यात्मचेतसा स᳗यस्य  
+having offered with the mind placed in the Lord निराशी: Not having desire in the fruits निर्ममो भूत्वा  
+not having the idea of belonging to self विगतज्वर: not having any affliction युध्यस्व engage in this  
+
+war (dharma yuddha).
+
+Gist: Offer all the actions, their fruits and ownership to the ME, the Lord who is the inner-self of all and engage in yuddha and other karmas givinp up the idea of doership, ownership, desire for fruits and do everything as the worship of the Lord.
+
+मयि  
+मयि सर्वेश्वरे  
+सर्वेश्वरे  
+सर्वेश्वरे सर्वभूतान्तरात्मभूते  
+सर्वभूतान्तरात्मभूते  
+सर्वभूतान्तरात्मभूते सर्वाणि  
+सर्वाणि  
+सर्वाणि कर्माणि  
+कर्माणि  
+कर्माणि अध्यात्मचेतसा  
+अध्यात्मचेतसा  
+अध्यात्मचेतसा संन्यस्य  
+संन्यस्य  
+संन्यस्य निराशीः  
+निराशीः  
+निराशीः निर्म  
+निर्म  
+निर्ममश्चमश्चमश्चमश्च  
+विगतज्वरः  
+विगतज्वरः युद्धादिकं  
+युद्धादिकं  
+युद्धादिकं सर्वं  
+सर्वं  
+चोदितं  
+चोदितं कर्म  
+कर्म  
+कर्म कुरुष्व  
+कुरुष्व  
+कुरुष्व । आत्मनि  
+आत्मनि  
+आत्मनि यत्  
+यत्  
+यत् चेतः  
+चेतः  
+चेतः तद्  
+तद्  
+तद् अध्यात्मचेतः  
+अध्यात्मचेतः  
+अध्यात्मचेतः, , , , आत्मस्व  
+आत्मस्व  
+आत्मस्वरूपविषयेण  
+रूपविषयेण  
+रूपविषयेण श्रुतिशतसिद्धेन  
+श्रुतिशतसिद्धेन  
+श्रुतिशतसिद्धेन ज्ञानेन  
+ज्ञानेन  
+ज्ञानेन इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।'अन्तः  
+अन्तः  
+प्रविष्टः  
+प्रविष्टः शास्ता  
+शास्ता  
+शास्ता जनानां  
+जनानां  
+जनानां सर्वात्मा  
+सर्वात्मा  
+सर्वात्मा...  
+...अन्तः  
+अन्तः  
+अन्तः प्रविष्टं  
+प्रविष्टं  
+प्रविष्टं कर्तारमेतम्  
+कर्तारमेतम्  
+कर्तारमेतम्' (  
+
+' (' (
+
+' (तैतैतैतै0  
+
+0
+
+0 आ0 3  
+
+0 3
+
+0 3।11) '  
+
+11) '
+
+11) 'य आत्मनि  
+आत्मनि  
+आत्मनि तिष्ठन्न  
+ात्मनोऽन्तरो  
+तिष्ठन्न  
+ात्मनोऽन्तरो यमात्मा  
+यमात्मा  
+यमात्मा न  
+वेद  
+वेद यस्यात्मा  
+यस्यात्मा  
+यस्यात्मा शरीरं  
+शरीरं  
+शरीरं य आत्मानमन्तरो  
+आत्मानमन्तरो  
+आत्मानमन्तरो यमयति  
+यमयति  
+यमयति स त आत्मान्तर्याम्यमृतः  
+आत्मान्तर्याम्यमृतः  
+आत्मान्तर्याम्यमृतः' (  
+
+' (' (
+
+' (बृबृबृबृ0 5  
+
+0 5
+
+0 5।7  
+
+7
+
+7 मा  
+मा  
+माध्यन्दि  
+ध्यन्दि  
+ध्यन्दिन) ) ) ) इत्येवमाद्याः  
+इत्येवमाद्याः  
+इत्येवमाद्याः श्रुतयः  
+श्रुतयः  
+परमपुरुषप्रवर्त्यं  
+परमपुरुषप्रवर्त्यं तच्छरीरभूतम्  
+तच्छरीरभूतम्  
+तच्छरीरभूतम् एनम्  
+एनम्  
+एनम् आत्मानं  
+आत्मानं  
+आत्मानं परमपुरुषं  
+परमपुरुषं  
+परमपुरुषं च प्रवर्तयितारम्  
+प्रवर्तयितारम्  
+प्रवर्तयितारम् आचक्षते  
+आचक्षते  
+आचक्षते । स्मृतयश्चस्  
+मृतयश्चस्  
+मृतयश्च  
+- 'प्रशासितारं  
+प्रशासितारं  
+प्रशासितारं सर्वेषाम्  
+सर्वेषाम्  
+सर्वेषाम्' ' ' '  
+
+Page 77 of 110
+
+[[P78]] (मनु  
+मनु  
+मनु0 12  
+
+0 12
+
+0 12।122)  
+
+122)
+
+122) इत्याद्याः  
+इत्याद्याः  
+इत्याद्याः । 'सर्वस्य  
+सर्वस्य  
+सर्वस्य चाहं  
+चाहं  
+चाहं हृदि  
+हृदि  
+हृदि सन्निवि  
+सन्निवि  
+सन्निविष्टोष्टोष्टोष्टो मत्त  
+मत्त  
+मत्त: : : : स्मृतिस्  
+मृतिस्  
+मृति: : : : ज्ञानमपोहनं  
+ज्ञानमपोहनं  
+ज्ञानमपोहनं च' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 15  
+
+15
+
+15।15) '  
+
+15) '
+
+15) 'ईश्वरः  
+ईश्वरः  
+ईश्वरः सर्वभू  
+सर्वभू  
+सर्वभूतानां  
+तानां  
+हृद्देशेऽर्जुन  
+हृद्देशेऽर्जुन तिष्ठति  
+तिष्ठति  
+तिष्ठति । भ्रामयन्  
+भ्रामयन्  
+भ्रामयन् सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि यन्त्रारूढानि  
+यन्त्रारूढानि  
+यन्त्रारूढानि मायया  
+मायया  
+मायया ।।।।।।।।' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 18  
+
+18
+
+18।61)  
+
+61)
+
+61) इति  
+इति  
+इति वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते । अतो  
+अतो  
+अतो मच्छरीरतया  
+मच्छरीरतया  
+मत्प्रवर्त्यात्मस्वरूपानुसन्धानेन  
+मत्प्रवर्त्यात्मस्वरूपानुसन्धानेन सर्वाणि  
+सर्वाणि  
+सर्वाणि कर्माणि  
+कर्माणि  
+कर्माणि मया  
+मया  
+मया एव  
+एव  
+एव क्रियमाणानि  
+क्रियमाणानि  
+क्रियमाणानि इति  
+इति  
+इति मयि  
+मयि  
+मयि परमपुरुषे  
+परमपुरुषे  
+परमपुरुषे संन्यस्य  
+संन्यस्य  
+संन्यस्य तानि  
+तानि  
+तानि च केवलं  
+केवलं  
+मदाराधनानि  
+मदाराधनानि इति  
+इति  
+इति कृत्वा  
+कृत्वा  
+कृत्वा तत्फले  
+तत्फले  
+तत्फले निराशीः  
+निराशीः  
+निराशीः तत  
+तत  
+तत एव  
+एव  
+एव तत्रतत्रतत्रतत्र कर्मणि  
+कर्मणि  
+कर्मणि ममतारहितो  
+ममतारहितो  
+ममतारहितो भूत्वा  
+भूत्वा  
+भूत्वा विगतज्वरो  
+विगतज्वरो  
+विगतज्वरो युद्धादिकं  
+युद्धादिकं  
+युद्धादिकं कुरुष्व  
+कुरुष्व  
+कुरुष्व । स्  
+वकीयेनस्  
+वकीयेन आत्मना  
+आत्मना  
+आत्मना कर्त्रा  
+कर्त्रा  
+कर्त्रा स्वकीयैःस्  
+वकीयैःस्  
+वकीयैः च उप  
+उप  
+उपकरणैः  
+करणैः  
+करणैः स्वाराधनैकप्रयोजनायस्  
+वाराधनैकप्रयोजनायस्  
+वाराधनैकप्रयोजनाय परमपुरुषः  
+परमपुरुषः  
+परमपुरुषः सर्वशेषी  
+सर्वशेषी  
+सर्वशेषी सर्वेश्वरः  
+सर्वेश्वरः  
+सर्वेश्वरः स्वयम्स्  
+वयम्स्  
+वयम् एव  
+एव  
+एव स्वकर्माणिस्  
+वकर्माणिस्  
+वकर्माणि  
+कारयति  
+कारयति; ; ; ; इति  
+इति  
+इति अनुसन्धाय  
+अनुसन्धाय  
+अनुसन्धाय कर्मसु  
+कर्मसु  
+कर्मसु ममतारहितः  
+ममतारहितः  
+ममतारहितः प्राचीनेन  
+प्राचीनेन  
+प्राचीनेन अनादिकालप्रवृत्ता  
+अनादिकालप्रवृत्ता  
+अनादिकालप्रवृत्तानन्तपापसञ्चयेन  
+नन्तपापसञ्चयेन  
+नन्तपापसञ्चयेन 'कथम्  
+कथम्  
+कथम् अहं  
+अहं  
+अहं भविष्यामि  
+भविष्यामि  
+भविष्यामि' ' ' '  
+इत्येवंभू  
+इत्येवंभूत अन्त  
+अन्त  
+अन्तर्ज्वरविनिर्मुक्तः  
+र्ज्वरविनिर्मुक्तः  
+र्ज्वरविनिर्मुक्तः 'परमपुरुष  
+परमपुरुष  
+परमपुरुष एव  
+एव  
+एव कर्मभिः  
+कर्मभिः  
+कर्मभिः आराधितो  
+आराधितो  
+आराधितो बन्धात्  
+बन्धात्  
+बन्धात् मोचयिष्यति  
+मोचयिष्यति  
+मोचयिष्यति' ' ' ' इति  
+इति  
+इति सुखेन  
+सुखेन  
+सुखेन कर्मयोगम्  
+कर्मयोगम्  
+कर्मयोगम् एव  
+एव  
+एव कुरुष्व  
+कुरुष्व  
+इत्यर्थः  
+इत्यर्थः । 'तमीश्वराणां  
+तमीश्वराणां  
+तमीश्वराणां परमं  
+परमं  
+परमं महेश्वरं  
+महेश्वरं  
+महेश्वरं तंतंतंतं देवतानां  
+देवतानां  
+देवतानां परमं  
+परमं  
+परमं च दैवतम्  
+दैवतम्  
+दैवतम् ।' (  
+
+' (' (
+
+' (श्वेता  
+श्वेता  
+श्वेता3।7) '  
+
+7) '
+
+7) 'पति  
+पति  
+पति विश्वस्य  
+विश्वस्य  
+विश्वस्य' (  
+
+' (' (
+
+' (म0  
+
+0
+
+0 ना  
+ना  
+ना0 3  
+
+0 3
+
+0 3।1) '  
+
+) ') '
+
+) 'पति  
+पति  
+पतीनाम्  
+पतीनाम्' (  
+
+' (' (
+
+' (श्वेता  
+श्वेता  
+श्वेता0 6  
+
+0 6
+
+0 6।7)  
+
+7)
+
+7) इत्यादिश्रुतिसिद्धं  
+इत्यादिश्रुतिसिद्धं  
+इत्यादिश्रुतिसिद्धं हि  
+हि  
+हि सर्वेश्वरत्वं  
+सर्वेश्वरत्वं  
+सर्वेश्वरत्वं सर्वशेषित्वं  
+सर्वशेषित्वं  
+सर्वशेषित्वं च । ईश्वरत्वं  
+ईश्वरत्वं  
+ईश्वरत्वं नियन्तृत्वम्  
+नियन्तृत्वम्  
+नियन्तृत्वम्, , , , शेषित्वम्  
+शेषित्वम्  
+शेषित्वम् पतित्वम्  
+पतित्वम्  
+पतित्वम् ।  
+मयि सर्वेश्वरे सर्वभूतान्तरात्मभूते सर्वाणि कर्माणि – By सर्वाणि कर्माणि includes स्वकृतानि and गुणकृतानि.  
+युद्धादिकम् – What is in mula sloka as युध्यस्व is उपलक्षण to all the शास्त्रीयकर्मs and so Bhashya is  
+युद्धादिकम् सर्वं चोदितं कर्म.  
+अध्यात्मचेतसा संन्यस्य निराशीः निर्ममो विगतज्वरः युद्धादिकं सर्वं चोदितं कर्म कुरुष्व । आत्मनि यत् चेतः तद्  
+अध्यात्मचेतः, आत्मस्वरूपविषयेण श्रुतिशतसिद्धेन ज्ञानेन इत्यर्थः - Here for the word अध्यात्मचेतसा it is सप्तम्यर्थे  
+समास:. So it is split as आत्मनि यत् चेत: तत् अध्यात्मचेत:, आत्मस्वरूपविषयेण श्रुतिशतसिद्धेन ज्ञानेन इत्यर्थ:. The  
+meaning of word चेत: is explained as ज्ञानगोचरत्व which is तत्वानुसन्धानरूप and is established in  
+hundreds of Shruti vakyas – श्रुतिशतसिद्धेन. That is explained in Bhashya as आत्मस्वरूपविषयेण.  
+'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा...अन्तः प्रविष्टं कर्तारमेतम्' (तै0 आ0 3।11) 'य आत्मनि तिष्ठन्न  
+ात्मनोऽन्तरो  
+यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः' (बृ0 5।7 मा0 दि0) इत्येवमाद्याः  
+श्रुतयः परमपुरुषप्रवर्त्यं तच्छरीरभूतम् एनम् आत्मानं परमपुरुषं च प्रवर्तयितारम् आचक्षते - The pramanas for  
+telling that it is established in hundreds of Shrutis is also given as अन्त: प्रविष्ट: etc. By the aspects  
+of अन्त:प्रविष्टत्व and शासितृत्व it is established that it is different from what is done by गगन and नृप  
+etc. Gagana (space) may have अन्त:प्रविष्टत्व as it is present inside things also but does not have  
+शासितृत्व. King as शासितृत्व – he rules over his kingdom but does not do that through अन्त:प्रवेश.  
+
+Both these are possible only for the Supreme Being.
+
+Shruti says कर्तारम् – meaning जीवव्य  
+ापारेषु प्रयोजककर्तारम् (He is the benefactor) or प्रेरणक्रियाकर्तारम्.  
+That is told in Bhashya as प्रेरयितारम् – promoter or inspirer etc.  
+
+Page 78 of 110
+
+[[P79]] स्मृतयश्च  
+'प्रशासितारं सर्वेषाम्' (मनु0 12।122) इत्याद्याः - The meanings of the Shruti vakys shown as  
+example are further justified using words of Manu and others found in the स्मृतिs.  
+'सर्वस्य चाहं हृदि सन्निविष्टः' (गीता 15।15) 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति । भ्रामयन् सर्वभूतानि यन्त्रारूढानि  
+मायया ।।' (गीता 18।61) इति वक्ष्यते – Even in this Shastra, the aspect of repetition (अभ्यास) which is a  
+mark of the subject matter (तात्पर्यलिङ्ग) of a shastra is using the aspects of सर्वान्तरात्मत्व, नियन्तृत्व  
+through अन्त:प्रवेश etc. Here सर्वस्य चाहम् and ईश्वर: सर्वभूतानाम् etc show that Parthasarathy, Krishna  
+who is addressed as मयि, अहम् etc and ईश्वर: also are all pertaining to One only.  
+अतो मच्छरीरतया मत्प्रवर्त्यात्मस्वरूपानुसन्धानेन सर्वाणि कर्माणि मया एव क्रियमाणानि इति मयि परमपुरुषे संन्यस्य  
+तानि च केवलं मदाराधनानि इति कृत्वा तत्फले निराशीः तत एव तत्र कर्मणि ममतारहितो भूत्वा विगतज्वरो युद्धादिकं  
+कुरुष्व – The words सन्यस्य, निराशी:, निर्मम: indicate in order कर्तृत्वत्याग (giving up the idea of  
+doership), फलत्याग (giving up the desire in the fruits thereof), स्वकीयतासङ्गत्याग (giving up the idea  
+
+of attachment due to ownership) and that the earlier ones are the causes of later ones. This is
+
+as per पाठक्रम – as in Mula sloka.  
+अत: here means because all these are established in the Shrutis and Smrutis.  
+मयैव क्रियमाणानि इति – Being done by ME directly and indirectly (सद्वारक-अद्वारक) similar to a King  
+
+who gets things done through his servants. A servant is directly controlled by a King and all acts of a Servant are also under the control of the King.
+
+तानि च केवलं मदाराधनानि इति कृत्वा तत्फले निराशीः – If one gets a doubt that is it similar to a ऋत्विक्  
+
+who makes the Yajamana perform the Yagna and though the Rutvik gets it done, the fruits
+
+come to Yajamana only. That is negated here and the meaning of निराशी: is explained.  
+तत एव तत्र कर्मणि ममतारहितो भूत्वा – The ownership of a karma is through the fruits obtained only.  
+Once the desire in fruits are given up, ownership also is given up. The अधिकार of the nature of I  
+
+own this karma is because – that this karma is mine because this is the means to obtain the fruits desired by me.
+
+Here a series of doubts may arise as explained by Swamy Deshika - When the doership is
+
+attributed to Supreme Lord, how can Lord address Arjuna, the Jiva as the doer by telling युध्यस्व?  
+
+Page 79 of 110 [[P80]] And, if one is without desire for fruits, how will he start engaging in karma even if it is of the nature of worship of Lord? And, if he is not the owner of the Karma, how can he do any karma thinking that it belongs to him? And, if he is going to have an idea of giving up, then even the act
+
+of giving up cannot be thought of by him. Then what is told as विगतज्वर: is not valid. स्  
+वकीयेन आत्मना कर्त्रा - All these are answered here – this means स्वशेषभूतेन जीवेन कर्त्रा – By the doer  
+Jiva who is subservient to the Lord. स्  
+वकीयैश्च  
+ोपकरणैः – The उपकरणs or all the instruments used in karmas are also HIS. Just as this  
+Jiva is subservient to the Lord, in the same way the हविस् and others which were initially thought  
+of as subservient to oneself are also subservient to the Lord is the meaning. स्  
+वाराधनैकप्रयोजनाय – The प्रयोजन or benefit for one who is subservient is to serve the Lord – The  
+definition of Shesha-Sheshi is given in वेदार्थसङ्ग्रह as - परगत-अतिशय-आधानेच्छया उपादेयत्वमेव यस्य स्  
+वरूपं स: शेष: पर: शेषी. Shesha has to create अतिशय to sheshi. He has to please the Lord he has  
+
+to do all acts with interest.
+
+परमपुरुषः सर्वेश्वरः सर्वशेषी – The word सर्वशेषी in Bhashya indicates the meanings of स्वकीयेन – that  
+everything belongs to HIM and HE is the Lord of everything. स्  
+वयम् एव – The आराध्य only is getting done HIS आराधन is known from this. The word एव shows  
+that there is no other controller. स्  
+वकर्माणि कारयति – Though HE is सर्वेश्वर and according to HIS will he has the powers to do  
+
+everything that he desires by Himself, he makes the Jivas as the doers in order to establish the
+
+aspects of शास्त्रवश्यत्व, तत्फलभोक्तृत्व etc.  
+इति अनुसन्धाय कर्मसु ममतारहितः प्राचीनेन अनादिकालप्रवृत्तानन्तपापसञ्चयेन 'कथम् अहं भविष्यामि' इत्येवं  
+भूतान्तर्ज्वरविनिर्मुक्तः 'परमपुरुष एव कर्मभिः आराधितो बन्धात् मोचयिष्यति' इति सुखेन कर्मयोगम् एवकुरुष्व इत्यर्थः –  
+The significance of विगतज्वर: which is told in this prakarana is explained here. -  
+'तमीश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम् ।' (श्वेता3।7) 'पति विश्वस्य' (म0 ना0 3।1) 'पति पतीनाम्'  
+(श्वेता0 6।7) इत्यादिश्रुतिसिद्धं हि सर्वेश्वरत्वं सर्वशेषित्वं च । ईश्वरत्वं नियन्तृत्वम्, शेषित्वम् पतित्वम् – The नियन्तृत्व  
+
+Page 80 of 110
+
+[[P81]] told is nothing but ईश्वरत्व and शेषित्व is पतित्व. This is also the difference between ईश्वरत्व and  
+शेषित्व.
 </details>
 </details>
 
@@ -264,6 +971,16 @@ Divinity of divinities' (Sve. U., 6.7), 'The Lord of the Universe' (Tai. Na., 11
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/30_mayi_sarvANi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥3.30॥ **मयि** वासुदेवे परमेश्वरे सर्वज्ञे सर्वात्मनि **सर्वाणि कर्माणि संन्य् अस्य** निक्षिप्य **  
+अध्यात्म-चेतसा** विवेक-बुद्ध्या अहं कर्ता ईश्वराय भृत्य्-अवत् करोमि इत्य् अनया बुद्ध्या।  
+किञ्च **निराशीः** त्यक्ताशीः **निर्ममः** मम-भावश् च निर्गतः यस्य तव स त्वं निर्ममो **भूत्वा  
+युध्यस्व विगत-ज्वरः** विगत-संतापः विगत-शोकः सन्नित्यर्थः॥  
+यद् एतन्मम मतं कर्म कर्तव्यम् इति सप्रमाणमुक्तं तत् तथा
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥3.30॥ **मयि** वासुदेवे परमेश्वरे सर्वज्ञे सर्वात्मनि **सर्वाणि कर्माणि संन्यस्य** निक्षिप्य **अध्यात्मचेतसा** विवेकबुद्ध्या अहं कर्ता ईश्वराय भृत्यवत् करोमि इत्यनया बुद्ध्या। किञ्च **निराशीः** त्यक्ताशीः **निर्ममः** ममभावश्च निर्गतः यस्य तव स त्वं निर्ममो **भूत्वा युध्यस्व विगतज्वरः** विगतसंतापः विगतशोकः सन्नित्यर्थः॥ यदेतन्मम मतं कर्म कर्तव्यम् इति सप्रमाणमुक्तं तत् तथा
@@ -295,69 +1012,111 @@ nirmamah.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.30॥ यद्यपि कर्मण्यज्ञोऽधिक्रियते तथापि मोक्ष्यमाणेन तेन कर्म
-त्यक्तव्यं मोक्षस्य कर्मासाध्यत्वान्नतु तेन कर्म कर्तुं शक्यं कर्मणः
-सापेक्षितविरोधित्वादिति शङ्कते **कथमिति।** श्लोकेनोत्तरमाह **उच्यत
-इति।** यथोक्ते परस्मिन्नात्मनि सर्वकर्मणां समर्पणे कारणमाह
-**अध्यात्मेति।** विवेकबुद्धिमेव व्याकरोति अहमिति। दर्शितरीत्या कर्मसु
-प्रवृत्तस्य कर्तव्यान्तरमाह **किञ्चेति।** त्यक्ताशीः फलप्रार्थनाहीनः
-सन्नित्यर्थः। निर्ममो भूत्वा पुत्रभ्रात्रादिष्विति शेषः। ननु युद्धे
-नियोगो नोपपद्यते पुत्रभ्रात्रादिहिंसात्मनस्तस्य
-संतापहेतोर्नियोगविषयत्वायोगादिति तत्राह **विगतेति।**
+॥3.30॥ यद्यपि कर्मण्य् अज्ञो ऽधिक्रियते तथापि मोक्ष्यमाणेन तेन कर्म
+त्यक्तव्यं मोक्षस्य कर्मासाध्यत्वान्नतु  
+तेन कर्म कर्तुं शक्यं कर्मणः
+सापेक्षित-विरोधित्वाद् इति शङ्कते **कथम् इति।** श्लोकेनोत्तरम् आह **उच्यत
+इति।** यथोक्ते परस्मिन्नात्मनि सर्व-कर्मणां समर्पणे कारणम् आह
+**अध्यात्मेति।** विवेक-बुद्धिम् एव व्याकरोति अहम् इति।  
+दर्शित-रीत्या कर्मसु
+प्रवृत्तस्य कर्तव्यान्तरम् आह **किञ्चेति।** त्यक्ताशीः फल-प्रार्थनाहीनः
+सन्नित्यर्थः।  
+निर्ममो भूत्वा पुत्रभ्रात्रादिष्विति शेषः।  
+ननु युद्धे
+नियोगो नोपपद्यते पुत्र-भ्रात्रादि-हिंसात्मनस् तस्य
+संताप-हेतोर् नियोग-विषयत्वायोगाद् इति तत्राह **विगतेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.30॥**मयीति।** त्वं तु अज्ञो मुमुक्षुश्च मयि सर्वान्तर्यामिणि
-सर्वाणि कर्माणि संन्यस्य समर्प्य अध्यात्मचेतसा आत्मानमधिकृत्य प्रवृत्तं
-शास्त्रमध्यात्मं तत्र प्रवणेन चेतसा। शाकपार्थिवादिवन्मध्यमपदलोपी समासः।
-आत्मानात्मविवेकवतेत्यर्थः। ईश्वरप्रेरितोऽहं करोमीत्यनया बुद्ध्या निराशीः
-फलमनिच्छन् निर्ममो लब्धे ममत्वाभिमानशून्यश्च भूत्वा युध्यस्व विगतज्वरो
+॥3.30॥**मयीति।** त्वं तु अज्ञो मुमुक्षुश् च मयि सर्वान्तर्यामिणि
+सर्वाणि कर्माणि संन्य् अस्य समर्प्य  
+अध्यात्म-चेतसा आत्मानम् अधिकृत्य प्रवृत्तं
+शास्त्र-मध्यात्मं तत्र प्रवणेन चेतसा।  
+शाकपार्थिवादिवन् मध्यम् अपदलोपी समासः।
+आत्मानात्म-विवेकवतेत्यर्थः।  
+ईश्वर-प्रेरितो ऽहं करोमीत्यनया बुद्ध्या निराशीः
+फलमनिच्छन् निर्ममो लब्धे ममत्वाभिमान-शून्यश् च भूत्वा युध्यस्व विगत-ज्वरो
 विशोकः सन्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.30॥ ननु नाहं तत्त्ववित् किंत्वज्ञो मुमुक्षुर्मया कथं कर्म
-कर्तव्यमिति चेत्तत्राह **मयीति।** मयि परमेश्वरे सर्वाणि वैदिकानि
-लौकिकानि च कर्माणि अध्यात्मचेतसा विवेकबुद्य्धाऽहंकर्तेश्वराय
-भृत्यवत्करोमीत्यनया बुद्य्धा संन्यस्य समर्प्य निराशीः फलाभिसंधिरहितः
-ममत्वशून्यस्त्वं भूत्वा विगतज्वरो विगतशोकः सन् युध्यस्व। यत्त्वत्र
-भगवदर्पणं निष्कामत्वं च सर्वकर्मसाधारणं मुमुक्षोः निर्ममत्वं
-त्यक्तशोकत्वं च युद्धमात्रे प्रकृत इति द्रष्टव्यमन्यत्र
-ममताशोकयोप्रसक्तत्वादिति तच्चिन्त्यम्। सर्वस्मिन्कर्मणि ममेदमिति
-ममत्वस्य निष्फले कष्टसाध्ये वा कर्मणि ज्वरस्य च प्रसक्तत्वात्।
-शोकादेर्निवृत्त्यर्थमेव सिद्य्धसिद्य्धोः समो भूत्वेति भगवतोक्तत्वाच्चेति
+॥3.30॥ ननु नाहं तत्त्व-वित् किंत्वज्ञो मुमुक्षुर् मया कथं कर्म
+कर्तव्यम् इति चेत्तत्राह **मयीति।** मयि परमेश्वरे सर्वाणि वैदिकानि
+लौकिकानि च कर्माणि अध्यात्म-चेतसा विवेक-बुद्य्धाऽहं-कर्तेश्वराय
+भृत्य्-अवत् करोमीत्यनया बुद्य्धा संन्य् अस्य समर्प्य निराशीः फलाभिसंधि-रहितः
+ममत्व-शून्यस्त्वं भूत्वा विगत-ज्वरो विगत-शोकः सन् युध्यस्व।  
+यत्त्वत्र
+भगवद्-अर्पणं निष्कामत्वं च सर्व-कर्म-साधारणं मुमुक्षोः निर्ममत्वं
+त्यक्त-शोकत्वं च युद्ध-मात्रे प्रकृत इति द्रष्टव्यम् अन्यत्र
+ममताशोकयो प्रसक्तत्वाद् इति तच्-चिन्त्यम्।  
+सर्वस्मिन् कर्मणि ममेदम् इति
+ममत्वस्य निष्फले कष्ट-साध्ये वा कर्मणि ज्वरस्य च प्रसक्तत्वात्।
+शोकादेर् निवृत्त्य्-अर्थम् एव सिद्य्धसिद्य्धोः समो भूत्वेति भगवतोक्तत्वाच् चेति
 दिक्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.30॥ एवं कर्मानुष्ठानसाम्येऽप्यज्ञविज्ञयोः
-कर्तृत्वाभिनिवेशतदभावाभ्यां विशेष उक्तः। इदानीमज्ञस्यापि
-मुमुक्षोरमुमुक्ष्वपेक्षया भगवदर्पणं फलाभिसंध्यभावं च विशेषं
+॥3.30॥ एवं कर्मानुष्ठान-साम्येऽप्यज्ञ-विज्ञयोः
+कर्तृत्वाभिनिवेश तद् अभावाभ्यां विशेष उक्तः।  
+इदानीम् अज्ञस्यापि
+मुमुक्षोरमुमुक्ष्वपेक्षया भगवद्-अर्पणं फलाभिसंध्य-भावं च विशेषं
 वदन्नज्ञतयार्जुनस्य कर्माधिकारं द्रढयति मयि भगवति वासुदेवे परमेश्वरे
 सर्वज्ञे सर्वनियन्तरि सर्वात्मनि सर्वाणि कर्माणि लौकिकानि वैदिकानि च
-सर्वप्रकाराणि अध्यात्मचेतसा अहं कर्तान्तर्याम्यधीनस्तस्मा एवेश्वराय
-राज्ञ इव भृत्यः कर्माणि करोमीत्यनया बुद्ध्या संन्यस्य समर्प्य
-निराशीर्निष्कामः निर्ममो देहपुत्रभ्रात्रादिषु स्वीयेषु ममताशून्यः
-विगतज्वरः संतापहेतुत्वाच्छोक एव ज्वरशब्देनोक्तः
-ऐहिकपारत्रिकदुर्यशोनरकपातादिनिमित्तशोकरहितश्च भूत्वा त्वं
-मुमुक्षुर्युध्यस्व विहितानि कर्माणि कुर्वित्यभिप्रायः। अत्र भगवदर्पणं
-निष्कामत्वं च सर्वकर्मसाधारणं मुमुक्षोः। निर्ममत्वं त्यक्तशोकत्वं च
-युद्धमात्रे प्रकृते इति द्रष्टव्यम्। अन्यत्र ममताशोकयोरप्रसक्तत्वात्।
+सर्व-प्रकाराणि अध्यात्म-चेतसा अहं कर्तान्तर्याम्य्-अधीनस्तस्मा एवेश्वराय
+राज्ञ इव भृत्यः कर्माणि करोमीत्यनया बुद्ध्या संन्य् अस्य समर्प्य
+निराशीर् निष्कामः निर्ममो देह-पुत्रभ्रात्रादिषु स्वीयेषु ममताशून्यः
+विगत-ज्वरः संताप-हेतुत्वाच्छोक एव ज्वर-शब्देनोक्तः
+ऐहिक-पारत्रिक-दुर्यशोनरक-पातादि-निमित्त–शोक-रहितश् च भूत्वा त्वं
+मुमुक्षुर् युध्यस्व विहितानि कर्माणि कुर्वित्य् अभिप्रायः।  
+अत्र भगवद्-अर्पणं
+निष्कामत्वं च सर्व-कर्म-साधारणं मुमुक्षोः।  
+निर्ममत्वं त्यक्त-शोकत्वं च
+युद्ध-मात्रे प्रकृते इति द्रष्टव्यम्।  
+अन्यत्र ममताशोकयोर् अप्रसक्तत्वात्।
 </details>
-
 
 <details><summary>रामरायः - ३०</summary>
 
-मयीति। अध्यात्मचेतसा मयि सर्वाणि कर्माणि संन्यस्य निराशीर्निर्ममश्च भूत्वा विगतज्वरः सन् युध्यस्व। मयीति कस्त्वम्? अत आह— देव इति। दीव्यति भूतपालनादिना क्रीडतीति, स्वयं प्रकाशत इति वा देवः, तस्मिन्। नन्वीदृश ईश्वर एवेत्यत आह— परमेश्वर इति। अहमेवेश्वरः, न मत्तोऽन्योऽस्तीत्यर्थः। ननु ‘स \[यः\] सर्वज्ञः सर्वविद्’ इतीश्वरः सर्वज्ञः, न त्वम्? अत आह— सर्वज्ञ इति। ननु प्रत्यक्षे कर्मसंन्यासः कर्तुं शक्यः, ईश्वरस्तु परोक्षः कथं तस्मिन् स कर्तव्यः? इत्यत आह— सर्वात्मनीति। सर्वेषामात्मनि प्रत्यग्रूपे। न हि स्वात्मा स्वस्य परोक्ष इति भावः। अत एव मम वासुदेवाभिधा, न तु वसुदेवपुत्रत्वप्रयुक्तेत्याह— वासुदेव इति। वसन्ति जगन्त्यस्मिन्निति, वसति जगत्ययमिति वा वासुः, दीव्यतीति देवः, वासुश्चासौ देवो वासुदेव इति निरुक्तेरिति भावः। ईश्वरे कर्मनिक्षेपो नाम ईश्वरार्थं कर्मकरणमेवेत्याह— अहं सर्वेश्वरायेति। भृत्यवदिति दृष्टान्तः। यथा भृत्यो राजार्थं युद्धादिकर्म करोति, तद्वदिति। 
+मयीति।  
+अध्यात्मचेतसा मयि सर्वाणि कर्माणि संन्य् अस्य निराशीर्निर्ममश्च भूत्वा विगत-ज्वरः सन् युध्यस्व।  
+मयीति कस्त्वम्? अत आह— देव इति।  
+दीव्यति भूत-पालनादिना क्रीडतीति, स्वयं प्रकाशत इति वा देवः, तस्मिन्।  
+नन्व्-ईदृश ईश्वर एवेत्यत आह— परमेश्वर इति।  
+अहम् एवेश्वरः, न मत्तोऽन्योऽस्तीत्यर्थः।  
+ननु ‘स \[यः\] सर्वज्ञः सर्वविद्’ इतीश्वरः सर्वज्ञः, न त्वम्? अत आह— सर्वज्ञ इति।  
+ननु प्रत्यक्षे कर्मसंन्यासः कर्तुं शक्यः,  
+ईश्वरस् तु परोक्षः कथं तस्मिन् स कर्तव्यः? इत्यत आह— सर्वात्मनीति।  
+सर्वेषामात्मनि प्रत्यग्रूपे।  
+न हि स्वात्मा स्वस्य परोक्ष इति भावः।  
+अत एव मम वासुदेवाभिधा, न तु वसुदेवपुत्रत्वप्रयुक्तेत्याह— वासुदेव इति।  
+वसन्ति जगन्त्यस्मिन्निति, वसति जगत्य् अयम् इति वा वासुः, दीव्यतीति देवः, वासुश्चासौ देवो वासुदेव इति निरुक्तेर् इति भावः।  
+ईश्वरे कर्म-निक्षेपो नाम ईश्वरार्थं कर्मकरणमेवेत्याह— अहं सर्वेश्वरायेति।  
+भृत्य्-अवद् इति दृष्टान्तः।  
+यथा भृत्यो राजार्थं युद्धादि-कर्म करोति, तद्वद् इति। 
 
-नन्वीश्वरार्थं कर्म करोमीति बुद्धिः कथं विवेकबुद्धिर्भवितुमर्हति? न कथमपि किं त्वविवेकबुद्धिरेव, निष्कलनिष्क्रियशान्त- परिपूर्णानन्दरूपत्वादीश्वरस्य इति चेत् ? मैवम् ; अज्ञपरो ह्ययं श्लोकः, कर्मप्रतिपादकत्वात्। अज्ञस्य च ‘सच्चिदानन्दरूप ईश्वरः’ इति न ज्ञानमस्ति, किन्तु परोक्षः सर्वजगन्नियामकः प्रभुतुल्यः ईश्वरः कश्चित् क्वाप्यस्तीति। वेदरूपया तदाज्ञया मयावश्यं कर्म कर्तव्यम् , न तु फलमभिसन्धेयम् , अन्यथा मां पातयेदीश्वरः इति ज्ञानमस्ति। यः पुनः स्वर्गाद्यर्थं कर्म करोमीति मन्यते, तद् दृष्ट्या विवेक्येवायमज्ञोऽपीति कृत्वा एतदज्ञबुद्धेर्विवेकबुद्धित्वमुक्तमिति। 
+नन्व् ईश्वरार्थं कर्म करोमीति बुद्धिः कथं विवेकबुद्धिर्भवितुम् अर्हति?  
+न कथम् अपि किं त्वविवेक-बुद्धिर् एव, निष्कलनिष्क्रियशान्त-  
+परिपूर्णानन्द-रूपत्वादीश्वरस्य इति चेत् ? मैवम् ; अज्ञ-परो ह्ययं श्लोकः, कर्म-प्रतिपादकत्वात्।  
+अज्ञस्य च ‘सच्चिद् आनन्द-रूप ईश्वरः’  
+इति न ज्ञानम् अस्ति, किन्तु परोक्षः सर्वजगन्-नियामकः प्रभुतुल्यः ईश्वरः कश्चित् क्वाप्य् अस्तीति।  
+वेद-रूपया तदाज्ञया मयावश्यं कर्म कर्तव्यम् , न तु फलम् अभिसन्धेयम् , अन्यथा मां पातयेद् ईश्वरः इति ज्ञानम् अस्ति।  
+यः पुनः स्वर्गाद्य्-अर्थं कर्म करोमीति मन्यते,  
+तद् दृष्ट्या विवेक्येवायमज्ञो ऽपीति कृत्वा  
+एतद् अज्ञ-बुद्धेर् विवेक-बुद्धित्वम् उक्तम् इति। 
 
 [[१८४]]
 
-ननु अध्यात्मचेतसेत्यस्य विवेकबुद्ध्येत्यर्थलाभः कथमिति चेत्? उच्यते— आत्मा परमात्मा, तस्मिन्नध्यात्मम्। आत्म- विषयमित्यर्थः। चेतो ज्ञानम्। अध्यात्मचेतः परमात्मविषयबुद्धिः, ‘परमात्मार्थमहं कर्म करोमी’त्याकारिका बुद्धिरित्यर्थः। अस्याः बुद्धेः विवेकबुद्धित्वं सिद्धमेव, ‘यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः’ इतीश्वरार्थकर्मणोऽबन्धकत्ववचनात्॥३०॥
+ननु अध्यात्म-चेतसेत्यस्य विवेक-बुद्ध्य  
+इत्यर्थलाभः कथम् इति चेत्? उच्यते— आत्मा परमात्मा, तस्मिन्नध्यात्मम्।  
+आत्म- विषयमित्य् अर्थः।  
+चेतो ज्ञानम्।  
+अध्यात्म-चेतः परमात्म-विषय-बुद्धिः, ‘परमात्मार्थम् अहं कर्म  
+करोमी’त्याकारिका बुद्धिर् इत्यर्थः।  
+अस्याः बुद्धेः विवेक-बुद्धित्वं सिद्धम् एव, ‘यज्ञार्थात्कर्मणो ऽन्यत्र  
+लोको ऽयं कर्म-बन्धनः’ इतीश्वरार्थकर्मणो ऽबन्धकत्व-वचनात्॥३०॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -367,14 +1126,28 @@ Renouncing all actions in Me, with thy thought resting on the Self, being free f
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-मयीति । लोकसंग्रहकर्तात्मतत्त्वज्ञस्त्वमध्यात्मचेतसा ‘इदं सर्वं यदयमात्मा’ इति श्रुत्युक्तरीत्यात्मानमधिकृत्य प्रवृत्तमध्यात्मं चेतो ज्ञानमध्यात्मं च तच्चेतश्च तेनाध्यात्मचेतसा ‘ब्रह्मार्पणं ब्रह्महविः’ इति वक्ष्यमाणलक्षणया प्रत्यग्दृष्ट्या सर्वं ब्रह्मैवेति दर्शनेन कर्माणि नित्यनैमित्तिकादीनि सर्वाणि मयि सर्वात्मनि ब्रह्मणि संन्यस्य सर्वं ब्रह्मैवेति प्रविलाप्य जयेन प्राप्ते राज्ये युद्धक्रियाफले निराशीर्निइरपेक्षः सन् वध्यमानेषु भ्रात्रादिषु निर्ममो ममतारहितो भूत्वा एते मदीया मया हन्यन्त इति यो ज्वरः संतापः स विगतो यस्य स विगतज्वरो निःशोको भूत्वा युध्यस्व । लोकसंग्रहार्थं कर्म कुर्वित्यर्थः । अत्रायमभिप्रायः । सर्वमिदमहं च ब्रह्मैवेति परावरैकत्वविषयकाऽप्रतिबद्धाऽपरोक्षज्ञानवानाधिकारिको ब्रह्मविदुक्तरीत्या लोकहितार्थं कर्म कुर्याज्जीवत् एव मुक्तत्वादस्य परतारणमेव प्रयोजनम् । परोक्षज्ञानी चेदात्मा देहादिभिन्नस्तद्दृष्टृत्वाद्टदृष्टृवदिति स्वस्य देहादिभिन्नत्वज्ञानेन यौक्तिके नाहं कर्ता कारयितेत्यकर्तृत्वबुद्ध्या ‘मायामात्रमिदं द्वैतम्’ इत्यादिश्रुतिबलेन इदं सर्वं मिथ्या मायाकार्यत्वा दैन्द्रजालिकवदित्यादियुक्तिबलेन च कर्ता कार्यं करणं च सर्वं मिथ्यैवेति कर्त्रादेः सर्वस्य मिथ्यात्मत्वमेव पश्यन् सर्वत्र निराशीर्निर्ममो भूत्वा लोकहितार्थं कर्म कुर्यात्तेन चित्तपरिपाको ज्ञानं मोक्षश्च सिध्यति । लोकोपकारश्चास्य तरणं तारणं चोभयमप्युपपद्यते । अनात्मज्ञश्चेत्परिग्रहे ममतारहितः कर्मफलानपेक्षश्च भूत्वा श्रौतानि स्मार्तानि च सर्वाणि कर्माणीश्वरार्पणबुद्ध्या स्वार्थमेव कुर्यात्तेन चित्तशुद्धिस्तया ज्ञानं मोक्षश्चास्य सिध्यतीति ।  
-‘न कर्मणामनारम्भात्’ इत्यारभ्य ‘मयि सर्वाणि कर्माणि’ इत्यन्तेन ग्रन्थेन मुमुक्षोरवश्यं मोक्षार्थमीश्वरार्पणबुद्ध्या कर्म कर्तव्यमिदं मम मतमिति निश्चित्य श्रीभगवान् स्वमतानुसारिणो ये ते मुक्ता भविष्यन्ति, ये तु विपरीतकारिणस्ते विनश्यन्तीति नियमयति—
+मयीति । लोकसंग्रहकर्तात्मतत्त्वज्ञस्त्वमध्यात्मचेतसा ऽइदं सर्वं यदयमात्माऽ इति श्रुत्युक्तरीत्यात्मानमधिकृत्य प्रवृत्तमध्यात्मं चेतो ज्ञानमध्यात्मं च तच्चेतश्च तेनाध्यात्मचेतसा ऽब्रह्मार्पणं ब्रह्महविःऽ इति वक्ष्यमाणलक्षणया प्रत्यग्दृष्ट्या सर्वं ब्रह्मैवेति दर्शनेन कर्माणि नित्यनैमित्तिकादीनि सर्वाणि मयि सर्वात्मनि ब्रह्मणि संन्यस्य सर्वं ब्रह्मैवेति प्रविलाप्य जयेन प्राप्ते राज्ये युद्धक्रियाफले निराशीर्निइरपेक्षः सन् वध्यमानेषु भ्रात्रादिषु निर्ममो ममतारहितो भूत्वा एते मदीया मया हन्यन्त इति यो ज्वरः संतापः स विगतो यस्य स विगतज्वरो निःशोको भूत्वा युध्यस्व । लोकसंग्रहार्थं कर्म कुर्वित्यर्थः । अत्रायमभिप्रायः । सर्वमिदमहं च ब्रह्मैवेति परावरैकत्वविषयकाऽप्रतिबद्धाऽपरोक्षज्ञानवानाधिकारिको ब्रह्मविदुक्तरीत्या लोकहितार्थं कर्म कुर्याज्जीवत् एव मुक्तत्वादस्य परतारणमेव प्रयोजनम् । परोक्षज्ञानी चेदात्मा देहादिभिन्नस्तद्दृष्टृत्वाद्टदृष्टृवदिति स्वस्य देहादिभिन्नत्वज्ञानेन यौक्तिके नाहं कर्ता कारयितेत्यकर्तृत्वबुद्ध्या ऽमायामात्रमिदं द्वैतम्ऽ इत्यादिश्रुतिबलेन इदं सर्वं मिथ्या मायाकार्यत्वा दैन्द्रजालिकवदित्यादियुक्तिबलेन च कर्ता कार्यं करणं च सर्वं मिथ्यैवेति कर्त्रादेः सर्वस्य मिथ्यात्मत्वमेव पश्यन् सर्वत्र निराशीर्निर्ममो भूत्वा लोकहितार्थं कर्म कुर्यात्तेन चित्तपरिपाको ज्ञानं मोक्षश्च सिध्यति । लोकोपकारश्चास्य तरणं तारणं चोभयमप्युपपद्यते । अनात्मज्ञश्चेत्परिग्रहे ममतारहितः कर्मफलानपेक्षश्च भूत्वा श्रौतानि स्मार्तानि च सर्वाणि कर्माणीश्वरार्पणबुद्ध्या स्वार्थमेव कुर्यात्तेन चित्तशुद्धिस्तया ज्ञानं मोक्षश्चास्य सिध्यतीति ।  
+ऽन कर्मणामनारम्भात्ऽ इत्यारभ्य ऽमयि सर्वाणि कर्माणिऽ इत्यन्तेन ग्रन्थेन मुमुक्षोरवश्यं मोक्षार्थमीश्वरार्पणबुद्ध्या कर्म कर्तव्यमिदं मम मतमिति निश्चित्य श्रीभगवान् स्वमतानुसारिणो ये ते मुक्ता भविष्यन्ति, ये तु विपरीतकारिणस्ते विनश्यन्तीति नियमयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-मयीति । प्रत्यगभिन्नब्रह्मरूपे वासुदेवे मयि ब्रह्मात्मानमधिकृत्येदं कर्म तत्फलजातं भवतीत्यध्यात्मं तस्मिन्नध्यात्म तदाराधनरूपनिष्कामकर्मणि नाहं कर्मकर्ता न तत्फलभोक्ता सर्वं वासुदेव एवेति तद्भावापन्नं चेतः, तेनाध्यात्मचेतसा विहिताविहितानि सर्वाणि कर्माणि संन्यस्य ततो युध्यस्व । आशीर्युक्तस्य कथं त्वयि सर्वकर्मसंन्यासो भवेदिति तत्राह—निराशीरिरिति । शत्रूणां पराजयपूर्वकमस्माकमेव जयो भवतु इत्याद्याशीः कामना यस्मान्निर्गता स त्वं निराशीः विषयजातसंकल्पशून्यत्वात् संन्यास उपपद्यत इत्यर्थः । स्वशरीरतत्संबन्धिनां सत्त्वात्तेष्वहंकारममकाराविष्टस्य चित्तशुद्धिहेतुयुद्धकर्मप्रवृत्तिः कथमिति तत्राह—निर्मम इति । स्वशरीरतत्संबन्धिदारपुत्रबन्धुधनक्षेत्रादिषु निर्गतो ऽहंकारो ममकारश्च यस्मात् स त्वं निर्ममो भूत्वा पुनः स्वदेहतत्संबन्धिषु गतागतेष्वपि विगतः परित्यक्तः ज्वरः शोकः संतापो यस्मात् स त्वं विगतज्वरः सन् युध्यस्व । यतः त्वं क्षत्रियः, युद्धस्य क्षत्रियधर्मत्वात् , अतो युद्धाख्यं कर्म कुर्वित्यर्थः ।  
-एवं स्वमतानुवर्तिनां क्रममुक्तिमादिशति—
+मयीति ।  
+प्रत्यग्-अभिन्न–ब्रह्म-रूपे वासुदेवे मयि ब्रह्मात्मानमधिकृत्येदं कर्म  
+तत्-फल-जातं भवतीत्यध्यात्मं तस्मिन्नध्यात्म  
+तद् आराधन-रूप-निष्काम-कर्मणि नाहं कर्मकर्ता न तत् फलभोक्ता सर्वं वासुदेव एवेति तद् भावापन्नं चेतः,  
+तेनाध्यात्म-चेतसा विहिताविहितानि सर्वाणि कर्माणि संन्य् अस्य ततो युध्यस्व ।  
+आशीर् युक्तस्य कथं त्वयि सर्व-कर्म-संन्यासो भवेद् इति तत्राह—निराशीरिरिति ।  
+शत्रूणां पराजय-पूर्वकम् अस्माकम् एव जयो भवतु इत्याद्याशीः कामना यस्मान् निर्गता स त्वं निराशीः विषय-जात-संकल्प-शून्यत्वात् संन्यास उपपद्यत इत्य् अर्थः ।  
+स्व-शरीर तत्-संबन्धिनां सत्त्वात्तेष्वहंकार–ममकाराविष्टस्य चित्त-शुद्धि-हेतु-युद्ध-कर्म-प्रवृत्तिः  
+कथम् इति तत्राह—निर्मम इति ।  
+स्व-शरीर–तत्संबन्धिदार-पुत्र-बन्धुधनक्षेत्रादिषु निर्गतो  
+ऽहंकारो मम-कारश् च यस्मात् स त्वं निर्ममो भूत्वा  
+पुनः स्वदेहतत्संबन्धिषु गता-गतेष्व् अपि विगतः परित्यक्तः  
+ज्वरः शोकः संतापो यस्मात् स त्वं विगत-ज्वरः सन् युध्यस्व ।  
+यतः त्वं क्षत्रियः, युद्धस्य क्षत्रिय-धर्मत्वात् , अतो युद्धाख्यं कर्म कुर्वित्यर्थः ।  
+एवं स्व-मतानुवर्तिनां क्रममुक्तिमादिशति—
+</details>
 </details>
 </details>
 
@@ -672,3 +1445,29 @@ Dedicating all actions to me with a mind knowing the relation of the supreme and
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P235]] SLOKAM 30  
+मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा।  
+निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः॥  
+mayi sarvANi karmANi sannyasya adhyAtmacetasA ।  
+nirASI: nirmamo bhUtvA yudhyasva vigatajvara: ॥  
+Meaning:  
+
+By offering all actions to Me with the mind engrossed in the self, fight on without anxiety, without expectation and ego-centric impulses. Comments: KrshNa here starts to reply to the plea of Arjuna in the second sloka 'yena Sreyo niScitya brUhi', asking KrshNa to tell him what was good for him. In sloka 28, KrshNa said that the wise are not affected by knowing, guNA: guNeshu vartanta, that the guNas inside are interacting with guNas outside. What is meant by 'guNA guNeshu vartanta?' When one gets anger he thinks "I am angry" and does not say that his anger is the interplay of rajas and tamas in him towards those outside. When one learns to stand apart and views his actions as an outsider he will be aware of the guNas, the constituents of his body and mind, moving among those of the sense objects outside, producing the various emotions, with which he identifies himself.
+
+How to cultivate the attitude 'guNA guNeshu vartanta?' KrshNa shows the way to do this.
+
+"Dedicate all your actions to Me," He says "with your mind fixed on Me, the self of all, thus freed from desire and ego, act on in the world." [[P236]] The word yudhyasava though meaning 'fight on', implies all actions. By mayi sarvANi karmANi sannyasya, KrshNa means that one should give up the sense of agency and desire for fruit but should do everything as an offering to God. When a servant does the work of his master he does it well to the best of his ability but is not anxious about the result and does not think that he is the doer but only executes the order of his master. What he gets out of it is the will of the master.
+
+adhyAtmacetasA - with mind engrossed in the self, meaning, in the self of all, the inner self of the individual self, that is the Lord.
+
+nirASI: – without expectation of the result, that is, giving up the desire for the result.
+
+nirmama:- without egoistic impulses. When one sheds the sense of agency there is no more ego.
+
+vigatajvara: - without anxiety for the result.
+
+This can be illustrated by an example cited by SrI RamakrshNa. A servant maid takes care of her ward in the best manner possible with involvement but she is not anxious and simply does it as her duty and once she goes back to her house she no more worries about it. Also while she was doing her work her mind is always with her child she had left behind. Like this one's mind should always be engaged in the thought of the Lord.
+</details>

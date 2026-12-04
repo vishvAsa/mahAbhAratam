@@ -16,9 +16,11 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/23_ye-pyanyadevatA_b.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 येऽप्यन्यदेवता भक्ता यजन्ते श्रद्धयाऽन्विताः।  
 तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम्॥9.23॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,607 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/23_ye-pyanyadevatA_b.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.23॥**ये अप्य् अन्यदेवताभक्ताः** ये त्व् इन्द्रादिदेवताभक्ताः केवलत्रयीनिष्ठाः **श्रद्धया अन्विताः** इन्द्रादीन् **यजन्ते; तेऽपि** पूर्वोक्तेन न्यायेन सर्वस्य मच्छरीरतया मदात्मत्वेन इन्द्रादिशब्दानां च मद्वाचित्वाद् वस्तुतो **माम् एव यजन्ते** अपि तु **अविधिपूर्वकं** यजन्ते। इन्द्रादीनां देवतानां कर्मस्व् आराध्यतया अन्वयं यथा वेदान्तवाक्यानिचतुर्होतारो यत्र सम्पदं गच्छन्ति देवैः (तै॰ आ॰ 4) इत्यादीनि विदधति; न तत्पूर्वकं यजन्ते। वेदान्तवाक्यजातं हि परमपुरुषशरीरतया अवस्थितानाम् इन्द्रादीनाम् आराध्यत्वं विदधद् आत्मभूतस्य परमपुरुषस्य एव साक्षाद् आराध्यत्वं विदधाति। चतुर्होतारो ऽग्निहोत्रदर्शपौर्णमासादीनि कर्माणि कुर्वाणा यत्र परमात्मन्य् आत्मतया अवस्थिते सत्य् एव तच्छरीरभूतैर् इन्द्रादिदेवैः सम्पदं गच्छन्ति; इन्द्रादिदेवानाम् आराधनान्य् एतानि कर्माणि मद्विषयाणि इति मां सम्पदं गच्छन्ति इत्यर्थः। अतस् त्रैविद्या इन्द्रादिशरीरस्य परमपुरुषस्य आराधनान्य् एतानि कर्माणि; आराध्यश् च स एव; इति न जानन्ति; ते च परिमितफलभागिनश् च्यवनस्वभावाश् च भवन्ति; तद् आह --
+॥9.23॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥9.23॥ सर्वासाम् अपि देवतानां भगवच्-छरीरत्वात्
+
+> त्रैविद्या माम् \[9।20\]
+
+इत्य् उक्त-प्रकारेण वस्तुतः स्व-समाराधनम् इति जानन् भवान् किं न केवल-कर्मिणाम् अपि मोक्ष-रूप-योग-क्षेमं प्रयच्छतीत्य् अत्रोत्तरम् उच्यते -- **ये त्व्** इत्यादि-श्लोक-द्वयेन।  
+तु-शब्दः शङ्का-निवृत्त्य्-अर्थः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**ये अप्य् अन्य-देवता-भक्ताः** ये त्व् इन्द्रादि-देवता-भक्ताः केवल-त्रयी-निष्ठाः **श्रद्धयान्विता** इन्द्रादीन् **यजन्ते;**
 
-॥9.23॥ सर्वासामपि देवतानां भगवच्छरीरत्वात्त्रैविद्या माम् \[20\] इत्युक्तप्रकारेण वस्तुतः स्वसमाराधनमिति जानन् भवान् किं न केवलकर्मिणामपि मोक्षरूपयोगक्षेमं प्रयच्छतीत्यत्रोत्तरमुच्यतेये तु इत्यादिश्लोकद्वयेन। तुशब्दः शङ्कानिवृत्त्यर्थः। अन्यदेवताभक्ताः इत्येतत्समभिव्याहारफलितम्इन्द्रादीनिति। पूर्वोक्तेन न्यायेनेति -- मयि सर्वमिदं प्रोतं \[7।7\] इत्यादावस्मिन्नप्यध्यायेमया ततमिदं सर्वम् \[9।4\] इत्यादौ चेति भावः। मामेव यजन्ति इत्यन्तं शङ्कितानुवादरूपं शेषं तु विधेयरूपमित्यभिप्रायेणाहअपित्विति। विधिः स्वज्ञानद्वारा यस्य पूर्वं कारणं; तद्विधिपूर्वं तदन्यदविधिपूर्वकम्। कथमविधिपूर्वकत्वं विहितानामित्यत्राहइन्द्रादीनामिति। तत्पूर्वकमिति -- तथाविधविध्यनुसन्धानपूर्वकमित्यर्थः। यथा विदधतीत्युक्तं विवृणोतिवेदान्तेति। इन्द्रादीनामाराध्यत्वमात्रं कर्मभोगे प्रतिपादितं तेषामेव यथावस्थितं स्वरूपं वेदान्तेष्विति न विरोधः। साक्षादिति निरुपाधिकमित्यर्थः; प्रधानतयेति वा। हविरुद्देश्यपरमपुरुषविशेषणतयेन्द्रादीनामुद्देश्यानुप्रवेशः यथा प्रतर्दनविद्यादिषूपास्यानुप्रवेश इति भावः। चतुर्होतारः इति उपात्तवाक्यस्य कथं प्रस्तुतार्थता तत्राहचतुर्होतार इति। उपलक्षणतामभिप्रेत्योक्तम्अग्निहोत्रदर्शपूर्णमासादीनीति। अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा \[यजुः3।10।2\] इत्यादिप्रसिद्धः यत्रशब्दार्थ उच्यतेपरमात्मनीत्यादिना। यस्यादित्यः शरीरम् \[बृ.उ.3।7।9\] इत्यादिवाक्यानुसन्धानेनतच्छरीरभूतैरित्यादिकमुक्तम्। कर्मणां देवैः साध्या सम्पत् तदाराधनत्वरूपोऽतिशय एव स चान्ततः फलसाधनत्वप्रकारे पर्यवसित इत्यभिप्रायेणाहइन्द्रादिदेवतानामित्यादि।
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+**अन्य-देवता-भक्ता** इत्य् एतत्-समभिव्याहार-फलितम् **इन्द्रादीन्** इति।
+</details>
 </details>
 
+**ते ऽपि** पूर्वोक्तेन न्यायेन सर्वस्य मच्-छरीरतया मद्-आत्मत्वेन, इन्द्रादि-शब्दानां च मद्-वाचित्वाद् वस्तुतो **माम् एव यजन्ते** अपि त्व् **अविधि-पूर्वकं** यजन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-9.23 Those, however, who are devoted to Indra and other divinities, who rely on the three Vedas alone, and who, possessed of faith, worship Indra and other divinities - they too worship Me actually in the light of the truth that all existing things constitute My body and have Me for their selves. In the light of this principle, terms like Indra denote Me only. The worshippers of Indra and other deities therefore worship Me only, in ways not sanctioned by the Sastras. They do not worship Indra and other divinities with a proper understanding of the place of these deities in the light of the Vedanta texts. An example is 'Wherein (i.e., in the Supreme Self) the sacrifices known as the Caturhotri attain their fulfilment through the divinities' (Tai. Ar., 4) etc. These texts say in what way these forms of worship apply to these divinties. For all Vedanta texts lay down that the Supreme Person alone is to be worshipped directly when they enjoin the worship of Indra and other divinities, as they form the body of the Supreme Person. The meaning is that in the Caturhotri sacrifice like Agnihotra, the full moon and the new moon sacrifices etc., it is the Supreme Self only that is worshipped, as He abides as the self in Indra etc., who are the ostensible objects worshipped in these sacrifices by which these worshippers obtain their fulfilment through them. Therefore, the votaries of the three Vedas do not understand that these rituals form the worship of the Supreme Person and that He alone is to be worshipped. As they do not do so, they become experiencers of limited results, and they are again liable to fall into Samsara. Sri Krsna gives expressions to this:
+9.23 Those, however, who are devoted to Indra and other divinities, who rely on the three Vedas alone, and who, possessed of faith, worship Indra and other divinities - they too worship Me actually in the light of the truth that all existing things constitute My body and have Me for their selves. In the light of this principle, terms like Indra denote Me only. The worshippers of Indra and other deities therefore worship Me only, in ways not sanctioned by the Sastras.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**पूर्वोक्तेन न्यायेने**ति --
+
+> मयि सर्वम् इदं प्रोतं \[7।7\]
+
+इत्यादाव् अस्मिन्न् अप्य् अध्याये
+
+> मया ततम् इदं सर्वम् \[9।4\]
+
+इत्यादौ चेति भावः।  
+"**माम् एव यजन्ति**" इत्य् अन्तं शङ्कितानुवाद-रूपं; शेषं तु विधेय-रूपम् इत्य् अभिप्रायेणाह -- **अपि त्व्** इति।  
+विधिः स्व-ज्ञान-द्वारा यस्य पूर्वं कारणं, तद् विधि-पूर्वं; तद्-अन्यद् अविधि-पूर्वकम्।
+</details>
+</details>
+
+इन्द्रादीनां देवतानां कर्मस्व् आराध्यतयान्वयं यथा वेदान्त-वाक्यानि
+
+> चतुर्होतारो यत्र सम्पदं गच्छन्ति देवैः (तै॰ आ॰ 4)
+
+इत्यादीनि विदधति, न तत्-पूर्वकं यजन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They do not worship Indra and other divinities with a proper understanding of the place of these deities in the light of the Vedanta texts. An example is 'Wherein (i.e., in the Supreme Self) the sacrifices known as the Caturhotri attain their fulfilment through the divinities' (Tai. Ar., 4) etc. These texts say in what way these forms of worship apply to these divinties.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+कथम् अविधि-पूर्वकत्वं विहितानाम् इत्य् अत्राह -- **इन्द्रादीनाम्** इति।  
+**तत्-पूर्वकम्** इति -- तथा-विध-विध्य्-अनुसन्धान-पूर्वकम् इत्य् अर्थः।
+</details>
+</details>
+
+वेदान्त-वाक्य-जातं हि परम-पुरुष-शरीरतयावस्थितानाम् इन्द्रादीनाम् आराध्यत्वं विदधद् आत्म-भूतस्य परम-पुरुषस्यैव साक्षाद् आराध्यत्वं विदधाति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+For all Vedanta texts lay down that the Supreme Person alone is to be worshipped directly when they enjoin the worship of Indra and other divinities, as they form the body of the Supreme Person.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+यथा विदधतीत्य् उक्तं विवृणोति -- **वेदान्ते**ति।  
+इन्द्रादीनाम् आराध्यत्व-मात्रं कर्म-भोगे प्रतिपादितं; तेषाम् एव यथावस्थितं स्वरूपं वेदान्तेष्व् इति न विरोधः।  
+**साक्षाद्** इति निरुपाधिकम् इत्य् अर्थः; प्रधानतयेति वा।  
+हविर्-उद्देश्य-परम-पुरुष-विशेषणतयेन्द्रादीनाम् उद्देश्यानुप्रवेशः, यथा प्रतर्दन-विद्यादिषूपास्यानुप्रवेश इति भावः।
+</details>
+</details>
+
+चतुर्होतारो ऽग्निहोत्र-दर्श-पौर्णमासादीनि कर्माणि कुर्वाणा यत्र परमात्मन्य् आत्मतयावस्थिते सत्य् एव तच्-छरीर-भूतैर् इन्द्रादि-देवैः सम्पदं गच्छन्ति;  
+इन्द्रादि-देवानाम् आराधनान्य् एतानि कर्माणि मद्-विषयाणीति मां सम्पदं गच्छन्तीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The meaning is that in the Caturhotri sacrifice like Agnihotra, the full moon and the new moon sacrifices etc., it is the Supreme Self only that is worshipped, as He abides as the self in Indra etc., who are the ostensible objects worshipped in these sacrifices by which these worshippers obtain their fulfilment through them.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"**चतुर्होतारः**" इति उपात्त-वाक्यस्य कथं प्रस्तुतार्थता? तत्राह -- **चतुर्होतार** इति।  
+उपलक्षणताम् अभिप्रेत्योक्तम् -- **अग्निहोत्र-दर्श-पूर्णमासादीनी**ति।
+
+> अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा \[यजुः 3।10।2\]
+
+इत्यादि-प्रसिद्धो यत्र-शब्दार्थ उच्यते -- **परमात्मनी**त्यादिना।
+
+> यस्यादित्यः शरीरम् \[बृ.उ.3।7।9\]
+
+इत्यादि-वाक्यानुसन्धानेन **तच्-छरीर-भूतैर्** इत्यादिकम् उक्तम्।  
+कर्मणां देवैः साध्या सम्पत् तद्-आराधनत्व-रूपो ऽतिशय एव, स चान्ततः फल-साधनत्व-प्रकारे पर्यवसित इत्य् अभिप्रायेणाह -- **इन्द्रादि-देवतानाम्** इत्यादि।
+</details>
+</details>
+
+अतस् त्रैविद्या इन्द्रादि-शरीरस्य परम-पुरुषस्याराधनान्य् एतानि कर्माणि, आराध्यश् च स एवेति न जानन्ति; ते च परिमित-फल-भागिनश् च्यवन-स्वभावाश् च भवन्ति; तद् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, the votaries of the three Vedas do not understand that these rituals form the worship of the Supreme Person and that He alone is to be worshipped. As they do not do so, they become experiencers of limited results, and they are again liable to fall into Samsara. Sri Krsna gives expressions to this:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Even those who worship other divinities, in love and faith, worship Myself, Kaunteya!, but (they do so) in an informal manner.'footnote{With reference to this verse, Annie Besant said in her address before the Theosophical Society in December 1895:—"The Christian writer said he envied Hinduism that phrase in its Scriptures, and he wished he was able to quote it from his own Bible instead of finding it in the language of another faith."}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P53]] Sloka 9.23
+
+येऽ  
+येऽत्व  
+त्व  
+त्वन्यदेवता  
+न्यदेवता  
+न्यदेवता भक्ता  
+भक्ता  
+भक्ता यजन्ते  
+यजन्ते  
+यजन्ते श्रद्धयान्विताः  
+श्रद्धयान्विताः  
+श्रद्धयान्विताः ।  
+तेऽपि  
+तेऽपि मामेव  
+मामेव  
+मामेव कौन्तेय  
+कौन्तेय  
+कौन्तेय यजन्त्यविधिपूर्वकम्  
+यजन्त्यविधिपूर्वकम्  
+यजन्त्यविधिपूर्वकम् ।।।।।।।। 23 ॥  
+23 ॥  
+ये अन्यदेवताभक्ता: Those who are devoted to other deities श्रद्धयान्विता: यजन्ते worship them with  
+shraddhe or faith तेऽपि they also कौन्तेय Hey Arjuna, अविधिपूर्वकं without having the knowledge  
+taught in the Vedas मामेव यजन्ति worship ME only.  
+
+They worship the deities without knowing what is prescribed in the Vedas that Bhagavn is
+
+अन्तर्यामि etc and karmas should be done with that knowledge. But even if they do not have that  
+
+knowledge, in reality they are worshipping ME only.
+
+येयेयेये तुतुतुतु इन्द्रादिदेवताभक्ताः  
+इन्द्रादिदेवताभक्ताः  
+इन्द्रादिदेवताभक्ताः केवलत्रयीनिष्ठाः  
+केवलत्रयीनिष्ठाः  
+केवलत्रयीनिष्ठाः श्रद्धया  
+श्रद्धया  
+श्रद्धया अन्विताः  
+अन्विताः  
+अन्विताः इन्द्रादीन्  
+इन्द्रादीन्  
+इन्द्रादीन् यजन्ते  
+यजन्ते  
+यजन्ते; ; ; ; तेऽपि  
+तेऽपि  
+तेऽपि पूर्वोक्तेन  
+पूर्वोक्तेन  
+पूर्वोक्तेन न्या  
+न्या  
+न्यायेन  
+येन  
+येन सर्वस्य  
+सर्वस्य  
+सर्वस्य मच्छरीरतया  
+मच्छरीरतया  
+मदात्मकत्वेन  
+मदात्मकत्वेन इन्द्रादि  
+इन्द्रादि  
+इन्द्रादि शब्दानां  
+शब्दानां  
+शब्दानां च मद्वाचित्वात्  
+मद्वाचित्वात्  
+मद्वाचित्वात् वस्तुतो  
+वस्तुतो  
+वस्तुतो माम्  
+माम्  
+माम् एव  
+एव  
+एव यजन्ते  
+यजन्ते  
+यजन्ते; ; ; ; अपि  
+अपि  
+अपि तुतुतुतु अविधिपूर्वकं  
+अविधिपूर्वकं  
+अविधिपूर्वकं यजन्ते  
+यजन्ते  
+यजन्ते । इन्द्रादीनां  
+इन्द्रादीनां  
+देवातानां  
+देवातानां कर्मसु  
+कर्मसु  
+कर्मसु आराध्यतया  
+आराध्यतया  
+आराध्यतया अन्वयं  
+अन्वयं  
+अन्वयं यथा  
+यथा  
+यथा वेदान्तवाक्यानि  
+वेदान्तवाक्यानि  
+वेदान्तवाक्यानि 'चतुर्होतारो  
+चतुर्होतारो  
+चतुर्होतारो यत्रयत्रयत्रयत्र संपदं  
+संपदं  
+संपदं गच्छन्ति  
+गच्छन्ति  
+गच्छन्ति देवैः  
+देवैः  
+देवैः' (  
+
+' (' (
+
+' (तैतैतैतै.आ. 3  
+
+. 3 . 3-11 11 11-21)
+
+21)
+
+इत्यादीनि  
+इत्यादीनि विदधति  
+विदधति  
+विदधति; ; ; ; न तत्पूर्वकं  
+तत्पूर्वकं  
+तत्पूर्वकं यजन्ते  
+यजन्ते  
+यजन्ते । वेदान्तवाक्यजातं  
+वेदान्तवाक्यजातं  
+वेदान्तवाक्यजातं हि  
+हि  
+हि परमपुरुषशरीरतया  
+परमपुरुषशरीरतया  
+परमपुरुषशरीरतया अवस्थितानाम्  
+अवस्थितानाम्  
+अवस्थितानाम् इन्द्रादीनाम्  
+इन्द्रादीनाम्  
+इन्द्रादीनाम् आराध्यत्वं  
+आराध्यत्वं  
+विदधत्  
+विदधत् आत्मभूतस्य  
+आत्मभूतस्य  
+आत्मभूतस्य परमपुरुषस्य  
+परमपुरुषस्य  
+परमपुरुषस्य एव  
+एव  
+एव साक्षात्  
+साक्षात्  
+साक्षात् आराध्यत्वं  
+आराध्यत्वं  
+आराध्यत्वं विदधाति  
+विदधाति  
+विदधाति । चतुर्होतारः  
+चतुर्होतारः  
+चतुर्होतारः – अग्निहोत्र  
+अग्निहोत्र  
+अग्निहोत्र-दर्शपूर्णमासादीनि  
+दर्शपूर्णमासादीनि  
+दर्शपूर्णमासादीनि कर्माणि  
+कर्माणि  
+कर्माणि, , , ,  
+यत्रयत्रयत्रयत्र - परमात्मनि  
+परमात्मनि  
+परमात्मनि आत्मतया  
+आत्मतया  
+आत्मतया अवस्थिते  
+अवस्थिते  
+अवस्थिते सति  
+ति  
+ति एव  
+एव  
+एव तच्छरीरभीतैः  
+तच्छरीरभीतैः  
+तच्छरीरभीतैः इन्द्रादिदेवैः  
+इन्द्रादिदेवैः  
+इन्द्रादिदेवैः, , , , संपदं  
+संपदं  
+संपदं गच्छन्ति  
+गच्छन्ति  
+गच्छन्ति, , , , इन्द्रादिदेवतानाम्  
+इन्द्रादिदेवतानाम्  
+आराधनानि  
+आराधनानि एतानि  
+एतानि  
+एतानि कर्माणि  
+कर्माणि  
+कर्माणि इति  
+इति  
+इति इमां  
+इमां  
+इमां संपदं  
+संपदं  
+संपदं गच्छन्ति  
+गच्छन्ति  
+गच्छन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Page 53 of 88
+
+[[P54]] येयेयेये तुतुतुतु इन्द्रादिदेवताभक्ताः  
+इन्द्रादिदेवताभक्ताः  
+इन्द्रादिदेवताभक्ताः केवलत्रयीनिष्ठाः  
+केवलत्रयीनिष्ठाः  
+केवलत्रयीनिष्ठाः श्रद्धया  
+श्रद्धया  
+श्रद्धया अन्विताः  
+अन्विताः  
+अन्विताः इन्द्रादीन्  
+इन्द्रादीन्  
+इन्द्रादीन् यजन्ते  
+यजन्ते  
+यजन्ते; ; ; ; - But those who are devotees of  
+
+But those who are devotees of Indra and othe Indra and other gods and are dedicated to mere karmas found in the Vedas but being endowed r gods and are dedicated to mere karmas found in the Vedas but being endowed with faith worship Indra and other Gods through sacrifices,
+
+तेऽपि  
+तेऽपि पूर्वोक्तेन  
+पूर्वोक्तेन  
+पूर्वोक्तेन न्यायेन  
+न्यायेन  
+न्यायेन सर्वस्य  
+सर्वस्य  
+सर्वस्य मच्छरीरतया  
+मच्छरीरतया  
+मच्छरीरतया मदात्मकत्वेन  
+मदात्मकत्वेन  
+मदात्मकत्वेन इन्द्रादि  
+इन्द्रादि  
+इन्द्रादि शब्दानां  
+शब्दानां  
+शब्दानां च मद्वाचित्वात्  
+मद्वाचित्वात्  
+मद्वाचित्वात् वस्तुतो  
+वस्तुतो  
+वस्तुतो माम्  
+माम्  
+माम् एव  
+एव  
+एव यजन्ते  
+यजन्ते  
+यजन्ते; ; ; ; -  
+
+they also as per what was told earlier worship ME only in reality. Because everything is having ME as its self being MY body and because all words such as Indra and others are having their connotation in ME,.
+
+अपि  
+अपि तुतुतुतु अविधिपूर्वकं  
+अविधिपूर्वकं  
+अविधिपूर्वकं यजन्ते  
+यजन्ते  
+यजन्ते – But they worship M  
+
+But they worship M But they worship ME not according to what is ordained in the Vedas. E not according to what is ordained in the Vedas.
+
+Here
+
+Here विधिपूर्वक  
+विधिपूर्वक  
+विधिपूर्वक means with the knowledge taught in Vedas that everything is my body and I am  
+
+means with the knowledge taught in Vedas that everything is my body and I am the antaryami and all words in reality have their connotation in ME only and so on. And
+
+अविधिपूर्वकम्  
+अविधिपूर्वकम् means witho  
+
+means witho means without such knowledge.
+
+ut such knowledge.
+
+इन्द्रादीनां  
+इन्द्रादीनां देवातानां  
+देवातानां  
+देवातानां कर्मसु  
+कर्मसु  
+कर्मसु आराध्यतया  
+आराध्यतया  
+आराध्यतया अन्वयं  
+अन्वयं  
+अन्वयं यथा  
+यथा  
+यथा वेदान्तवाक्यानि  
+वेदान्तवाक्यानि  
+वेदान्तवाक्यानि 'चतुर्होतारो  
+चतुर्होतारो  
+चतुर्होतारो यत्रयत्रयत्रयत्र संपदं  
+संपदं  
+संपदं गच्छन्ति  
+गच्छन्ति  
+गच्छन्ति देवैः  
+देवैः  
+देवैः' (  
+
+' (' (
+
+' (तैतैतैतै.आ. 3  
+
+. 3 . 3-11 11 11- 21)
+
+21) इत्यादीनि  
+इत्यादीनि  
+इत्यादीनि विदधति  
+विदधति  
+विदधति; ; ; ; न तत्पूर्वकं  
+तत्पूर्वकं  
+तत्पूर्वकं यजन्ते  
+यजन्ते  
+यजन्ते – Vedanta vakyas such as '  
+
+Vedanta vakyas such as '
+
+Vedanta vakyas such as 'चतुर्होतारो  
+चतुर्होतारो  
+चतुर्होतारो यत्रयत्रयत्रयत्र संपदं  
+संपदं  
+संपदं गच्छन्ति  
+गच्छन्ति  
+गच्छन्ति देवैः  
+देवैः  
+देवैः' ' ' '  
+
+ordain how ordain how deities such as Indra and others get to be objects of worship in karmas. They deities such as Indra and others get to be objects of worship in karmas. They perform the karmas involving Indra and other deities not as per what is ordained in such Vedanta Vakyas.
+
+वेदान्तवाक्यजातं  
+वेदान्तवाक्यजातं हि  
+हि  
+हि परमपुरुषशरीरतया  
+परमपुरुषशरीरतया  
+परमपुरुषशरीरतया अवस्थितानाम्  
+अवस्थितानाम्  
+अवस्थितानाम् इन्द्रादीनाम्  
+इन्द्रादीनाम्  
+इन्द्रादीनाम् आराध्यत्वं  
+आराध्यत्वं  
+आराध्यत्वं विदधत्  
+विदधत्  
+विदधत् आत्मभूतस्य  
+आत्मभूतस्य  
+आत्मभूतस्य परमपुरुषस्य  
+परमपुरुषस्य  
+परमपुरुषस्य एव  
+एव  
+साक्षात्  
+साक्षात् आराध्यत्वं  
+आराध्यत्वं  
+आराध्यत्वं विदधाति  
+विदधाति  
+विदधाति – The entire group of Vedanta Vakyas while establishing the aspect of  
+
+The entire group of Vedanta Vakyas while establishing the aspect of Indra and other Gods, who are existing as the sharira (body) of Paramapurusha, being objects of worship in Karmas actually e of worship in Karmas actually establish that Paramapurusha who is the inner stablish that Paramapurusha who is the inner stablish that Paramapurusha who is the inner-self of all is the self of all is the one worshipped directly. When one performs those karmas with such knowledge that Bhagavan is the Atman and all karmas are for worshipping HIM only, it becomes
+
+is the Atman and all karmas are for worshipping HIM only, it becomes विधिपूर्वक  
+विधिपूर्वक  
+विधिपूर्वक and when  
+
+and when karmas are no karmas are not done with such knowledge they becomes t done with such knowledge they becomes
+
+t done with such knowledge they becomes अविधिपूर्वक  
+अविधिपूर्वक  
+अविधिपूर्वक – अज्ञानपूर्वक  
+अज्ञानपूर्वक  
+अज्ञानपूर्वक without  
+
+without
+
+भगवदात्मकज्ञान  
+भगवदात्मकज्ञान.  
+चतुर्होतारः  
+चतुर्होतारः – अग्निहोत्र  
+अग्निहोत्र  
+अग्निहोत्र-दर्शपूर्णमासादीनि  
+दर्शपूर्णमासादीनि  
+दर्शपूर्णमासादीनि कर्माणि  
+कर्माणि  
+कर्माणि, , , , यत्रयत्रयत्रयत्र - परमात्मनि  
+परमात्मनि  
+परमात्मनि आत्मतया  
+आत्मतया  
+आत्मतया अवस्थिते  
+अवस्थिते  
+अवस्थिते सति  
+सति  
+सति एव  
+एव  
+एव तच्छरीरभीतैः  
+तच्छरीरभीतैः  
+इन्द्रादिदेवैः  
+इन्द्रादिदेवैः, , , , संपदं  
+संपदं  
+संपदं गच्छन्ति  
+गच्छन्ति  
+गच्छन्ति, , , , इन्द्रादिदेवतानाम्  
+इन्द्रादिदेवतानाम्  
+इन्द्रादिदेवतानाम् आराधनानि  
+आराधनानि  
+आराधनानि एतानि  
+एतानि  
+एतानि कर्माणि  
+कर्माणि  
+कर्माणि इति  
+इति  
+इति इमां  
+इमां  
+इमां संपदं  
+संपदं  
+संपदं गच्छन्ति  
+गच्छन्ति  
+गच्छन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – The  
+
+The meaning of the Aranyaka Veda Vakya is explained here
+
+meaning of the Aranyaka Veda Vakya is explained here – चतुर्होतार  
+चतुर्होतार  
+चतुर्होतार: means karmas such as  
+
+: means karmas such as Page 54 of 88
+
+[[P55]] अग्निहोत्र  
+अग्निहोत्र, , , , दर्श  
+दर्श  
+दर्श, , , , पूर्णमास  
+पूर्णमास  
+पूर्णमास and others.  
+
+and others.
+
+and others. यत्रयत्रयत्रयत्र means only because Paramatman is present as their inner  
+
+means only because Paramatman is present as their inner Self,
+
+Self, तच्छरीरभी  
+तच्छरीरभी  
+तच्छरीरभीतैः  
+तैः  
+तैः इन्द्रादिदेवैः  
+इन्द्रादिदेवैः  
+इन्द्रादिदेवैः - by the respective deities such as Indra and others who are the body  
+
+by the respective deities such as Indra and others who are the body of Paramatman
+
+of Paramatman संपदं  
+संपदं  
+संपदं गच्छन्ति  
+गच्छन्ति  
+गच्छन्ति – get to become known that these are all the karmas having Indra  
+
+get to become known that these are all the karmas having Indra and other deities as objects of worship. Indra and other detities are wo and other deities as objects of worship. Indra and other detities are worshipped and performers rshipped and performers of such yagas receive the benefits and these are all possible only because Paramatman is present as the inner present as the inner-self of all these deities who are HIS body self of all these deities who are HIS body self of all these deities who are HIS body – supported and controlled by supported and controlled by HIM and HE is the Lord and everything becomes Bha HIM and HE is the Lord and everything becomes Bhagavan’s worship only. gavan’s worship only.
+
+A doubt may arise here – Because paramatman is the inner-self of all deities, worshipping any deity is actually worshipping Paramatman only and this Bhagavan knows very well. So even if the worshipper is not aware of this, because Bhagavan knows this, why not HE bestow the
+
+Yogakshema of the form of Moksha to all? This is clarified by the word तु. ये तु अन्यदेवताभक्ता:.  
+ये तु इन्द्रादिदेवताभक्ताः – Here अन्यदेवताभक्ता: is about Indra and other gods.  
+केवलत्रयीनिष्ठाः श्रद्धया अन्विताः इन्द्रादीन् यजन्ते; तेऽपि पूर्वोक्तेन न्यायेन – What is told in Bhashya as पूर्वोक्त  
+न्यायेन is according to मयि सर्वमिदं प्रोतम् (7-7), मया ततमिदं सर्वम् (9-4) etc.  
+सर्वस्य मच्छरीरतया मदात्मकत्वेन इन्द्रादि शब्दानां च मद्वाचित्वात् वस्तुतो माम् एव यजन्ते; अपि तु अविधिपूर्वकं यजन्ते  
+
+– Performing sacrifices to worship Bhagavan with the knowledge that HE is only the inner-self of
+
+all Gods and so all these sacrifices are in reality for worshipping Bhagavan only is विधिपूर्वक.  
+
+While performing sacrifices with the knowledge that only those respective deities such as Indra
+
+and others are worshipped is अविधिपूर्वक. The Karmakanda vakyas mention the names of Indra  
+
+and others as objects of worship. But their real nature is that because Bhagavan is present is the inner-self they become objects of worship and the main person worshipped is Bhagavan only and this is the teaching of Vedantas. So there is no contradiction between the karmakanda
+
+and Vedantas. Shrutis such as अन्त: प्रविष्ट: शास्ता जनानां सर्वात्मा (य.आ. 3-10-2), यस्य आदित्य: शरीरम्  
+(बृ. 9-4) and others which declare that everything is body to Paramatman. Since Bhagavan has  
+
+done antah-pravesha, every word in reality connotes Bhagavan only. Even directly they are the
+
+names of Bhagavan. In the Brahmasutra साक्षादप्यविरोधं जैमिनि: this is established. The word  
+
+Page 55 of 88
+
+[[P56]] Indra means Paramatman through the root इदि परमैश्वर्ये – one who has paramaishvarya. Agni is  
+अग्रं नयति इति अग्नि: and so on.  
+इन्द्रादीनां देवातानां कर्मसु आराध्यतया अन्वयं यथा वेदान्तवाक्यानि 'चतुर्होतारो यत्र संपदं गच्छन्ति देवैः' (तै.आ. 3-11-  
+21) इत्यादीनि विदधति; न तत्पूर्वकं यजन्ते । वेदान्तवाक्यजातं हि परमपुरुषशरीरतया अवस्थितानाम् इन्द्रादीनाम्  
+आराध्यत्वं विदधत् आत्मभूतस्य परमपुरुषस्य एव साक्षात् आराध्यत्वं विदधाति । चतुर्होतारः – अग्निहोत्र-  
+दर्शपूर्णमासादीनि कर्माणि, यत्र - परमात्मनि आत्मतया अवस्थिते सति एव तच्छरीरभीतैः इन्द्रादिदेवैः, संपदं गच्छन्ति,  
+इन्द्रादिदेवतानाम् आराधनानि एतानि कर्माणि इति इमां संपदं गच्छन्ति इत्यर्थः – The संपत् or glory or benefit that  
+
+is obtained through Karmas having Devatas as objects of worship is the excellence of the form of worshipping Bhagavan only.
 </details>
 </details>
 
@@ -52,6 +637,14 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/23_ye-pyanyadevatA_b.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥9.23॥ --,**ये ऽपि अन्य-देवताभक्ताः** अन्यासु देवतासु भक्ताः  
+अन्य-देवताभक्ताः सन्तः **यजन्ते** पूजयन्ति **श्रद्धया** आस्तिक्य-बुद्ध्या **अन्विताः** अनुगताः; **  
+ते ऽपि माम् एव कौन्तेय यजन्ति अविधि-पूर्वकम्** अविधिः अज्ञानं तत्पूर्वकं यजन्ते इत्यर्थः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥9.23॥ --,**येऽपि अन्यदेवताभक्ताः** अन्यासु देवतासु भक्ताः अन्यदेवताभक्ताः सन्तः **यजन्ते** पूजयन्ति **श्रद्धया** आस्तिक्यबुद्ध्या **अन्विताः** अनुगताः; **तेऽपि मामेव कौन्तेय यजन्ति अविधिपूर्वकम्** अविधिः अज्ञानं तत्पूर्वकं यजन्ते इत्यर्थः॥
@@ -91,38 +684,50 @@ the estion of their ignorance arise;\] This is being answered: Because-
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.23॥ अविधिपूर्वकं विधिरभेदबुद्धिस्तद्राहित्यादविधिपूर्वकत्वं
-तदीयभजनस्य।
+॥9.23॥ अविधि-पूर्वकं विधिरभेद-बुद्धिस् तद्राहित्यादविधि-पूर्वकत्वं
+तदीय-भजनस्य।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.23॥ नन्वन्या वासुदेवाभिन्ना इति ज्ञानाभावात्तेषां मद्भक्तेभ्यो विशेष
-इत्याह -- येऽपीति। येप्यन्यासु इन्द्रादिदेवतासु भक्ताः सन्तः श्रद्धया
-आस्तिक्यबुद्य्धा अन्विता युक्ता अन्यदेवतां यजन्ते पूजयन्ति तेऽपि
-वस्तुगत्या मामेव यजन्ति। यथा कुन्तीसुतोऽपि त्वं
-वस्तुवृत्त्यास्मत्पितामहौहित्र एवेति संबोधनाशयः। तथापि मद्भजने
-वासुदेवव्यतिरिक्तं वस्तु नास्तीत ज्ञानं विधिस्तदभावोऽविधिस्तत्पर्वकं
-यजन्त इत्यर्थः।
+॥9.23॥ नन्व् अन्या वासुदेवाभिन्ना इति ज्ञानाभावात्तेषां मद्-भक्तेभ्यो विशेष
+इत्य् आह -- ये ऽपीति।  
+येप्यन्यासु इन्द्रादि-देवतासु भक्ताः सन्तः श्रद्धया
+आस्तिक्यबुद्य्धा अन्विता युक्ता अन्य-देवतां यजन्ते पूजयन्ति ते ऽपि
+वस्तुगत्या मामेव यजन्ति।  
+यथा कुन्तीसुतो ऽपि त्वं
+वस्तु-वृत्त्यास्मत्-पिता-महौहित्र एवेति संबोध-नाशयः।  
+तथापि मद्-भजने
+वासुदेव-व्यतिरिक्तं वस्तु नास्तीत ज्ञानं विधिस् तद् अभावो ऽविधिस् तत्-पर्वकं
+यजन्त इत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.23॥ नन्वन्या अपि देवतास्त्वमेव तद्व्यतिरिक्तस्य वस्त्वन्तरस्याभावात्
-तथाच देवतान्तरभक्ता अपि त्वामेव भजन्त इति न कोपि विशेषः स्यात्। तेन
-गतागतं कामकामा वसुरुद्रादित्यादिभक्ता लभन्ते। अनन्याश्चिन्तयन्तो मां तु
-कृतकृत्या इति कथमुक्तं तत्राह -- येऽप्यन्येति। यथा मद्भक्ता मामेव यजन्ति
-तथा येऽन्यदेवतानां वस्वादीनां भक्ता यजन्ते ज्योतिष्टोमादिभिः श्रद्धया
-आस्तिक्यबुद्ध्या अन्विताः तेऽपि मद्भक्ता एव हे कौन्तेय; तत्तद्देवतारूपेण
-स्थितं मामेव यजन्ति पूजयन्ति। अविधिपूर्वकं अविधिरज्ञानं तत्पूर्वकं
-सर्वात्मत्वेन मामज्ञात्वा मद्भिन्नत्वेन वस्वादीन्कल्पयित्वा
+॥9.23॥ नन्व् अन्या अपि देवतास्त्वम् एव तद् व्यतिरिक्तस्य वस्त्व्-अन्तरस्याभावात्
+तथाच देवतान्तर-भक्ता अपि त्वामेव भजन्त इति न कोपि विशेषः स्यात्।  
+तेन
+गतागतं काम-कामा वसु-रुद्राद् इत्यादि-भक्ता लभन्ते।  
+अनन्याश् चिन्तयन्तो मां तु
+कृत-कृत्या इति कथम् उक्तं तत्राह -- येऽप्यन्येति।  
+यथा मद्-भक्ता माम् एव यजन्ति
+तथा ये ऽन्यदेवतानां वस्वादीनां भक्ता यजन्ते ज्योतिष्टोमादिभिः श्रद्धया
+आस्तिक्य-बुद्ध्या अन्विताः ते ऽपि मद्-भक्ता एव हे कौन्तेय; तत् तद् देवता-रूपेण
+स्थितं माम् एव यजन्ति पूजयन्ति।  
+अविधि-पूर्वकं अविधिरज्ञानं तत्-पूर्वकं
+सर्वात्मत्वेन माम-ज्ञात्वा मद्-भिन्नत्वेन वस्वादीन् कल्पयित्वा
 यजन्तीत्यर्थः।
 </details>
 
-
 <details><summary>रामरायः - २३</summary>
 
-य इति। नन्वादित्यादीनां त्वद्रूपत्वस्योक्तत्वादादित्यादिचिन्तकानामपि योगक्षेमं त्वयैव वहनीयम् , आदित्यादिभक्तानामपि त्वद्भक्तत्वाविशेषादित्याक्षिपति— नन्विति। येऽप्यन्यदेवताभक्ताः श्रद्धयाऽन्विताः सन्तोऽन्यदेवता यजन्ते, तेऽपि मामेव यजन्ते ममैवान्यदेवतारूपत्वात्। किन्त्वविधिपूर्वकं यजन्ते। न हि तेषामादित्यादिभक्तानाम् आदित्यादिदेवता ईश्वरात्मिका इति ज्ञानमस्तीति भावः॥२३॥
+य इति।  
+नन्व्-आदित्यादीनां त्वद्-रूपत्वस्योक्तत्वाद् आदित्यादि-चिन्तकानाम् अपि  
+योग-क्षेमं त्वयैव वहनीयम् , आदित्यादि-भक्तानाम् अपि  
+त्वद्भक्तत्वाविशेषादित्याक्षिपति— नन्व् इति।  
+येऽप्यन्य-देवता-भक्ताः श्रद्धया ऽन्विताः सन्तो ऽन्यदेवता यजन्ते, ते ऽपि माम् एव यजन्ते ममैवान्य-देवता-रूपत्वात्।  
+किन्त्व-विधि-पूर्वकं यजन्ते।  
+न हि तेषामादित्यादि-भक्तानाम् आदित्यादि-देवता ईश्वरात्मिका इति ज्ञानम् अस्तीति भावः॥२३॥
 
 [[४८४]]
 </details>
@@ -134,14 +739,21 @@ Even those who, devoted to other Gods, worship Them with faith, worship Myself, 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-येऽपीति त्रिभिः । येऽप्यैहिकामुष्मिकफलार्थिनो ब्राह्मणादयः स्वेष्टदेवतासु तदाराधनेषु च श्रद्धया ‘एषैव परदेवता त्वेतस्या आराधनेनाहं कृतार्थः स्याम्’ इत्यास्तिक्यबुद्ध्यान्विताः समेताः सन्तः स्वयमन्यः, देवता इयं मम, एतस्या आराधकोऽहमिति स्वभिन्नत्वेन गृहीताया इन्द्रादिदेवताया एव भक्तास्तदाराधने भक्तियुक्ता भूत्वा यजन्ते । वैदिकेनैव तन्त्रेणोपासत इत्यर्थः । तेऽपीन्द्रादिदेवतायाजका यद्यपि मामेवेन्द्रादिदेवतारूपं यजन्ते । ब्रह्मणः सर्वात्मकत्वादिन्द्रादिदेवतारूपेणाहमेव तैराराध्येत । तथापि ते मामविधिपूर्वकं यजन्ति न विद्यते विधिर्विध्यर्थज्ञानं च यत्र तदविध्यज्ञानं तत्पूर्वकं यजन्ति । अहं क्रतुरित्युक्तप्रकारेण इज्यो याजको यजनं यागश्च सर्वं ब्रह्मैवेत्येवं ज्ञानशून्या भूत्वा मां यजन्त इत्यर्थः ।  
-ननु शुण्ठास्त्रयो वैष्णवाः ‘अग्नेर्घृतं विष्णोस्तण्डुलाः यज्ञो वै विष्णुः’ इति त्वां यज्ञेषु भोक्तारं नेतारं च ज्ञात्वैव ते यजन्ते कथमज्ञानपूर्वकं यजन्तीत्यत आह—
+येऽपीति त्रिभिः । येऽप्यैहिकामुष्मिकफलार्थिनो ब्राह्मणादयः स्वेष्टदेवतासु तदाराधनेषु च श्रद्धया ऽएषैव परदेवता त्वेतस्या आराधनेनाहं कृतार्थः स्याम्ऽ इत्यास्तिक्यबुद्ध्यान्विताः समेताः सन्तः स्वयमन्यः, देवता इयं मम, एतस्या आराधकोऽहमिति स्वभिन्नत्वेन गृहीताया इन्द्रादिदेवताया एव भक्तास्तदाराधने भक्तियुक्ता भूत्वा यजन्ते । वैदिकेनैव तन्त्रेणोपासत इत्यर्थः । तेऽपीन्द्रादिदेवतायाजका यद्यपि मामेवेन्द्रादिदेवतारूपं यजन्ते । ब्रह्मणः सर्वात्मकत्वादिन्द्रादिदेवतारूपेणाहमेव तैराराध्येत । तथापि ते मामविधिपूर्वकं यजन्ति न विद्यते विधिर्विध्यर्थज्ञानं च यत्र तदविध्यज्ञानं तत्पूर्वकं यजन्ति । अहं क्रतुरित्युक्तप्रकारेण इज्यो याजको यजनं यागश्च सर्वं ब्रह्मैवेत्येवं ज्ञानशून्या भूत्वा मां यजन्त इत्यर्थः ।  
+ननु शुण्ठास्त्रयो वैष्णवाः ऽअग्नेर्घृतं विष्णोस्तण्डुलाः यज्ञो वै विष्णुःऽ इति त्वां यज्ञेषु भोक्तारं नेतारं च ज्ञात्वैव ते यजन्ते कथमज्ञानपूर्वकं यजन्तीत्यत आह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-ये ऽपीति । हे कौन्तेय ! ये मदन्यबुद्धयेन्द्रादिदेवताभक्ता अपि श्रद्धया ऽऽस्तिक्यबुद्धया ऽन्विताः सन्तः इन्द्रादिदेवता एव यजन्ते, त इतरदेवतायाजिनो ऽपि मामेव यजन्तीति सत्यम् । किं त्वविधिपूर्वकं यजन्ति । त्रिविधपरिच्छेदशून्यो विष्णुरहमस्मीति धीः विधिर्ज्ञानं तद्विपरीतमविधिः मदज्ञानम्, तत्पूर्वकं यतो यजन्त्यतः ते गतागतलक्षणं संसारं लभन्ते । न मां प्रत्यगभिन्नब्रह्मरूपम्, मत्प्राप्तेः मज्ज्ञानगम्यत्वादित्यर्थः ।  
-पूर्वश्लोके यो ऽर्थो ऽभिहितः तमेव पुनर्विऋणोति—
+ये ऽपीति ।  
+हे कौन्तेय ! ये मद्-अन्य-बुद्धयेन्द्रादि-देवता-भक्ता अपि श्रद्धया ऽऽस्तिक्यबुद्धया ऽन्विताः सन्तः  
+इन्द्रादि-देवता एव यजन्ते, त इतर-देवता-याजिनो ऽपि माम् एव यजन्तीति सत्यम् ।  
+किं त्व-विधि-पूर्वकं यजन्ति ।  
+त्रि-विध-परिच्छेद-शून्यो विष्णुर् अहम् अस्मीति  
+धीः विधिर् ज्ञानं तद् विपरीतम् अविधिः मदज्ञानम्, तत्-पूर्वकं यतो यजन्त्यतः ते गतागत-लक्षणं संसारं लभन्ते ।  
+न मां प्रत्यग्-अभिन्न–ब्रह्म-रूपम्, मत्-प्राप्तेः मज्-ज्ञान-गम्यत्वादित्यर्थः ।  
+पूर्व-श्लोके यो ऽर्थो ऽभिहितः तम् एव पुनर्विऋणोति—
+</details>
 </details>
 </details>
 
@@ -409,3 +1021,15 @@ Even those, O son of Kuntî! who being devotees of other divinities worship with
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P123]] SLOKAM 23  
+येऽप्यन्यदेवता भक्ता यजन्ते श्रद्धयान्विताः।  
+तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम्॥  
+ye api anya devatA bhaktA yajante SraddhayA anvitA: ।  
+te api mAm eva kaunteya yajanti avidhi pUrvakam ॥  
+Meaning:  
+
+Even the devotees of other deities who worship them with sacrifices etc., with faith, only worship Me in reality but not in the proper way.
+</details>

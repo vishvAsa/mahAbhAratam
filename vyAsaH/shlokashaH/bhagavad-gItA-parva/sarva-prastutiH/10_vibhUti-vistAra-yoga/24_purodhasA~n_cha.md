@@ -16,9 +16,17 @@ title = "24 पुरोधसाञ् च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम्।  
 सेनानीनामहं स्कन्दः सरसामस्मि सागरः॥10.24॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम्।  
+सेनान्यामप्यहं स्कन्दः सरसामस्मि सागरः॥10.24॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,136 @@ title = "24 पुरोधसाञ् च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.24॥**पुरोधसाम्** उत्कृष्टो **बृहस्पतिः** यः सो ऽहम् अस्मि। **सेनानीनां** सेनापतीनां **स्कन्दो ऽहम्** अस्मि; **सरसां सागरः** अहम् **अस्मि।**
-</details>
+॥10.24॥ **पुरोधसाम्** उत्कृष्टो **बृहस्पतिर्** यः, सो ऽहम् अस्मि।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥10.24॥ बृहस्पतिसञ्ज्ञया बृहतां पतिरित्यतिशयसिद्धिः गिरां पतिर्ह्यसौ। सेनानीशब्देनात्र कर्मवश्यसेनापतिसङ्ग्रहः। स्कन्दस्य देवसेनानीत्वलक्षणोऽतिशयः। सरश्शब्देन प्रवाहव्यतिरिक्तस्थास्नुसलिलाशयमात्रस्य विवक्षितत्वात्सागरसङ्ग्रहः; स्रोतसां पृथग्वक्ष्यमाणत्वात् \[10।31\]।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.24 I am that Bhraspati who is paramount among family priests. Of generals, I am Skanda. Of reservoirs of waters, O am the ocean.
+10.24 I am that Bhraspati who is paramount among family priests.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.24॥ बृहस्पति-सञ्ज्ञया बृहतां पतिर् इत्य् अतिशय-सिद्धिः; गिरां पतिर् ह्य् असौ।
+</details>
+</details>
+
+**सेनानीनां** सेना-पतीनां **स्कन्दो ऽहम्** अस्मि;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of generals, I am Skanda.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सेनानी-शब्देनात्र कर्म-वश्य-सेना-पति-सङ्ग्रहः।  
+स्कन्दस्य देव-सेनानीत्व-लक्षणो ऽतिशयः।
+</details>
+</details>
+
+**सरसां सागरो** ऽहम् **अस्मि॥**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of reservoirs of waters, O am the ocean.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सरश्-शब्देन प्रवाह-व्यतिरिक्त-स्थास्नु-सलिलाशय-मात्रस्य विवक्षितत्वात् सागर-सङ्ग्रहः; "स्रोतसाम्" पृथग् वक्ष्यमाणत्वात् \[10।31\]।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Know Me, Pārtha! to be Bṛihaspati,footnote{The household priest of Indra.} the chief of the domestic priests; of the army-commanders, I am Skandafootnote{The 2nd son of Śiva also called Kumārasvāmi, or Subrahmaṇya. (Vide, Bhag: Vish: p. 1515).}; of water-reservoirs, I am the Ocean.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P56]] Sloka 10.24
+
+पुरोधसां  
+पुरोधसां च मुख्यं  
+मुख्यं  
+मुख्यं मां  
+मां  
+मां विद्धि  
+विद्धि  
+विद्धि पार्थ  
+पार्थ  
+पार्थ बृहस्पतिम्  
+बृहस्पतिम्  
+बृहस्पतिम् ।  
+सेनानीनामहं  
+सेनानीनामहं स्कन्दःस्  
+कन्दःस्  
+कन्दः सरसामस्मि  
+सरसामस्मि  
+सरसामस्मि सा  
+सा  
+सागरः  
+गरः  
+गरः ।।।।।।।। 24 ॥  
+24 ॥  
+पार्थ Hey Arjuna, पुरोधसां Among the Purohits of Kings मुख्यं बृहस्पति मां विद्धि know ME as  
+Bruhaspati who is the foremost. सेनानीनाम् Among generals अहं स्कन्द: I am skanda. सरसां सागर:  
+अस्मि Among reservoirs I am the ocean.  
+पुरोधसाम्  
+पुरोधसाम् उत्कृ  
+उत्कृ  
+उत्कृष्टोष्टोष्टोष्टो बृहस्पतिः  
+बृहस्पतिः  
+बृहस्पतिः यः  
+यः  
+यः सः  
+सः  
+सः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि । सेनानीनां  
+सेनानीनां  
+सेनानीनां सेनापतीनां  
+सेनापतीनां  
+सेनापतीनां स्कन्दःस्  
+कन्दःस्  
+कन्दः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि । सरसां  
+सरसां  
+सरसां सागरः  
+सागरः  
+सागरः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+।  
+
+Page 56 of 77 [[P57]] Among
+
+Among राजपुरिहित  
+राजपुरिहित  
+राजपुरिहितs or the priests of kings, one who is paramount, I am that Bruhaspati. Among  
+
+s or the priests of kings, one who is paramount, I am that Bruhaspati. Among generals I am Skanda. Among reservoirs I am the ocean.
+
+Meaning of बृहस्पति is बृहतां पति:. By this his excellence is known. He is also the lord of speech –  
+वाक्पति.  
+सेनानीनाम् – This is about सेनापतिs who are कर्मवश्यs. Skanda is Kumaraswamy who is the General  
+
+of Gods and so has excellence.
+
+सरसाम् – This indicates stagnant water bodies and not flowing rivers. That is going to be told  
+later as स्रोतसामस्मि जान्हवी (10-31).
 </details>
 </details>
 
@@ -52,6 +172,14 @@ title = "24 पुरोधसाञ् च"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.24॥ --,**पुरोधसां** च राज-पुरोहितानां च **मुख्यं** प्रधानं **मां विद्धि** हे **पार्थ बृहस्पतिम्।** स हि इन्द्रस्येति मुख्यः स्यात् पुरोधाः।  
+**सेनानीनां** सेनापतीनाम् **अहं स्कन्दः** देव-सेनापतिः।  
+**सरसां** यानि देवखातानि सरांसि तेषां सरसां सागरः अस्मि भवामि॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.24॥ --,**पुरोधसां** च राजपुरोहितानां च **मुख्यं** प्रधानं **मां विद्धि** हे **पार्थ बृहस्पतिम्।** स हि इन्द्रस्येति मुख्यः स्यात् पुरोधाः। **सेनानीनां** सेनापतीनाम् **अहं स्कन्दः** देवसेनापतिः। **सरसां** यानि देवखातानि सरांसि तेषां सरसां सागरः अस्मि भवामि॥
@@ -82,29 +210,45 @@ reservoirs); I am sagarah, the sea.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.24॥ पुरोधसां पुरोहितानां बृहस्पतिं देवराजपुरोहितत्वात्। सेनानीनां
-सेनापतीनां स्कन्दः कार्तिकेयः। सरसां जलाशयानाम्।
+॥10.24॥ पुरोधसां पुरोहितानां बृहस्पतिं देव-राज-पुरोहितत्वात्।  
+सेनानीनां
+सेनापतीनां स्कन्दः कार्तिकेयः।  
+सरसां जलाशयानाम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.24॥ पुरोधसां राजपुरोहितानां इन्द्रपुरोहितत्वान्मुख्यं पुरोहितं
-बृहस्पतिं जानीहि। यता त्वं पार्थानां मुख्य इति सूचयन्नाह -- पार्थेति।
-सेनापतीनां कार्तिकेय देवसेनापतिः। सरसां देवखातजलाशयानां सागरोऽस्मि।
+॥10.24॥ पुरोधसां राज-पुरोहितानां इन्द्र-पुरोहितत्वान् मुख्यं पुरोहितं
+बृहस्पतिं जानीहि।  
+यता त्वं पार्थानां मुख्य इति सूचयन्नाह -- पार्थेति।
+सेनापतीनां कार्तिकेय देव-सेनापतिः।  
+सरसां देवखात-जलाशयानां सागरो ऽस्मि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.24॥ इन्द्रस्य सर्वराजश्रेष्ठत्वात्तत्पुरोधसं बृहस्पतिं सर्वेषां
-पुरोधसां राजपुरोहितानां मध्ये मुख्यं श्रेष्ठं मामेव हे पार्थं; विद्धि
-जानीहि। सेनानीनां सेनापतीनां मध्ये देवसेनापतिः स्कन्दो गुहोऽहमस्मि।
-सरसां देवखातजलाशयानां मध्ये सागरः सगरपुत्रैः खातो जलाशयोऽहमस्मि।
+॥10.24॥ इन्द्रस्य सर्व-राज-श्रेष्ठत्वात्  
+तत्-पुरोधसं बृहस्पतिं सर्वेषां
+पुरोधसां राज-पुरोहितानां मध्ये मुख्यं श्रेष्ठं माम् एव हे पार्थं; विद्धि
+जानीहि।  
+सेनानीनां सेनापतीनां मध्ये देवसेनापतिः स्कन्दो गुहो ऽहमस्मि।
+सरसां देवखात-जलाशयानां मध्ये सागरः सगर-पुत्रैः खातो जलाशयो ऽहमस्मि।
 </details>
-
 
 <details><summary>रामरायः - २४</summary>
 
-पुरोधसामिति। पुरोऽग्रे हितं दधत इति पुरोधसः पुरोहिताः शतानन्दादयः। कुतो बृहस्पतेः प्राधान्यम्? अत आह— स हीति। इन्द्रस्य त्रिलोकाधिपतित्वेन महाराजत्वात् तत्पुरोहितस्योत्कृष्टत्वं राजपुरोहितानां मध्ये इति भावः। पृथग्जनपुरोहितापेक्षया राजपुरोहितस्योत्कृष्टत्वादुक्तम्—राजपुरोहितानामिति। सेनां नयन्ति स्ववशमापादयन्तीति सेनान्यः। स्कन्दस्य देवसेनापतित्वात् प्राधान्यमिति सूचनाया(मा)ह— देवसेनापतिरिति। वापीकूपतटाकादयो मनुष्यैः खाताः, तेभ्यो देवखातानि सरांस्युत्कृष्टानि, तेषां च सरसां मध्ये सगरैः खातः सागर उत्कृष्टः। यद्यपि मनुष्यखातः सागरस्तथापि गङ्गाजलभरितत्वेन, अपारजलवत्त्वेन, सगराणां देवाधिकप्रभावयुक्तत्वेन वा सागरस्योत्कृष्टत्वमिति बोध्यम्। अथवा सगरैः खातादन्य एव ब्रह्मसृष्टः समुद्र इह सागरशब्देन प्रतिपाद्यत इति देवाधिकत्वाद् ब्रह्मणस्तदीयः सागर उत्कृष्ट इति बोध्यम्॥२४ ॥
+पुरोधसाम् इति।  
+पुरो ऽग्रे हितं दधत इति पुरोधसः पुरोहिताः शतानन्दादयः।  
+कुतो बृहस्-पतेः प्राधान्यम्? अत आह— स हीति।  
+इन्द्रस्य त्रि-लोकाधिपतित्वेन महाराजत्वात् तत् पुरोहितस्योत्कृष्टत्वं राज-पुरोहितानां मध्ये इति भावः।  
+पृथग्-जन-पुरोहितापेक्षया राजपुरोहितस्योत्कृष्टत्वादुक्तम्—राजपुरोहितानामिति।  
+सेनां नयन्ति स्ववशमापादयन्तीति सेनान्यः।  
+स्कन्दस्य देव-सेनापतित्वात् प्राधान्यम् इति सूचनाया(मा)ह— देव-सेनापतिर् इति।  
+वापी-कूप-तटाकादयो मनुष्यैः खाताः, तेभ्यो देव-खातानि सरांस्युत्कृष्टानि, तेषां च सरसां मध्ये सगरैः खातः सागर उत्कृष्टः।  
+यद्यपि मनुष्यखातः सागरस्तथापि गङ्गा-जल-भरितत्वेन,  
+अपार-जलवत्त्वेन, सगराणां देवाधिक-प्रभाव-युक्तत्वेन वा सागरस्योत्कृष्टत्वम् इति बोध्यम्।  
+अथवा सगरैः खाताद् अन्य एव ब्रह्म-सृष्टः समुद्र  
+इह सागर-शब्देन प्रतिपाद्यत इति देवाधिकत्वाद् ब्रह्मणस्तदीयः सागर उत्कृष्ट इति बोध्यम्॥२४ ॥
 
 [[५०८]]
 </details>
@@ -116,13 +260,20 @@ And of the household priests of kings, O son of Prithâ, know Me the chief one, 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-पुरोधसामिति । सरांसि पुण्यतीर्थानि तेषां मध्ये सागरोऽहम् ।
+पुरोधसाम् इति ।  
+सरांसि पुण्यतीर्थानि तेषां मध्ये सागरो ऽहम् ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-पुरोधसामिति । पुरोधसां मध्ये बृहस्पतेर्मुख्यत्वात् तं मां मद्धिभूतित्वेन वा विद्धीत्याह—बृहस्पतिमिति । प्रज्ञाबाहुल्यात् । सेनानीनां देवसेनापतिरहमित्याह—स्कन्द इति । अकुण्ठितपराक्रमत्वात् । सरसां देवखातानां समुद्रो ऽस्मीत्याह—सागर इति ।  
-भृग्वेकाक्षरजपयज्ञहिमाद्रयो ऽपि मद्धिभूतित्वेन सेव्या इत्याचष्टे—
+पुरोधसाम् इति ।  
+पुरोधसां मध्ये बृहस्-पतेर् मुख्यत्वात् तं मां मद्धिभूतित्वेन वा विद्धीत्याह—बृहस्पतिमिति ।  
+प्रज्ञा-बाहुल्यात् ।  
+सेनानीनां देवसेनापतिरहमित्याह—स्कन्द इति ।  
+अकुण्ठित-पराक्रमत्वात् ।  
+सरसां देव-खातानां समुद्रो ऽस्मीत्याह—सागर इति ।  
+भृग्वेकाक्षर-जपयज्ञहिमाद्रयो ऽपि मद्धिभूतित्वेन सेव्या इत्याचष्टे—
+</details>
 </details>
 </details>
 
@@ -311,3 +462,17 @@ And know me, O Arguna! to be Brihaspati, the chief among domestic priests. I am 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P176]] SLOKAM 24  
+पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम्।  
+सेनानीनामहं स्कन्दः सरसामस्मि सागरः॥  
+purodhasAm ca mukhyam mAm viddhi pArtha brhaspatim ।  
+senAnInAm aham skanda: sarasAm asmi sAgara: ॥  
+Meaning:  
+
+Of the priests know, Me, Arjuna, as Brahaspati. I am Skanda among the commanders and I am the ocean among the water resorts.
+
+Comments: Brahaspati is the preceptor of the devAs and embodiment of wisdom. Skanda is Lord Subramanya, son of Lord Siva who took over the command of the army of the devAs to destroy sUrapadma as he was created for the very purpose. sAgara is the ocean which is the prominent of all water reservoirs.
+</details>

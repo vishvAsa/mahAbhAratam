@@ -16,9 +16,11 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/07_yastvindriyANi_ma.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन।  
 कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते॥3.7॥
+</details>
 </details>
 
 </div>
@@ -26,18 +28,20 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/03_karma-yogaH/07_yastvindriyANi_ma.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
-
+<details><summary>रामानुजः</summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.7॥ प्रथमम् एव ज्ञान-योगम् आरुरुक्षुम् अपोद्य  
 कर्म-योगिनं प्रशंसति "यस् त्व्" इति श्लोकेन।  
 प्रकृतेन सङ्गमयन् व्याख्याति "अत" इति।
 </details>
+</details>
 
 ॥3.7॥ अतः पूर्वाभ्यस्त-विषय-सजातीये  
 शास्त्रीये कर्मणि  
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 इन्द्रियाणां निश्शेष-नियमनस्य, कर्म-योगारम्भस्य च मिथो विरुद्धत्वाद्  
@@ -50,8 +54,15 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 पूर्वाभ्यस्त-विषय-सजातीये  
 इत्य् उक्तम्।
 </details>
+</details>
 
 **इन्द्रियाणि** आत्मावलोकन-प्रवृत्तेन **मनसा नियम्य**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Conseently, he who, with aspiration to have the vision of the self, directs his senses to action according to the scriptures, such action being of the same class as those which he practised earlier,
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -65,16 +76,25 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 निषिद्धानाम् आत्मावलोकन-विरोधित्वाध्यवसायात्  
 तेषु स्थिरा ऽपि वासना निराक्रियत इति भावः।
 </details>
+</details>
 
-तैः स्वत एव **कर्म**-प्रवणैः **इन्द्रियैः**  
+तैः स्वत एव **कर्म**-प्रवणैर् **इन्द्रियैः**  
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 "कर्मेन्द्रियैर्" इत्य् अनेनाभिप्रेतं सौकर्यं विशदयति  
 "स्वत एव कर्म-प्रवणैर् इन्द्रियैर्" इति।
 </details>
+</details>
 
 अ-सङ्ग-पूर्वकं **यः कर्मयोगम् आरभते**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+and who then begins to practise Karma Yoga, after renouncing attachment, with the senses which are naturally inclined to action
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -82,9 +102,16 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 अ-सक्त-पदस्य +++("यस् त्व् इन्द्रियाणि"→)+++ यद्-वृत्त-वाक्यांशे ऽन्वयम् आह  
 "असङ्ग-पूर्वकम्" इति।  
 </details>
+</details>
 
-**सः** अ-सम्भाव्यमान-प्रमादत्वेन  
+**सो** ऽ-सम्भाव्यमान-प्रमादत्वेन  
 ज्ञाननिष्ठाद् अपि पुरुषाद् विशिष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+- he, by reason of there being no chance of errors, excels a man following Jnana Yoga, because there is no fear of a fall in his case.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -92,20 +119,172 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 अ-सम्भाव्यमान-प्रमादत्वेन ज्ञान-निष्ठाद् अपीति।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-3.7 Conseently, he who, with aspiration to have the vision of the self, directs his senses to action according to the scriptures, such action being of the same class as those which he practised earlier, and who then begins to practise Karma Yoga, after renouncing attachment, with the senses which are naturally inclined to action - he, by reason of there being no chance of errors, excels a man following Jnana Yoga, because there is no fear of a fall in his case.
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Whoso Arjuna! curbing the senses by the mind, disinterestedly practises Karma-Yoga with the organs of action, he is great.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P23]] Sloka 3.7
+
+यस्त्वि  
+यस्त्विन्द्रियाणि  
+न्द्रियाणि  
+न्द्रियाणि मनसा  
+मनसा  
+मनसा नियम्यारभतेऽर्जुन  
+नियम्यारभतेऽर्जुन  
+नियम्यारभतेऽर्जुन ।  
+कर्मेन्द्रियैः  
+कर्मेन्द्रियैः कर्मयोगमसक्तः  
+कर्मयोगमसक्तः  
+कर्मयोगमसक्तः स विशिष्यते  
+विशिष्यते  
+विशिष्यते ।।।।।।।। 7 ॥  
+7 ॥  
+अर्जुन Hey Arjuna, यस्तु one who इन्द्रियाणि मनसा नियम्य controlling the senses with the mind असक्त:  
+being unattached कर्मेन्द्रियै: कर्मयोगम् आरभते starts karmayoga with the action-oriented senses स:  
+विशिष्यते he excels.  
+
+The gist is: One who controls the sense organs with the mind and starts performing actions with the action-oriented sense organs such as speech, hands etc. without desire in the fruits thereof, with the idea that it is only worship of the Lord, giving up the idea of doership etc excels.
+
+अतः  
+अतः पूर्वाभ्यस्तविषयसजातीये  
+पूर्वाभ्यस्तविषयसजातीये  
+पूर्वाभ्यस्तविषयसजातीये शास्त्रीये  
+शास्त्रीये  
+शास्त्रीये कर्मणि  
+कर्मणि  
+कर्मणि इन्द्रियाणि  
+इन्द्रियाणि  
+इन्द्रियाणि आत्मावलोकनप्रवृत्तेन  
+आत्मावलोकनप्रवृत्तेन  
+आत्मावलोकनप्रवृत्तेन मनसा  
+मनसा  
+मनसा नियम्य  
+नियम्य  
+नियम्य तैः  
+तैः  
+तैः स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव कर्मप्रवणैः  
+कर्मप्रवणैः  
+इन्द्रियैः  
+इन्द्रियैः असङ्गपूर्वकं  
+असङ्गपूर्वकं  
+असङ्गपूर्वकं यः  
+यः  
+यः कर्मयोगम्  
+कर्मयोगम्  
+कर्मयोगम् आरभते  
+आरभते  
+आरभते, , , , सः  
+सः  
+सः असंभाव्य  
+मा  
+असंभाव्य  
+मान-प्रमादत्वेन  
+प्रमादत्वेन  
+प्रमादत्वेन ज्ञाननिष्ठाद्  
+ज्ञाननिष्ठाद्  
+ज्ञाननिष्ठाद् अपि  
+अपि  
+अपि पुरुषाद्  
+पुरुषाद्  
+पुरुषाद् विशिष्यते  
+विशिष्यते  
+विशिष्यते ।  
+
+For that reason only, one who starts karma yoga without attachment to the fruits with the senses in the performance of ordained duties which are of the same nature as what one is always used Page 23 of 110 [[P24]] to, having controlled the senses with the mind which is directed towards attaining the vision of the Individual Self, deploying the same senses that are naturally inclined towards action, but does without any attachment etc., such a person exceeds one who is a jnananishtha (one who is performing meditation on the Individual Self) because for one who is performing karmayoga in this way there is no chance of any accidental mistakes etc. (which are very much possible in jnanayoga).
+
+अतः  
+अतः – In the beginning itself, a karmayogi is praised by rejecting one who wants to get into  
+
+jnanayoga as a first step. This is also the sangati, continuing what is already being told and is
+
+indicated by the word अत:.  
+पूर्वाभ्यस्तविषयसजातीये  
+पूर्वाभ्यस्तविषयसजातीये – What was told in the sloka न हि कश्चि  
+त् क्षणमपि.. as the reason for  
+
+jnanayoga being difficult to perform, the same reason is being told here as very useful and so easy to chose for karmayoga. Doing karma is natural for the senses and so it is more logical and easy for one to chose.
+
+शास्त्रीये  
+शास्त्रीये कर्मणि  
+कर्मणि  
+कर्मणि – If there is a doubt that the fact of controlling the senses completely seems to be  
+
+contradicting starting of karmayoga, it is made clear that the karma which to be started is not
+
+any karma but it is शास्त्रीय कर्म that are to be done.  
+इन्द्रियाणि  
+इन्द्रियाणि आत्मावलोकनप्रवृत्तेन  
+आत्मावलोकनप्रवृत्तेन  
+आत्मावलोकनप्रवृत्तेन मनसा  
+मनसा  
+मनसा नियम्य  
+नियम्य  
+नियम्य – Here a doubt may come: We are doing karma all the  
+
+time in all our previous births and so it is useful for us to do karmayoga which is also of the nature of doing karma. But we have been doing karmas which are barred in the shastras, that is
+
+we are alwlys doing निषिद्धकर्मs only and hence a very strong interest (वासनाप्राचुर्य in doing  
+निषिद्धकर्मs) has developed over births. So is it not going to be very difficult for us to control  
+
+ourselves from not doing what is not to be done? To clear this doubt and also to make it clear
+
+that desire in other fruits are to be rejected completely, it is told as ‘आत्मावलोकनप्रवृत्तेन मनसा  
+नियम्य’. It means, since निषिद्धकर्मs are opposed to आत्मावलोकन, even though their वासना is very  
+strong, it gets removed by putting effort in the direction of आत्मावलोकन. That is the भाव. The  
+आत्मावलोकनप्रवृत्ति reduces the effects of वासना over a period of time.  
+
+Page 24 of 110
+
+[[P25]] तैः  
+तैः स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव कर्मप्रवणैः  
+कर्मप्रवणैः  
+कर्मप्रवणैः इन्द्रियैः  
+इन्द्रियैः  
+इन्द्रियैः – The word कर्मेन्द्रियै: in mula shloka is explained as स्वत एव कर्मप्रवणै:  
+इन्द्रियै: - by nature the karmendriyas are engaged in karmas.  
+असङ्गपूर्वकं  
+असङ्गपूर्वकं यः  
+यः  
+यः कर्मयोगम्  
+कर्मयोगम्  
+कर्मयोगम् आरभते  
+आरभते  
+आरभते – असङ्ग is pre-reuqisite to starting कर्मयोग is indicated as असङ्गपूर्वकं  
+य: कर्मयोगमारभते.  
+असक्त: सुखमन्वभूत् by Kalidasa, असक्त्या लोकरक्षायै by Yamunacharya.  
+सः  
+सः असंभाव्य  
+मान  
+असंभाव्य  
+मान-प्रमादत्वेन  
+प्रमादत्वेन  
+प्रमादत्वेन ज्ञाननिष्ठाद्  
+ज्ञाननिष्ठाद्  
+ज्ञाननिष्ठाद् अपि  
+अपि  
+अपि पुरुषाद्  
+पुरुषाद्  
+पुरुषाद् विशिष्यते  
+विशिष्यते  
+विशिष्यते – Mula shloka has विशिष्यते – the वैशिष्ट्यप्रकार  
+– in what way is it special and the limit of such specialty is told as असंभाव्य  
+मान-प्रमादत्वेन – One  
+who does karmayoga is having the specialty (विशेष) that there is no possibility of accidental  
+mistakes (प्रमाद) happening in karmayoga. And, that he is superior to one who is ज्ञाननिष्ठ.
 </details>
 </details>
 
@@ -114,6 +293,14 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/07_yastvindriyANi_ma.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥3.7॥ **यस् तु** पुनः कर्मण्य्-अधिकृतः अज्ञः बुद्धीन्द्रियाणि **मनसा नियम्य आरभते अर्जुन कर्मेन्द्रियैः** वाक्-पाण्यादिभिः।  
+किमारभते इत्याह **कर्मयोगम् असक्तः** सन् फलाभिसंधि-वर्जितः **सः विशिष्यते** इतरस्मात् मिथ्याचारात्॥  
+यतः एवम् अतः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥3.7॥ **यस्तु** पुनः कर्मण्यधिकृतः अज्ञः बुद्धीन्द्रियाणि **मनसा नियम्य आरभते अर्जुन कर्मेन्द्रियैः** वाक्पाण्यादिभिः। किमारभते इत्याह **कर्मयोगम् असक्तः** सन् फलाभिसंधिवर्जितः **सः विशिष्यते** इतरस्मात् मिथ्याचारात्॥ यतः एवम् अतः
@@ -143,65 +330,105 @@ therefore,
 <details><summary>आनन्दगिरिः</summary>
 
 ॥3.7॥ अनात्मज्ञस्य चोदितमकुर्वतो जाग्रतो
-विषयान्तरदर्शनध्रौव्यान्मिथ्याचारत्वेन प्रत्यवायित्वमुक्त्वा
-विहितमनुतिष्ठतस्तस्यैव फलाभिलाषविकलस्य सदाचारत्वेन वैशिष्ट्यमाचष्टे
+विषयान्तर-दर्शन-ध्रौव्यान् मिथ्या-चारत्वेन प्रत्यवायित्वम् उक्त्वा
+विहितमनुतिष्ठतस् तस्यैव फलाभिलाष-विकलस्य सदाचारत्वेन वैशिष्ट्यमाचष्टे
 **यस्त्विन्द्रियाणीति।** विहितमनुतिष्ठतो मूर्खात् कर्म त्यजतो
-वैशिष्ट्यमक्षरयोजनया स्पष्टयति **यस्तु पुनरिति।**
+वैशिष्ट्यम् अक्षर-योजनया स्पष्टयति **यस् तु पुनर् इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.7॥ यस्तु पूर्वस्मान्मिथ्याचाराद्विलक्षणः पुरुषधौरेयः इन्द्रियाणि
-मनसा सह नियम्य रागद्वेषवियुक्तानि कृत्वा कर्मेन्द्रियैः कर्मयोगमारभते हे
-अर्जुन सः कर्मफले स्वर्गादावैहिके वा शब्दादौ असक्तोऽनासक्तोऽतो
-विशिष्यते। पूर्वस्मादधिको भवतीत्यर्थः।
+॥3.7॥ यस् तु पूर्वस्मान् मिथ्याचाराद् विलक्षणः पुरुष-धौरेयः इन्द्रियाणि
+मनसा सह नियम्य राग-द्वेष-वियुक्तानि कृत्वा  
+कर्मेन्द्रियैः कर्मयोगमारभते हे
+अर्जुन सः कर्म-फले स्वर्गादावैहिके वा शब्दादौ असक्तो ऽनासक्तो ऽतो
+विशिष्यते।  
+पूर्वस्माद् अधिको भवतीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.7॥ **य इति।** यस्त्वज्ञः कर्मण्यधिकृतः ज्ञानेन्द्रियाणि
-विवेकवैराग्ययुक्तेन मनसा नियम्य। मनसा
-सहेत्यर्थस्त्वरुचिग्रस्तः। अरुचिबीजं तु पूर्वश्लोकोक्तस्य मनसः करणत्वस्य
-त्यागः सहशब्दाध्याहारश्च। फलाभिसंधिरहितः कर्मेन्द्रियैः कर्मयोगमारभते स
-पूर्वस्माच्छ्रेष्ठो भवति ज्ञाननिष्ठोपाये स्थितो यतः। अर्जुनेति संबोधयन्
-एवमेव त्वमपि कुर्वन् त्वमपि कुर्वन् अन्वर्थसंज्ञो भविष्यसीति ध्वनयति।
+॥3.7॥ **य इति।** यस्त्वज्ञः कर्मण्य् अधिकृतः ज्ञानेन्द्रियाणि
+विवेक-वैराग्य-युक्तेन मनसा नियम्य।  
+मनसा
+सहेत्यर्थस्त्व् अरुचिग्रस्तः।  
+अरुचि-बीजं तु पूर्व-श्लोकोक्तस्य मनसः करणत्वस्य
+त्यागः सह-शब्दाध्याहारश् च।  
+फलाभिसंधि-रहितः कर्मेन्द्रियैः कर्मयोगमारभते स
+पूर्वस्माच् छ्रेष्ठो भवति ज्ञान-निष्ठोपाये स्थितो यतः।  
+अर्जुनेति संबोधयन्
+एवम् एव त्वम् अपि कुर्वन् त्वम् अपि कुर्वन् अन्वर्थ-संज्ञो भविष्यसीति ध्वनयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.7॥ औत्सुक्यमात्रेण सर्वकर्माण्यसंन्यस्य चित्तशुद्धये
-निष्कामकर्माण्येव यथाशास्त्रं कुर्यात्। यस्मात्
-तुशब्दोऽशुद्धान्तःकरणसंन्यासिव्यतिरेकार्थः। इन्द्रायाणि ज्ञानेन्द्रियाणि
-श्रोत्रादीनि मनसा सह नियम्य पापहेतुशब्दादिविषयासक्तेर्निवर्त्य मनसा
-विवेकयुक्तेन नियम्येति वा कर्मेन्द्रियैर्वाक्पाण्यादिभिः कर्मयोगं
-शुद्धिहेतुतया विहितं कर्मारभते करोत्यसक्तः फलाभिलाषशून्यः सन् यो विवेकी
-स इतरस्मान्मिथ्याचाराद्विशिष्यते। परिश्रमसाम्येऽपि फलातिशयभाक्त्वेन
-श्रेष्ठो भवति। हे अर्जुन आश्चर्यमिदं पश्य यदेकः कर्मेन्द्रियाणि
-निगृह्णञ्ज्ञानेन्द्रियाणि व्यापारयन्पुरुषार्थशून्यः अपरस्तु
+॥3.7॥ औत्सुक्य-मात्रेण सर्व-कर्माण्यसंन्यस्य चित्त-शुद्धये
+निष्काम् अकर्माण्य् एव यथाशास्त्रं कुर्यात्।  
+यस्मात्
+तुशब्दो ऽशुद्धान्तःकरण-संन्यासि-व्यतिरेकार्थः।  
+इन्द्रायाणि ज्ञानेन्द्रियाणि
+श्रोत्रादीनि मनसा सह नियम्य पाप-हेतु-शब्दादि-विषया-सक्तेर् निवर्त्य मनसा
+विवेक-युक्तेन नियम्येति वा कर्मेन्द्रियैर् वाक् पाण्यादिभिः कर्मयोगं
+शुद्धि-हेतुतया विहितं कर्मारभते करोत्य् असक्तः फलाभिलाष-शून्यः सन् यो विवेकी
+स इतरस्मान् मिथ्या-चाराद् विशिष्यते।  
+परिश्रम-साम्ये ऽपि फलातिशय-भाक्त्वेन
+श्रेष्ठो भवति।  
+हे अर्जुन आश्चर्यम् इदं पश्य यद् एकः कर्मेन्द्रियाणि
+निगृह्णञ्ज्ञानेन्द्रियाणि व्यापारयन्पुरुषार्थ-शून्यः अपरस् तु
 ज्ञानेन्द्रियाणि निगृह्य कर्मेन्द्रियाणि
 व्यापारयन्परमपुरुषार्थभाग्भवतीति।
 </details>
 
-
 <details><summary>रामरायः - ७</summary>
 
-यस्त्विति। हे अर्जुन! यस्तु मनसा इन्द्रियाणि नियम्य असक्तःसन् कर्मेन्द्रियैः कर्मयोगमारभते स विशिष्यते। तुशब्दार्थमाह— पुनरिति। यच्छब्दार्थमाह— कर्मण्यधिकृतोऽज्ञ इति। प्राज्ञस्य कर्माधिकाराभावादुक्तम् अज्ञ इति। 
+यस्त्विति।  
+हे अर्जुन! यस् तु मनसा इन्द्रियाणि नियम्य  
+असक्तःसन् कर्मेन्द्रियैः कर्मयोगमारभते स विशिष्यते।  
+तुशब्दार्थमाह— पुनर् इति।  
+यच्छब्दार्थमाह— कर्मण्य्-अधिकृतो ऽज्ञ इति।  
+प्राज्ञस्य कर्माधिकाराभावाद् उक्तम् अज्ञ इति। 
 
-शब्दस्पर्शादिविषयेभ्यः सकाशान्निवर्तनीयानीन्द्रियाणि ज्ञानेन्द्रियाण्येवेत्यभिप्रेत्याह— बुद्धीन्द्रियाणीति। त्वक्चक्षुःश्रोत्रजिह्वा- घ्राणाख्यानि पञ्च। करपिधानादिना चक्षुरादिव्यापारनिरोधः कर्तव्य इति शङ्कानिरासायाह— मनसा नियम्येति। मनसि निष्कामे सति ज्ञानेन्द्रियाणि स्वत एव विषयेभ्यो निवर्तन्त इति भावः। एतेनेन्द्रियजयस्य मनोजयपूर्वकत्ववचनेन मनोजयोऽवश्यं कर्तव्य इति सूचितम्। मनोजयरहितस्य तु मिथ्याचारत्वं पूर्वश्लोक एवोक्तम्। अयं तु ग्राह्याचार इत्याह— स विशिष्यत इति। ज्ञानयोगिनोऽपि कर्मयोगी उत्कृष्ट इति शङ्कां वारयितुमाह— मिथ्याचारादिति। पूर्वश्लोकोक्तान्मिथ्याचारादयमुत्कृष्ट इत्यर्थः। 
+शब्द-स्पर्शादि-विषयेभ्यः सकाशान्निवर्तनीयानीन्द्रियाणि ज्ञानेन्द्रियाण्येवेत्यभिप्रेत्याह— बुद्धीन्द्रियाणीति।  
+त्वक्चक्षुःश्रोत्रजिह्वा- घ्राणाख्यानि पञ्च।  
+कर-पिधानादिना चक्षुर्-आदि-व्यापार-निरोधः कर्तव्य इति शङ्कानिरासायाह— मनसा नियम्येति।  
+मनसि निष्कामे सति ज्ञानेन्द्रियाणि स्वत एव विषयेभ्यो निवर्तन्त इति भावः।  
+एतेनेन्द्रिय-जयस्य मनो-जय-पूर्वकत्व-वचनेन  
+मनो-जयो ऽवश्यं कर्तव्य इति सूचितम्।  
+मनोजय-रहितस्य तु मिथ्याचारत्वं पूर्वश्लोक एवोक्तम्।  
+अयं तु ग्राह्याचार इत्याह— स विशिष्यत इति।  
+ज्ञान-योगिनो ऽपि कर्मयोगी उत्कृष्ट इति शङ्कां वारयितुमाह— मिथ्याचाराद् इति।  
+पूर्वश्लोकोक्तान्मिथ्याचारादयम् उत्कृष्ट इत्य्-अर्थः। 
 
 [[१६५]]
 
-एतेन ‘ज्ञाननिष्ठाद् विशिष्यते’ इति रामानुजोक्तं प्रत्युक्तम्। कर्मयोगसाध्यज्ञाननिष्ठात् कर्मयोगनिष्ठस्याल्पत्वस्य सर्वविदित- त्वात् , यज्ञसाध्यस्वर्गफलभोक्तुः पुरुषात् कथं यज्ञकृद् विशिष्येत? कथं वा ज्ञानसाध्यमुक्तिशालिनः पुरुषाज्ज्ञाननिष्ठो विशिष्येत? 
+एतेन ‘ज्ञान-निष्ठाद् विशिष्यते’ इति रामानुजोक्तं प्रत्युक्तम्।  
+कर्मयोग–साध्य-ज्ञान-निष्ठात् कर्म-योगनिष्ठस्याल्पत्वस्य सर्वविदित-  
+त्वात् , यज्ञ-साध्य-स्वर्ग-फल-भोक्तुः  
+पुरुषात् कथं यज्ञकृद् विशिष्येत? कथं वा ज्ञान-साध्यम् उक्ति-शालिनः पुरुषाज् ज्ञान-निष्ठो विशिष्येत? 
 
-यदपि अनेनोक्तम् असम्भाव्यमानप्रमादत्वेनेति कारणम् , तदप्ययुक्तम् ; यदि कर्मज्ञानयोगौ द्वावपि परस्परनैरपेक्ष्येण निःश्रेयसकरौ तर्हि सम्भाव्यमानप्रमादाज्ज्ञानयोगादसम्भाव्यमानप्रमादः कर्मयोगो विशिष्येत, न त्वेतदस्ति, ज्ञानयोगस्य स्वोत्पत्तिं प्रति कर्मयोगसापेक्षत्वात् , कर्मयोगस्य च ज्ञानयोगद्वारा निःश्रेयसकरत्वाच्च। कर्मयोगनिष्पाद्यत्वं ज्ञानयोगस्य तवाप्यभिमतम् , आत्मावलोकनसाधनत्वं च। 
+यद् अपि अनेनोक्तम् असम्भाव्यमान-प्रमादत्वेनेति कारणम् , तदप्ययुक्तम् ; यदि कर्म-ज्ञान-योगौ द्वावपि परस्पर-नैरपेक्ष्येण निःश्रेय-सकरौ तर्हि सम्भाव्यमान-प्रमादाज् ज्ञान-योगाद् असम्भाव्यमान-प्रमादः  
+कर्मयोगो विशिष्येत, न त्वेतद् अस्ति, ज्ञान-योगस्य स्वोत्पत्तिं प्रति कर्मयोग-सापेक्षत्वात् , कर्मयोगस्य च ज्ञान-योग-द्वारा निःश्रेयसकरत्वाच् च।  
+कर्मयोग-निष्पाद्यत्वं ज्ञान-योगस्य तवाप्य् अभिमतम् , आत्मावलोकन-साधनत्वं च। 
 
-न च - कर्मयोगिना आत्मावलोकनं चेत् सिषाधयिषितं, तर्हि ज्ञानयोगे प्रवेष्टव्यम् , मुक्तिश्चेत् सिषाधयिषिता तर्हि कर्मयोग एव यावज्जीवमवस्थातव्यम् , तत एव मुक्तिलाभादिति - वाच्यम् ; तथात्वे सप्रमाददुष्करनिरर्थकज्ञानयोगविधायकस्य शास्त्रस्य भगवतो वा अप्रमाणत्वापत्तेः। आत्मावलोकनं हि तव मते न पुरुषार्थः, स्वतःसिद्धत्वादात्मनः। आत्मभिन्नपरमात्मावलोकनात् तत्सारूप्यादिप्राप्तिर्हि तव मते मुक्तिः। तस्माद् व्यर्थमेव ज्ञानयोगविधानम्। 
+न च - कर्म-योगिना आत्मावलोकनं चेत् सिषाधयिषितं,  
+तर्हि ज्ञान-योगे प्रवेष्टव्यम् , मुक्तिश् चेत् सिषाधयिषिता तर्हि कर्मयोग एव यावज्-जीवम् अवस्थातव्यम् , तत एव मुक्ति-लाभाद् इति - वाच्यम् ; तथात्वे सप्रमाद-दुष्कर-निरर्थक-ज्ञान-योग-विधायकस्य शास्त्रस्य भगवतो वा अप्रमाणत्वापत्तेः।  
+आत्मावलोकनं हि तव मते न पुरुषार्थः, स्वतः-सिद्धत्वाद् आत्मनः।  
+आत्म-भिन्न-परमात्मावलोकनात् तत्-सारूप्यादि-प्राप्तिर् हि तव मते मुक्तिः।  
+तस्माद् व्यर्थम् एव ज्ञान-योग-विधानम्। 
 
-ननु न व्यर्थमात्मावलोकनरूपफलसत्त्वादिति चेत् , मैवम् ; स्वकुचमर्दनतुल्यत्वात् स्वावलोकनस्य। ज्ञानयोगं विनाऽपि कर्मयोगिनो मुक्तिदशायामात्मावलोकनसम्भवाच्च। न च मुक्तौ नास्त्यात्मावलोकनमिति वाच्यम् ; अपहतपाप्मत्वसर्वज्ञत्वादि- गुणाविर्भावान्मुक्तौ जीवानां कथमनात्मज्ञत्वम् ? मुक्तोऽनात्मज्ञ इति हि विरुद्धम्। 
+ननु न व्यर्थम् आत्मावलोकन-रूप-फल-सत्त्वाद् इति चेत् , मैवम् ; स्वकुचमर्दन-तुल्यत्वात् स्वावलोकनस्य।  
+ज्ञान-योगं विनाऽपि कर्म-योगिनो मुक्ति-दशायामात्मावलोकन-सम्भवाच् च।  
+न च मुक्तौ नास्त्य्-आत्मावलोकनम् इति वाच्यम् ; अपहतपाप्मत्वसर्वज्ञत्वादि-  
+गुणाविर्भावान् मुक्तौ जीवानां कथम् अनात् मज्ञत्वम् ? मुक्तो ऽनात्मज्ञ इति हि विरुद्धम्। 
 
-सिद्धान्ते तु आत्मावलोकनस्यैव मोक्षत्वान्मुमुक्षुणा कर्मयोगिना सम्पाद्य एवावश्यं ज्ञानयोगः, ज्ञानयोगनिष्पाद्यत्वादात्माव- लोकनस्य। अतो न [^१_१६६]योगान्यतरस्य वैयर्थ्यम् , नापि योगयोः समप्राधान्यम् , नापि ज्ञानयोगे प्रमादसम्भावना, कर्मयोगेनैव मनइन्द्रियजयलाभात्। तथा च मिथ्याचारादेव कर्मयोगी विशिष्यते। ज्ञाननिष्ठस्तु कर्मयोगिनो विशिष्यते, यथा पश्वादेर्मनुष्यो, मनुष्याद् देवः इति॥७॥
+सिद्धान्ते तु आत्मावलोकनस्यैव मोक्षत्वान् मुमुक्षुणा कर्म-योगिना सम्पाद्य एवावश्यं ज्ञान-योगः, ज्ञानयोगनिष्पाद्यत्वादात्माव- लोकनस्य।  
+अतो न [^१_१६६]योगान्यतरस्य वैयर्थ्यम् , नापि योगयोः सम-प्राधान्यम् , नापि ज्ञान-योगे प्रमाद-सम्भावना,  
+कर्मयोगेनैव मन इन्द्रिय-जयलाभात्।  
+तथा च मिथ्या-चाराद् एव कर्म-योगी विशिष्यते।  
+ज्ञान-निष्ठस् तु कर्म-योगिनो विशिष्यते,  
+यथा पश्वादेर् मनुष्यो, मनुष्याद् देवः इति॥७॥
 
-[^१_१६६]: योगयोरन्यतरस्येत्यर्थः। 
+[^१_१६६]: योगयोर् अन्यतरस्येत्यर्थः। 
 
 [[१६६]]
 </details>
@@ -213,14 +440,24 @@ But whoso, restraining the senses by mind, O Arjuna, engages in Karma-Yoga, unat
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-यस्त्विति । तुशब्दः पूर्वस्मादस्य श्रेष्ठत्वद्योतनार्थः । यस्त्वनात्मज्ञो मुमुक्षुर्विचक्षणः कर्मसंन्यासम्कृत्वैव चक्षुरादीनीन्द्रियाणि रागद्वेषादिदोषाणां गोचराणि न भवेयुर्यथा तथान्तर्नियम्य स्वयमसक्तः फलाभिसंधिरहितो भूत्वेश्वरार्पणबुद्ध्या कर्मेन्द्रियैर्वागादिभिः कर्मयोगं श्रौतं स्मार्तं वारभते श्रद्धया चित्तशुद्ध्यै करोति स विशिष्यते मोक्षसाधनीभूतकर्मयोगनिष्ठत्वात्कर्मयोगी पूर्वोक्तदाम्भिककर्मसंन्यासापेक्षया श्रेष्ठ इत्यर्थः ।  
-मुमुक्षोर्नैष्कर्म्यसिद्धये मिथ्याचारत्वादौ निवृत्तये चावश्यं कर्म कर्तव्यमिति सूचयितुमाह—
+यस्त्विति ।  
+तुशब्दः पूर्वस्माद् अस्य श्रेष्ठत्वद्योतनार्थः ।  
+यस्त्वनात्मज्ञो मुमुक्षुर्-विचक्षणः कर्म-संन्यासम्कृत्वैव चक्षुरादीनीन्द्रियाणि राग-द्वेषादि-दोषाणां गोचराणि न भवेयुर् यथा तथान्तर्-नियम्य  
+स्वयम् असक्तः फलाभिसंधि-रहितो भूत्वेश्वरार्पण-बुद्ध्या कर्मेन्द्रियैर् वागादिभिः कर्मयोगं श्रौतं स्मार्तं वारभते श्रद्धया चित्त-शुद्ध्यै करोति स विशिष्यते  
+मोक्षसाधनी-भूत-कर्मयोग-निष्ठत्वात्  
+कर्म-योगी पूर्वोक्त-दाम्भिक-कर्म-संन्यासापेक्षया श्रेष्ठ इत्य् अर्थः ।  
+मुमुक्षोर् नैष्कर्म्य-सिद्धये मिथ्या-चारत्वादौ निवृत्तये चावश्यं कर्म कर्तव्यम् इति सूचयितुमाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यस्त्विति । हे अर्जुन ! तुशब्दो निष्कामकर्मोधिकारिताप्रदर्शनार्थः । यः कर्माधिकारी मनसा शब्दादिविषयेभ्यः श्रोत्रादिज्ञानेन्द्रियाणि संयम्य वागादिभिः कर्मेन्द्रियैः कर्मयोगम् असक्तः कर्मफलाभिलाषरहितः सन् आरभते स पुरुषो मिथ्याऽऽचारात् विशिष्यते ; उत्कृष्ट इत्यर्थः ।  
-ज्ञानतद्धेतुचित्तशुद्धिविकलानां कर्मसंन्यासापेक्षया कर्तव्यं कर्म भोक्तव्यं तत्फलमिति फलाभिसंधिपूर्वकं वा कर्मकरणमेव श्रेय इत्याह-
+यस्त्विति ।  
+हे अर्जुन ! तुशब्दो निष्काम् अकर्मोधिकारिता-प्रदर्शनार्थः ।  
+यः कर्माधिकारी मनसा शब्दादि-विषयेभ्यः श्रोत्रादि-ज्ञानेन्द्रियाणि संयम्य  
+वागादिभिः कर्मेन्द्रियैः कर्मयोगम् असक्तः कर्म-फलाभिलाष-रहितः सन् आरभते स पुरुषो मिथ्याऽऽचारात् विशिष्यते ; उत्कृष्ट इत्य् अर्थः ।  
+ज्ञान–तद्धेतुचित्त-शुद्धि-विकलानां कर्म-संन्यासापेक्षया कर्तव्यं कर्म भोक्तव्यं  
+तत् फलम् इति फलाभिसंधि-पूर्वकं वा कर्म-करणम् एव श्रेय इत्याह-
+</details>
 </details>
 </details>
 
@@ -454,3 +691,23 @@ But he, O Arguna! who restraining his senses by his mind. and being free from at
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P198]] SLOKAM 7  
+यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन।  
+कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते॥  
+ya: tu indriyANi manasA niyamya Arabhate arjuna ।  
+karmendriyai: karmayogam asakta: sa visishyate ॥  
+Meaning:  
+
+Oh Arjuna, One who controls the indriyAs with his mind and starts karma yoga with his organs of action he excels all.
+
+Comments: Since it is not possible to stop doing action one should act, but the same actions must be transformed into karma yoga. Whatever one has been doing, according to his nature and position, as his duty, should now be done giving up attachment. This is the karma yoga and the first step towards the final freedom from bondage.
+
+We should remember that the Gita is meant for the man of the world and not for the recluse. Arjuna wanted to abandon karma which is impossible because he was not mentally ready for it and hence KrshNa tells him how to transform the same karma into nishkAmakarma.
+
+Control of the senses must come from within through the mind. When the indriyas are controlled it means that the indriyAs will be functioning as before but the impact of the sense objects is not there. When one sees something desirable the eye receives the sensation but it does not affect the mind. This is what is meant by controlling the indriyAs by the mind.
+
+One who does the karma yoga with his karmendriyAas with detachment is the [[P199]] karma yogi. But this includes j~nAnendriyAs as well as karmendriyAs cannot function without the former. j~nAnendriyAs, namely, eyes, ears, tongue, skin and nose receive the sensations from the sense objects and the karmendriyAs, hands, feet, organs of procreation and excretion, and the tongue (which is both because we speak as well as taste with the tongue) act accordingly.
+</details>

@@ -16,9 +16,17 @@ title = "25 महर्षीणाम् भृगुरहम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 महर्षीणां भृगुरहं गिरामस्म्येकमक्षरम्।  
 यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः॥10.25॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+महर्षीणां भृगुरहं गिरामप्येकमक्षरम्।  
+यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः॥10.25॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,219 @@ title = "25 महर्षीणाम् भृगुरहम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.25॥ महर्षीणां मरीच्यादीनां **भृगुर् अहम्** अर्थाभिधायिनः शब्दा गिरः; तासाम् **एकम् अक्षरं** प्रणवो ऽहम् अस्मि **यज्ञानाम्** उत्कृष्टः **जपयज्ञो ऽस्मि;** पर्वतमात्राणां हिमवान् अहम्।
-</details>
+॥10.25॥ महर्षीणां मरीच्यादीनां **भृगुर् अहम्।**
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥10.25॥ देवर्षीणां मुनीनाम् \[10।2637\] इत्यादेर्वक्ष्यमाणत्वादत्र महच्छब्देन विशेषणाच्चमहर्षीणाम् इति ऋषिगणविशेषो विवक्षित इत्यभिप्रायेणमरीच्यादीनामित्युक्तम्। गिराम् इति न शब्दमात्रं विवक्षितं समुद्रघोषादिषु तत्प्रयोगाभावात्। अत एव नाक्षरमात्रम्अक्षराणामकारोऽस्मि \[10।33\] इति पृथग्वक्ष्यमाणत्वाच्च। तत एवएकमक्षरम् इत्यप्यकारव्यतिरिक्तविषयम्। ओमित्येकाक्षरं ब्रह्म \[8।13\] इत्यादिषु प्रणवेऽप्येकशब्दविशेषितोऽक्षरशब्दः प्रयुक्त इत्यभिप्रायेणाह -- अर्थाभिधायिन इति। अर्थाभिधायिषु प्रणवस्योत्कर्षः सर्वोत्कृष्टार्थाभिधायित्वादिना शङ्कुना पर्णानामिव सर्वासां वाचां प्रणवेन सन्तृण्णत्वश्रुतेश्च \[छां.उ.2।23।3\] यज्ञेषु जपयज्ञस्य प्राशस्त्यमन्यत्र सिद्धंविधियज्ञाज्जपयज्ञो विशिष्टो दशभिर्गुणैः \[मनुः2।85\] इति। किञ्चकुर्याद्धृतपशुं (वापि) कुर्यात्पिष्टपशुं तथा। न त्वेव तु वृथा हन्तुं पशुमिच्छेत्क(दाचन) थञ्चन \[मनुः5।37\] इतिपशुयज्ञैः कथं हिंस्रैर्मादृशो यष्टुमर्हति। हिंसात्मकैस्तु किं तस्य यज्ञैः कार्यं महात्मनः। प्रस्वापे च प्रबोधे च पूजितो येन केशवः इत्यादिवचनबलादहिंसात्मकयज्ञानर्हाणां हिंसात्मकयज्ञानुज्ञानम्। तत्रापि विधितः प्रवृत्तेः अपकारानभिसन्धानादुपकारश्रुतेर्देवताप्रीणनत्वाच्च न प्रत्यवायः। फलार्थिनां तु तत्फलमल्पमस्थिरं दुःखमिश्रं च। अहिंसात्मकास्तु यज्ञा विशिष्टाधिकारिसाध्याः भगवतोऽतिप्रीणनत्वादपवर्गप्रत्यासन्नाः। अत एव ह्युपरिचरादयः पिष्टपशुभिरिष्टवन्तः। एवमितरेषु यज्ञेषु हिंसादिप्रसङ्गोऽधिकारिविशेषादिना विषयव्यवस्थापनमित्यादिर्महान् क्लेशः जपयज्ञे तु तत्प्रसङ्गाभावादव्याक्षेपेणार्थप्रतीत्या सबीजयोगद्वारा समाधौ सहसा निवेशनाच्च यज्ञान्तरेभ्यो जपयज्ञः प्रशस्ततमः सर्वाश्रमसाधारण्यात्जप्ये(नैव) नापि तु संसिद्ध्येद्ब्राह्मणो नात्र संशयः। कुर्यादन्यन्न वा कुर्यान्मैत्रो ब्राह्मण उच्यते \[मनुः2।87\] इति विधुरादेरपि सिद्धिहेतुत्वाच्च। पर्वतविशेषाणां पूर्वमुक्तत्वात् (23) वृक्षाणां वक्ष्यमाणत्वाच्च (26) तदुभयव्यवच्छेदार्थं हिमवतः शैलराजत्वप्रसिद्ध्यनुरोधार्थं चोक्तम्पर्वतमात्राणामिति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.25 Of great seers like Marici etc., I am Bhrgu. Words are sounds that convey meaning. Of such words, I am the single-lettered word Pranava (Or Om). Of the sacrifices, I am the sacrifice of Japa (sacred formula silently repeated) which is the most prominent form of sacrificial offerings. Of immovables or mountains, I am the Himalaya.
+10.25 Of great seers like Marici etc., I am Bhrgu.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.25॥ "देवर्षीणां" \[10।26\], "मुनीनाम्" \[10।37\] इत्यादेर् वक्ष्यमाणत्वाद् अत्र महच्-छब्देन विशेषणाच् च **महर्षीणाम्** इति ऋषि-गण-विशेषो विवक्षित इत्य् अभिप्रायेण **मरीच्यादीनाम्** इत्य् उक्तम्।
+</details>
+</details>
+
+अर्थाभिधायिनः शब्दा गिरः; तासाम् **एकम् अक्षरं** प्रणवो ऽहम् अस्मि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Words are sounds that convey meaning. Of such words, I am the single-lettered word Pranava (Or Om).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**गिराम्** इति न शब्द-मात्रं विवक्षितं, समुद्र-घोषादिषु तत्-प्रयोगाभावात्।  
+अत एव नाक्षर-मात्रम्, "अक्षराणाम् अकारो ऽस्मि" \[10।33\] इति पृथग् वक्ष्यमाणत्वाच् च।  
+तत एव **एकम् अक्षरम्** इत्य् अप्य् अकार-व्यतिरिक्त-विषयम्।  
+"ओम् इत्य् एकाक्षरं ब्रह्म" \[8।13\] इत्यादिषु प्रणवे ऽप्य् एक-शब्द-विशेषितो ऽक्षर-शब्दः प्रयुक्त इत्य् अभिप्रायेणाह -- **अर्थाभिधायिन** इति।  
+अर्थाभिधायिषु प्रणवस्योत्कर्षः सर्वोत्कृष्टार्थाभिधायित्वादिना, "शङ्कुना पर्णानाम् इव सर्वासां वाचां प्रणवेन सन्तृण्णत्व"-श्रुतेश् च \[छां.उ.2।23।3\]।
+</details>
+</details>
+
+**यज्ञानाम्** उत्कृष्टो **जप-यज्ञो ऽस्मि;**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of the sacrifices, I am the sacrifice of Japa (sacred formula silently repeated) which is the most prominent form of sacrificial offerings.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+यज्ञेषु जप-यज्ञस्य प्राशस्त्यम् अन्यत्र सिद्धं --  
+
+> विधि-यज्ञाज् जप-यज्ञो विशिष्टो दशभिर् गुणैः \[मनुः 2।85\]  
+
+इति।  
+
+किञ्च --  
+
+> कुर्याद् घृत-पशुं (वापि) कुर्यात् पिष्ट-पशुं तथा।  
+> न त्व् एव तु वृथा हन्तुं पशुम् इच्छेत् क(दाचन) थञ्चन \[मनुः 5।37\]  
+
+इति  
+
+> पशु-यज्ञैः कथं हिंस्रैर् मादृशो यष्टुम् अर्हति।  
+> हिंसात्मकैस् तु किं तस्य यज्ञैः कार्यं महात्मनः।  
+> प्रस्वापे च प्रबोधे च पूजितो येन केशवः  
+
+इत्यादि-वचन-बलाद् अहिंसात्मक-यज्ञानर्हाणां हिंसात्मक-यज्ञानुज्ञानम्।  
+तत्रापि विधितः प्रवृत्तेः, अपकारानभिसन्धानाद्, उपकार-श्रुतेर्, देवता-प्रीणनत्वाच् च न प्रत्यवायः।  
+फलार्थिनां तु तत्-फलम् अल्पम् अस्थिरं दुःख-मिश्रं च।  
+अहिंसात्मकास् तु यज्ञा विशिष्टाधिकारि-साध्याः, भगवतो ऽतिप्रीणनत्वाद् अपवर्ग-प्रत्यासन्नाः।  
+अत एव ह्य् उपरिचरादयः पिष्ट-पशुभिर् इष्टवन्तः।  
+
+एवम् इतरेषु यज्ञेषु हिंसादि-प्रसङ्गो, ऽधिकारि-विशेषादिना विषय-व्यवस्थापनम् इत्यादिर् महान् क्लेशः;  
+जप-यज्ञे तु तत्-प्रसङ्गाभावाद्, अव्याक्षेपेणार्थ-प्रतीत्या स-बीज-योग-द्वारा समाधौ सहसा निवेशनाच् च यज्ञान्तरेभ्यो जप-यज्ञः प्रशस्ततमः -- सर्वाश्रम-साधारण्यात्,  
+
+> जप्ये(नैव) नापि तु संसिद्ध्येद् ब्राह्मणो न अत्र संशयः।  
+> कुर्याद् अन्यन् न वा कुर्यान् मैत्रो ब्राह्मण उच्यते \[मनुः 2।87\]  
+
+इति विधुरादेर् अपि सिद्धि-हेतुत्वाच् च।
+</details>
+</details>
+
+पर्वत-मात्राणां हिमवान् अहम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of immovables or mountains, I am the Himalaya.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पर्वत-विशेषाणां पूर्वम् उक्तत्वात् (23), वृक्षाणां वक्ष्यमाणत्वाच् च (26), तद्-उभय-व्यवच्छेदार्थं हिमवतः शैल-राजत्व-प्रसिद्ध्य्-अनुरोधार्थं चोक्तं -- **पर्वत-मात्राणाम्** इति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Of Maharshis, I am Bhṛigu; of speech, the monosyllable (AUṀ); of sacrifices, I am the sacrifice of japa; of the stationaries, Himālaya.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P57]] Sloka 10.25
+
+महर्षीणां  
+महर्षीणां भृगुरहं  
+भृगुरहं  
+भृगुरहं गिरामस्म्येकमक्षरम्  
+गिरामस्म्येकमक्षरम्  
+गिरामस्म्येकमक्षरम् ।  
+यज्ञानां  
+यज्ञानां जपयज्ञोऽस्मि  
+जपयज्ञोऽस्मि  
+जपयज्ञोऽस्मि स्थावराणांस्  
+थावराणांस्  
+थावराणां हिमालयः  
+हिमालयः  
+हिमालयः ।।।।।।।। 25 ॥  
+25 ॥  
+महर्षीणां Among Maharshis भृगुरहं I am Bhrugu maharshi. गिराम् Among words एकम् अक्षरम् अस्मि I  
+am the Pranava which has one syllable. यज्ञानां जपयज्ञोऽस्मि Among Yajnas, I am the Japayajna. स्  
+थावराणां हिमालय: Among mountains I am the Himalaya.  
+महर्षीणां  
+महर्षीणां मरीच्यादीनां  
+मरीच्यादीनां  
+मरीच्यादीनां भृगुः  
+भृगुः  
+भृगुः अहम्  
+अहम्  
+अहम् । अर्थाभिधायिनः  
+अर्थाभिधायिनः  
+अर्थाभिधायिनः शब्दा  
+शब्दा  
+शब्दा गिरः  
+गिरः  
+गिरः, , , , तासाम्  
+तासाम्  
+तासाम् एकाक्षरं  
+एकाक्षरं  
+एकाक्षरं प्रणवः  
+प्रणवः  
+प्रणवः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि । यज्ञानाम्  
+यज्ञानाम्  
+यज्ञानाम् उत्कृष्टो  
+उत्कृष्टो  
+जपयज्ञः  
+जपयज्ञः अस्मि  
+अस्मि  
+अस्मि । पर्वतमात्राणां  
+पर्वतमात्राणां  
+पर्वतमात्राणां हिमवान्  
+हिमवान्  
+हिमवान् अहम्  
+अहम्  
+अहम् ।  
+
+Among great seers such as Marichi and others, I am Bhrugu.
+
+Among great seers such as Marichi and others, I am Bhrugu. गिर  
+गिर  
+गिर: means sounds that are  
+
+: means sounds that are meaningful. Among such words I am Pranava which is a single meaningful. Among such words I am Pranava which is a single-lelelelettered word. Among sacrifices, ttered word. Among sacrifices, I am the Japayajna which is paramount. Among mountains without peaks, I am the Himalaya.
+
+महर्षीणां मरीच्यादीनां भृगुः अहम् – In the next sloka देवर्षीणाम् is told. In 37th, मुनीनाम् is told. So the  
+meaning of महर्षि here is commented as a specific group of seers and hence मरीच्यादीनाम् is the  
+
+bhashya.
+
+Page 57 of 77
+
+[[P58]] अर्थाभिधायिनः शब्दा गिरः, तासाम् एकाक्षरं प्रणवः अहम् अस्मि – Meaning of गिराम् is not mere sound.  
+Becaue such usage is not seen in respect of sound made by Ocean etc. That is told as घोष –  
+
+mere sound which does not having meaning. So it is not mere single letter among words and
+
+also because the category of letters is going to be addressed separately as अक्षराणामकारोस्मि.  
+And the usage of अक्षर in the sense of one word is found in ओमित्येकाक्षरं ब्रह्म (गी. 8-13). So it is  
+
+commented as Pranava. And the Pranava is paramount among meaningful words as it denotes
+
+the Supreme Object which is ParaBrahman. Shruti says यद्वेदादौ स्वर: प्रोक्त: वेदान्ते च प्रतिष्ठित: तस्य  
+प्रकृतिलीनस्य य: पर: स महेश्वर:. The pranava is the root of all words and अकार is the root of pranava.  
+Since अकार denotes Brahman, all words denote Brahman. So pranava has that utkarsha.  
+Chandogya says about the greatness of Omkaara – तद्यथा शङ्कुना सर्वाणिपर्णानि सन्तृण्णानि एवम्  
+ओङ्कारेण सर्वा वाक् सन्तृण्णा (छा.2-23-3) – just as all leaves are held together by their midribs, all  
+
+speech is held together by ‘OM’.
+
+यज्ञानाम् उत्कृष्टो जपयज्ञः अस्मि – The Japayajna is superior among all yajnas as told by manu,  
+विधियज्ञाज्जपयज्ञो विशिष्टो दशभिर्गुणै: (मनु. 2-85).  
+And Manu says, कुर्यात् घृतपशुं संख्येसङ्गे कुर्यात्पिष्टपशुं तथा । न त्वेव तु वृथा हन्तुं पशुमिच्छेत् कथंचन (मनु. 5-  
+37). In Bharata, पशुयज्ञै: कथं हिस्रै: मादृशो यष्टुमर्हति (म.भा.मो.175-34),  
+हिसात्मकैस्तु किं तस्य यज्ञै: कार्यं महात्मन: । प्रस्वापे च प्रबोधे च पूजितो येन केशव: ॥  
+
+All these pramanas say that Yajna performed without causing injury is the best form of Yajna.
+
+Though it is said in Veda that न वा उ वे तन्म्रियसे नरिष्यसि । देवान् इदेषि पथिभि: सुगेभि: यत्र यन्ति सुकृतो  
+नापि दुष्कृत: etc. So there is no प्रत्यवाय but the fruits gained are meager, short-lived and mixed  
+
+with grief only. While the Japayajna is for special category of seekers and it is most dear to
+
+Bhagavan and one can gain Liberation also through that. That is why sages like उपरिचरवसु  
+performed sacrifices with animals made of floor or पिष्टपशु. And the Japayajna is supreme  
+because it can lead one to meditation easily and is common to all आश्रमs unlike other sacrifices  
+which are allowed for specific आश्रमs only. Manu says, जप्येनैव तु संसिध्येत् ब्राह्मणो नात्र संशय: ।  
+कुर्यादन्यन्न वा कुर्यान्मैत्रो ब्राह्मण उच्यते (मनु. 2-17).  
+
+Page 58 of 77
+
+[[P59]] पर्वतमात्राणां हिमवान् अहम् – Himavan is well known as king among mountains and since वृक्षs are  
+going to be told and शिखरिs were already told, it is commented as पर्वतमात्राणाम्.
 </details>
 </details>
 
@@ -52,6 +255,14 @@ title = "25 महर्षीणाम् भृगुरहम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/25_maharShINAm_bhRgu.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.25॥ --,**महर्षीणां भृगुः अहम्।  
+गिरां** वाचां पद-लक्षणानाम् **एकम् अक्षरम्** ओंकारः **अस्मि।  
+यज्ञानां जप-यज्ञः अस्मि; स्थावराणां** स्थिति-मतां **हिमालयः**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.25॥ --,**महर्षीणां भृगुः अहम्। गिरां** वाचां पदलक्षणानाम् **एकम् अक्षरम्** ओंकारः **अस्मि। यज्ञानां जपयज्ञः अस्मि; स्थावराणां** स्थितिमतां **हिमालयः**॥
@@ -74,11 +285,12 @@ Japa. Sthavaranam, of the immovables, I am the Himalaya.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.25॥ एकमित्योंकारस्य ब्रह्मप्रतीकत्वेन तदभिधानत्वेन च
-प्रधानत्वमुच्यते। जपयज्ञस्य यज्ञान्तरेभ्यो हिंसादिराहित्येन
-प्राधान्यमुपेत्याह -- **यज्ञानामिति।** शिखरवतामुच्छ्रितानां पर्वतानां
-मध्ये मेरुरहमित्युक्तेऽपि स्थितिशीलानां तेषामेव
-हिमवान्पर्वतराजोऽस्मीत्यर्थभेदं गृहीत्वाह -- **स्थितिमतामिति।**
+॥10.25॥ एकमित्यों-कारस्य ब्रह्म-प्रतीकत्वेन तद् अभिधानत्वेन च
+प्रधानत्वमुच्यते।  
+जपयज्ञस्य यज्ञान्तरेभ्यो हिंसादि-राहित्येन
+प्राधान्यम् उपेत्याह -- **यज्ञानाम् इति।** शिखरवतामुच्छ्रितानां पर्वतानां
+मध्ये मेरुरहमित्युक्ते ऽपि स्थिति-शीलानां तेषामेव
+हिमवान् पर्वतराजो ऽस्मीत्य्-अर्थ-भेदं गृहीत्वाह -- **स्थिति-मताम् इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -89,23 +301,39 @@ Japa. Sthavaranam, of the immovables, I am the Himalaya.
 
 <details><summary>धनपतिः</summary>
 
-॥10.25॥ गिरां वाक्यपदलक्षणानां एकमक्षरर्मोकारोऽस्मि। स्थावराणां
-स्थितिमताम्।
+॥10.25॥ गिरां वाक्य–पद-लक्षणानां एकम् अक्षरर्मोकारो ऽस्मि।  
+स्थावराणां
+स्थिति-मताम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.25॥ महर्षीणां सप्त ब्रह्मणां मध्ये भृगुरतितेजस्वित्वादहम्। गिरां
-वाचां पदलक्षणानां मध्ये एकमक्षरं पदमोंकारोऽहमस्मि। यज्ञानां मध्ये
-जपयज्ञो हिंसादिदोषशून्यत्वेनात्यन्तशोधकोऽहमस्मि। स्थावराणां स्थितिमतां
-मध्ये हिमालयोऽहम्। शिखरवतां मध्ये हि मेरुरहमित्युक्तमतः स्थावरत्वेन
-शिखरवत्त्वेन चार्थभेदाददोषः।
+॥10.25॥ महर्षीणां सप्त ब्रह्मणां मध्ये भृगु-रतितेजस्वित्वाद् अहम्।  
+गिरां
+वाचां पद-लक्षणानां मध्ये एकम् अक्षरं पदमोंकारो ऽहमस्मि।  
+यज्ञानां मध्ये
+जपयज्ञो हिंसादि-दोष-शून्यत्वेनात्यन्त-शोधको ऽहमस्मि।  
+स्थावराणां स्थिति-मतां
+मध्ये हिमालयो ऽहम्।  
+शिखरवतां मध्ये हि मेरुर् अहम् इत्युक्तमतः स्थावरत्वेन
+शिखरवत्त्वेन चार्थभेदाद् अदोषः।
 </details>
-
 
 <details><summary>रामरायः - २५</summary>
 
-महर्षीणामिति। महर्षयो मरीच्यादयः, तन्मध्ये भृगोरुत्कर्षः, पादे शिवफालनेत्रप्रभावापहारिनेत्रवत्त्वात् , त्रिलोकजनन्या लक्ष्म्याः एतस्मादाविर्भावाद्वा। ओङ्कारस्य पदत्वेन वाक्यत्वाभावाद् वाचां निर्धारणमस्य न सम्भवतीत्यभिप्रेत्याह— पदलक्षणानामिति। पदस्वरूपाणां गिराम् , पदानामित्यर्थः। गीर्यन्ते उच्यन्त इति गिरः इति व्युत्पत्त्या गीःशब्दस्यापि पदवाचकत्वादिति भावः। ‘ओमित्येकाक्षरं ब्रह्मे’ति श्रुतेरेकमक्षरं प्रणव एवेत्याह— ओङ्कार इति। ओङ्कारस्य शब्दत्वाच्छब्दानां मध्ये निर्धारणमस्येति बोध्यम्। ब्रह्मप्रतीकत्वाद् ब्रह्मवाचकत्वाच्च प्राशस्त्यमोङ्कारस्येति भावः। यज्ञा द्रव्ययज्ञादयः; जपयज्ञः प्रणवजपादिलक्षणयज्ञः। तस्य चित्तशुद्धिं प्रत्यन्तरङ्गत्वेन हिंसारहितत्वेन द्रव्यार्जनादिकायक्लेशानावहत्वेन च प्राशस्त्यम्। स्थावराः शिखररहिताः पर्वताः॥२५॥
+महर्षीणाम् इति।  
+महर्षयो मरीच्यादयः, तन्-मध्ये भृगोर् उत्कर्षः, पादे शिव-फालनेत्र-प्रभावापहारिनेत्रवत्त्वात् , त्रिलोक-जनन्या लक्ष्म्याः एतस्माद् आविर्भावाद् वा।  
+ओङ्कारस्य पदत्वेन वाक्यत्वाभावाद् वाचां निर्धारणम् अस्य न सम्भवतीत्यभिप्रेत्याह— पद-लक्षणानाम् इति।  
+पद-स्वरूपाणां गिराम् , पदानाम् इत्यर्थः।  
+गीर्यन्ते उच्यन्त इति गिरः इति व्युत्पत्त्या  
+गीःशब्दस्यापि पद-वाचकत्वाद् इति भावः।  
+‘ओमित्येकाक्षरं ब्रह्मे’ति श्रुतेर् एकम् अक्षरं प्रणव एवेत्याह— ओङ्कार इति।  
+ओङ्कारस्य शब्दत्वाच् छब्दानां मध्ये निर्धारणम् अस्येति बोध्यम्।  
+ब्रह्म-प्रतीकत्वाद् ब्रह्म-वाचकत्वाच् च प्राशस्त्यम् ओङ्कारस्येति भावः।  
+यज्ञा द्रव्य-यज्ञादयः; जपयज्ञः प्रणवजपादि-लक्षण-यज्ञः।  
+तस्य चित्तशुद्धिं प्रत्यन्तरङ्गत्वेन  
+हिंसारहितत्वेन द्रव्यार्जनादिकाय-क्लेशानावहत्वेन च प्राशस्त्यम्।  
+स्थावराः शिखर-रहिताः पर्वताः॥२५॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -115,13 +343,23 @@ Of the Great Rishis I am Bhrigu; of words I am the one syllable 'Om;' of offerin
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-महर्षीणामिति । गिरामर्थवाचकपदानां मध्ये एकाक्षरं प्रणवोऽहम् । स्थावराणामचलानां मध्ये हिमालयोऽहम् ।
+महर्षीणाम् इति ।  
+गिराम् अर्थ-वाचक-पदानां मध्ये एकाक्षरं प्रणवो ऽहम् ।  
+स्थावराणाम् अचलानां मध्ये हिमालयो ऽहम् ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-महर्षीणामिति । महान्तश्च ते मन्त्रद्रष्टारः ऋषयश्चेति महर्षयः । तेषां मध्ये भृगुरहमस्मीत्याह—भृगुरिति । गिरां पदात्मिकानां वाचां मध्ये प्रणवो ऽस्मीत्याह—एकमक्षरमिति । ओंकाराख्यस्यैकाक्षरस्य ब्रह्मप्रतीकत्वेन तदभिधानत्वेन प्रधानत्वात् । वाक्कायनिर्वर्त्यानां ज्योतिष्टोमादियज्ञानां मनोनिर्वर्त्ययज्ञो ऽस्मीत्याह — जपयज्ञो ऽस्मीति । तस्याहिंसाऽत्मकत्वेन सर्वयज्ञेभ्यः श्रेष्ठत्वात् । स्थिरासनानां हिमवानस्मीत्याह — हिमालय इति ।  
-अश्वत्थनारदचित्ररथकपिला मद्भूतित्वेनोपासनीया इत्याह—
+महर्षीणाम् इति ।  
+महान्तश् च ते मन्त्र-द्रष्टारः ऋषयश् चेति महर्षयः ।  
+तेषां मध्ये भृगुरहमस्मीत्याह—भृगुरिति ।  
+गिरां पदात्मिकानां वाचां मध्ये प्रणवो ऽस्मीत्याह—एकमक्षरमिति ।  
+ओंकाराख्यस्यैकाक्षरस्य ब्रह्म-प्रतीकत्वेन तद् अभिधानत्वेन प्रधानत्वात् ।  
+वाक्-काय-निर्वर्त्यानां ज्योतिष्टोमादियज्ञानां मनो-निर्वर्त्य-यज्ञो ऽस्मीत्याह — जपयज्ञो ऽस्मीति ।  
+तस्याहिंसाऽत्मकत्वेन सर्व-यज्ञेभ्यः श्रेष्ठत्वात् ।  
+स्थिरासनानां हिमवानस्मीत्याह — हिमालय इति ।  
+अश्वत्थनारद्–अचित्र-रथ-कपिला मद्-भूतित्वेनोपासनीया इत्याह—
+</details>
 </details>
 </details>
 
@@ -367,3 +605,21 @@ I am Bhrigu among the great sages. I am the single syllable (Om) among words.
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P177]] SLOKAM 25  
+महर्षीणां भृगुरहं गिरामस्म्येकमक्षरम्।  
+यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः॥  
+maharshINAm bhrugu: aham girAm asmi ekam aksharam ।  
+yaj~nAnAm japaya~jna: asmi sthAvarANAm himAlaya: ॥  
+Meaning:  
+
+I am Bhrgu among the great rshis and I am the single syllable ‘Om’ of the words. I am the japayaj~na among the yaj~nAs and the Himalayas among the immovable.
+
+Comments Bhrgu is one of the maharshis and the goddess Lakshmi incarnated as his daughter and has the name BhArgavi. He tested the trinity to know who is full of sattva and when the others got angry, Lord VishNu did not lose His composure even when Bhrgu kicked Him on His chest. He even bore the mark of the kick as SrIvatsa on His chest always. Bhrgu was a great devotee who only wanted to show the greatness of the Lord by his action.
+
+ekam aksharam, one syllable means the Omkara, or PraNava which of course is the most important and the svarUpa of the Lord. Which is why the Lord says I am the PraNava.
+
+Japa yaj~na is the yaj~na of meditation and referred to in chapter 4 as j~nAnayaj~na and extolled to be the best of all kinds of yaj~na. (Chapter4, sloka 33). This shows the importance of the mental worship over the material. In sloka 23, the Lord said He is the Meru among the mountains that have peaks. In this sloka, He says that He is the Himalayas among the immovable. There is [[P178]] no ambiguity here. There He has specified that among the SikharI, those mountains with peaks He is the Meru. Here, He mentions Himalayas as being one of the mountains in general. Meru is situated in heaven which no one can see and worship. Hence it could not be included among the mountains in general.
+</details>

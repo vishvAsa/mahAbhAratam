@@ -16,9 +16,11 @@ title = "36 असंयतात्मना योगो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/06_Atma-saMyama-yogaH_a/36_asaMyatAtmanA_yog.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 असंयतात्मना योगो दुष्प्राप इति मे मतिः।  
 वश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः॥6.36॥
+</details>
 </details>
 
 </div>
@@ -26,22 +28,74 @@ title = "36 असंयतात्मना योगो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/36_asaMyatAtmanA_yog.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥6.36॥**असंयतात्मना** अजितमनसा महता अपि बलेन **योगो दुष्प्राप** एव। **उपायतः** तु **वश्यात्मना** पूर्वोक्तेन मदाराधनरूपेण अन्तर्गतज्ञानेन कर्मणा जितमनसा यतमानेन अयम् एव समदर्शनरूपो योगः **अवाप्तुं शक्यः।  
-        
-अथनेहाभिक्रमनाशोऽस्ति (गीता 2।40) इत्यादौ एव श्रुतं योगमाहात्म्यं यथावत् श्रोतुम् अर्जुनः पृच्छति। अन्तर्गतात्मज्ञानतया योगशिरस्कतया च हि कर्मयोगस्य माहात्म्यं तत्रोदितं तच्च योगमाहात्म्यम् एव**
+॥6.36॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः - पूर्वश्लोक-सङ्गतिः (6.35)</summary>
+
+॥6.35॥ अथार्जुनेन कण्ठोक्तम् अनुवदन् बुभुत्सितम् उपायं श्लोक-द्वयेनाह भगवान्।  
+तत्र "**दुर्निग्रहं चलम्**" इति पद-द्वयम् अर्जुनोक्त-प्रतिज्ञा-हेत्व्-अनुवाद-रूपम् आह -- **चल-स्वभावतये**ति।  
+**असंशयम्** इत्य् एतत् "सत्यम्" इतिवद् अर्धाङ्गीकार-परम्।  
+तु-शब्दाभिप्रेतं विशेषं दर्शयति -- **तथापी**ति।  
+अनुकूलतया ऽभ्यासो हि तत्र प्रावण्य-हेतुः स्याद् इत्य् अभ्यास-विशेषं तत्-फलं च व्यनक्ति -- **आत्मन** इति।  
+नित्यत्व-ज्ञानत्वानन्दत्वाकर्म-वश्यत्वामलत्वादयो ऽत्र गुणाः।  
+**कथञ्चिद्** इत्य् अवधानार्थम्।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+<details><summary>वेङ्कटनाथः</summary>
 
-॥ 6.36अथार्जुनेन कण्ठोक्तमनुवदन् बुभुत्सितमुपायं श्लोकद्वयेनाह भगवान्। तत्रदुर्निग्रहञ्चलम् इति पदद्वयमर्जुनोक्तप्रतिज्ञाहेत्वनुवादरूपमाहचलस्वभावतयेति। असंशयम् इत्येतत्सत्यमितिवदर्धाङ्गीकारपरम्। तुशब्दाभिप्रेतं विशेषं दर्शयतितथापीति। अनुकूलतयाऽभ्यासो हि तत्र प्रावण्यहेतुः स्यादित्यभ्यासविशेषं तत्फलं च व्यनक्तिआत्मन इति। नित्यत्वज्ञानत्वानन्दत्वाकर्मवश्यत्वामलत्वादयोऽत्र गुणाः। कथञ्चिदित्यवधानार्थम्। एवं मनसो ग्रहणोपाय उक्तः ततश्चएतस्याहं न पश्यामि 6।33 इत्युक्तमर्थं विषयविशेषे व्यवस्थापयति असंयत इति श्लोकेन। मनोनिग्रहप्रकरणत्वात् असंयतवश्यशब्दसमभिव्याहारसामर्थ्याच्चात्र आत्मशब्दो मनोविषयः। महाबाहुशब्दसम्बुद्धिसूचितमाहमहतापि बलेनेति। उपायेन तु यच्छक्यं न तच्छक्यं पराक्रमैः पं.तं. इति भावः। मे मतिः इत्यनेन निस्सन्देहत्वं विवक्षितमित्याहदुष्प्राप एवेति। उपायतस्तु वश्यात्मनेति व्याख्येयान्वयप्रदर्शनम्। तद्व्याख्यानम्पूर्वेत्यादि। उक्तलक्षणं कर्ममात्रं मनोनिग्रहोपायः अभ्यासवैराग्ये तु तस्यैवाङ्गतयोक्ते इति भावः यतमानेन योगमभ्यस्यतेत्यर्थः।
+॥6.36॥ एवं मनसो ग्रहणोपाय उक्तः; ततश् च "एतस्याहं न पश्यामि" [6।33] इत्य् उक्तम् अर्थं विषय-विशेषे व्यवस्थापयति -- **असंयत** इति श्लोकेन।
+</details>
 </details>
 
+**असंयतात्मना** अजित-मनसा महतापि बलेन **योगो दुष्प्राप** एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-6.36 Yoga is hard to attain even in spite of great efforts by one of unrestrained self, i.e., of unrestrained mind. But the same Yoga which is of the form of sameness of vision can be attained by proper means by one who is striving, whose 'mind is subdued,' i.e., by one whose mind is conered by works (Karma Yoga) taught before, which is of the nature of My worship and which includes within itself knowledge (Jnana). Then Arjuna puts estions in order to hear the greatness of Yoga, as it really is, which he has already heard about at the beginning of the teaching,
-'Here there is no loss of effort' (2.40). There the greatness of Karma Yoga as inclusive of knowledge of the self with Yoga as its culmination was taught. This alone is the real greatness of Yoga.
+Yoga is hard to attain even in spite of great efforts by one of unrestrained self, i.e., of unrestrained mind.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मनो-निग्रह-प्रकरणत्वाद् असंयत-वश्य-शब्द-समभिव्याहार-सामर्थ्याच् चात्र आत्म-शब्दो मनो-विषयः।  
+**महा-बाहु**-शब्द-सम्बुद्धि-सूचितम् आह -- **महतापि बलेने**ति।
+
+> उपायेन तु यच् छक्यं, न तच् छक्यं पराक्रमैः [पं.तं.]
+
+इति भावः।  
+**मे मतिः** इत्य् अनेन निस्-सन्देहत्वं विवक्षितम् इत्याह -- **दुष्प्राप एवे**ति।
+</details>
+</details>
+
+**उपायतस्** तु **वश्यात्मना** पूर्वोक्तेन मद्-आराधन-रूपेणान्तर्गत-ज्ञानेन कर्मणा जित-मनसा यतमानेनायम् एव सम-दर्शन-रूपो योगो **ऽवाप्तुं शक्यः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+But the same Yoga which is of the form of sameness of vision can be attained by proper means by one who is striving, whose 'mind is subdued,' i.e., by one whose mind is conered by works (Karma Yoga) taught before, which is of the nature of My worship and which includes within itself knowledge (Jnana).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**उपायतस् तु वश्यात्मने**ति व्याख्येयान्वय-प्रदर्शनम्।  
+तद्-व्याख्यानं **पूर्वे**त्यादि।  
+उक्त-लक्षणं कर्म-मात्रं मनो-निग्रहोपायः, अभ्यास-वैराग्ये तु तस्यैवाङ्गतयोक्ते इति भावः।  
+**यतमानेन** योगम् अभ्यस्यतेत्य् अर्थः।
+</details>
+</details>
+
+अथ "नेहाभिक्रम-नाशोऽस्ति" (गीता 2।40) इत्यादाव् एव श्रुतं योग-माहात्म्यं यथावत् श्रोतुम् अर्जुनः पृच्छति।  
+अन्तर्गतात्म-ज्ञानतया योग-शिरस्कतया च हि कर्म-योगस्य माहात्म्यं तत्रोदितं, तच् च योग-माहात्म्यम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Then Arjuna puts estions in order to hear the greatness of Yoga, as it really is, which he has already heard about at the beginning of the teaching, 'Here there is no loss of effort' (2.40). There the greatness of Karma Yoga as inclusive of knowledge of the self with Yoga as its culmination was taught. This alone is the real greatness of Yoga.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -55,6 +109,19 @@ title = "36 असंयतात्मना योगो"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/36_asaMyatAtmanA_yog.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥6.36॥ **असंयतात्मना** अभ्यास-वैराग्याभ्यामसंयतः  
+आत्मा अन्तःकरणं यस्य सो ऽयम् असंयतात्मा  
+तेन असंयतात्मना **योगो दुष्प्रापः** दुःखेन प्राप्यत **इति मे मतिः।** यस् तु पुनः वश्यात्मा अभ्यास-वैराग्याभ्यां वश्यत्वमापादितः आत्मा मनः यस्य सो ऽयं वश्यात्मा  
+तेन **वश्यात्मना तु यतता** भूयो ऽपि प्रयत्नं कुर्वता **शक्यः  
+अवाप्तुं** योगः **उपायतः** यथोक्ताद् उपायात्॥  
+तत्र योगाभ्यासाङ्गीकरणेन इह लोक-पर-लोक-प्राप्ति-निमित्तानि कर्माणि संन्यस्तानि योग-सिद्धि-फलं च मोक्ष-साधनं सम्यग्-दर्शनं न प्राप्तम् इति योगी  
+योग-मार्गात् मरण-काले चलित-चित्तः इति तस्य नाशम् आशङ्क्य  
+अर्जुन उवाच **अर्जुन उवाच**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥6.36॥ **असंयतात्मना** अभ्यासवैराग्याभ्यामसंयतः आत्मा अन्तःकरणं यस्य सोऽयम् असंयतात्मा तेन असंयतात्मना **योगो दुष्प्रापः** दुःखेन प्राप्यत **इति मे मतिः।** यस्तु पुनः वश्यात्मा अभ्यासवैराग्याभ्यां वश्यत्वमापादितः आत्मा मनः यस्य सोऽयं वश्यात्मा तेन **वश्यात्मना तु यतता** भूयोऽपि प्रयत्नं कुर्वता **शक्यः अवाप्तुं** योगः **उपायतः** यथोक्तादुपायात्॥ तत्र योगाभ्यासाङ्गीकरणेन इहलोकपरलोकप्राप्तिनिमित्तानि कर्माणि संन्यस्तानि योगसिद्धिफलं च मोक्षसाधनं सम्यग्दर्शनं न प्राप्तमिति योगी योगमार्गात् मरणकाले चलितचित्तः इति तस्य नाशमाशङ्क्य अर्जुन उवाच **अर्जुन उवाच**
@@ -91,77 +158,119 @@ ruined.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.36॥ संयतात्मनो योगप्राप्तिः सुलभेत्युक्त्वा व्यतिरेकं दर्शयति **यः
-पुनरिति।** व्यतिरेकोपन्यासपरं पूर्वार्धमनूद्य व्याकरोति **असंयतेति।**
-पूर्वोक्तान्वयव्याख्यानपरमुत्तरार्धं व्याचष्टे **यस्त्वित्यादिना।**
-अन्तःकरणस्य स्ववशत्वे सिद्धेऽपि वैराग्यादावास्थावता भवितव्यमित्याह
-**यततेति।** उपायो वैराग्यादिपूर्वको मनोनिरोधः।
+॥6.36॥ संयतात्मनो योग-प्राप्तिः सुलभेत्युक्त्वा व्यतिरेकं दर्शयति **यः
+पुनर् इति।** व्यतिरेकोपन्यास-परं पूर्वार्धम् अनूद्य व्याकरोति **असंयतेति।**
+पूर्वोक्तान्वय-व्याख्यान-परम् उत्तरार्धं व्याचष्टे **यस्त्वित्यादिना।**
+अन्तःकरणस्य स्व-वशत्वे सिद्धे ऽपि वैराग्याद् आवास्थावता भवितव्यम् इत्याह
+**यततेति।** उपायो वैराग्यादि-पूर्वको मनो-निरोधः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥6.36॥ असंयतात्मनाऽजितचित्तेन। वश्यात्मना जितचित्तेन।
-उपायतोऽभ्यासवैराग्यरूपात्।
+॥6.36॥ असंयतात्मना ऽजितचित्तेन।  
+वश्यात्मना जित-चित्तेन।
+उपायतो ऽभ्यास-वैराग्य-रूपात्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥6.36॥ असंयतं अभ्यासवैराग्याभ्यामनायत्तं चित्तं यस्य तेन
-आत्मौपम्येनेत्यनेनोक्तो योगो दुष्प्रापः प्राप्तुमशक्यः। वशीकृतचित्तेन
-तूपायतः अभ्यासवैराग्यरुपोपायात् भूयोऽपि यतता प्रयत्नं कुर्वता
-योगोऽवापुतुं प्राप्तुं शक्यः।
+॥6.36॥ असंयतं अभ्यास–वैराग्याभ्यामनायत्तं चित्तं यस्य तेन
+आत्मौपम्येनेत्यनेनोक्तो योगो दुष्प्रापः प्राप्तुमशक्यः।  
+वशी-कृत-चित्तेन
+तूपायतः अभ्यास-वैराग्य-रुपोपायात् भूयो ऽपि यतता प्रयत्नं कुर्वता
+योगो ऽवापुतुं प्राप्तुं शक्यः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.36॥ यत्तु त्वमवोचः प्रारब्धभोगेन कर्मणा तत्त्वज्ञानादपि प्रबलेन
-स्वफलदानाय मनसो वृत्तिषूत्पद्यमानासु कथं तासां निरोधः कर्तुं शक्य इति
-तत्रोच्यते उत्पन्नेऽपि तत्त्वसाक्षात्कारे
-वेदान्तव्याख्यानादिव्यासङ्गादालस्यादिदोषाद्वाऽभ्यासवैराग्याभ्यां न संयतो
-निरुद्ध आत्मान्तःकरणं येन तेनासंयतात्मना तत्त्वसाक्षात्कारवतापि योगो
-मनोवृत्तिनिरोधः दुष्प्रापः दुःखेनापि प्राप्तुं न शक्यते।
-प्रारब्धकर्मकृताच्चित्तचाञ्चल्यादिति चेत्त्वं वदसि तत्र मे मतिर्मम
-संमतिस्तत्तथैवेत्यर्थः। केन तर्हि प्राप्यते। उच्यते वश्यात्मना तु
-वैराग्यपरिपाकेन वासनाक्षये सति वश्यः स्वाधीनो विषयपारतन्त्र्यशून्य
-आत्मान्तःकरणं यस्य तेन। तुशब्दोऽसंयतात्मनो
-वैलक्षण्यद्योतनार्थोऽवधारणार्थो वा। एतादृशेनापि यतता यतमानेन वैराग्येण
-विषयस्रोतःखिलीकरणेऽप्यात्मस्रोतउद्धाटनार्थमभ्यासं प्रागुक्तं कुर्वता
-योगः सर्वचित्तवृत्तिनिरोधः शक्योऽवाप्तुम् चित्तचाञ्चल्यनिमित्तानि
-प्रारब्धकर्माण्यप्यभिमूय प्राप्तुं शक्यः। कथमतिबलवतामारब्धभोगानां
-कर्मणामभिभवः। उच्यते उपायतः उपायात्। उपायः पुरुषकारस्तस्य लौकिकस्य
-वैदिकस्य वा प्रारब्धकर्मापेक्षया प्राबल्यात्। अन्यथा लौकिकस्य
-कृष्यादिप्रयत्नस्य वैदिकानां ज्योतिष्टोमादिप्रयत्नस्य च वैयर्थ्यापत्तेः।
-सर्वत्र प्रारब्धकर्मसदसत्त्वविकल्पग्रासात्प्रारब्धकर्मसत्त्वे तत एव
-फलप्राप्तेः किं पौरुषेण प्रयत्नेन तदसत्त्वे तु सर्वथा फलासंभवात्किं
-तेनेति। अथ कर्मणः स्वयमदृष्टरूपस्य दृष्टसाधनसंपत्तिव्यतिरेकेण
-फलजननासमर्थत्वादपेक्षितः कृष्यादौ पुरुषप्रयत्न इति चेत्। योगाभ्यासेऽपि
-समं समाधानं तत्साध्याया जीवन्मुक्तेरपि सुखातिशयरूपत्वेन
-प्रारब्धकर्मफलान्तर्भावात्। अथवा यथा प्रारब्धकर्मफलं
-तत्त्वज्ञानात्प्रबलमिति कल्प्यते दृष्टत्वात्तथा तस्मादपि कर्मणो
-योगाभ्यासः प्रबलोऽस्तु शास्त्रीयस्य प्रयत्नस्य सर्वत्र ततः
-प्राबल्यदर्शनात्। तथाचाह भगवान्वसिष्ठःसर्वमेवेह हि सदा संसारे रघुनन्दन।
-सम्यक्प्रयुक्तात्सर्वेण पौरुषात्समवाप्यते॥ उच्छास्त्रं शास्त्रितं चेति
-पौरुषं द्विविधं स्मृतम् तत्रोच्छास्त्रमनर्थाय परमार्थाय शास्त्रितम्॥
-उच्छास्त्रं शास्त्रप्रतिषिद्धमनर्थाय नरकाय। शास्त्रितं
-शास्त्रविहितमन्तःकरणशुद्धिद्वारा परमार्थाय चतुर्ष्वर्थेषु परमाय
-मोक्षाय। शुभाशुभाभ्यां मार्गाभ्यां वहन्ती वासनासरित्। पौरुषेण प्रयत्नेन
-योजनीया शुभे पथि॥ अशुभेषु समाविष्टं शुभेष्वेवावतारय। स्वमनः पुरुषार्थेन
-बलेन बलिनां वर॥ द्रागभ्यासवशाद्याति यदा ते वासनोदयम्। तदाभ्यासस्य
-साफल्यं विद्धि त्वमरिमर्दन॥ इति। वासना शुभेति शेषः। संदिग्धायामपि भृशं
-शुभामेव समाहर। शुभायां वासनावृद्धौ तात दोषो न कश्चन॥ अव्युत्पन्नमना
-यावद्भवानज्ञाततत्पदः। गुरुशास्त्रप्रमाणैस्त्वं निर्णीतं तावदाचर॥ ततः
-पक्वकषायेण नूनं विज्ञातवस्तुना। शुभोऽप्यसौ त्वया त्याज्यो वासनौघो
-निराधिना॥ इति। तस्मात्साक्षिगतस्य संसारस्याविवेकनिबन्धनस्य
-विवेकसाक्षात्कारादपनयेऽपि प्रारब्धकर्मपर्यवस्थापितस्य चित्तस्य
-स्वाभाविकीनामपि वृत्तीनां योगाभ्यासप्रयत्नेनापनये सति जीवन्मुक्तः परमो
-योगी। चित्तवृत्तिनिरोधाभावे तु तत्त्वज्ञानवानप्यपरमो योगीति सिद्धम्।
-अवशिष्टं जीवन्मुक्तिविवेके सविस्तरमनुसंधेयम्।
+॥6.36॥ यत् तु त्वम् अवोचः प्रारब्ध-भोगेन कर्मणा तत्त्व-ज्ञानाद् अपि प्रबलेन
+स्व-फल-दानाय मनसो वृत्तिषूत्पद्यमानासु कथं तासां निरोधः कर्तुं शक्य इति
+तत्रोच्यते उत्पन्ने ऽपि तत्त्व-साक्षात्कारे
+वेदान्त-व्याख्यानादि-व्यासङ्गाद् आलस्यादि-दोषाद्वाऽभ्यास-वैराग्याभ्यां न संयतो
+निरुद्ध आत्मान्तः-करणं येन तेनासंयतात्मना तत्त्व-साक्षात्-कारवतापि योगो
+मनो-वृत्ति-निरोधः दुष्प्रापः दुःखेनापि प्राप्तुं न शक्यते।
+प्रारब्ध-कर्म-कृताच् चित्त-चाञ्चल्याद् इति चेत्त्वं वदसि तत्र मे मतिर् मम
+संमतिस् तत्-तथैवेत्यर्थः।  
+केन तर्हि प्राप्यते।  
+उच्यते वश्यात्मना तु
+वैराग्य-परिपाकेन वासनाक्षये सति वश्यः स्वाधीनो विषय-पारतन्त्र्य-शून्य
+आत्मान्तःकरणं यस्य तेन।  
+तुशब्दो ऽसंयतात्मनो
+वैलक्षण्य-द्योतनार्थो ऽवधारणार्थो वा।  
+एतादृशेनापि यतता यतमानेन वैराग्येण
+विषय-स्रोतःखिली-करणेऽप्यात्म-स्रोत उद्धाटनार्थमभ्यासं प्राग्-उक्तं कुर्वता
+योगः सर्व-चित्त-वृत्ति-निरोधः शक्यो ऽवाप्तुम् चित्त-चाञ्चल्य-निमित्तानि
+प्रारब्ध-कर्माण्य् अप्यभिमूय प्राप्तुं शक्यः।  
+कथमतिबलवताम् आरब्ध-भोगानां
+कर्मणाम् अभिभवः।  
+उच्यते उपायतः उपायात्।  
+उपायः पुरुष-कारस् तस्य लौकिकस्य
+वैदिकस्य वा प्रारब्ध-कर्मापेक्षया प्राबल्यात्।  
+अन्यथा लौकिकस्य
+कृष्यादि-प्रयत्नस्य वैदिकानां ज्योतिष्टोमादि-प्रयत्नस्य च वैयर्थ्यापत्तेः।
+सर्वत्र प्रारब्ध-कर्म-सदसत्त्व-विकल्पग्रासात्  
+प्रारब्ध-कर्म-सत्त्वे तत एव
+फल-प्राप्तेः किं पौरुषेण प्रयत्नेन तद् असत्त्वे तु सर्वथा फलासंभवात् किं
+तेनेति।  
+अथ कर्मणः स्वयम् अदृष्ट-रूपस्य दृष्ट-साधन-संपत्ति-व्यतिरेकेण
+फल-जनना-समर्थत्वाद् अपेक्षितः कृष्यादौ पुरुष-प्रयत्न इति चेत्।  
+योगाभ्यासे ऽपि
+समं समाधानं तत् साध्याया जीवन्मुक्तेर् अपि सुखातिशय-रूपत्वेन
+प्रारब्ध-कर्म-फलान्तर्भावात्।  
+अथवा यथा प्रारब्ध-कर्म-फलं
+तत्त्व-ज्ञानात् प्रबलम् इति कल्प्यते दृष्टत्वात् तथा तस्माद् अपि कर्मणो
+योगाभ्यासः प्रबलो ऽस्तु शास्त्रीयस्य प्रयत्नस्य सर्वत्र ततः
+प्राबल्य-दर्शनात्।  
+तथाचाह भगवान् वसिष्ठः सर्वम् एवेह हि सदा संसारे रघुनन्दन।
+सम्यक् प्रयुक्तात् सर्वेण पौरुषात् समवाप्यते॥  
+उच्छास्त्रं शास्त्रितं चेति
+पौरुषं द्वि-विधं स्मृतम् तत्रोच्छास्त्रमनर्थाय परमार्थाय शास्त्रितम्॥
+उच्छास्त्रं शास्त्रप्रतिषिद्धमनर्थाय नरकाय।  
+शास्त्रितं
+शास्त्र-विहितम् अन्तःकरण-शुद्धि-द्वारा परमार्थाय चतुर्ष्वर्थेषु परमाय
+मोक्षाय।  
+शुभाशुभाभ्यां मार्गाभ्यां वहन्ती वासनासरित्।  
+पौरुषेण प्रयत्नेन
+योजनीया शुभे पथि॥  
+अशुभेषु समाविष्टं शुभेष्वेवावतारय।  
+स्वमनः पुरुषार्थेन
+बलेन बलिनां वर॥  
+द्राग् अभ्यासवशाद्याति यदा ते वासनोदयम्।  
+तदाभ्यासस्य
+साफल्यं विद्धि त्वम् अरिमर्दन॥  
+इति।  
+वासना शुभेति शेषः।  
+संदिग्-धायाम् अपि भृशं
+शुभाम् एव समाहर।  
+शुभायां वासनावृद्धौ तात दोषो न कश्चन॥  
+अव्युत्पन्नमना
+यावद्भवानज्ञात तत्-पदः।  
+गुरु-शास्त्र-प्रमाणैस्त्वं निर्णीतं तावद् आचर॥  
+ततः
+पक्व-कषायेण नूनं विज्ञातवस्तुना।  
+शुभोऽप्यसौ त्वया त्याज्यो वासनौघो
+निराधिना॥  
+इति।  
+तस्मात् साक्षि-गतस्य संसारस्याविवेक-निबन्धनस्य
+विवेक-साक्षात्-काराद् अपनये ऽपि प्रारब्ध-कर्म-पर्यवस्थापितस्य चित्तस्य
+स्वाभाविकीनाम् अपि वृत्तीनां योगाभ्यास-प्रयत्नेनापनये सति जीवन्मुक्तः परमो
+योगी।  
+चित्त-वृत्ति-निरोधाभावे तु तत्त्व-ज्ञानवान् अप्यपरमो योगीति सिद्धम्।
+अवशिष्टं जीवन्मुक्ति-विवेके सविस्तरमनुसंधेयम्।
 </details>
-
 
 <details><summary>रामरायः - ३६</summary>
 
-असंयतेति। असंयतोऽनियतः; अस्वाधीन इत्यर्थः। दुःखेन प्राप्तुं शक्यो दुष्प्रापः, प्राप्तुमशक्य इत्यर्थः। मे मतिः मम मतम्। भूयोऽपीति। इतः प्राक् मनसः स्वायत्तीकरणे प्रयत्नस्य कृतत्वाद् भूयोऽपीत्युक्तम्। अनेन जितेऽपि मनसि न विश्वासः कर्तव्यः, किन्तु सर्वदापि तज्जय एव कृतावधानेन भवितव्यम् , अन्यथा स्वाभाविकदोषस्य पुनरप्यापातप्रसङ्गान्मनस इति सूचितम्। उपायः साधनानुष्ठानम्। तच्चोक्तं निश्चयानिर्वेदसमदर्शनादिकम्॥३६॥
+असंयतेति।  
+असंयतो ऽनियतः; अस्वाधीन इत्य् अर्थः।  
+दुःखेन प्राप्तुं शक्यो दुष्प्रापः, प्राप्तुम् अशक्य इत्य् अर्थः।  
+मे मतिः मम मतम्।  
+भूयो ऽपीति।  
+इतः प्राक् मनसः स्वायत्तीकरणे प्रयत्नस्य कृतत्वाद् भूयो ऽपीत्युक्तम्।  
+अनेन जिते ऽपि मनसि न विश्वासः कर्तव्यः,  
+किन्तु सर्वदापि तज्जय एव कृतावधानेन भवितव्यम् , अन्यथा स्वाभाविक-दोषस्य पुनरप्यापात-प्रसङ्गान् मनस इति सूचितम्।  
+उपायः साधनानुष्ठानम्।  
+तच्चोक्तं निश्चया निर्वेद-समदर्शनादिकम्॥३६॥
 
 [[३४९]]
 </details>
@@ -173,14 +282,30 @@ Yoga, methinks, is hard to attain for a man of uncontrolled self; but by him who
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-किंच असंयतात्मनेति । तीव्रमोधेच्छावैराग्याभावयुक्तेनासंयतात्मना असंयतः ज्ञातेऽप्यात्मनि तत्तद्वासनया वहिरेव प्रवृत्तिस्ततश्चिरकालं नित्यं निरन्तरमत्यन्तास्थया ब्रह्मण्यस्थापित आत्मा मनो यस्य तेनासंयतात्मना समाधिमकुर्वता यतिना योगो ज्ञानयोगः सदा सर्वत्र ब्रह्ममात्रदर्शनलक्षणोऽप्रतिबद्धः शुक्तिकासंदर्शनेन शुक्तिप्रत्ययवदधिष्ठानत्रह्मदर्शनसमुत्पन्नः सन्ततो यो ब्रह्मप्रत्ययः स दुष्प्रापः । नित्यनिरन्तराभ्यासश्रमदुःखेन विना प्राप्तुमशक्यो दुष्प्राप इति मे ममेश्वरस्य मतिर्निश्चयः । कृतास्वपि श्रवणकोटिषु यतेः समाधिना विना सम्यक् दर्शनं न सिध्यतीत्यर्थः । मुमुक्षोर्यतः समाधिनैव सम्यग्ज्ञानं मोक्षश्च सिध्यतः समाधिरेव कर्तव्य इति सूचयितुमाह-वश्यात्मना त्विति । पूर्वस्मादस्य वैलक्षण्यद्योतनार्थस्तुशब्दः । वश्यात्मना वश्यः स्वायत्तस्तीव्रमोधेच्छातीव्रवैराग्याभ्यां सुतरां विषयेष्वप्रवर्तित आत्मा मन इन्द्रियग्रामश्च येन तेन वश्यात्मना, यतताऽत्यन्तश्रद्धया यथाकालं यथालक्षणं योगसिद्धयै यत्नं कुर्वतैव यतिना योग उक्तलक्षणोऽनेनैवोपायेन अवाप्तुं प्राप्तुं शक्यो भवति नान्येनेत्यर्थः ।  
-एवं योगप्राप्त्युपायं ज्ञात्वा पुनर्विदानीमिहामुत्र च सुखकारणानि श्रौतादीनि कर्माणि सर्वाणि च संन्यस्य, योगनिष्ठायां प्रवृत्तस्य यतेर्योगसिद्धयसंभवकाले एव मृतस्य स्वर्गापवर्गसाधनविधुरस्य का वा गतिर्भविष्यतीत्याशङ्कायां तां गतिं ज्ञातुकामोऽर्जुन उवाच —
+किंच असंयतात्मनेति ।  
+तीव्रमोधेच्छावैराग्याभाव-युक्तेनासंयतात्मना असंयतः ज्ञातेऽप्यात्मनि तत् तद् वासनया वहिर् एव प्रवृत्तिस्ततश्-चिर-कालं नित्यं निरन्तरम् अत्यन्तास्थया ब्रह्मण्य-स्थापित आत्मा मनो यस्य तेनासंयतात्मना समाधिमकुर्वता यतिना योगो  
+ज्ञान-योगः सदा सर्वत्र ब्रह्म-मात्र-दर्शन-लक्षणो ऽप्रतिबद्धः शुक्तिकासंदर्शनेन शुक्ति-प्रत्ययवद् अधिष्ठानत्रह्म-दर्शन-समुत्पन्नः सन्ततो यो ब्रह्म-प्रत्ययः स दुष्प्रापः ।  
+नित्य-निरन्तराभ्यास-श्रमदुःखेन विना प्राप्तुमशक्यो दुष्प्राप इति मे ममेश्वरस्य मतिर् निश्चयः ।  
+कृतास्वपि श्रवणकोटिषु यतेः समाधिना विना सम्यक् दर्शनं न सिध्यतीत्यर्थः ।  
+मुमुक्षोर् यतः समाधिनैव सम्यग्-ज्ञानं मोक्षश् च सिध्यतः समाधिर् एव कर्तव्य इति सूचयितुमाह-वश्यात्मना त्विति ।  
+पूर्वस्माद् अस्य वैलक्षण्य-द्योतनार्थस्तुशब्दः ।  
+वश्यात्मना वश्यः स्वायत्तस्तीव्रमोधेच्छाती-व्रवैराग्याभ्यां सुतरां विषयेष्वप्रवर्तित आत्मा  
+मन इन्द्रिय-ग्रामश् च येन तेन वश्यात्मना, य तता ऽत्यन्त-श्रद्धया यथाकालं यथालक्षणं योग-सिद्धयै यत्नं कुर्वतैव यतिना योग उक्त-लक्षणोऽनेनैवोपायेन अवाप्तुं प्राप्तुं शक्यो भवति नान्येनेत्य् अर्थः ।  
+एवं योग-प्राप्त्य्-उपायं ज्ञात्वा पुनर्विदानीम् इहामुत्र च सुख-कारणानि श्रौतादीनि कर्माणि सर्वाणि च संन्य् अस्य, योग-निष्ठायां प्रवृत्तस्य यतेर् योगसिद्धय-संभव–काले एव मृतस्य स्वर्गापवर्ग-साधन-विधुर् अस्य का वा गतिर्भविष्यतीत्याशङ्कायां तां गतिं ज्ञातुकामो ऽर्जुन उवाच —
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-असंयतेति । स्वातिरिक्तविषयलोलुपत्वेनासंयत आत्मा मनो यस्य तेनासंयतात्मना पुरुषकीटेन साम्यबुद्धियोगो दुष्प्राप इति मे मम मतिः निश्चय इत्यर्थः । केन सुप्राप इति तत्राह—वश्यात्मनेति । विषयदोषदर्शनवैराग्येण स्वातिरेकेण मनो नास्तीत्यभ्यासेन वश्यत्वं विधेयत्वमापादितः आत्मा ऽन्तःकरणं यस्य तेन वश्यात्मना पुरुषधौरेयेण तु पूर्वोक्तवैराग्यसहकृताभ्यासोपायतो भूयो भूयो यतता प्रयत्नं कुर्वता समत्वबुद्धियोगः प्राप्तुं शक्यः ।  
-इहामुत्रफलप्रापकाणि सर्वकर्माणि संन्यस्य ध्यानयोगाभ्यासं कुर्वतः तत्फलमप्यप्राप्तस्य स्वारब्धकर्मक्षयतः स्वचेतसि चलिते कर्मसंन्यासात् कर्मफलासिद्धेः सम्यग्ज्ञानाभावात् योगफलासिद्धेश्च तत उभयभ्रष्टो भूत्वा योगी कां गतिं गच्छतीति तद्गतिं विविदिषुरर्जुन उवाच—अयतिरिति त्रिभिः ।
+असंयतेति ।  
+स्वातिरिक्त-विषय–लोलुपत्वेनासंयत आत्मा मनो यस्य तेनासंयतात्मना पुरुष-कीटेन साम्य-बुद्धि-योगो दुष्प्राप इति मे मम मतिः निश्चय इत्य् अर्थः ।  
+केन सुप्राप इति तत्राह—वश्यात्मनेति ।  
+विषय-दोष-दर्शन–वैराग्येण स्वातिरेकेण मनो नास्तीत्यभ्यासेन वश्यत्वं विधेयत्वमापादितः  
+आत्मा ऽन्तःकरणं यस्य तेन वश्यात्मना पुरुष-धौरेयेण तु पूर्वोक्त-वैराग्य-सह-कृताभ्यासोपायतो भूयो भूयो यतता प्रयत्नं कुर्वता समत्व-बुद्धि-योगः प्राप्तुं शक्यः ।  
+इहामुत्र-फल-प्रापकाणि सर्व-कर्माणि संन्य् अस्य  
+ध्यान-योगाभ्यासं कुर्वतः तत्-फलम् अप्य् अप्राप्तस्य  
+स्वारब्ध-कर्म-क्षयतः स्व-चेतसि चलिते कर्म-संन्यासात् कर्म-फलासिद्धेः सम्यग्-ज्ञानाभावात् योग-फला-सिद्धेश् च तत उभय-भ्रष्टो भूत्वा  
+योगी कां गतिं गच्छतीति तद्गतिं विविदिषुर् अर्जुन उवाच—अयतिरिति त्रिभिः ।
+</details>
 </details>
 </details>
 
@@ -443,3 +568,35 @@ It is my belief, that devotion is hard to obtain for one who does not restrain h
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P426]] SLOKAM 36  
+असंयतात्मना योगो दुष्प्राप इति मे मतिः।  
+वश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः॥  
+asamyata AtmanA yogo dushprApa iti me mati: ।  
+vaSyAtmanA tu yatatA Sakyo avAptum upAyata: ॥  
+Meaning:  
+
+Yoga is not possible for one who has no self control. But by the one who has controlled himself and tries, it is possible.
+
+Comments: Do not despair, says KrshNa, in the oft-quoted and one of the most important slokAs of the Gita. Of course the mind is fickle and uncontrollable. But it can be controlled by abhyAsa and vairAgya. Dispassion, vairAgya comes from renouncing the desires of the world as mentioned in an earlier sloka 'sankalpa prabhavAn kAmAn…' and the abhyAsa consists in withdrawing the mind slowly and gradually on each and every occasion when it plays truant, as made out in the earlier sloka 'yato yato niscarati…'.
+
+In the beginning of the 6th chapter of the Gita, it is said 'Aruruksho: mune: yogam karma kAraNam ucyate'. In the beginning, to renounce the desires, karma yoga is practiced. To do action without attachment to the fruit results in the removal of desire. When the agency is given up and all actions are done as the work of the Lord, one feels that he is the instrument in His hands. In the modern times it is fitting to give the analogy of a computer to explain karma yoga. The computer does the work it is programmed for though very efficiently, more or less like a sentient being, yet it is only an instrument. [[P427]] Similarly we are programmed according to our karma and if we do our work efficiently without attachment to the fruit like the computer, which has no desire of its own, we will be the instrument of God through which His grace flows.
+
+When the desires are removed one gets detachment, vairAgya and the mind is no more agitated and become the slave of the yogi. But till one achieves this, constant practice, abhyAsa is essential. The phrase 'vairAgyena ca', is significant because no amount of practice will be fruitful without detachment. Only because of the absence of vairAgya the mind is durnigraha and cala. Therefore Yoga is not possible without controlling the mind but can be achieved easily by one who ceaselessly tries with his mind under control. VairAgya and abhyAsa are like the two hands of the tongs of self control. One gets strengthens with the other.
+
+abhyAsa means continuous application of mind on the Self by the method described earlier in this chapter. One way of doing it is to relate whatever one experiences, with the Divine as in the song, 'kAkaicciraginilE nandalAla', where the poet Subrmanya BhArati associates everything he sees with the Lord; the black colour of the crow, the green trees etc. This attitude has been described beautifully by the AzhvArs in their compositions on the nAyaka-nAyaki bhAva of devotion.
+
+This requires incessant contemplation of the divine by SravaNa, hearing about the divine manifestations and manana, ruminating on what is heard and nididhyAsana, deep contemplation and assimilating the divine thoughts. The association with the saintly souls helps. The mind will be peaceful in the company of the good and spiritually inclined. It is difficult to control the mind in the company of evil. To get rid of rAga and dvesha one must live in the atmosphere of the good vibrations.
+
+Now a days there is a sad tendency of people to involve themselves too much with the emotions and violence of the make-belief world, I mean the TV serials. [[P428]] If one watches the episodes displaying violent and negative emotions all day long the mind will accumulate more rubbish than it already has. The samsAra is duhkha as it is, but why should you create an illusory samsAra to add to the burden of our sorrow!
+
+VairAgya detachment can be gained by the knowledge that all the pleasures and possessions of this world are temporary and end in grief. Man knows this and sees it happening all around. Still it is the desire which prevents him from seeing the truth. Recently we saw that the millionaires were virtually on the streets due to the earthquake in Gujarat. This is what Sankara means by saying 'harati nimeshAt kAla: sarvam', the time carries away everything in a moment including our life. YudhishTira was asked by the yaksha what was the most wonderful thing in the world and he said that men see people dying everyday but still they think not about their own death. This is greatest wonder. Patanjali in his yoga sUtra defines vairAgya thus: drshTAnusravika vishayavitrshNasya vaSIkAra samj~nA vairAgyam Giving up all the desires of things of this world and the next is vairAgya. Desire of the next world is not the desire of moksha but the desire for attaining heaven etc., which also belong to the world of their own. Hence desiremotivated karma, kAmya karma, like performance of yaj~na, vrata and other austerities for the sake of enjoyment in the next life or in the life after death is also to be avoided. Gita says later that one who attains other worlds due to his merit gained in this world also returns here only after the merit is exhausted, 'kshINe puNye martyalokam viSanti'.
+
+With this knowledge gained through studies of scriptures and of the lives of the holy men, one gets vairAgya. Then he gets the supreme vairAgya knowing that everything is Brahman and to attain that stage is the ultimate joy. Patanjali terms it as tat param purushakhyAte: guNa vaitrshNyam. Knowledge and experience of Brahman can be gained by transcending the guNas of prakrti, as detailed by KrshNa in the earlier chapters.
+
+[[P429]] Thus if abhyAsa is the current of the river that takes the mind towards Brahman, vairAgya is the dam that prevents the mind from running around towards the worldly desires.
+
+In sloka 36, we find the declaration that by one who has controlled the mind and tries, yoga becomes attainable. vaSyAtmanA tu yatatA. There may be a doubt as to why the word ‘yatatA’ is used here. vasyAtmAnA refers to the one who has controlled his mind. But that is not the end. When the mind is completely in his power and ready to do his bidding, the yogi should make repeated efforts to unite the mind with the divine. This is possible only when he employs his mind all the time in contemplation of the Divine. If we want to meditate on the Lord for half an hour everyday, we should engage our mind in the thought of Him for the rest of 23 and a half hours. If we allow the mind to run around all through the day it will not come to rest when we sit on meditation. Like a dog which seems to be well controlled as long as it is on the leash but runs away to the garbage heap as soon as it is let off the mind can be treacherous and must always be kept on the leash of vairAgya.
+</details>

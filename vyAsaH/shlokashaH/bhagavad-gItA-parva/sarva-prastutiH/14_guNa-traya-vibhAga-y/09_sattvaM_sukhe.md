@@ -16,9 +16,11 @@ title = "09 सत्त्वं सुखे"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत।  
 ज्ञानमावृत्य तु तमः प्रमादे सञ्जयत्युत॥14.9॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,154 @@ title = "09 सत्त्वं सुखे"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥14.9॥ सत्त्वं सुखसङ्गप्रधानम्; रजः कर्मसङ्गप्रधानम्; तमस् तु वस्तुयाथात्म्यज्ञानम् आवृत्य विपरीतज्ञानहेतुतया कर्तव्यविपरीतप्रवृत्तिसङ्गप्रधानम्। देहकारपरिणतायाः प्रकृतेः स्वरूपानुबन्धिनः सत्त्वादयो गुणाः। ते च स्वरूपानुसम्बन्धित्वेन सर्वदा सर्वे वर्तन्ते इति परस्परविरुद्धं कार्यं कथं जनयन्ति इत्यत्राह --
-</details>
+॥14.9॥ सत्त्वं सुख-सङ्ग-प्रधानम्;  
+रजः कर्म-सङ्ग-प्रधानम्;  
+तमस् तु वस्तु-याथात्म्य-ज्ञानम् आवृत्य विपरीत-ज्ञान-हेतुतया कर्तव्य-विपरीत-प्रवृत्ति-सङ्ग-प्रधानम्।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.9॥ सत्त्वं सुखे इति श्लोकस्य अर्थविभागेन पुनरुक्ततां परिहरति -- सत्त्वादीनामिति। सत्त्वं सुखसङ्गप्रधानमिति ज्ञानसङ्गोऽपि सुखार्थ इति भावः। रजः कर्मसङ्गप्रधानमिति रागतृष्णादयोऽपि हि कर्मणि विश्राम्यन्तीति भावः। निश्शेषज्ञानावरणे सुषुप्त्यादिरूपत्वात् प्रमादाख्यदशा न स्यादित्यत्राह -- वस्तुयाथात्म्यज्ञानमावृत्त्येति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-14.9 Sattva mainly attaches one to pleasure. Rajas mainly attaches one to actions. But Tamas, veiling knowledge of true things and being the cause of false knowledge, mainly attaches one to actions which are contrary to those which ought to be done. The Sattva and other alities evolve from the nature of Prakrti, developed into the form of the body. Owing to this fact that they have evolved out of the nature of Prakrti, they always co-exist in bodies at all time. How, then, can they cause effects which are mutually contrary; He replies:
+14.9 Sattva mainly attaches one to pleasure. Rajas mainly attaches one to actions. But Tamas, veiling knowledge of true things and being the cause of false knowledge, mainly attaches one to actions which are contrary to those which ought to be done.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सत्त्वं सुखे** इति श्लोकस्य अर्थ-विभागेन पुनरुक्ततां परिहरति -- **सत्त्वादीनाम्** इति।
+
+**सत्त्वं सुख-सङ्ग-प्रधानम्** इति ज्ञान-सङ्गो ऽपि सुखार्थ इति भावः।  
+**रजः कर्म-सङ्ग-प्रधानम्** इति राग-तृष्णादयो ऽपि हि कर्मणि विश्राम्यन्तीति भावः।  
+निःशेष-ज्ञानावरणे सुषुप्त्यादि-रूपत्वात् प्रमादाख्य-दशा न स्याद् इत्य् अत्राह -- **वस्तु-याथात्म्य-ज्ञानम् आवृत्येति**।
+</details>
+</details>
+
+देहाकार-परिणतायाः प्रकृतेः स्वरूपानुबन्धिनः सत्त्वादयो गुणाः।  
+ते च स्वरूपानुसम्बन्धित्वेन सर्वदा सर्वे वर्तन्त इति परस्पर-विरुद्धं कार्यं कथं जनयन्तीत्य् अत्राह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The Sattva and other alities evolve from the nature of Prakrti, developed into the form of the body. Owing to this fact that they have evolved out of the nature of Prakrti, they always co-exist in bodies at all time. How, then, can they cause effects which are mutually contrary; He replies:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Satvam, Bhārata! unites (one) to blessedness, Rajas to activity, and Tamas, forsooth! beclouds intelligence, and unites (one) to inattention.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P20]] Sloka 14.9
+
+सत्त्वादीनां  
+सत्त्वादीनां बन्धद्वारभूतेषु  
+बन्धद्वारभूतेषु  
+बन्धद्वारभूतेषु प्रधानानि  
+प्रधानानि  
+प्रधानानि आह  
+आह  
+आह –  
+
+The prominent ones among the causes of bondage of samsara The prominent ones among the causes of bondage of samsara due to the qualities of satva and due to the qualities of satva and others is going to be told now.
+
+सत्त्वं  
+सत्त्वं सुखे  
+सुखे  
+सुखे सञ्जयति  
+सञ्जयति  
+सञ्जयति रजः  
+रजः  
+रजः कर्मणि  
+कर्मणि  
+कर्मणि भारत  
+भारत  
+भारत ।  
+ज्ञानमावृत्य  
+ज्ञानमावृत्य तुतुतुतु तमः  
+तमः  
+तमः प्रमादे  
+प्रमादे  
+प्रमादे सञ्जयत्युत  
+सञ्जयत्युत  
+सञ्जयत्युत ।।।।।।।। 9 ॥  
+9 ॥  
+
+Page 20 of 53
+
+[[P21]] सत्त्वं The quality of Satva सुखे सञ्जयति causes attachment to those which cause happiness. रज:  
+The quality of Rajas कर्मणि causes one to crave for actions leading to experience of sense  
+objects. भारत Hey Arjuna, उत and तमस्तु the quality of Tamas ज्ञानम् आवृत्य by covering true  
+knowledge प्रमादे सञ्जयति causes attachment to those which cause pramaada or wrong  
+
+knowledge.
+
+सत्त्वं  
+सत्त्वं सुखसङ्गप्रधानम्  
+सुखसङ्गप्रधानम्  
+सुखसङ्गप्रधानम्; रजः  
+रजः  
+रजः कर्मसङ्गप्रधानम्  
+कर्मसङ्गप्रधानम्  
+कर्मसङ्गप्रधानम्, , , , तमः  
+तमः  
+तमः तुतुतुतु वस्तुयाथात्म्यज्ञानम्  
+वस्तुयाथात्म्यज्ञानम्  
+वस्तुयाथात्म्यज्ञानम् आवृत्य  
+आवृत्य  
+आवृत्य विपरीतज्ञानहेतुतया  
+विपरीतज्ञानहेतुतया  
+कर्तव्य  
+विपरीतप्रवृत्तिसङ्गप्रधानम्  
+विपरीतप्रवृत्तिसङ्गप्रधानम् ।  
+सत्त्वं  
+सत्त्वं सुखसङ्गप्रधानम्  
+सुखसङ्गप्रधानम्  
+सुखसङ्गप्रधानम्; - The quality of satva is mainly associated with sukhasanga  
+
+The quality of satva is mainly associated with sukhasanga The quality of satva is mainly associated with sukhasanga – causing causing attachment to happiness.
+
+रजः  
+रजः कर्मसङ्गप्रधानम्  
+कर्मसङ्गप्रधानम्  
+कर्मसङ्गप्रधानम्, , , , - In the same way, the quality of Rajas has mainly attachment to action as its  
+
+In the same way, the quality of Rajas has mainly attachment to action as its nature.
+
+तमः  
+तमः तुतुतुतु वस्तुयाथात्म्यज्ञानम्  
+वस्तुयाथात्म्यज्ञानम्  
+वस्तुयाथात्म्यज्ञानम् आवृत्य  
+आवृत्य  
+आवृत्य विपरीतज्ञानहेतुतया  
+विपरीतज्ञानहेतुतया  
+विपरीतज्ञानहेतुतया कर्तव्य  
+विपरीतप्रवृत्तिसङ्गप्रधानम्  
+कर्तव्य  
+विपरीतप्रवृत्तिसङ्गप्रधानम् – While the quality of  
+
+While the quality of tamas hides the knowledge of the real nature of objects and causes wrong knowledge and because of that it mainly causes attachment to wrong performance of ordained duties because of that it mainly causes attachment to wrong performance of ordained duties.
+
+सुखसङ्गप्रधानम् – The meaning of this is that attachment to gaining knowledge is also for  
+
+happiness only. Satva causes desire for sukha and that is its prominent nature. This is how the question ‘how can satva bind one’ is answered.
+
+कर्मसङ्गप्रधानम् – The meaning is even desire, passion etc will be converted to action is the  
+
+bhaava.
+
+वस्तुयाथात्म्यज्ञानम् आवृत्य – The meaning of ज्ञानमावृत्य in mula sloka is explained as  
+वस्तुयाथात्म्यज्ञानमावृत्य – it hides the real nature of objects. It does not hide knowledge totally as  
+such because then it would lead to sushupti and such states. Then it will not lead to प्रमाद and so  
+is explained thus. When one does not perceive the real nature of objects, it will lead to प्रमाद –  
+
+wrong doings – not doing as ordained.
+
+One more thing explained by this is – even sushupti is an effect of tamas. Since there is no activity during sushipti, one cannot do pramaada – why is it a defect then? That is because the Page 21 of 53 [[P22]] real knowledge of objects is hidden there. One does not know himself in sushupti. So it is also a defect. If one is not able to know oneself, it is not a desired state and it is caused by tamas. So
+
+even though no action is performed, वस्तुयाथात्म्यज्ञान is not there. That is also explained by this.
 </details>
 </details>
 
@@ -52,6 +184,14 @@ title = "09 सत्त्वं सुखे"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/09_sattvaM_sukhe.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥14.9॥ --,**सत्त्वं सुखे सञ्जयति** संश्लेषयति; **रजः कर्मणि** हे **भारत** सञ्जयति इति अनुवर्तते।  
+**ज्ञानं** सत्त्व-कृतं विवेकम् **आवृत्य** आच्छाद्य **तु तमः** स्वेन आवरणात्मना **प्रमादे सञ्जयति** उत प्रमादः नाम प्राप्त-कर्तव्याकरणम्॥  
+उक्तं कार्यं कदा कुर्वन्ति गुणा इति उच्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥14.9॥ --,**सत्त्वं सुखे सञ्जयति** संश्लेषयति; **रजः कर्मणि** हे **भारत** सञ्जयति इति अनुवर्तते। **ज्ञानं** सत्त्वकृतं विवेकम् **आवृत्य** आच्छाद्य **तु तमः** स्वेन आवरणात्मना **प्रमादे सञ्जयति** उत प्रमादः नाम प्राप्तकर्तव्याकरणम्॥ उक्तं कार्यं कदा कुर्वन्ति गुणा इति उच्यते --,
@@ -88,38 +228,65 @@ is being answered:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.9॥ सत्त्वमुत्कृष्टं सत् सुखे दुःखकारणमभिभूय संजयति संश्लेषं जनयति।
-एवमुत्तरत्रापि। ज्ञानं प्रकाश आवृत्त्य प्रमादे अवश्यकर्तव्यस्याकरणे।
+॥14.9॥ सत्त्वम् उत्कृष्टं सत् सुखे दुःख-कारणम् अभिभूय संजयति संश्लेषं जनयति।
+एवम् उत्तरत्रापि।  
+ज्ञानं प्रकाश आवृत्त्य प्रमादे अवश्य-कर्तव्यस्याकरणे।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.9॥ पुनः संक्षेपेण गुणानां व्यापारमाह -- सत्त्वमिति। सत्त्वं सुखे
-संजयति संश्लेषयति। रजः कर्मणि संजयतीत्यनुवर्तते। रजसा कर्मासक्तस्य
-भरतस्य वंशे समुद्भूतस्त्वं स्वकर्मण्यासक्तो न भवसीत्यतिचित्रमिति
-ध्वनन्नाह -- हे भारतेति। तमस्तु स्वेनावरणात्मना ज्ञानं सत्त्वकृतं
-विवेकमाच्छाद्य प्रमादे प्राप्तकर्तव्यताऽकरणे संजयति।
-अप्यर्थादुतशब्दादालस्यादिकं गृह्यते। प्राप्तज्ञायमानताकस्याप्यज्ञानं
-प्रमाद इति तु ज्ञानमावृत्येत्यस्मिन्नन्ततर्भावमभिप्रतेयाचार्यैर्न
-व्याख्यातम्। तथाच सुखे साध्ये सत्त्वस्य कर्मणि साध्ये रजसः प्रमादादौ तमस
+॥14.9॥ पुनः संक्षेपेण गुणानां व्यापारम् आह -- सत्त्वम् इति।  
+सत्त्वं सुखे
+संजयति संश्लेषयति।  
+रजः कर्मणि संजयतीत्यनुवर्तते।  
+रजसा कर्मासक्तस्य
+भरतस्य वंशे समुद्भूतस्त्वं स्व-कर्मण्यासक्तो न भवसीत्य्-अतिचित्रम् इति
+ध्वनन्नाह -- हे भारतेति।  
+तमस्तु स्वेनावरणात्मना ज्ञानं सत्त्व-कृतं
+विवेकम् आच्छाद्य प्रमादे प्राप्त-कर्तव्यताऽकरणे संजयति।
+अप्य् अर्थाद् उतशब्दाद् आलस्यादिकं गृह्यते।  
+प्राप्त-ज्ञायमानताकस्याप्यज्ञानं
+प्रमाद इति तु ज्ञानम् आवृत्य् एत्य् अस्मिन्नन्ततर्भावमभिप्रतेयाचार्यैर् न
+व्याख्यातम्।  
+तथाच सुखे साध्ये सत्त्वस्य कर्मणि साध्ये रजसः प्रमादादौ तमस
 उत्कर्ष इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.9॥ उक्तानां मध्ये कस्मिन्कार्ये कस्य गुणस्योत्कर्ष इति तत्राह --
-सत्त्वमुत्कृष्टं सत् सुखे संजयति दुःखकारणमभिभूय सुखे संश्लेषयति।
-सर्वदेहिनमित्यनुषज्यते। एवं रज उत्कृष्टं सत्सुखकारणमभिभूय कर्मणि;
-संजयतीत्यनुषज्यते। तमस्तु प्रमादबलेनोत्पद्यमानमपि सत्त्वकार्यं
-ज्ञानमावृत्य आच्छाद्य प्रमादे प्राप्तज्ञायमानताकस्याप्यज्ञाने संजयति। उत
-अपि प्राप्तकर्तव्यताकस्याप्यकरणे आलस्ये तामस्यां च निद्रायां
+॥14.9॥ उक्तानां मध्ये कस्मिन् कार्ये कस्य गुणस्योत्कर्ष इति तत्राह --
+सत्त्वम् उत्कृष्टं सत् सुखे संजयति  
+दुःख-कारणम् अभिभूय सुखे संश्लेषयति।
+सर्व-देहिनमित्य् अनुषज्यते।  
+एवं रज उत्कृष्टं सत्सुख-कारणम् अभिभूय कर्मणि;
+संजयतीत्यनुषज्यते।  
+तमस् तु प्रमाद-बलेनोत्पद्यमानम् अपि सत्त्व-कार्यं
+ज्ञानम् आवृत्य आच्छाद्य प्रमादे प्राप्त-ज्ञायमानताकस्याप्यज्ञाने संजयति।  
+उत
+अपि प्राप्त-कर्तव्यताकस्याप्यकरणे आलस्ये तामस्यां च निद्रायां
 संजयतीत्यर्थः।
 </details>
 
-
 <details><summary>रामरायः - ९</summary>
 
-सत्त्वमिति। देहिनमिति शेषः। सत्त्वं सुखे सञ्जयति। रजः कर्मणि सञ्जयति। तमस्तु ज्ञानमावृत्य प्रमादे सञ्जयत्युत संश्लेषयति; सङ्गमयतीवेत्यर्थः। केनावृत्येत्यत आह— स्वेनेति। किंरूपेण स्वेनेत्यत आह— आवरणात्मनेति। स्वस्वरूपेणैवावृत्ये- त्यर्थः। आवारकत्वात् स्वस्वरूपस्य तमस इति भावः। आवरणात्मकं हि तमः, प्रकाशात्मकं तु सत्त्वं, रागात्मकं तु रज इति बोध्यम्। प्रमादशब्दार्थमाह— प्राप्तेति। प्राप्तं शास्त्रादज्ञस्य प्राप्तं यत् कर्तव्यं कर्म, तस्याकरणं प्रमाद इत्युच्यते। इदमेव ह्यनवधानं नाम, यत् कर्तव्यस्य कर्मणोऽकरणम्। कर्तव्यात् कर्मणोऽन्यत्र प्रवृत्तिहेतुभूतमनवधानं प्रमाद इति रामानुजः। तन्मन्दम्— कर्तव्याकरणस्यैवा- नवधानत्वेन तदन्यत्र प्रवृत्तिहेतुरनवधानमिति कल्पनस्यन्याय्यत्वात्। यो ह्यनवहितचित्तः स प्राप्तमेव न करोति, किं पुनरप्राप्तं न करोतीति॥९॥
+सत्त्वम् इति।  
+देहिनम् इति शेषः।  
+सत्त्वं सुखे सञ्जयति।  
+रजः कर्मणि सञ्जयति।  
+तमस्तु ज्ञानम् आवृत्य प्रमादे सञ्जयत्य् उत संश्लेषयति; सङ्गमयतीवेत्य् अर्थः।  
+केनावृत्येत्यत आह— स्वेनेति।  
+किंरूपेण स्वेनेत्यत आह— आवरणात्मनेति।  
+स्वस्वरूपेणैवावृत्ये- त्यर्थः।  
+आवारकत्वात् स्वस्वरूपस्य तमस इति भावः।  
+आवरणात्मकं हि तमः, प्रकाशात्मकं तु सत्त्वं, रागात्मकं तु रज इति बोध्यम्।  
+प्रमादशब्दार्थमाह— प्राप्तेति।  
+प्राप्तं शास्त्रादज्ञस्य प्राप्तं यत् कर्तव्यं कर्म,  
+तस्याकरणं प्रमाद इत्युच्यते।  
+इदम् एव ह्यनवधानं नाम, यत् कर्तव्यस्य कर्मणो ऽकरणम्।  
+कर्तव्यात् कर्मणो ऽन्यत्र प्रवृत्ति-हेतु-भूतम् अनवधानं प्रमाद इति रामानुजः।  
+तन्मन्दम्— कर्तव्याकरणस्यैवा- नवधानत्वेन  
+तद् अन्यत्र प्रवृत्ति-हेतुर् अनवधानम् इति कल्पनस्य न्याय्यत्वात्।  
+यो ह्यनवहित-चित्तः स प्राप्तम् एव न करोति, किं पुनर् अप्राप्तं न करोतीति॥९॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -129,14 +296,32 @@ Sattva attaches to happiness, Rajas to action, O Bhârata, while Tamas, enshroud
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-सत्वमिति । पुरुषं सत्वं सत्वगुणः सुखे वैषयिके संजयति सक्तं करोति । रजः कर्मणि वैदिके चान्यत्र च संजयति लगयति । तमस्तु ज्ञानं स्वरूपज्ञानमावृत्य प्रमादे नियमेन कर्तव्यज्ञाननिष्ठाविस्मरणे संजयति । उताप्यर्थः । आलस्यादावपि संजयतीत्यर्थः ।  
-ननु वेणीकरणे केशभागानामिव त्रयाणामपि गुणानां साम्येन प्रवृत्तौ सत्यां समष्ट्या स्वकार्यारम्भकत्वं विना कथं तेषां प्रत्येकं कार्यारम्भः संभवतीत्याकाङ्क्षायां प्राणिकर्मफलानुरूपेण गुणानां ह्रासो वृद्धिश्च भवति नतु साम्येन प्रवृत्तिस्तथात्वे कर्मतत्फलवैचित्र्यासंभवात्ततोऽमीषां गुणप्रधानभावेन प्रवृत्तिरिति बोधयितुमाह-
+सत्वम् इति ।  
+पुरुषं सत्वं सत्व-गुणः सुखे वैषयिके संजयति सक्तं करोति ।  
+रजः कर्मणि वैदिके चान्यत्र च संजयति लगयति ।  
+तमस्तु ज्ञानं स्व-रूप-ज्ञानम् आवृत्य  
+प्रमादे नियमेन कर्तव्य-ज्ञान-निष्ठा-विस्मरणे संजयति ।  
+उताप्यर्थः ।  
+आलस्यादावपि संजयतीत्यर्थः ।  
+ननु वेणीकरणे केश-भागानाम् इव त्रयाणाम् अपि गुणानां साम्येन प्रवृत्तौ सत्यां समष्ट्या  
+स्व-कार्यारम्भकत्वं विना कथं तेषां प्रत्येकं कार्यारम्भः संभवतीत्याकाङ्क्षायां  
+प्राणिकर्म-फलानुरूपेण गुणानां ह्रासो वृद्धिश् च भवति न तु साम्येन प्रवृत्तिस्  
+तथात्वे कर्म तत्-फलवैचित्र्यासंभवात्ततो ऽमीषां गुण-प्रधान-भावेन प्रवृत्तिर् इति बोधयितुमाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-सत्त्वमिति । हे भारत ! सत्त्वं सत्त्वगुणः दुःखमोहहेतौ सत्यपि पुरुषं सुखे सञ्जयति संश्लेषयति । स्वात्मसुखमपि विषयसुखाभिमुखं करोतीत्यर्थः । रजो रजोगुणः पुरुषं सुखमोहहेतौ सत्यपि ऐहिकामुष्मिकसाध्ये कर्मणि सञ्जयति । अकर्त्रात्मानं कर्तृत्वे नियोजयतीत्यर्थः । तमस्तु सुखदुःखहेतौ सत्यपि सत्सङ्गोत्थज्ञानमावृत्याच्छाद्य प्रमादे सञ्जयति उत । निरावृतज्ञानं संपन्नमपि आवृणोति जामिताऽऽदावपि नियोजयतीत्यर्थः ।  
-सत्त्वादय इतरेतरतिरोधानक्रमेण वा युगपद्बोत्कृष्यन्त इत्याशङ्क्य सत्त्वादीनामितरेतराभिभवार्थं क्रमपक्षावष्टम्भैनोत्तरमाह—
+सत्त्वम् इति ।  
+हे भारत ! सत्त्वं सत्त्व-गुणः दुःख-मोह-हेतौ सत्य् अपि पुरुषं सुखे सञ्जयति संश्लेषयति ।  
+स्वात्म-सुखम् अपि विषय-सुखाभिमुखं करोतीत्यर्थः ।  
+रजो रजो-गुणः पुरुषं सुख-मोह-हेतौ सत्य् अपि  
+ऐहिकामुष्मिक-साध्ये कर्मणि सञ्जयति ।  
+अकर्त्रात्मानं कर्तृत्वे नियोजयतीत्यर्थः ।  
+तमस् तु सुख-दुःख-हेतौ सत्य् अपि सत्सङ्गोत्थ-ज्ञानम् आवृत्याच्छाद्य प्रमादे सञ्जयति उत ।  
+निरावृत-ज्ञानं संपन्नम् अपि आवृणोति जामिताऽऽदावपि नियोजयतीत्यर्थः ।  
+सत्त्वादय इतरेतर-तिरोधान-क्रमेण वा युगपद्बोत्कृष्यन्त इत्य् आशङ्क्य  
+सत्त्वादीनामितरेतराभिभवार्थं क्रमपक्षावष्टम्भैनोत्तरमाह—
+</details>
 </details>
 </details>
 
@@ -359,3 +544,30 @@ Goodness unites (the self) with pleasure; passion, O descendant of Bharata! with
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P67]] SLOKAM 9  
+सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत।  
+ज्ञानमावृत्य तु तमः प्रमादे सञ्जयत्युत॥  
+sattvam sukhe sanjayati raja: karmaNi bhArata ।  
+j~nAnam Avrtya tu tama: pramAde sanjayati uta ॥  
+Meaning:  
+
+Arjuna! sattva causes attachment to happiness, rajas to action and tamas causes attachment to negligence by shrouding knowledge through ignorance. Comments: sattvam sukhe sanjayati - sattva is also binding because it attaches one to the happiness that comes out of knowledge, secular and spiritual. This can be explained as follows.
+
+A scientist or a musician or an artist gets the joy through his work and it is sattva if he is dedicated to his work and gets the satisfaction from work itself. If he is under the sway of rajas he will not get pure joy because he will be hankering after fame and money through his work. His joy is equal to that of a seeker of spiritual knowledge as he experiences the pure joy of the self though he is not aware of it as such. But this makes him wedded to his work and prevents him from going beyond to the absolute reality through it, which is achieved only through offering his work to the Lord. But he is not very far from the goal and will attain it in course of time when he detaches himself from his work and does it as karma yoga.
+
+Similarly a man of spiritual knowledge may also get attached to the learning itself and fail to apply it for self evolvement. As the Lord has said:
+
+[[P68]] मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये।  
+यततामपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः॥  
+manushyANAm sahareshu kaScit yatati siddhaye ।  
+yatatAm api siddhAnAm kascit mAm vetti tattvata: ॥  
+
+--(Ch. 7.3), which implies that mere learning of SAstras is not enough. There is a story to illustrate this.
+
+BharadvAja asked Indra to extend his life span so that he can learn all that he wanted to. Indra agreed. After this happened twice, BharadvAja asked Indra how much more time it will be for him before he learns everything. Indra pointed out a mountain and the sage asked Indra if it denotes what he has learnt so far but Indra showing him a small mound said that it is the amount of knowledge he has gained and the mountain is the amount he has yet to learn. Hence attachment to knowledge is also a hindrance to salvation. A spiritual aspirant should cast off the attachment even towards good things like learning SAstrAs or doing rituals. This means not giving them up but to do them as a service to the Lord and acting as his instrument, considering everything as His will.
+
+The statements that rajas causes attachment to actions and tamas to indolence has been explained in the previous slokAs were reiterated here for emphasis.
+</details>

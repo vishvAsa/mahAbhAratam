@@ -19,9 +19,17 @@ title = "14 यदा सत्त्वे"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत्।  
 तदोत्तमविदां लोकानमलान्प्रतिपद्यते॥14.14॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+यदा सत्त्वे विवृद्धे तु प्रलयं याति देहभृत्।  
+तदोत्तमविदां लोकानमलान्प्रतिपद्यते॥14.14॥
+</details>
 </details>
 
 </div>
@@ -29,24 +37,224 @@ title = "14 यदा सत्त्वे"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥14.14॥**यदा** सत्त्वं प्रवृद्धं तदा **सत्त्वे प्रवृद्धे देहभृत् प्रलयं** मरणं याति चेद् **उत्तमविदाम्** उत्तमतत्त्वविदाम् आत्मयाथात्म्यविदां **लोकान्** समूहान् **अमलान्** मलरहितान् अज्ञानरहितान् **प्रतिपद्यते** प्राप्नोति। सत्त्वे प्रवृद्धे **तु** मृत आत्मविदां कुलेषु जनित्वा आत्मयाथात्म्यज्ञानसाधनेषु पुण्यकर्मस्व् अधिकरोति इत्य् उक्तं भवति।
-</details>
+॥14.14॥ **यदा** सत्त्वं प्रवृद्धं तदा,  
+**सत्त्वे प्रवृद्धे देह-भृत् प्रलयं** मरणं याति चेद्  
+**उत्तम-विदाम्** उत्तम-तत्त्व-विदाम् आत्म-याथात्म्य-विदां  
+**लोकान्** समूहान् **अमलान्** मल-रहितान् अज्ञान-रहितान्  
+**प्रतिपद्यते** प्राप्नोति।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.14॥ यदेति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-14.14 When the 'Sattva prevails' i.e., while the Sattva continues to be prevalent, if the embodies self meets with death, It reaches the pure worlds, i.e., regions conducive to the knowledge of the self. The purport is this: If Satva preponderates in a person at the time of death, he will be rorn in the families of those who have the knowledge of the self, and thus be alified to perform auspicious acts which are the means of attaining the true knowledge of the self.
+When the 'Sattva prevails' i.e., while the Sattva continues to be prevalent, if the embodies self meets with death, It reaches the pure worlds, i.e., regions conducive to the knowledge of the self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥14.14॥ **यदे**ति।
+</details>
+</details>
+
+सत्त्वे प्रवृद्धे **तु** मृत आत्म-विदां कुलेषु जनित्वा  
+आत्म-याथात्म्य-ज्ञान-साधनेषु पुण्य-कर्मस्व् अधिकरोतीत्य् उक्तं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The purport is this: If Satva preponderates in a person at the time of death, he will be rorn in the families of those who have the knowledge of the self, and thus be alified to perform auspicious acts which are the means of attaining the true knowledge of the self.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'If the embodied passes into death, when Satvam is regnant, then doth he attain to the spotless abodes of the blest.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P28]] Sloka 14.14 Page 28 of 53
+
+[[P29]] यदा  
+यदा सत्त्वे  
+सत्त्वे  
+सत्त्वे प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे तुतुतुतु प्रलयं  
+प्रलयं  
+प्रलयं याति  
+याति  
+याति देहभृत्  
+देहभृत्  
+देहभृत् ।  
+तदोत्तमविदां  
+तदोत्तमविदां लोकानमलान्प्रतिपद्यते  
+लोकानमलान्प्रतिपद्यते  
+लोकानमलान्प्रतिपद्यते ।।।।।।।। 14 ॥  
+14 ॥  
+यदा When सत्वे प्रवृद्धे तु the quality of satva is pronounced देहभृत् this embodied soul - kshetrajna  
+प्रलयं याति if he dies, तदा then अमलान् those who are pure, उत्तमविदां those who have realized the  
+knowledge of paramatman-jivatman लोकान् प्रतिपद्यते he attains the group of such exalted souls.  
+यदा  
+यदा सत्त्वं  
+सत्त्वं  
+सत्त्वं प्रवृद्धं  
+वृद्धं  
+वृद्धं, तदा  
+तदा  
+तदा सत्त्वे  
+सत्त्वे  
+सत्त्वे प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे देहभृत्  
+देहभृत्  
+देहभृत् प्रलयं  
+प्रलयं  
+प्रलयं - मरणं  
+मरणं  
+मरणं याति  
+याति  
+याति चेचेचेचेत्त्त्त्, , , , उत्तमविदाम्  
+उत्तमविदाम्  
+उत्तमविदाम् – उत्तमतत्त्वविदाम्  
+उत्तमतत्त्वविदाम्  
+उत्तमतत्त्वविदाम्, आत्मयाथात्म्यविदां  
+आत्मयाथात्म्यविदां  
+आत्मयाथात्म्यविदां,  
+लोकान्  
+लोकान् - समूहान्  
+समूहान्  
+समूहान् अमलान्  
+अमलान्  
+अमलान् – मलरहितान्  
+मलरहितान्  
+मलरहितान्, अज्ञानरहितान्  
+अज्ञानरहितान्  
+अज्ञानरहितान् प्रतिपद्यते  
+प्रतिपद्यते  
+प्रतिपद्यते - प्राप्नोति  
+प्राप्नोति  
+प्राप्नोति । सत्त्वे  
+सत्त्वे  
+सत्त्वे प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे तुतुतुतु मृतः  
+मृतः  
+मृतः आत्मविदां  
+आत्मविदां  
+आत्मविदां कुलेषु  
+कुलेषु  
+जनित्वा  
+जनित्वा, आत्मयाथात्म्य  
+आत्मयाथात्म्य  
+आत्मयाथात्म्यज्ञानसाधनेषु  
+ज्ञानसाधनेषु  
+ज्ञानसाधनेषु पुण्यकर्मसु  
+पुण्यकर्मसु  
+पुण्यकर्मसु अधिकरोति  
+अधिकरोति  
+अधिकरोति इति  
+इति  
+इति उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति ।  
+यदा  
+यदा सत्त्वं  
+सत्त्वं  
+सत्त्वं प्रवृद्धं  
+प्रवृद्धं  
+प्रवृद्धं, , , , - When the quality of satva is high (means suppressing rajas and tamas),  
+
+When the quality of satva is high (means suppressing rajas and tamas),
+
+तदा  
+तदा सत्त्वे  
+सत्त्वे  
+सत्त्वे प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे देहभृत्  
+देहभृत्  
+देहभृत् प्रलयं  
+प्रलयं  
+प्रलयं - मरणं  
+मरणं  
+मरणं याति  
+याति  
+याति चेत्  
+चेत्  
+चेत्, , , , - at that time when satva is high, if such an embo  
+
+at that time when satva is high, if such an embo at that time when satva is high, if such an embodied died Jivatman dies,
+
+उत्तमविदाम्  
+उत्तमविदाम् – उत्तमतत्त्वविदाम्  
+उत्तमतत्त्वविदाम्  
+उत्तमतत्त्वविदाम्, आत्मयाथात्म्यविदां  
+आत्मयाथात्म्यविदां  
+आत्मयाथात्म्यविदां, लोकान्  
+लोकान्  
+लोकान् - समूहान्  
+समूहान्  
+समूहान् अमलान्  
+अमलान्  
+अमलान् – मलरहितान्  
+मलरहितान्  
+मलरहितान्, अज्ञानरहितान्  
+अज्ञानरहितान्  
+प्रतिपद्यते  
+प्रतिपद्यते - प्राप्नोति  
+प्राप्नोति  
+प्राप्नोति – such  
+
+such such a person attains the group of people who have superior knowledge a person attains the group of people who have superior knowledge a person attains the group of people who have superior knowledge – means those who have realized the means those who have realized the true nature of the Self, and who are without any blemish true nature of the Self, and who are without any blemish and without any ignorance.
+
+सत्त्वे  
+सत्त्वे प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे तुतुतुतु मृतः  
+मृतः  
+मृतः आत्मविदां  
+आत्मविदां  
+आत्मविदां कुलेषु  
+कुलेषु  
+कुलेषु जनित्वा  
+जनित्वा  
+जनित्वा – that means when one dies while the satva guna is high,  
+
+that means when one dies while the satva guna is high, he will be born in the families of those who have realized the he will be born in the families of those who have realized the nature of Self, nature of Self,
+
+आत्मयाथात्म्यज्ञानसाधनेषु  
+आत्मयाथात्म्यज्ञानसाधनेषु पुण्यकर्मसु  
+पुण्यकर्मसु  
+पुण्यकर्मसु अधिकरोति  
+अधिकरोति  
+अधिकरोति इति  
+इति  
+इति उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति – and becomes  
+
+and becomes and becomes qualified qualified qualified to perform to perform to perform the the good good auspicious auspicious auspicious deeds which are the means deeds which are the means deeds which are the means for for for attaining the true real nature of the Self.
+
+attaining the true real nature of the Self.
+
+In this and next sloka, the benefits attained by those embodied souls who have the qualities of satva, rajas and tamas pronounced at the time death.
+
+उत्तम विदां लोकान् – This is explained according to context here. Having born in the families of  
+
+those who have superior knowledge which is the knowledge of the Self and who have pure mind cleansed with practice of such knowledge or having united with groups of such people, a person whose satva preponderates during death would be on path to liberation. Mere satva guna being Page 29 of 53 [[P30]] high cannot be the means to liberation. But one who dies while the satva guna is pronounced, would join the realized ones and then get to realize the nature of Self and then adopt the means
+
+to liberation is the bhaava. Shruti clearly says तमेवं विद्वान् अमृत इह भवति । नान्य: पन्था अयनाय विद्यते ।.  
+so उत्तमविदां लोकान् in the sloka means successively he gets to adopt the means to liberation. For  
+liberation परमात्मोपासने or prapatti is a must. That is explained in bhashya as पुण्यकर्मसु अधिकरोति.  
+
+Through the grace of Bhagavan such a one would get the ultimate benefit is the bhaava.
 </details>
 </details>
 
@@ -55,6 +263,13 @@ title = "14 यदा सत्त्वे"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥14.14॥ --,**यदा सत्त्वे प्रवृद्धे** उद्भूते **तु प्रलयं** मरणं **याति** प्रतिपद्यते **  
+देहभृत्** आत्मा; **तदा उत्तम-विदां** महद्-आदि-तत्त्व-विदाम् इत्य् एतत्; **लोकान् अमलान्** मल-रहितान् **प्रतिपद्यते** प्राप्नोति इत्य् एतत्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥14.14॥ --,**यदा सत्त्वे प्रवृद्धे** उद्भूते **तु प्रलयं** मरणं **याति** प्रतिपद्यते **देहभृत्** आत्मा; **तदा उत्तमविदां** महदादितत्त्वविदाम् इत्येतत्; **लोकान् अमलान्** मलरहितान् **प्रतिपद्यते** प्राप्नोति इत्येतत्॥
@@ -83,48 +298,63 @@ principles-mahat and the rest.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.14॥ सात्त्विकादीनां भावानां पारलौकिकं फलविभागमुदाहरति --
-**मरणेति।** सङ्गः सक्ती रागस्तृष्णा तद्बलादनुष्ठानद्वारा
-लभ्यमानमित्यर्थः। गौणं सत्त्वादिगुणप्रयुक्तमिति यावत्। तत्र
-सत्त्वगुणवृद्धिकृतफलविशेषमाह -- **यदेति।**
-मलरहिताव्रजस्तमसोरन्यतरस्योद्भवो मलं तेन
-रहितानागमसिद्धान्ब्रह्मलोकादीनित्यर्थः।
+॥14.14॥ सात्त्विकादीनां भावानां पार-लौकिकं फल-विभागमुदाहरति --
+**मरणेति।** सङ्गः सक्ती रागस् तृष्णा तद् बलाद् अनुष्ठान-द्वारा
+लभ्यमानमित्यर्थः।  
+गौणं सत्त्वादि-गुण-प्रयुक्तम् इति यावत्।  
+तत्र
+सत्त्व-गुण-वृद्धि-कृत-फल-विशेषम् आह -- **यद् एति।**
+मल-रहिताव्रजस्-तमसोर् अन्यतरस्योद्भवो मलं तेन
+रहितानागमसिद्धान् ब्रह्म-लोकादीनित्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.14॥ प्रलयं मरणम्। उत्तमविदां हिरण्यगर्भाद्युपासकानां देवानां वा
-लोकान्। अमलान्निर्दुःखान्।
+॥14.14॥ प्रलयं मरणम्।  
+उत्तमविदां हिरण्य-गर्भाद्य्-उपासकानां देवानां वा
+लोकान्।  
+अमलान् निर्दुःखान्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.14॥ मरणद्वारेणापि यत्पारलौकिकं फलं प्राप्यते तदपि सहेतुकं सर्वं
-सत्तवादिगुणप्रयुक्तमेवेति दर्शयन्नाह -- यदेति द्वाभ्याम्। तत्र
-सत्त्ववृद्धिकृतं फलविशेषमाह। यदा सत्त्वे विवृद्धे उद्भूते देहभृज्जीवः
-प्रलयः मरणं याति प्राप्नोति तदा उत्तमविदां
-महत्तत्त्वहिरण्यगर्भादितत्त्वविदां तदुपासकानां लोकानागमसिद्धान्
-ब्रह्मलोकादीनमलान् रजस्तमसोरन्यतरदुद्भूतं मलं तेन रहितान्प्रतिपद्यते
+॥14.14॥ मरणद्वारेणापि यत् पार-लौकिकं फलं प्राप्यते तद् अपि सहेतुकं सर्वं
+सत्तवादि-गुण-प्रयुक्तम् एवेति दर्शयन्नाह -- यद् एति द्वाभ्याम्।  
+तत्र
+सत्त्व-वृद्धि-कृतं फल-विशेषम् आह।  
+यदा सत्त्वे विवृद्धे उद्भूते देहभृज् जीवः
+प्रलयः मरणं याति प्राप्नोति तदा उत्तम-विदां
+महत्-तत्त्व-हिरण्य-गर्भादि-तत्त्व–विदां तद् उपासकानां लोकानागमसिद्धान्
+ब्रह्म-लोकादीन-मलान् रजस्-तमसोर् अन्यतरद् उद्भूतं मलं तेन रहितान् प्रतिपद्यते
 प्राप्नोतीत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.14॥ इदानीं मरणसमये विवृद्धानां सत्त्वादीनां फलविशेषमाह द्वाभ्याम्
+॥14.14॥ इदानीं मरण-समये विवृद्धानां सत्त्वादीनां फल-विशेषम् आह द्वाभ्याम्
 -- सत्त्वे प्रवृद्धे सति यदा प्रलयं मृत्युं याति प्राप्नोति देहभृत्
-देहाभिमानी जीवस्तदोत्तमा ये हिरण्यगर्भादयस्तद्विदां तदुपासकानां
-लोकान्देवसुखोपभोगस्थानविशेषानमलान् रजस्तमोमलरहितान्प्रतिपद्यते
+देहाभिमानी जीवस् तदोत्तमा ये हिरण्य-गर्भादयस् तद् विदां तद् उपासकानां
+लोकान् देव-सुखोपभोग-स्थान-विशेषानम् अलान् रजस्-तमोमल-रहितान् प्रतिपद्यते
 प्राप्नोति।
 </details>
 
-
 <details><summary>रामरायः - १४</summary>
 
-यदेति। तदपि फलं सहेतुकं सकारणं गौणं सत्त्वादिगुणप्रयुक्तमेवेत्यर्थः। यदा देहभृत् सत्त्वे प्रवृद्धे सति तु प्रलयं याति, तदा अमलानुत्तमविदां लोकान् प्रतिपद्यते। आत्मेति। अनात्मन्यात्माभिमानवानज्ञ इत्यर्थः। यद्वा आत्मा प्रलयं यातीव, लोकान् प्रतिपद्यत इवेति बोध्यम्। न हि वस्तुत आत्मनो मरणादिसम्भवः। 
+यद् एति।  
+तद् अपि फलं सहेतुकं सकारणं गौणं सत्त्वादि-गुण-प्रयुक्तम् एवेत्यर्थः।  
+यदा देहभृत् सत्त्वे प्रवृद्धे सति तु प्रलयं याति,  
+तदा अमलानुत्तमविदां लोकान् प्रतिपद्यते।  
+आत्मेति।  
+अनात्मन्यात्माभिमानवानज्ञ इत्य् अर्थः।  
+यद् वा आत्मा प्रलयं यातीव, लोकान् प्रतिपद्यत इवेति बोध्यम्।  
+न हि वस्तुत आत्मनो मरणादि-सम्भवः। 
 
 [[७५२]]
 
-उत्तमविदां तत्त्वविदां लोकान् समूहान् प्रतिपद्यते, आत्मविदां कुलेषु जायत इत्यर्थः इति रामानुजः। तन्मन्दम् , लोकशब्दस्य प्रसिद्धं भुवनार्थं त्यक्त्वा अप्रसिद्धसमूहार्थकल्पनम् , तत्रापि समूहान् प्रतिपद्यत इत्यस्य कुलेषु जायत इत्यर्थवर्णनं चायुक्तमिति॥१४॥
+उत्तमविदां तत्त्व-विदां लोकान् समूहान् प्रतिपद्यते, आत्म-विदां कुलेषु जायत इत्य्-अर्थः इति रामानुजः।  
+तन्-मन्दम् , लोक-शब्दस्य प्रसिद्धं भुवनार्थं त्यक्त्वा  
+अप्रसिद्धसमूहार्थ-कल्पनम् , तत्रापि समूहान् प्रतिपद्यत  
+इत्यस्य कुलेषु जायत इत्य् अर्थ-वर्णनं चायुक्तम् इति॥१४॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -134,14 +364,31 @@ If the embodied one meets death when Sattva is predominant, then he attains to t
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-यदेति । तुशब्दस्तमोरजसोर्व्यावृत्त्यर्थः । यदा यस्मिन्काले सत्त्वे तु सत्त्वगुणे प्रवृद्धे सति देहभृत्प्राणी प्रलयं याति म्रियते तदोत्तमविदां हिरण्यगर्भादय उत्तमास्तान् विदन्त्युपासत इत्युत्तमविदस्तेषां प्राप्यानमलान् मलं जन्मजरादिदुःखमेव तद्रहितान् लोकान् हिरण्यगर्भादिलोकान् प्रतिपद्यते प्राप्नोतीत्यर्थः । ननु ‘यत्कर्म कुरुते तदभिसंपद्यते’ इति पुण्यापुण्यकर्मानुरूपेण परलोकगतिः श्रूयते, कथं गुणानुगुण्येन गतिरुच्यते श्रुतिविरुद्धेतिचेत्सत्यम् । प्राणिनां स्वकर्मानुरूपेणैव शुभाशुभगतिर्न तु वर्णाश्रमाद्यनुरूपेण नापि पाण्डित्यानुरूपेण संभवति, तथाप्यसुभृतां मृतिकाले जन्मान्तरीयपुण्यापुण्यकर्मवशादेव सत्त्वादिगुणोत्कर्षस्तदनुरूपेणैव ब्रह्मादिलोकप्राप्तिस्ततो न श्रुतिविरोधो न स्मृतिविरोधश्चेति सिद्धम् ।  
-रजस्तमसश्च उत्कर्षे मृतस्य गतिमाह-
+यद् एति ।  
+तु शब्दस् तमो-रजसोर् व्यावृत्त्य्-अर्थः ।  
+यदा यस्मिन् काले सत्त्वे तु सत्त्व-गुणे प्रवृद्धे सति  
+देहभृत् प्राणी प्रलयं याति म्रियते तदोत्तमविदां  
+हिरण्य-गर्भादय उत्तमास्तान् विदन्त्य् उपासत  
+इत्य् उत्तम-विदस्तेषां प्राप्यानम् अलान् मलं जन्म-जरादि-दुःखम् एव  
+तद् रहितान् लोकान् हिरण्य-गर्भादि-लोकान् प्रतिपद्यते प्राप्नोतीत्यर्थः ।  
+ननु ऽयत्कर्म कुरुते तद् अभिसंपद्यतेऽ  
+इति पुण्यापुण्य-कर्मानुरूपेण पर-लोक-गतिः श्रूयते, कथं गुणानुगुण्येन गतिरुच्यते  
+श्रुति-विरुद्धेति चेत् सत्यम् ।  
+प्राणिनां स्व-कर्मानुरूपेणैव शुभाशुभगतिर् न तु वर्णाश्रमाद्य्-अनुरूपेण नापि पाण्डित्यानुरूपेण संभवति,  
+तथाप्य् असुभृतां मृति-काले जन्मान्तरीय-पुण्यापुण्य-कर्म-वशाद् एव सत्त्वादि-गुणोत्कर्षस्  
+तद् अनुरूपेणैव ब्रह्मादि-लोक-प्राप्तिस् ततो न श्रुति-विरोधो न स्मृति-विरोधश् चेति सिद्धम् ।  
+रजस्-तमसश् च उत्कर्षे मृतस्य गतिमाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यदेति । यदा सत्त्वे प्रवृद्धे वृद्धिं गते तु सति देहभृदात्मा जीवः प्रलयं मरणं याति तदोत्तमान् हिरण्यगर्भादीन् विदन्तीत्युत्तमविदः, तेषां ये लोकाः अमलाः सुखभोगस्थानविशेषास्तान् लोकान् प्रतिपद्यते ।  
-रजस्तमसोरेद्रके मरणं प्रपन्नस्य फलविशेषं विवृणोति—
+यद् एति ।  
+यदा सत्त्वे प्रवृद्धे वृद्धिं गते तु सति  
+देहभृद् आत्मा जीवः प्रलयं मरणं याति  
+तदोत्तमान् हिरण्य-गर्भादीन् विदन्तीत्युत्तम् अविदः, तेषां ये लोकाः  
+अमलाः सुख-भोग-स्थान-विशेषास्तान् लोकान् प्रतिपद्यते ।  
+रजस्-तमसोरेद्रके मरणं प्रपन्नस्य फल-विशेषं विवृणोति—
+</details>
 </details>
 </details>
 
@@ -375,3 +622,17 @@ When an embodied (self) encounters death, while goodness is developed, then he r
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P73]] SLOKAM 14  
+यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत्।  
+तदोत्तमविदां लोकानमलान्प्रतिपद्यते॥  
+yadA sattve pravrddhe tu pralayam yAti deha bhrt ।  
+tadA uttamavidAm lokAn amalAn pratipadyate ॥  
+Meaning:  
+
+When an embodied soul dies with sattva in predominance, he goes to the highest planes of consciousness which are pure.
+
+Comments: In chapter 6 it was said that an aspirant continues where he left in his next janma, prApya puNyakrtAm lokAn ushitvA sASvatI: samA:, (ch. 6.41) after reaching the regions attained by those with merit and residing there for considerable time. This is the effect of the predominance of sattva at the time of leaving the body.
+</details>

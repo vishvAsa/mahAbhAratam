@@ -16,9 +16,11 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/25_tadityanabhisandh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तदित्यनभिसन्धाय फलं यज्ञतपःक्रियाः।  
 दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः॥17.25॥
+</details>
 </details>
 
 </div>
@@ -26,26 +28,418 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/25_tadityanabhisandh.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.25॥**फलम् अनभिसन्धाय** वेदाध्ययनयज्ञतपोदानक्रियाः **मोक्षकाङ्क्षिभिः** त्रैवर्णिकैर् याः **क्रियन्ते;** ता ब्रह्मप्राप्तिसाधनतया ब्रह्मवाचिना **तद् इति**शब्दनिर्देश्याः।  
-        
-सवः कः किं यत्तत्पदमनुत्तमम् (वि॰ सह॰ ना॰ 91) इति तच्छब्दो हि ब्रह्मवाची प्रसिद्धः। एवं वेदाध्ययनयज्ञादीनां मोक्षसाधनभूतानां तच्छब्दनिर्देश्यतया तद् इति शब्दान्वय उक्तः। त्रैवर्णिकानाम् अपि तथाविधवेदाध्ययनाद्यनुष्ठानाद् एव तच्छब्दान्वय उपपन्नः। अथ एषांसत् शब्दान्वयप्रकारं वक्तुं लोके सच्छब्दस्य व्युत्पत्तिप्रकारम् आह --
+॥17.25॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥17.25॥ एवं स्वर्गापवर्ग-साधन-समस्त-वैदिक-साधारणं प्रणवान्वय-रूपं लक्षणम् उक्तम्;  
+अथ तत्-सच्छब्दौ मोक्ष-साधनानां त्रिवर्ग-साधनानां च विशेष-लक्षणतयोच्येते।  
+वक्ष्यति चैतद् अष्टादशारम्भे \[रा.भा.श्लो.1\] --
+
+> वैदिकस्य च कर्मणः सामान्य-लक्षणं प्रणवान्वयः;  
+> तत्र मोक्षाभ्युदय-साधनयोर् भेदस् तत्-सच्छब्द-निर्देश्यत्वेन
+
+इति।
+
+"**एतेषाम्**" इति त्रयाणां परामर्शः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**फलम् अनभिसन्धाय** वेदाध्ययन-यज्ञ-तपो-दान-क्रियाः  
+**मोक्षकाङ्क्षिभिस्** त्रैवर्णिकैर् याः **क्रियन्ते**,  
+ता ब्रह्म-प्राप्ति-साधनतया ब्रह्म-वाचिना **तद्-इति**-शब्द-निर्देश्याः।
 
-॥17.25॥ एवं स्वर्गापवर्गसाधनसमस्तवैदिकसाधारणं प्रणवान्वयरूपं लक्षणमुक्तम् अथ तत्सच्छदौ मोक्षसाधनानां त्रिवर्गसाधनानां च विशेषलक्षणतयोच्येते। वक्ष्यति चैतदष्टादशारम्भे \[रा.भा.श्लो.1\]वैदिकस्य च कर्मणः सामान्यलक्षणं प्रणवान्वयः तत्र मोक्षाभ्युदयसाधनयोर्भेदः तत्सच्छब्दनिर्देश्यत्वेन इति। एतेषामिति त्रयाणां परामर्शः। उक्तानां यज्ञादीनामुपलक्षणतया वेदेष्वपि तच्छब्दप्रवृत्तिज्ञापनाय वेदाध्ययनोपादानम्। मोक्षकाङ्क्षिभिः इत्यनेनसूचितमाब्रह्मप्राप्तिसाधनतयेति। तदिति -- फलमनभिसन्धायेत्यन्वयः। तच्छब्दाभिधेयब्रह्मप्राप्तिसाधनतया तच्छब्दोपचार्यतया बुद्ध्वा फलान्तरमनभिसन्धायेत्यर्थः। इति करणसामर्थ्यात्उदाहृत्य इति पदं वा पूर्वश्लोकादनुषञ्जनीयमित्यभिप्रायेणाऽऽहतदितिशब्दनिर्देश्या इति। तच्छब्दस्य ब्रह्मनामत्वे सिद्धे हि तेन तत्प्राप्तिसाधनतयेति लक्षणा; तदेव कुतः इत्यत्र तदिति श्रुतेरुपबृंहणेन विशदीकृतत्वमभिप्रेत्याऽऽहसव इति। भगवन्नामसहस्रेयानि नामानि गौणानि विख्यातानि महात्मनः \[म.भा.13।149।13वि.स.ना.15\] इति प्रक्रमात्नाम्नां सहस्रम् \[म.भा.13।149।121वि.स.ना.157\] इति निगमनाच्च यत्तदादिशब्दानां सर्वनामतया व्यापिनामपि विशेषतः साक्षात्परब्रह्मनामत्वं सिद्धमिति भावः। श्लोकेऽनुक्तस्यापि वेदाध्ययनस्य प्रयोजकेन सङ्गृहीतत्वमाहएवमिति। तथापि त्रयाणामन्वयो न सिध्यति; ब्राह्मणशब्दनिर्दिष्टानां त्रैवर्णिकानां मोक्षसाधनत्वनिबन्धनतच्छब्दनिर्देश्यत्वाभावादित्यत्राऽऽहत्रैवर्णिकानामपीति। मोक्षकाङ्क्षिभिः क्रियन्ते इत्यनेन परम्परया तदन्वयः सूचित इति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.25 Whatever acts such as the study of the Vedas, sacrifices, austerities and gifts are done without aiming at results by those of the first three stations, seeking only final release - these are designated by the term Tat referring to the brahman, since they constitute the means for attainment of brahman. For it is well known that the term Tat signifies brahman, as in the following passage: He is Sah,Vah, Kah, Kim, Yat, Tat, Padam, Anuttamam.' (M.B., 13.254.91). Thus, the study of the Vedas, sacrifices etc., which are the means of attaining release, have been stated; the connection of Tat has been spoken of since the word Tat signifies them (i.e., the study of Vedas etc.). The connection of the term Tat with the three stations is shown because of their practising the study of the Vedas etc., in the way stated. In order to show how the term Sat is connected with these, Sri Krsna shows the etymology of the term Sat, as it is prevalent in the world:
+Whatever acts such as the study of the Vedas, sacrifices, austerities and gifts are done without aiming at results by those of the first three stations, seeking only final release - these are designated by the term Tat referring to the brahman, since they constitute the means for attainment of brahman.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उक्तानां यज्ञादीनाम् उपलक्षणतया वेदेष्व् अपि तच्छब्द-प्रवृत्ति-ज्ञापनाय वेदाध्ययनोपादानम्।  
+**मोक्षकाङ्क्षिभिर्** इत्य् अनेन सूचितम् आह -- **ब्रह्म-प्राप्ति-साधनतयेति**।  
+"**तद्** इति -- **फलम् अनभिसन्धाये**"त्य् अन्वयः।  
+तच्छब्दाभिधेय-ब्रह्म-प्राप्ति-साधनतया तच्छब्दोपचार्यतया बुद्ध्वा  
+फलान्तरम् अनभिसन्धायेत्य् अर्थः।  
+"इति"-करण-सामर्थ्याद् "उदाहृत्य" इति पदं वा पूर्व-श्लोकाद् अनुषञ्जनीयम् इत्य् अभिप्रायेणाऽऽह -- **तद्-इति-शब्द-निर्देश्या** इति।
+</details>
+</details>
+
+> स वः कः किं यत् तत् पदम् अनुत्तमम् (वि॰ सह॰ ना॰ 91)
+
+इति तच्छब्दो हि ब्रह्म-वाची प्रसिद्धः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+For it is well known that the term Tat signifies brahman, as in the following passage: He is Sah,Vah, Kah, Kim, Yat, Tat, Padam, Anuttamam.' (M.B., 13.254.91).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+तच्छब्दस्य ब्रह्म-नामत्वे सिद्धे हि तेन तत्-प्राप्ति-साधनतयेति लक्षणा;  
+तद् एव कुत इत्य् अत्र "तद्" इति श्रुतेर् उपबृंहणेन विशदीकृतत्वम् अभिप्रेत्याऽऽह -- **स व** इति।  
+भगवन्-नाम-सहस्रे --
+
+> यानि नामानि गौणानि विख्यातानि महात्मनः \[म.भा.13।149।13; वि.स.ना.15\]
+
+इति प्रक्रमात् --
+
+> नाम्नां सहस्रम् \[म.भा.13।149।121; वि.स.ना.157\]
+
+इति निगमनाच् च यत्-तदादि-शब्दानां सर्वनामतया व्यापिनाम् अपि  
+विशेषतः साक्षात्-परब्रह्म-नामत्वं सिद्धम् इति भावः।
+</details>
+</details>
+
+एवं वेदाध्ययन-यज्ञादीनां मोक्ष-साधन-भूतानां  
+तच्छब्द-निर्देश्यतया तद् इति शब्दान्वय उक्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, the study of the Vedas, sacrifices etc., which are the means of attaining release, have been stated; the connection of Tat has been spoken of since the word Tat signifies them (i.e., the study of Vedas etc.).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+श्लोके ऽनुक्तस्यापि वेदाध्ययनस्य प्रयोजकेन सङ्गृहीतत्वम् आह -- **एवम्** इति।
+</details>
+</details>
+
+त्रैवर्णिकानाम् अपि तथा-विध-वेदाध्ययनाद्य्-अनुष्ठानाद् एव  
+तच्छब्दान्वय उपपन्नः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The connection of the term Tat with the three stations is shown because of their practising the study of the Vedas etc., in the way stated.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+तथापि त्रयाणाम् अन्वयो न सिध्यति;  
+ब्राह्मण-शब्द-निर्दिष्टानां त्रैवर्णिकानां मोक्ष-साधनत्व-निबन्धन-तच्छब्द-निर्देश्यत्वाभावाद् इत्य् अत्राऽऽह -- **त्रैवर्णिकानाम् अपीति**।  
+"**मोक्षकाङ्क्षिभिः क्रियन्त**" इत्य् अनेन परम्परया तदन्वयः सूचित इति भावः।
+</details>
+</details>
+
+अथैषां सच्छब्दान्वय-प्रकारं वक्तुं लोके सच्छब्दस्य व्युत्पत्ति-प्रकारम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+In order to show how the term Sat is connected with these, Sri Krsna shows the etymology of the term Sat, as it is prevalent in the world:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'With TAT, are acts of Yajña Tapas, and of Gift, performed by Moksha-aspirants, wishing not for fruit.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P42]] Sloka 17.25 25
+
+अथ  
+अथ एतेषां  
+एतेषां  
+एतेषां 'तत्  
+तत्  
+तत्' ' ' ' इतिशब्दान्वयप्रकारम्  
+इतिशब्दान्वयप्रकारम्  
+इतिशब्दान्वयप्रकारम् आह  
+आह  
+आह –  
+
+In the next sloka, the relation of the word Tat as applicable to all three varnas is going to be told.
+
+The अन्वय or association of Pranava in all vaidika kriyas whether for attaining svarga or  
+
+apavarga (moksha) was told. Now the usage of words, tat and sat, in moksha saadhana and trivarga saadhanas is going to be told.
+
+एतेषाम् – Indicates all three – braahmana, veda and yajna.  
+तदित्यनभिसन्धाय  
+तदित्यनभिसन्धाय फलं  
+फलं  
+फलं यज्ञतपःक्रियाः  
+यज्ञतपःक्रियाः  
+यज्ञतपःक्रियाः ।  
+दानक्रियाश्च  
+विविधाः  
+विविधाः  
+विविधाः क्रियन्ते  
+क्रियन्ते  
+क्रियन्ते मोक्षकाङ्क्षिभिः  
+मोक्षकाङ्क्षिभिः  
+मोक्षकाङ्क्षिभिः ।। 25 ॥  
+मोक्षकांक्षिभि: By those desiring moksha यज्ञ तप: क्रिया: the kriyas in the form of Yajna and Tapas  
+विविधा: दान क्रियाश्च  
+and different types of kriyas of the form of daana, फलम् अनभिसन्धाय are  
+performed without desire in fruits ‘तत्’ इति (उदाहृत्य) क्रियन्ते by uttering Tat in the beginning.  
+फलम्  
+फलम् अनभिसंधाय  
+अनभिसंधाय  
+अनभिसंधाय वेदाध्ययन  
+वेदाध्ययन  
+-यज्ञ  
+-तपो  
+-दानक्रियाः  
+दानक्रियाः मोक्षकाङ्क्षिभिः  
+मोक्षकाङ्क्षिभिः  
+मोक्षकाङ्क्षिभिः त्रैवर्णिकैःत्रै  
+वर्णिकैःत्रै  
+वर्णिकैः याः  
+याः  
+याः क्रियन्ते  
+क्रियन्ते  
+क्रियन्ते, , , , ताः  
+ताः  
+ताः ब्रह्मप्राप्तिब्र  
+ह्मप्राप्तिब्र  
+ह्मप्राप्ति-उपाय  
+उपायतया  
+तया  
+ह्मवाचिनाब्र  
+ह्मवाचिना तत्  
+तत्  
+तत् इति  
+इति  
+शब्देन  
+ब्देन  
+निर्देश्याः  
+निर्देश्याः । 'स वः  
+वः कः  
+कः  
+कः किंकिंकिंकिं यत्तत्पदमनुत्तमम्  
+यत्तत्पदमनुत्तमम्  
+यत्तत्पदमनुत्तमम्' (  
+
+' (' (
+
+' (वि  
+वि  
+विष्णुसहस्रनामस्तोष्  
+णुसहस्रनामस्तोष्  
+णुसहस्रनामस्तो. 91)  
+
+91)
+
+91) इति  
+इति  
+इति तच्छब्दो  
+तच्छब्दो  
+तच्छब्दो हि  
+हि  
+हि ब्र  
+ह्मवाचीब्र  
+ह्मवाची प्रसिद्धः  
+प्रसिद्धः  
+प्रसिद्धः । एवं  
+एवं  
+एवं वेदाध्ययन  
+वेदाध्ययन  
+-यज्ञादीनां  
+यज्ञादीनां मोक्षसाधनभूतानां  
+मोक्षसाधनभूतानां  
+मोक्षसाधनभूतानां तच्छब्दनिर्देश्यतया  
+तच्छब्दनिर्देश्यतया  
+तच्छब्दनिर्देश्यतया तत्  
+तत्  
+तत् इति  
+इति  
+इति शब्दान्वय  
+शब्दान्वय  
+शब्दान्वय उक्तः  
+उक्तः  
+उक्तः । त्रै  
+वर्णिकानाम्त्रै  
+वर्णिकानाम् अपि  
+अपि  
+अपि तथावि  
+तथावि  
+तथाविध वेदा  
+वेदा  
+वेदाध्ययनाद्यनुष्ठानाद्  
+ध्ययनाद्यनुष्ठानाद्  
+ध्ययनाद्यनुष्ठानाद् एव  
+एव  
+एव तच्छब्दान्वय  
+तच्छब्दान्वय  
+तच्छब्दान्वय उपपन्नः  
+उपपन्नः  
+उपपन्नः ।  
+फलम्  
+फलम् अनभिसंधाय  
+अनभिसंधाय  
+अनभिसंधाय वेदाध्ययन  
+वेदाध्ययन  
+-यज्ञ  
+-तपो  
+-दानक्रियाः  
+दानक्रियाः मो  
+मो  
+मोक्षकाङ्क्षिभिः  
+क्षकाङ्क्षिभिः  
+क्षकाङ्क्षिभिः त्रैवर्णिकैःत्रै  
+वर्णिकैःत्रै  
+वर्णिकैः याः  
+याः  
+याः क्रियन्ते  
+क्रियन्ते  
+क्रियन्ते, , , , - Without desiring  
+
+Without desiring any fruit, whatever acts such as Yajna, Tapas and Daana are performed by those belonging to three varnas and desiring liberation (mumukshus).
+
+ताः  
+ताः ब्रह्मप्राप्तिब्र  
+ह्मप्राप्तिब्र  
+ह्मप्राप्ति-उपाय  
+उपायतया  
+तया  
+तया ब्रह्मवाचिनाब्र  
+ह्मवाचिनाब्र  
+ह्मवाचिना तत्  
+तत्  
+तत् इति  
+इति  
+शब्दे  
+ब्दे  
+ब्देन निर्देश्याः  
+निर्देश्याः – those acts, because they are means to  
+
+those acts, because they are means to attaining Brahman, are suitable to be addressed with the word ‘Tat’ which denotes Parabrahman.
+
+Page 42 of 48
+
+[[P43]] 'स वः  
+वः कः  
+कः  
+कः किंकिंकिंकिं यत्तत्पदमनुत्तमम्  
+यत्तत्पदमनुत्तमम्  
+यत्तत्पदमनुत्तमम्' (  
+
+' (' (
+
+' (वि  
+वि  
+विष्णुसहस्रनामस्तोष्  
+णुसहस्रनामस्तोष्  
+णुसहस्रनामस्तो. 91)  
+
+91)
+
+91) इति  
+इति  
+इति तच्छब्दो  
+तच्छब्दो  
+तच्छब्दो हि  
+हि  
+हि ब्रह्मवाचीब्र  
+ह्मवाचीब्र  
+ह्मवाची प्रसिद्धः  
+प्रसिद्धः  
+प्रसिद्धः – It is wel  
+
+It is wel It is well known l known that the word Tat denotes Brahman as per what is recited in Vishnusahasranaama
+
+that the word Tat denotes Brahman as per what is recited in Vishnusahasranaama – एको  
+एको  
+एको नैक  
+नैक  
+नैक: : : : स  
+व: : : : क: : : : किंकिंकिंकिं यत्  
+यत्  
+यत् तत्  
+तत्  
+तत् पदमनुत्तमम्  
+पदमनुत्तमम्  
+पदमनुत्तमम्.  
+एवं  
+एवं वेदाध्ययन  
+वेदाध्ययन  
+-यज्ञादीनां  
+यज्ञादीनां मोक्षसाधनभूतानां  
+मोक्षसाधनभूतानां  
+मोक्षसाधनभूतानां – Thus for Vedadhyayana, Yajna and others which are  
+
+Thus for Vedadhyayana, Yajna and others which are means to attaining Moksha,
+
+तच्छ  
+तच्छब्दनिर्देश्यतया  
+ब्दनिर्देश्यतया  
+ब्दनिर्देश्यतया तत्  
+तत्  
+तत् इति  
+इति  
+इति शब्दान्वय  
+शब्दान्वय  
+शब्दान्वय उक्तः  
+उक्तः  
+उक्तः – the relation of word Tat is told through utterance of the  
+
+the relation of word Tat is told through utterance of the word ‘Tat’ in those acts.
+
+word ‘Tat’ in those acts. त्रै  
+वर्णिकानाम्त्रै  
+वर्णिकानाम् अपि  
+अपि  
+अपि तथावि  
+तथावि  
+तथाविध वेदा  
+वेदा  
+वेदाध्ययनाद्यनुष्ठानाद्  
+ध्ययनाद्यनुष्ठानाद्  
+ध्ययनाद्यनुष्ठानाद् एव  
+एव  
+एव तच्छब्दान्वय  
+तच्छब्दान्वय  
+तच्छब्दान्वय उपपन्नः  
+उपपन्नः  
+
+– Even for traivarnikas, those belonging to the three c belonging to the three classes of brahmana, kshatriya and vaishya, the association of word Tat lasses of brahmana, kshatriya and vaishya, the association of word Tat is reasonable because of this kind of anushthaana of vedadhyayana etc. is possible for all of them.
+
+In bhashya वेदाध्ययन is mentioned which shows that just like Yajna and others Tat shabda  
+relates to Vedas through उपलक्षण.  
+मोक्षकाङ्क्षिभि: - This means without desire in benefits other than moksha. That is because the  
+
+word Tat denotes Parabrahman and when acts such as Yajna, daana etc are used as means to moksha there can be no desire for other benefits. To the question – if Tat shabda denotes Brahman only it can be used as means to attain HIM, Bhashyakarar picks smruti upabruhmana pramana.
+
+In sahasranaama it is said व: स: क: किं यत् तत् – All are qualities of Bhagavan – it is said यानि  
+नामानि गौणानि विख्यातानि महात्मन: - names are all representing qualities – गौणानि. And नाम्नां सहस्रं  
+दिव्य  
+ानाम् is told – these indicate that though the words यत्, तत् are pronouns (सर्वनामs), they do  
+denote Parabrahman directly. All these names denote qualities of Bhagavan as told गौणानि. And  
+because HE dwells in all, HIS name is व: - सर्ववासित्वात् व:. Though residing in impure objects  
+also, HE remains pure and shines forth and so is said to be क: – सर्वेषु कनतीति क:. Upanishat says  
+द्वासुपर्णा सयुजा सखाया, समानं वृक्षं परिषस्वजाते । तयोरन्य: पिप्पलं स्वाद्वत्ति । अनश्नन्न  
+न्यो अभिचाकशीति ।‘. HE is  
+to be sought after and so is known as किम्. He is always trying to protect those who have taken  
+refuge in HIM and hence is known as यत्. HE makes HIS devotees get more devotion and  
+
+Page 43 of 48
+
+[[P44]] wisdom and hence known as तत्. He is the ultimate to be attained by HIS devotees and so  
+known as अनुत्तमं पदम् etc. In shruti Parabrahman is directly addressed as तत् – in तत्त्वमसि etc. So  
+it gets established that the word तत् is a name of Parabrahman.  
+In the beginning of 18th chapter, Bhashyakarar says – वैदिकस्य च कर्मण: सामान्यलक्षणं प्रणवान्वय:; तत्र  
+मोक्षाभ्युदयसाधनयोर्भेद: तत् सत् शब्दनिर्देश्यत्वेन.  
+एवं वेदाध्ययन-यज्ञादीनां मोक्षसाधनभूतानां – Though in the sloka we do not find vedaadhyayana  
+
+mentioned, since it is useful as moksha saadhana, it is included in Bhashya.
+
+A question arises that even then the anvaya of TAT for all three varnas indicated by ब्राह्मणशब्द is  
+not explained – this is answered in bhashya as त्रैवर्णिकानाम् अपि तथाविध वेदाध्ययनाद्यनुष्ठानाद् एव  
+तच्छब्दान्वय उपपन्नः.  
+In the sloka, क्रियन्ते मोक्षकाङ्क्षिभिः – indicates that it is परम्परया अन्वय. Those desiring moksha will  
+
+need to pronounce tat for all karmas etc. and successively it would lead to moksha. Performing karmas like this will cause manas shuddhi, then self realization (that one is shesha to Paramatman) and then bhakti will arise leading to bhaktiyoga and finally lead to moksha.
 </details>
 </details>
 
@@ -54,6 +448,18 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/25_tadityanabhisandh.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.25॥ --,**तम् इति अनभिसंधाय;** तत् इति ब्रह्माभिधानम् उच्चार्य  
+अनभिसंधाय च यज्ञादि-कर्मणः **फलं यज्ञ-तपः-क्रियाः**  
+यज्ञ-क्रियाश् च तपः-क्रियाश् च यज्ञ-तपः-क्रियाः **  
+दान-क्रियाश् च विविधाः** क्षेत्र-हिरण्य-प्रदानादि-लक्षणाः **क्रियन्ते** निर्वर्त्यन्ते **  
+मोक्ष-काङ्क्षिभिः** मोक्षार्थिभिः मुमुक्षुभिः॥  
+ओंतच्छब्दयोः विनियोगः उक्तः।  
+अथ इदानीं सच्छब्दस्य विनियोगः कथ्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.25॥ --,**तम् इति अनभिसंधाय;** तत् इति ब्रह्माभिधानम् उच्चार्य अनभिसंधाय च यज्ञादिकर्मणः **फलं यज्ञतपःक्रियाः** यज्ञक्रियाश्च तपःक्रियाश्च यज्ञतपःक्रियाः **दानक्रियाश्च विविधाः** क्षेत्रहिरण्यप्रदानादिलक्षणाः **क्रियन्ते** निर्वर्त्यन्ते **मोक्षकाङ्क्षिभिः** मोक्षार्थिभिः मुमुक्षुभिः॥ ओंतच्छब्दयोः विनियोगः उक्तः। अथ इदानीं सच्छब्दस्य विनियोगः कथ्यते --,
@@ -85,43 +491,59 @@ stated. Thereafter, the use of the word sat is bieng presently stated:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.25॥ मिति नाम्नः काम्याकाम्यकर्मसाधारण्येन यज्ञादौ विनियोगमुक्त्वा
-तदिति नाम्नो निष्कामेषु मुमुक्षुकर्मसु विनियोगं दर्शयति -- **तदिति।**
-मोक्षकाङ्क्षिभिः फलमनभिसंधाय विविधाः यज्ञतपःक्रियाः दानक्रियाश्च
-क्रियन्ते इति योजना। ननु फलं चेन्नाभिसंधीयते तर्हि किमभिसंधाय क्रियन्त
-इत्याकाङ्क्षायामाह -- **तदिति। क्रियन्ते इति।** सर्वाः क्रियास्तदिति
-ब्रह्मेति क्रियन्ते। यथा ब्रह्मवादिभिःब्रह्मार्पणं ब्रह्म
-हविर्ब्रह्माग्नौ ब्रह्मणा हुतम्। ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना
-इत्युक्तदिशा सर्वाः ससाधनफलाः क्रियाः ब्रह्मैवेदं सर्वमितिबुद्ध्या
-क्रियन्ते तथा मुमुक्षुभिरपीत्यर्थः। यदेव हि मुक्तानां स्वाभाविकं शीलं
-तदेव मुमुक्षूणां शास्त्रेण विधीयत इति प्रसिद्धेः। फलमनभिसंधायेति
-सान्निध्यात्तदितीत्यत्रापि सामर्थ्यादभिसंधायेति लभ्यते। तेन फलमनभिसंधाय
-तदित्यभिसंधाय क्रियाः प्रवर्तन्त इत्यन्वयोऽपि सुलभ एव। तदिति
-ब्रह्माभिधानमुच्चार्येति भाष्येऽपि उदाहृत्येति
-पूर्वश्लोकोक्तक्रियानुवृत्त्या योजनमस्मदुक्ताभिप्रायेणैव व्याख्येयम्
-उच्चारणस्यापि ब्रह्मानुसंधानार्थत्वादिति दिक्।
+॥17.25॥ मिति नाम्नः काम्या-काम्य-कर्म-साधारण्येन यज्ञादौ विनियोगम् उक्त्वा
+तद् इति नाम्नो निष्कामेषु मुमुक्षुकर्मसु विनियोगं दर्शयति -- **तद् इति।**
+मोक्ष-काङ्क्षिभिः फलम् अनभिसंधाय विविधाः यज्ञ-तपः-क्रियाः दान-क्रियाश् च
+क्रियन्ते इति योजना।  
+ननु फलं चेन्नाभिसंधीयते तर्हि किम्-अभिसंधाय क्रियन्त
+इत्य् आकाङ्क्षायाम् आह -- **तद् इति।  
+क्रियन्ते इति।** सर्वाः क्रियास् तद् इति
+ब्रह्मेति क्रियन्ते।  
+यथा ब्रह्म-वादिभिः ब्रह्मार्पणं ब्रह्म
+हविर्ब्रह्माग्नौ ब्रह्मणा हुतम्।  
+ब्रह्मैव तेन गन्तव्यं ब्रह्म-कर्म-समाधिना
+इत्य् उक्त-दिशा सर्वाः ससाधन-फलाः क्रियाः ब्रह्मैवेदं सर्वम् इति-बुद्ध्या
+क्रियन्ते तथा मुमुक्षुभिर् अपीत्य्-अर्थः।  
+यद् एव हि मुक्तानां स्वाभाविकं शीलं
+तद् एव मुमुक्षूणां शास्त्रेण विधीयत इति प्रसिद्धेः।  
+फलम् अनभिसंधायेति
+सान्निध्यात् तद् इतीत्य्-अत्रापि सामर्थ्याद् अभिसंधायेति लभ्यते।  
+तेन फलम् अनभिसंधाय
+तदित्य् अभिसंधाय क्रियाः प्रवर्तन्त इत्य् अन्वयो ऽपि सुलभ एव।  
+तद् इति
+ब्रह्माभिधानमुच्चार्येति भाष्ये ऽपि उदाहृत्येति
+पूर्व-श्लोकोक्त-क्रियानुवृत्त्या योजनम्  
+अस्म-दुक्ताभिप्रायेणैव व्याख्येयम्
+उच्चारणस्यापि ब्रह्मानुसंधानार्थत्वाद् इति दिक्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.25॥ ओमिति नाम्नो विनियोगमुक्त्वा तदित्यस्य विनियोगमाह -- तदिति।
-फलमनभिसंधाय मोक्षकाङ्क्षिभिः मुमुक्षुभिः यज्ञतपः क्रिया दानक्रियाश्च
-विविधाः क्षेत्रहिरण्यप्रदानादिलक्षणाः तदिति ब्रह्माभिधानमुच्चार्य
+॥17.25॥ ओम् इति नाम्नो विनियोगम् उक्त्वा तद् इत्यस्य विनियोगम् आह -- तद् इति।
+फलम् अनभिसंधाय मोक्ष-काङ्क्षिभिः मुमुक्षुभिः यज्ञ-तपः क्रिया दान-क्रियाश् च
+विविधाः क्षेत्र-हिरण्य-प्रदानादि-लक्षणाः  
+तद् इति ब्रह्माभिधानम् उच्चार्य
 क्रियन्ते निर्वर्त्यन्ते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.25॥ द्वितीयं तच्छब्दं व्याचष्टे -- तदिति।
-तत्त्वमसीत्यादिश्रुतिप्रसिद्धं तदिति ब्रह्मणो नामोदाहृत्य
-फलमनभिसंधायान्तःकरणशुद्ध्यर्थं यज्ञतपःक्रिया दानक्रियाश्च विविधा
-मोक्षकाङ्क्षिभिः क्रियन्ते तस्मादतिप्रशस्तमेतत्।
+॥17.25॥ द्वितीयं तच्छब्दं व्याचष्टे -- तद् इति।
+तत्त्वम् असीत्यादि-श्रुति-प्रसिद्धं तद् इति ब्रह्मणो नामोदाहृत्य
+फलम् अनभिसंधायान्तःकरण-शुद्ध्य्-अर्थं यज्ञ-तपः-क्रिया दान-क्रियाश् च विविधा
+मोक्ष-काङ्क्षिभिः क्रियन्ते तस्माद् अतिप्रशस्तम् एतत्।
 </details>
-
 
 <details><summary>रामरायः - २५</summary>
 
-तदिति। ओमित्यस्य विनियोगं दर्शयित्वा तदित्यस्य दर्शयति। मोक्षकाङ्क्षिभिस्तदित्युच्चार्य फलमनभिसन्धाय यज्ञतपःक्रिया विविधा दानक्रियाश्च क्रियन्ते। क्रियन्त इति क्रियाः कर्माणि, न तु करणं क्रिया, क्रियत इत्यनेनानन्वयात्। मुमुक्षुभिरिति। चित्तशुद्धि- ज्ञानप्राप्तिद्वारा मोक्षाभिलाषिभिरित्यर्थः। न हि मुमुक्षूणां विदुषां संन्यासिनां क्रियाधिकारोऽस्ति॥२५॥
+तद् इति।  
+ओमित्यस्य विनियोगं दर्शयित्वा तद् इत्य् अस्य दर्शयति।  
+मोक्ष-काङ्क्षिभिस्तदित्य् उच्चार्य फलम् अनभिसन्धाय  
+यज्ञ-तपः-क्रिया विविधा दान-क्रियाश् च क्रियन्ते।  
+क्रियन्त इति क्रियाः कर्माणि, न तु करणं क्रिया, क्रियत इत्य् अनेनानन्वयात्।  
+मुमुक्षुभिर् इति।  
+चित्तशुद्धि- ज्ञान-प्राप्ति-द्वारा मोक्षाभिलाषिभिर् इत्यर्थः।  
+न हि मुमुक्षूणां विदुषां संन्यासिनां क्रियाधिकारो ऽस्ति॥२५॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -131,14 +553,26 @@ With 'Tat,' without aiming at the fruits, are the acts of sacrifice and austerit
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-तदितीति । उदाहृत्येति पदं पूर्वोक्तमनुवर्तते । मोक्षकाङ्क्षिभिर्मोक्षैककामैः । एतेन पूर्वोक्तानां कामित्वं सूचितम् । मुमुक्षुभिर्ब्राह्मणैः फलं कर्मजन्यमनभिसंधाय संकल्पाननपेक्ष्य चेश्वरार्पणबुद्ध्या चित्तशुद्धये कर्मारम्भादौ तदिति पदमुदाहृत्य समुच्चार्य यज्ञदानतपःक्रियाः श्रौतादयो यज्ञक्रियाः, शारीरादयस्तपःक्रियाः, कन्यागवादिभेदेन विविधा दानक्रियाश्च क्रियन्ते । श्रद्धाद्यङ्गलोपे सति तत्पदप्रयोगेण सगुणाः क्रियन्त इत्यर्थः ।  
-एवमोंतच्छब्दयोर्विनियोगमुक्त्वाथ सच्छब्दस्य विनियोगमाह—
+तद् इतीति ।  
+उदाहृत्येति पदं पूर्वोक्तम् अनुवर्तते ।  
+मोक्ष-काङ्क्षिभिर् मोक्षैक-कामैः ।  
+एतेन पूर्वोक्तानां कामित्वं सूचितम् ।  
+मुमुक्षुभिर् ब्राह्मणैः फलं कर्म-जन्यम् अनभिसंधाय  
+संकल्पानन्-अपेक्ष्य चेश्वरार्पण-बुद्ध्या चित्त-शुद्धये कर्मारम्भादौ तद् इति पदम् उदाहृत्य  
+समुच्चार्य यज्ञ-दान-तपः-क्रियाः श्रौतादयो यज्ञ-क्रियाः, शारीरादयस् तपः-क्रियाः,  
+कन्यागवादि-भेदेन विविधा दान-क्रियाश् च क्रियन्ते ।  
+श्रद्धाद्य्-अङ्गलोपे सति तत्-पद-प्रयोगेण सगुणाः क्रियन्त इत्य् अर्थः ।  
+एव मोंतच्छब्दयोर् विनियोगमुक्त्वाथ सच्छब्दस्य विनियोगमाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-तदिति । मोक्षकाङ्क्षिभिः पुरुषैः तदिति ब्रह्मणो द्वितीयनिर्देशमुच्चार्य यज्ञादिकर्मफलमनभिसंधाय यज्ञक्रियाः तपःक्रियाश्च क्षेत्रहिरण्यादिभेदेन विविधा दानक्रियाश्च क्रियन्ते निर्वर्त्यन्ते ।  
+तद् इति ।  
+मोक्ष-काङ्क्षिभिः पुरुषैः तद् इति ब्रह्मणो द्वितीय-निर्देशम् उच्चार्य  
+यज्ञादि-कर्म-फलम् अनभिसंधाय यज्ञ-क्रियाः  
+तपः-क्रियाश् च क्षेत्र-हिरण्यादि-भेदेन विविधा दान-क्रियाश् च क्रियन्ते निर्वर्त्यन्ते ।  
 ब्रह्मणस्तृतीयं निर्देशं निर्दिशति—सदिति द्वाभ्याम् ।
+</details>
 </details>
 </details>
 
@@ -172,15 +606,7 @@ With the belief that Tat is their resort, and without thinking of that reward, t
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥17.23 -- 17.27॥ इदानीं ये गुणत्रितयसंकटोत्तीर्णधियः ते क्रियां कथमाचरन्ति इति तादृक़्प्रकार उच्यते -- ओमित्यादि अभिधीयते इत्यन्तम्। ओं तत् सत् इत्येभिस्त्रिभिः शब्दैर्ब्रह्मणो निर्देशः; संमुखीकरणम्। तत्र ओम् इत्यनेन शास्त्रार्थोऽयमादेहसंबन्धमूरीकार्य इति सूच्यते। तत् इति सर्वनामपदेन सामान्यमात्राभिधायिना विशेषपरामर्शमात्रासमर्थेन फलानभिसंधानं ब्रह्मण्युच्यते अभिसंधानस्य विशेषपरिग्रहमन्तरेण अभावात् सकलविशेषानुग्राहित्वेऽपि सकलफलसंधाने सर्वकर्तृतायामपि विशिष्टफलायोगात्। सत् इत्यमुया श्रुत्या प्रशंसा अभिधीयते। क्रियमाणमपि इदं यज्ञादिकं दुष्टम् इति बुद्ध्या क्रियमाणं तामसतामेति। विशिष्टफलाभिसंधानेन च क्रियमाणं न च सत्; बन्धाधायकमेवेति। तस्मात् कर्तव्यमिदम् इति मन्वानाः \[ फलविशेषमनभिसंदधानाः \] यज्ञादि कुर्वाणा अपि न बध्यन्ते। अनेनैवाभिप्रायेण आदिपर्वण्युक्तम् -- तपो न कल्कोऽध्ययनं न कल्कः  
-  
-स्वाभाविको वेदविधिर्न कल्कः।  
-  
-प्रसह्य वित्ताहरणं न कल्क  
-  
-स्तान्येव भावोपहतानि कल्कः॥  
-  
-+++(M; Adi; Ch; 1; verse 210 )+++ इति। कल्कः; बन्धकः। स्वाभाविक इति -- ब्राह्मणेन निष्कारणं षडङ्गं +++(omits षडङ्गम् )+++ वेदादि अध्येतव्यम् इति। प्रसह्य; शास्त्रलोकप्रसिद्धोचितया चेष्टया। भावेन; सत्त्वादिगुणत्रययोगिना चित्तेन उपहतान्येतान्येव,+++(;N;K उपहतान्येव )+++ बन्धकानि; नान्यथा इति तात्पर्यम्। अतो यज्ञादि यावच्छरीरभावितया कार्यमेव। तदर्थे \[ च \] हितं ( N;K विहितम् ) कर्म अर्जनादि। यदि वा ओम् इत्यनेन समुपशान्तसमस्तप्रपञ्चम् तत् इत्यनेनोद्भिद्यमानविश्वतरङ्गपरामर्शमात्रात्मकेच्छास्वातन्त्र्य -- स्वभावम् सत् इत्यनेन इच्छास्वातन्त्र्यभरविजृम्भमाणभेदकम्; पूर्णत्वेऽपि तावच्चित्रस्वभावतया भवनमिति प्रतिपाद्यते। तथाचोक्तम्,सद्भावे साधुभावे च इति। तेन परमं प्रशान्तं +++(S परमप्रशान्तरूपं )+++ रूपं पुरस्कृत्य दित्सायियक्षातितप्सात्मकेच्छातरङ्गसंगतं च मध्येकृत्य दानयज्ञतपःक्रियाकारककलापपरिपूर्णं यच्चरमं वपुः इदमुल्लसितम्; एतत् खलु समं त्रितयमनर्गलस्य स्वाभाविकं रूपम् इति कस्य किं कथं कुतः क्व +++(N omits क्व )+++ केन फलं स्यादिति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -368,3 +794,15 @@ Those who desire final emancipation perform the various acts of sacrifice and pe
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P176]] SLOKAM 25  
+तदित्यनभिसंधाय फलं यज्ञतपः क्रियाः।  
+दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः॥  
+tat iti anabhisandhAya phalam yaj~na tapa: kriyA: ।  
+dAnakriyA: ca vividhA: kriyante moksha kAnkshibhi: ॥  
+Meaning:  
+
+Those who aspire for moksha and perform yaj~nAs and austerities and gifts without expecting result utter the word 'tat' before they perform these acts. Comments: Since the word 'tat' refers to Brahman, the goal to be reached, that is moksha, the acts done without expectation of result and with the purpose of attaining moksha are chanted with 'tat'.
+</details>

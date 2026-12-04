@@ -16,9 +16,11 @@ title = "65 प्रसादे सर्वदुःखानाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/65_prasAde_sarvaduHk.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 प्रसादे सर्वदुःखानां हानिरस्योपजायते।  
 प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते॥2.65॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,120 @@ title = "65 प्रसादे सर्वदुःखानाम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/65_prasAde_sarvaduHk.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥2.65॥ अस्य पुरुषस्य मनसः प्रसादे सति प्रकृतिसंसर्गप्रयुक्तसर्वदुःखानां हानिर् उपजायते। प्रसन्नचेतस आत्मावलोकनविरोधिदोषरहितमनसस् तदानीम् एव हि विविक्तात्मविषया बुद्धिर् मयि पर्यवतिष्ठते अतो मनःप्रसादे सर्वदुःखानां हानिर् भवत्य् एव।
-</details>
+॥2.65॥ अस्य पुरुषस्य मनसः प्रसादे सति प्रकृति-संसर्ग-प्रयुक्त-सर्व-दुःखानां हानिर् उपजायते।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥2.65॥ प्रसादे इति श्लोके प्रसादहानिशब्दयोः क्रमात् षष्ठीद्वयान्वयभ्रमं व्युदस्यन्नन्वयप्रकारमाह अस्येति। दुःखाज्ञानमला धर्माः प्रकृतेस्ते न चात्मनः वि.पु.6।7।22 इत्याद्यभिप्रेतौपाधिकत्वेन हानियोग्यत्वार्थमाह प्रकृतीति। प्रतिबन्धकाभावे ह्याशु कार्योत्पत्तिरित्यभिप्रायेण प्रसन्नचेतस इत्यस्यार्थमाह आत्मावलोकनविरोधिदोषरहितमनस इति। मनःप्रसादस्य सर्वदुःखहानिहेतुत्वमात्मदर्शनहेतुत्वादुपपद्यत इति हेत्वर्थस्यहिशब्दस्यार्थमाह अत इति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.65 When the mind of this person gets serene, he gets rid of all sorrows originating from contact with matter. For, in respect of the peson whose mind is serene, i.e., is free from the evil which is antagonistic to the vision of the self, the Buddhi, having the pure self for its object, becomes established immediately. Thus, when the mind is serene, the loss of all sorrow surely arises.
+When the mind of this person gets serene, he gets rid of all sorrows originating from contact with matter.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**प्रसादे** इति श्लोके प्रसाद-हानि-शब्दयोः क्रमात् षष्ठी-द्वयान्वय-भ्रमं व्युदस्यन्न् अन्वय-प्रकारम् आह -- **अस्येति**।
+
+> दुःखाज्ञान-मला धर्माः प्रकृतेस् ते न चात्मनः \[वि.पु. 6।7।22\]
+
+इत्याद्य्-अभिप्रेतौपाधिकत्वेन हानि-योग्यत्वार्थम् आह -- **प्रकृतीति**।
+</details>
+</details>
+
+प्रसन्न-चेतस आत्मावलोकन-विरोधि-दोष-रहित-मनसस् तदानीम् एव हि विविक्तात्म-विषया बुद्धिर् मयि पर्यवतिष्ठते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+For, in respect of the peson whose mind is serene, i.e., is free from the evil which is antagonistic to the vision of the self, the Buddhi, having the pure self for its object, becomes established immediately.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रतिबन्धकाभावे ह्य् आशु कार्योत्पत्तिर् इत्य् अभिप्रायेण **प्रसन्न-चेतस** इत्य् अस्यार्थम् आह -- **आत्मावलोकन-विरोधि-दोष-रहित-मनस** इति।
+</details>
+</details>
+
+अतो मनः-प्रसादे सर्व-दुःखानां हानिर् भवत्य् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, when the mind is serene, the loss of all sorrow surely arises.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मनः-प्रसादस्य सर्व-दुःख-हानि-हेतुत्वम् आत्म-दर्शन-हेतुत्वाद् उपपद्यत इति हेत्व्-अर्थस्य **हि**-शब्दस्यार्थम् आह -- **अत** इति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 Peacefootnote{Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.} (or purity) of mind attained, all afflictions to him are at an end. To the pure-minded, soon indeed comes wisdomfootnote{'Wisdom' is the transcendent consciousness with reference to ātmā (ātma-darśana).}'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P21]] Sloka 65
+
+प्रसादे  
+सर्वदु  
+:खानां  
+हानिरस्योपजायते  
+।  
+प्रसन्नचेतसो  
+ाशुह्य  
+ाशु बुद्धि  
+: पर्यवतिष्ठते  
+॥ 65 ॥  
+अस्य प्रसादे When this persons mind is clear or pure or at peace सर्वदु:खानां  
+हानि: उपजायते destruction of all grief happens. प्रसन्न चेतस: That such a  
+person who has pure mind, बुद्धि: his knowledge of the Atman आशु पर्यवतिष्ठते  
+shines forth soon. हि Is this not well known ?  
+
+Page 21 of 33
+
+[[P22]] अस्य  
+पुरुषस्य  
+मनसः  
+प्रसादे  
+सति  
+प्रकृतिसंसर्गप्रयुक्तसर्वदुः  
+प्रकृतिसंसर्गप्रयुक्तसर्वदुःखानां  
+खानां  
+हानिः  
+उपजायते  
+। प्रसन्नचेतसः  
+आत्मावलोकनविरोधिदोषरहितमनसः  
+तदानीम्  
+एव  
+हि  
+विविक्तात्मविषया  
+बुद्धिः  
+मयि  
+पर्यवतिष्ठते  
+; अतो  
+मनःप्रसादे  
+र्वदुःखानां  
+हानिः  
+भवति  
+एव  
+।  
+For such a person, if the mind becomes pure, all the दु:खs which come  
+
+due to the contact with matter will get destroyed. For such a person
+
+who is प्रसन्न चेतस – that is one who has a pure mind without the defects  
+preventing आत्मावलोकन, the ज्ञान of the शुद्धात्मन् who is different and  
+distinct compared to the प्रकृति arises. Due to that only when that  
+मन:प्रसाद happens, all the दु:खs will definitely get destroyed.  
+प्रकृतिसंसर्गप्रयुक्त – As told in Vishnu Purana, ‘दु:खाज्ञानमला धर्मा: प्रकृतेस्ते न चात्मन: ।  
+निर्वाणमय एवायम् आत्मा ज्ञानमयोऽमल: ॥‘ (वि.पु. 6-7-22) – The दु:खs are all  
+connected with प्रकृति and not आत्मन् and they appear as औपाधिक in the Atman  
+
+and so they are to be destroyed is the meaning.
 </details>
 </details>
 
@@ -52,6 +150,19 @@ Peacefootnote{Prasāda is 'the serene and blessed mood' of the poet. Serene cont
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/65_prasAde_sarvaduHk.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥2.65॥  
+  
+**प्रसादे सर्व-दुःखानाम्** आध्यात्मिकादीनां **हानिः** विनाशः **अस्य** यतेः **उपजायते**।  
+किञ्च **प्रसन्नचेतसः** स्वस्थान्तःकरणस्य **हि** यस्मात् **आशु** शीघ्रं **बुद्धिः पर्यवतिष्ठते** आकाशम् इव परि समन्तात् अवतिष्ठते  
+आत्म-स्वरूपेणैव निश्चली भवतीत्यर्थः॥  
+एवं प्रसन्नचेतसः अवस्थित-बुद्धेः कृतकृत्यता यतः  
+तस्मात् राग-द्वेष-वियुक्तैः इन्द्रियैः शास्त्राविरुद्धेषु अवर्जनीयेषु युक्तः समाचरेत् इति वाक्यार्थः॥  
+सेयं प्रसन्नता स्तूयते
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥2.65॥  
@@ -96,64 +207,99 @@ hatred. That same serenity is being eulogized:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.65॥ तथापि नानाविधदुःखाभिभूतत्वान्न स्वास्थ्यमास्थातुं शक्यमित्याशयेन
+॥2.65॥ तथापि नाना-विध-दुःखाभिभूतत्वान्न स्वास्थ्यमास्थातुं शक्यमित्य् आशयेन
 पृच्छति **प्रसाद इति।  
   
-श्लोकार्धेनोत्तरमाह** उच्यत इति। **सर्वदुःखहान्या बुद्धिस्वास्थ्येऽपि
+श्लोकार्धेनोत्तरम् आह** उच्यत इति।  
+**सर्व-दुःख-हान्या बुद्धि-स्वास्थ्ये ऽपि
 प्रकृतं प्रज्ञास्थैर्यं कथं सिद्धमित्याशङ्क्याह** प्रसन्नेति।
-**बुद्धिप्रसादस्यैव फलान्तरमाह** किञ्चेति। **तस्माद्बुद्धिप्रसादार्थं
-प्रयतितव्यमिति शेषः। श्लोकद्वयस्याक्षरोत्थमर्थमुक्त्वा
-तात्पर्यार्थमुपसंहरति** एवमिति। **युक्तः समाहितो विषयपारवश्यशून्यः
+**बुद्धि-प्रसादस्यैव फलान्तरम् आह** किञ्चेति।  
+**तस्माद् बुद्धि-प्रसादार्थं
+प्रयतितव्यम् इति शेषः।  
+श्लोक-द्वयस्याक्षरोत्थमर्थम् उक्त्वा
+तात्पर्यार्थमुपसंहरति** एवम् इति।  
+**युक्तः समाहितो विषय-पारवश्य-शून्यः
 सन्निति यावत्।  
 **
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.65॥ किंच चित्तस्य प्रसादे हि अस्य पुंसः सर्वदुःखानां काममूलकानां
-कामाभावाद्धानिः परिहारो जायते। कामानुदये हेतुमाह **प्रसन्नेति।** हि
-यस्मात्प्रसन्नचेतसः पुंसो बुद्धिर्ब्रह्मात्मैक्यनिश्चय आशु शीघ्रं
-पर्यवतिष्ठते सुदृढो भवति। तस्मिंश्च सति प्राप्याभावान्न कामोदय
-इत्यर्थः।
+॥2.65॥ किंच चित्तस्य प्रसादे हि अस्य पुंसः सर्वदुःखानां काम-मूलकानां
+कामाभावाद् धानिः परिहारो जायते।  
+कामानुदये हेतुम् आह **प्रसन्नेति।** हि
+यस्मात् प्रसन्नचेतसः पुंसो बुद्धिर्  
+ब्रह्मात्मैक्य-निश्चय आशु शीघ्रं
+पर्यवतिष्ठते सुदृढो भवति।  
+तस्मिंश्च सति प्राप्याभावान्न कामोदय
+इत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.65॥ **प्रसादे इति।** प्रसादे सति अस्य विवेकिनः सर्वदुःखानां
-त्रिविधतापानां हानिरुपजायते। कुत इत्यत आह **प्रसन्नेति।** हि
-यस्मात्प्रसन्नचेतस आशु शीघ्रं बुद्धिः आत्मस्वरुपेणैव निश्चलीभवतीत्यर्थः।
-एवं प्रसन्नचेतसः स्थिरबुद्धेः कृतकृत्यता यतः
-तस्माद्रागद्वेषवियुक्तैरिन्द्रियैः शास्त्राविरुद्धेष्वावश्यकेषु
-जीवनहेतुभूतेषु युक्तः समाचरेदिति वाक्यार्थः।
+॥2.65॥ **प्रसादे इति।** प्रसादे सति अस्य विवेकिनः सर्व-दुःखानां
+त्रिविधतापानां हानिरुपजायते।  
+कुत इत्य् अत आह **प्रसन्नेति।** हि
+यस्मात् प्रसन्नचेतस आशु शीघ्रं बुद्धिः  
+आत्मस्वरुपेणैव निश्चली भवतीत्यर्थः।
+एवं प्रसन्नचेतसः स्थिर-बुद्धेः कृतकृत्यता यतः
+तस्माद् राग-द्वेष-वियुक्तैर् इन्द्रियैः शास्त्राविरुद्धेष्वावश्यकेषु
+जीवन-हेतु-भूतेषु युक्तः समाचरेद् इति वाक्यार्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.65॥ प्रसादमधिगच्छति इत्युक्तं तत्र प्रसादे सति किं स्यादित्युच्यते।
-चित्तस्य प्रसादे स्वच्छत्वरूपे सति  
+॥2.65॥ प्रसादमधिगच्छति इत्य् उक्तं तत्र प्रसादे सति किं स्यादित्युच्यते।
+चित्तस्य प्रसादे स्वच्छत्व-रूपे सति  
   
-सर्वदुःखानामाध्यात्मिकादीनामज्ञानविलसितानां हानिर्विनाशोऽस्य
-यतेरुपजायते। हि यस्मात्प्रसन्नचेतसो यतेराशु शीघ्रमेव  
+सर्व-दुःखानाम् आध्यात्मिकादीनाम् अज्ञान-विलसितानां हा निर्विनाशो ऽस्य
+यतेर् उपजायते।  
+हि यस्मात् प्रसन्नचेतसो यतेराशु शीघ्रम् एव  
   
-बुद्धिर्ब्रह्मात्मैक्याकारा पर्यवतिष्ठते परि समन्तादवतिष्ठते स्थिरा भवति
-विपरीतभावनादिप्रतिबन्धाभावात्। ततश्च प्रसादे सति बुद्धिपर्यवस्थानं
-ततस्तद्विरोध्यज्ञाननिवृत्तिः ततस्तत्कार्यसकलदुःखहानिरिति क्रमेऽपि
+बुद्धिर् ब्रह्मात्मैक्याकारा पर्यवतिष्ठते परि समन्ताद् अवतिष्ठते स्थिरा भवति
+विपरीत-भावनादि-प्रतिबन्धाभावात्।  
+ततश् च प्रसादे सति बुद्धि-पर्यवस्थानं
+ततस् तद् विरोध्य्–अज्ञान-निवृत्तिः ततस् तत्-कार्य-सकल-दुःखहानिर् इति क्रमे ऽपि
 प्रसादे यत्नाधिक्याय  
   
-सर्वदुःखहानिकरत्वकथनमिति न विरोधः।
+सर्व-दुःख-हानिकरत्व-कथनम् इति न विरोधः।
 </details>
-
 
 <details><summary>रामरायः - ६५</summary>
 
-प्रसाद इति। बुद्धिरन्तःकरणं निश्चयात्मकम् , चेतस्तु संशयात्मकमिति विवेकः। समाचरेत् आसीत, वर्तेतेति यावत्। ज्ञाननिष्ठामभ्यसेदिति वा। ‘बुद्धिः पर्यवतिष्ठती’त्यत्र बुद्धिशब्दस्य ज्ञानार्थाश्रयणे ‘तस्य प्रज्ञा प्रतिष्ठिते’त्यनेनैकार्थश्च प्रतिभाति। 
+प्रसाद इति।  
+बुद्धिर् अन्तःकरणं निश्चयात्मकम् , चेतस् तु संशयात्मकम् इति विवेकः।  
+समाचरेत् आसीत, वर्तेतेति यावत्।  
+ज्ञान-निष्ठाम् अभ्यसेदिति वा।  
+‘बुद्धिः पर्यवतिष्ठती’त्यत्र बुद्धि-शब्दस्य ज्ञानार्थाश्रयणे ‘तस्य प्रज्ञा प्रतिष्ठिते’त्यनेनैकार्थश् च प्रतिभाति। 
 
-ननु आत्मस्वरूपेणैव निश्चला भवतीत्यस्य अर्थानुपपत्तिः, अन्तःकरणात्मिकाया बुद्धेः, ‘अहं ब्रह्म’ इति बुद्धिवृत्तेर्वा सच्चिदानन्दलक्षणात्मस्वरूपा\[पत्वा\]योगादिति चेत्? उच्यते— सच्चिदानन्दलक्षणात्मतादात्म्याध्यासादन्तःकरणस्यात्मस्वरूप\[त्व\]- लाभ इति। यथा निरन्तरविष्णुमूर्तिध्यानवशान्मनसस्तद्रूपत्वलाभः। बुद्धिवृत्तेस्तु आत्मस्वरूपविषयत्वेन नैश्चल्यं विवक्षितमित्यदोषः ॥६५॥
+ननु आत्म-स्वरूपेणैव निश्चला भवतीत्यस्य अर्थानुपपत्तिः, अन्तःकरणात्मिकाया  
+बुद्धेः, ‘अहं ब्रह्म’ इति बुद्धि-वृत्तेर् वा सच्चिद्-आनन्द-लक्षणात्म-स्वरूपा\[पत्वा\]योगाद् इति चेत्? उच्यते—  
+सच्चिद्-आनन्द-लक्षणात्म-तादात्म्याध्यासाद् अन्तः-करणस्यात्म-स्वरूप\[त्व\]- लाभ इति।  
+यथा निरन्तर-विष्णु-मूर्ति-ध्यान-वशान् मनसस् तद् रूपत्व-लाभः।  
+बुद्धि-वृत्तेस् तु आत्म-स्वरूप-विषयत्वेन नैश्चल्यं विवक्षितम् इत्य-दोषः ॥६५॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
 
 In peace there is an end of all his miseries ; for, the reason of the tranquil-minded soon becomes steady.
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> प्रसादे सर्व-दुःखानां हा निरस्योपजायते।  
+> प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते॥६५॥
+
+पश्यैवं यस्य स्थिर-प्रज्ञस्य मनसः प्रसन्नता सततम् अखण्डिता  
+तत्र कस्यापि संसार-दुःखस्य प्रवेशो न संभवति।  
+यथा यस्य जठरेऽमृतनिर्झरः समुद्भूतस् तस्य क्षुधा-तृषाजन्या भीतिर् न कथम् अपि संभवति।  
+तथा यस्य हृदयं प्रसन्नं तस्य दुःखं कथं स्यात्।  
+प्रसन्न-हृदयस्य च योगिनोऽनायासेनैव बुद्धिः परमात्मस्वरूपे रमते।  
+यथा निर्वात-प्रदेशावस्थितः प्रदीप  
+ईषद् अपि न प्रकम्पते तथा योग-युक्तस्य बुद्धिः  
+परमात्मस्वरूपेऽवस्थिता न कदाऽपि ततः प्रच्य्-अवते।  
+तत्रैव स्थिरा भवति॥६५॥
+</details>
 </details>
 </details>
 
@@ -366,3 +512,17 @@ When there is tranquillity, all his miseries are destroyed, for the mind of him 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P179]] SLOKAM 65  
+प्रसादे सर्वदुःखानां हानिरस्योपजायते।  
+प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते॥  
+prasAde sarvaduhkhAnAm hAni: asya upajAyate ।  
+prasannacetasa: hi ASu buddhi: paryavatishThate ॥  
+Meaning:  
+
+When the serenity of mind is achieved all sorrow of the samsAra come to an end because the mind is established in Brahman.
+
+Comments: All sorrows are only due to the agitation of mind concerned with acquiring the objects of desire and preservation of them and the grief on losing them. All experiences whether joyous or painful bring only sorrow, former because of their fleeting nature and the latter because of their being unpleasant. When the mind is in equanimity neither the pleasure nor the pain affects the person. Then the mind becomes established in Brahman immediately.
+</details>

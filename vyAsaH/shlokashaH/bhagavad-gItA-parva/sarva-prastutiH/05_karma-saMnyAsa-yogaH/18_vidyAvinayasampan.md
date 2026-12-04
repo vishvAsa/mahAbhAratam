@@ -16,9 +16,16 @@ title = "18 विद्याविनयसम्पन्ने"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/05_karma-saMnyAsa-yogaH/18_vidyAvinayasampan.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 विद्याविनयसंपन्ने ब्राह्मणे गवि हस्तिनि।  
 शुनि चैव श्वपाके च पण्डिताः समदर्शिनः॥5.18॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+Between these verses the Vulgate reads the 10th verse of Ch. VI of the present edition.
+</details>
 </details>
 
 </div>
@@ -26,28 +33,223 @@ title = "18 विद्याविनयसम्पन्ने"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/18_vidyAvinayasampan.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥5.18॥**विद्या-विनय-सम्पन्ने ब्राह्मणे**  
-गोहस्तिश्वपचादिष्व् अत्यन्तविषमाकारतया प्रतीयमानेषु च आत्मसु  
+॥5.18॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥5.18॥ कीदृशो ऽयम् आत्म-साक्षात्कार इत्याकाङ्क्षायां
+
+> येन भूतान्य् अशेषेण द्रक्ष्यस्य् आत्मन्य् अथो मयि \[4।35\]
+
+इति प्राग्-उक्तं व्यनक्ति **विद्या-विनय** इति श्लोकेन।
+</details>
+</details>
+
+**विद्या-विनय-सम्पन्ने ब्राह्मणे**  
+गो-हस्ति-श्वपचादिष्व् अत्यन्त-विषमाकारतया प्रतीयमानेषु चात्मसु
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+**विद्या-विनय-सम्पन्ने ब्राह्मणे** इति पद-द्वयं न समानाधिकरणं, निर्विशेषण-समुदाय-सह-पठितत्वाद्, विद्या-विनय-सम्पन्न-विशेषण-प्रतिशीर्षानुक्तेश् च।  
+**गवि हस्तिनि** इत्याकार-वैषम्यं द्वाभ्यां दर्शितं, श्व-श्वपच-शब्दाभ्यां वृत्त्या वैषम्यं, तद्वत् पूर्वाभ्याम् अपि मिथो वैषम्यम् एवाभिप्रेतम्।  
+अतो **ब्राह्मणे** इति ब्राह्मणत्व-जात्याक्रान्तता-मात्रं विवक्षितम् इति दर्शयति -- **केवल-ब्राह्मण** इति।  
+
+सात्त्विक-राजस-तामसरूपानेकोदाहरणाभिप्रेतम् आह -- **अत्यन्त-विषमेति**।  
+**आत्मस्व्** इति शरीराणाम् अन्योन्य-वैषम्य-निषेधो दुश्शक इति भावः।
+</details>
+</details>
+
 **पण्डिताः** आत्म-याथात्म्य-विदो  
-ज्ञानैकाकारतया सर्वत्र **समदर्शिनः।**  
-विषमाकारस् तु प्रकृतेर्, न आत्मनः - आत्मा तु सर्वत्र ज्ञानैकाकारतया सम इति पश्यन्ति इत्यर्थः।
-</details>
+ज्ञानैकाकारतया सर्वत्र **समदर्शिनः।**
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥5.18॥ कीदृशोऽयमात्मसाक्षात्कारः इत्याकाङ्क्षायांयेन भूतान्यशेषेण द्रक्ष्यस्यात्मन्यथो मयि 4।35 इति प्रागुक्तं व्यनक्ति विद्याविनय इति श्लोकेन। विद्याविनयसम्पन्ने ब्राह्मणे इति पदद्वयं न समानाधिकरणं निर्विशेषणसमुदायसहपठितत्वाद्विद्याविनयसम्पन्नविशेषणप्रतिशीर्षानुक्तेश्च। गवि हस्तिनि इत्याकारवैषम्यं द्वाभ्यां दर्शितं श्वश्वपचशब्दाभ्यां वृत्त्या वैषम्यं तद्वत्पूर्वाभ्यामपि मिथो वैषम्यमेवाभिप्रेतम् अतोब्राह्मणे इति ब्राह्मणत्वजात्याक्रान्ततामात्रं विवक्षितमिति दर्शयति केवलब्राह्मण इति। सात्त्विकराजसतामसरूपानेकोदाहरणाभिप्रेतमाह अत्यन्तविषमेति। आत्मस्विति शरीराणामन्योन्यवैषम्यनिषेधो दुश्शक इति भावः। अत्र समदर्शित्वोपयुक्तमूहापोहक्षमत्वं पण्डितत्वमिति दर्शयितुम्आत्मयाथात्म्यविद इत्युक्तम्। सम द्रष्टुं शीलं येषां ते समदर्शिनः। ननु प्रत्यक्षसिद्धं शरीरवैषम्यं शरीरिणामपि तत्तद्विशिष्टत्वात्तत्कृतज्ञानादिवैषम्यं च दुरपह्नवम् अतोऽत्यन्तविषमेषु पदार्थत्वादिवत्स्थूलं सामान्यमकिञ्चित्करमित्यत्राहविषमाकारस्त्विति। प्रकृतेः इति सम्बन्धसामान्ये षष्ठी। तेन साक्षात्प्रकृतिगतं देवत्वादिकं तत्प्रयुक्तं सुखित्वादिकं च कथञ्चित्सम्बन्धमात्रात् प्रकृतेरित्युक्तम्। न शरीरगतं वैषम्यं प्रतिषिध्यते किन्तु तदेवात्र प्रतिपाद्यते न च तत्तच्छरीरविशिष्टत्वलक्षणं तन्मूलज्ञानसङ्कोचादिलक्षणं वा वैषम्यमपह्नूयते अपितु तस्यौपाधिकत्वमुच्यते। न च शरीरादिविशिष्टत्वं विरोधि स्वाभाविकस्वरूपसाम्यमात्रपरत्वात्। न चैतदत्यन्तस्थूलं शुद्धानामात्मनां स्वरूपभेदस्य दुर्विवेचत्वात्स्फुटविशेषाकारान्तराभावादिति भावः। ननु तथापि ब्राह्मणादिषु पूज्यत्वादिसाम्यबुद्धौ अभोज्यान्नत्वादिदोषः स्मृतस्तत्राह आत्मा त्विति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-5.18 The sages are those who know the real nature of the self in all beings. They see the selves to be of the same nature, though they are perceived in extremely dissimlar embodiments such as those of one endowed with learning and humility, a mere Brahmana, a cow, an elephant, a dog, a dog-eater etc., because they all have the same form of knowledge in their nature as the Atman. The dissimilarity of the forms observed is due to Prakrti (body) and not to any dissimilarity in the self; conseently they, the wise, perceive the self as the same everywhere, because all selves, though distinct, have the same form of knowledge.
+The sages are those who know the real nature of the self in all beings. They see the selves to be of the same nature, though they are perceived in extremely dissimlar embodiments such as those of one endowed with learning and humility, a mere Brahmana, a cow, an elephant, a dog, a dog-eater etc., because they all have the same form of knowledge in their nature as the Atman.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र समदर्शित्वोपयुक्तम् ऊहापोह-क्षमत्वं पण्डितत्वम् इति दर्शयितुम् **आत्म-याथात्म्य-विद** इत्य् उक्तम्।  
+सम द्रष्टुं शीलं येषां ते **समदर्शिनः**।
+</details>
+</details>
+
+विषमाकारस् तु प्रकृतेर् नात्मनः --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The dissimilarity of the forms observed is due to Prakrti (body) and not to any dissimilarity in the self;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ननु प्रत्यक्ष-सिद्धं शरीर-वैषम्यं, शरीरिणाम् अपि तत्तद्-विशिष्टत्वात् तत्-कृत-ज्ञानादि-वैषम्यं च दुरपह्नवम्, अतो ऽत्यन्त-विषमेषु पदार्थत्वादि-वत् स्थूलं सामान्यम् अकिञ्चित्-करम् इत्य् अत्राह -- **विषमाकारस् त्व्** इति।  
+**प्रकृतेर्** इति सम्बन्ध-सामान्ये षष्ठी।  
+तेन साक्षात् प्रकृति-गतं देवत्वादिकं तत्-प्रयुक्तं सुखित्वादिकं च कथञ्चित् सम्बन्ध-मात्रात् **प्रकृतेर्** इत्य् उक्तम्।  
+न शरीर-गतं वैषम्यं प्रतिषिध्यते किन्तु तद् एवात्र प्रतिपाद्यते;  
+न च तत्तच्-छरीर-विशिष्टत्व-लक्षणं तन्-मूल-ज्ञान-सङ्कोचादि-लक्षणं वा वैषम्यम् अपह्नूयते अपि तु तस्यौपाधिकत्वम् उच्यते।  
+न च शरीरादि-विशिष्टत्वं विरोधि, स्वाभाविक-स्वरूप-साम्य-मात्र-परत्वात्।  
+न चैतद् अत्यन्त-स्थूलं, शुद्धानाम् आत्मनां स्वरूप-भेदस्य दुर्विवेचत्वात् स्फुट-विशेषाकारान्तराभावाद् इति भावः।
+</details>
+</details>
+
+आत्मा तु सर्वत्र ज्ञानैकाकारतया सम इति पश्यन्तीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+conseently they, the wise, perceive the self as the same everywhere, because all selves, though distinct, have the same form of knowledge.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ननु तथापि ब्राह्मणादिषु पूज्यत्वादि-साम्य-बुद्धाव् अभोज्यान्नत्वादि-दोषः स्मृतस् तत्राह -- **आत्मा त्व्** इति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'The wise equally regard the brāhmaṇa, or one of culture and conduct, or the cow, or the elephant, or even the dog or even the abject outcaste.'footnote{Śvapāka, lit; he who cooks a dog and eats.}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P41]] Sloka 18
+
+विद्याविनयसम्पन्ने  
+विद्याविनयसम्पन्ने ब्राह्मणेब्र  
+ाह्मणेब्र  
+ाह्मणे गवि  
+गवि  
+गवि हस्तिनि  
+हस्तिनि  
+हस्तिनि ।  
+शुनि  
+शुनि चैव  
+चैव  
+चैव श्वपाके  
+श्वपाके  
+श्वपाके च पण्डिताः  
+पण्डिताः  
+पण्डिताः समदर्शिनः  
+समदर्शिनः  
+समदर्शिनः ।।।।।।।। 18 ॥  
+18 ॥  
+
+Page 41 of 63
+
+[[P42]] विद्याविनयसंपन्ने Towards one who is learned and has humility, ब्राह्मणे towards a mere Brahmin, गवि  
+a cow, हस्तिनि an elephant शुनिचैव and a dog श्वपाकेच and one who eats the flesh of a dog पण्डिता:  
+समदर्शिन: the wise that is those who have realized the real nature of the Self perceive all of them  
+
+as equal.
+
+विद्याविनयसंपन्ने  
+विद्याविनयसंपन्ने, , , , केवल  
+केवल  
+केवल ब्राह्मणेब्र  
+ाह्मणेब्र  
+ाह्मणे गोहस्तिश्वपचादिषु  
+गोहस्तिश्वपचादिषु  
+गोहस्तिश्वपचादिषु अत्यन्त  
+अत्यन्त  
+अत्यन्त विषमाकारतया  
+विषमाकारतया  
+विषमाकारतया प्रतीयमानेषु  
+प्रतीयमानेषु  
+प्रतीयमानेषु आत्मसु  
+आत्मसु  
+आत्मसु पण्डिताः  
+पण्डिताः  
+पण्डिताः -  
+आत्मयाथात्म्यविदः  
+आत्मयाथात्म्यविदः ज्ञानैकाकारतया  
+ज्ञानैकाकारतया  
+ज्ञानैकाकारतया सर्वत्र  
+सर्वत्र  
+सर्वत्र समदर्शिनः  
+समदर्शिनः  
+समदर्शिनः ।  
+
+The wise, that is those who have realized the real nature of the Self, perceive equally one who is learned and is endowed with humility, a mere Brahmin, a cow, an Elephant, a Dog and one who eats the flesh of a dog who eats the flesh of a dog – all of these who seem to all of these who seem to all of these who seem to be having extreme dissimilarity ot be having extreme dissimilarity ot differences in their forms. They realize that since the Selves existing in them are all of the nature of consciousness, all the selves are equal or similar. The wise see that kind of
+
+nature of consciousness, all the selves are equal or similar. The wise see that kind of समत्व  
+समत्व  
+
+similarity.
+
+विषमाकारः  
+विषमाकारः तुतुतुतु प्रकृतेः  
+प्रकृतेः  
+प्रकृतेः, , , , न आत्मनः  
+आत्मनः  
+आत्मनः; ; ; ; आत्मा  
+आत्मा  
+आत्मा तुतुतुतु सर्वत्र  
+सर्वत्र  
+सर्वत्र ज्ञानैकाकारतया  
+ज्ञानैकाकारतया  
+ज्ञानैकाकारतया समः  
+समः  
+समः इति  
+इति  
+इति पश्यन्ति  
+पश्यन्ति  
+पश्यन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - The differences in  
+
+The differences in forms are due to
+
+forms are due to प्रकृति  
+प्रकृति  
+प्रकृति or matter and not due to the Selves in them. The Self being of the nature  
+
+or matter and not due to the Selves in them. The Self being of the nature of consciousness everywhere, it has the same form in all of them of consciousness everywhere, it has the same form in all of them and so they perceive similarity and so they perceive similarity in all of them.
+
+The nature of the state of Self realization is explained here which was mentioned earlier as ‘येन  
+भूतान्यशेषेण द्रक्ष्  
+यसि आत्मनि अथो मयि’ (गी. 4-35).  
+विद्याविनयसंपन्ने, केवल ब्राह्मणे – The two words are to be taken separately. The word विद्याविनयसंपन्ने  
+is not qualifying ब्राह्मणे here. The differences in external forms are shown by गवि, हस्तिनि etc. The  
+words शुनि, श्वपाके show the differences in conduct. The word ब्राह्मणे indicates mere class ब्र  
+ाहमणजातिमात्र.  
+गोहस्तिश्वपचादिषु अत्यन्त विषमाकारतया प्रतीयमानेषु आत्मसु पण्डिताः - आत्मयाथात्म्यविदः ज्ञानैकाकारतया सर्वत्र  
+समदर्शिनः - It is not possible to bar the differences in the bodies. One who is पण्डित has the  
+capacity to infer and accept or reject right aspects – ऊहापोहक्षमत्व for perceiving समदर्शित्व –  
+similarity in all. This is indicated as आत्मयाथात्म्यविद: in bhashya.  
+
+Page 42 of 63
+
+[[P43]] समदर्शिन: - ‘समं द्रष्टुं  
+शीलं येषां ते समदर्शिन:’ – those who have the capability to see similarity in the  
+
+right way.
+
+विषमाकारः तु प्रकृतेः, न आत्मनः; आत्मा तु सर्वत्र ज्ञानैकाकारतया समः इति पश्यन्ति इत्यर्थः – The differences in  
+bodies can be perceived directly as it is प्रत्यक्ष. Since the souls are embodied in the respective  
+
+bodies, one cannot reject the differences in knowledge also. So how is it possible to posit similarity? Is the question which arises here. That is answered here. The differences are due to
+
+प्रकृति – matter which is modified and present as body, senses etc. The aspect of देवत्व, मनुष्यत्व  
+
+etc are due to association with matter and the experience of happiness or grief is also due to that. So the dissimilarity due to bodies is not rejected here. Even the contraction or expansion of
+
+knowledge due to such association is also not rejected. So the वैषम्य is in bodies and धर्मभूतज्ञान.  
+All these are told as औपाधिक, due to the limiting adjunct. What is told as similar is in स्वरूप, the  
+
+essential nature of the Individual Selves. The nature of pure selves is equal in all is what is told here. Since they are all of the same nature of pure consciousness, they are perceived as similar
+
+is the meaning. In reality, there is no difference in the essential nature of Selves (स्वरूप). Some  
+
+darshanas say that the Self is of the size of the body – in an Elephant it is of the size of elephant, in an ant it is of the size of ant etc. This is against pramanas and we do not accept that. In their essential nature or svarupa, all selves are same. The bodily differences and differences in their attributive consciousness are due to the upadhi of karma.
 </details>
 </details>
 
@@ -56,6 +258,20 @@ title = "18 विद्याविनयसम्पन्ने"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/18_vidyAvinayasampan.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥5.18॥ **विद्या-विनय-संपन्ने** विद्या च विनयश् च विद्याविनयौ विद्या आत्मनो बोधो विनयः उपशमः ताभ्यां विद्या-विनयाभ्यां संपन्नः  
+विद्या-विनय-संपन्नः विद्वान् विनीतश् च यो ब्राह्मणः  
+तस्मिन् **ब्राह्मणे गवि हस्तिनि शुनि चैव श्वपाके च पण्डिताः सम-दर्शिनः।** विद्या-विनय-संपन्ने उत्तम-संस्कारवति ब्राह्मणे सात्त्विके मध्यमायां च राजस्यां गवि संस्कार-हीनायाम् अत्यन्तम् एव केवलताम् असे हस्त्यादौ च सत्त्वादि-गुणैः  
+तज्जैश् च संस्कारैः तथा राजसैः तथा तामसैश् च संस्कारैः अत्यन्तम् एव अस्पृष्टं समम् एकम् अविक्रियं  
+तत् ब्रह्म द्रष्टुं शीलं येषां ते पण्डिताः समदर्शिनः॥  
+  
+ननु अभोज्यान्नाः ते दोषवन्तः समा-समाभ्यां विषम-समे पूजातः (गौ0 स्म0 17.20) इति स्मृतेः।  
+न ते दोषवन्तः।  
+कथम्
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥5.18॥ **विद्याविनयसंपन्ने** विद्या च विनयश्च विद्याविनयौ विद्या आत्मनो बोधो विनयः उपशमः ताभ्यां विद्याविनयाभ्यां संपन्नः विद्याविनयसंपन्नः विद्वान् विनीतश्च यो ब्राह्मणः तस्मिन् **ब्राह्मणे गवि हस्तिनि शुनि चैव श्वपाके च पण्डिताः समदर्शिनः।** विद्याविनयसंपन्ने उत्तमसंस्कारवति ब्राह्मणे सात्त्विके मध्यमायां च राजस्यां गवि संस्कारहीनायाम् अत्यन्तमेव केवलतामसे हस्त्यादौ च सत्त्वादिगुणैः तज्जैश्च संस्कारैः तथा राजसैः तथा तामसैश्च संस्कारैः अत्यन्तमेव अस्पृष्टं समम् एकम् अविक्रियं तत् ब्रह्म द्रष्टुं शीलं येषां ते पण्डिताः समदर्शिनः॥  
@@ -104,80 +320,127 @@ eaten;Reply: They are not open to the charge.Objection: How;
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.18॥ यदपुनरावृत्तिसाधनं तत्त्वज्ञानं तदेव प्रश्नद्वारेण विवृणोति
-**येषामित्यादिना।** विद्या वेदार्थविज्ञानमित्यङ्गीकृत्य विनय व्याचष्टे
-**विनय इति।** उपशमो निरहंकारत्वमनौद्धत्यम्। पदार्थमेवमुक्त्वा वाक्यार्थं
-दर्शयति **विद्वानिति।** गवीत्याद्यनूद्य वाक्यार्थं कथयति **विद्येति।**
-हस्त्यादौ पण्डिताः समदर्शिन इत्युत्तरत्र संबन्धः। तत्र तत्र प्राणिभेदेषु
-तत्तद्गुणैस्तत्तन्निमित्तसंस्कारैश्च संस्पृष्टत्वसंभवान्न ब्रह्मणः
-समत्वमित्याशङ्क्याह **सत्त्वादीति।** तज्जैश्चेत्यत्र तच्छब्देन सत्त्वमेव
-गृह्यते। सात्त्विकसंस्कारैरिव राजससंस्कारैरपि सर्वथैवासंस्पृष्टं
-ब्रह्मेत्याह **तथेति।** राजसैरिव तामसैरपि
-संस्कारैर्ब्रह्मात्यन्तमेवास्पृष्टमित्याह **तथा तामसैरिति।**
-ब्रह्मणोऽद्वितीयत्वं कूटस्थत्वमसङ्गत्वं चोक्तेऽर्थे हेतुरिति मत्वा
-समशब्दार्थमाह **सममिति।** समदर्शित्वमेव पाण्डित्यं तद्व्याचष्टे
+॥5.18॥ यद् अपुनर्-आवृत्ति-साधनं तत्त्व-ज्ञानं  
+तद् एव प्रश्नद्वारेण विवृणोति
+**येषाम् इत्य्-आदिना।** विद्या वेदार्थ-विज्ञानमित्य् अङ्गीकृत्य विनय व्याचष्टे
+**विनय इति।** उपशमो निरहंकारत्वम् अनौद्धत्यम्।  
+पदार्थम् एवम् उक्त्वा वाक्यार्थं
+दर्शयति **विद्वान् इति।** गवीत्याद्य्-अनूद्य वाक्यार्थं कथयति **विद्येति।**
+हस्त्यादौ पण्डिताः समदर्शिन इत्य्-उत्तरत्र संबन्धः।  
+तत्र तत्र प्राणि-भेदेषु
+तत् तद् गुणैस् तत्-तन्-निमित्त-संस्कारैश् च संस्पृष्टत्व-संभवान्न ब्रह्मणः
+समत्वमित्याशङ्क्याह **सत्त्वादीति।** तज्जैश्चेत्यत्र तच्छब्देन सत्त्वम् एव
+गृह्यते।  
+सात्त्विक-संस्कारैर् इव राजस-संस्कारैर् अपि सर्वथैवासंस्पृष्टं
+ब्रह्मेत्याह **तथेति।** राजसैर् इव तामसैर् अपि
+संस्कारैर् ब्रह्मात्यन्तमेवास्पृष्टमित्याह **तथा तामसैर् इति।**
+ब्रह्मणो ऽद्वितीयत्वं कूटस्थत्वमसङ्गत्वं चोक्तेऽर्थे हेतुर् इति मत्वा
+सम-शब्दार्थम् आह **समम् इति।** समदर्शित्वम् एव पाण्डित्यं तद् व्याचष्टे
 **ब्रह्मेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥5.18॥ एतेषां जगति दृष्टिमाह **विद्येति।** उत्तमब्राह्मणे चण्डालादौ वा
-समं ब्रह्मैव सद्रूपेण स्फुरणरूपेण च भासमानं द्रष्टुं शीलं येषां ते
-समदर्शिनः। यथोक्तम्अस्ति भाति प्रियं रूपं नाम चेत्यंशपञ्चकम्। आद्यं
-त्रयं ब्रह्मरूपं जगद्रूपं ततो द्वयम्। इति। चराचरं जगद्ब्रह्मदृष्ट्यैव
+॥5.18॥ एतेषां जगति दृष्टिम् आह **विद्येति।** उत्तम-ब्राह्मणे चण्डालादौ वा
+समं ब्रह्मैव सद्रूपेण स्फुरण-रूपेण च भासमानं द्रष्टुं शीलं येषां ते
+समदर्शिनः।  
+यथोक्तम्अस्ति भाति प्रियं रूपं नाम चेत्य् अंश-पञ्चकम्।  
+आद्यं
+त्रयं ब्रह्म-रूपं जगद्-रूपं ततो द्वयम्।  
+इति।  
+चराचरं जगद् ब्रह्मदृष्ट्यैव
 पश्यन्तीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥5.18॥ येषां ज्ञानेन नाशितमात्मनोऽज्ञानं ते पण्डिता मोक्षगामिनः
-कथमात्मतत्त्वं पश्यन्तीति तत्राह **विद्येति।** विद्या आत्मबोधः विनय उपशम
-औद्धत्याद्यभावः। दैन्यवारणाय विद्यापदमौद्धत्यादिवारणाय विनयपदं ताभ्यां
-संपन्ने युक्ते उत्तमसंस्कारवति सात्त्विके ब्राह्मणे मध्यमायां राजस्यां
-गवि संस्काररहितायां अधमे केवलतामसे हस्तिनि गजे शुनि सारभेये श्वपाके
-चाण्डाले। तामसानां बहूनामुपादानं तु सात्त्विकराजसापेक्षया तेषां
-बाहुल्यसूचनार्थम्। समं
-सत्त्वादिगुणैस्तज्जन्यसंस्कारैश्चास्पृष्टमेकमविक्रियं गङ्गाजले तडागोदके
-मूत्रादावच्छिन्नाकाशमिव ब्रह्म द्रष्टुं शीलं येषां ते पण्डिताः समदर्शिन
-इत्यर्थः। यत्तु ननु ज्ञानसंन्याससंपन्नानामेव जीवे कोऽयमतिशयो यत्परैक्यं
-नाम। नहि मनुष्याणां लोके उत्तममध्यमतया व्यवह्नियमाणानां पशूनां वा
-तादृशानां न जीवोऽस्ति सन्वा न परैक्यं प्रतिपद्यते। इत्याशङ्क्याह
-**विद्येति।**अत्र गवि हस्तिनि शुनीति गोत्वादिजात्याधारपिण्डरुपोपाधी
-नाभुत्तममध्यमाधमानामुक्तत्वान्मानुषपिण्डानामप्यात्मोपाधीनामेवं विवेको
-ज्ञेयः। ब्राह्मणस्योत्तमस्य पृथगभिधानात्। विद्यासंपन्नाबशिष्टौ
-क्षत्रियवैश्यपिण्डौ। विनयसंपन्नस्त्रैवर्णिकसेवामात्रधर्मकः शूद्रपिण्डः।
-पिण्डसमुदायाभिप्रायं चैकवचनम्। तथोत्तमो ब्राह्मणः क्षत्रियवैश्यौ मध्यमौ
-ततः किंचिन्निकृष्टः शूद्रः सर्वथाधमः श्वपाकः। एतेषु
-मानुषपशूत्तममध्यमाधमेषु पिण्डेष्वात्मोपाधिषु सत्स्वप्यनुपहितं
-सर्वत्राविशेषत्वात् समं ब्रह्मैव तत्रतत्र प्रविष्टं पण्डिताः पश्यन्ति
-नत्वात्मानमेव ब्रह्मात्मकं पश्यन्तीत्यर्थ इतीतरे व्याचख्युः। तन्मन्दम्।
-सर्वभूतात्मभूतब्रह्मदर्शिन इत्येतावतैवोक्तार्थे
-सिद्धेऽमूलोक्तानामुपाधिभेदानां क्लिष्टकल्पनया प्रदर्शितानां समपदस्य च
-वैयर्थ्यप्रसङ्गात्।
+॥5.18॥ येषां ज्ञानेन नाशितमात्मनो ऽज्ञानं ते पण्डिता मोक्ष-गामिनः
+कथम् आत्म-तत्त्वं पश्यन्तीति तत्राह **विद्येति।** विद्या आत्म-बोधः विनय उपशम
+औद्धत्याद्य्-अभावः।  
+दैन्य-वारणाय विद्या-पदम् औद्धत्यादि-वारणाय विनय-पदं ताभ्यां
+संपन्ने युक्ते उत्तम-संस्कारवति सात्त्विके ब्राह्मणे मध्यमायां राजस्यां
+गवि संस्कार-रहितायां अधमे केवलताम् असे हस्तिनि गजे शुनि सार-भेये श्वपाके
+चाण्डाले।  
+तामसानां बहूनाम् उपादानं तु सात्त्विक-राजसापेक्षया तेषां
+बाहुल्य-सूचनार्थम्।  
+समं
+सत्त्वादि-गुणैस् तज्-जन्य-संस्कारैश् चास्पृष्टम् एकम् अविक्रियं गङ्गाजले तडा-गोदके
+मूत्राद् आवच्छिन्नाकाशम् इव ब्रह्म द्रष्टुं शीलं येषां ते पण्डिताः समदर्शिन
+इत्य् अर्थः।  
+यत्तु ननु ज्ञान-संन्यास-संपन्नानाम् एव जीवे को ऽयमतिशयो यत् परैक्यं
+नाम।  
+नहि मनुष्याणां लोके उत्तम् अमध्यमतया व्यवह्नियमाणानां पशूनां वा
+तादृशानां न जीवो ऽस्ति सन्वा न परैक्यं प्रतिपद्यते।  
+इत्य् आशङ्क्याह
+**विद्येति।**अत्र गवि हस्तिनि शुनीति गोत्वादिजात्याधार-पिण्डरुपोपाधी
+नाभुत्तममध्यमाधमानामुक्तत्वान् मानुष-पिण्डानाम् अप्य् आत्मोपाधीनाम् एवं विवेको
+ज्ञेयः।  
+ब्राह्मणस्योत्तमस्य पृथग् अभिधानात्।  
+विद्या-संपन्नाबशिष्टौ
+क्षत्रिय-वैश्य-पिण्डौ।  
+विनयसंपन्नस् त्रैवर्णिक-सेवामात्र-धर्मकः शूद्र-पिण्डः।
+पिण्डसमुदायाभिप्रायं चैकवचनम्।  
+तथोत्तमो ब्राह्मणः क्षत्रिय-वैश्यौ मध्यमौ
+ततः किंचिन्निकृष्टः शूद्रः सर्वथाधमः श्वपाकः।  
+एतेषु
+मानुषपशूत्तममध्यमाधमेषु पिण्डेष्वात्मोपाधिषु सत्स्वप्य् अनुपहितं
+सर्वत्राविशेषत्वात् समं ब्रह्मैव तत्र-तत्र प्रविष्टं पण्डिताः पश्यन्ति
+नत्वात्मानम् एव ब्रह्मात्मकं पश्यन्तीत्यर्थ इतीतरे व्याचख्युः।  
+तन्-मन्दम्।
+सर्व-भूतात्म-भूतब्रह्मदर्शिन इत्य् एतावतैवोक्तार्थे
+सिद्धे ऽमूलोक्तानाम् उपाधि-भेदानां क्लिष्ट-कल्पनया प्रदर्शितानां सम-पदस्य च
+वैयर्थ्य-प्रसङ्गात्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥5.18॥ देहपातादूर्ध्वं विदेहकैवल्यरूपं ज्ञानफलमुक्त्वा
-प्रारब्धकर्मवशात्सत्यपि देहे जीवन्मुक्तिरूपं तत्फलमाह विद्या
-वेदार्थपरिज्ञानं ब्रह्मविद्या वा विनयो निरहंकारत्वम् अनौद्धृत्यमिति
-यावत्। ताभ्यां संपन्ने ब्रह्मविदि विनीते च ब्राह्मणे सात्त्विके  
+॥5.18॥ देह-पाताद् ऊर्ध्वं विदेह-कैवल्य-रूपं ज्ञान-फलम् उक्त्वा
+प्रारब्ध-कर्म-वशात् सत्य् अपि देहे जीवन्मुक्ति-रूपं तत्फलम् आह विद्या
+वेदार्थ-परिज्ञानं ब्रह्म-विद्या वा विनयो निरहंकारत्वम् अनौद्धृत्यमिति
+यावत्।  
+ताभ्यां संपन्ने ब्रह्म-विदि विनीते च ब्राह्मणे सात्त्विके  
   
-सर्वोत्तमे। तथा गवि संस्कारहीनायां राजस्यां मध्यमायाम्। तथा हस्तिनि शुनि
-श्वपाके चात्यन्ततामसे सर्वाधर्मेऽपि सत्त्वादिगुणैस्तज्जैश्च
-संस्कारैरस्पृष्टमेव समं ब्रह्म द्रष्टुं शीलं येषां ते समदर्शिनः पण्डिता
-ज्ञानिनः। यथा गङ्गातोये तडागे सुरायां मूत्रे वा प्रतिबिम्बितस्यादित्यस्य
-न तद्गुणदोषसंबन्धस्तथा ब्रह्मणोऽपि चिदामासद्वारा प्रतिबिम्बितस्य
-नोपाधिगतगुणदोषसंबन्ध इति प्रतिसंदधानाः सर्वत्र समदृष्ट्यैव
-रागद्वेषराहित्येन परमानन्दस्फूर्त्या जीवन्मुक्तिमनुभवन्तीत्यर्थः।
+सर्वोत्तमे।  
+तथा गवि संस्कार-हीनायां राजस्यां मध्यमायाम्।  
+तथा हस्तिनि शुनि
+श्वपाके चात्यन्त-तामसे सर्वाधर्मे ऽपि सत्त्वादि-गुणैस् तज्जैश् च
+संस्कारैर् अस्पृष्टम् एव समं ब्रह्म  
+द्रष्टुं शीलं येषां ते सम-दर्शिनः पण्डिता
+ज्ञानिनः।  
+यथा गङ्गातोये तडागे सुरायां मूत्रे वा प्रतिबिम्बितस्यादित्यस्य
+न तद् गुण-दोष-संबन्धस् तथा ब्रह्मणो ऽपि चिदामासद्वारा प्रतिबिम्बितस्य
+नोपाधिगत-गुण-दोष-संबन्ध इति प्रतिसंदधानाः सर्वत्र समदृष्ट्यैव
+रागद्वेष-राहित्येन परम् आनन्द-स्फूर्त्या  
+जीवन्-मुक्तिमनुभवन्तीत्यर्थः।
 </details>
-
 
 <details><summary>रामरायः - १८</summary>
 
-विद्येति। कथमिति। कथं ते पण्डिता इत्याक्षेपः। समाधानमाह— तत्त्वं पश्यन्तीति। यतस्ते ज्ञाननाशितात्माज्ञानास्तत्त्वं पश्यन्ति, ततः पण्डिता इत्यर्थः। अयमेवार्थः श्लोकेनानेनोच्यत इत्याह— उच्यत इति। यद्वा ते पण्डितास्तत्त्वं कथं पश्यन्तीति प्रश्नः। तेषां पण्डितानां कीदृशं तत्त्वज्ञानमित्यर्थः। तस्योत्तरमनेनोच्यत इत्याह— उच्यत इति। पण्डिता ब्राह्मणादिषु समदर्शिनो भवन्तीत्यन्वयः। 
+विद्येति।  
+कथम् इति।  
+कथं ते पण्डिता इत्याक्षेपः।  
+समाधानमाह— तत्त्वं पश्यन्तीति।  
+यतस् ते ज्ञाननाशितात्माज्ञानास्तत्त्वं पश्यन्ति, ततः पण्डिता इत्यर्थः।  
+अयम् एवार्थः श्लोकेनानेनोच्यत इत्याह— उच्यत इति।  
+यद्वा ते पण्डितास्तत्त्वं कथं पश्यन्तीति प्रश्नः।  
+तेषां पण्डितानां कीदृशं तत्त्वज्ञानमित्यर्थः।  
+तस्योत्तरमनेनोच्यत इत्याह— उच्यत इति।  
+पण्डिता ब्राह्मणादिषु समदर्शिनो भवन्तीत्यन्वयः। 
 
-नन्वव्युत्पन्नस्य बालस्याप्यस्ति ब्राह्मणादिषु समदर्शित्वम् , ब्राह्मणत्वादिविवेकग्रहणसामर्थ्याभावाद् , अत आह— समं ब्रह्म द्रष्टुं शीलं येषां ते समदर्शिन इति। ननु ब्राह्मणादीनां वैषम्ये प्रत्यक्षसिद्धे कथं तत्र ब्रह्मणः समत्वम्? अत आह— सत्त्वादीति। सत्त्वादिगुणभेदात्तत्कृतसंस्कारभेदाच्च ब्राह्मणादिभेदो युक्तः। आत्मनस्तु तद्गुणादिस्पर्शाभावाद्भेदो न युक्त इत्यर्थः। कुतः स्पर्शाभावः? अत आह— अविक्रियमिति। सति तु गुणादिस्पर्शे आत्मनो विक्रिया स्यात् , तच्चानिष्टम् , ‘अविकार्योऽयमुच्यते’ इत्यादिप्रमाण- विरोधादिति भावः। नन्वविक्रियस्याप्यात्मनः प्रतिशरीरं भिन्नत्वात् कथं समत्वम्? अत आह— एकमिति। आत्मनः शरीरभेदप्रयुक्तो भेदो नास्ति, घटादिप्रयुक्तो भेद आकाशस्येवेति भावः। एवमेकत्वादेवास्याविक्रियत्वम् , अन्यथा सति सजातीयादिभेदे विकारित्वमेव स्याद् वृक्षादिवत्। भेदो हि विकारः। तस्माद् यः सर्वत्राप्येकमद्वितीयं ब्रह्मात्मानं पश्यति, स एव पण्डितः, न त्वन्यः। तच्च समदर्शित्वमेव पण्डितस्य तत्त्वज्ञानम् , न त्वन्यदिति॥१८॥
+नन्व् अव्युत्पन्नस्य बालस्याप्यस्ति ब्राह्मणादिषु समदर्शित्वम् , ब्राह्मणत्वादि-विवेक-ग्रहण-सामर्थ्याभावाद् , अत आह— समं ब्रह्म द्रष्टुं शीलं येषां ते समदर्शिन इति।  
+ननु ब्राह्मणादीनां वैषम्ये प्रत्यक्ष-सिद्धे कथं तत्र ब्रह्मणः समत्वम्? अत आह— सत्त्वादीति।  
+सत्त्वादि-गुण-भेदात् तत्-कृत-संस्कार-भेदाच् च ब्राह्मणादि-भेदो युक्तः।  
+आत्मनस् तु तद् गुणादि-स्पर्शाभावाद् भेदो न युक्त इत्य् अर्थः।  
+कुतः स्पर्शाभावः? अत आह— अविक्रियम् इति।  
+सति तु गुणादि-स्पर्शे आत्मनो विक्रिया स्यात् , तच्चानिष्टम् , ‘अविकार्यो ऽयमुच्यते’  
+इत्यादिप्रमाण- विरोधाद् इति भावः।  
+नन्वविक्रियस्याप्यात्मनः प्रतिशरीरं भिन्नत्वात् कथं समत्वम्? अत आह— एकम् इति।  
+आत्मनः शरीर-भेद-प्रयुक्तो भेदो नास्ति, घटादि-प्रयुक्तो भेद आकाशस्येवेति भावः।  
+एवम् एकत्वादेवास्याविक्रियत्वम् , अन्यथा सति  
+सजातीयादि-भेदे विकारित्वम् एव स्याद् वृक्षादिवत्।  
+भेदो हि विकारः।  
+तस्माद् यः सर्वत्राप्य् एकम् अद्वितीयं ब्रह्मात्मानं पश्यति, स एव पण्डितः, न त्वन्यः।  
+तच् च सम-दर्शित्वम् एव पण्डितस्य तत्त्व-ज्ञानम् , न त्वन्यदिति॥१८॥
 
 [[२९०]]
 </details>
@@ -195,8 +458,22 @@ In a Brāhmaṇa endued with wisdom and humility, in a cow, in an elephant, as a
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-विद्येति । विद्या स्वात्मविद्या च विनयः शमादिश्च, ताभ्यां संपन्ने शुद्धसत्त्वप्रधाने सर्वोत्तमे ब्राह्मणे रजःप्रधानत्वेन सर्वसंस्काररहितायां मध्यमायां गवि च तमःप्रधानत्वेनाधमे हस्तिनि च स्मर्तुं द्रष्टुं वक्तुं स्प्रष्टुमयोग्यत्वेनाधमाधमे शुनि चैव श्वपाके च सत्त्वादिप्रधानब्राह्मणादिदेहेषु उत्तमादिभावं गतेष्वपि तद्गतगुणदोषास्पृष्टत्वेन सर्वसमं प्रत्यगभिन्नं ब्रह्म द्रष्टुं शीलं येषां ते समदर्शिनो ज्ञानिन इत्यर्थः । युक्तायुक्तविवेकविकलत्वात् तेषां पाण्डित्यं दुर्लभमिति तत्राह--पण्डिता इति । सर्वकर्मसंन्यासेन साकं युक्तायुक्तविवेकास्पदविषमबुद्धेः संन्यस्तत्वादेवं वैषम्यविपरीतसाम्यदर्शनमेव हि पाण्डित्यम् । तस्मात् पण्डिताः संन्यासिन एवापुनरावृत्तिलक्षणं कैवल्यं गच्छन्तीत्यर्थः ।  
-‘पण्डिताः समदर्शिनः’ इति यदुक्तं ततुच्छम् । उत्तममध्यमाधमाधमाधमसमदर्शनप्रभवदोषाक्रान्तविवेकत्वात्कथं ते पाण्डित्यमर्हन्तीत्यपेक्षायां ब्राह्मणादिश्वपचान्तगतविषमभावस्य तत्तदुपाधिनिष्ठत्वेनोपाधीनां मायिकत्वेन च मिथ्यात्वात्तत्तदुपाध्यवच्छिन्नसत्ताया घटशरावाद्यवच्छिन्नव्योमवदेकरूपत्वेन समत्वात् साम्यब्रह्मणो निर्दोषत्वेन प्रसिद्धत्वादेवंभूतसाम्यब्रह्मदर्शिनां पाण्डित्यं निरङ्कुशमित्याह--
+विद्येति ।  
+विद्या स्वात्म-विद्या च विनयः शमादिश् च, ताभ्यां संपन्ने  
+शुद्ध-सत्त्व-प्रधाने सर्वोत्तमे ब्राह्मणे रजः-प्रधानत्वेन  
+सर्व-संस्कार-रहितायां मध्यमायां गवि च तमः-प्रधानत्वेन  
+अधमे हस्तिनि च स्मर्तुं द्रष्टुं वक्तुं  
+स्प्रष्टुमयोग्यत्वेनाधमाधमे शुनि चैव श्वपाके च सत्त्वादि-प्रधान-ब्राह्मणादि-देहेषु उत्तम् आदि-भावं गतेष्व् अपि  
+तद् गत-गुण-दोषास्पृष्टत्वेन सर्व-समं प्रत्यगभिन्नं ब्रह्म  
+द्रष्टुं शीलं येषां ते सम-दर्शिनो ज्ञानिन इत्य् अर्थः ।  
+युक्ता-युक्त-विवेक-विकलत्वात् तेषां पाण्डित्यं दुर्लभम् इति तत्राह--पण्डिता इति ।  
+सर्व-कर्म-संन्यासेन साकं युक्ता-युक्त-विवेकास्पद-विषम-बुद्धेः संन्यस्तत्वाद् एवं वैषम्य-विपरीत-साम्य-दर्शनम् एव हि पाण्डित्यम् ।  
+तस्मात् पण्डिताः संन्यासिन एवापुनर्-आवृत्ति-लक्षणं कैवल्यं गच्छन्तीत्यर्थः ।  
+ऽपण्डिताः समदर्शिनःऽ इति यद् उक्तं ततुच्छम् ।  
+उत्तम-मध्यमाधमाधमाधम-सम-दर्शन-प्रभव-दोषाक्रान्त-विवेकत्वात्  
+कथं ते पाण्डित्यम् अर्हन्तीत्यपेक्षायां ब्राह्मणादि-श्वपचान्त-गत-विषम-भावस्य तत् तद् उपाधि-निष्ठत्वेनोपाधीनां मायिकत्वेन च मिथ्यात्वात्  
+तत् तद् उपाध्य्-अवच्छिन्न-सत्ताया घट-शरावाद्य्-अवच्छिन्न-व्योमवद् एक-रूपत्वेन समत्वात् साम्य-ब्रह्मणो निर्दोषत्वेन प्रसिद्धत्वाद् एवं-भूत-साम्य-ब्रह्म-दर्शिनां पाण्डित्यं निरङ्कुशमित्याह--
+</details>
 </details>
 </details>
 
@@ -576,3 +853,25 @@ The wise look upon a Brâhmana possessed of learning and humility, on a cow, an 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P357]] SLOKAM 18  
+विद्याविनयसंपन्ने ब्राह्मणे गवि हस्तिनि।  
+शुनि चैव श्वपाके च पण्डिताः समदर्शिनः॥  
+vidyAvinayasampanne brAhmaNe gavi hastini ।  
+Suni ca eva SvapAke ca panDitA: samadarSina: ॥  
+Meaning:  
+
+Those who have the brahmaj~nAna, perceive a learned and modest Brahmin, cow, elephant, dog and the dog-eater with equanimity.
+
+Comments: What would be the perception of the sage who has realized the Self? What has been described in the next few slokAs is reminiscent of what has been said in the second chapter about sthitapraj~na. The sages perceive the same Reality in a Brahmin, learned but modest, in a cow and in an elephant and also in a dog and the one who eats dog's flesh. The listing here of the highest form of intellect to the lowest is to show that the sage has the same love towards all creatures and should not be taken literally as grading the creation in anyway. A Brahmin who is not only learned but also modest about it because he knows that in brahmaj~nAna there is no such thing as "I know", tops the list. Upanishad declares that one who says he knows, knows not and one who says he does not know, knows. The more one reads and hears about Brahman, the more he realizes that Brahman cannot be understood by scriptures alone but only through direct intuition which comes only through contemplation and then also only through the grace of the Lord as the Upanishad says, 'yam eva esha vrNute tena labhyate', meaning that only he whom the Lord chooses will get the real knowledge. Whom will He choose? This is explained by the entire Gita. [[P358]] Then among the animals, cow is the highest in order of evolution for its meekness and love and because it feeds the whole world, more than anything else was the love of KrshNa towards it for which he was known as gopAla. Among other animals, elephant is supposed to be most intelligent and mighty, having a wonderful memory power. Everybody from a child to an adult loves to watch an elephant and such is the glory of the animal. Moreover no other animal obtained the grace of the Lord like Gajendra did.
+
+The dog is the lowliest of the animals, because it represents servility and dependence. Also it is the weakest animal. But even lower is he who eats its flesh because the dog-flesh is not acceptable for eating.
+
+The sthitapraj~na sees all these with the same attitude. He knows that it is only the body which is different but not the soul because he sees Brahman everywhere.
+
+This Gita-sloka has been illustrated nicely by an incident in the life of Sankara. He was returning from his bath in Ganges with his sishyAs. A man of the low caste specified as dog-eater in the above sloka with four dogs came in front and there was not enough space for Sankara and the man to pass, without touching each other. To keep intact his austerity in not touching any one after bath before he finished his pUja, Sankara told him to move away so that he can pass. The man asked Sankara to tell him whether he wanted the body to move away or the soul? Was it the body he was afraid of polluting by the contact or the soul? Because there is no difference between the soul of himself and that of Sankara. Then Sankara was stupefied and asked him who he was. Then Lord Siva appeared to Sankara, who realized that it was the ISvara Himself who came in the form of a low caste man with the four vedAs as his dogs. Then Sankara sang the ManIshA pancakam, giving out the non-difference of souls, comprising of five beautiful slokAs.
+
+Now the question will be, was Sankara really deluded into believing that touching the man will pollute him? This does not seem appropriate for the [[P359]] eminent advocate of advaita and the exponent of various VedAnta works such as bajagovindam. No, Sankara was deluded for a moment no doubt but it was not his own delusion but was created by Lord Siva to make him compose the ManIsha pancakam. Moreover Sankara might have acted as he did, not because he saw any difference between men but because he, being the Acarya, must set an example to the disciples to follow the AcAra as otherwise they would have done as they pleased and would be ruined because they lacked the wisdom of their AcArya. It is for the similar reason the saints like ParamacArya of Kanchi, RamaNa and RamakrshNa were following the ritualistic practices.
+</details>

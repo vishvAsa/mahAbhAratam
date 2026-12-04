@@ -16,9 +16,11 @@ title = "15 न माम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/07_jnAna-vijnAna-yogaH/15_na_mAm.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः।  
 माययापहृतज्ञाना आसुरं भावमाश्रिताः॥7.15॥
+</details>
 </details>
 
 </div>
@@ -26,25 +28,474 @@ title = "15 न माम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/15_na_mAm.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥7.15॥**मां दुष्कृतिनः** पापकर्माणो दुष्कृततारतम्याच् चतुर्विधा **न प्रपद्यन्ते मूढा नराधमा मायया अपहृतज्ञाना आसुरं भावम् आश्रिताः** इति। मूढा विपरीतज्ञाना पूर्वोक्तप्रकारेण मत्स्वरूपापरिज्ञानात् प्राकृतेष्व् एव विषयेषु सक्ताः पूर्वोक्तप्रकारेण भगवच्छेषतैकरसम् आत्मानं भोग्यजातं च स्वशेषतया मन्यमानाः। नराधमाः सामान्येन ज्ञाते अपि मत्स्वरूपे मदौन्मुख्यानर्हाः। मायया अपहृतज्ञानास् तु मद्विषयं मदैश्वर्यविषयं च ज्ञानं प्रस्तुतं येषां तदसम्भावनापादिनीभिः कूटयुक्तिभिःअपहृतं ते तथोक्ताः। आसुरं भावम् आश्रितास् तु मद्विषयं मदैश्वर्यविषयं च ज्ञानं सुदृढम् उपपन्नं येषां द्वेषाय एव भवति ते आसुरं भावम् आश्रिताः। उत्तरोत्तराः पापिष्ठतमाः।
+॥7.15॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥7.15॥ "ये प्रपद्यन्ते" (7।14) इति विशेष-निर्देश-प्रतिक्षेपाभिप्रायेणाशङ्कते -- **किम् इति** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**मां दुष्कृतिनः** पाप-कर्माणो दुष्कृत-तारतम्याच् चतुर्विधा **न प्रपद्यन्ते -- मूढा नराधमा माययापहृत-ज्ञाना आसुरं भावम् आश्रिताः** इति।
 
-॥7.15॥ ये प्रपद्यन्ते 7।14 इतिविशेषनिर्देशप्रतिक्षेपाभिप्रायेणाशङ्कते किमितीति। सुकृतित्वदुष्कृतित्वभेदः साक्षाच्छङ्कोत्तरं तत्तारतम्यकथनं त्वत्यन्तहेयात्यन्तोपादेयाकारभेदज्ञापनार्थमित्यभिप्रायेणाहदुष्कृतिन इति। उत्तरश्लोकस्थचतुर्विधपदमत्रापि चतुर्विधपुरुषनिर्देशवशादाकृष्य दर्शितम्। मूढत्वादिविशेषणानामेकस्मिन्नेव समुच्चयः किं न स्यात् इति शङ्काव्युदासाय पदचतुष्टयव्याख्या मूढत्वापहृतज्ञानत्वयोर्मध्ये काचिदवस्था नराधमशब्देन विवक्षितेत्यभिप्रायेणाह सामान्येनेति। उपनिषदर्थनिश्चयाभावेऽपि सर्वलोकप्रसिद्धीतिहासपुराणादिभिः सामान्यज्ञानम्। सुमेरुप्रभृतिष्विव सुलभत्वापरिज्ञानादौन्मुख्यानर्हत्वम्। उत्पन्नस्यैव हि ज्ञानस्यापहारः स हि विचित्रमोहजनकतया मायाशब्दवाच्याभिः कुदृष्टिबाह्यप्रसूतकूटयुक्तिभिरेवेत्यभिप्रायेणाहमद्विषयमिति। आसुरं भावमाश्रिताः इत्येतदनपहृतज्ञानविषयमित्याहसुदृढमुपपन्नमिति। निपुणतमप्रतिपादितप्रक्रियया प्रमाणतर्कैरबाध्यत्वेन निश्चितमित्यर्थः। असुरसम्बन्धी भाव आसुरो भावः असुरा हि भगवन्तमतिशयितशक्तिं जानन्त एव द्वेषमाचरन्ति। वक्ष्यते चासुरप्रकृतीनां भावः षोडशे। द्विविधो भूतसर्गोऽयं दैव आसुर एव च। विष्णुभक्तिपरो देवो विपरीतस्तथाऽऽसुरध॥ वि.ध.109।74 इति न्यायाच्चायमासुरो भावो भगवति द्वेष एवेत्यभिप्रायेणद्वेषायैव भवतीत्युक्तम्। एषामुत्तरोत्तरेषां ज्ञानांशेनातिशयादुत्कृष्टतमत्वभ्रमः स्यादिति तन्निरासायाह उत्तरोत्तरा इति। विदुषोऽतिक्रमे दण्डभूयस्त्वं गौ.ध.2।12।6 इति न्यायेन ज्ञानप्रकर्ष एवात्र पापिष्ठतमत्वे हेतुः ज्ञानातिशयेऽपि वैमुख्यं च प्राचीनपापातिशयादेवेति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-7.15 'Evil-doers', those who commit evil deeds, do not resort to Me. They are of four types, according to the degree of their evil deeds: (i) the foolish, (ii) the lowest of men, (iii) those persons deprived of knowledge by Maya, and (iv) those given to demoniac nature. 'The foolish' are those who have misconceived knowledge. True knowledge consists in understanding that the self is dependent on the Lord and exists for Him. But 'the foolish' think they are independent and also that all enjoyable things of the world are their own and for their enjoyment. 'The lowest of men' are those who are incapable of turning towards Me, even though My essential nature is known to them generally.
-'Persons who are deprived of knowledge by Maya' are those who, though possessing knowledge about Me and My manifestations, are moved by deceitful reasonings to contend that such knowledge is inconsistent and impossible. 'Those of demoniac nature' are those who have positive knowledge about Myself and My manifestation but hate Me. The intensity of sinfulness in these types in the order in which they are successively placed.
+'Evil-doers', those who commit evil deeds, do not resort to Me. They are of four types, according to the degree of their evil deeds: (i) the foolish, (ii) the lowest of men, (iii) those persons deprived of knowledge by Maya, and (iv) those given to demoniac nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सुकृतित्व-दुष्कृतित्व-भेदः साक्षाच् छङ्कोत्तरं,  
+तत्-तारतम्य-कथनं त्व् अत्यन्त-हेयात्यन्तोपादेयाकार-भेद-ज्ञापनार्थम् इत्य् अभिप्रायेणाह -- **दुष्कृतिन** इति।  
+उत्तर-श्लोकस्थ-चतुर्विध-पदम् अत्रापि चतुर्विध-पुरुष-निर्देश-वशाद् आकृष्य दर्शितम्।  
+मूढत्वादि-विशेषणानाम् एकस्मिन्न् एव समुच्चयः किं न स्याद् इति शङ्का-व्युदासाय पद-चतुष्टय-व्याख्या।
+</details>
+</details>
+
+**मूढा** विपरीत-ज्ञानाः पूर्वोक्त-प्रकारेण मत्-स्वरूपापरिज्ञानात् प्राकृतेष्व् एव विषयेषु सक्ताः,  
+पूर्वोक्त-प्रकारेण भगवच्-छेषतैक-रसम् आत्मानं भोग्य-जातं च स्व-शेषतया मन्यमानाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'The foolish' are those who have misconceived knowledge. True knowledge consists in understanding that the self is dependent on the Lord and exists for Him. But 'the foolish' think they are independent and also that all enjoyable things of the world are their own and for their enjoyment.
+</details>
+</details>
+
+**नराधमाः** सामान्येन ज्ञाते ऽपि मत्-स्वरूपे मद्-औन्मुख्यानर्हाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'The lowest of men' are those who are incapable of turning towards Me, even though My essential nature is known to them generally.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मूढत्वापहृत-ज्ञानत्वयोर् मध्ये काचिद् अवस्था नराधम-शब्देन विवक्षितेत्य् अभिप्रायेणाह -- **सामान्येनेति**।  
+उपनिषद्-अर्थ-निश्चयाभावे ऽपि सर्व-लोक-प्रसिद्धीतिहास-पुराणादिभिः सामान्य-ज्ञानम्।  
+सुमेरु-प्रभृतिष्व् इव सुलभत्वापरिज्ञानाद् औन्मुख्यानर्हत्वम्।
+</details>
+</details>
+
+**माययापहृत-ज्ञानास्** तु मद्-विषयं मद्-ऐश्वर्य-विषयं च ज्ञानं प्रस्तुतं येषां  
+तद्-असम्भावनापादिनीभिः कूट-युक्तिभिर् अपहृतं, ते तथोक्ताः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Persons who are deprived of knowledge by Maya' are those who, though possessing knowledge about Me and My manifestations, are moved by deceitful reasonings to contend that such knowledge is inconsistent and impossible.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उत्पन्नस्यैव हि ज्ञानस्यापहारः;  
+स हि विचित्र-मोह-जनक-तया माया-शब्द-वाच्याभिः कुदृष्टि-बाह्य-प्रसूत-कूट-युक्तिभिर् एवेत्य् अभिप्रायेणाह -- **मद्विषयम्** इति।
+</details>
+</details>
+
+**आसुरं भावम् आश्रितास्** तु मद्-विषयं मद्-ऐश्वर्य-विषयं च ज्ञानं सुदृढम् उपपन्नं  
+येषां द्वेषायैव भवति, ते **आसुरं भावम् आश्रिताः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Those of demoniac nature' are those who have positive knowledge about Myself and My manifestation but hate Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**आसुरं भावम् आश्रिताः** इत्य् एतद् अनपहृत-ज्ञान-विषयम् इत्याह -- **सुदृढम् उपपन्नम्** इति।  
+निपुणतम-प्रतिपादित-प्रक्रियया प्रमाण-तर्कैर् अबाध्यत्वेन निश्चितम् इत्य् अर्थः।  
+असुर-सम्बन्धी भाव आसुरो भावः; असुरा हि भगवन्तम् अतिशयित-शक्तिं जानन्त एव द्वेषम् आचरन्ति।  
+वक्ष्यते चासुर-प्रकृतीनां भावः षोडशे।  
+
+> द्विविधो भूत-सर्गो ऽयं दैव आसुर एव च।  
+> विष्णु-भक्ति-परो देवो विपरीतस् तथाऽऽसुरः॥ (वि.ध. 109।74)
+
+इति न्यायाच् चायम् आसुरो भावो भगवति द्वेष एवेत्य् अभिप्रायेण **द्वेषायैव भवतीत्य्** उक्तम्।
+</details>
+</details>
+
+उत्तरोत्तराः पापिष्ठतमाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The intensity of sinfulness in these types in the order in which they are successively placed.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एषाम् उत्तरोत्तरेषां ज्ञानांशेनातिशयाद् उत्कृष्टतमत्व-भ्रमः स्याद् इति तन्-निरासायाह -- **उत्तरोत्तरा** इति।  
+"विदुषो ऽतिक्रमे दण्ड-भूयस्त्वम्" (गौ.ध. 2।12।6) इति न्यायेन ज्ञान-प्रकर्ष एवात्र पापिष्ठतमत्वे हेतुः;  
+ज्ञानातिशये ऽपि वैमुख्यं च प्राचीन-पापातिशयाद् एवेति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Men of evil deeds, the ignorant, ignoble men, divorced of understanding by māyā, and men of demoniac nature, do not resort to Me.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P42]] Sloka 15
+
+किमिति  
+किमिति भगवदुपासनापादिनीं  
+भगवदुपासनापादिनीं  
+भगवदुपासनापादिनीं भगवत्प्रपत्ति  
+भगवत्प्रपत्ति  
+भगवत्प्रपत्ति सर्वे  
+सर्वे  
+सर्वे न कुर्वत  
+कुर्वत  
+कुर्वत इत्यत्र  
+इत्यत्र  
+इत्यत्र आह  
+आह  
+आह –  
+
+The answer to the question The answer to the question - why all are not inclined to surrender unto the LORD which can why all are not inclined to surrender unto the LORD which can enable them to perform meditation on Bhagavan is given now: In the previous sloka it was specifically told as ‘those who surrender unto the Lord only’. That meant that only some rare souls would surrender unto HIM thus. Then a doubt arises – why not everyone do the same? That is answered next.
+
+न मां  
+मां  
+मां दुष्कृतिनो  
+दुष्कृतिनो  
+दुष्कृतिनो मूढाः  
+मूढाः  
+मूढाः प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते नराधमाः  
+नराधमाः  
+नराधमाः ।  
+माययापहृतज्ञाना  
+माययापहृतज्ञाना आसुरं  
+आसुरं  
+आसुरं भावमाश्रिताः  
+भावमाश्रिताः  
+भावमाश्रिताः ।।।।।।।। 15 ॥  
+15 ॥  
+
+Page 42 of 81
+
+[[P43]] दुष्कृतिन: Those who have done sinful acts मां न प्रपद्यन्ते do not surrender unto ME. They are मूढा:  
+those who have wrong knowledge, नराधमा: those who have basic knowledge of the nature of  
+realities but are not favourably disposed towards ME, मायया अपहृतज्ञाना: those who have their  
+right knowledge stolen by illogical arguments आसुरं भावमाश्रिता: and those whose knowledge  
+
+about the sovereignty of MINE only leads to hatred towards ME and thus are having demonic tendencies.
+
+दुष्कृतिनः  
+दुष्कृतिनः - पापकर्माणो  
+पापकर्माणो  
+पापकर्माणो मां  
+मां  
+मां न प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते । दुष्कृततारतम्येन  
+दुष्कृततारतम्येन  
+दुष्कृततारतम्येन तेतेतेते चतुर्विधा  
+चतुर्विधा  
+चतुर्विधा भवन्ति  
+भवन्ति  
+भवन्ति – मूढा  
+मूढा  
+मूढा:,  
+
+:,
+
+:, नराधमाः  
+नराधमाः  
+नराधमाः, माययाअपहृतज्ञाना  
+माययाअपहृतज्ञाना  
+माययाअपहृतज्ञाना, , , ,  
+आसुरं  
+आसुरं भावम्  
+भावम्  
+भावम् आश्रिताः  
+आश्रिताः  
+आश्रिताः इति  
+इति  
+इति । मूढाः  
+मूढाः  
+मूढाः विपरीतज्ञानाः  
+विपरीतज्ञानाः  
+विपरीतज्ञानाः, , , , पूर्वोक्तप्रकारेण  
+पूर्वोक्तप्रकारेण  
+पूर्वोक्तप्रकारेण भगच्छेषतैकरसम्  
+भगच्छेषतैकरसम्  
+भगच्छेषतैकरसम् आत्मानं  
+आत्मानं  
+आत्मानं भोग्यजातं  
+भोग्यजातं  
+भोग्यजातं च स्वशेषतयास्  
+वशेषतयास्  
+वशेषतया  
+मन्यमानाः  
+मन्यमानाः । नराधमाः  
+नराधमाः  
+नराधमाः सामन्येन  
+सामन्येन  
+सामन्येन ज्ञातेऽपि  
+ज्ञातेऽपि  
+ज्ञातेऽपि मत्स्वरूपे  
+मत्स्वरूपे  
+मत्स्वरूपे मदौन्मुख्यानर्हाः  
+मदौन्मुख्यानर्हाः  
+मदौन्मुख्यानर्हाः । मायया  
+मायया  
+मायया अपहृतज्ञानाः  
+अपहृतज्ञानाः  
+अपहृतज्ञानाः - मद्विषयं  
+मद्विषयं  
+मद्विषयं मदैश्वर्यविषयं  
+मदैश्वर्यविषयं  
+मदैश्वर्यविषयं च  
+ज्ञानं  
+ज्ञानं प्रस्तुतम्स्  
+तुतम्स्  
+तुतम् येषां  
+येषां  
+येषां तदसंभावनापादिनीभिः  
+तदसंभावनापादिनीभिः  
+तदसंभावनापादिनीभिः कूटयुक्तिभिः  
+कूटयुक्तिभिः  
+कूटयुक्तिभिः अपहृतं  
+अपहृतं  
+अपहृतं तेतेतेते तथोक्ताः  
+तथोक्ताः  
+तथोक्ताः । आसुरं  
+आसुरं  
+आसुरं भावम्  
+भावम्  
+भावम् आश्रिताः  
+आश्रिताः  
+आश्रिताः - मद्विषयं  
+मद्विषयं  
+मदैश्वर्यविषयं  
+मदैश्वर्यविषयं च ज्ञानं  
+ज्ञानं  
+ज्ञानं सुदृढम्  
+सुदृढम्  
+सुदृढम् उपपन्नं  
+उपपन्नं  
+उपपन्नं येषां  
+येषां  
+येषां द्वेषाय  
+द्वेषाय  
+द्वेषाय एव  
+एव  
+एव भवति  
+भवति  
+भवति, , , , तेतेतेते आसुरं  
+आसुरं  
+आसुरं भावम्  
+भावम्  
+भावम् आश्रिताः  
+आश्रिताः  
+आश्रिताः । उत्तरोत्तराः  
+उत्तरोत्तराः  
+उत्तरोत्तराः पापिष्ठतमाः  
+पापिष्ठतमाः  
+पापिष्ठतमाः ।  
+दुष्कृतिनः  
+दुष्कृतिनः - पापकर्माणो  
+पापकर्माणो  
+पापकर्माणो मां  
+मां  
+मां न प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते । दुष्कृततारतम्येन  
+दुष्कृततारतम्येन  
+दुष्कृततारतम्येन तेतेतेते चतुर्विधा  
+चतुर्विधा  
+चतुर्विधा भवन्ति  
+भवन्ति  
+भवन्ति – मूढा  
+मूढा  
+मूढा:,  
+
+:,
+
+:, नराधमाः  
+नराधमाः  
+नराधमाः, , , , माययाअपहृतज्ञाना  
+माययाअपहृतज्ञाना  
+माययाअपहृतज्ञाना, , , ,  
+आसुरं  
+आसुरं भावम्  
+भावम्  
+भावम् आश्रिताः  
+आश्रिताः  
+आश्रिताः इति  
+इति  
+इति – Those who have done sinful acts are  
+
+Those who have done sinful acts are
+
+Those who have done sinful acts are दुष्कृति  
+दुष्कृति  
+दुष्कृतिs  
+
+s – they do not surrender they do not surrender unto ME. They are of four categories according to the degree of evil deeds unto ME. They are of four categories according to the degree of evil deeds – the the the foolish, the foolish, the lowly ones, those whose knowledge is stolen by
+
+lowly ones, those whose knowledge is stolen by माया  
+माया  
+माया and those who have resorted to demonic  
+
+and those who have resorted to demonic nature.
+
+मूढाः  
+मूढाः विपरीतज्ञानाः  
+विपरीतज्ञानाः  
+विपरीतज्ञानाः, , , , पूर्वोक्तप्रकारेण  
+पूर्वोक्तप्रकारेण  
+पूर्वोक्तप्रकारेण भगच्छेषतैकरसम्  
+भगच्छेषतैकरसम्  
+भगच्छेषतैकरसम् आत्मानं  
+आत्मानं  
+आत्मानं भोग्यजातं  
+भोग्यजातं  
+भोग्यजातं च स्वशेषतयास्  
+वशेषतयास्  
+वशेषतया मन्यमानाः  
+मन्यमानाः  
+मन्यमानाः - The foolish  
+
+The foolish ones
+
+ones मूढा  
+मूढा  
+मूढा: are those whose knowledg  
+
+: are those whose knowledg : are those whose knowledge is misconceived. They are the ones who think that the e is misconceived. They are the ones who think that the Jivatman or Self who in real nature finds joy in being subservient to the Lord and the group of objects of enjoyment which belong to the Lord as their own and meant for their own enjoyments.
+
+नराधमाः  
+नराधमाः सा  
+सा  
+सामान्येन  
+मान्येन  
+मान्येन ज्ञातेऽपि  
+ज्ञातेऽपि  
+ज्ञातेऽपि मत्स्वरूपे  
+मत्स्वरूपे  
+मत्स्वरूपे मदौन्मुख्यानर्हाः  
+मदौन्मुख्यानर्हाः  
+मदौन्मुख्यानर्हाः – The  
+
+The
+
+The नराधमा  
+नराधमा  
+नराधमाs are those who though have basic  
+
+s are those who though have basic knowledge of MY essential nature are incapable of being favourably disposed towards ME.
+
+मायया  
+मायया अपहृतज्ञानाः  
+अपहृतज्ञानाः  
+अपहृतज्ञानाः - मद्विषयं  
+मद्विषयं  
+मद्विषयं मदैश्वर्यविषयं  
+मदैश्वर्यविषयं  
+मदैश्वर्यविषयं च ज्ञानं  
+ज्ञानं  
+ज्ञानं प्रस्तुतम्  
+प्रस्तुतम्  
+प्रस्तुतम् येषां  
+येषां  
+येषां तदसं  
+तदसं  
+तदसंभावनापादिनीभिः  
+भावनापादिनीभिः  
+भावनापादिनीभिः कूटयुक्तिभिः  
+कूटयुक्तिभिः  
+कूटयुक्तिभिः अपहृतं  
+अपहृतं  
+अपहृतं तेतेतेते  
+तथोक्ताः  
+तथोक्ताः – The third category are those who right knowledge is stolen or distorted by illogical  
+
+The third category are those who right knowledge is stolen or distorted by illogical arguments trying to establish that it cannot be so.
+
+Page 43 of 81
+
+[[P44]] आसुरं  
+आसुरं भावम्  
+भावम्  
+भावम् आश्रिताः  
+आश्रिताः  
+आश्रिताः - मद्विषयं  
+मद्विषयं  
+मद्विषयं मदैश्वर्यविषयं  
+मदैश्वर्यविषयं  
+मदैश्वर्यविषयं च ज्ञानं  
+ज्ञानं  
+ज्ञानं सुदृढम्  
+सुदृढम्  
+सुदृढम् उपपन्नं  
+उपपन्नं  
+उपपन्नं येषां  
+येषां  
+येषां द्वेषाय  
+द्वेषाय  
+द्वेषाय एव  
+एव  
+एव भवति  
+भवति  
+भवति, , , , तेतेतेते आसुरं  
+आसुरं  
+आसुरं भावम्  
+भावम्  
+भावम् आश्रिताः  
+आश्रिताः  
+। उत्तरोत्तराः  
+उत्तरोत्तराः  
+उत्तरोत्तराः पापिष्ठतमाः  
+पापिष्ठतमाः  
+पापिष्ठतमाः – Those who have resorted to demonic nature are the ones whose  
+
+Those who have resorted to demonic nature are the ones whose knowledge about MY nature and sovereignty etc being well established only leads to creating more and more hatred tow more and more hatred towards ME. Here the latter ones are comparatively more sinful to the ards ME. Here the latter ones are comparatively more sinful to the former.
+
+The reason why some surrender unto the Lord and some do not do so is their own respective good and evil deeds. Due to the comparative differences in the good and bad deeds, there exist different categories among the good and evil doers.
+
+दुष्कृतिनः - पापकर्माणो मां न प्रपद्यन्ते । दुष्कृततारतम्येन ते चतुर्विधा भवन्ति – मूढा:, नराधमाः, माययाअपहृतज्ञाना,  
+आसुरं भावम् आश्रिताः इति । मूढाः विपरीतज्ञानाः, पूर्वोक्तप्रकारेण भगच्छेषतैकरसम् आत्मानं भोग्यजातं च स्वशेषतया  
+मन्यमानाः - What is told in the next sloka as चतुर्विधा applies here also as four categories of  
+
+people are addressed in this sloka also. In order to remove the doubt that why not the four
+
+adjectives मूढत्व, नराधमत्व etc apply to the same category of people, they are commented upon  
+specifically. The state in between that of मूढ and मायया-अपहृतज्ञान is indicated by नराधम.  
+नराधमाः सामान्येन ज्ञातेऽपि मत्स्वरूपे मदौन्मुख्यानर्हाः – Those who have some general basic knowledge  
+through the study of इतिहास, पुराण etc they do not take refuge in HIM. As they do not have the  
+knowledge that the Supreme Bhagavan is easily accessible (सुलभ), they are incapable of turning  
+
+towards HIM.
+
+मायया अपहृतज्ञानाः - मद्विषयं मदैश्वर्यविषयं च ज्ञानं प्रस्तुतम् येषां तदसंभावनापादिनीभिः कूटयुक्तिभिः अपहृतं ते  
+तथोक्ताः – They have the knowledge of the essential nature of the Lord. But it has been stolen by  
+
+illogical captivating arguments of those who propound non-Vedic theories and theories which claim to be based on Vedas but misinterpret the Vedas. Because they delude a person in
+
+variety of ways, it is addressed as माया.  
+आसुरं भावम् आश्रिताः - मद्विषयं मदैश्वर्यविषयं च ज्ञानं सुदृढम् उपपन्नं येषां द्वेषाय एव भवति, ते आसुरं भावम् आश्रिताः  
+
+– The knowledge of these is not stolen by wrong logic. It is well established and proper based on valid logic. But their nature is demonic. Having known well that Supreme Lord has unsurpassable attributes they hate him.
+
+Page 44 of 81
+
+[[P45]] उत्तरोत्तराः पापिष्ठतमाः – Because the knowledge of the latter categories of people is superior  
+comparatively they become more sinful too as per the the न्याय – ‘विदुषो अतिक्रमे दण्डभूयस्त्वम्’. The  
+
+cause of such misconceptions is due to the abundance of sin only is to be understood here.
 </details>
 </details>
 
@@ -53,6 +504,14 @@ title = "15 न माम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/15_na_mAm.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥7.15॥ **न मां** परमेश्वरं नारायणं **दुष्कृतिनः** पापकारिणः **मूढाः प्रपद्यन्ते नराधमाः** नराणां मध्ये अधमाः निकृष्टाः।  
+ते च **मायया अपहृत-ज्ञानाः** संमुषित-ज्ञानाः **आसुरं भावं** हिंसानृतादि-लक्षणम् **आश्रिताः**॥  
+ये पुनर् नरोत्तमाः पुण्य-कर्माणः
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥7.15॥ **न मां** परमेश्वरं नारायणं **दुष्कृतिनः** पापकारिणः **मूढाः प्रपद्यन्ते नराधमाः** नराणां मध्ये अधमाः निकृष्टाः। ते च **मायया अपहृतज्ञानाः** संमुषितज्ञानाः **आसुरं भावं** हिंसानृतादिलक्षणम् **आश्रिताः**॥ ये पुनर्नरोत्तमाः पुण्यकर्माणः
@@ -79,55 +538,74 @@ the supreme God.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.15॥ भगवन्निष्ठाया मायातिक्रमहेतुत्वे तदेकनिष्ठत्वमेव
-सर्वेषामुचितमिति पृच्छति **यदीति।** पापकारित्वेनाविवेकभूयस्तया
-हिंसानृतादिभूयस्त्वाद्भूयसां जन्तूनां न भगवन्निष्ठत्वसिद्धिरित्याह
-**उच्यत इति।** मौढ्यं पापकारित्वे हेतुरतएव निकर्षः। संमुषितमिव तिरस्कृतं
-ज्ञानं स्वरूपचैतन्यमेषामिति ते तथा।
+॥7.15॥ भगवन्-निष्ठाया मायातिक्रम-हेतुत्वे तद् एक-निष्ठत्वम् एव
+सर्वेषाम् उचितम् इति पृच्छति **यद् ईति।** पाप-कारित्वेनाविवेक-भूयस्तया
+हिंसानृतादि-भूयस्त्वाद् भूयसां जन्तूनां न भगवन्-निष्ठत्व-सिद्धिर् इत्याह
+**उच्यत इति।** मौढ्यं पाप-कारित्वे हेतुर् अतएव निकर्षः।  
+संमुषितम् इव तिरस्-कृतं
+ज्ञानं स्वरूप-चैतन्यम् एषाम् इति ते तथा।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥7.15॥ कुतस्तर्हि सर्वे त्वां प्रपद्य मायां न तरन्तीत्याशङ्क्याह **न
-मामिति।** यतो दुष्कृतिनोऽतश्चित्तशुद्ध्यभावान्मूढाः
-आत्मानात्मविवेकहीनाः। अतएव नराधमा मां न प्रपद्यन्ते। कुतो दुष्कृतिनः।
-यतो माययाऽपहृतं तिरस्कृतं ज्ञानमखण्डसंविद्रूपं ब्रह्म येषां ते
-अपहृतज्ञानाः। एतेन मायाया आवरणशक्तिरुक्ता। किंच आसुरमसुराणां
-विरोचनादीनां भावं चित्ताभिप्रायंआत्मैवेह महय्यः इत्यादिना श्रुतं
-देहेन्द्रियसंघात एव सम्यक्संतर्पणीय इत्येवंविधमाश्रिताः। एतेन मायाया
-विक्षेपशक्तिरुक्ता। तदेवं मायया स्वरूपानन्दमावृत्य देहात्मभ्रमे जनिते
-सति तदभिमानाद्देहादिपुष्ट्यर्थं दुष्कृतं कुर्वन्ति तेन च मूढाः सन्तो
-नराधमा मां न प्रपद्यन्ते। सर्वानर्थमूलं मायैवेत्यर्थः।
+॥7.15॥ कुतस् तर्हि सर्वे त्वां प्रपद्य मायां न तरन्तीत्याशङ्क्याह **न
+माम् इति।** यतो दुष्कृतिनोऽतश्चित्त-शुद्ध्य्-अभावान् मूढाः
+आत्मानात्म-विवेक-हीनाः।  
+अतएव नराधमा मां न प्रपद्यन्ते।  
+कुतो दुष्कृतिनः।
+यतो मायया ऽपहृतं तिरस्-कृतं ज्ञानमखण्ड-संविद्-रूपं ब्रह्म येषां ते
+अपहृत-ज्ञानाः।  
+एतेन मायाया आवरण-शक्तिर् उक्ता।  
+किंच आसुरम् असुराणां
+विरोचनादीनां भावं चित्ताभिप्रायंआत्मैवेह महय्यः इत्य्-आदिना श्रुतं
+देहेन्द्रिय-संघात एव सम्यक् संतर्पणीय इत्य्-एवं-विधम् आश्रिताः।  
+एतेन मायाया
+विक्षेप-शक्तिर् उक्ता।  
+तद् एवं मायया स्व-रूपानन्दम् आवृत्य देहात्म-भ्रमे जनिते
+सति तद् अभिमानाद्देहादि-पुष्ट्य्-अर्थं दुष्कृतं कुर्वन्ति तेन च मूढाः सन्तो
+नराधमा मां न प्रपद्यन्ते।  
+सर्वानर्थ-मूलं मायैवेत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥7.15॥ यदि त्वां प्रपन्ना एतां मायां तरन्ति तर्हि कस्मात्त्वामेव
-परमेश्वरं सर्वे न प्रपद्यन्त इत्याकाङ्क्षायामाह नेति। दुष्कृतिनः
-पापकरिणोऽतएव विमूढाः संमोहं अतएव नराणां स्वधर्मपराणां मध्येऽधमा
-निकृष्टाः यतो माययापहृतं मुषितं विवेकज्ञानं येषां ते आसुरं भावं
-हिंसानृतादिलक्षणमाश्रिता मां परमेश्वरं न प्रतिपद्यन्तं।
+परमेश्वरं सर्वे न प्रपद्यन्त इत्य् आकाङ्क्षायाम् आह नेति।  
+दुष्कृतिनः
+पाप-करिणोऽतएव विमूढाः संमोहं अतएव नराणां स्व-धर्म-पराणां मध्ये ऽधमा
+निकृष्टाः यतो माययापहृतं मुषितं विवेक-ज्ञानं येषां ते आसुरं भावं
+हिंसानृतादि-लक्षणम् आश्रिता मां परमेश्वरं न प्रतिपद्यन्तं।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥7.15॥ यद्येवं तर्हि किमिति निखिलानर्थमूलमायोन्मूलनाय भगवन्तं भवन्तमेव
-सर्वे न प्रतिपद्यन्ते चिरसंचितदुरितप्रतिबन्धादित्याह भगवान् दुष्कृतिनो
-दुष्कृतेन पापेन सह नित्ययोगिनः। अतएव नरेषु मध्येऽधमा इह
-साधुभिर्गर्हणीयाः परत्र चानर्थसहस्रभाजः कुतो दुष्कृतमनर्थहेतुमेव सदा
-कुर्वन्ति यतो मूढा इदमर्थसाधनमिदमनर्थसाधनमिति विवेकशून्याः। सति प्रमाणे
-कुतो न विविञ्चन्ति यतो माययाऽपहृतज्ञानाः
-शरीरेन्द्रियसंघाततादात्म्यभ्रान्तिरूपेण परिणतया मायया पूर्वोक्तयापहृतं
-प्रतिबद्धं ज्ञानं विवेकसामर्थ्यं येषां ते तथा। अतएव **तेदम्भो**
-दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च इत्यादिनाग्रे वक्ष्यमाणमासुरं भावं
-हिंसानृतादिस्वभावमाश्रिता मत्प्रतिपत्त्ययोग्याः सन्तो न मां सर्वेश्वरं
-प्रपद्यन्ते न भजन्ते। अहो दौर्भाग्यं तेषामित्यभिप्रायः।
+॥7.15॥ यद्य् एवं तर्हि किम् इति निखिलानर्थ-मूलम् आयोन्मूलनाय भगवन्तं भवन्तम् एव
+सर्वे न प्रतिपद्यन्ते चिर-संचित–दुरित-प्रतिबन्धाद् इत्य् आह भगवान् दुष्कृतिनो
+दुष्कृतेन पापेन सह नित्य-योगिनः।  
+अतएव नरेषु मध्ये ऽधमा इह
+साधुभिर् गर्हणीयाः परत्र चानर्थ-सहस्र-भाजः  
+कुतो दुष्कृतम् अनर्थ-हेतुम् एव सदा
+कुर्वन्ति यतो मूढा इदम् अर्थ-साधनम्  
+इदम् अनर्थ-साधनम् इति विवेक-शून्याः।  
+सति प्रमाणे
+कुतो न विविञ्चन्ति यतो मायया ऽपहृत-ज्ञानाः
+शरीरेन्द्रिय-संघात–तादात्म्य-भ्रान्ति-रूपेण परिणतया मायया पूर्वोक्तयापहृतं
+प्रतिबद्धं ज्ञानं विवेक-सामर्थ्यं येषां ते तथा।  
+अतएव **तेदम्भो**
+दर्पो ऽभिमानश् च क्रोधः पारुष्यम् एव च इत्य्-आदिनाग्रे वक्ष्यमाणम् आसुरं भावं
+हिंसानृतादिस्वभावमाश्रिता मत्-प्रतिपत्त्य-योग्याः सन्तो न मां सर्वेश्वरं
+प्रपद्यन्ते न भजन्ते।  
+अहो दौर्भाग्यं तेषामित्य् अभिप्रायः।
 </details>
-
 
 <details><summary>रामरायः - १५</summary>
 
-नेति। दुष्कृतिनो मूढा नराधमाः मायया अपहृतज्ञाना अत एवासुरं भावमाश्रिताः सन्तः मां न प्रपद्यन्ते, जन्मान्तरदुष्कृत- वशान्मायया आत्मानात्मविवेकेऽपहृते सति देहादिष्वात्माभिमानग्रस्ताःसन्तः देहादिविलक्षण आत्मा नास्ति न भातीत्येवं ब्रुवाणाः शिश्नोदरपरायणाः ‘आड्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया’ इत्यादि वक्ष्यमाणासुरसम्पच्छालिनः संसरन्तीत्यर्थः॥१५॥
+नेति।  
+दुष्कृतिनो मूढा नराधमाः मायया अपहृत-ज्ञाना  
+अत एवासुरं भावम् आश्रिताः सन्तः मां न प्रपद्यन्ते, जन्मान्तरदुष्कृत- वशान् मायया आत्मानात्म-विवेके ऽपहृते सति  
+देहादिष्वात्माभिमान-ग्रस्ताःसन्तः देहादि-विलक्षण आत्मा नास्ति  
+न भातीत्येवं ब्रुवाणाः शिश्नोदर-परायणाः ‘आड्यो ऽभिजनवान् अस्मि  
+कोऽन्योऽस्ति सदृशो मया’ इत्यादि वक्ष्यमाणासुर-सम्पच्छालिनः संसरन्तीत्यर्थः॥१५॥
 
 [[३८२]]
 </details>
@@ -145,8 +623,22 @@ Not Me do the evil-doers seek, the deluded, the vilest of men, deprived of wisdo
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-नेति । दुष्टजनश्लाघनीया कृतिः येषां ते दुष्कृतिनः पापकर्मोचरणपरायणत्वात् । न ते मां प्रपद्यन्त इति योजना । कथं ते त्वत्प्रापकहेतुं पुण्यकर्म हित्वा पापकर्मैव कुर्वन्तीति तत्राह—मूढा इति । मूलाविद्यादृढपटेन कर्तव्याकर्तव्यज्ञानदृष्टेः गाढमावृतत्वात् । कथमेवमावृतमिति तत्राह— अपहृतेति । किं ज्ञानं कया ? मायया मदीयया अपहृतं शास्त्रजन्यज्ञानं येषां ते अपहृतज्ञानाः मद्भक्तिविमुखानां शास्त्रजन्यज्ञानस्याकिंचित्करत्वात् । त्वद्भावाभावे ऽपि शास्त्रजन्यज्ञानिनो नरोत्तमाः स्युरिति तत्राह—नराधमा इति । मद्भावारूढेतरप्राणिगम्यरौरवादिनरकोपमसंसारे स्वविज्ञातशास्त्रज्ञानं विस्मृत्याधमजनवद्भ्रमन्त इति नराधमाः । मद्भाववैमुख्येन निकृष्टत्वात् त्वद्भावं विना कं भावं ते भजन्तीति तत्राह—आसुरमिति । ‘दम्भो दर्पो ऽतिमानश्च क्रोधः पारुष्यमेव च’ इत्यादिवक्ष्यमाणलक्षणम् आसुरं भावमाश्रिताः सन्तः स्वात्मभूतमपि मां न प्रपद्यन्ते, न भजन्तीत्यर्थः ।  
-के त्वां प्रपद्यन्त इत्यत्र पूर्वोक्तविपरीताः सुकृतिन इत्याह—
+नेति ।  
+दुष्ट-जनश्लाघनीया कृतिः येषां ते दुष्कृतिनः पाप-कर्मोचरण-परायणत्वात् ।  
+न ते मां प्रपद्यन्त इति योजना ।  
+कथं ते त्वत्-प्रापकहेतुं पुण्य-कर्म हित्वा  
+पाप-कर्मैव कुर्वन्तीति तत्राह—मूढा इति ।  
+मूला-विद्या-दृढ-पटेन कर्तव्याकर्तव्य-ज्ञान-दृष्टेः गाढम् आवृतत्वात् ।  
+कथम् एवम् आवृतम् इति तत्राह— अपहृतेति ।  
+किं ज्ञानं कया ? मायया मदीयया अपहृतं शास्त्र-जन्य-ज्ञानं येषां  
+ते अपहृत-ज्ञानाः मद्-भक्ति-विमुखानां शास्त्र-जन्य-ज्ञानस्याकिंचित्करत्वात् ।  
+त्वद्-भावाभावे ऽपि शास्त्र-जन्य-ज्ञानिनो नरोत्तमाः स्युर् इति तत्राह—नराधमा इति ।  
+मद्-भावारूढेतर-प्राणिगम्यरौरवादि-नरकोपमसंसारे  
+स्व-विज्ञात-शास्त्र-ज्ञानं विस्मृत्य्-आधमजनवद् भ्रमन्त इति नराधमाः ।  
+मद्-भाव–वैमुख्येन निकृष्टत्वात् त्वद्-भावं विना कं भावं ते भजन्तीति तत्राह—आसुरमिति ।  
+‘दम्भो दर्पो ऽतिमानश् च क्रोधः पारुष्यम् एव चऽ इत्यादि-वक्ष्यमाण-लक्षणम् आसुरं भावम् आश्रिताः सन्तः स्वात्म-भूतम् अपि मां न प्रपद्यन्ते, न भजन्तीत्यर्थः ।  
+के त्वां प्रपद्यन्त इत्य्-अत्र पूर्वोक्त-विपरीताः सुकृतिन इत्याह—
+</details>
 </details>
 </details>
 
@@ -404,3 +896,17 @@ Wicked men, doers of evil (acts), who are deluded, who are deprived of their kno
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P30]] SLOKAM 15  
+न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः।  
+माययापहृतज्ञाना आसुरं भावमाश्रिताः॥  
+na mAm dushkrtino mUDhA: prapadyante nara adhamA: ।  
+mAyayA apahrta j~nAnA: Asuram bhAvam ASritA: ॥  
+Meaning:  
+
+Those who have committed sin, who are ignorant and the wicked do not resort to Me. They have acquired the demonic nature with their wisdom being robbed by the delusion.
+
+Comments: Those who are deluded by the mAyA seek sensual gratification and indulge in sinful activities. They become wicked and they are fools in believing that the pleasures of the worlds is real and everlasting which goads them into wickedness in order to satisfy their desires. Such men, says KrshNa will never come to Me but acquire demonic nature which will take them lower and lower.
+</details>

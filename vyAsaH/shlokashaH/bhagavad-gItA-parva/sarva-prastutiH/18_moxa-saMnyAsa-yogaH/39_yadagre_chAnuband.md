@@ -16,9 +16,11 @@ title = "39 यदग्रे चानुबन्धे"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/39_yadagre_chAnuband.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यदग्रे चानुबन्धे च सुखं मोहनमात्मनः।  
 निद्रालस्यप्रमादोत्थं तत्तामसमुदाहृतम्॥18.39॥
+</details>
 </details>
 
 </div>
@@ -26,28 +28,437 @@ title = "39 यदग्रे चानुबन्धे"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/39_yadagre_chAnuband.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.39॥**यत् सुखम् अग्रे च अनुबन्धे च** अनुभववेलायां विपाके च **आत्मनो मोहनं** मोहहेतुर् भवति मोहो ऽत्र,यथावस्थितवस्त्वप्रकाशो ऽभिप्रेतः। **निद्रालस्यप्रमादोत्थं** निद्रालस्यप्रमादजनितं निद्रादयो ह्य् अनुभववेलायाम् अपि मोहहेतवः। निद्राया मोहहेतुत्वं स्पष्टम् आलस्यम् इन्द्रियव्यापारमान्द्यम् इन्द्रियव्यापारमान्द्ये च ज्ञानमान्द्यं भवत्य् एव प्रमादः कृत्यानवधानरूप इति तत्त अपि ज्ञानमान्द्यं भवति ततश् च तयोर् अपि मोहहेतुत्वम् **तत्** सुखं **तामसम् उदाहृतम्** अतो मुमुक्षुणा रजस्तमस्य् अभिभूय सत्त्वम् एव उपादेयम् इत्य् उक्तं भवति।
-</details>
+॥18.39॥ **यत् सुखम् अग्रे चानुबन्धे च** अनुभव-वेलायां विपाके च **आत्मनो मोहनं** मोह-हेतुर् भवति।  
+मोहो ऽत्र यथावस्थित-वस्त्व्-अप्रकाशो ऽभिप्रेतः।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥18.39॥ अनुबध्यत इत्यनुबन्धो विपाकः; मोहनशब्दस्यात्र भावार्थानन्वयात्करर्णार्थत्वमाह -- मोहहेतुरिति। निद्रादिजन्यसुखस्य विपरीतज्ञानहेतुत्वाभावात्मोहोऽत्र यथावस्थितवस्त्वप्रकाश इत्युक्तम्। राजससुखस्य विपाके मोहहेतुत्वं; तामससुखस्य तु तदानीमपीति लोकसिद्धमित्यभिप्रायेणोक्तं विवृणोति -- निद्रादयो हीति। स्पष्टमिति -- न युक्त्यागमसापेक्षमित्यर्थः। अलसस्य प्रवृत्त्यभावमात्रं दृश्यते; न ज्ञानाभाव इत्यत्राऽऽह -- आलस्यमिन्द्रियव्यापारमान्द्यमिति। ततः किम् इत्यत्राऽऽह -- इन्द्रियेति। करणव्यापारतारतम्यानुगुणं हि कार्यतारतम्यम्। ज्ञानस्य मान्द्यं चाल्पविषयत्वम्। तच्च विषयान्तरप्रकाशाभावगर्भमिति भावः। प्रमादस्य स्वरूपेणैवापेक्षिताज्ञानरूपतामाहकृत्यानवधानरूप इति। एवमालस्यप्रमादयोरज्ञानानुविद्धत्वं दर्शितं तद्धेतुत्वं तु कथमित्यत्राऽऽह
--- ततश्चेति। ज्ञानस्यापटुत्वं हि क्रमादत्यन्ताज्ञाने विश्राम्यतीति भावः।
-निद्रायाः सुखहेतुत्वमायासविश्रमहेतुत्वादिभिः; विच्छेदकेषु रोषाच्च लोकसिद्धम्; इन्द्रियव्यापारमान्द्यस्याप्यङ्गसङ्क्षोभादिनिवृत्तिद्वारा अनवधानस्य तु बुद्धेरेकाग्रताकल्पनरूपप्रयासनिवृत्त्येति। सुखाभासप्रसङ्गेनाकालनिद्रादिकं नोपादेयमित्युक्तं भवति। स्मरन्ति च -- यामद्वयं शयानस्तु ब्रह्मभूयाय कल्पते इत्यादि। आहुश्चायुर्वेदविदः -- अकालेऽतिप्रसङ्गाच्च न च निद्रा निषेविता। सुखायुषी पराकुर्यात्कालरात्रिरिवापरा इति। गुणकृतविभागप्रकरणतात्पर्यमनुष्ठानपर्यवसानरूपप्रयोजनेनोपसंहरति -- अत इति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.39 Pleasure of the Tamasika type causes delusion to the self at the beginning and the end of enjoyment. Here 'delusion' means the absence of knowledge about things as they are. Pleasure springing from sleep, sloth and error are the cause of it. Even at the time of experience, sleep etc., are the cause of delusion. It is clear how sleep causes delusion.
-'Sloth' is indolence in sensory operations. When sensory activities are slow, dimness of knowledge results. 'Error' is heedlessness regarding what ought to be done. From this also occurs the dimness of knowledge.
-Thus, these two also cause delusion. Such pleasure is declared to be Tamasika. Therefore what is meant is this: subduing Rajas and Tamas, the Sattva alone should be allowed to develop by the aspirant for relase.
+Pleasure of the Tamasika type causes delusion to the self at the beginning and the end of enjoyment. Here 'delusion' means the absence of knowledge about things as they are.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अनुबध्यत इत्य् अनुबन्धो विपाकः;  
+मोहन-शब्दस्यात्र भावार्थानन्वयात् करणार्थत्वम् आह -- **मोह-हेतुर्** इति।  
+
+निद्रादि-जन्य-सुखस्य विपरीत-ज्ञान-हेतुत्वाभावात् **मोहो ऽत्र यथावस्थित-वस्त्व्-अप्रकाश** इत्य् उक्तम्।
+</details>
+</details>
+
+**निद्रालस्य-प्रमादोत्थं** निद्रालस्य-प्रमाद-जनितम्;  
+निद्रादयो ह्य् अनुभव-वेलायाम् अपि मोह-हेतवः। निद्राया मोह-हेतुत्वं स्पष्टम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Pleasure springing from sleep, sloth and error are the cause of it. Even at the time of experience, sleep etc., are the cause of delusion. It is clear how sleep causes delusion.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+राजस-सुखस्य विपाके मोह-हेतुत्वं, तामस-सुखस्य तु तदानीम् अपीति लोक-सिद्धम् इत्य् अभिप्रायेणोक्तं विवृणोति --  
+**निद्रादयो ही**ति।  
+
+**स्पष्टम्** इति -- न युक्त्यागम-सापेक्षम् इत्य् अर्थः।
+</details>
+</details>
+
+आलस्यम् इन्द्रिय-व्यापार-मान्द्यम्; इन्द्रिय-व्यापार-मान्द्ये च ज्ञान-मान्द्यं भवत्य् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Sloth' is indolence in sensory operations. When sensory activities are slow, dimness of knowledge results.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अलसस्य प्रवृत्त्य्-अभाव-मात्रं दृश्यते, न ज्ञानाभाव इत्य् अत्राऽऽह --  
+**आलस्यम् इन्द्रिय-व्यापार-मान्द्यम्** इति।  
+
+ततः किम् इत्य् अत्राऽऽह -- **इन्द्रिये**ति।  
+करण-व्यापार-तारतम्यानुगुणं हि कार्य-तारतम्यम्।  
+ज्ञानस्य मान्द्यं चाल्प-विषयत्वम्।  
+तच् च विषयान्तर-प्रकाशाभाव-गर्भम् इति भावः।
+</details>
+</details>
+
+प्रमादः कृत्यानवधान-रूप इति तत्रापि ज्ञान-मान्द्यं भवति; ततश् च तयोर् अपि मोह-हेतुत्वम्।  
+**तत्** सुखं **तामसम् उदाहृतम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Error' is heedlessness regarding what ought to be done. From this also occurs the dimness of knowledge. Thus, these two also cause delusion. Such pleasure is declared to be Tamasika.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रमादस्य स्वरूपेणैवापेक्षिताज्ञान-रूपताम् आह -- **कृत्यानवधान-रूप** इति।  
+
+एवम् आलस्य-प्रमादयोर् अज्ञानानुविद्धत्वं दर्शितं;  
+तद्-धेतुत्वं तु कथम् इत्य् अत्राऽऽह -- **ततश् चे**ति।  
+ज्ञानस्यापटुत्वं हि क्रमाद् अत्यन्ताज्ञाने विश्राम्यतीति भावः।  
+
+निद्रायाः सुख-हेतुत्वम् आयास-विश्रम-हेतुत्वादिभिः विच्छेदकेषु रोषाच् च लोक-सिद्धम्;  
+इन्द्रिय-व्यापार-मान्द्यस्याप्य् अङ्ग-सङ्क्षोभादि-निवृत्ति-द्वारा;  
+अनवधानस्य तु बुद्धेर् एकाग्रता-कल्पन-रूप-प्रयास-निवृत्त्येति।  
+
+सुखाभास-प्रसङ्गेनाकाल-निद्रादिकं नोपादेयम् इत्य् उक्तं भवति।  
+स्मरन्ति च --  
+
+> याम-द्वयं शयानस् तु ब्रह्म-भूयाय कल्पते
+
+इत्यादि।  
+
+आहुश् चायुर्वेद-विदः --  
+
+> अकाले ऽति-प्रसङ्गाच् च न च निद्रा निषेविता।  
+> सुखायुषी पराकुर्यात् काल-रात्रिर् इवापरा
+
+इति।
+</details>
+</details>
+
+अतो मुमुक्षुणा रजस्-तमस्य् अभिभूय सत्त्वम् एवोपादेयम् इत्य् उक्तं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore what is meant is this: subduing Rajas and Tamas, the Sattva alone should be allowed to develop by the aspirant for relase.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+गुण-कृत-विभाग-प्रकरण-तात्पर्यम् अनुष्ठान-पर्यवसान-रूप-प्रयोजनेनोपसंहरति --  
+**अत** इति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That is said to be Tāmasa-Happiness, which enthrals ātma, both in the beginning and the end; and which springs from sleep, sloth and listlessness.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P80]] Sloka 18.39
+
+यदग्रे  
+यदग्रे चानुबन्धे  
+चानुबन्धे  
+चानुबन्धे च सुखं  
+सुखं  
+सुखं मोहनमात्म  
+मोहनमात्म  
+मोहनमात्मनः  
+नः  
+नः ।  
+निद्रालस्यप्रमादोत्थं  
+निद्रालस्यप्रमादोत्थं तत्तामसमुदाहृतम्  
+तत्तामसमुदाहृतम्  
+तत्तामसमुदाहृतम् ।।।।।।।। 39 ॥  
+39 ॥  
+यत् सुखम् That sukha which अग्रे at the time of experience अनुबन्धे च and also at the time it fructifies  
+आत्मनोमोहनं causes delusion to one निद्रालस्य प्रमादोत्थं and is caused by sleep, laziness and  
+accidental mistakes तत् such sukha तामसमुदाहृतम् is said to be taamasa.  
+यत्  
+यत् सुखम्  
+सुखम्  
+सुखम् अग्रे  
+अग्रे  
+अग्रे च अनुबन्धे  
+अनुबन्धे  
+अनुबन्धे च - अनुभववेलायां  
+अनुभववेलायां  
+अनुभववेलायां विपाके  
+विपाके  
+विपाके च आत्मनो  
+आत्मनो  
+आत्मनो मोहनं  
+मोहनं  
+मोहनं - मोहहेतुः  
+मोहहेतुः  
+मोहहेतुः भवति  
+भवति  
+भवति; मोहः  
+मोहः  
+मोहः अत्रअत्रअत्रअत्र यथावस्थित  
+यथावस्थित  
+वस्त्वप्रकाशः  
+वस्त्वप्रकाशः अभिप्रेतः  
+अभिप्रेतः  
+अभिप्रेतः । निद्रालस्यप्रमादोत्थं  
+निद्रालस्यप्रमादोत्थं  
+निद्रालस्यप्रमादोत्थं - निद्रालस्यप्रमादजनितम्  
+निद्रालस्यप्रमादजनितम्  
+निद्रालस्यप्रमादजनितम्, , , , निद्रादयो  
+निद्रादयो  
+निद्रादयो हि  
+हि  
+हि अनुभववेलायाम्  
+अनुभववेलायाम्  
+अनुभववेलायाम् अपि  
+अपि  
+अपि मोहहेतवः  
+मोहहेतवः  
+मोहहेतवः ।  
+निद्राया  
+निद्राया मोहहेतुत्वं  
+मोहहेतुत्वं  
+मोहहेतुत्वं स्पष्टम्स्  
+पष्टम्स्  
+पष्टम्; आलस्यम्  
+आलस्यम्  
+आलस्यम् – इन्द्रियव्य  
+ापारमान्द्यम्  
+इन्द्रियव्य  
+ापारमान्द्यम्; इन्द्रियव्य  
+ापारमान्द्ये  
+इन्द्रियव्य  
+ापारमान्द्ये च ज्ञानमान्द्यं  
+ज्ञानमान्द्यं  
+ज्ञानमान्द्यं भवति  
+भवति  
+भवति एव  
+एव  
+एव; प्रमादः  
+प्रमादः  
+कृत्यानवधानरूप  
+कृत्यानवधानरूप इति  
+इति  
+इति तत्रापि  
+तत्रापि  
+तत्रापि ज्ञानमान्द्यं  
+ज्ञानमान्द्यं  
+ज्ञानमान्द्यं भवति  
+भवति  
+भवति; ततः  
+ततः  
+ततः च तयोः  
+तयोः  
+तयोः अपि  
+अपि  
+अपि मोहहेतुत्वम्  
+मोहहेतुत्वम्  
+मोहहेतुत्वम्; तत्  
+तत्  
+तत् सुखं  
+सुखं  
+सुखं तामसम्  
+तामसम्  
+तामसम् उदाहृतम्  
+उदाहृतम्  
+उदाहृतम् । अतो  
+अतो  
+मुमुक्षुणा  
+मुमुक्षुणा रजस्तमसी  
+रजस्तमसी  
+रजस्तमसी अभिभूय  
+अभिभूय  
+अभिभूय सत्त्वम्  
+सत्त्वम्  
+सत्त्वम् एव  
+एव  
+एव उपादेयम्  
+उपादेयम्  
+उपादेयम् इति  
+इति  
+इति उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति ।  
+यत्  
+यत् सुखम्  
+सुखम्  
+सुखम् अग्रे  
+अग्रे  
+अग्रे च अनुबन्धे  
+अनुबन्धे  
+अनुबन्धे च - अनुभववेलायां  
+अनुभववेलायां  
+अनुभववेलायां विपाके  
+विपाके  
+विपाके च – That sukha which ‘agre’ means at the time of  
+
+That sukha which ‘agre’ means at the time of experience and ‘anubandhe ca’ means when it reaches its maximum,
+
+आत्मनो  
+आत्मनो मोहनं  
+मोहनं  
+मोहनं - मोह  
+मोह  
+मोहहेतुः  
+हेतुः  
+हेतुः भवति  
+भवति  
+भवति; - becomes the cause of delusion to one.  
+
+becomes the cause of delusion to one.
+
+मोहः  
+मोहः अत्रअत्रअत्रअत्र यथावस्थित  
+यथावस्थित  
+यथावस्थित वस्त्वप्रकाशः  
+वस्त्वप्रकाशः  
+वस्त्वप्रकाशः अभिप्रेतः  
+अभिप्रेतः  
+अभिप्रेतः – The meaning of ‘moha’ here is that the true nature of  
+
+The meaning of ‘moha’ here is that the true nature of objects as they exist not being perceived.
+
+निद्रालस्यप्रमादोत्थं  
+निद्रालस्यप्रमादोत्थं - निद्रालस्यप्रमादजनितम्  
+निद्रालस्यप्रमादजनितम्  
+निद्रालस्यप्रमादजनितम्, , , , - caused by s  
+
+caused by s caused by sleep, laziness and accidental errors.
+
+leep, laziness and accidental errors.
+
+निद्रादयो  
+निद्रादयो हि  
+हि  
+हि अनुभववेलायाम्  
+अनुभववेलायाम्  
+अनुभववेलायाम् अपि  
+अपि  
+अपि मोहहेतवः  
+मोहहेतवः  
+मोहहेतवः – it is true that sleep and others delude one even at the  
+
+it is true that sleep and others delude one even at the time of experience.
+
+निद्राया  
+निद्राया मोहहेतुत्वं  
+मोहहेतुत्वं  
+मोहहेतुत्वं स्पष्टम्स्  
+पष्टम्स्  
+पष्टम्; - So it is clear that sleep causes moha or delusion.  
+
+So it is clear that sleep causes moha or delusion.
+
+आलस्यम्  
+आलस्यम् – इन्द्रि  
+इन्द्रि  
+इन्द्रियव्य  
+ापारमान्द्यम्  
+यव्य  
+ापारमान्द्यम्; - laziness is lack of sharpness in the functioning of senses.  
+
+laziness is lack of sharpness in the functioning of senses.
+
+इन्द्रियव्य  
+ापारमान्द्ये  
+ापारमान्द्ये च ज्ञानमान्द्यं  
+ज्ञानमान्द्यं  
+ज्ञानमान्द्यं भवति  
+भवति  
+भवति एव  
+एव  
+एव; ; ; ; - When the sense organs are dull, knowledge also will be  
+
+When the sense organs are dull, knowledge also will be so.
+
+प्रमादः  
+प्रमादः कृत्यानवधानरूप  
+कृत्यानवधानरूप  
+कृत्यानवधानरूप इति  
+इति  
+इति तत्रापि  
+तत्रापि  
+तत्रापि ज्ञानमान्द्यं  
+ज्ञानमान्द्यं  
+ज्ञानमान्द्यं भवति  
+भवति  
+भवति; - ‘pramaa  
+
+‘pramaa ‘pramaada’ is not being attentive to what ought to da’ is not being attentive to what ought to be done. So that also can dampen knowledge.
+
+Page 80 of 83
+
+[[P81]] ततः  
+ततः च तयोः  
+तयोः  
+तयोः अपि  
+अपि  
+अपि मोहहेतुत्वम्  
+मोहहेतुत्वम्  
+मोहहेतुत्वम्; - Because of that laziness and accidental errors also are causes of  
+
+Because of that laziness and accidental errors also are causes of moha or delusion.
+
+तत्  
+तत् सुखं  
+सुखं  
+सुखं तामसम्  
+तामसम्  
+तामसम् उदाहृतम्  
+उदाहृतम्  
+उदाहृतम् – That sukha is said to be t  
+
+That sukha is said to be t That sukha is said to be taamasa sukha.
+
+aamasa sukha.
+
+अतो  
+अतो मुमुक्षुणा  
+मुमुक्षुणा  
+मुमुक्षुणा रजस्तमसी  
+रजस्तमसी  
+रजस्तमसी अभिभूय  
+अभिभूय  
+अभिभूय सत्त्वम्  
+सत्त्वम्  
+सत्त्वम् एव  
+एव  
+एव उपादेयम्  
+उपादेयम्  
+उपादेयम् इति  
+इति  
+इति उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति – So a mumukshu  
+
+So a mumukshu So a mumukshu – an aspirant an aspirant desiring to get liberated from this samsara, should put efforts to subdue rajas and tamas and should resort to increasing satva is said by this.
+
+यथावस्थितवस्तु अप्रकाश: - The word moha is explained thus in respect of sleep. That is because  
+sleep does not cause wrong perception – विपरीतज्ञान.  
+
+Raajasa and taamasa sukha – The difference is that raajasa sukha causes moha at the time
+
+विपाकदशा- fructification (it was told previously as परिणामे विषमिव) while taamasa sukha deludes  
+
+one even at the time of experience.
+
+आलस्यम् इन्द्रियव्य  
+ापारमान्द्यम् – If a question is raised – one who is lazy does not act but there is no  
+
+absence of knowledge in him. It is clarified as laziness reduces the sharpness of senses to act. And as per the functioning of senses, their effects are also affected. Dimness of knowledge means it revelas meager things. It does not reveal other objects. Laziness and pramaada are associated with ignorance. When knowledge is not sharp, it gradually leads to ignorance.
+
+Nidraa – How sleep causes sukha is due to exertion, rest etc. When the limbs are tired, reduced sharpness of senses reduces the activities of limbs and thereby causes some sukha.
+
+अनवधान – not paying attention to things – how can this cause sukha is by eliminating the effort  
+
+needed to fous the mind on things. That leads to sukha.
+
+So the advice is that one should not resort to sleep at wrong time (such as sandhyaa kaala) just
+
+because it causes sukha which is in reality taamasa sukha. Smruti says ‘यामद्वयं शयानस्तु ब्रह्मभूयाय  
+कल्पते’ (द.स्मृ.).  
+
+Page 81 of 83
+
+[[P82]] अत: सत्त्वमेव उपादेयमित्युक्तं भवति – Bhashyakarar makes it clear that the teachings done so far  
+
+should translate into anushthaana. So the essence of teaching all the differences among saatika sukha, raajas and taamas is to say that one should acquire saatvika sukha.
 </details>
 </details>
 
@@ -56,6 +467,15 @@ Thus, these two also cause delusion. Such pleasure is declared to be Tamasika. T
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/39_yadagre_chAnuband.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.39॥ --,**यत् अग्रे च अनुबन्धे च** अवसानोत्तर-काले च **सुखं मोहनं** मोहकरम् **आत्मनः निद्रालस्य प्रमादोत्थं**  
+निद्रा च आलस्यं च प्रमादश् च तेभ्यः समुत्तिष्ठतीति  
+निद्रालस्य प्रमादोत्थम्; **तत् तामसम् उदाहृतम्**॥  
+अथ इदानीं प्रकरणोपसंहारार्थः श्लोकः आरभ्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.39॥ --,**यत् अग्रे च अनुबन्धे च** अवसानोत्तरकाले च **सुखं मोहनं** मोहकरम् **आत्मनः निद्रालस्यप्रमादोत्थं** निद्रा च आलस्यं च प्रमादश्च तेभ्यः समुत्तिष्ठतीति निद्रालस्यप्रमादोत्थम्; **तत् तामसम् उदाहृतम्**॥ अथ इदानीं प्रकरणोपसंहारार्थः श्लोकः आरभ्यते --,
@@ -89,31 +509,54 @@ are under the influence of the three gunas.\].
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.39॥ अग्रे आरम्भे अनुबन्धे परिणामे। मोहनं मोहकरम्। आत्मनो बुद्धेः।
+॥18.39॥ अग्रे आरम्भे अनुबन्धे परिणामे।  
+मोहनं मोह-करम्।  
+आत्मनो बुद्धेः।
 यतो निद्रादिजम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.39॥ राजसं सुखमुक्त्वा तामसं तदुदाहरति। यत्सुखमग्रे च प्रथमे
-क्षणेऽनुबन्धे चावसानोत्तरकाले। चाभ्यां प्रथमक्षणादुत्तरावस्थासु
-अनुबन्धात्पूर्वावस्थासु चात्मनो मोहकरं निद्रालस्यप्रमादेभ्यः
-समुत्तिष्ठतीति निद्रालस्यप्रमादोत्थं तत्सुखं हेयं तामसमुदाहृतम्।
+॥18.39॥ राजसं सुखम् उक्त्वा तामसं तदुदाहरति।  
+यत्सुखम् अग्रे च प्रथमे
+क्षणे ऽनुबन्धे चावसानोत्तर-काले।  
+चाभ्यां प्रथम-क्षणाद् उत्तरावस्थासु
+अनुबन्धात् पूर्वावस्थासु चात्मनो मोहकरं निद्रालस्य प्रमादेभ्यः
+समुत्तिष्ठतीति निद्रालस्य प्रमादोत्थं  
+तत्सुखं हेयं तामसम् उदाहृतम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.39॥ यदग्रे चेति। अग्रे प्रथमारम्भे चानुबन्धे परिणामे च
+॥18.39॥ यद् अग्रे चेति।  
+अग्रे प्रथमारम्भे चानुबन्धे परिणामे च
 यत्सुखमात्मनो मोहकरं निद्रालस्ये प्रसिद्धे; प्रमादः
-कर्तव्यार्थावधानमन्तरेण मनोराज्यमात्रं तेभ्य एवोत्तिष्ठति नतु
-सात्त्विकमिव बुद्धिप्रसादजं न वा राजसमिव विषयेन्द्रियसंयोगजं
-तन्निद्रालस्यप्रमादोत्थं तामसं सुखमुदाहृतम्।
+कर्तव्यार्थावधानम् अन्तरेण मनो-राज्य-मात्रं तेभ्य एवोत्तिष्ठति न तु
+सात्त्विकम् इव बुद्धि-प्रसादजं न वा राजसम् इव विषयेन्द्रिय-संयोग-जं
+तन्-निद्रा-लस्य प्रमादोत्थं तामसं सुखम् उदाहृतम्।
 </details>
-
 
 <details><summary>रामरायः - ३९</summary>
 
-यदिति। निद्रालस्यप्रमादोत्थं यत् सुखमग्रे चानुबन्धे चात्मनो मोहनं तत् सुखं तामसमुदाहृतं शिष्टैरिति शेषः। मोहो वैचित्त्यम्। यत् सुखमनुभवन्नपि पुरुषोऽहमिदं सुखमनुभवामीति न प्रत्येति, पश्चाच्च नानुसन्धत्ते, तत् सुखं तामसम्। तच्च निद्रादिभि- र्भवत्यात्मनः प्रमातुः, न तु चिन्मात्रस्य, तस्य मोहासम्भवात्। प्रमाता हि निद्रादिजं सुखमनुभवन्नचेतन इव भवति। न च निद्रासुखं ब्रह्मानन्द एवेति कथं तस्य तामसत्वमिति वाच्यम् ; अज्ञानावृतत्वात् तस्य। न हि समाधाविव निद्रायामनुभूयमानस्या-प्यात्मानन्दस्य प्रकाशोऽस्ति। तस्मात् समाधौ प्रकाशमान आत्मानन्दः सात्त्विकं सुखम् , निद्रादावप्रकाशमान आनन्दस्तामसं सुखमिति बोध्यम्। आलस्यं मान्द्यम् , तूष्णीम्भाव इति यावत्। तूष्णीम्भावसमये ह्यन्तर्मुखमनोवृत्तावात्मानन्दः प्रतिफलति। तमानन्दमनुभवन्नपि सोऽलसोऽज्ञानादहमानन्दमनुभवामीति न प्रत्येति, किन्तु मूढ इव वर्तते। प्रमादोऽनवधानता। चित्तेऽनवहिते सति कदाचिदात्मानन्दः प्रतिफलन्नपि न प्रकाशते। न च— अनुभवदशायां निद्रादिजन्यसुखस्य मोहनत्वमस्तु नाम, कथं पुनः परिपाकदशायामिति— वाच्यम् ; निद्रोत्थितस्य पुरुषस्यापि किञ्चित्कालं मोहस्य दर्शनात्॥३९॥
+यद् इति।  
+निद्रालस्य प्रमादोत्थं यत् सुखम् अग्रे चानुबन्धे चात्मनो मोहनं तत् सुखं ताम-समुदाहृतं शिष्टैर् इति शेषः।  
+मोहो वैचित्त्यम्।  
+यत् सुखमनुभवन्नपि पुरुषो ऽहमिदं सुखम् अनुभवामीति न प्रत्येति, पश्चाच् च नानुसन्धत्ते, तत् सुखं तामसम्।  
+तच् च निद्रादिभि- र्भवत्य् आत्मनः प्रमातुः,  
+न तु चिन्-मात्रस्य, तस्य मोहासम्भवात्।  
+प्रमाता हि निद्रादिजं सुखम् अनुभवन्नचेतन इव भवति।  
+न च निद्रासुखं ब्रह्मानन्द एवेति कथं तस्य तामसत्वम् इति वाच्यम् ; अज्ञानावृतत्वात् तस्य।  
+न हि समाधाव् इव निद्रायामनुभूयमानस्या-प्यात्मानन्दस्य प्रकाशो ऽस्ति।  
+तस्मात् समाधौ प्रकाशमान आत्मानन्दः सात्त्विकं सुखम् , निद्रादावप्रकाशमान  
+आनन्दस्तामसं सुखम् इति बोध्यम्।  
+आलस्यं मान्द्यम् , तूष्णीम्भाव इति यावत्।  
+तूष्णीम्भाव-समये ह्यन्तर्-मुखम् अनो-वृत्ताव् आत्मानन्दः प्रतिफलति।  
+तम् आनन्दमनुभवन्नपि सो ऽलसोऽज्ञानाद् अहम् आनन्दम् अनुभवामीति न प्रत्येति, किन्तु मूढ इव वर्तते।  
+प्रमादो ऽनवधानता।  
+चित्ते ऽनवहिते सति कदाचिद् आत्मानन्दः  
+प्रतिफलन्नपि न प्रकाशते।  
+न च— अनुभव-दशायां निद्रादि-जन्य-सुखस्य मोहनत्वम् अस्तु नाम,  
+कथं पुनः परिपाकदशायामिति— वाच्यम् ; निद्रोत्थितस्य पुरुषस्यापि किञ्चित् कालं मोहस्य दर्शनात्॥३९॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -123,14 +566,27 @@ The pleasure which at first and in the sequel is delusive of the self, arising f
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-यदग्र इति । अग्रे स्वोत्पत्तिकोले चानुबन्धे च परिणामकालेऽवसानेऽप्यात्मनः सदसद्विवेकहेतोर्बुद्धेर्मोहनं मोहकारकं विवेकशक्तितिरोधायकं निद्रालस्यप्रमादोत्थं निद्रा प्रसिद्धा, आलस्यं बुद्धिजाड्यं, प्रमादो बुद्धिपारवश्यमेतेभ्यः समुत्पन्नं यत्सुखं तत्तामसं तमोगुणनिष्पन्नत्वात्तामसमिति ऋषिभिरुदाहृतमित्यर्थः ।  
-क्रियाकारकफलानां विभज्य त्रिगुणात्मकत्वं प्रतिपाद्याविभागेन सर्वं त्रिगुणात्मकमेवेत्याह-
+यद् अग्र इति ।  
+अग्रे स्वोत्पत्ति-कोले चानुबन्धे च परिणाम-काले ऽवसानेऽप्यात्मनः सदसद्-विवेक-हेतोर् बुद्धेर् मोहनं मोह-कारकं विवेक-शक्ति-तिरोधायकं निद्रा-लस्य प्रमादोत्थं निद्रा  
+प्रसिद्धा, आलस्यं बुद्धि-जाड्यं, प्रमादो बुद्धि-पारवश्यम् एतेभ्यः समुत्पन्नं यत्सुखं तत्तामसं तमो-गुण-निष्पन्नत्वात्  
+तामसम् इति ऋषिभिर् उदाहृतमित्यर्थः ।  
+क्रिया-कारक-फलानां विभज्य त्रिगुणात्मकत्वं प्रतिपाद्याविभागेन सर्वं त्रिगुणात्मकमेवेत्याह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यदि । अग्रे प्रथमक्षणे अनुबन्धे च पश्चादपि स्वात्मनो मोहनं मोहकरं यत्सुखमस्ति तत्तासममिति उदाहृतम् । तत्कुत उत्पन्नमिति तत्राह-निद्रेति । निद्रा चालस्यं च प्रमादश्च निद्रालस्यप्रमादाः तेभ्यः समुत्तिष्ठतीति निद्रालस्यप्रमादोत्थम् । अत एवात्ममोहकत्वमुपपद्यत इत्यर्थः । बुद्धिवृत्तिर्ज्ञानम्, यद्वा अन्तःकरणस्य वृत्तिर्बुद्धिरपि । इच्छाद्वेषादीनामप्यन्तःकरणवृत्तित्वात् सर्वासां वृत्तीनामपि गुणतस्त्रैविध्यमूह्यमिति भावः ।  
-अनुक्तमपि संगृह्णन् प्रकरणार्थमुपसंहरति—
+यदि ।  
+अग्रे प्रथम-क्षणे अनुबन्धे च पश्चाद् अपि  
+स्वात्मनो मोहनं मोहकरं यत् सुखम् अस्ति तत्ता-समम् इति उदाहृतम् ।  
+तत्-कुत उत्पन्नम् इति तत्राह-निद्रेति ।  
+निद्रा चालस्यं च प्रमादश् च निद्रा-लस्य प्रमादाः  
+तेभ्यः समुत्तिष्ठतीति निद्रा-लस्य प्रमादोत्थम् ।  
+अत एवात्म-मोहकत्वमुपपद्यत इत्य् अर्थः ।  
+बुद्धि-वृत्तिर् ज्ञानम्, यद् वा अन्तःकरणस्य वृत्तिर् बुद्धिर् अपि ।  
+इच्छाद्वेषादीनामप्यन्तःकरण-वृत्तित्वात् सर्वासां वृत्तीनाम् अपि  
+गुणतस् त्रैविध्यम् ऊह्यम् इति भावः ।  
+अनुक्तम् अपि संगृह्णन् प्रकरणार्थमुपसंहरति—
+</details>
 </details>
 </details>
 
@@ -474,3 +930,17 @@ That happiness is described as dark, which arises from sleep, laziness, heedless
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P225]] SLOKAM 39  
+यदग्रे चानुबन्धे च सुखं मोहनमात्मनः।  
+निद्रालस्यप्रमादोत्थं तत्तामसमुदाहृतम्॥  
+yat agre ca anubandhe ca sukham mohanam Atmana: ।  
+nidrA Alasya pramAda uttham tat tAmasam udAhrtam ॥  
+Meaning:  
+
+That pleasure which is deluding both in the beginning and in the end, like that of sleep, laziness and mistaken notion is tAmasik.
+
+Comments: These may delude the individual into feeling happy but it is not a real joy but a delusion. Typical example can be that of a drunkard or drug addict.
+</details>

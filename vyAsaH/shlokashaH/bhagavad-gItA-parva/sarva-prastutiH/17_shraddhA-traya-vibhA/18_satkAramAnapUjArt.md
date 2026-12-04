@@ -16,9 +16,11 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सत्कारमानपूजार्थं तपो दम्भेन चैव यत्।  
 क्रियते तदिह प्रोक्तं राजसं चलमध्रुवम्॥17.18॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,230 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.18॥ मनसा आदरः सत्कारः; वाचा प्रशंसा मानम्; शारीरो नमस्कारादिः पूजा। फलाभिसन्धिपूर्वकं सत्काराद्यर्थं **च दम्भेन** हेतुना **यत् तपः क्रियते तद् इह राजसं प्रोक्तं** स्वर्गादिफलसाधनत्वेनास्थिरत्वात् **चलम् अध्रुवं** चलत्वं पातभयेन चलनहेतुत्वम् अध्रुवत्वं क्षयिष्णुत्वम्।
-</details>
+॥17.18॥ मनसा आदरः सत्कारः; वाचा प्रशंसा मानम्; शारीरो नमस्कारादिः पूजा।  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥17.18॥ अफलाकाङ्क्षिभिः \[17।17\] इति सात्त्विकस्य तपसो विशेषणादिह फलाकाङ्क्षा अर्थसिद्धेत्यभिप्रायेणाऽऽह -- फलाभिसन्धिपूर्वकमिति। स्वर्गादिफलसाधनत्वेनास्थिरत्वादिति अस्थिरस्वर्गादिफलसाधनत्वादित्यर्थः। स्वरूपतः कादाचित्कोक्तेरनुपयोगात्फलद्वाराऽत्र चलत्वमध्रुवत्वं च। तत्राध्रुवशब्देन फलानित्यत्वोक्तेश्चलशब्दः फलस्य विद्यमानदशाभाविदोषपरः। विद्यते च तत्र चलयतीति व्युत्पत्त्या चलशब्दशक्तिरित्यभिप्रायेणाऽऽहपातभयेन चलनहेतुत्वमिति। अत्र चलशब्देन अनित्यफलत्वम्; अध्रुवशब्देन प्रतिबन्धसम्भवादनैकान्तिकफलत्वं चोच्यत इत्ययुक्तम्; अन्यत्राऽपि प्रतिबन्धसम्भवस्याविशेषादिति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.18 'Respect' means recognition by others. 'Praise' means verbal adulation. 'Reverence' means corporeal actions such as prostration etc. That austerity, practised with expectation of rewards like respect, etc., mentioned above - it is here said to be Rajasa. It is unsteady and impermanent, because of the temporary nature of its rewards like heaven etc.; 'unsteadiness' is the result of the fear of falling. 'Impermanent' means the tendency to perish.
+'Respect' means recognition by others. 'Praise' means verbal adulation. 'Reverence' means corporeal actions such as prostration etc.
+</details>
+</details>
+
+फलाभिसन्धि-पूर्वकं सत्काराद्य्-अर्थं **च दम्भेन** हेतुना **यत् तपः क्रियते तद् इह राजसं प्रोक्तं**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+That austerity, practised with expectation of rewards like respect, etc., mentioned above - it is here said to be Rajasa.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"अफलाकाङ्क्षिभिः" \[17।17\] इति सात्त्विकस्य तपसो विशेषणाद् इह फलाकाङ्क्षा अर्थ-सिद्धेत्य् अभिप्रायेणाऽऽह -- **फलाभिसन्धि-पूर्वकम्** इति।
+</details>
+</details>
+
+स्वर्गादि-फल-साधनत्वेनास्थिरत्वात् **चलम् अध्रुवं**; चलत्वं पात-भयेन चलन-हेतुत्वम्, अध्रुवत्वं क्षयिष्णुत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+It is unsteady and impermanent, because of the temporary nature of its rewards like heaven etc.; 'unsteadiness' is the result of the fear of falling. 'Impermanent' means the tendency to perish.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**स्वर्गादि-फल-साधनत्वेनास्थिरत्वाद्** इति अस्थिर-स्वर्गादि-फल-साधनत्वाद् इत्य् अर्थः।  
+स्वरूपतः कादाचित्कोक्तेर् अनुपयोगात् फल-द्वाराऽत्र चलत्वम् अध्रुवत्वं च।  
+
+तत्राध्रुव-शब्देन फलानित्यत्वोक्तेश् चल-शब्दः फलस्य विद्यमान-दशा-भावि-दोष-परः।  
+विद्यते च तत्र चलयतीति व्युत्पत्त्या चल-शब्द-शक्तिर् इत्य् अभिप्रायेणाऽऽह -- **पात-भयेन चलन-हेतुत्वम्** इति।  
+
+अत्र चल-शब्देनानित्य-फलत्वम्; अध्रुव-शब्देन प्रतिबन्ध-सम्भवाद् अनैकान्तिक-फलत्वं चोच्यत इत्य् अयुक्तम्; अन्यत्रापि प्रतिबन्ध-सम्भवस्याविशेषाद् इति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That is here called Rājasa-Tapas which is practised for the sake of gaining regard, praise and worship, and for display; (it is) unstable and unenduring.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P32]] Sloka 17.18 17.18
+
+सत्कारमानपूजार्थं  
+सत्कारमानपूजार्थं तपो  
+तपो  
+तपो दम्भेन  
+दम्भेन  
+दम्भेन चैव  
+चैव  
+चैव यत्  
+यत्  
+यत् ।  
+क्रियते  
+क्रियते तदिह  
+तदिह  
+तदिह प्रोक्तं  
+प्रोक्तं  
+प्रोक्तं राजसं  
+राजसं  
+राजसं चलमध्रुवम्  
+चलमध्रुवम्  
+चलमध्रुवम् ।।।।।।।। 18 ॥  
+सत्कार मान पूजार्थं In order to gain respect of others, so that others praise with words, and do  
+namaskaras – in order to achieve all these, दम्भेन चैव and with a desire to attain fame that one is  
+a tapasvee, यत् तप: क्रियते whatever tapas is performed तत् राजसं प्रोक्तं such tapas is said to be  
+raajasa tapas. चलं And such tapas is not steady अध्रुवम् and is impermanent.  
+
+Page 32 of 48
+
+[[P33]] मनसा  
+मनसा आदरः  
+आदरः  
+आदरः सत्कारः  
+सत्कारः  
+सत्कारः, , , , वाचा  
+वाचा  
+वाचा प्रशंसा  
+प्रशंसा  
+प्रशंसा मान  
+मान  
+:, , , , शारीरो  
+शारीरो  
+शारीरो नमस्कारादिः  
+नमस्कारादिः  
+नमस्कारादिः पूजा  
+पूजा  
+पूजा । फलाभिसन्धिपूर्वकं  
+फलाभिसन्धिपूर्वकं  
+फलाभिसन्धिपूर्वकं सत्काराद्यर्थं  
+सत्काराद्यर्थं  
+सत्काराद्यर्थं च दम्भेन  
+दम्भेन  
+दम्भेन हेतुना  
+हेतुना  
+यत्  
+यत् तपः  
+तपः  
+तपः क्रियते  
+क्रियते  
+, तद्  
+तद्  
+तद् इह  
+इह  
+इह राजसं  
+राजसं  
+राजसं प्रोक्तम्  
+प्रोक्तम्  
+प्रोक्तम्, , , , स्वर्गादिफलसाधनत्वेनस्  
+वर्गादिफलसाधनत्वेनस्  
+वर्गादिफलसाधनत्वेन अस्थिरत्वात्  
+अस्थिरत्वात् चलम्  
+चलम्  
+चलम् अध्रुवम्  
+अध्रुवम्  
+। चलत्वं  
+चलत्वं  
+चलत्वं - पातभयेन  
+पातभयेन  
+चलनहेतुत्वम्  
+चलनहेतुत्वम्, अध्रुवत्वं  
+अध्रुवत्वं  
+अध्रुवत्वं - क्षयिष्णुत्वम्  
+क्षयिष्णुत्वम्  
+क्षयिष्णुत्वम् ।  
+मनसा  
+मनसा आदरः  
+आदरः  
+आदरः सत्कारः  
+सत्कारः  
+सत्कारः, , , , वाचा  
+वाचा  
+वाचा प्रशंसा  
+प्रशंसा  
+प्रशंसा मान  
+मान  
+:, , , , शारीरो  
+शारीरो  
+शारीरो नमस्कारादिः  
+नमस्कारादिः  
+नमस्कारादिः पूजा  
+पूजा  
+पूजा - सत्कार means having respect in mind.  
+मान means praising with words. पूजा is performing namaskaara which is done with the body.  
+फलाभिसन्धिपूर्वकं  
+फलाभिसन्धिपूर्वकं सत्काराद्यर्थं  
+सत्काराद्यर्थं  
+सत्काराद्यर्थं च दम्भेन  
+दम्भेन  
+दम्भेन हेतुना  
+हेतुना  
+हेतुना यत्  
+यत्  
+यत् तपः  
+तपः  
+तपः क्रियते  
+क्रियते  
+, तद्  
+तद्  
+तद् इह  
+इह  
+इह राजसं  
+राजसं  
+राजसं प्रोक्तम्  
+प्रोक्तम्  
+प्रोक्तम्, – Such tapas which is  
+performed to achieve मनसा, वाचा and काया respect, praise, namaskaara and such fruits and out  
+of दम्भ means for just gaining fame that one is a great tapasvee – such tapas is said to be  
+raajasa tapas here. स्  
+वर्गादिफलसाधनत्वेनस्  
+वर्गादिफलसाधनत्वेन अस्थिरत्वात्  
+अस्थिरत्वात् चलम्  
+चलम्  
+चलम् अध्रुव  
+अध्रुव  
+अध्रुवम्म्म्म् – Becasue such tapas is the means to attain fruits of  
+
+the nature of svarga and others which are temporary, such tapas itself is said to be unsteady and impermanent.
+
+चलत्वं  
+चलत्वं - पातभये  
+पातभये  
+पातभयेन चलनहेतुत्वम्  
+चलनहेतुत्वम्  
+चलनहेतुत्वम्, , , , - चलत्व means it is unsteady because of being associated with the  
+
+fear of falling from it anytime.
+
+अध्रुवत्वं  
+अध्रुवत्वं - क्षयिष्णुत्वम्  
+क्षयिष्णुत्वम्  
+
+– It is impermanent because it perishes.
+
+फलाभिसनधिपूर्वकम् – This is clear because what was told as सात्त्विक तपस् is that performed by  
+अफलाकाङ्क्षिभि:.  
+
+Because such tapas is a means to attain svarga and such benefits which are temporary, such tapas itself is said to be unsteady. Through its fruits it becomes unsteady and impermanent.
+
+The explanations for चल and अध्रुव – Here अध्रुव means impermanence of fruits. So चल is  
+
+explained as the defect which ensues in the state of enjoying the benefits. The fruits are impermanent because they have definite end. While enjoying those benefits one has contant
+
+fear of falling from it – पतनभय it is said. That is told as चल here.  
+
+Yagnyas which give such impermanent fruits are themselves said to be impermanent in
+
+upanishats also – न ह्यध्रु  
+वै: प्राप्यते ध्रुवं तत् (कठ. 1-2-10), अन्तवदेवास्य तद्भवति (बृ. 3-8-10), एवमेवामुत्र  
+पुण्यचितो लोक: क्षीयते (छा. 8-1-6), नास्त्यकृत: कृतेन (मु. 1-2-12) etc.  
+
+Page 33 of 48 [[P34]] Sloka
 </details>
 </details>
 
@@ -52,6 +260,16 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/18_satkAramAnapUjArt.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.18॥ --,सत्कारः साधुकारः साधुः अयं तपस्वी ब्राह्मणः  
+इत्य्-एवम्-अर्थम्; मानो माननं प्रत्युत्थानाभिवादनादिः  
+तदर्थम्; पूजा पाद-प्रक्षालनार्च-नाशयितृत्वादिः  
+तदर्थं च **तपः** सत्-कार-मान-पूजार्थम्; **दम्भेन चैव यत् क्रियते** तपः **  
+तत् इह प्रोक्तं** कथितं **राजसं चलं** कादाचित्क-फलत्वेन **अध्रुवम्**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.18॥ --,सत्कारः साधुकारः साधुः अयं तपस्वी ब्राह्मणः इत्येवमर्थम्; मानो माननं प्रत्युत्थानाभिवादनादिः तदर्थम्; पूजा पादप्रक्षालनार्चनाशयितृत्वादिः तदर्थं च **तपः** सत्कारमानपूजार्थम्; **दम्भेन चैव यत् क्रियते** तपः **तत् इह प्रोक्तं** कथितं **राजसं चलं** कादाचित्कफलत्वेन **अध्रुवम्**॥
@@ -85,44 +303,67 @@ transitory.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.18॥ राजसं तपो निर्दिशति -- **सत्कारेति।** साधुकारमेवास्फोरयति --
-**साधुरिति।** दम्भेन चैव नास्तिक्येन केवलधर्मध्वजित्वेनेत्यर्थः। तदिह
-प्रोक्तमस्मिन्नेव लोके फलप्रदमित्यर्थः।
-कादाचित्कफलवत्वमध्रुवमनियतमनैकान्तिकफलमिति यावत्।
+॥17.18॥ राजसं तपो निर्दिशति -- **सत्-कारेति।** साधुकारमेवास्फोरयति --
+**साधुर् इति।** दम्भेन चैव नास्तिक्येन केवल-धर्म-ध्वजित्वेनेत्य् अर्थः।  
+तद् इह
+प्रोक्तम् अस्मिन्नेव लोके फलप्रदमित्य् अर्थः।
+कादाचित्क-फलवत्वम् अध्रुवम् अनियतम् अनैकान्तिक-फलम् इति यावत्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.18॥ सत्कारः लोके साधुरयमिति वाक्पूजा।
-मानोऽभ्युत्थानाभिवादनादिकायिकी पूजा। पूजा लाभादि। एतदर्थं दम्भेन च
-यत्तपः क्रियते तद्राजसन्। चलं विनाशि। अध्रुवमनिश्चितफलम्।
+॥17.18॥ सत्कारः लोके साधुर् अयम् इति वाक्-पूजा।
+मानो ऽभ्युत्थानाभिवादनादिकायिकी पूजा।  
+पूजा लाभादि।  
+एतद् अर्थं दम्भेन च
+यत् तपः क्रियते तद्राजसन्।  
+चलं विनाशि।  
+अध्रुवम् अनिश्चित-फलम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.18॥ सात्त्विकं तप उदाहृत्य राजसं तदुदाहरति। सत्कारः साधुरयं
-तपस्वीत्येवं स्तुतिरुपः साधुकारः। मानो माननं प्रत्युत्थानाभिवादनादि।
-पूजा पादप्रक्षालनार्चनान्नधनाद्यनाद्यर्पणादि तदर्थं। दम्भेन चैव
-नास्तिक्येन केवलधर्मध्वजित्वेन यत्तपः क्रियते तदिहास्मिन्नेव लोके
-सत्कारादिफलप्रदं राजसं प्रोक्तं कथितम्। चलं क्षणिकफलमध्रुवमनियतफलं;
-यद्वा चलं कादाचित्कफलं दाम्भिकोऽयमित्यापरिज्ञानकाले
-कस्मिंश्चित्सत्कारादिफलप्रदं नतु सर्वदेतियवात्। अतएवाध्रुवं
-सत्कारादिप्राप्तिपर्यन्तं स्थायि नतु सदैवेत्यर्थः।
+॥17.18॥ सात्त्विकं तप उदाहृत्य राजसं तदुदाहरति।  
+सत्कारः साधुर् अयं
+तपस्वीत्य् एवं स्तुतिर् उपः साधुकारः।  
+मानो माननं प्रत्युत्थानाभिवादनादि।
+पूजा पाद-प्रक्षालनार्चनान्नधनाद्य्-अनाद्य्-अर्पणादि तदर्थं।  
+दम्भेन चैव
+नास्तिक्येन केवल-धर्म-ध्वजित्वेन  
+यत् तपः क्रियते तदिहास्मिन्नेव लोके
+सत्-कारादि-फल-प्रदं राजसं प्रोक्तं कथितम्।  
+चलं क्षणिक-फलम् अध्रुवम् अनियत-फलं;
+यद् वा चलं कादाचित्कफलं दाम्भिकोऽयमित्यापरिज्ञान-काले
+कस्मिंश्चित्सत्-कारादि-फल-प्रदं न तु सर्वदेतियवात्।  
+अतए वाध्रुवं
+सत्-कारादि-प्राप्ति-पर्यन्तं स्थायि न तु सदैवेत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.18॥ सत्कारेति। सत्कारः साधुरयं तपस्वी ब्राह्मण इत्येवमविवेकिभिः
+॥17.18॥ सत्-कारेति।  
+सत्कारः साधुर् अयं तपस्वी ब्राह्मण इत्य्-एवम् अविवेकिभिः
 क्रियमाणा स्तुतिः मानः प्रत्युत्थानाभिवादनादिः; पूजा
-पादप्रक्षालनार्चनदानादिस्तदर्थं दम्भेनैव च केवलं धर्मध्वजित्वेनैव च न
-त्वास्तिक्यबुद्ध्या यत्तपः क्रिये तद्राजसं प्रोक्तं शिष्टैः इहास्मिन्नेव
-लोके फलदं न पारलौकिकं चलमत्यल्पकालस्थायि फलमध्रुवं फलजनकतानियमशून्यम्।
+पाद-प्रक्षालनार्चनदानादिस् तद् अर्थं दम्भेनैव च केवलं धर्म-ध्वजित्वेनैव च न
+त्वास्तिक्य-बुद्ध्या यत् तपः क्रिये तद् राजसं प्रोक्तं शिष्टैः इहास्मिन्नेव
+लोके फलदं न पार-लौकिकं चलम् अत्यल्पकाल-स्थायि फलम् अध्रुवं फल-जनकता-नियमशून्यम्।
 </details>
-
 
 <details><summary>रामरायः - १८</summary>
 
-सत्कारेति। यत् तपः सत्कारमानपूजार्थं दम्भेन चैव क्रियते नरैरिति शेषः। चलमध्रुवं तत् तप इह राजसमिति शिष्टैः प्रोक्तम्। मया तपसि कृते सति मां जनास्तपस्विनं मत्वा मम सत्कारमानपूजाः कुर्युरिति बुद्ध्या धार्मिकोऽहमिति प्रख्यापनार्थं च यत्तपः क्रियते तद् राजसमित्यर्थः। साधुकारः साधुवादः। तमेव दर्शयति— साधुरिति। तदर्थमिति। तस्मा इदं तदर्थं, तत्फलायेत्यर्थः। अभिवादनं नमस्कारः। आदिपदात् स्तुत्यादिग्रहणम्। पादप्रक्षालनार्चनादीत्यादिपदात् पीठोपवेशनादिग्रहणम्। इह शास्त्रे॥१८॥
+सत्कारेति।  
+यत् तपः सत्कार-मान-पूजार्थं दम्भेन चैव क्रियते नरैर् इति शेषः।  
+चलम् अध्रुवं तत् तप इह राजसम् इति शिष्टैः प्रोक्तम्।  
+मया तपसि कृते सति मां जनास् तपस्विनं मत्वा  
+मम सत्कार-मान-पूजाः कुर्युर् इति बुद्ध्या धार्मिकोऽहमिति प्रख्यापनार्थं च यत् तपः क्रियते तद् राजसमित्य् अर्थः।  
+साधुकारः साधु-वादः।  
+तम् एव दर्शयति— साधुर् इति।  
+तद् अर्थम् इति।  
+तस्मा इदं तदर्थं, तत्फलायेत्यर्थः।  
+अभिवादनं नमस्कारः।  
+आदि-पदात् स्तुत्यादि-ग्रहणम्।  
+पाद-प्रक्षालनार्चनादीत्यादि-पदात् पीठोपवेशनादि-ग्रहणम्।  
+इह शास्त्रे॥१८॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -132,13 +373,22 @@ That austerity which is practised with the object of gaining good reception, hon
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-सत्कारेति । सत्कारमानपूजार्थं सत्कारार्थं मानार्थं पूजार्थं च । सत्कारः साधुरयं विद्वान् ब्राह्मण इति स्तुत्यर्थं मानो बहुमानस्त्वभ्युत्थानादिस्तत्प्रयोजनार्थं । पूजा गन्धपुष्पदक्षिणाभिः स्वपूजा तदर्थं च । दम्भेन वेषभाषादिप्रकाशनेन दाम्भिकैर्यत्तपः क्रियते तत्तप इहास्मिन् लोके एव फलप्रदं भवति । तच्चाध्रुवं देहमात्रोपयोगित्वादध्रुवं तत्रापि चलं तात्कालिकफलं क्षणिकमेवंलक्षणं यत्तपस्तद्राजसमिति महर्षिभिः प्रोक्तमित्यर्थः ।
+सत्कारेति ।  
+सत्-कार-मान-पूजार्थं सत्-कारार्थं मानार्थं पूजार्थं च ।  
+सत्कारः साधुर् अयं विद्वान् ब्राह्मण इति स्तुत्य्-अर्थं मानो बहुमानस्त्व् अभ्युत्थानादिस् तत्-प्रयोजनार्थं ।  
+पूजा गन्ध-पुष्प-दक्षिणाभिः स्व-पूजा तदर्थं च ।  
+दम्भेन वेष-भाषादि-प्रकाशनेन दाम्भिकैर् यत् तपः क्रियते तत्-तप इहास्मिन् लोके एव फल-प्रदं भवति ।  
+तच्चाध्रुवं देह-मात्रोपयोगित्वाद् अध्रुवं तत्रापि चलं तात्कालिक-फलं क्षणिकम् एवं-लक्षणं यत् तपस् तद् राजसम् इति महर्षिभिः प्रोक्तम् इत्य् अर्थः ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-सत्कारेति । राजसप्रकृतिभिः साधुरयं तपस्वीति परैः श्लाघनं साधुकारः सत्कारश्च प्रत्युत्थानाभिवादनादि माननं मानश्च पादप्रक्षालनधनार्पणादिः पूजा च सत्कारमानपूजाः, तदर्थं केवलं दम्भेन चैव यत् तपः क्रियते तत्तपो राजसमनियतफलत्वाच्चलं क्षणभङ्गुरत्वादध्रुवमिति च प्रोक्तम् ।  
+सत्कारेति ।  
+राजस-प्रकृतिभिः साधुर् अयं तपस्वीति परैः श्लाघनं साधुकारः सत्कारश् च प्रत्युत्थानाभिवादनादि माननं मानश् च पाद-प्रक्षालन-धनार्पणादिः पूजा च सत्कारमान-पूजाः,  
+तदर्थं केवलं दम्भेन चैव यत् तपः क्रियते  
+तत्तपो राज-समनियत-फलत्वाच्चलं क्षण-भङ्गुरत्वाद् अध्रुवम् इति च प्रोक्तम् ।  
 तामसं तप आह—
+</details>
 </details>
 </details>
 
@@ -170,7 +420,7 @@ What Tapas is practised for the sake of gaining respect, honour and attention, o
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥17.17 -- 17.19॥ श्रद्धयेत्यादि तामसमुदाहृतम् इत्यन्तम्। त्रिविधेऽपि तपसि श्रद्धा। सात्त्विकस्य हि तन्मयी एव श्रद्धा। राजसस्य तु रजसि दम्भादावेव श्रद्धा। तमोनिष्ठस्य पुनः परोत्सादनादावेव श्रद्धा। इति त्रिविधमपि तपः श्रद्धयोपेतमिति मुनिराह।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -333,3 +583,15 @@ The penance which is done for respect, honour, and reverence, and with ostentati
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P166]] SLOKAM 18  
+सत्कारमानपूजार्थं तपो दम्भेन चैव यत्।  
+क्रियते तदिह प्रोक्तं राजसं चलमध्रुवम्॥  
+satkAra mAna pUjArtham tapa: dambhena ca eva yat ।  
+kriyate tat iha proktam rAjasam calam adhruvam ॥  
+Meaning:  
+
+Any austerity undertaken for the sake of praise, pride or to be worshipped or with ostentation is rAjasik and it is not stable or permanent. Comments: The tapas done with a view of reaching a position which will ensure praise and popularity is the way of pseudo yogis. Though they observe the rules of the austerities as per the SAstrAs, their purpose is not aspiring for mukti but for the worldly grandeur of being worshipped as holy men. Since they lack the necessary mental equipoise of a sAttvik yogi, their success is short lived and they may lapse into worldly life anytime if their popularity declines.
+</details>

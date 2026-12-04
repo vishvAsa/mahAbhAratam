@@ -16,9 +16,17 @@ title = "06 पश्यादित्यान्वसून्रुद्�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 पश्यादित्यान्वसून्रुद्रानश्विनौ मरुतस्तथा।  
 बहून्यदृष्टपूर्वाणि पश्याऽश्चर्याणि भारत॥11.6॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+पश्यादित्यान्वसून्रुद्रानश्विनौ मरुतस्तथा।  
+बहून्यदृष्टपूर्वाणि पश्याश्चर्याणि पाण्डव॥11.6॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,245 @@ title = "06 पश्यादित्यान्वसून्रुद्�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.6॥ मम एकस्मिन् रूपे **पश्य आदित्यान्** द्वादश; **वसून्** अष्टौ; **रुद्रान्** एकादश; **अश््विनौ** द्वौ; **मरुतः** च एकोनपञ्चाशतम् प्रदर्शनार्थमिदम् इह जगति प्रत्यक्षदृष्टानि **शास्त्रदृष्टानि** च यानि वस्तूनि तानि सर्वाण्य् अन्यान्य् अपि सर्वेषु लोकेषु सर्वेषु च शास्त्रेषु **अदृष्टपूर्वाणि बहून्य् आश्चर्याणि पश्य।**
-</details>
+॥11.6॥ ममैकस्मिन् रूपे **पश्यादित्यान्** द्वादश, **वसून्** अष्टौ, **रुद्रान्** एकादश, **अश्विनौ** द्वौ, **मरुतश्** चैकोन-पञ्चाशतम्।  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.6॥ शतशोऽथ सहस्रशः \[11।5\] इति स्वासाधारणानन्तरूपप्रसङ्गेऽपि प्रकृतोपयोगायइहैकस्थम् \[11।7\] इत्येकस्यैव रूपस्य विशेषतः प्रदर्शयिष्यमाणत्वमनुसन्धायाह -- ममैकस्मिन्निति। पश्यादित्यान् इत्यादिना प्रधानदेवास्त्रयस्त्रिंशत्प्रथमं निर्दिश्यन्त इत्यभिप्रायेण द्वादशेत्यादि सङ्ख्याविशेषप्रदर्शनम्। वक्ष्यमाणानुसारेण दृष्टमात्राश्रयत्वव्युदासायाहप्रदर्शनार्थमिति। अर्जुनेन अन्यैश्चाप्रतिपन्नानामिति शेषः। अदृष्टपूर्वाणि इत्येतदश्रुतपूर्वाणामप्युपलक्षणम्; अनवगतत्वमात्रेण वा सामान्यतः सङ्ग्रह इत्यभिप्रायेणाहसर्वेषु च शास्त्रेष्वदृष्टपूर्वाणीति। एतेनातीन्द्रिये वस्तुनि सामान्यतः शास्त्रावगतेऽपि साक्षात्कारैकसमधिगम्या बहवो विशेषाः सन्तीति सूचितम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.6 Behold in My single form (i.e., the many forms in the one form revealed to Arjuna), the twelve Adityas, eight Vasus, eleven Rudras, the two Asvins and forty-nine Maruts. This is just illustrative. Behold all those things directly perceived in this world and those described in the Sastras, and also many marvels, not seen before in all the worlds and in all the Sastras.
+Behold in My single form (i.e., the many forms in the one form revealed to Arjuna), the twelve Adityas, eight Vasus, eleven Rudras, the two Asvins and forty-nine Maruts.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.6॥ "शतशो ऽथ सहस्रशः" \[11।5\] इति स्वासाधारणानन्त-रूप-प्रसङ्गे ऽपि प्रकृतोपयोगाय "इहैकस्थम्" \[11।7\] इत्य् एकस्यैव रूपस्य विशेषतः प्रदर्शयिष्यमाणत्वम् अनुसन्धायाह -- **ममैकस्मिन्न्** इति।  
+**पश्यादित्यान्** इत्यादिना प्रधान-देवास् त्रयस्त्रिंशत् प्रथमं निर्दिश्यन्त इत्य् अभिप्रायेण **द्वादशे**त्यादि-सङ्ख्या-विशेष-प्रदर्शनम्।
+</details>
+</details>
+
+प्रदर्शनार्थम् इदम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+This is just illustrative.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वक्ष्यमाणानुसारेण दृष्ट-मात्राश्रयत्व-व्युदासायाह -- **प्रदर्शनार्थम्** इति।
+</details>
+</details>
+
+इह जगति प्रत्यक्ष-दृष्टानि **शास्त्र-दृष्टानि** च यानि वस्तूनि, तानि सर्वाण्य्, अन्यान्य् अपि सर्वेषु लोकेषु सर्वेषु च शास्त्रेष्व् **अदृष्ट-पूर्वाणि बहून्य् आश्चर्याणि पश्य।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Behold all those things directly perceived in this world and those described in the Sastras, and also many marvels, not seen before in all the worlds and in all the Sastras.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अर्जुनेनान्यैश् चाप्रतिपन्नानाम् इति शेषः।  
+**अदृष्ट-पूर्वाणि** इत्य् एतद् अश्रुत-पूर्वाणाम् अप्य् उपलक्षणम्;  
+अनवगतत्व-मात्रेण वा सामान्यतः सङ्ग्रह इत्य् अभिप्रायेणाह -- **सर्वेषु च शास्त्रेष्व् अदृष्ट-पूर्वाणी**ति।  
+एतेनातीन्द्रिये वस्तुनि सामान्यतः शास्त्रावगते ऽपि साक्षात्कारैक-समधिगम्या बहवो विशेषाः सन्तीति सूचितम्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 Behold the Ādityas, the Vasus, the Rudras, the Aṣvins, and the Maruts. Behold wonders, Bhārata!, many, and never before seen.footnote{‘The Sun, the moon, the stars the seas, the hills and the plains. ‘Are not these, O Soul, the vision of Him Who reigns? Tennyson.}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P11]] Sloka 11.6
+
+पश्यादित्यान्वसून्  
+पश्यादित्यान्वसून् रुद्रान्  
+रुद्रान्  
+रुद्रान् अश्विनौ  
+अश्विनौ  
+अश्विनौ मरुतस्तथा  
+मरुतस्तथा  
+मरुतस्तथा ।  
+बहून्यदृष्टपूर्वाणि  
+बहून्यदृष्टपूर्वाणि पश्याश्च  
+र्याणि  
+पश्याश्च  
+र्याणि भारत  
+भारत  
+भारत ।।।।।।।। 6 ॥  
+6 ॥  
+भारत Hey Arjuna, आदित्यान् See the Adityas, वसून् the Vasus, रुद्रान् the Rudras, अश्विनौ Ashwini  
+devatas, तथा and मरुत: the Maruts अदृष्टपूर्वाणि and any form not seen before आश्च  
+र्याणि बहूनि and  
+many wonders पश्य behold them.  
+मम  
+मम एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् रूपे  
+रूपे  
+रूपे पश्य  
+पश्य  
+पश्य आदित्यान्  
+आदित्यान्  
+आदित्यान् द्वादश  
+द्वादश  
+द्वादश, , , , वसून्  
+वसून्  
+वसून् अष्टौ  
+अष्टौ  
+अष्टौ, , , , रुद्रान्  
+रुद्रान्  
+रुद्रान् एकादश  
+एकादश  
+एकादश, , , , अश्विनौ  
+अश्विनौ  
+अश्विनौ देवौ  
+देवौ  
+देवौ, , , , मरुतः  
+मरुतः  
+मरुतः च एकोनपञ्चाशतम्  
+एकोनपञ्चाशतम्  
+एकोनपञ्चाशतम् । । । ।  
+प्रदर्शनार्थमिदम्  
+प्रदर्शनार्थमिदम्, , , , इह  
+इह  
+इह जगति  
+जगति  
+जगति प्रत्यक्षदृष्टानि  
+प्रत्यक्षदृष्टानि  
+प्रत्यक्षदृष्टानि शास्त्रदृष्टानि  
+शास्त्रदृष्टानि  
+शास्त्रदृष्टानि च यानि  
+यानि  
+यानि वस्तूनि  
+वस्तूनि  
+वस्तूनि तानि  
+तानि  
+तानि सर्वाणि  
+सर्वाणि  
+सर्वाणि अन्यानि  
+अन्यानि  
+अन्यानि अपि  
+अपि  
+अपि सर्वेषु  
+सर्वेषु  
+सर्वेषु लोकेषु  
+लोकेषु  
+लोकेषु सर्वेषु  
+सर्वेषु  
+सर्वेषु च  
+शास्त्रेषु  
+शास्त्रेषु अदृष्टपूर्वाणि  
+अदृष्टपूर्वाणि  
+अदृष्टपूर्वाणि बहूनि  
+बहूनि  
+बहूनि आश्च  
+र्याणि  
+आश्च  
+र्याणि पश्य  
+पश्य  
+पश्य ।  
+
+Page 11 of 89
+
+[[P12]] मम  
+मम एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् रूपे  
+रूपे  
+रूपे पश्य  
+पश्य  
+पश्य आदित्यान्  
+आदित्यान्  
+आदित्यान् द्वादश  
+द्वादश  
+द्वादश, , , , वसून्  
+वसून्  
+वसून् अष्टौ  
+अष्टौ  
+अष्टौ, , , , रुद्रान्  
+रुद्रान्  
+रुद्रान् एकादश  
+एकादश  
+एकादश, , , , अश्विनौ  
+अश्विनौ  
+अश्विनौ देवौ  
+देवौ  
+देवौ, , , , मरुतः  
+मरुतः  
+मरुतः च एकोनपञ्चाशतम्  
+एकोनपञ्चाशतम्  
+एकोनपञ्चाशतम् - In  
+
+In My one form, behold the twelve Adityas, eight Vasus, eleven Rudras, the twins Ashwini Devatas, and forty n Devatas, and forty nine Maruts.
+
+ine Maruts.
+
+प्रदर्शनार्थमिदम्  
+प्रदर्शनार्थमिदम् – These are upalakshana for the rest and were told only for mere indication.  
+
+These are upalakshana for the rest and were told only for mere indication.
+
+इह  
+इह जगति  
+जगति  
+जगति प्रत्यक्षदृष्टानि  
+प्रत्यक्षदृष्टानि  
+प्रत्यक्षदृष्टानि शास्त्रदृष्टानि  
+शास्त्रदृष्टानि  
+शास्त्रदृष्टानि च यानि  
+यानि  
+यानि वस्तूनि  
+वस्तूनि  
+वस्तूनि – In this world, whichever objects are directly seen or  
+
+In this world, whichever objects are directly seen or whichever objects are known through shastras, all those,
+
+तानि  
+तानि सर्वाणि  
+सर्वाणि  
+सर्वाणि अन्यानि  
+अन्यानि  
+अन्यानि अपि  
+अपि  
+अपि सर्वेषु  
+सर्वेषु  
+सर्वेषु लोकेषु  
+लोकेषु  
+लोकेषु सर्वेषु  
+सर्वेषु  
+सर्वेषु च शास्त्रेषु  
+शास्त्रेषु  
+शास्त्रेषु अदृष्टपूर्वाणि  
+अदृष्टपूर्वाणि  
+अदृष्टपूर्वाणि बहूनि  
+बहूनि  
+बहूनि आश्च  
+र्याणि  
+आश्च  
+र्याणि पश्य  
+पश्य  
+पश्य - and also anything  
+
+and also anything other than them, meanin other than them, meaning many marvels not seen before in all the worlds and all the shastras g many marvels not seen before in all the worlds and all the shastras g many marvels not seen before in all the worlds and all the shastras – behold them.
+
+शतश: अथ सहस्रश: - Krishna says that HE has HIS own extraordinary forms that are innumerable  
+but what is useful now HE is going to show in one form as told इह एकस्थम् and that is indicated in  
+bhashya as मम एकस्मिन् रूपे.  
+पश्यादित्यान् –The most prominent thirty three Devatas are addressed as आदित्यान्, वसून्, रुद्रान् and  
+अश्विनौ. Since Krishna has revealed many more forms in विश्वरूप, bhashya says प्रदर्शनार्थमिदम्.  
+अदृष्टपूर्वाणि – This is उपलक्षण to even अदृष्टपूर्वाणि. The meaning of शास्त्रेषु अदृष्टपूर्वाणि is this – even  
+
+though one can get general knowledge of all supersensory entities from Shastras, there are
+
+many things that are to be known only through साक्षात्कार is the bhaava.
 </details>
 </details>
 
@@ -52,6 +281,16 @@ Behold the Ādityas, the Vasus, the Rudras, the Aṣvins, and the Maruts. Behold
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.6॥ --,**पश्य आदित्यान्** द्वादश; **वसून्** अष्टौ; **रुद्रान्** एकादश; **  
+अश्विनौ** द्वौ; **मरुतः** सप्त सप्त गणाः ये तान्।  
+**तथा** च **बहूनि** अन्यान्य् अपि **अदृष्ट-पूर्वाणि** मनुष्य लोके त्वया;त्वत्तः अन्येन वा केनचित्; **पश्य  
+आश्चर्याणि** अद्भुतानि **भारत**॥  
+न केवलम् एतावद् एव --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.6॥ --,**पश्य आदित्यान्** द्वादश; **वसून्** अष्टौ; **रुद्रान्** एकादश; **अश्विनौ** द्वौ; **मरुतः** सप्त सप्त गणाः ये तान्। **तथा** च **बहूनि** अन्यान्यपि **अदृष्टपूर्वाणि** मनुष्यलोके त्वया;त्वत्तः अन्येन वा केनचित्; **पश्य आश्चर्याणि** अद्भुतानि **भारत**॥ न केवलम् एतावदेव --,
@@ -85,35 +324,39 @@ anyone else in the human world. Not only this much,-
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.6॥ दिव्यानि तावदाह -- **पश्यादित्यानिति।**
-अदृष्टपूर्वाण्याश्चर्याणि अद्भुतानि चतुर्मुखपञ्चमुखषण्मुखादीनि।
+॥11.6॥ दिव्यानि तावद् आह -- **पश्यादित्यान् इति।**
+अदृष्ट-पूर्वाण्य् आश्चर्याणि अद्भुतानि चतुर्-मुख–पञ्चमुखषण्मुखादीनि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥11.6॥ आदित्यान्द्वादश; त्रसूनष्ठौ; रूद्रानेकादश; अश्विनौ द्वौ; मरुत
-एकोनपञ्चाशत्। तथा बहून्यन्यानि मनुष्यलोके त्वया अन्येन वा पूर्वं न
-दृष्टानि। उत्तमवंशोद्भवत्वात्तव दर्शनेऽधिकार िति सूचयन्नाह -- भारतेति।
-यस्मिन् वंशे त्वमुत्पन्नः तत्रोत्पन्नैः कैश्चिदप्येतन्न दृष्टमिति वा
-संबोधनाशयः।
+एकोन-पञ्चाशत्।  
+तथा बहून्यन्यानि मनुष्य-लोके त्वया अन्येन वा पूर्वं न
+दृष्टानि।  
+उत्तमवंशोद्भवत्वात् तव दर्शने ऽधिकार िति सूचयन्नाह -- भारतेति।
+यस्मिन् वंशे त्वम् उत्पन्नः तत्रोत्पन्नैः कैश्चिदप्येतन्न दृष्टम् इति वा
+संबोध-नाशयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.6॥ दिव्यानि रूपाणि पश्येत्युक्त्वा तान्येव लेशतोऽनुक्रामति
-द्वाभ्याम् -- पश्यादित्यानित्यादिना। पश्यादित्यान्द्वादश वसूनष्टौ
-रुद्रानेकादश अश्विनौ द्वौ मरुतः सप्तसप्तकानेकोनपञ्चाशत् तथान्यानपि
-देवानित्यर्थः। बहून्यन्यान्यदृष्टपूर्वाणि पूर्वमदृष्टानि मनुष्यलोके
-त्वया त्वत्तोऽन्येन वा केनचित्पश्याश्चर्याण्यद्भुतानि हे भारत; अत्र
-शतशोऽथसहस्रशः नानाविधानीत्यस्य विवरणं बहूनीति आदित्यानित्यादि च;
-अदृष्टपूर्वाणीति दिव्यानीत्यस्य; आश्चर्याणीति नानावर्णाकृतीनीत्यस्येति
+॥11.6॥ दिव्यानि रूपाणि पश्येत्युक्त्वा तान्येव लेशतो ऽनुक्रामति
+द्वाभ्याम् -- पश्याद् इत्यानित्यादिना।  
+पश्याद् इत्यान्द्वादश वसून् अष्टौ
+रुद्रानेकादश अश्विनौ द्वौ मरुतः सप्त-सप्तकानेकोन-पञ्चाशत् तथान्यानपि
+देवानित्यर्थः।  
+बहून्यन्यान्य-दृष्ट-पूर्वाणि पूर्वम् अदृष्टानि मनुष्य-लोके
+त्वया त्वत्तो ऽन्येन वा केनचित् पश्याश्चर्याण्यद्भुतानि हे भारत; अत्र
+शतशोऽथ-सहस्रशः नाना-विधानीत्यस्य विवरणं बहूनीति आदित्यानित्यादि च;
+अदृष्ट-पूर्वाणीति दिव्यानीत्यस्य; आश्चर्याणीति नाना-वर्णाकृतीनीत्यस्येति
 द्रष्टव्यम्।
 </details>
 
-
 <details><summary>रामरायः - ६</summary>
 
-पश्येति। तत्र कानिचिद् रूपाणि नामभिर्निर्दिशति— पश्यादित्यानिति॥६॥
+पश्येति।  
+तत्र कानिचिद् रूपाणि नामभिर्निर्दिशति— पश्याद् इत्यान् इति॥६॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -123,8 +366,14 @@ Behold the Âdityas, the Vasus, the Rudras, the Asvins, and also the Maruts; beh
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-पश्येति । हे भारत ! ममेश्वरस्य तनौ द्वादशादित्यान् अष्ट वसून् एकादश रुद्रान् द्वावश्विनौ सप्त मरुतः पश्य । नानाविधानि रूपाणि पश्येति यदुक्तं तदेव विशदयति—बहूनीति । मनुष्यलोके त्वया अन्येन वा केनचिदप्यदृष्टपूर्वाणि बहूनि रूपाण्यवलोकयेत्यर्थः । नानावर्णाकृतित्वं व्यक्तीकरोति—आश्चर्याणीति । पश्यद्विस्मयास्पदत्वेनाश्चर्याण्यद्भुततमानि मदीयरूपाणि पश्येत्यर्थः ।  
-न केवलमादित्यवस्वाद्येव मद्रूपत्वेन पश्य, किं तु समस्तजगदपि मद्देहस्थं द्रष्टुमर्हसीत्याह—
+पश्येति ।  
+हे भारत ! ममेश्वरस्य तनौ द्वादशाद् इत्यान् अष्ट वसून् एकादश रुद्रान् द्वावश्विनौ सप्त मरुतः पश्य ।  
+नाना-विधानि रूपाणि पश्येति यद् उक्तं तद् एव विशदयति—बहूनीति ।  
+मनुष्य-लोके त्वया अन्येन वा केनचिद् अप्य् अदृष्ट-पूर्वाणि बहूनि रूपाण्यवलोकयेत्यर्थः ।  
+नाना-वर्णाकृतित्वं व्यक्तीकरोति—आश्चर्याणीति ।  
+पश्यद् विस्मयास्पदत्वेनाश्चर्याण्यद्भुततमानि मदीय-रूपाणि पश्येत्यर्थः ।  
+न केवलम् आदित्यवस्वाद्येव मद्-रूपत्वेन पश्य, किं तु समस्त-जगद् अपि मद्-देहस्थं द्रष्टुमर्हसीत्याह—
+</details>
 </details>
 </details>
 
@@ -317,3 +566,15 @@ See the Âdityas, Vasus, Rudras, the two Asvins, and Maruts likewise. And O desc
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P210]] SLOKAM 6  
+पश्यादित्यान्वसून्रुद्रानश्विनौ मरुतस्तथा।  
+बहून्यदृष्टपूर्वाणि पश्याश्चर्याणि भारत॥  
+paSya AdityAn vasUn rudrAn aSvinau maruta: tathA ।  
+bahUni adrshTapUrvANi paSya AScaryANi bhArata ॥  
+Meaning:  
+
+See the AdityAs, vasus rudrAs, the twin stars aSvin, and also maruts. Oh the descendent of Bharata! See what has not been seen before the great wonders. Comments: The twelve AdityAs, eight vasus, eleven rudrAs and the 49 maruts and also the twin stars of aSvin constellation, all are to be seen at once. This and other things not seen before and truly wonderful, Arjuna is about to see. It may sound not astounding if one thinks that perhaps all the AdityAs etc. could be seen in one place through the will of the Lord. But it is not meant in that sense at all. This is made clear in the next sloka.
+</details>

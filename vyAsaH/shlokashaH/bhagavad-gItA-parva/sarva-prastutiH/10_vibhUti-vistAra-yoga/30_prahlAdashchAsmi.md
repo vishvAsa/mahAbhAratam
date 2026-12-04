@@ -16,9 +16,11 @@ title = "30 प्रह्लादश्चास्मि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 प्रह्लादश्चास्मि दैत्यानां कालः कलयतामहम्।  
 मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम्॥10.30॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,105 @@ title = "30 प्रह्लादश्चास्मि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.30॥ अनर्थप्रेप्सुतया गणयतां मध्ये **कालः** मृत्युर् अहम्।
+॥10.30॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.30॥
+
+> उपमानम् अशेषाणां साधूनां यः सदाऽभवत् \[वि.पु.1।15।155\]
+
+इत्यादिना प्रह्लादोत्कर्षः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+अनर्थ-प्रेप्सुतया गणयतां मध्ये **कालः** मृत्युर् अहम्।
 
-॥10.30॥ उपमानमशेषाणां साधूनां यः सदाऽभवत् \[वि.पु.1।15।155\] इत्यादिना प्रह्लादोत्कर्षः। अहमेवाक्षयः कालः \[10।33\] इति नित्यस्य कालतत्त्वस्य परस्ताद्वक्ष्यमाणत्वात् यमस्य च पूर्वमुक्तत्वात्तद्व्यतिरिक्तः पुरुषविशेष इह कालशब्देन विवक्षितः अचेतनस्य च कालस्य गणयितृत्वं न युज्यतेकलयताम् इत्यस्य विज्ञातृमात्रपरत्वे तेषु कालस्य निर्धारणमयुक्तम् अतस्तदुचितमर्थविशेषं दर्शयति -- अनर्थेति। नहि मरणातिरिक्तोऽनर्थ इति भावः। मृगेन्द्रशब्देनैव सिंहस्यातिशयः सिद्धः। पक्षिषु वैनतेयस्य वेगातिशयाद्वेदमयत्वादिना चोत्कर्षः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.30 Of those who reckon with the desire to cause evil, I am the god of death - (here an emissary of his who records the time of death of creatures is meant).
+Of those who reckon with the desire to cause evil, I am the god of death - (here an emissary of his who records the time of death of creatures is meant).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"अहम् एवाक्षयः कालः" \[10।33\] इति नित्यस्य काल-तत्त्वस्य परस्ताद् वक्ष्यमाणत्वात्  
+यमस्य च पूर्वम् उक्तत्वात्  
+तद्-व्यतिरिक्तः पुरुष-विशेष इह काल-शब्देन विवक्षितः;  
+अचेतनस्य च कालस्य गणयितृत्वं न युज्यते,  
+**कलयताम्** इत्य् अस्य विज्ञातृ-मात्र-परत्वे तेषु कालस्य निर्धारणम् अयुक्तम्,  
+अतस् तद्-उचितम् अर्थ-विशेषं दर्शयति -- **अनर्थेति**।  
+न हि मरणातिरिक्तो ऽनर्थ इति भावः।  
+
+मृगेन्द्र-शब्देनैव सिंहस्यातिशयः सिद्धः।  
+पक्षिषु वैनतेयस्य वेगातिशयाद् वेद-मयत्वादिना चोत्कर्षः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Of Daityas,footnote{The Projeny of Diti.} I am Prahlāda; of meters, Time, I (am); of animals too, I (am) the lion, and of birds, Vainateya.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P61]] Sloka 10.30 0.30
+
+प्रह्लादश्च  
+ास्मि  
+ास्मि दैत्यानां  
+दैत्यानां  
+दैत्यानां कालः  
+कालः  
+कालः कलयतामहम्  
+कलयतामहम्  
+कलयतामहम् ।  
+मृगाणां  
+मृगाणां च मृगेन्द्रोऽहं  
+मृगेन्द्रोऽहं  
+मृगेन्द्रोऽहं वैनतेयश्च  
+वैनतेयश्च  
+पक्षिणाम्  
+पक्षिणाम्  
+पक्षिणाम् ।।।।।।।। 30 ॥  
+30 ॥  
+दैत्यानां Among daityas, प्रह्लाद: च अस्मि I am Prahlada. कलयताम् Among those who count with  
+intention to cause something bad अहं काल: I am Mrutyu. मृगाणाम् Among animals, अहं मृगेन्द्र: I am  
+their king, the Lion. पक्षिणां वैनतेयश्च  
+
+Among birds, I am Garuda.
+
+अनर्थप्रेप्सुतया  
+अनर्थप्रेप्सुतया गणयतां  
+गणयतां  
+गणयतां मध्ये  
+मध्ये  
+मध्ये कालः  
+कालः  
+कालः मृत्युः  
+मृत्युः  
+मृत्युः अहम्  
+अहम्  
+अहम् – Among those who keep track desiring to cause  
+
+Among those who keep track desiring to cause something bad, I am Mrutyu.
+
+प्रह्लाद: - Among daityas, Prahlada has excellence is well known as उपमानं अशेषाणां साधूनां य:  
+सदाभवत् (वि.पु. 1-15-156).  
+काल: - Later the reality of Time which is eternal is going to be told as अहमेवाक्षय: काल:, and earlier  
+यम has been told and so here a specific god who is different from both of them is told as मृत्यु:.  
+काल which is अचेतन cannot keep track by itself as it does not have consciousness and so  
+पुरुषविशेष is meant here. And कलयतां is not mere attribute of knowing because among all  
+knowers Kaala cannot be in निर्धारणार्थ. Hence अनर्थप्रेप्सुतया is bhashya. There is no अनर्थ greater  
+than मरण is the bhaava.  
+
+Lion is well known as king of animals and among birds, Vainateya is well known for his
+
+superiority due to speed and for वेदमयत्व.
 </details>
 </details>
 
@@ -52,6 +135,15 @@ title = "30 प्रह्लादश्चास्मि"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.30॥ --,**प्रह्लादो** नाम **च अस्मि दैत्याना** दितिवंश्यानाम्।  
+**कालः कलयतां** कलनं गणनं कुर्वताम् **अहम्।  
+मृगाणां च मृगेन्द्रः** सिंहो व्याघ्रो वा **अहम्।  
+वैनतेयश् च** गरुत्मान् विनतासुतः **पक्षिणां** पतत्रिणाम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.30॥ --,**प्रह्लादो** नाम **च अस्मि दैत्याना** दितिवंश्यानाम्। **कालः कलयतां** कलनं गणनं कुर्वताम् **अहम्। मृगाणां च मृगेन्द्रः** सिंहो व्याघ्रो वा **अहम्। वैनतेयश्च** गरुत्मान् विनतासुतः **पक्षिणां** पतत्रिणाम्॥
@@ -86,22 +178,32 @@ vainateyah, Garuda, the son of Vinata.
 
 <details><summary>धनपतिः</summary>
 
-॥10.30॥ पवतां पावजितॄणाम्। रामः श्रीरामचन्द्रः। झषाणां मत्स्यादीनां
-मकरो नाम जातिविशेषः। स्त्रोतसां स्त्रवन्तीनां नदीनां जाह्नवी गङ्गा।
+॥10.30॥ पवतां पावजितॄणाम्।  
+रामः श्रीराम-चन्द्रः।  
+झषाणां मत्स्यादीनां
+मकरो नाम जाति-विशेषः।  
+स्त्रोतसां स्त्रवन्तीनां नदीनां जाह्नवी गङ्गा।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥10.30॥ दैत्यानां दितिवंश्यानां मध्ये प्रकर्षेण ह्लादयत्यानन्दयति
-परमसात्त्विकत्वेन सर्वानिति प्रह्लादश्चास्मि। कलयतां संख्यानं गणनं
-कुर्वतां मध्ये कालोऽहम्। भृगेन्द्रः सिंहः मृगाणां पशूनां मध्येऽहम्।
-वैनतेयश्च पक्षिणां विनतापुत्रो गरुडः।
+परम-सात्त्विकत्वेन सर्वान् इति प्रह्लादश्चास्मि।  
+कलयतां संख्यानं गणनं
+कुर्वतां मध्ये कालो ऽहम्।  
+भृगेन्द्रः सिंहः मृगाणां पशूनां मध्ये ऽहम्।
+वैनतेयश् च पक्षिणां विनतापुत्रो गरुडः।
 </details>
-
 
 <details><summary>रामरायः - ३०</summary>
 
-प्रह्लाद इति। प्रह्लादस्य भगवद्भक्त्यादिगुणयोगित्वादुत्कर्षः। कालो हि संवत्सराद्यात्मकः। सुखेन सर्वप्राणिनां ब्रह्मादिस्तम्ब- पर्यन्तानामायुष्यं गणयतीति द्रव्यादिगणनाकारिभ्यः साङ्ख्यगणकादिभ्य उत्कृष्टत्वं कालस्य। मृगाः अरण्यचारिणः पशवः हरिणगज- वराहशरभादयः। सिंहव्याघ्रयोरप्यरण्यचारिपशुत्वाविशेषान्मृगजातीयत्वम्॥३०॥
+प्रह्लाद इति।  
+प्रह्लादस्य भगवद्भक्त्यादि-गुण-योगित्वाद् उत्कर्षः।  
+कालो हि संवत्सराद्य्-आत्मकः।  
+सुखेन सर्व-प्राणिनां ब्रह्मादिस्तम्ब- पर्यन्तानाम् आयुष्यं गणयतीति  
+द्रव्यादि-गणनाकारिभ्यः साङ्ख्य-गणकादिभ्य उत्कृष्टत्वं कालस्य।  
+मृगाः अरण्यचारिणः पशवः हरिणगज- वराह-शरभादयः।  
+सिंह-व्याघ्रयोर् अप्य् अरण्यचारिपशुत्वाविशेषान् मृगजातीयत्वम्॥३०॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -111,13 +213,23 @@ And Prahlâda am I of Diti's progeny, of reckoners I am Time, and of beasts I am
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-प्रह्लाद इति । शुभमशुभं वृद्धिं क्षयं च कलयतां कुर्वतां मध्ये कालोऽहम् ।
+प्रह्लाद इति ।  
+शुभम् अशुभं वृद्धिं क्षयं च कलयतां कुर्वतां मध्ये कालो ऽहम् ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-प्रह्लाद इति । दितिपुत्रा दैत्याः, तेषां मध्ये कायाधवो ऽस्मीत्याह—प्रह्लादश्चेति । परमभागवतत्वात्, ‘प्रह्लादो ह वै कायाधवः’ इति श्रुतेः । गणयतां कालो ऽहमित्याह—कलयतामिति । कलनायाः कालपरिसमाप्तत्वात् । मृगाणां मृगराजोऽहमित्याह—मृगेन्द्र इति । विपुलपराक्रमत्वात् । पक्षिणां पक्षिराजो विनताया अपत्यमहमस्मीत्याह— वैनतेय इति । मनोजवत्वात् ।  
-पवनराममकरजाह्नव्यो मद्भूतित्वेन चिन्त्या इत्याह—
+प्रह्लाद इति ।  
+दिति-पुत्रा दैत्याः, तेषां मध्ये कायाधवो ऽस्मीत्याह—प्रह्लादश्चेति ।  
+परम-भागवतत्वात्, ऽप्रह्लादो ह वै कायाधवःऽ इति श्रुतेः ।  
+गणयतां कालो ऽहमित्याह—कलयतामिति ।  
+कल-नायाः काल-परिसमाप्तत्वात् ।  
+मृगाणां मृगराजोऽहमित्याह—मृगेन्द्र इति ।  
+विपुल-पराक्रमत्वात् ।  
+पक्षिणां पक्षिराजो विनताया अपत्यमहमस्मीत्याह— वैनतेय इति ।  
+मनो-जवत्वात् ।  
+पवन-रामम् अकर-जाह्नव्यो मद्-भूतित्वेन चिन्त्या इत्याह—
+</details>
 </details>
 </details>
 
@@ -303,3 +415,21 @@ Among demons, too, I am Pralhâda. I am the king of death (Kâla, time) among th
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P185]] SLOKAM 30  
+प्र’ादश्चास्मि दैत्यानां कालः कलयतामहम्।  
+मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम्॥  
+prahlAda: ca asmi daityAnAm kAla: kalayatAm aham ।  
+mrgANAm ca mrgendra: aham vainateya: ca pakshiNAm ॥  
+Meaning:  
+
+I am PrahlAda among asurAs and the Time among reckoners. I am the lion among the animals and GaruDa among the birds.
+
+Comments: PrahlAda was born in the clan of asurAs though a devotee of the Lord. This is to show that even the asurAs are not exempted from the divine manifestation. In fact PrahlAda tells his father HiraNyakaSipu, 'The Lord is in you as well as in me.
+
+kAla is Time though Yama is also called kAla because he represents the time that carries all in the end. But the word kalayatAm denoting the reckoning is used here and hence the word kAla means only Time. The Time is the all powerful force of the Lord. It is unperceivable but becomes perceivable by its effects.
+
+The mention of Lion and GaruDa as the manifestations of the Lord is proper as the lion, not only as the king of animals, mrgendra but also represents the Lord Himself as narahari and GaruDa, the son of Vinata is the vehicle of the Lord and one of the nityasUris, eternal beings who surround the Lord, like ananta.
+</details>

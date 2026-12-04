@@ -16,9 +16,19 @@ title = "35 भयाद्रणादुपरतम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/35_bhayAdraNAduparat.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः।  
 येषां च त्वं बहुमतो भूत्वा यास्यसि लाघवम्॥2.35॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः।  
+एषां च त्वं बहुमतः भूत्वा यास्यसि लाघवम्॥2.35॥
+
+(अभिनवगुप्तपाठे ३६)
+</details>
 </details>
 
 </div>
@@ -26,25 +36,263 @@ title = "35 भयाद्रणादुपरतम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/35_bhayAdraNAduparat.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥2.35॥**येषां** कर्णदुर्योधनादीनां महारथानाम् इतः पूर्वं **त्वं** शूरो वैरी इति **बहुमतो भूत्वा** इदानीं युद्धे समुपस्थिते निवृत्तव्यापारतया **लाघवं** सुग्रहतां **यास्यसि।** ते **महारथास् त्वां भयाद्** युद्धाद् **उपरतं मंस्यन्ते।** शूराणां हि वैरिणां शत्रुभयाद् ऋते बन्धुस्नेहादिना युद्धाद् उपरतिर् न उपपद्यते।  
-किं च
+॥2.35॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥2.35॥ एवं धर्माधर्म-भ्रमो निवारितः।  
+अथास्थान-स्नेहः क्षिप्यते -- **भयाद्** इत्यादिना।  
+**बन्धु-स्नेहाद्** इत्यादि -- शूरस्य सतः स्नेह-कारुण्याभ्यां निवृत्तस्य मे कीर्तिर् एव स्याद् इति भावः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**येषां** कर्ण-दुर्योधनादीनां महा-रथानाम् इतः पूर्वं **त्वं** शूरो वैरीति **बहुमतो भूत्वा**,  
+इदानीं युद्धे समुपस्थिते निवृत्त-व्यापारतया **लाघवं** सुग्रहतां **यास्यसि**,
 
-॥2.35॥ एवं धर्माधर्मभ्रमो निवारितः। अथास्थानस्नेहः क्षिप्यतेभयात् इत्यादिना। बन्धुस्नेहादित्यादि। शूरस्य सतः स्नेहकारुण्याभ्यां निवृत्तस्य मे कीर्तिरेव स्यादिति भावः। येषामित्यतिप्रसिद्धपरामर्शात् कर्णदुर्योधनादीनामित्युक्तम्। तेनापकारवर्गं स्मारयति। यद्यपि भीष्मादयो याथार्थ्यं जानीयुः तथापि कर्णादयो न तथेति भावः। भूत्वा इत्यस्य यास्यसीत्युत्तरक्रियैकरस्येनस्नात्वा होष्यामि इत्यादिष्विव क्रियापेक्षया पूर्वेणापि भविष्यता कालेन सम्बन्धभ्रमव्युदासायोक्तम्पूर्वमिति। बहुभिर्गुणैर्बहुत्वेन मतो हि बहुमत इत्यभिप्रायेणाह शूरो वैरीति। यदि शूरस्त्वं प्रागपि निर्वैरः यदि च वैरी त्वं शौर्यरहितः तदा महारथा न त्वां गणयेयुरिति भावः। तत्क्षणावधि वैरानुवृत्तिसूचनायोक्तम्इदानीमिति। लाघवफलं सुग्रहतालाघवशब्देनोपचरिता। सुग्रहत्वं चात्र सुग्रहत्वाभिमानविषयत्वम् बन्धुस्नेहादित्याद्युक्तां शङ्कां निराकरोतिशूराणां हीति। यदि शूरत्ववैरित्वयोरन्यतरन्न स्यात् तदो युज्येताप्यन्यथा सिद्धिरिति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.35 Great warriors like Karna, Duryodhana, etc., hitherto held you in high esteem as a heroic enemy. Now by refraining from battle when it has begun, you will appear to them as despicable and easily defeatable. These great warriors will think of you as withdrawing from battle out of fear. Because turning away from battle does not happen in the case of brave enemies through affection etc., for relatives. It can happen only through fear of enemies. Moreover
+Great warriors like Karna, Duryodhana, etc., hitherto held you in high esteem as a heroic enemy. Now by refraining from battle when it has begun, you will appear to them as despicable and easily defeatable.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**येषाम्** इत्य् अति-प्रसिद्ध-परामर्शात् कर्ण-दुर्योधनादीनाम् इत्य् उक्तम्।  
+तेनापकार-वर्गं स्मारयति।  
+यद्यपि भीष्मादयो याथार्थ्यं जानीयुः, तथापि कर्णादयो न तथेति भावः।
+
+**भूत्वा** इत्यस्य **यास्यसीत्य्** उत्तर-क्रियैकरस्येन "स्नात्वा होष्यामि" इत्यादिष्व् इव क्रियापेक्षया  
+पूर्वेणापि भविष्यता कालेन सम्बन्ध-भ्रम-व्युदासायोक्तम् -- **पूर्वम्** इति।
+
+बहुभिर् गुणैर् बहुत्वेन मतो हि बहुमत इत्य् अभिप्रायेणाह -- **शूरो वैरीति**।  
+यदि शूरस् त्वं प्राग् अपि निर्वैरः, यदि च वैरी त्वं शौर्य-रहितः, तदा महा-रथा न त्वां गणयेयुर् इति भावः।
+
+तत्-क्षणावधि वैरानुवृत्ति-सूचनायोक्तम् -- **इदानीम्** इति।
+
+लाघव-फलं सुग्रहता लाघव-शब्देनोपचरिता।  
+सुग्रहत्वं चात्र सुग्रहत्वाभिमान-विषयत्वम्।
+</details>
+</details>
+
+ते **महारथास् त्वां भयाद्** युद्धाद् **उपरतं मंस्यन्ते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+These great warriors will think of you as withdrawing from battle out of fear.
+</details>
+</details>
+
+शूराणां हि वैरिणां शत्रु-भयाद् ऋते बन्धु-स्नेहादिना युद्धाद् उपरतिर् नोपपद्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Because turning away from battle does not happen in the case of brave enemies through affection etc., for relatives. It can happen only through fear of enemies.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**बन्धु-स्नेहाद्** इत्याद्युक्तां शङ्कां निराकरोति -- **शूराणां हीति**।  
+यदि शूरत्व-वैरित्वयोर् अन्यतरन् न स्यात्, तदा युज्येताप्य् अन्यथा-सिद्धिर् इति भावः।
+</details>
+</details>
+
+किं च
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Moreover
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘The Great-carredfootnote{The Great-carred, thy equals,} will think thee retired from the battle-field from fear. Having been before honored by them, thou shalt then be slighted.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P23]] Sloka 35
+
+बन्धुस्नेहात्  
+कारुण्याच्च  
+युद्धात्  
+निवृत्तस्य  
+शूरस्य  
+मम  
+अकीर्तिः  
+कथम्  
+आगमिष्यति  
+इतिअत्राह  
+
+–
+
+Thus, the धर्माधर्मभ्रम – wrong understanding or confusion with respect what  
+is dharma and what is adharma was eliminated. Now the अस्थानस्नेह is  
+removed by the sloka भयाद्…  
+
+If Arjuna is thinking that ‘It is well known that I am a brave one and
+
+being so, if I turn away from war out of बन्धुस्नेह – bond of love with the  
+relatives and also out of compassion, how can I get अकीर्ति ? I should  
+get कीर्ति only. This doubt of Arjuna is answered here:  
+भयाद्रणादुपरतं  
+मंस्यन्ते  
+(मन्यन्ते  
+) त्वां  
+महारथा  
+: ।  
+येषां  
+च त्वं  
+बहुमतो  
+भूत्वा  
+यास्यसि  
+लाघवम्  
+॥ 35 ॥  
+महारथा: Mahaarathis त्वां भयात् रणात् उपरतं मन्यन्ते – will think that you have  
+turned back from waging the war being scared of fighting येषां त्वं बहुमत:  
+भूत्वा For whom you were very highly respected one लाघवं यास्यसि for them you  
+
+will become a nobody, neglected one.
+
+येषां  
+कर्णदुर्योधनादीनां  
+महारथानाम्  
+इतः  
+पूव  
+पूर्वं  
+त्वं  
+शूरो  
+वैरी  
+इति  
+बहुमतो  
+भूत्वा  
+इदानीं  
+युद्धे  
+समुपस्थिते  
+निवृत्तव्य  
+ापारतया  
+लाघवं  
+सुग्रहतां  
+यास्यसि।  
+तेतेतेते महारथाः  
+त्वां  
+भयाद्  
+युद्धाद्  
+उपरतं  
+मंस्यन्ते  
+। शूराणां  
+हि  
+वैरिणां  
+शत्रुभयाद्  
+ऋते  
+बन्धुस्नेहादिना  
+युद्धाद्  
+उपरतिः  
+न उपपद्यते  
+।  
+येषां  
+कर्णदुर्योधनादीनां  
+महारथानाम्  
+– What is told in mula as येषां indicating ‘being  
+
+well known’ is commented upon as karna, duryodhana and others. By
+
+this, the huge अपकारs which they did is being reminded. Even though  
+
+Bhishma and others might know the truth that you are turning away out of compassion and love of relatives, even then Karna and others would
+
+not think so is the भाव. They will definitely think you got scared and  
+
+ran away.
+
+इतः  
+पूव  
+पूर्वं  
+त्वं  
+शूरो  
+वैरी  
+इति  
+बहुमतो  
+भूत्वा  
+
+- – Before this, meaning that in future it would
+
+not be so. Hence it is clearly told as इत: पूर्वम्. Till now they were  
+thinking you were a प्रबलशत्रु and you are a valiant one and so had lot of  
+
+respect for you. Such of them who had lot of respect for you thinking you were a very great brave warrior will think low of you. You were greatly respected due to great number of qualities that you have. Even
+
+before if you had been without enmity and bravery, महारथाs would not  
+
+Page 23 of 57 [[P24]] have taken you into account at all. But it is not so. You were treated
+
+with great respect by those महारथs as a शूर and वैरि.  
+इदानीं  
+युद्धे  
+समुपस्थिते  
+निवृत्तव्य  
+ापारतया  
+लाघवं  
+सुग्रहतां  
+यास्यसि  
+। तेतेतेते महारथाः  
+त्वां  
+भयाद्  
+युद्धाद्  
+उपरतं  
+मंस्यन्ते  
+। –  
+
+Now that the war has already started, if you do not engage in war, you will be treated as a nobody by them. And, who will think bad of you – maharathas – such as karna and others. If an ordinary person who does not know Arjuna’s valour thinks ill of him, that itself is bad but if maharatha’s who know his valour think ill of him it is worse. They
+
+were thinking that Arjuna is अतुलपराक्रमि, महारथ and so on and now they  
+
+will think ill of you, they will think you are a coward and after the war has started if you turn away, they will think you got scared and ran away. They will come and ill treat you later. They will think very low of you.
+
+Brave persons do not leave a war a turn back even if they have to face relatives etc because there is no such thing as relatives etc in a war. All are shatrus. Only reason for turning back can be out of fear. They say in kannada, ‘danDinalli sodaramaavane?’.
+
+You are a brave person – शूर and also had वैर towards them – enmity – if  
+
+you had been brave but did not have any enmity or you had enmity but were not brave, in either case you could have turned back but you are
+
+both शूर and have वैर towards them. So you cannot turn back. They will  
+
+not give any importance to you, they will simply neglect you.
+
+शूराणां  
+हि  
+वैरिणां  
+शत्रुभयाद्  
+ऋते  
+बन्धुस्नेहादिना  
+युद्धाद्  
+उपरतिः  
+न उपपद्यते  
+
+– For the Brave ones, turning away from a war does not befit them except due to fear of
+
+enemies. Brave ones never turn back due to बन्धुस्नेह etc and if at all they  
+
+turn back it is only out of fear of the enemies.
+
+Further,
+
+ककिंकिंकिं च –  
+
+Thus, Krishna is telling Arjuna to remember all the bad things that Duryodhana and others did to him earlier and also telling him to keep
+
+in mind the लाघव that he will attain in future (how he will be  
+
+illtreated by them as being cheap or lowly) and further is reminding
+
+him of more अपकारs that would come due to अस्थानस्नेहकारुण्य -
 </details>
 </details>
 
@@ -53,6 +301,17 @@ title = "35 भयाद्रणादुपरतम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/35_bhayAdraNAduparat.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥2.35॥  
+  
+**भयात्** कर्णादिभ्यः **रणात्** युद्धात् **उपरतं** निवृत्तं **मंस्यन्ते** चिन्तयिष्यन्ति न कृपयेति **त्वां महारथाः** दुर्योधन-प्रभृतयः।  
+**येषां च त्वं** दुर्योधनादीनां **बहु-मतो** बहुभिः गुणैः युक्तः  
+इत्य्-एवं मतः बहु-मतः **भूत्वा** पुनः **यास्यसि लाघवं** लघु-भावम्॥  
+किञ्च
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥2.35॥  
@@ -83,43 +342,50 @@ many alities.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.35॥ इतश्च त्वचा युद्धं कर्तव्यमित्याह **किञ्चेति।** प्राणिषु कृपया
-नाहं युद्धं करिष्यामीत्याशङ्क्याह **भयादिति।** महारथानेव विशिनष्टि
-**येषां चेति।** दुर्योधनादिभिस्तवोपहास्यतानिरसनाय संग्रामे
-प्रवृत्तिरवश्यंभाविनीत्यर्थः।
+॥2.35॥ इतश् च त्वचा युद्धं कर्तव्यम् इत्याह **किञ्चेति।** प्राणिषु कृपया
+नाहं युद्धं करिष्यामीत्याशङ्क्याह **भयाद् इति।** महारथानेव विशिनष्टि
+**येषां चेति।** दुर्योधनादिभिस् तवोपहास्यता-निरसनाय संग्रामे
+प्रवृत्तिर् अवश्यं-भाविनीत्य्-अर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.35॥ अकीर्तिमेवाह **भयादिति।** त्वं बहुमतो भूत्वा स्वत एव
-अतिश्लाघ्यवृत्तः सन् लाघवं लघुभावं कातर्याख्यं येषां पुरतो यास्यसि ते
-महारथास्त्वां भयाद्रणादुपरतं मंस्यन्त इति योजना।
+॥2.35॥ अकीर्तिमेवाह **भयाद् इति।** त्वं बहु-मतो भूत्वा स्वत एव
+अतिश्लाघ्य-वृत्तः सन् लाघवं लघु-भावं कातर्याख्यं येषां पुरतो यास्यसि ते
+महारथास्त्वां भयाद्रणाद् उपरतं मंस्यन्त इति योजना।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.35॥ न केवलमितरभूतान्येवाकीर्ति कथयिष्यन्ति किंतु महारथा अपीत्याह
-**भयादीति।** कर्णादिभयाद्युद्धान्निवृत्तं न कृपयेति चिन्तयिष्यन्ति।
-बहुमतो बहुभिर्गुणैर्मतो भूत्वा लघुतां यास्यसि।
+॥2.35॥ न केवलम् इतर-भूतान्य् एवाकीर्ति कथयिष्यन्ति किंतु महारथा अपीत्याह
+**भयादीति।** कर्णादिभयाद्युद्धान् निवृत्तं न कृपयेति चिन्तयिष्यन्ति।
+बहु-मतो बहुभिर् गुणैर् मतो भूत्वा लघुतां यास्यसि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥2.35॥ ननूदासीना मां निन्दन्तु नाम भीष्मद्रोणादयस्तु महारथाः
-कारुणिकत्वेन स्तोष्यन्ति मामित्यत आह कर्णादिभ्यो भयाद्युद्धान्निवृत्तं न
-कृपयेति त्वां मंस्यन्ते भीष्मद्रोणदुर्योधनादयो महारथाः। ननु ते मां
-बहुमन्यमानाः कथं भीतं मंस्यन्त इत्यत आह येषामेव भीष्मादीनां त्वं बहुमतो
-बहुभिर्गुणैर्युक्तोऽयमर्जुन इत्येवं मतस्त एव त्वां महारथा भयादुपरतं
-मंस्यन्त इत्यन्वयः। अतो भूत्वा युद्धादुपरत इति शेषः। लाघवमनादरविषयत्वं
-यास्यसि प्राप्स्यसि। सर्वेषामिति शेषः। येषामेव त्वं  
+कारुणिकत्वेन स्तोष्यन्ति मामित्यत आह कर्णादिभ्यो भयाद्युद्धान् निवृत्तं न
+कृपयेति त्वां मंस्यन्ते भीष्मद्रोणदुर्-योधनादयो महारथाः।  
+ननु ते मां
+बहु-मन्यमानाः कथं भीतं मंस्यन्त इत्य् अत आह येषाम् एव भीष्मादीनां त्वं बहु-मतो
+बहुभिर् गुणैर् युक्तो ऽयमर्जुन इत्य्-एवं मतस्त एव त्वां महारथा भयाद् उपरतं
+मंस्यन्त इत्य् अन्वयः।  
+अतो भूत्वा युद्धाद् उपरत इति शेषः।  
+लाघवमनादर-विषयत्वं
+यास्यसि प्राप्स्यसि।  
+सर्वेषाम् इति शेषः।  
+येषाम् एव त्वं  
   
-प्राग्बहुमतोऽभूस्तेषामेव तादृशो भूत्वा लाघवं यास्यसीति वा।
+प्राग्-बहु-मतो ऽभूस्तेषाम् एव तादृशो भूत्वा लाघवं यास्यसीति वा।
 </details>
-
 
 <details><summary>रामरायः - ३५</summary>
 
-ननु स्वजने स्नेहकारुण्यादिना युद्धान्निवृत्तस्य मम कथमपकीर्तिः? अत आह— भयादिति। भयहे(तु)त्वाकाङ्क्षां पूरयति— कर्णादिभ्य इति। काकोलूकयोरिव कर्णार्जुनयोर्निसर्गवैरित्वात् कर्णशब्दश्रवणेनार्जुनस्य कोपोद्दीपनं स्यादिति कर्णग्रहणम्। ‘महारथास्ते कर्णादिभ्यो भयाद्धेतोः त्वां रणादुपरतं मन्यन्ते’ इत्यन्वयः॥३५॥
+ननु स्व-जने स्नेह-कारुण्यादिना युद्धान् निवृत्तस्य मम कथम् अपकीर्तिः? अत आह— भयाद् इति।  
+भयहे(तु)त्वाकाङ्क्षां पूरयति— कर्णादिभ्य इति।  
+काकोलूकयोर् इव कर्णार्जुनयोर् निसर्ग-वैरित्वात् कर्ण-शब्द-श्रवणेनार्जुनस्य कोपोद्दीपनं स्याद् इति कर्ण-ग्रहणम्।  
+‘महारथास् ते कर्णादिभ्यो भयाद्धेतोः त्वां रणाद् उपरतं मन्यन्ते’ इत्य् अन्वयः॥३५॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -129,14 +395,33 @@ The great car-warriors will think thou hast withdrawn from the battle through fe
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-भयादिति । महारथाः बाह्लीकभगदत्तसौमदत्तिद्रुपदादयः शूराः एवं दययोपरतं त्वां भीष्मेण द्रोणेन कर्णेन चान्यैर्वीरैर्योद्धुमशक्ततया तद्भयेन रणादुपरतोऽर्जुनो नतु दययेति मंस्यन्ते निश्चेष्यन्ति । पूर्वं येषां त्वं बहुमतः शौर्यधैर्ययुद्धचातुर्यादिगुणैरुत्कृष्ट इति बहुमानं गमितः सं त्वमिदानीं तेभ्य एव लाघवं रणभयात्पलायत इति लघुत्वमवमतिं यास्यसि । अकीर्तिः पारोक्षिकी तिरस्कृतिः, अवमतिर्लघुश्रुतिः आपरोक्षिकीति तयोर्भेदः ।  
-विद्याकुलशीलधर्मकर्मभिः प्रतिष्ठां गतस्याकीर्तिर्दुःखं ततोऽप्यधिकं दुःखमवमतिस्ततोऽप्यधिकतरं दुःखं प्रत्यक्षदूषणमिदमित्याह—
+भयाद् इति ।  
+महारथाः बाह्लीकभगदत्तसौमदत्तिद्रुपदादयः शूराः  
+एवं दययोपरतं त्वां भीष्मेण द्रोणेन कर्णेन चान्यैर्वीरैर्योद्धुमशक्ततया तद् भयेन रणाद् उपरतो ऽर्जुनो न तु दययेति मंस्यन्ते निश्चेष्यन्ति ।  
+पूर्वं येषां त्वं बहु-मतः शौर्य-धैर्य-युद्ध-चातुर्यादि-गुणैर् उत्कृष्ट इति बहु-मानं गमितः सं त्वमिदानीं तेभ्य एव लाघवं रण-भयात् पलायत इति लघुत्वमवमतिं यास्यसि ।  
+अकीर्तिः पारोक्षिकी तिरस्-कृतिः, अवमतिर् लघु-श्रुतिः आपरोक्षिकीति तयोर् भेदः ।  
+विद्या-कुल-शीलधर्मकर्मभिः प्रतिष्ठां गतस्याकीर्तिर् दुःखं  
+ततोऽप्यधिकं दुःखमवमतिस्ततोऽप्यधिकतरं दुःखं प्रत्यक्षदूषणमिदमित्याह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-भयादिति । येषां दुर्योधनादीनां शूरो ऽयमनेकगुणवानर्जुनः इति बहुमतो भूत्वा पुनस्त्वं लाघवं यास्यसि, महारथाः कर्णादयः त्वां भयात् रणादुपरतं मंस्यन्ते, न दययोपरतं चिन्तयिष्यन्तीत्यर्थः ।  
-न केवलमेवं चिन्तयिष्यन्ति, त्वत्समक्षमवाच्यवादानपि वदिष्यन्तीत्याह--
+भयाद् इति ।  
+येषां दुर्योधनादीनां शूरो ऽयमनेक-गुण-वानर्जुनः इति बहु-मतो भूत्वा  
+पुनस्त्वं लाघवं यास्यसि, महारथाः कर्णादयः त्वां भयात् रणाद् उपरतं मंस्यन्ते, न दययोपरतं चिन्तयिष्यन्तीत्यर्थः ।  
+न केवलम् एवं चिन्तयिष्यन्ति, त्वत्-समक्षमवाच्य-वादान् अपि वदिष्यन्तीत्याह--
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> भयाद्रणाद् उपरतं संस्यन्ते त्वां महारथाः।  
+> येषां च त्वं बहु-मतो भूत्वा यास्यसि लाघवम्॥३५॥
+
+अन्यच्चार्जुन कथं त्वं न विचारयसीदं यदाऽऽवेशेन महता  
+योद्धुं समागतस्त्वं यद्यपि दयालुतया प्रतिनिर्गच्छसि  
+तथाऽपि तवैतेषां दुर्जनानां वैरिणां कीदृशी मतिः स्याद् इति।  
+नूनम् एतइत्थं वदिष्यन्त्य् अस्मान् दृष्ट्वा भीतः सन्निर्गत इति॥३५॥
+</details>
 </details>
 </details>
 
@@ -317,3 +602,21 @@ will receive; लाघवम् lightness.Commentary Duryodhana and others will
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P135]] SLOKAM 35  
+भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः।  
+येषां च त्वं बहुमतो भूत्वा यास्यसि लाघवम्॥  
+bhayAt raNAt uparatam mamsyante tvAm mahArathA: ।  
+yeshAm ca tvam bahumata: bhUtvA yAsyasi lAghavam ॥  
+Meaning:  
+
+The valiant will think that you have run away from the battle in fear. Those who have high opinion of you so far will think lightly of you. Comments: Other valiant warriors on both sides may think that Arjuna has been afraid of the might of BhIshma and others and decided to run away from facing them on war while those who hold him in high esteem like BhIshma and DroNa will think that he was not worthy of it.
+
+raNa means battle uparatam – withdrawing.
+
+yeshAm tvam bahumata: - by whom you are held in high esteem. Here it refers to the persons revered by Arjuna like BhIshma and because of his unwillingness to kill whom he wants to withdraw from battle. KrshNa says that those who he did not desire to kill the very same persons would have a low opinion of him for it.
+
+bahumata: bhUtvA - having earned the high opinion of himself. lAghavam – smallness or insignificance
+</details>

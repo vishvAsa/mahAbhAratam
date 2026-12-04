@@ -17,9 +17,11 @@ title = "45 त्रैगुण्यविषया वेदा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/45_traiguNyaviShayA_.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 त्रैगुण्यविषया वेदा निस्त्रैगुण्यो भवार्जुन।  
 निर्द्वन्द्वो नित्यसत्त्वस्थो निर्योगक्षेम आत्मवान्॥2.45॥
+</details>
 </details>
 
 </div>
@@ -27,39 +29,783 @@ title = "45 त्रैगुण्यविषया वेदा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/45_traiguNyaviShayA_.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-एवम् अत्यन्ताल्प-फलानि पुनर्-जन्म-प्रसवानि कर्माणि माता-पितृ-सहस्रेभ्यो ऽपि वत्सल-तरतया आत्मोपजीवने प्रवृत्ता वेदाः किमर्थं वदन्ति कथं वा वेदोदितानि त्याज्यतया उच्यन्ते इत्य् अत्र आह -
+एवम् अत्यन्ताल्प-फलानि पुनर्-जन्म-प्रसवानि कर्माणि  
+माता-पितृ-सहस्रेभ्यो ऽपि वत्सल-तरतया  
+आत्मोपजीवने प्रवृत्ता वेदाः  
+किमर्थं वदन्ति,  
+कथं वा वेदोदितानि त्याज्यतयोच्यन्ते  
+इत्य् अत्राह --
 
-॥2.45॥ त्रयो गुणाः **त्रैगुण्यं** सत्त्व-रजस्-तमांसि, सत्त्व-रजस्-तमः-प्रचुराः पुरुषास् त्रैगुण्यशब्देन उच्यन्ते। तद्-**विषया वेदाः** तमः-प्रचुराणां रजः-प्रचुराणां सत्त्व-प्रचुराणां च वत्सल-तरतया एव हितम् अवबोधयन्ति वेदाः। यद्य् एषां स्व-गुणानुगुण्येन स्वर्गादि-साधनम् एव हितं न अवबोधयन्ति तदा एव ते रजस्-तमः-प्रचुरतया सात्त्विक-फल--मोक्ष-विमुखाः, स्वापेक्षित-फल-साधनम् अजानन्तः, काम-प्रावण्य-विवशा अनुपायेषु उपाय-भ्रान्त्या प्रविष्टाः प्रणष्टा भवेयुः। अतः **त्रैगुण्यविषया वेदाः**। 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
 
-त्वं तु **निस्त्रैगुण्यो** भव। इदानीं सत्त्व-प्रचुरस् त्वं तद्-एव वर्धय। नान्योन्य-सङ्कीर्ण-गुण-त्रय-प्रचुरो भव। न तत्-प्राचुर्यं वर्धय इत्यर्थः। **निर्-द्वन्द्वः** निर्गत-सकल-सांसारिक-स्वभावः। **नित्य-सत्त्वस्थः** गुण-द्वय-रहित-नित्य-प्रवृद्ध-सत्त्वस्थो भव। कथम् इति चेत् **निर्-योगक्षेमः** आत्म-स्वरूप-तत्-प्राप्त्य्-उपाय-बहिर्-भूतानाम् अर्थानां **योगं**, प्राप्तानां च **क्षेमं** परिपालनं परित्यज्य **आत्मवान्** भव आत्म-स्वरूपान्वेषण-परो भव। अप्राप्तस्य प्राप्तिः **योगः** प्राप्तस्य परिरक्षणं **क्षेमः**। एवं वर्तमानस्य ते रजस्-तमः-प्रचुरता नश्यति। सत्त्वं च वर्धते। न च वेदोदितं सर्वं सर्वस्य उपादेयम्।
+॥2.45॥ अथैवं काम्य-कर्मसु तद्-अधिकृतेषु च निन्दितेषु  
+हिततमोपदेशिनः शास्त्रस्येदृश-कर्म-विधानम् अनुपपन्नं,  
+विहितस्य चात्र त्याज्यतयोपदेशो व्याहतः,  
+कर्म-विधि-शास्त्राणाम् अप्रामाण्यं वा,  
+तत्-प्रामाण्ये वा तन्-निषेधोपदेशस्याप्रामाण्यं प्रसज्यत  
+इति शङ्काम् उत्तर-श्लोक-द्वयेन परिहरतीत्याह -- **एवम् अत्यन्ताल्पेत्यादिना**।
+
+पुनर्-जन्म येषां प्रसव-भूतं तानि **पुनर्-जन्म-प्रसवानि**।  
+संसार-विपिन-वानस्पत्यानां हि कर्मणां  
+परिणिनंसोः फलस्य नियत-पूर्वकत्व-सूचकत्वादिभिर्  
+देह-विशेष-परिग्रहः प्रसून-स्थानीयः।
+
+प्रिय-हितोपदेशितया माता-पित्रोर् उपादानम्।  
+सर्व-जन्मानुवृत्ति-सूचनाय सहस्र-शब्दः।  
+सर्वात्म-साधारण-चतुर्-विध-पुरुषार्थ--सकलापुरुषार्थ-निवृत्ति--तत्-साधनाभिधायितया  
+कदाचिद् अप्य् अनुपरमादिना च **वत्सल-तरत्वोक्तिः**।  
+अतिशय-हेतु-त्रयम् "**आत्मोज्जीवने प्रवृत्ता**" इति त्रिभिः सूचितम्।  
+न हि देहादेर् आरोग्यादि-मात्रे कदाचिद् एव व्यापृता इति क्रमात् त्रयाणां भावः।
+
+**किमर्थं वदन्तीति** -- न तावत् प्रतारणार्थं, हितोपदेशित्वात्;  
+नापि हितान्तर-पर्यवसितोपच्छन्दनार्थं, प्रति-करणं तत्-फल-मात्र-पर्यवसितत्वात्।  
+अतो ऽनाधेयातिशय-परम-कारुणिक-पुरुषोत्तमाज्ञा-रूपाणां वेदानाम्  
+आमूल-पर्यवसानम् अपरिमित-दुःख-दुर्दिनानुबन्धि-सुख-कण-खद्योत-साधनोपदेशो  
+विष-सम्पृक्त-मधु-भोजनोपदेशवद् अयुक्तः; निषेध एव तु कर्तव्यः।  
+यद्वा न सो ऽपि, प्रत्यक्षादेस् तत्-प्रसञ्जकत्वाभावात्;  
+स्वयं प्रसज्य प्रतिषेधे जम्बाल-मज्जन-क्षालन-समत्वाद् इत्य् अभिप्रायः।  
+**कथं वेति** -- वेद-विरुद्धं हि त्याज्यतयोपदेश्यं, न तु वेद-विहितम् इति भावः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+॥2.45॥ त्रयो गुणाः **त्रैगुण्यं** सत्त्व-रजस्-तमांसि;  
+सत्त्व-रजस्-तमः-प्रचुराः पुरुषास् त्रैगुण्य-शब्देनोच्यन्ते।  
+तद्-**विषया वेदाः** --  
+तमः-प्रचुराणां रजः-प्रचुराणां सत्त्व-प्रचुराणां च  
+वत्सल-तरतयैव हितम् अवबोधयन्ति वेदाः।
 
-॥2.45॥ अथैवं काम्यकर्मसु तदधिकृतेषु च निन्दितेषु हिततमोपदेशिनः शास्त्रस्येदृशकर्मविधानम् अनुपपन्नं विहितस्य चात्र त्याज्यतयोपदेशो व्याहतः कर्मविधिशास्त्राणामप्रामाण्यं वा तत्प्रामाण्ये वा तन्निषेधोपदेशस्याप्रामाण्यं प्रसज्यत इति शङ्कामुत्तरश्लोकद्वयेन परिहरतीत्याह एवमत्यन्ताल्पेत्यादिना। पुनर्जन्म येषां प्रसवभूतं तानि पुनर्जन्मप्रसवानि। संसारविपिनवानस्पत्यानां हि कर्मणां परिणिनंसोः फलस्य नियतपूर्वकत्वसूचकत्वादिभिर्देहविशेषपरिग्रहः प्रसूनस्थानीयः। प्रियहितोपदेशितया मातापित्रोरुपादानम्।
-
-सर्वजन्मानुवृत्तिसूचनाय सहस्रशब्दः। सर्वात्मसाधारणचतुर्विधपुरुषार्थसकलापुरुषार्थनिवृत्तितत्साधनाभिधायितया कदाचिदप्यनुपरमादिना च वत्सलतरत्वोक्तिः। अतिशयहेतुत्रयम्आत्मोज्जीवने प्रवृत्ता इति त्रिभिः सूचितम्। न हि देहादेरारोग्यादिमात्रे कदाचिदेव व्यापृता इति क्रमात्त्रयाणां भावः। किमर्थं वदन्तीति न तावत्प्रतारणार्थं हितोपदेशित्वात्। नापि हितान्तरपर्यवसितोपच्छन्दनार्थं प्रतिकरणं तत्फलमात्रपर्यवसितत्वात्। अतोऽनाधेयातिशयपरमकारुणिकपुरुषोत्तमाज्ञारूपाणां वेदानामामूलपर्यवसानमपरिमितदुःखदुर्दिनानुबन्धिसुखकणखद्योतसाधनोपदेशो विषसम्पृक्तमधुभोजनोपदेशवदयुक्तः निषेध एव तु कर्तव्यः। यद्वा न सोऽपि प्रत्यक्षादेस्तत्प्रसञ्जकत्वाभावात् स्वयं प्रसज्य प्रतिषेधे जम्बालमज्जनक्षालनसमत्वादित्यभिप्रायः। कथं वेति वेदविरुद्धं हि त्याज्यतयोपदेश्यं न तु वेदविहितमिति भावः।  
-त्रयो गुणास्त्रैगुण्यमिति। अत्रार्थान्तरासम्भवात्चातुर्वर्ण्यादीनां स्वार्थे इत्युपसङ्ख्यानात्स्वार्थिकप्रत्ययः। गुणशब्दस्य प्रयोगप्राचुर्यात्सङ्ख्याविशेषान्वयबलाद्वक्ष्यमाणपर्यालोचनाच्च सिद्धमर्थविशेषं निर्दिशति सत्त्वरजस्तमांसीति। स्वर्गादिफलकरणेतिकर्तव्यताधिकारिविशेषादिविषया हि वेदाः। न पुनः सत्त्वरजस्तमोविषया दृश्यन्त इत्यत्राह सत्त्वरजस्तमःप्रचुरा इति। तत्तद्गुणप्राचुर्यात्पुरुषास्तत्तच्छब्देनोपचर्यन्ते। भाष्यान्तरोक्ता तु फललक्षणा मन्दा अधिकारव्यवस्थापनं त्वत्रोपयुक्ततममिति भावः। अस्त्वेवं गुणत्रयप्रचुरपुरुषविषया वेदाः चोद्यस्य किमायातमित्यत्राह तम इति। एकस्मिन्नेवाधिकारिणि गुणत्रयप्राचुर्यभ्रमनिरासेन तत्तद्विधिनिषेधविषयाधिकारिवैचित्र्याभिव्यक्त्यर्थन्तमःप्रचुराणामित्यादिपृथङ्निर्देशः। तामसाद्यधिकारिबाहुल्याल्पत्वाल्पतरत्वप्रकाशनाय सत्त्वरजस्तमसामग्र व्युत्क्रमपाठः। ततश्च क्रमादैहिकामुष्मिकापवर्गाभिलाषिण उपलक्ष्यन्ते। सत्त्वप्रचुराणामिति दृष्टान्ताभिप्रायः। अत एव ह्युपपादकग्रन्थेयद्येषामित्यादिना रजस्तमःप्रचुराणामेव ग्रहणम्। स्वगुणानुगुण्येनेति यथा वातपित्तकफोपात्तशुद्धसमसङ्कीर्णप्रकृतीन् पुरुषानालोच्य हितोपदेशिनो वैद्यास्तत्प्रकृत्यनुकूलभोजनभैषजादि विदधति अपथ्यादीनि च निषेधन्ति तदभावे च यथा दुरुपदेशादिमूढचेतसः प्राणिनोऽपथ्यगरलादिसेवया प्रणश्यन्ति यथा च ताम्बूलाद्यर्थिनः पुत्राः पित्रादिभिस्तत्प्रदानाभावे चौर्यादिना प्रणश्यन्ति तथाऽत्रापीति भावः। स्वर्गादिसाधनमेवेति न हि पिपासादिपीडितानां तदानीं रसायनादिकं विधेयमिति भावः। मोक्षवैमुख्यं स्वापेक्षितफलसाधनाज्ञानं च तमःकृत्यम्। कामप्रावण्यादिकं तु यथांशं रजस्तमःकृत्यं कामप्रावण्यविवशाः काम्यफलाभिसन्धिबलेनात्मानं नियन्तुमशक्ताः। अनुपादेयेष्वित्यादि यथा बौद्धादय इति भाव्यम्। प्रणष्टा भवेयुरिति दुष्कर्मविपाकेन स्थावरादिभावमप्याश्रित्याचित्कल्पतया पुरुषार्थयोग्यतागन्धरहिता भवेयुरित्यर्थः।
-
-
-अत इति उक्तप्रकारेण काम्योपदेशस्य हिततमत्वादित्यर्थः। त्वं त्विति तुशब्देनाधिकारिवैषम्यं द्योतयति। किमस्याधिकारिणो वैषम्यं कथं च संसारिणस्त्रैगुण्यनिषेधः तथा सतिनित्यसत्त्वस्थः इत्यनेन विरोधश्च स्यादित्यत्राह इदानीं सत्त्वप्रचुर इति। शिष्यस्तेऽहम् 2।7 इत्यादिवचनपरामर्शादिदमुक्तम्। अर्जुनशब्दसम्बुद्धितात्पर्यलब्धो विशेषोऽस्य सत्त्वप्राचुर्यम्। अर्जुनशब्दस्यावदातपर्यायत्वात् सत्त्वस्यापि शुक्लशब्दव्यपदेशादधिकारिवैषम्यस्य चापेक्षितत्वात्तथा प्रसिद्ध्यादिबलाच्चेदमेवात्र तात्पर्यम्। तदेव वर्धयेति न तु सिद्धं सत्त्वप्राचुर्यं परित्यज्य विहिताकरणनिषिद्धकरणादिना रजस्तमसी वर्धयेत्यर्थः। निस्त्रैगुण्यो भव इति निषेधे गुणत्रयसाधारणे सति कथं सत्त्वं वर्धयेत्युच्यते इत्यत्राह नान्योऽन्येति। सत्यं गुणत्रयसाधारणो निषेधः स तु सङ्कीर्णविषयः अन्यथानित्यसत्वस्थः इति वक्ष्यमाणानुपपत्तेरिति भावः। निस्त्रैगुण्यो भव इत्येतत्अरोगो भव इत्यादिवत्पुरुषव्यापारासाध्यत्वेन प्रेषणानुपपत्तेः आशीरूपामिव दृश्यत इत्यत्राह न तदिति। रजस्तमःप्राचुर्यहेतुभूताहारादिकं परित्यजेत्युक्तं भवति।  
-निर्गतेत्यादि। द्वन्द्वशब्दः पुण्यपापमूलसांसारिकस्वभाववर्गद्वयपर इति भावः। एतेन फलस्वरूपं वा साधनानुष्ठानदशासमकालीनस्वास्थ्यं वा द्वन्द्वतिक्षारूपेतिकर्तव्यता वा विवक्षिता। गुणद्वयरहितेति। नित्यसत्त्वस्थपदमब्भक्षादिवदवधारणगर्भमिति भावः। यद्वा नित्यपदेन कदाचिदपि गुणान्तरानभिभूतत्वमिहाभिप्रेतम्। अत एव च प्रवृद्धत्वम्। गुणान्तराभिभवे हि नित्यप्रवृद्धिर्न स्यादिति भावः।
-
-सत्त्वसम्बन्धमात्रस्य सर्वक्षेत्रज्ञसाधारणत्वान्नित्यप्रवृद्धेत्युक्तम्। ननु रजस्तमःप्राचुर्यं न वर्धयेति निषेधः सत्त्वप्राचुर्यं वर्धयेति विधिश्च नोपपद्यते न ह्यसौएतद्रजः इदं तमः इदमहं वर्धयामि इति बुद्ध्या प्रवर्तते यतो निषिद्ध्येत यतश्च सिद्धे रजस्तमसी शमयेत् न चासौ सत्त्वतदुपायौ जानाति येन तत्र प्रवर्तेत अतः किमसौ कथं कुर्यात् इत्यभिप्रायेण शङ्कते कथमिति चेदिति। तत्र निषेधस्य विधेश्चोपपादकतयानिर्योगक्षेम आत्मवान् इति पदद्वयं क्रमाद्व्याचष्टे आत्मस्वरूपेत्यादिना। निर्योगक्षेमः इति सामान्येन निषेधो मुमुक्षोर्विहितव्यतिरिक्तविषय इति ज्ञापनाय बहिर्भूतानामित्यन्तमुक्तम्। आत्मवान् भव इत्यत्र मत्वर्थानुपपत्तिमाशङ्क्याह आत्मस्वरूपान्वेषणपर इति। स्वस्यैवाप्रमत्ततागर्भस्वबुद्धिविशेषतः प्राप्त्यपेक्षया सम्बन्धविषयः प्रत्ययः। यद्वा स्वरूपान्वेषणादेव ह्ययमात्मानं लभते अन्यथा आत्महानिरेव स्यादिति भावः। एवं निषेधस्य विधेश्चानुष्ठानाय विषय उक्तः। अतः किमित्यत्र तदुभयाधीनं फलद्वयमाह एवमिति। न साक्षाद्गुणान्विषयीकृत्य तव किञ्चित्कर्तव्यं तेषां तु निर्योगक्षेमत्वात्मवत्त्वाभ्याम् असात्त्विकाहारादित्यागहेतुभ्यां स्वयमेव यथार्हं नाशोन्मेषौ स्यातामिति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.45 The word Traigunya means the three Gunas - Sattva, Rajas and Tamas. Here the term Traigunya denotes persons in whom Sattva, Rajas and Tamas are in abundance. The Vedas in prescribing desire-oriented rituals
-(Kamya-karmas) have such persons in view. Because of their great love,
-the Vedas teach what is good to those in whom Tamas, Rajas and Sattva preponderate. If the Vedas had not explained to these persons the means for the attainment of heaven etc., according to the Gunas, then those persons who are not interested in liberation owing to absence of Sattva and preponderance of Rajas and Tamas in them, would get completely lost amidst what should not be resorted to, without knowing the means for attaining the results they desire. Hence the Vedas are concerned with the Gunas. Be you free from the three Gunas. Try to acire Sattva in abundance; increase that alone. The purport is: do not nurse the preponderance of the three Gunas in their state of inter-mixture; do not cultivate such preponderance. Be free from the pairs of opposites; be free from all the characteristics of worldly life. Abide in pure Sattva; be established in Sattva, in its state of purity without the admixture of the other two Gunas. If it is estioned how that is possible, the reply is as follows. Never care to acire things nor protect what has been acired. While abandoning the acisition of what is not reired for self-realisation, abandon also the conservation of such things already acired. You can thus be established in self-control and thery become an aspirant after the essentail nature of the self. 'Yoga' is acisition of what has not been acired; 'Ksema' is preservation of things already acired. Abandoning these is a must for an aspirant after the essential nature of the self. If you conduct yourself in this way, the preponderance of Rajas and Tamas will be annihilated, and pure Sattva will develop. Besides, all that is taught in the Vedas is not fit to be utilised by all.
+The word Traigunya means the three Gunas - Sattva, Rajas and Tamas. Here the term Traigunya denotes persons in whom Sattva, Rajas and Tamas are in abundance. The Vedas in prescribing desire-oriented rituals (Kamya-karmas) have such persons in view. Because of their great love, the Vedas teach what is good to those in whom Tamas, Rajas and Sattva preponderate.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**त्रयो गुणास् त्रैगुण्यम्** इति।  
+अत्रार्थान्तरासम्भवाच् "चातुर्वर्ण्यादीनां स्वार्थे" इत्य् उपसङ्ख्यानात् स्वार्थिक-प्रत्ययः।  
+गुण-शब्दस्य प्रयोग-प्राचुर्यात् सङ्ख्या-विशेषान्वय-बलाद् वक्ष्यमाण-पर्यालोचनाच् च  
+सिद्धम् अर्थ-विशेषं निर्दिशति -- **सत्त्व-रजस्-तमांसीति**।
+
+स्वर्गादि-फल-करणेति-कर्तव्यताधिकारि-विशेषादि-विषया हि वेदाः,  
+न पुनः सत्त्व-रजस्-तमो-विषया दृश्यन्त इत्य् अत्राह -- **सत्त्व-रजस्-तमः-प्रचुरा** इति।  
+तत्-तद्-गुण-प्राचुर्यात् पुरुषास् तत्-तच्-छब्देनोपचर्यन्ते।  
+भाष्यान्तरोक्ता तु फल-लक्षणा मन्दा,  
+अधिकार-व्यवस्थापनं त्व् अत्रोपयुक्ततमम् इति भावः।
+
+अस्त्व् एवं गुण-त्रय-प्रचुर-पुरुष-विषया वेदाः;  
+चोद्यस्य किम् आयातम् इत्य् अत्राह -- **तम** इति।  
+एकस्मिन्न् एवाधिकारिणि गुण-त्रय-प्राचुर्य-भ्रम-निरासेन  
+तत्-तद्-विधि-निषेध-विषयाधिकारि-वैचित्र्याभिव्यक्त्य्-अर्थं  
+**तमः-प्रचुराणाम्** इत्यादि-पृथङ्-निर्देशः।  
+तामसाद्यधिकारि-बाहुल्याल्पत्वाल्पतरत्व-प्रकाशनाय  
+सत्त्व-रजस्-तमसाम् अत्र व्युत्क्रम-पाठः।  
+ततश् च क्रमाद् ऐहिकामुष्मिकापवर्गाभिलाषिण उपलक्ष्यन्ते।  
+**सत्त्व-प्रचुराणाम्** इति दृष्टान्ताभिप्रायः।
+</details>
+</details>
+
+यद्य् एषां स्व-गुणानुगुण्येन स्वर्गादि-साधनम् एव हितं नावबोधयन्ति,  
+तदैव ते रजस्-तमः-प्रचुरतया  
+सात्त्विक-फल--मोक्ष-विमुखाः,  
+स्वापेक्षित-फल-साधनम् अजानन्तः,  
+काम-प्रावण्य-विवशा  
+अनुपायेषु उपाय-भ्रान्त्या प्रविष्टाः प्रणष्टा भवेयुः।  
+अतस् **त्रैगुण्यविषया वेदाः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+If the Vedas had not explained to these persons the means for the attainment of heaven etc., according to the Gunas, then those persons who are not interested in liberation owing to absence of Sattva and preponderance of Rajas and Tamas in them, would get completely lost amidst what should not be resorted to, without knowing the means for attaining the results they desire. Hence the Vedas are concerned with the Gunas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत एव ह्य् उपपादक-ग्रन्थे **यद्य् एषाम्** इत्यादिना रजस्-तमः-प्रचुराणाम् एव ग्रहणम्।  
+**स्व-गुणानुगुण्येनेति** -- यथा वात-पित्त-कफोपात्त-शुद्ध-सम-सङ्कीर्ण-प्रकृतीन् पुरुषान् आलोच्य  
+हितोपदेशिनो वैद्यास् तत्-प्रकृत्य्-अनुकूल-भोजन-भैषजादि विदधति अपथ्यादीनि च निषेधन्ति,  
+तद्-अभावे च यथा दुरुपदेशादि-मूढ-चेतसः प्राणिनो ऽपथ्य-गरलादि-सेवया प्रणश्यन्ति,  
+यथा च ताम्बूलाद्य्-अर्थिनः पुत्राः पित्रादिभिस् तत्-प्रदानाभावे चौर्यादिना प्रणश्यन्ति,  
+तथाऽत्रापीति भावः।
+
+**स्वर्गादि-साधनम् एवेति** -- न हि पिपासादि-पीडितानां तदानीं रसायनादिकं विधेयम् इति भावः।  
+मोक्ष-वैमुख्यं स्वापेक्षित-फल-साधनाज्ञानं च तमः-कृत्यम्।  
+काम-प्रावण्यादिकं तु यथांशं रजस्-तमः-कृत्यम्;  
+**काम-प्रावण्य-विवशाः** काम्य-फलाभिसन्धि-बलेनात्मानं नियन्तुम् अशक्ताः।  
+**अनुपादेयेष्व्** इत्यादि -- यथा बौद्धादय इति भाव्यम्।  
+**प्रणष्टा भवेयुर्** इति -- दुष्कर्म-विपाकेन स्थावरादि-भावम् अप्य् आश्रित्याचित्-कल्पतया  
+पुरुषार्थ-योग्यता-गन्ध-रहिता भवेयुर् इत्य् अर्थः।
+
+**अत** इति -- उक्त-प्रकारेण काम्योपदेशस्य हिततमत्वाद् इत्य् अर्थः।
+</details>
+</details>
+
+त्वं तु **निस्त्रैगुण्यो** भव।  
+इदानीं सत्त्व-प्रचुरस् त्वं तद् एव वर्धय।  
+नान्योन्य-सङ्कीर्ण-गुण-त्रय-प्रचुरो भव।  
+न तत्-प्राचुर्यं वर्धय इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Be you free from the three Gunas. Try to acire Sattva in abundance; increase that alone. The purport is: do not nurse the preponderance of the three Gunas in their state of inter-mixture; do not cultivate such preponderance.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**त्वं त्व्** इति तु-शब्देनाधिकारि-वैषम्यं द्योतयति।  
+किम् अस्याधिकारिणो वैषम्यं, कथं च संसारिणस् त्रैगुण्य-निषेधः,  
+तथा सति **नित्यसत्त्वस्थः** इत्य् अनेन विरोधश् च स्याद् इत्य् अत्राह -- **इदानीं सत्त्व-प्रचुर** इति।  
+"शिष्यस् ते ऽहम्" \[2।7\] इत्यादि-वचन-परामर्शाद् इदम् उक्तम्।  
+अर्जुन-शब्द-सम्बुद्धि-तात्पर्य-लब्धो विशेषो ऽस्य सत्त्व-प्राचुर्यम्।  
+अर्जुन-शब्दस्यावदात-पर्यायत्वात्, सत्त्वस्यापि शुक्ल-शब्द-व्यपदेशाद्,  
+अधिकारि-वैषम्यस्य चापेक्षितत्वात्, तथा प्रसिद्ध्यादि-बलाच् चेदम् एवात्र तात्पर्यम्।  
+**तद् एव वर्धयेति** -- न तु सिद्धं सत्त्व-प्राचुर्यं परित्यज्य  
+विहिताकरण-निषिद्ध-करणादिना रजस्-तमसी वर्धयेत्य् अर्थः।
+
+**निस्त्रैगुण्यो भव** इति निषेधे गुण-त्रय-साधारणे सति  
+कथं सत्त्वं वर्धयेत्य् उच्यत इत्य् अत्राह -- **नान्योन्येति**।  
+सत्यं गुण-त्रय-साधारणो निषेधः, स तु सङ्कीर्ण-विषयः;  
+अन्यथा **नित्य-सत्त्वस्थः** इति वक्ष्यमाणानुपपत्तेर् इति भावः।  
+**निस्त्रैगुण्यो भव** इत्य् एतत् "अरोगो भव" इत्यादिवत्  
+पुरुष-व्यापारासाध्यत्वेन प्रेषणानुपपत्तेर् आशीरूपाम् इव दृश्यत इत्य् अत्राह -- **न तद्** इति।  
+रजस्-तमः-प्राचुर्य-हेतु-भूताहारादिकं परित्यजेत्य् उक्तं भवति।
+</details>
+</details>
+
+**निर्-द्वन्द्वः** निर्गत-सकल-सांसारिक-स्वभावः।  
+**नित्य-सत्त्वस्थः** गुण-द्वय-रहित-नित्य-प्रवृद्ध-सत्त्वस्थो भव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Be free from the pairs of opposites; be free from all the characteristics of worldly life. Abide in pure Sattva; be established in Sattva, in its state of purity without the admixture of the other two Gunas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**निर्गतेत्यादि**।  
+द्वन्द्व-शब्दः पुण्य-पाप-मूल-सांसारिक-स्वभाव-वर्ग-द्वय-पर इति भावः।  
+एतेन फल-स्वरूपं वा साधनानुष्ठान-दशा-सम-कालीन-स्वास्थ्यं वा द्वन्द्व-तितिक्षा-रूपेति-कर्तव्यता वा विवक्षिता।  
+**गुण-द्वय-रहितेति**।  
+नित्य-सत्त्वस्थ-पदम् अब्-भक्षादिवद् अवधारण-गर्भम् इति भावः।  
+यद्वा नित्य-पदेन कदाचिद् अपि गुणान्तरानभिभूतत्वम् इहाभिप्रेतम्।  
+अत एव च प्रवृद्धत्वम्।  
+गुणान्तराभिभवे हि नित्य-प्रवृद्धिर् न स्याद् इति भावः।  
+सत्त्व-सम्बन्ध-मात्रस्य सर्व-क्षेत्रज्ञ-साधारणत्वान् **नित्य-प्रवृद्धेत्य्** उक्तम्।
+</details>
+</details>
+
+कथम् इति चेत् --  
+**निर्-योगक्षेमः** आत्म-स्वरूप--तत्-प्राप्त्य्-उपाय-बहिर्-भूतानाम् अर्थानां **योगं**, प्राप्तानां च **क्षेमं** परिपालनं परित्यज्य  
+**आत्मवान्** भव आत्म-स्वरूपान्वेषण-परो भव।  
+अप्राप्तस्य प्राप्तिः **योगः**, प्राप्तस्य परिरक्षणं **क्षेमः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+If it is estioned how that is possible, the reply is as follows. Never care to acire things nor protect what has been acired. While abandoning the acisition of what is not reired for self-realisation, abandon also the conservation of such things already acired. You can thus be established in self-control and thery become an aspirant after the essentail nature of the self. 'Yoga' is acisition of what has not been acired; 'Ksema' is preservation of things already acired. Abandoning these is a must for an aspirant after the essential nature of the self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ननु रजस्-तमः-प्राचुर्यं न वर्धयेति निषेधः, सत्त्व-प्राचुर्यं वर्धयेति विधिश्च नोपपद्यते --  
+न ह्य् असौ "एतद् रजः, इदं तमः, इदम् अहं वर्धयामि" इति बुद्ध्या प्रवर्तते यतो निषिद्ध्येत;  
+यतश् च सिद्धे रजस्-तमसी शमयेत्, न चासौ सत्त्व-तद्-उपायौ जानाति येन तत्र प्रवर्तेत;  
+अतः किम् असौ कथं कुर्यात्  
+इत्य् अभिप्रायेण शङ्कते -- **कथम् इति चेद्** इति।
+
+तत्र निषेधस्य विधेश् चोपपादकतया **निर्योगक्षेम आत्मवान्** इति पद-द्वयं क्रमाद् व्याचष्टे -- **आत्म-स्वरूपेत्यादिना**।  
+**निर्योगक्षेमः** इति सामान्येन निषेधो मुमुक्षोर् विहित-व्यतिरिक्त-विषय इति ज्ञापनाय **बहिर्-भूतानाम्** इत्य् अन्तम् उक्तम्।  
+**आत्मवान् भव** इत्य् अत्र मत्व्-अर्थानुपपत्तिम् आशङ्क्याह -- **आत्म-स्वरूपान्वेषण-पर** इति।  
+स्वस्यैवाप्रमत्तता-गर्भ-स्व-बुद्धि-विशेषतः प्राप्त्य्-अपेक्षया सम्बन्ध-विषयः प्रत्ययः।  
+यद्वा स्वरूपान्वेषणाद् एव ह्य् अयम् आत्मानं लभते, अन्यथा आत्म-हानिर् एव स्याद् इति भावः।
+</details>
+</details>
+
+एवं वर्तमानस्य ते रजस्-तमः-प्रचुरता नश्यति, सत्त्वं च वर्धते।  
+न च वेदोदितं सर्वं सर्वस्योपादेयम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+If you conduct yourself in this way, the preponderance of Rajas and Tamas will be annihilated, and pure Sattva will develop. Besides, all that is taught in the Vedas is not fit to be utilised by all.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एवं निषेधस्य विधेश् चानुष्ठानाय विषय उक्तः।  
+**अतः किम्** इत्य् अत्र तद्-उभयाधीनं फल-द्वयम् आह -- **एवम्** इति।  
+न साक्षाद् गुणान् विषयीकृत्य तव किञ्चित् कर्तव्यं,  
+तेषां तु निर्योगक्षेमत्वात्मवत्त्वाभ्याम् असात्त्विकाहारादि-त्याग-हेतुभ्यां  
+स्वयम् एव यथार्हं नाशोन्मेषौ स्याताम् इति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 The Vedas relate to (all) the three qualitiesfootnote{See Lect: XIV for an exhaustive treatment of the guṇas. These are the three main characteristicsof matter which keep the world moving. Satva is the tendency to produce goodness, purity, &c., Rajas is the tendency to act in the world with passions; and Tamas is the tendency to sloth, evil &c.}; be free, Arjuna! of the three qualities; be free from the 'pairs'; be ever wedded to 'satva'; be unconcerned about acquisitions and their care; be (ever) ātmā-concerned.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P42]] Sloka 45 Page 42 of 57
+
+[[P43]] एवम्  
+अत्यन्ताल्पफलानि  
+पुनर्जन्मप्रसवानि  
+कर्माणि  
+मातापितृसहसेभ्यः  
+अपि  
+वत्सलतरतया  
+आत्मोपजीवने  
+प्रवृत्ता  
+वेदाः  
+किमर्थं  
+वदन्ति  
+कथं  
+वा  
+वेदोदितानि  
+त्याज्यतया  
+उच्यन्ते  
+इति  
+अत्रअत्रअत्रअत्र आह  
+
+–
+
+Here an objection arise. Vedas are teaching what is हिततम, uttmost  
+
+good, to all. But now, the kamya karmas that are ordained by the Vedas and also those who are interested in the fruits of those karmas are all ridiculed as not to be accepted by Arjuna. So, what is ordained,
+
+विहित is taught as त्याज्य, to be rejected and is that not wrong ? Also,  
+would it not lead to अप्रामाण्य of कर्मविधिशास्त्र, that is, invalidity of the  
+part of the Vedas ordaining those karmas. If those are प्रमाण, valid,  
+then the upadesha of rejecting them would become अप्रमाण, invalid.  
+पुनर्जन्मप्रसवानि – means पुनर्जन्म येषां प्रसवभूतम् – re-birth comes from them. The  
+देहविशेषपरिग्रह – obtaining a new body according to one’s karmas – happens  
+
+due to the karmas which are left over after enjoying the fruits of some other karma in svarga etc.
+
+मातापितृसहस्रेभ्यो वत्सलतरं शास्त्रम् – Is told by Bhashyakarar and also  
+Shankaracharya. Becasue Vedas teach us प्रिय and हित – so it is called as  
+माता and पितृ – the word सहस्र indicates innumerable - that Vedas are  
+continuing for ever in all our janmas unlike औपाधिकमातापितृs. वत्सलतर –  
+means It is common to all आत्मs, and teach means for getting चतुर्विधपुरुषार्थs  
+and what is needed to eliminate अपुरुषार्थ and are always present, are  
+eternal. This is indicated by Bhashyakarar as आत्मोज्जीवने प्रवृत्ता:.  
+किमर्थं वदन्ति – They are हितोपदेशिs and so there is no question of cheating.  
+
+It is not also for simply attracting people and leading them to some other fruits. Because in each prakarana, the vaidika karmas are meant for specific fruits.
+
+So, it cannot be accepted that such Vedas would teach one means which
+
+would only lead to अपरिमितदु:ख which is like विषसंपृक्तमधुभोजनोपदेशवत् and is  
+
+not correct. If they do so, then it is to be rejected only.
+
+कथं वा वेदोदितानि त्याज्यतया उच्यन्ते – If something is to be rejected it cannot be  
+वेदविहित is the भाव.  
+गुण्यविषयात्रै  
+गुण्यविषया वेदा  
+: निस्त्रैगुण्यो  
+भवार्जुन  
+।  
+निर्द्वन्द्वो  
+नित्यसत्वस्थो  
+निर्योगक्षेम  
+आत्मवान्  
+॥ 45 ॥  
+
+Page 43 of 57
+
+[[P44]] यावानथ  
+यावानर्थ  
+उदपाने  
+सर्वत  
+: संप्लुतोदके  
+।  
+तावान्  
+सर्वेषु  
+वेदेषु  
+ब्राह्मणस्यब्र  
+ाह्मणस्यब्र  
+ाह्मणस्य विजानत  
+: ॥ 46 ॥  
+अर्जुन Hey Arjuna, वेदा: the Vedas are त्रैगुण्य विषया: addressing those who have  
+abundance of the gunas - satva, rajas and tamas. निस्त्रिगुण्यो भव You do not  
+become one having abundance of the three gunas. निर्द्वन्द्व: Not being under  
+the control of the dualities of samsara, नित्यसत्वस्थ: having stayed  
+steadfast in excess of satva guna alone निर्योगक्षेम: not focusing on  
+attaining and protecting the wordly benefits आत्मवान् become one who has  
+known the nature of the individual self, become one who knows जीवात्म  
+वरूप.  
+सर्वत: संप्लुतोदके उदपाने In a waterbed which has water all around यावानर्थ: तावान्  
+one needs as much as one has use for it. सर्वेषु वेदेषु In all theh Vedas  
+विजानत: ब्राह्मणस्य for a Brahmin who is knowledgeable यावानर्थ: तावान् only the  
+
+beneficial part is to be used.
+
+योत्र  
+यो गुणाः  
+त्रैगुण्यंत्रै  
+गुण्यंत्रै  
+गुण्यं सत्त्वरजस्तमांसि  
+; सत्त्वरजस्तमःप्रचुराः  
+पुरुषाः  
+त्रैगुण्यशब्देनत्रै  
+गुण्यशब्देनत्रै  
+गुण्यशब्देन उच्यन्ते  
+। तद्विषया  
+वेदाः  
+, तमः  
+प्रचुराणां  
+रजः  
+प्रचुराणां  
+सत्त्वप्र  
+सत्त्वप्रचुराणां  
+चुराणां  
+च वत्सलतरतया  
+एव  
+हितम्  
+अवबोधयन्ति  
+वेदाः  
+।यदि  
+एषां  
+स्वगुणानुगुण्येनस्  
+वगुणानुगुण्येनस्  
+वगुणानुगुण्येन स्वर्गादिसाधनम्स्  
+वर्गादिसाधनम्स्  
+वर्गादिसाधनम् एव  
+हितं  
+न अवबोधयन्ति  
+, तदा  
+एव  
+तेतेतेते रजस्तमःप्रचुरतया  
+सात्त्विकफलमोक्षविमुखाः  
+स्वापेक्षितफलसाधनम्स्  
+वापेक्षितफलसाधनम्स्  
+वापेक्षितफलसाधनम् अजानन्तः  
+कामप्रावण्यविवशा  
+अनुपादेयेषु  
+उपादेयभ्रान्त्या  
+प्रविष्टाः  
+प्रणष्टा  
+भवेयुः  
+। अतः  
+त्रैगुण्यविषयात्रै  
+गुण्यविषयात्रै  
+गुण्यविषया वेदाः  
+, त्वं  
+तुतुतुतु निस्त्रैगुण्यो  
+भव  
+
+,
+
+इदानीं  
+सत्त्वप्रचुरः  
+त्वं  
+तदेव  
+वर्धय  
+, नान्योन्यसंकीर्णगुणत्रयप्रचुरो  
+भव  
+। न तत्प्राचुर्यं  
+वर्धय  
+इत्यर्थः  
+। निर्द्वन्द्वः  
+निर्गतसकलसांसारिकस्वभावः  
+। नित्यसत्त्वस्थः  
+गुणद्वयरहितनित्यप्रवृ  
+गुणद्वयरहितनित्यप्रवृद्धसत्त्वस्थो  
+द्धसत्त्वस्थो  
+भव  
+। कथम्  
+? इति  
+चेत्  
+, निर्योगक्षेमः  
+आत्मस्वरूपतत्प्राप्त्युपायबहिर्भूतानाम्  
+अर्थानां  
+योगं  
+प्राप्तानां  
+च क्षेमं  
+परित्यज्य  
+आत्मवान्  
+भव  
+, आत्मस्वरूपान्वेषणपरो  
+भव  
+।  
+अप्राप्तस्  
+य  
+प्राप्तिः  
+योगः  
+, प्राप्तस्  
+य  
+परिरक्षणं  
+क्षेमः  
+। एवं  
+वर्तमानस्य  
+तेतेतेते रजस्तमः  
+प्रचुरता  
+नश्यति  
+सत्त्वं  
+च वर्धते  
+। 45 ।  
+योत्र  
+यो गुणाः  
+त्रैगुण्यंत्रै  
+गुण्यंत्रै  
+गुण्यं सत्त्वरजस्तमांसि  
+; सत्त्वरजस्तमःप्रचुराः  
+पुरुषाः  
+त्रैगुण्यशब्देनत्रै  
+गुण्यशब्देनत्रै  
+गुण्यशब्देन उच्यन्ते  
+
+- Here the meaning of
+
+गुण्य is सत्वरजस्तम:प्रचुरा: पुरुषा: - Vedas are स्वर्गादिफलकरण-इतिकत  
+ता-  
+अधिकारिविशेषादिविषया: - so they are not mere सत्वरजस्तमोविषया:. So  
+सत्वरजस्तम:प्रचुरा: is told. तत्तद्गुणप्राचुर्यात् पुरुषा: तत्तत् शब्देन उपचर्यन्ते – people who  
+
+have abundance of these qualities are called by those names itself –
+
+one who has lot of सत्वगुण is called a सात्विक etc.  
+तद्विषया  
+वेदाः  
+, तमः  
+प्रचुराणां  
+रजः  
+प्रचुराणां  
+सत्त्वप्रचुराणां  
+च वत्सलतरतया  
+एव  
+हितम्  
+अवबोधयन्ति  
+वेदाः  
+
+– Vedas
+
+address those people and they teach what is हित to all these अधिकारिs  
+with great compassion. It is not that in one अधिकारि itself all the  
+
+three gunas are in abundance. So that it is clearly stated in bhashya
+
+as तम:प्रचुराणां, रज:प्रचुराणां etc. Here the order of the adhikaris is reversed  
+
+Page 44 of 57 [[P45]] – Swamy Deshika observes that it is because there are more people who
+
+are तम:प्रचुरा:, less are रज:प्रचुरा: and even less are सत्वप्रचुरा:. This order  
+also indicates those who yearn for ऐहिक, आमुष्मिक and आपवर्गिक फलs.  
+यदि  
+एषां  
+स्वगुणानुगुण्येनस्  
+वगुणानुगुण्येनस्  
+वगुणानुगुण्येन स्वर्गादिसाधनम्स्  
+वर्गादिसाधनम्स्  
+वर्गादिसाधनम् एव  
+हितं  
+न अवबोधयन्ति  
+, तदा  
+एव  
+तेतेतेते रजस्तमःप्रचुरतया  
+सात्त्विकफलमोक्षविमुखाः  
+स्वापेक्षितफलसाधनम्स्  
+वापेक्षितफलसाधनम्स्  
+वापेक्षितफलसाधनम् अजानन्तः  
+कामप्रावण्यविवशा  
+अनुपादेयेषु  
+उपादेयभ्रान्त्या  
+प्रविष्टाः  
+प्रणष्टा  
+भवेयुः  
+
+– If it is not teaching according to one’s nature, then those who
+
+do not have सत्वगुणप्राचुर्य would not have any valid means to attain what  
+
+they are interested in and they will indulge in all wrong things and resort to what is not to be accepted and will be totally lost.
+
+वगुणानुगुण्येन – Just as a doctor advices different people different  
+medicines and foods based on their nature which may have वात-पित्त-कफ  
+
+etc. and tells them what is not to be accepted/eaten etc. in the same
+
+way Vedas also teach different अधिकरिs different karmas according to  
+
+their nature. If not, a person without getting such advice from a doctor, may consume poison and die. Or, people may resort to stealing and such acts.
+
+And, one who has thirst, immediately what is to be given is रसायन and  
+
+such things which will remove the thirst.
+
+सात्त्विकफलमोक्षविमुखाः स्वापेक्षितफलसाधनम् अजानन्तः – मोक्षवैमुख्य and not knowing the means  
+to स्वापेक्षितफल are due to तमस्.  
+कामप्रावण्य etc is due to तमस् or रजस्. Those who are obsessed with other  
+desires are not able to control themselves from not doing काम्यकर्मs. So  
+
+they will resort to means which are not to be resorted to. They are
+
+पुरुषार्थयोग्यतागन्धरहिता:.  
+अतः  
+त्रैगुण्यविषयात्रै  
+गुण्यविषयात्रै  
+गुण्यविषया वेदाः  
+– So because of all these reasons (अत:), for them  
+काम्योपदेश only is हिततम and so the हिततमत्व of Vedas is also justified.  
+
+And, Vedas are teaching what is good for all the different types of adhikaris.
+
+त्वं  
+तुतुतुतु निस्त्रैगुण्यो  
+भव  
+, इदानीं  
+सत्त्वप्रचुरः  
+त्वं  
+तदेव  
+वर्धय  
+, नान्योन्यसंकीर्णगुणत्रयप्रचुरो  
+भव  
+
+– Now that you are
+
+सत्वप्रचुर because you have surrendered unto me asking for ‘यत् मे निि  
+तं श्रेयं  
+तत् ब्रूहि शिषस्तेऽहं शाधि मां त्वां प्रपन्नम्’ – which shows सत्वप्राचुर्य. That is why here  
+Krishna says ‘निस्त्रैगुण्यो भाव अर्जुन’. The words अर्जुन and अवदात are पर्याय शब्दs.  
+अवदात means white, blameless, cleansed, pure, clean, excellent etc.  
+And, सत्व is also addressed as शुक्ल and so by addressing him as अर्जुन the  
+अधिकारिवैषम्य is shown.  
+
+Page 45 of 57
+
+[[P46]] त्वं तदेव वर्धय – So you should try to increase that सत्वगुण only and not तमस्  
+and रजस् by विहित-अकरण, and निषिद्धकरण.  
+नान्योन्यसंकीर्णगुणत्रयप्रचुरो भव –Bhashya makes it very clear the meaning of निस्त्रिगुण्यो  
+भव. Though the निषेध in निस्त्रिगुण्यो applies equally to all three gunas, how  
+can it be taken only for सत्व ? If such a doubt arises, Bhashyakarar  
+answers it by this. The निषेध applies to all three gunas but it is  
+सङ्कीर्णविषय – mixing up of all three gunas. Sometimes tamas being high,  
+sometimes rajas being high etc. So the meaning of निस्त्रैगुण्यो भव is that  
+eliminating dominance of तमस् and रजस्, always try to have icreased सत्व  
+guna alone. If such a meaning is not given, the word नित्यसत्वस्थ: cannot  
+
+be explained properly.
+
+न तत्प्राचुर्यं  
+वर्धय  
+इत्यर्थः  
+– How to become सत्वप्रचुर – is by rejecting food and others  
+which will lead to प्राचुर्य of रजस् and तमस्. Do not do anything which will  
+increase तमस् and रजस्.  
+निर्द्वन्द्वः  
+निर्गतसकलसांसारिकस्वभावः  
+– The meaning of निर्द्वन्द्व: is very vast – it includes  
+all types of dualities which are the cause of पुण्य and पाप and are of  
+सांसारिकस्वभाव.  
+नित्यसत्त्वस्थः  
+गुणद्वयरहितनित्यप्रवृद्धसत्त्वस्थो  
+भव  
+
+– Be always established in increased satvaguna devoid of effects of rajas and tamas. Only if satvaguna is
+
+blocked by other gunas, you cannot become नित्यप्रवृद्धसत्वस्थ. So it is not  
+just ‘सत्वस्थ’ because that can happen to all humans, but it is  
+नित्यप्रवृद्धसत्वस्थ.  
+अतः  
+त्रैगुण्यविषयात्रै  
+गुण्यविषयात्रै  
+गुण्यविषया वेदाः  
+, त्वं  
+तुतुतुतु निस्त्रैगुण्यो  
+भव  
+, इदानीं  
+सत्त्वप्रचुरः  
+त्वं  
+तदेव  
+वर्धय  
+, नान्योन्यसंकीर्णगुणत्रयप्रचुरो  
+भव  
+। न  
+तत्प्राचुर्यं  
+वर्धय  
+इत्यर्थः  
+। निर्द्वन्द्वः  
+निर्गतसकलसांसारिकस्वभावः  
+। नित्यसत्त्वस्थः  
+गुणद्वयरहितनित्यप्रवृद्धसत्त्वस्थो  
+भव  
+।  
+कथम्  
+? इति  
+चेत्  
+, निर्योगक्षेमः  
+आत्मस्वरूपतत्प्राप्त्युपायबहिर्भूतानाम्  
+अर्थानां  
+योगं  
+प्राप्तानां  
+च क्षेमं  
+परित्यज्य  
+आत्मवान्  
+भव  
+
+,
+
+आत्मस्वरूपान्वेषणपरो  
+भव  
+। अप्राप्तस्  
+य  
+प्राप्तिः  
+योगः  
+, प्राप्तस्  
+य  
+परिरक्षणं  
+क्षेमः  
+। एवं  
+वर्तमानस्य  
+तेतेतेते रजस्तमः  
+प्रचुरता  
+नश्यति  
+सत्त्वं  
+च वर्धते  
+
+- Now it is easier said than done – how can one know this is tamas, I am now increasing this, this is rajas, I am avoiding it etc.
+
+So can there be a विधि like this – सत्वं वर्धय. आर्जुन does not know the means  
+
+to increase satva or reduce tamas/rajas etc. So if he gets a doubt, that is answered also says Bhashyakarar: If you ask how to do it? –
+
+निर्योगक्षेम आत्मवान् – अप्राप्तस्  
+य प्राप्ति: योग: प्राप्तस्  
+य परिरक्षणं क्षेम: - So the निषेध in  
+
+Page 46 of 57
+
+[[P47]] निर्योगक्षेम: is in those which are outside of what is needed for a मुमुक्षु –  
+मुमुक्षोर्विहितव्य  
+तिरिक्तविषय.  
+आत्मवान् भव – means आत्मस्वरूपान्वेषणपरो भव. What is gained from being like  
+
+this ?
+
+एवं – If you are like this, then रजस् and तमस् will subside and सत्व will  
+
+increase. So Bhashyakarar makes clear the meaning of Krishna’s teaching – you should not do anything keeping the gunas themselves as
+
+the objects in focus but if you practice निर्योगक्षेम and become  
+आत्मस्वरूपान्वेषणपर as told, then you will automatically leave असात्विक-आहार-  
+सेवन etc. and they will increase satva and other guns would subside, is  
+
+the bhaava.
+
+The next sloka … यावानर्थ –  
+न च वेदोदितं  
+सव  
+सर्वं  
+सर्वस्य  
+उपादेयम्  
+-यथा  
+सर्वार्थपरिकल्पिते  
+सर्वतः  
+संप्लुतोदके  
+उदपाने  
+पिपासोः  
+यावान्  
+अर्थः  
+यावद्  
+एव  
+प्रयोजनं  
+पानीयम्  
+तावद्  
+एव  
+तेन  
+उपादीयते  
+न सर्वम्  
+; एवम्  
+सर्वेषु  
+च वेदेषु  
+ब्राह्मणस्यब्र  
+ाह्मणस्यब्र  
+ाह्मणस्य विजानतः  
+वैदिकस्य  
+मुमुक्षोः  
+यदेव  
+मोक्षसाधनं  
+तद्  
+एव  
+उपादेयम्  
+, न अन्यत्  
+। 46 ।  
+Now the अधिकारिभेद is being made clear with a निदर्शन -  
+न च वेदोदितं सर्वं सर्वस्य उपादेयम् – The धर्मs which are found in the Vedas are all  
+meant for specific वर्ण, आश्रम, प्रवर, चरण etc. – for specific adhikAri  
+
+specific karmas are told. This is well established in the Vedas.
+
+यथा सर्वार्थपरिकल्पिते – Having all the requirements of all aspirants based on  
+the different specific requirements of each. OR, सर्व may mean all uses  
+
+– a water front may be used by one for bath, one for washing cloths, one for getting water for pooja etc.
+
+सर्वतः संप्लुतोदके उदपाने – उदपान means कूप, तटाक etc. – well or pond etc.  
+पिपासोः यावान् अर्थः यावद् एव प्रयोजनं पानीयम् तावद् एव तेन उपादीयते न सर्वम्; - One who is thirsty  
+
+will drink as much water is needed to remove the thirst and not all the water in the pond.
+
+एवम् सर्वेषु च वेदेषु ब्राह्मणस्य विजानतः वैदिकस्य मुमुक्षोः यदेव मोक्षसाधनं तद् एव उपादेयम्, न अन्यत् - The चकार  
+in सर्वेषु च shows that it has everything – what is needed and not needed  
+
+for a specific adhikari. That which is not needed for one might be needed for another.
+
+ाह्मणस्य विजानतः वैदिकस्य मुमुक्षोः – Bhashyakarar gives a very apt meaning for  
+this here. The word ब्राह्मणस्य विजानत: - is commented as वैदिकस्य मुमुक्षो: - very  
+
+Page 47 of 57
+
+[[P48]] special interpretation according to prakarana. ब्राह्मण here means वैदिक –  
+one who is वेदाधिकारि or has studied the Vedas. If ब्राह्मण means जाति, then  
+Arjuna being a क्षत्रिय it does not fit here. Also, since ब्रह्मविद्या is common  
+
+to all three varnas, there is nothing that is specifically to be told
+
+about ब्राह्मण. Also, विजानत: - one who knows only can start doing the  
+karmas which are told in कामाधिकार of purvamimamsa.  
+So, Swami Deshika gives the निरुक्ति for this as per Bhashya – ब्रह्म अणतीति  
+ाह्मण: - ब्रह्म here means वेद:. Here it is also specifically told as वेदेषु.  
+So the ब्राह्मणशब्द is वैदिकमात्रपर. So there is no विरोध in teaching to a क्षत्रिय.  
+In Shankarabhashya ब्राह्मणशब्द is given a meaning सन्यासि. We do not accept  
+
+it. In our siddhanta all the ashramas are eligible for moksha, not
+
+just सन्यासाश्रम. In Chandogya it is said त्रयो धर्मस्कन्धा: - ब्रह्मचारि, गृहस्थ,  
+वानप्रस्थ+सन्यासि and it says ब्रह्मसंस्थ: अमृतत्वमेति – any of them can do  
+upasana/prapatti and attain moksha, not just सन्यासि.  
+विजानत: means विशिष्टज्ञानवत्वम् – that विशिष्टत्व is by knowing what is to be  
+accepted (उपादेय) and what is to be rejected (हेय). A मुमुक्षु only will have  
+
+that kind of knowledge.
+
+यदेव मोक्षसाधनं तद् एव उपादेयम्, न अन्यत् – तावान् means even if something is told in  
+the Vedas, for a मुमुक्षु anything which is other than मोक्षसाधन is not उपादेय  
+
+because he is not an adhikari for that as he does not aspire for those fruits. He aspires for only Moksha and he should consider only those means which will get him moksha.
+
+This is also told elsewhere as असारम् अल्पसारं च सारं सारतरं त्यजेत् । भजेत् सारतमं  
+शास्त्रे रत्नाकर इवामृतम् ॥ - Though so many different things came during amruta  
+
+mathana, they took only amruta.
+
+The dharmas of one varna, one ashrama is not upadeya for another varna or ashrama. That does not mean that Vedas should not tell them. Vedas
+
+being मातापितृसहस्रेभ्यो वत्सलतरं शास्त्रम्, tell everything useful for everyone. So,  
+
+even if many things are told in the Vedas, a person should select those for his needs only and reject the others (in this case those
+
+which are मोक्षसाधनव्य  
+तिरिक्त for a मुमुक्षु), is the bhaava.
 </details>
 </details>
 
@@ -68,6 +814,22 @@ The Vedas relate to (all) the three qualitiesfootnote{See Lect: XIV for an exhau
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/45_traiguNyaviShayA_.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥2.45॥ **त्रैगुण्यविषयाः** त्रैगुण्यं संसारो विषयः प्रकाशयितव्यः येषां ते **वेदाः** त्रैगुण्यविषयाः। 
+
+त्वं तु **निस्त्रैगुण्यो भव अर्जुन** निष्-कामो भव इत्यर्थः। 
+
+**निर्द्वन्द्वः** सुख-दुःख-हेतू सप्रतिपक्षौ पदार्थौ द्वन्द्व-शब्द-वाच्यौ, ततः निर्गतः निर्द्वन्द्वो भव।
+
+**नित्यसत्त्वस्थः** सदा सत्त्व-गुणाश्रितो भव। 
+
+तथा **निर्योगक्षेमः** अनुपात्तस्य उपादानं योगः, उपात्तस्य रक्षणं क्षेमः, योग-क्षेम-प्रधानस्य श्रेयसि प्रवृत्तिर् दुष्करा इत्यतः- निर्-योग-क्षेमो भव।
+
+**आत्मवान्** अप्रमत्तश् च भव। एष तव उपदेशः स्वधर्ममनुतिष्ठतः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥2.45॥ **त्रैगुण्यविषयाः** त्रैगुण्यं संसारो विषयः प्रकाशयितव्यः येषां ते **वेदाः** त्रैगुण्यविषयाः। 
@@ -131,107 +893,158 @@ This is the advice given to you while you are engaged in your own duty.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.45॥ अविवेकिनामपि वेदाभ्यासवतां विवेकबुद्धिरुदेष्यतीत्याशङ्क्याह **य
-एवमिति।** तर्हि वेदार्थतया कामात्मता प्रशस्तेत्याशङ्क्याह
-**निस्त्रैगुण्य इति।** भवेति पदं निर्द्वन्द्वादिविशेषणेष्वपि प्रत्येकं
-संबध्यते। त्रयाणां सत्त्वादीनां गुणानां
-पुण्यपापव्यामिश्रकर्मतत्फलसंबन्धलक्षणः समाहारस्त्रैगुण्यमित्यङ्गीकृत्य
-व्याचष्टे **संसार इति।** वेदशब्देनात्र कर्मकाण्डमेव गृह्यते
-तदभ्यासवतां तदर्थानुष्ठानद्वारा संसारध्रौव्यान्न विवेकावसरोऽस्तीत्यर्थः।
-तर्हि संसारपरिवर्जनार्थं विवेकसिद्धये किं कर्तव्यमित्याशङ्क्याह  **त्वं
-त्विति।** कथं निस्त्रैगुण्यो भवेति गुणत्रयराहित्यं विधीयते
-नित्यसत्त्वस्थो भवेति वाक्यशेषविरोधादित्याशङ्क्याह **निष्काम**
-**इति।** सप्रतिपक्षत्वं परस्परविरोधित्वं पदार्थौ शीतोष्णादिलक्षणौ।
-निष्कामत्वे द्वन्द्वान्निर्गतत्वं शीतोष्णादिसहिष्णुत्वं हेतुमुक्त्वा
-तत्रापि हेत्वपेक्षायां सदा सत्वगुणाश्रितत्वं हेतुमाह **नित्येति।**
-योगक्षेमव्यापृतचेतसो रजस्तमोभ्यामसंस्पृष्टे सत्त्वमात्रे
-समाश्रितत्वमशक्यमित्याशङ्क्याह **तथेति।** योगक्षेमयोर्जीवनहेतुतया
-पुरुषार्थसाधनत्वान्निर्योगक्षेमो भवेति कुतो विधिरित्याशङ्क्याह 
-**योगेति।** योगक्षेमप्रधानत्वं सर्वस्य स्वारसिकमिति ततो
-निर्गमनमशक्यमित्याशङ्क्याह **आत्मवानिति।** अप्रमादो मनसो
-विषयपारवश्यशून्यत्वम्। अथ यथोक्तोपदेशस्य मुमुक्षुविषयत्वादर्जुनस्य
-मुमुक्षुत्वमिह विवक्षितमिति नेत्याह **एष इति।  
+॥2.45॥ अविवेकिनाम् अपि वेदाभ्यासवतां विवेक-बुद्धिर् उदेष्य्-अतीत्याशङ्क्याह **य
+एवम् इति।** तर्हि वेदार्थतया कामात्मता प्रशस्तेत्याशङ्क्याह
+**निस्त्रैगुण्य इति।** भवेति पदं निर्द्वन्द्वादि-विशेषणेष्व् अपि प्रत्येकं
+संबध्यते।  
+त्रयाणां सत्त्वादीनां गुणानां
+पुण्य-पाप-व्यामिश्र-कर्म तत्-फल-संबन्ध-लक्षणः समाहारस् त्रैगुण्यमित्य् अङ्गीकृत्य
+व्याचष्टे **संसार इति।** वेद-शब्देनात्र कर्म-काण्डम् एव गृह्यते
+तद् अभ्यासवतां तद् अर्थानुष्ठान-द्वारा संसार-ध्रौव्यान्न विवेकावसरो ऽस्तीत्यर्थः।
+तर्हि संसार-परिवर्जनार्थं विवेक-सिद्धये किं कर्तव्यम् इत्याशङ्क्याह  **त्वं
+त्विति।** कथं निस्त्रैगुण्यो भवेति गुण-त्रय-राहित्यं विधीयते
+नित्य-सत्त्वस्थो भवेति वाक्य-शेष-विरोधाद् इत्याशङ्क्याह **निष्काम**
+**इति।** सप्रतिपक्षत्वं परस्पर-विरोधित्वं पदार्थौ शीतोष्णादि-लक्षणौ।
+निष्कामत्वे द्वन्द्वान् निर्गतत्वं  
+शीतोष्णादि-सहिष्णुत्वं हेतुम् उक्त्वा
+तत्रापि हेत्व्-अपेक्षायां सदा सत्व-गुणाश्रितत्वं हेतुम् आह **नित्येति।**
+योग-क्षेम-व्यापृत-चेतसो रजस्-तमोभ्यामसंस्पृष्टे सत्त्व-मात्रे
+समाश्रितत्वमशक्यमित्याशङ्क्याह **तथेति।** योग-क्षेमयोर् जीवन-हेतुतया
+पुरुषार्थ-साधनत्वान्निर्योगक्षेमो भवेति कुतो विधिर् इत्य् आशङ्क्याह 
+**योगेति।** योग-क्षेम-प्रधानत्वं सर्वस्य स्वारसिकम् इति ततो
+निर्गमनमशक्यमित्याशङ्क्याह **आत्मवान् इति।** अप्रमादो मनसो
+विषय-पार-वश्य-शून्यत्वम्।  
+अथ यथोक्तोपदेशस्य मुमुक्षु-विषयत्वाद् अर्जुनस्य
+मुमुक्षुत्वम् इह विवक्षितम् इति नेत्य् आह **एष इति।  
 **
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.45॥ कस्य तर्हि समाधौ बुद्धिर्भवतीत्यत आह **त्रैगुण्येति।**
-त्रैगुण्यं गुणत्रयकार्यमूर्ध्वमध्याधोगतिरूपं संसरणं तदेव प्रकाश्यत्वेन
-विषयो येषां तादृशाः कर्मकाण्डपरा वेदाः। त्वं तु निस्त्रैगुण्यो भव।
-ऊर्ध्वगतावपि विरक्तो भवेत्यर्थः। वक्ष्यति च तत्तद्गुणप्रधानं
-गतित्रयंऊर्ध्वं गच्छन्ति सत्वस्था इति। दिव्येभ्योऽपि विषयेभ्यो विरक्तः
-समाधावधिक्रियत इति भावः। किं लक्षणोऽसौ निस्त्रैगुण्य इत्यत आह
-**निर्द्वन्द्व इति।** सुखदुःखे मानापमानौ शत्रुमित्रे शीतोष्णे
-इत्यादीनि द्वन्द्वानि सप्रतिपक्षपदार्थरूपाणि तेभ्यो निर्गतो
-निर्द्वन्द्वः। सर्वत्र समबुद्धिरित्यर्थः। ननु बाधमानमुष्णादिकं कथं
-शीतादिवत्क्षन्तुं शक्यमत आह **नित्यसत्त्वस्थ इति।** नित्यं सर्वदा
-सत्त्वं धैर्यं सत्वगुणो वा तदाश्रितो भूत्वा। धीरो हि सर्वं सोढुं शक्तः
-सात्विको वा प्रारब्धकर्मोपस्थापितमिदं दुःखमपरिहार्यं किमु तप्ततयेति
-जानन् सर्वं सोढुं शक्नोत्येव। नन्वत्यन्तदुःसहं क्षुधादिदुःखं कथं
-निस्त्रैगुण्येन सर्वथा प्रवृत्तिशून्येन सोढुं शक्यमत आह **निर्योगक्षेम
-इति।** अप्राप्तस्य प्राप्तिर्योगः। प्राप्तस्य संरक्षणं क्षेमः।
-एतद्वयमपि प्रारब्धकर्माधीनमिति ततोऽपि निर्गत इत्यर्थः। तत्र हेतुः यत
-आत्मवाञ्जितचित्तः। सहि सर्वास्वप्यापत्स्वनाकुलो नित्यतृप्ततया
-निरुद्यमश्च भवतीति त्वमप्येतादृशो निस्त्रैगुण्यो भवेत्यर्थः।
+॥2.45॥ कस्य तर्हि समाधौ बुद्धिर् भवतीत्यत आह **त्रैगुण्येति।**
+त्रैगुण्यं गुण-त्रय-कार्यम् ऊर्ध्वमध्याधोगति-रूपं संसरणं तद् एव प्रकाश्यत्वेन
+विषयो येषां तादृशाः कर्म-काण्ड-परा वेदाः।  
+त्वं तु निस्त्रैगुण्यो भव।
+ऊर्ध्वगतावपि विरक्तो भवेत्य् अर्थः।  
+वक्ष्यति च तत् तद् गुण-प्रधानं
+गति-त्रयं ऊर्ध्वं गच्छन्ति सत्वस्था इति।  
+दिव्येभ्यो ऽपि विषयेभ्यो विरक्तः
+समाधावधिक्रियत इति भावः।  
+किं लक्षणो ऽसौ निस्त्रैगुण्य इत्यत आह
+**निर्द्वन्द्व इति।** सुख-दुःखे मानापमानौ शत्रुमित्रे शीतोष्णे
+इत्यादीनि द्वन्द्वानि सप्रतिपक्ष-पदार्थ-रूपाणि तेभ्यो निर्गतो
+निर्द्वन्द्वः।  
+सर्वत्र सम-बुद्धिर् इत्यर्थः।  
+ननु बाधमानमुष्णादिकं कथं
+शीतादिवत्क्षन्तुं शक्यम् अत आह **नित्य-सत्त्वस्थ इति।** नित्यं सर्वदा
+सत्त्वं धैर्यं सत्व-गुणो वा तद् आश्रितो भूत्वा।  
+धीरो हि सर्वं सोढुं शक्तः
+सात्विको वा प्रारब्ध-कर्मोपस्थापितम् इदं दुःखम् अपरिहार्यं किमु तप्ततयेति
+जानन् सर्वं सोढुं शक्नोत्य् एव।  
+नन्व् अत्यन्त-दुःसहं क्षुधादि-दुःखं कथं
+निस्त्रैगुण्येन सर्वथा प्रवृत्ति-शून्येन सोढुं शक्यम् अत आह **निर्योगक्षेम
+इति।** अप्राप्तस्य प्राप्तिर् योगः।  
+प्राप्तस्य संरक्षणं क्षेमः।
+एतद् वयम् अपि प्रारब्ध-कर्माधीनम् इति ततो ऽपि निर्गत इत्य् अर्थः।  
+तत्र हेतुः यत
+आत्मवाञ्जित-चित्तः।  
+सहि सर्वास्व् अप्य् आपत्-स्वनाकुलो नित्य-तृप्ततया
+निरुद्यमश् च भवतीति त्वम् अप्य् एतादृशो निस्त्रैगुण्यो भवेत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.45॥ वेदवादरतानां वेदोक्तत्रिगुणात्मकसंसार एव फलमित्याशयेनाह
+॥2.45॥ वेदवादरतानां वेदोक्त-त्रिगुणात्मक-संसार एव फलमित्याशयेनाह
 **त्रैगुण्येति।** त्रैगुण्यं संसारो विषयः प्रतिपाद्यो येषां
-कर्मकाण्डपराणां वेदानां तर्हि मया कथं भाव्यमित्याकाङ्क्षयामाह
-निस्त्रैगुण्य इति। निस्त्रैगुण्यो निष्कामो भव। हे अर्जुनेति
-संबोधयन्स्वनाम सार्थक कर्तुमर्हसीति ध्वनयति। निस्त्रैगुण्यभवने उपायमाह
-**निर्द्वन्द्व इति।** सुखदुःखहेतु प्रतिपक्षपदार्थो द्वन्द्वशब्दावाच्यौ
-तस्माद्रहितो भव। तत्रोपायमाह **नित्येति।** नित्यं सत्त्वे स्थितो भव।
-तत्राप्युपायमाह निर्योगेति। अनुपात्तस्योपादानं योगः उपात्तस्य रक्षणं
-क्षेमः ताभ्यां निर्गतः रजोगुणरहितो भव। आत्मवानप्रमत्तः।
-तमोगुणाद्विनिर्गतो भवेत्यर्थः।
+कर्म-काण्ड-पराणां वेदानां तर्हि मया कथं भाव्यमित्य् आकाङ्क्षयाम् आह
+निस्त्रैगुण्य इति।  
+निस्त्रैगुण्यो निष्कामो भव।  
+हे अर्जुनेति
+संबोधयन्स्व-नाम सार्थक कर्तुम् अर्हसीति ध्वनयति।  
+निस्त्रैगुण्य-भवने उपायम् आह
+**निर्द्वन्द्व इति।** सुख-दुःख-हेतु प्रतिपक्ष-पदार्थो द्वन्द्व-शब्दाव् आच्यौ
+तस्माद् रहितो भव।  
+तत्रोपायम् आह **नित्येति।** नित्यं सत्त्वे स्थितो भव।
+तत्राप्युपायम् आह निर्योगेति।  
+अनुपात्तस्योपादानं योगः उपात्तस्य रक्षणं
+क्षेमः ताभ्यां निर्गतः रजो-गुण-रहितो भव।  
+आत्मवानप्रमत्तः।
+तमो-गुणाद् विनिर्गतो भवेत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.45॥ ननु सकामानां माभूदाशयदोषाद्व्यवसायात्मिका बुद्धिः निष्कामानां तु
-व्यवसायात्मकबुद्ध्या कर्म कुर्वतां  
+॥2.45॥ ननु सकामानां माभूदाशय-दोषाद् व्यवसायात्मिका बुद्धिः निष्कामानां तु
+व्यवसायात्मक-बुद्ध्या कर्म कुर्वतां  
   
-कर्मस्वाभाव्यात्स्वर्गादिफलप्राप्तौ ज्ञानप्रतिबन्धः समान इत्याशङ्क्याह
-त्रयाणां गुणानां कर्म त्रैगुण्यं काममूलः संसारः स एव प्रकाश्यत्वेन विषयो
-येषां तादृशा वेदाः कर्मकाण्डात्मकाः यो यत्फलकामस्तस्यैव तत्फलं
-बोधयन्तीत्यर्थः। नहि सर्वेभ्यः कोमेभ्यो दर्शपूर्णमासाविति विनियोगेऽपि
-सकृदनुष्ठानात्सर्वफलप्राप्तिर्भवति तत्तत्कामनाविरहात्
-यत्फलकामनयानुतिष्ठिति तदेव फलं तस्मिन्प्रयोग इति स्थितं
-योगसिद्ध्यधिकरणे। यस्मादेवं कामनाविरहे फलविरहः तस्मात्त्वं
-निस्त्रैगुण्यो निष्कामो भव हे अर्जुन। एतेन कर्मस्वाभाव्यात्संसारो
-निरस्तः। ननु शीतोष्णादिद्वन्द्वप्रतीकाराय वस्त्राद्यपेक्षणात्कुतो
-निष्कामत्वमत आह निर्द्वन्द्वः। सर्वत्र भवेति संबध्यते।
-मात्रास्पर्शास्त्वित्युक्तन्यायेन शीतोष्णादिद्वन्द्वसहिष्णुर्भव। असह्यं
+कर्म-स्वाभाव्यात् स्वर्गादि-फल-प्राप्तौ ज्ञान-प्रतिबन्धः समान इत्य् आशङ्क्याह
+त्रयाणां गुणानां कर्म त्रैगुण्यं काम-मूलः संसारः स एव प्रकाश्यत्वेन विषयो
+येषां तादृशा वेदाः कर्म-काण्डात्मकाः यो यत्-फलकामस्तस्यैव तत्फलं
+बोधयन्तीत्यर्थः।  
+नहि सर्वेभ्यः कोमेभ्यो दर्श-पूर्णमासाविति विनियोगे ऽपि
+सकृद् अनुष्ठानात् सर्व-फल-प्राप्तिर् भवति तत् तत्-कामनाविरहात्
+यत्-फल-कामनयानुतिष्ठिति तद् एव फलं तस्मिन् प्रयोग इति स्थितं
+योग-सिद्ध्य्-अधिकरणे।  
+यस्माद् एवं कामनाविरहे फल-विरहः तस्मात्त्वं
+निस्त्रैगुण्यो निष्कामो भव हे अर्जुन।  
+एतेन कर्मस्वाभाव्यात् संसारो
+निरस्तः।  
+ननु शीतोष्णादि-द्वन्द्व-प्रतीकाराय वस्त्राद्य्-अपेक्षणात् कुतो
+निष्कामत्वमत आह निर्द्वन्द्वः।  
+सर्वत्र भवेति संबध्यते।
+मात्रास्पर्शास्त्वित्य्-उक्त-न्यायेन  
+शीतोष्णादि-द्वन्द्व–सहिष्णुर् भव।  
+असह्यं
 दुःखं कथं वा  
   
-सोढव्यमित्यपेक्षायामाह नित्यसत्त्वस्थः नित्यमचञ्चलं यत्सत्त्वं
-धैर्यापरर्यायं तस्मिंस्तिष्ठतीति तथा। रजस्तमोभ्यामभिभूतसत्त्वो हि
-शोतोष्णादिपीडया मरिष्यामीति मन्वानो धर्माद्विमुखो भवति त्वं तु रजस्तमसी
-अभिभूय सत्त्वमात्रालम्बनो भव। ननु शीतोष्णादिसहनेऽपि
-क्षुत्पिपासादिप्रतीकारार्थं किंचिदनुपात्तमुपादेयमुपात्तं च रक्षणीयमिति
+सोढव्यमित्य् अपेक्षायाम् आह नित्य-सत्त्वस्थः नित्यम् अचञ्चलं यत् सत्त्वं
+धैर्यापरर्यायं तस्मिंस्तिष्ठतीति तथा।  
+रजस्-तमोभ्याम् अभिभूत-सत्त्वो हि
+शोतोष्णादि-पीडया मरिष्यामीति मन्वानो धर्माद् विमुखो भवति त्वं तु रजस्तम् असी
+अभिभूय सत्त्व-मात्रालम्बनो भव।  
+ननु शीतोष्णादि-सहने ऽपि
+क्षुत्-पिपासादि-प्रतीकारार्थं किंचिद् अनुपात्तमुपादेयमुपात्तं च रक्षणीयम् इति
 तदर्थं यत्ने क्रियमाणे कुतः  
   
-सत्त्वस्थत्वमित्यत आह निर्योगक्षेमः। अलब्धलाभो योगः लब्धपरिरक्षणं
-क्षेमस्तद्रहितो भव। चित्तविक्षेपकारिपरिग्रहरहितो भवेत्यर्थः। नचैवं
-चिन्ता कर्तव्या कथमेवं सति जीविष्यामिति। यतः सर्वान्तर्यामी परमेश्वर एव
-तव योगक्षेमादि  
+सत्त्वस्थत्वमित्य् अत आह निर्योगक्षेमः।  
+अलब्ध-लाभो योगः लब्ध-परिरक्षणं
+क्षेमस् तद् रहितो भव।  
+चित्त-विक्षेप-कारि-परिग्रह-रहितो भवेत्य् अर्थः।  
+न चैवं
+चिन्ता कर्तव्या कथम् एवं सति जीविष्याम् इति।  
+यतः सर्वान्तर्यामी परमेश्वर एव
+तव योग-क्षेमादि  
   
 निर्वाहयिष्यतीत्याह आत्मवान् आत्मा परमात्मा ध्येयत्वेन
-योगक्षेमादिनिर्वाहकत्वेन च वर्तते यस्य स आत्मवान्।  
+योग-क्षेमादि-निर्वाहकत्वेन च वर्तते यस्य स आत्मवान्।  
   
-सर्वकामनापरित्यागेन परमेश्वरमाराधयतो मम सएव देहयात्रामात्रमपेक्षितं
-संपादयिष्यतीति निश्चित्य निश्चिन्तो भवेत्यर्थः। आत्मवानप्रमत्तो भवेति
+सर्व-कामनापरित्यागेन परमेश्वरमाराधयतो मम स एव देह-यात्रामात्रमपेक्षितं
+संपादयिष्यतीति निश्चित्य निश्चिन्तो भवेत्य् अर्थः।  
+आत्म-वानप्रमत्तो भवेति
 वा।
 </details>
 
-
 <details><summary>रामरायः - ४५</summary>
 
-त्रैगुण्येति।त्रैगुण्यविषयाः संसारप्रकाशकाः। सत्त्वादित्रिगुणजन्यत्वात्सुखदुःखादिलक्षणसंसारस्य त्रैगुण्यव्यपदेशः। केषाम्? इत्यत आह— कामात्मनामिति। निर्गतं त्रैगुण्यं यस्मात् स निस्त्रैगुण्यः निःसंसार इत्यर्थः। कामस्यैव संसारहेतुत्वात् फलितमाह— निष्काम इति। सप्रतिपक्षौ परस्परं प्रतिपक्षावित्यर्थः। पदार्थौ शीतोष्णादिरूपौ। ततो निर्गत इति ‘निरादयः क्रान्ताद्यर्थे पञ्चम्या’ इति समासः। निर्द्वन्द्व इति। द्वन्द्वसह इत्यर्थः। दुष्करेति। अनुपात्तस्य धनधान्यादेरुपादाने, उपात्तस्य च तस्य रक्षणे व्यग्रस्य संसारिणः कथं मोक्षमार्गे प्रवृत्तिः? न कथमपीत्यर्थः। आत्मवानित्यत्र आत्मशब्दस्य देहमनोबुद्धिपुरुषादिरूपस्य यस्य कस्याप्यर्थस्य बोधकत्वं न सम्भवति, आत्मराहित्ये प्रसक्ते सति हि आत्मवत्त्वं विधेयम् ; तदेव न सम्भवति देहादिरूपाणामात्मनां विधानात्प्रागेव सत्त्वादित्यभिप्रेत्य अप्रमत्त इत्युक्तम्। मनोवाचिनो बुद्धिवाचिनो वा आत्मशब्दस्य तद्धर्मे अवधाने लक्षणेति भावः। एष इति। ‘निस्त्रैगुण्यः’ इत्यादिना प्रोक्त इत्यर्थः। स्वधर्ममनुतिष्ठतस्तवेत्यन्वयः॥४५॥
+त्रैगुण्येति।त्रैगुण्य-विषयाः संसार-प्रकाशकाः।  
+सत्त्वादि-त्रिगुण-जन्यत्वात् सुख-दुःखादि-लक्षण-संसारस्य त्रैगुण्य-व्यपदेशः।  
+केषाम्? इत्य् अत आह— कामात्मनाम् इति।  
+निर्गतं त्रैगुण्यं यस्मात् स निस्त्रैगुण्यः निःसंसार इत्य् अर्थः।  
+कामस्यैव संसार-हेतुत्वात् फलितमाह— निष्काम इति।  
+सप्रतिपक्षौ परस्परं प्रतिपक्षाव् इत्यर्थः।  
+पदार्थौ शीतोष्णादि-रूपौ।  
+ततो निर्गत इति ‘निरादयः क्रान्ताद्य्-अर्थे पञ्चम्या’ इति समासः।  
+निर्द्वन्द्व इति।  
+द्वन्द्वसह इत्यर्थः।  
+दुष्करेति।  
+अनुपात्तस्य धन-धान्यादेर् उपादाने,  
+उपात्तस्य च तस्य रक्षणे व्यग्रस्य संसारिणः कथं मोक्ष-मार्गे प्रवृत्तिः? न कथम् अपीत्य्-अर्थः।  
+आत्मवानित्यत्र आत्म-शब्दस्य देह-मनो-बुद्धि-पुरुषादि-रूपस्य यस्य कस्याप्यर्थस्य बोधकत्वं न सम्भवति, आत्म-राहित्ये प्रसक्ते सति हि आत्मवत्त्वं विधेयम् ; तद् एव न सम्भवति  
+देहादि-रूपाणाम् आत्मनां विधानात् प्राग् एव सत्त्वाद् इत्य् अभिप्रेत्य अप्रमत्त इत्य् उक्तम्।  
+मनो-वाचिनो बुद्धि-वाचिनो वा आत्म-शब्दस्य तद् धर्मे अवधाने लक्षणेति भावः।  
+एष इति।  
+‘निस्त्रैगुण्यः’ इत्य्-आदिना प्रोक्त इत्य् अर्थः।  
+स्व-धर्ममनुतिष्ठतस्तवेत्य् अन्वयः॥४५॥
 
 [[१०८]]
 </details>
@@ -243,14 +1056,117 @@ The Vedas treat of the triad of the gunas. Be, O Arjuna, free from the triad of 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-त्रैगुण्येति । राजसास्तामसाः सात्त्विकाश्चेति त्रिविधा गुणास्त्रिगुणा रागद्वेषलोभमोहादयस्तेषां तत्कार्याणां तत्फलानां च समाहारस्त्रैगुण्यं संसारः स एव विषयः कर्मतत्सादनादिप्रकाशनद्वारा वर्धनीयत्वेन गोचरो येषां ते त्रैगुण्यविषया वेदाः । संसारवृद्धेर्वेदोक्तकर्माधीनत्वेन वेदास्त्रैगुण्यविषया इत्युच्यन्ते । त्रैगुण्यस्य वेदविषयत्वेन सर्वेषामुपादेयत्वे सत्यपि न तन्मुमुक्षुभिरादर्तव्यमित्याह- निस्त्रैगुण्य इति । यतस्त्वं मोक्षेच्छया योगबुद्धियुक्तः स्वधर्मे प्रवृत्तस्ततो निस्त्रैगुण्यो भव प्ररोचनश्रुतिभ्यो रागद्वेषादिभ्यस्तत्प्रधानकर्मभ्यस्तत्फलेभ्यश्च निष्क्रान्तो भव । निर्द्वन्द्वश्च दृष्टानिष्टपदार्थौ द्वौ द्वन्द्वशब्दवाच्यौ रागद्वेषादिदोषजनकौ तत्र समबुद्ध्या ताभ्यां निष्क्रान्तो भव । मोक्षस्य तत्সাধনस्य च शमदमक्षान्त्यादेः सत्त्वगुणैकलभ्यत्वान्निस्त्रैगुण्यत्वेऽपि मुमुक्षोः सत्त्वेन भवितव्यमित्याशयेनाह- नित्यसत्त्वस्थ इति । नित्यं सत्त्वगुण एव तिष्ठतीति नित्यसत्त्वस्थो भव । विवेकवैराग्यशमदमादिष्वेव तिष्ठेत्यर्थः । योगक्षेमपरस्य रागद्वेषादिः प्रसज्यते तेन शमादयः पलायन्ते ततः साधनविच्छित्तिस्तया मोक्षासिद्धिरततो मुमुक्षोस्ताभ्यां निर्गमः कर्तव्य इत्याशयेनाह- निर्योगक्षेमो भवेति । अविद्यमानस्य संपादनं योगः । विद्यमानस्य पालनं क्षेमः । प्रारब्धाधीनो भूत्वा त्वं ताभ्यां निष्क्रान्तो भव । मनसो विषयान्तरपारवश्ये स्वधर्मो न सिध्यत्यतस्तदभावेन भवितव्यमित्याह- आत्मवानिति । विहिते कर्मणि श्रवणध्यानकीर्तनादिष्वेव स्थित आत्मा मनोऽस्यास्तीत्यात्मवान् । निश्चलचित्तो भवेत्यर्थः । यद्वा ‘न जायते म्रियते वा कदाचित्’ इति, ‘वेदाविनाशिनम्’ इत्यादिवाक्यैः प्रतिपादिता सांख्यविषया बुद्धिर्यदि तवास्ति दृढा, तदा त्वयैवं स्थातव्यमिति ज्ञानिनः कर्तव्यं सूच्यते । त्रयो गुणाः सत्त्वादयो यस्य सन्ति तत्रिगुणं जगद्बीजमव्याकृतं तस्मादुत्पन्नं जगत्त्रैगुण्यं तदेव प्रतिपाद्यत्वेन विषयो येषां ते त्रैगुण्यविषयाः । साध्यसाधनसाधकफलदेवतात्मकजगत्प्रकाशनपराः सर्वे वेदा इत्यर्थः । वेदतदुक्तकर्मतत्फलेषु प्रवृत्तस्य द्वैतज्ञानबाधं विना नाद्वैतज्ञानं तन्निष्ठा तत्फलमपि न सिद्ध्यति । अतस्तन्निष्क्रमो विदुषा कर्तव्य इत्याहनिस्त्रैगुण्यो भवेति । ‘वेदानिमं लोकममुं च परित्यज्यात्मानमन्विच्छेत्’ इति स्मरणाद्वेदेभ्यस्तदुक्तकर्मभ्यस्त्रैगुण्याज्जगतश्च सर्वस्मान्निष्क्रान्तो भव । सर्वसंन्यासं कुर्वित्यर्थः । कृतेऽपि सर्वसंन्यासे बहिर्मुखस्य द्वैतावलम्बिनो ब्रह्मनिष्ठायोगात्तदयो गे ज्ञानभ्रंशस्तेन मोक्षो न सिध्य्यतो ज्ञानिना द्वैतालम्बनं त्यक्तव्यमित्याह-निर्द्वन्द्व इति । द्वन्द्वे नामरूपे । सर्वत्र तयोर्ग्रहणात्निर्गतो भव । नामरूपयोर्ग्रहणं माकुर्वित्यर्थः । निद्रां कुर्वतो नामरूपग्रहणं न संभवत्यतः प्राप्तां तां विदुषो निषेद्धुमाहनित्यसत्त्वस्थ इति । सतो भावः सत्त्वं ब्रह्मस्वरूपं नित्यं तस्मिन्नेव तिष्ठतीति नित्यसत्त्वस्थो भव । सर्वदा ब्रह्मैवानुसंधेहीत्यर्थः । ब्रह्मविदः शरीरयात्रापि ब्रह्मदृष्ट्यैव कर्तव्या नतु बाह्यदृष्ट्येति सूचयितुमाह-निर्योगक्षेम इति । स्थितस्यैव देहस्याहिकण्टकादिभ्यस्तात्पर्येण पालनं क्षेमः, तस्यानुकूलद्रव्यसंपादनं योगः, तदुभयस्यापि प्रारब्धाधीनत्वात्स्वदृष्ट्या देहाभावाच्च अधिष्ठानज्ञानबलेन तयोर्निर्गमं कृत्वा निर्योगक्षेमो भव । ब्रह्मनिष्ठायां प्रमादः क्वचिदपि माभूदित्याह-आत्मवान् । आत्मा ब्रह्माकारबुद्धिः सदा सैवास्यास्तीत्यात्मवान् । यद्वा अहंबुद्धेर्विषय आत्मैव सदास्तु न क्वचित्प्रमादेनाप्यनात्मेति मन्वाह-आत्मवान्भवेति । अनात्मानमहंबुद्धेः क्वचित्कदाचिदपि विषयं माकुर्वित्यर्थः ।  
-ननु ब्रह्मविदः श्रुत्युक्तसर्वकर्मसंन्यासे ‘साधनाभावे साध्याभावः’ इति न्यायेन तत्तत्कर्मविशेषलभ्याः सुखविशेषा न संभवन्ति । तर्ध्रुन्मत्तस्येव निष्फलैवास्य प्रवृत्तिरित्याशङ्कायां । न । ‘सर्वं पदं हस्तिपदे निमग्नम्’ इति न्यायेन सत्क्रियालभ्याः सार्वभौमादिब्रह्मान्ता आनन्दाः सर्वे ब्रह्मानुभूतौ तिष्ठतोऽस्यारूढस्य संभवन्तीति सद्घान्तमुपपादयति-
+त्रैगुण्येति । राजसास्तामसाः सात्त्विकाश्चेति त्रिविधा गुणास्त्रिगुणा रागद्वेषलोभमोहादयस्तेषां तत्कार्याणां तत्फलानां च समाहारस्त्रैगुण्यं संसारः स एव विषयः कर्मतत्सादनादिप्रकाशनद्वारा वर्धनीयत्वेन गोचरो येषां ते त्रैगुण्यविषया वेदाः । संसारवृद्धेर्वेदोक्तकर्माधीनत्वेन वेदास्त्रैगुण्यविषया इत्युच्यन्ते । त्रैगुण्यस्य वेदविषयत्वेन सर्वेषामुपादेयत्वे सत्यपि न तन्मुमुक्षुभिरादर्तव्यमित्याह- निस्त्रैगुण्य इति । यतस्त्वं मोक्षेच्छया योगबुद्धियुक्तः स्वधर्मे प्रवृत्तस्ततो निस्त्रैगुण्यो भव प्ररोचनश्रुतिभ्यो रागद्वेषादिभ्यस्तत्प्रधानकर्मभ्यस्तत्फलेभ्यश्च निष्क्रान्तो भव । निर्द्वन्द्वश्च दृष्टानिष्टपदार्थौ द्वौ द्वन्द्वशब्दवाच्यौ रागद्वेषादिदोषजनकौ तत्र समबुद्ध्या ताभ्यां निष्क्रान्तो भव । मोक्षस्य तत्সাধনस्य च शमदमक्षान्त्यादेः सत्त्वगुणैकलभ्यत्वान्निस्त्रैगुण्यत्वेऽपि मुमुक्षोः सत्त्वेन भवितव्यमित्याशयेनाह- नित्यसत्त्वस्थ इति । नित्यं सत्त्वगुण एव तिष्ठतीति नित्यसत्त्वस्थो भव । विवेकवैराग्यशमदमादिष्वेव तिष्ठेत्यर्थः । योगक्षेमपरस्य रागद्वेषादिः प्रसज्यते तेन शमादयः पलायन्ते ततः साधनविच्छित्तिस्तया मोक्षासिद्धिरततो मुमुक्षोस्ताभ्यां निर्गमः कर्तव्य इत्याशयेनाह- निर्योगक्षेमो भवेति । अविद्यमानस्य संपादनं योगः । विद्यमानस्य पालनं क्षेमः । प्रारब्धाधीनो भूत्वा त्वं ताभ्यां निष्क्रान्तो भव । मनसो विषयान्तरपारवश्ये स्वधर्मो न सिध्यत्यतस्तदभावेन भवितव्यमित्याह- आत्मवानिति । विहिते कर्मणि श्रवणध्यानकीर्तनादिष्वेव स्थित आत्मा मनोऽस्यास्तीत्यात्मवान् । निश्चलचित्तो भवेत्यर्थः । यद्वा ऽन जायते म्रियते वा कदाचित्ऽ इति, ऽवेदाविनाशिनम्ऽ इत्यादिवाक्यैः प्रतिपादिता सांख्यविषया बुद्धिर्यदि तवास्ति दृढा, तदा त्वयैवं स्थातव्यमिति ज्ञानिनः कर्तव्यं सूच्यते । त्रयो गुणाः सत्त्वादयो यस्य सन्ति तत्रिगुणं जगद्बीजमव्याकृतं तस्मादुत्पन्नं जगत्त्रैगुण्यं तदेव प्रतिपाद्यत्वेन विषयो येषां ते त्रैगुण्यविषयाः । साध्यसाधनसाधकफलदेवतात्मकजगत्प्रकाशनपराः सर्वे वेदा इत्यर्थः । वेदतदुक्तकर्मतत्फलेषु प्रवृत्तस्य द्वैतज्ञानबाधं विना नाद्वैतज्ञानं तन्निष्ठा तत्फलमपि न सिद्ध्यति । अतस्तन्निष्क्रमो विदुषा कर्तव्य इत्याहनिस्त्रैगुण्यो भवेति । ऽवेदानिमं लोकममुं च परित्यज्यात्मानमन्विच्छेत्ऽ इति स्मरणाद्वेदेभ्यस्तदुक्तकर्मभ्यस्त्रैगुण्याज्जगतश्च सर्वस्मान्निष्क्रान्तो भव । सर्वसंन्यासं कुर्वित्यर्थः । कृतेऽपि सर्वसंन्यासे बहिर्मुखस्य द्वैतावलम्बिनो ब्रह्मनिष्ठायोगात्तदयो गे ज्ञानभ्रंशस्तेन मोक्षो न सिध्य्यतो ज्ञानिना द्वैतालम्बनं त्यक्तव्यमित्याह-निर्द्वन्द्व इति । द्वन्द्वे नामरूपे । सर्वत्र तयोर्ग्रहणात्निर्गतो भव । नामरूपयोर्ग्रहणं माकुर्वित्यर्थः । निद्रां कुर्वतो नामरूपग्रहणं न संभवत्यतः प्राप्तां तां विदुषो निषेद्धुमाहनित्यसत्त्वस्थ इति । सतो भावः सत्त्वं ब्रह्मस्वरूपं नित्यं तस्मिन्नेव तिष्ठतीति नित्यसत्त्वस्थो भव । सर्वदा ब्रह्मैवानुसंधेहीत्यर्थः । ब्रह्मविदः शरीरयात्रापि ब्रह्मदृष्ट्यैव कर्तव्या नतु बाह्यदृष्ट्येति सूचयितुमाह-निर्योगक्षेम इति । स्थितस्यैव देहस्याहिकण्टकादिभ्यस्तात्पर्येण पालनं क्षेमः, तस्यानुकूलद्रव्यसंपादनं योगः, तदुभयस्यापि प्रारब्धाधीनत्वात्स्वदृष्ट्या देहाभावाच्च अधिष्ठानज्ञानबलेन तयोर्निर्गमं कृत्वा निर्योगक्षेमो भव । ब्रह्मनिष्ठायां प्रमादः क्वचिदपि माभूदित्याह-आत्मवान् । आत्मा ब्रह्माकारबुद्धिः सदा सैवास्यास्तीत्यात्मवान् । यद्वा अहंबुद्धेर्विषय आत्मैव सदास्तु न क्वचित्प्रमादेनाप्यनात्मेति मन्वाह-आत्मवान्भवेति । अनात्मानमहंबुद्धेः क्वचित्कदाचिदपि विषयं माकुर्वित्यर्थः ।  
+ननु ब्रह्मविदः श्रुत्युक्तसर्वकर्मसंन्यासे ऽसाधनाभावे साध्याभावःऽ इति न्यायेन तत्तत्कर्मविशेषलभ्याः सुखविशेषा न संभवन्ति । तर्ध्रुन्मत्तस्येव निष्फलैवास्य प्रवृत्तिरित्याशङ्कायां । न । ऽसर्वं पदं हस्तिपदे निमग्नम्ऽ इति न्यायेन सत्क्रियालभ्याः सार्वभौमादिब्रह्मान्ता आनन्दाः सर्वे ब्रह्मानुभूतौ तिष्ठतोऽस्यारूढस्य संभवन्तीति सद्घान्तमुपपादयति-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-त्रैगुण्येति । हे अर्जुन ! पुण्यपापमिश्रकर्मतत्फलहेतूनां सत्त्वादयस्त्रयो गुणा एव त्रैगुण्यमाद्यन्तवत्संसार एव विषयो येषां वेदानां ते त्रैगुण्यविषयाः कामिविषयाः कर्मकाण्डभागा वेदाः, पुण्यपापतन्मिश्रकर्मतत्फलप्रकाशकत्वात् । तदनुरोधेन फलार्थिनां कामिनां तत्तत्कामोचितकर्मानुष्ठानद्वारा तत्फलभूतस्य जननमरणत्मकस्य संसारस्य ध्रौव्यात् , तेषां व्यवसायात्मिका बुद्धिः विरलतापदमेव भजेदित्यर्थः । तर्हि संसारनिवर्तकव्यवसायात्मकबुद्धिसिद्धये किं कर्तव्यमिति तत्राह-निस्त्रैगुण्यो भवेति । नित्यसत्त्वस्थो भवेति वाक्यशेषविरोधः स्यादित्यपेक्षायां कर्मफलविषयककामसंकल्पराहित्यमेव निस्त्रैगुण्यशब्देन विवक्ष्यते । मनःसंकल्पतत्कार्यकामतत्कार्यकर्मणां त्रैगुण्यप्रभवत्वात् न गुणत्रयातीतत्वं येन वाक्यशेषविरोधः स्यात् । परस्परविरोधित्वेन विद्यमानद्वंद्वाक्रान्तस्य कर्मफलविषयककामसंकल्पवैकल्यलक्षणा निस्त्रैगुण्यता कथमिति तत्राह — निर्द्वंद्व इति । शीतोष्णसुखदुःखादिद्वंद्वशून्यो भव । तत्र हर्षविषादौ मा कुर्वित्यर्थः । रजस्तमोगुणाभ्यामाक्रान्तविवेकस्य निर्द्वंद्वता कुत इति तत्राह — नित्यसत्त्वस्थ इति । नित्यं सर्वदा रजस्तमोगुणसंबन्धास्पृष्टविशुद्धसत्त्वगुणाश्रितो भव । योगक्षेमासक्तचेतसो नित्यसत्त्वस्थता कथं स्यादित्यत आह — निर्योगक्षेम इति । अप्राप्तप्राप्तियोगः, प्राप्तस्य रक्षणं क्षेमः, तयोः योगक्षेमयोः व्यापृतचित्तो मा भवेत्यर्थः । योगक्षेमासक्तचेतसः श्रेयःप्रतिबन्धकत्वान्मिथोहेतुहेतुमद्भावानिस्त्रैगुण्यादिचतुर्विधसाधनानां प्रमादबाहुल्यात् कथमुक्तार्थसिद्धिरिति तत्राह — आत्मवानिति । परस्परहेतुहेतुमत्त्वेनोक्ते निस्त्रैगुण्यादिपर्यायचतुष्टये ऽप्रमत्तता खल्वात्मवत्ता, तद्वान्भवेत्यर्थः । एवमुक्तरीत्या स्वधर्ममनुतिष्ठतस्तव मुमुक्षोरेष एव परमोपदेश इति भावः ।  
-एवं त्वद्विहितेन परमोपदेशेन वेदोक्तकर्मफले ऽनपेक्षिते यदि तदा ‘प्रक्षालनाद्धि पङ्कस्य दूरादस्पर्शनं वरम्’ इति न्यायानुरोधेन कर्मणां निष्फलात्मकत्वेनाकिंचित्करत्वात्तानि बुद्धिमता न कर्तव्यान्येवेति तत्राह—
+त्रै-गुण्येति ।  
+हे अर्जुन ! पुण्य-पाप-मिश्र-कर्म तत्-फल-हेतूनां सत्त्वादयस् त्रयो गुणा एव त्रैगुण्यम् आद्यन्तवत् संसार एव विषयो  
+येषां वेदानां ते त्रैगुण्य-विषयाः कामि-विषयाः  
+कर्म-काण्ड-भागा वेदाः, पुण्य-पाप–तन्-मिश्र–कर्म तत्-फल-प्रकाशकत्वात् ।  
+तद् अनुरोधेन फलार्थिनां कामिनां तत् तत्-कामोचित-कर्मानुष्ठान-द्वारा  
+तत्-फल-भूतस्य जननमरणत्मकस्य संसारस्य ध्रौव्यात् , तेषां व्यवसायात्मिका  
+बुद्धिः विरलता-पदम् एव भजेद् इत्यर्थः ।  
+तर्हि संसार-निवर्तक-व्यवसायात्मक-बुद्धि-सिद्धये किं कर्तव्यम् इति  
+तत्राह-निस्त्रैगुण्यो भवेति ।  
+नित्य-सत्त्वस्थो भवेति वाक्य-शेष-विरोधः स्याद् इत्य् अपेक्षायां  
+कर्म-फल-विषयक-काम-संकल्प-राहित्यम् एव  
+निस्त्रैगुण्य-शब्देन विवक्ष्यते ।  
+मनः-संकल्प तत्-कार्य-काम तत्-कार्य-कर्मणां त्रैगुण्य-प्रभवत्वात् न गुण-त्रयातीतत्वं येन वाक्य-शेष-विरोधः स्यात् ।  
+परस्पर-विरोधित्वेन विद्यमान-द्वंद्वाक्रान्तस्य  
+कर्म-फल-विषयक-काम-संकल्प-वैकल्य-लक्षणा निस्त्रैगुण्यता  
+कथम् इति तत्राह — निर्द्वंद्व इति ।  
+शीतोष्ण-सुख-दुःखादिद्वं-द्वशून्यो भव ।  
+तत्र हर्ष-विषादौ मा कुर्वित्यर्थः ।  
+रजस्-तमो-गुणाभ्याम् आक्रान्त-विवेकस्य निर्द्वं-द्वता कुत इति तत्राह — नित्य-सत्त्वस्थ इति ।  
+नित्यं सर्वदा रजस्-तमो-गुण–संबन्धास्पृष्ट-विशुद्ध-सत्त्व-गुणाश्रितो भव ।  
+योग-क्षेमासक्त-चेतसो नित्य-सत्त्व-स्थता कथं स्यादित्यत आह — निर्योगक्षेम इति ।  
+अप्राप्त–प्राप्ति-योगः, प्राप्तस्य रक्षणं क्षेमः,  
+तयोः योग-क्षेमयोः व्यापृत-चित्तो मा भवेत्य् अर्थः ।  
+योग-क्षेमासक्त-चेतसः श्रेयः-प्रतिबन्धकत्वान्मिथो-हेतु-हेतुमद्भावानिस् त्रै-गुण्यादि-चतुर्-विध-साधनानां प्रमाद-बाहुल्यात् कथ-मुक्तार्थ-सिद्धिर् इति तत्राह — आत्मवान् इति ।  
+परस्पर-हेतु-हेतुमत्त्वेनोक्ते निस्त्रैगुण्यादि-पर्याय-चतुष्टये ऽप्रमत्तता खल्व् आत्मवत्ता, तद्वान् भवेत्यर्थः ।  
+एवम् उक्त-रीत्या स्वधर्ममनुतिष्ठतस्तव मुमुक्षोर् एष एव परमोपदेश इति भावः ।  
+एवं त्वद्-विहितेन परमोपदेशेन वेदोक्त-कर्म-फले  
+ऽनपेक्षिते यदि तदा ‘प्रक्षालनाद् धि पङ्कस्य दूरादस्पर्शनं वरम्’ इति न्यायानुरोधेन  
+कर्मणां निष्फलात्मकत्वेनाकिंचित्करत्वात्तानि बुद्धिमता  
+न कर्तव्यान्य् एवेति तत्राह—
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> त्रै-गुण्य-विषया वेदा निस्त्रैगुण्यो भवार्जुन।  
+> निर्द्वन्द्वो नित्य-सत्त्वस्थो निर्योग-क्षेम आत्मवान्॥४५॥
+
+वेदाश्चैते गुण-त्रयेणाऽऽवृताः खलु।  
+तत्राऽऽत्म-पर उपनिषद्-भागः सात्त्विकः।  
+तद् इतरश् च भागो यत्र स्वर्गादि-फलदं यागादि कर्म निरूपितं (प्रतिपादितं) स राजसस् तामसश् च।  
+अतस्त्वम् एवं जानीहि वेदाः सुख-दुःखहेतव इति।  
+अतश् च तत्रान्तःकरणं मा व्यापारय कथंचिद् अपि।  
+गुण-त्रयस्यावकाशश् चेतसि केनापि रूपेण न देयः।  
+तथाऽहं ममेति भावनाया अप्य् अवकाशो न देयः।  
+किंतु केवलम् एकम् आत्म-सुखं चेतसि सदा भाषनीयं न क्षणम् अपि विस्मर्तव्यम्॥४५॥
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (विशेष-विचारः)</summary>
+
+**(श्लो. ४२–४५)**
+
+एवं चास्थिर-बुद्धयः कर्म-विशेष-निष्ठाः पुरुषा निःश्रेय-समार्गान् अभिमुखत्वाज्जधन्या एवेति सिद्धम्।  
+यद्यपि तेऽधीतवेदा वेद-विहित-कर्मानुष्ठातारश् च 'स्वर्गएव भोगैश्वर्यातिरेक-पूर्णः परम-पुरुषार्थो नान्यः कश्चनेतोऽधिकोऽस्ति  
+इत्य्-एवं वादिनः प्रतिपदं वेद-वाक्यं प्रमाणत्वेन प्रदर्शयन्तश् च लोके मान्यतां लभन्ते तथाऽपि ते' ज्योतिष्टोमेन स्वर्ग-कामो यजेत, स्वाराज्य-कामो राजसूयेन यजेत,
+
+वायव्यं श्वेतम् आलभेत भूति-कामः, इत्यादि-वाक्येषु दृश्यमानैः स्वर्ग-स्वाराज्यभूत्यादिभी रम्यैः पुष्पैः सुपुष्पितां वेद-वाणीमालोचयन्तः  
+तादृश-पुष्पामोद-भरेणापहत-चेतसोऽत एवाविपश्चितो वेदगूढाभिप्रायमन्यमसंभावयन्तः स्वर्गादि-पुष्पेभ्योऽधिको न कश्चन लाभ इत्य्-एवं मन्यमानाः  
+कामस्वरूपा एव किंतु ते यागादि-कर्म-विशेषासक्ता  
+मोक्ष-मार्गान् अभिमुखा एव ज्ञेयाः।
+
+नन्व् एवं यदि वेद-विहित-कर्मानुष्ठातारोऽपि मोक्ष-मार्गान् अभिमुखास् तर्हि किं वेदेन वञ्चितास् ते।  
+मैवम्।  
+वेदेन ते निःश्रेय-समार्गा-वेक्षण-स्थानं प्रापिताः।  
+तत्र स्थिता अपि यदि ते स्वर्गादि-फल-लब्धास्  
+तावतैव कृतार्थमात्मानं मन्यमाना निःश्रेय-समार्गं नाऽऽलोचयेयुः  
+किंतु तत्र पृष्ठं कृत्वा संसार-मार्गमालोचयेयुस्  
+तर्हि त एव तत्र दोष-भागिनो न तु लेशतोऽपि वेदस् तत्र दोषास्पदम्।  
+न च ते तत्र गता अपि कुतो निःश्रेय-समार्गंन पश्यन्तीति वाच्यम्।  
+स्वर्गादि-भोगम् अत्तानां तेषां तदानीमन्धत्वात्।  
+अत एव च कर्म-विशेष-विधायकस्यापि वेदस्य गूढाभिप्रायस् तदानीं तैर्न ज्ञायते।  
+तथा हि—सांसारिका बद्धा जनात्रिविधाः—तामसा राजसाः सात्त्विकाश् च।  
+प्राधान्येन चाथं व्यपदेशः।  
+वस्तुतः सर्वेऽप्येते गुण-त्रय-युक्ता एव।  
+यदा यो गुणः प्रधानं तदा तद् इतर-द्वयं रूप-स्वानुगुण्येन प्रधानस्य साहाय्यं करोति।  
+तत्र तामसानां बाहुल्येन सत्-कर्मण्य-सत्कर्मणि वा न प्रवृत्तिः।  
+राजसानां बाहुल्येनासत्कर्मणि प्रवृत्तिः।  
+सात्त्विकानां तु प्रायेण सत्कर्मणि प्रवृत्तिः।  
+तत्र च—
+
+> 'ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः।  
+> जघन्य-गुण-वृत्तिस्था अधो गच्छन्ति तामसाः (१४॥१८)॥
+
+तत्र संसार-दृष्ट्या राजसानां तामसानां च वृत्तिर् अमार्गगामिनी।  
+तत्र राजसानां प्रायो नैमित्तिको तामसानां तु नैसर्गिकीत्यन्यत्।  
+तस्याः परिवर्तनं चैवम्—
+
+> अमार्गगामिनी वृत्तिः स्याच्चेन्नैमित्तिकी यदि।  
+> सा निमित्त-वियोगेन पूर्ववन्मार्गगा भवेत्॥  
+> अमार्गगामिनी वृत्तिः स्याच्चेन्नैसर्गिकी यदि।  
+> दुःशका मार्गमानेतुं प्रयत्नातिशयं विना॥ इति।
+
+तत्र कर्म-विशेष-बोधकेन वेदेन स्वर्गादि-फलैः प्रलोभ्या-मार्ग-गामिन्या वृत्तेः सकाशात्तान्प्रच्यान्य कर्म-द्वारोर्ध्वगमनं संपादितम् इति किम् इव नोपकृतम्।  
+ऊर्ध्वं गता एव च निःश्रेय-समार्गावेक्षण-स्थानं प्राप्नुवन्ति।  
+तत्र च स्थिता ये दूरत एव निःश्रेयसमार्गमवेक्षन्ते।  
+निष्काम-कर्मयोगेन (ण) शुद्ध-चित्ताः केवल-सात्त्विकाः स्थिर-प्रज्ञा भवन्ति।  
+यत्र च विद्यमानाव् अपि रजस्-तमो-गुणावकिंचनकारिणौ न सत्त्वस्य साहाय्यं जनयतः स केवल-सात्त्विक उच्यते।  
+अयम् एव निस्त्रैगुण्यः।  
+अङ्गाङ्गि-भावापन्नानां त्रयाणां गुणानां कार्य-कारित्वाभावान् निस्त्रैगुण्यत्वम्।  
+विद्यमाननयोर् अपि रजस्-तमसोः कार्य-कारित्वाभावान् नित्य-सत्त्व-स्थत्वम्।  
+एतेन निरुौगुण्य इति नित्य-सत्त्वस्थ इति च मिथो विरुद्धं भगवता कथमुक्तमित्य् अपास्तम्।  
+निर्द्वंद्वः-सुख-दुःख-शीतोष्णादिद्वं-द्वातीतः।  
+द्वं-द्वातीतत्वं च द्वंद्वसत्त्वेऽपि द्वंद्व-घटकयोः सुख-दुःखाद्योर्यद्वैषम्यं तन्मूलकस्य चित्त-वृत्तौ परिणामस्याभावः।  
+निर्योगक्षेमः—योगक्षोमानुषक्तचित्तवृत्तिशून्यः।  
+आत्मवान्—आत्मैकप्रवणचित्तवृत्तियुतः।
+</details>
 </details>
 </details>
 
@@ -580,3 +1496,25 @@ The Vedas (merely) relate to the effects of the three qualities; do you, O Argun
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P145]] SLOKAM 45  
+त्रैगुण्यविषया वेदा निस्त्रैगुण्यो भवार्जुन।  
+निर्द्वन्द्वो नित्यसत्त्वस्थो निर्योगक्षेम आत्मवान्॥  
+traiguNyavishayA vedA nistraiguNyo bhava arjuna ।  
+nirdvandvo nityasattvastho niryogakshema AtmavAn ॥  
+Meaning:  
+
+The VedAs belong to the realm of three guNas. Therefore Arjuna, you transcend the three guNas.
+
+Comments: The essential condition for practicing karma yoga is an intellect directed towards one ideal with determination. Otherwise thoughts run in all directions dragged by desires towards innumerable goals. Such people even if they are well versed in Vedas look upon the scriptural texts only as the gateway to heaven or to a better life on this earth and exhaust their intellectual skills in flowery speeches to prove their ends. That is why KrshNa calls the VedAs, meaning the karma kANDa, as being traiguNyavishayA: and asks Arjuna to transcend the three guNas.
+
+traiguNyavishayA: - The VedAs have the three guNas as their objective because they prescribe desire oriented rituals for those who are influenced by three guNas. Veda is beneficial to mankind and is not misleading. That is not what is meant here. But the VedAs do good to humanity by teaching them the right actions suitable for the respective guNas that influence humans. They provide the directive for righteous action without which those under the influence of rajas and tamas will indulge in unrighteous action to satisfy their desires. Hence KrshNa says that the VedAs are concerned with guNas. [[P146]] nistraiguNyo bhava - transcends the guNas.
+
+Everyone has all the three guNas of which the body, mind and intellect is made of. Even the ego is the product of the three guNas and hence to transcend the guNas means not to identify one self with body, mind and intellect and transcend the ego. First step towards transcending the guNas would be to increase sattva so that rajas and tamas will be reduced to minimum and then the sattva should be purified so that the ego shrinks to nothing. This is what is advised by KrshNa in the next line.
+
+nityasattva: - KrshNa advises Arjuna to acquire sattva in abundance so that the activities of the other two guNas are reduced to a minimum. Suddhasattva is described as white in colour, while rajas is red and tamas is black. Hence the word Arjuna is used here instead of pArtha, kaunteya etc., as the word means white.
+
+nirdvandva: - to be free from the pairs of opposites, viz. joy and sorrow, loss and gain, love and hatred etc. These arise from desire motivated actions. To be free from desire is to get free from the dvandvAs. How this is achieved is by being, niryogakshema - not worrying about acquiring anything or to protect them. Yoga is acquisition and kshema is the protection of what was acquired. This could only be done by being, AtmavAn - by being established in the self. How this can be achieved is the subject matter of the rest of the chapter.
+</details>

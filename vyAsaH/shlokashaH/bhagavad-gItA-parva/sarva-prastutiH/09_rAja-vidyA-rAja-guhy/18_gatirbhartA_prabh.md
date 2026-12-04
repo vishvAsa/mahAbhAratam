@@ -16,9 +16,11 @@ title = "18 गतिर्भर्ता प्रभुः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/18_gatirbhartA_prabh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 गतिर्भर्ता प्रभुः साक्षी निवासः शरणं सुहृत्।  
 प्रभवः प्रलयः स्थानं निधानं बीजमव्ययम्॥9.18॥
+</details>
 </details>
 
 </div>
@@ -26,26 +28,502 @@ title = "18 गतिर्भर्ता प्रभुः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/18_gatirbhartA_prabh.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.18॥ गम्यत इति **गतिः;** तत्र तत्र प्राप्यस्थानम् इत्यर्थः। **भर्ता** धारयिता; **प्रभुः** शासिता; **साक्षी** साक्षाद् द्रष्टा; **निवासः** वासस्थानं च वेश्मादि; **शरणम्** इष्टस्य प्रापकतया अनिष्टस्य निवारणतया समाश्रयणीयश् चेतनः शरणम्; स च अहम् एव **सुहृत्** हितैषी; प्रभवप्रलयस्थानं यस्य कस्य यत्र कुत्रचित् प्रभवप्रलययोर् यत् स्थानं तद् अहम् एव। **निधानं** निधीयत इति निधानम् उत्पाद्यम् उपसंहार्यं च अहम् एव इत्यर्थः। **अव्ययं बीजं** तत्र तत्र व्ययरहितं यत् कारणं तद् अहम् एव।
-</details>
+॥9.18॥ गम्यत इति **गतिः;** तत्र तत्र प्राप्य-स्थानम् इत्य् अर्थः।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥9.18॥ गतिशब्दस्याग्र्यप्रायन्यायेन द्रव्यपरत्वौचित्यान्नात्र भावार्थपरत्वमित्यभिप्रायेण स्थानपरत्वमाह -- गम्यत इतीति। सर्वजनसाधारणेषु अर्थेषु निर्दिश्यमानेषु तन्मध्ये स्त्रीविशेषमात्रप्रतिसम्बन्धिपदार्थो न वक्तुमुचितः; धारणार्थत्वं च बिभर्तिधातोः प्रसिद्धमित्यभिप्रायेणाहभर्ता धारयितेति। प्रभुशब्दस्यात्र प्रभूततामात्रपरत्वेजगतः इत्यनेनान्वयो न स्यादित्यभिप्रायेणाहशासितेति। साक्षाद्द्रष्टेति -- साक्षाद्द्रष्टरि सञ्ज्ञायाम् \[अष्टा.5।2।91\] इति हि साक्षिशब्दोऽनुशिष्यते। वासस्थानमिति -- अत्र भावादिपरत्वानौचित्यादधिकरणार्थोऽयं घञिति भावः। गतिशब्देन पौनरुक्त्यनिरासायोक्तंवेश्मादीति। गतिशब्दस्तु स्वर्गपृथिव्यादिगन्तव्यदेशपर उक्तः; तत्तद्देशानुभाव्यभोग्यपरो वा। शरणशब्दस्यात्र निवासशब्दनिर्दिष्टगृहाद्यचेतनपरत्वव्युदासायाहइष्टस्येति। इष्टप्राप्त्यनिष्टनिवारणयोर्यथेच्छं प्रत्येकसमुदायाभ्यामन्वयः। शरणं गृहरक्षित्रोः \[अमरः3।3।52\] इति पाठादत्र रक्षितृपरः शरणशब्दः। हितैषीति
--- शोभनहृदययुक्तो हि सुहृत्; शोभनत्वं च हृदयस्य हितगोचरत्वमिति
-भावः। यस्यकस्यचिदिति -- न केवलं ब्रह्मादेरव्यक्तादेर्वा यदुत्पत्तिप्रलयस्थानमित्यभिप्रायः। प्रभवः इति व्यस्तं परोक्तं पाठान्तरमप्रसिद्धेरनार्जवाच्चानादृतम्। प्रभवप्रलयस्थानम् इति प्रसक्तत्वात् तत्र यत्प्रभवति; यच्च प्रलीयते; तदत्र निधानशब्देन विवक्षितमित्यभिप्रायेणाहनिधीयते इति निधानमिति। कर्मार्थोऽयं ल्युट्प्रत्ययः। एतेन निधानशब्दस्य प्रलयस्थानविशेषणत्वेन अव्याकृतपरत्वयोजना निरस्ता। प्रभवप्रलयस्थानं,इत्यस्योपादानविवक्षायां बीजशब्दः कारणमात्रपरः तस्योपादानपरत्वविवक्षायां बीजाधारक्षित्यादिदेशपरः पूर्व इत्यभिप्रायेणाहतत्रतत्रेति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-9.18 'Gaith' means that which is reached. The meaning is that it is the place to be reached from everywhere. The 'supporter' is one who props. The 'ruler' is one who rules. The 'witness' is one who sees directly. The 'abode' is that where one dwells in as in a house etc. The 'refuge' is the intelligent being wh has to be sought, as he leads one to the attainment of desirable things and avoidance of evils. A 'friend' is one who wishes well. The 'base' is that place in which origin and dissolution takes place. I alone am that 'Nidhana', that which is preserved. What comes into being and is dissolved is Myself. The imperishable seed is that exhaustless cause everywhere. I alone am that.
+'Gaith' means that which is reached. The meaning is that it is the place to be reached from everywhere.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥9.18॥ गति-शब्दस्याग्र्य-प्राय-न्यायेन द्रव्य-परत्वौचित्यान् नात्र भावार्थ-परत्वम् इत्य् अभिप्रायेण स्थान-परत्वम् आह -- **गम्यत इतीति**।
+</details>
+</details>
+
+**भर्ता** धारयिता;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The 'supporter' is one who props.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सर्व-जन-साधारणेष्व् अर्थेषु निर्दिश्यमानेषु तन्-मध्ये स्त्री-विशेष-मात्र-प्रति-सम्बन्धि-पदार्थो न वक्तुम् उचितः;  
+धारणार्थत्वं च बिभर्ति-धातोः प्रसिद्धम् इत्य् अभिप्रायेणाह -- **भर्ता धारयितेति**।
+</details>
+</details>
+
+**प्रभुः** शासिता;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The 'ruler' is one who rules.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रभु-शब्दस्यात्र प्रभूतता-मात्र-परत्वे "**जगतः**" इत्य् अनेनान्वयो न स्याद् इत्य् अभिप्रायेणाह -- **शासितेति**।
+</details>
+</details>
+
+**साक्षी** साक्षाद् द्रष्टा;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The 'witness' is one who sees directly.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**साक्षाद्-द्रष्टेति** --  
+"साक्षाद्-द्रष्टरि सञ्ज्ञायाम्" \[अष्टा. 5।2।91\] इति हि साक्षि-शब्दो ऽनुशिष्यते।
+</details>
+</details>
+
+**निवासो** वास-स्थानं च वेश्मादि;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The 'abode' is that where one dwells in as in a house etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**वास-स्थानम्** इति -- अत्र भावादि-परत्वानौचित्याद् अधिकरणार्थो ऽयं घञ् इति भावः।  
+गति-शब्देन पौनरुक्त्य-निरासायोक्तं -- **वेश्मादीति**।  
+गति-शब्दस् तु स्वर्ग-पृथिव्यादि-गन्तव्य-देश-पर उक्तः; तत्तद्-देशानुभाव्य-भोग्य-परो वा।
+</details>
+</details>
+
+**शरणम्** इष्टस्य प्रापकतया, अनिष्टस्य निवारणतया समाश्रयणीयश् चेतनः शरणम्; स चाहम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The 'refuge' is the intelligent being wh has to be sought, as he leads one to the attainment of desirable things and avoidance of evils.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+शरण-शब्दस्यात्र निवास-शब्द-निर्दिष्ट-गृहाद्य्-अचेतन-परत्व-व्युदासायाह -- **इष्टस्येति**।  
+इष्ट-प्राप्त्य्-अनिष्ट-निवारणयोर् यथेच्छं प्रत्येक-समुदायाभ्याम् अन्वयः।  
+"शरणं गृह-रक्षित्रोः" \[अमरः 3।3।52\] इति पाठाद् अत्र रक्षितृ-परः शरण-शब्दः।
+</details>
+</details>
+
+**सुहृत्** हितैषी;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+A 'friend' is one who wishes well.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**हितैषीति** -- शोभन-हृदय-युक्तो हि सुहृत्;  
+शोभनत्वं च हृदयस्य हित-गोचरत्वम् इति भावः।
+</details>
+</details>
+
+**प्रभव-प्रलय-स्थानं** यस्य कस्यचिद् यत्र कुत्रचित् प्रभव-प्रलययोर् यत् स्थानं, तद् अहम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The 'base' is that place in which origin and dissolution takes place.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**यस्य कस्यचिद्** इति -- न केवलं ब्रह्मादेर् अव्यक्तादेर् वा यद् उत्पत्ति-प्रलय-स्थानम् इत्य् अभिप्रायः।  
+"प्रभवः" इति व्यस्तं परोक्तं पाठान्तरम् अप्रसिद्धेर् अनार्जवाच् चानादृतम्।
+</details>
+</details>
+
+**निधानं** निधीयत इति निधानम्; उत्पाद्यम् उपसंहार्यं चाहम् एवेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I alone am that 'Nidhana', that which is preserved. What comes into being and is dissolved is Myself.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रभव-प्रलय-स्थानम् इति प्रसक्तत्वात् तत्र यत् प्रभवति यच् च प्रलीयते तद् अत्र निधान-शब्देन विवक्षितम् इत्य् अभिप्रायेणाह -- **निधीयत इति निधानम्** इति।  
+कर्मार्थो ऽयं ल्युट्-प्रत्ययः।  
+एतेन निधान-शब्दस्य प्रलय-स्थान-विशेषणत्वेन अव्याकृत-परत्व-योजना निरस्ता।
+</details>
+</details>
+
+**अव्ययं बीजं** तत्र तत्र व्यय-रहितं यत् कारणं, तद् अहम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The imperishable seed is that exhaustless cause everywhere. I alone am that.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"प्रभव-प्रलय-स्थानम्" इत्य् अस्योपादान-विवक्षायां बीज-शब्दः कारण-मात्र-परः;  
+तस्योपादान-परत्व-विवक्षायां बीजाधार-क्षित्यादि-देश-परः पूर्व इत्य् अभिप्रायेणाह -- **तत्र तत्रेति**।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘(I am) the Way, the Prop (or Spouse), the Master, the Witness, the Abode, the Refuge, the Friend; the Seat of evolution and dissolution, the Deposit, and the Imperishable Seed.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P41]] Sloka 9.18 9.18
+
+गतिर्भर्ता  
+गतिर्भर्ता प्रभुः  
+प्रभुः  
+प्रभुः साक्षी  
+साक्षी  
+साक्षी निवासः  
+निवासः  
+निवासः शरणं  
+शरणं  
+शरणं सुहृत्  
+सुहृत्  
+सुहृत् ।  
+प्रभवः  
+प्रभवः प्रलयः  
+प्रलयः  
+प्रलयः स्थानंस्  
+थानंस्  
+थानं निधानं  
+निधानं  
+निधानं बीजमव्य  
+यम्  
+बीजमव्य  
+यम् ।।।।।।।। 18 ॥  
+18 ॥  
+गति: I am the place to be attained भर्ता supporter प्रभु: controller साक्षी one who sees everything  
+directly निवास: place of residence शरणं the means सुहृत् well wisher प्रभव प्रलय स्थानं place where  
+creation and dissolution happens निधानम् that which is created and withdrawn unto and अव्य  
+यं  
+बीजम् I am only the immutable cause.  
+गम्यत  
+गम्यत इति  
+इति  
+इति गतिः  
+गतिः  
+गतिः - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र प्राप्यस्थानम्  
+प्राप्यस्थानम्  
+प्राप्यस्थानम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । भर्ता  
+भर्ता  
+भर्ता धारयिता  
+धारयिता  
+धारयिता, , , , प्रभुः  
+प्रभुः  
+प्रभुः - शासिता  
+शासिता  
+शासिता, , , , साक्षी  
+साक्षी  
+साक्षी - साक्षाद्  
+साक्षाद्  
+साक्षाद् द्रष्ट  
+ाद्रष्टाद्रष्टाद्रष्टा, , , , निवासः  
+निवासः  
+निवासः -  
+वासस्थानं  
+वासस्थानं वेश्मादि  
+वेश्मादि  
+वेश्मादि, , , , शरणम्  
+शरणम्  
+शरणम् - इष्टस्  
+य  
+इष्टस्  
+य प्रापकतया  
+प्रापकतया  
+प्रापकतया अनिष्टस्  
+य  
+अनिष्टस्  
+य निवारणतया  
+निवारणतया  
+निवारणतया च समाश्रयणीयः  
+समाश्रयणीयः  
+समाश्रयणीयः चेतनः  
+चेतनः  
+चेतनः शरणम्  
+शरणम्  
+शरणम्, , , , स च अहम्  
+अहम्  
+अहम् एव  
+एव  
+। सुहृत्  
+सुहृत्  
+सुहृत् - हितैषी  
+हितैषी  
+हितैषी, , , , प्रभवप्रलयस्थानं  
+प्रभवप्रलयस्थानं  
+प्रभवप्रलयस्थानं - यस्य  
+यस्य  
+यस्य कस्य  
+कस्य  
+कस्यचित्  
+चित्  
+चित् यत्रयत्रयत्रयत्र कुत्रचित्  
+कुत्रचित्  
+कुत्रचित् उत्पत्ति  
+उत्पत्ति  
+उत्पत्तिप्रलययोः  
+प्रलययोः  
+प्रलययोः यत्  
+यत्  
+यत् स्थानंस्  
+थानंस्  
+थानं, तद्  
+तद्  
+तद् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव । निधानं  
+निधानं  
+निधीयत  
+निधीयत इति  
+इति  
+इति निधानम्  
+निधानम्  
+निधानम्, उत्पा  
+उत्पा  
+उत्पाद्यम्द्यम्द्यम्द्यम् उपसंहार्यं  
+उपसंहार्यं  
+उपसंहार्यं च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । अव्य  
+यं  
+अव्य  
+यं बीजं  
+बीजं  
+बीजं - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र व्य  
+यरहितंव्य  
+यरहितं यत्  
+यत्  
+यत् कारणं  
+कारणं  
+कारणं तद्  
+तद्  
+तद् अहम्  
+अहम्  
+एव  
+एव ।  
+गम्यत  
+गम्यत इति  
+इति  
+इति गतिः  
+गतिः  
+गतिः - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र प्राप्यस्थानम्  
+प्राप्यस्थानम्  
+प्राप्यस्थानम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Th  
+
+Th The place e place e place which is attained is gati. Whatever is the which is attained is gati. Whatever is the place to be attained place to be attained from where ever from where ever from where ever. This can be This can be
+
+This can be स्वस्वस्वस्वर्गर्गर्गर्ग, , , , पृथिवी  
+पृथिवी  
+पृथिवी etc.  
+
+etc.
+
+Page 41 of 88
+
+[[P42]] भता  
+भर्ता  
+भर्ता धारयिता  
+धारयिता  
+धारयिता, , , , प्रभुः  
+प्रभुः  
+प्रभुः - शासिता  
+शासिता  
+शासिता, , , , साक्षी  
+साक्षी  
+साक्षी - साक्षाद्  
+साक्षाद्  
+साक्षाद् द्रष्ट  
+ाद्रष्टाद्रष्टाद्रष्टा, , , , निवासः  
+निवासः  
+निवासः - वासस्थानं  
+वासस्थानं  
+वासस्थानं वेश्मादि  
+वेश्मादि  
+वेश्मादि, , , , - One who supports is  
+
+One who supports is
+
+One who supports is भर्ता  
+भर्ता  
+भर्ता. . . .  
+
+Prabhu means one who commands or rules.
+
+Prabhu means one who commands or rules. साक्षी  
+साक्षी  
+साक्षी is one who sees everything directly and  
+
+is one who sees everything directly and immediately.
+
+immediately. निवास  
+निवास  
+निवास: means place o  
+
+: means place o : means place of f residence residence residence such as house etc. I am only all these.
+
+such as house etc. I am only all these.
+
+शरणम्  
+शरणम् - इष्टस्  
+य  
+इष्टस्  
+य प्रापकतया  
+प्रापकतया  
+प्रापकतया अनिष्टस्  
+य  
+अनिष्टस्  
+य निवारणतया  
+निवारणतया  
+निवारणतया च समाश्रयणीयः  
+समाश्रयणीयः  
+समाश्रयणीयः चेतनः  
+चेतनः  
+चेतनः शरणम्  
+शरणम्  
+शरणम्, , , , स च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव – An intelligent  
+
+An intelligent being who is to be resorted to for attaining the desirables and getting rid of the undesirables is
+
+शरण  
+शरणम्म्म्म्. I am only such a person.  
+
+. I am only such a person.
+
+सुहृत्  
+सुहृत् - हितैषी  
+हितैषी  
+हितैषी, , , , प्रभवप्रलयस्थानं  
+प्रभवप्रलयस्थानं  
+प्रभवप्रलयस्थानं - यस्य  
+यस्य  
+यस्य कस्यचित्  
+कस्यचित्  
+कस्यचित् यत्रयत्रयत्रयत्र कुत्रचित्  
+कुत्रचित्  
+कुत्रचित् उत्पत्तिप्रलययोः  
+उत्पत्तिप्रलययोः  
+उत्पत्तिप्रलययोः यत्  
+यत्  
+यत् स्थानंस्  
+थानंस्  
+थानं, , , , तद्  
+तद्  
+तद् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव – सुहृत्  
+सुहृत्  
+
+means a well wisher. For which ever object whatever is the place of origin and destruction, I am only that.
+
+निधा  
+निधानंनंनंनं निधीयत  
+निधीयत  
+निधीयत इति  
+इति  
+इति निधानम्  
+निधानम्  
+निधानम्, , , , उत्पाद्यम्  
+उत्पाद्यम्  
+उत्पाद्यम् उपसंहार्यं  
+उपसंहार्यं  
+उपसंहार्यं च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । अव्य  
+यं  
+अव्य  
+यं बीजं  
+बीजं  
+बीजं - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र व्य  
+यरहितंव्य  
+यरहितं यत्  
+यत्  
+यत् कारणं  
+कारणं  
+तद्  
+तद् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव – निधानम्  
+निधानम्  
+निधानम् means that which is deposited  
+
+means that which is deposited
+
+means that which is deposited निधीयते  
+निधीयते  
+निधीयते इति  
+इति  
+इति निधानम्  
+निधानम्  
+निधानम्. Means that which is  
+
+. Means that which is created and withdrawn created and withdrawn unto unto unto, I am only that. Everywher , I am only that. Everywher , I am only that. Everywhere whatever is the cause which is e whatever is the cause which is immutable, I am only that.
+
+गम्यत इति गतिः - तत्र तत्र प्राप्यस्थानम् इत्यर्थः – गति word has several meanings such as गमनम्, अवसान, स्  
+थान and so on and here according to context whatever is the place of attainment through any  
+
+means, I am only that is what Krishna is telling.
+
+भर्ता धारयिता, प्रभुः - शासिता, साक्षी - साक्षाद् द्रष्ट  
+ा, निवासः - वासस्थानं वेश्मादि, - The word भर्ता does not  
+mean husband here (like भर्ता-भार्या) as it is used here in the sense of being common all beings.  
+So as per the धातु बिभर्ति the well known meaning of धारयिता is to be taken as the meaning here.  
+शरणम् - इष्टस्  
+य प्रापकतया अनिष्टस्  
+य निवारणतया च समाश्रयणीयः चेतनः शरणम्, स च अहम् एव – The word गति:  
+was given the meaning of ‘place to be attained’ and निवास: as the place of residence. So शरणम्  
+is in the sense of protector as per शरणं गृहरक्षित्रो:.  
+सुहृत् - हितैषी, प्रभवप्रलयस्थानं - यस्य कस्यचित् यत्र कुत्रचित् उत्पत्तिप्रलययोः यत् स्थानं, तद् अहम् एव । निधानं  
+निधीयत इति निधानम्, उत्पाद्यम् उपसंहार्यं च अहम् एव इत्यर्थः । अव्य  
+यं बीजं - तत्र तत्र व्य  
+यरहितं यत् कारणं तद् अहम्  
+एव – निधानम् means whatever is created and whatever gets merged – उत्पाद्य, उपसंहार्य.  
+
+Page 42 of 88 [[P43]] Sloka
 </details>
 </details>
 
@@ -54,6 +532,17 @@ title = "18 गतिर्भर्ता प्रभुः"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/18_gatirbhartA_prabh.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥9.18॥ --,**गतिः** कर्म-फलम्; **भर्ता** पोष्टा; **प्रभुः** स्वामी; **  
+साक्षी** प्राणिनां कृताकृतस्य; **निवासः** यस्मिन् प्राणिनो निवसन्ति; **शरणम्** आर्तानाम्; प्रपन्नानाम् आर्ति-हरः।  
+**सुहृत्** प्रत्य्-उपकारानपेक्षः सन् उपकारी; **प्रभवः** उत्पत्तिः जगतः; **प्रलयः** प्रलीयते अस्मिन् इति; तथा **स्थानं** तिष्ठति अस्मिन् इति; **निधानं**  
+निक्षेपः कालान्तरोपभोग्यं प्राणिनाम्; **बीजं**  
+प्ररोह-कारणं प्ररोहधर्मिणाम्; **अव्ययं** यावत्संसार-भावित्वात् अव्ययम्; न हि अबीजं किञ्चित् प्ररोहति नित्यं च प्ररोह-दर्शनात् बीज-संततिः न व्येति इति गम्यते॥  
+किञ्च --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥9.18॥ --,**गतिः** कर्मफलम्; **भर्ता** पोष्टा; **प्रभुः** स्वामी; **साक्षी** प्राणिनां कृताकृतस्य; **निवासः** यस्मिन् प्राणिनो निवसन्ति; **शरणम्** आर्तानाम्; प्रपन्नानामार्तिहरः। **सुहृत्** प्रत्युपकारानपेक्षः सन् उपकारी; **प्रभवः** उत्पत्तिः जगतः; **प्रलयः** प्रलीयते अस्मिन् इति; तथा **स्थानं** तिष्ठति अस्मिन् इति; **निधानं** निक्षेपः कालान्तरोपभोग्यं प्राणिनाम्; **बीजं** प्ररोहकारणं प्ररोहधर्मिणाम्; **अव्ययं** यावत्संसारभावित्वात् अव्ययम्; न हि अबीजं किञ्चित् प्ररोहति नित्यं च प्ररोहदर्शनात् बीजसंततिः न व्येति इति गम्यते॥ किञ्च --,
@@ -108,58 +597,123 @@ continuity of the seed never ends. Further,
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.18॥ गतिर्मुक्तिप्राप्यं स्थानम्। भर्ता कर्मफलदानेन पोषकः। प्रभुः
-अन्तर्यामी। साक्षी कृताकृतावेक्षकः। निवसन्त्यस्मिन्निति निवास आश्रयो
-यजमानादिः। शरणं रक्षकः। सुहृदुपकारमनपेक्ष्योपकर्ता। प्रभव
-उत्पत्तिस्थानम्। प्रलयो लयस्थानम्। स्थानं स्थितिस्थानम्। निधानं
-कर्मफलसमर्पणस्थानम्। कालान्तरे फलप्रसवार्थं बीजं प्ररोहकारणं
-प्ररोहधर्मिणाम्। अव्ययं यावत्संसारभावित्वात्।
+॥9.18॥ गतिर्मुक्तिप्राप्यं स्थानम्।  
+भर्ता कर्म-फल-दानेन पोषकः।  
+प्रभुः
+अन्तर्यामी।  
+साक्षी कृताकृतावेक्षकः।  
+निवसन्त्यस्मिन्निति निवास आश्रयो
+यजमानादिः।  
+शरणं रक्षकः।  
+सुहृद्-उपकारमनपेक्ष्योपकर्ता।  
+प्रभव
+उत्पत्ति-स्थानम्।  
+प्रलयो लय-स्थानम्।  
+स्थानं स्थिति-स्थानम्।  
+निधानं
+कर्म-फल-समर्पण-स्थानम्।  
+कालान्तरे फल-प्रसवार्थं बीजं प्ररोह-कारणं
+प्ररोहधर्मिणाम्।  
+अव्ययं यावत्-संसार-भावित्वात्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.18॥ किंच गतिः कर्मणः साक्षात्परंपरया च फलं स्वर्गादि। भर्ता
-कर्मफलप्रदानेन पोषणकर्ता। प्रभुः सर्वस्य नियन्ता स्वामीतियावत्। साक्षी
-प्राणिनां शुभाशुभयोः पक्षपातविनिर्मुक्तमनुद्रष्टा। निवसन्ति
-प्राणिनोऽस्मिन्निवासः। प्राणिवासस्थानमित्यर्थः। निवसन्ति भोगाय
-प्राणिनेऽस्मिन्निति निवासो भोगस्थानमिति वा। शीर्यते दुःखखस्मिन्निति
-शरणमार्तानां मत्प्रपन्नानां पीडाहारः। सुहृत्प्रत्युपकारनिरपेक्षः
-सन्नुपकारकर्ता। प्रभवनमिति प्रभव उत्पत्तिः। प्रलीयते विश्वमस्मिन्निति
-प्रलयः। यद्वा प्रकर्षेण भवत्यनेनेति प्रभवः स्त्रष्टा। प्रलीयतेऽनेनेति
-प्रलयः संहर्ता। भाष्यस्योपलक्षणार्थत्वादविरोधः। तिष्ठत्यस्मिन्स्थितिकाले
-विश्वमिति स्थानम्। निधीयते निक्षिप्यते कालान्तरोपभोग्यं प्राणिनां
-कर्मफलमस्मिन्निति निधानं शङ्खपद्मदिनिधिर्वा। भाष्यं
-तूपलक्षणार्थमित्युक्तमेव। बीजं प्ररोहधार्मिणां वस्तूनां प्ररोहकारणम्।
-अव्ययं यावत्संसारभावित्वात्। नह्यबीजं किंचित्प्ररोहति।
-प्ररोहदर्शनाद्वीजसंततेर्नित्यत्वमिति गम्यते। अव्ययमविनाशि नतु
-व्रीह्यदिबीजवद्विनश्वरमिति वा। आचार्यैस्तु बीजशब्देन जगद्वीजस्य ब्रह्मण
-उपादाने तु अव्यपदस्योपपन्नत्वेन सुगमत्वात्। ब्रह्मणः परमकारणतया
-उक्त्वाच्चायं पक्ष उपेक्षिति इति ध्येयम्। गत्यादिकं सर्वमहमेवेत्यर्थः।
+॥9.18॥ किंच गतिः कर्मणः साक्षात् परंपरया च फलं स्वर्गादि।  
+भर्ता
+कर्म-फल-प्रदानेन पोषण-कर्ता।  
+प्रभुः सर्वस्य नियन्ता स्वामीतियावत्।  
+साक्षी
+प्राणिनां शुभाशुभयोः पक्ष-पातविनिर्मुक्तमनुद्रष्टा।  
+निवसन्ति
+प्राणिनो ऽस्मिन्निवासः।  
+प्राणि-वास-स्थानम् इत्यर्थः।  
+निवसन्ति भोगाय
+प्राणिनेऽस्मिन्निति निवासो भोग-स्थानम् इति वा।  
+शीर्यते दुःखखस्मिन्निति
+शरणम् आर्तानां मत्-प्रपन्नानां पीडाहारः।  
+सुहृत् प्रत्य्-उपकार-निरपेक्षः
+सन्नुपकार-कर्ता।  
+प्रभवनम् इति प्रभव उत्पत्तिः।  
+प्रलीयते विश्वमस्मिन्निति
+प्रलयः।  
+यद् वा प्रकर्षेण भवत्यनेनेति प्रभवः स्त्रष्टा।  
+प्रलीयते ऽनेनेति
+प्रलयः संहर्ता।  
+भाष्यस्योपलक्षणार्थत्वाद् अविरोधः।  
+तिष्ठत्य् अस्मिन् स्थिति-काले
+विश्वम् इति स्थानम्।  
+निधीयते निक्षिप्यते कालान्तरोपभोग्यं प्राणिनां
+कर्मफलमस्मिन्निति निधानं शङ्खपद्मदि निधिर् वा।  
+भाष्यं
+तूपलक्षणार्थमित्य् उक्तम् एव।  
+बीजं प्ररोह-धार्मिणां वस्तूनां प्ररोह-कारणम्।
+अव्ययं यावत्-संसार-भावित्वात्।  
+नह्य् अबीजं किंचित्प्ररोहति।
+प्ररोह-दर्शनाद् वीज-संततेर् नित्यत्वम् इति गम्यते।  
+अव्ययम् अविनाशि न तु
+व्रीह्यदिबीजवद् विनश्वरम् इति वा।  
+आचार्यैस् तु बीज-शब्देन जगद्-वीजस्य ब्रह्मण
+उपादाने तु अव्यपदस्योपपन्नत्वेन सुगमत्वात्।  
+ब्रह्मणः परम-कारणतया
+उक्त्वाच् चायं पक्ष उपेक्षिति इति ध्येयम्।  
+गत्य्-आदिकं सर्वम् अहम् एवेत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.18॥ किंच -- गम्यत इति गतिः कर्मफलंब्रह्मा विश्वसृजो धर्मो
-महानव्यक्तमेव च। उत्तमां सात्त्विकीमेतां गतिमाहुर्मनीषिणः इत्येवं
-मन्वाद्युक्तम्। भर्ता पोष्टा सुखसाधनस्यैव दाता। प्रभुः स्वामी
-मदीयोऽयमिति स्वीकर्ता। साक्षी सर्वप्राणिनां शुभाशुभद्रष्टा।
-निवसन्त्यस्मिन्निति निवासो भोगस्थानम्। शीर्यते दुःखमस्मिन्निति शरणम्।
-प्रपन्नानामार्तिहृत्। सुहृत् प्रत्युपकारानपेक्षः सन्नुपकारी। प्रभव
-उत्पत्तिः प्रलयो विनाशः स्थानं स्थितिः। यद्वा प्रकर्षेण भवन्त्यनेनेति
-प्रभवः स्रष्टा। प्रकर्षेण लीयन्तेनेनेति प्रलयः संहर्ता।
-तिष्ठन्त्यस्मिन्निति स्थानमाधारः। निधीयते निक्षिप्यते तत्कालभोगायोग्यतया
-कालान्तरोपभोग्यं वस्त्वस्मिन्निति निधानं सूक्ष्मरूपसर्ववस्त्वधिकरणं
-प्रलयस्थानमिति यावत्। शङ्खपद्मादिनिधिर्वा बीजमुत्पत्तिकारणम्।
-अव्ययमविनाशि। नतु व्रीह्यादिवद्विनश्वरं तेनानाद्यनन्तं यत्कारणं
-तदप्यहमेवेति पूर्वेणैव संबन्धः।
+॥9.18॥ किंच -- गम्यत इति गतिः कर्म-फलं-ब्रह्मा विश्वसृजो धर्मो
+महानव्यक्तम् एव च।  
+उत्तमां सात्त्विकीमेतां गति-माहुर् मनीषिणः इत्य्-एवं
+मन्वाद्युक्तम्।  
+भर्ता पोष्टा सुख-साधनस्यैव दाता।  
+प्रभुः स्वामी
+मदीयोऽयमिति स्वीकर्ता।  
+साक्षी सर्व-प्राणिनां शुभाशु भद्रष्टा।
+निवसन्त्यस्मिन्निति निवासो भोग-स्थानम्।  
+शीर्यते दुःखमस्मिन्निति शरणम्।
+प्रपन्नानामार्तिहृत्।  
+सुहृत् प्रत्य्-उपकारानपेक्षः सन्नुपकारी।  
+प्रभव
+उत्पत्तिः प्रलयो विनाशः स्थानं स्थितिः।  
+यद् वा प्रकर्षेण भवन्त्यनेनेति
+प्रभवः स्रष्टा।  
+प्रकर्षेण लीयन्तेनेनेति प्रलयः संहर्ता।
+तिष्ठन्त्यस्मिन्निति स्थानम् आधारः।  
+निधीयते निक्षिप्यते तत्काल-भोगायोग्यतया
+कालान्तरोपभोग्यं वस्त्वस्मिन्निति निधानं  
+सूक्ष्म-रूपसर्ववस्त्व् अधिकरणं
+प्रलय-स्थानम् इति यावत्।  
+शङ्ख-पद्मादि-निधिर् वा बीजम् उत्पत्ति-कारणम्।
+अव्ययम् अविनाशि।  
+न तु व्रीह्य्-आदिवद्विनश्वरं तेनानाद्य्-अनन्तं यत्कारणं
+तद् अप्य् अहम् एवेति पूर्वेणैव संबन्धः।
 </details>
-
 
 <details><summary>रामरायः - १८</summary>
 
-गतिरिति। अत्र जगतः इति पूर्वश्लोकस्थस्य पदस्यानुवृत्तिः। जगतो गतिरहम् , जगतो भर्ताऽहमित्याद्यूह्यम्। साक्षी साक्षाद्द्रष्टा। कृतं सत्कर्म, अकृतं दुष्कर्म। यद्वा कृतं विहितम् , अकृतम् अविहितम्। कृतं चाकृतं च कृताकृते, तयोः समाहारः कृताकृतं तस्य। कृताकृतयोरित्यर्थः। निवासो निलयः। निवसन्त्यस्मिन्निति निवासः। प्रभवत्यस्मादिति प्रभवः उपादानम्। प्रभवस्थानप्रलय- शब्दैः सृष्टिस्थितिलयहेतुत्वमुच्यते। अव्ययं यावत्संसारमविनाशीत्यर्थः। अबीजं बीजरहितं किञ्चित् सस्यादि न हि प्ररोहति। प्ररोहदर्शनादिति। संसाररूपाङ्कुरस्येति भावः। बीजसन्ततिः पुण्यपापादिलक्षणकर्मसन्ततिरिति भावः। न व्येति व्ययं नैति।  
+गतिर् इति।  
+अत्र जगतः इति पूर्वश्लोकस्थस्य पदस्यानुवृत्तिः।  
+जगतो गतिर् अहम् , जगतो भर्ताऽहमित्याद्यूह्यम्।  
+साक्षी साक्षाद्-द्रष्टा।  
+कृतं सत्कर्म, अकृतं दुष्कर्म।  
+यद् वा कृतं विहितम् , अकृतम् अविहितम्।  
+कृतं चाकृतं च कृताकृते, तयोः समाहारः कृताकृतं तस्य।  
+कृताकृतयोर् इत्यर्थः।  
+निवासो निलयः।  
+निवसन्त्यस्मिन्निति निवासः।  
+प्रभवत्य् अस्माद् इति प्रभवः उपादानम्।  
+प्रभवस्थानप्रलय- शब्दैः सृष्टि-स्थिति-लय-हेतुत्वमुच्यते।  
+अव्ययं यावत्संसारमविनाशीत्यर्थः।  
+अबीजं बीज-रहितं किञ्चित् सस्यादि न हि प्ररोहति।  
+प्ररोह-दर्शनाद् इति।  
+संसार-रूपाङ्कुरस्येति भावः।  
+बीज-सन्ततिः पुण्य-पापादि-लक्षण-कर्म-सन्ततिर् इति भावः।  
+न व्येति व्ययं नैति।  
 
-अत्रापि - ‘जगति या याः स्वर्गादिगतयः, धारयितारः, शासितारः, साक्षिणः, वेश्मानि, शरण्यपुरुषाः, हितैषिणः, प्रभवप्रलयस्थानं घटादेः कार्यस्योत्पत्तिप्रलययोर्यत् स्थानं मृदादि तत् , निधानम् उत्पाद्यमुपसंहार्यं च घटादि, अव्ययानि कारणानि च तत् सर्वमहमेव’ इति रामानुजः। इदं च भाष्यं पूर्वोक्तदोषादेवोपेक्ष्यम्॥१८॥
+अत्रापि - ‘जगति या याः स्वर्गादि-गतयः, धारयितारः, शासितारः, साक्षिणः, वेश्मानि, शरण्य-पुरुषाः,  
+हितैषिणः, प्रभव-प्रलय-स्थानं घटादेः कार्यस्योत्पत्तिप्रलययोर् यत् स्थानं मृद्-आदि तत् , निधानम् उत्पाद्यमुपसंहार्यं च घटादि, अव्ययानि कारणानि च तत् सर्वम् अहम् एव’ इति रामानुजः।  
+इदं च भाष्यं पूर्वोक्त-दोषाद् एवोपेक्ष्यम्॥१८॥
 
 [[४८०]]
 </details>
@@ -171,13 +725,29 @@ I am the Goal, the Sustainer, the Lord, the Witness, the Abode, the Shelter and 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-किंच गतिरिति । गतिर्गम्यते कर्मणा प्राप्यत इति गतिः कर्मफलं स्वर्गादिरहमेव । भर्ता धर्ता जगतः कूर्मादिरहमेव । प्रभुर्निंयन्ताहमेव प्राणिकृतकर्मणां साक्षी ‘आदित्यचन्द्रावनलोऽनिलश्च’ इत्युक्तः सूर्यादिरहमेव । सर्वाणि भूतानि यस्मिन्निवसन्ति स निवासो भूतधात्र्यहमेव । आर्तानां शरणमार्तिहन्ताऽहमेव । सुहृत् दययैव प्राणिनामुपकर्ता चन्द्रः पर्जन्यो वायुर्वा सोऽहमेव । प्रभवः प्रभवत्यस्मात्सर्वमिति प्रभवः सर्वजगत्सृष्टिकारणं यः सोऽहमेव । प्रलयः सर्वस्य प्रकृष्टो लयो यस्मात्स प्रलयः सर्वजगत्संहर्तापि यः सोऽहमेव । स्थानमिति गर्भितणिजन्तं नाशदशापन्नं सर्वं यः स्थापयति स स्थानं स्थितिकारणमहमेव । निधानं निधीयते सर्वमस्मिन्निति निधानं कार्यकारणप्रपञ्चाधिष्ठानमहमेव । ज्ञानेन विनान्येन न व्येति न नश्यतीत्यव्ययं नाशरहितं जगद्वीजमव्याकृताख्यमप्यहमेव ।
+किंच गतिर् इति ।  
+गतिर् गम्यते कर्मणा प्राप्यत इति गतिः कर्म-फलं स्वर्गादि-रहम् एव ।  
+भर्ता धर्ता जगतः कूर्मादि-रहम् एव ।  
+प्रभुर्निंयन्ताहम् एव प्राणि-कृत-कर्मणां साक्षी  
+ऽआदित्य-चन्द्रावनलोऽनिलश्चऽ इत्य् उक्तः सूर्यादि-रहम् एव ।  
+सर्वाणि भूतानि यस्मिन्निवसन्ति स निवासो भूत-धात्र्य् अहम् एव ।  
+आर्तानां शरणम् आर्ति-हन्ता ऽहमेव ।  
+सुहृत् दययैव प्राणिनाम् उपकर्ता चन्द्रः पर्जन्यो वायुर् वा सो ऽहमेव ।  
+प्रभवः प्रभवत्य् अस्मात् सर्वम् इति प्रभवः सर्व-जगत्-सृष्टि-कारणं यः सो ऽहमेव ।  
+प्रलयः सर्वस्य प्रकृष्टो लयो यस्मात् स प्रलयः सर्व-जगत्-संहर्तापि यः सो ऽहमेव ।  
+स्थानम् इति गर्भितणिजन्तं नाश-दशापन्नं सर्वं यः स्थापयति  
+स स्थानं स्थिति-कारणम् अहम् एव ।  
+निधानं निधीयते सर्वमस्मिन्निति निधानं  
+कार्य-कारण-प्रपञ्चाधिष्ठानम् अहम् एव ।  
+ज्ञानेन विनान्येन न व्येति न नश्यतीत्यव्ययं नाश-रहितं  
+जगद्वीजमव्याकृताख्यमप्यहम् एव ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
 गतिरिति । यावदविद्याद्वयं तावत्स्वर्गादिकर्मफलं गम्यत इति गमको ऽहमित्याह---गतिरिति । स्वकृतकर्मफलप्रदानेन जगत्पोष्टा ऽहमित्याह-भर्तेति । सर्वान्तरत्वेन नियामको ऽहमित्याह---प्रभुरिति । स्वसाक्ष्यपटलभावाभाववेक्षको ऽहमित्याह--साक्षीति । कार्यकारणप्रपञ्चो यत्र निवसति तदधिष्ठानमहमित्याह---निवास इति । प्रपन्नजनाध्यात्मिकादिदुःखानि यत्प्रबोधमात्रेण शीर्यन्ते तादृशो ऽहमित्याह---शरणमिति । प्रत्युपकारनैरपेक्ष्येण सर्वप्राण्युपकर्ता ऽहमेवेत्याह---सुहृदिति । प्रकर्षेण भवत्यनेन सर्वमिति तदुत्पत्तिकारणमहमित्याह--प्रभव इति । प्रलीयते ऽस्मिन् सर्वमिति प्रलयकारणमहमित्याह--प्रलय इति । तिष्ठत्यस्मिन् सर्वमिति सर्वाधिकरणमहमिति दर्शयति---स्थानमिति । कालान्तरोपभोग्यतया निधीयन्ते ऽस्मिन्निति निक्षेपो ऽहमित्यादिशति---निधानमिति । सर्वप्राणिनां प्ररोहकारणमहमिति प्रत्याययति--बीजमिति । बीजस्य नश्वरत्वशङ्कां शातयति--अव्ययमिति । व्रीह्यादिबीजानां नश्वरत्वे ऽपि सर्वप्ररोहबीजस्य पारमेश्वरस्य सच्चिदानन्दरूपत्वेन कदाचिन्न व्येतीत्यव्ययत्वं निरङ्कुशमित्यर्थः ।  
 इतश्च सर्वात्मकत्वं व्याचष्टे--
+</details>
 </details>
 </details>
 
@@ -481,3 +1051,43 @@ I am the goal, the sustainer, the Lord, the witness, the abode, the refuge, the 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P111]] SLOKAM 18  
+गतिर्भर्ता प्रभुः साक्षी निवासः शरणं सुहृत्।  
+प्रभवः प्रलयः स्थानं निधानं बीजमव्ययम्॥  
+gati: bhartA prabhu: sAkshI nivAsa: SaraNam suhrt ।  
+prabahava: praLaya: sthAnam nidhAnam bIjam avyayam ॥  
+Meaning:  
+
+I am the goal, the supporter, the Lord, the witness, the abode, the refuge and the friend. I am the seat of origin and dissolution, the base for preservation and imperishable seed.
+
+Comments: This is just a forerunner of what KrshNa is going to say in the next adhyAya (vibhUtiyoga – adhyAya 10).
+
+gati: - the goal. The final goal of all beings is to attain the Lord and realize their real self. The human life is given for the purpose of elevating ourselves and to attain liberation from bondage. But ignorant use this life for degrading themselves following sensual pleasures, pampering their ego aspiring for wealth, power and fame with wrong conception of attaining happiness through them which, in reality are only gateways of suffering and bondage. bhartA - bibhrati iti bhartA - One who bears or supports everything. The Lord supports all the worlds which are His body, by being their inner self. prabhu: – The Controller and Master of the Universe. The Upanishad says that the elements and planets and the deities like Yama function under His rule. sAkshI - He is the witness self, not affected by the actions of all beings which [[P112]] form His body like the soul which is not affected by the activities and the transformation of the body, which fact was confirmed in the slokAs (Ch. 4.14 and 9.9).
+
+nivAsam – The abode of all, matsthAni sarvabhUtAni (9.4). The word nArAyaNa means nArA: asya asti iti, all beings are in Him. It is like the AkASa in which everything exists while it is not in contact with anything (9.6). SaraNam - The resort of all, mAmekam SaraNam vraja (ch. 18.66). Ramanuja describes Brahman in his dhyAna sloka of SribhAshya as having taken the dIksha, vow of protecting His bhaktAs, vinata vididha bhUtavrAta rakshaikadIkshe. bhUta, means all beings, who are vinata, surrender to Him and vididha, who follow the path of devotion, may it be man bird or beast, as can be seen in the case of VibhIshaNa, Gajendra and JaDayu It is His only vow as Rama says when VibhIshaNa surrenders to Him.
+
+सकृदेव प्रपन्नानाय तवास्मिति याचते।  
+अभयं सर्वभूतेभ्यो ददाम्येतव्रतं मम॥  
+sakrdeva prapannAnAya tavAsmi iti yAcate ।  
+abhayam sarvabhUtebhyo dadAmi iti vratam mama ॥  
+
+'It is my vow to give protection to all beings whoever surrenders to me saying, "I am yours". He ultimately gives them moksha also.
+
+suhrt - friend in the real sense of the term. The word suhrt means Sobhanam hrd asya asti iti, one who has good heart. A suhrt is one who does good without expecting anything in return. The heart of the Lord is full of dayA, mercy and He rushes to help His devotees as He did to Gajendra and Draupati prabhava: praLaya: sthAnam - prabhava means the source, praLaya is the final dissolution and sthAnam means preservation. yato vA imAni bhUtAni jAyante, [[P113]] yena jAtAni jIvanti, yatprayantya abhisamviSanti, tadvijij~nAsasva, tadbrahma, says the Upanishad, meaning, from which all these beings emerged, by which they are protected and into which they merge back, know that to be Brahman.
+
+nidhAnam is the base or substratum in which all beings exist. bIjam avyayam - the imperishable seed of all. The term imperishable is applied to the word seed because a seed ceases to exist as such when the plant comes out of it. But the Lord remains for ever and does not undergo any change –
+
+पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते।  
+पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते॥  
+pUrNamada: pUrNamidam pUrNAt pUrNam udacyate ।  
+pUrNasya pUrNam AdAya pUrNameva avaSishyate ॥  
+
+---brhadArNyaka Up: 5-1-1
+
+Meaning:  
+
+That is whole; this is whole; what has come out of the whole is also whole. When the whole is taken out of the whole, the whole still remains whole. We know that the Lord is everywhere. Does it mean that He fragments himself and is present in all beings? No. He is present everywhere in His complete form only. For example it is not possible to cut the AkASa into parts because it is one whole. But the space inside the pot is seen as ghaTAkASa while the space outside is mahAkASa. But both are the same and forms one whole. Similarly the Brahman being one whole is present everywhere as one whole.
+</details>

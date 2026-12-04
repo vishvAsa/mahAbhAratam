@@ -16,9 +16,11 @@ title = "07 इहैकस्थञ् जगत्कृत्स्नम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 इहैकस्थं जगत्कृत्स्नं पश्याद्य सचराचरम्।  
 मम देहे गुडाकेश यच्चान्यद्द्रष्टुमिच्छसि॥11.7॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,175 @@ title = "07 इहैकस्थञ् जगत्कृत्स्नम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.7॥**इह माम** एकस्मिन् **देहे** तत्र अपि **एकस्थम्** एकदेशस्थं **सचराचरं कृत्स्नं जगत् पश्य। यच् च अन्यद् द्रष्टुम् इच्छसि** तद् अप्य् एकदेहैकदेशे एव पश्य।
-</details>
+॥11.7॥ **इह** ममैकस्मिन् **देहे**, तत्राप्य् **एकस्थम्** एक-देश-स्थं **स-चराचरं कृत्स्नं जगत् पश्य।**  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.7॥ इहदेहे इत्येकवचनान्तनिर्देशेनैव प्रदर्शयिष्यमाण एको देहो विवक्षित इत्यभिप्रायेणाह -- इह ममैकस्मिन्देह इति। एकवचनेन प्रदर्शयिष्यमाणविशेषनिर्देशेन च देहैकत्वस्याभिमतत्वादेकस्थपदेन तदेकदेशे स्थितिर्विवक्षिता। एकस्यावयविनोऽवयवभूतमिति कैश्चिदुक्तं तु भगवद्विग्रहस्य अप्राकृतत्वसमर्थनाच्च निरस्तमित्यभिप्रायेणोक्तन्तत्राप्येकस्थमेकदेशस्थमिति। यद्वा कृत्स्नस्य एकस्थत्ववचनात्तदेकदेशस्थितिः फलिता। यच्चान्यद्द्रष्टुमिच्छसि इत्यनेन पाण्डवधार्तराष्ट्रजयादिकमपि गर्भितम्। तत्रापि समुच्चयसामर्थ्याद्देहैकदेशाश्रितत्वमाह -- तदपीति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.7 'Here', in this one body of Mine, and even there, gathered together in a single spot, behold the universe with all mobile and immobile entities. Whatever else you desire to see (i.e., Arjuna's chances of victory), behold that also in one part of this single body.
+'Here', in this one body of Mine, and even there, gathered together in a single spot, behold the universe with all mobile and immobile entities.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.7॥ **इह देहे** इत्य् एकवचनान्त-निर्देशेनैव प्रदर्शयिष्यमाण एको देहो विवक्षित इत्य् अभिप्रायेणाह -- **इह ममैकस्मिन् देह** इति।  
+एक-वचनेन प्रदर्शयिष्यमाण-विशेष-निर्देशेन च देहैकत्वस्याभिमतत्वाद् एकस्थ-पदेन तद्-एक-देशे स्थितिर् विवक्षिता।  
+"एकस्यावयविनो ऽवयव-भूतम्" इति कैश्चिद् उक्तं तु भगवद्-विग्रहस्याप्राकृतत्व-समर्थनाच् च निरस्तम् इत्य् अभिप्रायेणोक्तं -- **तत्राप्य् एकस्थम् एक-देश-स्थम्** इति।  
+यद् वा, कृत्स्नस्य एकस्थत्व-वचनात् तद्-एक-देश-स्थितिः फलिता।
+</details>
+</details>
+
+**यच् चान्यद् द्रष्टुम् इच्छसि**, तद् अप्य् एक-देहैक-देश एव पश्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Whatever else you desire to see (i.e., Arjuna's chances of victory), behold that also in one part of this single body.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**यच् चान्यद् द्रष्टुम् इच्छसी**त्यनेन पाण्डव-धार्तराष्ट्र-जयादिकम् अपि गर्भितम्।  
+तत्रापि समुच्चय-सामर्थ्याद् देहैक-देशाश्रितत्वम् आह -- **तद् अपी**ति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 Behold now all the Kosmos moving and non-moving nestling here, Guḍākeṣa! in a corner of My body; and whichever else thou mayst wish to see.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P12]] Sloka 11.7
+
+इहैकस्थं  
+इहैकस्थं जगत्कृत्स्नं  
+जगत्कृत्स्नं  
+जगत्कृत्स्नं पश्याद्य  
+पश्याद्य  
+पश्याद्य सचराचरम्  
+सचराचरम्  
+सचराचरम् ।  
+मम  
+मम देहे  
+देहे  
+देहे गुडाकेश  
+गुडाकेश  
+गुडाकेश यच्चान्य᳐ष्टु  
+मिच्छसि  
+यच्चान्य᳐ष्टु  
+मिच्छसि ।।।।।।।। 7 ॥  
+7 ॥  
+गुडाकेश Hey Arjuna, मम इह देहे in this one body of mine एकस्थं and even in that in a minute part  
+सचराचरं जगत् कृत्स्नं the entire world consisting of the movables and the immovables यच्चान्यत् द्रष्टु  
+मिच्छसि and anything else other than them that you wish to see अद्य पश्य see them also today.  
+
+Page 12 of 89
+
+[[P13]] इह  
+इह मम  
+मम  
+मम एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् देहे  
+देहे  
+देहे, , , , तत्रतत्रतत्रतत्र अपि  
+अपि  
+अपि एकस्थम्  
+एकस्थम्  
+एकस्थम् - एकदेशस्थं  
+एकदेशस्थं  
+एकदेशस्थं सचराचरं  
+सचराचरं  
+सचराचरं कृत्स्नं  
+कृत्स्नं  
+कृत्स्नं जगत्  
+जगत्  
+जगत् पश्य  
+पश्य  
+पश्य । यत्  
+यत्  
+यत् च अन्यद्  
+अन्यद्  
+अन्यद् द्रष्टु  
+म्द्रष्टुम्द्रष्टुम्द्रष्टुम् इच्छसि  
+इच्छसि  
+इच्छसि, , , , तद्  
+तद्  
+तद् अपि  
+अपि  
+एकदेहैकदेशे  
+एकदेहैकदेशे एव  
+एव  
+एव पश्य  
+पश्य  
+पश्य ।  
+इह  
+इह – In My one body, even in that  
+
+In My one body, even in that
+
+In My one body, even in that एकस्थम्  
+एकस्थम्  
+एकस्थम् – means present in one small part, see this entire  
+
+means present in one small part, see this entire world consisting of all the movable and immovable entities. And whatever else you wish to see that also behold in t that also behold in this one small part only.
+
+his one small part only.
+
+भूभूभूभू: : : : पादौ  
+पादौ  
+पादौ यस्य  
+यस्य  
+यस्य नाभि  
+नाभि  
+नाभि: : : : वियत्  
+वियत्  
+वियत् असुरनिल  
+असुरनिल  
+असुरनिल: : : : चन्द्रसूर्यौ  
+चन्द्रसूर्यौ  
+चन्द्रसूर्यौ च नेत्रेनेत्रेनेत्रेनेत्रे कर्णावाशा  
+कर्णावाशा  
+कर्णावाशा: : : : शिरोद्यौ  
+शिरोद्यौ  
+शिरोद्यौ: : : : मुखमपि  
+मुखमपि  
+मुखमपि दहनो  
+दहनो  
+दहनो यस्त  
+यस्त  
+यस्त वास्तोयमब्धि  
+वास्तोयमब्धि  
+वास्तोयमब्धि: : : :  
+अन्तस्थं  
+अन्तस्थं यस्यं  
+यस्यं  
+यस्यं विश्वं  
+विश्वं  
+विश्वं सुरनरखगगोभोगिगन्धर्वदैत्यै  
+सुरनरखगगोभोगिगन्धर्वदैत्यै  
+सुरनरखगगोभोगिगन्धर्वदैत्यै: : : : चित्रं  
+चित्रं  
+चित्रं रंरंरंरं रंयते  
+रंयते  
+रंयते तंतंतंतं त्रिभुवनवपुषं  
+त्रिभुवनवपुषं  
+त्रिभुवनवपुषं विष्णुं  
+विष्णुं  
+विष्णुं – Vishnu who has the entire  
+
+Vishnu who has the entire three worlds as HIS body. WE meditate on Vishnu having the earth as feet, navel as sky etc. But here the entire world is in one small part of HIS form.
+
+इह – Mula sloka has मम देहे in एकवचन and so what is meant is one body that is being revealed to  
+Arjuna and so bhashya is मम एकस्मिन् देहे.  
+यच्चान्यत् द्रष्टु  
+म् इच्छसि – The fact of Pandavas winning over Kauravas is meant here. See that also  
+
+in one small very part of this one body only is the bhaava.
 </details>
 </details>
 
@@ -52,6 +205,13 @@ Behold now all the Kosmos moving and non-moving nestling here, Guḍākeṣa! in
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.7॥ -- **इह एकस्थम्** एकस्मिन्नेव स्थितं **जगत् कृत्स्नं** समस्तं **पश्य अद्य** इदानीं **सचराचरं** सह चरेण अचरेण च वर्तते **मम देहे** **गुडाकेश।** **यच् च अन्यत्** जय-पराजयादि; यत् शङ्कसे; यद् वा जयेम यदि वा नो जयेयुः (गीता 2।6) इति यत् अवोचः; तद् अपि **द्रष्टुं** यदि **इच्छसि**॥  
+किन्तु --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.7॥ -- **इह एकस्थम्** एकस्मिन्नेव स्थितं **जगत् कृत्स्नं** समस्तं **पश्य अद्य** इदानीं **सचराचरं** सह चरेण अचरेण च वर्तते **मम देहे** **गुडाकेश।** **यच्च अन्यत्** जयपराजयादि; यत् शङ्कसे; यद्वा जयेम यदि वा नो जयेयुः (गीता 2।6) इति यत् अवोचः; तदपि **द्रष्टुं** यदि **इच्छसि**॥ किन्तु --,
@@ -78,42 +238,52 @@ icchasi, you would like; drastum, to see them.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.7॥ न केवलमादित्यवस्वाद्येव मद्रूपं त्वया द्रष्टुं शक्यं किंतु
-समस्तं जगदपि मद्देहस्थं द्रष्टुमर्हसीत्याह -- **नेत्यादिना।**
-सप्तमीद्वयं मिथः संबध्यते। समासान्तर्गतापि सप्तमी तत्रैवान्विता।
+॥11.7॥ न केवलम् आदित्यवस्वाद्येव मद्रूपं त्वया द्रष्टुं शक्यं किंतु
+समस्तं जगद् अपि मद्-देहस्थं द्रष्टुम् अर्हसीत्याह -- **नेत्यादिना।**
+सप्तमीद्वयं मिथः संबध्यते।  
+समासान्तर्गतापि सप्तमी तत्रैवान्विता।
 यदीच्छसि तर्हीहैव पश्येति संबन्धः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥11.7॥ हे गुडाकेश जितनिद्र; इह मम देहे एकस्थं एकस्मिन्नेवावयवे
-नखाग्रमात्रे स्थितं कृत्स्नं वर्तमानं जगत्पश्य। यच्चान्यत् अतीतमनागतं
-विप्रकृष्टं व्यवहितं स्थूलं सूक्ष्मं वा तत्सर्वमिह पश्य।
+नखाग्र-मात्रे स्थितं कृत्स्नं वर्तमानं जगत् पश्य।  
+यच्चान्यत् अतीतम् अनागतं
+विप्रकृष्टं व्यवहितं स्थूलं सूक्ष्मं वा तत् सर्वम् इह पश्य।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.7॥ न केवलमेतावदेवापितु इह मम देहे एकस्थं एकस्मिन्नवयवे स्थितं सर्वं
-जगत्स्थावरजंगमसहितमद्येदानीं पश्य। यच्चान्यज्जयपराजयादि द्रष्टुमिच्छति
-तदपि। यद्वा जयेम यदि वा नो जयेयुरिति संदेहापनुत्तये पश्य।
-यच्चान्यज्जगदाश्रय भूतं कारणस्वरुपं जगतश्चावस्थाविशेषादिकं अतीतमनागतं
-विप्रकृष्टं व्यवहितं स्थूलं सूक्ष्मं चेति आदिशब्दार्थः। हे गुडाकेशेति
+॥11.7॥ न केवलम् एतावद् एवापितु इह मम देहे एकस्थं एकस्मिन्नवयवे स्थितं सर्वं
+जगत् स्थावर-जं-गम-सहितमद्येदानीं पश्य।  
+यच्चान्यज्जय-पराजयादि द्रष्टुम् इच्छति
+तद् अपि।  
+यद् वा जयेम यदि वा नो जयेयुर् इति संदेहापनुत्तये पश्य।
+यच्चान्यज्जगद्-आश्रय भूतं कारण-स्वरुपं जगतश् चावस्था-विशेषादिकं अतीतम् अनागतं
+विप्रकृष्टं व्यवहितं स्थूलं सूक्ष्मं चेति आदि-शब्दार्थः।  
+हे गुडाकेशेति
 संबोधयन् द्रष्टुं सावधानो भवेति सूचयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.7॥ न केवलमेतावदेव समस्तं जगदपि मद्देहस्थं द्रष्टुमर्हसीत्याह --
-इहेति। इहास्मिन्मम देहे एकस्थं एकस्मिन्नेवावयवरूपेण स्थितं जगत् कृत्स्नं
-समस्तं सचराचरं जङ्गमस्थावरसहितं तत्र तत्र परिभ्रमता वर्षकोटिसहस्रेणापि
-द्रष्टुमशक्यं अद्याधुनैव पश्य। हे गुडाकेश; यच्चान्यज्जयपराजयादिकं
-द्रष्टुमिच्छसि तदपि संदेहोच्छेदाय पश्य।
+॥11.7॥ न केवलम् एतावद् एव समस्तं जगद् अपि मद्-देहस्थं द्रष्टुम् अर्हसीत्याह --
+इहेति।  
+इहास्मिन् मम देहे एकस्थं एकस्मिन्नेवावयव-रूपेण स्थितं जगत् कृत्स्नं
+समस्तं सचराचरं जङ्गम-स्थावर-सहितं  
+तत्र तत्र परिभ्रमता वर्ष-कोटि-सहस्रेणापि
+द्रष्टुम् अशक्यं अद्याधुनैव पश्य।  
+हे गुडाकेश; यच्चान्यज्जय-पराजयादिकं
+द्रष्टुम् इच्छसि तद् अपि संदेहोच्छेदाय पश्य।
 </details>
-
 
 <details><summary>रामरायः - ७</summary>
 
-इहेति। अद्य सचराचरं सर्वं जगद् इह अस्मद्देहे एकस्थम् एकदेशस्थं पश्य। एकस्थं जगत् पश्येति वा। हे गुडाकेश ! यच्चान्यद् द्रष्टुमिच्छसि तत् सर्वमपि मम देहे पश्य॥७॥
+इहेति।  
+अद्य सचराचरं सर्वं जगद् इह अस्मद्देहे एकस्थम् एकदेशस्थं पश्य।  
+एकस्थं जगत् पश्येति वा।  
+हे गुडाकेश ! यच्चान्यद् द्रष्टुम् इच्छसि तत् सर्वम् अपि मम देहे पश्य॥७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -123,13 +293,20 @@ Now behold here in My body, O Guḍâkesa, the whole world established in one,�
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-इहेति । गुडा वर्तुलत्वप्रधाना आसमन्तात्केशा यस्य स गुडाकेशः हे गुडाकेश, सचराचरं स्थावरजङ्गमोपेतं सर्वमेकत्रैव तिष्ठतीत्येकस्थं कृत्स्नं जगदिहास्मिन् मम देहे विश्वात्मके अद्य पश्य । यच्चान्यत्परेषां पराजयं नाशनं वा द्रष्टुमिच्छसि तदपि मय्येव पश्येत्यर्थः ।
+इहेति ।  
+गुडा वर्तुलत्व-प्रधाना आसमन्तात्केशा यस्य स गुडाकेशः हे गुडाकेश, सचराचरं स्थावर-जङ्गमोपेतं  
+सर्वम् एकत्रैव तिष्ठतीत्येकस्थं कृत्स्नं जगदिहास्मिन् मम देहे विश्वात्मके अद्य पश्य ।  
+यच्चान्यत् परेषां पराजयं नाशनं वा द्रष्टुम्  
+इच्छसि तद् अपि मय्येव पश्येत्यर्थः ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-इहेति । हे गुडाकेश ! मम देहे इहैकस्मिन्नेव प्रदेशे तिष्ठतीत्येकस्थं चराचरेण सहितत्वात्सचराचरं कृत्स्नमिदं जगदद्येदानीमेव पश्य ‘यद्वा जयेम यदि वा नो जयेयुः’ इत्यादि यच्चान्यद् द्रष्टुमिच्छसि तदपि पश्येत्यर्थः ।  
-‘मन्यसे यदि तच्छक्यम्’ इति यत्तूक्तं तत्र मद्रूपस्य प्राकृतचक्षुषा द्रष्टुमशक्यत्वात् तद्दर्शनक्षमं दिव्यं चक्षुस्ते ददामीत्याह—
+इहेति ।  
+हे गुडाकेश ! मम देहे इहैकस्मिन्नेव प्रदेशे तिष्ठतीत्येकस्थं चराचरेण सहितत्वात् सचराचरं कृत्स्नम् इदं जगदद् येदानीम् एव पश्य ‘यद् वा जयेम यदि वा नो जयेयुः’ इत्यादि  
+यच्चान्यद् द्रष्टुम् इच्छसि तद् अपि पश्येत्यर्थः ।  
+‘मन्यसे यदि तच्छक्यम्’ इति यत्तूक्तं तत्र मद्-रूपस्य प्राकृत-चक्षुषा द्रष्टुम् अशक्यत्वात् तद् दर्शन-क्षमं दिव्यं चक्षुस् ते ददामीत्याह—
+</details>
 </details>
 </details>
 
@@ -345,3 +522,21 @@ Within my body, O Gudâkesa! see to-day the whole universe, including (everythin
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P211]] SLOKAM 7  
+इहैकस्थं जगत्कृत्स्नं पश्याद्य सचराचरम्।  
+मम देहे गुडाकेश यच्चान्यद्द्रष्टुमिच्छसि॥  
+iha ekastham jagat krtsnam paSya adya sacara acaram ।  
+mama dehe guDAkeSa yat ca anyat drashTum icchasi ॥  
+Meaning:  
+
+Now here see the whole Universe of sentient and insentient beings in one place, in My body, Oh the conqueror of sleep, and also whatever you wish to see. Comments: This sloka describes in a nutshell what Arjuna and Sanjaya are going to break into rapturous outbursts subsequently. The whole universe with sentient and insentient beings will be seen in My body, says KrshNa and one would imagine this to be a sort of TV show which we are accustomed to see in the depiction of the viSvarUpa, all the beings, planets, devAs etc, moving on as in a screen. But in reality, is entirely a different vision.
+
+The hint of the real Cosmic form was given in the last sloka where KrshNa asked Arjuna to see all AdityAs, rudrAs, etc in one place. Now the AdityAs are the deities belonging to the twelve months and so are the vasus, rudrAs etc who are pertaining to different time and place. To see all in one place means the time factor is not operating, because as far as the Lord is concerned the time does not exist.
+
+So if we can imagine the vision of time and space without its divisions of past, present and future and of 'now, here and there' etc., we can have a rough idea of what Arjuna was going to see. Besides the Lord says, yat ca anyat drashTum [[P212]] icchasi, "whatever you wish to see", The foremost wish of Arjuna at that time was about the possible outcome of the war. Even that will be shown to him is the meaning of KrshNa's words.
+
+To think of the unparalleled magnificence that is going to follow, one is reminded of the words of nArAyaNabhaTTadri in trying to describe the narasimhasvarUpa, ata: paScAt vishNo na hi vaditum ISo asmi sahasA, "Oh Lord about what happened afterwards, I am not able to articulate immediately".
+</details>

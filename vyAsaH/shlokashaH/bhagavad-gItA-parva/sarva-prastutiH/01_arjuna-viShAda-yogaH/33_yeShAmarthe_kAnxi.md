@@ -16,9 +16,11 @@ title = "33 येषामर्थे काङ्क्षितम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/33_yeShAmarthe_kAnxi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च।  
 त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च॥1.33॥
+</details>
 </details>
 
 </div>
@@ -26,7 +28,7 @@ title = "33 येषामर्थे काङ्क्षितम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/33_yeShAmarthe_kAnxi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.33॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>
@@ -52,6 +54,7 @@ For whom we seek (by fight) possessions, joys and comforts,—those very men, ri
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/33_yeShAmarthe_kAnxi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 1.33 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
@@ -76,29 +79,32 @@ starts from 2.10.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥ 1.33निमित्तानि लोकक्षयकराणि भूमिकम्पादीनि।
+॥ 1.33निमित्तानि लोक-क्षय-कराणि भूमिकम्पादीनि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥1.33॥ येषां स्वीयानामर्थे नो राज्यं भोगसाधनमाकाङ्क्षितमभिलषितं भोगाः
-सुखसाधनानि सुखानि य येषामर्थे आकाङ्क्षितानि त इमे प्रत्यक्षेणोपलभ्यमानाः
-प्राणान्धनानि च त्यक्त्वा युद्धेऽवस्थिताः। त्यक्तुमिति वक्तव्ये
-त्यक्त्वेति क्त्वाप्रत्ययेन प्राणादित्यागसाधने समरे प्रवृत्ते
-तत्त्यक्तुमवस्थिता अपि तत्प्रेमातिशयात्पलाय्य गमिष्यन्तीति शङ्का न
+॥1.33॥ येषां स्वीयानाम् अर्थे नो राज्यं भोग-साधनम् आकाङ्क्षितमभिलषितं भोगाः
+सुख-साधनानि सुखानि य येषाम् अर्थे आकाङ्क्षितानि त इमे प्रत्यक्षेणोपलभ्यमानाः
+प्राणान् धनानि च त्यक्त्वा युद्धे ऽवस्थिताः।  
+त्यक्तुम् इति वक्तव्ये
+त्यक्त्वेति क्त्वाप्रत्ययेन प्राणादि-त्याग-साधने समरे प्रवृत्ते
+तत्त्यक्तुमवस्थिता अपि तत्-प्रेमातिशयात् पलाय्य गमिष्यन्तीति शङ्का न
 कर्तव्येति सूचयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥1.33॥ प्राणधनशब्दौ तु तदाशालक्षकौ। स्वप्राणत्यागेऽपि
-स्वबन्धूनामुपभोगाय धनाशा संभवेदिति तद्वारणाय पृथग्धनग्रहणम्।
+॥1.33॥ प्राण-धन-शब्दौ तु तद् आशालक्षकौ।  
+स्व-प्राण-त्यागे ऽपि
+स्व-बन्धूनाम् उपभोगाय धनाशा संभवेद् इति  
+तद् वारणाय पृथग्-धन-ग्रहणम्।
 </details>
-
 
 <details><summary>रामरायः - ३३</summary>
 
-येषामिति। नः अस्माभिः येषामर्थे राज्यं काङ्क्षितं, भोगाः काङ्क्षिताः, सुखानि च काङ्क्षितानि, त इमे प्राणान् धनानि च त्यक्त्वा युद्धेऽवस्थिताः॥३३॥
+येषाम् इति।  
+नः अस्माभिः येषाम् अर्थे राज्यं काङ्क्षितं, भोगाः काङ्क्षिताः, सुखानि च काङ्क्षितानि, त इमे प्राणान् धनानि च त्यक्त्वा युद्धे ऽवस्थिताः॥३३॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -108,14 +114,23 @@ They for whose sake dominion, enjoyments and pleasures are sought by us are here
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-येषामिति । अकार्यशतेनापि पोषणीयानां येषां पितृपुत्रादीनामर्थे निमित्ते राज्यं भोगाः सुखानि च काङ्क्षितं नोऽस्माभिः काङ्क्षितानि भवन्ति । नः इति तृतीयार्थे षष्ठी । त एव पित्रादय इमे प्राणान् धनानि च त्यक्त्वा युद्धे युद्धनिमित्तमवस्थिताः । जीविताशां त्यक्त्वा युद्धे मर्तुमागत्य तिष्ठन्तीत्यर्थः ।  
+येषाम् इति ।  
+अकार्य-शतेनापि पोषणीयानां येषां पितृ-पुत्रादीनाम् अर्थे निमित्ते राज्यं भोगाः सुखानि च काङ्क्षितं नो ऽस्माभिः काङ्क्षितानि भवन्ति ।  
+नः इति तृतीयार्थे षष्ठी ।  
+त एव पित्रादय इमे प्राणान् धनानि च त्यक्त्वा  
+युद्धे युद्ध-निमित्तम् अवस्थिताः ।  
+जीविताशां त्यक्त्वा युद्धे मर्तुम् आगत्य तिष्ठन्तीत्यर्थः ।  
 के ते इत्याकाङ्क्षायामाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-येषामिति । येषां बन्धूनामर्थे राज्यं काङ्क्षितं भोगाः सुखानि च काङ्क्षितानि त इमे बान्धवा आचार्यादयः प्राणान् धनानि च त्यक्त्वा युद्धार्थमवस्थिताः तिष्ठन्तीत्यर्थः ॥ ३३, ३४ ॥  
+येषाम् इति ।  
+येषां बन्धूनाम् अर्थे राज्यं काङ्क्षितं भोगाः सुखानि च काङ्क्षितानि  
+त इमे बान्धवा आचार्यादयः प्राणान् धनानि च त्यक्त्वा  
+युद्धार्थमवस्थिताः तिष्ठन्तीत्यर्थः ॥ ३३, ३४ ॥  
 दयया धार्तराष्ट्रादीनहत्वा तूष्णीं तिष्ठसि चेत् त्वां धार्तराष्ट्रा बाधिष्यन्तेतराम् ; ततस्तान्हत्वा राज्यं प्राप्स्यसीति तत्राह—
+</details>
 </details>
 </details>
 
@@ -290,3 +305,17 @@ They for whose sake we desire sovereignty, enjoyments and pleasures, are gathere
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P60]] SLOKAM 33  
+येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च।  
+त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च॥  
+yeshAm arthe kAnkshitam no rAjyam bhogA: sukhAni ca ।  
+ta ime avasthitA yuddhe prANAn tyaktvA dhanAni ca ॥  
+Meaning:  
+
+For whose sake we desire the kingdom and the pleasures and welfare those are standing here in battle ready to give up their lives and wealth. Comments: We desire the kingdom for the sake of our people who will be a happy as a result. But they are all standing here about to sacrifice their lives and belongings for the same reason.
+
+Who are 'they'?
+</details>

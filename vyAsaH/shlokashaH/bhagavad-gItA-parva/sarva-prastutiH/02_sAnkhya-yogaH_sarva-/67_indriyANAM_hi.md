@@ -16,9 +16,11 @@ title = "67 इन्द्रियाणां हि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/67_indriyANAM_hi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते।  
 तदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि॥2.67॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,203 @@ title = "67 इन्द्रियाणां हि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/67_indriyANAM_hi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥2.67॥ **इन्द्रियाणां** विषयेषु **चरतां** विषयेषु वर्तमानानां वर्तनम् अनु **यन्मनो ऽनु विधीयते** पुरुषेण अनुवर्त्यते **तत्** मनः **अस्य** विविक्तात्मप्रवणां **प्रज्ञां हरति** विषेयप्रवणतां करोति इत्यर्थः। यथा **अम्भसि** नीयमानां **नावं** प्रतिकूलो **वायुः** प्रसह्य हरति।
+॥2.67॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+अनेन श्लोकेन प्रत्याहारादि-योगावयव-चतुष्टयस्य तत्-फलस्य निश्श्रेयसस्य च यथा-सम्भवम् अभिधा-तात्पर्याभ्यां पूर्व-पूर्वाभावाद् उत्तरोत्तरस्यालाभः सूचितो भवति।  
+अथेन्द्रिय-निग्रहाभावे बुद्ध्य्-अभावस्य पूर्वोक्तस्य प्रकारः **इन्द्रियाणाम्** इत्य् अनन्तर-श्लोकेनोच्यत इत्य् अपुनरुक्तिः, आदरार्थं वा पुनरुक्तिर् इत्य् अभिप्रायेणाह -- **पुनरपीति**।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**इन्द्रियाणां** विषयेषु **चरतां** विषयेषु वर्तमानानां वर्तनम् अनु **यन् मनो**ऽनु**विधीयते** पुरुषेणानुवर्त्यते,  
+**तन्** मनोऽ**स्य** विविक्तात्म-प्रवणां **प्रज्ञां हरति** विषय-प्रवणां करोतीत्य् अर्थः।
 
-॥2.67॥ अनेन श्लोकेन प्रत्याहारादियोगावयवचतुष्टयस्य तत्फलस्य निश्श्रेयसस्य च यथासम्भवमभिधातात्पर्याभ्यां पूर्वपूर्वाभावादुत्तरोत्तरस्यालाभः सूचितो भवति। अथेन्द्रियनिग्रहाभावे बुद्ध्यभावस्य पूर्वोक्तस्य प्रकारःइन्द्रियाणाम् इत्यनन्तर श्लोकेनोच्यत इत्यपुनरुक्तिः आदरार्थं वा पुनरुक्तिरित्यभिप्रायेणाह पुनरपीति। केवलस्पन्दादिमात्रव्युदासायविषयेष्वित्युक्तम्। इन्द्रियाणां सर्वेषां न विषयेषु सञ्चारोऽस्ति अतस्तदौन्मुख्यमर्थ इति व्यञ्जनायइन्द्रियाणीन्द्रियार्थेषु वर्तन्ते 5।9 इति प्रयोगान्तरानुसारेणवर्तमानानामित्युक्तम्। यत्तच्छब्दयोर्मनोविषयत्वमेवोचितं प्रज्ञाहरणे तस्यैव प्रधानत्वात् मनसो बाह्येन्द्रियानुविधाने सर्वेन्द्रियसाधारण्येन वक्तव्ये यदिति निर्धारणस्य प्रयोजनाभावात् बाह्येन्द्रियस्य मनोनुविधाने प्रज्ञाहरणाभावाच्च। यद्येकं क्षरतीन्द्रियम् इति मनुवचने 2।99 तु मनसोऽनुक्तत्वादिन्द्रियशब्दाभ्यासात् एकशब्दबलाच्च निर्धारणार्थतैव। न च तत्तुल्यत्वमस्यापि वाक्यस्य निर्बन्धनीयमिति कृत्वावर्तनमनु यन्मन इत्याद्युक्तम्। विधीयते इत्यस्य कर्त्रपेक्षां पूरयति पुरुषेणेति। स्वस्यैवायमविनय इति भावः। अनभिसंहितदेशप्रापणं हि दृष्टान्तेऽभिप्रेतमिति प्रदर्शयन् हरतेर्विनाशनार्थताभ्रमव्युदासाय चाह विषयप्रवणामिति। अम्भसि इत्यस्य हरतिनाऽन्वयभ्रान्तिमपाकरोति अम्भसि नीयमानामिति। अनिष्टविषयप्रापणनिदर्शनत्वायोक्तं प्रतिकूल इति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.67 That mind, which is allowed by a person to be submissive to, i.e., allowed to go after the senses which go on operating, i.e., experiencing sense-objects, such a mind loses its inclination towards the pure self. The meaning is that it gets inclined towards sense-objects. Just as a contrary wind forcibly carries away a ship moving on the waters, in the name manner wisdon also is carried away from such a mind. \[The idea is that the pursuit of sense pleasures dulls one's spiritual inclination, and the mind ultimately succumbs to them unresisting.\]
+That mind, which is allowed by a person to be submissive to, i.e., allowed to go after the senses which go on operating, i.e., experiencing sense-objects, such a mind loses its inclination towards the pure self. The meaning is that it gets inclined towards sense-objects.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+केवल-स्पन्दादि-मात्र-व्युदासाय **विषयेष्व्** इत्य् उक्तम्।  
+इन्द्रियाणां सर्वेषां न विषयेषु सञ्चारोऽस्ति, अतस् तद्-औन्मुख्यम् अर्थ इति व्यञ्जनाय
+
+> इन्द्रियाणीन्द्रियार्थेषु वर्तन्ते \[5।9\]
+
+इति प्रयोगान्तरानुसारेण **वर्तमानानाम्** इत्य् उक्तम्।
+
+यत्-तच्-छब्दयोर् मनो-विषयत्वम् एवोचितं, प्रज्ञा-हरणे तस्यैव प्रधानत्वात्,  
+मनसो बाह्येन्द्रियानुविधाने सर्वेन्द्रिय-साधारण्येन वक्तव्ये **यद्** इति निर्धारणस्य प्रयोजनाभावात्,  
+बाह्येन्द्रियस्य मनोऽनुविधाने प्रज्ञा-हरणाभावाच् च।
+
+> यद्य् एकं क्षरतीन्द्रियम् \[मनुः 2।99\]
+
+इति मनु-वचने तु मनसोऽनुक्तत्वाद् इन्द्रिय-शब्दाभ्यासाद् एक-शब्द-बलाच् च निर्धारणार्थतैव।  
+न च तत्-तुल्यत्वम् अस्यापि वाक्यस्य निर्बन्धनीयम् इति कृत्वा **वर्तनम् अनु यन् मन** इत्याद्य् उक्तम्।
+
+**विधीयत** इत्य् अस्य कर्त्र्-अपेक्षां पूरयति -- **पुरुषेणेति**।  
+स्वस्यैवायम् अविनय इति भावः।  
+अनभिसंहित-देश-प्रापणं हि दृष्टान्तेऽभिप्रेतम् इति प्रदर्शयन् **हरतेर्** विनाशनार्थता-भ्रम-व्युदासाय चाह -- **विषय-प्रवणाम्** इति।
+</details>
+</details>
+
+**यथाम्भसि** नीयमानां **नावं** प्रतिकूलो **वायुः** प्रसह्य हरति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Just as a contrary wind forcibly carries away a ship moving on the waters, in the name manner wisdon also is carried away from such a mind. \[The idea is that the pursuit of sense pleasures dulls one's spiritual inclination, and the mind ultimately succumbs to them unresisting.\]
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अम्भसि** इत्य् अस्य **हरतिना**न्वय-भ्रान्तिम् अपाकरोति -- **अम्भसि नीयमानाम्** इति।  
+अनिष्ट-विषय-प्रापण-निदर्शनत्वायोक्तं -- **प्रतिकूल** इति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Whose mind is permitted to rove after the rambling senses, that mind verily steals him of his intelligence (or wisdom), like the wind, the ship in the waters.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P23]] Sloka 67
+
+पुनरपि  
+उक्तेन  
+प्रकारेण  
+इन्द्रियनियमनम्  
+अकुर्वतः  
+अनर्थम्  
+आह  
+
+–
+
+Again the अनर्थ which can ensue for one who is not able to control the  
+
+senses following the way told earlier is being explained –
+
+In the previous sloka the absence of बुद्धि when the senses are not under  
+control was told. Now the प्रकार or mode of that is being told here. So  
+there is no पुनरुक्ति. Or even if there is पुनरुक्ति it is because of the  
+importance given to it and so there is no दोष.  
+
+Page 23 of 33
+
+[[P24]] इन्द्रियाणां  
+हि  
+चरतां  
+यन्मनोऽनुविधीयते  
+।  
+तदस्य  
+हरति  
+प्रज्ञां  
+वायुर्नावमिवाम्भसि  
+॥ 67 ॥  
+चरताम् इन्द्रियाणाम् अनु The sense organs which are moving among sense objects  
+यत् मन: अनुविधीयते that mind which is made to follow them, तत् such a mind  
+अम्भसि नावं वायुमिव just as the opposing wind carries away a boat in water  
+by force, अस्य प्रज्ञाम् हरति makes his buddhi to be deeply interested in  
+
+sense objects only.
+
+The gist is: Just as a boat floating on water is carried away by a wind blowing in the opposite direction by force, the mind of a person, which is made to follow the sense organs which are in turn among the sense objects, distracts him from thinking about the distinct Individual Self and makes him deeply interested in those sense objects only.
+
+इन्द्रियाणां  
+विषयेषु  
+चरतां  
+विषयेषु  
+वर्तमानानां  
+वर्तनम्  
+अनु  
+यन्मनः  
+विधीयते  
+पुरुषेण  
+अनुवर्त्यते  
+तत्  
+मनः  
+अस्य  
+विविक्तात्मप्रवणां  
+प्रज्ञां  
+हरति  
+विषये  
+प्रवणां  
+करोति  
+इत्यर्थः  
+। यथा  
+अम्भसि  
+नीयमानां  
+नावं  
+प्रतिकूलो  
+वायुः  
+प्रसह्य  
+हरति  
+।  
+
+One whose mind acts following the activities of the senses which are
+
+associated with the sense objects, such a mind attracts the प्रज्ञा or  
+awareness or intelligence which is trying to establish in परिशुद्धात्म –  
+
+means it will make him deeply immersed in the sense objects. This is similar to the way a strong wind blowing in an unfavourable direction pulls by force a boat which is being sailed or rowed on water.
+
+इन्द्रियाणां  
+विषयेषु  
+चरतां  
+विषयेषु  
+वर्तमानानां  
+– It is not mere स्पन्द (just a reaction etc)  
+but actively engaged in the sense objects. The word वर्तमानानां indicates  
+the औन्मुख्य or being agreeable to the sense objects. This is because all  
+sense will not have विषयसञ्चार. This is also told later as ‘इन्द्रियाणि इन्द्रियार्थेषु  
+वर्तन्ते कामकारत:’ (5-6).  
+The words यत्, तत् used in this sloka are addressing the mind. Because  
+
+that is the main thing responsible for losing knowledge. If the
+
+external sense organs follow the mind, there will not be प्रज्ञाहरण. This  
+can also be seen in manu smruti as ‘इन्द्रियाणां तु सर्वेषां यद्येकं क्षरतीन्द्रियम् । तेनास्य  
+क्षरति प्रज्ञा दृते: पादादिवोदकम् ॥ (मनु.2-99) – Among all these senses, if one  
+
+becomes slave to any one sense organ also such a person’s knowledge will drip away just like water from a torn skin-sack.
+
+विधीयते  
+पुरुषेण  
+अनुवर्त्यते  
+– The verb विधीयते needs a doer. So it is told as पुरुषेण.  
+
+Page 24 of 33
+
+[[P25]] प्रज्ञां  
+हरति  
+विषये  
+प्रवणां  
+करोति  
+– The word हरति does not mean destroys. So it is  
+commented as विषये प्रवणां करोति – it makes the mind deeply interested in  
+
+sense objects. The example indicates that the boat is being carried away to a place which is against one’s liking and this is in accordance to that.
+
+यथा  
+अम्भसि  
+नीयमानां  
+नावं  
+प्रतिकूलो  
+वायुः  
+प्रसह्य  
+हरति  
+– The word अम्भसि is not connected to  
+हरति and that is indicated as अम्भसि नीयमानाम्. प्रतिकूलवायु means winds which  
+
+are not favourable but blowing in some other direction.
 </details>
 </details>
 
@@ -52,6 +233,19 @@ title = "67 इन्द्रियाणां हि"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/67_indriyANAM_hi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥2.67॥  
+  
+**इन्द्रियाणां हि** यस्मात् **चरतां** स्वस्व-विषयेषु प्रवर्तमानानां **यत् मनः अनुविधीयते** अनुप्रवर्तते **  
+तत्** इन्द्रिय-विषय-विकल्पनेन प्रवृत्तं मनः **अस्य** यतेः **हरति प्रज्ञाम्** आत्मानात्म-विवेकजां नाशयति।  
+कथम् **वायुः नावम् इव अम्भसि** उदके जिगमिषतां मार्गाद् उद्धृत्य उन्मार्गे  
+यथा वायुः नावं प्रवर्तयति एवम् आत्म-विषयां प्रज्ञां हृत्वा मनो विषय-विषयां करोति॥  
+यततो हि इत्य् उपन्यस्तस्यार्थस्य अनेकधा उपपत्तिम् उक्त्वा  
+तं चार्थम् उपपाद्य उपसंहरति
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥2.67॥  
@@ -95,40 +289,61 @@ Lord concludes thus:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.67॥ आकाङ्क्षाद्वारा श्लोकान्तरमुत्थापयति **अयुक्तस्येति।**
-विक्षिप्तचेतसो भावनाभावे साक्षात्कारलक्षणा बुद्धिर्न भवतीति हेत्वन्तरेण
-साधयति **इन्द्रियाणामिति।** यत्पदोपात्तं मनस्तत्पदेनापि गृह्यते।
+॥2.67॥ आकाङ्क्षाद् वारा श्लोकान्तरमुत्थापयति **अयुक्तस्येति।**
+विक्षिप्त-चेतसो भावनाभावे साक्षात्-कार-लक्षणा बुद्धिर् न भवतीति हेत्वन्तरेण
+साधयति **इन्द्रियाणाम् इति।** यत्-पदोपात्तं मनस् तत्-पदेनापि गृह्यते।
 इन्द्रियाणां श्रोत्रादीनां विषयाः शब्दादयस्तेषां विकल्पनं मिथो विभज्य
-ग्रहणं तेनेति यावत्। दृष्टान्तं व्याकरोति **उदक** **इति।** करोति
-यस्मात्तस्मादयुक्तस्य नोत्पद्यते बुद्धिरिति योजना।
+ग्रहणं तेनेति यावत्।  
+दृष्टान्तं व्याकरोति **उदक** **इति।** करोति
+यस्मात्तस्मादयुक्तस्य नोत्पद्यते बुद्धिर् इति योजना।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.67॥ तदभावे दोषमाह **इन्द्रियाणां हीति।** हि यस्मादिन्द्रियाणां
-चरतां स्वस्वविषये प्रवर्तमानानाम्। कर्मणि षष्ठी। यत् रागादिकलुषितं मनः
-तान्यनुलक्षीकृत्य विधीयते प्रवर्त्यते। कर्मकर्तरि लकारः। प्रवर्तत
-इत्यर्थः। तत् इन्द्रियानुसारि मनोऽस्य साधकस्य प्रज्ञामात्मतत्त्वविषयां
-बुद्धिं हरति। तस्या मनोनुसारित्वात्। दृष्टान्तः स्पष्टार्थः। अन्ये तु
-इन्द्रियाणां मध्ये यदिन्द्रियमनुलक्षीकृत्य मनः प्रवर्तते तदिन्द्रियमस्य
-साधकस्य मनसो वा प्रज्ञां हरतीति योजयन्ति। आत्मविषयां प्रज्ञां हृत्वा
-मनोविषयविषयां करोतीति भाष्यमप्यालोचनीयम्।
+॥2.67॥ तद् अभावे दोषम् आह **इन्द्रियाणां हीति।** हि यस्माद् इन्द्रियाणां
+चरतां स्वस्व-विषये प्रवर्तमानानाम्।  
+कर्मणि षष्ठी।  
+यत् रागादि-कलुषितं मनः
+तान्यनुलक्षीकृत्य विधीयते प्रवर्त्यते।  
+कर्म-कर्तरि लकारः।  
+प्रवर्तत
+इत्य् अर्थः।  
+तत् इन्द्रियानुसारि मनो ऽस्य साधकस्य प्रज्ञाम् आत्म-तत्त्व-विषयां
+बुद्धिं हरति।  
+तस्या मनोनुसारित्वात्।  
+दृष्टान्तः स्पष्टार्थः।  
+अन्ये तु
+इन्द्रियाणां मध्ये यद् इन्द्रियम् अनुलक्षीकृत्य  
+मनः प्रवर्तते तद् इन्द्रियम् अस्य
+साधकस्य मनसो वा प्रज्ञां हरतीति योजयन्ति।  
+आत्म-विषयां प्रज्ञां हृत्वा
+मनो-विषय-विषयां करोतीति भाष्यम् अप्य् आलोचनीयम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.67॥ अयुक्तस्य बुद्धिर्नास्तीत्युक्तं तत्र हेतुमाह
-**इन्द्रियाणामिति।** यत्तु तदभावे दोषमाहेति तदयुक्तम्। पूर्वश्लोकऽपि
-दोषस्यैवोक्तत्वात्। इन्द्रियाणां स्वविषये प्रवर्तमानानां यन्मनोऽनुवर्तते
-तदिन्द्रियविषयविकल्पे प्रवृत्तमस्य पुरुषस्य विवेकिनः
-प्रज्ञामात्मानात्मविवेकजां हरति। अम्भसि नावं वायुरिव जले जिगमिषतां
-मार्गादुद्धृत्योन्मार्गे यथा वायुः प्रवर्तयति तद्वत्। यत्त्विन्द्रियाणां
-मध्ये यदेकमपीन्द्रियमनु लक्षीकृत्य विधीयते प्रेर्यते। प्रवर्तत इति
-यावत्। तदिन्द्रियमेकमपि मनसानुसृतं अस्य साधकस्य मनसो वा प्रज्ञां
-हरतीत्यादि तदयुक्तम्। नास्ति बुद्धिरयुक्तस्य इत्यनुरोधेन इन्द्रियानुगतमनस
-एव बुद्धिहरणकर्तृत्वस्य विवक्षितत्वात्। श्रुतं मनःपदं
-त्यक्त्वाऽश्रुतस्यैकेन्द्रियस्य यत्तत्पदेनोपादानानौचित्यात्। मनस इत्यपि
-न। साधकस्यैव प्रकृतत्वात्।
+॥2.67॥ अयुक्तस्य बुद्धिर् नास्तीत्युक्तं तत्र हेतुम् आह
+**इन्द्रियाणाम् इति।** यत् तु तद् अभावे दोषम् आहेति तदयुक्तम्।  
+पूर्वश्लोक ऽपि
+दोषस्यैवोक्तत्वात्।  
+इन्द्रियाणां स्व-विषये प्रवर्तमानानां यन् मनो ऽनुवर्तते
+तद् इन्द्रिय-विषय-विकल्पे प्रवृत्तम् अस्य पुरुषस्य विवेकिनः
+प्रज्ञामात्मानात्म-विवेकजां हरति।  
+अम्भसि नावं वायुर् इव जले जिगमिषतां
+मार्गाद् उद्धृत्योन्मार्गे यथा वायुः प्रवर्तयति तद्वत्।  
+यत्त्विन्द्रियाणां
+मध्ये यद् एकम् अपीन्द्रियम् अनु लक्षीकृत्य विधीयते प्रेर्यते।  
+प्रवर्तत इति
+यावत्।  
+तद् इन्द्रियम् एकम् अपि मनसानुसृतं अस्य साधकस्य मनसो वा प्रज्ञां
+हरतीत्यादि तद-युक्तम्।  
+नास्ति बुद्धिरयुक्तस्य इत्य्-अनुरोधेन इन्द्रियानुगतम् अनस
+एव बुद्धि-हरण-कर्तृत्वस्य विवक्षितत्वात्।  
+श्रुतं मनः-पदं
+त्यक्त्वा ऽश्रुतस्यैकेन्द्रियस्य यत् तत्-पदेनोपादानान् औचित्यात्।  
+मनस इत्य् अपि
+न।  
+साधकस्यैव प्रकृतत्वात्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
@@ -136,23 +351,32 @@ Lord concludes thus:
 ॥2.67॥ अयुक्तस्य कुतो नास्ति बुद्धिरित्यत आह चरतां स्वविषयेषु
 प्रवर्तमानानामवशीकृतानामिन्द्रियाणां मध्ये  
   
-यदेकमपीन्द्रियमनुलक्षीकृत्य मनोऽनुविधीयते प्रेर्यते। प्रवर्तत इति यावत्।
-कर्मकर्तरि लकारः। तदिन्द्रियमेकमपि मनसानुसृतमस्य साधकस्य मनसो वा
-प्रज्ञामात्मविषयां शास्त्रीयां हरत्यपनयति मनसस्तद्विषयाविष्टत्वात्।
-यदैकमपीन्द्रियं प्रज्ञां हरति तदा सर्वाणि हरन्तीति किमु
-वक्तव्यमित्यर्थः। दृष्टान्तस्तु स्पष्टः। अम्भस्येव
-वायोर्नौकाहरणसामर्थ्यं न भुवीति  
+यद् एकम् अपीन्द्रियमनुलक्षी-कृत्य मनो ऽनुविधीयते प्रेर्यते।  
+प्रवर्तत इति यावत्।
+कर्म-कर्तरि लकारः।  
+तद् इन्द्रियम् एकम् अपि मनसानुसृतम् अस्य साधकस्य मनसो वा
+प्रज्ञाम् आत्म-विषयां शास्त्रीयां हरत्यपनयति मनसस् तद् विषयाविष्टत्वात्।
+यद् ऐकमपीन्द्रियं प्रज्ञां हरति तदा सर्वाणि हरन्तीति किमु
+वक्तव्यम् इत्यर्थः।  
+दृष्टान्तस् तु स्पष्टः।  
+अम्भस्येव
+वायोर् नौकाहरण-सामर्थ्यं न भुवीति  
   
-सूचयितुमम्भसीत्युक्तम्। एवं दार्ष्टान्तिकेऽप्यम्भःस्थानीये मनश्चाञ्चल्ये
-सत्येव प्रज्ञाहरणसामर्थ्यमिन्द्रियस्य नतु भूस्थानीये  
+सूचयितुमम्भसीत्युक्तम्।  
+एवं दार्ष्टान्तिकेऽप्यम्भः-स्थानीये मनश् चाञ्चल्ये
+सत्य् एव प्रज्ञाहरण-सामर्थ्यम् इन्द्रियस्य न तु भू-स्थानीये  
   
-मनःस्थैर्य इति सूचितम्।
+मनः-स्थैर्य इति सूचितम्।
 </details>
-
 
 <details><summary>रामरायः - ६७</summary>
 
-इन्द्रियाणामिति। इन्द्रियाणां स्वविषयेषु चरतां सतां, यद्वा चरतामिन्द्रियाणामिति कर्मणि षष्ठी। चरन्ति इन्द्रियाणीत्यर्थः। यदिति मनसो विशेषणम्। सांयात्रिकाः पोतवणिजः। विषयविषयां शब्दादिविषयां प्रज्ञाम्॥६७॥
+इन्द्रियाणाम् इति।  
+इन्द्रियाणां स्वविषयेषु चरतां सतां, यद् वा चरताम् इन्द्रियाणाम् इति कर्मणि षष्ठी।  
+चरन्ति इन्द्रियाणीत्यर्थः।  
+यद् इति मनसो विशेषणम्।  
+सांयात्रिकाः पोतवणिजः।  
+विषय-विषयां शब्दादि-विषयां प्रज्ञाम्॥६७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -168,8 +392,33 @@ For, the mind which yields to the roving senses carries away his knowledge, as t
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-इन्द्रियाणामिति । स्वार्थेषु निरङ्कुशं चरतां चक्षुरादीनां सर्वेषामिन्द्रियाणां यन्मनो ऽन्तःकरणमनुविधीयते, इन्द्रियवशं प्राप्य तदनुकूलतया प्रवर्तत इत्यर्थः । अस्य मुमुक्ष्वाभासस्य तन्मनः श्रुत्याचार्यप्रसादात्तात्मानात्मविवेकजां प्रज्ञां वायुरम्भसि समुद्रे ऽकुशलकर्णधाराधिष्ठितां नावमिव हरति । हि यस्मादेवं तस्माद्विक्षिप्तचित्तस्य ब्रह्मात्मबुद्धिभावनाशान्तिसुखानि न सिध्यन्तीत्यर्थः ।  
-यततो ह्यपीत्यारभ्योपपादितमर्थमुपसंहरति—
+इन्द्रियाणाम् इति ।  
+स्वार्थेषु निरङ्कुशं चरतां चक्षुरादीनां सर्वेषामिन्द्रियाणां यन् मनो ऽन्तःकरणमनुविधीयते,  
+इन्द्रिय-वशं प्राप्य तद् अनुकूलतया प्रवर्तत इत्य् अर्थः ।  
+अस्य मुमुक्ष्व्-आभासस्य तन्-मनः श्रुत्य्-आचार्य-प्रसादात्तात्मानात्म-विवेकजां प्रज्ञां वायुरम्भसि  
+समुद्रे ऽकुशल-कर्ण-धाराधिष्ठितां नावम् इव हरति ।  
+हि यस्माद् एवं तस्माद् विक्षिप्त-चित्तस्य ब्रह्मात्म-बुद्धि-भावनाशान्ति-सुखानि न सिध्यन्तीत्यर्थः ।  
+य ततो ह्यपीत्यारभ्योपपादितमर्थमुपसंहरति—
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> इन्द्रियाणां हि चरतां यन् मनो ऽनुविधीयते।  
+> तद् अस्य हरति प्रज्ञां वायुर् नावमिवाम्भसि॥६७॥
+
+(इन्द्रिय-निग्रहाभावे विषयाधीनेष्व्  
+इन्द्रियेषु सत्सु) तदानुकूल्येनैव च ये संचरन्ति  
+तैर्विषय-सागरं प्रविष्टैर् अपि पुरुषैर् न कथम् अपि विषय-सागर उत्तीर्णो भवति।  
+यथा नाविकेनापाय-स्थलानि हृदजल-भ्रम-पाषाण-प्रदेशादीनि दूरतः परिहाय संचालिता  
+नौस्तरिसंनिधिं यावद्-अनुप्राप्यते तावद् एव यदि वात्याऽऽकृष्टा भवेत् तर्हि वात्यावशां तथाविधां नावम् अपाय-प्रदेशात् परिहापयितुं स नाविकः समर्थो न भवति।  
+तद्वद् विषयासक्तस्येन्द्रियाण्याकृष्टानि भवेयुर् एव।  
+यदि कदाचित् पुरुषः कौतुकेन लालनयेवेन्द्रियाणि विषयेषु प्रवर्तयेत्  
+तर्हि नियतं स सांसारिक-दुःखैर् आक्रान्त इति विद्धि।  
+(यद्यपि सागर-प्रवेशं विना सागरोतरणं न संभवति।  
+उत्तरणस्य प्रवेशानुविधायित्वात्  
+तथाऽपि न तदर्थं हठाद् विषयोन्मुखेन भवितव्यम्।  
+किंत्वे तावत्-काल-पर्यन्तं यावान् विषयोपभोगो जातस्तावानेव तत्र पर्याप्तो भवति)॥६७॥
+</details>
 </details>
 </details>
 
@@ -407,3 +656,17 @@ For the heart which follows the rambling senses leads away his judgment, as the 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P181]] SLOKAM 67  
+इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते।  
+तदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि॥  
+indriyANAm hi caratAm yat mano anuvidhIyate ।  
+tat asya harati praj~nAm vAyu: nAvam iva ambhasi ॥  
+Meaning:  
+
+The senses moving towards sense objects followed by the mind carries away the discrimination of one like the ship on waters by the wind. Comments: KrshNa reiterates the idea stressed in sloka 60 where he said, indriyANi pramAthIni haranti prasabham mana: in a more poetic expression here. As the ship on the waters, which is not controlled properly, is carried away by the wind and wanders aimlessly here and there, so too the mind is carried away by the senses which makes it run after the sense objects.
+
+The simile expressed above can be explained as follows: The intellect of one who has not controlled his senses and the mind, is the ship. The wind is the sense to which the mind is attached. The waters are the ocean of samsAra consisting of the streams of sense enjoyments. The goal of man is to reach the Supreme. But the sense experience draws him away from the goal and makes him get entangled in the whirlpool of desire and without realizing, he is carried far away from his destination. On the other hand when the same ship is steered by a capable helmsman it reaches the destination without obstacles. When the intellect is fixed on the Lord, He Himself becomes the Helmsman and guides us in the right direction
+</details>

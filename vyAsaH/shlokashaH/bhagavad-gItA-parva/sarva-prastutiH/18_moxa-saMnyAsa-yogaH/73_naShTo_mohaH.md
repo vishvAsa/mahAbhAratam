@@ -18,10 +18,19 @@ title = "73 नष्टो मोहः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/73_naShTo_mohaH.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अर्जुन उवाच  
 नष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।  
 स्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव॥18.73॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+अर्जुन उवाच  
+नष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।  
+स्थितोऽस्मि गतसंमोहः करिष्ये वचनं तव॥18.73॥
+</details>
 </details>
 
 </div>
@@ -29,27 +38,273 @@ title = "73 नष्टो मोहः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/73_naShTo_mohaH.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.73॥ अर्जुन उवाच -- **मोहः** विपरीतज्ञान **त्वत्प्रसादात्** मम तद् विनष्टम्। **स्मृतिः** यथावस्थिततत्त्वज्ञानं त्वत्प्रसादाद् एव तच् च लब्धम्। अनात्मनि प्रकृतौ आत्माभिमानरूपो मोहः; परमपुरुषशरीरतया तदात्मकस्य कृत्स्नस्य चिदचिद्वस्तुनो ऽतदात्माभिमानरूपश् च; नित्यनैमित्तिकरूपस्य कर्मणः परमपुरुषाराधनतया तत्प्राप्त्युपायभूतस्य बन्धत्वबुद्धिरूपश् च; सर्वो विनष्टः। आत्मनः प्रकृतिविलक्षणत्वतत्स्वभावरहितताज्ञातृत्वैकस्वभावतापरमपुरुषशेषतातन्नियाम्यत्वैकस्वरूपताज्ञानम्; भगवतो निखिलजगदुत्पत्तिस्थितिप्रलयलीलाशेषदोषप्रत्यनीककल्याणैकस्वरूपस्वाभाविकानवधिकातिशयज्ञानबलैश्वर्यवीर्यशक्तितेजः प्रभृतिसमस्तकल्याणगुणगणमहार्णवपरब्रह्मशब्दाभिधेयपरमपुरुषयाथात्म्यविज्ञानं च; एवंरूपं परावरतत्त्वयाथात्म्यविज्ञानतदभ्यासपूर्वकाहरहरुपचीयमानपरमपुरुषप्रीत्यैकफलनित्यनैमित्तिककर्मनिषिद्धपरिहारशमदमाद्यात्मगुणनिर्वर्त्यभक्तिरूपतापन्नपरमपुरुषोपासनैकलभ्यो वेदान्तवेद्यः परमपुरुषो वासुदेवस् त्वम् इति ज्ञानं च लब्धम्। ततश् च बन्धुस्नेहकारुण्यप्रवृद्धविपरीतज्ञानमूलात् सर्वस्माद् अवसादाद् विमुक्तो **गतसन्देहः** स्वस्थः **स्थितो ऽस्मि।** इदानीम् एव युद्धादिकर्तव्यताविषयं **तव वचनं करिष्ये** यथोक्तं युद्धादिकं करिष्ये इत्यर्थः। धृतराष्ट्राय स्वस्य पुत्राः पाण्डवाश् च युद्धे किम् अकुर्वत इति पृच्छते -- सञ्जय उवाच
---
+॥18.73॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+अथ कृतज्ञतांशं व्यञ्जयन्न् अर्जुनः श्रुत-फल-सिद्ध्या प्रतिवक्ति --  
+**नष्टो मोह** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+अर्जुन उवाच --  
+**मोहः** -- विपरीत-ज्ञानम्;  
+**त्वत्-प्रसादान्** मम तद् विनष्टम्।  
+**स्मृतिः** -- यथावस्थित-तत्त्व-ज्ञानं;  
+त्वत्-प्रसादाद् एव तच् च लब्धम्।  
 
-॥18.73॥ अथ कृतज्ञतांशं व्यञ्जयन्नर्जुनः श्रुतफलसिद्ध्या प्रतिवक्तिनष्टो मोहः इति। अर्जुनेनास्यार्थस्येतःपूर्वमनवगमाद्वाक्येन प्रथमं स्मृतेरनुदयात्तन्मूलभूतशब्दजन्योऽनुभव इह स्मृतिशब्देन लक्ष्यत इत्याह -- स्मृतिर्यथावस्थिततत्त्वज्ञानमिति। स नो देवः शुभया स्मृत्या संयुनक्तु इत्यस्य मन्त्रस्यस नो बुद्ध्या शुभया संयुनक्ति(क्तु) \[श्वे.उ.3।4\] इति शाखान्तरे पाठदर्शनात्स्मृतिबुद्धिशब्दावदूरविप्रकर्षेणेकार्थौ युक्ताविति भावः। निवर्त्यमोहस्वरूपं चोपदेशस्यामूलचूडपरामर्शेन व्यनक्ति -- अनात्मनीत्यादिना। प्रकृतिविलक्षणत्वं स्वप्रकाशत्वादिभिः विकाराद्यभावात्तत्स्वभावरहितता। स्वस्थः प्रकृतिस्थ इत्यर्थः। उपदेशवचनस्य स्वरूपेणाननुष्ठेयत्वात्तेन तत्प्रतिपाद्यं लक्ष्यत इत्याह -- यथोक्तं युद्धादिकमिति।  
-        
-एवं चाभिप्रायः -- आदिशब्देन भक्तियोगपर्यन्तग्रहणम्। अननुष्ठानं तु स्मृतिभ्रंशादिति हि वक्ष्यति -- यत्तु तद्भवता (यत्तद्भगवता) प्रोक्तं पुरा केशव सौहृदात्। तत्सर्वं पुरुषव्याघ्र भ्रष्टं मे नष्टचेतसः \[अ.गी.1।6\] इति। प्रतिवक्ष्यति च भगवान् -- श्रावितस्त्वं मया गुह्यं ज्ञापितश्च सनातनम्। धर्मं स्वरूपिणं पार्थ सर्वलोकांश्च शाश्वतान्। अबुद्ध्या माग्रहीर्यत्त्वं तन्मे सुमहदप्रियम् \[अ.गी.1।910\]स हि धर्मः सुपर्याप्तो ब्रह्मणः परिवेदने \[अ.गी.1।12\] इति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.73 Arjuna said 'Delusion' or misapprehension is perverted knowledge. By Your grace it has been destroyed. 'Smrti' or memory is the knowledge of things as they really are. I have acired that. Misapprehension here is the misconception that the self is the Prakrti (body-mind) which is the non-self in reality. It consists in one not apprehending that all intelligent and non-intelligent entities, by reason of their forming the body of the Supreme Being, have Him as their Atman and are thus ensouled by Him. The misapprehension also consists in the lack of knowledge that actions, obligatory and occasional, do not cause bondage but actually form a means for the propitiation of the Supreme Being. All such misapprehensions are now destroyed. The various phases of knowledge that cleared the misunderstanding may be catalogued as follows: (1) The self is different from Prakrti and is therefore devoid of the alities of Prakrti. Its nature is that of the knower of Prakrti. (2) The self is a Sesa (sub-ordinate and servant) of the Supreme Person and is ruled by Him. The true knowledge about the Supreme Person is that He is what is signified by the expression Supreme Brahman. (3) He is the great ocean of all auspicious, excellent attributes such as knowledge, strength, glory, valour, power, brilliance etc., which are unbounded and natural. His essence consists solely of auspiciousness. He is antagonistic to all that is evil without exception. The origin, sustentation and dissolution of the entire universe are His sport. (4) You (Sri Krsna) are Vasudeva, the Supreme Person, known from the Vedanta, and who can be reached only by worship, which has taken the form of Bhakti. (5) Bhakti can be achieved by the control of the senses and the mind, the abandonment of prohibited acts and the performance of occasional and obligatory acts as solely intended for the goal of the satisfaction of the Supreme Person. Bhakti has to be developed day after day through the regular practice of the discriminatory knowledge of the higher and lower truths. All this has been attained by me (Arjuna). Therefore I stand steadfast, freed from the doubts and devoid of the depression rooted in perverted knowledge nourished by compassion and love for relatives. Now I shall fulfil Your words, concerned with fighting etc., which ought to be done by me. I shall fight as instructed by You. Such is the meaning. Sanjaya now relates to Dhrtarastra who had estioned him earlier as to what his sons and the Pandavas were doing in the battle:
+Arjuna said 'Delusion' or misapprehension is perverted knowledge. By Your grace it has been destroyed. 'Smrti' or memory is the knowledge of things as they really are. I have acired that.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अर्जुनेनास्यार्थस्येतः पूर्वम् अनवगमाद्  
+वाक्येन प्रथमं स्मृतेर् अनुदयात्  
+तन्-मूल-भूत-शब्द-जन्यो ऽनुभव इह **स्मृति**-शब्देन लक्ष्यत इत्याह --  
+**स्मृतिर् यथावस्थित-तत्त्व-ज्ञानम्** इति।  
+
+> स नो देवः शुभया स्मृत्या संयुनक्तु
+
+इत्य् अस्य मन्त्रस्य  
+
+> स नो बुद्ध्या शुभया संयुनक्ति (क्तु) \[श्वे.उ.3।4\]
+
+इति शाखान्तरे पाठ-दर्शनात्  
+स्मृति-बुद्धि-शब्दाव् अदूर-विप्रकर्षेणैकार्थौ युक्ताव् इति भावः।
+</details>
+</details>
+
+अनात्मनि प्रकृताव् आत्माभिमान-रूपो मोहः,  
+परम-पुरुष-शरीरतया तदात्मकस्य कृत्स्नस्य चिद्-अचिद्-वस्तुनो ऽतदात्माभिमान-रूपश् च,  
+नित्य-नैमित्तिक-रूपस्य कर्मणः परम-पुरुषाराधनतया तत्-प्राप्त्युपाय-भूतस्य बन्धत्व-बुद्धि-रूपश् च,  
+सर्वो विनष्टः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Misapprehension here is the misconception that the self is the Prakrti (body-mind) which is the non-self in reality. It consists in one not apprehending that all intelligent and non-intelligent entities, by reason of their forming the body of the Supreme Being, have Him as their Atman and are thus ensouled by Him. The misapprehension also consists in the lack of knowledge that actions, obligatory and occasional, do not cause bondage but actually form a means for the propitiation of the Supreme Being. All such misapprehensions are now destroyed.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+निवर्त्य-मोह-स्वरूपं चोपदेशस्यामूल-चूड-परामर्शेन व्यनक्ति -- **अनात्मनीत्यादिना**।
+</details>
+</details>
+
+आत्मनः प्रकृति-विलक्षणत्व--तत्-स्वभाव-रहितता--ज्ञातृत्वैक-स्वभावता--परम-पुरुष-शेषता--तन्-नियाम्यत्वैक-स्वरूपता-ज्ञानम्;  
+भगवतो निखिल-जगद्-उत्पत्ति-स्थिति-प्रलय-लीलाशेष-दोष-प्रत्यनीक-कल्याणैक-स्वरूप--स्वाभाविकानवधिकातिशय-ज्ञान-बलैश्वर्य-वीर्य-शक्ति-तेजः-प्रभृति-समस्त-कल्याण-गुण-गण-महार्णव--पर-ब्रह्म-शब्दाभिधेय-परम-पुरुष-याथात्म्य-विज्ञानं च;  
+एवं-रूपं परावर-तत्त्व-याथात्म्य-विज्ञान--तद्-अभ्यास-पूर्वकाहरहर् उपचीयमान--परम-पुरुष-प्रीत्येक-फल-नित्य-नैमित्तिक-कर्म--निषिद्ध-परिहार--शम-दमाद्य्-आत्म-गुण-निर्वर्त्य-भक्ति-रूपतापन्न-परम-पुरुषोपासनैक-लभ्यो वेदान्त-वेद्यः परम-पुरुषो वासुदेवस् त्वम् इति ज्ञानं च लब्धम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The various phases of knowledge that cleared the misunderstanding may be catalogued as follows: (1) The self is different from Prakrti and is therefore devoid of the alities of Prakrti. Its nature is that of the knower of Prakrti. (2) The self is a Sesa (sub-ordinate and servant) of the Supreme Person and is ruled by Him. The true knowledge about the Supreme Person is that He is what is signified by the expression Supreme Brahman. (3) He is the great ocean of all auspicious, excellent attributes such as knowledge, strength, glory, valour, power, brilliance etc., which are unbounded and natural. His essence consists solely of auspiciousness. He is antagonistic to all that is evil without exception. The origin, sustentation and dissolution of the entire universe are His sport. (4) You (Sri Krsna) are Vasudeva, the Supreme Person, known from the Vedanta, and who can be reached only by worship, which has taken the form of Bhakti. (5) Bhakti can be achieved by the control of the senses and the mind, the abandonment of prohibited acts and the performance of occasional and obligatory acts as solely intended for the goal of the satisfaction of the Supreme Person. Bhakti has to be developed day after day through the regular practice of the discriminatory knowledge of the higher and lower truths. All this has been attained by me (Arjuna).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रकृति-विलक्षणत्वं स्व-प्रकाशत्वादिभिः,  
+विकाराद्य्-अभावात् तत्-स्वभाव-रहितता।
+</details>
+</details>
+
+ततश् च बन्धु-स्नेह-कारुण्य-प्रवृद्ध-विपरीत-ज्ञान-मूलात् सर्वस्माद् अवसादाद् विमुक्तो **गत-सन्देहः** स्वस्थः **स्थितो ऽस्मि।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore I stand steadfast, freed from the doubts and devoid of the depression rooted in perverted knowledge nourished by compassion and love for relatives.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**स्वस्थः** = प्रकृतिस्थ इत्य् अर्थः।
+</details>
+</details>
+
+इदानीम् एव युद्धादि-कर्तव्यता-विषयं **तव वचनं करिष्ये** -- यथोक्तं युद्धादिकं करिष्य इत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Now I shall fulfil Your words, concerned with fighting etc., which ought to be done by me. I shall fight as instructed by You. Such is the meaning.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उपदेश-वचनस्य स्वरूपेणाननुष्ठेयत्वात् तेन तत्-प्रतिपाद्यं लक्ष्यत इत्याह --  
+**यथोक्तं युद्धादिकम्** इति।  
+
+एवं चाभिप्रायः -- आदि-शब्देन भक्ति-योग-पर्यन्त-ग्रहणम्।  
+अननुष्ठानं तु स्मृति-भ्रंशाद् इति हि वक्ष्यति --  
+
+> यत् तु तद् भवता (यत् तद् भगवता) प्रोक्तं पुरा केशव सौहृदात्।  
+तत् सर्वं पुरुष-व्याघ्र भ्रष्टं मे नष्ट-चेतसः \[अ.गी.1।6\]
+
+इति।  
+प्रतिवक्ष्यति च भगवान् --  
+
+> श्रावितस् त्वं मया गुह्यं ज्ञापितश् च सनातनम्।  
+धर्मं स्वरूपिणं पार्थ सर्व-लोकांश् च शाश्वतान्।  
+अबुद्ध्या माग्रहीर् यत् त्वं तन् मे सुमहद् अप्रियम् \[अ.गी.1।9-10\]  
+स हि धर्मः सुपर्याप्तो ब्रह्मणः परिवेदने \[अ.गी.1।12\]
+
+इति।
+</details>
+</details>
+
+धृतराष्ट्राय स्वस्य पुत्राः पाण्डवाश् च युद्धे किम् अकुर्वत इति पृच्छते -- सञ्जय उवाच --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sanjaya now relates to Dhrtarastra who had estioned him earlier as to what his sons and the Pandavas were doing in the battle:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 By Thy Grace, Achyuta! infatuation has left me and wisdom has been gained. I now sit with all doubts dispelled. I am settled. I will do Thy bidding.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P81]] Sloka 18.73
+
+अजुnन उवाच  
+नPो मोहः †मृतिलnqधा ]व]‡सादाpमया¼युत ।  
+ि†थतोऽि†म गतसpदेहः कYरLये वचनं तव ।। 73 ॥  
+अ¼युत Hey Achyuta, ]व]‡सादात् with your grace, मोह: my delusion or vipareeta jnaana नP: was  
+destroyed. मया †मृति: लqधा The knowledge of realities, Tattva Jnaana, was acquired by me.  
+गतसpदेह: ि†थतोऽि†म I have got rid of all doubts. तव वचनं कYरLये I will follow your teaching.  
+मोहः – विपरीत„ानं, ]व]‡सादात् मम तत् विनPम् । †मृतिः – यथावि†थतत‚व„ानं, ]व]‡सादादेव तत् च लqधम् ।  
+अना]मनि ‡कृतौ आ]माभिमान‘पो मोहः, परमपु}षशरीरतया तदा]मक†य कृ]¸†य चिदचिÔ†तुनः अतदा]माभिमान‘पः  
+च, नि]यनैमिि§क‘प†य कमnणः परमपु}षाराधनतया त]‡ा#युपायभूत†य बpधक]वबुिƒ‘पः च, सवâ विनPः । आ]मनः  
+‡कृतिविलiण]व-त]†वभाव-रहितता „ातृ]वैक†वभावता परमपु}षशेषता ति•या·य]वैक†व‘पता„ानम्,  
+
+Page 81 of 91
+
+[[P82]] निखिलजगदुÊवि†थति-‡लयलीलाशेषदोष‡]यनीकक¥याणैक†व‘प-†वाभाविकानवधिकातिशय-  
+„ानबलै¯यnवीयnशि•तेजः ‡भृति-सम†तक¥याणगुणगणमहाणnव-पर‹Œशqदाभिधेय-परमपु}ष-याथा]·य„ानं च; एवं  
+‘प-परावरत‚वयाथा]·य-वि„ान-तदÁयासपूवnकाहरह}पचीयमान-परमपु}ष-‡ी]येकफल-नि]यनैमिि§ककमn-  
+निषिƒपYरहार-शमदमा•ा]मगुणनिवn]यn-भि•‘पताप•-परमपु}षोपासनैकलÁयो वेदाpतवे•ः परमपु}षो वासुदेवः ]वम्  
+इति „ानं च लqधम् । ततः च बpधु¸ेहका}Úय‡वृƒ-विपरीत„ानमूलात् सवn†मात् अवसादात् विमु•ो गतसंदेहः †व†थः  
+ि†थतः अि†म । इदानीम् एव युƒाgदकतn•ताविषयं तव वचनं कYरLये; यथो•ं युƒाgदकं कYरLये इ]यथnः ।  
+
+Arjuna says:
+
+मोहः – विपरीत„ानं, ]व]‡सादात् मम तत् विनPम् – Moha means vipareeta jnaana – delusion. With  
+
+YOUR grace, that was destroyed.
+
+†मृतिः – यथावि†थतत‚व„ानं, ]व]‡सादादेव तत् च लqधम् – smruti means knowledge of realities as they  
+
+are. With YOUR grace, that was acquired by me.
+
+अना]मनि ‡कृतौ आ]माभिमान‘पो मोहः, - Delusion of the form of having the idea of Atman in Prakruti  
+
+which is not the Atman,
+
+परमपु}षशरीरतया तदा]मक†य कृ]¸†य चिदचिÔ†तुनः अतदा]माभिमान‘पः च, - Also thinking that all entities  
+
+moving and non-moving which are all having Parama Purusha as their inner self being their shareera, are not having Parama Purusha as their inner self,
+
+नि]यनैमिि§क‘प†य कमnणः परमपु}षाराधनतया त]‡ा#युपायभूत†य बpधक]वबुिƒ‘पः च,- also, the nitya and  
+
+naimittika karmas which are the means to attaining Parama Purusha being forms of HIS worship, thinking that they bind one to samsara,
+
+सवâ विनPः – all these kinds of wrong understanding were destroyed.  
+आ]मनः ‡कृतिविलiण]व-त]†वभाव-रहितता „ातृ]वैक†वभावता - the knowledge of the essential nature of  
+
+the Atman as being very different from Prakruti and not having its nature, being of the nature of knowership alone,
+
+परमपु}षशेषता ति•या·य]वैक†व‘पता„ानम्, - And that Atman is subservient to Parama Purusha and  
+
+is being ruled over by Paramatman alone – this kind of nature of essential nature of the Atman (was acquired by me).
+
+Page 82 of 91
+
+[[P83]] निखिलजगदुÊवि†थति-‡लयलीलाशेषदोष‡]यनीकक¥याणैक†व‘प-†वाभाविकानवधिकातिशय-  
+„ानबलै¯यnवीयnशि•तेजः ‡भृति-सम†तक¥याणगुणगणमहाणnव-पर‹Œशqदाभिधेय-परमपु}ष-याथा]·य„ानं च; - The  
+
+real nature of Parama Purusha as it is, that HE is the cause of creation, sustenance and dissolution of this entire universe, that all these are HIS leela or sport, HIS nature is opposed to everything evil, HE is an abode to only auspicious qualities, HE is an ocean of host of all
+
+auspicious qualities such as „ान, बल, ऐ¯यn, वीयn, शि•, तेजस् etc. which are all natural to HIM and  
+
+are unsurpassed and HE is addressed by the word Parabrahman,
+
+एवं ‘प-परावरत‚वयाथा]·य-वि„ान- this kind of knowledge of the real nature of lower and higher  
+
+realities as it is (was acquired by me).
+
+तदÁयासपूवnकाहरह}पचीयमान- (And that YOU are attainable only through Upaasanaa,) which is of  
+
+the form of practice of continous contemplation of such knowledge, increasing day by day,
+
+परमपु}ष-‡ी]येकफल-नि]यनैमिि§ककमn-निषिƒपYरहार- along with performance of nitya and naimittika  
+
+karmas and avoiding prohibited karmas – with the idea that they are performed only for causing pleasure to Parama Purusha,
+
+शमदमा•ा]मगुणनिवn]यn- and achievable by inculcating आ]मगुणs or qualities such as shama, dama  
+
+and others,
+
+भि•‘पताप•- being of the form of devotion,  
+परमपु}षोपासनैकलÁयो – being possible to attain only through such Parama Purusha upaasanaa,  
+वेदाpतवे•ः परमपु}षो वासुदेवः ]वम् इति „ानं च लqधम् – that Parama Purusha, Vasudeva, who is known  
+
+only from Vedanta, YOU are only that – this knowledge is also acquired.
+
+ततः च बpधु¸ेहका}Úय‡वृƒ-विपरीत„ानमूलात् सवn†मात् अवसादात् विमु•ो – Because of that I am relieved  
+
+of the depression of all sorts caused by the wrong understanding which had grown out of compassion and attachment towards relatives,
+
+गतसंदेहः †व†थः ि†थतः अि†म – and I now stand freed from all doubts and steadfast in this  
+
+understanding.
+
+Page 83 of 91
+
+[[P84]] इदानीम् एव युƒाgदकतn•ताविषयं तव वचनं कYरLये; यथो•ं युƒाgदकं कYरLये इ]यथnः – Now I shall follow your  
+
+advice concerning waging war etc . That means I will engage in this war etc. as told.
+
+नPो मोह: - Arjuna expresses his greatefulness and tells that he did reap the benefit of the  
+
+upadesha.
+
+†मृति: लpधा – Arjuna had not heard such upadesha earlier. So the word †मृति: does not indicate  
+
+that he remembered something he had heard earlier. Hene it is not in the sense of
+
+remembrance here. That is why Bhashya explains as त‚व„ान acquired thru upadesha. The  
+experience derived from the words of Krishna. Explained as यथावि†थतत‚व„नम्. There is usage in  
+shruti in such sense for the word †मृति in the sense of „ान also as shown by Swamy Deshika. In  
+Mahanarayana, स नो देव: शुभया †मृ]या संयुन•ु (महा.) and स नो बु£Uया शुभया संयुन•ु (¯े. 3-4) says  
+shvetashvatara upanishat. So we can see that †मृति and बुिƒ as used as in the same sense.  
+मोह: - When we examine the upadesha fully, the wrong understandings that are to be destroyed  
+with such upadesha are nothing but अना]मनि आ]मबुिƒ: and such. Hence bhashya explains them  
+
+such.
+
+कYरLये वचनं तव – The upadesha can be put to practice by following the teachings only. That is  
+told as यथो•ं युƒाgदकम्. The word आgद indicates all other things such as karmayoga etc till  
+
+Bhaktiyoga.
+
+Not following is due to loss of memory. Later Arjuna forgets all these teachings. He says य§ु  
+तÊवता ‡ो•ं पुरा केशव सौèदात् । त]सव• पु}ष•ाÿ ñPं मे नPचेतस: (भा. आ¯. 17-6). Krishna gets very  
+angry with Arjuna and saya, Dावित†]वं मया गु«ं „ापित¹ सनातनम् । धम• †व‘पिणं पाथn सवnलोकां¹  
+शा¯तान् । अबु£Uया य•गृÚहीया: तpमे सुमहदि‡यम् । etc. This shows मनुLय†वभाव – that’s is why we need  
+
+to keep studying and listening to these teaching again and again.
 </details>
 </details>
 
@@ -58,6 +313,22 @@ By Thy Grace, Achyuta! infatuation has left me and wisdom has been gained. I now
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/73_naShTo_mohaH.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.73॥ -- **नष्टः मोहः** अज्ञानजः समस्त-संसारानर्थ-हेतुः; सागर इव दुरुत्तरः।  
+**स्मृति**श्च आत्म-तत्त्व-विषया **लब्धा;**  
+यस्याः लाभात् सर्व-हृदय-ग्रन्थीनां विप्रमोक्षः **  
+त्वत्-प्रसादात्** तव प्रसादात् **मया** त्वत्-प्रसादम् आश्रितेन **अच्युत।** अनेन मोह-नाश-प्रश्न-प्रतिवचनेन  
+सर्व-शास्त्रार्थ-ज्ञान-फलम् एतावद् एवेति निश्चितं दर्शितं भवति; यतः ज्ञानात् मोह-नाशः आत्म-स्मृति-लाभश् चेति।  
+तथा च श्रुतौ अनात्मवित् शोचामि (छा0 उ₀ 7।1।3) इति उपन्यस्य आत्म-ज्ञानेन सर्व-ग्रन्थीनां विप्रमोक्षः उक्तः भिद्यते हृदय-ग्रन्थिः (मु0 उ₀ 2।2।8) तत्र को मोहः कः शोकः एकत्वमनुपश्यतः (ई0 उ₀ 7) इति च मन्त्र-वर्णः।  
+अथ इदानीं त्वच्-छासने **स्थितः अस्मि गत-संदेहः** मुक्त-संशयः।  
+**करिष्ये वचनं तव।** अहं त्वत्-प्रसादात् कृतार्थः;  
+न मे कर्तव्यम् अस्ति इत्य् अभिप्रायः॥  
+परिसमाप्तः शास्त्रार्थः।  
+अथ इदानीं कथा-संबन्ध-प्रदर्शनार्थं संजयः उवाच --,**संजय उवाच --,**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.73॥ -- **नष्टः मोहः** अज्ञानजः समस्तसंसारानर्थहेतुः; सागर इव दुरुत्तरः। **स्मृति**श्च आत्मतत्त्वविषया **लब्धा;** यस्याः लाभात् सर्वहृदयग्रन्थीनां विप्रमोक्षः **त्वत्प्रसादात्** तव प्रसादात् **मया** त्वत्प्रसादम् आश्रितेन **अच्युत।** अनेन मोहनाशप्रश्नप्रतिवचनेन सर्वशास्त्रार्थज्ञानफलम् एतावदेवेति निश्चितं दर्शितं भवति; यतः ज्ञानात् मोहनाशः आत्मस्मृतिलाभश्चेति। तथा च श्रुतौ अनात्मवित् शोचामि (छा0 उ₀ 7।1।3) इति उपन्यस्य आत्मज्ञानेन सर्वग्रन्थीनां विप्रमोक्षः उक्तः भिद्यते हृदयग्रन्थिः (मु0 उ₀ 2।2।8) तत्र को मोहः कः शोकः एकत्वमनुपश्यतः (ई0 उ₀ 7) इति च मन्त्रवर्णः। अथ इदानीं त्वच्छासने **स्थितः अस्मि गतसंदेहः** मुक्तसंशयः। **करिष्ये वचनं तव।** अहं त्वत्प्रसादात् कृतार्थः; न मे कर्तव्यम् अस्ति इत्यभिप्रायः॥ परिसमाप्तः शास्त्रार्थः। अथ इदानीं कथासंबन्धप्रदर्शनार्थं संजयः उवाच --,**संजय उवाच --,**
@@ -124,54 +395,77 @@ order to show the connection (of this) with the (main) narrative-.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.73॥ एवं पृष्टः स्वस्य कृतकृत्यतां ज्ञापयन्नर्जुन उवाच -- **नष्टो
-मोह इति।** मोहः पूर्वोक्तो द्विविधोऽपि नष्टः। स्मृतिरयमहमस्मि
-परंब्रह्मेत्यात्मानुसंधानरूपा आत्मतत्त्वविषया लब्धा। यस्य लाभेन
-सर्वहृदयग्रन्थीनांयावान्यश्चास्मि तत्त्वतः इत्यत्रोदाहृतानां
-चिज्जडैक्यभ्रमप्रभवानां विमोक्षो भवति। तथा च
-श्रूयतेवियोगायोग्यस्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षः इति।
-त्वत्प्रसादान्मयाच्युत स्मृतिर्लब्धेति संबन्धः। स्थितोऽस्मि त्वच्छासने
-इति शेषः। गतसंदेहो नष्टसंदेह इत्यनेनानात्मन्यात्मधीरूपो मोहो नष्ट इति
-दर्शितम्। करिष्ये वचनं तवेत्यनेन स्वधर्मे युद्धे चाधर्मधीरूपोऽपि मोहो
+॥18.73॥ एवं पृष्टः स्वस्य कृत-कृत्यतां ज्ञापयन्नर्जुन उवाच -- **नष्टो
+मोह इति।** मोहः पूर्वोक्तो द्वि-विधो ऽपि नष्टः।  
+स्मृतिर् अयम् अहम् अस्मि
+परंब्रह्मेत्यात्मानुसंधान-रूपा आत्म-तत्त्व-विषया लब्धा।  
+यस्य लाभेन
+सर्व-हृदय-ग्रन्थीनांयावान्यश् चास्मि तत्त्वतः इत्यत्रोदाहृतानां
+चिज्-जडैक्य-भ्रम-प्रभवानां विमोक्षो भवति।  
+तथा च
+श्रूयते वियोगायोग्य-स्मृति-लम्भे सर्व-ग्रन्थीनां विप्रमोक्षः इति।
+त्वत्-प्रसादान् मयाच्युत स्मृतिर् लब्धेति संबन्धः।  
+स्थितो ऽस्मि त्वच्-छासने
+इति शेषः।  
+गत-संदेहो नष्ट-संदेह इत्यनेनानात्मन्यात्मधीरूपो मोहो नष्ट इति
+दर्शितम्।  
+करिष्ये वचनं तवेत्य्-अनेन स्व-धर्मे युद्धे चाधर्मधीरूपो ऽपि मोहो
 नष्ट इति दर्शितम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.73॥ भगवदनुग्रहात्स्वस्य कृतार्थताकथनेन भगवन्तं परितोषयिष्यन्नर्जुन
-उवाच। नष्टो मोहोऽज्ञानजन्यः समस्तसंसारहेतुः सागर इव दुस्तरः नष्टः नाशं
-गतः; स्मृतिश्च त्वत्प्रसादान्मया लब्धा
-अच्युताभिन्नत्वात्स्वरुपात्कदाप्यप्रच्युतः
-जरामरणादिवर्जितकर्तृत्वभोक्तृत्वादिविनिर्मुक्त इत्यात्मतत्त्वविषया
-सर्वग्रन्थ्यादिविप्रमोक्षहेतुभूता स्मृतिर्लब्धेति सूचयन्संबोधयति --
-अच्युतेति। स्वयं ज्योतिषि प्रत्यगभिन्ने ब्रह्मण्यविद्याभ्रमं विद्यापनयति
-नाविदितं प्रकाशयतीति बोधयितुं स्मृतिर्लब्धेत्युक्तं। अज्ञानसंमोहनाशः
-आत्मस्मृतिप्रतिलाभश्चेत्येतावदेव सर्वशास्त्रज्ञानफलमित्यनेन
-प्रश्नप्रतिवचनेन निश्चितं दर्शितम्। एतादृशस्य सर्वशास्त्रार्थज्ञानफलस्य
-संप्राप्तौ तवोपदेशस्य सामर्थ्यमस्तीति लोकोपकारः सम्यक् त्वया संपादित इति
-गूढाभिसंधिः। आत्मज्ञाने सति सर्वग्रन्थ्यादिविप्रमोहश्च श्रुतावुक्तः।
-तथाच श्रुतिःभिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः। क्षीयन्ते चास्य
-कर्माणि तस्मिन्दृष्टे परावरे। तत्र को मोहः कः शोक एकत्वमनुपश्यतः
-इत्याद्या। अथेदानीं धर्मतत्त्वे च गतसंदेहः मुक्तसंशयः त्वच्छासने
-स्थितोऽस्मि। तव वचनमहं करिष्ये। त्वत्प्रसादात्कृतार्थस्य मम न
-किंचित्कर्तव्यमस्तीत्यभिप्रायः।
+॥18.73॥ भगवद्-अनुग्रहात्स्वस्य कृतार्थताकथनेन भगवन्तं परितोषयिष्यन्नर्जुन
+उवाच।  
+नष्टो मोहो ऽज्ञान-जन्यः समस्त-संसार-हेतुः सागर इव दुस्तरः नष्टः नाशं
+गतः; स्मृतिश् च त्वत्-प्रसादान्मया लब्धा
+अच्युताभिन्नत्वात् स्वरुपात्क-दाप्य-प्रच्युतः
+जरा-मरणादि-वर्जित-कर्तृत्व-भोक्तृत्वादि-विनिर्मुक्त इत्य् आत्म-तत्त्व-विषया
+सर्व-ग्रन्थ्यादि-विप्रमोक्ष-हेतु-भूता स्मृतिर् लब्धेति सूचयन्संबोधयति --
+अच्युतेति।  
+स्वयं ज्योतिषि प्रत्यग्-अभिन्ने ब्रह्मण्य-विद्या-भ्रमं विद्यापनयति
+नाविदितं प्रकाशयतीति बोधयितुं स्मृतिर् लब्धेत्य्-उक्तं।  
+अज्ञान-संमोह-नाशः
+आत्म-स्मृति-प्रतिलाभश् चेत्य् एतावद् एव  
+सर्व-शास्त्र-ज्ञानफलमित्य् अनेन
+प्रश्न-प्रतिवचनेन निश्चितं दर्शितम्।  
+एतादृशस्य सर्व-शास्त्रार्थ-ज्ञान-फलस्य
+संप्राप्तौ तवोपदेशस्य सामर्थ्यम् अस्तीति  
+लोकोपकारः सम्यक् त्वया संपादित इति
+गूढाभिसंधिः।  
+आत्म-ज्ञाने सति सर्व-ग्रन्थ्यादि-विप्रमोहश् च श्रुताव् उक्तः।
+तथाच श्रुतिःभिद्यते हृदय-ग्रन्थिश्छिद्यन्ते सर्व-संशयाः।  
+क्षीयन्ते चास्य
+कर्माणि तस्मिन् दृष्टे परावरे।  
+तत्र को मोहः कः शोक एकत्वमनुपश्यतः
+इत्य्-आद्या।  
+अथेदानीं धर्म-तत्त्वे च गत-संदेहः मुक्त-संशयः त्वच्-छासने
+स्थितो ऽस्मि।  
+तव वचनमहं करिष्ये।  
+त्वत्-प्रसादात् कृतार्थस्य मम न
+किंचित्कर्तव्यमस्तीत्य्-अभिप्रायः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.73॥ एवं पृष्टः कृतार्थत्वेन पुनरुपदेशानपेक्षतामात्मन अर्जुन उवाच --
-नष्टो मोह इति। नष्ट उच्छिन्नो मोहोऽज्ञानकृतो विपर्ययः तन्नाशकमाह।
-स्मृतिर्लब्धा त्वत्प्रसादान्मया यस्मात्त्वदुपदेशादात्मज्ञानं लब्धं
-सर्वसंशयानाक्रान्ततया प्राप्तमतः सर्वप्रतिबन्धशून्येनात्मज्ञानेन मोहो
-नष्ट इत्यर्थः। हेऽच्युत; आत्मत्वेन निश्चितत्वात्वियोगायोग्यस्मृतिलम्भने
-सर्वग्रन्थीनां विप्रमोक्षः इति श्रुत्यर्थमनुभवन्नाह -- स्थितोऽस्मीति।
-स्थितोस्मि गतसंदेहो निवृत्तसर्वसंदेहः स्थितोऽस्मि युद्धकर्तव्यतारूपे
-त्वच्छासने। यावज्जीवं च करिष्ये वचनं तव भगवतः परमगुरोराज्ञां
-पालयिष्यामीति प्रयाससाफल्यकथनेन भगवन्तमर्जुनः परितोषयामास। अनेन
-गीताशास्त्राध्यायिनो भगवत्प्रसादादवश्यं मोक्षफलपर्यन्तं ज्ञानं भवतीति
-शास्त्रफलमुपसंहृतं तद्धास्य विजज्ञावितिवत्।
+॥18.73॥ एवं पृष्टः कृतार्थत्वेन पुनर्-उपदेशानपेक्षतामात्मन अर्जुन उवाच --
+नष्टो मोह इति।  
+नष्ट उच्छिन्नो मोहो ऽज्ञान-कृतो विपर्ययः तन्-नाशकम् आह।
+स्मृतिर् लब्धा त्वत्-प्रसादान् मया यस्मात् त्वद्-उपदेशाद् आत्म-ज्ञानं लब्धं
+सर्व-संशयानाक्रान्ततया प्राप्तम् अतः सर्व-प्रतिबन्धशून्येनात्म-ज्ञानेन मोहो
+नष्ट इत्य् अर्थः।  
+हे ऽच्युत; आत्मत्वेन निश्चितत्वात् वियोगा–योग्य-स्मृति-लम्भने
+सर्व-ग्रन्थीनां विप्रमोक्षः इति श्रुत्य्-अर्थम् अनुभवन्नाह -- स्थितो ऽस्मीति।
+स्थितोस्मि गत-संदेहो निवृत्त-सर्व-संदेहः स्थितो ऽस्मि युद्ध-कर्तव्यता-रूपे
+त्वच्-छासने।  
+यावज्-जीवं च करिष्ये वचनं तव भगवतः परमगुरोराज्ञां
+पालयिष्यामीति प्रयास-साफल्य-कथनेन  
+भगवन्तम् अर्जुनः परितोषयाम् आस।  
+अनेन
+गीताशास्त्राध्यायिनो भगवत्-प्रसादाद् अवश्यं  
+मोक्ष-फल-पर्यन्तं ज्ञानं भवतीति
+शास्त्र-फलम् उपसंहृतं तद्धास्य विजज्ञावितिवत्।
 </details>
-
 
 <details><summary>रामरायः - ७३</summary>
 
@@ -191,13 +485,67 @@ Destroyed is delusion, and I have gained recognition through Thy Grace, O Achyut
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-जन्मजरामरणदुःखप्रवाहकारणं सर्वानर्थहेतुर्हुरन्तो मोहः स्वाज्ञानसंभवः शार्कंरवत्सद्योऽपि हे अच्युत कूटस्थ भगवन्, त्वत्प्रसादात् त्वदुपदेशजन्यज्ञानान्नष्टः । स्वरूपेणादर्शनं गत इत्यर्थः । एवं भगवदुपदिष्टवाक्यजातस्य तदर्थस्य च ग्रहणं कार्यप्रकाशनेनैव ज्ञापयित्वा तत्प्रसादसिद्धायाः स्वाज्ञानतत्कार्यनिवृत्तेः फलमाह—स्मृतिरिति । अविद्याकृतकर्तृत्वभोक्तृत्वादिसर्वसंसारनिर्मुक्तो नित्यकूटस्थोऽसङ्गचिद्रूपो निष्कलो निष्क्रियः शान्तो य आत्मा सर्ववेदान्तप्रसिद्धः स एवाहमस्मीति स्वात्मतत्त्वविषया स्मृतिर्लब्धा यथा प्रमादाद्विस्मृतार्थस्याप्तवाक्येन स्मृतिस्तथा त्वत्प्रसादान्मया लब्धा भवति । सर्वहृदयग्रन्थीनां निर्मूलनकारणं यतस्ततो गतसंदेहः गतोऽभावं गतः संदेहः स्वजनवधो दोषः कर्तुं शक्यते वा नवा, मत्कृतेन कर्मणा लेपोस्ति वा नवा, कर्तृत्वमात्मनोस्ति वा नवेत्येवमादिद्विकोटिकः स्वतत्त्वनिर्धारणविषये यस्य सोहं गतसंदेहः । गतसंदेह इत्यनेन विपरीतभावस्य तत्कारणस्य च निःशेषनिवृत्तिः सूचिता । सति विपरीतभावे तत्कारणसद्भावे च संदेहनिवृत्त्यसंभवादतः संदेहानाशात्सर्वविकल्पनायः सिद्धो भवति । एवं त्वदुपदेशजनितविज्ञानेन सर्वानर्थबीजे मोहे सकारणे विनष्टे सति संप्राप्तात्मयाथात्म्यविज्ञानोऽहं गतसंदेहः सन्नक्षोभ्यस्वभावेन स्थितोऽस्म्यविद्यातत्कार्यतद्धर्मतत्कर्मतदवस्थानिर्मुक्ताविक्रियात्मस्वरूप एव । इतःपरं मम न किंचिञ्ज्ञातव्यं प्राप्तव्यं वाप्यीषदस्ति तथापि मद्गुरोरीश्वरस्य तव वचनं करिष्ये । नन्वविद्यासंबन्धनिर्मुक्तेनार्जुनेन करिष्ये वचनं तवेति यदुक्तं तदयुक्तमेव, मुक्तस्य कर्तव्याऽसंभवान्ममेदमीश्वरस्य वचनं कर्तव्यमिति करणमज्ञधर्मो नतु तत्त्वज्ञधर्मः तज्ज्ञस्यायमीश्वरोहं तद्वचनं करिष्य इति भेदज्ञानासम्भवात् । नह्यहमेवेदं सर्वमिति सर्वमात्मानमेव विजानतो विदुषस्त्वयमीश्वर इति तस्येदं वचनमहं करिष्य इति भेदज्ञानं संभावयितुं शक्यते । कार्यशेषो वा ‘तस्य कार्यं न विद्यत’ इति विदुषः कृत्यनिषेधात् । ‘नैवास्ति किंचित्कर्तव्यमस्ति चेन्न स तत्त्ववित्’ इति कृत्यशेषवतोऽज्ञत्वस्मरणाच्च । ततो ज्ञानित्वं कर्मित्वं चैकस्य न संभवति परस्परविरुद्धं सम्राट्त्वं भिक्षुत्वं चैकस्य यथा तद्वत् । यद्यर्जुनस्य कर्तव्यशेषस्तर्हि ज्ञत्वमेव न संभवति । ननु नष्टो मोहः स्मृतिर्लब्धेत्यज्ञाननिवृत्तिर्ज्ञानप्राप्तिश्च कण्ठरवेणोक्ता अतोऽस्त्येव ज्ञत्वमितिचेन्न । करिष्ये वचनं तवेत्येवमपि कण्ठरवेणैवोक्तत्वादज्ञत्वमपि संभवति । नन्विष्टोऽसि मे दृढमिति हितबुद्ध्या दयया च मद्याजी भवेति भगवतोक्तहितवचनकरणं तज्ज्ञस्याप्यर्जुनस्य युक्तमेवेतिचेन्न । तदारुरुक्षुविषयत्वादारूढस्यास्यानुपयुक्तः । मद्यजनमारुरुक्षोः कर्तव्यमित्युक्तकर्माचरणमर्जुनस्यारूढस्यानुपयुक्तमेवेति चेत्त्वयोक्तं सत्यम् । ब्रह्मविद आरूढस्य कर्मानुपयुक्तमेव तथाप्याधिकारिकत्वादर्जुनस्य तदुपपद्यते । यथा जनकाश्वपतिप्रभृतीनां मुक्तानामप्याधिकारिणां लोकसंग्रहचिकीर्षया कर्माचरणं तद्वदर्जुनस्याप्याधिकारिकस्य ऽलोकहिताय कर्माचरणमविरुद्धमेव ‘लोकसंग्रहमेवापि संपश्यन् कर्तुमर्हसि’ ‘यद्यदाचरति श्रेष्ठः’ इति भगवता पूर्वं यदुक्तं तन्मनसि निधायोच्यते करिष्ये वचनं तवेति । इन्द्रांशत्वादर्जुनस्येन्द्रादिवदाधिकारिकत्वं तज्ज्ञत्वं लोकहितार्थं कर्मित्वं चाविरुद्धं ततो युक्तमेवोक्तं करिष्ये वचनं तवेति । यद्वा भगवत्प्रसादान्निःशेषविनष्टमोहित्वाल्लब्धात्मस्मृतित्वाच्चार्जुनः प्राप्तारूढभावः सन् स्वोत्पन्नज्ञानस्य परिपाकसिद्ध्यै समाधिं कर्तुमिच्छयां भगवदुक्तं बाह्यं सर्वं परित्यज्य मां परं ब्रह्मैवाजस्रमनुसंधेहीत्येतदर्थावबोधकं ‘सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज’ इति चरमवचनं हृदिस्थमनुवदति ‘करिष्ये वचनं तव’ इति । सन्निहितत्वादस्योपदेशस्य परमसिद्धान्तत्वाद्द्विद्वत्कृत्यत्वाच्च विदुषः स्वस्याग्रे कर्तव्यं वदति करिष्ये वचनं तवेति । अतो न कश्चिदत्र विरोध इति सिद्धम् ।  
-एवमर्जुनस्याविद्यातत्कार्यभ्रममार्जनायोपक्रान्तस्य ज्ञानशास्त्रस्य तदर्थस्य च परिसमाप्तिं ज्ञात्वा तच्छ्रवणतदर्थानुभवसंजातात्मानन्दरसातिरेकेण स्वगुरोरनुग्रहं स्वधृतिं चाविष्कर्तुं कथासंदर्भमवतारयितुं च संजय उवाच—
+जन्म-जरा-मरण-दुःख-प्रवाह-कारणं सर्वानर्थ-हेतुर्हुरन्तो  
+मोहः स्वाज्ञान-संभवः शार्कंरवत् सद्यो ऽपि हे अच्युत कूटस्थ भगवन्, त्वत्-प्रसादात् त्वद्-उपदेश-जन्य–ज्ञानान् नष्टः ।  
+स्वरूपेणादर्शनं गत इत्य् अर्थः ।  
+एवं भगवद्-उपदिष्ट-वाक्य-जातस्य तद् अर्थस्य च ग्रहणं कार्य-प्रकाशनेनैव ज्ञापयित्वा  
+तत्-प्रसाद-सिद्धायाः स्वाज्ञानतत्-कार्य-निवृत्तेः फलमाह—स्मृतिरिति ।  
+अविद्या-कृत-कर्तृत्व-भोक्तृत्वादि–सर्व-संसार-निर्मुक्तो  
+नित्य-कूटस्थो ऽसङ्गचिद्-रूपो निष्कलो निष्क्रियः शान्तो य आत्मा  
+सर्व-वेदान्त-प्रसिद्धः स एवाहमस्मीति  
+स्वात्म-तत्त्व-विषया स्मृतिर् लब्धा यथा प्रमादाद् विस्मृतार्थस्याप्त-वाक्येन स्मृतिस् तथा त्वत्-प्रसादान्मया लब्धा भवति ।  
+सर्व-हृदय-ग्रन्थीनां निर्मूलन-कारणं यतस् ततो गत-संदेहः  
+गतो ऽभावं गतः संदेहः स्व-जनवधो दोषः कर्तुं शक्यते वा नवा, मत्कृतेन कर्मणा लेपोस्ति वा नवा, कर्तृत्वम् आत्मनोस्ति वा न वेत्य्-एवमादि-द्विकोटिकः स्व-तत्त्व-निर्धारण-विषये यस्य सोहं गत-संदेहः ।  
+गत-संदेह इत्य्-अनेन विपरीत-भावस्य तत्-कारणस्य च निःशेष-निवृत्तिः सूचिता ।  
+सति विपरीत-भावे तत्-कारण-सद्भावे च संदेह-निवृत्त्यसंभवाद् अतः संदेहानाशात्  
+सर्व-विकल्पनायः सिद्धो भवति ।  
+एवं त्वद्-उपदेश-जनित-विज्ञानेन सर्वानर्थ-बीजे मोहे  
+सकारणे विनष्टे सति संप्राप्तात्म-याथात्म्य-विज्ञानो ऽहं गत-संदेहः सन्नक्षोभ्य-स्वभावेन स्थितोऽस्म्यविद्या तत्-कार्य तद् धर्म तत्-कर्म तद् अवस्थानिर्मुक्ताविक्रियात्म-स्वरूप एव ।  
+इतःपरं मम न किंचिञ्ज्ञातव्यं प्राप्तव्यं  
+वाप्यीषद् अस्ति तथापि मद्-गुरोर् ईश्वरस्य तव वचनं करिष्ये ।  
+नन्व् अविद्या-संबन्ध-निर्मुक्तेनार्जुनेन करिष्ये वचनं तवेति यद् उक्तं तद-युक्तम् एव, मुक्तस्य कर्तव्याऽसंभवान् ममेदमीश्वरस्य वचनं कर्तव्यम् इति करणम् अज्ञ-धर्मो न तु तत्त्व-ज्ञ-धर्मः  
+तज्ज्ञस्यायमीश्वरोहं तद् वचनं करिष्य इति भेद-ज्ञानासम्भवात् ।  
+नह्य् अहम् एवेदं सर्वम् इति सर्वम् आत्मानम् एव विजानतो विदुषस्त्व् अयम् ईश्वर इति तस्येदं वचनम् अहं करिष्य इति भेद-ज्ञानं संभावयितुं शक्यते ।  
+कार्य-शेषो वा ऽतस्य कार्यं न विद्यतऽ इति विदुषः कृत्यनिषेधात् ।  
+‘नैवास्ति किंचित्कर्तव्यम् अस्ति चेन्न स तत्त्व-वित्’ इति कृत्य्-अशेषवतो ऽज्ञत्वस्मरणाच् च ।  
+ततो ज्ञानित्वं कर्मित्वं चैकस्य न संभवति परस्पर-विरुद्धं सम्राट्त्वं भिक्षुत्वं चैकस्य यथा तद्वत् ।  
+यद्य् अर्जुनस्य कर्तव्य-शेषस् तर्हि ज्ञत्वम् एव न संभवति ।  
+ननु नष्टो मोहः स्मृतिर्लब्धेत्यज्ञान-निवृत्तिर् ज्ञान-प्राप्तिश् च कण्ठरवेणोक्ता  
+अतोऽस्त्येव ज्ञत्वमितिचेन्न ।  
+करिष्ये वचनं तवेत्य् एवम् अपि कण्ठरवेणैवोक्तत्वाद् अज्ञत्वम् अपि संभवति ।  
+नन्विष्टो ऽसि मे दृढम् इति हित-बुद्ध्या दयया च मद्याजी भवेति भगवतोक्त-हित-वचन-करणं  
+तज्-ज्ञस्याप्यर्जुनस्य युक्तमेवेतिचेन्न ।  
+तद् आरुरुक्षु-विषयत्वाद् आरूढस्यास्यानुपयुक्तः ।  
+मद्-यजनम् आरुरुक्षोः कर्तव्यमित्य् उक्त-कर्माचरणमर्जुनस्यारूढस्यानुपयुक्तमेवेति चेत्त्वयोक्तं सत्यम् ।  
+ब्रह्म-विद आरूढस्य कर्मानुपयुक्तम् एव  
+तथाप्याधिकारिकत्वाद् अर्जुनस्य तद् उपपद्यते ।  
+यथा जनकाश्वपति-प्रभृतीनां मुक्तानाम् अप्य् आधिकारिणां लोक-संग्रह-चिकीर्षया कर्माचरणं तद्वद्-अर्जुनस्याप्याधिकारिकस्य ऽलोकहिताय कर्माचरणमविरुद्धम् एव  
+ऽलोकसंग्रहमेवापि संपश्यन् कर्तुमर्हसिऽ  
+ऽयद्यदाचरति श्रेष्ठःऽ इति भगवता पूर्वं यद् उक्तं तन्-मनसि निधायोच्यते करिष्ये वचनं तवेति ।  
+इन्द्रांशत्वाद् अर्जुनस्येन्द्रादिवदाधिकारिकत्वं तज्-ज्ञत्वं लोक-हितार्थं कर्मित्वं चाविरुद्धं ततो युक्तम् एवोक्तं करिष्ये वचनं तवेति ।  
+यद् वा भगवत्-प्रसादान् निःशेष-विनष्टमोहित्वाल्लब्धात्म-स्मृतित्वाच्चार्जुनः  
+प्राप्ता-रूढ-भावः सन् स्वोत्पन्न-ज्ञानस्य परिपाक-सिद्ध्यै समाधिं कर्तुम् इच्छयां भगवद्-उक्तं बाह्यं सर्वं परित्यज्य  
+मां परं ब्रह्मैवाजस्रमनुसंधेहीत्येतद्-अर्थावबोधकं ‘सर्व-धर्मान् परित्यज्य  
+मामेकं शरणं व्रजऽ इति चरमवचनं हृदिस्थमनुवदति ‘करिष्ये वचनं तव’ इति ।  
+सन्निहितत्वाद् अस्योपदेशस्य परम् असिद्धान्तत्वाद्द्विद्वत् कृत्यत्वाच् च विदुषः स्वस्याग्रे कर्तव्यं वदति करिष्ये वचनं तवेति ।  
+अतो न कश्चिद् अत्र विरोध इति सिद्धम् ।  
+एवम् अर्जुनस्याविद्या-तत्कार्य-भ्रम् अमार्जनायोपक्रान्तस्य ज्ञान-शास्त्रस्य तद् अर्थस्य च परिसमाप्तिं ज्ञात्वा  
+तच्छ्रवणतद्-अर्थानुभव-संजातात्मानन्द-रसातिरेकेण स्व-गुरोर् अनुग्रहं स्वधृतिं चाविष्कर्तुं कथा-संदर्भमवतारयितुं च संजय उवाच—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-नष्ट इति । हे अच्युत ! त्वदुपदेशजनितप्रबोधमार्तण्डेन स्वाज्ञानमोहध्वान्तो नष्टः कबलितः । त्वत्प्रसादान्मया ब्रह्मैवाहमहमेव ब्रह्मेति प्रत्यगभिन्नब्रह्मस्मृतिर्लब्धा यया स्मृत्या सर्वग्रन्थीनां विप्रमोक्षो भवति । स्वाज्ञानमोहनिवृत्तितो ब्रह्मात्मस्मृतिलाभश्चेत्येतावतखलु सर्ववेदान्तसिद्धान्तज्ञानफलं यतो नातो ऽतिरिक्तमस्ति अतो ऽहं गतसंदेहः संस्त्वच्छासने स्थितो ऽस्मि । चित्तशुद्ध्यर्थं स्वधर्मानुष्ठानं कुर्विति यत्त्वयोक्तं तव तद्वचः करिष्ये । न मे कर्तृत्वमस्ति, त्वदुपदेशतो मम कृतार्थत्वादित्यर्थः । एवं कृष्णार्जुनसंवादं धृतराष्ट्रं प्रत्युक्त्वा ऽथ कथासंबन्धप्रदर्शनार्थं संजय उवाच—
+नष्ट इति ।  
+हे अच्युत ! त्वद्-उपदेश-जनित-प्रबोधमार्तण्डेन स्वाज्ञान–मोह-ध्वान्तो नष्टः कबलितः ।  
+त्वत्-प्रसादान् मया ब्रह्मैवाहम् अहम् एव ब्रह्मेति प्रत्यग्-अभिन्न-ब्रह्म-स्मृतिर् लब्धा यया स्मृत्या  
+सर्व-ग्रन्थीनां विप्रमोक्षो भवति ।  
+स्वाज्ञान–मोह-निवृत्तितो ब्रह्मात्म-स्मृति-लाभश् चेत्येतावत-खलु सर्व-वेदान्त-सिद्धान्त-ज्ञान-फलं यतो नातो ऽतिरिक्तम् अस्ति  
+अतो ऽहं गत-संदेहः संस्त्वच्-छासने स्थितो ऽस्मि ।  
+चित्त-शुद्ध्य्-अर्थं स्वधर्मानुष्ठानं कुर्विति यत्त्वयोक्तं तव तद् वचः करिष्ये ।  
+न मे कर्तृत्वम् अस्ति, त्वद्-उपदेशतो मम कृतार्थत्वादित्यर्थः ।  
+एवं कृष्णार्जुन-संवादं धृतराष्ट्रं प्रत्युक्त्वा  
+ऽथ कथा-संबन्ध-प्रदर्शनार्थं संजय उवाच—
+</details>
 </details>
 </details>
 
@@ -626,3 +974,29 @@ I stand freed from doubts. I will do your bidding. [^telang_18_p3_n1] [^telang_1
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P269]] SLOKAM 73  
+अर्जुन उवाच  
+नष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।  
+स्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव॥  
+
+arjuna uvAca
+
+nashTa: moha: smrti: labdhA tvat prasAdAt mayA acyuta ।  
+sthita: asmi gata sandeha: karishye vacanam tava ॥  
+Meaning:  
+
+Arjuna said: "Destroyed is the illusion and I have gained knowledge by Thy grace. Freed from doubts, I am steadfast and will do Thy command".
+
+Comments: Arjuna said in the beginning that he was dharmasammUDhacetA:, confused about dharma and adharma and asked KrshNa to advise him which is good for him. He said that he was Sishya and prapanna. KrshNa as the jagatguru and the SaraNya, started the discourse on the Gita the sole purpose was to remove the delusion and doubt of Arjuna regarding his duty.Now the mission is accomplished and Arjuna says that he was free from delusion and doubt. This can be achieved only through the grace of the Lord and Arjuna says that it was the prasAda of KrshNa, tvat prasAdAt. Now Arjuna is ready to do the bidding of KrshNa because his doubts and delusion have vanished.
+
+As Upanishad says, bhidyate hrdayagranthi: chidyante sarva samSayA: (muND:2.2.8)
+
+[[P270]] This could be achieved only through the supreme knowledge which the Lord was imparting to Arjuna.
+
+VyAsa has chosen the name acyuta by which Arjuna calls KrshNa because the word means the one who never swerves from His state. Here the Lord is the SaraNya, the refuge of the devotees who never forsakes them. But this is not the knowledge of self realization because Arjuna had not yet become a sthithapraj~na. was the knowledge sufficient to make him do his duty without compunction as KrshNa said earlier that his nature will take over until he exhausted his karma influenced by his guNAs. The mAyA of the Lord prevailed upon him once he started doing his duty which proved the words of the Lord, prakrti: tvAm niyokshyati in sloka 59.
+
+Likewise we can also expect only to become karma yogins through the learning of the Gita, which, coupled with devotion will lead us towards the attainment of the Lord. When that will happen depends on the density of our karma and the intensity of our resolve, above all the grace of the Lord. But one should remember the words of the Lord na hi kalyaNakrt kaScit durgatim tAta gaccati (Ch.6.40) and kaunteya pratijAnIhi na me bhakta: praNaSyati (Ch.9.31) by which the Lord gives assurance that His devotees will never come to harm.
+</details>

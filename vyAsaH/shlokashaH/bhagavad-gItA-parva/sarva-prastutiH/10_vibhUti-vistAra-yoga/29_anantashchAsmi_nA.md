@@ -16,9 +16,11 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अनन्तश्चास्मि नागानां वरुणो यादसामहम्।  
 पितॄणामर्यमा चास्मि यमः संयमतामहम्॥10.29॥
+</details>
 </details>
 
 </div>
@@ -26,19 +28,69 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.29॥ नागा बहुशिरसः; यादांसि जलवासिनः; तेषां **वरुणो ऽहम्;** अत्र अपि न निर्धारणे षष्ठी; दण्डयतां वैवस्वतो ऽहम्।
+॥10.29॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः - पूर्व-श्लोक-प्रसङ्गः (१०.२८)</summary>
+
+॥10.29॥ **आयुधानाम्** इत्य् अर्वाचीनायुध-परं;  
+सुदर्शनाद्य्-अपेक्षया दधीचेर् अस्थि-सम्भवस्य वज्रस्यापि निकृष्टत्वात्।  
+
+**धेनूनां** दोग्ध्रीणाम्।  
+दिव्या सुरभिर् इति यौगिकः कामधुक्-शब्दो ऽत्र व्यक्ति-विशेष-निष्ठ इति भावः।  
+
+**प्रजन**-शब्देन जनन-हेतुत्वं कन्दर्पस्यासाधारणो ऽतिशय उक्तः।  
+स मद्-आयत्त इत्य् अर्थः।  
+अप्रजार्थ-कन्दर्प-व्यवच्छेदार्थो वा प्रजन-शब्दः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**नागा** बहु-शिरसः;
 
-॥ 10.29आयुधानाम् इत्यर्वाचीनायुधपरं; सुदर्शनाद्यपेक्षया दधीचेरस्थिसम्भवस्य वज्रस्यापि निकृष्टत्वात्। धेनूनां दोग्ध्रीणाम्। दिव्या सुरभिरिति यौगिकः कामधुक्शब्दोऽत्र व्यक्तिविशेषनिष्ठ इति भावः। प्रजनशब्देन जननहेतुत्वं कन्दर्पस्यासाधारणोऽतिशय उक्तः। स मदायत्त इत्यर्थः। अप्रजार्थकन्दर्पव्यवच्छेदार्थो वा प्रजनशब्दः। पर्याययोः सर्पनागशब्दयोः कथं पृथग्व्यपदेश इत्यत्राह -- सर्पा एकशिरसः नागा बहुशिरस इति। यादश्शब्देन वरुणस्यापि सङग्रहार्थमाह -- यादांसि जलवासिन इति। यद्वा जलजन्तुमात्रं विवक्षितं तेषां पतित्वेन सम्बन्धो वरुणस्य तत्साजात्याभावाद्ग्राह्यः। अर्यमा पितृराजः। संयमतां संयच्छतामित्यर्थः। तदाहदण्डयतामिति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.26 - 10.29 Of trees I am Asvattha which is worthy of worship. Of celestial seers I am Narada. Kamadhuk is the divine cow. I am Kandarpa, the cause of progeny. Sarpas are single-headed snakes while Nagas are many-headed snakes. Aatic creatures are known as Yadamsi. Of them I am Varuna. Of subdures, I am Yama, the son of the sun-god.
+Sarpas are single-headed snakes while Nagas are many-headed snakes.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पर्याययोः सर्प-नाग-शब्दयोः कथं पृथग्-व्यपदेश इत्य् अत्राह -- **सर्पा एक-शिरसः नागा बहु-शिरस** इति।
+</details>
+</details>
+
+**यादांसि** जल-वासिनः; तेषां **वरुणो ऽहम्**; अत्रापि न निर्धारणे षष्ठी;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Aatic creatures are known as Yadamsi. Of them I am Varuna.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+यादश्-शब्देन वरुणस्यापि सङग्रहार्थम् आह -- **यादांसि जल-वासिन** इति।  
+यद् वा जल-जन्तु-मात्रं विवक्षितं तेषां पतित्वेन सम्बन्धो वरुणस्य तत्-साजात्याभावाद् ग्राह्यः।
+</details>
+</details>
+
+दण्डयतां **वैवस्वतो ऽहम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of subdures, I am Yama, the son of the sun-god.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अर्यमा पितृ-राजः।  
+**संयमतां** संयच्छताम् इत्य् अर्थः।  
+तद् आह -- **दण्डयताम्** इति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -52,6 +104,15 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.29॥ --,**अनन्तश् च अस्मि नागानां** नाग-विशेषाणां नागराजश् च अस्मि।  
+**वरुणो यादसाम्** अहम् अब्देवतानां राजा अहम्।  
+**पितॄणाम् अर्यमा** नाम पितृ-राजश्**च** **अस्मि।  
+यमः संयमतां** संयमनं कुर्वताम् **अहम्**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.29॥ --,**अनन्तश्च अस्मि नागानां** नागविशेषाणां नागराजश्च अस्मि। **वरुणो यादसाम्** अहम् अब्देवतानां राजा अहम्। **पितॄणाम् अर्यमा** नाम पितृराजश्**च** **अस्मि। यमः संयमतां** संयमनं कुर्वताम् **अहम्**॥
@@ -81,28 +142,47 @@ am Yama.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.29॥ नागानां सर्पावान्तरभेदानाम्। यादसां जलचराणाम्। संयमतां
-नियमनकर्तॄणाम्।
+॥10.29॥ नागानां सर्पावान्तर-भेदानाम्।  
+याद् असां जल-चराणाम्।  
+संयमतां
+नियमन-कर्तॄणाम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.29॥ अनन्तः शेषः। यादसां जलदेवतानाम्। संयमतां सम्यङ्नियमनं
+॥10.29॥ अनन्तः शेषः।  
+याद् असां जल-देवतानाम्।  
+संयमतां सम्यङ्नियमनं
 कर्वेताम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.29॥ नागानां जातिभेदानां मध्ये तेषां राजाऽनन्तश्च शेषाख्योऽहमस्मि।
-यादसां जलचराणां मध्ये तेषां राजा वरुणोऽहमस्मि। पितॄणां मध्येऽर्यमा नाम
-पितृराजश्चाहमस्मि। संयमतां संयमं धर्माधर्मफलदानेनानुग्रहं निग्रहं च
-कुर्वतां मध्ये यमोऽहमस्मि।
+॥10.29॥ नागानां जाति-भेदानां मध्ये तेषां राजाऽनन्तश् च शेषाख्यो ऽहमस्मि।
+याद् असां जल-चराणां मध्ये तेषां राजा वरुणो ऽहमस्मि।  
+पितॄणां मध्ये ऽर्यमा नाम
+पितृराजश्चाहम् अस्मि।  
+संयमतां संयमं धर्माधर्म-फल-दानेनानुग्रहं निग्रहं च
+कुर्वतां मध्ये यमो ऽहमस्मि।
 </details>
-
 
 <details><summary>रामरायः - २९</summary>
 
-अनन्त इति। नागभेदानां बहुशिरसामित्यर्थः। निर्विषाणामिति श्रीधरः। शेषस्य सहस्रशिरस्कत्वात् तज्जातीयत्वम् , तत उत्कर्षश्च। यादसां जलजन्तूनाम्। वरुणस्यापि जलस्थित्या जलजन्तुत्वात् तत उत्कर्षस्तस्य कृतः। कोऽसौ वरुणः? अत आह— अब्देवतानां राजेति। अबभिमानिन्यो देवता अब्देवताः [^१_५१०]गङ्गाकृष्णादयः, तासां राजा प्रभुः। समुद्रस्य नदीपतित्वात् समुद्रस्यापि पतिरयं वरुणो गङ्गादिदेवताप्रभुरेवेति भावः। यद्यपि यादःशब्दोऽभिधया मत्स्यादिजलजन्तुवाची, वरुणश्च देवजातीयः। तथापि यादःशब्दो लक्षणया जलवासिप्राणिवाचीति बोध्यम्। पितॄणाम् अग्निष्वात्तादीनां मध्ये अर्यमा तन्नामकः पितृराजोऽहमस्मि। संयमनं दण्डः, शिक्षेति यावत्। यमो यमधर्मराजः। अप्रतिहतदण्डो हि स उत्कृष्टः॥२९॥
+अनन्त इति।  
+नागभेदानां बहुशिर-सामित्यर्थः।  
+निर्विषाणाम् इति श्रीधरः।  
+शेषस्य सहस्र-शिरस्कत्वात् तज्जातीयत्वम् , तत उत्कर्षश् च।  
+यादसां जल-जन्तूनाम्।  
+वरुणस्यापि जल-स्थित्या जल-जन्तुत्वात् तत उत्कर्षस् तस्य कृतः।  
+को ऽसौ वरुणः? अत आह— अब्देवतानां राजेति।  
+अबभिमानिन्यो देवता अब्देवताः [^१_५१०]गङ्गाकृष्णादयः, तासां राजा प्रभुः।  
+समुद्रस्य नदी-पतित्वात् समुद्रस्यापि पतिर् अयं वरुणो गङ्गादि देवताप्रभुरेवेति भावः।  
+यद्यपि यादः-शब्दो ऽभिधया मत्स्यादि-जल-जन्तुवाची, वरुणश् च देव-जातीयः।  
+तथापि यादः-शब्दो लक्षणया जल-वासि-प्राणि-वाचीति बोध्यम्।  
+पितॄणाम् अग्निष्वात्तादीनां मध्ये अर्यमा तन्-नामकः पितृराजो ऽहमस्मि।  
+संयमनं दण्डः, शिक्षेति यावत्।  
+यमो यम-धर्मराजः।  
+अप्रतिहतदण्डो हि स उत्कृष्टः॥२९॥
 
 [^१_५१०]: गङ्गाद्या नद्यः। 
 
@@ -116,13 +196,24 @@ And Ananta of snakes I am, I am Varuṇa of water-beings, and Aryaman of Pitṛi
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-अनन्त इति । नागानां मध्ये अनन्तः शेषोऽहं । यादसां जलदेवतानां मध्ये वरुणोऽहं । संयमतां दुष्टनिग्रहं कुर्वतां मध्ये यमोऽहम् ।
+अनन्त इति ।  
+नागानां मध्ये अनन्तः शेषो ऽहं ।  
+यादसां जल-देवतानां मध्ये वरुणो ऽहं ।  
+संयमतां दुष्ट-निग्रहं कुर्वतां मध्ये यमो ऽहम् ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अनन्त इति । नागभेदानामादिशेषो ऽस्मीत्याह—अनन्तश्चास्मीति । धरणीधरत्वात् । यादसां जलाभिमानिदेवतानां तत्पतिरहमस्मीत्याह— वरुण इति । पितॄणामर्यमेत्याह—अर्यमा चास्मीति । पितृराजत्वात् । संयमनं निग्रहं कुर्वतां वैवस्वतो ऽस्मीत्याह—यम इति । चण्डशासनत्वात् ।  
-प्रह्लादकालमृगेन्द्रवैनतेया मद्विभूतित्वेन समाराध्या इत्याह—
+अनन्त इति ।  
+नागभेदानामादिशेषो ऽस्मीत्याह—अनन्तश्चास्मीति ।  
+धरणी-धरत्वात् ।  
+याद् असां जलाभिमानि-देवतानां तत्पतिरहमस्मीत्याह— वरुण इति ।  
+पितॄणामर्यमेत्याह—अर्यमा चास्मीति ।  
+पितृ-राजत्वात् ।  
+संयमनं निग्रहं कुर्वतां वैवस्वतो ऽस्मीत्याह—यम इति ।  
+चण्ड-शासनत्वात् ।  
+प्रह्लाद-कालमृगेन्द्रवैन तेया मद्-विभूतित्वेन समाराध्या इत्याह—
+</details>
 </details>
 </details>
 
@@ -337,3 +428,25 @@ Among Nâga snakes I am Ananta; I am Varuna among aquatic beings. And I am Aryam
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P183]] SLOKAM 29  
+अनन्तश्चास्मि नागानां वरुणो यादसामहम्।  
+पित¨णामर्यमा चास्मि यमः संयमतामहम्॥  
+ananta: ca asmi nAgAnAm varuNa: yAdasAm aham ।  
+ptRNAm aryamA ca asmi yama: samyamatAm aham ॥  
+Meaning:  
+
+I am ananta among the nAgAs and VaruNa among residents of water. I am aryamA of the pitrs and Yama among the controllers.
+
+Comments: ananta is the name of AdiSesha, a nAga with thousand heads. The manifestation of the Lord in ananta is obvious as he is the Sesha, servant of the Lord who serves Him as the bed, umbrella and the seat and also he bears the burden of the Universe on his head.
+
+VaruNa is the god of water and of all the beings that reside in water. Hence he is specified as the divine manifestation. The word yAdas means the beings which reside in water.
+
+There are seven groups of Pitrs and aryamA is the head of the prominent group of pitrs.
+
+Yama is the god of death who is the great controller and leveler as no one can escape his power. The Lord says that He is the Yama as He is the power behind Yama. Moreover He is the annihilator of all. This idea is expressed in the next chapter also.
+
+[[P184]] “I am Lion among animals and prahlada among asurAs!”
+</details>

@@ -16,9 +16,11 @@ title = "30 देही नित्यमवध्योऽयम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/30_dehI_nityamavadhy.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 देही नित्यमवध्योऽयं देहे सर्वस्य भारत।  
 तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि॥2.30॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,548 @@ title = "30 देही नित्यमवध्योऽयम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/30_dehI_nityamavadhy.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥2.30॥**सर्वस्य** देवादिदेहिनो **देहे** वध्यमाने अपि **अयं देही नित्यम् अवध्य** इति मन्तव्यः। तस्मात् **सर्वाणि** देवादिस्थावरान्तानि **भूतानि** विषमाकाराण्य् अप्य् उक्तेन स्वभावेन स्वरूपतः समानानि नित्यानि च। देहगतं तु वैषम्यम् अनित्यत्वं च। ततो देवादीनि सर्वाणि भूतान्य् उद्दिश्य **न शोचितुम् अर्हसि** न केवलं भीष्मादीन् प्रति।
+॥2.30॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥2.30॥ अथ यथा देवादि-स्थावरान्तेषु भूतेषु देहांशे जाति-गुण-देश-काल-दुर्भेदत्व-सुभेदत्व-वैषम्यम् उपलभ्यते,  
+तद्वद् देहिन्य् अपि सुखित्व-दुःखित्वादि-वैषम्यं दृश्यते।  
+देवादि-शब्दाश् च देवत्वादि-विशिष्टात्म-पर्यन्ताः।  
+एवं नित्यानित्यत्वादि-लक्षण-वैषम्यम् अपि सम्भाव्येतेति शङ्का-निराकरणायोच्यते -- **देही**ति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**सर्वस्य** देवादि-देहिनो **देहे** वध्यमाने ऽप्य् **अयं देही नित्यम् अवध्य** इति मन्तव्यः।
 
-॥2.30॥ अथ यथा देवादिस्थावरान्तेषु भूतेषु देहांशे जातिगुणदेशकालदुर्भेदत्वसुभेदत्ववैषम्यमुपलभ्यते तद्वत् देहिन्यपि सुखित्वदुःखित्वादिवैषम्यं दृश्यते। देवादिशब्दाश्च देवत्वादिविशिष्टात्मपर्यन्ताः। एवं नित्यानित्यत्वादिलक्षणवैषम्यमपि सम्भाव्येतेति शङ्कानिराकरणायोच्यते देहीति। वध्यमानेऽपीति सामर्थ्यानीतमुक्तंहन्यमाने शरीरे 2।20 इतिवत्। अन्यथादेहे सर्वस्य इत्यस्य नैरर्थक्यन्देही इत्येतावतैव देहवर्तित्वसिद्धेः। भूतशब्दोऽत्र क्षेत्रज्ञपर्यन्तः। सर्वाणि इत्यादिसूचितशङ्काहेतुःविषमाकाराण्यपि इत्यनूदितः। देवादिभेदात्तत्प्रयुक्तसुखादिभेदाच्चेति शेषः। उक्तेन स्वभावेनेति पूर्वोक्तसूक्ष्मत्वाच्छेद्यत्वादिनेत्यर्थः। नित्यानि चेति न तु नित्यत्वानित्यत्वलक्षणवैषम्यं शङ्कनीयमित्यर्थः। देहगतं तु वैषम्यमिति। देहगतमत्र देवादिसन्निवेशवैषम्यम्। सुखादिवैषम्यं त्वात्मगतमपि तत्तद्देहौपाधिकधर्मभूतज्ञानावस्थाविशेषतारतम्यात्मकम्। चेतनानां देहादिशब्दैर्व्यपदेशस्तु शरीरस्यापृथक्सिद्धिमात्रनिबन्धन इति भावः। प्रकृतसङ्गतिज्ञापनायसर्वाणि इत्यस्य व्यवच्छेद्यमाह न केवलं भीष्मादीन् प्रतीति। एवम्अशोच्यानन्वशोचस्त्वम् 2।11 इत्यादिनान त्वं शोचितुमर्हसि
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.30 The self within the body of everyone such as gods etc., must be considered to be eternally imperishable, though the body can be killed. Therefore, all beings from gods to immovable beings, even though they possess different forms, are all uniform and eternal in their nature as described above. The ineality and the perishableness pertain only to the bodies. Therefore, it is not fit for you to feel grief for any of the beings beginning from gods etc., and not merely for Bhisma and such others.
+The self within the body of everyone such as gods etc., must be considered to be eternally imperishable, though the body can be killed.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**वध्यमाने ऽपी**ति सामर्थ्यानीतम् उक्तं -- "**हन्यमाने शरीरे**" \[2।20\] इतिवत्।  
+अन्यथा "**देहे सर्वस्य**" इत्य् अस्य नैरर्थक्यं, "**देही**" इत्य् एतावतैव देह-वर्तित्व-सिद्धेः।
+</details>
+</details>
+
+तस्मात् **सर्वाणि** देवादि-स्थावरान्तानि **भूतानि** विषमाकाराण्य् अप्य् उक्तेन स्वभावेन स्वरूपतः समानानि नित्यानि च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, all beings from gods to immovable beings, even though they possess different forms, are all uniform and eternal in their nature as described above.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+भूत-शब्दो ऽत्र क्षेत्रज्ञ-पर्यन्तः।  
+"**सर्वाणि**" इत्यादि-सूचित-शङ्का-हेतुः -- **विषमाकाराण्य् अपी**त्य् अनूदितः।  
+देवादि-भेदात् तत्-प्रयुक्त-सुखादि-भेदाच् चेति शेषः।  
+**उक्तेन स्वभावेने**ति पूर्वोक्त-सूक्ष्मत्वाच्छेद्यत्वादिनेत्य् अर्थः।  
+**नित्यानि चे**ति -- न तु नित्यत्वानित्यत्व-लक्षण-वैषम्यं शङ्कनीयम् इत्य् अर्थः।
+</details>
+</details>
+
+देह-गतं तु वैषम्यम् अनित्यत्वं च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The ineality and the perishableness pertain only to the bodies.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**देह-गतं तु वैषम्यम्** इति --  
+देह-गतम् अत्र देवादि-सन्निवेश-वैषम्यम्।  
+सुखादि-वैषम्यं त्वात्म-गतम् अपि तत्तद्-देहौपाधिक-धर्म-भूत-ज्ञानावस्था-विशेष-तारतम्यात्मकम्।  
+चेतनानां देहादि-शब्दैर् व्यपदेशस् तु शरीरस्यापृथक्-सिद्धि-मात्र-निबन्धन इति भावः।
+</details>
+</details>
+
+ततो देवादीनि सर्वाणि भूतान्य् उद्दिश्य **न शोचितुम् अर्हसि**, न केवलं भीष्मादीन् प्रति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, it is not fit for you to feel grief for any of the beings beginning from gods etc., and not merely for Bhisma and such others.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रकृत-सङ्गति-ज्ञापनाय "**सर्वाणि**" इत्य् अस्य व्यवच्छेद्यम् आह -- **न केवलं भीष्मादीन् प्रती**ति।  
+एवम् "**अशोच्यान् अन्वशोचस् त्वम्**" \[2।11\] इत्यादिना "**न त्वं शोचितुम् अर्हसि**"
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'The embodied (ātmā), Bhārata!—in whichever body dwelling,—is invulnerable. Therefore hast thou no cause to grieve for any creature.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P14]] Sloka 30
+
+देही  
+नित्यमवध्योऽयं  
+देहे  
+सर्वस्य  
+भारत  
+।  
+तस्मात्  
+सर्वाणि  
+भूतानि  
+न त्वं  
+शोचितुमर्हसि  
+॥ 30 ॥  
+भारत Hey Arjuna, सर्वस्य देहे वध्यमाने Even if everyone’s body is killed, अयं देही  
+this Atman नित्यम् अवध्य: is never killed. तस्मात् त्वं सर्वाणि भूतानि शोचितुं न अर्हसि –  
+
+So you should not grieve on account of all the beings.
+
+सर्वस्य  
+देवादिदेहिनो  
+देहे  
+वध्यमाने  
+अपि  
+अयं  
+देही  
+नित्यम्  
+अवध्य  
+इति  
+मन्तव्य  
+ः  
+। तस्मात्  
+सर्वाणि  
+देवादिस्थावरान्तानि  
+भूतानि  
+विषमाकाराणि  
+अपि  
+उक्तेन  
+स्वभावेनस्  
+वभावेनस्  
+वभावेन स्वरूपतःस्  
+वरूपतःस्  
+वरूपतः समानानि  
+नित्यानि  
+च । देहगतं  
+तुतुतुतु वैषम्यम्  
+अनित्यत्वं  
+च । ततो  
+देवादीनि  
+सर्वाणि  
+भूतानि  
+उद्दिश्य  
+न शोचितुम्  
+अर्हसि  
+न केवलं  
+भीष्मादीन्  
+प्रति  
+।  
+सर्वस्य  
+देवादिदेहिनो  
+– In all the beings starting from देवाs and ending with स्थावर  
+(देव, मनुष्य, जङ्गम, स्थावर) there are so many differences (वैषम्य) in their  
+
+respective bodies, qualities, place, time, some are impossible to differentiate, some are possible to differentiate etc that in the same
+
+way even in the aspect of देहि (atman) the differences in the aspects of  
+सुखित्व and दुखित्व etc are seen. And the words देव, मनुष्य etc are also  
+
+Page 14 of 57
+
+[[P15]] indicative of ‘देवत्वादिविशिष्ट आत्मपर्यन्ता:’, that is they mean an atman who has  
+a body of the class of देव etc. So, in the same way, doubts about  
+differences in the aspects of नित्यत्व and अनित्यत्व etc. are also possible  
+to get – if such a doubt comes, that is eliminated here by ‘देही  
+नित्यमवध्योऽयं देहे सर्वस्य भारत’.  
+देहे  
+वध्यमाने  
+अपि  
+अयं  
+देही  
+नित्यम्  
+अवध्य  
+इति  
+मन्तव्य  
+ः  
+– वध्यमाने should be understood as ‘हन्यमाने  
+शरीरे’ – when the bodies are getting separated or destroyed.  
+तस्मात्  
+सर्वाणि  
+देवादिस्थावरान्तानि  
+भूतानि  
+विषमाकाराणि  
+अपि  
+– The word भूत is क्षेत्रज्ञपर्यन्त –  
+meaning includes the self in a body. सर्वाणि – indicates the variations  
+in their forms – विषमाकाराणि – due to the differences in the class such  
+as देव, मनुष्य etc, the differences in सुख, दुख etc.  
+उक्तेन  
+स्वभावेनस्  
+वभावेनस्  
+वभावेन स्वरूपतःस्  
+वरूपतःस्  
+वरूपतः समानानि  
+नित्यानि  
+च – The स्वभाव told already such as सूक्ष्मत्व,  
+अच्छेद्यत्व etc. The atmans are all equal in their स्वरूप in the aspects of  
+नित्यत्व etc. So there should be no doubt about atmans having differences  
+of नित्यत्व, अनित्यत्व etc. Just because they are found in different bodies  
+such as देव, मनुष्य and are having varying सुख, दुख etc.  
+देहगतं  
+तुतुतुतु वैषम्यम्  
+अनित्यत्वं  
+च – The differences are all only due to the bodies in  
+देव etc. The differences in सुख, दुख etc. which are experienced by the  
+Atman in the respective bodies is due to the उपाधि of those bodies and  
+happens due to the differences in the धर्मभूतज्ञान-अवस्थाविशेष. Then how come  
+we call an atman who has a body of देव as देव itself ? This is because  
+the atmans are inseparably associated (अपिथक्सिद्ध-सम्बन्ध) with those  
+bodies. So, we are not able to see the soul as पृथक् from the body. It  
+
+is seen so tightly coupled together that we cannot separate and see.
+
+That is why when we say मनुष्य it means an Atman who has a मनुष्यदेह. देव is  
+an atman who has the body of a देव. So the differences are on the bodies  
+and the experiences of सुख and दुख are due to variations of attributive  
+consciousness (धर्मभूतज्ञान).  
+ततो  
+देवादीनि  
+सर्वाणि  
+भूतानि  
+उद्दिश्य  
+न शोचितुम्  
+अर्हसि  
+न केवलं  
+भीष्मादीन्  
+प्रति  
+
+– So the atmans are all equal in their svarupa of being nitya etc and hence you should not
+
+have any grief in respect of any being, not only भीष्म and others. You  
+are having grief about killing भीष्म, द्रोण and others, while the reality  
+
+is that in respect of ANY being, you should not have grief.
+
+Bhashyakarar gives the sangati to this prakarana by mentioning भीष्मादीन्.  
+
+Page 15 of 57 [[P16]] Shloka 31
+
+वधर्ममपिस्  
+वधर्ममपि चावेक्ष्य  
+न विकम्पितुमर्हसि  
+।  
+धर्म्याद्धि  
+युद्धात्  
+श्रेयोऽन्यत्  
+क्षत्रियस्य  
+न विद्यते  
+॥ 31 ॥  
+अपिच Also, स्वधर्मम् अवेक्ष्य having well seen/known your kshatriya dharma  
+विकम्पितुं नार्हसि you should not be scared. धर्म्यात् युद्धात् Other than the yuddha  
+which is in line with धर्म, क्षत्रियस्य अन्यत् श्रेय: न विद्यते – there is no other  
+thing which gives श्रेयस् to a kshatriya. हि – Is not this well known.  
+अपि  
+च इदं  
+प्रारब्धं  
+युद्धं  
+प्राणिमारणम्  
+अपि  
+अग्निषोमीयादिवत्  
+स्वधर्मम्स्  
+वधर्मम्स्  
+वधर्मम् अवेक्ष्य  
+न विकम्पितुम्  
+अर्हसि  
+धर्म्यात्  
+न्यायतः  
+प्रवृत्तात्  
+युद्धाद्  
+अन्यत्  
+न हि  
+क्षत्रियस्य  
+श्रेयो  
+विद्यते  
+। 'शौय  
+शौर्यं  
+तेजो  
+धृतिर्दाक्ष्यं  
+युद्धे  
+चाप्यपलायनम्  
+। दानमीश्वरभावश्च  
+क्षात्रं  
+कम  
+कर्म  
+स्वभावजम्स्  
+वभावजम्स्  
+वभावजम्' ।।।।।।।। (गीता  
+18।43) इति  
+हि  
+वक्ष्यते  
+। अग्निषोमीया  
+अग्निषोमीयादि  
+दि  
+दिषुषुषुषु च न हिसा  
+पशो  
+
+:,
+
+निहीनतरच्छागादिदेहपरित्यागपूर्वककल्याणदेह  
+-स्वर्गादिप्रापकत्वश्रुतेःस्  
+वर्गादिप्रापकत्वश्रुतेःस्  
+वर्गादिप्रापकत्वश्रुतेः संज्ञपनस्य  
+। 'न वा  
+उ वेतन्म्रियसे  
+न रिष्यसि  
+देवाँ  
+इदेषि  
+पथिभिः  
+सुगेभिः  
+। यत्रयत्रयत्रयत्र यन्ति  
+सुकृतो  
+नापि  
+दुष्कृतस्तत्र  
+त्वा  
+देवः  
+सविता  
+दधातु  
+' (यजुर्वेद  
+4।6।9।43) इति  
+हि  
+श्रूयते  
+। इह  
+च युद्धे  
+मृतानां  
+कल्याणतरदेहादिप्राप्तिः  
+उक्ता  
+'वासांसि  
+जीर्णानि  
+' (गीता  
+2।22) इत्यादिना  
+। अतः  
+चिकित्सककर्म  
+आतुरस्य  
+इव  
+अस्य  
+रक्षणम्  
+एव  
+अग्निषोमीयादिषु  
+संज्ञपनम्  
+।।।।।।।। 31 ।।।।।।।।  
+
+The purpose of the Shastropadesha as told by Yamanucharya is,
+
+‘अस्थानस्नेहकारुण्य धर्माधर्मधियाऽकुलम् । पार्थं प्रपन्नमुद्दिश्य शास्त्रावतरणं कृतम् ॥‘ is to be  
+remembered for सङ्गति here. Starting with sloka 11, अशोच्यानन्वशोचस्त्वं, till  
+sloka 30, ‘देही नित्यमवध्योयम् देहे सर्वस्य भारत । तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि’ –  
+the first part which is ‘अस्थानस्नेहकारुण्य’ of Arjuna was removed. Now from  
+this sloka till sloka 34, ‘अकीᳺत चापि भूतानि कथयिष्यन्ति तेऽ  
+याम् । संभावितस्य  
+चाकीर्ति: मरणादतिरिच्यते’, the next part धर्माधर्मधियाकुलम् is addressed and Arjuna  
+
+is taught what is dharma and what is adharma and those doubts he had are cleared by Lord Krishna.
+
+The वर्णाश्रमधर्मs are all told in 18th chapter – चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागश:  
+
+etc. For each
+
+अपि  
+च इदं  
+प्रारब्धं  
+युद्धं  
+प्राणिमारणम्  
+अपि  
+अग्निषोमीयादिवत्  
+स्वधर्मम्स्  
+वधर्मम्स्  
+वधर्मम् अवेक्ष्य  
+न विकम्पितुम्  
+अर्हसि  
+– फ़्Here ‘इदं  
+युद्धम्’ gives the meaning of ‘धर्म्याद्धि युद्धात्’ which is the remaining part of  
+the vakya ‘स्वधर्मम्’. स्वधर्म: means स्वो धर्म: or स्वस्य धर्म:. The meaning of मूल ,  
+विकम्पितुम् is given by प्रारब्धम् – that which has started already and now  
+
+there is no way Arjuna can get scared. If it had not started, maybe there was scope for argument etc but since the war has already started, now he cannot turn back.
+
+Page 16 of 57
+
+[[P17]] प्राणिमारणम् – this is the normal cause for thinking it is अधर्म. Causing  
+injury to beings or killing beings is अधर्म and it is barred by shastra  
+as ‘न हिस्यात् सर्वा भूतानि’. But that is overruled by विशेषशास्त्र which shown by  
+Bhashya as ‘अज्नीषोमीयादिवत्’. When there is a विशेषविधि the सामान्यनिषेध gets  
+overruled. So the dharmayuddha is स्वधर्म for a क्षत्रिय just as अग्नीषोमीय and  
+
+others. Considering this, you should not fear that this will lead to
+
+अधर्माचरण.  
+धर्म्यात्  
+न्यायतः  
+प्रवृत्तात्  
+युद्धाद्  
+अन्यत्  
+न हि  
+क्षत्रियस्य  
+श्रेयो  
+विद्यते  
+
+– If Arjuna is thinking that engaging in anything other than dharmayuddha is shreyas for a kshatriya, Krishna is dispelling such a doubt and telling that there
+
+is no better श्रेयस् for a क्षत्रिय than engaging in धर्मयुद्ध. धर्म्य means ‘धर्मादनपेतं  
+धर्म्यम्’ a yuddha which is inline with dharma and started for justice –  
+न्यायत: - Part of the kingdom is the rightful share of the Pandavas  
+
+which is to be given to them but was denied by the Kauravas and hence it is justified. They are not doing any unjust or unlawful activity by
+
+engaging in this war. So this is धर्मयुद्ध for them. Also, if a क्षत्रिय tries  
+to kill someone who is निरायुध or निवृत्त (turned back) or शरणागत (who has  
+
+surrendered), then it is not proper. But here it is not the case. So this is dharmayuddha only.
+
+'शौय  
+शौर्यं  
+तेजो  
+धृतिर्दाक्ष्यं  
+युद्धे  
+चाप्यपलायनम्  
+। दानमीश्वरभावश्च  
+क्षात्रं  
+कम  
+कर्म  
+स्वभावजम्स्  
+वभावजम्स्  
+वभावजम्' ।।।।।।।। (गीता  
+18।43) इति  
+हि  
+वक्ष्यते  
+
+–
+
+The meaning of mula shloka हि as told in धर्म्याद्धि is explained here.  
+शौर्यं – युद्धे निर्भयप्रवेशसामर्थ्यं, तेज: - यरैरनभिभवनीयता, धृति: - आरब्धे कर्मणि विᲩोपनिपातेऽपि  
+तत्समापनसामर्थ्यं, दाक्ष्यं – सर्वक्रियानिर्वृत्तिसामर्थ्यं, युद्धे चाप्प्यपलायनम् – युद्धे चात्ममरणनिश्च  
+येऽपि  
+अनिवर्तनम्, दानम् – आत्मीयस्य धनस्य परस्वत्वापादनपर्यन्त: त्याग:, ईश्वरभाव: - स्वव्य  
+तिरिक्त-  
+सकलजन-नियमनसामर्थ्यम् – these are क्षत्रियस्य स्वभावजं कर्म.  
+
+But there can be an objection here: It cannot be said that it is like
+
+अग्नीषोमीय and others as there also हिसा is present and अधर्म cannot be  
+avoided. The निषेध of हिसा as told in ‘न हिस्यात् सर्वा भूतानि’ is not औपाधिक  
+because there is general barring of हिसा and it is present in  
+
+agnishomiya etc. is the objection. This is answered next.
+
+अग्निषोमीया  
+अग्निषोमीयादि  
+दि  
+दिषुषुषुषु च न हिसा  
+पशो  
+:, निहीनतरच्छागादिदेहपरित्यागपूर्वककल्याणदेह  
+-स्वर्गादिप्रापकत्वश्रुतेःस्  
+वर्गादिप्रापकत्वश्रुतेःस्  
+वर्गादिप्रापकत्वश्रुतेः संज्ञपनस्य  
+।  
+'न वा  
+उ वेतन्म्रियसे  
+न रिष्यसि  
+देवाँ  
+इदेषि  
+पथिभिः  
+सुगेभिः  
+। यत्रयत्रयत्रयत्र यन्ति  
+सुकृतो  
+नापि  
+दुष्कृतस्तत्र  
+त्वा  
+देवः  
+सविता  
+दधातु  
+
+'
+
+(यजुर्वेद  
+4।6।9।43) इति  
+हि  
+श्रूयते  
+– Adharma would ensure on account of doing हिसा. But  
+in अग्नीषोमीय etc there is no हिसा itself which can lead to अधर्म. This is  
+told as निहीनतर…’. The लक्षण for हिसा is - any  
+ापार which results in अनर्थ.  
+That is the definition of हिसा. But here, the opposite is told in the  
+
+Page 17 of 57
+
+[[P18]] shruti. Shruti says ‘न वा उ वे..’ ‘You will not die not get injured. You  
+
+will only reach the devas by auspicious paths. Where only those who have done good deeds go and those who have done bad deeds do not go.
+
+Let God Savitaa take you there’. So what is told in अग्नीषोमीय etc is not  
+हिसा. But still there can be an objection. Let it be so, but how can  
+
+one say that in yuddha killing or causing injury is not himsaa and so
+
+adharma? In the shruti ‘अहिसन् सर्वभूतानि अन्यत्र तीर्थेभ्य:’ (छा.) also it is  
+barred in acts other than अग्नीषोमीय and such yagas and not in yuddha. For  
+
+this, the answer is:
+
+इह  
+च युद्धे  
+मृतानां  
+कल्याणतरदेहादिप्राप्तिः  
+उक्ता  
+'वासांसि  
+जीर्णानि  
+' (गीता  
+2।22) इत्यादिना  
+
+– This is dharmayuddha and in such dharmayuddha, it is told that those who die
+
+get more auspicious bodies and that is what is told in ‘वासांसि जीर्णानि…’  
+
+etc.
+
+अतः  
+चिकित्सककर्म  
+आतुरस्य  
+इव  
+अस्य  
+रक्षणम्  
+एव  
+अग्निषोमीयादिषु  
+संज्ञपनम्  
+।।।।।।।। 31 ।।।।।।।।  
+
+So, just like in case of one who is having some disease, the treatment which may involve injuries would only do good and hence is done to
+
+protect one, even in अग्नीषोमीय etc it is done for good only. So, it does  
+not mean that whatever leads to दु:ख is हिसा because then even  
+protective acts which involve दु:ख due to pain etc would become हिसा but  
+it is not so. It is also not mere प्राणवियोग or killing – because even  
+
+acts such as robbing one of everything or subjecting one to
+
+punishments etc are also called हिसा only. So, the definition of हिसा is  
+‘अनर्थपर्यवसित: तादात्विकदु:खजनको  
+ापार:’. So the objection raised for the  
+shruti statement that ‘अन्यत्र तीर्थेभ्य:’ is by those who are not aware of  
+
+the purushartha that is told by shruti that the yajna pashu will get.
+
+So there also there is no हिसा at all because Manu smruti says ‘तस्मात् यज्ञे  
+वधो अवध:’. In the same if someone says the killing in a धर्मयुद्ध is हिसा  
+that means they do not have तत्त्वज्ञान because even in a dharmayuddha  
+killing is considered as अवध only.
 </details>
 </details>
 
@@ -52,6 +578,20 @@ title = "30 देही नित्यमवध्योऽयम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/30_dehI_nityamavadhy.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥2.30॥  
+  
+देही शरीरी नित्यं सर्वदा सर्वावस्थासु अवध्यः  
+निरवयवत्वान्नित्यत्वाच् च तत्र अवध्यो ऽयं देहे शरीरे सर्वस्य सर्व-गतत्वात्  
+स्थावरादिषु स्थितो ऽपि सर्वस्य प्राणि-जातस्य देहे वध्यमाने ऽपि अयं देही न वध्यः  
+यस्मात् तस्मात् भीष्मादीनि सर्वाणि भूतानि उद्दिश्य न त्वं शोचितुम् अर्हसि॥  
+इह परमार्थ-तत्त्वापेक्षायां शोको मोहो वा न संभवतीत्युक्तम्।  
+न केवलं परमार्थ-तत्त्वापेक्षायाम् एव।  
+किं तु
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥2.30॥  
@@ -89,48 +629,59 @@ standpoint of the supreme Reality, but
 <details><summary>आनन्दगिरिः</summary>
 
 ॥2.30॥ श्लोकान्तरमुत्थापयति **अथेति।** आत्मनो
-दुर्ज्ञानत्वप्रदर्शनानन्तरमिति यावत्। वस्तुवृत्तापेक्षया
-शोकमोहयोरकर्तव्यत्वं प्रकरणार्थः। देहे वध्यमानेऽपि देहिनो वध्यत्वाभावे
-फलितमाह **यस्मादिति।** हेतुभागं विभजते **सर्वस्येति।**
+दुर्ज्ञानत्व-प्रदर्शनानन्तरम् इति यावत्।  
+वस्तुवृत्तापेक्षया
+शोक-मोहयोर् अकर्तव्यत्वं प्रकरणार्थः।  
+देहे वध्यमाने ऽपि देहिनो वध्यत्वाभावे
+फलितम् आह **यस्माद् इति।** हेतु-भागं विभजते **सर्वस्येति।**
 फलितप्रदर्शनपरं श्लोकार्धं व्याचष्टे **तस्माद्भीष्मादीनीति।  
 **
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.30॥ प्रकृतमर्थमुपसंहरति देहीति। सर्वाणि भूतानि कथमेते दीना अल्पबला
-बलवत्तरेण मया हन्तव्याः कथमेषां पुत्रादय एतैर्विना जीविष्यन्ति कथं वाहं
-भीष्मादिभिर्गुरुभिर्विना जीविष्यामीति शोचितुं नार्हसीत्यर्थः।
+॥2.30॥ प्रकृतमर्थमुपसंहरति देहीति।  
+सर्वाणि भूतानि कथम् एते दीना अल्पबला
+बलवत्तरेण मया हन्तव्याः कथम् एषां पुत्रादय  
+एतैर् विना जीविष्यन्ति कथं वाहं
+भीष्मादिभिर् गुरुभिर् विना जीविष्यामीति शोचितुं नार्हसीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.30॥ उपसंहरति **देहीति।** देही आत्मा देहे वध्यमानेऽपि सर्वाणि
-भूतानि भीष्मादीनि देहाश्च भरतादिदेहवदनित्या एवेति। तानुद्दिश्यापि
-शोचितुं नार्हसीति भारतेतिसंबोधनेन ध्वनितम्।
+॥2.30॥ उपसंहरति **देहीति।** देही आत्मा देहे वध्यमाने ऽपि सर्वाणि
+भूतानि भीष्मादीनि देहाश् च भरतादि-देहवद् अनित्या एवेति।  
+तानुद्दिश्यापि
+शोचितुं नार्हसीति भारतेति-संबोधनेन ध्वनितम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.30॥ इदानीं सर्वप्राणिसाधारणभ्रमनिवृत्तिसाधनमुक्तमुपसंहरति सर्वस्य
+॥2.30॥ इदानीं सर्व-प्राणि-साधारण–भ्रम-निवृत्ति-साधनमुक्तमुपसंहरति सर्वस्य
 प्राणिजातस्य देहे वध्यमानेऽप्ययं देही  
   
-लिङ्गदेहोपाधिरात्मा वध्यो न भवतीति। नित्यं नियतम्। यस्मात्तस्मात्सर्वाणि
+लिङ्गदेहोपाधिरात्मा वध्यो न भवतीति।  
+नित्यं नियतम्।  
+यस्मात् तस्मात् सर्वाणि
 भूतानि स्थूलानि सूक्ष्माणि च  
   
-भीष्मादिभावापन्नान्युद्दिश्य त्वं न शोचितुमर्हसि
-स्थूलदेहस्याशोच्यत्वमपरिहार्यत्वात्
-लिङ्गदेहस्याशोच्यत्वमात्मवदेवावध्यत्वादिति न स्थूलदेहस्य त्वं न
-शोचितुमर्हसि स्थूलदेहस्याशोच्यत्वमपरिहार्यत्वात्
-लिङ्गदेहस्याशोच्यत्वमात्मवदेवावध्यत्वादिति  
+भीष्मादि-भावापन्नान्युद्दिश्य त्वं न शोचितुम् अर्हसि
+स्थूल-देहस्याशोच्यत्वमपरिहार्यत्वात्
+लिङ्ग-देहस्याशोच्यत्वमात्मवद् एवावध्यत्वाद् इति न स्थूल-देहस्य त्वं न
+शोचितुम् अर्हसि स्थूल-देहस्याशोच्यत्वमपरिहार्यत्वात्
+लिङ्ग-देहस्याशोच्यत्वमात्मवद् एवावध्यत्वाद् इति  
   
-न स्थूलदेहस्य लिङ्गदेहस्यात्मनो वा शोच्यत्वं युक्तिमिति भावः।
+न स्थूल-देहस्य लिङ्ग-देहस्यात्मनो वा शोच्यत्वं युक्तिम् इति भावः।
 </details>
-
 
 <details><summary>रामरायः - ३०</summary>
 
-देहीति। नित्यं ध्रुवम्। देहिनि अवध्यत्वं न व्यभिचरतीत्यर्थः। यस्मात् कार्यकरणसंघातस्यानित्यत्वेऽपि तदन्तर्गत आत्मा नित्यः, तस्मात् त्वं सर्वाणि भूतान्युद्दिश्य न शोचितुमर्हसि। भीष्मादिसंघातगतानित्यत्वस्यावर्जनीयत्वाद् भीष्माद्यात्मगतनित्यत्वस्य शोकविरोधित्वाच्चेति भावः॥३०॥
+देहीति।  
+नित्यं ध्रुवम्।  
+देहिनि अवध्यत्वं न व्यभिचरतीत्यर्थः।  
+यस्मात् कार्य-करण-संघातस्यानित्यत्वे ऽपि तद् अन्तर्गत आत्मा नित्यः,  
+तस्मात् त्वं सर्वाणि भूतान्य् उद्दिश्य न शोचितुम् अर्हसि।  
+भीष्मादि-संघात-गता-नित्यत्वस्यावर्जनीयत्वाद् भीष्माद्य्-आत्म-गत-नित्यत्वस्य शोक-विरोधित्वाच् चेति भावः॥३०॥
 
 [[९७]]
 </details>
@@ -148,8 +699,25 @@ He, the embodied (Self) in every one's body, can never be killed, O descendant o
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-देहीति । हे भारत ! सर्वस्य प्राणिजातस्य प्रारब्धसद्भावासद्भावाभ्यां देहे जायमाने वध्यमाने ऽपि देही कूटस्थो ऽयमात्मा अवध्यो भवति । तस्मादवध्यत्वहेतोः सर्वाणि भूतानि भीष्मादीन्युद्दिश्य न त्वं शोचितुमर्हसि ।  
-आत्मनो नित्यत्वाभिप्रायेण शोकमोहयोरनवकाशतां प्रतिपाद्य ‘वेपथुश्च शरीरे मे रोमहर्षश्च जायते’ इति यदुक्तं तदयुक्तम्, युद्धस्य क्षत्रियधर्मत्वेन शोकमोहौ न कार्यावित्याह—
+देहीति ।  
+हे भारत ! सर्वस्य प्राणि-जातस्य प्रारब्ध-सद्-भावासद्भावाभ्यां देहे जायमाने वध्यमाने ऽपि देही कूटस्थो ऽयमात्मा अवध्यो भवति ।  
+तस्माद् अवध्यत्व-हेतोः सर्वाणि भूतानि भीष्मादीन् युद्दिश्य न त्वं शोचितुम् अर्हसि ।  
+आत्मनो नित्यत्वाभिप्रायेण शोक-मोहयोर् अनवकाशतां प्रतिपाद्य ‘वे पथुश् च शरीरे  
+मे रोमहर्षश् च जायते’ इति यद् उक्तं तदयुक्तम्, युद्धस्य क्षत्रिय-धर्मत्वेन शोकमोहौ न कार्यावित्याह—
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> देही नित्यम् अवध्यो ऽयं देहे सर्वस्य भारत।  
+> तस्मात् सर्वाणि भूतानि न त्वं शोचितुम् अर्हसि॥३०॥
+
+तद् एव चाऽऽत्मरूपं चैतन्यं सर्वत्र सर्वेषु देहेषु विद्यते यच् च न कथम् अपि विनाशयितुं शक्यते  
+तद् एव चाखिलजगद्रूपम् एकं चैतन्यं त्वं पश्य।  
+यस्य च संबन्धाभासमात्रेणेदमखिलं विश्वं प्रकृत्यैवोत्पद्यते विनश्यति च।  
+तत्र वद त्वम् एवात्र किं शोच्यत इति।  
+सामान्यतश् च विचारे क्रियमाणेऽपि चार्जुन  
+कथम् इदं न ज्ञायते त्वया शोकोऽयं कदाऽपि नानवद्य इति॥३०॥
+</details>
 </details>
 </details>
 
@@ -399,3 +967,16 @@ within every one's body is ever indestructible. Therefore you ought not to griev
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P129]] SLOKAM 30  
+देही नित्यमवध्योऽयं देहे सर्वस्य भारत।  
+तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि॥  
+dehI nityam avadhyo ayam dehe sarvasya bhArata ।  
+tasmAt sarvANi bhUtAni na tvam Socitum arhasi ॥  
+
+Meanings: This self, dehI, cannot be killed, avadhya:, because it is eternal, nitya:. This is the case of all beings in all bodies, dehe sarvasya and hence you should not grieve over any being.
+
+Comments: KrshNa had described the self so far as that which could not be destroyed and by the previous sloka he had made it clear that since the self is uncognizable by senses, mind and intellect, nothing could destroy that. Hence in this sloka KrshNa tells Arjuna that he should not grieve over all beings including BhIshma and DroNa because they are not mere bodies. Then he goes on to talk in the worldly sense reminding Arjuna about his duty as a kshatriya.
+</details>

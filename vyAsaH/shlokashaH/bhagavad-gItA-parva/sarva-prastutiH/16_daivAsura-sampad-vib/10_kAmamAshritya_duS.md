@@ -16,9 +16,17 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/10_kAmamAshritya_duS.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः।  
 मोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः॥16.10॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+काममाश्रित्य दुष्पूरं दम्भलोभमदान्विताः।  
+असद्ग्रहाश्रिताः क्रूराः प्रचरन्त्यशुचिव्रताः॥16.10॥
+</details>
 </details>
 
 </div>
@@ -26,25 +34,232 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/10_kAmamAshritya_duS.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥16.10॥**दुष्पूरं** दुष्प्रापविषयं **कामम् आश्रित्य** तत्सिषाधयिषया **मोहाद्** अज्ञानात् **असद्ग्राहान्** अन्यायगृहीतान् असत्परिग्रहान् **गृहीत्वा अशुचिव्रताः** अशास्त्रविहितव्रतयुक्ताः; **दम्भमानमदान्विताः** प्रवर्तन्ते।
+॥16.10॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥16.10॥ कामो हि जगद्-हेतुर् उक्तः; अतः स एव हि तेषाम् आश्रयणीयो ऽभिमतः;  
+तद्-आश्रयेणेतिकर्तव्यता-रूपास् तु दम्भ-मानादयो ऽशुचि-व्रत-पर्यन्ता इत्य् उच्यते -- **कामम्** इति श्लोकेन।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**दुष्पूरं** दुष्प्राप-विषयं **कामम् आश्रित्य** तत्-सिषाधयिषया,  
 
-॥16.10॥ कामो हि जगद्धेतुरुक्तः अतः स एव हि तेषामाश्रयणीयोऽभिमतः तदाश्रयेणेतिकर्तव्यतारूपास्तु दम्भमानादयोऽशुचिव्रतपर्यन्ता इत्युच्यतेकामम् इति श्लोकेन। दुष्प्रापविषयत्वं दुष्पूरत्वे हेतुः यद्वा विषयप्राप्तिर्हि कामस्य पूरणम् अतो दुष्प्रापविषयत्वमेव दुष्पूरत्वम्। आश्रित्य प्रयोजनतयाऽभिसन्धायेत्यर्थः। तदभिप्रायेणाऽऽहतत्सिसाधयिषयेति। विपरीतप्रवृत्तिहेतुभूतं कृत्याकृत्यविवेकान्धत्वमिह मोहशब्देन विवक्षितमित्याहअज्ञानादिति। असत् ग्रहणम् आर्जनं येषां तेऽत्रासद्ग्राहाः। धर्माभिसन्धिमन्तो हि न्यायेनार्जयन्ति कामप्रवणास्तु चौर्यादिभिस्तदुपकरणानीत्याह -- अन्यायगृहीतानसत्परिग्रहानिति। परिग्रहशब्दोऽत्र परिग्राह्यपरः। ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान् \[16।12\] इति तस्यैव विवरणम्। अत एवाशुभाभिनिवेशानिति (शां.) व्याख्याऽप्यत्र मन्दा। गृहीत्वेति तादात्विकविनियोगपरत्वादात्मीयत्वाभिमानपरत्वाद्वा पुनरुक्तिपरिहारः। पाषण्डागमादिनिर्दिष्टानि हि व्रतानि पुरुषस्य दर्शनस्पर्शनाद्ययोग्यताहेतुत्वात्स्वयमशुचीन्येवेत्यभिप्रायेणाऽऽह -- अशास्त्रविहितव्रतयुक्ता इति। धर्माभिसन्धिरहितानामपि तामसानां विषहरणपाषाणस्फोटनादित्यस्तम्भनप्रतिमाजल्पादिवञ्चनोपायैर्वशीकृतानां वेदबाह्येषु व्रतेषु मात्रया संयोगो भवति यद्वा शौर्याहङ्कारादिमूलः शास्त्रविरुद्धः सङ्कल्पोऽत्र व्रतशब्दाभिप्रेतः। शास्त्रीयेष्वपि व्रतेषु भगवत्समाराधनविवक्षामजानतामयथाशास्त्रकरणादशास्त्रविहितप्रयुक्तत्वम्। दम्भमानौ प्रागेव व्याख्यातौ। मदोऽत्र धनाभिजनविद्यादिमूलमयथायथचेष्टितारम्भकमौद्धत्यम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-16.10 Turning to 'insatiable desires,' viz., which concern objects impossible to get; seizing through 'delusion,' viz., through ignorance that such desires can be fulfilled only with 'unjustly acired wealth,' viz., with wealth unlawfully hoarded, and following impious vows, viz., associated with the vows prohibited in the Sastras; they do actions
-'that are full of ostentation, pride and arrogance.'
+Turning to 'insatiable desires,' viz., which concern objects impossible to get;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+दुष्प्राप-विषयत्वं दुष्पूरत्वे हेतुः;  
+यद् वा विषय-प्राप्तिर् हि कामस्य पूरणम्; अतो दुष्प्राप-विषयत्वम् एव दुष्पूरत्वम्।  
+**आश्रित्य** प्रयोजनतयाऽभिसन्धायेत्य् अर्थः।  
+तद्-अभिप्रायेणाऽऽह -- **तत्-सिसाधयिषयेति**।
+</details>
+</details>
+
+**मोहाद्** अज्ञानाद् **असद्-ग्राहान्** अन्याय-गृहीतान् असत्-परिग्रहान् **गृहीत्वा**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+seizing through 'delusion,' viz., through ignorance that such desires can be fulfilled only with 'unjustly acired wealth,' viz., with wealth unlawfully hoarded,
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+विपरीत-प्रवृत्ति-हेतु-भूतं कृत्याकृत्य-विवेकान्धत्वम् इह मोह-शब्देन विवक्षितम् इत्याह -- **अज्ञानाद्** इति।  
+असत् ग्रहणम् आर्जनं येषां ते ऽत्रासद्-ग्राहाः।  
+धर्माभिसन्धिमन्तो हि न्यायेनार्जयन्ति; काम-प्रवणास् तु चौर्यादिभिस् तद्-उपकरणानीत्याह -- **अन्याय-गृहीतान् असत्-परिग्रहान्** इति।  
+परिग्रह-शब्दो ऽत्र परिग्राह्य-परः।  
+"ईहन्ते काम-भोगार्थम् अन्यायेनार्थ-सञ्चयान्" \[16।12\] इति तस्यैव विवरणम्।  
+अत एवाशुभाभिनिवेशान् इति (शां.) व्याख्या ऽप्य् अत्र मन्दा।  
+**गृहीत्वेति** तादात्विक-विनियोग-परत्वाद् आत्मीयत्वाभिमान-परत्वाद् वा पुनरुक्ति-परिहारः।
+</details>
+</details>
+
+**अशुचि-व्रताः** अशास्त्र-विहित-व्रत-युक्ता **दम्भ-मान-मदान्विताः** प्रवर्तन्ते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+and following impious vows, viz., associated with the vows prohibited in the Sastras; they do actions 'that are full of ostentation, pride and arrogance.'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पाषण्डागमादि-निर्दिष्टानि हि व्रतानि पुरुषस्य दर्शन-स्पर्शनाद्य्-अयोग्यता-हेतुत्वात् स्वयम् अशुचीन्य् एवेत्य् अभिप्रायेणाऽऽह -- **अशास्त्र-विहित-व्रत-युक्ता** इति।  
+धर्माभिसन्धि-रहितानाम् अपि तामसानां विष-हरण--पाषाण-स्फोटन--आदित्य-स्तम्भन--प्रतिमा-जल्पादि-वञ्चनोपायैर् वशीकृतानां वेद-बाह्येषु व्रतेषु मात्रया संयोगो भवति;  
+यद् वा शौर्याहङ्कारादि-मूलः शास्त्र-विरुद्धः सङ्कल्पो ऽत्र व्रत-शब्दाभिप्रेतः।  
+शास्त्रीयेष्व् अपि व्रतेषु भगवत्-समाराधन-विवक्षाम् अजानताम् अयथा-शास्त्र-करणाद् अशास्त्र-विहित-प्रयुक्तत्वम्।  
+दम्भ-मानौ प्राग् एव व्याख्यातौ।  
+मदो ऽत्र धनाभिजन-विद्यादि-मूलम् अयथायथ-चेष्टितारम्भकम् औद्धत्यम्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Surrendered to unappeasable desires, seizing unlawful hold of things through (that) delusion; associated with hypocrisy, pride and passion; and practising unholy vows, they prevail.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P24]] Sloka 16.10 16.10 Page 24 of 52
+
+[[P25]] काममाश्रित्य  
+काममाश्रित्य दुष्पूरं  
+दुष्पूरं  
+दुष्पूरं दम्भमानमदान्विताः  
+दम्भमानमदान्विताः  
+दम्भमानमदान्विताः ।  
+मोहाद्गृहीत्वास᳅ाहान्प्रवर्तन्तेऽशुचिव्रताः  
+मोहाद्गृहीत्वास᳅ाहान्प्रवर्तन्तेऽशुचिव्रताः ।।।।।।।। 10 ॥  
+10 ॥  
+दुष्पूरं कामम् Desires that are impossible of being fulfilled आश्रित्य having resorted to them, दम्भ मान  
+मदान्विता: being filled with dambha, maana and mada, मोहात् Due to delusion अस᳅ाहान् गृहीत्वा  
+having accepted what is prohibited by shastra अशुचिव्रता: प्रवर्तन्ते they live a life performing vratas  
+
+etc which are not ordained in the shastra.
+
+दुष्पूरं  
+दुष्पूरं - दुष्प्रापविषयं  
+दुष्प्रापविषयं  
+दुष्प्रापविषयं कामम्  
+कामम्  
+कामम् आश्रित्य  
+आश्रित्य  
+आश्रित्य तत्सिषाधयिषया  
+तत्सिषाधयिषया  
+तत्सिषाधयिषया मोहा  
+मोहा  
+मोहात्त्त्त् - अज्ञाना  
+अज्ञाना  
+अज्ञानात्त्त्त् अस᳅ाहान्  
+अस᳅ाहान्  
+अस᳅ाहान् – अन्यायगृही  
+अन्यायगृही  
+अन्यायगृहीत परिग्रहान्  
+रिग्रहान्  
+रिग्रहान्,  
+गृहीत्वा  
+गृहीत्वा अशुचिव्रताः  
+अशुचिव्रताः  
+अशुचिव्रताः - अशास्त्रविहितव्रतयुक्ताः  
+अशास्त्रविहितव्रतयुक्ताः  
+अशास्त्रविहितव्रतयुक्ताः, , , , दम्भमानमदान्विताः  
+दम्भमानमदान्विताः  
+दम्भमानमदान्विताः प्रवर्तन्ते  
+प्रवर्तन्ते  
+प्रवर्तन्ते ।  
+दुष्पूरं  
+दुष्पूरं - दुष्प्रापविषयं  
+दुष्प्रापविषयं  
+दुष्प्रापविषयं कामम्  
+कामम्  
+कामम् आश्रित्य  
+आश्रित्य  
+आश्रित्य – Having deep desire to attain  
+
+Having deep desire to attain Having deep desire to attain things things things which cannot be attained which cannot be attained which cannot be attained,
+
+तत्सिषाधयिषया  
+तत्सिषाधयिषया मोहात्  
+मोहात्  
+मोहात् - अज्ञा  
+अज्ञा  
+अज्ञानात्  
+नात्  
+नात् – being deluded by the desire to attain the impossible,  
+
+being deluded by the desire to attain the impossible,
+
+अस᳅ाहान्  
+अस᳅ाहान् – अन्यायगृहीत  
+अन्यायगृहीत  
+अन्यायगृहीत परिग्रहान्  
+परिग्रहान्  
+परिग्रहान्, गृहीत्वा  
+गृहीत्वा  
+गृहीत्वा – they  
+
+they they hold on to things which are earned unjustly , hold on to things which are earned unjustly ,
+
+अशुचिव्रताः  
+अशुचिव्रताः - अशास्त्रविहितव्रतयुक्ताः  
+अशास्त्रविहितव्रतयुक्ताः  
+अशास्त्रविहितव्रतयुक्ताः, , , , - they follow vratas which are not ordained in the sh  
+
+they follow vratas which are not ordained in the sh they follow vratas which are not ordained in the shastra, astra,
+
+दम्भमानमदान्विताः  
+दम्भमानमदान्विताः प्रवर्तन्ते  
+प्रवर्तन्ते  
+प्रवर्तन्ते – they act being filled with damba, maana and mada. Dambha was  
+
+they act being filled with damba, maana and mada. Dambha was explained earlier as
+
+explained earlier as धार्मिकत्वख्यापनाय  
+धार्मिकत्वख्यापनाय  
+धार्मिकत्वख्यापनाय धर्मानुष्ठानम्  
+धर्मानुष्ठानम्  
+धर्मानुष्ठानम्. Maana was explained as  
+
+. Maana was explained as
+
+. Maana was explained as स्वविद्याभिजनस्  
+वविद्याभिजनस्  
+वविद्याभिजन  
+अननुगुणोऽभिमान  
+अननुगुणोऽभिमान:,  
+
+:, :, ‘mada mada mada’ is arrogance due to wealth etc.
+
+is arrogance due to wealth etc.
+
+दुष्पूरं - दुष्प्रापविषयं कामम् आश्रित्य – In the sloka असत्यम् – कामहेतुकम् was told. So kaama was told as  
+
+the cause of this world. Hence they like to take resort in it only. In resorting to kaama, the others things to be practiced are dambha, maana and mada and till performance of vratas which are
+
+against what is ordained in shastra. That is told in this sloka as काममाश्रित्य दुष्पूरम् etc.  
+It is दुष्पूर means cannot be filled because it is impossible to attain. Or it can be said that  
+
+attaining the sense pleasures is fulfilling desire. So dushpoora means impossible to attain fully
+
+sense pleasures. Because it is said - सेवनात्तु विवर्धते – न जातु काम: कामानां उपभोगेन शाम्यति हविषा  
+कृष्णवर्त्मेव भूय एवाभिवर्धते.  
+
+Page 25 of 52
+
+[[P26]] तत्सिषाधयिषया मोहात् - अज्ञानात् – Being blind to what ought to be done and what ought not to be  
+done which leads to engaging in wrong deeds is meant by मोह here. Hence explained as अज्ञनात्.  
+अस᳅ाहान् – अन्यायगृहीत परिग्रहान्, गृहीत्वा – Those who follow dharma earn through righteous means  
+
+while those who are always seeking sense pleasures resort to stealing etc. and hence their
+
+earnings are not through righteous means. This is going to be told later as ईहन्ते कामभोगार्थम्  
+अन्यायेनार्थसञ्चयानिति (12).  
+अशुचिव्रताः - अशास्त्रविहितव्रतयुक्ताः, - Vratas told in works which are against Vedas are not to be  
+
+followed. But the asuras perform those vratas only which are not ordained in the shastra. Even
+
+those for whom the quality of tamas is high, engage in वेदबाह्य  
+व्रतs as they are captivated by  
+deceitful activities such as पाषाणस्फोटन (making a stone to break into pieces), प्रतिमाजल्प (making  
+a statue to speak – like ventriloquism), आदित्यस्तम्भन – causing the illusion such as arresting the  
+sun and such. They get attracted to such tricks as they are तामसाs and do not follow dharma.  
+
+Or, to show off or due to arrogance they do sankalpas which are against what is ordained in
+
+Vedas. That can also be said to be vratas here. Even those performing शास्त्रीयकर्मs but not  
+performing as worship of Bhagavan would lead to शास्त्रविरुद्ध only because that is not शास्त्रविहित.  
+
+Sloka
 </details>
 </details>
 
@@ -53,6 +268,15 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/10_kAmamAshritya_duS.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥16.10॥ --,**कामम्** इच्छाविशेषम् **आश्रित्य** अवष्टभ्य **दुष्पूरम्** अशक्य-पूरणं **दम्भमानमदान्विताः** दम्भश् च मानश् च मदश् च दम्भमान-मदाः तैः अन्विताः दम्भमानमदान्विताः **  
+मोहात्** अविवेकतः **गृहीत्वा** उपादाय **असद्-ग्राहान्** अशुभ-निश्चयान् **प्रवर्तन्ते** लोके **  
+अशुचि-व्रताः** अशुचीनि व्रतानि येषां ते अशुचि-व्रताः॥  
+किं च --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥16.10॥ --,**कामम्** इच्छाविशेषम् **आश्रित्य** अवष्टभ्य **दुष्पूरम्** अशक्यपूरणं **दम्भमानमदान्विताः** दम्भश्च मानश्च मदश्च दम्भमानमदाः तैः अन्विताः दम्भमानमदान्विताः **मोहात्** अविवेकतः **गृहीत्वा** उपादाय **असद्ग्राहान्** अशुभनिश्चयान् **प्रवर्तन्ते** लोके **अशुचिव्रताः** अशुचीनि व्रतानि येषां ते अशुचिव्रताः॥ किं च --,
@@ -84,45 +308,59 @@ actions in the world. Further,
 
 <details><summary>नीलकण्ठः</summary>
 
-॥16.10॥ असद्ग्राहान् वश्याकर्षणनिध्यञ्जनकायसिद्ध्यादिसाधनेषु असत्सु
+॥16.10॥ असद्-ग्राहान् वश्याकर्षण-निध्य्-अञ्जन-काय-सिद्ध्य्-आदि-साधनेषु असत्सु
 असमीचीनेषु ग्राहा निर्बन्धा अत्यन्ताभिनिवेशास्तान् गृहीत्वा अशुचीनि
-मद्यमांसादिसापेक्षाणि व्रतानि नियमविशेषा येषां ते तथाभूताः सन्तः
-कुमार्गप्रवर्तनेन प्रवर्तन्ते जगतः क्षयायेति संबन्धः।
+मद्यमांसादि-सापेक्षाणि व्रतानि नियम-विशेषा येषां ते तथाभूताः सन्तः
+कुमार्ग-प्रवर्तनेन प्रवर्तन्ते जगतः क्षयायेति संबन्धः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥16.10॥ तानेव दुराचारन्प्रकारान्तरेण विशिनष्टि -- ते च कामं
-तत्तद्दृष्टक्षुद्रविषयाभिलाषं दुःखेन पूरणं यस्याशक्यपूरणं
-अधार्मिकत्वेऽपि धार्मिकत्वख्यापनं दम्भः। अपूज्यत्वेऽपि पूज्यत्वाभिनिवेशो
-मानः। निकृष्टत्वेऽप्युत्कृष्टत्वारोपो महदवज्ञानहेतुर्मदस्तैरन्विता
-युक्ताः मोहादविवेकादसद्ग्राहानशुभनिश्चियान्। अनेन मन्त्रेणेमां देवतां
-वशीकृत्य कामिनीनामाकर्षणं शत्रुमारणं चावश्यं करिष्याम
-इत्यादिरुपान्दुराग्रहान् गृहीत्वा अशुचिव्रताः अशुचीनि
-शमशानादिदेशोच्छिष्टावस्थानाद्यशौचसापेक्षाणि वामागमाद्युपदिष्टानि व्रतानि
+॥16.10॥ तानेव दुराचारन् प्रकारान्तरेण विशिनष्टि -- ते च कामं
+तत् तद् दृष्ट-क्षुद्र-विषयाभिलाषं दुःखेन पूरणं यस्याशक्य-पूरणं
+अधार्मिकत्वेऽपि धार्मिकत्व-ख्यापनं दम्भः।  
+अपूज्यत्वे ऽपि पूज्यत्वाभिनिवेशो
+मानः।  
+निकृष्टत्वेऽप्युत्कृष्टत्वारोपो महद्-अवज्ञान-हेतुर् मदस् तैरन्विता
+युक्ताः मोहादविवेकाद् असद्-ग्राहान-शुभ-निश्चियान्।  
+अनेन मन्त्रेणेमां देवतां
+वशीकृत्य कामिनीनाम् आकर्षणं शत्रुम् आरणं चावश्यं करिष्याम
+इत्य्-आदिरुपान्दुराग्रहान् गृहीत्वा अशुचि-व्रताः अशुचीनि
+शमशानादिदेशोच्छिष्टावस्थानाद्य्–अशौच-सापेक्षाणि वामागमाद्य्-उपदिष्टानि व्रतानि
 येषां ते इह लोके प्रवर्तन्ते एतादृशा असुरा जना इह लोके सन्तीत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.10॥ ते च यदा केनचित्कर्मणा मनुष्ययोनिमापद्यन्ते तदाह -- कामिति।
-कामं तत्तद्दृष्टविषयाभिलाषं दुःपूरं पूरयितुमशक्यं दम्भेनाधार्मिकत्वेऽपि
-धार्मिकत्वख्यापनेन मानेनापूज्यत्वेऽपि पूज्यत्वख्यापनेन;
-मदेनोत्कर्षरहितत्वेऽप्युत्कर्षविशेषाध्यारोपेण महदवधीरणाहेतुनान्विता
-असद्ग्राहानशुभनिश्चयाननेन मन्त्रेणेमां देवतामाराध्य कामिनीनामाकर्षणं
-करिष्यामोऽनेन मन्त्रेणेमां देवतामाराध्य
-महानिधीन्साधयिष्याम,इत्यादिदुराग्रहरूपान् मोहादविवेकाद्गृहीत्वा नतु
-शास्त्रात्। अशुचिव्रताः अशुचीनि
-श्मशानादिदेशोच्छिष्टावस्थानाद्यशौचसापेक्षाणि वामागमाद्युपदिष्टानि
-व्रतानि येषां तेऽशुचिव्रताः प्रवर्तन्ते यत्र कुत्राप्यवैदिके दृष्टफले।
-क्षुद्रदेवताराधनादाविति शेषः। एतादृशाः पतन्ति
+॥16.10॥ ते च यदा केनचित् कर्मणा मनुष्ययोनिमापद्यन्ते तद् आह -- काम् इति।
+कामं तत् तद् दृष्ट-विषयाभिलाषं दुःपूरं पूरयितुम् अशक्यं दम्भेनाधार्मिकत्वेऽपि
+धार्मिकत्व-ख्यापनेन मानेनापूज्यत्वे ऽपि पूज्यत्व-ख्यापनेन;
+मदेनोत्कर्ष-रहितत्वेऽप्युत्कर्ष-विशेषाध्यारोपेण महद्-अवधीरणाहेतुनान्विता
+असद्-ग्राहान-शुभ-निश्चयान् अनेन मन्त्रेणेमां देवताम् आराध्य कामिनीनाम् आकर्षणं
+करिष्यामो ऽनेन मन्त्रेणेमां देवताम् आराध्य
+महा-निधीन् साधयिष्याम,इत्यादि-दुराग्रह-रूपान् मोहादविवेकाद् गृहीत्वा न तु
+शास्त्रात्।  
+अशुचि-व्रताः अशुचीनि
+श्मशानादिदेशोच्छिष्टावस्थानाद्यशौच-सापेक्षाणि वामागमाद्य्-उपदिष्टानि
+व्रतानि येषां ते ऽशुचिव्रताः प्रवर्तन्ते यत्र कुत्राप्यवैदिके दृष्ट-फले।
+क्षुद्र-देवताराधनादाविति शेषः।  
+एतादृशाः पतन्ति
 नरकेऽशुचावित्यग्रिमेणान्वयः।
 </details>
 
-
 <details><summary>रामरायः - १०</summary>
 
-काममिति। विशेष्यपदमाह— ते चेति। आसुरा जनाः इत्यर्थः। ते दुष्पूरं काममाश्रित्य दम्भमानमदान्विताः अशुचिव्रताश्च सन्तो मोहादसद्ग्राहान् गृहीत्वा प्रवर्तन्ते। दुष्पूरमिति। ‘न जातु कामः कामानामुपभोगेन शाम्यति। हविषा कृष्णवर्त्मेव भूय एवाभि- वर्धते॥’ इति वचनादिति भावः। गृह्यन्ते जायन्ते\[ज्ञायन्ते\] एभिर्ज्ञेयाः इति ग्रहाः ज्ञानानि। त एव ग्राहाः, स्वार्थेऽण्। असन्तश्च ते ग्राहाश्चासद्ग्राहास्तान् असद्ग्राहान्। क्व प्रवर्तन्ते? अत आह— लोक इति॥१०॥
+कामम् इति।  
+विशेष्यपदमाह— ते चेति।  
+आसुरा जनाः इत्य् अर्थः।  
+ते दुष्पूरं कामम् आश्रित्य दम्भमानमदान्विताः अशुचि-व्रताश् च सन्तो मोहाद् असद्-ग्राहान् गृहीत्वा प्रवर्तन्ते।  
+दुष्पूरम् इति।  
+‘न जातु कामः कामानाम् उपभोगेन शाम्यति।  
+हविषा कृष्ण-वर्त्मेव भूय एवाभि- वर्धते॥’ इति वचनाद् इति भावः।  
+गृह्यन्ते जायन्ते\[ज्ञायन्ते\] एभिर्ज्ञेयाः इति ग्रहाः ज्ञानानि।  
+त एव ग्राहाः, स्वार्थेऽण्।  
+असन्तश् च ते ग्राहाश्चासद्-ग्राहास्तान् असद्-ग्राहान्।  
+क्व प्रवर्तन्ते? अत आह— लोक इति॥१०॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -132,13 +370,26 @@ Filled with insatiable desires, full of hypocrisy, pride and arrogance, holding 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-काममिति । दुष्पूरं वर्षशतकोट्यादिविषयभोगेन पूरयितुं तर्पयितुमशक्यत्वात् दुष्पूरं काममेकमेवाश्रित्य नतु धर्मं । दम्भमानमदान्विताः दम्भो वहिर्धर्मिष्टत्वचिह्नं । मानः स्वस्मिन्नेवोत्कृष्टत्वाभिनिवेशः । मदो विद्यैश्वर्यादिकृतश्चित्तविकारः विवेकनाशहेतुः । स्वयमेतैरन्विता आसुरा मोहादसति सद्बुद्धिर्मोहोऽविवेकस्तस्मादसद्ग्राहान् असदनर्थमेव ग्राहयन्ति संभावयन्तीत्यसद्ग्राहास्तान्निश्चयान् वेदशास्त्रविरुद्धान् गृहीत्वा अशुचिव्रताः अशुचीन्यमङ्गलकराणि नरकाद्यनर्थकारणानि व्रतानि नियमा येषां तेऽशुचिव्रता भूत्वा जगतो नाशाय प्रवर्तन्ते ।
+कामम् इति ।  
+दुष्पूरं वर्ष-शतकोट्यादि-विषय-भोगेन पूरयितुं तर्पयितुम् अशक्यत्वात् दुष्पूरं कामम् एकम् एवाश्रित्य न तु धर्मं ।  
+दम्भमानमदान्विताः दम्भो वहिर्-धर्मिष्टत्व-चिह्नं ।  
+मानः स्वस्मिन्नेवोत्कृष्टत्वाभिनिवेशः ।  
+मदो विद्यैश्वर्यादि-कृतश् चित्त-विकारः विवेक-नाश-हेतुः ।  
+स्वयम् एतैर् अन्विता आसुरा मोहाद् असति  
+सद्-बुद्धिर् मोहो ऽविवेकस्तस्मादसद्-ग्राहान् असद्-अनर्थम् एव ग्राहयन्ति संभावयन्तीत्य-सद्ग्राहास्तान्निश्चयान् वेद-शास्त्र-विरुद्धान् गृहीत्वा  
+अशुचि-व्रताः अशुचीन्यमङ्गल-कराणि  
+नरकाद्य्-अनर्थ-कारणानि व्रतानि नियमा येषां ते ऽशुचिव्रता भूत्वा जगतो नाशाय प्रवर्तन्ते ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-काममिति । अशुचीनि कलञ्जमद्यमांसविषयाणि व्रतानि येषां ते अशुचिव्रताः पुरुषा दुःखेनापि यस्य कुक्षिः न पूर्यते तं दुष्पूरमिच्छाविशेषं काममाश्रित्य, दम्भश्च मानश्च मदश्च दम्भमानमदाः, तैरन्विताः सन्तः मोहादनेन मन्त्रेणैतां देवतामुपास्य निध्यादीन् प्राप्स्याम इत्यसद्ग्राहान्दुरवग्रहान् स्वीकृत्य प्रवर्तन्ते ।  
-पुनर्विधाऽन्तरेण तानेव विशदयति—
+कामम् इति ।  
+अशुचीनि कलञ्जमद्यमांस-विषयाणि व्रतानि येषां  
+ते अशुचि-व्रताः पुरुषा दुःखेनापि यस्य कुक्षिः न पूर्यते तं दुष्पूरम् इच्छा-विशेषं कामम् आश्रित्य,  
+दम्भश् च मानश् च मदश् च दम्भमान-मदाः, तैरन्विताः सन्तः  
+मोहाद् अनेन मन्त्रेणैतां देवताम् उपास्य निध्यादीन् प्राप्स्याम इत्यसद्ग्राहान्दुर्-अवग्रहान् स्वीकृत्य प्रवर्तन्ते ।  
+पुनर्-विधा ऽन्तरेण तानेव विशदयति—
+</details>
 </details>
 </details>
 
@@ -174,7 +425,7 @@ Giving themselves over (addicted to) the insatiable desire, possessed with vanit
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥16.9 -- 16.12॥ एतामित्यादि अर्थसंचयानित्यन्तम्। चिन्ता तेषां प्रलयान्ता अवरितं (ता) संसृतिप्रलयाव्युपरमात्। एतावदितिकामोपभोग एव परं (परमं) कृत्यम् \[एषाम्\] तन्नाशाच्च परं क्रोधः। अत एवाह कामक्रोधपरायणाः इति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -387,3 +638,19 @@ Entertaining insatiable desire, full of vanity, ostentatiousness, and frenzy, th
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P130]] SLOKAM 10  
+काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः।  
+मोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः॥  
+kAmam ASritya dushpUram dambha mAna madAnvitA: ।  
+mohAt grhItvA asadgrAhAn pravartante aSuci vratA: ॥  
+Meaning:  
+
+Pursuing their desires which are insatiable, filled with hypocrisy, pride and arrogance, they get hold of wrong notions and act with impure ideals. Comments: They do not know that the desires can never be fulfilled because it is dushpUra anala, unquenchable fire as denoted in chapter 3, sloka 39. dambha is hypocrisy or proclaiming themselves to be great, without possessing the qualities that make one great.
+
+mAna is pride and mada is arrogance. All the three go together. They want to be praised by everyone and pose as though they have praiseworthy qualities and take pride in it. When they are praised by those who are their dependents or those who expect favors from them they become arrogant.
+
+They are deluded into believing that their evil notions are correct and act on in the world to secure the fruit of their evil desires.
+</details>

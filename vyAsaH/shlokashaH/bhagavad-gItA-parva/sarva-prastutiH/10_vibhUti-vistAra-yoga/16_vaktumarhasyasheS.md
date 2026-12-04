@@ -16,9 +16,17 @@ title = "16 वक्तुमर्हस्यशेषेण दिव्य�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः।  
 याभिर्विभूतिभिर्लोकानिमांस्त्वं व्याप्य तिष्ठसि॥10.16॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+वक्तुमर्हस्यशेषेण विभूतीरात्मानः शुभाः।  
+याभिर्विभूतिभिर्लोकानिमांस्त्वं व्याप्य तिष्ठसि॥10.16॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,250 @@ title = "16 वक्तुमर्हस्यशेषेण दिव्य�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.16॥ दिव्यास् त्वदसाधारण्यो **विभूतयो** यास् तास् त्वम् एव **अशेषण वक्तुम् अर्हसि** त्वम् एव व्यञ्जय इत्यर्थः। **याभिः** अनन्ताभिः **विभूतिभिर् यैः** नियमनविशेषैर् युक्त **इमान् लोकान्** त्वं नियन्तृत्वेन **व्याप्य तिष्ठसि। किमर्थं तत्प्रकाशनम् इत्य् अपेक्षायाम् आह --**
-</details>
+॥10.16॥ दिव्यास् त्वद्-असाधारण्यो **विभूतयो** यास्  
+तास् त्वम् एवाशेषेण **वक्तुम् अर्हसि** --  
+त्वम् एव व्यञ्जयेत्य् अर्थः।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥10.16॥ आत्मशब्दोऽन्यविभूतित्वव्युदासार्थ इत्याह -- त्वदसाधारण्य इति। विभूतयः इति प्रथमान्तत्वेनवक्तुमर्हसि इत्यनेन अन्वयायोगात् -- विभूतयो या इति यच्छब्दाध्याहारः। यतो दिव्याः; अतोऽवश्यवक्तव्याः अतस्ता वक्तुमर्हसीति वाक्यावृत्तिज्ञापनार्थः। अर्हसि इति योग्यत्वनिर्देशेन तत्प्रार्थनं विवक्षितम्। ईश्वरेणाप्यशेषेण वक्तुम् अर्जुनेन च श्रोतुमशक्यत्वाद्वचनतः प्रसादतश्च प्रकाशमात्रमिह प्रार्थ्यतेन हि ते भगवन् व्यक्तिम् \[10।14\] इति हि पूर्वमुक्तमित्यभिप्रायेणाहत्वमेव व्यञ्जयेत्यर्थ इति। बहुवचनासङ्कोचात्अशेषेण इति निर्देशाच्च आनन्त्यमिह विवक्षितम्। नास्त्यन्तो विस्तरस्य \[10।19\] इत्याद्युत्तरवशाच्चेत्यभिप्रायेण -- अनन्ताभिरित्युक्तम्। विपूर्वो भवतिः भावप्रत्ययान्तो नियमनवाचीत्युक्तम्। नचात्रार्थान्तरं घटते; नियन्तव्यसामानाधिकरण्याद्यभावादित्यभिप्रायेणयैर्नियमनविशेषैरित्युक्तम्। प्रभूतनियमनविषये कौतुकातिरेकद्योतनाय विशेषशब्दः। तृतीयाया इह करणाद्यर्थत्वायोगादित्थम्भूतलक्षणार्थत्वं विवक्षितमित्यभिप्रायेणयुक्त इत्युक्तम्। अत्र विभूतिशब्दस्य नियन्तव्यपरत्वेऽश्वत्थादीनां न लोकव्याप्तिकारणत्वं; नच तद्विशिष्टस्य; तैः सह वा तदितरव्याप्तिः नच व्याप्तौ नियन्तव्यानामित्थम्भूतलक्षणत्वं; नैरर्थक्यात् नियमनविशेषाणां तु श्रुत्यनुसारादाकाशादिव्याप्तिव्यवच्छेदार्थत्वाच्च तदुपपत्तिरित्यभिप्रायेणाह -- नियन्तृत्वेन व्याप्येति। अन्तः प्रविष्टः शास्ता जनानाम् \[यजु.सं.3।10\] अन्तरो यमयति \[बृ.उ.3।7।323शत.14।5।30\] अन्तर्याम्यमृतः \[बृ.उ.3।7।323\] इत्यादिभिः श्रूयते। व्याप्य तिष्ठसि इत्यनेन व्याप्य नारायणः स्थितः \[म.ना.9।5\] इति श्रुतिः स्मारिता।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.16 Whatever manifestations there be that are divine, unie to Yourself - You alone are capable of describing them without exception. 'You reveal them Yourself' is the meaning. With these innumerable Vibhutis, these instances of your manifestation indicating Your will to rule, You abide, pervading all these worlds as their controller. What is the need for such description; The answer follows:
+Whatever manifestations there be that are divine, unie to Yourself - You alone are capable of describing them without exception. 'You reveal them Yourself' is the meaning.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+आत्म-शब्दो ऽन्य-विभूतित्व-व्युदासार्थ इत्याह -- **त्वद्-असाधारण्य** इति।  
+**विभूतयः** इति प्रथमान्तत्वेन **वक्तुम् अर्हसि** इत्य् अनेनान्वयायोगाद्  
+"विभूतयो या" इति यच्-छब्दाध्याहारः।  
+यतो दिव्याः; अतो ऽवश्य-वक्तव्याः;  
+अतस् ता **वक्तुम् अर्हसी**ति वाक्यावृत्ति-ज्ञापनार्थः।  
+**अर्हसी**ति योग्यत्व-निर्देशेन तत्-प्रार्थनं विवक्षितम्।
+
+ईश्वरेणाप्य् अशेषेण वक्तुम् अर्जुनेन च श्रोतुम् अशक्यत्वाद्  
+वचनतः प्रसादतश् च प्रकाश-मात्रम् इह प्रार्थ्यते --
+
+> न हि ते भगवन् व्यक्तिम् \[10।14\]
+
+इति हि पूर्वम् उक्तम् इत्य् अभिप्रायेणाह -- **त्वम् एव व्यञ्जयेत्य् अर्थ** इति।
+</details>
+</details>
+
+**याभिर्** अनन्ताभिर् **विभूतिभिर् यैर्** नियमन-विशेषैर् युक्त  
+**इमान् लोकान्** त्वं नियन्तृत्वेन **व्याप्य तिष्ठसि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+With these innumerable Vibhutis, these instances of your manifestation indicating Your will to rule, You abide, pervading all these worlds as their controller.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+बहु-वचनासङ्कोचाद् **अशेषेण** इति निर्देशाच् चानन्त्यम् इह विवक्षितम्।  
+"नास्त्य् अन्तो विस्तरस्य" \[10।19\] इत्याद्युत्तर-वशाच् चेत्य् अभिप्रायेण -- **अनन्ताभिर्** इत्य् उक्तम्।
+
+वि-पूर्वो भवतिः भाव-प्रत्ययान्तो नियमन-वाचीत्य् उक्तम्।  
+न चात्रार्थान्तरं घटते; नियन्तव्य-सामानाधिकरण्याद्य्-अभावाद् इत्य् अभिप्रायेण **यैर् नियमन-विशेषैर्** इत्य् उक्तम्।  
+प्रभूत-नियमन-विषये कौतुकातिरेक-द्योतनाय विशेष-शब्दः।
+
+तृतीयाया इह करणाद्य्-अर्थत्वायोगाद् इत्थम्-भूत-लक्षणार्थत्वं विवक्षितम् इत्य् अभिप्रायेण **युक्त** इत्य् उक्तम्।  
+अत्र विभूति-शब्दस्य नियन्तव्य-परत्वे ऽश्वत्थादीनां न लोक-व्याप्ति-कारणत्वं;  
+न च तद्-विशिष्टस्य; तैः सह वा तद्-इतर-व्याप्तिः;  
+न च व्याप्तौ नियन्तव्यानाम् इत्थम्-भूत-लक्षणत्वं; नैरर्थक्यात्;  
+नियमन-विशेषाणां तु श्रुत्य्-अनुसाराद् आकाशादि-व्याप्ति-व्यवच्छेदार्थत्वाच् च तद्-उपपत्तिर् इत्य् अभिप्रायेणाह -- **नियन्तृत्वेन व्याप्ये**ति।
+
+"अन्तः प्रविष्टः शास्ता जनानाम्" \[यजु.सं.3।10\], "अन्तरो यमयति" \[बृ.उ.3।7।3-23, शत.14।5।30\], "अन्तर्याम्य् अमृतः" \[बृ.उ.3।7।3-23\] इत्यादिभिः श्रूयते।  
+**व्याप्य तिष्ठसी**त्य् अनेन "व्याप्य नारायणः स्थितः" \[म.ना.9।5\] इति श्रुतिः स्मारिता।
+</details>
+</details>
+
+किम्-अर्थं तत्-प्रकाशनम् इत्य् अपेक्षायाम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+What is the need for such description; The answer follows:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Thou alone art fit to tell Thy own glories,—glories wherewith Thou abidest by filling all those worlds.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P38]] Sloka 10.16 10.16
+
+वक्तुमर्हस्यशेषेण  
+वक्तुमर्हस्यशेषेण दिव्य  
+ा  
+दिव्य  
+ा ह्य  
+ात्मविभूतयःह्य  
+ात्मविभूतयः ।  
+याभिर्विभूतिभिर्लोकानिमांस्त्वं  
+याभिर्विभूतिभिर्लोकानिमांस्त्वं व्य  
+ाप्यव्य  
+ाप्य तिष्ठसि  
+तिष्ठसि  
+तिष्ठसि ।।।।।।।। 16 ॥  
+16 ॥  
+
+Page 38 of 77
+
+[[P39]] याभि: विभूतिभि: By means of whichever of your glories त्वम् इमान् लोकान् व्य  
+ाप्य तिष्ठसि you are  
+present pervading all these worlds दिव्य  
+ा आत्मविभूतय: such divine glories of yours अशेषेण वक्तुम्  
+अर्हसि please tell me about all of them without leaving anything.  
+दिव्य  
+ाः  
+ाः - त्वदसाधारण्यो  
+त्वदसाधारण्यो  
+त्वदसाधारण्यो विभूतयो  
+विभूतयो  
+विभूतयो याः  
+याः  
+याः, ताः  
+ताः  
+ताः त्वम्  
+त्वम्  
+त्वम् एव  
+एव  
+एव अशेषेण  
+अशेषेण  
+अशेषेण वक्तुम्  
+क्तुम्  
+क्तुम् अर्हसि  
+अर्हसि  
+अर्हसि - त्वम्  
+त्वम्  
+त्वम् एव  
+एव  
+एव व्य  
+ञ्जयव्य  
+ञ्जय इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । याभिः  
+याभिः  
+अनन्ताभिः  
+अनन्ताभिः विभूतिभिः  
+विभूतिभिः  
+विभूतिभिः - यैः  
+यैः  
+यैः नियमनविशेषैः  
+नियमनविशेषैः  
+नियमनविशेषैः युक्त  
+युक्त  
+युक्त: इमान्  
+इमान्  
+इमान् लोकान्  
+लोकान्  
+लोकान् त्वं  
+त्वं  
+त्वं नियन्तृत्वेन  
+नियन्तृत्वेन  
+नियन्तृत्वेन व्य  
+ाप्यव्य  
+ाप्य तिष्ठसि  
+तिष्ठसि  
+तिष्ठसि ।  
+दिव्य  
+ाः  
+ाः - त्वदसाधारण्यो  
+त्वदसाधारण्यो  
+त्वदसाधारण्यो विभूतयो  
+विभूतयो  
+विभूतयो याः  
+याः  
+याः, , , , ताः  
+ताः  
+ताः त्वम्  
+त्वम्  
+त्वम् एव  
+एव  
+एव अशेषेण  
+अशेषेण  
+अशेषेण वक्तुम्  
+वक्तुम्  
+वक्तुम् अर्हसि  
+अर्हसि  
+अर्हसि - त्वम्  
+त्वम्  
+त्वम् एव  
+एव  
+एव व्य  
+ञ्जयव्य  
+ञ्जय इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – दिव्य  
+ा  
+दिव्य  
+ा: means  
+
+: means whichever whichever groups are controlled by you about all of them you pleas groups are controlled by you about all of them you pleas groups are controlled by you about all of them you please tell me e tell me e tell me – enlighten me is enlighten me is the meaning.
+
+याभिः  
+याभिः अनन्ताभिः  
+अनन्ताभिः  
+अनन्ताभिः विभूतिभिः  
+विभूतिभिः  
+विभूतिभिः - यैः  
+यैः  
+यैः नियमनविशेषैः  
+नियमनविशेषैः  
+नियमनविशेषैः युक्त  
+युक्त  
+युक्त: : : : इमान्  
+इमान्  
+इमान् लोकान्  
+लोकान्  
+लोकान् त्वं  
+त्वं  
+त्वं नियन्तृत्वेन  
+नियन्तृत्वेन  
+नियन्तृत्वेन व्य  
+ाप्यव्य  
+ाप्य तिष्ठसि  
+तिष्ठसि  
+तिष्ठसि - Please  
+
+Please enlighten me with all the infinite glories of yours enlighten me with all the infinite glories of yours - means the way you are present pervading as means the way you are present pervading as controlle controller all the worlds consisting of all things which are ruled by you. r all the worlds consisting of all things which are ruled by you.
+
+आत्मविभूतय: - The word आत्म indicates that it is not subordinated to any one else. So bhashya is  
+त्वदसाधारण्य: - unique to you only.  
+अर्हसि – This word which denotes योग्यत्व actually is used in the sense of prayer. Arjuna prays  
+
+Lord to enlighten him about his vibhutis. But the glories of Lord being infinite, Bhagavan also cannot tell about them completely and Arjuna also cannot understand completely and so it is
+
+actually प्रकाशन – enlightening and that is indicated in bhashya as त्वमेव व्य  
+ञ्जय. Enlighten me  
+
+about the greatness of your glories is the meaning. As Kurattalvan says about thayar, it applies
+
+to Lord also देवि त्वन्महिमावधि: न हरिणा नापि त्वया ज्ञायते – shruti says यतो वाचो निवर्तन्ते etc. Here  
+
+Arjuna’s bhagya is so great that Bhagavan is directly teaching him about HIS divine glories. So Arjuna says he wants to know everything. It is very very difficult to know about such glories and that too from Bhagavan directly. Nachiketas asks Yama to teach him about Atma svarupa, moksha svarupa etc. Yama says that is not understood by even gods even now and tells nachiketas to ask for other things to test him. Nachiketas passes all tests and is bent upon
+
+knowing only that – he says न नरेणावरेण प्रोक्त: सुज्ञानाय प्रेष्ठ – this knowledge can be had only from  
+
+you who are a great acharya and anyone less cannot teach this. Here Arjuna is asking Bhagavan similarly and who else can tell about HIS vibhutis than Lord HIMSELF. Page 39 of 77
+
+[[P40]] याभि: विभूतिभि: - Bhagavan says later in this chapter itself नास्त्यन्तो विस्तरस्य मे (10-19) and so  
+bhashya is अनन्ताभि: विभूतिभि:. Meaning of विभूतिभि: is explained as नियमन विशेषै:. And the  
+नियमनविशेष is well established in shrutis and the pervasion is not like ether and others and so  
+bhashya is नियन्तृत्वेन व्य  
+ाप्य. The shrutis says अन्त: प्रविष्ट: शास्ता जनानाम् (य.आ.3-10), अन्तरो यमयति  
+(बृ.3-7) and so on. व्य  
+ाप्य तिष्ठसि – These words remind the shruti vakya अन्तर्बहिश्च  
+तत्सर्वं व्य  
+ाप्य नारायण: स्थित:.  
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +286,14 @@ title = "16 वक्तुमर्हस्यशेषेण दिव्य�
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.16॥ --,**वक्तुं** कथयितुम् **अर्हसि अशेषेण।  
+दिव्याः हि आत्म-विभूतयः।** आत्मनो विभूतयो याः ताः वक्तुम् अर्हसि।  
+**याभिः विभूतिभिः** आत्मनो माहात्म्य-विस्तरैः **इमान् लोकान् त्वं व्याप्य तिष्ठसि**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.16॥ --,**वक्तुं** कथयितुम् **अर्हसि अशेषेण। दिव्याः हि आत्मविभूतयः।** आत्मनो विभूतयो याः ताः वक्तुम् अर्हसि। **याभिः विभूतिभिः** आत्मनो माहात्म्यविस्तरैः **इमान् लोकान् त्वं व्याप्य तिष्ठसि**॥
@@ -90,22 +332,27 @@ iman, these; lokan, worlds.
 
 <details><summary>धनपतिः</summary>
 
-॥10.16॥ अतोऽप्राकृता हि आत्मनो विभूतयः माहात्म्यविस्ताराः यास्ताः
-वक्तुमर्हसि। याभिर्विभूतिस्त्वमिमाल्ँ लोकान्वाप्य तिष्ठसि।
+॥10.16॥ अतो ऽप्राकृता हि आत्मनो विभूतयः माहात्म्य-विस्ताराः यास्ताः
+वक्तुम् अर्हसि।  
+याभिर् विभूतिस्त्वमिमाल्ँ लोकान् वाप्य तिष्ठसि।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.16॥ यस्मादन्येषां सर्वेषां ज्ञातुमशक्या अवश्यं ज्ञातव्याश्च तव
-विभूतयः; तस्मात् -- याभिर्विभूतिभिरिमान्सर्वांल्लोकान्व्याप्य त्वं
-तिष्ठसि तास्तवासाधारणा विभूतयो दिव्या असर्वज्ञैर्ज्ञातुमशक्या हि
-यस्मात्तस्मात्सर्वज्ञस्त्वमेव ता अशेषेण वक्तुमर्हसि।
+॥10.16॥ यस्माद् अन्येषां सर्वेषां ज्ञातुम् अशक्या अवश्यं ज्ञातव्याश् च तव
+विभूतयः; तस्मात् -- याभिर् विभूतिभिर् इमान् सर्वांल्लोकान् व्याप्य त्वं
+तिष्ठसि तास्तवासाधारणा विभूतयो दिव्या  
+असर्वज्ञैर् ज्ञातुम् अशक्या हि
+यस्मात् तस्मात्सर्वज्ञस्त्वम् एव ता अशेषेण वक्तुम् अर्हसि।
 </details>
-
 
 <details><summary>रामरायः - १६</summary>
 
-वक्तुमिति। यत एवं ततः, या दिव्याः आत्मविभूतयस्ताः अशेषेण वक्तुमर्हसि हि , त्वमिमान् लोकान् याभिर्विभूतिभिर्व्याप्य तिष्ठसि। यद्वा याभिर्विभूतिभिस्त्वमिमान् लोकान् व्याप्य तिष्ठसि, याश्च दिव्या आत्मविभूतयस्ताः अशेषेण वक्तुमर्हसि हि॥१६॥
+वक्तुम् इति।  
+यत एवं ततः, या दिव्याः आत्म-विभूतयस्ताः  
+अशेषेण वक्तुम् अर्हसि हि , त्वम् इमान् लोकान् याभिर् विभूतिभिर् व्याप्य तिष्ठसि।  
+यद् वा याभिर् विभूतिभिस्त्वम् इमान् लोकान् व्याप्य  
+तिष्ठसि, याश्च दिव्या आत्म-विभूतयस्ताः अशेषेण वक्तुम् अर्हसि हि॥१६॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -115,13 +362,19 @@ Thou shouldstfootnote{Since Thy nature, which it is necessary to know, is invisi
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-वक्तुमिति । दिव्यास्तेजोबलपौरुषशक्तिप्रकाशादिगुणैरप्राकृता आत्मनस्ते परमेश्वरस्य या विभूतयो महत्त्वविस्तारास्ता अशेषेण साकल्येन स्वीयमहत्त्वपारज्ञस्त्वमेव मे मह्यं वक्तुमर्हसि । याभिर्विभूतिभिरात्मनो विविधैर्भावैरिमान् परिदृश्यमानान् लोकान् स्वर्गमर्त्यादीन्व्याप्यऽऽपूर्य तिष्ठसि ।
+वक्तुम् इति ।  
+दिव्यास्तेजोबल–पौरुष-शक्ति-प्रकाशादि-गुणैरप्राकृता आत्मनस् ते परमेश्वरस्य या विभूतयो महत्त्व-विस्तारास्ता  
+अशेषेण साकल्येन स्वीयमहत्त्व–पारज्ञस्त्वम् एव मे मह्यं वक्तुम् अर्हसि ।  
+याभिर् विभूतिभिर् आत्मनो विविधैर् भावैर् इमान् परिदृश्यमानान् लोकान् स्वर्ग-मर्त्यादीन् व्याप्यऽऽपूर्य तिष्ठसि ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-वक्तुमिति । याभिर्विभूतिभिरिमान् लोकान् व्याप्य पूरयित्वा तिष्ठसि, तासामप्राकृतत्वात् आत्मनो विभूतयः यास्ताः समग्रमशेषं वक्तुमर्हसि ।  
-किमर्थं मद्विभूतीः श्रोतुमिच्छसि ? ध्यानार्थमित्याह--
+वक्तुम् इति ।  
+याभिर् विभूतिभिर् इमान् लोकान् व्याप्य  
+पूरयित्वा तिष्ठसि, तासाम् अप्राकृतत्वात् आत्मनो विभूतयः यास्ताः समग्रमशेषं वक्तुम् अर्हसि ।  
+किमर्थं मद्-विभूतीः श्रोतुम् इच्छसि ? ध्यानार्थमित्याह--
+</details>
 </details>
 </details>
 
@@ -333,3 +586,17 @@ Verily, You alone can fully tell about Your divine glories, through which pervad
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P164]] SLOKAM 16  
+वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः।  
+याभिर्विभूतिभिर्लोकानिमांस्त्वं व्याप्य तिष्ठसि॥  
+vaktum arhasi aSesheNa divyA: hi AtmavibhUtaya: ।  
+yAbhi: vibhUtibhi: lokAn imAn tvam vyApya tishThasi ॥  
+Meaning:  
+
+You have to tell me about the glory of Your manifestations in full, by which You stand pervading the whole Universe.
+
+Comments: As the Upanishad says the Brahman who alone existed as one only without a second in the beginning willed to become many and Himself manifested as the Universe of all beings, sentient an insentient. This is His vibhUti, His transcendence and immanence by which He pervades all.
+</details>

@@ -16,9 +16,11 @@ title = "09 न च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/09_na_cha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 न च मां तानि कर्माणि निबध्नन्ति धनञ्जय।  
 उदासीनवदासीनमसक्तं तेषु कर्मसु॥9.9॥
+</details>
 </details>
 
 </div>
@@ -26,25 +28,330 @@ title = "09 न च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/09_na_cha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.9॥**न च तानि** विषमसृष्ट्यादीनि **कर्माणि मां निबध्नन्ति** मयि नैर्घृण्यादिकं न आपादयन्ति; यतः क्षेत्रज्ञानां पूर्वकृत्यान्य् एव कर्माणि देवादिविषमभावहेतवो ऽहं तु तत्र वैषम्ये **असक्तः** तत्र **उदासीनवद्** **आसीनः।** यथा आह सूत्रकारः -- वैषम्यनैर्घृण्ये न सापेक्षत्वात् (ब्र॰ सू॰ 2।1।34) न कर्माविभागादिति चेन्नानादित्वात् (ब्र॰ सू॰ 2।1।35) इति।
+॥9.9॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+"**न च मां तानि कर्माणि**" इत्य् एतन् न पुण्य-पाप-रूप-कर्म-विषयम्;  
+तस्याप्रस्तुतत्वेन "**तानि**" इति परामर्शायोगात्;  
+सृष्टि-संहारादेश् च प्रसक्तत्वात् तत्-परामर्श एवोचितः;  
+तस्य दोष-रूपत्वम् अपि सृज्य-देवादि-वैषम्यादिना द्योतितम् इति तन्-निरासार्थो ऽयं श्लोक इत्य् अभिप्रायेणाह -- **एवं तर्हीति**।  
+**सृष्ट्यादीनीत्य्** आदि-शब्देन स्थिति-संहार-निग्रहानुग्रहादि-सङ्ग्रहः।  
+**नैर्घृण्यादीत्य्** आदि-शब्देन पक्ष-पातित्वाव्यवस्थितत्वादि सङ्गृह्यते।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**न च तानि** विषम-सृष्ट्यादीनि **कर्माणि मां निबध्नन्ति** -- मयि नैर्घृण्यादिकं नापादयन्ति;
 
-॥9.9॥ न च मां तानि कर्माणि इत्येतन्न पुण्यपापरूपकर्मविषयम्; तस्याप्रस्तुतत्वेनतानि इति परामर्शायोगात् सृष्टिसंहारादेश्च प्रसक्तत्वात्तत्परामर्श एवोचितः तस्य दोषरूपत्वमपि सृज्यदेवादिवैषम्यादिना द्योतितमिति तन्निरासार्थोऽयं श्लोक इत्यभिप्रायेणाह -- एवं तर्हीति। सृष्ट्यादीनीत्यादिशब्देन स्थितिसंहारनिग्रहानुग्रहादिसङ्ग्रहः। नैर्घृण्यादीत्यादिशब्देन पक्षपातित्वाव्यवस्थितत्वादि सङ्गृह्यते। निबध्नन्ति इति न संसाररूपो बन्ध उच्यते; जगत्सृष्ट्यादेः संसारहेतुत्वाश्रवणात्; परोक्तधर्माधर्मसम्बन्धशङ्काप्रसङ्गाभावात्; दौर्जन्ये सत्यपीश्वरस्य नियामकाभावात् अतो नैर्घृण्यादिरूपदोषानुबन्ध एवात्र शङ्कितः प्रतिषिध्यत इत्याहमयीति। चः शङ्कानिवृत्त्यर्थः। सृष्टिवैषम्ये प्रयोजकमभिप्रेतमाहयत इति। स्वशक्त्या वस्तु वस्तुतां \[वि.पु.1।4।52\]कर्मभिर्भाविताः पूर्वैः \[वि.पु.1।5।26\]आब्रह्मस्तम्बपर्यन्ता जगदन्तर्व्यवस्थिताः। प्राणिनः कर्मजनितसंसारवशवर्तिनः \[वि.ध.104।23।36\]वाचिकैः पक्षिमृगतां मानसैरन्त्यजातिताम् \[मनुः12।9\]अविद्या कर्मसञ्ज्ञान्या तृतीया शक्तिरिष्यते। यया क्षेत्रज्ञशक्तिः सा वेष्टिता नृप सर्वगा॥ संसारतापानखिलानवाप्नोत्यतिसन्ततान्। तया तिरोहितत्वाच्च शक्तिः क्षेत्रज्ञसञ्ज्ञिता॥ सर्वभूतेषु भूपाल तारतम्येन \[वर्तते\] लक्ष्यते \[वि.पु.6।7।6163़\] इत्यादिभिः सिद्धोऽयमर्थः। तेषु कर्मस्वसक्तम् इत्युक्ते सति अकर्तृत्वादिभ्रमः स्यादिति तन्निरासायोक्तन्तत्र वैषम्य इति। असक्तः प्रयोजकत्वरूपसम्बन्धरहित इत्यर्थः। असक्तत्वे दृष्टान्त उच्यतेउदासीनवदासीन इति। यथा कस्मिंश्चित्कर्मणि उदासीनस्तत्र प्रयोजकत्वरूपसम्बन्धरहितः; तथा कर्ताऽप्यसौ तस्मिन्नंशे। यद्वा उदासीनवदासीन इत्यर्थः। तेन कर्मानुष्ठानदशायामीश्वरस्य वैषम्यादुदासीनत्वमेवोच्यते। विषमसृष्टेः,कर्मसापेक्षत्वे जीवानां तत्कर्मप्रवाहाणां च अनादितया प्रलयकालेऽपि तत्सद्भावे सूत्रद्वयं दर्शयति
--- वैषम्येति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-9.9 But actions like uneal creation do not bind Me. There can be no imputation of cruelty etc., to Me, because the previous actions (Karmas) of individual selves are the causes for the ineality of conditions like that of gods etc. I am untouched by the ineality. I sit, as it were, apart from it as one unconcerned. Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, on account of (creation) being dependent, for so scripture declares' (Br. Su., 2.1.34), and 'If it be said that there is no Karma on account of non-distinction, it is replied that it is not proper to say so, because it is beginningless ৷৷.' (Ibid., 2.1.35). \[The idea is this: Creation has no first beginning. It is an eternal cyclic process of creation and dissolution of the universe. So the differentiation of Karma, Jiva and Isvara even before creation has to be accepted. Only in the creative cycle the differentiation becomes patent, and in the dissolved condition it remains latent.\]
+But actions like uneal creation do not bind Me. There can be no imputation of cruelty etc., to Me,
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**निबध्नन्ति** इति न संसार-रूपो बन्ध उच्यते;  
+जगत्-सृष्ट्यादेः संसार-हेतुत्वाश्रवणात्;  
+परोक्त-धर्माधर्म-सम्बन्ध-शङ्का-प्रसङ्गाभावात्;  
+दौर्जन्ये सत्य् अपीश्वरस्य नियामकाभावात्;  
+अतो नैर्घृण्यादि-रूप-दोषानुबन्ध एवात्र शङ्कितः प्रतिषिध्यत इत्याह -- **मयीति**।  
+**चः** शङ्का-निवृत्त्य्-अर्थः।
+</details>
+</details>
+
+यतः क्षेत्रज्ञानां पूर्व-कृतान्य् एव कर्माणि देवादि-विषम-भाव-हेतवः;
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+because the previous actions (Karmas) of individual selves are the causes for the ineality of conditions like that of gods etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सृष्टि-वैषम्ये प्रयोजकम् अभिप्रेतम् आह -- **यत इति**।
+
+> स्व-शक्त्या वस्तु वस्तुतां [वि.पु.1।4।52]  
+> कर्मभिर् भाविताः पूर्वैः [वि.पु.1।5।26]  
+> आ-ब्रह्म-स्तम्ब-पर्यन्ता जगद्-अन्तर्-व्यवस्थिताः।  
+> प्राणिनः कर्म-जनित-संसार-वश-वर्तिनः [वि.ध.104।23।36]  
+> वाचिकैः पक्षि-मृगतां मानसैर् अन्त्य-जातिताम् [मनुः 12।9]  
+> अविद्या कर्म-सञ्ज्ञान्या तृतीया शक्तिर् इष्यते।  
+> यया क्षेत्रज्ञ-शक्तिः सा वेष्टिता नृप सर्व-गा॥  
+> संसार-तापान् अखिलान् अवाप्नोत्य् अति-सन्ततान्।  
+> तया तिरोहितत्वाच् च शक्तिः क्षेत्रज्ञ-सञ्ज्ञिता॥  
+> सर्व-भूतेषु भूपाल तारतम्येन [वर्तते] लक्ष्यते [वि.पु.6।7।61-63]
+
+इत्यादिभिः सिद्धो ऽयम् अर्थः।
+</details>
+</details>
+
+अहं तु तत्र वैषम्ये **असक्तः** तत्र **उदासीनवद् आसीनः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I am untouched by the ineality. I sit, as it were, apart from it as one unconcerned.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"**तेषु कर्मस्व् असक्तम्**" इत्य् उक्ते सति अकर्तृत्वादि-भ्रमः स्याद् इति तन्-निरासायोक्तं -- **तत्र वैषम्य** इति।  
+**असक्तः** -- प्रयोजकत्व-रूप-सम्बन्ध-रहित इत्य् अर्थः।  
+असक्तत्वे दृष्टान्त उच्यते -- **उदासीनवद् आसीन** इति।  
+यथा कस्मिंश्चित् कर्मणि उदासीनस् तत्र प्रयोजकत्व-रूप-सम्बन्ध-रहितः;  
+तथा कर्ता ऽप्य् असौ तस्मिन्न् अंशे।  
+यद् वा उदासीनवद् आसीन इत्य् अर्थः।  
+तेन कर्मानुष्ठान-दशायाम् ईश्वरस्य वैषम्याद् उदासीनत्वम् एवोच्यते।
+</details>
+</details>
+
+यथाह सूत्रकारः --
+
+> वैषम्य-नैर्घृण्ये न सापेक्षत्वात् (ब्र॰ सू॰ 2।1।34)  
+> न कर्माविभागाद् इति चेन् नानादित्वात् (ब्र॰ सू॰ 2।1।35)
+
+इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, on account of (creation) being dependent, for so scripture declares' (Br. Su., 2.1.34), and 'If it be said that there is no Karma on account of non-distinction, it is replied that it is not proper to say so, because it is beginningless ৷৷.' (Ibid., 2.1.35). \[The idea is this: Creation has no first beginning. It is an eternal cyclic process of creation and dissolution of the universe. So the differentiation of Karma, Jiva and Isvara even before creation has to be accepted. Only in the creative cycle the differentiation becomes patent, and in the dissolved condition it remains latent.\]
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+विषम-सृष्टेः कर्म-सापेक्षत्वे जीवानां तत्-कर्म-प्रवाहाणां च अनादितया प्रलय-काले ऽपि तत्-सद्-भावे सूत्र-द्वयं दर्शयति -- **वैषम्येति**।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Never do those acts, Dhanañjaya! fetter Me; (for) I am, (or do sit) indifferent as one with no attachment for those acts.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P20]] Sloka 9.9 9.9 Page 20 of 88
+
+[[P21]] एवं  
+एवं तर्हि  
+तर्हि  
+तर्हि विषमसृष्ट्यादीनि  
+विषमसृष्ट्यादीनि  
+विषमसृष्ट्यादीनि कर्माणि  
+कर्माणि  
+कर्माणि नैर्घृण्याद्यापादनेन  
+नैर्घृण्याद्यापादनेन  
+नैर्घृण्याद्यापादनेन भगवन्तं  
+भगवन्तं  
+भगवन्तं ब᳔न्ति  
+ब᳔न्ति  
+ब᳔न्ति इति  
+इति  
+इति, , , , अत्रअत्रअत्रअत्र आह  
+आह  
+आह -  
+
+If that is so, then will not the creation which is made of differences and such acts of Bhagavan make HIM subjec make HIM subjected to cruelty and such defects and bind HIM? To that the answer is given ted to cruelty and such defects and bind HIM? To that the answer is given here:
+
+Here we have to understand that न च मां तानि कर्माणि that is going to be told is not about पुण्य,  
+पापकर्मs - the acts of the nature of good and bad deeds. Because, that is not what is being told  
+
+here. Because Bhagavan is telling about creation and dissolution they need to be examined and understood in detail. So if a doubt arises that while creating, Bhagavan creates Deva, manushya and so on which is full of differences only and will that not lead to defect of the nature of cruelty on the part of Bhagavan. In order to answer this doubt the following sloka is told. By
+
+the word आदि in सृष्ट्यादीनि – स्थिति, संहार, निग्रह, अनुग्रह all are indicated. Similarly the word आदि in  
+नैर्घृण्यादि includes पक्षपात (partialty), अव्य  
+वस्थितत्व (disorder) etc.  
+निब᳔न्ति – This does not mean bondage of the form of संसार. Because the acts of creation and  
+others are not causes of संसार. And even if it is taken as cruelty नैर्घृण्य, there is no one to punish  
+
+HIM as HE is The Supreme Lord. So what is told as bondage here is association with defects of the form of cruelty and partialty etc.
+
+न च मां  
+मां  
+मां ता  
+ता  
+तानि  
+नि  
+नि कर्माणि  
+कर्माणि  
+कर्माणि निब᳔न्ति  
+निब᳔न्ति  
+निब᳔न्ति धनञ्जय  
+धनञ्जय  
+धनञ्जय ।  
+उदासीनवदासीनमसक्तं  
+उदासीनवदासीनमसक्तं तेषु  
+तेषु  
+तेषु कर्मसु  
+कर्मसु  
+कर्मसु ।।।।।।।। 9 ॥  
+9 ॥  
+धनञ्जय Hey Arjuna, तानि कर्माणि those acts of the nature of creation with differences etc.  
+उदासीनवदाआसीनं तेषुकर्मसु असक्तं मां च न निब᳔न्ति will not bind ME who is as though unconcerned  
+
+and not interested in those acts of creating with differences and others.
+
+न च तानि  
+तानि  
+तानि विषमसृष्ट्यादीनि  
+विषमसृष्ट्यादीनि  
+विषमसृष्ट्यादीनि कर्माणि  
+कर्माणि  
+कर्माणि मां  
+मां  
+मां निब᳔न्ति  
+निब᳔न्ति  
+निब᳔न्ति - मयि  
+मयि  
+मयि नैर्घृण्यादिकं  
+नैर्घृण्यादिकं  
+नैर्घृण्यादिकं न आपादयन्ति  
+आपादयन्ति  
+आपादयन्ति, , , , यतः  
+यतः  
+यतः क्षेत्रज्ञानां  
+क्षेत्रज्ञानां  
+क्षेत्रज्ञानां पूर्वकृत्यानि  
+पूर्वकृत्यानि  
+पूर्वकृत्यानि एव  
+एव  
+कर्माणि  
+कर्माणि देवादिविषमभावहेतवः  
+देवादिविषमभावहेतवः  
+देवादिविषमभावहेतवः; ; ; ; अहं  
+अहं  
+अहं तुतुतुतु तत्रतत्रतत्रतत्र वैषम्ये  
+वैषम्ये  
+वैषम्ये असक्तः  
+असक्तः  
+असक्तः तत्रतत्रतत्रतत्र उदासीनवद्  
+उदासीनवद्  
+उदासीनवद् आसीनः  
+आसीनः  
+आसीनः । यथा  
+यथा  
+यथा आह  
+आह  
+आह सूत्रकारः  
+सूत्रकारः  
+सूत्रकारः - 'वैषम्यनैर्घृण्ये  
+वैषम्यनैर्घृण्ये  
+न सापेक्षत्वात्  
+सापेक्षत्वात्  
+सापेक्षत्वात्' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2-1-34)  
+
+34)
+
+34), , , , 'न कर्माविभागादिति  
+कर्माविभागादिति  
+कर्माविभागादिति चेन्नानादित्वात्  
+चेन्नानादित्वात्  
+चेन्नानादित्वात्' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2-1-35)  
+
+35)
+
+35) इति  
+इति  
+इति ।  
+
+These acts of creation with differences etc do not bind ME. Means, do not accuse me of being cruel etc.
+
+cruel etc. Because, the cause of differences such as deva, manushya and others is the prior Because, the cause of differences such as deva, manushya and others is the prior Page 21 of 88 [[P22]] deeds of the embodied souls while I am disinterested in the differences because I stay unconcerned with that.
+
+यथा  
+यथा आह  
+आह  
+आह सूत्रकारः  
+सूत्रकारः  
+सूत्रकारः - 'वैषम्यनैर्घृण्ये  
+वैषम्यनैर्घृण्ये  
+वैषम्यनैर्घृण्ये न सापेक्षत्वात्  
+सापेक्षत्वात्  
+सापेक्षत्वात्' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2-1-34), '  
+
+34), '
+
+34), 'न कर्माविभागादिति  
+कर्माविभागादिति  
+कर्माविभागादिति चेन्नानादित्वात्  
+चेन्नानादित्वात्  
+चेन्नानादित्वात्' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2-1-  
+
+35)
+
+35) इति  
+इति  
+इति - This is as told by Sutrakara  
+
+This is as told by Sutrakara This is as told by Sutrakara – ‘Brahman does not have defects of partialty and cruelty ‘Brahman does not have defects of partialty and cruelty because there is the expectation of Karma’, because there is the expectation of Karma’, ‘If it is said that there was no karma as the division ‘If it is said that there was no karma as the division of name and form did not exist before creation, we say it is not so. Because Jiva is beginningless, karma is also beginningless’.
+
+न च तानि विषमसृष्ट्यादीनि कर्माणि मां निब᳔न्ति - मयि नैर्घृण्यादिकं न आपादयन्ति, यतः क्षेत्रज्ञानां पूर्वकृत्यानि एव  
+कर्माणि देवादिविषमभावहेतवः; - The word च in न च मां तानि कर्माणि of sloka removes the doubt. This is  
+
+also as per several pramanas, some are:
+
+निमित्तमात्रं मुक्त्वैवं नान्यत् किञ्चिदपेक्षते ।  
+नीयते तपतां श्रेष्ठ स्वशक्त्या वस्तु वस्तुताम् ॥ (वि.पु.1-4-52)  
+निजकर्मशक्तिनियता: ब्रह्मादिस्थावरान्तविशेषा: it is said.  
+कर्मभिर्भाविता पूर्वै: कुशलाकुशलैस्तु ता: ।  
+ख्यात्या तया ह्य  
+निर्मुक्ता: संहारे ह्युपसंहृता: ॥ स्  
+थावरान्ता: सुराद्यास्तु प्रजा ब्रह्मन् चतुर्विधा: । ब्र  
+ह्मण: कुर्वत: सृष्टि जज्ञिरे मानसास्तु ता: ॥ (वि.पु.1-5-28,29)  
+आब्रह्मस्तम्बपर्यन्ता जगदन्तव्य  
+वस्थिता: ।  
+प्राणिन: कर्मजनित संसार वशवर्तिन: ॥ (वि.ध. 104-23)  
+
+And others indicate this meaning.
+
+अहं तु तत्र वैषम्ये असक्तः तत्र उदासीनवद् आसीनः । यथा आह सूत्रकारः - 'वैषम्यनैर्घृण्ये न सापेक्षत्वात्' (ब्र. सू. 2-1-  
+34), 'न कर्माविभागादिति चेन्नानादित्वात्' (ब्र. सू. 2-1-35) इति – The sloka तेषु कर्मसु असक्तम् – does not say  
+अकर्तृत्व of the nature of being disinterested in karmas. So it is made clear in Bhashya as तत्र वैषम्ये  
+
+Page 22 of 88
+
+[[P23]] असक्त:. The differences are not due to HIS whims and fancies but it is due to karmas of Individual  
+
+Selves. Though Bhagavan does creation, he is not interested in the differences. He is an
+
+impartial judge. And असक्त: also indicates that he is not associated with creation for any benefit.  
+
+But is there was no differentiation of name and form during pralaya, karma also should not be there. If a question is raised like that, sutrakara says that karma is beginningless as Jivas are also beginningless and that is told in Brahmasutras quoted here. Karma is also anaadi and
+
+creation is done according to karmas of Individual selves. This is a very important शास्त्रार्थ – one  
+
+becomes Deva not because Bhagavan wants HIM that way but because of one’s own karmas. One becomes a human or animal and so on all due to one’s own karmas and not due to Bhagavan’s sankalpa. So Bhagavan decides only based on the karmas of Selves and by HIS own wishes. Hence there is no scent of any defect of the nature of partiality or cruelty on the part of Bhagavan. One cannot blame Bhagavan saying why did HE make me suffer like this or make someone else get lot of riches and so on. It is all driven by the karmas of respective Individual Selves and Bhagavan is not interested in creating this kind of differences by HIMSELF. He goes purely by the karmas of individuals. It also indicates that if one wants to
+
+become a देव one has to do karmas needed to attain such birth and if one wants to get liberated,  
+
+one has to do karma needed for it.
+
+Now a doubt may arise here – If Bhagavan does creation purely based on Creation why not prakruti modify itself based on karma? Why should Bhagavan do creation? That is answered next.
+
+Sloka
 </details>
 </details>
 
@@ -53,6 +360,14 @@ title = "09 न च"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/09_na_cha.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥9.9॥ --,**न च माम्** ईश्वरं **तानि** भूत-ग्रामस्य विषम-सर्ग-निमित्तानि **कर्माणि निबध्नन्ति धनं-जय।** तत्र कर्मणां असंबन्धित्वे कारणम् आह -- **उदासीनवत् आसीनं** यथा उदासीनः उपेक्षकः कश्चित् तद्वत् आसीनम्; आत्मनः अविक्रियत्वात्; **असक्तं** फलासङ्ग-रहितम्; अभिमान-वर्जितम् अहं करोमि इति **तेषु कर्मसु।** अतः अन्यस्यापि कर्तृत्वाभिमानाभावः  
+फलासङ्गाभावश् च असंबन्ध-कारणम्; अन्यथा कर्मभिः बध्यते मूढः कोशकारवत् इत्य् अभिप्रायः॥  
+तत्र भूत-ग्रामम् इमं विसृजामि उदासीन् अवद् आसीनम् इति च विरुद्धम् उच्यते; इति तत्-परिहारार्थम् आह --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥9.9॥ --,**न च माम्** ईश्वरं **तानि** भूतग्रामस्य विषमसर्गनिमित्तानि **कर्माणि निबध्नन्ति धनंजय।** तत्र कर्मणां असंबन्धित्वे कारणमाह -- **उदासीनवत् आसीनं** यथा उदासीनः उपेक्षकः कश्चित् तद्वत् आसीनम्; आत्मनः अविक्रियत्वात्; **असक्तं** फलासङ्गरहितम्; अभिमानवर्जितम् अहं करोमि इति **तेषु कर्मसु।** अतः अन्यस्यापि कर्तृत्वाभिमानाभावः फलासङ्गाभावश्च असंबन्धकारणम्; अन्यथा कर्मभिः बध्यते मूढः कोशकारवत् इत्यभिप्रायः॥ तत्र भूतग्राममिमं विसृजामि उदासीनवदासीनम् इति च विरुद्धम् उच्यते; इति तत्परिहारार्थम् आह --,
@@ -96,65 +411,80 @@ this multitude of beings.' In order to dispel this doubt the Lord says:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.9॥ यदि प्राकृतं भूतग्रामं स्वभावादविद्यादितन्त्रं विषमं विदधासि
-तर्हि तव विषमसृष्टिप्रयुक्तं धर्मादिमत्त्वमित्यनीश्वरत्वापत्तिरिति
-शङ्क्यते -- **तर्हीति।** तत्रेति सप्तम्या परमेश्वरो निरुच्यते। ईश्वरस्य
-फलासङ्गाभावात्कर्तृत्वाभिमानाभावाच्च कर्मासंबन्धवदीश्वरादन्यस्यापि
-तदुभयाभावो धर्माद्यसंबन्धे कारणमित्याह -- **अतोऽन्यस्येति।** यदि कर्मसु
-कर्तृत्वाभिमानो वा कस्यचित्कर्मफलसङ्गो वा स्यात्तत्राह -- **अन्यथेति।**
+॥9.9॥ यदि प्राकृतं भूत-ग्रामं स्वभावाद् अविद्यादि-तन्त्रं विषमं विदधासि
+तर्हि तव विषम-सृष्टि-प्रयुक्तं धर्मादिमत्त्वमित्य् अनीश्वरत्वापत्तिर् इति
+शङ्क्यते -- **तर्हीति।** तत्रेति सप्तम्या परमेश्वरो निरुच्यते।  
+ईश्वरस्य
+फलासङ्गाभावात् कर्तृत्वाभिमानाभावाच् च कर्मासंबन्धवद् ईश्वराद् अन्यस्यापि
+तद् उभयाभावो धर्माद्यसंबन्धे कारणमित्याह -- **अतो ऽन्यस्येति।** यदि कर्मसु
+कर्तृत्वाभिमानो वा कस्यचित् कर्म-फल-सङ्गो वा स्यात्तत्राह -- **अन्यथेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.9 -- 9.10॥ ननु विषमां सृष्टिं कुर्वतस्तव वैषम्यनैर्घृण्ये स्यातामत
-आह -- **न चेति।** तानि विषमसृष्टिरूपाणि कर्मामि मां न निबध्नन्ति। तत्र
-हेतुः उदासीनवदासीनमिति। यथा पर्जन्यो बीजविशेषेषु रागं केषुचिद्द्वेषं
-चाकृत्वा उदासीनः सन् वर्षति एवमीश्वरोऽपि पुण्यवत्सु रागं पापिषु द्वेषं
-चाकुर्वञ्जगत्सृजति। तत्तदसाधारणकर्मबीजवशात्ते ते विभिन्नं फलं
-प्राप्नुवन्तीति नेश्वरवैषम्यादीत्यर्थः। ननु विसृजामि। उदासीनवदासीनमिति
-परस्परविरुद्धमुच्यत इत्याशङ्क्याह -- **मयेति।** मया कूटस्थेन अध्यक्षेण
-अयस्कान्तकल्पेन प्रवर्तकेन प्रकृतिश्चराचरं जगत् सूयते उत्पादयति।
-अनेनाध्यक्षत्वेनैव हेतुना हे कौन्तेय; जगद्विपरिवर्तते जन्माद्यवस्थासु
-भ्रमति। अयस्कान्तवदहमुदासीनश्च सृष्टिप्रवर्तकश्च भवामीति भावः। तथा च
-मन्त्रवर्णःएको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा।
-कर्माध्यक्षः सर्वभूताधिवासः साक्षी चेता केवलो निर्गुणश्च इति एकस्यैव
+॥9.9 -- 9.10॥ ननु विषमां सृष्टिं कुर्वतस् तव वैषम्य-नैर्घृण्ये स्याताम् अत
+आह -- **न चेति।** तानि विषम-सृष्टि-रूपाणि कर्मामि मां न निबध्नन्ति।  
+तत्र
+हेतुः उदासीन् अवद् आसीनम् इति।  
+यथा पर्जन्यो बीज-विशेषेषु रागं केषुचिद्द्वेषं
+चाकृत्वा उदासीनः सन् वर्षति एवम् ईश्वरो ऽपि पुण्यवत्सु रागं पापिषु द्वेषं
+चाकुर्वञ्जगत् सृजति।  
+तत् तद् असाधारण-कर्म-बीज-वशात् ते ते विभिन्नं फलं
+प्राप्नुवन्तीति नेश्वरवैषम्यादीत्यर्थः।  
+ननु विसृजामि।  
+उदासीन् अवद् आसीनम् इति
+परस्परविरुद्धमुच्यत इत्य् आशङ्क्याह -- **मयेति।** मया कूट-स्थेन अध्यक्षेण
+अयस्कान्त-कल्पेन प्रवर्तकेन प्रकृतिश् चराचरं जगत् सूयते उत्पादयति।
+अनेनाध्यक्षत्वेनैव हेतुना हे कौन्तेय;  
+जगद्-विपरिवर्तते जन्माद्य्-अवस्थासु
+भ्रमति।  
+अयस्कान्तवद् अहम् उदासीनश् च सृष्टि-प्रवर्तकश् च भवामीति भावः।  
+तथा च
+मन्त्र-वर्णःएको देवः सर्व-भूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा।
+कर्माध्यक्षः सर्व-भूताधिवासः साक्षी चेता केवलो निर्गुणश् च इति एकस्यैव
 देवस्य सर्वाध्यक्षत्वं साक्षित्वं च प्रतिपादयति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.9॥ ननु यथा जीवो विषमस्वभावत्वाद्वध्यते तथा त्वामपि
-देवनतिर्यगादिरुपविषमसृष्टिकर्तारं वैषम्यावशयंभावाद्धर्माधर्मादिकर्माणि
-कुतो न निबन्धन्तीत्याशङ्क्यास्य शुभं दास्याम्यस्याशुभमिति
-तत्तच्छुभाशुभदानात्म केषु कर्मस्वसक्तं यता कल्पवृक्षादिकमुदासी नं
-तत्तत्पुरुषस्य तत्तत्कर्मजन्यतत्तत्संकल्पानुसारितत्तत्फलोत्पत्तिकर्तारं
-तानि तानि कर्माणइ न निबन्धन्ति तथा मामपीत्याह -- नचेति। मामीश्वरं तानि
-भूतसमुदायस्य विष्टम्भविसर्गनिमित्तानि कर्माणि न निबन्धन्ति यथा
-युधिष्ठिरराजसूर्यार्थं धनं जेतुं प्रवृत्तं त्वां तत्र तत्र कृतानि
-निग्रहानुग्रहादीनि कर्माणि न निबन्धन्ति तत्तद्राज्ञः कर्मानुसारेण
-निरग्रहानुग्रहादीनां त्वया संपादितत्वादिति धनंजयेति संबोधनाभिसंधिः।
-कर्माणि मां न निबन्धन्तीत्युक्तं तत्र हेतुमाह -- उदासीनवदासीनमित्यादिना।
-तथाच फलासक्तिरहितस्याहंकरोमीत्यभिमानवर्जितस्य न तत्तत्कर्मभिर्बन्धः
-अतोऽन्यस्यापि फलासक्तिकर्तत्वाभावोऽबन्धस्य हेतुरन्यथा कोशकारवन्मूढः
-कर्मभिर्बध्यत इत्यभिप्रायः।
+॥9.9॥ ननु यथा जीवो विषम-स्वभावत्वाद् वध्यते तथा त्वामपि
+देवन-तिर्यगादिर् उपविषम-सृष्टि-कर्तारं वैषम्यावशयंभावाद् धर्माधर्मादि-कर्माणि
+कुतो न निबन्धन्तीत्याशङ्क्यास्य शुभं दास्याम्य् अस्याशुभम् इति
+तत्तच्छुभाशुभदानात्म केषु कर्मस्व-सक्तं यता कल्प-वृक्षादिकम् उदासी नं
+तत् तत्-पुरुषस्य तत् तत्-कर्म-जन्य तत् तत्-संकल्पानुसारि तत्-तत्फलोत्पत्ति-कर्तारं
+तानि तानि कर्माणइ न निबन्धन्ति तथा माम् अपीत्याह -- न चेति।  
+मामीश्वरं तानि
+भूत-समुदायस्य विष्टम्भ-विसर्ग-निमित्तानि कर्माणि न निबन्धन्ति यथा
+युधिष्ठिर-राज-सूर्यार्थं धनं जेतुं प्रवृत्तं त्वां तत्र तत्र कृतानि
+निग्रहानुग्रहादीनि कर्माणि न निबन्धन्ति  
+तत् तद् राज्ञः कर्मानुसारेण
+निरग्रहानुग्रहादीनां त्वया संपादितत्वाद् इति धनं-जयेति संबोधनाभिसंधिः।
+कर्माणि मां न निबन्धन्तीत्युक्तं तत्र हेतुम् आह -- उदासीनवद् आसीनम् इत्य्-आदिना।
+तथाच फला-सक्ति-रहितस्याहंकरोमीत्य्-अभिमान-वर्जितस्य न तत्तत्कर्मभिर् बन्धः
+अतो ऽन्यस्यापि फला-सक्ति-कर्तत्वाभावो ऽबन्धस्य हेतुर् अन्यथा कोशकारवन्मूढः
+कर्मभिर्बध्यत इत्य् अभिप्रायः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.9॥ अतः नच नैव सृष्टिस्थितिप्रलयाख्यानि तानि मायाविनेव स्वप्नदृशेव च
-मया क्रियमाणानि मां निबध्नन्ति अनुग्रहनिग्रहाभ्यां न सुकृतदुष्कृतभागिनं
-कुर्वन्ति मिथ्याभूतत्वात्। हे धनंजय; युधिष्ठिरराजसूयार्थं सर्वान्राज्ञो
-जित्वा धनमाहृतवानिति महान्प्रभावः सूचितः प्रोत्साहनार्थम्। तानि कर्माणि
-कुतो न बध्नन्ति तत्राह -- उदासीनवदासीनं; यथा कश्चिदुपेक्षको
-द्वयोर्विवदमानयोर्जयपराजयासंसर्गी तत्कृतहर्षविषादाभ्यामसंसृष्टो
-निर्विकार आस्ते तद्वन्निर्विकारतयाऽसीनम्।
-द्वयोर्विवदमानयोरीहाभावादुपेक्षकत्वमात्रसाधर्म्येण वतिप्रत्ययः। ,अतएव
-निर्विकारत्वात्तेषु सृष्ट्यादिकर्मस्वसक्तं अहं करोमीत्यभिमानलक्षणेन
-सङ्गेन रहितं मां न निबध्नन्ति कर्माणीति युक्तमेव। अन्यस्यापि हि
-कर्तृत्वाभावे फलसङ्गाभावे च कर्माणि न बन्धकारणानीत्युक्तमनेन;
-तदुभयसत्त्वे तु कोशकार इव कर्मभिर्बध्यते मूढ इत्यभिप्रायः।
+॥9.9॥ अतः न च नैव सृष्टि-स्थिति-प्रलयाख्यानि  
+तानि मायाविनेव स्वप्न-दृशेव च
+मया क्रियमाणानि मां निबध्नन्ति अनुग्रह-निग्रहाभ्यां न सुकृत-दुष्कृत-भागिनं
+कुर्वन्ति मिथ्याभूतत्वात्।  
+हे धनं-जय; युधिष्ठिर-राज-सूयार्थं सर्वान् राज्ञो
+जित्वा धनम् आहृत-वानिति महान् प्रभावः सूचितः प्रोत्साहनार्थम्।  
+तानि कर्माणि
+कुतो न बध्नन्ति तत्राह -- उदासीन् अवद् आसीनं; यथा कश्चिद् उपेक्षको
+द्वयोर् विवदमानयोर् जय-पराजया-संसर्गी तत्-कृत–हर्ष-विषादाभ्यामसंसृष्टो
+निर्विकार आस् ते तद्वन्निर्विकारतया ऽसीनम्।
+द्वयोर् विवदमानयोर् ईहाभावाद् उपेक्षकत्व-मात्र-साधर्म्येण वति प्रत्ययः।  
+,अतएव
+निर्विकारत्वात्तेषु सृष्ट्य्-आदि-कर्मस्व-सक्तं अहं करोमीत्य्-अभिमान-लक्षणेन
+सङ्गेन रहितं मां न निबध्नन्ति कर्माणीति युक्तम् एव।  
+अन्यस्यापि हि
+कर्तृत्वाभावे फल-सङ्गाभावे च कर्माणि न बन्ध-कारणानीत्य् उक्तम् अनेन;
+तद् उभय-सत्त्वे तु कोश-कार इव कर्मभिर् बध्यते मूढ इत्य् अभिप्रायः।
 </details>
-
 
 <details><summary>रामरायः - ९</summary>
 
@@ -187,8 +517,16 @@ Nor do these acts, O Dhananjaya, bind Me, remaining like one unconcerned, unatta
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-न चेति । हे धनंजय ! यद्भूतग्रामकृतपुण्यपापवासनाऽनुरोधिविषमसृष्टिनिमित्तकर्मलेपतो जीववदनीश्वरत्वं मयि शङ्कसे, तानि कर्माणि न च मां निबध्नन्ति । विषमं कर्म कुर्वतः तत्प्रयुक्तो बन्धः स्यादिति शङ्कमानं प्रत्याह--असक्तमिति । तेषु विषमसृष्टिहेतुषु पुण्यपापकर्मसु करोमीदं कर्म ममेदूमिति च कर्तृत्वाद्यभिमानविकलत्वादसक्तमसङ्गोदासीनस्वभावं परमेश्वरं तानि कर्माणि कथं बध्नीयुः ? तत्कथमिति तत्राह--आसीनमिति । यथा कश्चिदुदासीनो विवदमानयोर्हानिं वृद्धिं वा प्रपन्नयोरप्युपेक्षको निर्विकारो भवति, तथा कूटस्थरूपेणासीनं नित्यशुद्धबुद्धापरिमप्तानन्दं फल्गुफलवन्ति कर्माणि स्प्रष्टुमपि न पारयन्तीत्यर्थः । एवं मद्भावारूढस्य यस्य कस्यचित्फलकामनाकर्तृत्वाभिमानाभावो धर्माधर्माश्लेषे कारणमिति भावः ।  
-तवेश्वरस्य जगत्स्रष्टृत्वं तत्रोदासीनत्वं च तमःप्रकाशवद्विरुद्धमित्याशङ्क्याह—
+न चेति ।  
+हे धनं-जय ! यद् भूत-ग्राम-कृत-पुण्य-पाप-वासना ऽनुरोधिविषम-सृष्टि-निमित्त-कर्मलेपतो जीव-वद् अनीश्वरत्वं मयि शङ्कसे, तानि कर्माणि न च मां निबध्नन्ति ।  
+विषमं कर्म कुर्वतः तत्-प्रयुक्तो बन्धः स्याद् इति शङ्कमानं प्रत्याह--असक्तमिति ।  
+तेषु विषम-सृष्टिहेतुषु पुण्य-पापकर्मसु करोमीदं कर्म  
+ममेदूमिति च कर्तृत्वाद्य्-अभिमान-विकलत्वादसक्तमसङ्गोदासीन–स्वभावं परमेश्वरं तानि कर्माणि कथं बध्नीयुः ? तत्-कथम् इति तत्राह--आसीनमिति ।  
+यथा कश्चिद् उदासीनो विवदमानयोर्हानिं वृद्धिं वा प्रपन्नयोर् अप्य् उपेक्षको निर्विकारो भवति,  
+तथा कूट-स्थरूपेणासीनं नित्य-शुद्ध-बुद्धा-परिमप्तानन्दं फल्गुफलवन्ति कर्माणि स्प्रष्टुमपि न पारयन्तीत्यर्थः ।  
+एवं मद्-भावारूढस्य यस्य कस्यचित् फल-कामना-कर्तृत्वाभिमानाभावो धर्माधर्माश्लेषे कारणम् इति भावः ।  
+तवेश्वरस्य जगत्-स्रष्टृत्वं तत्रोदासीनत्वं च तमःप्रकाशवद्विरुद्धमित्याशङ्क्याह—
+</details>
 </details>
 </details>
 
@@ -458,3 +796,19 @@ But, O Arguna! these actions do not fetter me, who remain like one unconcerned, 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P97]] SLOKAM 9  
+न च मां तानि कर्माणि निबध्नन्ति धनञ्जय।  
+उदासीनवदासीनमसक्तं तेषु कर्मसु॥  
+na ca mAm tAni karmANi nibadhnanti dhananjaya ।  
+udAsInavat AsInam asaktam teshu karmasu ॥  
+Meaning:  
+
+These acts (meaning creation, sustenance and annihilation), do not bind Me because I am detached from them as though indifferent.
+
+Comments: The activities of the created beings are in accordance with their karma and the creation takes place accordingly. The words "I create" is to be understood not in the sense of the potter and the pot or even clay and the pot but like the waves of the sea that come in different shapes and sizes and as long as the wave exist as such it has to experience the inequality according to its own nature and duration but when it merges back into the sea it loses the distinctness only to rise again in different form and size etc. So the sea may say that "I only create the waves but I am not bound by and not attached to their action".
+
+To cite another example, the electricity is the cause of all activities of the instruments of electricity but what is done with the instrument is not in any way affects the electricity. The current passes equally to a life saving equipment in a hospital as well as to an electric chair used in execution. Similarly the creation etc. are caused by the Lord but He is not in any way affected by them, since the action was neither ego- centric nor desiremotivated. The similar idea was expressed in sloka 22 of chapter 3.
+</details>

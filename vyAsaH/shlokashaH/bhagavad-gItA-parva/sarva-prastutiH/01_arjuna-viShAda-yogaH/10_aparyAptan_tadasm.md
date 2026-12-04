@@ -16,9 +16,17 @@ title = "10 अपर्याप्तन् तदस्माकम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/10_aparyAptan_tadasm.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम्।  
 पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम्॥1.10॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+अपर्याप्तं तदस्माकं बलं भीमाभिरक्षितम्
+पर्याप्तं त्विदमेतेषां बलं भीष्माभिरक्षितम् ॥1.10॥
+</details>
 </details>
 
 </div>
@@ -26,7 +34,7 @@ title = "10 अपर्याप्तन् तदस्माकम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/10_aparyAptan_tadasm.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>
@@ -52,6 +60,7 @@ Our strength under Bhīshma's command would seem inefficient before their streng
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/10_aparyAptan_tadasm.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 1.10 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
@@ -70,27 +79,34 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.10॥ राजा पुनरपि स्वकीयभयाभावे हेत्वन्तरमाचार्यं प्रत्यावेदयति
-**अपर्याप्तमिति।** अस्माकं खल्विदमेकादशसंख्याकाक्षौहिणीपरिगणितमपरिमितं
-बलं भीष्मेण च प्रथितमहामहिम्ना सूक्ष्मबुद्धिना सर्वतो रक्षितं पर्याप्तं
-परेषां परिभवे समर्थम्। एतेषां पुनस्तदल्पं सप्तसंख्याकाश्रौहिणीपरिमितं
-बलं भीमेन च चपलबुद्धिना कुशलताविकलेन परिपालितमपर्याप्तम्।
-अस्मानभिभवितुमसमर्थमित्यर्थः। अथवा तदिदमस्माकं बलं
-भीष्माधिष्ठितमपर्याप्तमपरिमितमधृष्यमक्षोभ्यम् एतेषां तु पाण्डवानां बलं
-भीमेनाभिरक्षितं पर्याप्तं परिमितम्। सोढुं शक्यमित्यर्थः। अथवा
-तत्पाण्डवानां बलमपर्याप्तं नालमस्माकमस्मभ्यं भीष्माभिरक्षितं
-भीष्मोऽभिरक्षितोऽस्मै परबलनिवृत्त्यर्थमिति तदेव तथोच्यते इदं पुनरस्मदीयं
-बलमेतेषां पाण्डवानां पर्याप्तं परिभवे समर्थं भीमाभिरक्षितं भीमो
-दुर्बलहृदयो यस्मादस्मै परबलनिवृत्त्यर्थमभिरक्षितस्तस्मादस्माकं न
-किञ्चिदपि भयकारणमस्तीत्यर्थः।
+॥1.10॥ राजा पुनर् अपि स्वकीय-भयाभावे हेत्वन्तरमाचार्यं प्रत्यावेदयति
+**अपर्याप्तम् इति।** अस्माकं खल्व् इदम् एकादश-संख्याकाक्षौहिणीपरिगणितमपरिमितं
+बलं भीष्मेण च प्रथित-महा-महिम्ना सूक्ष्म-बुद्धिना सर्वतो रक्षितं पर्याप्तं
+परेषां परिभवे समर्थम्।  
+एतेषां पुनस्तदल्पं सप्त-संख्याकाश्रौहिणी-परिमितं
+बलं भीमेन च चपल-बुद्धिना कुशलता-विकलेन परिपालितमपर्याप्तम्।
+अस्मानभिभवितुमसमर्थमित्यर्थः।  
+अथवा तद् इदम् अस्माकं बलं
+भीष्माधिष्ठितमपर्याप्तम् अपरिमितम् अधृष्य-मक्षोभ्यम् एतेषां तु पाण्डवानां बलं
+भीमेनाभिरक्षितं पर्याप्तं परिमितम्।  
+सोढुं शक्यम् इत्यर्थः।  
+अथवा
+तत्-पाण्डवानां बलम् अपर्याप्तं नालम् अस्माकमस्मभ्यं भीष्माभिर् अक्षितं
+भीष्मो ऽभिरक्षितोऽस्मै पर-बल-निवृत्त्य्-अर्थम् इति  
+तद् एव तथोच्यते इदं पुनर् अस्मदीयं
+बलम् एतेषां पाण्डवानां पर्याप्तं परिभवे समर्थं भीमाभिर् अक्षितं भीमो
+दुर्बल-हृदयो यस्मादस्मै पर-बल-निवृत्त्य्-अर्थम् अभिर् अक्षितस् तस्माद् अस्माकं न
+किञ्चिद् अपि भय-कारणम् अस्तीत्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥1.10॥ पर्याप्तं परित आप्तं परिवेष्टितम्। पाण्डवसैन्यं हि
-सप्ताक्षौहिणीमितत्वादल्पं बहुनैकादशाक्षौहिणीमितेनास्मत्सैन्येन
-वेष्टयितुं शक्यं नतु तदीयेनास्मदीयमित्यर्थः। एवं च पर्याप्तमित्यस्य
-पारणीयमित्यर्थः।
+॥1.10॥ पर्याप्तं परित आप्तं परिवेष्टितम्।  
+पाण्डवसैन्यं हि
+सप्ताक्षौहिणीमितत्वाद् अल्पं बहुनैकादशाक्षौहिणीमितेनास्मत्सैन्येन
+वेष्टयितुं शक्यं न तु तदीयेनास्मदीयमित्यर्थः।  
+एवं च पर्याप्तम् इत्यस्य
+पारणीयम् इत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
@@ -125,21 +141,27 @@ starts from 2.10.
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥1.10॥ राजा पुनरपि सैन्यद्वयसाम्यमाशङ्क्य स्वसैन्याधिक्यमावेदयति
-अपर्याप्तमनन्तमेकादशाक्षौहिणीपरिमितं भीष्मेण च प्रथितमहिम्ना
-सूक्ष्मबुद्धिनाभितः सर्वतो रक्षितं तत्तादृशगुणवत्पुरुषाधिष्ठितमस्माकं
-बलम्। एतेषां पाण्डवानां बलं तु पर्याप्तं परिमितं
-सप्ताक्षौहिणीमात्रात्मकत्कत्वान्नयूनं भीमेन चातिचपलबुद्धिना रक्षितम्
-तस्मादस्माकमेव विजयो भविष्यतीत्यभिप्रायः। अथवा तत्पाण्डवानां
-बलमपर्याप्तं नालमस्माकभस्मभ्यम्। क्रीदृशं तत्।
-भीष्मोऽभिरक्षितोऽस्माभिर्यस्मै यन्निवृत्त्यर्थमित्यर्थः। तत्पाण्डवबलं
-भीष्माभिरक्षितं इदं पुनरस्मदीयं बलमेतेषां पाण्डवानां पर्याप्तं परिभवे
-समर्थं भीमोऽतिदुर्बलहृदयोऽभिरक्षितो यस्मै तदस्माकं बलं भीमाभिरक्षितं
-यस्माद्भीमोऽत्ययोग्य एवैतन्निवृत्त्यर्थं तै रक्षितस्तस्मादस्माकं न
-किंचिदपि भयकारणमस्तीत्यभिप्रायः। एवंचेन्निर्भयोऽसि तर्हि किमिति बहु
-जल्पसीत्यत आह। कर्तव्यविशेषद्योती तुशब्दः।
+॥1.10॥ राजा पुनर् अपि सैन्य-द्वय-साम्यम् आशङ्क्य स्व-सैन्याधिक्यमावेदयति
+अपर्याप्तम् अनन्तम् एकादशाक्षौहिणी-परिमितं भीष्मेण च प्रथित-महिम्ना
+सूक्ष्म-बुद्धि-नाभितः सर्वतो रक्षितं  
+तत्-तादृश-गुणवत् पुरुषाधिष्ठितमस्माकं
+बलम्।  
+एतेषां पाण्डवानां बलं तु पर्याप्तं परिमितं
+सप्ताक्षौहिणीमात्रात्मकत् कत्वान्नयूनं भीमेन चातिचपल-बुद्धिना रक्षितम्
+तस्माद् अस्माकम् एव विजयो भविष्यतीत्यभिप्रायः।  
+अथवा तत्-पाण्डवानां
+बलम् अपर्याप्तं नालम् अस्माक-भस्मभ्यम्।  
+क्रीदृशं तत्।
+भीष्मो ऽभिरक्षितोऽस्माभिर्यस्मै यन्-निवृत्त्य्-अर्थम् इत्यर्थः।  
+तत्-पाण्डव-बलं
+भीष्माभिर् अक्षितं इदं पुनर् अस्मदीयं बलम् एतेषां पाण्डवानां पर्याप्तं परिभवे
+समर्थं भीमो ऽतिदुर्बल-हृदयो ऽभिरक्षितो यस्मै तद् अस्माकं बलं भीमाभिर् अक्षितं
+यस्माद् भीमो ऽत्ययोग्य एवैतन्-निवृत्त्य्-अर्थं तै रक्षितस् तस्माद् अस्माकं न
+किंचिद् अपि भय-कारणम् अस्तीत्य्-अभिप्रायः।  
+एवंचेन्निर्भयो ऽसि तर्हि किम् इति बहु
+जल्पसीत्यत आह।  
+कर्तव्य विशेषद्योती तुशब्दः।
 </details>
-
 
 <details><summary>रामरायः - १०</summary>
 
@@ -153,14 +175,44 @@ starts from 2.10.
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-किंच अपर्याप्तमिति । अपर्याप्तं युद्धाय यदनलमस्माकं निरुक्तेभ्यो भिन्नं तद्भीष्माभिरक्षितं भीष्मेणाभितः शरीरवाक्शस्त्रास्त्रबलेन रक्षितं सत् मम जयसंपादनाय पर्याप्तमेव भवति महापुरुषाश्रयबलात् । तेषां पाण्डवानां तु इदं पुरोदृश्यमानं बलं पर्याप्तमपि भीमेनाभिरक्षितं सदपर्याप्तमेव भवति । हीनपुरुषाश्रयादिति भावः । इतोऽन्यथा व्याख्याने संधिः प्रसज्यते तद्दर्शनादेवमेव युक्तमिति भाति ।  
-तथैवास्तु नाम, किमिदानीं कर्तव्यमित्यत आह—
+किंच अपर्याप्तम् इति ।  
+अपर्याप्तं युद्धाय यद् अनलम् अस्माकं निरुक्तेभ्यो भिन्नं तद्भीष्माभिर् अक्षितं भीष्मेणाभितः शरीर-वाक्शस्त्रास्त्र-बलेन रक्षितं सत् मम जय-संपादनाय पर्याप्तम् एव भवति महा-पुरुषाश्रय-बलात् ।  
+तेषां पाण्डवानां तु इदं पुरो-दृश्यमानं बलं पर्याप्तम् अपि  
+भीमेनाभिरक्षितं सद-पर्याप्तम् एव भवति ।  
+हीनपुरुषाश्रयाद् इति भावः ।  
+इतो ऽन्यथा व्याख्याने संधिः प्रसज्यते  
+तद् दर्शनाद् एवम् एव युक्तम् इति भाति ।  
+तथैवास् तु नाम, किमिदानीं कर्तव्यमित्यत आह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अपर्याप्तमिति । एकादशाक्षौहिणीपरिमितं सूक्ष्मबुद्धिमद्भीष्माभिरक्षितमस्माकं बलमपर्याप्तमपरिमितम् । एतेषां पाण्डवानां सप्ताक्षौहिणीपरिमितमकुशलधीभीमाभिरक्षितं बलं पर्याप्तं स्वल्पमित्यर्थः । यद्वा भीष्माभिरक्षितमस्मदीयं बलमेकादशाक्षौहिणीपरिमितमपि पाण्डवपरिभवे किंचिदप्यपर्याप्तम् असमर्थम्, नालमित्यर्थः । भीमाभिरक्षितं बलं सप्ताक्षौहिणीपरिमितमप्यंस्मत्परिभवे पर्याप्तम् , अलमित्यर्थः ।  
-यत एवमतो भवद्भिर्मदुक्तरीत्या वर्तितव्यमित्याह—
+अपर्याप्तम् इति ।  
+एकादशाक्षौहिणीपरिमितं सूक्ष्म-बुद्धिमद्-भीष्माभिर् अक्षितम् अस्माकं बलम् अपर्याप्तम् अपरिमितम् ।  
+एतेषां पाण्डवानां सप्ताक्षौहिणीपरिमित-मकुशलधी-भीमाभिर् अक्षितं बलं पर्याप्तं स्वल्पमित्यर्थः ।  
+यद् वा भीष्माभिर् अक्षितम् अस्मदीयं बलम् एकादशाक्षौहिणीपरिमितम् अपि  
+पाण्डव-परिभवे किंचिद् अप्य् अपर्याप्तम् असमर्थम्, नालमित्य् अर्थः ।  
+भीमाभिर् अक्षितं बलं सप्ताक्षौहिणीपरिमितमप्यंस्मत्-परिभवे पर्याप्तम् , अलम् इत्य् अर्थः ।  
+यत एवम् अतो भवद्भिर्मदुक्त-रीत्या वर्तितव्यमित्याह—
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> अपर्याप्तं तद् अस्माकं बलं भीष्माभिर् अक्षितम्।  
+> पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम्॥१०॥
+
+यश्चायं महायोद्धा क्षत्-त्रियेषु श्रेष्ठो  
+जगज्-ज्येष्ठो भीष्माचार्यः स सैनापत्येऽभिषिक्तः।  
+एतत्-सामर्थ्यम् उपजीव्यैव चेमे सर्वे व्यूहा दुर्गा इव विरचिताः सन्ति।  
+अनेन चेदृशेन सेनासमूहेन तुलितं चेल्लोक-त्रयम् अपि न्यूनम् एव स्यात्।  
+पश्य यथाऽऽदौ तावत् समुद्रोनिसर्गत एव न कस्य भय-प्रदः किं पुनस् तस्य तत्र वड-वानलो यदि सहायः स्यात्।  
+तद्वद् अयं भीष्माचार्यः प्रतिभाति।  
+यथा वा महावातेन प्रक्षोभितः प्रलयाग्निस्तथाऽयं सेनापतिर् गङ्गासुतः प्रतिभाति।  
+एतादृशं च सेनापतिं भीष्माचार्यं योद्धुं कः संनद्धो भवेत्।  
+एतत् पाण्डवसैन्यं चास्मत्सैन्यापेक्षयाऽतीव स्वल्पतरं दृश्यते।  
+यश्चास्य पाण्डवसैन्यस्य सेनापतिर्भीमसेनः स दुर्विनीत इति प्रसिद्धम् एव।  
+इत्य् एतावद् उक्त्वा विरराम॥१०॥
+</details>
 </details>
 </details>
 
@@ -386,3 +438,49 @@ Thus our army which is protected by Bhîshma is unlimited; while this army of th
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P28]] SLOKAM 10  
+अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम्।  
+पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम्॥  
+aparyAptam tat asmAkam balam BhIshmabhirakshitam ।  
+paryAptam tu idam eteshAm balam bhImAbhirakshitam ॥  
+Meaning:  
+
+Unlimited is our army protected by BhIshma while limited is the army protected by BhIma.
+
+Comments: Duryodhana says that his army is unlimited consisting of eleven akshauhinIs while that of PaaNDavAs is only seven akshauhinIs.
+
+tat means Kaurava army and idam means 'this’ - denotes that of PaaNDavAs. idam meaning this is used with respect to PaaNDava army because he was talking about that only at the outset and 'that' (tat) refers to his own army. paryAptam – the word has the meaning 'adequate' or 'competent also' and hence even though Duryodhana meant that PaaNDava army was limited by the word paryAptam it also conveys a sense quite contrary to what is meant and aparyAptam used to denote that which is not limited has the contrary meaning of being not adequate or incompetent through the choice of words fatefully adopted as a foreboding of the events to come.
+
+It was not the intention of Duryodhana to say so because earlier in the udyogaparva of MahA BhArata, Duryodhana reassures his father that the victory is surely his by saying,
+
+[[P29]] गुणहीनं परेषां च बहु पश्यामि भारत।  
+गुणोदयं बहुगुणमात्मनश्च विशां पते॥  
+guNahInam pareshAm ca bahu paSyAmi bhArata ।  
+guNodayam bahuguNam AtmanaSca viSAm pate ॥  
+
+--MahA BhAratam, udyoga parva - 55.67
+
+Meaning:  
+
+The army of the enemies, oh king of bharata clan, is without merit mostly and our army is full of merit which will grow.
+
+He also tells DroNa before the war in MahA BhAratam,
+
+एकैकशः समर्था हि यूयं सर्वे महारथाः।  
+पाण्डुपुत्रान् रणे हन्तुं स सैन्यान्किमु संहताः॥  
+ekaikaSa: samarthA hi yUyam sarve mahArathA: ।  
+pANDduputrAn raNe hantum sa sainyAt kimu samhatA: ॥  
+
+-- MahA BhAratam, BhIshma parva - 51.5
+
+Meaning:  
+
+All of you the great warriors are able to destroy the army of PaaNDavAs singly. What more can be said when you are all together.
+
+Comments: Hence it is the unfortunate choice of words now or purposefully chosen by Sage VyAsa in the scene which is the prelude to gItopadesam because later in 11th [[P30]] chapter, Arjuna says that he could see all the kauravAs and warriors from his own side also enter the mouth of the viSvarUpa of the Lord. Hence as in the previous sloka here also there is a foreboding of the future turn of events! This is the beauty of the Sanskrit language, when used by ingenuous poets like Sage VyAsa and VaalmIki, lends itself to different interpretations which is not prohibited because a word can have different implications, with direct (mukhya), indirect, (gauNa), and hidden (vyangya) meanings. As the great masters never use any word wrongly or without intention the words must be construed to give all the meanings relevant to the context. That is why we have so many bhAshyas for the scriptures.
+
+Even in the other languages we see that a different meaning can be got by mere fluctuations of the tone and expression of the speaker. As we can understand the meaning only by reading a work we have no way of knowing the real expression or tonal variations etc. So the possible implications cannot be avoided. It is all allowed in the rules of poetics.
+</details>

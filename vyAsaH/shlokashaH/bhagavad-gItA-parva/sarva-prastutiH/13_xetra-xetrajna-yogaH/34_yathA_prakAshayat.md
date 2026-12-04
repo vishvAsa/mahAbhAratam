@@ -16,9 +16,11 @@ title = "34 यथा प्रकाशयत्येकः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः।  
 क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत॥13.34॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,155 @@ title = "34 यथा प्रकाशयत्येकः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥13.33॥**यथा एक** आदित्यः स्वया प्रभया **कृत्स्नम् इमं लोकं प्रकाशयति;** **तथा क्षेत्रम्** अपि **क्षेत्री** मम इदं क्षेत्रम् ईदृशम् इति **कृत्स्नं** बहिर् अन्तश् च आपादतलमस्तकं स्वकीयेन ज्ञानेन प्रकाशयति। अतः प्रकाश्याद् लोकात् प्रकाशकादित्यवद् वेदितृत्वेन वेद्यभूताद् अस्मात् क्षेत्राद् अत्यन्तविलक्षणो ऽयम् उक्तलक्षण आत्मा इत्यर्थः।
+॥13.33॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥13.34॥ अथाध्यायारम्भे --  
+
+> "एतद् यो वेत्ति तं प्राहुः क्षेत्रज्ञम्" [13।2]  
+
+इति वेद्यत्व-वेदितृत्वाभ्यां प्रतिपादितं, सङ्घातात्मकत्वासङ्घातात्मकत्व-प्रयुक्त-नानात्वैकत्वाभ्यां सिद्धं च भेदं दृष्टान्त-पूर्वं स्थिरीकरोति -- **यथा प्रकाशयतीति** श्लोकेन।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**यथा एक** आदित्यः स्वया प्रभया **कृत्स्नम् इमं लोकं प्रकाशयति;**
 
-॥13.34॥ अथाध्यायारम्भेएतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञम् \[13।2\] इति वेद्यत्ववेदितृत्वाभ्यां प्रतिपादितं सङ्घातात्मकत्वासङ्घातात्मकत्वप्रयुक्तनानात्वैकत्वाभ्यां सिद्धं च भेदं दृष्टान्तपूर्वं स्थिरीकरोति -- यथा प्रकाशयतीति श्लोकेन। स्वरूपधर्मभूतयोर्ज्ञानयोरेकजातीययोरपि वैधर्म्यप्रदर्शनार्थं प्रभोदाहरणम्। कृत्स्नं,क्षेत्रम् इत्यनेन कृत्स्नशब्देन सर्वेषां शरीराणां सङ्ग्रहः प्रतीयते। व्याचख्युश्च परे (शं.)रविदृष्टान्तोऽत्र रविवत्सर्वक्षेत्रेष्वेक आत्मा अलेपकश्चेति ज्ञापनार्थम् इति। तच्चायुक्तं; प्रतिक्षेत्रमात्मनां भिन्नत्वादेकैकस्य सर्वक्षेत्रप्रकाशनाभावाज्जातिपरत्वे त्वादित्यदृष्टान्तासङ्गतिरित्यभिप्रायेणाह -- बहिरन्तश्चापादतलमस्तकमिति। बहिस्त्वगादिः; अन्तर्मांसादिः। एकैकस्य शरीरस्य अवयवभेदप्रयुक्तनानात्वेन आत्मव्यतिरेकप्रदर्शनार्थमवयवेषु कस्यचिद्वेदितृत्वशङ्काव्युदासार्थं च कृत्स्नशब्द इति भावः। अनेकावयवसमुदायात्मकाच्छरीरात्तदखिलज्ञातृत्वेन प्रतिसन्धीयमान एक आत्मा भिन्न इत्युपलम्भबलसिद्धमित्युक्तं भवति। न प्रकाशकत्वमात्रप्रतिपादनपरोऽत्र दृष्टान्तः; अपितु तदधीनवैलक्षण्यपर इत्याह -- प्रकाश्यादिति। कर्मकर्तृभावादिना भेदोऽत्र स्फुट इति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-13.34 As the 'one sun' illumines 'all this world' by his radiance, so the 'knower of the body' illumines the entire Ksetra, i.e., the body, by Its own knowledge, within and without and from head to toe, by conceiving 'This my body is of this nature.' This self of the said nature is totally different from the body, because It is the knower of the body. The body is the object of Its knowledge and is therefore different from It, even as the illuminating sun is totally different from the illumined world.
+As the 'one sun' illumines 'all this world' by his radiance,
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+स्वरूप-धर्म-भूतयोर् ज्ञानयोर् एक-जातीययोर् अपि वैधर्म्य-प्रदर्शनार्थं प्रभोदाहरणम्।
+</details>
+</details>
+
+**तथा क्षेत्रम्** अपि **क्षेत्री** ममेदं क्षेत्रम् ईदृशम् इति **कृत्स्नं** बहिर् अन्तश् चापाद-तल-मस्तकं स्वकीयेन ज्ञानेन प्रकाशयति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+so the 'knower of the body' illumines the entire Ksetra, i.e., the body, by Its own knowledge, within and without and from head to toe, by conceiving 'This my body is of this nature.'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**कृत्स्नं क्षेत्रम्** इत्य् अनेन कृत्स्न-शब्देन सर्वेषां शरीराणां सङ्ग्रहः प्रतीयते।  
+व्याचख्युश् च परे (शं.) --  
+
+> "रवि-दृष्टान्तो ऽत्र रविवत् सर्व-क्षेत्रेष्व् एक आत्मा अलेपकश् चेति ज्ञापनार्थम्"  
+
+इति।  
+तच् चायुक्तं; प्रति-क्षेत्रम् आत्मनां भिन्नत्वाद् एकैकस्य सर्व-क्षेत्र-प्रकाशनाभावाज् जाति-परत्वे त्व् आदित्य-दृष्टान्तासङ्गतिर् इत्य् अभिप्रायेणाह -- **बहिर् अन्तश् चापाद-तल-मस्तकम्** इति।  
+बहिस् त्वग्-आदिः; अन्तर् मांसादिः।  
+एकैकस्य शरीरस्यावयव-भेद-प्रयुक्त-नानात्वेनात्म-व्यतिरेक-प्रदर्शनार्थम्, अवयवेषु कस्यचिद् वेदितृत्व-शङ्का-व्युदासार्थं च कृत्स्न-शब्द इति भावः।  
+अनेकावयव-समुदायात्मकाच् छरीरात् तद्-अखिल-ज्ञातृत्वेन प्रतिसन्धीयमान एक आत्मा भिन्न इत्य् उपलम्भ-बल-सिद्धम् इत्य् उक्तं भवति।
+</details>
+</details>
+
+अतः प्रकाश्याल् लोकात् प्रकाशकादित्यवद् वेदितृत्वेन वेद्य-भूताद् अस्मात् क्षेत्राद् अत्यन्त-विलक्षणो ऽयम् उक्त-लक्षण आत्मेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+This self of the said nature is totally different from the body, because It is the knower of the body. The body is the object of Its knowledge and is therefore different from It, even as the illuminating sun is totally different from the illumined world.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+न प्रकाशकत्व-मात्र-प्रतिपादन-परो ऽत्र दृष्टान्तः; अपितु तद्-अधीन-वैलक्षण्य-पर इत्याह -- **प्रकाश्याद्** इति।  
+कर्म-कर्तृ-भावादिना भेदो ऽत्र स्फुट इति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 They attain to the Transcendent, who by the wisdom-eye ken the difference betwixt Kshetra and Kshetrajña, also (do they attain) deliverance from matter manifest.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P110]] Sloka 13.34
+
+rेFrेFpयोरेवमzतरं pानचrुषा ।  
+भूत]कृतिमोrं च ये विदुयाRिzत ते परम् ।। 34 ॥  
+एवं As told so far, rेFrेFpयो: अzतरं the difference between the body and the Atman, भूत]कृतिमोrं  
+and how to get released from the association with prakruti, च pानचrुषा ये विदु: those who know  
+through the eye of the form of discriminatory knowledge ते they परं यािzत attain the pure nature of  
+
+the Atman as detached from prakruti.
+
+एवम् - उhेन ]कारेण rेFrेFpयोः अzतरं - विशेषं विवेकविषयpानाëयेन चrुषा ये विदुः, भूत]कृतिमोrं च, ते परं  
+यािzत - निमुRhबzधम्, आnमानं ]ाèुविzत । मो¥यते अनेन इति मोrः, अमानिnवा}दकम् उhं मोrसाधनम् इnयथRः ।  
+rेFrेFpयोः विवेकविषयेण उhेन pानेन, तयोः विवेकं वि}दnवा भूताकारप…रणत ]कृतिमोrोपायम् अमानिnवा}दकं च  
+अवगoय ये आचरिzत, ते निमुRhबzधाः Tवेन iपेण अविTथतम् अनविŒछ®pानलrणम् आnमानं ]ाèुविzत इnयथRः ।  
+
+Page 110 of 112
+
+[[P111]] एवम् - उhेन ]कारेण – As taught here in this chapter,  
+rेFrेFpयोः अzतरं - विशेषं विवेकविषयpानाëयेन चrुषा ये विदुः, - those who know through the eye of the  
+
+form of discriminatory knowledge, the distinct characteristics between the Atman and the body,
+
+भूत]कृतिमोrं च, - and in the same way, know the means to get released from the body made of  
+
+the five elements,
+
+ते परं यािzत - निमुRhबzधम्, आnमानं ]ाèुविzत – they attain the ]कृतिवियुh-प…रशु©ाnमTवiप – the pure  
+
+nature of the Self dissociated from prakruti.
+
+मो¥यते अनेन इति मोrः, अमानिnवा}दकम् उhं मोrसाधनम् इnयथRः – मोr is that by which one gets released  
+– that means the means to moksha such as अमानिnव and others as told earlier.  
+rेFrेFpयोः विवेकविषयेण उhेन pानेन, तयोः विवेकं वि}दnवा - being equipped with the knowledge of the  
+
+discriminatory characteristics between kshetra and kshetrajna that was told already, knowing well the difference between them,
+
+भूताकारप…रणत ]कृतिमोrोपायम् अमानिnवा}दकं च अवगoय ये आचरिzत, - Having known the means of  
+getting released from the five elements modified into the form of prakruti, such as अमानिnव and  
+
+others and those who know thus and put it to practice,
+
+ते निमुRhबzधाः – they having got released from the bondage of body,  
+Tवेन iपेण अविTथतम् अनविŒछ®pानलrणम् आnमानं ]ाèुविzत इnयथRः – they attain the Self of the nature of  
+
+unlimited consciousness existing in its own original pure form. The fruit of acquiring the knowledge of difference in the characteristics of kshetra and ksetrajna
+
+is told here. The body is inert, is supported and is शेषभूत to self. The Atman is of the nature of  
+
+consciousness, is the supporter and the lord of the body. This discriminatory knowledge is
+
+meant by pानचrुषा here. Because there is no scope for }द°pान etc here. The विवेकpान acquired  
+through the उपदेश done here is what is meant.  
+
+Page 111 of 112
+
+[[P112]] परं यािzत – This means the fruit obtained from the knowledge of the nature of the Self and so it is  
+about the pure nature of the Atman. His परnव is with respect to his own previous state of being a  
+संसा…र.  
+मो¥यते अनेन इति – The main teaching of this chapter is the means to knowledge such as अमानिnव  
+
+and others. In the beginning of this chapter the nature of kshetra and kshetrajna was taught. In the middle, the means such as amanitva were taught. So at the end also it is taught that the host of qualities such as amanitva and others would be the cause of release form the body.
+
+As per our sidhanta, mere वा¼याथRpान will not become the means to liberation and so the  
+qualities such as अमानिnव and others have to be cultivated in practice and that is indicated in  
+bhashya as अवगoय ये आचरिzत.  
+भूत]कृतिमोrम् – The samasa for this is भूतमöया: ]कृते: मोr: भूत]कृतिमोr: or भूतानां जीवानां ]कृते: मोr:.  
+This indicates अनिÏनिवृिx and परं यािzत indicates इÏ]ािm. It is not enough if the अनिÏ is eliminated  
+
+but there should be attainment of the desired too. So both are indicated here.
+
+/तnस}दति ¹ीम¾गव0ीतासु उपनिषnसु _`वि‰ायां योगशाòे ¹ीकृ¤णाजुRनसंवादे rेFrेFpयोगो नाम  
+FयोदशोऽLयायः  
+
+Page 112 of 112
 </details>
 </details>
 
@@ -52,6 +185,16 @@ They attain to the Transcendent, who by the wisdom-eye ken the difference betwix
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/34_yathA_prakAshayat.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥13.34॥ --,**यथा प्रकाशयति** अवभासयति **एकः कृत्स्नं लोकम् इमं रविः** सविता आदित्यः; **  
+तथा** तद्वत् महा-भूतादि धृत्य्-अन्तं **क्षेत्रम्** एकः सन् **प्रकाशयति।** कः **क्षेत्री** परमात्मा इत्य् अर्थः।  
+रविदृष्टान्तः अत्र आत्मनः उभयार्थो ऽपि भवति -- रविवत् सर्व-क्षेत्रेषु  
+एक एव आत्मा; अलेपकश् च इति॥  
+समस्ताध्यायार्थोपसंहारार्थः अयं श्लोकः --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥13.34॥ --,**यथा प्रकाशयति** अवभासयति **एकः कृत्स्नं लोकम् इमं रविः** सविता आदित्यः; **तथा** तद्वत् महाभूतादि धृत्यन्तं **क्षेत्रम्** एकः सन् **प्रकाशयति।** कः **क्षेत्री** परमात्मा इत्यर्थः। रविदृष्टान्तः अत्र आत्मनः उभयार्थोऽपि भवति -- रविवत् सर्वक्षेत्रेषु एक एव आत्मा; अलेपकश्च इति॥ समस्ताध्यायार्थोपसंहारार्थः अयं श्लोकः --,
@@ -87,51 +230,96 @@ meant for summarizing the idea of the whole of this chapter:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.34॥ न करोति न लिप्यत इति द्वयमपि दृष्टान्तान्तरेण प्रतिपादयति --
-**यथेति।** यथा सूर्यः स्वसत्तामात्रेण विश्वं प्रकाशयति नतु
-व्यापाराविष्टतया कुविन्द इव पटम्। यथा चैष
-प्रकाश्यधर्मैर्दुर्गन्धादिभिर्न लिप्यते एवमयं क्षेत्री क्षेत्रज्ञः
-सूर्यवदेक एव सन्ननेकधा भूतं क्षेत्रं महाभूतानीत्यादिना
-चतुर्विंशतितत्त्वात्मकमिच्छाद्वेषादिविकारयुक्तमुक्तं तत्स्वसत्तामात्रेण
-प्रकाशयति हे भारत; न तु व्यापारविष्टतया तत्संपादयति। तद्धर्मैर्वा
-पुण्यपापादिभिर्न लिप्यते। सूर्यदृष्टान्तेनैकत्वमकर्तृत्वप्रयुक्तमलेपत्वं
-च दर्शितम्। तथा च श्रुतयःयथा ह्ययं ज्योतिरात्मा विवस्वानपो भिन्ना
-बहुरूपोऽनुगच्छन्। उपाधिना क्रियते भेदरूपो देवः
-क्षेत्रेष्वेवमजोऽयमात्मासूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते
-चाक्षुषैर्बाह्यदोषैः। एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन
+॥13.34॥ न करोति न लिप्यत इति द्वयम् अपि दृष्टान्तान्तरेण प्रतिपादयति --
+**यथेति।** यथा सूर्यः स्व-सत्ता-मात्रेण विश्वं प्रकाशयति न तु
+व्यापाराविष्टतया कुविन्द इव पटम्।  
+यथा चैष
+प्रकाश्य-धर्मैर् दुर्गन्धादिभिर् न लिप्यते  
+एवम् अयं क्षेत्री क्षेत्रज्ञः
+सूर्यवद् एक एव सन्ननेकधा भूतं क्षेत्रं महा-भूतानीत्यादिना
+चतुर्-विंशति-तत्त्वात्मकम् इच्छा-द्वेषादि-विकार-युक्तमुक्तं तत्स्वसत्ता-मात्रेण
+प्रकाशयति हे भारत; न तु व्यापारविष्टतया तत्-संपादयति।  
+तद् धर्मैर् वा
+पुण्यपापादिभिर् न लिप्यते।  
+सूर्यदृष्टान्तेनैकत्वम् अकर्तृत्व-प्रयुक्तम् अलेपत्वं
+च दर्शितम्।  
+तथा च श्रुतयःयथा ह्ययं ज्योतिर् आत्मा विवस्वानपो भिन्ना
+बहुरूपोऽनुगच्छन्।  
+उपाधिना क्रियते भेद-रूपो देवः
+क्षेत्रेष्व् एवम् अजो ऽयमात्मासूर्यो यथा सर्व-लोकस्य चक्षुर् न लिप्यते
+चाक्षुषैर् बाह्य-दोषैः।  
+एकस् तथा सर्वभूतान्तरात्मा न लिप्यते लोक-दुःखेन
 बाह्यः इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥13.34॥ प्रकाशरुपत्वाच्च प्रकाशयधर्मैर्न लिप्यत इति दृष्टान्तेनाह --
-यथेति। यथा एको रविः सूर्यः कृत्स्त्रं सर्वमिमं प्रत्यक्षादिनानुभूयमानं
-लोकं प्रकाशयति अवभासयंश्चावभास्यधर्मैर्न लिप्यते। तथा महाभूतादिधृत्यन्तं
-सर्वं क्षेत्रमेकः क्षेत्री प्रत्यगाभिन्नः परमात्मा प्रकाशयति प्रकाशयंश्च
-प्रकाश्यधर्मैरेकः परमात्मा न लिप्यत इत्यर्थः। तथाच श्रुतिःसूर्यो यथा
-सर्वलोकस्य चक्षुर्ने लिप्यते चाक्षुषैर्बाह्यदोषैः। एकस्तथा
-सर्वभूतान्तरात्मा न लिप्यते लोकदुःकेन बाह्यः इति। यथा एकएव भरतः
-स्वनाम्ना भवदादीन्प्रकाशयति तथेति सूचयन्नाह -- भारतेति।
+॥13.34॥ प्रकाशरु-पत्वाच् च प्रकाशय-धर्मैर् न लिप्यत इति दृष्टान्ते नाह --
+यथेति।  
+यथा एको रविः सूर्यः कृत्स्त्रं सर्वमिमं प्रत्यक्षादिनानुभूयमानं
+लोकं प्रकाशयति अवभासयंश्चावभास्य-धर्मैर् न लिप्यते।  
+तथा महा-भूतादि-धृत्य्-अन्तं
+सर्वं क्षेत्रम् एकः क्षेत्री प्रत्यगाभिन्नः परमात्मा प्रकाशयति प्रकाशयंश्च
+प्रकाश्यधर्मैरेकः परमात्मा न लिप्यत इत्य् अर्थः।  
+तथाच श्रुतिः सूर्यो यथा
+सर्व-लोकस्य चक्षुर्ने लिप्यते चाक्षुषैर् बाह्य-दोषैः।  
+एकस् तथा
+सर्वभूतान्तरात्मा न लिप्यते लोकदुःकेन बाह्यः इति।  
+यथा एक एव भरतः
+स्व-नाम्ना भवदादीन् प्रकाशयति तथेति सूचयन्नाह -- भारतेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.34॥ न केवलमसङ्गस्वभावत्वादात्मा नोपलिप्यते प्रकाशकत्वादपि
-प्रकाश्यधर्मैर्न लिप्यत इति सदृष्टान्तमाह -- यथेति। यथा रविरेक एव
-कृत्स्नं सर्वमिमं लोकं देहेन्द्रियसंघातं। रूपवद्वस्तुमात्रमिति यावत्।
-प्रकाशयति नच प्रकाश्यधर्मैर्लिप्यते न वा प्रकाश्यभेदाद्भिद्यते। तथा
-क्षेत्री क्षेत्रज्ञ एक एव कृत्स्नं क्षेत्रं प्रकाशयति। हे भारत; अतएव न
-प्रकाश्यधर्मैर्लिप्यते न वा प्रकाश्यभेदाद्भिद्यत इतियर्थः। सूर्यो यथा
-सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः। एकस्तथा
-सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः इति श्रुतेः।
+॥13.34॥ न केवलम् असङ्ग-स्वभावत्वाद् आत्मा नोपलिप्यते प्रकाशकत्वाद् अपि
+प्रकाश्य-धर्मैर् न लिप्यत इति सदृष्टान्तम् आह -- यथेति।  
+यथा रविरेक एव
+कृत्स्नं सर्वम् इमं लोकं देहेन्द्रिय-संघातं।  
+रूपवद् वस्तुमात्रम् इति यावत्।
+प्रकाशयति न च प्रकाश्यधर्मैर्लिप्यते न वा प्रकाश्यभेदाद्भिद्यते।  
+तथा
+क्षेत्री क्षेत्रज्ञ एक एव कृत्स्नं क्षेत्रं प्रकाशयति।  
+हे भारत; अतएव न
+प्रकाश्यधर्मैर्लिप्यते न वा प्रकाश्यभेदाद्भिद्यत इतियर्थः।  
+सूर्यो यथा
+सर्व-लोकस्य चक्षुर् न लिप्यते चाक्षुषैर् बाह्य-दोषैः।  
+एकस् तथा
+सर्वभूतान्तरात्मा न लिप्यते लोक-दुःखेन बाह्यः इति श्रुतेः।
 </details>
-
 
 <details><summary>रामरायः - ३४</summary>
 
-यथेति। एको रविर्यथाकृत्स्नमिमं लोकं प्रकाशयति, हे भारत! क्षेत्री तथा कृत्स्नं क्षेत्रं प्रकाशयति। यथा सूर्यः प्रतिपुरुषं दृश्यमानोऽप्येकः सन्नेव समस्तं जगदवभासयति तथा क्षेत्रज्ञ ईश्वरः प्रतिदेहं दृश्यमानोऽप्येकः सन्नेव समस्तं क्षेत्रं प्रकाशयति। तस्माद् द्रष्टृपुरुषभेदेऽपि सूर्यैकत्ववद् देहभेदेऽप्यात्मैकत्वमेव। तत्रानेकत्वबुद्धिस्तु भ्रम एव, ‘एको देवः सर्वभूतेषु गूढः’ इति मन्त्रवर्णाच्च। तथा सर्वावभासकस्यापि सूर्यस्य यथा न सर्वदोषलेपस्तथा सर्वावभासकस्य सर्वज्ञस्य क्षेत्रज्ञस्य न क्षेत्रदोषलेपश्चेति भावः। उभयथाऽपीत्युक्तमेवार्थं प्रपञ्चयति— रविवदिति। सर्वक्षेत्रेष्वात्मन एकत्वे अलेपत्वे च रविर्दृष्टान्तभूत इत्यर्थः। अलेपक इति। लेपकरहित इत्यर्थः। अमुं लेपयितुं कोऽपि न शक्नोतीत्यर्थः। लेपकाभावादेव लेपरहित इति भावः। अलेप इति बहुव्रीहेः कप्रत्यय इति वा। लेपरहित इत्यर्थः। प्रकाशयतीत्यनेन च भासकस्य भास्यगुणदोषसम्बन्धो नास्तीति सूच्यते। दीपचक्षुःसूर्यादीनां घटादिगत- नैल्यादिगुणदोषसम्बन्धादर्शनादिति भावः। अत एवासङ्गस्वप्रकाशः आत्मा। सत्त्वादिगुणादिसङ्गस्तस्मिन्नविद्ययाऽध्यस्त एव, न तात्त्विक इति सिद्धमसंसारीश्वरत्वं क्षेत्रज्ञस्य। यत् किलोपन्यस्तमादौ ‘क्षेत्रज्ञं चापि मां विद्धी’ति, तदिह समापितम्। 
+यथेति।  
+एको रविर् यथा-कृत्स्नम् इमं लोकं प्रकाशयति, हे भारत! क्षेत्री तथा कृत्स्नं क्षेत्रं प्रकाशयति।  
+यथा सूर्यः प्रतिपुरुषं दृश्यमानोऽप्येकः सन्नेव समस्तं जगद्-अवभासयति  
+तथा क्षेत्रज्ञ ईश्वरः प्रतिदेहं दृश्यमानोऽप्येकः सन्नेव समस्तं क्षेत्रं प्रकाशयति।  
+तस्माद् द्रष्टृ-पुरुष-भेदे ऽपि सूर्यैकत्ववद् देहभेदेऽप्यात्मैकत्वम् एव।  
+तत्रानेकत्व-बुद्धिस् तु भ्रम एव, ‘एको देवः सर्व-भूतेषु गूढः’ इति मन्त्र-वर्णाच् च।  
+तथा सर्वावभासकस्यापि सूर्यस्य यथा न सर्व-दोष-लेपस्तथा सर्वावभासकस्य सर्वज्ञस्य क्षेत्रज्ञस्य  
+न क्षेत्र-दोष-लेपश् चेति भावः।  
+उभयथा ऽपीत्य्-उक्तम् एवार्थं प्रपञ्चयति— रविवदिति।  
+सर्वक्षेत्रेष्वात्मन एकत्वे अलेपत्वे च रविर्दृष्टान्त-भूत इत्य् अर्थः।  
+अलेपक इति।  
+लेपक-रहित इत्य् अर्थः।  
+अमुं लेपयितुं को ऽपि न शक्नोतीत्यर्थः।  
+लेपकाभावाद् एव लेप-रहित इति भावः।  
+अलेप इति बहुव्रीहेः कप्रत्यय इति वा।  
+लेप-रहित इत्य् अर्थः।  
+प्रकाशयतीत्यनेन च भासकस्य भास्य-गुण-दोष-सम्बन्धो नास्तीति सूच्यते।  
+दीप-चक्षुः-सूर्यादीनां घटादिगत- नैल्यादि-गुण-दोष-सम्बन्धादर्शनाद् इति भावः।  
+अत एवासङ्गस्व-प्रकाशः आत्मा।  
+सत्त्वादि-गुणादि-सङ्गस्तस्मिन्नविद्ययाऽध्यस्त एव, न तात्त्विक इति सिद्धम् असंसारीश्वरत्वं क्षेत्रज्ञस्य।  
+यत् किलोपन्य-स्तम् आदौ ‘क्षेत्रज्ञं चापि मां विद्धी’ति, तद् इह समापितम्। 
 
-रामानुजस्तु - एकैकं क्षेत्रमेकैकः क्षेत्रज्ञो भासयतीत्युवाच, तदसत् - कृत्स्नं क्षेत्रमिति कृत्स्नत्वविशेषणसङ्कोचायोगात्। आपादतलमस्तकं सर्वं शरीरं भासयतीत्यर्थो हि क्षेत्रं भासयतीत्यनेनैव सिध्येत्। न च प्रतिदेहं भिन्ना एवात्मानः, अन्यथा सुखादि- व्यवस्थाऽसिद्धेरिति वाच्यम् ; सुखादीनामन्तःकरणधर्मत्वेनान्तःकरणानां भेदेन च तद्व्यवस्थोपपत्तेः। न च साक्ष्येकत्वे चैत्रसाक्ष्यनु- भूतस्य मैत्रान्तःकरणेनानुसन्धानप्रसङ्ग इति वाच्यम् ; साक्षिणा यदन्तःकरणावच्छेदेन यदनुभूतं तेनैवान्तःकरणेन तत् स्मर्यत इत्यतिप्रसङ्गाभावात्॥३३॥
+रामानुजस्तु - एकैकं क्षेत्रम् एकैकः क्षेत्रज्ञो भासयतीत्युवाच, तद् असत् - कृत्स्नं क्षेत्रम् इति कृत्स्नत्व-विशेषण-सङ्कोचायोगात्।  
+आपाद-तलमस्तकं सर्वं शरीरं भासयतीत्यर्थो हि क्षेत्रं भासयतीत्यनेनैव सिध्येत्।  
+न च प्रतिदेहं भिन्ना एवात्मानः, अन्यथा सुखादि-  
+व्यवस्था ऽसिद्धेर् इति वाच्यम् ; सुखादीनाम् अन्तःकरण-धर्मत्वेन  
+अन्तःकरणानां भेदेन च तद् व्यवस्थोपपत्तेः।  
+न च साक्ष्येकत्वे चैत्रसाक्ष्यनु- भूतस्य मैत्रान्तःकरणेन  
+अनुसन्धान-प्रसङ्ग इति वाच्यम् ; साक्षिणा  
+यद् अन्तःकरणावच्छेदेन यद् अनुभूतं  
+तेनैवान्तःकरणेन तत् स्मर्यत इत्यतिप्रसङ्गाभावात्॥३३॥
 
 [[७३२]]
 </details>
@@ -139,6 +327,7 @@ meant for summarizing the idea of the whole of this chapter:
 <details><summary>Mahadeva Sastri</summary>
 
 They who by the eye of wisdom perceive the distinction between Kshetra and Kshetrajña, and the dissolution of the Cause of beings,—they go to the Supreme.
+</details>
 </details>
 </details>
 
@@ -367,3 +556,15 @@ As the sun singly lights up all this world, so the Kshetragña, O descendant of 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P52]] SLOKAM 34  
+क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा।  
+भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम्॥  
+kshetra kshetraj~nayo: evam antaram j~nAnacakshushA ।  
+bhUta prakrti moksham ca ye vidu: yAnti te param ॥  
+Meaning:  
+
+Thus knowing the difference between the kshetra and the kshetraj~na through the eyes of j~nAna, they who has the knowledge are freed from the bondage due to prakrti and its creations and attain moksha the supreme goal. Comments: Thus endowed with the knowledge of the Self, and the difference between the non-self, kshetra and the knower, kshetraj~na, one becomes free of bondage and attaining the Supreme and the means of attainment is cultivation of the attributes like amAnitvam, adambitvam etc., mentioned at the outset. Thus ends the thirteenth chapter of SrI Bhagavad gItA on kshetra kshetraj~na vibhAga yoga:
+</details>

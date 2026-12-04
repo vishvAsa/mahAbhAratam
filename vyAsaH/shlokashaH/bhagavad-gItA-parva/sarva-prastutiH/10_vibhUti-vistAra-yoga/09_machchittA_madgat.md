@@ -16,9 +16,11 @@ title = "09 मच्चित्ता मद्गतप्राणा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम्।  
 कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च॥10.9॥
+</details>
 </details>
 
 </div>
@@ -26,25 +28,322 @@ title = "09 मच्चित्ता मद्गतप्राणा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.9॥**मच्चित्ताः** मयि निविष्टमनसः; **मद्गतप्राणाः** मद्गतजीविता मया विना आत्मधारणम् अलभमाना इत्यर्थः। स्वैः स्वैर् अनुभूतान् मदीयान् गुणान् **परस्परं बोधयन्तः;** मदीयानि दिव्यानि रमणीयानि कर्माणि च **कथयन्तस् तुष्यन्ति च रमन्ति च।** वक्तारस् तद्वचनेन अनन्यप्रयोजनेन तुष्यन्ति; श्रोतारश्च तच्छ्रवणेन अनवधिकातिशयप्रियेण रमन्ते।
+॥10.9॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.9॥ भाव-समन्वितत्व-प्रपञ्चनम् एवानन्तरं क्रियत इत्य् अभिप्रायेण तद्-आकाङ्क्षां दर्शयति -- **कथम्** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**मच्चित्ता** मयि निविष्ट-मनसः;  
+**मद्गतप्राणाः** मद्गत-जीविता मया विनात्म-धारणम् अलभमाना इत्य् अर्थः।
 
-॥10.9॥ भावसमन्वितत्वप्रपञ्चनमेवानन्तरं क्रियत इत्यभिप्रायेण तदाकाङ्क्षां दर्शयतिकथमिति। भक्तिपरिपाकक्रमविशेषसिद्धाकारप्रदर्शनम्मच्चित्ताः इत्यादिभिश्चतुर्भिर्विशेषणैः क्रियत इत्यभिप्रायेणमयि निविष्टमनस इत्यादिकमुक्तम्। मद्गतग्राणाः इत्यस्य तात्पर्यप्रदर्शनाय पर्यायं तावदाहमद्गतजीविता इति। भक्तगतस्य जीवितस्य कथं तद्गतत्वम् इत्यत्राहमया विनेति। बोधनकथनशब्दयोरेकविषयत्वे पौनरुक्त्याद्विषयभेदो वाच्यः तत्र चबोधयन्तः इत्यनेन अज्ञातार्थज्ञापनङ्कथयन्तः इत्यनेन च इति वृत्तवर्णनं च स्वरसतः प्रतीयत इत्यभिप्रायेणस्वैः स्वैरित्यादिकमुक्तम्। दिव्यानीत्यतिमानुषत्वप्रयुक्ताद्भुतत्वं विवक्षितम्। तस्यैव भोग्यत्वंरमणीयानीत्यनेनोक्तम्। तुष्यन्ति च रमन्ति च इत्यनयोर्द्वयोरपि कथाकथकविषयत्वेनातिभिन्नार्थतायां मन्दप्रयोजनत्वात्कस्यचित्कथकविषयत्वमन्यस्य कथनाक्षिप्तश्रोतृविषयत्वं च युक्तं तत्र च स्वप्रयोजनान्तरसाधकपरप्रीत्यर्थं हि लोके कथाप्रयोगो दृष्टः। तोषशब्दश्चाधिकस्पृहानिवृत्त्यर्थः ततोऽत्रतुष्यन्ति इत्यनन्यप्रयोजनकथकविषयम्; पारिशेष्यात्रमन्ति इत्यस्य श्रवणमूलत्वं लब्धम्। तुष्यन्ति च रमन्ति च इत्यनयोःमच्चित्ताः इत्याद्युक्तैककर्तृकत्वं कथनश्रवणयोरेकस्मिन्नेव कालभेदेन सम्भवान्न परित्यक्तम्। तदेतदखिलमभिप्रेत्याहवक्तार इत्यादिरमन्त इत्यन्तम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.9 They live with their minds 'focussed' on Me, namely, with their minds fixed on Me; with their 'Pranas', i.e., life, centred on Me - the meaning is that they are unable to sustain themselves without Me. They
-'inspire one another' by speaking about My attributes which have been experienced by them and narrating My divine and adorable deeds. They live in contentment and bliss at all times. The speakers are delighted by their own speech, because it is spontaneous, without any ulterior motive; the listeners too feel the speech to be unsurpassingly and incomparably dear to them. They thus live in bliss.
+They live with their minds 'focussed' on Me, namely, with their minds fixed on Me; with their 'Pranas', i.e., life, centred on Me - the meaning is that they are unable to sustain themselves without Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+भक्ति-परिपाक-क्रम-विशेष-सिद्धाकार-प्रदर्शनं **मच्चित्ता** इत्यादिभिश् चतुर्भिर् विशेषणैः क्रियत इत्य् अभिप्रायेण **मयि निविष्ट-मनस** इत्यादिकम् उक्तम्।  
+
+**मद्गतप्राणा** इत्य् अस्य तात्पर्य-प्रदर्शनाय पर्यायं तावद् आह -- **मद्गत-जीविता** इति।  
+भक्त-गतस्य जीवितस्य कथं तद्-गतत्वम् इत्य् अत्राह -- **मया विनेति**।
+</details>
+</details>
+
+स्वैः स्वैर् अनुभूतान् मदीयान् गुणान् **परस्परं बोधयन्तः,**  
+मदीयानि दिव्यानि रमणीयानि कर्माणि च **कथयन्तस् तुष्यन्ति च रमन्ति च।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They 'inspire one another' by speaking about My attributes which have been experienced by them and narrating My divine and adorable deeds. They live in contentment and bliss at all times.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+बोधन-कथन-शब्दयोर् एक-विषयत्वे पौनरुक्त्याद् विषय-भेदो वाच्यः;  
+तत्र च **बोधयन्त** इत्य् अनेन अज्ञातार्थ-ज्ञापनं, **कथयन्त** इत्य् अनेन चेतिवृत्त-वर्णनं च स्वरसतः प्रतीयत इत्य् अभिप्रायेण **स्वैः स्वैर्** इत्यादिकम् उक्तम्।  
+
+**दिव्यानीत्य्** अतिमानुषत्व-प्रयुक्ताद्भुतत्वं विवक्षितम्। तस्यैव भोग्यत्वं **रमणीयानीत्य्** अनेनोक्तम्।
+</details>
+</details>
+
+वक्तारस् तद्-वचनेनानन्य-प्रयोजनेन तुष्यन्ति;  
+श्रोतारश् च तच्-छ्रवणेनानवधिकातिशय-प्रियेण रमन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The speakers are delighted by their own speech, because it is spontaneous, without any ulterior motive; the listeners too feel the speech to be unsurpassingly and incomparably dear to them. They thus live in bliss.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**तुष्यन्ति च रमन्ति च** इत्य् अनयोर् द्वयोर् अपि कथा-कथक-विषयत्वेनातिभिन्नार्थतायां मन्द-प्रयोजनत्वात्  
+कस्यचित् कथक-विषयत्वम्, अन्यस्य कथनाक्षिप्त-श्रोतृ-विषयत्वं च युक्तम्;  
+तत्र च स्व-प्रयोजनान्तर-साधक-पर-प्रीत्य्-अर्थं हि लोके कथा-प्रयोगो दृष्टः।  
+तोष-शब्दश् चाधिक-स्पृहा-निवृत्त्य्-अर्थः;  
+ततो ऽत्र **तुष्यन्तीत्य्** अनन्य-प्रयोजन-कथक-विषयम्;  
+पारिशेष्याद् **रमन्तीत्य्** अस्य श्रवण-मूलत्वं लब्धम्।  
+
+**तुष्यन्ति च रमन्ति च** इत्य् अनयोर् **मच्चित्ता** इत्याद्य्-उक्तैक-कर्तृकत्वं  
+कथन-श्रवणयोर् एकस्मिन्न् एव काल-भेदेन सम्भवान् न परित्यक्तम्।  
+तद् एतद् अखिलम् अभिप्रेत्याह -- **वक्तार** इत्यादि **रमन्त** इत्य् अन्तम्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Thoughts rivetted on Me, and life nestled in Me, do they (bhaktas) ever enlighten and entertain each other about Me. They are content and they are exultant.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P21]] Sloka 10.9
+
+कथम्  
+कथम् –  
+
+How to worship How to worship – how to do how to do how to do Bhajane Bhajane Bhajane is told next.
+
+is told next.
+
+When Lord said they worship HIM hving intense desire which was told as भावसमन्विता:, a  
+
+question would arise how? And that is being explained in detail. That is how Bhashyakarar
+
+provides the अवतारिके for this sloka.  
+मच्चित्ता  
+मच्चित्ता मद्गतप्राणा  
+मद्गतप्राणा  
+मद्गतप्राणा बोधयन्तः  
+बोधयन्तः  
+बोधयन्तः परस्परम्  
+परस्परम्  
+परस्परम् ।  
+कथयन्तश्च  
+मां  
+मां  
+मां नित्यं  
+नित्यं  
+नित्यं तुष्यन्ति  
+तुष्यन्ति  
+तुष्यन्ति च रमन्ति  
+रमन्ति  
+रमन्ति च ।।।।।।।। 9 ॥  
+9 ॥  
+मच्चित्ता: Having their minds fixed in ME मद्गतप्राणा: having their very living in ME परस्परं बोधयन्त:  
+teaching ME mutually नित्यं मां कथयन्तश्च  
+
+and all the time speaking about my most lovely divine
+
+acts तुष्यन्ति च those who tell get great happiness रमन्ति च and those who listen enjoy.  
+मच्चित्ताः  
+मच्चित्ताः - मयि  
+मयि  
+मयि निविष्टमनसः  
+निविष्टमनसः  
+निविष्टमनसः, , , , मद्गतप्राणाः  
+मद्गतप्राणाः  
+मद्गतप्राणाः – मद्गतजीविताः  
+मद्गतजीविताः  
+मद्गतजीविताः, मया  
+मया  
+मया विना  
+विना  
+विना आत्मधारणम्  
+आत्मधारणम्  
+आत्मधारणम् अलभमाना  
+अलभमाना  
+अलभमाना इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । स्वैःस्  
+वैःस्  
+वैः स्वैःस्  
+वैःस्  
+वैः  
+अनुभूतान्  
+अनुभूतान् मदी  
+मदी  
+मदीयान्  
+यान्  
+यान् गुणान्  
+गुणान्  
+गुणान् परस्परं  
+परस्परं  
+परस्परं बोधयन्तः  
+बोधयन्तः  
+बोधयन्तः, , , , मदीयानि  
+मदीयानि  
+मदीयानि दिव्य  
+ानि  
+दिव्य  
+ानि रमणीयानि  
+रमणीयानि  
+रमणीयानि कर्माणि  
+कर्माणि  
+कर्माणि च कथयन्तः  
+कथयन्तः  
+कथयन्तः तुष्यन्ति  
+तुष्यन्ति  
+तुष्यन्ति च रमन्ति  
+रमन्ति  
+रमन्ति च  
+- वक्तारः  
+वक्तारः  
+वक्तारः तद्वचनेन  
+तद्वचनेन  
+तद्वचनेन अनन्यप्रयोजनेन  
+अनन्यप्रयोजनेन  
+अनन्यप्रयोजनेन तुष्यन्ति  
+तुष्यन्ति  
+तुष्यन्ति, , , , श्रोतारश्च  
+श्रोतारश्च  
+तच्छ्रवणेन  
+तच्छ्रवणेन  
+तच्छ्रवणेन अनवधिकातिशयप्रियेण  
+अनवधिकातिशयप्रियेण  
+अनवधिकातिशयप्रियेण रमन्ते  
+रमन्ते  
+रमन्ते ।  
+मच्चित्ताः  
+मच्चित्ताः - मयि  
+मयि  
+मयि निविष्टमनसः  
+निविष्टमनसः  
+निविष्टमनसः, , , , मद्गतप्राणाः  
+मद्गतप्राणाः  
+मद्गतप्राणाः – मद्गतजीविताः  
+मद्गतजीविताः  
+मद्गतजीविताः, , , , मया  
+मया  
+मया वि  
+वि  
+विना  
+ना  
+ना आत्मधारणम्  
+आत्मधारणम्  
+आत्मधारणम् अलभमाना  
+अलभमाना  
+अलभमाना इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – मच्चित्ता  
+मच्चित्ता  
+मच्चित्ता: : : :  
+
+means having fixed their mind in ME,
+
+means having fixed their mind in ME, मद्गतप्राणा  
+मद्गतप्राणा  
+मद्गतप्राणा: means having their very life in ME, means not  
+
+: means having their very life in ME, means not able to sustain their self without ME.
+
+able to sustain their self without ME. स्  
+वैःस्  
+वैः स्वैःस्  
+वैःस्  
+वैः अनुभूतान्  
+अनुभूतान्  
+अनुभूतान् मदीयान्  
+मदीयान्  
+मदीयान् गुणान्  
+गुणान्  
+गुणान् परस्परं  
+परस्परं  
+परस्परं बोधयन्तः  
+बोधयन्तः  
+बोधयन्तः, , , , मदीयानि  
+मदीयानि  
+मदीयानि दिव्य  
+ानि  
+दिव्य  
+ानि रमणीया  
+रमणीया  
+रमणीयानि  
+नि  
+नि कर्माणि  
+कर्माणि  
+कर्माणि च कथयन्तः  
+कथयन्तः  
+कथयन्तः –  
+
+Teaching each other mutually Teaching each other mutually the greatness of MY the greatness of MY the greatness of MY divine qualities experienced by each of divine qualities experienced by each of them.
+
+them. Explaining each other the most Explaining each other the most Explaining each other the most wonderful wonderful wonderful divine acts of MINE.
+
+divine acts of MINE.
+
+तुष्यन्ति  
+तुष्यन्ति  
+तुष्यन्ति च रमन्ति  
+रमन्ति  
+रमन्ति च - वक्तारः  
+वक्तारः  
+वक्तारः तद्वचनेन  
+तद्वचनेन  
+तद्वचनेन अनन्यप्रयोजनेन  
+अनन्यप्रयोजनेन  
+अनन्यप्रयोजनेन तुष्यन्ति  
+तुष्यन्ति  
+तुष्यन्ति, , , , श्रोतारश्च  
+श्रोतारश्च  
+तच्छ्रवणेन  
+तच्छ्रवणेन  
+तच्छ्रवणेन अनवधिकातिशयप्रियेण  
+अनवधिकातिशयप्रियेण  
+अनवधिकातिशयप्रियेण रमन्ते  
+रमन्ते  
+
+– Very nicely explained by Bhashyakarar. Those who tell delight in those talks which are not Very nicely explained by Bhashyakarar. Those who tell delight in those talks which are not Page 21 of 77 [[P22]] aimed at any other benefit and listeners find bliss on listening to the talks that are aimed at any other benefit and listeners find bliss on listening to the talks that are incomparably incomparably dear to them dear to them.
+
+The process of gradual perfection of devotion is explained by means of four attributes here –
+
+मच्चित्ता:, मद्गतप्राणा:, बोधयन्त: and कथयन्त:.  
+मद्गतप्राणा: - the meaning is having their प्राण in Bhagavan. How that can happen is explained as  
+मया विना आत्मधारणमलभमाना: - not able to live for a moment without thinking of Bhagavan.  
+बोधयन्त: कथयन्तश्च – There is no पुनरुक्ति in these terms. That is clearly explained in bhashya.  
+बोधयन्त: is about explaining the greatness of the divine qualities of Lord as experienced by them.  
+कथयन्त: is explaining the divine lovely acts of Lord as found in इतिहास, पुराण etc.  
+दिव्य  
+ानि रमणीयानि – The word दिव्य  
+means that which is अतिमानुष - beyond human capabilities and  
+which is done as an act of sport by Bhagavan – लीलाचेष्टित. Creation itself is लीलाकार्य as told in  
+Brahma Sutra - लोकवत्तु लीलाकैवल्यम्. The word रमणीयानि shows that meditating on such divine  
+
+acts is most enjoyable.
+
+तुष्यन्ति च रमन्ति च – Again Bhashya wonderfully explains these words. If both are applicable to  
+
+those who speak there will be no difference between them in meaning. So one is applicable to speakers and the other to listeners. That is how it is explained. Such talks of Bhagavan’s great qualities is not meant to please some one or for self enjoyment or for any other benefit but it is
+
+अनन्यप्रयोजन is the bhava. One who listens to such talks finds great delight in them. The same  
+
+person might find joy on speaking about it and on another occasion might delight on listening as
+
+told in bhashya वक्तार:, श्रोतार:.  
+
+When devotees meet each other, they exchange their divine experiences and discuss about the divine form, auspicious qualities of Bhagavan and get mutual enjoyment. Those who describe the greatness get one kind of joy and those who listen get ecstatic. In Tirukkovalur when three alwars meet also this happened. One alwar was enjoying the bliss of Bhagavan when another came and both sat down. When the third alwar came they all stood up and were enjoying the Page 22 of 77 [[P23]] bliss of Bhagavan’s rupa, guna etc. Bhagavan was so happy that he also joined them and they felt someone pushing them etc. and then one alwar lit the lamp and the second saw HIS divine auspicious form and the third one sang in praise of Lord.
+
+Nammalwar’s tiruvaimozhi was an outpouring of bhakti which he could not contain in his mind. Every verse or pashura extols a guna of Bhagavan. He has taught what he experienced – the divine qualities, divine acts during HIS incarnations etc as perceived by Alwar. Bhaktas share their experiences of Lord’s qualities, svarupa, rupa etc and enjoy mutually. In Upanishats also we see many nidarshanas for such things. When brahmajnanis came
+
+together, they discussed को नु आत्मा – they did enquiry into Brahman. When three learned ones  
+adept at उद्गीथ met they discussed what is the goal of साम – का साम्नो गति: finally they conclude  
+आकाश – सर्वाणि ह वा इमानि भूतानि आकाशादेव समुत्पद्यन्ते आकाशं प्रत्यस्तं यन्ति. One addressed as आकाश is  
+none other than parabrahman and that is decided in the Brahmasutra – आकाश: तल्लिङ्गात् – the  
+असाधारणधर्म of Bhagavan which is being the creator, sustainer of all worlds shows it is none  
+other than Bhagavan. That is what is told here as अहं सर्वस्य प्रभव: मत्त: सर्वं प्रवर्तते । इति मत्वा भजन्ते मां  
+बुधा: भावसमन्विता: ॥. So for such devotees भगवद्गुणानुसन्धान by way of telling about it or listening  
+
+to another - is most blissful is told here.
 </details>
 </details>
 
@@ -53,6 +352,16 @@ title = "09 मच्चित्ता मद्गतप्राणा"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/09_machchittA_madgat.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.9॥ --,**मच्-चित्ताः;** मयि चित्तं येषां ते मच्-चित्ताः; **मद्-गत-प्राणाः** मां गताः प्राप्ताः चक्षुर्-आदयः प्राणाः येषां  
+ते मद्-गत-प्राणाः; मयि उपसंहृत-करणाः इत्य् अर्थः।  
+अथवा; मद्-गत-प्राणाः मद्-गत-जीवनाः इत्य् एतत्।  
+**बोधयन्तः** अवगमय् अन्तः **परस्-परम्** अन्योन्यम्; **कथयन्तश् च** ज्ञान-बल-वीर्यादि-धर्मैः विशिष्टं **माम्; तुष्यन्ति च** परितोषम् उपयान्ति च **रमन्ति च** रतिं च प्राप्नुवन्ति प्रिय-संगत्य् एव॥  
+ये यथोक्तैः प्रकारैः भजन्ते मां भक्ताः सन्तः --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.9॥ --,**मच्चित्ताः;** मयि चित्तं येषां ते मच्चित्ताः; **मद्गतप्राणाः** मां गताः प्राप्ताः चक्षुरादयः प्राणाः येषां ते मद्गतप्राणाः; मयि उपसंहृतकरणाः इत्यर्थः। अथवा; मद्गतप्राणाः मद्गतजीवनाः इत्येतत्। **बोधयन्तः** अवगमयन्तः **परस्परम्** अन्योन्यम्; **कथयन्तश्च** ज्ञानबलवीर्यादिधर्मैः विशिष्टं **माम्; तुष्यन्ति च** परितोषम् उपयान्ति च **रमन्ति च** रतिं च प्राप्नुवन्ति प्रियसंगत्येव॥ ये यथोक्तैः प्रकारैः भजन्ते मां भक्ताः सन्तः --,
@@ -98,46 +407,88 @@ get happiness, as by coming in contact with a dear one.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.9॥ एवं ध्याने भावनाप्रकारमुक्त्वा व्युत्थाने तमाह -- **मच्चित्ता
-इति।** अहमेव चित्ते येषां ते मच्चित्ताः। तथाहमेव गतो विद्यमानो येषु ते
-मद्गतास्तथाविधाः प्राणा इन्द्रियाणि येषां ते मद्गतप्राणाः।
-चित्तेनेन्द्रियैर्वा यद्गृह्यते तत्सर्वं प्रत्यगात्मा वासुदेव इति
-भावयन्त इत्यर्थः। इममेवार्थं परस्परं बोधयन्तः श्रुतियुक्तिप्रदर्शनेन
-समानानां समुदायं ज्ञापयन्तः। कथयन्तश्च शिष्यान्प्रति। तुष्यन्ति तेनैव
-ज्ञानेन न तु मिष्टान्नादिना। रमन्ति च तत्रैव नतु स्त्र्यादावित्यर्थः।
+॥10.9॥ एवं ध्याने भावना-प्रकारम् उक्त्वा व्युत्थाने तम् आह -- **मच्-चित्ता
+इति।** अहम् एव चित्ते येषां ते मच्चित्ताः।  
+तथाहम् एव गतो विद्यमानो येषु ते
+मद्-गतास् तथा-विधाः प्राणा इन्द्रियाणि येषां ते मद्-गत-प्राणाः।
+चित्तेनेन्द्रियैर् वा यद्गृह्यते तत्सर्वं प्रत्यगात्मा वासुदेव इति
+भावयन्त इत्य् अर्थः।  
+इमम् एवार्थं परस्परं बोधयन्तः श्रुति-युक्ति-प्रदर्शनेन
+समानानां समुदायं ज्ञापयन्तः।  
+कथयन्तश्च शिष्यान् प्रति।  
+तुष्यन्ति तेनैव
+ज्ञानेन न तु मिष्टान्नादिना।  
+रमन्ति च तत्रैव न तु स्त्र्यादावित्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥10.9॥ किं चैवं भजन्तीत्याह -- मच्चित्ता मयि वासुदेवे चित्तं येषां ते
-मा गताः प्राप्ताः प्राणाश्र्चक्षुरादयो येषां ते मय्युपसंहृतसर्वकरणाः;
-सद्गतजीवना इति वा। आचार्यात् श्रुत्वा वादकथया समानेषु परस्परं बोधयन्तः
-मां ज्ञानबलादियुक्तं शिष्येभ्यः कथयन्तः मद्भजनेनैव तुष्यन्ति
+मा गताः प्राप्ताः प्राणाश्र्चक्षुर्-आदयो येषां  
+ते मय्य् उपसंहृत–सर्व-करणाः;
+सद्-गत-जीवना इति वा।  
+आचार्यात् श्रुत्वा वाद-कथया समानेषु परस्परं बोधयन्तः
+मां ज्ञान-बलादि-युक्तं शिष्येभ्यः कथयन्तः मद्-भजनेनैव तुष्यन्ति
 संतोषमुपयान्ति तेनैव च रमन्ति रतिं प्राप्नुवन्ति न स्त्र्यादिना।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.9॥ प्रेमपूर्वकं भजनमेव विवृणोति -- मयि भगवति चित्तं येषां ते
-मच्चित्ताः। तथा मद्गता मां प्राप्ताः प्राणाश्चक्षुरादयो येषां ते
-मद्गतप्राणाः; मद्भजननिमित्तचक्षुरादिव्यापारा मय्युपसंहृतसर्वकरणा वा।
-अथवा मद्गतप्राणा मद्भजनार्थजीवनाः। मद्भजनातिरिक्तप्रयोजनशून्यजीवना इति
-यावत्। विद्वद्गोष्ठीषु परस्परमन्योन्यं श्रुतिभिर्युक्तिभिश्च मामेव
-बोधयन्तः तत्त्वबुभुत्सुकथया ज्ञापयन्तः। तथा स्वशिष्येभ्यश्च मामेव कथयन्त
-उपदिशन्तश्च। मयि चित्तार्पणं तथा बाह्यकरणार्पणं तथा जीवनार्पणमेवं
-समानामन्योन्यं मद्बोधनं स्वन्यूनेभ्यश्च मदुपदेशनमित्येवंरूपं यन्मद्भजनं
-तेनैव तुष्यन्ति च। एतावतैव लब्धसर्वार्था वयमलमन्येन
-लब्धव्येनेत्येवंप्रत्ययरूपं संतोषं प्राप्नुवन्ति च। तेन संतोषेण रमन्ति च
-रमन्ते च। प्रियसङ्गमेनेवोत्तमं सुखमनुभवन्ति च। तदुक्तं
-पतञ्जलिनासंतोषादनुत्तमः सुखलाभः इति। उक्तंच पुराणेयच्च कामसुखं लोके यच्च
-दिव्यं महत्सुखम्। तृष्णाक्षयसुखस्यैते नार्हतः षोडशीं कलाम् इति।
+॥10.9॥ प्रेम-पूर्वकं भजनम् एव विवृणोति -- मयि भगवति चित्तं येषां ते
+मच्-चित्ताः।  
+तथा मद्-गता मां प्राप्ताः प्राणाश्चक्षुर्-आदयो येषां ते
+मद्-गत-प्राणाः; मद्-भजन-निमित्त-चक्षुर्-आदि-व्यापारा मय्य्-उपसंहृत–सर्व-करणा वा।
+अथवा मद्-गत-प्राणा मद्-भजनार्थ-जीवनाः।  
+मद्-भजनातिरिक्त-प्रयोजन-शून्य-जीवना इति
+यावत्।  
+विद्वद्-गोष्ठीषु परस्-परम् अन्योन्यं श्रुतिभिर् युक्तिभिश् च माम् एव
+बोधयन्तः तत्त्व-बुभुत्सुकथया ज्ञापयन्तः।  
+तथा स्व-शिष्येभ्यश् च मामेव कथयन्त
+उपदिशन्तश् च।  
+मयि चित्तार्पणं तथा बाह्य-करणार्पणं तथा जीवनार्पणम् एवं
+समानाम् अन्योन्यं मद्-बोधनं स्वन्यूनेभ्यश् च मद्-उपदेशनम् इत्य्-एवं-रूपं यन् मद्-भजनं
+तेनैव तुष्यन्ति च।  
+एतावतैव लब्ध-सर्वार्था वयम् अलम् अन्येन
+लब्धव्येनेत्य् एवं-प्रत्यय-रूपं संतोषं प्राप्नुवन्ति च।  
+तेन संतोषेण रमन्ति च
+रमन्ते च।  
+प्रिय-सङ्गमेनेवोत्तमं सुखम् अनुभवन्ति च।  
+तद् उक्तं
+पतञ्जलिनासंतोषाद् अनुत्तमः सुख-लाभः इति।  
+उक्तंच पुराणेयच्च काम-सुखं लोके यच् च
+दिव्यं महत्-सुखम्।  
+तृष्णाक्षय-सुखस्यैते नार्हतः षोडशीं कलाम् इति।
 तृष्णाक्षयः संतोषः।
 </details>
 
-
 <details><summary>रामरायः - ९</summary>
 
-मच्चित्ता इति। देहगतानां प्राणानां चित्प्रतिबिम्बग्रहणासमर्थानामात्मगतत्वासम्भवादाह— चक्षुरादय इति। प्राणिति चेष्टते देह एभिरिति प्राणाः इति व्युत्पत्त्या प्राणशब्दश्चक्षुरादिकरणपर इति भावः। चक्षुरादिविषयव्यापाराविषयत्वादात्मनः कथं तेषामात्म- गतत्वम्? अत आह— मय्युपसंहृतेति। आत्मनि चक्षुरादीनामुपसंहारो नाम निर्व्यापारत्वमेवेति बोध्यम्। मद्गतजीवना इति। आत्मस्वरूपानन्दानुभवसुधयैव जीवन्तः इत्यर्थः। आत्मस्वरूपानुसन्धानं विना क्षणमपि प्राणधारणामलभमानाः इति यावत्। बोधयन्तो ज्ञापयन्तः। किं तद्? अत आह— तत्त्वमिति। आत्मानमिति यावत्। रमन्ति रमन्ते, परस्मैपदमार्षम्। दृष्टान्तमाह— प्रियसङ्गत्येवेति। इष्टवस्तुसङ्गमादविद्वांसो यथा रमन्ते, तद्वदिति। यद्वा प्रियस्य सङ्गत्या कामिन्यो यथा रमन्ते, तद्वदिति। अनेन श्लोकेन ब्रह्माभ्यासः उक्तः `–` ‘तच्चिन्तनं तत्कथनमन्योन्यं तत्प्रबोधनम्। एतदेकपरत्वं च ब्रह्माभ्यासं विदुर्बुधाः॥’ इति तल्लक्षणात्। तुष्यन्तीति कृतकृत्यतोच्यते, अकृतकृत्यस्य कर्तव्यशेषवत्त्वेन तुष्ट्ययोगात्। इयं च कृतकृत्यता गृहस्थस्य दुर्लभा, तस्य कृत्यशेषसद्भावात्। अतः संन्यासिविषयमेवैतत्। तत्रापि परमहंसविषयमेव, अन्येषां संन्यासिनां दण्डतर्पणादिकृत्यसद्भावात्। एवं कृतकृत्यत्वादेव एते आत्मारामाः भवन्ति, तेषां विषयैः प्रयोजनाभावात्। विषयसुखस्य क्षुद्रत्वाद् , आत्मानन्दस्य शाश्वतत्वाच्चेति॥९॥
+मच्चित्ता इति।  
+देह-गतानां प्राणानां चित्प्रतिबिम्बग्रहणासमर्थानामात्मगतत्वासम्भवादाह— चक्षुरादय इति।  
+प्राणिति चेष्टते देह एभिरिति प्राणाः इति व्युत्पत्त्या  
+प्राणशब्दश्चक्षुर्-आदि-करण-पर इति भावः।  
+चक्षुर्-आदि-विषय-व्यापारा-विषयत्वाद् आत्मनः कथं तेषामात्म- गतत्वम्? अत आह— मय्य्-उपसंहृतेति।  
+आत्मनि चक्षुरादीनामुपसंहारो नाम निर्व्यापारत्वमेवेति बोध्यम्।  
+मद्-गत-जीवना इति।  
+आत्मस्वरूपानन्दानुभव-सुधयैव जीवन्तः इत्य् अर्थः।  
+आत्मस्वरूपानुसन्धानं विना क्षणम् अपि  
+प्राण-धारणामलभमानाः इति यावत्।  
+बोधयन्तो ज्ञापयन्तः।  
+किं तद्? अत आह— तत्त्वम् इति।  
+आत्मानम् इति यावत्।  
+रमन्ति रमन्ते, परस्मैपदमार्षम्।  
+दृष्टान्तमाह— प्रिय-सङ्गत्य् एवेति।  
+इष्टवस्तु-सङ्गमाद् अविद्वांसो यथा रमन्ते, तद् वद् इति।  
+यद् वा प्रियस्य सङ्गत्या कामिन्यो यथा रमन्ते, तद् वद् इति।  
+अनेन श्लोकेन ब्रह्माभ्यासः उक्तः `–` ‘तच्-चिन्तनं तत्-कथनम् अन्योन्यं तत्-प्रबोधनम्।  
+एतद् एकपरत्वं च ब्रह्माभ्यासं विदुर्बुधाः॥’ इति तल्-लक्षणात्।  
+तुष्यन्तीति कृत-कृत्यतोच्यते, अकृत-कृत्यस्य कर्तव्य-शेषवत्त्वेन तुष्ट्ययोगात्।  
+इयं च कृत-कृत्यता गृहस्थस्य दुर्लभा, तस्य कृत्यशेष–सद्-भावात्।  
+अतः संन्यासि-विषयमेवैतत्।  
+तत्रापि परम-हंस-विषयम् एव, अन्येषां संन्यासिनां  
+दण्ड-तर्पणादि-कृत्यसद्-भावात्।  
+एवं कृत-कृत्यत्वाद् एव एते आत्मारामाः भवन्ति, तेषां विषयैः प्रयोजनाभावात्।  
+विषय-सुखस्य क्षुद्रत्वाद् , आत्मानन्दस्य शाश्वतत्वाच् चेति॥९॥
 
 [[४९९]]
 </details>
@@ -149,16 +500,44 @@ With their thought on Me, with their life absorbed in Me, instructing each other
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-मच्चित्ता इति । मच्चित्ता मयि सर्वभूतात्मके सविशेषे ब्रह्मणि चित्तं सर्वं ब्रह्मैवेति वासनापन्नं येषां ते मच्चित्ताः मद्गतप्राणाः मद्गता मत्तत्त्वप्रतिपादकवाक्योच्चारणे तदर्थश्रवणे तन्निश्चितार्थदर्शने च तत्पराः प्राणा वागादीन्द्रियाणि येषां ते मद्गतप्राणा भूत्वा बुधाः परस्परं स्वस्वप्रज्ञानुसारेण वाक्यार्थं बोधयन्तस्तथा परस्परं स्वानुभवं कथयन्तश्च सन्तः स्वानुभवानुरूपेण तुष्यन्ति चानन्दन्ति च सदैव वेदान्तेषु रमन्ते सर्वं मामेव पश्यन्तः शृण्वन्तो भावयन्तश्च कालं नयन्तीत्यर्थः ।  
-एवं मुमुक्षूणां श्रवणश्रावणादिभेदेन भजनप्रकारमुक्त्वाऽधुना स्वानुग्रहप्रकारमाह-  
-शास्त्रार्थं शिष्यान्बोधयन्तः परस्परं स्खखानुभवं कथयन्तस्ते बुधा मच्चित्ता मय्येव प्रत्यगभिन्ने परे ब्रह्मणि चित्तं मदाकाराकारितं येषां ते मच्चित्ता मद्गतप्राणा मद्गता मद्भावं गमिताः प्रत्यग्वृत्त्या मदात्मना प्रविलापिताः प्राणा इन्द्रियादयो येषां ते मद्गतप्राणाः सन्तः वृत्त्यारूढं मामानन्दैकरसमनुभूय तुष्यन्ति संतोषं वहन्ति नित्यमेवं रमन्ति मय्येव सर्वदा रमन्ते च मामेव नित्यं बोधयन्तं कथयन्तो ध्यायन्तश्च बुधाः कालं नयन्तीत्यर्थः ।  
-एवं ब्रह्मविदां यतीनां स्वभक्तानां स्वभजनप्रकारमुक्त्वाऽधुना स्वानुग्रहप्रकारमाह-
+मच्-चित्ता इति ।  
+मच्-चित्ता मयि सर्व-भूतात्मके सविशेषे ब्रह्मणि चित्तं सर्वं ब्रह्मैवेति  
+वासनापन्नं येषां ते मच्-चित्ताः मद्-गत-प्राणाः मद्-गता मत्-तत्त्व-प्रतिपादक-वाक्योच्चारणे  
+तद् अर्थ-श्रवणे तन्-निश्चितार्थ-दर्शने च तत्-पराः प्राणा वागादीन्द्रियाणि येषां ते मद्-गत-प्राणा भूत्वा  
+बुधाः परस्-परं स्वस्व-प्रज्ञानुसारेण वाक्यार्थं  
+बोधयन्तस् तथा परस्-परं स्वानुभवं कथयन्तश् च सन्तः स्वानुभवानुरूपेण तुष्यन्ति चानन्दन्ति च सदैव वेदान्तेषु रमन्ते सर्वं माम् एव पश्यन्तः शृण्व्-अन्तो भावयन्तश्च कालं नयन्तीत्यर्थः ।  
+एवं मुमुक्षूणां श्रवण-श्रावणादि-भेदेन भजन-प्रकारम् उक्त्वा ऽधुना स्वानुग्रहप्रकारमाह-  
+शास्त्रार्थं शिष्यान् बोधयन्तः परस्परं स्खखानुभवं कथयन्तस्ते बुधा मच्चित्ता मय्येव प्रत्यग्-अभिन्ने परे ब्रह्मणि चित्तं  
+मदाकाराकारितं येषां ते मच्चित्ता मद्-गत-प्राणा  
+मद्-गता मद्-भावं गमिताः प्रत्यग्-वृत्त्या  
+मद्-आत्मना प्रविलापिताः प्राणा इन्द्रियादयो येषां  
+ते मद्-गत-प्राणाः सन्तः वृत्त्यारूढं माम् आनन्दैकरसम् अनुभूय तुष्यन्ति संतोषं वहन्ति  
+नित्यम् एवं रमन्ति मय्येव सर्वदा रमन्ते च माम् एव नित्यं  
+बोधयन्तं कथयन्तो ध्यायन्तश् च बुधाः कालं नयन्तीत्यर्थः ।  
+एवं ब्रह्म-विदां यतीनां स्व-भक्तानां स्व-भजन-प्रकारम् उक्त्वा ऽधुना स्वानुग्रहप्रकारमाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-मच्चित्ता इति । मयि वासुदेवे चित्तं येषां ते मच्चित्ताः । चक्षुरादिप्राणानां त्वच्चित्तपरिपन्थित्वात् त्वच्चित्तत्वं कुत इति तत्राह—मद्गतेति । स्वस्वविषयविमुखीकरणतो मद्गता मय्युपसंहृताः प्राणाः चक्षुरादयो येषां ते मद्गतप्राणाः । तेषां मच्चित्तत्वमुपपद्यत इत्यर्थः । त्वच्चित्तत्वमेव त्वदुपासनं नान्यदिति तत्राह—बोधयन्त इति । ब्रह्मचारिणो मद्भावारूढगुरुमुखादत्याश्चर्यं मद्भवं श्रुत्वा परस्परमन्योन्यं बोधयन्तो भवन्ति । तदपि मदुपासनमित्यर्थः । उपासनान्तरमाह—कथयन्तश्चेति । मच्चित्तादिविशेषणविशिष्टा गुरवः स्वशिष्येभ्यः प्रत्यगभिन्नं मां कथयन्त उपदिशन्तीत्यर्थः । तदपि मदुपासनमेव । तेषां त्वद्भावारूढत्वेन बाह्यविषयविमुखत्वात्तुष्टिः कथमिति तत्राह—तुष्यन्तीति । ब्रह्मात्मानन्दतुष्टा भवन्ति । ब्रह्मानन्दे क्षुद्रानन्दानामन्तर्भावान्न बाह्यतृप्तिरपेक्षितेत्यर्थः । तेषां मनोरथाभावेन कथं रतिः स्यादिति तत्राह—रमन्ति चेति । कामिनीगणसंगताः कामुका इव ब्रह्मात्मन्येव रमन्ति रमन्ते, ‘आत्मक्रीड आत्मरतिः क्रियावान्’ इति श्रुतेः ।  
-एवं भजतां किं ददासीत्यपेक्षायामविकम्पयोगात्मकोपायबुद्धियोगं ददामीत्याह—
+मच्-चित्ता इति ।  
+मयि वासुदेवे चित्तं येषां ते मच्-चित्ताः ।  
+चक्षुर्-आदि-प्राणानां त्वच्-चित्त-परिपन्थित्वात् त्वच्-चित्तत्वं कुत इति तत्राह—मद्गतेति ।  
+स्वस्व-विषय–विमुखी-करणतो मद्-गता मय्य्-उपसंहृताः प्राणाः चक्षुर्-आदयो येषां ते मद्-गत-प्राणाः ।  
+तेषां मच्चित्तत्वमुपपद्यत इत्य् अर्थः ।  
+त्वच्-चित्तत्वम् एव त्वद्-उपासनं नान्यदिति तत्राह—बोधयन्त इति ।  
+ब्रह्मचारिणो मद्-भावारूढ-गुरु-मुखाद् अत्याश्चर्यं मद्-भवं श्रुत्वा  
+परस्-परम् अन्योन्यं बोधयन्तो भवन्ति ।  
+तद् अपि मद्-उपासनमित्य् अर्थः ।  
+उपासनान्तरमाह—कथयन्तश्चेति ।  
+मच्-चित्तादि-विशेषण-विशिष्टा गुरवः स्व-शिष्येभ्यः प्रत्यगभिन्नं मां कथयन्त उपदिशन्तीत्यर्थः ।  
+तद् अपि मद्-उपासनम् एव ।  
+तेषां त्वद्-भावारूढत्वेन बाह्य-विषय-विमुखत्वात्तुष्टिः कथम् इति तत्राह—तुष्यन्तीति ।  
+ब्रह्मात्मानन्द-तुष्टा भवन्ति ।  
+ब्रह्मानन्दे क्षुद्रानन्दानामन्तर्भावान्न बाह्य-तृप्तिर् अपेक्षितेत्यर्थः ।  
+तेषां मनोरथाभावेन कथं रतिः स्याद् इति तत्राह—रमन्ति चेति ।  
+कामिनी-गण-संगताः कामुका इव ब्रह्मात्मन्येव रमन्ति रमन्ते, ‘आत्म-क्रीड आत्मरतिः क्रियावान्’ इति श्रुतेः ।  
+एवं भजतां किं ददासीत्यपेक्षायामविकम्पयोगात्मकोपाय-बुद्धि-योगं ददामीत्याह—
+</details>
 </details>
 </details>
 
@@ -405,3 +784,42 @@ With their mind and senses directed to Me, explaining Me to each other, and talk
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P155]] SLOKAM 9  
+मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम्।  
+कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च॥  
+maccittA madgataprANA: bodhayanta: parasparam ।  
+kathayanta: ca mAm nityam tushyanti ca ramanti ca ॥  
+Meaning:  
+
+With their mind absorbed in Me, their very life depending on Me, they exchange the knowledge to one another and talking about Me, take pleasure and enjoy it always.
+
+Comments: This is a beautiful sloka illustrating the ananyabhakti.
+
+maccittA: - their only thought is always about the Lord. vAsudeva: sarvam iti sa mahAtmA sudurlabha:, as mentioned in chapter 7, sloka 19, it is very difficult to reach that stage and it happens only after many lives. When all the desires and attachment are turned off from the worldly pleasures and the only attachment is to the Lord and the only desire is to attain Him, all the thoughts are centered only on the Lord.
+
+madgataprANA: - their very existence depends on their devotion. If one moment is spent without thinking of Him or talking of His glory they feel like fish out of water. Without that they could not survive and they do not consider their life worth living.
+
+bodhayanta: parasparam - When two people with same interest meet naturally they talk about the subject of their interest. How much more will the devotees feel when they meet each other. They exchange their experiences and [[P156]] emotions.
+
+kathayanta: ca mAm nityam - They talk about Him, retell stories of the Lord and sing His glory. This description of His devotees has been given in the previous chapter itself in sloka 14. Ghorakumbha was known to sing the glory of PaNDuranga even when he was making pots. So were the various devotees who enjoyed in singing, talking and thinking about the Lord all the time. tushyanti ca ramanti ca - Nothing pleases or provide enjoyment to the devotees more than these activities. They offer all they do and experience, to the Lord alone. They live as an instrument of the divine, through whom His glories are manifested.
+
+The perfect example of this description of devotion is that of the gopis towards KrshNa. They were all the time engrossed in Him, always talked about him and exchanged their experiences with Him and sang and danced around Him and about Him. In fact their whole existence was nothing but Him. There is a sloka in KrshNa karNamrtam which beautifully illustrates this.
+
+विक्रेतु कामा किल गोपकन्या  
+मुरारि पादार्पित चित्तवृत्तिः।  
+दध्यादिकं मोहवशादवोचत्  
+गोविन्द दामोदर माधवेति॥  
+
+vikretu kAmA kila gopakanyA
+
+murAri pAdArpita citta vrtti: ।  
+
+dadhyAdikam mohavaSAt avocat
+
+govinda dAmodara mAdhaveti ॥  
+
+--- KrshNa karNamrtam 2-55 [[P157]] A gopi who wished to sell curd etc., enchanted, with her mind absorbed in the feet of KrshNa, called out 'govinda, dAmodaara and mAdhava', instead of saying curd, butter etc. Her mind was full of KrshNa and no other words came out of her mouth except His nAmAs even when she was selling curds etc. on the streets.
+</details>

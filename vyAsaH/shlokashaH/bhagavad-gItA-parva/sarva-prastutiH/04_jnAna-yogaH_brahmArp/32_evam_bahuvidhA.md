@@ -16,9 +16,11 @@ title = "32 एवम् बहुविधा"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/32_evam_bahuvidhA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 एवं बहुविधा यज्ञा वितता ब्रह्मणो मुखे।  
 कर्मजान्विद्धि तान्सर्वानेवं ज्ञात्वा विमोक्ष्यसे॥4.32॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,226 @@ title = "32 एवम् बहुविधा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/32_evam_bahuvidhA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥4.32॥**एवं** हि **बहु**प्रकाराः कर्मयोगाः **ब्रह्मणो मुखे वितताः** आत्मयाथात्म्यावाप्तिसाधनतया स्थिताः **तान्** उक्तलक्षणानुक्तभेदान् कर्मयोगान् **सर्वान् कर्मजान् विद्धि।** अहरहो ऽनुष्ठीयमाननित्यनैमित्तिककर्मानुष्ठानजान् विद्धि। **एवं ज्ञात्वा** यथोक्तप्रकारेण अनुष्ठाय विमोक्ष्यसे। अन्तर्गतज्ञानतया कर्मणो ज्ञानाकारत्वम् उक्तं तत्र अन्तर्गतज्ञाने कर्मणि ज्ञानांशस्य एव प्राधान्यम् आह
+॥4.32॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+एवं कर्म-योगावान्तर-भेदान् उपदिश्य  
+तत्तद्-भेदे ऽपि साधारणानां नित्य-नैमित्तिकानाम् अवश्यानुष्ठेयत्वं  
+तत्-परित्यागे प्रत्यवायश् चाभिहितः;  
+अस्यैवार्थस्योपसंहारः क्रियते -- **एवम्** इति श्लोकेन।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**एवं** हि **बहु**-प्रकाराः कर्म-योगा **ब्रह्मणो मुखे वितता** आत्म-याथात्म्यावाप्ति-साधनतया स्थितास्
 
-॥4.32॥ एवं कर्मयोगावान्तरभेदानुपदिश्य तत्तद्भेदेऽपि साधारणानां नित्यनैमित्तिकानाम् अवश्यानुष्ठेयत्वं तत्परित्यागे प्रत्यवायश्चाभिहितः अस्यैवार्थस्योपसंहारः क्रियतेएवमिति श्लोकेन। बहुप्रकारकर्मयोगभेदोपदेशानन्तरमेवएवं बहुविधा यज्ञाः इति वचनं प्रकृतविषयमेव भवितुमर्हतीत्यभिप्रायेणाहएवं हि बहुप्रकाराः कर्मयोगा इति। ब्रह्मशब्दोऽत्र यथावस्थितात्मविषयः वेदादिपरत्वे प्रकृतौचित्याभावात्। मुखशब्दश्चोपायविषयः। आहुश्च नैघण्टुकाःमुखं तु वदने मुख्ये ताम्रे द्वाराभ्युपाययोः इति। आत्मनः प्राप्त्युपाये कर्मयोगे अवान्तरभेदतया वितता इत्यर्थः। तदाह आत्मयाथात्म्येति। तानिति निर्देशः प्रस्तुतसमस्ताकारपरामर्शीसर्वानिति चाशेषावान्तरभेदसङ्ग्रह इत्यभिप्रायेणउक्तलक्षणानुक्तभेदानित्युक्तम्। उभाभ्यां पदाभ्याम् एवंशब्दबहुविधशब्दयोरर्थोक्तिर्वा। अन्तर्भूतज्ञानतया ज्ञानाकारत्वमुक्तलक्षणत्वम्। उक्तलक्षणानिति वदताऽध्यायार्थतयाऽऽरम्भनिर्दिष्टेषु कर्मयोगस्वरूपाभिधानमपि कृतं भवतीति सूचितम्। सर्वान् कर्मजान्विद्धि इति पृथग्वचनात्प्राणायामादीनां प्राधान्यं नित्यनैमित्तिकादीनां तदर्थत्वं चाहअहरहरिति। अनेन तस्याकरणे सर्वानर्हतया यावत्फलमनुष्ठेयत्वं प्रतिदिवसं पापहरणेनोत्तरोत्तरसत्त्वोन्मेषहेतुत्वेनात्यन्तोपयुक्तत्वं च सूचितम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-4.32 Thus there are many kinds of Kamra Yoga, which are spread out for the attainment of the Brahman. That means, they lead to the realisaion of the true nature of the individual self. Know that all these are forms of Karma Yoga, which have been previoulsy defined and diversified, as born of actions. That means, know them as resulting from occasional and obligatory rites performed day by day. Knowing thus, observing them in the manner prescribed, you will be released. It has been stated that actions have the form of knowledge because of the inclusion of knowledge in them. Now Sri Krsna explains the predominance of the component of knowledge in such actions which include knowledge within themselves.
+4.32 Thus there are many kinds of Kamra Yoga, which are spread out for the attainment of the Brahman. That means, they lead to the realisaion of the true nature of the individual self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+बहु-प्रकार--कर्म-योग-भेदोपदेशानन्तरम् एव **एवं बहु-विधा यज्ञा** इति वचनं प्रकृत-विषयम् एव भवितुम् अर्हतीत्य् अभिप्रायेणाह -- **एवं हि बहु-प्रकाराः कर्म-योगा** इति।
+
+ब्रह्म-शब्दो ऽत्र यथावस्थितात्म-विषयः, वेदादि-परत्वे प्रकृतौचित्याभावात्।  
+मुख-शब्दश् चोपाय-विषयः।  
+आहुश् च नैघण्टुकाः --
+
+> मुखं तु वदने मुख्ये ताम्रे द्वाराभ्युपाययोः
+
+इति।  
+आत्मनः प्राप्त्युपाये कर्म-योगे अवान्तर-भेदतया वितता इत्य् अर्थः।  
+तद् आह -- **आत्म-याथात्म्येति**।
+</details>
+</details>
+
+**तान्** उक्त-लक्षणानुक्त-भेदान् कर्म-योगान् **सर्वान् कर्म-जान् विद्धि --**  
+अहरहो ऽनुष्ठीयमान--नित्य-नैमित्तिक-कर्मानुष्ठान-जान् विद्धि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Know that all these are forms of Karma Yoga, which have been previoulsy defined and diversified, as born of actions. That means, know them as resulting from occasional and obligatory rites performed day by day.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**तान्** इति निर्देशः प्रस्तुत-समस्ताकार-परामर्शी,  
+**सर्वान्** इति चाशेषावान्तर-भेद-सङ्ग्रह इत्य् अभिप्रायेण **उक्त-लक्षणानुक्त-भेदान्** इत्य् उक्तम्।  
+उभाभ्यां पदाभ्याम् **एवं**-शब्द--**बहु-विध**-शब्दयोर् अर्थोक्तिर् वा।  
+अन्तर्भूत-ज्ञानतया ज्ञानाकारत्वम् उक्त-लक्षणत्वम्।  
+**उक्त-लक्षणान्** इति वदता ऽध्यायार्थतया ऽऽरम्भ-निर्दिष्टेषु कर्म-योग-स्वरूपाभिधानम् अपि कृतं भवतीति सूचितम्।
+
+**सर्वान् कर्म-जान् विद्धीति** पृथग्-वचनात्  
+प्राणायामादीनां प्राधान्यं नित्य-नैमित्तिकादीनां तद्-अर्थत्वं चाह -- **अहरहर्** इति।  
+अनेन तस्याकरणे सर्वानर्हतया यावत्-फलम् अनुष्ठेयत्वं,  
+प्रति-दिवसं पाप-हरणेनोत्तरोत्तर-सत्त्वोन्मेष-हेतुत्वेनात्यन्तोपयुक्तत्वं च सूचितम्।
+</details>
+</details>
+
+**एवं ज्ञात्वा** यथोक्त-प्रकारेणानुष्ठाय विमोक्ष्यसे।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Knowing thus, observing them in the manner prescribed, you will be released.
+</details>
+</details>
+
+अन्तर्गत-ज्ञानतया कर्मणो ज्ञानाकारत्वम् उक्तं,  
+तत्रान्तर्गत-ज्ञाने कर्मणि ज्ञानांशस्यैव प्राधान्यम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+It has been stated that actions have the form of knowledge because of the inclusion of knowledge in them. Now Sri Krsna explains the predominance of the component of knowledge in such actions which include knowledge within themselves.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Thus have the varieties of yajña been expounded, as means leading to brahma (ātma). Know them all as springing from action (karma), Knowing thus, thou shalt be emancipated.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P82]] Sloka 32
+
+एवं  
+एवं बहुविधा  
+बहुविधा  
+बहुविधा यज्ञा  
+यज्ञा  
+यज्ञा वितता  
+वितता  
+वितता ब्रह्मणोब्र  
+ह्मणोब्र  
+ह्मणो मुखे  
+मुखे  
+मुखे ।  
+कर्मजान्विद्धि  
+कर्मजान्विद्धि तान्सर्वानेवं  
+तान्सर्वानेवं  
+तान्सर्वानेवं ज्ञात्वा  
+ज्ञात्वा  
+ज्ञात्वा विमोक्ष्यसे  
+विमोक्ष्यसे  
+विमोक्ष्यसे ।।।।।।।। 32 ॥  
+32 ॥  
+एवं In this way, बहुविधा: यज्ञा: the several varieties of Karmayoga ब्रह्मणोमुखे वितता: are explained in  
+detail as means to attaining the vision of the Self. तान् सर्वान् कर्मजान् विद्धि – Know all those  
+
+karmayogas as being possible of performance only through the performance of nitya-naimittika
+
+karmas. एवं ज्ञात्वा विमोक्ष्यसे – thus knowing and putting to practice you will get liberated.  
+
+Page 82 of 105
+
+[[P83]] एवं  
+एवं हि  
+हि  
+हि बहुप्रकाराः  
+बहुप्रकाराः  
+बहुप्रकाराः कर्मयोगाः  
+कर्मयोगाः  
+कर्मयोगाः ब्रह्मणोब्र  
+ह्मणोब्र  
+ह्मणो मुखे  
+मुखे  
+मुखे वितताः  
+वितताः  
+वितताः, , , , आत्मयाथात्म्यावाप्तिसाधन  
+आत्मयाथात्म्यावाप्तिसाधन  
+आत्मयाथात्म्यावाप्तिसाधनतया  
+तया  
+तया स्थिताः  
+स्थिताः  
+स्थिताः तान्  
+तान्  
+तान् उक्तलक्षणान्  
+उक्तलक्षणान्  
+उक्तलक्षणान् उक्तभेदान्  
+उक्तभेदान्  
+सर्वान्  
+सर्वान् कर्मजान्  
+कर्मजान्  
+कर्मजान् विद्धि  
+विद्धि  
+विद्धि । अहरहः  
+अहरहः  
+अहरहः अनुष्ठीयमान  
+अनुष्ठीयमान  
+अनुष्ठीयमान-नित्य  
+नित्य  
+नित्य-नैमित्तिककर्मजान्  
+नैमित्तिककर्मजान्  
+नैमित्तिककर्मजान् विद्धि  
+विद्धि  
+विद्धि । एवं  
+एवं  
+एवं ज्ञात्वा  
+ज्ञात्वा  
+ज्ञात्वा यथोक्तप्रकारेण  
+यथोक्तप्रकारेण  
+यथोक्तप्रकारेण अनुष्ठाय  
+अनुष्ठाय  
+अनुष्ठाय मोक्ष्यसे  
+मोक्ष्यसे  
+।  
+
+Thus the various types of Karmayogas are available as the means to attain the vision of the real nature of the Self. All these karmayogas having the qualities and variations as told earlier, know them as realized through the nitya and naimittika karmas which are to be performed every day without fail. Knowing thus, meaning putting it to practice thus, you will attain moksha – liberation.
+
+एवं हि बहुप्रकाराः कर्मयोगाः - The varieties of Karmayoga was explained so far and the fact of the  
+
+nitya-naimittika karmas (ordained duties which are to be done daily and on specified occasions) being necessarily to be performed else there will be defects of the nature of Bhagavan-nigraha
+
+(pratyavaaya) would ensue was also taught. Now the same is being expounded here. ब्र  
+ह्मणो मुखे वितताः आत्मयाथात्म्यावाप्तिसाधनतया स्थिताः – The word ब्रह्म here means यथावस्थित-जीवात्म-स्  
+वरूप – the real nature of the individual Self. This word has different meanings according to  
+
+context. In other commentaries the meaning given for this word is Veda and Vishnu etc. and they are not accepted in our Bhashya here though elsewhere similar meanings are taken. So Brahma is referring to self-realisation which is the fruit of karmayoga. For any sadhane, one's svarupa has to be known first - self realization is a necessary pre-requisite for God realization.
+
+And it is यथावस्थित – that our real nature is भगवत्-शेषत्व - causing atishaya to paramatman and  
+
+attaining HIM is our purushaartha and so on.
+
+Meaning of मुख is उपाय or means. Swamy Deshika quotes from निघण्टु – ‘मुखं तु वदने मुख्ये ताम्रे  
+द्वाराभ्युपाययो:’. So the meaning of ब्रह्मणो मुखे वितताः is the varieties of Karmayoga which are  
+
+means to realizing the real nature of the Self were expounded in detail.
+
+तान् उक्तलक्षणान् उक्तभेदान् – The meaning of एवं बहुविधा: in mula sloka is explained thus. The  
+meaning of उक्तलक्षण is as explained earlier – karmayoga has ज्ञानाकार as it has the knowledge of  
+Self as an integral part. The word सर्वान् indicates all the varieties and sub-varieties everything  
+
+Page 83 of 105
+
+[[P84]] included. उक्तलक्षणान् also means what was told as the main teachings of the chapter which  
+included the स्वरूप of कर्मयोग.  
+सर्वान् कर्मजान् विद्धि – The meaning given here is very significant in our Bhashya.  
+अहरहः अनुष्ठीयमान-नित्य-नैमित्तिककर्मजान् विद्धि – Here कर्मजान् means realized through nitya-naimittika  
+
+karmas which are to be performed every single day.
+
+Other commentators say here karmas done through deha, vak, mind etc. as sadhana for कर्मजान्  
+
+which is not the meaning according to our Bhashya.
+
+कर्मजान् means are possible of performance only after nitya-naimittika karmas. Because nitya  
+naimittika karmas are told here, it means that प्राणायाम and others are also prominent as  
+
+Karmayoga and the nitya-naimittika karmas are needed for those karmayogas also. Without performing nitya-naimittika karmas, one would not be eligible for doing any other karma as told
+
+सन्धाहीन: अशुचि: नित्यम् अनर्ह: सर्वकर्मसु etc. Performing them would make one to attain abundance of  
+सत्व as several sins would get removed daily and also one would avoid प्रत्यवाय.  
+एवं ज्ञात्वा यथोक्तप्रकारेण अनुष्ठाय मोक्ष्यसे – Meaning of jnaatvaa is यथोक्तप्रकारेण अनुष्ठाय. Rigveda says –  
+मन्त्रश्रुत्यं चरामसि – means चराम: - whatever has been learnt has to be put to practice.
 </details>
 </details>
 
@@ -52,6 +256,23 @@ title = "32 एवम् बहुविधा"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/32_evam_bahuvidhA.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥4.32॥ **एवं** यथोक्ता **बहु-विधा** बहु-प्रकारा **यज्ञाः वितताः** विस्तीर्णाः **ब्रह्मणो** वेदस्य **मुखे** द्वारे  
+वेद-द्वारेण अवगम्यमानाः ब्रह्मणो मुखे वितता उच्यन्ते  
+तद् यथा वाचि हि प्राणं जुहुमः इत्य्-आदयः।  
+**कर्मजान्** कायिक-वाचिक-मानस-कर्मोद्भवान् **विद्धि  
+तान् सर्वान्** अनात्मजान् निर्व्यापारो हि आत्मा।  
+अत **एवं ज्ञात्वा विमोक्ष्यसे** अशुभात्।  
+न मद्-व्यापारा इमे निर्व्यापारो ऽहम् उदासीन इत्य्-एवं ज्ञात्वा  
+अस्मात् सम्यग्-दर्शनात् मोक्ष्यसे संसार-बन्धनात् इत्य् अर्थः॥  
+ब्रह्मार्पणम् इत्यादि-श्लोकेन सम्यग्-दर्शनस्य यज्ञत्वं संपादितम्।  
+यज्ञाश् च अनेके उपदिष्टाः।  
+तैः सिद्ध-पुरुषार्थ-प्रयोजनैः ज्ञानं स्तूयते।  
+कथम्
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥4.32॥ **एवं** यथोक्ता **बहुविधा** बहुप्रकारा **यज्ञाः वितताः** विस्तीर्णाः **ब्रह्मणो** वेदस्य **मुखे** द्वारे वेदद्वारेण अवगम्यमानाः ब्रह्मणो मुखे वितता उच्यन्ते तद्यथा वाचि हि प्राणं जुहुमः इत्यादयः। **कर्मजान्** कायिकवाचिकमानसकर्मोद्भवान् **विद्धि तान् सर्वान्** अनात्मजान् निर्व्यापारो हि आत्मा। अत **एवं ज्ञात्वा विमोक्ष्यसे** अशुभात्। न मद्व्यापारा इमे निर्व्यापारोऽहम् उदासीन इत्येवं ज्ञात्वा अस्मात् सम्यग्दर्शनात् मोक्ष्यसे संसारबन्धनात् इत्यर्थः॥ ब्रह्मार्पणम् इत्यादिश्लोकेन सम्यग्दर्शनस्य यज्ञत्वं संपादितम्। यज्ञाश्च अनेके उपदिष्टाः। तैः सिद्धपुरुषार्थप्रयोजनैः ज्ञानं स्तूयते। कथम्
@@ -94,53 +315,74 @@ extolled: How;
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.32॥ उक्तानां यज्ञानां वेदमूलकत्वेनोत्प्रेक्षानिबन्धनत्वं निरस्यति
-**एवमिति। आत्मव्यापारसाध्यत्वमुक्तकर्मणामाशङ्क्य दूषयति** कर्मजानिति।
-**आत्मनो निर्व्यापारत्वज्ञाने फलमाह** एवमिति। **कथं यथोक्तानां यज्ञानां
-वेदस्य मुखे विस्तीर्णत्वमित्याशङ्क्याह** वेदद्वारेणेति।
-**तेनावगम्यमानत्वमेवोदाहरति** तद्यथेति।**एतद्ध स्म वै तत्पूर्वे विद्वांस
-आहुः इत्युपक्रम्याध्ययनाद्याक्षिप्य हेत्वाकाङ्क्षायामुक्तं** वाचि हीति।
-**ज्ञानशक्तिमद्विषये क्रियाशक्तिमदुपसंहारोऽत्र विवक्षितःप्राणे वा वाचं
-यो ह्येव प्रभवः स एवाप्ययः इति वाक्यमादिशब्दार्थः। ज्ञानशक्तिमतां
-क्रियाशक्तिमतां चान्यान्योत्पत्तिप्रलयत्वात्तदभावे
-नाध्ययनादिसिद्धिरित्यर्थः। कर्मणामात्मजन्यत्वाभावे हेतुमाह**
-निर्व्यापारो हीति। **तस्य च निर्व्यापारत्वं फलवत्त्वाज्ज्ञातव्यमित्याह**
-अत इति। **एवं ज्ञानमेव ज्ञापयन्नुक्तं व्यनक्ति** नेत्यादिना।
+॥4.32॥ उक्तानां यज्ञानां वेद-मूलकत्वेनोत्प्रेक्षा निबन्धनत्वं निरस्यति
+**एवम् इति।  
+आत्म-व्यापार-साध्यत्वम् उक्त-कर्मणाम् आशङ्क्य दूषयति** कर्म-जानिति।
+**आत्मनो निर्व्यापारत्व-ज्ञाने फलम् आह** एवम् इति।  
+**कथं यथोक्तानां यज्ञानां
+वेदस्य मुखे विस्तीर्णत्वमित्याशङ्क्याह** वेद-द्वारेणेति।
+**तेनावगम्यमानत्वमेवोदाहरति** तद् यथेति।**एतद्ध स्म वै तत्-पूर्वे विद्वांस
+आहुः इत्य् उपक्रम्याध्ययनाद्याक्षिप्य  
+हेत्व्-आकाङ्क्षायामुक्तं** वाचि हीति।
+**ज्ञान-शक्तिमद्-विषये क्रिया-शक्तिमद्-उपसंहारो ऽत्र विवक्षितः-प्राणे वा वाचं
+यो ह्येव प्रभवः स एवाप्ययः इति वाक्यम् आदि-शब्दार्थः।  
+ज्ञान-शक्तिमतां
+क्रिया-शक्तिमतां चान्यान्योत्पत्ति-प्रलयत्वात् तद् अभावे
+नाध्ययनादि-सिद्धिर् इत्य् अर्थः।  
+कर्मणाम् आत्म-जन्यत्वाभावे हेतुम् आह**
+निर्व्यापारो हीति।  
+**तस्य च निर्व्यापारत्वं फलवत्त्वाज्ज्ञातव्यमित्याह**
+अत इति।  
+**एवं ज्ञानम् एव ज्ञापयन्नुक्तं व्यनक्ति** नेत्यादिना।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥4.32॥**एवमिति।** ब्रह्मणो वेदस्य मुखे द्वारे। वेदद्वारेणैव वितता
-विस्तारिताः। गुरुभिरुपदिष्टा इत्यर्थः।
-कर्मजान्कायिकवाचिकमानसिककर्मजान्नतु नैष्कर्म्यरूपान्। एवं
-ज्ञात्वास्मादशुभान्मोक्ष्यसे। तत्त्वज्ञानोत्पत्तिद्वारेणेत्यर्थः।
+॥4.32॥**एवम् इति।** ब्रह्मणो वेदस्य मुखे द्वारे।  
+वेद-द्वारेणैव वितता
+विस्तारिताः।  
+गुरुभिर् उपदिष्टा इत्य् अर्थः।
+कर्मजान्कायिक-वाचिक-मानसिक-कर्मजान्नतु नैष्कर्म्य-रूपान्।  
+एवं
+ज्ञात्वास्माद् अशुभान् मोक्ष्यसे।  
+तत्त्व-ज्ञानोत्पत्ति-द्वारेणेत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥4.32॥ उक्तानां यज्ञानां वेदमूलत्वेनाप्रामाण्यशङ्का वारयति **एवमिति।**
-बहुविधा बहुप्रकारा यज्ञाः ब्रह्मणो वेदस्य मुखे द्वारे वितता विस्तीर्णाः
-वेदद्वारेणावगम्यमानाः तान्सर्वान्कायिकवाचिकमानसकर्मोद्भवान् विद्धि।
-निर्व्यापारो ह्यात्मा न ममात्मस्वरुपस्योदासीनस्य व्यापारा एते इत्येवं
-ज्ञात्वाऽस्मात्संसारबन्धनान्मोक्ष्यसे।
+॥4.32॥ उक्तानां यज्ञानां वेद-मूलत्वेनाप्रामाण्य-शङ्का वारयति **एवम् इति।**
+बहु-विधा बहु-प्रकारा यज्ञाः ब्रह्मणो वेदस्य मुखे द्वारे वितता विस्तीर्णाः
+वेद-द्वारेणावगम्यमानाः तान्सर्वान् कायिक-वाचिक-मानस-कर्मोद्भवान् विद्धि।
+निर्व्यापारो ह्यात्मा न ममात्म-स्वरुपस्योदासीनस्य व्यापारा एते इत्य्-एवं
+ज्ञात्वाऽस्मात् संसार-बन्धनान् मोक्ष्यसे।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥4.32॥ किं त्वया स्वोत्प्रेक्षामात्रेणैवमुच्यते नहि वेद एवात्र
-प्रमाणमित्याह एवं यथोक्ता बहुविधा बहुप्रकारा यज्ञाः
-सर्ववैदिकश्रेयःसाधनरूपा वितता विस्तृताः ब्रह्मणो वेदस्य मुखे द्वारे
-वेदद्वारेणैव तेऽवगता इत्यर्थः। वेदवाक्यानि तु प्रत्येकं
-विस्तरभयान्नोदाह्नियन्ते। कर्मजान्कायिकवाचिकमानसकर्मोद्भवान्विद्धि
-जानीहि तान्सर्वान्यज्ञान्नात्मजान्। निर्व्यापारो ह्यात्मा न तद्व्यापारा
-एते किंतु निर्व्यापारोऽहमुदासीन इत्येवं ज्ञात्वा विमोक्ष्यसे।
-अस्मात्संसारबन्धनादिति शेषः।
+प्रमाणमित्याह एवं यथोक्ता बहुविधा बहु-प्रकारा यज्ञाः
+सर्व-वैदिक-श्रेयः-साधन-रूपा वितता विस्तृताः  
+ब्रह्मणो वेदस्य मुखे द्वारे
+वेद-द्वारेणैव ते ऽवगता इत्य् अर्थः।  
+वेद-वाक्यानि तु प्रत्येकं
+विस्तर-भयान्नोदाह्नियन्ते।  
+कर्मजान्कायिक-वाचिक-मानस-कर्मोद्भवान् विद्धि
+जानीहि तान्सर्वान् यज्ञान्नात्मजान्।  
+निर्व्यापारो ह्यात्मा न तद् व्यापारा
+एते किंतु निर्व्यापारो ऽहमुदासीन इत्य्-एवं ज्ञात्वा विमोक्ष्यसे।
+अस्मात् संसार-बन्धनाद् इति शेषः।
 </details>
-
 
 <details><summary>रामरायः - ३२</summary>
 
-एवमिति। वेदे क्वोक्ताः इमे यज्ञाः इत्यत आह— वाचि हि प्राणं जुहुम इत्यादय इति। आदिशब्देन ‘प्राणे वा वाचं यो ह्येव प्रभवः स एवाप्ययः’ इति वाक्यस्य ग्रहणम्। ननु वेदोक्तानां यज्ञानां कर्मजत्वज्ञानात् कथं मोक्ष आत्मन इत्यत आह— अनात्मजानित्यादि। सर्वेषां यज्ञानां वाङ्मनःकायसाध्यानामनात्मजत्वे ज्ञाते सति निर्व्यापारात्मतत्त्वज्ञानं जायते, तस्माच्च तत्त्वज्ञानान्मुच्यत इति। विमोक्ष्यस इत्युक्ते कस्मादित्याकाङ्क्षा जाता, तत्पूरणायाह— अशुभादिति॥३२॥
+एवम् इति।  
+वेदे क्वोक्ताः इमे यज्ञाः इत्य् अत आह— वाचि हि प्राणं जुहुम इत्यादय इति।  
+आदि-शब्देन ‘प्राणे वा वाचं यो ह्येव प्रभवः स एवाप्ययः’ इति वाक्यस्य ग्रहणम्।  
+ननु वेदोक्तानां यज्ञानां कर्मजत्व-ज्ञानात् कथं मोक्ष आत्मन इत्यत आह— अनात्म-जानित्यादि।  
+सर्वेषां यज्ञानां वाङ्मनः-कायसाध्यानामनात्मजत्वे ज्ञाते सति  
+निर्व्यापारात्म-तत्त्व-ज्ञानं जायते,  
+तस्माच् च तत्त्व-ज्ञानान्मुच्यत इति।  
+विमोक्ष्यस इत्य् उक्ते कस्मादित्याकाङ्क्षा जाता, तत्पूरणायाह— अशुभाद् इति॥३२॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -150,14 +392,37 @@ Thus manifold sacrifices are spread at the mouth of Brahman. Know them all as bo
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-एवमिति । ‘दैवमेवापरे यज्ञम्’ इत्येवमाद्या बहुविधा बहुप्रकारा निरुक्ता यज्ञाः सर्वे ब्रह्मणो वेदस्य मुखे मुखेनैव वितता विस्तृताः । प्रतिपादिता इत्यर्थः । ननु ‘यज्ञविदो यान्ति ब्रह्म सनातनम्’ इति यज्ञानामपि साक्षान्मोक्षसाधनत्वं प्रतीयते किं ज्ञानप्रयासेनेत्याशङ्कायां । न । तेषामपि कर्मत्वेन ‘न कर्मणा न प्रजया’ इत्यादिवहुश्रुतिविरोधान्न नित्यफलदातृत्वं किंत्वनित्यफलदत्वमिति सूचयितुमाह-कर्मजानिति । ‘क्रियां कुर्वद्धि कारकम्’ इति स्मरणात्कर्मभ्यः कर्मकारकेभ्यो जाताः कर्मजा वागादीन्द्रियसंभवांस्तान् कर्मजान् कर्माण्येव तान् सर्वान् यज्ञान् विद्धि । नन्वपूर्वाः खलु यज्ञा वागादीन्द्रियव्यापारजा एवेति चेदपूर्वत्वे वा तेषां कर्मत्वं न व्यभिचरति । अतएवाऽनित्यफलदत्वमेवं ज्ञात्वा नित्यफलदं ज्ञानं प्राप्य संसारान्मोक्ष्यसे न त्वनित्यफलदान्यज्ञानित्यर्थः ।  
-तत एव ज्ञानयज्ञं ‘ब्रह्मार्पणम्’ इत्यनेन मन्त्रेण वर्णितं दैवादिभ्यो यज्ञेभ्यो व्यवहितसाधनेभ्यः साक्षान्मोक्षैकसाधनत्वादुत्कर्षयति-
+एवम् इति ।  
+ऽदैवमेवापरे यज्ञम्ऽ इत्य्-एवम्-आद्या  
+बहु-विधा बहु-प्रकारा निरुक्ता यज्ञाः सर्वे ब्रह्मणो वेदस्य मुखे मुखेनैव वितता विस्तृताः ।  
+प्रतिपादिता इत्य् अर्थः ।  
+ननु ऽयज्ञ-विदो यान्ति ब्रह्म सनातनम्ऽ इति यज्ञानाम् अपि साक्षान्  
+मोक्ष-साधनत्वं प्रतीयते किं ज्ञान-प्रयासेनेत्याशङ्कायां ।  
+न ।  
+तेषामपि कर्मत्वेन ऽन कर्मणा न प्रजयाऽ इत्यादिवहुश्रुति-विरोधान्न नित्य-फल-दातृत्वं किंत्व–नित्य-फल-दत्वम् इति सूचयितुमाह-कर्मजानिति ।  
+ऽक्रियां कुर्वद् धि कारकम्ऽ इति स्मरणात् कर्मभ्यः कर्म-कारकेभ्यो जाताः कर्म-जा वागादीन्द्रिय-संभवांस्तान् कर्मजान् कर्माण्य् एव तान् सर्वान् यज्ञान् विद्धि ।  
+नन्व् अपूर्वाः खलु यज्ञा वागादीन्द्रिय-व्यापार-जा एवेति चेदपूर्वत्वे वा तेषां कर्मत्वं न व्यभिचरति ।  
+अतएवाऽनित्य-फल-दत्वम् एवं ज्ञात्वा  
+नित्य-फलदं ज्ञानं प्राप्य संसारान् मोक्ष्यसे  
+न त्वनित्य-फल-दान्यज्ञानित्यर्थः ।  
+तत एव ज्ञान-यज्ञं ऽब्रह्मार्पणम्ऽ इत्य्-अनेन मन्त्रेण वर्णितं दैवादिभ्यो  
+यज्ञेभ्यो व्यवहित-साधनेभ्यः साक्षान्मोक्षैकसाधनत्वादुत्कर्षयति-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-एवमिति । एवमुक्तप्रकारेण बहुविधा देवादियज्ञाः ब्रह्मणो वेदस्य मुखं द्वारम् , तस्मिन् मुखे वितताः, वेदद्वारेण सर्वत्र प्रकाशिता इत्यर्थः । वेदा मन्निःश्वासत्वेन खलु ते प्रमाणपदं भजन्ति । तथा सति स्वकपोलकल्पिता अपि यज्ञाः कथमप्रमाणतापदमर्हन्तीति भावः । मत्स्र्वकपोलकल्पनाभावत एव द्रव्यादियज्ञान् तूलाविद्याविकारत्वेन मनोवाक्कायकर्मसंभूतान् कर्मजाननात्मरूपान्विद्धि । यतो निर्व्यापारो ऽहमात्मा, अतो द्रव्ययज्ञादयो न मद्रूचापाराः, निर्व्यापारं प्रत्यगभिन्नं ब्रह्मास्मीति ज्ञात्वा ऽपरोक्षीकृत्य स्वाविद्याप्रतिभासंसृतिव्यापृतिरूपादशुभान्मोक्ष्यसे विमुक्तो भवतीत्यर्थः ।  
-ब्रह्मार्पणमित्यादिना प्रतिपादितो यो ऽयं ज्ञानयज्ञः तस्य साधनत्वेनानेकयज्ञाः प्रतिपादिताः; तेषामुपयेत्वात् ज्ञानयज्ञ एव श्रेयानित्याह—
+एवम् इति ।  
+एवम् उक्त-प्रकारेण बहु-विधा देवादि-यज्ञाः ब्रह्मणो वेदस्य मुखं द्वारम् , तस्मिन् मुखे वितताः,  
+वेद-द्वारेण सर्वत्र प्रकाशिता इत्य् अर्थः ।  
+वेदा मन्निःश्वासत्वेन खलु ते प्रमाण-पदं भजन्ति ।  
+तथा सति स्व-कपोल-कल्पिता अपि यज्ञाः कथम् अप्रमाणता-पदम् अर्हन्तीति भावः ।  
+मत्स्र्वक-पोल-कल्पनाभावत एव द्रव्यादि-यज्ञान् तूलाविद्या-विकारत्वेन मनोवाक्-काय–कर्म-संभूतान् कर्म-जाननात्म-रूपान् विद्धि ।  
+यतो निर्व्यापारो ऽहमात्मा, अतो द्रव्य-यज्ञादयो  
+न मद्रूचापाराः, निर्व्यापारं प्रत्यग्-अभिन्नं ब्रह्मास्मीति ज्ञात्वा  
+ऽपरोक्षीकृत्य स्वाविद्या-प्रतिभा-संसृति-व्यापृति–रूपादशुभान् मोक्ष्यसे विमुक्तो भवतीत्यर्थः ।  
+ब्रह्मार्पणमित्यादिना प्रतिपादितो यो ऽयं ज्ञान-यज्ञः तस्य साधनत्वेन  
+अनेकयज्ञाः प्रतिपादिताः; तेषामुपयेत्वात् ज्ञान-यज्ञ एव श्रेयानित्याह—
+</details>
 </details>
 </details>
 
@@ -398,3 +663,21 @@ Thus sacrifices of various sorts are laid down in the Vedas. Know them all to be
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P318]] SLOKAM 32  
+एवं बहुविधा यज्ञा वितता ब्रह्मणो मुखे।  
+कर्मजान्विद्धि तान्सर्वानेवं ज्ञात्वा विमोक्ष्यसे॥  
+evam bahuvidhA yaj~nA vitatA brahmaNo mukhe ।  
+karmajAn viddhi tAn sarvAn evam j~nAtvA vimokshyase ॥  
+Meaning:  
+
+Thus many kinds of yaj~na are elaborated in the VedAs. Knowing them all to be born out of action you will be free from bondage.
+
+Comments: The word ‘brahma’ here means veda as the yaj~nAs are described only there. Even if the word is taken to mean the Brahman or Brahma the creator, it will not be out of context because the VedAs which are the source of all karma originated from Brahman and expounded by Brahma. As the man is supposed to act in accordance with the injunctions and prohibitions laid out in the VedAs, all the yaj~nAs which have to be done employing the body, mind and intellect are mentioned as karmaja, born out of action.
+
+The statement ‘evam j~nAtvA vimokshyase’ implies that by knowing the true meaning of the word yaj~na and doing all actions with the spirit of yaj~na one gets freed from bondage.
+
+Throughout the chapter it has been stressed that karma cannot be avoided and the path to salvation consists not in giving up action but doing them as karma yoga. This is what is meant by the above statement.
+</details>

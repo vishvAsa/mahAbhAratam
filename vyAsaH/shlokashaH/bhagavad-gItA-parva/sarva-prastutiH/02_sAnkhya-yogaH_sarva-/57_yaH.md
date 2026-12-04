@@ -16,9 +16,11 @@ title = "57 यः"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/02_sAnkhya-yogaH_sarva-/57_yaH.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य शुभाशुभम्।  
 नाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता॥2.57॥
+</details>
 </details>
 
 </div>
@@ -26,25 +28,122 @@ title = "57 यः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/57_yaH.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥2.57॥**यः सर्वत्र** प्रियेषु **अनभिस्नेहः** उदासीनः प्रियसंश्लेषविश्लेषरूपं **शुभाशुभं प्राप्य** अभिनन्दनद्वेषरहितः सोऽपि स्थितप्रज्ञः।  
-ततो ऽर्वाचीनदशा प्रोच्यते
+॥2.57॥ 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+अथ व्यतिरेक-सञ्ज्ञाख्या द्वितीया दशोच्यत इत्याह -- **ततो ऽर्वाचीन-दशेति**।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**यः सर्वत्र** प्रियेषु **अनभिस्नेहः** उदासीनः,  
+प्रिय-संश्लेष-विश्लेष-रूपं **शुभाशुभं प्राप्य** अभिनन्दन-द्वेष-रहितः,  
+सो ऽपि स्थितप्रज्ञः।  
 
-॥2.57॥ अथ व्यतिरेकसञ्ज्ञाख्या द्वितीया दशोच्यते इत्याह ततोऽर्वाचीनदशेति। अप्रियेषु स्नेहप्रसङ्गाभावात् प्रियमात्रविषयःसर्वत्र इतिशब्द इति दर्शयति प्रियेष्विति। अभिस्नेहस्य प्रवृत्तिपर्यन्ततया तदभावोऽत्र तद्विशेषोपादानवृत्तिराहित्यपर्यन्त इत्याह उदासीन इति। एतेनप्रियेत्यादिना च व्यतिरेकसञ्ज्ञात्वं व्यनक्ति। अपक्वान् कषायान् पक्वेभ्यः पृथगनुसन्धाय तेषामपि पाकापादनदशा हिव्यतिरेकसञ्ज्ञा। तत्र स्वयम्प्रियेषु प्रवृत्तिरहितो दैवागतप्रियसंश्लेषविश्लेषयोश्चाभिनन्दनादिरहित इत्युक्ते पक्वेतरेषां रागादीनां पाकाभिलाषेण मनोव्यापारविशेषनिवारणमुक्तं स्यात्। अभिनन्दनं चात्राभितो नन्दनम् अनुबन्धिषु कालान्तरेषु च प्रीत्यनुवृत्तिहेतुभूतनन्दनमित्यर्थः। एवं द्वेषेऽपि।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-2.57 He, who, has no love for all pleasing objects, i.e., who is indifferent to them, and who does not feel attraction or repulsion when he is united with or separated from attractive or repulsive objects respectively, who neither rejoices at the former, nor hates the latter - he also is of firm wisdom. Sri Krsna now mentions the next lower state.
+He, who, has no love for all pleasing objects, i.e., who is indifferent to them, and who does not feel attraction or repulsion when he is united with or separated from attractive or repulsive objects respectively, who neither rejoices at the former, nor hates the latter - he also is of firm wisdom.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अप्रियेषु स्नेह-प्रसङ्गाभावात् प्रिय-मात्र-विषयः **सर्वत्र** इति शब्द इति दर्शयति -- **प्रियेष्व्** इति।  
+अभिस्नेहस्य प्रवृत्ति-पर्यन्ततया तद्-अभावो ऽत्र तद्-विशेषोपादान-वृत्ति-राहित्य-पर्यन्त इत्याह -- **उदासीन** इति।  
+
+एतेन **प्रियेत्यादिना** च व्यतिरेक-सञ्ज्ञात्वं व्यनक्ति।  
+अपक्वान् कषायान् पक्वेभ्यः पृथग् अनुसन्धाय तेषाम् अपि पाकापादन-दशा हि व्यतिरेक-सञ्ज्ञा।  
+तत्र स्वयं प्रियेषु प्रवृत्ति-रहितो दैवागत-प्रिय-संश्लेष-विश्लेषयोश् चाभिनन्दनादि-रहित इत्य् उक्ते  
+पक्वेतरेषां रागादीनां पाकाभिलाषेण मनो-व्यापार-विशेष-निवारणम् उक्तं स्यात्।  
+अभिनन्दनं चात्राभितो नन्दनम्, अनुबन्धिषु कालान्तरेषु च प्रीत्यनुवृत्ति-हेतु-भूत-नन्दनम् इत्यर्थः।  
+एवं द्वेषे ऽपि।
+</details>
+</details>
+
+ततो ऽर्वाचीन-दशा प्रोच्यते --  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna now mentions the next lower state.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘His will (or consciousness) is (said to be) established who, nowhere, forms attachments; who neither exults when an auspicious event may befal, nor abhors an inauspicious event befalling.’footnote{This stage is called Vyatireka-Samjñā,}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P11]] Sloka 57
+
+ततः  
+अर्वाचीनदशा  
+प्रोच्यते  
+
+–
+
+The state prior to that (एकेन्द्रियसंज्ञा) is being told here now -  
+यस्सर्वत्रानभिस्नेह  
+: तत्तत्  
+प्राप्य  
+शुभाशुभम्  
+।  
+नाभिनन्दति  
+नद्वेष्टि  
+तस्य  
+प्रज्ञा  
+प्रतिष्ठिता  
+॥ 57 ॥ (  
+तिरेकव्य  
+तिरेक संज्ञा  
+
+)
+
+य: One who is सर्वत्र in all matters अनभिस्नेह: is disinterested and तत्तत्  
+शुभाशुभं प्राप्य having obtained those good or bad things नाभिनन्दति न द्वेष्टि does  
+not enjoy or hate तस्य प्रज्ञा प्रतिष्ठिता his prajna is steadfast and firm.  
+यः  
+सव  
+सर्वत्र  
+प्रियेषु  
+अनभिस्नेहः  
+उदासीनः  
+प्रियसंश्लेषविश्लेषरूपं  
+शुभाशुभं  
+प्राप्य  
+अभिनन्दनद्वेषरहितः  
+सोऽपि  
+स्थितप्रज्ञः  
+।  
+One who is उदासीन – disinterested or not bothered – in all the aspects  
+which are dear, and even after having obtained शुभ-अशुभ of the nature of  
+
+coming in contact with things which are dear to him or losing things
+
+which are dear to him, does not get joy or hatred, he is also a स्थितप्रज्ञ.  
+सर्वत्रप्रियेषु अनभिस्नेह: - There is no question of स्नेह in matters related to अप्रिय  
+and so this word सर्वत्र applies to only that which is प्रिय is indicated as  
+सर्वत्र प्रियेषु.  
+This is explained by Swamy Deshika as ‘अपक्वान् कषायान् पक्वेभ्य: पृथगनुसन्धाय  
+तेषामपि पाक-आपादनदशा हि  
+तिरेकसंज्ञा’. One has to examine each of the defects  
+
+of the mind separately from the controlled ones and make them also come under control.
+
+Page 11 of 33
+
+[[P12]] He does not involve in things which are स्वयंप्रिय – dear by themselves. He  
+will not have any अभिनन्दन etc. (संतोष or द्वेष) towards प्रियसंश्लेष-प्रियविश्लेष caused  
+due to प्रारब्धकर्म or दैवागत. This means with regard to aspects which are not  
+controlled yet also, he will withdraw his मनो  
+ापार in order to control  
+राग etc.
 </details>
 </details>
 
@@ -53,6 +152,19 @@ title = "57 यः"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/57_yaH.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥2.57॥  
+  
+**यः** मुनिः **सर्वत्र** देह-जीवितादिष्वपि **अनभिस्नेहः** अभिस्नेह-वर्जितः **  
+तत् तत् प्राप्य शुभाशुभं** तत् तत् शुभं अशुभं वा लब्ध्वा  
+  
+**न अभिनन्दति न द्वेष्टि** शुभं प्राप्य न तुष्यति न हृष्यति अशुभं च प्राप्य न द्वेष्टि इत्य् अर्थः।  
+**तस्य** एवं हर्ष-विषाद-वर्जितस्य विवेक-जा **प्रज्ञा प्रतिष्ठिता** भवति॥  
+किञ्च
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥2.57॥  
@@ -90,33 +202,38 @@ remains established.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.57॥ लक्षणभेदानुवादद्वारा विविदिषोरेव कर्तव्यान्तरमुपदिशति
-**किञ्चेति।** विवेकवतो विदुषो विवेकजन्या प्रज्ञा कथं प्रतिष्ठां
-प्रतिपद्यतामित्याशङ्क्याह **यः सर्वत्रेति।** ननु देहजीवनादौ स्पृहा
-शुभाशुभप्राप्तौ हर्षविषादौ विदुषो विविदिषोश्चावर्जनीयाविति
-प्रज्ञास्थैर्यासिद्धिस्तत्राह **यो मुनिरिति।** तत्तदिति
-शोभनवत्त्वेनाशोभनवत्त्वेन वा प्रसिद्धत्वं प्रतिनिर्दिश्यते। तदेव विभजते
-**शुभमिति।** विषयेष्वभिषङ्गाभावः शुभादिप्राप्तौ हर्षाद्यभावश्च
+॥2.57॥ लक्षण-भेदानुवाद-द्वारा विविदिषोर् एव कर्तव्यान्तरम् उपदिशति
+**किञ्चेति।** विवेकवतो विदुषो विवेक-जन्या प्रज्ञा कथं प्रतिष्ठां
+प्रतिपद्यतामित्याशङ्क्याह **यः सर्वत्रेति।** ननु देह-जीवनादौ स्पृहा
+शुभाशुभप्राप्तौ हर्ष-विषादौ विदुषो विविदिषोश्चावर्जनीयाविति
+प्रज्ञास्थैर्यासिद्धिस् तत्राह **यो मुनिर् इति।** तत् तद् इति
+शोभनवत्त्वेनाशोभनवत्त्वेन वा प्रसिद्धत्वं प्रतिनिर्दिश्यते।  
+तद् एव विभजते
+**शुभम् इति।** विषयेष्व् अभिषङ्गाभावः शुभादि-प्राप्तौ हर्षाद्य्-अभावश् च
 प्रज्ञास्थैर्ये कारणमित्याह **तस्येति।  
 **
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.57॥ स्थितधीः किं प्रभाषेतेत्यस्योत्तरमाह **यः सर्वत्रेति।**
-सर्वेषु धनदारदेहजीवनादिषु अभिस्नेहः। अभिस्नेहवान्हि धनदारादिषु विकलेषु
-सकलेषु वाऽहमेव विकलः सकलोऽस्मीति दैन्यदर्पोपेतः पूर्वापरानुसंधानरहितो
-जल्पति अयं तु न तथेति भावः। तथा शुभं प्राप्य नाभिनन्दति संतुष्टो भूत्वा
-शुभप्रापयितारं न प्रशंसति। तथा अशुभं प्राप्य न द्वेष्टि दुःखी भूत्वा
-अशुभप्रापयितारं न निन्दति यस्तस्य प्रज्ञा प्रतिष्ठिता।
+॥2.57॥ स्थितधीः किं प्रभाषेतेत्यस्योत्तरम् आह **यः सर्वत्रेति।**
+सर्वेषु धन-दार-देह-जीवनादिषु अभिस्नेहः।  
+अभिस्नेहवान् हि धन-दारादिषु विकलेषु
+सकलेषु वा ऽहमेव विकलः सकलो ऽस्मीति दैन्यदर्पोपेतः पूर्वापरानुसंधान-रहितो
+जल्पति अयं तु न तथेति भावः।  
+तथा शुभं प्राप्य नाभिनन्दति संतुष्टो भूत्वा
+शुभ-प्रापयितारं न प्रशंसति।  
+तथा अशुभं प्राप्य न द्वेष्टि दुःखी भूत्वा
+अशुभ-प्रापयितारं न निन्दति यस् तस्य प्रज्ञा प्रतिष्ठिता।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.57॥ द्वितीयप्रश्नस्योत्तरमाह **य इति।** यो मुनिः सर्वत्र
-देहजीवनादिष्वपि स्नेहवर्जितः तत्तत्प्राप्य शुभाशुभं शुभं लब्धवा
-नाभिनन्दति हर्षगर्भितं स्तुतिवचनं नाभिभाषते तथाऽशुभं लब्ध्वा न द्वेष्टि।
-द्वेषगर्भितं निन्दावाक्यं न वक्तीत्यर्थः। तस्य प्रज्ञा प्रतिष्ठिता।
+॥2.57॥ द्वितीय-प्रश्नस्योत्तरम् आह **य इति।** यो मुनिः सर्वत्र
+देह-जीवनादिष्वपि स्नेह-वर्जितः तत् तत्-प्राप्य शुभाशुभं शुभं लब्धवा
+नाभिनन्दति हर्ष-गर्भितं स्तुति-वचनं नाभि-भाषते तथाऽशुभं लब्ध्वा न द्वेष्टि।
+द्वेष-गर्भितं निन्दावाक्यं न वक्तीत्यर्थः।  
+तस्य प्रज्ञा प्रतिष्ठिता।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
@@ -148,10 +265,12 @@ remains established.
 प्रभाषेत इति व्यतिरेक उक्तः।
 </details>
 
-
 <details><summary>रामरायः - ५७</summary>
 
-य इति। ‘यः सर्वत्रानभिस्नेहःसन् तत्तच्छुभाशुभं प्राप्य नाभिनन्दति, न द्वेष्टि, तस्य प्रज्ञा प्रतिष्ठिता’ इत्यन्वयः। तस्य प्रज्ञा प्रतिष्ठितेत्यस्य स स्थितप्रज्ञः इत्यर्थः॥५७॥
+य इति।  
+‘यः सर्वत्रानभिस्नेहःसन् तत्तच्छुभाशुभं प्राप्य  
+नाभिनन्दति, न द्वेष्टि, तस्य प्रज्ञा प्रतिष्ठिता’ इत्य्-अन्वयः।  
+तस्य प्रज्ञा प्रतिष्ठितेत्यस्य स स्थित-प्रज्ञः इत्य्-अर्थः॥५७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -161,14 +280,43 @@ Whoso, without attachment anywhere, on meeting with anything good or bad, neithe
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-य इति । यः समाधौ प्रवृत्तो यतिः सर्वत्र कन्थाकौपीनादिपरिग्रहे देहजीवनेऽप्यनभिस्नेहः अत्यन्तासक्तिरहितो भवति । प्रारब्धवशादागतं यच्छुभमनुकूलं तन्नाभिनन्दति, यदशुभं प्रतिकूलं तत् न द्वेष्टि । हर्षविषादरहितो भूत्वा सर्वत्र समबुद्धिः सन् समाधावेव तिष्ठति तस्यैव प्रज्ञा प्रतिष्ठिता स्याज्ज्ञाननिष्ठा सिध्यति नेतरस्येत्यर्थः ।  
-यद्यपि ज्ञाननिष्ठासिद्धेर्महद्वैराग्यं तीव्रमोक्षेच्छा तत्परत्वं चैतत्त्रितयमेव कारणं तथापीन्द्रियनिग्रहाभावे वैराग्यादि ज्ञाननिष्ठा च न सिध्यतीत्यतः साधकस्य यतेर्यत्नत इन्द्रियजयः संपाद्यः प्रज्ञासिद्ध्या इत्याह-
+य इति ।  
+यः समाधौ प्रवृत्तो यतिः सर्वत्र कन्था-कौपीनादि-परिग्रहे  
+देह-जीवनेऽप्यनभिस्नेहः अत्यन्तासक्ति-रहितो भवति ।  
+प्रारब्ध-वशाद् आगतं यच्छुभमनुकूलं  
+तन्-नाभिनन्दति, यद् अशुभं प्रतिकूलं तत् न द्वेष्टि ।  
+हर्ष-विषाद-रहितो भूत्वा सर्वत्र सम-बुद्धिः सन् समाधाव् एव तिष्ठति  
+तस्यैव प्रज्ञा प्रतिष्ठिता स्याज् ज्ञान-निष्ठा सिध्यति नेतरस्येत्यर्थः ।  
+यद्यपि ज्ञान-निष्ठा-सिद्धेर् महद्-वैराग्यं  
+तीव्र-मोक्षेच्छा तत्-परत्वं चैतत्त्रितयम् एव कारणं तथापीन्द्रिय-निग्रहाभावे  
+वैराग्यादि ज्ञान-निष्ठा च न सिध्यतीत्यतः साधकस्य यतेर्यत्नत इन्द्रिय-जयः संपाद्यः प्रज्ञासिद्ध्या इत्याह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-य इति । उक्तलक्षणो यो मुनिः सर्वत्र स्वदेहेन्द्रियतत्संबन्धिशिष्यप्रशिष्यवर्गेषु तदितरेषु भक्तेष्वपि परेष्विवाहंममाभिमानविकलत्वादनभिस्नेहः सन्, इहामुत्र च शोभनहेतुः शुभं तद्विपरीतमशुभम् ; स्वस्यानुकूलं शुभं प्रतिकूलमशुभं च प्राप्यापि शुभलाभतो नाभिनन्दति न प्रशंसति, अशुभलाभतो न द्वेष्टि न निन्दति; किं तु केवलमुदासीन एव भाषते अविद्वद्विलक्षणत्वात्, तस्य मुनेः प्रज्ञा ब्रह्मणि प्रतिष्ठिता । सदा तद्भावापन्नेत्यर्थः ।  
-मुक्तस्यैवं स्थितप्रज्ञता ऽस्तु, इन्द्रियैरिन्द्रियार्थान्मजतो मुमुक्षोः स्थितप्रज्ञपदप्राप्तिः कथमिति तत्राह-
+य इति ।  
+उक्त-लक्षणो यो मुनिः सर्वत्र स्वदेहेन्द्रियतत्संबन्धिशिष्य-प्रशिष्य-वर्गेषु  
+तद् इतरेषु भक्तेष्व् अपि परेष्विवाहंममाभिमान-विकलत्वाद् अनभिस्नेहः सन्, इहामुत्र च शोभन-हेतुः शुभं तद् विपरीतम् अशुभम् ; स्वस्यानुकूलं शुभं प्रतिकूलम् अशुभं च प्राप्यापि शुभलाभतो नाभिनन्दति  
+न प्रशंसति, अशुभलाभतो न द्वेष्टि न निन्दति; किं तु केवलम् उदासीन एव भाषते अविद्वद् विलक्षणत्वात्, तस्य मुनेः प्रज्ञा ब्रह्मणि प्रतिष्ठिता ।  
+सदा तद् भावापन्नेत्य् अर्थः ।  
+मुक्तस्यैवं स्थित-प्रज्ञता ऽस्तु, इन्द्रियैर् इन्द्रियार्थान्मजतो मुमुक्षोः स्थित-प्रज्ञ-पद-प्राप्तिः कथम् इति तत्राह-
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> यः सर्वत्रानभिस्नेहस् तत् तत्-प्राप्य शुभाशुभम्।  
+> नाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता॥५७॥
+
+यथा पूर्ण-चन्द्रो वस्तूनां प्रकाशन-समय  
+इदम् अधमं वस्त्व् इदम् उत्तमम्  
+इत्येवं वस्तुगतं वैषम्यं न पश्यति किंतु सर्वत्र सम-दृष्टिः सन्नेव साम्येन प्रकाशयति,  
+तथा यस्थ मनसो देश-कालाद्य्-अनपेक्षं वृत्ति-साम्यं तादृशम् एव च दयालुत्वं  
+तद्वैपरीत्यस्य च न कदाऽपि संभवः।  
+तथा च यस्य मनो-वृत्तिर् ईप्सितवस्तु-प्राप्ताव् अपि  
+न संतोषायतानीप्ति-वस्तु-प्राप्तौ च न विषादायत्ता तादृशो हर्ष-शोक-रहित  
+आत्म-बोध-परिपूर्णो यः पुरुषः स विज्ञेयोऽर्जुन  
+प्रज्ञायुक्तः (स एव च स्थिर-बुद्धिर् इति गीयते)॥५७॥
+</details>
 </details>
 </details>
 
@@ -432,3 +580,53 @@ His mind is steady, who, being without attachments anywhere, feels no exultation
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P165]] SLOKAM 57  
+यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य शुभाशुभम्।  
+नाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता॥  
+ya: sarvatra anabhisneha: tat tat prApya SubhASubham ।  
+na abhinandati na dveshTi tasya praj~nA pratishThitA ॥  
+Meaning:  
+
+The wisdom of one, who is detached to all things which when experienced gives good result or bad and hence does not rejoice nor feel depressed on contacting them, is firm.
+
+Comments: This is the continuation of the idea expressed in the previous sloka. When contacting the sense objects one gets happiness or sorrow depending on his reaction to it, which again depends on his likes and dislikes, rAga and dvesha. The pleasure and pain comes not from the contact of the sense organs with the sense object alone but because the mind gets identified with the sense organ and feels pleasure or pain. That is why when we are engrossed in something, say, a book, we are not at all aware of the sense experience even though the sense organs contact the sense objects. For instance when children are watching their favourite programme on TV, they can be made to eat the food which they despise normally. The sthitapraj~na on the other hand has no desire or aversion and hence he is not at all affected by anything that normally gives pleasure or pain. How he does this is explained in the next sloka.
+
+[[P167]] sloka 57.
+
+Thirdly, he is no more affected by pleasure or pain, because he is free from desire, fear and anger. This is the stage mentioned in sloka 56. Lastly and finally, the final state of sthitaprj~na is achieved when he becomes Atmani eva AtmanA tushTa:, revels in the experience of the self when all desires have been thrown out from his mind which has becomes pure and experiences the AtmasAkshAtkara.
+
+samharate - the verb 'hr' with the prefix 'sam' means to collect or draw together. It is usually used in the other sense of the verb meaning 'to destroy' as in samhAra. Here it means to draw the senses from the sense objects and collect them in one place within the mind and direct them towards the meditation of the supreme self.
+
+The one sure way of redirecting the senses towards the divine is through devotion as Kulasekhara AzhvAr says in MukundamAlA.
+
+जिह्वे किर्तय केशवं मुररिपुं चेतो भज श्रीधरं  
+पाणिद्वन्द्व समर्चयाचुतकथाः श्रोत्रद्वय त्वं श्रृणु।  
+कृष्णं लोकय लोचनद्वय हरेर्गच्छाङ्घ्रियुग्मालयं  
+जिघ्र घ्राण मुकुन्दपादतुळसीं मूर्धन् नमाधोक्षजम्॥  
+
+jihve kirtaya kesavam muraripum ceto bhaja SrIdharam
+
+pANidvandva samarcaya acuta kathA: Srotradvaya tvam SrNu ।  
+
+[[P168]] krshNam lokaya locanadvaya hare: gacchAnghriyugma Alayam
+
+jighra ghrANa mukunda pAda tuLasIm mUrdhan nama adhokshajam ॥  
+
+-- MukundamAlA, Sloka 16 AzhvAr gives injunction to his senses to become engaged in the worship of the Lord.
+
+"Oh tongue, sing about KeSava. the slayer of Mura. Oh mind, think of SrIdhara. Two hands, you worship Him, Two ears, you hear the stories about acyuta. Oh eyes, look at KrshNa. Pair of feet, you go to the temple of Hari. Oh nose, you smell the tuLAsI leaves from the feet of Mukunda. Oh head, bow down to adhokshaja (VishNu)."
+
+When all the senses are thus engaged in the service of the Lord they will cease to be attracted by the worldly sensual pleasures. This reminds one, of the KuraL of the famous Tamil sage Thiruvalluvar, who has given to the world maxims with deep meaning in short sentences.
+
+पऱ्ऱुक पऱ्ऱऱ्ऱाऩ् पऱ्ऱिऩै अप्पऱ्ऱै  
+पऱ्ऱुक पऱ्ऱु विटऱ्कु  
+
+PaRRuga paRRaRRAn paRRinai appaRRai paRRuga paRRu viDaRrku.
+
+It means that in order to relinquish the attachment of the world one has to develop attachment towards the Lord. If we want to give up something it is easier to do so by shifting our attachment to something else which is more desirable.
+
+This calls to the mind an episode in the life of Sri Ramanuja. There was a man in Srirangam who had a beautiful wife and he was much enamored with her and use to spread an umbrella on her head to shield her from the Sun much to the [[P169]] ridicule of others. Ramanuja saw him and took pity on him and asked him what is that he found so attractive in his wife. He replied that she had beautiful eyes. Ramanuja told him that if he finds a pair of eyes more attractive will he switch his devotion to that. When the man asked who has more beautiful eyes, Ramanuja took him inside the temple of RanganAtha and showed him the Lord and asked him whether has he ever seen a pair of more beautiful eyes? Due to past merit, and due to the grace of the acArya, the man along with his wife became a great devotee of the Lord and a great disciple of Ramanuja, renouncing all that he had. This illustrates well the KuraL quoted above.
+</details>

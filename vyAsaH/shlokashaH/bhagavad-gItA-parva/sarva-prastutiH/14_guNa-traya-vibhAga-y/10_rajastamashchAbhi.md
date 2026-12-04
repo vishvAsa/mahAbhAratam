@@ -19,9 +19,17 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 रजस्तमश्चाभिभूय सत्त्वं भवति भारत।  
 रजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा॥14.10॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+रजस्तमश्चाभिभूय सत्त्वं भारत वर्धते।  
+रजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा॥14.10॥
+</details>
 </details>
 
 </div>
@@ -29,36 +37,294 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥14.10॥ यद्य् अपि सत्त्वादयस् त्रयः प्रकृति-संसृष्टात्म-स्वरूपानुबन्धिनः, तथापि प्राचीन-कर्म-वशाद् देहाप्यायन-भूताहार-वैषम्याच् च सत्त्वादयः परस्पर-समुद्भवाभिभव-रूपेण वर्तन्ते। 
+॥14.10॥
 
-रजस्तमसी कदाचिद् **अभिभूय** **सत्त्वम्** उद्रिक्तं वर्तते।  
-तथा तमःसत्त्वे अभिभूय **रजः** कदाचित्।  
-कदाचिच् च रजःसत्त्वे अभिभूय **तमः**।
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
 
-तच् च कार्योपलब्ध्या एव अवगच्छेद् इत्याह --**
+अनन्तर-ग्रन्थस्यासङ्गति-शङ्कां परिहरति -- **देहाकारे**ति।  
+परस्पर-विरुद्धं यथार्थायथार्थ-ज्ञान--सुख-दुःख-सङ्गादि-रूपम् इत्य् अर्थः।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+यद्य् अपि सत्त्वादयस् त्रयः प्रकृति-संसृष्टात्म-स्वरूपानुबन्धिनः,  
+तथापि प्राचीन-कर्म-वशाद् देहाप्यायन-भूताहार-वैषम्याच् च सत्त्वादयः परस्पर-समुद्भवाभिभव-रूपेण वर्तन्ते।
 
-॥14.10॥ अनन्तर-ग्रन्थस्यासङ्गति-शङ्कां परिहरति -- **देहाकारे**ति। परस्परविरुद्धं यथार्था-‘यथार्थ-ज्ञान--सुख-दुःख-सङ्गादि-रूपम् इत्यर्थः।
-
-उद्भवाभिभवानियम-प्रसङ्ग-परिहाराय भगवद्-अनुग्रह-निग्रह-हेतूनां कर्मणां विषम-विपाक-समयत्वात् तद्-अनुरूपोद्भवाभिभव-प्रवाह उपपद्यत इत्याह - **प्राचीनकर्मवशाद्** इति। 
-
-यथा वात-पित्त-कफानां तत्-तत्-प्रचुरैर् द्रव्यैर् उपचयो वृद्धिः समानैः सर्वेषां विपरीतैर् विपर्ययः \[अष्टाङ्गहृ.सू.स्था.1।15\] इत्यायुर्वेद-विदो वदन्ति। तथाऽत्रापि वक्ष्यमाण-सात्त्विकाद्य्-आहार-भेदाद् इत्य् आह -- **देहाप्यायन-भूताहार-वैषम्याच्** चेति।
-
-ततो देवा अभवन् परासुराः इत्यादि(श्रुति)ष्व् इव भवतिरत्रोद्भव-विषय इत्याह - **उद्रिक्तं वर्तत** इति। रजस्-तमसोर् उद्भूतयोः परिहारार्थम् अयम् उद्भवाभिभवोपदेशः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-14.10 Even though all the three Gunas of Sattva etc., are associated with the nature of the self conjoined with Prakrti in the form of body, yet owing to the dominance of previous Karmas and the differences in the food nourishing the body, Sattva etc., preponderate or are subdued by turn. Sometimes Sattva preponderates prevailing over Rajas and Tamas; sometimes Rajas preponderates prevailing over Tamas and Sattva, and sometimes Tamas preponderates prevailing over Rajas and Sattva. He teaches that this changing preponderance of the Gunas can be inferred from the knowledge of the effects produced by them.
+14.10 Even though all the three Gunas of Sattva etc., are associated with the nature of the self conjoined with Prakrti in the form of body, yet owing to the dominance of previous Karmas and the differences in the food nourishing the body, Sattva etc., preponderate or are subdued by turn.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उद्भवाभिभवानियम-प्रसङ्ग-परिहाराय भगवद्-अनुग्रह-निग्रह-हेतूनां कर्मणां विषम-विपाक-समयत्वात् तद्-अनुरूपोद्भवाभिभव-प्रवाह उपपद्यत इत्याह -- **प्राचीन-कर्म-वशाद्** इति।
+
+> यथा वात-पित्त-कफानां तत्-तत्-प्रचुरैर् द्रव्यैर् उपचयो वृद्धिः समानैः सर्वेषां विपरीतैर् विपर्ययः \[अष्टाङ्गहृ.सू.स्था.1।15\]
+
+इत्यायुर्वेद-विदो वदन्ति।  
+तथाऽत्रापि वक्ष्यमाण-सात्त्विकाद्य्-आहार-भेदाद् इत्य् आह -- **देहाप्यायन-भूताहार-वैषम्याच्** चेति।
+</details>
+</details>
+
+रजस्-तमसी कदाचिद् **अभिभूय सत्त्वम्** उद्रिक्तं वर्तते।  
+तथा तमः-सत्त्वे अभिभूय **रजः** कदाचित्।  
+कदाचिच् च रजः-सत्त्वे अभिभूय **तमः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sometimes Sattva preponderates prevailing over Rajas and Tamas; sometimes Rajas preponderates prevailing over Tamas and Sattva, and sometimes Tamas preponderates prevailing over Rajas and Sattva.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"ततो देवा अभवन् परासुराः" इत्यादि-(श्रुति)ष्व् इव भवतिर् अत्रोद्भव-विषय इत्याह -- **उद्रिक्तं वर्तत** इति।  
+रजस्-तमसोर् उद्भूतयोः परिहारार्थम् अयम् उद्भवाभिभवोपदेशः।
+</details>
+</details>
+
+तच् च कार्योपलब्ध्यैवावगच्छेद् इत्य् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+He teaches that this changing preponderance of the Gunas can be inferred from the knowledge of the effects produced by them.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Overpowering Rajas and Tamas, Bhārata! Satvam prevails; Rajas, similarly, over Satvam and Tamas; and Tamas, over Satvam and Rajas'.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P22]] Sloka 14.10
+
+देहाकारपरिणतायाः  
+देहाकारपरिणतायाः प्रकृतेः  
+प्रकृतेः  
+प्रकृतेः स्वरूपानुबन्धिनःस्  
+वरूपानुबन्धिनःस्  
+वरूपानुबन्धिनः सत्त्वादयो  
+सत्त्वादयो  
+सत्त्वादयो गुणाः  
+गुणाः  
+गुणाः । तेतेतेते च स्वरूपानुसंबन्धित्वेनस्  
+वरूपानुसंबन्धित्वेनस्  
+वरूपानुसंबन्धित्वेन सर्वदा  
+सर्वदा  
+सर्वदा सर्वे  
+सर्वे  
+सर्वे वर्तन्ते  
+वर्तन्ते  
+वर्तन्ते इति  
+इति  
+परस्परविरुद्धं  
+परस्परविरुद्धं कार्यं  
+कार्यं  
+कार्यं कथं  
+कथं  
+कथं जनयन्ति  
+जनयन्ति  
+जनयन्ति इत्यत्राह  
+इत्यत्राह  
+इत्यत्राह –  
+
+The
+
+The प्रकृति  
+प्रकृति  
+प्रकृति whic  
+
+whic which has modified as body, to its essential nature the qualities of satva and others h has modified as body, to its essential nature the qualities of satva and others are related. And those qualities, being related to the body, always follow the nature are related. And those qualities, being related to the body, always follow the nature – meaning
+
+meaning  
+
+they are always present in the body. How can they cause mutually opposed effec they are always present in the body. How can they cause mutually opposed effects at the same ts at the same time is the doubt that is answered now.
+
+This is a very interesting अवतारिका by Bhashyakarar. If all three qualities – satva, rajas and  
+
+tamas starting working at the same time, what happens? They have different effects, mutually opposed to each other. One cause knowledge, one hides it. One leads to knowledge, one leads to action. So do these mutually opposed things happen at the same time as all of them are always present in the body becing the qualities of prakruti which is only modified as body. That is the question answered here.
+
+रजस्तमश्च  
+ाभिभूय  
+ाभिभूय सत्त्वं  
+सत्त्वं  
+सत्त्वं भवति  
+भवति  
+भवति भारत  
+भारत  
+भारत ।  
+रजः  
+रजः सत्त्वं  
+सत्त्वं  
+सत्त्वं तमश्चै  
+व  
+तमश्चै  
+व तमः  
+तमः  
+तमः सत्त्वं  
+सत्त्वं  
+सत्त्वं रजस्तथा  
+रजस्तथा  
+रजस्तथा ।।।।।।।। 10 ॥  
+10 ॥  
+भारत Hey Arjuna, सत्त्वं the quality of satva, रजस्तमश्च  
+ाभिभूय भवति becomes high suppressing the  
+qualities of rajas and tamas. रज: सत्त्वं तम: The quality of Rajas raises suppressing satva and  
+tamas. तथा तम: सत्त्वं रज: In the same way, the quality of tamas becomes prominent suppressing  
+
+satva and rajas.
+
+Page 22 of 53
+
+[[P23]] यद्यपि  
+यद्यपि सत्त्वादयस्त्रयः  
+सत्त्वादयस्त्रयः  
+सत्त्वादयस्त्रयः प्रकृतिसंसृष्टात्मस्वरूपानुबन्धिनः  
+प्रकृतिसंसृष्टात्मस्वरूपानुबन्धिनः  
+प्रकृतिसंसृष्टात्मस्वरूपानुबन्धिनः, , , , तथापि  
+तथापि  
+तथापि प्रचीनकर्मवशा  
+प्रचीनकर्मवशा  
+प्रचीनकर्मवशात्त्त्त् देहाप्यायनभूताहारवैषम्यात्  
+देहाप्यायनभूताहारवैषम्यात्  
+देहाप्यायनभूताहारवैषम्यात् च  
+सत्त्वादयः  
+सत्त्वादयः परस्पर  
+परस्पर  
+परस्पर समुद्भवाभिभवरूपेण  
+समुद्भवाभिभवरूपेण  
+समुद्भवाभिभवरूपेण वर्तन्ते  
+वर्तन्ते  
+वर्तन्ते । रजस्त  
+रजस्त  
+रजस्तमसी  
+मसी  
+मसी कदाचिद्  
+कदाचिद्  
+कदाचिद् अभिभूय  
+अभिभूय  
+अभिभूय सत्त्वम्  
+सत्त्वम्  
+सत्त्वम् उद्रिक्तं  
+उद्रिक्तं  
+उद्रिक्तं वर्तते  
+वर्तते  
+वर्तते । तथा  
+तथा  
+तथा तमःसत्त्वे  
+तमःसत्त्वे  
+अभिभूय  
+अभिभूय रजः  
+रजः  
+रजः कदाचित्  
+कदाचित्  
+कदाचित्, , , , कदाचित्  
+कदाचित्  
+कदाचित् च रजःसत्त्वे  
+रजःसत्त्वे  
+रजःसत्त्वे अभिभूय  
+अभिभूय  
+अभिभूय तमः  
+तमः  
+तमः ।  
+यद्यपि  
+यद्यपि सत्त्वादयस्त्रयः  
+सत्त्वादयस्त्रयः  
+सत्त्वादयस्त्रयः प्रकृतिसंसृष्टात्मस्वरूपानुबन्धिनः  
+प्रकृतिसंसृष्टात्मस्वरूपानुबन्धिनः  
+प्रकृतिसंसृष्टात्मस्वरूपानुबन्धिनः, - Though the three qualities of satva, rajas and  
+
+Though the three qualities of satva, rajas and tamas are always associated wi tamas are always associated with the nature of the Self who is associated with prakruti in the th the nature of the Self who is associated with prakruti in the form of body,
+
+तथापि  
+तथापि प्रचीनकर्मवशात्  
+प्रचीनकर्मवशात्  
+प्रचीनकर्मवशात् देहाप्यायनभूताहारवैषम्यात्  
+देहाप्यायनभूताहारवैषम्यात्  
+देहाप्यायनभूताहारवैषम्यात् च – even then, due to karma of yore and also the  
+
+even then, due to karma of yore and also the variations in food which is nourishing the body,
+
+सत्त्वादयः  
+सत्त्वादयः परस्पर  
+परस्पर  
+परस्पर समुद्भवाभिभव  
+समुद्भवाभिभव  
+समुद्भवाभिभवरूपेण  
+रूपेण  
+रूपेण वर्तन्ते  
+वर्तन्ते  
+वर्तन्ते – the qualities of satva and others are present as  
+
+the qualities of satva and others are present as prominent or subdued mutually.
+
+रजस्तमसी  
+रजस्तमसी कदाचिद्  
+कदाचिद्  
+कदाचिद् अभिभूय  
+अभिभूय  
+अभिभूय सत्त्वम्  
+सत्त्वम्  
+सत्त्वम् उद्रिक्तं  
+उद्रिक्तं  
+उद्रिक्तं वर्तते  
+वर्तते  
+वर्तते – The quality of satva subdues the qualities of rajas and  
+
+The quality of satva subdues the qualities of rajas and tamas and preponderates sometimes.
+
+तथा  
+तथा तमःसत्त्वे  
+तमःसत्त्वे  
+तमःसत्त्वे अभिभूय  
+भिभूय  
+भिभूय रजः  
+रजः  
+रजः कदाचित्  
+कदाचित्  
+कदाचित्,- In the same way sometimes the quality of Rajas becomes  
+
+In the same way sometimes the quality of Rajas becomes prominent suppressing tamas and satva.
+
+कदाचित्  
+कदाचित् च रजःसत्त्वे  
+रजःसत्त्वे  
+रजःसत्त्वे अभिभूय  
+अभिभूय  
+अभिभूय तमः  
+तमः  
+तमः – And sometimes the quality of Tamas becomes prominent  
+
+And sometimes the quality of Tamas becomes prominent subduing the qualities of rajas and satva.
+
+The question is – do all qualities act at the same time and keep producing their effects? The effects being mutually opposed and different, it would lead to lot of confusion. That is clarified here. Only one quality is prominent at any time and the other two are subdued. The next question is – what causes any one of them to become prominent? Though satva, rajas and tamas are always associated with the Atman while being associated with prakruti, even then due to pracheena karma – karmas done earlier, one of them becomes prominent. If one has done good deeds earlier, satva would be prominent and so on. The
+
+second cause is आहार – food that is consumed. If one consumes सात्विक आहार, satva would  
+
+Page 23 of 53 [[P24]] increase. This makes it clear that there is a definite reason for any one of the qualities to be prominent.
+
+The karmas done earlier would lead to Bhagavan’s anugraha or nigraha – grace or punishment. When it is time for those karmas to yield the fruits, they cause increase of satva, rajas or tamas
+
+according to nature of deeds. That is explained as प्राचीनकर्मवशात्.  
+आहारवैषम्याच्च – In the body we can observe that one of kapha, vaata or pitha icreases based on  
+consuming substances which have more of those ingredients. That is told in आयुर्वेद. In the same  
+way consuming food that is सात्विक or राजस or तामस (going to be told later), the समुद्भव, अभिभव of  
+qualities happen. It is said in upanishat – अन्नमयं हि सोम्य मन:. Food affects the mind. So  
+
+consuming good food is important to keep the quality of satva high and that is needed for everyone.
+
+Sloka says – सत्त्वं भवति – here the word भवति is explained as सत्त्वम् उद्रिक्तं वर्तते. So it means it  
+preponderates. It is like ततो देवा अभवन् परासुरा: (यजु. 5-3-3-11).  
+And this teaching of उद्भव-अभिभव is mainly to get rid of rajas and tamas – observes Swamy  
+
+Deshikan.
 </details>
 </details>
 
@@ -67,6 +333,17 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥14.10॥ --,**रजः तमश् च** उभावपि **अभिभूय सत्त्वं भवति** उद्भवति वर्धते  
+यदा; तदा लब्धात्मकं सत्त्वं स्व-कार्यं ज्ञान-सुखादि आरभते हे **भारत।** तथा रजो-गुणः **सत्त्वं तमश् च एव उभा**वपि अभिभूय वर्धते  
+यदा; तदा कर्म तृष्णादि स्व-कार्यम् आरभते।  
+तम आख्यो गुणः **सत्त्वं रजश् च** उभावपि  
+अभिभूय **तथै**व वर्धते यदा; तदा ज्ञानावरणादि स्व-कार्यम् आरभते॥  
+यदा यो गुणः उद्भूतः भवति; तदा तस्य किं लिङ्गम् इति उच्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥14.10॥ --,**रजः तमश्च** उभावपि **अभिभूय सत्त्वं भवति** उद्भवति वर्धते यदा; तदा लब्धात्मकं सत्त्वं स्वकार्यं ज्ञानसुखादि आरभते हे **भारत।** तथा रजोगुणः **सत्त्वं तमश्च एव उभा**वपि अभिभूय वर्धते यदा; तदा कर्म तृष्णादि स्वकार्यम् आरभते। तम आख्यो गुणः **सत्त्वं रजश्च** उभावपि अभिभूय **तथै**व वर्धते यदा; तदा ज्ञानावरणादि स्वकार्यम् आरभते॥ यदा यो गुणः उद्भूतः भवति; तदा तस्य किं लिङ्गमिति उच्यते --,
@@ -111,40 +388,63 @@ preponderates, then what is its indication; This is being answered:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.10॥ सत्त्वादयः कदा स्वस्वकार्ये प्रभवन्तीत्याशङ्क्येतरेतरयोरभिभवे
-सतीत्याह -- **रज इति।** रजस्तमसी अभिभूय सत्त्वं भवति वर्धते। एवं रजोपि
-सत्वतमसी अभिभूय भवति। तथा तमोऽपि सत्त्वरजसी अभिभूय भवतीत्यर्थः।
+॥14.10॥ सत्त्वादयः कदा स्व-स्वकार्ये प्रभवन्तीत्याशङ्क्येतरेतरयोर् अभिभवे
+सतीत्याह -- **रज इति।** रजस्तमसी अभिभूय सत्त्वं भवति वर्धते।  
+एवं रजोपि
+सत्वतमसी अभिभूय भवति।  
+तथा तमो ऽपि सत्त्वरजसी अभिभूय भवतीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.10॥ इतराविरोधेन सत्त्वादयो गुणा युगपदुत्कृष्यन्ते विरोधेन वा क्रमेण
-वेत्यपेक्षायां सत्त्वोत्कर्षार्थिनामितराबिभवार्थं क्रमपक्षमाश्रित्याह --
-रज इति। रजस्तमश्चोभावप्यभिमूय तिरोधाय सत्त्वं भवत्युत्भवति वर्धते यदा
-तदा रजस्तमसोस्तिरोधानदशायां लब्धात्मकं सत्त्वं स्वं कार्यं
-ज्ञानसुखाद्यारभत इति शेषः। भारतेति संबोधयन् भायां ब्रह्मविद्यायां रतेन
-रजस्तमसोस्तिरोधायिका सत्त्ववृद्धिः संपाद्येति द्योतयति। तथा रजोगुणो यदा
-सत्त्वं तमश्चैवोभावभिभूय वर्धते तदा कर्म तृष्णादि स्वं कार्यमारभते। एवं
-तमआख्योऽपि गुणो यदा सत्त्वं रजश्चैवोभावभिभूय वर्धते तदा
-ज्ञानावरणप्रमादादि स्वं कार्यभारभत इत्यर्थः।
+॥14.10॥ इतराविरोधेन सत्त्वादयो गुणा युगपद् उत्कृष्यन्ते विरोधेन वा क्रमेण
+वेत्य् अपेक्षायां सत्त्वोत्कर्षार्थिनामितराबिभवार्थं क्रम् अपक्षमाश्रित्याह --
+रज इति।  
+रजस्तमश्चोभावप्यभिमूय तिरोधाय  
+सत्त्वं भवत्युत्भवति वर्धते यदा
+तदा रजस्-तमसोस्तिरो-धान-दशायां लब्धात्मकं सत्त्वं स्वं कार्यं
+ज्ञान-सुखाद्यारभत इति शेषः।  
+भारतेति संबोधयन् भायां ब्रह्म-विद्यायां रतेन
+रजस्-तमसोस्तिरोधायिका सत्त्व-वृद्धिः संपाद्येति द्योतयति।  
+तथा रजो-गुणो यदा
+सत्त्वं तमश्चैवोभावभिभूय वर्धते  
+तदा कर्म तृष्णादि स्वं कार्यमारभते।  
+एवं
+तमआख्यो ऽपि गुणो यदा सत्त्वं रजश्चैवोभावभिभूय वर्धते तदा
+ज्ञानावरण-प्रमादादि स्वं कार्य-भारभत इत्य् अर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.10॥ उक्तं कार्यं कदा कुर्वन्ति गुणा इत्युच्यते -- रजस्तमश्च
-युगपदुभावपि गुणावभिभूय सत्त्वं भवत्युद्भवति वर्धते यदा तदा स्वकार्यं
-प्रागुक्तमसाधारण्येन करोतीति शेषः। एवं रजोऽपि सत्त्वं तमश्चेति
-गुणद्वयमभिभूयोद्भवति यदा तदा स्वकार्यं प्रागुक्तं करोति। तथा तद्वदेव
-तमोऽपि सत्त्वं रजश्चेत्युभावपि गुणावभिभूय उद्भवति यदा तदा स्वकार्यं
-प्रागुक्तं करोतीत्यर्थः।
+॥14.10॥ उक्तं कार्यं कदा कुर्वन्ति गुणा इत्युच्यते -- रजस्तमश् च
+युगपदुभावपि गुणावभिभूय सत्त्वं भवत्युद्भवति वर्धते यदा तदा स्व-कार्यं
+प्राग् उक्तम् असाधारण्येन करोतीति शेषः।  
+एवं रजो ऽपि सत्त्वं तमश् चेति
+गुण-द्वयम् अभिभूयोद्भवति यदा तदा स्व-कार्यं प्राग् उक्तं करोति।  
+तथा तद्वद् एव
+तमो ऽपि सत्त्वं रजश् चेत्युभावपि गुणावभिभूय उद्भवति यदा तदा स्व-कार्यं
+प्राग् उक्तं करोतीत्यर्थः।
 </details>
-
 
 <details><summary>रामरायः - १०</summary>
 
-रज इति। हे भारत! सत्त्वं कर्तृ , रजस्तमश्चाभिभूय भवति। रजः कर्तृ , सत्त्वं तमश्चाभिभूय भवति। तथा तमः कर्तृ , सत्त्वं रजश्चाभिभूय भवति। यदा, तदा सत्त्वादयः स्वं स्वं कार्यमारभन्त इति वाक्यशेषः। अभिभूय तिरस्कृत्य। उद्भवतीति। ननु प्रागेव सिद्धस्य कथं पुनरुद्भवः? अत आह— वर्धत इति। लब्धात्मकं प्राप्तप्रतिष्ठम्। आरभते जनयति।  
+रज इति।  
+हे भारत! सत्त्वं कर्तृ , रजस्-तमश् चाभिभूय भवति।  
+रजः कर्तृ , सत्त्वं तमश् चाभिभूय भवति।  
+तथा तमः कर्तृ , सत्त्वं रजश् चाभिभूय भवति।  
+यदा, तदा सत्त्वादयः स्वं स्वं कार्यम् आरभन्त इति वाक्य-शेषः।  
+अभिभूय तिरस्-कृत्य।  
+उद्भवतीति।  
+ननु प्राग् एव सिद्धस्य कथं पुनर् उद्भवः? अत आह— वर्धत इति।  
+लब्धात्मकं प्राप्त-प्रतिष्ठम्।  
+आरभते जनयति।  
 
-रामानुजस्तु— सत्त्वादयः प्रकृतिसंसृष्टात्मस्वरूपानुबन्धिन इत्युक्तवान्। तत्तु देहाकारपरिणतप्रकृतिस्वरूपानुबन्धिनः सत्त्वा- दयो गुणा इति। तदीयेनैव वचनेन पराहतम्। न हि प्रकृतिस्वरूपानुबन्धिनो गुणाः प्रकृतिविलक्षणात्मस्वरूपानुबन्धिनो भवितुमर्हन्ति। नाप्यात्मस्वरूपस्य प्रकृतिसंसृष्टत्वमस्ति, असङ्गत्वादात्मनो निरवयवत्वाच्च॥१०॥
+रामानुजस्तु— सत्त्वादयः प्रकृति-संसृष्टात्मस्वरूपानुबन्धिन इत्युक्तवान्।  
+तत्तु देहाकार-परिणत-प्रकृति-स्वरूपानुबन्धिनः सत्त्वा- दयो गुणा इति।  
+तदीयेनैव वचनेन पराहतम्।  
+न हि प्रकृति-स्वरूपानुबन्धिनो गुणाः प्रकृति-विलक्षणात्मस्वरूपानुबन्धिनो भवितुम् अर्हन्ति।  
+नाप्यात्मस्वरूपस्य प्रकृति-संसृष्टत्वम् अस्ति,  
+असङ्गत्वाद् आत्मनो निरवयवत्वाच् च॥१०॥
 
 [[७५०]]
 </details>
@@ -156,14 +456,30 @@ Sattva arises, O Bhârata, predominating over Rajas and Tamas; and Rajas, over S
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-रज इति । प्राण्यदृष्टेन सुखे साध्ये सति रजः रजोगुणं तमः तमोगुणं चाभिभूय ह्रस्वीकृत्य सत्त्वं स्वमुत्कृष्टं भवति । गुणद्वयमङ्गीकृत्य स्वयमङ्गीभूय स्वकार्यं करोतीत्यर्थः । कर्मणि साध्ये सति सत्त्वं तमश्चाभिभूयैव रजोगुण उत्कृष्टो भवति । गुणद्वयमङ्गीकृत्य स्वयमङ्गीभूय स्वकार्यं करोतीत्यर्थः । तथा ज्ञानावणे साध्ये सति रजः सत्त्वं चाभिभूय तमः स्वयमुत्कृष्टं भवति । तद्द्वयमङ्गीकृत्य स्वयमङ्गीभूय स्वकार्यं करोतीत्यर्थः ।  
-ननु सत्त्वादिगुणानां ह्रासो वृद्धिश्च कथं केन लिङ्गेन ज्ञायते, ज्ञाते खलु तदुत्कर्षे तदुपशमाय यतितुं शक्यते नाज्ञात इत्याकाङ्क्षायामाह-
+रज इति ।  
+प्राण्यदृष्टेन सुखे साध्ये सति रजः रजो-गुणं तमः तमो-गुणं चाभिभूय ह्रस्वीकृत्य सत्त्वं स्वम् उत्कृष्टं भवति ।  
+गुण-द्वयम् अङ्गीकृत्य स्वयम् अङ्गीभूय स्व-कार्यं करोतीत्यर्थः ।  
+कर्मणि साध्ये सति सत्त्वं तमश्चाभिभूयैव रजो-गुण उत्कृष्टो भवति ।  
+गुण-द्वयम् अङ्गीकृत्य स्वयम् अङ्गीभूय स्व-कार्यं करोतीत्यर्थः ।  
+तथा ज्ञानावणे साध्ये सति रजः सत्त्वं चाभिभूय तमः स्वयम् उत्कृष्टं भवति ।  
+तद् द्वयम् अङ्गीकृत्य स्वयम् अङ्गीभूय स्व-कार्यं करोतीत्यर्थः ।  
+ननु सत्त्वादि-गुणानां ह्रासो वृद्धिश् च कथं केन लिङ्गेन ज्ञायते, ज्ञाते खलु तद् उत्कर्षे  
+तद् उपशमाय यतितुं शक्यते नाज्ञात इत्याकाङ्क्षायामाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-रज इति । हे भारत ! सत्त्वं सत्त्वगुणः रजस्तमश्चेति गुणद्वयमभिभूय तिरस्कृत्य प्राण्यदृष्टवशात् भवति । ततः स्वकार्यसुखादौ पुरुषं संयोजयति । सत्त्वं तमश्चेति गुणद्वयमभिभूय रजो ऽपि भवति । ततः स्वकार्यतृष्णाऽऽदौ सञ्जयति । सत्त्वं रजश्चेति गुणद्वयमभिभूय तमो ऽपि भवति उद्रिक्तं भवति । ततः स्वकार्यप्रमादालस्यादौ सञ्जयति ।  
+रज इति ।  
+हे भारत ! सत्त्वं सत्त्व-गुणः रजस्-तमश् चेति  
+गुण-द्वयम् अभिभूय तिरस्-कृत्य प्राण्यदृष्ट-वशात् भवति ।  
+ततः स्व-कार्य-सुखादौ पुरुषं संयोजयति ।  
+सत्त्वं तमश् चेति गुण-द्वयम् अभिभूय रजो ऽपि भवति ।  
+ततः स्व-कार्य-तृष्णाऽऽदौ सञ्जयति ।  
+सत्त्वं रजश् चेति गुण-द्वयम् अभिभूय  
+तमो ऽपि भवति उद्रिक्तं भवति ।  
+ततः स्व-कार्य-प्रमादालस्यादौ सञ्जयति ।  
 इदानीं सत्त्वादीनां लिङ्गानि दर्शयति—सर्वद्वारेष्विति त्रिभिः ।
+</details>
 </details>
 </details>
 
@@ -392,3 +708,17 @@ Passion and darkness being repressed, goodness stands, O descendant of Bharata! 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P69]] SLOKAM 10  
+रजस्तमश्चाभिभूय सत्त्वं भवति भारत।  
+रजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा॥  
+raja: tama: ca abhibhUya sattvam bhavati bhArata ।  
+raja: sattvam tama: ca eva tama: sattvam raja: tathA ॥  
+Meaning:  
+
+sattva overpowers rajas and tamas (at times) and rajas overpowers sattva and tamas while tamas overpowers sattva and rajas.
+
+Comments: These three guNAs are present in everyone and at different times each one of them subdues the others and becomes predominant depending on the previous karma and the present way of life. As they are mutually opposed to each other an individual is under the influence of only one of the guNAs at a time. When he is exhibiting the tendency of sattva, the rajas and tamas are subdued and become unmanifest. Similarly it is the case with other two guNAs. It is advised to cultivate sattva and subdue rajas and tamas for spiritual progress. For this one must know how they manifest. This is explained in the next three slokAs.
+</details>

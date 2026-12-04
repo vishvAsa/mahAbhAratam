@@ -16,9 +16,17 @@ title = "14 सर्वमेतदृतम् मन्ये"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सर्वमेतदृतं मन्ये यन्मां वदसि केशव।  
 न हि ते भगवन् व्यक्तिं विदुर्देवा न दानवाः॥10.14॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+सर्वमेतदृतं मन्ये यन्मे वदसि केशव।  
+न हि ते भगवन् व्यक्तिं विदुर्देवा महर्षयः॥10.14॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,242 @@ title = "14 सर्वमेतदृतम् मन्ये"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.14॥ अतः **सर्वम् एतद्** यथावस्थितवस्तुकथनं **मन्ये** न प्रशंसाद्यभिप्रायम्। यद् मां प्रत्य् अनन्यसाधारणम् अनवधिकातिशयं स्वाभाविकं तव ऐश्वर्यं कल्याणगुणगणानन्त्यं च वदसि। अतो भगवन् निरतिशयज्ञानशक्तिबलैश्वर्यवीर्यतेजसां निधे **ते व्यक्तिं** व्यञ्जनप्रकारं न हि परिमितज्ञाना **देवा दानवाः** च **विदुः।**
-</details>
+॥10.14॥ अतः **सर्वम् एतद्** यथावस्थित-वस्तु-कथनं **मन्ये**, न प्रशंसाद्य्-अभिप्रायम् —  
+यन् मां प्रत्य् अनन्य-साधारणम् अनवधिकातिशयं स्वाभाविकं तवैश्वर्यं कल्याण-गुण-गणानन्त्यं च वदसि।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥10.14॥ सङ्गत्यर्थमाह -- अत इति। आप्ततमैराम्नायैर्महर्षिभिर्भवतापि चोक्तत्वादिति भावः। ऋतं मन्ये इत्यस्याभिप्रेतमाहन प्रशंसाद्यभिप्रायमिति। अन्येषु हि तद्गुणारोपणेन प्रशंसेत्यभिप्रायः। माम् इत्यनेनशिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम् \[2।7\] इत्यादिकमभिप्रेतम्। वदिरिह शिष्टमनुवदन्नत्र शास्यर्थे वर्तमाने द्विकर्मकः। एवं शिष्टस्यानुभाषणं शासनविशेषप्राधान्यार्थम्। अनन्यसाधारणमनवधिकातिशयमिति विशेषणाभ्यां समाधिकराहित्यम्;स्वाभाविकमित्यनन्याधीनत्वं विवक्षितम्। अतो न विदुरित्यर्थः। ज्ञानशक्तिबलैश्वर्यवीर्यतेजांस्यशेषतः। भगवच्छब्दवाच्यानि विना हेयैर्गुणादिभिः \[वि.पु.6।5।79\] इति भगवत्पराशरवचनानुसारेण देवादिभिरवेद्यत्वाय भगवच्छब्दार्थं दर्शयति -- निरतिशयज्ञानेत्यादिना। व्यक्तिशब्दोऽत्रकिमात्मिकैवैषा भगवतो व्यक्ति इत्यादिष्विव न विग्रहादिपरः; अप्रसक्तत्वात् अनन्तरं चापृच्छ्यमानत्वात्। अतोवक्तुमर्हस्यशेषेण \[10।16\] इत्यनन्तरं विवक्षोःअन्ये त्वत्प्रतिपादनप्रकारमपि न जानन्ति; किं पुनः प्रत्यक्षादिवत्प्रकाशनम् इत्ययमर्थोऽपेक्षितत्वात्स्वीकार्य इत्यभिप्रायेणाह -- व्यञ्जनप्रकारमिति। अक्षरक्षरयोर्व्यक्तिमिच्छाम्यरिनिषूदन। उपलब्धुम् इतिवत्। परिमितज्ञाना इति शब्दतात्पर्योक्तिः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.14 Therefore, I deem all this to be a statement of facts as they are in reality, and not merely an exaggeration - all this which You tell me of Your sovereign glory and infinite auspicious attributes which are unie, unbounded, unsurpassed and natural. Therefore, O Lord, O Treasure of unsurpassed knowledge, power, strength, sovereignty, valour and radiance! - neither the gods nor the demons who possess limited knowledge know 'Your manifestation', the way in which You manifest Yourself.
+Therefore, I deem all this to be a statement of facts as they are in reality, and not merely an exaggeration - all this which You tell me of Your sovereign glory and infinite auspicious attributes which are unie, unbounded, unsurpassed and natural.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सङ्गत्यर्थम् आह -- **अत** इति।  
+आप्ततमैर् आम्नायैर् महर्षिभिर् भवतापि चोक्तत्वाद् इति भावः।  
+**ऋतं मन्ये** इत्य् अस्याभिप्रेतम् आह -- **न प्रशंसाद्य्-अभिप्रायम्** इति।  
+अन्येषु हि तद्-गुणारोपणेन प्रशंसेत्य् अभिप्रायः।  
+
+**माम्** इत्य् अनेन "शिष्यस् ते ऽहं शाधि मां त्वां प्रपन्नम्" \[2।7\] इत्यादिकम् अभिप्रेतम्।  
+वदिर् इह शिष्टम् अनुवदन्न् अत्र शास्य्-अर्थे वर्तमाने द्वि-कर्मकः।  
+एवं शिष्टस्यानुभाषणं शासन-विशेष-प्राधान्यार्थम्।  
+**अनन्य-साधारणम् अनवधिकातिशयम्** इति विशेषणाभ्यां समाधिक-राहित्यम्;  
+**स्वाभाविकम्** इत्य् अनन्याधीनत्वं विवक्षितम्।
+</details>
+</details>
+
+अतो भगवन् निरतिशय-ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजसां निधे,  
+**ते व्यक्तिं** व्यञ्जन-प्रकारं न हि परिमित-ज्ञाना **देवा दानवाश्** च **विदुः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, O Lord, O Treasure of unsurpassed knowledge, power, strength, sovereignty, valour and radiance! - neither the gods nor the demons who possess limited knowledge know 'Your manifestation', the way in which You manifest Yourself.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अतो न विदुर् इत्य् अर्थः।
+
+> ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजांस्य् अशेषतः।  
+> भगवच्-छब्द-वाच्यानि विना हेयैर् गुणादिभिः॥ \[वि.पु.6।5।79\]
+
+इति भगवत्-पराशर-वचनानुसारेण देवादिभिर् अवेद्यत्वाय भगवच्-छब्दार्थं दर्शयति -- **निरतिशय-ज्ञाने**त्यादिना।  
+
+व्यक्ति-शब्दो ऽत्र "किमात्मिकैवैषा भगवतो व्यक्ति" इत्यादिष्व् इव न विग्रहादि-परः;  
+अप्रसक्तत्वाद् अनन्तरं चापृच्छ्यमानत्वात्।  
+अतो "वक्तुम् अर्हस्य् अशेषेण" \[10।16\] इत्य् अनन्तरं विवक्षोर्  
+"अन्ये त्वत्-प्रतिपादन-प्रकारम् अपि न जानन्ति; किं पुनः प्रत्यक्षादिवत् प्रकाशनम्"  
+इत्य् अयम् अर्थो ऽपेक्षितत्वात् स्वीकार्य इत्य् अभिप्रायेणाह -- **व्यञ्जन-प्रकारम्** इति।  
+"अक्षर-क्षरयोर् व्यक्तिम् इच्छाम्य् अरि-निषूदन। उपलब्धुम्" इतिवत्।  
+**परिमित-ज्ञाना** इति शब्द-तात्पर्योक्तिः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘All that thou tellest Me, Keṣava! I take to be true, for neither the Devas nor the Dānavas, Lord! understand Thy manifestations.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P35]] Sloka 10.14 10.14
+
+सर्वमेतदृतं  
+सर्वमेतदृतं मन्ये  
+मन्ये  
+मन्ये यन्मां  
+यन्मां  
+यन्मां वदसि  
+वदसि  
+वदसि केशव  
+केशव  
+केशव ।  
+न हि  
+हि  
+हि तेतेतेते भगवन्व्य  
+क्ति  
+भगवन्व्य  
+क्ति विदुर्देवा  
+विदुर्देवा  
+विदुर्देवा न दानवाः  
+दानवाः  
+दानवाः ।।।।।।।। 14 ॥  
+14 ॥  
+केशव Hey Keshava, यत् मां वदसि whatever you are telling me एतत् सर्वम् all these ऋतं मन्ये I believe  
+as true. भगवन् Hey Bhagavan, ते व्य  
+क्ति the mode of your manifestation देवा: न विदु: the Gods to not  
+know. दानवा: न Even the Danavas do not know.  
+अतः  
+अतः सर्वम्  
+सर्वम्  
+सर्वम् एत  
+एत  
+एतत्त्त्त् यथावस्थितवस्तुकथनं  
+यथावस्थितवस्तुकथनं  
+यथावस्थितवस्तुकथनं मन्ये  
+मन्ये  
+मन्ये, न प्रशंसाद्यभि  
+प्रशंसाद्यभि  
+प्रशंसाद्यभिप्रायम्  
+प्रायम्  
+प्रायम् । यन्मां  
+न्मां  
+न्मां प्रति  
+प्रति  
+प्रति अनन्यसाधारणम्  
+अनन्यसाधारणम्  
+अनन्यसाधारणम् अनवधिकातिशयं  
+अनवधिकातिशयं  
+अनवधिकातिशयं स्  
+वाभाविकंस्  
+वाभाविकं तव  
+तव  
+तव ऐश्वर्यं  
+श्वर्यं  
+श्वर्यं कल्याणगुणानन्त्यं  
+कल्याणगुणानन्त्यं  
+कल्याणगुणानन्त्यं च वदसि  
+वदसि  
+वदसि । अतो  
+अतो  
+अतो भगवन्  
+भगवन्  
+भगवन् - निरतिशय  
+निरतिशय  
+निरतिशय ज्ञानशक्तिबलैश्वर्यवीर्यतेजसां  
+ज्ञानशक्तिबलैश्वर्यवीर्यतेजसां  
+ज्ञानशक्तिबलैश्वर्यवीर्यतेजसां निधे  
+निधे  
+निधे, तेतेतेते व्य  
+क्तिव्य  
+क्ति – व्य  
+ञ्जनप्रकारंव्य  
+ञ्जनप्रकारं; न हि  
+हि  
+हि परिमितज्ञाना  
+परिमितज्ञाना  
+परिमितज्ञाना देवा  
+देवा  
+देवा दानवाः  
+दानवाः  
+दानवाः च विदुः  
+विदुः  
+विदुः ।  
+अतः  
+अतः सर्वम्  
+सर्वम्  
+सर्वम् एतत्  
+एतत्  
+एतत् यथावस्थितवस्तु  
+यथावस्थितवस्तु  
+यथावस्थितवस्तुकथनं  
+कथनं  
+कथनं मन्ये  
+मन्ये  
+मन्ये, , , , न प्रशंसाद्यभिप्रायम्  
+प्रशंसाद्यभिप्रायम्  
+प्रशंसाद्यभिप्रायम् । यन्मां  
+यन्मां  
+यन्मां प्रति  
+प्रति  
+प्रति अनन्यसाधारणम्  
+अनन्यसाधारणम्  
+अनन्यसाधारणम् अनवधिकातिशयं  
+अनवधिकातिशयं  
+अनवधिकातिशयं स्  
+वाभाविकंस्  
+वाभाविकं तव  
+तव  
+तव ऐश्वर्यं  
+ऐश्वर्यं  
+ऐश्वर्यं कल्याणगुणानन्त्यं  
+कल्याणगुणानन्त्यं  
+कल्याणगुणानन्त्यं च वदसि  
+वदसि  
+वदसि - For that reason, whatever you are telling ME such as  
+
+For that reason, whatever you are telling ME such as it is unique to yourself and not found in anyone else, is excellence unsurp it is unique to yourself and not found in anyone else, is excellence unsurpassed, your assed, your sovereignty is natural to you and your auspicious qualities are infinite, all these I believe is about reality told as it is and not told for praising oneself or other reasons.
+
+अतो  
+अतो भगवन्  
+भगवन्  
+भगवन् - निरतिशय  
+निरतिशय  
+निरतिशय ज्ञानशक्तिबलैश्वर्यवीर्यतेजसां  
+ज्ञानशक्तिबलैश्वर्यवीर्यतेजसां  
+ज्ञानशक्तिबलैश्वर्यवीर्यतेजसां निधे  
+निधे  
+निधे, , , , तेतेतेते व्य  
+क्तिव्य  
+क्ति – व्य  
+ञ्जनप्रकारंव्य  
+ञ्जनप्रकारं; ; ; ; न हि  
+हि  
+हि परिमितज्ञाना  
+परिमितज्ञाना  
+परिमितज्ञाना देवा  
+देवा  
+देवा दानवाः  
+दानवाः  
+च विदुः  
+विदुः  
+विदुः – So hey Bhagavan, who is an abode to unsurpassed knowledge, power,  
+
+So hey Bhagavan, who is an abode to unsurpassed knowledge, power, So hey Bhagavan, who is an abode to unsurpassed knowledge, power, strength, strength, Page 35 of 77 [[P36]] sovereignty, valour and radiance, neither Gods nor demons who possess limited knowledge know your manifestation know your manifestation – the wa the wa the way in which you manifest Yourself.
+
+y in which you manifest Yourself.
+
+अत: - Means because it is told as such by Vedas which are most dear आप्ततम, and by ऋषिs and  
+
+by Your own Self.
+
+ऋतं मन्ये – All that is told not as mere praise. Mere praising is superimposing others qualities on  
+someone who does not have them. But this is real स्तोत्र. It is told by Sri Kurattalwar in Sristava –  
+स्त्रोत्रं नाम किं आमनन्ति कवय: यद्यन्यदीयान् गुणान् अन्यत्र त्वसतोधिरोप्य फणिति: सा तर्हि वन्ध्या त्वयि सम्यक्  
+सत्यगुणाभिवर्णनम् अथो ब्रूयु:. Stotra is गुणिनिष्ठगुणाभिधानम् it is said.  
+यत् माम् वदसि – Here माम् indicates me who has surrendered unto you – Arjuna said शिष्यस्तेऽहं  
+शाधि मां प्रपन्नम्.  
+अनन्यसाधारणम् अनवधिकातिशयम् – These two attributes show that there is no one equal to or  
+superior to Bhagavan. The adjective स्वाभाविकम् indicates that he is the Supreme Lord and is  
+अनन्याधीन - not subordinated to anyone. व्य  
+क्तिम् – Some places this may mean विग्रहविशेष but here it does not mean so. Even later here  
+that is not what is enquired into. Arjuna says वक्तुमर्हसि अशेषेण later – that is explained as व्य  
+ञ्जनप्रकारम् – HIS wonderful mode of manifestation. When others do not even know how to  
+
+describe your nature, how can they know about the way of your manifestations? Is the bhaava.
+
+So as told in Mokshadharma अक्षरक्षरयो: व्य  
+क्तिम् इच्छाम्यरिनिषूदन (मो.ध. 308-2) – this indicates  
+Bhagavan’s अभिव्य  
+क्तिप्रकार the way in which HE manifests HIMSELF. That cannot be known by  
+
+anyone.
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +278,12 @@ title = "14 सर्वमेतदृतम् मन्ये"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/14_sarvametadRtam_ma.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.14॥ --,**सर्वमेतत्** यथोक्तम् ऋषिभिः त्वया च एतत् **ऋतं** सत्यमेव **मन्ये; यत् मां** प्रति **वदसि** भाषसे **हे केशव।** न **हि ते** तव **भगवन्,**व्यक्तिं **प्रभवं** विदुः **न** देवाः; न दानवाः**॥ यतः त्वं देवादीनाम् आदिः; अतः --,**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.14॥ --,**सर्वमेतत्** यथोक्तम् ऋषिभिः त्वया च एतत् **ऋतं** सत्यमेव **मन्ये; यत् मां** प्रति **वदसि** भाषसे **हे केशव।** न **हि ते** तव **भगवन्,**व्यक्तिं **प्रभवं** विदुः **न** देवाः; न दानवाः**॥ यतः त्वं देवादीनाम् आदिः; अतः --,**
@@ -77,12 +309,12 @@ the gods and others, therefore,
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.14॥ ऋषिभिस्त्वया चोक्तत्वादुक्तं सर्वं सत्यमेवेति मम मनीषेत्याह --
-**सर्वमिति।** किं तदित्याशङ्क्यात्मरूपमित्याह -- **यन्मामिति।**
+॥10.14॥ ऋषिभिस् त्वया चोक्तत्वाद् उक्तं सर्वं सत्यम् एवेति मम मनीषेत्याह --
+**सर्वम् इति।** किं तद् इत्य् आशङ्क्यात्म-रूपम् इत्याह -- **यन्मामिति।**
 देवादिभिः सर्वैरुच्यमानतया त्वद्रूपे
-विशिष्टवक्तृग्रहणमनर्थकमित्याशङ्क्याह -- **नहीति।** प्रभवो नाम प्रभावो
-निरुपाधिकस्वभावः; यदा देवादीनामपि दुर्विज्ञेयं तव रूपं तदा का कथा
-मनुष्याणामित्यर्थः।
+विशिष्ट-वक्तृ-ग्रहणमनर्थकमित्याशङ्क्याह -- **नहीति।** प्रभवो नाम प्रभावो
+निरुपाधिक-स्वभावः; यदा देवादीनाम् अपि दुर्विज्ञेयं तव रूपं तदा का कथा
+मनुष्याणाम् इत्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -92,29 +324,41 @@ the gods and others, therefore,
 
 <details><summary>धनपतिः</summary>
 
-॥10.14॥ एतस्सर्वं सत्यं मन्ये यन्भां वदसि केशव
-ब्रह्मादीन्प्रत्यन्तर्यामितया गच्छतीति सः तस्य संबोधनं हे केशवेति।
-ब्रह्मदिमुखेनापि त्वमेव वदसीति भावः। हि यस्मात्त तव व्यक्तिं प्रभावं
-देवा न विदुःऐश्वर्यस्य समग्रस्य धर्मस्य यशसः श्रियः। वैराग्यस्य च
-ज्ञानस्य षण्णां भग इदीङ्गना इत्युक्तो भगवांस्तत्वमेव स्वप्रभावं कथयितुं
-समर्थोऽसि नत्वन्यः स्वसामर्थ्येनेति सूचयन्नाह -- हे भगवनन्निति।
+॥10.14॥ एतस् सर्वं सत्यं मन्ये यन् भां वदसि केशव
+ब्रह्मादीन् प्रत्यन्तर्यामितया गच्छतीति सः तस्य संबोधनं हे केशवेति।
+ब्रह्मदिमुखेनापि त्वम् एव वदसीति भावः।  
+हि यस्मात्त तव व्यक्तिं प्रभावं
+देवा न विदुःऐश्वर्यस्य समग्रस्य धर्मस्य यशसः श्रियः।  
+वैराग्यस्य च
+ज्ञानस्य षण्णां भग इदीङ्गना इत्य् उक्तो भगवांस्तत्वम् एव स्व-प्रभावं कथयितुं
+समर्थो ऽसि नत्वन्यः स्व-सामर्थ्येनेति सूचयन्नाह -- हे भगवनन्निति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.14॥ सर्वमेतदुक्तमृषिभिश्च त्वया च तदृतं सत्यमेवाहं मन्ये यन्मां
-प्रति वदसि केशव। नहि त्वद्वचसि मम कुत्राप्यप्रामाण्यशङ्का। तच्च
-सर्वज्ञत्वात्त्वं जानासीति केशौ ब्रह्मरुद्रौ सर्वेशावप्यनुकम्प्यतया
-वात्यवगच्छतीति व्युत्पत्तिमाश्रित्य निरतिशयैश्वर्यप्रतिपादकेन केशवपदेन
-सूचितम्। अतो यदुक्तंन मे विदुः सुरगणाः प्रभवं न महर्षयः इत्यादि तत्तथैव
--- हि यस्मात् हे भगवन् समग्रैश्वर्यादिसंपन्न; ते तव व्यक्तिं प्रभावं
-ज्ञानातिशयशालिनोऽपि देवा न विदुर्नापि दानवा न महर्षय इत्यपि द्रष्टव्यम्।
+॥10.14॥ सर्वम् एतदुक्तमृषिभिश् च त्वया च तद् ऋतं सत्यमेवाहं मन्ये यन् मां
+प्रति वदसि केशव।  
+नहि त्वद्वचसि मम कुत्राप्य् अप्रामाण्य-शङ्का।  
+तच् च
+सर्वज्ञत्वात्त्वं जानासीति केशौ ब्रह्म-रुद्रौ  
+सर्वेशावप्य् अनुकम्प्यतया
+वात्य्-अवगच्छतीति व्युत्पत्तिम् आश्रित्य  
+निरतिशयैश्वर्य-प्रतिपादकेन केशवपदेन
+सूचितम्।  
+अतो यद् उक्तं न मे विदुः सुर-गणाः प्रभवं न महर्षयः इत्यादि तत् तथैव
+-- हि यस्मात् हे भगवन् समग्रैश्वर्यादि-संपन्न; ते तव व्यक्तिं प्रभावं
+ज्ञानातिशय-शालिनो ऽपि देवा न विदुर्नापि दानवा  
+न महर्षय इत्य् अपि द्रष्टव्यम्।
 </details>
-
 
 <details><summary>रामरायः - १४</summary>
 
-सर्वमिति। हे केशव! त्वं मां प्रति यद् वदसि, तदेतत् सर्वमृतं मन्ये। हे भगवन् ! देवाः दानवाश्च ते व्यक्तिं न विदुर्हि। हिः प्रसिद्धौ। प्रभवम् आदिं न विदुः। तवानादित्वेन आदेरभावादिति भावः॥१४॥
+सर्वम् इति।  
+हे केशव! त्वं मां प्रति यद् वदसि, तद् एतत् सर्वमृतं मन्ये।  
+हे भगवन् ! देवाः दानवाश् च ते व्यक्तिं न विदुर् हि।  
+हिः प्रसिद्धौ।  
+प्रभवम् आदिं न विदुः।  
+तवानादित्वेन आदेर् अभावाद् इति भावः॥१४॥
 
 [[५०३]]
 </details>
@@ -126,14 +370,21 @@ I believe to be true all this which Thou sayest to me; for neither the Gods nor 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-सर्वमिति । हे केशव, ‘बहूनि मे व्यतीतानि’ इति, ‘मत्तः परतरं नान्यत्’ इति, ‘न मे विदुः सुरगणाः’ इति, ‘महर्षयः सप्त पूर्वे’ इति च मां प्रति यद्वदसि तदेतत्सर्वमहमृतं सत्यमेव मन्ये । परमात्मत्वात्परमेश्वरत्ववेदनकारणत्वाच्च तव वचनं यथार्थमित्येव वा धारय इत्यर्थः । हि यस्मात्कारणाद्देवा दानवाश्चार्वाचीनास्तस्मात्ते व्यक्तिं व्यज्यते सर्वमस्या इति व्यञ्जयतीति वा व्यक्तिस्तां तव स्वरूपमैश्वरमचिन्त्यमनन्तवैभवमप्रमेयप्रभावमनाद्यन्तं देवाः सर्वज्ञा अपीन्द्रादयो न विदुः दानवा मध्वादयोऽपि न विदुस्ततोऽर्वाचीनाः किंचिज्ज्ञा मनुष्या न विदुरिति किमु वक्तव्यमित्यर्थः ।  
+सर्वमिति । हे केशव, ऽबहूनि मे व्यतीतानिऽ इति, ऽमत्तः परतरं नान्यत्ऽ इति, ऽन मे विदुः सुरगणाःऽ इति, ऽमहर्षयः सप्त पूर्वेऽ इति च मां प्रति यद्वदसि तदेतत्सर्वमहमृतं सत्यमेव मन्ये । परमात्मत्वात्परमेश्वरत्ववेदनकारणत्वाच्च तव वचनं यथार्थमित्येव वा धारय इत्यर्थः । हि यस्मात्कारणाद्देवा दानवाश्चार्वाचीनास्तस्मात्ते व्यक्तिं व्यज्यते सर्वमस्या इति व्यञ्जयतीति वा व्यक्तिस्तां तव स्वरूपमैश्वरमचिन्त्यमनन्तवैभवमप्रमेयप्रभावमनाद्यन्तं देवाः सर्वज्ञा अपीन्द्रादयो न विदुः दानवा मध्वादयोऽपि न विदुस्ततोऽर्वाचीनाः किंचिज्ज्ञा मनुष्या न विदुरिति किमु वक्तव्यमित्यर्थः ।  
 यस्मात्त्वं देवऋष्यादीनामादिस्तस्मात्स्वयमेवात्मानं जानासीत्याह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-सर्वमिति । हे केशव ! पुरुषं शाश्वतमित्यादिमहर्षिपूगवाक्यतः परं ब्रह्मेत्यादि मदुक्तममृतं सत्यं मन्ये ; ’ न मे विदुः सुरगणाः प्रभवं न महर्षयः’ इति यन्मां प्रति कृपया त्वं वदसि तत्सर्वमप्यृतं मन्य इत्याह— न हीति । हे भगवन् ! देवा ब्रह्मादयो ऽपि ते तव व्यक्तिमस्मदनुग्रहार्थमियमभिव्यक्तिरिति न विदुः । तथा दानवा अपि अस्मद्दौरात्म्योत्पाटनेन सन्मार्गे नियोजयितुमिति न विदुरेव । हिशब्दो ऽवधारणार्थः ।  
-यतस्त्वद्रूपं देवादीनामपि दुर्विज्ञेयमतः त्वमेव जानासीत्याह—
+सर्वम् इति ।  
+हे केशव ! पुरुषं शाश्वतमित्यादि-महर्षि-पूग-वाक्यतः परं ब्रह्मेत्यादि मद्-उक्तम् अमृतं सत्यं मन्ये ; ऽ न मे विदुः  
+सुर-गणाः प्रभवं न महर्षयःऽ इति यन् मां प्रति कृपया त्वं वदसि  
+तत् सर्वम् अप्य् ऋतं मन्य इत्याह— न हीति ।  
+हे भगवन् ! देवा ब्रह्मादयो ऽपि ते तव व्यक्तिम् अस्मद्-अनुग्रहार्थम् इयम् अभिव्यक्तिर् इति न विदुः ।  
+तथा दानवा अपि अस्मद्-दौरात्म्योत् पाटनेन सन्मार्गे नियोजयितुम् इति न विदुर् एव ।  
+हि शब्दो ऽवधारणार्थः ।  
+यतस् त्वद्-रूपं देवादीनाम् अपि दुर्विज्ञेयम् अतः त्वम् एव जानासीत्याह—
+</details>
 </details>
 </details>
 
@@ -355,3 +606,35 @@ And so, too, you tell me yourself, O Kesava! I believe all this that you tell me
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P161]] SLOKAM 14  
+सर्वमेतदृतं मन्ये यन्मां वदसि केशव।  
+न हि ते भगवन्व्यक्तिं विदुर्देवा न दानवाः॥  
+sarvam etat rtam manye yat mAm vadasi keSava ।  
+na hi te bhagavan vyaktim vidu: devA: na dAnavA: ॥  
+Meaning:  
+
+I believe that all this what you say is true. Your manifestation is not known by devAs or asurAs.
+
+Comments: Arjuna is impressed with the divinity of KrshNa now, a far cry from saying,'aparam bhavato janma param janma vivasvata:' (BG.4-4), "You were born after the Sun and how could you have instructed him on this yoga?" and extols His greatness.
+
+He says, "The rshis like nArada and VyAsa proclaim that You are the Supreme Brahman, Supreme light and Supreme Sanctifier, eternal Divine Person, Primal Lord, unborn and all-pervading and You Yourself has told me so now. So I am convinced that all You have said is true and Your glory is not known even to devAs or asurAs". nArada is the devarshi known to all. asita was the son of kASyapa and devala was his son. Together with VyAsa, all of them are brahmaj~nAnis and hence clubbed together.
+
+Arjuna addresses KrshNa as bhagavan and keSava. In the light of what is said in the previous two slokAs, the word keSava here means that He is the Supreme Brahman indeed as the word keSava is split as ka=Brahma, a=Vishnu and ISa=Siva and denotes that the Lord nArAyaNa, synonymous with the [[P162]] Brahman of the Upanishads whose manifested powers of creation, sustenance and annihilation are personified as Brahma, VishNu and Siva. The word bhagavan means the Lord and the meaning of it is bhagA: asya asti iti bhagavAn. He word bhaga denotes six qualities, namely aiSvarya, Supreme power, yaSas (fame), SrI (Glory), j~nAna and vairAgya. Also known as bhalam, dharmam, aiSvaryam, vIryam, vairAgyam, and tejas.
+
+ऐश्वर्यस्य समग्रस्य वीर्यस्य यशसश्श्रियः।  
+ज्ञानवैराग्ययोश्चैव षण्णां भग इतीरणा॥  
+aiSvaryasya samagrasya vIryasya yaSasa: Sriya: ।  
+j~nAna vairAgyaya: ca eva shaNNAm bhaga itIraNA ॥  
+
+---VishNupurANam 6.5.74 This word is also used for brahmaj~nAnis such as bhagavAn VyAsa:, bhagavAn Suka: etc, in laudatory terms. The Lord is bhagavAn also, because He does creation, sustenance and annihilation and also knows the origination and destruction of all beings and their knowledge and ignorance according to what is said in the VishNupurANam.
+
+उत्पत्तिं प्रलयं चैव भूतानामागतिं गतिम्।  
+वेत्ति विद्यामविद्यां च स वाच्यो भगवानिति॥  
+utpattim pralayam ca eva bhUtAnAm agatim gatim ।  
+vetti vidyAm avidyAm ca sa vAcyo bhagavAn iti ॥  
+
+---VishNupurANam 6.5.78
+</details>

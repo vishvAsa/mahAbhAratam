@@ -16,9 +16,11 @@ title = "46 यदि मामप्रतीकारमशस्त्रम�
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः।  
 धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्॥1.46॥
+</details>
 </details>
 
 </div>
@@ -26,7 +28,7 @@ title = "46 यदि मामप्रतीकारमशस्त्रम�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.46॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>
@@ -52,6 +54,7 @@ Immense benefit it would be to me if, unresisting and unarmed, I be killed on th
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 1.46 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
@@ -70,14 +73,14 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.46॥ यथोक्तमर्जुनस्य वृत्तान्तं संजयो धृतराष्ट्रं राजानं प्रति
-प्रवेदितवांस्तमेव प्रवेदनप्रकारं दर्शयति **एवमिति।** प्रदर्शितेन
-प्रकारेण भगवन्तं प्रति विज्ञापनं कृत्वा शोकमोहाभ्यां परिभूतमानसः
-सन्नर्जुनः संख्ये युद्धमध्ये शरेण सहितं गाण्डीवं त्यक्त्वा न
-योत्स्येऽहमिति ब्रुवन्मध्ये रथस्य संन्यासमेव श्रेयस्करं  
+॥1.46॥ यथोक्तम् अर्जुनस्य वृत्तान्तं संजयो धृतराष्ट्रं राजानं प्रति
+प्रवेदितवांस्तम् एव प्रवेदन-प्रकारं दर्शयति **एवम् इति।** प्रदर्शितेन
+प्रकारेण भगवन्तं प्रति विज्ञापनं कृत्वा शोक-मोहाभ्यां परिभूत-मानसः
+सन्नर्जुनः संख्ये युद्ध-मध्ये शरेण सहितं गाण्डीवं त्यक्त्वा न
+योत्स्येऽहमिति ब्रुवन् मध्ये रथस्य संन्यासम् एव श्रेयस्करं  
   
 मत्वोपविष्टवानित्यर्थः।  
-इति परमहंसश्रीमदानन्दगिरिकृतटीकायां प्रथमोऽध्यायः॥1॥
+इति परमहंस-श्रीमद्-आनन्द-गिरि-कृतटीकायां प्रथमो ऽध्यायः॥1॥
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -85,32 +88,37 @@ starts from 2.10.
 ॥1.46॥ संख्ये संग्रामे।  
   
   
-॥ इति श्रीनैलकण्ठीये भगवद्गीतासु प्रथमोऽध्यायः॥1॥
+॥ इति श्रीनैलकण्ठीये भगवद्-गीतासु प्रथमो ऽध्यायः॥1॥
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥1.46॥ ननु स्वरक्षणाय व्यापारमकुर्वाणं शस्त्रपरिग्रहरहितं त्वां
-धार्तराष्ट्रा रणे निहन्युरितिचेत्तत्राह **यदीति।** यत्तु ननु तव
-वैराग्येऽपि भीमसेनादीनां युद्धोत्सुकत्वात्तत्कृतो बन्धुवधो भविष्यत्येव
-त्वया पुनः किं कार्यमित्यत आह यदीति तदुपेक्ष्यम्। मूले
-शङ्कानुगुणस्योत्तरस्याभावात्। क्षेमतरं हिततरं पापानिष्पत्तेः।
+॥1.46॥ ननु स्व-रक्षणाय व्यापारमकुर्वाणं शस्त्र-परिग्रह-रहितं त्वां
+धार्तराष्ट्रा रणे निहन्युर् इति चेत्तत्राह **यदीति।** यत् तु ननु तव
+वैराग्ये ऽपि भीमसेनादीनां युद्धोत्सुकत्वात्  
+तत्-कृतो बन्धुवधो भविष्यत्य् एव
+त्वया पुनः किं कार्यमित्यत आह यदीति तद् उपेक्ष्यम्।  
+मूले
+शङ्कानुगुणस्योत्तरस्याभावात्।  
+क्षेमतरं हिततरं पापानिष्पत्तेः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥1.46॥ ततः किं वृत्तमित्यपेक्षायां संख्ये संग्रामे रथोपस्थे
-रथस्योपर्युपविशेश। पूर्वं युद्धार्थमवलोकनार्थं चोत्थितः सन् शोकेन
+॥1.46॥ ततः किं वृत्तमित्य् अपेक्षायां संख्ये संग्रामे रथोपस्थे
+रथस्योपर्य्-उपविशेश।  
+पूर्वं युद्धार्थमवलोकनार्थं चोत्थितः सन् शोकेन
 संविग्नं पीडितं मानसं यस्य सः।  
 इति
-श्रीमत्परमहंसपरिव्राजकाचार्यविश्वेश्वरसरस्वतीपादशिष्यसूनुमधुसूदनसरस्वतीविरचितायां  
-श्रीमद्भगवद्गीतागूढार्थदीपिकायां प्रथमोऽध्यायः॥1॥
+श्रीमत्परमहंस-परिव्राजकाचार्य-विश्वेश्वर-सर-स्वतीपाद-शिष्य-सूनु–मधुसूदन-सर-स्वतीविरचितायां  
+श्रीमद्-भगवद्-गीतागूढार्थ-दीपिकायां प्रथमो ऽध्यायः॥1॥
 </details>
-
 
 <details><summary>रामरायः - ४६</summary>
 
-यदीति। अशस्त्रम् अप्रतीकारं प्रतिक्रियाशून्यं मां शस्त्रपाणयो धार्तराष्ट्राः रणे हन्युर्यदि, तद् हननं मे क्षेमतरं भवेत्॥४६॥
+यदीति।  
+अशस्त्रम् अप्रतीकारं प्रतिक्रियाशून्यं मां शस्त्रपाणयो धार्तराष्ट्राः रणे हन्युर् यदि,  
+तद् हननं मे क्षेमतरं भवेत्॥४६॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -126,8 +134,24 @@ It would be better for me, if the sons of Dhritarâshtra, with arms in hand, sho
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यदीति । अप्रतीकारं प्रतिक्रियामकुर्वाणम् अशस्त्रम् अशस्त्रपरिग्रहं मां शस्त्रपाणयो धार्तराष्ट्रा रणे हन्युः संहरेयुः यदि तन्मे क्षेमतरम् अत्यन्तहितं भवेत् ।  
-ततः किमिति शङ्कमानं प्रति संजय उवाच—
+यदीति ।  
+अप्रतीकारं प्रतिक्रियामकुर्वाणम् अशस्त्रम् अशस्त्रपरिग्रहं मां शस्त्रपाणयो धार्तराष्ट्रा रणे हन्युः संहरेयुः  
+यदि तन्मे क्षेमतरम् अत्यन्तहितं भवेत् ।  
+ततः किम् इति शङ्कमानं प्रति संजय उवाच—
+</details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> यदि माम-प्रतिकारमशस्त्रं शस्त्र-पाणयः।  
+> धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्॥४६॥
+
+तस्माद् ईदृश-पापाचरण-पूर्वक-जीवनापेक्षया वरम् एतद् यन्-न्यस्त-शस्त्रैर् अस्माभिः शराः सोढव्या एव कौरवैः प्रक्षिप्ताश् चेत्।  
+तथा सति यदि निरतिशयं दुःखं स्याद् यदि वा मरणं स्यात्  
+तर्हि तद् अपि सोढव्यमेव न त्वीदृश-कुल-क्षय-कारकं पापाचरणं कथम् अपि श्रेयसे भवेत्।  
+एवं पुरोऽवस्थितान् भीष्म-प्रभृतीम्स्व-कुलजान्सर्वान् दृष्ट्वा सद्यो  
+विपर्यस्तम् अनो-वृत्त्य्-अनुसारेण  
+भगवन्तं प्रत्युक्त्वाऽन्ते चेदं राज्य-सुखं केवलं नरक-भोग एवेत्युक्त्वा च विरराम॥४६॥
+</details>
 </details>
 </details>
 
@@ -374,3 +398,31 @@ If the sons of Dhritarâshtra, weapon in hand, should kill me in battle, me weap
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P76]] SLOKAM 46  
+यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः।  
+धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्॥  
+yadi mAm apratIkAram aSastram SastrapANaya: ।  
+dhArtrAshTrA raNe hanyu: tat me kshemataram bhavet ॥  
+Meaning:  
+
+If these sons of DhrtarAshTra armed with weapons kill us who are unresisting and unarmed it will only be better for me.
+
+Comments: What Arjuna wanted to convey by these slokAs is that the traditional values and code of conduct are communicated by the elders of a community and the law givers of a country. If the war destroys them all, there would be no guidance available to the next generation and lawlessness and licentiousness will result. He says that the women will become corrupt because in a patriarchal society women are guided by men. When the women become misguided the next generation will also become corrupt as the mother is the first teacher of a child. When the tradition is no more followed such malpractices like admixture of varNa and Asrama will result. When the varNAsramadharma is not practiced the people will lose the faith in dictates of sAstrA and give up the ritualistic action like srAddhA etc., which will effect the degradation of the pitrs who depend on the offering of food during the srAddhAs. Thus those who perpetrate such evil will be confounded in hell. So Arjuna said that he did not want to be the cause of the chaos that will result by fighting with one's own kith and kin. He went to the extreme of saying that not only he would not fight but if the sons of DhrtarAshTra continue to attack him even when seeing that he was unarmed and unresisting it is better he gets killed. [[P77]] Thus Arjuna was lecturing on dharma to the one, who said later
+
+परित्राणाय साधूनां विनाशाय च दुष्कृताम्।  
+धर्मसंस्थापनार्थाय संभवामि युगे युगे॥  
+paritrANAya sAdhUnAm vinASAya ca dushkrtAm ।  
+dharma samsthApanArthAya sambhavAmi yuge yuge ॥  
+
+The Lord who incarnates in every yuga to protect dharma and also who said,
+
+सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज।  
+अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥  
+sarvadharmAn parityajya mAmekam SaraNam vraja ।  
+aham tvA sarva pApebhyo mokshayishyAmi mA Suca: ॥  
+
+That He will save those who surrender to Him from all sins.
+</details>

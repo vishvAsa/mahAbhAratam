@@ -16,9 +16,17 @@ title = "32 अधर्मन् धर्ममिति"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/32_adharman_dharmami.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अधर्मं धर्ममिति या मन्यते तमसाऽऽवृता।  
 सर्वार्थान्विपरीतांश्च बुद्धिः सा पार्थ तामसी॥18.32॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+अधर्मं धर्ममिति या बुद्ध्यते तमसान्विता।  
+सर्वार्थान्विपरीतांश्च बुद्धिः सा तामसी मता॥18.32॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,254 @@ title = "32 अधर्मन् धर्ममिति"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/32_adharman_dharmami.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.32॥**तामसी** तु बुद्धिः **तमसा आवृता** सती **सर्वार्थान् विपरीतान् मन्यते अधर्मं धर्मं** धर्मं च अधर्मम्; सन्तं च अर्थम् असन्तम्; असन्तं च अर्थं सन्तम्; परं च तत्त्वम् अपरम्; अपरं च तत्त्वं परम्; एवं सर्वं विपरीतं मन्यते इत्यर्थः।
-</details>
+॥18.32॥ **तामसी** तु बुद्धिस् **तमसाऽऽवृता** सती **सर्वार्थान् विपरीतान्** मन्यते।  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥18.32॥ तामसी इत्यनेनैव तमोमूलत्वसिद्धेःतमसाऽऽवृता इत्यनेन तादात्विकतमोनिरुद्धप्रसरत्वं विवक्षितमित्याह -- तमसाऽऽवृता सतीति। सर्वार्थान् इत्यनेन सिद्धसाध्यरूपसमस्तानुक्तसङ्ग्रहमाह -- सन्तं चार्थमसन्तमसन्तमित्यादिना। एतेन बाह्यानां कुदृष्टीनां च मतं तामसमिति दर्शितम्। उक्तं च मनुना -- या वेदबाह्याः स्मृतयो याश्च काश्च कुदृष्टयः। सर्वास्ता निष्फलाः प्रेत्य तमोनिष्ठा हि ताः स्मृताः \[मनुः12।95\] इति। अत्र राजसतामसबुद्ध्योरियान्विशेषः -- असमग्रवेदनमन्यथावेदनं च राजस्यांयथावन्न जानाति इति व्याख्यानात् तामस्यां तु सर्वं विपरीतं मन्यते;सर्वार्थान् इत्युक्तेरित्येके। अन्ये त्वाहुः -- प्रकारान्यथात्वं प्रकार्यन्यथात्वं च विशेषः। यद्यपि उभयत्राधिष्ठानभूते धर्मिण्यतद्धर्म एवाध्यास्यते तथापि स्वरूपनिरूपकधर्मवैपरीत्ये तामसता यथा शुक्तिरजतभ्रमे निरूपितस्वरूपविशेषकधर्मवैपरीत्ये तु राजसता यथा पीतशङ्खभ्रम इति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.32 That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverses every value.' The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent as non-existent, and non-existent as existent, and higher truth as the lower and the lower truth as the higher, and thus reverses every value.
+That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverses every value.'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**तामसी** इत्यनेनैव तमो-मूलत्व-सिद्धेस् **तमसाऽऽवृता** इत्यनेन तादात्विक-तमो-निरुद्ध-प्रसरत्वं विवक्षितम् इत्याह --  
+**तमसाऽऽवृता सती**ति।
+</details>
+</details>
+
+**अधर्मं धर्मं**, धर्मं चाधर्मम्;  
+सन्तं चार्थम् असन्तम्; असन्तं चार्थं सन्तम्;  
+परं च तत्त्वम् अपरम्; अपरं च तत्त्वं परम्;  
+एवं सर्वं विपरीतं मन्यत इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent as non-existent, and non-existent as existent, and higher truth as the lower and the lower truth as the higher, and thus reverses every value.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सर्वार्थान्** इत्यनेन सिद्ध-साध्य-रूप-समस्तानुक्त-सङ्ग्रहम् आह --  
+**सन्तं चार्थम् असन्तम् असन्तम्** इत्यादिना।  
+
+एतेन बाह्यानां कुदृष्टीनां च मतं तामसम् इति दर्शितम्।  
+उक्तं च मनुना --  
+
+> या वेद-बाह्याः स्मृतयो याश् च काश् च कुदृष्टयः।  
+> सर्वास् ता निष्फलाः प्रेत्य तमो-निष्ठा हि ताः स्मृताः \[मनुः 12।95\]
+
+इति।  
+
+अत्र राजस-तामस-बुद्ध्योर् इयान् विशेषः --  
+असमग्र-वेदनम् अन्यथा-वेदनं च राजस्यां "**यथावन् न जानाति**" इति व्याख्यानात्;  
+तामस्यां तु सर्वं विपरीतं मन्यते "**सर्वार्थान्**" इत्युक्तेर् इत्य् एके।  
+
+अन्ये त्वाहुः -- प्रकारान्यथात्वं प्रकार्यन्यथात्वं च विशेषः।  
+यद्यपि उभयत्राधिष्ठान-भूते धर्मिण्य् अतद्धर्म एवाध्यास्यते,  
+तथापि स्वरूप-निरूपक-धर्म-वैपरीत्ये तामसता यथा शुक्ति-रजत-भ्रमे;  
+निरूपित-स्वरूप-विशेषक-धर्म-वैपरीत्ये तु राजसता यथा पीत-शङ्ख-भ्रम इति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That is Tāmasa-Reason, Pārtha! which enwrapped in gloom, understands all things pervertedly: Adharma as Dharma (etc).'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P70]] Sloka 18.32 18.32
+
+अधर्मं  
+अधर्मं धर्ममिति  
+धर्ममिति  
+धर्ममिति या  
+या  
+या मन्यते  
+मन्यते  
+मन्यते तमसावृता  
+तमसावृता  
+तमसावृता ।  
+सर्वार्थान्विपरीतांश्च  
+बुद्धिः  
+बुद्धिः  
+बुद्धिः सा  
+सा  
+सा पार्थ  
+पार्थ  
+पार्थ तामसी  
+तामसी  
+तामसी ।।।।।।।। 32 ॥  
+32 ॥  
+या बुद्धि: That buddhi which तमसावृता being covered by tamas अधर्मं धर्मं इति knows adharma as  
+dharma च सर्वार्थान् विपरीतान् मन्यते and understands everything in a wrong way पार्थ सा तामसी Hey  
+
+Arjuna, such buddhi is said to be taamasee buddhi.
+
+तामसी  
+तामसी तुतुतुतु बुद्धिः  
+बुद्धिः  
+बुद्धिः तमसा  
+तमसा  
+तमसा आवृता  
+आवृता  
+आवृता सती  
+सती  
+सती सर्वार्थान्  
+सर्वार्थान्  
+सर्वार्थान् विपरीतान्  
+विपरीतान्  
+विपरीतान् मन्यते  
+मन्यते  
+मन्यते । अधर्मं  
+अधर्मं  
+अधर्मं धर्मं  
+धर्मं  
+धर्मं, धर्मं  
+धर्मं  
+धर्मं च अधर्मम्  
+अधर्मम्  
+अधर्मम्, , , , सन्तं  
+सन्तं  
+सन्तं च अर्थम्  
+अर्थम्  
+अर्थम् असन्तम्  
+असन्तम्  
+असन्तम्, , , ,  
+असन्तं  
+असन्तं च अर्थं  
+अर्थं  
+अर्थं सन्तम्  
+सन्तम्  
+सन्तम्, , , , परं  
+परं  
+परं च तत्त्वं  
+तत्त्वं  
+तत्त्वं अपरम्  
+अपरम्  
+अपरम्, , , , अपरं  
+अपरं  
+अपरं च तत्त्वं  
+तत्त्वं  
+तत्त्वं परम्  
+परम्  
+परम् ।एवं  
+एवं  
+एवं सर्वं  
+सर्वं  
+सर्वं विपरीतं  
+विपरीतं  
+विपरीतं मन्यते  
+मन्यते  
+मन्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+तामसी  
+तामसी तुतुतुतु बुद्धिः  
+बुद्धिः  
+बुद्धिः तमसा  
+तमसा  
+तमसा आवृता  
+आवृता  
+आवृता सती  
+सती  
+सती सर्वार्थान्  
+सर्वार्थान्  
+सर्वार्थान् विपरीतान्  
+विपरीतान्  
+विपरीतान् मन्यते  
+मन्यते  
+मन्यते – But t  
+
+But t But the taamasee buddhi he taamasee buddhi he taamasee buddhi being enveloped being enveloped by tamas by tamas knows ev knows ev knows everything as opposed to their real nature.
+
+erything as opposed to their real nature.
+
+अधर्मं  
+अधर्मं धर्मं  
+धर्मं  
+धर्मं, धर्मं  
+धर्मं  
+धर्मं च अधर्मम्  
+अधर्मम्  
+अधर्मम्, , , , - It thinks adharma as dharma, dharma as adharma  
+
+It thinks adharma as dharma, dharma as adharma
+
+सन्तं  
+सन्तं च अर्थम्  
+अर्थम्  
+अर्थम् असन्तम्  
+असन्तम्  
+असन्तम्, , , , असन्तं  
+असन्तं  
+असन्तं च अर्थं  
+अर्थं  
+अर्थं सन्तम्  
+सन्तम्  
+सन्तम्, , , , - what exists as not existing, what does not exist as  
+
+what exists as not existing, what does not exist as existing,
+
+परं  
+परं च तत्त्वं  
+तत्त्वं  
+तत्त्वं अपरम्  
+अपरम्  
+अपरम्, , , , अप  
+अप  
+अपरंरंरंरं च तत्त्वं  
+तत्त्वं  
+तत्त्वं परम्  
+परम्  
+परम् – knows paratatva as aparatatva and aparatatva as paratatva  
+
+knows paratatva as aparatatva and aparatatva as paratatva
+
+एवं  
+एवं सर्वं  
+सर्वं  
+सर्वं विपरीतं  
+विपरीतं  
+विपरीतं मन्यते  
+मन्यते  
+मन्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – thus it knows everything in the worng way is the meaning.  
+
+thus it knows everything in the worng way is the meaning.
+
+तमसावृता – By telling तामसी itself the fact that its cause is tamas is known. So तमसावृता is  
+
+explained as being enveloped by tamas which blocks the flow of knowledge at the time of perception.
+
+सर्वार्थान् – This includes what is सिद्ध and what is साध्य, everything – what is told and what is not  
+
+told etc. BY this it is clear that baahya matas and kudrushti matas are all taamasa. It is said by
+
+Manu as, या वेदबाह्य  
+ा: स्मृतयो याश्च  
+काश्च  
+कुदृष्टय: । सर्वास्ता निष्फला: प्रेत्य तमोनिष्ठा हि ता: स्मृता:’ (मनु. 12-95).  
+
+Page 70 of 83 [[P71]] The difference between raajasa and tammasa is summarized by Swamy Deshikan as –
+
+असमग्रवेदनम्, अन्यथावेदनं च राजस्याम्, यथावन्न जानाति इति व्य  
+ाख्यानात्; तामस्यां तु सर्वं विपरीतं मन्यते, सर्वार्थान्  
+इत्युक्ते: इत्येके – Some say that incomplete knowledge of things and wrong perception is raajasa as  
+Bhahsya is यथावत् न जानाति. And taamasa is where everything is known as opposed to reality  
+because bhashya mentions सर्वार्थान्.  
+अन्ये त्वाहु: - प्रकारान्यथात्वं प्रकार्यन्यथात्वं च विशेष: । यद्यपि उभयत्र अधिष्ठानभूते धर्मिणि अतद्धर्म एवाध्यास्ते;  
+तथाऽपि स्वरूपनिरूपकधर्मवैपरीत्ये तामसता; यथा शुक्तिरजतभ्रमे; निरूपितस्वरूपविशेषकधर्मवैपरीत्ये तु राजसता; यथा  
+पीतशंखभ्रम इति – Others say that the difference is in wrong perception of prakaara (mode) and  
+
+prakaari (object qualified by the mode). In both cases wrong attributes are superimposed on the qualified object (dharmi). Even then, in case of taamasa buddhi, a conch is wrongly perceived as silver as it is shining like a silver. So the very object is perceived wrongly. While in raajasa buddhi, a conch is seen as yellow conch instead of white due to reflection of yellow colour on it from the object placed next to it. So it is the attribute that is perceived wrongly. These are two views Swamy Deshikan mentions here.
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +290,14 @@ title = "32 अधर्मन् धर्ममिति"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/32_adharman_dharmami.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.32॥ --,**अधर्मं** प्रतिषिद्धं **धर्मं** विहितम् **इति या मन्यते** जानाति **  
+तमसा आवृता** सती; **सर्वार्थान्** सर्वान् एव  
+ज्ञेय-पदार्थान् **विपरीतांश् च** विपरीतान् एव विजानाति; **बुद्धिः सा पार्थ; तामसी**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.32॥ --,**अधर्मं** प्रतिषिद्धं **धर्मं** विहितम् **इति या मन्यते** जानाति **तमसा आवृता** सती; **सर्वार्थान्** सर्वानेव ज्ञेयपदार्थान् **विपरीतांश्च** विपरीतानेव विजानाति; **बुद्धिः सा पार्थ; तामसी**॥
@@ -76,37 +322,43 @@ to what they are.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.32॥ धर्मशब्दो नपुंसकलिङ्गोऽपीत्यभिप्रेत्य धर्ममित्युक्तम्। तमसावृता
-अविवेकेन वेष्टितेत्यर्थः। कार्याकार्यादीनुक्ताननुक्तांश्च संग्रहीतुं
-सर्वार्थानित्युक्तं तद्व्याचष्टे -- **सर्वानेवेति।** विपरीतांश्चेति
-चकारमवधारणे गृहीत्वा विपरीतानेवेत्युक्तम्।
+॥18.32॥ धर्म-शब्दो नपुंसक-लिङ्गो ऽपीत्य्-अभिप्रेत्य धर्ममित्य् उक्तम्।  
+तमसावृता
+अविवेकेन वेष्टितेत्यर्थः।  
+कार्याकार्यादीनुक्तान् अनुक्तांश् च संग्रहीतुं
+सर्वार्थानित्युक्तं तद् व्याचष्टे -- **सर्वान् एवेति।** विपरीतांश् चेति
+च कारम् अवधारणे गृहीत्वा विपरीतानेवेत्य् उक्तम्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.32॥**अधर्ममिति।** विपरीतग्राहिणी बुद्धिस्तामसीत्यर्थः।
+॥18.32॥**अधर्मम् इति।** विपरीतग्राहिणी बुद्धिस्तामसीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.32॥ राजसीं बुद्धिमुक्त्वा तामसीं तामाह -- अधर्मं प्रतिषिद्धं धर्मं
-विहितमिति या मन्यते जानाति तमसाऽविवेकेनावृता वेष्टिता सती सर्वार्थानेव
-ज्ञेयपदार्थान् विपरीतांश्च विपरीतमेव विजानाति साबद्धिस्तामसी। पार्थ; तव
-नेयमुचितेति संबोधनाशयः।
+॥18.32॥ राजसीं बुद्धि-मुक्त्वा तामसीं तामाह -- अधर्मं प्रतिषिद्धं धर्मं
+विहितम् इति या मन्यते जानाति तमसा ऽविवेकेनावृता वेष्टिता सती सर्वार्थान् एव
+ज्ञेय-पदार्थान् विपरीतांश् च विपरीतम् एव विजानाति साबद्धिस् तामसी।  
+पार्थ; तव
+नेयमुचितेति संबोध-नाशयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.32॥ अधर्ममिति। तमसा विशेषदर्शनविरोधिना दोषेणावृता या बुद्धिरधर्मं
-धर्ममिति मन्यतेऽदृष्टार्थे सर्वत्र विपर्यस्यति तथा
-सर्वार्थान्सर्वान्दृष्टप्रयोजनानपि ज्ञेयपदार्थान् विपरीतानेव मन्यते सा
-विपर्यवती बुद्धिस्तामसी।
+॥18.32॥ अधर्मम् इति।  
+तमसा विशेष-दर्शन-विरोधिना दोषेणावृता या बुद्धिरधर्मं
+धर्मम् इति मन्यते ऽदृष्टार्थे सर्वत्र विपर्य्-अस्यति तथा
+सर्वार्थान् सर्वान्दृष्ट-प्रयोजनान् अपि  
+ज्ञेय-पदार्थान् विपरीतान् एव मन्यते सा
+विपर्य्-अवती बुद्धिस् तामसी।
 </details>
-
 
 <details><summary>रामरायः - ३२</summary>
 
-अधर्ममिति। या तमसा आवृता, अत एवाधर्मं धर्ममिति मन्यते, सर्वार्थान् विपरीतांश्च मन्यते, हे पार्थ ! सा बुद्धिस्तामसी। विपरीतबुद्धिस्तामसीत्यर्थः॥३२॥
+अधर्मम् इति।  
+या तमसा आवृता, अत एवाधर्मं धर्मम् इति मन्यते, सर्वार्थान् विपरीतांश् च मन्यते, हे पार्थ ! सा बुद्धिस् तामसी।  
+विपरीत-बुद्धिस् तामसीत्यर्थः॥३२॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -116,14 +368,18 @@ That which, enveloped in darkness, sees adharma as dharma and all things pervert
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-अधर्ममिति । धर्ममधर्मं कार्यमकार्यमर्थमनर्थं च यया तमसा तमोगुणेनावृतयाऽस्पष्टप्रकाशया बुद्ध्या सर्वार्थान् वैपरीत्येन मन्यते गृह्णाति पुरुषः सा तामसी बुद्धिरित्यर्थः ।  
-धृतेरपि त्रैविध्यं वदन् सात्त्विकीं धृतिमाह—
+अधर्मम् इति ।  
+धर्ममधर्मं कार्यम् अकार्यम् अर्थम् अनर्थं च यया तमसा तमो-गुणेनावृतया ऽस्पष्ट-प्रकाशया  
+बुद्ध्या सर्वार्थान् वैपरीत्येन मन्यते गृह्णाति पुरुषः सा तामसी बुद्धिर् इत्यर्थः ।  
+धृतेर् अपि त्रैविध्यं वदन् सात्त्विकीं धृतिमाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अधर्ममिति । हे पार्थ ! शास्त्रप्रतिषिद्धमधर्मं शास्त्रविहितं धर्ममिति सर्वानैव ज्ञेयपदार्थान् विपरीतान् या बुद्धिस्तमसा ऽऽवृता सती मन्यते सा बुद्धिः तामसी ।  
+अधर्मम् इति ।  
+हे पार्थ ! शास्त्रप्रतिषिद्धमधर्मं शास्त्र-विहितं धर्मम् इति सर्वानैव ज्ञेय-पदार्थान् विपरीतान् या बुद्धिस् तमसा ऽऽवृता सती मन्यते सा बुद्धिः तामसी ।  
 इदानीं धृतेस्त्रैविध्यमाचष्टे—धृत्येति त्रिभिः ।
+</details>
 </details>
 </details>
 
@@ -315,3 +571,17 @@ That intelligence, O son of Prithâ! is dark, which shrouded by darkness, unders
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P218]] SLOKAM 32  
+अधर्मं धर्ममिति या मन्यते तमसावृता।  
+सर्वार्थान्विपरीतांश्च बुद्धिः सा पार्थ तामसी॥  
+adharmam dharmam iti yA manyate tamasA AvrtA ।  
+sarvArthAn viparItAn ca buddhi: sA pArtha tAmasI ॥  
+Meaning:  
+
+That which understands adharma as dharma and like wise everything contrary to what they are, Oh Arjuna, is tAmasik.
+
+Comments: Due to delusion, the tAmasik doer understands dharma as adharma and vice versa. This usually the conduct of those described asAsurik in chapter 16.
+</details>

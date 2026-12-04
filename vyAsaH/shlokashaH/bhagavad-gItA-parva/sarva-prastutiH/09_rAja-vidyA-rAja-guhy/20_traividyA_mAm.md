@@ -16,11 +16,13 @@ title = "20 त्रैविद्या माम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/20_traividyA_mAm.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 त्रैविद्या मां सोमपाः पूतपापा  
 यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।  
 ते पुण्यमासाद्य सुरेन्द्रलोक  
 मश्नन्ति दिव्यान्दिवि देवभोगान्॥9.20॥
+</details>
 </details>
 
 </div>
@@ -28,27 +30,792 @@ title = "20 त्रैविद्या माम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/20_traividyA_mAm.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.20॥ ऋग्यजुः सामरूपास् तिस्रो विद्यास् त्रिविद्यम्; केवलं त्रिविद्यनिष्ठाः **त्रैविद्याः।** न तु त्रय्यन्तं निष्ठाः; त्रय्यन्तनिष्ठा हि महात्मानः पूर्वोक्तप्रकारेण अखिलवेदवेद्यं माम् एव ज्ञात्वा अतिमात्रमद्भक्तिकारितकीर्तनादिभिर् ज्ञानयज्ञेन च मदेकप्राप्या माम् एव उपासते। त्रैविद्यास् तु वेदप्रतिपाद्यकेवलेन्द्रादियागशिष्टसोमान् पिबन्तः **पूतपापाः** स्वर्गादिप्राप्तिविरोधिपापात् पूतास् तैः केवलेन्द्रादिदैवत्यतया अनुसंहितैः **यज्ञैः** वस्तुतस् तद्रूपं **माम् इष्ट्वा** तथा अवस्थितं माम् अजानन्तः **स्वर्गतिं प्रार्थयन्ते। ते पुण्यं** दुःखासम्भिन्नं **सुरेन्द्रलोकं** प्राप्य तत्र **दिव्यान् देवभोगान्** अश्नन्ति।
+॥9.20॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥9.20॥ "सदसच्चाहमर्जुन" इत्य् अस्यानन्तरं "त्रैविद्याः" इत्यादिकम् असङ्गतम् इति शङ्कायां  
+पूर्वोत्तरानुवृत्त-प्रघट्टाकार्थं प्रदर्शयन् सङ्गतिम् आह -- **एवं महात्मनाम्** इति।  
+**महात्मनां ज्ञानिनां भगवद्-अनुभवैक-भोगानाम्** इति त्रिभिः "महात्मानस्तु", "ज्ञात्वा", "अनन्यमनसः" \[9।13\] इति प्राग्-उक्त-स्मारणम्।  
+"अवजानन्ति" \[9।11\] इत्याद्य्-अपेक्षया "महात्मानस्तु" इत्यादेः विशेष-कथन-रूपत्वे ऽपि  
+भजन-कीर्तनादेर् भक्त-स्वरूप-निरूपकतया **वृत्तम् उक्त्वेत्य्** उक्तम्।  
+एवं निरूपित-स्वरूपाणां तेषां निरतिशय-फल-सौकर्यादिकम् अभिधास्यमानं विशेषो भवितुम् अर्हतीति **तेषाम् एव विशेषं दर्शयितुम्** इत्य् उक्तम्।  
+**अज्ञानाम्** इत्य् अनेन "परं भावम् अजानन्तः" \[9।11\] इति प्राग्-उक्ता एवात्र फल्गु-फल-योगादिभिः प्रपञ्च्यन्त इति सूचितम्।
+</details>
+</details>
+
+ऋग्-यजुः-साम-रूपास् तिस्रो विद्यास् त्रिविद्यम्; केवलं त्रिविद्य-निष्ठाः **त्रैविद्याः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The three Vedas consist of the Rk, Yajus and Saman. The followers of the three Vedas are called 'Trai-vidyah',
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**त्रैविद्या** इत्य् अत्र सङ्ख्या-विशेष-प्रसिद्ध्या "त्रयीधर्मम्" इति वक्ष्यमाणानुसन्धानाच् च विद्यां विशिंषन् समासार्थं चाह -- **ऋग्यजुर्** इति।  
+तिस्रो विद्याः समाहृता इति द्रष्टव्यम्।  
+द्विगु-समासत्वात् त्रिविद्यम् इत्य् एकवद्-भाव-नपुंसकत्वे।  
+"अकारान्तोत्तर-पदो द्विगुः स्त्रियां भाष्यते" इत्य् अस्य "पात्रादिभ्यः प्रतिषेधो वक्तव्यः" इत्य् अपवादः।  
+"तद् अधीते तद् वेद" \[अष्टा. 4।2।59\] इत्य् अण्-प्रत्यय-विवक्षयाऽऽह -- **त्रिविद्य-निष्ठा** इति।  
+सर्व-वेद-विषयत्वे विरोधात् कर्म-मात्र-विषयत्व-ज्ञापनाय **केवल**-शब्दः।
+</details>
+</details>
+
+न तु त्रय्यन्त-निष्ठाः;  
+त्रय्यन्त-निष्ठा हि महात्मानः पूर्वोक्त-प्रकारेणाखिल-वेद-वेद्यं माम् एव ज्ञात्वा, अति-मात्र-मद्-भक्ति-कारित-कीर्तनादिभिर् ज्ञान-यज्ञेन च मद्-एक-प्राप्या माम् एवोपासते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+but they are not devoted to Vedanta (or Trayyanta). The great souls, who rely on Vedanta, know Me, as mentioned before, to be the only object to be known from all the Vedas. Considering Me as the highest object of attainment, they worship Me through singing My names etc., caused by deep devotion to Me, and also through the sacrifice of knowledge.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+तद् एव विशदयति -- **न तु त्रय्यन्त-निष्ठा** इति।  
+विषय-व्यवस्थापनाय पूर्वोक्तानां महात्मनाम् अपि वेदैक-देश-भूतोपनिषन्-निष्ठत्वं सर्वस्यापि वेदस्य तत्तद्-द्वारा भगवत्-परत्व-स्वीकारं च वदन्;  
+यथावस्थित-ज्ञानाधीन-पुरुषार्थ-विशेषाभिलाष-तद्-उपाय-निष्ठता-मात्रेण विशेषात् सिद्धान्तान्तर-निष्ठत्व-भ्रमं च व्युदस्यन्;  
+केवल-त्रयी-निष्ठ-वृत्त-व्याख्यानावसरे तद्-व्यवच्छेद्यम् अखिलं दर्शयति -- **त्रय्यन्त-निष्ठा हीति**।  
+एतेन प्रकरणान्तरेषु "चतुर्थी विद्या" इति मोक्ष-साधन-भूता त्रय्यन्त-विद्यैवोच्यत इति दर्शितम्।  
+यथाऽऽह जनकाय याज्ञवल्क्यः --
+
+> "एषा तेऽऽन्वीक्षिकी विद्या चतुर्थी साम्परायिकी" \[म.भा. 12।318।47\]
+
+इति,
+
+> "चतुर्थी राज-शार्दूल विद्यैषा साम्परायिकी" \[म.भा. 12।318।35\]
+
+इति च।
+</details>
+</details>
+
+त्रैविद्यास् तु वेद-प्रतिपाद्य-केवलेन्द्रादि-याग-शिष्ट-सोमान् पिबन्तः **पूत-पापाः** स्वर्गादि-प्राप्ति-विरोधि-पापात् पूतास्
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+But the followers of the three Vedas drink the Soma beverage, forming the remainder of sacrifices in honour of Indra and other divinities, as prescribed by the Vedas. They are thery purified of evil that stand in the way of attainment of heaven.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**वेद-प्रतिपाद्येति** -- कर्म-भाग-मात्र-प्रतिपाद्येत्य् अर्थः।  
+महात्मनाम् अपि विद्याङ्ग-कर्म-गत-सोम-पान-सद्भावात् तद्-व्यवच्छेदायोक्तं -- **केवलेन्द्रादि-याग-शिष्टेति**।  
+अयज्ञ-शिष्ट-सोम-पानस्याधर्मत्वाद् याग-शिष्टत्वोक्तिः।  
+"स्वर्गतिं प्रार्थयन्ते" इत्य् अनन्तरम् अभिधानात् तत्-प्रतिबन्धक-पाप-निरासकत्व-मात्रम् एवात्र सोम-पानस्येत्य् अभिप्रायेण **स्वर्गादि-प्राप्ति-विरोधि-पापात् पूता** इत्य् उक्तम्।  
+स्वर्ग-शब्दोपलक्षणार्थत्व-ज्ञापनायादि-शब्दः।  
+पापस्य पूतत्वं नाम निरस्तत्वं, तद् एव हि पुरुषस्य पूतत्वम् इत्य् अभिप्रायेण **पापात् पूता** इति निर्देशः।  
+पापान् मुक्ता इत्य् अर्थः।
+</details>
+</details>
+
+तैः केवलेन्द्रादि-दैवत्यतयानुसंहितैर् **यज्ञैर्** वस्तुतस् तद्-रूपं **माम् इष्ट्वा**, तथावस्थितं माम् अजानन्तः **स्वर्गतिं प्रार्थयन्ते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+In these sacrifices, in which Indra etc., are regarded as divinties, they really worship Me in the forms of these divinities. They 'however' do not know that I abide in them in that way, and so they pray for the way to heaven etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+स्वर्गाद्य्-अर्थिनां तत्त्वतो भगवज्-ज्ञानाभावस्य साक्षाद्-भगवद्-याजिनां भगवत्-प्राप्तेः केवलेन्द्रादि-यागानाम् अपि वस्तुतः परम-पुरुषाराधन-रूपत्वस्य तज्-ज्ञानाभावाच् च तेषां वैकल्यस्य
+
+> "ये त्व् अन्य-देवता-भक्ताः" \[9।23\]
+
+इत्यादि-श्लोक-त्रयेण वक्ष्यमाणत्वात्;  
+"यज्ञैर् माम् इष्ट्वा" इत्य् एतत् परम-पुरुषस्य स्वानुसन्धान-मात्र-मूलं वचः, न पुनर् यजमानानुसन्धान-मूलम् इति ज्ञापनायोक्तं **तैर् इत्यादि अजानन्त** इत्य् अन्तम्।  
+अनुष्ठानस्य फल-कामना-पूर्वकत्वे ऽपि यज्ञानन्तरम् एव हि फलं देहीति देवतां प्रति प्रार्थनम्,  
+अत **इष्ट्वा प्रार्थयन्त** इति क्रमोपपत्तिः।
+</details>
+</details>
+
+**ते पुण्यं** दुःखासम्भिन्नं **सुरेन्द्र-लोकं** प्राप्य तत्र **दिव्यान् देव-भोगान्** अश्नन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+After attaining the world of Indra, which is free from unhappiness, they enjoy everywhere the divine pleasures.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पुण्य-क्रिया-तज्-जन्यादृष्टयोर् लोक-सामानाधिकरण्यायोगात्,  
+सुरेन्द्र-लोकस्य फल-मात्र-रूपस्य पावनत्वेनाश्रुतत्वात्,  
+प्रभूत-दुःखासम्भिन्नत्वस्य च श्रुतत्वात्  
+पुण्य-प्रतिक्षेप्य-पाप-कार्य-दुःख-निवृत्ति-परो ऽयं पुण्य-शब्द इत्य् अभिप्रायेणोक्तं -- **दुःखासम्भिन्नम्** इति।  
+पुण्य-साध्य-सुखमयत्व-लक्षणायां वा दुःख-निवृत्तिर् अर्थ-सिद्धा।  
+पुण्य-साध्यत्व-लक्षणायां त्व् अर्थतः पुनरुक्तिः स्यात्।  
+सुरेन्द्र-लोकं प्राप्य इत्य् उक्ते ऽपि पुनः "**दिवि**" इति निर्देशो विचित्र-भोगाश्रय-तत्तद्-अवान्तर-प्रदेश-विशेष-विषयो भवितुम् अर्हतीति **तत्र तत्रेत्य्** उक्तम्।  
+**दिव्यान्** इति मोहनत्वाय भौम-भोग-वैलक्षण्य-कथनम्।  
+दिव्यान् दिवि भवान्, देव-भोगान् देवानां भोग्यान् इत्य् अर्थः।  
+देव-भोग्य-पशु-पुरोडाशादि-भौम-व्यवच्छेदार्थं च **दिव्य**-शब्दः।  
+देवा हि स्वरूपतः कालतश् च परिमितान् स्व-भोगान् स्व-याजिभ्यः संविभजन्ते।  
+**अश्नन्ति** भुञ्जते; अनुभवन्तीत्य् अर्थः।
+</details>
+</details>
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
 
-॥9.20॥ सदसच्चाहमर्जुन इत्यस्यानन्तरन्त्रैविद्याः इत्यादिकमसङ्गतमिति शङ्कायां पूर्वोत्तरानुवृत्तप्रघट्टाकार्थं प्रदर्शयन् सङ्गतिमाह -- एवं महात्मनामिति। महात्मनां ज्ञानिनां भगवदनुभवैकभोगानामिति त्रिभिःमहात्मानस्तुज्ञात्वाअनन्यमनसः \[9।13\] इति प्रागुक्तस्मारणम्। अवजानन्ति \[9।11\] इत्याद्यपेक्षयामहात्मानस्तु इत्यादेः विशेषकथनरूपत्वेऽपि भजनकीर्तनादेर्भक्तस्वरूपनिरूपकतयावृत्तमुक्त्वेत्युक्तम्। एवं निरूपितस्वरूपाणां तेषां निरतिशयफलसौकर्यादिकमभिधास्यमानं विशेषो भवितुमर्हतीतितेषामेव विशेषं दर्शयितुमित्युक्तम्। अज्ञानामित्यनेनपरं भावमजानन्तः \[9।11\] इति प्रागुक्ता एवात्र फल्गुफलयोगादिभिः प्रपञ्च्यन्त इति सूचितम्। त्रैविद्याः इत्यत्र सङ्ख्याविशेषप्रसिद्ध्यात्रयीधर्मम् इति वक्ष्यमाणानुसन्धानाच्च विद्यां विशिंषन् समासार्थं चाहऋग्यजुरिति। तिस्रो विद्याः समाहृता इति द्रष्टव्यम्। द्विगुसमासत्वात् त्रिविद्यमित्येकवद्भावनपुंसकत्वे। अकारान्तोत्तरपदो द्विगुः स्त्रियां भाष्यते इत्यस्यपात्रादिभ्यः प्रतिषेधो वक्तव्यः इत्यपवादः। तदधीते तद्वेद \[अष्टा.4।2।59\] इत्यण्प्रत्ययविवक्षयाऽऽहत्रिविद्यनिष्ठा इति। सर्ववेदविषयत्वे विरोधात्कर्ममात्रविषयत्वज्ञापनायकेवलशब्दः। तदेव विशदयतिन तु त्रय्यन्तनिष्ठा इति। विषयव्यवस्थापनाय पूर्वोक्तानां महात्मनामपि वेदैकदेशभूतोपनिषन्निष्ठत्वं सर्वस्यापि वेदस्य तत्तद्द्वारा भगवत्परत्वस्वीकारं च वदन्; यथावस्थितज्ञानाधीनपुरुषार्थविशेषाभिलाषतदुपायनिष्ठतामात्रेण विशेषात्सिद्धान्तान्तरनिष्ठत्वभ्रमं च व्युदस्यन्; केवलत्रयीनिष्ठवृत्तव्याख्यानावसरे तद्व्यवच्छेद्यमखिलं दर्शयतित्रय्यन्तनिष्ठा हीति। एतेन प्रकरणान्तरेषुचतुर्थी विद्या इति मोक्षसाधनभूता त्रय्यन्तविद्यैवोच्यते इति दर्शितम्। यथाऽऽह जनकाय याज्ञवल्क्यः -- एषा तेऽऽन्वीक्षिकी विद्या चतुर्थी साम्परायिकी \[म.भा.12।318।47\] इतिचतुर्थी राजशार्दूल विद्यैषा साम्परायिकी \[म.भा.12।318।35\] इति च। वेदप्रतिपाद्येति -- कर्मभागमात्रप्रतिपाद्येत्यर्थः। महात्मनामपि विद्याङ्गकर्मगतसोमपानसद्भावात्तद्व्यवच्छेदायोक्तङ्केवलेन्द्रादियागशिष्टेति। अयज्ञशिष्टसोमपानस्याधर्मत्वाद्यागशिष्टत्वोक्तिः। स्वर्गतिं प्रार्थयन्ते इत्यनन्तरमभिधानात्तत्प्रतिबन्धकपापनिरासकत्वमात्रमेवात्र सोमपानस्येत्यभिप्रायेण स्वर्गादिप्राप्तिविरोधिपापात्पूता इत्युक्तम्। स्वर्गशब्दोपलक्षणार्थत्वज्ञापनायादिशब्दः। पापस्य पूतत्वं नाम निरस्तत्वं तदेव हि पुरुषस्य पूतत्वमित्यभिप्रायेणपापात्पूता इति निर्देशः। पापान्मुक्ता इत्यर्थः। स्वर्गाद्यर्थिनां तत्त्वतो भगवज्ज्ञानाभावस्य साक्षाद्भगवद्याजिनां भगवत्प्राप्तेः केवलेन्द्रादियागानामपि वस्तुतः परमपुरुषाराधनरूपत्वस्य तज्ज्ञानाभावाच्च तेषां वैकल्यस्यये त्वन्यदेवताभक्ताः \[9।23\] इत्यादिश्लोकत्रयेण वक्ष्यमाणत्वात्;यज्ञैर्मामिष्ट्वा इत्येतत्परमपुरुषस्य स्वानुसन्धानमात्रमूलं वचः न पुनर्यजमानानुसन्धानमूलमिति ज्ञापनायोक्तन्तैरित्यादि अजानन्त इत्यन्तम्। अनुष्ठानस्य फलकामनापूर्वकत्वेऽपि यज्ञानन्तरमेव हि फलं देहीति देवतां प्रति प्रार्थनम् अतःइष्ट्वा प्रार्थयन्ते इति क्रमोपपत्तिः। पुण्यक्रियातज्जन्यादृष्टयोर्लोकसामानाधिकरण्यायोगात् सुरेन्द्रलोकस्य फलमात्ररूपस्य पावनत्वेनाश्रुतत्वात् प्रभूतदुःखासम्भिन्नत्वस्य च श्रुतत्वात्पुण्यप्रतिक्षेप्यपापकार्यदुःखनिवृत्तिपरोऽयं पुण्यशब्द इत्यभिप्रायेणोक्तन्दुःखासम्भिन्नमिति। पुण्यसाध्यसुखमयत्वलक्षणायां वा दुःखनिवृत्तिरर्थसिद्धा। पुण्यसाध्यत्वलक्षणायां त्वर्थतः पुनरुक्तिः स्यात्। सुरेन्द्रलोकं प्राप्य इत्युक्तेऽपि पुनःदिवि इति निर्देशो विचित्रभोगाश्रयतत्तदवान्तरप्रदेशविशेषविषयो भवितुमर्हतीतितत्रतत्रेत्युक्तम्। दिव्यानिति मोहनत्वाय भौमभोगवैलक्षण्यकथनम्। दिव्यान् दिवि भवान् देवभोगान् देवानां भोग्यानित्यर्थः। देवभोग्यपशुपुरोडाशादिभौमव्यवच्छेदार्थं चदिव्यशब्दः। देवा हि स्वरूपतः कालतश्च परिमितान् स्वभोगान् स्वयाजिभ्यः संविभजन्ते। अश्नन्ति भुञ्जते; अनुभवन्तीत्यर्थः।  
-        
-भुक्त्वेति ह्यनूद्यते। विशालम् इत्यनेन भौमभोगापेक्षया पृथुत्वसूचनम्। स्वर्गलोकं भुक्त्वेति स्वर्गलोकसम्भवान् भोगाननुभूयेत्यर्थः। नहि स्वर्गानुभवाद्बन्धकपुण्यान्तरक्षयः कर्मशेषेण विशिष्टजात्यादिप्राप्तिः श्रूयत इत्यभिप्रायेणोक्तन्तदनुभवहेतुभूत इति। एतेनस्वर्गेऽपि पातभीतस्य \[वि.पु.6।5।50\] इत्यादि दर्शितम्। मर्त्यशब्देन भूलोकेऽप्यस्थिरत्वं द्योतितम्। एवंशब्दाभिप्रेतेन प्रकारेण त्रयीशब्दस्य तत्र सङ्कोचं; कामकामत्वे हेतुं च दर्शयतिएवं त्रय्यन्तसिद्धज्ञानविधुरा इति। अनुवादोऽयं स्वरूपतो मोक्षानुगुणस्यापि धर्मस्य प्रकारविशेषात्पुनरावृत्तिहेतुत्वमिति ज्ञापनार्थः। पूर्वः कामशब्दः कर्मणि व्युत्पन्न इत्याहकाम्यस्वर्गादिकामा इति। मोक्षस्यापि फलतया काम्यमानत्वात्ततोऽत्र सङ्कोचाय स्वर्गादिशब्दः। केवलशब्देन त्रय्यन्तसिद्धस्वाङ्गिभूतपरमधर्मराहित्योक्तिः। गतं चागतं च गतागतं; तदेव लभन्ते। नहि गमनामनमात्रं दोष इत्यत्राहअल्पेति। अनुभवदशायामप्यल्पत्वात्;यथा पशुरेवं स देवानाम् \[बृ.उ.1।4।10\] इति प्रक्रिययाऽतिशयितब्रह्मादिसुखानुसन्धानेन दुःखत्वम तस्य चास्थिरत्वानुसन्धानाद्दुःखतरत्वं तत्प्रध्वंसागमे तु दुःखतमत्वं घटीयन्त्रन्यायेन पुनरावृत्त्यधीनगर्भवासव्याधिरनिरयादिसम्भवं तु दुःखं वक्तुमपि दुस्सहं तच्चासङ्ख्यातप्रवाहमिति भावः।
-</details>
+… [पूर्वभागो रामानुजीये संवलितः; अवशिष्टः ९.२१-श्लोक-सम्बद्धो भागः]
 
-<details><summary>आदिदेवानन्दः</summary>
+**भुक्त्वेति** ह्य् अनूद्यते।  
+**विशालम्** इत्य् अनेन भौम-भोगापेक्षया पृथुत्व-सूचनम्।  
+**स्वर्ग-लोकं भुक्त्वेति** स्वर्ग-लोक-सम्भवान् भोगान् अनुभूयेत्य् अर्थः।  
+न हि स्वर्गानुभवाद् बन्धक-पुण्यान्तर-क्षयः, कर्म-शेषेण विशिष्ट-जात्यादि-प्राप्तिः श्रूयत इत्य् अभिप्रायेणोक्तं -- **तद्-अनुभव-हेतु-भूत** इति।  
+एतेन
 
-9.20 The three Vedas consist of the Rk, Yajus and Saman. The followers of the three Vedas are called 'Trai-vidyah', but they are not devoted to Vedanta (or Trayyanta). The great souls, who rely on Vedanta, know Me, as mentioned before, to be the only object to be known from all the Vedas. Considering Me as the highest object of attainment, they worship Me through singing My names etc., caused by deep devotion to Me, and also through the sacrifice of knowledge. But the followers of the three Vedas drink the Soma beverage, forming the remainder of sacrifices in honour of Indra and other divinities, as prescribed by the Vedas. They are thery purified of evil that stand in the way of attainment of heaven. In these sacrifices, in which Indra etc., are regarded as divinties, they really worship Me in the forms of these divinities. They
-'however' do not know that I abide in them in that way, and so they pray for the way to heaven etc. After attaining the world of Indra, which is free from unhappiness, they enjoy everywhere the divine pleasures.
+> "स्वर्गे ऽपि पात-भीतस्य" \[वि.पु. 6।5।50\]
+
+इत्यादि दर्शितम्।  
+**मर्त्य**-शब्देन भू-लोके ऽप्य् अस्थिरत्वं द्योतितम्।  
+एवं-शब्दाभिप्रेतेन प्रकारेण त्रयी-शब्दस्य तत्र सङ्कोचं, काम-कामत्वे हेतुं च दर्शयति -- **एवं त्रय्यन्त-सिद्ध-ज्ञान-विधुरा** इति।  
+अनुवादो ऽयं स्वरूपतो मोक्षानुगुणस्यापि धर्मस्य प्रकार-विशेषात् पुनरावृत्ति-हेतुत्वम् इति ज्ञापनार्थः।  
+पूर्वः काम-शब्दः कर्मणि व्युत्पन्न इत्याह -- **काम्य-स्वर्गादि-कामा** इति।  
+मोक्षस्यापि फलतया काम्यमानत्वात् ततो ऽत्र सङ्कोचाय स्वर्गादि-शब्दः।  
+**केवल**-शब्देन त्रय्यन्त-सिद्ध-स्वाङ्गि-भूत-परम-धर्म-राहित्योक्तिः।  
+गतं चागतं च गतागतं; तद् एव लभन्ते।  
+न हि गमनागमन-मात्रं दोष इत्य् अत्राह -- **अल्पेति**।  
+अनुभव-दशायाम् अप्य् अल्पत्वात्,
+
+> "यथा पशुरेवं स देवानाम्" \[बृ.उ. 1।4।10\]
+
+इति प्रक्रिययाऽतिशयित-ब्रह्मादि-सुखानुसन्धानेन दुःखत्वम्;  
+तस्य चास्थिरत्वानुसन्धानाद् दुःखतरत्वं;  
+तत्-प्रध्वंसागमे तु दुःखतमत्वं;  
+घटी-यन्त्र-न्यायेन पुनरावृत्त्य्-अधीन-गर्भ-वास-व्याधि-निरयादि-सम्भवं तु दुःखं वक्तुम् अपि दुस्सहं, तच् चासङ्ख्यात-प्रवाहम् इति भावः।
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Those of the three Vedas, the Soma¹-drinkers, sin-purified, pray for Svarga-destiny, by worshipping Me by Sacrifices; and reaching the joyous world of Surendra, taste in that firmament, the delights of the celestials,
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P45]] Sloka 9.20 9.20 9.20, 9.21 , 9.21
+
+एवं  
+एवं महात्मनां  
+महात्मनां  
+महात्मनां ज्ञानिनां  
+ज्ञानिनां  
+ज्ञानिनां भगवदनुभवैकभोगानां  
+भगवदनुभवैकभोगानां  
+भगवदनुभवैकभोगानां वृत्तम्  
+वृत्तम्  
+वृत्तम् उक्त्वा  
+उक्त्वा  
+उक्त्वा तेषाम्  
+तेषाम्  
+तेषाम् एव  
+एव  
+एव विशेषं  
+विशेषं  
+विशेषं दर्शयितुम्  
+दर्शयितुम्  
+दर्शयितुम् अज्ञानां  
+अज्ञानां  
+अज्ञानां कामकामानां  
+कामकामानां  
+कामकामानां वृत्तम्  
+वृत्तम्  
+वृत्तम् आह  
+आह  
+
+– Thus having told about the nature of those who are greatminded, knowledgeable and have only one joy which is the experience of the nature of Bhagavan, in order to show the greatness of such noble ones, the path followed by those who are ignorant and desiring worldly pleasures is being told.
+
+The three attributes about the noble ones namely महात्माs, ज्ञानिs and भगवदनुभवैकभोगs brings to  
+
+memory the sloka -
+
+महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः । भजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्य  
+यम् (9-13)  
+The characteristics of the ignorant ones is similar to what was told in अवजानन्ति मां मूढा: मानुषीं  
+तनुमाश्रितम् । परं भावमजानन्त: मम भूतमहेश्वरम् (9-11). And the fruits attained by such ignorant ones is  
+
+so meager is explained here.
+
+Page 45 of 88
+
+[[P46]] विद्यात्रै  
+विद्या मां  
+मां  
+मां सोमपाः  
+सोमपाः  
+सोमपाः पूतपापाः  
+पूतपापाः  
+पूतपापाः यज्ञैरिष्ट्वा  
+यज्ञैरिष्ट्वा  
+यज्ञैरिष्ट्वा स्वर्गतिस्  
+वर्गतिस्  
+वर्गति प्रार्थयन्ते  
+प्रार्थयन्ते  
+प्रार्थयन्ते ।  
+तेतेतेते पुण्यमासाद्य  
+पुण्यमासाद्य  
+पुण्यमासाद्य सुरेन्द्रलोकम्  
+सुरेन्द्रलोकम्  
+सुरेन्द्रलोकम् अश्नन्ति  
+अश्नन्ति  
+अश्नन्ति दिव्य  
+ान्दि  
+दिव्य  
+ान्दिवि  
+वि  
+वि देवभोगान्  
+देवभोगान्  
+देवभोगान् ।।।।।।।। 20 ॥  
+20 ॥  
+तेतेतेते तंतंतंतं भुक्त्वा  
+भुक्त्वा  
+भुक्त्वा स्वर्गलोकंस्  
+वर्गलोकंस्  
+वर्गलोकं विशालम्  
+विशालम्  
+विशालम् क्षीणे  
+क्षीणे  
+क्षीणे पुण्ये  
+पुण्ये  
+पुण्ये मर्त्यलोकं  
+मर्त्यलोकं  
+मर्त्यलोकं विशन्ति  
+विशन्ति  
+विशन्ति ।  
+एवं  
+एवं त्रयीधत्र  
+यीधत्र  
+यीधर्मर्मर्मर्ममनुप्रपन्नाः  
+मनुप्रपन्नाः  
+मनुप्रपन्नाः गतागतं  
+गतागतं  
+गतागतं कामकामा  
+कामकामा  
+कामकामा लभन्ते  
+लभन्ते  
+लभन्ते ।।।।।।।। 21 ॥  
+21 ॥  
+21 ॥ त्रै  
+विद्या: Those well versed in the three Vedas मां यज्ञै: इष्ट्वा having worshipped ME through  
+sacrifices सोमपा: पूतपापा: getting rid of sins due to drinking the soma rasa स्वर्गति प्रार्थयन्ते pray for  
+attainment of svarga lokas ते पुण्यं सुरेन्द्रलोकम् आसाद्य They having attained the surendra loka which  
+is a virtuous world - of the form of punya दिवि दिव्य  
+ान् देव भोगान् अश्नन्ति experience the divine  
+
+enjoyments of Gods in that svarga loka or heavens.
+
+ते त विशालं स्वर्गलोकं भुक्त्वा They having enjoyed the pleasures in the vast heavens पुण्येक्षीणे when  
+the fruits of their good deeds end मर्त्यलोकं विशन्ति enter into the world of humans. एवं त्रयीधर्मम्  
+अनुप्रपन्ना: In this way those who practice mere karmas prescribed in the Vedas कामकामा: desiring  
+svarga and other enjoyments गतागतं लभन्ते get to travel to and fro from these worlds.  
+ऋग्यजुः  
+ऋग्यजुः सामरूपाः  
+सामरूपाः  
+सामरूपाः तिस्रो  
+तिस्रो  
+तिस्रो विद्याः  
+विद्याः  
+विद्याः त्रिविद्यम्  
+त्रिविद्यम्  
+त्रिविद्यम्, , , , केवलं  
+केवलं  
+केवलं त्रिविद्यनिष्ठाः  
+त्रिविद्यनिष्ठाः  
+त्रिविद्यनिष्ठाः त्रैविद्याःत्रै  
+विद्याःत्रै  
+विद्याः, न तुतुतुतु त्रय्यन्तंत्र  
+य्यन्तंत्र  
+य्यन्तं निष्ठाः  
+निष्ठाः  
+निष्ठाः । त्रय्यन्तनिष्ठात्र  
+य्यन्तनिष्ठात्र  
+य्यन्तनिष्ठा हि  
+हि  
+महात्मानः  
+महात्मानः पूर्वोक्तप्रकारेण  
+पूर्वोक्तप्रकारेण  
+पूर्वोक्तप्रकारेण अखिलवेदवेद्यं  
+अखिलवेदवेद्यं  
+अखिलवेदवेद्यं माम्  
+माम्  
+माम् एव  
+एव  
+एव ज्ञात्वा  
+ज्ञात्वा  
+ज्ञात्वा अतिमात्रमद्भक्ति  
+अतिमात्रमद्भक्ति  
+अतिमात्रमद्भक्ति-कारितकीर्तनादिभिः  
+कारितकीर्तनादिभिः  
+कारितकीर्तनादिभिः ज्ञानयज्ञेन  
+ज्ञानयज्ञेन  
+ज्ञानयज्ञेन च मदेकप्राप्या  
+मदेकप्राप्या  
+माम्  
+माम् एव  
+एव  
+एव उपासते  
+उपासते  
+उपासते । त्रैविद्याःत्रै  
+विद्याःत्रै  
+विद्याः तुतुतुतु वेवेवेवेदप्रतिपाद्य  
+दप्रतिपाद्य  
+दप्रतिपाद्य-केवलेन्द्रादियागशिष्ट  
+केवलेन्द्रादियागशिष्ट  
+केवलेन्द्रादियागशिष्ट-सोमान्  
+सोमान्  
+सोमान् पिबन्तः  
+पिबन्तः  
+पिबन्तः, पूतपापाः  
+पूतपापाः  
+पूतपापाः - स्वर्गादिप्राप्तिविरोधिस्  
+वर्गादिप्राप्तिविरोधिस्  
+वर्गादिप्राप्तिविरोधि-  
+पापात्  
+पापात् पूताः  
+पूताः  
+पूताः, तैः  
+तैः  
+तैः केवलेन्द्रादिदैवत्यतया  
+केवलेन्द्रादिदैवत्यतया  
+केवलेन्द्रादिदैवत्यतया अनुसंहितैः  
+अनुसंहितैः  
+अनुसंहितैः यज्ञैः  
+यज्ञैः  
+यज्ञैः वस्तुतः  
+वस्तुतः  
+वस्तुतः तद्रूपं  
+तद्रूपं  
+तद्रूपं माम्  
+माम्  
+माम् इष्ट्वा  
+इष्ट्वा  
+इष्ट्वा तथा  
+तथा  
+तथा अवस्थितं  
+अवस्थितं  
+अवस्थितं माम्  
+माम्  
+माम् अजानन्तः  
+अजानन्तः  
+अजानन्तः स्वर्गतिस्  
+वर्गतिस्  
+वर्गति  
+प्रार्थयन्ते  
+प्रार्थयन्ते । तेतेतेते पुण्यं  
+पुण्यं  
+पुण्यं - दुःखासंभिन्नं  
+दुःखासंभिन्नं  
+दुःखासंभिन्नं सुरे  
+सुरे  
+सुरेन्द्रलोकं  
+न्द्रलोकं  
+न्द्रलोकं प्राप्य  
+प्राप्य  
+प्राप्य तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र दिव्य  
+ान्  
+दिव्य  
+ान् देवभोगान्  
+देवभोगान्  
+देवभोगान् अश्नन्ति  
+अश्नन्ति  
+अश्नन्ति ।  
+तेतेतेते तंतंतंतं विशालं  
+विशालं  
+विशालं स्वर्गलोकंस्  
+वर्गलोकंस्  
+वर्गलोकं भुक्त्वा  
+भुक्त्वा  
+भुक्त्वा तदनुभव  
+तदनुभव  
+तदनुभव हेतुभूते  
+हेतुभूते  
+हेतुभूते पुण्ये  
+पुण्ये  
+पुण्ये क्षीणे  
+क्षीणे  
+क्षीणे पुनरपि  
+पुनरपि  
+पुनरपि मर्त्यलोकं  
+मर्त्यलोकं  
+मर्त्यलोकं विशन्ति  
+विशन्ति  
+विशन्ति । एवं  
+एवं  
+एवं त्रय्यन्तसिद्धज्ञानविधुराःत्र  
+य्यन्तसिद्धज्ञानविधुराःत्र  
+य्यन्तसिद्धज्ञानविधुराः  
+काम्यस्वर्गादिकामाः  
+काम्यस्वर्गादिकामाः केवलं  
+केवलं  
+केवलं त्रयीधर्मम्त्र  
+यीधर्मम्त्र  
+यीधर्मम् अनुप्रपन्नाः  
+अनुप्रपन्नाः  
+अनुप्रपन्नाः गतागतं  
+गतागतं  
+गतागतं लभन्ते  
+लभन्ते  
+लभन्ते - अल्पास्थि  
+अल्पास्थि  
+अल्पास्थिरस्वर्गादीन्  
+रस्वर्गादीन्  
+रस्वर्गादीन् अनुभूय  
+अनुभूय  
+अनुभूय पुनः  
+पुनः  
+पुनः पुन  
+पुन  
+पुन: : : : निवर्तन्ते  
+निवर्तन्ते  
+इत्यर्थः  
+इत्यर्थः ।  
+ऋग्यजुः  
+ऋग्यजुः सामरूपाः  
+सामरूपाः  
+सामरूपाः तिस्रो  
+तिस्रो  
+तिस्रो विद्याः  
+विद्याः  
+विद्याः त्रिविद्यम्  
+त्रिविद्यम्  
+त्रिविद्यम्, , , , केवलं  
+केवलं  
+केवलं त्रिविद्यनिष्ठाः  
+त्रिविद्यनिष्ठाः  
+त्रिविद्यनिष्ठाः त्रैविद्याःत्रै  
+विद्याःत्रै  
+विद्याः, , , , न तुतुतुतु त्रय्यन्तंत्र  
+य्यन्तंत्र  
+य्यन्तं निष्ठाः  
+निष्ठाः  
+निष्ठाः – The vidyas which  
+
+The vidyas which are existing in three forms as
+
+are existing in three forms as ऋक्  
+ऋक्  
+ऋक्, , , , यजुस्  
+यजुस्  
+यजुस् and  
+
+and
+
+and साम  
+साम  
+साम is called  
+
+is called
+
+is called त्रिविद्यम्  
+त्रिविद्यम्  
+त्रिविद्यम्. Those  
+
+. Those . Those who are steadfast in who are steadfast in th those three vidyas are ose three vidyas are
+
+ose three vidyas are त्रैविद्यात्रै  
+विद्यात्रै  
+विद्याs. They are not steadfast in  
+
+s. They are not steadfast in
+
+s. They are not steadfast in त्रैयन्तत्रै  
+यन्तत्रै  
+यन्त which are the Upanishads, also  
+
+which are the Upanishads, also called as
+
+called as वेदान्त  
+वेदान्त  
+वेदान्त.  
+
+Page 46 of 88
+
+[[P47]] त्रैत्रैत्रैत्रैय्यन्तनिष्ठा  
+य्यन्तनिष्ठा  
+य्यन्तनिष्ठा हि  
+हि  
+हि महात्मानः  
+महात्मानः  
+महात्मानः पूर्वोक्तप्रकारेण  
+पूर्वोक्तप्रकारेण  
+पूर्वोक्तप्रकारेण अखिलवेदवेद्यं  
+अखिलवेदवेद्यं  
+अखिलवेदवेद्यं माम्  
+माम्  
+माम् एव  
+एव  
+एव ज्ञात्वा  
+ज्ञात्वा  
+ज्ञात्वा अतिमात्रमद्भक्ति  
+अतिमात्रमद्भक्ति  
+अतिमात्रमद्भक्ति-कारितकीर्तनादिभिः  
+कारितकीर्तनादिभिः  
+ज्ञानयज्ञेन  
+ज्ञानयज्ञेन च मदेकप्राप्या  
+मदेकप्राप्या  
+मदेकप्राप्या माम्  
+माम्  
+माम् एव  
+एव  
+एव उपासते  
+उपासते  
+उपासते – The greatminded ones are established in the teachings of  
+
+The greatminded ones are established in the teachings of the Upanishads, having known as taught earlier ME only who is the ONE to be known from all Vedas, and due to their utmost love towards ME, they meditate on Vedas, and due to their utmost love towards ME, they meditate on ME with chanting and others, ME with chanting and others, also with the sacrifice of the form of Knowledge, having ME only as the ultimate object to be attained.
+
+attained. त्रै  
+विद्याःत्रै  
+विद्याः तुतुतुतु वेदप्रतिपाद्य  
+वेदप्रतिपाद्य  
+वेदप्रतिपाद्य-केवलेन्द्रादियागशिष्ट  
+केवलेन्द्रादियागशिष्ट  
+केवलेन्द्रादियागशिष्ट-सोमान्  
+सोमान्  
+सोमान् पिबन्तः  
+पिबन्तः  
+पिबन्तः, - They take the prasadam of Yajnas such as  
+
+They take the prasadam of Yajnas such as Soma after o Soma after offering to Gods such as Indra and others without the knowledge of the inner ffering to Gods such as Indra and others without the knowledge of the inner ffering to Gods such as Indra and others without the knowledge of the innercontroller Paramatman and these are the sacrifices told in the Vedas,
+
+पूतपापाः  
+पूतपापाः  
+पूतपापाः - स्वर्गादिप्राप्तिविरोधिस्  
+वर्गादिप्राप्तिविरोधिस्  
+वर्गादिप्राप्तिविरोधि-पापात्  
+पापात्  
+पापात् पूताः  
+पूताः  
+पूताः, With that they get rid of their sins  
+
+With that they get rid of their sins With that they get rid of their sins – means those sins means those sins whic which were blocking them from attaining the fruits such as svargaloka etc. h were blocking them from attaining the fruits such as svargaloka etc.
+
+तैः  
+तैः केवलेन्द्रादिदैवत्यतया  
+केवलेन्द्रादिदैवत्यतया  
+केवलेन्द्रादिदैवत्यतया अनुसंहितैः  
+अनुसंहितैः  
+अनुसंहितैः यज्ञैः  
+यज्ञैः  
+यज्ञैः वस्तुतः  
+वस्तुतः  
+वस्तुतः तद्रूपं  
+तद्रूपं  
+तद्रूपं माम्  
+माम्  
+माम् इष्ट्वा  
+इष्ट्वा  
+इष्ट्वा तथा  
+तथा  
+तथा अवस्थितं  
+अवस्थितं  
+अवस्थितं माम्  
+माम्  
+माम् अजानन्तः  
+अजानन्तः  
+अजानन्तः स्वर्गतिस्  
+वर्गतिस्  
+वर्गति प्रार्थयन्ते  
+प्रार्थयन्ते  
+प्रार्थयन्ते –  
+
+Having perfomed the sacrifices which were performed with th Having perfomed the sacrifices which were performed with the view of mere Indra and other e view of mere Indra and other Gods as the objects of worship without knowing the reality that I am only being worshipped by all those sacrifices, they all those sacrifices, they pray to attain the svarga loka. pray to attain the svarga loka.
+
+तेतेतेते पुण्यं  
+पुण्यं  
+पुण्यं - दुःखासंभिन्नं  
+दुःखासंभिन्नं  
+दुःखासंभिन्नं सुरेन्द्रलोकं  
+सुरेन्द्रलोकं  
+सुरेन्द्रलोकं प्राप्य  
+प्राप्य  
+प्राप्य तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र दिव्य  
+ान्  
+दिव्य  
+ान् देवभो  
+देवभो  
+देवभोगान्  
+गान्  
+गान् अश्नन्ति  
+अश्नन्ति  
+अश्नन्ति – They enjoy the various divine  
+
+They enjoy the various divine pleasures having attained the Surendra Loka which is
+
+pleasures having attained the Surendra Loka which is पुण्य  
+पुण्य  
+पुण्य means  
+
+means
+
+means दुदुदुदु:खासंभिन्न  
+खासंभिन्न  
+खासंभिन्न without any grief.  
+
+without any grief.
+
+तेतेतेते तंतंतंतं विशालं  
+विशालं  
+विशालं स्वर्गलोकंस्  
+वर्गलोकंस्  
+वर्गलोकं भुक्त्वा  
+भुक्त्वा  
+भुक्त्वा तदनुभव  
+तदनुभव  
+तदनुभव हेतुभूते  
+हेतुभूते  
+हेतुभूते पुण्ये  
+पुण्ये  
+पुण्ये क्षीणे  
+क्षीणे  
+क्षीणे पुनरपि  
+पुनरपि  
+पुनरपि मर्त्यलोकं  
+मर्त्यलोकं  
+मर्त्यलोकं विशन्ति  
+विशन्ति  
+विशन्ति – Having enjoyed the  
+
+Having enjoyed the ple pleasures of the svarga loka which is vast, when the fruits of good deeds done which was the asures of the svarga loka which is vast, when the fruits of good deeds done which was the cause of they attaining these benefits gets exhausted, they enter the world of humans again.
+
+एवं  
+एवं  
+एवं त्रय्यन्तसिद्धज्ञानविधुराःत्र  
+य्यन्तसिद्धज्ञानविधुराःत्र  
+य्यन्तसिद्धज्ञानविधुराः काम्यस्वर्गादिकामाः  
+काम्यस्वर्गादिकामाः  
+काम्यस्वर्गादिकामाः केवलं  
+केवलं  
+केवलं त्रयीधर्मम्त्र  
+यीधर्मम्त्र  
+यीधर्मम् अनु  
+अनु  
+अनुप्रपन्नाः  
+प्रपन्नाः  
+प्रपन्नाः गतागतं  
+गतागतं  
+गतागतं लभन्ते  
+लभन्ते  
+लभन्ते - अल्पास्थिरस्वर्गादीन्  
+अल्पास्थिरस्वर्गादीन्  
+अनुभूय  
+अनुभूय पुनः  
+पुनः  
+पुनः पुन  
+पुन  
+पुन: : : : निवर्तन्ते  
+निवर्तन्ते  
+निवर्तन्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Thus, being without the knowledge established in the Upanishads  
+
+Thus, being without the knowledge established in the Upanishads and being desirous of only and being desirous of only pleasures such as Svarga etc pleasures such as Svarga etc pleasures such as Svarga etc, practicing only the Yajnas etc told in practicing only the Yajnas etc told in the thre the three Vedas with mere devatas in mind, they get the sate of travelling to and fro to this world e Vedas with mere devatas in mind, they get the sate of travelling to and fro to this world means having enjoyed the svarga and other lokas which are meager and impermanent, they come back here again and again.
+
+Page 47 of 88
+
+[[P48]] ऋग्यजुः सामरूपाः तिस्रो विद्याः त्रिविद्यम्, केवलं त्रिविद्यनिष्ठाः त्रैविद्याः, न तु त्रय्यन्तं निष्ठाः – The Vedas are  
+known as three – वेदास्त्रयस्त्रयी and also it is said as त्रयीधर्मम् – so bhashya is ऋग्यजुस्सामरूपा: तिस्रो  
+वेदा:. Since they have karmas alone in mind and not all things told in Vedas, केवलं त्रिविद्यनिष्ठा: is  
+told. त्र  
+य्यन्तनिष्ठा हि महात्मानः पूर्वोक्तप्रकारेण अखिलवेदवेद्यं माम् एव ज्ञात्वा अतिमात्रमद्भक्ति-कारितकीर्तनादिभिः  
+ज्ञानयज्ञेन च मदेकप्राप्या माम् एव उपासते – Why are these nobles ones established in the Upanishads  
+
+which are a part of the Vedas? Because they know very clearly that all Vedas are preaching about Bhagavan only through the respective deities. So they have the right knowledge
+
+(यथावस्थित) as it is and they desire fruits acoording to that and hence follow the required means.  
+
+They know decidedly that all karmas are forms of worship of the Paramapurusha only. This
+
+vidya established in Upanishads is praised as एषा तेऽन्वीक्षिकी विद्या चतुर्थी सांपरायिकी (भा.मो. 319-  
+46). It is known as चतुर्थी विद्या which is सांपरायिकी helps one to attain Moksha. त्रै  
+विद्याः तु वेदप्रतिपाद्य-केवलेन्द्रादियागशिष्ट-सोमान् पिबन्तः, - Here वेदप्रतिपाद्य means कर्मभागमात्र-प्रतिपाद्य as  
+
+per explanations of this sloka. When the Somayaga and others are performed by noble ones as accessories to Upasana (normally one need not do and does not do but in case one has to perform, they may perform it as an accessory to Upasana being done) and they do partake the
+
+Soma rasa which is the prasadam of the Yaga. In order to differentiate them from the कामकामाs,  
+bhashya is केवलेन्द्रादियागशिष्ट. And it cannot be अयज्ञशिष्ट as in that case it would become अधर्म. It  
+has to be यागशिष्ट only.  
+पूतपापाः - स्वर्गादिप्राप्तिविरोधि-पापात् पूताः, - पाप becoming पूत means getting destroyed only. Then  
+only the person becomes pure. So पूतपापा: means having got rid of sins. And not all sins  
+
+accumulated from beginningless time. Only the sins responsible for blocking one from attaining
+
+such heavens etc. because the benefit is also told as स्वर्गति प्रार्थयन्ते. It is said about  
+Ashvamedha yAga – सर्वं पाप्मानं तरति तरति ब्रह्महत्याम् etc – here also सर्वं पाप्मानम् means after  
+
+doing the yaga whatever fruits are attained, the sins which were obstructing those fruits only get destroyed so that the person gets those fruits. By mere Yajnas mukti does not happen. In
+
+Bruhadaranyaka a question is asked – what lokas will a शताश्वमेधी (one who has performed 100  
+Ashvamedhas) attain? He also attains some worlds within this प्रकृतिमण्डल and as told  
+
+Page 48 of 88
+
+[[P49]] आब्रह्मभुवनाल्लोका: पुनरावर्तिनोऽर्जुन they keep coming to this world again and again. Upanishats say  
+this in many ways – न हि अध्रुवै: प्राप्यते ध्रुवं तत् – Yajnas are told as अध्रुवs means the fruits attained  
+
+by Yajnas are impermanent. By such karmas, a permanent fruit of the form of Moksha cannot
+
+be obtained. प्लवा ह्ये  
+ते अधृढा यज्ञारूपा: - the boats of the form of Yajnas are not strong and so they  
+
+cannot help one to cross over the ocean of Samsara.
+
+तैः केवलेन्द्रादिदैवत्यतया अनुसंहितैः यज्ञैः वस्तुतः तद्रूपं माम् इष्ट्वा तथा अवस्थितं माम् अजानन्तः – Their  
+अनुष्ठानवैकल्य or what is missing in their performance of Yaga is that lack of proper knowledge that  
+
+even the Yagas performed to please Gods such as Indra and others are in reality the worship of Paramapurusha only who is the inner-controller of all.
+
+इष्ट्वा स्वर्गति प्रार्थयन्ते – This bhashya इष्ट्वा प्रार्थयन्ते shows how the Yaga is performed – having  
+completed the yaga, the Yajamana has to pray to the deity as ‘फलं देहि’. That order is indicated  
+
+here. What should one ask from Bhagavan? Is it some material benefit or enjoyments in heavens etc? which are all impermanent. Mahatmas ask for nothing other than Bhagavan HIMSELF. While the ignorant ones ask for svargati.
+
+ते पुण्यं - दुःखासंभिन्नं सुरेन्द्रलोकं प्राप्य तत्र तत्र दिव्य  
+ान् देवभोगान् अश्नन्ति – In the sloka after mentioning  
+सुरेन्द्रलोकम्, दिवि is also told. This indicates there are many places inside that loka where varieties  
+of pleasures are experienced. That is indicated in Bhashya as तत्र तत्र दिव्य  
+ान् भोगान्. The word  
+दिव्य  
+ान् shows they are different than what is available here. The deities provide such enjoyments  
+
+which they experience to those who worship them also.
+
+ते तं विशालं स्वर्गलोकं भुक्त्वा तदनुभव हेतुभूते पुण्ये क्षीणे पुनरपि मर्त्यलोकं विशन्ति – The पुण्यs which are  
+responsible for attaining the स्वर्गलोकs end and not all पुण्यs. He will return to this world after  
+
+enjoying the fruits of specific good deeds with the residual karmas and has to exhaust all of
+
+them to attain Liberation. That is told तदनुभवहेतुभूत.  
+एवं त्रय्यन्तसिद्धज्ञानविधुराः काम्यस्वर्गादिकामाः केवलं त्रयीधर्मम् अनुप्रपन्नाः गतागतं लभन्ते - The reason why  
+they resort to त्रयीधर्म and become कामकामिs is told as त्रय्यन्तसिद्धज्ञानविधुराः. What is ज्ञान and अज्ञान  
+is told as ‘संदृश्यते चाप्यभिगम्यते च तत् ज्ञानम् अज्ञानम् अतोऽन्यदुक्तम्’.  
+
+Page 49 of 88
+
+[[P50]] The mula sloka says गतागतं कामकामा लभन्ते. Generally कामकामs means wanting to attain their  
+desires. Here one question may arise, even Moksha is a काम as that is also desired. So does  
+
+this apply to such a person also? In order to show that the desire for Moksha is needed, it is
+
+विहित, the Bhashya very clearly says काम्यस्वर्गादिकामा: - desiring svarga and others.  
+अल्पास्थिरस्वर्गादीन् अनुभूय पुनः पुन: निवर्तन्ते इत्यर्थः – The defect in attaining Svarga and such lokas is  
+not limited to गमनागमन alone – returning etc. Even during the time of enjoyment, it is very  
+meager and causes grief only. Upanishat says यथा पशुरयं स देवानाम् (बृ. 1-4-41). They are treated  
+
+like pashus. When one goes to Indra loka, after some time they will want to become Indra and then Brahma and so on. When they are in Indra loka, they think of the enjoyments of Brahma and others and feel sad that they did not get that. There is no limit to desire and so it causes grief only is the bhava.
+
+And the fact that it is अस्थिर causes more grief. They always have the fear of it getting over and  
+
+falling back into this world. Just like fear of death here there is this constant fear of end of
+
+enjoyments there. The word गतागति shows it is like a flood and innumerable and the grief that is  
+
+causes cannot be even expressed.
 </details>
 </details>
 
@@ -57,6 +824,15 @@ title = "20 त्रैविद्या माम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/20_traividyA_mAm.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥9.20॥ --,**त्रैविद्याः** ऋग्यजुः-साम-विदः **मां** वस्वादि-देव-रूपिणं **सोमपाः** सोमं पिबन्तीति सोमपाः;  
+तेनैव सोम-पानेन **पूत-पापाः** शुद्ध-किल्बिषाः; **यज्ञैः** अग्निष्टोमादिभिः **इष्ट्वा**  
+पूजयित्वा **स्वर्गतिं** स्वर्ग-गमनं स्वरेव गतिः स्वर्गतिः ताम्; **प्रार्थयन्ते।** **ते** च **पुण्यं** पुण्य-फलम् **आसाद्य**  
+संप्राप्य **सुरेन्द्र-लोकं** शत-क्रतोः स्थानम् **अश्नन्ति** भुञ्जते **दिव्यान् दिवि** भवान् अप्राकृतान् **देव-भोगान्** देवानां भोगान्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥9.20॥ --,**त्रैविद्याः** ऋग्यजुःसामविदः **मां** वस्वादिदेवरूपिणं **सोमपाः** सोमं पिबन्तीति सोमपाः; तेनैव सोमपानेन **पूतपापाः** शुद्धकिल्बिषाः; **यज्ञैः** अग्निष्टोमादिभिः **इष्ट्वा** पूजयित्वा **स्वर्गतिं** स्वर्गगमनं स्वरेव गतिः स्वर्गतिः ताम्; **प्रार्थयन्ते।** **ते** च **पुण्यं** पुण्यफलम् **आसाद्य** संप्राप्य **सुरेन्द्रलोकं** शतक्रतोः स्थानम् **अश्नन्ति** भुञ्जते **दिव्यान् दिवि** भवान् अप्राकृतान् **देवभोगान्** देवानां भोगान्॥
@@ -92,20 +868,22 @@ supernatural;; deva-bhogan, pleasures of gods.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.20॥ भगवद्भक्तानामपि निष्कामाना(णा)मेव मुक्तिरिति दर्शयितुं सकामानां
-पुंसां संसारमवतारयति -- **ये पुनरिति।** तिस्रो विद्या अधीयते विदन्तीति
-वा; त्रैविद्या वेदविदस्तदाह -- **ऋगिति।** वस्वादीत्यादिशब्देन
-सवनद्वयेशानादित्यारुद्राश्च गृह्यन्ते। शुद्धकिल्बिषाः निरस्तपापा इति
+॥9.20॥ भगवद्-भक्तानाम् अपि निष्कामाना(णा)मेव मुक्तिर् इति दर्शयितुं सकामानां
+पुंसां संसारम् अवतारयति -- **ये पुनर् इति।** तिस्रो विद्या अधीयते विदन्तीति
+वा; त्रैविद्या वेद-विदस् तद् आह -- **ऋग् इति।** वस्वादीत्यादि-शब्देन
+सवन-द्वयेशानाद् इत्यारुद्राश् च गृह्यन्ते।  
+शुद्ध-किल्बिषाः निरस्त-पापा इति
 यावत्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.20॥ ये पुनरुक्तेषु प्रकारेष्वन्यतमेनापि मां न भजन्ते ते केवलकर्मठाः
+॥9.20॥ ये पुनर् उक्तेषु प्रकारेष्व् अन्यतमेनापि मां न भजन्ते ते केवल-कर्मठाः
 कां गतिं प्राप्नुवन्तीति शृणु -- **त्रैविद्या इति।** तिस्रः
-ऋग्यजुःसामरूपाः विद्या येषां ते त्रिविद्याः त एव त्रैविद्याः सोमपाः
-सोमपायिनो याज्ञिकाः यज्ञैर्मामिष्ट्वा स्वर्गतिं फलं प्रार्थयन्ते।
-दिव्यानप्राकृतान्संकल्पमात्रोपनतान्दुःखासंभिन्नान्।
+ऋग्यजुः-साम-रूपाः विद्या येषां ते त्रिविद्याः त एव त्रैविद्याः सोमपाः
+सोम-पायिनो याज्ञिकाः यज्ञैर् मामिष्ट्वा  
+स्वर्गतिं फलं प्रार्थयन्ते।
+दिव्यान-प्राकृतान् संकल्प-मात्रोपनतान् दुःखासंभिन्नान्।
 </details>
 
 <details><summary>धनपतिः</summary>
@@ -128,29 +906,57 @@ supernatural;; deva-bhogan, pleasures of gods.
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.20॥ एवमेकत्वेन पृथक्त्वेन बहुधा चेति त्रिविधा अपि निष्कामाः सन्तो
-भगवन्तमुपासीनाः सत्त्वशुद्धिज्ञानोत्पत्तिद्वारेण क्रमेण मुच्यन्ते। ये तु
-सकामाः सन्तो न केनापि प्रकारेण भगवन्तमुपासते किंतु स्वस्वकामसाधनानि
-काम्यान्येव कर्माण्यनुतिष्ठन्ति ते सत्त्वशोधकाभावेन ज्ञानसाधमनधिरूढाः
-पुनःपुनर्जन्ममरणप्रबन्धेन सर्वदा संसारदुःखमेवानुभवन्तीत्याह द्वाभ्यां।
-ऋग्वेदयजुर्वेदसामवेदलक्षणा हौत्राध्वर्यवौद्गात्रप्रतिपत्तिहेतवस्तिस्रो
-विद्या येषां ते त्रिविद्याः त्रिविद्या एव स्वार्थिकतद्धितेन
-त्रैविद्यास्तिस्रो विद्या वदन्तीति वा वेदत्रयविदो याज्ञिकाः
-यज्ञैरग्निष्टोमादिभिः क्रमेण सवनत्रये वसुरुद्रादित्यरूपिणं
-मामीश्वरमिष्ट्वा तद्रूपेण मामजानन्तोऽपि वस्तुवृत्तेन पूजयित्वा अभिषुत्य
-हुत्वा च सोमं पिबन्तीति समोपाः सन्तस्तेनैव सोमपानेन पूतपापा
-निरस्तस्वभोगप्रतिबन्धकपापाः सकामतया स्वर्गतिं प्रार्थयन्ते नतु
-सत्त्वशुद्धिज्ञानोत्पत्त्यादि। ते दिवि स्वर्गे लोके पुण्यं पुण्यफलं
-सर्वोत्कृष्टं सुरेन्द्रलोकं शतक्रतोः स्थानमासाद्य
-दिव्यान्मनुष्यैरलभ्यान् देवभोगान्देवदेहोपभोग्यान्कामानश्नन्ति भुञ्जते।
+॥9.20॥ एवम् एकत्वेन पृथक्त्वेन बहुधा चेति त्रिविधा अपि निष्कामाः सन्तो
+भगवन्तमुपासीनाः सत्त्व-शुद्धि-ज्ञानोत्पत्ति-द्वारेण क्रमेण मुच्यन्ते।  
+ये तु
+सकामाः सन्तो न केनापि प्रकारेण भगवन्तम् उपासते किंतु स्वस्व-काम-साधनानि
+काम्यान्य् एव कर्माण्य् अनुतिष्ठन्ति  
+ते सत्त्व-शोधकाभावेन ज्ञान-साधमनधिरूढाः
+पुनः-पुनर्-जन्म–मरण-प्रबन्धेन सर्वदा संसार-दुःखमेवानुभवन्तीत्याह द्वाभ्यां।
+ऋग्वेदयजुर्-वेद-साम-वेद-लक्षणा हौत्राध्वर्य-वौद्गात्र-प्रतिपत्तिहेतवस्तिस्रो
+विद्या येषां ते त्रिविद्याः त्रिविद्या एव स्वार्थिक-तद्धितेन
+त्रैविद्यास् तिस्रो विद्या वदन्तीति वा वेद-त्रय-विदो याज्ञिकाः
+यज्ञैर् अग्निष्टोमादिभिः क्रमेण सवन-त्रये वसु-रुद्रादित्य-रूपिणं
+मामीश्वरम् इष्ट्वा तद् रूपेण मामजानन्तो ऽपि वस्तु-वृत्तेन पूजयित्वा अभिषुत्य
+हुत्वा च सोमं पिबन्तीति समोपाः सन्तस् तेनैव सोम-पानेन पूत-पापा
+निरस्तस्व-भोग-प्रतिबन्धक-पापाः सकामतया स्वर्गतिं प्रार्थयन्ते न तु
+सत्त्व-शुद्धि-ज्ञानोत्पत्त्यादि।  
+ते दिवि स्वर्गे लोके पुण्यं पुण्य-फलं
+सर्वोत्कृष्टं सुरेन्द्र-लोकं शत-क्रतोः स्थानमासाद्य
+दिव्यान् मनुष्यैर् अलभ्यान् देव-भोगान्  
+देव-देहोपभोग्यान् कामानश्नन्ति भुञ्जते।
 </details>
-
 
 <details><summary>रामरायः - २०</summary>
 
-त्रैविद्या इति। तिस्रो विद्या अधीयते विदन्ति वा त्रैविद्याः। शुद्धं निरस्तं किल्बिषं येषां ते शुद्धपापाः, निष्पापा इत्यर्थः। स्वरित्यव्ययं स्वर्गे वर्तते। तस्य गतिः स्वर्गतिः, स्वर्गं प्रति गमनमित्येकोऽर्थः। अर्थान्तरमाह— स्वरेव गतिरिति। गम्यत इति गतिः प्राप्यस्थानम्। त्रैविद्याः सोमपाः पूतपापा मां यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते याचन्ते। ते पुण्यं सुरेन्द्रलोकमासाद्य दिवि दिव्यान् देवभोगा- नश्नन्ति। सुरेन्द्रलोकस्य साक्षात्पुण्यत्वाभावादाह— पुण्यफलमिति। पुण्यशब्दोऽत्र लक्षणया पुण्यफलपरः। पुण्यं ज्योतिष्टोमादि- जन्यम् अदृष्टाख्यं सत्कर्म। इदमेव अपूर्वमित्युच्यते। जीवनिष्ठं चेदम्। ज्योतिष्टोमादिलक्षणः कर्मविशेषो धर्माख्यो वा पुण्यम्। शतक्रतोरिन्द्रस्य स्थानं स्वर्गं [^१_४८२]यदर्चिरादिमार्गपर्वभूतम्। दिव्यानिति पदं व्याख्याति— दिवि भवानिति। भवार्थे यत्प्रत्ययः। दिवि स्वर्गे। अप्राकृतानिति। अभौमानित्यर्थः, न तु प्रकृत्यजन्यानिति, सर्वस्यापि जगतः प्राकृतत्वात्। भोगा इति। भुज्यन्त इति भोगाः; ये भोगाः सुधारम्भादयो देवैर्भुज्यन्ते, तानेव एते भुञ्जत इत्यर्थः॥२०॥
+त्रैविद्या इति।  
+तिस्रो विद्या अधीयते विदन्ति वा त्रैविद्याः।  
+शुद्धं निरस्तं किल्बिषं येषां ते शुद्ध-पापाः, निष्पापा इत्य् अर्थः।  
+स्वरित्यव्ययं स्वर्गे वर्तते।  
+तस्य गतिः स्वर्गतिः, स्वर्गं प्रति गमनमित्य् एको ऽर्थः।  
+अर्थान्तरमाह— स्वर् एव गतिर् इति।  
+गम्यत इति गतिः प्राप्य-स्थानम्।  
+त्रैविद्याः सोमपाः पूत-पापा मां यज्ञैर् इष्ट्वा स्वर्गतिं प्रार्थयन्ते याचन्ते।  
+ते पुण्यं सुरेन्द्र-लोकमासाद्य दिवि दिव्यान् देवभोगा- नश्नन्ति।  
+सुरेन्द्र-लोकस्य साक्षात्पुण्यत्वाभावादाह— पुण्य-फलम् इति।  
+पुण्य-शब्दो ऽत्र लक्षणया पुण्य-फल-परः।  
+पुण्यं ज्योतिष्टोमादि- जन्यम् अदृष्टाख्यं सत्कर्म।  
+इदम् एव अपूर्वमित्युच्यते।  
+जीवनिष्ठं चेदम्।  
+ज्योतिष्टोमादि-लक्षणः कर्म-विशेषो धर्माख्यो वा पुण्यम्।  
+शत-क्रतोर् इन्द्रस्य स्थानं स्वर्गं [^१_४८२]  
+यद् अर्चिरादिमार्ग-पर्व-भूतम्।  
+दिव्यान् इति पदं व्याख्याति— दिवि भवान् इति।  
+भवार्थे यत् प्रत्ययः।  
+दिवि स्वर्गे।  
+अप्राकृतान् इति।  
+अभौमान् इत्यर्थः, न तु प्रकृत्य्-अजन्यान् इति, सर्वस्यापि जगतः प्राकृतत्वात्।  
+भोगा इति।  
+भुज्य्-अन्त इति भोगाः; ये भोगाः सुधारम्भादयो देवैर् भुज्यन्ते,  
+तानेव एते भुञ्जत इत्य् अर्थः॥२०॥
 
-[^१_४८२]: द्र. रामकविव्याख्या भ.गी. ८.२४ । पृ ४४९
+[^१_४८२]: द्र. रामकविव्याख्या भ.गी. ८.२४ ।  
+पृ ४४९
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -160,13 +966,31 @@ Men of the three Vedas, the soma-drinkers, purified from sin, worshipping Me by 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-त्रैविद्या इति द्वाभ्याम् । ऋग्यजुःसामरूपास्तिस्रश्च ता विद्याश्च त्रिविद्यास्ता ये अधीयन्ते ते त्रैविद्या ऋग्यजुःसामाध्ययनवन्तस्तदर्थज्ञानवन्तोऽपि ये कामिनः स्वयं सोमपाः सोमं पिबन्तीति सोमपाः । तत एव पूतपापाः पूतानि निर्गतानि बहुविधानि पापानि येषां ते पूतपापाः सन्तो यज्ञैरग्निष्टोमातिरात्रादिभिः ऋतुभिः अष्टौ वसव एकादशरुद्राः द्वादशादित्याः प्रजापतिश्च वषट्कारश्चेत्युक्तदेवतास्वरूपं मां परमेश्वरमिष्ट्वा सम्यगाराध्य स्वर्गतिं स्वर्गप्राप्तिं प्रार्थयन्ते । ‘स्वर्गे लोके न भयं किंचनास्ति’ ‘स्वर्गे लोका अमृतत्वं भजन्ते’ इति स्वर्गफलं श्रुत्वा स्वर्गो मे भूयादिति स्वर्गसुखमेव कामयन्ते ते स्वर्गकामाः पुण्यमग्निष्टोमादिपुण्यकर्मफलं सुरेन्द्रलोकं स्वर्गस्थानमासाद्य तत्र दिवि स्वर्गे दिव्यान्स्वर्गीयान्देवभोगान्देवानां ये भोगा यच्छरीरं यद्योग्यं यत्सुखं तादृशानेव भोगान्सुखविशेषान् देवैः प्रापिन्तान्वा देवभोगानश्नन्ति अनुभुञ्जते । यावत्संपातमुषित्वेति न्यायेन यावत्पुण्यफलानुभूतिनिर्णयस्तावत्पर्यन्तं स्वर्गभोगाननुभवन्तीत्यर्थः ।
+त्रैविद्या इति द्वाभ्याम् ।  
+ऋग्यजुः-साम-रूपास्तिस्रश् च ता विद्याश् च त्रि-विद्यास्ता  
+ये अधीयन्ते ते त्रैविद्या ऋग्यजुः-सामाध्ययनवन्तस्तद्-अर्थ-ज्ञानवन्तो ऽपि ये कामिनः स्वयं सोम-पाः सोमं पिबन्तीति सोम-पाः ।  
+तत एव पूत-पापाः पूतानि निर्गतानि बहु-विधानि पापानि येषां ते पूत-पापाः सन्तो यज्ञैर् अग्निष्टोमातिरात्रादिभिः  
+ऋतुभिः अष्टौ वसव एकादश-रुद्राः द्वादशादित्याः प्रजापतिश् च वषट्कारश् चेत्य् उक्त-देवतास्व-रूपं मां परमेश्वरम् इष्ट्वा  
+सम्यग् आराध्य स्वर्गतिं स्वर्गप्राप्तिं प्रार्थयन्ते ।  
+ऽस्वर्गे लोके न भयं किंचनास्तिऽ ऽस्वर्गे लोका अमृतत्वं भजन्तेऽ इति स्वर्ग-फलं श्रुत्वा  
+स्वर्गो मे भूयाद् इति स्वर्ग-सुखम् एव कामयन्ते ते स्वर्ग-कामाः पुण्यम् अग्निष्टोमादि-पुण्य-कर्म-फलं सुरेन्द्र-लोकं स्वर्ग-स्थानमासाद्य  
+तत्र दिवि स्वर्गे दिव्यान् स्वर्गीयान् देव-भोगान् देवानां ये भोगा यच्छरीरं यद् योग्यं यत्सुखं तादृशान् एव भोगान् सुख-विशेषान् देवैः  
+प्रापिन्तान्वा देव-भोगान् अश्नन्ति अनुभुञ्जते ।  
+यावत्-संपात-मुषित्वेति न्यायेन यावत् पुण्य-फलानुभूति-निर्णयस् तावत् पर्यन्तं स्वर्ग-भोगान् अनुभवन्तीत्यर्थः ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-त्रैविद्या इति । ऋग्यजुःसामरूपाः तिस्रो विद्या येषां ते त्रिविद्याः त्रिविद्याः एव त्रैविद्याः । तिस्रो विद्या अधीयते विदन्तीति वा त्रैविद्याः । वेदत्रयोक्तकर्मपरायणा इत्यर्थः । मद्रूपं देवताऽन्तरमिति जानन्तो ऽपि परमार्थतो वेदत्रयविहितयज्ञैरिन्द्रादिरूपिणं मामेवेष्ट्वा संपूज्य यज्ञशिष्टं सोमं पिबन्तीति सोमपाः । तेनैव पूतपापा विगतकल्मषाः सन्तः स्वर्गतिं स्वर्गलोकगमनं प्रति ये प्रार्थयन्ते ते कामिनः पुण्यफलं सुरेन्द्रलोकमासाद्य दिवि स्वर्गे दिव्यानानुत्तमान् देवभोगानश्नन्ति भुञ्जते ।  
-स्वर्गप्राप्तिरपि भगवत्प्राप्तितुल्येति तत्राह--
+त्रैविद्या इति ।  
+ऋग्यजुः-साम-रूपाः तिस्रो विद्या येषां ते त्रिविद्याः त्रि-विद्याः एव त्रैविद्याः ।  
+तिस्रो विद्या अधीयते विदन्तीति वा त्रैविद्याः ।  
+वेद-त्रयोक्त-कर्म-परायणा इत्य् अर्थः ।  
+मद्-रूपं देवता ऽन्तरम् इति जानन्तो ऽपि परमार्थतो वेद-त्रय-विहित–यज्ञैर् इन्द्रादि-रूपिणं माम् एवेष्ट्वा संपूज्य  
+यज्ञ-शिष्टं सोमं पिबन्तीति सोमपाः ।  
+तेनैव पूत-पापा विगत-कल्मषाः सन्तः स्वर्गतिं स्वर्ग-लोक-गमनं प्रति ये प्रार्थयन्ते ते कामिनः पुण्य-फलं सुरेन्द्र-लोकमासाद्य  
+दिवि स्वर्गे दिव्यानानुत्तमान् देव-भोगान् अश्नन्ति भुञ्जते ।  
+स्वर्ग-प्राप्तिर् अपि भगवत्-प्राप्ति-तुल्येति तत्राह--
+</details>
 </details>
 </details>
 
@@ -391,3 +1215,31 @@ Those who know the three (branches of) knowledge, who drink the Soma juice, whos
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P116]] SLOKAM 20  
+त्रैविद्या मां सोमपाः पूतपापा  
+यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।  
+ते पुण्यमासाद्य सुरेन्द्रलोक-  
+मîन्ति दिव्यान्दिवि देवभोगान्॥  
+
+traividyA mAm somapA: pUtapApA
+
+yaj~nai: ishTvA svargatim prArthayante ।  
+
+te puNyam AsAdya surendralokam
+
+aSnanti divyAn divi devabhogAn ॥  
+Meaning:  
+
+Those who have learnt the karmakANDa of the VedAs pray for attainment of heaven by performing yaj~nAs, drinking soma juice offered therein. They, purified from their sins and earning merit, go to heaven and enjoy the divine pleasures there.
+
+Comments: The Lord has already said that until one reaches the brahmaloka all the other worlds cause return to earth. Here in these two slokAs He describes the plight of those who follow the ritualistic part of the Vedas pUrvamimAmsa, without resorting to the Vedanta, which forms the uttaramimAmsa, the later part of the VedAs, which deals with the Brahman and salvation.
+
+traividyA: means those who have learnt the three VedAs. atharvaveda is [[P117]] normally not included in the reference of vedic learning because it contains tAntric sections which are used for evil purposes like abhicAra homa etc. which are supposed to lead one towards hell. The later part of atharva also contains vedantic truths and some stotrAs from atharvaveda have found their way in the ritualistic worship but the veda as such is not learnt as the regular curriculum of vedic studies.
+
+somapA: - those who perform sacrifices. The term denotes the drinking of soma juice as a ritual in the yagAs. There is some misconception about drinking soma as consuming liquor by some ignorant persons. Soma juice is squeezed out of the soma creeper and only few drops are taken as the prAsada. pUtapApA: - only when the sins are destroyed and merit is acquired one can go to heaven. This is the necessary qualification for the performer of yaj~na for the sake of attaining heaven, in order to reap the benefit of the yaj~na. So it requires the austerities performed for inner and outer purification as a prerequisite for performance of a yaj~na.
+
+devAbhogAn - divine pleasures which mean pure sensual pleasures without suffering as a consequence as on earth.
+</details>

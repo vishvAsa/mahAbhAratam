@@ -16,9 +16,11 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः।  
 गन्धर्वाणां चित्ररथः सिद्धानां कपिलो मुनिः॥10.26॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,260 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.26॥**सर्ववृक्षाणां** मध्ये पूज्यः **अश्वत्थ** एव **अहम्।** **देवर्षीणां** मध्ये परमवैष्णवो **नारदः** अहम् अस्मि। **गन्धर्वाणां** देवगायकानां मध्ये **चित्ररथः** अस्मि। **सिद्धानां** योगनिष्ठानां परमोपास्यः **कपिलः** अहम्।
-</details>
+॥10.26॥ **सर्व-वृक्षाणां** मध्ये पूज्यः **अश्वत्थ** एवाहम्।
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥10.26॥ अश्वत्थ इति। ननुसर्ववृक्षाणाम् इत्येतदनुपपन्नं; पारिजाताद्यपेक्षया अश्वत्थस्य निकृष्टत्वादित्यत्रोक्तम्पूज्य इति। पारिजातादीनामप्यश्वत्थवत्पूज्यत्वं नास्तीति भावः। देवा मन्त्रदर्शिनो देवर्षयः; देवर्षिषु नारदस्य बहुप्रकारोऽतिशयो बहुषु प्रदेशेषु महाभारत एव प्रपञ्चितः। चित्ररथो गन्धर्वराजः। सिद्धानाम् इत्यादि पूर्वसञ्चितसुकृतविशेषवशाज्जन्मसिद्धाणिमाद्यैश्वर्यसिद्धिः। आदिविद्वान्सिद्धः इति कपिलमाहुः। ऋषिं प्रसूतं कपिलं (महान्तम्) यस्तमग्रे ज्ञानैर्बिभर्ति \[श्वे.उ.5।2\] इति च श्रुतिः। ददृशुः कपिलं तत्र वासुदेवं सनातनम् \[वा.रा.1।40।25\] इति चाहुः। अयमपि परशुरामादिवत्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.26 - 10.29 Of trees I am Asvattha which is worthy of worship. Of celestial seers I am Narada. Kamadhuk is the divine cow. I am Kandarpa, the cause of progeny. Sarpas are single-headed snakes while Nagas are many-headed snakes. Aatic creatures are known as Yadamsi. Of them I am Varuna. Of subdures, I am Yama, the son of the sun-god.
+10.26 Of trees I am Asvattha which is worthy of worship.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.26॥ **अश्वत्थ** इति।  
+ननु "**सर्व-वृक्षाणाम्**" इत्य् एतद् अनुपपन्नं, पारिजाताद्य्-अपेक्षयाश्वत्थस्य निकृष्टत्वाद् इत्य् अत्रोक्तं -- **पूज्य** इति।  
+पारिजातादीनाम् अप्य् अश्वत्थवत् पूज्यत्वं नास्तीति भावः।
+</details>
+</details>
+
+**देवर्षीणां** मध्ये परम-वैष्णवो **नारदो** ऽहम् अस्मि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Of celestial seers I am Narada.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+देवा मन्त्र-दर्शिनो देवर्षयः; देवर्षिषु नारदस्य बहु-प्रकारो ऽतिशयो बहुषु प्रदेशेषु महाभारते एव प्रपञ्चितः।
+</details>
+</details>
+
+**गन्धर्वाणां** देव-गायकानां मध्ये **चित्ररथो** ऽस्मि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+चित्ररथो गन्धर्व-राजः।
+</details>
+</details>
+
+**सिद्धानां** योग-निष्ठानां परमोपास्यः **कपिलो** ऽहम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+**सिद्धानाम्** इत्यादि -- पूर्व-सञ्चित-सुकृत-विशेष-वशाज् जन्म-सिद्धाणिमाद्य्-ऐश्वर्य-सिद्धिः।  
+"आदि-विद्वान् सिद्धः" इति कपिलम् आहुः।  
+
+> ऋषिं प्रसूतं कपिलं (महान्तं) यस् तम् अग्रे ज्ञानैर् बिभर्ति \[श्वे.उ.5।2\]  
+
+इति च श्रुतिः।  
+
+> ददृशुः कपिलं तत्र वासुदेवं सनातनम् \[वा.रा.1।40।25\]  
+
+इति चाहुः।  
+अयम् अपि परशु-रामादिवत्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘Of all the trees, I am the Aṣvattha;footnote{The 329th name of ‘Vishṇu’ the 330th being Skanda-dharaḥ. (Vide Bhattar’s Sahasranāma-Bhāshya).} of Devarshis, Nārada; Of Gandharvas, Chitraratha; and of Sidhhas, Muni Kapila.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P59]] Sloka 10.26
+
+अश्वत्थः  
+अश्वत्थः सर्ववृक्षाणां  
+सर्ववृक्षाणां  
+सर्ववृक्षाणां देवर्षीणां  
+देवर्षीणां  
+देवर्षीणां च नारदः  
+नारदः  
+नारदः ।  
+गन्धर्वाणां  
+गन्धर्वाणां चित्ररथः  
+चित्ररथः  
+चित्ररथः सिद्धानां  
+सिद्धानां  
+सिद्धानां कपिलो  
+कपिलो  
+कपिलो मुनिः  
+मुनिः  
+मुनिः ।।।।।।।। 26 ॥  
+26 ॥  
+उच्चैःश्रवसमश्वानां  
+उच्चैःश्रवसमश्वानां विद्धि  
+विद्धि  
+विद्धि माममृतोद्भवम्  
+माममृतोद्भवम्  
+माममृतोद्भवम् ।  
+ऐरावतं  
+ऐरावतं गजेन्द्राणां  
+गजेन्द्राणां  
+गजेन्द्राणां नराणां  
+नराणां  
+नराणां च नराधिपम्  
+नराधिपम्  
+नराधिपम् ।।।।।।।। 27 ॥  
+27 ॥  
+आयुधानामहं  
+आयुधानामहं वᮚं  
+वᮚं  
+वᮚं धेनूनामस्मि  
+धेनूनामस्मि  
+धेनूनामस्मि कामधुक्  
+कामधुक्  
+कामधुक् ।  
+प्रजनश्च  
+ास्मि  
+ास्मि कन्दर्पः  
+कन्दर्पः  
+कन्दर्पः सर्पाणामस्मि  
+सर्पाणामस्मि  
+सर्पाणामस्मि वासुकिः  
+वासुकिः  
+वासुकिः ।।।।।।।। 28 ॥  
+28 ॥  
+अनन्तश्च  
+ास्मि  
+ास्मि नागानां  
+नागानां  
+नागानां वरुणो  
+वरुणो  
+वरुणो यादसामहम्  
+यादसामहम्  
+यादसामहम् ।  
+पितॄणामर्यमा  
+पितॄणामर्यमा चास्मि  
+चास्मि  
+चास्मि यमः  
+यमः  
+यमः संयमतामहम्  
+संयमतामहम्  
+संयमतामहम् ।।।।।।।। 29 ॥  
+29 ॥  
+सर्ववृक्षाणाम् Among all trees अहं अश्वत्थ: I am the Ashvattha tree. देवर्षीणां Among all devarshis च  
+नारद: I am Narada. गन्धर्वाणां चित्ररथ: Among Gandharvas I am Chitraratha. सिद्धानां कपिलो मुनि:  
+
+Among Siddhas I am Kapila muni.
+
+अश्वानाम् Among horses अमृतोद्भवम् उच्छैश्श्रवसं मां विद्धि know ME as ucchaishravas which was born  
+during the churning of the ocean to get Amruta. गजेन्द्राणाम् ऐरावतं Know ME as the Airavata  
+among elephant kings and नराणां नराधिपम् as the King among men.  
+आयुधानाम् अहं वᮚं Among the wapons I am the Vajrayudha धेनूनां कामधुक् अस्मि Among cows I am  
+Kaamadhenu. प्रजन: कन्दर्पश्च  
+अस्मि I am also manmatha responsible for progeny. सर्पाणां वासुकि:  
+अस्मि Among single-hooded serpents I am Vasuki.  
+नागानाम् अनन्तश्च अस्मि Among many-hooded serpents I am Ananta. यादसाम् अहं वरुण: I am Varuna  
+among those who dwell in waters. पितॄणाम् अर्यमा च अस्मि I am also Aryama among pitrus. संयमतां  
+Among those who are responsible for giving punishment यम: अहम् I am Yama.  
+
+Page 59 of 77
+
+[[P60]] वृक्षाणां  
+वृक्षाणां पूज्योऽश्वत्थोऽहम्  
+पूज्योऽश्वत्थोऽहम्  
+पूज्योऽश्वत्थोऽहम् । देवर्षीणां  
+देवर्षीणां  
+देवर्षीणां नारदोऽहम्  
+नारदोऽहम्  
+नारदोऽहम् । कामधुक्  
+कामधुक्  
+कामधुक् – दिव्य  
+ा  
+दिव्य  
+ा सुरभि  
+सुरभि  
+सुरभि: : : : । जननहेतु  
+जननहेतु  
+जननहेतु: : : : कन्दर्पश्च  
+ाहमस्मि  
+कन्दर्पश्च  
+ाहमस्मि । सर्पा  
+सर्पा  
+सर्पा: : : :  
+एकशिरस  
+एकशिरस: : : : । नागा  
+नागा  
+नागा: : : : बहुशिरस  
+बहुशिरस  
+बहुशिरस: : : : । यादांसि  
+यादांसि  
+यादांसि – जलवासिन  
+जलवासिन  
+जलवासिन:,  
+
+:,
+
+:, तेषां  
+तेषां  
+तेषां वरुणोऽहम्  
+वरुणोऽहम्  
+वरुणोऽहम् । दण्डयतां  
+दण्डयतां  
+दण्डयतां वैवस्वतोऽहम्  
+वैवस्वतोऽहम्  
+वैवस्वतोऽहम् ।  
+
+Among trees, I am the Ashvatha which is worthy of worship. Among Devarshis I am Narada. Kamadhuk is the Divine cow Surabhi. I am Kandarpa, the cause of progeny. Kamadhuk is the Divine cow Surabhi. I am Kandarpa, the cause of progeny. To show there is To show there is no
+
+no पुनरुक्ति  
+पुनरुक्ति  
+पुनरुक्ति in  
+
+in
+
+in सर्प  
+सर्प  
+सर्प and  
+
+and
+
+and नाग  
+नाग  
+नाग, they are commented as single  
+
+, they are commented as single , they are commented as single-hooded and multi hooded and multi hooded and multi-hooded serpents, hooded serpents,
+
+यादांसि  
+यादांसि means those that are acquatic  
+
+means those that are acquatic means those that are acquatic - who dwell in waters. Among them I am Varuna. Among who dwell in waters. Among them I am Varuna. Among those who are responsible for giving punishments, I am those who are responsible for giving punishments, I am Yama. Yama.
+
+वृक्षाणां पूज्योऽश्वत्थोऽहम् – Sloka says सर्ववृक्षाणाम् – while with respect to पारिजातवृक्ष, अश्वत्थ is not  
+superior to it and so bhashya is पूज्योऽश्वत्थ: - meaning Parijata vruksha does not have pujyatva  
+
+while Ashvattha has is the bhaava.
+
+देवर्षीणां नारदोऽहम् – Gods who are seers of mantras are known as देवर्षिs. And Narada is well  
+
+known among them as found in various scriptures.
+
+चित्ररथ – Is the king of Gandharvas.  
+सिद्धानाम् – Siddhas are those who by birth have various सिद्धिs or special powers such as अणिमा  
+etc. due to some meritorious deeds done earlier. His greatness is told as ऋषि प्रसूतं कपिलं महान्तम्  
+(श्वे.5-2) and ददृशु: कपिलं तत्र वासुदेवं सनातनम् (रा.बा.40-24). He is also like परशुराम – आवेशावतार of  
+विष्णु. He is not the founder of सांख्यदर्शन but he is Bhagavan’s avatara only.  
+अमृतोद्भवम् – Sloka says born of अमृत. That indicates जन्मत: प्रकर्ष – superiority by birth. The  
+meaning is either अमृत is to be taken to mean जल or while churning to get Amruta, it was born.  
+गजेन्द्र – This denotes दिग्गजs. Among them Indra who is the Lord of दिक्पालकs has ऐरावत as his  
+vehicle and that is superior to others. Since ऐरावत also came during churning of the ocean,  
+अमृतोद्भवम् can be associated to this also.  
+नराणां नराधिपम् – The word नराधिपम् indicates excellence of the nature of controlling.  
+आयुधानाम् – This applies to weapons which are more recent because eternal weapons such as  
+सुदर्शन are superior to Vajrayudha which was created from the bones of दधीचि ऋषि.  
+
+Page 60 of 77
+
+[[P61]] अर्यमा – Is the king of Pirtus.
 </details>
 </details>
 
@@ -52,6 +290,14 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.26॥ --,**अश्वत्थः सर्व-वृक्षाणाम्; देवर्षीणां च नारदः** देवाः एव सन्तः ऋषित्वं प्राप्ताः मन्त्र-दर्शित्वात्ते देवर्षयः; तेषां नारदः अस्मि।  
+**गन्धर्वाणां चित्र-रथः** नाम गन्धर्वः अस्मि।  
+**सिद्धानां** जन्मनैव धर्म-ज्ञान–वैराग्यैश्वर्यातिशयं प्राप्तानां **कपिलो मुनिः**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.26॥ --,**अश्वत्थः सर्ववृक्षाणाम्; देवर्षीणां च नारदः** देवाः एव सन्तः ऋषित्वं प्राप्ताः मन्त्रदर्शित्वात्ते देवर्षयः; तेषां नारदः अस्मि। **गन्धर्वाणां चित्ररथः** नाम गन्धर्वः अस्मि। **सिद्धानां** जन्मनैव धर्मज्ञानवैराग्यैश्वर्यातिशयं प्राप्तानां **कपिलो मुनिः**॥
@@ -79,7 +325,7 @@ virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.26॥ सर्ववृक्षाणामित्यत्र सर्वशब्देन वनस्पतयो गृह्यन्ते।
+॥10.26॥ सर्व-वृक्षाणामित्यत्र सर्व-शब्देन वनस्पतयो गृह्यन्ते।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -90,23 +336,27 @@ virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
 
 <details><summary>धनपतिः</summary>
 
-॥10.26॥ देवानामेव सतां मन्त्रदर्शित्वात् ऋषित्वं प्राप्तानां
-नारदोऽस्मिं। सिद्धानां जन्मनैव धर्मज्ञानादिनिरतिशयं प्राप्तानाम्।
+॥10.26॥ देवानाम् एव सतां मन्त्र-दर्शित्वात् ऋषित्वं प्राप्तानां
+नारदोऽस्मिं।  
+सिद्धानां जन्मनैव धर्म-ज्ञानादि-निरतिशयं प्राप्तानाम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.26॥ सर्वेषां वृक्षाणां वनस्पतीनामन्येषां च। देवा एव सन्तो ये
-मन्त्रदर्शित्वेन ऋषित्वं प्राप्तास्ते देवर्षयस्तेषां मध्ये नारदोऽहमस्मि।
-गन्धर्वाणां गानधर्मिणां देवगायकानां मध्ये चित्ररथोऽहमस्मि। सिद्धानां
-जन्मनैव विनाप्रयत्नं धर्मज्ञानवैराग्यैश्वर्यातिशयं
-प्राप्तानामधिगतपरमार्थानां मध्ये कपिलो मुनिरहम्।
+॥10.26॥ सर्वेषां वृक्षाणां वनस्-पतीनाम् अन्येषां च।  
+देवा एव सन्तो ये
+मन्त्र-दर्शित्वेन ऋषित्वं प्राप्तास् ते देवर्षयस् तेषां मध्ये नारदो ऽहमस्मि।
+गन्धर्वाणां गानधर्मिणां देव-गायकानां मध्ये चित्र-रथो ऽहमस्मि।  
+सिद्धानां
+जन्मनैव विनाप्रयत्नं धर्म-ज्ञान–वैराग्यैश्वर्यातिशयं
+प्राप्तानाम् अधिगत-परमार्थानां मध्ये कपिलो मुनिर् अहम्।
 </details>
-
 
 <details><summary>रामरायः - २६</summary>
 
-अश्वत्थ इति। ‘मूलतो ब्रह्मरूपाय मध्यतो विष्णुरूपिणे। अग्रतः शिवरूपाय वृक्षराजाय ते नमः॥’ इति भजनीयत्वाद् अश्वत्थस्योत्कृष्टत्वम्॥२६॥
+अश्वत्थ इति।  
+‘मूलतो ब्रह्म-रूपाय मध्यतो विष्णु-रूपिणे।  
+अग्रतः शिव-रूपाय वृक्षराजाय ते नमः॥’ इति भजनीयत्वाद् अश्वत्थस्योत्कृष्टत्वम्॥२६॥
 
 [[५०९]]
 </details>
@@ -118,13 +368,22 @@ Of all trees (I am) the Asvattha, and Nârada of divine Rishis, Chitraratha of G
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-अश्वत्थ इत्यादिद्वयोः स्पष्टोऽर्थः ।
+अश्वत्थ इत्यादि-द्वयोः स्पष्टो ऽर्थः ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अश्वत्थ इति । सर्ववृक्षाणां वनस्पतीनां मध्ये वृक्षराजो ऽस्मीत्याह — अश्वत्थ इति । त्रिमूर्तिप्रतीकत्वात् । ये देवा मन्त्रदर्शनत ऋषित्वं प्राप्ताः तेषां देवर्षीणां नारदो ऽस्मीत्याह — नारद इति । भागवतप्रधानत्वात् । गन्धर्वाणां मध्ये तत्प्रवरो ऽस्मीत्याह — चित्ररथ इति । गायकोत्तमत्वात् । जातमात्रेणावगतपरमार्थतत्त्वानां राजा ऽस्मीत्याह— कपिलो मुनिरिति ।  
-उच्चैःश्रवऐरा सेर्मोन्तनराधिपा मद्भूतित्वेन सेव्या इत्याह —
+अश्वत्थ इति ।  
+सर्व-वृक्षाणां वनस्-पतीनां मध्ये वृक्ष-राजो ऽस्मीत्याह — अश्वत्थ इति ।  
+त्रि-मूर्ति-प्रतीकत्वात् ।  
+ये देवा मन्त्र-दर्शनत ऋषित्वं प्राप्ताः  
+तेषां देवर्षीणां नारदो ऽस्मीत्याह — नारद इति ।  
+भागवत-प्रधानत्वात् ।  
+गन्धर्वाणां मध्ये तत्-प्रवरो ऽस्मीत्याह — चित्र-रथ इति ।  
+गायकोत्तमत्वात् ।  
+जातमात्रेणावगत-परमार्थ-तत्त्वानां राजा ऽस्मीत्याह— कपिलो मुनिर् इति ।  
+उच्चैःश्रवऐरा सेर्मोन्तनराधिपा मद्-भूतित्वेन सेव्या इत्य् आह —
+</details>
 </details>
 </details>
 
@@ -331,3 +590,25 @@ Among sacrifices I am the Gapa sacrifice; the Himâlaya among the firmly-fixed (
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P179]] SLOKAM 26  
+अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः।  
+गन्धर्वाणां चित्ररथः सिद्धानां कपिलो मुनिः॥  
+aSvattha: sarvavrkshANAm devarshINAm ca nArada: ।  
+gandharvANAm citraratha: siddhAnAm kapila: muni: ॥  
+Meaning:  
+
+I am the aSvatta among the trees and nArada among the divine rishis. I am Citraratha among the GandharvAs and the sage Kapila among the siddhAs. Comments: aSvattha is peepul tree or what is called in Tamil as arasa maram. It is worshipped as divine and hence is the manifestation of the Lord. The aSvattha is eulogized in the purANAs as follows: mUle vishNu sthito nityam skandhe keSava eva ca nArAyaNastu SakhAsu patreshu bhagavAn hari:
+
+phale acyuto na sandeha: sarvadIvai: samanvita: ॥  
+
+VishNu is at the root always and KeSava at the joints, nArAyaNa in the branches, Lord Hari is in the leaves. acyuta with all the devAs is in the fruit and there is no doubt about this.
+
+nArada is prominent among the devarshis, who are the ones who know the past, present and future, reside in heaven and have the capacity to go wherever he likes and endowed with divine sight.
+
+Citraratha is the king of gandharvAs.
+
+[[P180]] The word siddha here means the perfect one. Kapila was the incarnation of the Lord Himself and hence the manifestation of the Lord.
+</details>

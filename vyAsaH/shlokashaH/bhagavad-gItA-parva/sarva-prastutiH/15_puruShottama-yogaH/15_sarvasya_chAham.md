@@ -16,6 +16,7 @@ title = "15 सर्वस्य चाहम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/15_sarvasya_chAham.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सर्वस्य चाहं हृदि सन्निविष्टो  
 मत्तः स्मृतिर्ज्ञानमपोहनं च।  
@@ -23,48 +24,1532 @@ title = "15 सर्वस्य चाहम्"
 वेदान्तकृद्वेदविदेव चाहम्॥15.15॥
 </details>
 
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+सर्वस्य चाहं हृदि सन्निविष्टो  
+मत्तः स्मृतिर्ज्ञानमपोहनं च।  
+वेदैश्च सर्वैरहमेव वेद्यो  
+वेदान्तकृद्वेदविदेव चाहम्॥15.15॥
+</details>
+</details>
+
 </div>
 
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/15_puruShottama-yogaH/15_sarvasya_chAham.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥15.15॥ तयोः सोमवैश्वानरयोः **सर्वस्य** भूतजातस्य **च** सकलप्रवृत्तिनिवृत्तिमूलज्ञानोदयदेशे हृदि सर्वं मत्सङ्कलपेन नियच्छन् **अहम्** आत्मतया **सन्निविष्टः**।  
-        
-तथा आहुः श्रुतयः -- अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा (तै॰ आ॰ 3।11)यः पृथिव्यां तिष्ठन् (बृह॰ उ॰ 3।7।3)य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमयति। (बृह॰ उ॰ 3।7।22)पद्मकोशप्रतीकांश हृदयं चाप्यधोमुखम्। (तै॰ ना॰ 11)अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म (छा॰ उ॰ 8।1।1) इत्याद्याः।  
-        
-स्मृतयश् चशास्ता विष्णुरशेषस्य जगतो यो जगन्मयः। (वि॰ पु॰ 1।17।20)प्रशासितारं सर्वेषामणीयांसमणीयसाम्। (मनु॰ 12।122)यमो वैवस्वतो राजा यस्तवैष हृदि स्थितः। (मनु॰ 8।92) इत्याद्याः। अतो **मत्तः** एव सर्वेषां **स्मृतिः** जायते; स्मृतिः पूर्वानुभूतविषयम् अनुभवसंस्कारमात्रजं ज्ञानम्। **ज्ञानम्** इन्द्रियलिङ्गागमयोगजो वस्तुनिश्चयः; सो ऽपि मत्तः। **अपोहनं च;** अपोहनं ज्ञाननिवृत्तिः। अपोहनम् ऊहनं वा ऊहनम् ऊहः; ऊहो नाम -- इदं प्रमाणम् इत्थं प्रवर्तितुम् अहर्ति इति प्रमाणप्रवृत्त्यर्हताविषयं सामग्यादिनिरूपणजन्यं प्रमाणानुग्राहकं ज्ञानम् ऊहो नाम वितर्कः; स च मत्त एव।**वेदैश् च सर्वैर् अहम् एव वेद्यः।** अतो ऽग्निवायुसूर्यसोमेन्द्रादीनां मदन्तर्यामिकत्वेन मदात्मकत्वात् तत्प्रतिपादनपरैर् अपि सर्वैर् वेदैर् अहम् एव वेद्यः; देवमनुष्यादिशब्दैर् जीवात्मा इव।  
-        
-**वेदान्तकृत्** वेदानाम् इन्द्रं यजेत् (शत॰ ब्रा॰ 5।1।6)वरुणं यजेत (शत॰ ब्रा॰ 2।3।37) इत्य् एवमादीनाम् अन्तः फलं फले हि ते सर्वे वेदाः पर्यवस्यन्ति; अन्तकृत् फलकृत्; वेदोदितफलस्य प्रदाता च अहम् एव इत्यर्थः।  
-        
-तदुक्तं पूर्वम् एव -- यो यो यां यां तुनं भक्तः श्रद्धयार्चितुमिच्छति। (गीता 7।21) इत्यारभ्यलभते च ततः कामान् मयैव विहितान् हि तान्। (गीता 7।22) इतिअहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च॥ (गीता 9।24) इति च।**वेदविद् एव च अहं** वेदविच् च अहम् एव; एवं मदभिधायिनं वेदम् अहम् एव वेद। इतो ऽन्यथा यो वेदार्थं ब्रूते; न स वेदविद् इत्य् अभिप्रायः। अतः मत्त एव सर्व वेदानां सारभूतम् अर्थं श्रृणु --
+॥15.15॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥15.15॥ एक एव हि वायुः शारीरो ऽनेक-वृत्तिर् इति "पञ्चवृत्तिर् मनोवद् व्यपदिश्यते" \[ब्र॰ सू॰ 2।4।12\] इति सूत्र-भाष्येण "प्राणो ऽपानो व्यान उदानः समान इत्य् एतत् सर्वं प्राण एव" \[बृ॰ उ॰ 1।5।3\] इति श्रुत्योपपादितम्।  
+सर्वस्य चाहम् इति श्लोकस्यासाङ्गत्य-शङ्का-परिहारायोक्त-सामानाधिकरण्य-हेतु-परत्वेन सङ्गतिम् आह -- **अत्र परम-पुरुष-विभूति-भूताव्** इत्यादिना।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+तयोः सोम-वैश्वानरयोः **सर्वस्य** भूत-जातस्य **च** सकल-प्रवृत्ति-निवृत्ति-मूल-ज्ञानोदय-देशे हृदि  
+सर्वं मत्-सङ्कल्पेन नियच्छन्न् **अहम्** आत्मतया **सन्निविष्टः**।
 
-॥15.15॥ एक एव हि वायुः शारीरोऽनेकवृत्तिरितिपञ्चवृत्तिर्मनोवद्व्यपदिश्यते \[ब्र.सू.2।4।12\] इति सूत्रभाष्येण प्राणोऽपानो व्यान उदानः समान इत्येतत्सर्वं प्राण एव \[बृ.उ.1।5।3\] इति श्रुत्योपपादितम्। सर्वस्य चाहम् इति श्लोकस्यासाङ्गत्यशङ्कापरिहारायोक्तसामानाधिकरण्यहेतुपरत्वेन सङ्गतिमाहअत्र परमपुरुषविभूतिभूतावित्यादिना। चशब्द उक्तसमुच्चयार्थ इत्यभिप्रेत्य उक्तार्थमाहतयोः सोमवैश्वानरयोरिति। सर्वस्य इत्यस्यहृदि इत्येतत्समभिव्याहारसामर्थ्यलब्धार्थमाह -- सर्वस्य च भूतजातस्येति। हृदि इति निर्देशस्य प्रयोजनं सूचयितुं तत्स्वभावमाहसकलप्रवृत्तीति। आकाशवन्निविष्टत्वव्यवच्छेदायाह -- आत्मतया सन्निविष्ट इति। आत्मत्वोपपादनायोक्तंसर्वं मत्सङ्कल्पेन नियच्छन्निति।  
-        
-तथाहुरिति। नियमनार्थमन्तःप्रविष्टत्वेनात्मत्वेन चेममाहुरित्यर्थः। प्रथमपादोक्तार्थो द्वितीयपादेनोच्यमानार्थे हेतुरित्याहअत इति। सर्वेषां जायत इति चार्थसिद्धकथनम्। श्रुत्युपबृंहणस्मृतिभ्रमव्युदासायाहस्मृतिरिति। बाह्यविषयानन्वितत्वमतव्युदासायोक्तम्पूर्वानुभूतविषयमिति। प्रत्यभिज्ञानप्रत्यक्षव्यावृत्यर्थम्मात्रपदम्। गोबलीवर्दन्यायमभिप्रेत्य ज्ञानपदं व्याचष्टे -- इन्द्रियलिङ्गेति। अपोढदोषः इत्यादिप्रयोगानुसारेणापोहनशब्दस्य निवृत्तिपरत्वम्; निवृत्तेः प्रतियोगिसाकाङ्क्षत्वेन प्रकृतज्ञानप्रतियोगिकत्वं चाभिप्रेत्याहअपोहनं ज्ञाननिवृत्तिरिति। पूर्वम्अप परी वर्जने \[अष्टा.1।4।88\] इत्यपेत्यस्य वर्जनद्योतकत्वमभिप्रेत्य व्याख्यातम् इदानीं तदविवक्षयाअध्याहारस्तर्क ऊहः \[अमरः1।5।3\] इति कोशानुसारेण ज्ञानपदोक्तप्रमाणज्ञानानुग्राहकतर्कपरत्वमुचितमित्यभिप्रायेण व्याचष्टेअपोहनमूहनं वेति। ऊहनशब्दश्च भावे ल्युडन्त इत्याशयेनाहऊहनमूह इति। इत्थं प्रवर्तितुमर्हतीति -- चाक्षुषप्रमा रूपिरूपतदेकाश्रययोग्यचक्षुस्सम्बन्धविषये प्रवर्तितुमर्हतीत्येवमादिरूपप्रमाणप्रवृत्त्यर्हताविषयमित्यर्थः।  
-        
-सर्वस्य चाहं हृदि सन्निविष्टः इत्युक्तसर्वान्तरात्मत्वस्यवेदैश्च सर्वैरहमेव वेद्यः इत्यत्रापि हेतुत्वमाह -- अत इति। सर्वैर्वेदैरहमेव वेद्य इति -- नारायणं महाज्ञेयं वचसां वाच्यमुत्तमम् इत्युक्तप्रधानवेद्योऽहमेवेत्यर्थः। शरीरवाचिशब्दैरात्मन एव प्रधानवेद्यत्वे दृष्टान्तमाह -- देवमनुष्यादीति। चत्वारः पञ्चदशरात्रा देवत्वं गच्छन्तिवाचिकैः पक्षिमृगतां मानसैरन्त्यजातिताम्। शरीरजैः कर्मदोषैर्याति स्थावरतां नरः \[मनुः12।9\] इत्याद्यनन्यथासिद्धवैदिकलौकिकप्रयोगान्मनुष्यादिशब्दानामात्मपर्यन्तत्वं मुख्यमेवेति भावः। वेदान्तशब्दस्योपनिषत्परत्वे वेदनाशपरत्वे प्रकृतासङ्गत्यानुपपत्त्या चान्तशब्दस्य चरमवाचिअभिप्रेत्य व्याचष्टे -- वेदानामिति। इन्द्रं यजेतेति -- इन्द्रं यजेत वरुणं यजेत इत्येवमर्थवाक्यानामित्यर्थः। ऐन्द्रं दध्यमावास्यायाम् \[यजु.2।5।4।1\]ऐन्द्रं पयोऽमावास्यायान्तावतो वारुणांश्चतुष्कपालान्निर्वपेत् \[यजुः2।3।12।1\] इत्यादीनामिति यावत्। अन्तशब्दस्य कथं फलपरत्वम् इत्यतस्तदुपपादयतिफले हीति। अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च \[9।24\] इतिवत्। वेदैश्च सर्वैरहमेव वेद्यः इत्यनेन फलितसर्वकर्मसमाराध्यत्वानन्तरं तत्फलप्रदत्वोक्तिस्तैरेव सङ्गतेति सूचयन्फलितमर्थं ससंवादमाह -- वेदोदितफलस्येत्यादिना। एवकारस्य यथाश्रुतान्वये अयोगव्यवच्छेदार्थत्वं स्यात् तच्चायुक्तम्; भगवति वेदवित्त्वायोगस्यायुक्तेः अतो विशेष्यान्वयमाह -- वेदविच्चाहमेवेति। ये च वेदविदो विप्राः \[म.भा.3।66।26\] इति भगवदतिरिक्तानामपि वेदवित्त्वप्रतीतेः। अहमेवेति कथमितरयोगव्यवच्छेदः इत्यतस्तदभिप्रायमाह -- एवं मदभिधायिनमिति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-15.15 Controlling everything by My will, I exist as 'the self in their hearts', namely, in the place from which springs knowledge, the root of activity and inactivity of all beings as also of the Soma and digestive fire. So the Srutis declare in the following texts: 'Entering within, He is the ruler of all things and the Self of all' (Tai. A., 3.11), 'He who, dwelling in the earth ৷৷. He who, dwelling in the self, is within the self ৷৷. who controls the earth' (Br. U. Madh., 3.7. 3. 22); 'The heart which is comparable to an inverted lotus-bud' (Ma. Na., 11.7); and
-'Now, here, in the city of brahman, is an abode, a small lotus-flower'
-(Cha. U., 8.1.1). The Smrtis also declare thus: 'Visnu is the ruler of the whole universe, who permeates the universe' (V. P., 1.17. 20), 'He is the ruler of all, who is minutely small among those who are minutely small (Manu., 12.122); and 'He is the controller, the judge, the King,
-who is seated in your heart' (Ibid., 8.92). Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge springing from experience and its subtle impressions. They have for their contents past experiences. 'Knowledge' is determination of a thing through the senses, inference, the scriptures and intuitive meditation. This is also from Me. So does 'Apohana' too. 'Apohana' signifies the cessation of knowledge. 'Apohana' may also mean 'Uhana' (conjectural knowledge). Uhana is 'Uha' (conjecture). 'Uha' is that knowledge which is accessory to the actual means of knowledge (Pramana). It is done by determining whether that means of knowledge can be operative with reference to the particular subject-matter on hand, through the examination of the instruments of that means of knowledge (Pramana). This 'Uha' also comes from Me. Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, Surya, Soma, Vayu, Sun and Indra and other divinities as their self. The Vedas are intent on speaking of them
-(i.e., the divinities). 'I am to be known from all the Vedas; for, terms like gods, men etc., signify the individual selves in them. I bring about the fruition of the Veda. 'Vedanta', here means the end, namely,
-the fruition, of Vedic injunctions like 'Let sacrifice be made to Indra' and 'Let sacrifice be made to Varuna.' For, all Vedas find their consummation in fruition. 'Antakrt' means grantor of fruits. The meaning is: 'I alone am the grantor of the fruition described in the Vedas.' This has been already declared in the verses beginning from, 'Whichever devotee seeks to worship with faith whatever form' and ending with,
-'From that faith he gets the objects of his desire, granted in reality by Me alone' (7.21 - 22); and also 'I am the enjoyer and the only Lord of all sacrifices' (9.24). I am the knower of the Vedas; I know the Veda that speaks about Me. The sense is that he who speaks of the meaning of the Vedas as otherwise than this import, is not the knower of the Vedas.
+15.15 Controlling everything by My will, I exist as 'the self in their hearts', namely, in the place from which springs knowledge, the root of activity and inactivity of all beings as also of the Soma and digestive fire.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+च-शब्द उक्त-समुच्चयार्थ इत्य् अभिप्रेत्योक्तार्थम् आह -- **तयोः सोम-वैश्वानरयोर्** इति।  
+**सर्वस्ये**त्यस्य **हृदी**त्येतत्-समभिव्याहार-सामर्थ्य-लब्धार्थम् आह -- **सर्वस्य च भूत-जातस्ये**ति।  
+**हृदी**ति निर्देशस्य प्रयोजनं सूचयितुं तत्-स्वभावम् आह -- **सकल-प्रवृत्ती**ति।  
+आकाशवन् निविष्टत्व-व्यवच्छेदायाह -- **आत्मतया सन्निविष्ट** इति।  
+आत्मत्वोपपादनायोक्तं **सर्वं मत्-सङ्कल्पेन नियच्छन्न्** इति।
+</details>
+</details>
+
+तथाहुः श्रुतयः --
+
+> अन्तःप्रविष्टः शास्ता जनानां सर्वात्मा (तै॰ आ॰ 3।11)  
+> यः पृथिव्यां तिष्ठन् (बृह॰ उ॰ 3।7।3) ... य आत्मनि तिष्ठन्न् आत्मनो ऽन्तरो यमयति। (बृह॰ उ॰ 3।7।22)  
+> पद्मकोश-प्रतीकाशं हृदयं चाप्यधोमुखम्। (तै॰ ना॰ 11)  
+> अथ यद् इदम् अस्मिन् ब्रह्म-पुरे दहरं पुण्डरीकं वेश्म (छा॰ उ॰ 8।1।1)
+
+इत्याद्याः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+So the Srutis declare in the following texts: 'Entering within, He is the ruler of all things and the Self of all' (Tai. A., 3.11), 'He who, dwelling in the earth ৷৷. He who, dwelling in the self, is within the self ৷৷. who controls the earth' (Br. U. Madh., 3.7. 3. 22); 'The heart which is comparable to an inverted lotus-bud' (Ma. Na., 11.7); and 'Now, here, in the city of brahman, is an abode, a small lotus-flower' (Cha. U., 8.1.1).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**तथाहुर्** इति। नियमनार्थम् अन्तः-प्रविष्टत्वेनात्मत्वेन चेमम् आहुर् इत्य् अर्थः।
+</details>
+</details>
+
+स्मृतयश् च --
+
+> शास्ता विष्णुर् अशेषस्य जगतो यो जगन्मयः। (वि॰ पु॰ 1।17।20)  
+> प्रशासितारं सर्वेषाम् अणीयांसम् अणीयसाम्। (मनु॰ 12।122)  
+> यमो वैवस्वतो राजा यस् तवैष हृदि स्थितः। (मनु॰ 8।92)
+
+इत्याद्याः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The Smrtis also declare thus: 'Visnu is the ruler of the whole universe, who permeates the universe' (V. P., 1.17. 20), 'He is the ruler of all, who is minutely small among those who are minutely small (Manu., 12.122); and 'He is the controller, the judge, the King, who is seated in your heart' (Ibid., 8.92).
+</details>
+</details>
+
+अतो **मत्त** एव सर्वेषां **स्मृतिर्** जायते;  
+स्मृतिः पूर्वानुभूत-विषयम् अनुभव-संस्कार-मात्रजं ज्ञानम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge springing from experience and its subtle impressions. They have for their contents past experiences.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रथम-पादोक्तार्थो द्वितीय-पादेनोच्यमानार्थे हेतुर इत्याह -- **अत** इति। सर्वेषां जायत इति चार्थ-सिद्ध-कथनम्।  
+श्रुत्य्-उपबृंहण-स्मृति-भ्रम-व्युदासायाह -- **स्मृतिर्** इति।  
+बाह्य-विषयानन्वितत्व-मत-व्युदासायोक्तं **पूर्वानुभूत-विषयम्** इति।  
+प्रत्यभिज्ञान-प्रत्यक्ष-व्यावृत्त्यर्थं **मात्र**-पदम्।
+</details>
+</details>
+
+**ज्ञानम्** इन्द्रिय-लिङ्गागम-योगजो वस्तु-निश्चयः; सो ऽपि मत्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Knowledge' is determination of a thing through the senses, inference, the scriptures and intuitive meditation. This is also from Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+गो-बलीवर्द-न्यायम् अभिप्रेत्य ज्ञान-पदं व्याचष्टे -- **इन्द्रिय-लिङ्गेति**।
+</details>
+</details>
+
+**अपोहनं च;** अपोहनं ज्ञान-निवृत्तिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+So does 'Apohana' too. 'Apohana' signifies the cessation of knowledge.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"अपोढ-दोषः" इत्यादि-प्रयोगानुसारेणापोहन-शब्दस्य निवृत्ति-परत्वम्; निवृत्तेः प्रतियोगि-साकाङ्क्षत्वेन प्रकृत-ज्ञान-प्रतियोगिकत्वं चाभिप्रेत्याह -- **अपोहनं ज्ञान-निवृत्तिर्** इति।
+</details>
+</details>
+
+अपोहनम् ऊहनं वा ऊहनम् ऊहः;  
+ऊहो नाम -- "इदं प्रमाणम् इत्थं प्रवर्तितुम् अर्हती"ति  
+प्रमाण-प्रवृत्त्य्-अर्हता-विषयं सामग्र्यादि-निरूपण-जन्यं प्रमाणानुग्राहकं ज्ञानम् ऊहो नाम वितर्कः;  
+स च मत्त एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Apohana' may also mean 'Uhana' (conjectural knowledge). Uhana is 'Uha' (conjecture). 'Uha' is that knowledge which is accessory to the actual means of knowledge (Pramana). It is done by determining whether that means of knowledge can be operative with reference to the particular subject-matter on hand, through the examination of the instruments of that means of knowledge (Pramana). This 'Uha' also comes from Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पूर्वम् "अप परी वर्जने" \[अष्टा॰ 1।4।88\] इत्य् अपेत्यस्य वर्जन-द्योतकत्वम् अभिप्रेत्य व्याख्यातम्, इदानीं तद्-अविवक्षया "अध्याहारस् तर्क ऊहः" \[अमरः 1।5।3\] इति कोशानुसारेण ज्ञान-पदोक्त-प्रमाण-ज्ञानानुग्राहक-तर्क-परत्वम् उचितम् इत्य् अभिप्रायेण व्याचष्टे -- **अपोहनम् ऊहनं वेति**।  
+ऊहन-शब्दश् च भावे ल्युडन्त इत्याशयेनाह -- **ऊहनम् ऊह** इति।  
+**इत्थं प्रवर्तितुम् अर्हतीति** -- चाक्षुष-प्रमा रूपि-रूप-तद्-एकाश्रय-योग्य-चक्षुस्-सम्बन्ध-विषये प्रवर्तितुम् अर्हतीत्य् एवम्-आदि-रूप-प्रमाण-प्रवृत्त्य्-अर्हता-विषयम् इत्य् अर्थः।
+</details>
+</details>
+
+**वेदैश् च सर्वैर् अहम् एव वेद्यः।**  
+अतो ऽग्नि-वायु-सूर्य-सोमेन्द्रादीनां मद्-अन्तर्यामिकत्वेन मद्-आत्मकत्वात्  
+तत्-प्रतिपादन-परैर् अपि सर्वैर् वेदैर् अहम् एव वेद्यः; देव-मनुष्यादि-शब्दैर् जीवात्मेव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, Surya, Soma, Vayu, Sun and Indra and other divinities as their self. The Vedas are intent on speaking of them (i.e., the divinities). 'I am to be known from all the Vedas; for, terms like gods, men etc., signify the individual selves in them.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सर्वस्य चाहं हृदि सन्निविष्ट** इत्य्-उक्त-सर्वान्तरात्मत्वस्य **वेदैश् च सर्वैर् अहम् एव वेद्य** इत्य् अत्रापि हेतुत्वम् आह -- **अत** इति।  
+**सर्वैर् वेदैर् अहम् एव वेद्य** इति -- "नारायणं महा-ज्ञेयं वचसां वाच्यम् उत्तमम्" इत्य्-उक्त-प्रधान-वेद्यो ऽहम् एवेत्य् अर्थः।  
+शरीर-वाचि-शब्दैर् आत्मन एव प्रधान-वेद्यत्वे दृष्टान्तम् आह -- **देव-मनुष्यादीति**।
+
+> चत्वारः पञ्चदश-रात्रा देवत्वं गच्छन्ति  
+> वाचिकैः पक्षि-मृगतां मानसैर् अन्त्य-जातिताम्।  
+> शरीरजैः कर्म-दोषैर् याति स्थावरतां नरः॥ \[मनुः 12।9\]
+
+इत्याद्य्-अनन्यथा-सिद्ध-वैदिक-लौकिक-प्रयोगान् मनुष्यादि-शब्दानाम् आत्म-पर्यन्तत्वं मुख्यम् एवेति भावः।
+</details>
+</details>
+
+**वेदान्तकृद्** वेदानाम् -- "इन्द्रं यजेत" (शत॰ ब्रा॰ 5।1।6), "वरुणं यजेत" (शत॰ ब्रा॰ 2।3।37) -- इत्य् एवमादीनाम् अन्तः फलम्;  
+फले हि ते सर्वे वेदाः पर्यवस्यन्ति;  
+अन्त-कृत् फल-कृत्;  
+वेदोदित-फलस्य प्रदाता चाहम् एवेत्य् अर्थः।  
+तद् उक्तं पूर्वम् एव --
+
+> यो यो यां यां तनुं भक्तः श्रद्धयार्चितुम् इच्छति। (गीता 7।21)
+
+इत्यारभ्य --
+
+> लभते च ततः कामान् मयैव विहितान् हि तान्। (गीता 7।22)
+
+इति,
+
+> अहं हि सर्व-यज्ञानां भोक्ता च प्रभुर एव च॥ (गीता 9।24)
+
+इति च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I bring about the fruition of the Veda. 'Vedanta', here means the end, namely, the fruition, of Vedic injunctions like 'Let sacrifice be made to Indra' and 'Let sacrifice be made to Varuna.' For, all Vedas find their consummation in fruition. 'Antakrt' means grantor of fruits. The meaning is: 'I alone am the grantor of the fruition described in the Vedas.' This has been already declared in the verses beginning from, 'Whichever devotee seeks to worship with faith whatever form' and ending with, 'From that faith he gets the objects of his desire, granted in reality by Me alone' (7.21 - 22); and also 'I am the enjoyer and the only Lord of all sacrifices' (9.24).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वेदान्त-शब्दस्योपनिषत्-परत्वे वेद-नाश-परत्वे प्रकृतासङ्गत्यानुपपत्त्या चान्त-शब्दस्य चरम-वाच्य् अभिप्रेत्य व्याचष्टे -- **वेदानाम्** इति।  
+**इन्द्रं यजेते**ति -- "इन्द्रं यजेत, वरुणं यजेत" इत्य् एवम्-अर्थ-वाक्यानाम् इत्य् अर्थः। "ऐन्द्रं दध्य् अमावास्यायाम्" \[यजु॰ 2।5।4।1\], "ऐन्द्रं पयो ऽमावास्यायान् तावतो वारुणांश् चतुष्-कपालान् निर्वपेत्" \[यजुः 2।3।12।1\] इत्यादीनाम् इति यावत्।  
+अन्त-शब्दस्य कथं फल-परत्वम् इत्य् अतस् तद् उपपादयति -- **फले ही**ति।  
+"अहं हि सर्व-यज्ञानां भोक्ता च प्रभुर एव च" \[9।24\] इतिवत्।  
+"वेदैश् च सर्वैर् अहम् एव वेद्य" इत्य् अनेन फलित-सर्व-कर्म-समाराध्यत्वानन्तरं तत्-फल-प्रदत्वोक्तिस् तैर् एव सङ्गतेति सूचयन् फलितम् अर्थं स-संवादम् आह -- **वेदोदित-फलस्ये**त्यादिना।
+</details>
+</details>
+
+**वेदविद् एव चाहं** वेदविच् चाहम् एव;  
+एवं मद्-अभिधायिनं वेदम् अहम् एव वेद।  
+इतो ऽन्यथा यो वेदार्थं ब्रूते, न स वेदविद् इत्य् अभिप्रायः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I am the knower of the Vedas; I know the Veda that speaks about Me. The sense is that he who speaks of the meaning of the Vedas as otherwise than this import, is not the knower of the Vedas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एवकारस्य यथा-श्रुतान्वये ऽयोग-व्यवच्छेदार्थत्वं स्यात्, तच् चायुक्तम्; भगवति वेद-वित्त्वायोगस्यायुक्तेः, अतो विशेष्यान्वयम् आह -- **वेदविच् चाहम् एवे**ति। "ये च वेद-विदो विप्राः" \[म॰ भा॰ 3।66।26\] इति भगवद्-अतिरिक्तानाम् अपि वेद-वित्त्व-प्रतीतेः।  
+**अहम् एवे**ति कथम् इतर-योग-व्यवच्छेद इत्य् अतस् तद्-अभिप्रायम् आह -- **एवं मद्-अभिधायिनम्** इति।
+</details>
+</details>
+
+अतो मत्त एव सर्व-वेदानां सार-भूतम् अर्थं शृणु --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
 Therefore, listen from Me alone the meaning or the essene of the Vedas.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Verily am I enshrined in the hearts of all; from Me is memory, wisdom, and deprivation. And I, by all the Vedas, am to be known; I the Maker of the ends of the Vedas; and I too am the Veda-knower.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P32]] Sloka 15.15
+
+अत्रअत्रअत्रअत्र परमपुरुषविभूतिभूतौ  
+परमपुरुषविभूतिभूतौ  
+परमपुरुषविभूतिभूतौ सोमवैश्वानरौ  
+सोमवैश्वानरौ  
+सोमवैश्वानरौ ‘अहं  
+अहं  
+अहं सोमो  
+सोमो  
+सोमो भूत्वा  
+भूत्वा  
+भूत्वा’, ‘  
+
+’, ‘
+
+’, ‘वैश्वानरो  
+वैश्वानरो  
+वैश्वानरो भूत्वा  
+भूत्वा  
+भूत्वा इति  
+इति  
+इति’ तत्सामानाधिकरण्येन  
+तत्सामानाधिकरण्येन  
+तत्सामानाधिकरण्येन निर्दिष्टौ  
+निर्दिष्टौ  
+निर्दिष्टौ । तयोः  
+तयोः  
+च सर्वस्य  
+सर्वस्य  
+सर्वस्य भूतजातस्य  
+भूतजातस्य  
+भूतजातस्य च परमपुरुषसामानाधिकरण्यनिर्देश  
+परमपुरुषसामानाधिकरण्यनिर्देश  
+परमपुरुषसामानाधिकरण्यनिर्देश हेतुम्  
+हेतुम्  
+हेतुम् आह  
+आह  
+आह –  
+
+In this context, In this context, Soma a Soma a Soma and Vaishvaanara, the vibhutis of Paramapurusha, were told in nd Vaishvaanara, the vibhutis of Paramapurusha, were told in concomitant coordination with Paramatman as ‘
+
+concomitant coordination with Paramatman as ‘अहं  
+अहं  
+अहं सोमो  
+सोमो  
+सोमो भूत्वा  
+भूत्वा  
+भूत्वा’, ‘  
+
+’, ‘
+
+’, ‘अहं  
+अहं  
+अहं वैश्वानरो  
+वैश्वानरो  
+वैश्वानरो भूत्वा  
+भूत्वा  
+भूत्वा’ ’ ’ ’ – I being So  
+
+I being So I being Soma, I a, I being Vaishvanara and so on. In the next sloka, the reason why candra, agni and all other beings are denoted in co eings are denoted in co eings are denoted in co-ordination with Paramapurusha is going to be told. ordination with Paramapurusha is going to be told.
+
+In order to remove any doubts about whether the next sloka starting as सर्वस्यचाहम् is  
+appropriate, the सङ्गति with previous slokas is established as - अत्र परमपुरुषविभूतिभूतौ etc to show  
+the reason for सामानाधिकरण्य - तयोः च सर्वस्य भूतजातस्य च परमपुरुषसामानाधिकरण्यनिर्देश हेतुम् आह.  
+
+Though Bhagavan is one, while being present in the body of Vayu, he has several functions
+
+such as praana, apaana etc and that is told in Brahma Sutra, पञ्चवृत्ति: मनोवद्व्यपदिश्यते (वे.सू. 2-4-  
+11) and the shruti vakya प्राणोव्य  
+ानोऽपान उदान: समान इत्येतत्सर्वं प्राण एव (बृ.1-5-3) is mentioned in  
+
+Bhashya for this sutra.
+
+Just as the Praanavayu is one though acting in several ways, Paramatman also being the support, controller and master of everything, the concomitant co-ordination of the form of ‘I am everything’ is because HE is pervading everything is told now.
+
+सर्वस्य  
+सर्वस्य चाहं  
+चाहं  
+चाहं हृदि  
+हृदि  
+हृदि सन्निविष्टो  
+सन्निविष्टो  
+सन्निविष्टो मत्तः  
+मत्तः  
+मत्तः स्मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनं च ।  
+वेदैश्च  
+सर्वैरहमेव  
+सर्वैरहमेव वेद्यो  
+वेद्यो  
+वेद्यो वेदान्तकृ  
+वेदान्तकृ  
+वेदान्तकृद्वेदविदेव  
+द्वेदविदेव  
+द्वेदविदेव चाहम्  
+चाहम्  
+चाहम् ।।।।।।।। 15 ॥  
+15 ॥  
+
+www.sadgopan.org Page 32 of 52
+
+[[P33]] अहं सर्वस्य च हृदि सन्निविष्ट: I am residing in the heart of the entirety of the group of beings. मत्त: By  
+ME only, means through ME only, स्मृति: Remembrance, ज्ञानम् knowledge which arises out of  
+direct perception and other valid means, अपोहनं absence of memory, all these happen. सर्वै: वेदै:  
+By all Vedas, अहमेव I am only वेद्य: to be known. वेदान्तकृत् I am the one who bestows the fruits for  
+all karmas ordained in the Vedas, वेदविदेव चाहम् and I am only the one who knows the essence  
+
+of the Vedas.
+
+तयोः  
+तयोः सोमवैश्वानरयोः  
+सोमवैश्वानरयोः  
+सोमवैश्वानरयोः सर्वस्य  
+सर्वस्य  
+सर्वस्य च भूतजातस्य  
+भूतजातस्य  
+भूतजातस्य सकलप्रवृत्तिनिवृत्तिमूल  
+सकलप्रवृत्तिनिवृत्तिमूल  
+सकलप्रवृत्तिनिवृत्तिमूल-ज्ञानोदयदेशे  
+ज्ञानोदयदेशे  
+ज्ञानोदयदेशे हृदि  
+हृदि  
+हृदि सर्वं  
+सर्वं  
+सर्वं मत्संकल्पेन  
+मत्संकल्पेन  
+मत्संकल्पेन नियच्छन्  
+नियच्छन्  
+नियच्छन् अहम्  
+अहम्  
+आत्मतया  
+आत्मतया सन्निविष्टः  
+सन्निविष्टः  
+सन्निविष्टः । तथा  
+तथा  
+तथा आहुः  
+आहुः  
+आहुः श्रुतयः  
+श्रुतयः  
+श्रुतयः - 'अन्तः  
+अन्तः  
+अन्तः प्रविष्टः  
+प्रविष्टः  
+प्रविष्टः शास्ता  
+शास्ता  
+शास्ता जनानां  
+जनानां  
+जनानां सर्वात्मा  
+सर्वात्मा  
+सर्वात्मा' (  
+
+' (' (
+
+' (तैतैतैतै. आ. 3-11) '  
+
+11) '
+
+11) 'यः  
+यः  
+यः पृथिव्य  
+ां  
+पृथिव्य  
+ां तिष्ठन्  
+तिष्ठन्  
+तिष्ठन्' (  
+
+' (' (
+
+' (बृबृबृबृ.  
+उ. 3-7-3) '  
+
+3) '
+
+3) 'य आत्मनि  
+आत्मनि  
+आत्मनि तिष्ठन्न  
+ात्मनोऽन्तरो  
+तिष्ठन्न  
+ात्मनोऽन्तरो… यमयति  
+यमयति  
+यमयति ।' (  
+
+' (' (
+
+' (बृबृबृबृ. उ. 3-7-22) '  
+
+22) '
+
+22) 'पद्मकोश  
+पद्मकोश  
+पद्मकोश प्रतीकाशं  
+प्रतीकाशं  
+प्रतीकाशं हृदयं  
+हृदयं  
+हृदयं चाप्यधोमुखम्  
+चाप्यधोमुखम्  
+चाप्यधोमुखम् ।' (  
+
+' (' (
+
+' (तैतैतैतै.  
+ना  
+ना. 11) '  
+
+11) '
+
+11) 'अथ  
+अथ  
+अथ यदिदमस्मिन्  
+यदिदमस्मिन्  
+यदिदमस्मिन् ब्रह्मपुरेब्र  
+ह्मपुरेब्र  
+ह्मपुरे दहरं  
+दहरं  
+दहरं पुण्डरीकं  
+पुण्डरीकं  
+पुण्डरीकं वेश्म  
+वेश्म  
+वेश्म' (  
+
+' (' (
+
+' (छा  
+छा  
+छा. उ. 8-1-1)  
+
+1)
+
+1) इत्याद्याः  
+इत्याद्याः  
+इत्याद्याः ।  
+तयोः  
+तयोः सोमवैश्वानरयोः  
+सोमवैश्वानरयोः  
+सोमवैश्वानरयोः सर्वस्य  
+सर्वस्य  
+सर्वस्य च भूतजातस्य  
+भूतजातस्य  
+भूतजातस्य सकलप्रवृत्तिनिवृ  
+सकलप्रवृत्तिनिवृ  
+सकलप्रवृत्तिनिवृत्तिमूल  
+त्तिमूल  
+त्तिमूल-ज्ञानोदयदेशे  
+ज्ञानोदयदेशे  
+ज्ञानोदयदेशे हृदि  
+हृदि  
+हृदि – In the heart which is the  
+
+n the heart which is the place where knowledge place where knowledge arises, which knowledge is the source of all functioning and non arises, which knowledge is the source of all functioning and non arises, which knowledge is the source of all functioning and nonfunctioning of the host of beings and of moon and fire,
+
+सर्वं  
+सर्वं मत्संकल्पेन  
+मत्संकल्पेन  
+मत्संकल्पेन नियच्छन्  
+नियच्छन्  
+नियच्छन् अहम्  
+अहम्  
+अहम् आत्मतया  
+आत्मतया  
+आत्मतया सन्निविष्टः  
+सन्निविष्टः  
+सन्निविष्टः – Contr  
+
+Contr Controlling everything with my mere willing, I am olling everything with my mere willing, I am residing as the Self.
+
+तथा  
+तथा आहुः  
+आहुः  
+आहुः श्रुतयः  
+श्रुतयः  
+श्रुतयः - 'अन्तः  
+अन्तः  
+अन्तः प्रविष्टः  
+प्रविष्टः  
+प्रविष्टः शास्ता  
+शास्ता  
+शास्ता जनानां  
+जनानां  
+जनानां सर्वात्मा  
+सर्वात्मा  
+सर्वात्मा' (  
+
+' (' (
+
+' (तैतैतैतै. आ. 3-11)  
+
+11)
+
+11) – The shruti vakyas tell the same The shruti vakyas tell the same thing as, ‘The Self of all who has entered and is controlling all beings from in thing as, ‘The Self of all who has entered and is controlling all beings from inside’, side’,
+
+'यः  
+यः  
+यः पृथिव्य  
+ां  
+पृथिव्य  
+ां तिष्ठन्  
+तिष्ठन्  
+तिष्ठन्' (  
+
+' (' (
+
+' (बृबृबृबृ. उ. 3-7-3)  
+
+3)
+
+3) – ‘One who residing in Prithivi’, ‘One who residing in Prithivi’,
+
+'य आत्मनि  
+आत्मनि  
+आत्मनि तिष्ठन्न  
+ात्मनोऽन्तरो  
+तिष्ठन्न  
+ात्मनोऽन्तरो… यमयति  
+यमयति  
+यमयति ।' (  
+
+' (' (
+
+' (बृबृबृबृ. उ. 3-7-22)  
+
+22)
+
+22) – ‘who residing in the Self, staying inside the who residing in the Self, staying inside the Self…controls the Self from within’
+
+'पद्मकोश  
+पद्मकोश  
+पद्मकोश प्रतीकाशं  
+प्रतीकाशं  
+प्रतीकाशं हृदयं  
+हृदयं  
+हृदयं चाप्यधोमुखम्  
+चाप्यधोमुखम्  
+चाप्यधोमुखम् ।' (  
+
+' (' (
+
+' (तैतैतैतै. ना  
+ना  
+ना. 11)  
+
+11)
+
+11) – ‘The heart being like a lotus case with its tip ‘The heart being like a lotus case with its tip downwards’,
+
+'अथ  
+अथ  
+अथ यदिदमस्मिन्  
+यदिदमस्मिन्  
+यदिदमस्मिन् ब्रह्मपुरेब्र  
+ह्मपुरेब्र  
+ह्मपुरे दहरं  
+दहरं  
+दहरं पुण्डरीकं  
+पुण्डरीकं  
+पुण्डरीकं वेश्म  
+वेश्म  
+वेश्म' (  
+
+' (' (
+
+' (छा  
+छा  
+छा. उ. 8-1-1)  
+
+1)
+
+1) इत्याद्याः  
+इत्याद्याः  
+इत्याद्याः – ‘In this body which is the city of  
+
+‘In this body which is the city of Brahman there is a small house like a lotus’ and such others.
+
+सकलप्रवृत्तिनिवृत्तिमूल-ज्ञानोदयदेशे हृदि – The reason why हृदि सन्निविष्ट: is told is explained thus. That is  
+
+the place where knowledge which is the source of all functions originates. www.sadgopan.org Page 33 of 52
+
+[[P34]] सर्वं मत्संकल्पेन नियच्छन् अहम् आत्मतया सन्निविष्टः - Sloka says सन्निविष्ट: - residing. In order to show it is  
+not like आकाश or ether, bhashya is आत्मतया सन्निविष्ट:. Ether also resides but Paramatman is  
+residing as the Self. That आत्मत्व is established as सर्वं मत्संकल्पेन नियच्छन्.  
+तथा आहुः श्रुतयः – तथा आहु: means in order to control HE entered into all and stays as Self of all.  
+'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3-11) – This shruti indicates that he did अन्त:प्रवेश for the  
+purpose of शासन of all – HE is self of all.  
+'यः पृथिव्य  
+ां तिष्ठन्' (बृ. उ. 3-7-3) 'य आत्मनि तिष्ठन्न  
+ात्मनोऽन्तरो… यमयति ।' (बृ. उ. 3-7-22) – Establishes that  
+HE resides within everything, he controls and he is the Atman, अन्तर्यामी - controls all from within.  
+'पद्मकोश प्रतीकाशं हृदयं चाप्यधोमुखम् ।' (तै. ना. 11) 'अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म' (छा. उ. 8।1।1)  
+इत्याद्याः – These are pramanas that HE resides in the heart.  
+=========== स्  
+मृतयःस्  
+मृतयः च 'शास्ता  
+शास्ता  
+शास्ता विष्णुरशेषस्य  
+विष्णुरशेषस्य  
+विष्णुरशेषस्य जगतो  
+जगतो  
+जगतो यो  
+यो  
+यो जगन्मयः  
+जगन्मयः  
+जगन्मयः ।' (  
+
+' (' (
+
+' (वि  
+वि  
+वि. पुपुपुपु. 1-17  
+
+17 17-20) ' 20) '
+
+20) 'प्रशासितारं  
+प्रशासितारं  
+प्रशासितारं सर्वेषामणीयांसमणीयसाम्  
+सर्वेषामणीयांसमणीयसाम्  
+सर्वेषामणीयांसमणीयसाम् ।' ' ' '  
+(मनु  
+मनु  
+मनु. 12  
+
+12 12-122) ' 122) '
+
+122) 'यमो  
+यमो  
+यमो वैवस्वतो  
+वैवस्वतो  
+वैवस्वतो राजा  
+राजा  
+राजा यस्त  
+यस्त  
+यस्तवैष  
+वैष  
+वैष हृदि  
+हृदि  
+हृदि स्थितः  
+स्थितः  
+स्थितः ।' (  
+
+' (
+
+' (मनु  
+मनु  
+मनु. 8-92)  
+
+92)
+
+92) इत्याद्याः  
+इत्याद्याः  
+इत्याद्याः । स्  
+मृतयःस्  
+मृतयः च 'शास्ता  
+शास्ता  
+शास्ता विष्णुरशेषस्य  
+विष्णुरशेषस्य  
+विष्णुरशेषस्य जगतो  
+जगतो  
+जगतो यो  
+यो  
+यो जगन्मयः  
+जगन्मयः  
+जगन्मयः ।' (  
+
+' (' (
+
+' (वि  
+वि  
+वि. पुपुपुपु. 1-17  
+
+17 17-20)
+
+20)
+
+20) – Even the smrutis declare thus, Even the smrutis declare thus, ‘Vishnu who has become the whole world, and is residing in the heart rules over the entire Vishnu who has become the whole world, and is residing in the heart rules over the entire world’
+
+'प्रशासिता  
+प्रशासिता  
+प्रशासितारंरंरंरं सर्वेषामणीयांसमणीयसाम्  
+सर्वेषामणीयांसमणीयसाम्  
+सर्वेषामणीयांसमणीयसाम् ।' (  
+
+' (' (
+
+' (मनु  
+मनु  
+मनु. 12  
+
+12 12-122)
+
+122)
+
+122) – ‘One who controls everyone and is more subtle ‘One who controls everyone and is more subtle than the most subtle ones’,
+
+'यमो  
+यमो  
+यमो वैवस्वतो  
+वैवस्वतो  
+वैवस्वतो राजा  
+राजा  
+राजा यस्तवैष  
+यस्तवैष  
+यस्तवैष हृदि  
+हृदि  
+हृदि स्थितः  
+स्थितः  
+स्थितः ।' (  
+
+' (
+
+' (मनु  
+मनु  
+मनु. 8-92)  
+
+92)
+
+92) इत्याद्याः  
+इत्याद्याः  
+इत्याद्याः – ’One who is the Controller, punisher,  
+
+’One who is the Controller, punisher, king and is residing in your h king and is residing in your heart’, and such others.
+
+eart’, and such others.
+
+eart’, and such others. स्  
+मृतयः च 'शास्ता विष्णुरशेषस्य जगतो यो जगन्मयः ।' (वि. पु. 1-17-20) - Vishnu is the shastaa – ruler,  
+controller of entire world. HE is said to be जगन्मय: - HE is the world – means he is the antaryami  
+
+of all , he is sarvaatmaa etc. It does not mean identity but entire world is his sharira and he is the self of all. He transformed HIMSelf into this world so called as Jaganmaya.
+
+'प्रशासितारं सर्वेषामणीयांसमणीयसाम् ।' (मनु. 12-122) 'यमो वैवस्वतो राजा यस्तवैष हृदि स्थितः ।' (मनु. 8-92)  
+इत्याद्याः – यमो वैवस्वतो रजा..तेन चेदविवादस्ते मा गङ्गां मा कुरून् गम:.  
+
+www.sadgopan.org Page 34 of 52
+
+[[P35]] अतो  
+अतो मत्तः  
+मत्तः  
+मत्तः एव  
+एव  
+एव सर्वेषां  
+सर्वेषां  
+सर्वेषां स्मृतिःस्  
+मृतिःस्  
+मृतिः जायते  
+जायते  
+जायते, , , , स्मृतिःस्  
+मृतिःस्  
+मृतिः - पूर्वानुभूतविषयम्  
+पूर्वानुभूतविषयम्  
+पूर्वानुभूतविषयम् अनुभव  
+अनुभव  
+अनुभव संस्कारमात्रजं  
+संस्कारमात्रजं  
+संस्कारमात्रजं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् । ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् -  
+इन्द्रियलिङ्गागमयोगजो  
+इन्द्रियलिङ्गागमयोगजो वस्तुनिश्च  
+यः  
+वस्तुनिश्च  
+यः, , , , सः  
+सः  
+सः अपि  
+अपि  
+अपि मत्तः  
+मत्तः  
+मत्तः । अपोहनं  
+अपोहनं  
+अपोहनं च, , , , अपो  
+अपो  
+अपोहनं  
+हनं  
+हनं ज्ञाननिवृत्तिः  
+ज्ञाननिवृत्तिः  
+ज्ञाननिवृत्तिः । अपोहनम्  
+अपोहनम्  
+अपोहनम् - ऊहनं  
+ऊहनं  
+ऊहनं वा  
+वा  
+वा, ऊहनं  
+ऊहनं  
+ऊहः  
+ऊहः, , , , ऊहो  
+ऊहो  
+ऊहो नाम  
+नाम  
+नाम - इदं  
+इदं  
+इदं प्रमाणम्  
+प्रमाणम्  
+प्रमाणम् इत्थं  
+इत्थं  
+इत्थं प्रवर्तितुम्  
+प्रवर्तितुम्  
+प्रवर्तितुम् अर्हति  
+अर्हति  
+अर्हति इति  
+इति  
+इति प्रमाण  
+प्रमाण  
+प्रमाण-प्रवृत्त्यर्हताविषयं  
+प्रवृत्त्यर्हताविषयं  
+प्रवृत्त्यर्हताविषयं सामᯙयादि  
+सामᯙयादि  
+सामᯙयादि निरूपणजन्यं  
+निरूपणजन्यं  
+प्रमाणानुग्राहकं  
+प्रमाणानुग्राहकं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम्; स च ऊहो मत्त  
+ऊहो मत्त  
+ऊहो मत्त एव  
+एव  
+एव ।  
+अतो  
+अतो मत्तः  
+मत्तः  
+मत्तः एव  
+एव  
+एव सर्वेषां  
+सर्वेषां  
+सर्वेषां स्मृतिःस्  
+मृतिःस्  
+मृतिः जायते  
+जायते  
+जायते, , , , - Because of these  
+
+Because of these Because of these, remembrance in all happens remembrance in all happens remembrance in all happens by MY grace by MY grace only.
+
+nly.
+
+nly. स्  
+मृतिःस्  
+मृतिः - पूर्वानुभूतविषयम्  
+पूर्वानुभूतविषयम्  
+पूर्वानुभूतविषयम् अनुभव  
+अनुभव  
+अनुभव संस्कारमात्रजं  
+संस्कारमात्रजं  
+संस्कारमात्रजं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् – Knowledge arising out of the impressions or  
+
+Knowledge arising out of the impressions or samskara of experiences of objects already experienced earlier is smruti.
+
+ज्ञानम्  
+ज्ञानम् - इन्द्रियलिङ्गागमयोगजो  
+इन्द्रियलिङ्गागमयोगजो  
+इन्द्रियलिङ्गागमयोगजो वस्तुनिश्च  
+यःस्  
+तुनिश्च  
+यः, सः  
+सः  
+सः अपि  
+अपि  
+अपि मत्तः  
+मत्तः  
+मत्तः - Determining nature of objects by perception  
+
+Determining nature of objects by perception thru senses, by inference, through shastras and by yoga or meditation. That is also because of ME only.
+
+अपोहनं  
+अपोहनं च, , , , अपोहनं  
+अपोहनं  
+अपोहनं ज्ञाननिवृत्तिः  
+ज्ञाननिवृत्तिः  
+ज्ञाननिवृत्तिः – And even apohana  
+
+And even apohana And even apohana – which means loss of knowled which means loss of knowled which means loss of knowledge.
+
+ge.
+
+अपोहनम्  
+अपोहनम् - ऊहनं  
+ऊहनं  
+ऊहनं वा  
+वा  
+वा, ऊहनं  
+ऊहनं  
+ऊहनं ऊहः  
+ऊहः  
+ऊहः, , , , ऊहो  
+ऊहो  
+ऊहो नाम  
+नाम  
+नाम - इदं  
+इदं  
+इदं प्रमाणम्  
+प्रमाणम्  
+प्रमाणम् इत्थं  
+इत्थं  
+इत्थं प्रवर्तितुम्  
+प्रवर्तितुम्  
+प्रवर्तितुम् अर्हति  
+अर्हति  
+अर्हति इति  
+इति  
+इति प्रमाण  
+प्रमाण  
+प्रमाण-प्रवृत्त्यर्हताविषयं  
+प्रवृत्त्यर्हताविषयं  
+सामᯙयादि  
+सामᯙयादि निरूपणजन्यं  
+निरूपणजन्यं  
+निरूपणजन्यं प्रमाणानुग्राहकं  
+प्रमाणानुग्राहकं  
+प्रमाणानुग्राहकं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम्; स च ऊहो  
+ऊहो  
+ऊहो मत्त  
+मत्त  
+मत्त एव  
+एव  
+एव – Ap  
+
+Ap Apohana may also mean ohana may also mean ohana may also mean conjecture or conjecture or inference. That is knowledge of the na inference. That is knowledge of the nature of ‘this testimony is proper to operate thus’, with ture of ‘this testimony is proper to operate thus’, with respect to subject matter within its respect to subject matter within its operative operative operative boundary boundary boundary by by by determining determining determining the the the instruments etc instruments etc instruments etc and and supported by
+
+supported by प्रमाण  
+प्रमाण  
+प्रमाण - valid testimony. This ‘Uha’ also arises from ME only.  
+
+valid testimony. This ‘Uha’ also arises from ME only.
+
+अतो मत्तः एव सर्वेषां स्मृतिः जायते, - The first paada सर्वस्य चाहं हृदि शन्निविष्ट: is the cause of what is  
+taught in the second paada – मत्त: स्मृति: ज्ञानमपोहनं च.  
+स्मृतिः - पूर्वानुभूतविषयम् अनुभव संस्कारमात्रजं ज्ञानम् – Here स्मृति is not used in the sense of श्रुत्युपबृह्मण  
+
+and hence explained as ‘remembrance’ in bhashya. There are two things told here -
+
+पूर्वानुभूतविषयम् and अनुभव-संस्कारमात्रजं. In order to refute the argument that बाह्य  
+विषयs or external  
+objects are not related, पूर्वानुभूतविषयम् is used. In order to refute the argument of direct  
+perception of remembering past things – प्रत्यभिज्ञानप्रत्यक्ष, अनुभव-संस्कारमात्रजम् the word मात्र is  
+
+used to indicate that. Samskara is reminiscent impression – of previous experiences – knowledge arising from that is defined as smruti here.
+
+www.sadgopan.org Page 35 of 52
+
+[[P36]] ज्ञानम् - इन्द्रियलिङ्गागमयोगजो वस्तुनिश्च  
+यः, - Bhashya mentions four प्रमाणs here or valid testimonies.  
+Whether योगप्रत्यक्ष is accepted as separate testimony is clarified by swamy Deshika in his work  
+न्यायपरिशुद्धि as – तत्रापि योगजप्रत्यक्षस्य प्राधान्यात् पृथक् व्य  
+पदेश: । अन्तर्भावं च वक्ष्याम:. स्मृति is also यथार्थ  
+प्रमाण but has its roots in direct perception. Taittiriya Aranyaka says स्मृति: प्रत्यक्षमैतिह्य  
+म्  
+अनुमानश्च  
+तुष्टयम् – etc. These are all analysed and finally three valid testimonies are established in  
+our darshana as प्रत्यक्ष, अनुमान and शब्द. All others such as उपमान, उपलब्धि, अर्थापत्ति, ऐतिह्य  
+
+etc.
+
+seen in other darshanas are all included in these only.
+
+सः अपि मत्तः । अपोहनं च, अपोहनं ज्ञाननिवृत्तिः – As per Panini sutra अपपरी वर्जने (अष्टा.1-4-88), the  
+meaning of अपोहनम् is given in bhashya as ज्ञाननिवृत्ति: - cessation of knowledge.  
+अपोहनम् - ऊहनं वा, ऊहनं ऊहः, ऊहो नाम - इदं प्रमाणम् इत्थं प्रवर्तितुम् अर्हति इति प्रमाण-प्रवृत्त्यर्हताविषयं सामᯙयादि  
+निरूपणजन्यं प्रमाणानुग्राहकं ज्ञानम्; - Meaning of अपोहनम् can also be taken as ऊहनम्, ऊह: and ऊह is  
+can be taken as told in नामलिङ्गानुशासन kosha अध्याहारस्तक ऊह:. Here what is supporting the प्रमाण  
+ज्ञान mentioned as ज्ञानम् in sloka, is तर्क and that is how it is explained.  
+वेदैः  
+वेदैः च सर्वैः  
+सर्वैः  
+सर्वैः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वेद्यः  
+वेद्यः  
+वेद्यः । अतः  
+अतः  
+अतः अग्नि  
+अग्नि  
+अग्निसूर्य  
+सूर्य  
+सूर्यवायुसोमेन्द्रादीनां  
+वायुसोमेन्द्रादीनां  
+वायुसोमेन्द्रादीनां मदन्तर्यामिकत्वेन  
+मदन्तर्यामिकत्वेन  
+मदन्तर्यामिकत्वेन मदात्मकत्वात्  
+मदात्मकत्वात्  
+मदात्मकत्वात् तत्प्रतिपादनपरैः  
+तत्प्रतिपादनपरैः  
+तत्प्रतिपादनपरैः अपि  
+अपि  
+सर्वैः  
+सर्वैः वेदैः  
+वेदैः  
+वेदैः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वेद्यः  
+वेद्यः  
+वेद्यः, , , , देवमनुष्यादिशब्दैः  
+देवमनुष्यादिशब्दैः  
+देवमनुष्यादिशब्दैः जीवात्मा  
+जीवात्मा  
+जीवात्मा इव  
+इव  
+इव ।  
+वेदैः  
+वेदैः च सर्वैः  
+सर्वैः  
+सर्वैः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वेद्यः  
+वेद्यः  
+वेद्यः – I am only to be known from al  
+
+I am only to be known from al I am only to be known from all the Vedas.
+
+l the Vedas.
+
+अतः  
+अतः अग्निसूर्यवायुसोमेन्द्रादीनां  
+अग्निसूर्यवायुसोमेन्द्रादीनां  
+अग्निसूर्यवायुसोमेन्द्रादीनां मदन्तर्यामिकत्वेन  
+मदन्तर्यामिकत्वेन  
+मदन्तर्यामिकत्वेन मदात्मकत्वात्  
+मदात्मकत्वात्  
+मदात्मकत्वात् तत्प्रतिपादनपरैः  
+तत्प्रतिपादनपरैः  
+तत्प्रतिपादनपरैः अपि  
+अपि  
+अपि सर्वैः  
+सर्वैः  
+सर्वैः वेदैः  
+वेदैः  
+वेदैः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वेद्यः  
+वेद्यः  
+वेद्यः, , , ,  
+देवमनुष्यादिशब्दैः  
+देवमनुष्यादिशब्दैः जीवात्मा  
+जीवात्मा  
+जीवात्मा इव  
+इव  
+इव – for that reason, Agni, Surya, Vayu, Soma, Indra and others, who  
+
+for that reason, Agni, Surya, Vayu, Soma, Indra and others, who because of having ME as their
+
+because of having ME as their अन्तर्यामि  
+अन्तर्यामि  
+अन्तर्यामि - inner controller, all have ME as their inner Self,  
+
+inner controller, all have ME as their inner Self, inner controller, all have ME as their inner Self, by by by all all the Vedas which propound them the Vedas which propound them, I am only the ONE to be known, this is just as the Jivatman , I am only the ONE to be known, this is just as the Jivatman only only is known by the words Deva, Manushya and others.
+
+is known by the words Deva, Manushya and others.
+
+अतः अग्निसूर्यवायुसोमेन्द्रादीनां मदन्तर्यामिकत्वेन मदात्मकत्वात् तत्प्रतिपादनपरैः अपि सर्वैः वेदैः अहम् एव वेद्यः, ।  
+What is told in sloka as सर्वस्य चाहं हृदि सन्निविष्ट: establishing HIS सर्वान्तरात्मत्व is only the reason  
+why HE is known from all Vedas is indicated in bhashya here as अत: अग्नि etc.  
+वेदैः च सर्वैः अहम् एव वेद्यः – Primarily I am only to be known from all Vedas which is declared loud  
+and clear in veda vakyas such as नारायणं महाज्ञेयं (ना), वचसां वाच्यमुत्तमम् (जितन्ता) etc.  
+
+www.sadgopan.org Page 36 of 52
+
+[[P37]] देवमनुष्यादिशब्दैः जीवात्मा इव – The Atman only is to be known mainly from words which denote  
+sharira. Swamy Deshika picks pramanas for this from Manusmruti – देवत्वं गच्छन्ति, याति स्थावरतां  
+नर:, वाचिकै: पक्षिमॄगताम् and so on. By these it is clear that the words manushya and others  
+
+primarily mean Atman.
+
+वेदान्तकृत्  
+वेदान्तकृत् वेदानाम्  
+वेदानाम्  
+वेदानाम् - 'इन्द्रं  
+इन्द्रं  
+इन्द्रं यजेत  
+यजेत  
+यजेत' (  
+
+' (' (
+
+' (शत  
+शत  
+शत. ब्राब्राब्राब्रा. 5-1-6) '  
+
+6) '
+
+6) 'वरुणं  
+वरुणं  
+वरुणं यजेत  
+यजेत  
+यजेत' (  
+
+' (' (
+
+' (शत  
+शत  
+शत. ब्राब्राब्राब्रा. 2-3-37)  
+
+37)
+
+37) इति  
+इति  
+इति एवमादीनाम्  
+एवमादीनाम्  
+एवमादीनाम् अन्तः  
+अन्तः  
+अन्तः – फलं  
+फलं  
+फलं ।  
+फले  
+फले हि  
+हि  
+हि तेतेतेते सर्वे  
+सर्वे  
+सर्वे वेदाः  
+वेदाः  
+वेदाः पर्यवस्यन्ति  
+पर्यवस्यन्ति  
+पर्यवस्यन्ति; अन्तकृत्  
+अन्तकृत्  
+अन्तकृत् – फलकृत्  
+फलकृत्  
+फलकृत्; वेदोदितफलस्य  
+वेदोदितफलस्य  
+वेदोदितफलस्य प्रदाता  
+प्रदाता  
+प्रदाता च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । तदुक्तं  
+तदुक्तं  
+तदुक्तं पूर्वम्  
+पूर्वम्  
+पूर्वम् एव  
+एव  
+एव - 'यो  
+यो  
+यो  
+यो यां  
+यां  
+यां यां  
+यां  
+यां तनुं  
+तनुं  
+तनुं भक्तः  
+भक्तः  
+भक्तः श्रद्धयार्चितुमिच्छति  
+श्रद्धयार्चितुमिच्छति  
+श्रद्धयार्चितुमिच्छति ।' (7  
+
+' (7 ' (7-21)
+
+21)
+
+21) इत्यारभ्य  
+इत्यारभ्य  
+इत्यारभ्य 'लभते  
+लभते  
+लभते च ततः  
+ततः  
+ततः कामान्  
+कामान्  
+कामान् मयैव  
+मयैव  
+मयैव विहितान्  
+विहितान्  
+विहितान् हि  
+हि  
+हि तान्  
+तान्  
+तान् ।' (7  
+
+' (7 ' (7-22)
+
+22)
+
+इति  
+इति; '; '; '; 'अहं  
+अहं  
+अहं हि  
+हि  
+हि सर्वयज्ञानां  
+सर्वयज्ञानां  
+सर्वयज्ञानां भोक्ता  
+भोक्ता  
+भोक्ता च प्रभुरेव  
+प्रभुरेव  
+प्रभुरेव च।  
+च।  
+च।' (9  
+
+' (9 ' (9-24)
+
+24)
+
+24) इति  
+इति  
+इति च ।  
+वेदान्तकृत्  
+वेदान्तकृत् वेदानाम्  
+वेदानाम्  
+वेदानाम् - 'इन्द्रं  
+इन्द्रं  
+इन्द्रं यजेत  
+यजेत  
+यजेत' (  
+
+' (' (
+
+' (शत  
+शत  
+शत. ब्राब्राब्राब्रा. 5-1-6) '  
+
+6) '
+
+6) 'वरुणं  
+वरुणं  
+वरुणं यजेत  
+यजेत  
+यजेत' (  
+
+' (' (
+
+' (शत  
+शत  
+शत. ब्राब्राब्राब्रा. 2-3-37)  
+
+37)
+
+37) इति  
+इति  
+इति एवमादीनाम्  
+एवमादीनाम्  
+एवमादीनाम् अन्तः  
+अन्तः  
+अन्तः – फलं  
+फलं  
+फलं -  
+
+Vedanta here means the
+
+Vedanta here means the अन्त  
+अन्त  
+अन्त or fruit of Vedas. What is told in Vedas is ‘One should perform  
+
+or fruit of Vedas. What is told in Vedas is ‘One should perform sacrifice for Indra’, ‘One should perform sacrifice for Varuna’ and so on. The end or
+
+sacrifice for Indra’, ‘One should perform sacrifice for Varuna’ and so on. The end or अन्त  
+अन्त  
+अन्त of all  
+
+of all these means the fruits attained these means the fruits attained by such karmas.
+
+by such karmas.
+
+फले  
+फले हि  
+हि  
+हि तेतेतेते सर्वे  
+सर्वे  
+सर्वे वेदाः  
+वेदाः  
+वेदाः पर्यवस्यन्ति  
+पर्यवस्यन्ति  
+पर्यवस्यन्ति; अन्तकृत्  
+अन्तकृत्  
+अन्तकृत् – फलकृत्  
+फलकृत्  
+फलकृत्; वेदोदितफलस्य  
+वेदोदितफलस्य  
+वेदोदितफलस्य प्रदाता  
+प्रदाता  
+प्रदाता च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – All the Vedas  
+
+All the Vedas culminate in fruits only.
+
+culminate in fruits only. अन्तकृत्  
+अन्तकृत्  
+अन्तकृत् means  
+
+means
+
+means फलकृत्  
+फलकृत्  
+फलकृत् means I am only the bestower of fruits obtained  
+
+means I am only the bestower of fruits obtained from Vedic Sacrifices and other from Vedic Sacrifices and other karmas ordained in the Vedas. karmas ordained in the Vedas.
+
+तदुक्तं  
+तदुक्तं पूर्वम्  
+पूर्वम्  
+पूर्वम् एव  
+एव  
+एव - 'यो  
+यो  
+यो यो  
+यो  
+यो यां  
+यां  
+यां यां  
+यां  
+यां तनुं  
+तनुं  
+तनुं भक्तः  
+भक्तः  
+भक्तः श्रद्धयार्चितुमिच्छति  
+श्रद्धयार्चितुमिच्छति  
+श्रद्धयार्चितुमिच्छति ।' (7  
+
+' (7 ' (7-21)
+
+21)
+
+21) इत्यारभ्य  
+इत्यारभ्य  
+इत्यारभ्य 'लभते  
+लभते  
+लभते च ततः  
+ततः  
+ततः कामान्  
+कामान्  
+कामान् मयैव  
+मयैव  
+विहितान्  
+विहितान् हि  
+हि  
+हि तान्  
+तान्  
+तान् ।' (7  
+
+' (7 ' (7-22)
+
+22)
+
+22) इति  
+इति  
+इति; - That was told earlier itself starting with, ‘Whichever devotee likes to  
+
+That was told earlier itself starting with, ‘Whichever devotee likes to worship worship whichever God who is body to ME with faith’ and till ‘for that reason only he will attain whichever God who is body to ME with faith’ and till ‘for that reason only he will attain his desires which are all granted by ME only’
+
+his desires which are all granted by ME only’.
+
+'अहं  
+अहं  
+अहं हि  
+हि  
+हि सर्वयज्ञानां  
+सर्वयज्ञानां  
+सर्वयज्ञानां भोक्ता  
+भोक्ता  
+भोक्ता च प्रभुरेव  
+प्रभुरेव  
+प्रभुरेव च।  
+च।  
+च।' (9  
+
+' (9 ' (9-24)
+
+24)
+
+24) इति  
+इति  
+इति च – And also as ‘I am only the object of worship of all  
+
+And also as ‘I am only the object of worship of all Yajnas a Yajnas and am only the bestower of fruits as well’.
+
+nd am only the bestower of fruits as well’.
+
+वेदान्तकृत् वेदानाम् - 'इन्द्रं यजेत' (शत. ब्रा. 5-1-6) 'वरुणं यजेत' (शत. ब्रा. 2-3-37) इति एवमादीनाम् अन्तः – फलं –  
+For the word वेदान्त, meanings such as उपनिषत् or ‘destruction of Vedas’ etc. would not be  
+appropriate here and hence अन्त: is explained as वेदानां फलम्. The reason why the word अन्त: is  
+interpreted this way is further explained as फले हि ते सर्वे वेदाः पर्यवस्यन्ति. This is also as per what  
+Bhagavan said earlier 'अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च।' (9-24).  
+
+www.sadgopan.org Page 37 of 52
+
+[[P38]] 'इन्द्रं यजेत' (शत. ब्रा. 5-1-6) 'वरुणं यजेत' (शत. ब्रा. 2-3-37) इति एवमादीनाम् – ऐन्द्रं दध्मावास्यायाम् (यजु. 2-5-4-  
+1), ऐन्द्रं पयोऽमावास्यायाम्, वारुणांश्च  
+तुष्कपालान्निर्वपेत् (यजु. 2-3-12-1) and such vaakyas specifically  
+
+ordaining sacrifices for Indra, varuna and others.
+
+अन्तकृत् – फलकृत्; वेदोदितफलस्य प्रदाता च अहम् एव इत्यर्थः । तदुक्तं पूर्वम् एव - 'यो यो यां यां तनुं भक्तः  
+श्रद्धयार्चितुमिच्छति ।' (7-21) इत्यारभ्य 'लभते च ततः कामान् मयैव विहितान् हि तान् ।' (7-22) इति; इति च ।  
+वेदविद्  
+वेदविद् एव  
+एव  
+एव च अहम्  
+अहम्  
+अहम्, वेदवित्  
+वेदवित्  
+वेदवित् च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव । एवं  
+एवं  
+एवं मदभिधायिनं  
+मदभिधायिनं  
+मदभिधायिनं वेदम्  
+वेदम्  
+वेदम् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वेद  
+वेद  
+वेद, इतः  
+इतः  
+इतः अन्यथा  
+अन्यथा  
+अन्यथा यो  
+यो  
+यो वेदार्थं  
+वेदार्थं  
+वेदार्थं ब्रूतेब्रूतेब्रूतेब्रूते, , , , न स  
+वेदवित्  
+वेदवित् इति  
+इति  
+इति अभिप्रायः  
+अभिप्रायः  
+अभिप्रायः ।  
+वेदविद्  
+वेदविद् एव  
+एव  
+एव च अहम्  
+अहम्  
+अहम्, वेदवित्  
+वेदवित्  
+वेदवित् च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव । । । । एवं  
+एवं  
+एवं मदभिधायिनं  
+मदभिधायिनं  
+मदभिधायिनं वेदम्  
+वेदम्  
+वेदम् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वेद  
+वेद  
+वेद, इतः  
+इतः  
+इतः अन्यथा  
+अन्यथा  
+अन्यथा यो  
+यो  
+यो वेदार्थं  
+वेदार्थं  
+वेदार्थं ब्रूतेब्रूतेब्रूतेब्रूते, , , , न स  
+वेदवित्  
+वेदवित् इति  
+इति  
+इति अभिप्रायः  
+अभिप्रायः  
+अभिप्रायः – I am only Vedavit  
+
+I am only Vedavit I am only Vedavit – knower of the essence of Vedas. That means I only knower of the essence of Vedas. That means I only know the Vedas which teach about ME. If anyone know the Vedas which teach about ME. If anyone says says says the essence of Vedas differently, they the essence of Vedas differently, they are not
+
+are not वेदवित्  
+वेदवित्  
+वेदवित्s  
+
+s – they they they do not know do not know do not know the meaning of Vedas the meaning of Vedas the meaning of Vedas is the is the is the gist gist gist.
+
+वेदविद् एव च अहम्, वेदवित् च अहम् एव । एवं मदभिधायिनं वेदम् अहम् एव वेद, इतः अन्यथा यो वेदार्थं ब्रूते, न स  
+वेदवित् इति अभिप्रायः – The word एव in वेदविदेव is interpreted as वेदविच्च as if it is taken as अवधारणा  
+
+then it would not be proper as the question of not being Vedavit anytime does not arise.
+
+How can वेदविच्च अहमेव be justified as it is said ये च वेदविदोविप्रा: (भा. व. 86-26) etc. for others also  
+as Vedavits is answered as एवं मदभिधायिनं वेदम् अहम् एव वेद.
 </details>
 </details>
 
@@ -73,6 +1558,22 @@ Therefore, listen from Me alone the meaning or the essene of the Vedas.
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/15_puruShottama-yogaH/15_sarvasya_chAham.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥15.15॥ --,**सर्वस्य** च प्राणि-जातस्य **अहम्** आत्मा सन् **हृदि** बुद्धौ **संनिविष्टः।** अतः **मत्तः**  
+आत्मनः सर्व-प्राणिनां **स्मृतिः ज्ञानं** तद् अपोहनं च अपगमनं च येषां यथा पुण्य-कर्मणां पुण्य-कर्मानुरोधेन  
+ज्ञानस्मृती भवतः; तथा पाप-कर्मणां पाप-कर्मानुरूपेण स्मृति-ज्ञानयोः **अपोहनं च** अपायनम् अपगमनं च।  
+**वेदैश् च सर्वैः अहम् एव** परमात्मा **वेद्यः** वेदितव्यः।  
+**वेदान्त-कृत्** वेदान्तार्थ-संप्रदाय-कृत् इत्य् अर्थः; **  
+वेद-वित्** वेदार्थ-वित् **एव च अहम्**॥  
+  
+भगवतः ईश्वरस्य नारायणाख्यस्य विभूति-संक्षेपः  
+उक्तः विशिष्टोपाधिकृतः यद् आदित्य-गतं तेजः (गीता 15।12) इत्य्-आदिना।  
+,अथ अधुना तस्यैव क्षराक्षरोपाधि-प्रविभक्ततया निरुपाधिकस्य केवलस्य स्वरूप-निर्दिधारयिषया उत्तरे श्लोकाः आरभ्यन्ते।  
+तत्र सर्वम् एव अतीतानागतानन्तराध्यायार्थ-जातं त्रिधा राशीकृत्य आह --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥15.15॥ --,**सर्वस्य** च प्राणिजातस्य **अहम्** आत्मा सन् **हृदि** बुद्धौ **संनिविष्टः।** अतः **मत्तः** आत्मनः सर्वप्राणिनां **स्मृतिः ज्ञानं** तदपोहनं च अपगमनं च येषां यथा पुण्यकर्मणां पुण्यकर्मानुरोधेन ज्ञानस्मृती भवतः; तथा पापकर्मणां पापकर्मानुरूपेण स्मृतिज्ञानयोः **अपोहनं च** अपायनम् अपगमनं च। **वेदैश्च सर्वैः अहमेव** परमात्मा **वेद्यः** वेदितव्यः। **वेदान्तकृत्** वेदान्तार्थसंप्रदायकृत् इत्यर्थः; **वेदवित्** वेदार्थवित् **एव च अहम्**॥  
@@ -122,103 +1623,314 @@ succeeding chapters, the Lord says:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.15॥ इतश्च सर्वात्मत्वेन सर्वव्यवहारास्पदत्वमीश्वरस्येत्याह --
-**किञ्चेति।** प्राणिजातं ब्रह्मादिपुत्तिकान्तम्। आत्मतया बुद्धौ
-संनिविष्टत्वं तद्गुणदोषाणामशेषेण द्रष्टृत्वम्। अतो बुद्धिमध्यस्थस्य
-गुणदोषद्रष्टृत्वादिति यावत्। मत्तः
-सर्वकर्माध्यक्षाज्जगद्यन्त्रसूत्रधारादित्यर्थः। प्राणिनां
-स्मृतिज्ञानयोस्तदुपायस्य च भगवदधीनत्वे भगवतो वैषम्यं स्यादित्याशङ्क्याह
--- **येषामिति।** स्मृतिर्जन्मान्तरादावनुभूतस्य परामर्शः।
-देशकालस्वभावविप्रकृष्टस्यापि ज्ञानमनुभवः। धर्माधर्माभ्यां विचित्रं
-कुर्वतो नेश्वरस्य वैषम्यमिति भावः। वेदवेद्यं परं ब्रह्म भगवतोऽन्यदिति
-शङ्कां वारयति -- **वेदैरिति।** वेदान्तानां पौरुषेयत्वं परिहरति --
-**वेदेति।** तदर्थसंप्रदायप्रवर्तकत्वार्थं तदर्थयाथातथ्यज्ञानवत्त्वमाह --
+॥15.15॥ इतश् च सर्वात्मत्वेन सर्व-व्यवहारास्पदत्वमीश्वरस्येत्याह --
+**किञ्चेति।** प्राणिजातं ब्रह्मादि-पुत्तिकान्तम्।  
+आत्मतया बुद्धौ
+संनिविष्टत्वं तद् गुण-दोषाणाम् अशेषेण द्रष्टृत्वम्।  
+अतो बुद्धि-मध्यस्थस्य
+गुण-दोष-द्रष्टृत्वाद् इति यावत्।  
+मत्तः
+सर्व-कर्माध्यक्षाज्जगद्-यन्त्र-सूत्र-धारादित्यर्थः।  
+प्राणिनां
+स्मृति-ज्ञानयोस् तद् उपायस्य च भगवद्-अधीनत्वे  
+भगवतो वैषम्यं स्याद् इत्याशङ्क्याह
+-- **येषाम् इति।** स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः।
+देश-काल-स्वभाव–विप्रकृष्टस्यापि ज्ञानम् अनुभवः।  
+धर्माधर्माभ्यां विचित्रं
+कुर्वतो नेश्वरस्य वैषम्यम् इति भावः।  
+वेद-वेद्यं परं ब्रह्म भगवतो ऽन्यदिति
+शङ्कां वारयति -- **वेदैर् इति।** वेदान्तानां पौरुषेयत्वं परिहरति --
+**वेदेति।** तद् अर्थ-संप्रदाय-प्रवर्तकत्वार्थं  
+तद् अर्थ-याथातथ्य-ज्ञानवत्त्वम् आह --
 **वेदार्थेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥15.15॥ किंच सर्वस्य प्राणिजातस्याहं हृदि संनिविष्ट आत्मेत्यर्थः। अतो
-मत्त आत्मनस्तेषां स्मृतिर्ज्ञानं च पुण्यवताम्। पापिनां तु तयोरपोहनं
-विस्मरणमज्ञानं च भवति। तथा च सर्वैर्वेदैः
-कर्मोपास्तिज्ञानकाण्डात्मकैरहमेव,परमात्मा वेद्यो वेदान्तकृत्
-वेदान्तोक्तविद्यासंप्रदायकृत् वेदविद्वेदार्थविच्चाहमेव। एतेन
-वेदान्तविद्वेदविच्च स्वविभूतिरित्युक्तं भवति।
+॥15.15॥ किंच सर्वस्य प्राणि-जातस्याहं हृदि संनिविष्ट आत्मेत्यर्थः।  
+अतो
+मत्त आत्मनस् तेषां स्मृतिर् ज्ञानं च पुण्यवताम्।  
+पापिनां तु तयोर् अपोहनं
+विस्मरणम् अज्ञानं च भवति।  
+तथा च सर्वैर् वेदैः
+कर्मोपास्ति-ज्ञानकाण्डात्मकैर् अहम् एव,परमात्मा वेद्यो वेदान्तकृत्
+वेदान्तोक्त-विद्या-संप्रदाय-कृत् वेद-विद्वेदार्थ-विच्चाहम् एव।  
+एतेन
+वेदान्तविद् वेदविच् च स्व-विभूतिर् इत्य् उक्तं भवति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥15.15॥ एवं तत्पदस्य सर्वात्मत्वं सर्वव्यहारास्तपदत्वं
-विवक्षुर्विभूतिवर्णनमुपसंहरन्संकोचं परित्यजति -- सर्वस्येति। सर्वस्य
-ब्रह्मादिस्थावरान्तस्य प्राणिजातस्य हृदि संनिविष्टिः
-जीवात्मनान्तर्यामितया च। बुद्धौ संन्निविष्टत्वं बुद्धितादात्म्यापन्नत्वं
-तद्गुणदोषाणामशेषेण द्रष्टुत्वं च। अनेन जीवेनात्मनाऽनुप्रविश्य नामरुपे
-व्याकरवाणि। यो विज्ञाने तिष्ठन् विज्ञानमन्तरः इत्यादिश्रुतरेरतो बुद्धौ
-चिदाभासरुपेण स्थितत्वात्; तन्मध्यस्थगुणदोषद्रष्टृत्वाच्च। मत्त आत्मनः
-सर्वप्राणिनां स्मृतिर्जन्मान्तरादावनुभूतस्य परामर्शः
-तेशकालस्वभावविप्रकृष्टस्याप्यनुभवो ज्ञानं तदपोहनं च। यथा पुण्यकर्मिणां
-पुण्यकर्मानुरोधेन ज्ञानस्मृती भवतः; तथा पापकर्मिणां पापकर्मानुपेण
-स्मृतिज्ञानयोरपोहनमपगमनं च। कर्माध्यक्षान्मत्त एव भवतीत्यर्थः। अतः
-कारणात्सर्वैर्वेदैः
-कर्मकाण्डादिलक्ष्णैश्चकारात्स्मृतीतिहासपुराणादिभीश्चाहमेव परमात्मा
-सर्वरुपो वेद्यो वेदितव्यः; अहमेव वेदान्तकृत् वेदान्तार्थसंप्रदायकृत्
-सर्ववेदार्थविच्चाहमेव।
+॥15.15॥ एवं तत्-पदस्य सर्वात्मत्वं सर्व-व्यहारास्तपदत्वं
+विवक्षुर् विभूति-वर्णनम् उपसंहरन्संकोचं परित्यजति -- सर्वस्येति।  
+सर्वस्य
+ब्रह्मादि-स्थावरान्तस्य प्राणिजातस्य हृदि संनिविष्टिः
+जीवात्मनान्तर्यामितया च।  
+बुद्धौ संन्निविष्टत्वं बुद्धि-तादात्म्यापन्नत्वं
+तद् गुण-दोषाणाम् अशेषेण द्रष्टुत्वं च।  
+अनेन जीवेनात्मना ऽनुप्रविश्य नामरुपे
+व्याकरवाणि।  
+यो विज्ञाने तिष्ठन् विज्ञानम् अन्तरः इत्यादि-श्रुतरे रतो बुद्धौ
+चिद्-आभास-रुपेण स्थितत्वात्; तन्-मध्यस्थ-गुण-दोष-द्रष्टृत्वाच् च।  
+मत्त आत्मनः
+सर्व-प्राणिनां स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः
+तेशकाल-स्वभाव–विप्रकृष्टस्याप्यनुभवो ज्ञानं तद् अपोहनं च।  
+यथा पुण्य-कर्मिणां
+पुण्य-कर्मानुरोधेन ज्ञानस्मृती भवतः; तथा पाप-कर्मिणां पाप-कर्मानुपेण
+स्मृति-ज्ञानयोर् अपोहनम् अपगमनं च।  
+कर्माध्यक्षान् मत्त एव भवतीत्यर्थः।  
+अतः
+कारणात् सर्वैर् वेदैः
+कर्मकाण्डादिलक्ष्णैश् चकारात् स्मृतीतिहास-पुराणादिभीश्चाहमेव परमात्मा
+सर्वरुपो वेद्यो वेदितव्यः; अहम् एव वेदान्त-कृत् वेदान्तार्थ-संप्रदाय-कृत्
+सर्व-वेदार्थ-विच्चाहम् एव।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥15.15॥ सर्वस्य चेति। किंच सर्वस्य ब्रह्मादिस्थावरान्तस्य
-प्राणिजातस्याहमात्मा सन् हृदि बुद्धौ संनिविष्टःस एष इह प्रविष्टः इति
-श्रुतेःअनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि इति च। अतो मत्त
-आत्मन एव हेतोः प्राणिजातस्य यथानुरूपं स्मृतिरेतज्जन्मनि
-पूर्वानुभूतार्थविषया वृत्तिर्योगिनां च जन्मान्तरानुभूतार्थविषयापि। तथा
-मत्त एव ज्ञानं विषयेन्द्रियसंयोगजं भवति। योगिनां च
-देशकालविप्रकृष्टविषयमप्येवं कामक्रोधशोकादिव्याकुलचेतसामपोहनं च
-स्मृतिज्ञानयोरपायश्च मत्त एव भवति। एवं स्वस्य जीवरूपतामुक्त्वा
-ब्रह्मरूपतामाह। वेदैश्च सर्वैरिन्द्रादिदेवताप्रकाशकैरप्यहमेव वेद्यः
-सर्वात्मत्वात्। इन्द्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुपर्णो
-गरुत्मान्। एकं सद्विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानमाहुः इति
-मन्त्रवर्णात्। एष उह्येव सर्वे देवाः इति च श्रुतेः। वेदान्तकृत्
-वेदान्तार्थसंप्रदायप्रवर्तको वेदव्यासादिरूपेण। न केवलमेतावदेव वेदविदेव
+॥15.15॥ सर्वस्य चेति।  
+किंच सर्वस्य ब्रह्मादि-स्थावरान्तस्य
+प्राणि-जातस्याहम् आत्मा सन् हृदि बुद्धौ संनिविष्टःस एष इह प्रविष्टः इति
+श्रुतेःअनेन जीवेनात्मनानुप्रविश्य नाम-रूपे व्याकरवाणि इति च।  
+अतो मत्त
+आत्मन एव हेतोः प्राणि-जातस्य यथानुरूपं स्मृतिरेतज् जन्मनि
+पूर्वानुभूतार्थ-विषया वृत्तिर् योगिनां च जन्मान्तरानुभूतार्थ-विषयापि।  
+तथा
+मत्त एव ज्ञानं विषयेन्द्रिय-संयोग-जं भवति।  
+योगिनां च
+देश-काल-विप्रकृष्टविषयमप्येवं काम-क्रोध-शोकादि-व्याकुल-चेतसामपोहनं च
+स्मृति-ज्ञानयोर् अपायश् च मत्त एव भवति।  
+एवं स्वस्य जीव-रूपताम् उक्त्वा
+ब्रह्म-रूपताम् आह।  
+वेदैश् च सर्वैरिन्द्रादि-देवता-प्रकाशकैर् अप्य् अहम् एव वेद्यः
+सर्वात्मत्वात्।  
+इन्द्रं मित्रं वरुणम् अग्नि-माहुरथो दिव्यः स सुपर्णो
+गरुत्मान्।  
+एकं सद्-विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानम् आहुः इति
+मन्त्र-वर्णात्।  
+एष उह्येव सर्वे देवाः इति च श्रुतेः।  
+वेदान्त-कृत्
+वेदान्तार्थ-संप्रदाय-प्रवर्तको वेद-व्यासादि-रूपेण।  
+न केवलम् एतावद् एव वेद-विदेव
 चाहं
-कर्मकाण्डोपासनाकाण्डज्ञानकाण्डात्मकमन्त्रब्राह्मणरूपसर्ववेदार्थविच्चाहमेव।
+कर्मकाण्डोपासना-काण्ड-ज्ञान-काण्डात्मक-मन्त्र-ब्राह्मण-रूप–सर्व-वेदार्थ-विच्चाहम् एव।
 अतः साधूक्तं ब्रह्मणो हि प्रतिष्ठाहमित्यादि।
 </details>
 
-
 <details><summary>रामरायः - १५</summary>
 
-सर्वस्येति। अहं सर्वस्य हृदि सन्निविष्टश्च। मत्तः सर्व(ज्ञ)स्य स्मृतिर्ज्ञानमपोहनं च भवति। अहमेव सर्वैर्वेदैश्च वेद्यः। अहमेव वेदान्तकृत्। अहमेव वेदविच्च भवामीति शेषः। सन्निविष्टः सम्यङ् निविष्टः प्रविष्टः, प्रविश्य स्थितः इति यावत्। ननु सर्वव्यापिनश्चैतन्य- रूपेश्वरस्य कः पुनरपरः प्रवेशः इत्यत आह— आत्मा सन्निति। आत्मरूपेणेत्यर्थः। ‘अनेन जीवेनात्मनाऽनुप्रविश्य’ इति श्रुतेरिति भावः। शुद्धचैतन्यात्मना सर्वत्रावस्थितोऽपीश्वरः अन्तःकरणावच्छिन्नचैतन्यरूपेण प्रतिबिम्बरूपेण वा प्राणिनां बुद्धौ प्रविष्ट इति प्रतिष्ठितं वेद’ इति श्रुतिमाश्रित्याह— प्रविष्ट इति। तत्त्वम्। एतेनेश्वरादर्थान्तरं जीव इति परास्तम्। न चान्तर्यामिरूपेणेश्वरो जीवस्य बुद्धौ प्रविष्ट इति जीवादर्थान्तरमेवेश्वर इति वाच्यम् ; हृदि प्रविष्टस्य जीवान्येश्वरस्यानुपलम्भात्। न च नियमनादिभिर्लिङ्गैरनुमेय इति वाच्यम् ; प्रतीच एव नियमनादिसम्भवात्। न च स्वयमेव स्वस्य कथं नियामक इति वाच्यम् ; प्रत्यगात्मनः प्रमातृनियमनसम्भव इत्यदोषात्। न च प्रत्यगात्मैव प्रमातेति वाच्यम् ; अन्तःकरणोपहितस्य प्रत्यगात्मत्वम् , तदवच्छिन्नस्य (तद्विशिष्टस्य) चैतन्यस्य प्रमातृत्वमिति कल्पितभेदसत्त्वात्। न च विशेष्य- चैतन्यांशेऽभेद एवेति वाच्यम् ; तत्र नियमनादेरप्यभावात्। न च प्रत्यगात्मैवान्तर्यामीश्वरो जीवाद्भिन्न इति वाच्यम् ; जीवस्यैव स्वस्वरूपत्वात् प्रत्यगात्मनः। न च ‘गुहां प्रविष्टौ परमे परार्ध्ये’ इति, ‘द्वा सुपर्णा’विति, ‘ज्ञाज्ञौ द्वावजा’विति च श्रुतयो जीवेश्वरयोर्द्वयोर्गुहाहितत्वं ब्रुवन्तीति वाच्यम् ; एकस्यैव चैतन्यस्यान्तःकरणे उपहितत्वरूपेण विशिष्टत्वरूपेण द्वेधा प्रवेशः; अथवा बिम्बत्वरूपेण प्रतिबिम्बत्वरूपेण द्वेधा प्रवेश इति विवक्षितत्वात्। न च केनचित् स्वस्मादन्येनेश्वरेण प्रयुक्त इव जीवोऽनुभवति संसारमिति वाच्यम् ; अविद्यावस्थायां जीवो नात्मानं प्रत्यञ्चं मन्यते। असंसारी हि प्रत्यगात्मा क्षेत्रज्ञः, किन्तु संसारिणं प्रमातारमेव मन्यते। ततश्च साक्षिणा स्वेनैव प्रत्यगात्मना नियमितोऽपि परेण नियमितोऽहमिति प्रत्येति। स्वयमपि प्रत्यगात्मा हि जीवस्याज्ञानतः परोक्षकल्पतयाऽवतिष्ठते। अत एव स्वात्मभूतमपि प्रत्यञ्चं परोक्षेश्वरं मन्यन्ते मूढाः, द्वैतिनश्च तार्किकादयः। तस्मात् प्रत्यगात्मनः क्षेत्रज्ञादर्थान्तरं न भवत्यन्तर्यामीश्वरः, यमन्तर्यामिब्राह्मणादयः प्रतिपादयन्ति। 
+सर्वस्येति।  
+अहं सर्वस्य हृदि सन्निविष्टश् च।  
+मत्तः सर्व(ज्ञ)स्य स्मृतिर् ज्ञानम् अपोहनं च भवति।  
+अहम् एव सर्वैर् वेदैश् च वेद्यः।  
+अहम् एव वेदान्तकृत्।  
+अहम् एव वेदविच् च भवामीति शेषः।  
+सन्निविष्टः सम्यङ् निविष्टः प्रविष्टः, प्रविश्य स्थितः इति यावत्।  
+ननु सर्वव्यापिनश्चैतन्य- रूपेश्वरस्य कः पुनर् अपरः प्रवेशः इत्य् अत आह— आत्मा सन्निति।  
+आत्म-रूपेणेत्यर्थः।  
+‘अनेन जीवेनात्मना ऽनुप्रविश्य’ इति श्रुतेर् इति भावः।  
+शुद्ध-चैतन्यात्मना सर्वत्रावस्थितो ऽपीश्वरः अन्तःकरणावच्छिन्न-चैतन्य-रूपेण प्रतिबिम्ब-रूपेण वा प्राणिनां बुद्धौ प्रविष्ट इति प्रतिष्ठितं वेद’  
+इति श्रुतिमाश्रित्याह— प्रविष्ट इति।  
+तत्त्वम्।  
+एतेनेश्वराद् अर्थान्तरं जीव इति परास्तम्।  
+न चान्तर्यामि-रूपेणेश्वरो जीवस्य बुद्धौ प्रविष्ट  
+इति जीवाद् अर्थान्तरमेवेश्वर इति वाच्यम् ; हृदि प्रविष्टस्य जीवान्येश्वरस्यानुपलम्भात्।  
+न च नियमनादिभिर् लिङ्गैर् अनुमेय इति वाच्यम् ; प्रतीच एव नियमनादि-सम्भवात्।  
+न च स्वयम् एव स्वस्य कथं नियामक इति वाच्यम् ; प्रत्यगात्मनः प्रमातृ-नियमन-सम्भव इत्य् अदोषात्।  
+न च प्रत्यग्-आत्मैव प्रमातेति वाच्यम् ; अन्तःकरणोपहितस्य प्रत्यग्-आत्मत्वम् , तद् अवच्छिन्नस्य (तद् विशिष्टस्य) चैतन्यस्य प्रमातृत्वम् इति कल्पित-भेद-सत्त्वात्।  
+न च विशेष्य- चैतन्यांशे ऽभेद एवेति वाच्यम् ; तत्र नियमनादेर् अप्य् अभावात्।  
+न च प्रत्यगात्मैवान्तर्यामीश्वरो जीवाद् भिन्न इति वाच्यम् ; जीवस्यैव स्व-स्वरूपत्वात् प्रत्यग्-आत्मनः।  
+न च ‘गुहां प्रविष्टौ परमे परार्ध्ये’ इति, ‘द्वा सुपर्णा’विति, ‘ज्ञाज्ञौ  
+द्वावजा’विति च श्रुतयो जीवेश्वरयोर् द्वयोर् गुहाहितत्वं ब्रुवन्तीति वाच्यम् ; एकस्यैव चैतन्यस्यान्तःकरणे उपहितत्व-रूपेण विशिष्टत्व-रूपेण द्वेधा प्रवेशः;  
+अथवा बिम्बत्व-रूपेण प्रतिबिम्बत्व-रूपेण द्वेधा प्रवेश इति विवक्षितत्वात्।  
+न च केनचित् स्वस्माद् अन्येनेश्वरेण प्रयुक्त इव जीवो ऽनुभवति  
+संसारम् इति वाच्यम् ; अविद्यावस्थायां जीवो नात्मानं प्रत्यञ्चं मन्यते।  
+असंसारी हि प्रत्यगात्मा क्षेत्रज्ञः,  
+किन्तु संसारिणं प्रमातारम् एव मन्यते।  
+ततश् च साक्षिणा स्वेनैव प्रत्यग्-आत्मना नियमितो ऽपि परेण नियमितोऽहमिति प्रत्येति।  
+स्वयम् अपि प्रत्यग्-आत्मा हि जीवस्याज्ञानतः परोक्ष-कल्पतया ऽवतिष्ठते।  
+अत एव स्वात्म-भूतम् अपि प्रत्यञ्चं परोक्षेश्वरं मन्यन्ते मूढाः, द्वैतिनश् च तार्किकादयः।  
+तस्मात् प्रत्यगात्मनः क्षेत्रज्ञादर्थान्तरं न भवत्य् अन्तर्याम् ईश्वरः,  
+यम् अन्तर्यामि-ब्राह्मणाद् अयः प्रतिपादयन्ति। 
 
-इयं जीवरूपा प्रकृतिरीश्वरस्य परा विभूतिः। क्षेत्रलक्षणा अपरा विभूतिस्तु पूर्वश्लोकत्रयेण प्रतिपादिता। न च कथमीश्वरस्यैव सतो जीवस्य (कथम्) ईश्वरविभूतित्वमिति वाच्यम् ; अन्तःकरणाद्युपाधिप्रयुक्तत्वाज्जीवस्येश्वरविभूतित्वव्यवहारस्य। निरुपाधिकचैत- न्यस्य हि सोपाधिकचैतन्यं विभूतिः। विशेष्यांशस्याविभूतित्वेऽपि विशेषणांशस्योपाधेर्विभूतित्वेन विशिष्टस्यापि विभूतित्वव्यवहारात्। न च ‘यदादित्यगत’मिति श्लोकेनैव जीवविभूतिरुक्तेति वाच्यम् ; तत्रादित्यादित्रयगतस्यैव जीवचैतन्यस्य विभूतित्वेन प्रतिपादनम् , इह तु सर्वगतस्येति भेदात्। यथा ‘आदित्यानामहं विष्णु’रित्यादिकं प्रतिपाद्य विशेषतः, अन्ते ‘विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगद्’ इति सामान्यतः प्रतिपादितम् , तद्वदिति। अथवा आदित्यगतप्रमातृचैतन्यस्य भगवद्विभूतित्वं पूर्वमुक्तम् , इदानीं तु साक्षिचैतन्यस्येति भेदः। न च साक्षिचैतन्यं शुद्धमेवेति कथं विभूतित्वं तस्येति वाच्यम् ; शुद्धचैतन्ये साक्षित्वधर्मायोगात् साक्षिचैतन्यं सोपाधिकमेव। अन्तःकरणोपहितं हि चैतन्यं साक्षीत्युच्यते। तस्मादीश्वरादनर्थान्तरमपि साक्षी प्रत्यगात्मा क्षेत्रज्ञो जीव ईश्वरस्य निरुपाधिकचैतन्यस्य विभूतिभूत एव। 
+इयं जीव-रूपा प्रकृतिर् ईश्वरस्य परा विभूतिः।  
+क्षेत्र-लक्षणा अपरा विभूतिस् तु पूर्व-श्लोक-त्रयेण प्रतिपादिता।  
+न च कथम् ईश्वरस्यैव सतो जीवस्य (कथम्) ईश्वर-विभूतित्वम् इति वाच्यम् ; अन्तःकरणाद्य्-उपाधि-प्रयुक्तत्वाज्जीवस्येश्वर-विभूतित्व-व्यवहारस्य।  
+निरुपाधिकचैत- न्यस्य हि सोपाधिक-चैतन्यं विभूतिः।  
+विशेष्यांशस्याविभूतित्वेऽपि विशेषणांशस्योपाधेर् विभूतित्वेन विशिष्टस्यापि विभूतित्व-व्यवहारात्।  
+न च ‘यद् आदित्य-गत’मिति श्लोकेनैव जीव-विभूतिर् उक्तेति वाच्यम् ; तत्राद् इत्यादि-त्रय-गतस्यैव जीव-चैतन्यस्य विभूतित्वेन प्रतिपादनम् , इह तु सर्व-गतस्येति भेदात्।  
+यथा ‘आदित्यानाम् अहं विष्णु’रित्यादिकं प्रतिपाद्य  
+विशेषतः, अन्ते ‘विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगद्’ इति सामान्यतः प्रतिपादितम् , तद्वद् इति।  
+अथवा आदित्य-गत-प्रमातृ-चैतन्यस्य भगवद्-विभूतित्वं पूर्वम् उक्तम् , इदानीं तु साक्षि-चैतन्यस्येति भेदः।  
+न च साक्षि-चैतन्यं शुद्धम् एवेति कथं विभूतित्वं तस्येति वाच्यम् ; शुद्ध-चैतन्ये साक्षित्व-धर्मायोगात् साक्षि-चैतन्यं सोपाधिकम् एव।  
+अन्तःकरणोपहितं हि चैतन्यं साक्षीत्युच्यते।  
+तस्माद् ईश्वरादनर्थान्तरम् अपि साक्षी प्रत्यग्-आत्मा  
+क्षेत्रज्ञो जीव ईश्वरस्य निरुपाधिक-चैतन्यस्य विभूति-भूत एव। 
 
-अत इति। बुद्धौ मम सन्निविष्टत्वादेवेत्यर्थः। मत्त इति। अस्मच्छब्दलक्ष्यार्थभूतादात्मन इत्यर्थः। अथवा प्रत्यग्रूपेणावस्थितात् परमेश्वरान्मत्तः इत्यर्थः। स्मृतिरनुभूतार्थस्मरणम् , ज्ञानमनुभवः, अपोहनं तदुभयस्य नाशः- एतत् त्रयं भवति। तथाहि— यः पूर्वेद्युः घटमनुभूतवान् प्रमाता स तन्निशि ब्रह्मणि सम्पन्नत्वान्नष्ट एव , ‘प्राज्ञेनात्मना सम्परिष्वज्ये’ति, ‘सति सम्पत्स्यते’ इति च श्रुतेः। प्रमाता हि सुप्तावन्तःकरणतादात्म्याध्यासं विहाय कूटस्थात्मनाऽवतिष्ठते। अतस्तदा चैतन्यस्य प्रमातृत्वनाशात् प्रमाता नष्ट एव। सुप्त्यनन्तरं ब्रह्मणः सकाशादज्ञानकर्मवशात् पुनरुत्थितः परेद्युः प्रमाता तु पूर्वस्मात् प्रमातुरन्य एवेति कथं तस्य पूर्वदिनानुभूतघटस्मरणं सम्भवेत् साक्ष्यनुग्रहं विना? न कथमपि। न चैवं प्रतिसुषुप्ति प्रमातृनाशे प्रतिजागरं प्रमात्रन्तरोदये च कृतहानाकृताभ्यागमदोषप्रसङ्ग इति वाच्यम् ; प्रमातृनाशेऽप्युपाध्यनाशात् , उपाध्याश्रयत्वाच्च कर्मणः। न चान्तःकरणं नश्यत्येवेति वाच्यम् ; अविद्यायाः कारणशरीरस्य तूलाज्ञानस्योपाधेरनाशात् , तन्नाशस्यैव मोक्षत्वात् , तत्सत्त्वादेव पुनरावृत्तिप्रसङ्गात्। न चोपाध्यनाशे कथमुपहितनाश इति वाच्यम् ; प्रमात्रुपाधेरन्तःकरणस्य नाशेन प्रमातृनाशात्। अविद्या हि प्राज्ञस्योपाधिः। न च प्रमातुर्नष्टस्य दीपस्येव निर्वाणस्य कथं पुनरावृत्तिरिति वाच्यम् ; यदन्तःकरणावच्छिन्नः पूर्वः प्रमाता तदन्तःकरणावच्छिन्न एवायमुत्तरः प्रमातेति प्रमात्रभेदेन पुनरावृत्ति- सम्भवात्। 
+अत इति।  
+बुद्धौ मम सन्निविष्टत्वाद् एवेत्यर्थः।  
+मत्त इति।  
+अस्मच्छब्दलक्ष्यार्थभूतादात्मन इत्य् अर्थः।  
+अथवा प्रत्यग्-रूपेणावस्थितात् परमेश्वरान् मत्तः इत्य् अर्थः।  
+स्मृतिर् अनुभूतार्थ-स्मरणम् , ज्ञानम् अनुभवः, अपोहनं तद् उभयस्य नाशः- एतत् त्रयं भवति।  
+तथाहि— यः पूर्वेद्युः घटम् अनुभूतवान् प्रमाता स तन्-निशि ब्रह्मणि सम्पन्नत्वान्नष्ट एव , ‘प्राज्ञेनात्मना सम्परिष्वज्ये’ति, ‘सति सम्पत्स्यते’ इति च श्रुतेः।  
+प्रमाता हि सुप्ताव् अन्तःकरण-तादात्म्याध्यासं विहाय कूट-स्थात्मना ऽवतिष्ठते।  
+अतस् तदा चैतन्यस्य प्रमातृत्व-नाशात् प्रमाता नष्ट एव।  
+सुप्त्य्-अनन्तरं ब्रह्मणः सकाशाद् अज्ञान-कर्म-वशात् पुनरुत्थितः  
+परेद्युः प्रमाता तु पूर्वस्मात् प्रमातुर् अन्य एवेति  
+कथं तस्य पूर्वदिनानुभूत-घट-स्मरणं सम्भवेत् साक्ष्यनुग्रहं विना? न कथम् अपि।  
+न चैवं प्रतिसुषुप्ति प्रमातृ-नाशे प्रतिजागरं प्रमात्रन्तरोदये च कृतहानाकृताभ्यागम् अदोष-प्रसङ्ग इति वाच्यम् ; प्रमातृनाशेऽप्युपाध्य-नाशात् , उपाध्याश्रयत्वाच् च कर्मणः।  
+न चान्तःकरणं नश्यत्येवेति वाच्यम् ; अविद्यायाः  
+कारण-शरीरस्य तूलाज्ञानस्योपाधेर् अनाशात् , तन्-नाशस्यैव मोक्षत्वात् , तत्-सत्त्वाद् एव पुनर्-आवृत्ति-प्रसङ्गात्।  
+न चोपाध्यनाशे कथम् उपहित-नाश इति वाच्यम् ; प्रमात्रुपाधेर् अन्तःकरणस्य नाशेन प्रमातृ-नाशात्।  
+अविद्या हि प्राज्ञस्योपाधिः।  
+न च प्रमातुर्नष्टस्य दीपस्येव निर्वाणस्य कथं पुनर्-आवृत्तिर् इति वाच्यम् ; यद् अन्तःकरणावच्छिन्नः पूर्वः प्रमाता  
+तद् अन्तःकरणावच्छिन्न एवायम् उत्तरः प्रमातेति प्रमात्र-भेदेन पुनरावृत्ति- सम्भवात्। 
 
 [[७९६]]
 
-अथवा अज्ञाने निलीय वर्तमानस्यान्तःकरणस्य ततः पुनरागमनात् \[तत्-\]तादात्म्याध्यासमापन्नः प्रमाताऽपि पुनरागत इत्युच्यते। न चैवं प्रमाताऽपि निलीय वर्तत एव सुषुप्तौ, न नष्ट इति वाच्यम् ; तस्यैव निलयनस्य नाशत्वेनास्माभिर्विवक्षितत्वात्। यद्वा अन्तःकरणमज्ञाने संस्काररूपेण वर्तते, इदमेव निलीय वर्तनमन्तःकरणस्य। स च संस्कारोऽन्तःकरणमिव न प्रमातृत्वमावहति कूटस्थस्येति न सुषुप्तौ प्रमातृसद्भावः। यदि सुषुप्तौ संसारः स्यात् तर्हि संसारी प्रमाताऽपि स्यात्। न तु तथा दृश्यते। तस्मात् सुषुप्तौ प्रमाता नष्ट एव। कूटस्थात्मना तु तस्य नित्यत्वप्रतिपादनम्। एवं सति योऽहं पूर्वेद्युर्घटमद्राक्षं सोऽहमिदानीं स्मरामीति स्मरणं प्रमातुः स्मर्तुरनुभवित्रन्यस्य कथं सम्भवेत्? न हि चैत्रानुभूतोऽर्थो मैत्रेण स्मर्यते, अनुभवजन्यसंस्कारकार्यत्वात् स्मरणस्य। तच्च स्मरणमनुभवसिद्धं दुरपलापमिति कूटस्थानुग्रहकृतमेव स्मरणम्। कूटस्थ एव पूर्वदिनावस्थितप्रमातृरूपेण घटमनुभूतमुत्तरदिना- वस्थितप्रमातृरूपेण स्मरति, यथा प्रमाता चक्षुषा दृष्टं करेण स्पृशति, तद्वदिति भावः।  
+अथवा अज्ञाने निलीय वर्तमानस्यान्तःकरणस्य ततः पुनर् आगमनात् \[तत्-\]  
+तादात्म्याध्यासमापन्नः प्रमाता ऽपि पुनर् आगत इत्युच्यते।  
+न चैवं प्रमाताऽपि निलीय वर्तत एव सुषुप्तौ, न नष्ट इति वाच्यम् ; तस्यैव निलयनस्य नाशत्वेनास्माभिर्विवक्षितत्वात्।  
+यद् वा अन्तःकरणम् अज्ञाने संस्कार-रूपेण वर्तते,  
+इदम् एव निलीय वर्तनमन्तःकरणस्य।  
+स च संस्कारो ऽन्तःकरणम् इव न प्रमातृत्वमावहति  
+कूट-स्थस्येति न सुषुप्तौ प्रमातृ-सद्-भावः।  
+यदि सुषुप्तौ संसारः स्यात् तर्हि संसारी प्रमाता ऽपि स्यात्।  
+न तु तथा दृश्यते।  
+तस्मात् सुषुप्तौ प्रमाता नष्ट एव।  
+कूट-स्थात्मना तु तस्य नित्यत्व-प्रतिपादनम्।  
+एवं सति योऽहं पूर्वेद्युर् घटमद्राक्षं सो ऽहमिदानीं स्मरामीति  
+स्मरणं प्रमातुः स्मर्तुरनुभवित्रन्यस्य कथं सम्भवेत्? न हि चैत्रानुभूतो ऽर्थो मैत्रेण स्मर्यते, अनुभव-जन्य-संस्कार-कार्यत्वात् स्मरणस्य।  
+तच् च स्मरणम् अनुभव-सिद्धं दुर-पलापम् इति  
+कूट-स्थानुग्रह-कृतम् एव स्मरणम्।  
+कूटस्थ एव पूर्व-दिनावस्थित-प्रमातृ-रूपेण घटमनुभूतमुत्तरदिना-  
+वस्थित-प्रमातृ-रूपेण स्मरति, यथा प्रमाता चक्षुषा दृष्टं करेण स्पृशति, तद्वद् इति भावः।  
 
-अपिच साक्षिणाऽनुभूतस्य सुषुप्तिगतस्यानन्दस्याज्ञानस्य च प्रबोधे प्रमात्रा स्मरणं दृश्यते— सुखमहमस्वाप्सम् , न किञ्चिद- वेदिषमिति। तद्धि स्मरणं साक्ष्यनुग्रहादेवेति स्फुटम्। तथाऽनुभवश्च साक्षिणः सकाशादेव भवति। साक्षिचैतन्यप्रतिफलनप्रयुक्तत्वाद् वृत्तिज्ञानस्य। प्रमातृभावमापन्नं हि साक्षिचैतन्यं विषयावच्छिन्नब्रह्मचैतन्याभिन्नं सदनुभव इत्युच्यते। अत एव हि ‘तस्य भासा सर्वमिदं विभाति’ इति श्रुतिरुपपद्यते। तस्य साक्षिणो भासा स्वरूपचैतन्येन सर्वमिदं जगद् विभातीति श्रुत्यर्थः। साक्षिणोऽन्यस्य सर्वस्य जडत्वात् साक्ष्यनुग्रहादेवान्तःकरणस्य ज्ञानलाभ इति तत्त्वम्। तथा अपोहनं च साक्षिणः सकाशादेव भवति। सूर्ये तिमिरेण तिरोहिते सति यथा घटादिप्रकाशाभावः, एवं साक्षिण्यज्ञानेनाच्छादिते सति ज्ञानस्मरणाभावः। अन्तःकरणस्य तमोगुणोद्रेके सति प्रमात्रा न किञ्चिदनुभूयते, न किञ्चित् स्मर्यते, किन्तु निद्रादिकं प्रपद्यते। तत्र च कारणं तमोमयेऽन्तःकरणे साक्षिचैतन्यस्य स्फुटमस्फुरणमेव। अत्यन्तास्फुरणे तु मान्द्याद्यनुभवोऽपि न स्यात्। 
+अपि च साक्षिणा ऽनुभूतस्य सुषुप्ति-गतस्य  
+अनन्दस्याज्ञानस्य च प्रबोधे प्रमात्रा स्मरणं दृश्यते— सुखम् अहम् अस्वाप्सम् , न किञ्चिद- वेदिषम् इति।  
+तद् धि स्मरणं साक्ष्यनुग्रहाद् एवेति स्फुटम्।  
+तथा ऽनुभवश् च साक्षिणः सकाशाद् एव भवति।  
+साक्षि-चैतन्य-प्रतिफलन-प्रयुक्तत्वाद् वृत्ति-ज्ञानस्य।  
+प्रमातृ-भावम् आपन्नं हि साक्षि-चैतन्यं विषयावच्छिन्न-ब्रह्म-चैतन्याभिन्नं सद्-अनुभव इत्युच्यते।  
+अत एव हि ‘तस्य भासा सर्वम् इदं विभाति’ इति श्रुतिर् उपपद्यते।  
+तस्य साक्षिणो भासा स्वरूप-चैतन्येन सर्वम् इदं जगद् विभातीति श्रुत्य्-अर्थः।  
+साक्षिणो ऽन्यस्य सर्वस्य जडत्वात् साक्ष्य्-अनुग्रहाद् एवान्तःकरणस्य ज्ञान-लाभ इति तत्त्वम्।  
+तथा अपोहनं च साक्षिणः सकाशाद् एव भवति।  
+सूर्ये तिमिरेण तिरोहिते सति यथा घटादि-प्रकाशाभावः,  
+एवं साक्षिण्यज्ञानेनाच्छादिते सति ज्ञान-स्मरणाभावः।  
+अन्तःकरणस्य तमो-गुणोद्रेके सति प्रमात्रा न किञ्चिद् अनुभूयते,  
+न किञ्चित् स्मर्यते, किन्तु निद्रादिकं प्रपद्यते।  
+तत्र च कारणं तमोमये ऽन्तः-करणे साक्षि-चैतन्यस्य स्फुटमस्फुरणम् एव।  
+अत्यन्तास्फुरणे तु मान्द्याद्य्-अनुभवो ऽपि न स्यात्। 
 
-अथवा अत्यन्तं तमसा दूषितेऽन्तःकरणे नैव प्रतिफलति साक्षिचैतन्यम् , काष्ठादाविव मुखं, कर्दमच्छन्नदर्पणे मुखमिव च। तदैव निद्राति प्रमाता, स च निद्रानुभवः साक्षिण एव, न प्रमातुः। एवमन्तःकरणे तमसा दूषिते सति साक्षी अज्ञानेनावृत इव भवति। न तु वस्तुतस्तस्यावरणम् , जगदान्ध्यप्रसङ्गात्। अत उक्तं ‘ज्ञानस्मरणाभावोऽपि साक्षिण एवे’ति, सूर्यादेव घटादिप्रकाशाभाव इतिवत्। सूर्यानुदयप्रयुक्तो घटाद्यप्रकाशो यथा सूर्याद् भवतीत्युच्यते, तथा साक्ष्यप्रतिफलनप्रयुक्तो ज्ञानाद्यभावः साक्षिणः सकाशाद् भवती- त्युच्यते। राजानुग्रहाभावकृतमर्थिनां दारिद्र्यं राजकृतमिति यथोच्यते, तद्वच्चेति भावः। अथवा वृत्तय इव वृत्त्यन्तरालाः वृत्त्यभावाश्च साक्षिणा भास्यन्त इति सिद्धान्ताज्ज्ञानाद्यभावोऽपि साक्षिभास्यत्वेन साक्षिणो भवतीत्युच्यते। न ह्यभास्यमसाक्षिकं वस्तु किञ्चिदपि अस्तीति प्रतिपत्तुमर्हम्। अन्यथा शशशृङ्गादेरप्यस्तित्वप्रतीतिप्रसङ्गात्। तस्मात् साक्ष्यभास्यत्वे ज्ञानाभावस्य स्वरूपासिद्धिरेवे- त्युपपन्नमुक्तं साक्षिणोऽपोहनमिति। 
+अथवा अत्यन्तं तमसा दूषिते ऽन्तःकरणे नैव प्रतिफलति साक्षि-चैतन्यम् , काष्ठादाविव मुखं, कर्दम् अच्छन्न-दर्पणे मुखम् इव च।  
+तदैव निद्राति प्रमाता, स च निद्रानुभवः साक्षिण एव, न प्रमातुः।  
+एवम् अन्तःकरणे तमसा दूषिते सति साक्षी अज्ञानेनावृत इव भवति।  
+न तु वस्तुतस् तस्यावरणम् , जगद्-आन्ध्य-प्रसङ्गात्।  
+अत उक्तं ‘ज्ञान-स्मरणाभावो ऽपि साक्षिण एवे’ति, सूर्याद् एव घटादि-प्रकाशाभाव इतिवत्।  
+सूर्यानुदय-प्रयुक्तो घटाद्यप्रकाशो यथा सूर्याद् भवतीत्युच्यते,  
+तथा साक्ष्य-प्रतिफलन-प्रयुक्तो ज्ञानाद्य्-अभावः साक्षिणः सकाशाद् भवती- त्युच्यते।  
+राजानुग्रहाभाव–कृतमर्थिनां दारिद्र्यं राजकृतम् इति यथोच्यते, तद्वच् चेति भावः।  
+अथवा वृत्तय इव वृत्त्य्-अन्तरालाः वृत्त्य्-अभावाश् च साक्षिणा भास्य्-अन्त  
+इति सिद्धान्ताज्ज्ञानाद्य्-अभावो ऽपि साक्षिभास्यत्वेन साक्षिणो भवतीत्युच्यते।  
+न ह्यभास्यमसाक्षिकं वस्तु किञ्चिद् अपि अस्तीति प्रतिपत्तुम् अर्हम्।  
+अन्यथा शशशृङ्गादेर् अप्य् अस्तित्व-प्रतीतिप्रसङ्गात्।  
+तस्मात् साक्ष्य-भास्यत्वे ज्ञानाभावस्य स्वरूपासिद्धिरेवे-  
+त्युपपन्नमुक्तं साक्षिणो ऽपोहनम् इति। 
 
-ननु यद्येवं तर्ह्यात्मन ईश्वरस्य वैषम्यादिप्रसङ्गः। केचित् किञ्चिज्जानन्ति, केचिदधिकं जानन्ति, केचिज्ज्ञातं विस्मरन्ति, केचित् स्मरन्ति चेत्येवमादेर्वैषम्यस्य साक्षिप्रयुक्तत्वाद् , अत आह— येषामिति। पुण्यपापकर्मप्रयुक्तसत्त्वादिगुणन्यूनाधिकभावकृतान्तःकरण- शुद्ध्यशुद्धितारतम्यकृतमेव साक्षिप्रतिफलनवैचित्र्यम् , न तु साक्षिस्वरूपकृतम् , यथा दर्पणगतस्वच्छत्वास्वच्छत्वादितारतम्यकृतं मुखप्रतिफलनवैचित्र्यम् , न तु मुखस्वरूपकृतम् , तद्वदिति न साक्षिणो वैषम्यावकाश इत्यर्थः। 
+ननु यद्य् एवं तर्ह्यात्मन ईश्वरस्य वैषम्यादि-प्रसङ्गः।  
+केचित् किञ्चिज्जानन्ति, केचिद् अधिकं जानन्ति, केचिज्ज्ञातं विस्मरन्ति,  
+केचित् स्मरन्ति चेत्य्-एवम् आदेर् वैषम्यस्य साक्षि-प्रयुक्तत्वाद् , अत आह— येषाम् इति।  
+पुण्यपापकर्मप्रयुक्तसत्त्वादिगुणन्यूनाधिकभावकृतान्तःकरण-  
+शुद्ध्य्–अशुद्धि-तारतम्य-कृतम् एव साक्षि-प्रतिफलन-वैचित्र्यम् , न तु साक्षिस्वरूप-कृतम् , यथा दर्पण-गत-स्वच्छत्वा–स्वच्छत्वादितारतम्य-कृतं मुख-प्रतिफलन-वैचित्र्यम् , न तु मुख-स्वरूप-कृतम् , तद्वद् इति न साक्षिणो वैषम्यावकाश इत्य् अर्थः। 
 
-यद्वा, स्मृतिः शास्त्राचार्योपदेशाद्याहितसंस्कारजनितं स्मरणम् , ज्ञानं कार्याकार्यविषयविवेकः, अपोहनं तदुभयभ्रंशः। ननु एकस्यैव प्राणिनः कथं स्मृतिर्ज्ञानवत्त्वं तद्भ्रंशवत्त्वं चेत्यत आह— येषामिति। पुण्यकर्मणां सर्वप्राणिनां पुण्यकर्मानुसारेण स्मृतिज्ञाने जायमाने अपि मत्त एव भवतः। तथा पापकर्मणां सर्वप्राणिनां पापानुरोधेन जायमानमपि स्मृतिज्ञानापोहनं मत्त एव भवति। ईश्वरस्य कर्मादिसाक्षित्वान्मत्त एवेत्युक्तम्। पूर्वोक्तविधया साक्षिप्रतिफलनतदभावयोर्ज्ञानतदभावहेतुत्वादिति वा। पुण्यकर्मणां पुण्यानुरोधेन, पापकर्मणां पापानुरोधेन च तत्तत्फलभूतं स्मरणं ज्ञानमपोहनं चाहमेव साक्षी परमेश्वरः प्रत्यगात्मा क्षेत्रज्ञः प्रदिशामि, मन्माया- कृतत्वात् सर्वव्यवहारस्येति परमार्थः। अपगमनं नाशः। ‘सम्मोहात्स्मृतिविभ्रमः, स्मृतिभ्रंशाद् बुद्धिनाशः’ इति पूर्वमुक्तम्। स च सम्मोहोऽज्ञानकार्यमेव, तच्चाज्ञानमीश्वरस्योपाधिरेवेति भगवन्माययैव प्राणिनामपोहनसम्भव इति भावः। 
+यद् वा, स्मृतिः शास्त्राचार्योपदेशाद्याहित-संस्कार-जनितं स्मरणम् , ज्ञानं  
+कार्याकार्य-विषय-विवेकः, अपोहनं तद् उभय-भ्रंशः।  
+ननु एकस्यैव प्राणिनः कथं स्मृतिर् ज्ञानवत्त्वं  
+तद् भ्रंशवत्त्वं चेत्यत आह— येषाम् इति।  
+पुण्य-कर्मणां सर्व-प्राणिनां पुण्य-कर्मानुसारेण  
+स्मृति-ज्ञाने जायमाने अपि मत्त एव भवतः।  
+तथा पाप-कर्मणां सर्व-प्राणिनां पापानुरोधेन जायमानम् अपि  
+स्मृति-ज्ञानापोहनं मत्त एव भवति।  
+ईश्वरस्य कर्मादि-साक्षित्वान्मत्त एवेत्युक्तम्।  
+पूर्वोक्त-विधया साक्षि-प्रतिफलन तद् अभावयोर् ज्ञान तद् अभाव-हेतुत्वाद् इति वा।  
+पुण्य-कर्मणां पुण्यानुरोधेन, पाप-कर्मणां पापानुरोधेन च तत् तत्-फल-भूतं स्मरणं ज्ञानम् अपोहनं चाहमेव साक्षी परमेश्वरः प्रत्यग्-आत्मा  
+क्षेत्रज्ञः प्रदिशामि, मन्माया- कृतत्वात् सर्व-व्यवहारस्येति परमार्थः।  
+अपगमनं नाशः।  
+‘सम्मोहात् स्मृति-विभ्रमः, स्मृति-भ्रंशाद् बुद्धि-नाशः’ इति पूर्वम् उक्तम्।  
+स च सम्मोहो ऽज्ञान-कार्यम् एव, तच्चाज्ञानमीश्वरस्योपाधिर् एवेति  
+भगवन्-माययैव प्राणिनाम् अपोहन-सम्भव इति भावः। 
 
 [[७९७]]
 
-वेदैरिति। ‘सर्वे वेदा यत्पदमामनन्ति’ इति श्रुतेरिति भावः। यद्यपि यज्ञादिप्रतिपादका अपि सन्ति वेदाः, तथापि यज्ञादेः सर्वस्य जगतो भगवति परमात्मनि कल्पितत्वेन भगवदात्मकत्वात् तत्प्रतिपादका अपि वेदाः परमात्मप्रतिपादका एव। ‘वासुदेवः सर्व’मिति ह्युक्तमत्रैव। ‘सर्वं खल्विदं ब्रह्मे’ति श्रुतिश्च। वेदैश्चेति चकारात् स्मृत्यादिग्रहणम्। किं बहुना? अकारादिपञ्चाशन्मातृका- क्षरान्यतमघटिताः सर्वेऽपि घटपटविष्णुशङ्करादिशब्दास्तत्तद्घटाद्यर्थबोधकतया लौकिकैः गृह्यमाणा अपि वस्तुतो घटाद्यवच्छिन्न- चैतन्येश्वरवाचिन एवेति बोध्यम्। न चैवं ‘यतो वाचो निवर्तन्त’ इति श्रुतिविरोधः, निर्विशेषचैतन्यपरत्वात् तच्छ्रुतेः। सविशेषं हि चैतन्यं सर्वे शब्दाः प्रतिपादयन्तीति वयं ब्रूमः। परमात्मेति। सर्वजगदाश्रयचैतन्यमित्यर्थः। परमात्मचैतन्ये हि सर्वं जगत् कल्पितं मायया। प्रत्यगात्मा तु सर्वान्तर इति न सर्वशब्दप्रतिपद्यः, तत्र सर्वस्याकल्पितत्वात्। अत उक्तं 
+वेदैर् इति।  
+‘सर्वे वेदा यत्-पदम् आमनन्ति’ इति श्रुतेर् इति भावः।  
+यद्यपि यज्ञादि-प्रतिपादका अपि सन्ति वेदाः,  
+तथापि यज्ञादेः सर्वस्य जगतो भगवति परमात्मनि कल्पितत्वेन भगवद्-आत्मकत्वात् तत्-प्रतिपादका अपि वेदाः परमात्म-प्रतिपादका एव।  
+‘वासुदेवः सर्व’मिति ह्युक्तम् अत्रैव।  
+‘सर्वं खल्व् इदं ब्रह्मे’ति श्रुतिश् च।  
+वेदैश् चेति चकारात् स्मृत्य्-आदि-ग्रहणम्।  
+किं बहुना? अकारादिपञ्चाशन्मातृका- क्षरान्यतमघटिताः सर्वे ऽपि घट-पट-विष्णुशङ्करादि-शब्दास्  
+तत् तद् घटाद्य्-अर्थ-बोधकतया लौकिकैः गृह्यमाणा अपि वस्तुतो घटाद्यवच्छिन्न- चैतन्येश्वरवाचिन एवेति बोध्यम्।  
+न चैवं ‘यतो वाचो निवर्तन्त’ इति श्रुति-विरोधः,  
+निर्विशेष-चैतन्य-परत्वात् तच्छ्रुतेः।  
+सविशेषं हि चैतन्यं सर्वे शब्दाः प्रतिपादयन्तीति वयं ब्रूमः।  
+परमात्मेति।  
+सर्व-जगद्-आश्रय-चैतन्यम् इत्यर्थः।  
+परमात्म-चैतन्ये हि सर्वं जगत् कल्पितं मायया।  
+प्रत्यग्-आत्मा तु सर्वान्तर इति न सर्व-शब्द-प्रतिपद्यः, तत्र सर्वस्याकल्पितत्वात्।  
+अत उक्तं 
 
-परमात्मेति। परमात्माभेदेन तु प्रत्यगात्मनः सर्वात्मत्वकथनं सर्वाधिष्ठान- कल्पनं चेति बोध्यम्। न हि प्रत्यगात्मपरमात्मनोर्वास्तवो भेदोऽस्ति, किन्त्वौपाधिक एव। देहाद्युपाधिप्रयुक्तो हि पूर्णचैतन्यस्यान्तरत्वबाह्यत्वरूपो भेदः। तस्मात् प्रत्यगभिन्नः परमात्मैव सर्ववेदवेद्यः। वेदान्तकृदिति। ‘तेने ब्रह्म हृदा य आदिकवये’ इति भागवताद् नारायणः परमेश्वरो ब्रह्मणे चतुर्मुखाय तावद् वेदान्तार्थमुपदिदेश, स च सनकादिभ्यः, ते नारदाय, स व्यासाय, स शुकायेत्येवं वेदान्तार्थसम्प्रदायप्रवर्तक इत्यर्थः। केवलवेदवित्त्वस्याधुनिकब्राह्मणेष्वपि सत्त्वाद् वेदार्थविदित्युक्तम्। वेदार्थश्च ब्रह्म सर्वस्यापि ब्रह्मत्वात्। ब्रह्मविदित्यर्थः। सर्वज्ञ इति यावत्। न तु मदन्यः कश्चित् सर्वज्ञोऽस्ति, मदन्यस्य सर्वस्य जडत्वात्। क्षेत्रज्ञस्य च मदात्मकत्वादित्यभिप्रायः। 
+परमात्मेति।  
+परमात्माभेदेन तु प्रत्यग्-आत्मनः सर्वात्मत्व-कथनं सर्वाधिष्ठान- कल्पनं चेति बोध्यम्।  
+न हि प्रत्यगात्म-परमात्मनोर् वास्तवो भेदो ऽस्ति, किन्त्व्-औपाधिक एव।  
+देहाद्य्-उपाधि-प्रयुक्तो हि पूर्ण-चैतन्यस्यान्तरत्वबाह्यत्वरूपो भेदः।  
+तस्मात् प्रत्यग्-अभिन्नः परमात्मैव सर्व-वेदवेद्यः।  
+वेदान्तकृद् इति।  
+‘तेने ब्रह्म हृदा य आदिकवये’ इति भागवताद् नारायणः परमेश्वरो ब्रह्मणे चतुर्मुखाय  
+तावद् वेदान्तार्थमुपदिदेश, स च सनकादिभ्यः, ते नारदाय, स व्यासाय,  
+स शुकायेत्येवं वेदान्तार्थ-सम्प्रदाय-प्रवर्तक इत्यर्थः।  
+केवल-वेद-वित्त्वस्याधुनिक-ब्राह्मणेष्व् अपि सत्त्वाद् वेदार्थ-विदित्युक्तम्।  
+वेदार्थश् च ब्रह्म सर्वस्यापि ब्रह्मत्वात्।  
+ब्रह्म-विदित्यर्थः।  
+सर्वज्ञ इति यावत्।  
+न तु मद्-अन्यः कश्चित् सर्वज्ञो ऽस्ति, मदन्यस्य सर्वस्य जडत्वात्।  
+क्षेत्रज्ञस्य च मद्-आत्मकत्वादित्यभिप्रायः। 
 
-यत्तु रामानुजः - सर्वस्य चेति चशब्दात् सोमवैश्वानरयोर्ग्रहणमिति, देवमनुष्यादिशब्दैर्जीवात्मेव सूर्यादिशब्दैस्तदन्तर्यामी ईश्वरः प्रतिपाद्यत इति, वेदानामन्तः फलम् , तत्कृत् तत्प्रदातेति च। तन्मन्दम् ; सर्वशब्देनैव सोमादेरपि ग्रहणे सति तत्समुच्चायकत्वेन चशब्दस्य व्यर्थत्वात्। वैश्वानरस्य जठराग्नेर्जडत्वेन तदन्तरीश्वरप्रवेशासम्भवाच्च। जीवरूपेणेश्वरप्रवेशो ह्यत्र विवक्षितः। अन्तर्यामिरूपेणापि न हि जडे ईश्वरस्य प्रवेशः, फलाभावात्। न हि जडमीश्वरेण नियम्यते। एतेन सूर्यादिशब्दैः तदन्तर्यामीश्वरप्रतिपादने सम्भवत्यपि यूपादिशब्दैस्तदसम्भवाद् अनया विधया सर्ववेदवेद्यत्वं नास्तीश्वरस्येति सिद्धम्। 
+यत् तु रामानुजः - सर्वस्य चेति चशब्दात् सोम-वैश्वानरयोर् ग्रहणम् इति, देव-मनुष्यादि-शब्दैर् जीवात्मेव सूर्यादि-शब्दैस्  
+तद् अन्तर्यामी ईश्वरः प्रतिपाद्यत इति, वेदानाम् अन्तः फलम् , तत्-कृत् तत्-प्रदातेति च।  
+तन्-मन्दम् ; सर्व-शब्देनैव सोमादेर् अपि ग्रहणे सति  
+तत्-समुच्चायकत्वेन चशब्दस्य व्यर्थत्वात्।  
+वैश्वानरस्य जठराग्नेर् जडत्वेन तद् अन्तरीश्वर-प्रवेशासम्भवाच् च।  
+जीव-रूपेणेश्वर-प्रवेशो ह्यत्र विवक्षितः।  
+अन्तर्यामि-रूपेणापि न हि जडे ईश्वरस्य प्रवेशः, फलाभावात्।  
+न हि जडम् ईश्वरेण नियम्यते।  
+एतेन सूर्यादि-शब्दैः तद् अन्तर्याम् ईश्वर-प्रतिपादने सम्भवत्य् अपि  
+यूपादि-शब्दैस् तद् असम्भवाद् अनया विधया  
+सर्व-वेद-वेद्यत्वं नास्तीश्वरस्येति सिद्धम्। 
 
-किञ्च देवमनुष्यादिशब्दाः देवादिदेहतादात्म्याध्यासमापन्नं जीवं प्रतिपादयन्तु नाम। कथं पुनरीश्वरमध्यासशून्यं प्रति- पादयेयुः? यदीश्वरोऽप्यध्यासवान् तर्ह्यज्ञ एव स्यात् सोऽपि, जीववत्। न चेश्वरस्याध्यासाभावेऽपि वेदानां तत्सत्त्वात् प्रतिपादनं सम्भवतीति वाच्यम् ; तथा सति वेदानामज्ञत्वेनाप्रमाणत्वापत्तेः। न हि देवोऽहं मनुष्योऽहमिति जीवस्याज्ञस्य वचनं प्रमाणं, येन तादृशं ‘सूर्य ईश्वरश्चन्द्र ईश्वरः’ इति वेदवचनं प्रमाणं स्यात्। किञ्च जडस्य वेदस्य कथमध्याससम्भवः? न हि घटस्याध्यासो दृष्टः। वेदपुरुषस्तु सर्वज्ञ एवेति कथं तस्याध्यासः सम्भवति? 
+किञ्च देव-मनुष्यादि-शब्दाः देवादि-देहतादात्म्याध्यासमापन्नं जीवं प्रतिपादयन्तु नाम।  
+कथं पुनर् ईश्वर-मध्यास-शून्यं प्रति-  
+पादयेयुः? यदीश्वरोऽप्यध्यासवान् तर्ह्य् अज्ञ एव स्यात् सो ऽपि, जीववत्।  
+न चेश्वरस्याध्यासाभावे ऽपि वेदानां तत् सत्त्वात् प्रतिपादनं सम्भवतीति वाच्यम् ; तथा सति वेदानाम् अज्ञत्वेनाप्रमाणत्वापत्तेः।  
+न हि देवो ऽहं मनुष्योऽहमिति जीवस्याज्ञस्य वचनं प्रमाणं,  
+येन तादृशं ‘सूर्य ईश्वरश् चन्द्र ईश्वरः’ इति वेद-वचनं प्रमाणं स्यात्।  
+किञ्च जडस्य वेदस्य कथम् अध्यास-सम्भवः? न हि घटस्याध्यासो दृष्टः।  
+वेद-पुरुषस् तु सर्वज्ञ एवेति कथं तस्याध्यासः सम्भवति? 
 
 [[७९८]]
 
-वेदान्तकृदित्यस्यापि वेदफलप्रदातेत्यर्थोऽप्ययुक्त एव, वेदोक्तकर्मफलप्रदातेत्यर्थस्य लाक्षणिकत्वात्। केवलवेदस्य फला- भावाच्च। ‘वेदाक्षराणि यावन्ति पठितानि द्विजोत्तमैः। तावन्ति हरिनामानि कीर्तितानि न संशयः॥’ इति स्मृतेश्चोच्चार्यमाणवेदस्यैव फलवत्त्वप्रतिपादनपरत्वम् , न केवलवेदस्य। किञ्च करोतीति कृदित्यस्य दातेत्यर्थवर्णनमपि व्याकरणविरुद्धम्। यच्च वेदान्तशब्दस्यो- पनिषत्परत्वे प्रकृतासङ्गतमिति वेदान्तदेशिकः, तदसत् , विभूतिकथनप्रस्तावे वेदान्तसम्प्रदायकृत्त्वविभूतिवर्णनस्यापि सङ्गतत्वात् ॥१५॥
+वेदान्तकृद् इत्यस्यापि वेद-फल-प्रदात  
+इत्यर्थोऽप्य-युक्त एव, वेदोक्त-कर्म-फल-प्रदात  
+इत्यर्थस्य लाक्षणिकत्वात्।  
+केवल-वेदस्य फला- भावाच् च।  
+‘वेदाक्षराणि यावन्ति पठितानि द्विजोत्तमैः।  
+तावन्ति हरिनामानि कीर्तितानि न संशयः॥’ इति स्मृतेश् चोच्चार्यमाण-वेदस्यैव फलवत्त्व–प्रतिपादन-परत्वम् , न केवल-वेदस्य।  
+किञ्च करोतीति कृद् इत्यस्य दातेत्यर्थ-वर्णनम् अपि व्याकरण-विरुद्धम्।  
+यच् च वेदान्तशब्दस्यो- पनिषत्परत्वे  
+प्रकृतासङ्गतम् इति वेदान्त-देशिकः, तद् असत् , विभूति-कथन-प्रस्तावे  
+वेदान्त-सम्प्रदाय-कृत्त्व–विभूति-वर्णनस्यापि सङ्गतत्वात् ॥१५॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -228,14 +1940,59 @@ And I am seated in the hearts of all: from Me are memory, knowledge, as well as 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-सर्वस्येति । ‘ममैवांशो जीवलोके जीवभूतः’ इति, ‘ईश्वरो जीवकलया प्रविष्टः’ इत्युक्तरीत्या सर्वस्य च ब्रह्मादिस्तम्बान्तस्य प्राणिजातस्य ! चकारः सन्निवेशस्य सर्वसमत्वसूचनार्थः ! हृदि बुद्धिगुहायामहं परमात्मा क्षेत्रज्ञरूपेण सन्निविष्टः सन्निहितो भूत्वा तिष्ठामि । अतः प्राणिवर्गः सर्वोऽहमेवेत्यर्थः । एतेन भेददृष्टेरनवकाश इति सूचितम् । एवं सर्वं परमेश्वर एवेति सर्वत्र तद्बुद्ध्या परमेश्वरोपास्तिं कुर्वतां तामकुर्वतां च फलमाह—मत्त इति । मत्तः परमेश्वरादेव मदुपास्त्या शुद्धात्मनां शास्त्राचार्यानुग्रहात्स्मृतिः, ‘स आत्मा तत्त्वमसि’इति श्रीगुरुभिर्यो निर्विशेषस्त्रिविधपरिच्छेदशून्य आत्मा त्वमिति बोधितः स एवाहमिति तस्मिन्नेवात्मनि स्वात्मत्वस्मृतिः, सर्वमिदमहं च ब्रह्मैवेति सर्वस्य स्वस्य च ब्रह्ममात्रत्वज्ञानं च भवति । मदुपास्तिविहीनानां मलिनबुद्धीनां रागादिदोषदुष्टानां मत्तएवेश्वरात्तदपोहनं तयोः स्मृतिज्ञानयोरपोहनमसंभवश्च भवति । किंच वेदान्तकृत् ‘यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश्च प्रहिणोति तस्मै’ इति श्रवणाद्ब्रह्मणे वेदान्तानुग्रहकर्ताहमेव । यद्वा लोके शिष्येभ्य आचार्यरूपेण वेदान्तार्थप्रकाशनकर्ताहमेव । वेदवित् वेदार्थं ब्रह्म निर्विशेषं मदनुग्रहाद्गुर्वनुग्रहाच्च यः स्वात्मना वेत्ति स वेदवित् ब्रह्मैवेत्याहमेव । सर्वस्य चाहं हृदि सन्निविष्ट इति सर्वस्य प्राणिमात्रस्यात्मव्याप्त्या स्वमात्रत्वे सिद्धे वेदान्तकृद्वेदविदेव चाहमिति विशेषोक्तिर्मूढानाममूढानां च वेदान्तोपदेष्टरि गुरौ च ब्रह्मविद्यापि च परमेश्वरत्वबुद्धिरवश्यं कर्तव्येति बोधनार्था । यदादित्यगतं तेज इत्यादिना मुमुक्षूपासार्थं स्वविभूतौ प्रतिपादितायां सत्यामिदमेव परमेश्वरस्य पारमार्थिकं रूपमिति प्राप्ते स्वयाथात्म्यं बोधयितुमाह—वेदैरिति । ‘सर्वे वेदा यत्पदमामनन्ति’ इति न्यायेन सर्वैरृगादिभिर्वेदैर्वेदान्तैर्वेद्यः ‘सत्यं ज्ञानमनन्तं ब्रह्म’ ‘विज्ञानमानन्दं ब्रह्म’ ‘आनन्दो ब्रह्म’ ‘तदेतद्ब्रह्मापूर्व’ ‘अस्थूलमनण्वह्रस्वमप्राणममुखमश्रोत्रमवागमनोऽतेजस्कमचक्षुष्कमनामगोत्रं’ ‘अशब्दमस्पर्शमरूपमव्ययं’ ‘निष्कलं निष्क्रियं शान्तं’ ‘नित्यं शुद्धं बुद्धं मुक्तं सत्यं सूक्ष्मं परिपूर्णमद्वयं सदानन्दचिन्मात्रं शान्तं चतुर्थं मन्यन्ते स आत्मा स विज्ञेयः’ ‘तत्त्वमसि’ इत्यादिभिर्ज्ञातव्यो यो निर्विशेषनित्यशुद्धबुद्धमुक्तस्वभावः सच्चिदानन्दैकरसोऽद्वितीयः परमात्मा स एवाहं परमार्थतो नैवैष उक्तलक्षणो मायोपाधिक इत्यर्थः ।  
-विचक्षणानां युक्तिकुशलानां सूक्ष्मबुद्धीनामेव मुमुक्षूणां शुद्धात्मनां विवेकवैराग्यसिद्धये संसारं वृक्षत्वेन वर्णयित्वा, तदारूढानामविवेकिनामविरक्तानां मूढानां पतनं विना न कदापि च मोक्षफलं सिध्यतीत्यतो विवेकोत्थितवैराग्यखड्ङ्गेनैनं वृक्षं छित्त्वा, सदसद्विचिय परं तत्त्वं ज्ञातव्यमिति तज्ज्ञाने प्रवृत्तिसिद्धये ब्रह्मविदां ब्रह्मप्राप्तिं तत्प्राप्तिसाधनं तत्फलं च निरूप्याधुना तेषां ज्ञातव्यस्य ब्रह्मणः स्वरूपमतन्निरासपूर्वकं बोधयति त्रिभिः । तत्राद्येन परस्य ब्रह्मणः पुरुषोत्तमत्वमपेक्ष्य पुरुषोत्तमत्वं तौ पुरुषौ प्रकृतितत्कार्यलक्षणावुपाधी निर्दिशति । यदपवादेन ब्रह्मणोऽसंसारित्वं निर्विशेषत्वं शुद्धत्वं नित्यमुक्तत्वमद्वितीयत्वं च सिध्यति तदाह-
+सर्वस्येति ।  
+‘ममैवांशो जीवलोके जीव-भूतः’ इति, ‘ईश्वरो जीवकलया प्रविष्टः’ इत्य्-उक्त-रीत्या सर्वस्य च ब्रह्मादि-स्तम्बान्तस्य प्राणि-जातस्य ! चकारः सन्निवेशस्य सर्व-समत्व-सूचनार्थः ! हृदि बुद्धि-गुहायाम् अहं परमात्मा  
+क्षेत्रज्ञ-रूपेण सन्निविष्टः सन्निहितो भूत्वा तिष्ठामि ।  
+अतः प्राणिवर्गः सर्वो ऽहमेवेत्यर्थः ।  
+एतेन भेद-दृष्टेर् अनवकाश इति सूचितम् ।  
+एवं सर्वं परमेश्वर एवेति सर्वत्र तद् बुद्ध्या परमेश्वरोपास्तिं कुर्वतां ताम-कुर्वतां च फलमाह—मत्त इति ।  
+मत्तः परमेश्वराद् एव मद्-उपास्त्या  
+शुद्धात्मनां शास्त्राचार्यानुग्रहात् स्मृतिः, ‘स आत्मा तत्त्वम् असि’इति श्री-गुरुभिर्यो निर्विशेषस्  
+त्रि-विध-परिच्छेद-शून्य आत्मा त्वम् इति बोधितः स एवाहम् इति  
+तस्मिन्नेवात्मनि स्वात्मत्व-स्मृतिः, सर्वम् इदम् अहं च ब्रह्मैवेति  
+सर्वस्य स्वस्य च ब्रह्म-मात्रत्व-ज्ञानं च भवति ।  
+मद्-उपास्ति-विहीनानां मलिन-बुद्धीनां रागादि-दोष-दुष्टानां मत्तएवेश्वरात्  
+तद् अपोहनं तयोः स्मृति-ज्ञानयोर् अपोहनम् असंभवश् च भवति ।  
+किंच वेदान्त-कृत् ‘यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश् च प्रहिणोति तस्मै’  
+इति श्रवणाद् ब्रह्मणे वेदान्तानुग्रह-कर्ताहम् एव ।  
+यद् वा लोके शिष्येभ्य आचार्य-रूपेण वेदान्तार्थ-प्रकाशन-कर्ताहम् एव ।  
+वेद-वित् वेदार्थं ब्रह्म निर्विशेषं मद्-अनुग्रहाद् गुर्व्-अनुग्रहाच् च यः स्वात्मना वेत्ति  
+स वेद-वित् ब्रह्मैवेत्याहम् एव ।  
+सर्वस्य चाहं हृदि सन्निविष्ट इति सर्वस्य प्राणि-मात्रस्यात्म-व्याप्त्या  
+स्व-मात्रत्वे सिद्धे वेदान्तकृद् वेद-विदेव चाहमिति विशेषोक्तिर् मूढानाम् अमूढानां च वेदान्तोपदेष्टरि गुरौ च ब्रह्म-विद्यापि च परमेश्वरत्व-बुद्धिर् अवश्यं कर्तव्येति बोधनार्था ।  
+यद् आदित्य-गतं तेज इत्य्-आदिना मुमुक्षूपासार्थं  
+स्व-विभूतौ प्रतिपादितायां सत्याम् इदम् एव परमेश्वरस्य पारमार्थिकं रूपम् इति प्राप्ते  
+स्व-याथात्म्यं बोधयितुमाह—वेदैरिति ।  
+‘सर्वे वेदा यत् पदम् आमनन्ति’ इति न्यायेन  
+सर्वैरृगादिभिर् वेदैर् वेदान्तैर् वेद्यः ‘सत्यं ज्ञानम् अनन्तं ब्रह्म’ ‘विज्ञानम्  
+आनन्दं ब्रह्म’ ‘आनन्दो ब्रह्म’ ‘तद् एतद् ब्रह्मापूर्व’ ‘अस्थूलमनण्व् अह्रस्वमप्राणममुख-मश्रोत्रमवागमनो ऽतेजस्कमचक्षुष्-कम् अनामगोत्रं’ ‘अशब्दमस्पर्शमरूपम् अव्ययं’ ‘निष्कलं निष्क्रियं शान्तं’ ‘नित्यं  
+शुद्धं बुद्धं मुक्तं सत्यं सूक्ष्मं परिपूर्णमद्वयं सद्-आनन्दचिन्-मात्रं शान्तं चतुर्थं मन्यन्ते  
+स आत्मा स विज्ञेयः’ ‘तत्त्वम् असि’ इत्य्-आदिभिर् ज्ञातव्यो यो निर्विशेष-नित्य-शुद्ध-बुद्ध-मुक्त-स्वभावः सच्चिद् आनन्दैक-रसो ऽद्वितीयः परमात्मा  
+स एवाहं परमार्थतो नैवैष उक्त-लक्षणो मायोपाधिक इत्य् अर्थः ।  
+विचक्षणानां युक्ति-कुशलानां सूक्ष्म-बुद्धीनाम् एव मुमुक्षूणां शुद्धात्मनां विवेक-वैराग्य-सिद्धये संसारं वृक्षत्वेन वर्णयित्वा,  
+तद् आरूढानाम् अविवेकिनामविरक्तानां मूढानां पतनं विना न कदापि च मोक्ष-फलं सिध्यतीत्यतो विवेकोत्थित–वैराग्य-खड्ङ्गेनैनं वृक्षं छित्त्वा,  
+सदसद्विचिय परं तत्त्वं ज्ञातव्यम् इति  
+तज्-ज्ञाने प्रवृत्ति-सिद्धये ब्रह्म-विदां ब्रह्मप्राप्तिं तत्-प्राप्ति-साधनं तत्-फलं च निरूप्याधुना तेषां ज्ञातव्यस्य ब्रह्मणः स्वरूपमतन्-निरास-पूर्वकं बोधयति त्रिभिः ।  
+तत्राद्येन परस्य ब्रह्मणः पुरुषोत्तमत्वम् अपेक्ष्य पुरुषोत्तमत्वं तौ पुरुषौ  
+प्रकृति तत्-कार्य-लक्षणाव् उपाधी निर्दिशति ।  
+यद् अपवादेन ब्रह्मणो ऽसंसारित्वं निर्विशेषत्वं शुद्धत्वं नित्य-मुक्तत्वमद्वितीयत्वं च सिध्यति तदाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-सर्वस्येति । सर्वस्य ब्रह्मादिस्तम्बान्तप्राणिजातस्य हृदि अन्तःकरणे सद्भावाभावप्रकाशकत्वेन तद्गतगुणदोषास्पृष्टत्वेन च यतः परमेश्वरो ऽहं संनिविष्टः अतो मत्तः परमेश्वरादेव पुण्यकर्मणां पुरुषाणां स्वस्वकर्मानुरोधेन जन्मान्तरादावनुभूतपदार्थस्मृतिरात्मानात्मयाथाऽऽत्म्यज्ञानं च प्रादुर्भवति, पापकर्मणां स्वकृतकर्मानुरोधेन स्मृतिज्ञानयोरपोहनं च भवति । सर्वैर्वेदैश्च, चशब्दात् निखिलशास्त्रपुराणेतिहासैरहं परमेश्वरो वेद्यो वेदितव्यो भवामि ; किं च वेदान्तकृद्वेदान्तसंप्रदायप्रवर्तकज्ञानप्रदत्वात् ब्रह्मादिस्तम्बान्तदेशिको ऽहमेव वेदवित् निरङ्कुशसर्वज्ञत्वादित्यर्थः ।  
-‘यदादित्यगतं तेजः’ इत्यादिना विशिष्टोपाधितो विभूतिसंक्षेप उक्तः । इदानीं सर्ववेदान्तसिद्धान्तार्थं निष्कलं पुरुषोत्तमभावं क्षराक्षरातीतत्वेन प्रतिपादयति—द्वाविति त्रिभिः ।
+सर्वस्येति ।  
+सर्वस्य ब्रह्मादि-स्तम्बान्त–प्राणि-जातस्य हृदि अन्तःकरणे सद्-भावाभाव-प्रकाशकत्वेन  
+तद् गत-गुण-दोषास्पृष्टत्वेन च यतः परमेश्वरो  
+ऽहं संनिविष्टः अतो मत्तः परमेश्वराद् एव  
+पुण्य-कर्मणां पुरुषाणां स्वस्व-कर्मानुरोधेन  
+जन्मान्तरादावनुभूत-पदार्थ–स्मृतिरात्मानात्मयाथाऽऽत्म्य-ज्ञानं च प्रादुर्-भवति,  
+पाप-कर्मणां स्व-कृत-कर्मानुरोधेन स्मृति-ज्ञानयोर् अपोहनं च भवति ।  
+सर्वैर् वेदैश् च, चशब्दात् निखिल-शास्त्र-पुराणेतिहासैर् अहं परमेश्वरो वेद्यो  
+वेदितव्यो भवामि ; किं च वेदान्तकृद् वेदान्त-संप्रदाय-प्रवर्तक-ज्ञान-प्रदत्वात् ब्रह्मादि-स्तम्बान्त-देशिको ऽहमेव वेद-वित् निरङ्कुश-सर्वज्ञत्वादित्यर्थः ।  
+‘यद् आदित्य-गतं तेजः’ इत्य्-आदिना विशिष्टोपाधितो विभूति-संक्षेप उक्तः ।  
+इदानीं सर्व-वेदान्त-सिद्धान्तार्थं निष्कलं पुरुषोत्तम-भावं  
+क्षराक्षरातीतत्वेन प्रतिपादयति—द्वाविति त्रिभिः ।
+</details>
 </details>
 </details>
 
@@ -739,3 +2496,31 @@ And I am placed in the heart of all; from me (come) memory, knowledge, and their
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P111]] SLOKAM 15  
+सर्वस्य चाहं हृदि सन्निविष्टो  
+मत्तः स्मृतिर्ज्ञानमपोहनं च।  
+वेदैश्च सर्वैरहमेव वेद्यो  
+वेदान्तकृद्वेदविदेव चाहम्॥  
+
+sarvasya ca aham hrdi sannivishTa:
+
+matta: smrti: j~nAnam apohanam ca ।  
+
+vedai: ca sarvai: aham eva vedya:
+
+vedAntAkrt vedavit eva ca aham ॥  
+Meaning:  
+
+I dwell in the heart of all and from Me spring memory, knowledge as well as loss of memory. I am the subject to be known of all the VedAs and I am the maker of vedAnta and also the knower of them all.
+
+Comments: Being the inner self, the Lord dwells in all the hearts and hence the knowledge, memory and loss of it which pertains to the mind and intellect arise from Him alone. The loss of memory is also included here because, like the knowledge and the memory of it which is due to the grace of the Lord the loss of memory also is due to His mercy only. If the mind is not able to forget what is unpleasant and painful the life would be a hell and also if the memories of the last lives are not lost we cannot imagine any sanity in life.
+
+He is the maker of VedAs and vedAnta and as such He could be known only through the VedAs and He is the only purport of the VedAs. As the knowledge [[P112]] of the VedAs requires the divine grace, He is also the knower of VedAs and vedAntAs, being the inner self of all.
+
+“The knower of All!”
+
+KrshNa then summarizes what He has been elaborating so far in the last few slokAs of the adhyAya.
+</details>

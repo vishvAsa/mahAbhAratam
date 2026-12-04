@@ -16,9 +16,17 @@ title = "31 ये मे"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/31_ye_me.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः।  
 श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः॥3.31॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+ये मे मतमिदं नित्यमनुवर्तन्ति मानवाः।  
+श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते सर्वकर्मभिः॥3.31॥
+</details>
 </details>
 
 </div>
@@ -26,30 +34,343 @@ title = "31 ये मे"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/03_karma-yogaH/31_ye_me.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-अयम् एव साक्षाद् उपनिषत्-सार-भूतो ऽर्थ इत्याह -
+अयम् एव साक्षाद् उपनिषत्-सार-भूतो ऽर्थ इत्याह --
 
-॥3.31॥**ये मानवाः** आत्मनिष्ठशास्त्राधिकारिणःअयम् एव शास्त्रार्थ इत्येतत् **मे मतं** निश्चित्य तथा **अनुतिष्ठन्ति** ये च अननुतिष्ठन्तो ऽप्य् अस्मिन् शास्त्रार्थे श्रद्दधाना भवन्ति ये च अश्रद्दधाना अपिएवं शास्त्रार्थो न सम्भवति इति न अभ्यसूयन्त्य् अस्मिन् महागुणे शास्त्रार्थे दोषदर्शिनो न भवन्ति इत्यर्थः **ते** सर्वे बन्धहेतुभिर् अनादिकालप्रारब्धैः **कर्मभिर् मुच्यन्ते। ते अपि** कर्मभिर् इत्य् अपिशब्दाद् एषां पृथक्करणम्। इदानीम् अननुतिष्ठन्तो ऽप्य् अस्मिन् शास्त्रार्थे श्रद्दधाना अनभ्यसूयवश् च श्रद्धया च अनसूयया च क्षीणपापा अचिरेण इमम् एव शास्त्रार्थम् अनुष्ठाय मुच्यन्ते इत्यर्थः। भगवदभिमतम् औपनिषद्म् अर्थम् अननुतिष्ठताम् अश्रद्दधानानाम् अभ्यसूयतां च दोषम् आह
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥3.31॥ "ये मे मतम्" इति श्लोके "मे मतम्" इत्य् औपनिषद-पुरुषस्य सिद्धान्ताभिमान-प्रदर्शनान्  
+मोक्ष-साधनत्वोपदेश-मात्रस्य कृतकरत्वाच् च  
+तत्-प्राशस्त्य-परो ऽयं श्लोक इत्य् अभिप्रायेणाह -- **अयम् एव साक्षाद्** इति।  
+ज्ञान-योग-निरपेक्ष इत्य् अर्थः।  
+**सार-भूतः** -- प्रधान-भूतः;
+
+> "सारो बले स्थिरांशे च न्याय्ये क्लीबं वरे त्रिषु" (अमरः 3।3।170)
+
+इति नैघण्टुकाः।  
+प्राधान्यं चात्र मोक्ष-साधने ज्यायस्त्वम्।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+॥3.31॥ **ये मानवा** आत्म-निष्ठ-शास्त्राधिकारिणो ऽयम् एव शास्त्रार्थ इत्य् एतन् **मे मतं** निश्चित्य तथा **अनुतिष्ठन्ति**,  
+ये चाननुतिष्ठन्तो ऽप्य् अस्मिन् शास्त्रार्थे श्रद्दधाना भवन्ति,  
+ये चाश्रद्दधाना अप्य् एवं शास्त्रार्थो न सम्भवतीति नाभ्यसूयन्त्य् अस्मिन् महागुणे शास्त्रार्थे दोष-दर्शिनो न भवन्तीत्य् अर्थः --  
+**ते** सर्वे बन्ध-हेतुभिर् अनादि-काल-प्रारब्धैः **कर्मभिर् मुच्यन्ते**।
 
-॥3.31॥ ये मे मतम् इति श्लोके मे मतभित्यौपनिषदपुरुषस्य सिद्धान्ताभिमानप्रदर्शनान्मोक्षसाधनत्वोपदेशमात्रस्य कृतकरत्वाच्च तत्प्राशस्त्यपरोऽयं श्लोक इत्यभिप्रायेणाह अयमेव साक्षादिति। ज्ञानयोगनिरपेक्ष इत्यर्थः। सारभूतः प्रधानभूतःसारो बले स्थिरांशे च न्याय्ये क्लीबं वरे त्रिषु अमरः33।170 इति नैघण्टुकाः। प्राधान्यं चात्र मोक्षसाधने ज्यायस्त्वम्। मानवशब्दस्यात्रानधिकृतशूद्रादिसङ्ग्राहकत्वादधिकृतदेवादिप्रतिक्षेपकत्वाच्च तदुभयपरिहारायय इति प्रमाणसिद्धानुवादेनाधिकारिमात्रोपलक्षकोऽयं शब्द इत्यभिप्रायेणोक्तंये मानवा आत्मनिष्ठशास्त्राधिकारिण इति। नित्यमनुतिष्ठन्ति इत्युक्तं नित्यमनुष्ठानं निर्णयपूर्वकमेव प्रामाणिकत्वनिश्चयशून्यस्यानुष्ठानङ्कदाचिद्भज्येतापीत्यभिप्रायेणोक्तम्अयमेव शास्त्रार्थ इत्यादि। एतत् अयमेवेत्युक्तं यद्वा एतन्मे मतं शास्त्रार्थ इति निश्चित्येत्यन्वयः शासितुर्मतमेव हि शास्त्रार्थ इति भावः। श्रद्धावन्तः इति पदमनुष्ठानात् पूर्वावस्थापरमित्याह ये चाननुतिष्ठन्तोऽपीति। ततोऽप्यर्वाचीनावस्थानसूयेत्याह ये चाश्रद्दधाना इति। गुणेषु दोषाविष्करणमसूयेत्यसूयालक्षणाभिप्रायेणाह अपन्निति। अपिशब्दो वर्गत्रयसमुच्चयपर इतिते सर्व इत्युक्तम्। ननु सम्भवत्येकवाक्यत्वे वाक्यभेदश्च नेष्यते श्रद्धावन्त इत्यादौ चभवन्ति इत्यध्याहारश्चानुचितः यच्छब्दस्य चैकत्र प्रयुक्तस्यावृत्तिरनुपपन्नेत्यत्राहतेऽपीति। एषामिति अधिकारिणां बुद्धिस्थानां वाक्यानां वा। अयमभिप्रायः नात्रैकवाक्यत्वं सम्भवति अपिशब्दानन्वयात् अपिशब्दो ह्यत्रानुष्ठातृभिः सहाधिकार्यन्तरसमुच्चयपरो वा अनुष्ठातॄणामपकर्षपरो वा स्यात्। तत्र ज्ञानयोगिनां समुच्चयः सम्भवन्नप्यत्रानपेक्षितः कर्मयोगप्रशंसाप्रकरणानुचितश्च। ज्ञानयोगिभ्यः कर्मयोगिनामपकर्षसूचनं त्वत्रात्यन्तविरुद्धम्। नित्यमनुष्ठातॄणां श्रद्धावन्तोऽनसूयन्त इति विशेषणाभिधानं च निरर्थकम्। न हि नित्यमनुतिष्ठन्तोऽश्रद्दधाना असूयन्तश्च भवेयुः। अवस्थात्रयविषयत्वे तु समुच्चयपरतया वा अर्वाचीनावस्थापकर्षपरतया वा शक्यमपिशब्दो नेतुमिति।  
-        
-अनुष्ठातॄणां श्रद्धानसूयामात्रवतां च तुल्यफलत्वेऽनुष्ठानविधायकशास्त्रवैयर्थ्यं स्यादित्याशङ्क्याह इदानीमिति। श्रद्धानसूययोः पापनिर्हरणहेतुत्वं चधर्मः श्रुतो वा दृष्टो वा स्मृतो वा कथितोऽपि वा। अनुमोदितो वा राजेन्द्र पुनाति पुरुषं सदा म.भा.14।94।29 इत्यादिसिद्धम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-3.31 There are those persons who are alified to understand the Sastras and decide for themselves what is My doctrine, and follow them accordingly; there are others who are full of faith in the meaning of the Sastras without however practising it. And there are still others who, even though devoid of faith, do not cavil at it, saying that the true meaning of the Sastras cannot be this, i.e., they do not find any blemish pertaining to the Sastras which possess great alities. All these persons are freed from Karmas which are there from beginningless time and which cause bondage. By the term, api (even) in 'te pi karmabhih'
-('even they from Karmas'), these men are divided into three groups. The
-meaning is that those who, even if they do not act upon the meaning but still believe in this meaning of the Sastras and do not cavil at it, will be cleansed of their evil by their faith and freedom from fault-finding. For, if they have faith they will, before long, take to the practice of this very meaning of the Sastras and be freed. Sri Krsna now speaks of the evil that will befall those who do not practice this instruction of the Upanisads, i.e., those who are faithless and who cavil at it.
+There are those persons who are alified to understand the Sastras and decide for themselves what is My doctrine, and follow them accordingly; there are others who are full of faith in the meaning of the Sastras without however practising it. And there are still others who, even though devoid of faith, do not cavil at it, saying that the true meaning of the Sastras cannot be this, i.e., they do not find any blemish pertaining to the Sastras which possess great alities. All these persons are freed from Karmas which are there from beginningless time and which cause bondage.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मानव-शब्दस्यात्रानधिकृत-शूद्रादि-सङ्ग्राहकत्वाद् अधिकृत-देवादि-प्रतिक्षेपकत्वाच् च  
+तद्-उभय-परिहाराय "**य**" इति प्रमाण-सिद्धानुवादेनाधिकारि-मात्रोपलक्षको ऽयं शब्द इत्य् अभिप्रायेणोक्तं --  
+**ये मानवा आत्म-निष्ठ-शास्त्राधिकारिण** इति।  
+
+**नित्यम् अनुतिष्ठन्ति** इत्य् उक्तम्;  
+नित्यम् अनुष्ठानं निर्णय-पूर्वकम् एव;  
+प्रामाणिकत्व-निश्चय-शून्यस्यानुष्ठानं कदाचिद् भज्येतापीत्य् अभिप्रायेणोक्तम् --  
+**अयम् एव शास्त्रार्थ** इत्यादि।  
+**एतत्** -- अयम् एवेत्य् उक्तम्।  
+यद् वा -- "एतन् मे मतं शास्त्रार्थ इति निश्चित्य" इत्य् अन्वयः;  
+शासितुर् मतम् एव हि शास्त्रार्थ इति भावः।  
+
+**श्रद्धावन्तः** इति पदम् अनुष्ठानात् पूर्वावस्था-परम् इत्याह -- **ये चाननुतिष्ठन्तो ऽपीति**।  
+ततो ऽप्य् अर्वाचीनावस्थाऽनसूयेत्याह -- **ये चाश्रद्दधाना** इति।  
+"गुणेषु दोषाविष्करणम् असूया" इत्य् असूया-लक्षणाभिप्रायेणाह -- **अपन्न्** इति।  
+अपि-शब्दो वर्ग-त्रय-समुच्चय-पर इति -- **ते सर्व** इत्य् उक्तम्।
+</details>
+</details>
+
+**ते अपि** कर्मभिर् इत्य् अपि-शब्दाद् एषां पृथक्-करणम्।  
+इदानीम् अननुतिष्ठन्तो ऽप्य् अस्मिन् शास्त्रार्थे श्रद्दधाना अनभ्यसूयवश् च,  
+श्रद्धया चानसूयया च क्षीण-पापा,  
+अचिरेणेमम् एव शास्त्रार्थम् अनुष्ठाय मुच्यन्त इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+By the term, api (even) in 'te pi karmabhih' ('even they from Karmas'), these men are divided into three groups. The meaning is that those who, even if they do not act upon the meaning but still believe in this meaning of the Sastras and do not cavil at it, will be cleansed of their evil by their faith and freedom from fault-finding. For, if they have faith they will, before long, take to the practice of this very meaning of the Sastras and be freed.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> ननु सम्भवत्य् एक-वाक्यत्वे वाक्य-भेदश् च नेष्यते;  
+> "श्रद्धावन्त" इत्यादौ च "भवन्ति" इत्य् अध्याहारश् चानुचितः;  
+> यच्-छब्दस्य चैकत्र प्रयुक्तस्यावृत्तिर् अनुपपन्ना
+
+इत्य् अत्राह -- **ते ऽपीति**।  
+**एषाम्** इति -- अधिकारिणां बुद्धि-स्थानां वाक्यानां वा।  
+
+अयम् अभिप्रायः --  
+नात्रैक-वाक्यत्वं सम्भवति, अपि-शब्दानन्वयात्;  
+अपि-शब्दो ह्य् अत्रानुष्ठातृभिः सहाधिकार्य्-अन्तर-समुच्चय-परो वा,  
+अनुष्ठातॄणाम् अपकर्ष-परो वा स्यात्।  
+तत्र ज्ञान-योगिनां समुच्चयः सम्भवन्न् अप्य् अत्रानपेक्षितः,  
+कर्म-योग-प्रशंसा-प्रकरणानुचितश् च।  
+ज्ञान-योगिभ्यः कर्म-योगिनाम् अपकर्ष-सूचनं त्व् अत्रात्यन्त-विरुद्धम्।  
+नित्यम् अनुष्ठातॄणां "श्रद्धावन्तो ऽनसूयन्त" इति विशेषणाभिधानं च निरर्थकम्।  
+न हि नित्यम् अनुतिष्ठन्तो ऽश्रद्दधाना असूयन्तश् च भवेयुः।  
+अवस्था-त्रय-विषयत्वे तु समुच्चय-परतया वा,  
+अर्वाचीनावस्थापकर्ष-परतया वा शक्यम् अपि-शब्दो नेतुम् इति।  
+
+अनुष्ठातॄणां श्रद्धानसूया-मात्रवतां च तुल्य-फलत्वे ऽनुष्ठान-विधायक-शास्त्र-वैयर्थ्यं स्याद् इत्याशङ्क्याह -- **इदानीम्** इति।  
+
+श्रद्धानसूययोः पाप-निर्हरण-हेतुत्वं च --
+
+> धर्मः श्रुतो वा दृष्टो वा  
+> स्मृतो वा कथितो ऽपि वा।  
+> अनुमोदितो वा राजेन्द्र  
+> पुनाति पुरुषं सदा॥ (म.भा. 14।94।29)
+
+इत्यादि-सिद्धम्।
+</details>
+</details>
+
+भगवद्-अभिमतम् औपनिषदम् अर्थम् अननुतिष्ठताम् अश्रद्दधानानाम् अभ्यसूयतां च दोषम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna now speaks of the evil that will befall those who do not practice this instruction of the Upanisads, i.e., those who are faithless and who cavil at it.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Whoso, men, will follow this eternal behest of Mine, filled with faith or (at least) void of ill-will, shall be released from all deeds.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P81]] Sloka 31
+
+अयम्  
+अयम् एव  
+एव  
+एव साक्षाद्  
+साक्षाद्  
+साक्षाद् उपनिषत्सारभूतः  
+उपनिषत्सारभूतः  
+उपनिषत्सारभूतः अर्थः  
+अर्थः  
+अर्थः इति  
+इति  
+इति आह  
+आह  
+आह -  
+
+Krishna tells in the following Sloka that this teaching is gi Krishna tells in the following Sloka that this teaching is given prime importance among the ven prime importance among the means in the Upanishads.
+
+In this sloka, what is told as ये मे मतम् shows that this is the siddhanda of the Lord who is  
+औपनिषदपुरुष – and the fact that it is dear to HIM is indicated. This also shows that this sloka is  
+
+primarily highlighting the importance of the means to liberation as this shastra is also having the
+
+same purpose. साक्षात् - means without the need for ज्ञानयोग. सारभूत: - means of prime  
+importance. It’s superiority in being the means to liberation (परंपरया).  
+येयेयेये मेमेमेमे मतमिदं  
+मतमिदं  
+मतमिदं नित्यमनुतिष्ठन्ति  
+नित्यमनुतिष्ठन्ति  
+नित्यमनुतिष्ठन्ति मानवाः  
+मानवाः  
+मानवाः ।  
+श्रद्धावन्तोऽनसूयन्तो  
+श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते  
+मुच्यन्ते  
+मुच्यन्ते तेऽपि  
+तेऽपि  
+तेऽपि कर्मभिः  
+कर्मभिः  
+कर्मभिः ।।।।।।।। 31 ॥  
+31 ॥  
+ये मानवा: People who इदं मे मतं this system of philosophy of mine नित्यम् अनुतिष्ठन्ति put to practice  
+daily श्रद्धावन्त: those who have belief in it अनसूयन्त: those who do not envy तेऽपि they also कर्मभि:  
+मुच्यन्ते get liberated from karmas.  
+
+Those people who put to practice this school of thought taught by me, those who have firm belief in it and those who do not envy it, they all get liberated from the bondage of karma.
+
+येयेयेये मानवाः  
+मानवाः  
+मानवाः शास्त्राधिकारिणः  
+शास्त्राधिकारिणः  
+शास्त्राधिकारिणः 'अयम्  
+अयम्  
+अयम् एव  
+एव  
+एव शास्त्रार्थः  
+शास्त्रार्थः  
+शास्त्रार्थः' ' ' ' इत्येतत्  
+इत्येतत्  
+इत्येतत् मेमेमेमे मतं  
+मतं  
+मतं निश्चि  
+त्य  
+निश्चि  
+त्य तथा  
+तथा  
+तथा अनुतिष्ठन्ति  
+अनुतिष्ठन्ति  
+अनुतिष्ठन्ति, , , , येयेयेये च अननुतिष्ठन्तः  
+अननुतिष्ठन्तः  
+अननुतिष्ठन्तः अपि  
+अपि  
+अस्मिन्  
+अस्मिन् शास्त्रार्थे  
+शास्त्रार्थे  
+शास्त्रार्थे श्रद्दधाना  
+श्रद्दधाना  
+श्रद्दधाना भवन्ति  
+भवन्ति  
+भवन्ति, , , , येयेयेये च अश्रद्दधाना  
+अश्रद्दधाना  
+अश्रद्दधाना अपि  
+अपि  
+अपि 'एवं  
+एवं  
+एवं शास्त्रार्थो  
+शास्त्रार्थो  
+शास्त्रार्थो न संभवति  
+संभवति  
+संभवति' ' ' ' इति  
+इति  
+इति न अभ्यसूयन्ति  
+अभ्यसूयन्ति  
+अभ्यसूयन्ति, , , , अस्मिन्  
+अस्मिन्  
+महागुणे  
+महागुणे शास्त्रार्थे  
+शास्त्रार्थे  
+शास्त्रार्थे दोष  
+दोष  
+दोषमनाविष्कुर्वन्तो  
+मनाविष्कुर्वन्तो  
+मनाविष्कुर्वन्तो भवन्ति  
+भवन्ति  
+भवन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः; ; ; ; तेतेतेते सर्वे  
+सर्वे  
+सर्वे बन्धहेतुभिः  
+बन्धहेतुभिः  
+बन्धहेतुभिः अनादिकाल  
+अनादिकाल  
+अनादिकाल आरब्धैः  
+रब्धैः  
+रब्धैः सर्वै  
+सर्वै  
+सर्वै: : : : कर्मभिः  
+कर्मभिः  
+कर्मभिः मुच्यन्ते  
+मुच्यन्ते  
+मुच्यन्ते ।  
+‘तेतेतेतेऽपि  
+पि  
+पि कर्मभिः  
+कर्मभिः  
+कर्मभिः’ ’ ’ ’ इति  
+इति  
+इति अपिशब्दाद्  
+अपिशब्दाद्  
+अपिशब्दाद् एषां  
+एषां  
+एषां पृथक्करणम्  
+पृथक्करणम्  
+पृथक्करणम् । इदानीम्  
+इदानीम्  
+इदानीम् अननुतिष्ठन्तः  
+अननुतिष्ठन्तः  
+अननुतिष्ठन्तः अपि  
+अपि  
+अपि अस्मिन्  
+अस्मिन्  
+अस्मिन् शास्त्रार्थे  
+शास्त्रार्थे  
+शास्त्रार्थे श्रद्दधाना  
+श्रद्दधाना  
+श्रद्दधाना अनभ्यसूयवः  
+अनभ्यसूयवः  
+च श्रद्धया  
+श्रद्धया  
+श्रद्धया च अनसूयया  
+अनसूयया  
+अनसूयया च क्षीणपापा  
+क्षीणपापा  
+क्षीणपापा अचिरेण  
+अचिरेण  
+अचिरेण इमम्  
+इमम्  
+इमम् एव  
+एव  
+एव शास्त्रार्थम्  
+शास्त्रार्थम्  
+शास्त्रार्थम् अनुष्ठाय  
+अनुष्ठाय  
+अनुष्ठाय मुच्यन्ते  
+मुच्यन्ते  
+मुच्यन्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Page 81 of 110
+
+[[P82]] ये मानवाः शास्त्राधिकारिणः – Though the word मानवा: - means all humans, here the menaing  
+
+according to context is those who are eligible to study the shastras (so it includes devas).
+
+'अयम् एव शास्त्रार्थः' इति – The नित्यानिष्ठान – performance of ordained duties happens only through  
+
+proper decisive knowledge. The duties that are performed without definite knowledge would
+
+sometime or the other be broken. That is whay it is told that अयमेव शास्त्रार्थ इति निश्चि  
+त्य.  
+एतत् मे मतं निश्चि  
+त्य – Or having understood firmly that this is the मत of the Lord – मत means शास्त्रार्थ  
+– what is ordained by the shastras. The मत of शासिता is शास्त्रार्थ.  
+तथा अनुतिष्ठन्ति, ये च अननुतिष्ठन्तः अपि अस्मिन् शास्त्रार्थे श्रद्दधाना भवन्ति – श्रद्धा - is the state prior to अनुष्ठान  
+and the state to prior to even that is अनसूया.  
+ये च अश्रद्दधाना अपि 'एवं शास्त्रार्थो न संभवति' इति न अभ्यसूयन्ति अस्मिन् महागुणे शास्त्रार्थे दोषमनाविष्कुर्वन्तो  
+भवन्ति इत्यर्थः; – असूया is defined as गुणे दोषत्वबुद्धि: and that is explained here.  
+ते सर्वे – The word अपि is indicating all three categories.  
+बन्धहेतुभिः अनादिकाल आरब्धैः सर्वै: कर्मभिः मुच्यन्ते । ‘तेऽपि कर्मभिः’ इति अपिशब्दाद् एषां पृथक्करणम् - Here  
+according to the Mimamsa nyaya – सम्भवत्येकवाक्यत्त्वे वाक्यभेदश्च  
+नेष्यते – should this not be taken as  
+one sentence वाक्य and how can it be said भवन्ति thus separating it into three categories is the  
+objection. Also, the word ये is used once and hence how can it be repeated?  
+The answer is एकवाक्यत्व does not happen here as the अन्वय with अपि cannot be done if so. So  
+the meaning of एषाम् is of these adhikari’s or the vakyas (ये अनुतिष्ठन्ति, ये श्रद्धावन्त:, ये अनसूयन्त:).  
+This is discussed in more detail by Swamy Deshika. If अपि is meant to say including ज्ञानयोगिs,  
+
+that is not according to context here as this prakarana is highlighting the superiority of Karmayoga and so giving more importance to Jnanayogis would not be proper here at all and
+
+would be against the goal of this prakarana. Also the mula sloka says नित्यम् अनुतिष्ठन्ति – so  
+where is the need for specifying श्राद्धावन्त: and अनसूयन्त:? Whereas if the word अपि is interpreted  
+
+to indicate three states, then only it will be proper.
+
+Page 82 of 110
+
+[[P83]] इदानीम् अननुतिष्ठन्तः अपि – Again one more objection may be raised. If those who have shraddhe  
+and do not have असूया are equal to those who are doing अनुष्ठान also in addition, then will not the  
+shastra which ordains अनुष्ठान become futile? In order to answer that objection Bhashya is –  
+इदानीं अन्ननुतिष्ठन्तोऽपि – very subtle aspect is highlighted by Swamy Deshika here.  
+अस्मिन् शास्त्रार्थे श्रद्दधाना अनभ्यसूयवः च श्रद्धया च अनसूयया च क्षीणपापा अचिरेण इमम् एव शास्त्रार्थम् अनुष्ठाय  
+मुच्यन्ते इत्यर्थः – How can mere श्रद्धा and अनसूया be causes of getting rid of all sins? Deshika  
+quotes Mahabharata sloka – धर्म: श्रुतो वा दृष्टो वा स्मृतो वा कथितोऽपि वा । अनुमोदितो वा राजेन्द्र पुनाति पुरुषं  
+सदा ॥ (भा. आश्व. 94-29).  
+This interpretation shows the उदारस्वभाव of भगवान् as well as भाष्यकारर् who has given hope to all  
+
+categories of people. What is seen in other commentaries that all these are combined in one category is not accepted by us. Those who do not have anushthaana, do not have shraddha but do not have asuyaa would get shraddhaa over a period of time due to the fact of not having asuyaa itself as shown in Mahabharata pramana. That is a special interpretation by
+
+Bhashyakarar. This can also be seen in the end in the sloka ‘इदं ते नातपस्काय नाभक्ताय कदाचन । न  
+चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥‘. The last category is told by a separate sentence (vakya) and  
+न च says you should never teach such a person.
 </details>
 </details>
 
@@ -58,6 +379,14 @@ meaning is that those who, even if they do not act upon the meaning but still be
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/31_ye_me.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥3.31॥ **ये मे** मदीयम् **इदं मतं** नित्यम् **अनुतिष्ठन्ति** अनुवर्तन्ते **  
+मानवाः** मनुष्याः **श्रद्धावन्तः** श्रद्दधानाः **अनसूयन्तः** असूयां च मयि  
+परम-गुरौ वासुदेवे अकुर्वन्तः **मुच्यन्ते ते ऽपि** एवं-भूताः **कर्मभिः** धर्माधर्माख्यैः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥3.31॥ **ये मे** मदीयम् **इदं मतं** नित्यम् **अनुतिष्ठन्ति** अनुवर्तन्ते **मानवाः** मनुष्याः **श्रद्धावन्तः** श्रद्दधानाः **अनसूयन्तः** असूयां च मयि परमगुरौ वासुदेवे अकुर्वन्तः **मुच्यन्ते तेऽपि** एवंभूताः **कर्मभिः** धर्माधर्माख्यैः॥
@@ -84,49 +413,56 @@ karmabhih, from actions called the righteous and the unrighteous.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.31॥ प्रकृतं भगवतो मतमुक्तप्रकारमनुसृत्यैवानुतिष्ठतां क्रममुक्तिफलं
-कथयति **यदेतदिति।** शास्त्राचार्योपदिष्टेऽदृष्टार्थे विश्वासवत्त्वं
-श्रद्दधानत्वं गुणेषु दोषाविष्करणमसूया अपिर्यथोक्ताया
-मुक्तेरमुख्यत्वद्योतनार्थः।
+॥3.31॥ प्रकृतं भगवतो मतम् उक्त-प्रकारमनुसृत्यैवानुतिष्ठतां क्रमम् उक्ति-फलं
+कथयति **यद् एतद् इति।** शास्त्राचार्योपदिष्टे ऽदृष्टार्थे विश्वासवत्त्वं
+श्रद्-दधानत्वं गुणेषु दोषा-विष्करणम् असूया अपिर्यथोक्ताया
+मुक्तेर् अमुख्यत्वद्योतनार्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.31॥**ये म इति।** येऽन्येऽपि त्वादृशाः मे मम मतमसक्त्या
-कर्मानुष्ठानं अनुतिष्ठन्त्यनुवर्तन्ते मानवाः श्रद्धावन्तः अनसूयन्तः अत्र
-दोषमपश्यन्तः तेऽपि स्वकर्मभिर्धर्माधर्माख्यैर्मुच्यन्ते।
+॥3.31॥**ये म इति।** येऽन्येऽपि त्वादृशाः मे मम मतम् असक्त्या
+कर्मानुष्ठानं अनुतिष्ठन्त्य् अनुवर्तन्ते मानवाः श्रद्धावन्तः अनसूयन्तः अत्र
+दोषम् अपश्यन्तः ते ऽपि स्वकर्मभिर्धर्माधर्माख्यैर् मुच्यन्ते।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.31॥ येऽन्येऽपि मानवाः मम परमेश्वरस्य मतं फलाभिसंधिराहित्येन
-चित्तशोधकं कर्मानुष्ठेयमित्येवंरुपं सप्रमाणमुक्तमीश्वरेण
-सर्वज्ञेनाप्ततमेनोक्तं यत्तत्तथ्यमेवेति निश्चयः श्रद्धा तद्युक्ता
-अतएवानुसूयन्तो मयि परम गुरौ वासुदेवेऽसूयादुःखात्मके कर्मण्यस्मान्
-प्रेरयतीति सुखसाधने तस्मिन्दोषारोपणमकुर्वन्तोऽनुतिष्ठन्ति अनुवर्तन्ते
-तेऽप्येवंभूताः सत्त्वशुद्धद्धिद्वारा ज्ञानप्राप्त्या धर्माधर्माख्यैः
-कर्मभिर्मुच्यन्ते।
+॥3.31॥ येऽन्येऽपि मानवाः मम परमेश्वरस्य मतं फलाभिसंधि-राहित्येन
+चित्त-शोधकं कर्मानुष्ठेयमित्य्-एवं-रुपं सप्रमाणम् उक्तम् ईश्वरेण
+सर्वज्ञेनाप्ततमेनोक्तं यत् तत् तथ्यम् एवेति निश्चयः श्रद्धा तद् युक्ता
+अतएवानुसूयन्तो मयि परम गुरौ वासुदेवे ऽसूयादुःखात्मके कर्मण्य् अस्मान्
+प्रेरयतीति सुख-साधने तस्मिन् दोषारोपणमकुर्वन्तो ऽनुतिष्ठन्ति अनुवर्तन्ते
+तेऽप्येवं-भूताः सत्त्वशुद्धद्धि-द्वारा ज्ञान-प्राप्त्या धर्माधर्माख्यैः
+कर्मभिर् मुच्यन्ते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.31॥ फलाभिसंधिराहित्येन भगवदर्पणबुद्ध्या विहितकर्मानुष्ठानं
-सत्त्वशुद्धिज्ञानप्राप्तिद्वारेण मुक्तिफलमित्याह। इदं फलाभिसंधिराहित्येन
-विहितकर्माचरणरूपं मम मतं नित्यं नित्यवेदबोधितत्वेनानादिपंरपरागतं
-आवश्यकमिति वा सर्वदेति वा मानवा मनुष्याः ये केचित्
-मनुष्याधिकारित्वात्कर्मणां श्रद्धावन्तः
+॥3.31॥ फलाभिसंधि-राहित्येन भगवद्-अर्पण-बुद्ध्या विहित-कर्मानुष्ठानं
+सत्त्व-शुद्धि-ज्ञान-प्राप्ति-द्वारेण मुक्तिफलमित्याह।  
+इदं फलाभिसंधि-राहित्येन
+विहित-कर्माचरण-रूपं मम मतं नित्यं  
+नित्य-वेद-बोधितत्वेनानादिपं-रपरागतं
+आवश्यकम् इति वा सर्वदेति वा मानवा मनुष्याः ये केचित्
+मनुष्याधिकारित्वात् कर्मणां श्रद्धावन्तः
 शास्त्राचार्योपदिष्टेर्थेऽननुभूतेऽप्येवमेवैतदिति विश्वासः श्रद्धा
-तद्वन्तः। अनसूयन्तः गुणेषु दोषाविष्करणसूया सा च दुःखात्मके कर्मणि मां
-प्रवर्तयन्नकारुणिकोऽयमित्येवंरूपा। प्रकृते प्रसक्तां तामसूंयामपि गुरौ
-वासुदेवे सर्वसुहृद्यकुर्वन्तो येऽनुतिष्ठन्ति तेऽपि
-सत्त्वशुद्धिज्ञानप्राप्तिद्वारेण सम्यक् ज्ञानिवन्मुच्यन्ते
-कर्मभिर्धर्माधर्माख्यैः।
+तद्वन्तः।  
+अनसूयन्तः गुणेषु दोषा-विष्करण-सूया सा च दुःखात्मके कर्मणि मां
+प्रवर्तयन्न-कारुणिकोऽयमित्य्-एवं-रूपा।  
+प्रकृते प्रसक्तां ताम-सूंयाम् अपि गुरौ
+वासुदेवे सर्व-सुहृद्य-कुर्वन्तो ये ऽनुतिष्ठन्ति ते ऽपि
+सत्त्व-शुद्धि-ज्ञान-प्राप्ति-द्वारेण सम्यक् ज्ञानिवन्मुच्यन्ते
+कर्मभिर् धर्माधर्माख्यैः।
 </details>
-
 
 <details><summary>रामरायः - ३१</summary>
 
-य इति। ये मानवाः श्रद्धावन्तोऽनसूयन्तश्च सन्तः मे इदं मतं नित्यमनुतिष्ठन्ति, तेऽपि कर्मभिर्मुच्यन्ते। परमगुराविति। सर्व- कारणत्वाद् गुरूणामपि गुरावित्यर्थः। तेऽपीत्यपिना ज्ञानयोगिनां मुक्तिरविवादेति सूच्यते॥३१॥
+य इति।  
+ये मानवाः श्रद्धावन्तो ऽनसूयन्तश् च सन्तः मे इदं मतं नित्यम् अनुतिष्ठन्ति, ते ऽपि कर्मभिर् मुच्यन्ते।  
+परम् अगुराविति।  
+सर्व- कारणत्वाद् गुरूणामपि गुरावित्यर्थः।  
+ते ऽपीत्यपिना ज्ञान-योगिनां मुक्तिर् अविवादेति सूच्यते॥३१॥
 
 [[१८५]]
 </details>
@@ -138,14 +474,29 @@ Men who constantly practise this teaching of Mine with faith and without cavilli
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-ये मे मतमिति । ये विवेकिनो मानवा ब्राह्मणादयो मुमुक्षवः इदमुक्तलक्षणं मे ममेश्वरस्य मतं शासनमनसूयन्तः । असूया नाम गुणदूषणा जगद्गुरौ मयि तामकुर्वन्तः किंतु श्रद्धावन्तस्तत्र श्रद्धां भक्तिं च कुर्वन्तः सन्तोऽनुतिष्ठन्ति समनुवर्तन्ते । मच्छामनमनुल्लङ्घ्य ये नित्यं कर्म कुर्वन्तीत्यर्थः । ते सत्त्वशुद्ध्या निर्विकारात्मविज्ञानं प्राप्य कर्मभिः पुण्यापुण्यरूपैर्नानादुःखहेतुभिः संचितादिभिर्मुच्यन्ते । अपिशब्दाज्जन्मादिभिश्च मुक्ता भवन्तीत्यर्थः ।  
+ये मे मतम् इति ।  
+ये विवेकिनो मानवा ब्राह्मणादयो मुमुक्षवः  
+इदम् उक्त-लक्षणं मे ममेश्वरस्य मतं शासनमनसूयन्तः ।  
+असूया नाम गुण-दूषणा जगद्-गुरौ मयि तामकुर्वन्तः किंतु श्रद्धावन्तस्तत्र श्रद्धां भक्तिं च कुर्व्-अन्तः सन्तो ऽनुतिष्ठन्ति समनुवर्तन्ते ।  
+मच्छामनमनुल्लङ्घ्य ये नित्यं कर्म कुर्वन्तीत्यर्थः ।  
+ते सत्त्व-शुद्ध्या निर्विकारात्म-विज्ञानं प्राप्य  
+कर्मभिः पुण्यापुण्य-रूपैर् नानादुःख-हेतुभिः संचितादिभिर् मुच्यन्ते ।  
+अपि शब्दाज्जन्मादिभिश् च मुक्ता भवन्तीत्यर्थः ।  
 विपर्यये दण्डमाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-य इति । ये श्रुत्याचार्योपदिष्टे ऽर्थे ऽतीव श्रद्धा ऽऽस्तिक्यबुद्धिः येषां ते श्रद्धावन्तः उच्चावचकर्मफलेषु मा न विद्यते नवः कामो ऽभिलाषः येषां ते मानवाः; निष्कामकर्मानुष्ठातारः त्रैवर्णिकाः सद्यःफलविकलनिष्कामकर्मण्यस्मान् नियोजयतीति परमकारुणिके मय्यनसूयन्तः सन्तो मे मम परमेश्वरस्य श्रुतिस्मृतिसेवितमिदं मतं नित्यं चित्तशुद्धिपर्यन्तमनुतिष्ठन्ति, ते ऽपि चित्तशुद्धिगम्यज्ञानद्वारा कर्मभिः कर्मबन्धैः विमुच्यन्ते क्रमेण मुक्ता भवन्तीत्यर्थः ।  
-स्वमतविपरीतानुसारिणां प्रत्यवायं प्रकटयति—
+य इति ।  
+ये श्रुत्य्-आचार्योपदिष्टे ऽर्थे ऽतीव श्रद्धा ऽऽस्तिक्यबुद्धिः येषां ते श्रद्धावन्तः  
+उच्चावच-कर्म-फलेषु मा न विद्यते नवः कामो ऽभिलाषः येषां ते मानवाः; निष्काम् अकर्मानुष्ठातारः  
+त्रैवर्णिकाः सद्यः-फल–विकल-निष्काम-कर्मण्य् अस्मान् नियोजयतीति  
+परम-कारुणिके मय्य् अनसूयन्तः सन्तो मे मम  
+परमेश्वरस्य श्रुति-स्मृति-सेवितम् इदं मतं नित्यं  
+चित्त-शुद्धिपर्यन्तमनुतिष्ठन्ति,  
+ते ऽपि चित्त-शुद्धि-गम्य-ज्ञान-द्वारा कर्मभिः कर्म-बन्धैः विमुच्यन्ते क्रमेण मुक्ता भवन्तीत्यर्थः ।  
+स्व-मत-विपरीतानुसारिणां प्रत्यवायं प्रकटयति—
+</details>
 </details>
 </details>
 
@@ -397,3 +748,31 @@ Even those men who always act on this opinion of mine, full of faith, and withou
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P237]] SLOKAM 31  
+ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः।  
+श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः॥  
+ye me matam idam nityam anutishThanti mAnavA: ।  
+SraddhAvanta: anasUyanta: mucyante te api karmabhi: ॥  
+Meaning:  
+
+Those who follow this teaching of Mine, always with full faith and without cavil, even they get freed from action.
+
+Comments: KrshNa gives three qualifications to attain freedom from action and bondage. It is to be noted that freedom from action is not inaction which is confirmed in the sloka 33. First, one should follow the teaching about karma yoga by KrshNa and act upon it, secondly he should have absolute faith that this is the right path and thirdly he should not cavil at it.
+
+me matam - the word matam is normally understood as religion or sect of religion but it literally means the view or thought. The word is derived from the root 'man' to think. Here it means merely "what has been said by Me" ye nityam anutishThanti- those who follow this always.
+
+mAnavA: - refers to men in general without distinction of varNa Asrama etc. SraddhAvanta: - who have faith. We see that even in worldly affairs as when one wants to find his way to a destination, one must have faith in following the directions given or he gets lost. It is much more so if one aspires for spiritual progress.
+
+[[P238]] anasUyanta: - who do not cavil that is, find fault or pick holes in the theory. This type of person was referred to in the second chapter as 'veda vAdaratA:, nAnyat asti iti vAdina:. These people argue that their view alone is right and will not accept anything else.
+
+When one has Sraddha naturally he would not cavil. The atheists and materialists for instance, put forth arguments very convincingly to refute the views of the upanishats, the essence of which is the Gita. These people existed even from ancient times and were called cArvakAs, or cAruvakAs, because their speech is caru, beautiful to the worldly as it justifies the sensual indulgence. Their maxim is 'yAvajjIvet sukham jIvet rNam krtvA ghrtam pibet; bhasmi bhUtasya dehasya punarAgamanam kuta:' This means, one should enjoy all the pleasures as long as he lives even if it requires to get into debt in order to eat ghee (denotes luxurious life) because once this body is consumed in flames where is the return?
+
+te api mucyante sarva karmabhi:- even they are freed from karma. Here the word 'te api, even they,' means those who are not j~nAnis but have faith in the Lord and His teachings and follow His instructions on karma yoga. Freedom from works means that they will not be affected by the actions because in due course they will cultivate detachment and give up the sense of agency. This has been explained in sloka 17 as 'tasya kAryam na vidyate'. Ramanuja classifies the persons who will be freed from karma into three categories. ayam eva SAstrArtha: iti etat me matam niScitya tatha anutishThanti Those who believe that what has been said by KrshNa in the Gita is the essence of Saastra, (upanishad) as the means of liberation and follow the teaching. ananutishThanta: api asmin SAstrArthe SraddadhAna bhavanti [[P239]] Even if they do not follow they have faith that this is what has been said in the SaastrAs. Such persons will soon take up the path of karma yoga because they believe in it.
+
+aSraddadhAnA api evam SAstrArtho na sambhavati iti na abhyasUyanti Even if they do not have faith that this is the right path to follow, may be due to their inadequacy to do so, at least they do not cavil at it saying this is not what has been said in the SaastrAs. They may sooner or later feel that this is the right path, by trial and error and follow it.
+
+Hence all these will be freed from karma eventually as opposed to those who are faithless and cavil at the teaching of the Gita, and who are lost as described in the next sloka.
+</details>

@@ -16,9 +16,17 @@ title = "16 अनेकचित्तविभ्रान्ता"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/16_anekachittavibhrA.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अनेकचित्तविभ्रान्ता मोहजालसमावृताः।  
 प्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ॥16.16॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+अनेकचित्ता विभ्रान्ता मोहस्यैव वशं गताः।  
+प्रसक्ताः कामभोगेषु पतन्ति निरयेऽशुचौ॥16.16॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,271 @@ title = "16 अनेकचित्तविभ्रान्ता"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/16_anekachittavibhrA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥16.16॥ अदृष्टेश्वरादिसहकारम् ऋते स्वेन एव सर्वं कर्तुं शक्यम् इति कृत्वा एवं कुर्याम् एतच् च कुर्याम् अन्यच् च कुर्याम् इति **अनेकचित्तविभ्रान्ताः** -- अनेकचित्ततया विभ्रान्ता एवंरूपेण मोहजालेन **समावृताः** **कामभोगेषु** प्रकर्षेण **सक्ताः** मध्ये मृताः **अशुचौ नरके पतन्ति।**
-</details>
+॥16.16॥ अदृष्टेश्वरादि-सहकारम् ऋते स्वेनैव सर्वं कर्तुं शक्यम् इति कृत्वा, एवं कुर्याम्, एतच् च कुर्याम्, अन्यच् च कुर्याम् इत्य् **अनेक-चित्त-विभ्रान्ताः** -- अनेक-चित्ततया विभ्रान्ताः,  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥16.16॥ ईश्वरे न्यस्तभरा हि प्रायशो निश्चिताः; तद्व्यतिरेकमाह -- स्वेनैव सर्वमिति। इति कृत्वा -- इति मत्वेत्यर्थः। चिन्तारूपवृत्तियुक्तं मन एव चित्तम्; तत्प्रवृत्तिभेदादनेकत्वोक्तिः तद्दर्शयतिएवं कुर्यामित्यादिना। विभ्रान्ताः विक्षिप्ता इत्यर्थः। यद्वा विभ्रान्तिर्विपरीतज्ञानम्; मोहस्त्वज्ञानम्। अथवाअन्यथा चिन्तितं कार्यं देवेन कृतमन्यथा इति न्यायाच्चिन्तानामेव भ्रान्तिरूपत्वमाहएवं रूपेणेति। न जातु कामः कामानामुपभोगेन शाम्यति। हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते \[वि.पु.4।10।23भाग.9।19।14म.भा.17।75।50मनुः.2।94\] इत्ययमर्थ उपसर्गेण द्योत्यत इत्याहप्रकर्षेण सक्ता इति। इदं कृतमिदं कार्यमिदमन्यत्कृताकृतम्। एवमीहासमायुक्तं कृतान्तः कुरुते वशे इत्युक्तमाहमध्ये मृता इति। अशुचौ कामभोगे प्रसक्तानां तथाविधमेव फलमित्यभिप्रायेण नरकस्याशुचित्वविशेषणम्। पूयरुधिरवसादिमयत्वं चाशुचित्वम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-16.16 As do not accept the need for the help of past Karma and the Lord for their achievements and believe them to be only due to their own efforts, they are 'bewildered' by many thoughts, 'Thus I shall do, this I shall accomplish, and still another I shall achieve.' In this way they are ensnared by the net of delusion. Highly addicted to sensual enjoyments, they die in the middle of such enjoyments and fall into foul Naraka \[Naraka is sometimes translated as hell. This is the Christian conception. In the Hindu view it is purgatory where through intense sufferings the Jiva is purged of sins\].
+As do not accept the need for the help of past Karma and the Lord for their achievements and believe them to be only due to their own efforts, they are 'bewildered' by many thoughts, 'Thus I shall do, this I shall accomplish, and still another I shall achieve.'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥16.16॥ ईश्वरे न्यस्त-भरा हि प्रायशो निश्चिताः; तद्-व्यतिरेकम् आह -- **स्वेनैव सर्वम्** इति।  
+**इति कृत्वा** -- इति मत्वेत्य् अर्थः।  
+चिन्ता-रूप-वृत्ति-युक्तं मन एव चित्तम्; तत्-प्रवृत्ति-भेदाद् अनेकत्वोक्तिः; तद् दर्शयति -- **एवं कुर्याम्** इत्यादिना।  
+**विभ्रान्ताः** विक्षिप्ता इत्य् अर्थः।  
+यद् वा विभ्रान्तिर् विपरीत-ज्ञानम्; मोहस् त्व् अज्ञानम्।
+</details>
+</details>
+
+एवं-रूपेण मोह-जालेन **समावृताः**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+In this way they are ensnared by the net of delusion.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अथवा "अन्यथा चिन्तितं कार्यं देवेन कृतम् अन्यथा" इति न्यायाच् चिन्तानाम् एव भ्रान्ति-रूपत्वम् आह -- **एवं-रूपेणेति**।
+</details>
+</details>
+
+**काम-भोगेषु** प्रकर्षेण **सक्ताः**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Highly addicted to sensual enjoyments,
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> न जातु कामः कामानाम् उपभोगेन शाम्यति।  
+> हविषा कृष्ण-वर्त्मेव भूय एवाभिवर्धते \[वि.पु.4।10।23; भाग.9।19।14; म.भा.17।75।50; मनुः.2।94\]  
+
+इत्य् अयम् अर्थ उपसर्गेण द्योत्यत इत्याह -- **प्रकर्षेण सक्ता** इति।
+</details>
+</details>
+
+मध्ये मृता **अशुचौ नरके पतन्ति**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+they die in the middle of such enjoyments and fall into foul Naraka \[Naraka is sometimes translated as hell. This is the Christian conception. In the Hindu view it is purgatory where through intense sufferings the Jiva is purged of sins\].
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> इदं कृतम् इदं कार्यम् इदम् अन्यत् कृताकृतम्।  
+> एवम्-ईहा-समायुक्तं कृतान्तः कुरुते वशे  
+
+इत्य् उक्तम् आह -- **मध्ये मृता** इति।  
+अशुचौ काम-भोगे प्रसक्तानां तथा-विधम् एव फलम् इत्य् अभिप्रायेण नरकस्याशुचित्व-विशेषणम्।  
+पूय-रुधिर-वसादि-मयत्वं चाशुचित्वम्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Tossed about by various fancies, meshed in the net of folly, steeped in the tastings of lust, (they) fall into foul infernum.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P34]] Sloka 16.16 16.16
+
+अनेकचित्तविभ्रान्ता  
+अनेकचित्तविभ्रान्ता मोहजालसमावृताः  
+मोहजालसमावृताः  
+मोहजालसमावृताः ।  
+प्रसक्ताः  
+प्रसक्ताः कामभोगेषु  
+कामभोगेषु  
+कामभोगेषु पतन्ति  
+पतन्ति  
+पतन्ति नरकेऽशुचौ  
+नरकेऽशुचौ  
+नरकेऽशुचौ ।। 16 ॥  
+। 16 ॥  
+अनेक चित्त विभ्रान्ता: Having many kinds of mental delusion, मोहजाल समन्विता: being associated with  
+the host of sensual desires called delusion or moha कामभोगेषु प्रसक्ता: deeply addicted to sensual  
+enjoyments अशुचौ नरके पतन्ति they fall into grave hell.  
+अदृष्टेश्वरादिसहकारम्  
+अदृष्टेश्वरादिसहकारम् ऋते  
+ऋते  
+ऋते स्वेनस्  
+वेनस्  
+वेन एव  
+एव  
+एव सर्वं  
+सर्वं  
+सर्वं कर्तुं  
+कर्तुं  
+कर्तुं शक्यम्  
+शक्यम्  
+शक्यम् इति  
+इति  
+इति कृत्वा  
+कृत्वा  
+कृत्वा एवं  
+एवं  
+एवं कुर्याम्  
+कुर्याम्  
+कुर्याम्, एतत्  
+एतत्  
+एतत् च कुर्याम्  
+कुर्याम्  
+कुर्याम्, अन्यत्  
+अन्यत्  
+अन्यत् च कुर्याम्  
+कुर्याम्  
+कुर्याम्, इति  
+इति  
+अनेकचित्तविभ्रान्ताः  
+अनेकचित्तविभ्रान्ताः, एवंरूपेण  
+एवंरूपेण  
+एवंरूपेण मोहजालेन  
+मोहजालेन  
+मोहजालेन समावृताः  
+मावृताः  
+मावृताः, , , , कामभोगेषु  
+कामभोगेषु  
+कामभोगेषु प्रकर्षेण  
+प्रकर्षेण  
+प्रकर्षेण सक्ताः  
+सक्ताः  
+सक्ताः, , , , मध्ये  
+मध्ये  
+मध्ये मृताः  
+मृताः  
+मृताः, अशुचौ  
+अशुचौ  
+अशुचौ नरके  
+नरके  
+नरके पतन्ति  
+पतन्ति  
+पतन्ति ।  
+अदृष्टेश्वरादिसहकारम्  
+अदृष्टेश्वरादिसहकारम् ऋते  
+ऋते  
+ऋते – Without the help of  
+
+Without the help of
+
+Without the help of अदृष्ट  
+अदृष्ट  
+अदृष्ट, , , , ईश्वर  
+ईश्वर  
+ईश्वर and others  
+
+and others
+
+and others स्  
+वेनस्  
+वेन एव  
+एव  
+एव सर्वं  
+सर्वं  
+सर्वं कर्तुं  
+कर्तुं  
+कर्तुं शक्यम्  
+शक्यम्  
+शक्यम् इति  
+इति  
+इति कृत्वा  
+कृत्वा  
+कृत्वा – they think that they can achieve everything by themselves,  
+
+they think that they can achieve everything by themselves,
+
+एवं  
+एवं कुर्याम्  
+कुर्याम्  
+कुर्याम्, एतत्  
+एतत्  
+एतत् च कुर्याम्  
+कुर्याम्  
+कुर्याम्, अन्यत्  
+अन्यत्  
+अन्यत् च कुर्याम्  
+कुर्याम्  
+कुर्याम्, इति  
+इति  
+इति अनेकचित्तविभ्रान्ताः  
+अनेकचित्तविभ्रान्ताः  
+अनेकचित्तविभ्रान्ताः, - they are disturbed by several mental  
+
+they are disturbed by several mental delusions such as ‘I will do like this, I will also achieve this, will do other things also’,
+
+एवंरूपेण  
+एवंरूपेण मोहजालेन  
+मोहजालेन  
+मोहजालेन समावृताः  
+समावृताः  
+समावृताः, , , , - thus being ensnared by the n  
+
+thus being ensnared by the n thus being ensnared by the net of delusion, et of delusion,
+
+कामभोगेषु  
+कामभोगेषु प्रकर्षेण  
+प्रकर्षेण  
+प्रकर्षेण सक्ताः  
+सक्ताः  
+सक्ताः, , , , - deeply attached to sensual enjoyments,  
+
+deeply attached to sensual enjoyments,
+
+मध्ये  
+मध्ये मृताः  
+मृताः  
+मृताः, अशुचौ  
+अशुचौ  
+अशुचौ नरके  
+नरके  
+नरके पतन्ति  
+पतन्ति  
+पतन्ति ।- having died in the middle, they fall into foul naraka.  
+
+having died in the middle, they fall into foul naraka.
+
+Those who have surrendered their burden of protection to Bhagavan would be having firm mind without any delusions. Those who are of aasura svabhava do the opposite.
+
+They say अदृष्टेश्वरादिसहकारम् ऋते – adrushta is karma.  
+
+Page 34 of 52
+
+[[P35]] अनेकचित्त – Meaning of चित्त is mind. When mind is in the state of thinking it is called chitta.  
+विभ्रान्ता: - It could mean those having विपरीतज्ञान - wrong knowledge or चित्त विक्षेप - unsoundness  
+
+of mind. They imagine many many things in their mind being deluded. That is explained in
+
+bhashya as एवं कुर्याम्, एतत् च कुर्याम्, अन्यत् च कुर्याम्, इति अनेकचित्तविभ्रान्ताः.  
+मोहजाल समावृता: - Bhagavan says they are nicely surrounded by mohajaala – the net of delusion  
+सम्यक् आवृता:. There is no way to get out of it.  
+कामभोगेषु प्रसक्ता: - प्रकर्षेण सक्ता: - आसक्ति in what – deep attachment to experience of sensual  
+pleasures. As Manu says न जातु काम: कामानामुपभोगेन शाम्यति । हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते ॥.  
+
+There is no end to sensual pleasures and the more one experiences them, the more will be the
+
+desire. One who is thus infatuated or has intense passion, will fall into hell. As told, इदं कृतमिदं  
+कार्यं इदमन्यत् कृताकृतम् । एवम् ईहासमायुक्तं कृतान्त: कुरुते वशम् – One who has this kind of desires will fall  
+into Yama’s net. अन्यथा चिन्तितं कर्म देवेन कृतमन्यथा – this is what actually happens – that is if one  
+
+thinks they are independent and do not need Bhagavan’s grace. When one does what ought to
+
+be done, they will be without any anxiety – कृतकृत्या: प्रतीक्षन्ते मृत्युं प्रियमिवातिथिम् . क: कं शक्त: रक्षितुं  
+मृत्युकाले? – if one thinks about it, one can realize that Bhagavan’s grace is needed all the time.  
+
+But the asuras do not realise that.
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +307,16 @@ title = "16 अनेकचित्तविभ्रान्ता"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/16_anekachittavibhrA.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥16.16॥ --,**अनेक-चित्त-विभ्रान्ताः** उक्त-प्रकारैः अनेकैः चित्तैः विविधं भ्रान्ताः  
+अनेक-चित्त-विभ्रान्ताः; **मोह-जाल-समावृताः** मोहः अविवेकः अज्ञानं  
+तद् एव जालम् इव आवरणात्मकत्वात्; तेन समावृताः।  
+**प्रसक्ताः काम-भोगेषु** तत्रैव निषण्णाः सन्तः  
+तेन उपचित-कल्मषाः **पतन्ति नरके अशुचौ** वैतरण्यादौ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥16.16॥ --,**अनेकचित्तविभ्रान्ताः** उक्तप्रकारैः अनेकैः चित्तैः विविधं भ्रान्ताः अनेकचित्तविभ्रान्ताः; **मोहजालसमावृताः** मोहः अविवेकः अज्ञानं तदेव जालमिव आवरणात्मकत्वात्; तेन समावृताः। **प्रसक्ताः कामभोगेषु** तत्रैव निषण्णाः सन्तः तेन उपचितकल्मषाः **पतन्ति नरके अशुचौ** वैतरण्यादौ॥
@@ -84,18 +349,21 @@ Raurava, Kumbhipaka, and so on.\]
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.16॥ उक्तप्रकारविपर्ययेण कृत्याकृत्यविवेकविकलानां किं
-स्यादित्यपेक्षायामाह -- **अनेकेति।** कामा विषयास्तेषां भोगेषु
-तत्प्रयुक्तेषूपभोगेष्विति यावत्।
+॥16.16॥ उक्त-प्रकार-विपर्ययेण कृत्याकृत्य्–अविवेक-विकलानां किं
+स्याद् इत्य् अपेक्षायाम् आह -- **अनेकेति।** कामा विषयास्तेषां भोगेषु
+तत्-प्रयुक्तेषूप-भोगेष्व् इति यावत्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥16.16॥ अनेकं नास्ति एकं चिन्तनीयं यस्य तदनेकं बहुषु विषयेषु
-पूर्वोक्तेषु लग्नं चित्तं येषां ते अनेकचित्तास्ते च ते विभ्रान्ताश्च
-किमिदमादौ साधनीयमिदमादौ साधनीयमिति विशेषेण भ्रान्त्याकुला
-अनेकचित्तविभ्रान्ताः। मोहः असत्स्वपि सद्बुद्धिस्तदेव जालं तेन
-सम्यगावृताः। प्रसक्ताः प्रकर्षेण लग्नाः। अशुचौ विण्मूत्रादिमये।
+॥16.16॥ अनेकं नास्ति एकं चिन्तनीयं यस्य तद् अनेकं बहुषु विषयेषु
+पूर्वोक्तेषु लग्नं चित्तं येषां ते अनेक-चित्तास् ते च ते विभ्रान्ताश् च
+किम् इदम् आदौ साधनीयम् इदम् आदौ साधनीयम् इति विशेषेण भ्रान्त्याकुला
+अनेक-चित्त-विभ्रान्ताः।  
+मोहः असत्स्वपि सद्-बुद्धिस् तद् एव जालं तेन
+सम्यग् आवृताः।  
+प्रसक्ताः प्रकर्षेण लग्नाः।  
+अशुचौ विण्मूत्रादिमये।
 </details>
 
 <details><summary>धनपतिः</summary>
@@ -112,18 +380,32 @@ Raurava, Kumbhipaka, and so on.\]
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥16.16॥ अनेकेति। उक्तप्रकारैरनेकैश्चित्तैस्तत्तद्दुष्टसंकल्पैर्विविधं
-भ्रान्ताः यतो मोहजालसमावृताः मोहो हिताहितवस्तुविवेकासामर्थ्यं तदेव
-जालमावरणात्मकत्वेन बन्धहेतुत्वात्तेन सम्यगावृताः सर्वतो वेष्टिताः।
-मत्स्या इव सूत्रमयेन जालेन परवशीकृता इत्यर्थः। अतएव स्वानिष्टसाधनेष्वपि
-कामभोगेषु प्रसक्ताः सर्वथा तदेकपराः प्रतिक्षणमुपचीयमानकल्मषाः पतन्ति
-नरके वैतरण्यादौ अशुचौ विण्मूत्रश्लेष्मादिपूर्णे।
+॥16.16॥ अनेकेति।  
+उक्त-प्रकारैरनेकैश्चित्तैस् तत् तद् दुष्ट-संकल्पैर् विविधं
+भ्रान्ताः यतो मोह-जाल-समावृताः मोहो हिताहितवस्तु-विवेकासामर्थ्यं तद् एव
+जालम् आवरणात्मकत्वेन बन्ध-हेतुत्वात् तेन सम्यग् आवृताः सर्वतो वेष्टिताः।
+मत्स्या इव सूत्रमयेन जालेन परवशी-कृता इत्य् अर्थः।  
+अतएव स्वानिष्ट-साधनेष्व् अपि
+काम-भोगेषु प्रसक्ताः सर्वथा तद् एक-पराः प्रतिक्षणम् उपचीयमान-कल्मषाः पतन्ति
+नरके वैतरण्यादौ अशुचौ विण्-मूत्रश्लेष्मादि-पूर्णे।
 </details>
-
 
 <details><summary>रामरायः - १६</summary>
 
-अनेकेति। चित्तैः ज्ञानैरित्यर्थः। यद्वा मनोभिरित्येवार्थः। विषयभेदादेकस्यापि मनसो नानात्वम्। भ्रान्ता भ्रमं प्राप्ताः। जालं मत्स्यादिबन्धनयन्त्रविशेषः। तद्धि मत्स्यादीनावृत्य बद् ध्वा सूनकस्य हस्ते निधत्ते। एवमज्ञानमपि जनानावृत्य बद् ध्वा नरके क्षिपति, अत उक्तम् - मोहजालमिति। तेनेति। कामभोगप्रसङ्गेनेत्यर्थः। उपचितं वर्धितं सञ्चितं वा कल्मषं नरककारणं पापं यैस्ते उपचितकल्मषाः। पतन्ति देहत्यागानन्तरं पतिष्यन्तीत्यर्थः। वैतरणीति नरकविशेषः। आदिपदाद् रौरवादिग्रहणम्॥१६॥
+अनेकेति।  
+चित्तैः ज्ञानैर् इत्यर्थः।  
+यद् वा मनोभिरित्येवार्थः।  
+विषय-भेदाद् एकस्यापि मनसो नानात्वम्।  
+भ्रान्ता भ्रमं प्राप्ताः।  
+जालं मत्स्यादि-बन्धन-यन्त्र-विशेषः।  
+तद् धि मत्स्यादीनावृत्य बद् ध्वा सूनकस्य हस्ते निधत्ते।  
+एवम् अज्ञानम् अपि जनाना-वृत्य बद् ध्वा नरके क्षिपति, अत उक्तम् - मोह-जालम् इति।  
+तेनेति।  
+काम-भोग-प्रसङ्गेनेत्य् अर्थः।  
+उपचितं वर्धितं सञ्चितं वा कल्मषं नरक-कारणं पापं यैस्ते उपचित-कल्मषाः।  
+पतन्ति देह-त्यागानन्तरं पतिष्यन्तीत्यर्थः।  
+वैतरणीति नरक-विशेषः।  
+आदि-पदाद् रौरवादि-ग्रहणम्॥१६॥
 
 [[८१८]]
 </details>
@@ -136,13 +418,18 @@ Bewildered by many a fancy, entangled in the snare of delusion, addicted to the 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
 अनेकेति । अनेकचित्तविभ्रान्ताः इदमद्य मया लब्धमित्येवंरूपैरनेकविधैश्चित्तविकारैर्विभ्रान्ता विविधं भ्रान्ताः । मोहजालसमावृताः मोहः सदसद्विवेकाभावः स एव जालं मत्स्यानामिवावरणात्मको नाशकश्च तेन सम्यगावृतास्तिरोहितविवेकास्तत एव कामभोगेषु विषयसेवायामेव प्रसक्ताः प्रकर्षेण सक्ताः परिनिष्ठिताः न क्वचित्स्वधर्मे । तत एवाशुचौ श्लेष्मपूयहृदादिरूपत्वादशुद्धे नरके रौरवादौ पतन्ति ।  
-ननु तेषामपि ब्राह्मणत्वेन श्रुताध्ययनाध्यापनसंभवाद्वेदोक्तकर्मानुष्ठानसंभवाच्च कथमेतेषां वैदिकानामशुचिनरकपात इत्याशङ्कायां न ‘श्रद्धयाग्निः समिध्यते’ इति, ‘यो वा एतदक्षरं गार्ग्यविदित्वास्मिꣳल्लोके जुहोति’ इत्यादि श्रुत्युक्तलक्षणाभावात्तैरविधिना क्रियमाणैर्यज्ञैर्याभासैर्नैश्वरः प्रीयते तन्नियमोल्लङ्घनप्रवृत्तत्वात्तेषामासुराणां नरकप्रापणमेव सिद्धमिति प्रतिपादयति—
+ननु तेषामपि ब्राह्मणत्वेन श्रुताध्ययनाध्यापनसंभवाद्वेदोक्तकर्मानुष्ठानसंभवाच्च कथमेतेषां वैदिकानामशुचिनरकपात इत्याशङ्कायां न ऽश्रद्धयाग्निः समिध्यतेऽ इति, ऽयो वा एतदक्षरं गार्ग्यविदित्वास्मिꣳल्लोके जुहोतिऽ इत्यादि श्रुत्युक्तलक्षणाभावात्तैरविधिना क्रियमाणैर्यज्ञैर्याभासैर्नैश्वरः प्रीयते तन्नियमोल्लङ्घनप्रवृत्तत्वात्तेषामासुराणां नरकप्रापणमेव सिद्धमिति प्रतिपादयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अनेकेति । अनेकमनोरथाविष्टं चित्तमनेकचित्तम् , तेन विभ्रान्ता आसुराः पुरुषाः, यथा मत्स्याः सूत्रजालसमावृताः तथा ते ऽपि स्वाज्ञानमोहमयजालसमावृता भूत्वा कामोपभोगेष्वभिनिविष्टाः अशुचौ रौरवादिनरके पतन्ति ।  
-वैदिकानामासुरधर्मप्रवृत्तावपि नरकपातो नास्तीति तन्नाह—आत्मेति द्वाभ्याम् ।
+अनेकेति ।  
+अनेक-मनोर् अथाविष्टं चित्तम् अनेक-चित्तम् , तेन विभ्रान्ता आसुराः पुरुषाः,  
+यथा मत्स्याः सूत्र-जाल-समावृताः तथा ते ऽपि स्वाज्ञान-मोहमय-जाल-समावृता भूत्वा  
+कामोपभोगेष्व् अभिनिविष्टाः अशुचौ रौरवादि-नरके पतन्ति ।  
+वैदिकानाम् आसुर-धर्म-प्रवृत्ताव् अपि  
+नरक-पातो नास्तीति तन्नाह—आत्मेति द्वाभ्याम् ।
+</details>
 </details>
 </details>
 
@@ -360,3 +647,17 @@ Thus deluded by ignorance, tossed about by numerous thoughts, surrounded by the 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P136]] SLOKAM 16  
+अनेकचित्तविभ्रान्ता मोहजालसमावृताः।  
+प्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ॥  
+aneka citta vibhrAntA moha jAla samAvrtA: ।  
+prasaktA: kAma bhogeshu patanti narake aSucau ॥  
+Meaning:  
+
+Thus with their minds roaming around in various ways, caught in the net of delusion, intent on sensual pleasures, they fall into terrible hell. Comments: The picture of one who is filled with self conceit mentioned in the previous sloka is further described here. One who is arrogant of this wealth and considers himself to be superior, even if he seems to be engaged in the good acts like performing yaj~nAs or giving for charity, he never gets the fruit of these as he is doing them ostentatiously without any real good intention. Such people are filled with various thoughts towards sense gratification. Their ego, which is the effect of their ignorance, traps them in the net of delusion that only what they are doing is the right thing and they look down on others due to their arrogance. Such people will never get the merit of their doing the good deed but will only fall in a terrible hell, says KrshNa.
+
+The reason is further elucidated in the next sloka.
+</details>

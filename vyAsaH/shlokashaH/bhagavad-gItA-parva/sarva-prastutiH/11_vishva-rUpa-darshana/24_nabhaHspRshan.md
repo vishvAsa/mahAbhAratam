@@ -16,11 +16,13 @@ title = "24 नभःस्पृशन्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/24_nabhaHspRshan.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 नभःस्पृशं दीप्तमनेकवर्णं  
 व्यात्ताननं दीप्तविशालनेत्रम्।  
 दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा  
 धृतिं न विन्दामि शमं च विष्णो॥11.24॥
+</details>
 </details>
 
 </div>
@@ -28,29 +30,581 @@ title = "24 नभःस्पृशन्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/24_nabhaHspRshan.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.24॥ नभःशब्दःतदक्षरे परमे व्योमन् (महाना॰ 1।2)आदित्यवर्णं तमसः परस्तात् (श्वे॰ उ॰ 3।8 यजुः सं॰ 31।18)क्षयन्तमस्य रजसः पराके (ऋक्स॰ 2।6।25।5)यो अस्याध्यक्षः परमे व्योमन् (ऋक्सं॰ 8।9।17।7 इत्यादिश्रुतिसिद्धत्रिगुणप्रकृत्यतीत -- परमव्योमवाची; सविकारस्य प्रकृतितत्त्वस्य पुरुषस्य च सर्वावस्थस्य; कृत्स्नस्य आश्रयतया नभःस्पृशम् इति वचनात्। द्यावापृथिव्योरिदमन्तरं हि व्याप्तम् (गीता 11।20) इति पूर्वोक्तत्वाच् च।**दीप्तम् अनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रं त्वां दृष्ट्वा प्रव्यथितान्तरात्मा** अत्यन्तभीतमना **धृतिं न विन्दामि;** देहस्य धारणं न लभे। मनसश् च इन्द्रियाणां **च शमं** न लभे।**विष्णो** व्यापिन् सर्वव्यापिनम् अतिमात्रम् अत्यद्भुतम् अतिघोरं च त्वां दृष्ट्वा प्रशिथिलसर्वावयवो व्याकुलेन्द्रियश् च भवामि इत्यर्थः।
-</details>
+॥11.24॥
 
-<details><summary>वेदान्तदेशिकः</summary>
+नभः-शब्दः --
 
-॥11.24॥ आकाशपर्यायाणामनेकेषां परस्मिन् पदे प्रयोगमभिप्रेत्याह -- नभश्शब्द इति। त्रिगुणेति विशेषणात् परमव्योम्नः शुद्धसत्त्वमयत्वसूचनम् अत्र प्रसिद्धप्राकृताकाशपरत्वे; गार्गिविद्योक्ताकाशशब्दवन्मूलप्रकृतिविषयत्वे वा को दोषः इत्यत्राह -- सविकारस्येति। इहैकस्थं जगत्कृत्स्नं ৷৷. यच्चान्यद्द्रष्टुमिच्छसि \[11।7\]बहून्यदृष्टपूर्वाणि पश्य \[11।6\] इत्यादिकं ह्युक्तमिति भावः। हेत्वन्तरमाह -- द्यावापृथिव्योरिति। प्रसिद्धद्युपृथिव्यादिसर्वलोकव्यापकत्वं हि तत्रोक्तम् अन्यथा पुनरुक्तिः स्यात् अतः प्रकृतिपुरुषादिसर्वाश्रयवेषेण; नभस्स्पृक्त्वोक्तिः प्राकृतव्योमस्पर्शित्वविषयेति भावः। अनेकवर्णत्वमिह प्रतिनियतानन्तावयवविशेषवर्तिभिः सितरक्तादिभिर्वर्णैः किर्म्मीरत्वं तथैव ह्यन्यत्र श्रीविश्वरूपविग्रहस्यानेकवर्णत्वमुक्तम् अन्नमयाद्यपेक्षया मनोमयस्यान्तरत्वाच्चेतनस्वरूपविषयत्वे प्रव्यथितशब्दानतिरिक्तप्रयोजनत्वादत्रान्तरात्मशब्देन मनो विवक्षितमित्यभिप्रायेणोक्तम्अत्यन्तभीतमना इति। अचेतनेऽप्यन्तःकरणे भीतिव्यपदेशश्चेतनत्वारोपेण भीत्यतिशयद्योतनार्थः। न लभे च शर्म इति सुखस्य वक्ष्यमाणत्वात् धृतिशब्दोऽत्र न प्रीतिपर्यायसुखविशेषविषयः; धारणे च प्रसिद्धोऽयम् अतो धार्यानिर्देशेऽपि प्रकरणादर्थस्वभावाच्च देहविषयमिदं धारणमित्यभिप्रायेणदेहस्य धारणमित्युक्तम्। मनसश्चेन्द्रियाणां चेत्यपि सामर्थ्याच्छमशब्दप्रसिद्ध्या च लब्धम् अन्यथा तत्रापि पुनरुक्तिः स्यादिति भावः। विष्णुशब्दस्यात्र सञ्ज्ञामात्रपरत्वादप्युपयुक्तनिर्वचनसिद्धार्थपरत्वमुचितमित्यभिप्रायेणाह
--- व्यापिन्निति। पिण्डितार्थमाहसर्वव्यापिनमिति। अतिमात्रं
-महापरिमाणमित्यर्थः।
-</details>
+> "तद् अक्षरे परमे व्योमन्" (महाना॰ 1।2),  
+> "आदित्यवर्णं तमसः परस्तात्" (श्वे॰ उ॰ 3।8, यजुः सं॰ 31।18),  
+> "क्षयन्तम् अस्य रजसः पराके" (ऋक्स॰ 2।6।25।5),  
+> "यो अस्याध्यक्षः परमे व्योमन्" (ऋक्सं॰ 8।9।17।7)
 
+इत्यादि-श्रुति-सिद्ध-त्रिगुण-प्रकृत्य्-अतीत-परम-व्योम-वाची;
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.24 The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond the Prakrti composed of the three Gunas as established by the Sruti passages such as: 'That is in the Imperishable Supreme Heaven' (Ma. Na. U., 1.2), 'Him, sun-coloured and beyond Tamas' (Sve., 3.8) 'The dweller beyond the Rajas' (Rg. S., 2.6.25.5) and 'He who is the president in the Supreme Heaven' (Rg. S., 8.9.17.7). This can be understood as implied in the statement that 'the form touches the Supreme Heaven.' It expresses the idea that it is the foundation of all - of the principle of the Prakrti with its conditions, and of the individual selves in all states. It has also been initially declared:
+The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond the Prakrti composed of the three Gunas as established by the Sruti passages such as: 'That is in the Imperishable Supreme Heaven' (Ma. Na. U., 1.2), 'Him, sun-coloured and beyond Tamas' (Sve., 3.8) 'The dweller beyond the Rajas' (Rg. S., 2.6.25.5) and 'He who is the president in the Supreme Heaven' (Rg. S., 8.9.17.7).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.24॥ आकाश-पर्यायाणाम् अनेकेषां परस्मिन् पदे प्रयोगम् अभिप्रेत्याह -- **नभश्-शब्द** इति।  
+**त्रिगुणेति** विशेषणात् परम-व्योम्नः शुद्ध-सत्त्व-मयत्व-सूचनम्।
+</details>
+</details>
+
+स-विकारस्य प्रकृति-तत्त्वस्य पुरुषस्य च सर्वावस्थस्य  
+कृत्स्नस्याश्रयतया "नभः-स्पृशम्" इति वचनात्,  
+"द्यावा-पृथिव्योर् इदम् अन्तरं हि व्याप्तम्" (गीता 11।20) इति पूर्वोक्तत्वाच् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+This can be understood as implied in the statement that 'the form touches the Supreme Heaven.' It expresses the idea that it is the foundation of all - of the principle of the Prakrti with its conditions, and of the individual selves in all states. It has also been initially declared:
 'For by You alone are pervaded the interspace of heaven and earth ৷৷.'
-(11.20). 'Beholding Your form shining, multicoloured, and with yawning mouths and large and resplendent eyes, my inner being trembles in fear.
-I am unable to find support, namely, I am unable to find support for the body. I am unable to get peace of mind and of the senses. O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in magnitude, extremely wonderful and terrible, I find my limbs ivering and my senses agitated.' Such is the meaning.
+(11.20).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र प्रसिद्ध-प्राकृताकाश-परत्वे गार्गि-विद्योक्ताकाश-शब्दवन् मूल-प्रकृति-विषयत्वे वा को दोषः इत्यत्राह -- **स-विकारस्येति**।  
+
+> इहैकस्थं जगत् कृत्स्नं ৷৷. यच् चान्यद् द्रष्टुम् इच्छसि \[11।7\]  
+> बहून्य् अदृष्ट-पूर्वाणि पश्य \[11।6\]
+
+इत्यादिकं ह्य् उक्तम् इति भावः।  
+
+हेत्व्-अन्तरम् आह -- **द्यावा-पृथिव्योर** इति।  
+प्रसिद्ध-द्यु-पृथिव्यादि-सर्व-लोक-व्यापकत्वं हि तत्रोक्तम्, अन्यथा पुनरुक्तिः स्यात्।  
+अतः प्रकृति-पुरुषादि-सर्वाश्रय-वेषेण नभस्-स्पृक्त्वोक्तिः प्राकृत-व्योम-स्पर्शित्व-विषयेति भावः।
+</details>
+</details>
+
+**दीप्तम् अनेक-वर्णं व्यात्ताननं दीप्त-विशाल-नेत्रं त्वां दृष्ट्वा प्रव्यथितान्तरात्मा** अत्यन्त-भीत-मना
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Beholding Your form shining, multicoloured, and with yawning mouths and large and resplendent eyes, my inner being trembles in fear.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अनेक-वर्णत्वम् इह प्रतिनियतानन्तावयव-विशेष-वर्तिभिः सित-रक्तादिभिर् वर्णैः किर्म्मीरत्वम्।  
+तथैव ह्य् अन्यत्र श्री-विश्वरूप-विग्रहस्यानेक-वर्णत्वम् उक्तम्।  
+
+अन्न-मयाद्य्-अपेक्षया मनो-मयस्यान्तरत्वाच् चेतन-स्वरूप-विषयत्वे  
+"प्रव्यथित"-शब्दानतिरिक्त-प्रयोजनत्वाद् अत्रान्तरात्म-शब्देन मनो विवक्षितम्  
+इत्य् अभिप्रायेणोक्तम् -- **अत्यन्त-भीत-मना** इति।  
+अचेतने ऽप्य् अन्तःकरणे भीति-व्यपदेशश् चेतनत्वारोपेण भीत्य्-अतिशय-द्योतनार्थः।
+</details>
+</details>
+
+**धृतिं न विन्दामि;** देहस्य धारणं न लभे।  
+मनसश् चेन्द्रियाणां **च शमं** न लभे।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I am unable to find support, namely, I am unable to find support for the body. I am unable to get peace of mind and of the senses.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"न लभे च शर्म" इति सुखस्य वक्ष्यमाणत्वाद् धृति-शब्दो ऽत्र न प्रीति-पर्याय-सुख-विशेष-विषयः, धारणे च प्रसिद्धो ऽयम्।  
+अतो धार्यानिर्देशे ऽपि प्रकरणाद् अर्थ-स्वभावाच् च देह-विषयम् इदं धारणम् इत्य् अभिप्रायेण -- **देहस्य धारणम्** इत्य् उक्तम्।  
+**मनसश् चेन्द्रियाणां चेत्य्** अपि सामर्थ्याच् छम-शब्द-प्रसिद्ध्या च लब्धम्, अन्यथा तत्रापि पुनरुक्तिः स्याद् इति भावः।
+</details>
+</details>
+
+**विष्णो** व्यापिन्!  
+सर्व-व्यापिनम् अति-मात्रम् अत्यद्भुतम् अति-घोरं च त्वां दृष्ट्वा प्रशिथिल-सर्वावयवो व्याकुलेन्द्रियश् च भवामीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in magnitude, extremely wonderful and terrible, I find my limbs ivering and my senses agitated.' Such is the meaning.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+विष्णु-शब्दस्यात्र सञ्ज्ञा-मात्र-परत्वाद् अप्य् उपयुक्त-निर्वचन-सिद्धार्थ-परत्वम् उचितम् इत्य् अभिप्रायेणाह -- **व्यापिन्न्** इति।  
+पिण्डितार्थम् आह -- **सर्व-व्यापिनम्** इति।  
+**अति-मात्रं** महा-परिमाणम् इत्य् अर्थः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'O Vishṇu! footnote{The 259th and 663rd name of God = He who pervades all.} my very inner self quakes at seeing Thee reaching the firmament, effulgent, of numerous colors, wide-opened mouths, and large shining eyes; and neither courage nor peace can I command.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P37]] Sloka 11.24
+
+नभःस्पृशं  
+नभःस्पृशं दीप्तमनेकवर्णम्  
+दीप्तमनेकवर्णम्  
+दीप्तमनेकवर्णम् व्य  
+ात्ताननंव्य  
+ात्ताननं दीप्तविशालनेत्रम्  
+दीप्तविशालनेत्रम्  
+दीप्तविशालनेत्रम् ।  
+दृष्ट्वा  
+दृष्ट्वा हि  
+हि  
+हि त्वां  
+त्वां  
+त्वां प्रव्य  
+थितान्तरात्मा  
+प्रव्य  
+थितान्तरात्मा धृति  
+धृति  
+धृति न विन्दामि  
+विन्दामि  
+विन्दामि शमं  
+शमं  
+शमं च विष्णो  
+विष्णो  
+विष्णो ।।।।।।।। 24 ॥  
+24 ॥  
+नभ:स्पृशं One who has touched the divine Vaikuntha, दीप्तम् has divine radiance, अनेकवर्णं of many  
+colours, व्य  
+ात्ताननं having mouths open widely, दीप्तविशालनेत्रं having broad blazing eyes त्वां दृष्ट्वा  
+having seen you who are such, प्रव्य  
+थितान्तरात्मा my mind is filled with fear. विष्णो Hey Vishnu, धृति  
+न विन्दामि I am unable to support myself शमं च and do not have peace of mind too.  
+नभःशब्दः  
+नभःशब्दः, ', ', ', 'तदक्षरे  
+तदक्षरे  
+तदक्षरे परमे  
+परमे  
+परमे व्य  
+ोमन्व्य  
+ोमन्' (  
+
+' (' (
+
+' (महा  
+महा  
+महा. . . . 1-2) '  
+
+2) '
+
+2) 'आदित्यवर्णं  
+आदित्यवर्णं  
+आदित्यवर्णं तमसः  
+तमसः  
+तमसः परस्तात्  
+परस्तात्  
+परस्तात्' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 3-8,  
+
+8,
+
+8, यजु  
+यजु  
+यजु. आ. . . . 3-13-1) '  
+
+) ') '
+
+) 'क्षयन्तमस्य  
+क्षयन्तमस्य  
+रजसः  
+रजसः पराके  
+पराके  
+पराके' (  
+
+' (' (
+
+' (ऋक्स  
+ऋक्स  
+ऋक्स. 2-6-25  
+
+25 25-5) ' 5) '
+
+5) 'यो  
+यो  
+यो अस्याध्यक्षः  
+अस्याध्यक्षः  
+अस्याध्यक्षः परमे  
+परमे  
+परमे व्य  
+ोमन्व्य  
+ोमन्' (  
+
+' (' (
+
+' (ऋवसं  
+ऋवसं  
+ऋवसं. 8-9-17  
+
+17 17-7)
+
+7)
+
+7) इत्यादिश्रुतिसिद्ध  
+इत्यादिश्रुतिसिद्ध  
+इत्यादिश्रुतिसिद्ध-  
+त्रिगुणप्रकृत्यतीत  
+त्रिगुणप्रकृत्यतीत-परमव्य  
+ोमवाची  
+परमव्य  
+ोमवाची, , , , सविकारस्य  
+सविकारस्य  
+सविकारस्य प्रकृतितत्त्वस्य  
+प्रकृतितत्त्वस्य  
+प्रकृतितत्त्वस्य पुरुषस्य  
+पुरुषस्य  
+पुरुषस्य च सर्वावस्थस्य  
+सर्वावस्थस्य  
+सर्वावस्थस्य, , , , कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य आश्रयतया  
+आश्रयतया  
+आश्रयतया नभः  
+नभः  
+नभः स्पृशम्स्  
+पृशम्स्  
+पृशम्  
+इति  
+इति वचनात्  
+वचनात्  
+वचनात्, ‘  
+
+, ‘
+
+, ‘द्यावापृथिव्य  
+ोरिदमन्तरंद्य  
+ावापृथिव्य  
+ोरिदमन्तरं हि  
+हि  
+हि व्य  
+ाप्तम्व्य  
+ाप्तम्’ (11  
+
+’ (11 ’ (11-20)
+
+20)
+
+20) इति  
+इति  
+इति पूर्वोक्तत्वात्  
+पूर्वोक्तत्वात्  
+पूर्वोक्तत्वात् च । दीप्तम्  
+दीप्तम्  
+दीप्तम् अनेकवर्णं  
+अनेकवर्णं  
+अनेकवर्णं व्य  
+ात्ताननंव्य  
+ात्ताननं  
+दीप्तविशालनेत्रं  
+दीप्तविशालनेत्रं त्वां  
+त्वां  
+त्वां दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा प्रव्य  
+थितान्तरात्मा  
+प्रव्य  
+थितान्तरात्मा – अत्यन्तभीतमना  
+अत्यन्तभीतमना  
+अत्यन्तभीतमना: : : : धृति  
+धृति  
+धृति न विन्दामि  
+विन्दामि  
+विन्दामि - देहस्य  
+देहस्य  
+देहस्य धारणं  
+धारणं  
+धारणं न लभे  
+लभे  
+लभे; ; ; ;  
+मनसश्चे  
+न्द्रियाणां  
+न्द्रियाणां च शमंमंमंमं न लभे।  
+लभे।  
+लभे। विष्णो  
+विष्णो  
+विष्णो – व्य  
+ापिन्व्य  
+ापिन् । सर्वव्य  
+ापिनम्  
+सर्वव्य  
+ापिनम् अत्यद्भुतम्  
+अत्यद्भुतम्  
+अत्यद्भुतम् अतिघोरं  
+अतिघोरं  
+अतिघोरं च त्वां  
+त्वां  
+त्वां दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा प्रशिथिल  
+प्रशिथिल  
+प्रशिथिल-  
+सर्वावयवो  
+सर्वावयवो व्य  
+ाकुलेन्द्रियःव्य  
+ाकुलेन्द्रियः च भवामि  
+भवामि  
+भवामि इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+नभःशब्दः  
+नभःशब्दः, ', ', ', 'तदक्षरे  
+तदक्षरे  
+तदक्षरे परमे  
+परमे  
+परमे व्य  
+ोमन्व्य  
+ोमन्' (  
+
+' (' (
+
+' (महाना  
+महाना  
+महाना. 1-2) '  
+
+2) '
+
+2) 'आदित्यवर्णं  
+आदित्यवर्णं  
+आदित्यवर्णं तमसः  
+तमसः  
+तमसः परस्तात्  
+परस्तात्  
+परस्तात्' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 3-8,  
+
+8,
+
+8, यजुजुजुजु. . . . आ. . . . 3-13-1) ) ) )  
+'क्षयन्तमस्य  
+क्षयन्तमस्य  
+क्षयन्तमस्य रजसः  
+रजसः  
+रजसः पराके  
+पराके  
+पराके' (  
+
+' (' (
+
+' (ऋक्स  
+ऋक्स  
+ऋक्स. 2-6-25  
+
+25 25-5) ' 5) '
+
+5) 'यो  
+यो  
+यो अस्याध्यक्षः  
+अस्याध्यक्षः  
+अस्याध्यक्षः परमे  
+परमे  
+परमे व्य  
+ोमन्व्य  
+ोमन्' (  
+
+' (' (
+
+' (ऋवसं  
+ऋवसं  
+ऋवसं0 8  
+
+0 8
+
+0 8।9।17  
+
+17
+
+17।7)  
+
+7)
+
+7) इत्यादिश्रुतिसिद्ध  
+इत्यादिश्रुतिसिद्ध  
+इत्यादिश्रुतिसिद्ध-  
+त्रिगुणप्रकृत्यतीत  
+त्रिगुणप्रकृत्यतीत-परमव्य  
+ोमवाची  
+परमव्य  
+ोमवाची, , , , - The word  
+
+The word
+
+The word नभ  
+नभ  
+नभ: here means  
+
+: here means
+
+: here means परमव्य  
+ोम  
+परमव्य  
+ोम or the Supreme Akasha  
+
+or the Supreme Akasha paramapada which is superior to and different from the Prakruti Mandala made of Satva, Rajas and Tamas and well established in shrutis ‘In that Parama Vyoma which is imperishable’, ‘He who has the hue of Aditya and beyond Tamo loka w who has the hue of Aditya and beyond Tamo loka which is prakruti mandala’, ‘One who resides hich is prakruti mandala’, ‘One who resides in the world beyond the Rajo loka or prakruti mandala’, ‘He who is the ruler of the Supreme Heaven’ and so on.
+
+सविकारस्य  
+सविकारस्य प्रकृतितत्त्वस्य  
+प्रकृतितत्त्वस्य  
+प्रकृतितत्त्वस्य पुरुषस्य  
+पुरुषस्य  
+पुरुषस्य च सर्वावस्थस्य  
+सर्वावस्थस्य  
+सर्वावस्थस्य, , , , कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य आश्रयतया  
+आश्रयतया  
+आश्रयतया नभः  
+नभः  
+नभः स्पृशम्स्  
+पृशम्स्  
+पृशम् इति  
+इति  
+इति वचनात्  
+वचनात्  
+वचनात्, , , , - bec  
+
+bec because ause Bhagavan is addressed as
+
+Bhagavan is addressed as नभ  
+नभ  
+नभ: : : : स्पृशम्स्  
+पृशम्स्  
+पृशम् – as HE is the support of everything including the Reality  
+
+as HE is the support of everything including the Reality Page 37 of 89 [[P38]] of Matter which is ever changing and the individual selves existing in all states such as baddha, mukta or jagrat, svapna and so on.
+
+‘द्यावापृथिव्य  
+ोरिदमन्तद्य  
+ावापृथिव्य  
+ोरिदमन्तरंरंरंरं हि  
+हि  
+हि व्य  
+ाप्तम्व्य  
+ाप्तम्’ (11  
+
+’ (11 ’ (11-20)
+
+20)
+
+20) इति  
+इति  
+इति पूर्वोक्तत्वात्  
+पूर्वोक्तत्वात्  
+पूर्वोक्तत्वात् च – This is how it is because it was told  
+
+This is how it is because it was told earlier as ‘the entire space of dyuloka and prithivi loka is pervaded’.
+
+दीप्तम्  
+दीप्तम् अनेकवर्णं  
+अनेकवर्णं  
+अनेकवर्णं व्य  
+ात्ताननंव्य  
+ात्ताननं दीप्तविशालनेत्रं  
+दीप्तविशालनेत्रं  
+दीप्तविशालनेत्रं त्वां  
+त्वां  
+त्वां दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा - Having seen you who is radiant, are multi  
+
+Having seen you who is radiant, are multi Having seen you who is radiant, are multicoloured, have your mouth wide open, have broad eyes which are burning bright, having seen such form of yours
+
+प्रव्य  
+थितान्तरात्मा  
+थितान्तरात्मा – अत्यन्तभीतमना  
+अत्यन्तभीतमना  
+अत्यन्तभीतमना: : : : धृति  
+धृति  
+धृति न विन्दामि  
+विन्दामि  
+विन्दामि - देहस्य  
+देहस्य  
+देहस्य धारणं  
+धारणं  
+धारणं न लभे  
+लभे  
+लभे; ; ; ; मनसश्चे  
+न्द्रियाणां  
+मनसश्चे  
+न्द्रियाणां च शमं  
+शमं  
+शमं न लभे  
+लभे  
+लभे – I am  
+
+I am extremely scared inside and cannot support by body and do not have peace of mind and other organs also.
+
+विष्णो  
+विष्णो – व्य  
+ापिन्व्य  
+ापिन् । सर्वव्य  
+ापिनम्  
+सर्वव्य  
+ापिनम् अत्यद्भुतम्  
+अत्यद्भुतम्  
+अत्यद्भुतम् अतिघोरं  
+अतिघोरं  
+अतिघोरं च त्वां  
+त्वां  
+त्वां दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा प्रशिथिल  
+प्रशिथिल  
+प्रशिथिल-सर्वावयवो  
+सर्वावयवो  
+सर्वावयवो व्य  
+ाकुलेन्द्रियःव्य  
+ाकुलेन्द्रियः च भवामि  
+भवामि  
+इत्यर्थः  
+इत्यर्थः – Hey Vishno, the All Pervading, beholding you the pervading everything, of incomparable  
+
+Hey Vishno, the All Pervading, beholding you the pervading everything, of incomparable magnitude, most marvelous, most terrifying, all my limbs are weakened and organs are agitated. That is the meaning.
+
+नभ:स्पृशम् – Bhashya quotes several shruti pramanas which show that the words which are  
+synonymous with akasha mean paramapada. Here the word नभ: similarly means paramapada  
+
+and not the well known akasha or sky which is in prakruti mandala. It is also not like the word
+
+akasha which means मूलप्रकृति or primordial matter as used in Gargi vidya. Because this is the  
+
+abode for even the reality of matter which is ever changing. The same is told here also as
+
+इहैकस्थं जगत् कृत्स्नम् (11-7) and बहून्यदृष्टपूर्वाणि (11-6) etc. It is also told here that it pervades the well  
+known द्युलोक and पृथिवीलोक as द्यावापृथिव्य  
+ोरिदमन्तरं (11-20). So when this विश्वरूप which is told as  
+the support for everything such as प्रकृति, पुरुष etc. is said to touch नभस् it has to be taken to  
+mean touching परमपद. This also shows there is no पुनरुक्ति. So it can be known that this विश्वरूप  
+was pervading everything except नित्यविभूति.  
+
+Page 38 of 89
+
+[[P39]] प्रव्य  
+थितान्तरात्मा – Here the word अन्तरात्मा means मनस् or mind. With respect to अन्नमय, मनोमय is  
+deeper. And प्रव्य  
+थित does not indicate any attribute of चेतनस्वरूप. So bhashya is अत्यन्तभीतमना:.  
+The aspect of superimposing चेतनत्व on mind which is अचेतन indicates the greatness of fear.  
+Though विष्णुशब्द here is संज्ञामात्रपर – indicates name, it is more useful to interpret it according to  
+context and hence व्य  
+ापिन् is the bhashya.  
+अतिमात्रम् means महापरिमाणम्.
 </details>
 </details>
 
@@ -59,6 +613,18 @@ I am unable to find support, namely, I am unable to find support for the body. I
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/24_nabhaHspRshan.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.24॥ --,**नभःस्पृशं** द्युस्पर्शम् इत्यर्थः; **दीप्तं** प्रज्वलितम्; **अनेक-वर्णम्** अनेके वर्णाः  
+भयंकराः नानासंस्थानाः यस्मिन् त्वयि तं त्वाम् अनेक-वर्णम्; **व्यात्ताननं** व्यात्तानि विवृतानि आननानि मुखानि यस्मिन् त्वयि तं त्वां व्यात्ताननम्; **दीप्त-विशाल-नेत्रं** दीप्तानि प्रज्वलितानि विशालानि विस्तीर्णानि नेत्राणि  
+यस्मिन् त्वयि तं त्वां दीप्त-विशाल-नेत्रं **दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा**  
+प्रव्यथितः प्रभीतः अन्तरात्मा मनः  
+यस्य मम सः अहं प्रव्यथितान्तरात्मा  
+सन् **धृतिं धैर्यं न विन्दामि** न लभे **शमं च** उपशमनं मनस्तुष्टिं हे **विष्णो**॥  
+कस्मात् --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.24॥ --,**नभःस्पृशं** द्युस्पर्शम् इत्यर्थः; **दीप्तं** प्रज्वलितम्; **अनेकवर्णम्** अनेके वर्णाः भयंकराः नानासंस्थानाः यस्मिन् त्वयि तं त्वाम् अनेकवर्णम्; **व्यात्ताननं** व्यात्तानि विवृतानि आननानि मुखानि यस्मिन् त्वयि तं त्वां व्यात्ताननम्; **दीप्तविशालनेत्रं** दीप्तानि प्रज्वलितानि विशालानि विस्तीर्णानि नेत्राणि यस्मिन् त्वयि तं त्वां दीप्तविशालनेत्रं **दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा** प्रव्यथितः प्रभीतः अन्तरात्मा मनः यस्य मम सः अहं प्रव्यथितान्तरात्मा सन् **धृतिं धैर्यं न विन्दामि** न लभे **शमं च** उपशमनं मनस्तुष्टिं हे **विष्णो**॥ कस्मात् --,
@@ -95,40 +661,60 @@ steadiness; ca, and; samam, peace, calmness of mind. Why;
 
 <details><summary>नीलकण्ठः</summary>
 
-॥11.24॥ करालत्वप्रपञ्चनेन स्वव्यथामेवाह -- **नभ इति।** नभःस्पृशं
-व्योमव्यापिनम्। दीप्तमग्निवज्जाज्वल्यमानम्। व्यात्ताननं विस्तारितमुखम्।
-दीप्तविशालनेत्रं रक्तनेत्रमित्यर्थः। हि प्रत्यक्षं त्वा त्वां दृष्ट्वा
-प्रव्यथितान्तरात्मा प्रकर्षेण व्यथितचित्तो धृतिं धैर्यं न विन्दामि न लभे
-शमं च शान्तिं स्वास्थ्यं च न लभे हे विष्णो व्यापक; भयानकं त्वदाक्रान्तं
-देशं त्यक्त्वान्यत्र गन्तुमशक्यं तव व्यापकत्वादिति भावः।
+॥11.24॥ करालत्व-प्रपञ्चनेन स्व-व्यथामेवाह -- **नभ इति।** नभः-स्पृशं
+व्योम-व्यापिनम्।  
+दीप्तम् अग्निवज्जाज्वल्यमानम्।  
+व्यात्ताननं विस्तारित-मुखम्।
+दीप्त-विशाल-नेत्रं रक्त-नेत्रमित्य् अर्थः।  
+हि प्रत्यक्षं त्वा त्वां दृष्ट्वा
+प्रव्यथितान्तरात्मा प्रकर्षेण व्यथित-चित्तो धृतिं धैर्यं न विन्दामि न लभे
+शमं च शान्तिं स्वास्थ्यं च न लभे हे विष्णो व्यापक; भयानकं त्वद्-आक्रान्तं
+देशं त्यक्त्वान्यत्र गन्तुम् अशक्यं तव व्यापकत्वाद् इति भावः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.24॥ स्वव्यथायां कारणमाह -- नभ इति। नभःस्पृशं द्युस्पृशं; दीप्तं
+॥11.24॥ स्व-व्यथायां कारणम् आह -- नभ इति।  
+नभः-स्पृशं द्यु-स्पृशं; दीप्तं
 ज्वलितं; अनेके नाना भयंकरा वर्णा यस्मिन् तं; व्याक्तानि विवृतानि
 भयंकराणि मुखानि यस्मिन्तं प्रज्वलितानि विस्तीर्णानि नेत्राणि यस्मिन्तं;
-त्वां दृष्ट्वा प्रव्यथितश्चलितोऽन्तरात्मा मनो यस्य सोऽयं धैर्यं न लभे
-अतएव शमं मनस्तुष्टिं न लभे। व्यापनशीलता तव मया दृष्टाऽधुना
-द्रष्टुमसमर्थोऽस्मीति सूचयन्नाह हे विष्णो इति; व्यापनशीलस्त्वं मनोगतमपि
-जानासीति वा संबोधनाशयः।
+त्वां दृष्ट्वा प्रव्यथितश् चलितो ऽन्तरात्मा मनो यस्य सो ऽयं धैर्यं न लभे
+अतएव शमं मनस्तुष्टिं न लभे।  
+व्यापनशीलता तव मया दृष्टा ऽधुना
+द्रष्टुमसमर्थो ऽस्मीति सूचयन्नाह हे विष्णो  
+इति; व्यापनशीलस्त्वं मनोगतम् अपि
+जानासीति वा संबोध-नाशयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.24॥ भयानकत्वमेव प्रपञ्चयति -- नभःस्पृशमिति। न केवलं प्रव्यथित एवाहं
-त्वां दृष्ट्वा किंतु प्रव्यथितोऽन्तरात्मा मनो यस्य सोहं धृतिं धैर्यं
-देहेन्द्रियादिधारणसामर्थ्यं शमं च मनःप्रसादं न विन्दामि न लभे। हे
-विष्णो; त्वां कीदृशम्। नभःस्पृशमन्तरिक्षवव्यापिनं दीप्तं ज्वलितं
-अनेकवर्णं भयंकरनानासंस्थानयुक्तम् व्यात्ताननं विवृतमुखं दीप्तविशालनेत्रं
-प्रज्वलितविस्तीर्णचक्षुषं त्वां दृष्ट्वा हि एव प्रव्यथितान्तरात्माहं
+॥11.24॥ भयानकत्वम् एव प्रपञ्चयति -- नभः-स्पृशम् इति।  
+न केवलं प्रव्यथित एवाहं
+त्वां दृष्ट्वा किंतु प्रव्यथितो ऽन्तरात्मा मनो यस्य सोहं धृतिं धैर्यं
+देहेन्द्रियादि-धारण-सामर्थ्यं शमं च मनः-प्रसादं न विन्दामि न लभे।  
+हे
+विष्णो; त्वां कीदृशम्।  
+नभःस्पृशमन्तरिक्षव-व्यापिनं दीप्तं ज्वलितं
+अनेक-वर्णं भयं-कर-नाना-संस्थान-युक्तम् व्यात्ताननं विवृत-मुखं दीप्त-विशाल-नेत्रं
+प्रज्वलित-विस्तीर्ण-चक्षुषं त्वां दृष्ट्वा हि एव प्रव्यथितान्तरात्माहं
 धृतिं शमं च न विन्दामीत्यन्वयः।
 </details>
 
-
 <details><summary>रामरायः - २४</summary>
 
-नभःस्पृशमिति। हे विष्णो! नभःस्पृशं दीप्तमनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रं त्वां दृष्ट्वा प्रव्यथितान्तरात्मा सन् धृतिं शमं च न विन्दामि हि। ननु नभसः सर्वसंस्पृष्टत्वाद् व्यर्थं नभःस्पृशमिति विशेषणम् , क्षुद्राणामपि तथात्वाद्, अत आह— द्युस्पृशमिति। अन्तरिक्षलोकस्पृशमित्यर्थः। स्वर्गलोकस्पृशमिति वा। व्याप्तमहाकाशमिति यावत्। त्वद्रूपगताः नभोव्यापित्वव्यात्ताननत्वदीप्त- विशालनेत्रत्वदीप्तत्वानेकवर्णत्वरूपा धर्माः लोकत्रयस्य मम च प्रव्यथितत्वे कारणम्। एवं सर्वलोकभीतिकरत्वादेव एवंविधत्वद्दर्शनात् प्रव्यथितं मनो मे। भीते च मनसि कथं धैर्यशमयोरवस्थानम्? न कथमपीत्यर्थः॥२४॥
+नभःस्पृशम् इति।  
+हे विष्णो! नभःस्पृशं दीप्तम् अनेक-वर्णं व्यात्ताननं दीप्त-विशाल-नेत्रं त्वां दृष्ट्वा  
+प्रव्यथितान्तरात्मा सन् धृतिं शमं च न विन्दामि हि।  
+ननु नभसः सर्व-संस्पृष्टत्वाद् व्यर्थं नभःस्पृशम् इति विशेषणम् , क्षुद्राणाम् अपि  
+तथात्वाद्, अत आह— द्यु-स्पृशम् इति।  
+अन्तरिक्ष-लोकस्पृशमित्यर्थः।  
+स्वर्ग-लोक-स्पृशम् इति वा।  
+व्याप्त-महाकाशम् इति यावत्।  
+त्वद्-रूप-गताः नभोव्यापित्वव्यात्ताननत्वदीप्त-  
+विशाल-नेत्रत्वदीप्तत्वानेक-वर्णत्व-रूपा धर्माः  
+लोक-त्रयस्य मम च प्रव्यथितत्वे कारणम्।  
+एवं सर्व-लोक-भीतिकरत्वाद् एव एवं-विधत्वद्-दर्शनात् प्रव्यथितं मनो मे।  
+भीते च मनसि कथं धैर्य-शमयोर् अवस्थानम्? न कथम् अपीत्य्-अर्थः॥२४॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -138,8 +724,17 @@ On seeing Thee (Thy Form) touching the sky, blazing in many colours, with mouths
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-नभ इति । हे विष्णो ! नभो द्युलोकं स्पृशतीति नभःस्पृशम् । दीप्तं प्रज्वलितम् । अनेकवर्णा भयंकरा नानारूपा यस्मिन् तमनेकवर्णम् । व्यात्तानि विवृतान्याननानि यस्मिन् तं व्यात्ताननम् । दीप्तानि प्रज्वलितानि विशालानि च नेत्राणि यस्मिन् तं दीप्तविशालनेत्रम् । एवंरूपं त्वां दृष्ट्वा भीत्या प्रव्यथितो ऽन्तरात्मा मनो यस्य सो ऽहं प्रव्यथितान्तरात्मा धृतिं धैर्यं शमं तुष्टिं च न विन्दामि नोपलभ इत्यर्थः ।  
-दृश्यमाने ऽपि भगवद्रूपे धृतितुष्टयभावे हेत्वन्तरमाह—
+नभ इति ।  
+हे विष्णो ! नभो द्यु-लोकं स्पृशतीति नभः-स्पृशम् ।  
+दीप्तं प्रज्वलितम् ।  
+अनेक-वर्णा भयंकरा नानारूपा यस्मिन् तम् अनेक-वर्णम् ।  
+व्यात्तानि विवृतान्याननानि यस्मिन् तं व्यात्ताननम् ।  
+दीप्तानि प्रज्वलितानि विशालानि च नेत्राणि  
+यस्मिन् तं दीप्त-विशाल-नेत्रम् ।  
+एवं-रूपं त्वां दृष्ट्वा भीत्या प्रव्यथितो ऽन्तरात्मा मनो यस्य सो ऽहं प्रव्यथितान्तरात्मा  
+धृतिं धैर्यं शमं तुष्टिं च न विन्दामि नोपलभ इत्यर्थः ।  
+दृश्यमाने ऽपि भगवद्-रूपे धृति-तुष्टयभावे हेत्वन्तरमाह—
+</details>
 </details>
 </details>
 
@@ -338,3 +933,25 @@ Seeing you, O Vishnu! touching the skies, radiant, possessed of many hues, with 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P237]] SLOKAM 24  
+नभःस्पृशं दीप्तमनेकवर्णं  
+व्यात्ताननं दीप्तविशालनेत्रम्।  
+दृष्ट्वा हि त्वां प्रव्यथितान्तरात्मा  
+धृतिं न विन्दामि शमं च विष्णो॥  
+
+nabha: sprSam dIptam aneka varNam
+
+vyAttAnanam dIpta viSAla netram ।  
+
+drshTvA hi tvAm pravyathita antarAtmA
+
+dhrtim na vindAmi Samam ca vishNo ॥  
+Meaning:  
+
+Seeing You touching the sky fiery and of various hues wide opened mouth broad burning eyes my heart is full of fear and I do not find courage or peace, Oh Lord VishNu.
+
+Comments: Arjuna expresses his agitation and fear on seeing the cosmic form. The sight was something that could not be grasped by the mind and intellect and hence the fear of unknown creeps in. He felt that he was about to lose the concept of 'I' and 'I see' and it is terrifying. When Arjuna saw the Lord everywhere inside and outside him he was losing himself and felt a sense of insecurity. Hence he says that he does not find courage nor peace.
+</details>

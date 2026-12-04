@@ -16,9 +16,11 @@ title = "03 यो मामजमनादिम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यो मामजमनादिं च वेत्ति लोकमहेश्वरम्।  
 असम्मूढः स मर्त्येषु सर्वपापैः प्रमुच्यते॥10.3॥
+</details>
 </details>
 
 </div>
@@ -26,33 +28,950 @@ title = "03 यो मामजमनादिम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.3॥ न जायते इत्य् अजः; अनेन विकारिद्रव्याद् अचेतनात् तत्संसृष्टात् संसारिचेतनाच् च विसजातीयत्वम् उक्तं संसारिचेतनस्य हि कर्मकृताचित्संसर्गो जन्म।  
-        
-**अनादिम्** इत्य् अनेन पदेन आदिमतो ऽजान् मुक्तात्मनः विसजातीयत्वम् उक्तम्। मुक्तात्मनो ह्य् अजत्वम् आदिमत्; तस्य हेयसम्बन्धस्य पूर्ववृत्तत्वात् तदर्हता अस्ति; अतो ऽनादिम् इत्य् अनेन तदनर्हतया तत्प्रत्यनीकता उच्यतेनिरवद्यम् (श्वे॰ उ॰ 6।19) इत्यादिश्रुत्या च। एवं हेयसम्बन्धप्रत्यनीकस्वरूपतया तदनर्हं **मां लोकमहेश्वरं** लोकेश्वराणाम् अपि ईश्वरं **मर्त्येष्व् असम्मूढो यो वेत्ति** इतरसजातीयतया एकीकृत्य मोहः सम्मोहस् तद्रहितोऽसम्मूढः स मद्भक्त्युत्पत्तिविरोधिभिः सर्वैः **पापैः प्रमुच्यते।  
-        
-एतद् उक्तं भवति -- लोके मनुष्याणां राजा इतरमनुष्यसाजीतयः; केनचित् कर्मणा तदाधिपत्यं प्राप्तः; तथा देवानाम् अधिपतिर् अपि; तथा ब्रह्माण्डाधिपतिर् अपि इतरसंसारिसजातीयस् तस्यापि भावनात्रयान्तर्गतत्वात्यो ब्रह्माणं विदधाति (श्वे॰ उ॰ 6।18) इति श्रुतेश् च। तथा अन्ये अपि ये केचन अणिमाद्यैश्वर्यं प्राप्ताः। अयं तु लोकमहेश्वरः -- कार्यकारणावस्थाद् अचेतनाद् बद्धान् मुक्ताच् च चेतनाद् ईशितव्यात् सर्वस्मान् निखिलहेयप्रत्यनीकानवधिकातिशयासङ्ख्येयकल्याणैकतानतया नियमनैकस्वस्वभावतया च विसजातीय इति; इतरसजातीयतामोहरहितो यो मां वेत्ति स सर्वैः पापैः प्रमुच्यते इति। एवं स्वस्वभावानुसन्धानेन भक्त्युत्पत्तिविरोधिपापनिरसनं विरोधिनिरसनाद् एव अर्थतो भक्त्युत्पत्तिं च प्रतिपाद्य स्वैश्वर्यस्वकल्याणगुणगणप्रपञ्चानुसन्धानेन भक्तिवृद्धिप्रकारम् आह --**
+॥10.3॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.3॥ देवादिभिर् अप्य् अवेदनीयत्व-कथनस्य वक्ष्यमाणोपयोगं व्यञ्जयन् "**यो माम्**" इति श्लोकाभिप्रेतम् आह -- **तद् एतद्** इति।  
+"**यो वेत्ति**" इत्य् अनुवाद-रूपत्व-प्रतीताव् अप्य् अर्थतः फलानुवादेनोपाय-विधाने तात्पर्यम् इत्य् अभिप्रायेण **उपायम् आह** इत्य् उक्तम्।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+न जायते इत्य् **अजः**;  
+अनेन विकारि-द्रव्याद् अचेतनात् तत्-संसृष्टात् संसारि-चेतनाच् च विसजातीयत्वम् उक्तम्।  
+संसारि-चेतनस्य हि कर्म-कृताचित्-संसर्गो जन्म।
 
-॥10.3॥ देवादिभिरप्यवेदनीयत्वकथनस्य वक्ष्यमाणोपयोगं व्यञ्जयन्यो माम् इतिश्लोकाभिप्रेतमाह -- तदेतदिति। यो वेत्ति इत्यनुवादरूपत्वप्रतीतावप्यर्थतः फलानुवादेनोपायविधाने तात्पर्यमित्यभिप्रायेणउपायमाहेत्युक्तम्। अजशब्दस्य व्यवच्छेद्यप्रदर्शनाय व्युत्पत्तिं तावदाहन जायत इत्यज इति। विशेषणसामर्थ्यफलितां तदुचिताद्व्यवच्छेद्याद्व्यावृत्तिमाहअनेनेति। विकारिद्रव्यात्तत्संसृष्टादित्युभाभ्यां व्यवच्छेदयोग्यत्वं दर्शितम्। अजो नित्यः शाश्वतः \[कठो.1।2।18\] इत्यादिभिर्नित्यस्य जीवस्य कथमचित्संसर्गमात्रेणाजशब्दव्यवच्छेद्यत्वमित्यत्राहसंसारिचेतनस्येति। ईश्वरस्यापि सर्वशरीरतया,तत्तदचित्संसर्गस्य विद्यमानत्वात्तद्व्युदासायकर्मकृतेत्युक्तम्। मुक्तस्यापि स्वरूपानादित्वमस्ति ततः कथं व्यवच्छेद्यत्वमित्यत्राहमुक्तात्मनो ह्यजत्वमादिमदिति। अजत्ववेषेणानादित्वमिह विवक्षितम्। स्वरूपानाद्गित्वविवक्षायां तु पौनरुक्त्यमिति भावः। मुक्तदशायामचित्संसर्गो नास्ति; प्राचीनसंसर्गविवक्षायां बद्धादेर्व्यवच्छेदः स्यात् अतस्तदानीन्तनस्वरूपाद्व्यावृत्तिः कथमुक्ता स्यादित्यत्राह -- तस्येति। सहकारिसन्निधौ कुर्वत्स्वभावत्वं सहकार्यभावप्रयुक्तकार्याभाववत्त्वमपि हि योग्यतेत्यभिप्रायः। कालविशेषावच्छेदरहितनिरवद्यत्वविधायकश्रुत्या च अयमर्थसिद्ध इत्याह -- निरवद्यमिति। अन्वयार्थमाह -- एवमिति। देवैर्महर्षिभिश्च दुर्लभं ज्ञानं मन्दप्रज्ञेषु मर्त्येषु भाग्यवशात्कस्यचिज्जायत इति निर्धारणार्थत्वमुचितम्। उत्तरार्धे च फलनिर्देशेनासम्मूढमर्त्यशब्दयोः समुचितान्वयो नास्ति;यो मामेवमसम्मूढो जानाति पुरुषोत्तमम् \[15।19\] इति च वक्ष्यमाणच्छायाऽत्र युक्तेत्यभिप्रायेणमर्त्येष्वसम्मूढो यो वेत्तीत्युक्तम्। असम्मूढशब्दार्थं वक्तुमुपसर्गाभिप्रेतमर्थं व्यञ्जयति -- इतरेति। एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः। सोऽविकम्प्येन योगेन युज्यते नात्र संशयः \[10।7\] इत्यनन्तरमेव वक्ष्यमाणत्वादत्रापि तदुपयुक्तपापविमोक्ष एवाभिप्रेत इत्यभिप्रायेणमद्भक्त्युत्पत्तिविरोधिभिरित्युक्तम्।  
-        
-लोकमहेश्वरे परस्मिन् प्रतिपन्ने चाप्रतिपन्ने च न सम्मोहप्रसङ्गः येन तन्निषेधः स्यात्; कथं च ब्रह्मरुद्रसनकादिषु जीवत्सु परमपुरुषस्यैव लोकमहेश्वरत्वं कथं वा बद्धमुक्तविलक्षणत्वेऽपि नित्यसूरिवर्गाद्व्यवच्छेदः इत्यादिशङ्कायां सम्मोहोदयतदभावप्रकारौ विवृणोति -- एतदुक्तमिति। तत्तदधिपतीनामपि लोके तत्तत्सजातीयत्वदर्शनादत्रापि सामान्यतोऽवगते शङ्कावकाशः। मनुष्यदेवाधिपतिप्रभृतिवदण्डाधिपतिप्रभृतेरपि कर्मविशेषमूलपरिमितदेशकालविषयभगवत्सङ्कल्पाधीनैश्वर्ययोगितया भगवत एवोत्तरावधिरहितमैश्वर्यम्। लोकमहेश्वरशब्देन सर्वगोचरैश्वर्यस्य विवक्षितत्वादेव नित्यानामपि व्यवच्छदसिद्धिरिति भावः। सजातीयस्य कथमधिकत्वसिद्धिरित्यत्रोक्तङ्केनचित्कर्मणेति। कथं ब्रह्माण्डाधिपतेस्तदधीनस्वरूपस्थितिप्रवृत्तिभिरितरसंसारिभिः साजात्यमित्यत्राहतस्यापीति। कर्मभावनाब्रह्मभावनोभयभावनेति भावनात्रयम्। तेषामपि भावनात्रययोगादिकं भगवत्पराशरशौनकादिभिः प्रपञ्चितं यथा हिरण्यगर्भादीनुपक्रम्यअशुद्धास्ते समस्तास्तु देवाद्याः कर्मयोनयः \[वि.पु.6।7।7\] इतिआब्रह्मस्तम्बपर्यन्ता जगदन्तर्व्यवस्थिताः। प्राणिनः कर्मजनितसंसारवशवर्तिनः। यतस्ततो न ते ध्याने ध्यानिनामुपकारकाः इति। प्रतिबुद्धैरनुपास्यत्वं भगवदधीनत्वं च पञ्चम एव वेदे सुव्यक्तम्ब्रह्माणं शितिकण्ठं च याश्चान्या देवताः स्मृताः। प्रतिबुद्धा न सेवन्ते यस्मात्परिमितं फलम् \[म.भा.12।341।36\]एतौ द्वौ विबुधश्रेष्ठौ प्रसादक्रोधजौ स्मृतौ। तदादर्शितपन्थानौ सृष्टिसंहारकारकौ \[म.भा.12।341।19\] इत्यादिभिः। भावनात्रयान्वयेन सह हिरण्यगर्भस्य कार्यत्वादिसमुच्चयार्थः चशब्दः। सनकसनत्कुमाररुद्रादिब्रह्मकुमारवर्गमभिप्रेत्याहतथान्येऽपीति। अणिमादीति अणिमा महिमा च तथा लघिमा गरिमा वशित्वमैश्वर्यम्। प्राप्तिः प्राकाम्यं चेत्यष्टैश्वर्याणि योगयुक्तस्य \[ \] तानि च कर्माधीनभगवत्सङ्कल्पाधीनान्येव। रौद्रस्याणिमाद्यैश्वर्यस्य क्वचिदकृत्रिमत्वोक्तिरपि जन्मप्रभृतिसिद्धतामाह अन्यथामहादेवः सर्व(यज्ञे)मेधे महात्मा हुत्वाऽऽत्मानं देवदेवो बभूव \[म.भा.12।20।12\] इत्यादिभिर्विरोधात्। लोकशब्दो लोक्यत इति व्युत्त्पत्त्या सर्वसङ्ग्राहक इत्यभिप्रायेणाहकार्येति। निखिलेत्यादिकं महच्छब्दस्याभिप्रेतविवरणम्नियमनैकस्वभावतयेति ईश्वरशब्दस्य।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-10.3 He who exists 'without being born' at any particular time unlike other beings is 'unborn' in the sense of being eternal. For, this attribute denotes a unie state distinct in kind both from insentient things which are subject to modifications, and from the self in Its state of involvement in Samsara when It is united with insentient matter. In that state the birth of the self involved in matter is generated by Karma. The temr 'Anadi', or without beginning, is used to distinguish the state of the Lord, which is distinct in kind, from that of the liberated state which is birthless but can be said to have a beginning. For, to the liberated self, the state of liberation has a beginning, because, in regard to this, conjunction with matter which deserves to be abandoned, existed previously. Hence the term 'Anadi' implies that the Lord is without such conjunction and does not deserve the same description. The Sruti also says: 'Him who is stainless' (Sve. U., 4.19). Thus, he who is undeluded among the mortals understands Me as
-'the great Lord of the worlds,' as the Lord of the lords of the worlds.
-My nature is incompatible with association with evil which has to be given up. What is called 'delusion' is the wrong knowledge of taking Me as one among other entities of the same kind. To be bereft of this delusion is to be 'undeluded'. Such a person is released from all sins which stand against the rise of Bhakti to Me. The meaning is this: In this world, the king who rules over men is only like all those men. He has become a ruler by some good Karma. Such is not the case with the Lord of the gods (the Supreme Being). Even the lord of the cosmic egg
-(Brahma) is of the same class as other beings in Samsara, because he too is a created being coming within the threefold classification of beings according to the three innate tendencies for growth - namely Karma-bhavana, Brahma-bhavana and Ubhaya-bhavana. These three are described respectively as fitness to practise work alone, fitness to practise meditation alone and fitness to practise both together. Brahma comes under the third group. The Sruti also says, 'He who creates Brahma' (Sve. U., 6.18). The same is the case with all those who have acired the eight superhuman powers like becoming atomic etc. But I, the Supreme Being, is the great Lord of the worlds. He who is not subject to the delusion of regarding Me as of the same order as others, - such a person knows Me as distinct in kind from non-conscient matter in its states as cause and effect, from the self whether bound or free, and from everything else, on account of all of them being subject to My control. I am antagonistic to all that is evil and I am the sole centre of innumerable auspicious attributes, unsurpassed and incomparable. It is also My inherent nature to be the controller of everything. One who understands Me to be all this is released from every sin. Thus, after showing the annihilation, by meditation on His nature, of all evil impeding the rise of Bhakti, and also of the rise of devotion, through implication, by the destruction of such opposing factors, Sri Krsna now explains the way in which Bhakti develops by meditation on His sovereign power and on the multitude of His auspicious attributes:
+He who exists 'without being born' at any particular time unlike other beings is 'unborn' in the sense of being eternal. For, this attribute denotes a unie state distinct in kind both from insentient things which are subject to modifications, and from the self in Its state of involvement in Samsara when It is united with insentient matter. In that state the birth of the self involved in matter is generated by Karma.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अज-शब्दस्य व्यवच्छेद्य-प्रदर्शनाय व्युत्पत्तिं तावद् आह -- **न जायत इत्य् अज** इति।  
+विशेषण-सामर्थ्य-फलितां तद्-उचिताद् व्यवच्छेद्याद् व्यावृत्तिम् आह -- **अनेनेति**।  
+विकारि-द्रव्यात् तत्-संसृष्टाद् इत्य् उभाभ्यां व्यवच्छेद-योग्यत्वं दर्शितम्।
+
+"अजो नित्यः शाश्वतः" \[कठो.1।2।18\] इत्यादिभिर् नित्यस्य जीवस्य कथम् अचित्-संसर्ग-मात्रेणाज-शब्द-व्यवच्छेद्यत्वम् इत्य् अत्राह -- **संसारि-चेतनस्येति**।  
+ईश्वरस्यापि सर्व-शरीरतया तत्तद्-अचित्-संसर्गस्य विद्यमानत्वात् तद्-व्युदासाय **कर्म-कृतेत्य्** उक्तम्।
+</details>
+</details>
+
+**अनादिम्** इत्य् अनेन पदेन आदिमतो ऽजान् मुक्तात्मनो विसजातीयत्वम् उक्तम्।  
+मुक्तात्मनो ह्य् अजत्वम् आदिमत्;  
+तस्य हेय-सम्बन्धस्य पूर्व-वृत्तत्वात् तद्-अर्हतास्ति;  
+अतो **ऽनादिम्** इत्य् अनेन तद्-अनर्हतया तत्-प्रत्यनीकतोच्यते -- "निरवद्यम्" (श्वे॰ उ॰ 6।19) इत्यादि-श्रुत्या च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The temr 'Anadi', or without beginning, is used to distinguish the state of the Lord, which is distinct in kind, from that of the liberated state which is birthless but can be said to have a beginning. For, to the liberated self, the state of liberation has a beginning, because, in regard to this, conjunction with matter which deserves to be abandoned, existed previously. Hence the term 'Anadi' implies that the Lord is without such conjunction and does not deserve the same description. The Sruti also says: 'Him who is stainless' (Sve. U., 4.19).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मुक्तस्यापि स्वरूपानादित्वम् अस्ति, ततः कथं व्यवच्छेद्यत्वम् इत्य् अत्राह -- **मुक्तात्मनो ह्य् अजत्वम् आदिमद्** इति।  
+अजत्व-वेषेणानादित्वम् इह विवक्षितम्।  
+स्वरूपानादित्व-विवक्षायां तु पौनरुक्त्यम् इति भावः।
+
+मुक्त-दशायाम् अचित्-संसर्गो नास्ति; प्राचीन-संसर्ग-विवक्षायां बद्धादेर् व्यवच्छेदः स्यात्, अतः तदानीन्तन-स्वरूपाद् व्यावृत्तिः कथम् उक्ता स्याद् इत्य् अत्राह -- **तस्येति**।  
+सहकारि-सन्निधौ कुर्वत्-स्वभावत्वं सहकार्य्-अभाव-प्रयुक्त-कार्याभाववत्त्वम् अपि हि योग्यतेत्य् अभिप्रायः।
+
+काल-विशेषावच्छेद-रहित-निरवद्यत्व-विधायक-श्रुत्या च अयम् अर्थः सिद्ध इत्याह -- **निरवद्यम्** इति।
+</details>
+</details>
+
+एवं हेय-सम्बन्ध-प्रत्यनीक-स्वरूपतया तद्-अनर्हं **मां लोक-महेश्वरं** लोकेश्वराणाम् अपीश्वरं **मर्त्येष्व् असम्मूढो यो वेत्ति** --  
+इतर-सजातीयतयैकीकृत्य मोहः सम्मोहः; तद्-रहितो ऽसम्मूढः --  
+स मद्-भक्त्य्-उत्पत्ति-विरोधिभिः सर्वैः **पापैः प्रमुच्यते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, he who is undeluded among the mortals understands Me as 'the great Lord of the worlds,' as the Lord of the lords of the worlds. My nature is incompatible with association with evil which has to be given up. What is called 'delusion' is the wrong knowledge of taking Me as one among other entities of the same kind. To be bereft of this delusion is to be 'undeluded'. Such a person is released from all sins which stand against the rise of Bhakti to Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अन्वयार्थम् आह -- **एवम्** इति।  
+देवैर् महर्षिभिश्च दुर्लभं ज्ञानं मन्द-प्रज्ञेषु मर्त्येषु भाग्य-वशात् कस्यचिज् जायत इति निर्धारणार्थत्वम् उचितम्।  
+उत्तरार्धे च फल-निर्देशेनासम्मूढ-मर्त्य-शब्दयोः समुचितान्वयो नास्ति;
+
+> यो माम् एवम् असम्मूढो जानाति पुरुषोत्तमम् \[15।19\]
+
+इति च वक्ष्यमाण-च्छायाऽत्र युक्तेत्य् अभिप्रायेण **मर्त्येष्व् असम्मूढो यो वेत्तीत्य्** उक्तम्।
+
+असम्मूढ-शब्दार्थं वक्तुम् उपसर्गाभिप्रेतम् अर्थं व्यञ्जयति -- **इतरेति**।
+
+> एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः।  
+> सोऽविकम्प्येन योगेन युज्यते नात्र संशयः \[10।7\]
+
+इत्य् अनन्तरम् एव वक्ष्यमाणत्वाद् अत्रापि तद्-उपयुक्त-पाप-विमोक्ष एवाभिप्रेत इत्य् अभिप्रायेण **मद्-भक्त्य्-उत्पत्ति-विरोधिभिर्** इत्य् उक्तम्।
+</details>
+</details>
+
+एतद् उक्तं भवति -- लोके मनुष्याणां राजा इतर-मनुष्य-सजातीयः; केनचित् कर्मणा तद्-आधिपत्यं प्राप्तः;  
+तथा देवानाम् अधिपतिर् अपि;  
+तथा ब्रह्माण्डाधिपतिर् अपि इतर-संसारि-सजातीयस् तस्यापि भावना-त्रयान्तर्गतत्वात्, "यो ब्रह्माणं विदधाति" (श्वे॰ उ॰ 6।18) इति श्रुतेश् च।  
+तथान्ये ऽपि ये केचनाणिमाद्य्-ऐश्वर्यं प्राप्ताः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The meaning is this: In this world, the king who rules over men is only like all those men. He has become a ruler by some good Karma. Such is not the case with the Lord of the gods (the Supreme Being). Even the lord of the cosmic egg (Brahma) is of the same class as other beings in Samsara, because he too is a created being coming within the threefold classification of beings according to the three innate tendencies for growth - namely Karma-bhavana, Brahma-bhavana and Ubhaya-bhavana. These three are described respectively as fitness to practise work alone, fitness to practise meditation alone and fitness to practise both together. Brahma comes under the third group. The Sruti also says, 'He who creates Brahma' (Sve. U., 6.18). The same is the case with all those who have acired the eight superhuman powers like becoming atomic etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+लोक-महेश्वरे परस्मिन् प्रतिपन्ने चाप्रतिपन्ने च न सम्मोह-प्रसङ्गः, येन तन्-निषेधः स्यात्;  
+कथं च ब्रह्म-रुद्र-सनकादिषु जीवत्सु परम-पुरुषस्यैव लोक-महेश्वरत्वं,  
+कथं वा बद्ध-मुक्त-विलक्षणत्वे ऽपि नित्य-सूरि-वर्गाद् व्यवच्छेदः --  
+इत्यादि-शङ्कायां सम्मोहोदय-तदभाव-प्रकारौ विवृणोति -- **एतद् उक्तम्** इति।
+
+तत्तद्-अधिपतीनाम् अपि लोके तत्तत्-सजातीयत्व-दर्शनाद् अत्रापि सामान्यतो ऽवगते शङ्कावकाशः।  
+मनुष्य-देवाधिपति-प्रभृतिवद् अण्डाधिपति-प्रभृतेर् अपि कर्म-विशेष-मूल-परिमित-देश-काल-विषय-भगवत्-सङ्कल्पाधीनैश्वर्य-योगितया भगवत एवोत्तरावधि-रहितम् ऐश्वर्यम्।  
+लोक-महेश्वर-शब्देन सर्व-गोचरैश्वर्यस्य विवक्षितत्वाद् एव नित्यानाम् अपि व्यवच्छेद-सिद्धिरिति भावः।
+
+सजातीयस्य कथम् अधिकत्व-सिद्धिरित्य् अत्रोक्तं -- **केनचित् कर्मणेति**।  
+कथं ब्रह्माण्डाधिपतेस् तद्-अधीन-स्वरूप-स्थिति-प्रवृत्तिभिर् इतर-संसारिभिः साजात्यम् इत्य् अत्राह -- **तस्यापीति**।  
+कर्म-भावना--ब्रह्म-भावनोभय-भावनेति भावना-त्रयम्।
+
+तेषाम् अपि भावना-त्रय-योगादिकं भगवत्-पराशर-शौनकादिभिः प्रपञ्चितम्, यथा हिरण्यगर्भादीन् उपक्रम्य --
+
+> अशुद्धास् ते समस्तास् तु देवाद्याः कर्म-योनयः \[वि.पु.6।7।7\]
+
+इति,
+
+> आब्रह्म-स्तम्ब-पर्यन्ता जगद्-अन्तर्-व्यवस्थिताः।  
+> प्राणिनः कर्म-जनित-संसार-वश-वर्तिनः।  
+> यतस् ततो न ते ध्याने ध्यानिनाम् उपकारकाः
+
+इति।
+
+प्रतिबुद्धैर् अनुपास्यत्वं भगवद्-अधीनत्वं च पञ्चम एव वेदे सुव्यक्तम् --
+
+> ब्रह्माणं शितिकण्ठं च याश् चान्या देवताः स्मृताः।  
+> प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम् \[म.भा.12।341।36\]
+
+> एतौ द्वौ विबुध-श्रेष्ठौ प्रसाद-क्रोधजौ स्मृतौ।  
+> तद्-आदर्शित-पन्थानौ सृष्टि-संहार-कारकौ \[म.भा.12।341।19\]
+
+इत्यादिभिः।
+
+भावना-त्रयान्वयेन सह हिरण्यगर्भस्य कार्यत्वादि-समुच्चयार्थः च-शब्दः।  
+सनक-सनत्कुमार-रुद्रादि-ब्रह्मकुमार-वर्गम् अभिप्रेत्याह -- **तथान्ये ऽपीति**।
+
+**अणिमादीति** --
+
+> अणिमा महिमा च तथा लघिमा गरिमा वशित्वम् ऐश्वर्यम्।  
+> प्राप्तिः प्राकाम्यं चेत्य् अष्टैश्वर्याणि योग-युक्तस्य \[ \]
+
+तानि च कर्माधीन-भगवत्-सङ्कल्पाधीनान्य् एव।  
+रौद्रस्याणिमाद्य्-ऐश्वर्यस्य क्वचिद् अकृत्रिमत्वोक्तिर् अपि जन्म-प्रभृति-सिद्धताम् आह -- अन्यथा
+
+> महादेवः सर्व(यज्ञे)मेधे महात्मा हुत्वाऽऽत्मानं देव-देवो बभूव \[म.भा.12।20।12\]
+
+इत्यादिभिर् विरोधात्।
+</details>
+</details>
+
+अयं तु लोक-महेश्वरः -- कार्य-कारणावस्थाद् अचेतनाद् बद्धान् मुक्ताच् च चेतनाद् ईशितव्यात् सर्वस्मान्  
+निखिल-हेय-प्रत्यनीकानवधिकातिशयासङ्ख्येय-कल्याणैकतानतया नियमनैक-स्वभावतया च विसजातीय इति;  
+इतर-सजातीयता-मोह-रहितो यो मां वेत्ति, स सर्वैः पापैः प्रमुच्यते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+But I, the Supreme Being, is the great Lord of the worlds. He who is not subject to the delusion of regarding Me as of the same order as others, - such a person knows Me as distinct in kind from non-conscient matter in its states as cause and effect, from the self whether bound or free, and from everything else, on account of all of them being subject to My control. I am antagonistic to all that is evil and I am the sole centre of innumerable auspicious attributes, unsurpassed and incomparable. It is also My inherent nature to be the controller of everything. One who understands Me to be all this is released from every sin.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+लोक-शब्दो लोक्यत इति व्युत्पत्त्या सर्व-सङ्ग्राहक इत्य् अभिप्रायेणाह -- **कार्येति**।  
+**निखिलेत्यादिकं** महच्-छब्दस्याभिप्रेत-विवरणम्;  
+**नियमनैक-स्वभावतयेति** ईश्वर-शब्दस्य।
+</details>
+</details>
+
+एवं स्व-स्वभावानुसन्धानेन भक्त्य्-उत्पत्ति-विरोधि-पाप-निरसनं विरोधि-निरसनाद् एवार्थतो भक्त्य्-उत्पत्तिं च प्रतिपाद्य  
+स्वैश्वर्य--स्व-कल्याण-गुण-गण-प्रपञ्चानुसन्धानेन भक्ति-वृद्धि-प्रकारम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, after showing the annihilation, by meditation on His nature, of all evil impeding the rise of Bhakti, and also of the rise of devotion, through implication, by the destruction of such opposing factors, Sri Krsna now explains the way in which Bhakti develops by meditation on His sovereign power and on the multitude of His auspicious attributes:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Whoso knoweth Me as the Birthless, the Beginningless, the Great Kosmic Lord,—he, among mortals, is risen from ignorance, and he is delivered from all sins.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P5]] Sloka 10.3
+
+तदेतत्  
+तदेतत् देवाद्यचिन्त्य  
+देवाद्यचिन्त्य  
+देवाद्यचिन्त्य-स्वयाथात्म्यविषयज्ञानंस्  
+वयाथात्म्यविषयज्ञानंस्  
+वयाथात्म्यविषयज्ञानं भक्त्युत्पत्तिविरोधि  
+भक्त्युत्पत्तिविरोधि  
+भक्त्युत्पत्तिविरोधि-पापविमोचनोपायम्  
+पापविमोचनोपायम्  
+पापविमोचनोपायम् आह  
+आह  
+आह –  
+
+Bhagavan says that kn Bhagavan says that knowledge of HIS real nature which owledge of HIS real nature which owledge of HIS real nature which is beyond the grasp of is beyond the grasp of is beyond the grasp of even Gods is even Gods is the means to eliminate the sins which are obstructing the onset of Bhakti. It was told earlier that it is impossible for even Devas to know HIS real nature. Now how to acquire that knowledge and how one who has known Bhagavan gets liberated is going to be told.
+
+सर्वपापै: प्रमुच्यते – Because the fruit of acquiring that knowledge is told as getting rid of all sins that  
+
+are binding, it is to be understood that it is ordained as the means for the same.
+
+यो  
+यो मामजमनादिं  
+मामजमनादिं  
+मामजमनादिं च वेत्ति  
+वेत्ति  
+वेत्ति लोकमहेश्वरम्  
+लोकमहेश्वरम्  
+लोकमहेश्वरम् ।  
+असम्मूढः  
+असम्मूढः स मर्त्येषु  
+मर्त्येषु  
+मर्त्येषु सर्वपा  
+सर्वपा  
+सर्वपापैः  
+पैः  
+पैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते ।।।।।।।। 3 ॥  
+3 ॥  
+मर्त्येषु Among the mortals असम्मूढ: य: he who, not being deluded माम् अजम् अनादिं सर्वलोकमहेश्वरं च  
+वेत्ति knows ME as one who is without birth, without a beginning, and that I am the Supreme Lord  
+of all worlds being the support, the controller, ruler and master स: such a one सर्वपापै: प्रमुच्यते  
+
+would be released from all sins.
+
+न जायते  
+जायते  
+जायते इति  
+इति  
+इति अजः  
+अजः  
+अजः । अनेन  
+अनेन  
+अनेन विकारिद्रव्य  
+ाद्  
+विकारिद्रव्य  
+ाद् अचेतनात्  
+अचेतनात्  
+अचेतनात् तत्संसृष्टात्  
+तत्संसृष्टात्  
+तत्संसृष्टात् संसारिचेतनात्  
+संसारिचेतनात्  
+संसारिचेतनात् च विसजातीयत्वम्  
+विसजातीयत्वम्  
+विसजातीयत्वम् उक्तम्  
+उक्तम्  
+उक्तम् ।  
+संसारिचेतनस्य  
+संसारिचेतनस्य हि  
+हि  
+हि कर्मकृताचित्संसर्गो  
+कर्मकृताचित्संसर्गो  
+कर्मकृताचित्संसर्गो जन्म  
+जन्म  
+जन्म । अनादिम्  
+अनादिम्  
+अनादिम् इति  
+इति  
+इति अनेन  
+अनेन  
+अनेन पदेन  
+पदेन  
+पदेन आदिमतः  
+आदिमतः  
+आदिमतः अजात्  
+अजात्  
+अजात् मुक्तात्मनः  
+मुक्तात्मनः  
+मुक्तात्मनः विसजातीयत्वम्  
+विसजातीयत्वम्  
+उक्तम्  
+उक्तम् । मुक्तात्मनो  
+मुक्तात्मनो  
+मुक्तात्मनो हि  
+हि  
+हि अजत्वम्  
+अजत्वम्  
+अजत्वम् आदिमत्  
+आदिमत्  
+आदिमत्, , , , तस्य  
+तस्य  
+तस्य हेयसम्बन्धस्य  
+हेयसम्बन्धस्य  
+हेयसम्बन्धस्य पूर्ववृत्तत्वात्  
+पूर्ववृत्तत्वात्  
+पूर्ववृत्तत्वात् तदर्हता  
+तदर्हता  
+तदर्हता अस्ति  
+अस्ति  
+अस्ति । अतः  
+अतः  
+अतः अनादिम्  
+अनादिम्  
+अनादिम् इति  
+इति  
+इति अनेन  
+अनेन  
+तदनर्हतया  
+तदनर्हतया तत्प्रयनीकता  
+तत्प्रयनीकता  
+तत्प्रयनीकता उच्यते  
+उच्यते  
+उच्यते । 'निरवद्यम्  
+निरवद्यम्  
+निरवद्यम्' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ 6-19)  
+
+19)
+
+19) इत्यादि  
+इत्यादि  
+इत्यादि श्रुत्या  
+श्रुत्या  
+श्रुत्या च । एवं  
+एवं  
+एवं हेयसम्बन्ध  
+हेयसम्बन्ध  
+हेयसम्बन्ध प्रत्यनीक  
+प्रत्यनीक  
+प्रत्यनीक स्वरूपतयास्  
+वरूपतयास्  
+वरूपतया  
+तदनर्हं  
+तदनर्हं मां  
+मां  
+मां लोकमहेश्वरं  
+लोकमहेश्वरं  
+लोकमहेश्वरं - लोकेश्वराणाम्  
+लोकेश्वराणाम्  
+लोकेश्वराणाम् अपि  
+अपि  
+अपि ईश्वरं  
+ईश्वरं  
+ईश्वरं मर्त्येषु  
+मर्त्येषु  
+मर्त्येषु असंमूढो  
+असंमूढो  
+असंमूढो यो  
+यो  
+यो वेत्ति  
+वेत्ति  
+वेत्ति । इतरसजातीयतया  
+इतरसजातीयतया  
+इतरसजातीयतया एकीकृत्य  
+एकीकृत्य  
+एकीकृत्य मोहः  
+मोहः  
+मोहः संमोहः  
+संमोहः  
+संमोहः,  
+तद्रहितोऽसंमूढः  
+तद्रहितोऽसंमूढः, स मद्भक्त्युत्पत्तिविरोधिभिः  
+मद्भक्त्युत्पत्तिविरोधिभिः  
+मद्भक्त्युत्पत्तिविरोधिभिः सर्वैः  
+सर्वैः  
+सर्वैः पापैः  
+पापैः  
+पापैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते । एतद्  
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति - लोके  
+लोके  
+लोके मनुष्याणां  
+मनुष्याणां  
+मनुष्याणां राजा  
+राजा  
+इतरमनुष्य  
+इतरमनुष्यसजातीयः  
+सजातीयः  
+सजातीयः, , , , केनचित्  
+केनचित्  
+केनचित् कर्मणा  
+कर्मणा  
+कर्मणा तदाधिपत्यं  
+तदाधिपत्यं  
+तदाधिपत्यं प्राप्तः  
+प्राप्तः  
+प्राप्तः । तथा  
+तथा  
+तथा देवानाम्  
+देवानाम्  
+देवानाम् अधिपतिः  
+अधिपतिः  
+अधिपतिः अपि  
+अपि  
+अपि । तथा  
+तथा  
+तथा अण्डाधिपतिः  
+ण्डाधिपतिः  
+ण्डाधिपतिः अपि  
+अपि  
+इतरसंसारिसजातीयः  
+इतरसंसारिसजातीयः, तस्यापि  
+तस्यापि  
+तस्यापि भावनात्रयान्तर्गतत्वात्  
+भावनात्रयान्तर्गतत्वात्  
+भावनात्रयान्तर्गतत्वात्; '; '; '; 'यो  
+यो  
+यो ब्रह्माणंब्र  
+ह्माणंब्र  
+ह्माणं विदधाति  
+विदधाति  
+विदधाति' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 6-18)  
+
+18)
+
+18) इति  
+इति  
+इति श्रुतेः  
+श्रुतेः  
+श्रुतेः च । तथा  
+तथा  
+तथा अन्ये  
+अन्ये  
+अपि  
+अपि येयेयेये केचेन  
+केचेन  
+केचेन अणिमाद्यैश्वर्यं  
+अणिमाद्यैश्वर्यं  
+अणिमाद्यैश्वर्यं प्राप्ताः  
+प्राप्ताः  
+प्राप्ताः । अयं  
+अयं  
+अयं तुतुतुतु लोकमहेश्वरः  
+लोकमहेश्वरः  
+लोकमहेश्वरः - कार्यकारणावस्थाद्  
+कार्यकारणावस्थाद्  
+कार्यकारणावस्थाद् अचेतनाद्  
+अचेतनाद्  
+अचेतनाद् बद्धात्  
+बद्धात्  
+बद्धात् मुक्तात्  
+मुक्तात्  
+मुक्तात् च चेतनाद्  
+चेतनाद्  
+ईशितव्य  
+ात्  
+ात् सर्वस्मात्  
+सर्वस्मात्  
+सर्वस्मात् निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय  
+निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय  
+निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय-कल्या  
+कल्या  
+कल्याणगु  
+णगु  
+णगुणैकतानतया  
+णैकतानतया  
+णैकतानतया नियमनैक  
+नियमनैक  
+नियमनैक-स्वभावतयास्  
+वभावतयास्  
+वभावतया च  
+विसजातीय  
+विसजातीय इति  
+इति  
+इति, , , , इतरसजातीयतामोहरहितो  
+इतरसजातीयतामोहरहितो  
+इतरसजातीयतामोहरहितो यो  
+यो  
+यो मां  
+मां  
+मां वेत्ति  
+वेत्ति  
+वेत्ति, स सर्वैः  
+सर्वैः  
+सर्वैः पापैः  
+पापैः  
+पापैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते इति  
+इति  
+इति ।  
+
+Page 5 of 77
+
+[[P6]] न जायते  
+जायते  
+जायते इति  
+इति  
+इति अजः  
+अजः  
+अजः । अनेन  
+अनेन  
+अनेन विकारिद्रव्य  
+ाद्  
+विकारिद्रव्य  
+ाद् अचेतनात्  
+अचेतनात्  
+अचेतनात् तत्संसृष्टात्  
+तत्संसृष्टात्  
+तत्संसृष्टात् संसारिचेतनात्  
+संसारिचेतनात्  
+संसारिचेतनात् च विसजातीयत्वम्  
+विसजातीयत्वम्  
+विसजातीयत्वम् उक्तम्  
+उक्तम्  
+उक्तम् । । । ।  
+संसारिचेतनस्य  
+संसारिचेतनस्य हि  
+हि  
+हि कर्मकृताचित्संसर्गो  
+कर्मकृताचित्संसर्गो  
+कर्मकृताचित्संसर्गो जन्म  
+जन्म  
+जन्म – That which is not born is  
+
+That which is not born is
+
+That which is not born is अज  
+अज  
+अज. By this that fact that HE is  
+
+. By this that fact that HE is different and distinct from the nonsentient which undergo different and distinct from the nonsentient which undergoes modifications and from the bound es modifications and from the bound Self Self who who who is enjoined with matter. For a bound Self birth is nothing but association with matter is enjoined with matter. For a bound Self birth is nothing but association with matter due to karmas.
+
+अनादिम्  
+अनादिम् इति  
+इति  
+इति अनेन  
+अनेन  
+अनेन पदेन  
+पदेन  
+पदेन आदिमतः  
+आदिमतः  
+आदिमतः अजात्  
+अजात्  
+अजात् मुक्तात्मनः  
+मुक्तात्मनः  
+मुक्तात्मनः विसजातीयत्वम्  
+विसजातीयत्वम्  
+विसजातीयत्वम् उक्तम्  
+उक्तम्  
+उक्तम् । मुक्तात्मनो  
+मुक्तात्मनो  
+मुक्तात्मनो हि  
+हि  
+हि अजत्वम्  
+अजत्वम्  
+अजत्वम् आदिमत्  
+आदिमत्  
+आदिमत्, , , , तस्य  
+तस्य  
+हेय  
+हेयसम्बन्धस्य  
+सम्बन्धस्य  
+सम्बन्धस्य पूर्ववृत्तत्वात्  
+पूर्ववृत्तत्वात्  
+पूर्ववृत्तत्वात् तदर्हता  
+तदर्हता  
+तदर्हता अस्ति  
+अस्ति  
+अस्ति –And by the word  
+
+And by the word
+
+And by the word अनादि  
+अनादि  
+अनादि the fact that Bhagavan is different and  
+
+the fact that Bhagavan is different and distinct from the Liberated Self who is without birth but has a beginning distinct from the Liberated Self who is without birth but has a beginning is told is told is told. For a . For a
+
+. For a मुक्त  
+मुक्त  
+मुक्त or  
+
+or liberated self is
+
+liberated self is अज  
+अज  
+अज or unborn but has a beginning an  
+
+or unborn but has a beginning an or unborn but has a beginning and so is not d so is not
+
+d so is not अनादि  
+अनादि  
+अनादि. Prior to being liberated  
+
+. Prior to being liberated he was associated with matter and he was associated with matter and can be said to be having can be said to be having can be said to be having a beginning.
+
+a beginning.
+
+अतः  
+अतः अनादिम्  
+अनादिम्  
+अनादिम् इति  
+इति  
+इति अनेन  
+अनेन  
+अनेन तदनर्हतया  
+तदनर्हतया  
+तदनर्हतया तत्प्रयनीकता  
+तत्प्रयनीकता  
+तत्प्रयनीकता उच्यते  
+उच्यते  
+उच्यते । 'निरवद्यम्  
+निरवद्यम्  
+निरवद्यम्' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 6-19)  
+
+19)
+
+19) इत्यादि  
+इत्यादि  
+इत्यादि श्रुत्या  
+श्रुत्या  
+श्रुत्या च – So by the  
+
+So by the word
+
+word अनादि  
+अनादि  
+अनादि – beginningless,  
+
+beginningless, beginningless, the aspect of Bhagavan being opposed to having a beginning is the aspect of Bhagavan being opposed to having a beginning is meant as HE is
+
+meant as HE is अकर्मवश्य  
+अकर्मवश्य  
+अकर्मवश्य. This is also established by shruti pramanas such as ‘He is without  
+
+. This is also established by shruti pramanas such as ‘He is without defects’ etc.
+
+एवं  
+एवं हेयसम्बन्ध  
+हेयसम्बन्ध  
+हेयसम्बन्ध प्रत्यनीक  
+प्रत्यनीक  
+प्रत्यनीक स्वरूपतयास्  
+वरूपतयास्  
+वरूपतया तदनर्हं  
+तदनर्हं  
+तदनर्हं मां  
+मां  
+मां लोकमहेश्वरं  
+लोकमहेश्वरं  
+लोकमहेश्वरं - लोकेश्वराणाम्  
+लोकेश्वराणाम्  
+लोकेश्वराणाम् अपि  
+अपि  
+अपि ईश्वरं  
+ईश्वरं  
+ईश्वरं मर्त्येषु  
+र्त्येषु  
+र्त्येषु असंमूढो  
+असंमूढो  
+असंमूढो यो  
+यो  
+यो वेत्ति  
+वेत्ति  
+वेत्ति – Thus  
+
+Thus having a nature that is opposed to association with defect, having a nature that is opposed to association with defect, he he he among among among the mortals the mortals the mortals who is without who is without such such delusion knows ME as delusion knows ME as
+
+delusion knows ME as लोकमहेश्वर  
+लोकमहेश्वर  
+लोकमहेश्वर the Supreme Ruler of even the rulers of this world and  
+
+the Supreme Ruler of even the rulers of this world and without having any defect etc.
+
+इतर  
+इतरसजातीयतया  
+सजातीयतया  
+सजातीयतया एकीकृत्य  
+एकीकृत्य  
+एकीकृत्य मोहः  
+मोहः  
+मोहः संमोहः  
+संमोहः  
+संमोहः, , , , तद्रहितोऽसंमूढः  
+तद्रहितोऽसंमूढः  
+तद्रहितोऽसंमूढः, , , , स मद्भक्त्युत्पत्तिविरोधिभिः  
+मद्भक्त्युत्पत्तिविरोधिभिः  
+मद्भक्त्युत्पत्तिविरोधिभिः सर्वैः  
+सर्वैः  
+सर्वैः पापैः  
+पापैः  
+पापैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते – The  
+
+The meaning of
+
+meaning of संमोह  
+संमोह  
+संमोह is kowing ME as being of the same class as others, one who does not have  
+
+is kowing ME as being of the same class as others, one who does not have such perception is
+
+such perception is असंमूढ  
+असंमूढ  
+असंमूढ. Such a person would be released  
+
+. Such a person would be released . Such a person would be released from all sins that are obstructing the from all sins that are obstructing the rise of devotion or Bhakti.
+
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति - लोके  
+लोके  
+लोके मनुष्याणां  
+मनुष्याणां  
+मनुष्याणां राजा  
+राजा  
+राजा इतरमनुष्यसजातीयः  
+इतरमनुष्यसजातीयः  
+इतरमनुष्यसजातीयः, , , , केनचित्  
+केनचित्  
+केनचित् कर्मणा  
+कर्मणा  
+कर्मणा तदाधिपत्यं  
+तदाधिपत्यं  
+तदाधिपत्यं प्राप्तः  
+प्राप्तः  
+प्राप्तः – All  
+
+All All of of of th th thisisisis can be can be summarized thus: summarized thus: In this world the king who rules over men is of the same c In this world the king who rules over men is of the same c In this world the king who rules over men is of the same class as all other lass as all other men. Only he got such rulership due to some good karma.
+
+Page 6 of 77
+
+[[P7]] तथा  
+तथा देवानाम्  
+देवानाम्  
+देवानाम् अधिपतिः  
+अधिपतिः  
+अधिपतिः अपि  
+अपि  
+अपि । तथा  
+तथा  
+तथा अण्डाधिपतिः  
+अण्डाधिपतिः  
+अण्डाधिपतिः अपि  
+अपि  
+अपि इतरसंसारिसजातीयः  
+इतरसंसारिसजातीयः  
+इतरसंसारिसजातीयः, , , , तस्यापि  
+तस्यापि  
+तस्यापि भावनात्रयान्तर्गतत्वात्  
+भावनात्रयान्तर्गतत्वात्  
+भावनात्रयान्तर्गतत्वात्; '; '; '; 'यो  
+यो  
+यो ब्र  
+ह्माणंब्र  
+ह्माणं विदधाति  
+विदधाति  
+विदधाति' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 6-18)  
+
+18)
+
+18) इति  
+इति  
+इति श्रुतेः  
+श्रुतेः  
+श्रुतेः च – It is the same for the king o  
+
+It is the same for the king o It is the same for the king of Gods also. And also is the f Gods also. And also is the Lord of the Cosmic Egg. He is of the same class as other bound selves as he is also a
+
+Lord of the Cosmic Egg. He is of the same class as other bound selves as he is also a क्षेत्रज्ञ  
+क्षेत्रज्ञ  
+क्षेत्रज्ञ. He  
+
+. He is also subjected to the three
+
+is also subjected to the three भावना  
+भावना  
+भावनाs  
+
+s – tendencies namely tendencies namely
+
+tendencies namely कर्मभावना  
+कर्मभावना  
+कर्मभावना, , , , ब्रह्मभावनाब्र  
+ह्मभावनाब्र  
+ह्मभावना, , , , उभयभावना  
+उभयभावना  
+उभयभावना. These  
+
+. These are tendency to engage in wo are tendency to engage in work alone, tendency to engage in meditation alone, tendency to rk alone, tendency to engage in meditation alone, tendency to engage in work and meditation. Shruti also says ‘ engage in work and meditation. Shruti also says ‘He who creates Brahma first’. He who creates Brahma first’.
+
+तथा  
+तथा अन्ये  
+अन्ये  
+अन्ये अपि  
+अपि  
+अपि येयेयेये केचेन  
+केचेन  
+केचेन अणिमाद्यैश्वर्यं  
+अणिमाद्यैश्वर्यं  
+अणिमाद्यैश्वर्यं प्राप्ताः  
+प्राप्ताः  
+प्राप्ताः – In the same way some others have attained superhuman  
+
+In the same way some others have attained superhuman powers su powers such as ch as
+
+ch as अणिमा  
+अणिमा  
+अणिमा, , , , महिमा  
+महिमा  
+महिमा, , , , गरिमा  
+गरिमा  
+गरिमा, , , , लघिमा  
+लघिमा  
+लघिमा and so on.  
+
+and so on.
+
+अयं  
+अयं तुतुतुतु लोकमहेश्वरः  
+लोकमहेश्वरः  
+लोकमहेश्वरः - कार्यकारणावस्थाद्  
+कार्यकारणावस्थाद्  
+कार्यकारणावस्थाद् अचेतनाद्  
+अचेतनाद्  
+अचेतनाद् बद्धात्  
+बद्धात्  
+बद्धात् मुक्तात्  
+मुक्तात्  
+मुक्तात् च चेतनाद्  
+चेतनाद्  
+चेतनाद् ईशितव्य  
+ात्  
+ईशितव्य  
+ात् सर्वस्मात्  
+सर्वस्मात्  
+निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय  
+निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय-कल्याणगुणैकतानतया  
+कल्याणगुणैकतानतया  
+कल्याणगुणैकतानतया नियमनैक  
+नियमनैक  
+नियमनैक-स्वभावतयास्  
+वभावतयास्  
+वभावतया च विसजातीय  
+विसजातीय  
+विसजातीय इति  
+इति  
+इति, , , ,  
+इतरसजातीयतामोहरहितो  
+इतरसजातीयतामोहरहितो यो  
+यो  
+यो मां  
+मां  
+मां वेत्ति  
+वेत्ति  
+वेत्ति, , , , स सर्वैः  
+सर्वैः  
+सर्वैः पापैः  
+पापैः  
+पापैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते इति  
+इति  
+इति – But this one is the Supreme Lord of all  
+
+But this one is the Supreme Lord of all worlds worlds – is different and distinct from the non is different and distinct from the non is different and distinct from the non-sentient which exists in the states of cause and sentient which exists in the states of cause and effect (means it keeps undergoing modification), from the sentient bound and t effect (means it keeps undergoing modification), from the sentient bound and the liberated he liberated selves and from all that which is ruled over, due to having a nature that is opposed to everything defiling, being an abode to innumerable unparalleled auspicious qualities and being of the nature of controlling everything and so is distinct a nature of controlling everything and so is distinct and different from everything else nd different from everything else nd different from everything else – one who is one who is without this delusion of knowing ME as of the same class as others, such a one would be released from all evils.
+
+संसारिचेतनस्य कर्मकृत अचित्संसर्ग: - The individual selves are told to be अजोनित्य: शाश्वतोऽयं पुराण: - so  
+how can he be told to be not अज: is explained in bhashya thus. The अचित्संसर्ग is due to karma  
+and due to that he is said to be born etc. But ईश्वर being सर्वशरीरि – has everything as HIS body  
+and so is associated with प्रकृति also always – it is said to be अपृथक्सिद्धसम्बन्ध. The word कर्मकृत  
+shows the difference. The अचित्संसर्ग for Ishvara is not due to karma. And a mukta also has  
+अनादित्व by nature – स्वरूपत: - but there is beginning for his state of liberation. So that way he  
+also cannot be told as अनादि.  
+
+Such knowledge which is not possible for even Gods to acquire is possible for a very fortunate one among mortals due to some great meritorious deed is the bhaava. Page 7 of 77
+
+[[P8]] असंमूढ: स मर्त्येषु – The benefit of knowing thus is told in the latter half of the sloka and so these is  
+no proper connection to the words असंमूढ: and मर्त्येषु. That is explained in bhashya as मर्त्येषु  
+असंमूढ: यो वेत्ति inline with what is told later in 15th chapter as यो मामेवम् असंमूढो जानाति परमेश्वरम् (15-  
+
+19).
+
+सर्वपापै: प्रमुच्यते – The sins told here is to be taken to mean those that are obstructing the rise of  
+devotion only and not all the sins. This is as per what is going to be told here as एतां विभूति योगं च  
+मम यो वेत्ति तत्त्वत: । सोऽविकम्प्येन योगेन युज्यते नात्र संशय: (10-7). So that is commented as मद्भक्ति उत्पत्ति  
+विरोधिभि: पापै:.  
+एतद् उक्तं भवति - लोके मनुष्याणां राजा इतरमनुष्यसजातीयः, केनचित् कर्मणा तदाधिपत्यं प्राप्तः । तथा देवानाम्  
+अधिपतिः अपि । तथा अण्डाधिपतिः अपि इतरसंसारिसजातीयः, तस्यापि भावनात्रयान्तर्गतत्वात्; 'यो ब्रह्माणं विदधाति'  
+(श्वे. उ. 6-18) इति श्रुतेः च । तथा अन्ये अपि ये केचेन अणिमाद्यैश्वर्यं प्राप्ताः । अयं तु लोकमहेश्वरः - कार्यकारणावस्थाद्  
+अचेतनाद् बद्धात् मुक्तात् च चेतनाद् ईशितव्य  
+ात् सर्वस्मात् निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय-  
+कल्याणगुणैकतानतया नियमनैक-स्वभावतया च विसजातीय इति, इतरसजातीयतामोहरहितो यो मां वेत्ति, स सर्वैः पापैः  
+प्रमुच्यते इति ।  
+The word लोकमहेश्वरम् in sloka is explained as being unique to Bhagavan. How is that possible is  
+shown in the last part of bhashya starting with एतदुक्तं भवति. When ब्रह्म, रुद्र and others are present  
+as Lords of the world, how can लोकमहेश्वरम् indicate only Bhagavan is the doubt. And if परमपुरुष is  
+
+different and distinct from bound and liberated selves, how can he be told as different from
+
+नित्यs? Those who are eternally liberated and never had karma and so never came in contact  
+
+with matter due to karma. These are all explained here. In this world, the kinds are having other kings belonging to the same class. That way they do not belong to a unique class. And just like
+
+the rulers of men and gods, even the ruler of the cosmic egg, चतुर्मुख ब्रह्म gets his position only  
+due to the grace of the Lord as told – युगकोतिसहस्राणि विष्णुमाराध्य पद्मभू:. So their rulership is also  
+under the control of Bhagavan abd given to them by HIM due to their पुण्यविशेषs and their period  
+is also limited. So only Bhagavan has ऐश्वर्य which is endless and eternal. And the word  
+लोकमहेश्वरं indicates all ऐश्वर्यs that are known and hence includes nityas also who do not have  
+
+such powers as they also function acoording to Lord’s willing only. Page 8 of 77
+
+[[P9]] The साजात्य or being of same class – for अण्डाधिपतिs with other संसारिचेतनs is due to being  
+subjected to भावनात्रयs. It is said अशुद्धास्ते समस्तास्तु देवाद्या: कर्मयोनय: (वि. 6-7-77), आब्रह्मस्तम्बपर्यन्ता  
+जगदन्त्व्य  
+वस्थिता: । प्राणिन: कर्मजित संसारवशवर्तिन: । यतस्ततो न ते ध्यानेध्यानिनामुपकारका: (वि.ध. 104-22).  
+So they are not objects of meditation for mumukshus. That is told as ब्रह्माणं शितिकण्ठं च याश्च  
+ान्या:  
+देवता: स्मृता: । प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम् । (भा. मो. 350-36).  
+And even superhuman powers such as अणिमा, महिमा etc are attained by Bhagavan’s willing  
+
+according to one’s karmas.
 </details>
 </details>
 
@@ -61,6 +980,18 @@ My nature is incompatible with association with evil which has to be given up. W
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/03_yo_mAmajamanAdim.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥10.3॥ --,**यः माम् अजम् अनादिं** च; यस्मात् अहम् आदिः  
+देवानां महर्षीणां च; न मम अन्यः आदिः विद्यते  
+अतः अहम् अजः अनादिश् च अनादित्वम् अजत्वे हेतुः;  
+तं माम् अजम् अनादिं च यः **वेत्ति** विजानाति **  
+लोक-महेश्वरं** लोकानां महान्तम् ईश्वरं तुरीयम् अज्ञान तत्-कार्य-वर्जितम् **असंमूढः** संमोह-वर्जितः **सः मर्त्येषु** मनुष्येषु; **  
+सर्व-पापैः** सर्वैः पापैः मति-पूर्वामतिपूर्व-कृतैः **प्रमुच्यते** प्रमोक्ष्यते॥  
+इतश्चाहं महेश्वरो लोकानाम् --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥10.3॥ --,**यः माम् अजम् अनादिं** च; यस्मात् अहम् आदिः देवानां महर्षीणां च; न मम अन्यः आदिः विद्यते अतः अहम् अजः अनादिश्च अनादित्वम् अजत्वे हेतुः; तं माम् अजम् अनादिं च यः **वेत्ति** विजानाति **लोकमहेश्वरं** लोकानां महान्तम् ईश्वरं तुरीयम् अज्ञानतत्कार्यवर्जितम् **असंमूढः** संमोहवर्जितः **सः मर्त्येषु** मनुष्येषु; **सर्वपापैः** सर्वैः पापैः मतिपूर्वामतिपूर्वकृतैः **प्रमुच्यते** प्रमोक्ष्यते॥ इतश्चाहं महेश्वरो लोकानाम् --,
@@ -101,54 +1032,124 @@ Lord of the worlds:'
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.3॥ कस्तर्हि त्वां वेत्तीत्यत आह -- **य इति।** योऽसंमूढः स मां
-वेत्ति। स एव सर्वपापैः प्रमुच्यत इति संबन्धः।
-जडाजडयोर्बुद्ध्यात्मनोरेकीभावेनान्योन्याध्यासलक्षणेन मूढः
-संमूढस्तद्विपरीतोऽसंमूढस्तत्त्वज्ञानेन बाधिताध्यासः स
-एवात्मवित्त्वादितरस्य जनिमनुभवन् मां प्रत्यगात्मानं लोकमहेश्वरमनादिं
-आदिः कारणं तच्छून्यमतएवाजमजातं वेत्ति स सर्वैः कृतैः क्रियमाणैर्वा पापैः
+॥10.3॥ कस् तर्हि त्वां वेत्तीत्यत आह -- **य इति।** योऽसंमूढः स मां
+वेत्ति।  
+स एव सर्व-पापैः प्रमुच्यत इति संबन्धः।
+जडा-जडयोर् बुद्ध्य्-आत्मनोरेकीभावेन  
+अन्योन्याध्यास-लक्षणेन मूढः
+संमूढस् तद् विपरीतो ऽसंमूढस् तत्त्व-ज्ञानेन बाधिताध्यासः स
+एवात्म-वित्त्वादितरस्य जनिमनुभवन् मां प्रत्यग्-आत्मानं लोक-महेश्वरमनादिं
+आदिः कारणं तच्छून्यमतए वाजमजातं वेत्ति  
+स सर्वैः कृतैः क्रियमाणैर् वा पापैः
 प्रमुच्यते मर्त्येषु मध्ये।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥10.3॥ अजत्वेन सर्वभूतमहेश्वरत्वेन च मज्ज्ञानं केषांचिदसंमूढानां
+॥10.3॥ अजत्वेन सर्व-भूत-महेश्वरत्वेन च मज्-ज्ञानं केषांचिद्–असंमूढानां
 सुरादीनां भवति तु एतावानीश्वर प्रभावः इदं परमेश्वरस्य
-जन्मेत्यतस्तावज्ज्ञानेन केवलं सर्वपापैः प्रमुच्यन्ते नतु प्रभववर्णने
-शक्ता भवन्तीत्यतः स्वप्रभवमहमेव वक्ष्यामीत्यभिप्रायेणाह -- य इति। यो
-मानीश्वरं सर्वकारणं कारणवर्जितमतएवाजमुत्पत्तिरहितं लोकानां महान्तमीश्वरं
-निरति शयैस्वर्यवन्तं वेत्ति परमात्मानादित्वेनाजः सर्वलोकमहेश्वर इति यो
-जानाति स मर्त्येषु असंमूढः। संमोहो नाम देहेन्द्रियादिविलक्षण
-ईश्वरादिभिन्नोऽकर्ताऽभोक्ता चाहमिति स्वस्वरुपास्फुरणं तेन मत्कृपया रहितः
-सर्वैः ज्ञाताज्ञातै संचितक्रियमाणैः
-प्रकर्षेणाविद्यानिवृत्तिपूर्वकमुच्यते।
+जन्मेत्यतस्तावज् ज्ञानेन केवलं सर्वपापैः प्रमुच्यन्ते न तु प्रभव-वर्णने
+शक्ता भवन्तीत्यतः स्व-प्रभवम् अहम् एव वक्ष्यामीत्यभिप्रायेणाह -- य इति।  
+यो
+मानीश्वरं सर्व-कारणं कारण-वर्जितमतए वाजम् उत्पत्ति-रहितं लोकानां महान्तम् ईश्वरं
+निरति शयैस्वर्यवन्तं वेत्ति परमात्मानादित्वेन  
+अजः सर्व-लोक-महेश्वर इति यो
+जानाति स मर्त्येषु असंमूढः।  
+संमोहो नाम देहेन्द्रियादि-विलक्षण
+ईश्वरादि-भिन्नो ऽकर्ताऽभोक्ता चाहमिति  
+स्व-स्वरुपास्फुरणं तेन मत्-कृपया रहितः
+सर्वैः ज्ञाताज्ञातै संचित-क्रियमाणैः
+प्रकर्षेणाविद्या-निवृत्ति-पूर्वकमुच्यते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.3॥ महाफलत्वाच्च कश्चिदेव भगवतः प्रभावं वेत्तीत्याह --
-सर्वकारणत्वान्न विद्यते आदिः कारणं यस्य तमनादिं अनादित्वादजं जन्मशून्यं
-लोकानां महान्तमीश्वरं च मां यो वेत्ति स मर्त्येषु मनुष्येषु मध्ये
-असंमूढः सन्मोहवर्जितः सर्वैः पापैर्मतिपूर्वकृतैरपि प्रमुच्यते प्रकर्षेण
-कारणोच्छेदात्तत्संस्काराभावरूपेण मुच्यते मुक्तो भवति।
+॥10.3॥ महा-फलत्वाच् च कश्चिद् एव भगवतः प्रभावं वेत्तीत्याह --
+सर्व-कारणत्वान्न विद्यते आदिः कारणं यस्य तमनादिं अनादित्वाद् अजं जन्म-शून्यं
+लोकानां महान्तम् ईश्वरं च मां यो वेत्ति  
+स मर्त्येषु मनुष्येषु मध्ये
+असंमूढः सन्मोह-वर्जितः सर्वैः पापैर् मतिपूर्व-कृतैर् अपि प्रमुच्यते प्रकर्षेण
+कारणोच्छेदात् तत्-संस्काराभाव-रूपेण मुच्यते मुक्तो भवति।
 </details>
-
 
 <details><summary>रामरायः - ३</summary>
 
-य इति। ननु देवानां महर्षीणां च त्वमादिर्भवसि, तव पुनः क आदिः? अत आह— य इति। अहमेव सर्वस्य जगत आदिः, न मम कोऽप्यादिः। अन्यथा तस्याप्यन्य आदिरित्यनवस्थादोषापत्तेः। एवमनादित्वादेव अहमजः जन्मरहितः उत्पादकाभावेनोत्पत्त्य- भावात्। एवम् अजत्वेनाकार्यत्वादेव अनन्याधीनस्थितिकोऽहम्। कार्यं हि कारणाधीनस्थितिकम्। ततः स्वतन्त्रत्वाद् अहं सर्वलोक- महेश्वरो यस्यान्य ईश्वरो नास्ति स महेश्वरः, यथा महाराजः। य एवम्भूतं माम् [^१_४९४]असम्मोहः ईश्वरो मत्तोऽन्यः इत्याकारकमोहरहितः सन् वेत्ति स्वात्मत्वेन जानाति, मर्त्येषु मध्ये स एव विद्वान् सर्वपापैः प्रमुच्यते। ज्ञानानन्तरभावित्वात् पापप्रहाणस्याह— प्रमोक्ष्यत इति। पापपदम् उपलक्षणं पुण्यानामपि। तेषामपि बन्धकत्वेन पापत्वात् पापशब्दवाच्यत्वमिति वा। ततश्च संसारान्मोक्ष्यत इत्यर्थः। ‘तद्विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्युपैती’ति श्रुतेः।  
+य इति।  
+ननु देवानां महर्षीणां च त्वम् आदिर् भवसि,  
+तव पुनः क आदिः? अत आह— य इति।  
+अहम् एव सर्वस्य जगत आदिः, न मम को ऽप्यादिः।  
+अन्यथा तस्याप्यन्य आदिर् इत्य् अनवस्था-दोषापत्तेः।  
+एवम् अनादित्वाद् एव अहम् अजः जन्म-रहितः उत्पादकाभावेनोत्पत्त्य- भावात्।  
+एवम् अजत्वेनाकार्यत्वाद् एव अनन्याधीनस्थितिको ऽहम्।  
+कार्यं हि कारणाधीन-स्थितिकम्।  
+ततः स्व-तन्त्रत्वाद् अहं सर्वलोक- महेश्वरो यस्यान्य ईश्वरो नास्ति स महेश्वरः, यथा महाराजः।  
+य एवम्-भूतं माम् [^१_४९४]असम्मोहः ईश्वरो मत्तो ऽन्यः इत्य्-आकारक-मोह-रहितः सन् वेत्ति  
+स्वात्मत्वेन जानाति, मर्त्येषु मध्ये  
+स एव विद्वान् सर्व-पापैः प्रमुच्यते।  
+ज्ञानानन्तर् अभावित्वात् पापप्रहाणस्याह— प्रमोक्ष्यत इति।  
+पाप-पदम् उपलक्षणं पुण्यानाम् अपि।  
+तेषामपि बन्धकत्वेन पापत्वात् पाप-शब्द-वाच्यत्वम् इति वा।  
+ततश् च संसारान् मोक्ष्यत इत्य् अर्थः।  
+‘तद् विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्युपैती’ति श्रुतेः।  
 
-न चात्र भिन्नेश्वरज्ञानादेव पुंसां पापक्षयो भविष्यतीति कथमभिन्नेश्वरज्ञानमवतारितं त्वयेति वाच्यम् ; ईश्वरतत्त्वज्ञानादेव पाप- क्षयः, न त्वीश्वरभ्रान्तिज्ञानादिति सिद्धान्तात्। ईश्वरतत्त्वस्य च जीवाभिन्नत्वेन भिन्नेश्वरज्ञानस्य भ्रान्तिज्ञानत्वेन पापनिवर्तनाक्षमत्वात्। प्रत्युत पापस्यैव वर्धकत्वात्। जीवरूपेण वर्तमानस्येश्वरस्य नित्यस्याजस्य जन्ममृत्युप्रमुखविकारसम्पादनस्य दोषावहत्वात्। न च कथमीश्वरस्य जीवरूपत्वमिति वाच्यम् ; ‘तत्सृष्ट्वा। तदेवानुप्राविशत्’ ‘ईश्वरो जीवकलया प्रविष्टो भगवानिति’ ‘ममैवांशो जीवलोके जीवभूतः सनातनः’ इति, ‘भगवानेक एवैष सर्वक्षेत्रेष्ववस्थितः। अमुष्य दुर्भगत्वं वा क्लेशो वा कर्मभिः कुतः’ इत्येवमादि- श्रुतिस्मृतिपुराणप्रामाण्यात्। न च मायावच्छिन्नस्येश्वरस्य कथं बुद्ध्यवच्छिन्नजीवत्वमिति वाच्यम् ; यदेव चैतन्यं मायावच्छिन्नं तदेव बुद्ध्यवच्छिन्नम्। चैतन्यस्यैकत्वादितीश्वरस्यैव जीवत्वोपपत्तेः। यथा महाकाशस्यैव घटाकाशत्वोपपत्तिः। एवमीश्वरस्यैव जीवत्वाद् ‘अजो नित्यः शाश्वतः’ इतीश्वरधर्माणामजत्वनित्यत्वादीनां जीवे प्रसञ्जनं प्राक् कृतमिहैव ग्रन्थे। न चाजत्वादीनामीश्वरधर्मत्वे विवदितव्यम् , ‘यो मामजमनादिं च’ इतीहैवोक्तत्वात्। न च - ईश्वरवज्जीवः अजो नित्यश्चेत्येतावन्मात्रेण कथं जीवेश्वराभेदः? किञ्चिज्ज्ञत्वसर्वज्ञत्वादिबहुवैलक्षण्यसत्त्वादिति - वाच्यम् ; किञ्चिज्ज्ञत्वादीनामाध्यासिकधर्मत्वात्। अविक्रिये निर्धर्मके बोधरूपे आत्मनि किञ्चिज्ज्ञत्वादिविक्रियाऽयोगात् , जीवस्याप्यविक्रियात्मत्वस्य प्रागेवोक्तत्वात्। तस्माज्जीवाभिन्नेश्वरज्ञानमेव यथार्थज्ञानत्वेन पापनिवर्तनक्षमं पुंसामिति स्थितम्। 
+न चात्र भिन्नेश्वर-ज्ञानाद् एव पुंसां पाप-क्षयो भविष्यतीति  
+कथम् अभिन्नेश्वर-ज्ञानम् अवतारितं त्वयेति वाच्यम् ; ईश्वर-तत्त्व-ज्ञानाद् एव पाप- क्षयः,  
+न त्वीश्वर-भ्रान्ति-ज्ञानाद् इति सिद्धान्तात्।  
+ईश्वर-तत्त्वस्य च जीवाभिन्नत्वेन भिन्नेश्वर-ज्ञानस्य भ्रान्ति-ज्ञानत्वेन पाप-निवर्तना-क्षमत्वात्।  
+प्रत्युत पापस्यैव वर्धकत्वात्।  
+जीव-रूपेण वर्तमानस्येश्वरस्य नित्यस्याजस्य जन्म-मृत्युप्रमुख-विकार-सम्पादनस्य दोषावहत्वात्।  
+न च कथम् ईश्वरस्य जीव-रूपत्वम् इति वाच्यम् ; ‘तत्सृष्ट्वा।  
+तदेवानुप्राविशत्’ ‘ईश्वरो जीवकलया प्रविष्टो भगवान् इति’ ‘ममैवांशो  
+जीवलोके जीव-भूतः सनातनः’ इति, ‘भगवान् एक एवैष सर्व-क्षेत्रेष्व् अवस्थितः।  
+अमुष्य दुर्भगत्वं वा क्लेशो वा कर्मभिः कुतः’ इत्येवमादि-  
+श्रुति-स्मृति-पुराण-प्रामाण्यात्।  
+न च मायावच्छिन्नस्येश्वरस्य कथं बुद्ध्य्-अवच्छिन्न-जीवत्वम् इति वाच्यम् ; यद् एव चैतन्यं मायावच्छिन्नं तद् एव बुद्ध्य्-अवच्छिन्नम्।  
+चैतन्यस्यैकत्वादितीश्वरस्यैव जीवत्वोपपत्तेः।  
+यथा महाकाशस्यैव घटाकाशत्वोपपत्तिः।  
+एवम् ईश्वरस्यैव जीवत्वाद् ‘अजो नित्यः शाश्वतः’ इतीश्वर-धर्माणाम् अजत्व-नित्यत्वादीनां जीवे प्रसञ्जनं प्राक् कृतम् इहैव ग्रन्थे।  
+न चाजत्वादीनाम् ईश्वर-धर्मत्वे विवदितव्यम् , ‘यो माम-जमनादिं च’ इतीहैवोक्तत्वात्।  
+न च - ईश्वरवज्-जीवः अजो नित्यश् चेत्येतावन्-मात्रेण कथं जीवेश्वरा-भेदः?  
+किञ्चिज् ज्ञत्व–सर्वज्ञत्वादि-बहु-वैलक्षण्य-सत्त्वाद् इति - वाच्यम् ; किञ्चिज्ज्ञत्वादीनाम् आध्यासिक-धर्मत्वात्।  
+अविक्रिये निर्धर्मके बोध-रूपे आत्मनि किञ्चिज्ज्ञत्वादि-विक्रिया-ऽयोगात् , जीवस्याप्यविक्रियात्मत्वस्य प्राग् एवोक्तत्वात्।  
+तस्माज्जीवाभिन्नेश्वर-ज्ञानम् एव यथार्थ-ज्ञानत्वेन  
+पाप-निवर्तन-क्षमं पुंसाम् इति स्थितम्। 
 
 [^१_४९४]: ‘असम्मोहः’ इति रा.पा. भाति। 
 
 [[४९४]]
 
-अत एवोक्तं श्रुत्या`—`‘अथ योऽन्यां देवतामुपास्ते अन्योऽसावन्योऽहमस्मीति न स वेद यथा पशु’रिति, ‘योऽन्यथा सन्तमात्मानम् अन्यथा प्रतिपद्यते। किं तेन न कृतं पापं चोरेणात्मापहारिणा’ इति भारतेन च। तस्माद् भिन्नेश्वरज्ञानिन आत्मानं यथावन्नैव विदन्ति। प्रत्युतान्यथैव विदन्तीति पापकारिण एव ते, न तु निष्पापाः। तथा च पापैः प्रमुच्यत इति लिङ्गाच्च जीवाभिन्नेश्वरज्ञानमेवेह विवक्षितमिति ज्ञायते। 
+अत एवोक्तं श्रुत्या`—`‘अथ योऽन्यां देवताम् उपास्ते  
+अन्योऽसावन्यो ऽहमस्मीति न स वेद यथा पशु’रिति, ‘योऽन्यथा सन्तम् आत्मानम् अन्यथा प्रतिपद्यते।  
+किं तेन न कृतं पापं चोरेणात्मापहारिणा’ इति भारतेन च।  
+तस्माद् भिन्नेश्वर-ज्ञानिन आत्मानं यथावन् नैव विदन्ति।  
+प्रत्युतान् यथैव विदन्तीति पापकारिण एव ते, न तु निष्पापाः।  
+तथा च पापैः प्रमुच्यत इति लिङ्गाच् च जीवाभिन्नेश्वर-ज्ञानम् एवेह विवक्षितम् इति ज्ञायते। 
 
-ननु इन्द्रादयो जीवाः सादय इति पूर्वश्लोकेनोक्त्वा, इह अहमेवानादिरिति ईश्वरस्यानादित्वं चोक्त्वा कथं जीवेश्वराभेदः प्रतिपाद्यतेऽनुन्मत्तेन व्यासेनेति चेत् , मैवं वादीः, देहादिसङ्घातदृष्ट्या देवादीनां सादित्वं पूर्वमुक्तम् , तद्विलक्षणस्यात्मनस्त्वीश्वराभेद इहोच्यत इत्यदोषात्। देहादिसङ्घातविलक्षणः सच्चिदानन्द आत्मैव हीश्वरो नित्योऽजश्च। न ह्यात्मनोऽन्यः कश्चिदीश्वरो नामास्ति। 
+ननु इन्द्रादयो जीवाः सादय इति पूर्वश्लोकेनोक्त्वा,  
+इह अहमेवानादिर् इति ईश्वरस्यानादित्वं चोक्त्वा  
+कथं जीवेश्वराभेदः प्रतिपाद्यते ऽनुन्मत्तेन व्यासेनेति चेत् , मैवं वादीः, देहादि-सङ्घात-दृष्ट्या देवादीनां सादित्वं पूर्वम् उक्तम् , तद् विलक्षणस्यात्मनस्त्व् ईश्वराभेद इहोच्यत इत्यदोषात्।  
+देहादि-सङ्घात-विलक्षणः सच्चिदानन्द आत्मैव हीश्वरो नित्योऽजश्च।  
+न ह्यात्मनो ऽन्यः कश्चिद् ईश्वरो नामास्ति। 
 
-यत्तु रामानुजः— चेतनान्तरसजातीयो भगवान् इत्याकारकमोहरहितः सन् यो मां चिदचिद्विलक्षणतया निखिलहेय- प्रत्यनीकानन्तकल्याणगुणनिलयं कर्मकृताचित्संसर्गरूपजन्मरहितत्वेन बद्धजीवविलक्षणम् आदिमदजत्ववतो मुक्तात्मनश्च विलक्षणम् अजमनादिमीश्वरं जानाति स सर्वपापैः प्रमुच्यत इति। तत्तुच्छम् ; चिद्रूपस्येश्वरस्य चिद्विलक्षणत्वायोगात्। ‘केवलो निर्गुणश्चे’ति श्रुत्युक्तनिर्गुणस्य गुणनिलयत्वायोगात्। जायमानदेहसंसर्गस्यैव जन्मरूपत्वेन ‘कर्मकृताचित्संसर्गो जन्मे’ति वक्तुमयुक्तत्वात् , तस्य च गौरवत्वात्। ईश्वरस्याप्येतादृशजन्मसद्भावेनाजत्वाभावात् बद्धजीववैलक्षण्यासिद्धेः। आदिमत्त्वाजत्वयोर्विरुद्धधर्मयोः एकत्र सामा- नाधिकरण्यायोगेन मुक्तात्मनामादिमदजत्वासिद्धेः। यज्जायते तद्धि आदिमत् , यथा घटः। यत्तु न जायते, कथं तस्यादिमत्त्वम्? किञ्च मुक्तस्येश्वरसायुज्यमापन्नस्य कथमीश्वराद्भेदः? येन मुक्तवैलक्षण्यमीश्वरस्य स्यात्। न चेश्वरसायुज्ये विवदितव्यम् , ‘ब्रह्मविद् ब्रह्मैव भवती’ति श्रुतेः। अपि च ‘साक्षी चेता’ इति श्रुत्युक्तस्य चेतनस्यैकस्येश्वरस्य कथं चेतनान्तरविसजातीयत्वम्? न हि चेतनान्तरमस्ति येन तद्विसजातीयत्वं स्यादीश्वरस्य। ‘नान्योऽतोऽस्ति द्रष्टा’ इति श्रुत्या हि चेतनान्तरं निषिध्यते इति। उक्तमपीदं पुनःपुनरुच्यते मन्दमत्यनुग्रहार्थम्॥३॥
+यत् तु रामानुजः— चेतनान्तर-सजातीयो भगवान् इत्य् आकारक-मोह-रहितः सन् यो मां चिदचिद्-विलक्षणतया निखिलहेय-  
+प्रत्यनीकानन्त-कल्याण-गुण-निलयं  
+कर्म-कृताचित्-संसर्ग-रूप-जन्म-रहितत्वेन  
+बद्ध-जीव-विलक्षणम् आदिमदजत्ववतो मुक्तात्मनश् च विलक्षणम् अजमनादिमीश्वरं जानाति  
+स सर्व-पापैः प्रमुच्यत इति।  
+तत्-तुच्छम् ; चिद्-रूपस्येश्वरस्य चिद्-विलक्षणत्वायोगात्।  
+‘केवलो निर्गुणश्चे’ति श्रुत्युक्त-निर्गुणस्य गुण-निलयत्वायोगात्।  
+जायमान-देह-संसर्गस्यैव जन्म-रूपत्वेन ‘कर्म-कृताचित्-संसर्गो जन्मे’ति वक्तुमयुक्तत्वात् , तस्य च गौरवत्वात्।  
+ईश्वरस्याप्येतादृश-जन्म–सद्-भावेनाजत्वाभावात् बद्ध-जीव-वैलक्षण्यासिद्धेः।  
+आदिमत्त्वाजत्वयोर् विरुद्ध-धर्मयोः एकत्र सामा-  
+नाधिकरण्यायोगेन मुक्तात्मनाम् आदि-मदजत्वासिद्धेः।  
+यज् जायते तद् धि आदिमत् , यथा घटः।  
+यत् तु न जायते, कथं तस्यादिमत्त्वम्? किञ्च मुक्तस्येश्वर-सायुज्यम् आपन्नस्य  
+कथम् ईश्वराद् भेदः? येन मुक्त-वैलक्षण्यम् ईश्वरस्य स्यात्।  
+न चेश्वर-सायुज्ये विवदितव्यम् , ‘ब्रह्मविद् ब्रह्मैव भवती’ति श्रुतेः।  
+अपि च ‘साक्षी चेता’ इति श्रुत्युक्तस्य चेतनस्यैकस्येश्वरस्य कथं चेतनान्तर-विसजातीयत्वम्? न हि चेतनान्तरम् अस्ति  
+येन तद् विसजातीयत्वं स्याद् ईश्वरस्य।  
+‘नान्योऽतोऽस्ति द्रष्टा’ इति श्रुत्या हि चेतनान्तरं निषिध्यते इति।  
+उक्तम् अपीदं पुनः-पुनरुच्यते मन्दम् अत्य्-अनुग्रहार्थम्॥३॥
 
 [[४९५]]
 </details>
@@ -160,8 +1161,55 @@ He who knows Me as unborn and beginningless, as the great Lord of the worlds, he
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-य इति । मर्त्येषु मरणशीलेषु शतकोटिसंख्याकेषु पण्डितेषु यो मुमुक्षया सदसद्विवेकवैराग्याभ्यामसंमूढः संमोहो विषयेष्विष्टताबुद्धिस्तद्रहितोऽसंमूढो विषयाशापिशाच्यवशो भूत्वा सुखसाधनं सर्वं संन्यस्य मत्प्रसादसंपन्नः सन् श्रवणमननादिसमुत्पन्नज्ञानेनाजं जन्मादिरहितम् । जन्माद्यसंभवे कारणमाह- अनादिमिति । ‘न तस्य कश्चिज्जनिता न ‘चाधिपः’ इति श्रवणादादिर्जन्मादिकारणं निमित्तमुपादानं च न विद्यते यस्य सोऽनादिस्तमत एवाजं नित्यम् । नन्वनादित्वाजत्वयोः शशविषाणस्यापि संभवात्तस्यापि नित्यत्वं स्यादित्यतिव्याप्तौ स्वस्य भावत्वमदृश्यत्वं परममहत्त्वं श्रुत्यनुमानगम्यत्वं च सूचयितुमाह- लोकमहेश्वरमिति । यस्य सन्निधिमात्रेण लोको जगत्सर्वं चेष्टते स ईश्वरः यथा रथो जडो रथिकेन चेष्टते तथा जडं जगत्सर्वचेतनेनैव चेष्टते ततो जगच्चेष्टाक्रियया तद्धेतोश्चेतनस्य सत्त्वभावत्वं परममहत्त्वं चानुमीयते । य ईशः अस्य जगतो नित्यमेवेति श्रूयते च । ततोऽनादिमजं महांश्चासावीश्वरश्च महेश्वरो लोकस्य महेश्वरो लोकमहेश्वरस्तं सर्वप्रपञ्चप्रवर्तकं चकारात्कूटस्थासङ्गचिद्रूपं मां निर्विशेषं परं ब्रह्म वेत्ति यः साक्षादिदमेवाहमस्मीति स्वात्मना विजानाति स ब्रह्मविद्यतिः सर्वपापैः सर्वैर्बुद्धिपूर्वकैरबुद्धिपूर्वकैश्च पापैः पापकार्येर्दुःखदुर्योनिदुर्गतिभिश्च प्रमुच्यते । पापैः पापकार्येऐश्च न किंचित्संबध्यत इत्यर्थः । ब्रह्मविदः सर्वात्मदर्शिनः बुद्धिपूर्वकं पापाचरणं न संभवति तत्सत्त्वे ब्रह्मवित्त्वासंभवात् । पापपुण्यकर्माचरणस्य देहजातिवर्णाश्रमाद्यभिमानैकमूलत्वात्तत्सत्त्वे त्वमुष्य ब्रह्मवित्त्वमेव न संभवति । ब्रह्मवित्त्वं नाम ब्रह्मण्येव सर्वदृश्यविलक्षणे आत्मत्ववेदनं तत्सत्त्वे देहाद्यहंभावाऽभाव एव । तत्सत्त्वे तु ब्रह्मण्यात्मत्वभावनाभावः द्वयोर्विपरीतप्रत्यययोस्तेजस्तिमिरयोरिव युगपत्क्रमाद्वाप्येकाधिकरणत्वं न संभवति । असत्येवानात्मन्यहंभावे तदाश्रितजात्याद्यभिमाने च विदुषः कर्मकर्तृत्वं नास्ति । ततो न बुद्धिपूर्वकं विदुषः पापाचरणं संभवति । ननु देहात्मना पापं कृत्वा मया पापं कृतमिति क्वचित्कर्तृत्वप्रत्ययः पुनरविक्रियब्रह्मात्मना नाहं कर्तास्मीत्यकर्तृत्वप्रत्ययश्चैकस्य क्रमादुपयुज्यत एवेति चेन्न । तथात्वे सर्वात्म्यदर्शनविच्छित्तिप्रसङ्गात्सर्वात्म्यदर्शनं देहाद्यात्मत्वबुद्धिः पापाचरणं च विदुषो न संभवति । अहं ब्रह्मविन्न मे दोषोऽस्तीति प्राणिहिंसां वा यथेष्टाचरणं वा यः करोति स ब्रह्मविदेव न भवति सर्वभूतसुहृच्छान्त इत्यादिब्रह्मविल्लक्षणाभावादतो न बुद्धिपूर्वकं विदुषः पापाचरणं किंत्वबुद्धिपूर्वकं क्वचित्संभवति ज्ञानेन तस्य निवृत्तिस्तथापि ज्ञानस्य माहात्म्यं स्तूयते । द्विविधैरपि पापैः प्रमुच्यत इति । यद्वा अनादिं जन्मादिकारणवर्जितं अतएवाजं जन्मादिसर्वविकारशून्यं लोकमहेश्वरं सर्वेषां लोकानां महान्तमीश्वरं निरतिशयैश्वर्यसंपन्नं निग्रहानुग्रहकर्तारं मोक्षप्रदातारं च मां परमात्मानं यो वेत्ति शास्त्राचार्योपदेशाभ्यां ज्ञात्वा मोक्षेच्छया यो मामुपास्ते स मर्त्येषु मृत्युग्रस्तेष्वयमेवासंमूढः संमूढः सदसद्विवेकशून्यस्तद्विलक्षणत्वादसंमूढः यस्मात्कामाग्निना सर्वेषु दंदह्यमानेषु स्वयं तद्विषयो भूत्वा मोक्षमेवापेक्षमाणः सन् श्रद्धाभक्तिभ्यां मामुपास्ते तस्मादसावसंमूढो मद्भक्तः सर्वपापैर्यानि मनोवाक्कायकृतानि जन्मान्तरीयाण्याधुनिकानि च तैः सर्वैः पापैर्ज्ञानोत्पत्तेः प्रतिबन्धकैर्मदुपास्या प्रमुच्यते प्रकर्षेण निःशेषं मुच्यते प्रमुच्यते । ‘ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः’ इति स्मरणात् सत्त्वप्रथानया मदुपास्त्या सर्वपापविनिर्मुक्तः सन् ज्ञानं प्राप्य मुक्तो भवतीत्यर्थः ।  
-स्वोपास्त्या सर्वपापविनिर्मुक्तानां मुमुक्षूणां स्वस्मादेव ज्ञानसाधनं च भवतीत्याह—
+य इति ।  
+मर्त्येषु मरण-शीलेषु शत-कोटि-संख्याकेषु पण्डितेषु यो मुमुक्षया  
+सदसद्-विवेक-वैराग्याभ्यामसंमूढः संमोहो विषयेष्व् इष्टता-बुद्धिस्  
+तद् रहितो ऽसंमूढो विषयाशापिशाच्य-वशो भूत्वा  
+सुख-साधनं सर्वं संन्य् अस्य मत्-प्रसाद-संपन्नः सन् श्रवण-मननादि-समुत्पन्न-ज्ञानेनाजं जन्मादि-रहितम् ।  
+जन्माद्य्-असंभवे कारणमाह- अनादिम् इति ।  
+ऽन तस्य कश्चिज् जनिता न ऽचाधिपःऽ इति श्रवणाद् आदिर् जन्मादि-कारणं निमित्तम् उपादानं च न विद्यते  
+यस्य सो ऽनादिस् तमत एवाजं नित्यम् ।  
+नन्वनादित्वाजत्वयोः शश-विषाणस्यापि संभवात्तस्यापि नित्यत्वं स्याद् इत्य् अतिव्याप्तौ  
+स्वस्य भावत्वमदृश्यत्वं परममहत्त्वं श्रुत्य्-अनुमान-गम्यत्वं च सूचयितुमाह- लोक-महेश्वरम् इति ।  
+यस्य सन्निधि-मात्रेण लोको जगत् सर्वं चेष्टते स ईश्वरः यथा रथो जडो रथिकेन चेष्टते  
+तथा जडं जगत् सर्व-चेतनेनैव चेष्टते ततो जगच्-चेष्टाक्रियया  
+तद्धेतोश्चेतनस्य सत्त्व-भावत्वं परममहत्त्वं चानुमीयते ।  
+य ईशः अस्य जगतो नित्यम् एवेति श्रूयते च ।  
+ततो ऽनादिमजं महांश्चासावीश्वरश् च महेश्वरो लोकस्य महेश्वरो लोक-महेश्वरस् तं सर्व-प्रपञ्च-प्रवर्तकं चकारात्  
+कूट-स्थासङ्गचिद्-रूपं मां निर्विशेषं परं ब्रह्म वेत्ति  
+यः साक्षाद् इदमेवाहमस्मीति स्वात्मना विजानाति  
+स ब्रह्म-विद्यतिः सर्व-पापैः सर्वैर् बुद्धि-पूर्वकैरबुद्धि-पूर्वकैश् च पापैः  
+पाप-कार्येर् दुःख-दुर्योनिदुर्गतिभिश् च प्रमुच्यते ।  
+पापैः पापकार्येऐश् च न किंचित्संबध्यत इत्य् अर्थः ।  
+ब्रह्म-विदः सर्वात्म-दर्शिनः बुद्धि-पूर्वकं पापाचरणं न संभवति  
+तत् सत्त्वे ब्रह्म-वित्त्वासंभवात् ।  
+पाप-पुण्य-कर्माचरणस्य देह-जाति-वर्णाश्रमाद्य्-अभिमानैक-मूलत्वात्  
+तत्-सत्त्वे त्वम् उष्य ब्रह्म-वित्त्वम् एव न संभवति ।  
+ब्रह्म-वित्त्वं नाम ब्रह्मण्येव सर्व-दृश्य-विलक्षणे आत्मत्व-वेदनं तत् सत्त्वे देहाद्य्-अहं-भावा ऽभाव एव ।  
+तत्-सत्त्वे तु ब्रह्मण्य् आत्मत्व-भावनाभावः  
+द्वयोर् विपरीत-प्रत्यययोस् तेजस्  
+तिमिरयोर् इव युगपत् क्रमाद् वाप्य् एकाधिकरणत्वं न संभवति ।  
+असत्येवानात्मन्यहंभावे तद् आश्रित-जात्याद्य्-अभिमाने च विदुषः कर्म-कर्तृत्वं नास्ति ।  
+ततो न बुद्धि-पूर्वकं विदुषः पापाचरणं संभवति ।  
+ननु देहात्मना पापं कृत्वा मया पापं कृतम् इति क्वचित् कर्तृत्व-प्रत्ययः  
+पुनर्-अविक्रिय-ब्रह्मात्मना नाहं कर्तास्मीत्यकर्तृत्व-प्रत्ययश्चैकस्य क्रमाद् उपयुज्यत एवेति चेन्न ।  
+तथात्वे सर्वात्म्य-दर्शन-विच्छित्ति-प्रसङ्गात् सर्वात्म्य-दर्शनं  
+देहाद्य्-आत्मत्व-बुद्धिः पापाचरणं च विदुषो न संभवति ।  
+अहं ब्रह्मविन्न मे दोषो ऽस्तीति प्राणि-हिंसां वा यथेष्टाचरणं वा यः करोति स ब्रह्मविद् एव न भवति सर्व-भूत-सुहृच्छान्त  
+इत्यादि-ब्रह्म-विल्लक्षणाभावाद् अतो न बुद्धि-पूर्वकं विदुषः  
+पापाचरणं किंत्व-बुद्धि-पूर्वकं क्वचित् संभवति ज्ञानेन तस्य निवृत्तिस्  
+तथापि ज्ञानस्य माहात्म्यं स्तूयते ।  
+द्विविधैर् अपि पापैः प्रमुच्यत इति ।  
+यद् वा अनादिं जन्मादि-कारण-वर्जितं अतए वाजं जन्मादि-सर्व-विकार-शून्यं लोक-महेश्वरं सर्वेषां लोकानां महान्तम् ईश्वरं निरतिशयैश्वर्य-संपन्नं निग्रहानुग्रह-कर्तारं मोक्ष-प्रदातारं च मां परमात्मानं यो वेत्ति  
+शास्त्राचार्योपदेशाभ्यां ज्ञात्वा मोक्षेच्छया यो माम् उपास् ते स मर्त्येषु मृत्य्-उग्रस्तेष्व् अयम् एवासंमूढः संमूढः सदसद्-विवेक-शून्यस्  
+तद् विलक्षणत्वादसंमूढः यस्मात् कामाग्निना सर्वेषु दंदह्यमानेषु स्वयं तद् विषयो भूत्वा  
+मोक्षमेवापेक्षमाणः सन् श्रद्धा-भक्तिभ्यां माम् उपास्ते  
+तस्माद् असाव-संमूढो मद्-भक्तः सर्वपापैर्यानि  
+मनोवाक्-काय-कृतानि जन्मान्तरीयाण्याधुनिकानि च तैः सर्वैः पापैर् ज्ञानोत्पत्तेः प्रतिबन्धकैर् मद्-उपास्या प्रमुच्यते प्रकर्षेण निःशेषं मुच्यते प्रमुच्यते ।  
+ऽज्ञानम् उत्पद्यते पुंसां क्षयात् पापस्य कर्मणःऽ इति स्मरणात् सत्त्व-प्रथानया मद्-उपास्त्या  
+सर्व-पाप-विनिर्मुक्तः सन् ज्ञानं प्राप्य मुक्तो भवतीत्यर्थः ।  
+स्वोपास्त्या सर्व-पाप-विनिर्मुक्तानां मुमुक्षूणां स्वस्माद् एव ज्ञान-साधनं च भवतीत्याह—
+</details>
 </details>
 </details>
 
@@ -430,3 +1478,42 @@ Of (all) mortals, he who knows me to be unborn, without beginning, the great lor
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P147]] SLOKAM 3  
+यो मामजमनादिं च वेत्ति लोकमहेश्वरम्।  
+असंमूढः स मर्त्येषु सर्वपापैः प्रमुच्यते॥  
+yo mAm ajam anAdim ca vetti lokamaheSvaram ।  
+asammUDha: sa martyeshu sarvapApai: pramucyate ॥  
+Meaning:  
+
+One who knows Me as the one unborn, with no beginning and as the Master of the Universe, he is the wise one among human beings and gets freed from all sins.
+
+Comments: Once a man gets free from delusion he is able to understand that the Lord is unborn (aja), without beginning (anAdi) and is the Lord of the Universe. Such knowledge born out of right perception through devotion removes all sins, says KrshNa, because such a person is no longer attached either to his action or its result and hence is not affected by it. Thus by meditating on the real nature of the Lord through devotion, all impediments, namely those born out of past karma giving rise to sin, are washed away.
+
+ajam - The Lord is not born. But manifests as the Universe as PurushasUkta says, ajAymAno bahudhAvijAyate. The one unborn become many. The Upanishad says sadeva idam agra AsIt ekam eva advitItyam - sat, or Brahman alone existed in the beginning, one only without a second. tat aikshata bahu syAm prajAyeya, it willed to become many. This is denoted by the words aham Adi: in the previous sloka. When it is said that the Lord is the origin of devAs and great rshis, it includes the other lesser beings also. Where did Brahman come from? This is explained here as by the word ajam and anAdi. He is aja [[P148]] because he is anAdi. When a thing is to be born, it has a beginning. anAdi - But the Lord or Brahman has no beginning. A pot is born out of mud and the mud comes from earth and the earth and the other elements out of which all beings are created from Brahman as declared in the Upanishad ‘tat aikshata bahu syAm prajAyeya; tat tejo asrjata’. It willed to become many and created the fire. Then the creation of other elements are mentioned. Now if everything came from Brahman where did Brahman come from? If there is some source then the statement ‘sadeva idam agra AsIt ekameva advitIyam’ cannot be true. Because it would mean that there was something else from which the Brahman originated. Hence by logical reasoning it follows that Brahman, the Lord nArAyaNa is beginningless, anAdi.
+
+loka maheSvaram - the Lord of the Universe. The word loka means perception and the word thus means the Supreme perception brahmaj~nAna, because it is denoted by the next line describing those who have the right perception by the word asammUDha:, one without delusion and sees the reality. loka can also denote that which is seen, that is the manifestations of the Lord which are described in this chapter in detail. loka need not be the physical world but the realms of consciousness of which the Lord is the supreme power behind. Right from the awareness of the physical world till that of the supreme reality everything happens by the will of the Lord. By this perception one becomes freed from karma and the sins which are the results of karma.
+
+[[P149]] SLOKAMS 4 & 5  
+बुद्धिर्ज्ञानमसंमोहः क्षमा सत्यं दमः शमः।  
+सुखं दुःखं भवोऽभावो भयं चाभयमेव च॥ ४॥  
+अहिंसा समता तुष्टिस्तपो दानं यशोऽयशः।  
+भवन्ति भावा भूतानां मत्त एव पृथग्विधाः॥ ५॥  
+buddhi: j~nAnam asammoha: kshamA satyam dama: Sama: ।  
+sukham duhkham bhava: abhAva: bhayam ca abhayam eva ca ॥4॥  
+ahimsA samatA tushTi: tapo dAnam yaSa: ayaSa: ।  
+bhavanti bhAvA bhUtAnAm matta eva prthagvidhA: ॥5॥  
+Meaning:  
+
+Intellect, wisdom, absence of delusion, patience, truth, outer and inner control, joy and sorrow, existence and nonexistence fear and fearlessness, non-violence, equanimity, contentment, austerity, charity, fame and ill-fame, all these different states of being are from Me only.
+
+Comments: These two slokAs are a sort of elucidation of the word lokamaheSvaram. All the qualities mentioned here are the attitudes of the mind and intellect. The idea that everything happens by the will of the Lord as seen in the previous sloka is reiterated here.
+
+The qualities joy and sorrow, existence and non existence fear and fearlessness, fame and ill fame, are said to be the effect of divine will even [[P150]] though they are opposites because sorrow means that feeling for something that had happened due to reasons beyond our control There are three causes of sorrow namely, Adhidaivika (natural calamities), Adhibhautika (suffering due to other beings) and AdhyAtmika (diseases of the mind and body), known as tApatrayam.
+
+Similarly the nonexistence means the absence of what we do not have which is due to the will of God. This is what Sankara means in his Bajagovindam as yallabhase nija karmopAttam vittam tena vinodaya cittam, whatever one gets due to own karma he should be satisfied with that.
+
+Fear and fearlessness denote the fear for what should not be done and fearlessness for what we should do. Fame will come only due to the will of God and ill fame may come due to the ill will of others. But still it is the will of God. In 12th chapter describing the devotee the Lord says, in sloka 18, that the devotee who is dear to Him is the one who treats fame and ill fame equally. This comes only out of the absence of dehAtma buddhi born out of ego. It is said that those who speak ill of us take away our sins. So it is all the grace of God only as long as one has not done anything willfully to cause ill-fame. But it is to be noticed that the opposites of other qualities have not been included., like untruth, violence etc. because these are not the will of God but our own will due to ignorance of what is good and what is not and they are desire motivated.
+</details>

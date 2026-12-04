@@ -18,10 +18,12 @@ title = "05 श्री भगवानुवाच"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 श्री भगवानुवाच  
 पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः।  
 नानाविधानि दिव्यानि नानावर्णाकृतीनि च॥11.5॥
+</details>
 </details>
 
 </div>
@@ -29,24 +31,203 @@ title = "05 श्री भगवानुवाच"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.5॥ श्री भगवानुवाच -- **पश्य मे** सर्वाश्रयाणि **रूपाण्य् अथ शतशः सहस्रशः** च **नानाविधानि** नानाप्रकाराणि **दिव्यानि** अप्राकृतानि **नानावर्णाकृतीनि** शुक्लकृष्णादिनानावर्णानि नानाकाराणि **च** पश्य।
+॥11.5॥ 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.5॥ अर्जुनस्य भगवत् आत्म-प्रदर्शने हेतुं प्रश्नादि-प्रकार-फलितम् अवस्था-विशेषं दर्शयन् **पश्य** इत्यादि-भगवद्-वाक्यस्य सङ्गतिम् आह -- **एवम्** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+श्री-भगवान् उवाच -- **पश्य मे** सर्वाश्रयाणि **रूपाण्य्** अथ **शतशः सहस्रशश्** च **नाना-विधानि** नाना-प्रकाराणि,
 
-॥11.5॥ अर्जुनस्य भगवत आत्मप्रदर्शने हेतुं प्रश्नादिप्रकारफलितमवस्थाविशेषं दर्शयन्पश्य इत्यादिभगवद्वाक्यस्य सङ्गतिमाहएवमिति। वक्ष्यमाणप्रकारमनुसन्धायाहसर्वाश्रयाणीति। बहुव्रीहित्वान्नपुंसकत्वम्। आदित्यमण्डलादीन्यनन्तान्यधिकरणानि। यद्वा; आश्रयशब्द उपचाराद्विवक्षाभेदेन वा आश्रितपरः। शतशः सहस्रशश्चेत्यनेन परव्यूहविभवाद्यवच्छेदक्रोडीकृतानन्ताप्राकृतविग्रहवत्त्वं दर्शितम्। यदेकादित्यमण्डलवर्ति रूपं; तत्समानमनन्तब्रह्माण्डेष्वादित्यमण्डलवर्त्यसङ्ख्यातं रूपम्। एवं श्रीविश्वरूपादिरूपान्तरेष्वपि। रूपं रूपं प्रतिरूपः \[कठो.5।910\] इत्यादिश्रुत्याऽयमप्यर्थो विवक्षित इति केचित्। यथा द्रक्ष्यसि; तथा करिष्यामीत्यभिप्रायेण पश्येत्युक्तिः। नानाविधानि इत्यनेन प्रत्येकम्भूषणायुधलाञ्छनभुजसङ्ख्यादिप्रकारविशेषानन्त्यमत्र विवक्षितमित्याह -- नानाप्रकाराणीति। अप्राकृतानीति -- अत्र दिव्यशब्देन दिवि वर्तमानत्वादिकं न विवक्षितं; पृथिव्यादिव्याप्तेरपि वक्ष्यमाणत्वात्,द्रव्यवैलक्षण्यं चावश्यवक्तव्यमित्यभिप्रायः। वासुदेवादिषु चतुर्षु युगभेदेन सितरक्तपीतकृष्णरूपपरिवृत्तेरवतारान्तरेषु च तत्तत्फलार्थिध्यानानुगुण्याच्च नानावर्णत्वम्। आकृतिशब्देन सुरनरतिर्यगादिसमानसंस्थानविशेषो विवक्षित इत्यभिप्रायेणाह -- नानाकाराणीति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-11.5 The Lord said Behold My forms which are the foundation of all, hundreds upon thousands, varied and possessing manifold modes. They are divine, i.e., supernatural. They are multi-formed and multi-coloured like white, black etc. And they are of varied configurations. Behold that form!
+The Lord said Behold My forms which are the foundation of all, hundreds upon thousands, varied and possessing manifold modes.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वक्ष्यमाण-प्रकारम् अनुसन्धायाह -- **सर्वाश्रयाणी**ति।  
+बहुव्रीहित्वान् नपुंसकत्वम्।  
+आदित्य-मण्डलादीन्य् अनन्तान्य् अधिकरणानि।  
+यद् वा, आश्रय-शब्द उपचाराद् विवक्षा-भेदेन वा आश्रित-परः।  
+
+**शतशः सहस्रशश् चे**त्यनेन पर-व्यूह-विभवाद्य्-अवच्छेद-क्रोडीकृतानन्ताप्राकृत-विग्रहवत्त्वं दर्शितम्।  
+यद् एकादित्य-मण्डल-वर्ति रूपं, तत्-समानम् अनन्त-ब्रह्माण्डेष्व् आदित्य-मण्डल-वर्त्य् असङ्ख्यातं रूपम्।  
+एवं श्री-विश्वरूपादि-रूपान्तरेष्व् अपि।  
+"रूपं रूपं प्रतिरूपः" \[कठो. 5।9, 10\] इत्यादि-श्रुत्यायमप्य् अर्थो विवक्षित इति केचित्।  
+यथा द्रक्ष्यसि, तथा करिष्यामीत्य् अभिप्रायेण **पश्ये**त्य् उक्तिः।  
+**नाना-विधानि** इत्यनेन प्रत्येकं भूषणायुध-लाञ्छन-भुज-सङ्ख्यादि-प्रकार-विशेषानन्त्यम् अत्र विवक्षितम् इत्याह -- **नाना-प्रकाराणी**ति।
+</details>
+</details>
+
+**दिव्यानि** अप्राकृतानि,
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They are divine, i.e., supernatural.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अप्राकृतानी**ति --  
+अत्र दिव्य-शब्देन दिवि वर्तमानत्वादिकं न विवक्षितं,  
+पृथिव्यादि-व्याप्तेर् अपि वक्ष्यमाणत्वाद्,  
+द्रव्य-वैलक्षण्यं चावश्य-वक्तव्यम् इत्य् अभिप्रायः।
+</details>
+</details>
+
+**नाना-वर्णाकृतीनि** शुक्ल-कृष्णादि-नाना-वर्णानि नानाकाराणि **च** पश्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They are multi-formed and multi-coloured like white, black etc. And they are of varied configurations. Behold that form!
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वासुदेवादिषु चतुर्षु युग-भेदेन सित-रक्त-पीत-कृष्ण-रूप-परिवृत्तेर् अवतारान्तरेषु च तत्तत्-फलार्थि-ध्यानानुगुण्याच् च नाना-वर्णत्वम्।  
+आकृति-शब्देन सुर-नर-तिर्यगादि-समान-संस्थान-विशेषो विवक्षित इत्य् अभिप्रायेणाह -- **नानाकाराणी**ति।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 - ‘Behold My forms Divine, Pārtha! by the hundred, and by the thousand, in every variety, in every color, and in every contour.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P9]] Sloka 11.5 (Bhaashyaavataarikaa)
+
+एवं  
+एवं कौतूहलान्वितेन  
+कौतूहलान्वितेन  
+कौतूहलान्वितेन हर्षगद्गदकण्ठेन  
+हर्षगद्गदकण्ठेन  
+हर्षगद्गदकण्ठेन पार्थेन  
+पार्थेन  
+पार्थेन प्रार्थितो  
+प्रार्थितो  
+प्रार्थितो भगवान्  
+भगवान्  
+भगवान् उवाच  
+उवाच  
+उवाच –  
+
+Being prayed thus by Arjuna who was full of curiosity and his Being prayed thus by Arjuna who was full of curiosity and his voice choking due to excess joy, voice choking due to excess joy, Bhagavan SriKrishna spoke thus Bhagavan SriKrishna spoke thus – Page 9 of 89 [[P10]] The cause of Bhagavan’s grace on Arjuna in the form of revealing HIS Divine Cosmic Form and while enquiring, the state of devotion of Arjuna are indicated in this part of the Bhashya
+
+avataaarika. In Mukundamala alwar tells the state of a bhakta, बद्धेनाञ्जलिना नतेन शिरसा गात्रै:  
+सरोमोद्गमै: । कण्ठेन स्वरगद्गदेन नयनेनोद्गीर्ण बाष्पाम्बुना (मु.माला 20). That is indicated here as the state of  
+
+Arjuna.
+
+श्रीभगवानुवाच  
+श्रीभगवानुवाच – Sri Bhagavan spoke thus  
+
+Sri Bhagavan spoke thus Sri Bhagavan spoke thus -
+
+पश्यश्यश्यश्य मेमेमेमे पार्थ  
+पार्थ  
+पार्थ रूपाणि  
+रूपाणि  
+रूपाणि शतशोऽथ  
+शतशोऽथ  
+शतशोऽथ सहस्रशः  
+सहस्रशः  
+सहस्रशः ।  
+नानाविधानि  
+नानाविधानि दिव्य  
+ानि  
+दिव्य  
+ानि नानावर्णाकृतीनि  
+नानावर्णाकृतीनि  
+नानावर्णाकृतीनि च ।।।।।।।। 5 ॥  
+5 ॥  
+पार्थ Hey Arjuna, नानाविधानि of many types दिव्य  
+ानि being divine नाना वर्णाकृतीनि च having varied  
+colours and forms मे रूपाणि such my forms शतश: सहस्रश: पश्य see being innumerable in hundreds  
+
+and thousands.
+
+पश्य  
+पश्य मेमेमेमे सर्वाश्रयाणि  
+सर्वाश्रयाणि  
+सर्वाश्रयाणि रूपाणि  
+रूपाणि  
+रूपाणि; ; ; ; अथ  
+अथ  
+अथ शतशः  
+शतशः  
+शतशः सहस्रशः  
+सहस्रशः  
+सहस्रशः च - नानाविधानि  
+नानाविधानि  
+नानाविधानि - नानाप्रकाराणि  
+नानाप्रकाराणि  
+नानाप्रकाराणि दिव्य  
+ानि  
+दिव्य  
+ानि-अप्राकृतानि  
+अप्राकृतानि  
+अप्राकृतानि, , , ,  
+नानावर्णाकृतीनि  
+नानावर्णाकृतीनि – शुक्लकृष्णादिनानावर्णानि  
+शुक्लकृष्णादिनानावर्णानि  
+शुक्लकृष्णादिनानावर्णानि, , , , नानाकाराणि  
+नानाकाराणि  
+नानाकाराणि च पश्य  
+पश्य  
+पश्य ।  
+
+Behold my forms, the refuge for everything.
+
+Behold my forms, the refuge for everything. And hundreds and thousands, varied manifold, of And hundreds and thousands, varied manifold, of many modes, divine many modes, divine – of non of non of non-material, of varied colours and shapes material, of varied colours and shapes material, of varied colours and shapes – means white, black and means white, black and such multi such multi-coloured manifold modes, see them.
+
+coloured manifold modes, see them.
+
+सर्वाश्रयाणि – See the forms present in आदित्यमण्डल and such many places. The word आश्रय may  
+indicate all आश्रितs also in secondary sense.  
+शतश: सहस्रश: - This indicates that the forms of Lord are manifold such as पर, व्यू  
+ह, विभव and so on  
+and are innumerable and of non-material. The form seen in the आदित्यमण्डल and similar to that  
+forms present in the आदित्यमण्डलs of countless Cosmic eggs (ब्रह्माण्डs) is also indicated. It is as  
+said in Kathopanishta – रूपं रूपं प्रतिरूपो बहिश्च  
+(कठ. 5-9). And these numbers indicate ananta – like  
+
+in sahasra sheersha purushah.
+
+Page 10 of 89
+
+[[P11]] पश्य – Krishna is telling Arjuna to see – meaning HE will reveal HIMSELF in a way visible to  
+
+Arjuna.
+
+नानाविधानि – The variety is that every form has its own ornaments, weapons, signs, number of  
+
+arms and so on and in that way the modes are innumerable.
+
+दिव्य  
+ानि – They are all अप्राकृत - of non-material. It does not mean that which is present in the द्यु  
+लोक. Because these forms are pervading all worlds such as पृथिवी and others, the distinction in  
+
+respect of the substance is meant here.
+
+नानावर्णाकृतीनि च – It is well known that वासुदेव and such manifestations of Lord take on different  
+colours based on the युगs such as white, red, yellow and black for the four yugas. Even in other  
+
+manifestations those who desire different benefits can meditate upon the Lord having different
+
+colours and for that purpose also Bhagavan shows HIMSELF in such colours. The word आकृति  
+indicates specific forms of Bhagavan similar to सुर, नर, तिर्यक् etc.
 </details>
 </details>
 
@@ -55,6 +236,15 @@ title = "05 श्री भगवानुवाच"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/11_vishva-rUpa-darshana/05_shrI_bhagavAnuvAc.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥11.5॥ --,**पश्य मे पार्थ; रूपाणि शतशः** अथ सहस्रशः; अनेकशः इत्यर्थः।  
+तानि च **नाना-विधानि** अनेक-प्रकाराणि दिवि भवानि **दिव्यानि** अप्राकृतानि **नाना-वर्णाकृतीनि** च नाना विलक्षणाः  
+नील-पीतादि-प्रकाराः वर्णाः तथा आकृतयश् च अवयव-संस्थान-विशेषाः  
+येषां रूपाणां तानि नाना-वर्णाकृतीनि च॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥11.5॥ --,**पश्य मे पार्थ; रूपाणि शतशः** अथ सहस्रशः; अनेकशः इत्यर्थः। तानि च **नानाविधानि** अनेकप्रकाराणि दिवि भवानि **दिव्यानि** अप्राकृतानि **नानावर्णाकृतीनि** च नाना विलक्षणाः नीलपीतादिप्रकाराः वर्णाः तथा आकृतयश्च अवयवसंस्थानविशेषाः येषां रूपाणां तानि नानावर्णाकृतीनि च॥
@@ -89,34 +279,47 @@ differently arranged.
 <details><summary>नीलकण्ठः</summary>
 
 ॥11.5॥ एवं प्रार्थितः सन् भगवानुवाच -- **पश्येति।** शतश
-इत्यादिनानन्तानीत्युक्तम्। नानावर्णानि नानाकृतीनि च।
+इत्य्-आदिनानन्तानीत्य् उक्तम्।  
+नाना-वर्णानि नानाकृतीनि च।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥11.5॥ एवं प्रेरितो भगवानुवाच। पश्य मम शतशोऽथ सहस्त्रशः असंख्यातानि
-रुपाणि नानाविधानि अनेकप्रकारणि दिव्यानि अप्राकृतानि नाना
-नीलपीतादिप्रकारा वर्णस्तथा आकृतयोऽवयवसन्निवेशविशेषा येषां तानि यतस्त्वं
+॥11.5॥ एवं प्रेरितो भगवान् उवाच।  
+पश्य मम शतशोऽथ सहस्त्रशः असंख्यातानि
+रुपाणि नाना-विधानि अनेक-प्रकारणि दिव्यानि अप्राकृतानि नाना
+नील-पीतादि-प्रकारा वर्णस् तथा आकृतयो ऽवयव-सन्निवेश-विशेषा येषां तानि यतस्त्वं
 पृथापुत्रः मम प्रेमास्पदः सखा अतः पश्येत द्योतयन् संबोधयति हे पार्थेति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.5॥ एवमत्यन्तभक्तेनार्जुनेन प्रार्थितः सन् श्रीभगवानुवाच -- पश्येति।
-अत्र क्रमेण श्लोकचतुष्टयेऽपि पश्येत्यावृत्त्यात्यद्भुतरूपाणि
-दर्शयिष्यामि त्वं सावधानो भवेत्यर्जुनमभिमुखीकरोति भगवान्। शतशोऽथ सहस्रश
-इत्यपरिमितानि। तानि च नानाविधान्यनेकप्रकाराणि दिव्यान्यत्यद्भुतानि नाना
-विलक्षणा वर्णा नीलपीतादिप्रकारास्तथा आकृतयश्चावयवसंस्थानविशेषा येषां
-तानि नानावर्णाकृतीनि च मम रूपाणि पश्य। अर्हे लोट्। द्रष्टुमर्हो भव हे
+॥11.5॥ एवम् अत्यन्तभक्तेनार्जुनेन प्रार्थितः सन् श्री-भगवानुवाच -- पश्येति।
+अत्र क्रमेण श्लोक-चतुष्टये ऽपि पश्य  
+इत्यावृत्त्यात्यद्भुतरूपाणि
+दर्शयिष्यामि त्वं सावधानो भवेत्य् अर्जुनम् अभिमुखी-करोति भगवान्।  
+शतशोऽथ सहस्-रश
+इत्य् अपरिमितानि।  
+तानि च नाना-विधान्य् अनेक-प्रकाराणि दिव्यान्यत्यद्भुतानि नाना
+विलक्षणा वर्णा नील-पीतादि-प्रकारास् तथा आकृतयश् चावयव-संस्थान-विशेषा येषां
+तानि नाना-वर्णाकृतीनि च मम रूपाणि पश्य।  
+अर्हे लोट्।  
+द्रष्टुम् अर्हो भव हे
 पार्थ।
 </details>
 
-
 <details><summary>रामरायः - ५</summary>
 
-पश्येति। भगवतो विश्वरूपत्वे विश्वगतानां सर्वेषामपि भगवद्रूपत्वस्यागतत्वात् सर्वाण्यपि तानि भगवद्रूपाण्येवेति कृत्वा प्राह भगवान्— मे रूपाणि शतशः सहस्रशः पश्येति। शतसहस्रशब्दौ सङ्ख्यावाचिनौ न, किन्त्वमितवाचिनावित्याह— अनेकश इति। असङ्ख्येयानीत्यर्थः। दिवि आत्मनि परमाकाशे भवानि। अप्राकृतानि [^२_५२५]मायामयानि॥५॥
+पश्येति।  
+भगवतो विश्व-रूपत्वे विश्वगतानां सर्वेषाम् अपि  
+भगवद्-रूपत्वस्यागतत्वात् सर्वाण्य् अपि तानि भगवद्-रूपाण्य् एवेति कृत्वा  
+प्राह भगवान्— मे रूपाणि शतशः सहस्रशः पश्येति।  
+शत-सहस्र-शब्दौ सङ्ख्या-वाचिनौ न, किन्त्वमितवाचिनावित्याह— अनेकश इति।  
+असङ्ख्येयानीत्यर्थः।  
+दिवि आत्मनि परमाकाशे भवानि।  
+अप्राकृतानि [^२_५२५]मायामयानि॥५॥
 
-[^२_५२५]: मायारूपप्रकृतिकार्यत्वाभावशङ्कानिरासाय व्याचष्टे—मायेति। 
+[^२_५२५]: माया-रूप–प्रकृति-कार्यत्वाभावशङ्का-निरासाय व्याचष्टे—मायेति। 
 
 [[५२५]]
 </details>
@@ -128,15 +331,39 @@ See, O son of Pṛithâ, My heavenly forms, by hundreds and thousands, of differ
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-पश्येति । दिवो मायाया जातानि दिव्यानि नानावर्णानि नानाकाराणिच नानाप्रकाराणि शतशः सहस्रशश्च बहून्यथानन्तरमेव पश्य नतु कालान्तरे । ननु ‘द्रष्टुमिच्छामि ते रूपम्’ इति ‘दर्शयात्मानम्’ इति चार्जुनैन तवैश्वरं रूपं दर्शयेत्युक्ते त्रिविक्रमाकारवत् स्वाकारं वैष्णवं रूपमदर्शयित्वा पश्य मे पार्थ रूपाणीति बहूनामादित्यादिरूपाणां प्रदर्शनं भगवतस्त्वयुक्तमेव, औषधमानयेत्युक्ते पर्वतानयनवदिति न शङ्कनीयम् । अव्यक्तादिस्तम्बपर्यन्तं स्थूलसूक्ष्मकारणप्रपञ्चरूपेण समष्टिव्यष्टिरूपेण च सर्वात्मनास्थितं ‘अग्निर्मूर्धा चक्षुषी चन्द्रसूर्यौ दिशः श्रोत्रे वाग्विवृताश्च वेदाः । वायुः प्राणो हृदयं विश्वमस्य पद्भ्यां पृथिवी ह्येष सर्वभूतान्तरात्मा’ ‘सहस्रशीर्षे देवम्’ इत्यादिश्रुतिप्रसिद्धं प्रकृतं प्राकृतं च सर्वमीश्वरस्य कारणब्रह्मणः स्वरूपमेव वहुधा विश्वतोमुखमिति स्वेनैवोक्तत्वात् । नतु केवलशङ्खचक्रादिचिह्नितं रूपं तस्यापि प्राकृतत्वेनात्रैवान्तर्भूतत्वात्ततः सर्वात्मकं सर्वकारणं सर्वोत्तममैश्वरं रूपं यत्तदेवार्जुनस्य द्रष्टुमिष्टत्वाद्वगवता दर्शितम् । न किंचिदत्रानुपयुक्तमस्ति । किंच अदृष्टपूर्वाणि पूर्वं येन केनाप्यदृष्टानि बहून्यसंख्यान्याश्चर्याण्यद्भुतानि रूपाणि पश्येति द्वयोरर्थः ।  
+पश्येति ।  
+दिवो मायाया जातानि दिव्यानि नाना-वर्णानि नाना-काराणि च नाना-प्रकाराणि शतशः सहस्रशश् च बहून् यथानन्तरम् एव पश्य न तु कालान्तरे ।  
+ननु ‘द्रष्टुम् इच्छामि ते रूपम्’ इति ‘दर्शयात्मानम्’ इति चार्जुनैन तवैश्वरं रूपं दर्शय  
+इत्युक्ते त्रिविक्रमाकारवत् स्वाकारं वैष्णवं रूपम् अदर्शयित्वा  
+पश्य मे पार्थ रूपाणीति बहूनाम् आदित्यादि-रूपाणां प्रदर्शनं भगवतस्त्व-युक्तम् एव, औषधमानयेत्युक्ते  
+पर्वतानयनवदिति न शङ्कनीयम् ।  
+अव्यक्तादि-स्तम्ब-पर्यन्तं स्थूल-सूक्ष्म-कारण-प्रपञ्च-रूपेण समष्टि-व्यष्टि-रूपेण च सर्वात्मना-स्थितं ‘अग्निर् मूर्धा चक्षुषी चन्द्र-सूर्यौ दिशः श्रोत्रे वाग्-विवृताश् च वेदाः ।  
+वायुः प्राणो हृदयं विश्वम् अस्य पद्भ्यां पृथिवी ह्येष सर्वभूतान्तरात्मा’ ‘सहस्र-शीर्षे देवम्’ इत्यादि-श्रुति-प्रसिद्धं प्रकृतं प्राकृतं च सर्वम् ईश्वरस्य कारण-ब्रह्मणः स्वरूपम् एव वहुधा विश्वतो-मुखम् इति स्वेनैवोक्तत्वात् ।  
+न तु केवल-शङ्ख-चक्रादि-चिह्नितं रूपं तस्यापि प्राकृतत्वेन  
+अत्रैवान्तर्भूतत्वात् ततः सर्वात्मकं सर्व-कारणं सर्वोत्तममैश्वरं रूपं यत् तद् एवार्जुनस्य द्रष्टुम् इष्टत्वाद् वगवता दर्शितम् ।  
+न किंचिद् अत्रानुपयुक्तम् अस्ति ।  
+किंच अदृष्ट-पूर्वाणि पूर्वं येन केनाप्य् अदृष्टानि बहून्यसंख्यान्याश्चर्याण्यद्भुतानि रूपाणि पश्येति द्वयोर् अर्थः ।  
 कहा द्रष्टव्यमित्याकाङ्क्षायामाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-पश्येति । हे पार्थ ! मे मम परमेश्वरस्य शतशो ऽथ सहस्रशः अनेकशो रूपाणि पश्य । स्वाविद्यापदव्यापकरूपस्यैकत्वे ऽपि स्वाधिष्ठेयभिदाऽनुयोगवद्भानाद्रूपाणीति बहुवचनम् । तानि किमेकविधानि ? तत्राह— नानेति । नानाविधानि रूपाणि उपाधिवैचित्र्यादनेकप्रकाराणीत्यर्थः । उपाधियोगातः किं तानि प्राकृतानीति तत्राह—दिव्यानीति । स्वाधिष्ठे-  
-योपाधियोगस्य मिथ्यात्वादप्राकृतानीत्यर्थः । त्वद्रूपाणामप्राकृतत्वे नानावर्णाकृतित्वं कुत इति तत्राह—नानेति । स्वज्ञदृष्ट्या निरुपाधिकरूपस्य नानावर्णाद्यभावे ऽपि स्वाज्ञदृष्ट्या सोपाधिकरूपस्य विराड्भावेन विश्वरूपत्वात् नीलपीतादिनानावर्णाः, तथा नानाविधचेतनाचेतनात्मक़ा आकृतयो येषां रूपाणां तानि नानावर्णाकृतीनि चेति नानावर्णाकृतित्वमुपपद्यत इत्यर्थः ।  
-तत्र यान्यप्राकृतानि रूपाणि मे सन्ति तान्येकदेशेनानुक्रामति— पश्येत्यादिना ।
+पश्येति ।  
+हे पार्थ ! मे मम परमेश्वरस्य शतशो  
+ऽथ सहस्रशः अनेकशो रूपाणि पश्य ।  
+स्वाविद्या-पद-व्यापक-रूपस्यैकत्वे ऽपि स्वाधिष्ठेय-भिदा ऽनुयोगवद्-भानाद् रूपाणीति बहु-वचनम् ।  
+तानि किम् एक-विधानि ? तत्राह— नानेति ।  
+नाना-विधानि रूपाणि उपाधि-वैचित्र्याद् अनेक-प्रकाराणीत्यर्थः ।  
+उपाधियोगातः किं तानि प्राकृतानीति तत्राह—दिव्यानीति ।  
+स्वाधिष्ठे-  
+योपाधि-योगस्य मिथ्यात्वादप्राकृतानीत्यर्थः ।  
+त्वद्-रूपाणाम् अप्राकृतत्वे नाना-वर्णाकृतित्वं कुत इति तत्राह—नानेति ।  
+स्वज्ञ-दृष्ट्या निरुपाधिक-रूपस्य नाना-वर्णाद्य्-अभावे ऽपि स्वाज्ञ-दृष्ट्या सोपाधिक-रूपस्य विराड्भावेन विश्वरूपत्वात् नील-पीतादिनाना-वर्णाः,  
+तथा नाना-विध-चेतनाचेतनात्मक़ा आकृतयो येषां रूपाणां तानि  
+नाना-वर्णाकृतीनि चेति नाना-वर्णाकृतित्वमुपपद्यत इत्य् अर्थः ।  
+तत्र यान्यप्राकृतानि रूपाणि मे सन्ति  
+तान्येकदेशेनानुक्रामति— पश्येत्यादिना ।
+</details>
 </details>
 </details>
 
@@ -335,3 +562,21 @@ In hundreds and in thousands see my forms, O son of Prithâ! various, divine, an
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P209]] SLOKAM 5  
+श्रीभगवानुवाच  
+पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः।  
+नानाविधानि दिव्यानि नानावर्णाकृतीनि च॥  
+
+SrIbhagavAn uvAca
+
+paSya me pArtha rUpANi SataSa: atha sahasraSa: ।  
+nAnAvidhAni divyAni nAnAvarNa AkrtIni ca ॥  
+Meaning:  
+
+The Lord said - Oh Arjuna, see My forms hundreds upon thousands, manifold, divine, of various hues and shapes.
+
+Comments: The Lord tells Arjuna to see the Cosmic form describing it in four slokAs. During the rest of the chapter only Sanjaya and Arjuna describe the form, while these are the only words of the Lord about His Cosmic form and have profound significance. In order to understand what has been seen by Arjuna, it is very important to comprehend the real import of these four slokAs. Here in this sloka, the Lord says that His Cosmic form is a consolidation of all His individual forms enumerated in the last chapter. Since He said that His manifestations are innumerable in the last chapter, here He says that they are hundreds upon thousands, manifold, divine and of various colors and forms. If we can visualize the whole Universe we can have an idea about what is meant. But is it as simple as that? No!
+</details>

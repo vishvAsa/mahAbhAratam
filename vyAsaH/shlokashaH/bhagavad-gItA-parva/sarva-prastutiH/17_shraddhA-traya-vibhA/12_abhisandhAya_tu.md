@@ -16,9 +16,17 @@ title = "12 अभिसन्धाय तु"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अभिसंधाय तु फलं दम्भार्थमपि चैव यत्।  
 इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम्॥17.12॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+अभिसंधाय तु फलं दम्भार्थमपि चैव यः।  
+इज्यते विद्धि तं यज्ञं राजसं चलमध्रुवम् ॥17.12॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,93 @@ title = "12 अभिसन्धाय तु"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.12॥ फलाभिसन्धियुक्तैर् दम्भगर्भो यशःफलश् च यः यज्ञ **इज्यते; तं यज्ञं राजसं विद्धि।**
-</details>
+॥17.12॥ फलाभिसन्धि-युक्तैर् दम्भ-गर्भो यशः-फलश् च यो यज्ञ **इज्यते, तं यज्ञं राजसं विद्धि।**
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥17.12॥ दम्भहेतुकत्वमिह दम्भार्थशब्देन विवक्षितमित्याह -- दम्भगर्भ इति। दाम्भिकत्वख्यापनाभिसन्धिरहित इत्यर्थः। केवलं दम्भगर्भस्तु तामसः। अत ऐहिकामुष्मिकफलसम्भेदमात्रमिह राजसत्वं विवक्षितत्वमित्यभिप्रायेणाऽऽह -- यशःफलश्चेति। दम्भानुसाराद्वा दृष्टैकफलत्वोक्तिः। भरतश्रेष्ठ,इति त्वं तु सात्त्विकयज्ञाद्यधिकारीत्यभिप्रायः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.12 That sacrifice, performed to gain fruits, full of ostentation and with fame as its aim, know that sacrifice to be characterised by Rajas.
+That sacrifice, performed to gain fruits, full of ostentation and with fame as its aim, know that sacrifice to be characterised by Rajas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥17.12॥ दम्भ-हेतुकत्वम् इह दम्भार्थ-शब्देन विवक्षितम् इत्याह -- **दम्भ-गर्भ** इति।  
+दाम्भिकत्व-ख्यापनाभिसन्धि-रहित इत्य् अर्थः।  
+केवलं दम्भ-गर्भस् तु तामसः।  
+अत ऐहिकामुष्मिक-फल-सम्भेद-मात्रम् इह राजसत्वं विवक्षितत्वम् इत्य् अभिप्रायेणाऽऽह -- **यशः-फलश् चेति**।  
+दम्भानुसाराद् वा दृष्टैक-फलत्वोक्तिः।  
+"भरत-श्रेष्ठ" इति त्वं तु सात्त्विक-यज्ञाद्य्-अधिकारीत्य् अभिप्रायः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'But that Yajña, know, Bharata-Chief! is Rājasa, which with an aim for fruit and for display—, one performs.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P25]] Sloka 17.12 17.12
+
+अभिसन्धाय  
+अभिसन्धाय तुतुतुतु फलम्  
+फलम्  
+फलम् दम्भार्थमपि  
+दम्भार्थमपि  
+दम्भार्थमपि चैव  
+चैव  
+चैव यत्  
+यत्  
+यत् ।  
+इज्यते  
+इज्यते भरतश्रेष्ठ  
+भरतश्रेष्ठ  
+भरतश्रेष्ठ तंतंतंतं यज्ञं  
+यज्ञं  
+यज्ञं विद्धि  
+विद्धि  
+विद्धि राजसम्  
+राजसम्  
+राजसम् ।।।।।।।। 12 ॥  
+भरतश्रेष्ठ Hey Arjuna, फलम् अभिसन्धाय Desiring to attain meager and impermanent fruits अपिच and  
+दम्भार्थं to get praised that he is performing such Yajna य: यज्ञ: इज्यते whichever Yajna is  
+performed, तं राजसं विद्धि know that as raajasa yajna.  
+फलाभिसन्धियुक्तैः  
+फलाभिसन्धियुक्तैः दम्भगर्भो  
+दम्भगर्भो  
+दम्भगर्भो यशःफलः  
+यशःफलः  
+यशःफलः च यः  
+यः  
+यः यज्ञ  
+यज्ञ  
+यज्ञ इज्यते  
+इज्यते  
+इज्यते, , , , तंतंतंतं यज्ञं  
+यज्ञं  
+यज्ञं राजसं  
+राजसं  
+राजसं विद्धि  
+विद्धि  
+विद्धि – By th  
+
+By th By those who desire some se who desire some benefits and associate benefits and associated with dambha and performed for the purpose of attaining fame only d with dambha and performed for the purpose of attaining fame only d with dambha and performed for the purpose of attaining fame only – whichever yajna is performed thus whichever yajna is performed thus – know that as raajasa.
+
+know that as raajasa.
+
+Page 25 of 48
+
+[[P26]] दम्भार्थम् – Indicates दम्भहेतुकत्व – explained as दम्भगर्भम् – filled with dambha – which is desire in  
+
+getting fame of the nature ‘this person performed such and such yajna’. Dambha is the cause of
+
+performing Yajna and not the fruit. They have desire in ऐहिकामुष्मिकफल – benefits attained here  
+and other worlds. Raajasatva is due to this desire in ऐहिकामुष्मिकफल.  
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +129,12 @@ title = "12 अभिसन्धाय तु"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.12॥ --,**अभिसंधाय** तु उद्दिश्य **फलं दम्भार्थमपि चैव यत् इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम्**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.12॥ --,**अभिसंधाय** तु उद्दिश्य **फलं दम्भार्थमपि चैव यत् इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम्**॥
@@ -75,41 +158,51 @@ Bharata.
 <details><summary>आनन्दगिरिः</summary>
 
 ॥17.12॥ राजसं यज्ञं हानार्थं दर्शयति -- **अभिसंधायेति।**
-स्वर्गाद्युद्दिश्य धार्मिकत्वख्यापनार्थं च यद्यजनं क्रियते तं यज्ञं रजसा
-निर्वृत्तं त्याज्यमवगच्छेत्यर्थः।
+स्वर्गाद् युद्दिश्य धार्मिकत्व-ख्यापनार्थं च यद् यजनं क्रियते तं यज्ञं रजसा
+निर्वृत्तं त्याज्यम् अवगच्छेत्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.12॥ राजसं यज्ञमाह -- **अभिसंधायेति।** विधिहीनं
-शास्त्रोक्तविधिहीनम्। असृष्टं न दत्तमन्नं यस्मिन् तं असृष्टान्नम्।
+॥17.12॥ राजसं यज्ञम् आह -- **अभिसंधायेति।** विधि-हीनं
+शास्त्रोक्त-विधि-हीनम्।  
+असृष्टं न दत्तम् अन्नं यस्मिन् तं असृष्टान्नम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.12॥ राजसं यज्ञं ज्ञापयति -- अभिसंधाय तु फलं स्वर्गादिफलमुद्दिश्य
-दम्भार्थमपि चैव इह धार्मिकत्वख्यापनार्थं च यदिज्यते यद्यजनं क्रियते तं
-यज्ञं राजसं रजसा निवृत्तं परिहरणार्थ विद्धि जानिहि। भरतश्रेष्ठेति
-संबोधयन् राजसयज्ञे तव योग्यता नास्तीति सूचयति।
+॥17.12॥ राजसं यज्ञं ज्ञापयति -- अभिसंधाय तु फलं स्वर्गादि-फलम् उद्दिश्य
+दम्भार्थम् अपि चैव इह धार्मिकत्व-ख्यापनार्थं च यदिज्यते यद्य् अजनं क्रियते तं
+यज्ञं राजसं रजसा निवृत्तं परिहरणार्थ विद्धि जानिहि।  
+भरत-श्रेष्ठेति
+संबोधयन् राजस-यज्ञे तव योग्यता नास्तीति सूचयति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.12॥ अभिसंधायेति। फलं काम्यं स्वर्गाद्यभिसंधायोद्दिश्य
-नत्वन्तःकरणशुद्धिं। तुर्नित्यप्रयोगवैलक्षण्यसूचनार्थः। दम्भो लोके
-धार्मिकत्वख्यापनं तदर्थमपि चैवेति विकल्पसमुच्चयाभ्यां
-त्रैविध्यसूचनार्थौ। पारलौकिकं फलमभिसंधायैव दम्भार्थत्वेऽपि
-पारलौकिकफलानभिसंधानेऽपि दम्भार्थमेवेति विकल्पेन द्वौ पक्षौ।
-पारलौकिकफलार्थमप्यैहिकलौकिकदम्भार्थमपीति समुच्चयेनैकः पक्षः।
-एवं,दृष्टादृष्टफलाभिसन्धिनान्तःकरणशुद्धिमनुद्दिश्य यदिज्यते यथाशास्त्रं
-यो यज्ञोऽनुष्ठीयते तं यज्ञं राजसं विद्धि,हानाय। हे भरतश्रेष्ठेति
-योग्यत्वसूचनम्।
+॥17.12॥ अभिसंधायेति।  
+फलं काम्यं स्वर्गाद्य्-अभिसंधायोद्दिश्य
+नत्वन्तःकरणशुद्धिं।  
+तुर् नित्य-प्रयोग-वैलक्षण्य-सूचनार्थः।  
+दम्भो लोके
+धार्मिकत्व-ख्यापनं तद् अर्थम् अपि चैवेति विकल्प-समुच्चयाभ्यां
+त्रैविध्य-सूचनार्थौ।  
+पार-लौकिकं फलम् अभिसंधायैव दम्भार्थत्वे ऽपि
+पार-लौकिक-फलानभिसंधाने ऽपि दम्भार्थमेवेति विकल्पेन द्वौ पक्षौ।
+पार-लौकिक-फलार्थमप्यैहिक-लौकिक-दम्भार्थम् अपीति समुच्चयेनैकः पक्षः।
+एवं,दृष्टाद् ऋष्ट-फलाभिसन्धिनान्तःकरणशुद्धिमनुद्दिश्य यदिज्यते यथाशास्त्रं
+यो यज्ञो ऽनुष्ठीयते तं यज्ञं राजसं विद्धि,हानाय।  
+हे भरतश्रेष्ठेति
+योग्यत्व-सूचनम्।
 </details>
-
 
 <details><summary>रामरायः - १२</summary>
 
-अभिसन्धायेति। हे भरतश्रेष्ठ! फलमभिसन्धाय दम्भार्थमपि चैव इज्यत इति यत् तं यज्ञं राजसं विद्धि। यदिज्यते तमिति वा। यदिति सामान्ये नपुंसकम् , यः इत्यर्थः। यथाविधि फलाभिसन्धिमता क्रियमाणः, यथाविधि दाम्भिकेन क्रियमाणश्च यज्ञो राजस इत्युच्यत इत्यर्थः॥१२॥
+अभिसन्धायेति।  
+हे भरत-श्रेष्ठ! फलम् अभिसन्धाय दम्भार्थम् अपि चैव इज्यत इति यत् तं यज्ञं राजसं विद्धि।  
+यदिज्यते तम् इति वा।  
+यद् इति सामान्ये नपुंसकम् , यः इत्य् अर्थः।  
+यथाविधि फलाभिसन्धिमता क्रियमाणः, यथाविधि दाम्भिकेन क्रियमाणश् च यज्ञो राजस इत्युच्यत इत्य् अर्थः॥१२॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -119,13 +212,19 @@ That which is offered, O best of the Bharatas, with a view to reward and for ost
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-अभिसंधायेति । स्वर्गादिफलार्थं वा दम्भार्थं वा क्रियमाणो यज्ञो राजस इत्यर्थः ।
+अभिसंधायेति ।  
+स्वर्गादि-फलार्थं वा दम्भार्थं वा क्रियमाणो यज्ञो राजस इत्य् अर्थः ।
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अभिसंधायेति । भरतानां कौरवाणां श्रेष्ठत्वात् हे भरतश्रेष्ठ ! तुशब्दः सत्त्वयज्ञवैलक्षण्यद्योतकः । स्वर्गादि फलमभिसंधायोद्दिश्य दम्भार्थं महत्त्वख्यापनार्थमपि च यो यज्ञ इज्यते तं यज्ञं राजसं विद्धि चित्तशुद्ध्यनुपयोगात् ।  
+अभिसंधायेति ।  
+भरतानां कौरवाणां श्रेष्ठत्वात् हे भरत-श्रेष्ठ !  
+तुशब्दः सत्त्व-यज्ञ-वैलक्षण्यद्योतकः ।  
+स्वर्गादि फलम् अभिसंधायोद्दिश्य दम्भार्थं महत्त्वख्यापनार्थम् अपि च यो यज्ञ इज्यते  
+तं यज्ञं राजसं विद्धि चित्त-शुद्ध्य्-अनुपयोगात् ।  
 तामसयज्ञमाह—
+</details>
 </details>
 </details>
 
@@ -157,7 +256,7 @@ But that which is performed with the hope of some reward, as also for ostentatio
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥17.11 -- 17.13॥ अफलेत्यादि परिचक्षते इत्यन्तम्। मनः समाधाय निश्चयेनानुसंधाय। दम्भार्थमपीति -- दंभः लोको +++(N लोके )+++ मामेवं -- विधं जानीयादिति। विधिहीनमिति -- शास्त्रोक्तक्रियाविहीनम् तदेवासृष्टान्नादिभिर्विशेषणैर्वितन्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -305,3 +404,15 @@ But when a sacrifice is performed, O highest of the descendants of Bharata! with
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P159]] SLOKAM 12  
+अभिसंधाय तु फलं दम्भार्थमपि चैव यत्।  
+इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम्॥  
+abhisandhAya tu phalam dambhArtham api ca eva yat ।  
+ijyate bharataSreshTha tam yaj~nam viddhi rAjasam ॥  
+Meaning:  
+
+The rAjasik yaj~na, Oh the best among the clan of Bharata, is the one undertaken with the expectation of result or for ostentation. Comments: All yaj~nAs done with the expectation of fruit are rAjasik only, says KrshNa because they are performed out of desire for worldly things or at its best with the desire for heaven. Hence it creates more karma and results in more births. These could also be done for the sake of ostentation which is even worse as it only results in arrogance and does not produce the result expected. Such people are the ones described in the previous chapter as Asurik.
+</details>

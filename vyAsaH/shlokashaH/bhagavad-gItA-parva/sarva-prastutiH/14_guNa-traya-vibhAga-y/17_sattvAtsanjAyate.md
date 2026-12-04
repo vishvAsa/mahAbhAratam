@@ -16,9 +16,17 @@ title = "17 सत्त्वात्सञ्जायते"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।  
 प्रमादमोहौ तमसो भवतोऽज्ञानमेव च॥14.17॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।  
+प्रमादमोहौ जायेते तमसोऽज्ञानमेव च॥14.17॥
+</details>
 </details>
 
 </div>
@@ -26,19 +34,40 @@ title = "17 सत्त्वात्सञ्जायते"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-तद् अधिकसत्त्वादिजनितं निर्मलादिफलं किम् इत्य् अत्र आह -- 
+तद् अधिक-सत्त्वादि-जनितं निर्मलादि-फलं किम् इत्य् अत्राह --
 
 ॥14.17॥ एवं परम्परया जाताद् अधिक-**सत्त्वाद्**  
-आत्म-याथात्म्यापरोक्षरूपं **ज्ञानं जायते।**  
+आत्म-याथात्म्यापरोक्ष-रूपं **ज्ञानं जायते।**
 
-**तथा प्रवृद्धाद् रजसः** स्वर्गादि-फल-**लोभः** जायते  
-तथा प्रवृद्धाच् च  
-तमसः प्रमादो ऽनवधान-निमित्तासत्कर्मणि प्रवृत्तिः;  
-ततश् च मोहो विपरीतज्ञानम्;  
-ततश् च अधिकतरं तमः;  
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+From the increase of Sattva, knowledge i.e., 'true and direct knowledge' of the self arises.
+</details>
+</details>
+
+**तथा प्रवृद्धाद् रजसः** स्वर्गादि-फल-**लोभो** जायते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+From Rajas develops likewise 'intense desire' for heaven etc.
+</details>
+</details>
+
+तथा प्रवृद्धाच् च तमसः प्रमादो ऽनवधान-निमित्तासत्-कर्मणि प्रवृत्तिः;  
+ततश् च मोहो विपरीत-ज्ञानम्;  
+ततश् चाधिकतरं तमः;  
 ततश् च **अज्ञानं** ज्ञानाभावः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+From Tamas similarly develops 'negligence' leading to evil deeds; and from this, delusion, i.e., erroneous knowledge; and from that still more Tamas; and thence ignorance, namely absence of knowledge.
+</details>
+</details>
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
@@ -46,14 +75,180 @@ title = "17 सत्त्वात्सञ्जायते"
 ॥14.17॥ No commentary.
 </details>
 
-<details><summary>आदिदेवानन्दः</summary>
-
-14.17 From the increase of Sattva, knowledge i.e., 'true and direct knowledge' of the self arises. From Rajas develops likewise 'intense desire' for heaven etc. From Tamas similarly develops 'negligence' leading to evil deeds; and from this, delusion, i.e., erroneous knowledge; and from that still more Tamas; and thence ignorance, namely absence of knowledge.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'From Satvam springs forth wisdom; from Rajas avidity itself; inattention and infatuation come from Tamas, as well as unwisdom.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P33]] Sloka 14.17
+
+तद्  
+तद् अधिकसत्त्वादिजनितं  
+अधिकसत्त्वादिजनितं  
+अधिकसत्त्वादिजनितं निर्मलादिफलं  
+निर्मलादिफलं  
+निर्मलादिफलं किम्  
+किम्  
+किम् इति  
+इति  
+इति अत्रअत्रअत्रअत्र आह  
+आह  
+आह –  
+
+Which are those fruits attained that are without any blemish and are due to increased satva guna is being told now.
+
+सत्त्वात्सञ्जायते  
+सत्त्वात्सञ्जायते ज्ञानं  
+ज्ञानं  
+ज्ञानं रजसो  
+रजसो  
+रजसो लोभ  
+लोभ  
+लोभ एव  
+एव  
+एव च ।  
+प्रमादमोहौ  
+प्रमादमोहौ तमसो  
+तमसो  
+तमसो भवतोऽज्ञा  
+भवतोऽज्ञा  
+भवतोऽज्ञानमेव  
+नमेव  
+नमेव च ।।।।।।।। 17 ॥  
+17 ॥  
+सत्त्वात् Due to satva guna which has increased, ज्ञानं सञ्जायते true knowledge arises. रजस: From  
+the quality of rajas लोभ एव च desire in fruits arises. तमस: From tamas प्रमादमोहौ negligence and  
+delusion अज्ञानमेव च भवत: and ignorance only will occur.  
+एवं  
+एवं परम्परया  
+परम्परया  
+परम्परया जाताद्  
+जाताद्  
+जाताद् अधिकसत्त्वा  
+अधिकसत्त्वा  
+अधिकसत्त्वात्त्त्त् आत्मयाथात्म्यापरोक्षरूपं  
+आत्मयाथात्म्यापरोक्षरूपं  
+आत्मयाथात्म्यापरोक्षरूपं ज्ञानं  
+ज्ञानं  
+ज्ञानं जायते  
+जायते  
+जायते । तथा  
+तथा  
+तथा प्रवृद्धाच्च  
+प्रवृद्धाच्च  
+प्रवृद्धाच्च रजसः  
+रजसः  
+रजसः स्वर्गादिफललोस्  
+वर्गादिफललोस्  
+वर्गादिफललोभो  
+भो  
+जायते  
+जायते । तथा  
+तथा  
+तथा प्रवृद्धात्  
+प्रवृद्धात्  
+प्रवृद्धात् च तमसः  
+तमसः  
+तमसः प्रमादः  
+प्रमादः  
+प्रमादः अनवधाननिमित्तासत्कर्मणि  
+अनवधाननिमित्तासत्कर्मणि  
+अनवधाननिमित्तासत्कर्मणि प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः, , , , ततः  
+ततः  
+ततः च मोहो  
+मोहो  
+मोहो विपरीतज्ञानम्  
+विपरीतज्ञानम्  
+विपरीतज्ञानम्, , , , ततः  
+ततः  
+ततः च  
+अधिकतरं  
+अधिकतरं तमः  
+तमः  
+तमः, , , , ततः  
+ततः  
+ततः च अज्ञानं  
+अज्ञानं  
+अज्ञानं । ज्ञानाभावः  
+ज्ञानाभावः  
+ज्ञानाभावः ।  
+एवं  
+एवं परम्परया  
+परम्परया  
+परम्परया जाताद्  
+जाताद्  
+जाताद् अधिकसत्त्वात्  
+अधिकसत्त्वात्  
+अधिकसत्त्वात् आत्मयाथात्म्यापरोक्षरूपं  
+आत्मयाथात्म्यापरोक्षरूपं  
+आत्मयाथात्म्यापरोक्षरूपं ज्ञानं  
+ज्ञानं  
+ज्ञानं जायते  
+जायते  
+जायते – Thus from the satva guna which  
+
+Thus from the satva guna which has increased successively the knowledge of the form of direct and true knowledge of the nature of the Self arises.
+
+तथा  
+तथा प्रवृद्धाच्च  
+प्रवृद्धाच्च  
+प्रवृद्धाच्च रजसः  
+जसः  
+जसः स्वर्गादिफललोभोस्  
+वर्गादिफललोभोस्  
+वर्गादिफललोभो जायते  
+जायते  
+जायते – In the same way, from increased rajas, desire to  
+
+In the same way, from increased rajas, desire to experience the fruits of svarga and others arises.
+
+तथा  
+तथा प्रवृद्धात्  
+प्रवृद्धात्  
+प्रवृद्धात् च तमसः  
+तमसः  
+तमसः प्रमादः  
+प्रमादः  
+प्रमादः अनवधाननिमित्तासत्कर्मणि  
+अनवधाननिमित्तासत्कर्मणि  
+अनवधाननिमित्तासत्कर्मणि प्रवृत्तिः  
+प्रवृत्तिः  
+प्रवृत्तिः – In the same way, from increased tamas  
+
+In the same way, from increased tamas engagement in evil dee engagement in evil deeds due to non ds due to non ds due to non-attention or negligence happens.
+
+attention or negligence happens.
+
+Page 33 of 53
+
+[[P34]] ततः  
+ततः च मोहो  
+मोहो  
+मोहो विपरीतज्ञानम्  
+विपरीतज्ञानम्  
+विपरीतज्ञानम्, , , , ततः  
+ततः  
+ततः च अधिकतरं  
+अधिकतरं  
+अधिकतरं तमः  
+तमः  
+तमः, , , , ततः  
+ततः  
+ततः च अज्ञानं  
+अज्ञानं  
+अज्ञानं । ज्ञानाभावः  
+ज्ञानाभावः  
+ज्ञानाभावः – from that delusion or wrong  
+
+from that delusion or wrong knowledge, from that further increase in tamas and again from that ignorance or absence of proper knowledge proper knowledge happens.
+
+happens.
+
+In the previous sloka it was told that from the quality of satva the excess impurities of mind will be removed and their mind will become pure. It was also told that from the quality of rajas which has increased grief arises and from the quality of tamas which has increased ignorance arises. When these conditions happen, what important things happen due to them is told here. In the mind which is pure, knowledge of discrimination arises and the leads to the realization of the knowledge of the Self. From the quality of rajas, desire in the experience of wordly and heavenly pleasures arises. When the quality of tamas increases, engagement in wrong activities happens and that leads to wrong knowledge and finally lack of knowledge.
 </details>
 </details>
 
@@ -62,6 +257,12 @@ title = "17 सत्त्वात्सञ्जायते"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥14.17॥ --,**सत्त्वात्** लब्धात्मकात् **संजायते** समुत्पद्यते **ज्ञानम्; रजसो लोभ एव च; प्रमादमोहौ** च उभौ **तमसो भवतः; अज्ञानमेव च** भवति॥ किं च --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥14.17॥ --,**सत्त्वात्** लब्धात्मकात् **संजायते** समुत्पद्यते **ज्ञानम्; रजसो लोभ एव च; प्रमादमोहौ** च उभौ **तमसो भवतः; अज्ञानमेव च** भवति॥ किं च --,
@@ -87,8 +288,9 @@ discrimination.\]; eva ca, to be sure. Further,
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.17॥ विहितप्रतिषिद्धज्ञानकर्माणि सत्त्वादीनां लक्षणानि संक्षिप्य
-दर्शयति -- **किञ्चेति।** ज्ञानं सर्वकरणद्वारकम्। अज्ञानं विवेकाभावः।
+॥14.17॥ विहित-प्रतिषिद्ध-ज्ञान-कर्माणि सत्त्वादीनां लक्षणानि संक्षिप्य
+दर्शयति -- **किञ्चेति।** ज्ञानं सर्व-करण-द्वारकम्।  
+अज्ञानं विवेकाभावः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -98,33 +300,54 @@ discrimination.\]; eva ca, to be sure. Further,
 
 <details><summary>धनपतिः</summary>
 
-॥14.17॥ किंच गुणेभ्यो भवति एतादृशफलवैचित्र्यमित्यपेक्षायामाह --
-सत्त्वादिति। रजस्तमसी अभिभूय लब्धात्मकात्मत्त्वाज्ज्ञानं संजायते। रजसा
-सत्त्वं तमश्चाभिभूय लब्धस्वरुपाल्लोभः संजायते। चः
-प्रवृत्त्यादिसमुच्चायार्थः। एवकारो व्यभिचारवारणार्थः। एवं रजःसत्त्वं
-चाभिभूयोद्भूतात्तमसः प्रमादमोहौ भवतोऽज्ञानं च भवति। अव्ययार्थः
-प्राग्वत्। तथाच प्रकाशजनकसत्त्वकार्यस्य कर्मणः प्रकाशबहुलं सुखमेव
-फलमनुरुपं लोभादिजन्करजःकार्यस्य कर्मणः दुःखबहुलमेव फलमनुरुपं
-प्रमादादिजनकं तमःकार्यस्य कर्मणोऽज्ञानबहुलमेव फलं उचितमिति भावः।
+॥14.17॥ किंच गुणेभ्यो भवति एतादृश-फल-वैचित्र्यमित्य् अपेक्षायाम् आह --
+सत्त्वाद् इति।  
+रजस्तम् असी अभिभूय लब्धात्मकात्मत्त्वाज्ज्ञानं संजायते।  
+रजसा
+सत्त्वं तमश् चाभिभूय लब्ध-स्वरुपाल्लोभः संजायते।  
+चः
+प्रवृत्त्यादि-समुच्चायार्थः।  
+एव कारो व्यभिचार-वारणार्थः।  
+एवं रजः-सत्त्वं
+चाभिभूयोद्भूतात्तमसः प्रमादमोहौ भवतो ऽज्ञानं च भवति।  
+अव्ययार्थः
+प्राग्वत्।  
+तथाच प्रकाश-जनक-सत्त्व-कार्यस्य कर्मणः प्रकाश-बहुलं सुखम् एव
+फलम् अनुरुपं लोभादिजन्करजःकार्यस्य कर्मणः दुःख-बहुलम् एव फलम् अनुरुपं
+प्रमादादि-जनकं तमःकार्यस्य कर्मणो ऽज्ञान-बहुलम् एव फलं उचितम् इति भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.17॥ एतादृशे फलवैचित्र्ये पूर्वोक्तमेव हेतुमाह -- सर्वकरणद्वारकं
-प्रकाशरूपं ज्ञानं सत्त्वात्संजायते; अतस्तदनुरूपं सात्त्विकस्य कर्मणः
-प्रकाशबहुलं सुखं फलं भवति। रजसो लोभो विषयकोटिप्राप्त्यापि
-निवर्तयितुमशक्योऽभिलाषविशेषो जायते। तस्य च निरन्तरमुपचीयमानस्य
-पूरयितुमशक्यस्य सर्वदा। दुःखहेतुत्वात्तत्पूर्वकस्य राजसस्य कर्मणो दुःखं
-फलं भवति। एवं प्रमादमोहौ तमसः सकाशाद्भवतो जायेते। अज्ञानमेव च भवति।
-एवकारः प्रकाशप्रवृत्तिव्यावृत्त्यर्थः। अतस्तामसस्य
-कर्मणस्तामसज्ञानादिप्रायमेव फलं भवतीति युक्तमेवेत्यर्थः। अत्र
-चाज्ञानमप्रकाशः प्रमादो मोहश्चाप्रकाशोऽप्रवृत्तिश्चेत्यत्र व्याख्यातौ।
+॥14.17॥ एतादृशे फल-वैचित्र्ये पूर्वोक्तम् एव हेतुम् आह -- सर्व-करण-द्वारकं
+प्रकाश-रूपं ज्ञानं सत्त्वात् संजायते;  
+अतस् तद् अनुरूपं सात्त्विकस्य कर्मणः
+प्रकाश-बहुलं सुखं फलं भवति।  
+रजसो लोभो विषय-कोटि-प्राप्त्यापि
+निवर्तयितुमशक्यो ऽभिलाषविशेषो जायते।  
+तस्य च निरन्तरम् उपचीयमानस्य
+पूरयितुम् अशक्यस्य सर्वदा।  
+दुःख-हेतुत्वात् तत्-पूर्वकस्य राजसस्य कर्मणो दुःखं
+फलं भवति।  
+एवं प्रमादमोहौ तमसः सकाशाद् भवतो जायेते।  
+अज्ञानम् एव च भवति।
+एव कारः प्रकाश-प्रवृत्ति-व्यावृत्त्य्-अर्थः।  
+अतस् तामसस्य
+कर्मणस् तामस-ज्ञानादि-प्रायम् एव फलं भवतीति युक्तम् एवेत्यर्थः।  
+अत्र
+चाज्ञानम् अप्रकाशः प्रमादो मोहश्चाप्रकाशो ऽप्रवृत्तिश् चेत्य्-अत्र व्याख्यातौ।
 </details>
-
 
 <details><summary>रामरायः - १७</summary>
 
-सत्त्वादिति। सत्वाज्ज्ञानं सञ्जायते, रजसो लोभ एव सञ्जायते च, तमसः प्रमादमोहौ भवतः, अज्ञानमेव भवति च। प्रवृद्धेभ्य एव सत्त्वादिभ्य उक्तकार्यसम्भव इत्यभिप्रेत्याह`—`लब्धात्मकादिति। रजस्तमोभिभवपूर्वकं प्राप्तप्रतिष्ठादित्यर्थः। एवं लब्धात्मकाद् रजसो, लब्धात्मकात् तमसश्चेत्यपि बोध्यम्। अज्ञानं निद्रादिरूपं मूलाज्ञानम्। ज्ञानाभाव इति रामानुजः। अभावस्य जनिलक्षणभाव- विकारायोगात् तदुक्तमुपेक्ष्यम्॥१७॥
+सत्त्वाद् इति।  
+सत्वाज्ज्ञानं सञ्जायते, रजसो लोभ एव सञ्जायते च, तमसः प्रमादमोहौ भवतः, अज्ञानम् एव भवति च।  
+प्रवृद्धेभ्य एव सत्त्वादिभ्य उक्त-कार्य-सम्भव इत्यभिप्रेत्याह`—`लब्धात्मकाद् इति।  
+रजस्-तमोभिभव-पूर्वकं प्राप्त-प्रतिष्ठादित्यर्थः।  
+एवं लब्धात्मकाद् रजसो, लब्धात्मकात् तमसश्चेत्यपि बोध्यम्।  
+अज्ञानं निद्रादि-रूपं मूलाज्ञानम्।  
+ज्ञानाभाव इति रामानुजः।  
+अभावस्य जनिलक्षणभाव- विकारायोगात् तद् उक्तम् उपेक्ष्यम्॥१७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -134,14 +357,24 @@ From Sattva arises wisdom, and greed from Rajas; heedlessness and error arise fr
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-सत्त्वादिति । सत्त्वात्सत्त्वगुणाविर्भूतेर्ज्ञानं कार्याकार्यविवेकज्ञानं संजायते समुत्पद्यते । रजसो रजोगुणाविर्भूतेर्लोभः पदार्थादितृष्णा संजायते । तमसः तमोगुणाविर्भूतेः प्रमादमोहौ भवतः । अज्ञानं बुद्धिजाड्यमितिकर्तव्यतानभिज्ञत्वं च संजायत इत्यर्थः ।  
-गुणानां ज्ञानादिकार्यमुक्त्वा सत्त्वादिगुणनिष्ठानां गतिमाह-
+सत्त्वाद् इति ।  
+सत्त्वात् सत्त्व-गुणाविर्भूतेर् ज्ञानं कार्याकार्य–विवेक-ज्ञानं संजायते समुत्पद्यते ।  
+रजसो रजो-गुणाविर्भूतेर् लोभः पदार्थादितृष्णा संजायते ।  
+तमसः तमो-गुणाविर्भूतेः प्रमादमोहौ भवतः ।  
+अज्ञानं बुद्धि-जाड्यम् इतिकर्तव्यतानभिज्ञत्वं च संजायत इत्य् अर्थः ।  
+गुणानां ज्ञानादि-कार्यम् उक्त्वा सत्त्वादि-गुण-निष्ठानां गतिमाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-सत्त्वादिति । सत्त्वात् सत्त्वगुणोद्रकप्रभवात्कर्मणः आत्मानात्मविवेकज्ञानं जायते । तस्य निरतिशयसुखं फलं भवति । रजसो दुःखहेतुत्वात् तत्पूर्वकस्य कर्मणः दुःखमेव फलं भवति । तमसस्तमौद्रिक्तकर्मणः प्रमादमोहौ फलं भवतः अज्ञानमेव च ।  
-सत्त्वादिप्रवृत्तिप्रधानानां फलभेदं प्रत्याययति—
+सत्त्वाद् इति ।  
+सत्त्वात् सत्त्व-गुणोद्रक-प्रभवात् कर्मणः  
+आत्मानात्म-विवेक-ज्ञानं जायते ।  
+तस्य निरतिशय-सुखं फलं भवति ।  
+रजसो दुःख-हेतुत्वात् तत्-पूर्वकस्य कर्मणः दुःखम् एव फलं भवति ।  
+तमसस्तमौद्रिक्त-कर्मणः प्रमादमोहौ फलं भवतः अज्ञानम् एव च ।  
+सत्त्वादि-प्रवृत्ति-प्रधानानां फल-भेदं प्रत्याययति—
+</details>
 </details>
 </details>
 
@@ -374,3 +607,19 @@ From goodness is produced knowledge, from passion avarice, and from darkness hee
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P77]] SLOKAM 17  
+सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।  
+प्रमादमोहौ तमसो भवतोऽज्ञानमेव च॥  
+sattvAt sanjAyate j~nAnam rajasa: lobha eva ca ।  
+pramAdamohau tamasa: bhavata: aj~nAnam eva ca ॥  
+Meaning:  
+
+Wisdom arises from sattva, greed from rajas and negligence and delusion and ignorance from tamas.
+
+Comments: From sattva one gets knowledge which stands for all the effects of sattva like mental peace, joy, luminance etc.
+
+From rajas, greed that is accompanied by anger, arrogance etc. result and from tamas all the evil effects that are described already like negligence, delusion, lethargy, listlessness etc., arise.
+</details>

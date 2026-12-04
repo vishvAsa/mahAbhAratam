@@ -16,9 +16,17 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/44_kRShigauraxyavANi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम्।  
 परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम्॥18.44॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम्।  
+परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम्॥18.44॥
+</details>
 </details>
 
 </div>
@@ -26,35 +34,60 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/44_kRShigauraxyavANi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥18.44॥**कृषिः** सस्योत्पादन-कर्षणम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Agriculture' is cultivation to produce crops.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.44॥ रूढिं व्युत्पत्तिं चानुसृत्य  
 फलतः स्वरूपतश्च कृषिं दर्शयति -- सस्योत्पादनं कर्षणमिति। एवं वाणिज्यव्याख्यानेऽपि ग्राह्यम्। 
 </details>
-
+</details>
 
 **गोरक्ष्यं** पशु-पालनम् इत्यर्थः।  
 
-<details><summary>वेङ्कटनाथः</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
 
-गौः रक्ष्या यत्र; तत्कर्म गोरक्ष्यमित्यभिप्रायेणाऽऽहपशुपालनमिति। रक्ष्यमिति भावार्थं वा; रक्षणमित्यर्थः। गौरक्ष्यमिति वा पाठः। गा रक्षतीति गोरक्षः; तस्य कर्म गौरक्ष्यं पशुपालनं वणिजः कर्म वाणिज्यमितिवत्। 
+The meaning of 'cattle breeding' is the protection and rearing of cattle.
 </details>
 
+<details><summary>वेङ्कटनाथः</summary>
+
+गौः रक्ष्या यत्र; तत्कर्म गोरक्ष्यमित्यभिप्रायेणाऽऽह पशुपालनमिति। रक्ष्यमिति भावार्थं वा; रक्षणमित्यर्थः। गौरक्ष्यमिति वा पाठः। गा रक्षतीति गोरक्षः; तस्य कर्म गौरक्ष्यं पशुपालनं वणिजः कर्म वाणिज्यमितिवत्। 
+</details>
+</details>
 
 **वाणिज्यं** धन-सञ्चय-हेतु-भूतं क्रय-विक्रयात्मकं कर्म।  
 एतद् **वैश्य**स्य **स्वभावजं कर्म।** 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Trade' is the activity causing the amassing of wealth through buying and selling.
+This is the duty of Vaisya born of his inherent nature.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं विशः कर्म वैश्यङ्गुणवचनब्राह्मणादिभ्यः कर्मणि च \[अष्टा.5।1।124\] इति ष्यञ्प्रत्ययः।  
 </details>
-
+</details>
 
 पूर्व-वर्ण-त्रय-परिचर्या-रूपं **शूद्रस्य स्वभावजं कर्म।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The duty of a Sudra, born of his inherent nature, is service to the three Orders mentioned earlier.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -62,16 +95,22 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 शास्त्रान्तरानुसारेण परिचर्यायाः प्रकृतत्रितयानुबन्धित्वमाह -- पूर्ववर्णत्रयेति। 
 </details>
-
+</details>
 
 तद् एतच् चतुर्णां वर्णानां  
 वृत्तिभिः सह  
 कर्तव्यानां शास्त्र-विहितानां यज्ञादि-कर्मणां प्रदर्शनार्थम् उक्तम्।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+All these have been described to stress that the occupational activities of the four stations are auxiliary to the performance of sacrifices etc., which are ordained by the Sastra.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 > ननु षट्कर्मा ब्राह्मणः;  
-त्रिकर्माणौ क्षत्ति्रयवैश्यौ;  
+त्रिकर्माणौ क्षत्रियवैश्यौ;  
 शूद्रस्यापि 
 >
 > > भार्यारतिः शुचिर् भृत्य-  
@@ -85,35 +124,55 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 इत्यत्राऽऽह
 -- तदेतदिति।  
 </details>
-
+</details>
 
 यज्ञादयो हि त्रयाणां वर्णानां साधारणाः;  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sacrifices etc., are common to the first three stations.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 प्रदर्शनीयान् उदाहरति यज्ञादयो हीति।  
 </details>
+</details>
 
 शमदमादयो ऽपि त्रयाणां वर्णानां मुमुक्षूणां साधारणाः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Control of the senses etc., are common to those who, among the first three stations, are anxious for release.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 प्रदर्शनार्थत्वे हेत्व्-अन्तरम् आह - शमदमादयोऽपीति। 
 </details>
-
+</details>
 
 ब्राह्मणस्य तु सत्त्वोद्रेकस्य स्वाभाविकत्वेन  
 शमदमादयः सुखोपादाना इति कृत्वा  
-तस्य शमदमादयः स्वभावजं कर्म इत्य् उक्तम्। 
+तस्य शमदमादयः स्वभावजं कर्मेत्य् उक्तम्। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+As a Brahmana possesses preponderance of Sattva, and as the control of the senses, mind etc., can be performed by him easily and naturally, control of the senses etc., have been prescribed as his duty.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
-शमादीनां मोक्षार्थिवर्णत्रयसाधारण्येन कथं ब्राह्मणस्यैव तदुक्तमित्यत्राऽऽहब्राह्मणस्य त्विति।  
+शमादीनां मोक्षार्थिवर्णत्रयसाधारण्येन कथं ब्राह्मणस्यैव तदुक्तमित्यत्राऽऽह ब्राह्मणस्य त्विति।  
 
 "स्वभावप्रभवैः" \[18।41\] इति पूर्वोक्तानुविधानात्  
 सहजत्व-विवक्षया ऽत्र  
 स्वभावजशब्द इत्यभिप्रायेणाऽऽह  --  
 सत्त्वोद्रेकस्य स्वाभाविकत्वेन शमदमादयः सुखोपादाना इति।
+</details>
 </details>
 
 क्षत्रिय-वैश्ययोस् तु  
@@ -121,26 +180,44 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 शम-दमादयो दुःखोपादाना इति कृत्वा  
 न "तत्-कर्म" +इत्य् उक्तम्। 
 
-<details><summary>वेङ्कटनाथः</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
 
-वर्णान्तरगुणसम्भेदं निर्वहति -- क्षत्ति्रयवैश्ययोरिति।  
-न तत्-कर्मेत्य् उक्तम् इति तत्कर्मेति नोक्तमित्यन्वयः।  
+As control of the mind, senses etc., can be performed only with difficulty by the Ksatriyas and the Vaisyas owing to the preponderance of Rajas and Tamas respectively in them, these have not been stated as their duty.
 </details>
 
+<details><summary>वेङ्कटनाथः</summary>
+
+वर्णान्तरगुणसम्भेदं निर्वहति -- क्षत्रियवैश्ययोरिति।  
+न तत्-कर्मेत्य् उक्तम् इति तत्कर्मेति नोक्तमित्यन्वयः।  
+</details>
+</details>
 
 ब्राह्मणस्य तु वृत्तिर् याजनाध्यापन-प्रतिग्रहाः। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The occupation of a Brahmana is officiating as priest in sacrifices, teaching the Vedas and receiving gifts.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 उक्तानां वृत्तीनां प्रदर्शनार्थत्वाय चतुर्णां वृत्त्यंशं 
-विविच्य विविनक्तिब्राह्मणस्य तु वृत्तिरित्यादिना। 
+विविच्य विविनक्ति ब्राह्मणस्य तु वृत्तिर् इत्यादिना। 
 </details>
-
+</details>
 
 क्षत्रियस्य जन-पद-परिपालनम्।  
 वैश्यस्य कृष्य्-आदयो यथोक्ताः।  
 शूद्रस्य तु कर्तव्यं वृत्तिश् च  
-पूर्व-वर्ण-त्रय-परिचर्या +एव।
+पूर्व-वर्ण-त्रय-परिचर्यैव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The occupation of a Ksatriya is protecting the people and that of the Vaisyas is farming etc., as mentioned before. The duty and occupation of the Sudra is service to the three stations.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -160,9 +237,8 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 इति तद् इदम् अभिप्रेत्याऽऽह --  
 शूद्रस्य तु कर्तव्यं वृत्तिश्च  
-पूर्ववर्णन्त्रयपरिचर्यैवेति।  
+पूर्ववर्णत्रयपरिचर्यैवेति।  
 </details>
-
 
 <details><summary>वेङ्कटनाथः - पूर्व-वर्ण-परिचर्यैव?</summary>
 
@@ -358,12 +434,10 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 इति।
 
-
 <details><summary>पाठान्तरम् (द्रष्टुं नोद्यम्)</summary>
 
 शूद्रः प्रथमजातिर्न वः पर्युत्थास्यामीति; वैश्यो द्वितीयजातिर्न वो बीजानि वर्धयिष्यामीति; क्षत्रियस्तृतीयजातिर्न वः परित्रास्य इति। तान् ब्राह्मण इत्याह। आस्थिता यूयं न वो वक्ष्यामि इति।
 </details>
-
 
 अत्र पर्युत्थानं परिचर्या।  
 एवं "शूद्रः साधुः" इत्यादि-प्रकरणान्तराणि च द्रष्टव्यानि। 
@@ -371,7 +445,6 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 एतेन "न शूद्रा भगवद्-भक्ताः" इत्य्-आदि-स्तुति-वाक्येन  
 वर्ण-त्रय-परिचर्यादि-निवृत्ति-प्रसङ्गोऽपि प्रत्युक्तः;  
 भगवद्-एकान्त-शूद्रस्यैव पर्युत्थान-विधेः।  
-
 </details>
 
 <details><summary>वेङ्कटनाथः - स्तुति-मात्रं विप्रत्व-वचनम्</summary>
@@ -404,9 +477,7 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 यत् तु शारीर-सत्त्वादि-गुण-तारतम्य-निबन्धनं जाति-रूपं ब्राह्मण्यादिकं;  
 तस्यान्तर-सत्त्वोन्मेषादाव् अप्य् अनुवृत्तेर्  
 आशरीर-पातं जाति-नियमः स्थित एव।+++(5)+++  
-
 </details>
-
 
 <details><summary>वेङ्कटनाथः - वर्ण-धर्म-स्थितिः</summary>
 
@@ -420,7 +491,6 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 \[म.भा.5।41।5\] 
 
 इति।+++(5)+++ 
-
 </details>
 
 <details><summary>वेङ्कटनाथः - भागवतय् आदरः</summary>
@@ -445,7 +515,6 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 \[गा.रु.पू.ख.219।7।8\] 
 
 इत्य्-आदिकम् अनुपप्लव-पर्यन्ततयाऽपि निर्व्यूढम्।+++(4)+++ 
-
 </details>
 
 <details><summary>वेङ्कटनाथः - साम्योक्तिर् अर्थवादः</summary>
@@ -470,25 +539,122 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 इति।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-
-
-[रामानुजीये संवलितः।]
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-18.44 'Agriculture' is cultivation to produce crops. The meaning of
-'cattle breeding' is the protection and rearing of cattle. 'Trade' is the activity causing the amassing of wealth through buying and selling.
-This is the duty of Vaisya born of his inherent nature. The duty of a Sudra, born of his inherent nature, is service to the three Orders mentioned earlier. All these have been described to stress that the occupational activities of the four stations are auxiliary to the performance of sacrifices etc., which are ordained by the Sastra. Sacrifices etc., are common to the first three stations. Control of the senses etc., are common to those who, among the first three stations, are anxious for release. As a Brahmana possesses preponderance of Sattva, and as the control of the senses, mind etc., can be performed by him easily and naturally, control of the senses etc., have been prescribed as his duty. As control of the mind, senses etc., can be performed only with difficulty by the Ksatriyas and the Vaisyas owing to the preponderance of Rajas and Tamas respectively in them, these have not been stated as their duty. The occupation of a Brahmana is officiating as priest in sacrifices, teaching the Vedas and receiving gifts. The occupation of a Ksatriya is protecting the people and that of the Vaisyas is farming etc., as mentioned before. The duty and occupation of the Sudra is service to the three stations.
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Agriculture, cattle-tending, and commerce are duties native to a Vaiṣya. And service constitutes the duty native to a Sūdra.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P9]] Sloka 18.44 Page 9 of 91
+
+[[P10]] कृषिगोर©यवाणि¨यं वै¤यकमn †वभावजम् ।  
+कृषि Agriculture of the form of growing plants गोर©य rearing of cattle वाणि¨यं trade of the form of  
+buying and selling वै¤यकमn †वभावजम् these are the duties born of the inherent nature of a vyshya.  
+कृषिः – स†यो]पादनं कषnणम् । गोर©यं - पशुपालनम् इ]यथnः । वाणि¨यं - धनसंचयहेतुभूतं vयविvया]मकं कमn । एतद्  
+वै¤य†य †वभावजं कमn ।  
+
+krushi means cultivation of plants. Gorakshyam means rearing cattle. vaaNijya means trade of the form of buying and selling leading to amassing wealth. These are the duties born of the inherent nature of a vyshya.
+
+कृषि: - The meaning is given based on popular usage and special derivation. Its nature is कषnण –  
+
+cultivation. The result is growing plants.
+
+गोर©यम् – गौ: र©या यŸ त]कमn गोर©यम् or it can be गौर©यम् also as per गां रiतीति गोरi: त†य कमn  
+गौर©यम्. In the same way वणिज: कमn वाणि¨यम्, विश: कमn वै¤यम्.  
+पYरचयाn]मकं कमn शू †यापि †वभावजम् ।। 44 ॥  
+पYरचयाn]मकं कमn The duty of service शू †य अपि †वभावजं is born of the inherent nature of a shudra.  
+पूवnवणnŸयपYरचयाn‘पं शू †य †वभावजं कमn । तद् एतत् चतुणा• वणाnनां वृि§भिः सह कतn•ानां शा¦विहितानां  
+य„ाgदकमnणां ‡दशnनाथnम् उ•म् । य„ादयो हि Ÿयाणां वणाnनां साधारणाः, शमदमादयः अपि Ÿयाणां वणाnनां मुमुiूणां  
+साधारणाः । ‹ाŒण†य तु स‚वो ेक†य †वाभाविक]वेन शमदमादयः सुखोपादाना इति कृ]वा त†य शमादयः †वभावजं कमn  
+इति उ•म् । iिŸयवै¤ययोः तु †वतो रज†तमः‡धान]वेन शमदमादयो दुःखोपादाना इति कृ]वा न त]कमn इति उ•म् ।  
+‹ाŒण†य वृि§ः याजनाUयापन‡तिÓहाः । iिŸय†य जनपदपYरपालनम् । वै¤य†य कृLयादयो यथो•ाः । शू †य तु कतn•ं  
+वृि§ः च पूवnवणnŸयपYरचयाn एव ।  
+पूवnवणnŸयपYरचयाn‘पं शू †य †वभावजं कमn – The karma born of the inherent nature of a shudra is of  
+
+the nature of service to the three classes told earlier.
+
+तद् एतत् चतुणा• वणाnनां वृि§भिः सह कतn•ानां शा¦विहितानां य„ाgदकमnणां ‡दशnनाथnम् उ•म् – What was told  
+
+is just an indication of yajna and other karmas ordained as duties in the shastras along with the occupations of the four classes.
+
+य„ादयो हि Ÿयाणां वणाnनां साधारणाः, - Yajna and others are common to the three classes.  
+
+Page 10 of 91
+
+[[P11]] शमदमादयः अपि Ÿयाणां वणाnनां मुमुiूणां साधारणाः – shama and other are also common to mumukshus  
+
+of all three classes.
+
+‹ाŒण†य तु स‚वो ेक†य †वाभाविक]वेन शमदमादयः सुखोपादाना इति कृ]वा त†य शमादयः †वभावजं कमn इति उ•म्  
+
+– it was told that shama and others are the karma born of the nature of a brahmana because it is very easy for a brahmana to acquire shama and such gunas due to the natural abundance of sattva in a brahmana.
+
+iिŸयवै¤ययोः तु †वतो रज†तमः‡धान]वेन शमदमादयो दुःखोपादाना इति कृ]वा न त]कमn इति उ•म् – So it was  
+
+not told as the duties of kshatriya and vaishya as it is difficult to acquire shama and such gunas for them due to the dominance of rajas and tamas respectively in them which happens naturally for them.
+
+‹ाŒण†य वृि§ः याजनाUयापन‡तिÓहाः – The occupation of a brahmana is yaajana – officiating as  
+
+priest in yaagas, teaching Vedas and receiving gifts.
+
+iिŸय†य जनपदपYरपालनम् – For a kshatriya the occupation is protecting the people of the nation.  
+वै¤य†य कृLयादयो यथो•ाः – for a vyshya cultivation and other as told earlier.  
+शू †य तु कतn•ं वृि§ः च पूवnवणnŸयपYरचयाn एव – while for a shudra the occupation and duty is service  
+
+to the three earlier varnas.
+
+पYरचयाn]मकम् – As known from the shastras, this service told here is to the three varnas told and  
+hence bhashya is पूवnवणnŸय पYरचयाn‘पम्.  
+
+The qualities of shama and others are common to mumukshus of all three varnas. Even then
+
+according to what was told as †वभाव‡भवै: - it is natural for a braahmana and so is easy to  
+
+acquire and hence it is specifically told for a braahmana.
+
+It is said वि‡सेवैव शू †य विशिPं कमn क¢]यnते – as per that bhashya is that their duty and occupation is  
+
+service to three varnas.
+
+How is it justified as there are many pramanas which seem to be indicating otherwise - Even in
+
+Gita, it is said ि¦योवै¤या: तथा शू ा: तेऽपि यािpत परां गतिम् (9-32). वसpते दीiयेिÔ‡ं …हेमpते शू मेव च । ि¦यं  
+च वषाnकाले तु पˆराŸविधानत: । So for shudras and others who have taken दीiा – भगवदचnना and  
+others are clearly told. In Mahabharata ‹ाŒणै: iिŸयै: वै¤यै: शू ै¹ कॄतलiणै: । अचnनीय¹ से•¹ नि]ययु•ै:  
+
+Page 11 of 91
+
+[[P12]] †वकमnसु । सा]वतं विधिमा†थाय गीत†सØकषnणेन य: (भा.भी. 66-39). Also, न †वर: ‡णवोØगानि  
+नाÌयpयविधय†तथा । ¦ीणां तु शू जातीनां मpŸमाŸोि•YरLयते। (अPाiरक¥प 1-102). In puranas it is clearly  
+told that vratas such as ekadashee etc are common to all. It is also said न शू ा भगवÊ•ा:  
+वि‡ाभागवता: †मृता: - that bhagavathas in all four varnas are equal. By all these it looks as though  
+वणnŸयपYरचयाn may not be needed and how did Bhagavan say that is the doubt. The answer is  
+explained by Swamy Deshikan like this – Even for shudras who have विशिPसं†कारगुणविशेष –  
+
+several dharma visheshas are specified. Even then they should perform them giving primary importance to service to three varnas which is their pradhaana dharma. And they should be
+
+performed with the feeling of पYरचयाn only.  
+In रह†याÙाय it is said – „ान-„ापन-स·‡ेषण-कमाn ‹ाŒण: । „ान-पYरŸाणकमाn iिŸय: । „ान-बीजवधnनकमाn वै¤य:  
+। „ान-पयुn]थानकमाn शू : ।. Here पयुn]थान means पYरचयाn.  
+Other pramanas are praising the greatness of bhagavad bhakti. And सवnवणÎषु ते शू ा: ये«भ•ा:  
+जनादnने is to ridicule those who are not devoted Lord.  
+The main reason for such praise or ridicule is the internal quality of sattva guna. The ‹ाŒÚय of  
+‹ाŒणs is told in shruti as पािÚड]यं निÍवn• बा¥येन ति‰ासेत् । पािÚड]यं च बा¥यं च निÍवn•ाथ मुनि: । अमौनं मौनं  
+च निÍवn•ाथ ‹ाŒण:. That is why it is said विLणुvाpतं वासुदेवं विजानन् वि‡ो वि‡]वं ग¼छते त‚वदशÜ and  
+चÚडालमपि वृ§†थं तं देवा ‹ाŒणं विदु:.  
+‹ाŒÚय and other jaatis are due to differences in sattva and other gunas associated with the  
+
+body. So even if internal gunas such as sattva and other become abundant for one, the jaati still continues and hence till the association with that body ends the orders of the jaati exist. That is why though Vidura was a brahmavit he stopped teaching after some point and said though he
+
+had the knowledge he did not have the अधिकार that is he was not eligible to teach due to his  
+birth and followed his varna dharma. He says शू योनावहं जातो नातोऽpयÔ•ुमु]सहे (भा.उ. 41-5). So  
+
+statements such as ‘one who has bhagavad bhakti is not a shudra’ etc. is to say that one should not neglect or disrespect a Bhagavad Bhakta which ever class he belongs to. Anyone of any class can gain bhagavad bhakti by acquiring sattva guna.
+
+Page 12 of 91
 </details>
 </details>
 
@@ -497,6 +663,19 @@ This is the duty of Vaisya born of his inherent nature. The duty of a Sudra, bor
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/44_kRShigauraxyavANi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.44॥ --,**कृषि-गौरक्ष्य-वाणिज्यं** कृषिश् च गौरक्ष्यं च वाणिज्यं च कृषि-गौरक्ष्य-वाणिज्यम्; कृषिः भूमेः विलेखनम्; गौरक्ष्यं गाः रक्षतीति गोरक्षः तस्य भावः गौरक्ष्यम्; पाशुपाल्यम् इत्य् अर्थः;  
+वाणिज्यं वणिक्कर्म क्रय-विक्रयादि-लक्षणं **वैश्य-कर्म** वैश्य-जातेः कर्म वैश्य-कर्म **स्व-भाव-जम्।  
+परिचर्यात्मकं** शुश्रूषास्वभावं **कर्म शूद्रस्यापि स्व-भाव-जम्**॥  
+  
+एतेषां जाति-विहितानां कर्मणां सम्यग्-अनुष्ठितानां स्वर्ग-प्राप्तिः  
+फलं स्व-भावतः; वर्णा आश्रमाश् च स्व-कर्म-निष्ठाः  
+प्रेत्य कर्म-फलम् अनुभूय ततः शेषेण विशिष्ट-देश-जाति-कुलधर्मायुःश्रुत-वृत्त–वित्त–सुखमेधसो जन्म प्रतिपद्यन्ते इत्यादि-स्मृतिभ्यः (आ. स्मृ. 2।2।2।3) पुराणे च वर्णिनाम् आश्रमिणां च लोक-फल-भेद-विशेष-स्मरणात्।  
+कारणान्तरात् तु इदं वक्ष्यमाणं फलम् --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.44॥ --,**कृषिगौरक्ष्यवाणिज्यं** कृषिश्च गौरक्ष्यं च वाणिज्यं च कृषिगौरक्ष्यवाणिज्यम्; कृषिः भूमेः विलेखनम्; गौरक्ष्यं गाः रक्षतीति गोरक्षः तस्य भावः गौरक्ष्यम्; पाशुपाल्यम् इत्यर्थः; वाणिज्यं वणिक्कर्म क्रयविक्रयादिलक्षणं **वैश्यकर्म** वैश्यजातेः कर्म वैश्यकर्म **स्वभावजम्। परिचर्यात्मकं** शुश्रूषास्वभावं **कर्म शूद्रस्यापि स्वभावजम्**॥  
@@ -553,27 +732,37 @@ this result that is going to be stated follows from a different cause:
 
 <details><summary>धनपतिः</summary>
 
-॥18.44॥ क्षात्रं कर्म व्युत्पाद्य वैश्यशूद्रयोस्तद्दर्शयति।
-कृषिर्भूमेर्विलेखनम्। गां रजतीति गोरक्षः तस्य भावो गौरक्ष्यं
-पाशुपाल्यम्। वाणिज्यं क्रयविक्रयादिलक्षणं वणिक्कर्म कृषिगौरक्ष्यवाणिज्यं
-वैश्यजातेः कर्मस्वभावजं स्वभावप्रभवेन तमउपसर्जनरजोगुणेन प्रविभक्तम्।
-परिचर्यात्मकं द्विजातिशूश्रूषास्वभावं कर्म शूद्रस्य शूद्रजातेरपि
-स्वभावजं स्वभावप्रभवेन रजउपसर्जनतमोगुणेन प्रविभक्तमित्यर्थः।
+॥18.44॥ क्षात्रं कर्म व्युत्पाद्य वैश्य-शूद्रयोस् तद् दर्शयति।
+कृषिर्भूमेर् विलेखनम्।  
+गां रजतीति गोरक्षः तस्य भावो गौरक्ष्यं
+पाशुपाल्यम्।  
+वाणिज्यं क्रय-विक्रयादि-लक्षणं वणिक्कर्म कृषि-गौरक्ष्य-वाणिज्यं
+वैश्य-जातेः कर्म-स्वभाव-जं स्वभाव-प्रभवेन  
+तम उपसर्जनरजो-गुणेन प्रविभक्तम्।
+परिचर्यात्मकं द्विजातिशूश्रूषास्व् अभावं कर्म शूद्रस्य शूद्र-जातेर् अपि
+स्वभाव-जं स्वभाव-प्रभवेन रज उपसर्जनतमो-गुणेन प्रविभक्तमित्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.44॥ कृषीति। कृषिरन्नोत्पत्त्यर्थं भूमेर्विलेखनम्। गोरक्षस्य भावो
-गौरक्ष्यं पाशुपाल्यम्। वाणिज्यं वणिजः कर्म क्रयविक्रयादिलक्षणम्।
-कुसीदमप्यत्रान्तर्गमनीयं वैश्यकर्म वैश्यजातेः कर्म स्वभावजं
-तमउपसर्जनरजोगुणस्वभावजम्। परिचर्यात्मकं द्विजातिशुश्रूषात्मकं कर्म
-शूद्रस्यापि स्वभावजं रजउपसर्जनतमोगुणस्वभावजम्।
+॥18.44॥ कृषीति।  
+कृषिर् अन्नोत्पत्त्य्-अर्थं भूमेर् विलेखनम्।  
+गोरक्षस्य भावो
+गौरक्ष्यं पाशुपाल्यम्।  
+वाणिज्यं वणिजः कर्म क्रय-विक्रयादि-लक्षणम्।
+कुसीदम् अप्यत्रान्तर्गमनीयं वैश्य-कर्म वैश्य-जातेः कर्म स्व-भाव-जं
+तम उपसर्जन-रजो-गुण-स्वभावजम्।  
+परिचर्यात्मकं द्वि-जाति-शुश्रूषात्मकं कर्म
+शूद्रस्यापि स्व-भाव-जं रज उपसर्जन-तमो-गुण-स्वभावजम्।
 </details>
-
 
 <details><summary>रामरायः - ४४</summary>
 
-कृषीति। कृषिगौरक्ष्यवाणिज्यमिति समाहारद्वन्द्वः। विलेखनं हलादिना भेदनम्। परिचर्येति। पूर्वोक्तब्राह्मणादिवर्णत्रयशुश्रूषैव शूद्रस्य स्वाभाविकं कर्म॥४४॥
+कृषीति।  
+कृषि-गौरक्ष्य-वाणिज्यमिति समाहार-द्वन्द्वः।  
+विलेखनं हलादिना भेदनम्।  
+परिचर्येति।  
+पूर्वोक्त-ब्राह्मणादि-वर्ण-त्रय-शुश्रूषैव शूद्रस्य स्वाभाविकं कर्म॥४४॥
 
 [[८९८]]
 </details>
@@ -585,14 +774,48 @@ Ploughing, cattle-rearing, and trade are the duties of the Vaiśyas, born of nat
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-कृषीति । कृषिः कर्षणम् । गोरक्ष्यं गाः रक्षतीति गोरक्षस्तस्य भावो गोरक्ष्यं पशुपालनम् । वाणिज्यं वणिजः कर्म वाणिज्यं क्रयविक्रयलक्षणमेतत्रिविधं कर्म स्वभावजं रजोमिश्रतमःप्रकृतित उर्वोरुत्पत्तितो वा प्राप्तं वैश्यं विशो जातेरर्हं कर्तव्यं शास्त्रेण विहितमित्यर्थः । परिचर्यात्मकं त्रैवर्णिकानां शुश्रूषालक्षणं स्वभावजं केवलतमःप्रकृतितः पद्ध्यां जन्मातो वा प्राप्तं शूद्रस्य कर्तव्यं कर्म शुश्रूषा शूद्रस्येति शास्त्रेणोक्तमित्यर्थः । ननु ब्राह्मणक्षत्रियविशां नियमेन कर्तव्यानि कर्माणि वक्ष्यामीत्युपक्रम्य शमो दम इति शौर्यं तेज इति प्राकृत एव धर्म उपदिश्यते नतु वैदिकं कर्म नियमेन कर्तव्यं येन कृतेनेश्वरः प्रीयते । नहि शमशौर्यकृष्यादिकर्मणानुष्ठितेनेश्वरः प्रीयते कथमिदं विपरीतं कर्मोपदिश्यत इति चेत्सत्यम् । शमादिकं शौर्यादिकं च कर्म संध्यादिवदनुष्ठेयं न भवति नापीदमीश्वरप्रीतये च भवति तथापि विशेष उच्यते—‘अहरहः संध्यामुपासीत’ ‘सायं प्रातरग्निहोत्रं जुहोति’ ‘यज्ञोऽध्ययनं दानम्’ इति द्विजातीनामध्ययनमिज्या दानमिति ब्राह्मणादीनां नियमेन नित्यं कर्तव्यं कर्म यथा शास्त्रेणैवोक्तं तथा ‘शमेन शान्ताः शिवमाचरन्ति’ ‘दमेन दान्ताः किल्विषमवधुन्वन्ति’ ‘तपसा किल्बिषं हन्ति’ इति । राज्ञोऽधिकं रक्षणं सर्वभूतानां न्यायदण्डत्वं बिभृयात्सङ्ग्रामे संस्थानमनिवृत्तिश्चेति । कृषिवाणिज्ये च स्वयं कृते कुसीदं चेति । शूद्रश्चतुर्थो वर्ण एकजातिस्तस्यापि सत्यमक्रोधः परिचर्या चेतरेषामित्येतान्यपि कर्माण्यनुष्ठेयत्वेन शास्त्रेणैवोक्तानि भवन्ति । किंत्वयमत्र विशेषः । ब्राह्मणादीनां संध्योपासनाग्निहोत्रादिरविभक्तो वर्णाश्रमधर्मः शमशौर्यकृष्यादिस्तु प्रत्येकं विभक्तो जातिधर्मस्ततो जातिवर्णाश्रमनिमित्तकौ द्वावप्येतौ धर्मौ नित्यौ श्रौतस्मार्तकर्मवत्प्रधानाव्येव भवतो नतु तयोरङ्गाङ्गिभावः सिध्यति । उभावपि शास्त्रेण नियतत्वान्मुमुक्षूणां नियमेनानुष्ठातव्यावेव । नैवात्र किंचिद्विपरीतमस्ति गृहीतुं बोधयितुं वा । ततो जातिधर्मे नियमेन वर्तमानैर्ब्राह्मणादिभिः स्वस्ववर्णाश्रमाईं कर्म वैदिकं नित्यमनुष्ठातव्यं नान्यथा । कर्मणः प्रधानस्यैकदेशानुष्ठानेन साकल्यासंभवान्न तत्फलं सिध्यति । नहि श्रौतस्मार्तयोरन्यतरानुष्ठानेन संस्कारसाकल्यं सिध्यति तद्वत् । ततः स्वधर्मे शमादौ शौर्यादौ सदा वर्तमानैरेव ब्राह्मणक्षत्रियादिभिः संध्याग्निहोत्रादि नित्यं कर्म नियमेन कर्तव्यमिति सिद्धम् ।  
-एवं ब्राह्मणादीनां नियमेन कर्तव्यानि शमादीनि कर्माणि तदुपलक्षितानि ‘यज्ञो दानं तपः कर्म न त्याज्यं कार्यमेव तत्’ इति श्रौतानि स्मार्तानि चोपविश्य सत्त्वशुद्ध्यै तेषामीश्वरार्पणबुद्ध्या कर्तव्यत्वं बोधयितुं प्रवृत्तिसिद्धये फलं प्ररोचयति—
+कृषीति ।  
+कृषिः कर्षणम् ।  
+गोरक्ष्यं गाः रक्षतीति गोरक्षस् तस्य भावो गोरक्ष्यं पशुपालनम् ।  
+वाणिज्यं वणिजः कर्म वाणिज्यं क्रय-विक्रय-लक्षणम्  
+एतत्रिविधं कर्म स्वभाव-जं रजो मिश्रतमः-प्रकृतित उर्वोरुत्पत्तितो वा प्राप्तं वैश्यं विशो जातेर् अर्हं कर्तव्यं शास्त्रेण विहितमित्यर्थः ।  
+परिचर्यात्मकं त्रैवर्णिकानां शुश्रूषालक्षणं स्वभाव-जं केवलतमः-प्रकृतितः पद्ध्यां जन्मातो वा प्राप्तं शूद्रस्य कर्तव्यं कर्म  
+शुश्रूषा शूद्रस्येति शास्त्रेणोक्तमित्य् अर्थः ।  
+ननु ब्राह्मण-क्षत्रिय-विशां नियमेन कर्तव्यानि कर्माणि वक्ष्यामीत्युपक्रम्य  
+शमो दम इति शौर्यं तेज इति प्राकृत एव धर्म उपदिश्यते  
+न तु वैदिकं कर्म नियमेन कर्तव्यं येन कृतेनेश्वरः प्रीयते ।  
+नहि शमशौर्य-कृष्यादि-कर्मणानुष्ठितेनेश्वरः प्रीयते कथम् इदं विपरीतं कर्मोपदिश्यत इति चेत् सत्यम् ।  
+शमादिकं शौर्यादिकं च कर्म संध्यादिवदनुष्ठेयं न भवति  
+नापीदमीश्वर-प्रीतये च भवति तथापि विशेष उच्यते—ऽअहरहः संध्यामुपासीतऽ ऽसायं  
+प्रातरग्निहोत्रं जुहोतिऽ ऽयज्ञो ऽध्ययनं दानम्ऽ इति द्वि-जातीनाम् अध्ययनम् इज्या दानम् इति ब्राह्मणादीनां नियमेन नित्यं कर्तव्यं कर्म  
+यथा शास्त्रेणैवोक्तं तथा ऽशमेन शान्ताः शिवम् आचरन्तिऽ ऽदमेन दान्ताः किल्विषमवधुन्वन्तिऽ ऽतपसा किल्बिषं हन्तिऽ इति ।  
+राज्ञो ऽधिकं रक्षणं सर्व-भूतानां न्याय-दण्डत्वं बिभृयात् सङ्ग्रामे संस्थानम् अनिवृत्तिश् चेति ।  
+कृषि-वाणिज्ये च स्वयं कृते कुसीदं चेति ।  
+शूद्रश् चतुर्थो वर्ण एक-जातिस् तस्यापि सत्यमक्रोधः परिचर्या चेतरेषामित्येतान्यपि कर्माण्य् अनुष्ठेयत्वेन शास्त्रेणैवोक्तानि भवन्ति ।  
+किंत्व् अयम् अत्र विशेषः ।  
+ब्राह्मणादीनां संध्योपासनाग्निहोत्रादिरविभक्तो वर्णाश्रम-धर्मः शम-शौर्य-कृष्यादिस् तु प्रत्येकं विभक्तो जाति-धर्मस्ततो जाति-वर्णाश्रम-निमित्तकौ द्वावप्य् एतौ धर्मौ नित्यौ श्रौतस्मार्त-कर्मवत्  
+प्रधाना-व्येव भवतो न तु तयोर् अङ्गाङ्गि-भावः सिध्यति ।  
+उभावपि शास्त्रेण नियतत्वान् मुमुक्षूणां नियमेनानुष्ठातव्यावेव ।  
+नैवात्र किंचिद् विपरीतम् अस्ति गृहीतुं बोधयितुं वा ।  
+ततो जाति-धर्मे नियमेन वर्तमानैर् ब्राह्मणादिभिः स्वस्व-वर्णाश्रमाईं कर्म वैदिकं नित्यम् अनुष्ठातव्यं नान्यथा ।  
+कर्मणः प्रधानस्यैकदेशानुष्ठानेन  
+साकल्या-संभवान्न तत्-फलं सिध्यति ।  
+नहि श्रौतस्मार्तयोर् अन्यतरानुष्ठानेन संस्कार-साकल्यं सिध्यति तद्वत् ।  
+ततः स्व-धर्मे शम् आदौ शौर्यादौ सदा वर्तमानैर् एव ब्राह्मण-क्षत्रियादिभिः संध्याग्निहोत्रादि नित्यं कर्म नियमेन कर्तव्यम् इति सिद्धम् ।  
+एवं ब्राह्मणादीनां नियमेन कर्तव्यानि शमादीनि कर्माणि तद् उपलक्षितानि  
+ऽयज्ञो दानं तपः कर्म न त्याज्यं कार्यम् एव तत्ऽ इति श्रौतानि स्मार्तानि चोपविश्य  
+सत्त्व-शुद्ध्यै तेषामीश्वरार्पण-बुद्ध्या कर्तव्यत्वं बोधयितुं प्रवृत्ति-सिद्धये फलं प्ररोचयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-कृषीति । भूमेर्विलेखनं कृषिश्च, गां रक्षतीति गोरक्षः तस्य भावो गौरक्ष्यं च क्रयविक्रयादिलक्षणं वणिक्कर्म वाणिज्यं च कृषिगौरक्ष्यवाणिज्यम् । वैश्यजातेः स्वभावजं कर्म वैश्यं कर्म । शूद्रस्यापि त्रैवर्णिकानां परिचर्याऽऽत्मकं स्वभावजं कर्म । एवं निष्कामतया स्वस्वजातिविहितकर्मानुष्ठानात् चित्तशुद्धिर्भवेदिति भावः ।  
-ब्राह्मादिकर्मणां ज्ञानहेतुत्वं विशदयति—
+कृषीति ।  
+भूमेर् विलेखनं कृषिश् च, गां रक्षतीति गोरक्षः तस्य भावो गौरक्ष्यं च क्रय-विक्रयादि-लक्षणं वणिक्कर्म वाणिज्यं च कृषि-गौरक्ष्य-वाणिज्यम् ।  
+वैश्य-जातेः स्व-भाव-जं कर्म वैश्यं कर्म ।  
+शूद्रस्यापि त्रैवर्णिकानां परिचर्याऽऽत्मकं स्व-भाव-जं कर्म ।  
+एवं निष्कामतया स्वस्व-जाति-विहित-कर्मानुष्ठानात् चित्त-शुद्धिर् भवेद् इति भावः ।  
+ब्राह्मादि-कर्मणां ज्ञान-हेतुत्वं विशदयति—
+</details>
 </details>
 </details>
 
@@ -624,9 +847,7 @@ Ploughing, the tending of kine, and trade are the Vaisya duty by nature; of Sudr
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥18.41 -- 18.60॥ एवमियता षण्णां प्रत्येकं त्रिस्वरूपत्वं धृत्यादीनां च प्रतिपादितम्। तन्मध्यात् सात्त्विके राशौ वर्तमानो दैवीं संपदं प्राप्त इह ज्ञाने योग्यः; त्वं च तथाविधः इत्यर्जुनः प्रोत्साहितः। अधुना तु इदमुच्यते
--- यदि तावदनया ज्ञानबुद्ध्या कर्मणि भवान् प्रवर्तते तदा
-स्वधर्मप्रवृत्त्या विज्ञानपूततया च न कर्मसंबन्धस्तव। अथैतन्नानुमन्यसे; तदवश्यं तव प्रवृत्त्या तावत् भाव्यम् जातेरेव तथाभावे स्थितत्वात्। यतः सर्वः स्वभावनियतः +++(S;;N स्वस्वभावनियतः )+++ कुतश्चिद्दोषात् तिरोहिततत्स्वभावः +++(S;;N -- हिततत्तत्स्वभावः )+++ कंचित्कालं भूत्वापि; तत्तिरोधायकविगमे स्वभावं व्यक्त्यापन्नं लभत एव। तथाहि एवंविधो वर्णनां स्वभावः। एवमवश्यंभाविन्यां प्रवृत्तौ ततः फलविभागिता भवेत्॥ तदाह -- ब्राह्मणेत्यादि अवशोऽपि तत् इत्यन्तम्। ब्राह्मणादीनां कर्मप्रविभागनिरूपणस्य स्वभावोऽश्यं नातिक्रामति,+++(S; ; N omit न and read अतिक्रामति )+++ इति क्षत्रियस्वभावस्य भवतोऽनिच्छतोऽपि प्रकृतिः स्वभावाख्या नियोक्तृताम् अव्यभिचारेण भजते। केवलं तया नियुक्तस्य पुण्यपापसंबन्धः। अतः मदभिहितविज्ञानप्रमाणपुरःसरीकारेण कर्माण्यनुतिष्ठ। तथा सति बन्धो निवर्त्स्यति। इत्यस्यार्थस्य परिकरघटनतात्पर्यं +++(S; ; N -- करबन्धघटन -- )+++ महावाक्यार्थस्य। अवान्तरवाक्यानां स्पष्टा ( ष्टो’ ) र्थः। समासेन +++(S omits समासेन )+++ ( श्लो. 50 ) संक्षेपेण। ज्ञानस्य; प्रागुक्तस्य। निष्ठां ( ष्ठा ) वाग्जालपरिहारेण निश्चितामाह। बुद्ध्या विशुद्धया इत्यादि सर्वमेतत् व्याख्यातप्रायमिति न पुनरायस्यते,+++(N -- रारभ्यते )+++।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -1174,3 +1395,17 @@ Agriculture, tending cattle, trade, (this) is the natural duty of Vaisyas, And t
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P231]] SLOKAM 44  
+कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम्।  
+परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम्॥  
+krshi: gaurakshya vANijyam vaiSyakarma svabhAvajam ।  
+paricarya Atmakam karma SUdrasya api svabhAvajam ॥  
+Meaning:  
+
+Agriculture, cattle-breeding and trade are the natural duties for a vaiSya and for SUdra, it is one of service.
+
+Comments: So whichever karma that is natural to one is due to the texture of the three qualities that makes the individual and this makes it all the more clear that the varNAs are by nature of the individual and not by birth.
+</details>

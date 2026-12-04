@@ -16,9 +16,11 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/01_arjuna-viShAda-yogaH/15_pAnchajanyaM_hRSh.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 पाञ्चजन्यं हृषीकेशो देवदत्तं धनंजयः।  
 पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः॥1.15॥
+</details>
 </details>
 
 </div>
@@ -26,14 +28,24 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/15_pAnchajanyaM_hRSh.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
 
-॥1.15॥ दिव्यत्वोक्तिदर्शितशङ्खातिशयवैशद्याय पाञ्चजन्यदेवदत्तसञ्ज्ञोक्तिः। एवं भीमसेनादिशङ्खचतुष्टयविशेषे नामनिर्देशोऽपि। पृथक् पृथक् प्रदध्मुरिति यथैकैकशङ्खध्वनिरेव धार्तराष्ट्रहृदयभेदाय स्यात् तथा प्रदध्मुरिति भावः। यद्वा यथास्वं प्रहर्षद्योतनाय क्रमात्प्रदध्मुरिति। स घोषः इति श्लोके नभश्च पृथिवीं चानुनादयन्नपि धार्तराष्ट्राणामेव हृदयानि बिभेदेत्यन्वयः अन्येषां तु हर्षहेतुरिति भावः। सर्वेषामेव भवत्पुत्राणामित्यनेन तेषु दृढचित्तः कश्चिदपि नास्तीति द्योतनाय धार्तराष्ट्रशब्दतद्गतबहुवचनयोरर्थ उक्तः। व्यदारथत् इत्यस्य वक्ष्यमाणाभिप्रायद्योतकं प्रतिपदम्बिभेद इति। घोषस्य शस्त्रादिवत् हृदयविदारणत्वं कथमित्यत्राह अद्यैवेति। स्वबलस्य विजयित्वमध्यवस्यतां तन्नाशबुद्धिरेव हि हृदयभेद इति भावः। धार्तराष्ट्रविजयबुभुत्सया पृच्छते धृतराष्ट्राय प्रागुक्तप्रकारेण तदपजयसूचकमेव सञ्जयोऽकथयदित्याह एवमिति।
+॥1.15॥ दिव्यत्वोक्ति-दर्शित-शङ्खातिशय-वैशद्याय पाञ्चजन्य--देवदत्त-सञ्ज्ञोक्तिः।  
+एवं भीम-सेनादि-शङ्ख-चतुष्टय-विशेषे नाम-निर्देशो ऽपि।  
+**पृथक् पृथक् प्रदध्मुर्** इति -- यथैकैक-शङ्ख-ध्वनिर् एव धार्तराष्ट्र-हृदय-भेदाय स्यात्, तथा प्रदध्मुर् इति भावः।  
+यद् वा यथा-स्वं प्रहर्ष-द्योतनाय क्रमात् प्रदध्मुर् इति।  
+**स घोषः** इति श्लोके नभश् च पृथिवीं चानुनादयन्न् अपि धार्तराष्ट्राणाम् एव हृदयानि **बिभेदेत्य्** अन्वयः;  
+अन्येषां तु हर्ष-हेतुर् इति भावः।  
+**सर्वेषाम् एव भवत्-पुत्राणाम्** इत्य् अनेन तेषु दृढ-चित्तः कश्चिद् अपि नास्तीति द्योतनाय धार्तराष्ट्र-शब्द--तद्-गत-बहु-वचनयोर् अर्थ उक्तः।  
+**व्यदारयत्** इत्य् अस्य वक्ष्यमाणाभिप्राय-द्योतकं प्रति-पदं **बिभेद** इति।  
+घोषस्य शस्त्रादिवद् हृदय-विदारणत्वं कथम् इत्य् अत्राह -- **अद्यैवेति**।  
+स्व-बलस्य विजयित्वम् अध्यवस्यतां तन्-नाश-बुद्धिर् एव हि हृदय-भेद इति भावः।  
+धार्तराष्ट्र-विजय-बुभुत्सया पृच्छते धृतराष्ट्राय प्राग्-उक्त-प्रकारेण तद्-अपजय-सूचकम् एव सञ्जयो ऽकथयद् इत्याह -- **एवम्** इति।
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>
@@ -52,6 +64,7 @@ Hṛishīkeṣafootnote{The 47th name of Vishṇu, lit. the “Ruler of the sens
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/15_pAnchajanyaM_hRSh.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 1.15 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
@@ -70,15 +83,16 @@ starts from 2.10.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥1.15॥ तयोः शङ्खयोर्दिव्यत्वमेवावेदयति **पाञ्चजन्यमिति।**
-केशवार्जुनयोर्युद्धाभिमुख्यं दृष्ट्वा संहृष्टः सारस्येन समररसिको
-भीमसेनोऽपि युद्धाभिमुखोऽभूदित्याह **पौण्ड्रमिति।  
+॥1.15॥ तयोः शङ्खयोर्दिव्यत्वमेवावेदयति **पाञ्चजन्यम् इति।**
+केशवार्जुनयोर् युद्धाभिमुख्यं दृष्ट्वा संहृष्टः सारस्येन समर-रसिको
+भीमसेनो ऽपि युद्धाभिमुखो ऽभूदित्याह **पौण्ड्रम् इति।  
 **
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥ 1.15अभ्यहन्यन्त अभिहताः। कर्मकर्तरि प्रयोगः।
+॥ 1.15अभ्यहन्यन्त अभिहताः।  
+कर्म-कर्तरि प्रयोगः।
 </details>
 
 <details><summary>धनपतिः</summary>
@@ -96,24 +110,34 @@ starts from 2.10.
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥ 1.15अन्येषमापि रथस्थत्वे स्थितएवासाधारण्येन रथोत्कर्षकथनार्थं ततः
-श्वेतैर्हयैर्युक्त इत्यादिना रथस्थत्वकथनम्। तेनाग्निदत्ते दुष्प्रधृष्ये
-रथे स्थितौ। सर्वथा जेतुमशक्यावित्यर्थः। पाञ्चजन्यो देवदत्तः
-पौण्ड्रोऽनन्तविजयः सुधोषो मणिपुष्पकश्चेति शङ्खनामकथनम् परसैन्ये
-स्वस्वनामभिः प्रसिद्धा एतावन्तः शङ्खाः भवत्सैन्ये तु नैकोऽपि
-स्वनामप्रसिद्धः शङ्खोऽस्तीति परेषामुत्कर्षातिशयकथनार्थम्।
-सर्वेन्द्रियप्रेरकत्वेन सर्वान्तर्यामी सहायः पाण्डवानामिति कथयितुं
-हृषिकेशपदम्। दिग्विजये सर्वान्राज्ञो जित्वा धनमाहृतवानिति सर्वथैवायमजेय
-इति कथयितुं धनंजयपदम्। भीष्मं हिडिम्बवधादिरूपं कर्म यस्य तादृशः
-वृकोदरत्वेन बह्वन्नपाकादतिबलिष्ठो भीमसेन इति कथितम्। कुन्तीपुत्र इति
-कुन्त्या महता तपसा धर्ममाराध्य लब्धः स्वयं च राजसूययाजित्वेन मुख्यो राजा
-युधि चायमेव जयभागित्वेन स्थिरो नत्वेतद्विपक्षाः स्थिरा भविष्यन्तीति
-युधिष्ठिरपदेन सूचितम्। नकुलः सुघोषं सहदेवो मणिपुष्पकं
-दध्मावित्यनुषज्यते। परमेष्वासः काश्यो महाधनुर्धरः काशिराजः। न पराजितः
-पारिजातहरणबाणयुद्धादिमहासंग्रामेषु एतादृशः सात्यकिः। हे पृथिवीपते
-धृतराष्ट्र स्थिरो भूत्वा शृण्वित्यभिप्रायः। सुगममन्यत्।
+॥ 1.15अन्येषम् आपि रथस्थत्वे स्थितएवासाधारण्येन रथोत्कर्ष-कथनार्थं ततः
+श्वेतैर्हयैर् युक्त इत्य्-आदिना रथ-स्थत्व-कथनम्।  
+तेनाग्नि-दत्ते दुष्प्रधृष्ये
+रथे स्थितौ।  
+सर्वथा जेतुम् अशक्यावित्यर्थः।  
+पाञ्चजन्यो देवदत्तः
+पौण्ड्रो ऽनन्त-विजयः सुधोषो मणिपुष्पकश् चेति शङ्ख-नाम-कथनम् पर-सैन्ये
+स्वस्वनामभिः प्रसिद्धा एतावन्तः शङ्खाः भवत्सैन्ये तु नैको ऽपि
+स्व-नाम-प्रसिद्धः शङ्खो ऽस्तीति परेषाम् उत्कर्षातिशय-कथनार्थम्।
+सर्वेन्द्रिय-प्रेरकत्वेन सर्वान्तर्यामी सहायः पाण्डवानाम् इति कथयितुं
+हृषिकेश-पदम्।  
+दिग्विजये सर्वान् राज्ञो जित्वा धनम् आहृत-वानिति सर्वथैवायम् अजेय
+इति कथयितुं धनं-जय-पदम्।  
+भीष्मं हिडिम्ब-वधादि-रूपं कर्म यस्य तादृशः
+वृकोदरत्वेन बह्वन्नपाकाद् अतिबलिष्ठो भीमसेन इति कथितम्।  
+कुन्तीपुत्र इति
+कुन्त्या महता तपसा धर्मम् आराध्य लब्धः स्वयं च राज-सूय-याजित्वेन मुख्यो राजा
+युधि चायम् एव जय-भागित्वेन स्थिरो नत्वेतद्-विपक्षाः स्थिरा भविष्यन्तीति
+युधिष्ठिर-पदेन सूचितम्।  
+नकुलः सुघोषं सहदेवो मणि-पुष्पकं
+दध्मावित्य् अनुषज्यते।  
+परमेष्वासः काश्यो महा-धनुर्धरः काशिराजः।  
+न पराजितः
+पारिजात-हरण-बाण-युद्धादि-महा-संग्रामेषु एतादृशः सात्यकिः।  
+हे पृथिवी-पते
+धृतराष्ट्र स्थिरो भूत्वा शृण्वित्य् अभिप्रायः।  
+सुगमम् अन्यत्।
 </details>
-
 
 <details><summary>रामरायः - १५</summary>
 
@@ -132,12 +156,22 @@ Hrishîkesa blew the Pâñchajanya, and Arjuna blew the Devadatta. Bhîma, (the 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-पाञ्चजन्यमिति । पञ्चजनादुत्पन्नं पाञ्चजन्यं हृषीकेशो दध्मौ । देवैर्दत्तं देवदत्तं शङ्खं धनंजयो दध्मौ । लोकभयंकराणि कर्माण्यस्येति भीमकर्मा वृकवदुदरं यस्य स वृकोदरो भीमः पौण्ड्रं नाम महाशङ्खं दध्मौ १५
+पाञ्चजन्यम् इति ।  
+पञ्चजनाद् उत्पन्नं पाञ्चजन्यं हृषीकेशो दध्मौ ।  
+देवैर्दत्तं देवदत्तं शङ्खं धनं-जयो दध्मौ ।  
+लोक-भयं-कराणि कर्माण्य् अस्येति भीम-कर्मा  
+वृकवद् उदरं यस्य स वृकोदरो भीमः पौण्ड्रं नाम महा-शङ्खं दध्मौ १५
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-पौण्ड्रमिति ॥ भीमं घोरं कर्म यस्य स भीमकर्मा । वृकवद्रिक्तोदरत्वाद् वृकोदरो भीम इत्यर्थः । एवं भीमयुधिष्ठिरनकुलसहदेवा यथाबलं शङ्खान्दध्मुरित्यर्थः ॥ -१५, १६ ॥ धृतराष्ट्रदुराशोन्मूलनाय पाण्डवानुगानां राज्ञामैकमत्यमाह—
+पौण्ड्रम् इति ॥  
+भीमं घोरं कर्म यस्य स भीमकर्मा ।  
+वृकवद्रिक्तोदरत्वाद् वृकोदरो भीम इत्य् अर्थः ।  
+एवं भीमयुधिष्ठिरनकुल-सहदेवा यथाबलं शङ्खान्दध्मुरित्यर्थः ॥  
+-१५, १६ ॥  
+धृतराष्ट्रदुराशोन्मूलनाय पाण्डवानुगानां राज्ञामैकमत्यमाह—
+</details>
 </details>
 </details>
 
@@ -327,3 +361,29 @@ Hrishîkesa blew the Pâñkaganya, and Dhanañgaya the Devadatta, and Bhîma, (t
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P36]] SLOKAM 15  
+पाञ्चजन्यं हृषीकेशो देवदत्तं धनंजयः।  
+पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः॥  
+pAncajanyam hrshIkeSa: devadattam dhananjaya: ।  
+pauNDram dadhmau mahASankham bhImakarma vrkodhara: ॥  
+Meaning:  
+
+KrshNa sounded his conch Paancajanya, Arjuna blew his conch devadatta and BhIma of fierce actions sounded the big conch, PauNDra.
+
+Comments: pAancajanyam hrshIkeSa: - The Lord is called hrshIekeSa meaning 'one who has the senses under his control, hrshIkANAm ISa:'. He is the one who controls the senses and make them function being the inner-self of all. The word can be split in two ways, namely, hrshIka + ISa or hrshi + keSa. In the latter form it means that He gives joy, hrshi with His rays, keSa, that envelop the whole world. KeSa also means hair and hence it refers to KrshNa who has abundant hair.
+
+pAncajanyam - KrshNa killed the asura Pancajana and the conch was made from the asura’s bones and hence it is called Paancajanyam.
+
+dananjaya - The name of Arjuna because he collected a lot of wealth for YudhishThira when he did rAjasuyayAga, by conquering all the kings, danam jayati iti danajaya devadattam - the conch of Arjuna was called devadattam because it was given to him by Indra, devena dattam.
+
+[[P37]] bhImakarmA vrkodara: - refers to BhIema who was called vrkodara because he used to eat a lot and digest the same like a wolf. vrkasya udaram iva udaram yasay sa:, one who has a stomach like that of a wolf. He is also referred to as bhImakarma because his actions were terrifying to his enemies. The word BhIma means fearful.
+
+The conch of BhIma was known as PauNDra and it was described as mahaaSankham as it was big in size and also in sound.
+
+pAncajanyam hrishIkeSa: - Lord KrshNa sounded His conch which was music to His followers but sounded the death knell to His foes. The one who played the flute in Brindavan enchanting the whole world with His music, blew His conch in Kurukshetra, stunning the Kaurava forces into silence.
+
+Paancajanya, the conch of the Lord, is praNavasvarUpa, represents OmkAra, and hence synonymous with nadabrahmam, as praNava, the syllable Om is the source of all sound. Om ityekaksharam brahma, - Brahman the Absolute Reality is synonymous with syllable Om, - says the sruti. When the Lord touched the face of the boy druva with the Paancajanya he became eloquent. Such was the power of Paancajanya.
+</details>

@@ -16,9 +16,17 @@ title = "21 यत्तु प्रत्युपकारार्थम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यत्तु प्रत्युपकारार्थं फलमुद्दिश्य वा पुनः।  
 दीयते च परिक्लिष्टं तद्दानं राजसं स्मृतम्॥17.21॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+यत्तु प्रत्युपकारार्थं फलमुद्दिश्य वा पुनः।  
+दीयते च परिक्लिष्टं तद्राजसमिति स्मृतम्॥17.21॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,98 @@ title = "21 यत्तु प्रत्युपकारार्थम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.21॥ प्रत्युपकारकटाक्षगर्भं **फलम् उद्दिश्य** च **परिक्लिष्टम्** अकल्याणद्रव्यकं **यद् दानं दीयते तद् राजसम् उदाहृतम्।**
-</details>
+॥17.21॥ प्रत्युपकार-कटाक्ष-गर्भं **फलम् उद्दिश्य** च **परिक्लिष्टम्** अकल्याण-द्रव्यकं **यद् दानं दीयते तद् राजसम् उदाहृतम्।**
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥17.21॥ प्रत्युपकारकटाक्षगर्भमिति -- प्रत्युपकाराभिप्रायपूर्वकमित्यर्थः। एतेन पूर्वकृतप्रत्युपकाररूपता भाविप्रत्युपकारप्रयोजकता च सङ्गृहीता। द्रव्यरागात्परिक्लेशेन त्यजन् हि पुरुषः कल्याणमंशं स्वस्मै स्थापयित्वा अन्यत्परस्मै समर्पयतीत्यभिप्रायेणाऽऽहअकल्याणद्रव्यकमिति। अश्रद्धाहतत्वाद्वा द्रव्यस्याकल्याणत्वमिह परिक्लिष्टशब्दार्थ इति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.21 That gift which is given grudgingly, viz., gift of useless things with a sly expectation of something in return that is said to be gift of Rajasa nature.
+That gift which is given grudgingly, viz., gift of useless things with a sly expectation of something in return that is said to be gift of Rajasa nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**प्रत्युपकार-कटाक्ष-गर्भम्** इति -- प्रत्युपकाराभिप्राय-पूर्वकम् इत्य् अर्थः।  
+एतेन पूर्व-कृत-प्रत्युपकार-रूपता भावि-प्रत्युपकार-प्रयोजकता च सङ्गृहीता।  
+
+द्रव्य-रागात् परिक्लेशेन त्यजन् हि पुरुषः कल्याणम् अंशं स्वस्मै स्थापयित्वा अन्यत् परस्मै समर्पयतीत्य् अभिप्रायेणाऽऽह -- **अकल्याण-द्रव्यकम्** इति।  
+अश्रद्धाहतत्वाद् वा द्रव्यस्याकल्याणत्वम् इह परिक्लिष्ट-शब्दार्थ इति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That is considered Rājasa-gift given with hope of return, or for fruit, and unwillinglyfootnote{Lit 'given with a pang.'} given'.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P35]] Sloka 17.21 17.21
+
+यत्तु  
+यत्तु प्रत्यु  
+प्रत्यु  
+प्रत्युपकारार्थं  
+पकारार्थं  
+पकारार्थं फलमुद्दिश्य  
+फलमुद्दिश्य  
+फलमुद्दिश्य वा  
+वा  
+वा पुनः  
+पुनः  
+पुनः ।  
+दीयते  
+दीयते च परिक्लिष्टं  
+परिक्लिष्टं  
+परिक्लिष्टं तद्दानं  
+तद्दानं  
+तद्दानं राजसं  
+राजसं  
+राजसं स्मृतम्स्  
+मृतम्स्  
+मृतम् ।।।।।।।। 21 ॥  
+
+Page 35 of 48
+
+[[P36]] यत्तु But that which प्रत्युपकारार्थं either for returning some favour received earlier or expecting some  
+favour in future, पुन: फलम् उद्दिश्य and again with the purpose of attaining fame and such benefits,  
+वा परिक्लिष्टं दीयते offered with a bad feeling तद्दानं राजसं स्मृतम् such daana is said to be raajasa.  
+प्रत्युपकार  
+-कटाक्षगर्भं  
+कटाक्षगर्भं फलम्  
+फलम्  
+फलम् उद्दिश्य  
+उद्दिश्य  
+उद्दिश्य च परिक्लिष्टम्  
+परिक्लिष्टम्  
+परिक्लिष्टम् - अकल्याणद्रव्य  
+कं  
+अकल्याणद्रव्य  
+कं यत्त्त्त् दानं  
+दानं  
+दानं दीयते  
+दीयते  
+दीयते तत्त्त्त् राजसम्  
+राजसम्  
+राजसम् उदाहृतम्  
+उदाहृतम्  
+उदाहृतम् ।  
+
+Keeping Keeping an eye on some favour in return whatever is given expecting some benefit and also an eye on some favour in return whatever is given expecting some benefit and also pariklishtam pariklishtam – means giving things which are bad or useless means giving things which are bad or useless means giving things which are bad or useless – such daana is said to be raajasa such daana is said to be raajasa in nature.
+
+प्रत्युपकारार्थम् – Keeping in mind some favour – either received earlier or expecting in future.  
+परिक्लिष्टम् – Because good things are dear to one, giving them away hesitantly - with great  
+difficulty. अकल्याणकम् – explained by Swamy Deshikan says द्रव्य  
+रागात् परिक्लेशेन त्यजन् हि पुरुष:  
+कल्याणमंशं स्वस्मै स्थापयित्वा अन्यत् परस्मै समर्पयति – Something which is very dear to one, one would  
+
+not want to give it away as daana. So keeping good things for oneself and giving away those which are not good is raajasa.
+
+These are all raajasa daana’s.
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +134,13 @@ title = "21 यत्तु प्रत्युपकारार्थम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.21॥ --,**यत् तु दानं प्रत्य्-उपकारार्थं** काले तु अयं मां प्रत्य्-उपकरिष्यति  
+इत्य्-एवम्-अर्थम्; **फलं वा** अस्य दानस्य मे भविष्यति अदृष्टम् इति; तत् **उद्दिश्य पुनः दीयते च परिक्लिष्टं** खेद-संयुक्तम्; **तत्** दानं **राजसं स्मृतम्**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.21॥ --,**यत्तु दानं प्रत्युपकारार्थं** काले तु अयं मां प्रत्युपकरिष्यति इत्येवमर्थम्; **फलं वा** अस्य दानस्य मे भविष्यति अदृष्टम् इति; तत् **उद्दिश्य पुनः दीयते च परिक्लिष्टं** खेदसंयुक्तम्; **तत्** दानं **राजसं स्मृतम्**॥
@@ -77,36 +166,41 @@ considered to be; rajasam, born of rajas.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.21॥ राजसतामसदानविभजनं स्पष्टार्थम्।
+॥17.21॥ राजसतामसदान-विभजनं स्पष्टार्थम्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.21॥ परिक्लिष्टं कथमेतावद्द्रव्यव्ययः कर्तव्य इत्याकुलतायुक्तं यथा
-स्यात्तथा दीयत इति क्रियाविशेषणम्।
+॥17.21॥ परिक्लिष्टं कथम् एतावद्-द्रव्य-व्ययः कर्तव्य इत्य् आकुलता-युक्तं यथा
+स्यात् तथा दीयत इति क्रिया-विशेषणम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.21॥ सात्त्विकं दानमुक्त्वा राजसं तदाह -- यत्तु प्रत्युपकारार्थं
-कालन्तरे त्वयं मां प्रत्युपकरिष्यतीत्येवं दृष्टार्थं फलमुद्दिश्यास्य
-दानस्यादृष्टस्वर्गादिफलं मे भविष्यतीति तद्वोद्दिश्य पुनर्दीयते च
-परिक्लिष्टं खेदसंयुक्तं कथमेतवाद्दीयत इति पश्चात्तापयुक्तं यथा
-स्यादित्येवं च तद्राजसमुदाहृतम्।
+॥17.21॥ सात्त्विकं दानम् उक्त्वा राजसं तद् आह -- यत् तु प्रत्य्-उपकारार्थं
+कालन्तरे त्वयं मां प्रत्य्-उपकरिष्यतीत्येवं दृष्टार्थं फलम् उद्दिश्यास्य
+दानस्यादृष्ट-स्वर्गादि-फलं मे भविष्यतीति  
+तद्वोद्दिश्य पुनर् दीयते च
+परिक्लिष्टं खेद-संयुक्तं कथम् एतवाद्दीयत इति पश्चात् ताप-युक्तं यथा
+स्याद् इत्य् एवं च तद् राजसमुदाहृतम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.21॥ यत्त्विति। प्रत्युपकारार्थं कालान्तरे मामयमुपकरिष्यतीत्येवं
-दृष्टार्थं फलं वा स्वर्गादिकमुद्दिश्य यत्पुनर्दानं सात्त्विकविलक्षणं
-दीयते परिक्लिष्टं च कथमेतावद्व्ययितमिति पश्चात्तापयुक्तं यथा भवत्येवं च
-यद्दीयते तद्दानं राजसं स्मृतम्।
+॥17.21॥ यत्त्विति।  
+प्रत्य्-उपकारार्थं कालान्तरे मामयमुपकरिष्यतीत्येवं
+दृष्टार्थं फलं वा स्वर्गादिकम् उद्दिश्य  
+यत् पुनर्दानं सात्त्विक-विलक्षणं
+दीयते परिक्लिष्टं च कथम् एतावद् व्ययितम् इति पश्चात्तापयुक्तं यथा भवत्य् एवं च
+यद् दीयते तद् दानं राजसं स्मृतम्।
 </details>
-
 
 <details><summary>रामरायः - २१</summary>
 
-यत्त्विति। यत्तु प्रत्युपकारार्थं दीयते, यत्पुनः फलमुद्दिश्य वा दीयते, यच्च परिक्लिष्टं यथा तथा दीयते, तद्दानं राजसमुदाहृतम्। अदृष्टं स्वर्गादिरूपम्॥२१॥
+यत्त्विति।  
+यत् तु प्रत्य्-उपकारार्थं दीयते, यत् पुनः फलम् उद्दिश्य वा दीयते,  
+यच् च परिक्लिष्टं यथा तथा दीयते, तद् दानं राजसमुदाहृतम्।  
+अदृष्टं स्वर्गादि-रूपम्॥२१॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -116,8 +210,11 @@ And that gift which is given with a view to a return of the good, or looking for
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-यत्त्विति । अयं तु समये मां प्रत्युपकरिष्यतीति प्रत्युपकारार्थं पुनरस्य दानस्येदमहामुत्रसुखप्रापकं भवेदिति फलमुद्दिश्य वा परिक्लिष्टं दुःखान्वितं यद्दीयते तद्दानं राजसमुदाहृतम् ।  
+यत्त्विति ।  
+अयं तु समये मां प्रत्युपकरिष्यतीति प्रत्युपकारार्थं  
+पुनर् अस्य दानस्येद-महामुत्रसुख-प्रापकं भवेद् इति फलम् उद्दिश्य वा परिक्लिष्टं दुःखान्वितं यद् दीयते तद् दानं राजसमुदाहृतम् ।  
 तामसं दानं व्यनक्ति—
+</details>
 </details>
 </details>
 
@@ -149,7 +246,7 @@ But what is given out of ill-gotten wealth with the hope of getting a return, or
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥17.20 -- 17.22॥ दातव्यमित्यादि उदाहृतमित्यन्तम्। दातव्यमिति -- दद्यादिति नियोगमात्रं पालनीयमिति दोषाभिसंधानाय +++(S येषामभिसन्धाय; दोषासन्धाय )+++। परिक्लिष्टं मितादिदोषात्। दानस्य चासत्करणं तत्संप्रदानाद्यसत्करणात्। एवं लौकिकानां सात्त्विकादित्रिप्रकाराशयानुसारेण क्रिया व्याख्याता।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -302,3 +399,25 @@ But that gift which is given with much difficulty, for a return of services, or 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P169]] SLOKAM 21  
+यत्तु प्रत्युपकारार्थं फलमुद्दिश्य वा पुनः।  
+दीयते च परिक्लिष्टं तद्दानं राजसं स्मृतम्॥  
+yat tu pratyupakarArtham phalam uddiSya vA puna: ।  
+dIyate ca pariklishTam tat dAnam rAjasam smrtam ॥  
+Meaning:  
+
+The gift given with expectation of something in return or as a return favour or unwillingly is rAjasik.
+
+Comments: To do something as pratyupakAram is not wrong but one should not do it with the attitude that he is returning the help done to him. The good souls value something good done to them by others very highly and consider them incapable of returning it. KrshNa considered Himself ever indebted to the gopis for the love they showed towards Him.
+
+Lord nArAyaNa, in whose chest Lakshmi abides forever, tadvakshasthala nitya vAsarasika, remembers even the smallest service of His devotees and returns it manifold. It is said that a man went round the temple of GuruvAyurappan chasing his cow. The Lord thought that he should do that man some good since he went round his temple even though unintentionally. KrshNa regretted that He did not go to the rescue of Draupadi as soon as she called. There is a story behind this incident even though it was all the lIla of the Lord only. When KrshNa killed SiSupAla with His cakra and after the killing, the cakra came back to KrshNa and rested on His raised finger. The cakra slightly cut His finger and started bleeding. On seeing this, Draupadi tore her sari and wrapped around His finger. That time KrshNa promised to help her at the appropriate [[P170]] time. He did so by supplying clothes to her when she was disrobed by Dussasana who reeled off yards and yards of cloth until he became exhausted and fainted. Still the Lord was not satisfied with what He had done and that is the krtaj~nAtA displayed by the Lord Himself to the world. KrshNa would have helped Draupadi anyhow not as a pratyupakAra for what she has done but to shows His bhaktaparAdInatva, the Lord has created the circumstances as though He was indebted to her.
+
+Rama is described by Vaalmiki as katamcidupakAreNa krtenai kena tushyati na smaratyapakArANAm Satamapi, he remembers even a single service done by anyone but never remembers even a hundred disservice.
+
+When the Lord Himself is like that how much more we should be grateful for all that have been given by Him to us! How can one expect Lakshmi to come to one who is ungrateful? When someone does anything good it is the Lord Himself who helps us through them. Hence if we forget and do harm in return it is done to the Lord Himself.
+
+To give something expecting something in return is only like lending and borrowing or a business deal. PrahlAda when the Lord asked Him what he wanted said he was not a business man to exchange something for his bhakti. To give something unwillingly is also wrong because the gift loses its value unless given wholeheartedly.
+</details>

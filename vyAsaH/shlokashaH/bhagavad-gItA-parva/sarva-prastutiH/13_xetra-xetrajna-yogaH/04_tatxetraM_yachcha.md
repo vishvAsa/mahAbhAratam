@@ -16,9 +16,19 @@ title = "04 तत्क्षेत्रं यच्च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 तत्क्षेत्रं यच्च यादृक् च यद्विकारि यतश्च यत्।  
 स च यो यत्प्रभावश्च तत्समासेन मे श्रृणु॥13.4॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+तत्क्षेत्रं यच्च यादृक् च यद्विकारि यतश्च यत्।  
+स च यो यत्स्वभावश्च तत्समासेन मे श्रृणु॥13.4॥
+
+(अभिनवगुप्तपाठे ३)
+</details>
 </details>
 
 </div>
@@ -26,26 +36,502 @@ title = "04 तत्क्षेत्रं यच्च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥13.3॥**तत् क्षेत्रं यच् च** यद्द्रव्यम्; **यादृक् च** येषाम् आश्रयभूतम्; **यद्विकारि** ये च अस्य विकाराः; **यतश् च** यतो हेतोर् इदम् उत्पन्नं यस्मै प्रयोजनाय उत्पन्नम् इत्यर्थः। यद् यत्स्वरूपं च इदं **सश् च यः** स च क्षेत्रज्ञो यः यत्स्वरूपो **यत्प्रभावश् च** ये च अस्य प्रभावाः; **तत्** सर्वं **समासेन** सङ्क्षेपेण **मे** मत्तः **श्रृणु।**
+॥13.3॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥13.4॥ शृण्वत एवार्जुनस्य "पुनः शृणु" इत्य् अवधानार्थम् उच्यते -- **तत् क्षेत्रम्** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**तत् क्षेत्रं यच् च** यद्-द्रव्यम्;  
 
-॥13.4॥ श्रृण्वत एवार्जुनस्य पुनःश्रृणु इत्यवधानार्थमुच्यतेतत्क्षेत्रम् इति। महाभूतानि \[13।6\] इत्युपक्रम्यसङ्घातः \[13।7\] इत्यन्तवक्ष्यमाणपरामर्शादाद्यन्तौ यच्छब्दौ जडद्रव्यतत्सङ्घातविषयावित्यपुनरुक्तिरित्यभिप्रायेणाह -- यह्रव्यमिति। वक्ष्यमाणेन्द्रियाद्याश्रयत्वानुसारेण यादृक्शब्दार्थमाह -- येषामाश्रयभूतमिति। ये विकारा अस्य कार्यतया सन्ति; तद्यद्विकारि तत्र यच्छब्दनिर्दिष्टे तात्पर्यमिति प्रकाशनायये चास्य विकारा इत्युक्तम्। यतः इति नोपादानादिपरं; प्रथमं तदुक्तेरित्यभिप्रायेणाह यतो हेतोरिति। चेतना धृतिः \[13।7\] इति वक्ष्यमाणं हेतुविशेषमाह -- यस्मै प्रयोजनायेति। क्षेत्रकर्तुरीश्वरस्य धीस्थतया प्रयोजनमपि हेतुः प्रयुज्यते चअध्ययनेन वसति इति। यत्स्वरूपमिति -- सङ्घतिपरम्। सन्निवेशविशेषो हि शरीरत्वादि। अतः प्रथमयच्छब्दो जडाजडद्रव्यविशेषनिर्वारणार्थः; द्वितीयस्तु जडत्वनिश्चये जडद्रव्येष्वनेकेष्वन्यतमात्मकत्वसङ्घातात्मकत्वनिश्चयार्थ इति भावः। माम् इति परमात्मात्मनोऽपि प्रसङ्गात्तत्परामर्शभ्रमव्युदासायाह -- स च क्षेत्रज्ञ इति। यो यत्प्रभावः इत्युभाभ्यां स्वरूपप्रकारयोर्निदेशः। प्रभावा आश्चर्यभूताः प्रकृष्टाः स्वभावविशेषाः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-13.4 What the 'Field is' namely, what its substance is; what it is
-'like', namely, what things depend on it; what its 'modifications' are,
-namely, what its transformations are; what the 'purpose' is for which it has been originated; 'what it is,' namely, what its true nature is; 'who it is,' namely, who the individual self is and what Its nature is like; what Its 'powers', are, namely, what powers It possesses. All this, briefly learn from Me.
+What the 'Field is' namely, what its substance is;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"महाभूतानि" \[13।6\] इत्य् उपक्रम्य "**सङ्घातः**" \[13।7\] इत्य् अन्त-वक्ष्यमाण-परामर्शाद्  
+आद्यन्तौ यच्-छब्दौ जड-द्रव्य-तत्-सङ्घात-विषयाव्  
+इत्य् अपुनर्-उक्तिर् इत्य् अभिप्रायेणाह -- **यद्-द्रव्यम्** इति।
+</details>
+</details>
+
+**यादृक् च** येषाम् आश्रय-भूतम्;  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+what it is 'like', namely, what things depend on it;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वक्ष्यमाणेन्द्रियाद्याश्रयत्वानुसारेण यादृक्-शब्दार्थम् आह -- **येषाम् आश्रय-भूतम्** इति।
+</details>
+</details>
+
+**यद्विकारि** ये चास्य विकाराः;  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+what its 'modifications' are, namely, what its transformations are;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ये विकारा अस्य कार्यतया सन्ति;  
+तद् **यद्विकारि**;  
+तत्र यच्-छब्द-निर्दिष्टे तात्पर्यम् इति प्रकाशनाय **ये चास्य विकारा** इत्य् उक्तम्।
+</details>
+</details>
+
+**यतश् च** यतो हेतोर् इदम् उत्पन्नं यस्मै प्रयोजनायोत्पन्नम् इत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+what the 'purpose' is for which it has been originated;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**यतः** इति नोपादानादि-परं;  
+प्रथमं तद्-उक्तेर् इत्य् अभिप्रायेणाह -- **यतो हेतोर्** इति।  
+
+"चेतना धृतिः" \[13।7\] इति वक्ष्यमाणं हेतु-विशेषम् आह -- **यस्मै प्रयोजनायेति**।  
+क्षेत्र-कर्तुर् ईश्वरस्य धी-स्थतया प्रयोजनम् अपि हेतुः;  
+प्रयुज्यते च -- "अध्ययनेन वसति" इति।
+</details>
+</details>
+
+**यद्** यत्-स्वरूपं चेदम्;  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'what it is,' namely, what its true nature is;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**यत्-स्वरूपम्** इति -- सङ्घति-परम्।  
+सन्निवेश-विशेषो हि शरीरत्वादि।  
+
+अतः प्रथम-यच्-छब्दो जडाजड-द्रव्य-विशेष-निर्वारणार्थः;  
+द्वितीयस् तु जडत्व-निश्चये जड-द्रव्येष्व् अनेकेष्व्  
+अन्यतमात्मकत्व-सङ्घातात्मकत्व-निश्चयार्थ इति भावः।
+</details>
+</details>
+
+**स च यः** स च क्षेत्र-ज्ञो यः यत्-स्वरूपः;  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'who it is,' namely, who the individual self is and what Its nature is like;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**माम्** इति परमात्मात्मनोर् अपि प्रसङ्गात्  
+तत्-परामर्श-भ्रम-व्युदासायाह -- **स च क्षेत्रज्ञ** इति।
+</details>
+</details>
+
+**यत्प्रभावश् च** ये चास्य प्रभावाः;  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+what Its 'powers', are, namely, what powers It possesses.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**यो यत्प्रभावः** इत्य् उभाभ्यां स्वरूप-प्रकारयोर् निर्देशः।  
+प्रभावा आश्चर्य-भूताः प्रकृष्टाः स्वभाव-विशेषाः।
+</details>
+</details>
+
+**तत्** सर्वं **समासेन** सङ्क्षेपेण **मे** मत्तः शृणु।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+All this, briefly learn from Me.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'What by Rishis is variously sung, and distinctly by various (Veda-) Chants ; also by Brahma-sūtra passages, full of reasoning and certitude.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P40]] 13.4
+
+ऋषिभिबR»धा गीतं छzदोभि¬वRविधैः पृथक् ।  
+_`सूFपदै²ैव हेतुमि¾¬वRनिि²तैः ।। 4 ॥  
+ऋषिभि: By sages such as Parashara and others ब»धा गीतं this has been told in many ways  
+विविधै: छzदोभि: By the Vedas of the form of Rg, Yajus, Saama and Atharvana पृथक् गीतं it has  
+been told that the nature of body and self are different हेतुमि¾: being very reasonable with  
+proper logic विनिि²तै: and being deciding authorities _`सूFपदै²ैव by the words of Brahmasutras,  
+
+the real nature of Kshetra and Kshetrajna have been established.
+
+त}ददं rेF rेFpयाथाnoयम् ऋषिभि: - पराशरा}दभि: ब»धा – ब» ]कारं गीतम् – ‘अहं nवं च तथा अzये च भूतै‡æाम  
+पा¬थRव । गुण]वाहपतितो भूतवगªऽपि याnययम् ॥ कमRव¸या गुणा æेते सnवा‰ा: पृथिवीपते । अवि‰ासिˆतं कमR  
+तïाशेषेषु जzतुषु ॥ आnमा शु©ोऽrर: शाzत: निगुRण: ]कृते: पर: । (वि.पु. 2-13-69 to 71) तथा ‘पि½ड: पृथÍयत: पुंस:  
+
+Page 40 of 112
+
+[[P41]] शिर:पा½या}दलrण: । ततोऽहमिति कुFैतां संpां राजन् करोoयहम् । (वि.पु. 2-13-89)। तथा ‘õकं nवमेतिnŒछर: õकंनु  
+उरTतव तथोदरम् । }कमु पादा}दकं nवं वै पृथ¼भूप °विTथत: । कोऽहमिnयेव निपुण: भूnवा चिzतय पा¬थRव ।‘ (वि.पु. 2-  
+13-102, 1-3) इ्ति । एवं विविhयो: tयो: वासुदेवाnमकnवं चा»: - ‘इिzÞयाणि मनो बुि©: सyवं तेजो बलं धृति: ।  
+वासुदेवाnमकाzया»: rेFं rेFpमेव च’ (व¤णुसहð) इति ।  
+त}ददं rेF rेFpयाथाnoयम् ऋषिभि: - पराशरा}दभि: ब»धा – ब» ]कारं गीतम् – This true nature of kshetra  
+
+and kshetrajna has been established in many ways by sages such as Parashara and others.
+
+‘अहं nवं च तथा अzये च भूतै‡æाम पा¬थRव । गुण]वाहपतितो भूतवगªऽपि याnययम् ॥ - This is जडभरतs story. Hey  
+
+King RahogaNa, I, you and in the same way all others are being carried or supported by bodies
+
+made of the five elements. This body made of five elements पˆभूताnमकदेह – is caught in गुण]वाह  
+– सnवा}दगुणप…रणाम]वाह - the flood of the nature of continuous change in the three qualities –  
+
+satva, rajas and tamas and it has its origin in the karmas of Jivatmas.
+
+कमRव¸या गुणा æेते सnवा‰ा: पृथिवीपते – O king, these qualities such as satva and others are  
+
+controlled by the karmas of chetanas.
+
+अवि‰ासिˆतं कमR तïाशेषेषु जzतुषु – And that karma has accumulated by the ignorance which has  
+happended due to कमRवासना – reminiscent impressions in all beings.  
+आnमा शु©ोऽrर: शाzत: निगुRण: ]कृते: पर: । (वि.पु. 2-13-69 to 71) – The Self is pure, imperishable,  
+
+peaceful, does not have the three qualities of satva, rajas and tamas, is superior to Matter.
+
+तथा ‘पि½ड: पृथÍयत: पुंस: शिर:पा½या}दलrण: - ‘For what reason, the body having limbs such as head,  
+
+hand etc. is different from the Self.
+
+ततोऽहमिति कुFैतां संpां राजन् करोoयहम् । (वि.पु. 2-13-89)। - For that reason only, O king, which part  
+
+shall I call by the notation ‘I’?
+
+तथा ‘õकं nवमेतिnŒछर: õकंनु उरTतव तथोदरम् – In the same prakarana, jadabharata asks the king, ‘are  
+
+you this head or are you the chest or are you your stomach itself?’
+
+}कमु पादा}दकं nवं वै पृथ¼भूप °विTथत: - Or, which one are you among your leg and other? You are  
+
+being different from all your body parts or limbs.
+
+Page 41 of 112
+
+[[P42]] कोऽहमिnयेव निपुण: भूnवा चिzतय पा¬थRव ।‘ (वि.पु. 2-13-102, 1-3) इ्ति – So, O king, being wise, think  
+
+intelligently or sensibly ‘who am I’.
+
+एवं विविhयो: tयो: वासुदेवाnमकnवं चा»: – Thus the kshetra and kshetrajna which are different in their  
+essential nature as well as their attributive nature, have वासुदेव as their Self, it is also said.  
+‘इिzÞयाणि मनो बुि©: सyवं तेजो बलं धृति: । वासुदेवाnमकाzया»: rेFं rेFpमेव च’ (वि¤णुसहð) इति – The  
+senses, mind, attributive consciousness, satvaguna, tejas, power, courage all these have वासुदेव  
+as their Self. In the same way, the kshetra or body and the Self or kshetrajna also have वासुदेव  
+
+as their Self.
+
+ऋषिभि: - Bhagavan shows that whatever HE is teaching directly here is also told in इतिहास,  
+पुराण, मीमांसा and also established in shrutis. Of them first ऋषिs are told as the उ^बृ`णs which  
+
+are an elaboration of Vedic doctrines, are to be studied in order to understand the meanings of Vedas. The meanings of Vedas which may not be detailed are to be understood properly by
+
+studying the उपबृ`णs. And the word ऋषि includes all sages. But there are many puranas not  
+
+accepted as being opposed to the teachings of Vedas and they are also told by Rushis. So in
+
+order to eliminate them which are not inline, Bhashyakarar mentions पराशर and others. Because  
+
+whatever they have said are inline with Vedas.
+
+ब»]कारम् – They have told briefly, in detail and so in many such ways. The gist is the same but  
+
+the explanations are done in different ways so as to clearly establish the truths. Or it could also mean telling briefly and in detail etc.
+
+õकं nवमेतिŒछर: - These questions are asked to make the listener to believe and understand the  
+teachings well. The King did not have देहाnमविवेकpान and in order to dispel his understanding  
+
+about who is being carried, who is carrying whom etc.
+
+एवं विविhयो: tयो: वासुदेवाnमकnवं चा»: - Swamy Deshika also discussed a bit here about  
+Paramatman being denoted as kShetrajna. In पैिkगरहTय_ा`ण, Jiva is told as सyव and  
+Paramatman as rेFp, and Manu also says - ‘योऽTयाnमन: कारयिता तं rेFp ]चrते । य: करोति तु कमाRणि  
+
+Page 42 of 112
+
+[[P43]] भूताnमोŒयते बुधै:’ (मनु. 12-12) – addressing Paramatman as Kshetrajna. It is also a name for  
+Bhagavan – अ°य: पु‡ष: साrी rेFpोऽrर एव च.  
+
+But here Kshetrajna is Jivatma and if a doubt arises how is that possible, that doubt is made
+
+clear as एवं विविhयो: tयो:. One who knows ‘This is my body’ – ममेदं शरीरम् is Kshetrajna as told  
+here and the usage of Kshetrajna is well known for Jivatman. One who knows the rेF as ममेदं  
+शरीरम् is एत‰ो वेिx तं ]ा»: rेFp इति तिtद: is told. The Jivatman knows only his sharira while for  
+
+Paramatman the entire chetanaachetana is sharira. He is inner self for everything and HE knows all shariras as ‘this is meant for these karmas, and for experiencing these fruits’. So there
+
+is no contradiction there. In this context, Kshetrajna is Jivatman. And rेFpं चापि मां विि© means  
+here मदाnमकं विि©.  
+छzदोभि: विविधै: पृथक् – पृथिÍवधै: छzदोभि² ऋÍयजुTसामाथवRभि: देहाnमनो: Tवiपं पृथÍगीतम् – ‘तTमाtा  
+एतTमादाnमन आकाश: सoभूत: । आकाशाtायु: । वायरिç: । अçेराप: । अø: पृथिवी । पृथि°ा ओषधय: ।  
+ओषधीÒयोऽ®म् । अ®ाnपु‡ष: । स वा एष पु‡षोऽ®रसमय: । (तै. आनzद. 1) इति शरीरTवiपमभिधाय तTमादzतरं  
+]ाणमयं तTमाïाzतरं मनोमयमभिधाय, ‘तTमाtा एतTमाzमनोमयात् । अzयोzतर आnमा विpानमय:’ इति  
+rेFpTवiपमभिधाय ‘तTमाtा एतTमािtpानमयात् । अzयोzतर आnमाऽऽनzदमय:’ (तै.आनzद) इति  
+rेFpTया^यzतराnमतया आनzदमय: परमाnमा अभिहित: । एवम् ऋ¼सामाथवRसु च तF तF rेFrेFpयो: पृथÍभाव:  
+तयो: _`ाnमकnवं च सुTपÏं गीतम् ।  
+छzदोभि: विविधै: पृथक् – पृथिÍवधै: छzदोभि² ऋÍयजुTसामाथवRभि: देहाnमनो: Tवiपं पृथÍगीतम् – By the  
+
+RgVeda, YajurVeda, SamaVeda and AtharvaVeda it has been sung that the essential nature of the body and the Self are different.
+
+‘तTमाtा एतTमादाnमन आकाश: सoभूत: । आकाशाtायु: । वायरिç: । अçेराप: । अø: पृथिवी । पृथि°ा ओषधय: ।  
+ओषधीÒयोऽ®म् । अ®ाnपु‡ष: । स वा एष पु‡षोऽ®रसमय: । (तै. आनzद. 1) इति शरीरTवiपमभिधाय – ‘From that  
+
+this Paramatman the Akasha was created. From Akasha, Vayu got created. From Vayu Agni,
+
+from Agni अप् or waters and from अप् Prithivi got created. From Prithivi, the plants. From Plants,  
+अ® got created. From अ® purusha was created (Purusha is body). This body is the modification  
+of अ®रस.’ Thus the essential nature of the body is told by Taittiriya shruti.  
+
+Page 43 of 112
+
+[[P44]] तTमादzतरं ]ाणमयं तTमाïाzतरं मनोमयमभिधाय, - Then shruti tells Pranamaya which is different from  
+
+body and manomaya which is different from that also.
+
+‘तTमाtा एतTमाzमनोमयात् । अzयोzतर आnमा विpानमय:’ इति rेFpTवiपमभिधाय – then the nature of the  
+Individual Self rेFp is told as ‘from that Manomaya, one who is inside and different is  
+
+Vijnanamaya’, then
+
+‘तTमाtा एतTमािtpानमयात् । अzयोzतर आnमाऽऽनzदमय:’ (तै.आनzद) इति rेFpTया^यzतराnमतया आनzदमय:  
+परमाnमा अभिहित: - ‘from that Vijnanamaya, one who is different and inside is आनzदमय’ thus shruti  
+says आनzदमय who is the inner self of even the Vijnayamaya is Paramatman.  
+एवम् ऋ¼सामाथवRसु च तF तF rेFrेFpयो: पृथÍभाव: तयो: _`ाnमकnवं च सुTपÏं गीतम् – Thus in RgVeda,  
+Saama Veda and Atharva Veda also in several places the fact that the nature of rेF and rेFp is  
+
+very different is told and also that both of them have Brahman as their inner Self is also told very very clearly.
+
+छzदस् – Means Vedas.  
+ऋषिभि:, छzदोभि: पृथक् गीतम् – ऋषि is यथाथRÞÏा, यथाथRवhा. साrाnकृत धमाRण: etc. The देहाnमTवiपs are  
+told to be very different in many many ways. The कौषीत}क upanishat says, त‰था रथTयारेषु  
+नेमिर¬पRता, नाभावरा अ¬पRता:, एवमेवैता भूतमाFा: ]pामाFाTव¬पRता:, ]pामाFा: ]ाणॆऽ¬पRता: (कौ. 3-9). एष म  
+आnमा अzत×Rदये..एतमित: ]ेnय अभिसoभवितािTम (छा. 3-14-4), }द°ो æमूतª पु‡ष: स बाæाÒयzतरो æज: ।  
+अ]ाणो æमना: शुÌो ærराnपरत: पर: (मु. 2-1-2), स कारणं करणाधिपाधिप: (•े. 6-9), भोhा भोÍयं ]े…रतारं च  
+मnवा जुÏTतत: तेनामृतnवमेति’ (•े. 1-9), and so on. Swamy Deshika picks one vakya fromm each  
+
+Veda – Kaushitaki belongs to RgVeda, Chandogya to Sama, Mundaka to Atharvaveda, shvetashvataara – Krishna Yajurveda.
+
+_`सूFपदै²ैव – _`]तिपादनसूFाëयै: पदै: शारीरकसूFै: हेतुमि¾: - हेतुयुhै:, विनिि²तै: - निणRयाzतै:, ‘न वियद¹ुते:’  
+(वे.सू. 2-3-1) इnयारÒय rेFकार निणRय: उh: । ‘नाnमा ¹ुते: निnयnवाï ताÒय:’ (वे.शु. 2-3-18) इnयारÒय, ‘pोऽत एव’  
+(वे.सू. 2-3-19) इnया}दभि: rेFpयाथाnoयनिणRय: उh: । ‘परात् तु तŒûते:’ (वे.सू. 2-3-40) इति भगवत् ]वnयRnवेन  
+भगवदाnमकnवमुhम् । एवं ब»धा गीतं rेFrेFpयाथाnoयं मया संrेपेण सुTपÏमुŒयमानं शृणु इnयथR: ।  
+
+Page 44 of 112
+
+[[P45]] _`सूFपदै²ैव – _`]तिपादनसूFाëयै: पदै: शारीरकसूFै: - Also by the words of Brahmasutras, means  
+
+meaningful set of words which are called as Sutras and which establish Brahman. They are also
+
+called शारीरकसूFs.  
+हेतुमि¾: - हेतुयुhै:, विनिि²तै: - निणRयाzतै:, - हेतुमि¾: - Establishing with proper हेतु or reason, विनिि²तै:  
+
+means their purpose is to establish the truths in a decided way, by these sutras also it is
+
+established that the rेF and rेFp are very different.  
+‘न वियद¹ुते:’ (वे.सू. 2-3-1) इnयारÒय rेFकार निणRय: उh: - Starting with the Brahma Sutra न वियद¹ुते:  
+the nature of rेF or body is decidedly established.  
+‘नाnमा ¹ुते: निnयnवाï ताÒय:’ (वे.शु. 2-3-18) इnयारÒय, ‘pोऽत एव’ (वे.सू. 2-3-19) इnया}दभि:  
+rेFpयाथाnoयनिणRय: उh: - The real nature of the Self is established in a definite way by the sutras  
+starting with नाnमा ¹ुते: निnयnवाï ताÒय: and sutras such as pोऽत एव and others.  
+‘परात् तु तŒûते:’ (वे.सू. 2-3-40) इति भगवत् ]वnयRnवेन भगवदाnमकnवमुhम् – By the sutra परात् तु तत् ¹ुते:, it  
+
+is established that everything is controlled by Paramatman and so everything is Bhagavadatmaka is told.
+
+एवं ब»धा गीतं rेFrेFpयाथाnoयं मया संrेपेण सुTपÏमुŒयमानं शृणु इnयथR: - In this way, in many ways the  
+real nature of rेF, rेFp is told and that will be told by ME briefly and with great clarity, listen to  
+
+ME Bhagavan says.
+
+_`सूFपदै: - Means _`]तिपादनसूFाëयै: पदै: - groups of words called sutra which establish  
+Brahman. That means शारीरकसूFै: - शारीर is paramatman. So they are called shaareeraka sutras.  
+हेतुमि¾: - हेतुयुhै: - Means हेतु]तिपादकै: they establish through proper reasoning. The sutras have  
+पr, साLय, हेतु, दृÏाzत etc. The हेतु is given in पˆमी विभिh in sutras. For eg. कताR शाòाथRवyवात् –  
+
+paksha, sadhya, hetu etc.
+
+विनिि²तै: - निणRयाzतै: - Means निणRयफलकै: - They have the purpose of establishing the final word or  
+
+decision on the truths as known from the shrutis.
+
+Page 45 of 112
+
+[[P46]] ‘न वियद¹ुते:’ (वे.सू. 2-3-1) इnयारÒय rेFकार निणRय: उh: - The first sutra is purvapaksha sutra and  
+second is अिTत तु which says Akasha does get created. There are about 10 sutras till पृथिवी  
+which establish that all the elements are created. So by establishing that आकाश and other  
+
+elements are created, the real nature of the body which is their collectivity is told.
+
+‘नाnमा ¹ुते: निnयnवाï ताÒय:’ (वे.शु. 2-3-18) इnयारÒय, ‘pोऽत एव’ (वे.सू. 2-3-19) इnया}दभि:  
+rेFpयाथाnoयनिणRय: उh: - There are many sutras in this part which establish that Jivatman is  
+eternal, he is अणुTवiप, that he has attributive consciousness which can spread everywhere  
+though he is अणु and stays in one place and that his धमRभूतpान is suppressed due to karma and  
+expands to its original state on liberation, that he has doership etc. The word आ}द indicates all  
+
+these. And this establishes the real nature of Jivatman.
+
+‘परात् तु तŒûते:’ (वे.सू. 2-3-40) इति भगवत् ]वnयRnवेन भगवदाnमकnवमुhम् – That doership or कतृRnव is given  
+
+by Paramatman to him. This shows that because he is being made to function by Bhagavan, it
+
+would mean he is भगवदाnमक. Here भगवत् ]वnयRnवेन means because chetanas are sharira to  
+
+Bhagavan.
+
+एवं ब»धा गीतं rेFrेFpयाथाnoयं मया संrेपेण सुTपÏमुŒयमानं शृणु इnयथR: - If we ask when shrutis  
+
+themselves have told all these, why should Arjuna listen to Bhagavan? Answer is, shrutis have
+
+told in many ways in many places एवं ब»धा गीतं and for one who is a }किˆÐp it is not possible to  
+understand all these and since Bhagavan is सवRp he is able to clearly and without any doubt tell  
+very briefly the meanings is the bhaava. So Krishna says शृणु - listen to ME.  
+
+Thus Bhashyakarar in these slokas establishes the meanings of shrutis, smrutis and sutras without any mutual contradiction. Sri Sudarshana suri says,
+
+तTमै रामानुजायाRय नम: परम योगिने । य: ¹ुति-Tमृति-सूFाणाम् अzतÐवRरम् अशीशमत् ॥  
+Here Bhashyakarar shows how ऋषिभि:, छzदोभि:, _`सूFपदै:² – whatever is established is as per  
+
+what we say and there is absolutely no contradicton among them. Page 46 of 112 [[P47]] Slokas 13.5, 13.6
+
+महाभूताzयहkकारो बुि©र°hमेव च ।  
+इिzÞयाणि दशैकं च पˆ चेिzÞयगोचराः ।। 5 ॥  
+इŒछा tेषः सुखं दुःखं सkघात²ेतना धृतिः ।  
+एतnrेFं समासेन सविकारमुदा×तम् ।। 6 ॥  
+महाभूतानि The five elements known as Pruthivi, ap, tejas, vaayu, akaasha अहkकार: the  
+substance which is a modification of mahat tatva बुि©: the mahat tattva itself अ°hमेव च and  
+prakruti tatva, these are the substances needed to start the body इिzÞयाणि दश एकं च The ten  
+sense organs and mind इिzÞयगोचरा: and the objects of the senses which are shabda, sparsha,  
+roopa, rasa and gandha – the body is the resort for these. इŒछा Desiring favourable things tेष:  
+hating what is unfavourable सुखं दु:खं and happiness and sorrow are the modifications of the  
+body. सkघात: Their collectivity चेतनाधृति: is the resort to the sentient being bound by karma. एतत्  
+rेFं Thus the kshetra which is the support or resort to the chetana समासेन briefly सविकारम् उदा×तम्  
+
+was told along with the effects which are its modifications.
+
+‘महाभूतानि अहंकारो बुि©ः अ°hम् एव च इति rेFारoभकÞ°ाणि । पृथि°mेजोवाöवाकाशा: महाभूतानि; अहंकारो  
+भूता}दः, बुि©ः महान्, अ°hं ]कृतिः । इिzÞयाणि दश एकं च पˆ च इिzÞयगोचराः’ इति rेFाि¹तानि तyवानि ।  
+¹ोFnव¼चrु¬जRäवाüाणानि पˆ pानेिzÞयाणि, वा¼पाणिपादपायूपTथानि पˆ कम§िzÞयाणि, तानि दश, एकम् इति मनः  
+। इिzÞयगोचराः च पˆ शÑदTपशRiपरसगzधाः ।  
+इŒछा tेषः सुखं दुःखम् इति rेFकायाRणि rेFविकाराः उŒयzते । य‰पि इŒछाtेषसुखदुःखानि आnमधमRभूतानि, तथापि  
+आnमनः rेFसंबzध]युhानि इति rेFकायRतया rेFविकारा उŒयzते । तेषां पु‡षधमRnवम्, 'पु‡षः सुखदुःखानां भोhृnवे  
+हेतु‡Œयते' (13-20) इति व¥यते । संघातः चेतनाधृतिः - आधृतिः आधारः, सुखदुःखे भुÇानTय भोगापवगý साधयतः च  
+चेतनTय आधारतया उnप®ो भूतसंघातः । ]कृnया}द पृथि°zत Þ°ारÑधम् इिzÞया¹यभूतम्, इŒछाtेष-सुखदुःखविका…र  
+भूतसंघातiपं चेतनसुखदुःखोपभोगाधारnव ]योजनं rेFम् इति उhं भवति । एतत् rेFं समासेन संrेपेण सविकारं -  
+सकायRम् उदा×तम् ।  
+
+Page 47 of 112
+
+[[P48]] ‘महाभूतानि अहंकारो बुि©ः अ°hम् एव च इति rेFारoभकÞ°ाणि । पृथि°mेजोवाöवाकाशा: महाभूतानि; अहंकारो  
+भूता}दः, बुि©ः महान्, अ°hं ]कृतिः – The substances needed for starting the body are avyakta or  
+mula prakruti, mahat told as buddhi, ahankaara is भूता}द means here तामसाहkकार. Ahankara is  
+
+three fold – saatvika, raajasa and taamasa. The taamasa ahankara is the cause of pancha tanmatres and then pancha bhutas and that is told as ahankaara here. From pancha bhutas or five elements deha is created. These are all substances – material which are modifications starting with moola prakruti.
+
+इिzÞयाणि दश एकं च पˆ च इिzÞयगोचराः’ इति rेFाि¹तानि तyवानि – These are the tatvas which have the  
+
+body as their resort.
+
+¹ोFnव¼चrु¬जRäवाüाणानि पˆ pानेिzÞयाणि, वा¼पाणिपादपायूपTथानि पˆ कम§िzÞयाणि, तानि दश, एकम् इति मनः  
+। इिzÞयगोचराः च पˆ शÑदTपशRiपरसगzधाः – The eleven sense organs are – Five are sensorial  
+
+organs – Jnaanendriyas – ear, skin, eye, tongue and nose and five are motor organs or karmendriyas are speech, hands, legs, organ of excretion and reproduction. And the eleventh is the mind. The objects of senses are sound, touch, form, taste and smell.
+
+इŒछा tेषः सुखं दुःखम् इति rेFकायाRणि rेFविकाराः उŒयzते – Desire, hatred, pleasure and pain neing the  
+
+effects of the body are known as the modifications of the body.
+
+य‰पि इŒछाtेषसुखदुःखानि आnमधमRभूतानि, तथापि आnमनः rेFसंबzध]युhानि इति rेFकायRतया rेFविकारा उŒयzते  
+
+– Even though desire, hatred, pleasure and pain are the attributes of the Self, they are caused due to the association with the body. That way they being the effects of the body, are known as modifications of the kshetra.
+
+तेषां पु‡षधमRnवम्, 'पु‡षः सुखदुःखानां भोhृnवे हेतु‡Œयते' (13-20) इति व¥यते – That they are the attributes of  
+
+Purusha will be told ater as ‘In the aspect of experiencing pleasure and pain Purusha is the cause’ (13-20).
+
+संघातः चेतनाधृतिः - आधृतिः आधारः, सुखदुःखे भुÇानTय भोगापवगý साधयतः च चेतनTय आधारतया उnप®ो  
+भूतसंघातः – Here चेतनाधृति: is one word. आधृति: means aadhaara or support. The Self who is  
+
+Page 48 of 112 [[P49]] experiencing pleasure and pain and also is trying to attain wordly pleasures and liberation, for him the collectivity of the elements has been formed to be the substratum or support.
+
+]कृnया}द पृथि°zत Þ°ारÑधम् इिzÞया¹यभूतम्, इŒछाtेष-सुखदुःखविका…र भूतसंघातiपं चेतनसुखदुःखोपभोगाधारnव  
+]योजनं rेFम् इति उhं भवति – So the gist is that the kshetra is formed out of the substances  
+
+starting with Prakruti and getting modified into various states till Pruthivi, it is the resort to the senses, it is endowed with the modifications of the nature of desire, hatred, pleasure and pain, it is of the form of collectivity of the elements, it serves the purpose of being the substratum for the experience of pleasure and pain. This is said to be Kshetra.
+
+एतत् rेFं समासेन संrेपेण सविकारं - सकायRम् उदा×तम् – Thus has been delineated the nature of kshetra  
+
+in brief along with its modifications – means its effects.
+
+महाभूतानि – The word भूत is aso used in many places to denote an embodied soul –such as  
+चराचराणिभूतानि etc. But here it is denoting the elements which is made clear in bhashya as  
+पृथि°mेजो वाöवाकाशा: महाभूतानि.  
+अहkकार – This indicates all three types of ahankaras. But here it mainly denotes तामसाहkकार  
+because the five elements are created from that. सािnवकाहkकार is the cause of indriyas and  
+राजसाहkकार helps both.  
+बुि©: - The meaning according to context here is महत् तnव.  
+इिzÞयाणि दशैकं च – This is explained as per what sage Parashara has told in Vishnu Purana as,  
+nव¼चrुनाRसिकाजिäवा ¹ोFमF च पˆमम् । शÑदादीनामवाgयथ± बुि©युhानि च िtज ॥ पायूपTथौकरौ पादौ वाक् च  
+मैFेय पˆमी । विसगRशि•पगnयुिh कमRतेषां च कìयते ॥ एकादशं मन²ाF’ (वि.पु. 1-2-48, 49). That fact that  
+
+indriyas are eleven is discussed in detail in brahma sutras and decided.
+
+इŒछा tेष: - These are told as modifications of rेF – though they do not get modified as body  
+which is the collectivity of five elements but they are the modes of धमRभूतpान of the Self. So  
+bhashya is य‰पि इŒछाtेषसुखदुःखानि आnमधमRभूतानि, तथापि आnमनः rेFसंबzध]युhानि इति rेFकायRतया  
+rेFविकारा उŒयzते - and that is to be taken as rेFविकार°पदेश: औपचा…रक:.  
+
+Page 49 of 112
+
+[[P50]] Swamy Deshika discusses another aspect here in great detail. He raises a doubt whether इŒछा,  
+tेष etc are modifications of attributive consciousness or mind. In Bruhadaranyaka it is said, ‘काम:  
+सkक•पो विचि}कnसा ¹©ा अ¹©ा धृतिरधृति: þीधÿभÿ: इnयेतnसव± मन एव’ (बृ. 3-5-3) etc are मनोविकारs and  
+Bhashyakarar says in Sribhashya they are not तnवाzतरs. So they are all various states of the  
+mind only is told. How can we say य‰पि इŒछाtेषसुखदुःखानि आnमधमRभूतानि? The answer is given  
+according to what is told here पु‡ष: सुखदु:खानां भोhृnवे हेतु‡Œयते, Even काम, सkक•प, सुख etc are the  
+specific states of pान only is to be accepted because also of so many pramanas in shruti itself –  
+shruti says सोऽकामयत, अथ पु‡षो ह वै नारायणोऽकामयत, and in the place of अकामयत, in other shrutis  
+we see स ईrांचÆे, तदैrत etc where ईrति शÑद denotes pानविशेष. And in place of स तपोऽत^यत, यTय  
+pानमयं तप: where तपस् is told as pान and for a Mukta also स य}द पितृलोककामो भवति सkक•पादेवाTय  
+पितर: समुिxsिzत – काम, सkक•प are told where a mukta does not have manas. So by all these  
+काम, सkक•प etc are to be accepted as आnमधमRs, तथापि आnमनः rेFसंबzध]युhानि इति rेFकायRतया  
+rेFविकारा उŒयzते. Here it is justified like this.  
+चेतनाधृति: - This is a sngle word. The vigraha is चेतनTय आ¦धृति: and not चेतनाया: धृति:. It is आधृति:  
+and not धृति:. Here चेतनशÑद denotes the आnमन् and आधृति: is about आधार. Here the aspect of  
+body being the support is of the form of भोगायतनiप. That is told as सुखदुःखे भुÇानTय भोगापवगý  
+साधयतः च चेतनTय आधारतया उnप®ो भूतसंघातः.  
+एतत् rेFं समासेन संrेपेण सविकारं - सकायRम् उदा×तम् - Mula sloka has सविकारम् उदा×तम् – in order to  
+remove the doubt that इŒछाtेष etc are not modifications of prakruti but its effects, सविकारम् is  
+commented as सकायRम्.
 </details>
 </details>
 
@@ -54,6 +540,18 @@ namely, what its transformations are; what the 'purpose' is for which it has bee
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/04_tatxetraM_yachcha.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥13.4॥ --,यत् निर्दिष्टम् इदं शरीरम् इति तत् तच्छब्देन परामृशति।  
+**यच् च** इदं निर्दिष्टं **क्षेत्रं तत् यादृक्** यादृशं स्वकीयैः धर्मैः।  
+**च**शब्दः समुच्चयार्थः।  
+**यद् विकारि** यः विकारः यस्य तत् यद् विकारि; **यतः** यस्मात् **च** **यत्;** कार्यम् उत्पद्यते इति वाक्य-शेषः।  
+**स च यः** क्षेत्रज्ञः निर्दिष्टः सः **यत्-प्रभावः** ये प्रभावाः उपाधिकृताः शक्तयः यस्य सः यत् प्रभावश्**च।  
+तत्** क्षेत्र-क्षेत्र-ज्ञयोः याथात्म्यं यथाविशेषितं **समासेन** संक्षेपेण **मे** मम वाक्यतः **शृणु;** श्रुत्वा अवधारय इत्य् अर्थः॥  
+तत् क्षेत्र-क्षेत्रज्ञ-याथात्म्यं विवक्षितं स्तौति श्रोतृ-बुद्धि-प्ररोचनार्थम् --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥13.4॥ --,यत् निर्दिष्टम् इदं शरीरम् इति तत् तच्छब्देन परामृशति। **यच्च** इदं निर्दिष्टं **क्षेत्रं तत् यादृक्** यादृशं स्वकीयैः धर्मैः। **च**शब्दः समुच्चयार्थः। **यद्विकारि** यः विकारः यस्य तत् यद्विकारि; **यतः** यस्मात् **च** **यत्;** कार्यम् उत्पद्यते इति वाक्यशेषः। **स च यः** क्षेत्रज्ञः निर्दिष्टः सः **यत्प्रभावः** ये प्रभावाः उपाधिकृताः शक्तयः यस्य सः यत्प्रभावश्**च। तत्** क्षेत्रक्षेत्रज्ञयोः याथात्म्यं यथाविशेषितं **समासेन** संक्षेपेण **मे** मम वाक्यतः **शृणु;** श्रुत्वा अवधारय इत्यर्थः॥ तत् क्षेत्रक्षेत्रज्ञयाथात्म्यं विवक्षितं स्तौति श्रोतृबुद्धिप्ररोचनार्थम् --,
@@ -94,77 +592,163 @@ is intended to be taught:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.4॥ श्लोकान्तरस्य तात्पर्यमाह -- **तदित्यादिना।** विवक्षितं
-जिज्ञासितमित्यर्थः। स्तुतिफलमाह -- **श्रोत्रिति।** न केवलमाप्तोक्तेरेव
-क्षेत्रादियाथात्म्यं संभावितं किंतु वेदवाक्यादपीत्याह --
-**छन्दोभिश्चेति।** ऋगादीनां चतुर्णामपि वेदानां नानाप्रकारत्वं
-शाखाभेदादिष्टम्। न केवलं श्रुतिस्मृतिसिद्धमुक्तं याथात्म्यं किंतु
+॥13.4॥ श्लोकान्तरस्य तात्पर्यम् आह -- **तद् इत्य्-आदिना।** विवक्षितं
+जिज्ञासितमित्यर्थः।  
+स्तुति-फलम् आह -- **श्रोत्रिति।** न केवलम् आप्तोक्तेर् एव
+क्षेत्रादि-याथात्म्यं संभावितं किंतु वेद-वाक्याद् अपीत्याह --
+**छन्दोभिश्चेति।** ऋगादीनां चतुर्णाम् अपि वेदानां नानाप्रकारत्वं
+शाखा-भेदाद् इष्टम्।  
+न केवलं श्रुति-स्मृति-सिद्ध-मुक्तं याथात्म्यं किंतु
 यौक्तिकं चेत्याह -- **किञ्चेति।** कानि तानि सूत्राणीत्याशङ्क्याह --
-**आत्मेत्येवेति।** आदिपदेनब्रह्मविदाप्नोति परम्;अथ योऽन्यां देवताम्
-इत्यादीनि विद्याविद्यासूत्राण्युक्तानि। आत्मेति क्षेत्रज्ञोपादानं तच्च
-क्षेत्रोपलक्षणम्। अथातो ब्रह्मजिज्ञासा इत्यादीन्यपि सूत्राण्यत्र
+**आत्मेत्येवेति।** आदि-पदेन ब्रह्मविद् आप्नोति परम्;अथ योऽन्यां देवताम्
+इत्यादीनि विद्या-विद्या-सूत्राण्य् उक्तानि।  
+आत्मेति क्षेत्र-ज्ञोपादानं तच् च
+क्षेत्रोपलक्षणम्।  
+अथातो ब्रह्म-जिज्ञासा इत्यादीन्यपि सूत्राण्यत्र
 गृहीतान्यन्यथा छन्दोभिरित्यादिना पौनरुक्त्यादिति मत्त्वा विशिनष्टि --
-**हेतुमद्भिरिति।**
+**हेतुमद्भिर् इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥13.4॥ क्षेत्रक्षेत्रज्ञपदे विवरीतुमारभते -- **तदिति।** यच्चेदं
-क्षेत्रं निर्दिष्टं तत् यादृक् यादृशं स्वकीयैर्धर्मैरस्ति। यद्विकारि ये
-च तस्य विकाराः यतश्च यत् यस्माद्विकाराद्यज्जायत इति प्राञ्चः।
-तत्पूर्वोक्तं क्षेत्रं यच्च यत्स्वरूपं यादृक् यत्प्रकारकं यद्विकारि ये च
-तस्य विकाराः यतश्च क्षेत्रावयवाद्यज्जायते तत् शृणु। तथा स च क्षेत्रज्ञः
-यो यत्स्वरूपः यत्प्रभावश्च तदपि मत्तः शृणु।
+॥13.4॥ क्षेत्र-क्षेत्रज्ञपदे विवरीतुमारभते -- **तद् इति।** यच् चेदं
+क्षेत्रं निर्दिष्टं तत् यादृक् यादृशं स्वकीयैर् धर्मैर् अस्ति।  
+यद् विकारि ये
+च तस्य विकाराः यतश् च यत् यस्माद्विकाराद्यज्जायत इति प्राञ्चः।
+तत्-पूर्वोक्तं क्षेत्रं यच् च यत्-स्वरूपं यादृक् यत् प्रकारकं यद् विकारि ये च
+तस्य विकाराः यतश् च क्षेत्रावयवाद्यज्जायते तत् शृणु।  
+तथा स च क्षेत्र-ज्ञः
+यो यत् स्वरूपः यत् प्रभावश् च तद् अपि मत्तः शृणु।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥13.4॥ इदं शरीरमित्यादिनोपदिष्टस्य क्षेत्राध्यायार्थस्य संग्रहश्लोकं
-प्रतिपत्तिसौकर्यार्थमुपन्यस्याति -- तदिति। इदं शरीरमिति यन्निर्दिष्टं
-तत्तदा परामृशति। यच्चेदं निर्दिष्टं क्षेत्रं स्वरुपतो जडं
-स्तावरजंगमादिभेबैर्भिन्नं दृश्यत्वादिस्वभावं तत्। यादृक् च स्वकीयैधर्मैः
-यादृशं यत्प्रकारकं च यद्विकारि ये विकारा अस्य तत्। यतो यस्माच्च
-यत्कार्यमुत्पद्यत इति शेषः। यतश्च प्रकृतिपुरुषसंयोगाद्भवति। यदिति यैः
-स्तावरजंगमादिभेदैर्भिन्नमिति त्वाचार्यैर्यच्चेत्यस्मिन्नुक्तस्य
-यत्पदार्थस्यान्तर्भावाद्यत्पदवैयर्थ्यमभिप्रेत्य न व्याख्यातम्। अत्र
-चकाराः सर्वे समुच्चायार्थाः। सच क्षेत्रज्ञो यः निर्दिष्टः स्वरुपतः
-सच्चिदानन्दस्वभावः यत्प्रभावाः प्रभावा शक्तयो यस्य स
-तद्यथोक्तविशेषणविशिष्टक्षेत्रज्ञयाथात्म्यं समासेन संक्षेपेण मे मम
-वाक्यात् श्रृणु श्रुत्वाऽवधारयेत्यर्थः।
+प्रतिपत्तिसौकर्यार्थमुपन्यस्याति -- तद् इति।  
+इदं शरीरम् इति यन् निर्दिष्टं
+तत्-तदा परामृशति।  
+यच् चेदं निर्दिष्टं क्षेत्रं स्वरु-पतो जडं
+स्तावर-जं-गमादिभेबैर्भिन्नं दृश्यत्वादि-स्वभावं तत्।  
+यादृक् च स्वकीयै धर्मैः
+यादृशं यत् प्रकारकं च यद् विकारि ये विकारा अस्य तत्।  
+यतो यस्माच् च
+यत्-कार्यम् उत्पद्यत इति शेषः।  
+यतश् च प्रकृति-पुरुष-संयोगाद् भवति।  
+यद् इति यैः
+स्तावर-जं-गमादि-भेदैर् भिन्नम् इति त्वाचार्यैर् यच्चेत्यस्मिन्नुक्तस्य
+यत्-पदार्थस्यान्तर्भावाद्यत्पद-वैयर्थ्यम् अभिप्रेत्य न व्याख्यातम्।  
+अत्र
+चकाराः सर्वे समुच्चायार्थाः।  
+सच क्षेत्रज्ञो यः निर्दिष्टः स्वरु-पतः
+सच्चिद् आनन्द-स्वभावः यत् प्रभावाः प्रभावा शक्तयो यस्य स
+तद् यथोक्त-विशेषण-विशिष्ट–क्षेत्र-ज्ञ-याथात्म्यं समासेन संक्षेपेण मे मम
+वाक्यात् श्रृणु श्रुत्वा ऽवधारयेत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥13.4॥ संक्षेपेणोक्तमर्थं विवरीतुमारभते -- तत्क्षेत्रमिति। तदिदं
-शरीरमिति प्रागुक्तं जडवर्गरूपं क्षेत्रं यच्च स्वरूपेण
-जडदृश्यपरिच्छिन्नादिस्वभावं यादृक् च इच्छादिधर्मकं यद्विकारि
-यैरिन्द्रियादिविकारैर्युक्तं यतश्च कारणात् यत्कार्यमुत्पद्यत इति शेषः।
-अथवा यतः प्रकृतिपुरुषसंयोगाद्भवति। यदिति यैः
-स्थावरजङ्गमादिभेदैर्भिन्नमित्यर्थः। अत्रानियमेन
-चकारप्रयोगात्सर्वसमुच्चयो द्रष्टव्यः। स च क्षेत्रज्ञोः यः स्वरूपतः
-स्वप्रकाशचैतन्यानन्दस्वभावः यत्प्रभावश्च ये प्रभावा उपाधिकृताः शक्तयो
-यस्य तत् क्षेत्रक्षेत्रज्ञयाथात्म्यं सर्वविशेषणविशिष्टं समासेन संक्षेपेण
-मे मम वचनाच्छृणु। श्रुत्वावधारयेत्यर्थः।
+॥13.4॥ संक्षेपेणोक्तम्-अर्थं विवरीतुमारभते -- तत् क्षेत्रम् इति।  
+तद् इदं
+शरीरम् इति प्राग् उक्तं जड-वर्ग-रूपं क्षेत्रं यच् च स्वरूपेण
+जड-दृश्य–परिच्छिन्नादि-स्वभावं यादृक् च इच्छादि-धर्मकं यद् विकारि
+यैरिन्द्रियादि-विकारैर् युक्तं यतश् च कारणात् यत् कार्यम् उत्पद्यत इति शेषः।
+अथवा यतः प्रकृति-पुरुष-संयोगाद् भवति।  
+यद् इति यैः
+स्थावर-जङ्गमादि-भेदैर् भिन्नम् इत्यर्थः।  
+अत्रानियमेन
+चकार-प्रयोगात् सर्व-समुच्चयो द्रष्टव्यः।  
+स च क्षेत्रज्ञोः यः स्वरूपतः
+स्व-प्रकाश-चैतन्यानन्द-स्वभावः यत् प्रभावश् च ये प्रभावा उपाधिकृताः शक्तयो
+यस्य तत् क्षेत्र-क्षेत्रज्ञ-याथात्म्यं सर्व-विशेषण-विशिष्टं समासेन संक्षेपेण
+मे मम वचनाच् छृणु।  
+श्रुत्वावधारयेत्यर्थः।
 </details>
-
 
 <details><summary>रामरायः - ४</summary>
 
-तदिति श्लोकमवतारयति— इदमिति। व्याचिख्यासितस्य ह्यर्थस्य संग्रहोपन्यासो न्याय्यः इति हेतोः ‘इदं शरीरं कौन्तेय क्षेत्र- मित्यभिधीयते’ इत्यादिश्लोकोपदिष्टस्य क्षेत्राध्यायार्थस्य ‘तत् क्षेत्रं यच्चे’त्यादिरयं संग्रहश्लोकः उपन्यस्यत इत्यन्वयः। व्याख्यातुमिष्टस्य व्याचिख्यासितस्य वक्ष्यमाणस्येत्यर्थः। संग्रहेण सङ्क्षेपेणोपन्यासः कथनं संग्रहोपन्यासः। न्यायादनपेतो न्याय्यः। इत्यादीत्यादिपदात् `–` ‘एतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः’ इत्यस्य ग्रहणम्। क्षेत्राध्यायार्थस्य प्रकृतक्षेत्रक्षेत्रज्ञविभागयोगाख्यत्रयोदशाध्यायार्थस्ये- त्यर्थः। इत्यादीत्यादिपदात् ‘यादृक् च यद्विकारि यतश्च यत् , स च यो यत्प्रभावश्च तत् समासेन मे शृणु’ इत्यस्य ग्रहणम्। संग्रहश्लोक इति। सङ्गृह्यते सङ्क्षेपेणोच्यतेऽध्यायार्थोऽस्मिन्निति संग्रहः, स चासौ श्लोकः, संग्रहेणाध्यायार्थप्रतिपादकः श्लोक इत्यर्थः। अयमिति। प्रकृत इत्यर्थः। उपन्यस्यते उच्यते। पूर्वश्लोके इदं शरीरमिति यन्निर्दिष्टं तदिह तच्छब्देन परामृश्यत इत्याह— यदिति। यच्चेत्यस्यान्वयमाह— इदंनिर्दिष्टमिति। इदंशब्देन निर्दिष्टमित्यर्थः। इदमित्यनुकरणशब्दः। इदमा निर्दिष्टमिदन्निर्दिष्टमिति समासः। अध्याहारोऽयम्। यच्चेदंनिर्दिष्टं तत् क्षेत्रं यादृक् च यद्विकारि यतश्च यदुत्पद्यते। यः क्षेत्रज्ञ इति निर्दिष्टः स च यत्प्रभावश्च तत् समासेन मे, वाक्यत इति शेषः, शृणु। 
+तद् इति श्लोकमवतारयति— इदम् इति।  
+व्याचिख्यासितस्य ह्यर्थस्य संग्रहोपन्यासो न्याय्यः  
+इति हेतोः ‘इदं शरीरं कौन्तेय क्षेत्र- मित्य्-अभिधीयते’  
+इत्यादि-श्लोकोपदिष्टस्य क्षेत्राध्यायार्थस्य ‘तत् क्षेत्रं यच्चे’त्यादिर् अयं संग्रहश्लोकः उपन्य्-अस्यत इत्य् अन्वयः।  
+व्याख्यातुम् इष्टस्य व्याचिख्यासितस्य वक्ष्यमाणस्येत्यर्थः।  
+संग्रहेण सङ्क्षेपेणोपन्यासः कथनं संग्रहोपन्यासः।  
+न्यायाद् अनपेतो न्याय्यः।  
+इत्यादीत्यादि-पदात् `–` ‘एतद्यो वेत्ति तं प्राहुः क्षेत्र-ज्ञ इति तद् विदः’ इत्य् अस्य ग्रहणम्।  
+क्षेत्राध्यायार्थस्य प्रकृतक्षेत्रक्षेत्रज्ञविभागयोगाख्यत्रयोदशाध्यायार्थस्ये- त्यर्थः।  
+इत्यादीत्यादि-पदात् ‘यादृक् च यद् विकारि यतश् च यत् , स च यो यत् प्रभावश् च तत् समासेन मे शृणु’ इत्य् अस्य ग्रहणम्।  
+संग्रहश्लोक इति।  
+सङ्गृह्यते सङ्क्षेपेणोच्यतेऽध्यायार्थोऽस्मिन्निति संग्रहः, स चासौ श्लोकः, संग्रहेणाध्यायार्थ-प्रतिपादकः श्लोक इत्य् अर्थः।  
+अयम् इति।  
+प्रकृत इत्य् अर्थः।  
+उपन्यस्य ते उच्यते।  
+पूर्वश्लोके इदं शरीरम् इति यन् निर्दिष्टं तद् इह तच्छब्देन परामृश्यत इत्याह— यद् इति।  
+यच्चेत्यस्यान्वयमाह— इदं-निर्दिष्टम् इति।  
+इदं-शब्देन निर्दिष्टमित्य् अर्थः।  
+इदम् इत्य् अनुकरण-शब्दः।  
+इदमा निर्दिष्टमिदन्निर्दिष्टम् इति समासः।  
+अध्याहारो ऽयम्।  
+यच् चेदं-निर्दिष्टं तत् क्षेत्रं यादृक् च यद् विकारि यतश् च यद् उत्पद्यते।  
+यः क्षेत्रज्ञ इति निर्दिष्टः स च यत् प्रभावश् च तत् समासेन मे, वाक्यत इति शेषः, शृणु। 
 
-यादृशमिति। यद्धर्मकमित्यर्थः। उक्तानुक्तसंग्राहकश्चकार इत्याह— चशब्द इति। यादृक्त्वस्य यद्विकारित्वादिना सह समुच्चयार्थ इति वा। [^१_६४९]यश्चासौ विकारो यद्विकारः, सोऽस्यास्तीति यद्विकारि। मत्वर्थीय इनिः। यद्विकारकमित्यर्थः। यस्माच्च उपादानादित्यर्थः। यच्छब्दार्थमाह— कार्यमिति। उत्पद्यत इति वाक्यशेष इति। प्रकृतवाक्ये उत्पद्यत इति क्रियापदस्य शेष इत्यर्थः। यत् कार्यं यदुपादानकमिति वाक्यार्थः। उपाधिकृताः शक्तयः चक्षुराद्युपाधिकृता दर्शनादिशक्तयः। यथाविशेषितमिति। यथोक्तविशेषणमित्यर्थः। वाक्यतः शृण्वित्यस्यानन्वयादाह— श्रुत्वेति। अवधारय निश्चिनु। निश्चयेन विद्धीत्यर्थः। 
+यादृशम् इति।  
+यद्धर्मकमित्यर्थः।  
+उक्तानुक्त-संग्राहकश् चकार इत्याह— चशब्द इति।  
+यादृक्त्वस्य यद् विकारित्वादिना सह समुच्चयार्थ इति वा।  
+[^१_६४९]यश्चासौ विकारो यद् विकारः, सोऽस्यास्तीति यद् विकारि।  
+मत्व्-अर्थीय इनिः।  
+यद् विकारकमित्यर्थः।  
+यस्माच् च उपादानादित्यर्थः।  
+यच्छब्दार्थमाह— कार्यम् इति।  
+उत्पद्यत इति वाक्य-शेष इति।  
+प्रकृत-वाक्ये उत्पद्यत इति क्रियापदस्य शेष इत्य् अर्थः।  
+यत् कार्यं यद् उपादानकम् इति वाक्यार्थः।  
+उपाधिकृताः शक्तयः चक्षुराद्य्-उपाधिकृता दर्शनादि-शक्तयः।  
+यथा-विशेषितम् इति।  
+यथोक्त-विशेषणम् इत्यर्थः।  
+वाक्यतः शृण्वित्यस्यानन्वयादाह— श्रुत्वेति।  
+अवधारय निश्चिनु।  
+निश्चयेन विद्धीत्य्-अर्थः। 
 
-क्षेत्रस्य के धर्माः? के विकाराः? क्षेत्रशब्दवाच्यानां पदार्थानां मध्ये कस्य कार्यस्य किमुपादानम्? क्षेत्रज्ञस्य के प्रभावाः? इति प्रश्नचतुष्टयस्येहोत्तरमुच्यते सङ्क्षेपेणेत्यर्थः। क्षेत्रस्य धर्मा विकारा उपादानं क्षेत्रज्ञप्रभावश्चेहोच्यन्ते सङ्क्षेपेणेति यावत्। न च ज्ञानज्ञेययोः प्रकृतिपुरुषयोश्च वक्ष्यमाणत्वात् कथमिह सङ्क्षेपश्लोके तदग्रहणमिति वाच्यम् ; ज्ञानप्रकृत्योः क्षेत्रत्वात् , ज्ञेयपुरुषयोः क्षेत्रज्ञत्वाच्च। न चात्रापि विवदितव्यम् , ‘बुद्धिरव्यक्तमेव च’ इत्यव्यक्तस्य प्रकृतेः साक्षादेव क्षेत्रत्वस्य वक्ष्यमाणत्वाज्ज्ञानस्य बुद्धिधर्मत्वाच्च। ‘परमात्मेति चाप्युक्तो देहेऽस्मिन् पुरुषः परः’ इति पुरुषस्य ज्ञेयपरमात्मत्वकथनात् क्षेत्रज्ञस्य पुरि सत्त्वेन पुरुषत्वस्य सम्मतत्वाच्च। 
+क्षेत्रस्य के धर्माः? के विकाराः? क्षेत्र-शब्द-वाच्यानां पदार्थानां मध्ये कस्य कार्यस्य किम् उपादानम्? क्षेत्रज्ञस्य के प्रभावाः? इति प्रश्न-चतुष्टयस्येहोत्तरमुच्यते सङ्क्षेपेणेत्यर्थः।  
+क्षेत्रस्य धर्मा विकारा उपादानं क्षेत्रज्ञ-प्रभावश्चेहोच्यन्ते सङ्क्षेपेणेति यावत्।  
+न च ज्ञान-ज्ञेययोः प्रकृति-पुरुषयोश् च वक्ष्यमाणत्वात् कथम् इह सङ्क्षेप-श्लोके तद् अग्रहणम् इति वाच्यम् ; ज्ञान-प्रकृत्योः क्षेत्रत्वात् , ज्ञेय-पुरुषयोः क्षेत्र-ज्ञत्वाच् च।  
+न चात्रापि विवदितव्यम् , ‘बुद्धिर् अव्यक्तम् एव च’ इत्य् अव्यक्तस्य प्रकृतेः साक्षाद् एव क्षेत्रत्वस्य वक्ष्यमाणत्वाज्ज्ञानस्य बुद्धि-धर्मत्वाच्च।  
+‘परमात्मेति चाप्युक्तो देहे ऽस्मिन् पुरुषः परः’ इति पुरुषस्य ज्ञेय-परमात्मत्व-कथनात् क्षेत्रज्ञस्य पुरि सत्त्वेन पुरुषत्वस्य सम्मतत्वाच्च। 
 
-[^१_६४९]: अनेन कर्मधारयोत्तरमिनिप्रत्यय इति सूचितम्। तेन बहुव्रीहित्वभ्रान्त्येनिप्रत्ययवैयर्थ्यापादनं परेषामपास्तम्। 
+[^१_६४९]: अनेन कर्म-धारयोत्तरमिनिप्रत्यय इति सूचितम्।  
+तेन बहुव्रीहित्वभ्रान्त्येनिप्रत्यय-वैयर्थ्यापादनं परेषाम् अपास्तम्। 
 
 [[६४९]]
 
-यत्तु रामानुजः— तत् क्षेत्रं यच्च यद् द्रव्यम् , यादृक् च येषामाश्रयभूतम् , यद्विकारि ये चास्य विकाराः, यतश्च यतो हेतोरिदमुत्पन्नं - यस्मै प्रयोजनायोत्पन्नमित्यर्थः; यत् यत्स्वरूपं चेदम् , स च यः स च क्षेत्रज्ञो यः यत्स्वरूपो, यत्प्रभावश्च ये चास्य प्रभावाः, तत् सर्वं समासेन सङ्क्षेपेण मे मत्तः शृण्विति। तन्मन्दम् - शब्दादिगुणानामपि क्षेत्रत्वेन क्षेत्रं द्रव्यमेवेति नियमाभावात्। १न च जडाजडद्रव्यमध्ये किं द्रव्यमित्यर्थः इति वाच्यम् ; उभयविधद्रव्यस्यापि क्षेत्रत्वाक्रान्तत्वात्। चेतनानि मनुष्यादिभूतानि, अचेतनानि मृत्पाषाणादीन्यपि ज्ञेयत्वात् क्षेत्रशब्दवाच्यान्येव हि। न चात्मा अजडद्रव्यं, तदन्यत् सर्वं जडद्रव्यं परमात्मा तूभयविलक्षण इति वाच्यम् ; आत्मनो द्रव्यत्वे मानाभावात्। न च तर्कशास्त्रं मानमिति वाच्यम् ; तद्रीत्या परमात्मनोऽप्यजडद्रव्यत्वात्। न च वेदान्ताः प्रमाणमिति वाच्यम् ; तत्र चिद्रूपः परमात्मेति दर्शनात्। जीवस्यापि चिद्रूपत्वदर्शनाच्च। न च ज्ञानगुणकत्वाज्जीवो द्रव्यमिति वाच्यम् ; परमात्मनोऽपि तव मते ज्ञानगुणकत्वेन चिद्द्रव्यत्वापत्तेः। तस्मादचिद्वस्त्वेव द्रव्यं, गुणवत्त्वात् , न तु चिद्वस्तु द्रव्यं निर्गुणत्वादिति स्थिते, कथं क्षेत्रस्य द्रव्यविशेषनिर्धारणार्थः प्रथमयच्छब्द इति कल्पयितुं शक्येत? न च पृथिव्यप्तेजआदिषु किं द्रव्यं क्षेत्रमित्युच्यत इति वाच्यम् ; न्यायशास्त्रपठितात्मव्यतिरिक्ताष्टद्रव्याणामपि क्षेत्रत्वेन तद्विशेषनिर्धारणालाभात्। 
+यत्तु रामानुजः— तत् क्षेत्रं यच् च यद् द्रव्यम् , यादृक् च येषाम् आश्रय-भूतम् , यद् विकारि ये चास्य विकाराः,  
+यतश् च यतो हेतोर् इदम् उत्पन्नं - यस्मै प्रयोजनायोत्पन्नमित्यर्थः; यत् यत् स्वरूपं चेदम् , स च यः स च क्षेत्रज्ञो यः यत्-स्वरूपो, यत् प्रभावश् च ये चास्य प्रभावाः,  
+तत् सर्वं समासेन सङ्क्षेपेण मे मत्तः शृण्व् इति।  
+तन्मन्दम् - शब्दादि-गुणानाम् अपि क्षेत्रत्वेन क्षेत्रं द्रव्यम् एवेति नियमाभावात्।  
+१न च जडाजड-द्रव्यमध्ये किं द्रव्यम्  
+इत्यर्थः इति वाच्यम् ; उभय-विध-द्रव्यस्यापि क्षेत्रत्वाक्रान्तत्वात्।  
+चेतनानि मनुष्यादि-भूतानि, अचेतनानि मृत्पाषाणादीन्यपि ज्ञेयत्वात् क्षेत्र-शब्द-वाच्यान्य् एव हि।  
+न चात्मा अजड-द्रव्यं, तद् अन्यत् सर्वं जड-द्रव्यं परमात्मा  
+तूभय-विलक्षण इति वाच्यम् ; आत्मनो द्रव्यत्वे मानाभावात्।  
+न च तर्क-शास्त्रं मानम् इति वाच्यम् ; तद् रीत्या परमात्मनोऽप्यजड-द्रव्यत्वात्।  
+न च वेदान्ताः प्रमाणम् इति वाच्यम् ; तत्र चिद्-रूपः परमात्मेति दर्शनात्।  
+जीवस्यापि चिद्-रूपत्व-दर्शनाच् च।  
+न च ज्ञान-गुणकत्वाज्जीवो द्रव्यम् इति वाच्यम् ; परमात्मनो ऽपि तव मते ज्ञान-गुणकत्वेन चिद्-द्रव्यत्वापत्तेः।  
+तस्माद् अचिद्-वस्त्व् एव द्रव्यं, गुणवत्त्वात् , न तु चिद्-वस्तु द्रव्यं निर्गुणत्वाद् इति स्थिते, कथं क्षेत्रस्य द्रव्य-विशेष-निर्धारणार्थः  
+प्रथमयच् छब्द इति कल्पयितुं शक्येत?  
+न च पृथिव्यप्तेजआदिषु किं द्रव्यं क्षेत्रमित्युच्यत इति वाच्यम् ; न्याय-शास्त्र-पठितात्म-व्यतिरिक्ताष्ट-द्रव्याणाम् अपि  
+क्षेत्रत्वेन तद् विशेष-निर्धारणालाभात्। 
 
-किञ्च ‘इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते’ इति शरीरस्य क्षेत्रत्वस्योक्तत्वाच्छरीरस्य चाचित्त्वात् किं चिद्द्रव्यं क्षेत्रम् , उताचिद्द्रव्यमिति शङ्काया एवानुदयात् कथमत्र क्षेत्रस्य यद्द्रव्यत्ववादः? एवं यत्स्वरूपं चेदमित्यप्यनर्थकमेव। इदं शरीरमित्यनेन स्वरूपस्याप्युक्तत्वात्। तथा स च क्षेत्रज्ञो य इत्यप्यपार्थम्`–` ‘एतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः’ इत्युक्तत्वाज्जीवः क्षेत्रज्ञ इति। न च क्षेत्रज्ञस्य स्वरूपमनुक्तमिति वाच्यम् ; एतद्यो वेत्तीत्यनेन ज्ञानस्वरूपत्वस्योक्तत्वात्। म इत्यस्य मत्त इत्यर्थवर्णनमप्ययुक्तं, पञ्चम्यां म इत्यादेशाभावादस्मच्छब्दस्येति॥३॥
+किञ्च ‘इदं शरीरं कौन्तेय क्षेत्रमित्य् अभिधीयते’  
+इति शरीरस्य क्षेत्रत्वस्योक्तत्वाच् छरीरस्य चाचित्त्वात् किं चिद्-द्रव्यं क्षेत्रम् , उताचिद् द्रव्यम् इति शङ्काया एवानुदयात् कथम् अत्र क्षेत्रस्य यद् द्रव्यत्व-वादः?  
+एवं यत्-स्वरूपं चेदमित्यप्यनर्थकम् एव।  
+इदं शरीरमित्य् अनेन स्वरूपस्याप्युक्तत्वात्।  
+तथा स च क्षेत्रज्ञो य इत्य् अप्य् अपार्थम्`–` ‘एतद्यो वेत्ति  
+तं प्राहुः क्षेत्र-ज्ञ इति तद् विदः’ इत्य् उक्तत्वाज्जीवः क्षेत्र-ज्ञ इति।  
+न च क्षेत्रज्ञस्य स्वरूपम् अनुक्तम् इति वाच्यम् ; एतद्यो वेत्तीत्यनेन ज्ञान-स्वरूपत्वस्योक्तत्वात्।  
+म इत्य् अस्य मत्त इत्य् अर्थ-वर्णनम् अप्य् अयुक्तं, पञ्चम्यां म इत्य्-आदेशाभावाद् अस्मच्छब्दस्येति॥३॥
 
-[^१_६५०]: प्रथमयच्छब्दो जडाजडद्रव्यविशेषनिर्धारणार्थः इति वेदान्तदेशिकोक्तं निरस्यति— न चेति।
+[^१_६५०]: प्रथमयच् छब्दो जडाजड-द्रव्य-विशेष-निर्धारणार्थः  
+इति वेदान्त-देशिकोक्तं निरस्यति— न चेति।
 
 [[६५०]]
 </details>
@@ -176,14 +760,38 @@ Sung by sages, in many ways and distinctly, in various hymns, as also in the sug
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-तदिति । इदं शरीरमिति यदुक्तं तत्क्षेत्रं स्वयं स्वरूपेण यच्च यत्स्वरूपकं । स्वाभाविकेन रूपेण यादृग्भवति । यद्विकारि च यैर्विकारैर्महदादिलक्षणैः स्वपरिणामात्मकैर्विकार्यवयवि भवति । स्वधर्मैर्यादृक्च यादृशधर्मकं यैर्धर्मैः स्वयं धर्मि भवति । यतश्च यत् यतो यस्मात् क्षेत्रशब्दितात् कारणाद्यच्च कार्यं पुंसः संभवति क्षेत्रज्ञस्योपाधिर्भूत्वा स्वयं यत्कार्यं जनयतीत्यर्थः । तत् क्षेत्रं क्षेत्रज्ञस्य संसारकारणं मुमुक्षुणा सम्यग् ज्ञातव्यं । यस्मिन् ज्ञाते स्वयं संसारी न भवति । किंच एतद्यो वेत्तीत्युक्तः क्षेत्रज्ञः स्वरूपेण यश्च यादृशो भवति । स्वयाथात्म्येन यत्स्वरूपको भवतीत्यर्थः । यत्प्रभावश्च उपाधियोगाद्यादृशस्वभाववान् भवति ततः स विज्ञातव्यः । यस्मिन् विज्ञाते स्वयं मुक्तो भवति तत्तयोः क्षेत्रक्षेत्रज्ञयोः स्वरूपं समासेन संक्षेपेणैव नतु विस्तरत उच्यमानं मे मत्तः शृणु । श्रुत्वा तदर्थं सम्यगवधारय तन्निष्ठो भव । तदेव श्रवणस्य फलं न तूंपेक्षणं विस्मरणं वा ।  
-श्रुतिभिः सूत्रैर्महर्षिभिश्चायमर्थः सुनिश्चित इति विवक्षितार्थस्य सर्वशास्त्रतदर्थज्ञप्रसिद्धत्वमाह श्रोतुः श्रद्धयाऽऽस्थया च प्रवृत्तिसिद्धये-
+तद् इति ।  
+इदं शरीरम् इति यद् उक्तं तत् क्षेत्रं स्वयं स्वरूपेण यच् च यत्-स्वरूपकं ।  
+स्वाभाविकेन रूपेण यादृग्भवति ।  
+यद् विकारि च यैर्विकारैर् महद्-आदि-लक्षणैः स्व-परिणामात्मकैर् विकार्यवयवि भवति ।  
+स्व-धर्मैर् यादृक् च यादृश-धर्मकं यैर्धर्मैः स्वयं धर्मि भवति ।  
+यतश् च यत् यतो यस्मात् क्षेत्र-शब्दितात् कारणाद्यच्च  
+कार्यं पुंसः संभवति क्षेत्रज्ञस्योपाधिर् भूत्वा  
+स्वयं यत्कार्यं जनयतीत्यर्थः ।  
+तत् क्षेत्रं क्षेत्रज्ञस्य संसार-कारणं मुमुक्षुणा सम्यग् ज्ञातव्यं ।  
+यस्मिन् ज्ञाते स्वयं संसारी न भवति ।  
+किंच एतद्यो वेत्तीत्युक्तः क्षेत्र-ज्ञः स्वरूपेण यश् च यादृशो भवति ।  
+स्व-याथात्म्येन यत्-स्वरूपको भवतीत्यर्थः ।  
+यत् प्रभावश् च उपाधि-योगाद् यादृश-स्वभाववान् भवति ततः स विज्ञातव्यः ।  
+यस्मिन् विज्ञाते स्वयं मुक्तो भवति तत्तयोः क्षेत्र-क्षेत्र-ज्ञयोः स्वरूपं समासेन संक्षेपेणैव न तु विस्तरत उच्यमानं मे मत्तः शृणु ।  
+श्रुत्वा तदर्थं सम्यग् अवधारय तन्-निष्ठो भव ।  
+तद् एव श्रवणस्य फलं न तूंपेक्षणं विस्मरणं वा ।  
+श्रुतिभिः सूत्रैर् महर्षिभिश् चायम् अर्थः सुनिश्चित  
+इति विवक्षितार्थस्य सर्व-शास्त्र तद् अर्थ-ज्ञ-प्रसिद्धत्वम् आह श्रोतुः श्रद्धयाऽऽस्थया च प्रवृत्तिसिद्धये-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-तदिति । यच्च क्षेत्रं स्वभावतो जडं यादृक् च जन्मादिकर्मवत् यद्विकारि चेन्द्रियादिकृतविकारसहितम् । यच्च स्थावरजङ्गमादिभेदभिन्नवत् चशब्दपञ्चकं त्वितरेतरसमुच्चयार्थम् । तदेतत्क्षेत्रं शरीरं यतो यस्मात् क्षेत्रज्ञेश्वरादाविर्भावं तिरोभावं च पुनः पुनरुपैति यः स्वरूपात्कदाचिदपि न व्यभिचरति स च क्षेत्रज्ञः परमात्मा यत्प्रभावो ये प्रभावाः इन्द्रियद्वयोपाधिकृताः द्रष्टृत्वादिशक्तयो यस्य स यत्प्रभावश्च तदेतद्यथाविशेषितं क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यं समासेन मदुक्तवाक्यतः शृणु । श्रुत्वा सम्यगवधारयेत्यर्थः ।  
-श्रोतृबुद्धिप्ररोचनाय यद्विवक्षितं क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यं तज्ज्ञानं स्तौति—
+तद् इति ।  
+यच् च क्षेत्रं स्वभावतो जडं यादृक् च जन्मादि-कर्मवत् यद् विकारि चेन्द्रियादि-कृत-विकार-सहितम् ।  
+यच् च स्थावर-जङ्गमादि-भेद-भिन्नवत् चशब्द-पञ्चकं त्वितरेतर-समुच्चयार्थम् ।  
+तद् एतत् क्षेत्रं शरीरं यतो यस्मात् क्षेत्रज्ञेश्वराद् आविर्भावं तिरो-भावं च पुनः  
+पुनर्-उपैति यः स्वरूपात् कदाचिद् अपि न व्यभिचरति स च क्षेत्रज्ञः परमात्मा  
+यत् प्रभावो ये प्रभावाः इन्द्रिय-द्वयोपाधिकृताः  
+द्रष्टृत्वादि-शक्तयो यस्य स यत्-प्रभावश् च तद् एतद् यथा-विशेषितं क्षेत्र-क्षेत्र-ज्ञयाथाऽऽत्म्यं समासेन मद्-उक्त-वाक्यतः शृणु ।  
+श्रुत्वा सम्यगवधारयेत्यर्थः ।  
+श्रोतृ-बुद्धि-प्ररोचनाय यद् विवक्षितं क्षेत्र-क्षेत्रज्ञयाथाऽऽत्म्यं तज्-ज्ञानं स्तौति—
+</details>
 </details>
 </details>
 
@@ -457,3 +1065,107 @@ Now hear from me in brief what that Kshetra (is), what (it is) like, what change
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P13]] SLOKAM 4  
+ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक्।  
+ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः॥  
+rhsibhi: bahudhA gItam chandobhi: vividhai: prthak ।  
+brahmasUtrapadai: ca eva hetumadbhi: viniScitai: ॥  
+Meaning:  
+
+This subject has been sung by the rshis in various ways, in many metrical and prosodic manner, which is reiterated by BrahamasUtrAs through reasoning and conviction.
+
+Comments: The kshetra the nature and modifications of which are being detailed in the forthcoming slokAs are referred to here as that being expounded already by the sages in the VedAs, Upanishads and BrahmasUtrAs. The latter is the treatise on the purport of the Upanishads.
+
+[[P14]] SLOKAMS 5 & 6  
+महाभूतान्यहंकारो बुद्धिरव्यक्तमेव च।  
+इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः॥ ५॥  
+इच्छा द्वेषः सुखं दुःखं संघातश्चेतना धृतिः।  
+एतत्क्षेत्रं समासेन सविकारमुदाहृतम्॥ ६॥  
+mahAbhUthAni ahankAro buddhi: avyaktam eva ca ।  
+indriyANi daSaikam ca panca ca indriya gocarA: ॥5॥  
+icchA dvesha: sukham duhkham sanghAta: cetanA dhrti: ।  
+etat kshetram samAsena savikAram udAhrtam ॥6॥  
+Meaning:  
+
+The five gross elements, ahankAra, buddhi and the unmanifest prakrti, the ten indriyAs plus one (including manas) and five sense objects, desire, hatred, pleasure and pain, the aggregate, intelligence and fortitude, all these comprise of the field and its modifications.
+
+Comments: The kshethra comprises of: 1. avyakta -The unmanifest, that is, prakrti, the premordial element 2. buddhi- also known as mahat tattva, the evolute of prakrti 3. ahankAra - the evolute of buddhi, and is of three kinds, sAttvik, rAjasik and tAmasik 4. mahAbhUtAni - evolutes of tAmasa ahankAra, the five subtle elements, [[P15]] pancatanmatrAs giving rise to the five gross elements, pancabhUtAs. 5. indriyANi-daSa + ekam - the ten sense and motor organs + mind the evolutes of sAttvik ahankAra 6. indriyagocrA:-panca- the five objects of the senses, sound, form, taste and smell.
+
+The classification given above is based on the sAnkhya system of philosophy according to which there are two Reals, Prakrti, the insentient matter and Purusha, the sentient soul. The kshetra, described here, is the Prakrti which is the evolvement of all and the evolution of the world is given to be as above. sAnkhya philosophy holds a prominent place in the Indian philosophical system as all the other schools are found to either refute or agree with its concepts. Sankara says that he finds it necessary to refute sAnkhya doctrines specially because it is akin to vedAnta in some respects but differs from the main concept of vedAnta, namely, the causality of Brahman. But the tattvAs of sAnkhya are accepted by all. (See plate on facing page)
+
+The whole gross universe is the combination of these. Prakrti is basically made up of three guNAs: sattva, rajas and tamas and everything else that is described as kshetra are the modifications of the three guNAs. Even the emotions such as desire, hatred, pleasure and pain, usually attributed to the self are only modifications of prakrti arising from the association of the self with prakrti. This in brief, says KrshNa is the kshetra and its modifications. icchA, dvesha, sukha and duhkha are the experience of the mind through the sense organs. sanghAta means the aggregate of the elements forming the physical body which is the bhogAyatanam, the abode of experience. cetana is the sentience which causes the feelings of sukha, duhkha etc., and denotes intelligence. dhrti is the conviction which is also the modification of the mind and intellect. All are the products of the ahankAra and hence the evolutes of prakrti.
+
+[[P16]] prakrti – (unmanifest) constituent of three guNAs mahat or buddhi ahankAra sAtvik rAjasik tAmasik Five j~nAnendriyas (only activates others)
+
+Five tanmatrAs Senses of sight, hearing, touch, smell & (sound, touch, sight, taste and smell)
+
+taste (sUkshma indriyAs)
+
+Five gross elements Five karmendriyAs Senses of motion, action, talk, excretion and procreation Manas Sankhya tattvas 16
+
+[[P17]] SLOKAMS 7, 8, 9, 10 & 11  
+अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम्।  
+आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः॥ ७॥  
+इन्द्रियार्थेषु वैराग्यमनहंकार एव च।  
+जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम्॥ ८॥  
+असक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु।  
+नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु॥ ९॥  
+मयि चानन्ययोगेन भक्तिरव्यभिचारिणी।  
+विविक्तदेशसेवित्वमरतिर्जनसंसदि॥ १०॥  
+अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम्।  
+एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा॥ ११॥  
+amAnitvam adambhitvam ahimsA kshAnti: Arjavam ।  
+AcArya upAsanam Saucam sthairyam Atmavinigraha: ॥7॥  
+indriyArtheshu vairAgyam anahankAra eva ca ।  
+janma mrtyu jarA vyAdhi duhkha dosha anudarSanam ॥8॥  
+asakti: anabhishvanga: putra dAra grhAdishu ।  
+nityam ca samacittatvam ishTa anishTa upapattishu ॥9॥  
+[[P18]] mayi ca ananya yogena bhakti: avyabhicAriNI ।  
+vivikta deSa sevitvam arati: janasamsadi ॥10॥  
+adhyAtma j~nAna nityatvam tattva j~nAnArtha darSanam ।  
+etat j~nAnam iti proktam aj~nAnam yat ata: anyathA ॥11॥  
+Meaning:  
+
+Humility, absence of ostentation, non-violence, patience, straightforwardness, serving the guru, purity, firmness, self control, detachment from the sense objects, absence of ego, awareness of the defects in samsAra such as birth, death, old age, disease and sorrow, detachment, absence of clinging to son, wife, house etc., even-mindedness always towards the advent of pleasant and happenings, staunch and unswerving devotion to Me, retirement to secluded place and avoidance of society, constant contemplation of the knowledge of the self and reflection on the true knowledge, these are known as the real knowledge that enables one to attain the Supreme and all the others are termed as ignorance.
+
+Comments: Next the third topic, namely the means for the attainment of Self is discussed. Certain qualities necessary for attaining the knowledge of the Self are enumerated now.
+
+They are: 1. amAnitvam, modesty especially towards the eminent.
+
+2. adambhitvam, absence of ostentation. dambha is the flaunting of one's virtues and good deeds and adambhitvam is the absence of it. This trait is subsidiary one to modesty.
+
+3. ahimsA, non-violence in thought, word and deed.
+
+[[P19]] 4. kshAnti, patience even when provoked.
+
+5. Arjavam, integrity of thought word and deed as mentioned in the sloka, yathA cittam tathA vAca:, yathA vAca: tathA kriyA; citte vaci kriyAyAm ca mahatAm ekarUpata, for the great souls, the words correspond to their thoughts and their actions correspond to their words and hence their thought word and deed are one pointed'.
+
+6. AcArya upAsanam, service to the preceptor as envisaged in the sloka 'tadviddhi praNipAtena paripraSnena sevayA' (BG.4-34).
+
+7. Saucam, inner and outer cleanliness as specified by yama and niyama disciplines.
+
+8. sthairyam, unshakable faith in the sastras concerning the self. 9. Atmavinigraha:, dispassion in all that is non-self.
+
+10. indriyArtheshu vairAgyam, absence of desire for sense objects. 11. anahankAra, absence of egotism.
+
+12. janma mrtyu jarA vyAdhi duhkha dosha anudarsanam, perception of evil in birth, death, old age, disease and sorrow. That is, to view the cycle of birth and death as evil.
+
+13. asakti:, detachment.
+
+14. anabhishvanga: putradAragrhAdishu, absence of clinging to son, wife house etc.
+
+15. nityam ca samacittatvam ishTa anishTa upapattishu, even- mindedness in all desirable and undesirable events.
+
+16. mayi ca ananya yogena bhakti: avyabhicAriNI, constant devotion directed to the Lord alone.
+
+[[P20]] 17. vivikta deSa sevitvam, resorting to solitude.
+
+18. arati: janasamsadi, avoidance of crowds.
+
+19. adhyAtma j~nAna nityatvam, constant contemplation on the knowledge of the self.
+
+20. tattva j~nAnArtha darSanam, reflection on the knowledge of the truth. All these attributes contribute towards the attainment of the Self.
+</details>

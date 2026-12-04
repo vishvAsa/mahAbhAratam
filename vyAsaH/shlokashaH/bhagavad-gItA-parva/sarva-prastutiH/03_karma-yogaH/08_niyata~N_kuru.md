@@ -16,9 +16,11 @@ title = "08 नियतङ् कुरु"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/08_niyata~N_kuru.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।  
 शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः॥3.8॥
+</details>
 </details>
 
 </div>
@@ -26,8 +28,8 @@ title = "08 नियतङ् कुरु"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/03_karma-yogaH/08_niyata~N_kuru.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
-
+<details><summary>रामानुजः</summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.8॥  
@@ -38,10 +40,16 @@ title = "08 नियतङ् कुरु"
 
 इत्य् आदेः साक्षाद् उत्तरम् आह - "नियतम्" इत्य् आदिना।
 </details>
-
+</details>
 
 ॥3.8॥ **नियतं** व्याप्तम्।  
 प्रकृति-संसृष्टेन हि व्याप्तं **कर्म**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Obligatory' (Niyatam) means 'concomitant' (Vyaptam); for action is concomitant with that which is conjoined with Prakrti or the body.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -62,13 +70,20 @@ title = "08 नियतङ् कुरु"
 "केन किं-निबन्धना व्याप्तिः" इत्य् अत्राह  
 प्रकृति-संसृष्टेनेति।  
 </details>
+</details>
 
 प्रकृति-संसृष्टत्वम् अनादि-वासनया।
 
 नियतत्वेन सुशकत्वाद्, असम्भावित-प्रमादत्वाच् च कर्मणः  
-कर्म एव **कुरु**।  
+कर्मैव **कुरु**।  
 **अकर्मणः** ज्ञान-निष्ठाया अपि  
-**कर्म एव ज्यायः**।   
+**कर्मैव ज्यायः**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The contact with Prakrti has arisen from beginingless subtle impressions (Vasanas). You must perform work, because the performance of action is easy and may not cause accidents by reason of its being obligatory. Action is superior to non-action, i.e., even to the devotee of Jnana.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -77,12 +92,18 @@ title = "08 नियतङ् कुरु"
 विभक्तेश् च पञ्चमीत्वेनावधि-विषयत्वं व्यञ्जयति  
 ज्ञान-निष्ठाया अपीति। 
 </details>
-
+</details>
 
 > नैष्कर्म्यं पुरुषो ऽश्नुते (गीता 3।4)
 
 इति प्रक्रमाद्  
 अकर्म-शब्देन ज्ञाननिष्ठैवोच्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Because of the instruction at the beginning (of this context), 'No man experiences freedom from activity' (3.4), devotion to Jnana alone is indicated by the word, 'Non-action' (Akarma).
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -105,11 +126,17 @@ title = "08 नियतङ् कुरु"
 अतो ज्ञान-निष्ठैवात्राकर्म-शब्देनाभिधीयत  
 इत्य् अर्थः। 
 </details>
-
+</details>
 
 ज्ञान-निष्ठाधिकारिणो ऽप्य्  
 अनभ्यस्त-पूर्वतया ह्य् अनियतत्वेन दुःशकत्वात् सप्रमादत्वाच् च  
 ज्ञान-निष्ठायाः कर्मनिष्ठैव ज्यायसी। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Even in the case of one alified for devotion to Jnana, devotion to Karma indeed is better because Jnana-nistha is difficult to perform and liable to accidents, as it has not been practised previoulsy and as it does not come to one naturally.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -117,23 +144,36 @@ title = "08 नियतङ् कुरु"
 वक्ष्यमाणं हेत्व्-अन्तरम् आह  
 "कर्मणि क्रियमाणे चे"त्यादिना।  
 </details>
+</details>
 
-कर्मणि क्रियमाणे च 
+कर्मणि क्रियमाणे च  
 आत्म-याथात्म्य-ज्ञानेन  
 आत्मनो ऽकर्तृत्वानुसन्धानम् अनन्तरम् एव वक्ष्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Subseently it will be described how, one with the knowledge of the true nature of the self can carry on actions along with that knowledge.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 अनन्तरम् एवेत्य् आसन्नत्वाभिधानेन  
 तस्येहाभिप्रेतत्वं दर्शितम्। 
 </details>
-
+</details>
 
 अत आत्म-ज्ञानस्यापि कर्म-योगान्तर्गतत्वात्  
 स एव ज्यायान्  
 इत्य् अर्थः।  
 कर्मणो ज्ञान-निष्ठाया ज्यायस्त्व-वचनं  
 ज्ञान-निष्ठायाम् अधिकारे सत्य् एवोपपद्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Conseently, we should take the meaning here to be that, because knowledge of the self too is included in Karma Yoga, this kind of Yoga is superior. This statement on the superiority of activity (Karma Yoga) over Jnana Yoga is valid even when there is competency for one to adopt Jnana Yoga.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -144,24 +184,31 @@ title = "08 नियतङ् कुरु"
 इति भावः।  
 </details>
 
-
 <details><summary>वेङ्कटनाथः</summary>
 
 उत्तरार्धस्यावतारम् आह यदीति।  
+</details>
 </details>
 
 यदि सर्वं कर्म परित्यज्य  
 केवलं ज्ञान-निष्ठायाम् अधिकरोषि,  
 तर्हि **अकर्मणस् ते** ज्ञान-निष्ठस्य  
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र त्व् अकर्मणः इति बहुव्रीहिः,  
 ते इत्य् अनेन सामानाधिकरण्याद् इति व्यञ्जनायाकर्मणस् ते ज्ञाननिष्ठस्येत्य् उक्तम्। 
 </details>
-
+</details>
 
 ज्ञान-निष्ठोपकारिणी शरीर-यात्रापि न सेत्स्यति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+For, if you abandon all activities to alify yourself for Jnana Yoga, then, for you, who is thus inactive while following Jnana Yoga, even the nourishment of the body, which is necessary even for Jnana-nistha, will not be achieved.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -180,9 +227,16 @@ title = "08 नियतङ् कुरु"
 तत्-परित्यागे प्रत्यवायो ऽपि स्याद्  
 इति भावः।  
 </details>
+</details>
 
 यावत्-साधन-समाप्ति शरीर-धारणं चावश्यं कार्यं  
 न्यायार्जित-धनेन।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The body has to be necessarily sustained until the means are executed to the full.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -223,11 +277,16 @@ title = "08 नियतङ् कुरु"
 सम्यग्-अयत्न-सिद्धो मोक्षः समर्थित  
 इति भावः। 
 </details>
-
-
+</details>
 
 महा-यज्ञादिकं कृत्वा  
 तच्-छिष्टाशनेनैव शरीर-धारणं कार्यम्। +++(5)+++ 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Performing 'great sacrifices' with the help of honestly earned wealth, the body should be sustained by consuming the remainders left after such sacrifices.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -235,7 +294,7 @@ title = "08 नियतङ् कुरु"
 स्वारसिकं विशरारुत्वं द्योतयति शरीर-शब्दः +++(→कथम्??)+++।  
 एवकारेण न्यायार्जन--यज्ञ-शिष्टाशनादेर् नियम-विधित्वं द्योतितम्।
 </details>
-
+</details>
 
 > आहार-शुद्धौ सत्त्व-शुद्धिः  
 > सत्त्व-शुद्धौ ध्रुवा स्मृतिः।  
@@ -243,29 +302,47 @@ title = "08 नियतङ् कुरु"
 
 इति श्रुतेः।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+This is made clear from scriptural texts like, 'When the food is pure, the Sattva (mind or inner organ) becomes pure; when the Sattva is pure, then the remembrance (meditation) will be steady' (Cha. U., 7.26.2).
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं-विधा च शरीरयात्रा  
 ज्ञान-योग--साध्य-- भक्तियोग-दशायाम् अप्य् अविच्छेद्या  
 इत्य् अभिप्रायेण आहाराशुद्धि-श्रुत्य्-उपादानम्।  
 </details>
-
+</details>
 
 > "भुञ्जते ते त्व् अघं पापाः" (गीता 3।13) 
 
 इति च वक्ष्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna himself will declare: 'The sinful ones who cook food for their own sake eat sin (3.13).
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 श्रौतस्यार्थस्यात्रापि विवक्षितत्व-ज्ञापनाय  
 वक्ष्यमाणताम् आह "ते त्व् अघम्" इति।  
 </details>
-
-
+</details>
 
 अतो ज्ञान-निष्ठस्यापि कर्माकुर्वतो  
 देह-यात्रा न सेत्स्यति। 
 यतो ज्ञान-निष्ठस्यापि ध्रियमाण-शरीरस्य  
 यावत्-साधन-समाप्ति महा-यज्ञादि-नित्य-नैमित्तिकं कर्मावश्यं कार्यम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Conseently,even the sustenance of the body will not be possible in the case of one who practises Jnana-nistha, and does not act. In other ways also Karma Yoga is superior to Jnana Yoga even in respect of one who is alified for Jnana-nistha; for, obligatory and occasional rites like the 'great sacrifices' must be carried out by one who follows Jnana Yoga too, as he has to sustain the body until he attains perfection.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -274,7 +351,7 @@ title = "08 नियतङ् कुरु"
 अभिप्रायिकं शाब्दं चाखिलम् अर्थं  
 सुख-ग्रहणाय सङ्कलय्य दर्शयति यत इति। 
 </details>
-
+</details>
 
 यतश् च कर्म-योगे ऽप्य्  
 आत्मनो ऽकर्तृत्व-भावनया  
@@ -285,6 +362,12 @@ title = "08 नियतङ् कुरु"
 > तस्मात् त्वं कर्मयोगम् एव कुर्व्  
 
 इत्य् अभिप्रायः। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Besides, the understanding of the true nature of the self is incorporated in Karma Yoga, as it involves the contemplation of the self as being a non-agent. It is also in line with the nature of life (Prakrti). Karma Yoga, is for these reasons easier and it is free from danger of downfall. Therefore, you must perform Karma Yoga only. This is the purport of the verse.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -298,27 +381,503 @@ title = "08 नियतङ् कुरु"
 
 इति वा त्वं-शब्दाभिप्रायः।
 </details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-3.8 'Obligatory' (Niyatam) means 'concomitant' (Vyaptam); for action is concomitant with that which is conjoined with Prakrti or the body. The contact with Prakrti has arisen from beginingless subtle impressions
-(Vasanas). You must perform work, because the performance of action is easy and may not cause accidents by reason of its being obligatory.
-Action is superior to non-action, i.e., even to the devotee of Jnana. Because of the instruction at the beginning (of this context), 'No man experiences freedom from activity' (3.4), devotion to Jnana alone is indicated by the word, 'Non-action' (Akarma). Even in the case of one alified for devotion to Jnana, devotion to Karma indeed is better because Jnana-nistha is difficult to perform and liable to accidents, as it has not been practised previoulsy and as it does not come to one naturally. Subseently it will be described how, one with the knowledge of the true nature of the self can carry on actions along with that knowledge. Conseently, we should take the meaning here to be that, because knowledge of the self too is included in Karma Yoga, this kind of Yoga is superior. This statement on the superiority of activity
-(Karma Yoga) over Jnana Yoga is valid even when there is competency for one to adopt Jnana Yoga. For, if you abandon all activities to alify yourself for Jnana Yoga, then, for you, who is thus inactive while following Jnana Yoga, even the nourishment of the body, which is necessary even for Jnana-nistha, will not be achieved. The body has to be necessarily sustained until the means are executed to the full.
-Performing 'great sacrifices' with the help of honestly earned wealth, the body should be sustained by consuming the remainders left after such sacrifices. This is made clear from scriptural texts like, 'When the food is pure, the Sattva (mind or inner organ) becomes pure; when the Sattva is pure, then the remembrance (meditation) will be steady' (Cha. U., 7.26.2). Sri Krsna himself will declare: 'The sinful ones who cook food for their own sake eat sin (3.13). Conseently,even the sustenance of the body will not be possible in the case of one who practises Jnana-nistha, and does not act. In other ways also Karma Yoga is superior to Jnana Yoga even in respect of one who is alified for Jnana-nistha; for, obligatory and occasional rites like the 'great sacrifices' must be carried out by one who follows Jnana Yoga too, as he has to sustain the body until he attains perfection. Besides, the understanding of the true nature of the self is incorporated in Karma Yoga, as it involves the contemplation of the self as being a non-agent. It is also in line with the nature of life (Prakrti). Karma Yoga, is for these reasons easier and it is free from danger of downfall. Therefore, you must perform Karma Yoga only. This is the purport of the verse. If it is contended that any action such as earning money implies 'I-ness',
-'My-ness' etc., and will therefore be disturbing to the senses, and that
-such a person devoted often to works will be in bondage through subtle impressions of his acts, Sri Krsna says:
+If it is contended that any action such as earning money implies 'I-ness', 'My-ness' etc., and will therefore be disturbing to the senses, and that such a person devoted often to works will be in bondage through subtle impressions of his acts, Sri Krsna says:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Action is inherent. Do it (then). Action verily is superior to non-action (a-karma). Without action, thou shalt not be able even to sustain bodily existence.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P25]] Sloka 3.8
+
+So Karmayoga is superior to Jnanayoga because it is सुकर, निष्प्रमाद and दुस्त्यज – cannot be left  
+out while ज्ञानयोग is दुष्कर, सप्रमादगर्भ, not पूर्वाभ्यस्त (one is not used to doing this earlier while one  
+is used to doing karmas all the time) and so the answer to what Arjuna asked ज्यासी चेत् कर्मणस्ते..,  
+एकं वद येन अहं निश्चि  
+त्य श्रेय: आप्नुयाम् is given here:  
+नियतं  
+नियतं कुरु  
+कुरु  
+कुरु कर्म  
+कर्म  
+कर्म त्वं  
+त्वं  
+त्वं कर्म  
+कर्म  
+कर्म ज्यायो  
+ज्यायो  
+ज्यायो ह्य  
+कर्मणःह्य  
+कर्मणः ।  
+शरीरयात्रापि  
+शरीरयात्रापि च तेतेतेते न प्रसिद्ध्येदकर्मणः  
+प्रसिद्ध्येदकर्मणः  
+प्रसिद्ध्येदकर्मणः ।।।।।।।। 8 ॥  
+8 ॥  
+त्वं नियतं कर्म कुरु You do the ordained concomitantly related karma. कर्म Karmayoga is अकर्मण: ज्याय:  
+superior to Jnanayoga. अकर्मण: ते If you do not engage in Karmayoga शरीरयात्रापि न प्रसिद्ध्येत्  
+even the journey of life or living with the body will not be possible ।  
+
+Arjuna, engage in action which exists in concomitant relation and is ordained. Such karmayoga is superior to jnanayoga. If you do not engage in such karmayoga, it will not be possible to even carry on living with your body.
+
+Page 25 of 110
+
+[[P26]] नियतं  
+ाप्तम्व्य  
+ाप्तम् । । । । प्रकृतिसंसृष्टेन  
+प्रकृतिसंसृष्टेन  
+प्रकृतिसंसृष्टेन हि  
+हि  
+हि व्य  
+ाप्तंव्याप्तंव्याप्तंव्याप्तं कर्म  
+कर्म  
+कर्म, , , , प्रकृतिसंसृष्ट  
+प्रकृतिसंसृष्ट  
+प्रकृतिसंसृष्टस्  
+त्वस्  
+त्वम्म्म्म् अनादिवासनया  
+अनादिवासनया  
+अनादिवासनया नियतत्वेन  
+नियतत्वेन  
+नियतत्वेन सुशकत्वाद्  
+सुशकत्वाद्  
+असंभावितप्रमाद  
+असंभावितप्रमादत्वाच्च  
+त्वाच्च  
+त्वाच्च कर्मणः  
+कर्मणः  
+कर्मणः, , , , कर्म  
+कर्म  
+कर्म एव  
+एव  
+एव कुरु  
+कुरु  
+कुरु; ; ; ; अकर्मणः  
+अकर्मणः  
+अकर्मणः ज्ञाननिष्ठाया  
+ज्ञाननिष्ठाया  
+ज्ञाननिष्ठाया अपि  
+अपि  
+अपि कर्म  
+कर्म  
+कर्म एव  
+एव  
+एव ज्यायः  
+ज्यायः  
+ज्यायः । 'नैष्कर्म्यं  
+नैष्कर्म्यं  
+नैष्कर्म्यं पुरुषोऽश्रुते  
+पुरुषोऽश्रुते  
+पुरुषोऽश्रुते' (  
+
+' (' (
+
+' (गीता  
+गीता  
+3।4)  
+
+4)
+
+4) इति  
+इति  
+इति प्रक्रमात्  
+प्रक्रमात्  
+प्रक्रमात् अकर्मशब्देन  
+अकर्मशब्देन  
+अकर्मशब्देन ज्ञाननिष्ठा  
+ज्ञाननिष्ठा  
+ज्ञाननिष्ठा एव  
+एव  
+एव उच्यते  
+उच्यते  
+उच्यते; ; ; ; ज्ञाननिष्ठाधिकारिणः  
+ज्ञाननिष्ठाधिकारिणः  
+ज्ञाननिष्ठाधिकारिणः अपि  
+अपि  
+अपि अनभ्यस्तपूर्वतया  
+अनभ्यस्तपूर्वतया  
+अनभ्यस्तपूर्वतया हि  
+हि  
+हि अनियतत्वेन  
+अनियतत्वेन  
+दुःशकत्वात्  
+दुःशकत्वात् सप्रमादत्वाच्च  
+सप्रमादत्वाच्च  
+सप्रमादत्वाच्च ज्ञाननिष्ठायाः  
+ज्ञाननिष्ठायाः  
+ज्ञाननिष्ठायाः कर्मनिष्ठा  
+कर्मनिष्ठा  
+कर्मनिष्ठा एव  
+एव  
+एव ज्यायसी  
+ज्यायसी  
+ज्यायसी ।कर्मणि  
+।कर्मणि  
+।कर्मणि क्रियमाणे  
+क्रियमाणे  
+क्रियमाणे च आत्मयाथात्म्यज्ञानेन  
+आत्मयाथात्म्यज्ञानेन  
+आत्मयाथात्म्यज्ञानेन आत्मनः  
+आत्मनः  
+अकर्तृत्वानुसंधानम्  
+अकर्तृत्वानुसंधानम् अनन्तरम्  
+अनन्तरम्  
+अनन्तरम् एव  
+एव  
+एव वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते; ; ; ; अत  
+अत  
+अत: : : : आत्मज्ञानस्य  
+आत्मज्ञानस्य  
+आत्मज्ञानस्य अपि  
+अपि  
+अपि कर्मयोगान्तर्गतत्वात्  
+कर्मयोगान्तर्गतत्वात्  
+कर्मयोगान्तर्गतत्वात् स एव  
+एव  
+एव ज्यायान्  
+ज्यायान्  
+ज्यायान् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । कर्मणो  
+कर्मणो  
+ज्ञाननिष्ठाया  
+ज्ञाननिष्ठाया ज्यायस्त्ववचनं  
+ज्यायस्त्ववचनं  
+ज्यायस्त्ववचनं ज्ञाननिष्ठायाम्  
+ज्ञाननिष्ठायाम्  
+ज्ञाननिष्ठायाम् अधिकारे  
+अधिकारे  
+अधिकारे सति  
+सति  
+सति एव  
+एव  
+एव उपपद्य  
+उपपद्य  
+उपपद्यतेतेतेते । यदि  
+यदि  
+यदि सर्वं  
+सर्वं  
+सर्वं कर्म  
+कर्म  
+कर्म परित्यज्य  
+परित्यज्य  
+परित्यज्य केवलं  
+केवलं  
+केवलं ज्ञाननिष्ठायाम्  
+ज्ञाननिष्ठायाम्  
+अधिकरोषि  
+अधिकरोषि तर्हि  
+तर्हि  
+तर्हि अकर्मणः  
+अकर्मणः  
+अकर्मणः तेतेतेते ज्ञाननिष्ठस्  
+य  
+ज्ञाननिष्ठस्  
+य ज्ञाननिष्ठोपकारिणी  
+ज्ञाननिष्ठोपकारिणी  
+ज्ञाननिष्ठोपकारिणी शरीरयात्रा  
+शरीरयात्रा  
+शरीरयात्रा अपि  
+अपि  
+अपि न सेत्स्यति  
+सेत्स्यति  
+सेत्स्यति । यावत्साधनसमाप्ति  
+यावत्साधनसमाप्ति  
+शरीरधारणं  
+शरीरधारणं च अवश्यं  
+अवश्यं  
+अवश्यं कार्यम्  
+कार्यम्  
+कार्यम्; ; ; ; न्यायार्जितधनेन  
+न्यायार्जितधनेन  
+न्यायार्जितधनेन महायज्ञादिकं  
+महायज्ञादिकं  
+महायज्ञादिकं कृत्वा  
+कृत्वा  
+कृत्वा तच्छिष्टाशनेन  
+तच्छिष्टाशनेन  
+तच्छिष्टाशनेन एव  
+एव  
+एव शरीरधारणं  
+शरीरधारणं  
+शरीरधारणं कार्यम्  
+कार्यम्  
+कार्यम्; 'आहारशुद्धौ  
+आहारशुद्धौ  
+सत्त्त्वशुद्धिः  
+सत्त्त्वशुद्धिः सत्त्वशुद्धौ  
+सत्त्वशुद्धौ  
+सत्त्वशुद्धौ ध्रुवाध्रु  
+वाध्रु  
+वा स्मृतिःस्  
+मृतिःस्  
+मृतिः ।' (  
+
+' (' (
+
+' (छा  
+छा  
+छा0  
+
+0
+
+0 उ0 7  
+
+0 7
+
+0 7।26  
+
+26
+
+26।2)  
+
+2)
+
+2) इत्यादिश्रुतेः  
+इत्यादिश्रुतेः  
+इत्यादिश्रुतेः । 'तेतेतेते त्वघं  
+त्वघं  
+त्वघं भुञ्जते  
+भुञ्जते  
+भुञ्जते पापाः  
+पापाः  
+पापाः येयेयेये पचन्ति  
+पचन्ति  
+पचन्ति आत्मकारणात्  
+आत्मकारणात्  
+आत्मकारणात्' ' ' '  
+(गीता  
+गीता  
+गीता 3।13)  
+
+13)
+
+13) इति  
+इति  
+इति वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते । अतो  
+अतो  
+अतो ज्ञाननिष्ठस्  
+य  
+ज्ञाननिष्ठस्  
+य अपि  
+अपि  
+अपि कर्म  
+कर्म  
+कर्म अकुर्वतो  
+अकुर्वतो  
+अकुर्वतो देहयात्रा  
+देहयात्रा  
+देहयात्रापि  
+पि  
+पि न सेत्स्यति  
+सेत्स्यति  
+सेत्स्यति । यतो  
+यतो  
+यतो ज्ञाननिष्ठस्  
+य  
+ज्ञाननिष्ठस्  
+य अपि  
+अपि  
+ध्रिय  
+ध्रियमाणशरीरस्य  
+माणशरीरस्य  
+माणशरीरस्य यावत्साधनसमाप्ति  
+यावत्साधनसमाप्ति  
+यावत्साधनसमाप्ति महायज्ञादि  
+महायज्ञादि  
+महायज्ञादि नित्यनैमित्तिकं  
+नित्यनैमित्तिकं  
+नित्यनैमित्तिकं कर्म  
+कर्म  
+कर्म अवश्यं  
+अवश्यं  
+अवश्यं कर्तव्य  
+कर्तव्य  
+म्म्म्म् । यतश्च  
+यतश्च  
+कर्मयोगे  
+कर्मयोगे  
+कर्मयोगे अपि  
+अपि  
+अपि आत्मनः  
+आत्मनः  
+अकर्तृत्वभावनया  
+अकर्तृत्वभावनया आत्मयाथात्म्यानुसन्धानम्  
+आत्मयाथात्म्यानुसन्धानम्  
+आत्मयाथात्म्यानुसन्धानम् अन्त  
+अन्त  
+अन्तर्गत  
+र्गत  
+र्गतम्म्म्म्; ; ; ; यतश्च  
+यतश्च  
+प्रकृतिसंसृष्टस्  
+य  
+प्रकृतिसंसृष्टस्  
+य कर्मयोगः  
+कर्मयोगः  
+कर्मयोगः सुशकः  
+सुशकः  
+सुशकः अप्रमादश्च  
+अप्रमादश्च  
+, , , , अतो  
+अतो  
+ज्ञाननिष्ठायोग्यस्य  
+ज्ञाननिष्ठायोग्यस्य अपि  
+अपि  
+अपि ज्ञानयोगात्  
+ज्ञानयोगात्  
+ज्ञानयोगात् कर्मयोगो  
+कर्मयोगो  
+कर्मयोगो ज्यायान्  
+ज्यायान्  
+ज्यायान् । तस्मात्त्वं  
+तस्मात्त्वं  
+तस्मात्त्वं कर्मयोगम्  
+कर्मयोगम्  
+कर्मयोगम् एव  
+एव  
+एव कुरु  
+कुरु  
+कुरु इत्यभिप्रायः  
+इत्यभिप्रायः  
+इत्यभिप्रायः ।  
+
+'Obligatory' (Niyatam) means 'concomitant' (Vyaptam); for action is concomitant with that which is conjoined with Prakrti or the body. The contact with Prakrti is due to beginingless reminiscent
+
+impressions (अनादिवासनया). So because it is thus नियतप्राप्त or exists with concomitant relation, it  
+
+is easy to perform and there is no possibility of accidental mistakes, you perform karma only.
+
+Compared to अकर्म or ज्ञाननिष्ठा, karmayoga is superior. It is told in the beginning ‘नैष्कर्म्यं पुरुषोऽश्नुते’  
+one gets steadfastness of the knowledge of Individual Self and so the word अकर्म here means  
+ज्ञाननिष्ठा only. Even for a person who is eligible or qualified for performance of ज्ञाननिष्ठा, it is  
+
+better to engage in karmanishtha because one is not used to jnananishthaa previously in earlier births and it has possibility of accidental mistakes.
+
+नियतं व्य  
+ाप्तम् – It is given the meaning of समानाधिकरण – व्य  
+ाप्तम् which is more meaningful and  
+useful. This concomitant relation happens by nature of the karma or through शास्त्र or both. If both  
+are applicable it is best. While commenting on शरीरयात्रापि च ते – शास्त्रीयकर्मनियम is meant and so  
+here स्वभावतो नियतत्वम् is meant. When the difficulty in doing ज्ञाननिष्ठा was told, naturally the ease  
+
+of doing karmayoga would follow and keeping all these in mind Bhashyakarar gives the
+
+meaning व्य  
+ाप्तम् for नियतम्.  
+
+Page 26 of 110
+
+[[P27]] प्रकृतिसंसृष्टेन हि व्य  
+ाप्तं कर्म, प्रकृतिसंसृष्टस्  
+त्वम् अनादिवासनया नियतत्वेन सुशकत्वाद् असंभावितप्रमादत्वाच्च कर्मणः, कर्म  
+एव कुरु; - The relation for the व्य  
+ाप्ति is told as प्रकृतिसंसृष्टेन.  
+अकर्मणः ज्ञाननिष्ठाया अपि कर्म एव ज्यायः । 'नैष्कर्म्यं पुरुषोऽश्रुते' (गीता 3।4) इति प्रक्रमात् अकर्मशब्देन ज्ञाननिष्ठा एव  
+उच्यते; ज्ञाननिष्ठाधिकारिणः अपि अनभ्यस्तपूर्वतया हि अनियतत्वेन दुःशकत्वात् सप्रमादत्वाच्च ज्ञाननिष्ठायाः कर्मनिष्ठा  
+एव ज्यायसी - Earlier in कर्मण्येवाधिकारस्ते मा ते सङ्गोऽस्त्वकर्मणि – the word अकर्म was commented upon  
+as not doing karma (कर्माभाव). So in order to make sure the same meaning is not applicable  
+here, the sloka नैष्कर्म्यं is quoted. The meaning of नैष्कर्म्य was given earlier as निष्क्रान्तकर्मयोग:  
+पर्यवसितकर्मयोग: ज्ञाननिष्ठ: निष्कर्मा तस्य भाव: नैष्कर्म्यम् - So it is not अनुष्ठानत्याग but stressing that अनुष्ठान  
+
+only is superior. In this context, the comparison between karma and jnanayoga is mentioned in the beginning in respect of superiority and hence here that is the meaning to be given.
+
+कर्मणि क्रियमाणे च आत्मयाथात्म्यज्ञानेन आत्मनः अकर्तृत्वानुसंधानम् अनन्तरम् एव वक्ष्यते; अत: आत्मज्ञानस्य अपि  
+कर्मयोगान्तर्गतत्वात् स एव ज्यायान् इत्यर्थः – This is another reason why karmayoga is told as superior  
+to jnanayoga. आत्मयाथात्म्यज्ञान is very much part of karmayoga.  
+कर्मणो ज्ञाननिष्ठाया ज्यायस्त्ववचनं ज्ञाननिष्ठायाम् अधिकारे सति एव उपपद्यते – Here Swamy Deshika makes  
+an observation that ज्ञानयोग is not compared with कर्मयोग here but one who is trying to start  
+ज्ञानयोग without doing कर्मयोग is compared with one who is going to कर्मयोग and then ज्ञानयोग. If  
+one is so qualified only it will be possible is the भाव.  
+यदि सर्वं कर्म परित्यज्य केवलं ज्ञाननिष्ठायाम् अधिकरोषि तर्हि अकर्मणः ते ज्ञाननिष्ठस्  
+य ज्ञाननिष्ठोपकारिणी शरीरयात्रा  
+अपि न सेत्स्यति – The explanation of second half of the sloka starts here (शरीरयात्रापि च ते न  
+प्रसिद्ध्येत् अकर्मण:). Here the word अकर्मण: is in बहुव्रीहिसमास – अकर्मणि स्थिति: यस्य स: अकर्मा तस्य अकर्मण:  
+ज्ञाननिष्ठस्  
+य.  
+यावत्साधनसमाप्ति शरीरधारणं च अवश्यं कार्यम्; - A doubt may arise here: If someone gives up all  
+karmas (सर्वकर्मपरित्यागि) and for him शरीरयात्रा does not happen, does that mean he will become  
+मुक्त, because his उपाय or means is fulfilled and all impediments are removed and so without any  
+
+effort such a person should be liberated? Answer is no because if it is simply interpreted as
+
+absence of karma, then it will be easily possible to achieve that during states such as सुषुप्ति.  
+
+Page 27 of 110
+
+[[P28]] So, to remove such a doubt it is made clear that just having a साधन or means is not sufficient to  
+get the fruits but it should be taken to completion (that is यावत्साधनसमाप्ति). And that cannot be  
+obtained in 3-4 days so that we can neglect the शरीर. It can only be obtained after performance  
+
+of the means for long time and till such time the means is completely done and fruits can be got, one has to protect the body for without the body it is not possible to even carry out the means itself. Not only that, if one leaves half way through, because of neglecting and not completing, it
+
+causes प्रत्यवाय that is punishment due to निग्रह of Lord.  
+(Here we have to note that Jnanayoga is not कर्माभावविशिष्ट ज्ञानयोग or अत्यन्तकर्माभाव as told by  
+
+others.)
+
+न्यायार्जितधनेन महायज्ञादिकं कृत्वा तच्छिष्टाशनेन एव शरीरधारणं कार्यम्; - Now another doubt may arise: let  
+us say शरीरधारण, that is having the body, is necessary. Even then one cannot keep the body for  
+
+a long time, that is as long as one wishes. And by mere neglecting also it cannot be got rid of. Because the body will exist as long as the karmas which are responsible for that body are not fully exhausted. Or, let us say body can be kept as per one’s wishes. Even then the body can be
+
+maintained easily by doing any लौकिककर्म. To this the answer in Bhashya is न्यायार्जितधनेन…  
+The gist is : The fruits of karma are two fold – नियत and अनियत. Those that are a result of some  
+strong curse etc are नियत while others are अनियत. The अनियतत्व is also not by स्वरूप because by  
+nature they are niyata only but based on देश, काल etc the fruits may come at any time. And for  
+such fruits which are अनियत, one may do प्रयश्चि  
+त्तs, medicine, mantra etc Else, if it is accepted  
+
+that one has no freedom to do anything, one will not resort to any medicine while ill or even
+
+shastra will become futile because then कर्तृत्व itself will not be present. So you who are now  
+trying to start ज्ञानयोग directly are disproving that there is any influence of कर्म in this world and  
+the मोक्ष will then become possible to achieve without any effort.  
+तच्छिष्टाशनेन एव – Here the word एव indicates that earning through right means and eating only  
+what is left over after offering to Lord in the Yajna is नियमविधि – means it has to be done only  
+that way – अनेकसाधनसाध्ये अप्राप्तस्  
+य प्रापको विधि: नियमविधि:. If the शरीर is not maintained this way, it  
+will simply deteriorate is indicated by the word शरीर itself as विशरणस्वभाव.  
+
+Page 28 of 110
+
+[[P29]] 'आहारशुद्धौ सत्त्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवा स्मृतिः ।' (छा0 उ0 7।26।2) इत्यादिश्रुतेः – This particular shruti quoted  
+shows that even during भक्तियोग (ध्रुवास्मृति:) which is achieved through ज्ञानयोग, शरीरधारण is to be  
+
+done this way only.
+
+'ते त्वघं भुञ्जते पापाः ये पचन्ति आत्मकारणात्' (गीता 3।13) इति वक्ष्यते । अतो ज्ञाननिष्ठस्  
+य अपि कर्म अकुर्वतो  
+देहयात्रापि न सेत्स्यति – A quote from Gita is also selected to show that even this shastra is detailing  
+
+what is told in the shruti only.
+
+यतो ज्ञाननिष्ठस्  
+य अपि ध्रियमाणशरीरस्य यावत्साधनसमाप्ति महायज्ञादि नित्यनैमित्तिकं कर्म अवश्यं कर्तव्य  
+म् । यतश्च  
+कर्मयोगे अपि आत्मनः अकर्तृत्वभावनया आत्मयाथात्म्यानुसन्धानम् अन्तर्गतम्; यतश्च  
+प्रकृतिसंसृष्टस्  
+य कर्मयोगः सुशकः  
+अप्रमादश्च  
+, अतो ज्ञाननिष्ठायोग्यस्य अपि ज्ञानयोगात् कर्मयोगो ज्यायान् । तस्मात्त्वं कर्मयोगम् एव कुरु इत्यभिप्रायः – All  
+the reasons give earlier are all summarized here clearly. Even for one who is eligible for ज्ञानयोग  
+directly, resorting to कर्मयोग is better. So even if you are eligible for jnanayoga directly, do only  
+
+karmayoga is one meaning. OR, right now you are not eligible for jnanayoga and so the only
+
+way for you is karmayoga. This is meant by त्वम्.
 </details>
 </details>
 
@@ -327,6 +886,17 @@ such a person devoted often to works will be in bondage through subtle impressio
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/08_niyata~N_kuru.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥3.8॥ **नियतं** नित्यं शास्त्रोपदिष्टम् यो यस्मिन् कर्मणि अधिकृतः फलाय च अश्रुतं तत् नियतं **कर्म**  
+तत् **कुरु त्वं** हे अर्जुन यतः **कर्म ज्यायः** अधिकतरं फलतः **हि** यस्मात् **अकर्मणः** अकरणात् अनारम्भात्।  
+कथम् **शरीर-यात्रा** शरीर-स्थितिः अपि **च ते** तव **न प्रसिध्येत्** प्रसिद्धिं न गच्छेत् **अकर्मणः** अकरणात्।  
+अतः दृष्टः कर्माकर्मणोर् विशेषो लोके॥  
+यच् च मन्यसे बन्धार्थत्वात् कर्म न कर्तव्यम् इति तद् अप्य् असत्।  
+कथम्
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥3.8॥ **नियतं** नित्यं शास्त्रोपदिष्टम् यो यस्मिन् कर्मणि अधिकृतः फलाय च अश्रुतं तत् नियतं **कर्म** तत् **कुरु त्वं** हे अर्जुन यतः **कर्म ज्यायः** अधिकतरं फलतः **हि** यस्मात् **अकर्मणः** अकरणात् अनारम्भात्। कथम् **शरीरयात्रा** शरीरस्थितिः अपि **च ते** तव **न प्रसिध्येत्** प्रसिद्धिं न गच्छेत् **अकर्मणः** अकरणात्। अतः दृष्टः कर्माकर्मणोर्विशेषो लोके॥ यच्च मन्यसे बन्धार्थत्वात् कर्म न कर्तव्यमिति तदप्यसत्। कथम्
@@ -362,70 +932,131 @@ bondage-that too is wrong.' How;
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.8॥ कर्मानुष्ठायिनो वैशिष्ट्यमुपदिष्टमनूद्य तदनुष्ठानमधिकृतेन
-कर्तव्यमिति निगमयति **यत इति।** उक्तमेव हेतुं भगवदनुमतिकथनेन स्फुटयति
-**कर्मेति।** इतश्च त्वया कर्तव्यं कर्मेत्याह **शरीरेति।** तन्नियतं
-तस्याधिकृतस्येति संबन्धः। स्वर्गादिफले दर्शपूर्णमासादावधिकृतस्य तस्य
-तदपि नित्यं स्यादित्याशङ्क्य विशिनष्टि **फलायेति।** नित्यं कर्मेति
-नियमेन कर्तव्यमित्यत्र हेतुमाह **यत इति।** हिशब्दोपात्तमुक्तमेव
-हेतुमनुवदति **यस्मादिति।** करणस्याकरणाज्ज्यायस्त्वं प्रश्नपूर्वकं
-प्रकटयति **कथमित्यादिना।** सत्येव कर्मणि देहादिचेष्टाद्वारा शरीरं
-स्थातुं पारयति तदभावे जीवनमेव दुर्लभं भवेदिति फलितमाह **अत इति।**
+॥3.8॥ कर्मानुष्ठायिनो वैशिष्ट्यम् उपदिष्टम् अनूद्य तद् अनुष्ठानम् अधिकृतेन
+कर्तव्यम् इति निगमयति **यत इति।** उक्तम् एव हेतुं भगवद्-अनुमतिकथनेन स्फुटयति
+**कर्मेति।** इतश् च त्वया कर्तव्यं कर्मेत्याह **शरीरेति।** तन्-नियतं
+तस्याधिकृतस्येति संबन्धः।  
+स्वर्गादिफले दर्शपूर्णमासादावधिकृतस्य तस्य
+तद् अपि नित्यं स्याद् इत्य् आशङ्क्य विशिनष्टि **फलायेति।** नित्यं कर्मेति
+नियमेन कर्तव्यमित्यत्र हेतुम् आह **यत इति।** हि शब्दोपात्तम् उक्तम् एव
+हेतुमनुवदति **यस्माद् इति।** करणस्याकरणाज्ज्यायस्त्वं प्रश्नपूर्वकं
+प्रकटयति **कथम् इत्य्-आदिना।** सत्य् एव कर्मणि देहादि-चेष्टाद् वारा शरीरं
+स्थातुं पारयति तद् अभावे जीवनम् एव दुर्लभं भवेद् इति फलितम् आह **अत इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.8॥**नियतमिति।** यस्मादेवं तस्मात्त्वं नियतं संध्योपासनादिकर्मैव
-कुरु। यद्वा नियतं नियमेन त्वं कर्म नित्यकाम्यसाधारणं
-यत्पापनिवर्त्तकस्वभावं तत्तदेव कुरु। हि यस्मादकर्मणः
-सकलकर्मेन्द्रियनिग्रहेण तदकरणाच्चित्तजयशून्यात्कर्मैव ज्यायः
-प्रशस्ततरम्। अपि च ते तव क्षत्रियस्य अकर्मणः सत्यामपि चित्तशुद्धौ
-सर्वकर्मत्यागिनः शरीरयात्रा देहव्यवहारो न प्रसिध्येत्।
-भैक्ष्यचर्यायामनधिकारात्ब्राह्मणाः पुत्रैषणायाश्च वित्तैषणायाश्च
-लोकैषणायाश्च व्युत्थायाथ भिक्षाचर्यं चरन्ति इति संन्यासविधायके
-वाक्येराजा राजसूयेन स्वाराज्यकामो यजेत इत्यत्र राजपदवद्ब्राह्मणपदस्य
-विवक्षितस्वार्थत्वात्चत्वार आश्रमा ब्राह्मणस्य त्रयो राजन्यस्य द्वौ
-वैश्यस्य इति स्मृतेश्च। अन्यत्राप्युक्तं पारिव्राज्यं प्रकृत्यमुखजानामयं
-धर्मो वैष्णवं लिङ्गधारणम्। बाहुजातोरुजातानां नायं धर्मो विधीयते। इति।
+॥3.8॥**नियतम् इति।** यस्माद् एवं तस्मात्त्वं नियतं संध्योपासनादि-कर्मैव
+कुरु।  
+यद् वा नियतं नियमेन त्वं कर्म नित्य-काम्य-साधारणं
+यत् पापनिवर्त्तक-स्वभावं तत् तद् एव कुरु।  
+हि यस्मादकर्मणः
+सकल-कर्मेन्द्रिय-निग्रहेण तदकरणाच् चित्त-जय-शून्यात् कर्मैव ज्यायः
+प्रशस्ततरम्।  
+अपि च ते तव क्षत्रियस्य अकर्मणः सत्याम् अपि चित्त-शुद्धौ
+सर्व-कर्म-त्यागिनः शरीर-यात्रा देह-व्यवहारो न प्रसिध्येत्।
+भैक्ष्य-चर्यायामनधिकारात् ब्राह्मणाः  
+पुत्रैषणायाश् च वित्तैषणायाश् च
+लोकैषणायाश् च व्युत्थायाथ भिक्षाचर्यं चरन्ति इति संन्यास-विधायके
+वाक्येराजा राजसूयेन स्वाराज्य-कामो यजेत इत्य्-अत्र  
+राजपदवद् ब्राह्मण-पदस्य
+विवक्षित-स्वार्थत्वात् चत्वार आश्रमा ब्राह्मणस्य त्रयो राजन्यस्य द्वौ
+वैश्यस्य इति स्मृतेश् च।  
+अन्यत्राप्युक्तं पारिव्राज्यं प्रकृत्य-मुख-जानामयं
+धर्मो वैष्णवं लिङ्ग-धारणम्।  
+बाहुजातोरुजातानां नायं धर्मो विधीयते।  
+इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.8॥ यतएवमतो नियतं स्ववर्णा श्रमोचितं नित्यं कर्म त्वं फलाभिसंधिरहितः
-कुरु। हि यस्मादकरणात् चित्तशोधकं कर्म श्रेष्ठं न
-केवलमकरणाच्चित्तशुद्य्धभाव एव किंतु शरीरयात्रापि शरीरस्थितिरपि च ते
-प्रकर्षेण स्वधर्मवृत्त्या न सिध्येदकर्मणः।
+॥3.8॥ यतएवमतो नियतं स्व-वर्णा श्रमोचितं नित्यं कर्म त्वं फलाभि-संधि-रहितः
+कुरु।  
+हि यस्माद् अकरणात् चित्त-शोधकं कर्म श्रेष्ठं न
+केवलम् अकरणाच्चित्तशुद्य्धभाव एव किंतु शरीरयात्रापि शरीर-स्थितिर् अपि च ते
+प्रकर्षेण स्व-धर्म-वृत्त्या न सिध्येद-कर्मणः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.8॥ यस्मादेवं तस्मान्मनसा ज्ञानेन्द्रियाणि निगृह्य कर्मेन्द्रियैः
-त्वं प्रागननुष्ठितशुद्धिहेतुकर्मा नियतं विध्युद्देशे फलसंबन्धशून्यता
-नियतनिमित्तेन कर्म श्रौतं स्मार्तं च नित्यमिति प्रसिद्धं कुरु। कुर्विति
-मध्यमपुरुषप्रयोगेणैव त्वमिति लब्धे त्वमिति पदमर्थान्तरे संक्रमितम्।
-कस्मादशुद्धान्तःकरणेन कर्मैव कर्तव्यम् हि यस्मात् अकर्मणोऽकरणात्कर्मैव
-ज्यायः प्रशस्यतरम्। न केवलं कर्माभावे तवान्तःकरणशुद्धिरेव न सिध्येत्
-किन्तु अकर्मणो युद्धादिकर्मरहितस्य ते तव शरीरयात्रा शरीरस्थितिरपि न
-प्रकर्षेण क्षात्रवृत्तिकृतत्वलक्षणेन सिध्येत्। तथाच प्रागुक्तम्।
-अपिचेत्यन्तःकरणशुद्धिसमुच्चयार्थः।
+॥3.8॥ यस्माद् एवं तस्मान् मनसा ज्ञानेन्द्रियाणि निगृह्य कर्मेन्द्रियैः
+त्वं प्राग् अननुष्ठित-शुद्धि-हेतु-कर्मा नियतं विध्य्-उद्देशे फल-संबन्ध-शून्यता
+नियत-निमित्तेन कर्म श्रौतं स्मार्तं च नित्यम् इति प्रसिद्धं कुरु।  
+कुर्विति
+मध्यम-पुरुष-प्रयोगेणैव त्वम् इति लब्धे त्वम् इति पदम् अर्थान्तरे संक्रमितम्।
+कस्माद् अशुद्धान्तःकरणेन कर्मैव कर्तव्यम् हि यस्मात् अकर्मणो ऽकरणात् कर्मैव
+ज्यायः प्रशस्यतरम्।  
+न केवलं कर्माभावे तवान्तःकरण-शुद्धिर् एव न सिध्येत्
+किन्तु अकर्मणो युद्धादि-कर्म-रहितस्य ते तव शरीरयात्रा शरीर-स्थितिर् अपि न
+प्रकर्षेण क्षात्र-वृत्तिकृतत्व-लक्षणेन सिध्येत्।  
+तथाच प्राग् उक्तम्।
+अपि चेत्य्-अन्तःकरण-शुद्धि-समुच्चयार्थः।
 </details>
-
 
 <details><summary>रामरायः - ८</summary>
 
-नियतमिति। त्वं नियतं कर्म कुरु, हि अकर्मणः कर्म ज्यायः। अकर्मणः ते शरीरयात्राऽपि न च प्रसिध्येत्। किं तन्नित्यम्? अत आह— य इति। यो यस्मिन् कर्मण्यधिकृतस्तस्य तन्नित्यमित्यन्वयः। स्वर्गादिफले दर्शपूर्णमासादावधिकृतस्य तदपि नित्यं स्यादित्याशङ्क्य विशिनष्टि— फलायेति। फलायाश्रुतं फलार्थमश्रुतं, स्वर्गादिफलप्रदत्वेन यन्न श्रुतं तदित्यर्थः। काम्यकर्मभिन्नमिति यावत्। यदकरणे प्रत्यवायः श्रूयते तत् कर्म नित्यमिति भावः। तत् कुरु त्वमिति। क्षत्रियस्त्वं तु युद्धे कर्मण्यधिकृतः; अतस्तव युद्धकर्म नियतं, तदेव त्वं कुर्वित्यर्थः। ज्ञानादल्पमपि कर्म, अकरणादधिकमेवेत्याह— कर्म ज्यायो ह्यकर्मण इति। हिः प्रसिद्धिमपि गमयति। लोके खलु अकृतसन्ध्यात् कृतसन्ध्यः, अकृतवैश्वदेवात् कृतवैश्वदेवः, अकृतयज्ञात् कृतयज्ञश्चोत्कृष्ट इति प्रतीतिः। इदमेवाह— अतो दृष्टः कर्माकर्मणोर्विशेषो लोके इति। इदं चाज्ञविषयमेव, प्राज्ञस्य कर्मासम्भवात्। तथाच अकृतविहितकर्मणो जनादज्ञात् कृतविहितकर्मा भवत्यज्ञ उत्कृष्टः, ज्ञानी तु अज्ञात् कर्मिण उत्कृष्ट इति सिद्धम्। शरीरयात्रा शरीरस्थितिः, जीवनमित्यर्थः। प्राणधारणमिति यावत्। अन्नमूलत्वाच्छरीरस्थितेरन्नस्य च कर्ममूलत्वादिति भावः। वक्ष्यत्येतमर्थम् ‘अन्नाद्भवन्ति भूतानी’ति श्लोकेन। 
+नियतम् इति।  
+त्वं नियतं कर्म कुरु, हि अकर्मणः कर्म ज्यायः।  
+अकर्मणः ते शरीरयात्राऽपि न च प्रसिध्येत्।  
+किं तन्नित्यम्? अत आह— य इति।  
+यो यस्मिन् कर्मण्य् अधिकृतस् तस्य तन्नित्यमित्यन्वयः।  
+स्वर्गादिफले दर्शपूर्णमासादावधिकृतस्य तद् अपि नित्यं स्याद् इत्याशङ्क्य विशिनष्टि— फलायेति।  
+फलायाश्रुतं फलार्थमश्रुतं, स्वर्गादि-फलप्रदत्वेन यन्न श्रुतं तद् इत्य् अर्थः।  
+काम्य-कर्मभिन्नम् इति यावत्।  
+यद-करणे प्रत्यवायः श्रूयते तत् कर्म नित्यम् इति भावः।  
+तत् कुरु त्वम् इति।  
+क्षत्रियस्त्वं तु युद्धे कर्मण्य् अधिकृतः;  
+अतस्तव युद्धकर्म नियतं, तद् एव त्वं कुर्वित्यर्थः।  
+ज्ञानाद् अल्पम् अपि कर्म, अकरणादधिकमेवेत्याह— कर्म ज्यायो ह्यकर्मण इति।  
+हिः प्रसिद्धिम् अपि गमयति।  
+लोके खलु अकृत-सन्ध्यात् कृत-सन्ध्यः, अकृत-वैश्वदेवात् कृत-वैश्वदेवः,  
+अकृत-यज्ञात् कृत-यज्ञश्चोत्कृष्ट इति प्रतीतिः।  
+इदमेवाह— अतो दृष्टः कर्माकर्मणोर्विशेषो लोके इति।  
+इदं चाज्ञविषयम् एव, प्राज्ञस्य कर्मासम्भवात्।  
+तथाच अकृत-विहितकर्मणो जनाद् अज्ञात् कृत-विहित-कर्मा भवत्य्-अज्ञ उत्कृष्टः, ज्ञानी तु अज्ञात् कर्मिण उत्कृष्ट इति सिद्धम्।  
+शरीरयात्रा शरीर-स्थितिः, जीवनम् इत्यर्थः।  
+प्राण-धारणम् इति यावत्।  
+अन्नमूलत्वाच्छरीर-स्थितेर् अन्नस्य च कर्म-मूलत्वाद् इति भावः।  
+वक्ष्यत्य् एतम् अर्थम् ‘अन्नाद् भवन्ति भूतानी’ति श्लोकेन। 
 
-यद्वा यथा लोके क्षुद्राणां पुरुषाणां पश्वादीनां च शरीरस्थितिर्न प्रसिद्धा, तथा तवापीत्यर्थः। यज्ञादेर्युद्धादेर्वा विहितस्योत्कृष्ट- तमस्य कर्मणः करणाद्धि लोके पुरुषस्य बहुला प्रतिष्ठा। यस्तु शिश्नोदरपरायणः कर्म विहितं न कुरुते, तस्य पश्वादिवन्न काऽपि प्रतिष्ठेति वृथैव तस्य जीवनमिति भावः। अर्जुन इति कश्चिदस्तीति लोके न कोऽपि प्रतीयादिति तत्त्वम्। 
+यद् वा यथा लोके क्षुद्राणां पुरुषाणां पश्वादीनां च शरीर-स्थितिर् न प्रसिद्धा, तथा तवापीत्यर्थः।  
+यज्ञादेर्युद्धादेर् वा विहितस्योत्कृष्ट-  
+तमस्य कर्मणः करणाद्धि लोके पुरुषस्य बहुला प्रतिष्ठा।  
+यस् तु शिश्नोदर-परायणः कर्म विहितं न कुरुते, तस्य पश्वादिवन्न काऽपि प्रतिष्ठेति वृथैव तस्य जीवनम् इति भावः।  
+अर्जुन इति कश्चिद् अस्तीति लोके न को ऽपि प्रतीयाद् इति तत्त्वम्। 
 
-यत्तु रामानुजः— अकर्मणो ज्ञानयोगात् कर्मैव ज्यायः। ज्ञाननिष्ठस्यापि कर्माकुर्वतो देहयात्राऽपि न सेत्स्यति। ज्ञाननिष्ठस्यापि यज्ञादिकर्म कर्तव्यम्। कर्मयोगेऽप्यात्मयाथात्म्यानुसन्धानमन्तर्भूतमिति। तत्तुच्छम् , ‘स्थित्वाऽस्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छती’ति साक्षान्मोक्षहेतुत्वं ज्ञाननिष्ठाया इहैवोक्तम्। ‘न हि ज्ञानेन सदृशं पवित्रमिह विद्यते। तत् स्वयं योगसंसिद्धः कालेनात्मनि विन्दति॥’ इति वक्ष्यति चतुर्थाध्याये। किमयं व्याहतार्थाभिधायी भगवानप्रमाणभूतः येन ज्ञानात् कर्मोत्कृष्टमिति ‘ज्ञानेन सदृशं किमपि नास्ती’ति च स्वत एवोक्तवान्? अहो तव पाण्डित्यमहिमा ! येन भगवन्तमेवाप्रमाणयसि तद्गीतानामपव्याख्यान- करणद्वारा। 
+यत् तु रामानुजः— अकर्मणो ज्ञान-योगात् कर्मैव ज्यायः।  
+ज्ञान-निष्ठस्यापि कर्माकुर्वतो देह-यात्रा ऽपि न सेत्स्यति।  
+ज्ञान-निष्ठस्यापि यज्ञादि-कर्म कर्तव्यम्।  
+कर्मयोगेऽप्यात्म-याथात्म्यानुसन्धानम् अन्तर्-भूतम् इति।  
+तत्तुच्छम् , ‘स्थित्वा ऽस्यामन्तकाले ऽपि ब्रह्म-निर्वाणमृच्छती’ति साक्षान् मोक्ष-हेतुत्वं ज्ञान-निष्ठाया इहैवोक्तम्।  
+‘न हि ज्ञानेन सदृशं पवित्रम् इह विद्यते।  
+तत् स्वयं योग-संसिद्धः कालेनात्मनि विन्दति॥’ इति वक्ष्यति चतुर्थाध्याये।  
+किम् अयं व्याहतार्थाभिधायी भगवानप्रमाण-भूतः  
+येन ज्ञानात् कर्मोत्कृष्टम् इति ‘ज्ञानेन सदृशं किम् अपि नास्ती’ति च स्वत एवोक्तवान्? अहो तव पाण्डित्यमहिमा !  
+येन भगवन्तमेवाप्रमाणयसि तद्गीतानामपव्याख्यान- करणद् वारा। 
 
-तथा ‘निराशीर्यतचित्तात्मा त्यक्तसर्वपरिग्रहः। शारीरं केवलं कर्म कुर्वन् नाप्नोति किल्बिषम्॥’ इति ‘ज्ञानाग्निः सर्वकर्माणि भस्मसात्कुरुतेऽर्जुन’ इति, ‘सर्वं ज्ञानप्लवेनैव वृजिनं सन्तरिष्यसि’ इति च भगवता वक्ष्यते चतुर्थाध्याये। ततः कथमयज्ञशिष्टान्नाशनाद् यतेः किल्बिषप्राप्तिः येन ज्ञाननिष्ठस्य यज्ञादिकर्म कर्तव्यं स्यात्? सति भिक्षाटने कर्मणि कथं वा तस्य देहयात्राया असिद्धिः? निवृत्तिलक्षणज्ञानयोगनिष्ठस्य कथं यज्ञादिषु प्रवृत्तिः? न हि प्रवृत्तिनिवृत्त्योरैक्यं केनापि सम्पादयितुं शक्यम्। 
+तथा ‘निराशीर्यत-चित्तात्मा त्यक्त-सर्व-परिग्रहः।  
+शारीरं केवलं कर्म कुर्वन् नाप्नोति किल्बिषम्॥’ इति ‘ज्ञानाग्निः सर्व-कर्माणि भस्मसात् कुरुते ऽर्जुन’ इति, ‘सर्वं ज्ञान-प्लवेनैव वृजिनं सन्तरिष्यसि’ इति च भगवता वक्ष्यते चतुर्थाध्याये।  
+ततः कथमयज्ञ-शिष्टान् नाशनाद् यतेः किल्बिष-प्राप्तिः  
+येन ज्ञान-निष्ठस्य यज्ञादि-कर्म कर्तव्यं स्यात्? सति  
+भिक्षाटने कर्मणि कथं वा तस्य देहयात्राया  
+असिद्धिः? निवृत्ति-लक्षण-ज्ञान-योग-निष्ठस्य कथं यज्ञादिषु प्रवृत्तिः?  
+न हि प्रवृत्ति-निवृत्त्योर् ऐक्यं केनापि सम्पादयितुं शक्यम्। 
 
-फलाभिसन्धिपरित्यागपूर्वककर्माचरणात्मके कर्मयोगे कथमात्मयाथात्म्यानुसन्धानस्यान्तर्भावः? आत्मयाथात्म्यं हि सच्चिदानन्दत्वाविक्रियत्वाकर्तृत्वाभोक्तृत्वादिरूपम्। सति तदनुसन्धाने कथं कर्मसु प्रवर्तेत पुरुषः? कथं वा कर्तारमात्मानं [^१_१६७]मनुयात् \[मन्वीत\]? अकर्त्रात्मज्ञानं हि कर्मभ्यः पुंसो निवर्तकम्। तस्मात् सूर्यस्य तमसीवात्मज्ञानस्य न कर्मण्यन्तर्भावः। 
+फलाभिसन्धि-परित्याग-पूर्वक-कर्माचरणात्मके कर्मयोगे  
+कथम् आत्मयाथात्म्यानुसन्धानस्यान्तर्भावः?  
+आत्म-याथात्म्यं हि सच्चिद् आनन्दत्वाविक्रियत्वाकर्तृत्वाभोक्तृत्वादि-रूपम्।  
+सति तद् अनुसन्धाने कथं कर्मसु प्रवर्तेत पुरुषः?  
+कथं वा कर्तारम् आत्मानं [^१_१६७]मनुयात् \[मन्वीत\]?  
+अकर्त्रात्म-ज्ञानं हि कर्मभ्यः पुंसो निवर्तकम्।  
+तस्मात् सूर्यस्य तमसीवात्म-ज्ञानस्य न कर्मण्य् अन्तर्भावः। 
 
-किञ्च शास्त्राचार्योपदेशशमदमादिसंस्कृतान्तःकरणसाध्यस्यात्मयाथात्म्यानुसन्धानस्य कथं कर्मविक्षिप्तचित्तसाध्यत्वम्? ज्ञाननिष्ठोऽपि निर्व्यवहारसमय एव ह्यात्मयाथात्म्यानुसन्धानं कर्तुं क्षमते। तस्मात् तुच्छं रामानुजभाष्यम्॥८॥
+किञ्च शास्त्राचार्योपदेश-शमदमादि-संस्कृतान्तःकरण-साध्यस्यात्म-याथात्म्यानुसन्धानस्य  
+कथं कर्म-विक्षिप्त-चित्त-साध्यत्वम्? ज्ञान-निष्ठो ऽपि निर्व्यवहार-समय एव ह्यात्म-याथात्म्यानुसन्धानं कर्तुं क्षमते।  
+तस्मात् तुच्छं रामानुज-भाष्यम्॥८॥
 
-[^१_१६७]: परस्मैपदप्रयोगश्चिन्त्यः। 
+[^१_१६७]: परस्मैपद-प्रयोगश् चिन्त्यः। 
 
 [[१६७]]
 </details>
@@ -437,14 +1068,20 @@ Do thou perform (thy) bounden duty; for, action is superior to inaction. And eve
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-नियतमिति । हि यस्मात्कारणादकर्मणः येन न संभाव्यते कर्मबन्धः पुरुषस्य स कर्मसंन्यासस्तस्मादकर्मणो मूढकर्तृकाद्विवेकवता मोक्षसाधनत्वेन क्रियमाणं कर्म ज्यायः श्रेष्ठम् । यद्यपि ऽसंन्यास एवात्यरेचयदिति संन्यासस्यैव सर्वोत्कृष्टतमत्वं श्रूयते तथापि ‘योग्यप्रयुक्तं साधनं कार्यसाधकम्’ इति न्यायेन नाहं कर्म करोमीत्यभिमानवन्मूढतमकृतत्त्वात्संन्यासस्य तदपेक्षया परमेश्वरमाराध्याहं तरिष्यामीतीश्वरार्पणबुद्ध्या निरभिमानिना मुमुक्षुणा क्रियमाणत्वात्कर्म ज्याय इत्युपचर्यते नतु संन्यासो दूष्यते । किंतु विद्वत्संन्यासाद्विविदिषासंन्यासाद्विलक्षणः संन्यासः स्वस्थेन न कर्तव्य इत्युच्यते । तत्र विध्यभावाद्यत आत्मतत्त्वमज्ञात्वैव केवलमूढेनाविविदिषुणा कर्मसंन्यासः कृतश्चेत्तेन प्रत्यवाय एकोऽनर्थः । नरकपातो द्वितीयः । दुर्योनिस्तृतीयः । मोक्षाभावश्चतुर्थः । कृते तु कर्मणि प्रत्यवायाभावः ईश्वरप्रसादश्चित्तशुद्धिर्ज्ञानं मोक्षश्च सिध्यति । अतः फलभूयस्त्वात्कर्मणस्त्वं नियतं विध्युक्तं कर्म नित्यं वा नैमित्तिकं वेश्वरप्रीत्यर्थं चित्तशुद्ध्यर्थं च कुर्वित्यर्थः । न केवलमामुष्मिकार्थमेव कर्म कर्तव्यं भवति किंत्वैहिकार्थमपि कर्तव्यमित्याह-शरीरेति । निश्चलात्मना स्थाणुवत्तूष्णीमवस्थानं खल्वकर्म कर्मसंन्यासस्तस्मादकर्मणो निःशेषकर्मपरित्यागात्ते शरीरयात्रापि न प्रसिद्धयेत् । सुखेन न सिध्यतीत्यर्थः । नहि वृक्षच्छिलावद्गुहायां कंदरे वा तूष्णीं तिष्ठतः शरीरयात्रा सिध्यति यत्किंचित्तदनुकूलव्यापारं विना । ततस्तदर्थमपि कर्म कर्तव्यमेव । ननु यावता कर्मणा शरीरपरित्राणं सिध्येत्तावत्कर्म कुर्यां न ततोऽतिरिक्तमिति चेत्तत एव भवानतिमूढः संन्यासानर्हश्च भवति । यतः स्वेतरस्यैवानात्मनो देहस्य रक्षणं कर्तुमिच्छति न त्वात्मनः । तवायमात्मा जननमरणप्रवाहे पतित्वा मुहुर्मुहुर्निमज्जन्नुमज्जन्निरन्तरदुःखेन क्लिश्यति । त्वमात्मनस्त्राणमकृत्वा अनात्मनः शत्रोरेव त्राणाय यतस इतोपि वा दुरभिमानं त्यक्त्वा कर्मणा शरीरत्राणमत्यन्तास्थया यथा करोषि तथा विहितानि कर्माण्यनुष्ठाय तेन प्राप्तचित्तशुद्ध्यात्मज्ञानमपरोक्षलक्षणं संपाद्यात्मानं दुःखसागरादुद्धर । ‘उद्धरेदात्मनात्मानम्’ इति वचनादात्मनो मोक्षार्थमेव कर्म कुरु न क्वचिदप्यन्यार्थमित्यर्थः ।  
-ननु ‘कर्मणा बध्यते जन्तुर्विद्यया च विमुच्यते’ इति कर्मणां बन्धहेतुत्वस्मरणात्कथं बन्धकं कर्म कर्तुं शक्यत इत्याशङ्कायां न । काम्यस्यैव कर्मणो बन्धकत्वं नत्वीश्वरार्पणबुद्ध्या क्रियमाणस्येत्याह-
+नियतमिति । हि यस्मात्कारणादकर्मणः येन न संभाव्यते कर्मबन्धः पुरुषस्य स कर्मसंन्यासस्तस्मादकर्मणो मूढकर्तृकाद्विवेकवता मोक्षसाधनत्वेन क्रियमाणं कर्म ज्यायः श्रेष्ठम् । यद्यपि ऽसंन्यास एवात्यरेचयदिति संन्यासस्यैव सर्वोत्कृष्टतमत्वं श्रूयते तथापि ऽयोग्यप्रयुक्तं साधनं कार्यसाधकम्ऽ इति न्यायेन नाहं कर्म करोमीत्यभिमानवन्मूढतमकृतत्त्वात्संन्यासस्य तदपेक्षया परमेश्वरमाराध्याहं तरिष्यामीतीश्वरार्पणबुद्ध्या निरभिमानिना मुमुक्षुणा क्रियमाणत्वात्कर्म ज्याय इत्युपचर्यते नतु संन्यासो दूष्यते । किंतु विद्वत्संन्यासाद्विविदिषासंन्यासाद्विलक्षणः संन्यासः स्वस्थेन न कर्तव्य इत्युच्यते । तत्र विध्यभावाद्यत आत्मतत्त्वमज्ञात्वैव केवलमूढेनाविविदिषुणा कर्मसंन्यासः कृतश्चेत्तेन प्रत्यवाय एकोऽनर्थः । नरकपातो द्वितीयः । दुर्योनिस्तृतीयः । मोक्षाभावश्चतुर्थः । कृते तु कर्मणि प्रत्यवायाभावः ईश्वरप्रसादश्चित्तशुद्धिर्ज्ञानं मोक्षश्च सिध्यति । अतः फलभूयस्त्वात्कर्मणस्त्वं नियतं विध्युक्तं कर्म नित्यं वा नैमित्तिकं वेश्वरप्रीत्यर्थं चित्तशुद्ध्यर्थं च कुर्वित्यर्थः । न केवलमामुष्मिकार्थमेव कर्म कर्तव्यं भवति किंत्वैहिकार्थमपि कर्तव्यमित्याह-शरीरेति । निश्चलात्मना स्थाणुवत्तूष्णीमवस्थानं खल्वकर्म कर्मसंन्यासस्तस्मादकर्मणो निःशेषकर्मपरित्यागात्ते शरीरयात्रापि न प्रसिद्धयेत् । सुखेन न सिध्यतीत्यर्थः । नहि वृक्षच्छिलावद्गुहायां कंदरे वा तूष्णीं तिष्ठतः शरीरयात्रा सिध्यति यत्किंचित्तदनुकूलव्यापारं विना । ततस्तदर्थमपि कर्म कर्तव्यमेव । ननु यावता कर्मणा शरीरपरित्राणं सिध्येत्तावत्कर्म कुर्यां न ततोऽतिरिक्तमिति चेत्तत एव भवानतिमूढः संन्यासानर्हश्च भवति । यतः स्वेतरस्यैवानात्मनो देहस्य रक्षणं कर्तुमिच्छति न त्वात्मनः । तवायमात्मा जननमरणप्रवाहे पतित्वा मुहुर्मुहुर्निमज्जन्नुमज्जन्निरन्तरदुःखेन क्लिश्यति । त्वमात्मनस्त्राणमकृत्वा अनात्मनः शत्रोरेव त्राणाय यतस इतोपि वा दुरभिमानं त्यक्त्वा कर्मणा शरीरत्राणमत्यन्तास्थया यथा करोषि तथा विहितानि कर्माण्यनुष्ठाय तेन प्राप्तचित्तशुद्ध्यात्मज्ञानमपरोक्षलक्षणं संपाद्यात्मानं दुःखसागरादुद्धर । ऽउद्धरेदात्मनात्मानम्ऽ इति वचनादात्मनो मोक्षार्थमेव कर्म कुरु न क्वचिदप्यन्यार्थमित्यर्थः ।  
+ननु ऽकर्मणा बध्यते जन्तुर्विद्यया च विमुच्यतेऽ इति कर्मणां बन्धहेतुत्वस्मरणात्कथं बन्धकं कर्म कर्तुं शक्यत इत्याशङ्कायां न । काम्यस्यैव कर्मणो बन्धकत्वं नत्वीश्वरार्पणबुद्ध्या क्रियमाणस्येत्याह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-नियमिति । हि यस्मात् ज्ञानतद्धेतुचित्तशुद्धिविकलादकर्मणः कर्माकरणात्केवलकर्मसंन्यासात्फलोद्देशेन वा कर्मकरणं ज्यायः प्रशस्यतरं तस्मात् त्वं यो यत्कर्मण्यधिकृतः तस्य तत्फलसिद्धिर्भवतीति धिया नियतमवश्यं नित्यनैमित्तिकादि कर्म कुरु । कर्माकरणे तत्फलासम्भवे ऽपि शरीरयात्रा सिध्यतीति तत्राह—नेति । अकर्मणः कर्माकर्तुस्तव आधिव्याधिभिः शीर्यत इति शरीरं तस्य यात्रा तद्धारणरूपा स्थितिरपि न प्रसिद्ध्येत् कर्मायत्तत्वाच्छरीरस्येत्यर्थः ।  
-कर्मफलाकाङ्क्षया शरीरस्थित्यर्थं वा कर्म कुर्विति यदुक्तं तन्न रमणीयम्, कर्मणः फलपर्यवसायित्वेन तत्फलस्य च पुनर्जन्मादिहेतुत्वेन चारमणीयत्वात् कर्मकरणात् कर्माकरणं ज्याय इति तत्राह-
+नियम् इति ।  
+हि यस्मात् ज्ञान–तद्धेतुचित्त-शुद्धि-विकलाद-कर्मणः कर्माकरणात्  
+केवल-कर्म-संन्यासात् फलोद्देशेन वा कर्म-करणं ज्यायः प्रशस्यतरं तस्मात् त्वं यो यत्कर्मण्यधिकृतः तस्य तत्-फल-सिद्धिर् भवतीति धिया नियतम् अवश्यं नित्य-नैमित्तिकादि कर्म कुरु ।  
+कर्माकरणे तत्फलासम्भवे ऽपि शरीरयात्रा सिध्यतीति तत्राह—नेति ।  
+अकर्मणः कर्माकर्तुस्तव आधि-व्याधिभिः शीर्यत इति शरीरं तस्य यात्रा तद् धारण-रूपा स्थितिर् अपि न प्रसिद्ध्येत् कर्मायत्तत्वाच् छरीरस्येत्यर्थः ।  
+कर्म-फलाकाङ्क्षया शरीर-स्थित्य्-अर्थं वा कर्म कुर्विति यद् उक्तं तन् न रमणीयम्, कर्मणः  
+फल-पर्यवसायित्वेन तत्-फलस्य च पुनर्-जन्मादि-हेतुत्वेन चारमणीयत्वात् कर्म-करणात् कर्माकरणं ज्याय इति तत्राह-
+</details>
 </details>
 </details>
 
@@ -686,3 +1323,17 @@ Do you perform prescribed action, for action is better than inaction, and the su
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P200]] SLOKAM 8  
+नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।  
+शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः॥  
+niyatam kuru karma tvam karma jyAyo hi akarmaNa: ।  
+SarIrayAtrApi ca te na prasiddhyet akarmaNa: ॥  
+Meaning:  
+
+You do your obligatory duties because action is better than inaction. Even the sustenance of life and body will not be possible for one who does not act. Comments: KrshNa rounds up the answer to the question of Arjuna in the first sloka here. He extols karma and says that karma is unavoidable and hence it should not be abandoned. It is not what you do that matters but how you do it. Even a j~nAni has to act as explained in the previous slokAs. Hence KrshNa advises Arjuna to go on doing the work which is his svadharma according to his varNa and Asrama but do it without attachment. How to do this is explained in the subsequent slokAs.
+
+niyatam karma is what is ordained by one's nature and station in life. For Arjuna as a kshatriya, fighting for the right cause is the svadharma, the karma natural to his disposition. Hence he could not avoid it. This was explained in the sloka 5 as kAryate hi avasa: karma sarva: prakrtijai: guNai:. The word akarma here means merely abandoning action and not in the sense it is used in the next chapter. In Gita the words are to be understood according to the context because the terms such as yoga and brahma are used in different sense in different contexts.
+</details>

@@ -42,9 +42,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/66_sarvadharmAnparit.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।  
 अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥18.66॥
+</details>
 </details>
 
 </div>
@@ -52,10 +54,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/66_sarvadharmAnparit.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥18.66॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.66॥ एवं विस्तरेण सङ्ग्रहेण चोक्तानां कर्म-योगादीनां त्रयाणां  
@@ -71,11 +74,18 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 तद् आह -- **कर्मयोगेत्यादिना**।
 </details>
+</details>
 
-### फल-त्याग-परं व्याख्यानं 
+### फल-त्याग-परं व्याख्यानम् 
 कर्म-योग--ज्ञान-योग--भक्ति-योग-रूपान् सर्वान् **धर्मान्** परम-निःश्रेयस-साधन-भूतान्  
 मद्-आराधनत्वेन अति-मात्र-प्रीत्या यथाधिकारं _कुर्वाण_ एव+++(5)+++,  
 उक्त-रीत्या फल-कर्म-कर्तृत्वादि-परित्यागेन+++(5)+++ **परित्यज्य**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Relinishing all Dharmas means the complete relinishment of the sense of agency, possessiveness, fruits etc., in the practising of Karma, Jnana and Bhakti Yogas in the way instructed,
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -108,8 +118,15 @@ title = "66 सर्वधर्मान्परित्यज्य"
 कर्मणि **कर्तृत्वं** स्वकीयता-बुद्धिर् **आदि**-शब्देन सङ्गृह्यते।  
 **परित्यागेन** परित्यज्येति विशेषेण सामान्यावच्छेदः।
 </details>
+</details>
 
 **माम् एकम्** एव कर्तारम् आराध्यं प्राप्यम् +++(←पूर्वोक्तानि फल-कर्म-कर्तृत्वानि)+++ उपायं च अनुसन्धत्स्व।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+and the realising of Me as the agent, object of worship, the means and the end. It means that relinishment is not of all devotional duties but only of the sense of agency and the fruits.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -147,10 +164,17 @@ title = "66 सर्वधर्मान्परित्यज्य"
 आकार-त्रयम् उक्तम् +++(कर्तारम् आराध्यं प्राप्यम् इति)+++  
 अत्र **शरण**-शब्देन विधित्सितम् आह -- **उपायम्** इति।
 </details>
+</details>
 
 एष एव सर्वधर्माणां शास्त्रीय-परित्याग  
 इति निश्चयं श्रृणु मे  
 तत्र त्यागे, भरत-सत्तम। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+This is the Sastraic relinishment of all Dharmas.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -164,6 +188,7 @@ title = "66 सर्वधर्मान्परित्यज्य"
 फल-प्रदत्वम् अनुसन्धत्स्व  
 
 इति स्वरूप-त्यागादि-पक्षे प्रकरण-वैघट्यम् आह -- **एष एवेति**।  
+</details>
 </details>
 
 > "त्यागो हि पुरुष-व्याघ्र,  
@@ -181,6 +206,12 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 इत्य् अध्यायादौ सुदृढम् उपपादितम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+It is firmly established in the beginning of this chapter commencing from, 'Listen regarding My decision, O Arjuna, about abandonment; for abandonment is declared to be of three kinds' (18.4), and 'Renouncing attachments and also the fruit, such abandonment is regarded as Sattvika ৷৷. for it is impossible for one who bears the body to abandon acts entirely. But he who gives up the fruits of works, is called the abandoner' (18.9-11).
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **सुदृढम् उपपादितम्** इति -- अयम् अभिप्रायः --
@@ -188,10 +219,17 @@ title = "66 सर्वधर्मान्परित्यज्य"
 यथा वर्णाश्रम-धर्म-स्वरूप-त्यागादि-पक्षो नोदेति;  
 तथोपपादितम् इति।  
 </details>
+</details>
 
 > **अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि।**  
 
 एवं वर्तमानं त्वां  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+If you practise such abandonment of the sense of agency and fruits, I will release you from all 'sins' -
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -201,9 +239,16 @@ title = "66 सर्वधर्मान्परित्यज्य"
 अनुष्ठितोपायावस्था-विशेष-विषयो ऽत्र **त्वा** इति निर्देश इत्याह --  
 **एवं वर्तमानम्** इति।
 </details>
+</details>
 
 मत्-प्राप्ति-विरोधिभ्यो ऽनादि-काल-सञ्चितानन्ताऽकृत्य-करण--कृत्याकरण-रूपेभ्यः  
 सर्वेभ्यः पापेभ्यो मोक्षयिष्यामि  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+i.e., I will release you from all evil incompatible with the attainment of Myself, consisting of innumerable acts of the nature of doing what ought not to be done and not doing what ought to be done. These piled up from beginningless times from the obstruction in the way.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -217,11 +262,20 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 अत्र सर्व-शब्द-विवक्षितम् आह **अनादिकालेत्यादिना**।
 </details>
+</details>
 
 **मा शुचः** = शोकं मा कृथाः। 
 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Grieve not, you should not despair; for I shall release you from all these obstructions.
+</details>
+</details>
+
 ### प्रायश्चित्त-धर्म-त्याग-परं व्याख्यानम्
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 > ननु त्रिष्व् अपि योगेषु निगदितेषु  
@@ -264,9 +318,16 @@ title = "66 सर्वधर्मान्परित्यज्य"
 इत्य् उक्तार्थान्तरारुचेर् +++(5)+++  
 उचितं स्वारसिक-त्याग-शब्दार्थम् अर्थान्तरम् आह -- **अथवेति**।  
 </details>
+</details>
 
 अथवा  
 सर्व-पाप-विनिर्मुक्त- +अत्य्-अर्थ-भगवत्-प्रिय-पुरुष--निर्वर्त्यत्वाद् भक्ति-योगस्य,  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Another (alternative) explanation is this: Bhakti Yoga is possible only for those people to whom the Lord is exceedingly dear and who are free from all evils.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -279,17 +340,26 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 इति ह्युच्यते।  
 </details>
+</details>
 
 तद्-आरम्भ-विरोधि-पापानाम् आनन्त्याच् च,  
 
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 विघ्नायुतेन गोविन्दे नृणां भक्तिर् निवार्यते इत्याद्यनुसन्धानेनाऽऽह --
 **तद्-आरम्भ-विरोधि-पापानाम् आनन्त्याद्** इति।  
 </details>
+</details>
 
 तत्-प्रायश्चित्त-रूपैर् धर्मैर् अपरिमित-काल-कृतैस्  
 तेषां दुस्तरतया आत्मनो भक्ति-_योगारम्भानर्हताम् आलोच्य_  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Those evils are so huge in their case that the expiatory rites which could wash them off, could not be performed in the limited time of one's life span. Ajuna therefore thought that he was unfit for commencing Bhakti Yoga.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -299,15 +369,29 @@ title = "66 सर्वधर्मान्परित्यज्य"
 **अपरिमित-काल-कृतैर्** इति पाठे तु अपि शब्दोऽध्याहर्तव्यः।  
 तेनोपायस्य दुस्सम्पादत्व-व्यञ्जनम्।  
 </details>
+</details>
 
 शोचतो ऽर्जुनस्य _शोकम् अपनुदन्_ श्रीभगवान् उवाच --  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+To remove the grief of Arjuna the Lord said:
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 **शोकम् अपनुदन्न्** इति शोकापनोदनायेत्य् अर्थः।
 </details>
+</details>
 
 **सर्वधर्मान् परित्यज्य माम् एकं शरणं व्रज** इति।+++(4)+++  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'Completely relinishing all Dharmas, seek Me alone for refuge.'
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -321,9 +405,16 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 तद् इदम् आह -- **भक्तियोगारम्भ-विरोधीत्य्**-आदिना।
 </details>
+</details>
 
 > भक्ति-योगारम्भ-विरोध्य्-- अनादि-काल-सञ्चित-- नाना-विधानन्त-पापानुगुणान्  
 तत्-प्रायाश्चित्त-रूपान् कृच्छ्र-चान्द्रायण- कूष्माण्ड-वैश्वानर-प्राजापत्य- व्रातपति-पवित्रेष्टि-त्रिवृद्-अग्निष्टोमादिकान् नानाविधाऽनन्तान्  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Expiatory rites can be taken here as what is meant by Dharma, Completely forsake these rites (Dharmas) appropriate for the removal of numerous and varied sins piled up from beginningless time and obstructing the starting of Bhakti Yoga. The expiatory rites consist of practices like Krcchra, Candrayana, Kusmanda, Vaisvanara, Vratapati, Pavitresti, Trvrit, Agnistoma etc., which are of manifold varieties,
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -337,8 +428,15 @@ title = "66 सर्वधर्मान्परित्यज्य"
 एवं ज्ञान-योगोऽप्य् **आदि**-शब्देन सङ्गृहीतः;  
 तस्यापि भक्ति-योगारम्भ-विरोधि--पाप-निबर्हणत्वेन प्राग् एव प्रपञ्चनात्।  
 </details>
+</details>
 
 > त्वया परिमित-काल-वर्तिना दुरनुष्ठान् **सर्वान् धर्मान् परित्यज्य**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+and which are difficult to perform on account of the brevity of life.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -453,9 +551,16 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 अतद्-अङ्गस्यापि यज्ञादेर्  
 अन्यार्थम् आश्रमाद्य्-अर्थं चानुष्ठानोपपत्तेः।
 </details>
+</details>
 
 > भक्ति-योगारम्भ-सिद्धये  
 **माम् एकं**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+So in order to succeed in commencing Bhakti Yoga,
+</details>
 
 <details><summary>वेङ्कटनाथः - एकम्</summary>
 
@@ -478,8 +583,15 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 इति।
 
 </details>
+</details>
 
 > परम-कारुणिकम्  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I am supremely compassionate,
+</details>
 
 <details><summary>वेङ्कटनाथः - शरणम् = उपायः</summary>
 
@@ -519,8 +631,15 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 इत्यादिभिः कृपायाः पारम्यं;  
 ततः शरण्यत्वं च सिद्धम्।
 </details>
+</details>
 
 > अनालोचित-विशेष--शेष-लोक-शरण्यम्  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+the refuge of all without considering the differences of character among them,
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -539,8 +658,15 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 **विशेष**-शब्दोऽत्र
 जाति-वर्ण-विद्या-वृत्त-गुण-संस्कार-भूत-भाव्य्-उपकारादि-परः।  
 </details>
+</details>
 
 > आश्रित-वात्सल्य-जलधिं  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+and am an ocean of tenderness for those dependent on Me.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -557,8 +683,15 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 
 इत्यादि-प्रक्रियया दोषानादराय वात्सल्योक्तिः।
 </details>
+</details>
 
 > _शरणं प्रपद्यस्व_। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+seek Me alone for refuge.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -566,9 +699,16 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 **व्रजति**-धातुः पूर्व-योजनायाम् अनुसन्धानमात्र-परतया व्याख्यातः।  
 इह तु रक्षिष्यतीति महाविश्वास-पूर्वक- विशिष्टाध्यवसाय-लक्षण- बुद्धि-विशेष-निरूढ-पदेन व्याचष्टे -- प्रपद्यस्वेति।  
 </details>
+</details>
 
 > **अहं त्वा सर्वपापेभ्यो**  
 यथोदित-स्वरूप-भक्त्यारम्भ-विरोधिभ्यः सर्वेभ्यः पापेभ्यो  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+I will release you from all evil, the nature of which has been explained as incompatible with the commencement of Bhakti Yoga.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -579,8 +719,15 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 
 इत्यर्थः।
 </details>
+</details>
 
 > **मोक्षयिष्यामि;** मा शुचः। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Grieve not.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -607,6 +754,11 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 गद्य-स्तुतेश् चाविरोध इति।
 </details>
 
+<details><summary>आदिदेवानन्दः</summary>
+
+\[Both these interpretations of this famous verse are said to teach only Bhakti Yoga and not Prapatti. But the estion will rise in one's mind - why should it not be so taken;\]
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 भक्ति-योगय् अशक्तस्यार्जुनस्य शोकस्य शमनायोक्तत्वाद्  
@@ -616,6 +768,7 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 स्वतन्त्र-प्रपत्तिपरं व्याख्यातम्,  
 कृष्णोक्त-प्रपत्ति-बलस्य प्रमाणान्तर-सह-कृतस्याधारेण।  
 कुत उभयत्रोभयं नोक्तम् इति वेङ्कटनाथार्येण विरोध-परिहारे व्याख्यातम्। 
+</details>
 </details>
 </details>
 
@@ -791,7 +944,7 @@ _क्षमं_ मम सहानेन,
 अनियत-धर्म-परित्यागो ऽत्र विवक्षित  
 इति नारायणार्य-व्याख्यायाम् अपि नानुष्ठान-विरोधः।  
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/venkaTanAtha-sammarshaH">
+<div class="js_include" includetitle="false" newlevelforh1="1" unfilled="" url="/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/venkaTanAtha-sammarshaH">
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 तात्पर्य-चन्द्रिकायाम् 18.66 इत्यत्रान्ते प्रस्तुतम्।
@@ -800,12 +953,12 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 
 अपि चात्रादितः प्रभृति सम्मृशामः --  
 
-###### ०१
+### ०१
 प्रथमे तावद् अध्याये ऽर्जुनस्यास्थान-स्नेह-कारुण्यादिभिः  
 शास्त्रोल्लङ्घन-प्रसङ्गेप्सुनोपक्षिप्त-पूर्व-पक्ष-बुद्धि-प्रशमनाय
 द्वितीयेनाध्यात्म-शास्त्रम् अवतारितम् इत्येतावति सर्वेषाम् अविवादः।
 
-###### ०२
+### ०२
 द्वितीयाध्यायोक्तस्य योगादेर् अपि  
 भगवान् एवाराध्य इत्य्-अत्रापि न विप्रतिपत्तिः।  
 व्रीह्यादि-विषयैः प्रोक्षणावघातादि-शास्त्रार्थैर् अपि हि स एवाराध्यते।  
@@ -815,7 +968,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 "मद्-गतेनान्तरात्मना" \[6।47\] इत्यादि प्रस्तुत्य  
 प्रतिपादयिष्यमाणत्वाच् च समर्थितम्।
 
-###### ०३-०४
+### ०३-०४
 तृतीये योगाख्योपायांश-भूतयोः क्रिया-योग--बुद्धि-योगयोः विमर्श
 इत्य् एतद् अपि  
 
@@ -931,7 +1084,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 तस्मात् प्रदर्शनार्थं राज्ञां प्रवृत्ति-विशेषाद्य्-उपन्यासः;  
 नान्यथेत्य् अभ्युपगन्तव्यम् इति।
 
-###### ०५
+### ०५
 यत् तु पञ्चमे  
 
 > सन्न्यासः कर्मयोगश् च  
@@ -974,7 +1127,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 शास्त्रान्तर-प्रमाणान्तर-विरोधाभावात्;  
 प्रत्युत तत्-संवादाच् चेति।
 
-###### ०६
+### ०६
 षष्ठोक्त-योगस्य विषय-विशेषादिकं  
 तत्रैव सुस्पष्टम् उपपादितम्।  
 दुरपह्नवं च तैर् अपि योगिनां वैविध्यम्।  
@@ -1010,7 +1163,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 यथाश्रुत-विरोधाभावाद्  
 वानप्रस्थादिलक्षणायाः प्रयोजनाभावाच् च।
 
-###### ०७
+### ०७
 सप्तमोक्त-चेतनाचेतन-रूप-प्रकृति-द्वयस्यापि  
 ब्रह्म-स्वरूपाद् अत्यन्त-भेदो ऽस्माभिस् तत्र तत्र समर्थितः।  
 अपर-प्रकृतेर् अष्टधा विभागश् च  
@@ -1040,7 +1193,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 समस्त-हेयास्पदत्वादि-दोषप्रसङ्गः।+++(4)+++  
 एवम् उत्तरेष्व् अपि सामानाधिकरण्येषु भाव्यम्।
 
-###### ०८
+### ०८
 अष्टमे च "किं तद् ब्रह्म" \[8।1\]  
 इत्यादि-प्रश्नानाम् एकाधिकारि-वेद्यविषयत्वं  
 तत्रैवास्माभिर् निराकृतम्।  
@@ -1104,7 +1257,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 शास्त्रान्तरेष्व् अनयोर् दैव-कर्मत्वेन  
 दक्षिणायनादिषु वर्जन-प्रसङ्गात् इति।
 
-###### ०९
+### ०९
 यत् पुनः  
 
 > असमाहित-चित्तानाम् अपि  
@@ -1139,7 +1292,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 देवतान्तराणि धर्मान्तराणि वापेक्षणीयानीत्य्-आदिकं  
 सर्वम् अङ्गीकृतम् अस्माभिः।
 
-###### १०-११
+### १०-११
 दशमे च विस्तरेणात्मनो "योगं विभूतिं च" \[18\] इत्यत्र योगशब्दस्य  
 भगवत्-कर्म-योग-विषयतया व्याख्यानम् अयुक्तम्;  
 "पश्य मे योगम् ऐश्वरम्" \[11।8\]  
@@ -1157,7 +1310,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 सामानाधिकरण्य-वर्णनम् अपि  
 प्राग्-उक्त-सदोषत्वादि-प्रसङ्ग-प्रक्रियया परास्तम्। 
 
-###### १२
+### १२
 एवं श्री-विश्व-रूप-विग्रहस्यावयवत्वेन  
 विश्वस्य वर्णनम् अपि प्राकृताप्राकृत-विभागाद् अवधूतम्।  
 द्वादशोक्तस्याक्षरोपासनस्य  
@@ -1175,7 +1328,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 इति तद् एतद् अनेक-विषय-व्याघात-विसंस्थूलम् आकुमारम् अपहास्यम्।  
 अन्यत्र च दूषण-प्रपञ्चनाद् इहोपरम्यते।
 
-###### १३
+### १३
 त्रयोदशे क्षेत्रज्ञविषये वक्तव्यं सर्वं पूर्वम् एवोक्तम्।  
 "यतश्च तत्" \[13।4\] इति पाठोऽप्रसिद्धः।  
 तथा पाठेऽपि ज्ञान-परामर्शो ऽस्वरसः।  
@@ -1232,7 +1385,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 सर्व-प्रशासितुर् भगवतः  
 समाराधन-रूपत्वेन "मद्भक्त एतद्विज्ञाय" \[13।19\] इत्यनेन विरोधाभावाच् च।
 
-###### १४
+### १४
 यद् अपि चतुर्दशे  
 
 > मम योनिर् महद् ब्रह्म  
@@ -1265,7 +1418,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 पृथगुपन्यासात्तत्प्रतियोगितया प्रवृत्तेरिह पृथङ्निर्देशोपपत्तेः; 
 "आरम्भः कर्मणाम्" \[14।12\] इत्यस्य तु गोबलीवर्द-न्यायेन निर्वाहात्।
 
-###### १५
+### १५
 पञ्चदशे ऽपि  
 "… प्रपद्येयतः+++(=प्रपद्य +इयतः)+++ प्रवृत्तिः …" \[15।4\] इति पाठोऽप्रसिद्धः।  
 
@@ -1301,7 +1454,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 "कूटस्थोऽक्षरः" \[15।16\] इत्यस्य  
 जीव-भूत-पर-प्रकृति-व्यतिरिक्ते मुक्ते वृत्तिश् च साधुतरा।
 
-###### १६
+### १६
 यत्तु षोडशे प्रोक्तं --  
 
 > प्रकारान्तरेणार्जुनस्य शोकम् अपनेतुं  
@@ -1322,7 +1475,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 इति निगमनानुसारेण
 भगवद्-यामुनेयोक्त-प्रक्रियया शास्त्र-वश्यतैवाध्याय-प्रधानार्थः।
 
-###### १७
+### १७
 सप्तदशे श्रद्धा-त्रैविध्यं  
 शास्त्रीयेतर-विषयम् इत्य् अयुक्तम्  
 अनन्तरम् "अशास्त्रविहितम्" \[17।5\] इति पृथग् अभिधानात्।  
@@ -1341,7 +1494,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 अतो "लक्षणं शास्त्रसिद्धस्य त्रिधा" \[गी.सं.21\]
 इत्ययम् एवार्थ उचितः। 
 
-###### १८
+### १८
 अष्टादशे त्याग-स्वरूपादि-विवेके नातीव विरोधः;
 चरम-श्लोके वक्तव्यं तु सर्वं सक्तम् अस्माभिः।  
 
@@ -1349,7 +1502,7 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 भगवद्-यामुनाचार्य-भाष्यकार-मतानुसारेण  
 दिङ्मोहः प्रशमयितव्यः।  
 
-###### संहारः
+### संहारः
 क्षुद्र-स्खलितेष्व् अदूर-विप्रकृष्ट-योजनाभेदेषु
 चोदासितव्यम् इत्य् अलम् अति-प्रसङ्गेन।
 
@@ -1362,16 +1515,738 @@ Source: [TW](https://archive.org/details/PrasthanatrayaVishishtadvaitaBhashya/Gi
 > अनन्य-शरणैर् यथाधिकारं तद्-एकाश्रयणं परम-धर्मः 
 
 इति।  
-  
 
 </div>
 </details>
 
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>Govindacharya</summary>
 
-18.66 'Relinishing all Dharmas means the complete relinishment of the sense of agency, possessiveness, fruits etc., in the practising of Karma, Jnana and Bhakti Yogas in the way instructed, and the realising of Me as the agent, object of worship, the means and the end. It means that relinishment is not of all devotional duties but only of the sense of agency and the fruits. This is the Sastraic relinishment of all Dharmas. It is firmly established in the beginning of this chapter commencing from, 'Listen regarding My decision, O Arjuna, about abandonment; for abandonment is declared to be of three kinds' (18.4), and 'Renouncing attachments and also the fruit, such abandonment is regarded as Sattvika ৷৷. for it is impossible for one who bears the body to abandon acts entirely. But he who gives up the fruits of works, is called the abandoner' (18.9-11). If you practise such abandonment of the sense of agency and fruits, I will release you from all 'sins' - i.e., I will release you from all evil incompatible with the attainment of Myself, consisting of innumerable acts of the nature of doing what ought not to be done and not doing what ought to be done. These piled up from beginningless times from the obstruction in the way. Grieve not, you should not despair; for I shall release you from all these obstructions. Another (alternative) explanation is this: Bhakti Yoga is possible only for those people to whom the Lord is exceedingly dear and who are free from all evils. Those evils are so huge in their case that the expiatory rites which could wash them off, could not be performed in the limited time of one's life span. Ajuna therefore thought that he was unfit for commencing Bhakti Yoga. To remove the grief of Arjuna the Lord said:
-'Completely relinishing all Dharmas, seek Me alone for refuge.'
-Expiatory rites can be taken here as what is meant by Dharma, Completely forsake these rites (Dharmas) appropriate for the removal of numerous and varied sins piled up from beginningless time and obstructing the starting of Bhakti Yoga. The expiatory rites consist of practices like Krcchra, Candrayana, Kusmanda, Vaisvanara, Vratapati, Pavitresti, Trvrit, Agnistoma etc., which are of manifold varieties, and which are difficult to perform on account of the brevity of life. So in order to succeed in commencing Bhakti Yoga, seek Me alone for refuge. I am supremely compassionate, the refuge of all without considering the differences of character among them, and am an ocean of tenderness for those dependent on Me. I will release you from all evil, the nature of which has been explained as incompatible with the commencement of Bhakti Yoga. Grieve not. \[Both these interpretations of this famous verse are said to teach only Bhakti Yoga and not Prapatti. But the estion will rise in one's mind - why should it not be so taken;\]
+'Renouncing all Dharmas, hold Me as thy Sole Refuge. I will deliver thee from all sins. Grieve not.'footnote{Cp: Matt: IX-2. 'Son, be of good cheer, thy sins be forgiven thee' This verse is known as the Charama-śloka, or the quintessence of Bhagavad-Gīta-teaching. This verse constitutes one of the Three Rahasyas or Mysteries of the Viṣishṭādvaitis, and voluminous Commentaries have been written thereon. Rāmānuja gives here the ordinary interpretation mean-}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P49]] Sloka 18.66
+
+सवnधमाnpपYर]य¨य मामेकं शरणं þज ।  
+अहं ]वा सवnपापेÁयो मोiयिLयामि मा शुचः ।। 66 ॥  
+सवnधमाnन् All means to Moksha such as Karmayoga, Jnanayoga and Bhaktiyoga पYर]य¨य  
+performing with renunciation of agency, fruits and possession, माम् एकं only ME शरणं þज  
+
+contemplate as the kartaa - agent, aaraadhya - object of worship, upaaya - the means and
+
+praapya – goal. अहं ]वा सवnपापेÁय: मोiयिLयामि I will release you from all karmas that are  
+obstructing my attainment मा शुच: Do not grieve.  
+OR  
+
+Page 49 of 91
+
+[[P50]] सवnधमाnन् All propitiatory rites such as kruchra, chaandraayana and others पYर]य¨य givining up  
+completely, माम् एकं only ME who is the refuge for all शरणं þज surrender unto. अहं ]वा सवnपापेÁय:  
+मोiयिLयामि I will release you from all sins obstructing the start of Bhaktiyoga मा शुच: Do not  
+
+grieve.
+
+कमnयोग„ानयोगभि•योग‘पान् सवाnन् धमाnन् परमनिःDेयस साधनभूतान् मदाराधन]वेन अतिमाŸ‡ी]या यथाधिकारं  
+कुवाnण एव उ•री]या फलकमnकतृn]वाgदपYर]यागेन पYर]य¨य माम् एकम् एव कताnरम् आराUयं ‡ाÌयम् उपायं च  
+अनुसंध]†व । एष एव सवnधमाnणां शा¦ीयपYर]यागः इति - 'नि¹यं शृणु मे तŸ ]यागे भरतस§म । ]यागो हि पु}ष•ाÿ  
+िŸविधः सं‡क¢Íतnतः। ' (18-4) इ]यारÁय 'सØगं ]य´]वा फलं चैव स ]यागः साि‚वको मतः ।' (18-9) ‘न हि देहभृता  
+श´यं ]य•ुं कमाnÚयशेषतः । य†तु कमnफल]यागी स ]यागी]यभिधीयते ।।' (18-11) इति अUयायादौ सुदृढम् उपपाgदतम् ।  
+अहं ]वा सवnपापेÁयो मोiयिLयामि एवं वतnमानं ]वां म]‡ािŠविरोधिÁयः अनाgदकाल-संचितानpताकृ]यकरण-कृ]याकरण  
+‘पेÁयः सवÎÁयः पापेÁयो मोiयिLयामि । मा शुचः - शोकं मा कृथाः ।  
+कमnयोग„ानयोगभि•योग‘पान् सवाnन् धमाnन् – All dharmas of the form of Karmayoga, Jnanayoga and  
+
+Bhaktiyoga,
+
+परमनिःDेयस साधनभूतान् – that are the means to attain the ultimate which is liberation,  
+मदाराधन]वेन अतिमाŸ‡ी]या यथाधिकारं कुवाnण एव – performing them as per adhikaara as my worship  
+
+with great love,
+
+उ•री]या फलकमnकतृn]वाgदपYर]यागेन पYर]य¨य – renouncing them with the renunciation of phala,  
+
+kartrutva and others as told,
+
+माम् एकम् एव कताnरम् आराUयं ‡ाÌयम् उपायं च अनुसंध]†व – reflect on ME alone as the agent, object of  
+
+worship, the goal to be attained and also the means.
+
+एष एव सवnधमाnणां शा¦ीयपYर]यागः इति – this only is shaastreeya praityaaga was told ,  
+'नि¹यं शृणु मे तŸ ]यागे भरतस§म । ]यागो हि पु}ष•ाÿ िŸविधः सं‡क¢Íतnतः। ' (18-4) इ]यारÁय – ‘Hey Arjuna  
+
+in respect of tyaaga about which various parties are putting forth mutually opposing views, listen to the final view from ME. O Superior one among Men, has it not been told that tyaaga is of three types?’, beginning thus, Page 50 of 91
+
+[[P51]] 'सØगं ]य´]वा फलं चैव स ]यागः साि‚वको मतः ।' (18-9) – giving up possession, fruits such renunciation  
+
+is known as saatvika tyaaga,
+
+‘न हि देहभृता श´यं ]य•ुं कमाnÚयशेषतः । य†तु कमnफल]यागी स ]यागी]यभिधीयते ।।' (18-11) – ‘Is it not well  
+
+known that it is not possible to give up karmas completely by an embodied one? But one who has renounced the fruits of karma is said to be a tyaagi’,
+
+इति अUयायादौ सुदृढम् उपपाgदतम् – thus it was established firmly at the beginning of the chapter  
+
+itself.
+
+अहं ]वा सवnपापेÁयो मोiयिLयामि – I will release you from all sins,  
+एवं वतnमानं ]वां म]‡ािŠविरोधिÁयः अनाgदकाल-संचितानpताकृ]यकरण-कृ]याकरण ‘पेÁयः सवÎÁयः पापेÁयो  
+मोiयिLयामि – that means, you who is thus, I will release from all sins of the form of not  
+
+performing what ought to be done and performing what ought not to be done that are endless and accumulated since beginningless time.
+
+मा शुचः - शोकं मा कृथाः – Do not grieve.  
+अथवा  
+सवnपापविनिमुn•ा]यथn-भगवि]‡यपु}ष-निवn]यn]वाद् भि•योग†य तदार·भविरोधिपापानाम् आनp]यात्  
+त]‡ायि¹§‘पैः धम¾ः पYरमितकालकृतैः तेषां दु†तरतया आ]मनो भि•योगार·भानहnताम् आलो¼य शोचतः अजुnन†य  
+शोकम् अपनुदन् Dीभगवान् उवाच - सवnधमाnन् पYर]य¨य माम् एकं शरणं þज इति ।  
+भि•योगार·भविरोUयनाgदकालसंचित-नानाविधानpतपापानुगुणान् त§]‡ायाि¹§‘पान् कृ¼!चाp ायण-कूLमाÚड-  
+वै¯ानर-‡ाजाप]य-þातपति-पविŸेिP-िŸवृदिãPोमाgदकान् नानाविधानpतान् ]वया पYरमितकालवÍतnना दुरनु‰ानान्  
+सवाnन् धमाnन् पYर]य¨य भि•योगार·भसिƒये माम् एकं परमका}णिकम् अनालोचितविशेषाशेषलोकशरÚयम्  
+आिDतवा]स¥यजलÀधं शरणं ‡प•†व । अहं ]वा सवnपापेÁयो यथोgदत†व‘पभ´]यार·भविरोधिÁयः सवÎÁयः पापेÁयो  
+मोiयिLयामि, मा शुचः ।  
+सवnपापविनिमुn•ा]यथn-भगवि]‡यपु}ष-निवn]यn]वाद् भि•योग†य – Bhaktiyoga can be performed only by  
+
+those who have got rid of all the sins and have great love towards Bhagavan,
+
+तदार·भविरोधिपापानाम् आनp]यात् – and because the sins that are obstructing the start of  
+
+Bhaktiyoga are endless, Page 51 of 91
+
+[[P52]] त]‡ायि¹§‘पैः धम¾ः पYरमितकालकृतैः तेषां दु†तरतया – and because they cannot be got rid of by the  
+
+propitiatory rites that are performed in limited time,
+
+आ]मनो भि•योगार·भानहnताम् आलो¼य – thinking that he is not eligible to begin bhaktiyoga,  
+शोचतः अजुnन†य शोकम् अपनुदन् – Arjuna, was feeling sad. Dispelling his sorrow,  
+Dीभगवान् उवाच – Bhagavan said,  
+सवnधमाnन् पYर]य¨य माम् एकं शरणं þज इति – giving up all dharmas surrender unto only ME.  
+भि•योगार·भविरोUयनाgदकालसंचित- Accumulated from beginningless time, that which is opposed to  
+
+beginning Bhaktiyoga,
+
+नानाविधानpतपापानुगुणान् त§]‡ायाि¹§‘पान् – the propitiatory rites for those respective sins which  
+
+are endless and of many varieties,
+
+कृ¼!चाp ायण-कूLमाÚड-वै¯ानर-‡ाजाप]य-þातपति-पविŸेिP-िŸवृदिãPोमाgदकान् – such as krucchra,  
+
+chaandraayana, Kushmanda, Vaishvanara, Prajapatya, Vratapati, Pavitreshti, Trivrdagnishtoma and others,
+
+नानाविधानpतान् ]वया पYरमितकालवÍतnना दुरनु‰ानान् – which are also of many types and countless and  
+
+not possible of performing by one who exists for limited time,
+
+सवाnन् धमाnन् पYर]य¨य – relinquishing all those dharmas,  
+भि•योगार·भसिƒये – in order to begin Bhaktiyoga,  
+माम् एकं परमका}णिकम् अनालोचितविशेषाशेषलोकशरÚयम् आिDतवा]स¥यजलÀधं शरणं ‡प•†व – surrender  
+
+unto ME the ONE who is most compassionate, is the refuge to all the worlds without the thought of any distinction and who is an ocean of love towards those who take refuge.
+
+अहं ]वा सवnपापेÁयो यथोgदत†व‘पभ´]यार·भविरोधिÁयः सवÎÁयः पापेÁयो मोiयिLयामि, - I will release you  
+
+from all sins that are opposed to beginning Bhaktiyoga of the nature told earlier.
+
+मा शुचः - Do not grieve.  
+
+Explanations from Tatparya chandrika for first Yojana: Page 52 of 91 [[P53]] After teaching the way to contemplate – that is Bhagavan’s worship etc while performing all the
+
+three yogas karmayoga and others told in detail and briefly earlier, in this sloka, अनिPनिवृि§ is  
+told for getting rid of all obstructions to attain इP‡ािŠ told in previous sloka as मामेवैLयसि.  
+सवnधमाnन् – The word सवn here denotes karma, Jnana and bhakti yogas. The word धमn means  
+धृतिसाधन - धारणात् धमn उ¼यते and the three yogas are sadhanas for moksha and hence  
+परमनि¤Dेयससाधpभूतान् is the bhashya. It could be direct means or successively through others.  
+Bhaktiyoga is direct means while karma and jnana yoga are पर·परया sadhanas to moksha.  
+How do they become means to attain moksha is explained as मदाराधन]वेन. If performed as  
+
+worship of Bhagavan.
+
+अतिमाŸ‡ी]या – This indicates total disinterest in other purusharthas - dharma, artha and kaama.  
+
+The yogas should be performed with utmost love only for pleasing Bhagavan is the bhaava.
+
+यथाधिकारं कुवाnण: - This reminds of what was told as यथे¼छसि तथा कु}. So यथे¼छसि does not mean  
+‘anything you want’ but it means यथाधिकारं – as per your eligibility.  
+कुवाnण एव – The avadharana एव indicates that karmas have to be performed and so the †व‘प]याग  
+of karma and other such views are तामस and are rejected.  
+फलकमnकतृn]वाgद पYर]यागेन – In this, Karma tyaaga means †वक¢यताभिमान]याग - giving up the idea of  
+possession. उ•री]या पYर]यागेन – shows that parityaaga means that which is done as taught at  
+
+the beginning of this chapter. Tyaaga and sanyaasa mean the same and that is shaastreeya tyaaga.
+
+Even in Bhaktiyoga, other fruits such as wealth and others are to be given up. Even moksha
+
+phala is शेष to Bhagavan who is सवnशेषि and so even in that one should not have the idea of  
+possession. By the word आgद, giving up the idea that Indra and others are objects of worship is  
+
+indicated.
+
+पYर]यागेन पYर]य¨य – The word पYर]य¨य means giving up completely. The scope of that is  
+restricted here by the adjective पYर]यागेन meaning shaastreeya parityaaga only.  
+In all other karmas – कतृn]व is in self, उपा†य]व is in respect of Indra and other gods, ‡ाÌय]व is in  
+svarga and others and उपाय]व is in the karma. ¨योतिPोमेन †वगnकामो यजेत – in that the deity  
+
+Page 53 of 91 [[P54]] worshipped is indra and such gods who are told in those respective yaagas. The agent is the yajamaana who is desirous of svarga. Praapya is svarga. Upaaya for that is jyotishtoma yaaga and such karmas only. That is how those who have not studied Vedanta think. Bhagavan is telling Arjuna not to do so. Those who have studied Vedanta and are mumukshus would think of
+
+everything as Bhagavan only. So think of ME as कतृn, ‡ाÌय, उपाय, उपा†य everything - is what  
+Bhagavan is telling. That is endicated by the words माम् एकम् and explained in bhashya clearly  
+as माम् एकम् एव कताnरम् आराUयं ‡ाÌयम् उपायं च अनुसंध]†व.  
+
+Swamy Deshikan explains how one can do that kind of anusandhaana –
+
+कताnरम् – कतुn: ‡योजकतया अpतयाnमि]वेन, अनुमpतृतया च अवि†थतमि]यथn: । तदनुसpधानात् †वकतृn]वाभिमान]याग:.  
+
+Maam ekam kartaaram – contemplate on ME as the inner controller and also as the impeller etc as that is useful to agency. Reflecting like that would help in getting rid of any idea of agency in self. So thinking Bhagavan only is the agent means contemplating on the fact that Bhagavan is present as inner controller and impeller etc and hence HE is the agent.
+
+आराUयम् – Giving up the idea that karmas are subservient to other gods देवताpतरs or subservient  
+to self – देवताpतरशेष]व †वशेष]वधी]याग. Bhagavan told clearly अहं हि सवnय„ानां भो•ा च ‡भुरेव च (9-  
+24), †वकमnणा तमÁय¼यn सिÀƒं विpदति मानव: (18-46) and so on. That leads to thinking Bhagavan only  
+
+as the object of worship.
+
+‡ाÌयम् – साiात् पर·परया च – What is given up is svarga and other phalas. So what is to be  
+
+attained is Paramatman only.
+
+उपायम् – This is what is enjoined by शरणशqद. Bhagavan only gives the fruits being pleased with  
+
+the karmas. It is well established already in all shastras that only Paramatman who is pleased is the bestower of fruits. So one should give up the idea that the fruits that are attained at a later time after performing karmas are through yaaga, upaasana and others indicated by the words
+
+यजेत, उपासीत etc. Because karmas by themselves cannot bestow the fruits. Karma is achetana  
+
+and short-lived and so on. One who is already established, eternal, and is an abode to attributes such as omniscience, True Will, benevolence and such innumerable qualities and is the ONE Page 54 of 91 [[P55]] worshipped by all karmas taught in shastras, that Paramatman is the bestower of fruits is what one should contemplate on.
+
+एष एव सवnधमाnणां शा¦ीयपYर]यागः – So shaastreeya parityaaga is this only and not giving up the  
+
+karma itself. By this all views advocating svarupatyaaga of karmas are set aside.
+
+इति - 'नि¹यं शृणु मे तŸ ]यागे भरतस§म । ]यागो हि पु}ष•ाÿ िŸविधः सं‡क¢Íतnतः। ' (18-4) इ]यारÁय 'सØगं  
+]य´]वा फलं चैव स ]यागः साि‚वको मतः ।' (18-9) ‘न हि देहभृता श´यं ]य•ुं कमाnÚयशेषतः । य†तु कमnफल]यागी स  
+]यागी]यभिधीयते ।।' (18-11) इति अUयायादौ सुदृढम् उपपाgदतम् – And that was very very firmly  
+established is shown by pramanas. सुदृढम् उपपाgदतम् means – established in such a way that the  
+
+question of givinp up karmas completely based on a superficial interpretation of the word
+
+सवnधमाnन् does not arise.  
+अहं – The meaning of this word is – I – who is worshipped as told, who is qualified by most  
+auspicious qualities such as सावnùय-सवnशि•]व-परमका}णिक]वाgदगुणगणविशिP: that are useful for  
+
+bestowing the fruits. HE is all-knowling and at the same time HE is all powerful also. Added to these, HE is most compassionate. All these are meant by AHAM.
+
+]वा – You, who have performed the upaaya with shaastreeya tyaaga as told. That is told by एवं  
+वतnमानम्.  
+सवnपापेÁयो मोiयिLयामि एवं वतnमानं ]वां म]‡ािŠविरोधिÁयः – The word सवnधमाnन् includes the direct  
+means – अ•वहित-उपाय - also. That is also known from मामेवैLयसि. What is achieved by उपाय is  
+‡तिबpधनिवॄि§ – destruction of all obstructions. After that †व‘पाविभाnवलiण भगव]‡ािŠ happens by  
+
+itself is the bhaava.
+
+अनाgदकाल-संचितानpताकृ]यकरण-कृ]याकरण ‘पेÁयः सवÎÁयः पापेÁयो – The meaning denoted by the word  
+सवn is explained as अनाgदकाल-संचितानpताकृ]यकरण-कृ]याकरण ‘पेÁयः सवÎÁयः पापेÁयो.  
+The papas are – सिˆत and आगामि. In सिˆत, there are two parts – आरqध and अनारqध – that which  
+has already started to give fruits and that which is waiting to give fruits. आरqध or ‡ारqध karmas  
+itself may lead to several births in future. आगामि has two parts – बुिƒपूवnक – intentional and  
+अबुिƒपूवnक – unintentional sins committed after starting Bhaktiyoga. Destruction of all papas  
+means – all सिˆत papas and that which is अबुिƒपूवnक in आगामि कमns. That is told in Brahmasutra  
+
+Page 55 of 91
+
+[[P56]] as तदधिगम उ§रपूवाnघयो: अøेषविनाशौ – पूवाnघ विनाश and उ§राघ अøेष. In उ§राघ it is only sins  
+committed अबुिƒपूवnक. So all the sins committed earlier and accumulated from beginningless time  
+
+get destroyed completely and unintentional sins committed after start of bhaktiyoga will not affect one. But sins committed intentionally will affect. And praarabdha karma will have to be
+
+spent by experiencing. So सवnपापेÁयो मोiयिLयामि means this. One cannot do prapatti for  
+
+intentional sins that may be committed after wards. One can surrender to Bhagavan requesting ‘let me not do intentional sins’. But cannot say ‘Even if I do intentional sins you should pardon
+
+me’. That is not possible because it is like telling that I am going to commit बुिƒपूवnक papas and  
+
+you should pardon me. One should avoid intentional sins completely. If not, there will be
+
+punishment for such sins committed intentionally unless one does ‡ायि¹§ ‡पि§ – which is  
+
+requesting pardon for intentional sins after committing them. All these are explained in detail in various Rahasya Granthas of our Acharyas.
+
+मा शुचः - शोकं मा कृथाः – Surrender unto ME and do not grieve after that. The sorrow or shoka is  
+
+with respect to final attainment which is being obstructed by sins. The main aspects of the first yojanaa can be summarized thus:
+
+1. सवnधमns means karmayoga, jnana yoga and bhakti yoga  
+2. पYर]याग means फलसØगकतृn]व]याग. Bhakti yoga has to be performed with saatvika tyaaga.  
+3. शरणं þज – means take refuge in Bhagavan thinking that HE is only the upaaya – upaaya  
+
+anusandhaana.
+
+4. सवnपापेÁय: - means all sins opposed to attainment of Bhagavan after starting Bhaktiyoga.  
+5. In Bhaktiyoga, पYर]याग and शरणवरण both are necessary. शरणवरण destroys the obstructions  
+and भि• achieves भगव]‡ािŠ through HIS दया.  
+6. मा शुच: - Before doing prapatti one should be worried, should have sorrow but after prapatti,  
+
+one should not have any sorrow because Bhagavat praapti will definitely happen as Bhagavan will take care of destroying all sins obstructing the attainment of the final goal. Destruction of papas means Bhagavan will withdraw his sankalpa of nigraha. Page 56 of 91 [[P57]] Now we can take up the explanations from Tatparya Chandrika for the second yojanaa. Bhashya is:
+
+सवnपापविनिमुn•ा]यथn-भगवि]‡यपु}ष-निवn]यn]वाद् भि•योग†य तदार·भविरोधिपापानाम् आनp]यात्  
+त]‡ायि¹§‘पैः धम¾ः पYरमितकालकृतैः तेषां दु†तरतया आ]मनो भि•योगार·भानहnताम् आलो¼य शोचतः अजुnन†य  
+शोकम् अपनुदन् Dीभगवान् उवाच - सवnधमाnन् पYर]य¨य माम् एकं शरणं þज इति ।  
+भि•योगार·भविरोUयनाgदकालसंचित-नानाविधानpतपापानुगुणान् त§]‡ायाि¹§‘पान् कृ¼!चाp ायण-कूLमाÚड-  
+वै¯ानर-‡ाजाप]य-þातपति-पविŸेिP-िŸवृदिãPोमाgदकान् नानाविधानpतान् ]वया पYरमितकालवÍतnना दुरनु‰ानान्  
+सवाnन् धमाnन् पYर]य¨य भि•योगार·भसिƒये माम् एकं परमका}णिकम् अनालोचितविशेषाशेषलोकशरÚयम्  
+आिDतवा]स¥यजलÀधं शरणं ‡प•†व । अहं ]वा सवnपापेÁयो यथोgदत†व‘पभ´]यार·भविरोधिÁयः सवÎÁयः पापेÁयो  
+मोiयिLयामि, मा शुचः ।  
+
+The first question is – why did Bhashyakarar give two interpretations to this sloka? Swamy Deshika justifies why Bhashyakarar has given a second explanation for this sloka. A question may arise here - after teaching the three yogas and also showing the superior one
+
+among them which is गु«तम साराथn - the most secret essential teaching of shastra, what is the  
+
+use of establishing that the same three yogas are to be performed contemplating as taught earlier itself ? This sloka is not teaching anything different. It was also told by Bhashyakarar at
+
+the beginning of Gita shastra itself, in the sloka ‘तमुवाच èषीकेश: ‡हसि•व भारत । सेनयो}भयोमnUये  
+सीदमानमिदं वच:’ (2-10), as ‘आ]मपरमा]मयाथा]·यत]‡ा#युपायभूतकमnयोग„ानयोगभि•योगगोचरम् – न ]वेवाहं  
+जातुनासमि]यारÁय, अहं ]वा सवnपापेÁयो मोiयििLय मा शुच: इ]येतदpतं वच उवाचे]यथn:’. Also here the words मा  
+शुच: is not to remove Arjuna’s shoka that arose due to अ†थान¸ेह and other reasons because that  
+shoka was dispelled completely earlier itself. So मा शुच: told here is similar to what was told as  
+‘माशुच: संपदं दैवीमभिजातोऽसि पाÚडव’ (16-5) where Arjuna had a doubt about his own nature and  
+Bhagavan gave him the assurance that he is born in noble clan and is endowed with दैवीस·पत्.  
+
+Like that here also it should be taken as to dispel the shoka that arose due to some reason
+
+other than what was told earlier. And Arjuna who is धाÍमnकाÓेसर and has sharp intellect cannot  
+grieve on account of not being able to decide which उपाय is important or being ignorant of the  
+
+nature of realities taught by the all-kowing Bhagavan. Arjuna has now the knowledge of the realities, that everything is subservient to Bhagavan and that Bhaktiyoga leads to attainment of Page 57 of 91 [[P58]] Bhagavan etc. It is also not due to doubting the fruit that is attained because that is told clearly
+
+as मामेवैLयसि.  
+
+Considering all these, this shoka addressed here should be due to the difficulty in adopting the
+
+उपाय that needs to be practiced for a long time without any break and that too with great  
+
+devotion. Or it could be due to the delay in attaining perfection of the means taught.
+
+Bhashyakarar says सवnपापविनिमुn•ा]यथn-भगवि]‡यपु}ष-निवn]यn]वाद् भि•योग†य. It is very scary when  
+
+we think of such qualification needed for Bhaktiyoga. So that is why Bhashyakarar gives an alternative explanation for this sloka. That Arjuna had sorrow thinking about the qualification needed and whether he can achieve it at all. This also shows that before surrendering unto Bhagavan one should have shoka while after surrendering there should be no shoka as the burden of protection would be on Bhagavan.
+
+Let us understand in little more detail the meaning of the words of sloka as per second योजना.  
+सवnधमाnन् – The various dharmas told in Shastra for destroying sins. Shruti says धमÎण पापमपनुदति  
+(महा ना.). The plural in धमाnन् and the word सवn indicate वैविUय and आनp]य of पापs and धमns both -  
+
+the variety as well as endlessness of sins as well as dharmas. The sins are also various and endless and in the same way there are variety of dharmas to get rid of them and dharmas are
+
+also countless. The word आgद in bhashya foud in अिãPोमाgदकान् – includes the various karma  
+yogas mentioned earlier as दैवमेवापरे य„म् and so on and also those not specifically mentioned  
+
+and it also includes Jnanayoga notes Swamy Deshikan. If one realizes it is impossible to to Jnanayoga which also destroys the sins obstructing start of Bhaktiyoga, one can surrender unto Bhagavan is the bhaava.
+
+सवnपापेÁय: - The word सवnपाप denotes all papas opposed to उपाय – उपायविरोधिपापs. It is said नराणां  
+iीणपापानां कृLणे भि•: ‡जायते (लघुविLणु†मृति) and विÒायुतेन गोविpदे नृणां भि•: निवायnते (वि.ध. 74-94) –  
+Dेयांसि ब$विÒानि – so it is very very difficult to get bhakti towards Bhagavan and all sins should  
+have been destroyed for bhakti to arise. So bhashya explains this as तदार·भ विरोधि पापानाम्  
+आनp]यात्.  
+सवnधमाnन् पYर]य¨य – The word धमn denotes ‡ायि¹§s that are very very difficult to perform. So in  
+this yojanaa, what is taught is giving up those praayashcittas – †व‘प]याग is what is told in  
+
+Page 58 of 91
+
+[[P59]] respect of ‡ायि¹§s here. By this the नि]यनैमिि§ककमns are not affected as they have to be  
+
+performed by all. But Swamy Deshikan notes here that even among nitya and naimittika karmas, those that are very difficult to perform may be included in this tyaaga. He says shaastra
+
+ordains what is possible to perform for one who is capable – श•. For अश•s there will not be any  
+
+defect if not able to perform – like in old age or when some one is sick and unable to do etc. And
+
+for one who is not capable of performing the मु»यक¥प – that is performing a rite in its proper full  
+form as enjoined, the अनुक¥प only becomes अनु‰ेय. For eg. For one who cannot perform ¸ान in  
+मु»यक¥प that is with proper good water and so on, other ways of performing snaana as enjoined  
+in shaastra are available – like मpŸ¸ान etc. It is said that माpŸं भौमं तथाãेयं वाय•ं gद•मेव च । वा}णं  
+मानसं चेति ¸ानं सŠविधं †मृतम् (योग या„व¥´य†मृति). So for one who is incapable of performing  
+snaana as ordained, य: †मरेत् पुÚडरीकाiं स वै बा«ाÁयpतर: शुचि: mere †मरणम् of Bhagavan gives the  
+same fruit it is said. But one should remember that it is only in case of अशि• – if it is just  
+impossible to follow the mukhya kalpa only and not for all. Same is true for दुLकरकमns. In the  
+same way, for those who are not capable of performing the praayashcittas, भगवत् ‡पदन is  
+ordained here. That is summarized by Swamy Deshika as अŸ दुLकरतया चिरकालसाUयतया  
+चा¥पशि•ना पYरमितकालवÍतnना च दुरनु‰ानानां धमाnणाम् अथnसिƒ एव ]यागो भगवदेकोपायतावरणविधे:  
+उपकाYर]वेन विधि¼छायया अनू•ते; यथा निgदUयासनोपकाYरतया राग‡ाŠे Dवणमनने ‘Dोत•ो मpत•:’ इति ।  
+For one who is अ¥पश•, विल·बाiम – and is filled with sorrow that he is not able to perform the  
+praayashcittas that are extremely difficult, Bhagavat sharanaagati is ordained here. So पYर]य¨य  
+is not a विधि here but anuvaada only. If it is vidhi that means one should perform the  
+
+praayashcitta and realize that it is not possible and then do sharanaagati. But that is not what is
+
+meant here. It should be understood as पYर]य¨य ि†थत: - having realized that it is impossible to do  
+
+praayashcittas, without worrying about even performing them, give them up completely and
+
+surrender unto Bhagavan. That is what is meant. It is like as told, इमं लोकं ‡ाÌय भज†व माम् – here  
+
+‘praapya’ is not vidhi. Else that would mean that one should accumulate punya-paapa etc and
+
+be born in this world and them do bhajana of Bhagavan. That is not what is told there but इमं  
+लोकं ‡ाÌय वतnमान: - one who has come to this world and present here, should worship Bhagavan  
+
+with bhakti. In the same way, ‘parityajya sthitah’ is the meaning in this yojanaa. Another
+
+example Swamy Deshikan shows here is Dोत•ो मpत•ो निgदUयासित•: - where Dवण, मनन are not  
+
+Page 59 of 91
+
+[[P60]] vidhis but useful for निgदUयासन. So one should realize firmly that it is impossible to perform  
+praayashcittas as papas are endless – तदार·भ विरोधि पापानाम् आनp]यात् – bhashyakarar says.  
+
+Another doubt may arise here – for one who is incapable, there is no need to prohibit performance of praayashcittas but for one who is capable of performing prayashcittas, how can
+
+Bhagavan say ‘give them up’ – does it not lead to शा¦वैयÑयn – shastra which ordains will become  
+futile. Swamy Deshika notes that it is needed for one who is श• only. It is like Brahmastra which  
+does not tolerate any other बpधs. If one is tied with Brahmastra and then is tied again with any  
+
+other bandha, brahmastra will get released. Bhagavat prapatti is like brahmastra. When that is needed, all other upaayas have to be given up and Bhagavan will be the Parama Upaaya. And this tyaaga is not opposed to performance of Nitya and naimittika karmas that are ordained
+
+through †वतpŸविधि vakyas. It is ike þीहीन् अवहिpत – the hull or husk of the grains are to be  
+
+removed before using it for havis and that is ordained. Here removing the husk is useful to prepare the grain for havis. Like that nitya and naimittika karmas which are also meant for achieving the same ultimate fruit of Bhakti Yoga for which Prapatti is done and so not opposed to tyaaga told here. Hence that is not included in tyaaga. And this tyaaga is not opposed to performance of Nitya and naimittika karmas that are ordained
+
+through †वतpŸविधि vakyas. And nitya and naimittika karmas which are also meant for achieving  
+
+the same ultimate fruit of Bhakti Yoga for which Prapatti is done are not opposed to tyaaga told here. Hence that is not included in tyaaga.
+
+Prapatti done here is anga prapatti – as an anga to Bhaktiyoga.
+
+शरणम् – The word शरण in this second explanation is उपायपर. As told उपाये गृहरिiŸो: शqद:  
+शरणमि]ययम् । वतnते सां‡तं ]वेष उपायाथ¾कवाचक: (अहि. 36-33) and also शरणं गृहरिiŸो}पाये च निग•ते  
+(नाम). That is explained in bhashya as परमका}णिकम् etc – Bhagavan who is qualified by  
+wonderful attributes such as का}Úय, वा]स¥य etc is thought of as the उपाय.  
+
+Page 60 of 91
+
+[[P61]] And एकम् means Bhagavan who is ever inseparably associated with Shridevi and all the  
+innumerable auspicious attributes and all that. एकम् is what stands against सवn told here in  
+सवnधमाnन्, सवnपापेÁयो मोiयिLयामि. HE is everything and HE only is capable of destroying all sins.  
+One Bhagavat prapatti will become सवn‡ायि¹§ is the meaning. It is said in विLव´सेनसंहिता –  
+अनpयसाUये †वाभीPे महावि¯ासपूवnकम् । तदेकोपायताया¼ञा ‡पि§¤शरणागति: (विLव).  
+अनालोचित-विशेष-अशेषशरÚयम् – Bhagavan does not expect any specific qualification of any nature.  
+
+Whoever surrenders unto HIM, HE protects. This is justified by so many instances and
+
+pramaanas. Shruti says ‘सवn†य ‡भुमीशानं सवn†य शरणं सुèत्’ (¯े. 3-17). In Ramayana, Vibhishana  
+says सवnलोक शरÚयाय (रा.यु. 17-14) for which Sri Rama’s response is विभीषणो वा सुÓीव यgद वा रावण:  
+†वयम् (रा.यु. 18-36). Also वधाहnमपि काकु]†थ: कृपया पयnपालयत् (रा.सु. 38-34). In अनालोचितविशेष, the  
+word विशेष includes जाति, गुण, वणn, वि•ा, वृ§, सं†कार, भूतभा•ुपकार and all that.  
+वा]स¥य – Sri Rama said दोषो य•पि त†य †यात् सतामेतदगÍहnतम् (रा.सु. 18-3). Taayar says विgदत: स हि  
+दमn„: शरणागतव]सल: (रा.सु. 21-19) – which shows Bhagavan does not see defects. वा]स¥य is दोष-  
+अनादर.  
+þज – The dhatu is þजति. And a ग]यथnकधातु is also „ानाथnक. So in the first योजना the meaning is  
+given as अनुसpधान („ानाथnक) and in the second योजना it is taken as ग]यथnक – as performing  
+sharanagati – surrendering itself in bhashya as ‡प•†व.  
+अहं ]वा – I who is सवn„ and सवnश• will protect you who is अ¥प„ and अ¥पश• is the bhaava.  
+मा शुच: - This is also known as चरम वा´य of the चरम øोक. Bhagavan is giving complete  
+
+assurance that Arjuna need not have any grief on account of thinking that it is impossible to be
+
+fit to start Bhaktiyoga as it would need getting rid of sins that are अनpत, दुLकर and cause विल·ब -  
+great delay. That is the shoka meant here. Swamy Deshikan says एकेन सुकरेण अविल·बेन  
+अशेषपापनिवृि§सिƒे: अनpतै: दुLकरै: विल·बकाYरभि: ‡]येकपापनिबहnणै: इदानì भि•योगार·भ अहnतासंपादन†य  
+अश´यतानिमि§शोकं मा कृथा इ]यथn:.  
+The ‡पि§ which is well established in भगव]शा¦s as capable of bestowing anything desired is  
+taught here for getting rid of all पापs that are obstructing the onset of Bhaktiyoga. It is said,  
+
+Page 61 of 91
+
+[[P62]] सुदुLकरेण शोचे•ो येन येन इP हेतुना । स स त†याहमेवेति चरमøोक सØÓह: ।. So there is no contradiction  
+
+between this and what is taught in Sharanagati Gadya.
+
+Swamy Deshikan makes here an important observation – he says that पिशाच, रिpतदेव, गुŠ, शØकर,  
+यादव‡काश, भा†कर, नारायणायn, य„†वामि and all such hundreds of commentators and our Acharyas  
+
+Bhagavad Yamunacharya, Bhashyakarar and others have accepted equally that Bhagavan is
+
+Supreme Reality and the परमधमn for all those who have no other refuge (अनpयशरणs) is to chose  
+
+HIM only as the refuge.
+
+Now that the final upadesha of Bhagavan is complete and shoka is dispelled – Charama shloka has been taught, Swamy Deshikan says we should again reflect on the teachings of all the adhyayas from the beginning till now. We shall take a quick look at some of the teachings of all the chapters.
+
+=======additional notes============= ============ Gita shaastra sangraha ================
+
+Chapter-1 - Dवणाधिकारी  
+'अ†थान-¸ेहका}Úयधमाnधमnधियाकुलम् । पाथ• ‡प•मुgð¤य शा¦ावतरणं कृतम् ।।  
+तŸाप¤यत् ि†थतान् पाथn: पितॄनथ पितामहान् । आचायाnन् मातान् ñातॄन् पुŸान् पौŸान् सखì†तथा ।  
+न च Dेयोऽनुप¤यामि ह]वा †वजनमाहवे, पापमेवाDयेद†मान् ह]वा, पतिpत पितरो «ेषां लुŠपिÚडोदकgvया:, अहो बत  
+मह]पापं कतु• •वसिता वयम्, finally says कापnÚय दोषोपहत†वभाव: पृ¼छामि ]वा धमnसंमूढचेता: । त¼!ेय: †यात्  
+निि¹तं ‹ूहि तpमे शिLय†तेऽहं शाधि मां ]वां ‡प•म् ।  
+When Bhashyakarar says शा¦ावतरणं कृतम् – if we get a doubt केन कृतम् ? he makes it very clear  
+that this was not told by •ास and others but by भगवता परमपु}षेण. These two words, show the  
+उभयलिØग]व and others which establish शा¦‡ामाÚय – the validity of the shastra is established as  
+
+the person who is teaching is untouched by defects and is an abode to innumerable auspicious
+
+qualities. अखिलहेय‡]यनीक]व, सकलक¥याणगुणाकर]व. And it is अUया]मशा¦  
+Chapter-2 - तpमोहशमनम्  
+
+Page 62 of 91
+
+[[P63]] नि]या]मासØगकमÎहागोचरा सां»ययोगधी: । िÔतीये ि†थतधील©या ‡ो•ा तpमोहशाpतये ॥  
+पYरहासवा´यं वदन् इव आ]मपरमा]मयाथा]·यत]‡ा#युपायभूतकमnयोग„ानयोगभि•योगगोचरम् 'न ]वेवाहं जातु नासम्'  
+(गीता 2-12) इ]यारÁय 'अहं ]वा सवnपापेÁयो मोiयिLयामि मा शुचः ।' (गीता 18-66) इ]येतदpतम् वचनम् उवाच  
+इ]यथnः ।  
+
+In second chapter Bhagavan starts to teach adhyaatma shaastra which is needed to dispel the shoka of Arjuna. He taught the nature of Jivatman in detail, told him to perform karmas without
+
+desire in fruits etc. The well known sloka कमnÚयेवाधिकार†ते मा फलेषु कदाचन, सम]वं योग उ¼यते etc and  
+teaches Arjuna the states of ि†थत‡„ता – ‡जहाति यदा कामान् सवाnन् पाथn मनोगतान् etc. The four states  
+of achieving ि†थत‡„ता is explained in a unique way as यतमान, •तिरेक, एकेिp य and वशीकार सं„ाs.  
+Realising the nature of आ]म†व‘प is necessary for realizing that Bhagavan is अpतरा]मा to all.  
+
+Bhagavan is only worshipped through all yogas is accepted by all Swamy Deshikan notes. Even samskarana of Vreehi such as ProkshaNa, avaghaata etc in yagas is taken as Bhagavad aaraadhana.
+
+Chapter-3 - कमnयोगकतn•]वम्  
+अस´]या लोकरiायै गुणेLवारोÌय कतृnताम् । सवÎ¯रे वा pय†यो•ा तृतीये कमnकायnता ॥  
+
+In the third chapter – the greatness of Karma Yoga was extolled. One should distinguish the Atman from body and realize the difference between them. For that the mind has to be pure – for which karmayoga has to be performed without any desire in fruits. The greatness of performing everything as Yajna was taught and anything performed as Yajna would not bind
+
+one was told य„ाथाnत् कमnणोऽpयŸ लोकोऽयं कमnबpधन:, य„शिPाशिन: सpतो मु¼यpते सवnि´¥बषै:. अकतृn]वानुसpधान  
+was taught and that one should attribute agency to Bhagavan – मयि सवाnणि कमाnणि सpय†य अUया]म  
+चेतसा । निराशी: निमnमो भू]वा युUय†व विगत¨वर:. ,  
+Arjuna asks - ‡कृÀतं यािpत भूतानि निÓह: Ãकं कYरLयति etc. Krishna says kaama and krodha are  
+
+responsible and one should control them. The summary of third chapter was told b
+
+Bhashyakarar as : †वक¢येना]मना कŸाn †वक¢यै¹ोपकरणै: †वाराधनैक‡योजनाय सवÎ¯र: †वयमेव †वकमाnणि  
+कारयति – that kind of saatvika tyaaga in all karmas is to be done was taught.  
+
+Page 63 of 91
+
+[[P64]] Chapter-4: - तदवाpतरभेद:  
+‡सØगात् †व†वभावोि•: कमnणोऽकमnताऽ†य च । भेदा „ान†य माहा]·यं चतुथाnUयाय उ¼यते.  
+The validity of Karmayoga (‡ामाणिक]व), „ानमिD]व – Karmayoga also including the  
+knowledge of Self, †व‘प – the nature of Karmayoga, वैविUय – the varieties of Karmayoga  
+and „ानांश‡ाधाpय – the importance given to the knowledge of Self in karmayoga and  
+भगवदवतारयाथा]·य – the knowledge of the nature of incarnations of Lord – जpम कमn च मे  
+gद•ं and so on.  
+
+In fourth – karma is Jnaanaakaara – one cannot be without doing karma for a second also. But
+
+while doing karma, one should think of Atma svarupa. कमnÚयकमn य: पशेत् अकमnणि च कमn य: etc.  
+Anusandhaana that everything is ‹Œा]मक was taught – ‹Œापnणं ‹Œहवि: ‹Œाãौ ‹Œणा $तम्। ‹Œैव  
+तेन गpत•ं ‹Œकमnसमाधिना – Here ‹Œैव means jivatman who is brahmaatmaka..etc.  
+
+A karmayogi does without desire in fruits etc and also contemplating on Atma svarupa all the time. Atma is pure, all these karmas are not related to the Atman and it is only because of association with body that all these are to be done and because of this shareera sambandha one has to be nitya naimittika karmas etc. were all taught. When karma is done like that it will
+
+lead to atma saakshaatkaara. Various karma yogas were told as •य„ा:, तपोय„ा:, †वाUयाय„ान  
+य„ा: and so on. One should approach an Acharya in proper way and learn was told तिÔिƒ  
+‡णिपातेन पYर‡&ेन सेवया.  
+Chapter-5: - तदpतगnत„ानविपाक:  
+कमnयोग†य सौकय• शै'यं का¹न तिÔधा: । ‹Œ„ान‡कार¹ पˆमाUयाय उ¼यते ॥  
+The word विधा: in तिÔधा: stands for some of the accessories to Karmayoga taught here. ‹Œ here  
+means ‹Œसमानाकारशुƒा]मविषय:, „ान stands for समदशnन‘प„ानविपाक, ‡कार is the ways in which a  
+
+Karmayogi practices which lead to such JnanaVipaka.
+
+Page 64 of 91
+
+[[P65]] Greatness of समदÍशn]व was taught – वि•ाविनयस·प•े ‹ाŒणे गवि हि†तनि .. पिÚडता: समदÍशnन: and so  
+on. The qualities which lead to such samadarshana was told न ‡èLयेत् ि‡यं ‡ाÌय नोिÔजेत्  
+‡ाÌयचाि‡यम् etc.  
+Chapter – 6: योगाÁयासविधि:  
+योगाÁयासविधि: योगी चतुधाn योगसाधनम् । योगसििƒ: †वयोग†य पार·यं ष‰ उ¼यते ॥ (गी.सं.10)  
+Bhashyakarar mentions योगाÁयासविधि as the main teaching of sixth chapter. In sangraha,  
+योगाÁयास विधि: is told first and since all other aspects mentioned such as four types of Yogis,  
+Yoga sadhanas such as अÁयास, वैराµय etc., Yoga siddhi (that is even for one who is योगñP there  
+is no ‡]यवाय or punishment and so on) and the greatness of †वयोग (svayoga is performance as  
+
+worship of Lord Vasudeva etc) mentioned and taught here are for that purpose only.
+
+The four stages of समदशnनविपाकvम was taught – first आ]म-आ]म सा·य – all are of the nature of  
+Jnaana and Ananda etc. Second stage is आ]म-परमा]मसा·य in the शुƒाव†था atman who is pure is  
+
+of similar nature as Paramatman is contemplated upon. In the third stage, Since all atmans are inseparably associated with Paramatman just as self is, all are equal – all are equal being
+
+attributes of Paramatman – अpतयाnमि ऐ´य and last stage is अस·बpधसा·य – no one is related to  
+
+atman – just as some one else’s son etc are not related one’s own are also not related – all
+
+relations ae औपाधिक due to karma. This is the highest level of samadarshana – asambandha  
+
+saamya – was taught.
+
+‡थमेन अUयायषकेन परम‡ाÌयभूत†य, - By this, the ultimate goal is not just realization of the nature of  
+the Individual Self is clear. The part of the Bhashya परम‡ाÌयभूत†य पर†य ‹Œणो निरव•†य  
+निखिलजगदेककारण†य सवn„†य सवnभूत†य स]यसंक¥प†य महाविभूतेः Dीमतो नारायण†य ‡ा#युपायभूतं तदुपासनं  
+व•ुम् – the subject of the मUयमषक - middle 6 chapters is summarized. Then the summary of first  
+6 chapters is summarized as तदØगभूतम् आ]म„ानपूवnक-कमाnनु‰ान-साUयं ‡ाŠुः ‡]यगा]मनो याथा]·यदशnनम्  
+उ•म्. So it is made clear that what is to be attained is not पYरशुƒजीवमाŸ but Jivatman who is  
+
+sheshabhuta to paramatman, who is inseparably associated with Paramatman, who has
+
+Paramatman as his atman etc. Because परम‡ाÌय is told in 8th chapter as मामुपे]य तु कौpतेय etc.  
+
+Page 65 of 91
+
+[[P66]] Chapter – 7 - ‡तिबुƒ‡ाधाpयम्  
+†वयाथा]·यं ‡कृ]या†य तिरोधि: शरणागति: । भ•भेद: ‡बुƒ†य DैLôं सŠम उ¼यते ।  
+तŸ सŠमे तावद् उपा†यभूत-परमपु}ष-†व‘पयाथा]·यं, ‡कृ]या ति§रोधानं, ति•वृ§ये भगव]‡पि§ः उपासकविधाभेदो,  
+„ानिनः DैLôं चो¼यते.  
+कारण]वम्, आधार]वं, सवnशरीरतया सवn‡कार]वेन सवnशqदवा¼य]वं, सवnनियpतृ]वं, सव¾¹ क¥याणगुणगणैः त†य एव  
+परतर]वं, - In the sloka एत•ोनीनि भूतानि (7-6) shows HIS कारण]व. म§: परतरं नाpयत् gकिˆदि†त धन+य ।  
+मयि सवnमिदं ‡ोतम् सूŸे मणिगणा इव (7-7) shows HIS आधार]व. Four slokas starting with रसोऽहमÌसु (7-8)  
+establish HIS सवnशqदवा¼य]व through सामानाधिकरÚय. म§ एवेति तान् वििƒ (7-12) shows HIS  
+सवnनियpतृ]व, म§: परतरं नाpयत् (7-7) and मामेÁय: परम•यम् (7-13) show HIS पर]व.  
+The sloka िŸभि: गुणमयै: भावै: (7-13) says that the body, senses etc are all composed of three  
+qualities of sattva, rajas and tamas. The prapatti told in मामेव ये ‡प•pते (7-14) is done by those  
+who have done meritorious deeds is told in चतुÍवnधा भजpते मां जना: सुकृतिन: (7-16). The greatness  
+of a Jnani is told in तेषां „ानी नि]ययु•: (7-17), ि‡यो हि „ानिनो]यथnम् अहं स च मम ि‡य:. Greatness of a  
+
+Jnaani was taught.
+
+Chapter -8 - िŸविधाधिकारवे•ोपादेयविभाग:  
+ऐ¯याniरयाथा]·य-भगवíरणाÍथnनाम् । वे•ोपादेयभावानाम् अPमे भेद उ¼यते ॥ (गी.सं.12).  
+What is to be known by all these bhaktas – अiरं ‹Œ परमं †वभावोUया]म उ¼यते etc – here अiर is  
+Jivatman who is pure in nature. What is उपादेय is thinking of the Paramatman in those respective  
+
+forms based on what they desire – whether wealth or kaivalya or bhagavan HIMSELF.
+
+Whatever they contemplate on they attain that. And also the अिpतम‡]यय etc were told for the  
+
+various bhaktas. Among them those who attain Bhagavan will not return to samsara was told –
+
+आ‹Œभुवना¥लोका: पुनरावÍतnनोऽजुnन । मामुपे]य तु कौpतेय पुनजnpम न वि•ते ।  
+Chapter – 9: - स‡कारको भि•योग:  
+
+Page 66 of 91
+
+[[P67]] †वमाहा]·यं मनुLय]वे पर]वं च महा]मनाम् । विशेषो नवमे योगो भि•‘प: ‡क¢Íतnत: ॥ गी.सं. 13 ॥  
+Four aspects are taught in the 9th chapter – †वमाहा]·य – greatness of Bhagavan Krishna, - मया  
+ततमिदं सवnम् जगद••मूÍतnना. मनुLय]वे पर]वम् – being Supreme while incarnating as a human also  
+and no one recognizes that HE is Bhagavan – अवजानिpत मां मूढा: मानुषì तनुमाि†थतम् । परं  
+भावमजानpतो ममा•यमनु§मम्. , महा]मनां विशेष: - the greatness of Jnanis was told – महा]मान†तु मां पाथn  
+दैवì ‡कृतिमािDता: । भजp]यनpयमनसो „ा]वा भूताgदम•यम् । and so on, अहं हि सवnय„ानां भो•ा च ‡भुरेव च,  
+पŸं पुLपं फलं तोयं..समोऽहं सवnभूतेषु .. य]करोषि यद&ासि यßुहोषि ददासि यत् । यत् तप†यसि कौpतेय त]कु}Lव  
+मदपnणम् ।, भि•‘प: योग: - nature of Bhaktiyoga was taught in the last sloka – मpमना भव मÊ•:.  
+Chapter 10 - गुणाविभू]यानp]यम्  
+†वक¥याणगुणानp]यं कृ]¸†वाधीनतामति: । भ´]यु]पि§विवृ£Uयथाn वि†तीणाn दशमोgदता ॥ (गी.सं.14).  
+Krishna says अहं सवn†य ‡भव: म§: सव• ‡वतnते.. that’s how my devotees worship ME HE says. Arjuna  
+asks Krishna that he wants to know Bhagavan’s guna and vibhuti etc in detail - वि†तरेण आ]मनो  
+योगं विभूÀतं च जनादnन । भूय: कथय तृिŠÍहn शृÚवतो नाि†त मेऽमृतम् । Krishna says ‡ाधाpयत: कु}Dे‰ ना†]यpतो  
+वि†तर†य मे ।. There is no end to my guna and vibhuti etc. Even I cannot tell that Bhagavan says.  
+Finally concludes न तदि†त विना य]†यात् मयाभूतं चराचरम् । Everything is HIS shareera HE says. य•त्  
+विभूतिमत् स‚वं DीमदूÍजnतमेव वा । त§देवावग¼छ ]वं मम तेज,ऽशस·भवम् ।.  
+Chapter-11: वै¯‘Ìयदशnनोपाय:  
+Then Arjuna saya Pुमि¼छामि ते ‘पमै¯रं पु}षो§म ।, मpयसे यgद त¼छ´यं मया Pुमिति ‡भो । If you think it  
+is possible for me to see, kindly reveal your vishvaroopa he prays. Finally says भ´]या ]वनpयया  
+श´य: अहमेवंविधोऽजुnन । „ातुं £Pुं च त‚वेन ‡वेPुं च परpतप. Other commentators say that vishvarupa is  
+
+only very important.
+
+Chapter-12 : भ´]यारोहvम:  
+भ•े: DैLôम् उपायोि•रश•†य आ]मनि‰ता । त]‡कारा†]वति‡ीति: भ•े: Ôादश उ¼यते ॥  
+
+Page 67 of 91 [[P68]] Arjuna asks – those who do upaasana of akshara and those who worship Bhagavan – among them who attains siddhi fastest? Arjuna does not ask Krishna about which yoga is superior because there is no doubt in that – one who worships Bhagavan is superior. So the question is about who attains siddhi fastest. That is how it is explained in our bhashya. Those who worship ME only attain fastest Bhagavan says.
+
+In 12th chapter a very important teaching is seen – regarding those who are incapable of
+
+performing karmayoga or jnana yoga but have great devotion. Krishna says मóयेव मन आध]†व मयि  
+बुÀƒं निवेशय – if one fixes his mind on Bhagavan (like alwars) then that becomes अØकुर for  
+bhaktiyoga. This is a very significant explanation in our bhashya. अथ चि§ं समाधातुं न श-ोऽसि मयि  
+ि†थरम् । अÁयासयोगेन ततो मामि¼छाŠुं धन+य ।. अÁयासेÌयसमथâऽसि म]कमnपरमो भव । - perform Bhagavan’s  
+
+kainkaryams – like offering flowers, cleaning temple or anything like that. That would also help in
+
+cleansing the mind and lead to devotion. अथैतदÌयश•ोऽसि..सवnकमnफल]यागं तत: कु} – these are all  
+अØकुर for Bhaktiyoga. And the qualities of a karmayogi were taught wonderfully as अÔेPा  
+सवnभूतानां मैŸ: क}ण एव च । निमnमो निरहØकार: समदु:खसुख: iमी । etc.  
+Chapter 13 - विशुƒiेŸ„वि„ानम्  
+देह†व‘पमा]मािŠ हेतुरा]म विशोधनम् । बpधहेतुÍवnवेक¹ Ÿयोदश उदीयnते (गी.सं. 17).  
+In the bhashya here it is said as देहा]मनो: †व‘पं देहयाथा]·य शोधनम्.  
+For the sloka iेŸ„ं चापि मां वििƒ Bhashyakarar gives very detailed explanation. One should know  
+
+the nature of deha told as kshetra, jivatma who is told as kshetrajna, the knower and
+
+Paramatman as different and distinct. The cause of bandha was told कारणं गुणसØगोऽ†य  
+सदस•ोनिजpमसु.  
+Chapter-14: - ŸैगुÚयविशोधनम्  
+गुणबpधविधा तेषां कतॄn]वं ति•वतnनम् । गतिŸय†वमूल]वं चतुदnश उदीयnते ।  
+
+Page 68 of 91 [[P69]] The nature and effects of the three Gunas was taught. One should attribute all acts to Guna was
+
+told नाpयं गुणेÁयं कताnरं यदा Pानुप¤यति and one should become गुणातीत was told मां च योऽ•भिचारेण  
+भि•योगेन सेवते । स गुणान् समती]यैतान् ‹Œभूयाय क¥पते । Here ‹Œभूयाय is atma saakshaatkaara.  
+Chapter-15: - पु}षो§मवैलiÚयम् – purushottamayoga is taught  
+अचििpमDात् विशुƒाí चेतनात् पु}षो§म: । •ापनात्-भरणात्-†वा·यात् अpय: पˆदशोgदत: ॥  
+Bhagavan starts teaching the svarupa of संसार comparing it to a tree – ऊUवnमूलमध¤शाखं अ¯]थं  
+‡ा$र•यम् etc and says one should cut it off completely with its roots through the sword of असØग  
+– detachment. असØगश¦ेण दृढेनछि‚वा. Jivatman is अंश of paramatman is told here ममैवांशो जीवलोके  
+जीवभूत: सनातन: and how a jivatman moves from birth to birth etc and that Bhagavan is अpतयाnमी in  
+everything was told – सवn†य चाहं ègद सि•विP: म§: †मृति: „ानमपोहनं च. Then the teaching that  
+Bhagavan is Purushottama and is different and distinct from all is seen. Ôाविमौ पु}षौ लोके  
+iर¹ाiर एव च । iर†सवाnणि भूतानि कूट†थोऽiर उ¼यते । उ§म: पु}ष†]वpय: परमा]मे]युदा/त: । यो  
+लोकŸयमावि¤य बिभÍतn अ•य ई¯र: । Bhashyakarar explains this •ापनात्-भरणात्-†वा·यात् अpय: .  
+Bhagavan says य†मात् iरमतीतोऽहं अiरादपि चो§म: । अतोऽि†म लोके वेदे च ‡थित: पु}षो§म:.  
+Chapter – 16 - शा¦व¤य]वम्  
+देवासुरविभागोि•पूÍवnका शा¦व¤यता । त‚वानु‰ानवि„ान†थेÙे षोडश उ¼यते ॥ गी.सं. 20 ॥  
+
+Whatever was taught should stay firmly in one’s mind and one should put it to practice is taught
+
+here. अनpतरम् उ•†य कृ]¸†य अथn†य †थेÙे शा¦व¤यतां व•ुं शा¦व¤य-तिÔपरीतयोः देवासुरसगnयोः विभागं  
+Dीभगवान् उवाच bhashyakarar says. Only with अनु‰ान , „ान becomes purposeful.  
+So शा¦व¤यतां is very important. Bhagavan says दैवी स·पिÔमोiाय निबpधायासुरी मता ।  
+By this, Bhagavan makes it clear that the knowledge of the nature of goal – ‡ाÌयत‚व„ान and the  
+nature of the means ‡ा#युपाय„ान are both वैदैकमूलम् – only to be known from shastra which is  
+Veda only. So Bhagavan says त†मात् शा¦ं ‡माणं ते कायाnकायn•वि†थतौ । „ा]वा शा¦विधानो•ं कमn  
+कतुnमिहाहnसि ।  
+
+Page 69 of 91
+
+[[P70]] Chapter 17 - शा¦ीयविवेचनम्  
+अशा¦मासुरं कृ]¸ं शा¦ीयं गुणत: पृथक् । लiणं शा¦सिƒ†य िŸधा सŠदशोgदतम् (गी.सं. 21).  
+The meaning of this sloka is explained in bhashya as इदानीम् अशा¦विहित†य आसुर]वेन अफल]वं,  
+शा¦विहित†य च गुणतः ŸैविUयं, शा¦सिƒ†य लiणं च उ¼यते. These were taught in 17th chapter.  
+
+Arjuna asks Krishna – those who have great shraddhaa but do not follow shastra, what do they
+
+attain – ये शा¦विधिमु]सृ¨य यजpते Dƒयािpवता: । तेषां नि‰ा तु का – whether it is saatvika, raajasa or  
+taamasa. Krishna says the three types apply to only anything शा¦ीय. Anything that is अशा¦ीय is  
+आसुर – even if performed with great shraddhaa it becomes asat only HE says.  
+The three types regarding everything taught in shastra is told as 0 त]सgदति निदÎशो ‹Œणि¦विध:  
+†मृत: । ‹ाŒणा†तेन वेदा¹ य„ा¹ विहिता: पुरा । - All karmas such as Yajna and others told in ‹Œ that  
+is वेद is associated with three words ओम्, तत्, सत्. How they get associated, for what purpose and  
+all that was taught. Om is used for all vaidika mantras. तत् is associated when one performs  
+karmas only for the purpose of moksha – without desiring any other fruit. सत् is for abhyudaya  
+
+and so on was taught. And anything performed without shraddhaa becomes ashaastra was told.
+
+Chapter 18 - सारोƒार:  
+ई¯रे कतृnता बुिƒ: स]वोपादेयताऽिpतमे । †वकमn पYरणाम¹ शा¦साराथn उ¼यते ॥  
+The 18th chapter is said to be teaching शा¦साराथn. The charama shloka is very important in this  
+
+and we studied that in detail. Swamy Deshikan makes an important observation at the end of
+
+the charama shloka vyakhyana : पिशाच-रिpतदेव-गुŠ-शØकर-यादव‡काश-भा†कर-नारायणायn-  
+य„†वामि‡भृतिभि: †वं†वं मतमाि†थतै: पर¤शतै: भाLयकृिÊ: अ†मि]सƒाpततीथnकरै¹ भगव•ामुनाचायn-  
+भाLयकाराgदभि: अविगीतपYरगृहीतोऽयमŸ साराथn: - भगवानेव परं त‚वम्, अनpयशरणै: यथाधिकारं तदेकाDयणं  
+परमधमn: इति ।  
+
+Page 70 of 91 [[P71]] Thus we can see that the entire shastra is about adhyaatma – and nothing else is taught here.
+
+त‚व, हित and पु}षाथn are taught – the nature of realities, the means and final goal which is  
+
+liberation – all these are taught in detail. Now the next part of the shastra is going to start.
+
+Normally in any shastra, the first part is called अथाnनुशासन भाग – where the nature of realities etc  
+is taught. The tattva jnaana is taught first in any shastra. Then ि†थरीकरणभाग comes – making the  
+
+student understand the teachings firmly. Whatever was taught should stay firmly and clearly in
+
+the mind of the student. Finally the स·‡दायविभाग comes – how to protect the sacred knowledge  
+
+and transmit the knowledge further. This is the traditional way we see in many works of our Acharyas.
+
+In Gita Shastra also first 12 chapters are अथाnनुशासनभाग where the nature of entities are taught in  
+
+detail and then in the next 6 chapters Bhagavan taught in more detail some of the aspects
+
+taught earlier and also whatever was left out and then now in order to establish the स·‡दाय, after  
+
+imparting the knowledge of realities, means and the goal to Arjuna very firmly, Bhagavan is teaching certain duties to Arjuna in order to protect the sampradaaya and tells who are all unfit to receive this secret knowledge. Later Bhagavan also tells who all are fit to receive this upadesha.
 </details>
 </details>
 
@@ -1380,6 +2255,260 @@ Expiatory rites can be taken here as what is meant by Dharma, Completely forsake
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/66_sarvadharmAnparit.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+("मन्-मना भव" इति श्लोकेन)  
+(सर्व-)कर्म-योग-निष्ठायाः परमं रहस्यम् ईश्वर-शरणताम्  
+उपसंहृत्याथेदानीं  
+कर्म-योग-निष्ठा-फलं सम्यग्-दर्शनं  
+सर्व-वेदान्त-सारं विहितं  
+वक्तव्यम् इत्य् आह -- **सर्व-धर्मान् इति** इति।
+
+॥18.66॥ -- **सर्व-धर्मान्** सर्वे च ते धर्माश् च सर्व-धर्माः  
+तान् -- धर्म-शब्देन अत्र अधर्मो ऽपि गृह्यते;  
+नैष्कर्म्यस्य विवक्षितत्वात्; 
+
+> नाविरतो दुश्चरितात् (क0 उ₀ 1।2।24) 
+
+> त्यज धर्ममधर्मं च (महा0 शान्ति0 329।40) 
+
+इत्यादि-श्रुति-स्मृतिभ्यः -- सर्व-धर्मान् **परित्यज्य**  
+संन्य् अस्य सर्व-कर्माणि इत्य् एतत्। 
+__
+**माम् एकं** सर्वात्मानं समं सर्व-भूत-स्थितम्  
+ईश्वरम् अच्युतं गर्भ-जन्म-जरा-मरण-वर्जितम्  
+
+"अहम् एव" +इत्य् एवं  
+**शरणं व्रज;**  
+"न मत्तो ऽन्यद् अस्ती"त्य् अवधारय - इत्य् अर्थः। 
+
+**अहं त्वा** त्वाम् एवं निश्चितबुद्धिं **सर्वपापेभ्यः** सर्व-धर्माधर्म-बन्धन-रूपेभ्यः **मोक्षयिष्यामि**  
+स्वात्मभाव-प्रकाशी-करणेन।  
+उक्तं च नाशयाम्य् आत्म-भावस्थो ज्ञान-दीपेन भास्वता (गीता 10।11) इति।  
+अतः **मा शुचः** शोकं मा कार्षीः इत्य् अर्थः॥  
+  
+अस्मिन् गीताशास्त्रे परम-निःश्रेयस-साधनं निश्चितं किं ज्ञानम्; कर्म वा; आहोस्वित् उभयम् इति।  
+कुतः संशयः -  
+यज् ज्ञात्वाम् ऋतम् अश्नुते (गीता 13।12)  
+ततो मां तत्त्वतो ज्ञात्वा विशते तद् अनन्तरम् (गीता 18।55)  
+इत्यादीनि वाक्यानि केवलाज् ज्ञानात् निःश्रेयसप्राप्तिं दर्शयन्ति।  
+कर्मण्येवाधिकारस् ते (गीता 2।47) कुरु कर्मैव (गीता 4।15) इत्य्-एवमादीनि,  
+कर्मणाम् अवश्य-कर्तव्यतां दर्शयन्ति।  
+एवं ज्ञान-कर्मणोः कर्तव्यत्वोपदेशात् समुच्चितयोर् अपि निःश्रेयस-हेतुत्वं स्यात् इति भवेत् संशयः कस्यचित्।  
+किं पुनर् अत्र मीमांसाफलम् ननु एतद् एव --  
+एषाम् अन्यतम् अस्य परम-निःश्रेयस-साधनत्वावधारणम्  
+अतः विस्तीर्णतरं मीमांस्यम् एतत्॥  
+
+आत्म-ज्ञानस्य तु केवल्य निःश्रेयस-हेतुत्वम्;  
+भेद-प्रत्ययं-निवर्तकत्वेन कैवल्य-फलावसानत्वात्।  
+क्रिया-कारक-फल-भेद-बुद्धिः अविद्यया आत्मनि नित्य-प्रवृत्ता -- 
+
+> मम कर्म; अहं कर्तामुष्मै फलायेदं कर्म करिष्यामि 
+
+इति इयम् अविद्या अनादि-काल-प्रवृत्ता।  
+
+अस्या अविद्यायाः निवर्तकम्;  
+
+> अयम् अहम् अस्मि केवलो ऽकर्ता अक्रियो ऽफलः  
+न मत्तोऽन्योऽस्ति कश्चित्  
+
+इत्य्-एवं-रूपम् आत्म-विषयं ज्ञानम् उत्पद्यमानम्;  
+कर्म-प्रवृत्ति-हेतु-भूतायाः भेद-बुद्धेः निवर्तकत्वात्।  
+तुशब्दः पक्ष-व्यावृत्त्य्-अर्थः -- न केवलेभ्यः कर्मभ्यः;  
+न च ज्ञान-कर्मभ्यां समुच्चिताभ्यां निःश्रेयस-प्राप्तिः  
+इति पक्ष-द्वयं निवर्तयति।  
+अकार्यत्वाच् च निःश्रेयसस्य कर्म-साधनत्वानुपपत्तिः।  
+
+न हि नित्यं वस्तु कर्मणा ज्ञानेन वा क्रियते।  
+
+केवलं ज्ञानम् अपि अनर्थकं तर्हि न;  
+अविद्या-निवर्तकत्वे सति दृष्ट-कैवल्य-फलावसानत्वात्।  
+अविद्या-तमो-निवर्तकस्य ज्ञानस्य दृष्टं कैवल्य-फलावसानत्वम्।  
+रज्ज्वादि-विषये सर्पाद्यज्ञान-तमो-निवर्तक-प्रदीप-प्रकाश-फलवत्।  
+विनिवृत्त–सर्पादि-विकल्परज्जुकैवल्यावसानं हि प्रकाश-फलम् तथा ज्ञानम्।  
+दृष्टार्थानां च च्छिदिक्रियाग्निमन्थनादीनां व्यापृत-कर्त्रादि-कारकाणां द्वैधीभावाग्नि-दर्शनादि-फलात् अन्य-फले कर्मान्तरे वा व्यापारानुपपत्तिः  
+यथा; तथा दृष्टार्थायां ज्ञान-निष्ठाक्रियायां व्यापृतस्य ज्ञात्रादि-कारकस्य आत्म-कैवल्य-फलात् कर्मान्तरे प्रवृत्तिः अनुपपन्ना इति न ज्ञान-निष्ठा कर्म-सहिता उपपद्यते।  
+भुज्य्-अग्निहोत्रादि-क्रियावत् स्यात् इति चेत्; न कैवल्य-फले ज्ञाने क्रिया-फलार्थित्वानुपपत्तेः।  
+कैवल्य-फले हि ज्ञाने प्राप्ते; सर्वतः-संप्लुतोदक-फले कूप-तटाकादि-क्रिया-फलार्थित्वाभाववत्; फलान्तरे तत्-साधन-भूतायां वा क्रियायाम् अर्थित्वानुपपत्तिः।  
+न हि राज्य-प्राप्ति-फले कर्मणि व्यापृतस्य क्षेत्र-मात्र-प्राप्ति-फले व्यापारः उपपद्यते; तद् विषयं वा अर्थित्वम्।  
+तस्मात् न कर्मणो ऽस्ति निःश्रेयस-साधनत्वम्।  
+न च ज्ञान-कर्मणोः समुच्चितयोः।  
+नापि ज्ञानस्य कैवल्य-फलस्य कर्मसाहाय्यापेक्षा;  
+अविद्यानिवर्तकत्वेन विरोधात्।  
+न हि तमः तमसः निवर्तकम्।  
+अतः केवलम् एव ज्ञानं निःश्रेयस-साधनम् इति।  
+न नित्याकरणे प्रत्यवाय-प्राप्तेः; कैवल्यस्य च नित्यत्वात्।  
+यत् तावत् केवलाज्ज्ञानात् कैवल्य-प्राप्तिः  
+इत्य् एतत्; तत् असत् यतः नित्यानां कर्मणां श्रुत्युक्तानाम् अकरणे प्रत्यवायः  
+नरकादि-प्राप्ति-लक्षणः स्यात्।  
+ननु एवं तर्हि कर्मभ्यो मोक्षो नास्ति इति अनिर्मोक्ष एव।  
+नैष दोषः नित्यत्वात् मोक्षस्य।  
+
+नित्यानां कर्मणाम् अनुष्ठानात् प्रत्यवायस्य अप्राप्तिः; प्रतिषिद्धस्य च अकरणात् अनिष्ट-शरीरानुपपत्तिः;  
+काम्यानां च वर्जनात् इष्ट-शरीरानुपपत्तिः;  
+वर्तमान-शरीरारम्भकस्य च कर्मणः फलोपभोग-क्षये पतिते अस्मिन् शरीरे  
+देहान्तरोत्पत्तौ च कारणाभावात्  
+आत्मनः रागादीनां च अकरणे  
+स्वरूपावस्थानम् एव कैवल्यम्  
+इति अयत्न-सिद्धं कैवल्यम् इति।
+
+अतिक्रान्तानेक-जन्मान्तर-कृतस्य स्वर्ग-नरकादि-प्राप्ति-फलस्य अनारब्ध-कार्यस्य उपभोगानुपपत्तेः क्षयाभावः इति चेत्;  
+न नित्य-कर्मानुष्ठानायास-दुःखोपभोगस्य तत्-फलोपभोगत्वोपपत्तेः।  
+प्रायश्चित्तवद् वा पूर्वोपात्त-दुरित-क्षयार्थं नित्यं कर्म।  
+आरब्धानां च कर्मणाम् उपभोगेनैव क्षीणत्वात् अपूर्वाणां च कर्मणाम् अनारम्भे अयत्न-सिद्धं कैवल्यम् इति।  
+
+न तम् एव विदित्वातिमृत्युम् एति नान्यः पन्था विद्यते ऽयनाय (श्वे0 उ₀ 3।8) इति विद्याया अन्यः पन्थाः मोक्षाय न विद्यते  
+इति श्रुतेः; चर्मवद् आकाश-वेष्टना-संभववत् अविदुषः  
+मोक्षा-संभवश्रुतेः; ज्ञानात् कैवल्यम् आप्नोति इति च पुराण-स्मृतेः अनारब्ध-फलानां पुण्यानां कर्मणां क्षयानुपपत्तेश् च।  
+यथा पूर्वोपात्तानां दुरितानाम् अनारब्ध-फलानां संभवः;  
+तथा पुण्यानाम् अनारब्ध-फलानां स्यात् संभवः।  
+तेषां च देहान्तरम् अकृत्वा क्षयानुपपत्तौ मोक्षानुपपत्तिः।  
+धर्माधर्म-हेतूनां च राग-द्वेष-मोहानाम् अन्यत्र आत्म-ज्ञानात् उच्छेदानुपपत्तेः  
+धर्माधर्मोच्छेदानुपपत्तिः।  
+नित्यानां च कर्मणां पुण्य-फलत्व-श्रुतेः; वर्णा आश्रमाश् च स्व-कर्म-निष्ठाः (आ0 स्मृ0 2।2।2।3) इत्यादि-स्मृतेश् च कर्म-क्षयानुपपत्तिः॥  
+ये तु आहुः -- नित्यानि कर्माणि दुःख-रूपत्वात् पूर्व-कृत–दुरित-कर्मणां फलम् एव; न तु तेषां स्व-रूप–व्यतिरेकेण अन्यत् फलम् अस्ति; अश्रुतत्वात्; जीवनादि-निमित्ते च विधानात् इति।  
+न; अप्रवृत्तानां कर्मणां फल-दानासंभवात् दुःख-फल-विशेषानुपपत्तिश् च स्यात्।  
+यद् उक्तं पूर्व-जन्म-कृत-दुरितानां कर्मणां फलं  
+नित्य-कर्मानुष्ठानायास-दुःखं भुज्यत इति; तद् असत्।  
+न हि मरण-काले फल-दानाय अनङ्कुरी-भूतस्य कर्मणः फलम् अन्य-कर्मारब्धे जन्मनि उपभुज्यते इति उपपत्तिः।  
+अन्यथा स्वर्ग-फलोपभोगाय अग्निहोत्रादि-कर्मा-रब्धे जन्मनि  
+नरक-कर्म-फलोपभोगानुपपत्तिः न स्यात्।  
+तस्य दुरितस्य दुःख-विशेष-फलत्वानुपपत्तेश् च -- अनेकेषु हि दुरितेषु संभवत्सु भिन्न-दुःख-साधन-फलेषु  
+नित्य-कर्मानुष्ठानायास-दुःख-मात्र-फलेषु कल्प्यमानेषु  
+द्वन्द्व-रोगादि-बाधनं निर्निमित्तं न हि शक्यते कल्पयितुम्; नित्य-कर्मानुष्ठानायास-दुःखम् एव  
+पूर्वोपात्त-दुरित-फलं न शिरसा पाषाण-वहनादि-दुःखम् इति।  
+अप्रकृतं च इदम् उच्यते -- नित्य-कर्मानुष्ठानायास-दुःखं  
+पूर्व-कृत-दुरित-कर्म-फलम् इति।  
+कथम् अप्रसूत-फलस्य हि पूर्व-कृत-दुरितस्य क्षयः न उपपद्यत इति प्रकृतम्।  
+तत्र प्रसूत-फलस्य कर्मणः फलं नित्य-कर्मानुष्ठानायास-दुःखम् आह भवान्; न अप्रसूत-फलस्येति।  
+अथ सर्वम् एव पूर्व-कृतं दुरितं प्रसूत-फलम् एव इति मन्यते भवान्; ततः नित्य-कर्मानुष्ठानायास-दुःखम् एव फलम् इति विशेषणम् अयुक्तम्।  
+नित्य-कर्म-विध्य्-आनर्थक्य-प्रसङ्गश् च; उपभोगेनैव  
+प्रसूत-फलस्य दुरित-कर्मणः क्षयोपपत्तेः।  
+किं च; श्रुतस्य नित्यस्य कर्मणः दुःखं चेत् फलम्; नित्य-कर्मानुष्ठानायासाद् एव  
+तत् दृश्यते व्यायामादिवत् तत् अन्यस्य इति कल्पनानुपपत्तिः।  
+जीवनादि-निमित्ते च विधानात्; नित्यानां कर्मणां प्रायश्चित्तवत्; पूर्व-कृत-दुरित-फलत्वानुपपत्तिः।  
+यस्मिन् पाप-कर्मणि निमित्ते यत् विहितं प्रायश्चित्तम् न तु तस्य पापस्य तत् फलम्।  
+अथ तस्यैव पापस्य निमित्तस्य प्रायश्चित्त-दुःखं फलम्; जीवनादि-निमित्ते ऽपि नित्य-कर्मानुष्ठानायास-दुःखं  
+जीवनादि-निमित्तस्यैव फलं प्रसज्येत;  
+नित्य-प्रायश्चित्तयोः नैमित्तिकत्वाविशेषात्।  
+किं च अन्यत -- नित्यस्य काम्यस्य च अग्निहोत्रादेः अनुष्ठानायास-दुःखस्य तुल्यत्वात्  
+नित्यानुष्ठानायास-दुःखम् एव पूर्व-कृत-दुरितस्य फलम्; न तु काम्यानुष्ठानायास-दुःखम् इति विशेषो नास्तीति  
+तद् अपि पूर्व-कृत-दुरित-फलं प्रसज्येत।  
+तथा च सति नित्यानां फलाश्रवणात् तद् विधानान् यथानुपपत्तेश् च नित्यानुष्ठानाया-सदुःखं पूर्व-कृत-दुरित-फलम् इति अर्था-पत्ति-कल्पना च अनुपपन्ना; एवं विधानान् यथानुपपत्तेः अनुष्ठानायास-दुःख-व्यतिरिक्त-फलत्वानुमानाच् च नित्यानाम्।  
+विरोधाच् च विरुद्धं च इदम् उच्यते -- नित्य-कर्मणि अनुष्ठीयमाने  
+अन्यस्य कर्मणः फलं भुज्यते इति अभ्युपगम्यमाने  
+स एव उपभोगः नित्यस्य कर्मणः फलम् इति; नित्यस्य कर्मणः फलाभाव इति च विरुद्धम् उच्यते।  
+किं च; काम्याग्निहोत्रादौ अनुष्ठीयमाने  
+नित्यम् अपि अग्निहोत्रादि तन्त्रेणैव अनुष्ठितं भवतीति  
+तद् आयास-दुःखेनैव काम्याग्निहोत्रादि-फलम् उपक्षीणं स्यात्; तत्-तन्त्रत्वात्।  
+अथ काम्याग्निहोत्रादि-फलम् अन्यद् एव स्वर्गादि; तद् अनुष्ठानायास-दुःखम् अपि भिन्नं प्रसज्येत।  
+न च तद् अस्ति; दृष्ट-विरोधात् न हि काम्यानुष्ठानायास-दुःखात् केवल-नित्यानुष्ठानायास-दुःखं भिन्नं दृश्यते।  
+किं च अन्यत् -- अविहितमप्रतिषिद्धं च कर्म  
+तत्-काल-फलम्; न तु शास्त्र-चोदितं प्रतिषिद्धं वा तत्-काल-फलं भवेत्।  
+तदा स्वर्गादिष्वपि अदृष्ट-फलाशासने उद्यमो न स्यात् -- अग्निहोत्रादीनाम् एव  
+कर्मस्व-रूपाविशेषे अनुष्ठानायास-दुःख-मात्रेण उपक्षयः नित्यानाम् स्वर्गादि-महा-फलत्वं काम्यानाम्; अङ्गेतिकर्तव्यताद्य्-आधिक्ये तु असति; फल-कामित्वमात्रेणेति न शक्यं कव्यापितुं।  
+तस्माच् च न नित्यानां कर्मणाम् अदृष्ट-फलाभावः कदाचिद् अपि उपपद्यते।  
+अतश् च अविद्या-पूर्वकस्य कर्मणः विद्यैव  
+शुभस्य अशुभस्य वा क्षय-कारणम् अशेषतः; न नित्य-कर्मानुष्ठानम्।  
+अविद्याकाम-बीजं हि सर्वम् एव कर्म।  
+तथा च उपपादितमविद्वद् विषयं कर्म; विद्वद्-विषया च सर्व-कर्म-संन्यास-पूर्विका  
+ज्ञान-निष्ठा -- उभौ तौ न विजानीतः (गीता 2।19) वेदाविनाशिनं नित्यम् (गीता 2।21) ज्ञान-योगेन साङ्ख्यानां कर्मयोगेन योगिनाम् (गीता 3।3) अज्ञानां कर्म-सङ्गिनाम् (गीता 3।26) तत्त्ववित्तु महा-बाहो৷৷৷৷ गुणा गुणेषु वर्तन्ते इति मत्वा न सज्जते (गीता 3।28) सर्व-कर्माणि मनसा संन्यस्यास् ते (गीता 5।13) नैव किञ्चित् करोमीति युक्तो मन्येत तत्त्व-वित् ; अर्थात् अज्ञः करोमि  
+इति आरुरुक्षोः कर्म कारणम्; आरूढस्य योगस्थस्य शम एव कारणम् उदाराः  
+त्रयो ऽपि अज्ञाः; ज्ञानी त्वात्मैव मे मतम् (गीता 7।18) अज्ञाः कर्मिणः गतागतं काम-कामाः लभन्ते अनन्याश् चिन्तयन्तो मां नित्य-युक्ताः यथोक्तम् आत्मानम् आकाश-कल्पम् उपासते  
+ददामि बुद्धि-योगं तं येन मामुपयान्ति ते (गीता 10।10); अर्थात् न कर्मिणः अज्ञाः उपयान्ति।  
+भगवत्-कर्मकारिणः ये युक्ततमा अपि कर्मिणः अज्ञाः; ते उत्तरोत्तर-हीन-फल-त्यागावसान-साधनाः अनिर्देश्याक्षरोपासकास् तु अद्वेष्टा सर्व-भूतानाम् (गीता 12।13) इति आध्याय-परिसमाप्ति उक्त-साधनाः क्षेत्राध्यायाद्य्-अध्याय-त्रयोक्त-ज्ञान-साधनाश् च।  
+अधिष्ठानादि-पञ्चक–हेतुक-सर्व-कर्म-संन्यासिनां आत्मैकत्वा-कर्तृत्व-ज्ञानवतां परस्यां ज्ञान-निष्ठायां वर्तमानानां भगवत्-तत्त्व-विदाम्  
+  
+अनिष्टादि-कर्म-फल-त्रयं परमहंस-परिव्राजकानाम् एव लब्ध-भगवत्स्व-रूपात्मैकत्व-शरणानां न भवति भवत्य् एव अन्येषाम् अज्ञानां कर्मिणाम-संन्यासिनाम् इत्य् एषः गीता-शास्त्रोक्त-कर्तव्यार्थस्य विभागः॥  
+  
+अविद्या-पूर्वकत्वं सर्वस्य कर्मणः असिद्धम् इति चेत्; न ब्रह्म-हत्यादिवत्।  
+यद्यपि शास्त्रावगतं नित्यं कर्म; तथापि अविद्यावत एव भवति।  
+यथा प्रतिषेध-शास्त्रावगतम् अपि ब्रह्म-हत्यादि-लक्षणं कर्म  
+अनर्थ-कारणम् अविद्या-कामादि-दोषवतः भवति; अन्यथा प्रवृत्त्य्-अनुपपत्तेः; तथा नित्य-नैमित्तिक-काम्यान्य् अपीति।  
+देह-व्यतिरिक्तात्मनि अज्ञाते प्रवृत्तिः नित्यादिकर्मसु अनुपपन्ना इति चेत्; न चलनात्मकस्य कर्मणः अनात्म-कर्तृकस्य अहं करोमि इति प्रवृत्ति-दर्शनात्।  
+देहादि-संघाते अहं-प्रत्ययः गौणः; न मिथ्या इति चेत्; न तत्-कार्येष्व् अपि गौणत्वोपपत्तेः।  
+आत्मीये देहादि-संघाते अहं-प्रत्ययः गौणः यथा आत्मीये पुत्रे आत्मा वै पुत्र-नामासि (तै0 सं0 2।11) इति; लोके च मम प्राण एव अयं गौः इति; तद्वत्।  
+नैवायं मिथ्याप्रत्ययः।  
+मिथ्याप्रत्ययस्तु स्थाणु-पुरुषयोः अगृह्यमाण-विशेषयोः।  
+न गौण-प्रत्ययस्य मुख्य-कार्यार्थता; अधिकरण-स्तुत्य्-अर्थत्वात् लुप्तोपमा-शब्देन।  
+यथा सिंहो देवदत्तः अग्निर्माणवकः इति सिंह इव अग्निर् इव  
+क्रौर्य-पैङ्गल्यादि-सामान्य-वत्त्वात् देवदत्तमाणवकाधिकरण-स्तुत्य्-अर्थम् एव; न तु सिंहकार्यम् अग्नि-कार्यं वा गौण-शब्द-प्रत्यय-निमित्तं किञ्चित् साध्यते मिथ्याप्रत्यय-कार्यं तु अनर्थम् अनुभवति इति।  
+गौण-प्रत्यय-विषयं जानाति नैष सिंहः देवदत्तः; तथा नायम् अग्निर्माणवकः इति।  
+तथा गौणेन देहादि-संघातेन आत्मना कृतं कर्म  
+न मुख्येन अहं-प्रत्यय-विषयेण आत्मना कृतं स्यात्।  
+न हि गौण-सिंहाग्निभ्यां कृतं कर्म मुख्य-सिंहाग्निभ्यां कृतं स्यात्।  
+न च क्रौर्येण पैङ्गल्येन वा मुख्य-सिंहाग्न्योः कार्यं किञ्चित् क्रियते; स्तुत्य्-अर्थत्वेन उपक्षीणत्वात्।  
+स्तूयमानौ च जानीतः न अहं सिंहः न अहम् अग्निः  
+इति न हि सिंहस्य कर्म मम अग्नेश् च इति।  
+तथा न संघातस्य कर्म मम मुख्यस्य आत्मनः  
+इति प्रत्ययः युक्ततरः स्यात् न पुनः अहं कर्ता मम कर्म इति।  
+यच् च आहुः आत्मीयैः स्मृतीच्छा-प्रयत्नैः कर्म-हेतुभिर् आत्मा  
+कर्म करोति इति; न तेषां मिथ्या-प्रत्यय-पूर्वकत्वात्।  
+मिथ्या-प्रत्यय-निमित्तेष्टानिष्टानुभूत-क्रिया-फल-जनित-संस्कार-पूर्वकाः हि स्मृतीच्छा-प्रयत्नादयः।  
+यथा अस्मिन् जन्मनि देहादि-संघाताभिमानराग-द्वेषादि-कृतौ धर्माधर्मौ तत्-फलानुभवश् च; तथा अतीते अतीततरे ऽपि जन्मनि इति अनादिर्  
+अविद्या-कृतः संसारः अतीतो ऽनागतश् च अनुमेयः।
+
+ततश् च सर्व-कर्म-संन्यास-सहित-ज्ञान-निष्ठायाम् आत्यन्तिकः संसारोपरम इति सिद्धम्।  
+अविद्यात्मकत्वाच् च देहाभिमानस्य; तन्-निवृत्तौ  
+देहानुपपत्तेः संसारानुपपत्तिः।  
+देहादि-संघाते आत्माभिमानः अविद्यात्मकः।  
+न हि लोके गवादिभ्योऽन्योऽहम्; मत्तश्चान्ये गवादयः इति जानन् तान् अहम् इति मन्यते कश्चित्।  
+अजानंस्तु स्थाणौ पुरुष-विज्ञानवत् अविवेकतः  
+देहादि-संघाते कुर्यात् अहम् इति प्रत्ययम्; न विवेकतः जानन्।  
+यस् तु आत्मा वै पुत्र नामासि (तै. सं. 2।11) इति पुत्रे  
+अहं-प्रत्ययः; स तु जन्य-जनक-संबन्ध-निमित्तः गौणः।  
+गौणेन च आत्मना भोजनादिवत् परमार्थ-कार्यं न शक्यते कर्तुम्; गौण-सिंहाग्निभ्यां मुख्य-सिंहाग्नि-कार्यवत्॥  
+अदृष्ट-विषय-चोदना-प्रामाण्यात् आत्म-कर्तव्यं गौणैः देहेन्द्रियात्मभिः क्रियत एव इति चेत्; न अविद्या-कृतात्मत्वात्तेषाम्।  
+न च गौणाः आत्मानः देहन्द्रियादयः किं तर्हि मिथ्या प्रत्ययेनैव अनात्मानः सन्तः  
+आत्मत्वमापाद्यन्ते; तद् भावे भावात्; तद् अभावे च अभावात्।  
+अविवेकिनां हि अज्ञान-काले बालानां दृश्यते दीर्घो ऽहम् गौरो ऽहम् इति देहादि-संघाते अहं-प्रत्ययः।  
+न तु विवेकिनाम् अन्यो ऽहं देहादि-संघातात् इति जानतां तत्-काले देहादि-संघाते अहं-प्रत्ययः भवति।  
+तस्मात् मिथ्या-प्रत्ययाभावे अभावात् तत्-कृत एव; न गौणः।  
+पृथग्-गृह्यमाण-विशेष-सामान्ययोर् हि सिंह-देवदत्तयोः अग्निमाणवकयोर् वा गौणः प्रत्ययः शब्द-प्रयोगो वा स्यात्; न अगृह्यमाण-विशेष-सामान्ययोः।  
+यत् तु उक्तम् श्रुति-प्रामाण्यात् इति; तत् न तत्-प्रामाण्यस्य अदृष्ट-विषयत्वात्।  
+प्रत्यक्षादि-प्रमाणानुपलब्धे हि विषये  
+अग्निहोत्रादि-साध्य-साधन-संबन्धे श्रुतेः प्रामाण्यम्; न प्रत्यक्षादि-विषये; अदृष्ट-दर्शनार्थ-विषयत्वात् प्रामाण्यस्य।  
+तस्मात् न दृष्ट-मिथ्या-ज्ञान-निमित्तस्य अहं-प्रत्ययस्य देहादि-संघाते गौणत्वं कल्पयितुं शक्यम्।  
+न हि श्रुति-शतम् अपि शीतो ऽग्निरप्रकाशो वा इति ब्रुवत् प्रामाण्यम् उपैति।  
+यदि ब्रूयात् शीतो ऽग्निरप्रकाशो वा इति; तथापि अर्थान्तरं श्रुतेः विवक्षितं,कल्प्यम्; प्रामाण्यान्यथानुपपत्तेः;  
+न तु प्रमाणान्तर-विरुद्धं स्व-वचन-विरुद्धं वा।  
+कर्मणः मिथ्या-प्रत्ययवत् कर्तृकत्वात् कर्तुरभावे श्रुतेर् अप्रामाण्यम् इति चेत्; न ब्रह्म-विद्यायामर्थवत्त्वोपपत्तेः॥  
+कर्म-विधि-श्रुति-वत् ब्रह्म-विद्या-विधि-श्रुतेर् अपि अप्रामाण्य-प्रसङ्ग इति चेत्; न बाधक-प्रत्ययानुपपत्तेः।  
+यथा ब्रह्म-विद्या-विधि-श्रुत्या आत्मनि अवगते  
+देहादि-संघाते अहं-प्रत्ययः बाध्यते; तथा आत्मन्येव आत्मावगतिः न कदाचित् केन चित् कथंचिद् अपि बाधितुं शक्या;  
+फला-व्यतिरेकाद् अवगतेः; यथा अग्निः उष्णः प्रकाशश् च इति।  
+न च एवं कर्म-विधि-श्रुतेरप्रामाण्यम्; पूर्व-पूर्व-प्रवृत्ति-निरोधेन उत्तरोत्तरापूर्व-प्रवृत्ति-जननस्य प्रत्यग्-आत्माभिमुख्येन प्रवृत्त्य्-उत्पादनार्थत्वात्।  
+मिथ्यात्वे ऽपि उपायस्य उपेय-सत्यतया सत्यत्वम् एव स्यात्; यथा अर्थ-वादानां विधि-शेषाणाम् लोके ऽपि बालोन्मत्तादीनां पयआदौ पाययितव्ये चूडावर्धनादि-वचनम्।  
+प्रकारान्तर-स्थानां च साक्षाद् एव वा प्रामाण्यं सिद्धम्; प्राग् आत्म-ज्ञानात् देहाभिमान-निमित्त-प्रत्यक्षादि-प्रामाण्यवत्।  
+यत् तु मन्यसे -- स्वयमव्याप्रियमाणो ऽपि आत्मा संनिधि-मात्रेण करोति; तद् एव मुख्यं कर्तृत्वम् आत्मनः यथा राजा  
+युध्यमानेषु योधेषु युध्यत इति प्रसिद्धं स्वयम् अयुध्यमानो ऽपि संनिधानाद् एव जितः पराजितश् चेति;  
+तथा सेनापतिः वाचैव करोति क्रिया-फल-संबन्धश् च राज्ञः सेनापतेश् च दृष्टः।  
+यथा च ऋत्विक् कर्म यजमानस्य; तथा देहादीनां कर्म आत्म-कृतं स्यात्; फलस्य आत्म-गामित्वात्।  
+यथा च भ्रामकस्य लोह-भ्रामयितृत्वात् अव्यापृतस्यैव मुख्यम् एव कर्तृत्वम्; तथा च आत्मनः इति।  
+तत् असत् अकुर्वतः कारकत्व-प्रसङ्गात्।  
+कारकम् अनेक-प्रकारम् इति चेत्; न राज-प्रभृतीनां मुख्यस्यापि कर्तृत्वस्य दर्शनात्।  
+राजा तावत् स्व-व्यापारेणापि युध्यते योधानां च योधयितृत्वे  
+धन-दाने च मुख्यम् एव कर्तृत्वम्; तथा जय-पराजय-फलोपभोगे।  
+यजमानस्यापि प्रधान-त्यागे दक्षिणादाने च मुख्यम् एव कर्तृत्वम्।  
+तस्मात् अव्यापृतस्य कर्तृत्वोपचारो यः; सः गौणः इति अवगम्यते।  
+यदि मुख्यं कर्तृत्वं स्व-व्यापार-लक्षणं नोपलभ्यते  
+राजयजमान-प्रभृतीनाम्; तदा संनिधिमात्रेणापि कर्तृत्वं मुख्यं परिकल्प्येत यथा भ्रामकस्य लोह-भ्रामणेन;  
+न तथा राजयजमानादीनां स्व-व्यापार नोपलभ्यते।  
+तस्मात् संनिधि-मात्रेण कर्तृत्वं गौणम् एव।  
+तथा च सति तत्-फल-संबन्धो ऽपि गौण एव स्यात्।  
+न गौणेन मुख्यं कार्यं निर्वर्त्यते।  
+तस्मात् असद् एव एतत् गीयते देहादीनां व्यापारेण अव्यापृतः  
+आत्मा कर्ता भोक्ता च स्यात् इति।  
+भ्रान्ति-निमित्तं तु सर्वम् उपपद्यते; यथा स्वप्ने मायायां च एवम्।  
+न च देहाद्य्-आत्म-प्रत्यय-भ्रान्ति-संतान-विच्छेदेषु  
+सुषुप्ति-समाध्यादिषु कर्तृत्व-भोक्तृत्वाद्य्-अनर्थः उपलभ्यते।  
+तस्मात् भ्रान्ति-प्रत्यय-निमित्तः एव अयं संसार-भ्रमः;  
+न तु परमार्थः इति सम्यग्-दर्शनात् अत्यन्त एवोपरम इति सिद्धम्॥  
+सर्वं गीताशास्त्रार्थमुपसंहृत्य अस्मिन्नध्याये; विशेषतश् च अन्ते; इह शास्त्रार्थ-दार्ढ्याय संक्षेपतः उपसंहारं कृत्वा;  
+अथ इदानीं शास्त्र-संप्रदाय-विधिम् आह --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ("मन्-मना भव" इति श्लोकेन)  
@@ -2356,226 +3485,366 @@ that, the Lord states the rules for handing down the Scripture:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.66॥ एवं नमनयजनभजनमननक्रमेण साङ्ख्यनिष्ठा उक्ता या पूर्वं
-ध्यानेनात्मनि पश्यन्तीत्यनेन श्लोकेन दर्शिता। इदानींअन्ये त्वेवमजानन्तः
-श्रुत्वान्येभ्य उपासते। तेऽपि चातितरन्त्येव मृत्युं श्रुतिपरायणाः इति
-केवलोपास्तिनिष्ठा योगाख्योक्ता तामाह -- **सर्वेति।** सर्वेषां
-वर्णानामाश्रमाणां देहेन्द्रियबुद्धीनां च धर्मानग्निहोत्रादीन्
-सुखदुःखादींश्च त्यक्त्वा मामेकं सर्वेश्वरं सर्वशक्तिं सोपाधिं निरुपाधिं
-वाऽखण्डैकरसमानन्दघनं परमात्मानम्। शरणं शृणाति
-हिनस्त्यविद्यादीन्क्लेशादीन् शरणमाश्रयः परायणं गच्छ प्राप्नुहि। मदेकशरणो
-भवेत्यर्थः। अत्र अन्नं भुक्त्वैव तृप्यति नतु जलमात्रं
-पीत्वेतिवद्धेतुत्वं क्त्वाप्रत्ययार्थः। सर्वधर्मपरित्यागेन मां शरणं
-व्रजेत्यर्थः। यथोक्तम्अनात्मदर्शनेनैव परात्मानमुपास्महे इति। एतस्य
-भगवच्छरणीकरणस्य फलमाह -- **अहंत्वेति।** अहं प्रत्यगात्मा
-सूर्याद्यन्तर्यामी नारायणः सकलपाप्मविनिर्मुक्तः सम्यग्ज्ञातः सन् त्वा
-त्वां सर्वपापेभ्यः संचितक्रियमाणेभ्यो गोत्रवधादिजेभ्यो मोक्षयिष्यामि। मा
-शुचः शोकं माकार्षीः। तथाहि। तत्त्वज्ञानफलं पापास्पर्शः शोकतरणं च
-सर्वश्रुतिस्मृतिप्रसिद्धम्। आदित्यान्तर्वर्तिनं नारायणं प्रकृत्य
-च्छान्दोग्ये श्रूयतेस एष सर्वेभ्यः पाप्मभ्य उदित उदेति ह वै सर्वेभ्यः
-पाप्मभ्यो य एवं वेदतरति शोकमात्मवित्तत्र को मोहः कः शोक एकत्वमनुपश्यतः
-इति। उदितः ऊर्ध्वमितो गतः पापान्युत्क्रम्य गतो,निष्पाप इति
-श्रुतिपदार्थः। वर्णाश्रमधर्मसंन्यासपूर्वकं षष्ठाध्यायेनोक्तेन योगेन
-देहादीनां धर्मांश्च त्यक्त्वा निर्विकल्पमात्मानं साक्षात्कुर्वतो न
-कर्मलेप इत्यर्थः।
+॥18.66॥ एवं नमन-यजन-भजनम् अनन-क्रमेण साङ्ख्य-निष्ठा उक्ता या पूर्वं
+ध्यानेनात्मनि पश्यन्तीत्यनेन श्लोकेन दर्शिता।  
+इदानींअन्ये त्वेवमजानन्तः
+श्रुत्वान्येभ्य उपासते।  
+ते ऽपि चातितरन्त्य् एव मृत्युं श्रुति-परायणाः इति
+केवलोपास्ति-निष्ठा योगाख्योक्ता तामाह -- **सर्वेति।** सर्वेषां
+वर्णानाम् आश्रमाणां देहेन्द्रिय-बुद्धीनां च धर्मानग्निहोत्रादीन्
+सुख-दुःखादींश्च त्यक्त्वा माम् एकं सर्वेश्वरं सर्वशक्तिं सोपाधिं निरुपाधिं
+वाऽखण्डैकर-समानन्द-घनं परमात्मानम्।  
+शरणं शृणाति
+हि नस्त्यविद्यादीन् क्लेशादीन् शरणम् आश्रयः परायणं गच्छ प्राप्नुहि।  
+मद्-एक-शरणो
+भवेत्य् अर्थः।  
+अत्र अन्नं भुक्त्वैव तृप्यति न तु जल-मात्रं
+पीत्वेतिवद्धेतुत्वं क्त्वाप्रत्ययार्थः।  
+सर्व-धर्म-परित्यागेन मां शरणं
+व्रजेत्यर्थः।  
+यथोक्तम्अनात्मदर्शनेनैव परात्मानमुपास्महे इति।  
+एतस्य
+भगवच्छरणी-करणस्य फलम् आह -- **अहंत्वेति।** अहं प्रत्यग्-आत्मा
+सूर्याद्य्-अन्तर्यामी नारायणः सकलपाप्मविनिर्मुक्तः सम्यग्-ज्ञातः सन् त्वा
+त्वां सर्व-पापेभ्यः संचित-क्रियमाणेभ्यो गोत्रवधादिजेभ्यो मोक्षयिष्यामि।  
+मा
+शुचः शोकं माकार्षीः।  
+तथाहि।  
+तत्त्व-ज्ञान-फलं पापास्पर्शः शोकतरणं च
+सर्व-श्रुति-स्मृति-प्रसिद्धम्।  
+आदित्यान्तर्-वर्तिनं नारायणं प्रकृत्य
+च्छान्दोग्ये श्रूयते स एष सर्वेभ्यः पाप्मभ्य उदित उदेति ह वै सर्वेभ्यः
+पाप्मभ्यो य एवं वेदतरति शोकम् आत्म-वित्तत्र को मोहः कः शोक एकत्वमनुपश्यतः
+इति।  
+उदितः ऊर्ध्वम् इतो गतः पापान्युत्क्रम्य गतो,निष्पाप इति
+श्रुति-पदार्थः।  
+वर्णाश्रम-धर्म-संन्यास-पूर्वकं षष्ठाध्यायेनोक्तेन योगेन
+देहादीनां धर्मांश् च त्यक्त्वा निर्विकल्पम् आत्मानं साक्षात्-कुर्वतो न
+कर्मलेप इत्य् अर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.66॥ परमेश्वरयजनात्मकं कर्मयोगं तन्निष्ठायाः परमरहस्यं
-ईश्वरशरणतालक्षणं भक्तियोगं चोपसंहृत्याथेदानीमुभयफलभूतं सम्यग्दर्शनं
-सर्ववेदान्तप्रतिपादितं तत्रतत्र विस्तरेम प्रोक्तमुपसंहरति -- सर्वधर्मान्
-सर्वे च ते धर्माश्च सर्वधर्माः तान्। धर्मशब्देनात्राधर्मोऽपि गृह्यते।
+॥18.66॥ परमेश्वर-यजनात्मकं कर्मयोगं तन्-निष्ठायाः परम-रहस्यं
+ईश्वर-शरणता-लक्षणं भक्ति-योगं चोपसंहृत्याथेदानीमुभय-फल-भूतं सम्यग्-दर्शनं
+सर्व-वेदान्त-प्रतिपादितं तत्र-तत्र विस्तरेम  
+प्रोक्तमुपसंहरति -- सर्व-धर्मान्
+सर्वे च ते धर्माश् च सर्व-धर्माः तान्।  
+धर्म-शब्देनात्राधर्मो ऽपि गृह्यते।
 नैष्कर्म्यस्य विवक्षिकत्वात्नाविरतो दुश्चरितान्नाशान्तो नासमाहितः।
-नाशान्तमानसो वापि पज्ञानेनैनमाप्नुयात्त्यज धर्ममधर्मं च
-इत्यादिश्रुतिस्मृतिभ्यः सर्वधर्मान् सर्वाणि कर्माणि परित्यज्य संन्यस्य
-मामेकं सर्वात्मानं समं सर्वभूतस्थमीश्वरमच्युतं
-गर्भजन्मजरावर्जितमहमेवैतादृशः परमात्मैत्येवमेकं शरणं व्रज। न
-मत्तोऽन्यदस्तीत्यवधारयेत्यर्थः। अहं त्वामेवं निश्चितबुद्धिं सर्वपापेभ्यः
-सर्वेभ्यो धर्माधर्मबन्धनरुपेभ्यो मोक्षयिष्यामि स्वात्मभावप्रकाशकरणेन।
-उक्तंच दशमेनाशयाम्यात्मभावस्थो ज्ञानादीपेन भास्वता इति। अतो मा शुचः शोकं
-माकार्षीरित्यर्थः। यत्तु कश्चित्प्रललापस्वकर्मणा तमभ्यर्च्य सिद्धिं
-विन्दति मानवः इत्यत्र कर्मनिष्ठा कर्मसंन्यासपर्यन्तोपसंहृताततो मां
-तत्त्वतो ज्ञात्वा विशते तदनन्तरम्
-इत्यत्र,संन्यासपूर्वकश्रवणादिपरिपाकसहितज्ञाननिष्ठोपसंहृता। अधुना
-तुईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठतितमेव शरणं गच्छ सर्वभावेन इति
-यदुक्तं तद्विवृण्वन् भगवद्भक्तिनिष्ठामुभयसाधनत्वादुभयफलभूतत्वाच्चान्ते
-उपसंहरति -- सर्वधर्मोनिति। सर्वान्वर्णाश्रमादिधर्मानविद्यमानान्
-विद्यमानान्वा परित्यज्य शरणत्वेनानादृत्य मामीश्वरमेकमद्वितीयं
-सर्वधर्माणामधिष्ठातारं फलदातारं च शरणं व्रज। धर्माः सन्तु न सन्तु वा कुं
-तैरन्यमापेक्षैः। भगवदनुग्रहादेव अन्यनिरपेक्षादहं कृतार्थो भविष्यामिति
-निश्चयेन परमानन्दधनमूर्तिमनन्तं श्रीवासुदेवमेव भगवन्तमनुक्षणभावनया
-भजस्व। इदमेव परमं तत्त्वं नातोऽधिकमस्तीति विचारपूर्वकेण प्रेमप्रकर्षेण
-सर्वानात्मचिन्ताशून्यया मनोवृत्त्या तैलधारावदनविच्छिन्नया सततं
-चिन्तयेत्यर्थः। अत्र मामेकं शरणं व्रजेति सर्वशरणतापरित्यागे लब्धे
-सर्वधर्मान्परित्यज्येति निषेधानुवादस्तत्कार्यकारितालाभाव। यज्ञायज्ञीये
-साम्निऐरं कृत्वाद्गेयम् इत्यत्रन गिरागिरेति ब्रूयात् इचिवत् तथाच ममैव
-सर्वधर्मकारित्वान्मदेकशरणस्य नास्ति धर्मापेक्षेत्यर्थः। एतेनेदमपास्तम्।
-सर्वधर्मान्परित्यज्येत्युक्तेनाधर्माणां परित्यागो न लभ्यतेऽतो धर्मपदं
-कर्मपरमिति। न ह्यत्र कर्मत्यागो विधीयतेऽपितु विद्यमानेऽपि कर्मणि
-तत्रानादरेण भगवदेकशरणतामात्रं ब्रह्मचारिगृहस्थावानप्रस्थभिक्षूणां
-साधारण्येन विधीयते। तत्र सर्वधर्मान्परित्यज्येति तेषां स्वधर्मादरसंभवेन
-तन्निवारणार्थे अधर्मे चानर्थफले कस्याप्यादरामावात् त्यागवचनमनर्थकमेव
-शास्त्रान्तरप्राप्तत्वाच्च तस्मात्सर्वधर्मान्परित्यज्येत्यनुवादएव
-सर्वेषां तच्छास्त्राणां परमरहस्यमीश्वरशरणतैवेति तत्रैव परिसमाप्तिर्भगवता
-कृता। तामन्तरेण संन्यासस्यापि स्वफलापर्यवसायित्वात् अर्जुनं च क्षत्रियं
-संन्यासनधिकारिणंप्रति संन्यासोपदेशायोगात्। अर्जुनव्याजेनान्यस्योपदेशे तु
+नाशान्त-मानसो वापि पज्ञानेनैनम् आप्नुयात् त्यज धर्ममधर्मं च
+इत्यादि-श्रुति-स्मृतिभ्यः सर्व-धर्मान् सर्वाणि कर्माणि परित्यज्य संन्य् अस्य
+मामेकं सर्वात्मानं समं सर्व-भूत-स्थमीश्वरमच्युतं
+गर्भ-जन्म-जरावर्जितम् अहम् एव  
+एतादृशः परमात्मैत्येवमेकं शरणं व्रज।  
+न
+मत्तो ऽन्यदस्तीत्यवधारयेत्यर्थः।  
+अहं त्वामेवं निश्चितबुद्धिं सर्वपापेभ्यः
+सर्वेभ्यो धर्माधर्म-बन्धनरुपेभ्यो मोक्षयिष्यामि  
+स्वात्मभाव-प्रकाश-करणेन।
+उक्तंच दशमेनाशयाम्य् आत्मभावस्थो ज्ञानादीपेन भास्वता इति।  
+अतो मा शुचः शोकं
+माकार्षीर् इत्यर्थः।  
+यत् तु कश्चित् प्रललापस्व-कर्मणा तम् अभ्यर्च्य सिद्धिं
+विन्दति मानवः इत्य्-अत्र कर्म-निष्ठा कर्म-संन्यासपर्यन्तोपसंहृताततो मां
+तत्त्वतो ज्ञात्वा विशते तद् अनन्तरम्
+इत्य्-अत्र,संन्यास-पूर्वक-श्रवणादि-परिपाक-सहित-ज्ञान-निष्ठोपसंहृता।  
+अधुना
+तु ईश्वरः सर्व-भूतानां हृद्-देशे ऽर्जुन तिष्ठतितम् एव शरणं गच्छ सर्व-भावेन इति
+यद् उक्तं तद् विवृण्वन् भगवद्-भक्ति-निष्ठाम् उभय-साधनत्वाद् उभय-फल-भूतत्वाच्चान्ते
+उपसंहरति -- सर्वधर्मोनिति।  
+सर्वान् वर्णाश्रमादि-धर्मान-विद्यमानान्
+विद्यमानान् वा परित्यज्य शरणत्वेन  
+अनादृत्य माम् ईश्वरम् एकम् अद्वितीयं
+सर्व-धर्माणाम् अधिष्ठातारं फलदातारं च शरणं व्रज।  
+धर्माः सन्तु न सन्तु वा कुं
+तैरन्यमापेक्षैः।  
+भगवद्-अनुग्रहाद् एव अन्य-निरपेक्षाद् अहं कृतार्थो भविष्याम् इति
+निश्चयेन परम् आनन्दधनमूर्तिमनन्तं श्री-वासुदेवम् एव भगवन्तम् अनुक्षण-भावनया
+भजस्व।  
+इदम् एव परमं तत्त्वं नातोऽधिकमस्तीति विचार-पूर्वकेण प्रेम-प्रकर्षेण
+सर्वानात्म-चिन्ताशून्यया मनो-वृत्त्या  
+तैल-धारावद् अनविच्छिन्नया सततं
+चिन्तयेत्यर्थः।  
+अत्र मामेकं शरणं व्रजेति सर्वशरणतापरित्यागे लब्धे
+सर्व-धर्मान् परित्यज्येति निषेधानुवादस् तत्-कार्य-कारितालाभाव।  
+यज्ञायज्ञीये
+साम्निऐरं कृत्वाद् गेयम् इत्य्-अत्र न गिरागिरेति ब्रूयात् इचिवत् तथाच ममैव
+सर्व-धर्म-कारित्वान् मदेक-शरणस्य नास्ति धर्मापेक्षेत्यर्थः।  
+एतेनेदम् अपास्तम्।
+सर्व-धर्मान् परित्यज्येत्युक्तेनाधर्माणां परित्यागो न लभ्यते ऽतो धर्म-पदं
+कर्म-परम् इति।  
+न ह्यत्र कर्मत्यागो विधीयते ऽपितु विद्यमाने ऽपि कर्मणि
+तत्रानादरेण भगवद्-एक-शरणता-मात्रं ब्रह्मचारिगृहस्थावानप्रस्थ-भिक्षूणां
+साधारण्येन विधीयते।  
+तत्र सर्व-धर्मान् परित्यज्येति तेषां स्व-धर्मादर-संभवेन
+तन्-निवारणार्थे अधर्मे चानर्थ-फले कस्याप्यादरामावात् त्याग-वचनम् अनर्थकम् एव
+शास्त्रान्तर-प्राप्तत्वाच् च तस्मात्  
+सर्व-धर्मान् परित्यज्येत्यनुवादएव
+सर्वेषां तच्छास्त्राणां परम-रहस्यम्  
+ईश्वर-शरणतैवेति तत्रैव परिसमाप्तिर् भगवता
+कृता।  
+तामन्तरेण संन्यासस्यापि स्व-फला-पर्यवसायित्वात् अर्जुनं च क्षत्रियं
+संन्यासनधिकारिणंप्रति संन्यासोपदेशायोगात्।  
+अर्जुन-व्याजेनान्यस्योपदेशे तु
 वक्ष्यामि ते हितं त्वा मोक्षयिष्यासि सर्वपापेभ्यस्त्वं माशुचः
-इत्युपक्रमोपसंहारौ न स्याताम्। तस्मात्संन्यासधर्मेष्वप्यनादरेण
-भगवदेकशरणतामात्रे तात्पर्यं भगवतः। यस्मात्त्वं मदेकशरणः।
-सर्वधर्मानादरेणातोऽहं सर्वकार्यकारित्वात्त्वां सर्वपापेभ्यो
-बन्धुवधादिनिमित्तेभ्यः संसारहेतुभ्यो मोक्षयिष्यामि प्रायश्चित्तं
-विनैवधर्मेण पापमपनुदति इतिश्रुतेर्धर्मस्थानीयत्वाच्च मम। अतो माशुचः
-युद्धे प्रवृत्तस्य मम बन्धुवधादिनिमित्तप्रत्यवायात्कथं निस्तारः स्यादिति
-शोकं माकार्षीरित्यादि तन्नादर्तव्यम्। श्रीमतां सर्वज्ञानां
-भगवदात्मत्वात्; भगवदभिप्रायविदां भगवतां
-भाष्यकृतामभिप्रायापरिज्ञानविजृम्भितत्वात्। तथाहि
-सप्तदशाध्यायान्तगीताशास्त्रार्थोपसंहारत्मकेऽस्मिन्नध्याये प्रतिपादितेन
-कर्मादिना एतदध्यायन्तसमस्तशास्त्रोपसंहारो नोपपद्यते। नहिस्वकर्मणा
-तमभ्यर्च्य सिद्धिं विन्दति मानवः इत्यत्र कर्मनिष्टानिरुपणस्य
-समाप्तिर्द्दश्यतेसर्वकर्माण्यपि सदा कुर्वाणो मद्य्वपाश्रयः। चेतसा
-सर्वकर्माणि मयि संन्यस्य मत्परः इत्युक्तत्वात्तस्मात्तत्रतत्र
-प्रतिपादितं कर्मयोगं भक्तियोगं ज्ञानं चास्मिन्नध्याये संग्रहेणोपपाद्य
-सर्वशास्त्रन्त उपसंहरतीत्येवयुक्तम्। अन्यथाबुद्धियोगमुपाश्रित्य मच्चितः
-मततं भव। मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तारिष्यसि इत्यत्र भक्तियोग
-उपसंहृत इत्यपि कुतो न स्यात्। तस्मात्कर्मयोगादिप्रतिपादनपरिसमाप्तावेव
-यथासंभवं उपसंहारवर्णनं युक्तं नतु यत्रकुत्रचित्। तेषां सततयुक्तानां भजतां
-प्रीतिपूर्वकम्। तदामि बुद्धियोगं तं येन मामुपयान्ति ते। नहि ज्ञानेन
-सदृशं पवित्रमिह विद्यते। इदं तु ते गुह्यतमंनैष्कर्म्यसिद्धिं परमां
-सन्यासंनाधिगच्छति इत्यादिना प्रतिपादितायाः समस्तवेदान्ततात्पर्यभूतायाः
-कर्मयोगभक्तियोगफलभूतायाः संन्यासपूर्वकायाः ज्ञाननिष्ठाया उपसंहारस्य
-शास्त्रान्ते कर्तव्यत्वावश्यकत्वेन सर्वधर्मान्परित्यज्येत्यनेन
-सर्वकर्मसंन्यासस्य स्पष्टतया प्रतीयमानत्वेन च तादृशज्ञाननिष्ठोपसंहारस्य
-युक्ततामभिप्रतेयाचार्यैः सैवास्मिन्श्लोक उपसंहृता। ईश्वराभिप्राय
-ईश्वरेणैव ज्ञायते नतु वराकैरस्मदादिभि। विष्णुशिवयोरेकात्मत्वं
-परमात्मत्वं च श्रुतिस्मृतीतिहासपुराणादिसिद्धम्। तमेव शरणं गच्छेत्यस्य
-विवरणमनेन क्रियत इत्यपि न। असंदिग्धार्थस्य संदिग्धार्थेन विवरणायोगात्।
-सर्वधर्मान्परित्यजयेति तु तत्रतत्रार्जुनं निमित्तीकृत्य
-संन्यासपूर्वकज्ञाननिष्ठाप्रतिपादनमिवार्जनस्य
-क्षत्रियत्वादुक्तसंन्यासद्वारा ज्ञाननिष्ठायामनधिकारेऽपि तु
+इत्य् उपक्रमोपसंहारौ न स्याताम्।  
+तस्मात् संन्यास-धर्मेष्व् अप्य् अनादरेण
+भगवद्-एक-शरणता-मात्रे तात्पर्यं भगवतः।  
+यस्मात्त्वं मद्-एक-शरणः।
+सर्वधर्मानादरेणातोऽहं सर्व-कार्य-कारित्वात्त्वां सर्व-पापेभ्यो
+बन्धुवधादि-निमित्तेभ्यः संसार-हेतुभ्यो मोक्षयिष्यामि प्रायश्चित्तं
+विनैव धर्मेण पापम् अपनुदति इति श्रुतेर् धर्म-स्थानीयत्वाच् च मम।  
+अतो माशुचः
+युद्धे प्रवृत्तस्य मम बन्धुवधादि-निमित्त-प्रत्यवायात् कथं निस्तारः स्याद् इति
+शोकं माकार्षीर् इत्यादि तन्नादर्तव्यम्।  
+श्रीमतां सर्व-ज्ञानां
+भगवद्-आत्मत्वात्; भगवद्-अभिप्राय-विदां भगवतां
+भाष्य-कृतामभिप्रायापरिज्ञान-विजृम्भितत्वात्।  
+तथाहि
+सप्त-दशाध्यायान्तगीताशास्त्रार्थोपसंहारत्मके ऽस्मिन्नध्याये प्रतिपादितेन
+कर्मादिना एतद् अध्यायन्त-समस्त-शास्त्रोपसंहारो नोपपद्यते।  
+नहिस्वकर्मणा
+तम् अभ्यर्च्य सिद्धिं विन्दति मानवः इत्य्-अत्र कर्मनिष्टानिरुपणस्य
+समाप्तिर्द्दश्यते सर्व-कर्माण्य् अपि सदा कुर्वाणो मद्य्वपाश्रयः।  
+चेतसा
+सर्व-कर्माणि मयि संन्य् अस्य मत्परः इत्य् उक्तत्वात् तस्मात् तत्र-तत्र
+प्रतिपादितं कर्मयोगं भक्ति-योगं ज्ञानं चास्मिन्नध्याये संग्रहेणोपपाद्य
+सर्व-शास्त्रन्त उपसंहर–तीत्येव युक्तम्।  
+अन्यथा-बुद्धि-योगम् उपाश्रित्य मच्-चितः
+मततं भव।  
+मच्-चित्तः सर्व-दुर्गाणि मत्-प्रसादात्तारिष्यसि इत्य्-अत्र भक्ति-योग
+उपसंहृत इत्य् अपि कुतो न स्यात्।  
+तस्मात् कर्म-योगादि-प्रतिपादन-परिसमाप्ताव् एव
+यथासंभवं उपसंहार-वर्णनं युक्तं न तु यत्र-कुत्रचित्।  
+तेषां सतत-युक्तानां भजतां
+प्रीति-पूर्वकम्।  
+तदामि बुद्धि-योगं तं येन मामुपयान्ति ते।  
+नहि ज्ञानेन
+सदृशं पवित्रम् इह विद्यते।  
+इदं तु ते गुह्यतमंनैष्कर्म्यसिद्धिं परमां
+सन्यासंनाधिगच्छति इत्य्-आदिना प्रतिपादितायाः समस्त-वेदान्त-तात्पर्य-भूतायाः
+कर्मयोग–भक्ति–योग-फल-भूतायाः संन्यास-पूर्वकायाः ज्ञान-निष्ठाया उपसंहारस्य
+शास्त्रान्ते कर्तव्यत्वावश्यकत्वेन  
+सर्व-धर्मान् परित्यज्येत्यनेन
+सर्व-कर्म-संन्यासस्य स्पष्टतया प्रतीयमानत्वेन च तादृश-ज्ञान-निष्ठोपसंहारस्य
+युक्ततामभिप्रतेयाचार्यैः सैवास्मिन् श्लोक उपसंहृता।  
+ईश्वराभिप्राय
+ईश्वरेणैव ज्ञायते न तु वराकैर् अस्मदादिभि।  
+विष्णु-शिवयोर् एकात्मत्वं
+परमात्मत्वं च श्रुति-स्मृतीतिहास-पुराणादि-सिद्धम्।  
+तम् एव शरणं गच्छेत्यस्य
+विवरणम् अनेन क्रियत इत्य् अपि न।  
+असंदिग्-धार्थस्य संदिग्धार्थेन विवरणायोगात्।
+सर्व-धर्मान् परित्यजयेति तु तत्र-तत्रार्जुनं निमित्तीकृत्य
+संन्यास-पूर्वक-ज्ञान-निष्ठाप्रतिपादनमिवार्जनस्य
+क्षत्रियत्वाद् उक्त-संन्यास-द्वारा  
+ज्ञान-निष्ठायाम् अनधिकारे ऽपि तु
 तत्रतत्रार्जुनं निमित्तीकृत्य
-संन्यासपूर्वकज्ञाननिष्ठाप्रतिपादनमिवार्जनस्य
-क्षत्रियत्वादुक्तसंन्यासद्वारा ज्ञाननिष्ठायामनाधिकारेऽपि तं
-पुरस्कृत्याधिकारिभ्यस्तस्योपदिदिक्षितत्वान्न विरुध्यतेऽर्जुनं
-निमित्तीकृत्य लोकोपकाराय भगवतः प्रवृत्तिरिति संमतम्। अन्यथा
-क्षत्रियस्यार्जुनस्य श्रोतुर्यस्मिन्नधिकारस्तस्यैव वक्तव्यत्वे
-संन्यासपूर्विकायाः ज्ञाननिष्ठायाः वर्णनमनर्थकं स्यात्। वस्तुतोऽर्जुनस्य
-स्वविग्रहस्य सर्वज्ञत्वोनोपदेशानर्थक्यं च भवेत्। अपिच तं प्रति
-सर्वधर्मपरितायगकथनं भगवतः पूर्वापरविरुद्धम्। कर्मण्येवाधिकारस्ते मा फलेषु
-कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोस्त्वकर्मणि। कर्मणैव हि
-संसिद्धिमास्थिता जनकादयःन कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्रुतेस्वे
-स्वे कर्मण्यभिरतः संसिद्धिं लभते नरःस्वकर्मनिरतः सिद्धिं यथा विन्दति
-तच्छृणुस्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवःश्रेयान्तस्वधर्मो
-विगुणःसहजं कर्म कौन्तेय सदोषमपि न त्यजेत्सर्वकर्माण्यपि सदा कुर्वाणो
-मद्य्वपाश्रयःस्वभावजेन कौन्तेय इत्यादिना तत्रतत्र
-कर्मापरित्यागमत्याग्रहेण प्रतिपाद्यत्रैवं कथने परस्परविरोधस्य
-स्पष्टत्वात्। एतेन सर्वधर्मान्परित्यज्य शरणत्वेनानादृत्य धर्माः सन्तु न
-सन्तु वा किंतौरित्यादिवर्णनमपास्तम्। यज्ञदानतपः कर्म न त्याज्यं कार्यमेव
-तत्। यज्ञो दानं तपश्चैव पावनानि मनीषिणांमत्कर्मकृन्मत्परमःस्वकर्मणा
-तमभ्यर्च्य इत्यादिवचनानां विरोधस्यास्मिन्नश्रुतकल्पनेऽपि तुल्यत्वात्।
-कर्माधिकृतेनाज्ञेन वेदविहितं धर्ममनादृत्य मद्रूपोपासनं कार्यमिति
-सर्वस्मिन्गीताशास्त्रे क्वाप्यनुक्तत्वेन
-तदुपसंहारवर्णनस्यानुचितत्वाच्च। अन्धं तमः प्रविशन्ति येऽविद्यामुपासते।
-ततो भूय इव ते तमो य उ विद्यायांरताःमामनुस्मर युध्य चश्रुतिस्मृती
-ममैवाज्ञे ते,उल्लङ्घन प्रवर्तते। आज्ञानङ्गो मम द्रोहो मद्भक्तोऽपि न
-वैष्णवः॥ र्णआश्रमाचारवता पुरुषेण परः पुमान्। विष्णुराराध्यते पन्था
-नान्यस्तत्तोषकारणम्। तस्मात्सदाचारवता पुरुषेण जनार्दनः। आराध्याते
-स्ववर्णोक्तधर्मानुष्ठानकारिणा इत्यादिश्रुतिस्मृतिभ्यः
-कर्मसमुच्चितोपासनायां वैशिष्ट्यबोधनाच्च। यत्र तु कर्मणो निन्दा
-पुराणादिषु श्रुयते न सा भगवदाराधनलक्षणस्य निष्कामकर्मणो वेदविहितस्य
-नियतस्यापितु भगवत्पराङ्गुस्वेनानुष्ठानस्य सकामस्य। तस्मादर्जुनेन
-सर्वकर्मत्यागाः कर्तव्य इति भगवतो नाभिप्रेतम् किंतु त्यागाधिकारिभिः
-कर्ममात्रं संन्यस्याहमेव भगवान्स वासुदेवः नतु मत्तोऽन्योस्तीति
-ज्ञाननिष्ठा सम्यक् संपादनीयेति वक्ष्यामि ते हितं त्वां मोक्षयिष्यामि
-सर्वपापेभ्यस्त्वं माशुच इति चोपक्रमोपसंहारात्। तद्विद्धि प्रणिपातेन
-परिप्रश्नेन सेवया। उपदेक्षयन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः
-इत्यादिवत् अर्जुनव्याजेनान्यस्ंयोपदेशेति न विरुध्यते। यदपि सर्वपापेभ्यः
-बन्धुवादिनिमित्तेभ्य इत्यादि तदपि साहसमात्रम्। धर्म्याद्धि
-युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते इत्यादो
-अग्नीषोमीयपशुहिंसावद्युद्धे सत्रुहननरुपाया विहिताया हिंसायाः
-पापजनकत्वाभावस्यात्याग्रहेण स्वेनैव स्थापित्वात्। यदप्यत्रेत्यादि तदपि
-बालविमोहनमात्रम्। उक्तयुक्त्या मामेकं शरणं
-व्रजेत्यत्राचार्योक्तार्थस्यैव विवक्षितत्वात्। मामेकं शरणं व्रज
-स्वधर्माचरणादिना मामेवाराधय नतु देवतान्तरमित्यर्थस्यापि संभवेन
-सर्वधर्मत्यागस्य लाभायोगाच्च। यदप्येते नेदमपास्तमित्यादि तदपि
-तुच्छमेव। नाविरतो दुश्चरितात्त्यज धर्मधर्में च इति
-भाष्योदाहृतश्रुतिस्मृत्यनवलोकनविजृम्भितत्वात्। तथाच सर्वस्याप्यज्ञस्य
-कामिनो विषयरागावशादधर्माचरणं दृश्यते शरीरस्थतिमात्रविषयकामनया तदाचरणं
-संन्यासाधिकारिणोऽपि संभाव्य तत्परित्यागवचनस्य श्रुतिस्मृत्यनुरोधेन
-सार्थक्यम्। अधर्मेऽनर्थफले कस्याप्यादरो नास्तीति वक्तुमशक्यं लोके
-तदादरस्योपलभ्यमानत्वादन्यथा न सुरां पिबेत् न कलञ्जं भजयेदित्यादि
-निषेधवाक्यानां वैयर्थ्यं स्यात्। तस्मादत्रार्जुनं
-निमित्तीकृत्याधिकारिभ्यो वेदविहितकर्मत्यागो गीताशास्त्रे उपपाद्य तदन्ते
-उपसंह्नियते। भगवदेकशरणतायाः तमेव शरणं गच्छेत्यनेनोक्तत्वात्। मन्मना भव
-भद्भक्तो मद्याजी त्यनेन भक्तियोगस्य कर्मयोगस्य चोपसंहृतत्वात्। यत्तु
-संन्यासशास्त्रेण प्रतिषिद्धशास्त्रेण च लब्धत्वान्नात्र सर्वधर्मत्यागो
-विधीयते इति तत्र विधिनिषेधरुपेण वेदेन प्राप्तत्वात्।
-तदर्थप्रतिपादकस्मृतीतिहासपुराणानां वैयर्थ्यप्रसङ्गदित्यास्तां तावत्।
-एवमन्येषामपि कुकल्पना भाष्यविरुद्धाः सभ्यग्विचार्य
-नराकर्तव्याः। गोभाराहरणार्थिना सुविहता वेदार्थनाशे रता येऽनाद्यं जगतां
-निदानममलं शास्त्रस्य योनिं विभुम्। यत्कारुण्यकटाक्षतोऽभिलषितं पूर्णं
+संन्यास-पूर्वक-ज्ञान-निष्ठाप्रतिपादनमिवार्जनस्य
+क्षत्रियत्वाद् उक्त-संन्यास-द्वारा  
+ज्ञान-निष्ठायाम् अनाधिकारे ऽपि तं
+पुरस्कृत्याधिकारिभ्यस् तस्योपदि-दिक्षितत्वान्न विरुध्यते ऽर्जुनं
+निमित्तीकृत्य लोकोपकाराय भगवतः प्रवृत्तिर् इति संमतम्।  
+अन्यथा
+क्षत्रियस्यार्जुनस्य श्रोतुर् यस्मिन्नधिकारस् तस्यैव वक्तव्यत्वे
+संन्यास-पूर्विकायाः ज्ञान-निष्ठायाः वर्णनम् अनर्थकं स्यात्।  
+वस्तुतो ऽर्जुनस्य
+स्व-विग्रहस्य सर्वज्ञत्वोनोपदेशानर्थक्यं च भवेत्।  
+अपि च तं प्रति
+सर्व-धर्म-परितायगकथनं भगवतः पूर्वापर-विरुद्धम्।  
+कर्मण्येवाधिकारस् ते मा फलेषु
+कदाचन।  
+मा कर्म-फल-हेतुर्भूर्मा ते सङ्गोस्त्व-कर्मणि।  
+कर्मणैव हि
+संसिद्धिमास्थिता जनकादयःन कर्मणामनारम्भान् नैष्कर्म्यं पुरुषो ऽश्रुतेस्वे
+स्वे कर्मण्य् अभिरतः संसिद्धिं लभते  
+नरःस्वकर्म-निरतः सिद्धिं यथा विन्दति
+तच्छृणुस्व-कर्मणा तम् अभ्यर्च्य  
+सिद्धिं विन्दति मानवःश्रेयान्तस्व-धर्मो
+विगुणः-सहजं कर्म कौन्तेय सदोषम् अपि  
+न त्यजेत् सर्व-कर्माण्य् अपि सदा कुर्वाणो
+मद्य्वपाश्रयः-स्वभावजेन कौन्तेय इत्य्-आदिना तत्र-तत्र
+कर्मापरित्यागमत्याग्रहेण प्रतिपाद्यत्रैवं कथने परस्पर-विरोधस्य
+स्पष्टत्वात्।  
+एतेन सर्व-धर्मान् परित्यज्य शरणत्वेनानादृत्य धर्माः सन्तु न
+सन्तु वा किंतौरित्यादि-वर्णनम् अपास्तम्।  
+यज्ञ-दान-तपः कर्म न त्याज्यं कार्यम् एव
+तत्।  
+यज्ञो दानं तपश्चैव पावनानि मनीषिणांमत्कर्मकृन्मत्-परमःस्व-कर्मणा
+तम् अभ्यर्च्य इत्यादि-वचनानां विरोधस्यास्मिन्नश्रुत-कल्पने ऽपि तुल्यत्वात्।
+कर्माधिकृतेनाज्ञेन वेद-विहितं धर्ममनादृत्य मद्-रूपोपासनं कार्यम् इति
+सर्वस्मिन् गीताशास्त्रे क्वाप्य्-अनुक्तत्वेन
+तद् उपसंहार-वर्णनस्यानुचितत्वाच् च।  
+अन्धं तमः प्रविशन्ति ये ऽविद्याम् उपासते।
+ततो भूय इव ते तमो य उ विद्यायांरताःमामनुस्मर युध्य च श्रुतिस्मृती
+ममैवाज्ञे ते,उल्लङ्घन प्रवर्तते।  
+आज्ञानङ्गो मम द्रोहो मद्-भक्तो ऽपि न
+वैष्णवः॥  
+र्णआश्रमाचारवता पुरुषेण परः पुमान्।  
+विष्णुर् आराध्यते पन्था
+नान्यस् तत्-तोष-कारणम्।  
+तस्मात् सद्-आचारवता पुरुषेण जनार्दनः।  
+आराध्याते
+स्व-वर्णोक्तधर्मानुष्ठानकारिणा इत्यादि-श्रुति-स्मृतिभ्यः
+कर्म-समुच्चितोपासनायां वैशिष्ट्य-बोधनाच् च।  
+यत्र तु कर्मणो निन्दा
+पुराणादिषु श्रुयते न सा भगवद्-आराधन-लक्षणस्य निष्काम् अकर्मणो वेद-विहितस्य
+नियतस्यापितु भगवत्-पराङ्गु-स्वेनानुष्ठानस्य सकामस्य।  
+तस्माद् अर्जुनेन
+सर्व-कर्म-त्यागाः कर्तव्य इति भगवतो नाभिप्रेतम् किंतु त्यागाधिकारिभिः
+कर्म-मात्रं संन्यस्याहम् एव भगवान् स वासुदेवः न तु मत्तोऽन्योस्तीति
+ज्ञान-निष्ठा सम्यक् संपादनीयेति वक्ष्यामि ते हितं त्वां मोक्षयिष्यामि
+सर्वपापेभ्यस्त्वं माशुच इति चोपक्रमोपसंहारात्।  
+तद् विद्धि प्रणिपातेन
+परिप्रश्नेन सेवया।  
+उपदेक्षयन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः
+इत्यादिवत् अर्जुन-व्याजेनान्यस्ंयोपदेशेति न विरुध्यते।  
+यद् अपि सर्वपापेभ्यः
+बन्धुवादि-निमित्तेभ्य इत्यादि तद् अपि साहसमात्रम्।  
+धर्म्याद् धि
+युद्धाच्छ्रेयो ऽन्यत्क्षत्रियस्य न विद्यते इत्यादो
+अग्नीषोमीय-पशु-हिंसावद्युद्धे सत्रुहननरुपाया विहिताया हिंसायाः
+पाप-जनकत्वाभावस्यात्याग्रहेण स्वेनैव स्थापित्वात्।  
+यद् अप्य् अत्रेत्यादि तद् अपि
+बाल-विमोहन-मात्रम्।  
+उक्त-युक्त्या माम् एकं शरणं
+व्रजेत्यत्राचार्योक्तार्थस्यैव विवक्षितत्वात्।  
+माम् एकं शरणं व्रज
+स्वधर्माचरणादिना माम् एवाराधय न तु देवतान्तरमित्य् अर्थस्यापि संभवेन
+सर्व-धर्म-त्यागस्य लाभायोगाच् च।  
+यद् अप्य् एते नेदम् अपास्तम् इत्यादि तद् अपि
+तुच्छम् एव।  
+नाविरतो दुश्चरितात् त्यज धर्म-धर्में च इति
+भाष्योदाहृत-श्रुति-स्मृत्य्-अनवलोकन-विजृम्भितत्वात्।  
+तथाच सर्वस्याप्यज्ञस्य
+कामिनो विषय-रागावशादधर्माचरणं दृश्यते शरीर-स्थतिमात्र-विषय-कामनया तद् आचरणं
+संन्यासाधिकारिणोऽपि संभाव्य तत्-परित्याग-वचनस्य श्रुति-स्मृत्य्-अनुरोधेन
+सार्थक्यम्।  
+अधर्मे ऽनर्थ-फले कस्याप्यादरो नास्तीति वक्तुम् अशक्यं लोके
+तद् आदरस्योपलभ्यमानत्वाद् अन्यथा न सुरां पिबेत् न कलञ्जं भजयेद् इत्यादि
+निषेध-वाक्यानां वैयर्थ्यं स्यात्।  
+तस्माद् अत्रार्जुनं
+निमित्तीकृत्याधिकारिभ्यो वेद-विहित-कर्म-त्यागो गीताशास्त्रे उपपाद्य तदन्ते
+उपसंह्नियते।  
+भगवद्-एक-शरणतायाः तम् एव शरणं गच्छेत्य्-अनेनोक्तत्वात्।  
+मन्मना भव
+भद्-भक्तो मद्याजी त्यनेन भक्ति-योगस्य कर्मयोगस्य चोपसंहृतत्वात्।  
+यत् तु
+संन्यास-शास्त्रेण प्रतिषिद्ध-शास्त्रेण च लब्धत्वान्नात्र सर्व-धर्म-त्यागो
+विधीयते इति तत्र विधि-निषेध-रुपेण वेदेन प्राप्तत्वात्।
+तद् अर्थ-प्रतिपादक-स्मृतीतिहास-पुराणानां वैयर्थ्यप्रसङ्गदित्यास्तां तावत्।
+एवम् अन्येषाम् अपि कुकल्पना भाष्य-विरुद्धाः सभ्यग्-विचार्य
+नराकर्तव्याः।  
+गोभाराहरणार्थिना सुविहता वेदार्थ-नाशे रता ये ऽनाद्यं जगतां
+निदानम् अमलं शास्त्रस्य योनिं विभुम्।  
+यत्-कारुण्य-कटाक्षतो ऽभिलषितं पूर्णं
 ममाप्यद्भूतं तं वन्दे परमामृतं शिवमहं कृष्णं गुरुणां गुरुम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.66॥ अधुना तु ईश्वरः सर्वभूतानां हृद्देशे तिष्ठति तमेव सर्वभावेन
-शरणं गच्छेति यदुक्तं तद्विवृणोति -- सर्वधर्मान्प्ररित्यज्येति।
-केचिद्वर्णधर्माः केचिदाश्रमधर्माः केचित्सामान्यधर्मा इत्येवं सर्वानपि
-धर्मान्परित्यज्य विद्यमानानविद्यमानान्वा शरणत्वेनानादृत्य
-मामीश्वरमेकमद्वितीयं सर्वधर्माणामधिष्ठातारं फलदातारं च शरणं व्रज। धर्माः
-सन्तु न सन्तु वा किं तैरन्यसापेक्षैः। भगवदनुग्रहादेव त्वन्यनिरपेक्षादहं
-कृतार्थो भविष्यामीति निश्चयेन परमानन्दघनमूर्तिमनन्तं श्रीवासुदेवमेव
-भगवन्तमनुक्षणं भावनया भजस्व। इदमेव परमं तत्त्वं नातोऽधिकमस्तीति
-विचारपूर्वकेण प्रेमप्रकर्षेण सर्वानात्मचिन्ताशून्यया मनोवृत्त्या
-तैलधारावदविच्छिन्नया सततं चिन्तयेत्यर्थः। अत्र मामेकं शरणं ब्रजेत्यनेनैव
-सर्वधर्मशरणतापरित्यागे लब्धे सर्वधर्मान्परित्यज्येति निषेधानुवादस्तु
-कार्यकारितालाभाययज्ञायज्ञीये साम्नि ऐरं कृत्वोद्भेयमित्यत्र न गिरा
-गिरेतिब्रूयात् इतिवत्। तथाच ममेव सर्वधर्मकार्यकारित्वान्मदेकशरणस्य
-नास्ति धर्मापेक्षेत्यर्थः। एतेनेदमपास्तं सर्वधर्मान्परित्यज्येत्युक्ते
-नाधर्माणां परित्यागो लभ्यते अतो धर्मपदं कर्ममात्रपरमिति। नह्यत्र
-कर्मत्यागो विधीयते अपितु विद्यमानेऽपि कर्मणि तत्रानादरेण
-भगवदेकशरणतामात्रं ब्रह्मचारिगृहस्थवानप्रस्थभिक्षूणां साधारण्येन विधीयते।
-तत्र सर्वधर्मान्परित्यज्येति तेषां स्वधर्मादरसंभवेन तन्निवारणार्थम्।
-अधर्मे चानर्थफले कस्याप्यादराभावात्तत्परित्यागवचनमनर्थकमेव;
-शास्त्रान्तरप्राप्तत्वाच्च। ,तस्माद्वर्णाश्रमधर्माणामभ्युदयहेतुत्वप्रसिद्धेर्मोक्षहेतुत्वमपि
-स्यादिति शङ्कानिराकरणार्थमेवैतद्वच इति न्याय्यम्। नच
-सर्वधर्माधर्मपरित्यागोऽत्र विधीयते संन्यासशास्त्रेण प्रतिषेधशास्त्रेण च
-लब्धत्वादेव। नचेदमपि संन्यासशास्त्रं भगवदेकशरणतया विधित्सितत्वात्।
-तस्मात्सर्वधर्मान्परित्यज्येत्यनुवाद एव। सर्वेषां तु शास्त्राणां परमं
-रहस्यमीश्वरशरणतैवेति तत्रैव शास्त्रपरिसमाप्तिर्भगवता कृता। तामन्तरेण
-संन्यासस्यापि स्वफलापर्यवसायित्वात्। अर्जुनं च क्षत्रियं
-संन्यासानधिकारिणं प्रति संन्यासोपदेशायोगात्। अर्जुनव्याजेनान्यस्योपदेशे
-तुवक्ष्यामि ते हितं त्वा मोक्षयिष्यामि सर्वपापेभ्यस्त्वं; मा शुचः इति
-चोपक्रमोपसंहारौ न स्याताम्। तस्मात्संन्यासधर्मेष्वप्यनादरेण
-भगवदेकशरणतामात्रे तात्पर्यं भगवतः। यस्मात्त्वं मदेकशरणः सर्वधर्मानादरेण;
-अतोऽहं सर्वधर्मकार्यकारित्वात्त्वां सर्वपापेभ्यो बन्धुवधादिनिमित्तेभ्यः
-संसारहेतुभ्यो मोक्षयिष्यामि प्रायश्चित्तं विनैव। धर्मेण पापमपनुदति इति
-श्रुतेर्धर्मस्थानीयत्वाच्च मम। अतो मा शुचः युद्धे प्रवृत्तस्य मम
-बन्धुवधादिनिमित्तप्रत्यवायात्कथं निस्तारः स्यादिति शोकं
-माकार्षीः॥ भाष्यकारैर्निरस्तानि दुर्मतानीह विस्तरात्।
-ग्रन्थव्याख्यानमात्रार्थी न तदर्थमहं यते॥ तस्यैवाहं ममैवासौ स एवाहमिति
-त्रिधा। भगवच्छरणत्वं स्यात्साधनाभ्यासपाकतः॥ विशेषो वर्णितोऽस्माभिः सर्वो
-भक्तिरसायने। ग्रन्थविस्तरभीरुत्वाद्दिङ्मात्रमिह कथ्यते॥ तत्राद्यं मृदु
-यथासत्यपि भेदापगमे नाथ तवाहं न मामकीनस्त्वम्। सामुद्रो हि तरङ्गः क्वचन
-समुद्रो न तारङ्गः॥ द्वितीयं मध्यं यथाहस्तमुत्क्षिप्य यातोऽसि बलात्कृष्ण
-किमद्भुतम्। हृदयाद्यदि निर्यासि पौरुषं गणयामि ते॥ तृतीयमवधिमात्रं
-यथासकलमिदमहं च वासुदेवः परमपुमान्परमेश्वरः स एकः। इति मतिरचला भवत्यनन्ते
-हृदयगते व्रज तान्विहाय दूरात्॥ इति दूतं प्रति यमवचनम्।
-अम्बरीषप्रह्लादगोपीप्रभृतयश्चास्यां भूमिकायामुदाहर्तव्याः। अस्मिन् हि
-गीताशास्त्रे निष्ठात्रयं साध्यसाधनभावापन्नं विवक्षितमुक्तं च बहुधा। तत्र
-कर्मनिष्ठा सर्वकर्मसंन्यासपर्यन्तोपसंहृतास्वकर्मणा तमभ्यर्च्य सिद्धिं
-विन्दति मानवः इत्यत्र। संन्यासपूर्वकश्रवणादिपरिपाकसहिता
-ज्ञाननिष्ठोपसंहृताततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम् इत्यत्र।
-भगवद्भक्तिनिष्ठा तूभयसाधनभूतोभयफलभूता च भवतीत्यन्त
-उपसंहृतासर्वधर्मान्परित्यज्य मामेकं शरणं व्रज इत्यत्र। भाष्यकृतस्तु
-सर्वधर्मान्परित्यज्येति सर्वकर्मसंन्यासानुवादेन मामेकं शरणं व्रजेति
-ज्ञाननिष्ठोपसंहृतेत्याहुः। भगवदभिप्रायवर्णने के वयं वराकाःवचो
-यद्गीताख्यं परमपुरुषस्यागमगिरां रहस्यं तद्व्याख्यामनतिनिपुणः को
-वितनुताम्। अहं त्वेतद्बाल्यं यदिह कृतवानस्मि कथमप्यहेतुस्नेहानां तदपि
+॥18.66॥ अधुना तु ईश्वरः सर्वभूतानां हृद्-देशे तिष्ठति तम् एव सर्व-भावेन
+शरणं गच्छेति यद् उक्तं तद् विवृणोति --  
+सर्व-धर्मान् प्ररित्यज्येति।
+केचिद् वर्ण-धर्माः केचिद् आश्रम-धर्माः  
+केचित् सामान्य-धर्मा इत्य् एवं सर्वान् अपि
+धर्मान् परित्यज्य विद्यमानानविद्यमानान् वा शरणत्वेनानादृत्य
+मामीश्वरम् एकम् अद्वितीयं सर्व-धर्माणाम् अधिष्ठातारं फलदातारं च शरणं व्रज।  
+धर्माः
+सन्तु न सन्तु वा किं तैरन्यसापेक्षैः।  
+भगवद्-अनुग्रहाद् एव त्वन्य-निरपेक्षाद् अहं
+कृतार्थो भविष्यामीति निश्चयेन परम् आनन्द-घन-मूर्तिमनन्तं श्री-वासुदेवम् एव
+भगवन्तम् अनुक्षणं भावनया भजस्व।  
+इदम् एव परमं तत्त्वं नातोऽधिकमस्तीति
+विचार-पूर्वकेण प्रेम-प्रकर्षेण सर्वानात्म-चिन्ताशून्यया मनो-वृत्त्या
+तैल-धारावद् अविच्छिन्नया सततं चिन्तयेत्यर्थः।  
+अत्र मामेकं शरणं ब्रजेत्य्-अनेनैव
+सर्व-धर्म-शरणतापरित्यागे लब्धे  
+सर्व-धर्मान् परित्यज्येति निषेधानुवादस्तु
+कार्य-कारितालाभाय–यज्ञायज्ञीये साम्नि ऐरं कृत्वोद्भेयमित्यत्र न गिरा
+गिरेति ब्रूयात् इतिवत्।  
+तथाच ममेव सर्व-धर्म-कार्य-कारित्वान् मदेक-शरणस्य
+नास्ति धर्मापेक्षेत्यर्थः।  
+एतेनेदमपास्तं सर्व-धर्मान् परित्यज्येत्युक्ते
+नाधर्माणां परित्यागो लभ्यते अतो धर्म-पदं कर्म-मात्र-परम् इति।  
+नह्य् अत्र
+कर्मत्यागो विधीयते अपि तु विद्यमाने ऽपि कर्मणि तत्रानादरेण
+भगवद्-एक-शरणता-मात्रं ब्रह्मचारि-गृहस्थ-वानप्रस्थ-भिक्षूणां साधारण्येन विधीयते।
+तत्र सर्व-धर्मान् परित्यज्येति तेषां स्व-धर्मादर-संभवेन तन्-निवारणार्थम्।
+अधर्मे चानर्थ-फले कस्याप्यादराभावात्  
+तत्-परित्याग-वचनम् अनर्थकम् एव;
+शास्त्रान्तर-प्राप्तत्वाच् च।  
+,तस्माद् वर्णाश्रम-धर्माणाम् अभ्युदय-हेतुत्व-प्रसिद्धेर् मोक्ष-हेतुत्वम् अपि
+स्याद् इति शङ्कानिराकरणार्थमेवैतद्वच इति न्याय्यम्।  
+न च
+सर्व-धर्माधर्म-परित्यागो ऽत्र विधीयते  
+संन्यास-शास्त्रेण प्रतिषेध-शास्त्रेण च
+लब्धत्वाद् एव।  
+न चेदम् अपि संन्यास-शास्त्रं भगवद्-एक-शरणतया विधित्सितत्वात्।
+तस्मात् सर्व-धर्मान् परित्यज्येत्य्-अनुवाद एव।  
+सर्वेषां तु शास्त्राणां परमं
+रहस्यम् ईश्वर-शरणतैवेति तत्रैव शास्त्र-परिसमाप्तिर् भगवता कृता।  
+तामन्तरेण
+संन्यासस्यापि स्व-फलापर्यवसायित्वात्।  
+अर्जुनं च क्षत्रियं
+संन्यासानधिकारिणं प्रति संन्यासोपदेशायोगात्।  
+अर्जुन-व्याजेनान्यस्योपदेशे
+तुवक्ष्यामि ते हितं त्वा मोक्षयिष्यामि  
+सर्वपापेभ्यस्त्वं; मा शुचः इति
+चोपक्रमोपसंहारौ न स्याताम्।  
+तस्मात् संन्यास-धर्मेष्व् अप्य् अनादरेण
+भगवद्-एक-शरणता-मात्रे तात्पर्यं भगवतः।  
+यस्मात्त्वं मद्-एक-शरणः सर्व-धर्मान् आदरेण;
+अतो ऽहं सर्व-धर्म-कार्य-कारित्वात्त्वां सर्व-पापेभ्यो बन्धुवधादि-निमित्तेभ्यः
+संसार-हेतुभ्यो मोक्षयिष्यामि प्रायश्चित्तं विनैव।  
+धर्मेण पापम् अपनुदति इति
+श्रुतेर् धर्म-स्थानीयत्वाच् च मम।  
+अतो मा शुचः युद्धे प्रवृत्तस्य मम
+बन्धुवधादि-निमित्त-प्रत्यवायात् कथं निस्तारः स्याद् इति शोकं
+माकार्षीः॥  
+भाष्य-कारैर् निरस्तानि दुर्मतानीह विस्तरात्।
+ग्रन्थ-व्याख्यानम् आत्रार्थी न तद् अर्थम् अहं यते॥  
+तस्यैवाहं ममैवासौ स एवाहम् इति
+त्रिधा।  
+भगवच्छरणत्वं स्यात् साधनाभ्यास-पाकतः॥  
+विशेषो वर्णितो ऽस्माभिः सर्वो
+भक्ति-रसायने।  
+ग्रन्थ-विस्तर-भीरुत्वाद्दिङ्मात्रम् इह कथ्यते॥  
+तत्राद्यं मृदु
+यथा-सत्य् अपि भेदापगमे नाथ तवाहं न मामकीनस्त्वम्।  
+सामुद्रो हि तरङ्गः क्वचन
+समुद्रो न तारङ्गः॥  
+द्वितीयं मध्यं यथाहस्तमुत्क्षिप्य यातो ऽसि बलात् कृष्ण
+किम् अद्भुतम्।  
+हृदयाद् यदि निर्यासि पौरुषं गणयामि ते॥  
+तृतीयम् अवधि-मात्रं
+यथा-सकलम् इदमहं च वासुदेवः परमपुमान् परमेश्वरः स एकः।  
+इति मतिर् अचला भवत्य् अनन्ते
+हृदय-गते व्रज तान्विहाय दूरात्॥  
+इति दूतं प्रति यम-वचनम्।
+अम्बरीष-प्रह्लाद् अगोपीप्रभृतयश्चास्यां भूमिकायामुदाहर्तव्याः।  
+अस्मिन् हि
+गीताशास्त्रे निष्ठात्रयं साध्य-साधन-भावापन्नं विवक्षितमुक्तं च बहुधा।  
+तत्र
+कर्म-निष्ठा सर्व-कर्म-संन्यासपर्यन्तोपसंहृतास्व-कर्मणा तम् अभ्यर्च्य सिद्धिं
+विन्दति मानवः इत्य्-अत्र।  
+संन्यास-पूर्वक-श्रवणादि-परिपाक-सहिता
+ज्ञान-निष्ठोपसंहृताततो मां तत्त्वतो ज्ञात्वा  
+विशते तद् अनन्तरम् इत्य्-अत्र।
+भगवद्-भक्ति-निष्ठा तूभय-साधन-भूतोभय-फल-भूता च भवतीत्यन्त
+उपसंहृतासर्व-धर्मान् परित्यज्य  
+मामेकं शरणं व्रज इत्य्-अत्र।  
+भाष्य-कृतस् तु
+सर्व-धर्मान् परित्यज्येति सर्व-कर्म-संन्यासानुवादेन मामेकं शरणं व्रजेति
+ज्ञान-निष्ठोपसंहृतेत्याहुः।  
+भगवद्-अभिप्राय-वर्णने के वयं वराकाःवचो
+यद् गीताख्यं परम् अपुरुषस्यागमगिरां रहस्यं तद् व्याख्यामनतिनिपुणः को
+वितनुताम्।  
+अहं त्वेतद्-बाल्यं यद् इह कृतवानस्मि  
+कथम् अप्य् अहेतुस्नेहानां तद् अपि
 कुतकायैव महताम्।
 </details>
-
 
 <details><summary>रामरायः - ६६</summary>
 
@@ -2879,7 +4148,7 @@ that, the Lord states the rules for handing down the Scripture:
 
 [[१००२]]
 
-ननु ज्ञानान्मोक्ष इति यदुक्तं तद् युक्तमेव, परन्तु नाद्वैतज्ञानान्मोक्ष इति गीताशास्त्रकर्तुराशयः। किं तर्हि? द्वैतज्ञानादेव। तथाहि उपक्रमे तावत् `–` ‘न त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाः’ इति जीवेश्वरद्वैतमेवोक्तम्। उपसंहारे `–` ‘मां त्वं शरणं व्रज, अहं त्वां मोक्षयिष्यामी’ति कृष्णार्जुनयोर्जीवेश्वरयोर्द्वैतमेवोक्तम्। मध्ये च तत्र तत्र `–` ‘ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्’, ‘मामेति सोऽर्जुन’, ‘तस्याहं न प्रणश्यामि स च मे न प्रणश्यति’, ‘श्रद्धावान् भजते यो मां स मे युक्ततमो मतः’, ‘कश्चिन्मां वेत्ति तत्त्वतः’, ‘मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते’, ‘प्रियो हि ज्ञानिनो’त्यर्थमहं स च मम प्रियः’, ‘मां नित्ययुक्ता उपासते’, ‘भजन्ते मां बुधा भावसमन्विताः’, ‘तेषामहं समुद्धर्ता’, ‘यो मामेवमसम्मूढो जानाति पुरुषोत्तम’मित्यादिवाक् येषु जीवेश्वरभेद एवासकृत् प्रपञ्चितः। एवं जीवेश्वरद्वैते यथार्थे सति ‘अहं ब्रह्मे’त्यद्वैतज्ञानमयथार्थमेव, भटस्य ‘राजाऽह’मिति वचनवत्। अत एव ‘राजाऽह’मिति वदन् दुरहङ्कारो भटो राज्ञेव, ‘ब्रह्माह’मिति वदन् अद्वैत्यपीश्वरेण दण्ड्य एवेत्यद्वैतज्ञानान्नरकपात एवेति चेत् , मैवं वादीः; जीवेश्वरभेदज्ञानस्य लोकतस्तर्कादिशास्त्रतोऽनुमानाच्च सिद्धस्य महता गीताशास्त्रेण प्रतिपादनस्य व्यर्थत्वात् , तादृशज्ञानान्मोक्षासिद्धेश्च। यदि मोक्षसिद्धिः, तस्माद् द्वैतज्ञानात् , तर्ह्यास्तिकः सर्वोऽपि लोको विनैव गीताशास्त्राध्ययनं कृतार्थ एव स्याद् , द्वैतज्ञानस्य प्रागेव सिद्धत्वात्। न च – जीवेश्वरभेदज्ञानस्य लोकादिना सिद्धत्वेऽपीश्वराद्भिन्नस्य जीवस्य देहेन्द्रियादिविलक्षणशुद्धचिन्मात्रत्वज्ञानस्यासिद्धत्वात् तदर्थं शास्त्रा- ध्ययनमावश्यकम् , तादृशज्ञानादेव मोक्षश्चेति – वाच्यम् ; जीवस्य शुद्धचिन्मात्रत्वाभ्युपगम ईश्वरभिन्नत्वस्य दुर्निरूपत्वात्। शुद्ध- चिन्मात्रत्वं हीश्वरस्यापि। न च चिन्मात्रोऽपि विभुरीश्वरः, अणुर्जीव इति वाच्यम् ; निरवयवचैतन्यरूपजीवस्याणुत्वासम्भवात्। सावयवं हि वस्तु सपरिमाणं भवति। न च – सर्वज्ञ ईश्वरः, किञ्चिज्ज्ञो जीव इति – वाच्यम् ; मुक्तौ जीवचैतन्यस्य सर्वज्ञत्वस्य त्वयाऽप्यभ्युपगतत्वात्। यन्मुक्तिदशावस्थितमात्मस्वरूपं तदेव बद्धदशायामपि, अन्यथा सविकारत्वापत्त्या ‘अविकार्योऽय’मित्यादि- शास्त्रविरोधाद् अनित्यत्वप्रसङ्गाच्च। न च सकलकल्याणगुणपरिपूर्णमीश्वरचैतन्यमिति वाच्यम् ; ‘केवलो निर्गुणश्चे’ति श्रुतिविरोधात्। न च नियामकेश्वरस्य नियाम्यजीवाभेदोऽयुक्त इति वाच्यम् , नियाम्यनियामकभावस्य भूतेश्वरनिष्ठत्वेनात्मेश्वरनिष्ठत्वाभावात्। न च भूतान्येवात्मान इति वाच्यम् ; ‘यतो वे’त्यादिश्रुत्या सादीनां सान्तानां च भूतानामात्मत्वायोगात्। आत्मा हि जन्मादिविकारशून्यत्वा- न्नित्यः `–` ‘अजो नित्यः शाश्वतः’ इति शास्त्रात्। न च चराचरात्मकभूतसंसृष्टतया जन्मादिसिद्धिरात्मन इति वाच्यम् ; तथात्व ईश्वर- स्यापि तत्प्रसङ्गात्। भूतोपाधिकजन्मादिविकारस्य भूतनिष्ठत्वेन वस्तुत आत्मनिष्ठत्वासम्भवाच्च। 
+ननु ज्ञानान्मोक्ष इति यदुक्तं तद् युक्तमेव, परन्तु नाद्वैतज्ञानान्मोक्ष इति गीताशास्त्रकर्तुराशयः। किं तर्हि? द्वैतज्ञानादेव। तथाहि उपक्रमे तावत् `–` ‘न त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाः’ इति जीवेश्वरद्वैतमेवोक्तम्। उपसंहारे `–` ‘मां त्वं शरणं व्रज, अहं त्वां मोक्षयिष्यामी’ति कृष्णार्जुनयोर्जीवेश्वरयोर्द्वैतमेवोक्तम्। मध्ये च तत्र तत्र `–` ‘ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्’, ‘मामेति सोऽर्जुन’, ‘तस्याहं न प्रणश्यामि स च मे न प्रणश्यति’, ‘श्रद्धावान् भजते यो मां स मे युक्ततमो मतः’, ‘कश्चिन्मां वेत्ति तत्त्वतः’, ‘मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते’, ‘प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः’, ‘मां नित्ययुक्ता उपासते’, ‘भजन्ते मां बुधा भावसमन्विताः’, ‘तेषामहं समुद्धर्ता’, ‘यो मामेवमसम्मूढो जानाति पुरुषोत्तम’मित्यादिवाक् येषु जीवेश्वरभेद एवासकृत् प्रपञ्चितः। एवं जीवेश्वरद्वैते यथार्थे सति ‘अहं ब्रह्मे’त्यद्वैतज्ञानमयथार्थमेव, भटस्य ‘राजाऽह’मिति वचनवत्। अत एव ‘राजाऽह’मिति वदन् दुरहङ्कारो भटो राज्ञेव, ‘ब्रह्माह’मिति वदन् अद्वैत्यपीश्वरेण दण्ड्य एवेत्यद्वैतज्ञानान्नरकपात एवेति चेत् , मैवं वादीः; जीवेश्वरभेदज्ञानस्य लोकतस्तर्कादिशास्त्रतोऽनुमानाच्च सिद्धस्य महता गीताशास्त्रेण प्रतिपादनस्य व्यर्थत्वात् , तादृशज्ञानान्मोक्षासिद्धेश्च। यदि मोक्षसिद्धिः, तस्माद् द्वैतज्ञानात् , तर्ह्यास्तिकः सर्वोऽपि लोको विनैव गीताशास्त्राध्ययनं कृतार्थ एव स्याद् , द्वैतज्ञानस्य प्रागेव सिद्धत्वात्। न च – जीवेश्वरभेदज्ञानस्य लोकादिना सिद्धत्वेऽपीश्वराद्भिन्नस्य जीवस्य देहेन्द्रियादिविलक्षणशुद्धचिन्मात्रत्वज्ञानस्यासिद्धत्वात् तदर्थं शास्त्रा- ध्ययनमावश्यकम् , तादृशज्ञानादेव मोक्षश्चेति – वाच्यम् ; जीवस्य शुद्धचिन्मात्रत्वाभ्युपगम ईश्वरभिन्नत्वस्य दुर्निरूपत्वात्। शुद्ध- चिन्मात्रत्वं हीश्वरस्यापि। न च चिन्मात्रोऽपि विभुरीश्वरः, अणुर्जीव इति वाच्यम् ; निरवयवचैतन्यरूपजीवस्याणुत्वासम्भवात्। सावयवं हि वस्तु सपरिमाणं भवति। न च – सर्वज्ञ ईश्वरः, किञ्चिज्ज्ञो जीव इति – वाच्यम् ; मुक्तौ जीवचैतन्यस्य सर्वज्ञत्वस्य त्वयाऽप्यभ्युपगतत्वात्। यन्मुक्तिदशावस्थितमात्मस्वरूपं तदेव बद्धदशायामपि, अन्यथा सविकारत्वापत्त्या ‘अविकार्योऽय’मित्यादि- शास्त्रविरोधाद् अनित्यत्वप्रसङ्गाच्च। न च सकलकल्याणगुणपरिपूर्णमीश्वरचैतन्यमिति वाच्यम् ; ‘केवलो निर्गुणश्चे’ति श्रुतिविरोधात्। न च नियामकेश्वरस्य नियाम्यजीवाभेदोऽयुक्त इति वाच्यम् , नियाम्यनियामकभावस्य भूतेश्वरनिष्ठत्वेनात्मेश्वरनिष्ठत्वाभावात्। न च भूतान्येवात्मान इति वाच्यम् ; ‘यतो वे’त्यादिश्रुत्या सादीनां सान्तानां च भूतानामात्मत्वायोगात्। आत्मा हि जन्मादिविकारशून्यत्वा- न्नित्यः `–` ‘अजो नित्यः शाश्वतः’ इति शास्त्रात्। न च चराचरात्मकभूतसंसृष्टतया जन्मादिसिद्धिरात्मन इति वाच्यम् ; तथात्व ईश्वर- स्यापि तत्प्रसङ्गात्। भूतोपाधिकजन्मादिविकारस्य भूतनिष्ठत्वेन वस्तुत आत्मनिष्ठत्वासम्भवाच्च। 
 
 न च संसारिजीवस्यासंसारीश्वराभेदोऽयुक्त इति वाच्यम् ; जीवस्य संसारित्वाभावात्। न च ‘संसार्यह’मित्यनुभवसिद्ध- जीवसंसारस्य कथमपलाप इति वाच्यम् ; जीवेनानुभूयमानस्य सुखदुःखजन्ममरणादिलक्षणसंसारस्यानात्मधर्मत्वात्। देहस्य जन्म- मरणवृद्धिक्षयादिमत्त्वं प्रत्यक्षमेव; मनसः सुखदुःखवत्त्वं च ‘कामः सङ्कल्पः’ इत्यादिश्रुतिसिद्धमनुभवसिद्धं च, सुषुप्तौ मनसोऽभावे सुखदुःखानुभवाभावात्। न च देहादिगतोऽपि संसारो जीवेनानुभूयमानत्वाज्जीवधर्म एवेति वाच्यम् ; तथा सति सर्वस्यापि जगतो यः संसारः स सर्वज्ञेनेश्वरेणानुभूयत इतीश्वरस्यापि संसारित्वप्रसङ्गात्। न चानुभवो न ज्ञानमात्रम् , किन्तूपभोग इति वाच्यम् ; जीवेनापि संसारस्यानुपभुज्यमानत्वात्। न च ममायं संसारः इत्यस्त्येवोपभोगो जीवस्येति वाच्यम् ; तस्यानात्मतादात्म्याध्यासप्रयुक्तत्वेन तस्य चाध्यासस्याज्ञानमूलकत्वेन ममायं संसारः इत्यस्य भ्रान्तिज्ञानत्वाद् वस्तुतो जीवस्यासंसारित्वमेवेति। न हि भ्रान्तिसिद्धो धर्मो वस्तुतस्तद्धर्मो भवति। यथा गगने बालानां भ्रान्तिसिद्धं नैल्यं वस्तुतो न गगनधर्मः; यथा वा मरुमरीचिकासु भ्रान्तिसिद्धमुदकं वस्तुतो न मरुमरीचिकाधर्मः; यथा वा शयानस्य भ्रान्तिसिद्धः शिरश्छेदादिधर्मो वस्तुतो न पुरुषधर्मः, तद्वत्। न च – संसारो न भ्रान्तिसिद्धः, किन्तु सत्य एवेति – वाच्यम् ; सत्यत्वे तस्य निवृत्त्ययोगेन मोक्षशास्त्रवैयर्थ्यप्रसङ्गात्। न च – सत्यमपि पापं प्रायश्चित्तेन निवर्तत इति वाच्यम् ; ब्रह्मातिरिक्तस्य सर्वस्याप्यसत्यत्वात्। ‘तत्सत्यमतोऽन्यदार्त’मिति श्रुतेः सत्यत्वनित्यत्वयोर्वैयधिकरण्यायोगेन सत्यस्य नित्यत्वान्नित्यस्य निवृत्तिमत्त्वे नित्यत्वस्यैवासिद्धिप्रसङ्गाच्च। न च – असत्यत्वे संसारस्य कथमुपलम्भः? न ह्यसत्यं शशशृङ्गादिकं केनाप्युपलभ्यत इति – वाच्यम् ; असत्यस्यापि स्वप्नरथगजादेरैन्द्रजालिकगन्धर्वनगरादेश्चोपलम्भसत्त्वात्। एवमसत्यत्वे सत्युप- लभ्यमानत्वादेव संसारस्य मिथ्यात्वमवोचाम। न च `–` ईश्वरसृष्टत्वादिन्द्रजालसृष्टत्वाच्च स्वप्नरथगन्धर्वनगरादिकं सत्यमेवेति `–वाच्यम् ; त्वदभ्युपगतानित्यत्वेनैव सत्यत्वस्य निराकृतत्वात्। न हि सत्यं वस्त्वनित्यं भवति। उक्तं हि पराशरेणापि `–` ‘ज्ञानं यथा सत्यमसत्यमन्य’दिति। न चैवं ज्ञानमीश्वर एव, ‘सत्यं ज्ञानमनन्तं ब्रह्मे’ति श्रुतेः। तस्मादीश्वर एव सत्य इति वाच्यम् ; जीवस्यापि ज्ञानैकाकारत्वस्य त्वयाऽप्यभ्युपगतत्वात्। तस्माद् भ्रान्तिसिद्ध एव जीवस्य संसारोपभोग इति सिद्धमसंसारीश्वराद्वैतम्। 
 
@@ -2893,7 +4162,7 @@ that, the Lord states the rules for handing down the Scripture:
 
 [[१००४]]
 
-यदप्युक्तं राजाऽहमिति ज्ञानवान् भट इव, ब्रह्माहमिति ज्ञानवान् दण्ड्यः इति, तदयुक्तम् ; ज्ञानिन ईश्वरात्मत्वेनेश्वरस्य परं प्रियत्वात्। आत्मा हि प्रियः। उक्तं हि कृष्णेनैव `–` ‘प्रियो हि ज्ञानिनो’त्यर्थमहं स च मम प्रियः’ इति, ‘ज्ञानी त्वात्मैव मे मत’मिति च। भटस्तु न राज्ञः संघाताभिमानिन आत्मेति दण्ड्य एव तादृशो राज्ञा। 
+यदप्युक्तं राजाऽहमिति ज्ञानवान् भट इव, ब्रह्माहमिति ज्ञानवान् दण्ड्यः इति, तदयुक्तम् ; ज्ञानिन ईश्वरात्मत्वेनेश्वरस्य परं प्रियत्वात्। आत्मा हि प्रियः। उक्तं हि कृष्णेनैव `–` ‘प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः’ इति, ‘ज्ञानी त्वात्मैव मे मत’मिति च। भटस्तु न राज्ञः संघाताभिमानिन आत्मेति दण्ड्य एव तादृशो राज्ञा। 
 
 ननु ज्ञानिन एवेश्वरत्वे कथं ज्ञानिनोऽहं प्रियः इत्युक्तमिति चेत् , नैष दोषः; ममात्मा प्रिय इतिवददोषात्। न च त्वं मां शरणं व्रजेति भेदेन कथमुक्तमिति वाच्यम् ; प्रमाता स्वात्मभूतं ब्रह्म शरणं व्रजेदिति तदर्थात्। न च - प्रमातैव जीवो न त्वात्मा, आत्मा त्वीश्वर एवेति - वाच्यम् ; प्रमातुरेव स्वरूपत्वादात्मनः। आत्मनि हि प्रमाता कल्पितः, रज्जौ सर्पवत्। सर्पस्य कल्पितस्य यथा रज्जुरेव स्वरूपम् , तथा प्रमातुरात्मैव स्वरूपम्। न चैवं प्रमातुर्मिथ्यात्वे शास्त्राधिकारिण एवाभावान्मोक्षफलभोक्तुरप्यभावाच्च व्यर्थं गीता- शास्त्रमिति वाच्यम् ; अन्तःकरणावच्छिन्नचैतन्यस्य प्रमातृत्वेन प्रमातृगतप्रमातृत्वप्रयोजकविशेषणीभूतान्तःकरणावच्छिन्नत्वांशस्य मिथ्यात्वेऽपि विशेष्यचैतन्यांशस्य सत्यत्वात्। न च सिद्धोऽपि मोक्षो व्यर्थ एव, अनुभवसाधनाभावादिति वाच्यम् ; करणानधीन- ज्ञानत्वादात्मनः। ‘अपाणिपादो जवनो ग्रहीता’ इति श्रूयते। तस्मात् स्वरूपचैतन्येनैव मोक्षानन्दानुभव इति। तस्मात् सिद्धमद्वितीय- ब्रह्मात्मज्ञानान्मोक्ष इति। 
 
@@ -2988,19 +4257,93 @@ Abandoning all righteous deeds, seek Me as thy sole Refuge; I will liberate thee
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-ब्रह्मनिष्ठया परमेश्वरस्य ततोऽधिकतरप्रीत्युत्पत्तेः ‘जीवेशावाभासेन करोति’ इति श्रवणान्ममाभासिकं मायिकमसत्यस्वरूपं परित्यज्य मायातत्कार्यसंबन्धरहितं नित्यं निरन्तरं निराभासं निष्कलं निष्क्रियं शान्तमनन्तमनाद्यन्तं सच्चिदानन्दैकरसं प्रमाणान्तराबाध्यं परिपूर्णमद्वैतं परं ब्रह्म मामेकमेवायमुपास्त इति यथार्थदर्शिनि सत्यवादिनि सत्यनिष्ठे ब्रह्मविदि परमेश्वरस्याधिकतरप्रीतिसंभवान्मम वैभवमयं निर्वहतीति यथा राज्ञः शूरतमे तद्वत् ‘प्रियो हि ज्ञानिनो’त्यर्थमहं स च मम प्रियः’ इत्युक्तत्वात् ब्रह्मविदि परमा प्रीतिः परमेश्वरस्य युक्ता, पितुः पुत्रादौ गुणाधिक्ये प्रीत्याधिक्यं दृश्यते तद्वत् । ततः सिद्धं परमेश्वरस्य निर्गुणं नित्यममायिकं स्वरूपं प्राप्तुमिच्छया श्रवणमनननिदिध्यासनादावेव श्रद्धया नियमेन प्रवृत्तेषु सत्यनिष्ठेषु सत्सु मुमुक्षुषु परमा प्रीतिरिति । ननु सर्वधर्मान् परित्यज्येति धर्मस्यैव परित्यागो विधीयते नत्वधर्मस्यातस्तत्र प्रवृत्तिः प्रसज्जत एवेतिचेन्न । न कलञ्जं भक्षयेदिति पूर्वमेव परित्यक्तस्य कलञ्जभक्षणादेरधर्मस्योत्तरकाले प्रसक्त्यसंभवाद्ब्रह्मचर्य एव परित्यक्तस्य पर्युषितान्नभोजनस्य गार्हस्थ्ये यथा प्रवृत्तिर्न प्रसज्यते तद्वत्तथापि ‘त्यज धर्ममधर्मं च’ इति ‘न तेषां धर्माधर्मौ’ इति वचनात्सर्वधर्मपदेनाधर्मोपि गृह्यते । ततो धर्ममधर्मं च परित्यज ।
+ब्रह्म-निष्ठया परमेश्वरस्य ततो ऽधिकतर-प्रीत्य्-उत्पत्तेः  
+ऽजीवेशावाभासेन करोतिऽ इति श्रवणान्ममाभासिकं मायिकम् असत्य-स्वरूपं परित्यज्य  
+माया तत्-कार्य-संबन्ध-रहितं नित्यं निरन्तरं निराभासं निष्कलं निष्क्रियं शान्तम् अनन्तम् अनाद्यन्तं सच्-चिदानन्दैक-रसं प्रमाणान्तराबाध्यं परिपूर्णमद्वैतं परं ब्रह्म  
+माम् एकमेवायमुपास्त इति यथार्थदर्शिनि  
+सत्यवादिनि सत्य-निष्ठे ब्रह्म-विदि  
+परमेश्वरस्याधिकतर-प्रीति-संभवान् मम वैभवम् अयं निर्वहतीति  
+यथा राज्ञः शूरतमे तद्वत् ऽप्रियो हि ज्ञानिनो ऽत्यर्थम् अहं स च मम प्रियःऽ इत्य् उक्तत्वात् ब्रह्म-विदि परमा प्रीतिः  
+परमेश्वरस्य युक्ता, पितुः पुत्रादौ गुणाधिक्ये प्रीत्य्-आधिक्यं दृश्यते तद्वत् ।  
+ततः सिद्धं परमेश्वरस्य निर्गुणं नित्यममायिकं स्वरूपं प्राप्तुमिच्छया श्रवणम् अनन-निदिध्यासनादावेव  
+श्रद्धया नियमेन प्रवृत्तेषु सत्य-निष्ठेषु  
+सत्सु मुमुक्षुषु परमा प्रीतिर् इति ।  
+ननु सर्व-धर्मान् परित्यज्येति धर्मस्यैव परित्यागो विधीयते  
+नत्व-धर्मस्यातस्तत्र प्रवृत्तिः प्रसज्जत एवेतिचेन्न ।  
+न कलञ्जं भक्षयेद् इति पूर्वम् एव परित्यक्तस्य कलञ्ज-भक्षणादेर् अधर्मस्योत्तर-काले प्रसक्त्य्-असंभवाद् ब्रह्मचर्य एव परित्यक्तस्य पर्युषितान्न-भोजनस्य गार्हस्थ्ये  
+यथा प्रवृत्तिर् न प्रसज्यते तद्वत्  
+तथापि ऽत्यज धर्ममधर्मं चऽ इति ऽन तेषां धर्माधर्मौऽ इति वचनात्  
+सर्व-धर्म-पदेनाधर्मोपि गृह्यते ।  
+ततो धर्ममधर्मं च परित्यज ।
 
-यद्यपि अर्जुनस्य संन्यासोऽनुपयुक्तस्तथापि मुमुक्षुं ब्राह्मणं विषयीकृत्योच्यते सर्वधर्मान्परित्यज्येति ज्ञानकर्मणोस्तमस्तेजसोरिव परस्परप्रतियोगित्वेनैकाश्रयत्वानुपपत्तिं निर्धार्य भगवता । ततः सर्वधर्मान्परित्यज्य विधिना संन्यस्य मामेकम् ‘अयमात्मा ब्रह्म’ ‘तत्त्वमसि’ इत्यादिश्रुतिभिर्ब्रह्मात्मनोरेकत्वप्रतिपादनात् ‘अस्थूलमनण्वह्रस्वम्’ इति ‘सर्वं ह्येतद्ब्रह्म’ इत्यादिश्रुतिभिरारोपितस्य जगतोऽपवादपूर्वकं सर्वस्य ब्रह्ममात्रत्वनिरूपणात् ‘एकमेवाद्वितीयं ब्रह्म’ ‘एक एव हि भूतात्मा’ ‘एक एव रुद्रो न द्वितीयाय तस्थुः’ इत्यादिश्रुतिर्ब्रह्मण एकत्वावधारणादेकं सजातीयविजातीयस्वगतभेदरहितं नित्यशुद्धबुद्धमुक्तस्वभावमपूर्वमनपरमनन्तरमबाह्यमखण्डं चिदेकरसमद्वितीयं मां परं ब्रह्म शरणं व्रज, सर्वमिदमहं च ब्रह्मैवेति प्रत्यग्दृष्ट्यानुसंधेहि । साधकस्यैवाभ्यासदशायां ‘बुद्ध्या विशुद्धया युक्तो धृत्यात्मानं नियम्य च । शब्दादीन्विषयांस्त्यक्त्वा’ इत्यादि देशकालदृष्टिस्थापनादिनियमः नतु सर्वमिदमहं च ब्रह्मैवेति प्रत्यग्दृष्ट्या स्वं च सर्वं चारोपितनामरूपाद्यग्रहणपूर्वकं ब्रह्मैव पश्यतो ब्रह्मवित्तमस्यातो गच्छंस्तिष्ठन्नुपविशन् शयानो वान्यथा वा स्थितः सन् सर्वदा सर्वत्र मामेकमेव परं ब्रह्मानुसंधेहि । एवं दृष्टं स्पृष्टं श्रुतं मतं विज्ञातं च सर्वं सर्वदा ब्रह्मैव पश्यन्तं त्वामहं परमात्मा स्वात्मत्वेन सम्यग्विज्ञातश्चक्षुषो रूपवद्वृत्तेर्बहिरन्तश्च सर्वत्रोपलभ्यमानः सन् सर्वपापेभ्यः । अत्र पापशब्देन पुण्यपापात्मकानि कर्माणि गृह्यन्ते ।
+यद्यपि अर्जुनस्य संन्यासो ऽनुपयुक्तस्  
+तथापि मुमुक्षुं ब्राह्मणं विषयी-कृत्योच्यते  
+सर्व-धर्मान् परित्यज्येति ज्ञान-कर्मणोस्तमस्तेजसोर् इव परस्पर-प्रतियोगित्वेनैकाश्रयत्वानुपपत्तिं निर्धार्य भगवता ।  
+ततः सर्व-धर्मान् परित्यज्य विधिना संन्य् अस्य माम् एकम् ऽअयमात्मा ब्रह्मऽ ऽतत्त्वमसिऽ इत्यादि-श्रुतिभिर् ब्रह्मात्मनोरेकत्व-प्रतिपादनात् ऽअस्थूलमनण्वह्रस्वम्ऽ इति ऽसर्वं ह्येतद्ब्रह्मऽ इत्यादि-श्रुतिभिर् आरोपितस्य जगतो ऽपवाद-पूर्वकं सर्वस्य ब्रह्म-मात्रत्व-निरूपणात् ऽएकमेवाद्वितीयं ब्रह्मऽ ऽएक एव हि भूतात्माऽ  
+ऽएक एव रुद्रो न द्वितीयाय तस्थुःऽ इत्यादि-श्रुतिर् ब्रह्मण एकत्वावधारणाद् एकं सजातीय–विजातीयस्व-गत–भेद-रहितं नित्य-शुद्ध-बुद्ध-मुक्तस्व-भावम्  
+अपूर्वम् अन-परम् अनन्तरम् अबाह्यमखण्डं चिद्–एकरसमद्वितीयं मां परं ब्रह्म  
+शरणं व्रज, सर्वम् इदम् अहं च ब्रह्मैवेति प्रत्यग्दृष्ट्यानुसंधेहि ।  
+साधकस्यैवाभ्यास-दशायां ऽबुद्ध्या विशुद्धया युक्तो धृत्यात्मानं नियम्य च ।  
+शब्दादीन् विषयांस् त्यक्त्वाऽ इत्यादि  
+देश-काल-दृष्टि-स्थापनादि-नियमः न तु सर्वम् इदम् अहं च ब्रह्मैवेति  
+प्रत्यग्-दृष्ट्या स्वं च सर्वं चारोपित-नाम-रूपाद्य-ग्रहण-पूर्वकं ब्रह्मैव पश्यतो ब्रह्म-वित्तमस्यातो गच्छंस्तिष्ठन्नुपविशन् शयानो वान्यथा वा स्थितः सन् सर्वदा सर्वत्र माम् एकम् एव परं ब्रह्मानुसंधे हि ।  
+एवं दृष्टं स्पृष्टं श्रुतं मतं विज्ञातं च सर्वं  
+सर्वदा ब्रह्मैव पश्यन्तं त्वामहं परमात्मा  
+स्वात्मत्वेन सम्यग्-विज्ञातश्चक्षुषो रूपवद् वृत्तेर् बहिर्-अन्तश् च सर्वत्रोपलभ्यमानः सन् सर्व-पापेभ्यः ।  
+अत्र पाप-शब्देन पुण्यपापात्मकानि कर्माणि गृह्यन्ते ।
 
-तेभ्यः पापेभ्यः पापकार्येभ्यो जन्मजरामृत्युवन्धेभ्यो मोक्षयिष्यामि । जन्मादिबन्धनिर्मुक्तं करिष्यामीत्यर्थः । यद्वा पापानि कर्माणि पापपदेन तत्कारणभूताश्चाविद्याकामाश्च गृह्यन्ते । सर्वेभ्यः पापेभ्योऽविद्याकामकर्मभ्यः संततजराजन्ममृत्युदुःखप्रवाहहेतुभ्यः सम्यङ् मोचयिष्यामि । नित्यः कूटस्थोऽसङ्गचिद्रूपः परिपूर्ण एवाहमिति नित्यकूटस्थासङ्गचिन्मात्रस्वरूपस्य स्वात्मनो याथात्म्यप्रकाशनेनारोपितदेहेन्द्रियादिसर्वदृश्यतद्धर्मतत्कर्मतदवस्थासंबन्धरहितमेवात्मानमाकाशवदसङ्गमविक्रिये परिपूर्णमेकरसमेव सदा सर्वत्र ग्राहयित्वा सर्वत्र स्वमात्रग्रहणेनाविद्यां वासनात्मिकां कामांश्च कर्माण्यपि सर्वाणि निर्मूल्य विपरीतभावं निःशेषं विध्वस्य पूर्णश्चिदानन्द एक एवाहमस्मीति वृत्तिमप्रतिबद्धां कारयित्वा सर्वदा मुक्तोऽहमिति मुक्तमेवात्मानं भावयिष्याम्येवात्मानमविद्यातत्कार्यबन्धनिर्मुक्तं निर्विशेषब्रह्मात्मना स्थितं साक्षादपरोक्षीकृत्य जीवन्नेव मुक्तस्त्वं मा शुचः ‘तत्र को मोहः कः शोक एकत्वमनुपश्यतः’ इति स्वात्मैकत्वं पश्यतो विदुषः शोकाभावश्रवणात्सर्वमात्मानमेव पश्यन्मुक्तस्त्वं शोकं मा कार्षीः । स्वातिरिक्तमनर्थकारणमर्थान्तरं पश्यत एव मूढतमस्य शोको नत्वमेवेदं सर्वमिति स्वमेव सर्वं पश्यतो विदुषः शोककारणं संभवति तदभावात्त्वं मा शुच इत्यर्थः । यद्वा ‘अशोच्यानन्वशोचस्त्वम्’ इत्युपक्रान्तं शोकापनोदनमुपसंहरति भगवान्मा शुचस्त्वमिति । अद्वैतं पश्यतश्चात्मनोऽकर्तृत्वं च पश्यतस्तव शोको न युक्त इत्युपक्रान्तशोकापनोदनमेवानूद्यते नतु विदुषः शोकं संभाव्य तस्यापनोदः क्रियते ।
+तेभ्यः पापेभ्यः पाप-कार्येभ्यो जन्म-जरामृत्युवन्धेभ्यो मोक्षयिष्यामि ।  
+जन्मादि-बन्ध-निर्मुक्तं करिष्यामीत्यर्थः ।  
+यद् वा पापानि कर्माणि पाप-पदेन तत्-कारणभूताश्चाविद्या-कामाश् च गृह्यन्ते ।  
+सर्वेभ्यः पापेभ्यो ऽविद्या-काम-कर्मभ्यः संतत-जरा-जन्म-मृत्युदुःख-प्रवाह-हेतुभ्यः सम्यङ् मोचयिष्यामि ।  
+नित्यः कूटस्थो ऽसङ्गचिद्-रूपः परिपूर्ण एवाहम् इति  
+नित्य-कूट-स्थासङ्ग-चिन्मात्र-स्वरूपस्य स्वात्मनो याथात्म्य-प्रकाशनेनारोपितदेहेन्द्रियादि-सर्व-दृश्य तद् धर्म तत्-कर्म तद् अवस्था-संबन्ध-रहितमेवात्मानमाकाशवदसङ्गम् अविक्रिये परिपूर्णमेकरसम् एव सदा सर्वत्र ग्राहयित्वा  
+सर्वत्र स्व-मात्र-ग्रहणेनाविद्यां वासनात्मिकां कामांश् च कर्माण्य् अपि सर्वाणि निर्मूल्य विपरीत-भावं निःशेषं विध्व् अस्य पूर्णश् चिद् आनन्द एक एवाहमस्मीति वृत्तिमप्रतिबद्धां कारयित्वा  
+सर्वदा मुक्तोऽहमिति मुक्तमेवात्मानं भावयिष्याम्येवात्मानम्  
+अविद्या तत्-कार्य-बन्ध-निर्मुक्तं निर्विशेष-ब्रह्मात्मना स्थितं  
+साक्षाद्-अपरोक्षीकृत्य जीवन्नेव मुक्तस्त्वं मा शुचः  
+ऽतत्र को मोहः कः शोक एकत्वमनुपश्यतःऽ इति स्वात्मैकत्वं पश्यतो विदुषः  
+शोकाभाव-श्रवणात् सर्वम् आत्मानम् एव पश्यन् मुक्तस्त्वं शोकं मा कार्षीः ।  
+स्वातिरिक्तम् अनर्थ-कारणम् अर्थान्तरं पश्यत एव मूढतमस्य शोको  
+नत्वमेवेदं सर्वम् इति स्वम् एव सर्वं पश्यतो विदुषः  
+शोक-कारणं संभवति तद् अभावात्त्वं मा शुच इत्य् अर्थः ।  
+यद् वा ऽअशोच्यानन्वशोचस्त्वम्ऽ इत्य् उपक्रान्तं शोकापनोदनमुपसंहरति भगवान् मा शुचस्त्वम् इति ।  
+अद्वैतं पश्यतश्चात्मनो ऽकर्तृत्वं च पश्यतस् तव शोको न युक्त  
+इत्य् उपक्रान्तशोकापनोदनमेवानूद्यते न तु विदुषः  
+शोकं संभाव्य तस्यापनोदः क्रियते ।
 
-‘तत्र को मोहः कः शोकः’ इत्यादिश्रुतिविरोधप्रसङ्गात् ‘न शोचति न काङ्क्षति’ इत्युक्तस्ववचनव्याघातप्रसंगाच्चोपसंहारार्थकमेवेदं वचनमिति युक्तं । एवं निर्विशेषमेव परं ब्रह्म स्वात्मना समधिगतमनुसंदधतो विदुषस्तदनुसंधानफलं सम्यग्ज्ञानं तत्फलं विदेहकैवल्यं च ‘ज्ञात्वा विशते तदनन्तरम्’ इति पूर्वमेव निरूपितं न पुनरत्र निरूपितव्यं भवति । यस्माज्ज्ञानकर्मणोः साध्यसाधनभाव एवात्र सम्यङ्निरूपितः सर्वज्ञेनेश्वरेण, तस्मात्सिद्धं कर्मकाण्डस्य ब्रह्मकाण्डस्य च मोक्षकारणत्वम् । एवमारुरुक्षोरारूढस्य चोभयोरार्त्यन्तिकसंसारदुःखोपशान्तये नियमेन कर्तव्यांशं विभज्य दर्शयित्वा तत्फलमप्युपपाद्य ज्ञानकर्मणोर्मोक्षसाधनत्वावधारणेन सर्वेषामपि वेदानां सकलाया अपि गीतायाश्च निर्विशेषब्रह्मपरत्वमेव सूचयित्वा ‘इति ते ज्ञानम्’ इत्युपक्रान्तं शास्त्रमुपसंहृत्य’ अधुना शास्त्रप्रवर्तकानामस्य मोक्षशास्त्रस्य संप्रदायप्रवर्तने नियममाह--
+ऽतत्र को मोहः कः शोकःऽ इत्यादि-श्रुति-विरोध-प्रसङ्गात् ऽन शोचति  
+न काङ्क्षतिऽ इत्युक्तस्व-वचन-व्याघात-प्रसंगाच्चोपसंहारार्थकमेवेदं वचनम् इति युक्तं ।  
+एवं निर्विशेषम् एव परं ब्रह्म स्वात्मना समधिगतमनुसंदधतो विदुषस्तद्-अनुसंधान-फलं सम्यग्-ज्ञानं तत्फलं विदेहकैवल्यं च ऽज्ञात्वा विशते  
+तदनन्तरम्ऽ इति पूर्वम् एव निरूपितं न पुनर् अत्र निरूपितव्यं भवति ।  
+यस्माज्ज्ञान-कर्मणोः साध्य-साधन-भाव एवात्र सम्यङ्निरूपितः सर्वज्ञेनेश्वरेण,  
+तस्मात् सिद्धं कर्म-काण्डस्य ब्रह्म-काण्डस्य च मोक्ष-कारणत्वम् ।  
+एवम् आरुरुक्षोर् आरूढस्य चोभयोरार्त्यन्तिक-संसार-दुःखोपशान्तये नियमेन कर्तव्यांशं विभज्य दर्शयित्वा  
+तत् फलम् अप्य् उपपाद्य ज्ञान-कर्मणोर्  
+मोक्ष-साधनत्वावधारणेन सर्वेषाम् अपि वेदानां सकलाया अपि गीतायाश् च निर्विशेष-ब्रह्म-परत्वम् एव सूचयित्वा  
+ऽइति ते ज्ञानम्ऽ इत्य् उपक्रान्तं शास्त्रमुपसंहृत्यऽ अधुना शास्त्र-प्रवर्तकानाम् अस्य मोक्ष-शास्त्रस्य संप्रदाय-प्रवर्तने नियममाह--
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-सर्वैति । सर्वे च ते धर्माश्चेति सर्वधर्माः । सर्वधर्मशब्देन अधर्मो ऽपि गृह्यते । ‘त्यज धर्ममधर्मं च उभे सत्यानृते त्यज । उभे सत्यानृते त्यक्त्वा येन त्यजसि तं त्यज ॥ ’ इति श्रुत्यनुरोधेन सर्वधर्मानधर्मांश्च परित्यज सर्वकर्माणि संन्यस्येत्यर्थः, नैष्कर्म्यस्य विवक्षितत्वात् । ततः किं कर्तव्यमिति तत्राह — शरणमिति सर्वप्रत्यगभेदेन सन्तं परमात्मानं मामेकं न मत्तो ऽन्यत्किंचिदस्त्यहमेवेदं सर्वमिति शरणं व्रज । ततस्त्वं किं करोषीति तत्राह—मोक्षयिष्यामीति । एवं निश्चयबुद्धिं त्वा त्वामहं स्वात्मभावप्रकाशीकरणेन सर्वपापेभ्यो धर्माधर्मनिमित्तेभ्यः पुण्यपापतन्मिश्रेभ्यो मोक्षयिष्यामि । उक्तं चैतत् । ‘नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता’ इति । एवंरूपा भगवत्प्रपत्तिः मां तारयेन्न वेति संदिग्ध मा शुचः शोकं मा कार्षीरित्यर्थः ।  
-एवं स्वाविद्याद्वयतत्कार्यनिवर्तकत्वेन प्रसिद्धं सर्ववेदान्तसिद्धान्तसारसंग्रहभूतं निष्ठाद्वयमधिकृत्य प्रवृत्तं गीताशास्त्रमुपदिश्याथेदानीं सर्वशास्त्रसंप्रदाय नियमविधिमुपदिशति—
+सर्वैति ।  
+सर्वे च ते धर्माश् चेति सर्व-धर्माः ।  
+सर्व-धर्म-शब्देन अधर्मो ऽपि गृह्यते ।  
+‘त्यज धर्ममधर्मं च उभे सत्यानृते त्यज ।  
+उभे सत्यानृते त्यक्त्वा येन त्यजसि तं त्यज ॥  
+’ इति श्रुत्य्-अनुरोधेन सर्वधर्मानधर्मांश्च परित्यज  
+सर्व-कर्माणि संन्यस्येत्यर्थः, नैष्कर्म्यस्य विवक्षितत्वात् ।  
+ततः किं कर्तव्यम् इति तत्राह — शरणम् इति  
+सर्व-प्रत्यगभेदेन सन्तं परमात्मानं मामेकं न मत्तो ऽन्यत्किंचिद् अस्त्य् अहम् एवेदं सर्वम् इति शरणं व्रज ।  
+ततस्त्वं किं करोषीति तत्राह—मोक्षयिष्यामीति ।  
+एवं निश्चयबुद्धिं त्वा त्वामहं स्वात्मभाव-प्रकाशी-करणेन  
+सर्व-पापेभ्यो धर्माधर्म-निमित्तेभ्यः पुण्य-पाप-तन्-मिश्रेभ्यो मोक्षयिष्यामि ।  
+उक्तं चैतत् ।  
+‘नाशयाम्य् आत्म-भावस्थो ज्ञान-दीपेन भास्वता’ इति ।  
+एवं-रूपा भगवत्-प्रपत्तिः मां तारयेन्न वेति संदिग्ध मा शुचः शोकं मा कार्षीर् इत्य् अर्थः ।  
+एवं स्वाविद्या-द्वय तत्-कार्य-निवर्तकत्वेन प्रसिद्धं सर्व-वेदान्त-सिद्धान्त-सार-संग्रह-भूतं निष्ठाद्वयम् अधिकृत्य  
+प्रवृत्तं गीताशास्त्रमुपदिश्याथेदानीं सर्व-शास्त्र-संप्रदाय नियमविधिमुपदिशति—
+</details>
 </details>
 </details>
 
@@ -4209,3 +5552,33 @@ Forsaking all duties, come to me as (your) sole refuge. I will release you from 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P259]] SLOKAM 66  
+सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।  
+अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥  
+sarvadharmAn parityajya mAm ekam SaraNam vraja ।  
+aham tvA sarvapapebhyo mokshayishyAmi mA Suca: ॥  
+Meaning:  
+
+Completely relinquishing all dharmas, seek Me alone for refuge. I will free you from all sins and hence do not worry.
+
+Comments: Relinquishing all dharmas means complete relinquishment of all sense of agency, fruits etc., whatever may be the path pursued, j~nAna, karma or bhakti. This has reference to the concept of abandonment (tyAga), elucidated in the beginning of the chapter.
+
+If one practices such abandonment, the Lord says that He will be released from all sins, meaning the sins which results from time immemorial due to past karma, because once a man becomes a devotee giving up agency and fruits of action, no sin can accrue to him anymore.
+
+This sloka gives solace to the devotees who may fear that they may not attain the goal due to the evil karma that they have done before the rise of bhakti. KrshNa has already given a promise to this effect in the ninth adhyAya in sloka 30-31 where He said that even a worst sinner will be redeemed if he resorts to the Lord.
+
+The discourse of the Gita was started with sloka 11, chapter 2, aSocyAn anvaSocastvam, "you are grieving about those who need not be worried about". The discourse ends here with the words mA Suca:, "do not grieve". Hence this [[P260]] is called the carama sloka, the last verse of the Gita. The rest can be considered as the epilogue. When the carama sloka taken as that enjoining prapatti, meaning is as follows.
+
+‘mAm ekam SaraNam vraja’ - SrI Oppiliappan utsavar with thAyAr sarvadharmAn denotes all the disciplines enjoined in the VedAs such as daharavidya, sadvidyA etc. which require the understanding of the Upanishads for which not everyone is qualified. It also refers to those who are not capable of following the paths of j~nAna yoga, karma yoga or bhakti yoga as these require mental and physical discipline which does not come easily. Most important thing to remember is that this does not mean that one can relinquish karmas that should be done according to varNAsrama. So what is meant by parityajya?
+
+parityajya means that the prapatti does not require any other qualification [[P261]] except the feeling of akincanya, helplessness of not being able to follow any other path except that of abject surrender.
+
+mAm ekam SaraNam vraja - By this the Lord asks the prapanna to seek refuge in Him alone with the belief that He alone can help. This is whattermed as goptrtva varaNam, accepting the Lord alone as the saviour and mahAviSvAsam, unflinching faith that He will protect.
+
+aham tvA sarvapApebhyo mokshayishyAmi, says the Lord, meaning that once you surrender to Him body and soul you become His property and the onus of rescuing you from all the sins becomes His.
+
+mA Suca: - The prapanna need have no fear either about his past karma, sancita karma, which has not started giving result, nor about the future karma, AgAmi karma, the result of which does not adhere to him because he is acting with the attitude that he is not the doer but only an instrument in the hands of the Lord. He had to live only till the present karma, prArabda, is exhausted and after that he has no more births. Even the result of the prArabda karma which has already started to act on him, does not affect him due to the mercy of the Lord.
+</details>

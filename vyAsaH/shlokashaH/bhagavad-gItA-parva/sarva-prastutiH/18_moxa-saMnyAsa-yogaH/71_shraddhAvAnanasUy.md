@@ -16,9 +16,11 @@ title = "71 श्रद्धावाननसूयश्च"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/71_shraddhAvAnanasUy.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 श्रद्धावाननसूयश्च श्रृणुयादपि यो नरः।  
 सोऽपि मुक्तः शुभाल्ँ लोकान्प्राप्नुयात्पुण्यकर्मणाम्॥18.71॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,139 @@ title = "71 श्रद्धावाननसूयश्च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/71_shraddhAvAnanasUy.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.71॥ श्रद्धावान् अनसूयश्च यो नरः श्रृणुयाद् अपि तेन श्रवणमात्रेण **सो ऽपि** भक्तिविरोधिपापेभ्यो **मुक्तः पुण्यकर्मणां** मद्भक्तानां **लोकान्** समूहान् **प्राप्नुयात्।**
-</details>
+॥18.71॥ श्रद्धावान् अनसूयश् च यो नरः श्रृणुयाद् अपि,  
+तेन श्रवण-मात्रेण **सो ऽपि** भक्ति-विरोधि-पापेभ्यो **मुक्तः**  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥18.71॥ श्रद्धावाननसूयश्च इति चकारादत्रानुषक्तानामपि प्रागुक्तानां प्रणिपातपरिप्रश्नसेवानां ग्रहणम्। श्रृणुयात् इत्यनेन आचार्यसकाशादिति गम्यते। श्रूयते हि -- तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत् \[मुं.उ.1।2।12\] इति। आचार्याद्ध्येव विद्या विदिता साधिष्ठं प्रापत् \[छां.उ.4।9।3\] इति। एतेन स्वयं ग्रन्थनिरीक्षणमन्यायेनान्यस्माद्ग्रहणं च व्यवच्छिद्यते। सोऽपि इति विलम्बः सूच्यते। तेनभक्तिविरोधिभ्यो मुक्त इत्युक्तम्। अन्यथा विध्यन्तरवैयर्थ्यादिप्रसङ्ग इति भावः। अर्थज्ञानादिमतश्च कैमुत्यमपि शब्देन व्यञ्जितम्। प्रवचनपठनयोर्मोक्षैकान्तफलस्य पूर्वमुक्तत्वात् सहभावेनाग्र्यप्रायन्यायाच्छ्रवणेऽपि तादृशफलं भगवदभिप्रेतं स्वीकर्तुमुचितम्। नरककल्पस्वर्गादिप्राप्तेरनभिमतत्वान्मद्भक्तानांलोकान्समूहानित्युक्तम्। अत्र पाठश्रवणादिप्रीतो भगवान् स्वभक्तान् प्रापयति। भगवद्भक्तानां प्राप्तिर्हि योगोपदेशादिद्वारा मोक्षाय स्यात्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.71 A man who, with faith and without cavilling, hears the Gita when faught by a alified teacher, he too is, by such hearing, released from all evil incompatible with devotional life. He shall reach the Lokas, i.e., the realms of the hosts of My devotees who have done virtuous acts, and who will facilitate the growth of devotion in these new arrivals and lead them ultimately to liberation.
+A man who, with faith and without cavilling, hears the Gita when faught by a alified teacher, he too is, by such hearing, released from all evil incompatible with devotional life.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**श्रद्धावान् अनसूयश् च** इति चकाराद् अत्रानुषक्तानाम् अपि  
+प्रागुक्तानां प्रणिपात-परिप्रश्न-सेवानां ग्रहणम्।  
+
+**श्रृणुयात्** इत्य् अनेनाचार्य-सकाशाद् इति गम्यते।  
+श्रूयते हि --  
+
+> तद्-विज्ञानार्थं स गुरुम् एवाभिगच्छेत् \[मुं.उ.1।2।12\]  
+
+इति,  
+
+> आचार्याद् ध्य् एव विद्या विदिता साधिष्ठं प्रापत् \[छां.उ.4।9।3\]
+
+इति।  
+एतेन स्वयं ग्रन्थ-निरीक्षणम् अन्यायेनान्यस्माद् ग्रहणं च व्यवच्छिद्यते।  
+
+**सो ऽपि** इति विलम्बः सूच्यते।  
+तेन **भक्ति-विरोधिभ्यो मुक्त** इत्य् उक्तम्।  
+अन्यथा विध्यन्तर-वैयर्थ्यादि-प्रसङ्ग इति भावः।  
+अर्थ-ज्ञानादिमतश् च कैमुत्यम् **अपि**-शब्देन व्यञ्जितम्।
+</details>
+</details>
+
+**पुण्य-कर्मणां** मद्-भक्तानां **लोकान्** समूहान् **प्राप्नुयात्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+He shall reach the Lokas, i.e., the realms of the hosts of My devotees who have done virtuous acts, and who will facilitate the growth of devotion in these new arrivals and lead them ultimately to liberation.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रवचन-पठनयोर् मोक्षैकान्त-फलस्य पूर्वम् उक्तत्वात्  
+सहभावेनाग्र्य-प्राय-न्यायाच् छ्रवणे ऽपि  
+तादृश-फलं भगवद्-अभिप्रेतं स्वीकर्तुम् उचितम्।  
+
+नरक-कल्प-स्वर्गादि-प्राप्तेर् अनभिमतत्वान्  
+**मद्-भक्तानां लोकान् समूहान्** इत्य् उक्तम्।  
+अत्र पाठ-श्रवणादि-प्रीतो भगवान् स्व-भक्तान् प्रापयति।  
+भगवद्-भक्तानां प्राप्तिर् हि योगोपदेशादि-द्वारा मोक्षाय स्यात्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'And whoso man, in faith, and exempt from envy, even hears (it), he also is released and shall reach the Blessed Abodes of the Righteous.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P78]] Sloka 18.71
+
+Dƒावाननसूयु¹ शृणुयादपि यो नरः ।  
+सोऽपि मु•ः शुभाँ¥लोकाp‡ाÝुया]पुÚयकमnणाम् ।। 71 ॥  
+Dƒावान् Having shraddhaa अनसूयु: च and being without asuya or jealousy यो नर: that person who  
+शृणुयात् अपि even if hears this स: अपि he also मु•: having got rid of all evils obstructing bhakti  
+पुÚयकमnणां शुभान् लोकान् ‡Ýोति joins the groups of my devotees who have done punya karmas.  
+Dƒावान् अनसूयु¹ यो नरः शृणुयाद् अपि, तेन DवणमाŸेण सः अपि भि•विरोधिपापेÁयो मु•ः पुÚयकमnणां मÊ•ानां  
+लोकान् - समूहान् ‡ाÝुयात् ।  
+
+Page 78 of 91
+
+[[P79]] Dƒावान् अनसूयु¹ यो नरः शृणुयाद् अपि, - One who, having faith and being without any jealousy, just  
+
+listens to this,
+
+तेन DवणमाŸेण – by mere hearing alone,  
+सः अपि भि•विरोधिपापेÁयो मु•ः – being released from all evils that are obstructing bhakti,  
+पुÚयकमnणां मÊ•ानां लोकान् - समूहान् ‡ाÝुयात् – joins the lokas or groups of my devotees who have  
+
+done meritorious deeds.
+
+अनसूयु¹ – The word च denotes ‡णिपात, पYर‡&, सेवा etc told earlier, तिÔिƒ ‡णिपातेन पYर‡&ेन सेवया ।  
+उपदे©यिpत ते „ानं „ानिन: त‚वदÍशnन:. Previous sloka, adhyayana was told thru an Acharya only.  
+Here also Dुणुयादपि means through Acharya only and hence ‡णिपात and others also to be  
+included. The shruti ordains that one should learn only from an Acharya as परी©य लोकान्  
+कमnचितान् ‹ाŒणो निवÎदमायात् । तिÔ„ानाथ• स गु}मेवाभिग¼छेत् समि]पणि: DोिŸयं ‹Œनि‰म् (मु. 1-2-12). After  
+
+experiencing the benefits gained through karmas and realizing that they are all meager and short lived etc, one should get nirveda – metaphysical agony it is said. Then one should
+
+approach an Acharya who is has „ान and अनु‰ान both - in a proper way स·यक् उपस•ाय – holding  
+samits etc This is a नियमविधि. Though there are many ways to learn, and some other ways such  
+
+as reading books by oneself etc shruti says one should learn only through an Acharya and that
+
+is the niyama vidhi. Because shruti says आचायाnƒैव वि•ा विgदता साधि‰ं ‡ापत् (छा. 4-9-3).  
+
+Knowledge becomes useful only when acquired through an Acharya. Acquiring through any other means does not yield the required benefits and it can also do damage. Swamy Deshikan
+
+says here, एतेन †वयं Ópथनिरीiणम्-अpयायेन अpय†मात् Óहणम् च •वि¼छ•ते – learning by reading books  
+
+by one self would not give the desired benefits. For Brahmavidya that is what shruti says. Also learning from others in the wrong way – hiding behind and listening to lectures or asking questions to confirm what one does not know clearly without approaching as a shishya – or testing a Guru by asking questions for which one does not know the answer etc. One reads a book and gets some doubts. What should one do? One should approach an acharya in proper way and request for upadesha. But if we ask questions and try to learn the answers without approaching Acharya in proper way, it is not right says Swamy Deshikan. If we do not know the Page 79 of 91 [[P80]] answer or have doubt inspite of learning thru Acharya, one may ask questions at the right time
+
+etc. Not to test an Acharya etc. So अpयायेन अpय†मात् Óहणम् is not to be done. In Yajnyavalkya’s  
+
+prakarana we can see some of these aspects clearly – when Gargi asks a question,
+
+Yajnyavalkya says अति‡&ान् पृ¼छसि गाÍगn – you do not know this as you have not learnt it yet and  
+
+so should not ask questions about something you have not even studied he says, and in order to test if Guru knows it or not is wrong.
+
+सोऽपि मु•: - This indicates there could be delay but gradually even one who just listens to this  
+
+shastra from an Acharya would ultimately attain moksha by performing the various means ordained in shrutis. Else if by mere listening itself one attains moksha, the various means such
+
+as उपासनाs taught in shastra would be futile. In सोऽपि, the word अपि indicates those who study  
+with अथn„ान which is understood because if mere listening can remove evils, there is no need to  
+
+specifically mention about studying with meanings.
+
+In previous slokas, the aspects of teaching someone and also doing adhyayana were extolled and Bhagavan said such a one is dear to HIM and they would attain HIM finally. So the same
+
+benefits are to be understood for Dवण also.  
+Because any other fruits such as attaining svarga and others are not desirable, पुÚयकमnणाम् is not  
+about svarga and other benefits. That is way Bhagavan says मÊ•ानां लोकान् explained as  
+समूहान्. So those who listen to Bhagavadgita would join the devotees of Bhagavan. When one is  
+in the group of Bhagavad Bhaktas, they would get opportunities to get योगोपदेश etc and then can  
+
+attain moksha gradually is the bhaava.
 </details>
 </details>
 
@@ -52,6 +169,17 @@ title = "71 श्रद्धावाननसूयश्च"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/71_shraddhAvAnanasUy.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.71॥ --,**श्रद्धावान्** श्रद्दधानः **अनसूयश् च** असूयावर्जितः सन् इमं ग्रन्थं **श्रृणुयादपि  
+यो नरः;** अपि शब्दात् किमुत अर्थ-ज्ञानवान्; **सो ऽपि** पापात् **मुक्तः शुभान्** प्रशस्तान् **लोकान् प्राप्नुयात् पुण्य-कर्मणाम्** अग्निहोत्रादि-कर्मवताम्॥  
+शिष्यस्य शास्त्रार्थ-ग्रहणाग्रहण-विवेक-बुभुत्सया पृच्छति।  
+तद् अग्रहणे ज्ञाते पुनः ग्राहयिष्यामि उपायान्तरेणापि इति प्रष्टुः अभिप्रायः।  
+यत्नान्तरं च आस्थाय शिष्यस्य कृतार्थता कर्तव्या  
+इति आचार्य-धर्मः प्रदर्शितो भवति --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.71॥ --,**श्रद्धावान्** श्रद्दधानः **अनसूयश्च** असूयावर्जितः सन् इमं ग्रन्थं **श्रृणुयादपि यो नरः;** अपिशब्दात् किमुत अर्थज्ञानवान्; **सोऽपि** पापात् **मुक्तः शुभान्** प्रशस्तान् **लोकान् प्राप्नुयात् पुण्यकर्मणाम्** अग्निहोत्रादिकर्मवताम्॥ शिष्यस्य शास्त्रार्थग्रहणाग्रहणविवेकबुभुत्सया पृच्छति। तदग्रहणे ज्ञाते पुनः ग्राहयिष्यामि उपायान्तरेणापि इति प्रष्टुः अभिप्रायः। यत्नान्तरं च आस्थाय शिष्यस्य कृतार्थता कर्तव्या इति आचार्यधर्मः प्रदर्शितो भवति --,
@@ -94,39 +222,50 @@ taking the help of a different method.
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.71॥ प्रवक्तुरध्येतुश्च फलमुक्त्वा श्रोतुरपि फलमाह --
-**श्रद्धावानिति।** शृणुयादपि अक्षरश्रवणं कुर्यादपि किमु
-वक्तव्यमादरेणार्थग्रहणं यः कुर्यात्स उक्तं फलं प्राप्नुयादिति।
-स्पष्टार्थः श्लोकः। तथाचोक्तं श्रीभागवते -- वासुदेवकथाप्रश्नः
-पुरुषांस्त्रीन्पुनाति हि। वक्तारं प्रच्छकं श्रोतॄंस्तत्पादसलिलं यथा
+॥18.71॥ प्रवक्तुरध्येतुश्च फलम् उक्त्वा श्रोतुर् अपि फलम् आह --
+**श्रद्धावान् इति।** शृणुयाद् अपि अक्षर-श्रवणं कुर्याद् अपि किमु
+वक्तव्यम् आदरेणार्थ-ग्रहणं यः कुर्यात् स उक्तं फलं प्राप्नुयादिति।
+स्पष्टार्थः श्लोकः।  
+तथा चोक्तं श्री-भागवते -- वासुदेव-कथा-प्रश्नः
+पुरुषांस्त्रीन्पुनाति हि।  
+वक्तारं प्रच्छकं श्रोतॄंस्तत्-पाद-सलिलं यथा
 इति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.71॥ प्रवक्तुरध्येतुश्च फलमुक्त्वा श्रोतुरपि फलं कथयति। श्रद्धावान्
-श्रद्दधानोऽनसूयश्च पौरुषेयत्वात् श्रुतितो निकृष्टमिदमिति दोषदृष्टिरसूया
-तद्रहितः सन्निमं ग्रन्थं यो नरो यः कश्चिच्छ्रणुयादपि।
-नरशब्देनैतच्छ्रवणेनापि यो हीनो नासौ नरः किंतु पशुरिति सूचयति। सोऽपि
-मुक्तः पातकाद्रहितः पुण्यकर्मणामग्निहोत्राश्वमेधादिपुण्यकर्मवतां लोकान्
-शुभान्प्रशस्तान्प्राप्नुयात्। अपिशब्दात्किमुतार्थज्ञानवान्।
+॥18.71॥ प्रवक्तुरध्येतुश्च फलम् उक्त्वा श्रोतुर् अपि फलं कथयति।  
+श्रद्धावान्
+श्रद्दधानो ऽनसूयश् च पौरुषेयत्वात् श्रुतितो निकृष्टम् इदम् इति दोष-दृष्टिर् असूया
+तद् रहितः सन्निमं ग्रन्थं यो नरो यः कश्चिच् छ्रणुयादपि।
+नर-शब्देनैतच्छ्रवणेनापि यो हीनो नासौ नरः किंतु पशुर् इति सूचयति।  
+सो ऽपि
+मुक्तः पातकाद् रहितः पुण्य-कर्मणामग्निहोत्राश्व-मेधादि-पुण्य-कर्मवतां लोकान्
+शुभान् प्रशस्तान् प्राप्नुयात्।  
+अपि शब्दात् किमुतार्थ-ज्ञानवान्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.71॥ प्रवक्तुरध्येतुश्च फलमुक्त्वा श्रोतुरिदानीं फलं कथयति --
-श्रद्धावानिति। यो नरः कश्चिदप्यन्यस्योच्चैर्जपतः कारुणिकस्य सकाशात्
-श्रद्धावान् श्रद्धायुक्तस्तथा किमर्थमयमुच्चैर्जपत्यबद्धं वा जपतीति
-दोषदृष्ट्याऽसूयया रहितोऽनसूयश्च केवलं शृणुयादिमं ग्रन्थमपिशब्दात्
-किमुतार्थज्ञानवान् सोऽपि केवलाक्षरमात्रश्रोतापि मुक्तः पापैः शुभान्
-प्रशस्तान् लोकान् पुण्यकर्मणामश्वमेधादिकृतां प्राप्नुयात् ज्ञानवतस्तु
-किं वाच्यमिति भावः।
+॥18.71॥ प्रवक्तुरध्येतुश्च फलम् उक्त्वा श्रोतुर् इदानीं फलं कथयति --
+श्रद्धावान् इति।  
+यो नरः कश्चिद् अप्य् अन्यस्योच्चैर्जपतः कारुणिकस्य सकाशात्
+श्रद्धावान् श्रद्धा-युक्तस् तथा किम्-अर्थम् अयमुच्चैर्जपत्य-बद्धं वा जपतीति
+दोष-दृष्ट्या ऽसूयया रहितो ऽनसूयश् च केवलं शृणुयादिमं ग्रन्थम् अपि शब्दात्
+किम्-उतार्थ-ज्ञानवान् सो ऽपि केवलाक्षर-मात्र-श्रोतापि मुक्तः पापैः शुभान्
+प्रशस्तान् लोकान् पुण्य-कर्मणाम् अश्व-मेधादि-कृतां प्राप्नुयात् ज्ञानवतस्तु
+किं वाच्यम् इति भावः।
 </details>
-
 
 <details><summary>रामरायः - ७१</summary>
 
-श्रद्धावानिति। यो नरःश्रद्धावाननसूयसश्च सन्नावयोरिमं संवादं शृणुयादपि सोऽपि मुक्तःसन् पुण्यकर्मणां शुभाल्ँलोकान् प्राप्नुयात्। शृणुयादपीत्यपिशब्दार्थमाह—अपीति। श्रोताऽप्येवं, किमुत प्रज्ञावांस्तदर्थाभिज्ञ इत्यपेरर्थः। मुक्तस्य कथं पुण्यलोकप्राप्तिः? अत आह—पापादिति। नायं पुण्यपापविनिर्मुक्तः परमात्मज्ञानिवत्किन्तु पापादेव मुक्त इत्यर्थः। पुण्यकर्मणां स्वर्गिणाम्॥७१॥
+श्रद्धावान् इति।  
+यो नरःश्रद्धावाननसूयसश् च सन्नावयोरिमं संवादं शृणुयाद् अपि सो ऽपि मुक्तःसन् पुण्य-कर्मणां शुभाल्ँलोकान् प्राप्नुयात्।  
+शृणुयादपीत्यपिशब्दार्थमाह—अपीति।  
+श्रोताऽप्येवं, किमुत प्रज्ञावांस्तद्-अर्थाभिज्ञ इत्य् अपेरर्थः।  
+मुक्तस्य कथं पुण्य-लोक-प्राप्तिः? अत आह—पापादिति।  
+नायं पुण्य-पाप-विनिर्मुक्तः परमात्म-ज्ञानिवत् किन्तु पापाद् एव मुक्त इत्य् अर्थः।  
+पुण्य-कर्मणां स्वर्गिणाम्॥७१॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -136,14 +275,28 @@ And the man also who hears, full of faith and free from malice, even he, liberat
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-श्रद्धावानिति । विचाराध्ययनयोरनधिकारी योपि यश्च नरो नरमात्राकारवान् मूढो वा वृद्धो वा स्त्रीजनो वान्वहं श्रद्धावान् वक्तरि गीतायामपि परमेश्वरे च श्रद्धाभक्तिसंपन्नस्तथानसूयुरसूयादिदोषरहितो भूत्वा नित्यमिदं गीताशास्त्रं शृणुयात् सोपि श्रोतापि ज्ञानाज्ञानकृतेभ्यः पापेभ्यो मुक्तः सन् पुण्यकर्मणामश्वमेधादियागकर्तॄणां ये लोकास्तान् शुभान् अत्यन्तसुखकरान् प्राप्नुयात् । नित्यं गीताश्रवणमात्रेण सत्यादिपुण्यलोकान्प्राप्नोतीत्यर्थः ।  
-शास्त्रार्थे सम्यग्ज्ञाते शिष्यः कृतार्थ एव स्यादज्ञाते तु प्रकारान्तरेण बोधयित्वा तदज्ञानविपरीतग्रहणादिदोषमपास्य तस्य कृतार्थतासंपादनीयाऽयमाचार्यस्य धर्म इत्युपदेष्टॄणां सूचयितुमर्जुनस्य स्वबोधितार्थग्रहणं तदग्रहणं च विज्ञातुमिच्छया पृच्छति श्रीभगवान्-
+श्रद्धावान् इति ।  
+विचाराध्ययनयोर् अनधिकारी योपि यश् च नरो नर-मात्राकारवान् मूढो वा वृद्धो वा स्त्री-जनो वान्वहं श्रद्धावान् वक्तरि गीतायाम् अपि परमेश्वरे च श्रद्धा-भक्ति-संपन्नस्  
+तथानसूयुरसूयादि-दोष-रहितो भूत्वा नित्यम् इदं गीताशास्त्रं शृणुयात् सोपि श्रोतापि  
+ज्ञानाज्ञान-कृतेभ्यः पापेभ्यो मुक्तः सन् पुण्य-कर्मणाम् अश्व-मेधादि-याग-कर्तॄणां ये लोकास्तान् शुभान् अत्यन्त-सुख-करान् प्राप्नुयात् ।  
+नित्यं गीताश्रवण-मात्रेण सत्यादि-पुण्य-लोकान् प्राप्नोतीत्यर्थः ।  
+शास्त्रार्थे सम्यग्-ज्ञाते शिष्यः कृतार्थ एव स्यादज्ञाते तु प्रकारान्तरेण बोधयित्वा  
+तद् अज्ञान-विपरीत-ग्रहणादि-दोषम् अपास्य  
+तस्य कृतार्थता-संपादनीया ऽयमाचार्यस्य धर्म  
+इत्य् उपदेष्टॄणां सूचयितुम् अर्जुनस्य  
+स्व-बोधितार्थ-ग्रहणं तद् अग्रहणं च विज्ञातुमिच्छया पृच्छति श्रीभगवान्-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-श्रद्धावानिति । श्रद्धावान् यो नरः स्वस्य पठनशक्त्यभावे ऽपि परस्य पठतः शृणुयात् श्रोता श्रद्धावानपि किमुच्चैः पठति किमबद्धमिति दोषद्दष्टिं न कुर्यात् तद्व्यावृत्त्यर्थमनसूयुः असूयारहितः सन् शृणुयात् सो ऽपि सर्वपापैः मुक्तः सन् अश्वमेधादिपुण्यकर्मणां शुभान् लोकान् पाप्नुयात् ।  
-त्वयैकाग्रचित्तेन मदुपदिष्टार्थः किं यथावद्गृहीतः येन स्वाज्ञानजमोहनिवृत्तिः स्यात्, यदि ते मदुपदेशतः स्वप्रबोधो नोदितः तदा पुनरुपदेशं करोमीत्याशयेन श्रीभगवानुवाच—
+श्रद्धावान् इति ।  
+श्रद्धावान् यो नरः स्वस्य पठन-शक्त्य्-अभावे ऽपि परस्य पठतः शृणुयात् श्रोता  
+श्रद्धावान् अपि किम् उच्चैः पठति किम् अबद्धम् इति दोषद्दष्टिं न कुर्यात् तद् व्यावृत्त्य्-अर्थम् अनसूयुः  
+असूयारहितः सन् शृणुयात् सो ऽपि सर्व-पापैः मुक्तः सन् अश्व-मेधादि-पुण्य-कर्मणां शुभान् लोकान् पाप्नुयात् ।  
+त्वयैकाग्र-चित्तेन मद्-उपदिष्टार्थः  
+किं यथावद् गृहीतः येन स्वाज्ञान-जमोह-निवृत्तिः स्यात्, यदि ते मद्-उपदेशतः स्व-प्रबोधो नोदितः  
+तदा पुनर् उपदेशं करोमीत्याशयेन श्रीभगवानुवाच—
+</details>
 </details>
 </details>
 
@@ -175,7 +328,7 @@ The man who full of faith and uncarping may even listen to this,—even he being
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥18.68 -- 18.72॥ य इदमित्यादि धनञ्जयेत्यन्तम्। भक्तिमिति -- एतदेव मयि भक्तिकरणं यत् भक्तेष्वेतन्निरूपणम् +++(;N मद्भक्तेषु )+++। अभिधास्यति +++(S;;N मद्भक्तेष्वभि -- )+++ ; आभिमुख्येन शास्त्रोक्तप्रक्रियया; धास्यति वितरिष्यति \[ यः \] स मन्मयतामेति इति विधिरेवैष नार्थवादः। एवमन्यत्र।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -380,3 +533,25 @@ And the man, also, who with faith and without carping will listen (to this), wil
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P266]] SLOKAM 71  
+श्रद्धावाननसूयश्च श्रृणुयादपि यो नरः।  
+सोऽपि मुक्तः शुभा~ल्लोकान्प्राßुयात्पुण्यकर्मणाम्॥  
+SraddhAvAn anasUya: ca SrNuyAt api ya: nara: ।  
+sa: api mukta: SubhAn lokAn prApnuyAt puNyakarmaNAm॥  
+Meaning:  
+
+One who hears this with faith and without cavil, he also attains mukti and reaches auspicious worlds.
+
+Comments: And one who expounds this to other devotees of the Lord will attain Him and he is the dearest to the Lord. The study of this discourse is tantamount to the worship of the Lord through j~nAna yoga and one who listens to it with faith and without cavil shall also be released from bondage.
+
+Any work should have four requisites, anubandhacatushTayam, namely, the grantha (work), vishaya (subject matter), adhikAri (one qualified to study it) and prayojana (utility or the fruit). Even though BhagavadgIta is not a separate work but a part of the epic MahAbhArata, it has come to be treated as an independent work, grantha, by itself and hence we could say that the first two have been set out in the beginning by Sanjaya that it is a discourse of KrshNa to Arjuna, that is the grantha, and by the words of Arjuna himself 'yacchreya: syAt niScitam brUhi tanme', that it is Sreyas, about what is good for him, that is, the vishaya. Now the other two, namely, the adhikAri and prayojana are specified.
+
+The adhikAri is the one possessing devotion, austerity, wish to serve the Lord etc. and the prayojana, or the fruit is set out as attaining the supreme by [[P267]] listening, studying and expounding the discourse.
+
+The particular prayojana, that of extricating Arjuna from the delusion is also specified by the question KrshNa puts to him next.
+
+Krshna says -
+</details>

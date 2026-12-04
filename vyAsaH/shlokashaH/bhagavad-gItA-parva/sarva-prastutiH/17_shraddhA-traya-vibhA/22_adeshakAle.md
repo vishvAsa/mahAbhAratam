@@ -16,9 +16,11 @@ title = "22 अदेशकाले"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/17_shraddhA-traya-vibhA/22_adeshakAle.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अदेशकाले यद्दानमपात्रेभ्यश्च दीयते।  
 असत्कृतमवज्ञातं तत्तामसमुदाहृतम्॥17.22॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,122 @@ title = "22 अदेशकाले"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/22_adeshakAle.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥17.22॥**अदेशकाले अपात्रेभ्यश् च यद् दानं दीयते; असत्कृतं** पादप्रक्षालनादिगौरवरहितम्; **अवज्ञातं** सावज्ञम्; अनुपचारयुक्तं यद् दीयते **तत् तामसम् उदाहृतम्। एवं वैदिकानां यज्ञतपोदानानां सत्त्वादिगुणभेदेन भेद उक्तः। इदानीं तस्य एव वैदिकस्य यज्ञादेः प्रणवसंयोगेन तत्सच्छब्दव्यपदेश्यतया च लक्षणम् उच्यते --**
-</details>
+॥17.22॥ **अदेश-काले अपात्रेभ्यश् च यद् दानं दीयते, असत्कृतं** पाद-प्रक्षालनादि-गौरव-रहितम्, **अवज्ञातं** सावज्ञम् अनुपचार-युक्तं यद् दीयते **तत् तामसम् उदाहृतम्।**  
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥17.22॥ अदेशः कलिङ्गकीकटादिः। अकालो रात्र्यादिः। अपात्राणि पङ्क्तिदूषकमूर्खतस्करकितवबन्दिवैतालिकादयः। सत्कृतं सत्करणं तद्रहितमसत्कृतं तदाहपादप्रक्षालनेति। प्रतिग्रहीतृपुरुषावज्ञैव क्रियापर्यन्तप्रसारात्तद्विशेषणतया व्यपदिश्यत इत्यभिप्रायेणाऽऽहसावज्ञमिति। अवज्ञाया वाचिकादिविषयत्वमाहअनुपचारयुक्तमिति। शास्त्रप्रामाण्यानिश्चयेन सन्दिग्धपरलोकत्वात् पात्रेभ्यः स्वत्वोत्कर्षाभिमानोच्चासत्कारावज्ञे। देशादिसम्पत्तावप्यसत्कृतत्वादि परिहर्तव्यम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-17.22 That gift which is given to unworthy recipients at wrong place and time, without due respect, viz., without showing such signs of respect as cleansing the feet; with contempt, viz., with disdain and without courtesy - that is said to be of Tamasa nature. So far, the divisions due to differences of Gunas in respect of sacrifices, austerities and gifts as enjoined by the Vedas have been portrayed. Now is given the definition of Vedic sacrifices etc., according to their association with Pranava (i.e., the syllable Om), and as signified by the terms Tat and Sat.
+That gift which is given to unworthy recipients at wrong place and time, without due respect, viz., without showing such signs of respect as cleansing the feet; with contempt, viz., with disdain and without courtesy - that is said to be of Tamasa nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अदेशः कलिङ्ग-कीकटादिः। अकालो रात्र्यादिः। अपात्राणि पङ्क्ति-दूषक-मूर्ख-तस्कर-कितव-बन्दि-वैतालिकादयः।  
+
+सत्कृतं सत्करणं, तद्-रहितम् असत्कृतं, तद् आह -- **पाद-प्रक्षालनेति**।  
+प्रतिग्रहीतृ-पुरुषावज्ञैव क्रिया-पर्यन्त-प्रसारात् तद्-विशेषणतया व्यपदिश्यत इत्य् अभिप्रायेणाऽऽह -- **सावज्ञम्** इति।  
+अवज्ञाया वाचिकादि-विषयत्वम् आह -- **अनुपचार-युक्तम्** इति।  
+
+शास्त्र-प्रामाण्यानिश्चयेन सन्दिग्ध-परलोकत्वात् पात्रेभ्यः स्वत्वोत्कर्षाभिमानोच्चासत्कारावज्ञे।  
+देशादि-सम्पत्ताव् अप्य् असत्कृतत्वादि परिहर्तव्यम्।
+</details>
+</details>
+
+एवं वैदिकानां यज्ञ-तपो-दानानां सत्त्वादि-गुण-भेदेन भेद उक्तः।  
+इदानीं तस्यैव वैदिकस्य यज्ञादेः प्रणव-संयोगेन तत्-सत्-शब्द-व्यपदेश्यतया च लक्षणम् उच्यते --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+So far, the divisions due to differences of Gunas in respect of sacrifices, austerities and gifts as enjoined by the Vedas have been portrayed. Now is given the definition of Vedic sacrifices etc., according to their association with Pranava (i.e., the syllable Om), and as signified by the terms Tat and Sat.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That is considered Tāmasa-gift which is given in wrong place, wrong time and to wrong recipients; (given) without honor, without ceremony'.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P36]] Sloka 17.22 17.22
+
+अदेशकाले  
+अदेशकाले यद्दानमपात्रे  
+यद्दानमपात्रे  
+यद्दानमपात्रेभ्यश्च  
+भ्यश्च  
+दीयते  
+दीयते  
+दीयते ।  
+असत्कृतमवज्ञातं  
+असत्कृतमवज्ञातं तत्तामसमुदाहृतम्  
+तत्तामसमुदाहृतम्  
+तत्तामसमुदाहृतम् ।।।।।।।। 22 ॥  
+अदेशकाले In a place and at a time against what is prescribed by shastra अपात्रेभ्य: यत् दानं दीयते  
+daana that is given to unworthy recipients असत्कृतम् and daana given without due respect अवज्ञातं  
+and uncourteously, तत् तामसमुदाहृतम् that is said to be taamasa daana.  
+अदेशकाले  
+अदेशकाले अपात्रेभ्यः  
+अपात्रेभ्यः  
+अपात्रेभ्यः च यत्त्त्त् दानं  
+दानं  
+दानं दीयते  
+दीयते  
+दीयते, , , , असत्कृतं  
+असत्कृतं  
+असत्कृतं - पादप्रक्षालनादिगौरवरहितम्  
+पादप्रक्षालनादिगौरवरहितम्  
+पादप्रक्षालनादिगौरवरहितम्, , , , अवज्ञातं  
+अवज्ञातं  
+अवज्ञातं - सावज्ञम्  
+सावज्ञम्  
+सावज्ञम्, , , , अनुपचारयुक्तम्  
+अनुपचारयुक्तम्  
+यत्त्त्त् दीयते  
+दीयते  
+दीयते तत्  
+तत्  
+तत् तामसं  
+तामसं  
+तामसं उदाहृतम्  
+उदाहृतम्  
+उदाहृतम् ।  
+
+Daana given in a place and at a time not Daana given in a place and at a time not prescribed by shastra and and also to undeserving prescribed by shastra and and also to undeserving ones is taamasa daana. Also asatkrutam ones is taamasa daana. Also asatkrutam – means without means without means without respect like respect like respect like paada prakshaalana paada prakshaalana paada prakshaalana etc.
+
+etc.
+
+etc., Page 36 of 48 [[P37]] and
+
+and अवज्ञातम्  
+अवज्ञातम्  
+अवज्ञातम् – means with contempt or without the courtesy as ordained in shastra  
+
+means with contempt or without the courtesy as ordained in shastra means with contempt or without the courtesy as ordained in shastra – what ever what ever daana is given is daana is given is said to be taamasa daana.
+
+said to be taamasa daana.
+
+अदेश: - Means in an unholy place – such as where there are no devotees of Bhagavan.  
+अकाले – means during night etc – which is not said to be good time for giving daana  
+अपात्रेभ्य: - Giving to those who are not allowed to sit alongside for food, stupid persons, thieves,  
+
+gamblers and so on – they are said to be unworthy of receiving daana.
+
+असत्कृतम् – One should wash the feet of the person to whom daana is being given, offer arghya,  
+
+paadya etc. Without this kind of respect whatever is given is said to be taamasa.
+
+अवज्ञातम् – One should utter nice words – like ‘we are really blessed that you are receiving this  
+
+daana, it is our bhagya that we have such a person as you receiving daana and so on’. If one thinks he is superior to the one receiving and neglects him while giving daana, it is taamasa
+
+daana. So even in proper place and time, सत्कार etc are necessarily to be followed.  
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +152,15 @@ title = "22 अदेशकाले"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/22_adeshakAle.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥17.22॥ --,**अदेश-काले** अदेशे अपुण्य-देशे म्लेच्छा-शुच्यादि-संकीर्णे अकाले पुण्य-हेतुत्वेन  
+अप्रख्याते संक्रान्त्य्-आदि-विशेष-रहिते **अपात्रेभ्यश्**च मूर्खतस्करादिभ्यः;  
+देशादि-संपत्तौ वा असत्-कृतं च प्रिय-वचन-पाद-प्रक्षालन-पूजादि-रहितम् **अवज्ञातं** पात्र-परिभव-युक्तं च **यत् दानम्; तत् तामसम् उदाहृतम्**॥  
+यज्ञ-दान-तपः-प्रभृतीनां साद्-गुण्य-करणाय अयम् उपदेशः उच्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥17.22॥ --,**अदेशकाले** अदेशे अपुण्यदेशे म्लेच्छाशुच्यादिसंकीर्णे अकाले पुण्यहेतुत्वेन अप्रख्याते संक्रान्त्यादिविशेषरहिते **अपात्रेभ्यश्**च मूर्खतस्करादिभ्यः; देशादिसंपत्तौ वा असत्कृतं च प्रियवचनपादप्रक्षालनपूजादिरहितम् **अवज्ञातं** पात्रपरिभवयुक्तं च **यत् दानम्; तत् तामसम् उदाहृतम्**॥ यज्ञदानतपःप्रभृतीनां साद्गुण्यकरणाय अयम् उपदेशः उच्यते --,
@@ -83,37 +192,55 @@ sacrifices, gifts, austerities, etc. perfect:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.22॥ राजसतामसदानविभजनं स्पष्टार्थम्।
+॥17.22॥ राजसतामसदान-विभजनं स्पष्टार्थम्।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥17.22॥ असत्कृतं प्रियभाषणपादप्रक्षालनादिपूजासत्कारस्तद्रहितम्।
-अवज्ञातं पात्रपरिभवयुक्तम्। दानं प्रदेयं हिरण्यादि।
+॥17.22॥ असत्-कृतं प्रिय-भाषण-पाद-प्रक्षालनादि-पूजासत्कारस् तद् रहितम्।
+अवज्ञातं पात्र-परिभव-युक्तम्।  
+दानं प्रदेयं हिरण्यादि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥17.22॥ राजसं दानमुक्त्वा तामसं तदुदाहरति -- अदेशकालेऽपुण्यदेशे
-म्लेच्छाशुच्यादिसंकीर्णे अकाले अपुण्यहेतुत्वेन प्रख्यातेऽशौचकाले
-संक्रान्यत्यादिविशेषरहिते वा अपात्रेभ्यश्च मूर्खनटतस्कादिभ्यो
-देशादिसंपत्तावपि प्रियवचनपादप्रक्षालनपूजादिसत्काररहितमवज्ञातं
-पात्रपरिभवयुक्तं च यद्दानं तद्दानं तामसमुदाहृतम्।
+॥17.22॥ राजसं दानम् उक्त्वा तामसं तदुदाहरति -- अदेश-काले ऽपुण्य-देशे
+म्लेच्छा-शुच्यादि-संकीर्णे अकाले अपुण्य-हेतुत्वेन प्रख्याते ऽशौचकाले
+संक्रान्यत्यादि-विशेष-रहिते वा अपात्रेभ्यश् च मूर्ख-नटतस्कादिभ्यो
+देशादि-संपत्तावपि प्रिय-वचन-पाद-प्रक्षालन-पूजादि-सत्कार-रहितम् अवज्ञातं
+पात्र-परिभव-युक्तं च यद् दानं तद् दानं ताम-समुदाहृतम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥17.22॥ अदेशेति। अदेशे स्वतो वा दुर्जनसंसर्गाद्वा पापहेतावशुचिस्थाने;
-अकाले पुण्यहेतुत्वेनाप्रसिद्धे यस्मिन् कस्मिंश्चिदशौचकाले वा;
-अपात्रेभ्यश्च विद्यातपोरहितेभ्यो नटविटादिभ्यो यद्दानं दीयते;
-देशकालपात्रसंपत्तावप्यसत्कृतं प्रियभाषणपादप्रक्षालनपूजादिसत्कारशून्यं
-अवज्ञातं पात्रपरिभवयुक्तं च तद्दानं तामसमुदाहृतम्।
+॥17.22॥ अदेशेति।  
+अदेशे स्वतो वा दुर्जन-संसर्गाद् वा पापहेतावशुचि-स्थाने;
+अकाले पुण्य-हेतुत्वेनाप्रसिद्धे यस्मिन् कस्मिंश्चिदशौच-काले वा;
+अपात्रेभ्यश् च विद्या-तपो-रहितेभ्यो  
+नट-विटादिभ्यो यद् दानं दीयते;
+देश-काल-पात्र-संपत्तावप्य् असत्-कृतं प्रिय-भाषण-पाद-प्रक्षालन-पूजादि-सत्कार-शून्यं
+अवज्ञातं पात्र-परिभव-युक्तं च तद् दानं ताम-समुदाहृतम्।
 </details>
-
 
 <details><summary>रामरायः - २२</summary>
 
-अदेशेति। यद्दानमदेशकालेऽपात्रेभ्यश्च दीयते, यच्चासत्कृतमवज्ञातं तद्दानं तामसमुदाहृतम्। अदेशो दानानुचितदेशः। स च कीदृशोऽत आह— म्लेच्छेति। अनाख्यातशब्दं स्वयमेव व्याख्याति— अप्रख्यात इति। अप्रसिद्ध इत्यर्थः। देशकालपात्ररूपसम्पद्यपि सत्यां यदसत्कृतं दीयते, तद्दानं च तामसमित्याह— देशादीति। असत्कृतमिति। न विद्यते सत्कृतं सत्कारः पादप्रक्षालनपूजादिरूपो यस्मिन् कर्मणि तद् यथा तथा। यदवज्ञातं दीयते तच्च दानं तामसम्। पात्रपरिभवयुक्तं यथा तथेति क्रियाविशेषणम्। दीयत इति दानं द्रव्यं, न तु वितरणक्रियामात्रं, दीयत इत्यनेनानन्वयात्। वितीर्यमाणद्रव्यत्रैविध्यकथनाद् वितरणत्रैविध्यसिद्धिः। यद्वा दानं दीयत इति यद्द्रव्यं वितीर्यत इति यत्तद्दानं तद्वितरणमिति व्याख्येयम्। अथवा यद्दानं वितरणं दीयते क्रियते धातूनामनेकार्थत्वात्तद्दानं वितरणमिति॥२२॥
+अदेशेति।  
+यद् दानम् अदेश-काले ऽपात्रेभ्यश् च दीयते,  
+यच्चासत्-कृतम् अवज्ञातं तद् दानं ताम-समुदाहृतम्।  
+अदेशो दानानुचित-देशः।  
+स च कीदृशो ऽत आह— म्लेच्छेति।  
+अनाख्यात-शब्दं स्वयम् एव व्याख्याति— अप्रख्यात इति।  
+अप्रसिद्ध इत्य् अर्थः।  
+देश-काल-पात्र-रूपसम्पद्य् अपि सत्यां  
+यदसत्-कृतं दीयते, तद् दानं च तामसमित्याह— देशादीति।  
+असत्-कृतम् इति।  
+न विद्यते सत्कृतं सत्कारः पाद-प्रक्षालन-पूजादि-रूपो यस्मिन् कर्मणि तद् यथा तथा।  
+यद् अवज्ञातं दीयते तच् च दानं तामसम्।  
+पात्र-परिभव-युक्तं यथा तथेति क्रिया-विशेषणम्।  
+दीयत इति दानं द्रव्यं, न तु वितरण-क्रिया-मात्रं, दीयत इत्य् अनेनानन्वयात्।  
+वितीर्यमाण-द्रव्यत्रैविध्य-कथनाद् वितरण-त्रैविध्य-सिद्धिः।  
+यद् वा दानं दीयत इति यद् द्रव्यं वितीर्यत इति यत् तद् दानं तद् वितरणम् इति व्याख्येयम्।  
+अथवा यद् दानं वितरणं दीयते क्रियते धातूनाम् अनेकार्थत्वात् तद् दानं वितरणम् इति॥२२॥
 
 [[८३६]]
 </details>
@@ -125,14 +252,25 @@ The gift that is given at a wrong place or time, to unworthy persons, without re
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-अदेशेति । असत्कृतमर्घ्यपाद्यादिभिरनर्चितमवज्ञातमवमानप्रयुक्तं दानं यत्तत्तासममिति मुनिभिरुदाहृतम् ।  
-ननु देशकालपात्रद्रव्यमन्त्रतन्त्रादिस्वरूपं ज्ञात्वा यथाशास्त्रं वैदिकं कर्म श्रद्धाभक्तिविनयैः कर्तुं न शक्यते । तेन सर्वस्यापि वैदिकस्य कर्मणो वैगुण्यमेव प्रसज्यते तत्र कथमित्याकाङ्क्षायां ‘विद्वान् यजेत’ इति श्रवणाद्देशकालादिस्वरूपज्ञेन विदुषैव सर्वं कर्म विज्ञाय श्रद्धया कर्तव्यं तथापि यज्ञदानतपोव्रतादीनामतत्त्वज्ञेन क्रियमाणानामश्रद्धया वा भ्रमप्रमादादिना वा क्वचित्तन्त्रमन्त्रस्वरवर्णादिलोपेन वा वैगुण्ये प्राप्ते ओंतत्सदित्युक्त्या सर्वं सगुणं सफलं च भवतीति बोधयितुमयमुपदेशः क्रियते-
+अदेशेति ।  
+असत्-कृतम् अर्घ्य-पाद्यादिभिर् अनर्चितम् अवज्ञातम् अवमान-प्रयुक्तं दानं यत्-तत्ता-समम् इति मुनिभिर् उदाहृतम् ।  
+ननु देश-काल-पात्र-द्रव्यमन्त्र् अतन्त्रादि-स्वरूपं ज्ञात्वा  
+यथाशास्त्रं वैदिकं कर्म श्रद्धा-भक्ति-विनयैः कर्तुं न शक्यते ।  
+तेन सर्वस्यापि वैदिकस्य कर्मणो वैगुण्यम् एव प्रसज्यते  
+तत्र कथम् इत्य् आकाङ्क्षायां ‘विद्वान् यजेत’ इति श्रवणाद् देश-कालादि-स्वरूप-ज्ञेन विदुषैव सर्वं कर्म विज्ञाय  
+श्रद्धया कर्तव्यं तथापि यज्ञ-दान-तपो-व्रतादीनाम्  
+अतत्त्व-ज्ञेन क्रियमाणानाम् अश्रद्धया वा भ्रम-प्रमादादिना वा क्वचित् तन्त्र-मन्त्र-स्वर-वर्णादि-लोपेन वा वैगुण्ये प्राप्ते  
+ओंतत्सदित्य् उक्त्या सर्वं सगुणं सफलं च भवतीति  
+बोधयितुम् अयम् उपदेशः क्रियते-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अदेशेति । देशकालपात्रसंपत्तावपि म्लेच्छादिसंकीर्णः पापदेशो यो ऽयमदेशः तस्मिन्, संक्रान्त्यादिविशेषरहितत्वात् अकाले नटविटगायकेभ्यो ऽपात्रेभ्यो यद्दानं दीयते, प्रमादतो देशादिसंपत्तौ वा तत्र प्रियवचनपादप्रक्षालनपूजाऽऽदिवैरल्यादसत्कृतं स्वनीचबुद्धितो ऽवज्ञातं च तद्दानं तामसमुदाहृतम् ।  
-आहारयज्ञतपोदानानां राजसत्वादिदोषापनुत्तये को ऽयमुपाय इत्यपेक्षायां तेषां साङ्गुण्यायेममुपायमाह—
+अदेशेति ।  
+देश-काल-पात्र-संपत्तावपि म्लेच्छादि-संकीर्णः  
+पापदेशो यो ऽयमदेशः तस्मिन्, संक्रान्त्य्-आदि-विशेष-रहितत्वात् अकाले नट-विटगायकेभ्यो ऽपात्रेभ्यो यद् दानं दीयते, प्रमादतो देशादि-संपत्तौ वा तत्र प्रिय-वचन–पाद-प्रक्षालन-पूजाऽऽदिवैरल्यादसत्-कृतं स्वनीच-बुद्धितो ऽवज्ञातं च तद् दानं ताम-समुदाहृतम् ।  
+आहार–यज्ञतपोदानानां राज-सत्वादि–दोषापनुत्तये को ऽयमुपाय इत्य् अपेक्षायां तेषां साङ्गुण्यायेममुपायमाह—
+</details>
 </details>
 </details>
 
@@ -444,3 +582,27 @@ And that gift, is described as dark, which is given to unfit persons, at an unfi
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P171]] SLOKAM 22  
+अदेशकाले यद्दानमपात्रेभ्यश्च दीयते।  
+असत्कृतमवज्ञातं तत्तामसमुदाहृतम्॥  
+adeSa kAle yat dAnam apAtrebhya: ca dIyate ।  
+asatkrtam avaj~nAnam tat tAmasam udAhrtam ॥  
+
+Meaning; tAmasic dAna is the one offered improperly and insultingly at wrong place and time and to undeserving people. When something is given it should be accompanied with respect and humility.
+
+Comments: The Upanishad enjoins the proper way in which dAna is to be done.
+
+श्रद्धया देयम्। अश्रद्धयादेयम्। श्रिया देयम्।  
+िÿया देयम्। भिया देयम्। संविदा देयम्।  
+SraddhayA deyam । aSradhayAdeyam । SriyA deyam ।  
+hriyA deyam । bhiyA deyam । samvidA deyam ।  
+
+---taittrIya up. - SIkshAvalli A dAna must be given with Sraddha, with reverence. It should not be given with disrespect, aSraddha. SriyA deyam means that the dAna must be made according to one's wealth. A millionaire giving few rupees is not a dAna in the real sense. hriyA means that one who gives must be humble and should think that it is an honour that the recipient is accepting his gift. bhiyA deyam refers to the fear that it should be done in the right manner without transgressing [[P172]] the rules of the SAstrAs as laid down by this passage. samvidA deyam means that the gift must be given in a friendly manner and not with an attitude that one is superior and the recipient should be indebted to him. Hence a gift given insultingly or with disrespect is classified as tAmasik. Also when it is given to a recipient who does not deserve it or at a wrong place and time is tAmasik dAna. Any gift to wicked persons which will help them only to pursue their evil deeds comes under this category.
+
+Normally it is said that what a right hand gives should not be known to the left hand. So a gift must be not made public and should not be given in a manner which humiliates the recipient.
+
+To go to a person and give something is uttama and ask him to come and receive it is madhyama. But not to give even when asked is adhama.
+</details>

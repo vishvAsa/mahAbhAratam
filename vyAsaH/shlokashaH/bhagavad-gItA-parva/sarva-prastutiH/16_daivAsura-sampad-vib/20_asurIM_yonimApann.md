@@ -16,9 +16,11 @@ title = "20 असुरीं योनिमापन्ना"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 असुरीं योनिमापन्ना मूढा जन्मनि जन्मनि।  
 मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम्॥16.20॥
+</details>
 </details>
 
 </div>
@@ -26,28 +28,230 @@ title = "20 असुरीं योनिमापन्ना"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥16.20॥ मद्-आनुकूल्य-प्रत्यनीक-जन्मापन्नाः  
-पुनो ऽपि **जन्मनि जन्मनि मूढा** मद्-विपरीत-ज्ञानाः  
-**माम् अप्राप्य +एव**,  
-"अस्ति भगवान् वासुदेवः सर्वेश्वर" इति ज्ञानम् अप्राप्य  
-**ततः** ततो जन्मनः **अधमाम्** एव **गतिं** यान्ति।
+॥16.20॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥16.20॥ उत्तरोत्तरम् अपकर्ष-परम्परोच्यते -- **आसुरीम्** इति श्लोकेन।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+मद्-आनुकूल्य-प्रत्यनीक-जन्मापन्नाः  
+पुनो ऽपि **जन्मनि जन्मनि मूढा** मद्-विपरीत-ज्ञानाः  
 
-॥16.20॥ उत्तरोत्तरमपकर्षपरम्परोच्यते -- आसुरीम् इति श्लोकेन। मूढशब्दतः फलितमाहमद्विपरीतज्ञाना इति। यद्वा विपरीतज्ञानमेवात्र मोहः स च वाक्यार्थानुगुण्यात्स्वविषयो विशेषितः। सत्त्वोत्तराणामपि परब्रह्मप्राप्तेरनेकजन्मसंसिद्धिसाध्यतया तामसेषु तत्प्रसङ्गप्रतिषेधयोरनौचित्यात्प्राप्तेः प्रथमपवभूतशास्त्रजन्यज्ञानप्राप्तिरिहाशास्त्रवश्येष्वासुरेषु प्रतिक्षिप्यते। तत्र शास्त्रजन्यज्ञानत्वव्यक्त्यर्थमाह -- अस्ति भगवानिति। अधमत्वस्योत्तमावधिसापेक्षत्वादवधिसमर्पणसमर्थतया सन्निहितः ततश्शब्दो न हेतुपर उचित इत्यभिप्रायेणाऽऽहततस्ततो जन्मन इति।
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+'These deluded men,' viz., those entertaining perverse knowledge about Me, attain repeatedly births that tend them to be antagonistic to Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मूढ-शब्दतः फलितम् आह -- **मद्-विपरीत-ज्ञाना** इति।  
+यद् वा विपरीत-ज्ञानम् एवात्र मोहः;  
+स च वाक्यार्थानुगुण्यात् स्व-विषयो विशेषितः।
+</details>
+</details>
+
+**माम् अप्राप्य एव**,  
+"अस्ति भगवान् वासुदेवः सर्वेश्वर" इति ज्ञानम् अप्राप्य  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Never 'attaining Me,' viz., never arriving at the knowledge that Vasudeva, the Lord and the ruler of all, truly exists,
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सत्त्वोत्तराणाम् अपि पर-ब्रह्म-प्राप्तेर् अनेक-जन्म-संसिद्धि-साध्यतया तामसेषु तत्-प्रसङ्ग-प्रतिषेधयोर् अनौचित्यात् प्राप्तेः प्रथम-पद-भूत-शास्त्र-जन्य-ज्ञान-प्राप्तिर् इहाशास्त्र-वश्येष्व् आसुरेषु प्रतिक्षिप्यते।  
+तत्र शास्त्र-जन्य-ज्ञानत्व-व्यक्त्य्-अर्थम् आह -- **अस्ति भगवान्** इति।
+</details>
+</details>
+
+**ततः** ततो जन्मनो **ऽधमाम्** एव **गतिं** यान्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+they go farther and farther down, from that birth, to the lowest level.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अधमत्वस्योत्तमावधि-सापेक्षत्वाद् अवधि-समर्पण-समर्थतया सन्निहितस् **ततश्**-शब्दो न हेतु-पर उचित इत्य् अभिप्रायेणाऽऽह -- **ततस् ततो जन्मन** इति।
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-16.20 'These deluded men,' viz., those entertaining perverse knowledge about Me, attain repeatedly births that tend them to be antagonistic to Me. Never 'attaining Me,' viz., never arriving at the knowledge that Vasudeva, the Lord and the ruler of all, truly exists, they go farther and farther down, from that birth, to the lowest level. Sri Krsna proceeds to explain the root-cause of the ruin to the self of demoniac nature:
+Sri Krsna proceeds to explain the root-cause of the ruin to the self of demoniac nature:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Entering wombs demoniac, in error spawning from birth to birth, never (do they) find Me, Kaunteya! but drag themselves down the Nether Path.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P42]] Sloka 16.20 16.20
+
+आसुरीं  
+आसुरीं योनिमापन्ना  
+योनिमापन्ना  
+योनिमापन्ना मूढा  
+मूढा  
+मूढा जन्मनि  
+जन्मनि  
+जन्मनि जन्मनि  
+जन्मनि  
+जन्मनि ।  
+मामप्राप्यैव  
+मामप्राप्यैव कौन्तेय  
+कौन्तेय  
+कौन्तेय ततो  
+ततो  
+ततो यान्त्यधमां  
+यान्त्यधमां  
+यान्त्यधमां गतिम्  
+गतिम्  
+गतिम् ।।।।।।।। 20 ॥  
+20 ॥  
+आसुरीं योनिम् आपन्ना: Those who have attained demoniac birth, जन्मजन्मनि मूढा: are born becoming  
+more and more deluded progressively in further births, कौन्तेय Hey Arjuna, माम् अप्राप्यैव without  
+attaining ME तत: from then on अधमां गति यान्ति reach the lowest state.  
+मदानुकूल्यप्रत्यनीकजन्मापन्नाः  
+मदानुकूल्यप्रत्यनीकजन्मापन्नाः पुनः  
+पुनः  
+पुनः अपि  
+अपि  
+अपि जन्मनि  
+जन्मनि  
+जन्मनि जन्मनि  
+जन्मनि  
+जन्मनि मूढा  
+मूढा  
+मूढा मद्विपरीतज्ञानाः  
+मद्विपरीतज्ञानाः  
+मद्विपरीतज्ञानाः माम्  
+माम्  
+माम् अप्राप्य  
+अप्राप्य  
+अप्राप्य एव  
+एव  
+एव - 'अस्ति  
+अस्ति  
+अस्ति भगवान्  
+भगवान्  
+सर्वेश्वरो  
+सर्वेश्वरो वासुदेवः  
+वासुदेवः  
+वासुदेवः' ' ' ' इति  
+इति  
+इति ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् अप्राप्य  
+अप्राप्य  
+अप्राप्य ततः  
+ततः  
+ततः ततो  
+ततो  
+ततो जन्मनः  
+जन्मनः  
+जन्मनः अधमाम्  
+अधमाम्  
+अधमाम् एव  
+एव  
+एव गति  
+गति  
+गति यान्ति  
+यान्ति  
+यान्ति ।  
+मदानुकूल्यप्रत्यनीकजन्मापन्नाः  
+मदानुकूल्यप्रत्यनीकजन्मापन्नाः – Having attained births  
+
+Having attained births Having attained births that prevent one from being favourable to that prevent one from being favourable to Bhagavan,
+
+पुनः  
+पुनः अपि  
+अपि  
+अपि जन्मनि  
+जन्मनि  
+जन्मनि जन्मनि  
+जन्मनि  
+जन्मनि मूढा  
+मूढा  
+मूढा मद्विपरीतज्ञानाः  
+मद्विपरीतज्ञानाः  
+मद्विपरीतज्ञानाः – again and again in each birth they are deluded by  
+
+again and again in each birth they are deluded by wrong knowledge about Bhagavan,
+
+माम्  
+माम् अप्राप्य  
+अप्राप्य  
+अप्राप्य एव  
+एव  
+एव – and without attaining ME,  
+
+and without attaining ME, Page 42 of 52
+
+[[P43]] 'अस्ति  
+अस्ति  
+अस्ति भगवान्  
+भगवान्  
+भगवान् सर्वेश्वरो वासुदे  
+सर्वेश्वरो वासुदे  
+सर्वेश्वरो वासुदेवः  
+वः  
+वः' ' ' ' इति  
+इति  
+इति ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् अप्राप्य  
+अप्राप्य  
+अप्राप्य – that means not acquiring the knowledge that  
+
+that means not acquiring the knowledge that ‘Bhagavan Vasudeva who is the Supreme Lord exists’,
+
+ततः  
+ततः ततो  
+ततो  
+ततो जन्मनः  
+जन्मनः  
+जन्मनः अधमाम्  
+अधमाम्  
+अधमाम् एव  
+एव  
+एव गति  
+गति  
+गति यान्ति  
+यान्ति  
+यान्ति – they successively attain lower births only from there on.  
+
+they successively attain lower births only from there on.
+
+The sequence of lower births attained by those of aasura svabhaava is told here.
+
+मूढा: - means those having विपरीतज्ञान – wrong knowledge – opposed to reality. Thinking that I  
+
+am my own lord as against accepting that Bhagavan is the Lord of all. That wrong knowledge itself is delusion. And that wrong knowledge is with respect to Bhagavan is indicated in bhashya
+
+as मद्विपरीतज्ञाना:. Those of aasura svabhaava who do not follow the commands of shastra  
+
+keeping moveing away from Bhagavan in successive births. They do not acquire the knowledge derived from shastra that ‘There exists Bhagavan Vasudeva who is Sarveshvara’. And what is
+
+known from shastra is indicated in Bhashya as अस्ति भगवान् सर्वेश्वरो वासुदेव:.  
+ततो यान्ति अधमां गतिम् – bhashya for this is ततो जन्मनो अधमामेव गति यान्ति. Attaining adhamagati  
+means it should be with respect to something better. So the word ततो is interpreted as ततो  
+जन्मन:. If they are involved in performance of evil deeds again and again, they will keep suffering  
+
+only.
 </details>
 </details>
 
@@ -56,6 +260,17 @@ title = "20 असुरीं योनिमापन्ना"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥16.20॥ --,**आसुरीं योनिम् आपन्नाः** प्रतिपन्नाः **मूढाः** अविवेकिनः **जन्मनि जन्मनि** प्रतिजन्म  
+तमो बहुलास्व् एव योनिषु जायमानाः अधो गच्छन्तो मूढाः **  
+माम्** ईश्वरम् **अप्राप्य** अनासाद्य **एव** हे **कौन्तेय; ततः** तस्माद् अपि **यान्ति अधमां** गतिं निकृष्टतमां **गतिम्।** माम् अप्राप्यैव इति न मत्प्राप्तौ काचिद् अपि आशङ्का अस्ति;  
+अतः मच्छिष्ट-साधुमार्गम् अप्राप्य इत्यर्थः॥  
+सर्वस्या आसुर्याः संपदः संक्षेपः अयम् उच्यते; यस्मिन् त्रिविधे सर्वः आसुरी-संपद्-भेदः अनन्तो ऽपि अन्तर्भवति।  
+यत् परिहारेण परिहृतश् च भवति; यत् मूलं सर्वस्य अनर्थस्य; तत् एतत् उच्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥16.20॥ --,**आसुरीं योनिम् आपन्नाः** प्रतिपन्नाः **मूढाः** अविवेकिनः **जन्मनि जन्मनि** प्रतिजन्म तमोबहुलास्वेव योनिषु जायमानाः अधो गच्छन्तो मूढाः **माम्** ईश्वरम् **अप्राप्य** अनासाद्य **एव** हे **कौन्तेय; ततः** तस्मादपि **यान्ति अधमां** गतिं निकृष्टतमां **गतिम्।** माम् अप्राप्यैव इति न मत्प्राप्तौ काचिदपि आशङ्का अस्ति; अतः मच्छिष्टसाधुमार्गम् अप्राप्य इत्यर्थः॥ सर्वस्या आसुर्याः संपदः संक्षेपः अयम् उच्यते; यस्मिन् त्रिविधे सर्वः आसुरीसंपद्भेदः अनन्तोऽपि अन्तर्भवति। यत्परिहारेण परिहृतश्च भवति; यत् मूलं सर्वस्य अनर्थस्य; तत् एतत् उच्यते --,
@@ -93,9 +308,9 @@ become rejected, and which is the root of all evils- is being stated:
 <details><summary>आनन्दगिरिः</summary>
 
 ॥16.20॥ ननु तेषामपि क्रमेण बहूनां जन्मनामन्ते श्रेयो भविष्यति नेत्याह
--- **असुरीमिति।** तेषामीश्वरप्राप्तिशङ्काभावे कथं तन्निषेधः
-स्यादित्याशङ्क्याह -- **मामित्यादिना।** यस्मादासुरी संपदनर्थपरंपरया
-सर्वपुरुषार्थपरिपन्थिनी तस्मात् यावत्पुरुषः स्वतन्त्रो न
+-- **असुरीम् इति।** तेषामीश्वर-प्राप्तिशङ्काभावे कथं तन्निषेधः
+स्यादित्याशङ्क्याह -- **मामित्यादिना।** यस्माद् आसुरी संपद्-अनर्थ-परंपरया
+सर्व-पुरुषार्थ-परिपन्थिनी तस्मात् यावत्पुरुषः स्व-तन्त्रो न
 कांचित्पारवश्यकरीं योनिमापन्नस्तावदेव तेनासौ परिहरणीयेति समुदायार्थः।
 </details>
 
@@ -108,13 +323,19 @@ become rejected, and which is the root of all evils- is being stated:
 <details><summary>धनपतिः</summary>
 
 ॥16.20॥ ननु तेषामपि क्रमेण बहूनां जन्मनामन्ते श्रोयो भविष्यति नेत्याह
--- आसुरीमिति। मूढा अविवेकिनो जन्मनि जन्मनि प्रतिजन्मासुरीं योनिमापन्नाः
-प्राप्ता मामीश्वरमप्राप्यैनासाद्यैव मत्प्राप्तिशङ्काया
-अप्यभावात्। ,मच्छिष्टसाधुमार्गप्राप्तिमप्राप्येत्येवकारेण सूचितम्। तत
+-- आसुरीम् इति।  
+मूढा अविवेकिनो जन्मनि जन्मनि प्रतिजन्मासुरीं योनिमापन्नाः
+प्राप्ता मामीश्वरमप्राप्यैनासाद्यैव मत्-प्राप्ति-शङ्काया
+अप्य् अभावात्।  
+,मच्छिष्टसाधुमार्ग-प्राप्तिमप्राप्येत्य् एव कारेण सूचितम्।  
+तत
 आसूर्या योनितोऽप्यधमां निकृष्टां गतिं यान्ति तेषां श्रेयः कदापि न
-भविष्यतीति भावः। कौन्तेयेति संबोधयन् त्वं तु मत्पितृष्वसृपुत्रत्वान्मां
-प्राप्यासूर्यादियोनिषु गन्तुमयोग्योऽसीति मा शुच इति द्योतयति। यस्मादसुरी
-संपदनर्थपरम्परारूपा सर्वपुरुषार्थपरिपन्थिनी तस्माद्दैवानुग्रहान्मानुषीं
+भविष्यतीति भावः।  
+कौन्तेयेति संबोधयन् त्वं तु मत्पितृष्वसृपुत्रत्वान्मां
+प्राप्यासूर्यादियोनिषु गन्तुम् अयोग्यो ऽसीति मा शुच इति द्योतयति।  
+यस्माद् असुरी
+संपद्-अनर्थ-परम्परा-रूपा सर्व-पुरुषार्थ-परिपन्थिनी  
+तस्माद्दैवानुग्रहान् मानुषीं
 योनिपापन्नैः सर्वथैवेयं परिहरणीयेति समुदायार्थः।
 </details>
 
@@ -138,10 +359,23 @@ become rejected, and which is the root of all evils- is being stated:
 स्थानं सरुजः किं करिष्यति इति।
 </details>
 
-
 <details><summary>रामरायः - २०</summary>
 
-आसुरीमिति। किं तत्र क्षेपणेन फलम्? अत आह— आसुरीमिति। हे कौन्तेय! मूढा जन्मनि जन्मन्यासुरीं योनिमापन्नाः सन्तो मामप्राप्यैव ततोऽधमां गतिं यान्ति। मनुष्या असुरसम्पदा व्याघ्रादियोनावुद्भूय ततः क्रमेण स्थावरत्वलक्षणामधोगतिं प्रपद्यन्त इत्यर्थः। तमोबहुलासु तमःप्रायासु सर्पादियोनिषु जायमानाःसन्त एवाधो गच्छन्तः पूर्वपूर्वस्मादुत्तरोत्तरं निकृष्टं जन्म प्रपद्यमानाःसन्त इत्यर्थः। तस्मादपीति। सर्पादिजन्मनोऽपीत्यर्थः। निकृष्टतमाम् अतिनिकृष्टां स्थावरत्वलक्षणामित्यर्थः। गतिं जन्मेत्यर्थः। ननु निकृष्टं जन्म गच्छतः कथमीश्वरप्राप्तिशङ्का? येन मामप्राप्येत्युच्येत, अत आह— मच्छिष्टेति।मच्छिष्टं मया शासितं साधूनां मार्गं साधुमार्गमपि अप्राप्य , मच्छिष्टानां साधूनां मार्गमिति वा। एतेन मामप्राप्येत्यस्य मच्छिष्टसाधुमार्गमप्यप्राप्येत्यर्थो लाक्षणिक इति सिद्धम्॥२०॥
+आसुरीम् इति।  
+किं तत्र क्षेपणेन फलम्? अत आह— आसुरीम् इति।  
+हे कौन्तेय! मूढा जन्मनि जन्मन्यासुरीं योनिमापन्नाः सन्तो मामप्राप्यैव ततो ऽधमां गतिं यान्ति।  
+मनुष्या असुर-सम्पदा व्याघ्रादियोनावुद्भूय  
+ततः क्रमेण स्थावरत्व-लक्षणामधोगतिं प्रपद्यन्त इत्य् अर्थः।  
+तमो-बहुलासु तमः-प्रायासु सर्पादियोनिषु जायमानाःसन्त एवाधो गच्छन्तः पूर्व-पूर्वस्माद् उत्तरोत्तरं निकृष्टं जन्म  
+प्रपद्यमानाःसन्त इत्य् अर्थः।  
+तस्माद् अपीति।  
+सर्पादि-जन्मनो ऽपीत्यर्थः।  
+निकृष्टतमाम् अतिनिकृष्टां स्थावरत्व-लक्षणामित्यर्थः।  
+गतिं जन्मेत्यर्थः।  
+ननु निकृष्टं जन्म गच्छतः कथम् ईश्वर-प्राप्तिशङ्का? येन मामप्राप्येत्युच्येत, अत आह— मच्छिष्टेति।मच्छिष्टं मया शासितं साधूनां मार्गं साधुमार्गम् अपि  
+अप्राप्य , मच्छिष्टानां साधूनां मार्गम् इति वा।  
+एतेन मामप्राप्येत्यस्य मच्छिष्ट-साधुमार्गमप्यप्राप्य  
+इत्यर्थो लाक्षणिक इति सिद्धम्॥२०॥
 
 [[८२०]]
 </details>
@@ -153,14 +387,32 @@ Entering into demoniac wombs, the deluded ones, in birth after birth, without ev
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-आसुरीमिति । अनेकचित्तविभ्रान्ताः कामभोगप्रसक्ता अशुचिव्रता मूढाः स्वकीयदोषातिशयादेव जन्मनि जन्मनि प्रतिजन्माप्यासुरिमेव योनिमापन्नाः सन्तो मामप्राप्य । अत्र मामिति मच्छब्देन स्वप्राप्तिसाधनं लक्ष्यते । मां मत्प्राप्तियोग्यं मानवं देहमप्राप्यैव ततोऽप्यासुरयोन्यपेक्षयाधमां निकृष्टां वृक्षपाषाणादिरूपां वा पैशाचीं वा गतिं गम्यत इति गतिस्तत्तुं यान्ति । नतु तामेव पुनः शुनकादियोनिमपि प्राप्नुवन्तीत्यर्थः । ‘प्रवृत्तिं च निवृत्तिं च जना न विदुः’ इत्यारभ्य, ‘ततो यान्त्यधमां गतिम्’ इत्यन्तेन ग्रन्थेन रजस्तमोदोषदूषितान्तरङ्गाणामासुराणां या संपत्तस्याः फलमधोधःपतनं विना कदाचिदपि श्रेयःप्राप्तिर्यस्मान्नास्ति तस्माद्बुद्धिमान् सदा सदसद्विवेकी पुरुषः पुरुषत्वसिद्धेः साकल्याय स्वयं विवेकभ्रंशहेतोर्दुर्योनिप्राप्तेः पूर्वमेवासुरसंपत्तेरविषयो भूत्वा सदा सदसद्विवेकवैराग्याभ्यां परमपुरुषार्थाय यतेतेति सूचितं भवति । तेनासुरसंपद्बन्ध्यायैव न क्वचिन्मोक्षायेति सिद्धम् ।  
-प्रतिपादितायास्त्वासुरसंपत्तेः सर्वस्वमत्रैव पर्यवसितमेतत्त्रितये परित्यक्ते प्रधानमल्लनिबर्हणन्यायेनाऽसुरीसंपत्सर्वापि परित्यक्ता स्यात्ततो मुमुक्षोरवश्यमेतत्त्रितयं त्यक्तव्यम् । एतत्त्यक्त्वा स्वधर्मेण श्रेयःसाधनमनुतिष्ठतः पुंसः परमपुरुषार्थः सिध्यतीति प्रतिपादयति—
+आसुरीम् इति ।  
+अनेक-चित्त-विभ्रान्ताः काम-भोग-प्रसक्ता  
+अशुचि-व्रता मूढाः स्वकीय-दोषातिशयाद् एव  
+जन्मनि जन्मनि प्रतिजन्माप्यासुरिमेव योनिम् आपन्नाः सन्तो माम-प्राप्य ।  
+अत्र माम् इति मच्छब्देन स्व-प्राप्ति-साधनं लक्ष्यते ।  
+मां मत्-प्राप्ति-योग्यं मानवं देहमप्राप्यैव  
+ततोऽप्यासुर-योन्य्-अपेक्षयाधमां निकृष्टां वृक्ष-पाषाणादि-रूपां वा पैशाचीं वा गतिं गम्यत इति गतिस्तत्तुं यान्ति ।  
+न तु तामेव पुनः शुनकादि-योनिम् अपि प्राप्नुवन्तीत्यर्थः ।  
+ऽप्रवृत्तिं च निवृत्तिं च जना न विदुःऽ इत्य् आरभ्य,  
+ऽततो यान्त्य् अधमां गतिम्ऽ इत्य्-अन्तेन ग्रन्थेन रजस्-तमो-दोष–दूषितान्तरङ्गाणामासुराणां या संपत्तस्याः फलमधोधःपतनं विना कदाचिद् अपि श्रेयः-प्राप्तिर्यस्मान् नास्ति  
+तस्माद् बुद्धिमान् सदा सदसद्विवेकी पुरुषः पुरुषत्व-सिद्धेः साकल्याय स्वयं विवेक-भ्रंश-हेतोर् दुर्योनि प्राप्तेः पूर्वमेवासुर् असंपत्तेर् अविषयो भूत्वा सदा सदसद्-विवेक-वैराग्याभ्यां परम-पुरुषार्थाय यतेतेति सूचितं भवति ।  
+तेनासुर-संपद्-बन्ध्यायैव न क्वचिन्मोक्षायेति सिद्धम् ।  
+प्रतिपादितायास्त्वासुर् असंपत्तेः सर्वस्वम् अत्रैव पर्यवसितम् एतत् त्रितये परित्यक्ते प्रधानम् अल्ल-निबर्हणन्यायेनाऽसुरी-संपत्सर्वापि परित्यक्ता स्यात्ततो मुमुक्षोर् अवश्यम् एतत् त्रितयं त्यक्तव्यम् ।  
+एतत् त्यक्त्वा स्व-धर्मेण श्रेयः-साधनम् अनुतिष्ठतः पुंसः परम-पुरुषार्थः सिध्यतीति प्रतिपादयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-आसुरीमिति । मूलाविद्याऽऽरूढा मूढाः जन्मनि जन्मनि प्रतिजन्म आसुरीं सर्पादियोनिमापन्नाः सन्तः हे कौन्तेय ! मां प्रत्यगभिन्नब्रह्मरूपं वासुदेवमप्राप्यैव ततो ऽप्यधमां मशकादियोनिप्राप्तिलक्षणां कुत्सितां गतिं यान्ति । मामप्राप्यैवेत्येवकारात् निःश्रेयसप्राप्तिः कदाचिदपि तेषां नास्तीति द्योत्यते ।  
-उक्तासुरीदोषपरिहारोपायाभावात् कस्यापि निःश्रेयसप्रवृत्तिर्विरला भवेदित्याशङ्कायामासुरीदोषमूले भगवद्भक्तिखड्गतो निर्मूलिते निःश्रेयसप्रवृत्तिः स्यादित्युपदिशति—त्रिविधमिति द्वाभ्याम् ।
+आसुरीम् इति ।  
+मूलाविद्याऽऽरूढा मूढाः जन्मनि जन्मनि प्रतिजन्म आसुरीं सर्पादि-योनिमापन्नाः सन्तः हे कौन्तेय ! मां प्रत्यग्-अभिन्न–ब्रह्म-रूपं वासुदेवमप्राप्यैव  
+ततो ऽप्यधमां मशकादि-योनि-प्राप्ति-लक्षणां कुत्सितां गतिं यान्ति ।  
+माम-प्राप्यैवेत्येवकारात् निःश्रेयस-प्राप्तिः  
+कदाचिद् अपि तेषां नास्तीति द्योत्यते ।  
+उक्तासुरी-दोष-परिहारोपायाभावात् कस्यापि निःश्रेयस-प्रवृत्तिर् विरला  
+भवेदित्याशङ्कायाम् आसुरी-दोष-मूले भगवद्-भक्तिखड्गतो निर्मूलिते निःश्रेयस-प्रवृत्तिः स्यादित्युपदिशति—त्रिविधमिति द्वाभ्याम् ।
+</details>
 </details>
 </details>
 
@@ -401,3 +653,19 @@ Coming into demoniac wombs, deluded in every birth, they go down to the vilest s
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P140]] SLOKAM 20  
+आसुरीं योनिमापन्ना मूढा जन्मनि जन्मनि।  
+मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम्॥  
+AsurIm yonim ApannA: mUDhA: janmani janmani ।  
+mAm aprApya eva kaunteya tata: yAnti adhamAm gatim ॥  
+Meaning:  
+
+Oh Arjuna! Reaching the demoniac wombs, these ignorant souls life after life descend into lowest state without attaining Me.
+
+Comments: This is only to warn against pursuing inAsuric tendencies because there is no eternity of damnation to the souls in our philosophy. If a cloth gets dirty it has to be washed till it becomes clean and the process of doing it may range from easy to hard methods depending on the amount of dirt. Some have to be beaten and squeezed many times. So too the wicked have to go through the process of cleaning many times till they are free of impurities, which may look like eternity. KrshNa says next how to ward off such state and climb up the ladder of spirituality.
+
+The descriptions of hell in the purANAs are only to caution men against pursuing evil way of life. The hell may be present in any manner in any embodiment as it is only a realm of experience. People who do not believe the description of hell in the purANAs say that it is all cock and bull story and there is no hell or heaven as well as an afterlife. But the real self is pure and the realization of its original state is the natural culmination of everyone. So the hell is provided by one's own self which is trying to regain its original state of purity. This is what is meant by the declaration that follows.
+</details>

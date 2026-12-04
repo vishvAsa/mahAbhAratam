@@ -16,9 +16,11 @@ title = "31 यया धर्ममधर्मम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/31_yayA_dharmamadhar.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यया धर्ममधर्मं च कार्यं चाकार्यमेव च।  
 अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी॥18.31॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,90 @@ title = "31 यया धर्ममधर्मम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/31_yayA_dharmamadhar.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.31॥**यया** पूर्वोक्तं द्विविधं **धर्मं** तद्विपरीतं **च** तन्निष्ठानां देशकालावस्थादिषु **कार्यं च अकार्यं च** यथावत् **न जानाति सा राजसी बुद्धिः।**
-</details>
+॥18.31॥ **यया** पूर्वोक्तं द्विविधं **धर्मं** तद्-विपरीतं **च**  
+तन्-निष्ठानां देश-कालावस्थादिषु **कार्यं चाकार्यं च** यथावन् **न जानाति, सा राजसी बुद्धिः।**
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥18.31॥ धृतिसाधनं धर्म इति व्युत्पत्त्या धर्मशब्दस्य प्रवृत्तिनिवृत्तिसाधारण्यादुभयप्रसङ्गाच्च -- पूर्वोक्तं,द्विविधमित्युक्तम्।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.31 That Buddhi by which one does not know exactly the twofold Dharma previously mentioned and its opposite, and what ought to be done and what ought not to be done by those intent on them in accordance with place, time and conditions - that Buddhi is Rajasika.
+That Buddhi by which one does not know exactly the twofold Dharma previously mentioned and its opposite, and what ought to be done and what ought not to be done by those intent on them in accordance with place, time and conditions - that Buddhi is Rajasika.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥18.31॥ धृति-साधनं धर्म इति व्युत्पत्त्या धर्म-शब्दस्य प्रवृत्ति-निवृत्ति-साधारण्याद् उभय-प्रसङ्गाच् च -- **पूर्वोक्तं द्विविधम्** इत्य् उक्तम्।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That is Rājasa-reason, Pārtha! which erroneously conceives Dharma and Adharma, duty and non-duty.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P69]] Sloka 18.31 18.31
+
+यया  
+यया धर्ममधर्मं  
+धर्ममधर्मं  
+धर्ममधर्मं च कार्यं  
+कार्यं  
+कार्यं चाकार्यमेव  
+चाकार्यमेव  
+चाकार्यमेव च ।  
+अयथावत्प्रजानाति  
+अयथावत्प्रजानाति बुबुबुबुद्धिः  
+द्धिः  
+द्धिः सा  
+सा  
+सा पार्थ  
+पार्थ  
+पार्थ राजसी  
+राजसी  
+राजसी ।।।।।।।। 31 ॥  
+31 ॥  
+पार्थ Hey Arjuna, यया by which buddhi धर्मम् अधर्मं knows dharma as adharma च and कार्यम् अकार्यमेव  
+and what ought to be done as that which should not be done अयथावत् प्रजानाति thus in a wrong  
+way perceives सा बुद्धि: राजसी such buddhi is said to be raajasee buddhi.  
+यया  
+यया पूर्वोक्तं  
+पूर्वोक्तं  
+पूर्वोक्तं द्विविधं  
+द्विविधं  
+द्विविधं धर्मं  
+धर्मं  
+धर्मं तद्विपरीतं  
+तद्विपरीतं  
+तद्विपरीतं च तन्निष्ठ  
+ानां  
+तन्निष्ठ  
+ानां देशकालावस्थादिषु  
+देशकालावस्थादिषु  
+देशकालावस्थादिषु कार्यं  
+कार्यं  
+कार्यं च अकार्यं  
+अकार्यं  
+अकार्यं च यथावत्  
+यथावत्  
+यथावत् न जानाति  
+जानाति  
+जानाति सा  
+सा  
+सा राजसी  
+राजसी  
+बुद्धिः  
+बुद्धिः ।  
+
+By which buddhi one knows the two types of dharmas told earlier in a wrong way and does By which buddhi one knows the two types of dharmas told earlier in a wrong way and does not not know as should be known, what ought to be done and what ought not to be done in those respective desha, kaala and avasthaas, that buddhi is raajasee buddhi. Page 69 of 83
+
+[[P70]] पूर्वोक्तं द्विविधं धर्मं – The word dharma denotes both pravrutti dharma and nivrutti dharma as per  
+the vyutpatti धृतिसाधनं धर्म:. So bhashya is पूर्वोक्तं द्विविधं धर्मं.  
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +120,13 @@ title = "31 यया धर्ममधर्मम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/31_yayA_dharmamadhar.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.31॥ --,**यया धर्मं** शास्त्र-चोदितम् **अधर्मं च** तत्-प्रतिषिद्धं **कार्यं च अकार्यम् एव च** पूर्वोक्ते एव कार्याकार्ये **  
+अयथावत्** न यथावत् सर्वतः निर्णयेन न **प्रजानाति; बुद्धिः सा पार्थ; राजसी**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.31॥ --,**यया धर्मं** शास्त्रचोदितम् **अधर्मं च** तत्प्रतिषिद्धं **कार्यं च अकार्यमेव च** पूर्वोक्ते एव कार्याकार्ये **अयथावत्** न यथावत् सर्वतः निर्णयेन न **प्रजानाति; बुद्धिः सा पार्थ; राजसी**॥
@@ -80,39 +155,48 @@ ought to be done; and akaryam, what ought not to be done-those very
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.31॥ कार्याकार्ययोर्धर्माधर्माभ्यां पौनरुक्त्यं परिहरति --
-**पूर्वोक्ते इति।** पूर्वश्लोके कार्याकार्यशब्दाभ्यां
-दृष्टादृष्टार्थानां कर्मणां करणाकरणे निर्दिष्टे तयोरेवात्रापि ग्रहान्न
-धर्माधर्माभ्यां पूर्वपर्यायाभ्यां गतार्थतेत्यर्थः। या (सा) बुद्धिर्यया
+॥18.31॥ कार्याकार्ययोर् धर्माधर्माभ्यां पौनरुक्त्यं परिहरति --
+**पूर्वोक्ते इति।** पूर्वश्लोके कार्याकार्य-शब्दाभ्यां
+दृष्टादृष्टार्थानां कर्मणां करणाकरणे निर्दिष्टे तयोरेवात्रापि ग्रहान् न
+धर्माधर्माभ्यां पूर्व-पर्यायाभ्यां गतार्थतेत्यर्थः।  
+या (सा) बुद्धिर् यया
 बुद्ध्या बोद्धा निर्णयेन न जानातीत्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.31॥ अयथावत् संदेहास्पदत्वेन। स्पष्टमन्यत्।
+॥18.31॥ अयथावत् संदेहास्पदत्वेन।  
+स्पष्टम् अन्यत्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥18.31॥ सात्त्विकीं बुद्धिमुक्त्वा राजसीं तामाह -- यया बुद्य्धा धर्मं
-शास्त्रचोदितं अधर्म च तत्प्रतिषिद्धं कार्यं च,कर्तव्यमकार्यमेव
-चाकर्तव्यं अयथावत् न यथावत्प्रजानाति सर्वतो निर्णयेन न प्रजानाति सा
-बुद्धिः पार्थ; राजसी। पृथापुत्रस्य तव नेयं युक्तेति संबोधनाशयः।
+॥18.31॥ सात्त्विकीं बुद्धि-मुक्त्वा राजसीं तामाह -- यया बुद्य्धा धर्मं
+शास्त्र-चोदितं अधर्म च तत्-प्रतिषिद्धं कार्यं च,कर्तव्यमकार्यम् एव
+चाकर्तव्यं अयथावत् न यथावत् प्रजानाति  
+सर्वतो निर्णयेन न प्रजानाति सा
+बुद्धिः पार्थ; राजसी।  
+पृथापुत्रस्य तव नेयं युक्तेति संबोध-नाशयः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.31॥ ययेति। धर्मं शास्त्रविहितं; अधर्मं
-शास्त्रप्रतिषिद्धमदृष्टार्थमुभयम्; कार्यं चाकार्यं च दृष्टार्थमुभयं
-अयथावदेव प्रजानाति यथावन्न जानाति किंस्विदिदमिदमित्थं नवेति चानध्यवसायं
-संशयं वा भजते यया बुद्ध्या सा राजसी बुद्धिः। अत्र
-तृतीयानिर्देशादन्यत्रापि करणत्वं व्याख्येयम्।
+॥18.31॥ ययेति।  
+धर्मं शास्त्र-विहितं; अधर्मं
+शास्त्र-प्रतिषिद्धमदृष्टार्थम् उभयम्; कार्यं चाकार्यं च दृष्टार्थम् उभयं
+अयथावद् एव प्रजानाति यथावन्न जानाति  
+किंस्विद् इदम् इदम् इत्थं न वेति चानध्यवसायं
+संशयं वा भजते यया बुद्ध्या सा राजसी बुद्धिः।  
+अत्र
+तृतीया निर्देशाद् अन्यत्रापि करणत्वं व्याख्येयम्।
 </details>
-
 
 <details><summary>रामरायः - ३१</summary>
 
-ययेति। प्रजानातीति, पुरुष इति कर्तुः शेषः। अत्र बुद्धेर्वेदनक्रियायां करणत्वमेवोक्तम्—ययेति। धर्माधर्मादिनिर्णयरहिता बुद्धी राजसीत्यर्थः॥३१॥
+ययेति।  
+प्रजानातीति, पुरुष इति कर्तुः शेषः।  
+अत्र बुद्धेर् वेदन-क्रियायां करणत्वमेवोक्तम्—ययेति।  
+धर्माधर्मादि-निर्णय-रहिता बुद्धी राजसीत्यर्थः॥३१॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -122,14 +206,18 @@ That by which one wrongly understands dharma and a-dharma, and also what ought t
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-ययेति । धर्मं विहितमधर्मं प्रतिषिद्धं च कार्यं चाकार्यं च देशकालादेरानुकूल्ये प्रातिकूल्ये च कर्तव्याकर्तव्ये कर्मणि चकारादर्थानर्थानेतान्सर्वांनयथावदयथार्थवद्यावदर्थार्थनिर्णयेनासाकल्येन संदेहेन यया बुद्ध्या प्रजानाति पुरुषः सा बुद्धिः राजसी रजोगुणसंपन्नत्वाद्वाजसीत्युच्यते ।  
+ययेति ।  
+धर्मं विहितमधर्मं प्रतिषिद्धं च कार्यं चाकार्यं च देश-कालादेरानुकूल्ये प्रातिकूल्ये च कर्तव्याकर्तव्ये कर्मणि चकाराद् अर्थानर्थान् एतान् सर्वांनयथावदयथार्थवद् यावद्-अर्थार्थ-निर्णयेन  
+असाकल्येन संदेहेन यया बुद्ध्या प्रजानाति पुरुषः सा बुद्धिः राजसी रजो-गुण-संपन्नत्वाद् वाजसीत्युच्यते ।  
 तामसीं बुद्धिमाह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-ययेति । हे पार्थ ! पुमान्यया बुद्ध्या शास्त्रचोदितं धर्मं शास्त्रप्रतिषिद्धमधर्मं च कर्तव्यं कार्यं चाकर्तव्यमकार्यमेव च अयथावत् संदेहास्पदत्वेन प्रजानाति सा बुद्धिः राजसी ।  
+ययेति ।  
+हे पार्थ ! पुमान्यया बुद्ध्या शास्त्र-चोदितं धर्मं शास्त्रप्रतिषिद्धमधर्मं च कर्तव्यं कार्यं चाकर्तव्यमकार्यम् एव च अयथावत् संदेहास्पदत्वेन प्रजानाति सा बुद्धिः राजसी ।  
 तामसबुद्धिमाह—
+</details>
 </details>
 </details>
 
@@ -166,7 +254,7 @@ That Buddhi is Rajasa by which he does not necessarily perceive as they are, wha
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥18.30 -- 18.32॥ प्रवृत्तिमित्त्यादि तामसी मतेत्यन्तम्। अयथावत् -- असम्यक्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -347,3 +435,21 @@ That intelligence, O son of Prithâ! is passionate, by which one imperfectly und
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P217]] SLOKAM 31  
+यया धर्ममधर्मं च कार्यं चाकार्यमेव च।  
+अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी॥  
+yayA dharmam adharmam ca kAryam ca akAryam eva ca ।  
+ayathAvat prajAnAti buddhi: sA pArtha rAjasI ॥  
+Meaning:  
+
+rAjasik understanding, Arjuna, is that which misunderstands dharma and adharma and the act to be done and that not to be done.
+
+Comments: Dharma is described in the dharma SAstrA as having four parts, namely, satyam, dayA, SAnti: and ahimsA. These should be understood according to the context and circumstances. If one lacks proper understanding, the acts of dharma will turn out to be adharma.
+
+For example an act of truth should be accompanied with the dAyA and ahimsa. This was discussed in chapter 17, sloka 15 in explaining the Upanishadic injunction satyam brUyAt priyam brUyAt.
+
+Similarly the actions that should be done and those to be avoided should be understood properly according to the varNAsrama and also with reference to the occasion.
+</details>

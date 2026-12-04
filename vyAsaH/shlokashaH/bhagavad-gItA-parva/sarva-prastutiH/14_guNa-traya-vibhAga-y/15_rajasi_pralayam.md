@@ -16,9 +16,11 @@ title = "15 रजसि प्रलयम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते।  
 तथा प्रलीनस्तमसि मूढयोनिषु जायते॥14.15॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,205 @@ title = "15 रजसि प्रलयम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥14.15॥**रजसि** प्रवृद्धे मरणं प्राप्य फलार्थं कर्म कुर्वतां कुलेषु **जायते** तत्र जनित्वा स्वर्गादिफलसाधनकर्मस्व् अधिकरोति इत्यर्थः।**तथा तमसि** प्रवृद्धे मृतो **मूढयोनिषु** श्वसूकरादियोनिषु **जायते** सकलपुरुषार्थारम्भानर्हो जायते इत्यर्थः।
+॥14.15॥ 
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥14.15॥ **यदे**ति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**रजसि** प्रवृद्धे मरणं प्राप्य फलार्थं कर्म कुर्वतां कुलेषु **जायते**;  
+तत्र जनित्वा स्वर्गादि-फल-साधन-कर्मस्व् अधिकरोतीत्य् अर्थः।
 
-॥ 14.15यदेति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-14.15 (a) Meeting with death when Rajas is preponderant, one is rorn in the families of those who act for the sake of fruits for themselves. Being rorn in such families, he becomes alified to perform auspicious acts which constitute the way for attaining heaven and the like. (b) Similarly, one who dies when Tamas is preponderant is born in the wombs of beings lacking in intelligence, namely, in the wombs of dogs, pigs etc. The meaning is that he is rorn as one incapable of realising any human end.
+(a) Meeting with death when Rajas is preponderant, one is rorn in the families of those who act for the sake of fruits for themselves. Being rorn in such families, he becomes alified to perform auspicious acts which constitute the way for attaining heaven and the like.
+</details>
+</details>
+
+**तथा तमसि** प्रवृद्धे मृतो **मूढ-योनिषु** श्व-सूकरादि-योनिषु **जायते**;  
+सकल-पुरुषार्थारम्भानर्हो जायत इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+(b) Similarly, one who dies when Tamas is preponderant is born in the wombs of beings lacking in intelligence, namely, in the wombs of dogs, pigs etc. The meaning is that he is rorn as one incapable of realising any human end.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Dying when Rajas is regnant, one is born among those who are attached to works. Likewise, dying when Tamas is regnant, one is born in the wombs of the witless'.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P30]] Sloka 14.15
+
+रजसि  
+रजसि प्रलयं  
+प्रलयं  
+प्रलयं गत्वा  
+गत्वा  
+गत्वा कर्मसङ्गिषु  
+कर्मसङ्गिषु  
+कर्मसङ्गिषु जायते  
+जायते  
+जायते ।  
+रजसि When the quality of Rajas is pronounced प्रलयं गत्वा when one dies, कर्म सङ्गिषु जायते that  
+
+kshetrajna would be born among those who perform karma desiring some fruits.
+
+रजसि  
+रजसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे मरणं  
+मरणं  
+मरणं प्राप्य  
+प्राप्य  
+प्राप्य फलार्थं  
+फलार्थं  
+फलार्थं कर्म  
+कर्म  
+कर्म कुर्वतां  
+कुर्वतां  
+कुर्वतां कुलेषु  
+कुलेषु  
+कुलेषु जायते  
+जायते  
+जायते; तत्रतत्रतत्रतत्र जनित्वा  
+जनित्वा  
+जनित्वा स्वर्गादिफलसाधनस्  
+वर्गादिफलसाधनस्  
+वर्गादिफलसाधन-कर्मसु  
+कर्मसु  
+कर्मसु अधिकरोति  
+अधिकरोति  
+अधिकरोति इत्यर्थः  
+इत्यर्थः  
+रजसि  
+रजसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे मरणं  
+मरणं  
+मरणं प्राप्य  
+प्राप्य  
+प्राप्य फलार्थं  
+फलार्थं  
+फलार्थं कर्म  
+कर्म  
+कर्म कुर्वतां  
+कुर्वतां  
+कुर्वतां कुलेषु  
+कुलेषु  
+कुलेषु जायते  
+जायते  
+जायते; - रजसि  
+रजसि  
+रजसि means  
+
+means
+
+means रजसि  
+रजसि  
+रजसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे when the quality of Rajas  
+
+when the quality of Rajas has become hi has become high, gh, gh, if one dies at that time, such an embodied soul would be born in the families if one dies at that time, such an embodied soul would be born in the families of those who perform karma for some benefit.
+
+तत्रतत्रतत्रतत्र जनित्वा  
+जनित्वा  
+जनित्वा स्वर्गादिफलसाधनस्  
+वर्गादिफलसाधनस्  
+वर्गादिफलसाधन-कर्मसु  
+कर्मसु  
+कर्मसु अधिकरोति  
+अधिकरोति  
+अधिकरोति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – That also means having born in such families  
+
+That also means having born in such families he will be qualified to perf he will be qualified to perform karmas which would lead to attaining svarga and other fruits. orm karmas which would lead to attaining svarga and other fruits.
+
+कर्मसङ्गिषु – This means among those who are interested in karmas for attaining wordly and  
+heavenly fruits. Here the word कर्म denotes all काम्यकर्मs and does not include karmas done for  
+मोक्ष. Such persons are definitely going to be born again. Even if the birth by itself is eligible for  
+
+performing means to moksha, such persons would not be interested in that at all due to their
+
+प्रारब्धकर्म is the bhaava.  
+तथा  
+तथा प्रलीनस्तमसि  
+प्रलीनस्तमसि  
+प्रलीनस्तमसि मूढयोनिषु  
+मूढयोनिषु  
+मूढयोनिषु जायते  
+जायते  
+जायते ।।।।।।।। 15 ॥  
+15 ॥  
+तथा In the same way, तमसि when the quality of tamas is pronounced प्रलीन: if one dies, मूढयोनिषु  
+जायते he will be born in as tiryak having no knowledge, such as animals, birds etc.  
+तथा  
+तथा तमसि  
+तमसि  
+तमसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे मृतो  
+मृतो  
+मृतो मूढयोनिषु  
+मूढयोनिषु  
+मूढयोनिषु - श्वसूकरादियोनिषु  
+श्वसूकरादियोनिषु  
+श्वसूकरादियोनिषु जायते  
+जायते  
+जायते । सकलपुरु  
+सकलपुरु  
+सकलपुरुषार्थारम्भानर्हो  
+षार्थारम्भानर्हो  
+षार्थारम्भानर्हो जायते  
+जायते  
+जायते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Page 30 of 53
+
+[[P31]] तथा  
+तथा तमसि  
+तमसि  
+तमसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे मृतो  
+मृतो  
+मृतो मूढयोनिषु  
+मूढयोनिषु  
+मूढयोनिषु - श्वसूकरादियोनिषु  
+श्वसूकरादियोनिषु  
+श्वसूकरादियोनिषु जायते  
+जायते  
+जायते – In the same way if one dies when the quality  
+
+In the same way if one dies when the quality of tamas is high, he would take on births which lack intelligence such as dog, pig etc.
+
+सकलपुरुषार्थारम्भानर्हो  
+सकलपुरुषार्थारम्भानर्हो जाय  
+जाय  
+जायतेतेतेते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – That means he will take on births in which he will not be  
+
+That means he will take on births in which he will not be qualified to start karmas leading to any purushartha.
+
+सकलपुरुषार्थारम्भानर्हो जायते – In births such as that of tiryaks, say dog, pig and so on, there be no  
+
+possibility of performing karmas to attain any of the purusharthas dharma, artha, kaama or moksha. That also means one should put effort to avoid being born in such births with increased tamas. Having been born as human due to some great good deeds, one should put all efforts to make the best use of it. So one should put efforts to increase the quality of satva and acquire knowledge and perform means to liberation is the teaching in these slokas.
 </details>
 </details>
 
@@ -52,6 +235,15 @@ title = "15 रजसि प्रलयम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/15_rajasi_pralayam.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥14.15॥ --,**रजसि** गुणे विवृद्धे **प्रलयं** मरणं **गत्वा**  
+प्राप्य **कर्मसङ्गिषु** कर्मासक्ति-युक्तेषु मनुष्येषु **जायते।  
+तथा** तद्वद् एव **प्रलीनः** मृतः **तमसि** विवृद्धे **मूढयोनिषु** पश्वादियोनिषु **जायते**॥  
+अतीत-श्लोकार्थस्यैव संक्षेपः उच्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥14.15॥ --,**रजसि** गुणे विवृद्धे **प्रलयं** मरणं **गत्वा** प्राप्य **कर्मसङ्गिषु** कर्मासक्तियुक्तेषु मनुष्येषु **जायते। तथा** तद्वदेव **प्रलीनः** मृतः **तमसि** विवृद्धे **मूढयोनिषु** पश्वादियोनिषु **जायते**॥ अतीतश्लोकार्थस्यैव संक्षेपः उच्यते --,
@@ -77,39 +269,60 @@ preceding (three) verses is being stated:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.15॥ रजःसमुद्रेके मृतस्य फलविशेषं दर्शयति -- **रजसीति।** जायते शरीरं
-गृह्णातीत्यर्थः। यथा सत्त्वे रजसि च प्रवृद्धे मृतो ब्रह्मलोकादिषु
-मनुष्यलोके च देवादिषु मनुष्येषु च जायते तथैवेत्याह -- **तद्वदिति।**
+॥14.15॥ रजः-समुद्रेके मृतस्य फल-विशेषं दर्शयति -- **रजसीति।** जायते शरीरं
+गृह्णातीत्यर्थः।  
+यथा सत्त्वे रजसि च प्रवृद्धे मृतो ब्रह्म-लोकादिषु
+मनुष्य-लोके च देवादिषु मनुष्येषु च जायते तथैवेत्याह -- **तद्वद् इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥14.15॥ कर्मसङ्गिषु श्रौतस्मार्तकर्मानुष्ठातृषु मनुष्येषु। मूढयोनिषु
-तिर्यक्स्थावरचाण्डालादिषु।
+॥14.15॥ कर्मसङ्गिषु श्रौत-स्मार्त-कर्मानुष्ठातृषु मनुष्येषु।  
+मूढयोनिषु
+तिर्यक्-स्थावरचाण्डालादिषु।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥14.15॥ रजःप्रवृद्धिकृतं फलविशेषमाह। रजसि प्रवृद्धे प्रलयं मरणं गत्वा
-प्राप्य देहभृत् कर्मसङ्गिषु कर्मासक्तियुक्तेषु मनुष्येषु जायते। यथा
-सत्त्वे रजसि च प्रवृद्धे मृतो देहभृत् ब्रह्मलोकादिषु मनुष्यलोके च
-देवादिषु मनुष्येषु च जायते। तथा तमसि प्रवृद्धे देही मूढानां पश्चादीनां
+॥14.15॥ रजः-प्रवृद्धिकृतं फल-विशेषम् आह।  
+रजसि प्रवृद्धे प्रलयं मरणं गत्वा
+प्राप्य देहभृत् कर्मसङ्गिषु कर्मासक्ति-युक्तेषु मनुष्येषु जायते।  
+यथा
+सत्त्वे रजसि च प्रवृद्धे मृतो देहभृत् ब्रह्म-लोकादिषु मनुष्य-लोके च
+देवादिषु मनुष्येषु च जायते।  
+तथा तमसि प्रवृद्धे देही मूढानां पश्चादीनां
 योनिषु जायते उत्पद्यत इत्यर्थः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥14.15॥ रजसि प्रवृद्धे सति प्रलयं मृत्युं गत्वा प्राप्य कर्मसङ्गिषु
-श्रुतिस्मृतिविहितप्रतिषिद्धकर्मफलाधिकारिषु मनुष्येषु जायते। तथा तद्वदेव
+श्रुति-स्मृति-विहित-प्रतिषिद्ध-कर्म-फलाधिकारिषु मनुष्येषु जायते।  
+तथा तद्वद् एव
 तमसि प्रवृद्धे प्रलीनो मृतो मूढयोनिषु पश्वादिषु जायते।
 </details>
 
-
 <details><summary>रामरायः - १५</summary>
 
-रजसीति। देही रजसि प्रवृद्धे सति प्रलयं गत्वा कर्मसङ्गिषु जायते। तथा तमसि प्रवृद्धे सति प्रलीनःसन् मूढयोनिषु जायते। मनुष्येष्विति। देवादीनां कर्माधिकाराभावादिति भावः। एतेन सत्त्वे प्रवृद्धे मृतानां देवादिजन्मप्राप्तिरिति सिद्धम्। 
+रजसीति।  
+देही रजसि प्रवृद्धे सति प्रलयं गत्वा कर्मसङ्गिषु जायते।  
+तथा तमसि प्रवृद्धे सति प्रलीनःसन् मूढयोनिषु जायते।  
+मनुष्येष्व् इति।  
+देवादीनां कर्माधिकाराभावाद् इति भावः।  
+एतेन सत्त्वे प्रवृद्धे मृतानां देवादि-जन्म-प्राप्तिर् इति सिद्धम्। 
 
-यत्तु रामानुजः— सत्त्वे प्रवृद्धे मृत इहैव मनुष्येषु तत्त्ववित्सु जातःसन् पुण्यकर्मस्वधिकरोति। रजसि तु स्वर्गादिफल- साधनकर्मस्विति, तत्तुच्छम् । स्वर्गादिकर्मणामपुण्यकर्मत्वस्यान्याय्यत्वात्। न चात्मयाथात्म्यज्ञानसाधनानि कर्माणि पुण्यकर्माणीति वाच्यम् ; यज्ञादीनामपि तथात्वात्। न च फलाभिसन्धिरहितानि पुण्यकर्माणीति वाच्यम् ; तेषां पुण्यपापोभयातिरिक्तत्वात्। पापकर्मवत् पुण्यकर्मापि देवादिजन्मप्रदानद्वारा बन्धकं हि। तस्माद् यानि पुण्यकर्माणि स्वर्गादिसाधनानि तान्येव यज्ञादीनि फलाभिसन्धिरहितानि ज्ञानसाधनानीति नास्ति यज्ञाद् व्यतिरिक्तं ज्ञानसाधकं पुण्यकर्म। किञ्च कर्मसङ्गिषु जायत इति रजसि मृते विषय एव स्मर्यते, न तु सत्त्वे मृते विषय इति कथं सत्त्वे मृतानाम् कर्मसङ्गित्वं कल्पयितुं शक्यमनुच्छृङ्खलप्रवृत्तिना केनापि॥१५॥
+यत् तु रामानुजः— सत्त्वे प्रवृद्धे मृत इहैव मनुष्येषु  
+तत्त्ववित्सु जातःसन् पुण्य-कर्मस्वधिकरोति।  
+रजसि तु स्वर्गादिफल- साधनकर्मस्व् इति, तत्तुच्छम् ।  
+स्वर्गादि-कर्मणामपुण्य-कर्मत्वस्यान्याय्यत्वात्।  
+न चात्मयाथात्म्य-ज्ञान-साधनानि कर्माणि पुण्य-कर्माणीति वाच्यम् ; यज्ञादीनाम् अपि तथात्वात्।  
+न च फलाभिसन्धि-रहितानि पुण्य-कर्माणीति वाच्यम् ; तेषां पुण्यपापोभयातिरिक्तत्वात्।  
+पाप-कर्मवत् पुण्य-कर्मापि देवादि-जन्म-प्रदान-द्वारा बन्धकं हि।  
+तस्माद् यानि पुण्य-कर्माणि स्वर्गादि-साधनानि  
+तान्येव यज्ञादीनि फलाभिसन्धि-रहितानि ज्ञान-साधनानीति नास्ति  
+यज्ञाद् व्यतिरिक्तं ज्ञान-साधकं पुण्य-कर्म।  
+किञ्च कर्मसङ्गिषु जायत इति रजसि मृते विषय एव स्मर्यते,  
+न तु सत्त्वे मृते विषय इति कथं सत्त्वे मृतानाम् कर्म-सङ्गित्वं कल्पयितुं शक्यमनुच्छृङ्खल-प्रवृत्तिना केनापि॥१५॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -119,14 +332,23 @@ Meeting death in Rajas, he is born among those attached to action; and, dying in
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-रजसीति । रजसि रजोगुणे प्रवृद्धे सति देहभृत्प्रलयं गत्वा रजःप्रवृद्धिवेगेन पुनः कर्मसङ्गिषु कर्मयोगयुक्तेषु मनुष्येषु जायत इत्यर्थः । तथा तमसि तमोगुणे प्रवृद्धे सति प्रलीनो मृतः प्राणी तमःप्रवृद्धिवेगेन मूढयोनिषु पश्चादिषु जायत इत्यर्थः ।  
-एवं गुणानां स्वरूपं बन्धकत्वं वृद्धिं वृद्धिकार्यं च प्रतिपाद्य सत्त्वादिगुणप्रधानानां कर्मणां फलमाह-
+रजसीति ।  
+रजसि रजो-गुणे प्रवृद्धे सति देहभृत् प्रलयं गत्वा  
+रजः-प्रवृद्धि-वेगेन पुनः कर्मसङ्गिषु कर्मयोग-युक्तेषु मनुष्येषु जायत इत्य् अर्थः ।  
+तथा तमसि तमो-गुणे प्रवृद्धे सति प्रलीनो मृतः प्राणी तमः-प्रवृद्धि-वेगेन मूढयोनिषु पश्चादिषु जायत इत्य् अर्थः ।  
+एवं गुणानां स्वरूपं बन्धकत्वं वृद्धिं वृद्धि-कार्यं च प्रतिपाद्य  
+सत्त्वादि-गुण-प्रधानानां कर्मणां फलमाह-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-रजसीति । रजसि प्रवृद्धे सति देही प्रलयं गत्वा कर्मतत्फलसङ्गिषु मनुष्येषु जायते । तमसि विवृद्धे सति तथा प्रलीनो मृतो जन्तुः पश्चादिमूढयोनिषु जायते ।  
-इदानीं सत्त्वादीनां स्वानुरूपकर्मद्वारतो विचित्रफलहेतुत्वं प्रकटयति—
+रजसीति ।  
+रजसि प्रवृद्धे सति देही प्रलयं गत्वा  
+कर्म-तत्फलसङ्गिषु मनुष्येषु जायते ।  
+तमसि विवृद्धे सति तथा प्रलीनो मृतो जन्तुः पश्चादिमूढयोनिषु जायते ।  
+इदानीं सत्त्वादीनां स्वानुरूप-कर्म-द्वारतो  
+विचित्र-फल-हेतुत्वं प्रकटयति—
+</details>
 </details>
 </details>
 
@@ -355,3 +577,21 @@ Encountering death during (the prevalence of) passion, he is born among those at
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P74]] SLOKAM 15  
+रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते।  
+तथा प्रलीनस्तमसि मूढयोनिषु जायते॥  
+rajasi pralayam gatvA karamsanghishu jAyate ।  
+tathA pralina: tamasi mUDha yonishu jAyate ॥  
+Meaning:  
+
+When one dies with rajas being predominant, he is born among those who are attached to karma. Leaving the body with tamas being predominant, he is born in the wombs of the ignorant.
+
+Comments: As the guNAs which are predominant in one due to the past karma prevail in the present janma, so too the guNAs which were asserted in this janma determines the next. Hence the one in whom rajas is predominant at death owing to his leading a rajasik life, naturally gets a birth among those attached to action, to exhaust his karma until he gets wisdom to acquire a nature predominantly sAttvik.
+
+The tAmasik on the other hand take janma embodied in ignorance, either human of even animal births depending on the kind of manifestation of tamas in previous life. If he lives like an animal he will be born as an animal. Here we should remember one thing. All beings, animal or plant or the inanimate, are composed of the three guNAs. In animals, there are some which are placid and others which are aggressive and yet others which are indolent. Even in one animal these traits may be displayed on different occasions. Similarly, in the trees and plants, some are tender and soft, some others very hard and strong and yet others which are without any visible characteristics [[P75]] and go unnoticed. Even with the inanimate things like rocks, some are soft like marble and other stones which render themselves suitable for sculpture and others which are either rough or loosely formulated that nothing can be done with them.
+
+Now how is this connected with what has been expressed in the above sloka? Anyone may take birth in any of the species according to his guNAs which were predominant in this life. It could be surmised that one in whom there was sattva at one time but rajas or tamas took over later is born in one of the other species according to the texture of the guNAs, to exhaust that guNA and to come back to human life later because in other species karma is only exhausted and no new karma could be acquired and no possibility of changing the texture of it. We have a lot of stories in our epics and purANAs to illustrate this, such as that of ahalya, nallakUbara, Bharata (who was later born as jaDabharata).
+</details>

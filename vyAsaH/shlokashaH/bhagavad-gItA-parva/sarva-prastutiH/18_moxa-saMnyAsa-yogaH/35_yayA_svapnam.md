@@ -16,9 +16,17 @@ title = "35 यया स्वप्नम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/18_moxa-saMnyAsa-yogaH/35_yayA_svapnam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 यया स्वप्नं भयं शोकं विषादं मदमेव च।  
 न विमुञ्चति दुर्मेधा धृतिः सा पार्थ तामसी॥18.35॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+यया स्वप्नं भयं शोकं विषादं मदमेव च।  
+न विमुञ्चति दुर्मेधा धृतिः सा तामसी मता॥18.35॥
+</details>
 </details>
 
 </div>
@@ -26,24 +34,260 @@ title = "35 यया स्वप्नम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/35_yayA_svapnam.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.35॥**यया** धृत्या **स्वप्नं** निद्रां **मदं** विषयानुभवजनितं मदं स्वप्नमदौ उद्दिश्य प्रवृत्ता मनःप्राणादीनां क्रियाः **दुर्मेधा न विमुञ्चति** धारयति। भयशोकविषादशब्दाश् च भयशोकादिदायिविषयपरास् तत्साधनभूताश् च भनःप्राणादिक्रिया यया धारयते; **सा धृतिस् तामसी।**
+॥18.35॥ **यया** धृत्या **स्वप्नं** निद्रां
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+स्वप्न-शब्दो ऽत्र सुषुप्तेर् अप्य् उपलक्षक इत्य् अभिप्रायेणाऽऽह --  
+**निद्राम्** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**मदं** विषयानुभव-जनितं मदम्,
 
-॥18.35॥ स्वप्नशब्दोऽत्र सुषुप्तेरप्युपलक्षक इत्यभिप्रायेणाऽऽह -- निद्रामिति। दैवागतोन्मादादिव्यवच्छेदाय दुर्नीतिमूलत्वं मदस्याऽत्र दर्शयति -- विषयानुभवजनितमिति। अस्वाधीनानां स्वप्नादीनां कथं पुरुषेण धारणम् इति शङ्कायामत्राऽपि हेतुलक्षणा पूर्ववदित्याह -- स्वप्नमदावुद्दिश्येति। स्वप्नमदयोः सुखाभिमानास्पदतया भयादेः पृथक्कृत्य व्याख्यानम्। धारणमेवात्र योक्तव्यत्वसूचनायन विमुञ्चति इत्युच्यत इत्यभिप्रायेणाऽऽह -- न विमुञ्चति धारयतीति। न चात्र भीरोर्धृतिर्विरुद्धेति वाच्यम्; आगाम्यनवेक्षणेन दुर्मतेस्तद्धेत्वनुवर्तनपरत्वात्। भयदायिविषयो दुर्मानमूलप्रबलविरोधादिः शोकदायी तु क्रोधादिमूलबन्धुवधादिः; विषाददायी तु वृथावित्तव्ययादिः। दुर्मेधाः -- दुर्मेधस्त्वादित्यर्थः।
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+दैवागतोन्मादादि-व्यवच्छेदाय दुर्नीति-मूलत्वं मदस्यात्र दर्शयति --  
+**विषयानुभव-जनितम्** इति।
+</details>
 </details>
 
+स्वप्न-मदाव् उद्दिश्य प्रवृत्ता मनः-प्राणादीनां क्रिया **दुर्मेधा न विमुञ्चति** धारयति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-18.35 That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, and sensuous indulgence through the activities of the mind, vital force etc., - that Dhrti is of the nature of Tamas. The terms fear, grief and depression indicate the objects generating fear, grief etc. That Dhrti by which one maintains the activities of the mind, the vital force etc., as a means for these, is of the nature of Tamas.
+That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, and sensuous indulgence through the activities of the mind, vital force etc., - that Dhrti is of the nature of Tamas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अस्वाधीनानां स्वप्नादीनां कथं पुरुषेण धारणम् इति शङ्कायाम् अत्रापि हेतु-लक्षणा पूर्ववद् इत्याह --  
+**स्वप्न-मदाव् उद्दिश्ये**ति।  
+
+स्वप्न-मदयोः सुखाभिमानास्पदतया भयादेः पृथक्-कृत्य व्याख्यानम्।  
+
+धारणम् एवात्र योक्तव्यत्व-सूचनाय "**न विमुञ्चति**" इत्य् उच्यत इत्य् अभिप्रायेणाऽऽह --  
+**न विमुञ्चति धारयती**ति।  
+
+न चात्र भीरोर् धृतिर् विरुद्धेति वाच्यम्;  
+आगाम्यनवेक्षणेन दुर्मतेस् तद्-धेत्वनुवर्तन-परत्वात्।
+</details>
+</details>
+
+भय-शोक-विषाद-शब्दाश् च भय-शोकादि-दायि-विषय-पराः,
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+The terms fear, grief and depression indicate the objects generating fear, grief etc.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+भय-दायि-विषयो दुर्मान-मूल-प्रबल-विरोधादिः;  
+शोक-दायी तु क्रोधादि-मूल-बन्धु-वधादिः;  
+विषाद-दायी तु वृथा-वित्त-व्ययादिः।  
+
+**दुर्मेधाः** -- दुर्मेधस्त्वाद् इत्य् अर्थः।
+</details>
+</details>
+
+तत्-साधन-भूताश् च मनः-प्राणादि-क्रिया यया धारयते, **सा धृतिस् तामसी**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+That Dhrti by which one maintains the activities of the mind, the vital force etc., as a means for these, is of the nature of Tamas.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'That is Tāmasa-Purpose, Pārtha! by which the fool doth not shake off slumber, dread, grief, despair and folly.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P74]] Sloka 18.35 18.35
+
+यया  
+यया स्वप्नंस्वप्नंस्वप्नंस्वप्नं भयं  
+भयं  
+भयं शोकं  
+शोकं  
+शोकं विषादं  
+विषादं  
+विषादं मदमेव  
+मदमेव  
+मदमेव च ।  
+न विमुञ्चति  
+विमुञ्चति  
+विमुञ्चति दुर्मेधा  
+दुर्मेधा  
+दुर्मेधा धृतिः  
+धृतिः  
+धृतिः सा  
+सा  
+सा तामसी  
+तामसी  
+तामसी मता  
+मता  
+मता ।।।।।।।। 35 ॥  
+35 ॥  
+यया By which dhruti दुर्मेधा: one with cruel mind स्वप्नं भयं शोकं विषादं मदमेव च न विमुञ्चति supports  
+dream here it means sleep, fear, grief, depression and arrogance or infatuation सा धृति: that  
+dhruti पार्थ Hey Partha, तामसी is taamasa dhruti.  
+यया  
+यया धृत्या  
+धृत्या  
+धृत्या स्वप्नंस्वप्नंस्वप्नंस्वप्नं – निद्रां  
+निद्रां  
+निद्रां, मदं  
+मदं  
+मदं - विषयानुभवजनितं  
+विषयानुभवजनितं  
+विषयानुभवजनितं मदं  
+मदं  
+मदं स्वप्नमदौस्  
+वप्नमदौस्  
+वप्नमदौ उद्दिश्य  
+उद्दिश्य  
+उद्दिश्य प्रवृत्ता  
+प्रवृत्ता  
+प्रवृत्ता मनःप्राणादीनां  
+मनःप्राणादीनां  
+मनःप्राणादीनां क्रियाः  
+क्रियाः  
+क्रियाः दुर्मेधाः  
+दुर्मेधाः  
+दुर्मेधाः न विमुञ्चति  
+विमुञ्चति  
+- धारयति  
+धारयति  
+धारयति । भयशोकविषादशब्दाः  
+भयशोकविषादशब्दाः  
+भयशोकविषादशब्दाः च भयशोकादिदायि  
+भयशोकादिदायि  
+भयशोकादिदायि विषयपराः  
+विषयपराः  
+विषयपराः । तत्साधनभूताः  
+तत्साधनभूताः  
+तत्साधनभूताः च मनःप्राणादिक्रियाः  
+मनःप्राणादिक्रियाः  
+मनःप्राणादिक्रियाः यया  
+यया  
+यया धारयते  
+धारयते  
+धारयते, , , ,  
+सा  
+सा धृतिः  
+धृतिः  
+धृतिः तामसी  
+तामसी  
+तामसी ।  
+यया  
+यया धृत्या  
+धृत्या  
+धृत्या स्वप्नंस्वप्नंस्वप्नंस्वप्नं – निद्रां  
+निद्रां  
+निद्रां, - With which dhruti, svapna means  
+
+With which dhruti, svapna means With which dhruti, svapna means dream dream dream sleep, sleep,
+
+मदं  
+मदं - विषयानुभवजनितं  
+विषयानुभवजनितं  
+विषयानुभवजनितं मदं  
+मदं  
+मदं – मदम्  
+मदम्  
+मदम् means in  
+
+means in means infatuation fatuation fatuation from experience of se from experience of se from experience of senses, nses,
+
+nses, स्  
+वप्नमदौस्  
+वप्नमदौ उद्दिश्य  
+उद्दिश्य  
+उद्दिश्य प्रवृत्ता  
+प्रवृत्ता  
+प्रवृत्ता मनःप्राणादीनां  
+मनःप्राणादीनां  
+मनःप्राणादीनां क्रियाः  
+क्रियाः  
+क्रियाः – the activities of mind, praana and others to attain svapna  
+
+the activities of mind, praana and others to attain svapna and mada,
+
+दुर्मेधाः  
+दुर्मेधाः न विमुञ्चति  
+विमुञ्चति  
+विमुञ्चति - धारयति  
+धारयति  
+धारयति – a person with vipareeta buddhi or perverse mind does not leave  
+
+a person with vipareeta buddhi or perverse mind does not leave a person with vipareeta buddhi or perverse mind does not leave – means he supports it, Page 74 of 83
+
+[[P75]] भयशोकवि  
+भयशोकविषादशब्दाः  
+षादशब्दाः  
+षादशब्दाः च भयशोकादिदायि  
+भयशोकादिदायि  
+भयशोकादिदायि विषयपराः  
+विषयपराः  
+विषयपराः – the words bhaya, shoka, vishaada denote the  
+
+the words bhaya, shoka, vishaada denote the objects which cause bhaya, shoka etc.
+
+तत्साधनभूताः  
+तत्साधनभूताः च मनःप्राणादिक्रियाः  
+मनःप्राणादिक्रियाः  
+मनःप्राणादिक्रियाः – the activities of mind, praana and others which are means to  
+
+the activities of mind, praana and others which are means to attain them,
+
+यया  
+यया धारयते  
+धारयते  
+धारयते, , , , सा  
+सा  
+सा धृतिः  
+धृतिः  
+धृतिः तामसी  
+तामसी  
+तामसी – with w  
+
+ith w ith whichever dhruti hichever dhruti hichever dhruti these activities are supported that dhruti is these activities are supported that dhruti is taamasee dhruti.
+
+taamasee dhruti. स्  
+वप्नम् – svapna shabda also denotes सषुप्ति, hence the meaning is specifically given as निद्राम्.  
+मदम् – This is explained as विषयानुभवजनितं मदम् – as it has its roots in perverse mindedness. स्  
+वप्नमदौ उद्दिश्य प्रवृत्ता मनःप्राणादीनां क्रियाः – dream and such things are not under our control. So how  
+
+to support them is explained thus – they do not mean svapna itself but the activities of the mind, praana etc which are carried out towards attaining them.
+
+In the sloka the order is स्वप्नं, भयं शोकं विषादं मदम् – but in commentary Bhashyakarar groups  
+svapna and मद together as they lead to the feeling of happiness - सुखाभिमान. And भय etc are  
+
+grouped together.
+
+दुर्मेधा: means दुर्मेधस्त्वात् – medhaa means wisdom. The cause of moving away from medhaa is  
+दुर्मेधस्त्वम्. That is why न विमुञ्चति is told as धारयति. Dhruti can be present even in one who is  
+
+scared because he does not know what is going to come in future. And because of perverse mind, he keeps doing things which may cause fear.
+
+Things which cause fear are strong antagonism etc which arise out of durmaana or arrogance. The cause of grief is killing relatives etc due to hatred and such feelings.
+
+विषाद or sorrow or depression is caused due to वृथावित्तव्य  
+य etc. - when money is spent in a  
+
+wasteful way etc.
 </details>
 </details>
 
@@ -52,6 +296,17 @@ title = "35 यया स्वप्नम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/35_yayA_svapnam.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥18.35॥ --,**यया स्वप्नं** निद्रां **भयं** त्रासं **शोकं विषादं**  
+विषण्णतां **मदं** विषयसेवाम् आत्मनः बहु-मन्यमानः  
+मत्त इव मदम् **एव च** मनसि नित्यम् एव कर्तव्य-रूपतया कुर्वन् न **विमुञ्चति**  
+धारयत्य् एव **दुर्मेधाः** कुत्सितम् एधाः पुरुषः यः; तस्य **धृतिः** या; **सा तामसी मता**॥  
+गुण-भेदेन क्रियाणां कारकाणां च त्रिविधो भेदः उक्तः।  
+अथ इदानीं फलस्य सुखस्य त्रिविधो भेदः उच्यते --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥18.35॥ --,**यया स्वप्नं** निद्रां **भयं** त्रासं **शोकं विषादं** विषण्णतां **मदं** विषयसेवाम् आत्मनः बहुमन्यमानः मत्त इव मदम् **एव च** मनसि नित्यमेव कर्तव्यरूपतया कुर्वन् न **विमुञ्चति** धारयत्येव **दुर्मेधाः** कुत्सितमेधाः पुरुषः यः; तस्य **धृतिः** या; **सा तामसी मता**॥ गुणभेदेन क्रियाणां कारकाणां च त्रिविधो भेदः उक्तः। अथ इदानीं फलस्य सुखस्य त्रिविधो भेदः उच्यते --,
@@ -82,42 +337,60 @@ division of results and happiness:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.35॥ तामसीं धृतिं व्याचष्टे -- **ययेति।** शोकं प्रियवियोगनिमित्तं
-संतापम्। विषण्णतामिन्द्रियाणां ग्लानिम्। विषयसेवा
-कुमार्गप्रवृत्तेरुपलक्षणमुक्तं; स्वप्नादिमदान्तं सर्वमेव कर्तव्यतयात्मनो
-बहु मन्यमानो मनसि नित्यमेव कुर्वन्दुर्मेधा न विमुञ्चति किंतु
-धारयत्येवेति योजना।
+॥18.35॥ तामसीं धृतिं व्याचष्टे -- **ययेति।** शोकं प्रिय-वियोग-निमित्तं
+संतापम्।  
+विषण्णतामिन्द्रियाणां ग्लानिम्।  
+विषय-सेवा
+कुमार्ग-प्रवृत्तेर् उपलक्षणमुक्तं; स्वप्नादि-मदान्तं सर्वम् एव कर्तव्यतय् आत्मनो
+बहु मन्यमानो मनसि नित्यम् एव कुर्वन्दुर्मेधा न विमुञ्चति किंतु
+धारयत्य् एवेति योजना।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥18.35॥ स्वप्नं निद्राम्। भयं त्रासम्। शोकं प्रसिद्धम्। विषादं
-विषण्णताम्। मदमशास्त्रीयविषयसेवया चित्तस्य विवशत्वम्। एतान्न विमुञ्चति
-धारयत्येव यया धत्या सा धृतिः पार्थ; तामसी।
+॥18.35॥ स्वप्नं निद्राम्।  
+भयं त्रासम्।  
+शोकं प्रसिद्धम्।  
+विषादं
+विषण्णताम्।  
+मदम् अशास्त्रीय-विषय-सेवया चित्तस्य विवशत्वम्।  
+एतान् न विमुञ्चति
+धारयत्य् एव यया धत्या सा धृतिः पार्थ; तामसी।
 </details>
 
 <details><summary>धनपतिः</summary>
 
 ॥18.35॥ राजसीं धुतिं व्युत्पाद्य तामसीं तां व्युत्पादयति -- ययेत्ति।
-दुर्मेधाः दुष्टा कुत्सिता मेधा बुद्धिर्यस्य स दुर्बुद्धिर्यया धृत्या
-स्वप्नं निद्रां भयं त्रासं शोकं प्रियवियोगनिमित्तं संतापं विषादं
-विषण्णतामिन्द्रियखिन्नतां विषयेसेवात्मनो बहुमन्यमानो मत्त इव यो मदमेव च
-मनसि नित्यमेव कर्तव्यरुपतया कुर्वन्न विमुञ्चति धारयत्येव सा धृतिः पार्थ;
+दुर्मेधाः दुष्टा कुत्सिता मेधा बुद्धिर् यस्य स दुर्बुद्धिर् यया धृत्या
+स्वप्नं निद्रां भयं त्रासं शोकं प्रिय-वियोग-निमित्तं संतापं विषादं
+विषण्णताम् इन्द्रिय-खिन्नतां विषये सेवात्मनो बहु-मन्यमानो मत्त इव यो मदम् एव च
+मनसि नित्यम् एव कर्तव्यरुपतया कुर्वन्न विमुञ्चति धारयत्य् एव सा धृतिः पार्थ;
 तामसी।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥18.35॥ यया स्वप्नमिति। स्वप्नं निद्रां; भयं त्रासं; शोकं
-इष्टवियोगनिमित्तं संतापं; विषादमिन्द्रियावसादं;
-मदमशास्त्रीयविषयसेवोन्मुखत्वं च यया न विमुञ्चत्येव किंतु सदैव कर्तव्यतया
+॥18.35॥ यया स्वप्नम् इति।  
+स्वप्नं निद्रां; भयं त्रासं; शोकं
+इष्ट-वियोग-निमित्तं संतापं; विषादमिन्द्रियावसादं;
+मदम् अशास्त्रीय-विषय-सेवोन्मुखत्वं च यया न विमुञ्चत्येव किंतु सदैव कर्तव्यतया
 मन्यते दुर्मेधा विवेकासमर्था धृतिः सा पार्थ; तामसी।
 </details>
 
-
 <details><summary>रामरायः - ३५</summary>
 
-ययेति। दुर्मेधाः यया स्वप्नं भयं शोकं विषादं मदमेव च न विमुञ्चति, हे पार्थ ! सा धृतिस्तामसी भवति। विषयेति। आत्मनो विषयसेवामेव बहु मन्यमानःसन् येन मत्त इव भवति, स मद इत्यर्थः। स्वप्नभयादय एव मया नित्यं कर्तव्या इति मनस्यनुसन्धाय तदर्थं मनःप्राणेन्द्रियक्रिया यया धारयति पुरुषः, सा धृतिस्तामसीत्यर्थः। एवंविधाया धृतेर्बुद्धिवृत्तेर्दुष्टत्वाद् दुर्बुद्धेः पुरुषस्यैवेदृशी धृतिरित्याह —दुर्मेधा इति। दुष्टा मेधा बुद्धिर्यस्य स दुर्मेधाः। ‘नित्यमसिच् प्रजामेधयो’रित्यसिच्। फलमनभिसन्धाय, स्वप्नभयादिकं विहाय, मोक्षार्थं मनआदिक्रियाः पुरुषेण धृत्या धारयितव्या मुमुक्षुणेति श्लोकत्रयार्थः॥३५॥
+ययेति।  
+दुर्मेधाः यया स्वप्नं भयं शोकं विषादं मदम् एव च न विमुञ्चति, हे पार्थ ! सा धृतिस् तामसी भवति।  
+विषयेति।  
+आत्मनो विषय-सेवाम् एव बहु मन्यमानःसन् येन मत्त इव भवति, स मद इत्य् अर्थः।  
+स्वप्न-भयादय एव मया नित्यं कर्तव्या इति मनस्यनुसन्धाय  
+तदर्थं मनः-प्राणेन्द्रिय-क्रिया यया धारयति पुरुषः, सा धृतिस् तामसीत्यर्थः।  
+एवं-विधाया धृतेर् बुद्धि-वृत्तेर् दुष्टत्वाद् दुर्बुद्धेः पुरुषस्यैवेदृशी धृतिर् इत्य् आह —दुर्मेधा इति।  
+दुष्टा मेधा बुद्धिर् यस्य स दुर्मेधाः।  
+‘नित्यमसिच् प्रजामे धयो’रित्यसिच्।  
+फलम् अनभिसन्धाय, स्वप्न-भयादिकं विहाय,  
+मोक्षार्थं मन आदि-क्रियाः पुरुषेण धृत्या धारयितव्या  
+मुमुक्षुणेति श्लोक-त्रयार्थः॥३५॥
 
 [[८९१]]
 </details>
@@ -129,14 +402,22 @@ That with which a stupid man does not give up sleep, fear, grief, depression and
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-ययेति । दुष्टा तमोदोषदूषिता मेधा बुद्धिर्यस्य स दुर्मेधाः दुर्भगः पुरुषः यया धृत्या स्वप्नं निद्रां भयं शोकं विषादं च मदमेव सदा धारयते नतु क्वचिदपि मुञ्चति सा निद्रादीनां धात्री धृतिस्तामसीत्युच्यते । सर्वव्यवहारहेतोर्बुद्धेस्त्रैविध्ये सिद्धे तद्द्वारभूतानां श्रोत्रादिकरणानामपि सात्त्विकत्वादिभेदसद्भावः सूचितः ।  
-एवं गुणभेदेन कर्तॄणां कारणानां कर्मणां च त्रैविध्यमुक्त्वा कर्मफलस्य सुखस्यापि त्रैविध्यं वदन् सात्त्विकसुखस्य स्वरूपमाह द्वाभ्याम्-
+ययेति ।  
+दुष्टा तमो-दोष-दूषिता मेधा बुद्धिर् यस्य स दुर्मेधाः दुर्भगः पुरुषः यया धृत्या स्वप्नं निद्रां भयं शोकं विषादं च मदम् एव सदा धारयते  
+न तु क्वचिद् अपि मुञ्चति सा निद्रादीनां धात्री धृतिस् तामसीत्युच्यते ।  
+सर्व-व्यवहार-हेतोर् बुद्धेस् त्रैविध्ये सिद्धे तद् द्वार-भूतानां श्रोत्रादि-करणानाम् अपि  
+सात्त्विकत्वादि-भेद-सद्भावः सूचितः ।  
+एवं गुण-भेदेन कर्तॄणां कारणानां कर्मणां च त्रैविध्यम् उक्त्वा  
+कर्म-फलस्य सुखस्यापि त्रैविध्यं वदन् सात्त्विक-सुखस्य स्वरूपम् आह द्वाभ्याम्-
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-ययेति । हे पार्थ ! आत्मानात्मविवेकवैकल्येन दुष्टा मेधा यस्य स यो ऽयं दुर्मेधाः पुरुषो यया धृत्या स्वप्नं निद्रां भयं त्रासं शोकं विषण्णतां सर्वप्रकारेण मत्तुल्यः को ऽपि नास्तीति मदमेव च कदा ऽपि न विमुञ्चति, तस्य सा धृतिः तामसी स्मृतेत्यर्थः ।  
+ययेति ।  
+हे पार्थ ! आत्मानात्म-विवेक-वैकल्येन दुष्टा मेधा यस्य स यो ऽयं दुर्मेधाः पुरुषो यया धृत्या स्वप्नं निद्रां भयं त्रासं शोकं विषण्णतां सर्व-प्रकारेण मत्तुल्यः को ऽपि नास्तीति  
+मदम् एव च कदा ऽपि न विमुञ्चति, तस्य सा धृतिः तामसी स्मृतेत्यर्थः ।  
 सुखस्यापि त्रैविध्यं प्रतिजानीते—
+</details>
 </details>
 </details>
 
@@ -367,3 +648,17 @@ But, O Arguna! that courage is passionate, by which one adheres to piety, lust, 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P221]] SLOKAM 35  
+यया स्वßं भयं शोकं विषादं मदमेव च।  
+न विमुञ्चति दुर्मेधा धृतिः सा पार्थ तामसी॥  
+yayA svapnam bhayam Sokam vishAdam madam eva ca ।  
+na vimuncati durmedhA dhrti: sA pArtha tAmasI ॥  
+Meaning:  
+
+One who is steadfast in not abandoning sleep, fear, grief, depression and pride, Arjuna, his fortitude is tAmasik.
+
+Comments: Even a tAsmasik doer may have steadfast determination due to obstinacy, laziness and procrastination. This is called tAmasik dhrti.
+</details>

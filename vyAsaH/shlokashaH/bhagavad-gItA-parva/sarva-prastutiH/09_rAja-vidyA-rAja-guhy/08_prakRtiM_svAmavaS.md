@@ -16,9 +16,11 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/08_prakRtiM_svAmavaS.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः।  
 भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात्॥9.8॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,184 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/08_prakRtiM_svAmavaS.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.8॥ स्वकीयां विचित्रपरिणामिनीं **प्रकृतिम् अवष्टभ्य** अष्टधा परिणमय्य **इमं** चतुर्विधं देवतिर्यङ्मनुष्यस्थावरात्मकं **भूतग्रामं** मदीयाया मोहिन्या गुणमय्याः **प्रकृतेर् वशाद् अवशं पुनः पुनः** काले काले **विसृजामि। एवं तर्हि विषमसृष्ट्यादीनि कर्माणि नैर्घृण्याद्यापादनेन भगवन्तं बध्नन्ति इति; अत्र आह --**
+॥9.8॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+"**विसृजामि**" इत्य् उक्तायाः समष्टि-व्यष्टि-रूपायाः सृष्टेः प्रकारः प्रदर्श्यते -- "**प्रकृतिं स्वाम्**" इति श्लोकेन।
+
+> विकार-जननीम् अज्ञाम् अष्ट-रूपाम् अजां ध्रुवाम्।  
+> ध्यायते ऽध्यासिता तेन तन्यते प्रेर्यते पुनः॥  
+> सूयते पुरुषार्थं च तेनैवाधिष्ठितं जगत्।  
+> गौर् अनाद्य्-अन्त-वती सा जनित्री भूत-भाविनी [मन्त्रिको.35]
+
+इत्यादि-श्रुत्य्-अनुसारेणास्य श्लोकस्यार्थम् आह -- **स्वकीयाम्** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+स्वकीयां विचित्र-परिणामिनीं **प्रकृतिम् अवष्टभ्य** अष्टधा परिणमय्य  
+**इमं** चतुर्-विधं देव-तिर्यङ्-मनुष्य-स्थावरात्मकं **भूत-ग्रामं**  
+मदीयाया मोहिन्या गुण-मय्याः **प्रकृतेर् वशाद् अवशं पुनः पुनः** काले काले **विसृजामि।**
 
-॥9.8॥ विसृजामि इत्युक्तायाः समष्टिव्यष्टिरूपायाः सृष्टेः प्रकारः प्रदर्श्यते -- प्रकृतिं स्वाम् इति श्लोकेन। विकारजननीमज्ञामष्टरूपामजां ध्रुवाम्। ध्यायतेऽध्यासिता तेन तन्यते प्रेर्यते पुनः॥ सूयते पुरुषार्थं च तेनैवाधिष्ठितं जगत्। गौरनाद्यन्तवती सा जनित्री भूतभाविनी \[मन्त्रिको.35\] इत्यादिश्रुत्यनुसारेणास्य श्लोकस्यार्थमाहस्वकीयामिति। उपादानद्रव्यस्य कर्त्रावष्टम्भो ह्यधिष्ठानम्; तच्चाभिमतकार्यविशेषानुगुणमध्यमावस्थाप्रापणमेवेत्यभिप्रायेणोक्तम्अष्टधा परिणमय्येति। भूमिरापः \[7।4\] इत्यादिना प्रागुक्तमष्टविधत्वम्। एवमर्थसिद्धः समष्टिसृष्टिप्रकार उक्तः भूतग्रामशब्दोऽत्र देवतादिजात्यवच्छिन्नव्यष्टिजीवस्तोमपरः; अचेतनपरत्वेप्रकृतेर्वशादवशम् इत्यनेनानन्वयात्। तस्य चतुर्विधस्य सावान्तरभेदस्य सङ्ग्रहार्थः कृत्स्नशब्दः। एवंविधकार्यत्वे प्रकृतिपरवशत्वे च योग्यताप्रदर्शनार्थम्इमम् इति निर्देशइत्यभिप्रायेणोक्तमिमं चतुर्विधमित्यादि। चातुर्विध्यमेव विवृणोति -- देवेति। प्रकृतेर्वशात् इत्यनेनाभिप्रेतःप्रकृतिं मोहिनीं श्रिताः \[9।12\] इत्यत्र च कण्ठोक्तोऽवशत्वहेतुःमोहिन्या इत्युक्तः। तत्रापि हेतुर्गुणमयत्वन्त्रिभिर्गुणमयैः \[7।13\] इत्यादिनोक्तम्। पुनः पुनः इत्यनेन तदुत्पत्तिप्रलयोचितद्विपरार्धसहस्रयुगादिप्रतिनियतानाद्यनन्तप्रवाहकालावच्छेदकविशेषो विवक्षित इत्यभिप्रायेणाह -- काले काल इति। विसृजामि -- विविधं सृजामि; विचित्रनामरूपदेशकालभोगादियुक्तं करोमीत्यर्थः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-9.8 Operating My Prakrti, with its wonderfully variegated potency, I develop it eightfold and send forth this fourfold aggregate of beings, gods, animals, men and inanimate things, time after time. All these entities are helpless, being under the sway of My Prakrti comprising the three Gunas which can cause delusion. If this is so, it may be urged, inealities of creation can be said to affect the Lord with cruelty, partiality etc. To this, the Lord answers:
+Operating My Prakrti, with its wonderfully variegated potency, I develop it eightfold and send forth this fourfold aggregate of beings, gods, animals, men and inanimate things, time after time. All these entities are helpless, being under the sway of My Prakrti comprising the three Gunas which can cause delusion.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उपादान-द्रव्यस्य कर्त्रावष्टम्भो ह्य् अधिष्ठानम्;  
+तच् चाभिमत-कार्य-विशेषानुगुण-मध्यमावस्था-प्रापणम् एवेत्य् अभिप्रायेणोक्तम् -- **अष्टधा परिणमय्येति**।  
+"भूमिर् आपः" [7।4] इत्यादिना प्राग् उक्तम् अष्ट-विधत्वम्।  
+एवम् अर्थ-सिद्धः समष्टि-सृष्टि-प्रकार उक्तः।  
+भूत-ग्राम-शब्दो ऽत्र देवतादि-जात्य्-अवच्छिन्न-व्यष्टि-जीव-स्तोम-परः;  
+अचेतन-परत्वे "**प्रकृतेर् वशाद् अवशम्**" इत्य् अनेनानन्वयात्।  
+तस्य चतुर्-विधस्य सावान्तर-भेदस्य सङ्ग्रहार्थः कृत्स्न-शब्दः।  
+एवं-विध-कार्यत्वे प्रकृति-पर-वशत्वे च योग्यता-प्रदर्शनार्थम् "**इमम्**" इति निर्देश इत्य् अभिप्रायेणोक्तम् -- **इमं चतुर्-विधम्** इत्यादि।  
+चातुर्-विध्यम् एव विवृणोति -- **देवेति**।  
+"**प्रकृतेर् वशात्**" इत्य् अनेनाभिप्रेतः, "**प्रकृतिं मोहिनीं श्रिताः**" [9।12] इत्य् अत्र च कण्ठोक्तो ऽवशत्व-हेतुः **मोहिन्या** इत्य् उक्तः।  
+तत्रापि हेतुर् गुण-मयत्वं "**त्रिभिर् गुण-मयैः**" [7।13] इत्यादिनोक्तम्।  
+**पुनः पुनः** इत्य् अनेन तद्-उत्पत्ति-प्रलयोचित-द्वि-परार्ध-सहस्र-युगादि-प्रतिनियतानाद्य्-अनन्त-प्रवाह-कालावच्छेदक-विशेषो विवक्षित इत्य् अभिप्रायेणाह -- **काले काल** इति।  
+**विसृजामि** -- विविधं सृजामि; विचित्र-नाम-रूप-देश-काल-भोगादि-युक्तं करोमीत्य् अर्थः।
+</details>
+</details>
+
+एवं तर्हि विषम-सृष्ट्यादीनि कर्माणि नैर्घृण्याद्यापादनेन भगवन्तं बध्नन्तीति; अत्र आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+If this is so, it may be urged, inealities of creation can be said to affect the Lord with cruelty, partiality etc. To this, the Lord answers:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Again and again do I, resorting to My Nature, emit all this multitude of beings, lying helpless in the power of Nature'.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P19]] Sloka 9.8 9.8
+
+प्रकृति  
+प्रकृति स्वामवष्टभ्यस्  
+वामवष्टभ्यस्  
+वामवष्टभ्य विसृजामि  
+विसृजामि  
+विसृजामि पुनः  
+पुनः  
+पुनः पुनः  
+पुनः  
+पुनः ।  
+भूतग्राममिमं  
+भूतग्राममिमं कृत्स्नमवशं  
+कृत्स्नमवशं  
+कृत्स्नमवशं प्रकृतेर्वशात्  
+प्रकृतेर्वशात्  
+प्रकृतेर्वशात् ।।।।।।।। 8 ॥  
+8 ॥  
+8 ॥ स्  
+वां प्रकृतिम् The non-sentient matter or Jada prakruti which is my body अवष्टभ्य making it the locus  
+or base इमं कृत्स्नं this entirety of भूतग्रामं group of beings (embodied souls) प्रकृते: वशात् अवशं which is  
+dependent being under the control of matter पुन: पुन: विसृजामि I create again and again. स्  
+वकीयांस्  
+वकीयां विचित्रपरिणामिनीं  
+विचित्रपरिणामिनीं  
+विचित्रपरिणामिनीं प्रकृतिम्  
+प्रकृतिम्  
+प्रकृतिम् अवष्टभ्य  
+अवष्टभ्य  
+अवष्टभ्य अष्टधा  
+अष्टधा  
+अष्टधा परिणमय्य  
+परिणमय्य  
+परिणमय्य इमं  
+इमं  
+इमं - चतुर्विधं  
+चतुर्विधं  
+चतुर्विधं देवतिर्यङ्मनुष्यस्थावरात्मकं  
+देवतिर्यङ्मनुष्यस्थावरात्मकं  
+देवतिर्यङ्मनुष्यस्थावरात्मकं, भूतग्रामं  
+भूतग्रामं  
+मदीयाया  
+मदीयाया मोहि  
+मोहि  
+मोहिन्या  
+न्या  
+न्या गुणमय्याः  
+गुणमय्याः  
+गुणमय्याः प्रकृतेः  
+प्रकृतेः  
+प्रकृतेः वशात्  
+वशात्  
+वशात् अवशं  
+अवशं  
+अवशं पुनः  
+पुनः  
+पुनः पुनः  
+पुनः  
+पुनः काले  
+काले  
+काले काले  
+काले  
+काले विसृजामि  
+विसृजामि  
+विसृजामि ।  
+
+Being associa Being associated with ME as my body, being of the nature of undergoing modifications in ted with ME as my body, being of the nature of undergoing modifications in various wonderful ways, this prakruti, making it the locus, bringing it under control, making it to modify eight fold, I create again and again modify eight fold, I create again and again, at the right time, , at the right time, , at the right time, this group of bei this group of bei this group of beings which are ngs which are associated with ME, existing in the form of deva (gods), tiryak (animals), manushya(humans) and sthavara (immovables), which are dependent being under the sway of prakruti which has abundance of the three qualities of satva, rajas and tamas a abundance of the three qualities of satva, rajas and tamas and which cause delusion. nd which cause delusion.
+
+The mode of collective and individual creation (समष्टि and व्य  
+ष्टिसृष्टि) which was told as विसृजामि in  
+the previous sloka (कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम्) is detailed here. स्  
+वकीयां विचित्रपरिणामिनीं प्रकृतिम् - The meanings are explained here as per the mantras of  
+मान्त्रिकोपनिषत्. It says – विकारजननीम् अज्ञाम् अष्टरूपाम् अजां ध्रुवाम् । ध्यातेऽध्यासिता तेन तन्यते प्रेर्यते पुन: ॥  
+सूयते पुरुषार्थं च तेनैवाधिष्ठितं जगत् । गौरनाद्यन्तवती सा जनित्री भूतभाविनी ॥.  
+विकारजननीम् – creates modifications of the form of effects, अज्ञाम् – is non-sentient, अष्टरूपाम् – has  
+eight forms (as told bhoomiraaponalo..) अजां – is unborn, ध्रुवाम् – does not perish । ध्यायते –  
+
+Page 19 of 88
+
+[[P20]] known by Paramatman through his knowledge of the form of willing, अध्यासिता तेन – supported by  
+him as Base or Locus, तन्यते is made to spread or expand (is made to attain gross state) प्रेर्यते पुन:  
+prompted for creation of gross state again ॥ सूयते पुरुषार्थं च तेनैवाधिष्ठितं जगत् – Being supported by  
+HIM as the locus, it gives birth to the world for the purpose of humans। गौरनाद्यन्तवती सा – she is  
+a cow without beginning or end जनित्री भूतभाविनी she is the mother creating all beings – by these  
+
+two terms collective and gross creation is told.
+
+अवष्टभ्य अष्टधा परिणमय्य – The creator taking the material for creation as the locus is अधिष्ठान. That  
+
+is making that material to attain a different state as per the wish of the creator. That is told as
+
+the meaning of अवष्टभ्य - अष्टधा परिणमय्य. That is told earlier ass भूमिरापोऽनलो वायु: खं मनो बुद्धिरेव च ।  
+अहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥ (गी. 7-4). This is the mode of collective creation (समष्टि सृष्टि)  
+
+which can be understood from the meaning.
+
+इमं - चतुर्विधं देवतिर्यङ्मनुष्यस्थावरात्मकं, भूतग्रामं – The word भूतग्रामम् in mula sloka indicates the  
+
+collectivity of different types of beings who are individually different also and consisting of deva,
+
+manushya etc. So this word is not indicating अचेतन here which can also be known from प्रकृतेर्वशात्  
+अवशम् which shows it is something different from prakruti. The word कृत्स्नम् is used to indicate the  
+
+four groups of deva, manushya etc and also all sub-divisions etc.
+
+मदीयाया मोहिन्या गुणमय्याः प्रकृतेः वशात् अवशं – The Jivas are dependent as they are under the  
+control of Prakruti. It is going to be said as प्रकृतीं मोहिनीं श्रिता: (9-12). And the reason why  
+Prakruti causes delusion is its गुणमयत्व – having the three qualities of सत्व, रजस् and तमस्. This  
+was told earlier as त्रिभि: गुणमयै: भावै: (7-13).  
+पुनः पुनः काले काले – The word पुन: पुन: in sloka means at times suitable to their creation or  
+dissolution is the meaning and so explained as काले काले.  
+विसृजामि – I will create them as having all variations. Means, I will make them associate with  
+
+various wonderful things such as name, form, place, time, enjoyments and so on. Sloka
 </details>
 </details>
 
@@ -52,6 +214,14 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/08_prakRtiM_svAmavaS.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥9.8॥ --,**प्रकृतिं स्वां** स्वीयाम् **अवष्टभ्य** वशीकृत्य **  
+विसृजामि पुनः पुनः** प्रकृतितो जातं **भूत-ग्रामं** भूत-समुदायम् **इमं** वर्तमानं **कृत्स्नं** समग्रम् **अवशम्** अस्वतन्त्रम्; अविद्यादि-दोषैः परवशीकृतम्; **प्रकृतेः वशात्** स्वभाव-वशात्॥  
+तर्हि तस्य ते परमेश्वरस्य; भूत-ग्रामम् इमं विषमं विदधतः; तन्-निमित्ताभ्यां धर्माधर्माभ्यां संबन्धः स्याद् इति; इदम् आह भगवान् --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥9.8॥ --,**प्रकृतिं स्वां** स्वीयाम् **अवष्टभ्य** वशीकृत्य **विसृजामि पुनः पुनः** प्रकृतितो जातं **भूतग्रामं** भूतसमुदायम् **इमं** वर्तमानं **कृत्स्नं** समग्रम् **अवशम्** अस्वतन्त्रम्; अविद्यादिदोषैः परवशीकृतम्; **प्रकृतेः वशात्** स्वभाववशात्॥ तर्हि तस्य ते परमेश्वरस्य; भूतग्रामम् इमं विषमं विदधतः; तन्निमित्ताभ्यां धर्माधर्माभ्यां संबन्धः स्यादिति; इदम् आह भगवान् --,
@@ -80,50 +250,69 @@ virtue and vice as a result of that act;' In aswer the Lord says this"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.8॥ तर्हि कीदृशी प्रकृतिः सा च कथं सृष्टावुपयुक्तेत्याशङ्क्याह --
-**एवमिति।** संसारस्यानादित्वद्योतनार्थं पुनःपुनरित्युक्तम्।
-भूतसमुदायस्याविद्यास्मितादिदोषपरवशत्वे हेतुमाह -- **स्वभाववशादिति।**
+॥9.8॥ तर्हि कीदृशी प्रकृतिः सा च कथं सृष्टाव् उपयुक्तेत्याशङ्क्याह --
+**एवम् इति।** संसारस्यानादित्वद्योतनार्थं पुनःपुनर् इत्युक्तम्।
+भूत-समुदायस्याविद्यास्मितादि-दोष–परवशत्वे हेतुम् आह -- **स्वभाव–वशाद् इति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.8॥ एतदेवाह -- **प्रकृतिमिति।** एवमविद्यालक्षणां स्वां
-प्रकृतिमवष्टभ्य आश्रित्य तां विना केवलस्य स्रष्टृत्वासंभवात्। इमं
-भूतग्रामं पुनःपुनर्विविधं सृजामि। किंभूतम्। प्रकृतेर्वशात्स्वभाववशात्।
-अवशं रागद्वेषाद्यधीनम्।
+॥9.8॥ एतद् एवाह -- **प्रकृतिम् इति।** एवम् अविद्या-लक्षणां स्वां
+प्रकृतिम् अवष्टभ्य आश्रित्य तां विना केवलस्य स्रष्टृत्वासंभवात्।  
+इमं
+भूत-ग्रामं पुनःपुनर्विविधं सृजामि।  
+किंभूतम्।  
+प्रकृतेर् वशात् स्वभाव-वशात्।
+अवशं राग-द्वेषाद्य्-अधीनम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.8॥ ननु सृजाभ्यहमित्युक्त्या किं प्रकृतिं स्वामनधिष्ठायैव सृजसि
-नेत्याह -- प्रकृतिमविद्यालक्षणां त्रिगुणात्मिकां मायं स्वां
-स्वाधीनामवष्टभ्याधिष्टायेमं प्रत्क्षादिसन्नधापितं भूतानां ग्रामं समुदायं
-निखिलं प्रकृतेः स्वभावस्य वशादवशं अविद्यादिदोषैः परवशीकृतं पुनः पुनः
-सृजामि। अनेन संसारस्यानादित्वं सूचितम्।
+॥9.8॥ ननु सृजाभ्यहमित्य् उक्त्या किं प्रकृतिं स्वामनधिष्ठायैव सृजसि
+नेत्याह -- प्रकृतिमविद्या-लक्षणां त्रिगुणात्मिकां मायं स्वां
+स्वाधीनाम् अवष्टभ्याधिष्टायेमं प्रत्क्षादि-सन्न-धापितं भूतानां ग्रामं समुदायं
+निखिलं प्रकृतेः स्वभावस्य वशाद-वशं अविद्यादि-दोषैः परवशीकृतं पुनः पुनः
+सृजामि।  
+अनेन संसारस्यानादित्वं सूचितम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.8॥ किंनिमित्ता परमेश्वरस्येयं सृष्टिर्न तावत्स्वभोगार्था तस्य
-सर्वसाक्षिभूतचैतन्यमात्रस्य भोक्तृत्वाभावात्तथात्वे वा
-संसारित्वेनेश्वरत्वव्याघातात्। नाप्यन्यो भोक्ता यदर्थेयं
-सृष्टिश्चेतनान्तराभावात्। ईश्वरस्यैव सर्वत्र जीवरूपेण स्थितत्वात्।
-अचेतनस्य चाभोक्तृत्वात्। अतएव नापवर्गार्थापि सृष्टिः
-बन्धाभावादपवर्गाविरोधित्वाच्चेत्याद्यनुपपत्तिः। सृष्टेर्मायामयत्वं
+॥9.8॥ किं-निमित्ता परमेश्वरस्येयं सृष्टिर् न तावत्स्वभोगार्था तस्य
+सर्व-साक्षि-भूत-चैतन्य-मात्रस्य भोक्तृत्वाभावात् तथात्वे वा
+संसारित्वेनेश्वरत्व-व्याघातात्।  
+नाप्य् अन्यो भोक्ता यद् अर्थेयं
+सृष्टिश् चेतनान्तराभावात्।  
+ईश्वरस्यैव सर्वत्र जीव-रूपेण स्थितत्वात्।
+अचेतनस्य चाभोक्तृत्वात्।  
+अतएव नापवर्गार्थापि सृष्टिः
+बन्धाभावाद् अपवर्गाविरोधित्वाच्चेत्याद्य्-अनुपपत्तिः।  
+सृष्टेर् मायामयत्वं
 साधयन्ती नास्माकं प्रतिकूलेति न,परिहर्तव्येत्यभिप्रेत्य
-मायामयत्वान्मिथ्यात्वं प्रपञ्चस्य वक्तुमारभते त्रिभिः -- प्रकृतिं
-मायाख्यामनिर्वचनीयां स्वां स्वस्मिन्कल्पितामवष्टभ्य
-स्वसत्तास्फूर्तिभ्यां दृढीकृत्य तस्याः प्रकृतेर्मायाया
-वशादविद्याऽस्मितारागद्वेषाभिनिवेशकारणावरणविक्षेपात्मकशक्तिप्रभावाज्जायमानमिमं
-सर्वप्रमाणसंधापितं भूतग्राममाकाशादिभूतग्रामसमुदायमहं मायावीव पुनः
-पुनर्विसृजामि विविधं सृजामि। कल्पनामात्रेण स्वप्नदृगिव च
-स्वप्नप्रपञ्चम्।
+मायाम् अयत्वान्मिथ्यात्वं प्रपञ्चस्य वक्तुमारभते त्रिभिः -- प्रकृतिं
+माया-ख्यामनिर्वचनीयां स्वां स्वस्मिन् कल्पिताम् अवष्टभ्य
+स्व-सत्तास्फूर्तिभ्यां दृढी-कृत्य तस्याः प्रकृतेर् मायाया
+वशादविद्याऽस्मिताराग-द्वेषाभिनिवेश-कारणावरण-विक्षेपात् मक-शक्ति-प्रभावाज् जायमानम् इमं
+सर्व-प्रमाण-संधापितं भूत-ग्रामम् आकाशादि-भूत-ग्राम-समुदायम् अहं मायावीव पुनः
+पुनर् विसृजामि विविधं सृजामि।  
+कल्पनामात्रेण स्वप्नदृगिव च
+स्वप्न-प्रपञ्चम्।
 </details>
-
 
 <details><summary>रामरायः - ८</summary>
 
-प्रकृतमिति। अहं स्वां प्रकृतिमवष्टभ्य प्रकृतेर्वशादवशमिमं कृत्स्नं भूतग्रामं पुनःपुनर्विसृजामि। कुतः प्रकृतिमवष्टभ्य विसर्जनं भूतग्रामस्य? अत आह— प्रकृतितो जातमिति। इदमुपलक्षणं प्रकृत्यां लीनमित्यस्य। भूतग्रामलयोदययोः , प्रकृत्याधारत्वात् प्रकृत्याश्रयणं विना नेश्वरस्य भूतग्रामसर्जनं सम्भवतीति भावः। न चैवमीश्वरस्येश्वरत्वभङ्गः , प्रकृतिवशीकरणस्यैवेश्वरत्वात्। जीवो हि प्रकृतिपरतन्त्रः। तस्मादीश्वरः स्वमायया सर्वं जगत् प्रतिकल्पं पुनःपुनरुत्पादयति, प्रतिप्रलयं च पुनःपुनर्मायायां विलापयति। एवमपि विचित्रप्राणिसर्गप्रयुक्तवैषम्यनैर्घृण्ये नेश्वरस्येत्याह— प्रकृतेर्वशादवशमिति। प्रकृतिः स्वभावो धर्माधर्मसंस्कारः प्राक्तनजन्मार्जितः आत्मनिष्ठः कर्मपर्यायः। स्वस्वकर्मानुगुणं सृजतः ईश्वरस्य न वैषम्यादिदोषप्रसक्तिरिति भावः॥८॥
+प्रकृतम् इति।  
+अहं स्वां प्रकृतिम् अवष्टभ्य प्रकृतेर् वशाद-वशम् इमं कृत्स्नं भूतग्रामं पुनःपुनर्विसृजामि।  
+कुतः प्रकृतिम् अवष्टभ्य विसर्जनं भूतग्रामस्य? अत आह— प्रकृतितो जातम् इति।  
+इदम् उपलक्षणं प्रकृत्यां लीनमित्य् अस्य।  
+भूतग्रामलयोदययोः , प्रकृत्याधारत्वात् प्रकृत्याश्रयणं विना नेश्वरस्य भूत-ग्राम-सर्जनं सम्भवतीति भावः।  
+न चैवमीश्वरस्येश्वरत्व-भङ्गः , प्रकृति-वशीकरणस्यैवेश्वरत्वात्।  
+जीवो हि प्रकृति-पर-तन्त्रः।  
+तस्मादीश्वरः स्वमायया सर्वं जगत् प्रतिकल्पं पुनःपुनर् उत्पादयति, प्रतिप्रलयं च पुनः-पुनर् मायायां विलापयति।  
+एवम् अपि विचित्र-प्राणि-सर्ग-प्रयुक्त-वैषम्य-नैर्घृण्ये नेश्वरस्येत्याह— प्रकृतेर् वशादवशम् इति।  
+प्रकृतिः स्वभावो धर्माधर्म-संस्कारः  
+प्राक्तन-जन्मार्जितः आत्मनिष्ठः कर्म-पर्यायः।  
+स्वस्व-कर्मानुगुणं सृजतः ईश्वरस्य न वैषम्यादि-दोष-प्रसक्तिर् इति भावः॥८॥
 
 [[४६७]]
 </details>
@@ -135,14 +324,18 @@ Resorting to My Prakriti, I again and again send forth this whole multitude of b
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-प्रकृतिमिति । मायाख्यां स्वां स्वोपाधिभूतां प्रकृतिं शुद्धसत्त्वात्मिकामवष्टभ्योपादायाऽहं परमेश्वरः प्रकृतेर्वशात् । अविद्यास्मिताभिनिवेशरागद्वेधात्मिकायाः प्रकृतेः स्वभावादवशमस्वतन्त्रमनादिसंसारवासनाग्रस्तामिमं परिदृश्यमानं देवतिर्यगादिलक्षणं भूतग्रामं प्राणिजातं सर्वं संहृत्य पुनः पुनर्विसृजामि । तदीयकर्मानुरूपेण नानायोनिषूत्पादयामीत्यर्थः । एतेन प्राणिनां कर्म निमित्तमात्रमहमेव स्रष्टा भर्ता संहर्ता नेता च न मत्तोऽन्यः कश्चिदस्तीति सूचितं भवति । तथाच श्रुतिः ‘एष सर्वेश्वर एष भूतानाम्’ इति ।  
+प्रकृतिमिति । मायाख्यां स्वां स्वोपाधिभूतां प्रकृतिं शुद्धसत्त्वात्मिकामवष्टभ्योपादायाऽहं परमेश्वरः प्रकृतेर्वशात् । अविद्यास्मिताभिनिवेशरागद्वेधात्मिकायाः प्रकृतेः स्वभावादवशमस्वतन्त्रमनादिसंसारवासनाग्रस्तामिमं परिदृश्यमानं देवतिर्यगादिलक्षणं भूतग्रामं प्राणिजातं सर्वं संहृत्य पुनः पुनर्विसृजामि । तदीयकर्मानुरूपेण नानायोनिषूत्पादयामीत्यर्थः । एतेन प्राणिनां कर्म निमित्तमात्रमहमेव स्रष्टा भर्ता संहर्ता नेता च न मत्तोऽन्यः कश्चिदस्तीति सूचितं भवति । तथाच श्रुतिः ऽएष सर्वेश्वर एष भूतानाम्ऽ इति ।  
 नन्वेवं भूतग्रामं नानायोनिषु जनयतः पुनः पुनः संहरतः स्वर्गं नरकं च गमयतस्तवपि पुण्यपापकर्मसंश्लेषः स्यादित्याशङ्कायां न । भूतानां संहारः सृष्टिः सुखदुःखादिफलप्रापणं च सर्वं प्रकृतेरेव कर्म । नात्मनो ममाविक्रियस्यासङ्गस्याव्यक्तमूर्तेस्तत्कर्मलेशसंबन्धो वस्तुतः किंचिदस्तीति प्रकृतिकर्तृकेषु सृष्ट्यादिषु स्वस्यासङ्गोदासीनत्वमेव प्रतिपादयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-प्रकृतिमिति । स्वेतरवस्त्वन्तरशून्यः परमेश्वरो ऽप्यहं स्वां स्वाधीनां प्रकृतिमवष्टभ्याधिष्ठाय प्रलयकाले मदीयप्रकृतौ प्रलीनं स्वाज्ञानतत्कार्यस्वभावरूपा प्रकृतिस्तद्वशात् तत्पारतन्त्र्यात् अवशमस्वतन्त्रं कृत्स्नमिमं चतुर्विधं भूतग्राममनादिसंसारे विशेषेण सृजामि । कदा ? पुनः पुनः प्रतिकल्पमित्यर्थः । वीप्सातः संसारस्यानादित्वं द्योत्यते ।  
-स्वाज्ञानपरवशं भूतग्रामं विषमं विदधतस्तव तत्तद्धर्मादिसंबन्धतो जीववदनीश्वरत्वं किं न स्यादित्याकाङ्क्षायामाह-
+प्रकृतिम् इति ।  
+स्वेतरवस्त्वन्तर् अशून्यः परमेश्वरो ऽप्यहं स्वां स्वाधीनां प्रकृतिमवष्टभ्याधिष्ठाय प्रलय-काले मदीय-प्रकृतौ प्रलीनं स्वाज्ञानतत्-कार्य-स्वभाव-रूपा प्रकृतिस् तद् वशात् तत्-पारतन्त्र्यात् अवशम् अस्वतन्त्रं कृत्स्नम् इमं चतुर्विधं भूत-ग्रामम् अनादि-संसारे विशेषेण सृजामि ।  
+कदा ? पुनः पुनः प्रतिकल्पम् इत्यर्थः ।  
+वीप्सातः संसारस्यानादित्वं द्योत्यते ।  
+स्वाज्ञान-परवशं भूत-ग्रामं विषमं विदधतस् तव तत् तद् धर्मादि-संबन्धतो जीववद् अनीश्वरत्वं किं न स्यादित्याकाङ्क्षायामाह-
+</details>
 </details>
 </details>
 
@@ -400,3 +593,26 @@ Taking the control of my own nature, I bring forth again and again this whole co
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P95]] SLOKAM 8  
+प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः।  
+भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात्॥  
+prakrtim svAm avashTabhya visrjAmi puna: puna: ।  
+bhUtagrAmam imam krtsnam avaSam prakrte: vaSAt ॥  
+Meaning:  
+
+Controlling the prakrti, which is My own, I send forth again and again all this multitude of beings, which are helpless under the sway of Prakrti. Comments: All beings when they become Unmanifest but possess their karma in subtle form, manifest at the time of creation in their original form like the seed of mango tree becoming a mango tree only and not a tamarind tree. This is akin to the time of deep sleep when all beings are of the same nature as they merge with their self which is the same in all. But when they wake up they do so in the same form and with the same attitude as before.
+
+The Upanishad describes this as –
+
+त इह व्याघ्रो वा सि‡हो वा वृको वा वराहो वा कीटो वा पतङ्गो वा  
+द‡शो वा मशको वा यद्यद्भवन्ति तदाभवन्ति  
+
+ta iha vyAghro vA simho vA vrko vA varAho vA kITo vA patango vA damSo vA maSako vA yat yat bhavanti tadAbhavanti ---chAndo.Up 6.10.2 [[P96]] Whatever these creatures are here, tiger or lion or wolf or boar or worm or fly or mosquito etc., they become the same again.
+
+That is, they remain unaware of their identity and merge in the Supreme being without being aware of it where there is difference between one soul and another. Because of this absence of awareness due to ignorance they are reborn again according to their past tendencies.
+
+The created beings are controlled by prakrti comprising of the three guNa-s, and act accordingly. But by saying this is 'My prakrti', the Lord is open to criticism of being partial and cruel as there is so much suffering in the world. The answer to this is given in the next sloka.
+</details>

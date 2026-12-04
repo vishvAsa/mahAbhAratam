@@ -16,9 +16,11 @@ title = "41 प्राप्य पुण्यकृताम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/06_Atma-saMyama-yogaH_a/41_prApya_puNyakRtAm.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः।  
 शुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते॥6.41॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,237 @@ title = "41 प्राप्य पुण्यकृताम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/41_prApya_puNyakRtAm.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥6.41॥ यज्जातीयभोगाभिकाङ्क्षया योगात् प्रच्युतो ऽयम् अति**पुण्यकृतां** प्राप्यान् **लोकान् प्राप्य** तज्जातीयान् अतिकल्याणभोगान् ज्ञानोपाययोगमाहात्म्याद् एव भुञ्जानो यावत् तद्भोगतृष्णावसानं **शाश्वतीः समाः** तत्र **उषित्वा** तस्मिन् भोगे वितृष्णः **शुचीनां श्रीमतां योगोप**क्रमयोग्यानां कुले योगोपक्रमे **भ्रष्टो** योगमाहात्म्याद् **जायते।**
+॥6.41॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥6.41॥ अथवेति। उभय-भ्रष्टता-परिहारायोक्तम् उभयान्वयं प्रपञ्चयति "**प्राप्य**" इत्यादिना "**परां गतिम्**" \[6।45\] इत्य् अन्तेन।  
+योग-भ्रंश-हेतुं पुण्य-कृल्-लोक-प्राप्ति-कृतातिशयित-प्राकृत-पुरुषार्थ-योगे कर्माख्य-साधन-रहितत्वे ऽपि योग-माहात्म्यस्यैव साधनत्वं, भोगावसान-हेतुं वैतृष्ण्यम् उत्पाद्य पुनर् योग-माहात्म्यस्यैव योगारम्भ-योग्य-कुलोद्भव-हेतुत्वं च प्रदर्शयति -- **यज्जातीये**ति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+यज्-जातीय-भोगाभिकाङ्क्षया योगात् प्रच्युतो ऽयम्, अति**पुण्यकृतां** प्राप्यान् **लोकान् प्राप्य**  
+तज्-जातीयान् अतिकल्याण-भोगान् ज्ञानोपाय-योग-माहात्म्याद् एव भुञ्जानो यावत् तद्-भोग-तृष्णावसानं **शाश्वतीः समाः** तत्रो**षित्वा**,
 
-॥6.41॥ अथवेति। उभयभ्रष्टतापरिहारायोक्तमुभयान्वयं प्रपञ्चयति प्राप्य इत्यादिनापरां गतिम् 6।45 इत्यन्तेन। योगभ्रंशहेतुं पुण्यकृल्लोकप्राप्तिकृतातिशयितप्राकृतपुरुषार्थयोगे कर्माख्यसाधनरहितत्वेऽपि योगमाहात्म्यस्यैव साधनत्वं भोगावसानहेतुं वैतृष्ण्यमुत्पाद्य पुनर्योगमाहात्म्यस्यैव योगारम्भयोग्यकुलोद्भवहेतुत्वं च प्रदर्शयति येज्जातीयेति। सर्वेषां मात्रया पुण्यकृत्त्वसद्भावेऽपि केषुचित्पुण्यकृच्छब्दप्रयोगस्तेषाम् अतिशयितपुण्यकृत्त्वनिबन्धन इत्याह अतिपुण्यकृतामिति। तज्जातीयत्वेऽपि ततोऽतिशयितत्वायअतिकल्याणानित्युक्तम्। दृश्यते ह्येकजातीयेष्वपि रूपरसगन्धादिषु भूलोकेऽपि तारतम्यम्। एवं दिव्यादिव्यभेदः। यदि पुराकृतैः पुण्यैः पुण्यलोकावाप्तिः पापैरपि पुराकृतैः पापलोकप्राप्तिः स्यादित्यत्राह योगमाहात्म्यादेवेति। धर्मार्थसम्पादितद्रव्यस्य भोगार्थविनियोगवदिति भावः। नह्यसौ पुण्यक्षयादिव योगमाहात्म्यक्षयान्निवर्तते तस्याक्षयत्वादिति दर्शयितुंयावदित्यादिकमुक्तम्। विषमविपाकसमयकर्ममूलसत्त्वोन्मेषकृतविवेकोदयवशात् निरन्तरभोगप्रकर्षादिवशाच्च वैतृष्ण्यसम्भवः सौभरिप्रभृतिवृत्तान्तेषु भाव्यः। शुचित्वं श्रीमत्त्वं च अदृष्टद्वारा दृष्टद्वारा च योगोपकारकमित्याह योगोपक्रमयोग्यानामिति। योगभ्रष्टस्य स्वान्वयाद्योगोपक्रमानुगुणस्वभावानामित्यर्थः। अथवा योगिनामेव कुले
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-6.41 This person, who had wandered away from Yoga because of desire for whatever kind of enjoyments, he will gain those very enjoyments through the excellence of Yoga alone. Having attained to the worlds of those who do meritorious acts, he will dwell there for a long time, i.e., till his desire for such enjoyments gets exhausted. Then, devoid of desire for these enjoyment, this person who has swerved from Yoga at the very beginning of Yoga, is born, by virtue of the excellence of Yoga, in a family of those who are competent to practise Yoga.
+This person, who had wandered away from Yoga because of desire for whatever kind of enjoyments, he will gain those very enjoyments through the excellence of Yoga alone. Having attained to the worlds of those who do meritorious acts, he will dwell there for a long time, i.e., till his desire for such enjoyments gets exhausted.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सर्वेषां मात्रया पुण्य-कृत्त्व-सद्भावे ऽपि केषुचित् पुण्य-कृच्-छब्द-प्रयोगस् तेषाम् अतिशयित-पुण्य-कृत्त्व-निबन्धन इत्याह -- **अतिपुण्यकृताम्** इति।  
+तज्-जातीयत्वे ऽपि ततो ऽतिशयितत्वाय **अतिकल्याणा**नित्य् उक्तम्।  
+दृश्यते ह्य् एक-जातीयेष्व् अपि रूप-रस-गन्धादिषु भू-लोके ऽपि तारतम्यम्; एवं दिव्यादिव्य-भेदः।  
+यदि पुरा-कृतैः पुण्यैः पुण्य-लोकावाप्तिः, पापैर् अपि पुरा-कृतैः पाप-लोक-प्राप्तिः स्याद् इत्य् अत्राह -- **योगमाहात्म्यादेवे**ति।  
+धर्मार्थ-सम्पादित-द्रव्यस्य भोगार्थ-विनियोगवद् इति भावः।  
+न ह्य् असौ पुण्य-क्षयाद् इव योग-माहात्म्य-क्षयान् निवर्तते, तस्याक्षयत्वाद् इति दर्शयितुं **यावद्** इत्यादिकम् उक्तम्।  
+विषम-विपाक-समय-कर्म-मूल-सत्त्वोन्मेष-कृत-विवेकोदय-वशात् निरन्तर-भोग-प्रकर्षादि-वशाच् च वैतृष्ण्य-सम्भवः सौभरि-प्रभृति-वृत्तान्तेषु भाव्यः।
+</details>
+</details>
+
+तस्मिन् भोगे वितृष्णः **शुचीनां श्रीमतां योगोप**क्रम-योग्यानां कुले योगोपक्रमे **भ्रष्टो** योग-माहात्म्याज् **जायते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Then, devoid of desire for these enjoyment, this person who has swerved from Yoga at the very beginning of Yoga, is born, by virtue of the excellence of Yoga, in a family of those who are competent to practise Yoga.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+शुचित्वं श्रीमत्त्वं चादृष्ट-द्वारा दृष्ट-द्वारा च योगोपकारकम् इत्याह -- **योगोपक्रम-योग्यानाम्** इति।  
+योग-भ्रष्टस्य स्वान्वयाद् योगोपक्रमानुगुण-स्वभावानाम् इत्य् अर्थः।  
+अथवा **योगिनाम् एव कुले** -- \[6.42\]
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'The yoga-fallen, on attaining to the realms of the meritorious, and having dwelt there for long years, is well-born again in a family of well-to-do people (śrīmatām).'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P61]] Sloka 41
+
+कथम्  
+कथम् अयं  
+अयं  
+अयं भविष्यति  
+भविष्यति  
+भविष्यति?  
+
+?
+
+? इत्यत्राह  
+इत्यत्राह  
+इत्यत्राह -  
+
+Krishna answers the question Krishna answers the question - How will such a Yogi be?
+
+How will such a Yogi be?
+
+Page 61 of 78
+
+[[P62]] प्राप्य  
+प्राप्य पुण्यकृतां  
+पुण्यकृतां  
+पुण्यकृतां लोकानुषित्वा  
+लोकानुषित्वा  
+लोकानुषित्वा शाश्वतीः  
+शाश्वतीः  
+शाश्वतीः समाः  
+समाः  
+समाः ।  
+शुचीनां  
+शुचीनां श्रीमतां  
+श्रीमतां  
+श्रीमतां गेहे  
+गेहे  
+गेहे योगभ्रष्टोऽभिजायते  
+योगभ्रष्टोऽभिजायते  
+योगभ्रष्टोऽभिजायते ।।।।।।।। 41 ॥  
+41 ॥  
+योगभ्रष्ट: One who has started Yoga and fallen away from it पुण्यकृतान् लोकान् प्राप्य having attained  
+the worlds possible of those who have done virtuous meritorious deeds शाश्वती: समा: उषित्वा and  
+having stayed and enjoyed the pleasures of those worlds for a long time शुचीनां श्रीमतां गेहे  
+अभिजायते will be born in the house of the righteous and wealthy.  
+यज्जातीय  
+यज्जातीय-भोगाभिकाङ्क्षया  
+भोगाभिकाङ्क्षया  
+भोगाभिकाङ्क्षया योगात्  
+योगात्  
+योगात् प्रच्युतः  
+प्रच्युतः  
+प्रच्युतः अयम्  
+अयम्  
+अयम् अतिपुण्यकृतां  
+अतिपुण्यकृतां  
+अतिपुण्यकृतां प्राप्यान्  
+प्राप्यान्  
+प्राप्यान् लोकान्  
+लोकान्  
+लोकान् प्राप्य  
+प्राप्य  
+प्राप्य, , , , - Being interested in  
+
+Being interested in whichever class of pleasure experiences one whichever class of pleasure experiences one has fallen away from Yoga, has fallen away from Yoga,
+
+तज्जातीयान्  
+तज्जातीयान् अतिकल्याणान्  
+अतिकल्याणान्  
+अतिकल्याणान् भोगान्  
+भोगान्  
+भोगान् योगमाहात्म्याद्  
+योगमाहात्म्याद्  
+योगमाहात्म्याद् एव  
+एव  
+एव भुञ्जान  
+भुञ्जान  
+भुञ्जान:,  
+
+:,
+
+:, यावत्  
+यावत्  
+यावत् तद्भोग  
+तद्भोग  
+तद्भोग-तृष्णावसानं  
+तृष्णावसानं  
+तृष्णावसानं शाश्वतीः  
+शाश्वतीः  
+शाश्वतीः समाः  
+समाः  
+समाः तत्रतत्रतत्रतत्र  
+उषित्वा  
+उषित्वा, , , , तस्मिन्  
+तस्मिन्  
+तस्मिन् भोगे  
+भोगे  
+भोगे वितृष्णः  
+वितृष्णः  
+वितृष्णः, , , , - such a Yogi having attained the worlds possible of those who have  
+
+such a Yogi having attained the worlds possible of those who have done great meritorious d done great meritorious deeds and enjoyed the most auspicious pleasures of those worlds he eeds and enjoyed the most auspicious pleasures of those worlds he stays in those worlds for a long time as long as the desire for such enjoyments is present and then having lost desire in such enjoyments he,
+
+शुचीनां  
+शुचीनां श्रीमतां  
+श्रीमतां  
+श्रीमतां - योगोपक्रम  
+योगोपक्रम  
+योगोपक्रम-योग्यानां  
+योग्यानां  
+योग्यानां कुले  
+कुले  
+कुले योगो  
+योगो  
+योगोपक्रमे  
+पक्रमे  
+पक्रमे भ्रष्टो  
+भ्रष्टो  
+भ्रष्टो योगमाहात्म्याद्  
+योगमाहात्म्याद्  
+योगमाहात्म्याद् जायते  
+जायते  
+जायते - who had fallen away from  
+
+who had fallen away from Yoga, will be born in the clan of the noble and righteous Yoga, will be born in the clan of the noble and righteous – meaning those who are fit to start meaning those who are fit to start practice of Yoga.
+
+Arjuna asked Krishna whether a Yogi who has moved away from Yoga will be lost both ways to which Krishna answers in the next five slokas that he will enjoy all good in both aspects. The reason for a Yogi to fall away from the practice of yoga is desire in enjoying various pleasures. Krishna says that the greatness of Yoga is such that even though a Yogi has not performed karmas such as Yajna etc, by mere greatness of Yoga itself such a one attains the most auspicious worlds which are possible of attainment by those who have performed various karmas as told in Vedas. The same greatness of Yoga makes such a one to lose that desire and be born in a clan where he will be able to start Yoga again.
+
+यज्जातीय-भोगाभिकाङ्क्षया योगात् प्रच्युतः अयम् अतिपुण्यकृतां प्राप्यान् लोकान् प्राप्य, - Mula sloka has पुण्यकृताम्  
+which is commented as अतिपुण्यकृताम् to highlight the greatness of Yoga. It is not that a Yogi  
+
+Page 62 of 78 [[P63]] would attain worlds possible of those who have done small punyas but the worlds possible of
+
+those who have done exceptionally meritorious deeds – अतिपुण्यकृताम्.  
+तज्जातीयान् अतिकल्याणान् भोगान् योगमाहात्म्याद् एव भुञ्जान:, - The bhashya योगमाहात्म्याद् एव indicates  
+
+that it is not as per what is said ‘one who has done virtuous deeds attains punyalokas and one
+
+who has sinned or done पापs attains पापलोकs’ but it is only due to greatness of Yoga. And just  
+
+as there are different degress of taste, smell etc comparativiely there are worlds where the experiences are comparatively superior and among them the most enjoyable worlds are attained due to the greatness of Yoga itself.
+
+यावत् तद्भोग-तृष्णावसानं शाश्वतीः समाः तत्र उषित्वा, तस्मिन् भोगे वितृष्णः, - This is another specialty of  
+
+Yoga. One who attains svarga performing Ashwamedha for example will stay there for a specific period and then come back to this world. While one who has attained such worlds due to
+
+योगमाहात्म्य will stay and enjoy all pleasures of such worlds for as long as he desires - so it is  
+अक्षय and till he loses desire in such enjoyments he will enjoy. He may get disinterested in those  
+
+pleasures due to excessive enjoyments for long time or due to viveka which may arise on
+
+account of सत्वोन्मेष which happens due to some karma. A yogi is very different from those who  
+
+perform yagas etc. Those who go to Svarga etc after performing Ashvamedha and such Yagas would have performed them only with the purpose of attaining such Svargas while a Yogi has
+
+done Karmayoga and reached the state of Yoga doing आत्मावलोकन. But due to Prarabdha  
+
+Karmas, one may get distracted by other desires at any time – no one can predict this. As we see Saubhari and others. They enjoy the desired pleasures as long as they want and get
+
+disinterested in it when they get विवेक discriminatory knowledge that the pleasures are meager  
+
+compared to the Yoga which they were doing and then would not be lost but they would be born
+
+in a family of those who are आचारशीलs, शुद्धs, etc where everything is favourable for them to start  
+
+Yoga. This is about one who gets disturbed while starting itself.
+
+शुचीनां श्रीमतां - योगोपक्रम-योग्यानां कुले योगोपक्रमे भ्रष्टो योगमाहात्म्याद् जायते – शुचित्व and श्रीमत्व are useful  
+to Yoga indirectly and directly. He will be born in the family of people who have the स्वभाव or  
+
+quality which is favourable to starting Yoga and so are competent to start Yoga. This by itself is a great thing to happen. One cannot choose where to be born. But for a Yogi, the greatness of Page 63 of 78 [[P64]] Yoga itself makes him be born in such a family. In this world, involving in the contemplation on
+
+Atman itself is a पुण्यकार्य and one who does it is very very rare and the greatness of such a one  
+
+who had discontinued Yoga during starting itself is told here.
 </details>
 </details>
 
@@ -52,6 +267,14 @@ title = "41 प्राप्य पुण्यकृताम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/41_prApya_puNyakRtAm.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥6.41॥ योग-मार्गे प्रवृत्तः संन्यासी सामर्थ्यात् **प्राप्य** गत्वा **  
+पुण्य-कृताम्** अश्व-मेधादि-याजिनां **लोकान्** तत्र च **उषित्वा**  
+वासम् अनुभूय **शाश्वतीः** नित्याः **समाः** संवत्सरान् तद् भोग-क्षये **शुचीनां** यथोक्तकारिणां **श्रीमतां** विभूति-मतां **गेहे** गृहे **योग-भ्रष्टः अभिजायते**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥6.41॥ योगमार्गे प्रवृत्तः संन्यासी सामर्थ्यात् **प्राप्य** गत्वा **पुण्यकृताम्** अश्वमेधादियाजिनां **लोकान्** तत्र च **उषित्वा** वासमनुभूय **शाश्वतीः** नित्याः **समाः** संवत्सरान् तद्भोगक्षये **शुचीनां** यथोक्तकारिणां **श्रीमतां** विभूतिमतां **गेहे** गृहे **योगभ्रष्टः अभिजायते**॥
@@ -90,68 +313,123 @@ are prosperous.
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.41॥ योगभ्रष्टस्य लोकद्वयेऽपि नाशाभावे किं भवतीति पृच्छति
-**किंत्विति।** तत्र श्लोकेनोत्तरमाह **प्राप्येति।** कथं संन्यासीति
-विशेष्यते तत्राह **सामर्थ्यादिति।** कर्मणि व्यापृतस्य कर्मिणो
-योगमार्गप्रवृत्त्यनुपपत्तेस्तत्प्रवृत्तावपि फलाभिलाषविकलस्येश्वरे
-समर्पितसर्वकर्मणस्तद्भ्रंशाशङ्कानवकाशादित्यर्थः। समानां नित्यत्वं
-मानुषसमाविलक्षणत्वम्। वैराग्यभावविवक्षया विभूतिमतां गृहे जन्मेति
+॥6.41॥ योग-भ्रष्टस्य लोक-द्वये ऽपि नाशाभावे किं भवतीति पृच्छति
+**किंत्व् इति।** तत्र श्लोकेनोत्तरम् आह **प्राप्येति।** कथं संन्यासीति
+विशेष्यते तत्राह **सामर्थ्याद् इति।** कर्मणि व्यापृतस्य कर्मिणो
+योग-मार्ग-प्रवृत्त्य्-अनुपपत्तेस् तत्-प्रवृत्ताव् अपि फलाभिलाष-विकलस्येश्वरे
+समर्पितसर्वकर्मणस् तद् भ्रंशाशङ्कानवकाशादित्यर्थः।  
+समानां नित्यत्वं
+मानुष-समाविलक्षणत्वम्।  
+वैराग्य-भाव-विवक्षया विभूतिमतां गृहे जन्मेति
 विशेष्यते।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
 ॥6.41॥ इहामुत्र च तस्य महत्त्वमेवास्तीत्याह **प्राप्येति।** उषित्वा
-वासं कृत्वा। शाश्वतीः समाः नित्यान्वत्सरान्योगभ्रष्टो रागी
-चेदल्पकालाभ्यस्तयोगश्चेत् श्रीमतां गेहे जायते। तत्रापि श्रीमानधो
-गच्छतीत्याशङ्क्य शुचीनामित्युक्तम्। शुचयो हि सत्कार्येष्वेव
-श्रियमुपयुञ्जानाः पूर्वापेक्षया महत्तरं स्थानमासादयन्तीत्यर्थः।
+वासं कृत्वा।  
+शाश्वतीः समाः नित्यान्वत्सरान् योग-भ्रष्टो रागी
+चेद् अल्प-कालाभ्यस्त-योगश् चेत् श्रीमतां गेहे जायते।  
+तत्रापि श्रीमानधो
+गच्छतीत्याशङ्क्य शुचीनाम् इत्य् उक्तम्।  
+शुचयो हि सत्कार्येष्व् एव
+श्रियम् उपयुञ्जानाः पूर्वापेक्षया महत्तरं स्थानमासादयन्तीत्यर्थः।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥6.41॥ दुर्गत्यभावमुक्त्वा सुगतिमाह प्राप्येति। योगभ्रष्टो योगमार्गे
-प्रवृत्तस्यत्यक्तसर्वकर्मा तत्त्वज्ञानमलब्ध्वैव मृतः
-पुण्यकृतामश्वमैधादिया जिनां लोकांस्तैः प्राप्यान्ब्रह्मलोकादीन्प्राप्य
-तत्र च शास्वती समाः असंख्यातान्तसंवत्सरानुषित्वा वासमनुभूय तद्भोगक्षये
-श्रीमतान्। धनदुर्मदान्धरां तेषां वारयति। शुचीनां यथोक्तेन स्वधर्माचरणएन
+॥6.41॥ दुर्गत्य्-अभावम् उक्त्वा सुगतिमाह प्राप्येति।  
+योग-भ्रष्टो योग-मार्गे
+प्रवृत्तस्यत्य् अक्त-सर्व-कर्मा तत्त्व-ज्ञानम् अलब्ध्वैव मृतः
+पुण्य-कृतामश्वमैधादिया जिनां लोकांस्तैः प्राप्यान् ब्रह्म-लोकादीन् प्राप्य
+तत्र च शास्वती समाः असंख्या-तान्त-संवत्सरानुषित्वा वासम् अनुभूय तद् भोग-क्षये
+श्रीमतान्।  
+धन-दुर्मदान्धरां तेषां वारयति।  
+शुचीनां यथोक्तेन स्वधर्माचरणएन
 पवित्राणआं गेहे कुले जायत उत्पद्यते।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.41॥ तदेवं योगभ्रष्टस्य शुभकृत्त्वेन लोकद्वयेऽपि नाशाभावे किं
-भवतीत्युच्यते योगमार्गप्रवृत्तः सर्वकर्मसंन्यासी वेदान्तश्रवणादि
+॥6.41॥ तद् एवं योग-भ्रष्टस्य शुभ-कृत्त्वेन लोक-द्वये ऽपि नाशाभावे किं
+भवतीत्युच्यते योग-मार्ग-प्रवृत्तः सर्व-कर्म-संन्यासी वेदान्त-श्रवणादि
 कुर्वन्नन्तराले म्रियमाणः
-कश्चित्पूर्वोपचितभोगवासनाप्रादुर्भावाद्विषयेभ्यः स्पृहयति। कश्चित्तु
-वैराग्यभावानादार्ढ्यान्न स्पृहयति। तयोः प्रथमः प्राप्य
-पुण्यकृतामश्वमेधयाजिनां लोकानर्चिरादिमार्गेण ब्रह्मलोकान्। एकस्मिन्नपि
-भोगभूमिभेदापेक्षया बहुवचनम्। तत्र चोषित्वा वासमनुभूय
-शाश्वतीर्ब्रह्मपरिमाणेनाक्षयाः समाः संवत्सरान् तदन्ते शुचीनां शुद्धानां
-श्रीमतां विभूतिमतां महाराजचक्रवर्तिनां गेहे कुले
-भोगवासनाशेषसद्भावादजातशत्रुजनकादिवद्योगभ्रष्टोऽभिजायते।
-भोगवासनाप्राबल्याद्ब्रह्मलोकान्ते सर्वकर्मसंन्यासायोग्यो महाराजो
+कश्चित् पूर्वोपचित-भोग-वासना-प्रादुर्भावाद् विषयेभ्यः स्पृहयति।  
+कश्चित् तु
+वैराग्य-भावान् आदार्ढ्यान्न स्पृहयति।  
+तयोः प्रथमः प्राप्य
+पुण्य-कृताम् अश्वमेध-याजिनां लोकानर्चिर् आदि-मार्गेण ब्रह्म-लोकान्।  
+एकस्मिन्नपि
+भोग-भूमि-भेदापेक्षया बहु-वचनम्।  
+तत्र चोषित्वा वासम् अनुभूय
+शाश्वतीर् ब्रह्म-परिमाणेनाक्षयाः समाः संवत्सरान् तदन्ते शुचीनां शुद्धानां
+श्रीमतां विभूतिमतां महा-राज-चक्र-वर्तिनां गेहे कुले
+भोग-वासनाशेष–सद्-भावादजात-शत्रुजनकादिवद्योग-भ्रष्टो ऽभिजायते।
+भोग-वासना-प्राबल्याद् ब्रह्म-लोकान्ते  
+सर्व-कर्म-संन्यासा-योग्यो महाराजो
 भवतीत्यर्थः।
 </details>
 
-
 <details><summary>रामरायः - ४१</summary>
 
-प्राप्येति। योगभ्रष्टः पुण्यकृतां लोकान् प्राप्य शाश्वतीः समाः उषित्वा शुचीनां श्रीमतां गेहे अभिजायते। कोऽसौ योगभ्रष्टः? अत आह— योगमार्गे प्रवृत्तः संन्यासीति। योगमार्गे प्रवृत्तिं विना ततो भ्रंशायोगात्। असंन्यासिनो योगमार्गेऽधिकाराभावाच्चेति भावः। इदमेव सूचयति— सामर्थ्यादिति। योगभ्रष्टपदग्रहणबलादित्यर्थः। पुण्यम् अश्वमेधयागादिरूपं धर्मं कृतवन्त इति पुण्यकृतः। पुण्यं कुर्वन्तीति तु \[न\] विग्रहः। तेषां लोकानिति। यान् लोकान् ते गच्छन्ति तानित्यर्थः। नित्या इति। अनेका इत्यर्थः। अविनाशित्वरूपनित्यत्वासम्भवात् संवत्सराणाम्। कदा जायते? अत आह— तद्भोगक्षय इति। प्रारब्धक्षयं विना देवादिशरीरपाता- सम्भवादिति भावः। वेदविहितकर्माननुष्ठातृषु शुचित्वासम्भवादाह— यथोक्तकारिणामिति। उक्तमनतिक्रम्य यथोक्तं कर्तुं शीलं येषां ते यथोक्तकारिणः; वेदविहितानुष्ठातार इत्यर्थः; तेषाम्। विभूतिः सम्पत्। अभिजायते अवश्यं जायते॥४१॥
+प्राप्येति।  
+योग-भ्रष्टः पुण्य-कृतां लोकान् प्राप्य शाश्वतीः समाः उषित्वा शुचीनां श्रीमतां गेहे अभिजायते।  
+को ऽसौ योग-भ्रष्टः? अत आह— योग-मार्गे प्रवृत्तः संन्यासीति।  
+योग-मार्गे प्रवृत्तिं विना ततो भ्रंशायोगात्।  
+असंन्यासिनो योग-मार्गे ऽधिकाराभावाच् चेति भावः।  
+इदम् एव सूचयति— सामर्थ्याद् इति।  
+योग-भ्रष्ट-पद-ग्रहण-बलादित्यर्थः।  
+पुण्यम् अश्वमेध-यागादि-रूपं धर्मं कृतवन्त इति पुण्य-कृतः।  
+पुण्यं कुर्वन्तीति तु \[न\] विग्रहः।  
+तेषां लोकान् इति।  
+यान् लोकान् ते गच्छन्ति तानित्यर्थः।  
+नित्या इति।  
+अनेका इत्य् अर्थः।  
+अविनाशित्व-रूप-नित्यत्वासम्भवात् संवत्सराणाम्।  
+कदा जायते? अत आह— तद् भोग-क्षय इति।  
+प्रारब्ध-क्षयं विना देवादिशरीरपाता- सम्भवाद् इति भावः।  
+वेद-विहित-कर्माननुष्ठातृषु शुचित्वासम्भवादाह— यथोक्तकारिणाम् इति।  
+उक्तम् अनतिक्रम्य यथोक्तं कर्तुं शीलं येषां ते यथोक्तकारिणः; वेदविहितानुष्ठातार इत्य् अर्थः; तेषाम्।  
+विभूतिः सम्पत्।  
+अभिजायते अवश्यं जायते॥४१॥
 
 [[३५३]]
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-प्राप्येति । योगमार्गे प्रवृत्तो ब्रह्मविद्यतिराप्तयोगसंसिद्धिः सन् मृत्वा । ‘वाजिमेधसहस्राणि राजसूयशतानि च । वाजपेयसहस्राणि अश्वमेधशतानि च ॥ एकस्य ज्ञानयोगस्य कलां नार्हन्ति षोडशीम् ॥ ’ इति ‘मनसश्चेन्द्रियाणां च ह्येकाग्र्यं परमं तपः’ इत्यश्वमेधादिक्रतुकोट्यपेक्षया ज्ञानयोगनिष्ठस्य महत्तरपुण्यकर्मत्वस्मरणात् परमतपस्त्वाच्च तत्पुण्यकर्ममहिम्नैव स्वयं पुण्यकृतामश्वमेधादिमहाक्रतुकारिणां महालोकान् प्राप्य तत्र शाश्वतीः बह्वीः समाः संवत्सरानुषित्वा । तत्रत्यभोगाननुभूयेत्यर्थः । तद्भोगक्षये पुनरिह लोके शुचीनां योनिवीजकर्मादिशुद्धिमतां श्रीमतां भाग्यवतां च गृहिणां गेहे वंशे योगभ्रष्टोऽभिजायते समुत्पन्नो भवतिनतु कर्मभ्रष्टः । कर्मिणः सति कर्मभ्रंशे पुण्यलोकप्राप्तिः न च श्रीमद्गेहे अभिजननं च न संभवति । तैलपाकवत्साङ्गस्यैव कर्मणः फलावश्यंभावित्वनियमान्न तथा योगिनः । तस्य देवतादर्शनवद्यावद्यावद्योगानुष्ठानं तावत्तावत्फलवद्भवति, तत एव योगभ्रंशेऽपि योगिनः पुण्यलोकप्राप्तिः शुचिश्रीमत्कुलप्रसूतिश्चेत्यर्थः ।  
-‘मनोहराणां भोज्यानां युवतीनां च वाससाम् । वित्तस्यापि च सान्निध्याच्चलेच्चित्तं सतामपि ॥ तत्सान्निध्यं ततस्त्यक्त्वा मुमुक्षुर्दूरतो व्रसेत् ॥ ’ इति न्यायेन विषयसान्निध्यस्यैव विक्षेपकत्वे श्रीमद्गेहे समुत्पन्नस्य तस्योत्तमभक्तस्य योगिनो विषयभोगानुषक्तया रागद्वेषादिभिर्मनःक्षोभं विना पुनर्विषेकवैराग्यादिविज्ञानयोगश्च क्षिप्रं न सेत्स्यतीति योगसिद्धेः कालव्यवधानमसहमानः सन्नाह -
+प्राप्येति ।  
+योग-मार्गे प्रवृत्तो ब्रह्म-विद्य-तिराप्त–योग-संसिद्धिः सन् मृत्वा ।  
+ऽवाजिमेध-सहस्राणि राज-सूय-शतानि च ।  
+वाजपेय-सहस्राणि अश्वमेधशतानि च ॥  
+एकस्य ज्ञान-योगस्य कलां नार्हन्ति षोडशीम् ॥  
+ऽ इति ऽमनसश्चेन्द्रियाणां च ह्येकाग्र्यं परमं तपःऽ इत्य् अश्वमेधादि-क्रतुकोट्य्-अपेक्षया  
+ज्ञान-योग-निष्ठस्य महत्तर-पुण्य-कर्मत्व-स्मरणात् परम् अतपस्त्वाच् च तत्-पुण्य-कर्ममहिम्नैव स्वयं पुण्य-कृतामश्वमेधादि-महा-क्रतुकारिणां महालोकान् प्राप्य  
+तत्र शाश्वतीः बह्वीः समाः संवत्सरानुषित्वा ।  
+तत्रत्य-भोगान् अनुभूयेत्यर्थः ।  
+तद् भोग-क्षये पुनर् इह लोके शुचीनां योनि-वीज-कर्मादि-शुद्धि-मतां श्रीमतां भाग्यवतां च गृहिणां गेहे वंशे  
+योग-भ्रष्टो ऽभिजायते समुत्पन्नो भवतिनतु कर्म-भ्रष्टः ।  
+कर्मिणः सति कर्म-भ्रंशे पुण्य-लोक-प्राप्तिः न च श्रीमद्-गेहे अभिजननं च न संभवति ।  
+तैल-पाकवत् साङ्गस्यैव कर्मणः फलावश्यं-भावित्व-नियमान्न तथा योगिनः ।  
+तस्य देवतादर्शनवद् यावद्यावद् योगानुष्ठानं तावत्तावत् फलवद् भवति,  
+तत एव योग-भ्रंशे ऽपि योगिनः पुण्य-लोक-प्राप्तिः शुचि-श्रीमत्-कुल-प्रसूतिश् चेत्यर्थः ।  
+ऽमनोहराणां भोज्यानां युवतीनां च वाससाम् ।  
+वित्तस्यापि च सान्निध्याच्चलेच्-चित्तं सताम् अपि ॥  
+तत्-सान्निध्यं ततस् त्यक्त्वा मुमुक्षुर् दूरतो व्रसेत् ॥  
+ऽ इति न्यायेन विषय-सान्निध्यस्यैव विक्षेपकत्वे श्रीमद्-गेहे समुत्पन्नस्य  
+तस्योत्तमभक्तस्य योगिनो विषय-भोगानुषक्तया  
+रागद्वेषादिभिर् मनःक्षोभं विना पुनर् विषेक-वैराग्यादि-विज्ञान-योगश् च क्षिप्रं न सेत्स्यतीति योग-सिद्धेः काल-व्यवधानम् असहमानः सन्नाह -
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-प्राप्येति । अल्पकालाभ्यस्तयोगभ्रष्टः सकृत् स्वानुष्ठितयोगप्रभावात् अश्वमेधादिपुण्यकृतां लोकान् प्राप्य तत्रत्यं सुखमनुभवन् तत्रैव शाश्वतीः समाः संवत्सरानुषित्वा तद्भोगक्षयतः शुचीनां सन्मार्गगामिनां श्रीमतामैश्वर्यशालिनां गेहे अभिजायते, सर्वैः श्लाघनीयं जन्म प्राप्नोतीत्यर्थः ।  
-चिरकालाभ्यस्तयोगभ्रष्टस्यैतो ऽप्याधिक्यद्योतनार्थं पक्षान्तरमाह—
+प्राप्येति ।  
+अल्प-कालाभ्यस्त-योग-भ्रष्टः सकृत् स्वानुष्ठित-योग-प्रभावात् अश्व-मेधादि-पुण्य-कृतां लोकान् प्राप्य  
+तत्रत्यं सुखम् अनुभवन् तत्रैव शाश्वतीः समाः संवत्सरानुषित्वा  
+तद् भोग-क्षयतः शुचीनां सन्मार्ग-गामिनां श्रीमताम् ऐश्वर्य-शालिनां गेहे अभिजायते,  
+सर्वैः श्लाघनीयं जन्म प्राप्नोतीत्यर्थः ।  
+चिर-कालाभ्यस्त-योग-भ्रष्टस्यैतो ऽप्याधिक्यद्योतनार्थं पक्षान्तरमाह—
+</details>
 </details>
 </details>
 
@@ -359,3 +637,21 @@ He who is fallen from devotion attains the worlds of those who perform meritorio
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P435]] SLOKAM 41  
+प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः।  
+शुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते॥  
+prApya puNyakrtAm lokAn ushitvA SASvatI: samA: ।  
+SucInAm SrImatAm gehe yogabhrashTo abhijAyate ॥  
+Meaning:  
+
+After attaining the meritorious worlds and staying there for considerable time, the one who has swerved from his yoga is born in the house of pure-hearted and prosperous.
+
+Comments: The man who has slipped from yoga goes to the meritorious worlds and stays there for long time and then takes birth in a home of a householder who conform to Vedic ordinances and who is affluent. There, due to pUrvajanma vAsanAs, he is drawn towards yoga and when the obstructing vAsanAs are weakened he pursues the yogic path.
+
+One should remember that the term yogabhrashTA applies not to the one who after practicing yoga a little, lapses back to sensuous life, not able to control his mind, but to the one who practices till the end but unsuccessfully, or is not able to fix his mind at the last moments of his life due to the strong vAsnAs which overpower him at the time of death.
+
+Any individual who is born in an affluent family of pious and honest people but has no interest in worldly pleasures is an example of this kind of yogabhrashTA. Even in kaliyuga we have had many examples like the AcAryAs and saints and saint composers like the Trinity of Carnatic music etc.
+</details>

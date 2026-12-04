@@ -16,9 +16,11 @@ title = "08 परित्राणाय साधूनाम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/04_jnAna-yogaH_brahmArp/08_paritrANAya_sAdhU.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 परित्राणाय साधूनां विनाशाय च दुष्कृताम्।  
 धर्मसंस्थापनार्थाय संभवामि युगे युगे॥4.8॥
+</details>
 </details>
 
 </div>
@@ -26,48 +28,449 @@ title = "08 परित्राणाय साधूनाम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/08_paritrANAya_sAdhU.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
-
+<details><summary>रामानुजः</summary>
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अधुना धर्मग्लानिर् दृश्यमाने सत्य् अपि कुतो नावतरतीत्यत्र - इदम् अपि लक्षणम् अनुसन्धेयम्।
 </details>
+</details>
 
+॥4.8॥
 
-> ॥4.8॥ साधव उक्त-लक्षण-धर्म-शीला वैष्णवाग्रेसरा,  
-मत्-समाश्रयणे प्रवृत्ता,  
->
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥4.8॥ किमर्थम् इति प्रश्नस्योत्तरम् उच्यत इत्याह -- **जन्मन** इति।
+</details>
+</details>
+
+साधव उक्त-लक्षण-धर्म-शीला वैष्णवाग्रेसरा,  
+मत्-समाश्रयणे प्रवृत्ता,
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+4.8 The good are those who follow the Dharma, as defined above. They are the foremost among the Vaisnavas, who have taken refuge in Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+साधु-शब्दो ऽत्र नासमर्थादि-विषयः, दुष्कृच्-छब्द-प्रतियोगि-रूपत्वात्;  
+अतः सुकृति-विषयो ऽयम् इत्य् अभिप्रायेणोक्तम् -- **उक्त-लक्षण-धर्म-शीला** इति।  
+उक्त-लक्षण-शब्देन "वेदेनोदितस्य" इत्यादि परामृश्यते।
+
+ये पुनर् उक्त-लक्षण-धर्मेण देवतान्तराण्य् एवोपासते,  
+ये च वैष्णवाः प्रदर्शन-विद्यादि-न्यायेन  
+तत्-तद्-देवता-विशिष्ट-वेषेणैव भगवन्तम् उपासते,  
+न तेषाम् अवतार-प्रदर्शने ऽत्यन्त-निर्बन्धः;  
+तत्-तद्-देवता-कञ्चुकित-वेषेणैव तद्-अपेक्षित-सकल-प्रदानोपपत्तेर्  
+इत्य् अभिप्रायेणोक्तं -- **वैष्णवाग्रेसरा** इति,  
+भगवद्-भक्त-वर्या इत्य् अर्थः।
+
+**उक्त-लक्षण-धर्म-शीला** इति **वैष्णवाग्रेसरा** इति पदाभ्यां --
+
+> न चलति निज-वर्ण-धर्मतो यः \[वि.पु. 3।7।20\]
+
+> वर्णाश्रमाचारवता \[वि.पु. 3।8।9\]
+
+इत्यादि सूचितम्।  
+यथावस्थितम् उपायं प्राप्यं चावलम्बमाना इति च फलितम्।
+
+त्राणं हि नामात्राऽनिष्ट-निवर्तन-पूर्वकेष्ट-प्रापणम्।  
+एवंविध-वैष्णवाग्रेसराणाम् अनिष्टश् च भगवद्-अलाभः;  
+तत्-समाश्रयण-पूर्वकं तल्-लाभेनैव च तस्यानिष्टस्य निवर्तनम्  
+इत्य् अभिप्रेत्योच्यते -- **मत्-समाश्रयण** इत्यारभ्य **आलापादि-दानेने**त्य् अन्तम्।
+</details>
+</details>
+
 > मन्-नाम-कर्म--स्व-रूपाणाम् अ-वाङ्-मनस-गोचरतया मद्-दर्शनाद् ऋते  
-स्वात्म-धारण-पोषणादि-सुखम् अ-लभमाना  
-अणु-मात्र-कालम् अपि कल्प-सहस्रं मन्वानाः  
-प्रशिथिल-सर्व-गात्रा भवेयुर्  
+स्वात्म-धारण-पोषणादि-सुखम् अ-लभमाना
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+While My name, acts and form are inaccessible to speech and thought, these devotees cannot get support, sustenance etc., for themselves without perceiving Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+न ह्य् अमीषाम् अन्न-पान-ताम्बूलादि-धारण-पोषणादिकं,  
+किन्तु "अहं कृष्ण एव सर्वम्" इत्य् अभिप्रायेणोच्यते --  
+**मद्-दर्शनाद् विना स्वात्म-धारण-पोषणादिकम् अ-लभमाना** इति।  
+अ-दर्शनं चानिष्पन्न-योगावस्थत्वात्।
+</details>
+</details>
+
+> अणु-मात्र-कालम् अपि कल्प-सहस्रं मन्वानाः
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They regard even a moment's time without Me as a thousand Kalpas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+यद्य् अमी मत्-साक्षात्कारात् पूर्वम् अल्पं कालं लोचने मीलयित्वा सहेरन्,  
+तदा ऽहम् अपि तादृशीं तेषाम् अवस्थां सहेयापि, न त्व् एते तथेत्य् अभिप्रायेणोक्तं --  
+**क्षणे**त्यादि।
+
+"त्रुटिर् युगायते त्वाम् अ-पश्यताम्" \[भाग. 10।31।15\] इत्यादिकम् इह भाव्यम्।
+</details>
+</details>
+
+> प्रशिथिल-सर्व-गात्रा भवेयुर्
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+They become broken in every limb because of the separation from Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अ-दर्शन-दुःखस्य च चरमावस्थोच्यते --  
+**प्रशिथिल-सर्व-गात्रा भवेयुर्** इति।
+</details>
+</details>
 
 इति मत्-स्वरूप-चेष्टितावलोकनालापादि-दानेन  
-तेषां **परित्राणाय**  
-तद्-विपरीतानां **विनाशाय** च  
+तेषां **परित्राणाय**
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+So I am born from age to age in the forms of gods, men etc., for protecting them by affording them the opportunity to behold My form and acts and to converse with Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+स्व-विश्लेष-परिक्लिष्टानाम् उज्जीवनाय प्रवृत्तस्य  
+क्रमाद् भक्तानुभाव्याकारा उच्यन्ते --  
+**मत्-स्वरूप-चेष्टितावलोकनालापादि-दानेने**ति।  
+न ह्य् अपवर्ग-सुखादिवद् अवतारम् अन्तरेण स्व-सङ्कल्प-मात्रेणैव तद् दातुं शक्यम् इति भावः।
+
+**परित्राणाये**त्य् अत्रोपसर्गेण विविधानिष्ट-निवृत्ति-पूर्वक--विविधेष्ट-प्राप्तिः सूचितेत्य् अभिप्रायेण  
+**मन्-नाम-गुण-कर्मे**त्यादिकं **धारणे**त्यादिकं **स्वरूप-चेष्टिते**त्यादिकं चोक्तम्।  
+स्वरूपम् अत्र विग्रहः।
+</details>
+</details>
+
+तद्-विपरीतानां **विनाशाय** च
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+एवं साधूनाम् आन्तर-भयात् परित्राणम् उक्तम्;  
+अथ तेषाम् एव बाह्य-भयात् परित्राणम् उच्यत इत्य् अभिप्रायेणाह --  
+**तद्-विपरीतानां विनाशाय चे**ति।  
+चकारो ऽन्वाचयार्थः।
+
+इदम् अप्य् उक्तम् अन्तरादित्याधिकरण-भाष्ये --
+
+> साधवो ह्य् उपासकाः, तत्-परित्राणम् एवोद्देश्यम्;  
+> आनुषङ्गिकस् तु दुष्कृतां विनाशः,  
+> सङ्कल्प-मात्रेणापि तद्-उपपत्तेः
+
+इति।
+
+भागवतानाम् अपराधो हि दुष्कृत्त्व-काष्ठेत्य् अभिप्रायेण  
+**तद्-विपरीतानाम्** इत्य् उक्तम्।
+
+"रिपूणाम् अपि वत्सलः",
+
+> मच्-छरैस् त्वं रणे शान्तस्  
+> ततः पूतो भविष्यसि
+
+इतिवद् दुष्कृताम् अपि विनाशो नात्यन्त-विनाशः,  
+किन्तु वैपरीत्य-हेतु-भूत--राक्षस-प्रभृति-शरीर-ग्रन्थ्यादि-विनिवर्तनं;  
+तन्-निवृत्तौ च तेषाम् अपि धार्मिकत्वं सम्भवेद् इति  
+सो ऽपि धर्म-संस्थापन-पर्यवसितः।
+</details>
+</details>
 
 क्षीणस्य वैदिक-धर्मस्य मद्-आराधन-रूपस्य  
 आराध्य--स्व-रूप-प्रदर्शनेन तस्य स्थापनाय च  
-देव-मनुष्यादि-रूपेण **युगे युगे सम्भवामि।**  
-कृत-त्रेतादि-युग-विशेष-नियमो ऽपि नास्ति इत्यर्थः।
-</details>
+देव-मनुष्यादि-रूपेण **युगे युगे सम्भवामि।**
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥4.8॥ किमर्थम् इति प्रश्नस्योत्तरमुच्यत इत्याह जन्मन इति। साधुशब्दोऽत्र नासमर्थादिविषयः दुष्कृच्छब्दप्रतियोगिरूपत्वात् अतः सुकृतिविषयोऽयमित्यभिप्रायेणोक्तम् उक्तलक्षणधर्मशीला इति। उक्तलक्षणशब्देनवेदेनोदितस्य इत्यादि परामृश्यते। ये पुनरुक्तलक्षणधर्मेण देवतान्तराण्येव उपासते ये च वैष्णवाःप्रदर्शनविद्यादिन्यायेन तत्तद्देवताविशिष्टवेषेणैव भगवन्तमुपासते न तेषामवतारप्रदर्शनेऽत्यन्तनिर्बन्धः तत्तद्देवताकञ्चुकितवेषेणैव तदपेक्षितसकलप्रदानोपपत्तेरित्यभिप्रायेणोक्तं वैष्णवाग्रेसरा इति भगवद्भक्तवर्या इत्यर्थः। उक्तलक्षणधर्मशीला इतिवैष्णवाग्रेसरा इति पदाभ्यान्न चलति निजवर्णधर्मतो यः वि.पु.3।7।20वर्णाश्रमाचारवता वि.पु.3।8।9 इत्यादि सूचितम्। यथावस्थितमुपायं प्राप्यं चावलम्बमाना इति च फलितम्। त्राणं हि नामात्रानिष्टनिवर्तनपूर्वकेष्टप्रापणम्। एवंविधवैष्णवाग्रेसराणामनिष्टश्च भगवदलाभः तत्समाश्रयणपूर्वकं तल्लाभेनैव च तस्यानिष्टस्य निवर्तनमित्यभिप्रेत्योच्यतेमत्समाश्रयण इत्यारभ्यआलापादिदानेनेत्यन्तम्। नह्यमीषामन्नपानताम्बूलादिधारणपोषणादिकं किन्तुअहं कृष्ण एव सर्वम् इत्यभिप्रायेणोच्यतेमद्दर्शनाद्विना स्वात्मधारणपोषणादिकमलभमाना इति। अदर्शनं चानिष्पन्नयोगावस्थत्वात्। यद्यमी मत्साक्षात्कारात्पूर्वमल्पं कालं लोचने मीलयित्वा सहेरन् तदाऽहमपि तादृशीं तेषामवस्थां सहेयापि नत्वेते तथेत्यभिप्रायेणोक्तं क्षणेत्यादि। त्रुटिर्युगायते त्वामपश्यताम् भाग.10।31।15 इत्यादिकमिह भाव्यम्। अदर्शनदुःखस्य च चरमावस्थोच्यतेप्रशिथिलसर्वगावा भवेयुरिति। स्वविश्लेषपरिक्लिष्टानामुज्जीवनाय प्रवृत्तस्य क्रमाद्भक्तानुभाव्याकारा उच्यन्तेमत्स्वरूपचेष्टितावलोकनालापादिदानेनेति। नह्यपवर्गसुखादिवदवतारमन्तरेण स्वसङ्कल्पमात्रेणैव तद्दातुं शक्यमिति भावः। परित्राणाय इत्यत्रोपसर्गेण विविधानिष्टनिवृत्तिपूर्वकविविधेष्टप्राप्तिः सूचितेत्यभिप्रायेणमन्नामगुणकर्मेत्यादिकं धारणेत्यादिकं स्वरूपचेष्टितेत्यादिकं चोक्तम्। स्वरूपमत्र विग्रहः। एवं साधूनामान्तरभयात्परित्राणमुक्तम् अथ तेषामेव बाह्यभयात्परित्राणमुच्यत इत्यभिप्रायेणाहतद्विपरीतानां विनाशाय चेति। चकारोऽन्वाचयार्थः। इदमप्युक्तमन्तरादित्याधिकरणभाष्येसाधवो ह्युपासकाः तत्परित्राणमेवोद्देश्यम् आनुषङ्गिकस्तु दुष्कृतां विनाशः सङ्कल्पमात्रेणापि तदुपपत्तेः इति। भागवतानामपराधो हि दुष्कृत्त्वकाष्ठेत्यभिप्रायेणतद्विपरीतानामित्युक्तम्। रिपूणाम् अपि वत्सलःमच्छरैस्त्वं रणे शान्तस्ततः पूतो भविष्यसि इतिवद्दुष्कृतामपि विनाशो नात्यन्तविनाशः किन्तु वैपरीत्यहेतुभूतराक्षसप्रभृतिशरीरग्रन्थ्यादिविनिवर्तनं तन्निवृत्तौ च तेषामपि धार्मिकत्वं सम्भवेदिति सोऽपि धर्मसंस्थापनपर्यवसितः। मच्छेषभूतमाराधनं मयैव हि स्थापनीयमित्यभिप्रायेणमदाराधनरूपस्येत्युक्तम्। अनुष्ठानमुखेनोपदेशमुखेन च धर्मप्रवर्तनं व्यासादिद्वाराऽपि शक्यम् आराध्यरूपप्रदर्शनेन भक्त्युत्पादनमवतारासाधारणप्रयोजनम् परश्शतपरुषवादी जन्मत्रयशत्रुः शिशुपालोऽपि हि कृष्णदर्शनेन प्रीतिमान्भूत्वा मुक्तिं गत इत्यभिप्रायेणआराध्यस्वरूपप्रदर्शनेनेत्युक्तम्। रुपौदार्यगुणैः पुंसां दृष्टिचित्तापहारिणां वा.रा.2।3।29 इत्यादि च भाव्यम्। एतेन धर्मस्य सम्यक्स्थापनं हि स्वपर्यन्ततया स्थापनमित्युक्तं भवति।  
-
-"युगे युगे" इति वीप्सा-तात्पर्यं व्यनक्ति- कृतत्रेतादीति।  
-न तु प्रतियुगम् अवश्यं सम्भवामि, नापि युग-विशेष-निर्बन्ध इति भावः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-4.8 The good are those who follow the Dharma, as defined above. They are the foremost among the Vaisnavas, who have taken refuge in Me. While My name, acts and form are inaccessible to speech and thought, these devotees cannot get support, sustenance etc., for themselves without perceiving Me. They regard even a moment's time without Me as a thousand Kalpas. They become broken in every limb because of the separation from Me. So I am born from age to age in the forms of gods, men etc., for protecting them by affording them the opportunity to behold My form and acts and to converse with Me. I am born also for the destruction of those who are opposed to such devotees and for the restoration of declining Vedic Dharma, which consists of My worship. The main purpose of incarnation is the revealing of His adorable form, so that all may worship Him. The destruction of the wicked is secondary only. There is no specific restrictions of the Yugas like Krta, Treta etc., for the appearance of Divine Incarnations.
+I am born also for the destruction of those who are opposed to such devotees and for the restoration of declining Vedic Dharma, which consists of My worship. The main purpose of incarnation is the revealing of His adorable form, so that all may worship Him. The destruction of the wicked is secondary only.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मच्-छेष-भूतम् आराधनं मयैव हि स्थापनीयम् इत्य् अभिप्रायेण  
+**मद्-आराधन-रूपस्ये**त्य् उक्तम्।
+
+अनुष्ठान-मुखेनोपदेश-मुखेन च धर्म-प्रवर्तनं व्यासादि-द्वारा ऽपि शक्यम्;  
+आराध्य-रूप-प्रदर्शनेन भक्त्य्-उत्पादनम् अवतारासाधारण-प्रयोजनम् --  
+परश्-शत-परुष-वादी जन्म-त्रय-शत्रुः शिशुपालो ऽपि हि कृष्ण-दर्शनेन प्रीतिमान् भूत्वा मुक्तिं गत  
+इत्य् अभिप्रायेण **आराध्य-स्वरूप-प्रदर्शनेने**त्य् उक्तम्।
+
+> रूपौदार्य-गुणैः पुंसां  
+> दृष्टि-चित्तापहारिणाम् \[वा.रा. 2।3।29\]
+
+इत्यादि च भाव्यम्।  
+एतेन धर्मस्य सम्यक्-स्थापनं हि स्व-पर्यन्ततया स्थापनम् इत्य् उक्तं भवति।
+</details>
+</details>
+
+कृत-त्रेतादि-युग-विशेष-नियमो ऽपि नास्तीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+There is no specific restrictions of the Yugas like Krta, Treta etc., for the appearance of Divine Incarnations.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"युगे युगे" इति वीप्सा-तात्पर्यं व्यनक्ति -- **कृत-त्रेतादी**ति।  
+न तु प्रतियुगम् अवश्यं सम्भवामि, नापि युग-विशेष-निर्बन्ध इति भावः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'For protecting the virtuous and destroying (punishing) the wicked, and for firmly re-installing dharma, am I born from yuga to yugafootnote{Kṛita-Yuga with Sandhis = 4800 × 360 = 1,728,000 mortal years. / Tretā-Yuga do. do. = 3600 × 360 = 1,296,000 do. do. / Dvāpara-Yuga do. do. = 2400 × 360 = 864,000 do. do. / Kali-Yuga do. do. = 1200 × 360 = 432,000 do. do. / Total. 4,320,000 = a Mahā-Yuga. Also vide note 29 p: 135. (Read Vishṇu-purāṇa, I-3).} (age to age).'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P24]] Sloka 8
+
+परित्राणाय  
+परित्राणाय साधूनां  
+साधूनां  
+साधूनां विनाशाय  
+विनाशाय  
+विनाशाय च दुष्कृताम्  
+दुष्कृताम्  
+दुष्कृताम् ।  
+धर्मसंस्थापनार्थाय  
+धर्मसंस्थापनार्थाय सम्भवामि  
+सम्भवामि  
+सम्भवामि युगे  
+युगे  
+युगे युगे  
+युगे  
+युगे ॥ 8 ॥  
+8 ॥  
+
+Page 24 of 105
+
+[[P25]] साधूनां परित्राणाय To protect the wise, दुष्कृतां विनाशाय च and to destroy the wicked धर्मसंस्थापनार्थाय  
+and for the purpose of establishing Dharma in proper form, युगे युगे सम्भवामि I incarnate myself  
+
+every Yuga.
+
+In order to protect the wise in all aspects and to destroy the wicked and also for purposes of establishing Dharma I incarnate every yuga.
+
+साधव  
+साधव: : : : उक्तलक्षणधर्मशीला  
+उक्तलक्षणधर्मशीला  
+उक्तलक्षणधर्मशीला: : : : वैष्णवाग्रेसरा  
+वैष्णवाग्रेसरा  
+वैष्णवाग्रेसरा: : : : मत्समाश्रयणे  
+मत्समाश्रयणे  
+मत्समाश्रयणे प्रवृत्ता  
+प्रवृत्ता  
+प्रवृत्ता मन्नामकर्मस्वरूपाणां  
+मन्नामकर्मस्वरूपाणां  
+मन्नामकर्मस्वरूपाणां वाङ्मनसागोचरतया  
+वाङ्मनसागोचरतया  
+वाङ्मनसागोचरतया मद्दर्शनेन  
+मद्दर्शनेन  
+मद्दर्शनेन विना  
+विना  
+विना स्  
+वात्मधारणपोषणादिकम्स्  
+वात्मधारणपोषणादिकम् अलभमाना  
+अलभमाना  
+अलभमाना: : : : क्षणमात्रकालं  
+क्षणमात्रकालं  
+क्षणमात्रकालं कल्पसहस्रं  
+कल्पसहस्रं  
+कल्पसहस्रं मन्वाना  
+मन्वाना  
+मन्वाना: : : : प्रशिथिलसर्वगात्रा  
+प्रशिथिलसर्वगात्रा  
+प्रशिथिलसर्वगात्रा भवेयुरिति  
+भवेयुरिति  
+भवेयुरिति मत्स्वरूप  
+मत्स्वरूप  
+मत्स्वरूप-चेष्टित  
+चेष्टित  
+चेष्टित-  
+अवलोकन  
+अवलोकन-आलापादिदानेन  
+आलापादिदानेन  
+आलापादिदानेन तेषां  
+तेषां  
+तेषां परित्राणाय  
+परित्राणाय  
+परित्राणाय तद्विपरीतानां  
+तद्विपरीतानां  
+तद्विपरीतानां विनाशाय  
+विनाशाय  
+विनाशाय च क्षीणस्य  
+क्षीणस्य  
+क्षीणस्य वैदिकस्य  
+वैदिकस्य  
+वैदिकस्य धर्मस्य  
+धर्मस्य  
+धर्मस्य मदाराधनरूपस्य  
+मदाराधनरूपस्य  
+आराध्यस्वरूपप्रदर्शनेन  
+आराध्यस्वरूपप्रदर्शनेन स्थापनायस्  
+थापनायस्  
+थापनाय च देवमनुष्यादिरूपेण  
+देवमनुष्यादिरूपेण  
+देवमनुष्यादिरूपेण युगे  
+युगे  
+युगे युगे  
+युगे  
+युगे सम्भवामि  
+सम्भवामि  
+सम्भवामि; ; ; ; कृत  
+कृत  
+कृत-त्रेतादित्रे  
+तादित्रे  
+तादि युगविशेषनियमोऽपि  
+युगविशेषनियमोऽपि  
+युगविशेषनियमोऽपि नास्तीत्यर्थ  
+नास्तीत्यर्थ  
+नास्तीत्यर्थ: : : :  
+।  
+साधुs are those वैष्णवाग्रेसरs – leaders among the Vaishnava’s, whose cconduct is fully inline with  
+
+Dharma which is as defined earlier. They are seeking refuge in ME, and as my Name, Nature and divine acts are all beyond the grasp of speech or mind, they are not just not able to support or sustain their bodies without seeing me or perceiving me directly and for whom even a second without seeing me is like a thousand kalpas, they become filled with great grief in every part of
+
+their body (सर्वावयव-शैथिल्य), for them in order to bestow the knowledge of my nature (स्वरूपज्ञान),  
+show them my Divine acts (दिव्य  
+चेष्टित), and give them the divine pleasure of conversing etc with  
+me and thus give them complete protection in every aspect (परित्राण) and in order to destroy  
+those who are opposed to them and also to establish the वैदिकधर्म, the dharma as established in  
+the Vedas, which is about MY आराधन or worship by showing them my nature and FORM which  
+is the very object of worship, I manifest MYSELF as देव, मनुष्य and such forms every Yuga. That  
+means there is not even the restriction of special Yugas such as कृत, त्रेत etc.  
+साधव: उक्तलक्षणधर्मशीला: - Bhashyakarar explains the nature of साधुs here in a grand manner. The  
+word साधु does not mean mild person or so but those who have done abundant सुकृतs. That is  
+told as उक्तलक्षणधर्मशीला: - उक्तलक्षण means वेदोदितस्य etc as told earlier.  
+वैष्णवाग्रेसरा: - This excludes all others who may also be devoted to Vedas.  
+
+Page 25 of 105
+
+[[P26]] 1. There are some who do उपासना of देवतान्तरs – gods other than Vishnu or Narayana but  
+
+as told in Vedas – for eg. They worship god such as indra, agni varuna, vayu etc for various benefits. They are not addressed here.
+
+2. There are also those who worship Vishnu who is the inner self of gods such as Indra,
+
+agni and others. This is as per प्रतर्दनविद्या told in the Upanishat. Pratardana went to  
+Indra’s place demonstrating great valour and courage (प्रतर्दनो ह दैवोदासी: इन्द्रस्  
+य प्रियं धाम  
+उपजगाम धैर्येण पौरुषेण च. Indra being very pleased asked him what boon he wants.  
+Pratardana says ‘you only give me a boon which is of utmost good to all mankind’ – यं त्वं  
+मनुष्याय हिततमं मन्यसे त्वमेव वृणु – he said. Indra then told him ‘मामुपास्व’ – do upasane to me  
+– worship me. This is discussed in Brahmasutras as to who is the उपास्य told here –  
+
+object of meditation? It is decided that it is Paramatman who is the antaryami of Indra.
+
+Such उपासकs are also not addressed here as साधव: though they are following Vedic  
+
+dharma only.
+
+Because for all these people, there is no compulsion that Paramatman has to do अवतार or  
+
+manifest HIMSELF to protect them. Because either the Gods who are worshipped or Vishnu being the inner-self of those Gods would give them all that they need. This is also one kind
+
+of upasana. Meditating upon Lord as the self of चेतन.  
+
+While the third category of devotees are those who directly meditate upon Paramatman,
+
+Vishnu, and they are भगवद्भक्तवर्या: or वैष्णवाग्रेसरा:. For them, only Vishnu has to directly come  
+
+and bless.
+
+By these two words, उक्तलक्षणधर्मशीला: and वैष्णवाग्रेसरा: we can understand that they are as told in  
+Vishnu Purana, ‘न चलति निजवर्णधर्मतो य: सममति: आत्मसुहृत्विपक्षपक्षे । न हरति न च हन्ति किञ्चिदुच्चै:  
+सितमनसं तमवेहि विष्णुभक्तम् ॥‘ (वि.पु. 3-7-20) and also  
+वर्णाश्रमाचारवता पुरुषेण पर: पुमान् । विष्णुराराध्यते पन्था: नान्यत् तत्तोषकारक: ॥‘ (वि.पु. 3-8-9)  
+They are यथावस्थितमुपायं प्राप्यं चावलम्बमाना: - those who adopt the right means and object of  
+
+attainment.
+
+Page 26 of 105
+
+[[P27]] The meaning of त्राणं here is अनिष्टनिवर्तनपूर्वकैष्टप्रापणम् – So for वैष्णावाग्रेसरा: of this nature, what is  
+अनिष्ट is nothing but भगवदलाभ – not able to attain Bhagavan.  
+मत्समाश्रयणे प्रवृत्ता मन्नामकर्मस्वरूपाणां वाङ्मनसागोचरतया मद्दर्शनेन विना स्वात्मधारणपोषणादिकम् अलभमाना: –  
+For them the removal of such अनिष्ट is possible only in this way – by taking refuge in Lord and by  
+then attaining Paramatman only. For them धारण-पोषण-भोग is not through अन्न-पान etc but  
+
+enjoying the svarupa, rupa, guna, vibhava etc of Lord only is everything. As told by Alwar – uNNum shoru, paruhu neeru, tinnum vettalai ellaam KANNAN. They support the body, sustain it and get enjoyment only in Paramatman and nothing else. Krishna is everything for them and
+
+that is told as मद्दर्शनेन विना स्वात्मधारणपोषणादिकम् अलभमाना:. Here absence of HIS vision (अदर्शन) is  
+
+due to their Yoga not having got completed.
+
+क्षणमात्रकालं कल्पसहस्रं मन्वाना: - Before my साक्षात्कार, if they can tolerate for a second by closing  
+
+their eyes and meditating upon me then I will also be able to tolerate such gaps but they are not
+
+so. Even a क्षण for them is like a thousand कल्पs. It is like what Gopis said - त्रुटियुगायते त्वामपश्यताम्  
+(भाग. 10-31-15).  
+प्रशिथिलसर्वगात्रा भवेयुरिति – The ultimate state of grief on not able to get his Vision is this. Every  
+
+single part of their body gets doomed in great grief.
+
+मत्स्वरूप-चेष्टित-अवलोकन-आलापादिदानेन तेषां परित्राणाय – The order of enjoyment of HIS devotees who  
+
+are desperate to have HIS Vision is this – HIS svarupa or nature, sight, conversation etc. He wants to show HIMSELF to his devotees and see how they enjoy HIM, experience HIM and wants to converse with them, wants to listen to HIS devotees praising HIM, praying HIM etc. This cannot be done without HIS manifestation just like liberation and other things which HE can bestow by HIS mere will. So HE has to appear HIMSELF here.
+
+The उपसर्ग परि in परित्राणाय indicates – removing several अनिष्टस् and bestowing several इष्टs and of  
+them रह:संश्लेषदान is also oen and that is told in Bhashya as मन्नामकर्मस्वरूपाणां, स्वरूपचेष्टित  
+अवलोकनालापप्रदानेन and so on. The meaning of स्वरूप here is दिव्य  
+मङ्गलविग्रह. Thus the आन्तरभय of  
+साधुs is explained. Now how HE does बाह्य  
+भय निवृत्ति is told-  
+
+Page 27 of 105
+
+[[P28]] तद्विपरीतानां विनाशाय – This is told in अन्तराधिकरणभाष्य as ‘साधवो ह्युपासका:, तत्परित्राणमेवोद्देश्यम्;  
+आनुषङ्गिकस्तु दुष्कृतां विनाश:, सङ्कल्पमात्रेणापि तदुपपत्ते:’ (1-1-21). Bhagavan destroys those who are  
+opposed to साधुs – that shows the ultimate of bad deed is भागवतापचार – doing dis-service to  
+devotees of Lord. This दुष्कृत् विनाश also ultimately ends up in धर्मसंस्थापन only. Because  
+destroying enemies of sadhus means not अत्यन्तविनाश – complete destruction but making them  
+
+get rid of rakshasa body etc. and thus enabling them to take on better births and become
+
+धार्मिकs – those who tread the path of Dharma. This can be seen in ‘रिपूणामपि वत्सल:’ (रा.यु. 50-56)  
+and ‘मच्छरैस्त्वं रणे शान्त: तत: पूतो भविष्यसि’ (रा.यु. 41-68).  
+च क्षीणस्य वैदिकस्य धर्मस्य मदाराधनरूपस्य – The आराधन or worship of Lord is for HIS purpose and so it  
+has to be established by HIM only is indicated as मदाराधनरूपस्य.  
+आराध्यस्वरूपप्रदर्शनेन स्थापनाय च – The धर्मप्रवर्तन (continuance of Dharma) can be done by Vyasa  
+and other also through अनुष्ठान (they adopting and performing it), उपदेश (teaching to disciples)  
+
+etc. But generating devotion by directly showing them HIS form of worship is possible only through HIS divine manifestations.
+
+This also shows how even Shishupala who abused Krishna over 100 times and was HIS enemy for three births also got devotion and got liberated on seeing Lord Krishna. We should also do
+
+anusandhana of HIS divine form which is extolled as ‘रूपौदार्यगुणै: पुंसां दृष्टिचित्तापहारिणम्’ (रा.अ. 3-  
+29), ‘ते तं सोममिवोद्यन्तं दृष्ट्वा वै धर्मचारिण: मङ्गलानि प्रयुञ्जाना:’ and so on.  
+By this, the meaning of धर्मसंस्थापनम् which is सम्यक् स्थापनम् would mean ‘स्वपर्यन्ततया स्थापनम्’.  
+
+Establishing by several means including by HIMSELF.
+
+देवमनुष्यादिरूपेण युगे युगे सम्भवामि; कृत-त्रेतादि युगविशेषनियमोऽपि नास्तीत्यर्थ: - What is found in mula  
+sloka as युगे युगे (repetition) is commented as कृत-त्रेतादि. It is not that HE manifests every Yuga or  
+during a particular Yuga etc. Whenever there is a need for all these – साधुपरित्राण, धर्म संस्थापन,  
+दुष्कृत् विनाश HE manifests which ever Yuga it is and again and again if needed.
 </details>
 </details>
 
@@ -76,6 +479,14 @@ title = "08 परित्राणाय साधूनाम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/04_jnAna-yogaH_brahmArp/08_paritrANAya_sAdhU.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥4.8॥ **परित्राणाय** परिरक्षणाय **साधूनां** सन्मार्ग-स्थानाम् **विनाशाय च दुष्कृतां** पापकारिणाम् किञ्च **धर्म-संस्थापनार्थाय**  
+धर्मस्य सम्यक् स्थापनं तदर्थं **संभवामि युगे युगे** प्रतियुगम्॥  
+तत्
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥4.8॥ **परित्राणाय** परिरक्षणाय **साधूनां** सन्मार्गस्थानाम् **विनाशाय च दुष्कृतां** पापकारिणाम् किञ्च **धर्मसंस्थापनार्थाय** धर्मस्य सम्यक् स्थापनं तदर्थं **संभवामि युगे युगे** प्रतियुगम्॥ तत्
@@ -101,52 +512,66 @@ Myself; yuge yuge, in every age.
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.8॥ यथोक्ते काले कृतकृत्यस्य भगवतो मायाकृते जन्मनि प्रश्नपूर्वकं
-प्रयोजनमाह **किमर्थमित्यादिना।** यथा साधूनां रक्षणमसाधूनां निग्रहश्च
-भगवदवतारफलं तथा फलान्तरमपि तस्यास्तीत्याह **किञ्चेति।** धर्मे हि
-स्थापिते जगदेव स्थापितं भवत्यन्यथा भिन्नमर्यादं
+प्रयोजनम् आह **किम्-अर्थम् इत्यादिना।** यथा साधूनां रक्षणम् असाधूनां निग्रहश् च
+भगवद्-अवतारफलं तथा फलान्तरम् अपि तस्यास्तीत्याह **किञ्चेति।** धर्मे हि
+स्थापिते जगद् एव स्थापितं भवत्य् अन्यथा भिन्नमर्यादं
 जगदसंगतत्वमापद्येतेत्यर्थः।
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥4.8॥ किमर्थमात्मानं मायया सृजसीत्यत आह **परित्राणायेति।** दुष्कृतां
-दुष्टं कर्म कुर्वतां पापिनाम्। संभवाम्याविर्भवामि।
+॥4.8॥ किम्-अर्थम् आत्मानं मायया सृजसीत्यत आह **परित्राणायेति।** दुष्कृतां
+दुष्टं कर्म कुर्वतां पापिनाम्।  
+संभवाम्याविर्भवामि।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥4.8॥ अवतरणप्रयोजनमाह। परित्राणाय रक्षणाय साधूनां सन्मार्गस्थानां
-भक्तानाम्। विनाशाय च पापिष्ठानाम्। किंच धर्मसंस्थापनार्थाय।
-तथाचावतरणप्रयोजनत्रयमुक्तम्। यत्तु तदुभयं कथं स्यादित्यत आह।
-धर्मसंस्थापनार्थायेति तच्चिन्त्यम्। धर्मसंस्थापनेन साधूनां रक्षणस्य
-पापिनां नाशस्य चासिद्धेः। यथा वसुदेवग्रहेऽवतीर्णेन श्रीकृष्णेन
-गीताद्युपदेशेन धर्मसंस्थापनं युधिष्ठिरादिपरिपालनेन साधुपरित्राणां
-कंसादिमारणेन दुष्कृतां विनाश इति प्रयोजनत्रयमेव संपादितम्। नहि
-गीतोपदेशमात्रेण तत्र तत्र कृतमर्जुनसंरक्षणं तत्तदुपायैः कर्मनाश्च
-सिध्यतीति दिक्। एतेन साधुरक्षणेन दुष्टवधेन च धर्मं स्थिरीकर्तुमिति
-प्रत्युक्तम्। नहि वसुदेवादिरक्षणेन कंसादिवधेन च कस्यचिद्धर्मस्य स्थापनं
-भवति धर्मस्थापनहेतुभूतैतत्कर्मद्वयाकर्तुर्व्यासावतारस्य
-धर्मसंस्थापनार्थस्य वैयर्थ्यापत्तेश्च। तथाच कदाचिदेकस्मै
-कदाचिद्द्वाभ्यां कदाचित्सर्वस्मै प्रयोजनाय भगवदवतरणमिति ध्येयम्।
+॥4.8॥ अवतरण-प्रयोजनम् आह।  
+परित्राणाय रक्षणाय साधूनां सन्मार्ग-स्थानां
+भक्तानाम्।  
+विनाशाय च पापिष्ठानाम्।  
+किंच धर्म-संस्थापनार्थाय।
+तथाचावतरण-प्रयोजन-त्रयम् उक्तम्।  
+यत् तु तद् उभयं कथं स्यादित्यत आह।
+धर्म-संस्थापनार्थायेति तच्-चिन्त्यम्।  
+धर्म-संस्थापनेन साधूनां रक्षणस्य
+पापिनां नाशस्य चासिद्धेः।  
+यथा वसुदेव-ग्रहे ऽवतीर्णेन श्री-कृष्णेन
+गीताद्युपदेशेन धर्म-संस्थापनं युधिष्ठिरादि-परिपालनेन साधु-परित्राणां
+कंसादिमारणेन दुष्कृतां विनाश इति प्रयोजन-त्रयम् एव संपादितम्।  
+नहि
+गीतोपदेश-मात्रेण तत्र तत्र कृतम् अर्जुन-संरक्षणं तत् तद् उपायैः कर्मनाश् च
+सिध्यतीति दिक्।  
+एतेन साधु-रक्षणेन दुष्ट-वधेन च धर्मं स्थिरीकर्तुम् इति
+प्रत्युक्तम्।  
+नहि वसुदेवादि-रक्षणेन कंसादि-वधेन च कस्यचिद् धर्मस्य स्थापनं
+भवति धर्म-स्थापन-हेतु-भूतैतत् कर्म-द्वया-कर्तुर्व्यासावतारस्य
+धर्म-संस्थापनार्थस्य वैयर्थ्यापत्तेश् च।  
+तथाच कदाचिदेकस्मै
+कदाचिद्द्वाभ्यां कदाचित् सर्वस्मै प्रयोजनाय  
+भगवद्-अवतरणम् इति ध्येयम्।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥4.8॥ तत्किं धर्मस्य हानिरधर्मस्य च वृद्धिस्तव परितोषकारणं येन
-तस्मिन्नेव काल आविर्भवसीति। तथाचानर्थावह एव तवावतारः स्यादिति नेत्याह
-धर्महाम्या हीयमानानां साधूनां पुण्यकारिणां वेदमार्गस्थानां परित्राणाय
-परितः सर्वतो रक्षणाय तथा अधर्मवृद्ध्या वर्धमानानां दुष्कृतां पापकारिणां
-वेदमार्गविरोधिनां विनाशाय च तदुभयं कथं स्यादिति तदाह। धर्मसंस्थापनार्थाय
-धर्मस्य सम्यगधर्मनिवारणेन स्थापनं वेदमार्गपरिरक्षणं धर्मसंस्थापनं तदर्थं
-संभवामि पूर्ववत्। युगे युगे प्रतियुगम्।
+॥4.8॥ तत्किं धर्मस्य हानिरधर्मस्य च वृद्धिस् तव परितोष-कारणं येन
+तस्मिन्नेव काल आविर्भवसीति।  
+तथाचानर्थावह एव तवावतारः स्याद् इति नेत्य् आह
+धर्महाम्या हीयमानानां साधूनां पुण्यकारिणां वेद-मार्ग-स्थानां परित्राणाय
+परितः सर्वतो रक्षणाय तथा अधर्म-वृद्ध्या वर्धमानानां दुष्कृतां पापकारिणां
+वेद-मार्ग-विरोधिनां विनाशाय च तद् उभयं कथं स्याद् इति तद् आह।  
+धर्म-संस्थापनार्थाय
+धर्मस्य सम्यग् अधर्म-निवारणेन स्थापनं वेद-मार्ग-परिरक्षणं धर्म-संस्थापनं तदर्थं
+संभवामि पूर्ववत्।  
+युगे युगे प्रतियुगम्।
 </details>
-
 
 <details><summary>रामरायः - ८</summary>
 
 परित्राणायेति। साधूनां परित्राणाय, दुष्कृतां विनाशाय, धर्मसंस्थापनार्थाय च युगे युगे अहं सम्भवामि। साधूनां सन्मार्गस्थानां देवर्ष्यादीनाम्। 
 
-यत्तु रामानुजः`—`विष्णुविरहासहानां वैष्णवाग्रेसराणामिति, तदतीव तुच्छम् ; किं ज्ञानिनो वैष्णवाग्रेसराः? उताज्ञानिनः? आद्ये ‘वासुदेवः सर्वमिति स महात्मा सुदुर्लभः’ इत्युक्तरीत्या सर्वं ब्रह्मेति, ‘सर्वगत्वादनन्तस्य स एवाहमवस्थितः। मत्तः सर्वमहं सर्वं मयि सर्वं सनातने’[^१_२०३] इति प्रह्लादोक्तरीत्या ‘ब्रह्माहमस्मी’ति च येषां ज्ञानमस्ति त एवाद्वैतिनो वैष्णवाग्रेसराः। तेषां कथं विष्णुविरहप्रसङ्गः। विष्णोरेव स्वात्मत्वात् सदाऽपि विष्ण्वभिन्नात्मानन्दानुभवव्यग्रत्वाच्च। न द्वितीयः, विष्णुमजानतां वैष्णवत्वासम्भ- वात् । ये विष्णुं जानन्तस्तत्र भक्तिं तन्वन्ति ते हि वैष्णवाः, ‘विष्ण्वर्पिताखिलाचारः स हि वैष्णव उच्यते’ इति शास्त्रात्। न च ‘न चलति निजवर्णधर्मतो यः स्थिरमनसं तमवेहि विष्णुभक्त’मिति वचनात् स्ववर्णाश्रमधर्मस्थो वैष्णव इति वाच्यम् , तस्य योगित्वाद् योगिन एव वैष्णवत्वे ज्ञानिनोऽवैष्णवत्वापत्तेः। ‘प्रियो हि ज्ञानिनो’त्यर्थमहं स च मम प्रियः’ इति वक्ष्यमाणगीताविरोधाच्च। न हि विष्णुप्रियो ज्ञानी वैष्णवो न भवतीति वक्तुं शक्यम्। भवतु वा योगिनोऽपि ज्ञानशून्यस्य वैष्णवत्वम्; कथं पुनस्तस्य भगवद्विरहासहत्वम्? भगवत्स्वरूपस्वभावादिज्ञानस्यैवाभावात्। न च तप्तशङ्खचक्रचिह्नधारिणश्छिद्रोर्ध्वपुण्ड्रधरा अर्चापूजका द्विजा वैष्णवा इति वाच्यम् ; तापादीनां वेदविरुद्धाचारत्वेन, एवंविधदुराचारवतां दुष्कृतां विनाशायैव भगवदवताराविर्भावाच्च नामी वैष्णवाः। तापादीनां द्विजेतरविषयत्वं तु मामके शूद्रधर्मदर्पणाख्ये ग्रन्थे विस्तरतो द्रष्टव्यम्। तस्मात् साधुपददर्शनमात्रेण नेह वैष्णवजनाडम्बरः प्रसक्तुमर्हति ॥८॥
+यत्तु रामानुजः`—`विष्णुविरहासहानां वैष्णवाग्रेसराणामिति, तदतीव तुच्छम् ; किं ज्ञानिनो वैष्णवाग्रेसराः? उताज्ञानिनः? आद्ये ‘वासुदेवः सर्वमिति स महात्मा सुदुर्लभः’ इत्युक्तरीत्या सर्वं ब्रह्मेति, ‘सर्वगत्वादनन्तस्य स एवाहमवस्थितः। मत्तः सर्वमहं सर्वं मयि सर्वं सनातने’[^१_२०३] इति प्रह्लादोक्तरीत्या ‘ब्रह्माहमस्मी’ति च येषां ज्ञानमस्ति त एवाद्वैतिनो वैष्णवाग्रेसराः। तेषां कथं विष्णुविरहप्रसङ्गः। विष्णोरेव स्वात्मत्वात् सदाऽपि विष्ण्वभिन्नात्मानन्दानुभवव्यग्रत्वाच्च। न द्वितीयः, विष्णुमजानतां वैष्णवत्वासम्भ- वात् । ये विष्णुं जानन्तस्तत्र भक्तिं तन्वन्ति ते हि वैष्णवाः, ‘विष्ण्वर्पिताखिलाचारः स हि वैष्णव उच्यते’ इति शास्त्रात्। न च ‘न चलति निजवर्णधर्मतो यः स्थिरमनसं तमवेहि विष्णुभक्त’मिति वचनात् स्ववर्णाश्रमधर्मस्थो वैष्णव इति वाच्यम् , तस्य योगित्वाद् योगिन एव वैष्णवत्वे ज्ञानिनोऽवैष्णवत्वापत्तेः। ‘प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः’ इति वक्ष्यमाणगीताविरोधाच्च। न हि विष्णुप्रियो ज्ञानी वैष्णवो न भवतीति वक्तुं शक्यम्। भवतु वा योगिनोऽपि ज्ञानशून्यस्य वैष्णवत्वम्; कथं पुनस्तस्य भगवद्विरहासहत्वम्? भगवत्स्वरूपस्वभावादिज्ञानस्यैवाभावात्। न च तप्तशङ्खचक्रचिह्नधारिणश्छिद्रोर्ध्वपुण्ड्रधरा अर्चापूजका द्विजा वैष्णवा इति वाच्यम् ; तापादीनां वेदविरुद्धाचारत्वेन, एवंविधदुराचारवतां दुष्कृतां विनाशायैव भगवदवताराविर्भावाच्च नामी वैष्णवाः। तापादीनां द्विजेतरविषयत्वं तु मामके शूद्रधर्मदर्पणाख्ये ग्रन्थे विस्तरतो द्रष्टव्यम्। तस्मात् साधुपददर्शनमात्रेण नेह वैष्णवजनाडम्बरः प्रसक्तुमर्हति ॥८॥
 
 [^१_२०३]: वि.पु. १.१९.८५।
 
@@ -160,14 +585,36 @@ For the protection of the good, for the destruction of evil-doers, for the firm 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-परित्राणायेति । प्राणात्ययेऽपि ये स्वधर्मं न त्यजन्ति त एव साधवस्तेषां स्वधर्मैकशरणानां परित्राणाय तेषां विनैव प्रार्थनामिहपरलोकयोर्विच्छित्तिर्यथा न स्यात्तथा रक्षणं परित्राणं तस्मै । एतेन साधुभिरीश्वर एवास्माकं त्रातेति धैर्येण स्वधर्मे स्थातव्यमिति सूचितं भवति । किंच दुष्कृतां येतु त्रिभिरपि करणैः शास्त्रनिषिद्धमेव कुर्वन्ति नान्यत्ते दुष्कृतो जगद्दूषणास्तेषां समूलविनाशाय च धर्मसंस्थापनार्थाय च धर्मस्य सतामभ्युदयनिःश्रेयसहेतोरधर्मस्य न्यक्कारपूर्वकं संस्थापनार्थाय धर्मस्याधिकारिभिः सर्वैर्नियमेन यथाशास्त्रमनुष्ठापनमेव संस्थापनं तदेवार्थः प्रयोजनं तस्मै युगे युगे कृतादौ भूयोभूयः स्वमायया स्वयमेव संभवाम्यवतरामीत्यर्थः । एतेन साधुपरिपालनरसाधुविनाशनं धर्मसंस्थापनं क्षतत्रितयमेव भगवदवतारस्य प्रयोजनमिति सूचितं भवति । यज्ञादिधर्मेण संरक्षितेन देवा वर्धन्ते वृष्टयश्च ताभिरन्नमन्नेन प्राणिनः सर्वे जीवन्त्यतो धर्मसंरक्षणमात्रेण विश्वं सर्वं रक्षितमेव भवतीति भावः ।  
-दुष्टानां शिष्टानां च निग्रहानुग्रहार्थं धर्मसंस्थापनार्थं च विवस्वदादिभ्यो योगोपदेशाय च मायया संभावितानि यानि शरीराणि यानि तैः कृतानि कर्माणि तान्येतानि च सर्वाणि वस्तुतो ब्रह्ममात्रमेवेति यो जानाति स मुक्तिं गच्छतीत्याह—
+परित्राणायेति ।  
+प्राणात्यये ऽपि ये स्व-धर्मं न त्यजन्ति  
+त एव साधवस्तेषां स्वधर्मैकशरणानां परित्राणाय तेषां विनैव प्रार्थनाम्  
+इह पर-लोकयोर् विच्छित्तिर् यथा न स्यात् तथा रक्षणं परित्राणं तस्मै ।  
+एतेन साधुभिर् ईश्वर एवास्माकं त्रातेति धैर्येण स्वधर्मे स्थातव्यम् इति सूचितं भवति ।  
+किंच दुष्कृतां येतु त्रिभिर् अपि करणैः शास्त्र-निषिद्धम् एव कुर्वन्ति नान्यत्ते दुष्कृतो जगद्-दूषणास्  
+तेषां समूल-विनाशाय च धर्म-संस्थापनार्थाय च धर्मस्य सताम् अभ्युदय-निःश्रेयस-हेतोर् अधर्मस्य न्यक्कार-पूर्वकं संस्थापनार्थाय  
+धर्मस्याधिकारिभिः सर्वैर् नियमेन यथा-शास्त्रम् अनुष्ठापनम् एव संस्थापनं तद् एवार्थः प्रयोजनं  
+तस्मै युगे युगे कृतादौ भूयोभूयः स्व-मायया स्वयम् एव संभवाम्य् अवतरामीत्यर्थः ।  
+एतेन साधु-परिपालनरसाधु-विनाशनं धर्म-संस्थापनं क्षत-त्रितयम् एव भगवद्-अवतारस्य प्रयोजनम् इति सूचितं भवति ।  
+यज्ञादि-धर्मेण संरक्षितेन देवा वर्धन्ते वृष्टयश् च ताभिरन्नम् अन्नेन प्राणिनः सर्वे जीवन्त्यतो धर्म-संरक्षणमात्रेण विश्वं सर्वं रक्षितम् एव भवतीति भावः ।  
+दुष्टानां शिष्टानां च निग्रहानुग्रहार्थं  
+धर्म-संस्थापनार्थं च विवस्वद्-आदिभ्यो योगोपदेशाय च मायया संभावितानि यानि शरीराणि यानि तैः कृतानि कर्माणि  
+तान्येतानि च सर्वाणि वस्तुतो ब्रह्म-मात्रम् एवेति यो जानाति स मुक्तिं गच्छतीत्याह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-परित्राणायेति । मदाज्ञारूपश्रुतिस्मृत्यनुगृहीतसन्मार्गगन्तृत्वेन साधु कृत्यं स्वपदप्राप्तिसाधनं येषां तेषां साधूनां परित्राणाय परितो रक्षणार्थं मदाज्ञोल्लङ्घनेन दुष्टं कृत्यं साधुजनसंतापकरं येषां तेषां दुष्कृतां विनाशाय च उपायोपेयभूतनिष्ठाद्वयात्मकधर्मसंस्थापनार्थाय च युगे युगे प्रतियुगं संभवामि तत्तत्कार्योचितमवतारं करोमीत्यर्थः । न च जगत्परिपालने प्रवृत्तस्य परमेश्वरस्य दुष्कृतामपि जगदन्तःपातित्वेन तद्धननमननुरूपमिति वाच्यम्, तद्धननस्यापि तत्पालनहेतुत्वात् । स्वपदप्राप्तिहेतुस्वाज्ञारूपनिष्ठाद्वयवैमुख्येन ये दुष्टत्वं प्रतिपन्नाः, तेषां दौष्ट्योत्पाटनेन पुनस्तैः निष्ठाद्वयमनुष्ठाप्य साधून् कृत्वा परिपालयितृत्वात् तद्धननमपि स्वानुरूपमेवेत्यर्थः ।  
-ममेश्वरस्य जन्म मायिकम्, जगत्सर्गस्थितिभङ्गलक्षणं यत्कर्म तदपि मायिकं न पारमार्थिकमिति जानतः स्वपदप्राप्तिं प्रकटयति—
+परित्राणायेति ।  
+मद्-आज्ञा-रूप–श्रुति-स्मृत्य्-अनुगृहीत-सन्मार्गगन्तृत्वेन साधु कृत्यं स्व-पद-प्राप्ति-साधनं येषां तेषां साधूनां परित्राणाय परितो रक्षणार्थं  
+मदा ज्ञोल्लङ्घनेन दुष्टं कृत्यं साधुजन-संतापकरं येषां तेषां दुष्कृतां विनाशाय च उपायोपेय-भूत-निष्ठा-द्वयात्मक-धर्म-संस्थापनार्थाय च युगे युगे प्रतियुगं संभवामि  
+तत्-तत्कार्योचितमवतारं करो मीत्यर्थः ।  
+न च जगत्परिपालने प्रवृत्तस्य परमेश्वरस्य दुष्कृताम् अपि  
+जगद्-अन्तःपातित्वेन तद्धननमननुरूपम् इति वाच्यम्, तद् धननस्यापि तत्-पालन-हेतुत्वात् ।  
+स्व-पद-प्राप्ति-हेतु-स्वाज्ञा-रूपनिष्ठाद्वय-वैमुख्येन  
+ये दुष्टत्वं प्रतिपन्नाः, तेषां दौष्ट्योत्पाटनेन पुनस्तैः निष्ठा-द्वयम् अनुष्ठाप्य  
+साधून् कृत्वा परिपालयितृत्वात् तद्धननम् अपि स्वानुरूपमेवेत्यर्थः ।  
+ममेश्वरस्य जन्म मायिकम्, जगत्-सर्ग-स्थिति-भङ्ग-लक्षणं यत् कर्म  
+तद् अपि मायिकं न पारमार्थिकम् इति जानतः स्व-पदप्राप्तिं प्रकटयति—
+</details>
 </details>
 </details>
 
@@ -407,3 +854,41 @@ I am born age after age, for the protection of the good, for the destruction of 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P273]] SLOKAM 8  
+परित्राणाय साधूनां विनाशाय च दुष्कृताम्।  
+धर्मसंस्थापनार्थाय संभवामि युगे युगे॥  
+paritrANAya sAdhUnAm vinASAya ca dushkrtAm ।  
+dharma samsthApanArthAya sambhavAmi yuge yuge ॥  
+Meaning:  
+
+For the protection of the good and the destruction of the wicked and to establish dharma, I incarnate in every yuga.
+
+Comments: The purpose of incarnation is explained here. When there is dearth of dharma and abundance of adharma the Lord manifests Himself to protect the good and to punish the wicked. But this is not as simple as that. It is known the Lord took the incarnations of VarAha, the Boar and nrsimha, the man-lion to punish the demons HiraNyAksha and HiraNyakaSipu and to protect the devotees like PrahlAda and to retrieve the earth from the ocean. How does this apply to the statement 'yadA yadA hi dharmasya glAni:', decline in dharma and 'abhyutthAnam adharmasya', uprising of adharma. For this we have to examine the meaning of the episodes of VarAha and nrsimha.
+
+The mythology has it that the doorkeepers of VaikuNTha were cursed by the sanakAdi and they chose to have three births opposing the Lord rather than many as devotees because they wanted to return to the service of the Lord quickly. But the PurANAs and itihAsAs are not fairy tales but have deeper significance. Even to the believers in modern age it is necessary to show that our PurANAs and itihAsAs are not mere stories to be swallowed without thinking. Let us see what was the significance of these two avatArAs that [[P274]] support the statement in the sloka 'yadA yadA hi'.
+
+The word hiraNya means gold and aksha eyes. The one who has his eyes on the gold is a hiraNyAksha The hiraNya buddhi in contrast with bhagavad buddhi denotes a materialistic outlook which envelopes the whole world eclipsing bhagavad buddhi, the spiritual outlook. The whole world becomes immersed in materialism. The mahAvarAha, the Big Boar is also vrishAkapi, dharma incarnate. BhAgavata purAaNa describes the VarAha as yaj~navarAha, the embodiment of yaj~na. This idea is also presented in chapter 3, where the Absolute Reality, Brahman, is said to be established in yaj~na, which means that the yaj~na signifies dharma. That was why the asuras destroyed the yaj~na activities to show their antagonism to the Lord. Thus MahAvarAha alone could save the world from hiraNya buddhi.
+
+The earth was described as looking like a small ball on the tusk of the VarAha implying that for those with bhagavad buddhi the material world is tucca, of no value. The oceans were only knee deep for the VarAha, the wild boar, who was fierce looking for the wicked but gentle to devotees.
+
+HiraNyAksha and his brother HiraNyakaSipu - kaSipu meaning food and clothing, stand for materialism. PrahlAda denotes bhagavad bhakti which is hindered by hiraNya buddhi. When the true devotee is persecuted by the materialistic world the Lord manifests as a man-lion for the protection of His bhaktA.
+
+HiraNyakaSipu's boons signify the dvandva, the pair of opposites, the presence of which can never destroy the enemy within and without. The desire for gold, represented by HiraNyakaSipu can only be quelled a dvandvAtIta, the intellect that has transcended the pairs of opposites, sukha-duhka, joy and sorrow, lAbha-alAbha, gain and loss, jaya-ajaya, success and failure. nrsimha is described as na mrgam na mAnusham, which does not mean that He is half man and half lion but that He is indescribable, being the Supreme Reality. When the two door keepers were born as asuras for three births, the Lord [[P275]] killed them both in one incarnation when they were born as RaavaNa, KumbhakarNa and as SiSupAla, dantavakra, But He needed two incarnations, namely that of VarAha and nrsimha to kill them as HiraNyAksha and HiraNyakaSipu, who personify madha, arrogance, and krodha, anger respectively. Of the six internal enemies of man, RaavaNa stands for kAma, desire, KumbhakarNa for moha, delusion and SiSupAla and dantavakra represent mAtsarya envy and lobha, avarice. This shows that it is more difficult to conquer anger and arrogance than the others.
+
+Taken in this sense the words 'yadA yadA hi dharmasya', etc. mean that whenever there is adharma overpowering dharma the Lord manifests Himself, and His avatArAs were numerous, the ten commonly known being the most prominent ones where the manifestation is complete displaying the divinity in full.
+
+One may doubt that when the evil is rampant at present why the Lord is not manifesting Himself. One answer given by the commentators is that the Lord is more concerned with the protection of the devotees rather than punishing of the wicked and when a devotee like PrahlAda was tormented He would appear but now there is not even one PrahlAda among us, all being HiraNyakaSipus in varied degrees! But looking at it from different angle, the incarnation is happening all the time, only we are not aware of it because we lack the devotion and faith. Whenever there is manifestation of good, may it be someone who comes to your rescue in a crisis or some pure soul saves you by right advice there you can see the manifestation of divinity.
+
+The reason why the Lord is not appearing in a clearly manifest form is because He alone knows when the time is ripe for it. He did not come as soon as the demons started harassing the world. The karma of everyone has to be worked out and He is the karmaphaladAtA, one who apportions the results of karma to everyone. But the most important thing to remember is that He never ever forsakes His true devotees.
+
+[[P276]] Only question that remains in this context is why the Lord should destroy the wicked?
+
+Can He not change their nature by mere will or even without coming down as an incarnation?
+
+The answer to the first question is that destruction is not annihilation. Only the body is destroyed as and when the karma pertaining to that particular body is exhausted. The Lord kills the asuras who are freed from evil impulses and get a better life being killed by Him. Like cutting off a decayed limb for the sake of the welfare of the body, the physical body is destroyed for the welfare of the soul.
+
+The answer to the second question pertains not to the dushTanigraha, destruction of the wicked but to the anugraha, showing grace to the devotees. For instance He could have killed RaavaNa from where He was and need not have taken the trouble of going to the forest as a human being and lose his wife etc. It was to prove true the boon given by Brahma, who was also His devotee and it is an example sishTaparipAlana but more than that it was to bless the rishis and other devotees like Guha, Sabari and VibhIshaNa and to give joy to all by His beautiful form and qualities. Similar is the incarnation of KrshNa. The anugraha shown in these avatArAs outweigh the nigraha.
+</details>

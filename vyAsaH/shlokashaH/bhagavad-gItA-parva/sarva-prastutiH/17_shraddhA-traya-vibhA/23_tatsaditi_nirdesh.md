@@ -451,3 +451,17 @@ Om, Tad, and Sat, this is said (to be) the threefold designation of the Brahman.
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P173]] SLOKAM 23  
+` तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः।  
+ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा॥  
+om tat sat iti nirdeSa: brahmaNa: trividha: smrta: ।  
+brAhmaNA: tena vedA: ca yaj~nA: ca vihitA: purA ॥  
+Meaning:  
+
+Brahman is denoted by the threefold expression, om, tat, sat. The brAhmaNAs, VedAs and the yaj~nAs were created in the past by Him.
+
+Comments: The expression 'om tat sat' is a purifier in any act enjoined by the VedAs, to ward off the effects of any error in the chanting or the procedure etc. The three words mean the three aspects of Brahman. om denotes the supremacy or the parattvam. tat refers to Brahman as the goal to be reached and sat is the Brahman manifest as the Universe.
+</details>

@@ -16,9 +16,19 @@ title = "24 अहं हि"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/24_ahaM_hi.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च।  
 न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते॥9.24॥
+</details>
+
+<details><summary>मूलम् - अभिनवगुप्तः</summary>
+
+अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च।  
+न तु मामभिजानन्ति तत्त्वेनातश्चलन्ति ते॥9.24॥
+
+(अभिनवगुप्तपाठे २५)
+</details>
 </details>
 
 </div>
@@ -26,24 +36,171 @@ title = "24 अहं हि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/24_ahaM_hi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.24॥**प्रभुर् एव च** तत्र तत्र फलप्रदाता **च अहम्** एव इत्यर्थः।
+॥9.24॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥9.24॥ अविधि-पूर्वकत्व-विवरण-रूपतां; तथा-विधस्यात्यन्त-नैष्फल्य-शङ्का-परिहार-रूपतां च "**अहं हि**" इति श्लोकस्य दर्शयति -- **अत** इति।  
+सर्व-शब्देनेन्द्राद्य्-उद्देशेन क्रियमाणानाम् इत्य् अभिप्रेतम्।  
+**आराध्यश् चे**ति भोक्तृ-शब्दाभिप्रेतोक्तिः।  
+"च्यवन्ति" इत्य् अनेन कुतश्चिद् इति सिद्धं; तच् च तत्तत्-कर्म-साध्यम् अस्थिरं फलम् एवेति "यान्ति" इत्य् अनन्तर-श्लोक-वशाद् वाक्यान्तराच् च लब्धं; तद् आह -- **परिमिते**त्यादिना।  
+फलस्य परिमितत्वं देशतः कालतः स्वरूपतश् च। अतस् तद्-भागिनां च्यवन-स्वभावता।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**प्रभुर् एव च** तत्र तत्र फल-प्रदाता **चाहम्** एवेत्य् अर्थः।
 
-॥9.24॥ अविधिपूर्वकत्वविवरणरूपतां; तथाविधस्यात्यन्तनैष्फल्यशङ्कापरिहाररूपतां चअहं हि इति श्लोकस्य दर्शयतिअत इति। सर्वशब्देनेन्द्राद्युद्देशेन क्रियमाणानामित्यभिप्रेतम्। आराध्यश्चेति भोक्तृशब्दाभिप्रेतोक्तिः। च्यवन्ति इत्यनेन कुतश्चिदिति सिद्धम्; तच्च तत्तत्कर्मसाध्यमस्थिरं फलमेवेतियान्ति इत्यनन्तरश्लोकवशाद्वाक्यान्तराच्च लब्धं तदाहपरिमितेत्यादिना। फलस्य परिमितत्वं देशतः कालतः स्वरूपतश्च। अतस्तद्भागिनां च्यवनस्वभावता। प्रभुशब्दस्यात्रगतिर्भर्ता प्रभुः साक्षी \[9।18\] इत्यादिष्विव शास्तृत्वादिविवक्षाव्युदासाय योग्यमर्थमाहतत्रतत्रेति। सूत्रं च -- फलमत उपपत्तेः \[ब्र.सू.3।2।38\] इति। यथेन्द्राद्याराधनतया प्रयोगेऽपि तत्रतत्र फलप्रदोऽहम्; न तथा मदाराधनत्वेऽन्यः फलप्रद इत्येवकारार्थः।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-9.24 I am 'the only Lord' - the meaning is that I alone am the bestower of rewards everywhere. How wonderful is this, that though devoting themselves to the same kind of action, on account of the difference in intention some partake of a very small reward with the likelihood of fall, while some others partake of a reward in the form of attainment of the Supreme Person which is unalloyed, limitless, and incomparable! Sri Krsna explains this:
+9.24 I am 'the only Lord' - the meaning is that I alone am the bestower of rewards everywhere.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रभु-शब्दस्यात्र
+
+> गतिर् भर्ता प्रभुः साक्षी \[9।18\]
+
+इत्यादिष्व् इव शास्तृत्वादि-विवक्षा-व्युदासाय योग्यम् अर्थम् आह -- **तत्र त्रे**ति।  
+सूत्रं च --
+
+> फलम् अत उपपत्तेः \[ब्र.सू.3।2।38\]
+
+इति।  
+यथेन्द्राद्याराधनतया प्रयोगे ऽपि तत्र तत्र फल-प्रदो ऽहं; न तथा मद्-आराधनत्वे ऽन्यः फल-प्रद इत्य् एवकारार्थः।
+</details>
+
+<details><summary>आदिदेवानन्दः - अग्रिम-श्लोक-प्रस्तावना</summary>
+
+How wonderful is this, that though devoting themselves to the same kind of action, on account of the difference in intention some partake of a very small reward with the likelihood of fall, while some others partake of a reward in the form of attainment of the Supreme Person which is unalloyed, limitless, and incomparable! Sri Krsna explains this:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 Verily am I the Enjoyer of all sacrifices, and the sole Lord. But they know Me not rightfully. Hence do they fall.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P56]] Sloka 9.24
+
+अतः  
+अतः त्रैविद्यात्रै  
+विद्यात्रै  
+विद्या इन्द्रादिशरीरस्य  
+इन्द्रादिशरीरस्य  
+इन्द्रादिशरीरस्य परमपुरुषस्य  
+परमपुरुषस्य  
+परमपुरुषस्य आराधनानि  
+आराधनानि  
+आराधनानि एतानि  
+एतानि  
+एतानि कर्माणि  
+कर्माणि  
+कर्माणि, , , , आराध्यः  
+आराध्यः  
+आराध्यः च स एव  
+एव  
+एव, , , , इति  
+इति  
+इति न जानन्ति  
+जानन्ति  
+जानन्ति, , , , तेतेतेते च  
+परिमितफलभागिनः  
+परिमितफलभागिनः च्यवनस्वभावाः  
+च्यवनस्वभावाः  
+च्यवनस्वभावाः च भवन्ति  
+भवन्ति  
+भवन्ति, , , , तद्  
+तद्  
+तद् आह  
+आह  
+आह -  
+
+So those wh So those who are established in mere karmas found in the three Vedas, do not know that all o are established in mere karmas found in the three Vedas, do not know that all these karmas are for worshipping Paramapurusha only who has Indra and other gods as HIS body and so HE only is the object of worship and so they get to experience limited enjoy body and so HE only is the object of worship and so they get to experience limited enjoyments ments and their nature becomes one of perishing. That is being told now.
+
+अहम्  
+अहम् हि  
+हि  
+हि सर्वयज्ञानाम्  
+सर्वयज्ञानाम्  
+सर्वयज्ञानाम् भोक्ता  
+भोक्ता  
+भोक्ता च प्रभुरेव  
+प्रभुरेव  
+प्रभुरेव च ।  
+न तुतुतुतु मामभिजानन्ति  
+मामभिजानन्ति  
+मामभिजानन्ति तत्त्वेनात᳠यवन्ति  
+तत्त्वेनात᳠यवन्ति  
+तत्त्वेनात᳠यवन्ति तेतेतेते ।।।।।।।। 24 ॥  
+24 ॥  
+सर्वयज्ञानां भोक्ता च प्रभुश्च  
+अहमेव हि I am only the भोक्तृ and bestower of fruits for all Yajnas. ते तु But  
+those who desire wealth मां तत्त्वेन न अभिजानन्ति do not know ME in the real sense. अत: ते च्यवन्ति  
+
+So they perish.
+
+प्रभुः  
+प्रभुः एव  
+एव  
+एव च - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र फलप्रदाता  
+फलप्रदाता  
+फलप्रदाता च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+प्रभुरेव  
+प्रभुरेव च means in all those instances I am only the bestower  
+
+means in all those instances I am only the bestower means in all those instances I am only the bestower of fruits. of fruits.
+
+Page 56 of 88
+
+[[P57]] अतः त्रैविद्या इन्द्रादिशरीरस्य परमपुरुषस्य आराधनानि एतानि कर्माणि, आराध्यः च स एव, इति न जानन्ति, ते च  
+परिमितफलभागिनः च्यवनस्वभावाः च भवन्ति, तद् आह -  
+सर्वयज्ञानाम् – Means all Yajnas performed keeping in mind Indra and other deities as objects of  
+
+worship.
+
+भोक्ता – By the word भोक्तृ it is indicated that HE is the आराध्य – one who is worshipped.  
+च्यवन्ति – Means it is known that they fall down from something. What is it from where they fall is  
+
+explained as the fruits obtained. The fruits obtained from such those respective karmas are
+
+impermanent. Those are indicated as यान्ति in the next sloka.  
+परिमित फलभागिन: - The fruits get exhausted because they are limited by space, time and by their  
+
+nature. So to the doubt that if Paramatman is only being worshipped, is it of no use worshipping Indra and others? Will one not get any benefit? Answer is worshipping Indra and others is also purposeful because whether one knows are not, Paramatman is the object of worship. Those who perform thus will also get fruits otherwise one would lose faith in Vedas itself. But if one performs the karmas with the proper knowledge they get aparimita phala and those who perform karmas without the knowledge that Paramatman only is being worshipped and HE is the one who gives the fruits, they get limited fruits based on the limited powers of those deities themselves. And such fruits will be impermanent because the deities themselves are impermanent.
+
+प्रभुः एव च - तत्र तत्र फलप्रदाता च अहम् एव इत्यर्थः – In the sloka गतिर्भर्ता प्रभुस्साक्षी (9-18), the meaning of  
+प्रभु: is शासिता one who commands or rules over. Here according to context it is तत्र तत्र फलप्रदाता.  
+This is established in the Brahma Sutra फलमत उपपत्ते: (ब्र. सू. 3-2-37). In Sribhashya bhashyakarar  
+says for this sutra – ‘स एव हि सर्वज्ञ: सर्वशक्ति: महोदार: यागदानहोमादिभि: उपासनेन च आराधित:  
+ऐहिकामुष्मिक भोगजातं स्वस्वरूपावाप्तिरूपम् अपवर्गं च दातुमीष्टे’. And in the sutra ‘पूर्वं तु बादरायण:  
+हेतुव्य  
+पदेशात्’ bhashyakarar quotes this sloka of Gita. So it is well established in Vedatna that  
+
+Paramapurusha only gives fruits for all karmas. It is seen in the world also that one can please the King directly or by making his assistants happy for some benefits and in either case the benefits come from King only. Like that whether one worships Paramapurusha directly or Page 57 of 88 [[P58]] through Agni and other deities, ultimately HE is the one worshipped and HE only bestows the fruits.
+
+Because the gods such as Indra and others also unite into Paramatman during प्राकृतप्रलय, if  
+
+paramatman being Antaryamin was not present, how can the fruits of karmas done now be
+
+obtained by the performer at some other time? This is told as आराध्य त्रिदश विलये अच्युत नित्यं न  
+तिष्ठसि यदि नाम त्वम् । कर्मणां कल्पितानां करोति कल्पान्तरेषु को निर्वेशम् ॥.  
+The अवधारण एव in प्रभुरेव च indicates that when rituals are performed thinking Indra and others  
+
+are the Gods, there also I am the bestower of fruits and when they are performed with proper knowledge, there is no one else to give the fruits except ME.
 </details>
 </details>
 
@@ -52,6 +209,17 @@ Verily am I the Enjoyer of all sacrifices, and the sole Lord. But they know Me n
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/24_ahaM_hi.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+कस्मात् ते अविधि-पूर्वकं यजन्ते इत्युच्यते यस्मात् --,  
+॥9.24॥ -- **अहं हि सर्वय-ज्ञानां** श्रौतानां स्मार्तानां च सर्वेषां यज्ञानां देवतात्मत्वेन **भोक्ता च प्रभुर् एव च।**  
+मत्स्वामिको हि यज्ञः; अधियज्ञो ऽहमेवात्र (गीता 8।4) इति हि उक्तम्।  
+तथा **न तु माम् अभिजानन्ति तत्त्वेन** यथावत्।  
+**अतश् च** अविधि-पूर्वकम् इष्ट्वा  
+याग-फलात् **च्यवन्ति** प्रच्यवन्ते **ते**॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 कस्मात् ते अविधिपूर्वकं यजन्ते इत्युच्यते यस्मात् --,  
@@ -96,56 +264,78 @@ their devotion to other deities. How;
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.24॥ ननु वस्वादित्येन्द्रादिज्ञानपूर्वकमेव तद्भक्तास्तद्याजिनो
-भवन्तीति कथमविधिपूर्वकं तेषां यजनमिति शङ्कते -- **कस्मादिति।**
-देवतान्तरयाजिनां यजनमविधिपूर्वकमित्यत्र हेत्वर्थत्वेन श्लोकमुत्थापयति --
-**उच्यत इति।** सर्वेषां द्विविधानां यज्ञानां वस्वादिदेवतात्वेनाहमेव
-भोक्ता स्वेनान्तर्यामिरूपेण प्रभुश्चाहमेवेति प्रसिद्धमेतदिति हिशब्दः।
-प्रभुरेव चेत्युक्तं विवृणोति -- **मत्स्वामिको हीति।** तत्र
-पूर्वाध्यायगतवाक्यं प्रमाणयति -- **अधियज्ञोऽहमिति।** तथापि
-देवतान्तरयाजिनां यजनमविधिपूर्वकमिति कुतः सिद्धं तत्राह -- **तथेति।**
+॥9.24॥ ननु वस्वादित्येन्द्रादि-ज्ञान-पूर्वकम् एव तद् भक्तास् तद् याजिनो
+भवन्तीति कथमविधि-पूर्वकं तेषां यजनम् इति शङ्कते -- **कस्माद् इति।**
+देवतान्तर-याजिनां यजनमविधि-पूर्वकमित्यत्र  
+हेत्वर्थत्वेन श्लोकम् उत्थापयति --
+**उच्यत इति।** सर्वेषां द्वि-विधानां यज्ञानां वस्वादि-देवतात्वेनाहम् एव
+भोक्ता स्वेनान्तर्यामि-रूपेण प्रभुश्चाहमेवेति प्रसिद्धम् एतद् इति हि शब्दः।
+प्रभुर् एव चेत्य्-उक्तं विवृणोति -- **मत्स्वामिको हीति।** तत्र
+पूर्वाध्याय-गत-वाक्यं प्रमाणयति -- **अधियज्ञोऽहमिति।** तथापि
+देवतान्तर-याजिनां यजनमविधि-पूर्वकम् इति कुतः सिद्धं तत्राह -- **तथेति।**
 ममैव यज्ञेषु भोक्तृत्वे प्रभुत्वे च सतीति यावत्।
-तयोर्भोक्तृप्रभ्वोर्भावस्तत्त्वं तेन भोक्तृत्वेन प्रभुत्वेन च मां
+तयोर् भोक्तृ-प्रभ्वोर्भावस्तत्त्वं  
+तेन भोक्तृत्वेन प्रभुत्वेन च मां
 यथावद्यतो न जानन्त्यतो भोक्तृत्वादिना
-ममाज्ञानान्मय्यनर्पितकर्माणश्चयवन्ते कर्मफलादित्याह -- **अतश्चेति।**
+ममाज्ञानान् मय्य्-अनर्पित-कर्माणश् चयवन्ते कर्म-फलाद् इत्याह -- **अतश् चेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥9.24॥ हि यतः सर्वयज्ञानामहमेव सर्वदेवतारूपेण भोक्ता प्रभुः फलदाता च।
-एवं सति ते मां प्रत्यगभिन्नं तत्त्वेन याथातथ्येन न जानन्ति अतश्च्यवन्ति
-ज्ञाननिष्ठामलब्ध्वा संसारगर्ते पतन्ति।
+॥9.24॥ हि यतः सर्व-यज्ञानाम् अहम् एव सर्व-देवता-रूपेण भोक्ता प्रभुः फलदाता च।
+एवं सति ते मां प्रत्यगभिन्नं तत्त्वेन  
+याथातथ्येन न जानन्ति अतश्च्यवन्ति
+ज्ञान-निष्ठाम् अलब्ध्वा संसारगर्ते पतन्ति।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥9.24॥ एतदेव स्फोरयति -- अहमिति। सर्वयज्ञानां श्रौतानां स्मार्तानां च
-देवतारुपेण भोक्तन्तर्यामिरुपेण फलप्रदातृरुपेण प्रभूरेव चाहं हि
-प्रसिद्धमेतत्। तथा चैतादृशं मा यतस्तत्त्वेन ये नाभिजानन्तिं
-अतोऽविथोपूर्वकमिष्ट्वा यागफलभोगान्ते च्यवन्ति ते मर्त्यलोकं विशन्ति।
+॥9.24॥ एतद् एव स्फोरयति -- अहम् इति।  
+सर्व-यज्ञानां श्रौतानां स्मार्तानां च
+देवता-रुपेण भोक्तन्तर्यामिरुपेण फल-प्रदातृ-रुपेण प्रभूर् एव चाहं हि
+प्रसिद्धम् एतत्।  
+तथा चैतादृशं मा यतस् तत्त्वेन ये नाभिजानन्तिं
+अतो ऽविथोपूर्वकम् इष्ट्वा याग-फल-भोगान् ते च्यवन्ति ते मर्त्य-लोकं विशन्ति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥9.24॥ अविधिपूर्वकत्वं विवृण्वन्फलप्रच्युतिममीषामाह -- अहं
-भगवान्वासुदेव एव सर्वेषां यज्ञानां श्रौतानां स्मार्तानां च
-तत्तद्देवतारूपेण भोक्ता च स्वेनान्तर्यामिरूपेण अधियज्ञत्वात्प्रभुश्च
-फलदाता चेति प्रसिद्धमेतत्। देवतान्तरयाजिनस्तु मामीदृशं तत्त्वेन
-भोक्तृत्वेन प्रभुत्वेन च भगवान्वासुदेव एव वस्वादिरूपेण यज्ञानां भोक्ता
-स्वेन रूपेण च फलदाता न तदन्योऽस्ति कश्चिदाराध्य इत्येवंरूपेण न जानन्ति।
-अतो मत्स्वरूपापरिज्ञानान्महतायासेनेष्ट्वापि
-मय्यर्पितकर्माणस्तत्तद्देवलोकं धूमादिमार्गेण गत्वा तद्भोगान्ते च्यवन्ति
-प्रच्यवन्ते। तद्भोगजनककर्मक्षयात्तद्देहादिवियुक्ताः पुनर्देहग्रहणाय
-मनुष्यलोकं प्रत्यावर्तन्ते। ये तु तत्तद्देवतासु भगवन्तमेव
+॥9.24॥ अविधि-पूर्वकत्वं विवृण्वन्फल-प्रच्युतिममीषाम् आह -- अहं
+भगवान् वासुदेव एव सर्वेषां यज्ञानां श्रौतानां स्मार्तानां च
+तत् तद् देवता-रूपेण भोक्ता च स्वेनान्तर्यामि-रूपेण अधियज्ञत्वात् प्रभुश् च
+फल-दाता चेति प्रसिद्धम् एतत्।  
+देवतान्तर-याजिनस्तु मामीदृशं तत्त्वेन
+भोक्तृत्वेन प्रभुत्वेन च भगवान् वासुदेव एव वस्वादि-रूपेण यज्ञानां भोक्ता
+स्वेन रूपेण च फल-दाता न तद् अन्यो ऽस्ति कश्चिद् आराध्य इत्य्-एवं-रूपेण न जानन्ति।
+अतो मत्स्वरूपा-परिज्ञानान् महतायासेनेष्ट्वापि
+मय्यर्पितकर्माणस् तत् तद् देव-लोकं धूमादि-मार्गेण गत्वा तद् भोगान् ते च्यवन्ति
+प्रच्यवन्ते।  
+तद् भोग-जनक-कर्म-क्षयात् तद् देहादि-वियुक्ताः पुनर्-देह-ग्रहणाय
+मनुष्य-लोकं प्रत्यावर्तन्ते।  
+ये तु तत् तद् देवतासु भगवन्तम् एव
 सर्वान्तर्यामिणं पश्यन्तो यजन्ते ते
-भगवदर्पितकर्माणस्तद्विद्यासहितकर्मवशादर्चिरादिमार्गेण ब्रह्मलोकं गत्वा
-तत्रोत्पन्नसम्यग्दर्शनास्तद्भोगान्ते मुच्यन्त इति विवेकः।
+भगवद्-अर्पित-कर्माणस् तद् विद्या-सहित-कर्म-वशाद् अर्चिरादिमार्गेण ब्रह्म-लोकं गत्वा
+तत्रोत्पन्न-सम्यग्-दर्शनास् तद् भोगान्ते मुच्य्-अन्त इति विवेकः।
 </details>
-
 
 <details><summary>रामरायः - २४</summary>
 
-अहमिति। देवतात्वेनेति। इन्द्रादिदेवतारूपत्वेनेत्यर्थः। यज्ञेषु हविर्भागभोक्तारो ये इन्द्रादित्यशङ्करादयो देवास्ते सर्वे मयीश्वरे स्वात्मनि कल्पिता इति मदात्मका एव। इन्द्रादिदेवताशरीरावच्छिन्नचैतन्यस्येश्वरत्वाद् इन्द्रादीनामीश्वरात्मकत्वमिति वा। अहं स्वामी प्रभुर्यस्य स मत्स्वामिकः। मम विष्णोरधियज्ञत्वाद् यज्ञस्याहं प्रभुरित्याह— अधियज्ञ इति। यथावदिति। एक एवेश्वर इन्द्रादि- सर्वदेवतात्मकः सर्वयज्ञात्मकः सर्वयज्ञप्रभुरित्यादिरूपेणेत्यर्थः। च्यवन्ति भ्रश्यन्ति। कस्मादपादानादित्यत आह— यागफलादिति। ज्ञानादिलक्षणादिति भावः। न तु स्वर्गादिलक्षणात् , तस्य तेषामवश्यम्भावित्वस्य वक्ष्यमाणत्वात्। ये तु ज्ञानिनः सर्वात्मकमीश्वरं ज्ञात्वा यत्किञ्चिदपि फलमनभिसन्धाय केवलं यज्ञादिकर्म कुर्वन्ति, ते ज्ञानप्राप्तिद्वारा मोक्षं लभन्ते, न त्वज्ञा इति भावः॥२४॥
+अहम् इति।  
+देवतात्वेनेति।  
+इन्द्रादि-देवता-रूपत्वेनेत्य् अर्थः।  
+यज्ञेषु हविर्भाग-भोक्तारो ये इन्द्रादित्य-शङ्करादयो देवास्ते सर्वे मयीश्वरे स्वात्मनि कल्पिता इति मदात्मका एव।  
+इन्द्रादि-देवताशरीरावच्छिन्न-चैतन्यस्येश्वरत्वाद् इन्द्रादीनामीश्वरात्मकत्वम् इति वा।  
+अहं स्वामी प्रभुर् यस्य स मत्स्वामिकः।  
+मम विष्णोर् अधियज्ञत्वाद् यज्ञस्याहं प्रभुरित्याह— अधियज्ञ इति।  
+यथावद् इति।  
+एक एवेश्वर इन्द्रादि- सर्व-देवतात्मकः सर्व-यज्ञात्मकः सर्व-यज्ञ-प्रभुर् इत्यादि-रूपेणेत्यर्थः।  
+च्यवन्ति भ्रश्यन्ति।  
+कस्माद् अपादानादित्यत आह— याग-फलाद् इति।  
+ज्ञानादि-लक्षणाद् इति भावः।  
+न तु स्वर्गादि-लक्षणात् , तस्य तेषामवश्यम्-भावित्वस्य वक्ष्यमाणत्वात्।  
+ये तु ज्ञानिनः सर्वात्मकमीश्वरं ज्ञात्वा  
+यत् किञ्चिद् अपि फलम् अनभिसन्धाय  
+केवलं यज्ञादि-कर्म कुर्वन्ति, ते ज्ञान-प्राप्ति-द्वारा मोक्षं लभन्ते, न त्वज्ञा इति भावः॥२४॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -155,14 +345,36 @@ I am indeed the Enjoyer, as also the Lord, of all sacrifices; but they do not kn
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-अहमिति । हिर्निरुक्तश्रुतिप्रसिद्धिद्योतनार्थः । यद्यपि सर्वयज्ञानां श्रौतानां स्मार्तानां च सर्वेषां यज्ञानामिन्द्रादिदेवतारूपेणाहमेव भोक्ता च प्रभुर्नेता चास्मि, तथैव तेपि भोक्तारं प्रभुं च मां जानन्ति तथापि तत्त्वेन नतु जानन्ति ‘ब्रह्मार्पणं ब्रह्म हविः’ ‘सर्वं खल्विदं ब्रह्म’ इत्यादिश्रुत्युक्तप्रकारेण मदुक्तरीत्या च यज्ञो यज्ञभोक्ता यज्ञनेता च यजमानो याजकाश्चरुपुरोडाशादि चैतत्सर्वं ब्रह्मैव न ततोऽन्यत्किंचिदप्यस्तीति तत्त्वेन याथात्म्येन यथाभूतस्वरूपेण मां ब्रह्म न जानन्त्यतो मत्तत्त्वाज्ञानादेव ते देवतायाजकाश्च्यवन्ति च्यवन्ते परमपुरुषार्थाद्भ्रश्यन्ति । कदापि न मुक्तिं विन्दन्तीत्यर्थः ।  
-तर्हि तेषां का वा गतिरित्याकाङ्क्षायां मुख्यफलाभावेऽपि तत्तद्देवतोपासनानुरूपं फलं भवतीत्याह—
+अहम् इति ।  
+हिर्निरुक्त-श्रुति-प्रसिद्धिद्योतनार्थः ।  
+यद्यपि सर्व-यज्ञानां श्रौतानां स्मार्तानां च सर्वेषां यज्ञानाम्  
+इन्द्रादि-देवता-रूपेणाहम् एव भोक्ता च प्रभुर् नेता चास्मि, तथैव तेपि भोक्तारं प्रभुं च मां जानन्ति  
+तथापि तत्त्वेन न तु जानन्ति ऽब्रह्मार्पणं ब्रह्म  
+हविःऽ ऽसर्वं खल्व् इदं ब्रह्मऽ इत्यादि-श्रुत्युक्त-प्रकारेण मद्-उक्त-रीत्या च यज्ञो यज्ञ-भोक्ता यज्ञनेता च यजमानो याजकाश् चरु-पुरोडाशादि चैतत्सर्वं ब्रह्मैव  
+न ततो ऽन्यत्किंचिद् अप्य् अस्तीति तत्त्वेन याथात्म्येन यथा-भूत-स्वरूपेण मां ब्रह्म न जानन्त्यतो  
+मत्तत्त्वाज्ञानाद् एव ते देवतायाजकाश्च्यवन्ति च्यवन्ते परम-पुरुषार्थाद् भ्रश्यन्ति ।  
+कदापि न मुक्तिं विन्दन्तीत्यर्थः ।  
+तर्हि तेषां का वा गतिर् इत्य् आकाङ्क्षायां मुख्य-फलाभावे ऽपि तत् तद् देवतोपासनानुरूपं फलं भवतीत्याह—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-अहमिति । हि यस्मात् श्रौतस्मार्तविहितानां सर्वेषां यज्ञानां तत्तद्देवतारूपेणाहमेव भोक्ता तत्तद्देवताऽन्तर्यामिरूपेण प्रभवामीति प्रसिद्ध्या प्रभुः स्वामी । चकारद्वयतो भगवदतिरिक्तभोक्तृप्रभवाभावो द्योत्यते । ‘अधियज्ञो ऽहमेवात्र’ इत्युक्तत्वात् । मत्स्वामिको हि यज्ञः भिन्नदेवतायाजिनां यजनस्याविधिपूर्वकत्वं कुत इति तत्राह—न त्विति । तुशब्दो ऽविधिपूर्वकयजनद्योतकः । यतो भिन्नदेवतायाजिनस्तयोः भोक्तृप्रभ्वोर्भावस्तत्त्वं तेन तत्त्वेन यज्ञभोक्तृत्वेन सर्वप्रभुत्वेन च सर्वप्रत्यगभिन्नब्रह्मरूपं मां यथावन्नाभिजानन्ति । मदितरदेवतानिष्ठभोक्तृत्वादेः मदज्ञानप्रभवत्वात् । अतः तस्माद्धेतोरितरदेवतायाजिनो मद्रूपज्ञानात् च्यवन्ति । मय्यनर्पितकर्मफलत्वात् कर्मफलादपि च्यवन्ति, तद्भोगक्षये पुनरावर्तन्त इत्यर्थः ।  
-त्वद्भिन्नदेवतायाजिनां त्वद्भाववैकल्येन त्वत्तः कर्मफलादपि च्युतिदर्शनादन्यदेवतायजनमकिंचित्करमित्याशङ्क्य मद्रूपावस्थानलक्षणमोक्षाभावे ऽप्यनित्यकर्मफलस्यावश्यंभावात् नाकिंचित्करतेत्याह—
+अहम् इति ।  
+हि यस्मात् श्रौतस्मार्त-विहितानां सर्वेषां यज्ञानां तत् तद् देवता-रूपेणाहम् एव भोक्ता  
+तत् तद् देवताऽन्तर्यामि-रूपेण प्रभवामीति प्रसिद्ध्या प्रभुः स्वामी ।  
+चकार-द्वयतो भगवद्-अतिरिक्त-भोक्तृ-प्रभवाभावो द्योत्यते ।  
+‘अधियज्ञो ऽहमेवात्र’ इत्य् उक्तत्वात् ।  
+मत्स्वामिको हि यज्ञः भिन्न-देवता-याजिनां यजनस्याविधि-पूर्वकत्वं कुत इति तत्राह—न त्विति ।  
+तु शब्दो ऽविधिपूर्वक-यजनद्योतकः ।  
+यतो भिन्न-देवता-याजिनस् तयोः भोक्तृ-प्रभ्वोर्भावस् तत्त्वं  
+तेन तत्त्वेन यज्ञ-भोक्तृत्वेन सर्व-प्रभुत्वेन च सर्व-प्रत्यगभिन्न–ब्रह्म-रूपं मां यथावन्नाभिजानन्ति ।  
+मद्-इतर-देवतानिष्ठ-भोक्तृत्वादेः मद्-अज्ञान-प्रभवत्वात् ।  
+अतः तस्माद्धेतोरितर-देवता-याजिनो मद्-रूप-ज्ञानात् च्यवन्ति ।  
+मय्य्-अनर्पित-कर्म-फलत्वात् कर्म-फलाद् अपि च्यवन्ति,  
+तद् भोग-क्षये पुनर्-आवर्तन्त इत्य् अर्थः ।  
+त्वद्-भिन्न-देवता-याजिनां त्वद्-भाव-वैकल्येन त्वत्तः कर्म-फलाद् अपि च्युति-दर्शनाद् अन्य-देवता-यजनम्  
+अकिंचित्करमित्याशङ्क्य मद्-रूपावस्थान-लक्षण-मोक्षाभावे ऽप्यनित्य-कर्म-फलस्यावश्यंभावात् नाकिंचित्करतेत्याह—
+</details>
 </details>
 </details>
 
@@ -460,3 +672,19 @@ For I am the enjoyer as well as the lord of all sacrifices. But they know me not
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P124]] SLOKAM 24  
+अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च।  
+न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते॥  
+aham hi sarvayajnAnAm bhoktA ca prabhu: eva ca ।  
+na tu mAm abhijAnanti tattvena ata: cyavanti te ॥  
+Meaning:  
+
+I am the Lord of all sacrifices and the enjoyer. But they do not know this and they slip from the final stage.
+
+Comments: Even those who worship other deities, which includes those who do sacrifices to please Indra etc., actually worship only the Supreme Self, because He is the power behind them. So, provided they worship their ishTasdevata with faith, through them the Lord gives results. KrshNa says that He is the sacrifice, sacrificed and the sacrificer, without knowing which, the people who worship others fall back into samsAra.
+
+Those who worship other deities desiring for particular results will get only those result provided their faith is true. Even though the Lord only gives those results they will not get the final result of moksha which His devotees get and hence KrshNa says that they swerve from the final goal.
+</details>

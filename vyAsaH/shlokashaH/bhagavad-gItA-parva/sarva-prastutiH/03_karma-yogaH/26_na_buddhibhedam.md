@@ -16,9 +16,11 @@ title = "26 न बुद्धिभेदम्"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/03_karma-yogaH/26_na_buddhibhedam.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम्।  
 जोषयेत्सर्वकर्माणि विद्वान् युक्तः समाचरन्॥3.26॥
+</details>
 </details>
 
 </div>
@@ -26,15 +28,14 @@ title = "26 न बुद्धिभेदम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/03_karma-yogaH/26_na_buddhibhedam.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥3.26॥**अज्ञानाम्** आत्मन्य् अकृत्स्न-वित्तया  
-
+॥3.26॥ **अज्ञानाम्** आत्मन्य् अकृत्स्न-वित्तया  
 ज्ञान-योगोपादानाशक्तानां मुमुक्षूणां  
 **कर्म-सङ्गिनाम्**  
+अनादि-कर्म-वासनया कर्मण्य् एव नियतत्वेन कर्म-योगाधिकारिणां  
 
-अनादि-कर्म-वासनया कर्मणि +एव नियतत्वेन कर्म-योगाधिकारिणां  
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.26॥
@@ -42,19 +43,25 @@ title = "26 न बुद्धिभेदम्"
 कर्म-वासना उत्तरोत्तर-पुण्य-पापारम्भक-- पूर्व-पूर्व-पुण्य-पापांश-विशेषः,  
 उत्तरोत्तर-शरीर-प्रेरण-समर्थ-- स्मृति-हेतुः,  
 पूर्वपूर्व-शरीर-प्रेरणानुभव-विशेष-- जनित-संस्कारो वा  
-वादित्र-वादनादि-संस्कारवत्।+++(5)+++  
+वादित्र-वादनादि-संस्कारवत्।+++(5)+++
 </details>
-
+</details>
 
 > "कर्मयोगाद् अन्यथा ऽऽत्मावलोकनम् अस्ति" 
 
 इति **न बुद्धिभेदं जनयेत्।**  
 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Do not bewilder the minds of ignorant aspirants by saying that there is, besides Karma Yoga, another way to the vision of the self. They cannot practise Jnana Yoga on account of their incomplete knowledge of the self, and attachment to action. They are alified for Karma Yoga because of their being fit only for activity on account of the subtle impressions of their beginningless Karma.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 बुद्धि-भेदो बुद्धेर् अन्यथाकरणं, तच् च प्रकृत-विषयं दर्शयति — कर्म-योगाद् अन्यद् इत्य् आदिना।
 </details>
-
+</details>
 
 किं तर्हि?  
 आत्मनि कृत्स्न-वित्तया ज्ञान-योगशक्तो ऽपि  
@@ -64,6 +71,12 @@ title = "26 न बुद्धिभेदम्"
 
 इति बुद्ध्या **युक्तः**  
 
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+What then follows from this; It is this: Even though one is alified for Jnana Yoga because of the complete knowledge of the self, one should do work, holding the view as said previously, that Karma Yoga by itself without Jnana Yoga is an independent means for the vision of the self.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "युक्तः" इत्यनेन  
@@ -72,9 +85,16 @@ title = "26 न बुद्धिभेदम्"
 प्राग्-उक्त-निरपेक्षत्व-बुद्धि-योगो विवक्षित इति  
 "बुद्ध्या युक्तः" इत्य् उक्तम्।
 </details>
+</details>
 
-कर्म एव **आचरन्**  
+कर्मैव **आचरन्**  
 सर्व-कर्मस्व् अ-कृत्स्न-विदां प्रीतिं जनयेत्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+He should thus generate love for all types of activity among those who do not know the complete truth.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -83,16 +103,12 @@ title = "26 न बुद्धिभेदम्"
 कर्म-सङ्गिनः पुरुषान्  
 सर्व-कर्माणि जोषयेद् इत्य् अन्वयः॥
 </details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-3.26 Do not bewilder the minds of ignorant aspirants by saying that there is, besides Karma Yoga, another way to the vision of the self. They cannot practise Jnana Yoga on account of their incomplete knowledge of the self, and attachment to action. They are alified for Karma Yoga because of their being fit only for activity on account of the subtle impressions of their beginningless Karma. What then follows from this; It is this: Even though one is alified for Jnana Yoga because of the complete knowledge of the self, one should do work, holding the view as said previously, that Karma Yoga by itself without Jnana Yoga is an independent means for the vision of the self. He should thus generate love for all types of activity among those who do not know the complete truth. Sri Krsna declares (in the verses 27 to 30) the way in which the self is to be contemplated on as not being an agent as reired by Karma Yoga, after demonstrating the difference between the enlightened and unenlightened among those practising Karma Yoga.
+Sri Krsna declares (in the verses 27 to 30) the way in which the self is to be contemplated on as not being an agent as reired by Karma Yoga, after demonstrating the difference between the enlightened and unenlightened among those practising Karma Yoga.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -106,6 +122,16 @@ title = "26 न बुद्धिभेदम्"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/03_karma-yogaH/26_na_buddhibhedam.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥3.26॥ बुद्धेर् भेदः **बुद्धि-भेदः** मया इदं कर्तव्यं भोक्तव्यं चास्य कर्मणः फलम् इति निश्चय-रूपाया  
+बुद्धेः भेदनं चालनं बुद्धि-भेदः तं न **जनयेत्** न उत्पादयेत् **अज्ञानाम्** अविवेकिनां **कर्म-सङ्गिनां** कर्मणि आसक्तानां आसङ्गवताम्।  
+किं नु कुर्यात् **जोषयेत्** कारयेत् **सर्व-कर्माणि विद्वान्** स्वयं  
+तद् एव अविदुषां कर्म **युक्तः** अभियुक्तः **समाचरन्**॥  
+अविद्वानज्ञः कथं कर्मसु सज्जते इत्याह
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥3.26॥ बुद्धेर्भेदः **बुद्धिभेदः** मया इदं कर्तव्यं भोक्तव्यं चास्य कर्मणः फलम् इति निश्चयरूपाया बुद्धेः भेदनं चालनं बुद्धिभेदः तं न **जनयेत्** न उत्पादयेत् **अज्ञानाम्** अविवेकिनां **कर्मसङ्गिनां** कर्मणि आसक्तानां आसङ्गवताम्। किं नु कुर्यात् **जोषयेत्** कारयेत् **सर्वकर्माणि विद्वान्** स्वयं तदेव अविदुषां कर्म **युक्तः** अभियुक्तः **समाचरन्**॥ अविद्वानज्ञः कथं कर्मसु सज्जते इत्याह
@@ -139,48 +165,68 @@ be come attached to actions; In reply the Lord says:
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.26॥ वृत्तमनूद्योत्तरश्लोकमवतारयति **एवमिति।** कर्तव्यं कर्मेति शेषः।
-पूर्वार्धमेवं व्याख्यायोत्तरार्धं प्रश्नपूर्वकमवतार्य व्याचष्टे **किंतु
-कुर्यादिति।** सर्वकर्माणि कारयेत्तेषु प्रीतिं कुर्वन्निति शेषः। कथं
-कारयेदित्याकाङ्क्षायामाह **तदेवेति।**
+॥3.26॥ वृत्तम् अनूद्योत्तर-श्लोकमवतारयति **एवम् इति।** कर्तव्यं कर्मेति शेषः।
+पूर्वार्धम् एवं व्याख्यायोत्तरार्धं प्रश्न-पूर्वकमवतार्य व्याचष्टे **किंतु
+कुर्याद् इति।** सर्व-कर्माणि कारयेत्तेषु प्रीतिं कुर्वन्निति शेषः।  
+कथं
+कारयेदित्याकाङ्क्षायाम् आह **तदेवेति।**
 </details>
 
 <details><summary>नीलकण्ठः</summary>
 
-॥3.26॥ विद्वान् अज्ञानां कर्मस्वासक्तानां बुद्धिभेदं बुद्धेश्चालनं न
-जनयेन्नोत्पादयेत् किंतु तान्सर्वाणि कर्माणि जोषयेत्सेवयेत्। कथम्। युक्त
+॥3.26॥ विद्वान् अज्ञानां कर्मस्वासक्तानां बुद्धि-भेदं बुद्धेश् चालनं न
+जनयेन्नोत्पादयेत् किंतु तान्सर्वाणि कर्माणि जोषयेत्सेवयेत्।  
+कथम्।  
+युक्त
 आदृतो भूत्वा समाचरन्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥3.26॥ लोकसंग्रह चिकीर्षोस्तत्त्वविद इदमुपदिश्यते **नेति।**
-अज्ञानामतएव कर्मसङ्गिनां फलार्थं कर्मण्यासक्तानां इदं कर्म भयावश्यं
-कर्तव्यं तत्फलं च भोक्तव्यमिति निश्चितरुपाया बुद्धेर्भेदनं चालनं न
-कर्मणेत्याद्युपदेशेन नोत्पादयेत्। किंतु विद्वान्युक्तः समाहितः
-सन्नविदुषां कर्म स्वयं समाचरन्सर्वकर्माणि जोषयेत्कारयेत्। अन्यथा कर्मसु
-तेषां श्रद्धापगमे चित्तशुद्य्धभावज्ज्ञानाप्राप्त्योभयभ्रष्टत्वं स्यादिति
+॥3.26॥ लोक-संग्रह चिकीर्षोस् तत्त्व-विद इदम् उपदिश्यते **नेति।**
+अज्ञानाम् अतएव कर्म-सङ्गिनां फलार्थं कर्मण्यासक्तानां इदं कर्म भयावश्यं
+कर्तव्यं तत्फलं च भोक्तव्यम् इति निश्चितर्-उपाया बुद्धेर् भेदनं चालनं न
+कर्मणेत्याद्य्-उपदेशेन नोत्पादयेत्।  
+किंतु विद्वान्युक्तः समाहितः
+सन्नविदुषां कर्म स्वयं समाचरन्सर्व-कर्माणि जोषयेत्कारयेत्।  
+अन्यथा कर्मसु
+तेषां श्रद्धापगमे चित्तशुद्य्धभावज्ज्ञानाप्राप्त्योभय-भ्रष्टत्वं स्याद् इति
 भावः।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥3.26॥ ननु कर्मानुष्ठानेनैव लोकसंग्रहः कर्तव्यो नतु
-तत्त्वज्ञानोपदेशेनेति को हेतुरत आह अज्ञानामविवेकिनां कर्तृत्वाभिमानेन
-फलाभिसंधिना च कर्मसङ्गिनां कर्मण्यभिनिविष्टानां या बुद्धिरहमेतत्कर्म
-करिष्ये एतत्फलं च भोक्ष्य इति तस्या भेदं विचालनं अकर्त्रात्मोपदेशेन न
-कुर्यात् किंतु युक्तोऽवहितः सन् विद्वान् लोकसंग्रहं चिकीर्षुः
-अविद्वदधिकारिकाणि सर्वकर्माणि समाचरन् तेषां श्रद्धामुत्पाद्य जोषयेत्
-प्रीत्या सेवयेत्। अनधिकारिणामुपदेशेनं बुद्धिविचालने कृते कर्मसु
-श्रद्धानिवृत्तेर्ज्ञानस्य चानुत्पत्तेरुभयभ्रष्टत्वं स्यात्।
-तथाचोक्तंअज्ञस्यार्धप्रबुद्धस्य सर्वं ब्रह्मेति यो वदेत्। महानिरयजालेषु
-स तेन विनियोजितः॥ इति।
+॥3.26॥ ननु कर्मानुष्ठानेनैव लोक-संग्रहः कर्तव्यो न तु
+तत्त्व-ज्ञानोपदेशेनेति को हेतु-रत आह अज्ञानामविवेकिनां कर्तृत्वाभिमानेन
+फलाभिसंधिना च कर्म-सङ्गिनां कर्मण्य् अभिनिविष्टानां या बुद्धिर् अहम् एतत् कर्म
+करिष्ये एतत् फलं च भोक्ष्य इति तस्या भेदं विचालनं अकर्त्रात्मोपदेशेन न
+कुर्यात् किंतु युक्तो ऽवहितः सन् विद्वान् लोक-संग्रहं चिकीर्षुः
+अविद्वद् अधिकारिकाणि सर्व-कर्माणि समाचरन् तेषां श्रद्धाम् उत्पाद्य जोषयेत्
+प्रीत्या सेवयेत्।  
+अनधिकारिणामुपदेशेनं बुद्धि-विचालने कृते कर्मसु
+श्रद्धानिवृत्तेर् ज्ञानस्य चानुत्पत्तेर् उभय-भ्रष्टत्वं स्यात्।
+तथाचोक्तंअज्ञस्यार्ध-प्रबुद्धस्य सर्वं ब्रह्मेति यो वदेत्।  
+महा-निरय-जालेषु
+स तेन विनियोजितः॥  
+इति।
 </details>
-
 
 <details><summary>रामरायः - २६</summary>
 
-नेति। विद्वान् कर्मसङ्गिनामज्ञानां बुद्धिभेदं न जनयेत् ; विद्वान् युक्तःसमाचरन् सन् सर्वकर्माणि जोषयेत्। एवमिति। एवं लोकसङ्ग्रहचिकीर्षोर्मम आत्मविदोऽन्यस्य वा लोकसङ्ग्रहं मुक्त्वा कर्तव्यं नास्ति। तस्माल्लोकसङ्ग्रहेतरप्रयोजनाभावात् ते तुभ्यमिदम् उपदिश्यते मयेति शेषः। अज्ञस्य बुद्धिं दर्शयति — कर्तव्यमित्यादिना। जोषयेदिति। जुषी प्रीतिसेवनयोरिति धातोः सेवनार्थकाज्जुषतेः हेतुमति णिच्। युक्तः चित्तसमाधानरूपयोगशाली। आदावेव पुंसां ज्ञानयोगेऽधिकाराभावात् कर्मसु प्रवृत्तिरुपपद्यते। विदुषा कर्मसु निन्दितेषु तु अज्ञाः कर्मभ्यो निवर्तन्ते स्वयम्। न तु ज्ञानयोगे प्रवर्तितुं क्षमन्ते। अत उभयभ्रष्टा भवन्ति। तस्मात् कर्मनिन्दादिना नाज्ञानां बुद्धिं भ्रंशयेद् विद्वानित्यर्थः॥२६॥
+नेति।  
+विद्वान् कर्म-सङ्गिनाम् अज्ञानां बुद्धि-भेदं न जनयेत् ; विद्वान् युक्तः-समाचरन् सन् सर्व-कर्माणि जोषयेत्।  
+एवम् इति।  
+एवं लोक-सङ्ग्रह-चिकीर्षोर् मम आत्म-विदो ऽन्यस्य वा लोक-सङ्ग्रहं मुक्त्वा कर्तव्यं नास्ति।  
+तस्माल्लोकसङ्ग्र-हेतर-प्रयोजनाभावात् ते तुभ्यम् इदम् उपदिश्यते मयेति शेषः।  
+अज्ञस्य बुद्धिं दर्शयति — कर्तव्यमित्यादिना।  
+जोषयेद् इति।  
+जुषी प्रीति-सेवनयोर् इति धातोः सेवनार्थकाज्जुषतेः हेतुमति णिच्।  
+युक्तः चित्त-समाधान-रूप–योग-शाली।  
+आदावेव पुंसां ज्ञान-योगे ऽधिकाराभावात् कर्मसु प्रवृत्तिर् उपपद्यते।  
+विदुषा कर्मसु निन्दितेषु तु अज्ञाः कर्मभ्यो निवर्तन्ते स्वयम्।  
+न तु ज्ञान-योगे प्रवर्तितुं क्षमन्ते।  
+अत उभय-भ्रष्टा भवन्ति।  
+तस्मात् कर्म-निन्दादिना नाज्ञानां बुद्धिं भ्रंशयेद् विद्वानित्यर्थः॥२६॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -190,14 +236,33 @@ Let no wise man cause unsettlement in the minds of the ignorant who are attached
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-किंच न बुद्धिभेदमिति । विद्वान् ब्रह्मवित्स्वयं युक्त आत्मनो देहादितादात्म्याभावदर्शनयोगनिष्ठो भूत्वा समाचरन् कालोचितं कर्म कुर्वन् कर्मसङ्गिनां कर्मासक्तानाम् । फलापेक्षया नियमेन कर्म कुर्वतामित्यर्थः । यद्वा देहेन्द्रियादिभिरेव क्रियमाणेषु कर्मस्वहं कर्ता भोक्तेत्यभिमानः सङ्गः स येषां तेषां कर्मसङ्गिनामत्तत्त्वविदां मूढानां स्वयं पण्डितत्वाभिमानेन बुद्धिभेदं ‘ज्योतिष्टोमेन स्वर्गकामः’ इतिवचनाज्ज्योतिष्टोमं कृत्वा स्वर्गफलं भोक्ष्य इत्यादिविषया या कामना बुद्धिस्तस्या भेदं चालनं न जनयेत् । न कर्माणि कामनया कर्तव्यानीति वा, स्वर्गादि फलमस्रदिति वा, कर्मादिसर्वं मिथ्येति वा, तेषां बुद्धेर्वैकल्यं न संपादयेत् , किंतु ‘अक्षय्यं ह वै चातुर्मास्ययाजिनः’ इति, ‘पश्यति पुत्रं पश्यति पौत्रम्’ इति, ‘तस्माद्धर्मं परमं वदन्ति’ इत्यादिना च सर्वाणि कर्माणि वैदिकानि जोषयेत् प्रीणयेत् । कर्मफलस्तुत्या कर्माणि कर्तुमिच्छामेव संपादयेदित्यर्थः ।  
-मूढानामेव कर्म नतु पण्डितानामिति सूचयितुमज्ञानां कर्मसङ्गिनामित्युक्तम्, कर्मसङ्गिनामिति यदुक्तं तदेव विस्पष्टयति—
+किंच न बुद्धि-भेदम् इति ।  
+विद्वान् ब्रह्म-वित् स्वयं युक्त आत्मनो देहादितादात्म्याभाव-दर्शन-योगनिष्ठो भूत्वा  
+समाचरन् कालोचितं कर्म कुर्वन् कर्म-सङ्गिनां कर्मासक्तानाम् ।  
+फलापेक्षया नियमेन कर्म कुर्वताम् इत्यर्थः ।  
+यद् वा देहेन्द्रियादिभिर् एव क्रियमाणेषु कर्मस्वहं कर्ता भोक्तेत्यभिमानः सङ्गः स येषां तेषां कर्म-सङ्गिनामत्तत्त्व-विदां मूढानां स्वयं पण्डितत्वाभिमानेन बुद्धि-भेदं ‘ज्योतिष्टोमेन स्वर्ग-कामः’ इति वचनाज्ज्योतिष्टोमं कृत्वा  
+स्वर्ग-फलं भोक्ष्य इत्यादि-विषया या कामना बुद्धिस् तस्या भेदं चालनं न जनयेत् ।  
+न कर्माणि कामनया कर्तव्यानीति वा, स्वर्गादि फलम् अस्रदिति वा, कर्मादिसर्वं मिथ्येति वा, तेषां बुद्धेर् वैकल्यं न संपादयेत् , किंतु ‘अक्षय्यं ह वै चातुर्मास्य-याजिनः’  
+इति, ‘पश्यति पुत्रं पश्यति पौत्रम्’ इति, ‘तस्माद् धर्मं परमं वदन्ति’ इत्य्-आदिना च सर्वाणि कर्माणि वैदिकानि जोषयेत् प्रीणयेत् ।  
+कर्मफलस्तुत्या कर्माणि कर्तुम् इच्छाम् एव संपादयेद् इत्यर्थः ।  
+मूढानाम् एव कर्म न तु पण्डितानाम् इति सूचयितुमज्ञानां कर्म-सङ्गिनाम्  
+इत्य् उक्तम्, कर्म-सङ्गिनाम् इति यद् उक्तं तद् एव विस्पष्टयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-नेति । श्रुताध्ययनसंपन्नैः अस्माभिः कर्तव्यं कर्म भोक्तव्यं तत्फलमिति कर्मतत्फलानुषङ्गिनां कर्मब्रह्मयाथात्म्याज्ञानां कर्मतत्फलविषयकबुद्धिभेदं कर्मविषयकश्रद्धाचालनं विद्वान् ज्ञानी कर्मब्रह्मयाथात्म्योपदेशतो न जनयेत् ; यदि तेषु कृपा स्यात् तदा कर्मब्रह्मयाथात्म्योपदेशं विना स्वयं निष्कामकर्मणि युक्तो भूत्वा तत्र दृढाभिनिवेशवानिव कर्माणि समाचरन् सन् अज्ञजनैरीश्वराराधनलक्षणनिष्कामकर्मनिष्ठोपदेशतः चित्तशुद्धिपर्यवसायीनि सर्वकर्माणि जोषयेत्कारयेदित्यर्थः । अन्यथा चेत् स्वयं कृतार्थत्वबुद्ध्या विद्वान् नित्यादिकर्माकुर्वन् कर्मब्रह्मतत्त्वज्ञानखड्गतो ऽज्ञजनबुद्धिभेदनात् तेषामनन्तकोटिजन्मरूढमूला ऽपि कर्मश्रद्धा निवर्तते । विदुषा केवलकृपयोपदिष्टं ज्ञानमपि चित्तशुद्ध्यभावात् यथावन्नोदेति ; तस्मादुभयभ्रंशः स्यादिति मत्वा स्वस्य कर्तव्याभावे ऽपि तदनुकम्पया स्वयं कुर्वन् तैरपि यथावत्कारयेदिति भावः ।  
-अविदुषेव विदुषा ऽपि कर्म कर्तव्यं चेत्तयोः को विशेष इत्यत आह—प्रकृतेरिति द्वाभ्याम् ।
+नेति ।  
+श्रुताध्ययन-संपन्नैः अस्माभिः कर्तव्यं कर्म भोक्तव्यं  
+तत् फलम् इति कर्म तत्-फलानुषङ्गिनां कर्म-ब्रह्म-याथात्म्याज्ञानां कर्म तत्-फल-विषयक-बुद्धि-भेदं कर्म-विषयकश्रद्धा-चालनं विद्वान् ज्ञानी कर्म-ब्रह्मयाथात्म्योपदेशतो न जनयेत् ; यदि तेषु कृपा स्यात् तदा कर्म-ब्रह्म-याथात्म्योपदेशं विना स्वयं निष्काम-कर्मणि युक्तो भूत्वा  
+तत्र दृढाभिनिवेशवानिव कर्माणि समाचरन् सन् अज्ञ-जनैरीश्वराराधन-लक्षण-निष्काम-कर्म-निष्ठोपदेशतः चित्त-शुद्धि-पर्यवसायीनि  
+सर्व-कर्माणि जोषयेत् कारयेदित्यर्थः ।  
+अन्यथा चेत् स्वयं कृतार्थत्व-बुद्ध्या विद्वान् नित्यादि-कर्माकुर्वन् कर्म-ब्रह्म-तत्त्व-ज्ञानखड्गतो  
+ऽज्ञजन-बुद्धि-भेदनात् तेषामनन्त-कोटि-जन्मरूढ-मूला ऽपि कर्मश्रद्धा निवर्तते ।  
+विदुषा केवल-कृपयोपदिष्टं ज्ञानम् अपि चित्त-शुद्ध्य्-अभावात् यथावन्नोदेति ;  
+तस्माद् उभय-भ्रंशः स्याद् इति मत्वा  
+स्वस्य कर्तव्याभावे ऽपि तद् अनुकम्पया स्वयं कुर्वन् तैरपि यथावत्कारयेद् इति भावः ।  
+अविदुषेव विदुषा ऽपि कर्म कर्तव्यं चेत्तयोः को विशेष इत्य् अत आह—प्रकृतेरिति द्वाभ्याम् ।
+</details>
 </details>
 </details>
 
@@ -468,3 +533,19 @@ A wise man should not shake the convictions of the ignorant who are attached to 
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P228]] SLOKAM 26  
+न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम्।  
+जोषयेत्सर्वकर्माणि विद्वान्युक्तः समाचरन्॥  
+na buddhibhedham janayet aj~nAnAm karmasanginAm ।  
+joshayet sarva karmANi vidvAn yukta: samAcaran ॥  
+Meaning:  
+
+The wise should not bewilder the mind of the ignorant who are attached to action. He should only guide them by doing the work himself with detachment. Comments: No one can be told to be detached. When the mind is filled with desire for the result of actions just by telling the person to give up desire and get detached will not fetch any result. If the person who advises is respected, the people who are ignorant may follow the advice by giving up action altogether. There is a story told by SrI Mukkur LakshminarasimhAchAriar swami which is relevant here. A man who did not know the meaning or proper splitting up of words heard the nAmA ‘padmanAbhomaraprabhu:’, (the akAra in ‘amaraprabhu:’ being subdued in pronunciation) and thought that the Lord who is in the tree is PadmanAbha. He used to chant the nAmA and go round the tree in front of his house. One wise and pious man saw him doing that and told him that the word actually means padmanAbho amaraprabhu:, PadmanAbha, the Lord of the devAs. Then the poor man did not know how and where to worship PadmanAbha who is the lord of the devAs and left his worship of the tree and became depressed. Then the Lord appeared in the dream of the wise devotee and asked him "Why did you confuse the man? Am I not in the tree as well?" This story has different versions in different regions. But the moral of the story is that those [[P229]] who do anything with faith even out of ignorance should not be disturbed till the ignorance is removed.
+
+Here in the context, those who follow the varNAsramadharma and the vedic rituals even if with the desire for the fruit, should not be disturbed as it will only confuse them because they do not have the wisdom to see that the fruits of the desire motivated actions are transitory. It is better for them to continue to act in the same manner as it will eventually lead them to the truth than by giving up action by which they will be destroyed. This point is more clearly brought out in a later chapter where KrshNa describes the four kinds of devotees.
+
+Then how should the wise guide the ignorant? Only by doing the same actions without attachment and by seeing them the others will follow them eventually.
+</details>

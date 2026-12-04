@@ -16,9 +16,11 @@ title = "27 नैते सृती"
 <div class="js_include collapsed" newlevelforh1="2" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/08_axara-para-brahma-yo/27_naite_sRtI.md">
 
 <details><summary><h2>मूलम् …{Loading}…</h2></summary>
+<details open><summary>मूलम् - प्रसिद्धम्</summary>
 
 नैते सृती पार्थ जानन्योगी मुह्यति कश्चन।  
 तस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन॥8.27॥
+</details>
 </details>
 
 </div>
@@ -26,24 +28,185 @@ title = "27 नैते सृती"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/08_axara-para-brahma-yo/27_naite_sRtI.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥8.27॥ एतौ मार्गौ **जानन् योगी** प्रयाणकाले **कश्चन न मुह्यति** अपि तु स्वेन एव देवयानेन पथा याति। **तस्माद्** अहरहो ऽर्चिरादिगतिचिन्तनाख्य**योगयुक्तो** भव। अथ अध्यायद्वयोदितशास्त्रार्थवेदनफलम् आह --
+॥8.27॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>वेङ्कटनाथः</summary>
+
+॥8.27॥ **नैते सृती** इति श्लोकेन --  
+यद्यपि मार्ग-चिन्तनम् अप्य् उपासनवत् परम-पुरुष-प्रीत्य्-अर्थम् एव,  
+तथापि मार्ग-ज्ञानं हि गन्तुर् अव्याकुल-गमनार्थम् इति लोके सिद्धम्;  
+अत्रापि तथोपकारः सम्भवन् न परित्याज्यः;  
+तत्-प्रसादाद् एव हि तत्-सिद्धिर् अपीत्य् अभिप्रायेणाऽऽह -- **एताव्** इति।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+एतौ मार्गौ **जानन् योगी** प्रयाण-काले **कश्चन न मुह्यति**,  
+अपि तु स्वेनैव देवयानेन पथा याति।
 
-॥8.27॥ नैती सृती इति श्लोकेन यद्यपि मार्गचिन्तनमप्युपासनवत्परमपुरुषप्रीत्यर्थमेव तथापि मार्गज्ञानं हि गन्तुरव्याकुलगमनार्थमिति लोके सिद्धम् अत्रापि तथोपकारः सम्भवन्न परित्याज्यः तत्प्रसादादेव हि तत्सिद्धिरपीत्यभिप्रायेणाहएताविति। कश्चनेति कश्चिदपीत्यर्थः। न मुह्यतितत्प्रकाशितद्वारः \[ब्र.सू.4।2।17\] इत्यादिप्रकारेण स्पष्टमार्गो भवतीत्यर्थः। मार्गद्वयज्ञानं हेयमार्गप्रहाणार्थमित्यभिप्रायेणाहअपित्विति। गतिज्ञानस्य फलमुपदिश्य तस्मादिति हेतुतया परामृश्य साक्षाद्योगविधानस्यासङ्गतत्वाद्योगशब्दोऽत्र ध्यानमात्रविषयः। तच्च ध्यानं प्रस्तुतगतिचिन्तनरूपमेव भवितुमर्हतीत्यभिप्रायेणाह -- तस्मादिति।
-</details>
-
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-8.27 Having known these two paths, no Yogin is deluded. On the contrary, he goes by the path of gods, his own path. Therefore, be integrated every day with Yoga called meditation on the path described by the terms starting with light. Next Sri Krsna speaks of the fruit of knowing the import of the Sastras, as taught in the two chapters 7 and 8.
+Having known these two paths, no Yogin is deluded. On the contrary, he goes by the path of gods, his own path.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**कश्चनेति** कश्चिद् अपीत्य् अर्थः।  
+**न मुह्यति** -- "तत्-प्रकाशित-द्वारः" \[ब्र.सू.4।2।17\] इत्यादि-प्रकारेण स्पष्ट-मार्गो भवतीत्य् अर्थः।  
+मार्ग-द्वय-ज्ञानं हेय-मार्ग-प्रहाणार्थम् इत्य् अभिप्रायेणाऽऽह -- **अपि त्व्** इति।
+</details>
+</details>
+
+**तस्माद्** अहर्-अहो ऽर्चिर्-आदि-गति-चिन्तनाख्य-**योग-युक्तो** भव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, be integrated every day with Yoga called meditation on the path described by the terms starting with light.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+गति-ज्ञानस्य फलम् उपदिश्य **तस्माद्** इति हेतुतया परामृश्य साक्षाद्-योग-विधानस्यासङ्गतत्वाद्  
+योग-शब्दो ऽत्र ध्यान-मात्र-विषयः;  
+तच् च ध्यानं प्रस्तुत-गति-चिन्तन-रूपम् एव भवितुम् अर्हतीत्य् अभिप्रायेणाऽऽह -- **तस्माद्** इति।
+</details>
+</details>
+
+अथाध्याय-द्वयोदित-शास्त्रार्थ-वेदन-फलम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+Next Sri Krsna speaks of the fruit of knowing the import of the Sastras, as taught in the two chapters 7 and 8.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 'Knowing these Paths, Pārtha! no yogī will be deluded. At all times, therefore, Arjuna! be united in yoga.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P53]] Sloka 8.27 8.27
+
+नैते  
+नैते सृती  
+सृती  
+सृती पार्थ  
+पार्थ  
+पार्थ जानन्योगी  
+जानन्योगी  
+जानन्योगी मुह्य  
+ति  
+मुह्य  
+ति कश्च  
+न  
+कश्च  
+न ।  
+तस्मात्सर्वेषु  
+तस्मात्सर्वेषु कालेषु  
+कालेषु  
+कालेषु योगयुक्तो  
+योगयुक्तो  
+योगयुक्तो भवार्जुन  
+भवार्जुन  
+भवार्जुन ।।।।।।।। 27 ॥  
+27 ॥  
+पार्थ Hey Arjuna, एते सृती these two paths जानन् having known clearly कश्च  
+न योगी न मुह्य  
+ति any Yogi  
+will not get deluded. तस्मात् अर्जुन So, hey Arjuna, सर्वेषु कालेषु at all times योगयुक्तो भव become one  
+
+who is associated with such contemplation.
+
+एतौ  
+एतौ मार्गौ  
+मार्गौ  
+मार्गौ जानन्  
+जानन्  
+जानन् योगी  
+योगी  
+योगी प्रयाणकाले  
+प्रयाणकाले  
+प्रयाणकाले कश्च  
+न  
+कश्च  
+न न मुह्य  
+ति  
+मुह्य  
+ति । । । । अपि  
+अपि  
+अपि तुतुतुतु स्वेनस्  
+वेनस्  
+वेन एव  
+एव  
+एव देवयानेन  
+देवयानेन  
+देवयानेन पथा  
+पथा  
+पथा याति  
+याति  
+याति ।तस्मा  
+।तस्मा  
+।तस्मात्त्त्त् अहरहः  
+अहरहः  
+अहरहः अर्चि  
+अर्चि  
+अर्चिरादि  
+रादि  
+गतिचिन्तनाख्य  
+गतिचिन्तनाख्य योगयुक्तो  
+योगयुक्तो  
+योगयुक्तो भव  
+भव  
+भव ।  
+
+Page 53 of 57 [[P54]] Any Yogi who has known about these paths will not get deluded at the time of departure from the body. On the other hand, he will depart by the
+
+the body. On the other hand, he will depart by the अर्चिरादिमार्ग  
+अर्चिरादिमार्ग  
+अर्चिरादिमार्ग told for him  
+
+told for him told for him. For that reason only, . For that reason only, every day, involve in the every day, involve in the contemplation on the contemplation on the
+
+contemplation on the अर्चिरादिगति  
+अर्चिरादिगति  
+अर्चिरादिगति or perform the Yoga known as  
+
+or perform the Yoga known as
+
+अर्चिरादिगतिचिन्तन  
+अर्चिरादिगतिचिन्तन.  
+एतौ मार्गौ जानन् योगी प्रयाणकाले कश्च  
+न न मुह्य  
+ति । अपि तु स्वेन एव देवयानेन पथा याति ।तस्मात् अहरहः अर्चिरादि  
+गतिचिन्तनाख्य योगयुक्तो भव ।  
+Though the contemplation on the path (मार्गचिन्तन) is for attaining the ultimate goal (परमपुरुषार्थ)  
+
+just like the means, it is well known in the world that it is to aid the departing Self to depart without getting perturbed at the time of departure. Because such contemplation is useful, it should not be left out.
+
+न मुह्य  
+ति – Sloka says योगी न मुह्य  
+ति – means he will not be confused. The path taken by all the  
+
+Selves is same upto the beginning of the archiradi or dhumadi. The separation happens at the murdhanya naadi for one who departs by Archiradi. The Jivatman has to enter the 101st naadi
+
+called मूर्धन्य नाडि. How does he know? Brahma sutra says तदोकोऽग्रज्वलनं तत्प्रकाशितद्वार:  
+विद्यासामर्थ्यात् तत्-शेषगतिअनुस्मृतियोगाच्च हार्दानुगृहीत: शताधिकया (4-2-16).  
+
+So the knowledge of these paths is to reject what is not good and adopt what is good. So the benefits of contemplation on these paths is told and then Krishna advices to adopt the
+
+contemplation of अर्चिरादिमार्ग as तस्मात् योगयुक्तो भव. The mening of योग is mere meditation here.  
+And that meditation is of the form of thinking about the path of departure – गतिचिन्तनरूप as told in  
+Bhashya गतिचिन्तनाख्य योगयुक्तो भव.  
+
+Sloka
 </details>
 </details>
 
@@ -52,6 +215,12 @@ title = "27 नैते सृती"
 <div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/27_naite_sRtI.md">
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>शङ्करः</summary>
+
+॥8.27॥ --,**न एते** यथोक्ते **सृती** मार्गौ **पार्थ जानन्** संसाराय एका अन्या मोक्षाय इति **योगी** न **मुह्यति कश्चन** कश्चिदपि। **तस्मात् सर्वेषु** **कालेषु योगयुक्तः** समाहितो **भव अर्जुन**॥ शृणु तस्य योगस्य माहात्म्यम् --,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥8.27॥ --,**न एते** यथोक्ते **सृती** मार्गौ **पार्थ जानन्** संसाराय एका अन्या मोक्षाय इति **योगी** न **मुह्यति कश्चन** कश्चिदपि। **तस्मात् सर्वेषु** **कालेषु योगयुक्तः** समाहितो **भव अर्जुन**॥ शृणु तस्य योगस्य माहात्म्यम् --,
@@ -87,35 +256,49 @@ yoga:
 
 <details><summary>नीलकण्ठः</summary>
 
-॥8.27॥ एते सृती मार्गौ आवृत्त्यनावृत्तिफले जानन् योगी न मुह्यति।
-योगभ्रष्टोऽयतिरल्पप्रयत्नश्च योगी न भवति कश्चन कोऽपि। यस्मादेवं
-तस्मात्सर्वेष्वित्यादि स्पष्टम्।
+॥8.27॥ एते सृती मार्गौ आवृत्त्य्-अनावृत्ति-फले जानन् योगी न मुह्यति।
+योगभ्रष्टोऽयतिरल्प-प्रयत्नश् च योगी न भवति कश्चन को ऽपि।  
+यस्माद् एवं
+तस्मात् सर्वेष्व् इत्यादि स्पष्टम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥8.27॥ एते सृती मार्गौ जानन् पुनरावृत्तिलक्षणसंसारायैका
-अपुनरावृत्तिलक्षणमोक्षायान्येति निश्चयवान्योगी ध्यानयोगी कश्चिदपि न
-मुह्यति। तस्मात्त्वमपि गतिद्वयं ज्ञात्वा मोहरहितः सर्वेषु कालेषु
-योगयुक्तः समाहितो भव। हे अर्जुन पूर्वार्धे पार्थेति संबोधनस्य
-मार्गद्वयज्ञाता योगाभ्यासेन क्रमेण मुच्यते नतु मातुर्गर्भे
-पुनरायातीत्यभिप्रायः। उत्तरार्धेऽर्जुनेति संबोधनस्य तु सर्वेषु कालेषु
-समाधानेनैव स्वस्वरुपं शुद्धं परं ब्रह्मावाप्स्यसीति।
+॥8.27॥ एते सृती मार्गौ जानन् पुनर्-आवृत्ति-लक्षण-संसारायैका
+अपुनर्-आवृत्ति-लक्षण–मोक्षायान्येति निश्चयवान् योगी ध्यान-योगी कश्चिद् अपि न
+मुह्यति।  
+तस्मात्त्वम् अपि गति-द्वयं ज्ञात्वा मोह-रहितः सर्वेषु कालेषु
+योग-युक्तः समाहितो भव।  
+हे अर्जुन पूर्वार्धे पार्थेति संबोधनस्य
+मार्ग-द्वय-ज्ञाता योगाभ्यासेन क्रमेण मुच्यते न तु मातुर्गर्भे
+पुनर् आयातीत्यभिप्रायः।  
+उत्तरार्धे ऽर्जुनेति संबोधनस्य तु सर्वेषु कालेषु
+समाधानेनैव स्व-स्वरुपं शुद्धं परं ब्रह्मावाप्स्यसीति।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥8.27॥ गतेरुपास्यत्वाय तद्विज्ञानं स्तौति -- एते सृती मार्गौ हे पार्थ
-जानन् क्रममोक्षायैका पुनः संसारायापरेति निश्चिन्वन् योगी ध्याननिष्ठो न
-मुह्यति। केवलं कर्म धूमादिमार्गप्रापकं कर्तव्यत्वेन न प्रत्येति कश्चन
-कश्चिदपि। तस्माद्योगस्यापुनरावृत्तिफलत्वात्सर्वेषु कालेषु योगयुक्तः
-समाहितचित्तो भवापुनरावृत्तये हे अर्जुन।
+॥8.27॥ गतेर् उपास्यत्वाय तद् विज्ञानं स्तौति -- एते सृती मार्गौ हे पार्थ
+जानन् क्रम-मोक्षायैका पुनः संसारायापरेति निश्चिन्वन् योगी ध्यान-निष्ठो न
+मुह्यति।  
+केवलं कर्म धूमादि-मार्ग-प्रापकं कर्तव्यत्वेन न प्रत्येति कश्चन
+कश्चिद् अपि।  
+तस्माद् योगस्यापुनर्-आवृत्ति-फलत्वात् सर्वेषु कालेषु योग-युक्तः
+समाहित-चित्तो भवापुनर्-आवृत्तये हे अर्जुन।
 </details>
-
 
 <details><summary>रामरायः - २७</summary>
 
-नेति। न मुह्यतीति। धूमादिमार्गेण चन्द्रलोकं गत्वा तत्र भोगान् भुञ्जीयेति, इन्द्रलोकादीन् देवयानेन गत्वा वा तत्र भोगान् भुञ्जीयेति मोहं नापद्यते। अशाश्वतत्वात् तद्भोगानां, पुनरावर्तित्वाच्च स्वस्य। ततश्च न कर्मस्विष्टापूर्तेषु प्रवर्तते। परन्तु मोक्षप्रदं ब्रह्मलोकं प्रणवाद्युपासनद्वारेण देवयानेन गन्तुमेव प्रवर्तत इत्यर्थः। तस्मादिति। यस्मान्मार्गद्वयज्ञो योगी न मुह्यति तस्मादित्यर्थः। स्वोपदेशेन सृतिद्वयं जानतोऽप्यर्जुनस्य चित्तसमाधानाभावे मोहः स्यादित्यत आह— योगयुक्तो भवार्जुनेति॥२७॥
+नेति।  
+न मुह्यतीति।  
+धूमादि-मार्गेण चन्द्र-लोकं गत्वा तत्र भोगान् भुञ्जीयेति, इन्द्र-लोकादीन् देव-यानेन गत्वा वा तत्र भोगान् भुञ्जीयेति मोहं नापद्यते।  
+अशाश्वतत्वात् तद् भोगानां, पुनरावर्तित्वाच् च स्वस्य।  
+ततश् च न कर्म-स्विष्टापूर्तेषु प्रवर्तते।  
+परन्तु मोक्ष-प्रदं ब्रह्मलोकं प्रणवाद्य्-उपासन-द्वारेण देवयानेन गन्तुम् एव प्रवर्तत इत्य् अर्थः।  
+तस्माद् इति।  
+यस्मान् मार्ग-द्वयज्ञो योगी न मुह्यति तस्माद् इत्यर्थः।  
+स्वोपदेशेन सृति-द्वयं जानतोऽप्यर्जुनस्य चित्त-समाधानाभावे  
+मोहः स्यादित्यत आह— योग-युक्तो भवार्जुनेति॥२७॥
 </details>
 
 <details><summary>Mahadeva Sastri</summary>
@@ -125,15 +308,31 @@ Knowing these paths, O son of Pṛithâ, no Yogin is deluded : wherefore at all 
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
-नैत इति । एते निरुक्तलक्षणोत्तरायणदक्षिणायनसंज्ञिके सृती  
-पदव्यौ जानन् श्रुतिस्मृतियुक्तिभिस्तयोर्बन्धमोक्षकारणत्वं सम्यग् जानन् कश्चन कश्चिदपि योगी मोक्षेच्छया योगनिष्ठायां प्रवृत्तो हंसो वा परमहंसो वा मुमुक्षुर्न मुह्यति । मोहो नाम मोक्षमार्गविरोधिमार्गस्मरणं । प्रमादेनापि तदवलम्बनं च न करोति । कचिदपि योगनिष्ठायां प्रमत्तो न भवेदित्यर्थः । यस्मादेतयोर्गव्योर्बन्धमोक्षहेतुत्वं प्रसिद्धं तस्मात्त्वं मुमुक्षुश्चेत् सर्वेषु कालेष्वाहारशयनासनादिष्वपि सर्वदा योगयुक्तो भव । ब्रह्मानुसंधानमेव कुरु न कचिदपि बाह्यानुसंधानमित्यर्थः ।  
-एवमुत्तरायणं दक्षिणायनं च योगिभिः कर्मिभिश्च गम्यं मार्गद्वयं तत्र गन्तृणां योगिनां कर्मयोगिनां च फलं सम्यक् प्रतिपाद्याऽधुना सगुणब्रह्मोपासकस्यार्चिरादिलोके प्राप्यं सुखं ब्रह्मप्राप्तिं च विस्पष्टयति—
+नैत इति ।  
+एते निरुक्त-लक्षणोत्तरायण-दक्षिणायन-संज्ञिके सृती  
+पदव्यौ जानन् श्रुति-स्मृति-युक्तिभिस्  
+तयोर् बन्ध-मोक्ष-कारणत्वं सम्यग् जानन् कश्चन कश्चिद् अपि योगी मोक्षेच्छया योग-निष्ठायां प्रवृत्तो हंसो वा परमहंसो वा मुमुक्षुर् न मुह्यति ।  
+मोहो नाम मोक्ष-मार्गविरोधिमार्ग-स्मरणं ।  
+प्रमादेनापि तद् अवलम्बनं च न करोति ।  
+कचिदपि योग-निष्ठायां प्रमत्तो न भवेद् इत्यर्थः ।  
+यस्माद् एतयोर् गव्योर् बन्ध-मोक्ष-हेतुत्वं प्रसिद्धं तस्मात्त्वं मुमुक्षुश् चेत् सर्वेषु कालेष्वाहार-शयनासनादिष्वपि सर्वदा योग-युक्तो भव ।  
+ब्रह्मानुसंधानम् एव कुरु न कचिदपि बाह्यानुसंधानमित्यर्थः ।  
+एवम् उत्तरायणं दक्षिणायनं च योगिभिः कर्मिभिश् च गम्यं मार्ग-द्वयं तत्र गन्तृणां योगिनां कर्म-योगिनां च फलं सम्यक् प्रतिपाद्या ऽधुना  
+सगुणब्रह्मोपासकस्यार्चिरादि-लोके प्राप्यं सुखं ब्रह्मप्राप्तिं च विस्पष्टयति—
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
 
-नैत इति । हे पार्थ ! यस्मादेते ऽर्चिरादिधूमादिसृती क्रममुक्तिसंसारप्रापकमार्गौ यथावज्जानन् कश्चन कश्चिदपि योगी धूमादिगतिप्रापकसंसारहेतुस्वर्गादिफले तदपेक्षया सर्वोत्कृष्टार्चिरादिगतिप्राप्यक्रममुक्तौ वा न मुह्यति । किं तु सद्योमुक्तिहेतुसम्यग्ज्ञानसाधने प्रवर्तते । तस्मात्कारणात्त्वमपि मार्गद्वये मोहविधुरो भूत्वा सर्वेषु कालेषु प्रत्यगभिन्नब्रह्मध्यानयोगयुक्तो भव ।  
-उक्तस्वप्रापकध्यानयोगं स्तुवन्नुपसंहरति—
+नैत इति ।  
+हे पार्थ ! यस्माद् एते ऽर्चिरादिधूमादिसृती  
+क्रम-मुक्ति-संसार-प्रापकमार्गौ यथावज्जानन् कश्चन कश्चिद् अपि  
+योगी धूमादि-गति-प्रापक-संसार-हेतु-स्वर्गादि-फले तद् अपेक्षया  
+सर्वोत्कृष्टार्चिरादि-गति-प्राप्य-क्रममुक्तौ वा न मुह्यति ।  
+किं तु सद्यो-मुक्ति-हेतु-सम्यग्-ज्ञान-साधने प्रवर्तते ।  
+तस्मात् कारणात्त्वम् अपि मार्ग-द्वये मोह-विधुरो भूत्वा  
+सर्वेषु कालेषु प्रत्यगभिन्न-ब्रह्म-ध्यान–योग-युक्तो भव ।  
+उक्तस्व-प्रापक-ध्यान-योगं स्तुवन्नुपसंहरति—
+</details>
 </details>
 </details>
 
@@ -359,3 +558,19 @@ Knowing these two paths, O son of Prithâ! no devotee is deluded. Therefore at a
 </details>
 
 </div>
+
+<details><summary>सरोजा रामानुजम् (En)</summary>
+
+[[P82]] SLOKAM 27  
+नैते सृती पार्थ जानन् योगी मुह्यति कश्चन।  
+तस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन॥  
+na ete srtI pArtha jAnan yogI muhyati kaScana ।  
+tasmAt sarveshu kAleshu yogayukto bhava arjuna ॥  
+Meaning:  
+
+A yogi knowing about these two paths does not get deluded. Therefore Arjuna, be yogi at all times.
+
+Comments: But the question that arises is that whether a man dying in the night and in dakshiNAyana even if he is a yogi, never attains Brahman? The answer is given by bAdarAyaNa in Brahma sUtra. The karma of the man of knowledge comes to an end at the time of leaving his body in his last life, he attains Brahman though he dies at night. This is proved by the text. The text quoted, namely,'divA ca SuklapakshaSca uttarAyaNam eva ca; mumUrshatAm prasastAni viparItam tu garhitam, daytime, the bright half of the month and the northern progress of the sun are excellent for those about to die; the contrary times are unfavorable', is for those who have not attained knowledge. Ramanuja says in SribhAshya commenting on the Brahma sUtra, 'athaScAyanepi dakshiNe, (4-2-19), for the same reason even dying in dakshiNAyana the enlightened attains Brahman'.
+
+But a doubt arises that because it is said that those who die in dakshiNAyana reach the world of pitrs and while those who die in uttrarAyaNa reach the moon. The former are said to return to earth when their merits are exhausted. [[P83]] BhIshma and others who were enlightened, awaited the uttarAyaNa and hence it looks as though those who die in dakshiNAyana cannot attain Brahman. The answer to this is that those who have knowledge, even when they go to the world of the moon, do not return to earth but go further to attain Brahman and the stay in the world of the moon is only a rest for them. MahAnArayaNa upanishad declares that from there one reaches Brahman, 'tasmAt brahmaNa: mahimAnam Apnoti' (MahAnArAyaNa. 25-1). BhIshma and others postponed their death not because they cannot attain Brahman by dying in dakshiNAyana but only to demonstrate the glory of uttarAyaNa for promoting dharma and AcAra.
+</details>
