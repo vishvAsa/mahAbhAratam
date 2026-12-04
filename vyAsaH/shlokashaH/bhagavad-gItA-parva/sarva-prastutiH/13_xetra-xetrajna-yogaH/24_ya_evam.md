@@ -99,69 +99,6 @@ The meaning is that at the time when the body ceases to exist, the self will att
 
 'By Dhyāna-yoga some do mentally perceive the soul in the body; by Sāṅkhya-yoga, others; and by Karma-yoga, others again.'footnote{All the Three Paths are here summarized. As to what Saṅkhya and Yoga mean, read, II-39; III-2; V-4-5 and XVIII-13 (Bh: Gī).}
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P92]] Sloka 13.24
-
-Lयानेनाnमनि प¸यिzत केचिदाnमानमाnमना ।  
-अzये साkëयेन योगेन कमRयोगेन चापरे ।। 24 ॥  
-केचित् Some steadfast in Bhaktiyoga आnमनि आnमानम् their Self who is present in the body आnमना  
-through their mind Lयानेन प¸यिzत realize directly through upasana. अzये Others for whom  
-bhaktiyoga has not yet started साkëयेन realize self through Jnanayoga अपरे च कमRयोगेन others  
-
-who have not reached Jnanayoga yet realize the Self through karmayoga.
-
-केचित् – नि¤प®योगा: आnमनि शरीरे, अविTथतम् आnमानम् आnमना - मनसा Lयानेन - योगेन प¸यिzत । अzये  
-अनि¤प®योगाः सांëयेन योगेन - pानयोगेन योगयोÍयं मनः कृnवा आnमानं प¸यिzत । अपरे pानयोगानधिका…रणः,  
-तदधिका…रणः च, सुकरोपायसhाः, °पदे¸याः च, कमRयोगेन अzतगRतpानेन मनसो योगयोÍयताम् आपा‰ आnमानं  
-प¸यिzत ।  
-केचित् – नि¤प®योगा: आnमनि शरीरे, अविTथतम् आnमानम् आnमना - मनसा Lयानेन - योगेन प¸यिzत – केचित्  
-
-means those who have attained the dyanayoganishThaa, that is steadfastness in meditation,
-
-आnमनि means present in their body, आnमानम् – means the Self, आnमना means through their mind,  
-Lयानेन – means perceive through the practice of bhaktiyoga – that is incessant devotional  
-
-meditation.
-
-अzये अनि¤प®योगाः – अzये means those for have not reached the stage of Bhaktiyoga,  
-सांëयेन योगेन - pानयोगेन – means through Jnanayoga, योगयोÍयं मनः कृnवा आnमानं प¸यिzत – directly  
-
-perceive the true nature of the Atman by making their mind capable of Upasane.
-
-अपरे pानयोगानधिका…रणः, तदधिका…रणः च, सुकरोपायसhाः, °पदे¸याः च, - Others who are not qualified to  
-
-start Jnanayoga OR who are qualified but are interested in adopting easier means and are distinguished personalities whose name is quoted often by all.
-
-कमRयोगेन अzतगRतpानेन मनसो योगयोÍयताम् आपा‰ आnमानं प¸यिzत – they render their mind fit for  
-
-Bhaktiyoga through the real true knowledge of the Self that is embedded in Karmayoga and then directly perceive the Self.
-
-Page 92 of 112
-
-[[P93]] The various stages of realizing the nature of the Self are told here. The word आnम which  
-
-appears thrice here denotes different meanings. The first one is sharira, second says mind and third one, Atman.
-
-नि¤प®योगा: - As three stages are told here, the first one should be that which is after Jnanayoga  
-and hence the word Lयानयोग is commented as भिhयोग. सांëययोग means pानयोग as told earlier  
-pानयोगेन सांëयानाम् in the third chapter. Those who have reached the stage of Bhaktiyoga  
-
-perceive parishuddha aatma svarupa involved in dhyaana – incessant meditation through their mind. They meditate on the Atman who is in this body with concentration through the mind and realize the true nature. That is dhyaana.
-
-अनि¤प®योगा: - The three stages told here are not independent means but successive stages and  
-that is known by this word अनि¤प®योगा:. Those who have not yet reached bhaktiyoga yet, resort  
-to Jnanayoga as told in sixth chapter already – शुचौदेशे]तिsा^य िTथरमासनमाnमन: etc. And in four  
-stages Jnanayogi realizes the nature of the Self – आnम-आnम-साoय, आnम-परमाnम साoय, when Jnana  
-vikasa happens fully, atma-paramatma jnana samya and असoबzध साoय – nothing here is related  
-
-to the Atman etc.
-
-अपरे – This indicates the group of karmayogis told first. Hence explained as ‘pानयोगानधिका…रण:’ in  
-bhashya. Karmayoga has in itself the knowledge of the nature of the Self as told earlier कमRणि  
-अकमR य: प¸येत् अकमRणि च कमR य:. अकमR is आnमpान.
-</details>
 </details>
 
 </div>

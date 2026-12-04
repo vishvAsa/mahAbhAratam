@@ -87,59 +87,6 @@ he attains Dhyana Yoga (Yoga of meditation) consisting in the complete cessation
 
 'With Buddhi unfettered, with self subdued, and desires departed,—by Renunciation, doth one attain to high devotional consummation.'
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P20]] Sloka 18.49
-
-अस•बुिƒः सवnŸ जिता]मा विगत†पृहः ।  
-नैLक·यnसिÀƒं परमां सäयासेनाधिग¼छति ।। 49 ॥  
-सवnŸ In all aspects such as phala, sambandha etc. अस•बुिƒ: having the idea of non-attachment  
-जिता]मा having won over the mind विगत†पॄह: having no desire in one’s agency संpयासेन through  
-renunciation of fruits of karma परमां नैLक·यnसििƒम् अधिग¼छति one attains the superior dhyaana  
-
-nishthaa – steadfastness of meditation.
-
-सवnŸ - फलाgदषु अस•बुिƒः, जिता]मा – जितमनाः, परमपु}षकतृn]वानुसpधानेन आ]मकतृn]वे विगत†पृहः, एवं ]यागाद्  
-अनpय]वेन निणÜतेन संpयासेन यु•ः कमn कुवnन् परमां नैLक·यnसििƒम् अधिग¼छति - परमां Uयाननि‰ां „ानयोग†य अपि  
-फलभूताम् अधिग¼छति इ]यथnः । व©यमाणUयानयोगावाÀŠं सवÎिp यकमâपरति‘पाम् अधिग¼छति ।  
-सवnŸ - फलाgदषु अस•बुिƒः, - Here sarvatra means in respect of fruits and others, having no  
-
-attachment,
-
-जिता]मा – जितमनाः, - meaning of atma here is manas or mind, having controlled the mind,  
-परमपु}षकतृn]वानुसpधानेन आ]मकतृn]वे विगत†पृहः, - not having desire in ones’ own agency because of  
-
-the firm understanding that Paramapurusha is the agent,
-
-एवं ]यागाद् अनpय]वेन निणÜतेन संpयासेन यु•ः – thus one who is equipped with sanyaasa which has  
-
-been firmly decided as not different from tyaaga,
-
-कमn कुवnन् परमां नैLक·यnसििƒम् अधिग¼छति – performing the karma, attains he ultimate naishkarmya  
-
-siddhi,
-
-परमां Uयाननि‰ां „ानयोग†य अपि फलभूताम् अधिग¼छति इ]यथnः – that means attains superior ‘dhyaana  
-
-nishthaa’ steadfastness of meditation which is also the fruit of jnaana yoga. Page 20 of 91
-
-[[P21]] व©यमाणUयानयोगावाÀŠं सवÎिp यकमâपरति‘पाम् अधिग¼छति – That means he attains dhyaana yoga that  
-
-is going to be told later and which is of the form of cessation of the functions of all senses.
-
-विगत†पृह: - Since विगत†पृह: is also told after सवnŸास•बुिƒ: , it is about कतृn]व]याग and explained as  
-आ]मकतृn]वे विगत†पृह: which includes rejecting the idea of agency even in the dream state etc.  
-संpयासेनाधिग¼छति – This is not to be taken as meaning jnaanayoga because in the sloka first what  
-is said is कमn न ]यजेत् will not be then proper. And at the beginning of this chapter sanyaasa,  
-
-tyaaga are same was told and tyaaga was explained as karma-sambandha-phala tyaaga etc.
-
-नैLक·यnसििƒम् – This is not about Moksha here. That is because after telling सिÀƒं ‡ाŠ:, further  
-kartavya is told. Also this is not just about jnaana yoga as there is a visheshaNa परमाम्. Mere  
-नैLक·यn would mean Jnana Yoga. So this denotes the beginning of the fruit of jnaana nishthaa  
-and hence explained as परमां Uयाननि‰ाम्.
-</details>
 </details>
 
 </div>

@@ -132,52 +132,6 @@ On the contrary, if he should view the self as dissimilar in every place, i.e., 
 
 'He seeth, who so seeth that by matter alone are all acts enactedfootnote{Cp. Bh: Gī. III-27-28; Cp: with Tyndall's Fragments of Science, p: 495 (Longmans, 1896). "The principle of every change resides in matter........, in nature the agent works within, being the most active and mobile part of the material itself."}; seeth that likewise ātma is not actor.'
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P102]] Sloka 13.29
-
-]कृnयैव च कमाRणि }Æयमाणानि सवRशः ।  
-यः प¸यति तथाnमानमकताRरं स प¸यति ।। 29 ॥  
-कमाRणि All activities that happen through the body सवRश: in all ways ]कृnयैव च }Æयमाणानि are being  
-done only by prakruti तथा and in the same way, आnमानम् अकताRरं and that the self is not the doer,  
-य: प¸यति one who contemplates like this स: प¸यति he realizes the nature of the Self as it is.  
-सवाRणि कमाRणि - 'कायRकारणकतृRnवे हेतुः ]कृति‡Œयते' (13-20) इति पूवाRhरीnया ]कृnया }Æयमाणानि इति यः प¸यति,  
-तथा आnमानम् pानाकारं अकताRरं च यः प¸यति, तTय ]कृतिसंयोगः तदधिsानं तÛzय सुखदुःखानुभवः च कमRiप  
-अpानकृतानि इति च यः प¸यति स आnमानं यथावद् अविTथतं प¸यति ।  
-सवाRणि कमाRणि - 'कायRकारणकतृRnवे हेतुः ]कृति‡Œयते' (13-20) इति पूवाRhरीnया ]कृnया }Æयमाणानि इति यः प¸यति,  
-
-- One who realizes that all the activities of the body are being done by Prakruti as told earlier, ‘In the activities of the body, senses and mind, the body which has the Individual Self as the ruler is the cause’,
-
-तथा आnमानम् pानाकारं अकताRरं च यः प¸यति, - And also realizes that the atman is of the nature of  
-
-consciousness and is not the doer,
-
-तTय ]कृतिसंयोगः तदधिsानं तÛzय सुखदुःखानुभवः च कमRiप अpानकृतानि इति च यः प¸यति – And also  
-
-realizes that the association of the Self with Prakruti, the aspect of being its adhishthaana or Page 102 of 112 [[P103]] ruler, and the experiences of happiness and grief arising out of it are all due to the ignorance of the form of karma,
-
-स आnमानं यथावद् अविTथतं प¸यति – he only knows the real nature of the Self as it exists.  
-
-The difference in the characteristic of the nature of being the locus of all activities and not being the doer – between the body and the self is being taught in this and the next slokas.
-
-सवाRणि कमाRणि - 'कायRकारणकतृRnवे हेतुः ]कृति‡Œयते' (13-20) इति पूवाRhरीnया ]कृnया }Æयमाणानि इति यः प¸यति,  
-- Perceiving that the actions themselves which is कमRTवiप - is common to all – those who have  
-
-realized the nature of the Self and those who have not. For eg. The action of eating, everyone knows that eating involves picking food, putting into the mouth etc. The difference is that the realisers know it is to be attributed to prakruti while and the ignorant ones are not aware of it. This awareness is not just literal knowledge but it has to be practical. At every moment a realize would know it is not done by atman.
-
-तथा आnमानम् pानाकारं अकताRरं च यः प¸यति,- The Atman because of being of the nature of pure  
-
-consciousness, is not the doer of the kind of actions that we see while being associated with a body.
-
-तTय ]कृतिसंयोगः तदधिsानं तÛzय सुखदुःखानुभवः च कमRiप अpानकृतानि इति च यः प¸यति स आnमानं यथावद्  
-अविTथतं प¸यति - Then to the question, ‘what about शाòव¸यnव, तnफलानुभव etc – they are all due to  
-कमRiपाpान. Due to अना}दकमR, atman gets associated with prakruti, Due to that association he  
-
-engages in karma. Then his knowledge gets blocked. Due to that the reminiscent impressions –
-
-कमRवासना ensues. Then he is born again etc – thus the cycle is formed from the उपाधि ]वाह.
-</details>
 </details>
 
 </div>

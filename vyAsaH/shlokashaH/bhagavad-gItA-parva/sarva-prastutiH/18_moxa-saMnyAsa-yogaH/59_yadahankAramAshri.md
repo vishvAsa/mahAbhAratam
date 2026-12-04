@@ -99,55 +99,6 @@ He elucidates the same:
 
 'If by embracing egotism, thou resolvest: 'I will not fight,' that resolve of thine shall be vain; (for) nature will impel thee.'
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P34]] Sloka 18.59
-
-य•हØकारमािD]य न यो]†य इति मpयसे ।  
-मिÑयैष •वसाय†ते ‡कृति†]वां नियो©यति ।। 59 ॥  
-
-Page 34 of 91
-
-[[P35]] यgद In case अहØकारम् आिD]य with the false sense of independence that I know what is good and  
-what is not - hita and ahita न यो]†ये इति मpयसे if you think that you will not engage in war, एष: ते  
-•वसाय: this resolve about your independence मिÑया will be false. ‡कृति: ]वां नियो©यति Because  
-
-prakruti will force you to engage in war.
-
-यgद अहंकारम् - आ]मनि हिताहित„ाने †वातpîयाभिमानम्, आिD]य मि•योगम् अनादृ]य न यो]†ये इति मpयसे, एष ते  
-†वातpîय•वसायो मिÑया भविLयति । यतः ‡कृतिः ]वां युƒे नियो©यति - म]†वातpîयोिÔãं ]वाम् अ„ं ‡कृतिः  
-नियो©यति ।  
-यgद अहंकारम् - आ]मनि हिताहित„ाने †वातpîयाभिमानम् आिD]य,- In case resorting to the false sense of  
-
-freedom that ‘I know what is good and what is not’,
-
-मि•योगम् अनादृ]य न यो]†ये इति मpयसे,- if you think ‘I will not engage in war’ ignoring my command,  
-एष ते †वातpîय•वसायो मिÑया भविLयति – this resolve of your independence will become false.  
-यतः ‡कृतिः ]वां युƒे नियो©यति – because prakruti will compel you to engage in war.  
-म]†वातpîयोिÔãं ]वाम् अ„ं ‡कृतिः नियो©यति – that is prakruti will enage you who is ignorant and are  
-
-disturbed about my sovereignty.
-
-In the previous sloka, Bhagavan told that if Arjuna does not listen to what was told and wants to
-
-turn away from war, he would perish as अथ चे‚वमहØकारा• DोLयसि विनØ©यसि. Now Bhagavan  
-
-says that turning away from war itself is not possible.
-
-There may be a doubt here – If I have to engage in karmayoga that is alright. Then if I choose any one of the karmayogas as told earlier other than yuddha nothing bad should happen. Is it not so? That is answered here. This is the sacred duty of a kshatriya as it is dharma yuddha. If he turns away it will be due to ahankaara.
-
-अहØकारमािD]य – The result to resorting to ahankaara is told as मि•योगमनादृ]य – ignoring my  
-command. That is the meaning of न DोLयसि.  
-एष •वसाय: - This is explained as †वातpîय•वसाय:. The resolve of †वातpîयाभिमान. Or resolve as a  
-result of †वातpîयाभिमान.  
-
-Page 35 of 91
-
-[[P36]] ‡कृति: ]वां नियो©यति – How can prakruti which is inert compel one is the doubt that arises. So the  
-
-meaning is that if you do not listen to ME, being under the sway of prakruti, you will engage only in acts that are not good for you. If you listen to ME it becomes my responsibility to protect you and I will make you engage in acts that are good. That is the bhaava.
-</details>
 </details>
 
 </div>

@@ -100,67 +100,6 @@ Except Myself, there is none who knows what ought and what ought not to be done 
 
 'But if from egotism thou wilt not heed (Me) thou wilt perish.'
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P33]] Sloka 18.58
-
-मिí§ः सवnदुगाnणि म]‡सादा§YरLयसि ।  
-अथ चे‚वमहØकारा• DोLयसि विनØ©यसि ।। 58 ॥  
-मिí§: Having focused your mind on ME, सवnदुगाnणि all difficulties related to samsara म]‡सादात्  
-तYरLयसि you will cross over with my grace. अथ ]वम् अहØकारात् Now due to arrogance of the nature  
-I only know, न DोLयसि चेत् if you do not listen to ME, विनØ©यसि you will perish.  
-एवम् मिí§ः सवnकमाnणि कुवnन् सवाnणि सांसाYरकाणि दुगाnणि म]‡सादाद् एव तYरLयसि । अथ ]वम्, अहंकारात् - अहम्  
-एव कृ]याकृ]यविषयं सव• जानामि इति भावात्, मदु•ं न DोLयसि चेत्, विनØ©यसि - विनPो भविLयसि । न हि कि¹त्  
-मéतिYर•ः कृ]¸†य ‡ाणिजात†य कृ]याकृ]ययोः „ाता ‡शासिता वा अि†त ।  
-एवम् मिí§ः सवnकमाnणि कुवnन् – Thus having focused your mind on ME and performing all karmas,  
-सवाnणि सांसाYरकाणि दुगाnणि म]‡सादाद् एव तYरLयसि – you will cross over all difficulties related to  
-
-samsara with my grace only.
-
-अथ ]वम्, अहंकारात् - अहम् एव कृ]याकृ]यविषयं सव• जानामि इति भावात्,- on the other hand, due to  
-
-ahankaara – attitude that I only know what ought to be done and what not,
-
-मदु•ं न DोLयसि चेत्, - if you do not listen to what was told by ME,  
-विनØ©यसि - विनPो भविLयसि – you will perish.  
-
-Page 33 of 91
-
-[[P34]] न हि कि¹त् मéतिYर•ः कृ]¸†य ‡ाणिजात†य कृ]याकृ]ययोः „ाता ‡शासिता वा अि†त – ls it not that there is no  
-
-one other than ME who knows or governs what ought to be done and what not in respect of all the beings.
-
-मिí§: - What was told in previous sloka is reiterated here. This ordains that karma should be  
-
-done with the buddhiyoga told previously. Hence because it motivates him to engage in war and
-
-others that are svadharma, bhashya is मिí§: सवn कमाnणि कुवnन्. What is ordained is not that just  
-
-that one should focus the mind on Bhagavan as the resolve not to engage in war is also negated later.
-
-दुगाnणि – Thisword though denotes hill, forest and such things (places difficult to access), here it  
-is taken as per context to mean सांसाYरकाणि दुगाnणि – difficulties associated with samsara.  
-म]‡सादात् तYरLयसि – It is concluded that karmayoga only is his duty because karmayoga of the  
-
-form of nitya, naimittika, kaamya karmas performed with the buddhivishesha told would yield the
-
-ultimate fruit of attainment of Bhagavan. By the word म]‡सादात्, it is also made clear that karma  
-itself does not give fruit or something called अपूवn is created from karma performed and that  
-
-would give the fruit at the right time etc. All these are rejected and Bhagavan’s grace only is the cause of all phalas is told.
-
-अहØकारात् – The attitude that would make one not listen to good teachings – explained as अहमेव  
-सव• जानामीति भावात्.  
-विनØ©यसि – The आ]मनाश that has been continuing from beginningless time (अनाgदकाल) will  
-continue in future also is the bhaava. Reminds of what was told as बुिƒनाशात् ‡ण¤यसि. Bhagavan  
-
-is telling ‘there is no one more dear to you than ME and I know what is good all beings’. So
-
-Bhagavan is not cursing Arjuna here by telling विनØ©यसि but HE is telling that HE is आŠतम –  
-
-most dear.
-</details>
 </details>
 
 </div>

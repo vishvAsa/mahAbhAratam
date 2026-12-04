@@ -89,44 +89,6 @@ When a person is devoted to his duty, how he attains perfection, i.e., attains t
 
 'Each devoted to his own duty, man wins perfectness. How the devoted to his duty wins perfectness, listen.'
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P13]] Sloka 18.45
-
-†वे †वे कमnÚयभिरतः संसिÀƒं लभते नरः ।  
-†वकमnनिरतः सिÀƒं यथा विpदति त¼छृणु ।। 45 ॥  
-†वे †वे As told above in one’s own respective कमnणि karmas अभिरत: नर: a person who is willingly  
-engaged संसिÀƒं लभते attains paramapada. †वकमnनिरत: One who is devoted to karmas born of his  
-inherent nature सिÀƒं यथा विpदति how such a one attains Paramapada, तत् शृणु listen to that.  
-†वे †वे - यथोgदते कमnणि अभिरतो नरः संसिÀƒं - परमपद‡ाÀŠं लभते । †वकमnनिरतो यथा सिÀƒं विpदति - परमं पदं  
-‡ाÝोति, तथा शृणु ।  
-†वे †वे - यथोgदते कमnणि अभिरतो नरः – A person who is devoted to his own karmas,  
-संसिÀƒं - परमपद‡ाÀŠं लभते – attains samsiddhi – means Paramapada.  
-†वकमnनिरतो यथा सिÀƒं विpदति - परमं पदं ‡ाÝोति, तथा शृणु – How a person who is devoted to his own  
-
-duties attains Paramapada, listen to that.
-
-†वे †वे कमnणि – To the question ‘what is the need to know the division of varna dharma in moksha  
-
-shastra?’, the answer is given here. The meaning of samsiddhim is given as Paramapada itself.
-
-This is going to be told later as शा¯तं पदम•यम् (18-56) later.  
-The word सििƒ is about नैLक·यnसििƒ which is told later. Following varna and ashrama dharmas  
-
-cultinates in that which is paramapraapya is told here.
-
-To the question that for a shudra who is devoted to his varna dharmas how can Paramapada praapti happen as he does not have adhikaara for upaasanaa etc. The answer is that it leads to attaining better births subsequently and ends in attainment of parama pada. It is said by
-
-shaunaka as, ‘धमn•ाधादयोऽÌयpये पूवाnÁयासाßुगुिÌसते । वणाnवर]वे सं‡ाŠा: संसिÀƒं Dमणी यथा’ (वि.ध. 102-  
-30). Dharmavyaadha was जाति†मर – he remembered his earlier birth. Even then he was devoted  
-
-to his varna dharma. The story of Kaushika brahmana who leaves his parents and goes for tapas and then finds that a Gruhini had more powers than him due to performance of varna ashrama dharma and she directs him to Dharmavyaadha – who looks after his parents very devotedly and tells him what one should do – Dharmavyadha gives general directions but does Page 13 of 91 [[P14]] not do upadesha. All these show how when one is devoted to one’s own varna dharmas attains the ultimate.
-
-†वकमnनिरत: - Now the karmas told in Vedas are about worshipping Indra and other Gods who  
-
-give limited fruits. So how can they lead to Paramapada praapti – that is told in the next sloka. How can one attain Paramapada is told in the following slokas.
-</details>
 </details>
 
 </div>

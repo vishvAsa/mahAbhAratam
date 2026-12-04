@@ -101,42 +101,6 @@ There is no doubt about this.
 
 ‘Whoso will proclaim this Great Secret among My lovers, will love Me deeply and doubtless reach Myself.’
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P74]] Sloka 18.68
-
-य इदं परमं गु«ं मÊ•ेLवभिधा†यति ।  
-भÀ•ं मयि परां कृ]वा मामेवैLय]यसंशयः ।। 68 ॥  
-य: One who इदं परमं गु«ं this supreme mystery that is Gita shastra मÊ•ेषु अभिधा†यति tells among  
-my devotees, such a one मयि परां भÀ•ं कृ]वा having acquired Supreme Devotion towards ME  
-मामेव एLयति and will attain ME only. असंशय: There is no doubt about this.  
-इदं परमं गु«ं मÊ•ेषु यः अभिधा†यति – •ा»या†यति, सः मयि परमां भÀ•ं कृ]वा माम् एव एLयति । न तŸ संशयः ।  
-
-One who expounds this Supreme Mystery among my devotees, he, having acquired Supreme Devotion towards ME, will attain ME only. There is no doubt about this. In this sloka, Bhagavan is telling that one should teach this to those who are fit to receive this upadesha. And such upadesha will finally lead to mokshaphala.
-
-मÊ•ेषु – By telling that it should be taught to devotees, other defects such as not performing  
-
-tapas etc are eliminated. Those who have pure clear mind will not have such defects is the bhaava.
-
-Among devotees also who all should be taught – all four varnas are DवणाधिकाYरs. It is said  
-Dावयेत् चतुरो वणाnन् कॄ]वा ‹ाŒणमÓत:. The greatness of भगवÊि• is such.  
-अभिधा†यति – This means upadesha should be अथnपयnpत – with meanings. That is why bhashya is  
-•ा»या†यति.  
-मयि भÀ•ं परां कॄ]वा - Even teaching to eligible one, योµयाधिकाYरs, will lead to परभि• in the teacher  
-either through karmayoga and others or through भि•योगाØकुर as taught in 12th chapter. This was  
-
-told in 12th chapter. Even those who do not perform karma yoga or jnana yoga but are capable Page 74 of 91
-
-[[P75]] of meditating steadily on Bhagavan with utmost devotion would get परभि•. मयि बुÀƒं निवेशय,  
-अÁयासयोगेन ततो मामि¼छाŠुं, अÁयासेÌयसमथâऽसि म]कमnपरमो भव etc. That is another path which leads to  
-परभि• which is भि•योग. Just as Alwars. That is the meaning. Mere Bhakti is preeti in Bhagavan  
-while परभि• is उपाय for moksha. So teaching to eligible ones will lead to parabhakti itself after  
-which one will attain Bhagavan is what Bhagavan is telling as मामेवैLयसि.  
-मामेव – Those who teach this Gita shastra among my devotees would attain ME only. The  
-अवधारणा एव indicates that Bhagavan will not make them get interested in other meager fruits.  
-असंशय: - This means any doubts are eliminated. संशय itself is prohibited in this aspect.
-</details>
 </details>
 
 </div>

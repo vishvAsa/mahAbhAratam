@@ -108,52 +108,6 @@ then he reaches the brahman. The meaning is that he attains the self devoid of l
 
 'Beginningless and quality-less, this exhaustless exalted ātma, Kaunteya! acts not; is tainted not, though seated in the body.'
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P105]] Sloka 13.31
-
-अना}दnवाि®गुRणnवाnपरमाnमायम°यः ।  
-शरीरTथोऽपि कौzतेय न करोति न लि^यते ।। 31 ॥  
-अना}दnवात् Unborn due to being eternal निगुRणnवात् not having the material qualities of satva, rajas  
-and tamas अयं परमाnमा this Individual Self who is like paramatman for the body अ°य: is  
-indestructible. कौzतेय Hey Arjuna, शरीरTथोऽपि though residing in this body which is subjected to  
-modifications न करोति does not do anything न लि^यते is not tainted by the qualities of the body.  
-
-Page 105 of 112
-
-[[P106]] अयं परमाnमा देहात् नि¤कृ¤य TवTवभावेन निiपितः, शरीरTथः अपि अना}दnवात् – अनारÒयnवाद् अ°यः –  
-°यरहितः, निगुRणnवात् – सyवा}दगुणरहितnवात्, न करोति न लि^यते । देहTवभावैः न लि^यते ।  
-अयं परमाnमा देहात् नि¤कृ¤य TवTवभावेन निiपितः, - This Paramatman – means this Jivatman who has  
-
-been established as of very different nature than that of the body,
-
-शरीरTथः अपि अना}दnवात् – अनारÒयnवाद् - though residing in the body, because of not being born,  
-अ°यः – °यरहितः, - he is avyaya – meaning indestructible,  
-निगुRणnवात् – सyवा}दगुणरहितnवात्, न करोति न लि^यते देहTवभावैः न लि^यते – because of being nirguna  
-
-meaning not having qualities such as satva and others, is not tainted by the qualities of the body.
-
-The वैधoयR or difference in attributes of Jivatman and Prakruti is taught here very clearly. The  
-word अना}दnवात् indicates it is अ°य also. It is well known that whatever is created or born gets  
-
-destroyed.
-
-निगुRणnवात् – This does not negate pान and such qualities. So the word गुण indicates the qualities  
-
-of Prakruti such as satva, rajas and tamas.
-
-न लि^यते – The Atman who is not born, does not have qualities of matter such as satva and  
-
-others and is of the nature of pure consciousness, though residing in the body only, does not
-
-get tainted by शरीर Tवभाव. The body which is told as तत् सmधातु िFमलं िtयोßनं चतु¬वRधाहारमयं शरीरम्  
-(गभª. 1) gets tainted due to संसगR. When cloth contacts dirt, it gets dirty, gets tainted. So sharira is  
-
-like that. Body also when it comes into contact with dirt even for a few seconds, gets tainted with dirt. So a doubt may arise that when Atman is associated so closely inseparably with prakruti from beginningless time, how can he not get tainted by the qualities of prakruti? That is cleared in the next sloka.
-
-Page 106 of 112
-</details>
 </details>
 
 </div>

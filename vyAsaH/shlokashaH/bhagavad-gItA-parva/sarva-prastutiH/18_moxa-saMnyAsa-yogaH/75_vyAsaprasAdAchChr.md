@@ -84,41 +84,6 @@ By the grace of Vyasa i.e., by the benefit of the divine sense of perception, gr
 
 What, direct by Kṛishṇa Himself—the Lord of Yoga,—was narrated, that most Mysterious and Exalted Yoga, I did, by Vyāsa's blessings, hear.
 </details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P86]] Sloka 18.75
-
-•ास‡सादा¼5तवानेत£गु«महं परम् ।  
-योगं योगे¯रा]कृLणा]साiा]कथयतः †वयम् ।। 75 ॥  
-एतत् This परं योगं गु«ं secret teaching that is supreme yoga, †वयं कथयत: योगे¯रात् कृLणात् through  
-Krishna who is Yogeshvara and while he was teaching HIMSELF साiात् अहं •ास‡सादात् Dुतवान् I  
-
-heard directly by the grace of sage Vyasa.
-
-•ास‡सादात् - •ासानुÓहेण gद•चiुःDोŸलाभात् एतत् परं योगा»यं गु«ं योगे¯रात् – „ानबलै¯यnवीयnशि•तेजसां  
-निधेः भगवतः कृLणात् †वयम् एव कथयतः साiात् Dुतवान् अहम् ।  
-
-Vyasaprasaadaat – means by the grace of Vyasa, I gained divine sight and divine ears and because of that the mystery called Supreme Yoga I heard directly from Bhagavan Krishna, who is an abode to the supreme qualities of Jnana, Bala, Aishvarya, Veerya, Shakti and Tejas, while HE was teaching HIMSELF.
-
-•ास‡सादात् – One who is a dullard cannot get rid of his delusion and defects by himself. So it  
-
-was the grace of sage Vyasa because of which Sanjaya gained divine sight and divine sense of hearing and saw directly the Vishvarupa and heard all the teachings directly and this is impossible even to devatas.
-
-परं गु«म् – This is the ultimate secret teaching which I heard Sanjaya says. This shows the  
-
-greatness of Vyasa because it is not possible for everyone to receive such instructions.
-
-योगे¯रात् – The word योग indicates association of क¥याणगुणs. That was told earlier as एतां विभूÀतं  
-योगं च (10-7) where Yoga was explained as being associated with auspicious qualities.  
-†वयं कथयत: - Indicates व•ृ वैलiÚय. It is not like being narrated by someone else but Bhagavan  
-telling directly HIMSELF. It is similar to Agamas which is पˆराŸ†य कॄ]¸†य व•ा नारायण: †वयम्  
-(भा.मो. 359-68).  
-साiा]Dुतवान् – I heard this directly and not through the acharya-shishya paramparaa as told  
-earlier विव†वान् मनवे ‡ाह, मनुYर©वाकवेऽ‹वीत् etc. Or even though I was far away from that place, I  
-
-heard directly he says.
-</details>
 </details>
 
 </div>
