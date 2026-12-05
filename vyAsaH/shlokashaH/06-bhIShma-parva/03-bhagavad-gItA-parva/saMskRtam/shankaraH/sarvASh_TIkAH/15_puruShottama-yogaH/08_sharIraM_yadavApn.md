@@ -6,59 +6,78 @@ title = "08 शरीरं यदवाप्नोति"
 
 ॥15.8॥ --,**यच्चापि** यदा चापि **उत्क्रामति ईश्वरः** देहादि-संघात-स्वामी जीवः;  
 तदा कर्षति  
-इति श्लोकस्य द्वितीय-पादः अर्थ-वशात् प्राथम्येन संबध्यते।  
-यदा च पूर्वस्मात् शरीरात् शरीरान्तरम् **अवाप्नोति**  
-तदा **गृहीत्वा एतानि** मनःषष्ठानि इन्द्रियाणि **संयाति** सम्यक् याति गच्छति।  
-किम् इव इति; आह -- **वायुः** पवनः **गन्धानिव आशयात्** पुष्पादेः॥  
-कानि पुनः तानि --,
-</details>
+इति श्लोकस्य द्वितीय-पादः अर्थ-वशात् प्राथम्येन संबध्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.8॥ --,**यच्चापि** यदा चापि **उत्क्रामति ईश्वरः** देहादिसंघातस्वामी जीवः;  
-तदा कर्षति  
-इति श्लोकस्य द्वितीयपादः अर्थवशात् प्राथम्येन संबध्यते।  
-यदा च पूर्वस्मात् शरीरात् शरीरान्तरम् **अवाप्नोति** तदा **गृहीत्वा एतानि** मनःषष्ठानि इन्द्रियाणि **संयाति** सम्यक् याति गच्छति। किमिव इति; आह -- **वायुः** पवनः **गन्धानिव आशयात्** पुष्पादेः॥ कानि पुनः तानि --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.8 Yat, when; isvarah, the master of the aggregate of the body etc.,
-the individual soul; utkramati, leaves the body, then he draws. Thus,
-the second arter of the verse is treated first for the sake of
-consistency. \[When the soul leaves the body, then it draws the organs
-(see previous verses) from that body. In this way, the second arter of
-the present verse is treated first, because going to another body
-follows the leaving of the earlier one.-M.S.\] Ca api, and even; yat,
-when; it avapnoti, assumes a body other than the earlier one; then,
-grahitva, taking; etani, these, the organs with the mind as their sixth;
-samyati, he leaves, goes away totally \[Samyak, totally-without
-returning in any way to the earlier body.-M.S.\] Like what; In reply the
-Lord says: iva, as; vayuh, the wind (carries away); gandhan, odours;
-asayat, from their receptacles-flowers etc. Which, again, are those
-(organs);
+15.8 Yat, when; isvarah, the master of the aggregate of the body etc., the individual soul; utkramati, leaves the body, then he draws.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥15.8॥ किस कालमें ( आकर्षित करता है )  
   
-जब यह देहादिसंघातका स्वामी जीवात्मा शरीरको छोड़कर जाता है तब ( इनको )
-आकर्षित करता है। ,पहले और इस श्लोकके अर्थकी संगतिके वशसे श्लोकके दूसरे
-पादकी व्याख्या पहले की गयी है। तथा जब यह जीवात्मा; पहले शरीरसे ( निकलकर
-) दूसरे शरीरको पाता है; तब मनसहित इन छः इन्द्रियोंको साथ लेकर जाता है।
-कैसे लेकर जाता है सो बतलाते हैं -- जैसे वायु गन्धके स्थानोंसे यानी
-पुष्पादिसे गन्धको लेकर जाता है; वैसे ही।
+जब यह देहादिसंघातका स्वामी जीवात्मा शरीरको छोड़कर जाता है तब ( इनको ) आकर्षित करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.8॥ स्वस्थाने स्थितानामिन्द्रियाणां जीवेनाकर्षणस्य कालं पृच्छति --
-**कस्मिन्निति।** जीवस्योत्क्रान्तिर्नेश्वरस्येत्याशङ्क्येश्वरशब्दार्थमाह
--- **देहादीति।** उत्क्रान्त्यनन्तरभाविनी गतिरित्येतदर्थवशादित्युक्तम्।
+॥15.8॥ स्वस्थाने स्थितानामिन्द्रियाणां जीवेनाकर्षणस्य कालं पृच्छति -- **कस्मिन्निति।**
+
+</details>
+
+</details>
+
+  
+यदा च पूर्वस्मात् शरीरात् शरीरान्तरम् **अवाप्नोति**  
+तदा **गृहीत्वा एतानि** मनःषष्ठानि इन्द्रियाणि **संयाति** सम्यक् याति गच्छति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, the second arter of the verse is treated first for the sake of consistency. \[When the soul leaves the body, then it draws the organs (see previous verses) from that body. In this way, the second arter of the present verse is treated first, because going to another body follows the leaving of the earlier one.-M.S.\] Ca api, and even; yat, when; it avapnoti, assumes a body other than the earlier one; then, grahitva, taking; etani, these, the organs with the mind as their sixth; samyati, he leaves, goes away totally \[Samyak, totally-without returning in any way to the earlier body.-M.S.\] Like what; In reply the Lord says: iva, as; vayuh, the wind (carries away); gandhan, odours; asayat, from their receptacles-flowers etc. Which, again, are those (organs);
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+,पहले और इस श्लोकके अर्थकी संगतिके वशसे श्लोकके दूसरे पादकी व्याख्या पहले की गयी है। तथा जब यह जीवात्मा; पहले शरीरसे ( निकलकर ) दूसरे शरीरको पाता है; तब मनसहित इन छः इन्द्रियोंको साथ लेकर जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जीवस्योत्क्रान्तिर्नेश्वरस्येत्याशङ्क्येश्वरशब्दार्थमाह -- **देहादीति।** उत्क्रान्त्यनन्तरभाविनी गतिरित्येतदर्थवशादित्युक्तम्।
+
+</details>
+
+</details>
+
+  
+किम् इव इति; आह -- **वायुः** पवनः **गन्धानिव आशयात्** पुष्पादेः॥   
+कानि पुनः तानि --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे लेकर जाता है सो बतलाते हैं -- जैसे वायु गन्धके स्थानोंसे यानी पुष्पादिसे गन्धको लेकर जाता है; वैसे ही।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 अवशिष्टानि श्लोकाक्षराण्याचष्टे -- **यदाचेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -149,5 +168,4 @@ When the Lord acquires a body, and when He leaves it, He takes these and goes, a
 मनःषष्ठान्येतानि सर्वेन्द्रियाणि गृहीत्वा आदाय संयाति  
 लोकान्तरं शरीरान्तरं स्वीकृत्य गच्छतीत्यर्थः ।  
 कानि तानीन्द्रियाणि यदर्थं गृहीत्वा गच्छतीति तत्राह—
-</details>
 </details>

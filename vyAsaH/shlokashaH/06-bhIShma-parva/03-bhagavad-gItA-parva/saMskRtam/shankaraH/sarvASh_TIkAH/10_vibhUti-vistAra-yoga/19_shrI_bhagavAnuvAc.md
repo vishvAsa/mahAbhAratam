@@ -4,49 +4,87 @@ title = "19 श्री भगवानुवाच"
 
 <details><summary>शङ्करः</summary>
 
-॥10.19॥ --,**हन्त** इदानीं **ते** तव **दिव्याः** दिवि भवाः **आत्म-विभूतयः** आत्मनः मम विभूतयः याः ताः **कथयिष्यामि** इत्य् एतत्।  
-**प्राधान्यतः** यत्र यत्र प्रधाना या या विभूतिः  
-तां तां प्रधानां प्राधान्यतः कथयिष्यामि अहं **कुरु-श्रेष्ठ।** अशेषतस् तु वर्ष-शतेनापि न शक्या वक्तुम्; यतः **नास्ति अन्तः विस्तरस्य मे** मम विभूतीनाम् इत्य् अर्थः॥  
-तत्र प्रथमम् एव तावत् श्रृणु --,
-</details>
+॥10.19॥ --,**हन्त** इदानीं **ते** तव **दिव्याः** दिवि भवाः **आत्म-विभूतयः** आत्मनः मम विभूतयः याः ताः **कथयिष्यामि** इत्य् एतत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.19॥ --,**हन्त** इदानीं **ते** तव **दिव्याः** दिवि भवाः **आत्मविभूतयः** आत्मनः मम विभूतयः याः ताः **कथयिष्यामि** इत्येतत्। **प्राधान्यतः** यत्र यत्र प्रधाना या या विभूतिः तां तां प्रधानां प्राधान्यतः कथयिष्यामि अहं **कुरुश्रेष्ठ।** अशेषतस्तु वर्षशतेनापि न शक्या वक्तुम्; यतः **नास्ति अन्तः विस्तरस्य मे** मम विभूतीनाम् इत्यर्थः॥ तत्र प्रथममेव तावत् श्रृणु --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.19 Kuru-srestha, O best of the Kurus; hanta, now; since, on the other
-hand, it is not possible to speak exhaustively of them even in a hundred
-years, (there-fore) pradhanyatah, according to their importance,
-according as those manifestations are pre-eminent in their respective
-spheres; kathayisyami, I shall described; te, to you; atma-vibhutayah,
-My own glories; which are (hi, indeed) divyah, divine, heavenly. Na asti
-there is no; antah, end; me, to My; vistarasya, manifestations. 'Of
-those, now listen to the foremost:'
+10.19 Kuru-srestha, O best of the Kurus; hanta, now; since, on the other hand, it is not possible to speak exhaustively of them even in a hundred years, (there-fore) pradhanyatah, according to their importance, according as those manifestations are pre-eminent in their respective spheres; kathayisyami, I shall described; te, to you; atma-vibhutayah, My own glories; which are (hi, indeed) divyah, divine, heavenly.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.19॥ श्रीभगवान् बोले -- हे कुरुवंशियोंमें श्रेष्ठ अब मैं तुझे अपनी
-दिव्य -- देवलोकमें होनेवाली विभूतियाँ प्रधानतासे बतलाता हूँ अर्थात् मेरी
-जहाँजहाँपर जोजो प्रधानप्रधान विभूतियाँ हैं; उनउन प्रधान विभूतियोंका ही
-मैं प्रधानतासे वर्णन करता हूँ। सम्पूर्णतासे तो वे सैकड़ों वर्षोंमें भी
-नहीं कही जा सकतीं क्योंकि मेरे विस्तारका अर्थात् मेरी विभूतियोंका अन्त
-नहीं है।
+॥10.19॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.19॥ प्रष्टारं विश्रम्भयितुं भगवानुक्तवानित्याह -- **श्रीभगवानिति।**
-हन्तेत्यनुमतिं व्यावर्त्य जिज्ञासावच्छिन्नं कालं दर्शयति --
-**इदानीमिति।** दिवि भवत्वमप्राकृतत्वमस्मदगोचरत्वम्। वाक्यान्वयं द्योतयति
--- **यास्ता इति।** सर्वविभूतीनां वक्तव्यत्वप्राप्तावुक्तम् --
-**यत्रेति।** किमित्यनवशेषतो विभूतयो नोच्यन्ते तत्राह --
-**अशेषतस्त्विति।** तत्र हेतुर्यत इति।
+
+</details>
+
+</details>
+
+  
+**प्राधान्यतः** यत्र यत्र प्रधाना या या विभूतिः  
+तां तां प्रधानां प्राधान्यतः कथयिष्यामि अहं **कुरु-श्रेष्ठ।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्रीभगवान् बोले -- हे कुरुवंशियोंमें श्रेष्ठ अब मैं तुझे अपनी दिव्य -- देवलोकमें होनेवाली विभूतियाँ प्रधानतासे बतलाता हूँ अर्थात् मेरी जहाँजहाँपर जोजो प्रधानप्रधान विभूतियाँ हैं; उनउन प्रधान विभूतियोंका ही मैं प्रधानतासे वर्णन करता हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हन्तेत्यनुमतिं व्यावर्त्य जिज्ञासावच्छिन्नं कालं दर्शयति -- **इदानीमिति।** दिवि भवत्वमप्राकृतत्वमस्मदगोचरत्वम्।
+
+</details>
+
+</details>
+
+अशेषतस् तु वर्ष-शतेनापि न शक्या वक्तुम्; यतः **नास्ति अन्तः विस्तरस्य मे** मम विभूतीनाम् इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Na asti there is no; antah, end; me, to My; vistarasya, manifestations. 'Of those, now listen to the foremost:'
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वाक्यान्वयं द्योतयति -- **यास्ता इति।** सर्वविभूतीनां वक्तव्यत्वप्राप्तावुक्तम् -- **यत्रेति।**
+
+</details>
+
+</details>
+
+  
+तत्र प्रथमम् एव तावत् श्रृणु --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सम्पूर्णतासे तो वे सैकड़ों वर्षोंमें भी नहीं कही जा सकतीं क्योंकि मेरे विस्तारका अर्थात् मेरी विभूतियोंका अन्त नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किमित्यनवशेषतो विभूतयो नोच्यन्ते तत्राह -- **अशेषतस्त्विति।** तत्र हेतुर्यत इति।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -129,5 +167,4 @@ Now will I tell thee of My heavenly Glories, in their prominence, O best of the 
 तस्मात् ब्रह्मात्मा-व्यतिरिक्तत्वेन दिव्या या याः स्वात्म-विभूतयः सन्ति  
 तास्ता विभूतीः प्राधान्यतो हन् ते दानीं ते तुभ्यम् अहं कथयिष्यामि ।  
 स्व-रूप–तटस्थ-लक्षणाभ्याम् आत्मनः स्वरूपमादिशति—
-</details>
 </details>

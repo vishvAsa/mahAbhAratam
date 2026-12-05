@@ -4,64 +4,102 @@ title = "40 अज्ञश्चाश्रद्दधानश्च"
 
 <details><summary>शङ्करः</summary>
 
-॥4.40॥ **अज्ञश् च** अनात्मज्ञश् च **अश्रद्दधानश् च** गुरु-वाक्य-शास्त्रेषु अविश्वासवांश्च **संशयात्मा** च संशय-चित्तश् च **विनश्यति**।  
-अज्ञाश्रद्दधानौ यद्यपि विनश्यतः न तथा यथा संशयात्मा।  
-संशयात्मा तु पापिष्ठः सर्वेषाम्।  
-कथम् **नायं** साधारणो ऽपि **लोको ऽस्ति।** तथा **न परः** लोकः।  
-**न सुखम्** तत्रापि संशयोत्पत्तेः **संशयात्मनः** संशय-चित्तस्य।  
-तस्मात् संशयो न कर्तव्यः॥  
-कस्मात्
-</details>
+॥4.40॥ **अज्ञश् च** अनात्मज्ञश् च **अश्रद्दधानश् च** गुरु-वाक्य-शास्त्रेषु अविश्वासवांश्च **संशयात्मा** च संशय-चित्तश् च **विनश्यति**।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.40॥ **अज्ञश्च** अनात्मज्ञश्च **अश्रद्दधानश्च** गुरुवाक्यशास्त्रेषु अविश्वासवांश्च **संशयात्मा** च संशयचित्तश्च **विनश्यति**। अज्ञाश्रद्दधानौ यद्यपि विनश्यतः न तथा यथा संशयात्मा। संशयात्मा तु पापिष्ठः सर्वेषाम्। कथम् **नायं** साधारणोऽपि **लोकोऽस्ति।** तथा **न परः** लोकः। **न सुखम्** तत्रापि संशयोत्पत्तेः **संशयात्मनः** संशयचित्तस्य। तस्मात् संशयो न कर्तव्यः॥ कस्मात्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.40 Ajnah, one who is ignorant, who has not known the Self; and
-asradda-dhanah, who is faithless; \[Ast. adds here: guruvakya-sastresu
-avisvasavan, who has no faith in the instructions of the teacher and the
-scriptures.-Tr.\] and samsaya-atma, who has a doubting mind; vinasyati,
-perishes. Although the ignorant and the faithless get ruined, yet it is
-not to the extent that a man with a doubting mind does. As for one with
-a doubting mind, he is the most vicious of them all. How; Na ayam lokah,
-neither this world which is familiar; na, nor also; parah, the next
-world; na sukham, nor happiness; asti, exist; samsaya-atmanah, for one
-who has a doubting mind. For doubt is possible even with regard to them!
-Therefore one should not entertain doubt. Why;
+4.40 Ajnah, one who is ignorant, who has not known the Self; and asradda-dhanah, who is faithless; \[Ast. adds here: guruvakya-sastresu avisvasavan, who has no faith in the instructions of the teacher and the scriptures.-Tr.\] and samsaya-atma, who has a doubting mind; vinasyati, perishes. Although the ignorant and the faithless get ruined, yet it is not to the extent that a man with a doubting mind does.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.40॥ इस विषयमें संशय नहीं करना चाहिये क्योंकि संशय बड़ा पापी है। कैसे
-सो कहते हैं जो अज्ञ यानी आत्मज्ञानसे रहित है जो अश्रद्धालु है और जो
-संशयात्मा है ये तीनों नष्ट हो जाते हैं। यद्यपि अज्ञानी और अश्रद्धालु भी
-नष्ट होते हैं परंतु जैसा संशयात्मा नष्ट होता है वैसे नहीं क्योंकि इन
-सबमें संशयात्मा अधिक पापी है। अधिक पापी कैसे है ( सो कहते हैं )
-संशयात्माको अर्थात् जिसके चित्तमें संशय है उस पुरुषको न तो यह साधारण
-मनुष्यलोक मिलता है न परलोक मिलता है और न सुख ही मिलता है क्योंकि वहाँ भी
-संशय होना सम्भव है इसलिये संशय नहीं करना चाहिये।
+॥4.40॥ इस विषयमें संशय नहीं करना चाहिये क्योंकि संशय बड़ा पापी है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.40॥ उत्तर-श्लोकस्य पातनिकां करोति **अत्रेति।**
-यथोक्त-साधनवानुपदेशमपेक्ष्याचिरेण ब्रह्म साक्षात्-करोति
-साक्षात्-कृत-ब्रह्मत्वे ऽचिरेणैव मोक्षं प्राप्नोतीत्येषो ऽर्थः सप्तम्या
-परामृश्यते।  
-संशयस्याकर्तव्यत्वे हेतुम् आह **पापिष्ठो** **हीति।** उक्तं
-हेतुं प्रश्न-पूर्वकम् उत्तर-श्लोकेन साधयति **कथम् इति।** अज्ञादश्रद्-दधानाच् च
-संशय-चित्तस्य विशेषमादर्शयति **नायम् इति।** द्वितीय-विभाग-विभजनार्थं भूमिकां
-करोति **अज्ञेति।** अज्ञादीनां मध्ये संशयात्मनो यत् पापिष्ठत्वं
-तत्-प्रश्नद्वारा प्रकटयति **कथम् इति।** लोक-द्वयस्य तत्-प्रयुक्त-सुखस्य चाभावे
-हेतुम् आह **तत्रापीति।** संशय-चित्तस्य सर्वत्र
-संशय-प्रवृत्तेर् दुर्निवारत्वादित्यर्थः।  
-संशयस्यानर्थ-मूलत्वे स्थिते
-फलितम् आह **तस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+अज्ञाश्रद्दधानौ यद्यपि विनश्यतः न तथा यथा संशयात्मा।   
+संशयात्मा तु पापिष्ठः सर्वेषाम्।   
+कथम् **नायं** साधारणो ऽपि **लोको ऽस्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As for one with a doubting mind, he is the most vicious of them all.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे सो कहते हैं जो अज्ञ यानी आत्मज्ञानसे रहित है जो अश्रद्धालु है और जो संशयात्मा है ये तीनों नष्ट हो जाते हैं। यद्यपि अज्ञानी और अश्रद्धालु भी नष्ट होते हैं परंतु जैसा संशयात्मा नष्ट होता है वैसे नहीं क्योंकि इन सबमें संशयात्मा अधिक पापी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यथोक्त-साधनवानुपदेशमपेक्ष्याचिरेण ब्रह्म साक्षात्-करोति साक्षात्-कृत-ब्रह्मत्वे ऽचिरेणैव मोक्षं प्राप्नोतीत्येषो ऽर्थः सप्तम्या परामृश्यते। संशयस्याकर्तव्यत्वे हेतुम् आह **पापिष्ठो** **हीति।** उक्तं हेतुं प्रश्न-पूर्वकम् उत्तर-श्लोकेन साधयति **कथम् इति।** अज्ञादश्रद्-दधानाच् च संशय-चित्तस्य विशेषमादर्शयति **नायम् इति।** द्वितीय-विभाग-विभजनार्थं भूमिकां करोति **अज्ञेति।** अज्ञादीनां मध्ये संशयात्मनो यत् पापिष्ठत्वं तत्-प्रश्नद्वारा प्रकटयति **कथम् इति।**
+
+</details>
+
+</details>
+
+तथा **न परः** लोकः।   
+**न सुखम्** तत्रापि संशयोत्पत्तेः **संशयात्मनः** संशय-चित्तस्य।   
+तस्मात् संशयो न कर्तव्यः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How; Na ayam lokah, neither this world which is familiar; na, nor also; parah, the next world; na sukham, nor happiness; asti, exist; samsaya-atmanah, for one who has a doubting mind. For doubt is possible even with regard to them! Therefore one should not entertain doubt.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अधिक पापी कैसे है ( सो कहते हैं ) संशयात्माको अर्थात् जिसके चित्तमें संशय है उस पुरुषको न तो यह साधारण मनुष्यलोक मिलता है न परलोक मिलता है और न सुख ही मिलता है क्योंकि वहाँ भी संशय होना सम्भव है इसलिये संशय नहीं करना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+लोक-द्वयस्य तत्-प्रयुक्त-सुखस्य चाभावे हेतुम् आह **तत्रापीति।** संशय-चित्तस्य सर्वत्र संशय-प्रवृत्तेर् दुर्निवारत्वादित्यर्थः।
+
+</details>
+
+</details>
+
+  
+कस्मात्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Why;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संशयस्यानर्थ-मूलत्वे स्थिते फलितम् आह **तस्माद् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -198,5 +236,4 @@ The ignorant, the faithless, and one of doubting self, is ruined. There is neith
 सर्वत्र संशयितृत्वेन न हि तस्यैहिकामुष्मिकसुख-गन्धो ऽप्यस्ति ।  
 अतस् तेभ्यः संशयात्मैव पापिष्ठतम इत्य् अर्थः ।  
 अध्यायद्वयोक्तनिष्ठाद्वयमुपसंहरति—
-</details>
 </details>

@@ -4,86 +4,98 @@ title = "19 य एनम्"
 
 <details><summary>शङ्करः</summary>
 
-॥2.19॥  
+॥2.19॥   
   
 **य एनं** प्रकृतं देहिनं **वेत्ति** विजानाति **हन्तारं** हनन-क्रियायाः कर्तारं **यश् च एनम्** अन्यो **मन्यते हतं** देह-हननेन हतः अहम् इति हनन-क्रियायाः  
-कर्म-भूतम् **तौ उभौ न विजानीतः** न ज्ञातवन्तौ अविवेकेन आत्मानम्।  
-हन्ता अहम् हतः अस्मि अहम् इति देह-हननेन आत्मानम्  
-अहं-प्रत्यय-विषयं यौ विजानीतः तौ आत्म-स्वरूपानभिज्ञौ इत्य् अर्थः।  
-यस्मात् न **अयम्** आत्मा **हन्ति** न हनन-क्रियायाः कर्ता भवति **न** च **हन्यते**  
-न च कर्म भवतीत्यर्थः अविक्रियत्वात्॥  
-कथम् अविक्रय आत्मेति द्वितीयो मन्त्रः
-</details>
+कर्म-भूतम् **तौ उभौ न विजानीतः** न ज्ञातवन्तौ अविवेकेन आत्मानम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.19॥  
-  
-**य एनं** प्रकृतं देहिनं **वेत्ति** विजानाति **हन्तारं** हननक्रियायाः कर्तारं **यश्च एनम्** अन्यो **मन्यते हतं** देहहननेन हतः अहम् इति हननक्रियायाः कर्मभूतम् **तौ उभौ न विजानीतः** न ज्ञातवन्तौ अविवेकेन आत्मानम्। हन्ता अहम् हतः अस्मि अहम् इति देहहननेन आत्मानमहंप्रत्ययविषयं यौ विजानीतः तौ आत्मस्वरूपानभिज्ञौ इत्यर्थः। यस्मात् न **अयम्** आत्मा **हन्ति** न हननक्रियायाः कर्ता भवति **न** च **हन्यते** न च कर्म भवतीत्यर्थः अविक्रियत्वात्॥  
-कथमविक्रय आत्मेति द्वितीयो मन्त्रः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.19 But the ideas that you have, 'Bhisma and others are neing killed by
-me in war; I am surely their killer' this idea of yours is false. How;
-Yah, he who; vetti, thinks; of enam, this One, the embodied One under
-consideration; as hantaram, the killer, the agent of the act of killing;
-ca, and; yah, he who, the other who; manyate, thinks; of enam, this One;
-as hatam, the killed (who thinks) 'When the body is killed, I am myself
-killed; I become the object of the act of killing'; ubhau tau, both of
-them; owing to non-discrimination, na, do not; vijanitah, know the Self
-which is the subject of the consciousness of 'I'. The meaning is: On the
-killing of the body, he who thinks of the Self ( the content of the
-consciousness of 'I' ) \[The Ast. omits this phrase from the precedig
-sentence and includes it in this place. The A.A. has this phrase in both
-the places.-Tr.\] as 'I am the killer', and he who thinks, 'I have been
-killed', both of them are ignorant of the nature of the Self. For, ayam,
-this Self; owing to Its changelessness, na hanti, does not kill, does
-not become the agent of the act of killing; na hanyate, nor is It
-killed, i.e. It does not become the object (of the act of killing). The
-second verse is to show how the Self is changeless:
+2.19 But the ideas that you have, 'Bhisma and others are neing killed by me in war; I am surely their killer' this idea of yours is false. How; Yah, he who; vetti, thinks; of enam, this One, the embodied One under consideration; as hantaram, the killer, the agent of the act of killing; ca, and; yah, he who, the other who; manyate, thinks; of enam, this One; as hatam, the killed (who thinks) 'When the body is killed, I am myself killed; I become the object of the act of killing'; ubhau tau, both of them; owing to non-discrimination, na, do not; vijanitah, know the Self which is the subject of the consciousness of 'I'.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.19॥ जो तू मानता है कि मेरेद्वारा युद्धमें भीष्मादि मारे जायँगे मैं
-ही उनका मारनेवाला हूँ यह तेरी बुद्धि ( भावना ) सर्वथा मिथ्या है। कैसे  
-  
-जिसका वर्णन ऊपरसे आ रहा है इस आत्माको जो मारनेवाला समझता है अर्थात्
-हननक्रियाका कर्ता  
-  
-मानता है और जो दूसरा ( कोई ) इस आत्माको देहके नाशसे मैं नष्ट हो गया ऐसे
-नष्ट हुआ मानता है अर्थात् हननक्रियाका कर्म मानता है।  
-वे दोनों ही अहंप्रत्ययके विषयभूत आत्माको अविवेकके कारण नहीं जानते।  
-अभिप्राय यह कि जो शरीरके मरनेसे आत्माको मैं मारनेवाला हूँ मैं मारा गया
-हूँ इस प्रकार जानते हैं वे दोनों ही आत्मस्वरूपसे अनभिज्ञ हैं।  
-क्योंकि यह आत्मा विकाररहित होनेके कारण न तो किसीको मारता है और न मारा
-जाता है अर्थात् न तो हननक्रियाका कर्ता होता है और न कर्म होता है।
+॥2.19॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.19॥ अविनाशि तु तद् विद्धि इत्य्-अत्र पूर्वार्धेन
-तत्-पदार्थ-समर्थनम् उत्तरार्धेन निरीश्वरवाद् अस्य परिणाम् अवाद् अस्य वा
-निराकरणमात्मनि जन्मादि-प्रतिभानस्यौपचारिकत्व-प्रदर्शनार्थमन्तवन्त इत्यादि
-वचनम् इति केचित्।  
-अस्तु नामायम् अपि पन्थाः।  
-पूर्वोक्तस्य
-गीताशास्त्रार्थस्योत्प्रेक्षा-मात्र-मूलत्वं निराकर्तुं मन्त्र-द्वयं
-भगवानानीतवान् इति श्लोक-द्वयस्य संगतिं दर्शयति **शोक-मोहादीति।** तत्र
-प्रथम-मन्त्रस्य संगतिम् आह **यत्त्विति।** प्रत्यक्ष-निबन्धनत्वाद् अमुष्या
-बुद्धेर् मृषात्वमयुक्तमित्याक्षिपति **कथम् इति।**
-प्रत्यक्षस्याज्ञान-प्रसूतत्वेन  
-अभासत्वात् तत्-कृता बुद्धिर् न प्रमेति परिहरति
-**य एनम् इति।**हन्ता चेन्मन्यते हन्तुम् इत्याद्यामृचमर्थतो दर्शयित्वा
-व्याचष्टे **य** **एनम् इति।** हन्तारं हतं वात्मानं मन्यमानस्य
-कथम् अज्ञानमित्याशङ्क्याह **हन्ताहम् इति।** हन्तृत्वादि-ज्ञानम् अज्ञानमित्य् अत्र
-हेतुम् आह **यस्माद् इति।** आत्मनो हननं प्रति कर्तृत्व-कर्मत्वयोर् अभावे हेतुं
-दर्शयति **अविक्रियत्वाद् इति।  
+॥2.19॥ अविनाशि तु तद् विद्धि इत्य्-अत्र पूर्वार्धेन तत्-पदार्थ-समर्थनम् उत्तरार्धेन निरीश्वरवाद् अस्य परिणाम् अवाद् अस्य वा निराकरणमात्मनि जन्मादि-प्रतिभानस्यौपचारिकत्व-प्रदर्शनार्थमन्तवन्त इत्यादि वचनम् इति केचित्। अस्तु नामायम् अपि पन्थाः। पूर्वोक्तस्य गीताशास्त्रार्थस्योत्प्रेक्षा-मात्र-मूलत्वं निराकर्तुं मन्त्र-द्वयं भगवानानीतवान् इति श्लोक-द्वयस्य संगतिं दर्शयति **शोक-मोहादीति।** तत्र प्रथम-मन्त्रस्य संगतिम् आह **यत्त्विति।** प्रत्यक्ष-निबन्धनत्वाद् अमुष्या बुद्धेर् मृषात्वमयुक्तमित्याक्षिपति **कथम् इति।** प्रत्यक्षस्याज्ञान-प्रसूतत्वेन  
+अभासत्वात् तत्-कृता बुद्धिर् न प्रमेति परिहरति **य एनम् इति।**हन्ता चेन्मन्यते हन्तुम् इत्याद्यामृचमर्थतो दर्शयित्वा व्याचष्टे **य** **एनम् इति।** हन्तारं हतं वात्मानं मन्यमानस्य कथम् अज्ञानमित्याशङ्क्याह **हन्ताहम् इति।**
+
+</details>
+
+</details>
+
+  
+हन्ता अहम् हतः अस्मि अहम् इति देह-हननेन आत्मानम्  
+अहं-प्रत्यय-विषयं यौ विजानीतः तौ आत्म-स्वरूपानभिज्ञौ इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The meaning is: On the killing of the body, he who thinks of the Self ( the content of the consciousness of 'I' ) \[The Ast. omits this phrase from the precedig sentence and includes it in this place. The A.A. has this phrase in both the places.-Tr.\] as 'I am the killer', and he who thinks, 'I have been killed', both of them are ignorant of the nature of the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो तू मानता है कि मेरेद्वारा युद्धमें भीष्मादि मारे जायँगे मैं ही उनका मारनेवाला हूँ यह तेरी बुद्धि ( भावना ) सर्वथा मिथ्या है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हन्तृत्वादि-ज्ञानम् अज्ञानमित्य् अत्र हेतुम् आह **यस्माद् इति।** आत्मनो हननं प्रति कर्तृत्व-कर्मत्वयोर् अभावे हेतुं दर्शयति **अविक्रियत्वाद् इति।  
 **
+
+</details>
+
+</details>
+
+  
+यस्मात् न **अयम्** आत्मा **हन्ति** न हनन-क्रियायाः कर्ता भवति **न** च **हन्यते**  
+न च कर्म भवतीत्यर्थः अविक्रियत्वात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, ayam, this Self; owing to Its changelessness, na hanti, does not kill, does not become the agent of the act of killing; na hanyate, nor is It killed, i.e. It does not become the object (of the act of killing).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे  
+  
+जिसका वर्णन ऊपरसे आ रहा है इस आत्माको जो मारनेवाला समझता है अर्थात् हननक्रियाका कर्ता  
+  
+मानता है और जो दूसरा ( कोई ) इस आत्माको देहके नाशसे मैं नष्ट हो गया ऐसे नष्ट हुआ मानता है अर्थात् हननक्रियाका कर्म मानता है। वे दोनों ही अहंप्रत्ययके विषयभूत आत्माको अविवेकके कारण नहीं जानते। अभिप्राय यह कि जो शरीरके मरनेसे आत्माको मैं मारनेवाला हूँ मैं मारा गया हूँ इस प्रकार जानते हैं वे दोनों ही आत्मस्वरूपसे अनभिज्ञ हैं। क्योंकि यह आत्मा विकाररहित होनेके कारण न तो किसीको मारता है और न मारा जाता है अर्थात् न तो हननक्रियाका कर्ता होता है और न कर्म होता है।
+
+</details>
+
+</details>
+
+  
+कथम् अविक्रय आत्मेति द्वितीयो मन्त्रः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The second verse is to show how the Self is changeless:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -345,5 +357,4 @@ Whoever looks upon Him as the slayer, and whoever looks upon Him as the slain, b
 तथोच्यते यथैतेषां शरीरं घातितं चेद् एते मरिष्यन्तीति।  
 अतस्त्वयाऽत्र तत्त्वं न विज्ञायते।  
 तत्त्वतस् तु विचारे क्रियमाणे नैव त्वम् एतेषां हन्ता नापि चैते त्वया वध्याः॥१९॥
-</details>
 </details>

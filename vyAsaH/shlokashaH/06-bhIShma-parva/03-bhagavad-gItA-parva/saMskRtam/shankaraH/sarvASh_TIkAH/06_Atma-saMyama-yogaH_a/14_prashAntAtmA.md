@@ -6,91 +6,102 @@ title = "14 प्रशान्तात्मा"
 
 ॥6.14॥ **प्रशान्तात्मा** प्रकर्षेण शान्तः आत्मा अन्तःकरणं यस्य सो ऽयं प्रशान्तात्मा **  
 विगतभीः** विगत-भयः **ब्रह्मचारि-व्रते स्थितः**  
-ब्रह्मचारिणो व्रतं ब्रह्मचर्यं गुरु-शुश्रूषाभिक्षान्न-भुक्त्यादि तस्मिन् स्थितः तद् अनुष्ठाता भवेद् इत्य् अर्थः।  
-किञ्च **मनः संयम्य** मनसः वृत्तीः उपसंहृत्य  
-इत्य् एतत् **मच्-चित्तः** मयि परमेश्वरे चित्तं यस्य सो ऽयं मच्-चित्तः **युक्तः** समाहितः सन् **आसीत** उपविशेत्।  
-**मत्-परः** अहं परो यस्य सो ऽयं मत्परो भवति।  
-कश्चित् रागी स्त्री-चित्तः न तु स्त्रियम् एव परत्वेन गृह्णाति किं तर्हि राजानं महाद् एवं वा।  
-अयं तु मच्-चित्तो मत्-परश् च॥  
-अथेदानीं योग-फलमुच्यते
-</details>
+ब्रह्मचारिणो व्रतं ब्रह्मचर्यं गुरु-शुश्रूषाभिक्षान्न-भुक्त्यादि तस्मिन् स्थितः तद् अनुष्ठाता भवेद् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.14॥ **प्रशान्तात्मा** प्रकर्षेण शान्तः आत्मा अन्तःकरणं यस्य सोऽयं प्रशान्तात्मा **विगतभीः** विगतभयः **ब्रह्मचारिव्रते स्थितः** ब्रह्मचारिणो व्रतं ब्रह्मचर्यं गुरुशुश्रूषाभिक्षान्नभुक्त्यादि तस्मिन् स्थितः तदनुष्ठाता भवेदित्यर्थः। किञ्च **मनः संयम्य** मनसः वृत्तीः उपसंहृत्य इत्येतत् **मच्चित्तः** मयि परमेश्वरे चित्तं यस्य सोऽयं मच्चित्तः **युक्तः** समाहितः सन् **आसीत** उपविशेत्। **मत्परः** अहं परो यस्य सोऽयं मत्परो भवति। कश्चित् रागी स्त्रीचित्तः न तु स्त्रियमेव परत्वेन गृह्णाति किं तर्हि राजानं महादेवं वा। अयं तु मच्चित्तो मत्परश्च॥ अथेदानीं योगफलमुच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.14 Dharayan, holding; kaya-siro-girvam, the body (torso), head and
-neck; samam, erect; and acalam, still-movement is possible for one (even
-while) holding these erect; therefore it is specified, 'still'-;
-sthirah, being steady, i.e. remaining steady; sampreksya, looking svam
-nasikagram, at tip of his own nose -looking at it intently, as it were;
-ca, and; anavalokayan, not looking; disah, around, i.e. not glancing now
-and then in various directions-. The words 'as it were' are to be
-understood because what is intended here is not an injunction for
-looking at the tip of one's own nose! What then; It is the fixing the
-gaze of the eyes by withdrawing it from external objects; and that is
-enjoined with a veiw to concentrating the mind. \[What is sought to be
-presented here as the primary objective is the concentration of mind. If
-the gaze be directed outward, then it will result in interrupting that
-concentration. Therefore the purpose is to first fix the gaze of the
-eyes within.\] If the intention were merely the looking at the tip of
-the nose, then the mind would remain fixed there itself, not on the
-Self! In, 'Making the mind fixed in the Self' (25), the Lord will speak
-of concentrating the mind verily on the Self. Therefore, owing to the
-missing word iva (as it were), it is merely the withdrawl of the gaze
-that is implied by sampreksya (looking). Further, prasantatma, with a
-placid mind, with a mind completely at peace; vigata-bhih, free from
-fear sthitah, firm; brahmacari-vrate, in the vow of a celibate, the vow
-cosisting in serivce of the teacher, eating food got by beggin,
-etc.-firm in that, i.e. he should follow these; besides, mat-cittah,
-with the mind fixed on Me who am the supreme God; samyamya, by
-controlling; manah, the mind, i.e. by stopping the modifications of the
-mind; yuktah, through concentration, i.e. by becoming concentrated;
-asita, he should remain seated; matparah, with Me as the supreme Goal.
-Some passionate person may have his mind on a woman, but he does not
-accept the woman as his supreme Goal. What then; He accepts the king or
-Sive as his goal. But this one (the yogi) not only has his mind on Me
-but has Me as his Goal. After that, now is being stated the result of
-Yoga:
+6.14 Dharayan, holding; kaya-siro-girvam, the body (torso), head and neck; samam, erect; and acalam, still-movement is possible for one (even while) holding these erect; therefore it is specified, 'still'-; sthirah, being steady, i.e. remaining steady; sampreksya, looking svam nasikagram, at tip of his own nose -looking at it intently, as it were; ca, and; anavalokayan, not looking; disah, around, i.e. not glancing now and then in various directions-. The words 'as it were' are to be understood because what is intended here is not an injunction for looking at the tip of one's own nose!
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.14॥ तथा प्रशान्तात्मा अच्छी प्रकारसे शान्त हुए अन्तःकरणवाला विगतभी
-निर्भय और ब्रह्मचारियोंके व्रतमें स्थित हुआ अर्थात् ब्रह्मचर्य गुरुसेवा
-भिक्षाभोजन आदि जो ब्रह्मचारीके व्रत हैं उनमें स्थित हुआ उनका अनुष्ठान
-करनेवाला होकर और मनका संयम करके अर्थात् मनकी वृत्तियोंका उपसंहार करके
-तथा मुझमें चित्तवाला अर्थात् मुझ परमेश्वरमें ही जिसका चित्त लग गया है
-ऐसा मच्चित्त होकर तथा समाहितचित्त होकर और मुझे ही सर्वश्रेष्ठ माननेवाला
-अर्थात् मैं ही जिसके मतमें सबसे श्रेष्ठ हूँ ऐसा होकर बैठे। कोई
-स्त्रीप्रेमी स्त्रीमें चित्तवाला हो सकता है परंतु वह स्त्रीको सबसे
-श्रेष्ठ नहीं समझता। तो किसको समझता है वह राजाको या महादेवको स्त्रीकी
-अपेक्षा श्रेष्ठ समझता है परंतु यह साधक तो चित्त भी मुझमें ही रखता है और
-मुझे ही सबसे अधिक श्रेष्ठ भी समझता है।
+॥6.14॥ तथा प्रशान्तात्मा अच्छी प्रकारसे शान्त हुए अन्तःकरणवाला विगतभी निर्भय और ब्रह्मचारियोंके व्रतमें स्थित हुआ अर्थात् ब्रह्मचर्य गुरुसेवा भिक्षाभोजन आदि जो ब्रह्मचारीके व्रत हैं उनमें स्थित हुआ उनका अनुष्ठान करनेवाला होकर और मनका संयम करके अर्थात् मनकी वृत्तियोंका उपसंहार करके तथा मुझमें चित्तवाला अर्थात् मुझ परमेश्वरमें ही जिसका चित्त लग गया है ऐसा मच्चित्त होकर तथा समाहितचित्त होकर और मुझे ही सर्वश्रेष्ठ माननेवाला अर्थात् मैं ही जिसके मतमें सबसे श्रेष्ठ हूँ ऐसा होकर बैठे।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.14॥ योगं युञ्जानस्य विशेषणान्तराणि दर्शयति **किञ्चेति।** अन्तःकरणस्य
-प्रशान्ती राग-द्वेषादि-दोष-राहित्यं तस्याश् च प्रकर्षो रागादि-हेतोर् अपि
-निवृत्तिः विगत-भयत्वं सर्व-कर्म-परित्यागे
-शास्त्रीय-निश्चय-वशान् निः-संदिग्ध-बुद्धित्वम्।  
-भिक्षा-भुक्त्यादीत्यादि-शब्देन
-त्रिषवण-स्नानशौचाचमनादि गृह्यते।  
-विशेषणान्तरम् आह **किञ्चेति।** उपसंहृत्य
-योग-निष्ठो भवेद् इति शेषः।  
-मनो-वृत्त्य्-उपसंहारे ध्यानम् अपि न सिध्येत् तस्य
-तद् वृत्त्य्-आवृत्ति-रूपत्वाद् इत्य् आशङ्क्याह **मच्चित्त इति।**
-विषयान्तर-विषयम् अनो-वृत्त्य्-उपसंहारेणात्मन्येव तन्-नियमनान्न
-ध्यानानुपपत्तिर् इत्यर्थः।  
-मच्-चित्तत्वेनैव मत्-परत्वस्य सिद्धत्वान् मत्पर
-इति पृथग्-विशेषणमनर्थकमित्याशङ्क्याह **भवतीति।**
-अन्तःकरण-शुद्धिर् योगस्यावान्तर-फलम्।
+॥6.14॥ योगं युञ्जानस्य विशेषणान्तराणि दर्शयति **किञ्चेति।** अन्तःकरणस्य प्रशान्ती राग-द्वेषादि-दोष-राहित्यं तस्याश् च प्रकर्षो रागादि-हेतोर् अपि निवृत्तिः विगत-भयत्वं सर्व-कर्म-परित्यागे शास्त्रीय-निश्चय-वशान् निः-संदिग्ध-बुद्धित्वम्।
+
+</details>
+
+</details>
+
+  
+किञ्च **मनः संयम्य** मनसः वृत्तीः उपसंहृत्य  
+इत्य् एतत् **मच्-चित्तः** मयि परमेश्वरे चित्तं यस्य सो ऽयं मच्-चित्तः **युक्तः** समाहितः सन् **आसीत** उपविशेत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What then; It is the fixing the gaze of the eyes by withdrawing it from external objects; and that is enjoined with a veiw to concentrating the mind. \[What is sought to be presented here as the primary objective is the concentration of mind. If the gaze be directed outward, then it will result in interrupting that concentration. Therefore the purpose is to first fix the gaze of the eyes within.\] If the intention were merely the looking at the tip of the nose, then the mind would remain fixed there itself, not on the Self! In, 'Making the mind fixed in the Self' (25), the Lord will speak of concentrating the mind verily on the Self. Therefore, owing to the missing word iva (as it were), it is merely the withdrawl of the gaze that is implied by sampreksya (looking). Further, prasantatma, with a placid mind, with a mind completely at peace; vigata-bhih, free from fear sthitah, firm; brahmacari-vrate, in the vow of a celibate, the vow cosisting in serivce of the teacher, eating food got by beggin, etc.-firm in that, i.e. he should follow these; besides, mat-cittah, with the mind fixed on Me who am the supreme God; samyamya, by controlling; manah, the mind, i.e. by stopping the modifications of the mind; yuktah, through concentration, i.e. by becoming concentrated; asita, he should remain seated; matparah, with Me as the supreme Goal.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भिक्षा-भुक्त्यादीत्यादि-शब्देन त्रिषवण-स्नानशौचाचमनादि गृह्यते। विशेषणान्तरम् आह **किञ्चेति।** उपसंहृत्य योग-निष्ठो भवेद् इति शेषः। मनो-वृत्त्य्-उपसंहारे ध्यानम् अपि न सिध्येत् तस्य तद् वृत्त्य्-आवृत्ति-रूपत्वाद् इत्य् आशङ्क्याह **मच्चित्त इति।**
+
+</details>
+
+</details>
+
+  
+**मत्-परः** अहं परो यस्य सो ऽयं मत्परो भवति।   
+कश्चित् रागी स्त्री-चित्तः न तु स्त्रियम् एव परत्वेन गृह्णाति किं तर्हि राजानं महाद् एवं वा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Some passionate person may have his mind on a woman, but he does not accept the woman as his supreme Goal. What then; He accepts the king or Sive as his goal.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कोई स्त्रीप्रेमी स्त्रीमें चित्तवाला हो सकता है परंतु वह स्त्रीको सबसे श्रेष्ठ नहीं समझता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विषयान्तर-विषयम् अनो-वृत्त्य्-उपसंहारेणात्मन्येव तन्-नियमनान्न ध्यानानुपपत्तिर् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+अयं तु मच्-चित्तो मत्-परश् च॥   
+अथेदानीं योग-फलमुच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But this one (the yogi) not only has his mind on Me but has Me as his Goal. After that, now is being stated the result of Yoga:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो किसको समझता है वह राजाको या महादेवको स्त्रीकी अपेक्षा श्रेष्ठ समझता है परंतु यह साधक तो चित्त भी मुझमें ही रखता है और मुझे ही सबसे अधिक श्रेष्ठ भी समझता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मच्-चित्तत्वेनैव मत्-परत्वस्य सिद्धत्वान् मत्पर इति पृथग्-विशेषणमनर्थकमित्याशङ्क्याह **भवतीति।** अन्तःकरण-शुद्धिर् योगस्यावान्तर-फलम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -217,5 +228,4 @@ Serene-minded, fearless, firm in the vow of godly life, having restrained the mi
 अहं प्रत्यगभेदेन वासुदेव एव परः परम-पुरुषार्थो यस्य सो ऽयं मत्परः एवं-भूतो योगी युक्तः समाहितः सन्नासीत  
 यथोक्तासनमुपविशेदित्यर्थः ।  
 एवमभ्यासफलमाह-
-</details>
 </details>

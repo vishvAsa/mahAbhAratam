@@ -5,45 +5,43 @@ title = "31 सर्वभूतस्थितं यो"
 <details><summary>शङ्करः</summary>
 
 ॥6.31॥ **सर्वथा** सर्व-प्रकारैः **वर्तमानो ऽपि** सम्यग्दर्शी **योगी मयि** वैष्णवे परमे पदे **वर्तते** नित्यम् उक्त एव सः न मोक्षं प्रति  
-केनचित् प्रतिबध्यते इत्य् अर्थः॥  
-किञ्च अन्यत्
-</details>
+केनचित् प्रतिबध्यते इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.31॥ **सर्वथा** सर्वप्रकारैः **वर्तमानोऽपि** सम्यग्दर्शी **योगी मयि** वैष्णवे परमे पदे **वर्तते** नित्यमुक्त एव सः न मोक्षं प्रति केनचित् प्रतिबध्यते इत्यर्थः॥ किञ्च अन्यत्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.31 This being so, i.e. after reiterating (in the first line of the
-present verse) the idea of full realization contained in the previous
-verse, the result of that (realization), viz Liberation, is being spoken
-of (in the second line): The yogi, the man of full realization; vartate,
-exists; mayi, in Me, in the supreme state of Visnu; sarvatha api, in
-whatever condition; vartamanah, he may be. He is verily ever-free. The
-idea is that he is not obstructed from Liberation by anything.
-Furthermore,
+6.31 This being so, i.e. after reiterating (in the first line of the present verse) the idea of full realization contained in the previous verse, the result of that (realization), viz Liberation, is being spoken of (in the second line): The yogi, the man of full realization; vartate, exists; mayi, in Me, in the supreme state of Visnu; sarvatha api, in whatever condition; vartamanah, he may be. He is verily ever-free.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.31॥ ( एकत्व भावमें स्थित हुआ जो पुरुष सम्पूर्ण भूतोंमें स्थित मुझ
-वासुदेवको भजता है ) इस प्रकार पहले श्लोकके अर्थरूप यथार्थ ज्ञानका इस आधे
-श्लोकसे अनुवाद करके उसके फलस्वरूप मोक्षका विधान करते हैं। वह पूर्ण
-ज्ञानी योगी सब प्रकारसे बर्तता हुआ भी वैष्णव परमपदरूप मुझ परमेश्वरमें ही
-बर्तता है अर्थात् वह सदा मुक्त ही है उसके मोक्षको कोई भी रोक नहीं सकता।
+॥6.31॥ ( एकत्व भावमें स्थित हुआ जो पुरुष सम्पूर्ण भूतोंमें स्थित मुझ वासुदेवको भजता है ) इस प्रकार पहले श्लोकके अर्थरूप यथार्थ ज्ञानका इस आधे श्लोकसे अनुवाद करके उसके फलस्वरूप मोक्षका विधान करते हैं। वह पूर्ण ज्ञानी योगी सब प्रकारसे बर्तता हुआ भी वैष्णव परमपदरूप मुझ परमेश्वरमें ही बर्तता है अर्थात् वह सदा मुक्त ही है उसके मोक्षको कोई भी रोक नहीं सकता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.31॥ पूर्वार्धेनानूद्योत्तरार्धेन फल-विधिर् इति मत्वाह **इत्य् एतद् इति।**
-रागादि-रहितस्य यम-नियमादि-संस्कारवतः स्वैरप्रवृत्त्य-संभवे ऽपि तामङ्गीकृत्य
-ज्ञानं स्तौति **सर्वथेति।** प्रतिभासतो ऽपि यथेष्ट-चेष्टाङ्गीकारे कुतो
-ज्ञानवतो नित्य-मुक्तत्वं प्रातीतिक-दुराचार-प्रतिबन्धाद् इत्याशङ्क्याह **न
-मोक्षम् इति।**
+॥6.31॥ पूर्वार्धेनानूद्योत्तरार्धेन फल-विधिर् इति मत्वाह **इत्य् एतद् इति।** रागादि-रहितस्य यम-नियमादि-संस्कारवतः स्वैरप्रवृत्त्य-संभवे ऽपि तामङ्गीकृत्य ज्ञानं स्तौति **सर्वथेति।** प्रतिभासतो ऽपि यथेष्ट-चेष्टाङ्गीकारे कुतो ज्ञानवतो नित्य-मुक्तत्वं प्रातीतिक-दुराचार-प्रतिबन्धाद् इत्याशङ्क्याह **न मोक्षम् इति।**
+
+</details>
+
+</details>
+
+  
+किञ्च अन्यत्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is that he is not obstructed from Liberation by anything. Furthermore,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -246,5 +244,4 @@ Whoso, intent on unity, worships Me who abide in all beings, that Yogin dwells i
 सर्वथा वर्तमानो ऽपीति यथेच्छाचरणोक्तिरौपचारिकी,  
 मद्-भावक-बलित-चित्तद्वयस्य प्रवृत्ति-निवृत्ति-व्यापार-लेशस्याप्यनवकाशादित्यर्थः ।  
 नानाप्रकारेण मां भजतां मध्ये सर्वभूतानुकम्पी श्रेष्ठ इत्याह—
-</details>
 </details>

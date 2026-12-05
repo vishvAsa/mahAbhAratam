@@ -5,56 +5,70 @@ title = "16 कर्मणः सुकृतस्याहुः"
 <details><summary>शङ्करः</summary>
 
 ॥14.16॥ --,**कर्मणः सुकृतस्य** सात्त्विकस्य इत्य् अर्थः; **  
-आहुः** शिष्टाः **सात्त्विकम्** एव **निर्मलं फलम्** इति।  
-**रजसस् तु फलं दुःखं** राजसस्य कर्मणः  
-इत्य् अर्थः; कर्माधिकारात् फलम् अपि दुःखम् एव; कारणानुरूप्यात् राजसम् एव।  
-तथा **अज्ञानं तमसः** तामसस्य कर्मणः अधर्मस्य पूर्ववत्॥  
-किं च गुणेभ्यो भवति --,
-</details>
+आहुः** शिष्टाः **सात्त्विकम्** एव **निर्मलं फलम्** इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.16॥ --,**कर्मणः सुकृतस्य** सात्त्विकस्य इत्यर्थः; **आहुः** शिष्टाः **सात्त्विकम्** एव **निर्मलं फलम्** इति। **रजसस्तु फलं दुःखं** राजसस्य कर्मणः इत्यर्थः; कर्माधिकारात् फलम् अपि दुःखम् एव; कारणानुरूप्यात् राजसमेव। तथा **अज्ञानं तमसः** तामसस्य कर्मणः अधर्मस्य पूर्ववत्॥ किं च गुणेभ्यो भवति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.16 Ahuh, they, the wise persons, say; that phalam, the result;
-sukrtasya, of good; karmanah, work, i.e. acts having the sattva ality;
-is verily nirmalam, pure; and is sattvikam, born of sattva. Tu, but;
-phalam, the result; rajasah, of rajas, i.e. of acts that have the alitty
-of rajas-for the topic relates to actions; is duhkham, sorrow. In
-accordance with its cause, the result too is indeed sorrow, a product of
-rajas. So also ajnanam, ignorance; is, as before, (the result) tamasah,
-of tamas, of unrighteous acts that have the ality of tamas. What else
-results from the alities;
+14.16 Ahuh, they, the wise persons, say; that phalam, the result; sukrtasya, of good; karmanah, work, i.e. acts having the sattva ality; is verily nirmalam, pure; and is sattvikam, born of sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.16॥ पहले कहे हुए श्लोकोंके अर्थका ही सार कहा जाता है --, श्रेष्ठ
-पुरुषोंने शुभ कर्मका; अर्थात् सात्त्विक कर्मका फल सात्त्विक और निर्मल ही
-बतलाया है; तथा राजस कर्मका फल दुःख बतलाया है; अर्थात् कर्माधिकारसे राजस
-कर्मका फल भी अपने कारणके अनुसार दुःखरूप राजस ही होता है ( ऐसा कहा है )
-और वैसे ही; तामसरूप अधर्मका -- पापकर्मका फल अज्ञान बतलाया है।
+॥14.16॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.16॥ भावानां फलम् उक्त्वा सात्त्विकादीनां कर्मणां फलम् आह --
-**अतीतेति।** सुकृतस्य शोभनस्य कृतस्य पुण्यस्येत्यर्थः।
-सात्त्विकस्याशुद्धि-रहितस्येति यावत्।  
-सात्त्विकं सत्त्वेन निर्वृत्तं
-निर्मलं रजस्तमः-समुद्भवान् मलान् निष्क्रान्तम्।  
-रजश् शब्दस्य राजसे कर्मणि
-कुतो वृत्तिस्तत्राह -- **कर्मेति।** दुःखम् एव दुःख-बहुलं सुखम् एवेत्यर्थः।
-कथम् इत्थं व्याख्यायते तत्राह -- **कारणेति।** पाप-मिश्रस्य पुण्यस्य
-रजो-निमित्तस्य कारणत्वात् तद् अनुरोधात् फलम् अपि रजो-निमित्तं यथोक्तं
-युक्तमित्य् अर्थः।  
-अज्ञानम् अविवेक-प्रायं दुःखं तामसाधर्मफलमित्याह --
-**तथेति।**
+॥14.16॥ भावानां फलम् उक्त्वा सात्त्विकादीनां कर्मणां फलम् आह -- **अतीतेति।** सुकृतस्य शोभनस्य कृतस्य पुण्यस्येत्यर्थः।
+
+</details>
+
+</details>
+
+  
+**रजसस् तु फलं दुःखं** राजसस्य कर्मणः  
+इत्य् अर्थः; कर्माधिकारात् फलम् अपि दुःखम् एव; कारणानुरूप्यात् राजसम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tu, but; phalam, the result; rajasah, of rajas, i.e. of acts that have the alitty of rajas-for the topic relates to actions; is duhkham, sorrow. In accordance with its cause, the result too is indeed sorrow, a product of rajas.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सात्त्विकस्याशुद्धि-रहितस्येति यावत्। सात्त्विकं सत्त्वेन निर्वृत्तं निर्मलं रजस्तमः-समुद्भवान् मलान् निष्क्रान्तम्। रजश् शब्दस्य राजसे कर्मणि कुतो वृत्तिस्तत्राह -- **कर्मेति।** दुःखम् एव दुःख-बहुलं सुखम् एवेत्यर्थः। कथम् इत्थं व्याख्यायते तत्राह -- **कारणेति।** पाप-मिश्रस्य पुण्यस्य रजो-निमित्तस्य कारणत्वात् तद् अनुरोधात् फलम् अपि रजो-निमित्तं यथोक्तं युक्तमित्य् अर्थः। अज्ञानम् अविवेक-प्रायं दुःखं तामसाधर्मफलमित्याह -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+तथा **अज्ञानं तमसः** तामसस्य कर्मणः अधर्मस्य पूर्ववत्॥   
+किं च गुणेभ्यो भवति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also ajnanam, ignorance; is, as before, (the result) tamasah, of tamas, of unrighteous acts that have the ality of tamas. What else results from the alities;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पहले कहे हुए श्लोकोंके अर्थका ही सार कहा जाता है --, श्रेष्ठ पुरुषोंने शुभ कर्मका; अर्थात् सात्त्विक कर्मका फल सात्त्विक और निर्मल ही बतलाया है; तथा राजस कर्मका फल दुःख बतलाया है; अर्थात् कर्माधिकारसे राजस कर्मका फल भी अपने कारणके अनुसार दुःखरूप राजस ही होता है ( ऐसा कहा है ) और वैसे ही; तामसरूप अधर्मका -- पापकर्मका फल अज्ञान बतलाया है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -158,5 +172,4 @@ The fruit of good action, they say, is Sâttvic footnote{i. e., brought about by
 रजसो राजसस्य कर्मणः प्रकृतत्वात् तत्-फलं दुःखम् आहुः ।  
 तमसस्तामसस्य कर्मणः अज्ञानं मूढत्वं फलम् आहुः ।  
 सत्त्वादि-कार्यं व्यनक्ति—
-</details>
 </details>

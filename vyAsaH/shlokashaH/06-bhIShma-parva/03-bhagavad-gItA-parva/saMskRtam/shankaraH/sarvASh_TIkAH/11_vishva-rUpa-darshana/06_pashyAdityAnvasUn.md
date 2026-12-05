@@ -5,43 +5,75 @@ title = "06 पश्यादित्यान्वसून्रुद्�
 <details><summary>शङ्करः</summary>
 
 ॥11.6॥ --,**पश्य आदित्यान्** द्वादश; **वसून्** अष्टौ; **रुद्रान्** एकादश; **  
-अश्विनौ** द्वौ; **मरुतः** सप्त सप्त गणाः ये तान्।  
-**तथा** च **बहूनि** अन्यान्य् अपि **अदृष्ट-पूर्वाणि** मनुष्य लोके त्वया;त्वत्तः अन्येन वा केनचित्; **पश्य  
-आश्चर्याणि** अद्भुतानि **भारत**॥  
-न केवलम् एतावद् एव --,
-</details>
+अश्विनौ** द्वौ; **मरुतः** सप्त सप्त गणाः ये तान्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.6॥ --,**पश्य आदित्यान्** द्वादश; **वसून्** अष्टौ; **रुद्रान्** एकादश; **अश्विनौ** द्वौ; **मरुतः** सप्त सप्त गणाः ये तान्। **तथा** च **बहूनि** अन्यान्यपि **अदृष्टपूर्वाणि** मनुष्यलोके त्वया;त्वत्तः अन्येन वा केनचित्; **पश्य आश्चर्याणि** अद्भुतानि **भारत**॥ न केवलम् एतावदेव --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.6 Pasya, see; adityan, the twelve Adityas; vasun, the eight Vasus;
-rudran, the eleven Rudras; asvinau, the two Asvins; and amarutah, the
-Maruts, who are divided into seven groups of seven each. Bharata, O
-scion of the Bharata dynasty; pasya, behold; tatha, also; bahuni, the
-many other; ascaryani, wonders; adrstapurvani, not seen before-by you or
-anyone else in the human world. Not only this much,-
+11.6 Pasya, see; adityan, the twelve Adityas; vasun, the eight Vasus; rudran, the eleven Rudras; asvinau, the two Asvins; and amarutah, the Maruts, who are divided into seven groups of seven each.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.6॥ हे भारत तू द्वादश आदित्योंको; आठ वसुओंको ; एकादश रुद्रोंको;
-दोनों अश्विनीकुमारोंको और उनचास मरुद्गणोंको देख। तथा और भी जिन्हें
-मनुष्यलोकमें तूने अथवा और किसीने भी कभी नहीं देखा; ऐसे बहुतसे आश्चर्यमय
--- अद्भुत दृश्य देख।
+॥11.6॥ हे भारत तू द्वादश आदित्योंको; आठ वसुओंको ; एकादश रुद्रोंको; दोनों अश्विनीकुमारोंको और उनचास मरुद्गणोंको देख।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.6॥ दिव्यानि रूपाणि पश्येत्युक्तं तान्येव लेशतोऽनुक्रामति --
-**पश्यादित्यानिति।** तान्मरुतस्तथा पश्येति संबन्धः। नानाविधानीत्युक्तं
-तदेव स्फुटयति -- **बहूनीति।** अदृष्टपूर्वाणि पूर्वमदृष्टानि।
-नानावर्णाकृतीनीत्युक्तं व्यनक्ति -- **आश्चर्याणीति।**
+॥11.6॥ दिव्यानि रूपाणि पश्येत्युक्तं तान्येव लेशतोऽनुक्रामति -- **पश्यादित्यानिति।**
+
+</details>
+
+</details>
+
+  
+**तथा** च **बहूनि** अन्यान्य् अपि **अदृष्ट-पूर्वाणि** मनुष्य लोके त्वया;त्वत्तः अन्येन वा केनचित्; **पश्य  
+आश्चर्याणि** अद्भुतानि **भारत**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Bharata, O scion of the Bharata dynasty; pasya, behold; tatha, also; bahuni, the many other; ascaryani, wonders; adrstapurvani, not seen before-by you or anyone else in the human world.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा और भी जिन्हें मनुष्यलोकमें तूने अथवा और किसीने भी कभी नहीं देखा; ऐसे बहुतसे आश्चर्यमय -- अद्भुत दृश्य देख।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तान्मरुतस्तथा पश्येति संबन्धः। नानाविधानीत्युक्तं तदेव स्फुटयति -- **बहूनीति।**
+
+</details>
+
+</details>
+
+  
+न केवलम् एतावद् एव --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Not only this much,-
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अदृष्टपूर्वाणि पूर्वमदृष्टानि। नानावर्णाकृतीनीत्युक्तं व्यनक्ति -- **आश्चर्याणीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -95,5 +127,4 @@ Behold the Âdityas, the Vasus, the Rudras, the Asvins, and also the Maruts; beh
 नाना-वर्णाकृतित्वं व्यक्तीकरोति—आश्चर्याणीति ।  
 पश्यद् विस्मयास्पदत्वेनाश्चर्याण्यद्भुततमानि मदीय-रूपाणि पश्येत्यर्थः ।  
 न केवलम् आदित्यवस्वाद्येव मद्-रूपत्वेन पश्य, किं तु समस्त-जगद् अपि मद्-देहस्थं द्रष्टुमर्हसीत्याह—
-</details>
 </details>

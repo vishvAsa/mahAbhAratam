@@ -4,77 +4,65 @@ title = "64 रागद्वेषवियुक्तैस्तु"
 
 <details><summary>शङ्करः</summary>
 
-॥2.64॥  
+॥2.64॥   
   
 **राग-द्वेष-वियुक्तैः** रागश् च द्वेषश् च राग-द्वेषौ तत्-पुरःसरा हि इन्द्रियाणां प्रवृत्तिः स्वाभाविकी तत्र यो मुमुक्षुः भवति सः  
 ताभ्यां वियुक्तैः श्रोत्रादिभिः **इन्द्रियैः विषयान्** अवर्जनीयान् **चरन्** उपलभमानः **  
 आत्म-वश्यैः** आत्मनः वश्यानि वशी-भूतानि इन्द्रियाणि  
 तैः आत्म-वश्यैः **विधेयात्मा** इच्छातः विधेयः  
-आत्मा अन्तःकरणं यस्य सः अयं **प्रसादम् अधिगच्छति**।  
-प्रसादः प्रसन्नता स्वास्थ्यम्॥  
-प्रसादे सति किं स्यात् इत्युच्यते
-</details>
+आत्मा अन्तःकरणं यस्य सः अयं **प्रसादम् अधिगच्छति**।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.64॥  
-  
-**रागद्वेषवियुक्तैः** रागश्च द्वेषश्च रागद्वेषौ तत्पुरःसरा हि इन्द्रियाणां प्रवृत्तिः स्वाभाविकी तत्र यो मुमुक्षुः भवति सः  
-ताभ्यां वियुक्तैः श्रोत्रादिभिः **इन्द्रियैः विषयान्** अवर्जनीयान् **चरन्** उपलभमानः **आत्मवश्यैः** आत्मनः वश्यानि वशीभूतानि इन्द्रियाणि तैः आत्मवश्यैः **विधेयात्मा** इच्छातः विधेयः आत्मा अन्तःकरणं यस्य सः अयं **प्रसादम् अधिगच्छति**। प्रसादः प्रसन्नता स्वास्थ्यम्॥  
-प्रसादे सति किं स्यात् इत्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.64 Certainly the functions of the organs are naturally preceded by
-attraction and repulsion. This being so, caran, by perceiving; visayan,
-objects, which are unavoidable; indriyaih, with the organs such as ears
-etc.; raga-dvesa-viyuktaih, that are free from those attraction and
-repulsion; and are atma-vasyaih, under his own control; vidheya-atma,
-\[A.G. takes atma-vasyaih in the sense of '(with the organs) under the
-control of the mind'. He then argues that it the mind be not under
-control, there can be no real control, over the organs. Hence the text
-uses the second expression, 'vidheyatma, whose mind can be subdued at
-will'. Here atma is used in the sense of the mind, according to the
-Commentator himself.\] the self-controlled man, whose mind can be
-subdued at will, a seeker after Liberation; adhigacchati, attains;
-prasadam, serenity, self-poise. What happens when there is serenity;
-This is being answered:
+2.64 Certainly the functions of the organs are naturally preceded by attraction and repulsion. This being so, caran, by perceiving; visayan, objects, which are unavoidable; indriyaih, with the organs such as ears etc.; raga-dvesa-viyuktaih, that are free from those attraction and repulsion; and are atma-vasyaih, under his own control; vidheya-atma, \[A.G. takes atma-vasyaih in the sense of '(with the organs) under the control of the mind'. He then argues that it the mind be not under control, there can be no real control, over the organs. Hence the text uses the second expression, 'vidheyatma, whose mind can be subdued at will'. Here atma is used in the sense of the mind, according to the Commentator himself.\] the self-controlled man, whose mind can be subdued at will, a seeker after Liberation; adhigacchati, attains; prasadam, serenity, self-poise.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.64॥ विषयोंके चिन्तनको सब अनर्थोंका मूल बतलाया गया। अब यह मोक्षका
-साधन बतलाया जाता है  
+॥2.64॥ विषयोंके चिन्तनको सब अनर्थोंका मूल बतलाया गया। अब यह मोक्षका साधन बतलाया जाता है  
   
-आसक्ति और द्वेषको रागद्वेष कहते हैं इन दोनोंको लेकर ही इन्द्रियोंकी
-स्वाभाविक प्रवृत्ति हुआ करती है। परंतु जो मुमुक्षु होता है वह स्वाधीन
-अन्तःकरणवाला अर्थात् जिसका अन्तःकरण इच्छानुसार वशमें है ऐसा पुरुष
-रोगद्वेषसे रहित और अपने वशमें की हुई श्रोत्रादि इन्द्रियोंद्वारा
-अनिवार्य विषयोंको ग्रहण करता हुआ प्रसादको प्राप्त होता है। प्रसन्नता और
-स्वास्थ्यको प्रसाद कहते हैं।
+आसक्ति और द्वेषको रागद्वेष कहते हैं इन दोनोंको लेकर ही इन्द्रियोंकी स्वाभाविक प्रवृत्ति हुआ करती है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.64॥ विषयाणां स्मरणम् अपि चेद् अनर्थ-कारणं सुतरां तर्हि भोगस् तेन जीवनार्थं
-भुञ्जानो विषयाननर्थं कथं न प्रतिपद्यत इत्य् आशङ्क्य
-वृत्तानुवाद-पूर्वकम् उत्तर-श्लोक-तात्पर्यम् आह **सर्वानर्थस्येति।**
-अनर्थ-मूल–कथनानन्तर्यम् अथ-शब्दार्थः।  
-परिहर्तव्ये निर्णीते
-तत्-परिहारोपाय-जिज्ञासां दर्शयति **इदानीम् इति।** राग-द्वेष-पूर्विका
-प्रवृत्तिर् इत्य् अत्रानुभव-दर्शनार्थो हि शब्दः।  
-शास्त्रीय-प्रवृत्ति-व्यासेधार्थं
-स्वाभाविकीत्युक्तं तत्रेत्यधिकृतानधिकृत्य प्रयोगः।  
-अवर्जनीयानशन-पानादीन्
-देह-स्थितिहेतूनिति यावत्।  
-इन्द्रियाणां विषयेषु
-प्रवृत्तिश्चेन्नियमानुपपत्त्या वर्जनीयेष्व् अपि सा स्याद् इत्याशङ्क्याह
-**आत्मेति।** अन्तःकरणाधीनत्वे ऽपीन्द्रियाणां तदनियमात्तेषामपि
-नियमानुपपत्तिर् इत्य् आशङ्क्याह **विधेयात्मेति।  
+॥2.64॥ विषयाणां स्मरणम् अपि चेद् अनर्थ-कारणं सुतरां तर्हि भोगस् तेन जीवनार्थं भुञ्जानो विषयाननर्थं कथं न प्रतिपद्यत इत्य् आशङ्क्य वृत्तानुवाद-पूर्वकम् उत्तर-श्लोक-तात्पर्यम् आह **सर्वानर्थस्येति।** अनर्थ-मूल–कथनानन्तर्यम् अथ-शब्दार्थः। परिहर्तव्ये निर्णीते तत्-परिहारोपाय-जिज्ञासां दर्शयति **इदानीम् इति।** राग-द्वेष-पूर्विका प्रवृत्तिर् इत्य् अत्रानुभव-दर्शनार्थो हि शब्दः।
+
+</details>
+
+</details>
+
+  
+प्रसादः प्रसन्नता स्वास्थ्यम्॥   
+प्रसादे सति किं स्यात् इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What happens when there is serenity; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो मुमुक्षु होता है वह स्वाधीन अन्तःकरणवाला अर्थात् जिसका अन्तःकरण इच्छानुसार वशमें है ऐसा पुरुष रोगद्वेषसे रहित और अपने वशमें की हुई श्रोत्रादि इन्द्रियोंद्वारा अनिवार्य विषयोंको ग्रहण करता हुआ प्रसादको प्राप्त होता है। प्रसन्नता और स्वास्थ्यको प्रसाद कहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शास्त्रीय-प्रवृत्ति-व्यासेधार्थं स्वाभाविकीत्युक्तं तत्रेत्यधिकृतानधिकृत्य प्रयोगः। अवर्जनीयानशन-पानादीन् देह-स्थितिहेतूनिति यावत्। इन्द्रियाणां विषयेषु प्रवृत्तिश्चेन्नियमानुपपत्त्या वर्जनीयेष्व् अपि सा स्याद् इत्याशङ्क्याह **आत्मेति।** अन्तःकरणाधीनत्वे ऽपीन्द्रियाणां तदनियमात्तेषामपि नियमानुपपत्तिर् इत्य् आशङ्क्याह **विधेयात्मेति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -246,5 +234,4 @@ He attains peace, who, self-controlled, approaches objects with senses devoid of
 (सर्वथा विषयासक्तिस् तत्र न किंचिद् अपि करोति।  
 आसक्तिर् एव सा न भवति)।  
 एवं निखिलम् इदं जगत् त्रयं केवलात्म-स्वरूपेण पश्यतः प्रज्ञा स्थिरेत्यवगन्तव्यम्॥६४॥
-</details>
 </details>

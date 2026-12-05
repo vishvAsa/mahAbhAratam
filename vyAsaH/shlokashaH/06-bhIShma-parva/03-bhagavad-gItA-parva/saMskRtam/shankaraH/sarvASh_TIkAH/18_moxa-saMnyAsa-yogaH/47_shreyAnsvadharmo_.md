@@ -4,60 +4,81 @@ title = "47 श्रेयान्स्वधर्मो विगुणः"
 
 <details><summary>शङ्करः</summary>
 
-॥18.47॥ --,**श्रेयान्** प्रशस्यतरः स्वो धर्मः **स्वधर्मः;** **विगुणो**ऽपि इति अपि शब्दो द्रष्टव्यः; **पर-धर्मात्।  
-स्वभाव-नियतं** स्वभावेन नियतम्; यद् उक्तं स्वभावजम् इति;  
-तद् एवोक्तं स्वभाव-नियतम् इति यथा विषजातस्य कृमेः विषं न दोषकरम्; तथा स्वभाव-नियतं **कर्म कुर्वन् न आप्नोति किल्बिषं** पापम्॥  
-  
-स्वभाव-नियतं कर्म कुर्वाणो विषजः इव कृमिः किल्बिषं न आप्नोतीति उक्तम् पर-धर्मश् च भयावहः  
-इति; अनात्मज्ञश् च न हि कश्चित् क्षणम् अपि अकर्म-कृत्तिष्ठति (गीता 3।5) इति।  
-अतः --,
-</details>
+॥18.47॥ --,**श्रेयान्** प्रशस्यतरः स्वो धर्मः **स्वधर्मः;** **विगुणो**ऽपि इति अपि शब्दो द्रष्टव्यः; **पर-धर्मात्**।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.47॥ --,**श्रेयान्** प्रशस्यतरः स्वो धर्मः **स्वधर्मः;** **विगुणो**ऽपि इति अपिशब्दो द्रष्टव्यः; **परधर्मात्। स्वभावनियतं** स्वभावेन नियतम्; यदुक्तं स्वभावजमिति; तदेवोक्तं स्वभावनियतम् इति यथा विषजातस्य कृमेः विषं न दोषकरम्; तथा स्वभावनियतं **कर्म कुर्वन् न आप्नोति किल्बिषं** पापम्॥  
-  
-स्वभावनियतं कर्म कुर्वाणो विषजः इव कृमिः किल्बिषं न आप्नोतीति उक्तम् परधर्मश्च भयावहः इति; अनात्मज्ञश्च न हि कश्चित्क्षणमपि अकर्मकृत्तिष्ठति (गीता 3।5) इति। अतः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.47 Svadharmah, one's own duty; though vigunah, defective-the word
-though has to be supplied-; is sreyan, superior to, more praiseworthy
-than; paradharmat, another's duty; su-anusthitat, well performed.
-Kurvan, by performing; karma, a duty; svabhavaniyatam, as dictated by
-one's own nature-this phrase means the same as svabhavajam (born from
-Nature) which has been stated earlier-; na apnoti, one does not incur;
-kilbisam, sin. As poison is not harmful to a worm born it it, so one
-does not incur sin by performing a duty dictated by one's own nature. It
-has been siad that, as in the case of a worm born in poison, a person
-does not incur sin while performing his duties which have been dictated
-by his own nature; and that someone else's duty is fraught with fear;
-also that, one who does not have the knoweldge of the Self, (he) surely
-cannot remain even for a moment without doing work (cf. 3.5). Hence-
+18.47 Svadharmah, one's own duty; though vigunah, defective-the word though has to be supplied-; is sreyan, superior to, more praiseworthy than; paradharmat, another's duty; su-anusthitat, well performed.
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.47॥ ऐसा होनेके कारण --, अपना गुणरहित भी धर्म; दूसरेके भली प्रकार
-अनुष्ठान किये हुए धर्मसे श्रेष्ठतर है। जैसे विषमें उत्पन्न हुए कीड़ेके
-लिये विष दोषकारक नहीं होता; उसी प्रकार स्वभावसे नियत किये हुए कर्मोंको
-करता हुआ मनुष्य पापको प्राप्त नहीं होता। जो बात पहले स्वभावजम् इस पदसे
-कही थी; वही यहाँ स्वभावनियतम् इस पदसे कही गयी है। स्वभावसे नियत कर्मका
-नाम स्वभावनियत है।
+॥18.47॥ ऐसा होनेके कारण --, अपना गुणरहित भी धर्म; दूसरेके भली प्रकार अनुष्ठान किये हुए धर्मसे श्रेष्ठतर है।
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.47॥ स्वधर्मानुष्ठानस्य बुद्धिशुद्ध्यादि-द्वारा
-मोक्षावसायित्त्वात् तद् अनुष्ठानम् आवश्यकमित्याह -- **यत इति।** ननु
-युद्धादि-लक्षणं स्वधर्मं कुर्वन्नपि हिंसाधीनं पापं प्राप्नोति तत् कथं
-स्वधर्मः श्रेयान् इति तत्राह -- **स्वभावेति।** स्वकीयं वर्णाश्रमं
-निमित्तीकृत्य विहितं स्वभावजमित्य् अधस्ताद् उक्तम् इत्याह -- **यद् उक्तम् इति।**
-विग्रहात्मकम् अपि विहितं कर्म कुर्वन्पापं नाप्नोतीत्यत्र दृष्टान्तम् आह --
-**तथेति।**
+॥18.47॥ स्वधर्मानुष्ठानस्य बुद्धिशुद्ध्यादि-द्वारा मोक्षावसायित्त्वात् तद् अनुष्ठानम् आवश्यकमित्याह -- **यत इति।**
+</details>
+
+</details>
+
+**स्वभाव-नियतं** स्वभावेन नियतम्;  
+यद् उक्तं स्वभावजम् इति;  
+तद् एवोक्तं स्वभाव-नियतम् इति।  
+यथा विषजातस्य कृमेः विषं न दोषकरम्;  
+तथा स्वभाव-नियतं **कर्म कुर्वन् नाप्नोति किल्बिषं** पापम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Kurvan, by performing; karma, a duty; svabhavaniyatam, as dictated by one's own nature-this phrase means the same as svabhavajam (born from Nature) which has been stated earlier-; na apnoti, one does not incur; kilbisam, sin. As poison is not harmful to a worm born it it, so one does not incur sin by performing a duty dictated by one's own nature.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे विषमें उत्पन्न हुए कीड़ेके लिये विष दोषकारक नहीं होता; उसी प्रकार स्वभावसे नियत किये हुए कर्मोंको करता हुआ मनुष्य पापको प्राप्त नहीं होता। जो बात पहले स्वभावजम् इस पदसे कही थी; वही यहाँ स्वभावनियतम् इस पदसे कही गयी है। स्वभावसे नियत कर्मका नाम स्वभावनियत है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु युद्धादि-लक्षणं स्वधर्मं कुर्वन्नपि हिंसाधीनं पापं प्राप्नोति तत् कथं स्वधर्मः श्रेयान् इति तत्राह -- **स्वभावेति।** स्वकीयं वर्णाश्रमं निमित्तीकृत्य विहितं स्वभावजमित्य् अधस्ताद् उक्तम् इत्याह -- **यद् उक्तम् इति।** विग्रहात्मकम् अपि विहितं कर्म कुर्वन्पापं नाप्नोतीत्यत्र दृष्टान्तम् आह -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+  
+स्वभाव-नियतं कर्म कुर्वाणो  
+विषजः इव कृमिः  
+किल्बिषं न आप्नोतीत्य् उक्तम्  
+
+> पर-धर्मश् च भयावहः  
+
+इति; अनात्मज्ञश् च 
+
+> न हि कश्चित् क्षणम् अप्य् अकर्म-कृत् तिष्ठति (गीता 3।5) 
+
+इति।  
+
+अतः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It has been siad that, as in the case of a worm born in poison, a person does not incur sin while performing his duties which have been dictated by his own nature; and that someone else's duty is fraught with fear; also that, one who does not have the knoweldge of the Self, (he) surely cannot remain even for a moment without doing work (cf. 3.5). Hence-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -177,5 +198,4 @@ Better is one's own duty (though) destitute of merits, than the duty of another 
 न मधु गुणावहं स्व-प्राण-वियोग-हेतुत्वात् तद्वद् इति भावः ।  
 सांख्याभास-दृष्टिम् आश्रित्य यदि स्व-धर्मे हिंसाऽऽदि-दोषं मत्वा  
 पर-धर्मे तद् अभावं मन्यसे तदा स दोषः पर-धर्मे ऽपि तुल्य इत्याह—
-</details>
 </details>

@@ -4,90 +4,109 @@ title = "38 सुखदुःखे समे"
 
 <details><summary>शङ्करः</summary>
 
-॥2.38॥  
+॥2.38॥   
   
-**सुख-दुःखे समे** तुल्ये **कृत्वा** रागद्वेषाव् अप्य् अकृत्वेत्य् एतत्।  
-तथा लाभालाभौ जयाजयौ च समौ कृत्वा **ततो युद्धाय युज्यस्व** घटस्व।  
-**न एवं** युद्धं कुर्वन् **पापम् अवाप्स्यसि**।  
-इत्य् एष उपदेशः प्रासङ्गिकः॥  
-शोक-मोहापनयनाय लौकिको न्यायः स्व-धर्मम् अपि चावेक्ष्य इत्य्-आद्यैः श्लोकैर् उक्तः न तु तात्पर्येण।  
-परमार्थ-दर्शनम् इह प्रकृतम्।  
-तच्चोक्तमुपसंह्रियते एषा ते ऽभिहिता (गीता 2.39)  
-इति शास्त्र-विषय-विभाग-प्रदर्शनाय।  
-इह हि प्रदर्शिते पुनः शास्त्र-विषय-विभागे उपरिष्टात् ज्ञान-योगेन साङ्ख्यानां कर्मयोगेन योगिनाम् इति निष्ठाद्वय-विषयं शास्त्रं सुखं प्रवर्तिष्यते श्रोतारश् च विषय-विभागेन  
-सुखं ग्रहीष्यन्ति इत्यत आह
-</details>
+**सुख-दुःखे समे** तुल्ये **कृत्वा** रागद्वेषाव् अप्य् अकृत्वेत्य् एतत्।   
+तथा लाभालाभौ जयाजयौ च समौ कृत्वा **ततो युद्धाय युज्यस्व** घटस्व।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.38॥  
-  
-**सुखदुःखे समे** तुल्ये **कृत्वा** रागद्वेषावप्यकृत्वेत्येतत्। तथा लाभालाभौ जयाजयौ च समौ कृत्वा **ततो युद्धाय युज्यस्व** घटस्व। **न एवं** युद्धं कुर्वन् **पापम् अवाप्स्यसि**। इत्येष उपदेशः प्रासङ्गिकः॥  
-शोकमोहापनयनाय लौकिको न्यायः स्वधर्ममपि चावेक्ष्य इत्याद्यैः श्लोकैरुक्तः न तु तात्पर्येण। परमार्थदर्शनमिह प्रकृतम्। तच्चोक्तमुपसंह्रियते एषा तेऽभिहिता (गीता 2.39) इति शास्त्रविषयविभागप्रदर्शनाय। इह हि प्रदर्शिते पुनः शास्त्रविषयविभागे उपरिष्टात् ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् इति निष्ठाद्वयविषयं शास्त्रं सुखं प्रवर्तिष्यते श्रोतारश्च विषयविभागेन सुखं ग्रहीष्यन्ति इत्यत आह
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.38 As regards that, listen to this advice for you then you are engaged
-in battle considering it to be your duty: Krtva, treating; sukha-duhkhe,
-happiness and sorrow; same, with eanimity, i.e. without having likes and
-dislikes; so also treating labha-alabhau, gain and loss; jaya-ajayau,
-conest and defeat, as the same; tatah, then; yuddhaya yujyasva, engage
-in battle. Evam, thus by undertaking the fight; na avapsyasi, you will
-not incur; papam, sin. This advice is incidental. \[The context here is
-that of the philosophy of the supreme Reality. If fighting is enjoined
-in that context, it will amount to accepting combination of Knowledge
-and actions. To avoid this contingency the Commentator says,
-'incidental'. That is to say, although the context is of the supreme
-Reality, the advice to fight is incidental. It is not an injunction to
-combine Knowledge with actions, since fighting is here the natural duty
-of Arjuna as a Ksatriya.\]. The generally accepted argument for the
-removal of sorrow and delusion has been stated in the verses beginning
-with, 'Even considering your own duty' (31), etc., but this has not been
-presented by accepting that as the real intention (of the Lord). The
-real context here (in 2.12 etc.), however, is of the realization of the
-supreme Reality. Now, in order to show the distinction between the (two)
-topics dealt with in this scripture, the Lord concludes that topic which
-has been presented above (in 2.20 etc.), by saying, 'This (wisdom) has
-been imparted,' etc. For, if the distinction between the topics of the
-scripute be shown here, then the instruction relating to the two kinds
-of adherences as stated later on in, 'through the Yoga of Knowledge for
-the men of realization; through the Yoga of Action for the yogis' (3.3)
-will proceed again smoothly, and the hearer also will easily comprehend
-it by keeping in view the distinction between the topics. Hence the Lord
-says:
+2.38 As regards that, listen to this advice for you then you are engaged in battle considering it to be your duty: Krtva, treating; sukha-duhkhe, happiness and sorrow; same, with eanimity, i.e. without having likes and dislikes; so also treating labha-alabhau, gain and loss; jaya-ajayau, conest and defeat, as the same; tatah, then; yuddhaya yujyasva, engage in battle.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.38॥ युद्ध स्वधर्म है यह मानकर युद्ध करनेवालेके लिये यह उपदेश है
-सुन  
+॥2.38॥ युद्ध स्वधर्म है यह मानकर युद्ध करनेवालेके लिये यह उपदेश है सुन  
   
-सुखदुःखको समान तुल्य समझकर अर्थात् ( उनमें ) रागद्वेष न करके तथा
-लाभहानिको और जयपराजयको समान समझकर उसके बाद तू युद्धके लिये चेष्टा कर इस
-तरह युद्ध करता हुआ तू पापको प्राप्त नहीं होगा। यह प्रासङ्गिक उपदेश है।  
-स्वधर्ममपि चावेक्ष्य इत्यादि श्लोकोंद्वारा शोक और मोहको दूर करनेके लिये
-लौकिक न्याय बतलाया गया है परंतु पारमार्थिक दृष्टिसे यह बात नहीं है।  
-यहाँ प्रकरण परमार्थदर्शनका है जो कि पहले ( श्लोक 30 ) तक कहा गया है। अब
-शास्त्रके विषयका विभाग दिखलानेके लिये एषा तेऽभिहिता इस श्लोकद्वारा उस (
-परमार्थदर्शन ) का उपसंहार करते हैं।
+सुखदुःखको समान तुल्य समझकर अर्थात् ( उनमें ) रागद्वेष न करके तथा लाभहानिको और जयपराजयको समान समझकर उसके बाद तू युद्धके लिये चेष्टा कर इस तरह युद्ध करता हुआ तू पापको प्राप्त नहीं होगा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.38॥ पाप-भीरुतया युद्धाय निश्चयं कृत्वा नोत्थातुं शक्नोमीत्याशङ्क्याह
-**तत्रेति।** युद्धस्य स्व-धर्मतया कर्तव्यत्वे सतीति यावत्।
-सुहृज्-जीवनमरणादि-निमित्तयोः सुख-दुःखयोः समताकरणं कथम् इति तत्राह
-**राग-द्वेषाव् इति।** लाभः शत्रु-कोषादि-प्राप्ति-लाभस् तद् विपर्ययः न्याय्येन
-युद्धेनापरिभूतेन परस्य परिभवो
-जयस्तद्विपर्यस्त्व् अजयस्तयोर् लाभालाभयोर् जयाजययोश् च समताकरणं समानम् एव
-रागद्वेषावकृत्वेत्य्-एतद्दर्शयितुं तथेत्युक्तम्
-यथोक्तोपदेश-वशात् परमार्थ-दर्शन-प्रकरणे युद्ध-कर्तव्यतोक्तेः समुच्चय-परत्वं
-शास्त्रस्य प्राप्तमित्याशङ्क्याह **एष इति।** क्षत्रियस्य तव
-शर्म-भूत-युद्ध-कर्तव्यतानुवाद-प्रसङ्गागतत्वाद् अस्योपदेशस्य नानेन मिषेण
-समुच्चयः सिध्य्-अतीत्यर्थः।
+॥2.38॥ पाप-भीरुतया युद्धाय निश्चयं कृत्वा नोत्थातुं शक्नोमीत्याशङ्क्याह **तत्रेति।**
+
+</details>
+
+</details>
+
+  
+**न एवं** युद्धं कुर्वन् **पापम् अवाप्स्यसि**।   
+इत्य् एष उपदेशः प्रासङ्गिकः॥   
+शोक-मोहापनयनाय लौकिको न्यायः स्व-धर्मम् अपि चावेक्ष्य इत्य्-आद्यैः श्लोकैर् उक्तः न तु तात्पर्येण।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Evam, thus by undertaking the fight; na avapsyasi, you will not incur; papam, sin. This advice is incidental. \[The context here is that of the philosophy of the supreme Reality. If fighting is enjoined in that context, it will amount to accepting combination of Knowledge and actions. To avoid this contingency the Commentator says, 'incidental'. That is to say, although the context is of the supreme Reality, the advice to fight is incidental. It is not an injunction to combine Knowledge with actions, since fighting is here the natural duty of Arjuna as a Ksatriya.\]. The generally accepted argument for the removal of sorrow and delusion has been stated in the verses beginning with, 'Even considering your own duty' (31), etc., but this has not been presented by accepting that as the real intention (of the Lord).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह प्रासङ्गिक उपदेश है। स्वधर्ममपि चावेक्ष्य इत्यादि श्लोकोंद्वारा शोक और मोहको दूर करनेके लिये लौकिक न्याय बतलाया गया है परंतु पारमार्थिक दृष्टिसे यह बात नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+युद्धस्य स्व-धर्मतया कर्तव्यत्वे सतीति यावत्।
+
+</details>
+
+</details>
+
+  
+परमार्थ-दर्शनम् इह प्रकृतम्।   
+तच्चोक्तमुपसंह्रियते एषा ते ऽभिहिता (गीता 2.39)  
+इति शास्त्र-विषय-विभाग-प्रदर्शनाय।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The real context here (in 2.12 etc.), however, is of the realization of the supreme Reality. Now, in order to show the distinction between the (two) topics dealt with in this scripture, the Lord concludes that topic which has been presented above (in 2.20 etc.), by saying, 'This (wisdom) has been imparted,' etc. For, if the distinction between the topics of the scripute be shown here, then the instruction relating to the two kinds of adherences as stated later on in, 'through the Yoga of Knowledge for the men of realization; through the Yoga of Action for the yogis' (3.3) will proceed again smoothly, and the hearer also will easily comprehend it by keeping in view the distinction between the topics.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ प्रकरण परमार्थदर्शनका है जो कि पहले ( श्लोक 30 ) तक कहा गया है। अब शास्त्रके विषयका विभाग दिखलानेके लिये एषा तेऽभिहिता इस श्लोकद्वारा उस ( परमार्थदर्शन ) का उपसंहार करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सुहृज्-जीवनमरणादि-निमित्तयोः सुख-दुःखयोः समताकरणं कथम् इति तत्राह **राग-द्वेषाव् इति।** लाभः शत्रु-कोषादि-प्राप्ति-लाभस् तद् विपर्ययः न्याय्येन युद्धेनापरिभूतेन परस्य परिभवो जयस्तद्विपर्यस्त्व् अजयस्तयोर् लाभालाभयोर् जयाजययोश् च समताकरणं समानम् एव रागद्वेषावकृत्वेत्य्-एतद्दर्शयितुं तथेत्युक्तम् यथोक्तोपदेश-वशात् परमार्थ-दर्शन-प्रकरणे युद्ध-कर्तव्यतोक्तेः समुच्चय-परत्वं शास्त्रस्य प्राप्तमित्याशङ्क्याह **एष इति।**
+
+</details>
+
+</details>
+
+  
+इह हि प्रदर्शिते पुनः शास्त्र-विषय-विभागे उपरिष्टात् ज्ञान-योगेन साङ्ख्यानां कर्मयोगेन योगिनाम् इति निष्ठाद्वय-विषयं शास्त्रं सुखं प्रवर्तिष्यते श्रोतारश् च विषय-विभागेन  
+सुखं ग्रहीष्यन्ति इत्यत आह
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence the Lord says:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्षत्रियस्य तव शर्म-भूत-युद्ध-कर्तव्यतानुवाद-प्रसङ्गागतत्वाद् अस्योपदेशस्य नानेन मिषेण समुच्चयः सिध्य्-अतीत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -579,5 +598,4 @@ Then, treating alike pleasure and pain, gain and loss, success and defeat, prepa
 निष्काम-कर्मयोगेन (ण) न कर्म साध्यते किंतु  
 सिद्धे कर्मणि केवलं निष्कामता बोध्यते।  
 कर्म-सिद्धिस् तु स्वधर्मावेक्षणाधीनैवेति।
-</details>
 </details>

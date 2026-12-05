@@ -6,48 +6,50 @@ title = "09 जन्म कर्म"
 
 ॥4.9॥ **जन्म** मायारूपं **कर्म च** साधूनां परित्राणादि **मे** मम **दिव्यम्** अप्राकृतम् ऐश्वरम् **एवं** यथोक्तं **यः वेत्ति  
 तत्त्वतः** तत्त्वेन यथावत् **त्यक्त्वा  
-देहम्** इमं **पुनर् जन्म** पुनरुत्पत्तिं न **एति** न प्राप्नोति।  
-**माम् एति** आगच्छति सः मुच्यते हे **अर्जुन**॥  
-नैष मोक्षमार्ग इदानीं प्रवृत्तः किं तर्हि पूर्वम् अपि
-</details>
+देहम्** इमं **पुनर् जन्म** पुनरुत्पत्तिं न **एति** न प्राप्नोति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.9॥ **जन्म** मायारूपं **कर्म च** साधूनां परित्राणादि **मे** मम **दिव्यम्** अप्राकृतम् ऐश्वरम् **एवं** यथोक्तं **यः वेत्ति तत्त्वतः** तत्त्वेन यथावत् **त्यक्त्वा देहम्** इमं **पुनर्जन्म** पुनरुत्पत्तिं न **एति** न प्राप्नोति। **माम् एति** आगच्छति सः मुच्यते हे **अर्जुन**॥ नैष मोक्षमार्ग इदानीं प्रवृत्तः किं तर्हि पूर्वमपि
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.9 Yah, he who; evam, thus, as described; vetti, knows tattvatah,
-truly, as they are in reality; that divyam, divine, supernatural; janma,
-birth, which is a form of Maya; ca karma, and actions, such as
-protection of the pious, etc.; mama, of Mine; na eti, does not get;
-punarjanma, rirth; tyaktva, after casting off; this deham, body. Sah,
-he; eti, attains, comes to; mam, Me-he gets Liberated, O Arjuna. This
-path of Liberation has not been opened recently. What then; Even in
-earlier days-
+4.9 Yah, he who; evam, thus, as described; vetti, knows tattvatah, truly, as they are in reality; that divyam, divine, supernatural; janma, birth, which is a form of Maya; ca karma, and actions, such as protection of the pious, etc.; mama, of Mine; na eti, does not get; punarjanma, rirth; tyaktva, after casting off; this deham, body.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.9॥ वह मेरा मायामय जन्म और साधुरक्षण आदि कर्म दिव्य हैं अर्थात्
-अलौकिक हैं यानी केवल ईश्वरशक्तिसे ही होनेवाले हैं। इस प्रकार जो तत्त्वसे
-यथार्थ जानता है। हे अर्जुन वह इस शरीरको छोड़कर पुनर्जन्म अर्थात् पुनः
-उत्पत्तिको प्राप्त नहीं होता ( बल्कि ) मेरे पास आ जाता है अर्थात् मुक्त
-हो जाता है।
+॥4.9॥ वह मेरा मायामय जन्म और साधुरक्षण आदि कर्म दिव्य हैं अर्थात् अलौकिक हैं यानी केवल ईश्वरशक्तिसे ही होनेवाले हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.9॥ मायामयमीश्वरस्य जन्म न वास्तवं तस्यैव च जगत्-परिपालनं कर्म
-नान्यस्येति जानतः श्रेयोवाप्तिं दर्शयन् विपक्षे प्रत्यवायं सूचयति
-**तज्-जन्मेत्यादिना।** यथोक्तं मायाम् अयं कल्पितम् इति यावत् वेदनस्य
-यथावत्त्वं वेद्यस्य जन्मादेर् उक्त-रूपान् अतिवर्तित्वम्।  
-यदि पुनर् भगवतो
-वास्तवं जन्म साधुजन-परिपालनादि चान्यस्यैव कर्म क्षत्रियस्येति विवक्ष्यते
-तदा तत्त्वापरिज्ञान-प्रयुक्तो जन्मादिः संसारो दुर्वारः स्याद् इति भावः।
+॥4.9॥ मायामयमीश्वरस्य जन्म न वास्तवं तस्यैव च जगत्-परिपालनं कर्म नान्यस्येति जानतः श्रेयोवाप्तिं दर्शयन् विपक्षे प्रत्यवायं सूचयति **तज्-जन्मेत्यादिना।** यथोक्तं मायाम् अयं कल्पितम् इति यावत् वेदनस्य यथावत्त्वं वेद्यस्य जन्मादेर् उक्त-रूपान् अतिवर्तित्वम्। यदि पुनर् भगवतो वास्तवं जन्म साधुजन-परिपालनादि चान्यस्यैव कर्म क्षत्रियस्येति विवक्ष्यते तदा तत्त्वापरिज्ञान-प्रयुक्तो जन्मादिः संसारो दुर्वारः स्याद् इति भावः।
+
+</details>
+
+</details>
+
+  
+**माम् एति** आगच्छति सः मुच्यते हे **अर्जुन**॥   
+नैष मोक्षमार्ग इदानीं प्रवृत्तः किं तर्हि पूर्वम् अपि
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sah, he; eti, attains, comes to; mam, Me-he gets Liberated, O Arjuna. This path of Liberation has not been opened recently. What then; Even in earlier days-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार जो तत्त्वसे यथार्थ जानता है। हे अर्जुन वह इस शरीरको छोड़कर पुनर्जन्म अर्थात् पुनः उत्पत्तिको प्राप्त नहीं होता ( बल्कि ) मेरे पास आ जाता है अर्थात् मुक्त हो जाता है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -145,5 +147,4 @@ Whoso knows thus My divine birth and action in truth is not born again on leavin
 सम्यग्-ज्ञानोत्कृष्ट-फल-विदेहमुक्तिभाग् भवतीत्यर्थः ।  
 ‘स यो ह वै तत् परमं ब्रह्म वेद ब्रह्मैव भवति’ इति श्रुतेः ।  
 एषा विदेह-कैवल्य-सृतिः नेदानीं प्रवृत्ता किं तु पूर्व-सिद्धेति प्रतिपादयति—
-</details>
 </details>

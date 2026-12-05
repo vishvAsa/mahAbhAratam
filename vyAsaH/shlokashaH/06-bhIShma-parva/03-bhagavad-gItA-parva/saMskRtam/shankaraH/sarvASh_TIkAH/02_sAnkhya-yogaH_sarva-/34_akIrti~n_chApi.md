@@ -4,55 +4,63 @@ title = "34 अकीर्तिञ् चापि"
 
 <details><summary>शङ्करः</summary>
 
-॥2.34॥  
+॥2.34॥   
   
-**अकीर्तिं चापि युद्धे भूतानि कथयिष्यन्ति ते** तव **अव्ययां** दीर्घकालाम्।  
+**अकीर्तिं चापि युद्धे भूतानि कथयिष्यन्ति ते** तव **अव्ययां** दीर्घकालाम्।   
 धर्मात्मा शूर इत्य्-एवमादिभिः गुणैः **संभावितस्य च अकीर्तिः  
-मरणात् अतिरिच्यते** संभावितस्य च अकीर्तेः वरं मरणम् इत्यर्थः॥  
-किञ्च
-</details>
+मरणात् अतिरिच्यते** संभावितस्य च अकीर्तेः वरं मरणम् इत्यर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.34॥  
-  
-**अकीर्तिं चापि युद्धे भूतानि कथयिष्यन्ति ते** तव **अव्ययां** दीर्घकालाम्। धर्मात्मा शूर इत्येवमादिभिः गुणैः **संभावितस्य च अकीर्तिः मरणात् अतिरिच्यते** संभावितस्य च अकीर्तेः वरं मरणमित्यर्थः॥  
-किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.34 Not only will there be the giving up of your duty and fame, but
-bhutani, people; ca api, also; kathayisyanti, will speak; te, of your;
-avyayam, unending, perpetual; akrtim, infamy. Ca, and; sambhavitasya, to
-an honoured person, to a person honoured with such epithets as
-'virtuous', 'heroic', etc.; akirtih, infamy; atiricyate, is worse than;
-maranat, death. The meaning is that, to an honoured person death is
-perferable to infamy.
+2.34 Not only will there be the giving up of your duty and fame, but bhutani, people; ca api, also; kathayisyanti, will speak; te, of your; avyayam, unending, perpetual; akrtim, infamy. Ca, and; sambhavitasya, to an honoured person, to a person honoured with such epithets as 'virtuous', 'heroic', etc.; akirtih, infamy; atiricyate, is worse than; maranat, death.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.34॥ केवल स्वधर्म और कीर्तिका त्याग होगा इतना ही नहीं  
   
-सब लोग तेरी बहुत दिनोंतक स्थायी रहनेवाली अपकीर्ति ( निन्दा ) भी किया
-करेंगे। धर्मात्मा शूरवीर इत्यादि गुणोंसे प्रतिष्ठा पाये हुए पुरुषके लिये
-अपकीर्ति मरणसे भी अधिक होती है। अभिप्राय यह है कि संभावित ( इज्जतदार )
-पुरुषके लिये अपकीर्तिकी अपेक्षा मरना अच्छा है।
+सब लोग तेरी बहुत दिनोंतक स्थायी रहनेवाली अपकीर्ति ( निन्दा ) भी किया करेंगे। धर्मात्मा शूरवीर इत्यादि गुणोंसे प्रतिष्ठा पाये हुए पुरुषके लिये अपकीर्ति मरणसे भी अधिक होती है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.34॥ युद्धाकरणे क्षत्रियस्य प्रत्यवायमामुष्मिकमापाद्य
-शिष्ट-गर्हा-लक्षणं दीर्घ-काल-भाविन मैहिकम् अपि प्रत्यवायं प्रतिलम्भयति **न
-केवलम् इति।** युद्धे स्व-स्मरण-संदेहात्  
-तत्-परिहारार्थमकीर्तिर् अपि सोढव्या
-आत्म-संरक्षणस्य श्रेयस्करत्वाद् इत्याशङ्क्याह  **धर्मात्मेति।**
-मान्यानाम् अकीर्तिर् भवति मरणाद् अपि दुः-सहेति तात्पर्यार्थम् आह
-**संभावितस्येति।  
+॥2.34॥ युद्धाकरणे क्षत्रियस्य प्रत्यवायमामुष्मिकमापाद्य शिष्ट-गर्हा-लक्षणं दीर्घ-काल-भाविन मैहिकम् अपि प्रत्यवायं प्रतिलम्भयति **न केवलम् इति।** युद्धे स्व-स्मरण-संदेहात्  
+तत्-परिहारार्थमकीर्तिर् अपि सोढव्या आत्म-संरक्षणस्य श्रेयस्करत्वाद् इत्याशङ्क्याह  **धर्मात्मेति।**
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The meaning is that, to an honoured person death is perferable to infamy.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि संभावित ( इज्जतदार ) पुरुषके लिये अपकीर्तिकी अपेक्षा मरना अच्छा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मान्यानाम् अकीर्तिर् भवति मरणाद् अपि दुः-सहेति तात्पर्यार्थम् आह **संभावितस्येति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -169,5 +177,4 @@ People, too, will recount thy everlasting infamy ; and, to one who has been este
 (तथा च तदैव त्वं मृत्युमुखे पतिष्यसि)।  
 अथ कदाचिदायुः शेषतयाऽस्मादपि प्राण-संकटात्  
 कथंचिन्मुक्तो जीवसितथाऽपि तदानीं तादृशं ते जीवितं त्वादृशस्य मरणाद् अप्य् अपकृष्टम् एव॥३४॥
-</details>
 </details>

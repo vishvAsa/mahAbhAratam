@@ -8,48 +8,44 @@ title = "16 ज्ञानेन तु"
 तत् अज्ञानं येषां** जन्तूनां विवेक-ज्ञानेन आत्म-विषयेण **नाशितम् आत्मनः** भवति **  
 तेषां** जन्तूनाम् **आदित्यवत्** यथा आदित्यः समस्तं रूप-जातम् अवभासयति  
 तद्वत् **ज्ञानं** ज्ञेयं वस्तु सर्वं **प्रकाशयति  
-तत्** **परं** परमार्थ-तत्त्वम्॥  
-  
-यत् परं ज्ञानं प्रकाशितम्
-</details>
+तत्** **परं** परमार्थ-तत्त्वम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.16॥ **ज्ञानेन तु** येन अज्ञानेन आवृताः मुह्यन्ति जन्तवः **तत् अज्ञानं येषां** जन्तूनां विवेकज्ञानेन आत्मविषयेण **नाशितम् आत्मनः** भवति **तेषां** जन्तूनाम् **आदित्यवत्** यथा आदित्यः समस्तं रूपजातम् अवभासयति तद्वत् **ज्ञानं** ज्ञेयं वस्तु सर्वं **प्रकाशयति तत्** **परं** परमार्थतत्त्वम्॥  
-  
-यत् परं ज्ञानं प्रकाशितम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.16 Tu, but; yesam, in the case of those creatures; of whom tat
-ajnanam, that ignorance; atmanah, of theirs-being covered by which
-ignorance creatures get deluded-; nasitam, becomes destroyed; jnanena,
-by knowledge, by discriminating knowledge concerning the Self; tesam,
-their; jnanam, knowledge; adityavat, like the sun; prakasayati, reveals,
-in the same way as the sun reveals all forms whatever; tat-param, that
-supreme Reality, the Reality which is the highest Goal, the totality of
-whatever is to be known.
+5.16 Tu, but; yesam, in the case of those creatures; of whom tat ajnanam, that ignorance; atmanah, of theirs-being covered by which ignorance creatures get deluded-; nasitam, becomes destroyed; jnanena, by knowledge, by discriminating knowledge concerning the Self; tesam, their; jnanam, knowledge; adityavat, like the sun; prakasayati, reveals, in the same way as the sun reveals all forms whatever; tat-param, that supreme Reality, the Reality which is the highest Goal, the totality of whatever is to be known.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.16॥ जिन जीवोंके अन्तःकरणका वह अज्ञान जिस अज्ञानसे आच्छादित हुए जीव
-मोहित होते हैं आत्मविषयक विवेकज्ञानद्वारा नष्ट हो जाता है उनका वह ज्ञान
-सूर्यकी भाँति उस परम परमार्थतत्त्वको प्रकाशित कर देता है। अर्थात् जैसे
-सूर्य समस्त रूपमात्रको प्रकाशित कर देता है वैसे ही उनका ज्ञान समस्त
-ज्ञेय वस्तुको प्रकाशित कर देता है।
+॥5.16॥ जिन जीवोंके अन्तःकरणका वह अज्ञान जिस अज्ञानसे आच्छादित हुए जीव मोहित होते हैं आत्मविषयक विवेकज्ञानद्वारा नष्ट हो जाता है उनका वह ज्ञान सूर्यकी भाँति उस परम परमार्थतत्त्वको प्रकाशित कर देता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.16॥ तर्हि सर्वेषामनाद्य्-अज्ञानावृत-ज्ञानत्वाद् व्यामोहाभावाच् च कुतः
-संसार-निवृत्तिर् इति तत्राह **ज्ञानेनेति।** सर्वम् इति पूर्णत्वमुच्यते
-ज्ञेयस्यैव वस्तुनस् तत्-परम् इति विशेषणम्।  
-तद् व्याचष्टे
-**परमार्थ-तत्त्वम् इति।**
+॥5.16॥ तर्हि सर्वेषामनाद्य्-अज्ञानावृत-ज्ञानत्वाद् व्यामोहाभावाच् च कुतः संसार-निवृत्तिर् इति तत्राह **ज्ञानेनेति।** सर्वम् इति पूर्णत्वमुच्यते ज्ञेयस्यैव वस्तुनस् तत्-परम् इति विशेषणम्। तद् व्याचष्टे **परमार्थ-तत्त्वम् इति।**
+
+</details>
+
+</details>
+
+  
+  
+यत् परं ज्ञानं प्रकाशितम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् जैसे सूर्य समस्त रूपमात्रको प्रकाशित कर देता है वैसे ही उनका ज्ञान समस्त ज्ञेय वस्तुको प्रकाशित कर देता है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -324,5 +320,4 @@ But to those whose unwisdom is destroyed by wisdom of the Self, like the sun wis
 पुनर्-आवृत्ति-हेत्व–ज्ञानाभावादपुनर्-आवृत्ति-लक्षणां विदेहमुक्तिं गच्छन्ति ।  
 सत्ता-सामान्य-रूपा भवन्तीत्यर्थः ।  
 कीदृग्-भूताः संन्यासिनो विदेहमुक्तिं गच्छन्तीत्यत्र समदर्शिन इत्याह---
-</details>
 </details>

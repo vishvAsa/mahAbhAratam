@@ -5,70 +5,83 @@ title = "23 उदासीनवदासीनो गुणैर्यो"
 <details><summary>शङ्करः</summary>
 
 ॥14.23॥ --,**उदासीनवत्** यथा उदासीनः न कस्यचित् पक्षं भजते;  
-तथा अयं गुणातीतत्वोपायमार्गे ऽवस्थितः **आसीनः** आत्मवित् **गुणैः यः** संन्यासी **न विचाल्यते** विवेक-दर्शनावस्थातः।  
-तद् एतत् स्फुटी-करोति -- **गुणाः** कार्य-करण-विषयाकार-परिणताः  
-अन्योन्यस्मिन् **वर्तन्ते इति यः अवतिष्ठति।** छन्दोभङ्ग-भयात् परस्मैपद-प्रयोगः।  
-योऽनुतिष्ठतीति वा पाठान्तरम्।  
-**न इङ्गते** न चलति; स्वरूपावस्थ **एव** भवति इत्यर्थः॥  
-किं च --,
-</details>
+तथा अयं गुणातीतत्वोपायमार्गे ऽवस्थितः **आसीनः** आत्मवित् **गुणैः यः** संन्यासी **न विचाल्यते** विवेक-दर्शनावस्थातः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.23॥ --,**उदासीनवत्** यथा उदासीनः न कस्यचित् पक्षं भजते; तथा अयं गुणातीतत्वोपायमार्गेऽवस्थितः **आसीनः** आत्मवित् **गुणैः यः** संन्यासी **न विचाल्यते** विवेकदर्शनावस्थातः। तदेतत् स्फुटीकरोति -- **गुणाः** कार्यकरणविषयाकारपरिणताः अन्योन्यस्मिन् **वर्तन्ते इति यः अवतिष्ठति।** छन्दोभङ्गभयात् परस्मैपदप्रयोगः। योऽनुतिष्ठतीति वा पाठान्तरम्। **न इङ्गते** न चलति; स्वरूपावस्थ **एव** भवति इत्यर्थः॥ किं च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.23 He, the Self-realized monk, yah, who; asinah, sitting; udasinavat,
-like one indifferent-as an indifferent man sides with nobody, similarly,
-this one, set on the path leading to the transcendence of the alities;
-na, is not; vicalyate, distracted from the state of Knowledge arising
-out of discrimination; gunaih, by the alities. This point is being
-clarified as such: Yah, he who; thinking iti, that; gunah, the alities,
-which have trasnformed into body, organs and objects; vartante, act on
-one another; avatisthati, remains firm-avatisthati (instead of
-avatisthate) is used in the Parasmaipada to avoid a break in the metre,
-or there is different reading, 'yah anutisthati, who acts'-;\[His
-apparent activity consists in the mere continuance of actions which have
-been subjectively sublated through enlightenment.\] and an, does not;
-ingate, move; i.e., becomes eva, surely settled in his own nature-.
+14.23 He, the Self-realized monk, yah, who; asinah, sitting; udasinavat, like one indifferent-as an indifferent man sides with nobody, similarly, this one, set on the path leading to the transcendence of the alities; na, is not; vicalyate, distracted from the state of Knowledge arising out of discrimination; gunaih, by the alities.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.23॥ अब; गुणातीत पुरुष किस प्रकारके आचरणवाला होता है; इस प्रश्नका
-उत्तर देते हैं --, उदासीनकी भाँति स्थित हुआ; अर्थात् जैसे उदासीन पुरुष
-किसीका पक्ष नहीं लेता; उसी भावसे गुणातीत होनेके उपायरूप मार्गमें स्थित
-हुआ जो आत्मज्ञानी -- संन्यासी; गुणोंद्वारा विवेकज्ञानकी स्थितिसे विचलित
-नहीं किया जा सकता। इसीको स्पष्ट करते हैं कि कार्यकरण और विषयोंके आकारमें
-परिणत हुए गुण ही एकमें एक बर्त रहे हैं -- जो ऐसा समझकर स्थित रहता है;
-चलायमान नहीं होता अर्थात् अविचलभावसे स्वरूपमें ही स्थित रहता है। यहाँ
-छन्दोभङ्ग होनेके भयसे आत्मनेपद ( अवतिष्ठते ) के स्थानमें परस्मैपद (
-अवतिष्ठति ) का प्रयोग किया गया है अथवा योऽवतिष्ठति के स्थानमें
-योऽनुतिष्ठति ऐसा पाठान्तर समझना चाहिये।
+॥14.23॥ अब; गुणातीत पुरुष किस प्रकारके आचरणवाला होता है; इस प्रश्नका उत्तर देते हैं --, उदासीनकी भाँति स्थित हुआ; अर्थात् जैसे उदासीन पुरुष किसीका पक्ष नहीं लेता; उसी भावसे गुणातीत होनेके उपायरूप मार्गमें स्थित हुआ जो आत्मज्ञानी -- संन्यासी; गुणोंद्वारा विवेकज्ञानकी स्थितिसे विचलित नहीं किया जा सकता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.23॥ कैर्लिङ्गैर् इत्यादि परिहृत्य द्वितीयं प्रश्नं परिहरति --
-**अथेति।** दृष्टान्तं व्याचष्टे -- **यथेति।** उपेक्षकस्य पक्षपाते
-तत्त्वायोगादित्यर्थः।  
-आत्मविद् आत्म-कौटस्थ्यज्ञानेनासीनो
-निवृत्त-कर्तृत्वाभिमानो ऽप्रयतमानो भवतीति दार्ष्टान्तिकम् आह -- **तथेति।**
-गुणातीतत्वोपायमार्गो ज्ञानम् एव।  
-शब्दादिभिर् विषयैर् अस्य
-कूट-स्थत्व-ज्ञानात् प्रच्यवनम् आशङ्क्याह -- **गुणैर् इति।** उपनतानां विषयाणां
-राग-द्वेष-द्वारा प्रवर्तकत्वमित्य् एतत् प्रपञ्चयति -- **तद् एतद् इति।**
-योऽवतिष्ठति स गुणातीत इत्य् उत्तरत्र संबन्धः।  
-अवपूर्वस्य तिष्ठतेर् आत्मने पदे
-प्रयोक्तव्ये कथं परस्मैपदमित्याशङ्क्याह -- **छन्दोभङ्गेति।** पाठान्तरे
-तु बाधितानुवृत्ति-मात्रम् अनुष्ठानम्।  
-करणाकार-परिणतानां गुणानां
-विषयाकार-परिणतेषु तेषु प्रवृत्तिर् न ममेति पश्यन्न-चलतया
-कूटस्थ-दृष्टिमात्मनो न जहातीत्याह -- **नेङ्गत इति।**
+॥14.23॥ कैर्लिङ्गैर् इत्यादि परिहृत्य द्वितीयं प्रश्नं परिहरति -- **अथेति।**
+
+</details>
+
+</details>
+
+  
+तद् एतत् स्फुटी-करोति -- **गुणाः** कार्य-करण-विषयाकार-परिणताः  
+अन्योन्यस्मिन् **वर्तन्ते इति यः अवतिष्ठति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This point is being clarified as such: Yah, he who; thinking iti, that; gunah, the alities, which have trasnformed into body, organs and objects; vartante, act on one another; avatisthati, remains firm-avatisthati (instead of avatisthate) is used in the Parasmaipada to avoid a break in the metre, or there is different reading, 'yah anutisthati, who acts'-;\[His apparent activity consists in the mere continuance of actions which have been subjectively sublated through enlightenment.\] and an, does not; ingate, move; i.e., becomes eva, surely settled in his own nature-.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टान्तं व्याचष्टे -- **यथेति।** उपेक्षकस्य पक्षपाते तत्त्वायोगादित्यर्थः। आत्मविद् आत्म-कौटस्थ्यज्ञानेनासीनो निवृत्त-कर्तृत्वाभिमानो ऽप्रयतमानो भवतीति दार्ष्टान्तिकम् आह -- **तथेति।** गुणातीतत्वोपायमार्गो ज्ञानम् एव। शब्दादिभिर् विषयैर् अस्य कूट-स्थत्व-ज्ञानात् प्रच्यवनम् आशङ्क्याह -- **गुणैर् इति।** उपनतानां विषयाणां राग-द्वेष-द्वारा प्रवर्तकत्वमित्य् एतत् प्रपञ्चयति -- **तद् एतद् इति।**
+
+</details>
+
+</details>
+
+छन्दोभङ्ग-भयात् परस्मैपद-प्रयोगः।   
+योऽनुतिष्ठतीति वा पाठान्तरम्।   
+**न इङ्गते** न चलति; स्वरूपावस्थ **एव** भवति इत्यर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसीको स्पष्ट करते हैं कि कार्यकरण और विषयोंके आकारमें परिणत हुए गुण ही एकमें एक बर्त रहे हैं -- जो ऐसा समझकर स्थित रहता है; चलायमान नहीं होता अर्थात् अविचलभावसे स्वरूपमें ही स्थित रहता है। यहाँ छन्दोभङ्ग होनेके भयसे आत्मनेपद ( अवतिष्ठते ) के स्थानमें परस्मैपद ( अवतिष्ठति ) का प्रयोग किया गया है अथवा योऽवतिष्ठति के स्थानमें योऽनुतिष्ठति ऐसा पाठान्तर समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+योऽवतिष्ठति स गुणातीत इत्य् उत्तरत्र संबन्धः। अवपूर्वस्य तिष्ठतेर् आत्मने पदे प्रयोक्तव्ये कथं परस्मैपदमित्याशङ्क्याह -- **छन्दोभङ्गेति।**
+
+</details>
+
+</details>
+
+  
+किं च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पाठान्तरे तु बाधितानुवृत्ति-मात्रम् अनुष्ठानम्। करणाकार-परिणतानां गुणानां विषयाकार-परिणतेषु तेषु प्रवृत्तिर् न ममेति पश्यन्न-चलतया कूटस्थ-दृष्टिमात्मनो न जहातीत्याह -- **नेङ्गत इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -260,5 +273,4 @@ He who, seated as a neutral, is not moved by guṇas; who, thinking that guṇas
 यो ऽनुतिष्ठतीति वा पाठान्तरम् ।  
 एवम् अनुसंधानं कृत्वा स्व-स्वरुपान्नेङ्गते न चलति, स गुणातीत उच्यत इत्य् उत्तरेणान्वयः ।  
 गुणातीतस्य लक्षणान्तरमाह—
-</details>
 </details>

@@ -5,61 +5,96 @@ title = "65 मन्मना भव"
 <details><summary>शङ्करः</summary>
 
 ॥18.65॥ --,**मन्मनाः भव** मच्-चित्तः **भव।  
-मद्-भक्तः** भव मद्-भजनो भव।  
-**मद्याजी** मद्-यजनशीलो भव।  
-**मां नमस्-कुरु** नमस्-कारम् अपि ममैव कुरु।  
-तत्र एवं वर्तमानः वासुदेवे एव समर्पित-साध्य-साधन-प्रयोजनः **माम् एव एष्यसि** आगमिष्यसि।  
-**सत्यं ते** तव **प्रतिजाने;** सत्यां प्रतिज्ञां करोमि एतस्मिन् वस्तुनि इत्य् अर्थः यतः **प्रियः असि मे।** एवं भगवतः सत्य-प्रतिज्ञत्वं बुद्ध्वा  
-भगवद्-भक्तेः अवश्यंभावि मोक्ष-फलम् अवधार्य  
-भगवच्छरणैकपरायणः भवेत् इति वाक्यार्थः॥
-</details>
+मद्-भक्तः** भव मद्-भजनो भव।   
+**मद्याजी** मद्-यजनशीलो भव।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.65॥ --,**मन्मनाः भव** मच्चित्तः **भव। मद्भक्तः** भव मद्भजनो भव। **मद्याजी** मद्यजनशीलो भव। **मां नमस्कुरु** नमस्कारम् अपि ममैव कुरु। तत्र एवं वर्तमानः वासुदेवे एव समर्पितसाध्यसाधनप्रयोजनः **मामेव एष्यसि** आगमिष्यसि। **सत्यं ते** तव **प्रतिजाने;** सत्यां प्रतिज्ञां करोमि एतस्मिन् वस्तुनि इत्यर्थः यतः **प्रियः असि मे।** एवं भगवतः सत्यप्रतिज्ञत्वं बुद्ध्वा भगवद्भक्तेः अवश्यंभावि मोक्षफलम् अवधार्य भगवच्छरणैकपरायणः भवेत् इति वाक्यार्थः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.65 Bhava manmana, have your mind fixed on Me; be mad-bhaktah, My
-devotee; be a madyaji,sacrificer to Me, be engaged in sacrifices to Me;
-namaskuru, bow down; mam, to Me. Offer ever your salutations to Me
-alone. Continuing thus in them, by surrendering all ends, means and
-needs to Vasudeva only, esyasi, you will come; mam, to Me; eva, alone.
-(This) satyam, truth: do I pratijane, promise; te, to you, i.e. in this
-matter I make this true promise. For, asi, you are; priyah, dear; me, to
-Me. The idea conveyed by the passage is: Having thus understood that the
-Lord is true in His pormise, and knowing for certain that liberation is
-the unfailing result of devotion to the Lord, one should have dedication
-to God as his only supreme goal. Having summed up surrender to God as
-the highest secret of steadiness in Karma-yoga, there-after, with the
-idea that complete realization, which is the fruit of adherence to
-Karma-yoga and which has been enjoined in all the Upanisads, has to be
-spoken about, the Lord says:
+18.65 Bhava manmana, have your mind fixed on Me; be mad-bhaktah, My devotee; be a madyaji,sacrificer to Me, be engaged in sacrifices to Me; namaskuru, bow down; mam, to Me. Offer ever your salutations to Me alone.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.65॥ वे वचन कौनसे हैं सो कहते हैं --, तू मुझमें मनवाला अर्थात्
-मुझमें चित्तवाला हो; मेरा भक्त अर्थात् मेरा ही भजन करनेवाला हो और मेरा
-ही पूजन करनेवाला हो; तथा मुझे ही नमस्कार कर; अर्थात् नमस्कार भी मुझे ही
-किया कर। इस प्रकार करता हुआ; अर्थात् मुझ वासुदेवमें ही ( अपने ) समस्त
-साध्य; साधन और प्रयोजनको समर्पण करके तू मुझे ही प्राप्त होगा। इस विषयमें
-मैं तुझसे सत्य प्रतिज्ञा करता हूँ क्योंकि तू मेरा प्रिय है। कहनेका
-अभिप्राय यह है कि इस प्रकार भगवान्को सत्यप्रतिज्ञ जानकर तथा भगवान्की
-भक्तिका फल निःसन्देह -- ऐकान्तिक मोक्ष है -- यह समझकर; मनुष्यको केवल
-एकमात्र भगवान्की शरणमें ही तत्पर हो जाना चाहिये।
+॥18.65॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.65॥ तदेव प्रश्नद्वारा विवृणोति -- **किं तदित्यादिना।** उत्तरार्धं
-व्याचष्टे -- **तत्रेति।** एवमुक्तया रीत्या वर्तमानस्त्वं तस्मिन्नेव
-वासुदेवे भगवत्यर्पितसर्वभावो मामेवागमिष्यसीति संबन्धः। सत्यप्रतिज्ञाकरणे
-हेतुमाह -- **यत इति।** इदानीं वाक्यार्थं श्रेयोऽर्थिनां
-प्रवृत्त्युपयोगित्वेन संगृह्णाति -- **एवमिति।**
+॥18.65॥
+
+</details>
+
+</details>
+
+  
+**मां नमस्-कुरु** नमस्-कारम् अपि ममैव कुरु।   
+तत्र एवं वर्तमानः वासुदेवे एव समर्पित-साध्य-साधन-प्रयोजनः **माम् एव एष्यसि** आगमिष्यसि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Continuing thus in them, by surrendering all ends, means and needs to Vasudeva only, esyasi, you will come; mam, to Me; eva, alone.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे वचन कौनसे हैं सो कहते हैं --, तू मुझमें मनवाला अर्थात् मुझमें चित्तवाला हो; मेरा भक्त अर्थात् मेरा ही भजन करनेवाला हो और मेरा ही पूजन करनेवाला हो; तथा मुझे ही नमस्कार कर; अर्थात् नमस्कार भी मुझे ही किया कर। इस प्रकार करता हुआ; अर्थात् मुझ वासुदेवमें ही ( अपने ) समस्त साध्य; साधन और प्रयोजनको समर्पण करके तू मुझे ही प्राप्त होगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तदेव प्रश्नद्वारा विवृणोति -- **किं तदित्यादिना।** उत्तरार्धं व्याचष्टे -- **तत्रेति।** एवमुक्तया रीत्या वर्तमानस्त्वं तस्मिन्नेव वासुदेवे भगवत्यर्पितसर्वभावो मामेवागमिष्यसीति संबन्धः।
+
+</details>
+
+</details>
+
+  
+**सत्यं ते** तव **प्रतिजाने;** सत्यां प्रतिज्ञां करोमि एतस्मिन् वस्तुनि इत्य् अर्थः यतः **प्रियः असि मे।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(This) satyam, truth: do I pratijane, promise; te, to you, i.e. in this matter I make this true promise. For, asi, you are; priyah, dear; me, to Me. The idea conveyed by the passage is: Having thus understood that the Lord is true in His pormise, and knowing for certain that liberation is the unfailing result of devotion to the Lord, one should have dedication to God as his only supreme goal.
+
+</details>
+
+</details>
+
+एवं भगवतः सत्य-प्रतिज्ञत्वं बुद्ध्वा  
+भगवद्-भक्तेः अवश्यंभावि मोक्ष-फलम् अवधार्य  
+भगवच्छरणैकपरायणः भवेत् इति वाक्यार्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Having summed up surrender to God as the highest secret of steadiness in Karma-yoga, there-after, with the idea that complete realization, which is the fruit of adherence to Karma-yoga and which has been enjoined in all the Upanisads, has to be spoken about, the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस विषयमें मैं तुझसे सत्य प्रतिज्ञा करता हूँ क्योंकि तू मेरा प्रिय है। कहनेका अभिप्राय यह है कि इस प्रकार भगवान्को सत्यप्रतिज्ञ जानकर तथा भगवान्की भक्तिका फल निःसन्देह -- ऐकान्तिक मोक्ष है -- यह समझकर; मनुष्यको केवल एकमात्र भगवान्की शरणमें ही तत्पर हो जाना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सत्यप्रतिज्ञाकरणे हेतुमाह -- **यत इति।** इदानीं वाक्यार्थं श्रेयोऽर्थिनां प्रवृत्त्युपयोगित्वेन संगृह्णाति -- **एवमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -277,5 +312,4 @@ Fix thy thought on Me, be devoted to Me, worship Me, do homage to Me. Thou shalt
 यतस्त्वं मे प्रिय-भक्तो ऽसि, अतस् तुभ्यम् अहं सत्यं यथा भवति तथा प्रतिजाने, मामेवैष्यसीति प्रतिज्ञां करोमीत्यर्थः ।  
 एवं मत्सत्य-प्रतिज्ञां बुद्ध्वा मद्-भक्तेर् अपि कैवल्य-हेतुत्वम् अवधार्य  
 मद्-एक-शरणानां सर्व-वेदान्तसिद्धान्तार्थो वक्तव्य इत्याह—
-</details>
 </details>

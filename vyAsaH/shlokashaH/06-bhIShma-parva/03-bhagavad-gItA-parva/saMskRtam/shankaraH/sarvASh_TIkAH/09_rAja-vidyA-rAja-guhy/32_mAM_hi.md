@@ -5,39 +5,33 @@ title = "32 मां हि"
 <details><summary>शङ्करः</summary>
 
 ॥9.32॥ --,**मां हि** यस्मात् **पार्थ व्यपाश्रित्य** माम् आश्रयत्वेन गृहीत्वा **  
-ये ऽपि स्युः** भवेयुः **पापयोनयः** पापा योनिः येषां ते पापयोनयः पाप-जन्मानः।  
-के ते इति; आह -- **स्त्रियः वैश्याः तथा शूद्राः ते ऽपि यान्ति** गच्छन्ति **परां** प्रकृष्टां **गतिम्**॥
-</details>
+ये ऽपि स्युः** भवेयुः **पापयोनयः** पापा योनिः येषां ते पापयोनयः पाप-जन्मानः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.32॥ --,**मां हि** यस्मात् **पार्थ व्यपाश्रित्य** माम् आश्रयत्वेन गृहीत्वा **येऽपि स्युः** भवेयुः **पापयोनयः** पापा योनिः येषां ते पापयोनयः पापजन्मानः। के ते इति; आह -- **स्त्रियः वैश्याः तथा शूद्राः तेऽपि यान्ति** गच्छन्ति **परां** प्रकृष्टां **गतिम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.32 Hi, for; O son of Prtha, ye api, even those; papayonayah syuh, who
-are born of sin;-as to who they are, the Lord says-striyah, women;
-vaisyah, Vaisyas, tatha, as also; sudrah, Sudras; te api, even they;
-yanti, reach, go to; the param, highest; gatim, Goal vyapasritya, by
-taking shelter; mam, under Me-by accepting Me as their refuge.
+9.32 Hi, for; O son of Prtha, ye api, even those; papayonayah syuh, who are born of sin;-as to who they are, the Lord says-striyah, women; vaisyah, Vaisyas, tatha, as also; sudrah, Sudras; te api, even they; yanti, reach, go to; the param, highest; gatim, Goal vyapasritya, by taking shelter; mam, under Me-by accepting Me as their refuge.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.32॥ तथा --, क्योंकि हे पार्थ जो कोई पापयोनिवाले हैं अर्थात् जिनके
-जन्मका कारण पाप है ऐसे प्राणी हैं -- वे कौन हैं सो कहते हैं -- वे
-स्त्री; वैश्य और शूद्र भी मेरी शरणमें आकर -- मुझे ही अपना अवलम्बन बनाकर
-परम -- उत्तम गतिको ही पाते हैं।
+॥9.32॥ तथा --, क्योंकि हे पार्थ जो कोई पापयोनिवाले हैं अर्थात् जिनके जन्मका कारण पाप है ऐसे प्राणी हैं -- वे कौन हैं सो कहते हैं -- वे स्त्री; वैश्य और शूद्र भी मेरी शरणमें आकर -- मुझे ही अपना अवलम्बन बनाकर परम -- उत्तम गतिको ही पाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.32॥ इतश्च भगवद्भक्तिर्विधातव्येत्याह -- **किञ्चेति।** न मे भक्तः
-प्रणश्यतीत्यन्न हेतुमाचक्षाणो भक्त्यधिकारे जातिनियमो नास्तीत्याह --
-**मां हीति।**
+॥9.32॥ इतश्च भगवद्भक्तिर्विधातव्येत्याह -- **किञ्चेति।** न मे भक्तः प्रणश्यतीत्यन्न हेतुमाचक्षाणो भक्त्यधिकारे जातिनियमो नास्तीत्याह -- **मां हीति।**
+
+</details>
+
+</details>
+
+  
+के ते इति; आह -- **स्त्रियः वैश्याः तथा शूद्राः ते ऽपि यान्ति** गच्छन्ति **परां** प्रकृष्टां **गतिम्**॥
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -132,5 +126,4 @@ For, finding refuge in Me, they also who, O son of Pṛithâ, may be of a sinful
 परां परम-पुरुषार्थ-रूपां गतिं मुक्तिं यान्ति ।  
 भगवद्-भक्तेः जाति-कुल-वैशिष्ट्य-नियमाभावद्योतको हि शब्दः ।  
 यतः पाप-योनयो ऽपि माम् उपाश्रित्य परां गतिं यान्ति, अतः सत्कुल-प्रसूताः सदाचार-संपन्नाः परां गतिं यान्तीति किं वक्तव्यमित्याह —
-</details>
 </details>

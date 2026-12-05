@@ -6,88 +6,124 @@ title = "15 सर्वस्य चाहम्"
 
 ॥15.15॥ --,**सर्वस्य** च प्राणि-जातस्य **अहम्** आत्मा सन् **हृदि** बुद्धौ **संनिविष्टः।** अतः **मत्तः**  
 आत्मनः सर्व-प्राणिनां **स्मृतिः ज्ञानं** तद् अपोहनं च अपगमनं च येषां यथा पुण्य-कर्मणां पुण्य-कर्मानुरोधेन  
-ज्ञानस्मृती भवतः; तथा पाप-कर्मणां पाप-कर्मानुरूपेण स्मृति-ज्ञानयोः **अपोहनं च** अपायनम् अपगमनं च।  
-**वेदैश् च सर्वैः अहम् एव** परमात्मा **वेद्यः** वेदितव्यः।  
-**वेदान्त-कृत्** वेदान्तार्थ-संप्रदाय-कृत् इत्य् अर्थः; **  
-वेद-वित्** वेदार्थ-वित् **एव च अहम्**॥  
-  
-भगवतः ईश्वरस्य नारायणाख्यस्य विभूति-संक्षेपः  
-उक्तः विशिष्टोपाधिकृतः यद् आदित्य-गतं तेजः (गीता 15।12) इत्य्-आदिना।  
-,अथ अधुना तस्यैव क्षराक्षरोपाधि-प्रविभक्ततया निरुपाधिकस्य केवलस्य स्वरूप-निर्दिधारयिषया उत्तरे श्लोकाः आरभ्यन्ते।  
-तत्र सर्वम् एव अतीतानागतानन्तराध्यायार्थ-जातं त्रिधा राशीकृत्य आह --,
-</details>
+ज्ञानस्मृती भवतः; तथा पाप-कर्मणां पाप-कर्मानुरूपेण स्मृति-ज्ञानयोः **अपोहनं च** अपायनम् अपगमनं च।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.15॥ --,**सर्वस्य** च प्राणिजातस्य **अहम्** आत्मा सन् **हृदि** बुद्धौ **संनिविष्टः।** अतः **मत्तः** आत्मनः सर्वप्राणिनां **स्मृतिः ज्ञानं** तदपोहनं च अपगमनं च येषां यथा पुण्यकर्मणां पुण्यकर्मानुरोधेन ज्ञानस्मृती भवतः; तथा पापकर्मणां पापकर्मानुरूपेण स्मृतिज्ञानयोः **अपोहनं च** अपायनम् अपगमनं च। **वेदैश्च सर्वैः अहमेव** परमात्मा **वेद्यः** वेदितव्यः। **वेदान्तकृत्** वेदान्तार्थसंप्रदायकृत् इत्यर्थः; **वेदवित्** वेदार्थवित् **एव च अहम्**॥  
-  
-भगवतः ईश्वरस्य नारायणाख्यस्य विभूतिसंक्षेपः उक्तः विशिष्टोपाधिकृतः यदादित्यगतं तेजः (गीता 15।12) इत्यादिना। ,अथ अधुना तस्यैव क्षराक्षरोपाधिप्रविभक्ततया निरुपाधिकस्य केवलस्य स्वरूपनिर्दिधारयिषया उत्तरे श्लोकाः आरभ्यन्ते। तत्र सर्वमेव अतीतानागतानन्तराध्यायार्थजातं त्रिधा राशीकृत्य आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.15 And aham, I, as the Self; san-nivistah, am seated; hrdi, in the
-hearts, in the intellects; sarvasya, of all creatures. Therefore, with
-regard to all the creatures, mattah, from Me, from the Self; are Smrtih,
-memory; jnanam, knowledge; and their apohanam, loss. The knowledge and
-memory of these creatures who perform good deeds come from Me in
-accordance with the good deeds; similarly, the loss, deterioration, of
-memory and knowledge of those who perform evil deeds comes from Me in
-accordance with the evil deeds. Aham eva, I alone, the supreme Self; am
-the vedyah, object to be known; sarvaih, through all; vedaih, the Vedas.
-I am also the vedanta-krt, the originator of the Vedanta, i.e., the
-source of the traditional school of the teachings of Vedanta; and aham
-eva, I Myself; am the veda-vit, knower of the Vedas, the knower of the
-teachings of the Vedas. In the verses beginning with, 'That light in the
-sun which৷৷.' (12), etc. have been stated briefly the majesty of God,
-the Lord called Naravana, which arise from special limiting adjuncts.
-Now then, the succeeding verses are begun with a view to determining the
-real nature of that very Lord as the Unconditioned and Absolute, by
-distinguishing Him from the limiting adjuncts, (viz) the mutable and the
-immutable. In that connection, after dividing into three parts \[The two
-limiting adjuncts-the mutable and the immutable-, and the supreme
-Self.\] all the teachings of the preceding and the immediately
-succeeding chapters, the Lord says:
+15.15 And aham, I, as the Self; san-nivistah, am seated; hrdi, in the hearts, in the intellects; sarvasya, of all creatures. Therefore, with regard to all the creatures, mattah, from Me, from the Self; are Smrtih, memory; jnanam, knowledge; and their apohanam, loss.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.15॥ तथा --, मैं समस्त प्राणिमात्रका आत्मा होकर उनके अन्तःकरणमें
-स्थित हूँ। इसलिये समस्त प्राणियोंके स्मृति; ज्ञान और उनका लोप भी मुझ
-आत्मासे ही किया जाता है; अर्थात् जिन पुण्यकर्मा प्राणियोंको उनके
-पुण्यकर्मोंके अनुसार ज्ञान और स्मृति प्राप्त होते हैं तथा जिन
-पापाचारियोंके ज्ञान और स्मृतिका उनके पापकर्मानुसार लोप होता है ( वह
-मुझसे ही होता है )। समस्त वेदोंद्वारा मैं परमात्मा ही जाननेयोग्य हूँ।
-तथा वेदान्तका कर्ता; अर्थात् वेदान्तार्थके सम्प्रदायका कर्ता और वेदके
-अर्थको समझनेवाला भी मैं ही हूँ। यदादित्यगतं तेजः इत्यादि चार
-श्लोकोंद्वारा नारायण नामक भगवान् ईश्वरकी; विशेषउत्तम उपाधियोंसे,होनेवाली
-विभूतियाँ संक्षेपसे कही गयीं।
+॥15.15॥ तथा --, मैं समस्त प्राणिमात्रका आत्मा होकर उनके अन्तःकरणमें स्थित हूँ। इसलिये समस्त प्राणियोंके स्मृति; ज्ञान और उनका लोप भी मुझ आत्मासे ही किया जाता है; अर्थात् जिन पुण्यकर्मा प्राणियोंको उनके पुण्यकर्मोंके अनुसार ज्ञान और स्मृति प्राप्त होते हैं तथा जिन पापाचारियोंके ज्ञान और स्मृतिका उनके पापकर्मानुसार लोप होता है ( वह मुझसे ही होता है )।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.15॥ इतश् च सर्वात्मत्वेन सर्व-व्यवहारास्पदत्वमीश्वरस्येत्याह --
-**किञ्चेति।** प्राणिजातं ब्रह्मादि-पुत्तिकान्तम्।  
-आत्मतया बुद्धौ
-संनिविष्टत्वं तद् गुण-दोषाणाम् अशेषेण द्रष्टृत्वम्।  
-अतो बुद्धि-मध्यस्थस्य
-गुण-दोष-द्रष्टृत्वाद् इति यावत्।  
-मत्तः
-सर्व-कर्माध्यक्षाज्जगद्-यन्त्र-सूत्र-धारादित्यर्थः।  
-प्राणिनां
-स्मृति-ज्ञानयोस् तद् उपायस्य च भगवद्-अधीनत्वे  
-भगवतो वैषम्यं स्याद् इत्याशङ्क्याह
--- **येषाम् इति।** स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः।
-देश-काल-स्वभाव–विप्रकृष्टस्यापि ज्ञानम् अनुभवः।  
-धर्माधर्माभ्यां विचित्रं
-कुर्वतो नेश्वरस्य वैषम्यम् इति भावः।  
-वेद-वेद्यं परं ब्रह्म भगवतो ऽन्यदिति
-शङ्कां वारयति -- **वेदैर् इति।** वेदान्तानां पौरुषेयत्वं परिहरति --
-**वेदेति।** तद् अर्थ-संप्रदाय-प्रवर्तकत्वार्थं  
-तद् अर्थ-याथातथ्य-ज्ञानवत्त्वम् आह --
-**वेदार्थेति।**
+॥15.15॥ इतश् च सर्वात्मत्वेन सर्व-व्यवहारास्पदत्वमीश्वरस्येत्याह -- **किञ्चेति।** प्राणिजातं ब्रह्मादि-पुत्तिकान्तम्। आत्मतया बुद्धौ संनिविष्टत्वं तद् गुण-दोषाणाम् अशेषेण द्रष्टृत्वम्। अतो बुद्धि-मध्यस्थस्य गुण-दोष-द्रष्टृत्वाद् इति यावत्। मत्तः सर्व-कर्माध्यक्षाज्जगद्-यन्त्र-सूत्र-धारादित्यर्थः। प्राणिनां स्मृति-ज्ञानयोस् तद् उपायस्य च भगवद्-अधीनत्वे  
+भगवतो वैषम्यं स्याद् इत्याशङ्क्याह -- **येषाम् इति।**
+
+</details>
+
+</details>
+
+  
+**वेदैश् च सर्वैः अहम् एव** परमात्मा **वेद्यः** वेदितव्यः।   
+**वेदान्त-कृत्** वेदान्तार्थ-संप्रदाय-कृत् इत्य् अर्थः; **  
+वेद-वित्** वेदार्थ-वित् **एव च अहम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The knowledge and memory of these creatures who perform good deeds come from Me in accordance with the good deeds; similarly, the loss, deterioration, of memory and knowledge of those who perform evil deeds comes from Me in accordance with the evil deeds. Aham eva, I alone, the supreme Self; am the vedyah, object to be known; sarvaih, through all; vedaih, the Vedas. I am also the vedanta-krt, the originator of the Vedanta, i.e., the source of the traditional school of the teachings of Vedanta; and aham eva, I Myself; am the veda-vit, knower of the Vedas, the knower of the teachings of the Vedas.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+समस्त वेदोंद्वारा मैं परमात्मा ही जाननेयोग्य हूँ।
+
+</details>
+
+</details>
+
+  
+  
+भगवतः ईश्वरस्य नारायणाख्यस्य विभूति-संक्षेपः  
+उक्तः विशिष्टोपाधिकृतः यद् आदित्य-गतं तेजः (गीता 15।12) इत्य्-आदिना।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In the verses beginning with, 'That light in the sun which৷৷.' (12), etc. have been stated briefly the majesty of God, the Lord called Naravana, which arise from special limiting adjuncts.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः।
+
+</details>
+
+</details>
+
+  
+,अथ अधुना तस्यैव क्षराक्षरोपाधि-प्रविभक्ततया निरुपाधिकस्य केवलस्य स्वरूप-निर्दिधारयिषया उत्तरे श्लोकाः आरभ्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now then, the succeeding verses are begun with a view to determining the real nature of that very Lord as the Unconditioned and Absolute, by distinguishing Him from the limiting adjuncts, (viz) the mutable and the immutable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा वेदान्तका कर्ता; अर्थात् वेदान्तार्थके सम्प्रदायका कर्ता और वेदके अर्थको समझनेवाला भी मैं ही हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+देश-काल-स्वभाव–विप्रकृष्टस्यापि ज्ञानम् अनुभवः। धर्माधर्माभ्यां विचित्रं कुर्वतो नेश्वरस्य वैषम्यम् इति भावः। वेद-वेद्यं परं ब्रह्म भगवतो ऽन्यदिति शङ्कां वारयति -- **वेदैर् इति।**
+
+</details>
+
+</details>
+
+  
+तत्र सर्वम् एव अतीतानागतानन्तराध्यायार्थ-जातं त्रिधा राशीकृत्य आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In that connection, after dividing into three parts \[The two limiting adjuncts-the mutable and the immutable-, and the supreme Self.\] all the teachings of the preceding and the immediately succeeding chapters, the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदादित्यगतं तेजः इत्यादि चार श्लोकोंद्वारा नारायण नामक भगवान् ईश्वरकी; विशेषउत्तम उपाधियोंसे,होनेवाली विभूतियाँ संक्षेपसे कही गयीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वेदान्तानां पौरुषेयत्वं परिहरति -- **वेदेति।** तद् अर्थ-संप्रदाय-प्रवर्तकत्वार्थं  
+तद् अर्थ-याथातथ्य-ज्ञानवत्त्वम् आह -- **वेदार्थेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -437,5 +473,4 @@ And I am seated in the hearts of all: from Me are memory, knowledge, as well as 
 ‘यद् आदित्य-गतं तेजः’ इत्य्-आदिना विशिष्टोपाधितो विभूति-संक्षेप उक्तः ।  
 इदानीं सर्व-वेदान्त-सिद्धान्तार्थं निष्कलं पुरुषोत्तम-भावं  
 क्षराक्षरातीतत्वेन प्रतिपादयति—द्वाविति त्रिभिः ।
-</details>
 </details>

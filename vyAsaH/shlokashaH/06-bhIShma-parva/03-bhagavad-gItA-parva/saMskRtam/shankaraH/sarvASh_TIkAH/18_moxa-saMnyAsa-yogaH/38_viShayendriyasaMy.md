@@ -7,47 +7,29 @@ title = "38 विषयेन्द्रियसंयोगाद्यत�
 ॥18.38॥ --,**विषयेन्द्रिय-संयोगात्** जायते **यत्** सुखम् **तत्** सुखम् **अग्रे** प्रथम-क्षणे **अमृतोपमम्** अमृत-समम्; **परिणामे विषम् इव;**  
 बल-वीर्य-रूप-प्रज्ञामेधाधनोत्साहहानि-हेतुत्वात् अधर्मतज्-जनित-नरकादि-हेतुत्वाच् च परिणामे तद् उपभोग-परिणामान्ते  
 विषम् इव; **तत् सुखं राजसं स्मृतम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.38॥ --,**विषयेन्द्रियसंयोगात्** जायते **यत्** सुखम् **तत्** सुखम् **अग्रे** प्रथमक्षणे **अमृतोपमम्** अमृतसमम्; **परिणामे विषमिव;** बलवीर्यरूपप्रज्ञामेधाधनोत्साहहानिहेतुत्वात् अधर्मतज्जनितनरकादिहेतुत्वाच्च परिणामे तदुपभोगपरिणामान्ते विषमिव; **तत् सुखं राजसं स्मृतम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.38 Tat, that; sukham, joy; is smrtam, referred to; as rajasam, born
-of rajas; yat, which; visaya-indriya-samyogat, arising from the contact
-of the organs and (their) objects; is amrtopamam, like nectar; agre, in
-the beginning, in the intial moments; but iva, like; visam, poison;
-pariname, at the end-at the end of full enjoyment of the objects (of the
-senses), because it causes loss of strength, vigour, beauty, wisdom,
-\[Prajna, the capacity to understand whatever is heard.\] retentive
-faculty, wealth and diligence, and because it is the cause of vice and
-its conseent hell etc.
+18.38 Tat, that; sukham, joy; is smrtam, referred to; as rajasam, born of rajas; yat, which; visaya-indriya-samyogat, arising from the contact of the organs and (their) objects; is amrtopamam, like nectar; agre, in the beginning, in the intial moments; but iva, like; visam, poison; pariname, at the end-at the end of full enjoyment of the objects (of the senses), because it causes loss of strength, vigour, beauty, wisdom, \[Prajna, the capacity to understand whatever is heard.\] retentive faculty, wealth and diligence, and because it is the cause of vice and its conseent hell etc.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.38॥ जो सुख विषय और इन्द्रियोंके संयोगसे उत्पन्न होता है; वह पहले --
-प्रथम क्षणमें; अमृतके सदृश होता है; परंतु परिणाममें विषके समान है।
-अभिप्राय यह है कि बल; वीर्य; रूप; बुद्धि; मेधा; धन और उत्साहकी हानिका
-कारण होनेसे; तथा अधर्म और उससे उत्पन्न नरकादिका हेतु होनेसे; वह
-परिणाममें -- अपने उपभोगका अन्त होनेके पश्चात्; विषके सदृश होता है अतः
-ऐसा सुख राजस माना गया है।
+॥18.38॥ जो सुख विषय और इन्द्रियोंके संयोगसे उत्पन्न होता है; वह पहले -- प्रथम क्षणमें; अमृतके सदृश होता है; परंतु परिणाममें विषके समान है। अभिप्राय यह है कि बल; वीर्य; रूप; बुद्धि; मेधा; धन और उत्साहकी हानिका कारण होनेसे; तथा अधर्म और उससे उत्पन्न नरकादिका हेतु होनेसे; वह परिणाममें -- अपने उपभोगका अन्त होनेके पश्चात्; विषके सदृश होता है अतः ऐसा सुख राजस माना गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.38॥ राजसं सुखं हेयत्वाय कथयति -- **विषयेति।** बलं सङ्घात-सामर्थ्यं;
-वीर्यं पराक्रम-कृतं यशः; रूपं शरीर-सौन्दर्यं; प्रज्ञा
-श्रुतार्थ-ग्रहण-सामर्थ्यं; मेधा गृहीतार्थस्याविस्मरणेन धारण-शक्तिः; धनं
-गोहिरण्यादि; उत्सा हस् तु कार्यं प्रत्युपक्रमादिः; एतेषां
-नाशकत्वाद् वैषयिकं सुखं विषसममित्य् अर्थः।  
-तत्रैव हेत्वन्तरम् आह --
-**अधर्मेति।**
+॥18.38॥ राजसं सुखं हेयत्वाय कथयति -- **विषयेति।** बलं सङ्घात-सामर्थ्यं; वीर्यं पराक्रम-कृतं यशः; रूपं शरीर-सौन्दर्यं; प्रज्ञा श्रुतार्थ-ग्रहण-सामर्थ्यं; मेधा गृहीतार्थस्याविस्मरणेन धारण-शक्तिः; धनं गोहिरण्यादि; उत्सा हस् तु कार्यं प्रत्युपक्रमादिः; एतेषां नाशकत्वाद् वैषयिकं सुखं विषसममित्य् अर्थः। तत्रैव हेत्वन्तरम् आह -- **अधर्मेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -144,5 +126,4 @@ That pleasure which arises from the contact of the sense-organ with the object, 
 तादृश-विषयेन्द्रिय-संयोग-जसुखस्य प्रज्ञामेधाबल-वीर्य-धनोत्साहहानिहेतुत्वाद्युत्रापि  
 रौरवादि-नरक-हेतुत्वाच् च तत्-परिणामे विषमिवान् अर्थ-हेतुः यद् अस्ति तत्-सुखं राजसं स्मृतम् ।  
 तामसं सुखमाह-
-</details>
 </details>

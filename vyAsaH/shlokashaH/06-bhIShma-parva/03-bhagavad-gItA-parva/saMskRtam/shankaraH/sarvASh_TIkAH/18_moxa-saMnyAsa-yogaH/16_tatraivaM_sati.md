@@ -4,102 +4,125 @@ title = "16 तत्रैवं सति"
 
 <details><summary>शङ्करः</summary>
 
-॥18.16॥ --,तत्र इति प्रकृतेन संबध्यते।  
-एवं सति एवं यथोक्तैः पञ्चभिः हेतुभिः निर्वर्त्ये सति कर्मणि।  
-तत्रैवं सति इति दुर्मतित्वस्य हेतुत्वेन संबध्यते।  
-तत्र एतेषु आत्मानन्यत्वेन अविद्यया परिकल्पितैः क्रियमाणस्य कर्मणः  
-अहम् एव कर्ता इति कर्तारम् आत्मानं  
-केवलं शुद्धं तु यः पश्यति अविद्वान् कस्मात् वेदान्ताचार्योपदेश-न्यायैः  
-अकृत-बुद्धित्वात् असंस्कृत-बुद्धित्वात् योऽपि देहादि-व्यतिरिक्तात्म-वादी आत्मानम् एव केवलं कर्तारं पश्यति;  
-असावपि अकृत-बुद्धिः अतः अकृत-बुद्धित्वात् न सः पश्यति आत्मनः तत्त्वं कर्मणो वा इत्य् अर्थः।  
-अतः दुर्मतिः; कुत्सिता विपरीता दुष्टा अजस्रं जनन-मरण-प्रतिपत्ति-हेतु-भूता मतिः अस्य इति दुर्मतिः।  
-सः पश्यन्नपि न पश्यति; यथा तैमिरिकः अनेकं चन्द्रम्; यथा वा अभ्रेषु धावत्सु चन्द्रं धावन्तम्; यथा वा वाहने उपविष्टः अन्येषु धावत्सु आत्मानं धावन्तम्॥  
-कः पुनः सुमतिः यः सम्यक् पश्यतीति; उच्यते --,
-</details>
+॥18.16॥ --,तत्र इति प्रकृतेन संबध्यते।   
+एवं सति एवं यथोक्तैः पञ्चभिः हेतुभिः निर्वर्त्ये सति कर्मणि।
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.16॥ --,तत्र इति प्रकृतेन संबध्यते। एवं सति एवं यथोक्तैः पञ्चभिः हेतुभिः निर्वर्त्ये सति कर्मणि। तत्रैवं सति इति दुर्मतित्वस्य हेतुत्वेन संबध्यते। तत्र एतेषु आत्मानन्यत्वेन अविद्यया परिकल्पितैः क्रियमाणस्य कर्मणः अहमेव कर्ता इति कर्तारम् आत्मानं केवलं शुद्धं तु यः पश्यति अविद्वान् कस्मात् वेदान्ताचार्योपदेशन्यायैः अकृतबुद्धित्वात् असंस्कृतबुद्धित्वात् योऽपि देहादिव्यतिरिक्तात्मवादी आत्मानमेव केवलं कर्तारं पश्यति; असावपि अकृतबुद्धिः अतः अकृतबुद्धित्वात् न सः पश्यति आत्मनः तत्त्वं कर्मणो वा इत्यर्थः। अतः दुर्मतिः; कुत्सिता विपरीता दुष्टा अजस्रं जननमरणप्रतिपत्तिहेतुभूता मतिः अस्य इति दुर्मतिः। सः पश्यन्नपि न पश्यति; यथा तैमिरिकः अनेकं चन्द्रम्; यथा वा अभ्रेषु धावत्सु चन्द्रं धावन्तम्; यथा वा वाहने उपविष्टः अन्येषु धावत्सु आत्मानं धावन्तम्॥ कः पुनः सुमतिः यः सम्यक् पश्यतीति; उच्यते --,
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
 18.16 Tatra is used for connecting with the topic under discussion.
-Tatra evam sati, this being the case, when actions are thus accomplished
-by the five causes mentioned above;-this portion has to be connected
-with 'perverted intellect' by way of causality \[Actions are done by the
-body etc., but since a person thinks that the Self is the agent,
-therefore he is said to have a perverted intellect.\]-yah, tu, anyone,
-an unenlightened person, who; pasyati, perceives; kevalam, the absolute,
-pure; atmanam, Self; as the kartaram, agent-thinking, 'I myself am the
-agent of the actions being done by them', as a conseence of imagining
-the Self as identified with them; why;-akrta-buddhitvat, owing to the
-imperfection of his intellect, owing to his intellect not having been
-refined by the instructions of Vedanta and the teachers, and by
-reasoning-. Even the person who, believing in the Self as distinct from
-the body etc., looks upon the distinct \[Ast. omits anyam
-(distinct).-Tr.\], absolute Self as the agent, he, too, is surely of
-imperfect intellect. Hence, owing to his having an imperfect intellect,
-sah, that man; na, does not; pasyati, perceive (properly) either the
-truth about the Self or about actions. This is the meaning. Therefore he
-is a durmatih, man of perverted intellect, in the sense that his
-intellect is contemptible, perverse, corrupted, and the cause of
-repeatedly undergoing births and deaths. He does not perceive even while
-seeing-like the man suffering from Timira seeing many moons, or like one
-thinking the moon to be moving when (actually) the clouds are moving, or
-like the one seated on some conveyance (e.g. palanin), thinking oneself
-to be moving when others (the bearers) are moving. Who, again, is the
-man of right intellect who perceives correctly; This is being answered:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.16॥ तत्र शब्द प्रकरणसे सम्बन्ध जोड़ता है। ऐसा होनेसे; यानी पहले
-बतलाये हुए पाँच कारणोंद्वारा ही समस्त कर्म सिद्ध होते हैं; इसलिये; जो
-अज्ञानी पुरुष; वेदान्त और आचार्यके उपदेशद्वारा तथा तर्कद्वारा
-संस्कृतबुद्धि न होनेके कारण; उन अधिष्ठानादि पाँचों कारणोंके साथ
-अविद्यासे आत्माकी एकता मानकर; उनके द्वारा किये हुए कर्मोंका मैं ही कर्ता
-हूं इस प्रकार केवलशुद्ध आत्माको ( उन कर्मोंका ) कर्ता समझता है; ( वह
-वास्तवमें कुछ भी नहीं समझता )। तथा आत्माको शरीरादिसे अलग माननेवाला भी;
-जो शरीरादिसे अलग केवल आत्माको ही कर्ता समझता है; वह भी अकृतबुद्धि ही है।
-अतः असंस्कृतबुद्धि होनेके कारण वह भी वास्तवमें आत्माका या कर्मका तत्त्व
-नहीं समझता; यह अभिप्राय है। इसलिये वह दुर्बुद्धि है। जिसकी बुद्धि
-कुत्सित; विपरीत; दुष्ट और बारम्बार जन्ममरण देनेमें कारणरूप हो उसे
-दुर्बुद्धि कहते हैं ऐसा मनुष्य देखता हुआ भी वास्तवमें नहीं देखता। जैसे
-तिमिररोगवाला अनेक चन्द्र देखता है; या जैसे बालक दौड़ते हुए बादलोंमें
-चन्द्रमाको दौड़ता हुआ देखता है; अथवा जैसे ( पालकी आदि ) किसी सवारीपर
-चढ़ा हुआ मनुष्य दूसरोंके चलनेमें अपना चलना समझता है ( वैसे ही उसका समझना
-है )।
+॥18.16॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.16॥ क्रिया-कर्तृत्वम् अधिष्ठानादीनामापाद्याविदुषस्तेष्व् आत्मदृष्टिमनुवदति
--- **तत्रेति।** तत्-पद-परामर्श-योग्यं प्रकृतं सर्वं कर्म प्रतीकम् आदाय
-पूर्वेण सहाक्षरार्थं कथ-यति -- **एवम् इति।** अधिष्ठानादीनाम् उक्त-रीत्या
-कर्तृत्वे सत्य् अन्य-गतं कर्तृत्वम् आत्मनो यतोऽध्यारोप्य पश्यति अतो
-दुर्मतिर् इत्यात्मनि कर्तृत्वं पश्यन्नित्याह -- **तत्रैवम् इति।**
-कर्तारम् इत्यादि व्याचष्टे -- **तत्रेत्यादिना।** तेष्वधिष्ठानादिषु
-तैरधिष्ठानादिभिरारोपितात्मभावैर् इत्यर्थः।  
-अकर्तारमात्मानं कर्तारं
-पश्यतीत्यत्र प्रश्नद्वारा हेतुम् आह -- **कस्माद् इति।** ननु
-शास्त्र-संस्कृत-बुद्धिरेवातिरिक्तात्म-वादी कर्तृत्वं तस्यानुमन्यते नासौ
-कर्तृत्वमात्मनि पश्यन्नपि भवत्यकृत-बुद्धिस् तत्राह -- **योऽपीति।** तस्यापि
-शास्त्र-पूर्वकम् आचार्योपदेशेन
-तदनुसारि-न्यायैश् चानाहित-बुद्धित्वाद् अकृत-बुद्धित्वं सिद्धमित्य् अर्थः।
-कौटस्थ्यमात्मनस्तत्त्वं याथात्म्यं कर्मणो ऽपि
-तत्त्वम् अविद्या-कृताधिष्ठानादि-कृतत्वेनात्मा-स्पर्शित्वम्  
-आत्म-कर्मणोस् तत्त्व-दर्शनाभावो ऽतः-शब्दार्थः।
-दुष्टत्वं स्पष्टीकर्तुं दुर्मतित्वं विवृणोति -- **जननेति।** अहं
-कर्तेत्यात्म-दर्शनवतो ऽपि नाविदुषस्तद्-दर्शनमस्तीत्यत्र दृष्टान्तम् आह --
-**यथेति।** तिमिरोपहत-चक्षुर्-अनेकं चन्द्रं पश्यन्नपि तत्त्वतो न तं
-पश्यत्य्-एवमविद्वान् आत्मानं कर्तारं पश्यन्नपि तत्त्वतो न तं पश्यतीत्यर्थः।
-अधिष्ठानादिष्वविद्यया संबद्धात्मनः स्वात्मनि तद् गत-क्रियारोपे
-दृष्टान्तम् आह -- **यथावेति।** अन्येषु वाहकेषु पुरुषेषु धावनकर्तृषु वाहने
-स्थितः स्वात्मानं प्रधावन-कर्तारमविवेकाद् अभिमन्यते तथाधिष्ठानादिषु
-क्रियाकर्तृषु तद् गतं स्वात्मानं कर्तारं मन्यमानो दुर्मतिर् इत्यर्थः।
+॥18.16॥ क्रिया-कर्तृत्वम् अधिष्ठानादीनामापाद्याविदुषस्तेष्व् आत्मदृष्टिमनुवदति -- **तत्रेति।**
+
+</details>
+
+</details>
+
+  
+तत्रैवं सति इति दुर्मतित्वस्य हेतुत्वेन संबध्यते।   
+तत्र एतेषु आत्मानन्यत्वेन अविद्यया परिकल्पितैः क्रियमाणस्य कर्मणः  
+अहम् एव कर्ता इति कर्तारम् आत्मानं  
+केवलं शुद्धं तु यः पश्यति अविद्वान् कस्मात् वेदान्ताचार्योपदेश-न्यायैः  
+अकृत-बुद्धित्वात् असंस्कृत-बुद्धित्वात् योऽपि देहादि-व्यतिरिक्तात्म-वादी आत्मानम् एव केवलं कर्तारं पश्यति;  
+असावपि अकृत-बुद्धिः अतः अकृत-बुद्धित्वात् न सः पश्यति आत्मनः तत्त्वं कर्मणो वा इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tatra evam sati, this being the case, when actions are thus accomplished by the five causes mentioned above;-this portion has to be connected with 'perverted intellect' by way of causality \[Actions are done by the body etc., but since a person thinks that the Self is the agent, therefore he is said to have a perverted intellect.\]-yah, tu, anyone, an unenlightened person, who; pasyati, perceives; kevalam, the absolute, pure; atmanam, Self; as the kartaram, agent-thinking, 'I myself am the agent of the actions being done by them', as a conseence of imagining the Self as identified with them; why;-akrta-buddhitvat, owing to the imperfection of his intellect, owing to his intellect not having been refined by the instructions of Vedanta and the teachers, and by reasoning-. Even the person who, believing in the Self as distinct from the body etc., looks upon the distinct \[Ast. omits anyam (distinct).-Tr.\], absolute Self as the agent, he, too, is surely of imperfect intellect. Hence, owing to his having an imperfect intellect, sah, that man; na, does not; pasyati, perceive (properly) either the truth about the Self or about actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तत्र शब्द प्रकरणसे सम्बन्ध जोड़ता है। ऐसा होनेसे; यानी पहले बतलाये हुए पाँच कारणोंद्वारा ही समस्त कर्म सिद्ध होते हैं; इसलिये; जो अज्ञानी पुरुष; वेदान्त और आचार्यके उपदेशद्वारा तथा तर्कद्वारा संस्कृतबुद्धि न होनेके कारण; उन अधिष्ठानादि पाँचों कारणोंके साथ अविद्यासे आत्माकी एकता मानकर; उनके द्वारा किये हुए कर्मोंका मैं ही कर्ता हूं इस प्रकार केवलशुद्ध आत्माको ( उन कर्मोंका ) कर्ता समझता है; ( वह वास्तवमें कुछ भी नहीं समझता )। तथा आत्माको शरीरादिसे अलग माननेवाला भी; जो शरीरादिसे अलग केवल आत्माको ही कर्ता समझता है; वह भी अकृतबुद्धि ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्-पद-परामर्श-योग्यं प्रकृतं सर्वं कर्म प्रतीकम् आदाय पूर्वेण सहाक्षरार्थं कथ-यति -- **एवम् इति।** अधिष्ठानादीनाम् उक्त-रीत्या कर्तृत्वे सत्य् अन्य-गतं कर्तृत्वम् आत्मनो यतोऽध्यारोप्य पश्यति अतो दुर्मतिर् इत्यात्मनि कर्तृत्वं पश्यन्नित्याह -- **तत्रैवम् इति।** कर्तारम् इत्यादि व्याचष्टे -- **तत्रेत्यादिना।** तेष्वधिष्ठानादिषु तैरधिष्ठानादिभिरारोपितात्मभावैर् इत्यर्थः। अकर्तारमात्मानं कर्तारं पश्यतीत्यत्र प्रश्नद्वारा हेतुम् आह -- **कस्माद् इति।** ननु शास्त्र-संस्कृत-बुद्धिरेवातिरिक्तात्म-वादी कर्तृत्वं तस्यानुमन्यते नासौ कर्तृत्वमात्मनि पश्यन्नपि भवत्यकृत-बुद्धिस् तत्राह -- **योऽपीति।** तस्यापि शास्त्र-पूर्वकम् आचार्योपदेशेन तदनुसारि-न्यायैश् चानाहित-बुद्धित्वाद् अकृत-बुद्धित्वं सिद्धमित्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+अतः दुर्मतिः; कुत्सिता विपरीता दुष्टा अजस्रं जनन-मरण-प्रतिपत्ति-हेतु-भूता मतिः अस्य इति दुर्मतिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the meaning. Therefore he is a durmatih, man of perverted intellect, in the sense that his intellect is contemptible, perverse, corrupted, and the cause of repeatedly undergoing births and deaths.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः असंस्कृतबुद्धि होनेके कारण वह भी वास्तवमें आत्माका या कर्मका तत्त्व नहीं समझता; यह अभिप्राय है।
+
+</details>
+
+</details>
+
+  
+सः पश्यन्नपि न पश्यति; यथा तैमिरिकः अनेकं चन्द्रम्; यथा वा अभ्रेषु धावत्सु चन्द्रं धावन्तम्; यथा वा वाहने उपविष्टः अन्येषु धावत्सु आत्मानं धावन्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+He does not perceive even while seeing-like the man suffering from Timira seeing many moons, or like one thinking the moon to be moving when (actually) the clouds are moving, or like the one seated on some conveyance (e.g. palanin), thinking oneself to be moving when others (the bearers) are moving.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये वह दुर्बुद्धि है। जिसकी बुद्धि कुत्सित; विपरीत; दुष्ट और बारम्बार जन्ममरण देनेमें कारणरूप हो उसे दुर्बुद्धि कहते हैं ऐसा मनुष्य देखता हुआ भी वास्तवमें नहीं देखता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कौटस्थ्यमात्मनस्तत्त्वं याथात्म्यं कर्मणो ऽपि तत्त्वम् अविद्या-कृताधिष्ठानादि-कृतत्वेनात्मा-स्पर्शित्वम्  
+आत्म-कर्मणोस् तत्त्व-दर्शनाभावो ऽतः-शब्दार्थः। दुष्टत्वं स्पष्टीकर्तुं दुर्मतित्वं विवृणोति -- **जननेति।** अहं कर्तेत्यात्म-दर्शनवतो ऽपि नाविदुषस्तद्-दर्शनमस्तीत्यत्र दृष्टान्तम् आह -- **यथेति।** तिमिरोपहत-चक्षुर्-अनेकं चन्द्रं पश्यन्नपि तत्त्वतो न तं पश्यत्य्-एवमविद्वान् आत्मानं कर्तारं पश्यन्नपि तत्त्वतो न तं पश्यतीत्यर्थः। अधिष्ठानादिष्वविद्यया संबद्धात्मनः स्वात्मनि तद् गत-क्रियारोपे दृष्टान्तम् आह -- **यथावेति।** अन्येषु वाहकेषु पुरुषेषु धावनकर्तृषु वाहने स्थितः स्वात्मानं प्रधावन-कर्तारमविवेकाद् अभिमन्यते तथाधिष्ठानादिषु क्रियाकर्तृषु तद् गतं स्वात्मानं कर्तारं मन्यमानो दुर्मतिर् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+कः पुनः सुमतिः यः सम्यक् पश्यतीति; उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Who, again, is the man of right intellect who perceives correctly; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे तिमिररोगवाला अनेक चन्द्र देखता है; या जैसे बालक दौड़ते हुए बादलोंमें चन्द्रमाको दौड़ता हुआ देखता है; अथवा जैसे ( पालकी आदि ) किसी सवारीपर चढ़ा हुआ मनुष्य दूसरोंके चलनेमें अपना चलना समझता है ( वैसे ही उसका समझना है )।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -247,5 +270,4 @@ Now, such being the case, verily, he who, as untrained in understanding, looks o
 अकृत-बुद्धित्वादसंस्कृत-बुद्धित्वाद् आम्नः तत्त्वं कर्मणो वा याथाऽऽत्म्यं न पश्यति ।  
 यत एवम् अतो दुष्टा कुत्सिता जन्मादि-विकृति–हेतु-भूता मतिरस्येति दुर्मतिः पश्यन्नपि स न पश्यतीत्यर्थः ।  
 कः सुमतिः स्वात्म-कर्मणोस् तत्त्वं पश्यन् विमुच्यत इत्यपेक्षायामाह—
-</details>
 </details>

@@ -4,43 +4,61 @@ title = "07 इहैकस्थञ् जगत्कृत्स्नम्"
 
 <details><summary>शङ्करः</summary>
 
-॥11.7॥ -- **इह एकस्थम्** एकस्मिन्नेव स्थितं **जगत् कृत्स्नं** समस्तं **पश्य अद्य** इदानीं **सचराचरं** सह चरेण अचरेण च वर्तते **मम देहे** **गुडाकेश।** **यच् च अन्यत्** जय-पराजयादि; यत् शङ्कसे; यद् वा जयेम यदि वा नो जयेयुः (गीता 2।6) इति यत् अवोचः; तद् अपि **द्रष्टुं** यदि **इच्छसि**॥  
-किन्तु --,
-</details>
+॥11.7॥ -- **इह एकस्थम्** एकस्मिन्नेव स्थितं **जगत् कृत्स्नं** समस्तं **पश्य अद्य** इदानीं **सचराचरं** सह चरेण अचरेण च वर्तते **मम देहे** **गुडाकेश।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.7॥ -- **इह एकस्थम्** एकस्मिन्नेव स्थितं **जगत् कृत्स्नं** समस्तं **पश्य अद्य** इदानीं **सचराचरं** सह चरेण अचरेण च वर्तते **मम देहे** **गुडाकेश।** **यच्च अन्यत्** जयपराजयादि; यत् शङ्कसे; यद्वा जयेम यदि वा नो जयेयुः (गीता 2।6) इति यत् अवोचः; तदपि **द्रष्टुं** यदि **इच्छसि**॥ किन्तु --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.7 Pasya, see; adya, now; O Gudakesa, the krtsnam, entire; jagat,
-Universe; sa-cara-acaram, existing together with the moving and the
-non-moving; ekastham, concentrated at the same place; iha, here; mama
-dehe, in My body; ca, as also; yat anyat, whatever else-even those
-victory, defeat, etc. with regard to which you expressed doubt in,
-'whether we shall win, or whether they shall coner us' (2.6); if
-icchasi, you would like; drastum, to see them.
+11.7 Pasya, see; adya, now; O Gudakesa, the krtsnam, entire; jagat, Universe; sa-cara-acaram, existing together with the moving and the non-moving; ekastham, concentrated at the same place; iha, here; mama dehe, in My body; ca, as also; yat anyat, whatever else-even those victory, defeat, etc. with regard to which you expressed doubt in, 'whether we shall win, or whether they shall coner us' (2.6); if icchasi, you would like; drastum, to see them.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.7॥ केवल इतना ही नहीं --, हे गुडाकेश अब तू मेरे इस शरीरमें एक ही
-स्थानमें स्थित चराचरसहित सारे जगत्को देख ले। तथा और भी जो कुछ जयपराजय
-आदि दृश्य जिसके लिये तू हम उनको जीतेंगे या वे हमको जीतेंगे इस प्रकार
-शङ्का करता था; वह सब या अन्य जो कुछ यदि देखना चाहता हो तो देख ले।
+॥11.7॥ केवल इतना ही नहीं --, हे गुडाकेश अब तू मेरे इस शरीरमें एक ही स्थानमें स्थित चराचरसहित सारे जगत्को देख ले।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.7॥ न केवलम् आदित्यवस्वाद्येव मद्रूपं त्वया द्रष्टुं शक्यं किंतु
-समस्तं जगद् अपि मद्-देहस्थं द्रष्टुम् अर्हसीत्याह -- **नेत्यादिना।**
-सप्तमीद्वयं मिथः संबध्यते।  
-समासान्तर्गतापि सप्तमी तत्रैवान्विता।
+॥11.7॥
+
+</details>
+
+</details>
+
+**यच् च अन्यत्** जय-पराजयादि; यत् शङ्कसे; यद् वा जयेम यदि वा नो जयेयुः (गीता 2।6) इति यत् अवोचः; तद् अपि **द्रष्टुं** यदि **इच्छसि**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा और भी जो कुछ जयपराजय आदि दृश्य जिसके लिये तू हम उनको जीतेंगे या वे हमको जीतेंगे इस प्रकार शङ्का करता था; वह सब या अन्य जो कुछ यदि देखना चाहता हो तो देख ले।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न केवलम् आदित्यवस्वाद्येव मद्रूपं त्वया द्रष्टुं शक्यं किंतु समस्तं जगद् अपि मद्-देहस्थं द्रष्टुम् अर्हसीत्याह -- **नेत्यादिना।** सप्तमीद्वयं मिथः संबध्यते। समासान्तर्गतापि सप्तमी तत्रैवान्विता।
+
+</details>
+
+</details>
+
+  
+किन्तु --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
 यदीच्छसि तर्हीहैव पश्येति संबन्धः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -104,5 +122,4 @@ Now behold here in My body, O Guḍâkesa, the whole world established in one,�
 हे गुडाकेश ! मम देहे इहैकस्मिन्नेव प्रदेशे तिष्ठतीत्येकस्थं चराचरेण सहितत्वात् सचराचरं कृत्स्नम् इदं जगदद् येदानीम् एव पश्य ‘यद् वा जयेम यदि वा नो जयेयुः’ इत्यादि  
 यच्चान्यद् द्रष्टुम् इच्छसि तद् अपि पश्येत्यर्थः ।  
 ‘मन्यसे यदि तच्छक्यम्’ इति यत्तूक्तं तत्र मद्-रूपस्य प्राकृत-चक्षुषा द्रष्टुम् अशक्यत्वात् तद् दर्शन-क्षमं दिव्यं चक्षुस् ते ददामीत्याह—
-</details>
 </details>

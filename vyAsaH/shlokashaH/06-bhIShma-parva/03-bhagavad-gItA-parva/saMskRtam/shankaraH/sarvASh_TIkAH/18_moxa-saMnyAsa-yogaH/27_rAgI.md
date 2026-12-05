@@ -8,49 +8,29 @@ title = "27 रागी"
 इत्य् अर्थः; **लुब्धः** पर-द्रव्येषु संजात-तृष्णः; तीर्थादौ च स्व-द्रव्यापरित्यागी वा; **हिंसात्मकः** पर-पीडाकर-स्वभावः; **  
 अशुचिः** बाह्याभ्यन्तर-शौच-वर्जितः; **हर्ष-शोकान्वितः** इष्ट-प्राप्तौ हर्षः अनिष्ट-प्राप्तौ  
 इष्ट-वियोगे च शोकः ताभ्यां हर्ष-शोकाभ्याम् अन्वितः संयुक्तः; तस्यैव च कर्मणः संपत्ति-विपत्तिभ्यां हर्ष-शोकौ स्याताम्; ताभ्यां संयुक्तो यः **कर्ता सः राजसः परिकीर्तितः**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.27॥ --,**रागी** रागः अस्य अस्तीति रागी; **कर्मफलप्रेप्सुः** कर्मफलार्थी इत्यर्थः; **लुब्धः** परद्रव्येषु संजाततृष्णः; तीर्थादौ च स्वद्रव्यापरित्यागी वा; **हिंसात्मकः** परपीडाकरस्वभावः; **अशुचिः** बाह्याभ्यन्तरशौचवर्जितः; **हर्षशोकान्वितः** इष्टप्राप्तौ हर्षः अनिष्टप्राप्तौ इष्टवियोगे च शोकः ताभ्यां हर्षशोकाभ्याम् अन्वितः संयुक्तः; तस्यैव च कर्मणः संपत्तिविपत्तिभ्यां हर्षशोकौ स्याताम्; ताभ्यां संयुक्तो यः **कर्ता सः राजसः परिकीर्तितः**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.27 Karta, the agent; ragi, who has attachment; karma-phala-prepsuh,
-who is desirous of the results of actions; lubdhah, covetous, greedy for
-other's property, and does not part with his own (when) at holy places;
-himsatmakah, cruel by nature, having a nature that cuases pain to
-others; asucih, unclean, devoid of internal and external cleanliness;
-and harsa-soka-anvitah, subject to joy and sorrow, affected by these
-two, joy and sorrow-joy at the acisition of desired objects, sorrow at
-getting undesired objects and losing coverted objects; and elation and
-dejection may occur to that very person from his actions being aided or
-hindered; one who is subject to those-; parikirtitah, is declared to be;
-rajasah, possessed of rajas.
+18.27 Karta, the agent; ragi, who has attachment; karma-phala-prepsuh, who is desirous of the results of actions; lubdhah, covetous, greedy for other's property, and does not part with his own (when) at holy places; himsatmakah, cruel by nature, having a nature that cuases pain to others; asucih, unclean, devoid of internal and external cleanliness; and harsa-soka-anvitah, subject to joy and sorrow, affected by these two, joy and sorrow-joy at the acisition of desired objects, sorrow at getting undesired objects and losing coverted objects; and elation and dejection may occur to that very person from his actions being aided or hindered; one who is subject to those-; parikirtitah, is declared to be; rajasah, possessed of rajas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.27॥ जो कर्ता रागी है -- जिसमें राग यानी आसक्ति विद्यमान है; जो
-कर्मफलको चाहनेवाला है -- कर्मफलकी इच्छा रखता है; जो लोभी यानी दूसरोंके
-धनमें तृष्णा रखनेवाला है और तीर्थादि ( उपर्युक्त देशकाल ) में भी अपने
-धनको खर्च करनेवाला नहीं है। तथा जो हिंसात्मक -- दूसरोंको कष्ट पहुँचानेके
-स्वभाववाला; अशुचि -- बाहरी और भीतरी दोनों प्रकारका शुद्धिसे रहित और
-हर्षशोकसे लिप्त यानी इष्ट पदार्थकी प्राप्तिमें हर्ष एवं अनिष्टकी
-प्राप्ति और इष्टके वियोगमें होनेवाला शोक -- इन दोनों प्रकारके भावोंसे
-युक्त है; -- ऐसे पुरुषको ही कर्मोंकी सिद्धिअसिद्धिमें हर्षशोक हुआ करते
-हैं; अतः जो कर्ता उन दोनोंसे युक्त है; वह राजस कहा जाता है।
+॥18.27॥ जो कर्ता रागी है -- जिसमें राग यानी आसक्ति विद्यमान है; जो कर्मफलको चाहनेवाला है -- कर्मफलकी इच्छा रखता है; जो लोभी यानी दूसरोंके धनमें तृष्णा रखनेवाला है और तीर्थादि ( उपर्युक्त देशकाल ) में भी अपने धनको खर्च करनेवाला नहीं है। तथा जो हिंसात्मक -- दूसरोंको कष्ट पहुँचानेके स्वभाववाला; अशुचि -- बाहरी और भीतरी दोनों प्रकारका शुद्धिसे रहित और हर्षशोकसे लिप्त यानी इष्ट पदार्थकी प्राप्तिमें हर्ष एवं अनिष्टकी प्राप्ति और इष्टके वियोगमें होनेवाला शोक -- इन दोनों प्रकारके भावोंसे युक्त है; -- ऐसे पुरुषको ही कर्मोंकी सिद्धिअसिद्धिमें हर्षशोक हुआ करते हैं; अतः जो कर्ता उन दोनोंसे युक्त है; वह राजस कहा जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.27॥ राजसं कर्तारं कथयति -- **रागीति।** कर्म-विषयो रागः;
-कर्म-फल-प्रेप्सुर् इति फलरागस्य पृथक्-कथनात्।  
-स्वाभिप्रायाप्रकटी-करण-पूर्वकं
-पर-पीडनं पर-विच्छेदनं तेन स्वार्थ-पर इत्य् अर्थः।
+॥18.27॥ राजसं कर्तारं कथयति -- **रागीति।** कर्म-विषयो रागः; कर्म-फल-प्रेप्सुर् इति फलरागस्य पृथक्-कथनात्। स्वाभिप्रायाप्रकटी-करण-पूर्वकं पर-पीडनं पर-विच्छेदनं तेन स्वार्थ-पर इत्य् अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -125,5 +105,4 @@ Passionate, desiring to attain the fruit of action, greedy, cruel, impure, subje
 देश-काल-पात्रेषु स्व-द्रव्यापरित्यागी वा, प्राणि-मात्र-हिंसाऽऽत्मकः, अशुचिः विहित-बाह्याभ्यन्तर-शौच-पराङ्मुखः, इष्टानिष्ट-लाभालाभ–प्रयुक्त–हर्ष-विषादान्वितः,  
 एवं-भूतो यः कर्ता स राजसः परिकीर्तितः ।  
 तामसकर्मकर्तारमाह—
-</details>
 </details>

@@ -5,50 +5,69 @@ title = "21 यद्यदाचरति"
 <details><summary>शङ्करः</summary>
 
 ॥3.21॥ **यद् यत्** कर्म **आचरति** करोति **श्रेष्ठः** प्रधानः **  
-तत् तद् एव** कर्म आचरति **इतरः** अन्यः **जनः** तद् अनुगतः।  
-किञ्च सः श्रेष्ठः **यत् प्रमाणं कुरुते** लौकिकं वैदिकं वा **लोकः  
-तत् अनुवर्तते** तद् एव प्रमाणीकरोति इत्य् अर्थः॥  
-यदि अत्र ते लोक-संग्रह-कर्तव्यतायां विप्रतिपत्तिः तर्हि मां किं न पश्यसि
-</details>
+तत् तद् एव** कर्म आचरति **इतरः** अन्यः **जनः** तद् अनुगतः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.21॥ **यद्यत्** कर्म **आचरति** करोति **श्रेष्ठः** प्रधानः **तत्तदेव** कर्म आचरति **इतरः** अन्यः **जनः** तदनुगतः। किञ्च सः श्रेष्ठः **यत् प्रमाणं कुरुते** लौकिकं वैदिकं वा **लोकः तत् अनुवर्तते** तदेव प्रमाणीकरोति इत्यर्थः॥ यदि अत्र ते लोकसंग्रहकर्तव्यतायां विप्रतिपत्तिः तर्हि मां किं न पश्यसि
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.21 Yat yat, \[This is according to the Ast. The G1. Pr. reads, yat yat
-yesu yesu.-Tr.\] whatever action; a sresthah, superior person, a leader;
-acarati, does; itarah, another; janah, person, who follows him; does tat
-tat eva, that very action. Further, yat, whatever; sah, he, the superior
-person; kurute, upholds; as pramanam, authority, be it Vedic or secular;
-lokah, an ordinary person; anuvartate, follows; tat, that, i.e. he
-accepts that very thing as authoritative. 'If you have a doubt here with
-regard to the duty of preventing people from straying, then why do you
-not observe Me;'
+3.21 Yat yat, \[This is according to the Ast. The G1. Pr. reads, yat yat yesu yesu.-Tr.\] whatever action; a sresthah, superior person, a leader; acarati, does; itarah, another; janah, person, who follows him; does tat tat eva, that very action.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.21॥ लोकसंग्रह किसको करना चाहिये और किसलिये करना चाहिये सो कहते हैं
-श्रेष्ठ पुरुष जोजो कर्म करता है अर्थात् प्रधान मनुष्य जिसजिस कर्ममें
-बर्तता है दूसरे लोग उसके अनुयायी होकर उसउस कर्मका ही आचरण किया करते हैं।
-तथा वह श्रेष्ठ पुरुष जिसजिस लौकिक या वैदिक प्रथाको प्रामाणिक मानता है
-लोग उसीके अनुसार चलते हैं अर्थात् उसीको प्रमाण मानते हैं।
+॥3.21॥ लोकसंग्रह किसको करना चाहिये और किसलिये करना चाहिये सो कहते हैं श्रेष्ठ पुरुष जोजो कर्म करता है अर्थात् प्रधान मनुष्य जिसजिस कर्ममें बर्तता है दूसरे लोग उसके अनुयायी होकर उसउस कर्मका ही आचरण किया करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.21॥ ज्ञानवता कृतार्थेन लोक-संग्रहार्थम् अपि न
-प्रवर्तितव्यमित्याशङ्काम् उत्थाप्य परिहरति **लोकेत्यादिना।**
-श्रुताध्ययन-संपन्नत्वेनाभिमतो यद् यद्विहितं प्रतिषिद्धं वा कर्मानुतिष्ठति
-तत्तदेव प्राकृतो जनो ऽनुवर्तते तेन विद्यावतापि लोक-मर्यादास्थापनार्थं
-विहितं कर्तव्यम् इत्यर्थः।  
-श्रेष्ठानुसारित्वमितरेषामाचारे दर्शयित्वा
-प्रतिपत्तावपि दर्शयति **किञ्चेति।**
+॥3.21॥
+
+</details>
+
+</details>
+
+  
+किञ्च सः श्रेष्ठः **यत् प्रमाणं कुरुते** लौकिकं वैदिकं वा **लोकः  
+तत् अनुवर्तते** तद् एव प्रमाणीकरोति इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further, yat, whatever; sah, he, the superior person; kurute, upholds; as pramanam, authority, be it Vedic or secular; lokah, an ordinary person; anuvartate, follows; tat, that, i.e. he accepts that very thing as authoritative. 'If you have a doubt here with regard to the duty of preventing people from straying, then why do you not observe Me;'
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानवता कृतार्थेन लोक-संग्रहार्थम् अपि न प्रवर्तितव्यमित्याशङ्काम् उत्थाप्य परिहरति **लोकेत्यादिना।** श्रुताध्ययन-संपन्नत्वेनाभिमतो यद् यद्विहितं प्रतिषिद्धं वा कर्मानुतिष्ठति तत्तदेव प्राकृतो जनो ऽनुवर्तते तेन विद्यावतापि लोक-मर्यादास्थापनार्थं विहितं कर्तव्यम् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+यदि अत्र ते लोक-संग्रह-कर्तव्यतायां विप्रतिपत्तिः तर्हि मां किं न पश्यसि
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा वह श्रेष्ठ पुरुष जिसजिस लौकिक या वैदिक प्रथाको प्रामाणिक मानता है लोग उसीके अनुसार चलते हैं अर्थात् उसीको प्रमाण मानते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+श्रेष्ठानुसारित्वमितरेषामाचारे दर्शयित्वा प्रतिपत्तावपि दर्शयति **किञ्चेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -146,5 +165,4 @@ Whatsoever a great man does, that alone the other men do; whatever he sets up as
 तद् आचरणावलोकन–तस्तत्राभिनिवेश-पूर्वकं प्रवर्तत इत्य् अर्थः ।  
 लोक-मर्यादा-स्थापन-हेतु-कर्माचरणे यदि ते विचिकित्सा स्यात्, तदा तत्र कर्तव्याकर्तव्य-संबन्धास्पृष्टम् अपि  
 सदाचारे प्रवृत्तं सर्वात्म-भूतं परमेश्वरं मां दृष्टान्तत्वेन किं न पश्यसीत्याह—न म इति त्रिभिः ।
-</details>
 </details>

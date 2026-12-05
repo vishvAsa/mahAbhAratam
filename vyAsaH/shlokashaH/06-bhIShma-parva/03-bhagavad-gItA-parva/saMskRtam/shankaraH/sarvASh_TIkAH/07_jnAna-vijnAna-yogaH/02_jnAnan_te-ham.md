@@ -4,58 +4,83 @@ title = "02 ज्ञानन् तेऽहम्"
 
 <details><summary>शङ्करः</summary>
 
-॥7.2॥ **ज्ञानं ते** तुभ्यम् **अहं सविज्ञानं** विज्ञान-सहितं स्वानुभव-युक्तम् **इदं वक्ष्यामि** कथयिष्यामि **अशेषतः** कात्स्न्र्येन।  
-तत् ज्ञानं विवक्षितं स्तौति श्रोतुः अभिमुखी-करणाय **यत् ज्ञात्वा**  
-यत् ज्ञानं ज्ञात्वा न **इह भूयः** पुनः अन्यत् **ज्ञातव्यं** पुरुषार्थ-साधनम् **अवशिष्यते** नावशिष्टं भवति।  
-इति मत्-तत्त्वज्ञो यः सः सर्वज्ञो भवतीत्यर्थः।  
-अतो विशिष्ट-फलत्वात् दुर्लभं ज्ञानम्॥  
-कथमित्युच्यते
-</details>
+॥7.2॥ **ज्ञानं ते** तुभ्यम् **अहं सविज्ञानं** विज्ञान-सहितं स्वानुभव-युक्तम् **इदं वक्ष्यामि** कथयिष्यामि **अशेषतः** कात्स्न्र्येन।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.2॥ **ज्ञानं ते** तुभ्यम् **अहं सविज्ञानं** विज्ञानसहितं स्वानुभवयुक्तम् **इदं वक्ष्यामि** कथयिष्यामि **अशेषतः** कात्स्न्र्येन। तत् ज्ञानं विवक्षितं स्तौति श्रोतुः अभिमुखीकरणाय **यत् ज्ञात्वा** यत् ज्ञानं ज्ञात्वा न **इह भूयः** पुनः अन्यत् **ज्ञातव्यं** पुरुषार्थसाधनम् **अवशिष्यते** नावशिष्टं भवति। इति मत्तत्त्वज्ञो यः सः सर्वज्ञो भवतीत्यर्थः। अतो विशिष्टफलत्वात् दुर्लभं ज्ञानम्॥ कथमित्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.2 Aham, I; vaksyami, shall tell; te, you; asesatah, in detail, fully;
-of that (Knowledge) about Myself, which is idam, this; jnanam, Knowlege;
-which is savijnanam, combined with realization, associated with personal
-enlightenment; yat jnatva, after experiencing which Knowledge;
-avasisyate, there remains; na anyat, nothing else, anything that can be
-a means to human ends; jnatavyam, to be known; bhuyah, again; iha, here.
-(In this way) the Lord praises that Knowledge which is intended to be
-spoken, in order ot draw the attention of the hearer. Thus, 'he who
-knows Me in reality becomes omniscient.' This is the idea. Therefore
-Knowledge is difficult to attain because of its superexcellent result.
-How so; This is being answered:
+7.2 Aham, I; vaksyami, shall tell; te, you; asesatah, in detail, fully; of that (Knowledge) about Myself, which is idam, this; jnanam, Knowlege; which is savijnanam, combined with realization, associated with personal enlightenment; yat jnatva, after experiencing which Knowledge; avasisyate, there remains; na anyat, nothing else, anything that can be a means to human ends; jnatavyam, to be known; bhuyah, again; iha, here. (In this way) the Lord praises that Knowledge which is intended to be spoken, in order ot draw the attention of the hearer.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.2॥ वहीं यह अपने स्वरूपका ज्ञान मैं तुझे विज्ञानके सहित अर्थात् अपने
-अनुभवके सहित निःशेषतःसम्पूर्णतासे कहूँगा। श्रोताको सम्मुख अर्थात् सावधान
-करनेके लिये जिसका वर्णन करना है उस ज्ञानकी स्तुति करते हैं। जिस ज्ञानको
-जान लेनेपर फिर इस जगत्में पुरुषार्थका कोई साधन जानना शेष नहीं रहता
-अर्थात् जो मेरे तत्त्वको जाननेवाला है वह सर्वज्ञ हो जाता है। अतः यह
-ज्ञान अति उत्तम फलवाला होनेके कारण दुर्लभ है।
+॥7.2॥ वहीं यह अपने स्वरूपका ज्ञान मैं तुझे विज्ञानके सहित अर्थात् अपने अनुभवके सहित निःशेषतःसम्पूर्णतासे कहूँगा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.2॥ ज्ञास्यसीत्युक्त्या परोक्ष-ज्ञान-शङ्कायां तन्-निवृत्त्य्-अर्थं
-तद् उक्ति-प्रकारम् एव विवृणोति **तच् चेति।** इदम् अपरोक्षं ज्ञानं चैतन्यम्।  
-तस्य
-सविज्ञानस्य प्रतिलम्भे किं स्याद् इत्याशङ्क्याह **यज्ज्ञात्वेति।** इदमा
-चैतन्यस्य परोक्षत्वं व्यावर्त्यते।  
-तद् एव सविज्ञानम् इति विशेषणेन स्फुटयति।
-अनवशेषेण तद् वेदन-फलोपन्यासेन श्रोतारं तच्छवण-प्रवणं करोति
-**तज्-ज्ञानम् इति।** एक-विज्ञानेन
-सर्व-विज्ञान-श्रुतिमाश्रित्योत्तरार्ध-तात्पर्यम् आह **यज्ज्ञात्वेति।**
-भगवत्-तत्त्व-ज्ञानस्य विशिष्ट-फलत्वम् उक्त्वा फलितम् आह **अत इति।**
+॥7.2॥ ज्ञास्यसीत्युक्त्या परोक्ष-ज्ञान-शङ्कायां तन्-निवृत्त्य्-अर्थं तद् उक्ति-प्रकारम् एव विवृणोति **तच् चेति।** इदम् अपरोक्षं ज्ञानं चैतन्यम्।
+
+</details>
+
+</details>
+
+  
+तत् ज्ञानं विवक्षितं स्तौति श्रोतुः अभिमुखी-करणाय **यत् ज्ञात्वा**  
+यत् ज्ञानं ज्ञात्वा न **इह भूयः** पुनः अन्यत् **ज्ञातव्यं** पुरुषार्थ-साधनम् **अवशिष्यते** नावशिष्टं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, 'he who knows Me in reality becomes omniscient.' This is the idea. Therefore Knowledge is difficult to attain because of its superexcellent result.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्रोताको सम्मुख अर्थात् सावधान करनेके लिये जिसका वर्णन करना है उस ज्ञानकी स्तुति करते हैं। जिस ज्ञानको जान लेनेपर फिर इस जगत्में पुरुषार्थका कोई साधन जानना शेष नहीं रहता अर्थात् जो मेरे तत्त्वको जाननेवाला है वह सर्वज्ञ हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्य सविज्ञानस्य प्रतिलम्भे किं स्याद् इत्याशङ्क्याह **यज्ज्ञात्वेति।** इदमा चैतन्यस्य परोक्षत्वं व्यावर्त्यते।
+
+</details>
+
+</details>
+
+  
+इति मत्-तत्त्वज्ञो यः सः सर्वज्ञो भवतीत्यर्थः।   
+अतो विशिष्ट-फलत्वात् दुर्लभं ज्ञानम्॥   
+कथमित्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How so; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः यह ज्ञान अति उत्तम फलवाला होनेके कारण दुर्लभ है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एव सविज्ञानम् इति विशेषणेन स्फुटयति। अनवशेषेण तद् वेदन-फलोपन्यासेन श्रोतारं तच्छवण-प्रवणं करोति **तज्-ज्ञानम् इति।** एक-विज्ञानेन सर्व-विज्ञान-श्रुतिमाश्रित्योत्तरार्ध-तात्पर्यम् आह **यज्ज्ञात्वेति।** भगवत्-तत्त्व-ज्ञानस्य विशिष्ट-फलत्वम् उक्त्वा फलितम् आह **अत इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -294,5 +319,4 @@ I shall fully teach thee this knowledge combined with experience, which being kn
 तेनैव कृतार्थो भविष्य-सीत्यर्थः ।  
 श्रुत्य्-आचार्य-मुखतो यथाविधि ज्ञातं ज्ञानम्, तद् एव पुनर् अनुभवारूढं विज्ञानम्, तत्-सहितम् इदं तत्-पद-लक्ष्य-गोचरं मत्-स्वरूप-ज्ञानं ते तुभ्यं वक्ष्यामि ।  
 त्वद्-विषयक-ज्ञानं किमतिदुर्लभम् इति तत्राह—
-</details>
 </details>

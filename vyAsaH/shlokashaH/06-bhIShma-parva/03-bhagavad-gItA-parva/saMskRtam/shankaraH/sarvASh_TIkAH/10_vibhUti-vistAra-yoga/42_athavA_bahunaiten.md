@@ -4,76 +4,48 @@ title = "42 अथवा बहुनैतेन"
 
 <details><summary>शङ्करः</summary>
 
-॥10.42॥ --,**अथवा बहुना एतेन** एवमादिना **किं ज्ञातेन तव अर्जुन** स्यात् सावशेषेण।  
+॥10.42॥ --,**अथवा बहुना एतेन** एवमादिना **किं ज्ञातेन तव अर्जुन** स्यात् सावशेषेण।   
 अशेषतः त्वम् उच्यमानम् अर्थं श्रृणु -- **विष्टभ्य**  
 विशेषतः स्तम्भनं दृढं कृत्वा **इदं कृत्स्नं जगत् एकांशेन** एकावयवेन  
-एकपादेन; सर्व-भूत-स्वरूपेण इत्य् एतत् तथा च मन्त्र-वर्णः -- पादो ऽस्य विश्वा भूतानि (तै0 आर0 3।12) **इति स्थितः** अहम् इति॥  
-इति श्रीमत्-परम् अहंसपरिव्राजकाचार्यस्य श्री-गो-विन्द-भगवत्पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
-  
-दशमो ऽध्यायः॥ ,
-</details>
+एकपादेन; सर्व-भूत-स्वरूपेण इत्य् एतत् तथा च मन्त्र-वर्णः -- पादो ऽस्य विश्वा भूतानि (तै0 आर0 3।12) **इति स्थितः** अहम् इति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.42॥ --,**अथवा बहुना एतेन** एवमादिना **किं ज्ञातेन तव अर्जुन** स्यात् सावशेषेण। अशेषतः त्वम् उच्यमानम् अर्थं श्रृणु -- **विष्टभ्य** विशेषतः स्तम्भनं दृढं कृत्वा **इदं कृत्स्नं जगत् एकांशेन** एकावयवेन एकपादेन; सर्वभूतस्वरूपेण इत्येतत् तथा च मन्त्रवर्णः -- पादोऽस्य विश्वा भूतानि (तै0 आर0 3।12) **इति स्थितः** अहम् इति॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य,श्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-दशमोऽध्यायः॥ ,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.42 Athava, or, on the other hand; kim, what is the need; of tava
-jnatena, your knowing; etena bahuna, this extensively-but
-imcompletely-in the above manner, O Arjuna; You listen to this subject
-that is going to be stated in its fullness: Aham, I; sthitah, remain;
-vistabhya, sustaining, supporting, holding firmly, in a special way;
-idam, this; krtsnam, whole; jagat, creation; ekamsena, by a part, by a
-foot \[The Universe is called a foot of His by virtue of His having the
-limiting adjunct of being its efficient and material cause.\] (of
-Myself), i.e. as the Self of all things \[As the material and the
-efficient cause of all things\]. The Vedic text, 'All beings form a foot
-of His' (Rg., Pu. Su. 10.90.3; Tai. Ar. 3.12.3) support this. \[A Form
-constituted by the whole of creation has been presented in this chapter
-for meditation. Thery the unalified transcendental Reality, implied by
-the word tat (in tattva-masi) and referred to by the latter portion of
-the Commentator's otation (viz tripadasyamrtam divi: The immortal
-three-footed One is established in His own effulgence), becomes
-established.\]
+10.42 Athava, or, on the other hand; kim, what is the need; of tava jnatena, your knowing; etena bahuna, this extensively-but imcompletely-in the above manner, O Arjuna; You listen to this subject that is going to be stated in its fullness: Aham, I; sthitah, remain; vistabhya, sustaining, supporting, holding firmly, in a special way; idam, this; krtsnam, whole; jagat, creation; ekamsena, by a part, by a foot \[The Universe is called a foot of His by virtue of His having the limiting adjunct of being its efficient and material cause.\] (of Myself), i.e. as the Self of all things \[As the material and the efficient cause of all things\]. The Vedic text, 'All beings form a foot of His' (Rg., Pu. Su. 10.90.3; Tai. Ar. 3.12.3) support this. \[A Form constituted by the whole of creation has been presented in this chapter for meditation. Thery the unalified transcendental Reality, implied by the word tat (in tattva-masi) and referred to by the latter portion of the Commentator's otation (viz tripadasyamrtam divi: The immortal three-footed One is established in His own effulgence), becomes established.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.42॥ अथवा हे अर्जुन इस उपर्युक्त प्रकारसे वर्णन किये हुए अधूरे
-विभूतिविस्तारके जाननेसे तेरा क्या ( प्रयोजन सिद्ध ) होगा; ( तू तो बस; )
-यह सम्पूर्णतासे कहा जानेवाला अभिप्राय ही सुन ले -- मैं एक अंशसे अर्थात्
-सर्व भूतोंका आत्मरूप जो मेरा एक अवयव है उससे; इस सारे जगत्को विशेष रूपसे
-दृढ़तापूर्वक धारण करके स्थित हो रहा हूँ। ऐसा ही वेदमन्त्र भी कहते हैं कि
-समस्त भूत इस परमेश्वरका एक पाद है। इत्यादि।
+॥10.42॥ अथवा हे अर्जुन इस उपर्युक्त प्रकारसे वर्णन किये हुए अधूरे विभूतिविस्तारके जाननेसे तेरा क्या ( प्रयोजन सिद्ध ) होगा; ( तू तो बस; ) यह सम्पूर्णतासे कहा जानेवाला अभिप्राय ही सुन ले -- मैं एक अंशसे अर्थात् सर्व भूतोंका आत्मरूप जो मेरा एक अवयव है उससे; इस सारे जगत्को विशेष रूपसे दृढ़तापूर्वक धारण करके स्थित हो रहा हूँ। ऐसा ही वेदमन्त्र भी कहते हैं कि समस्त भूत इस परमेश्वरका एक पाद है। इत्यादि।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.42॥ सर्वेषां सुगमत्वायावयवशो विभूतिम् उक्त्वा भक्तानुग्रहार्थं
-साकल्येन तामाह -- **अथवेति।** पक्षान्तर-परिग्रहार्थमथवेत्य् उक्तम्।  
-बहुधा
-विस्तीर्णेनैतेन संज्ञातेन सावशेषेण तव शक्तस्य न किंचित्फलं स्याद् इत्य् आह
--- **बहुनेति।** नहि विभूतिषूक्तासु ज्ञातासु सर्वं ज्ञायते कासांचिदेव
-विभूतीनाम् उक्तत्वादित्यर्थः।  
-तर्हि केनोपदेशेनाल्पाक्षरेण सर्वो ऽर्थो
-ज्ञातुं शक्यते तत्राह -- **अशेषत इति।** विशेषतः स्तं-भनं विधरणं
-सर्वभूतस्व-रूपेण सर्व-प्रपञ्चोपादान-शक्त्य्-उपाधिकेनैकेन पादेन कृत्स्नं
-जगद्विधृत्य स्थितो ऽस्मीति संबन्धः।  
-तत्रैव श्रुतिं प्रमाणयति --
-**तथाचेति।** तद् अनेन भगवतो नानाविधा विभूतीर् ध्येयत्वेन ज्ञेयत्वेन
-चोपदिश्यन्ते।  
-सर्व-प्रपञ्चात्मकं ध्येयं रूपं दर्शयित्वात्रिपाद्-अस्यामृतं
-दिवि इति प्रपञ्चाधिकं निरुपाधिकं तत्त्वम् उपदिशता
-परिपूर्णसच्चिद्-आनन्दैकतानस् तत्-पद-लक्ष्यो ऽर्थो निर्धारितः।  
-इति
-श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ
-दशमो ऽध्यायः॥10॥
+॥10.42॥ सर्वेषां सुगमत्वायावयवशो विभूतिम् उक्त्वा भक्तानुग्रहार्थं साकल्येन तामाह -- **अथवेति।** पक्षान्तर-परिग्रहार्थमथवेत्य् उक्तम्। बहुधा विस्तीर्णेनैतेन संज्ञातेन सावशेषेण तव शक्तस्य न किंचित्फलं स्याद् इत्य् आह -- **बहुनेति।** नहि विभूतिषूक्तासु ज्ञातासु सर्वं ज्ञायते कासांचिदेव विभूतीनाम् उक्तत्वादित्यर्थः। तर्हि केनोपदेशेनाल्पाक्षरेण सर्वो ऽर्थो ज्ञातुं शक्यते तत्राह -- **अशेषत इति।** विशेषतः स्तं-भनं विधरणं सर्वभूतस्व-रूपेण सर्व-प्रपञ्चोपादान-शक्त्य्-उपाधिकेनैकेन पादेन कृत्स्नं जगद्विधृत्य स्थितो ऽस्मीति संबन्धः।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परम् अहंसपरिव्राजकाचार्यस्य श्री-गो-विन्द-भगवत्पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
+  
+दशमो ऽध्यायः॥  ,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्रैव श्रुतिं प्रमाणयति -- **तथाचेति।** तद् अनेन भगवतो नानाविधा विभूतीर् ध्येयत्वेन ज्ञेयत्वेन चोपदिश्यन्ते। सर्व-प्रपञ्चात्मकं ध्येयं रूपं दर्शयित्वात्रिपाद्-अस्यामृतं दिवि इति प्रपञ्चाधिकं निरुपाधिकं तत्त्वम् उपदिशता परिपूर्णसच्चिद्-आनन्दैकतानस् तत्-पद-लक्ष्यो ऽर्थो निर्धारितः। इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ दशमो ऽध्यायः॥10॥
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -235,5 +207,4 @@ But, of what avail to thee is this vast thing being known, O Arjuna? I stand sus
 एकादशेन पार्थाय विश्वरूपम् अदर्शयत् ॥  
 पूर्वाध्यायान्ते ‘विष्टभ्याहम् इदं कृत्स्नम्’ इत्यादिनोक्तं भागवतं सोपाधिक-भावं श्रुत्वा  
 ऽथ तत्-साक्षात्कर्तुमिच्छन् भगवन्तं प्रत्यर्जुन उवाच— मद्-अनुग्रहायेति चतुर्भिः ।
-</details>
 </details>

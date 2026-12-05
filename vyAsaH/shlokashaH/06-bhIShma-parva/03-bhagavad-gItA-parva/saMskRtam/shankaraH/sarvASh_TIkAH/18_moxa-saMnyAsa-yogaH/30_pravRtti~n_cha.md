@@ -4,82 +4,100 @@ title = "30 प्रवृत्तिञ् च"
 
 <details><summary>शङ्करः</summary>
 
-॥18.30॥ --,**प्रवृत्तिं च** प्रवृत्तिः प्रवर्तनं बन्ध-हेतुः कर्म-मार्गः शास्त्र-विहित-विषयः; **निवृत्तिं च** निर्वृत्तिः मोक्ष-हेतुः संन्यासमार्गः
--- बन्ध-मोक्ष-समान-वाक्यत्वात् प्रवृत्तिनिवृत्ती कर्म-संन्यासमार्गौ इति
-अवगम्यते -- **कार्याकार्ये** विहित-प्रतिषिद्धे लौकिके वैदिके वा शास्त्र-बुद्धेः कर्तव्याकर्तव्ये करणाकरणे इत्य् एतत् कस्य देश-कालाद्य्-अपेक्षया  
-दृष्टादृष्टार्थानां कर्मणाम्।  
-**भयाभये** बिभेति अस्माद् इति भयं चोरव्याघ्रादि; न भयं अभयम्; भयं च अभयं च भयाभये; दृष्टाद् ऋष्ट-विषययोः भयाभययोः कारणे इत्य् अर्थः।  
-**बन्धं** सहेतुकं **मोक्षं च** सहेतुकं **या वेत्ति** विजानाति **बुद्धिः; सा पार्थ सात्त्विकी।** तत्र ज्ञानं बुद्धेः वृत्तिः बुद्धिस् तु वृत्तिमती।  
-धृतिर् अपि वृत्ति-विशेषः एव बुद्धेः॥
-</details>
+॥18.30॥ --,**प्रवृत्तिं च** प्रवृत्तिः प्रवर्तनं बन्ध-हेतुः कर्म-मार्गः शास्त्र-विहित-विषयः; **निवृत्तिं च** निर्वृत्तिः मोक्ष-हेतुः संन्यासमार्गः -- बन्ध-मोक्ष-समान-वाक्यत्वात् प्रवृत्तिनिवृत्ती कर्म-संन्यासमार्गौ इति अवगम्यते -- **कार्याकार्ये** विहित-प्रतिषिद्धे लौकिके वैदिके वा शास्त्र-बुद्धेः कर्तव्याकर्तव्ये करणाकरणे इत्य् एतत् कस्य देश-कालाद्य्-अपेक्षया  
+दृष्टादृष्टार्थानां कर्मणाम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.30॥ --,**प्रवृत्तिं च** प्रवृत्तिः प्रवर्तनं बन्धहेतुः कर्ममार्गः शास्त्रविहितविषयः; **निवृत्तिं च** निर्वृत्तिः मोक्षहेतुः संन्यासमार्गः
--- बन्धमोक्षसमानवाक्यत्वात् प्रवृत्तिनिवृत्ती कर्मसंन्यासमार्गौ इति
-अवगम्यते -- **कार्याकार्ये** विहितप्रतिषिद्धे लौकिके वैदिके वा शास्त्रबुद्धेः कर्तव्याकर्तव्ये करणाकरणे इत्येतत् कस्य देशकालाद्यपेक्षया दृष्टादृष्टार्थानां कर्मणाम्। **भयाभये** बिभेति अस्मादिति भयं चोरव्याघ्रादि; न भयं अभयम्; भयं च अभयं च भयाभये; दृष्टादृष्टविषययोः भयाभययोः कारणे इत्यर्थः। **बन्धं** सहेतुकं **मोक्षं च** सहेतुकं **या वेत्ति** विजानाति **बुद्धिः; सा पार्थ सात्त्विकी।** तत्र ज्ञानं बुद्धेः वृत्तिः बुद्धिस्तु वृत्तिमती। धृतिरपि वृत्तिविशेषः एव बुद्धेः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.30 O Partha, sa, that; buddhih, intellect; is sattviki, born of
-sattva; ya, which; vetti, understands; pravrttim, action, the path of
-rites and duties, which is the cause of bondage; and nivrttim,
-withdrawal, the path of renunciation, which is the cause of
-Liberation-since action and withdrawal are mentioned in the same
-sentence along with bondage and freedom, therefore they mean 'the path
-of rites and duties and of renunciation'-; karya-akarye, duty and what
-is not duty, i.e. what is enjoined or prohibited, \[Ast. adds laukike
-vaidike va (ordinary or Vedic injunctions and prohibitions) after
-vihita-pratisiddhe; and it adds sastrabuddheh before
-kartavya-akartavye-what ougth to be done or ought not to be done by one
-who relies on the scriptures.-Tr.\] what ought to be done or ought not
-to be done, action and inaction. With regard to what; With regard to
-action leading to seen or unseen, results, undertaken according to
-place, time, etc. Bhaya-abhaye, the sources of fear and fearlessness,
-i.e. the causes of fear and fearlessness, with regard to seen or unseen
-objects; bandham, bondage, along with its cause; and moksam, freedom,
-along with its cause. In this context, knowing is a function of the
-intellect; but the intellect is the possesser of the function. Fortitude
-also is only a particular function of the intellect.
+18.30 O Partha, sa, that; buddhih, intellect; is sattviki, born of sattva; ya, which; vetti, understands; pravrttim, action, the path of rites and duties, which is the cause of bondage; and nivrttim, withdrawal, the path of renunciation, which is the cause of Liberation-since action and withdrawal are mentioned in the same sentence along with bondage and freedom, therefore they mean 'the path of rites and duties and of renunciation'-; karya-akarye, duty and what is not duty, i.e. what is enjoined or prohibited, \[Ast. adds laukike vaidike va (ordinary or Vedic injunctions and prohibitions) after vihita-pratisiddhe; and it adds sastrabuddheh before kartavya-akartavye-what ougth to be done or ought not to be done by one who relies on the scriptures.-Tr.\] what ought to be done or ought not to be done, action and inaction.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.30॥ जो बुद्धि; प्रवृत्तिको -- बन्धनके हेतुरूप कर्ममार्गको और
-निवृत्तिको -- मोक्षके हेतुरूप संन्यासमार्गको जानती है। बन्ध और मोक्षके
-साथ प्रवृत्ति और निवृत्तिकी समानवाक्यता है; इससे यह निश्चय होता है कि
-प्रवृत्ति और निवृत्तिका अर्थ कर्म मार्ग और संन्यासमार्ग ही है। तथा
-कर्तव्य और अकर्तव्यको -- विधि और प्रतिषेधको; यानी करनेयोग्य और न
-करनेयोग्यको ( भी जानती है )। यह कहना किसके सम्बन्धमें है देशकाल आदिकी
-अपेक्षासे जिनके दृष्ट और अदृष्ट फल होते हैं; उन कर्मोंके सम्बन्धमें। तथा
-जो बुद्धि भय और अभयको(जानती है )। जिससे मनुष्य भयभीत होता है; उसका नाम
-भय है और उससे विपरीतका नाम अभय है उन दोनोंको; यानी दृष्टादृष्टविषयक जो
-भय और अभय हैं उन दोनोंके कारणोंको जानता है; एवं हेतुसहित बन्धन और
-मोक्षको भी जानती है; हे पार्थ वह बुद्धि सात्त्विकी है। पहले जो ज्ञान कहा
-गया है; वह बुद्धिकी एक वृत्तिविशेष है और बुद्धि वृत्तिवाला है। धृति भी
-बुद्धिकी वृत्तिविशेष ही है।
+॥18.30॥ जो बुद्धि; प्रवृत्तिको -- बन्धनके हेतुरूप कर्ममार्गको और निवृत्तिको -- मोक्षके हेतुरूप संन्यासमार्गको जानती है। बन्ध और मोक्षके साथ प्रवृत्ति और निवृत्तिकी समानवाक्यता है; इससे यह निश्चय होता है कि प्रवृत्ति और निवृत्तिका अर्थ कर्म मार्ग और संन्यासमार्ग ही है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.30॥ तत्रादौ सात्त्विकीं बुद्धिं निर्दिशति -- **प्रवृत्तिं चेति।**
-प्रवृत्तिर् आचरण-मात्रम्; अनाचरण-मात्रं च निवृत्तिर् इति किं नेष्यते तत्राह --
-**बन्धेति।** यस्मिन् वाक्ये बन्ध-मोक्षावुच्येते तस्मिन्नेव
-प्रवृत्ति-निवृत्त्योर् उक्तत्वात् कर्ममार्गस्य
-बन्ध-हेतुत्वान् मोक्ष-हेतुत्वाच् च संन्यासमार्गस्य तावेवात्र
-ग्राह्यावित्यर्थः।  
-,करणाकरणयोर् निर्विषयत्वायोगाद् विषयापेक्षाम् अवतार्य
-योग्यं विषयं निर्दिशति -- **कस्येति।** अनिष्ट-साधनं भयम् इष्ट-साधनम् अभयम् इति
-विभजते -- **भयेति।** बन्धादि-मात्र-ज्ञानस्य बुद्ध्य्-अन्तरे ऽपि
-संभवाद् विशेषणम्।  
-ननु बुद्धि-शब्दितस्य ज्ञानस्य प्रागेव
-त्रैविध्य-प्रतिपादनात् किम् इति बुद्धेर् इदानीं त्रैविध्यं प्रतिज्ञाय
-व्युत्पाद्यते तत्राह -- **ज्ञानम् इति।** तर्हि ज्ञानेन गतत्वान्न
-पुनर् धृतिर्व्युत्पादनीयेत्याशङ्क्याह -- **धृतिर् अपीति।** विशेष-शब्देन
-ज्ञानाद् व्यावृत्तिर् इष्टा।
+॥18.30॥ तत्रादौ सात्त्विकीं बुद्धिं निर्दिशति -- **प्रवृत्तिं चेति।** प्रवृत्तिर् आचरण-मात्रम्; अनाचरण-मात्रं च निवृत्तिर् इति किं नेष्यते तत्राह -- **बन्धेति।** यस्मिन् वाक्ये बन्ध-मोक्षावुच्येते तस्मिन्नेव प्रवृत्ति-निवृत्त्योर् उक्तत्वात् कर्ममार्गस्य बन्ध-हेतुत्वान् मोक्ष-हेतुत्वाच् च संन्यासमार्गस्य तावेवात्र ग्राह्यावित्यर्थः।
+
+</details>
+
+</details>
+
+  
+**भयाभये** बिभेति अस्माद् इति भयं चोरव्याघ्रादि; न भयं अभयम्; भयं च अभयं च भयाभये; दृष्टाद् ऋष्ट-विषययोः भयाभययोः कारणे इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+With regard to what; With regard to action leading to seen or unseen, results, undertaken according to place, time, etc. Bhaya-abhaye, the sources of fear and fearlessness, i.e. the causes of fear and fearlessness, with regard to seen or unseen objects; bandham, bondage, along with its cause; and moksam, freedom, along with its cause.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा कर्तव्य और अकर्तव्यको -- विधि और प्रतिषेधको; यानी करनेयोग्य और न करनेयोग्यको ( भी जानती है )। यह कहना किसके सम्बन्धमें है देशकाल आदिकी अपेक्षासे जिनके दृष्ट और अदृष्ट फल होते हैं; उन कर्मोंके सम्बन्धमें।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+,करणाकरणयोर् निर्विषयत्वायोगाद् विषयापेक्षाम् अवतार्य योग्यं विषयं निर्दिशति -- **कस्येति।** अनिष्ट-साधनं भयम् इष्ट-साधनम् अभयम् इति विभजते -- **भयेति।** बन्धादि-मात्र-ज्ञानस्य बुद्ध्य्-अन्तरे ऽपि संभवाद् विशेषणम्। ननु बुद्धि-शब्दितस्य ज्ञानस्य प्रागेव त्रैविध्य-प्रतिपादनात् किम् इति बुद्धेर् इदानीं त्रैविध्यं प्रतिज्ञाय व्युत्पाद्यते तत्राह -- **ज्ञानम् इति।**
+
+</details>
+
+</details>
+
+  
+**बन्धं** सहेतुकं **मोक्षं च** सहेतुकं **या वेत्ति** विजानाति **बुद्धिः; सा पार्थ सात्त्विकी।** तत्र ज्ञानं बुद्धेः वृत्तिः बुद्धिस् तु वृत्तिमती।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In this context, knowing is a function of the intellect; but the intellect is the possesser of the function.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो बुद्धि भय और अभयको(जानती है )। जिससे मनुष्य भयभीत होता है; उसका नाम भय है और उससे विपरीतका नाम अभय है उन दोनोंको; यानी दृष्टादृष्टविषयक जो भय और अभय हैं उन दोनोंके कारणोंको जानता है; एवं हेतुसहित बन्धन और मोक्षको भी जानती है; हे पार्थ वह बुद्धि सात्त्विकी है।
+
+</details>
+
+</details>
+
+  
+धृतिर् अपि वृत्ति-विशेषः एव बुद्धेः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Fortitude also is only a particular function of the intellect.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पहले जो ज्ञान कहा गया है; वह बुद्धिकी एक वृत्तिविशेष है और बुद्धि वृत्तिवाला है। धृति भी बुद्धिकी वृत्तिविशेष ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि ज्ञानेन गतत्वान्न पुनर् धृतिर्व्युत्पादनीयेत्याशङ्क्याह -- **धृतिर् अपीति।** विशेष-शब्देन ज्ञानाद् व्यावृत्तिर् इष्टा।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -261,5 +279,4 @@ That which knows action and inaction, what ought to be done and what ought not t
 कार्याकार्ये तत्-प्रभवार्थानर्थ-रूपे भयाभये, देहादावहंभावो बन्धः,  
 तद् अभावो मोक्षः, तं बन्धं मोक्षं च या बुद्धिः अन्तःकरणं वेत्ति, हे पार्थ ! सा बुद्धिः सात्त्विकी ।  
 यः पुमान् वेत्तीति वक्तव्ये काष्ठानि पचन्तीतिवत् करणे कर्तृत्वोपचारो द्रष्टव्यः ।
-</details>
 </details>

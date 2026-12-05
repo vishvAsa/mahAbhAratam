@@ -8,92 +8,80 @@ title = "02 अधश्चोर्ध्वम्"
 इत्य् एतद् अन्तं यथाकर्म यथाश्रुतं ज्ञान-कर्म-फलानि; **तस्य** वृक्षस्य शाखा इव **शाखाः  
 प्रसृताः** प्रगताः; **गुण-प्रवृद्धाः** गुणैः सत्त्व-रजस्-तमोभिः प्रवृद्धाः स्थूलीकृताः उपादान-भूतैः; **  
 विषय-प्रवालाः** विषयाः शब्दादयः प्रवालाः इव देहादि-कर्म-फलेभ्यः शाखाभ्यः  
-अङ्कुरी-भवन्तीव; तेन विषय-प्रवालाः शाखाः।  
-संसार-वृक्षस्य परम-मूलं उपादान-कारणं पूर्वम् उक्तम्।  
-अथ इदानीं कर्म-फल-जनितराग-द्वेषादि-वासनाः मूलानीव धर्माधर्म-प्रवृत्ति-कारणानि  
-अवान्तरभावीनि तानि **अधश् च** देवाद्य्-अपेक्षया **मूलानि अनुसंततानि** अनुप्रविष्टानि **  
-कर्मानुबन्धीनि** कर्म धर्माधर्म-लक्षणम् अनुबन्धः  
-पश्चाद्भावि; येषाम् उद्भूतिम् अनु उद्भवति;  
-तानि कर्मानुबन्धीनि **मनुष्य-लोके** विशेषतः।  
-अत्र हि मनुष्याणां कर्माधिकारः प्रसिद्धः॥  
-यस् तु अयं वर्णितः संसार-वृक्षः --,
-</details>
+अङ्कुरी-भवन्तीव; तेन विषय-प्रवालाः शाखाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.2॥ --,**अधः** मनुष्यादिभ्यो यावत् स्थावरम् **ऊर्ध्वं च** यावत् ब्रह्मणः विश्वसृजो धाम इत्येतदन्तं यथाकर्म यथाश्रुतं ज्ञानकर्मफलानि; **तस्य** वृक्षस्य शाखा इव **शाखाः प्रसृताः** प्रगताः; **गुणप्रवृद्धाः** गुणैः सत्त्वरजस्तमोभिः प्रवृद्धाः स्थूलीकृताः उपादानभूतैः; **विषयप्रवालाः** विषयाः शब्दादयः प्रवालाः इव देहादिकर्मफलेभ्यः शाखाभ्यः अङ्कुरीभवन्तीव; तेन विषयप्रवालाः शाखाः। संसारवृक्षस्य परममूलं उपादानकारणं पूर्वम् उक्तम्। अथ इदानीं कर्मफलजनितरागद्वेषादिवासनाः मूलानीव धर्माधर्मप्रवृत्तिकारणानि अवान्तरभावीनि तानि **अधश्च** देवाद्यपेक्षया **मूलानि अनुसंततानि** अनुप्रविष्टानि **कर्मानुबन्धीनि** कर्म धर्माधर्मलक्षणम् अनुबन्धः पश्चाद्भावि; येषाम् उद्भूतिम् अनु उद्भवति; तानि कर्मानुबन्धीनि **मनुष्यलोके** विशेषतः। अत्र हि मनुष्याणां कर्माधिकारः प्रसिद्धः॥ यस्तु अयं वर्णितः संसारवृक्षः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.2 Sakhah, the branches, as it were; tasya, of that Tree; prasrtah,
-extending; adhah, downwards, from the human beings to the immobile
-(trees etc.); ca, and; urdhvam, upwards, upto Brahma-beginning from the
-Creator of the Cusmos to Dharma (Death) \[According to A.G. 'human
-beings' stands for the world of human beings, and 'Brahma ' for the
-'world of Brahma' (Satva-loka). So Dharma may mean the 'world of Death'
-(pitr-loka).-Tr.\], which, 'in accordance with their work and in
-conformity with their knowledge' (Ka. 2.2.7), are the results of
-knowledge and actions; are guna-pravrddhah, strengthened, made stout, by
-the alities sattva, rajas and tamas, which are their materials; and
-visaya-pravalah, have the sense-objects as their shoots. The
-sense-objects (sound etc.) sprout, as it were, like new leaves from the
-branches (bodies etc.) which are the results of actions. Thery the
-branches are said to have sense-objects as their shoots. The supreme
-Root, the material cause of the Tree of the World, has been stated
-earlier. And now, the latent impressions of attraction, repulsion, etc.
-born of the results of action are the subsidiary roots, as it were,
-which grow later on and become the cause of involvement in righteousness
-and and unrighteousness. And those mulani, roots; karma-anubandhini,
-which are followed by actions; anu-santatani, spread, enter; adhah,
-downwards, as compared with the world of gods; manusya-loke, into the
-world of human beings particularly-for it is well known that (only) here
-men have competence for rites and duties. They (these roots) are said to
-be karma-anubandhini since actions (karma) that are characterized as
-righteous and unrighteous follow as their product (anubandha), (i.e.)
-succeed the rise of those (attraction, repulsion, etc.).
+15.2 Sakhah, the branches, as it were; tasya, of that Tree; prasrtah, extending; adhah, downwards, from the human beings to the immobile (trees etc.); ca, and; urdhvam, upwards, upto Brahma-beginning from the Creator of the Cusmos to Dharma (Death) \[According to A.G. 'human beings' stands for the world of human beings, and 'Brahma ' for the 'world of Brahma' (Satva-loka). So Dharma may mean the 'world of Death' (pitr-loka).-Tr.\], which, 'in accordance with their work and in conformity with their knowledge' (Ka. 2.2.7), are the results of knowledge and actions; are guna-pravrddhah, strengthened, made stout, by the alities sattva, rajas and tamas, which are their materials; and visaya-pravalah, have the sense-objects as their shoots. The sense-objects (sound etc.) sprout, as it were, like new leaves from the branches (bodies etc.) which are the results of actions.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.2॥ अपने उपादानकारणरूप सत्त्व; रज और तमइन तीनों गुणोंसे बढ़ी हुई --
-स्थूलभावको प्राप्त हुई और विषयरूपी कोंपलोंवाली; उस वृक्षकी बहुतसी
-शाखाएँ; जो कि अपनेअपने कर्म और ज्ञानके अनुरूप -- कर्म और ज्ञानकी
-फलस्वरूपा योनियाँ हैं; नीचेकी ओर मनुष्योंसे लेकर स्थावरपर्यन्त और ऊपरकी
-ओर धर्म यानी विश्वकर्ता ब्रह्मापर्यन्त; वृक्षकी शाखाओंके समान फैली हुई
-हैं। कर्मफलरूप देहादि शाखाओंसे शब्दादि विषय; कोंपलोंके समान अङ्कुरितसे
-होते हैं; इसलिये वे शरीरादिरूप शाखाएँ विषयरूपी कोंपलोंवाली हैं।
-संसारवृक्षका परम मूल -- उपादानकारण पहले बतलाया जा चुका है। अब कर्मफलजनित
-रागद्वेष आदिकी वासनाएँ जो मूलके समान धर्माधर्मविषयक प्रवृत्तिका कारण और
-अवान्तरसे ( आगेपीछे ) होनेवाली हैं ( उनको कहते हैं )। वे मनुष्यलोकमें
-कर्मानुबन्धिनी वासनारूप मूलें देवादिकी अपेक्षा नीचे भी; अविच्छिन्नरूपसे
-फैली हुई हैं। पुण्यपापरूप कर्म जिनका अनुबन्ध यानी पीछेपीछे होनेवाला है;
-अर्थात् जिनकी उत्पत्तिका अनुवर्तन करनेवाला है; वे कर्मानुबन्धी कहलाती
-हैं। यहाँ मनुष्योंका ही विशेषरूपसे कर्ममें अधिकार प्रसिद्ध है ( इसलिये
-वे मूलें मनुष्यलोकमें कर्मानुबन्धिनी बतलायी गयी हैं )।
+॥15.2॥ अपने उपादानकारणरूप सत्त्व; रज और तमइन तीनों गुणोंसे बढ़ी हुई -- स्थूलभावको प्राप्त हुई और विषयरूपी कोंपलोंवाली; उस वृक्षकी बहुतसी शाखाएँ; जो कि अपनेअपने कर्म और ज्ञानके अनुरूप -- कर्म और ज्ञानकी फलस्वरूपा योनियाँ हैं; नीचेकी ओर मनुष्योंसे लेकर स्थावरपर्यन्त और ऊपरकी ओर धर्म यानी विश्वकर्ता ब्रह्मापर्यन्त; वृक्षकी शाखाओंके समान फैली हुई हैं। कर्मफलरूप देहादि शाखाओंसे शब्दादि विषय; कोंपलोंके समान अङ्कुरितसे होते हैं; इसलिये वे शरीरादिरूप शाखाएँ विषयरूपी कोंपलोंवाली हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.2॥ अवयवसंबन्धिन्य–परा प्राग्-उक्ताद् अतिरिक्ता कल्पनेति यावत्।
-आमनुष्य-लोकादाविरिञ्चेर् इत्य् अधः-शब्दार्थम् आह -- **मनुष्यादिभ्य इति।**
-तस्माद् एवारभ्य आसत्य-लोकादित्यूर्ध्व-शब्दार्थम् आह -- **यावद् इति।**
-शाखा-शब्दार्थं दर्शयति -- **ज्ञानेति।** तेषां हेत्व्-अनुगुणत्वेन बहु-विधत्वं
-सूचयति -- **यथेति।** प्रत्यक्षाणां शब्दादि-विषयाणां प्रवालत्वं शाखासु
-पल्लवत्वम्।  
-अङ्कुरत्वं स्फोरयति -- **देहादीति।** ऊर्ध्वमूलमित्यत्र
-संसार-वृक्षस्य मूलमुक्तं किम् इदानीम् अधश् च मूलानीत्युच्यते तत्राह --
-**संसारेति।** अनुप्रविष्टत्वं सर्वेषु लिङ्गेष्व् अनुगततया
-संततत्वमविच्छिन्नत्वम्।  
-रागादीनां कर्म-फल-जन्यत्वं प्रकटयति --
-**कर्मेति।** कर्मणां रागादीनां मिथो हेतु-हेतुमत्त्वम्।  
-तेषां
-तथात्वेनानवच्छिन्नतया,प्रवृत्तिर् विशेषतो मनुष्य-लोके भवतीत्य्-अत्र हेतुम् आह
--- **अत्र हीति।** कर्म-व्युत्पत्त्या प्राणि-निकायो लोकः।  
-मनुष्यश् चासौ
-लोकश् चेत्यधिकृतो ब्राह्मण्यादि-विशिष्टो देहो मनुष्य-लोकः।
+॥15.2॥ अवयवसंबन्धिन्य–परा प्राग्-उक्ताद् अतिरिक्ता कल्पनेति यावत्। आमनुष्य-लोकादाविरिञ्चेर् इत्य् अधः-शब्दार्थम् आह -- **मनुष्यादिभ्य इति।** तस्माद् एवारभ्य आसत्य-लोकादित्यूर्ध्व-शब्दार्थम् आह -- **यावद् इति।** शाखा-शब्दार्थं दर्शयति -- **ज्ञानेति।**
+
+</details>
+
+</details>
+
+  
+संसार-वृक्षस्य परम-मूलं उपादान-कारणं पूर्वम् उक्तम्।   
+अथ इदानीं कर्म-फल-जनितराग-द्वेषादि-वासनाः मूलानीव धर्माधर्म-प्रवृत्ति-कारणानि  
+अवान्तरभावीनि तानि **अधश् च** देवाद्य्-अपेक्षया **मूलानि अनुसंततानि** अनुप्रविष्टानि **  
+कर्मानुबन्धीनि** कर्म धर्माधर्म-लक्षणम् अनुबन्धः  
+पश्चाद्भावि; येषाम् उद्भूतिम् अनु उद्भवति;  
+तानि कर्मानुबन्धीनि **मनुष्य-लोके** विशेषतः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thery the branches are said to have sense-objects as their shoots. The supreme Root, the material cause of the Tree of the World, has been stated earlier. And now, the latent impressions of attraction, repulsion, etc. born of the results of action are the subsidiary roots, as it were, which grow later on and become the cause of involvement in righteousness and and unrighteousness. And those mulani, roots; karma-anubandhini, which are followed by actions; anu-santatani, spread, enter; adhah, downwards, as compared with the world of gods; manusya-loke, into the world of human beings particularly-for it is well known that (only) here men have competence for rites and duties. They (these roots) are said to be karma-anubandhini since actions (karma) that are characterized as righteous and unrighteous follow as their product (anubandha), (i.e.) succeed the rise of those (attraction, repulsion, etc.).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+संसारवृक्षका परम मूल -- उपादानकारण पहले बतलाया जा चुका है। अब कर्मफलजनित रागद्वेष आदिकी वासनाएँ जो मूलके समान धर्माधर्मविषयक प्रवृत्तिका कारण और अवान्तरसे ( आगेपीछे ) होनेवाली हैं ( उनको कहते हैं )। वे मनुष्यलोकमें कर्मानुबन्धिनी वासनारूप मूलें देवादिकी अपेक्षा नीचे भी; अविच्छिन्नरूपसे फैली हुई हैं। पुण्यपापरूप कर्म जिनका अनुबन्ध यानी पीछेपीछे होनेवाला है; अर्थात् जिनकी उत्पत्तिका अनुवर्तन करनेवाला है; वे कर्मानुबन्धी कहलाती हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषां हेत्व्-अनुगुणत्वेन बहु-विधत्वं सूचयति -- **यथेति।** प्रत्यक्षाणां शब्दादि-विषयाणां प्रवालत्वं शाखासु पल्लवत्वम्। अङ्कुरत्वं स्फोरयति -- **देहादीति।** ऊर्ध्वमूलमित्यत्र संसार-वृक्षस्य मूलमुक्तं किम् इदानीम् अधश् च मूलानीत्युच्यते तत्राह -- **संसारेति।** अनुप्रविष्टत्वं सर्वेषु लिङ्गेष्व् अनुगततया संततत्वमविच्छिन्नत्वम्। रागादीनां कर्म-फल-जन्यत्वं प्रकटयति -- **कर्मेति।**
+
+</details>
+
+</details>
+
+  
+अत्र हि मनुष्याणां कर्माधिकारः प्रसिद्धः॥   
+यस् तु अयं वर्णितः संसार-वृक्षः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ मनुष्योंका ही विशेषरूपसे कर्ममें अधिकार प्रसिद्ध है ( इसलिये वे मूलें मनुष्यलोकमें कर्मानुबन्धिनी बतलायी गयी हैं )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मणां रागादीनां मिथो हेतु-हेतुमत्त्वम्। तेषां तथात्वेनानवच्छिन्नतया,प्रवृत्तिर् विशेषतो मनुष्य-लोके भवतीत्य्-अत्र हेतुम् आह -- **अत्र हीति।** कर्म-व्युत्पत्त्या प्राणि-निकायो लोकः। मनुष्यश् चासौ लोकश् चेत्यधिकृतो ब्राह्मण्यादि-विशिष्टो देहो मनुष्य-लोकः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -321,5 +309,4 @@ Below and above are its branches spread, nourished by the guṇas, sense-objects
 कर्म-जा’ ‘मम वर्त्मानुवर्तन्ते मनुष्याः’ इत्यादि ।  
 मनुष्य-लोकस्य कर्म-फलार्जन-भूमित्वात् तत्रैव कर्माधिकारो नान्यत्रेति श्रुतत्वात् तन्-मूलानि कर्मानुबन्धीनीत्यर्थः ।  
 एवं वर्णितः संसार-वृक्षो यो ऽश्वत्थ इति, सो ऽयमिदम् इत्थम् इति ज्ञातुं शक्य इति तत्राह—
-</details>
 </details>

@@ -13,57 +13,32 @@ title = "15 पश्यामि देवांस्तव"
 **ब्रह्माणं** चतुर्मुखम् **ईशम्** ईशितारं प्रजानां **कमलासनस्थं** पृथिवी-पद्म-मध्ये मेरु-कर्णिकासन-स्थम् इत्यर्थः;  
 **ऋषींश्च** वसिष्ठादीन् **सर्वान्;  
 उरगांश्च** वासुकिप्रभृतीन् **दिव्यान्** दिवि भवान्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.15॥ --
-
-**पश्यामि** उपलभे हे **देव;  
-तव देहे देवान् सर्वान्;  
-तथा भूतविशेषसंघान्** भूतविशेषाणां स्थावरजङ्गमानां नानासंस्थान-विशेषाणां संघाः भूतविशेषसंघाः तान्;  
-किञ्च --  
-**ब्रह्माणं** चतुर्मुखम् **ईशम्** ईशितारं प्रजानां **कमलासनस्थं** पृथिवी-पद्म-मध्ये मेरु-कर्णिकासन-स्थम् इत्यर्थः;  
-**ऋषींश्च** वसिष्ठादीन् **सर्वान्;  
-उरगांश्च** वासुकिप्रभृतीन् **दिव्यान्** दिवि भवान्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.15 Deva, O God; pasyami, I see, perceive; tava dehe, in Your body;
-sarvan, all; the devan, gods; tatha, as also; bhuta-visesa-sanghan,
-hosts of (various) classes of beings, groups of moving and non-moving
-living things having different shapes; and besides, brahmanam, Brahma,
-with four faces; isam, the Ruler of creatures; kamalasana-stham, sitting
-on a lotus seat, i.e. sitting on Mount Meru which forms the pericarp of
-the lotus that is the earth; and sarvan, all; the divyan, heavenly;
-rsin, sages-Vasistha and others; and (the heavenly) uragan,
-serpents-Vasuki and others.
+11.15 Deva, O God; pasyami, I see, perceive; tava dehe, in Your body; sarvan, all; the devan, gods; tatha, as also; bhuta-visesa-sanghan, hosts of (various) classes of beings, groups of moving and non-moving living things having different shapes; and besides, brahmanam, Brahma, with four faces; isam, the Ruler of creatures; kamalasana-stham, sitting on a lotus seat, i.e. sitting on Mount Meru which forms the pericarp of the lotus that is the earth; and sarvan, all; the divyan, heavenly; rsin, sages-Vasistha and others; and (the heavenly) uragan, serpents-Vasuki and others.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.15॥ जो विश्वरूप आपने मुझे दिखलाया है उसे मैं किस प्रकार देख रहा हूँ
--- ऐसा अपना अनुभव प्रकट करता हुआ अर्जुन बोला --, हे देव मैं आपके शरीरमें
-समस्त देवोंको तथा स्थावरजङ्गमरूप नाना प्रकारकी विभक्त आकृतिवाले  
+॥11.15॥ जो विश्वरूप आपने मुझे दिखलाया है उसे मैं किस प्रकार देख रहा हूँ -- ऐसा अपना अनुभव प्रकट करता हुआ अर्जुन बोला --, हे देव मैं आपके शरीरमें समस्त देवोंको तथा स्थावरजङ्गमरूप नाना प्रकारकी विभक्त आकृतिवाले  
 समस्त भूतविशेषोंके समूहोंको  
-एवं कमलासनपर विराजमान अर्थात् पृथ्वीरूप कमलमें
-सुमेरुरूप कर्णिकापर बैठे हुए प्रजाके शासनकर्ता चतुर्मुख ब्रह्माको;  
-वसिष्ठादि ऋषियोंको और वासुकि प्रभृति समस्त दिव्य अर्थात् देवलोकमें
-होनेवाले सर्पोंको देख रहा हूँ।
+एवं कमलासनपर विराजमान अर्थात् पृथ्वीरूप कमलमें सुमेरुरूप कर्णिकापर बैठे हुए प्रजाके शासनकर्ता चतुर्मुख ब्रह्माको;  
+वसिष्ठादि ऋषियोंको और वासुकि प्रभृति समस्त दिव्य अर्थात् देवलोकमें होनेवाले सर्पोंको देख रहा हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.15॥ कथं भगवन्तं प्रत्यर्जुनो भाषितवान् इति पृच्छति -- **कथम् इति।**
-तत्प्रश्नमपेक्षितं पूरयन्नवतारयति -- **यत्त्वयेति।** भूत-विशेष-सङ्घेषु
-देवानाम् अन्तर्भावे ऽपि पृथक्-करणम् उत्कर्षात्।  
-ब्रह्मणः सर्व-देवतात्मत्वे ऽपि
-तेभ्यो भेद-कथनं तद् उत्पादकत्वाद् इति मत्वाह -- **किञ्चेति।** ऋषीणामुर-गाणां च
-किंचिद् वैषम्यात् पृथक्त्वम्।  
-दिव्यानित्युभयेषां विशेषणम्।
+॥11.15॥ कथं भगवन्तं प्रत्यर्जुनो भाषितवान् इति पृच्छति -- **कथम् इति।** तत्प्रश्नमपेक्षितं पूरयन्नवतारयति -- **यत्त्वयेति।** भूत-विशेष-सङ्घेषु देवानाम् अन्तर्भावे ऽपि पृथक्-करणम् उत्कर्षात्। ब्रह्मणः सर्व-देवतात्मत्वे ऽपि तेभ्यो भेद-कथनं तद् उत्पादकत्वाद् इति मत्वाह -- **किञ्चेति।** ऋषीणामुर-गाणां च किंचिद् वैषम्यात् पृथक्त्वम्। दिव्यानित्युभयेषां विशेषणम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -174,5 +149,4 @@ I see all the Gods, O God, in Thy body, as also hosts of various classes of bein
 ब्रह्माणं चतुराननं देवानामीशं पृथ्वी-कमल-मध्यस्थमेरु-कर्णिका ऽसनस्थत्वात् कमलासन-स्थत्वं  
 नाभि-कमलासनस्थमिति वा युगपत् पश्यामि ।  
 यद् एक-देशे सर्वम् इदं दृष्टं तं देवं वर्णयति—
-</details>
 </details>

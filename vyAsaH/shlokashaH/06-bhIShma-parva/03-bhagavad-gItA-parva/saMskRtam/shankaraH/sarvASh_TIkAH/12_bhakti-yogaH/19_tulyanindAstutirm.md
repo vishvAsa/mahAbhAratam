@@ -4,72 +4,93 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 
 <details><summary>शङ्करः</summary>
 
-॥12.19॥ -- **तुल्य-निन्दास्तुतिः** निन्दा च स्तुतिश् च निन्दास्तुती ते तुल्ये यस्य सः तुल्य-निन्दास्तुतिः।  
-**मौनी** मौनवान् संयतवाक्।  
-**संतुष्टः येन केनचित्** शरीर-स्थिति-हेतुमात्रेण तथा च उक्तम् -- येन केनचिद् आच्छन्नो येन केनचिद् आशितः।  
-यत्र क्वचनशायी स्यात्तं देवा ब्राह्मणं विदुः (महा0 शान्ति0 245।12) इति।  
-किञ्च; **अनिकेतः** निकेतः आश्रयः निवासः नियतः न विद्यते यस्य सः अनिकेतः; **अनागारे** इत्यादि-स्मृत्यन्तरात्।  
-**स्थिर-मतिः** स्थिरा परमार्थ-विषया यस्य मतिः सः स्थिर-मतिः।  
-**भक्तिमान् मे प्रियः नरः**॥  
-  
-अद्वेष्टा सर्व-भूतानाम् (गीता 12।13) इत्य्-आदिना  
-अक्षरोपासकानां निवृत्त-सर्वैषणानां संन्यासिनां परमार्थ-ज्ञान-निष्ठानां धर्म-जातं प्रक्रान्तम् उपसंह्रियते --,
-</details>
+॥12.19॥ -- **तुल्य-निन्दास्तुतिः** निन्दा च स्तुतिश् च निन्दास्तुती ते तुल्ये यस्य सः तुल्य-निन्दास्तुतिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.19॥ -- **तुल्यनिन्दास्तुतिः** निन्दा च स्तुतिश्च निन्दास्तुती ते तुल्ये यस्य सः तुल्यनिन्दास्तुतिः। **मौनी** मौनवान् संयतवाक्। **संतुष्टः येन केनचित्** शरीरस्थितिहेतुमात्रेण तथा च उक्तम् -- येन केनचिदाच्छन्नो येन केनचिदाशितः। यत्र क्वचनशायी स्यात्तं देवा ब्राह्मणं विदुः (महा0 शान्ति0 245।12) इति। किञ्च; **अनिकेतः** निकेतः आश्रयः निवासः नियतः न विद्यते यस्य सः अनिकेतः; **अनागारे** इत्यादिस्मृत्यन्तरात्। **स्थिरमतिः** स्थिरा परमार्थविषया यस्य मतिः सः स्थिरमतिः। **भक्तिमान् मे प्रियः नरः**॥  
-  
-अद्वेष्टा सर्वभूतानाम् (गीता 12।13) इत्यादिना अक्षरोपासकानां निवृत्तसर्वैषणानां संन्यासिनां परमार्थज्ञाननिष्ठानां धर्मजातं प्रक्रान्तम् उपसंह्रियते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.19 Narah, the person; tulya-ninda-stutih, to whom denunciation and
-praise are the same; mauni, who is silent, restrained in speech;
-santustah, content; yena-kenacit, with anything-for the mere maintenance
-of the body, as has been said in, 'The gods know him to be a Brahmana
-who is clad by anyone whosoever' (Mbh. Sa. 245.12); further, aniketah,
-he who is homeless, who has no fixed place of residence-'without a home'
-\[ The whole verse is 'He,however is certainly the knower of Liberation
-who has attachment neither for a hut, nor for water, nor cloth, nor the
-three places of pilgrimage, nor a home, nor a seat, nor food.'\], as
-said in another Smrti; sthira-matih, steady-minded, whose thought is
-steady with regard to the Reality which is the supreme Goal; and
-bhaktiman, who is full of devotion-(he) is dear to Me. \[There is a
-repeated mention of Bhakti in this Chapter because it is means to the
-Knowledge which leads to the supreme Goal.\] The group of alities of the
-monks who meditate on the Immutable, who have renounced all desires, who
-are steadfast in the knowledge of the supreme Goal-which (alities) are
-under discussion beginning from 'He who is not hateful towards any
-creature' (13), is being concluded:
+12.19 Narah, the person; tulya-ninda-stutih, to whom denunciation and praise are the same; mauni, who is silent, restrained in speech; santustah, content; yena-kenacit, with anything-for the mere maintenance of the body, as has been said in, 'The gods know him to be a Brahmana who is clad by anyone whosoever' (Mbh. Sa. 245.12); further, aniketah, he who is homeless, who has no fixed place of residence-'without a home' \[ The whole verse is 'He,however is certainly the knower of Liberation who has attachment neither for a hut, nor for water, nor cloth, nor the three places of pilgrimage, nor a home, nor a seat, nor food.'\], as said in another Smrti; sthira-matih, steady-minded, whose thought is steady with regard to the Reality which is the supreme Goal; and bhaktiman, who is full of devotion-(he) is dear to Me. \[There is a repeated mention of Bhakti in this Chapter because it is means to the Knowledge which leads to the supreme Goal.\] The group of alities of the monks who meditate on the Immutable, who have renounced all desires, who are steadfast in the knowledge of the supreme Goal-which (alities) are under discussion beginning from 'He who is not hateful towards any creature' (13), is being concluded:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.19॥ तथा --, जिसके लिये निन्दा और स्तुति दोनों बराबर हो गयी हैं; जो
-मुनि संयतवाक् है अर्थात् वाणी जिसके वशमें है तथा जो जिस किसी प्रकारसे भी
-शरीरस्थितिमात्रसे सन्तुष्ट है। कहा भी है कि जो जिस किसी ( अन्य )
-मनुष्यद्वारा ही वस्त्रादिसे ढका जाता है; एवं जिस किसी ( दूसरे ) के
-द्वारा ही जिसको भोजन कराया जाता है और जो जहाँ कहीं भी सोनेवाला होता है
-उसको देवता लोग ब्राह्मण समझते हैं। तथा जो स्थानसे रहित है अर्थात् जिसका
-कोई नियत निवासस्थान नहीं है; अन्य स्मृतियोंमें भी अनागारः इत्यादि
-वचनोंसे यही कहा है; तथा जो स्थिरबुद्धि है -- जिसकी परमार्थविषयक बुद्धि
-स्थिर हो चुकी है; ऐसा भक्तिमान् पुरुष मेरा प्यारा है।
+॥12.19॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.19॥ वाग्यतत्वादि-विशेषणम् अपि ज्ञान-निष्ठस्यास्तीत्याह -- **किञ्चेति।**
-निन्दा दोष-संकीर्तनं; स्तुतिर् गुण-गणनम्; देह-स्थिति-मात्र-फलेनान्नादिना
-ज्ञानिनः संतुष्टत्वे स्मृतिं प्रमाणयति -- **तथा चेति।**
-नियत-निवास-राहित्यम् अपि ज्ञानवतो विशेषणमित्याह -- **किञ्चेति।**न कुड्यां
-नोदके सङ्गो न चैले न त्रि-पुष्करे।  
-नागारे नासने नान्ने यस्य वै
-मोक्षवित्तु सः इति स्मृति-मुक्ते ऽर्थे प्रमाणयति -- **नेत्यादिना।**
+॥12.19॥
+
+</details>
+
+</details>
+
+  
+**मौनी** मौनवान् संयतवाक्।   
+**संतुष्टः येन केनचित्** शरीर-स्थिति-हेतुमात्रेण तथा च उक्तम् -- येन केनचिद् आच्छन्नो येन केनचिद् आशितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, जिसके लिये निन्दा और स्तुति दोनों बराबर हो गयी हैं; जो मुनि संयतवाक् है अर्थात् वाणी जिसके वशमें है तथा जो जिस किसी प्रकारसे भी शरीरस्थितिमात्रसे सन्तुष्ट है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वाग्यतत्वादि-विशेषणम् अपि ज्ञान-निष्ठस्यास्तीत्याह -- **किञ्चेति।** निन्दा दोष-संकीर्तनं; स्तुतिर् गुण-गणनम्; देह-स्थिति-मात्र-फलेनान्नादिना ज्ञानिनः संतुष्टत्वे स्मृतिं प्रमाणयति -- **तथा चेति।**
+
+</details>
+
+</details>
+
+  
+यत्र क्वचनशायी स्यात्तं देवा ब्राह्मणं विदुः (महा0 शान्ति0 245।12) इति।   
+किञ्च; **अनिकेतः** निकेतः आश्रयः निवासः नियतः न विद्यते यस्य सः अनिकेतः; **अनागारे** इत्यादि-स्मृत्यन्तरात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कहा भी है कि जो जिस किसी ( अन्य ) मनुष्यद्वारा ही वस्त्रादिसे ढका जाता है; एवं जिस किसी ( दूसरे ) के द्वारा ही जिसको भोजन कराया जाता है और जो जहाँ कहीं भी सोनेवाला होता है उसको देवता लोग ब्राह्मण समझते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नियत-निवास-राहित्यम् अपि ज्ञानवतो विशेषणमित्याह -- **किञ्चेति।**न कुड्यां नोदके सङ्गो न चैले न त्रि-पुष्करे। नागारे नासने नान्ने यस्य वै मोक्षवित्तु सः इति स्मृति-मुक्ते ऽर्थे प्रमाणयति -- **नेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+**स्थिर-मतिः** स्थिरा परमार्थ-विषया यस्य मतिः सः स्थिर-मतिः।   
+**भक्तिमान् मे प्रियः नरः**॥   
+  
+अद्वेष्टा सर्व-भूतानाम् (गीता 12।13) इत्य्-आदिना  
+अक्षरोपासकानां निवृत्त-सर्वैषणानां संन्यासिनां परमार्थ-ज्ञान-निष्ठानां धर्म-जातं प्रक्रान्तम् उपसंह्रियते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो स्थानसे रहित है अर्थात् जिसका कोई नियत निवासस्थान नहीं है; अन्य स्मृतियोंमें भी अनागारः इत्यादि वचनोंसे यही कहा है; तथा जो स्थिरबुद्धि है -- जिसकी परमार्थविषयक बुद्धि स्थिर हो चुकी है; ऐसा भक्तिमान् पुरुष मेरा प्यारा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 पुनः-पुनर्भक्तेर् ग्रहणम् अपवर्गमार्गस्य परमार्थ-ज्ञानस्योपायत्वार्थम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -188,5 +209,4 @@ creature' (13), is being concluded:
 [^१_५८५]: रा. पुस्तके भाष्ये नागारे इत्य् अस्य स्थाने ‘अनगारे’ इति पाठो मुद्रितो दृश्यते। 
 
 [[५८५]]
-</details>
 </details>

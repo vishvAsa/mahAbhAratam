@@ -6,61 +6,64 @@ title = "03 अश्रद्दधानाः पुरुषा"
 
 ॥9.3॥ --,**अश्रद्दधानाः** श्रद्धाविरहिताः आत्म-ज्ञानस्य **धर्मस्य अस्य**स्वरूपे तत्-फले च नास्तिकाः  
 पापकारिणः; असुराणाम् उपनिषदं देह-मात्रात्म-दर्शनम् एव प्रतिपन्नाः असुतृपः पापाः **पुरुषाः**  
-अश्रद्-दधानाः; **परं-तप; अप्राप्य मां** परमेश्वरम्; मत्-प्राप्तौ नैव आशङ्का इति मत्-प्राप्ति-मार्ग-साधन–भेद-भक्ति-मात्रम् अपि अप्राप्य इत्य् अर्थः।  
-**निवर्तन्ते** निश्चयेन वर्तन्ते क्व -- **मृत्यु-संसार-वर्त्मनि** मृत्यु-युक्तः संसारः मृत्यु-संसारः  
-तस्य वर्त्म नरक-तिर्यगादि-प्राप्ति-मार्गः;  
-तस्मिन्नेव वर्तन्ते इत्य् अर्थः॥  
-स्तुत्या अर्जुनम् अभिमुखी-कृत्य आह --,
-</details>
+अश्रद्-दधानाः; **परं-तप; अप्राप्य मां** परमेश्वरम्; मत्-प्राप्तौ नैव आशङ्का इति मत्-प्राप्ति-मार्ग-साधन–भेद-भक्ति-मात्रम् अपि अप्राप्य इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.3॥ --,**अश्रद्दधानाः** श्रद्धाविरहिताः आत्मज्ञानस्य **धर्मस्य अस्य**स्वरूपे तत्फले च नास्तिकाः पापकारिणः; असुराणाम् उपनिषदं देहमात्रात्मदर्शनमेव प्रतिपन्नाः असुतृपः पापाः **पुरुषाः** अश्रद्दधानाः; **परंतप; अप्राप्य मां** परमेश्वरम्; मत्प्राप्तौ नैव आशङ्का इति मत्प्राप्तिमार्गसाधनभेदभक्तिमात्रमपि अप्राप्य इत्यर्थः। **निवर्तन्ते** निश्चयेन वर्तन्ते क्व -- **मृत्युसंसारवर्त्मनि** मृत्युयुक्तः संसारः मृत्युसंसारः तस्य वर्त्म नरकतिर्यगादिप्राप्तिमार्गः; तस्मिन्नेव वर्तन्ते इत्यर्थः॥ स्तुत्या अर्जुनमभिमुखीकृत्य आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.3 Parantapa, O destroyer of foes; those purusah, persons, again; who
-are asraddadhanah, regardless of, devoid of faith in; asya dharmasya,
-this Dharma, this knowledge of the Self-those who are faithless as
-regards its true nature as well as its result, who are sinful, who have
-taken recourse to the 'upanisad' (mystical teaching) of demoniacal
-people, consisting in consideration the body alone as the Self, and who
-delight in life (sense enjoyments); nivartante, certainly go round and
-round;-where;-mrtyu-samsara-vartmani, along the path (vartma) of
-transmigration (samsara) fraught with death (mrtyu), the path leading to
-hell, birth as low creatures, etc., i.e., they go round and round along
-that very path; aprapya, without reaching; mam, Me, the supreme God.
-Certainly there is no estion of their attaining Me. Hence, the
-implication is that (they go round and round) without even aciring a
-little devotion, which is one of the disciplines \[Ast. omits the word
-sadhana, disciplines.-Tr.\] constituting the path for reaching Me.
-Having drawn Arjuna's attention through the (above) eulogy, the Lord
-says:
+9.3 Parantapa, O destroyer of foes; those purusah, persons, again; who are asraddadhanah, regardless of, devoid of faith in; asya dharmasya, this Dharma, this knowledge of the Self-those who are faithless as regards its true nature as well as its result, who are sinful, who have taken recourse to the 'upanisad' (mystical teaching) of demoniacal people, consisting in consideration the body alone as the Self, and who delight in life (sense enjoyments); nivartante, certainly go round and round;-where;-mrtyu-samsara-vartmani, along the path (vartma) of transmigration (samsara) fraught with death (mrtyu), the path leading to hell, birth as low creatures, etc., i.e., they go round and round along that very path; aprapya, without reaching; mam, Me, the supreme God.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.3॥ परंतु जो --, इस आत्मज्ञानरूप धर्मकी श्रद्धासे रहित हैं; अर्थात्
-इसके स्वरूपमें और फलमें आस्तिक भावसे रहित हैं -- नास्तिक हैं वे असुरोंके
-सिद्धान्तोंका अनुवर्तन करनेवाले देहमात्रको ही आत्मा समझनेवाले एवं
-पापकर्म करनेवाले इन्द्रियलोलुप मनुष्य; हे परंतप मुझ परमेश्वरको प्राप्त न
-होकर -- मेरी प्राप्तिकी तो उनके लिये आशङ्का भी नहीं हो सकती; मेरी
-प्राप्तिके मार्गकी साधनरूप भेदभक्तिको भी प्राप्त न होकर निश्चय ही घूमते
-रहते हैं। कहाँ घूमते रहते हैं मृत्युयुक्त संसारके मार्गमें; अर्थात् जो
-संसार मृत्युयुक्त है उस मृत्युसंसारके नरक और पशुपक्षी आदि योनियोंकी
-प्राप्तिरूप मार्गमें वे बारंबार घूमते रहते हैं।
+॥9.3॥ परंतु जो --, इस आत्मज्ञानरूप धर्मकी श्रद्धासे रहित हैं; अर्थात् इसके स्वरूपमें और फलमें आस्तिक भावसे रहित हैं -- नास्तिक हैं वे असुरोंके सिद्धान्तोंका अनुवर्तन करनेवाले देहमात्रको ही आत्मा समझनेवाले एवं पापकर्म करनेवाले इन्द्रियलोलुप मनुष्य; हे परंतप मुझ परमेश्वरको प्राप्त न होकर -- मेरी प्राप्तिकी तो उनके लिये आशङ्का भी नहीं हो सकती; मेरी प्राप्तिके मार्गकी साधनरूप भेदभक्तिको भी प्राप्त न होकर निश्चय ही घूमते रहते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.3॥ आत्म-ज्ञानाख्ये धर्मे श्रद्धावतां तन्-निष्ठानां
-परम-पद-प्राप्तिम् उक्त्वा ततो विमुखानां संसार-प्राप्तिम् आह -- **ये पुनर् इति।**
-आत्म-ज्ञान तत्-फलयोर् नास्तिकान् एव विशिनष्टि -- **पापेति।**
-उक्तानाम् आत्मंभरीणां भगवत्-प्राप्ति-संभावना-भावाद् अप्राप्य
-माम् इत्य-प्रसक्त-प्रतिषेधः स्याद् इत्य् आशङ्क्याह -- **मत्-प्राप्ताव् इति।**
+॥9.3॥ आत्म-ज्ञानाख्ये धर्मे श्रद्धावतां तन्-निष्ठानां परम-पद-प्राप्तिम् उक्त्वा ततो विमुखानां संसार-प्राप्तिम् आह -- **ये पुनर् इति।** आत्म-ज्ञान तत्-फलयोर् नास्तिकान् एव विशिनष्टि -- **पापेति।** उक्तानाम् आत्मंभरीणां भगवत्-प्राप्ति-संभावना-भावाद् अप्राप्य माम् इत्य-प्रसक्त-प्रतिषेधः स्याद् इत्य् आशङ्क्याह -- **मत्-प्राप्ताव् इति।**
+
+</details>
+
+</details>
+
+  
+**निवर्तन्ते** निश्चयेन वर्तन्ते क्व -- **मृत्यु-संसार-वर्त्मनि** मृत्यु-युक्तः संसारः मृत्यु-संसारः  
+तस्य वर्त्म नरक-तिर्यगादि-प्राप्ति-मार्गः;  
+तस्मिन्नेव वर्तन्ते इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Certainly there is no estion of their attaining Me. Hence, the implication is that (they go round and round) without even aciring a little devotion, which is one of the disciplines \[Ast. omits the word sadhana, disciplines.-Tr.\] constituting the path for reaching Me.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कहाँ घूमते रहते हैं मृत्युयुक्त संसारके मार्गमें; अर्थात् जो संसार मृत्युयुक्त है उस मृत्युसंसारके नरक और पशुपक्षी आदि योनियोंकी प्राप्तिरूप मार्गमें वे बारंबार घूमते रहते हैं।
+
+</details>
+
+</details>
+
+  
+स्तुत्या अर्जुनम् अभिमुखी-कृत्य आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Having drawn Arjuna's attention through the (above) eulogy, the Lord says:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -199,5 +202,4 @@ Persons having no faith in this Dharma, O harasser of thy foes, without reaching
 मृत्युक-बलिते संसार-मार्गे सदा परिभ्रमन्तीत्यर्थः ।  
 वक्ष्यमाण-ज्ञान–श्रद्धाऽश्रद्धावस्तुति-निन्दाभ्यां श्रोतारम् अभिमुखी-कृत्य  
 यद् वक्तव्यं तज्-ज्ञानं विशिनष्टि—
-</details>
 </details>

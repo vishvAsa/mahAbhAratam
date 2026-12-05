@@ -5,73 +5,84 @@ title = "24 अहं हि"
 <details><summary>शङ्करः</summary>
 
 कस्मात् ते अविधि-पूर्वकं यजन्ते इत्युच्यते यस्मात् --,  
-॥9.24॥ -- **अहं हि सर्वय-ज्ञानां** श्रौतानां स्मार्तानां च सर्वेषां यज्ञानां देवतात्मत्वेन **भोक्ता च प्रभुर् एव च।**  
-मत्स्वामिको हि यज्ञः; अधियज्ञो ऽहमेवात्र (गीता 8।4) इति हि उक्तम्।  
-तथा **न तु माम् अभिजानन्ति तत्त्वेन** यथावत्।  
-**अतश् च** अविधि-पूर्वकम् इष्ट्वा  
-याग-फलात् **च्यवन्ति** प्रच्यवन्ते **ते**॥
-</details>
+॥9.24॥ -- **अहं हि सर्वय-ज्ञानां** श्रौतानां स्मार्तानां च सर्वेषां यज्ञानां देवतात्मत्वेन **भोक्ता च प्रभुर् एव च।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-कस्मात् ते अविधिपूर्वकं यजन्ते इत्युच्यते यस्मात् --,  
-॥9.24॥ -- **अहं हि सर्वयज्ञानां** श्रौतानां स्मार्तानां च सर्वेषां यज्ञानां देवतात्मत्वेन **भोक्ता च प्रभुर् एव च।**  
-मत्स्वामिको हि यज्ञः; अधियज्ञोऽहमेवात्र (गीता 8।4) इति हि उक्तम्।  
-तथा **न तु माम् अभिजानन्ति तत्त्वेन** यथावत्।  
-**अतश् च** अविधिपूर्वकम् इष्ट्वा  
-यागफलात् **च्यवन्ति** प्रच्यवन्ते **ते**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.24 As the Self of the deities (of the sacrifices), aham, I; hi,
-indeed; am the bhokta, enjoyer; ca eva, as also; the prabhuh, Lord;
-\[The Lord: 'I being the indwelling Ruler of all.'\] sarva-yajnanam, of
-all sacrifices enjoined by the Vedas and the Smrtis. A sacrifice is
-verily presided over by Me, for it has been said earlier, 'I Myself am
-the entity (called Visnu) that exists in the sacrifice in this body'
-(8.4). Tu, but; na abhi-jananti, they do not know; mam, Me as such;
-tattvena, in reality. And atah, therefore, by worshipping ignorantly;
-te, they; cyavanti, fall from the result of the sacrifice. \['Although
-they perform sacrifices with great diligence, still just because they do
-not know Me real nature and do not offer the fruits of their sacrifices
-to Me, they proceed to the worlds of the respective deities through the
-Southern Path (beginning with smoke; see 8.25). Then, after the
-exhaustion of the results of those sacrifices and the falling of the
-respective bodies (assumed in those worlds) they return to the human
-world for rembodiment.'-M.S. (See also 9.20-1.)\] The result of a
-sacrifice is inevitable even for those who worship ignorantly out of
-their devotion to other deities. How;
+9.24 As the Self of the deities (of the sacrifices), aham, I; hi, indeed; am the bhokta, enjoyer; ca eva, as also; the prabhuh, Lord; \[The Lord: 'I being the indwelling Ruler of all.'\] sarva-yajnanam, of all sacrifices enjoined by the Vedas and the Smrtis. A sacrifice is verily presided over by Me, for it has been said earlier, 'I Myself am the entity (called Visnu) that exists in the sacrifice in this body' (8.4).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.24॥ उनका पूजन करना अविधिपूर्वक कैसे है सो कहते हैं कि --, श्रौत और
-स्मार्त समस्त यज्ञोंका देवतारूपसे मैं ही भोक्ता हूँ और मैं ही स्वामी
-हूँ। मैं ही सब यज्ञोंका स्वामी हूँ यह बात अधियज्ञोऽहमेवात्र इस श्लोकमें
-भी कही गयी है। परंतु वे अज्ञानी इस प्रकार यथार्थ तत्त्वसे मुझे नहीं
-जानते। अतः अविधिपूर्वक पूजन करके वे यज्ञके असली फलसे गिर जाते हैं
-अर्थात् उनका पतन हो जाता है।
+॥9.24॥ उनका पूजन करना अविधिपूर्वक कैसे है सो कहते हैं कि --, श्रौत और स्मार्त समस्त यज्ञोंका देवतारूपसे मैं ही भोक्ता हूँ और मैं ही स्वामी हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.24॥ ननु वस्वादित्येन्द्रादि-ज्ञान-पूर्वकम् एव तद् भक्तास् तद् याजिनो
-भवन्तीति कथमविधि-पूर्वकं तेषां यजनम् इति शङ्कते -- **कस्माद् इति।**
-देवतान्तर-याजिनां यजनमविधि-पूर्वकमित्यत्र  
-हेत्वर्थत्वेन श्लोकम् उत्थापयति --
-**उच्यत इति।** सर्वेषां द्वि-विधानां यज्ञानां वस्वादि-देवतात्वेनाहम् एव
-भोक्ता स्वेनान्तर्यामि-रूपेण प्रभुश्चाहमेवेति प्रसिद्धम् एतद् इति हि शब्दः।
-प्रभुर् एव चेत्य्-उक्तं विवृणोति -- **मत्स्वामिको हीति।** तत्र
-पूर्वाध्याय-गत-वाक्यं प्रमाणयति -- **अधियज्ञोऽहमिति।** तथापि
-देवतान्तर-याजिनां यजनमविधि-पूर्वकम् इति कुतः सिद्धं तत्राह -- **तथेति।**
-ममैव यज्ञेषु भोक्तृत्वे प्रभुत्वे च सतीति यावत्।
-तयोर् भोक्तृ-प्रभ्वोर्भावस्तत्त्वं  
-तेन भोक्तृत्वेन प्रभुत्वेन च मां
-यथावद्यतो न जानन्त्यतो भोक्तृत्वादिना
-ममाज्ञानान् मय्य्-अनर्पित-कर्माणश् चयवन्ते कर्म-फलाद् इत्याह -- **अतश् चेति।**
+॥9.24॥
+
+</details>
+
+</details>
+
+  
+मत्स्वामिको हि यज्ञः; अधियज्ञो ऽहमेवात्र (गीता 8।4) इति हि उक्तम्।   
+तथा **न तु माम् अभिजानन्ति तत्त्वेन** यथावत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tu, but; na abhi-jananti, they do not know; mam, Me as such; tattvena, in reality.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मैं ही सब यज्ञोंका स्वामी हूँ यह बात अधियज्ञोऽहमेवात्र इस श्लोकमें भी कही गयी है। परंतु वे अज्ञानी इस प्रकार यथार्थ तत्त्वसे मुझे नहीं जानते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु वस्वादित्येन्द्रादि-ज्ञान-पूर्वकम् एव तद् भक्तास् तद् याजिनो भवन्तीति कथमविधि-पूर्वकं तेषां यजनम् इति शङ्कते -- **कस्माद् इति।** देवतान्तर-याजिनां यजनमविधि-पूर्वकमित्यत्र  
+हेत्वर्थत्वेन श्लोकम् उत्थापयति -- **उच्यत इति।** सर्वेषां द्वि-विधानां यज्ञानां वस्वादि-देवतात्वेनाहम् एव भोक्ता स्वेनान्तर्यामि-रूपेण प्रभुश्चाहमेवेति प्रसिद्धम् एतद् इति हि शब्दः। प्रभुर् एव चेत्य्-उक्तं विवृणोति -- **मत्स्वामिको हीति।** तत्र पूर्वाध्याय-गत-वाक्यं प्रमाणयति -- **अधियज्ञोऽहमिति।** तथापि देवतान्तर-याजिनां यजनमविधि-पूर्वकम् इति कुतः सिद्धं तत्राह -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+**अतश् च** अविधि-पूर्वकम् इष्ट्वा  
+याग-फलात् **च्यवन्ति** प्रच्यवन्ते **ते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And atah, therefore, by worshipping ignorantly; te, they; cyavanti, fall from the result of the sacrifice. \['Although they perform sacrifices with great diligence, still just because they do not know Me real nature and do not offer the fruits of their sacrifices to Me, they proceed to the worlds of the respective deities through the Southern Path (beginning with smoke; see 8.25). Then, after the exhaustion of the results of those sacrifices and the falling of the respective bodies (assumed in those worlds) they return to the human world for rembodiment.'-M.S. (See also 9.20-1.)\] The result of a sacrifice is inevitable even for those who worship ignorantly out of their devotion to other deities. How;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः अविधिपूर्वक पूजन करके वे यज्ञके असली फलसे गिर जाते हैं अर्थात् उनका पतन हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ममैव यज्ञेषु भोक्तृत्वे प्रभुत्वे च सतीति यावत्। तयोर् भोक्तृ-प्रभ्वोर्भावस्तत्त्वं  
+तेन भोक्तृत्वेन प्रभुत्वेन च मां यथावद्यतो न जानन्त्यतो भोक्तृत्वादिना ममाज्ञानान् मय्य्-अनर्पित-कर्माणश् चयवन्ते कर्म-फलाद् इत्याह -- **अतश् चेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -168,5 +179,4 @@ I am indeed the Enjoyer, as also the Lord, of all sacrifices; but they do not kn
 तद् भोग-क्षये पुनर्-आवर्तन्त इत्य् अर्थः ।  
 त्वद्-भिन्न-देवता-याजिनां त्वद्-भाव-वैकल्येन त्वत्तः कर्म-फलाद् अपि च्युति-दर्शनाद् अन्य-देवता-यजनम्  
 अकिंचित्करमित्याशङ्क्य मद्-रूपावस्थान-लक्षण-मोक्षाभावे ऽप्यनित्य-कर्म-फलस्यावश्यंभावात् नाकिंचित्करतेत्याह—
-</details>
 </details>

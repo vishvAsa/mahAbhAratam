@@ -5,49 +5,51 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 <details><summary>शङ्करः</summary>
 
 ॥5.10॥ **ब्रह्मणि** ईश्वरे **आधाय** निक्षिप्य तदर्थं कर्म करोमि इति भृत्य इव स्वाम्य्-अर्थं सर्वाणि **कर्माणि** मोक्षे ऽपि फले **सङ्गं त्यक्त्वा  
-करोति यः** सर्व-कर्माणि **लिप्यते न स पापेन** न संबध्यते **पद्म-पत्रम् इव अम्भसा** उदकेन।  
-केवलं सत्त्व-शुद्धि-मात्रम् एव फलं तस्य कर्मणः स्यात्॥  
-यस्मात्
-</details>
+करोति यः** सर्व-कर्माणि **लिप्यते न स पापेन** न संबध्यते **पद्म-पत्रम् इव अम्भसा** उदकेन।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.10॥ **ब्रह्मणि** ईश्वरे **आधाय** निक्षिप्य तदर्थं कर्म करोमि इति भृत्य इव स्वाम्यर्थं सर्वाणि **कर्माणि** मोक्षेऽपि फले **सङ्गं त्यक्त्वा करोति यः** सर्वकर्माणि **लिप्यते न स पापेन** न संबध्यते **पद्मपत्रमिव अम्भसा** उदकेन। केवलं सत्त्वशुद्धिमात्रमेव फलं तस्य कर्मणः स्यात्॥ यस्मात्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.10 On the other hand, again, one who is ignorant of the Truth and is
-engaged in Karma-yoga, yah, who; karoti, acts; adhaya, by dedicating, by
-surrendering; all karmani, actions; brahmani, to Brahman, to God; with
-the idea, 'I am working for Him, as a servant does everything for his
-master', and tyaktva, by renouncing; sangam, attachment, even with
-regard to teh resulting Liberation; sah, he; na lipyate, does not get
-polluted, is not affected; papena, by sin; iva, just as; padma-patram, a
-lotus leaf; is not ambhasa, by water. The only result that will
-certainly accrue from such action will be the purification of the heart.
+5.10 On the other hand, again, one who is ignorant of the Truth and is engaged in Karma-yoga, yah, who; karoti, acts; adhaya, by dedicating, by surrendering; all karmani, actions; brahmani, to Brahman, to God; with the idea, 'I am working for Him, as a servant does everything for his master', and tyaktva, by renouncing; sangam, attachment, even with regard to teh resulting Liberation; sah, he; na lipyate, does not get polluted, is not affected; papena, by sin; iva, just as; padma-patram, a lotus leaf; is not ambhasa, by water.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.10॥ परंतु जो तत्त्वज्ञानी नहीं है और कर्मयोगमें लगा हुआ है ( यानी )
-जो स्वामीके लिये कर्म करनेवाले नौकरकी भाँति मैं ईश्वरके लिये करता हूँ इस
-भावसे सब कर्मोंको ईश्वरमें अर्पण करके यहाँतक कि मोक्षरूप फलकी भी आसक्ति
-छोड़कर कर्म करता है। वह जैसे कमलका पत्ता जलमें रहकर भी उससे लिप्त नहीं
-होता वैसे ही पापोंसे लिप्त नहीं होता।
+॥5.10॥ परंतु जो तत्त्वज्ञानी नहीं है और कर्मयोगमें लगा हुआ है ( यानी ) जो स्वामीके लिये कर्म करनेवाले नौकरकी भाँति मैं ईश्वरके लिये करता हूँ इस भावसे सब कर्मोंको ईश्वरमें अर्पण करके यहाँतक कि मोक्षरूप फलकी भी आसक्ति छोड़कर कर्म करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.10॥ तर्हि विद्वानिवाविद्वान् अपि कर्मणि न प्रवर्तेत
-पापोपहति-संभवाद् इत्याशङ्क्याह **यस्त्विति।** यथा भृत्यः स्वाम्य्-अर्थं
-कर्माणि करोति न स्व-फलम् अपेक्षते  
-तथैव यो विद्वान् मोक्षे ऽपि सङ्गं त्यक्त्वा
-भगवद्-अर्थम् एव सर्वाणि कर्माणि करोति न स स्व-कर्मणा बध्यते।  
-नहि
-पद्म-पत्रमम्भसा संबध्यते तद्वद् इत्यर्थः।
+॥5.10॥ तर्हि विद्वानिवाविद्वान् अपि कर्मणि न प्रवर्तेत पापोपहति-संभवाद् इत्याशङ्क्याह **यस्त्विति।** यथा भृत्यः स्वाम्य्-अर्थं कर्माणि करोति न स्व-फलम् अपेक्षते  
+तथैव यो विद्वान् मोक्षे ऽपि सङ्गं त्यक्त्वा भगवद्-अर्थम् एव सर्वाणि कर्माणि करोति न स स्व-कर्मणा बध्यते। नहि पद्म-पत्रमम्भसा संबध्यते तद्वद् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+केवलं सत्त्व-शुद्धि-मात्रम् एव फलं तस्य कर्मणः स्यात्॥   
+यस्मात्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The only result that will certainly accrue from such action will be the purification of the heart.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह जैसे कमलका पत्ता जलमें रहकर भी उससे लिप्त नहीं होता वैसे ही पापोंसे लिप्त नहीं होता।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -151,5 +153,4 @@ He who does actions, offering them to Brahman, abandoning attachment, is not tai
 पुण्य-पाप-तन्-मिश्र-कर्मणा ज्ञानीव न लिप्यते ।  
 मत्-प्रसाद-लब्ध-ज्ञानतो निर्लेपो भवतीत्यर्थः ।  
 निष्काम् अकर्मानुष्ठातुः कर्म-बन्धनाभावे शिष्टाचारं प्रमाणयति-
-</details>
 </details>

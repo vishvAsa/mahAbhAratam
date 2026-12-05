@@ -4,45 +4,44 @@ title = "09 सत्त्वं सुखे"
 
 <details><summary>शङ्करः</summary>
 
-॥14.9॥ --,**सत्त्वं सुखे सञ्जयति** संश्लेषयति; **रजः कर्मणि** हे **भारत** सञ्जयति इति अनुवर्तते।  
-**ज्ञानं** सत्त्व-कृतं विवेकम् **आवृत्य** आच्छाद्य **तु तमः** स्वेन आवरणात्मना **प्रमादे सञ्जयति** उत प्रमादः नाम प्राप्त-कर्तव्याकरणम्॥  
-उक्तं कार्यं कदा कुर्वन्ति गुणा इति उच्यते --,
-</details>
+॥14.9॥ --,**सत्त्वं सुखे सञ्जयति** संश्लेषयति; **रजः कर्मणि** हे **भारत** सञ्जयति इति अनुवर्तते।   
+**ज्ञानं** सत्त्व-कृतं विवेकम् **आवृत्य** आच्छाद्य **तु तमः** स्वेन आवरणात्मना **प्रमादे सञ्जयति** उत प्रमादः नाम प्राप्त-कर्तव्याकरणम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.9॥ --,**सत्त्वं सुखे सञ्जयति** संश्लेषयति; **रजः कर्मणि** हे **भारत** सञ्जयति इति अनुवर्तते। **ज्ञानं** सत्त्वकृतं विवेकम् **आवृत्य** आच्छाद्य **तु तमः** स्वेन आवरणात्मना **प्रमादे सञ्जयति** उत प्रमादः नाम प्राप्तकर्तव्याकरणम्॥ उक्तं कार्यं कदा कुर्वन्ति गुणा इति उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.9 O scion of the Bharata dynasty, sattva, sanjayati, attaches one;
-sukhe, to happiness; rajas (-attaches is understood-) karmani, to
-action; tu, while; tamas, avrtya, covering up, veiling; jnanam,
-knowledge, the discrimination produced by sattva; sanjayati, leads
-pramade, to inadvertence; uta, also. Pramada means non-performance of a
-duty on hand. When do the alities produce the effects stated above; That
-is being answered:
+14.9 O scion of the Bharata dynasty, sattva, sanjayati, attaches one; sukhe, to happiness; rajas (-attaches is understood-) karmani, to action; tu, while; tamas, avrtya, covering up, veiling; jnanam, knowledge, the discrimination produced by sattva; sanjayati, leads pramade, to inadvertence; uta, also. Pramada means non-performance of a duty on hand.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.9॥ फिर भी उन गुणोंका व्यापार संक्षेपसे बतलाया जाता है --, हे भारत
-सत्त्वगुण सुखमें नियुक्त करता है और रजोगुण कर्मोंमें नियुक्त किया करता
-है तथा तमोगुण; सत्त्वगुणसे उत्पन्न हुए विवेकज्ञानको; अपने आवरणात्मक
-स्वभावसे आच्छादित करके फिर प्रमादमें नियुक्त किया करता है। प्राप्त
-कर्तव्यको न करनेका नाम प्रमाद है।
+॥14.9॥ फिर भी उन गुणोंका व्यापार संक्षेपसे बतलाया जाता है --, हे भारत सत्त्वगुण सुखमें नियुक्त करता है और रजोगुण कर्मोंमें नियुक्त किया करता है तथा तमोगुण; सत्त्वगुणसे उत्पन्न हुए विवेकज्ञानको; अपने आवरणात्मक स्वभावसे आच्छादित करके फिर प्रमादमें नियुक्त किया करता है। प्राप्त कर्तव्यको न करनेका नाम प्रमाद है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.9॥ उक्तानां मध्ये कस्मिन्कार्ये कस्य गुणस्योत्कर्षस्तत्राह --
-**पुनरिति।** सुखे साध्ये विषये समुत्कृष्यते सत्त्वमित्याह --
-**सत्त्वमिति।** संजयतीत्यस्यार्थमाह -- **संश्लेषयतीति।** कर्मणि साध्ये
-रजः समुत्कृष्यत इत्याह -- **रज इति।** प्रमादे प्राधान्यं तमसो दर्शयति --
-**ज्ञानमिति।**
+॥14.9॥ उक्तानां मध्ये कस्मिन्कार्ये कस्य गुणस्योत्कर्षस्तत्राह -- **पुनरिति।** सुखे साध्ये विषये समुत्कृष्यते सत्त्वमित्याह -- **सत्त्वमिति।** संजयतीत्यस्यार्थमाह -- **संश्लेषयतीति।** कर्मणि साध्ये रजः समुत्कृष्यत इत्याह -- **रज इति।** प्रमादे प्राधान्यं तमसो दर्शयति -- **ज्ञानमिति।**
+
+</details>
+
+</details>
+
+  
+उक्तं कार्यं कदा कुर्वन्ति गुणा इति उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When do the alities produce the effects stated above; That is being answered:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -140,5 +139,4 @@ Sattva attaches to happiness, Rajas to action, O Bhârata, while Tamas, enshroud
 निरावृत-ज्ञानं संपन्नम् अपि आवृणोति जामिताऽऽदावपि नियोजयतीत्यर्थः ।  
 सत्त्वादय इतरेतर-तिरोधान-क्रमेण वा युगपद्बोत्कृष्यन्त इत्य् आशङ्क्य  
 सत्त्वादीनामितरेतराभिभवार्थं क्रमपक्षावष्टम्भैनोत्तरमाह—
-</details>
 </details>

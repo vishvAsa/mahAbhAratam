@@ -4,60 +4,84 @@ title = "25 शनैः शनैरुपरमेद्"
 
 <details><summary>शङ्करः</summary>
 
-॥6.25॥ **शनैः शनैः** न सहसा **उपरमेत्** उपरतिं कुर्यात्।  
-कया **बुद्ध्या।** किं-विशिष्टया **धृति-गृहीतया** धृत्या  
-धैर्येण गृहीतया धृति-गृहीतया धैर्येण युक्तया इत्य् अर्थः।  
-**आत्म-संस्थम्** आत्मनि संस्थितम् आत्मैव सर्वं न ततो ऽन्यत् किञ्चिद् अस्ति  
-इत्य्-एवम् आत्म-संस्थं **मनः कृत्वा न किञ्चिद् अपि चिन्तयेत्।** एष योगस्य परमो विधिः॥  
-तत्र एवम् आत्म-संस्थं मनः कर्तुं प्रवृत्तो योगी
-</details>
+॥6.25॥ **शनैः शनैः** न सहसा **उपरमेत्** उपरतिं कुर्यात्।   
+कया **बुद्ध्या।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.25॥ **शनैः शनैः** न सहसा **उपरमेत्** उपरतिं कुर्यात्। कया **बुद्ध्या।** किंविशिष्टया **धृतिगृहीतया** धृत्या धैर्येण गृहीतया धृतिगृहीतया धैर्येण युक्तया इत्यर्थः। **आत्मसंस्थम्** आत्मनि संस्थितम् आत्मैव सर्वं न ततोऽन्यत् किञ्चिदस्ति इत्येवमात्मसंस्थं **मनः कृत्वा न किञ्चिदपि चिन्तयेत्।** एष योगस्य परमो विधिः॥ तत्र एवमात्मसंस्थं मनः कर्तुं प्रवृत्तो योगी
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.25 Tyaktva, by eschewing; asesatah, totally, without a trace; sarvan,
-all; the kamam, desires; sankalpa-prabhavan, which arise from thoughts;
-and further, viniyamya, restraining; manasa eva, with the mind itself,
-with the mind endued with discrimination; indriya-gramam, all the
-organs; samantatah, from every side; uparamet, one should withdraw,
-abstain; sanaih sanaih, gradually, not suddenly;-with what;-buddhya,
-with the intellect;- possessed of what distinction;-dhrti-grhitaya,
-endowed with steadiness, i.e. with fortitude. Krtva, making manah, the
-mind; atma-samstham, fixed in the Self, with the idea, 'The Self alone
-is all; there is nothing apart from It'-thus fixing the mind on the
-Self; na cintayet, one should not think of; kincit api, anything
-whatsoever. Thisis the highest instruction about Yoga.
+6.25 Tyaktva, by eschewing; asesatah, totally, without a trace; sarvan, all; the kamam, desires; sankalpa-prabhavan, which arise from thoughts; and further, viniyamya, restraining; manasa eva, with the mind itself, with the mind endued with discrimination; indriya-gramam, all the organs; samantatah, from every side; uparamet, one should withdraw, abstain; sanaih sanaih, gradually, not suddenly;-with what;-buddhya, with the intellect;- possessed of what distinction;-dhrti-grhitaya, endowed with steadiness, i.e. with fortitude.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.25॥ शनैःशनैः अर्थात् सहसा नहीं क्रमक्रमसे उपरतिको प्राप्त करे। किसके
-द्वारा बुद्धिद्वारा। कैसी बुद्धिद्वारा धैर्यसे धारण की हुई अर्थात्
-धैर्ययुक्त बुद्धिद्वारा। तथा मनको आत्मामें स्थित करके अर्थात् यह सब कुछ
-आत्मा ही है उससे अतिरिक्त अन्य कुछ भी नहीं है इस प्रकार मनको आत्मामें
-अचल करके अन्य किसी वस्तुका भी चिन्तन न करे। यह योगकी परम श्रेष्ठ विधि
-है।
+॥6.25॥ शनैःशनैः अर्थात् सहसा नहीं क्रमक्रमसे उपरतिको प्राप्त करे।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.25॥ कामत्याग-द्वारेणेन्द्रियाणि प्रत्याहृत्य किं कुर्याद् इति शङ्कितारं
-प्रत्याह **शनैः शनैर् इति।** सहसाविषयेभ्यः सकाशाद् उपरमे मनसो न स्वास्थ्यं
-संभवतीत्यभिप्रेत्याह **न सहसेति।** तत्र साधनं धैर्य-युक्ता बुद्धिर् इत्याह
-**कयेत्यादिना।** भूम्यादीर् अव्याकृत-पर्यन्ताः  
-प्रकृतीर् अष्ट पूर्व-पूर्वत्र
-धारणं कृत्वोत्तरोत्तर-क्रमेण प्रविलापयेद् इति भावः।  
-अव्यक्तमात्मनि
-प्रविलाप्यात्म-मात्र-निष्ठं मनो विधाय चिन्तयितव्याभावादतिस्वस्थो
-भवेद् इत्य् आह **आत्मेति।** तत्र संस्थितिम् एव मनसो विवृणोति **आत्मैवेति।**
-योग-विधिम् उपक्रम्य किम् इदमुक्तमित्याशङ्क्याह **एष इति।** यन्-मनसो
-नैश्चल्यम् इति शेषः।
+॥6.25॥ कामत्याग-द्वारेणेन्द्रियाणि प्रत्याहृत्य किं कुर्याद् इति शङ्कितारं प्रत्याह **शनैः शनैर् इति।** सहसाविषयेभ्यः सकाशाद् उपरमे मनसो न स्वास्थ्यं संभवतीत्यभिप्रेत्याह **न सहसेति।**
+
+</details>
+
+</details>
+
+किं-विशिष्टया **धृति-गृहीतया** धृत्या  
+धैर्येण गृहीतया धृति-गृहीतया धैर्येण युक्तया इत्य् अर्थः।   
+**आत्म-संस्थम्** आत्मनि संस्थितम् आत्मैव सर्वं न ततो ऽन्यत् किञ्चिद् अस्ति  
+इत्य्-एवम् आत्म-संस्थं **मनः कृत्वा न किञ्चिद् अपि चिन्तयेत्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Krtva, making manah, the mind; atma-samstham, fixed in the Self, with the idea, 'The Self alone is all; there is nothing apart from It'-thus fixing the mind on the Self; na cintayet, one should not think of; kincit api, anything whatsoever.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किसके द्वारा बुद्धिद्वारा। कैसी बुद्धिद्वारा धैर्यसे धारण की हुई अर्थात् धैर्ययुक्त बुद्धिद्वारा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र साधनं धैर्य-युक्ता बुद्धिर् इत्याह **कयेत्यादिना।** भूम्यादीर् अव्याकृत-पर्यन्ताः  
+प्रकृतीर् अष्ट पूर्व-पूर्वत्र धारणं कृत्वोत्तरोत्तर-क्रमेण प्रविलापयेद् इति भावः। अव्यक्तमात्मनि प्रविलाप्यात्म-मात्र-निष्ठं मनो विधाय चिन्तयितव्याभावादतिस्वस्थो भवेद् इत्य् आह **आत्मेति।**
+
+</details>
+
+</details>
+
+एष योगस्य परमो विधिः॥   
+तत्र एवम् आत्म-संस्थं मनः कर्तुं प्रवृत्तो योगी
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thisis the highest instruction about Yoga.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा मनको आत्मामें स्थित करके अर्थात् यह सब कुछ आत्मा ही है उससे अतिरिक्त अन्य कुछ भी नहीं है इस प्रकार मनको आत्मामें अचल करके अन्य किसी वस्तुका भी चिन्तन न करे। यह योगकी परम श्रेष्ठ विधि है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र संस्थितिम् एव मनसो विवृणोति **आत्मैवेति।** योग-विधिम् उपक्रम्य किम् इदमुक्तमित्याशङ्क्याह **एष इति।** यन्-मनसो नैश्चल्यम् इति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -322,5 +346,4 @@ Little by little let him withdraw, by reason (buddhi) held in firmness; keeping 
 प्रत्यग्-अभिन्न-ब्रह्मातिरेकेण न किंचिद् वस्तु-जातं चिन्तयेत्, ततः परं चिन्तनीयस्य मृग्यत्वादित्यर्थः ।  
 ‘ परं ब्रह्माहमस्मीति स्मरणस्य मनो न हि’ इत्यादि-श्रुतेः ।  
 एवं ब्रह्मात्मभावेन तूष्णींभावापन्नमन्तःकरणं गुण-त्रय-विजृम्भित-विषय-तृष्णया बहिर्निर्गतं चेत् पुनः किं कर्तव्यम् इति तत्राह —
-</details>
 </details>

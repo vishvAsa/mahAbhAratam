@@ -7,47 +7,29 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 ॥6.27॥ **प्रशान्त-मनसं** प्रकर्षेण शान्तं मनः यस्य सः प्रशान्त-मनाः तं प्रशान्त-मनसं **हि एनं योगिनं सुखम् उत्तमं** निरतिशयम् **उपैति** उपगच्छति **  
 शान्तरजसं** प्रक्षीण-मोहादि-क्लेश-रजसमित्य् अर्थः **  
 ब्रह्म-भूतं** जीवन्मुक्तम् ब्रह्मैव सर्वम् इत्य्-एवं निश्चयवन्तं ब्रह्म-भूतम् **अकल्मषं** धर्माधर्मादि-वर्जितम्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.27॥ **प्रशान्तमनसं** प्रकर्षेण शान्तं मनः यस्य सः प्रशान्तमनाः तं प्रशान्तमनसं **हि एनं योगिनं सुखम् उत्तमं** निरतिशयम् **उपैति** उपगच्छति **शान्तरजसं** प्रक्षीणमोहादिक्लेशरजसमित्यर्थः **ब्रह्मभूतं** जीवन्मुक्तम् ब्रह्मैव सर्वम् इत्येवं निश्चयवन्तं ब्रह्मभूतम् **अकल्मषं** धर्माधर्मादिवर्जितम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.27 Uttamam, supreme, unsurpassable; sukham, Blisss; upaiti, comes; hi
-enam yoginam, to this yogi alone; prasanta-manasam, whose mind has
-become perfectly tranil; santa-rejasam, whose (ality of) rajas has been
-eliminated, i.e. whose rajas, viz defects such as delusion etc. \['The
-five klesas, pain-bearing obstructions, are: ignorance, egoism,
-attachment, aversion, and clinging to life' (P.Y.Su.2.3).\] have been
-destroyed; brahma-bhutam, who has become identified with Brahman, who is
-free even while living, who has got the certitude that Bramhman is all;
-and akalmasam, who is taintless, free from vice etc.
+6.27 Uttamam, supreme, unsurpassable; sukham, Blisss; upaiti, comes; hi enam yoginam, to this yogi alone; prasanta-manasam, whose mind has become perfectly tranil; santa-rejasam, whose (ality of) rajas has been eliminated, i.e. whose rajas, viz defects such as delusion etc. \['The five klesas, pain-bearing obstructions, are: ignorance, egoism, attachment, aversion, and clinging to life' (P.Y.Su.2.3).\] have been destroyed; brahma-bhutam, who has become identified with Brahman, who is free even while living, who has got the certitude that Bramhman is all; and akalmasam, who is taintless, free from vice etc.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.27॥ क्योंकि जिसका मन भलीभाँति शान्त है जिसका रजोगुण शान्त हो गया है
-अर्थात् जिसका मोहादि क्लेशरूप रजोगुण अच्छी प्रकार क्षीण हो चुका है जो
-ब्रह्मरूप जीवन्मुक्त अर्थात् यह सब कुछ ब्रह्म ही है ऐसे निश्चयवाला है
-एवं जो अधर्मादि दोषोंसे रहित है उस योगीको निरतिशय उत्तम सुख प्राप्तहोता
-है।
+॥6.27॥ क्योंकि जिसका मन भलीभाँति शान्त है जिसका रजोगुण शान्त हो गया है अर्थात् जिसका मोहादि क्लेशरूप रजोगुण अच्छी प्रकार क्षीण हो चुका है जो ब्रह्मरूप जीवन्मुक्त अर्थात् यह सब कुछ ब्रह्म ही है ऐसे निश्चयवाला है एवं जो अधर्मादि दोषोंसे रहित है उस योगीको निरतिशय उत्तम सुख प्राप्तहोता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.27॥ मनस् तद् वृत्त्योर् अभावे स्व-रूप–भूत-सुखाविर्भावस्य स्वापादौ प्रसिद्धिं
-द्योतयितुं हि शब्दः।  
-मोहादि-क्लेश-प्रतिबन्धाद्योगिनि
-यथोक्त-सुखा-प्राप्तिम् आशङ्क्य मनो-विलयम् उपेत्य परिहरति **शान्तेति।**
-तस्यास्मद्-आदि-विलक्षणत्वम् आह **ब्रह्म-भूतम् इति।** अस्मद्-आदेर् अपि स्वतो
-ब्रह्म-भूतत्वेन तुल्यं जीवन्मुक्तत्वमित्याशङ्क्याह **ब्रह्मैवेति।**
-धर्माधर्म-प्रतिबन्धाद-युक्ता यथोक्त-सुख-प्राप्तिर् इत्य् आशङ्क्योक्तम्
-**अकल्मषम् इति।**
+॥6.27॥ मनस् तद् वृत्त्योर् अभावे स्व-रूप–भूत-सुखाविर्भावस्य स्वापादौ प्रसिद्धिं द्योतयितुं हि शब्दः। मोहादि-क्लेश-प्रतिबन्धाद्योगिनि यथोक्त-सुखा-प्राप्तिम् आशङ्क्य मनो-विलयम् उपेत्य परिहरति **शान्तेति।** तस्यास्मद्-आदि-विलक्षणत्वम् आह **ब्रह्म-भूतम् इति।** अस्मद्-आदेर् अपि स्वतो ब्रह्म-भूतत्वेन तुल्यं जीवन्मुक्तत्वमित्याशङ्क्याह **ब्रह्मैवेति।** धर्माधर्म-प्रतिबन्धाद-युक्ता यथोक्त-सुख-प्राप्तिर् इत्य् आशङ्क्योक्तम् **अकल्मषम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -216,5 +198,4 @@ Supreme Bliss verily comes to this Yogin, whose mind is quite tranquil, whose pa
 प्रत्यगभिन्न-ब्रह्म-ज्ञान–खड्गतः काम-संकल्पादिमस्त-कच्छेदेन शान्तं मनः यस्य तं प्रशान्त-मनसम् एवम् उक्त-विशेषण-विशिष्टं योगिनं ब्रह्म-सुखम् उपैति ।  
 हि शब्दात् ब्रह्म-सुखाविर्भाव-प्रतिबन्धाभावो द्योत्यते ।  
 योगिनं ब्रह्मात्म-सुखमुपैतीति यद् उक्तं तद् एव स्पष्टयति—
-</details>
 </details>

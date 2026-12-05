@@ -4,64 +4,108 @@ title = "15 मामुपेत्य पुनर्जन्म"
 
 <details><summary>शङ्करः</summary>
 
-॥8.15॥ --,**माम् उपेत्य** माम् ईश्वरम् उपेत्य मद्-भावमापद्य **पुनर् जन्म** पुनरुत्पत्तिं नाप्नुवन्ति न प्राप्नुवन्ति।  
-किं विशिष्टं पुनर् जन्म न प्राप्नुवन्ति  
-इति तद् विशेषणम् आह -- **दुःखालयं** दुःखानाम् आध्यात्मिकादीनां आलयम् आश्रयम् आलीयन्ते यस्मिन् दुःखानि इति दुःखालयं जन्म।  
-न केवलं दुःखालयम् **अशाश्वतम्** अनवस्थित-स्वरूपं च।  
-**नाप्नुवन्ति** ईदृशं पुनर् जन्म **महात्मानः** यतयः **संसिद्धिं** मोक्षाख्यां **परमां** प्रकृष्टां **गताः** प्राप्ताः।  
-ये पुनः मां न प्राप्नुवन्ति ते पुनः आवर्तन्ते॥  
-किं पुनः त्वत्तः अन्यत् प्राप्ताः पुनर्-आवर्तन्ते इति उच्यते
---,
-</details>
+॥8.15॥ --,**माम् उपेत्य** माम् ईश्वरम् उपेत्य मद्-भावमापद्य **पुनर् जन्म** पुनरुत्पत्तिं नाप्नुवन्ति न प्राप्नुवन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.15॥ --,**माम् उपेत्य** माम् ईश्वरम् उपेत्य मद्भावमापद्य **पुनर्जन्म** पुनरुत्पत्तिं नाप्नुवन्ति न प्राप्नुवन्ति। किं विशिष्टं पुनर्जन्म न प्राप्नुवन्ति इति तद्विशेषणमाह -- **दुःखालयं** दुःखानाम् आध्यात्मिकादीनां आलयम् आश्रयम् आलीयन्ते यस्मिन् दुःखानि इति दुःखालयं जन्म। न केवलं दुःखालयम् **अशाश्वतम्** अनवस्थितस्वरूपं च। **नाप्नुवन्ति** ईदृशं पुनर्जन्म **महात्मानः** यतयः **संसिद्धिं** मोक्षाख्यां **परमां** प्रकृष्टां **गताः** प्राप्ताः। ये पुनः मां न प्राप्नुवन्ति ते पुनः आवर्तन्ते॥ किं पुनः त्वत्तः अन्यत् प्राप्ताः पुनरावर्तन्ते इति उच्यते
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.15 Upetya mam, as a result of reaching Me who am God-as a result of
-realizing My nature; mahatmanah, the exalted ones, the monks; gatah, who
-have attained; the paramam, highest; samsiddhim, perfection, called
-Liberation; na, do not; apnuvanti, get; this kind of punarjanama, rirth.
-As to what kind of rirth they do not get, the Lord states its
-characteristics-duhkhalayam, which is an abode of sorrows, a resort of
-physical and other sorrows, i.e. a birth to which sorrows adhere. It is
-not merely an abode of sorrows, but also asavatam, impermanent, having
-no fixity of nature. On the other hand, those who do not reach Me, they
-come again. Again, 'Is it that those who attain someone other than You
-return;' This is being answered:
+8.15 Upetya mam, as a result of reaching Me who am God-as a result of realizing My nature; mahatmanah, the exalted ones, the monks; gatah, who have attained; the paramam, highest; samsiddhim, perfection, called Liberation; na, do not; apnuvanti, get; this kind of punarjanama, rirth.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.15॥ आपके सुलभ हो जानेसे क्या होगा इसपर कहते हैं कि मेरी सुलभ
-प्राप्तिसे जो होता है वह सुन --, मुझ ईश्वरको पाकर अर्थात् मेरे भावको
-प्राप्त करके फिर ( वे महापुरुष ) पुनर्जन्मको नहीं पाते। किस प्रकारके
-पुनर्जन्मको नहीं पाते यह स्पष्ट करनेके लिये उसके विशेषण बतलाते हैं --
-आध्यात्मिक आदि तीनों प्रकारके दुःखोंका जो स्थान -- आधार है अर्थात् समस्त
-दुःख जिसमें रहते हैं केवल दुःखोंका स्थान ही नहीं जो अशाश्वत भी है
-अर्थात् जिसका स्वरूप स्थिर नहीं है ऐसे पुनर्जन्मको मोक्षरूप परम श्रेष्ठ
-सिद्धिको प्राप्त हुए महात्मा -- संन्यासीगण नहीं पाते। परंतु जो मुझे
-प्राप्त नहीं होते वे फिर संसारमें आते हैं।
+॥8.15॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.15॥ किं त्वां प्राप्तास् त्वय्येवावतिष्ठन्ते किं वा पुनर्-आवर्तन्ते
-चन्द्र-लोकादिवेति संदेहात् पृच्छति -- **तवेति।** तत्रोत्तर-श्लोकेन निश्चयं
-दर्शयति -- **उच्यत इति।** ईश्वरोपगमनं न सामीप्य-मात्रम् इति व्याचष्टे --
-**मद्-भावम् इति।** पुनर्जन्मनो ऽनिष्टत्वं प्रश्नद्वारा स्पष्टयति --
-**किम् इत्य्-आदिना।** महात्मत्वं
-प्रकृष्ट-सत्त्व-वैशिष्ट्यम्।  
-,यतयस्तस्मिन्नेवेश्वरे समुत्पन्न-सम्यग्-दर्शिनो
-भूत्वेति शेषः।  
-भगवन्तमुपगतानाम् अपुनर्-आवृत्तौ ततो विमुखानाम् अनुपजात-सम्यग्-धियां
-पुनर्-आवृत्तिर् अर्थसिद्धेत्याह -- **ये पुनर् इति।**
+॥8.15॥
+
+</details>
+
+</details>
+
+  
+किं विशिष्टं पुनर् जन्म न प्राप्नुवन्ति  
+इति तद् विशेषणम् आह -- **दुःखालयं** दुःखानाम् आध्यात्मिकादीनां आलयम् आश्रयम् आलीयन्ते यस्मिन् दुःखानि इति दुःखालयं जन्म।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As to what kind of rirth they do not get, the Lord states its characteristics-duhkhalayam, which is an abode of sorrows, a resort of physical and other sorrows, i.e. a birth to which sorrows adhere. It is not merely an abode of sorrows, but also asavatam, impermanent, having no fixity of nature.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आपके सुलभ हो जानेसे क्या होगा इसपर कहते हैं कि मेरी सुलभ प्राप्तिसे जो होता है वह सुन --, मुझ ईश्वरको पाकर अर्थात् मेरे भावको प्राप्त करके फिर ( वे महापुरुष ) पुनर्जन्मको नहीं पाते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किं त्वां प्राप्तास् त्वय्येवावतिष्ठन्ते किं वा पुनर्-आवर्तन्ते चन्द्र-लोकादिवेति संदेहात् पृच्छति -- **तवेति।** तत्रोत्तर-श्लोकेन निश्चयं दर्शयति -- **उच्यत इति।** ईश्वरोपगमनं न सामीप्य-मात्रम् इति व्याचष्टे -- **मद्-भावम् इति।**
+
+</details>
+
+</details>
+
+  
+न केवलं दुःखालयम् **अशाश्वतम्** अनवस्थित-स्वरूपं च।   
+**नाप्नुवन्ति** ईदृशं पुनर् जन्म **महात्मानः** यतयः **संसिद्धिं** मोक्षाख्यां **परमां** प्रकृष्टां **गताः** प्राप्ताः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+On the other hand, those who do not reach Me, they come again.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किस प्रकारके पुनर्जन्मको नहीं पाते यह स्पष्ट करनेके लिये उसके विशेषण बतलाते हैं -- आध्यात्मिक आदि तीनों प्रकारके दुःखोंका जो स्थान -- आधार है अर्थात् समस्त दुःख जिसमें रहते हैं केवल दुःखोंका स्थान ही नहीं जो अशाश्वत भी है अर्थात् जिसका स्वरूप स्थिर नहीं है ऐसे पुनर्जन्मको मोक्षरूप परम श्रेष्ठ सिद्धिको प्राप्त हुए महात्मा -- संन्यासीगण नहीं पाते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुनर्जन्मनो ऽनिष्टत्वं प्रश्नद्वारा स्पष्टयति -- **किम् इत्य्-आदिना।** महात्मत्वं प्रकृष्ट-सत्त्व-वैशिष्ट्यम्।
+
+</details>
+
+</details>
+
+  
+ये पुनः मां न प्राप्नुवन्ति ते पुनः आवर्तन्ते॥   
+किं पुनः त्वत्तः अन्यत् प्राप्ताः पुनर्-आवर्तन्ते इति उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, 'Is it that those who attain someone other than You return;' This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो मुझे प्राप्त नहीं होते वे फिर संसारमें आते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+,यतयस्तस्मिन्नेवेश्वरे समुत्पन्न-सम्यग्-दर्शिनो भूत्वेति शेषः। भगवन्तमुपगतानाम् अपुनर्-आवृत्तौ ततो विमुखानाम् अनुपजात-सम्यग्-धियां पुनर्-आवृत्तिर् अर्थसिद्धेत्याह -- **ये पुनर् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -210,5 +254,4 @@ return;' This is being answered:
 <details><summary>Mahadeva Sastri</summary>
 
 Having attained to Me, they do not again attain birth, which is the seat of pain and is not eternal, they having reached highest perfection.
-</details>
 </details>

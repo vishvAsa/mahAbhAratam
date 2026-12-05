@@ -8,40 +8,29 @@ title = "23 नियतं"
 द्वेष-प्रयुक्तेन च कृतं रागद्वेषतः-कृतम्; तद् विपरीतम् अरागद्वेषतः-कृतम्; **अफल-प्रेप्सुना** फलं प्रेप्सतीति फल-प्रेप्सुः फल-तृष्णः  
 तद् विपरीतेन अफल-प्रेप्सुना कर्त्रा कृतं **कर्म  
 यत्; तत् सात्त्विकम् उच्यते**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.23॥ --,**नियतं** नित्यं **सङ्गरहितम्** आसक्तिवर्जितम् **अरागद्वेषतःकृतं** रागप्रयुक्तेन द्वेषप्रयुक्तेन च कृतं रागद्वेषतःकृतम्; तद्विपरीतम् अरागद्वेषतःकृतम्; **अफलप्रेप्सुना** फलं प्रेप्सतीति फलप्रेप्सुः फलतृष्णः तद्विपरीतेन अफलप्रेप्सुना कर्त्रा कृतं **कर्म यत्; तत् सात्त्विकम् उच्यते**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.23 Niyatam, the daily obligatory; karma, action; yat, which; is
-krtam, performed; sanga-rahitam, without attachment; araga-dvesatah,
-without likes or dislikes; aphala-prepsuna, by one who does not hanker
-for rewards, by an agent who is the opposite of one who is desirous of
-the fruits of action; tat, that (action); ucyate, is said to be;
-sattvikam, born of sattva.
+18.23 Niyatam, the daily obligatory; karma, action; yat, which; is krtam, performed; sanga-rahitam, without attachment; araga-dvesatah, without likes or dislikes; aphala-prepsuna, by one who does not hanker for rewards, by an agent who is the opposite of one who is desirous of the fruits of action; tat, that (action); ucyate, is said to be; sattvikam, born of sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.23॥ अब कर्मके तीन भेद कहे जाते हैं --, जो कर्म नियत -- नित्य है तथा
-सङ्ग -- आसक्तिसे रहित है और फल न चाहनेवाले पुरुषद्वारा बिना रागद्वेषके
-किया गया है; वह सात्त्विक कहा जाता है। जो कर्म रागसे या द्वेषसे प्रेरित
-होकर किया जाता है; वह रागद्वेषसे किया हुआ कहलाता है और जो उससे विपरीत है
-वह बिना रागद्वेषके किया हुआ है। जो कर्ता कर्मफलको चाहता है; वह
-कर्मफलप्रेप्सु अर्थात् कर्मफलकी तृष्णावाला होता है और जो उससे विपरीत है
-वह कर्मफलको न चाहनेवाला है।
+॥18.23॥ अब कर्मके तीन भेद कहे जाते हैं --, जो कर्म नियत -- नित्य है तथा सङ्ग -- आसक्तिसे रहित है और फल न चाहनेवाले पुरुषद्वारा बिना रागद्वेषके किया गया है; वह सात्त्विक कहा जाता है। जो कर्म रागसे या द्वेषसे प्रेरित होकर किया जाता है; वह रागद्वेषसे किया हुआ कहलाता है और जो उससे विपरीत है वह बिना रागद्वेषके किया हुआ है। जो कर्ता कर्मफलको चाहता है; वह कर्मफलप्रेप्सु अर्थात् कर्मफलकी तृष्णावाला होता है और जो उससे विपरीत है वह कर्मफलको न चाहनेवाला है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.23॥ त्रिविधं कर्म वक्तुमनन्तरश्लोकत्रयमित्याह -- **अथेति।** तत्र
-सात्त्विकं कर्म निरूपयति -- **नियतमिति।**
+॥18.23॥ त्रिविधं कर्म वक्तुमनन्तरश्लोकत्रयमित्याह -- **अथेति।** तत्र सात्त्विकं कर्म निरूपयति -- **नियतमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -145,5 +134,4 @@ An action which is ordained, which is free from attachment, which is done withou
 तद् विपरीतो ऽफलप्रेप्सुः तेनाफल-प्रेप्सुना कर्त्रा  
 ऽरागद्वेषतो रागद्वेष-वैकल्येन यत्कर्म कृतं तत् सात्त्विकमुच्यते ।  
 राजसं कर्माह—
-</details>
 </details>

@@ -4,62 +4,60 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 
 <details><summary>शङ्करः</summary>
 
-॥6.9॥ सुहृत् इत्यादि-श्लोकार्धम् एकं पदम्।  
+॥6.9॥ सुहृत् इत्यादि-श्लोकार्धम् एकं पदम्।   
 **सुहृत्** इति प्रत्य्-उपकारम् अनपेक्ष्य उपकर्ता **मित्रं** स्नेहवान् **अरिः** शत्रुः **उदासीनः** न कस्यचित् पक्षं भजते **मध्यस्थः** यो विरुद्धयोः उभयोः हितैषी **द्वेष्यः** आत्मनः अप्रियः **बन्धुः** संबन्धी इत्य् एतेषु **साधुषु** शास्त्रानुवर्तिषु **  
-अपि च पापेषु** प्रतिषिद्धकारिषु सर्वेषु एतेषु **सम-बुद्धिः** कः किं-कर्मा इत्य् अव्यापृत-बुद्धिर् इत्यर्थः।  
-**विशिष्यते विमुच्यते इति वा पाठान्तरम्।  
-योगारूढानां सर्वेषाम् अयम् उत्तम इत्य् अर्थः॥  
-अत एवम् उत्तम-फल-प्राप्तये**
-</details>
+अपि च पापेषु** प्रतिषिद्धकारिषु सर्वेषु एतेषु **सम-बुद्धिः** कः किं-कर्मा इत्य् अव्यापृत-बुद्धिर् इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.9॥ सुहृत् इत्यादिश्लोकार्धम् एकं पदम्। **सुहृत्** इति प्रत्युपकारमनपेक्ष्य उपकर्ता **मित्रं** स्नेहवान् **अरिः** शत्रुः **उदासीनः** न कस्यचित् पक्षं भजते **मध्यस्थः** यो विरुद्धयोः उभयोः हितैषी **द्वेष्यः** आत्मनः अप्रियः **बन्धुः** संबन्धी इत्येतेषु **साधुषु** शास्त्रानुवर्तिषु **अपि च पापेषु** प्रतिषिद्धकारिषु सर्वेषु एतेषु **समबुद्धिः** कः किंकर्मा इत्यव्यापृतबुद्धिरित्यर्थः। **विशिष्यतेविमुच्यते इति वा पाठान्तरम्। योगारूढानां सर्वेषाम् अयम् उत्तम इत्यर्थः॥ अत एवमुत्तमफलप्राप्तये**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.9 The first line of the verse beginning with 'benefactor,' etc. is a
-single compound word. Visisyate, he excels, i.e. he is the best among
-all those who are established in Yoga-(a different reading is vimucyate,
-he becomes free); sama-buddhih, who has sameness of view, i.e. whose
-mind is not engaged with the estion of who one is and what he does; with
-regard to a suhrd, benefactor-one who does some good without
-consideration of return; mitram, a friend, one who is affectionate;
-arih, a foe; udasinah, a neutral, who sides with nobody; madhyasthah, an
-arbiter, who is a well-wisher of two conflicting parties; dvesyah, the
-hateful, who is repulsive to oneself; bandhuh, a relative;- to all these
-as also sadhusu, with regard to good people, who follow the scriptures;
-api ca, and even; papesu, sinners, who perform prohibited actions-with
-regard to all of them. Therefore, to acire this excellent result-
+6.9 The first line of the verse beginning with 'benefactor,' etc. is a single compound word. Visisyate, he excels, i.e. he is the best among all those who are established in Yoga-(a different reading is vimucyate, he becomes free); sama-buddhih, who has sameness of view, i.e. whose mind is not engaged with the estion of who one is and what he does; with regard to a suhrd, benefactor-one who does some good without consideration of return; mitram, a friend, one who is affectionate; arih, a foe; udasinah, a neutral, who sides with nobody; madhyasthah, an arbiter, who is a well-wisher of two conflicting parties; dvesyah, the hateful, who is repulsive to oneself; bandhuh, a relative;- to all these as also sadhusu, with regard to good people, who follow the scriptures; api ca, and even; papesu, sinners, who perform prohibited actions-with regard to all of them.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.9॥ तथा सुहृत् शब्दसे लेकर आधा श्लोक एक पद है। सुहृत् प्रत्युपकार न
-चाहकर उपकार करनेवाला मित्र प्रेमी अरि शत्रु उदासीन पक्षपातरहित मध्यस्थ
-जो परस्पर विरोध करनेवाले दोनोंका हितैषी हो द्वेष्य अपना अप्रिय और बन्धु
-अपना कुटुम्बी इन सबमें तथा शास्त्रानुसार चलनेवाले श्रेष्ठ पुरुषोंमें और
-निषिद्ध कर्म करनेवाले पापियोंमें भी जो समबुद्धिवाला है इन सबमें कौन कैसा
-क्या कर रहा है ऐसे विचारमें जिसकी बुद्धि नहीं लगती है वह श्रेष्ठ है।
-अर्थात् ऐसा योगी सब योगारूढ़ पुरुषोंमें उत्तम है। यहाँ विशिष्यते के
-स्थानमें विमुच्यते ( मुक्त हो जाता है ) ऐसा पाठान्तर भी है।
+॥6.9॥ तथा सुहृत् शब्दसे लेकर आधा श्लोक एक पद है। सुहृत् प्रत्युपकार न चाहकर उपकार करनेवाला मित्र प्रेमी अरि शत्रु उदासीन पक्षपातरहित मध्यस्थ जो परस्पर विरोध करनेवाले दोनोंका हितैषी हो द्वेष्य अपना अप्रिय और बन्धु अपना कुटुम्बी इन सबमें तथा शास्त्रानुसार चलनेवाले श्रेष्ठ पुरुषोंमें और निषिद्ध कर्म करनेवाले पापियोंमें भी जो समबुद्धिवाला है इन सबमें कौन कैसा क्या कर रहा है ऐसे विचारमें जिसकी बुद्धि नहीं लगती है वह श्रेष्ठ है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥6.9॥ योगारूढस्य प्रशस्तत्वम् अभ्युपेत्य  
-योगस्याङ्गान्तरं दर्शयति
-**किञ्चेति।** परच्छेदः पदार्थोक्तिरिति व्याख्यानाङ्गं संपादयति
-**सुहृदितीति।** अरिर् नाम परोक्षम् अपकारकः प्रत्यक्षम् अप्रियो द्वेष्य इति
-विभागः।  
-सम-बुद्धिर् इति व्याचष्टे **कः किम् इति।** प्रथमो हि प्रश्नो
-जातिगोत्रादि-विषयो द्वितीयो व्यापार-विषयः।  
-उक्त-प्रकारेणाव्यापृत-बुद्धित्वे
-सर्वोत्कर्षो वा सर्व-पाय-विमोक्षो वा सिध्यतीत्याह **विशिष्यत इति।**
-पाठद्वये ऽपि सिद्धम् अर्थं संगृह्य कथयति **योगा-रूढानाम् इति।**
+योगस्याङ्गान्तरं दर्शयति **किञ्चेति।** परच्छेदः पदार्थोक्तिरिति व्याख्यानाङ्गं संपादयति **सुहृदितीति।** अरिर् नाम परोक्षम् अपकारकः प्रत्यक्षम् अप्रियो द्वेष्य इति विभागः। सम-बुद्धिर् इति व्याचष्टे **कः किम् इति।**
+
+</details>
+
+</details>
+
+  
+**विशिष्यते विमुच्यते इति वा पाठान्तरम्।  
+योगारूढानां सर्वेषाम् अयम् उत्तम इत्य् अर्थः॥  
+अत एवम् उत्तम-फल-प्राप्तये**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, to acire this excellent result-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् ऐसा योगी सब योगारूढ़ पुरुषोंमें उत्तम है। यहाँ विशिष्यते के स्थानमें विमुच्यते ( मुक्त हो जाता है ) ऐसा पाठान्तर भी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रथमो हि प्रश्नो जातिगोत्रादि-विषयो द्वितीयो व्यापार-विषयः। उक्त-प्रकारेणाव्यापृत-बुद्धित्वे सर्वोत्कर्षो वा सर्व-पाय-विमोक्षो वा सिध्यतीत्याह **विशिष्यत इति।** पाठद्वये ऽपि सिद्धम् अर्थं संगृह्य कथयति **योगा-रूढानाम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -159,5 +157,4 @@ He is esteemed, who is of the same mind to the good-hearted, friends, foes, the 
 बुद्धिः यस्य सो ऽयं सम-बुद्धिः योगी योगारूढः साधकेभ्यो विशिष्यते ।  
 तत्-साधनेभ्यो ऽन्तरङ्ग-साधनानुष्ठातृत्वादित्यर्थः ।  
 एवंभूतसमत्वबुद्ध्युपैययोगलक्षणमाह—योगीति त्रयो विंशत्या श्लोकैः ।
-</details>
 </details>

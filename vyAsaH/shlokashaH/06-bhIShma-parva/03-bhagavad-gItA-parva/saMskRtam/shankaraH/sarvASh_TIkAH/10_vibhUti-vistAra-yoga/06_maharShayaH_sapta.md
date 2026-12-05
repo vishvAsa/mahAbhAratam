@@ -8,54 +8,29 @@ title = "06 महर्षयः सप्त"
 ते च **मद्-भावाः** मद्-गत-भावनाः वैष्णवेन सामर्थ्येन उपेताः; **  
 मानसाः** मनसैव उत्पादिताः मया **जाताः** उत्पन्नाः; **  
 येषां** मनूनां महर्षीणां च सृष्टिः **लोके इमाः** स्थावर-जङ्गम-लक्षणाः **प्रजाः**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.6॥ --,**महर्षयः सप्त** भृग्वादयः **पूर्वे** अतीतकालसंबन्धिनः; **चत्वारः मनवः तथा** सावर्णा इति प्रसिद्धाः; ते च **मद्भावाः** मद्गतभावनाः वैष्णवेन सामर्थ्येन उपेताः; **मानसाः** मनसैव उत्पादिताः मया **जाताः** उत्पन्नाः; **येषां** मनूनां महर्षीणां च सृष्टिः **लोके इमाः** स्थावरजङ्गमलक्षणाः **प्रजाः**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.6 Sapta, the seven; maharsayah, great sages-Bhrgu and others; tatha,
-as also; catvarah, the four; manavah, Manus \[Savarni, Dharma-savarini,
-Daksa-savarni, and Savarna.-Tr.\]- well known as Savarnas; purve, of
-ancient days; yesam, of whom, of which Manus and the great sages; imah,
-these; prajah, creatures, moving and non-moving; loke in the world, are
-the creation; madbhavah, had their thoughts fixed on Me-they had their
-minds fixed on Me, (and hence) they were endowed with the power of
-Visnu; and they jatah, were born; manasa; from My mind-they were created
-by Me through My mind itself.
+10.6 Sapta, the seven; maharsayah, great sages-Bhrgu and others; tatha, as also; catvarah, the four; manavah, Manus \[Savarni, Dharma-savarini, Daksa-savarni, and Savarna.-Tr.\]- well known as Savarnas; purve, of ancient days; yesam, of whom, of which Manus and the great sages; imah, these; prajah, creatures, moving and non-moving; loke in the world, are the creation; madbhavah, had their thoughts fixed on Me-they had their minds fixed on Me, (and hence) they were endowed with the power of Visnu; and they jatah, were born; manasa; from My mind-they were created by Me through My mind itself.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.6॥ तथा --, भृगु आदि सप्त महर्षि और पहले होनेवाले चार मनु जिनका अतीत
-कालसे सम्बन्ध है और जो सावर्ण इस नामसे पुराणोंमें प्रसिद्ध हैं; ये सभी
-मुझमें भावनावाले -- ईश्वरीय सामर्थ्यसे युक्त और मेरे द्वारा मनसे उत्पन्न
-किये हुए हैं; जिस मनु और महर्षियोंकी रची हुई ये चर और अचररूप सब प्रजाएँ
-लोकमें प्रसिद्ध हैं।
+॥10.6॥ तथा --, भृगु आदि सप्त महर्षि और पहले होनेवाले चार मनु जिनका अतीत कालसे सम्बन्ध है और जो सावर्ण इस नामसे पुराणोंमें प्रसिद्ध हैं; ये सभी मुझमें भावनावाले -- ईश्वरीय सामर्थ्यसे युक्त और मेरे द्वारा मनसे उत्पन्न किये हुए हैं; जिस मनु और महर्षियोंकी रची हुई ये चर और अचररूप सब प्रजाएँ लोकमें प्रसिद्ध हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.6॥ न केवलं भगवतः सर्व-प्रकृतित्वम् एव किंतु
-सर्वज्ञत्व–सर्वेश्वरत्व-रूपम् अधिष्ठातृत्वमपीत्याह -- **किञ्चेति।** आद्या
-भृग्वादयो वसिष्ठान्ताः सर्वज्ञा विद्या-संप्रदाय-प्रवर्तकाः।  
-तथेति मनूनाम् अपि
-पूर्वत्वेनाद्यत्वमनुकृष्यते।  
-के ते मनवस्तत्राह -- **सावर्णा इतीति।**
-प्रसिद्धाः पुराणेषु प्रजानां पालकाः स्वयम् ईश्वराश् चेति शेषः।  
-महर्षीणां
-मनूनां च तुल्यं विशेषणं -- **ते चेति।** मयि सर्वज्ञे सर्वेश्वरे गता
-भावना येषां ते तथा।  
-भावना-फलम् आह -- **वैष्णवेनेति।** वैष्णव्या
-शक्त्याधिष्ठितत्वेन ज्ञानैश्वर्यवन्त इत्य् अर्थः।  
-तेषां जन्मनो
-वैशिष्ट्यमाचष्टे -- **मानसा इति।** मन्वादीनेव विशिनष्टि -- **येषाम् इति।**
-विद्यया जन्मना च संतति-भूता मन्व्-आदीनाम् अस्मिंल्लोके सर्वाः प्रजा इत्य् अर्थः।
+॥10.6॥ न केवलं भगवतः सर्व-प्रकृतित्वम् एव किंतु सर्वज्ञत्व–सर्वेश्वरत्व-रूपम् अधिष्ठातृत्वमपीत्याह -- **किञ्चेति।** आद्या भृग्वादयो वसिष्ठान्ताः सर्वज्ञा विद्या-संप्रदाय-प्रवर्तकाः। तथेति मनूनाम् अपि पूर्वत्वेनाद्यत्वमनुकृष्यते। के ते मनवस्तत्राह -- **सावर्णा इतीति।** प्रसिद्धाः पुराणेषु प्रजानां पालकाः स्वयम् ईश्वराश् चेति शेषः। महर्षीणां मनूनां च तुल्यं विशेषणं -- **ते चेति।** मयि सर्वज्ञे सर्वेश्वरे गता भावना येषां ते तथा। भावना-फलम् आह -- **वैष्णवेनेति।** वैष्णव्या शक्त्याधिष्ठितत्वेन ज्ञानैश्वर्यवन्त इत्य् अर्थः। तेषां जन्मनो वैशिष्ट्यमाचष्टे -- **मानसा इति।** मन्वादीनेव विशिनष्टि -- **येषाम् इति।** विद्यया जन्मना च संतति-भूता मन्व्-आदीनाम् अस्मिंल्लोके सर्वाः प्रजा इत्य् अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -168,5 +143,4 @@ The seven Great Ṛishis as well as the four ancient Manus, with their being in 
 येषा मन्त्र्यादीनां पुत्र-पौत्र-प्रशिष्यादि-रूपा इमाः प्रजा  
 ब्राह्मणाद्या इहास्मिन् लोके अद्यापि दृश्यन्ते, ते सर्वे तत् तद् आत्मना मयैव जाता इत्य् अर्थः ।  
 सोपाधिकं भावम् उक्त्वा तज्-ज्ञान-फलं प्रकटयति—
-</details>
 </details>

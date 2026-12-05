@@ -4,41 +4,55 @@ title = "40 नान्तोऽस्ति मम"
 
 <details><summary>शङ्करः</summary>
 
-॥10.40॥ --,**न अन्तः अस्ति मम दिव्यानां विभूतीनां** विस्तराणां **परं-तप।** न हि ईश्वरस्य सर्वात्मनः दिव्यानां विभूतीनाम् इयत्ता शक्या वक्तुं ज्ञातुं वा केनचित्।  
-**एष तु उद्देशतः** एकदेशेन **प्रोक्तः विभूतेः विस्तरः मया**॥
-</details>
+॥10.40॥ --,**न अन्तः अस्ति मम दिव्यानां विभूतीनां** विस्तराणां **परं-तप।** न हि ईश्वरस्य सर्वात्मनः दिव्यानां विभूतीनाम् इयत्ता शक्या वक्तुं ज्ञातुं वा केनचित्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.40॥ --,**न अन्तः अस्ति मम दिव्यानां विभूतीनां** विस्तराणां **परंतप।** न हि ईश्वरस्य सर्वात्मनः दिव्यानां विभूतीनाम् इयत्ता शक्या वक्तुं ज्ञातुं वा केनचित्। **एष तु उद्देशतः** एकदेशेन **प्रोक्तः विभूतेः विस्तरः मया**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.40 Parantapa, O destroyer of enemies; asti, there is; na, no; antah,
-limit; to mama, My; divyanam, divine; vibhutinam, manifestations.
-Indeed, it is not possible for anyone to speak or know of the limit of
-the divine manifestations of the of the all-pervading God. Esah, this;
-vistarah, description; vibhuteh, of (My) manifestations; tu, however;
-prokatah, has been stated; maya, by Me; uddesatah, by way of
-illustration, partially.
+10.40 Parantapa, O destroyer of enemies; asti, there is; na, no; antah, limit; to mama, My; divyanam, divine; vibhutinam, manifestations. Indeed, it is not possible for anyone to speak or know of the limit of the divine manifestations of the of the all-pervading God.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.40॥ हे परन्तप मेरी दिव्य विभूतियोंका अर्थात् विस्तारका अन्त नहीं
-है। क्योंकि सर्वात्मरूप ईश्वरकी दिव्य विभूतियाँ इतनी ही है इस प्रकार
-किसीके द्वारा भी जाना या कहा नहीं जा सकता। यह तो अपनी विभूतियोंका
-विस्तार मेरेद्वारा संक्षेपसे अर्थात् एक अंशसे ही कहा गया है।
+॥10.40॥ हे परन्तप मेरी दिव्य विभूतियोंका अर्थात् विस्तारका अन्त नहीं है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.40॥ दिव्यानां विभूतीनां परिमितत्वशङ्कां वारयति -- **नेत्यादिना।**
-तदेवोपपादयति -- **नहीति।** कथं तर्हि विभूतेर्विस्तरो दर्शितस्तत्राह --
-**एष त्विति।**
+
+</details>
+
+</details>
+
+  
+**एष तु उद्देशतः** एकदेशेन **प्रोक्तः विभूतेः विस्तरः मया**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Esah, this; vistarah, description; vibhuteh, of (My) manifestations; tu, however; prokatah, has been stated; maya, by Me; uddesatah, by way of illustration, partially.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि सर्वात्मरूप ईश्वरकी दिव्य विभूतियाँ इतनी ही है इस प्रकार किसीके द्वारा भी जाना या कहा नहीं जा सकता। यह तो अपनी विभूतियोंका विस्तार मेरेद्वारा संक्षेपसे अर्थात् एक अंशसे ही कहा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तदेवोपपादयति -- **नहीति।** कथं तर्हि विभूतेर्विस्तरो दर्शितस्तत्राह -- **एष त्विति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -101,5 +115,4 @@ There is no end of My heavenly Glories, O harasser of thy foes; but the details 
 तर्हि स्व-विभूतेः विस्तरः कथं प्रपञ्चित इति तत्राह—एष इति ।  
 विभूतेर् उद्देशतः एष विस्तरस् तु संक्षिप्य मया प्रोक्तः ।  
 अनुक्ता अपि विभूतीः साकल्येन कथयति—यद्यदिति द्वाभ्याम् ।
-</details>
 </details>

@@ -9,48 +9,29 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 तदर्थम्; पूजा पाद-प्रक्षालनार्च-नाशयितृत्वादिः  
 तदर्थं च **तपः** सत्-कार-मान-पूजार्थम्; **दम्भेन चैव यत् क्रियते** तपः **  
 तत् इह प्रोक्तं** कथितं **राजसं चलं** कादाचित्क-फलत्वेन **अध्रुवम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.18॥ --,सत्कारः साधुकारः साधुः अयं तपस्वी ब्राह्मणः इत्येवमर्थम्; मानो माननं प्रत्युत्थानाभिवादनादिः तदर्थम्; पूजा पादप्रक्षालनार्चनाशयितृत्वादिः तदर्थं च **तपः** सत्कारमानपूजार्थम्; **दम्भेन चैव यत् क्रियते** तपः **तत् इह प्रोक्तं** कथितं **राजसं चलं** कादाचित्कफलत्वेन **अध्रुवम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.18 Yat, that; tapah, austerity; which is kriyate, undertaken;
-satkara-mana-pujartham, for earning a name, being honoured and
-worshipped-for earning a name, (i.e.) for being spoken of thus: 'This
-Brahmana, who is given to austerity, is pious'; for being honoured by
-(others') standing up respectfully, salutation, etc.; for being
-worshipped with washing of feet, adoration, feeding, etc.; for these-;
-ca eva, and also, (that) austerity which is performed dambhena,
-ostentatiously; tat, that; proktam, is spoken of; as rajasam, born of
-rajas; iha, belonging to this world; \[i.e. yielding fruits only in this
-world.\] calam, uncertain-its result being unpredictable; and adhruvam,
-transitory.
+17.18 Yat, that; tapah, austerity; which is kriyate, undertaken; satkara-mana-pujartham, for earning a name, being honoured and worshipped-for earning a name, (i.e.) for being spoken of thus: 'This Brahmana, who is given to austerity, is pious'; for being honoured by (others') standing up respectfully, salutation, etc.; for being worshipped with washing of feet, adoration, feeding, etc.; for these-; ca eva, and also, (that) austerity which is performed dambhena, ostentatiously; tat, that; proktam, is spoken of; as rajasam, born of rajas; iha, belonging to this world; \[i.e. yielding fruits only in this world.\] calam, uncertain-its result being unpredictable; and adhruvam, transitory.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.18॥ जो तप सत्कार; मान और पूजाके लिये किया जाता है -- यह बड़ा
-श्रेष्ठ पुरुष है; तपस्वी है; ब्राह्मण है। इस प्रकार जो बड़ाई की जाती है
-उसका नाम सत्कार है। ( आते देखकर ) खड़े हो जाना तथा प्रणाम आदि करना --
-ऐसे सम्मानका नाम मान है। पैर धोना; अर्चन करना; भोजन कराना इत्यादिका नाम
-पूजा है। इन सबके लिये जो तप किया जाता है और जो दम्भसे किया जाता है; वह
-तप यहाँ राजसी कहा गया है। तथा अनिश्चित फलवाला होनेसे नाशवान् और अनित्य
-भी कहा गया है।
+॥17.18॥ जो तप सत्कार; मान और पूजाके लिये किया जाता है -- यह बड़ा श्रेष्ठ पुरुष है; तपस्वी है; ब्राह्मण है। इस प्रकार जो बड़ाई की जाती है उसका नाम सत्कार है। ( आते देखकर ) खड़े हो जाना तथा प्रणाम आदि करना -- ऐसे सम्मानका नाम मान है। पैर धोना; अर्चन करना; भोजन कराना इत्यादिका नाम पूजा है। इन सबके लिये जो तप किया जाता है और जो दम्भसे किया जाता है; वह तप यहाँ राजसी कहा गया है। तथा अनिश्चित फलवाला होनेसे नाशवान् और अनित्य भी कहा गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.18॥ राजसं तपो निर्दिशति -- **सत्-कारेति।** साधुकारमेवास्फोरयति --
-**साधुर् इति।** दम्भेन चैव नास्तिक्येन केवल-धर्म-ध्वजित्वेनेत्य् अर्थः।  
-तद् इह
-प्रोक्तम् अस्मिन्नेव लोके फलप्रदमित्य् अर्थः।
-कादाचित्क-फलवत्वम् अध्रुवम् अनियतम् अनैकान्तिक-फलम् इति यावत्।
+॥17.18॥ राजसं तपो निर्दिशति -- **सत्-कारेति।** साधुकारमेवास्फोरयति -- **साधुर् इति।** दम्भेन चैव नास्तिक्येन केवल-धर्म-ध्वजित्वेनेत्य् अर्थः। तद् इह प्रोक्तम् अस्मिन्नेव लोके फलप्रदमित्य् अर्थः। कादाचित्क-फलवत्वम् अध्रुवम् अनियतम् अनैकान्तिक-फलम् इति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -131,5 +112,4 @@ That austerity which is practised with the object of gaining good reception, hon
 तदर्थं केवलं दम्भेन चैव यत् तपः क्रियते  
 तत्तपो राज-समनियत-फलत्वाच्चलं क्षण-भङ्गुरत्वाद् अध्रुवम् इति च प्रोक्तम् ।  
 तामसं तप आह—
-</details>
 </details>

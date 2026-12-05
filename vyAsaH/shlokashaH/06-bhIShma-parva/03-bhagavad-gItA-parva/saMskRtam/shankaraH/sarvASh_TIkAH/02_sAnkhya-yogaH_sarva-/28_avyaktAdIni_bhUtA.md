@@ -4,91 +4,124 @@ title = "28 अव्यक्तादीनि भूतानि"
 
 <details><summary>शङ्करः</summary>
 
-॥2.28॥  
+॥2.28॥   
   
 अव्यक्तादीनि अव्यक्तम् अदर्शनम् अनुपलब्धिः आदिः  
-येषां भूतानां पुत्र-मित्रादि-कार्य-करण-संघातात्मकानां तानि अव्यक्तादीनि भूतानि प्राग् उत्पत्तेः उत्पन्नानि च प्राङ्मरणात् व्यक्तमध्यानि।  
-अव्यक्तनिधनान्येव पुनः अव्यक्तम् अदर्शनं निधनं मरणं येषां तानि अव्यक्त-निधनानि।  
-मरणाद् ऊर्ध्वम् अप्य् अव्यक्तताम् एव प्रतिपद्यन्ते इत्य् अर्थः।  
-तथा चोक्तम्  
-  
-अदर्शनाद् आपतितः पुनश्चादर्शनं गतः।  
-नासौ तव न तस्य त्वं वृथा का परिदेवना इति।  
-तत्र का परिदेवना को वा प्रलापः अदृष्ट-दृष्ट-प्रनष्ट-भ्रान्ति-भूतेषु भूतेष्व् इत्यर्थः॥  
-दुर्विज्ञेयो ऽयं प्रकृत आत्मा किं त्वामेवैकमुपालभे साधारणे भ्रान्ति-निमित्ते।  
-कथं दुर्विज्ञेयो ऽयमात्मा इत्य् अत आह
-</details>
+येषां भूतानां पुत्र-मित्रादि-कार्य-करण-संघातात्मकानां तानि अव्यक्तादीनि भूतानि प्राग् उत्पत्तेः उत्पन्नानि च प्राङ्मरणात् व्यक्तमध्यानि।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.28॥  
-  
-अव्यक्तादीनि अव्यक्तम् अदर्शनम् अनुपलब्धिः आदिः येषां भूतानां पुत्रमित्रादिकार्यकरणसंघातात्मकानां तानि अव्यक्तादीनि भूतानि प्रागुत्पत्तेः उत्पन्नानि च प्राङ्मरणात् व्यक्तमध्यानि। अव्यक्तनिधनान्येव पुनः अव्यक्तम् अदर्शनं निधनं मरणं येषां तानि अव्यक्तनिधनानि। मरणादूर्ध्वमप्यव्यक्ततामेव प्रतिपद्यन्ते इत्यर्थः। तथा चोक्तम्  
-  
-अदर्शनादापतितः पुनश्चादर्शनं गतः। नासौ तव न तस्य त्वं वृथा का परिदेवना इति। तत्र का परिदेवना को वा प्रलापः अदृष्टदृष्टप्रनष्टभ्रान्तिभूतेषु भूतेष्वित्यर्थः॥  
-दुर्विज्ञेयोऽयं प्रकृत आत्मा किं त्वामेवैकमुपालभे साधारणे भ्रान्तिनिमित्ते। कथं दुर्विज्ञेयोऽयमात्मा इत्यत आह
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.28 It is not reasonable to grieve even for beings which are
-constituted by bodies and organs, since 'all beings remain unmanifest'
-etc. (Bharata, O descendant of Bharata;) bhutani, all beings,
-avyaktaduni, remain unmainfest in the beginning. Those beings, viz sons,
-friends, and others, constituted by bodies and organs, \[Another reading
-is karya-karana-sanghata, aggregates formed by material elements acting
-as causes and effects.-Tr.\] who before their origination have
-unmanifestedness (avyakta), invisibility, nonperception, as their
-beginning (adi) are avyaktaadini. Ca, and; after origination, before
-death, they become vyakta-madhyani, manifest in the middle. Again, they
-eva, certainly; become avyakta-nidhanani, unmanifest after death. Those
-which have unmanifestness (avyakta), invisibility, as their death
-(nidhana) are avyakta-nidhanani. The idea is that even after death they
-verily attain unmanifestedness. Accordingly has it been said: 'They
-emerged from invisibility, and have gone back to invisibility. They are
-not yours, nor are you theirs. What is this fruitless lamentation!'
-(Mbh. St. 2.13). Ka, what; paridevana, lamentation, or what prattle, can
-there be; tatra, with regard to them, i.e. with regard to beings which
-are objects of delusion, which are invisible, (become) visible, (and
-then) get destroyed!
+2.28 It is not reasonable to grieve even for beings which are constituted by bodies and organs, since 'all beings remain unmanifest' etc. (Bharata, O descendant of Bharata;) bhutani, all beings, avyaktaduni, remain unmainfest in the beginning.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.28॥ कार्यकरणके संघातरूप ही प्राणियोंको माने तो उनके उद्देश्यसे भी
-शोक करना उचित नहीं है क्योंकि  
-  
-अव्यक्त यानी न दीखना उपलब्ध न होना ही जिनकी आदि है ऐसे ये कार्यकरणके
-संघातरूप पुत्र मित्र आदि समस्त भूत अव्यक्तादि हैं अर्थात् जन्मसे पहले ये
-सब अदृश्य थे।  
-उत्पन्न होकर मरणसे पहलेपहल बीचमें व्यक्त हैं दृश्य हैं। और पुनः
-अव्यक्तनिधन हैं अदृश्य होना ही जिनका निधन यानी मरण है उनको अव्यक्तनिधन
-कहते हैं अभिप्राय यह कि मरनेके बाद भी ये सब अदृश्य हो ही जाते हैं।  
-ऐसे ही कहा भी है कि यह भूतसंघात अदर्शनसे आया और पुनः अदृश्य हो गया। न वह
-तेरा है और न तू उसका है व्यर्थ ही शोक किस लिये  
-सुतरां इनके विषयमें अर्थात् बिना हुए ही दीखने और नष्ट होनेवाले
-भ्रान्तिरूप भूतोंके विषयमें चिन्ता ही क्या है रोनापीटना भी किस लिये
-है।
+॥2.28॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.28॥ आत्मानम् उद्दिश्यानुशोकस्य कर्तुम् अयोग्यत्वे ऽपि भूत-संघातात्मकानि
-भूतान्य् उद्दिश्य तस्य कर्तव्यत्वमाशङ्क्याह **कार्येति।**
-समनन्तर-श्लोकस्तत्र हेतुर् इत्य् आह **यत इति।** चाक्षुष-दर्शन-मात्रवृत्तिं
-व्यावर्तयति **अनुपलब्धिर् इति।** नहि यथोक्त-संघात-रूपाणि भूतानि
-पूर्वम् उत्पत्तेर् उपलभ्यन्ते तेन तानि तथा व्यपदेश-भाञ्जि भवन्तीत्यर्थः।  
-किं
-तन्-मध्यं यद् एषां व्यक्तम् इष्यते तद् आह **उत्पन्नानीति।** उत्पत्तेर् ऊर्ध्वं
-मरणाच् च पूर्वं व्यावहारिकं सत्त्वं मध्यमेषां व्यक्तम् इति तथोच्यते
-जन्मानुसारित्वं विलयस्य युक्तम् इति मत्वा  
+॥2.28॥ आत्मानम् उद्दिश्यानुशोकस्य कर्तुम् अयोग्यत्वे ऽपि भूत-संघातात्मकानि भूतान्य् उद्दिश्य तस्य कर्तव्यत्वमाशङ्क्याह **कार्येति।**
+
+</details>
+
+</details>
+
+  
+अव्यक्तनिधनान्येव पुनः अव्यक्तम् अदर्शनं निधनं मरणं येषां तानि अव्यक्त-निधनानि।   
+मरणाद् ऊर्ध्वम् अप्य् अव्यक्तताम् एव प्रतिपद्यन्ते इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those beings, viz sons, friends, and others, constituted by bodies and organs, \[Another reading is karya-karana-sanghata, aggregates formed by material elements acting as causes and effects.-Tr.\] who before their origination have unmanifestedness (avyakta), invisibility, nonperception, as their beginning (adi) are avyaktaadini. Ca, and; after origination, before death, they become vyakta-madhyani, manifest in the middle. Again, they eva, certainly; become avyakta-nidhanani, unmanifest after death. Those which have unmanifestness (avyakta), invisibility, as their death (nidhana) are avyakta-nidhanani.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कार्यकरणके संघातरूप ही प्राणियोंको माने तो उनके उद्देश्यसे भी शोक करना उचित नहीं है क्योंकि  
+  
+अव्यक्त यानी न दीखना उपलब्ध न होना ही जिनकी आदि है ऐसे ये कार्यकरणके संघातरूप पुत्र मित्र आदि समस्त भूत अव्यक्तादि हैं अर्थात् जन्मसे पहले ये सब अदृश्य थे।
+
+</details>
+
+</details>
+
+  
+तथा चोक्तम्  
+  
+अदर्शनाद् आपतितः पुनश्चादर्शनं गतः।   
+नासौ तव न तस्य त्वं वृथा का परिदेवना इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उत्पन्न होकर मरणसे पहलेपहल बीचमें व्यक्त हैं दृश्य हैं। और पुनः अव्यक्तनिधन हैं अदृश्य होना ही जिनका निधन यानी मरण है उनको अव्यक्तनिधन कहते हैं अभिप्राय यह कि मरनेके बाद भी ये सब अदृश्य हो ही जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+समनन्तर-श्लोकस्तत्र हेतुर् इत्य् आह **यत इति।** चाक्षुष-दर्शन-मात्रवृत्तिं व्यावर्तयति **अनुपलब्धिर् इति।** नहि यथोक्त-संघात-रूपाणि भूतानि पूर्वम् उत्पत्तेर् उपलभ्यन्ते तेन तानि तथा व्यपदेश-भाञ्जि भवन्तीत्यर्थः। किं तन्-मध्यं यद् एषां व्यक्तम् इष्यते तद् आह **उत्पन्नानीति।** उत्पत्तेर् ऊर्ध्वं मरणाच् च पूर्वं व्यावहारिकं सत्त्वं मध्यमेषां व्यक्तम् इति तथोच्यते जन्मानुसारित्वं विलयस्य युक्तम् इति मत्वा  
 तात्पर्यार्थम् आह **मरणाद् इति।**
-उक्ते ऽर्थे पौराणिक-संमतिमाह **तथाचेति।** तत्रेत्यस्यार्थम् आह
-**अदृष्टेति।** पूर्वम् अदृष्टानि सन्ति पुनर्दृष्टानि तान्येव पुनर् नष्टानि
-तद् एवं भ्रान्ति-विषयतया घटिकायन्त्रवच् चक्री-भूतेषु शोक-निमित्तस्य प्रलापस्य
-नावकाशो ऽस्तीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+तत्र का परिदेवना को वा प्रलापः अदृष्ट-दृष्ट-प्रनष्ट-भ्रान्ति-भूतेषु भूतेष्व् इत्यर्थः॥   
+दुर्विज्ञेयो ऽयं प्रकृत आत्मा किं त्वामेवैकमुपालभे साधारणे भ्रान्ति-निमित्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is that even after death they verily attain unmanifestedness. Accordingly has it been said: 'They emerged from invisibility, and have gone back to invisibility. They are not yours, nor are you theirs. What is this fruitless lamentation!' (Mbh. St. 2.13). Ka, what; paridevana, lamentation, or what prattle, can there be; tatra, with regard to them, i.e. with regard to beings which are objects of delusion, which are invisible, (become) visible, (and then) get destroyed!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसे ही कहा भी है कि यह भूतसंघात अदर्शनसे आया और पुनः अदृश्य हो गया।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्ते ऽर्थे पौराणिक-संमतिमाह **तथाचेति।**
+
+</details>
+
+</details>
+
+  
+कथं दुर्विज्ञेयो ऽयमात्मा इत्य् अत आह
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+न वह तेरा है और न तू उसका है व्यर्थ ही शोक किस लिये  
+सुतरां इनके विषयमें अर्थात् बिना हुए ही दीखने और नष्ट होनेवाले भ्रान्तिरूप भूतोंके विषयमें चिन्ता ही क्या है रोनापीटना भी किस लिये है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्रेत्यस्यार्थम् आह **अदृष्टेति।** पूर्वम् अदृष्टानि सन्ति पुनर्दृष्टानि तान्येव पुनर् नष्टानि तद् एवं भ्रान्ति-विषयतया घटिकायन्त्रवच् चक्री-भूतेषु शोक-निमित्तस्य प्रलापस्य नावकाशो ऽस्तीत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -558,5 +591,4 @@ Beings have their beginning unseen, their middle seen, and their end unseen agai
 तथा चात्र नैव प्रत्यक्ष-सिद्धार्थानुवादेन व्यक्तमध्यानीत्त्य्-अनेनानुमान-सिद्धाव्यक्तत्वत्वबाधइति सिद्धम्।  
 व्यक्तमध्यानीत्य् अस्य प्रकृते परिदेवनाक्षेष उपयोगस् तु मध्यस्यैवव्यक्तस्यैव व्यक्तत्वं वाऽऽद्यन्तभोर् अस्यबोस्पृष्ट च व्यक्तत्व-व्यक्ताभासत्वे  
 इत्थं प्रकार-द्वयेन प्राक्-प्रदर्शित एष
-</details>
 </details>

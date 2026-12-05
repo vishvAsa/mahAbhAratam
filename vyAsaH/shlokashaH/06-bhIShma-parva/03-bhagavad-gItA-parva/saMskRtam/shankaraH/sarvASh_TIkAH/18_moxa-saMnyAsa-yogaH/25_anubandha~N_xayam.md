@@ -7,43 +7,43 @@ title = "25 अनुबन्धङ् क्षयम्"
 ॥18.25॥ --,**अनुबन्धं** पश्चाद्भावि यत् वस्तु सः अनुबन्धः उच्यते  
 तं च अनुबन्धम्; **क्षयं** यस्मिन् कर्मणि क्रियमाणे शक्ति-क्षयः अर्थ-क्षयो वा स्यात् तं क्षयम्; **हिंसां** प्राणिबाधां च **अनपेक्ष्य च पौरुषं** पुरुषकारम् शक्नोमि  
 इदं कर्म समापयितुम् इत्य्-एवम् आत्म-सामर्थ्यम्; इत्य् एतानि अनुबन्धादीनि  
-अनपेक्ष्य पौरुषान्तानि **मोहात्** अविवेकतः **आरभ्यते कर्म यत्; तत् तामसं** तमो निर्वृत्तम् **उच्यते**॥  
-इदानीं कर्तृ-भेदः उच्यते --,
-</details>
+अनपेक्ष्य पौरुषान्तानि **मोहात्** अविवेकतः **आरभ्यते कर्म यत्; तत् तामसं** तमो निर्वृत्तम् **उच्यते**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.25॥ --,**अनुबन्धं** पश्चाद्भावि यत् वस्तु सः अनुबन्धः उच्यते तं च अनुबन्धम्; **क्षयं** यस्मिन् कर्मणि क्रियमाणे शक्तिक्षयः अर्थक्षयो वा स्यात् तं क्षयम्; **हिंसां** प्राणिबाधां च **अनपेक्ष्य च पौरुषं** पुरुषकारम् शक्नोमि इदं कर्म समापयितुम् इत्येवम् आत्मसामर्थ्यम्; इत्येतानि अनुबन्धादीनि अनपेक्ष्य पौरुषान्तानि **मोहात्** अविवेकतः **आरभ्यते कर्म यत्; तत् तामसं** तमोनिर्वृत्तम् **उच्यते**॥ इदानीं कर्तृभेदः उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.25 Tat, that; karma, action; yat, which; is arabhyate, undertaken;
-mohat, out of delusion, non-discrimination; anapeksya, without
-consideration of; its anubandham, conseence, the result which accrues
-later; ksayam, loss-that losss which is incurred in the form of loss of
-energy or loss of wealth in the course of any action; himsam, harm,
-suffering to creatures; and paurusam, ability, prowess-one's own ability
-fest as, 'I shall be able to complete this task';-without consideration
-of these, from 'conseence' to 'ability', ucyate, is said to be; tamasam,
-born of tamas.
+18.25 Tat, that; karma, action; yat, which; is arabhyate, undertaken; mohat, out of delusion, non-discrimination; anapeksya, without consideration of; its anubandham, conseence, the result which accrues later; ksayam, loss-that losss which is incurred in the form of loss of energy or loss of wealth in the course of any action; himsam, harm, suffering to creatures; and paurusam, ability, prowess-one's own ability fest as, 'I shall be able to complete this task';-without consideration of these, from 'conseence' to 'ability', ucyate, is said to be; tamasam, born of tamas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.25॥ अनुबन्धको -- अन्तमें होनेवाला जो परिणाम है उसे अनुबन्ध कहते
-हैं; उसको; क्षयकोकर्मके करनेमें जो शक्तिका या धनका क्षय होता है उसको;
-हिंसाकोप्राणियोंकी पीड़ाको और पौरुषको -- अमुक कर्मको मैं समाप्त कर सकता
-हूँ ऐसी अपनी सामर्थ्यको; इस प्रकार अनुबन्धसे लेकर पौरुषतकके इन समस्त
-भावोंकी अपेक्षा न करके -- इनकी परवा न करके; जो धर्म मोहसे -- अज्ञानसे
-आरम्भ किया जाता है; वह तामस -- तमोगुणपूर्वक किया हुआ कहा जाता है।
+॥18.25॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥18.25॥ संप्रति तामसं कर्मोदाहरति -- **अनुबन्धमित्यादिना।**
+
+</details>
+
+</details>
+
+  
+इदानीं कर्तृ-भेदः उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अनुबन्धको -- अन्तमें होनेवाला जो परिणाम है उसे अनुबन्ध कहते हैं; उसको; क्षयकोकर्मके करनेमें जो शक्तिका या धनका क्षय होता है उसको; हिंसाकोप्राणियोंकी पीड़ाको और पौरुषको -- अमुक कर्मको मैं समाप्त कर सकता हूँ ऐसी अपनी सामर्थ्यको; इस प्रकार अनुबन्धसे लेकर पौरुषतकके इन समस्त भावोंकी अपेक्षा न करके -- इनकी परवा न करके; जो धर्म मोहसे -- अज्ञानसे आरम्भ किया जाता है; वह तामस -- तमोगुणपूर्वक किया हुआ कहा जाता है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -149,5 +149,4 @@ The action which is undertaken from delusion, without regarding the consequence,
 स्वशक्तिं पुरुषकारं पौरुषं चानपेक्ष्य  
 मोहाद् अविवेकात् यत्कर्मारभते तत्तामसं तमोगुणप्रधानैः निर्वृत्तमुच्यते ।  
 कर्मत्रैविध्यम् उक्त्वा कर्तृत्रैविध्यमाह—मुक्त इति त्रिभिः ।
-</details>
 </details>

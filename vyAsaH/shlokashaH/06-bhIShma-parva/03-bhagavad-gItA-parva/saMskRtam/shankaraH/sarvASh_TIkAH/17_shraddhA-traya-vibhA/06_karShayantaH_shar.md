@@ -6,61 +6,84 @@ title = "06 कर्षयन्तः शरीरस्थम्"
 
 ॥17.6॥ --,**कर्शयन्तः** कृशीकुर्वन्तः **शरीरस्थं भूत-ग्रामं** करण-समुदायम् **अचेतसः** अविवेकिनः **मां चैव** तत्-कर्म-बुद्धि-साक्षि-भूतम्,**अन्तःशरीरस्थं** नारायणं कर्शयन्तः;  
 मद्-अनुशासना-करणम् एव मत्-कर्शनम्; **तान् विद्धि आसुर-निश्चयान्** आसुरो निश्चयो येषां  
-ते आसुर-निश्चयाः तान् परिहरणार्थं विद्धि इति उपदेशः॥  
-आहाराणां च रस्य स्निग्धादि-वर्ग-त्रय-रूपेण भिन्नानां यथाक्रमं सात्त्विक-राजस-तामस-पुरुष-प्रियत्व-दर्शनम् इह क्रियते रस्य-स्निग्धादिषु आहार-विशेषेषु आत्मनः प्रीत्य्-अतिरेकेण लिङ्गेन सात्त्विकत्वं राजसत्वं तामसत्वं च बुद्ध्वा  
-रजस्-तमोलिङ्गानाम् आहाराणां परिवर्जनार्थं सत्त्व-लिङ्गानां च उपादानार्थम्।  
-तथा यज्ञादीनाम् अपि सत्त्वादि-गुण-भेदेन  
-त्रि-विधत्व-प्रतिपादनम् इह राजस-तामसान् बुद्ध्वा  
-कथं नु नाम परित्यजेत्; सात्त्विकान् एव अनुतिष्ठेत् इत्य्-एवम्-अर्थम्।  
-आह --,
-</details>
+ते आसुर-निश्चयाः तान् परिहरणार्थं विद्धि इति उपदेशः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.6॥ --,**कर्शयन्तः** कृशीकुर्वन्तः **शरीरस्थं भूतग्रामं** करणसमुदायम् **अचेतसः** अविवेकिनः **मां चैव** तत्कर्मबुद्धिसाक्षिभूतम्,**अन्तःशरीरस्थं** नारायणं कर्शयन्तः; मदनुशासनाकरणमेव मत्कर्शनम्; **तान् विद्धि आसुरनिश्चयान्** आसुरो निश्चयो येषां ते आसुरनिश्चयाः तान् परिहरणार्थं विद्धि इति उपदेशः॥ आहाराणां च रस्यस्निग्धादिवर्गत्रयरूपेण भिन्नानां यथाक्रमं सात्त्विकराजसतामसपुरुषप्रियत्वदर्शनम् इह क्रियते रस्यस्निग्धादिषु आहारविशेषेषु आत्मनः प्रीत्यतिरेकेण लिङ्गेन सात्त्विकत्वं राजसत्वं तामसत्वं च बुद्ध्वा रजस्तमोलिङ्गानाम् आहाराणां परिवर्जनार्थं सत्त्वलिङ्गानां च उपादानार्थम्। तथा यज्ञादीनामपि सत्त्वादिगुणभेदेन त्रिविधत्वप्रतिपादनम् इह राजसतामसान् बुद्ध्वा कथं नु नाम परित्यजेत्; सात्त्विकानेव अनुतिष्ठेत् इत्येवमर्थम्। आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.6 (And who,) acetasah, being non-discriminating; karsayantah,
-torture; bhuta-gramam, all the organs; sarirastham, in the body, ca, as
-also; torture eva, even; mam, Me; antah-sarira-stham, who reside in the
-body as the witness of its actions and intellect-non-adherence to My
-injunctions itself is 'torturing Me'; viddhi, know; tan, them;
-asura-niscayan, as possessed of demoniacal convictions. Know them so
-that they may be avoided. This is an instruction. The liking of persons
-possessing the alities of sattva, rajas and tamas for foods that are
-divided into three groups, viz succulent, oleaginous, etc., is
-respectively being shown here so that, by knowing the presence of the
-alities of sattva, rajas and tamas (in oneself) from the indications of
-the degree of one's preference for particular foods as are succulent,
-oleaginous, etc., one may avoid foods having the characteristics of
-rajas and tamas, and accept food with the characteristics of sattva.
-Similarly, sacrifices etc. also are being explained here under three
-categories according to the distinguishing ality of sattva etc. So that
-one may reject those known to be born of rajas and tamas, and undertake
-only those born of sattva.
+17.6 (And who,) acetasah, being non-discriminating; karsayantah, torture; bhuta-gramam, all the organs; sarirastham, in the body, ca, as also; torture eva, even; mam, Me; antah-sarira-stham, who reside in the body as the witness of its actions and intellect-non-adherence to My injunctions itself is 'torturing Me'; viddhi, know; tan, them; asura-niscayan, as possessed of demoniacal convictions.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.6॥ वे अविवेकी मनुष्य; शरीरमें स्थित इन्द्रियादि करणोंके रूपमें
-परिणत भूतसमुदायको और शरीरके भीतर अन्तरात्मारूपसे स्थित; उनके कर्म और
-बुद्धिके साक्षी; मुझ ईश्वरको भी; कृश ( तंग ) करते हुए -- मेरी आज्ञाको न
-मानना ही मुझे कृश करना है; इस प्रकार मुझे कृश करते हुए ( घोर तप करते हैं
-) उनको तू आसुरी निश्चयवाले जान। जिनका असुरोंकासा निश्चय हो; वे आसुरी
-निश्चयवाले कहलाते हैं। उनका सङ्ग त्याग करनेके लिये तू उनको जान; यह उपदेश
-है।
+॥17.6॥ वे अविवेकी मनुष्य; शरीरमें स्थित इन्द्रियादि करणोंके रूपमें परिणत भूतसमुदायको और शरीरके भीतर अन्तरात्मारूपसे स्थित; उनके कर्म और बुद्धिके साक्षी; मुझ ईश्वरको भी; कृश ( तंग ) करते हुए -- मेरी आज्ञाको न मानना ही मुझे कृश करना है; इस प्रकार मुझे कृश करते हुए ( घोर तप करते हैं ) उनको तू आसुरी निश्चयवाले जान।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.6॥ रजोनिष्ठान्प्राधान्येन प्रदर्श्य तमोनिष्ठान्प्राधान्येन दर्शयति
--- **कर्शयन्त इति।** कथं शरीरादिसाक्षिणमीश्वरं प्रति कृशीकरणं प्राणिनां
-प्रकल्प्यते तत्राह -- **मदनुशासनेति।** तेषां विपर्यासनिश्चयवतां
-परिज्ञानं कुत्रोपयुज्यते तत्राह -- **परिहरणार्थमिति।**
+॥17.6॥ रजोनिष्ठान्प्राधान्येन प्रदर्श्य तमोनिष्ठान्प्राधान्येन दर्शयति -- **कर्शयन्त इति।**
+
+</details>
+
+</details>
+
+  
+आहाराणां च रस्य स्निग्धादि-वर्ग-त्रय-रूपेण भिन्नानां यथाक्रमं सात्त्विक-राजस-तामस-पुरुष-प्रियत्व-दर्शनम् इह क्रियते रस्य-स्निग्धादिषु आहार-विशेषेषु आत्मनः प्रीत्य्-अतिरेकेण लिङ्गेन सात्त्विकत्वं राजसत्वं तामसत्वं च बुद्ध्वा  
+रजस्-तमोलिङ्गानाम् आहाराणां परिवर्जनार्थं सत्त्व-लिङ्गानां च उपादानार्थम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Know them so that they may be avoided. This is an instruction. The liking of persons possessing the alities of sattva, rajas and tamas for foods that are divided into three groups, viz succulent, oleaginous, etc., is respectively being shown here so that, by knowing the presence of the alities of sattva, rajas and tamas (in oneself) from the indications of the degree of one's preference for particular foods as are succulent, oleaginous, etc., one may avoid foods having the characteristics of rajas and tamas, and accept food with the characteristics of sattva. Similarly, sacrifices etc. also are being explained here under three categories according to the distinguishing ality of sattva etc. So that one may reject those known to be born of rajas and tamas, and undertake only those born of sattva.
+
+</details>
+
+</details>
+
+  
+तथा यज्ञादीनाम् अपि सत्त्वादि-गुण-भेदेन  
+त्रि-विधत्व-प्रतिपादनम् इह राजस-तामसान् बुद्ध्वा  
+कथं नु नाम परित्यजेत्; सात्त्विकान् एव अनुतिष्ठेत् इत्य्-एवम्-अर्थम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिनका असुरोंकासा निश्चय हो; वे आसुरी निश्चयवाले कहलाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं शरीरादिसाक्षिणमीश्वरं प्रति कृशीकरणं प्राणिनां प्रकल्प्यते तत्राह -- **मदनुशासनेति।**
+
+</details>
+
+</details>
+
+  
+आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उनका सङ्ग त्याग करनेके लिये तू उनको जान; यह उपदेश है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषां विपर्यासनिश्चयवतां परिज्ञानं कुत्रोपयुज्यते तत्राह -- **परिहरणार्थमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -166,5 +189,4 @@ Weakening all the elements in the body—fools they are—and Me who dwell in th
 मच्-छात-सन-रूप–श्रुति-स्मृत्युक्त-स्वाश्रमाचार-वैरल्यातो  
 मद्-भाव-विकलतया देहादावात्मत्वात्मीयत्वाभिमानो मत्-कर्शनम् इत्यर्थः ।  
 आहार–यज्ञ-तपोदानानां सात्त्विकादि-भेदं दर्शयति—आहार इत्यादिभिस्त्रयोदशभिः—
-</details>
 </details>

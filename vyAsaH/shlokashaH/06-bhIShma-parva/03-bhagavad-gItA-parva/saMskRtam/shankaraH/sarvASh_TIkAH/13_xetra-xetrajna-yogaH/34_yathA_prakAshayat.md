@@ -5,45 +5,75 @@ title = "34 यथा प्रकाशयत्येकः"
 <details><summary>शङ्करः</summary>
 
 ॥13.34॥ --,**यथा प्रकाशयति** अवभासयति **एकः कृत्स्नं लोकम् इमं रविः** सविता आदित्यः; **  
-तथा** तद्वत् महा-भूतादि धृत्य्-अन्तं **क्षेत्रम्** एकः सन् **प्रकाशयति।** कः **क्षेत्री** परमात्मा इत्य् अर्थः।  
-रविदृष्टान्तः अत्र आत्मनः उभयार्थो ऽपि भवति -- रविवत् सर्व-क्षेत्रेषु  
-एक एव आत्मा; अलेपकश् च इति॥  
-समस्ताध्यायार्थोपसंहारार्थः अयं श्लोकः --,
-</details>
+तथा** तद्वत् महा-भूतादि धृत्य्-अन्तं **क्षेत्रम्** एकः सन् **प्रकाशयति।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.34॥ --,**यथा प्रकाशयति** अवभासयति **एकः कृत्स्नं लोकम् इमं रविः** सविता आदित्यः; **तथा** तद्वत् महाभूतादि धृत्यन्तं **क्षेत्रम्** एकः सन् **प्रकाशयति।** कः **क्षेत्री** परमात्मा इत्यर्थः। रविदृष्टान्तः अत्र आत्मनः उभयार्थोऽपि भवति -- रविवत् सर्वक्षेत्रेषु एक एव आत्मा; अलेपकश्च इति॥ समस्ताध्यायार्थोपसंहारार्थः अयं श्लोकः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.34 Yatha, as; ekam, the one; ravih, sun; prakasayati, illumines;
-imam, this; krtsnam, whole; lokam, world tatha, similarly;-who;-ksetri,
-the Knower of the field, i.e. the supreme Self, though one; prakasayati,
-illumines; krtsnam, the whole; ksetram, field, from the 'great elements'
-to 'fortitude' (cf. 5-6). Here the illustration of the sun serves to
-highlight two aspects of the Self, viz that, like the sun, the Self is
-one in all the fields, and that It remains unaffected. This verse is
-meant for summarizing the idea of the whole of this chapter:
+13.34 Yatha, as; ekam, the one; ravih, sun; prakasayati, illumines; imam, this; krtsnam, whole; lokam, world tatha, similarly;-who;-ksetri, the Knower of the field, i.e. the supreme Self, though one; prakasayati, illumines; krtsnam, the whole; ksetram, field, from the 'great elements' to 'fortitude' (cf. 5-6).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.34॥ तथा --, जैसे एक ही सूर्य इस समस्त लोकको प्रकाशित करता है; वैसे
-ही; महाभूतोंसे लेकर धृतिपर्यन्त बतलाये हुए समस्त क्षेत्रको वह एक होते
-हुए भी प्रकाशित करता है। कौन करता है क्षेत्रज्ञ -- परमात्मा। यहाँ
-आत्मामें सूर्यका दृष्टान्त दोनों प्रकारसे ही घटता है; आत्मा सूर्यकी
-भाँति समस्त शरीरोंमें एक है और अलिप्त भी है।
+॥13.34॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.33॥ न करोति न लिप्यते चेत्यत्र द्रष्टृत्वेन दृश्यधर्मशून्यत्वं
-हेतुमाह -- **किञ्चेति।** दृष्टान्तेन विवक्षितमर्थं दर्शयति -- **रवीति।**
+॥13.33॥
+
+</details>
+
+</details>
+
+कः **क्षेत्री** परमात्मा इत्य् अर्थः।   
+रविदृष्टान्तः अत्र आत्मनः उभयार्थो ऽपि भवति -- रविवत् सर्व-क्षेत्रेषु  
+एक एव आत्मा; अलेपकश् च इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Here the illustration of the sun serves to highlight two aspects of the Self, viz that, like the sun, the Self is one in all the fields, and that It remains unaffected.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, जैसे एक ही सूर्य इस समस्त लोकको प्रकाशित करता है; वैसे ही; महाभूतोंसे लेकर धृतिपर्यन्त बतलाये हुए समस्त क्षेत्रको वह एक होते हुए भी प्रकाशित करता है। कौन करता है क्षेत्रज्ञ -- परमात्मा। यहाँ आत्मामें सूर्यका दृष्टान्त दोनों प्रकारसे ही घटता है; आत्मा सूर्यकी भाँति समस्त शरीरोंमें एक है और अलिप्त भी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न करोति न लिप्यते चेत्यत्र द्रष्टृत्वेन दृश्यधर्मशून्यत्वं हेतुमाह -- **किञ्चेति।** दृष्टान्तेन विवक्षितमर्थं दर्शयति -- **रवीति।**
+
+</details>
+
+</details>
+
+  
+समस्ताध्यायार्थोपसंहारार्थः अयं श्लोकः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This verse is meant for summarizing the idea of the whole of this chapter:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 उभयविधमर्थमेव स्फुटयति -- **रविवदिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -145,5 +175,4 @@ meant for summarizing the idea of the whole of this chapter:
 <details><summary>Mahadeva Sastri</summary>
 
 They who by the eye of wisdom perceive the distinction between Kshetra and Kshetrajña, and the dissolution of the Cause of beings,—they go to the Supreme.
-</details>
 </details>

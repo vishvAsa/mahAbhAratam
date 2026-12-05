@@ -4,61 +4,87 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 
 <details><summary>शङ्करः</summary>
 
-॥16.4॥ --,**दम्भः** धर्म-ध्वजित्वम्।  
-**दर्पः** विद्याधनस्व-जनादि-निमित्तः उत्सेकः।  
-**अतिमानः** पूर्वोक्तः।  
-**क्रोधश् च।  
-पारुष्यम् एव च** परुष-वचनम् -- यथा काणम् चक्षुष्मान् विरूपम् रूपवान् हीनाभिजनम् उत्तमाभिजनः इत्यादि।  
-**अज्ञानं च** अविवेक-ज्ञानं कर्तव्याकर्तव्यादि-विषय-मिथ्या-प्रत्ययः।  
-**अभिजातस्य पार्थ।** किम् अभिजातस्येति; आह -- संपदम् आसुरीम् असुराणां **संपत्** आसुरी ताम् अभिजातस्य इत्य् अर्थः॥  
-अनयोः संपदोः कार्यम् उच्यते --,
-</details>
+॥16.4॥ --,**दम्भः** धर्म-ध्वजित्वम्।   
+**दर्पः** विद्याधनस्व-जनादि-निमित्तः उत्सेकः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.4॥ --,**दम्भः** धर्मध्वजित्वम्। **दर्पः** विद्याधनस्वजनादिनिमित्तः उत्सेकः। **अतिमानः** पूर्वोक्तः। **क्रोधश्च। पारुष्यमेव च** परुषवचनम् -- यथा काणम् चक्षुष्मान् विरूपम् रूपवान् हीनाभिजनम् उत्तमाभिजनः इत्यादि। **अज्ञानं च** अविवेकज्ञानं कर्तव्याकर्तव्यादिविषयमिथ्याप्रत्ययः। **अभिजातस्य पार्थ।** किम् अभिजातस्येति; आह -- संपदम् आसुरीम् असुराणां **संपत्** आसुरी ताम् अभिजातस्य इत्यर्थः॥ अनयोः संपदोः कार्यम् उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.4 O son of Prtha, dambhah, religious ostentation; darpah, pride
-arising from wealth, relatives, etc.; atimanah, haughtiness, as
-explained earlier; and krodhah, anger; eva ca, as also; parusyam,
-redeness, using unkind words, e.g. to speak of a blind person as having
-eyes, an ugly person as handsome, a lowly born man as born of
-aristocracy, and so on; and ajnanam, ignorance, non-discriminating
-knowledge, false conception regarding what ought to be and ought not to
-be done; are (the attributes) abhijatasya, of one destined to
-have;-destined for what; in answer the Lord says-asurim, demoniacal;
-sampadam, nature. The conseences of these natures are being stated:
+16.4 O son of Prtha, dambhah, religious ostentation; darpah, pride arising from wealth, relatives, etc.; atimanah, haughtiness, as explained earlier; and krodhah, anger; eva ca, as also; parusyam, redeness, using unkind words, e.g. to speak of a blind person as having eyes, an ugly person as handsome, a lowly born man as born of aristocracy, and so on; and ajnanam, ignorance, non-discriminating knowledge, false conception regarding what ought to be and ought not to be done; are (the attributes) abhijatasya, of one destined to have;-destined for what; in answer the Lord says-asurim, demoniacal; sampadam, nature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.4॥ अब आगे आसुरी सम्पत्ति कही जाती है --, दम्भ -- धर्मध्वजीपन; दर्प
--- धनपरिवार आदिके निमित्तसे होनेवाला गर्व; अतिमान -- पहले कही हुई
-अपनेमें अतिशय पूज्य भावना तथा क्रोध और पारुष्य यानी कठोर वचन जैसे (
-आक्षेपसे ) कानेको अच्छे नेत्रोंवाला; कुरूपको रूपवान् और हीन जातिवालेको
-उत्तम जातिवाला बतलाना इत्यादि। अज्ञान अर्थात् अविवेक -- कर्तव्य और
-अकर्तव्यादिके विषयमें उलटा निश्चय करना। हे पार्थ ये सब लक्षण; आसुरी
-सम्पत्तिको ग्रहण करके उत्पन्न हुए मनुष्यके हैं; अर्थात् जो असुरोंकी
-सम्पत्ति है उससे युक्त होकर उत्पन्न हुए मनुष्यके चिह्न हैं।  
-  
-,
+॥16.4॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.4॥ आदेयत्वेन दैवीं संपदम् उक्त्वा हेयत्वेनासुरीं संपदम् आह --
-**अथेति।** उत्सेको मदो महद्-अवधीरणाहेतुः;
-आत्मन्युत्कृष्टत्वाध्यारोपो ऽतिमानः; क्रोधस् तु कोपापर-पर्यायः
-स्व-परापकार-प्रवृत्ति-हेतुर् नेत्रादि-विकार–लिङ्गो ऽन्तःकरण-वृत्ति-विशेषः।  
-परुषो
-निष्ठुरः प्रत्यक्ष-रूक्षवाक् तस्य भावः पारुष्यं।  
-तदुदाहरति -- **यथेति।**
+॥16.4॥
+
+</details>
+
+</details>
+
+  
+**अतिमानः** पूर्वोक्तः।   
+**क्रोधश् च।  
+पारुष्यम् एव च** परुष-वचनम् -- यथा काणम् चक्षुष्मान् विरूपम् रूपवान् हीनाभिजनम् उत्तमाभिजनः इत्यादि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अब आगे आसुरी सम्पत्ति कही जाती है --, दम्भ -- धर्मध्वजीपन; दर्प -- धनपरिवार आदिके निमित्तसे होनेवाला गर्व; अतिमान -- पहले कही हुई अपनेमें अतिशय पूज्य भावना तथा क्रोध और पारुष्य यानी कठोर वचन जैसे ( आक्षेपसे ) कानेको अच्छे नेत्रोंवाला; कुरूपको रूपवान् और हीन जातिवालेको उत्तम जातिवाला बतलाना इत्यादि।
+
+</details>
+
+</details>
+
+  
+**अज्ञानं च** अविवेक-ज्ञानं कर्तव्याकर्तव्यादि-विषय-मिथ्या-प्रत्ययः।   
+**अभिजातस्य पार्थ।** किम् अभिजातस्येति; आह -- संपदम् आसुरीम् असुराणां **संपत्** आसुरी ताम् अभिजातस्य इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अज्ञान अर्थात् अविवेक -- कर्तव्य और अकर्तव्यादिके विषयमें उलटा निश्चय करना। हे पार्थ ये सब लक्षण; आसुरी सम्पत्तिको ग्रहण करके उत्पन्न हुए मनुष्यके हैं; अर्थात् जो असुरोंकी सम्पत्ति है उससे युक्त होकर उत्पन्न हुए मनुष्यके चिह्न हैं।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आदेयत्वेन दैवीं संपदम् उक्त्वा हेयत्वेनासुरीं संपदम् आह -- **अथेति।** उत्सेको मदो महद्-अवधीरणाहेतुः; आत्मन्युत्कृष्टत्वाध्यारोपो ऽतिमानः; क्रोधस् तु कोपापर-पर्यायः स्व-परापकार-प्रवृत्ति-हेतुर् नेत्रादि-विकार–लिङ्गो ऽन्तःकरण-वृत्ति-विशेषः। परुषो निष्ठुरः प्रत्यक्ष-रूक्षवाक् तस्य भावः पारुष्यं। तदुदाहरति -- **यथेति।**
+
+</details>
+
+</details>
+
+  
+अनयोः संपदोः कार्यम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The conseences of these natures are being stated:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 तामभिजातस्य दम्भादीन् यज्ञानान्तानि भवन्तीत्यनुषज्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -172,5 +198,4 @@ Ostentation, arrogance and self-conceit, anger as also insolence, and ignorance,
 कस्यैतानि विशेषणानि भवन्तीत्यत आह—अभि जातस्येति ।  
 हे पार्थ ! असुराणाम् इयमासुरी संपद्-राजसी, तामभि जातस्य पुरुषस्य दम्भादीन् यज्ञानान्तानि ज्ञानानधिकारितासूचकानि षड् लिङ्गानि भवन्ति ।  
 अनयोः संपदोः फलमाह—
-</details>
 </details>

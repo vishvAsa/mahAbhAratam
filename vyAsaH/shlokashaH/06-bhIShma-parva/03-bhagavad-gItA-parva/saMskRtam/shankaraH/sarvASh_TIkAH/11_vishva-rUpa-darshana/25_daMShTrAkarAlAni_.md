@@ -6,51 +6,85 @@ title = "25 दंष्ट्राकरालानि च"
 
 ॥11.25॥ --,**दंष्ट्राकरालानि** दंष्ट्राभिः करालानि विकृतानि **ते तव मुखानि दृष्ट्वैव** उपलभ्य **  
 कालानल-संनिभानि** प्रलय-काले लोकानां दाहकः अग्निः कालानलः  
-तत्-सदृशानि कालानल-संनिभानि मुखानि दृष्ट्वेत्य् एतत्।  
-**दिशः** पूर्वापर-विवेकेन **न जाने** दिङ्मूढो जातः अस्मि।  
-अतः **न लभे च** न उपलभे च **शर्म** सुखम्।  
-अतः **प्रसीद** प्रसन्नो भव हे **देवेश; जगन्निवास**॥  
-येभ्यो मम पराजयाशङ्का या आसीत् सा च अपगता।  
-,यतः --,
-</details>
+तत्-सदृशानि कालानल-संनिभानि मुखानि दृष्ट्वेत्य् एतत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.25॥ --,**दंष्ट्राकरालानि** दंष्ट्राभिः करालानि विकृतानि **ते तव मुखानि दृष्ट्वैव** उपलभ्य **कालानलसंनिभानि** प्रलयकाले लोकानां दाहकः अग्निः कालानलः तत्सदृशानि कालानलसंनिभानि मुखानि दृष्ट्वेत्येतत्। **दिशः** पूर्वापरविवेकेन **न जाने** दिङ्मूढो जातः अस्मि। अतः **न लभे च** न उपलभे च **शर्म** सुखम्। अतः **प्रसीद** प्रसन्नो भव हे **देवेश; जगन्निवास**॥ येभ्यो मम पराजयाशङ्का या आसीत् सा च अपगता। ,यतः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.25 Drstva eva, having merely seen; te, Your; mukhani, mouths;
-damstra-karalani, made terrible with (their) teeth; and
-kala-anala-sannibhani, resembling the fire of Dissolution is kalanala;
-similar to that; na jane, I have lost; the sense of disah, direction-I
-do not know the directions as to which is East or which is West; and
-hence, na labhe, find no; sarma, comfort. Therefore, prasida, be
-gracious; devesa, O Lord of gods; jagannivasa, O Abode of the Universe!
-'The apprehension which was there of my getting defeated by those
-offers, that too has cleared away, since-'
+11.25 Drstva eva, having merely seen; te, Your; mukhani, mouths; damstra-karalani, made terrible with (their) teeth; and kala-anala-sannibhani, resembling the fire of Dissolution is kalanala; similar to that; na jane, I have lost; the sense of disah, direction-I do not know the directions as to which is East or which is West; and hence, na labhe, find no; sarma, comfort.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.25॥ क्योंकि --, दाढ़ोंसे युक्त भयंकर -- विकराल आकृतिवाले और
-कालाग्निके समान अर्थात् प्रलयकालमें लोकोंको भस्मीभूत करनेवाली जो
-कालाग्नि है; उसके समान आपके मुखोंको देखकर मैं इन दिशाओंको पूर्व और
-पश्चिमके विवेकपूर्वक नहीं जानता हूँ अर्थात् मुझे दिग्भ्रम हो गया है।
-इसीसे ( आपके स्वरूपका दर्शन करते हुए भी ) मुझे विश्राम -- सुख नहीं मिल
-रहा है; सो हे देवेश हे जगन्निवास आप प्रसन्न होइये।  
-  
-,
+॥11.25॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.25॥ दृश्यमाने ऽपि भगवद्-देहे परितोषाद्य्-अभावे कारणान्तरं
-प्रश्न-पूर्वकम् आह -- **कस्माद् इति।** दृष्ट्वैवेत्य् एव कारेण
-प्राप्तिर् व्यावर्त्यते।
+॥11.25॥
+
+</details>
+
+</details>
+
+  
+**दिशः** पूर्वापर-विवेकेन **न जाने** दिङ्मूढो जातः अस्मि।   
+अतः **न लभे च** न उपलभे च **शर्म** सुखम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि --, दाढ़ोंसे युक्त भयंकर -- विकराल आकृतिवाले और कालाग्निके समान अर्थात् प्रलयकालमें लोकोंको भस्मीभूत करनेवाली जो कालाग्नि है; उसके समान आपके मुखोंको देखकर मैं इन दिशाओंको पूर्व और पश्चिमके विवेकपूर्वक नहीं जानता हूँ अर्थात् मुझे दिग्भ्रम हो गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृश्यमाने ऽपि भगवद्-देहे परितोषाद्य्-अभावे कारणान्तरं प्रश्न-पूर्वकम् आह -- **कस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+अतः **प्रसीद** प्रसन्नो भव हे **देवेश; जगन्निवास**॥   
+येभ्यो मम पराजयाशङ्का या आसीत् सा च अपगता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, prasida, be gracious; devesa, O Lord of gods; jagannivasa, O Abode of the Universe! 'The apprehension which was there of my getting defeated by those offers, that too has cleared away, since-'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसीसे ( आपके स्वरूपका दर्शन करते हुए भी ) मुझे विश्राम -- सुख नहीं मिल रहा है; सो हे देवेश हे जगन्निवास आप प्रसन्न होइये।  
+  
+,
+
+</details>
+
+</details>
+
+  
+,यतः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्ट्वैवेत्य् एव कारेण प्राप्तिर् व्यावर्त्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -124,5 +158,4 @@ Having seen Thy mouths which are fearful with tusks and resemble Time's Fires, I
 किं च मनः-प्रसाद-लक्षणं शर्म सुखं न लभे ।  
 यत एवम् अतो जगन्निवास ! प्रसीद प्रसन्नो भव ।  
 अस्माकं जयः परेषां पराजयश् च विस्पष्टम् अवलोकित इत्याह—अमी इति पञ्चभिः ।
-</details>
 </details>

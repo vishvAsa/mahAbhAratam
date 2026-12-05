@@ -6,81 +6,121 @@ title = "32 एवम् बहुविधा"
 
 ॥4.32॥ **एवं** यथोक्ता **बहु-विधा** बहु-प्रकारा **यज्ञाः वितताः** विस्तीर्णाः **ब्रह्मणो** वेदस्य **मुखे** द्वारे  
 वेद-द्वारेण अवगम्यमानाः ब्रह्मणो मुखे वितता उच्यन्ते  
-तद् यथा वाचि हि प्राणं जुहुमः इत्य्-आदयः।  
-**कर्मजान्** कायिक-वाचिक-मानस-कर्मोद्भवान् **विद्धि  
-तान् सर्वान्** अनात्मजान् निर्व्यापारो हि आत्मा।  
-अत **एवं ज्ञात्वा विमोक्ष्यसे** अशुभात्।  
-न मद्-व्यापारा इमे निर्व्यापारो ऽहम् उदासीन इत्य्-एवं ज्ञात्वा  
-अस्मात् सम्यग्-दर्शनात् मोक्ष्यसे संसार-बन्धनात् इत्य् अर्थः॥  
-ब्रह्मार्पणम् इत्यादि-श्लोकेन सम्यग्-दर्शनस्य यज्ञत्वं संपादितम्।  
-यज्ञाश् च अनेके उपदिष्टाः।  
-तैः सिद्ध-पुरुषार्थ-प्रयोजनैः ज्ञानं स्तूयते।  
-कथम्
-</details>
+तद् यथा वाचि हि प्राणं जुहुमः इत्य्-आदयः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.32॥ **एवं** यथोक्ता **बहुविधा** बहुप्रकारा **यज्ञाः वितताः** विस्तीर्णाः **ब्रह्मणो** वेदस्य **मुखे** द्वारे वेदद्वारेण अवगम्यमानाः ब्रह्मणो मुखे वितता उच्यन्ते तद्यथा वाचि हि प्राणं जुहुमः इत्यादयः। **कर्मजान्** कायिकवाचिकमानसकर्मोद्भवान् **विद्धि तान् सर्वान्** अनात्मजान् निर्व्यापारो हि आत्मा। अत **एवं ज्ञात्वा विमोक्ष्यसे** अशुभात्। न मद्व्यापारा इमे निर्व्यापारोऽहम् उदासीन इत्येवं ज्ञात्वा अस्मात् सम्यग्दर्शनात् मोक्ष्यसे संसारबन्धनात् इत्यर्थः॥ ब्रह्मार्पणम् इत्यादिश्लोकेन सम्यग्दर्शनस्य यज्ञत्वं संपादितम्। यज्ञाश्च अनेके उपदिष्टाः। तैः सिद्धपुरुषार्थप्रयोजनैः ज्ञानं स्तूयते। कथम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.32 Evam, thus; bahu-vidha yajnah, various kinds of sacrifices as
-described; vitatah, lie spread; mukhe, at the mouth, at the door;
-brahmanah, of the Vedas. Those which are known through the Vedas- as for
-instance, 'We offer the vital force into speech', etc.-are said to be
-vitatah, spread, elaborated; mukhe, at the mouth; brahmanah, of the
-Vedas. Viddhi, know; tan, them; sarvan, all; to be karmajan, born of
-action, accoplished through the activities of body, speech and mind, but
-not born of the Self. For the Self is actionless. Hence, jnatva,
-knowing; evam, thus; vimoksyase, you will become liberated from evil. By
-knowing thus- 'These are not my actions; I am actionless and
-detached'-You will be freed from worldly bondage as a result of this
-full enlightenment. This is the purport. Through the verse beginning
-with, 'The ladle is Brahman' etc., complete Illumination has been
-represented as a sacrifice. And sacrifices of various kinds have been
-taught. With the help of \[Some translate this as: As compared
-with৷৷.-Tr.\] those (sacrifices) that are meant for accomplishing
-desireable human ends, Knowledge (considered as a sacrifice) is being
-extolled: How;
+4.32 Evam, thus; bahu-vidha yajnah, various kinds of sacrifices as described; vitatah, lie spread; mukhe, at the mouth, at the door; brahmanah, of the Vedas. Those which are known through the Vedas- as for instance, 'We offer the vital force into speech', etc.-are said to be vitatah, spread, elaborated; mukhe, at the mouth; brahmanah, of the Vedas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.32॥ इसी प्रकार उपर्युक्त बहुत प्रकारके यज्ञ ब्रह्मके यानी वेदके
-मुखमें विस्तृत हैं। वेदद्वारा ही सब यज्ञ जाननेमें आते हैं इसी अभिप्रायसे
-ब्रह्मके मुखमें विस्तारित हैं ऐसा कहा है। जैसे हम वाणीमें ही प्राणोंको
-हवन करते हैं इत्यादि ( इसी तरह अन्य सब यज्ञोंका भी वेदमें विधान है )। उन
-सब यज्ञोंको तू कर्मजकायिक वाचिक और मानसिक क्रियाद्वारा ही होनेवाले जान
-वे यज्ञ आत्मासे होनेवाले नहीं हैं क्योंकि आत्मा हलनचलन आदि क्रियाओंसे
-रहित है। सुतरां इस प्रकार जानकर तू अशुभसे मुक्त हो जायगा अर्थात् यह सब
-कर्म मेरेद्वारा सम्पादित नहीं हैं मैं तो निष्क्रिय और उदासीन हूँ इस
-प्रकार जानकर इस सम्यक् ज्ञानके प्रभावसे तू संसारबन्धनसे मुक्त हो जायगा।
+॥4.32॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.32॥ उक्तानां यज्ञानां वेद-मूलकत्वेनोत्प्रेक्षा निबन्धनत्वं निरस्यति
-**एवम् इति।  
-आत्म-व्यापार-साध्यत्वम् उक्त-कर्मणाम् आशङ्क्य दूषयति** कर्म-जानिति।
-**आत्मनो निर्व्यापारत्व-ज्ञाने फलम् आह** एवम् इति।  
-**कथं यथोक्तानां यज्ञानां
-वेदस्य मुखे विस्तीर्णत्वमित्याशङ्क्याह** वेद-द्वारेणेति।
-**तेनावगम्यमानत्वमेवोदाहरति** तद् यथेति।**एतद्ध स्म वै तत्-पूर्वे विद्वांस
-आहुः इत्य् उपक्रम्याध्ययनाद्याक्षिप्य  
-हेत्व्-आकाङ्क्षायामुक्तं** वाचि हीति।
-**ज्ञान-शक्तिमद्-विषये क्रिया-शक्तिमद्-उपसंहारो ऽत्र विवक्षितः-प्राणे वा वाचं
-यो ह्येव प्रभवः स एवाप्ययः इति वाक्यम् आदि-शब्दार्थः।  
-ज्ञान-शक्तिमतां
-क्रिया-शक्तिमतां चान्यान्योत्पत्ति-प्रलयत्वात् तद् अभावे
-नाध्ययनादि-सिद्धिर् इत्य् अर्थः।  
-कर्मणाम् आत्म-जन्यत्वाभावे हेतुम् आह**
-निर्व्यापारो हीति।  
-**तस्य च निर्व्यापारत्वं फलवत्त्वाज्ज्ञातव्यमित्याह**
-अत इति।  
-**एवं ज्ञानम् एव ज्ञापयन्नुक्तं व्यनक्ति** नेत्यादिना।
+॥4.32॥ उक्तानां यज्ञानां वेद-मूलकत्वेनोत्प्रेक्षा निबन्धनत्वं निरस्यति **एवम् इति।  
+आत्म-व्यापार-साध्यत्वम् उक्त-कर्मणाम् आशङ्क्य दूषयति** कर्म-जानिति। **आत्मनो निर्व्यापारत्व-ज्ञाने फलम् आह** एवम् इति। **कथं यथोक्तानां यज्ञानां वेदस्य मुखे विस्तीर्णत्वमित्याशङ्क्याह** वेद-द्वारेणेति।
+
+</details>
+
+</details>
+
+  
+**कर्मजान्** कायिक-वाचिक-मानस-कर्मोद्भवान् **विद्धि  
+तान् सर्वान्** अनात्मजान् निर्व्यापारो हि आत्मा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Viddhi, know; tan, them; sarvan, all; to be karmajan, born of action, accoplished through the activities of body, speech and mind, but not born of the Self. For the Self is actionless.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसी प्रकार उपर्युक्त बहुत प्रकारके यज्ञ ब्रह्मके यानी वेदके मुखमें विस्तृत हैं।
+
+</details>
+
+</details>
+
+  
+अत **एवं ज्ञात्वा विमोक्ष्यसे** अशुभात्।   
+न मद्-व्यापारा इमे निर्व्यापारो ऽहम् उदासीन इत्य्-एवं ज्ञात्वा  
+अस्मात् सम्यग्-दर्शनात् मोक्ष्यसे संसार-बन्धनात् इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, jnatva, knowing; evam, thus; vimoksyase, you will become liberated from evil. By knowing thus- 'These are not my actions; I am actionless and detached'-You will be freed from worldly bondage as a result of this full enlightenment.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वेदद्वारा ही सब यज्ञ जाननेमें आते हैं इसी अभिप्रायसे ब्रह्मके मुखमें विस्तारित हैं ऐसा कहा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**तेनावगम्यमानत्वमेवोदाहरति** तद् यथेति। **एतद्ध स्म वै तत्-पूर्वे विद्वांस आहुः इत्य् उपक्रम्याध्ययनाद्याक्षिप्य  
+हेत्व्-आकाङ्क्षायामुक्तं** वाचि हीति। **ज्ञान-शक्तिमद्-विषये क्रिया-शक्तिमद्-उपसंहारो ऽत्र विवक्षितः-प्राणे वा वाचं यो ह्येव प्रभवः स एवाप्ययः इति वाक्यम् आदि-शब्दार्थः।  
+ज्ञान-शक्तिमतां क्रिया-शक्तिमतां चान्यान्योत्पत्ति-प्रलयत्वात् तद् अभावे नाध्ययनादि-सिद्धिर् इत्य् अर्थः।  
+कर्मणाम् आत्म-जन्यत्वाभावे हेतुम् आह** निर्व्यापारो हीति। **तस्य च निर्व्यापारत्वं फलवत्त्वाज्ज्ञातव्यमित्याह** अत इति। **एवं ज्ञानम् एव ज्ञापयन्नुक्तं व्यनक्ति** नेत्यादिना।
+
+</details>
+
+</details>
+
+  
+ब्रह्मार्पणम् इत्यादि-श्लोकेन सम्यग्-दर्शनस्य यज्ञत्वं संपादितम्।   
+यज्ञाश् च अनेके उपदिष्टाः।   
+तैः सिद्ध-पुरुषार्थ-प्रयोजनैः ज्ञानं स्तूयते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the purport. Through the verse beginning with, 'The ladle is Brahman' etc., complete Illumination has been represented as a sacrifice.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे हम वाणीमें ही प्राणोंको हवन करते हैं इत्यादि ( इसी तरह अन्य सब यज्ञोंका भी वेदमें विधान है )। उन सब यज्ञोंको तू कर्मजकायिक वाचिक और मानसिक क्रियाद्वारा ही होनेवाले जान वे यज्ञ आत्मासे होनेवाले नहीं हैं क्योंकि आत्मा हलनचलन आदि क्रियाओंसे रहित है।
+
+</details>
+
+</details>
+
+  
+कथम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And sacrifices of various kinds have been taught. With the help of \[Some translate this as: As compared with৷৷.-Tr.\] those (sacrifices) that are meant for accomplishing desireable human ends, Knowledge (considered as a sacrifice) is being extolled: How;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां इस प्रकार जानकर तू अशुभसे मुक्त हो जायगा अर्थात् यह सब कर्म मेरेद्वारा सम्पादित नहीं हैं मैं तो निष्क्रिय और उदासीन हूँ इस प्रकार जानकर इस सम्यक् ज्ञानके प्रभावसे तू संसारबन्धनसे मुक्त हो जायगा।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -169,5 +209,4 @@ Thus manifold sacrifices are spread at the mouth of Brahman. Know them all as bo
 ऽपरोक्षीकृत्य स्वाविद्या-प्रतिभा-संसृति-व्यापृति–रूपादशुभान् मोक्ष्यसे विमुक्तो भवतीत्यर्थः ।  
 ब्रह्मार्पणमित्यादिना प्रतिपादितो यो ऽयं ज्ञान-यज्ञः तस्य साधनत्वेन  
 अनेकयज्ञाः प्रतिपादिताः; तेषामुपयेत्वात् ज्ञान-यज्ञ एव श्रेयानित्याह—
-</details>
 </details>

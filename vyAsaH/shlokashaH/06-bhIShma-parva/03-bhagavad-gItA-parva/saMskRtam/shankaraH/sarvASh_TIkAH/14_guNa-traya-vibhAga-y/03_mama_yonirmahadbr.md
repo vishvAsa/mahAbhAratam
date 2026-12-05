@@ -4,72 +4,85 @@ title = "03 मम योनिर्महद्ब्रह्म"
 
 <details><summary>शङ्करः</summary>
 
-॥14.3॥ --,**मम** स्व-भूता मदीया माया त्रिगुणात्मिका प्रकृतिः **योनिः** सर्व-भूतानां कारणम्।  
-सर्व-कार्येभ्यो महत्त्वात् भरणाच् च स्व-विकाराणां **महत् ब्रह्म** इति योनिर् एव विशिष्यते।  
-**तस्मिन्** महति ब्रह्मणि योनौ **गर्भं** हिरण्य-गर्भस्य जन्मनः बीजं  
-सर्व-भूत-जन्म-कारणं बीजं **दधामि** निक्षिपामि  
-क्षेत्र-क्षेत्रज्ञ-प्रकृति-द्वय-शक्तिमान् ईश्वरः **अहम्;** अविद्या-काम–कर्मोपाधि-स्वरूपानुविधायिनं क्षेत्रज्ञं क्षेत्रेण संयोजयामि इत्य् अर्थः।  
-**संभवः** उत्पत्तिः **सर्व-भूतानां** हिरण्य-गर्भोत्पत्ति-द्वारेण ततः तस्मात् गर्भाधानात् **भवति** हे **भारत**॥
-</details>
+॥14.3॥ --,**मम** स्व-भूता मदीया माया त्रिगुणात्मिका प्रकृतिः **योनिः** सर्व-भूतानां कारणम्।   
+सर्व-कार्येभ्यो महत्त्वात् भरणाच् च स्व-विकाराणां **महत् ब्रह्म** इति योनिर् एव विशिष्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.3॥ --,**मम** स्वभूता मदीया माया त्रिगुणात्मिका प्रकृतिः **योनिः** सर्वभूतानां कारणम्। सर्वकार्येभ्यो महत्त्वात् भरणाच्च स्वविकाराणां **महत् ब्रह्म** इति योनिरेव विशिष्यते। **तस्मिन्** महति ब्रह्मणि योनौ **गर्भं** हिरण्यगर्भस्य जन्मनः बीजं सर्वभूतजन्मकारणं बीजं **दधामि** निक्षिपामि क्षेत्रक्षेत्रज्ञप्रकृतिद्वयशक्तिमान् ईश्वरः **अहम्;** अविद्याकामकर्मोपाधिस्वरूपानुविधायिनं क्षेत्रज्ञं क्षेत्रेण संयोजयामि इत्यर्थः। **संभवः** उत्पत्तिः **सर्वभूतानां** हिरण्यगर्भोत्पत्तिद्वारेण ततः तस्मात् गर्भाधानात् **भवति** हे **भारत**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.3 Mama, My own Maya, i.e. Prakrti consisting of the three alities,
-which belongs to Me; is the yonih, womb \[Here Ast. adds 'karanam,
-cause' (-off all the creatures).-Tr.\] for all the creatures. Since it
-(Prakrti) is great (mahat) as compared with all its effects, and it is
-the sustainer (brahma) \[Prakrti is brahma since it permeates all of its
-own products.-A.G.\] of all its own transformations, therefore the womb
-itself is alified as mahat brahma. Tasmin, in that, in the womb which is
-the great-sustainer; aham, I, God, possessed of the power in the form of
-the two aspects, viz the field and the Knower of the field; dadhami,
-place, deposit; garbham, the seed-the seed of the birth of
-Hiranayagarbha, te seed which is the cause of the birth of all things-;
-i.e., I bring the field into association with the Knower of the field
-who conforms to the nature of the limiting adjuncts, viz ignorance,
-desire and activity. Tatah, from that, from that deposition of the seed;
-O scion of the Bharata dynasty, bhavati, occurs; sambhavah, the birth,
-origination; sarva-bhutanam, of all things, following the birth of
-Hiranyagarbha.
+14.3 Mama, My own Maya, i.e. Prakrti consisting of the three alities, which belongs to Me; is the yonih, womb \[Here Ast. adds 'karanam, cause' (-off all the creatures).-Tr.\] for all the creatures. Since it (Prakrti) is great (mahat) as compared with all its effects, and it is the sustainer (brahma) \[Prakrti is brahma since it permeates all of its own products.-A.G.\] of all its own transformations, therefore the womb itself is alified as mahat brahma.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.3॥ अब यह बतलाते हैं कि इस प्रकारका क्षेत्र और क्षेत्रज्ञका संयोग
-भूतोंका कारण है --, मुझ ईश्वरकी माया -- त्रिगुणमयी प्रकृति; समस्त
-भूतोंकी योनि अर्थात् कारण है। समस्त कार्योंसे यानी उत्पत्तिशील वस्तुओंसे
-बड़ी होनेके कारण और अपने विकारोंको धारण करनेवाली होनेसे प्रकृति ही महत्
-ब्रह्म इस विशेषणसे विशेषित की गयी है। उस महत् ब्रह्मरूप योनिमें; मैं --
-क्षेत्र और क्षेत्रज्ञ इन दो प्रकृतिरूप शक्तियोंवाला ईश्वर; हिरण्यगर्भके
-जन्मके बीजरूप गर्भको; यानी सब भूतोंकी उत्पत्तिके कारणरूप बीजको; स्थापित
-किया करता हूँ। अर्थात् अविद्या; कामना; कर्म और उपाधिके स्वरूपका अनुवर्तन
-करनेवाले क्षेत्रको क्षेत्रज्ञसे संयुक्त किया करता हूं। हे भारत उस
-गर्भाधानसे हिरण्यगर्भकी उत्पत्तिद्वारा समस्त भूतोंकी उत्पत्ति होती है।
+॥14.3॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.3॥ ज्ञानस्तुत्या तदभिमुखायावहितचेतसे विवक्षितमर्थमाह --
-**क्षेत्रेति।** स्वरूपत्वेन स्वभूतत्वं वारयति -- **मदीयेति।** ईश्वरीं
-चिच्छक्तिं व्यावर्तयति -- **त्रिगुणात्मिकेति।** साङ्ख्यीयप्रकृतिरपि
-मदीयेति व्यावर्तिता। योनिशब्देन सर्वाणि भवनयोग्यानि कार्याणि
-प्रत्युपादानत्वमभिप्रेतमित्याह -- **सर्वभूतानामिति।** प्रकृतेर्महत्त्वं
-साधयति -- **सर्वेति।** सर्वकार्यव्याप्तिमादाय योनावेव ब्रह्मशब्दः।
-लिङ्गवैषम्यान्महद्ब्रह्मेत्यर्थान्तरं किंचिदित्याशङ्क्याह --
-**योनिरिति।** तस्मिन्नित्यादि व्याचष्टे -- **तस्मिन्निति।** ईदृशस्य
-क्षेत्रक्षेत्रज्ञसंयोगस्य भूतकारणत्वमिति वक्तुमुपक्रम्य
-किमिदमन्यदादर्शितमित्याशङ्क्याह -- **क्षेत्रेति।**
-गर्भशब्देनोक्तसंयोगस्य फलं दर्शयति -- **संभव इति।**आदिकर्ता स भूतानाम्
-इति स्मृत्या हिरण्यगर्भकार्यत्वावगमाद्भूतानां कथं  
+॥14.3॥ ज्ञानस्तुत्या तदभिमुखायावहितचेतसे विवक्षितमर्थमाह -- **क्षेत्रेति।** स्वरूपत्वेन स्वभूतत्वं वारयति -- **मदीयेति।**
+
+</details>
+
+</details>
+
+  
+**तस्मिन्** महति ब्रह्मणि योनौ **गर्भं** हिरण्य-गर्भस्य जन्मनः बीजं  
+सर्व-भूत-जन्म-कारणं बीजं **दधामि** निक्षिपामि  
+क्षेत्र-क्षेत्रज्ञ-प्रकृति-द्वय-शक्तिमान् ईश्वरः **अहम्;** अविद्या-काम–कर्मोपाधि-स्वरूपानुविधायिनं क्षेत्रज्ञं क्षेत्रेण संयोजयामि इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tasmin, in that, in the womb which is the great-sustainer; aham, I, God, possessed of the power in the form of the two aspects, viz the field and the Knower of the field; dadhami, place, deposit; garbham, the seed-the seed of the birth of Hiranayagarbha, te seed which is the cause of the birth of all things-; i.e., I bring the field into association with the Knower of the field who conforms to the nature of the limiting adjuncts, viz ignorance, desire and activity.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अब यह बतलाते हैं कि इस प्रकारका क्षेत्र और क्षेत्रज्ञका संयोग भूतोंका कारण है --, मुझ ईश्वरकी माया -- त्रिगुणमयी प्रकृति; समस्त भूतोंकी योनि अर्थात् कारण है। समस्त कार्योंसे यानी उत्पत्तिशील वस्तुओंसे बड़ी होनेके कारण और अपने विकारोंको धारण करनेवाली होनेसे प्रकृति ही महत् ब्रह्म इस विशेषणसे विशेषित की गयी है। उस महत् ब्रह्मरूप योनिमें; मैं -- क्षेत्र और क्षेत्रज्ञ इन दो प्रकृतिरूप शक्तियोंवाला ईश्वर; हिरण्यगर्भके जन्मके बीजरूप गर्भको; यानी सब भूतोंकी उत्पत्तिके कारणरूप बीजको; स्थापित किया करता हूँ। अर्थात् अविद्या; कामना; कर्म और उपाधिके स्वरूपका अनुवर्तन करनेवाले क्षेत्रको क्षेत्रज्ञसे संयुक्त किया करता हूं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ईश्वरीं चिच्छक्तिं व्यावर्तयति -- **त्रिगुणात्मिकेति।** साङ्ख्यीयप्रकृतिरपि मदीयेति व्यावर्तिता। योनिशब्देन सर्वाणि भवनयोग्यानि कार्याणि प्रत्युपादानत्वमभिप्रेतमित्याह -- **सर्वभूतानामिति।** प्रकृतेर्महत्त्वं साधयति -- **सर्वेति।** सर्वकार्यव्याप्तिमादाय योनावेव ब्रह्मशब्दः। लिङ्गवैषम्यान्महद्ब्रह्मेत्यर्थान्तरं किंचिदित्याशङ्क्याह -- **योनिरिति।**
+
+</details>
+
+</details>
+
+  
+**संभवः** उत्पत्तिः **सर्व-भूतानां** हिरण्य-गर्भोत्पत्ति-द्वारेण ततः तस्मात् गर्भाधानात् **भवति** हे **भारत**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tatah, from that, from that deposition of the seed; O scion of the Bharata dynasty, bhavati, occurs; sambhavah, the birth, origination; sarva-bhutanam, of all things, following the birth of Hiranyagarbha.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे भारत उस गर्भाधानसे हिरण्यगर्भकी उत्पत्तिद्वारा समस्त भूतोंकी उत्पत्ति होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्मिन्नित्यादि व्याचष्टे -- **तस्मिन्निति।** ईदृशस्य क्षेत्रक्षेत्रज्ञसंयोगस्य भूतकारणत्वमिति वक्तुमुपक्रम्य किमिदमन्यदादर्शितमित्याशङ्क्याह -- **क्षेत्रेति।** गर्भशब्देनोक्तसंयोगस्य फलं दर्शयति -- **संभव इति।**आदिकर्ता स भूतानाम् इति स्मृत्या हिरण्यगर्भकार्यत्वावगमाद्भूतानां कथं  
   
 यथोक्तगर्भाधाननिमित्तत्वमित्याशङ्क्याह -- **हिरण्यगर्भेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -288,5 +301,4 @@ My womb is the great Brahman; in that I place the germ; thence, O Bhârata, is t
 ततस् तस्मात् गर्भ-निधानात् चतुराननोत्पत्ति-द्वारेण  
 सर्व-भूतानां संभव उत्पत्तिर् भवति ।  
 न केवलं सृष्टि-काल एव मद्-अधिष्ठित-प्रकृति-द्वयतो भूतोत्पत्तिः, किं तु सर्वदैवेत्याह—
-</details>
 </details>

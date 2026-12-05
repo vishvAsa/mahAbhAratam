@@ -5,52 +5,58 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 <details><summary>शङ्करः</summary>
 
 ॥14.21॥ --,**कैः लिङ्गैः** चिह्नैः **त्रीन् एतान्** व्याख्यातान् **गुणान् अतीतः** अतिक्रान्तः **भवति प्रभो; किम् आचारः** कः अस्य आचारः  
-इति किम् आचारः **कथं** केन च प्रकारेण **एतान् त्रीन् गुणान् अतिवर्तते** अतीत्य वर्तते॥  
-गुणातीतस्य लक्षणं गुणातीतत्वोपायं च अर्जुनेन पृष्टः अस्मिन् श्लोके प्रश्नद्वयार्थं प्रतिवचनं श्री-भगवान् उवाच।  
-यत् तावत् कैः लिङ्गैः युक्तो गुणातीतो भवति इति; तत् शृणु --,**श्री-भगवानुवाच --,**
-</details>
+इति किम् आचारः **कथं** केन च प्रकारेण **एतान् त्रीन् गुणान् अतिवर्तते** अतीत्य वर्तते॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.21॥ --,**कैः लिङ्गैः** चिह्नैः **त्रीन् एतान्** व्याख्यातान् **गुणान् अतीतः** अतिक्रान्तः **भवति प्रभो; किमाचारः** कः अस्य आचारः इति किमाचारः **कथं** केन च प्रकारेण **एतान् त्रीन् गुणान् अतिवर्तते** अतीत्य वर्तते॥ गुणातीतस्य लक्षणं गुणातीतत्वोपायं च अर्जुनेन पृष्टः अस्मिन् श्लोके प्रश्नद्वयार्थं प्रतिवचनं श्रीभगवान् उवाच। यत् तावत् कैः लिङ्गैः युक्तो गुणातीतो भवति इति; तत् शृणु --,**श्रीभगवानुवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.21 Prabho, O Lord; kaih, by what; lingaih, signs; bhavati, is one
-(known); atitah, who has gone beyond; etan, these; trin, three; gunan,
-alities that have been explained; Kim, what; is his acarah, behaviour;
-ca, and; katham, how, in what way; ativartate, does he transcend; \[Ast.
-adds here, 'atitya vartate, (in what way) does he exist after
-transcending (the three alities);'-Tr.\] etan, these; trin, three;
-gunan, alities; In this verse the signs of one who has gone beyond the
-alities, and the means of transcending them have been asked by Arjuna.
-By way of replying to the two estions, the Lord said: 'As for the
-estion, 'With what sings does one who has gone beyond the alities become
-endowed with;", listen to them:'
+14.21 Prabho, O Lord; kaih, by what; lingaih, signs; bhavati, is one (known); atitah, who has gone beyond; etan, these; trin, three; gunan, alities that have been explained; Kim, what; is his acarah, behaviour; ca, and; katham, how, in what way; ativartate, does he transcend; \[Ast. adds here, 'atitya vartate, (in what way) does he exist after transcending (the three alities);'-Tr.\] etan, these; trin, three; gunan, alities; In this verse the signs of one who has gone beyond the alities, and the means of transcending them have been asked by Arjuna.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.21॥ ( शरीरधारी जीव ) जीता हुआ ही गुणोंको अतिक्रम करके अमृतका अनुभव
-करता है इस प्रश्नबीजको पाकर अर्जुन बोला --, हे प्रभो इन पूर्ववर्णित
-तीनों गुणोंसे अतीत -- पार हुआ पुरुष किनकिन लक्षणोंसे युक्त होता है और वह
-कैसे आचरणवाला होता है अर्थात् उसके आचरण कैसे होते हैं तथा किस प्रकारसे (
-किस उपायसे ) मनुष्य इन तीनों गुणोंसे अतीत हो सकता है।
+॥14.21॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.21॥ सम्यग्धीफलं गुणातिक्रम-पूर्वकम् अमृतत्वम् उक्तं श्रुत्वा मुक्तस्य
-लक्षणं वक्तव्यम् इति प्रकृतं विवक्षित्वा प्रश्नमुत्थापयति --
-**जीवन्नेवेति।** ये व्याख्याताः सत्त्वादयो
-गुणास् तत्-परिणाम् अभूतानध्यासान् अतिक्रान्तः सन्कैर्लिङ्गैर् ज्ञातो भवतीति तानि
-वक्तव्यानि सिद्ध्य्-अर्थं पूर्वम् अनुष्ठेयानि पश्चाद् अयत्नलभ्यानि लिङ्गानि; कानि
-तानीति पृच्छति -- **कैरिति।** यथेष्ट-चेष्टा-व्यावृत्त्य्-अर्थं प्रश्नान्तरं
--- **किम् आचार इति।** ज्ञानस्य गुणात्ययोपायस्योक्तत्वाद् उपाय-प्रकार-जिज्ञासया
-प्रश्नान्तरं -- **कथम् इति।**
+॥14.21॥ सम्यग्धीफलं गुणातिक्रम-पूर्वकम् अमृतत्वम् उक्तं श्रुत्वा मुक्तस्य लक्षणं वक्तव्यम् इति प्रकृतं विवक्षित्वा प्रश्नमुत्थापयति -- **जीवन्नेवेति।** ये व्याख्याताः सत्त्वादयो गुणास् तत्-परिणाम् अभूतानध्यासान् अतिक्रान्तः सन्कैर्लिङ्गैर् ज्ञातो भवतीति तानि वक्तव्यानि सिद्ध्य्-अर्थं पूर्वम् अनुष्ठेयानि पश्चाद् अयत्नलभ्यानि लिङ्गानि; कानि तानीति पृच्छति -- **कैरिति।** यथेष्ट-चेष्टा-व्यावृत्त्य्-अर्थं प्रश्नान्तरं -- **किम् आचार इति।**
+
+</details>
+
+</details>
+
+  
+गुणातीतस्य लक्षणं गुणातीतत्वोपायं च अर्जुनेन पृष्टः अस्मिन् श्लोके प्रश्नद्वयार्थं प्रतिवचनं श्री-भगवान् उवाच।
+
+  
+यत् तावत् कैः लिङ्गैः युक्तो गुणातीतो भवति इति; तत् शृणु --,**श्री-भगवानुवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By way of replying to the two estions, the Lord said: 'As for the estion, 'With what sings does one who has gone beyond the alities become endowed with;", listen to them:'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( शरीरधारी जीव ) जीता हुआ ही गुणोंको अतिक्रम करके अमृतका अनुभव करता है इस प्रश्नबीजको पाकर अर्जुन बोला --, हे प्रभो इन पूर्ववर्णित तीनों गुणोंसे अतीत -- पार हुआ पुरुष किनकिन लक्षणोंसे युक्त होता है और वह कैसे आचरणवाला होता है अर्थात् उसके आचरण कैसे होते हैं तथा किस प्रकारसे ( किस उपायसे ) मनुष्य इन तीनों गुणोंसे अतीत हो सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानस्य गुणात्ययोपायस्योक्तत्वाद् उपाय-प्रकार-जिज्ञासया प्रश्नान्तरं -- **कथम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -138,5 +144,4 @@ By what marks, O Lord, is he known who has crossed beyond those three guṇas? W
 पुनर् विशेष-बुभुत्सया पृच्छतीति तद् अभिप्रायानुरोधेन  
 तल्-लक्षणादिकं श्रीभगवानुवाच—प्रकाशं चेति सप्तभिः ।  
 तत्रैकेन लक्षणमाह—
-</details>
 </details>

@@ -6,60 +6,55 @@ title = "17 युक्ताहारविहारस्य"
 
 ॥6.17॥ **युक्ताहार-विहारस्य** आह्रियते इति आहारः अन्नम् विहरणं विहारः  
 पाद-क्रमः तौ युक्तौ नियत-परिमाणौ यस्य सः युक्ताहार-विहारः  
-तस्य तथा **युक्त-चेष्टस्य** युक्ता नियता चेष्टा यस्य **कर्मसु** तस्य तथा **युक्त-स्वप्नावबोधस्य** युक्तौ स्वप्नश् च अवबोधश् च तौनियत-कालौ यस्य तस्य युक्त्ताहार-विहारस्य युक्त्तचेष्टस्य कर्मसु युक्त्तस्वप्नावबोधस्य योगिनो **योगो भवति दुःखहा** दुःखानि सर्वाणि हन्तीति दुःखहा सर्व-संसार-दुःख-क्षय-कृत योगः भवतीत्यर्थः॥  
-अथ अधुना कदा युक्तो भवति इत्युच्यते
-</details>
+तस्य तथा **युक्त-चेष्टस्य** युक्ता नियता चेष्टा यस्य **कर्मसु** तस्य तथा **युक्त-स्वप्नावबोधस्य** युक्तौ स्वप्नश् च अवबोधश् च तौनियत-कालौ यस्य तस्य युक्त्ताहार-विहारस्य युक्त्तचेष्टस्य कर्मसु युक्त्तस्वप्नावबोधस्य योगिनो **योगो भवति दुःखहा** दुःखानि सर्वाणि हन्तीति दुःखहा सर्व-संसार-दुःख-क्षय-कृत योगः भवतीत्यर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.17॥ **युक्ताहारविहारस्य** आह्रियते इति आहारः अन्नम् विहरणं विहारः पादक्रमः तौ युक्तौ नियतपरिमाणौ यस्य सः युक्ताहारविहारः तस्य तथा **युक्तचेष्टस्य** युक्ता नियता चेष्टा यस्य **कर्मसु** तस्य तथा **युक्तस्वप्नावबोधस्य** युक्तौ स्वप्नश्च अवबोधश्च तौनियतकालौ यस्य तस्य युक्त्ताहारविहारस्य युक्त्तचेष्टस्य कर्मसु युक्त्तस्वप्नावबोधस्य योगिनो **योगो भवति दुःखहा** दुःखानि सर्वाणि हन्तीति दुःखहा सर्वसंसारदुःखक्षयकृत योगः भवतीत्यर्थः॥ अथ अधुना कदा युक्तो भवति इत्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.17 Yogah bhavati, Yoga becomes; duhkha-ha, a destroyer of sorrow-that
-which destroys (hanti) all sorrows (duhkhani)-, i.e., Yoga destroys all
-worldly sorrows; yukta-ahara-viharasya, of one whose eating and
-movements are regulated- ahara (lit. food) means all that is gathered
-in, \[According to the Commentator, ahara, which also means food,
-includes mental 'food as well. See Ch. 7.26.2.-Tr.\] and vihara means
-moving about, walking; one for whom these two are regulated (yukta) is
-yukta-ahara-vihara-; and also yukta-cestasya, of one whose effort
-(cesta) is moderate (yukta); karmasu, in works; similarly,
-yukta-svapna-avabodhasya, of one whose sleep (svapna) and wakefulness
-(avabodha) are temperate (yukta), have regulated periods. To him whose
-eating and movements are regulated, whose effort in work is moderate,
-whose sleep and wakefulness are temperate, Yoga becomes a destroyer of
-sorrows. When does a man become concentrated; That is being presently
-stated:
+6.17 Yogah bhavati, Yoga becomes; duhkha-ha, a destroyer of sorrow-that which destroys (hanti) all sorrows (duhkhani)-, i.e., Yoga destroys all worldly sorrows; yukta-ahara-viharasya, of one whose eating and movements are regulated- ahara (lit. food) means all that is gathered in, \[According to the Commentator, ahara, which also means food, includes mental 'food as well. See Ch. 7.26.2.-Tr.\] and vihara means moving about, walking; one for whom these two are regulated (yukta) is yukta-ahara-vihara-; and also yukta-cestasya, of one whose effort (cesta) is moderate (yukta); karmasu, in works; similarly, yukta-svapna-avabodhasya, of one whose sleep (svapna) and wakefulness (avabodha) are temperate (yukta), have regulated periods. To him whose eating and movements are regulated, whose effort in work is moderate, whose sleep and wakefulness are temperate, Yoga becomes a destroyer of sorrows.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.17॥ तो फिर योग कैसे सिद्ध होता है सो कहते हैं जो खाया जाय वह आहार
-अर्थात् अन्न और चलनाफिरनारूप जो पैरोंकी क्रिया है वह विहार यह दोनों
-जिसके नियमित परिमाणसे होते हैं और कर्मोंमें जिसकी चेष्टा नियमित परमाणसे
-होती है जिसका सोना और जागना नियतकालमें यथायोग्य होता है ऐसे यथायोग्य
-आहारविहारवाले और कर्मोंमें यथायोग्य चेष्टा करनेवाले तथा यथायोग्य सोने और
-जागनेवाले योगीका दुःखनाशक योग सिद्ध हो जाता है। सब दुःखोंको हरनेवालेका
-नाम दुःखहा है। ऐसा सब संसाररूप दुःखोंका नाश करनेवाला योग ( उस योगीका )
-सिद्ध होता है यह अभिप्राय है।
+॥6.17॥ तो फिर योग कैसे सिद्ध होता है सो कहते हैं जो खाया जाय वह आहार अर्थात् अन्न और चलनाफिरनारूप जो पैरोंकी क्रिया है वह विहार यह दोनों जिसके नियमित परिमाणसे होते हैं और कर्मोंमें जिसकी चेष्टा नियमित परमाणसे होती है जिसका सोना और जागना नियतकालमें यथायोग्य होता है ऐसे यथायोग्य आहारविहारवाले और कर्मोंमें यथायोग्य चेष्टा करनेवाले तथा यथायोग्य सोने और जागनेवाले योगीका दुःखनाशक योग सिद्ध हो जाता है। सब दुःखोंको हरनेवालेका नाम दुःखहा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.17॥ आहार-निद्रादि-नियम-विरहिणो योग-व्यतिरेकम् उक्त्वा तन्-नियमवतो
-योगान्वयमन्वाचष्टे **कथं पुनर् इत्यादिना।** अन्नस्य
-नियतत्वम् अर्धम् अशनस्येत्यादि विहारस्य नियतत्वं योजनान्न परं गच्छेद् इत्यादि
-कर्मसु चेष्टाया नियतत्वं वाङ्नियमादि रात्रौ प्रथमतो दश-घटिका-परिमिते काले
-जागरणं मध्यतः स्वपनं पुनर् अपि दश-घटिका-परिमिते जागरणम् इति
-स्वप्नावबोधयोर् नियत-कालत्वम्।  
-एवं प्रयतमानस्य योगिनो भवतो योगस्य फलम् आह
-**दुःख-हेति।** सर्वाणीत्याध्यात्मिकादि-भेदभिन्नानीत्यर्थः।
-यथोक्त-योगम् अन्तरेणापि स्वप्नादौ दुःख-निवृत्तिर् अस्तीति विशिनष्टि **सर्वेति।**
+॥6.17॥ आहार-निद्रादि-नियम-विरहिणो योग-व्यतिरेकम् उक्त्वा तन्-नियमवतो योगान्वयमन्वाचष्टे **कथं पुनर् इत्यादिना।** अन्नस्य नियतत्वम् अर्धम् अशनस्येत्यादि विहारस्य नियतत्वं योजनान्न परं गच्छेद् इत्यादि कर्मसु चेष्टाया नियतत्वं वाङ्नियमादि रात्रौ प्रथमतो दश-घटिका-परिमिते काले जागरणं मध्यतः स्वपनं पुनर् अपि दश-घटिका-परिमिते जागरणम् इति स्वप्नावबोधयोर् नियत-कालत्वम्। एवं प्रयतमानस्य योगिनो भवतो योगस्य फलम् आह **दुःख-हेति।** सर्वाणीत्याध्यात्मिकादि-भेदभिन्नानीत्यर्थः। यथोक्त-योगम् अन्तरेणापि स्वप्नादौ दुःख-निवृत्तिर् अस्तीति विशिनष्टि **सर्वेति।**
+
+</details>
+
+</details>
+
+  
+अथ अधुना कदा युक्तो भवति इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When does a man become concentrated; That is being presently stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा सब संसाररूप दुःखोंका नाश करनेवाला योग ( उस योगीका ) सिद्ध होता है यह अभिप्राय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 विशुद्ध-विज्ञान-द्वारेति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -155,5 +150,4 @@ To him whose food and recreation are moderate, whose exertion in actions is mode
 एवं जाग्रत्स्वपन्योगी नीरोगी सिद्धिभाग्भवेत् ॥ ’  
 इति स्मृत्य्-अनुरोधेन युक्तौ स्वप्नावबोधौ यस्य तस्य योगिनो योगः संसारदुःखहा भवति ।  
 एवं नियतः सन् कदा युक्तो भवतीत्यत आह—
-</details>
 </details>

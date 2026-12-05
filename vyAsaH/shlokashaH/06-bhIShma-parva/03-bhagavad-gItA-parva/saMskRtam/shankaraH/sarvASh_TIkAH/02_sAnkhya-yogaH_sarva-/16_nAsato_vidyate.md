@@ -4,385 +4,402 @@ title = "16 नासतो विद्यते"
 
 <details><summary>शङ्करः</summary>
 
-॥2.16॥  
+॥2.16॥   
   
-**न असतः** अविद्यमानस्य शीतोष्णादेः सकारणस्य न **विद्यते** नास्ति **भावो** भवनम् अस्तिता॥  
-न हि शीतोष्णादि सकारणं प्रमाणैर् निरूप्यमाणं वस्तु सम्भवति।  
-विकारो हि सः विकारश् च व्यभिचरति।  
-यथा घटादि-संस्थानं चक्षुषा निरूप्यमाणं मृद्-वयतिरेकेणानुपलब्धेर् असत् तथा सर्वो विकारः  
-कारण-व्यतिरेकेणानुपलब्धेर् असन्।  
-जन्मप्रध्वंसाभ्यां प्रागूर्ध्वं च अनुपलब्धेः कार्यस्य घटादेः मृद्-आदि-कारणस्य च तत्-कारण-व्यतिरेकेणानुपलब्धेरसत्त्वम्॥  
-तद् असत्त्वे सर्वाभाव-प्रसङ्ग इति चेत् न सर्वत्र बुद्धि-द्वयोपलब्धेः सद्-बुद्धिर् असद्-बुद्धिर् इति।  
-यद् विषया बुद्धिर् न  
-व्यभिचरति तत् सत् यद् विषया व्यभिचरति तद् असत् इति सदसद्-विभागे  
-बुद्धि-तन्त्रे स्थिते सर्वत्र द्वे बुद्धी सर्वैरुपलभ्येते समानाधिकरणे न नीलोत्पलवत् सन् घटः सन् पटः सन् हस्ती इति।  
-एवं सर्वत्र।  
-तयोर् बुद्धयोः घटादि-बुद्धिः व्यभिचरति।  
-तथा च दर्शितम्।  
-न तु सद्-बुद्धिः।  
-तस्मात् घटादि-बुद्धि-विषयः असन् व्यभिचारात् न तु सद्-बुद्धि-विषयः अव्यभिचारात्॥  
-घटे विनष्टे घट-बुद्धौ व्यभिचरन्त्यां सद्-बुद्धिर् अपि व्यभिचरतीति चेत् न पटादावपि सद्-बुद्धि-दर्शनात्।  
-विशेषण-विषयैव सा सद्-बुद्धिः॥  
-सद्-बुद्धिवत् घट-बुद्धिर् अपि घटान्तरे दृश्यत इति चेत् न पटादौ अदर्शनात्॥  
-सद्-बुद्धिर् अपि नष्टे घटे न दृश्यत इति चेत् न विशेष्याभावात्।  
-सद्-बुद्धिः विशेषण-विषया सती विशेष्याभावे विशेषणानुपपत्तौ किं-विषया स्यात् न तु पुनः सद्-बुद्धेः विषयाभावात्॥  
-एकाधिकरणत्वं घटादि-विशेष्याभावे न युक्तम् इति चेत् न इदम् उदकम् इति मरीच्यादौ अन्यतराभावे ऽपि सामानाधिकरण्य-दर्शनात्॥  
-तस्माद्देहादेः द्वन्द्वस्य च सकारणस्य असतो न विद्यते भाव इति।  
-तथा **सत**श्च आत्मनः **अभावः** अविद्यमानता न **विद्यते**  
-सर्वत्र अव्यभिचारात् इति अवोचाम॥  
-एवम् आत्मानात् मनोः सद-सतोः **उभयोर् अपि दृष्टः** उपलब्धः **अन्तो** निर्णयः सत् सद् एव असत् असद् एवेति **तु अनयोः** यथोक्तयोः **तत्त्व-दर्शिभिः।** तद् इति सर्वनाम् सर्वं च ब्रह्म  
-तस्य नाम तद् इति तद् भावः तत्त्वम् ब्रह्मणो याथात्म्यम्।  
-तत् द्रष्टुं शीलं येषां ते तत्त्व-दर्शिनः तैः तत्त्व-दर्शिभिः।  
-त्वम् अपि तत्त्व-दर्शिनां दृष्टिम् आश्रित्य  
-शोकं मोहं च हित्वा शीतोष्णादीनि नियता-नियत-रूपाणि द्वन्द्वानि विकारो ऽयमसन्नेव मरीचि-जलवन्मिथ्यावभासते  
-इति मनसि निश्चित्य तितिक्षस्व इत्य् अभिप्रायः॥  
-किं पुनस् तत् यत् सद् एव सर्वदा इति उच्यते
-</details>
+**न असतः** अविद्यमानस्य शीतोष्णादेः सकारणस्य न **विद्यते** नास्ति **भावो** भवनम् अस्तिता॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.16॥  
-  
-**न असतः** अविद्यमानस्य शीतोष्णादेः सकारणस्य न **विद्यते** नास्ति **भावो** भवनम् अस्तिता॥  
-न हि शीतोष्णादि सकारणं प्रमाणैर्निरूप्यमाणं वस्तु सम्भवति। विकारो हि सः विकारश्च व्यभिचरति। यथा घटादिसंस्थानं चक्षुषा निरूप्यमाणं मृद्वयतिरेकेणानुपलब्धेरसत् तथा सर्वो विकारः कारणव्यतिरेकेणानुपलब्धेरसन्।  
-जन्मप्रध्वंसाभ्यां प्रागूर्ध्वं च अनुपलब्धेः कार्यस्य घटादेः मृदादिकारणस्य च तत्कारणव्यतिरेकेणानुपलब्धेरसत्त्वम्॥  
-तदसत्त्वे सर्वाभावप्रसङ्ग इति चेत् न सर्वत्र बुद्धिद्वयोपलब्धेः सद्बुद्धिरसद्बुद्धिरिति। यद्विषया बुद्धिर्न  
-व्यभिचरति तत् सत् यद्विषया व्यभिचरति तदसत् इति सदसद्विभागे बुद्धितन्त्रे स्थिते सर्वत्र द्वे बुद्धी सर्वैरुपलभ्येते समानाधिकरणे न नीलोत्पलवत् सन् घटः सन् पटः सन् हस्ती इति। एवं सर्वत्र। तयोर्बुद्धयोः घटादिबुद्धिः व्यभिचरति। तथा च दर्शितम्। न तु सद्बुद्धिः। तस्मात् घटादिबुद्धिविषयः असन् व्यभिचारात् न तु सद्बुद्धिविषयः अव्यभिचारात्॥  
-घटे विनष्टे घटबुद्धौ व्यभिचरन्त्यां सद्बुद्धिरपि व्यभिचरतीति चेत् न पटादावपि सद्बुद्धिदर्शनात्। विशेषणविषयैव सा सद्बुद्धिः॥  
-सद्बुद्धिवत् घटबुद्धिरपि घटान्तरे दृश्यत इति चेत् न पटादौ अदर्शनात्॥  
-सद्बुद्धिरपि नष्टे घटे न दृश्यत इति चेत् न विशेष्याभावात्। सद्बुद्धिः विशेषणविषया सती विशेष्याभावे विशेषणानुपपत्तौ किंविषया स्यात् न तु पुनः सद्बुद्धेः विषयाभावात्॥  
-एकाधिकरणत्वं घटादिविशेष्याभावे न युक्तमिति चेत् न इदमुदकम् इति मरीच्यादौ अन्यतराभावेऽपि सामानाधिकरण्यदर्शनात्॥  
-तस्माद्देहादेः द्वन्द्वस्य च सकारणस्य असतो न विद्यते भाव इति। तथा **सत**श्च आत्मनः **अभावः** अविद्यमानता न **विद्यते** सर्वत्र अव्यभिचारात् इति अवोचाम॥  
-एवम् आत्मानात्मनोः सदसतोः **उभयोरपि दृष्टः** उपलब्धः **अन्तो** निर्णयः सत् सदेव असत् असदेवेति **तु अनयोः** यथोक्तयोः **तत्त्वदर्शिभिः।** तदिति सर्वनाम् सर्वं च ब्रह्म तस्य नाम तदिति तद्भावः तत्त्वम् ब्रह्मणो याथात्म्यम्। तत् द्रष्टुं शीलं येषां ते तत्त्वदर्शिनः तैः तत्त्वदर्शिभिः। त्वमपि तत्त्वदर्शिनां दृष्टिमाश्रित्य शोकं मोहं च हित्वा शीतोष्णादीनि नियतानियतरूपाणि द्वन्द्वानि विकारोऽयमसन्नेव मरीचिजलवन्मिथ्यावभासते इति मनसि निश्चित्य तितिक्षस्व इत्यभिप्रायः॥  
-किं पुनस्तत् यत् सदेव सर्वदा इति उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.16 Since 'the unreal has no being,' etc., for this reason also it is
-proper to bear cold, heat, etc. without becoming sorrowful or deluded.
-Asatah, of the unreal, of cold, heat, etc. together with their causes;
-na vidyate, there is no; bhavah, being, existence, reality; because
-heat, cold, etc. together with their causes are not substantially real
-when tested by means of proof. For they are changeful, and whatever is
-changeful is inconstant. As configurations like pot etc. are unreal
-since they are not perceived to be different from earth when tested by
-the eyes, so also are all changeful things unreal because they are not
-perceived to be different from their (material) causes, and also because
-they are not perceived before (their) origination and after destruction.
-Objection: If it be that \[Here Ast. has the additional words 'karyasya
-ghatadeh, the effect, viz pot etc. (and)'.-Tr.\] such (material) causes
-as earth etc. as also their causes are unreal since they are not
-perceived differently from their causes, in that case, may it not be
-urged that owing to the nonexistence of those (causes) there will arise
-the contingency of everything becoming unreal \[An entity cannot be said
-to be unreal merely because it is non-different from its cause. Were it
-to be asserted as being unreal, then the cause also should be unreal,
-because there is no entity which is not subject to the law of cuase and
-effect.\]; Vedantin: No, for in all cases there is the experience of two
-awarenesses, viz the awareness of reality, and the awareness of
-unreality. \[In all cases of perception two awarenesses are involved:
-one is invariable, and the other is variable. Since the variable is
-imagined on the invariable, therefore it is proved that there is
-something which is the substratum of all imagination, and which is
-neither a cause nor an effect.\] That in relation to which the awareness
-does not change is real; that in relation to which it changes is unreal.
-Thus, since the distinction between the real and the unreal is dependent
-on awareness, therefore in all cases (of empirical experiences) everyone
-has two kinds of awarenesses with regard to the same substratum: (As for
-instance, the experiences) 'The pot is real', 'The cloth is real', 'The
-elephant is real' (which experiences) are not like (that of) 'A blue
-lotus'. \[In the empirical experience, 'A blue lotus', there are two
-awarenesses concerned with two entities, viz the substance (lotus) and
-the ality (blueness). In the case of the experience, 'The pot is real',
-etc. the awarenesses are not concerned with substratum and alities, but
-the awareness of pot,of cloth, etc. are superimposed on the awareness of
-'reality', like that of 'water' in a mirage.\] This is how it happens
-everywhere. \[The coexistence of 'reality' and 'pot' etc. are valid only
-empirically according to the non-dualists; whereas the coexistence of
-'blueness' and 'lotus' is real according to the dualists.\] Of these two
-awareness, the awareness of pot etc. is inconstant; and thus has it been
-shown above. But the awareness of reality is not (inconstant). Therefore
-the object of the awareness of pot etc. is unreal because of
-inconstancy; but not so the object of the awareness of reality, because
-of its constancy. Objection: If it be argued that, since the awareness
-of pot also changes when the pot is destroyed, therefore the awareness
-of the pot's reality is also changeful; Vedantin: No, because in cloth
-etc. the awareness of reality is seen to persist. That awareness relates
-to the odjective (and not to the noun 'pot'). For this reason also it is
-not destroyed. \[This last sentence has been cited in the f.n. of
-A.A.-Tr.\] Objection: If it be argued that like the awareness of
-reality, the awareness of a pot also persists in other pots; Vedantin:
-No, because that (awareness of pot) is not present in (the awareness of)
-a cloth etc. Objection: May it not be that even the awareness of reality
-is not present in relation to a pot that has been destroyed; Vedantin:
-No, because the noun is absent (there). Since the awareness of reality
-corresponds to the adjective (i.e. it is used adjectivelly), therefore,
-when the noun is missing there is no possibility of its (that awareness)
-being an adjective. So, to what should it relate; But, again, the
-awareness of reality (does not cease) with the absence of an object৷৷
-\[Even when a pot is absent and the awareness of reality does not arise
-with regare to it, the awareness of reality persists in the region where
-the pot had existed. Some read nanu in place of na tu ('But, again'). In
-that case, the first portion (No,৷৷.since৷৷.adjective. So,৷৷.relate;) is
-a statement of the Vedantin, and the Objection starts from nanu punah
-sadbuddheh, etc. so, the next Objection will run thus: 'May it not be
-said that, when nouns like pot etc. are absent, the awareness of
-existence has no noun to alify, and therefore it becomes impossible for
-it (the awareness of existence) to exist in the same substratum;'-Tr.\]
-Objection: May it not be said that, when nouns like pot etc. are absent,
-(the awareness of existence has no noun to alify and therefore) it
-becomes impossible for it to exist in the same substratum; \[The
-relationship of an adjective and a noun is seen between two real
-entities. Therefore, if the relationship between 'pot' and 'reality' be
-the same as between a noun and an adjective, then both of them will be
-real entities. So, the coexistence of reality with a non-pot does not
-stand to reason.\] Vedantin: No, because in such experiences as, 'This
-water exists', (which arises on seeing a mirage etc.) it is observed
-that there is a coexistence of two objects though one of them is
-non-existent. Therefore, asatah, of the unreal, viz body etc. and the
-dualities (heat, cold, etc.), together with their causes; na vidyate,
-there is no; bhavah, being. And similarly, satah, of the real, of the
-Self; na vidyate, there is no; abhavah, nonexistence, because It is
-constant everywhere. This is what we have said. Tu, but; antah, the
-nature, the conclusion (regarding the nature of the real and the unreal)
-that the Real is verily real, and the unreal is verily unreal; ubhayoh
-api, of both these indeed, of the Self and the non-Self, of the Real and
-the unreal, as explained above; drstah, has been realized thus;
-tattva-darsibhih, by the seers of Truth. Tat is a pronoun (Sarvanama,
-lit. name of all) which can be used with regard to all. And all is
-Brahman. And Its name is tat. The abstraction of tat is tattva, the true
-nature of Brahman. Those who are apt to realize this are
-tattva-darsinah, seers of Truth. Therefore, you too, by adopting the
-vision of the men of realization and giving up sorrow and delusion,
-forbear the dualities, heat, cold, etc. some of which are definite in
-their nature, and others inconstant , mentally being convinced that this
-(phenomenal world) is changeful, verily unreal and appears falsely like
-water in a mirage. This is the idea. What, again, is that reality which
-remains verily as the Real and surely for ever; This is being answered
-in, 'But know That', etc.
+2.16 Since 'the unreal has no being,' etc., for this reason also it is proper to bear cold, heat, etc. without becoming sorrowful or deluded. Asatah, of the unreal, of cold, heat, etc. together with their causes; na vidyate, there is no; bhavah, being, existence, reality; because heat, cold, etc. together with their causes are not substantially real when tested by means of proof.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.16॥ इसलिये भी शोक और मोह न करके शीतोष्णादिको सहन करना उचित है जिससे
-कि  
-  
-वास्तवमें अविद्यमान शीतोष्णादिका और उनके कारणोंका भावहोनापन अर्थात्
-अस्तित्व है ही नहीं क्योंकि प्रमाणोंद्वारा निरूपण किये जानेपर शीतोष्णादि
-और उनके कारण कोई पदार्थ ही नहीं ठहरते  
-क्योंकि वे शीतोष्णादि सब विकार हैं और विकार सदा बदलता रहता है। जैसे
-चक्षुद्वारा निरूपण किया जानेपर घटादिका आकार मिट्टीको छोड़कर और कुछ भी
-उपलब्ध नहीं होता इसलिये असत् है वैसे ही सभी विकार कारणके सिवा उपलब्ध न
-होनेसे असत् हैं।  
-क्योंकि उत्पत्तिसे पूर्व और नाशके पश्चात् उन सबकी उपलब्धि नहीं है।  
-पू₀ मिट्टी आदि कारणकी और उसके भी कारणकी अपने कारणसे पृथक् उपलब्धि नहीं
-होनेसे उनका  
-  
-अभाव सिद्ध हुआ फिर इसी तरह उसका भी अभाव सिद्ध होनेसे सबके अभावका प्रसङ्ग
-आ जाता है।  
-उ₀ यह कहना ठीक नहीं क्योंकि सर्वत्र सत्बुद्धि और असत्बुद्धि ऐसी दो
-बुद्धियाँ उपलब्ध होती हैं।  
-  
-  
-  
-जिस पदार्थको विषय करनेवाली बुद्धि बदलती नहीं वह पदार्थ सत् है और जिसको
-विषय करनेवाली बुद्धि बदलती हो वह असत् है। इस प्रकार सत् और असत्का विभाग
-बुद्धिके अधीन है।  
-सभी जगह समानाधिकरणमें ( एक ही अधिष्ठानमें ) सबको दो बुद्धियाँ उपलब्ध
-होती हैं।  
-नील कमलके सदृश नहीं किन्तु घड़ा है कपड़ा है हाथी है इस तरह सब जगह दोदो
-बुद्धियाँ उपलब्ध होती हैं।  
-उन दोनों बुद्धियोंसे घटादिको विषय करनेवाली बुद्धि बदलती है यह पहले
-दिखलाया जा चुका है परंतु सत्बुद्धि बदलती नहीं।  
-अतः घटादि बुद्धिका विषय ( घटादि ) असत् है क्योंकि उसमें व्यभिचार (
-परिवर्तन ) होता है। परंतु सत्बुद्धिका विषय ( अस्तित्व ) असत् नहीं है
-क्योंकि उसमें व्यभिचार ( परिवर्तन ) नहीं होता।  
-पू₀ घटका नाश हो जानेपर घटविषयक बुद्धिके नष्ट होते ही सत् बुद्धि भी तो
-नष्ट हो जाती है।  
-उ₀ यह कहना ठीक नहीं क्योंकि वस्त्रादि अन्य वस्तुओंमें भी सत्बुद्धि देखी
-जाती है। वह सत्बुद्धि केवल विशेषणको ही विषय करनेवाली है।  
-पू₀ सत्बुद्धिकी तरह घटबुद्धि भी तो दूसरे घटमें दीखती है।  
-उ₀ यह ठीक नहीं क्योंकि वस्त्रादिमें नहीं दीखती।  
-पू₀ घटका नाश हो जानेपर उसमें सत्बुद्धि भी तो नही दीखती।  
-उ₀ यह ठीक नहीं क्योंकि ( वहाँ ) घटरूप विशेष्यका अभाव है। सत्बुद्धि
-विशेषणको विषय करनेवाली है अतः जब घटरूप विशेष्यका अभाव हो गया तब बिना
-विशेष्यके विशेषणकी अनुपपत्ति होनसे वह  
-  
-( सत्बुद्धि ) किसको विषय करे पर विषयका अभाव होनेसे सत्बुद्धिका अभाव नहीं
-होता।  
-पू₀ घटादि विशेष्यका अभाव होनेसे एकाधिकरणता ( दोनों बुद्धियोंका एक
-अधिष्ठानमें होना ) युक्तियुक्त नहीं होती।  
-उ₀ यह ठीक नहीं क्योंकि मृगतृष्णिकादिमें अधिष्ठानसे अतिरिक्त अन्य वस्तुका
-( जलका ) अभाव है तो भी यह जल है ऐसी बुद्धि होनेसे समानाधिकरणता देखी जाती
-है।  
-इसलिये असत् जो शरीरादि एवं शीतोष्णादि द्वन्द्व और उनके कारण हैं उनका
-किसीका भी भाव अस्तित्व नहीं है।  
-वैसे ही सत् जो आत्मतत्व है उसका अभाव अर्थात् अविद्यमानता नहीं है क्योंकि
-वह सर्वत्र अटल है यह पहले कह आये हैं।  
-इस प्रकार सत्आत्मा और असत्अनात्मा इन दोनोंका ही यह निर्णय
-तत्त्वदर्शियोंद्वारा देखा गया है अर्थात् प्रत्यक्ष किया जा चुका है कि
-सत् सत् ही है और असत् असत् ही है।  
-तत् यह सर्वनाम है और सर्व ब्रह्म ही है। अतः उसका नाम तत् है उसके भावको
-अर्थात् ब्रह्मके यथार्थ स्वरूपको तत्त्व कहते हैं उस तत्त्वको देखना जिनका
-स्वभाव है वै तत्त्वदर्शी हैं उनके द्वारा उपर्युक्त निर्णय देखा गया है।  
-तू भी तत्त्वदर्शी पुरुषोंकी बुद्धिका आश्रय लेकर शोक और मोहको छोड़कर तथा
-नियत और अनियतरूप शीतोष्णादि द्वन्द्वोंको इस प्रकार मनमें समझकर कि ये सब
-विकार है ये वास्तवमें न होते हुए ही मृगतृष्णाके जलकी भाँति मिथ्या प्रतीत
-हो रहे हैं ( इनको ) सहन कर। यह अभिप्राय है।
+॥2.16॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.16॥ अधिकारि-विशेषणे तितिक्षुत्वे हेत्वन्तर-परत्वेनोत्तरश्लोकमवतारयति
-**इतश् चेति।** इतः-शब्दार्थम् एव स्फुटयति **यस्माद् इति।** यतः शीतादेः
-शोकादि-हेतोर् अनात्मनो नास्ति वस्तुत्वं वस्तुनश्चात्मनो
-निर्विकारत्वेनैकरूपत्वमतो मुमुक्षोर् विशेषणं तितिक्षुत्वं युक्तमित्याह
-**नेत्यादिना।** कार्यस्यासत्त्वे ऽपि कारणस्य सत्त्वे
-नात्यन्तासत्त्वासिद्धिर् इत्याशङ्क्य विशिनष्टि **सकारणस्येति।** नासत
-इत्य् उपादाय पुनर् नकारानुकर्षणमन्वयार्थम्।  
-असतः
-शून्यस्यास्तित्व-प्रसङ्गाभावादप्रसक्त-प्रतिषेध-प्रसक्तिर् इत्याशङ्क्याह
-**नहीति।** विमत-मतात्त्विकमप्रामाणिकत्वाद् रज्जु-सर्पवत् नहि
-धर्मिग्राहकस्य प्रत्यक्षादेस् तत्त्वावेदकं प्रामाण्यं कल्प्यते विषयस्य
-दुर्निरूपत्वाद् अतो ऽनिर्वाच्यं द्वैतम् इत्यर्थः।  
-कथं पुनर् अध्यक्षादि-विषयस्य
-शीतोष्णादि-द्वैतस्य दुर्निरूपत्वेन  
-अनिर्वाच्यत्वं तत्राह **विकारो
-हीति।** ततश् च विमतं मिथ्या आगमापायित्वात्संप्रतिपन्नवदिति फलितम् आह
-**विकारश् चेति।** वाचारम्भण-श्रुतेर् द्वैत-मिथ्यात्वे ऽनुग्राहकत्वं
-दर्शयितुं चकारः।  
-किञ्च कार्यं कारणाद् भिन्नम् अभिन्नं वेति विकल्प्याद्यं
-दूषयति **यथेति।** निरूप्यमाणम् अन्तर् बहिश् चेति शेषः।  
-विमतं कारणान्न
-तत्त्वतो भिद्यते कार्यत्वाद्धटवद् इत्य् अर्थः।  
-इतो ऽपि कारणाद् भेदेन नास्ति
-कार्यम्आदावन्ते च यन् नास्ति वर्तमाने ऽपि तत् तथा इति न्यायाद् इत्य् आह
-**जन्मेति।** यदि कार्यं कारणाद् अभिन्नं तदा तस्य भेदेनासत्त्वे
-पूर्वस्माद् अविषयः।  
-तादात्म्येनावस्थानं तु न युक्तं तस्यापि
-कारण-व्यतिरेकेणाभावात्।  
-कार्य-कारण-विभाग-विधुरे वस्तुनि कार्य-कारण-परम्पराया
-विभ्रमत्वाद् इत्य् अभिप्रेत्याह **मृद्-आदीति।** कार्य-कारण-विभाग-विहीनं वस्त्व् एव
-नास्तीति मन्वानश् चोदयति **तद् असत्त्व इति।**
-अनुवृत्त-व्यावृत्त-बुद्धि-द्वय-दर्शनाद् अनुवृत्ते च व्यावृत्तानां
-कल्पितत्वादकल्पितं सर्व-भेद-कल्पनाधिष्ठानम् अकार्य-कारणं वस्तु सिध्यतीति
-परिहरति **न सर्वत्रेति।** संप्रति सतो वस्तुत्वे
-प्रमाणम् अनुमानम् उपन्यस्यति **यद् विषयेति।** यद् व्यावृत्तेष्व् अनुवृत्तं
-तत्-सत् यथा सर्प-धारादिष्वनुगतो  
+॥2.16॥ अधिकारि-विशेषणे तितिक्षुत्वे हेत्वन्तर-परत्वेनोत्तरश्लोकमवतारयति **इतश् चेति।** इतः-शब्दार्थम् एव स्फुटयति **यस्माद् इति।** यतः शीतादेः शोकादि-हेतोर् अनात्मनो नास्ति वस्तुत्वं वस्तुनश्चात्मनो निर्विकारत्वेनैकरूपत्वमतो मुमुक्षोर् विशेषणं तितिक्षुत्वं युक्तमित्याह **नेत्यादिना।**
+
+</details>
+
+</details>
+
   
-रज्ज्व्-आदेर् इदम् अंशः।  
-विमतं सत्यम् अव्यभिचारित्वात्संप्रतिपन्नवद् इत्यर्थः।
-व्यावृत्तस्य कल्पितत्वे प्रमाणम् आह **यद् विषयेत्यादिना।** यद् व्यावृत्तं
-तन्मिथ्या यथा सर्प-धारादि विमतं मिथ्या
-व्यभिचारित्वात्संप्रतिपन्नवद् इत्यर्थः  
-इत्य् अनुमान-द्वयम् अनुसृत्य
-सतोऽकल्पितत्वमसतश् च कल्पितत्वं स्थितम् इति शेषः।  
-ननु
-नेदम् अनुमान-द्वयम् उपपद्यते समस्तद्वैत-वैतथ्य-वादिनो
-विभागाभावाद् अनुमानादि-व्यवहारानुपपत्तेस्तत्राह **सदसद् इति।** उक्ते विभागे
-बुद्धि-द्वयाधीने स्थिते सत्य् अनुमानादि-व्यवहारो निर्वहति प्रातिभासिक-विभागेन
-वियोगात् परमार्थस्यैव तद्धेतुत्वे केवल-व्यतिरेकाभावादित्यर्थः।  
-कुतः
-सदसद्-विभागस्य बुद्धि-द्वयाधीनत्वं बुद्धि-विभागस्यापि तत्राभावात्तत्राह
-**सर्वत्रेति।** व्यवहार-भूमिः सप्तम्य्-अर्थः।  
-बुद्धि-विभागस्यापि
-कल्पितस्यैव बोध्य-विभाग-प्रतिभास-हेतुतेति भावः।  
-बुद्धिद्वयमनुरुध्य
-सदसद्-विभागो सतः सामान्य-रूपतया विशेषाकाङ्क्षायां सामान्य-विशेषे द्वे
-वस्तुनी वस्तुभूते  
+न हि शीतोष्णादि सकारणं प्रमाणैर् निरूप्यमाणं वस्तु सम्भवति।   
+विकारो हि सः विकारश् च व्यभिचरति।   
+यथा घटादि-संस्थानं चक्षुषा निरूप्यमाणं मृद्-वयतिरेकेणानुपलब्धेर् असत् तथा सर्वो विकारः  
+कारण-व्यतिरेकेणानुपलब्धेर् असन्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For they are changeful, and whatever is changeful is inconstant.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये भी शोक और मोह न करके शीतोष्णादिको सहन करना उचित है जिससे कि  
   
-स्याताम् इति चेत्तत्राह **समानाधिकरण इति।** पदयोः सामानाधिकरण्यं
-बुद्ध्योरुपचर्यते सोऽयमिति सामानाधिकरण्य-वद् धटः सन्नित्यादि
-सामानाधिकरण्यम् एकवस्तु-निष्ठं वस्तु-भेदे  
-घट-पटयोर् इव तदयोगादित्यर्थः।
-नीलम् उत्पलम् इति वद् धर्मधर्मिविषयतया सामानाधिकरण्यस्य सुवचत्वान्न
-वस्त्व्-ऐक्य-विषयत्वम् इति चेन्नेत्याह **न** **नीलेति।** नहि
-सामान्य-विशेषयोर् भेदे ऽभेदे च तद् भावो भेदाभेदौ च विरुद्धावतो
-जाति-व्यक्त्योः सामानाधिकरण्यं नीलोत्पलयोर् इव न गौणं किंतु
-व्यावृत्तमनुवृत्ते कल्पितमित्य् एकनिष्ठमित्यर्थः।
-सामान्य-विशेषयोर् उक्त-न्यायं गुण-गुण्यादावतिदिशति **एवम् इति।** तुल्यौ हि
-तत्रापि विकल्प-दोषाविति भावः।  
-सामानाधिकरण्यानुपपत्त्या द्वे वस्तुनी
-सामान्य-विशेषाव् इति पक्षं प्रतिक्षिप्य विशेषाएव वस्तूनीति पक्षं
-प्रतिक्षिपति **तयोर् इति।** बुद्धि-व्यभिचाराद् बोध्य्-अव्यभिचारो ऽपि कथं
-व्यावृत्तानां विशेषाणामवस्तुत्वमित्याशङ्क्याह **तथाचेति।** विकारो हि स
-इत्यादाविति शेषः।  
-न चैकं वस्तु सामान्य-विशेषात्मकम् एकस्य
-द्वैरूप्यविरोधादित्यभिप्रेत्य सामान्यम्  
-एकम् एव वस्तु तद् बुद्धेर् अव्यभिचाराद्
-बोधस्यापि सतस् तथात्वाद् इत्य् आह **नत्विति।** व्यभिचरतीति पूर्वेण संबन्धः।
-विशेषाणां व्यभिचारित्वे सतश्चाव्यभिचारित्वे फलितमुपसंहरति
-**तस्माद् इति।** असत्त्वं कल्पितत्वम्।  
-तच्छब्दार्थम् एव स्फोरयति
-**व्यभिचाराद् इति।** सद्-बुद्धि-विषयस्य सतो ऽकल्पितत्वे तच्छब्दोपात्तम् एव
-हेतुम् आह **अव्यभिचाराद् इति।** सद्-बुद्धि-व्यभिचार-द्वारा बोध्यस्यापि
-व्यभिचारात् तद् अव्यभिचारित्व-हेतोर् असिद्धिर् इति शङ्कते **घटे विनष्ट इति।**
-सद्-बुद्धेर् घट-मात्र-बुद्धि-वद् धट-विषयत्वाभावान्न घट-नाशे व्यभिचारो ऽस्तीति
-परिहरति **न** **पटादाविति।** सद्-बुद्धेर् अघट-विषयत्वे
-निरालम्बनत्वायोगाद् विषयान्तरं वक्तव्यम् इत्याशङ्क्याह **विशेषणेति।**
-सतो ऽकल्पितत्व-हेतोर् अव्यभिचारित्वस्यासिद्धिमुद्धृत्य विशेषाणां
-कल्पितत्व-हेतोर् व्यभिचारित्वस्यासिद्धिं शङ्कते **सद् इति।** यथा
-सद्-बुद्धिर् घटे नष्टे पटादौ दृष्टत्वाद् अव्यभिचारिणी अव्यभिचारः सतो
-दर्शितस् तथा घट-बुद्धिर् अपि घटे नष्टे  
-घटान्तरे दृष्टेत्यव्यभिचाराद् धटे
-व्यभिचारासिद्धौ विशेषान्तरेष्व् अपि कल्पितत्व-हेतोर् व्यभिचारो न
-सिध्य्-अतीत्यर्थः।  
-घट-बुद्धेर् घटान्तरे दृष्टत्वे ऽपि पटादावदृष्टत्वेन
-व्यभिचारात् पटादि-विशेषेष्व् अपि व्यभिचारित्व-सिद्धिर् इत्य् उत्तरम् आह
-**पटादाविति।** विशेषाणाम् एवं व्यभिचारित्वे सतो ऽपि
-तद् उपपत्तेर् अव्यभिचारित्व-हेतु-सिद्धितादवस्थ्यमिति शङ्कते
-**सद्-बुद्धिर् इति।** घटादि-नाश-देशे तद् उपरक्ताकारेण सत्त्वाभाने ऽपि
-नासत्त्वं घटाद्यभावाधिष्ठानतया भानाद् इत्य् आह **न विशेष्येति।** यथा
-सर्व-गता जातिर् इत्य्-अत्र खण्डमुण्डादि-व्यक्त्य्-अभाव-देशे गोत्वं व्यञ्जकाभावान्न
-व्यज्यते न गोत्वाभावात् तथा सत्त्वम् अपि घटादि-नाशे व्यञ्जकाभावान्न भाति न
-स्वरूपाभावाद् इत्य् उक्तम् एव प्रपञ्चयति **सदित्यादिना।**
-सप्रतियोगिक-विशेषणत्व-व्यभिचारे ऽपि स्व-रूपाव्यभिचाराद् युक्तं सतः सत्त्वम् इति
-भावः।  
-द्वयोः सतोर् एव विशेषण-विशेष्यत्व-दर्शनाद् धट-सतोर् अपि विशेषण-विशेष्यत्वे
-द्वयोः सत्त्व-ध्रौव्याद् धटादि-विकल्पितत्वानुमानं सामानाधिकरण्यधीबाधितम् इति
-चोदयति **एकेति।** अनुभवम् अनुसृत्य बाधित-विषयत्वमुक्तानुमानस्य निरस्यति
-**नेत्यादिना।** घटादेः सति कल्पितत्वानुमानस्य दोष-राहित्ये
-फलितमुपसंहरति **तस्माद् इति।** प्रथम-पाद-व्याख्यान-परिसमाप्ताव् इति-शब्दः।  
-ननु
-नेदं व्याख्यानं भाष्य-काराभिप्रेतं सर्व-द्वैत-शून्यत्व-विवक्षायां
-शास्त्र तद् भाष्य-विरोधात् केनापि पुनर् दुर्विदग्धेन
-स्व-मनीषिकयोत्प्रेक्षितम् एतद् इति चेत् मैवम् किम् इदं द्वैत-प्रपञ्चस्य
-शून्यत्वं किं तुच्छत्वं किं सद्-विलक्षणत्वं नाद्यो ऽनभ्युपगमात्
-द्वितीयानभ्युपगमे तु तवैव शास्त्र-विरोधो भाष्य-विरोधश् च सर्वं हि शास्त्रं
-तद् भाष्यं च द्वैतस्य सत्यत्वानधिकरणत्व-साधनेन  
-अद्वैत-सत्यत्वे पर्यवसितम् इति
-त्रैविद्य-वृद्धैस् तत्र तत्र प्रतिष्ठापितं तथा च
-प्रक्षेपाशङ्कासंप्रदाय-परिचयाभावाद् इति द्रष्टव्यम्।  
-अनात्म-जातस्य
-कल्पितत्वेनावस्तुत्व-प्रतिपादन-परतया प्रथम-पादं व्याख्याय द्वितीय-पादम् आत्मनः
-सर्व-कल्पनाधिष्ठानस्याकल्पितत्वेन  
+वास्तवमें अविद्यमान शीतोष्णादिका और उनके कारणोंका भावहोनापन अर्थात् अस्तित्व है ही नहीं क्योंकि प्रमाणोंद्वारा निरूपण किये जानेपर शीतोष्णादि और उनके कारण कोई पदार्थ ही नहीं ठहरते  
+क्योंकि वे शीतोष्णादि सब विकार हैं और विकार सदा बदलता रहता है। जैसे चक्षुद्वारा निरूपण किया जानेपर घटादिका आकार मिट्टीको छोड़कर और कुछ भी उपलब्ध नहीं होता इसलिये असत् है वैसे ही सभी विकार कारणके सिवा उपलब्ध न होनेसे असत् हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कार्यस्यासत्त्वे ऽपि कारणस्य सत्त्वे नात्यन्तासत्त्वासिद्धिर् इत्याशङ्क्य विशिनष्टि **सकारणस्येति।** नासत इत्य् उपादाय पुनर् नकारानुकर्षणमन्वयार्थम्। असतः शून्यस्यास्तित्व-प्रसङ्गाभावादप्रसक्त-प्रतिषेध-प्रसक्तिर् इत्याशङ्क्याह **नहीति।** विमत-मतात्त्विकमप्रामाणिकत्वाद् रज्जु-सर्पवत् नहि धर्मिग्राहकस्य प्रत्यक्षादेस् तत्त्वावेदकं प्रामाण्यं कल्प्यते विषयस्य दुर्निरूपत्वाद् अतो ऽनिर्वाच्यं द्वैतम् इत्यर्थः। कथं पुनर् अध्यक्षादि-विषयस्य शीतोष्णादि-द्वैतस्य दुर्निरूपत्वेन  
+अनिर्वाच्यत्वं तत्राह **विकारो हीति।** ततश् च विमतं मिथ्या आगमापायित्वात्संप्रतिपन्नवदिति फलितम् आह **विकारश् चेति।**
+
+</details>
+
+</details>
+
   
-वस्तुत्व-प्रसाधन-परतया व्याकरोति  **तथेति।** नन्व्-आत्मनः सद्-आत्मनो
-विशेषेषु विनाशिषु तद् उपरक्तस्य विनाशः स्याद् इत्याशङ्क्य विशिष्ट-नाशे ऽपि
-स्वरूपान् आशस्योक्तत्वान्मैवमित्याह **सर्वत्रेति।** ननु कदाचिद् असद् एव पुनः
-सत्त्वम् आपद्यते प्राग् असतो घटस्य जन्मना सत्त्वाभ्युपगमात् स च कदाचिद् असत्त्वं
-प्रतिपद्यते स्थिति-काले सतो घटस्य पुनर्नाशेनासत्त्वाङ्गीकाराद् एवं
-सदसतोर् अव्यवस्थितत्वाविशेषाद् उभयोर् अपि हेयत्वमुपादेयत्वं वा तुल्यं स्याद् इति
-तत्राह **एवम् इति।** तुशब्दो दृष्ट-शब्देन संबध्यमानो दृष्टिमवधारयति।  
-नहि
-प्राग् असतो घटस्य सत्त्वम् असत्त्वे स्थिते
-सत्त्व-प्राप्ति-विरोधाद् असत्त्व-निवृत्तिश् च सत्त्व-प्राप्त्या
-चेत् प्राप्तमितरेतराश्रयत्वमन्तरेणैव
-सत्त्वापत्तिमसत्त्व-निवृत्ताव् असत्त्वमनवकाशि भवेत्।  
-एतेन
-सतो ऽसत्त्वापत्तिर् अपि प्रतिनीतेति भावः।  
-कथं तर्हि सतोऽसत्त्वमसतश् च सत्त्वं
-प्रतिभातीत्याशङ्क्य तत्त्व-दर्शनाभावाद् इत्याह **तत्त्वेति।** तस्य
-भावस्तत्त्वं न च तच्छब्देन परामर्श-योग्यं किंचिद् अस्ति।  
-प्रकृतं
-प्रतिनियतमित्याशङ्क्य व्याचष्टे **तदित्यादिना।** ननु  
+जन्मप्रध्वंसाभ्यां प्रागूर्ध्वं च अनुपलब्धेः कार्यस्य घटादेः मृद्-आदि-कारणस्य च तत्-कारण-व्यतिरेकेणानुपलब्धेरसत्त्वम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As configurations like pot etc. are unreal since they are not perceived to be different from earth when tested by the eyes, so also are all changeful things unreal because they are not perceived to be different from their (material) causes, and also because they are not perceived before (their) origination and after destruction. Objection: If it be that \[Here Ast. has the additional words 'karyasya ghatadeh, the effect, viz pot etc. (and)'.-Tr.\] such (material) causes as earth etc. as also their causes are unreal since they are not perceived differently from their causes, in that case, may it not be urged that owing to the nonexistence of those (causes) there will arise the contingency of everything becoming unreal \[An entity cannot be said to be unreal merely because it is non-different from its cause. Were it to be asserted as being unreal, then the cause also should be unreal, because there is no entity which is not subject to the law of cuase and effect.\]; Vedantin: No, for in all cases there is the experience of two awarenesses, viz the awareness of reality, and the awareness of unreality. \[In all cases of perception two awarenesses are involved: one is invariable, and the other is variable. Since the variable is imagined on the invariable, therefore it is proved that there is something which is the substratum of all imagination, and which is neither a cause nor an effect.\] That in relation to which the awareness does not change is real; that in relation to which it changes is unreal.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि उत्पत्तिसे पूर्व और नाशके पश्चात् उन सबकी उपलब्धि नहीं है। पू₀ मिट्टी आदि कारणकी और उसके भी कारणकी अपने कारणसे पृथक् उपलब्धि नहीं होनेसे उनका  
   
-सद्-असतोर् अन्यथात्वं केचित् प्रतिपद्यन्ते केचित्तु तयोर् उक्त-निर्णयम् अनुसृत्य
-तथात्वमेवाभिगच्छन्ति तत्र केषां मतम् एषितव्यम् इति तत्राह **त्वम् अपीति।  
+अभाव सिद्ध हुआ फिर इसी तरह उसका भी अभाव सिद्ध होनेसे सबके अभावका प्रसङ्ग आ जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वाचारम्भण-श्रुतेर् द्वैत-मिथ्यात्वे ऽनुग्राहकत्वं दर्शयितुं चकारः। किञ्च कार्यं कारणाद् भिन्नम् अभिन्नं वेति विकल्प्याद्यं दूषयति **यथेति।** निरूप्यमाणम् अन्तर् बहिश् चेति शेषः। विमतं कारणान्न तत्त्वतो भिद्यते कार्यत्वाद्धटवद् इत्य् अर्थः। इतो ऽपि कारणाद् भेदेन नास्ति कार्यम्आदावन्ते च यन् नास्ति वर्तमाने ऽपि तत् तथा इति न्यायाद् इत्य् आह **जन्मेति।** यदि कार्यं कारणाद् अभिन्नं तदा तस्य भेदेनासत्त्वे पूर्वस्माद् अविषयः। तादात्म्येनावस्थानं तु न युक्तं तस्यापि कारण-व्यतिरेकेणाभावात्। कार्य-कारण-विभाग-विधुरे वस्तुनि कार्य-कारण-परम्पराया विभ्रमत्वाद् इत्य् अभिप्रेत्याह **मृद्-आदीति।**
+
+</details>
+
+</details>
+
+  
+तद् असत्त्वे सर्वाभाव-प्रसङ्ग इति चेत् न सर्वत्र बुद्धि-द्वयोपलब्धेः सद्-बुद्धिर् असद्-बुद्धिर् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, since the distinction between the real and the unreal is dependent on awareness, therefore in all cases (of empirical experiences) everyone has two kinds of awarenesses with regard to the same substratum: (As for instance, the experiences) 'The pot is real', 'The cloth is real', 'The elephant is real' (which experiences) are not like (that of) 'A blue lotus'. \[In the empirical experience, 'A blue lotus', there are two awarenesses concerned with two entities, viz the substance (lotus) and the ality (blueness). In the case of the experience, 'The pot is real', etc. the awarenesses are not concerned with substratum and alities, but the awareness of pot,of cloth, etc. are superimposed on the awareness of 'reality', like that of 'water' in a mirage.\] This is how it happens everywhere. \[The coexistence of 'reality' and 'pot' etc. are valid only empirically according to the non-dualists; whereas the coexistence of 'blueness' and 'lotus' is real according to the dualists.\] Of these two awareness, the awareness of pot etc. is inconstant; and thus has it been shown above.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ यह कहना ठीक नहीं क्योंकि सर्वत्र सत्बुद्धि और असत्बुद्धि ऐसी दो बुद्धियाँ उपलब्ध होती हैं।
+
+</details>
+
+</details>
+
+  
+यद् विषया बुद्धिर् न  
+व्यभिचरति तत् सत् यद् विषया व्यभिचरति तद् असत् इति सदसद्-विभागे  
+बुद्धि-तन्त्रे स्थिते सर्वत्र द्वे बुद्धी सर्वैरुपलभ्येते समानाधिकरणे न नीलोत्पलवत् सन् घटः सन् पटः सन् हस्ती इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But the awareness of reality is not (inconstant). Therefore the object of the awareness of pot etc. is unreal because of inconstancy; but not so the object of the awareness of reality, because of its constancy.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिस पदार्थको विषय करनेवाली बुद्धि बदलती नहीं वह पदार्थ सत् है और जिसको विषय करनेवाली बुद्धि बदलती हो वह असत् है। इस प्रकार सत् और असत्का विभाग बुद्धिके अधीन है। सभी जगह समानाधिकरणमें ( एक ही अधिष्ठानमें ) सबको दो बुद्धियाँ उपलब्ध होती हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कार्य-कारण-विभाग-विहीनं वस्त्व् एव नास्तीति मन्वानश् चोदयति **तद् असत्त्व इति।** अनुवृत्त-व्यावृत्त-बुद्धि-द्वय-दर्शनाद् अनुवृत्ते च व्यावृत्तानां कल्पितत्वादकल्पितं सर्व-भेद-कल्पनाधिष्ठानम् अकार्य-कारणं वस्तु सिध्यतीति परिहरति **न सर्वत्रेति।** संप्रति सतो वस्तुत्वे प्रमाणम् अनुमानम् उपन्यस्यति **यद् विषयेति।** यद् व्यावृत्तेष्व् अनुवृत्तं तत्-सत् यथा सर्प-धारादिष्वनुगतो  
+  
+रज्ज्व्-आदेर् इदम् अंशः। विमतं सत्यम् अव्यभिचारित्वात्संप्रतिपन्नवद् इत्यर्थः। व्यावृत्तस्य कल्पितत्वे प्रमाणम् आह **यद् विषयेत्यादिना।** यद् व्यावृत्तं तन्मिथ्या यथा सर्प-धारादि विमतं मिथ्या व्यभिचारित्वात्संप्रतिपन्नवद् इत्यर्थः  
+इत्य् अनुमान-द्वयम् अनुसृत्य सतोऽकल्पितत्वमसतश् च कल्पितत्वं स्थितम् इति शेषः। ननु नेदम् अनुमान-द्वयम् उपपद्यते समस्तद्वैत-वैतथ्य-वादिनो विभागाभावाद् अनुमानादि-व्यवहारानुपपत्तेस्तत्राह **सदसद् इति।** उक्ते विभागे बुद्धि-द्वयाधीने स्थिते सत्य् अनुमानादि-व्यवहारो निर्वहति प्रातिभासिक-विभागेन वियोगात् परमार्थस्यैव तद्धेतुत्वे केवल-व्यतिरेकाभावादित्यर्थः।
+
+</details>
+
+</details>
+
+  
+एवं सर्वत्र।   
+तयोर् बुद्धयोः घटादि-बुद्धिः व्यभिचरति।   
+तथा च दर्शितम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: If it be argued that, since the awareness of pot also changes when the pot is destroyed, therefore the awareness of the pot's reality is also changeful; Vedantin: No, because in cloth etc. the awareness of reality is seen to persist.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+नील कमलके सदृश नहीं किन्तु घड़ा है कपड़ा है हाथी है इस तरह सब जगह दोदो बुद्धियाँ उपलब्ध होती हैं।
+
+</details>
+
+</details>
+
+  
+न तु सद्-बुद्धिः।   
+तस्मात् घटादि-बुद्धि-विषयः असन् व्यभिचारात् न तु सद्-बुद्धि-विषयः अव्यभिचारात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That awareness relates to the odjective (and not to the noun 'pot'). For this reason also it is not destroyed. \[This last sentence has been cited in the f.n. of A.A.-Tr.\] Objection: If it be argued that like the awareness of reality, the awareness of a pot also persists in other pots; Vedantin: No, because that (awareness of pot) is not present in (the awareness of) a cloth etc. Objection: May it not be that even the awareness of reality is not present in relation to a pot that has been destroyed; Vedantin: No, because the noun is absent (there).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन दोनों बुद्धियोंसे घटादिको विषय करनेवाली बुद्धि बदलती है यह पहले दिखलाया जा चुका है परंतु सत्बुद्धि बदलती नहीं। अतः घटादि बुद्धिका विषय ( घटादि ) असत् है क्योंकि उसमें व्यभिचार ( परिवर्तन ) होता है। परंतु सत्बुद्धिका विषय ( अस्तित्व ) असत् नहीं है क्योंकि उसमें व्यभिचार ( परिवर्तन ) नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कुतः सदसद्-विभागस्य बुद्धि-द्वयाधीनत्वं बुद्धि-विभागस्यापि तत्राभावात्तत्राह **सर्वत्रेति।** व्यवहार-भूमिः सप्तम्य्-अर्थः। बुद्धि-विभागस्यापि कल्पितस्यैव बोध्य-विभाग-प्रतिभास-हेतुतेति भावः।
+
+</details>
+
+</details>
+
+  
+घटे विनष्टे घट-बुद्धौ व्यभिचरन्त्यां सद्-बुद्धिर् अपि व्यभिचरतीति चेत् न पटादावपि सद्-बुद्धि-दर्शनात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since the awareness of reality corresponds to the adjective (i.e. it is used adjectivelly), therefore, when the noun is missing there is no possibility of its (that awareness) being an adjective.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू₀ घटका नाश हो जानेपर घटविषयक बुद्धिके नष्ट होते ही सत् बुद्धि भी तो नष्ट हो जाती है। उ₀ यह कहना ठीक नहीं क्योंकि वस्त्रादि अन्य वस्तुओंमें भी सत्बुद्धि देखी जाती है।
+
+</details>
+
+</details>
+
+  
+विशेषण-विषयैव सा सद्-बुद्धिः॥   
+सद्-बुद्धिवत् घट-बुद्धिर् अपि घटान्तरे दृश्यत इति चेत् न पटादौ अदर्शनात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह सत्बुद्धि केवल विशेषणको ही विषय करनेवाली है। पू₀ सत्बुद्धिकी तरह घटबुद्धि भी तो दूसरे घटमें दीखती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बुद्धिद्वयमनुरुध्य सदसद्-विभागो सतः सामान्य-रूपतया विशेषाकाङ्क्षायां सामान्य-विशेषे द्वे वस्तुनी वस्तुभूते  
+  
+स्याताम् इति चेत्तत्राह **समानाधिकरण इति।** पदयोः सामानाधिकरण्यं बुद्ध्योरुपचर्यते सोऽयमिति सामानाधिकरण्य-वद् धटः सन्नित्यादि सामानाधिकरण्यम् एकवस्तु-निष्ठं वस्तु-भेदे  
+घट-पटयोर् इव तदयोगादित्यर्थः। नीलम् उत्पलम् इति वद् धर्मधर्मिविषयतया सामानाधिकरण्यस्य सुवचत्वान्न वस्त्व्-ऐक्य-विषयत्वम् इति चेन्नेत्याह **न** **नीलेति।** नहि सामान्य-विशेषयोर् भेदे ऽभेदे च तद् भावो भेदाभेदौ च विरुद्धावतो जाति-व्यक्त्योः सामानाधिकरण्यं नीलोत्पलयोर् इव न गौणं किंतु व्यावृत्तमनुवृत्ते कल्पितमित्य् एकनिष्ठमित्यर्थः। सामान्य-विशेषयोर् उक्त-न्यायं गुण-गुण्यादावतिदिशति **एवम् इति।** तुल्यौ हि तत्रापि विकल्प-दोषाविति भावः। सामानाधिकरण्यानुपपत्त्या द्वे वस्तुनी सामान्य-विशेषाव् इति पक्षं प्रतिक्षिप्य विशेषाएव वस्तूनीति पक्षं प्रतिक्षिपति **तयोर् इति।** बुद्धि-व्यभिचाराद् बोध्य्-अव्यभिचारो ऽपि कथं व्यावृत्तानां विशेषाणामवस्तुत्वमित्याशङ्क्याह **तथाचेति।** विकारो हि स इत्यादाविति शेषः। न चैकं वस्तु सामान्य-विशेषात्मकम् एकस्य द्वैरूप्यविरोधादित्यभिप्रेत्य सामान्यम्  
+एकम् एव वस्तु तद् बुद्धेर् अव्यभिचाराद् बोधस्यापि सतस् तथात्वाद् इत्य् आह **नत्विति।**
+
+</details>
+
+</details>
+
+  
+सद्-बुद्धिर् अपि नष्टे घटे न दृश्यत इति चेत् न विशेष्याभावात्।   
+सद्-बुद्धिः विशेषण-विषया सती विशेष्याभावे विशेषणानुपपत्तौ किं-विषया स्यात् न तु पुनः सद्-बुद्धेः विषयाभावात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So, to what should it relate; But, again, the awareness of reality (does not cease) with the absence of an object৷৷ \[Even when a pot is absent and the awareness of reality does not arise with regare to it, the awareness of reality persists in the region where the pot had existed. Some read nanu in place of na tu ('But, again'). In that case, the first portion (No,৷৷.since৷৷.adjective. So,৷৷.relate;) is a statement of the Vedantin, and the Objection starts from nanu punah sadbuddheh, etc. so, the next Objection will run thus: 'May it not be said that, when nouns like pot etc. are absent, the awareness of existence has no noun to alify, and therefore it becomes impossible for it (the awareness of existence) to exist in the same substratum;'-Tr.\] Objection: May it not be said that, when nouns like pot etc. are absent, (the awareness of existence has no noun to alify and therefore) it becomes impossible for it to exist in the same substratum; \[The relationship of an adjective and a noun is seen between two real entities. Therefore, if the relationship between 'pot' and 'reality' be the same as between a noun and an adjective, then both of them will be real entities. So, the coexistence of reality with a non-pot does not stand to reason.\] Vedantin: No, because in such experiences as, 'This water exists', (which arises on seeing a mirage etc.) it is observed that there is a coexistence of two objects though one of them is non-existent. Therefore, asatah, of the unreal, viz body etc. and the dualities (heat, cold, etc.), together with their causes; na vidyate, there is no; bhavah, being. And similarly, satah, of the real, of the Self; na vidyate, there is no; abhavah, nonexistence, because It is constant everywhere. This is what we have said. Tu, but; antah, the nature, the conclusion (regarding the nature of the real and the unreal) that the Real is verily real, and the unreal is verily unreal; ubhayoh api, of both these indeed, of the Self and the non-Self, of the Real and the unreal, as explained above; drstah, has been realized thus; tattva-darsibhih, by the seers of Truth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ यह ठीक नहीं क्योंकि वस्त्रादिमें नहीं दीखती। पू₀ घटका नाश हो जानेपर उसमें सत्बुद्धि भी तो नही दीखती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्यभिचरतीति पूर्वेण संबन्धः। विशेषाणां व्यभिचारित्वे सतश्चाव्यभिचारित्वे फलितमुपसंहरति **तस्माद् इति।** असत्त्वं कल्पितत्वम्। तच्छब्दार्थम् एव स्फोरयति **व्यभिचाराद् इति।** सद्-बुद्धि-विषयस्य सतो ऽकल्पितत्वे तच्छब्दोपात्तम् एव हेतुम् आह **अव्यभिचाराद् इति।** सद्-बुद्धि-व्यभिचार-द्वारा बोध्यस्यापि व्यभिचारात् तद् अव्यभिचारित्व-हेतोर् असिद्धिर् इति शङ्कते **घटे विनष्ट इति।** सद्-बुद्धेर् घट-मात्र-बुद्धि-वद् धट-विषयत्वाभावान्न घट-नाशे व्यभिचारो ऽस्तीति परिहरति **न** **पटादाविति।** सद्-बुद्धेर् अघट-विषयत्वे निरालम्बनत्वायोगाद् विषयान्तरं वक्तव्यम् इत्याशङ्क्याह **विशेषणेति।** सतो ऽकल्पितत्व-हेतोर् अव्यभिचारित्वस्यासिद्धिमुद्धृत्य विशेषाणां कल्पितत्व-हेतोर् व्यभिचारित्वस्यासिद्धिं शङ्कते **सद् इति।** यथा सद्-बुद्धिर् घटे नष्टे पटादौ दृष्टत्वाद् अव्यभिचारिणी अव्यभिचारः सतो दर्शितस् तथा घट-बुद्धिर् अपि घटे नष्टे  
+घटान्तरे दृष्टेत्यव्यभिचाराद् धटे व्यभिचारासिद्धौ विशेषान्तरेष्व् अपि कल्पितत्व-हेतोर् व्यभिचारो न सिध्य्-अतीत्यर्थः। घट-बुद्धेर् घटान्तरे दृष्टत्वे ऽपि पटादावदृष्टत्वेन व्यभिचारात् पटादि-विशेषेष्व् अपि व्यभिचारित्व-सिद्धिर् इत्य् उत्तरम् आह **पटादाविति।** विशेषाणाम् एवं व्यभिचारित्वे सतो ऽपि तद् उपपत्तेर् अव्यभिचारित्व-हेतु-सिद्धितादवस्थ्यमिति शङ्कते **सद्-बुद्धिर् इति।**
+
+</details>
+
+</details>
+
+  
+एकाधिकरणत्वं घटादि-विशेष्याभावे न युक्तम् इति चेत् न इदम् उदकम् इति मरीच्यादौ अन्यतराभावे ऽपि सामानाधिकरण्य-दर्शनात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ यह ठीक नहीं क्योंकि ( वहाँ ) घटरूप विशेष्यका अभाव है। सत्बुद्धि विशेषणको विषय करनेवाली है अतः जब घटरूप विशेष्यका अभाव हो गया तब बिना विशेष्यके विशेषणकी अनुपपत्ति होनसे वह  
+  
+( सत्बुद्धि ) किसको विषय करे पर विषयका अभाव होनेसे सत्बुद्धिका अभाव नहीं होता। पू₀ घटादि विशेष्यका अभाव होनेसे एकाधिकरणता ( दोनों बुद्धियोंका एक अधिष्ठानमें होना ) युक्तियुक्त नहीं होती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+घटादि-नाश-देशे तद् उपरक्ताकारेण सत्त्वाभाने ऽपि नासत्त्वं घटाद्यभावाधिष्ठानतया भानाद् इत्य् आह **न विशेष्येति।**
+
+</details>
+
+</details>
+
+  
+तस्माद्देहादेः द्वन्द्वस्य च सकारणस्य असतो न विद्यते भाव इति।   
+तथा **सत**श्च आत्मनः **अभावः** अविद्यमानता न **विद्यते**  
+सर्वत्र अव्यभिचारात् इति अवोचाम॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tat is a pronoun (Sarvanama, lit. name of all) which can be used with regard to all. And all is Brahman.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ यह ठीक नहीं क्योंकि मृगतृष्णिकादिमें अधिष्ठानसे अतिरिक्त अन्य वस्तुका ( जलका ) अभाव है तो भी यह जल है ऐसी बुद्धि होनेसे समानाधिकरणता देखी जाती है।
+
+</details>
+
+</details>
+
+  
+एवम् आत्मानात् मनोः सद-सतोः **उभयोर् अपि दृष्टः** उपलब्धः **अन्तो** निर्णयः सत् सद् एव असत् असद् एवेति **तु अनयोः** यथोक्तयोः **तत्त्व-दर्शिभिः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And Its name is tat.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये असत् जो शरीरादि एवं शीतोष्णादि द्वन्द्व और उनके कारण हैं उनका किसीका भी भाव अस्तित्व नहीं है। वैसे ही सत् जो आत्मतत्व है उसका अभाव अर्थात् अविद्यमानता नहीं है क्योंकि वह सर्वत्र अटल है यह पहले कह आये हैं। इस प्रकार सत्आत्मा और असत्अनात्मा इन दोनोंका ही यह निर्णय तत्त्वदर्शियोंद्वारा देखा गया है अर्थात् प्रत्यक्ष किया जा चुका है कि सत् सत् ही है और असत् असत् ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यथा सर्व-गता जातिर् इत्य्-अत्र खण्डमुण्डादि-व्यक्त्य्-अभाव-देशे गोत्वं व्यञ्जकाभावान्न व्यज्यते न गोत्वाभावात् तथा सत्त्वम् अपि घटादि-नाशे व्यञ्जकाभावान्न भाति न स्वरूपाभावाद् इत्य् उक्तम् एव प्रपञ्चयति **सदित्यादिना।** सप्रतियोगिक-विशेषणत्व-व्यभिचारे ऽपि स्व-रूपाव्यभिचाराद् युक्तं सतः सत्त्वम् इति भावः। द्वयोः सतोर् एव विशेषण-विशेष्यत्व-दर्शनाद् धट-सतोर् अपि विशेषण-विशेष्यत्वे द्वयोः सत्त्व-ध्रौव्याद् धटादि-विकल्पितत्वानुमानं सामानाधिकरण्यधीबाधितम् इति चोदयति **एकेति।** अनुभवम् अनुसृत्य बाधित-विषयत्वमुक्तानुमानस्य निरस्यति **नेत्यादिना।**
+
+</details>
+
+</details>
+
+तद् इति सर्वनाम् सर्वं च ब्रह्म  
+तस्य नाम तद् इति तद् भावः तत्त्वम् ब्रह्मणो याथात्म्यम्।   
+तत् द्रष्टुं शीलं येषां ते तत्त्व-दर्शिनः तैः तत्त्व-दर्शिभिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The abstraction of tat is tattva, the true nature of Brahman. Those who are apt to realize this are tattva-darsinah, seers of Truth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तत् यह सर्वनाम है और सर्व ब्रह्म ही है। अतः उसका नाम तत् है उसके भावको अर्थात् ब्रह्मके यथार्थ स्वरूपको तत्त्व कहते हैं उस तत्त्वको देखना जिनका स्वभाव है वै तत्त्वदर्शी हैं उनके द्वारा उपर्युक्त निर्णय देखा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+घटादेः सति कल्पितत्वानुमानस्य दोष-राहित्ये फलितमुपसंहरति **तस्माद् इति।** प्रथम-पाद-व्याख्यान-परिसमाप्ताव् इति-शब्दः। ननु नेदं व्याख्यानं भाष्य-काराभिप्रेतं सर्व-द्वैत-शून्यत्व-विवक्षायां शास्त्र तद् भाष्य-विरोधात् केनापि पुनर् दुर्विदग्धेन स्व-मनीषिकयोत्प्रेक्षितम् एतद् इति चेत् मैवम् किम् इदं द्वैत-प्रपञ्चस्य शून्यत्वं किं तुच्छत्वं किं सद्-विलक्षणत्वं नाद्यो ऽनभ्युपगमात् द्वितीयानभ्युपगमे तु तवैव शास्त्र-विरोधो भाष्य-विरोधश् च सर्वं हि शास्त्रं तद् भाष्यं च द्वैतस्य सत्यत्वानधिकरणत्व-साधनेन  
+अद्वैत-सत्यत्वे पर्यवसितम् इति त्रैविद्य-वृद्धैस् तत्र तत्र प्रतिष्ठापितं तथा च प्रक्षेपाशङ्कासंप्रदाय-परिचयाभावाद् इति द्रष्टव्यम्। अनात्म-जातस्य कल्पितत्वेनावस्तुत्व-प्रतिपादन-परतया प्रथम-पादं व्याख्याय द्वितीय-पादम् आत्मनः सर्व-कल्पनाधिष्ठानस्याकल्पितत्वेन  
+  
+वस्तुत्व-प्रसाधन-परतया व्याकरोति  **तथेति।** नन्व्-आत्मनः सद्-आत्मनो विशेषेषु विनाशिषु तद् उपरक्तस्य विनाशः स्याद् इत्याशङ्क्य विशिष्ट-नाशे ऽपि स्वरूपान् आशस्योक्तत्वान्मैवमित्याह **सर्वत्रेति।**
+
+</details>
+
+</details>
+
+  
+त्वम् अपि तत्त्व-दर्शिनां दृष्टिम् आश्रित्य  
+शोकं मोहं च हित्वा शीतोष्णादीनि नियता-नियत-रूपाणि द्वन्द्वानि विकारो ऽयमसन्नेव मरीचि-जलवन्मिथ्यावभासते  
+इति मनसि निश्चित्य तितिक्षस्व इत्य् अभिप्रायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, you too, by adopting the vision of the men of realization and giving up sorrow and delusion, forbear the dualities, heat, cold, etc. some of which are definite in their nature, and others inconstant , mentally being convinced that this (phenomenal world) is changeful, verily unreal and appears falsely like water in a mirage. This is the idea.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तू भी तत्त्वदर्शी पुरुषोंकी बुद्धिका आश्रय लेकर शोक और मोहको छोड़कर तथा नियत और अनियतरूप शीतोष्णादि द्वन्द्वोंको इस प्रकार मनमें समझकर कि ये सब विकार है ये वास्तवमें न होते हुए ही मृगतृष्णाके जलकी भाँति मिथ्या प्रतीत हो रहे हैं ( इनको ) सहन कर।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु कदाचिद् असद् एव पुनः सत्त्वम् आपद्यते प्राग् असतो घटस्य जन्मना सत्त्वाभ्युपगमात् स च कदाचिद् असत्त्वं प्रतिपद्यते स्थिति-काले सतो घटस्य पुनर्नाशेनासत्त्वाङ्गीकाराद् एवं सदसतोर् अव्यवस्थितत्वाविशेषाद् उभयोर् अपि हेयत्वमुपादेयत्वं वा तुल्यं स्याद् इति तत्राह **एवम् इति।** तुशब्दो दृष्ट-शब्देन संबध्यमानो दृष्टिमवधारयति। नहि प्राग् असतो घटस्य सत्त्वम् असत्त्वे स्थिते सत्त्व-प्राप्ति-विरोधाद् असत्त्व-निवृत्तिश् च सत्त्व-प्राप्त्या चेत् प्राप्तमितरेतराश्रयत्वमन्तरेणैव सत्त्वापत्तिमसत्त्व-निवृत्ताव् असत्त्वमनवकाशि भवेत्। एतेन सतो ऽसत्त्वापत्तिर् अपि प्रतिनीतेति भावः। कथं तर्हि सतोऽसत्त्वमसतश् च सत्त्वं प्रतिभातीत्याशङ्क्य तत्त्व-दर्शनाभावाद् इत्याह **तत्त्वेति।** तस्य भावस्तत्त्वं न च तच्छब्देन परामर्श-योग्यं किंचिद् अस्ति। प्रकृतं प्रतिनियतमित्याशङ्क्य व्याचष्टे **तदित्यादिना।** ननु  
+  
+सद्-असतोर् अन्यथात्वं केचित् प्रतिपद्यन्ते केचित्तु तयोर् उक्त-निर्णयम् अनुसृत्य तथात्वमेवाभिगच्छन्ति तत्र केषां मतम् एषितव्यम् इति तत्राह **त्वम् अपीति।  
 **
+
+</details>
+
+</details>
+
+  
+किं पुनस् तत् यत् सद् एव सर्वदा इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What, again, is that reality which remains verily as the Real and surely for ever; This is being answered in, 'But know That', etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह अभिप्राय है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -1162,5 +1179,4 @@ Of the unreal no being there is; there is no non-being of the real. Of both thes
 इति दृश्यते, तथोपाधि-भूतेऽस्मिन्प्रपञ्चे विचारेण सहसा निःसृते चैतन्य-रूपं परं तत्त्वं केवलं तत्त्व-दर्शिदृष्ट्याऽवशिष्यते।  
 अत एव चानित्येऽस्मिन्प्रपञ्चे नैव तेषां तत्त्व-दर्शिनाम् आस्तिक्य-बुद्धिः कदाऽपि।  
 उभयम् अपि चैतत्तैस् तत्त्व-दर्शिभिर् निश्चितमेवाऽऽलोच्यते॥१६॥
-</details>
 </details>

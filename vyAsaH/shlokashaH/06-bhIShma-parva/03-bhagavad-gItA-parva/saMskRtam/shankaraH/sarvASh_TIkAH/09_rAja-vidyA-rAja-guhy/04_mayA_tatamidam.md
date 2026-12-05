@@ -5,74 +5,111 @@ title = "04 मया ततमिदम्"
 <details><summary>शङ्करः</summary>
 
 ॥9.4॥ --,**मया** मम यः परो भावः तेन **ततं** व्याप्तं **सर्वम् इदं जगत् अव्यक्त-मूर्तिना** न व्यक्ता मूर्तिः स्वरूपं यस्य मम सो ऽहमव्यक्त-मूर्तिः  
-तेन मया अव्यक्त-मूर्तिना; करण-गोचर-स्वरूपेण इत्य् अर्थः।  
-तस्मिन् मयि अव्यक्त-मूर्तौ स्थितानि **मत्-स्थानि;  
-सर्व-भूतानि** ब्रह्मादीनि स्तम्ब-पर्यन्तानि।  
-न हि निरात्मकं किञ्चित् भूतं व्यवहाराय अवकल्पते।  
-अतः मत्-स्थानि मया आत्मना आत्मवत्त्वेन स्थितानि; अतः मयि स्थितानि इति उच्यन्ते।  
-तेषां भूतानाम् अहम् एव आत्मा इत्य्-अतः तेषु स्थितः  
-इति मूढ-बुद्धीनां अवभासते अतः ब्रवीमि -- **न च अहं** तेषु भूतेषु **अवस्थितः;** मूर्तवत् संश्लेषाभावेन  
-आकाशस्यापि अन्तरतमो हि अहम्।  
-न हि असंसर्गि वस्तु क्वचित् आधेय-भावेन अवस्थितं भवति॥  
-अत एव असंसर्गित्वात् मम --,
-</details>
+तेन मया अव्यक्त-मूर्तिना; करण-गोचर-स्वरूपेण इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.4॥ --,**मया** मम यः परो भावः तेन **ततं** व्याप्तं **सर्वम् इदं जगत् अव्यक्तमूर्तिना** न व्यक्ता मूर्तिः स्वरूपं यस्य मम सोऽहमव्यक्तमूर्तिः तेन मया अव्यक्तमूर्तिना; करणगोचरस्वरूपेण इत्यर्थः। तस्मिन् मयि अव्यक्तमूर्तौ स्थितानि **मत्स्थानि; सर्वभूतानि** ब्रह्मादीनि स्तम्बपर्यन्तानि। न हि निरात्मकं किञ्चित् भूतं व्यवहाराय अवकल्पते। अतः मत्स्थानि मया आत्मना आत्मवत्त्वेन स्थितानि; अतः मयि स्थितानि इति उच्यन्ते। तेषां भूतानाम् अहमेव आत्मा इत्यतः तेषु स्थितः इति मूढबुद्धीनां अवभासते अतः ब्रवीमि -- **न च अहं** तेषु भूतेषु **अवस्थितः;** मूर्तवत् संश्लेषाभावेन आकाशस्यापि अन्तरतमो हि अहम्। न हि असंसर्गि वस्तु क्वचित् आधेयभावेन अवस्थितं भवति॥ अत एव असंसर्गित्वात् मम --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.4 Idam, this; sarvam, whole; jagat, world; is tatam, pervaded; maya,
-by Me; through the supreme nature, that I have, avyakta-murtina, in My
-unmanifest form, in that form in which My nature is not manifest, i.e.
-in My form which is beyond the range of the organs. Sarva-bhutani, all
-beings, from Brahma to a clump of grass; matsthani, exist in Me, are
-established in Me in that unmanifest form. For, no created thing that is
-bereft of the Self (i.e. of Reality) can be conceived of as an object of
-practical use. Therefore, being possessed of their reality through Me
-who am their Self, they exist in Me. Hence they are said to be
-established in Me. I Myself am the Self of those created things.
-Conseently, it appears to people of little understanding that I dwell in
-them. Hence I say: Na ca aham, but I am not; avasthitah, contained;
-tesu, in them, in the created things. Since unlike gross objects I am
-not in contact with anything, therefore I am certainly the inmost core
-even of space. For, a thing that has no contact with anything cannot
-exist like something contained in a receptacle. For this very reason
-that I am not in contact with anyting-
+9.4 Idam, this; sarvam, whole; jagat, world; is tatam, pervaded; maya, by Me; through the supreme nature, that I have, avyakta-murtina, in My unmanifest form, in that form in which My nature is not manifest, i.e. in My form which is beyond the range of the organs.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.4॥ इस प्रकार ज्ञानकी प्रशंसाद्वारा अर्जुनको सम्मुख करके कहते हैं --,
-मुझ अव्यक्तरूप परमात्माद्वारा अर्थात् मेरा जो परमभाव है; जिसका स्वरूप
-प्रत्यक्ष नहीं है यानी मन; बुद्धि और इन्द्रियोंका विषय नहीं है; ऐसे मुझ
-अव्यक्तमूर्तिद्वारा यह समस्त जगत् व्याप्त है -- परिपूर्ण है। उस
-अव्यक्तस्वरूप मुझ परमात्मामें ब्रह्मासे लेकर स्तम्बपर्यन्त समस्त प्राणी
-स्थित हैं। क्योंकि कोई भी निर्जीव प्राणी व्यवहारके योग्य नहीं समझा जाता।
-अतः वे सब मुझमें स्थित हैं अर्थात् मुझ परमात्मासे ही आत्मवान् हो रहे
-हैं; इसलिये मुझमें स्थित कहे जाते हैं। उन भूतोंका वास्तविक स्वरूप मैं ही
-हूँ इसलिये अज्ञानियोंको ऐसी प्रतीति होती है कि मैं उनमें स्थित हूँ; अतः
-कहता हूँ कि मैं उन भूतोंमें स्थित नहीं हूँ। क्योंकि साकार वस्तुओंकी
-भाँति मुझमें संसर्गदोष नहीं है। इसलिये मैं बिना संसर्गके सूक्ष्मभावसे
-आकाशके भी अन्तर्व्यापी हूँ। सङ्गहीन वस्तु कहीं भी आधेयभावसे स्थित नहीं
-होती; यह प्रसिद्ध है।
+॥9.4॥ इस प्रकार ज्ञानकी प्रशंसाद्वारा अर्जुनको सम्मुख करके कहते हैं --, मुझ अव्यक्तरूप परमात्माद्वारा अर्थात् मेरा जो परमभाव है; जिसका स्वरूप प्रत्यक्ष नहीं है यानी मन; बुद्धि और इन्द्रियोंका विषय नहीं है; ऐसे मुझ अव्यक्तमूर्तिद्वारा यह समस्त जगत् व्याप्त है -- परिपूर्ण है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.4॥ स्तुतिनिन्दाभ्यां ज्ञाननिष्ठां महीकृत्य ज्ञानं व्याख्यातुमारभते
--- **स्तुत्येति।** सोपाधिकस्य व्याप्त्यसंभवमभिप्रेत्य विशिनष्टि --
-**ममेति।** अनवच्छिन्नस्य भगवद्रूपस्य निरुपाधिकत्वमेव साधयति --
-**करणेति।** व्याप्यव्यापकत्वेन जगतो भगवतश्च परिच्छेदमाशङ्क्याह --
-**तस्मिन्निति।** तथापि भगवतो भूतानां चाधाराधेयत्वेन भेदः
-स्यादित्याशङ्क्याह -- **नहीति।** निरात्मकस्य व्यवहारानर्हत्वे फलितमाह --
-**अत इति।** ईश्वरस्य भूतात्मत्वे तेषु स्थितिः स्यादित्याशङ्क्याह --
-**तेषामिति।** तस्य तेषु स्थित्यभावं व्यवस्थापयति -- **मूर्तवदिति।**
+॥9.4॥ स्तुतिनिन्दाभ्यां ज्ञाननिष्ठां महीकृत्य ज्ञानं व्याख्यातुमारभते -- **स्तुत्येति।**
+
+</details>
+
+</details>
+
+  
+तस्मिन् मयि अव्यक्त-मूर्तौ स्थितानि **मत्-स्थानि;  
+सर्व-भूतानि** ब्रह्मादीनि स्तम्ब-पर्यन्तानि।   
+न हि निरात्मकं किञ्चित् भूतं व्यवहाराय अवकल्पते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sarva-bhutani, all beings, from Brahma to a clump of grass; matsthani, exist in Me, are established in Me in that unmanifest form. For, no created thing that is bereft of the Self (i.e. of Reality) can be conceived of as an object of practical use. Therefore, being possessed of their reality through Me who am their Self, they exist in Me. Hence they are said to be established in Me. I Myself am the Self of those created things.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस अव्यक्तस्वरूप मुझ परमात्मामें ब्रह्मासे लेकर स्तम्बपर्यन्त समस्त प्राणी स्थित हैं। क्योंकि कोई भी निर्जीव प्राणी व्यवहारके योग्य नहीं समझा जाता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सोपाधिकस्य व्याप्त्यसंभवमभिप्रेत्य विशिनष्टि -- **ममेति।** अनवच्छिन्नस्य भगवद्रूपस्य निरुपाधिकत्वमेव साधयति -- **करणेति।** व्याप्यव्यापकत्वेन जगतो भगवतश्च परिच्छेदमाशङ्क्याह -- **तस्मिन्निति।**
+
+</details>
+
+</details>
+
+  
+अतः मत्-स्थानि मया आत्मना आत्मवत्त्वेन स्थितानि; अतः मयि स्थितानि इति उच्यन्ते।   
+तेषां भूतानाम् अहम् एव आत्मा इत्य्-अतः तेषु स्थितः  
+इति मूढ-बुद्धीनां अवभासते अतः ब्रवीमि -- **न च अहं** तेषु भूतेषु **अवस्थितः;** मूर्तवत् संश्लेषाभावेन  
+आकाशस्यापि अन्तरतमो हि अहम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Conseently, it appears to people of little understanding that I dwell in them. Hence I say: Na ca aham, but I am not; avasthitah, contained; tesu, in them, in the created things. Since unlike gross objects I am not in contact with anything, therefore I am certainly the inmost core even of space.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः वे सब मुझमें स्थित हैं अर्थात् मुझ परमात्मासे ही आत्मवान् हो रहे हैं; इसलिये मुझमें स्थित कहे जाते हैं। उन भूतोंका वास्तविक स्वरूप मैं ही हूँ इसलिये अज्ञानियोंको ऐसी प्रतीति होती है कि मैं उनमें स्थित हूँ; अतः कहता हूँ कि मैं उन भूतोंमें स्थित नहीं हूँ। क्योंकि साकार वस्तुओंकी भाँति मुझमें संसर्गदोष नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि भगवतो भूतानां चाधाराधेयत्वेन भेदः स्यादित्याशङ्क्याह -- **नहीति।** निरात्मकस्य व्यवहारानर्हत्वे फलितमाह -- **अत इति।** ईश्वरस्य भूतात्मत्वे तेषु स्थितिः स्यादित्याशङ्क्याह -- **तेषामिति।** तस्य तेषु स्थित्यभावं व्यवस्थापयति -- **मूर्तवदिति।**
+
+</details>
+
+</details>
+
+  
+न हि असंसर्गि वस्तु क्वचित् आधेय-भावेन अवस्थितं भवति॥   
+अत एव असंसर्गित्वात् मम --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, a thing that has no contact with anything cannot exist like something contained in a receptacle. For this very reason that I am not in contact with anyting-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये मैं बिना संसर्गके सूक्ष्मभावसे आकाशके भी अन्तर्व्यापी हूँ। सङ्गहीन वस्तु कहीं भी आधेयभावसे स्थित नहीं होती; यह प्रसिद्ध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 संश्लेषाभावेऽपि किमिति नाधेयत्वमत आह -- **नहीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -396,5 +433,4 @@ By Me all this world is pervaded, My form unmanifested. All beings dwell in Me; 
 तस्मात्तेषु भूतेषु न चाहमवस्थितः ।  
 यत एवम् अतो ऽनुवृत्त-व्यावृत्तयोर् इतरेतराश्रयता नोपपद्यत एवेत्यर्थः ।  
 अव्यक्ताक्षरस्य तवामूर्तत्वेन व्यावृत्त-भूत-संश्लेषाभावे ऽपि सर्वानुवृत्ते त्वयि व्यावृत्त-भूत-जातस्य संश्लेष-संभवात् तैस्संश्लिष्टत्वं कुत इति तत्राह—
-</details>
 </details>

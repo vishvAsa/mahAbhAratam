@@ -8,45 +8,29 @@ title = "57 चेतसा सर्वकर्माणि"
 मत्परः** अहं वासुदेवः परो यस्य तव सः त्वं मत्परः सन् मय्य्-अर्पित-सर्वात्मभावः **  
 बुद्धि-योगं** समाहित-बुद्धित्वं बुद्धि-योगः  
 तं बुद्धि-योगम् उपाश्रित्य आश्रयः अनन्य-शरणत्वं **मच्-चित्तः** मय्येव चित्तं यस्य तव सः त्वं मच्-चित्तः **सततं** सर्वदा **भव**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.57॥ -- **चेतसा** विवेकबुद्ध्या **सर्वकर्माणि** दृष्टादृष्टार्थानि **मयि** ईश्वरे **संन्यस्य** यत् करोषि यदश्नासि (गीता 9।27) इति उक्तन्यायेन; **मत्परः** अहं वासुदेवः परो यस्य तव सः त्वं मत्परः सन् मय्यर्पितसर्वात्मभावः **बुद्धियोगं** समाहितबुद्धित्वं बुद्धियोगः तं बुद्धियोगम् उपाश्रित्य आश्रयः अनन्यशरणत्वं **मच्चित्तः** मय्येव चित्तं यस्य तव सः त्वं मच्चित्तः **सततं** सर्वदा **भव**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.57 Cetasa, mentally, with a discriminating intellect; sannyasya,
-surrendering; sarva-karmani, all actions meant for seen or unseen
-results; mayi, to Me, to God, in the manner described in, 'Whatever you
-do, whatever you eat' (9.27); and matparah, accepting Me as the
-supreme-you to whom I, Vasudeva, am the supreme, are matparah; becoming
-so; satatam, ever; maccittah bhava, have your kind fixed only on Me;
-upasritya, by resorting-resorting implies not taking recourse to
-anything else-; buddhi-yogam, to the concentration of your intellect.
-Having the intellect (buddhi) concentrated on Me is buddhi-yoga.
+18.57 Cetasa, mentally, with a discriminating intellect; sannyasya, surrendering; sarva-karmani, all actions meant for seen or unseen results; mayi, to Me, to God, in the manner described in, 'Whatever you do, whatever you eat' (9.27); and matparah, accepting Me as the supreme-you to whom I, Vasudeva, am the supreme, are matparah; becoming so; satatam, ever; maccittah bhava, have your kind fixed only on Me; upasritya, by resorting-resorting implies not taking recourse to anything else-; buddhi-yogam, to the concentration of your intellect. Having the intellect (buddhi) concentrated on Me is buddhi-yoga.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.57॥ जब कि यह बात है इसलिये --, तू दृष्ट और अदृष्ट फलवाले समस्त
-कर्मोंको विवेकबुद्धिसे अर्थात् यत्करोषि यदश्नासि इस श्लोकमें बतलाये हुए
-भावसे; मुझ ईश्वरमें समर्पण करके तथा मेरे परायण होकर; अर्थात् मैं वासुदेव
-ही जिसका पर,( परमगति ) हूँ ऐसा होकर; मुझमें बुद्धिको स्थिर करनारूप
-बुद्धियोगका आश्रय लेकर -- बुद्धियोगके अनन्यशरण होकर; निरन्तर मुझमें
-चित्तवाला हो; अर्थात् जिसका निरन्तर मुझमें ही चित्त रहे; ऐसा हो।
+॥18.57॥ जब कि यह बात है इसलिये --, तू दृष्ट और अदृष्ट फलवाले समस्त कर्मोंको विवेकबुद्धिसे अर्थात् यत्करोषि यदश्नासि इस श्लोकमें बतलाये हुए भावसे; मुझ ईश्वरमें समर्पण करके तथा मेरे परायण होकर; अर्थात् मैं वासुदेव ही जिसका पर,( परमगति ) हूँ ऐसा होकर; मुझमें बुद्धिको स्थिर करनारूप बुद्धियोगका आश्रय लेकर -- बुद्धियोगके अनन्यशरण होकर; निरन्तर मुझमें चित्तवाला हो; अर्थात् जिसका निरन्तर मुझमें ही चित्त रहे; ऐसा हो।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.57॥ परमेश्वर-प्रसादस्यैवं माहात्म्यं यतः सिद्धं
-तस्मात् तत्-प्रसादार्थं भवता प्रयतितव्यमित्याह -- **यस्माद् इति।**
-भगवत्-प्रसादाद् आसादित-सम्यग्-ज्ञानाद् एव मुक्तिर् न कर्म-मात्राद् इति ज्ञानं
-विवेक-बुद्धिः।  
-आश्रय-शब्दार्थम् आह -- **अनन्येति।**
+॥18.57॥ परमेश्वर-प्रसादस्यैवं माहात्म्यं यतः सिद्धं तस्मात् तत्-प्रसादार्थं भवता प्रयतितव्यमित्याह -- **यस्माद् इति।** भगवत्-प्रसादाद् आसादित-सम्यग्-ज्ञानाद् एव मुक्तिर् न कर्म-मात्राद् इति ज्ञानं विवेक-बुद्धिः। आश्रय-शब्दार्थम् आह -- **अनन्येति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -145,5 +129,4 @@ Mentally resigning all deeds to Me, regarding Me as the Supreme, resorting to me
 हविः’ इत्य्-आदिना सांख्य-बुद्धि-योगम् उपाश्रित्य  
 प्रत्यग्-अभिन्न–ब्रह्म-रूपे मय्येव चित्तं यस्य स त्वं मच्-चित्तो भव ।  
 त्वच्-चित्तत्वे किं स्यादित्यपेक्षायामाह—
-</details>
 </details>

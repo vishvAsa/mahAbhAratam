@@ -6,80 +6,100 @@ title = "41 योगसन्न्यस्तकर्माणञ्"
 
 ॥4.41॥ **योग-संन्यस्त-कर्माणं** परमार्थ-दर्शन-लक्षणेन  
 योगेन संन्यस्तानि कर्माणि येन परमार्थ-दर्शिना  
-धर्माधर्माख्यानि तं योग-संन्यस्त-कर्माणम्।  
-कथं योग-संन्यस्त-कर्मेत्याह ज्ञान-संछिन्न-संशयं ज्ञानेन  
-आत्मेश्वरैकत्व-दर्शन-लक्षणेन संछिन्नः संशयो यस्य सः ज्ञान-संछिन्न-संशयः।  
-य एवं योग-संन्यस्त-कर्मा तम् **आत्मवन्तम्** अप्रमत्तं गुण-चेष्टा-रूपेण दृष्टानि **कर्माणि न निबध्नन्ति**  
-अनिष्टादि-रूपं फलं नारभन्ते हे **धनञ्जय**॥  
-यस्मात् कर्म-योगानुष्ठानात् अशुद्धि-क्षय-हेतुक-ज्ञान-संछिन्न-संशयः  
-न निबध्यते कर्मभिः ज्ञानाग्नि-दग्ध-कर्मत्वाद् एव  
-यस्माच् च ज्ञान-कर्मानुष्ठान-विषये संशयवान् विनश्यति
-</details>
+धर्माधर्माख्यानि तं योग-संन्यस्त-कर्माणम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.41॥ **योगसंन्यस्तकर्माणं** परमार्थदर्शनलक्षणेन योगेन संन्यस्तानि कर्माणि येन परमार्थदर्शिना धर्माधर्माख्यानि तं योगसंन्यस्तकर्माणम्। कथं योगसंन्यस्तकर्मेत्याह ज्ञानसंछिन्नसंशयं ज्ञानेन आत्मेश्वरैकत्वदर्शनलक्षणेन संछिन्नः संशयो यस्य सः ज्ञानसंछिन्नसंशयः। य एवं योगसंन्यस्तकर्मा तम् **आत्मवन्तम्** अप्रमत्तं गुणचेष्टारूपेण दृष्टानि **कर्माणि न निबध्नन्ति** अनिष्टादिरूपं फलं नारभन्ते हे **धनञ्जय**॥ यस्मात् कर्मयोगानुष्ठानात् अशुद्धिक्षयहेतुकज्ञानसंछिन्नसंशयः न निबध्यते कर्मभिः ज्ञानाग्निदग्धकर्मत्वादेव यस्माच्च ज्ञानकर्मानुष्ठानविषये संशयवान् विनश्यति
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.41 Yoga-sannyasta-karmanam, one who has renounced actions through
-yoga: that person who is a knower of the supreme Goal, by whom actions
-called righteous or unrighteous have been renounced through the yoga
-characterized as the Knowledge of the supreme Goal. How does one become
-detached from actions through yoga; The Lord says: He is
-jnana-samchinna-samsayah, one whose doubts (samsaya) have been fully
-dispelled (samchinna) by Knowledge (jnana) characterized as the
-realization of the identity of the individual Self and God. O
-Dhananjaya, he who has thus renounced actions through yoga, atmavantam,
-who is not inadvertent, not careless; him, karmani, actions, seen as the
-activities of the gunas (see 3.28); na nibadhnanti, do not bind, (i.e.)
-they do not produce a result in the form of evil etc. Since one whose
-doubts have been destroyed by Knowledge-arising from the destruction of
-the impurities (of body, mind, etc.) as result of the practise of
-Karma-yoga-does not get bound by acitons owing to the mere fact of his
-actions having been burnt away by Knowledge; and since one who has
-doubts with regard to the practice of the yogas of Knowledge and actions
-gets ruined-
+4.41 Yoga-sannyasta-karmanam, one who has renounced actions through yoga: that person who is a knower of the supreme Goal, by whom actions called righteous or unrighteous have been renounced through the yoga characterized as the Knowledge of the supreme Goal.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.41॥ कैसे जिस परमार्थदर्शी पुरुषने परमार्थज्ञानरूप योगके द्वारा
-पुण्यपापरूप सम्पूर्ण कर्मोंका त्याग कर दिया हो वह योगसंन्यस्तकर्मा है। (
-उसको कर्म नहीं बाँधते। ) वह योगसंन्यस्तकर्मा कैसे है सो कहते हैं आत्मा
-और ईश्वरकी एकतादर्शनरूप ज्ञानद्वारा जिसका संशय अच्छी प्रकार नष्ट हो चुका
-है वह ज्ञानसंछिन्नसंशय कहलाता है। ( इसलिये वह योगसंन्यस्तकर्मा है। ) जो
-इस प्रकार योगसंन्यस्तकर्मा है उस आत्मवान् यानी आत्मबलसे युक्त प्रमादरहित
-पुरुषको हे धनंजय ( गुण ही गुणोंमें बर्तते हैं इस प्रकार ) गुणोंकी
-चेष्टामात्रके रूपमें समझे हुए कर्म नहीं बाँधते अर्थात् इष्ट अनिष्ट और
-मिश्र इन तीन प्रकारके फलोंका भोग नहीं करा सकते।
+॥4.41॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.41॥ यद्यपि संशयः सर्वानर्थ-हेतुत्वात् कर्तव्यो न भवति तथापि
-निवर्तकाभावे तदकरणमस्वाधीनम् इति शङ्कते **कस्माद् इति।**
-श्रुति-युक्ति-प्रयुक्तम् ऐक्य-ज्ञानं  
-तन्निवर्तकमित्य् उत्तरम् आह **ज्ञानेति।**
-संशय-रहितस्यापि कर्माण्यनर्थ-हेतवो भवन्तीत्याशङ्क्याह **योगेति।**
-विषय-पर-वशस्य पुंसो योगा-योगात् कुतो योग-संन्यस्तकर्मत्वमित्याशङ्क्याह
-**आत्मवन्तम् इति।** परमार्थ-दर्शनतः संशयोच्छित्तौ
-तद् उच्छेदक-ज्ञान-माहात्म्याद् एव  
-कर्मणां च निवृत्तावप्रमत्तस्य प्रातिभासिकानि
-कर्माणि बन्ध-हेतवो न भवन्तीत्याह **न कर्माणीति।** कर्मयोगाद् एव
-कर्म-संन्यासस्यानुपपत्तिमाशङ्क्याद्यं पादं विभजते **परमार्थेति।** तच् च
-वैध-संन्यास-पक्षे परोक्षं फल-संन्यास-पक्षे त्वपरोक्षम् इति विवेकः।
-यथोक्त-ज्ञानेन संन्यस्त-कर्मत्वम् एव सति संशये  
-न सिध्यति संशयवतस् तद् अयोगाद् इति
-शङ्कते **कथम् इति।** द्वितीयं पादं व्याकुर्वन् परिहरति **आहेत्यादिना।**
-पाठ-क्रमाद् अर्थ-क्रमस्य बलीयस्त्वाद् आदौ द्वितीयं पादं व्याख्याय पश्चाद् आद्यं
-पादं व्याचक्षीतेत्याह **य एवम् इति।** सर्वम् इदं प्रमादवतो विषय-परवशस्य न
-सिध्यतीत्यभिसंधायात्मवन्तं व्याकरोति **अप्रमत्तम् इति।** न
-कर्माणीत्यादि-फलोक्तिं व्याचष्टे **गुण-चेष्टेति।**
+॥4.41॥
+
+</details>
+
+</details>
+
+  
+कथं योग-संन्यस्त-कर्मेत्याह ज्ञान-संछिन्न-संशयं ज्ञानेन  
+आत्मेश्वरैकत्व-दर्शन-लक्षणेन संछिन्नः संशयो यस्य सः ज्ञान-संछिन्न-संशयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How does one become detached from actions through yoga; The Lord says: He is jnana-samchinna-samsayah, one whose doubts (samsaya) have been fully dispelled (samchinna) by Knowledge (jnana) characterized as the realization of the identity of the individual Self and God.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे जिस परमार्थदर्शी पुरुषने परमार्थज्ञानरूप योगके द्वारा पुण्यपापरूप सम्पूर्ण कर्मोंका त्याग कर दिया हो वह योगसंन्यस्तकर्मा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यद्यपि संशयः सर्वानर्थ-हेतुत्वात् कर्तव्यो न भवति तथापि निवर्तकाभावे तदकरणमस्वाधीनम् इति शङ्कते **कस्माद् इति।** श्रुति-युक्ति-प्रयुक्तम् ऐक्य-ज्ञानं  
+तन्निवर्तकमित्य् उत्तरम् आह **ज्ञानेति।** संशय-रहितस्यापि कर्माण्यनर्थ-हेतवो भवन्तीत्याशङ्क्याह **योगेति।**
+
+</details>
+
+</details>
+
+  
+य एवं योग-संन्यस्त-कर्मा तम् **आत्मवन्तम्** अप्रमत्तं गुण-चेष्टा-रूपेण दृष्टानि **कर्माणि न निबध्नन्ति**  
+अनिष्टादि-रूपं फलं नारभन्ते हे **धनञ्जय**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+O Dhananjaya, he who has thus renounced actions through yoga, atmavantam, who is not inadvertent, not careless; him, karmani, actions, seen as the activities of the gunas (see 3.28); na nibadhnanti, do not bind, (i.e.) they do not produce a result in the form of evil etc. Since one whose doubts have been destroyed by Knowledge-arising from the destruction of the impurities (of body, mind, etc.) as result of the practise of Karma-yoga-does not get bound by acitons owing to the mere fact of his actions having been burnt away by Knowledge; and since one who has doubts with regard to the practice of the yogas of Knowledge and actions gets ruined-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( उसको कर्म नहीं बाँधते। ) वह योगसंन्यस्तकर्मा कैसे है सो कहते हैं आत्मा और ईश्वरकी एकतादर्शनरूप ज्ञानद्वारा जिसका संशय अच्छी प्रकार नष्ट हो चुका है वह ज्ञानसंछिन्नसंशय कहलाता है। ( इसलिये वह योगसंन्यस्तकर्मा है। ) जो इस प्रकार योगसंन्यस्तकर्मा है उस आत्मवान् यानी आत्मबलसे युक्त प्रमादरहित पुरुषको हे धनंजय ( गुण ही गुणोंमें बर्तते हैं इस प्रकार ) गुणोंकी चेष्टामात्रके रूपमें समझे हुए कर्म नहीं बाँधते अर्थात् इष्ट अनिष्ट और मिश्र इन तीन प्रकारके फलोंका भोग नहीं करा सकते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विषय-पर-वशस्य पुंसो योगा-योगात् कुतो योग-संन्यस्तकर्मत्वमित्याशङ्क्याह **आत्मवन्तम् इति।** परमार्थ-दर्शनतः संशयोच्छित्तौ तद् उच्छेदक-ज्ञान-माहात्म्याद् एव  
+कर्मणां च निवृत्तावप्रमत्तस्य प्रातिभासिकानि कर्माणि बन्ध-हेतवो न भवन्तीत्याह **न कर्माणीति।** कर्मयोगाद् एव कर्म-संन्यासस्यानुपपत्तिमाशङ्क्याद्यं पादं विभजते **परमार्थेति।** तच् च वैध-संन्यास-पक्षे परोक्षं फल-संन्यास-पक्षे त्वपरोक्षम् इति विवेकः। यथोक्त-ज्ञानेन संन्यस्त-कर्मत्वम् एव सति संशये  
+न सिध्यति संशयवतस् तद् अयोगाद् इति शङ्कते **कथम् इति।** द्वितीयं पादं व्याकुर्वन् परिहरति **आहेत्यादिना।** पाठ-क्रमाद् अर्थ-क्रमस्य बलीयस्त्वाद् आदौ द्वितीयं पादं व्याख्याय पश्चाद् आद्यं पादं व्याचक्षीतेत्याह **य एवम् इति।** सर्वम् इदं प्रमादवतो विषय-परवशस्य न सिध्यतीत्यभिसंधायात्मवन्तं व्याकरोति **अप्रमत्तम् इति।** न कर्माणीत्यादि-फलोक्तिं व्याचष्टे **गुण-चेष्टेति।**
+
+</details>
+
+</details>
+
+  
+यस्मात् कर्म-योगानुष्ठानात् अशुद्धि-क्षय-हेतुक-ज्ञान-संछिन्न-संशयः  
+न निबध्यते कर्मभिः ज्ञानाग्नि-दग्ध-कर्मत्वाद् एव  
+यस्माच् च ज्ञान-कर्मानुष्ठान-विषये संशयवान् विनश्यति
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
 अनिष्टादीत्यादि-शब्देनेष्टं मिश्रं च गृह्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -210,5 +230,4 @@ Him who has renounced actions by Yoga, whose doubts have been cloven asunder by 
 यस्माद् योग-द्वय-विषय-संशयवान्विनश्यति  
 यस्मात् तद् विपर्ययवान् कर्मभिर्ननिबध्यते  
 तस्मात् स्व-पुरुषार्थ-प्रतिबन्धक-संशयश्छेत्तव्यः इति निगमयति—
-</details>
 </details>

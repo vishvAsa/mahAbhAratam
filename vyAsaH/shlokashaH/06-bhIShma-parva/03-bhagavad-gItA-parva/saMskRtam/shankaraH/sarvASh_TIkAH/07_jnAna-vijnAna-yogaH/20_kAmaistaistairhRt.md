@@ -11,52 +11,29 @@ title = "20 कामैस्तैस्तैर्हृतज्ञान�
 अन्य-देवताः** प्राप्नुवन्ति वासुदेवात् आत्मनः अन्याः देवताः  
 **तं तं नियमं** देवताराधने प्रसिद्धो यो यो नियमः  
 तं तम् **आस्थाय** आश्रित्य **प्रकृत्या** स्वभावेन जन्मान्तरार्जित-संस्कार-विशेषेण **नियताः** नियमिताः **स्वया** आत्मीयया॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-आत्मैव "सर्वो वासुदेव" इत्य् एवम् अप्रतिपत्तौ कारणम् उच्यते
-
-॥7.20॥ **कामैः तैस्तैः** पुत्र-पशु-स्वर्गादि-विषयैः  
-**हृतज्ञानाः** अपहृत-विवेक-विज्ञानाः **प्रपद्यन्ते  
-अन्यदेवताः** प्राप्नुवन्ति वासुदेवात् आत्मनः अन्याः देवताः  
-**तं तं नियमं** देवताराधने प्रसिद्धो यो यो नियमः तं तम् **आस्थाय** आश्रित्य **प्रकृत्या** स्वभावेन जन्मान्तरार्जितसंस्कारविशेषेण **नियताः** नियमिताः **स्वया** आत्मीयया॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.20 People, hrta-jnanah, deprived of their wisdom, deprived of their
-discriminating knowledge; taih taih kamaih, by desires for various
-objects, such as progeny, cattle, heaven, etc.; and niyatah, guided,
-compelled; svaya prakrtya, by their own nature, by particular tendencies
-gathered in the past lives; prapadyante, resort; anya-devatah, to other
-deities, who are different from Vasudeva, the Self; asthaya, following
-taking the help of; tam tam niyamam,the relevant methods-those processes
-that are well known for the adoration of the concerned deities.
+7.20 People, hrta-jnanah, deprived of their wisdom, deprived of their discriminating knowledge; taih taih kamaih, by desires for various objects, such as progeny, cattle, heaven, etc.; and niyatah, guided, compelled; svaya prakrtya, by their own nature, by particular tendencies gathered in the past lives; prapadyante, resort; anya-devatah, to other deities, who are different from Vasudeva, the Self; asthaya, following taking the help of; tam tam niyamam,the relevant methods-those processes that are well known for the adoration of the concerned deities.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.20॥ यह सर्व जगत् आत्मस्वरूप वासुदेव ही है इस प्रकार न समझमें आनेका
-कारण बतलाते हैं पुत्र पशु स्वर्ग आदि भोगोंकी प्राप्तिविषयक नाना
-कामनाओंद्वारा जिनका विवेकविज्ञान नष्ट हो चुका है वे लोग अपनी प्रकृतिसे
-अर्थात् जन्मजन्मान्तरमें इकट्ठे किये हुए संस्कारोंके समुदायरूप स्वभावसे
-प्रेरित हुए अन्य देवताओंको अर्थात् आत्मस्वरूप मुझ वासुदेवसे भिन्न जो
-देवता हैं उनको उन्हींकी आराधनाके लिये जोजो नियम प्रसिद्ध हैं उनका
-अवलम्बन करके भजते हैं अर्थात् उनकी शरण लेते हैं।
+॥7.20॥ यह सर्व जगत् आत्मस्वरूप वासुदेव ही है इस प्रकार न समझमें आनेका कारण बतलाते हैं पुत्र पशु स्वर्ग आदि भोगोंकी प्राप्तिविषयक नाना कामनाओंद्वारा जिनका विवेकविज्ञान नष्ट हो चुका है वे लोग अपनी प्रकृतिसे अर्थात् जन्मजन्मान्तरमें इकट्ठे किये हुए संस्कारोंके समुदायरूप स्वभावसे प्रेरित हुए अन्य देवताओंको अर्थात् आत्मस्वरूप मुझ वासुदेवसे भिन्न जो देवता हैं उनको उन्हींकी आराधनाके लिये जोजो नियम प्रसिद्ध हैं उनका अवलम्बन करके भजते हैं अर्थात् उनकी शरण लेते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.20॥ किम् इति तर्हि सर्वेषां प्रत्यग्-भूते भगवति यथोक्त-ज्ञानं
-नोदेतीत्याशङ्क्य न मामित्य् अत्रोक्तं हृदि निधाय ज्ञानानुदये हेत्वन्तरम् आह
-**आत्मैवेति।** कामैर् नाना-विधैर् अपहृत-विवेक-विज्ञानस्य देवतान्तर-निष्ठत्वम् एव
-प्रत्यग्-भूत-पर-देवता-प्रतिपत्त्य्-अभावे कारणमित्याह **कामैर् इति।**
-देवतान्तर-निष्ठत्वे हेतुम् आह **तं तम् इति।** प्रसिद्धो नियमो
-जपोपवास-प्रदक्षिणानमस्-कारादिः।  
-नियम-विशेषाश्रयणे कारणम् आह **प्रकृत्येति।**
+॥7.20॥ किम् इति तर्हि सर्वेषां प्रत्यग्-भूते भगवति यथोक्त-ज्ञानं नोदेतीत्याशङ्क्य न मामित्य् अत्रोक्तं हृदि निधाय ज्ञानानुदये हेत्वन्तरम् आह **आत्मैवेति।** कामैर् नाना-विधैर् अपहृत-विवेक-विज्ञानस्य देवतान्तर-निष्ठत्वम् एव प्रत्यग्-भूत-पर-देवता-प्रतिपत्त्य्-अभावे कारणमित्याह **कामैर् इति।** देवतान्तर-निष्ठत्वे हेतुम् आह **तं तम् इति।** प्रसिद्धो नियमो जपोपवास-प्रदक्षिणानमस्-कारादिः। नियम-विशेषाश्रयणे कारणम् आह **प्रकृत्येति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -210,5 +187,4 @@ Those whose wisdom has been led away by this or that desire resort to other Gods
 मद्-व्यतिरेकेण क्षुद्र-देवता-याजिनाम् अपि  
 तत् तद् देवता-विषये श्रद्धाभक्ती जनयित्वा  
 तत्तत्-काम-पूरणम् अहम् एव करोमीत्याह—
-</details>
 </details>

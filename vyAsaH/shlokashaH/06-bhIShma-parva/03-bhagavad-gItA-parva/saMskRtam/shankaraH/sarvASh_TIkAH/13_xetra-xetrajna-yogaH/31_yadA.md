@@ -5,62 +5,49 @@ title = "31 यदा"
 <details><summary>शङ्करः</summary>
 
 ॥13.31॥ -- **यदा** यस्मिन् काले **भूत-पृथग्-भावं** भूतानां पृथग्-भावं पृथक्त्वम् एकस्मिन् आत्मनि स्थितं **एकस्थम् अनुपश्यति**  
-शास्त्राचार्योपदेशम्; अनु आत्मानं प्रत्यक्षत्वेन पश्यति आत्मैव इदं सर्वम् (छा0 उ₀ 7।25।2) इति; **तत एव च** तस्माद् एव च **विस्तारं** उत्पत्तिं विकासम् आत्मतः प्राण आत्मत आशा आत्मतः स्मर आत्मत आकाश आत्मतस् तेज आत्मत आप आत्मत आविर्भावतिरो भावावात् मतो ऽन्नम् (छा0 उ₀ 7।26।1) इत्य्-एवमादि-प्रकारैः विस्तारं यदा पश्यति; **ब्रह्म संपद्यते** भवति तदा तस्मिन् काले इत्य् अर्थः॥  
-एकस्य आत्मानः सर्वदेहात्मत्वे तद् दोष-संबन्धे प्राप्ते; इदम् उच्यते --,
-</details>
+शास्त्राचार्योपदेशम्; अनु आत्मानं प्रत्यक्षत्वेन पश्यति आत्मैव इदं सर्वम् (छा0 उ₀ 7।25।2) इति; **तत एव च** तस्माद् एव च **विस्तारं** उत्पत्तिं विकासम् आत्मतः प्राण आत्मत आशा आत्मतः स्मर आत्मत आकाश आत्मतस् तेज आत्मत आप आत्मत आविर्भावतिरो भावावात् मतो ऽन्नम् (छा0 उ₀ 7।26।1) इत्य्-एवमादि-प्रकारैः विस्तारं यदा पश्यति; **ब्रह्म संपद्यते** भवति तदा तस्मिन् काले इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.31॥ -- **यदा** यस्मिन् काले **भूतपृथग्भावं** भूतानां पृथग्भावं पृथक्त्वम् एकस्मिन् आत्मनि स्थितं **एकस्थम् अनुपश्यति** शास्त्राचार्योपदेशम्; अनु आत्मानं प्रत्यक्षत्वेन पश्यति आत्मैव इदं सर्वम् (छा0 उ₀ 7।25।2) इति; **तत एव च** तस्मादेव च **विस्तारं** उत्पत्तिं विकासम् आत्मतः प्राण आत्मत आशा आत्मतः स्मर आत्मत आकाश आत्मतस्तेज आत्मत आप आत्मत आविर्भावतिरोभावावात्मतोऽन्नम् (छा0 उ₀ 7।26।1) इत्येवमादिप्रकारैः विस्तारं यदा पश्यति; **ब्रह्म संपद्यते** भवति तदा तस्मिन् काले इत्यर्थः॥ एकस्य आत्मानः सर्वदेहात्मत्वे तद्दोषसंबन्धे प्राप्ते; इदम् उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.31 Yada, when, at the time when; anupasyati, one realizes-having
-reflected in accordance with the instructions of the scriptures and the
-teachers, one realizes as a matter of one's own direct experience that
-'All this is but the Self' (Ch. 7.25.2); that bhuta-prthak-bhavam, the
-state of diversity of living things; is ekastham, rooted in the One,
-existing in the one Self; and their vistaram, manifestation,
-origination; tatah, eva, is also from That-when he realizes that
-origination in such diverse ways as, 'the vital force is from the Self,
-hope is from the Self, memory \[Smara, memory; see Sankaracarya's Comm.
-on Ch. 7.13.1.-Tr.\] is from the Self, space is from the Self, fire is
-from the Self, water is from the Self, coming into being and withdrawal
-are owing to the Self, food is from the Self' (op. cit. 7.26.1); tada,
-then, at that time; brahma sampadyate, one becomes identified with
-Brahman Itself. This is the import. If the same Self be the Self in all
-the bodies, then there arises the possiblity of Its association with
-their defects. Hence this is said:
+13.31 Yada, when, at the time when; anupasyati, one realizes-having reflected in accordance with the instructions of the scriptures and the teachers, one realizes as a matter of one's own direct experience that 'All this is but the Self' (Ch. 7.25.2); that bhuta-prthak-bhavam, the state of diversity of living things; is ekastham, rooted in the One, existing in the one Self; and their vistaram, manifestation, origination; tatah, eva, is also from That-when he realizes that origination in such diverse ways as, 'the vital force is from the Self, hope is from the Self, memory \[Smara, memory; see Sankaracarya's Comm. on Ch. 7.13.1.-Tr.\] is from the Self, space is from the Self, fire is from the Self, water is from the Self, coming into being and withdrawal are owing to the Self, food is from the Self' (op. cit. 7.26.1); tada, then, at that time; brahma sampadyate, one becomes identified with Brahman Itself. This is the import.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.31॥ फिर भी; उसी यथार्थ ज्ञानकी दूसरे शब्दोंसे व्याख्या करते हैं --,
-जिस समय ( यह विद्वान् ) भूतोंके अलगअलग भावोंको -- भूतोंकी पृथक्ताको; एक
-आत्मामें ही स्थित देखता है अर्थात् शास्त्र और आचार्यके उपदेशसे मनन करके
-आत्माको इस प्रकार प्रत्यक्षभावसे देखता है कि यह सब कुछ आत्मा ही है। तथा
-उस आत्मासे ही सारा विस्तार -- सबकी उत्पत्ति -- विकास देखता है अर्थात्
-जिस समय आत्मासे ही प्राण; आत्मासे ही आशा; आत्मासे ही संकल्प; आत्मासे ही
-आकाश; आत्मासे ही तेज; आत्मासे ही जल; आत्मासे ही अन्न; आत्मासे ही सबका
-प्रकट और लीन होना इत्यादि प्रकारसे सारा विस्तार आत्मासे ही हुआ देखने
-लगता है उस समय वह ब्रह्मको प्राप्त हो जाता है -- ब्रह्मरूप ही हो जाता
-है।
+॥13.31॥ फिर भी; उसी यथार्थ ज्ञानकी दूसरे शब्दोंसे व्याख्या करते हैं --, जिस समय ( यह विद्वान् ) भूतोंके अलगअलग भावोंको -- भूतोंकी पृथक्ताको; एक आत्मामें ही स्थित देखता है अर्थात् शास्त्र और आचार्यके उपदेशसे मनन करके आत्माको इस प्रकार प्रत्यक्षभावसे देखता है कि यह सब कुछ आत्मा ही है। तथा उस आत्मासे ही सारा विस्तार -- सबकी उत्पत्ति -- विकास देखता है अर्थात् जिस समय आत्मासे ही प्राण; आत्मासे ही आशा; आत्मासे ही संकल्प; आत्मासे ही आकाश; आत्मासे ही तेज; आत्मासे ही जल; आत्मासे ही अन्न; आत्मासे ही सबका प्रकट और लीन होना इत्यादि प्रकारसे सारा विस्तार आत्मासे ही हुआ देखने लगता है उस समय वह ब्रह्मको प्राप्त हो जाता है -- ब्रह्मरूप ही हो जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.30॥ प्रकृतेर् विकाराणां च साङ्ख्यवत् पुरुषाद् अन्यत्व-प्रसक्तौ प्रत्याह --
-**पुनर् अपीति।** उपदेश-जनितं प्रत्यक्ष-दर्शनम् अनुवदति -- **आत्मैवेति।** भूतानां
-विकाराणां नानात्वं प्रकृत्या सहात्म-मात्रतया प्रलीनं पश्यति नहि
-भूत-पृथक्त्वं सत्यां प्रकृतौ केवले परस्मिन् विलापयितुं शक्यत इत्य् अर्थः।
-परिपूर्णादात्मन एव प्रकृत्यादेर् विशेषान्तस्य स्वरूप-लाभम् उपलभ्य
-तन्-मात्रतां पश्यतीत्याह -- **तत एवेति।** उक्तम् एव विस्तारं
-श्रुत्य्-अवष्टम्भेन स्पष्टयति -- **आत्मत** **इति।** ब्रह्म-संपत्तिर् नाम
-पूर्णत्वेनाभिव्यक्तिरपूर्णत्व-हेतोः सर्वस्यात्मसात् कृतत्वाद् इत्याह --
-**ब्रह्मैवेति।** ज्ञान-समान-कालैव मुक्तिर् इति सूचयति -- **तद् एति।**
+॥13.30॥ प्रकृतेर् विकाराणां च साङ्ख्यवत् पुरुषाद् अन्यत्व-प्रसक्तौ प्रत्याह -- **पुनर् अपीति।** उपदेश-जनितं प्रत्यक्ष-दर्शनम् अनुवदति -- **आत्मैवेति।** भूतानां विकाराणां नानात्वं प्रकृत्या सहात्म-मात्रतया प्रलीनं पश्यति नहि भूत-पृथक्त्वं सत्यां प्रकृतौ केवले परस्मिन् विलापयितुं शक्यत इत्य् अर्थः। परिपूर्णादात्मन एव प्रकृत्यादेर् विशेषान्तस्य स्वरूप-लाभम् उपलभ्य तन्-मात्रतां पश्यतीत्याह -- **तत एवेति।** उक्तम् एव विस्तारं श्रुत्य्-अवष्टम्भेन स्पष्टयति -- **आत्मत** **इति।** ब्रह्म-संपत्तिर् नाम पूर्णत्वेनाभिव्यक्तिरपूर्णत्व-हेतोः सर्वस्यात्मसात् कृतत्वाद् इत्याह -- **ब्रह्मैवेति।**
+
+</details>
+
+</details>
+
+  
+एकस्य आत्मानः सर्वदेहात्मत्वे तद् दोष-संबन्धे प्राप्ते; इदम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+If the same Self be the Self in all the bodies, then there arises the possiblity of Its association with their defects. Hence this is said:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञान-समान-कालैव मुक्तिर् इति सूचयति -- **तद् एति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -241,5 +228,4 @@ Having no beginning, having no qualities, this Supreme Self, imperishable, thoug
 भवति ऽ ऽ ज्ञानाद् एव तु कैवल्यम् ऽ ऽ नान्यः पन्था विमुक्तये ऽ इत्यादि-श्रुति-स्मृतिभ्यः ।  
 यथा क्षीरस्य पवित्रत्वे ऽपि सुरा-भाण्ड-संस्पर्शाद् अपवित्रता  
 तथा ऽऽत्मनो ऽपि देहेन्द्रियादि-संस्पर्शाद् अपवित्रतेति तत्राह-
-</details>
 </details>

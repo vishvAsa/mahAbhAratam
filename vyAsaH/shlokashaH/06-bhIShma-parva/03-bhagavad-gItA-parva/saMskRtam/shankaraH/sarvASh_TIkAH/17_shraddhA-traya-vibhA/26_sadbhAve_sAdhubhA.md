@@ -5,45 +5,49 @@ title = "26 सद्भावे साधुभावे"
 <details><summary>शङ्करः</summary>
 
 ॥17.26॥ --,**सद्-भावे;** असतः सद्-भावे यथा अविद्यमानस्य पुत्रस्य जन्मनि; तथा **साधुभावे** च असद्-वृत्तस्य असाधोः सद्-वृत्तता साधुभावः  
-तस्मिन् साधुभावे **च सत् इत्य् एतत्** अभिधानं ब्रह्मणः **प्रयुज्यते** अभिधीयते।  
-**प्रशस्ते कर्मणि** विवाहादौ च **तथा सच्छब्दः पार्थ; युज्यते** प्रयुज्यते इत्य् एतत्॥
-</details>
+तस्मिन् साधुभावे **च सत् इत्य् एतत्** अभिधानं ब्रह्मणः **प्रयुज्यते** अभिधीयते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.26॥ --,**सद्भावे;** असतः सद्भावे यथा अविद्यमानस्य पुत्रस्य जन्मनि; तथा **साधुभावे** च असद्वृत्तस्य असाधोः सद्वृत्तता साधुभावः तस्मिन् साधुभावे **च सत् इत्येतत्** अभिधानं ब्रह्मणः **प्रयुज्यते** अभिधीयते। **प्रशस्ते कर्मणि** विवाहादौ च **तथा सच्छब्दः पार्थ; युज्यते** प्रयुज्यते इत्येतत्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.26 Etat, this; sat iti, word sat, a name of Brahman; prayujyate, is
-used, is uttered; sad-bhave, with regard to (something) coming into
-being-with regard to coming into existence of something that was not
-there, as for instance the birth of a son who was not there before; so
-also sadhu-bhave, with regard to (someone) becoming good-sadhu-bhava
-means coming to possess good conduct by an evil person who had bad
-behaviour; with regard to that. Tatha, so also, O Son of Prtha; the
-sat-sabdah, word sat; yujyate (-which is the same as prayujyate-), is
-used; prasaste karmani, with regard to an auspicious rite, such as
-mirage etc.
+17.26 Etat, this; sat iti, word sat, a name of Brahman; prayujyate, is used, is uttered; sad-bhave, with regard to (something) coming into being-with regard to coming into existence of something that was not there, as for instance the birth of a son who was not there before; so also sadhu-bhave, with regard to (someone) becoming good-sadhu-bhava means coming to possess good conduct by an evil person who had bad behaviour; with regard to that.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.26॥ ओम् और तत्शब्दका प्रयोग तो कहा गया अब सत्शब्दका प्रयोग कहा जाता
-है --, अविद्यमान वस्तुके सद्भावमें यानी जैसे अविद्यमान पुत्रादिके
-उत्पन्न होनेमें; तथा साधुभावमें अर्थात् बुरे आचरणोंवाले असाधु पुरुषका जो
-सदाचारयुक्त हो जाना है; उसमें; सत् ऐसे इस ब्रह्मके नामका प्रयोग किया
-जाता है अर्थात् वहाँ सत् शब्द कहा जाता है तथा हे पार्थ विवाह आदि
-माङ्गलिक कर्मोंमें भी सत् शब्द प्रयुक्त होता अर्थात् ( उनमें भी ) सत्
-शब्दका प्रयोग किया जाता है।
+॥17.26॥ ओम् और तत्शब्दका प्रयोग तो कहा गया अब सत्शब्दका प्रयोग कहा जाता है --, अविद्यमान वस्तुके सद्भावमें यानी जैसे अविद्यमान पुत्रादिके उत्पन्न होनेमें; तथा साधुभावमें अर्थात् बुरे आचरणोंवाले असाधु पुरुषका जो सदाचारयुक्त हो जाना है; उसमें; सत् ऐसे इस ब्रह्मके नामका प्रयोग किया जाता है अर्थात् वहाँ सत् शब्द कहा जाता है तथा हे पार्थ विवाह आदि माङ्गलिक कर्मोंमें भी सत् शब्द प्रयुक्त होता अर्थात् ( उनमें भी ) सत् शब्दका प्रयोग किया जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.26॥ वृत्तमनूद्यानन्तरश्लोकतात्पर्यमाह -- **तच्छब्दयोरिति।**
+॥17.26॥
+
+</details>
+
+</details>
+
+  
+**प्रशस्ते कर्मणि** विवाहादौ च **तथा सच्छब्दः पार्थ; युज्यते** प्रयुज्यते इत्य् एतत्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tatha, so also, O Son of Prtha; the sat-sabdah, word sat; yujyate (-which is the same as prayujyate-), is used; prasaste karmani, with regard to an auspicious rite, such as mirage etc.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वृत्तमनूद्यानन्तरश्लोकतात्पर्यमाह -- **तच्छब्दयोरिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -128,5 +132,4 @@ The word 'Sat' is used in the sense of reality and of goodness; and so also, O P
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
 सद्भाव इति द्वाभ्याम् । सद्भावे विद्यमानस्य वस्तुनोऽस्तित्वं सद्भावस्तस्मिन् सद्भावे देवदत्तस्य पुत्रोऽस्तीत्येतस्मिन्नर्थे पण्डितैः सदित्येतत्पदं प्रयुज्यते । यद्वा सतो ब्रह्मणो भावः सद्भावस्तस्मिन् सर्वस्य ब्रह्मभावे विवक्षिते सदिदमिति सच्छब्दः प्रयुज्यते । साधुभावे च सद्वृत्तता साधुभावस्तस्मिन् विवक्षिते । साधोः साधुभावे सद्भिः सन्नयमिति सच्छब्दः प्रयुज्यते । तथा च कर्मणः प्रशस्तत्वे विवक्षिते सदिदं कर्मेति सच्छन्दः प्रयुज्यत इत्यर्थः ।
-</details>
 </details>

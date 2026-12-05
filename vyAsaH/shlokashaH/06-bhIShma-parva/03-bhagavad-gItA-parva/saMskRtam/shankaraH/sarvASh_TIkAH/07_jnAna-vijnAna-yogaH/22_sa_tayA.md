@@ -4,57 +4,59 @@ title = "22 स तया"
 
 <details><summary>शङ्करः</summary>
 
-॥7.22॥ **स तया** मद्-विहितया **श्रद्धया युक्तः** सन् **तस्याः** देवतातन्वाः **राधनम्** आराधनम् **ईहते** चेष्टते।  
+॥7.22॥ **स तया** मद्-विहितया **श्रद्धया युक्तः** सन् **तस्याः** देवतातन्वाः **राधनम्** आराधनम् **ईहते** चेष्टते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+7.22 Yuktah,being endued; taya, with that; sraddhaya, faith, as granted by Me; sah, that person; ihate, engages in; radhanam, i.e. aradhanam, worshipping; tasyah, that form of the deity.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥7.22॥ मेरे द्वारा स्थिर की हुई उस श्रद्धासे युक्त हुआ वह उसी देवताके स्वरूपकी सेवा पूजा करनेमें तत्पर होता है। और उस आराधित देवविग्रहसे कर्मफलविभागके जाननेवाले मुझ सर्वज्ञ ईश्वरद्वारा निश्चित किये हुए इष्ट भोगोंको प्राप्त करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥7.22॥ ईहते निर्वर्तयतीत्यर्थः।
+
+</details>
+
+</details>
+
+  
 **लभते च ततः** तस्याः आराधितायाः देवतातन्वाः **कामान्** ईप्सितान् **मयैव** परमेश्वरेण सर्वज्ञेन  
 कर्म-फल-विभागज्ञतया **विहितान्** निर्मितान् **तान् हियस्मात् ते भगवता विहिताः  
 कामाः तस्मात् तान् अवश्यं लभते इत्य् अर्थः।  
 हितान् इति पदच्छेदे हितत्वं कामानाम् उपचरितं कल्प्यम् न हि कामा हिताः कस्यचित्॥  
 यस्मात् अन्तवत् साधन-व्यापारा अविवेकिनः कामिनश् च ते अतः**
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.22॥ **स तया** मद्विहितया **श्रद्धया युक्तः** सन् **तस्याः** देवतातन्वाः **राधनम्** आराधनम् **ईहते** चेष्टते। **लभते च ततः** तस्याः आराधितायाः देवतातन्वाः **कामान्** ईप्सितान् **मयैव** परमेश्वरेण सर्वज्ञेन कर्मफलविभागज्ञतया **विहितान्** निर्मितान् **तान् हियस्मात् ते भगवता विहिताः कामाः तस्मात् तान् अवश्यं लभते इत्यर्थः। हितान् इति पदच्छेदे हितत्वं कामानामुपचरितं कल्प्यम् न हि कामा हिताः कस्यचित्॥ यस्मात् अन्तवत्साधनव्यापारा अविवेकिनः कामिनश्च ते अतः**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.22 Yuktah,being endued; taya, with that; sraddhaya, faith, as granted
-by Me; sah, that person; ihate, engages in; radhanam, i.e. aradhanam,
-worshipping; tasyah, that form of the deity. And labhate, he gets; tan
-hi, those very; kaman, desired results; tatah, there-from, from that
-form of the deity which was worshipped; as vihitan, they are dispensed,
-meted out; maya eva, by Me alone, who am the omniscient, supreme God,
-because I am possessed of the knowledge of the apportionment of the
-results of actions. The meaning his that he surely gets those desired
-results since they are ordained by God. If the reading be hitan (instead
-of hi tan), then the beneficence (-hita means beneficent-) of the
-desired result should be interpreted in a figurative sense, for desires
-cannot be beneficial to anyone!
+And labhate, he gets; tan hi, those very; kaman, desired results; tatah, there-from, from that form of the deity which was worshipped; as vihitan, they are dispensed, meted out; maya eva, by Me alone, who am the omniscient, supreme God, because I am possessed of the knowledge of the apportionment of the results of actions. The meaning his that he surely gets those desired results since they are ordained by God. If the reading be hitan (instead of hi tan), then the beneficence (-hita means beneficent-) of the desired result should be interpreted in a figurative sense, for desires cannot be beneficial to anyone!
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.22॥ मेरे द्वारा स्थिर की हुई उस श्रद्धासे युक्त हुआ वह उसी देवताके
-स्वरूपकी सेवा पूजा करनेमें तत्पर होता है। और उस आराधित देवविग्रहसे
-कर्मफलविभागके जाननेवाले मुझ सर्वज्ञ ईश्वरद्वारा निश्चित किये हुए इष्ट
-भोगोंको प्राप्त करता है। वे भोग परमेश्वरद्वारा निश्चित किये होते हैं
-इसलिये वह उन्हें अवश्य पाता है यह अभिप्राय है। यहाँपर यदि हितान् ऐसा
-पदच्छेद करें तो भोगोंमे जो हितत्व है उसको औपचारिक समझना चाहिये क्योंकि
-वास्तवमें भोग किसीके लिये भी हितकर नहीं हो सकते।
+वे भोग परमेश्वरद्वारा निश्चित किये होते हैं इसलिये वह उन्हें अवश्य पाता है यह अभिप्राय है। यहाँपर यदि हितान् ऐसा पदच्छेद करें तो भोगोंमे जो हितत्व है उसको औपचारिक समझना चाहिये क्योंकि वास्तवमें भोग किसीके लिये भी हितकर नहीं हो सकते।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.22॥ ईहते निर्वर्तयतीत्यर्थः।  
-आराधित-देवता-प्रसादात् फल-प्राप्तौ
-किमीश्वरेणेत्याशङ्क्य तस्य सर्वज्ञस्य कर्म-फल-विभागाभिज्ञस्य
-तत् तद् देवताधिष्ठातृत्वात्तस्यैव फल-दातृत्वमित्याह **सर्वज्ञेनेति।**एको
-बहूनां यो विदधाति कामान् इत्यादि-श्रुतिम् आश्रित्य हि तानिति पद-द्वयं
-व्याचष्टे **यस्माद् इति।** हितान् इत्येकं पदम् इति पक्षं प्रत्याह
-**हितान् इति।** मुख्यत्व-संभवे किम् इत्य् औपचारिकत्वमित्याशङ्क्याह **नहीति।**
+आराधित-देवता-प्रसादात् फल-प्राप्तौ किमीश्वरेणेत्याशङ्क्य तस्य सर्वज्ञस्य कर्म-फल-विभागाभिज्ञस्य तत् तद् देवताधिष्ठातृत्वात्तस्यैव फल-दातृत्वमित्याह **सर्वज्ञेनेति।**एको बहूनां यो विदधाति कामान् इत्यादि-श्रुतिम् आश्रित्य हि तानिति पद-द्वयं व्याचष्टे **यस्माद् इति।** हितान् इत्येकं पदम् इति पक्षं प्रत्याह **हितान् इति।** मुख्यत्व-संभवे किम् इत्य् औपचारिकत्वमित्याशङ्क्याह **नहीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -179,5 +181,4 @@ Possessed of that faith he engages in the worship of that (form); thence he obta
 ऽएको बहूनां यो विदधाति कामान्ऽ इत्यादि-श्रुतेः ।  
 सर्वासां देवतानां त्वत्-तनुत्वात् तद् आराधनस्यापि त्वद्-आराधनत्वात्तवैव  
 सर्व-कर्माध्यक्षत्वेन सर्वेषां फल-दातृत्वाच् च साक्षात्त्वद्-भक्तानाम् अन्य-देवता-भक्तानां च को विशेष इति तत्राह —
-</details>
 </details>

@@ -6,42 +6,29 @@ title = "09 एवमुक्त्वा ततो"
 
 ॥11.9॥ --,**एवं** यथोक्त-प्रकारेण **उक्त्वा ततः** अनन्तरं **राजन्** धृतराष्ट्र; **  
 महा-योगेश्वरः** महांश् च असौ योगेश्वरश् च **हरिः** नारायणः **दर्शयाम् आस** दर्शितवान् **पार्थाय** पृथासुताय **परमं रूपं** विश्वरूपम् **ऐश्वरम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.9॥ --,**एवं** यथोक्तप्रकारेण **उक्त्वा ततः** अनन्तरं **राजन्** धृतराष्ट्र; **महायोगेश्वरः** महांश्च असौ योगेश्वरश्च **हरिः** नारायणः **दर्शयामास** दर्शितवान् **पार्थाय** पृथासुताय **परमं रूपं** विश्वरूपम् **ऐश्वरम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.9 Rajan, O King, Dhrtarastra; uktva, having spoken evam, thus, in the
-manner stated above; tatah, thereafter; harih, Hari, Narayana;
-maha-yogeswarah, the great Master of Yoga-who is great (mahan) and also
-the master (isvara) of Yoga; darasyamasa showed; parthaya, to the son of
-Prtha; the paramam, supreme; aisvaram, divine; rupam, form, the Cosmic
-form:
+11.9 Rajan, O King, Dhrtarastra; uktva, having spoken evam, thus, in the manner stated above; tatah, thereafter; harih, Hari, Narayana; maha-yogeswarah, the great Master of Yoga-who is great (mahan) and also the master (isvara) of Yoga; darasyamasa showed; parthaya, to the son of Prtha; the paramam, supreme; aisvaram, divine; rupam, form, the Cosmic form:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.9॥ संजय बोला -- हे राजा धृतराष्ठ्र इस प्रकार कहनेके अनन्तर
-महायोगेश्वर श्रीहरिने यानी जो अति महान् और योगेश्वर भी हैं उन नारायणने
-पृथापुत्र अर्जुनको अपना ईश्वरीय परम रूप -- विराट्स्वरूप दिखलाया।
+॥11.9॥ संजय बोला -- हे राजा धृतराष्ठ्र इस प्रकार कहनेके अनन्तर महायोगेश्वर श्रीहरिने यानी जो अति महान् और योगेश्वर भी हैं उन नारायणने पृथापुत्र अर्जुनको अपना ईश्वरीय परम रूप -- विराट्स्वरूप दिखलाया।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.9॥ इमं वृत्तान्तं धृतराष्ट्राय संजयो निवेदितवानित्याह -- **संजय
-इति।** मदीयं विश्वरूपाख्यं रूपं न प्राकृतेन चक्षुषा निरीक्षितुं क्षमं
-किंतु दिव्येनेत्यादि यथोक्त-प्रकारः।  
-अनन्तरं दिव्य-चक्षुषः प्रदानाद् इति
-शेषः।  
-हरत्यविद्यां सकार्याम् इति हरिः।  
-यद् ईश्वरस्य मायोपहितस्य
-परमम् उत्कृष्टं रूपं तद् दर्शयांबभूवेत्याह -- **परमम् इति।**
+॥11.9॥ इमं वृत्तान्तं धृतराष्ट्राय संजयो निवेदितवानित्याह -- **संजय इति।** मदीयं विश्वरूपाख्यं रूपं न प्राकृतेन चक्षुषा निरीक्षितुं क्षमं किंतु दिव्येनेत्यादि यथोक्त-प्रकारः। अनन्तरं दिव्य-चक्षुषः प्रदानाद् इति शेषः। हरत्यविद्यां सकार्याम् इति हरिः। यद् ईश्वरस्य मायोपहितस्य परमम् उत्कृष्टं रूपं तद् दर्शयांबभूवेत्याह -- **परमम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -113,5 +100,4 @@ Having thus spoken, O King, then, Hari, the great Lord of Yogins, showed to the 
 ततस् तद् अनन्तरं महांश् चासौ योगस्याघटित-घटना-सामर्थ्यस्यास्पदत्वाद्दीश्वरश् चेति  
 महा-योगेश्वरो हरिः नारायणः पार्थाय परमं सर्वोत्कृष्टमैश्वरं विश्वरूपं दर्शयाम् आस दर्शितवानित्यर्थः ।  
 तद् एव रूपं विशदयति—
-</details>
 </details>

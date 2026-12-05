@@ -4,65 +4,64 @@ title = "57 यः"
 
 <details><summary>शङ्करः</summary>
 
-॥2.57॥  
+॥2.57॥   
   
 **यः** मुनिः **सर्वत्र** देह-जीवितादिष्वपि **अनभिस्नेहः** अभिस्नेह-वर्जितः **  
 तत् तत् प्राप्य शुभाशुभं** तत् तत् शुभं अशुभं वा लब्ध्वा  
   
-**न अभिनन्दति न द्वेष्टि** शुभं प्राप्य न तुष्यति न हृष्यति अशुभं च प्राप्य न द्वेष्टि इत्य् अर्थः।  
-**तस्य** एवं हर्ष-विषाद-वर्जितस्य विवेक-जा **प्रज्ञा प्रतिष्ठिता** भवति॥  
-किञ्च
-</details>
+**न अभिनन्दति न द्वेष्टि** शुभं प्राप्य न तुष्यति न हृष्यति अशुभं च प्राप्य न द्वेष्टि इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.57॥  
-  
-**यः** मुनिः **सर्वत्र** देहजीवितादिष्वपि **अनभिस्नेहः** अभिस्नेहवर्जितः **तत्तत् प्राप्य शुभाशुभं** तत्तत् शुभं अशुभं वा लब्ध्वा  
-  
-**न अभिनन्दति न द्वेष्टि** शुभं प्राप्य न तुष्यति न हृष्यति अशुभं च प्राप्य न द्वेष्टि इत्यर्थः। **तस्य** एवं हर्षविषादवर्जितस्य विवेकजा **प्रज्ञा प्रतिष्ठिता** भवति॥  
-किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.57 Further, prajna, the wisdom; tasya, of that person, fo that
-sannyasin; pratisthita, remains established; yah, who; anabhi-snehah,
-has no attachment for; sarvatra, anything anywhere, even for body, life,
-etc.; who na abhinanadati, neither welcomes; na dvesti, nor rejects; tat
-tat, anything whatever; subha-asubham, good or bad; propya, when he
-comes across it, i.e. who does not rejoice on meeting with the good, nor
-reject the bad on meeting with it. Of such a person, who is thus free
-from elation or dejection, the wisdom arising from discrimination
-remains established.
+2.57 Further, prajna, the wisdom; tasya, of that person, fo that sannyasin; pratisthita, remains established; yah, who; anabhi-snehah, has no attachment for; sarvatra, anything anywhere, even for body, life, etc.; who na abhinanadati, neither welcomes; na dvesti, nor rejects; tat tat, anything whatever; subha-asubham, good or bad; propya, when he comes across it, i.e. who does not rejoice on meeting with the good, nor reject the bad on meeting with it.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.57॥ तथा  
   
-जो मुनि सर्वत्र अर्थात् शरीर जीवन आदितकमें भी स्नेहसे रहित हो चुका है
-तथा उनउन शुभ या अशुभको पाकर न प्रसन्न होता है और न द्वेष ही करता है
-अर्थात् शुभको पाकर प्रसन्न नहीं होता और अशुभको पाकर उसमें द्वेष नहीं
-करता।  
-जो इस प्रकार हर्ष विषादसे रहित हो चुका है उसकी विवेकजनित बुद्धि
-प्रतिष्ठित होती है।
+जो मुनि सर्वत्र अर्थात् शरीर जीवन आदितकमें भी स्नेहसे रहित हो चुका है तथा उनउन शुभ या अशुभको पाकर न प्रसन्न होता है और न द्वेष ही करता है अर्थात् शुभको पाकर प्रसन्न नहीं होता और अशुभको पाकर उसमें द्वेष नहीं करता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.57॥ लक्षण-भेदानुवाद-द्वारा विविदिषोर् एव कर्तव्यान्तरम् उपदिशति
-**किञ्चेति।** विवेकवतो विदुषो विवेक-जन्या प्रज्ञा कथं प्रतिष्ठां
-प्रतिपद्यतामित्याशङ्क्याह **यः सर्वत्रेति।** ननु देह-जीवनादौ स्पृहा
-शुभाशुभप्राप्तौ हर्ष-विषादौ विदुषो विविदिषोश्चावर्जनीयाविति
-प्रज्ञास्थैर्यासिद्धिस् तत्राह **यो मुनिर् इति।** तत् तद् इति
-शोभनवत्त्वेनाशोभनवत्त्वेन वा प्रसिद्धत्वं प्रतिनिर्दिश्यते।  
-तद् एव विभजते
-**शुभम् इति।** विषयेष्व् अभिषङ्गाभावः शुभादि-प्राप्तौ हर्षाद्य्-अभावश् च
-प्रज्ञास्थैर्ये कारणमित्याह **तस्येति।  
+॥2.57॥ लक्षण-भेदानुवाद-द्वारा विविदिषोर् एव कर्तव्यान्तरम् उपदिशति **किञ्चेति।** विवेकवतो विदुषो विवेक-जन्या प्रज्ञा कथं प्रतिष्ठां प्रतिपद्यतामित्याशङ्क्याह **यः सर्वत्रेति।** ननु देह-जीवनादौ स्पृहा शुभाशुभप्राप्तौ हर्ष-विषादौ विदुषो विविदिषोश्चावर्जनीयाविति प्रज्ञास्थैर्यासिद्धिस् तत्राह **यो मुनिर् इति।** तत् तद् इति शोभनवत्त्वेनाशोभनवत्त्वेन वा प्रसिद्धत्वं प्रतिनिर्दिश्यते।
+
+</details>
+
+</details>
+
+  
+**तस्य** एवं हर्ष-विषाद-वर्जितस्य विवेक-जा **प्रज्ञा प्रतिष्ठिता** भवति॥   
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Of such a person, who is thus free from elation or dejection, the wisdom arising from discrimination remains established.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो इस प्रकार हर्ष विषादसे रहित हो चुका है उसकी विवेकजनित बुद्धि प्रतिष्ठित होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एव विभजते **शुभम् इति।** विषयेष्व् अभिषङ्गाभावः शुभादि-प्राप्तौ हर्षाद्य्-अभावश् च प्रज्ञास्थैर्ये कारणमित्याह **तस्येति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -167,5 +166,4 @@ Whoso, without attachment anywhere, on meeting with anything good or bad, neithe
 न संतोषायतानीप्ति-वस्तु-प्राप्तौ च न विषादायत्ता तादृशो हर्ष-शोक-रहित  
 आत्म-बोध-परिपूर्णो यः पुरुषः स विज्ञेयोऽर्जुन  
 प्रज्ञायुक्तः (स एव च स्थिर-बुद्धिर् इति गीयते)॥५७॥
-</details>
 </details>

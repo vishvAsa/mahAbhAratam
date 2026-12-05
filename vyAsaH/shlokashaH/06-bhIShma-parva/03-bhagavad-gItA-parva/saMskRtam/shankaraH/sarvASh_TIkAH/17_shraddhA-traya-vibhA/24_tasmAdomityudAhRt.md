@@ -6,37 +6,29 @@ title = "24 तस्मादोमित्युदाहृत्य"
 
 ॥17.24॥ --,**तस्मात् ओम् इति उदाहृत्य** उच्चार्य **  
 यज्ञ-दान-तपः-क्रियाः** यज्ञादि-स्वरूपाः क्रियाः **प्रवर्तन्ते विधानोक्ताः** शास्त्र-चोदिताः **सततं** सर्वदा **ब्रह्म-वादिनां** ब्रह्मवद् अनशीलानाम्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.24॥ --,**तस्मात् ओम् इति उदाहृत्य** उच्चार्य **यज्ञदानतपःक्रियाः** यज्ञादिस्वरूपाः क्रियाः **प्रवर्तन्ते विधानोक्ताः** शास्त्रचोदिताः **सततं** सर्वदा **ब्रह्मवादिनां** ब्रह्मवदनशीलानाम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.24 Tasmat, therefore; yajna-dana-tapah, kriyah, acts of sacrifice,
-charity and austerity-acts in the form of sacrifice etc.; vidhana-uktah,
-as prescribed through injunctions, as ordained by the scriptures;
-brahma-vadinam, of those who study and expound the Vedas; satatam,
-always; pravartante, commence; udahrtya, after uttering; om iti, the
-syllable Om.
+17.24 Tasmat, therefore; yajna-dana-tapah, kriyah, acts of sacrifice, charity and austerity-acts in the form of sacrifice etc.; vidhana-uktah, as prescribed through injunctions, as ordained by the scriptures; brahma-vadinam, of those who study and expound the Vedas; satatam, always; pravartante, commence; udahrtya, after uttering; om iti, the syllable Om.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.24॥ इसलिये वेदका प्रवचन -- पाठ करनेवाले ब्राह्मणोंकी शास्त्रविधिसे
-कही हुई यज्ञ; दान और तपरूप क्रियाएँ ब्रह्मके ओम् इस नामका उच्चारण करके
-ही सर्वदा आरम्भ की जाती हैं।
+॥17.24॥ इसलिये वेदका प्रवचन -- पाठ करनेवाले ब्राह्मणोंकी शास्त्रविधिसे कही हुई यज्ञ; दान और तपरूप क्रियाएँ ब्रह्मके ओम् इस नामका उच्चारण करके ही सर्वदा आरम्भ की जाती हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.24॥ यस्माद्ब्राह्मणादीनां कारणं यस्माच्च ब्रह्मणो
-निर्देशस्तस्मादित्युपसंहरति -- **तस्माद् इति।** ब्रह्म-वादिनामित्यत्र
-ब्रह्म वेदः।
+॥17.24॥ यस्माद्ब्राह्मणादीनां कारणं यस्माच्च ब्रह्मणो निर्देशस्तस्मादित्युपसंहरति -- **तस्माद् इति।** ब्रह्म-वादिनामित्यत्र ब्रह्म वेदः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -117,5 +109,4 @@ Therefore, with the utterance of 'Om,' are the acts of sacrifice, gift and auste
 तस्मादोमित्य्-उदाहृत्योच्चार्य ब्रह्म-वादिनां वेद-वादिनाम् इदं कर्तव्यम् इदं न कर्तव्यम् इति विधायकत्वात् विधानं शास्त्रम्, तेनोक्ताः चोदिताः  
 यज्ञ-दानतपसां क्रियाः सततं प्रवर्तन्ते अङ्गलोपे ऽपि साङ्गा भवन्तीत्यर्थः ।  
 ब्रह्मणः प्रथम-निर्देशम् उक्त्वा द्वितीयनिर्देशमाह—
-</details>
 </details>

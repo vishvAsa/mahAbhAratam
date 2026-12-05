@@ -6,64 +6,89 @@ title = "21 अमी हि"
 
 ॥11.21॥ --,**अमी हि** युध्यमाना योद्धारः **त्वा** त्वां **सुर-संघाः**  
 ये अत्र भू-भारावताराय अवतीर्णाः वस्वादि-देव-संघाः मनुष्य-संस्थानाः  
-त्वां **विशन्ति** प्रविशन्तः दृश्यन्ते।  
-तत्र **केचित् भीताः प्राञ्जलयः** सन्तो **गृणन्ति** स्तुवन्ति त्वाम् अन्ये पलायने ऽपि अशक्ताः सन्तः।  
-युद्धे प्रत्य्-उपस्थिते उत्पातादि-निमित्तानि उपलक्ष्य **स्वस्ति** अस्तु जगतः **इति उक्त्त्वा  
-महर्षि-सिद्ध-संघाः** महर्षीणां सिद्धानां च संघाः **स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः** संपूर्णाभिः॥  
-किं चान्यत् --,
-</details>
+त्वां **विशन्ति** प्रविशन्तः दृश्यन्ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.21॥ --,**अमी हि** युध्यमाना योद्धारः **त्वा** त्वां **सुरसंघाः** ये अत्र भूभारावताराय अवतीर्णाः वस्वादिदेवसंघाः मनुष्यसंस्थानाः त्वां **विशन्ति** प्रविशन्तः दृश्यन्ते। तत्र **केचित् भीताः प्राञ्जलयः** सन्तो **गृणन्ति** स्तुवन्ति त्वाम् अन्ये पलायनेऽपि अशक्ताः सन्तः। युद्धे प्रत्युपस्थिते उत्पातादिनिमित्तानि उपलक्ष्य **स्वस्ति** अस्तु जगतः **इति उक्त्त्वा महर्षिसिद्धसंघाः** महर्षीणां सिद्धानां च संघाः **स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः** संपूर्णाभिः॥ किं चान्यत् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.21 Ami hi, those very; sura-sanghah, groups of gods, the soldiers
-engaged in battle-groups of gods such as the Vasus who have descended
-here in the form of human beings for eliminating the burden of the
-earth; visanti, enter-are seen to be entering; tvam, You. Bhitah, struck
-with fear, and unable to flee; kecit, some among them; grnanti, extol
-You; pranjalayah, with their palms joined. Maharsi-siddha \[Siddha: A
-semi-divine being supposed to be of great purity and holiness, and said
-to be particularly characterized by eight supernatural faculties called
-siddhis.-V.S.A.\]-sanghah, groups of great sages and perfected beings;
-seeing protents foroding evil, etc. as the battle became imminent;
-stuvanti, praise; tvam, You; puskalabhih, with elaborate, full;
-stutibhih, hymns; uktva, saying; 'svasti iti, May it be well!' And
-further,
+11.21 Ami hi, those very; sura-sanghah, groups of gods, the soldiers engaged in battle-groups of gods such as the Vasus who have descended here in the form of human beings for eliminating the burden of the earth; visanti, enter-are seen to be entering; tvam, You.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.21॥ अर्जुनके मनमें जो पहले ऐसा संशय था कि हम उनको जीतेंगे या वे
-हमको जीतेंगे उसका निर्णय करनेके लिये मैं पाण्डवोंकी निश्चित विजय
-दिखलाऊँगा इस भावसे प्रवृत्त हुए भगवान् अपना वैसा रूप दिखाने लगे; उस
-रूपको देखकर अर्जुन बोला --, यह युद्ध करनेवाले योद्धास्वरूप देवगण; यानी
-जो भूमिका भार उतारनेके लिये यहाँ अवतीर्ण हुए हैं; वे मनुष्योंकीसी
-आकृतिवाले वस्वादि देवसमुदाय आपमें ( दौड़दौड़कर ) प्रवेश कर रहे हैं
-अर्थात् प्रवेश करते हुए दिखलायी दे रहे है। उनमेंसे अन्य कोईकोई तो
-भागनेमें असमर्थ होनेके कारण भयभीत होकर हाथ जोड़े हुए आपकी स्तुति कर रहे
-हैं। तथा महर्षियों और सिद्धोंके समुदाय युद्ध आरम्भ होनेपर उत्पात आदि
-अशुभ चिह्नोंको देखकर संसारका कल्याण हो ऐसा कहकर अनेकों अर्थात् सम्पूर्ण
-स्तोत्रोंद्वारा आपकी स्तुति कर रहे हैं।
+॥11.21॥ अर्जुनके मनमें जो पहले ऐसा संशय था कि हम उनको जीतेंगे या वे हमको जीतेंगे उसका निर्णय करनेके लिये मैं पाण्डवोंकी निश्चित विजय दिखलाऊँगा इस भावसे प्रवृत्त हुए भगवान् अपना वैसा रूप दिखाने लगे; उस रूपको देखकर अर्जुन बोला --, यह युद्ध करनेवाले योद्धास्वरूप देवगण; यानी जो भूमिका भार उतारनेके लिये यहाँ अवतीर्ण हुए हैं; वे मनुष्योंकीसी आकृतिवाले वस्वादि देवसमुदाय आपमें ( दौड़दौड़कर ) प्रवेश कर रहे हैं अर्थात् प्रवेश करते हुए दिखलायी दे रहे है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.21॥ अमी हीत्यादि समनन्तर-ग्रन्थस्य तात्पर्यम् आह -- **अथेति।** तं
-भगवन्तं पाण्डवजयमैकान्तिकं दर्शयन्तं पश्यन्नर्जुनो ब्रवीतीत्याह -- **तं
-पश्यन्निति।** विश्व-रूपस्यैव प्रपञ्चनार्थम् अनन्तर-ग्रन्थ-जातम् इति दर्शयति --
-**किञ्चेति।** असुर-सङ्घा इति पदं छित्त्वा  
-भूभार-भूता दुर्योधनादयस्त्वां
-विशन्तीत्यपि च वक्तव्यम्।  
-उभयोर् अपि,सेनयोर् अवस्थितेषु
-योद्धुकामेष्व् अवान्तर-विशेषम् आह -- **तत्रेति।** समर-भूमौ समागतानां
-द्रष्टुकामानां नारद-प्रभृतीनां विश्व-विनाशमाशङ्कमानानां तं परिजिहीर्षतां
-स्तुति-पदेषु भगवद्-विषयेषु प्रवृत्ति-प्रकारं दर्शयति -- **युद्ध इति।**
+॥11.21॥ अमी हीत्यादि समनन्तर-ग्रन्थस्य तात्पर्यम् आह -- **अथेति।**
+
+</details>
+
+</details>
+
+  
+तत्र **केचित् भीताः प्राञ्जलयः** सन्तो **गृणन्ति** स्तुवन्ति त्वाम् अन्ये पलायने ऽपि अशक्ताः सन्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Bhitah, struck with fear, and unable to flee; kecit, some among them; grnanti, extol You; pranjalayah, with their palms joined.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तं भगवन्तं पाण्डवजयमैकान्तिकं दर्शयन्तं पश्यन्नर्जुनो ब्रवीतीत्याह -- **तं पश्यन्निति।**
+
+</details>
+
+</details>
+
+  
+युद्धे प्रत्य्-उपस्थिते उत्पातादि-निमित्तानि उपलक्ष्य **स्वस्ति** अस्तु जगतः **इति उक्त्त्वा  
+महर्षि-सिद्ध-संघाः** महर्षीणां सिद्धानां च संघाः **स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः** संपूर्णाभिः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Maharsi-siddha \[Siddha: A semi-divine being supposed to be of great purity and holiness, and said to be particularly characterized by eight supernatural faculties called siddhis.-V.S.A.\]-sanghah, groups of great sages and perfected beings; seeing protents foroding evil, etc. as the battle became imminent; stuvanti, praise; tvam, You; puskalabhih, with elaborate, full; stutibhih, hymns; uktva, saying; 'svasti iti, May it be well!' And further,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उनमेंसे अन्य कोईकोई तो भागनेमें असमर्थ होनेके कारण भयभीत होकर हाथ जोड़े हुए आपकी स्तुति कर रहे हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विश्व-रूपस्यैव प्रपञ्चनार्थम् अनन्तर-ग्रन्थ-जातम् इति दर्शयति -- **किञ्चेति।** असुर-सङ्घा इति पदं छित्त्वा  
+भूभार-भूता दुर्योधनादयस्त्वां विशन्तीत्यपि च वक्तव्यम्। उभयोर् अपि,सेनयोर् अवस्थितेषु योद्धुकामेष्व् अवान्तर-विशेषम् आह -- **तत्रेति।** समर-भूमौ समागतानां द्रष्टुकामानां नारद-प्रभृतीनां विश्व-विनाशमाशङ्कमानानां तं परिजिहीर्षतां स्तुति-पदेषु भगवद्-विषयेषु प्रवृत्ति-प्रकारं दर्शयति -- **युद्ध इति।**
+
+</details>
+
+</details>
+
+  
+किं चान्यत् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा महर्षियों और सिद्धोंके समुदाय युद्ध आरम्भ होनेपर उत्पात आदि अशुभ चिह्नोंको देखकर संसारका कल्याण हो ऐसा कहकर अनेकों अर्थात् सम्पूर्ण स्तोत्रोंद्वारा आपकी स्तुति कर रहे हैं।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -152,5 +177,4 @@ Into Thee, indeed, enter these hosts of Suras; some extol Thee in fear with join
 केचित् महर्षीणां सिद्धानां च संघाः स्वस्त्यस्तु जगत इत्य् उक्त्वा  
 पुष्कलाभिर् अभिदावाक्य-गोचराभिः स्तुतिभिः स्तुवन्ति ।  
 रुद्रादयो ऽपि त्वद्-रूपं विस्मिताः पश्यन्तीत्याह—
-</details>
 </details>

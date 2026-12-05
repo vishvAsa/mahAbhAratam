@@ -6,39 +6,43 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 
 ॥16.10॥ --,**कामम्** इच्छाविशेषम् **आश्रित्य** अवष्टभ्य **दुष्पूरम्** अशक्य-पूरणं **दम्भमानमदान्विताः** दम्भश् च मानश् च मदश् च दम्भमान-मदाः तैः अन्विताः दम्भमानमदान्विताः **  
 मोहात्** अविवेकतः **गृहीत्वा** उपादाय **असद्-ग्राहान्** अशुभ-निश्चयान् **प्रवर्तन्ते** लोके **  
-अशुचि-व्रताः** अशुचीनि व्रतानि येषां ते अशुचि-व्रताः॥  
-किं च --,
-</details>
+अशुचि-व्रताः** अशुचीनि व्रतानि येषां ते अशुचि-व्रताः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.10॥ --,**कामम्** इच्छाविशेषम् **आश्रित्य** अवष्टभ्य **दुष्पूरम्** अशक्यपूरणं **दम्भमानमदान्विताः** दम्भश्च मानश्च मदश्च दम्भमानमदाः तैः अन्विताः दम्भमानमदान्विताः **मोहात्** अविवेकतः **गृहीत्वा** उपादाय **असद्ग्राहान्** अशुभनिश्चयान् **प्रवर्तन्ते** लोके **अशुचिव्रताः** अशुचीनि व्रतानि येषां ते अशुचिव्रताः॥ किं च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.10 And asirtya, giving themselves upto; duspuram, insatiable; kamam,
-passion-a kind of desire; dambha-mana-mada-anvitah, filled with vanity,
-pride and arrogance; grhitva, adopting; asad-grahan, bad objectives,
-evil intentions; mohat, due to delusion, owing to non-discrimination;
-and asuci-vratah, having impure resolves; they pravartante, engage in
-actions in the world. Further,
+16.10 And asirtya, giving themselves upto; duspuram, insatiable; kamam, passion-a kind of desire; dambha-mana-mada-anvitah, filled with vanity, pride and arrogance; grhitva, adopting; asad-grahan, bad objectives, evil intentions; mohat, due to delusion, owing to non-discrimination; and asuci-vratah, having impure resolves; they pravartante, engage in actions in the world.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.10॥ तथा वे --, कभी पूर्ण न की जा सकनेवाली दुष्पूर कामनाका --
-इच्छाविशेषका आश्रय -- अवलम्बन कर; पाखण्ड; मान और मदसे युक्त हुए;
-अशुद्धाचारी -- जिनके आचरण बहुत ही बुरे हैं ऐसे मनुष्य; मोहसे -- अज्ञानसे
-मिथ्या आग्रहोंको; अर्थात् अशुभ सिद्धान्तोंको ग्रहण करके -- स्वीकार करके
-संसारमें बर्तते हैं।
+॥16.10॥ तथा वे --, कभी पूर्ण न की जा सकनेवाली दुष्पूर कामनाका -- इच्छाविशेषका आश्रय -- अवलम्बन कर; पाखण्ड; मान और मदसे युक्त हुए; अशुद्धाचारी -- जिनके आचरण बहुत ही बुरे हैं ऐसे मनुष्य; मोहसे -- अज्ञानसे मिथ्या आग्रहोंको; अर्थात् अशुभ सिद्धान्तोंको ग्रहण करके -- स्वीकार करके संसारमें बर्तते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥16.10॥ तानेव दुराचारानासुरान्प्रकारान्तरेण विशिनष्टि -- **ते चेति।**
+
+</details>
+
+</details>
+
+  
+किं च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -124,5 +128,4 @@ Filled with insatiable desires, full of hypocrisy, pride and arrogance, holding 
 दम्भश् च मानश् च मदश् च दम्भमान-मदाः, तैरन्विताः सन्तः  
 मोहाद् अनेन मन्त्रेणैतां देवताम् उपास्य निध्यादीन् प्राप्स्याम इत्यसद्ग्राहान्दुर्-अवग्रहान् स्वीकृत्य प्रवर्तन्ते ।  
 पुनर्-विधा ऽन्तरेण तानेव विशदयति—
-</details>
 </details>

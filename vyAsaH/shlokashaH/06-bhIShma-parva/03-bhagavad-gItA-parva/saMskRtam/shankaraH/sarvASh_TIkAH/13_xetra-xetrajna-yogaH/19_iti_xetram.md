@@ -5,74 +5,127 @@ title = "19 इति क्षेत्रम्"
 <details><summary>शङ्करः</summary>
 
 ॥13.19॥ -- **इति** एवं **क्षेत्रं** महा-भूतादि धृत्य्-अन्तं **तथा ज्ञानम्** अमानित्वादि  
-तत्त्व-ज्ञानार्थ-दर्शन-पर्यन्तं **ज्ञेयं च** ज्ञेयं यत् तत् इत्यादि तमसः परमुच्यते (गीता 13।17) इत्य्-एवम्-अन्तम् **उक्तं समासतः** संक्षेपतः।  
-एतावान् सर्वः हि वेदार्थः गीतार्थश् च उपसंहृत्य उक्तः।  
-अस्मिन् सम्यग्-दर्शने कः अधिक्रियते  
-इति उच्यते -- **मद्-भक्तः** मयि ईश्वरे सर्वज्ञे परम-गुरौ वासुदेवे समर्पित-सर्वात्मभावः यत् पश्यति शृणोति स्पृशति वा सर्वम् एव भगवान् वासुदेवः इत्य्-एवं-ग्रहाविष्ट-बुद्धिः मद्-भक्तः।  
-स **एतत्** यथोक्तं सम्यग्-दर्शनं **विज्ञाय;** **  
-मद्-भावाय** मम भावः मद्-भावः परमात्मभावः तस्मै मद्-भावाय **उपपद्यते** मोक्षं गच्छति॥  
-तत्र सप्तमे ईश्वरस्य द्वे प्रकृती उपन्यस्ते; परापरे क्षेत्र-क्षेत्रज्ञ-लक्षणे एतद्योनीनि भूतानि इति च उक्तम्।  
-क्षेत्र-क्षेत्रज्ञ-प्रकृति-द्वययोनित्वं कथं भूतानाम् इति अयम् अर्थः अधुना उच्यते --,
-</details>
+तत्त्व-ज्ञानार्थ-दर्शन-पर्यन्तं **ज्ञेयं च** ज्ञेयं यत् तत् इत्यादि तमसः परमुच्यते (गीता 13।17) इत्य्-एवम्-अन्तम् **उक्तं समासतः** संक्षेपतः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.19॥ -- **इति** एवं **क्षेत्रं** महाभूतादि धृत्यन्तं **तथा ज्ञानम्** अमानित्वादि तत्त्वज्ञानार्थदर्शनपर्यन्तं **ज्ञेयं च** ज्ञेयं यत् तत् इत्यादि तमसः परमुच्यते (गीता 13।17) इत्येवमन्तम् **उक्तं समासतः** संक्षेपतः। एतावान् सर्वः हि वेदार्थः गीतार्थश्च उपसंहृत्य उक्तः। अस्मिन् सम्यग्दर्शने कः अधिक्रियते इति उच्यते -- **मद्भक्तः** मयि ईश्वरे सर्वज्ञे परमगुरौ वासुदेवे समर्पितसर्वात्मभावः यत् पश्यति शृणोति स्पृशति वा सर्वमेव भगवान् वासुदेवः इत्येवंग्रहाविष्टबुद्धिः मद्भक्तः। स **एतत्** यथोक्तं सम्यग्दर्शनं **विज्ञाय;** **मद्भावाय** मम भावः मद्भावः परमात्मभावः तस्मै मद्भावाय **उपपद्यते** मोक्षं गच्छति॥ तत्र सप्तमे ईश्वरस्य द्वे प्रकृती उपन्यस्ते; परापरे क्षेत्रक्षेत्रज्ञलक्षणे एतद्योनीनि भूतानि इति च उक्तम्। क्षेत्रक्षेत्रज्ञप्रकृतिद्वययोनित्वं कथं भूतानामिति अयमर्थः अधुना उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.19 Iti, thus; uktam, has been spoken-commencing from 'I shall speak
-of that which is to be known' (12) and ending with 'It is spoken of as
-beyond darkness' (17); samasatah, in brief; the ksetram, field
--beginning with the 'great elements' and ending with 'for titude' (5,6);
-tatha, as also; jnanam, Knowledge-beginning from 'humility' (7) and
-ending with 'contemplation on the Goal of the knowledge of Reality'
-(11); and the jneyam, Knowable. All this has been stated by way of
-summarizing the purport of the Vedas and the Gita. Who is fit for this
-true knowledge; The answer is: madbhaktah, My devotee, who attributes
-the fact of being the Self of all to Me who am God, Vasudeva, the
-Omniscient, the supreme Teacher, (and) whose conviction has been
-saturated with the idea that whatever he sees, hears or touches, all
-that verily is Lord Vasudeva. Vijnaya, by understanding; etat, this, the
-aforesaid true knowledge; he upa-padyate, becomes alified; mad-bhavaya,
-for My State (bhava) -the State of being the supreme Self; for that
-State of Mine. He attains Liberation. There in the Seventh Chapter have
-been presented the two aspects \[Cf. 15.16-18.\] of God, viz the higher
-and the lower, characterized as the field and the Knower of the field.
-And it has also been said, '(Understand thus) that all things have these
-as their source' (7.6). The explanation as to how creatures have the two
-aspects, the field and the Knower of the field, as their source is now
-being stated:
+13.19 Iti, thus; uktam, has been spoken-commencing from 'I shall speak of that which is to be known' (12) and ending with 'It is spoken of as beyond darkness' (17); samasatah, in brief; the ksetram, field -beginning with the 'great elements' and ending with 'for titude' (5,6); tatha, as also; jnanam, Knowledge-beginning from 'humility' (7) and ending with 'contemplation on the Goal of the knowledge of Reality' (11); and the jneyam, Knowable. All this has been stated by way of summarizing the purport of the Vedas and the Gita.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.19॥ उपर्युक्त समस्त अर्थका उपसंहार करनेके लिये यह श्लोक आरम्भ किया
-जाता है --, इस प्रकार यह महाभूतोंसे लेकर धृतिपर्यन्त क्षेत्रका
-स्वरूप;अमानित्व आदिसे लेकर तत्त्वज्ञानार्थदर्शन पर्यन्त ज्ञानका स्वरूप
-और ज्ञेयं यत्तत् यहाँ लेकर तमसः परमुच्यते यहाँतक ज्ञेयका स्वरूप;
-संक्षेपसे कह दिया गया। यह सब वेदोंका और गीताका अर्थ इकट्ठा करके कहा गया
-है। इस यथार्थ ज्ञानका अधिकारी कौन है; सो कहा जाता है -- मेरा भक्त
-अर्थात् मुझ सर्वज्ञ; परमगुरु; वासुदेव परमेश्वरमें अपने सारे भावोंको
-जिसने अर्पण कर दिया है। जिस किसी भी वस्तुको देखता; सुनता और स्पर्श करता
-है; उस सबमें सब कुछ भगवान् वासुदेव ही है ऐसी निश्चित बुद्धिवाला जो मेरा
-भक्त है। वह उपर्युक्त यथार्थ ज्ञानको समझकर मेरे भावको अर्थात् मेरा जो
-परमात्मभाव है; उसको प्राप्त करनेमें समर्थ होता है; अर्थात् मोक्ष लाभ कर
-लेता है।
+॥13.19॥ उपर्युक्त समस्त अर्थका उपसंहार करनेके लिये यह श्लोक आरम्भ किया जाता है --, इस प्रकार यह महाभूतोंसे लेकर धृतिपर्यन्त क्षेत्रका स्वरूप;अमानित्व आदिसे लेकर तत्त्वज्ञानार्थदर्शन पर्यन्त ज्ञानका स्वरूप और ज्ञेयं यत्तत् यहाँ लेकर तमसः परमुच्यते यहाँतक ज्ञेयका स्वरूप; संक्षेपसे कह दिया गया।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.18॥ त्वमर्थशुद्ध्यर्थं सविकारं क्षेत्रं पदवाक्यार्थविवेकसाधनं
-चामानित्वादि तत्पदार्थं च शुद्धं तद्भावोक्त्यर्थमुक्त्वा तेषां
-फलमुपसंहरति -- **यथोक्तेति।** पूर्वार्धं विभजते -- **इत्येवमिति।**
-वक्तव्यान्तरे सति किमिति त्रितयमेव संक्षिप्योपसंहृतं तत्राह --
-**एतावानिति।** उत्तरार्धमाकाङ्क्षाद्वारावतारयति -- **अस्मिन्निति।**
-ईश्वरे समर्पितसर्वात्मभावमेवाभिनयति -- **यत्पश्यतीति।** विज्ञाय
-लब्ध्वेत्यर्थः।
+॥13.18॥ त्वमर्थशुद्ध्यर्थं सविकारं क्षेत्रं पदवाक्यार्थविवेकसाधनं चामानित्वादि तत्पदार्थं च शुद्धं तद्भावोक्त्यर्थमुक्त्वा तेषां फलमुपसंहरति -- **यथोक्तेति।**
+
+</details>
+
+</details>
+
+  
+एतावान् सर्वः हि वेदार्थः गीतार्थश् च उपसंहृत्य उक्तः।   
+अस्मिन् सम्यग्-दर्शने कः अधिक्रियते  
+इति उच्यते -- **मद्-भक्तः** मयि ईश्वरे सर्वज्ञे परम-गुरौ वासुदेवे समर्पित-सर्वात्मभावः यत् पश्यति शृणोति स्पृशति वा सर्वम् एव भगवान् वासुदेवः इत्य्-एवं-ग्रहाविष्ट-बुद्धिः मद्-भक्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Who is fit for this true knowledge; The answer is: madbhaktah, My devotee, who attributes the fact of being the Self of all to Me who am God, Vasudeva, the Omniscient, the supreme Teacher, (and) whose conviction has been saturated with the idea that whatever he sees, hears or touches, all that verily is Lord Vasudeva.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पूर्वार्धं विभजते -- **इत्येवमिति।**
+
+</details>
+
+</details>
+
+  
+स **एतत्** यथोक्तं सम्यग्-दर्शनं **विज्ञाय;** **  
+मद्-भावाय** मम भावः मद्-भावः परमात्मभावः तस्मै मद्-भावाय **उपपद्यते** मोक्षं गच्छति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vijnaya, by understanding; etat, this, the aforesaid true knowledge; he upa-padyate, becomes alified; mad-bhavaya, for My State (bhava) -the State of being the supreme Self; for that State of Mine. He attains Liberation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह सब वेदोंका और गीताका अर्थ इकट्ठा करके कहा गया है। इस यथार्थ ज्ञानका अधिकारी कौन है; सो कहा जाता है -- मेरा भक्त अर्थात् मुझ सर्वज्ञ; परमगुरु; वासुदेव परमेश्वरमें अपने सारे भावोंको जिसने अर्पण कर दिया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वक्तव्यान्तरे सति किमिति त्रितयमेव संक्षिप्योपसंहृतं तत्राह -- **एतावानिति।**
+
+</details>
+
+</details>
+
+  
+तत्र सप्तमे ईश्वरस्य द्वे प्रकृती उपन्यस्ते; परापरे क्षेत्र-क्षेत्रज्ञ-लक्षणे एतद्योनीनि भूतानि इति च उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There in the Seventh Chapter have been presented the two aspects \[Cf. 15.16-18.\] of God, viz the higher and the lower, characterized as the field and the Knower of the field. And it has also been said, '(Understand thus) that all things have these as their source' (7.6).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिस किसी भी वस्तुको देखता; सुनता और स्पर्श करता है; उस सबमें सब कुछ भगवान् वासुदेव ही है ऐसी निश्चित बुद्धिवाला जो मेरा भक्त है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उत्तरार्धमाकाङ्क्षाद्वारावतारयति -- **अस्मिन्निति।** ईश्वरे समर्पितसर्वात्मभावमेवाभिनयति -- **यत्पश्यतीति।**
+
+</details>
+
+</details>
+
+  
+क्षेत्र-क्षेत्रज्ञ-प्रकृति-द्वययोनित्वं कथं भूतानाम् इति अयम् अर्थः अधुना उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The explanation as to how creatures have the two aspects, the field and the Knower of the field, as their source is now being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह उपर्युक्त यथार्थ ज्ञानको समझकर मेरे भावको अर्थात् मेरा जो परमात्मभाव है; उसको प्राप्त करनेमें समर्थ होता है; अर्थात् मोक्ष लाभ कर लेता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विज्ञाय लब्ध्वेत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -267,5 +320,4 @@ Know thou that Prakriti as well as Purusha are both beginningless; and know thou
 सप्तमाध्याये परमेश्वरसंबन्धिन्य-परा परेति क्षेत्र-क्षेत्रज्ञ–स्वरूपिणी द्वे प्रकृती उपन्यस् ते, ताभ्याम् एव हीश्वरस्येश्वरत्वम् ‘एतद्योनीनि भूतानि’ इति प्रकृति-द्वययोनित्वम् उक्तम् ।  
 तत्-प्रकृति-द्वयस्य स्वाज्ञान-कालम् आरभ्य  
 स्वज्ञानावधिस्थायित्वेनानादित्वमाचष्टे—प्रकृतिमिति पञ्चभिः—
-</details>
 </details>

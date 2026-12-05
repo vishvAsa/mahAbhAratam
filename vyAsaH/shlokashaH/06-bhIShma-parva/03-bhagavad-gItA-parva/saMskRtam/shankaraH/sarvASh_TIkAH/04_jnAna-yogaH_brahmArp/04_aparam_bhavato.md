@@ -4,51 +4,65 @@ title = "04 अपरम् भवतो"
 
 <details><summary>शङ्करः</summary>
 
-॥4.4॥ **अपरम्** अर्वाक् वसुदेव-गृहे **भवतो जन्म**।  
-परं पूर्वं सर्गादौ **जन्म** उत्पत्तिः **विवस्वतः** आदित्यस्य।  
-तत् **कथम् एतत् विजानीयाम्** अविरुद्धार्थतया यः **त्व**मेव **आदौ प्रोक्तवान्** इमं योगं  
-स **एव** इदानीं मह्यं प्रोक्तवान् असि **इति**॥  
-या वासुदेवे अनीश्वरा सर्व-ज्ञाशङ्का मूर्खाणाम् तां परिहरन् **श्री-भगवान् उवाच**  
-यद् अर्थो ह्यर्जुनस्य प्रश्नः श्री-भगवानुवाच
-</details>
+॥4.4॥ **अपरम्** अर्वाक् वसुदेव-गृहे **भवतो जन्म**।   
+परं पूर्वं सर्गादौ **जन्म** उत्पत्तिः **विवस्वतः** आदित्यस्य।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.4॥ **अपरम्** अर्वाक् वसुदेवगृहे **भवतो जन्म**। परं पूर्वं सर्गादौ **जन्म** उत्पत्तिः **विवस्वतः** आदित्यस्य। तत् **कथम् एतत् विजानीयाम्** अविरुद्धार्थतया यः **त्व**मेव **आदौ प्रोक्तवान्** इमं योगं स **एव** इदानीं मह्यं प्रोक्तवानसि **इति**॥ या वासुदेवे अनीश्वरासर्वज्ञाशङ्का मूर्खाणाम् तां परिहरन् **श्रीभगवानुवाच** यदर्थो ह्यर्जुनस्य प्रश्नः श्रीभगवानुवाच
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.4 Bhavatah, Your; janma, was aparam, later, in the abode of Vasudeva;
-(whereas) the birth vivasvatah, of Visvasvan, the Sun; was param,
-earlier, in the beginning of creation. Therefore, katham, how; vijanyam,
-am I to understand; etat, this, as not inconsistent; iti, that; tvam,
-You, yourself; who proktavan, insturcted this Yoga; adau, in the
-beginning, are the same person who are now teaching me; By way of
-demolishing the doubt of fools with regard to Vasudeva, that He has no
-God-hood and omniscience-to which very purpose was Arjuna's estion-
+4.4 Bhavatah, Your; janma, was aparam, later, in the abode of Vasudeva; (whereas) the birth vivasvatah, of Visvasvan, the Sun; was param, earlier, in the beginning of creation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.4॥ भगवान्ने असङ्गत कहा ऐसी धारणा किसीकी न हो जाय अतः उसको दूर करनेके
-लिये शङ्का करता हुआसा अर्जुन बोला आपका जन्म तो अर्वाचीन है अर्थात् अभी
-वसुदेवके घरमें हुआ है और सूर्यकी उत्पत्ति पहले सृष्टिके आदिमें हुई थी।
-तब मैं इस बातको अविरुद्धार्थयुक्त ( सुसङ्गत ) कैसे समझूँ कि जिन आपने इस
-योगको आदिकालमें कहा था वही आप मुझसे कह रहे हैं।
+॥4.4॥ भगवान्ने असङ्गत कहा ऐसी धारणा किसीकी न हो जाय अतः उसको दूर करनेके लिये शङ्का करता हुआसा अर्जुन बोला आपका जन्म तो अर्वाचीन है अर्थात् अभी वसुदेवके घरमें हुआ है और सूर्यकी उत्पत्ति पहले सृष्टिके आदिमें हुई थी।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.4॥ भगवति लोकस्यानीश्वरत्वशङ्कां निवर्तयितुं चोद्यम् उद्भावयति
-**भगवतेति।** परिहारार्थं भगवतो मनुष्यवद् अवस्थितस्यानीश्वरत्वम् उपेत्य
-तद् वचने शङ्कित-विप्रतिषेधस्येतिशेषः।  
-भगवतो निज-रूपम् उपेत्य नेदं चोद्यं-किंतु
-लीलाविग्रहं गृहीत्वेति वक्तुं चोद्यम् इवेत्युक्तम्।  
-एतच्छब्दार्थम् एव
-स्फुटयति **यस्त्वम् इति।**
+॥4.4॥ भगवति लोकस्यानीश्वरत्वशङ्कां निवर्तयितुं चोद्यम् उद्भावयति **भगवतेति।**
+
+</details>
+
+</details>
+
+  
+तत् **कथम् एतत् विजानीयाम्** अविरुद्धार्थतया यः **त्व**मेव **आदौ प्रोक्तवान्** इमं योगं  
+स **एव** इदानीं मह्यं प्रोक्तवान् असि **इति**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, katham, how; vijanyam, am I to understand; etat, this, as not inconsistent; iti, that; tvam, You, yourself; who proktavan, insturcted this Yoga; adau, in the beginning, are the same person who are now teaching me; By way of demolishing the doubt of fools with regard to Vasudeva, that He has no God-hood and omniscience-to which very purpose was Arjuna's estion-
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परिहारार्थं भगवतो मनुष्यवद् अवस्थितस्यानीश्वरत्वम् उपेत्य तद् वचने शङ्कित-विप्रतिषेधस्येतिशेषः। भगवतो निज-रूपम् उपेत्य नेदं चोद्यं-किंतु लीलाविग्रहं गृहीत्वेति वक्तुं चोद्यम् इवेत्युक्तम्। एतच्छब्दार्थम् एव स्फुटयति **यस्त्वम् इति।**
+
+</details>
+
+</details>
+
+  
+या वासुदेवे अनीश्वरा सर्व-ज्ञाशङ्का मूर्खाणाम् तां परिहरन् **श्री-भगवान् उवाच**  
+यद् अर्थो ह्यर्जुनस्य प्रश्नः श्री-भगवानुवाच
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तब मैं इस बातको अविरुद्धार्थयुक्त ( सुसङ्गत ) कैसे समझूँ कि जिन आपने इस योगको आदिकालमें कहा था वही आप मुझसे कह रहे हैं।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -167,5 +181,4 @@ Later is Thy birth, and prior the birth of Vivasvat; how am I to understand that
 यो वेत्त्यविद्यां विद्यां च स वाच्यो भगवान् इति ॥  
 ’ इति स्मृति-प्रकटित-महिमा सर्वेश्वरः श्री-भगवान् स्वस्मिन्ननीश्वरत्वासर्वज्ञत्वशङ्कामुन्मूलयन्  
 तद् एतन्निष्ठाद्वयं विवस्वते रूपान्तरेणोपदिश्टवानित्युवाच--
-</details>
 </details>

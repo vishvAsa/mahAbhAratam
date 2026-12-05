@@ -4,75 +4,108 @@ title = "32 सर्गाणामादिरन्तश्च"
 
 <details><summary>शङ्करः</summary>
 
-॥10.32॥ --,सर्गाणां सृष्टीनाम् **आदिः अन्तश् च मध्यं चैव अहम्** उत्पत्ति-स्थिति-लयाः अहम् **अर्जुन।** भूतानां  
-जीवाधिष्ठितानाम् एव आदिः अन्तश् च इत्याद्य् उक्तम् उपक्रमे;  
-इह तु सर्वस्यैव सर्ग-मात्रस्य इति विशेषः।  
-**अध्यात्म-विद्या विद्यानां** मोक्षार्थत्वात् प्रधानम् अस्मि।  
-**वादः** अर्थ-निर्णय-हेतुत्वात् **प्रवदतां** प्रधानम्; अतः सः **अहम्** अस्मि।  
-प्रवक्तृ-द्वारेण वदन-भेदानाम् एव  
-वाद-जल्प-वितण्डानाम् इह ग्रहणं प्रवदताम् इति॥
-</details>
+॥10.32॥ --,सर्गाणां सृष्टीनाम् **आदिः अन्तश् च मध्यं चैव अहम्** उत्पत्ति-स्थिति-लयाः अहम् **अर्जुन।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.32॥ --,सर्गाणां सृष्टीनाम् **आदिः अन्तश्च मध्यं चैव अहम्** उत्पत्तिस्थितिलयाः अहम् **अर्जुन।** भूतानां जीवाधिष्ठितानामेव आदिः अन्तश्च इत्याद्युक्तम् उपक्रमे; इह तु सर्वस्यैव सर्गमात्रस्य इति विशेषः। **अध्यात्मविद्या विद्यानां** मोक्षार्थत्वात् प्रधानमस्मि। **वादः** अर्थनिर्णयहेतुत्वात् **प्रवदतां** प्रधानम्; अतः सः **अहम्** अस्मि। प्रवक्तृद्वारेण वदनभेदानामेव वादजल्पवितण्डानाम् इह ग्रहणं प्रवदताम् इति॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.32 O Arjuna sarganam, of creations; I am the adih, beginning; ca, and
-; he antah, end; ca eva, as also; the madhyam, middle-I am the origin,
-continuance and dissolution. At the commencement (verse 20) origin, end,
-etc. only of things possessed of souls were spoken of, but here the
-mention is of all creations in general. This is the difference.
-Vidyanam, among knowledges; I am the adhyatma-vidya, knowledge of the
-Self, it being the foremost because of its leading to liberation.
-Pravadatam, of those who date; aham, I; am vadah, Vada, which is
-preeminent since it is a means to determining true purport. Hence I am
-that . By the word pravadatam are here meant the different kinds of date
-held by dators, viz Vada, Jalpa, and Vitanda. \[Vada: discussion with
-open-mindedness, with a veiw to determining true purport; jalpa:
-pointless date; Vitanda: wrangling discussion. \[Jalpa is that mode of
-date by which both parties establish their own viewpoint through direct
-and indirect proofs, and refute the view of the opponent through
-circumvention (Chala) and false generalization (Jati) and by pointing
-out unfitness (of the opponent) tobe argued with (Nigraha-sthana). But
-where one party establishes his viewpoint, and the other refutes it
-through circumvention, false generalization and showing the unfitness of
-the opponent to be argued with, without establishing his own views, that
-is termed Vitanda. Jalpa and Vitanda result only in a trial of streangth
-between the opponents, who are both desirous of victory, But the result
-of Vada is the ascertainment of truth between the teacher and the
-disciple or between others, both unbiased.-Gloss of Sridhara Swami on
-this verse.\]-Tr.\]
+10.32 O Arjuna sarganam, of creations; I am the adih, beginning; ca, and ; he antah, end; ca eva, as also; the madhyam, middle-I am the origin, continuance and dissolution. At the commencement (verse 20) origin, end, etc. only of things possessed of souls were spoken of, but here the mention is of all creations in general.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.32॥ हे अर्जुन सृष्टियोंका आदि; अन्त और मध्य अर्थात् उत्पत्ति;
-स्थिति और प्रलय मैं हूँ। आरम्भमें तो भगवान्ने अपनेको केवल चेतनाधिष्ठित
-प्राणियोंका ही आदि; मध्य और अन्त बतलाया है; परन्तु यहाँ समस्त
-जगत्मात्रका आदि; मध्य और अन्त बतलाते हैं; यह विशेषता है। समस्त
-विद्याओंमें जो कि मोक्ष देनेवाली होनेके कारण प्रधान है; वह
-अध्यात्मविद्या मैं हूँ। शंकासमाधान करनेके समय बोले जानेवाले वाक्योंमें
-जो अर्थनिर्णयका हेतु होनेसे प्रधान है वह वाद नामक वाक्य मैं हूँ। यहाँ
-प्रवदताम् इस पदसे वक्ताद्वारा बोले जानेवाले वाद; जल्प और वितण्डा -- इन
-तीन प्रकारके वचनभेदोंका ही ग्रहण है ( बोलनेवालोंका नहीं )।
+॥10.32॥ हे अर्जुन सृष्टियोंका आदि; अन्त और मध्य अर्थात् उत्पत्ति; स्थिति और प्रलय मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.32॥ अहमादिश्चेत्यादावुक्तम् एव पुनरिहोच्यते।  
-तथाच न
-पुनर्-उक्तिर् इत्याशङ्क्याह -- **भूतानाम् इति।** सर्ग-शब्देन सृज्य्-अन्त इति
-सर्वाणि कार्याणि गृह्यन्ते -- **अध्यात्म-विद्येति।**
-आत्मन्यन्तःकरणपरिणतिर् अविद्यानिवर्तिका गृहीता।  
-प्रवदतां संबन्धी वादो
-वीतराग-कथा तत्त्व-निर्णयावसाना।  
-यदा प्रवदताम् इति लक्षणया कथा-भेदोपादानं तदा
-निर्धारणे षष्ठीत्याह -- **प्रवक्त्रिति।**
+॥10.32॥
+
+</details>
+
+</details>
+
+भूतानां  
+जीवाधिष्ठितानाम् एव आदिः अन्तश् च इत्याद्य् उक्तम् उपक्रमे;  
+इह तु सर्वस्यैव सर्ग-मात्रस्य इति विशेषः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the difference.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आरम्भमें तो भगवान्ने अपनेको केवल चेतनाधिष्ठित प्राणियोंका ही आदि; मध्य और अन्त बतलाया है; परन्तु यहाँ समस्त जगत्मात्रका आदि; मध्य और अन्त बतलाते हैं; यह विशेषता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अहमादिश्चेत्यादावुक्तम् एव पुनरिहोच्यते। तथाच न पुनर्-उक्तिर् इत्याशङ्क्याह -- **भूतानाम् इति।**
+
+</details>
+
+</details>
+
+  
+**अध्यात्म-विद्या विद्यानां** मोक्षार्थत्वात् प्रधानम् अस्मि।   
+**वादः** अर्थ-निर्णय-हेतुत्वात् **प्रवदतां** प्रधानम्; अतः सः **अहम्** अस्मि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vidyanam, among knowledges; I am the adhyatma-vidya, knowledge of the Self, it being the foremost because of its leading to liberation. Pravadatam, of those who date; aham, I; am vadah, Vada, which is preeminent since it is a means to determining true purport. Hence I am that .
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+समस्त विद्याओंमें जो कि मोक्ष देनेवाली होनेके कारण प्रधान है; वह अध्यात्मविद्या मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्ग-शब्देन सृज्य्-अन्त इति सर्वाणि कार्याणि गृह्यन्ते -- **अध्यात्म-विद्येति।** आत्मन्यन्तःकरणपरिणतिर् अविद्यानिवर्तिका गृहीता। प्रवदतां संबन्धी वादो वीतराग-कथा तत्त्व-निर्णयावसाना।
+
+</details>
+
+</details>
+
+  
+प्रवक्तृ-द्वारेण वदन-भेदानाम् एव  
+वाद-जल्प-वितण्डानाम् इह ग्रहणं प्रवदताम् इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By the word pravadatam are here meant the different kinds of date held by dators, viz Vada, Jalpa, and Vitanda. \[Vada: discussion with open-mindedness, with a veiw to determining true purport; jalpa: pointless date; Vitanda: wrangling discussion. \[Jalpa is that mode of date by which both parties establish their own viewpoint through direct and indirect proofs, and refute the view of the opponent through circumvention (Chala) and false generalization (Jati) and by pointing out unfitness (of the opponent) tobe argued with (Nigraha-sthana). But where one party establishes his viewpoint, and the other refutes it through circumvention, false generalization and showing the unfitness of the opponent to be argued with, without establishing his own views, that is termed Vitanda. Jalpa and Vitanda result only in a trial of streangth between the opponents, who are both desirous of victory, But the result of Vada is the ascertainment of truth between the teacher and the disciple or between others, both unbiased.-Gloss of Sridhara Swami on this verse.\]-Tr.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+शंकासमाधान करनेके समय बोले जानेवाले वाक्योंमें जो अर्थनिर्णयका हेतु होनेसे प्रधान है वह वाद नामक वाक्य मैं हूँ। यहाँ प्रवदताम् इस पदसे वक्ताद्वारा बोले जानेवाले वाद; जल्प और वितण्डा -- इन तीन प्रकारके वचनभेदोंका ही ग्रहण है ( बोलनेवालोंका नहीं )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यदा प्रवदताम् इति लक्षणया कथा-भेदोपादानं तदा निर्धारणे षष्ठीत्याह -- **प्रवक्त्रिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -253,5 +286,4 @@ Of creations I am the beginning and the middle and also the end; of all knowledg
 वादस् तु शिष्याचार्ययोः ब्रह्मात्म-तत्त्व-निर्णय-हेतुः ।  
 अतो मद्-भूतित्वं तस्योपपद्यत इत्य् अर्थः ।  
 अकारद्वं-द्वकाल-धातारो मद्-भूतित्वेन ज्ञेया इति स्फुटयति-
-</details>
 </details>

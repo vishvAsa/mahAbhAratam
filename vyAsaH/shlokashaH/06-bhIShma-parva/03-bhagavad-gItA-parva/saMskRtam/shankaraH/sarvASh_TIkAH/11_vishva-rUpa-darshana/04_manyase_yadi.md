@@ -5,43 +5,52 @@ title = "04 मन्यसे यदि"
 <details><summary>शङ्करः</summary>
 
 ॥11.4॥ --,**मन्यसे** चिन्तयसि **यदि मया** अर्जुनेन **तत् शक्यं द्रष्टुम् इति प्रभो;** स्वामिन्; **योगेश्वर** योगिनो योगाः;  
-तेषां ईश्वरः योगेश्वरः; हे योगेश्वर।  
-यस्मात् अहम् अतीव अर्थी द्रष्टुम्; **ततः** तस्मात् मे मदर्थं **दर्शय त्वम् आत्मानम्** अव्ययम्॥  
-एवं चोदितः अर्जुनेन **श्री भगवान् उवाच --,**
-</details>
+तेषां ईश्वरः योगेश्वरः; हे योगेश्वर।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.4॥ --,**मन्यसे** चिन्तयसि **यदि मया** अर्जुनेन **तत् शक्यं द्रष्टुम् इति प्रभो;** स्वामिन्; **योगेश्वर** योगिनो योगाः; तेषां ईश्वरः योगेश्वरः; हे योगेश्वर। यस्मात् अहम् अतीव अर्थी द्रष्टुम्; **ततः** तस्मात् मे मदर्थं **दर्शय त्वम् आत्मानम्** अव्ययम्॥ एवं चोदितः अर्जुनेन **श्री भगवान् उवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.4 Prabho, O Lord, Master; yadi, if; manyase, You think; iti, that;
-tat sakyam, it is possible; drastum, to be see; maya, by me, by Arjuna;
-tatah, then, since I am very eager to see, therefore; yogeswara, O Lord
-of Yoga, of yogis-Yoga stands for yogis; their Lord is yogeswara; tvam,
-You; darsaya, show; me, me, for my sake; atmanam avyayam, Your eternal
-Self. Being thus implored by Arjuna,
+11.4 Prabho, O Lord, Master; yadi, if; manyase, You think; iti, that; tat sakyam, it is possible; drastum, to be see; maya, by me, by Arjuna; tatah, then, since I am very eager to see, therefore; yogeswara, O Lord of Yoga, of yogis-Yoga stands for yogis; their Lord is yogeswara; tvam, You; darsaya, show; me, me, for my sake; atmanam avyayam, Your eternal Self.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.4॥ हे स्वामिन् यदि मुझ अर्जुनद्वारा आप अपना वह रूप देखा जाना सम्भव
-समझते हैं; तो हे योगेश्वर अर्थात् योगियोंके ईश्वर मैं आपके उस रूपका
-दर्शन करनेकी उत्कट इच्छा करता हूँ; इसलिये आप मुझे अपना वह अविनाशी स्वरूप
-दिखलाइये।  
+॥11.4॥ हे स्वामिन् यदि मुझ अर्जुनद्वारा आप अपना वह रूप देखा जाना सम्भव समझते हैं; तो हे योगेश्वर अर्थात् योगियोंके ईश्वर मैं आपके उस रूपका दर्शन करनेकी उत्कट इच्छा करता हूँ; इसलिये आप मुझे अपना वह अविनाशी स्वरूप दिखलाइये।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.4॥ द्रष्टुमयोग्ये कुतो दिदृक्षेत्याशङ्क्याह -- **मन्यस इति।**
-प्रभवति सृष्टिस्थितिसंहारप्रवेशप्रशासनेभ्य इति प्रभुः। लक्षणया
-योगशब्दार्थमाह -- **योगिन इति।** तत इत्यादि व्याचष्टे -- **यस्मादिति।**
+॥11.4॥ द्रष्टुमयोग्ये कुतो दिदृक्षेत्याशङ्क्याह -- **मन्यस इति।** प्रभवति सृष्टिस्थितिसंहारप्रवेशप्रशासनेभ्य इति प्रभुः। लक्षणया योगशब्दार्थमाह -- **योगिन इति।**
+
+</details>
+
+</details>
+
+  
+यस्मात् अहम् अतीव अर्थी द्रष्टुम्; **ततः** तस्मात् मे मदर्थं **दर्शय त्वम् आत्मानम्** अव्ययम्॥   
+एवं चोदितः अर्जुनेन **श्री भगवान् उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Being thus implored by Arjuna,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत इत्यादि व्याचष्टे -- **यस्मादिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -131,5 +140,4 @@ If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of
 यतो ऽहं दिदृक्षुः, अतस् त्वया दर्शयितव्यम् इति भावः ।  
 परमदयालुर् अर्जुनेनैवं प्रार्थितं स्वरूपं दिदर्शयिषुः  
 श्रीभगवानुवाच— पश्येत्यादिभिश्चतुर्भिः ।
-</details>
 </details>

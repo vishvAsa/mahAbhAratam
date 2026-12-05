@@ -4,53 +4,76 @@ title = "21 ते तम्"
 
 <details><summary>शङ्करः</summary>
 
-॥9.21॥ --,**ते तं भुक्त्वा स्वर्ग-लोकं विशालं** विस्तीर्णं **क्षीणे पुण्ये मर्त्य-लोकं** **विशन्ति** आविशन्ति।  
-**एवं** यथोक्तेन प्रकारेण **त्रयी-धर्मं** केवलं वैदिकं कर्म **अनुप्रपन्नाः  
-गतागतं** गतं च आगतं च गतागतं गमनागमनं **काम-कामाः** कामान् कामयन्ते  
-इति काम-कामाः **लभन्ते** गता-गतम् एव; न तु स्वातन्त्र्यं क्वचित् लभन्ते इत्य् अर्थः॥  
-ये पुनः निष्कामाः सम्यग्-दर्शनिः --,
-</details>
+॥9.21॥ --,**ते तं भुक्त्वा स्वर्ग-लोकं विशालं** विस्तीर्णं **क्षीणे पुण्ये मर्त्य-लोकं** **विशन्ति** आविशन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.21॥ --,**ते तं भुक्त्वा स्वर्गलोकं विशालं** विस्तीर्णं **क्षीणे पुण्ये मर्त्यलोकं** **विशन्ति** आविशन्ति। **एवं** यथोक्तेन प्रकारेण **त्रयीधर्मं** केवलं वैदिकं कर्म **अनुप्रपन्नाः गतागतं** गतं च आगतं च गतागतं गमनागमनं **कामकामाः** कामान् कामयन्ते इति कामकामाः **लभन्ते** गतागतमेव; न तु स्वातन्त्र्यं क्वचित् लभन्ते इत्यर्थः॥ ये पुनः निष्कामाः सम्यग्दर्शनिः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.21 Bhuktva, after having enjoyed; tam, that: visalam, vast;
-svargalokam, heavenly world; te, they; visanti, enter into; this
-martyalokam, human world; ksine, on the exhaustion; of their punye,
-merit. Evam, thus, indeed; anuprapannah, those who follow in the manner
-described; trai-dharmyam, \[A variant reading is trayi-dharmam.-Tr.\]
-the rites and duties prescribed in the three Vedas-merely the Vedic
-rites and duties; and are kama-kamah, desirous of pleasures; labhante,
-attain; only gata-agatam, the state of going and returning, but never
-that of independence. This is the meaning.
+9.21 Bhuktva, after having enjoyed; tam, that: visalam, vast; svargalokam, heavenly world; te, they; visanti, enter into; this martyalokam, human world; ksine, on the exhaustion; of their punye, merit.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.21॥ वे उस विशाल -- विस्तृत स्वर्गलोकको भोग चुकनेपर ( उसकी प्राप्तिके
-कारणरूप ) पुण्योंका क्षय हो जानेपर इस मृत्युलोकमें लौट आते हैं।
-उपर्युक्त प्रकारसे केवल वैदिक कर्मोंका आश्रय लेनेवाले कामकामी --
-विषयवासनायुक्त मनुष्य बारंबार आवागमनको ही प्राप्त होते रहते हैं अर्थात्
-जाते हैं और लौट आते हैं इस प्रकार बराबर आवागमनको ही प्राप्त होते हैं;
-कहीं भी स्वतन्त्रता लाभ नहीं करते।
+॥9.21॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.21॥ तर्हि स्वर्ग-प्राप्तिर् अपि भगवत्-प्राप्ति-तुल्येत्याशङ्क्याह -- **ते
-तम् इति।** पुण्ये स्वर्ग-प्राप्तिहेताविति यावत्।  
-प्रसिद्ध्यार्थो हि शब्दः।
-त्रयाणां हौत्रादीनां वेद-त्रय-विहितानां धर्माणां समाहारस् त्रि-धर्मं तद् एव
-त्रैधर्म्यं तद् अनुप्रपन्नाः।  
-तद् अनुगता इति यावत्।  
-कामकामानां गमनागमन-द्वारा
-कामित-फलाप्तिश् चेद् इष्टम् एव चेष्टितमित्याशङ्क्याह -- **गतेति।**
+॥9.21॥ तर्हि स्वर्ग-प्राप्तिर् अपि भगवत्-प्राप्ति-तुल्येत्याशङ्क्याह -- **ते तम् इति।** पुण्ये स्वर्ग-प्राप्तिहेताविति यावत्।
+
+</details>
+
+</details>
+
+  
+**एवं** यथोक्तेन प्रकारेण **त्रयी-धर्मं** केवलं वैदिकं कर्म **अनुप्रपन्नाः  
+गतागतं** गतं च आगतं च गतागतं गमनागमनं **काम-कामाः** कामान् कामयन्ते  
+इति काम-कामाः **लभन्ते** गता-गतम् एव; न तु स्वातन्त्र्यं क्वचित् लभन्ते इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Evam, thus, indeed; anuprapannah, those who follow in the manner described; trai-dharmyam, \[A variant reading is trayi-dharmam.-Tr.\] the rites and duties prescribed in the three Vedas-merely the Vedic rites and duties; and are kama-kamah, desirous of pleasures; labhante, attain; only gata-agatam, the state of going and returning, but never that of independence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे उस विशाल -- विस्तृत स्वर्गलोकको भोग चुकनेपर ( उसकी प्राप्तिके कारणरूप ) पुण्योंका क्षय हो जानेपर इस मृत्युलोकमें लौट आते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रसिद्ध्यार्थो हि शब्दः। त्रयाणां हौत्रादीनां वेद-त्रय-विहितानां धर्माणां समाहारस् त्रि-धर्मं तद् एव त्रैधर्म्यं तद् अनुप्रपन्नाः। तद् अनुगता इति यावत्। कामकामानां गमनागमन-द्वारा कामित-फलाप्तिश् चेद् इष्टम् एव चेष्टितमित्याशङ्क्याह -- **गतेति।**
+
+</details>
+
+</details>
+
+  
+ये पुनः निष्कामाः सम्यग्-दर्शनिः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the meaning.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उपर्युक्त प्रकारसे केवल वैदिक कर्मोंका आश्रय लेनेवाले कामकामी -- विषयवासनायुक्त मनुष्य बारंबार आवागमनको ही प्राप्त होते रहते हैं अर्थात् जाते हैं और लौट आते हैं इस प्रकार बराबर आवागमनको ही प्राप्त होते हैं; कहीं भी स्वतन्त्रता लाभ नहीं करते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -166,5 +189,4 @@ They, having enjoyed that spacious world of Svarga, their merit (puṇya) exhaus
 ’ इति श्रुतेः ।  
 फलाभिसंधिनां योगक्षेमौ स्यातां तदभिसंधिं विना ज्ञान-यज्ञेनैकत्व-पृथक्त्व–विश्वतो-मुखत्वेन निष्कल-सकल-भावेन  
 त्वामनन्य-भक्त्या भजतां कथं योगक्षेमौ स्यातामित्यपेक्षायामाह--
-</details>
 </details>

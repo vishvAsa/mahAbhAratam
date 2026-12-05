@@ -4,84 +4,82 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 
 <details><summary>शङ्करः</summary>
 
-॥3.13॥ देवयज्ञादीन् निर्वर्त्य तच्छिष्टम् अशनम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञ-शिष्टाशिनः सन्तः मुच्यन्ते सर्व-किल्बिषैः** सर्वपापैः चुल्ल्यादि-पञ्चसूना-कृतैः प्रमाद-कृत-हिंसादि-जनितैश् च अन्यैः।  
-ये तु आत्मंभरयः **भुञ्जते ते तु अघं** पापं  
-स्वयम् अपि **पापाः** **ये पचन्ति** पाकं निर्वर्तयन्ति **आत्म-कारणात्** आत्म-हेतोः॥  
-इतश् च अधिकृतेन कर्म कर्तव्यम् जगच्-चक्र-प्रवृत्ति-हेतुर् हि कर्म।  
-कथम् इति उच्यते
-</details>
+॥3.13॥ देवयज्ञादीन् निर्वर्त्य तच्छिष्टम् अशनम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञ-शिष्टाशिनः सन्तः मुच्यन्ते सर्व-किल्बिषैः** सर्वपापैः चुल्ल्यादि-पञ्चसूना-कृतैः प्रमाद-कृत-हिंसादि-जनितैश् च अन्यैः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.13॥ देवयज्ञादीन् निर्वर्त्य तच्छिष्टम् अशनम् अमृताख्यम् अशितुं शीलं येषां ते **यज्ञशिष्टाशिनः सन्तः मुच्यन्ते सर्वकिल्बिषैः** सर्वपापैः चुल्ल्यादिपञ्चसूनाकृतैः प्रमादकृतहिंसादिजनितैश्च अन्यैः। ये तु आत्मंभरयः **भुञ्जते ते तु अघं** पापं स्वयमपि **पापाः** **ये पचन्ति** पाकं निर्वर्तयन्ति **आत्मकारणात्** आत्महेतोः॥ इतश्च अधिकृतेन कर्म कर्तव्यम् जगच्चक्रप्रवृत्तिहेतुर्हि कर्म। कथमिति उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.13 Those again, who are yajna-sista-asinah, partakers of the remnants
-of sacrifices, who, after making offering to the gods and others, \[The
-panca-maha-yajnas, five great offerings, which have to be made by every
-householder are offerings to gods, manes, humans, creatures and rsis
-(sages).\] are habituated to eat the remnants (of those offerings),
-called nectar; they, santah, by being (so); mucyante, become freed;
-sarva-kilbisaih, from all sins-from those sins incurred through the five
-things \[the five things are; oven, water-pot, cutting instruments,
-grinding machines and broom. A householder incurs sin by killing insects
-etc. with these things, knowingly or unknowingly. It is atoned by making
-the aforesaid five offerings.\], viz oven etc., and also from those
-others incurred owing to injury etc. caused inadvertently. Tu, but; the
-papah, unholy persons, who are selfish; ye, who; pacanti, cook;
-atma-karanat, for themselves; te, they, being themselves sinful;
-bhunjate, incur; agham, sin. For the following reasons also actions
-should be undertaken by an eligible person. Action is definitely the
-cause of the movement of the wheel of the world. How; This is being
-answered:
+3.13 Those again, who are yajna-sista-asinah, partakers of the remnants of sacrifices, who, after making offering to the gods and others, \[The panca-maha-yajnas, five great offerings, which have to be made by every householder are offerings to gods, manes, humans, creatures and rsis (sages).\] are habituated to eat the remnants (of those offerings), called nectar; they, santah, by being (so); mucyante, become freed; sarva-kilbisaih, from all sins-from those sins incurred through the five things \[the five things are; oven, water-pot, cutting instruments, grinding machines and broom. A householder incurs sin by killing insects etc. with these things, knowingly or unknowingly. It is atoned by making the aforesaid five offerings.\], viz oven etc., and also from those others incurred owing to injury etc. caused inadvertently.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.13॥ परंतु जो यज्ञशिष्ट अन्नका भोजन करनेवाले श्रेष्ठ पुरुष हैं
-अर्थात् देवयज्ञादि करके उससे बचे हुए अमृत नामक अन्नको भक्षण करना जिनका
-स्वभाव है वे सब पापोंसे अर्थात् गृहस्थमें होनेवाले चक्की चूल्हे आदिके
-पाँच पापोंसे और प्रमादसे होनेवाले हिंसादिजनित अन्य पापोंसे भी छूट जाते
-हैं। तथा जो उदरपरायण लोग केवल अपने लिये ही अन्न पकाते हैं वै स्वयं पापी
-हैं और पाप ही खाते हैं।
+॥3.13॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.13॥ देवादिभ्यः संविभागम् अकृत्वा भुञ्जानानां प्रत्यवायित्वम् उक्त्वा
-तद् अन्येषां सर्व-दोष-राहित्यं दर्शयति **ये** **पुनर् इति।** यज्ञ-शिष्टाशिनो ये
-पुनस् ते तादृशाः सन्तः सर्व-किल्बिषैर्मुच्यन्त इति योजना।
-तैर्दत्तानित्यादिनोक्तं निगमयति **भुञ्जत इति।** देव-यज्ञादीन् इत्यादि-शब्देन
-पितृ-यज्ञो मनुष्य-यज्ञो भूत-यज्ञो ब्रह्म-यज्ञश् चेति चत्वारो यज्ञा गृह्यन्ते
-चुल्ली-शब्देन पिठर-धारणाद्य्-अर्थ-क्रियां कुर्वन्तो विन्यास-विशेष-वन्तस्त्रयो
-ग्रावाणो विवक्ष्यन्ते।  
-आदि-शब्देन कण्डनी पेषणी मार्जन्य्-उदक-कुम्भश् चेत्येते
-हिंसाहेतवो गृहीतास्तान्येतानि पञ्च प्राणिनां सूना-स्थानानि हिंसाकारणानि
-तत्-प्रयुक्तैः सर्वैर् अपि बुद्ध्य-बुद्धि-पूर्वकैर्दुरितैर्मुच्यन्त इति
-संबन्धः।  
-प्रमादो विचार-व्यतिरेकेणाबुद्धि-पूर्वकम् उपनतं पाद-पातादि-कर्म तेन
-प्राणिनां हिंसा संभाव्यते।  
-आदि-शब्देनाशुचि-संस्पर्शादि गृहीतं तदुत्थैश्च
-पापैर् महा-यज्ञकारिणो मुच्यन्ते।  
-उक्तंहिकण्डनं पेषणं चुल्ली उदकुम्भश् च
-मार्जनी।  
-पञ्च सूना गृहस्थस्य पञ्च यज्ञात् प्रणश्यति इति।  
-पञ्च सूना
-गृहस्थस्य चुल्ली पेषण्य्-अवस्करः।  
-कण्डनी चैव कुम्भश् च बध्यन्ते यांस्तु
-वाहयन् इति च।  
-अस्यायम् अर्थः या यथोक्ताः पञ्च-संख्याका गृहस्थस्य सूनास्ता यो
-वाहयन्नापादयन् वर्तते तेन प्राणिनो बुद्धि-पूर्वकम् अबुद्धि-पूर्वकं च बध्यन्ते
-तत्-प्रयुक्तं सर्वम् अपि पापं महा-यज्ञानुष्ठानात् प्रणश्यतीति
-महा-यज्ञानुष्ठानस्तुत्य्-अर्थम्।  
-तद् अनुष्ठान-विमुखान् निन्दति **ये त्विति।**
-आत्मंभरित्वम् एव स्फोरयति **ये पचन्तीति।** स्वदेहेन्द्रिय-पोषणार्थम् एव पाकं
-कुर्वतां देव-यज्ञादि-पराङ्मुखानां पाप-भूयस्त्वं दर्शयति **भुञ्जत इति।**
-पाठक्रमस्त्व्-अर्थ-क्रमादपबाधनीयः।
+॥3.13॥ देवादिभ्यः संविभागम् अकृत्वा भुञ्जानानां प्रत्यवायित्वम् उक्त्वा तद् अन्येषां सर्व-दोष-राहित्यं दर्शयति **ये** **पुनर् इति।** यज्ञ-शिष्टाशिनो ये पुनस् ते तादृशाः सन्तः सर्व-किल्बिषैर्मुच्यन्त इति योजना। तैर्दत्तानित्यादिनोक्तं निगमयति **भुञ्जत इति।** देव-यज्ञादीन् इत्यादि-शब्देन पितृ-यज्ञो मनुष्य-यज्ञो भूत-यज्ञो ब्रह्म-यज्ञश् चेति चत्वारो यज्ञा गृह्यन्ते चुल्ली-शब्देन पिठर-धारणाद्य्-अर्थ-क्रियां कुर्वन्तो विन्यास-विशेष-वन्तस्त्रयो ग्रावाणो विवक्ष्यन्ते।
+
+</details>
+
+</details>
+
+  
+ये तु आत्मंभरयः **भुञ्जते ते तु अघं** पापं  
+स्वयम् अपि **पापाः** **ये पचन्ति** पाकं निर्वर्तयन्ति **आत्म-कारणात्** आत्म-हेतोः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tu, but; the papah, unholy persons, who are selfish; ye, who; pacanti, cook; atma-karanat, for themselves; te, they, being themselves sinful; bhunjate, incur; agham, sin. For the following reasons also actions should be undertaken by an eligible person. Action is definitely the cause of the movement of the wheel of the world.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो यज्ञशिष्ट अन्नका भोजन करनेवाले श्रेष्ठ पुरुष हैं अर्थात् देवयज्ञादि करके उससे बचे हुए अमृत नामक अन्नको भक्षण करना जिनका स्वभाव है वे सब पापोंसे अर्थात् गृहस्थमें होनेवाले चक्की चूल्हे आदिके पाँच पापोंसे और प्रमादसे होनेवाले हिंसादिजनित अन्य पापोंसे भी छूट जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आदि-शब्देन कण्डनी पेषणी मार्जन्य्-उदक-कुम्भश् चेत्येते हिंसाहेतवो गृहीतास्तान्येतानि पञ्च प्राणिनां सूना-स्थानानि हिंसाकारणानि तत्-प्रयुक्तैः सर्वैर् अपि बुद्ध्य-बुद्धि-पूर्वकैर्दुरितैर्मुच्यन्त इति संबन्धः। प्रमादो विचार-व्यतिरेकेणाबुद्धि-पूर्वकम् उपनतं पाद-पातादि-कर्म तेन प्राणिनां हिंसा संभाव्यते। आदि-शब्देनाशुचि-संस्पर्शादि गृहीतं तदुत्थैश्च पापैर् महा-यज्ञकारिणो मुच्यन्ते। उक्तंहिकण्डनं पेषणं चुल्ली उदकुम्भश् च मार्जनी। पञ्च सूना गृहस्थस्य पञ्च यज्ञात् प्रणश्यति इति। पञ्च सूना गृहस्थस्य चुल्ली पेषण्य्-अवस्करः। कण्डनी चैव कुम्भश् च बध्यन्ते यांस्तु वाहयन् इति च। अस्यायम् अर्थः या यथोक्ताः पञ्च-संख्याका गृहस्थस्य सूनास्ता यो वाहयन्नापादयन् वर्तते तेन प्राणिनो बुद्धि-पूर्वकम् अबुद्धि-पूर्वकं च बध्यन्ते तत्-प्रयुक्तं सर्वम् अपि पापं महा-यज्ञानुष्ठानात् प्रणश्यतीति महा-यज्ञानुष्ठानस्तुत्य्-अर्थम्। तद् अनुष्ठान-विमुखान् निन्दति **ये त्विति।** आत्मंभरित्वम् एव स्फोरयति **ये पचन्तीति।**
+
+</details>
+
+</details>
+
+  
+इतश् च अधिकृतेन कर्म कर्तव्यम् जगच्-चक्र-प्रवृत्ति-हेतुर् हि कर्म।   
+कथम् इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो उदरपरायण लोग केवल अपने लिये ही अन्न पकाते हैं वै स्वयं पापी हैं और पाप ही खाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्वदेहेन्द्रिय-पोषणार्थम् एव पाकं कुर्वतां देव-यज्ञादि-पराङ्मुखानां पाप-भूयस्त्वं दर्शयति **भुञ्जत इति।** पाठक्रमस्त्व्-अर्थ-क्रमादपबाधनीयः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -253,5 +251,4 @@ The righteous, who eat the remnant of the sacrifice, are freed from all sins; bu
 ते तु कर्मठाः पापा दुराचाराः सन्तो ऽघं पापं भुञ्जते रौरवादिनरकमनुभवन्तीत्यर्थः ।  
 इतश् च कर्मणो जगच्-चक्र-प्रवृत्ति-हेतुत्वाद् अप्य् अधिकृतेन  
 कर्मैव कर्तव्यमित्याह--अन्नादिति त्रिभिः ।
-</details>
 </details>

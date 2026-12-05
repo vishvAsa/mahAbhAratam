@@ -4,51 +4,56 @@ title = "07 नियतस्य तु"
 
 <details><summary>शङ्करः</summary>
 
-॥18.7॥ --,**नियतस्य तु** नित्यस्य **संन्यासः** परित्यागः **कर्मणः न उपपद्यते;** अज्ञस्य पावनत्वस्य इष्टत्वात्।  
-**मोहात्** अज्ञानात् **तस्य** नियतस्य **परित्यागः** -- नियतं च अवश्यं कर्तव्यम्; त्यज्यते च; इति विप्रतिषिद्धम् अतः मोहनिमित्तः परित्यागः **  
-तामसः परिकीर्तितः मोह**श्च तमः इति॥
-</details>
+॥18.7॥ --,**नियतस्य तु** नित्यस्य **संन्यासः** परित्यागः **कर्मणः न उपपद्यते;** अज्ञस्य पावनत्वस्य इष्टत्वात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.7॥ --,**नियतस्य तु** नित्यस्य **संन्यासः** परित्यागः **कर्मणः न उपपद्यते;** अज्ञस्य पावनत्वस्य इष्टत्वात्। **मोहात्** अज्ञानात् **तस्य** नियतस्य **परित्यागः** -- नियतं च अवश्यं कर्तव्यम्; त्यज्यते च; इति विप्रतिषिद्धम् अतः मोहनिमित्तः परित्यागः **तामसः परिकीर्तितः मोह**श्च तमः इति॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.7 Therefore, sannyasah, the abandoning; niyatasya tu karmanah, of the
-daily obligatory acts, by the seeker of Liberation who is as yet
-unenlightened and is fit for rites and duites; na apapadyate, is not
-justifiable, because what is desired is the purification of
-unenlightened persons. Parityagah, giving up; tasya, of that, of the
-daily obligatory duty; mohat, through delusion, through ignorance;
-parikirtitah, is declared; to be tamasah, based on tamas. Niyata is that
-duty which must be performed. That an act is niyata (obligatory) and it
-is relinished is contradictory. Therefore the giving up of that through
-delusion is declared to be based on tamas, for delusion is tamas.
-Besides,
+18.7 Therefore, sannyasah, the abandoning; niyatasya tu karmanah, of the daily obligatory acts, by the seeker of Liberation who is as yet unenlightened and is fit for rites and duites; na apapadyate, is not justifiable, because what is desired is the purification of unenlightened persons.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.7॥ अतः आत्मज्ञानरहित कर्माधिकारी मुमुक्षुके लिये --, विहित --
-नित्यकर्मोंका संन्यास यानी परित्याग करना नहीं बन सकता; क्योंकि अज्ञानीके
-लिये नित्यकर्म शुद्धिके हेतु माने गये हैं। अतः मोहसे अज्ञानपूर्वक ( किया
-हुआ ) उन नित्यकर्मोंका परित्याग ( तामस कहा गया है )। नियत अवश्य
-कर्तव्यको कहते हैं; फिर उसका त्याग किया जाना अत्यन्त विरुद्ध है; अतः यह
-मोहनिमित्तक त्याग तामस कहा गया है। मोह ही तम है; यह प्रसिद्ध है।
+॥18.7॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.7॥ नित्यकर्मणामवश्यकर्तव्यत्वमुक्तमुपजीव्यापेक्षितं
-पूरयन्ननन्तरश्लोकमवतारयति -- **तस्मादिति।** ननु कश्चिन्नियतमपि कर्म
-त्यजन्नुपलभ्यते तत्राह -- **मोहादिति।** अज्ञानं पावनत्वापरिज्ञानम्।
-अज्ञस्य नित्यकर्मत्यागो मोहादित्येतदुपपादयति -- **नियतं चेति।**
-नित्यकर्मत्यागस्य मोहकृतत्वे कुतस्तामसत्वमित्याशङ्क्याह --
-**मोहश्चेति।**
+॥18.7॥ नित्यकर्मणामवश्यकर्तव्यत्वमुक्तमुपजीव्यापेक्षितं पूरयन्ननन्तरश्लोकमवतारयति -- **तस्मादिति।** ननु कश्चिन्नियतमपि कर्म त्यजन्नुपलभ्यते तत्राह -- **मोहादिति।**
+
+</details>
+
+</details>
+
+  
+**मोहात्** अज्ञानात् **तस्य** नियतस्य **परित्यागः** -- नियतं च अवश्यं कर्तव्यम्; त्यज्यते च; इति विप्रतिषिद्धम् अतः मोहनिमित्तः परित्यागः **  
+तामसः परिकीर्तितः मोह**श्च तमः इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Parityagah, giving up; tasya, of that, of the daily obligatory duty; mohat, through delusion, through ignorance; parikirtitah, is declared; to be tamasah, based on tamas. Niyata is that duty which must be performed. That an act is niyata (obligatory) and it is relinished is contradictory. Therefore the giving up of that through delusion is declared to be based on tamas, for delusion is tamas. Besides,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः आत्मज्ञानरहित कर्माधिकारी मुमुक्षुके लिये --, विहित -- नित्यकर्मोंका संन्यास यानी परित्याग करना नहीं बन सकता; क्योंकि अज्ञानीके लिये नित्यकर्म शुद्धिके हेतु माने गये हैं। अतः मोहसे अज्ञानपूर्वक ( किया हुआ ) उन नित्यकर्मोंका परित्याग ( तामस कहा गया है )। नियत अवश्य कर्तव्यको कहते हैं; फिर उसका त्याग किया जाना अत्यन्त विरुद्ध है; अतः यह मोहनिमित्तक त्याग तामस कहा गया है। मोह ही तम है; यह प्रसिद्ध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अज्ञानं पावनत्वापरिज्ञानम्। अज्ञस्य नित्यकर्मत्यागो मोहादित्येतदुपपादयति -- **नियतं चेति।** नित्यकर्मत्यागस्य मोहकृतत्वे कुतस्तामसत्वमित्याशङ्क्याह -- **मोहश्चेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -279,5 +284,4 @@ Verily, the abandonment of an obligatory duty is not proper; the abandonment the
 विप्रतिषिद्धमतो मोह-निमित्तस् तत्-परित्यागः तामस इति परिकीर्तितः ।  
 मोहस्य तमो-रूपत्वात् तथात्वमित्य् अर्थः ।  
 मोहतस् तामस-त्यागम् उक्त्वा मोहं विना ऽपि राजसत्यागमाह—
-</details>
 </details>

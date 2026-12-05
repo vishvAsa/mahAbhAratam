@@ -4,43 +4,43 @@ title = "17 पिताऽहमस्य जगतो"
 
 <details><summary>शङ्करः</summary>
 
-॥9.17॥ --,**पिता** जनयिता **अहम् अस्य जगतः; माता** जनयित्री; **धाता** कर्मफलस्य प्राणिभ्यो विधाता; **पितामहः** पितुः पिता; **वेद्यं** वेदितव्यम्; **पवित्रं** पावनम् **ओंकारः; ऋक् साम यजुः एव च**॥ किञ्च --,
-</details>
+॥9.17॥ --,**पिता** जनयिता **अहम् अस्य जगतः; माता** जनयित्री; **धाता** कर्मफलस्य प्राणिभ्यो विधाता; **पितामहः** पितुः पिता; **वेद्यं** वेदितव्यम्; **पवित्रं** पावनम् **ओंकारः; ऋक् साम यजुः एव च**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.17॥ --,**पिता** जनयिता **अहम् अस्य जगतः; माता** जनयित्री; **धाता** कर्मफलस्य प्राणिभ्यो विधाता; **पितामहः** पितुः पिता; **वेद्यं** वेदितव्यम्; **पवित्रं** पावनम् **ओंकारः; ऋक् साम यजुः एव च**॥ किञ्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.17 Asya, of this; jagatah, world; aham, I; am pita, the father; mata,
-the mother; dhata, ordainer, dispenser of the results of their actions
-to the creatures; (and the) pirtamahah, grand-father. I am the vedayam,
-knowable-that which has to be known; the pavitram, sanctifier;
-\[Virtuous actions.\] and the onkarah, syllable Om; eva ca, as also Rk,
-Sama and Yajus. \[Brahman, which has to be known, is realizable through
-Om, regarding which fact the three Vedas are the authority. The ca (as
-also) is suggestive of the Atharva-veda.\] Moreover,
+9.17 Asya, of this; jagatah, world; aham, I; am pita, the father; mata, the mother; dhata, ordainer, dispenser of the results of their actions to the creatures; (and the) pirtamahah, grand-father. I am the vedayam, knowable-that which has to be known; the pavitram, sanctifier; \[Virtuous actions.\] and the onkarah, syllable Om; eva ca, as also Rk, Sama and Yajus. \[Brahman, which has to be known, is realizable through Om, regarding which fact the three Vedas are the authority. The ca (as also) is suggestive of the Atharva-veda.\] Moreover,
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.17॥ तथा --, मैं ही इस जगत्को उत्पन्न करनेवाला पिता और उसकी
-जन्मदात्री माता हूँ तथा मैं ही प्राणियोंके कर्मफलका विधान करनेवाला
-विधाता और पितामह अर्थात् पिताका पिता हूँ तथा जाननेके योग्य; पवित्र
-करनेवाला; ओंकार; ऋग्वेद; सामवेद और यजुर्वेद सब कुछ मैं ही हूँ।
+॥9.17॥ तथा --, मैं ही इस जगत्को उत्पन्न करनेवाला पिता और उसकी जन्मदात्री माता हूँ तथा मैं ही प्राणियोंके कर्मफलका विधान करनेवाला विधाता और पितामह अर्थात् पिताका पिता हूँ तथा जाननेके योग्य; पवित्र करनेवाला; ओंकार; ऋग्वेद; सामवेद और यजुर्वेद सब कुछ मैं ही हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.17॥ इतश् च भगवतः सर्वात्मकत्वमनुमन्तव्यमित्याह -- **किञ्चेति।**
-पवित्रं पूयते ऽनेनेति व्युत्पत्त्या परिशुद्धि-कारणं पुण्यं कर्मेत्याह --
-**पावनम् इति।** वेदितव्ये ब्रह्मणि वेदन-साधनम्  
-ओङ्कारस्तत्र प्रमाणमृगादि।
-चकाराद् अथर्वाङ्गिरसो गृह्यन्ते।
+॥9.17॥ इतश् च भगवतः सर्वात्मकत्वमनुमन्तव्यमित्याह -- **किञ्चेति।** पवित्रं पूयते ऽनेनेति व्युत्पत्त्या परिशुद्धि-कारणं पुण्यं कर्मेत्याह -- **पावनम् इति।**
+
+</details>
+
+</details>
+
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वेदितव्ये ब्रह्मणि वेदन-साधनम्  
+ओङ्कारस्तत्र प्रमाणमृगादि। चकाराद् अथर्वाङ्गिरसो गृह्यन्ते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -139,5 +139,4 @@ I am the father of this world, the mother, the dispenser, and grandsire; I am th
 तत्प्रमाणमप्यहमित्याह—ऋगिति ।  
 ऋक्साम यजुर् एव च, चकाराद् अथर्वाङ्गिर् असो ऽपि गृह्यते ।  
 इतश् च स्वस्य सर्वात्मकत्वे हेत्वन्तरमाचष्टे—
-</details>
 </details>

@@ -4,50 +4,72 @@ title = "11 देवान्भावयतानेन ते"
 
 <details><summary>शङ्करः</summary>
 
-॥3.11॥ **देवान्** इन्द्रादीन् **भावयत** वर्धयत **अनेन** यज्ञेन।  
-**ते देवा भावयन्तु** आप्याययन्तु वृष्ट्यादिना वः युष्मान्।  
-एवं **परस्-परम्** अन्योन्यं **भावयन्तः  
-श्रेयः परं** मोक्ष-लक्षणं ज्ञान-प्राप्ति-क्रमेण **अवाप्स्यथ**।  
-स्वर्गं वा परं श्रेयः अवाप्स्यथ॥  
-किञ्च
-</details>
+॥3.11॥ **देवान्** इन्द्रादीन् **भावयत** वर्धयत **अनेन** यज्ञेन।   
+**ते देवा भावयन्तु** आप्याययन्तु वृष्ट्यादिना वः युष्मान्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.11॥ **देवान्** इन्द्रादीन् **भावयत** वर्धयत **अनेन** यज्ञेन। **ते देवा भावयन्तु** आप्याययन्तु वृष्ट्यादिना वः युष्मान्। एवं **परस्परम्** अन्योन्यं **भावयन्तः श्रेयः परं** मोक्षलक्षणं ज्ञानप्राप्तिक्रमेण **अवाप्स्यथ**। स्वर्गं वा परं श्रेयः अवाप्स्यथ॥ किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.11 'Bhavayata, you nourish; devan, the gods, Indra and others; anena,
-with this sarifice. Let te devah, those gods; bhavayantu, nourish; vah,
-you-make you contented with rainfall etc. Thus bhavayantah, nourishing;
-parasparam, one another; avapsyatha, you shall attain; the param,
-supreme; sreyah, Good, called Liberation, through the attainment of
-Knowledge;' or, 'you shall attain heaven-which is meant by param
-'sreyah.' \[The param sreyah (supreme Good) will either mean liberation
-or heaven in accordance with aspirant's hankering for Liberation or
-enjoyment.\] Moreover,
+3.11 'Bhavayata, you nourish; devan, the gods, Indra and others; anena, with this sarifice. Let te devah, those gods; bhavayantu, nourish; vah, you-make you contented with rainfall etc. Thus bhavayantah, nourishing; parasparam, one another; avapsyatha, you shall attain; the param, supreme; sreyah, Good, called Liberation, through the attainment of Knowledge;' or, 'you shall attain heaven-which is meant by param 'sreyah.' \[The param sreyah (supreme Good) will either mean liberation or heaven in accordance with aspirant's hankering for Liberation or enjoyment.\] Moreover,
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.11॥ कैसे तुमलोग इस यज्ञद्वारा इन्द्रादि देवोंको बढ़ाओ अर्थात् उनकी
-उन्नति करो। वे देव वृष्टि आदिद्वारा तुमलोगोंको बढ़ावें अर्थात् उन्नत
-करें। इस प्रकार एक दूसरेको उन्नत करते हुए ( तुमलोग ) ज्ञानप्राप्तिद्वारा
-मोक्षरूप परमश्रेयको प्राप्त करोगे। अथवा स्वर्गरूप परमश्रेयको ही प्राप्त
-करोगे।
+॥3.11॥ कैसे तुमलोग इस यज्ञद्वारा इन्द्रादि देवोंको बढ़ाओ अर्थात् उनकी उन्नति करो।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.11॥ कथं पुनर् अभीष्ट-फल-विशेष-हेतुत्वं यज्ञस्य विज्ञायते नहि
-देवता-प्रसादाद् ऋते स्वर्गादिर् अभ्युदयो लभ्यते  
-नापि सम्यग्-दर्शनम् अन्तरेण
-निःश्रेयसं सेद्धुं पारयतीति शङ्कते **कथम् इति।** तत्र श्लोकेनोत्तरम् आह
-**देवानिति।** मुमुक्षुत्व-बुभुक्षुत्व-विभागेन श्रेयसि विकल्पः।
+॥3.11॥
+
+</details>
+
+</details>
+
+  
+एवं **परस्-परम्** अन्योन्यं **भावयन्तः  
+श्रेयः परं** मोक्ष-लक्षणं ज्ञान-प्राप्ति-क्रमेण **अवाप्स्यथ**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे देव वृष्टि आदिद्वारा तुमलोगोंको बढ़ावें अर्थात् उन्नत करें। इस प्रकार एक दूसरेको उन्नत करते हुए ( तुमलोग ) ज्ञानप्राप्तिद्वारा मोक्षरूप परमश्रेयको प्राप्त करोगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं पुनर् अभीष्ट-फल-विशेष-हेतुत्वं यज्ञस्य विज्ञायते नहि देवता-प्रसादाद् ऋते स्वर्गादिर् अभ्युदयो लभ्यते  
+नापि सम्यग्-दर्शनम् अन्तरेण निःश्रेयसं सेद्धुं पारयतीति शङ्कते **कथम् इति।** तत्र श्लोकेनोत्तरम् आह **देवानिति।**
+
+</details>
+
+</details>
+
+  
+स्वर्गं वा परं श्रेयः अवाप्स्यथ॥   
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा स्वर्गरूप परमश्रेयको ही प्राप्त करोगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मुमुक्षुत्व-बुभुक्षुत्व-विभागेन श्रेयसि विकल्पः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -134,5 +156,4 @@ With this do ye nourish the Gods, and the Gods shall nourish you; thus nourishin
 यूयं देवाश्चैवम् उक्त-प्रकारेण परस्परं भावयन्तः सन्तः श्रेयः इहामुत्र च स्रक्-चन्दनादि-स्वर्गादि–भोग-रूपं  
 तद् वैराग्यतो निष्काम-कर्मानुष्ठान-जनित-चित्त-शुद्धि-गम्यं ब्रह्म-ज्ञानं वा क्रमेण अवाप्स्यथ ।  
 कथं पुनर् अस्माभिर् भाविता देवाः पुनर् अस्मान् भावयन्तीति तत्राह—
-</details>
 </details>

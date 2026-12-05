@@ -4,40 +4,56 @@ title = "37 वृष्णीनां वासुदेवोऽस्मि"
 
 <details><summary>शङ्करः</summary>
 
-॥10.37॥ --,**वृष्णीनां याद् अवानां** वासुदेवः **अस्मि** अयम् एव अहं त्वत्-सखा।  
-**पाण्डवानां धनं-जयः** त्वम् एव।  
-**मुनीनां** मननशीलानां सर्व-पदार्थ-ज्ञानिनाम् **अपि अहं व्यासः; कवीनां** क्रान्त-दर्शिनाम् **उशना कविः** अस्मि॥
-</details>
+॥10.37॥ --,**वृष्णीनां याद् अवानां** वासुदेवः **अस्मि** अयम् एव अहं त्वत्-सखा।   
+**पाण्डवानां धनं-जयः** त्वम् एव।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.37॥ --,**वृष्णीनां यादवानां** वासुदेवः **अस्मि** अयमेव अहं त्वत्सखा। **पाण्डवानां धनंजयः** त्वमेव। **मुनीनां** मननशीलानां सर्वपदार्थज्ञानिनाम् **अपि अहं व्यासः; कवीनां** क्रान्तदर्शिनाम् **उशना कविः** अस्मि॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.37 Vrsninam, of the Vrsnis, \[Here Ast. adds yadavanam, of the
-Yadavas.-Tr.\] I am Vasudeva- I who am this person, your friend.
-Pandavanam, of the Pandavas, (I am) Dhananjaya, you yourself. Api, and;
-muninam, of the wise, of the thoughtful, of those who know of all
-things, I am Vyasa. kavinam, of the omniscient (i.e. of the those who
-know the past, present and future), I am the omniscient Usanas
-(Sukracarya).
+10.37 Vrsninam, of the Vrsnis, \[Here Ast. adds yadavanam, of the Yadavas.-Tr.\] I am Vasudeva- I who am this person, your friend. Pandavanam, of the Pandavas, (I am) Dhananjaya, you yourself.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.37॥ वृष्णिवंशियोंमें यह तुम्हारा सखा वासुदेव मैं हूँ। पाण्डवोंमें
-धनंजय अर्थात् तू ही मैं हूँ। मुनियोंमें अर्थात् मनन करनेवालोंमें और सब
-पदार्थोंको जाननेवालोंमें भी मैं व्यास हूँ। कविवोंमें
-अर्थात्,त्रिकालदर्शियोंमें मैं शुक्राचार्य हूँ।
+॥10.37॥ वृष्णिवंशियोंमें यह तुम्हारा सखा वासुदेव मैं हूँ। पाण्डवोंमें धनंजय अर्थात् तू ही मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.37॥ उशना शुक्रः; कवि-शब्दो ऽत्र यौगिको न रूढः पौनरुक्त्यात्।
+॥10.37॥
+
+</details>
+
+</details>
+
+  
+**मुनीनां** मननशीलानां सर्व-पदार्थ-ज्ञानिनाम् **अपि अहं व्यासः; कवीनां** क्रान्त-दर्शिनाम् **उशना कविः** अस्मि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Api, and; muninam, of the wise, of the thoughtful, of those who know of all things, I am Vyasa. kavinam, of the omniscient (i.e. of the those who know the past, present and future), I am the omniscient Usanas (Sukracarya).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मुनियोंमें अर्थात् मनन करनेवालोंमें और सब पदार्थोंको जाननेवालोंमें भी मैं व्यास हूँ। कविवोंमें अर्थात्,त्रिकालदर्शियोंमें मैं शुक्राचार्य हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उशना शुक्रः; कवि-शब्दो ऽत्र यौगिको न रूढः पौनरुक्त्यात्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -114,5 +130,4 @@ Of the Vrishnis I am Vâsudeva, of the Pândavas I am Dhananjaya, and of the sai
 कवीनां क्रान्त-दर्शिनां शुक्नो ऽस्मीत्याह—उशना कविर् इति ।  
 कविशब्दो ऽत्र यौगिको न रूढः ।  
 दण्डनीति मौन-ज्ञानानि मदैश्वर्यत्वेनोपास्यानीत्याह—
-</details>
 </details>

@@ -4,7 +4,7 @@ title = "68 तस्माद्यस्य महाबाहो"
 
 <details><summary>शङ्करः</summary>
 
-॥2.68॥  
+॥2.68॥   
   
 इन्द्रियाणां प्रवृत्तौ दोष उपपादितो यस्मात् **तस्मात् यस्य** यतेः हे **महा-बाहो निगृहीतानि सर्वशः** सर्व-प्रकारैः मानसादि-भेदैः **  
 इन्द्रियाणि इन्द्रियार्थेभ्यः** शब्दादिभ्यः **तस्य प्रज्ञा प्रतिष्ठिता॥  
@@ -13,54 +13,32 @@ title = "68 तस्माद्यस्य महाबाहो"
 इत्य्-एतम् अर्थं स्फुटीकुर्वन् आह  
   
 **
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.68॥  
-  
-इन्द्रियाणां प्रवृत्तौ दोष उपपादितो यस्मात् **तस्मात् यस्य** यतेः हे **महाबाहो निगृहीतानि सर्वशः** सर्वप्रकारैः मानसादिभेदैः **इन्द्रियाणि इन्द्रियार्थेभ्यः** शब्दादिभ्यः **तस्य प्रज्ञा प्रतिष्ठिता॥  
-योऽयं लौकिको वैदिकश्च व्यवहारः स उत्पन्नविवेकज्ञानस्य स्थितप्रज्ञस्य अविद्याकार्यत्वात् अविद्यानिवृत्तौ निवर्तते अविद्यायाश्च विद्याविरोधात् निवृत्तिः इत्येतमर्थं स्फुटीकुर्वन् आह  
-  
-**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.68 Since the evils arising from the activities of the organs have been
-described, tasmat, therefore; mahabaho, O mighty-armed one; tasya, his,
-the sannyasin's; prajna, wisdom; pratisthita, becomes established;
-yasya, whose; indriyani, organs; sarvasah, in all their varieties,
-differentiated as mind etc.; nigrhitani, are withdrawn;
-indriya-arthhyah, from their objects such as sound etc. In the case of a
-man of steady wisdom in whom has arisen discriminating knowledge, those
-which are these ordinary and Vedic dealings cease on the eradication of
-ignorance, they being effects of ignorance. And ignorance ceases because
-it is opposed to Knowledge. For clarifying this idea, the Lord says:
+2.68 Since the evils arising from the activities of the organs have been described, tasmat, therefore; mahabaho, O mighty-armed one; tasya, his, the sannyasin's; prajna, wisdom; pratisthita, becomes established; yasya, whose; indriyani, organs; sarvasah, in all their varieties, differentiated as mind etc.; nigrhitani, are withdrawn; indriya-arthhyah, from their objects such as sound etc. In the case of a man of steady wisdom in whom has arisen discriminating knowledge, those which are these ordinary and Vedic dealings cease on the eradication of ignorance, they being effects of ignorance. And ignorance ceases because it is opposed to Knowledge. For clarifying this idea, the Lord says:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.68॥ यततो ह्यपि इस श्लोकसे प्रतिपादित अर्थकी अनेक प्रकारसे उपपत्ति
-बतलाकर उस अभिप्रायको सिद्ध करके अब उसका उपसंहार करते हैं  
+॥2.68॥ यततो ह्यपि इस श्लोकसे प्रतिपादित अर्थकी अनेक प्रकारसे उपपत्ति बतलाकर उस अभिप्रायको सिद्ध करके अब उसका उपसंहार करते हैं  
   
-क्योंकि इन्द्रियोंकी प्रवृत्तिमें दोष सिद्ध किया जा चुका है इसलिये हे
-महाबाहो जिस साधककी इन्द्रियाँ अपनेअपने शब्दादि विषयोंसे सब प्रकारसे
-अर्थात् मानसिक आदि भेदोंसे निगृहीत की जा चुकी हैं ( वशमें की हुई हैं )
-उसकी बुद्धि प्रतिष्ठित है।
+क्योंकि इन्द्रियोंकी प्रवृत्तिमें दोष सिद्ध किया जा चुका है इसलिये हे महाबाहो जिस साधककी इन्द्रियाँ अपनेअपने शब्दादि विषयोंसे सब प्रकारसे अर्थात् मानसिक आदि भेदोंसे निगृहीत की जा चुकी हैं ( वशमें की हुई हैं ) उसकी बुद्धि प्रतिष्ठित है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.68॥ यततो हीत्यादि-श्लोकाभ्यामुक्तस्यैवार्थस्य प्रकृत-श्लोकाभ्याम् अपि
-कथ्यमानत्वाद् अस्ति पुनर्-उक्तिर्  
-इत्य् आशङ्क्य परिहरति **यततो हीत्यादिना।**
-ध्यायतो विषयानित्यादिनोपपत्ति-वचनम् उन्नेयम्।
-तच्छब्दापेक्षितार्थोक्ति-द्वारा श्लोकम् अवतारयति **इन्द्रियाणाम् इति।**
-असमाहितेन मनसा यस्माद् अनुविधीयमानानीन्द्रियाणि प्रसह्य प्रज्ञामपहरन्ति
-तस्माद् इति योजना।
+॥2.68॥ यततो हीत्यादि-श्लोकाभ्यामुक्तस्यैवार्थस्य प्रकृत-श्लोकाभ्याम् अपि कथ्यमानत्वाद् अस्ति पुनर्-उक्तिर्  
+इत्य् आशङ्क्य परिहरति **यततो हीत्यादिना।** ध्यायतो विषयानित्यादिनोपपत्ति-वचनम् उन्नेयम्। तच्छब्दापेक्षितार्थोक्ति-द्वारा श्लोकम् अवतारयति **इन्द्रियाणाम् इति।** असमाहितेन मनसा यस्माद् अनुविधीयमानानीन्द्रियाणि प्रसह्य प्रज्ञामपहरन्ति तस्माद् इति योजना।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -150,5 +128,4 @@ Therefore, O mighty-armed, his knowledge is steady whose senses have been entire
 तद् उक्तं साधयन्ति तस्य प्रज्ञा स्थितेत्यवगन्तव्यम्।  
 अर्जुन पूर्णावस्थां गतस्य बुद्धि-युक्तस्य  
 अन्यत्किंचिद् गुप्ततरं चिह्नम् इदानीं त्वां कथयामि शृणु॥६८॥
-</details>
 </details>

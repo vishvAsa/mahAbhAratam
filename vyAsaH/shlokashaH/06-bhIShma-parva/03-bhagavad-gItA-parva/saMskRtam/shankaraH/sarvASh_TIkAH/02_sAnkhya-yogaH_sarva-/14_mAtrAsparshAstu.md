@@ -4,110 +4,140 @@ title = "14 मात्रास्पर्शास्तु"
 
 <details><summary>शङ्करः</summary>
 
-॥2.14॥  
+॥2.14॥   
   
-**मात्रा** आभिः मीयन्ते शब्दादय इति श्रोत्रादीनि इन्द्रियाणि।  
-मात्राणां **स्पर्शाः** शब्दादिभिः संयोगाः।  
-ते **शीतोष्ण-सुख-दुःखदाः** शीतम् उष्णं सुखं दुःखं च प्रयच्छन्तीति।  
-अथवा स्पृश्य्-अन्त इति स्पर्शाः विषयाः शब्दादयः।  
-मात्राश् च स्पर्शाश् च शीतोष्ण-सुख-दुःखदाः।  
-शीतं कदाचित् सुखं कदाचित् दुःखम्।  
-तथा उष्णम् अपि अनियतस्वरूपम्।  
-सुख-दुःखे पुनः नियत-रूपे यतो न व्यभिचरतः।  
-अतः ताभ्यां पृथक् शीतोष्णयोः ग्रहणम्।  
-यस्मात् ते मात्रास्पर्शादयः **आगमापायिनः**  
-आगमापाय-शीलाः तस्मात् **अनित्याः**।  
-अतः **तान्** शीतोष्णादीन् तितिक्षस्व प्रसहस्व।  
-तेषु हर्षं विषादं वा मा कार्षीः इत्य् अर्थः॥  
-शीतोष्णादीन् सहतः किं स्याद् इति श्रृणु
-</details>
+**मात्रा** आभिः मीयन्ते शब्दादय इति श्रोत्रादीनि इन्द्रियाणि।   
+मात्राणां **स्पर्शाः** शब्दादिभिः संयोगाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.14॥  
-  
-**मात्रा** आभिः मीयन्ते शब्दादय इति श्रोत्रादीनि इन्द्रियाणि। मात्राणां **स्पर्शाः** शब्दादिभिः संयोगाः। ते **शीतोष्णसुखदुःखदाः** शीतम् उष्णं सुखं दुःखं च प्रयच्छन्तीति। अथवा स्पृश्यन्त इति स्पर्शाः विषयाः शब्दादयः। मात्राश्च स्पर्शाश्च शीतोष्णसुखदुःखदाः। शीतं कदाचित् सुखं कदाचित् दुःखम्। तथा उष्णमपि अनियतस्वरूपम्। सुखदुःखे पुनः नियतरूपे यतो न व्यभिचरतः। अतः ताभ्यां पृथक् शीतोष्णयोः ग्रहणम्। यस्मात् ते मात्रास्पर्शादयः **आगमापायिनः** आगमापायशीलाः तस्मात् **अनित्याः**। अतः **तान्** शीतोष्णादीन् तितिक्षस्व प्रसहस्व। तेषु हर्षं विषादं वा मा कार्षीः इत्यर्थः॥  
-शीतोष्णादीन् सहतः किं स्यादिति श्रृणु
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.14 'In the case of a man who knows that the Self is eternal, although
-there is no possibility of delusion concerning the destruction of the
-Self, still delusion, as of ordinary people, caused by the experience of
-cold, heat, happiness and sorrow is noticed in him. Delusion arises from
-being deprived of happiness, and sorrow arises from contact with pain
-etc.' apprehending this kind of a talk from Arjuna, the Lord said, 'But
-the contacts of the organs,' etc. Matra-sparsah, the contacts of the
-organs with objects; are sita-usna-sukha-duhkha-dah, producers of cold,
-heat, happiness and sorrow. Matrah means those by which are marked off
-(measured up) sounds etc., i.e. the organs of hearing etc. The sparsah,
-contacts, of the organs with sound etc. are matra-sparsah. Or, sparsah
-means those which are contacted, i.e. objects, viz sound etc.
-Matra-sparsah, the organs and objects, are the producers of cold, heat,
-happiness and sorrow. Cold sometimes produces pleasure, and sometimes
-pain. Similarly the nature of heat, too, is unpredictable. On the other
-hand, happiness and sorrow have definite natures since they do not
-change. Hence they are mentioned separately from cold and heat. Since
-they, the organs, the contacts, etc., agamapayinah, have a beginning and
-an end, are by nature subject to origination and destruction; therefore,
-they are anityah, transient. Hence, titiksasva, bear; tan, them cold,
-heart, etc., i.e. do not be happy or sorry with regard to them.
+2.14 'In the case of a man who knows that the Self is eternal, although there is no possibility of delusion concerning the destruction of the Self, still delusion, as of ordinary people, caused by the experience of cold, heat, happiness and sorrow is noticed in him. Delusion arises from being deprived of happiness, and sorrow arises from contact with pain etc.' apprehending this kind of a talk from Arjuna, the Lord said, 'But the contacts of the organs,' etc. Matra-sparsah, the contacts of the organs with objects; are sita-usna-sukha-duhkha-dah, producers of cold, heat, happiness and sorrow. Matrah means those by which are marked off (measured up) sounds etc., i.e. the organs of hearing etc. The sparsah, contacts, of the organs with sound etc. are matra-sparsah. Or, sparsah means those which are contacted, i.e. objects, viz sound etc. Matra-sparsah, the organs and objects, are the producers of cold, heat, happiness and sorrow.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.14॥ यद्यपि आत्मा नित्य है ऐसे जाननेवाले ज्ञानीको आत्मविनाशनिमित्तक
-मोह होना तो सम्भव नहीं तथापि शीतउष्ण और सुखदुःखप्राप्तिजनित लौकिक मोह
-तथा सुखवियोगजनित और दुःखसंयोगजनित शोक भी होता हुआ देखा जाता है ऐसे
-अर्जुनके वचनोंकी आशंका करके भगवान् कहते हैं  
+॥2.14॥ यद्यपि आत्मा नित्य है ऐसे जाननेवाले ज्ञानीको आत्मविनाशनिमित्तक मोह होना तो सम्भव नहीं तथापि शीतउष्ण और सुखदुःखप्राप्तिजनित लौकिक मोह तथा सुखवियोगजनित और दुःखसंयोगजनित शोक भी होता हुआ देखा जाता है ऐसे अर्जुनके वचनोंकी आशंका करके भगवान् कहते हैं  
   
-मात्रा अर्थात् शब्दादि विषयोंको जिनसे जाना जाय ऐसी श्रोत्रादि इन्द्रियाँ
-और इन्द्रियोंके स्पर्श अर्थात् शब्दादि विषयोंके साथ उनके संयोग वे सब
-शीतउष्ण और सुखदुःख देने वाले हैं अर्थात् शीतउष्ण और सुखदुःख देते हैं।  
-अथवा जिनका स्पर्श किया जाता है वे स्पर्श अर्थात् शब्दादि विषय ( इस
-व्युत्पत्तिके अनुसार यह अर्थ होगा कि ) मात्रा और स्पर्श यानी श्रोत्रादि
-इन्द्रियाँ और शब्दादि विषय ( ये सब ) शीतउष्ण और सुखदुःख देनेवाले हैं।  
-शीत कभी सुखरूप होता है कभी दुःखरूप इसी तरह उष्ण भी अनिश्चितरूप है परंतु
-सुख और दुःख निश्चितरूप हैं क्योंकि उनमें व्यभिचार ( फेरफार ) नहीं होता।
-इसलिये सुखदुःखसे अलग शीत और उष्णका ग्रहण किया गया है।  
-जिससे कि वे मात्रास्पर्शादि ( इन्द्रियाँ उनके विषय और उनके संयोग )
-उत्पत्तिविनाशशील हैं इससे अनित्य हैं अतः उन शीतोष्णादिको तू सहन कर
-अर्थात् उनमें हर्ष और विषाद मत कर।
+मात्रा अर्थात् शब्दादि विषयोंको जिनसे जाना जाय ऐसी श्रोत्रादि इन्द्रियाँ और इन्द्रियोंके स्पर्श अर्थात् शब्दादि विषयोंके साथ उनके संयोग वे सब शीतउष्ण और सुखदुःख देने वाले हैं अर्थात् शीतउष्ण और सुखदुःख देते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.14॥ आत्मनः श्रुत्य्-आदि-प्रमिते नित्यत्वे
-तद् उत्पत्ति-विनाश-प्रयुक्त–शोक-मोहाभावे ऽपि प्रकारान्तरेण शोक-मोहौ
-स्याताम् इत्य् आशङ्कामनूद्योत्तरत्वेन श्लोकम् अवतारयति **यद्य् अपीत्यादिना।**
-शीतोष्णयोस् ताभ्यां सुख-दुःखयोश् च  
+॥2.14॥ आत्मनः श्रुत्य्-आदि-प्रमिते नित्यत्वे तद् उत्पत्ति-विनाश-प्रयुक्त–शोक-मोहाभावे ऽपि प्रकारान्तरेण शोक-मोहौ स्याताम् इत्य् आशङ्कामनूद्योत्तरत्वेन श्लोकम् अवतारयति **यद्य् अपीत्यादिना।** शीतोष्णयोस् ताभ्यां सुख-दुःखयोश् च  
   
-प्राप्तिं निमित्तीकृत्य यो मोहादिर् दृश्यते तस्यान्वय-व्यतिरेकाभ्यां
-दृश्यमानत्वम् आश्रित्य लौकिक-विशेषणम्।  
-अशोच्यानित्यत्र यो विद्याधिकारी
-सूचितस् तस्य तितिक्षुः समाहितो भूत्वा इति श्रुतेस्तितिक्षुत्वं
-विशेषणमिहोपदिश्यते।  
-व्याख्येयं पदम् उपादाय करण-व्युत्पत्त्या
-तस्येन्द्रिय-विषयत्वं दर्शयति **मात्रा इत्य्-आदिना।** षष्ठी-समासं दर्शयन्
-भाव-व्युत्पत्त्या स्पर्श-शब्दार्थम् आह **मात्राणाम् इति।**
-तेषामर्थ-क्रियामादर्शयति **ते शीतेति।** संप्रति शब्द-द्वयस्य
-कर्म-व्युत्पत्त्या शब्दादि-विषय-परत्वम् उपेत्य  
-समासान्तरं दर्शयन् विषयाणां
-कार्यं कथयति **अथवेति।** ननु शीतोष्णप्रदत्वे सुख-दुःखप्रदत्वस्य
-सिद्धत्वात्किमिति शीतोष्णयोः सुख-दुःखाभ्यां पृथक् ग्रहणम् इति तत्राह
-**शीतम् इति।** विषयेभ्यस्तु पृथक्-कथनं तद् अन्तर्भूतयोर् एव तयोः
-सुख-दुःखहेत्वोरानुकूल्य-प्रातिकूल्ययोर् उपलक्षणार्थम्।  
-अध्यात्मं हि
-शीतम् उष्णं वा आनुकूल्यं प्रातिकूल्यं वा संपाद्य बाह्या विषयाः सुखादि
-जनयन्ति।  
-ननु विषयेन्द्रिय-संयोगस्यात्मनि सदा
-सत्त्वात् तत्-प्रयुक्तशीतादेर् अपि तथात्वात् तन्-निमित्तौ हर्ष-विषादौ
-तस्मिन्नापन्नावित्याशङ्क्योत्तरार्धं व्याचष्टे **यस्माद् इत्य्-आदिना।**
-अत्र च कौन्तेय भारतेति संबोध-नाभ्याम् उभय-कुल-शुद्धस्यैव
-विद्याधिकारित्वमित्य् एतद् एव द्योत्यते।
+प्राप्तिं निमित्तीकृत्य यो मोहादिर् दृश्यते तस्यान्वय-व्यतिरेकाभ्यां दृश्यमानत्वम् आश्रित्य लौकिक-विशेषणम्। अशोच्यानित्यत्र यो विद्याधिकारी सूचितस् तस्य तितिक्षुः समाहितो भूत्वा इति श्रुतेस्तितिक्षुत्वं विशेषणमिहोपदिश्यते। व्याख्येयं पदम् उपादाय करण-व्युत्पत्त्या तस्येन्द्रिय-विषयत्वं दर्शयति **मात्रा इत्य्-आदिना।**
+
+</details>
+
+</details>
+
+  
+ते **शीतोष्ण-सुख-दुःखदाः** शीतम् उष्णं सुखं दुःखं च प्रयच्छन्तीति।   
+अथवा स्पृश्य्-अन्त इति स्पर्शाः विषयाः शब्दादयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Cold sometimes produces pleasure, and sometimes pain.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा जिनका स्पर्श किया जाता है वे स्पर्श अर्थात् शब्दादि विषय ( इस व्युत्पत्तिके अनुसार यह अर्थ होगा कि ) मात्रा और स्पर्श यानी श्रोत्रादि इन्द्रियाँ और शब्दादि विषय ( ये सब ) शीतउष्ण और सुखदुःख देनेवाले हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+षष्ठी-समासं दर्शयन् भाव-व्युत्पत्त्या स्पर्श-शब्दार्थम् आह **मात्राणाम् इति।** तेषामर्थ-क्रियामादर्शयति **ते शीतेति।** संप्रति शब्द-द्वयस्य कर्म-व्युत्पत्त्या शब्दादि-विषय-परत्वम् उपेत्य  
+समासान्तरं दर्शयन् विषयाणां कार्यं कथयति **अथवेति।** ननु शीतोष्णप्रदत्वे सुख-दुःखप्रदत्वस्य सिद्धत्वात्किमिति शीतोष्णयोः सुख-दुःखाभ्यां पृथक् ग्रहणम् इति तत्राह **शीतम् इति।**
+
+</details>
+
+</details>
+
+  
+मात्राश् च स्पर्शाश् च शीतोष्ण-सुख-दुःखदाः।   
+शीतं कदाचित् सुखं कदाचित् दुःखम्।   
+तथा उष्णम् अपि अनियतस्वरूपम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly the nature of heat, too, is unpredictable. On the other hand, happiness and sorrow have definite natures since they do not change.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+शीत कभी सुखरूप होता है कभी दुःखरूप इसी तरह उष्ण भी अनिश्चितरूप है परंतु सुख और दुःख निश्चितरूप हैं क्योंकि उनमें व्यभिचार ( फेरफार ) नहीं होता।
+
+</details>
+
+</details>
+
+  
+सुख-दुःखे पुनः नियत-रूपे यतो न व्यभिचरतः।   
+अतः ताभ्यां पृथक् शीतोष्णयोः ग्रहणम्।   
+यस्मात् ते मात्रास्पर्शादयः **आगमापायिनः**  
+आगमापाय-शीलाः तस्मात् **अनित्याः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence they are mentioned separately from cold and heat. Since they, the organs, the contacts, etc., agamapayinah, have a beginning and an end, are by nature subject to origination and destruction; therefore, they are anityah, transient.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये सुखदुःखसे अलग शीत और उष्णका ग्रहण किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विषयेभ्यस्तु पृथक्-कथनं तद् अन्तर्भूतयोर् एव तयोः सुख-दुःखहेत्वोरानुकूल्य-प्रातिकूल्ययोर् उपलक्षणार्थम्।
+
+</details>
+
+</details>
+
+  
+अतः **तान्** शीतोष्णादीन् तितिक्षस्व प्रसहस्व।   
+तेषु हर्षं विषादं वा मा कार्षीः इत्य् अर्थः॥   
+शीतोष्णादीन् सहतः किं स्याद् इति श्रृणु
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, titiksasva, bear; tan, them cold, heart, etc., i.e. do not be happy or sorry with regard to them.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिससे कि वे मात्रास्पर्शादि ( इन्द्रियाँ उनके विषय और उनके संयोग ) उत्पत्तिविनाशशील हैं इससे अनित्य हैं अतः उन शीतोष्णादिको तू सहन कर अर्थात् उनमें हर्ष और विषाद मत कर।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अध्यात्मं हि शीतम् उष्णं वा आनुकूल्यं प्रातिकूल्यं वा संपाद्य बाह्या विषयाः सुखादि जनयन्ति। ननु विषयेन्द्रिय-संयोगस्यात्मनि सदा सत्त्वात् तत्-प्रयुक्तशीतादेर् अपि तथात्वात् तन्-निमित्तौ हर्ष-विषादौ तस्मिन्नापन्नावित्याशङ्क्योत्तरार्धं व्याचष्टे **यस्माद् इत्य्-आदिना।** अत्र च कौन्तेय भारतेति संबोध-नाभ्याम् उभय-कुल-शुद्धस्यैव विद्याधिकारित्वमित्य् एतद् एव द्योत्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -382,5 +412,4 @@ The sense-contacts it is, O son of Kuntî, which cause heat and cold, pleasure a
 स्वप्ने भासमाना हस्त्यादय इव वा केवलं प्रातिभासिकाः क्षणिकाः।  
 पश्य च त्वम् एव पार्थ एवम् एतेष्व् अनित्येषु विषयेष्वासक्तिं मा कुरु।  
 आसक्तिश् च परिणामे भ्रान्त्युपादिकेत्यतः सर्वथा विषय-सङ्गं परित्यज॥१४॥
-</details>
 </details>

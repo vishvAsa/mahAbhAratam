@@ -6,78 +6,98 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 
 ॥14.25॥ --,**मानापमानयोः तुल्यः** समः निर्विकारः **तुल्यः  
 मित्रारि-पक्षयोः;** यद्यपि उदासीना भवन्ति केचित् स्वाभिप्रायेण;  
-तथापि पराभिप्रायेण मित्रारि-पक्षयोर् इव भवन्ति इति तुल्यो मित्रारि-पक्षयोः इत्य् आह।  
-**सर्वारम्भ-परित्यागी;** दृष्टादृष्टार्थानि कर्माणि आरभ्यन्ते  
-इति आरम्भाः; सर्वान् आरम्भान् परित्यक्तुं शीलम् अस्य इति सर्वारम्भ-परित्यागी;  
-देह-धारण-मात्र-निमित्त-व्यतिरेकेण  
-सर्व-कर्म-परित्यागी इत्य् अर्थः।  
-**गुणातीतः सः उच्यते**॥  
-उदासीन् अवत् (गीता 14।23) इत्यादि गुणातीतः स उच्यते (गीता 14।25) इत्य् एतद् अन्तम् उक्तं यावत् यत्न-साध्यं तावत् संन्यासिनः अनुष्ठेयं गुणातीतत्व-साधनं मुमुक्षोः स्थिरीभूतं तु स्व-संवेद्यं सत् गुणातीतस्य यतेः लक्षणं भवति इति।  
-अधुना कथं च त्रीन्गुणान् अतिवर्तते  
-इत्य् अस्य प्रश्नस्य प्रतिवचनम् आह --,
-</details>
+तथापि पराभिप्रायेण मित्रारि-पक्षयोर् इव भवन्ति इति तुल्यो मित्रारि-पक्षयोः इत्य् आह।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.25॥ --,**मानापमानयोः तुल्यः** समः निर्विकारः **तुल्यः मित्रारिपक्षयोः;** यद्यपि उदासीना भवन्ति केचित् स्वाभिप्रायेण; तथापि पराभिप्रायेण मित्रारिपक्षयोरिव भवन्ति इति तुल्यो मित्रारिपक्षयोः इत्याह। **सर्वारम्भपरित्यागी;** दृष्टादृष्टार्थानि कर्माणि आरभ्यन्ते इति आरम्भाः; सर्वान् आरम्भान् परित्यक्तुं शीलम् अस्य इति सर्वारम्भपरित्यागी; देहधारणमात्रनिमित्तव्यतिरेकेण सर्वकर्मपरित्यागी इत्यर्थः। **गुणातीतः सः उच्यते**॥ उदासीनवत् (गीता 14।23) इत्यादि गुणातीतः स उच्यते (गीता 14।25) इत्येतदन्तम् उक्तं यावत् यत्नसाध्यं तावत् संन्यासिनः अनुष्ठेयं गुणातीतत्वसाधनं मुमुक्षोः स्थिरीभूतं तु स्वसंवेद्यं सत् गुणातीतस्य यतेः लक्षणं भवति इति। अधुना कथं च त्रीन्गुणानतिवर्तते इत्यस्य प्रश्नस्य प्रतिवचनम् आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.25 Further, tulyah, he who is the same, unperturbed; mana-apamanayoh,
-under honour and dishonour; tulyah, who is eally disposed;
-mitra-ari-paksayoh, both towards the side of the friend and of the
-foe-although from their own standpoint some may be unattached, still, in
-others' view they may appear to be siding either with friends or foes;
-hence it is said, 'eally disposed both towards the side of the friend
-and of the foe'; sarva-arambha-parityagi, who has renounced all
-enterprise (-those which are undertaken are arambhah, actions intended
-for seen or unseen results-), i.e. who is apt to give up all
-undertakings, who has given up all actions other than those needed
-merely for the maintenance of the body; sah, he; ucyate, is said to
-have; gunatitah, gone beyond the alities. The disciplines leading to the
-state of transcendence of the alities, which have been stated (in the
-verses) beginning from 'he who, sitting like one indifferent,' and
-ending with 'he is said to have gone beyond the alities,' have to be
-practised by a monk, a seeker of Liberation, so long as they are to be
-achieved through effort. But when they become firmly ingrained, they
-become the indications, perceivable to himself, of a monk who has
-transcended the alities. Now the Lord gives the reply to the estion,
-'And how does he transcend the alties;'
+14.25 Further, tulyah, he who is the same, unperturbed; mana-apamanayoh, under honour and dishonour; tulyah, who is eally disposed; mitra-ari-paksayoh, both towards the side of the friend and of the foe-although from their own standpoint some may be unattached, still, in others' view they may appear to be siding either with friends or foes; hence it is said, 'eally disposed both towards the side of the friend and of the foe'; sarva-arambha-parityagi, who has renounced all enterprise (-those which are undertaken are arambhah, actions intended for seen or unseen results-), i.e. who is apt to give up all undertakings, who has given up all actions other than those needed merely for the maintenance of the body; sah, he; ucyate, is said to have; gunatitah, gone beyond the alities.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.25॥ तथा --, जो मान और अपमानमें समान अर्थात् निर्विकार रहता है तथा
-मित्र और शत्रुपक्षके लिये तुल्य है। यद्यपि कोईकोई पुरुष अपने विचारसे तो
-उदासीन होते हैं; परंतु दूसरोंकी समझसे वे मित्र या शत्रुपक्षवालेसे ही
-होते हैं इसलिये कहते हैं कि जो मित्र और शत्रुपक्षके लिये तुल्य है। तथा
-जो सारे आरम्भोंका त्याग करनेवाला है। दृष्ट और अदृष्ट फलके लिये जानेवाले
-कर्मोंका नाम आरम्भ है; ऐसे समस्त आरम्भोंका त्याग करनेका जिसका स्वभाव है
-वह सर्वारम्भपरित्यागी है अर्थात् जो केवल शरीरधारणके लिये आवश्यक कर्मोंके
-सिवा सारे कर्मोंका त्याग कर देनेवाला है; वह पुरुष गुणातीत कहलाता है।
-उदासीनवत् यहाँसे लेकर गुणातीतः स उच्यते यहाँतक जो भाव बतलाये गये हैं; वे
-सब जबतक प्रयत्नसे सम्पादन करनेयोग्य रहते हैं; तबतक तो मुमुक्षु --
-संन्यासीके लिये अनुष्ठान करनेयोग्य गुणातीतत्वप्राप्तिके साधन हैं और जब
-वे स्थिर हो जाते हैं; तो गुणातीत संन्यासीके स्वसंवेद्य लक्षण बन जाते
-हैं।
+॥14.25॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.25॥ इतश् च गुणातीतः शक्यो ज्ञातुम् इत्य् आह -- **किञ्चेति।** मानः
-सत्-कारस् तिरस्कारो ऽपमानः।  
-पर-दृष्ट्या यौ सखिशत्रू तयोः पक्षयोर् निर्विशेषो
-न कस्यचित् पक्षे तिष्ठतीत्याह -- **तुल्य इति।** विदुषो
-मित्रादि-बुद्ध्यभावात्तुल्यो मित्रारिपक्षयोर् इत्ययुक्तमित्याशङ्क्याह --
-**यद्य् अपीति।** सर्व-कर्म-त्यागे देह-धारणम् अपि निमित्ताभावान्न
-स्यादित्याशङ्क्याह -- **देहेति।** उक्त-विशेषणो गुणातीतो ज्ञातव्य इत्य् आह
--- **गुणेति।** यद् उक्तम् उपेक्षकत्वादि तद् विद्योदयात् पूर्वं यत्न-साध्यं
-विद्याधिकारिणा ज्ञान-साधनत्वेनानुष्ठेयमुत्पन्नायां तु विद्यायां
-जीवन्मुक्तस्योक्त-धर्म-जातं स्थिरीभूतं स्वानुभव-सिद्ध-लक्षणत्वेन
-तिष्ठतीत्युक्ते धर्म-जाते विभागं दर्शयति -- **उदासीनवद् इत्य्-आदिना।**
+॥14.25॥ इतश् च गुणातीतः शक्यो ज्ञातुम् इत्य् आह -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+**सर्वारम्भ-परित्यागी;** दृष्टादृष्टार्थानि कर्माणि आरभ्यन्ते  
+इति आरम्भाः; सर्वान् आरम्भान् परित्यक्तुं शीलम् अस्य इति सर्वारम्भ-परित्यागी;  
+देह-धारण-मात्र-निमित्त-व्यतिरेकेण  
+सर्व-कर्म-परित्यागी इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The disciplines leading to the state of transcendence of the alities, which have been stated (in the verses) beginning from 'he who, sitting like one indifferent,' and ending with 'he is said to have gone beyond the alities,' have to be practised by a monk, a seeker of Liberation, so long as they are to be achieved through effort.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, जो मान और अपमानमें समान अर्थात् निर्विकार रहता है तथा मित्र और शत्रुपक्षके लिये तुल्य है। यद्यपि कोईकोई पुरुष अपने विचारसे तो उदासीन होते हैं; परंतु दूसरोंकी समझसे वे मित्र या शत्रुपक्षवालेसे ही होते हैं इसलिये कहते हैं कि जो मित्र और शत्रुपक्षके लिये तुल्य है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मानः सत्-कारस् तिरस्कारो ऽपमानः। पर-दृष्ट्या यौ सखिशत्रू तयोः पक्षयोर् निर्विशेषो न कस्यचित् पक्षे तिष्ठतीत्याह -- **तुल्य इति।** विदुषो मित्रादि-बुद्ध्यभावात्तुल्यो मित्रारिपक्षयोर् इत्ययुक्तमित्याशङ्क्याह -- **यद्य् अपीति।** सर्व-कर्म-त्यागे देह-धारणम् अपि निमित्ताभावान्न स्यादित्याशङ्क्याह -- **देहेति।**
+
+</details>
+
+</details>
+
+  
+**गुणातीतः सः उच्यते**॥   
+उदासीन् अवत् (गीता 14।23) इत्यादि गुणातीतः स उच्यते (गीता 14।25) इत्य् एतद् अन्तम् उक्तं यावत् यत्न-साध्यं तावत् संन्यासिनः अनुष्ठेयं गुणातीतत्व-साधनं मुमुक्षोः स्थिरीभूतं तु स्व-संवेद्यं सत् गुणातीतस्य यतेः लक्षणं भवति इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But when they become firmly ingrained, they become the indications, perceivable to himself, of a monk who has transcended the alities.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो सारे आरम्भोंका त्याग करनेवाला है। दृष्ट और अदृष्ट फलके लिये जानेवाले कर्मोंका नाम आरम्भ है; ऐसे समस्त आरम्भोंका त्याग करनेका जिसका स्वभाव है वह सर्वारम्भपरित्यागी है अर्थात् जो केवल शरीरधारणके लिये आवश्यक कर्मोंके सिवा सारे कर्मोंका त्याग कर देनेवाला है; वह पुरुष गुणातीत कहलाता है। उदासीनवत् यहाँसे लेकर गुणातीतः स उच्यते यहाँतक जो भाव बतलाये गये हैं; वे सब जबतक प्रयत्नसे सम्पादन करनेयोग्य रहते हैं; तबतक तो मुमुक्षु -- संन्यासीके लिये अनुष्ठान करनेयोग्य गुणातीतत्वप्राप्तिके साधन हैं और जब वे स्थिर हो जाते हैं; तो गुणातीत संन्यासीके स्वसंवेद्य लक्षण बन जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्त-विशेषणो गुणातीतो ज्ञातव्य इत्य् आह -- **गुणेति।** यद् उक्तम् उपेक्षकत्वादि तद् विद्योदयात् पूर्वं यत्न-साध्यं विद्याधिकारिणा ज्ञान-साधनत्वेनानुष्ठेयमुत्पन्नायां तु विद्यायां जीवन्मुक्तस्योक्त-धर्म-जातं स्थिरीभूतं स्वानुभव-सिद्ध-लक्षणत्वेन तिष्ठतीत्युक्ते धर्म-जाते विभागं दर्शयति -- **उदासीनवद् इत्य्-आदिना।**
+
+</details>
+
+</details>
+
+  
+अधुना कथं च त्रीन्गुणान् अतिवर्तते  
+इत्य् अस्य प्रश्नस्य प्रतिवचनम् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now the Lord gives the reply to the estion, 'And how does he transcend the alties;'
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -199,5 +219,4 @@ The same in honour and disgrace, the same towards friends and enemies, abandonin
 ‘उदासीनवत्’ इत्यादि ‘गुणातीतः स उच्यते’  
 इत्य्-अन्तं गुणातीत-लक्षणमुक्त्त्वेदानीं त्रीन् गुणान् कथमतिवर्तत  
 इति तृतीयप्रश्नस्योत्तरमाचष्टे—
-</details>
 </details>

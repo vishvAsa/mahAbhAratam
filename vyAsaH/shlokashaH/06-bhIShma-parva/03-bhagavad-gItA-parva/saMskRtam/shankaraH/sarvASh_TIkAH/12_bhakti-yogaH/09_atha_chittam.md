@@ -4,7 +4,7 @@ title = "09 अथ चित्तम्"
 
 <details><summary>शङ्करः</summary>
 
-॥12.9॥ --,**अथ** एवं यथा अवोचं तथा **मयि चित्तं समाधातुं** स्थापयितुं **स्थिरम्** अचलं **न शक्नोषि** चेत्; 
+॥12.9॥ --,**अथ** एवं यथा अवोचं तथा **मयि चित्तं समाधातुं** स्थापयितुं **स्थिरम्** अचलं **न शक्नोषि** चेत्;
 
 **ततः** पश्चात् **अभ्यास-योगेन;** चित्तस्य  
 एकस्मिन् आलम्बने सर्वतः समाहृत्य पुनः पुनः स्थापनम् अभ्यासः;  
@@ -12,47 +12,29 @@ title = "09 अथ चित्तम्"
 तेन अभ्यास-योगेन **मां** विश्वरूपम् **इच्छ** प्रार्थयस्व  
 **आप्तुं** प्राप्तुं  
 हे **धनं-जय**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.9॥ --,**अथ** एवं यथा अवोचं तथा **मयि चित्तं समाधातुं** स्थापयितुं **स्थिरम्** अचलं **न शक्नोषि** चेत्; 
-
-**ततः** पश्चात् **अभ्यासयोगेन;** चित्तस्य एकस्मिन् आलम्बने सर्वतः समाहृत्य पुनः पुनः स्थापनम् अभ्यासः;  
-तत्पूर्वको योगः समाधान-लक्षणः,  
-तेन अभ्यासयोगेन **मां** विश्वरूपम् **इच्छ** प्रार्थयस्व  
-**आप्तुं** प्राप्तुं  
-हे **धनंजय**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.9 Atha, if, however; na saknosi, you are unable; samadhatum, to
-establish, in this way as I have described; cittam, the mind; sthiram,
-steadily, unwaveringly; mayi, on Me; tatah, then; O Dhananjaya, iccha,
-seek, pray; aptum, to attain; mam, Me, as the Cosmic person;
-abhyasa-yogena, through the Yoga of Practice. Practice consists in
-repeatedly fixing the mind on a single object by withdrawing it from
-everything else. The yoga following from this, and consisting in
-concentration of the mind, is abhyasa-yoga.
+12.9 Atha, if, however; na saknosi, you are unable; samadhatum, to establish, in this way as I have described; cittam, the mind; sthiram, steadily, unwaveringly; mayi, on Me; tatah, then; O Dhananjaya, iccha, seek, pray; aptum, to attain; mam, Me, as the Cosmic person; abhyasa-yogena, through the Yoga of Practice. Practice consists in repeatedly fixing the mind on a single object by withdrawing it from everything else. The yoga following from this, and consisting in concentration of the mind, is abhyasa-yoga.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.9॥ यदि इस प्रकार यानी जैसे मैंने बतलाया है उस प्रकार तू मुझमें
-चित्तको अचल स्थापित नहीं कर सकता; तो फिर हे धनंजय तू अभ्यासयोगके द्वारा
--- चित्तको सब ओरसे खींचकर बारंबार एक अवलम्बनमें लगानेका नाम अभ्यास है
-उससे युक्त जो समाधानरूप योग है; ऐसे अभ्यासयोगके द्वारा -- मुझ --
-विश्वरूप परमेश्वरको प्राप्त करनेकी इच्छा कर।
+॥12.9॥ यदि इस प्रकार यानी जैसे मैंने बतलाया है उस प्रकार तू मुझमें चित्तको अचल स्थापित नहीं कर सकता; तो फिर हे धनंजय तू अभ्यासयोगके द्वारा -- चित्तको सब ओरसे खींचकर बारंबार एक अवलम्बनमें लगानेका नाम अभ्यास है उससे युक्त जो समाधानरूप योग है; ऐसे अभ्यासयोगके द्वारा -- मुझ -- विश्वरूप परमेश्वरको प्राप्त करनेकी इच्छा कर।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.9॥ मत-प्रदर्शन-पूर्वकं भगवत्-प्राप्ताव् उपायान्तरम् आह -- **अथेत्यादिना।**
-एकम् आलम्बनं स्थूलं प्रतिमादि समाधानं ततो ऽभ्यन्तरे विश्वरूपे
-चित्तैकाग्र्यम्।
+॥12.9॥ मत-प्रदर्शन-पूर्वकं भगवत्-प्राप्ताव् उपायान्तरम् आह -- **अथेत्यादिना।** एकम् आलम्बनं स्थूलं प्रतिमादि समाधानं ततो ऽभ्यन्तरे विश्वरूपे चित्तैकाग्र्यम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -168,5 +150,4 @@ If thou art unable to fix thy thought steadily on Me, then by yoga of constant p
 यदि तदा ततः पश्चात् स्थूल-प्रतिमाऽऽदौ पौनःपुन्येन मनः प्रत्याहृत्य स्थिरीकरणम् अभ्यासः,  
 स एव योगः, तेनाभ्यास-योगेन विश्वरूप-धरं मामाप्तुम् इच्छ प्रार्थयेत्यर्थः ।  
 तत्राप्यशक्तश् चेत् मदर्थं कर्म कुर्वित्याह—
-</details>
 </details>

@@ -5,75 +5,124 @@ title = "37 कस्माच्च ते"
 <details><summary>शङ्करः</summary>
 
 ॥11.37॥ --,**कस्माच्च** हेतोः ते तुभ्यं **न नमेरन्** नमस्कुर्युः हे **महात्मन्; गरीयसे** गुरुतराय  
-यतः **ब्रह्मणः** हिरण्यगर्भस्य **अपि** आदिकर्ता कारणम् अतः तस्मात् **आदि-कर्त्रे।** कथम् एते न नमस्कुर्युः  
-अतः हर्षादीनां नमस्कारस्य च स्थानं त्वं अर्हः विषयः इत्य् अर्थः।  
-हे **अनन्त देवेश हे जगन्निवास त्वम् अक्षरं तत् परम्;** **यत्** वेदान्तेषु श्रूयते।  
-किं तत् **सद् असत्** इति।  
-सत् विद्यमानम्; असत् च यत्र नास्ति  
-इति बुद्धिः ते उपधान-भूते सद-सती यस्य अक्षरस्य; यद्द्वारेण सदसती इति उपचर्यते।  
-परमार्थतस् तु सद-सतोः परं तत् अक्षरं यत् अक्षरं वेद-विदः वदन्ति।  
-तत् त्वम् एव; न अन्यत् इति अभिप्रायः॥  
-पुनर् अपि स्तौति --,
-</details>
+यतः **ब्रह्मणः** हिरण्यगर्भस्य **अपि** आदिकर्ता कारणम् अतः तस्मात् **आदि-कर्त्रे।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.37॥ --,**कस्माच्च** हेतोः ते तुभ्यं **न नमेरन्** नमस्कुर्युः हे **महात्मन्; गरीयसे** गुरुतराय यतः **ब्रह्मणः** हिरण्यगर्भस्य **अपि** आदिकर्ता कारणम् अतः तस्मात् **आदिकर्त्रे।** कथम् एते न नमस्कुर्युः अतः हर्षादीनां नमस्कारस्य च स्थानं त्वं अर्हः विषयः इत्यर्थः। हे **अनन्त देवेश हे जगन्निवास त्वम् अक्षरं तत् परम्;** **यत्** वेदान्तेषु श्रूयते। किं तत् **सदसत्** इति। सत् विद्यमानम्; असत् च यत्र नास्ति इति बुद्धिः ते उपधानभूते सदसती यस्य अक्षरस्य; यद्द्वारेण सदसती इति उपचर्यते। परमार्थतस्तु सदसतोः परं तत् अक्षरं यत् अक्षरं वेदविदः वदन्ति। तत् त्वमेव; न अन्यत् इति अभिप्रायः॥ पुनरपि स्तौति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.37 Ca, and; since You are the Primal Creator, the Cause, api, even;
-brahmanah, of Brahma, of Hiranyagarbha; therefore, kasmat, why, for what
-reason; should they na nameran, not bow down; te, to You; mahatman, O
-exalted One; gariyase, who are greater (than all)! Hence, why should
-these not bow down adi-karte, to the first Creator; Therefore You are
-fit for, i.e. the fit object of, delight etc. and salutation as well.
-Ananta, O infinite One; devesa, supreme God; jagannivasa, Abode of the
-Universe; tvam, You; are the aksaram, Immutable; tat param yat, that
-which is Transcendental, which is heard of in the Upanisads;-what is
-that;-sad-asat, being and nonbeing. Being is that which exists, and
-non-being is that with regard to which the idea of nonexistence arises.
-(You are) that Immutable of which these two-being and non-being-become
-the limiting adjuncts; which (Immutable), as a result, is metaphorically
-referred to as being and non-being. But in reality that Immutable is
-transcendental to being and non-being. 'That Immutable which the knowers
-of the Vedas declare' (8.11; cf. Ka. 1.2.15)-that is You Yourself,
-nothing else. This is the idea. He praises again:
+11.37 Ca, and; since You are the Primal Creator, the Cause, api, even; brahmanah, of Brahma, of Hiranyagarbha; therefore, kasmat, why, for what reason; should they na nameran, not bow down; te, to You; mahatman, O exalted One; gariyase, who are greater (than all)! Hence, why should these not bow down adi-karte, to the first Creator; Therefore You are fit for, i.e. the fit object of, delight etc. and salutation as well.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.37॥ भगवान् हर्षादि भावोंके योग्य स्थान किस प्रकार हैं इसमें कारण
-दिखाते हैं --, हे महात्मन् आप जो अतिशय गुरुतर हैं अर्थात् सबसे बड़े हैं;
-उनको ये सब किसलिये नमस्कार न करें क्योंकि आप हिरण्यगर्भके भी आदिकर्ता --
-कारण हैं; अतः आप आदिकर्ताको कैसे नमस्कार न करें। अभिप्राय यह कि
-उपर्युक्त कारणसे आप हर्षादिके और नमस्कारके योग्य पात्र हैं। हे अनन्त हे
-देवेश हे जगन्निवास वह परम अक्षर ( ब्रह्म ) आप ही हैं; जो वेदान्तोंमें
-सुना जाता है। वह क्या है सत् और असत् -- जो विद्यमान है वह सत् और जिसमें
-नहीं है ऐसी बुद्धि होती है वह असत् है। वे दोनों सत् और असत् जिस अक्षरकी
-उपाधि हैं; जिनके कारण वह ब्रह्म उपचारसे सत् और असत् कहा जाता है परंतु
-वास्तवमें जो सत् और असत् दोनोंसे परे है; जिसको वेदवेत्ता लोग अक्षर कहते
-हैं वह ब्रह्म भी आप ही हैं। अभिप्राय यह कि आपसे अतिरिक्त दूसरा कोई नहीं
-है।  
-  
-,
+॥11.37॥ भगवान् हर्षादि भावोंके योग्य स्थान किस प्रकार हैं इसमें कारण दिखाते हैं --, हे महात्मन् आप जो अतिशय गुरुतर हैं अर्थात् सबसे बड़े हैं; उनको ये सब किसलिये नमस्कार न करें क्योंकि आप हिरण्यगर्भके भी आदिकर्ता -- कारण हैं; अतः आप आदिकर्ताको कैसे नमस्कार न करें।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.37॥ उक्तेऽर्थे हेत्वर्थत्वेनोत्तरश्लोकमवतारयति -- **भगवत इति।**
-महात्मत्वमक्षुद्रचेतस्त्वम्। गुरुतरत्वान्नमस्कारादियोग्यत्वमाह --
-**गुरुतरायेति।** तत्रैव हेत्वन्तरमाह -- **यत इति।** महात्मत्वादिहेतूनां
-मुक्तानां फलमाह -- **अत इति।** तत्रैव हेत्वन्तराणि सूचयति -- **हे
-अनन्तेति।** अनवच्छिन्नत्वं सर्वदेवनियन्तृत्वं सर्वजगदाश्रयत्वं च तव
-नमस्कारादियोग्यत्वे कारणमित्यर्थः। तत्रैव हेत्वन्तरमाह -- **त्वमिति।**
-तत्र मानमाह -- **यदिति।** कथमेकस्यैव सदसद्रूपत्वं तत्राह -- **ते इति।**
-कथं सतोऽसतश्चाक्षरं प्रत्युपाधित्वं तदाह -- **यद्द्वारेणेति।** तत्परं
-यदित्येतद्व्याचष्टे -- **परमार्थतस्त्विति।** अनन्तत्वादिना भगवतो
-नमस्कारादियोग्यत्वमुक्तम्।
+॥11.37॥
+
+</details>
+
+</details>
+
+कथम् एते न नमस्कुर्युः  
+अतः हर्षादीनां नमस्कारस्य च स्थानं त्वं अर्हः विषयः इत्य् अर्थः।   
+हे **अनन्त देवेश हे जगन्निवास त्वम् अक्षरं तत् परम्;** **यत्** वेदान्तेषु श्रूयते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Ananta, O infinite One; devesa, supreme God; jagannivasa, Abode of the Universe; tvam, You; are the aksaram, Immutable; tat param yat, that which is Transcendental, which is heard of in the Upanisads;-what is that;-sad-asat, being and nonbeing.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि उपर्युक्त कारणसे आप हर्षादिके और नमस्कारके योग्य पात्र हैं। हे अनन्त हे देवेश हे जगन्निवास वह परम अक्षर ( ब्रह्म ) आप ही हैं; जो वेदान्तोंमें सुना जाता है।
+
+</details>
+
+</details>
+
+  
+किं तत् **सद् असत्** इति।   
+सत् विद्यमानम्; असत् च यत्र नास्ति  
+इति बुद्धिः ते उपधान-भूते सद-सती यस्य अक्षरस्य; यद्द्वारेण सदसती इति उपचर्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Being is that which exists, and non-being is that with regard to which the idea of nonexistence arises. (You are) that Immutable of which these two-being and non-being-become the limiting adjuncts; which (Immutable), as a result, is metaphorically referred to as being and non-being.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह क्या है सत् और असत् -- जो विद्यमान है वह सत् और जिसमें नहीं है ऐसी बुद्धि होती है वह असत् है। वे दोनों सत् और असत् जिस अक्षरकी उपाधि हैं; जिनके कारण वह ब्रह्म उपचारसे सत् और असत् कहा जाता है परंतु वास्तवमें जो सत् और असत् दोनोंसे परे है; जिसको वेदवेत्ता लोग अक्षर कहते हैं वह ब्रह्म भी आप ही हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तेऽर्थे हेत्वर्थत्वेनोत्तरश्लोकमवतारयति -- **भगवत इति।** महात्मत्वमक्षुद्रचेतस्त्वम्। गुरुतरत्वान्नमस्कारादियोग्यत्वमाह -- **गुरुतरायेति।** तत्रैव हेत्वन्तरमाह -- **यत इति।** महात्मत्वादिहेतूनां मुक्तानां फलमाह -- **अत इति।** तत्रैव हेत्वन्तराणि सूचयति -- **हे अनन्तेति।** अनवच्छिन्नत्वं सर्वदेवनियन्तृत्वं सर्वजगदाश्रयत्वं च तव नमस्कारादियोग्यत्वे कारणमित्यर्थः। तत्रैव हेत्वन्तरमाह -- **त्वमिति।** तत्र मानमाह -- **यदिति।** कथमेकस्यैव सदसद्रूपत्वं तत्राह -- **ते इति।**
+
+</details>
+
+</details>
+
+  
+परमार्थतस् तु सद-सतोः परं तत् अक्षरं यत् अक्षरं वेद-विदः वदन्ति।   
+तत् त्वम् एव; न अन्यत् इति अभिप्रायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But in reality that Immutable is transcendental to being and non-being. 'That Immutable which the knowers of the Vedas declare' (8.11; cf. Ka. 1.2.15)-that is You Yourself, nothing else. This is the idea.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं सतोऽसतश्चाक्षरं प्रत्युपाधित्वं तदाह -- **यद्द्वारेणेति।**
+
+</details>
+
+</details>
+
+  
+पुनर् अपि स्तौति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+He praises again:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि आपसे अतिरिक्त दूसरा कोई नहीं है।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्परं यदित्येतद्व्याचष्टे -- **परमार्थतस्त्विति।** अनन्तत्वादिना भगवतो नमस्कारादियोग्यत्वमुक्तम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -267,5 +316,4 @@ And how should they not, O Mighty Being, bow to Thee, Greater (than all else), t
 ऽअन्यदेव तद् विदितादथो अविदितादधिऽ इति श्रुतेः ।  
 महाऽऽत्मत्वादिभिर्नवभिर् हेतुभिः सर्व-नमस्-कार्यताम् उक्त्वा  
 संप्रति जगत्-स्रष्टृत्वादि-कर्तृत्वेनापि तद् एव द्रढयति-
-</details>
 </details>

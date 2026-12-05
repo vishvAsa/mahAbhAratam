@@ -4,102 +4,81 @@ title = "51 कर्मजम् बुद्धियुक्ता"
 
 <details><summary>शङ्करः</summary>
 
-॥2.51॥  
-**कर्म-जं** फलं त्यक्त्वा इति व्यवहितेन संबन्धः।  
+॥2.51॥   
+**कर्म-जं** फलं त्यक्त्वा इति व्यवहितेन संबन्धः।   
 इष्टानिष्ट-देह-प्राप्तिः कर्म-जं फलं कर्मभ्यो जातं **बुद्धि-युक्ताः** समत्व-बुद्धि-युक्ताः सन्तः **हि** यस्मात् **फलं त्यक्त्वा** परित्यज्य **  
 मनीषिणः** ज्ञानिनो भूत्वा **जन्म-बन्ध-विनिर्मुक्ताः** जन्मैव बन्धः जन्म-बन्धः  
-तेन विनिर्मुक्ताः जीवन्त एव जन्म-बन्धात् विनिर्मुक्ताः सन्तः **पदं** परमं विष्णोः मोक्षाख्यं **गच्छन्ति** **अनामयं** सर्वोपद्रवरहितमित्य् अर्थः।  
-अथवा बुद्धि-योगाद् धनञ्जय इत्य् आरभ्य  
-परमार्थ-दर्शन-लक्षणैव  
-  
-सर्वतः-संप्लुतोदक-स्थानीया कर्मयोग-जसत्त्व-शुद्धि-जनिता  
-बुद्धिर् दर्शिता साक्षात् सुकृत–दुष्कृत-प्रहाणादि-हेतुत्व-श्रवणात्॥  
-योगानुष्ठान-जनित–सत्त्व-शुद्ध-जा बुद्धिः कदा प्राप्स्यते इत्युच्यते
-</details>
+तेन विनिर्मुक्ताः जीवन्त एव जन्म-बन्धात् विनिर्मुक्ताः सन्तः **पदं** परमं विष्णोः मोक्षाख्यं **गच्छन्ति** **अनामयं** सर्वोपद्रवरहितमित्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.51॥  
-**कर्मजं** फलं त्यक्त्वा इति व्यवहितेन संबन्धः। इष्टानिष्टदेहप्राप्तिः कर्मजं फलं कर्मभ्यो जातं **बुद्धियुक्ताः** समत्वबुद्धियुक्ताः सन्तः **हि** यस्मात् **फलं त्यक्त्वा** परित्यज्य **मनीषिणः** ज्ञानिनो भूत्वा **जन्मबन्धविनिर्मुक्ताः** जन्मैव बन्धः जन्मबन्धः तेन विनिर्मुक्ताः जीवन्त एव जन्मबन्धात् विनिर्मुक्ताः सन्तः **पदं** परमं विष्णोः मोक्षाख्यं **गच्छन्ति** **अनामयं** सर्वोपद्रवरहितमित्यर्थः। अथवा बुद्धियोगाद्धनञ्जय इत्यारभ्य परमार्थदर्शनलक्षणैव  
-  
-सर्वतःसंप्लुतोदकस्थानीया कर्मयोगजसत्त्वशुद्धिजनिता बुद्धिर्दर्शिता साक्षात्सुकृतदुष्कृतप्रहाणादिहेतुत्वश्रवणात्॥  
-योगानुष्ठानजनितसत्त्वशुद्धजा बुद्धिः कदा प्राप्स्यते इत्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.51 The words 'phalam tyaktva, by giving up the fruits' are connected
-with the remote word 'karmajam, produced by actions'. Hi, because;
-\[Because, when actions are performed with an attitude of eanimity, it
-leads to becoming freed from sin etc. Therefore, by stages, it becomes
-the cause of Liberation as well.\] buddhi-yuktah, those who are devoted
-to wisdom, who are imbued with the wisdom of eanimity; (they) becoming
-manisinah, men of Enlightenment; tyaktva, by giving up; phalam, the
-fruit, the acisition of desirable and undesriable bodies; \[Desirable:
-the bodies of gods and others; undesirable: the bodies of animals etc.\]
-karmajam, produced by actions; gacchanti, reach; padam, the state, the
-supreme state of Visnu, called Liberation; anamayam, beyond evils, i.e.
-beyond all evils; by having become janma-bandha-vinirmuktah, freed from
-the bondage of birth birth (janma) itself is a bondage (bandha);
-becoming freed from that , even while living. Or: Since it (buddhi) has
-been mentioned as the direct cause of the elimination of righteousness
-and unrighteousness, and so on, therefore what has been presented (in
-the three verses) beginning with, 'O Dhananjaya,৷৷.to the yoga of
-wisdom' (49), is enlightenment itself, which consists in the realization
-of the supreme Goal, which is comparable to a flood all around, and
-which arises from the purification of the mind as a result of
-Karma-yoga. \[In the first portion of the Commentary buddhi has been
-taken to mean samattva buddhi (wisdom of eanimity); the alternative
-meaning of buddhi has been taken as 'enlightenment'. So, action is to be
-performed by taking the help of the 'wisdom about the supreme Reality'
-which has been chosen as one's Goal.\]
+2.51 The words 'phalam tyaktva, by giving up the fruits' are connected with the remote word 'karmajam, produced by actions'. Hi, because; \[Because, when actions are performed with an attitude of eanimity, it leads to becoming freed from sin etc. Therefore, by stages, it becomes the cause of Liberation as well.\] buddhi-yuktah, those who are devoted to wisdom, who are imbued with the wisdom of eanimity; (they) becoming manisinah, men of Enlightenment; tyaktva, by giving up; phalam, the fruit, the acisition of desirable and undesriable bodies; \[Desirable: the bodies of gods and others; undesirable: the bodies of animals etc.\] karmajam, produced by actions; gacchanti, reach; padam, the state, the supreme state of Visnu, called Liberation; anamayam, beyond evils, i.e. beyond all evils; by having become janma-bandha-vinirmuktah, freed from the bondage of birth birth (janma) itself is a bondage (bandha); becoming freed from that , even while living.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.51॥ क्योंकि  
   
-कर्मजम् इस पदका फलं त्यक्त्वा इस अगले पदसे सम्बन्ध है।  
-कर्मोंसे उत्पन्न होनेवाली जो इष्टानिष्टदेहप्राप्ति है वही कर्मज फल
-कहलाता है समत्वबुद्धियुक्त पुरुष उस कर्मफलको छोड़कर मनीषी अर्थात् ज्ञानी
-होकर जीवित अवस्थामें ही जन्मबन्धनसे निर्मुक्त होकर अर्थात् जन्म नामके
-बन्धनसे छूटकर विष्णुके मोक्ष नामक अनामय सर्वोपद्रवरहित परमपदको पा लेते
-हैं।  
-अथवा ( यों समझो कि ) बुद्धियोगाद्धनंजय इस श्लोकसे लेकर ( यहाँतक बुद्धि
-शब्दसे ) कर्मयोगजनित सत्त्वशुद्धिसे उत्पन्न हुई जो
-सर्वतःसंप्लुतोदकस्थानीय परमार्थज्ञानरूपा बुद्धि है वही दिखलायी गयी है
-क्योंकि ( यहाँ ) यह बुद्धि पुण्यपापके नाशमें साक्षात् हेतुरूपसे वर्णित
-है।
+कर्मजम् इस पदका फलं त्यक्त्वा इस अगले पदसे सम्बन्ध है। कर्मोंसे उत्पन्न होनेवाली जो इष्टानिष्टदेहप्राप्ति है वही कर्मज फल कहलाता है समत्वबुद्धियुक्त पुरुष उस कर्मफलको छोड़कर मनीषी अर्थात् ज्ञानी होकर जीवित अवस्थामें ही जन्मबन्धनसे निर्मुक्त होकर अर्थात् जन्म नामके बन्धनसे छूटकर विष्णुके मोक्ष नामक अनामय सर्वोपद्रवरहित परमपदको पा लेते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.51॥ समत्व-बुद्धि-युक्तस्य सुकृत-दुष्कृत तत्-फल-परित्यागे ऽपि कथं मोक्षः
-स्याद् इत्य् आशङ्क्याह **यस्माद् इति।** समत्व-बुद्ध्या
-यस्मात् कर्मानुष्ठीयमानं दुरितादि त्याजयति तस्मात् परम्परयासौ
-मुक्ति-हेतुर् इत्यर्थः।  
-मनीषिणो हि ज्ञानातिशयवन्तो बुद्धि-युक्ताः सन्तः
-स्वधर्माख्यं कर्मानुतिष्ठन्तस्ततो जातं फलं देह-प्रभेदं हित्वा
-जन्म-लक्षणाद् बन्धाद् विनिर्मुक्ता  
-वैष्णवं पदं सर्व-संसार-संस्पर्श-शून्यं
-प्राप्नुवन्तीति श्लोकोक्तम् अर्थं श्लोक-योजनया दर्शयति
-**कर्मजमित्यादिना।** इष्टो देहो देवादि-लक्षणो ऽनिष्टो
-देहस् तिर्यगादि-लक्षणस् तत्-प्राप्तिर् एव कर्मणो जातं फलं
-तद् यथोक्त-बुद्धि-युक्ता ज्ञानिनो भूत्वा तद् बलाद् एव परित्यज्य
-बन्ध-विनिर्मोक-पूर्वकं जीवन्मुक्ताः सन्तो  
+॥2.51॥ समत्व-बुद्धि-युक्तस्य सुकृत-दुष्कृत तत्-फल-परित्यागे ऽपि कथं मोक्षः स्याद् इत्य् आशङ्क्याह **यस्माद् इति।** समत्व-बुद्ध्या यस्मात् कर्मानुष्ठीयमानं दुरितादि त्याजयति तस्मात् परम्परयासौ मुक्ति-हेतुर् इत्यर्थः। मनीषिणो हि ज्ञानातिशयवन्तो बुद्धि-युक्ताः सन्तः स्वधर्माख्यं कर्मानुतिष्ठन्तस्ततो जातं फलं देह-प्रभेदं हित्वा जन्म-लक्षणाद् बन्धाद् विनिर्मुक्ता  
+वैष्णवं पदं सर्व-संसार-संस्पर्श-शून्यं प्राप्नुवन्तीति श्लोकोक्तम् अर्थं श्लोक-योजनया दर्शयति **कर्मजमित्यादिना।** इष्टो देहो देवादि-लक्षणो ऽनिष्टो देहस् तिर्यगादि-लक्षणस् तत्-प्राप्तिर् एव कर्मणो जातं फलं तद् यथोक्त-बुद्धि-युक्ता ज्ञानिनो भूत्वा तद् बलाद् एव परित्यज्य बन्ध-विनिर्मोक-पूर्वकं जीवन्मुक्ताः सन्तो  
   
-विदेह-कैवल्य-भाजो भवन्तीत्यर्थः।  
-बुद्धि-योगाद् इत्यादौ बुद्धि-शब्दस्य
-समत्व-बुद्धिर् अर्थो व्याख्यातः संप्रति परम्परां परिहृत्य
-सुकृत-दुष्कृत-प्रहाण-हेतुत्वस्य समत्व-बुद्धावसिद्धेर् बुद्धि-शब्दस्य
-योग्यम् अर्थान्तरं कथयति **अथवेति।**
-अनवच्छिन्नवस्तु-गोचरत्वेनानवच्छिन्नत्वं तस्याः सूचयन्बुद्ध्य्-अन्तराद् विशेषं
-दर्शयति सर्वत इति।  
-असाधारणं निमित्तं तस्या निर्दिशति **कर्मेति।**
-यथोक्त-बुद्धेर् बुद्धि-शब्दार्थत्वे हेतुम् आह **साक्षाद् इति।**
+विदेह-कैवल्य-भाजो भवन्तीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+अथवा बुद्धि-योगाद् धनञ्जय इत्य् आरभ्य  
+परमार्थ-दर्शन-लक्षणैव  
+  
+सर्वतः-संप्लुतोदक-स्थानीया कर्मयोग-जसत्त्व-शुद्धि-जनिता  
+बुद्धिर् दर्शिता साक्षात् सुकृत–दुष्कृत-प्रहाणादि-हेतुत्व-श्रवणात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा ( यों समझो कि ) बुद्धियोगाद्धनंजय इस श्लोकसे लेकर ( यहाँतक बुद्धि शब्दसे ) कर्मयोगजनित सत्त्वशुद्धिसे उत्पन्न हुई जो सर्वतःसंप्लुतोदकस्थानीय परमार्थज्ञानरूपा बुद्धि है वही दिखलायी गयी है क्योंकि ( यहाँ ) यह बुद्धि पुण्यपापके नाशमें साक्षात् हेतुरूपसे वर्णित है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बुद्धि-योगाद् इत्यादौ बुद्धि-शब्दस्य समत्व-बुद्धिर् अर्थो व्याख्यातः संप्रति परम्परां परिहृत्य सुकृत-दुष्कृत-प्रहाण-हेतुत्वस्य समत्व-बुद्धावसिद्धेर् बुद्धि-शब्दस्य योग्यम् अर्थान्तरं कथयति **अथवेति।** अनवच्छिन्नवस्तु-गोचरत्वेनानवच्छिन्नत्वं तस्याः सूचयन्बुद्ध्य्-अन्तराद् विशेषं दर्शयति सर्वत इति। असाधारणं निमित्तं तस्या निर्दिशति **कर्मेति।** यथोक्त-बुद्धेर् बुद्धि-शब्दार्थत्वे हेतुम् आह **साक्षाद् इति।**
+
+</details>
+
+</details>
+
+  
+योगानुष्ठान-जनित–सत्त्व-शुद्ध-जा बुद्धिः कदा प्राप्स्यते इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or: Since it (buddhi) has been mentioned as the direct cause of the elimination of righteousness and unrighteousness, and so on, therefore what has been presented (in the three verses) beginning with, 'O Dhananjaya,৷৷.to the yoga of wisdom' (49), is enlightenment itself, which consists in the realization of the supreme Goal, which is comparable to a flood all around, and which arises from the purification of the mind as a result of Karma-yoga. \[In the first portion of the Commentary buddhi has been taken to mean samattva buddhi (wisdom of eanimity); the alternative meaning of buddhi has been taken as 'enlightenment'. So, action is to be performed by taking the help of the 'wisdom about the supreme Reality' which has been chosen as one's Goal.\]
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 जन्म-बन्धविनिर्मोकादिरादि-शब्दार्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -306,5 +285,4 @@ For, men of wisdom cast off the fruit of action; possessed of knowledge (and) re
 युद्धस्योपस्थितिर् अवश्यं-भाविनीत्य्  
 उपस्थितं युद्धं निष्काम-कर्म-योगस्याऽऽश्रयत्वेन  
 प्रकृते ग्राह्यं भवत्य् एवेति सिद्धम्।
-</details>
 </details>

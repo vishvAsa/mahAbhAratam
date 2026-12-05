@@ -5,35 +5,29 @@ title = "12 अभिसन्धाय तु"
 <details><summary>शङ्करः</summary>
 
 ॥17.12॥ --,**अभिसंधाय** तु उद्दिश्य **फलं दम्भार्थमपि चैव यत् इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.12॥ --,**अभिसंधाय** तु उद्दिश्य **फलं दम्भार्थमपि चैव यत् इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.12 Tu, but; yat, that which; is ijyate, performed; abhisandhaya,
-having in view; a phalam, result; api ca, as also; dambhartham, for
-ostentation; viddhi, know; tam, that; yajnam, sacrifice; to be rajasam,
-done through rajas; bharatasrestha, O greatest among the descendants of
-Bharata.
+17.12 Tu, but; yat, that which; is ijyate, performed; abhisandhaya, having in view; a phalam, result; api ca, as also; dambhartham, for ostentation; viddhi, know; tam, that; yajnam, sacrifice; to be rajasam, done through rajas; bharatasrestha, O greatest among the descendants of Bharata.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.12॥ हे भरतकुलमें श्रेष्ठ अर्जुन जो यज्ञ फलके उद्देश्यसे और पाखण्ड
-करनेके लिये किया जाता है; उस यज्ञको तू राजसी समझ।
+॥17.12॥ हे भरतकुलमें श्रेष्ठ अर्जुन जो यज्ञ फलके उद्देश्यसे और पाखण्ड करनेके लिये किया जाता है; उस यज्ञको तू राजसी समझ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.12॥ राजसं यज्ञं हानार्थं दर्शयति -- **अभिसंधायेति।**
-स्वर्गाद् युद्दिश्य धार्मिकत्व-ख्यापनार्थं च यद् यजनं क्रियते तं यज्ञं रजसा
-निर्वृत्तं त्याज्यम् अवगच्छेत्यर्थः।
+॥17.12॥ राजसं यज्ञं हानार्थं दर्शयति -- **अभिसंधायेति।** स्वर्गाद् युद्दिश्य धार्मिकत्व-ख्यापनार्थं च यद् यजनं क्रियते तं यज्ञं रजसा निर्वृत्तं त्याज्यम् अवगच्छेत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -98,5 +92,4 @@ That which is offered, O best of the Bharatas, with a view to reward and for ost
 स्वर्गादि फलम् अभिसंधायोद्दिश्य दम्भार्थं महत्त्वख्यापनार्थम् अपि च यो यज्ञ इज्यते  
 तं यज्ञं राजसं विद्धि चित्त-शुद्ध्य्-अनुपयोगात् ।  
 तामसयज्ञमाह—
-</details>
 </details>

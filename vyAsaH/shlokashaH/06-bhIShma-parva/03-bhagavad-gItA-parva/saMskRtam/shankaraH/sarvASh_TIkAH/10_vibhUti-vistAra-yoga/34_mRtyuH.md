@@ -4,59 +4,82 @@ title = "34 मृत्युः"
 
 <details><summary>शङ्करः</summary>
 
-॥10.34॥ --,**मृत्युः** द्विविधः धनादि-हरः प्राणहरश्**च** तत्र यः प्राण-हरः; स **सर्वहरः** उच्यते सः अहम् इत्य् अर्थः।  
-अथवा; परः ईश्वरः प्रलये सर्व-हरणात् सर्वहरः; सः **अहम्।  
-उद्भवः** उत्कर्षः अभ्युदयः तत्-प्राप्ति-हेतुश् च अहम्।  
-केषाम् **भविष्यतां** भाविकल्याणानाम्; उत्कर्ष-प्राप्ति-योग्यानाम् इत्य् अर्थः।  
-**कीर्तिः श्रीः वाक् च नारीणां स्मृतिः मेधा धृतिः क्षमा** इत्य् एताः उत्तमाः स्त्रीणाम् अहम् अस्मि; यासाम् आभास-मात्र-संबन्धेनापि लोकः कृतार्थमात्मानं मन्यते॥
-</details>
+॥10.34॥ --,**मृत्युः** द्विविधः धनादि-हरः प्राणहरश्**च** तत्र यः प्राण-हरः; स **सर्वहरः** उच्यते सः अहम् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.34॥ --,**मृत्युः** द्विविधः धनादिहरः प्राणहरश्**च** तत्र यः प्राणहरः; स **सर्वहरः** उच्यते सः अहम् इत्यर्थः। अथवा; परः ईश्वरः प्रलये सर्वहरणात् सर्वहरः; सः **अहम्। उद्भवः** उत्कर्षः अभ्युदयः तत्प्राप्तिहेतुश्च अहम्। केषाम् **भविष्यतां** भाविकल्याणानाम्; उत्कर्षप्राप्तियोग्यानाम् इत्यर्थः। **कीर्तिः श्रीः वाक् च नारीणां स्मृतिः मेधा धृतिः क्षमा** इत्येताः उत्तमाः स्त्रीणाम् अहम् अस्मि; यासाम् आभासमात्रसंबन्धेनापि लोकः कृतार्थमात्मानं मन्यते॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.34 Death which is of two kinds-one destroying wealth, and the other
-destroying life-, \[Here Ast. adds: tatra yah prana-harah sah
-(sarva-harah ucyate)-Among them, that which destroys life (is called
-sarva-harah).-Tr.\] is called sarva-harah, the destroyer of all. I am
-that. This is the meaning. Or, the supreme God is the all-destroyer
-because He destroys everything during dissolution. I am He. And I am
-udbhavah, prosperity, eminence, and the means to it. Of whom;
-Bhavisyatam, of those destined to be prosperous, i.e. of those who are
-fit for attaining eminence. Narinam, of the feminine alities; I am
-kirtih, fame; srih, beauty; vak, speech; smrtih, memory; medha,
-intelligence dhrtih, fortitude; and ksama, forbearance. I am these
-excellent feminine ialities, by coming to possess even a trace of which
-one considers himself successful.
+10.34 Death which is of two kinds-one destroying wealth, and the other destroying life-, \[Here Ast. adds: tatra yah prana-harah sah (sarva-harah ucyate)-Among them, that which destroys life (is called sarva-harah).-Tr.\] is called sarva-harah, the destroyer of all. I am that. This is the meaning.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.34॥ धनादिका नाश करनेवाला और प्राणोंका नाश करनेवाला ऐसे दो प्रकारका
-मृत्यु सर्वहर कहलाता है; वह सर्वहर मृत्यु मैं हूँ। अथवा परम ईश्वर
-प्रलयकालमें सबका नाश करनेवाला होनेसे सर्वहर है; वह मैं हूँ। भविष्यत्में
-जिनका कल्याण होनेवाला है अर्थात् जो उत्कर्षताप्राप्तिके योग्य हैं उनका
-उद्भव अर्थात् उत्कर्ष -- उन्नतिकी प्राप्तिका कारण मैं हूँ। स्त्रियोंमें
-जो कीर्ति; श्री; वाणी; स्मृति; बुद्धि; घृति और क्षमा ये उत्तम स्त्रियाँ
-हैं; जिनके आभासमात्र सम्बन्धसे भी लोग अपनेको कृतार्थ मानते हैं वे मैं
-हूँ।
+॥10.34॥ धनादिका नाश करनेवाला और प्राणोंका नाश करनेवाला ऐसे दो प्रकारका मृत्यु सर्वहर कहलाता है; वह सर्वहर मृत्यु मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.34॥ सर्व-हर-शब्दस्य मुख्यमर्थान्तरम् आह -- **अथवेति।**
-भाविकल्याणानामित्य् उक्तम् एव स्पष्टयति -- **उत्कर्षेति।**
-कीर्तिर् धार्मिकत्व-निमित्ता ख्यातिः।  
-श्रीर् लक्ष्मीः; कान्तिः शोभा;
-वाग्वाणी सर्वस्य प्रकाशिका; स्मृतिश्चिरानुभूत-स्मरण-शक्तिः; मेधा
-ग्रन्थ-धारण-शक्तिः; धृतिर् धैर्यम्; क्षमा मानापमानयोर् अविकृत-चित्तता।  
-स्त्रीषु
-कीर्त्यादीनामुत्तमत्वमुपपादयति -- **यासाम् इति।**
+॥10.34॥
+
+</details>
+
+</details>
+
+  
+अथवा; परः ईश्वरः प्रलये सर्व-हरणात् सर्वहरः; सः **अहम्।  
+उद्भवः** उत्कर्षः अभ्युदयः तत्-प्राप्ति-हेतुश् च अहम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or, the supreme God is the all-destroyer because He destroys everything during dissolution. I am He. And I am udbhavah, prosperity, eminence, and the means to it. Of whom; Bhavisyatam, of those destined to be prosperous, i.e. of those who are fit for attaining eminence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा परम ईश्वर प्रलयकालमें सबका नाश करनेवाला होनेसे सर्वहर है; वह मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्व-हर-शब्दस्य मुख्यमर्थान्तरम् आह -- **अथवेति।** भाविकल्याणानामित्य् उक्तम् एव स्पष्टयति -- **उत्कर्षेति।** कीर्तिर् धार्मिकत्व-निमित्ता ख्यातिः।
+
+</details>
+
+</details>
+
+  
+केषाम् **भविष्यतां** भाविकल्याणानाम्; उत्कर्ष-प्राप्ति-योग्यानाम् इत्य् अर्थः।   
+**कीर्तिः श्रीः वाक् च नारीणां स्मृतिः मेधा धृतिः क्षमा** इत्य् एताः उत्तमाः स्त्रीणाम् अहम् अस्मि; यासाम् आभास-मात्र-संबन्धेनापि लोकः कृतार्थमात्मानं मन्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Narinam, of the feminine alities; I am kirtih, fame; srih, beauty; vak, speech; smrtih, memory; medha, intelligence dhrtih, fortitude; and ksama, forbearance. I am these excellent feminine ialities, by coming to possess even a trace of which one considers himself successful.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+भविष्यत्में जिनका कल्याण होनेवाला है अर्थात् जो उत्कर्षताप्राप्तिके योग्य हैं उनका उद्भव अर्थात् उत्कर्ष -- उन्नतिकी प्राप्तिका कारण मैं हूँ। स्त्रियोंमें जो कीर्ति; श्री; वाणी; स्मृति; बुद्धि; घृति और क्षमा ये उत्तम स्त्रियाँ हैं; जिनके आभासमात्र सम्बन्धसे भी लोग अपनेको कृतार्थ मानते हैं वे मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+श्रीर् लक्ष्मीः; कान्तिः शोभा; वाग्वाणी सर्वस्य प्रकाशिका; स्मृतिश्चिरानुभूत-स्मरण-शक्तिः; मेधा ग्रन्थ-धारण-शक्तिः; धृतिर् धैर्यम्; क्षमा मानापमानयोर् अविकृत-चित्तता। स्त्रीषु कीर्त्यादीनामुत्तमत्वमुपपादयति -- **यासाम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -196,5 +219,4 @@ And I am all-seizing Death, and the prosperity of those who are to be prosperous
 मेधा ग्रहण-धारण-शक्तिः, धृतिः धैर्यं धीरता, क्षमा  
 मानावमानयोर् अविकृत-चित्तता ।  
 बृहत्-सामगायत्री-मार्ग-शीर्ष-कुसुमाकरा मद्भूतय इति वदति—
-</details>
 </details>

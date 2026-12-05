@@ -8,57 +8,56 @@ title = "37 यत्तदग्रे विषमिव"
 ज्ञान-वैराग्य-ध्यान-समाध्यारम्भे अत्यन्तायास-पूर्वकत्वात् **विषम् इव** दुःखात्मकं भवति; **परिणामे**  
 ज्ञान-वैराग्यादि-परिपाक-जं सुखम् **अमृतोपमम्; तत् सुखं सात्त्विकं प्रोक्तं** विद्वद्भिः; आत्मनः बुद्धिः  
 आत्म-बुद्धिः; आत्म-बुद्धेः प्रसादः नैर्मल्यं सलिलस्य इव स्वच्छता;  
-ततः जातं **आत्म-बुद्धि-प्रसाद-जम्।** आत्म-विषया वा आत्मावलम्बना वा बुद्धिः  
-आत्म-बुद्धिः; तत्-प्रसाद-प्रकर्षाद् वा जातमित्य् एतत्।  
-तस्मात् सात्त्विकं तत्॥
-</details>
+ततः जातं **आत्म-बुद्धि-प्रसाद-जम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.37॥ --,**यत् तत्** सुखम् **अग्रे** पूर्वं प्रथमसंनिपाते ज्ञानवैराग्यध्यानसमाध्यारम्भे अत्यन्तायासपूर्वकत्वात् **विषमिव** दुःखात्मकं भवति; **परिणामे** ज्ञानवैराग्यादिपरिपाकजं सुखम् **अमृतोपमम्; तत् सुखं सात्त्विकं प्रोक्तं** विद्वद्भिः; आत्मनः बुद्धिः आत्मबुद्धिः; आत्मबुद्धेः प्रसादः नैर्मल्यं सलिलस्य इव स्वच्छता; ततः जातं **आत्मबुद्धिप्रसादजम्।** आत्मविषया वा आत्मावलम्बना वा बुद्धिः आत्मबुद्धिः; तत्प्रसादप्रकर्षाद्वा जातमित्येतत्। तस्मात् सात्त्विकं तत्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.37 Yat, that joy which is; iva, like; visam, poison, a source of
-pain; agre, in the beginning-when it first comes in the early stages of
-(acisition) of knowledge, detachment, meditation and absorption, since
-they involve great struggle; but amrtopamam, comparable to nectar;
-pariname, in the end, when it arises from the maturity of knowledge,
-detachment, etc.; and which atma-buddhi-prasadajam, arises from the
-purity (prasada), trasparence like water, of one's intellect
-(atma-buddhi); tat, that; sukham, joy; is proktam, spoken of, by the
-learned ones ;as sattvikam, born of sattva. Or, the phrase
-atma-buddhi-prasadajam may mean 'arising from the high degree of
-clearness of that atma-buddhi (knowledge of or connected with the
-Self)'; therefore it is born of sattva.
+18.37 Yat, that joy which is; iva, like; visam, poison, a source of pain; agre, in the beginning-when it first comes in the early stages of (acisition) of knowledge, detachment, meditation and absorption, since they involve great struggle; but amrtopamam, comparable to nectar; pariname, in the end, when it arises from the maturity of knowledge, detachment, etc.; and which atma-buddhi-prasadajam, arises from the purity (prasada), trasparence like water, of one's intellect (atma-buddhi); tat, that; sukham, joy; is proktam, spoken of, by the learned ones ;as sattvikam, born of sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.37॥ जो ऐसा सुख है; वह पहलेपहल -- ज्ञान; वैराग्य; ध्यान और समाधिके
-आरम्भकालमें; अत्यन्त श्रमसाध्य होनेके कारण; विषके सदृश -- दुःखात्मक होता
-है। परंतु परिणाममें वह ज्ञानवैराग्यादिके परिपाकसे उत्पन्न हुआ सुख;
-अमृतके समान है। वह आत्मबुद्धिके प्रसादसे उत्पन्न हुआ सुख;
-विद्वानोंद्वारा सात्त्विक बतलाया गया है। अपनी बुद्धिका नाम आत्मबुद्धि
-है; उसका जो जलकी भाँति स्वच्छ निर्मल हो जाना है; वह आत्मबुद्धिप्रसाद है;
-उससे उत्पन्न हुआ सुख आत्मबुद्धिप्रसादजन्य सुख है। अथवा; आत्मविषयक या
-आत्माको अवलम्बन करनेवाली बुद्धिका नाम आत्मबुद्धि है; उसके प्रसादकी
-अधिकतासे उत्पन्न सुख आत्मबुद्धिप्रसादसे उत्पन्न है; इसीलिये वह सात्त्विक
-है।
+॥18.37॥ जो ऐसा सुख है; वह पहलेपहल -- ज्ञान; वैराग्य; ध्यान और समाधिके आरम्भकालमें; अत्यन्त श्रमसाध्य होनेके कारण; विषके सदृश -- दुःखात्मक होता है। परंतु परिणाममें वह ज्ञानवैराग्यादिके परिपाकसे उत्पन्न हुआ सुख; अमृतके समान है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.37॥ तत्र सात्त्विकं सुखमादेयत्वेन दर्शयति -- **यत्तदिति।**
-प्रथमसंनिपातं विभजते -- **ज्ञानेति।** कुतस्तस्य दुःखात्मकत्वं तत्राह --
-**अत्यन्तेति।** दुःखात्मकत्वे दृष्टान्तमाह -- **विषमिवेति।**
-ज्ञानादिपरिपाकावस्थापरिणामस्तस्मिन् सति ततो जातमिति योजना। तत्रैव
-हेत्वन्तरमाह -- **आत्मन इति।** आत्मबुद्धिशब्दस्यार्थान्तरमाह --
-**आत्मविषयेति।** अन्तःकरणनैर्मल्याद्वा सम्यग्ज्ञानप्रकर्षाद्वा
-जातत्वादिति तच्छब्दार्थः।
+॥18.37॥ तत्र सात्त्विकं सुखमादेयत्वेन दर्शयति -- **यत्तदिति।** प्रथमसंनिपातं विभजते -- **ज्ञानेति।** कुतस्तस्य दुःखात्मकत्वं तत्राह -- **अत्यन्तेति।** दुःखात्मकत्वे दृष्टान्तमाह -- **विषमिवेति।**
+
+</details>
+
+</details>
+
+आत्म-विषया वा आत्मावलम्बना वा बुद्धिः  
+आत्म-बुद्धिः; तत्-प्रसाद-प्रकर्षाद् वा जातमित्य् एतत्।   
+तस्मात् सात्त्विकं तत्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or, the phrase atma-buddhi-prasadajam may mean 'arising from the high degree of clearness of that atma-buddhi (knowledge of or connected with the Self)'; therefore it is born of sattva.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह आत्मबुद्धिके प्रसादसे उत्पन्न हुआ सुख; विद्वानोंद्वारा सात्त्विक बतलाया गया है। अपनी बुद्धिका नाम आत्मबुद्धि है; उसका जो जलकी भाँति स्वच्छ निर्मल हो जाना है; वह आत्मबुद्धिप्रसाद है; उससे उत्पन्न हुआ सुख आत्मबुद्धिप्रसादजन्य सुख है। अथवा; आत्मविषयक या आत्माको अवलम्बन करनेवाली बुद्धिका नाम आत्मबुद्धि है; उसके प्रसादकी अधिकतासे उत्पन्न सुख आत्मबुद्धिप्रसादसे उत्पन्न है; इसीलिये वह सात्त्विक है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानादिपरिपाकावस्थापरिणामस्तस्मिन् सति ततो जातमिति योजना। तत्रैव हेत्वन्तरमाह -- **आत्मन इति।** आत्मबुद्धिशब्दस्यार्थान्तरमाह -- **आत्मविषयेति।** अन्तःकरणनैर्मल्याद्वा सम्यग्ज्ञानप्रकर्षाद्वा जातत्वादिति तच्छब्दार्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -233,5 +232,4 @@ That which is like poison at first, like nectar at the end, that pleasure is dec
 बुद्धिर् आत्म-बुद्धिः तस्याः प्रसादो नैर्मल्यं ततो जातं  
 तत्सुखं सात्त्विकम् इति विद्वद्भिः प्रोक्तम् ।  
 राजसं सुखमाह-
-</details>
 </details>

@@ -4,55 +4,84 @@ title = "46 किरीटिनङ् गदिनम्"
 
 <details><summary>शङ्करः</summary>
 
-॥11.46॥ --,**किरीटिनं** किरीटवन्तं तथा **गदिनं** गदावन्तं **चक्रहस्तम् इच्छामि त्वां** प्रार्थये त्वां **द्रष्टुम् अहं तथैव;** पूर्ववत् इत्य् अर्थः॥  
-यतः एवम्; तस्मात् **तेनैव रूपेण** वसुदेव-पुत्र-रूपेण **चतुर्भुजेन; सहस्र-बाहो** वार्तमानिकेन विश्वरूपेण; **भव विश्व-मूर्ते** उपसंहृत्य  
-विश्वरूपम्; तेनैव रूपेण भव इत्य् अर्थः॥  
-अर्जुनं भीतम् उपलभ्य; उपसंहृत्य  
-विश्वरूपम्; प्रिय-वचनेन आश्वासयन् श्रीभगवान् उवाच
---,**श्रीभगवानुवाच --,**
-</details>
+॥11.46॥ --,**किरीटिनं** किरीटवन्तं तथा **गदिनं** गदावन्तं **चक्रहस्तम् इच्छामि त्वां** प्रार्थये त्वां **द्रष्टुम् अहं तथैव;** पूर्ववत् इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.46॥ --,**किरीटिनं** किरीटवन्तं तथा **गदिनं** गदावन्तं **चक्रहस्तम् इच्छामि त्वां** प्रार्थये त्वां **द्रष्टुम् अहं तथैव;** पूर्ववत् इत्यर्थः॥ यतः एवम्; तस्मात् **तेनैव रूपेण** वसुदेवपुत्ररूपेण **चतुर्भुजेन; सहस्रबाहो** वार्तमानिकेन विश्वरूपेण; **भव विश्वमूर्ते** उपसंहृत्य विश्वरूपम्; तेनैव रूपेण भव इत्यर्थः॥ अर्जुनं भीतम् उपलभ्य; उपसंहृत्य विश्वरूपम्; प्रियवचनेन आश्वासयन् श्रीभगवान् उवाच
---,**श्रीभगवानुवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.46 Aham, I; icchami, want; drastum, to see; tvam, You; kiritinam,
-wearing a crown; as also gadinam, wielding a mace; and cakra-hastam,
-holding a disc in hand; i.e., tatha eva, just as before. Since this is
-so, therefore, sahasra-baho, O You with a thousand arms-in Your present
-Cosmic form; visva-murte, O you of Cosmic form; bhava, apeear; tena eva
-rupena, with that very form-with the form of the son of Vasudeva;
-caturbhujena, with four hands. The idea is: withdrawing the Cosmic form,
-appear in that very form as the son of Vasudeva. Noticing Arjuna to have
-become afraid, and withdrawing the Cosmic form, reassuring him with
-sweet words-
+11.46 Aham, I; icchami, want; drastum, to see; tvam, You; kiritinam, wearing a crown; as also gadinam, wielding a mace; and cakra-hastam, holding a disc in hand; i.e., tatha eva, just as before.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.46॥ मैं आपको वैसे ही अर्थात् पहलेहीकी भाँति शिरपर मुकुट धारण किये;
-हाथोंमें गदा और चक्र लिये हुए देखना चाहता हूँ। जब कि यह बात है तो हे
-सहस्रबाहो हे विश्वमूर्ते अर्थात् वर्तमानविश्वरूपसे ( युक्त ) भगवन् आप
-उसी अपने वसुदेवपुत्ररूप चतुर्भुजस्वरूपसे युक्त होइये। अर्थात् इस
-विश्वरूपका उपसंहार करके आप वसुदेवपुत्र -- श्रीकृष्णके स्वरूपसे स्थित
-होइये।  
-  
-,
+॥11.46॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥11.46॥ तदेव दर्शयेत्युक्तं किं तदित्यपेक्षायामाह -- **किरीटिनमिति।**
-चक्रं हस्ते यस्य तमिति व्युत्पत्तिं गृहीत्वाह -- **चक्रेति।** मदीयेच्छा
-फलपर्यन्ता कर्तव्येत्याह -- **यत इति।** चतुर्भुजत्वे कथं सहस्रबाहुत्वं
-तत्राह -- **वार्तमानिकेनेति।** सति विश्वरूपे कथं पूर्वरूपभाक्त्वं तत्राह
--- **उपसंहृत्येति।**
+
+</details>
+
+</details>
+
+  
+यतः एवम्; तस्मात् **तेनैव रूपेण** वसुदेव-पुत्र-रूपेण **चतुर्भुजेन; सहस्र-बाहो** वार्तमानिकेन विश्वरूपेण; **भव विश्व-मूर्ते** उपसंहृत्य  
+विश्वरूपम्; तेनैव रूपेण भव इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since this is so, therefore, sahasra-baho, O You with a thousand arms-in Your present Cosmic form; visva-murte, O you of Cosmic form; bhava, apeear; tena eva rupena, with that very form-with the form of the son of Vasudeva; caturbhujena, with four hands. The idea is: withdrawing the Cosmic form, appear in that very form as the son of Vasudeva.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मैं आपको वैसे ही अर्थात् पहलेहीकी भाँति शिरपर मुकुट धारण किये; हाथोंमें गदा और चक्र लिये हुए देखना चाहता हूँ। जब कि यह बात है तो हे सहस्रबाहो हे विश्वमूर्ते अर्थात् वर्तमानविश्वरूपसे ( युक्त ) भगवन् आप उसी अपने वसुदेवपुत्ररूप चतुर्भुजस्वरूपसे युक्त होइये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+चक्रं हस्ते यस्य तमिति व्युत्पत्तिं गृहीत्वाह -- **चक्रेति।** मदीयेच्छा फलपर्यन्ता कर्तव्येत्याह -- **यत इति।**
+
+</details>
+
+</details>
+
+  
+अर्जुनं भीतम् उपलभ्य; उपसंहृत्य  
+विश्वरूपम्; प्रिय-वचनेन आश्वासयन् श्रीभगवान् उवाच --,**श्रीभगवानुवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Noticing Arjuna to have become afraid, and withdrawing the Cosmic form, reassuring him with sweet words-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् इस विश्वरूपका उपसंहार करके आप वसुदेवपुत्र -- श्रीकृष्णके स्वरूपसे स्थित होइये।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+चतुर्भुजत्वे कथं सहस्रबाहुत्वं तत्राह -- **वार्तमानिकेनेति।** सति विश्वरूपे कथं पूर्वरूपभाक्त्वं तत्राह -- **उपसंहृत्येति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -132,5 +161,4 @@ I wish to see Thee as before, crowned, possessed of the club, with the discus in
 यत एवम् अतो न पुनर् उक्तिः ।  
 अर्जुन-प्रत्ययहेतुं विश्वरूपम् उपसंहृत्य  
 तद् दर्शनतो भीतम् अर्जुनं प्रिय-वचनैराश्वासयन् श्री-भगवानुवाच — मयेति त्रिभिः ।
-</details>
 </details>

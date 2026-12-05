@@ -6,64 +6,60 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 
 ॥9.15॥ -- --,**ज्ञान-यज्ञेन** ज्ञानम् एव भगवद्-विषयं यज्ञः  
 तेन ज्ञान-यज्ञेन; **यजन्तः** पूजयन्तः **  
-माम्** ईश्वरं **च अपि अन्ये** अन्याम् उपासनां परित्यज्य **उपासते।** तच् च ज्ञानम् -- **एकत्वेन**  
-एकम् एव परं ब्रह्म इति परमार्थ-दर्शनेन यजन्तः उपासते।  
-केचिच् च **पृथक्त्वेन, आदित्य-चन्द्रादि-भेदेन  
-स एव भगवान् विष्णुः अवस्थितः इति उपासते।  
-केचित्** बहुधा **अवस्थितः स एव भगवान् सर्वतो मुखः विश्वरुपः  
-इति तं विश्वरूपं सर्वतो-मुखं बहुधा बहु-प्रकारेण उपासते॥  
-यदि बहुभिः प्रकारैः उपासते; कथं त्वामेव उपासते इति; अत आह --,**
-</details>
+माम्** ईश्वरं **च अपि अन्ये** अन्याम् उपासनां परित्यज्य **उपासते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.15॥ -- --,**ज्ञानयज्ञेन** ज्ञानमेव भगवद्विषयं यज्ञः तेन ज्ञानयज्ञेन; **यजन्तः** पूजयन्तः **माम्** ईश्वरं **च अपि अन्ये** अन्याम् उपासनां परित्यज्य **उपासते।** तच्च ज्ञानम् -- **एकत्वेन** एकमेव परं ब्रह्म इति परमार्थदर्शनेन यजन्तः उपासते। केचिच्च **पृथक्त्वेन, आदित्यचन्द्रादिभेदेन स एव भगवान् विष्णुः अवस्थितः इति उपासते। केचित्** बहुधा **अवस्थितः स एव भगवान् सर्वतोमुखः विश्वरुपः इति तं विश्वरूपं सर्वतोमुखं बहुधा बहुप्रकारेण उपासते॥ यदि बहुभिः प्रकारैः उपासते; कथं त्वामेव उपासते इति; अत आह --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.15 Anye, others, giving up others forms of adoration; ca, verily;
-upasate, worship; mam, Me, God; yajantah, by adoring, glorifying; api,
-exclusively; jnana-yajnene ekatvena, through the sacrifice of the
-knowledge of oneness-knowledge of God itself being the sacrifice; and
-that knowledge consists in the realization of the highest truth that the
-supreme Brahman is verily one. Adoring with that (knowledge) they
-worship Me. And some others Me prthaktvena, multifariously-in different
-forms as the sun, moon, etc. They worship (Me) by thinking that, Visnu
-who is God Himself exists in different forms as the sun etc. Still
-others worship Me thinking that, that very God who is visvatomukhah,
-mulitiformed, who has His facr everywhere, i.e., who is the Cosmic
-Person; exists bahudha, variously. In numerous ways they worship Him,
-the Cosmic Person, who has His face everywhere. 'If they worship in
-numerous ways, how is it that they worship You alone;' Hence the Lord
-says:
+9.15 Anye, others, giving up others forms of adoration; ca, verily; upasate, worship; mam, Me, God; yajantah, by adoring, glorifying; api, exclusively; jnana-yajnene ekatvena, through the sacrifice of the knowledge of oneness-knowledge of God itself being the sacrifice; and that knowledge consists in the realization of the highest truth that the supreme Brahman is verily one. Adoring with that (knowledge) they worship Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.15॥ वे किसकिस प्रकारसे उपासना करते हैं सो कहते हैं --, कुछ (
-ज्ञानीजन ) दूसरी उपासनाओंको छोड़कर भगवद्विषयक ज्ञानरूप यज्ञसे मेरा पूजन
-करते हुए उपसना किया करते हैं अर्थात् परमब्रह्म परमात्मा एक ही है; ऐसे
-एकत्वरूप परमार्थज्ञानसे पूजन करते हुए मेरी उपासना करते हैं। और कोईकोई
-पृथक् भावसे अर्थात् आदित्य; चन्द्रमा आदिके भेदसे इस प्रकार समझकर उपासना
-करते हैं कि वही भगवान् विष्णु; सूर्य आदिके रूपमें स्थित हुए हैं। तथा
-कितने ही भक्त ऐसा समझकर कि वही सब ओर मुखवाले विश्वमूर्ति भगवान् अनेक
-रूपसे स्थित हो रहे हैं। उन विश्वरूप विराट् भगवान्हीकी विविध प्रकारसे
-उपासना करते हैं।
+॥9.15॥ वे किसकिस प्रकारसे उपासना करते हैं सो कहते हैं --, कुछ ( ज्ञानीजन ) दूसरी उपासनाओंको छोड़कर भगवद्विषयक ज्ञानरूप यज्ञसे मेरा पूजन करते हुए उपसना किया करते हैं अर्थात् परमब्रह्म परमात्मा एक ही है; ऐसे एकत्वरूप परमार्थज्ञानसे पूजन करते हुए मेरी उपासना करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥9.15॥ उपासनप्रकारभेदप्रतिपित्सया पृच्छति -- **ते केनेति।**
-तत्प्रकारभेदोदीरणार्थं श्लोकमवतारयति -- **उच्यत इति।** इज्यते पूज्यते
-परमेश्वरोऽनेनेति प्रकृते ज्ञाने यज्ञशब्दः। ईश्वरं चेति चकारोऽवधारणे।
-देवतान्तरध्यानत्यागमपिशब्दसूचितं दर्शयति -- **अन्यामिति।** अन्ये
-ब्रह्मनिष्ठामिति यावत्। ज्ञानयज्ञमेव विभजते -- **तच्चेति।**
-उत्तमाधिकारिणामुपासनमुक्त्वा मध्यमानामधिकारिणामुपासनप्रकारमाह --
-**केचिच्चेति।** तेषामेव प्रकारान्तरेणोपासनमुदीरयति -- **केचिदिति।**
-बहुप्रकारेणाग्न्यादित्यादिरूपेणेति यावत्।
+
+</details>
+
+</details>
+
+तच् च ज्ञानम् -- **एकत्वेन**  
+एकम् एव परं ब्रह्म इति परमार्थ-दर्शनेन यजन्तः उपासते।   
+केचिच् च **पृथक्त्वेन, आदित्य-चन्द्रादि-भेदेन  
+स एव भगवान् विष्णुः अवस्थितः इति उपासते।  
+केचित्** बहुधा **अवस्थितः स एव भगवान् सर्वतो मुखः विश्वरुपः  
+इति तं विश्वरूपं सर्वतो-मुखं बहुधा बहु-प्रकारेण उपासते॥  
+यदि बहुभिः प्रकारैः उपासते; कथं त्वामेव उपासते इति; अत आह --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And some others Me prthaktvena, multifariously-in different forms as the sun, moon, etc. They worship (Me) by thinking that, Visnu who is God Himself exists in different forms as the sun etc. Still others worship Me thinking that, that very God who is visvatomukhah, mulitiformed, who has His facr everywhere, i.e., who is the Cosmic Person; exists bahudha, variously. In numerous ways they worship Him, the Cosmic Person, who has His face everywhere. 'If they worship in numerous ways, how is it that they worship You alone;' Hence the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और कोईकोई पृथक् भावसे अर्थात् आदित्य; चन्द्रमा आदिके भेदसे इस प्रकार समझकर उपासना करते हैं कि वही भगवान् विष्णु; सूर्य आदिके रूपमें स्थित हुए हैं। तथा कितने ही भक्त ऐसा समझकर कि वही सब ओर मुखवाले विश्वमूर्ति भगवान् अनेक रूपसे स्थित हो रहे हैं। उन विश्वरूप विराट् भगवान्हीकी विविध प्रकारसे उपासना करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्प्रकारभेदोदीरणार्थं श्लोकमवतारयति -- **उच्यत इति।** इज्यते पूज्यते परमेश्वरोऽनेनेति प्रकृते ज्ञाने यज्ञशब्दः। ईश्वरं चेति चकारोऽवधारणे। देवतान्तरध्यानत्यागमपिशब्दसूचितं दर्शयति -- **अन्यामिति।** अन्ये ब्रह्मनिष्ठामिति यावत्। ज्ञानयज्ञमेव विभजते -- **तच्चेति।** उत्तमाधिकारिणामुपासनमुक्त्वा मध्यमानामधिकारिणामुपासनप्रकारमाह -- **केचिच्चेति।** तेषामेव प्रकारान्तरेणोपासनमुदीरयति -- **केचिदिति।** बहुप्रकारेणाग्न्यादित्यादिरूपेणेति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -278,5 +274,4 @@ Worshipping by the wisdom-sacrifice, others adore Me, the All-faced, in various 
 केचिन्मन्दाधिकारिणो बहुधा बहु-प्रकारेण विश्वतो मुखं विराड्भावं प्रतिपद्य  
 चेतनाचेतनेषु भगवान्नेक एवावस्थित इत्य् उपासते, ‘एको देवो बहुधा संनिविष्टः’ इति श्रुतेः ।  
 एकस्त्वं बहुधा कथम् उपास्यो भवसीति तत्राह—अहमिति चतुर्भिः ।
-</details>
 </details>

@@ -4,100 +4,150 @@ title = "02 राजविद्या राजगुह्यम्"
 
 <details><summary>शङ्करः</summary>
 
-॥9.2॥ --,**राज-विद्या** विद्यानां राजा; दीप्त्य्-अतिशयवत्त्वात् दीप्यते हि इयम् अतिशयेन ब्रह्म-विद्या सर्व-विद्यानाम्।  
-तथा **राजगुह्यं** गुह्यानां राजा।  
-**पवित्रं** पावनं **इदम् उत्तमं** सर्वेषां पावनानां शुद्धि-कारणं ब्रह्म-ज्ञानम् उत्कृष्टतमम्।  
-अनेक-जन्म-सहस्र-संचितम् अपि धर्माधर्मादि समूलं कर्म क्षणमात्राद् एव भस्मीकरोति इत्य्-अतः  
-किं तस्य पावनत्वं वक्तव्यम्।  
-किञ्च
--- **प्रत्यक्षावगमं** प्रत्यक्षेण सुखादेर् इव अवगमो यस्य तत्
-प्रत्यक्षावगमम्।  
-अनेक-गुणवतो ऽपि धर्म-विरुद्धत्वं दृष्टम्; न तथा आत्म-ज्ञानं धर्मविरोधि; किंतु **धर्म्यं** धर्माद् अनपेतम्।  
-एवम् अपि; स्याद् दुःख-संपाद्यमित्यत  
-आह -- सुसुखं **कर्तुम्;** यथा रत्न-विवेक-विज्ञानम्।  
-तत्र अल्पायासानामन्येषां कर्मणां सुख-संपाद्यानाम् अल्प-फलत्वं दुष्कराणां च महाफलत्वं दृष्टम् इति; इदं तु सुख-संपाद्यत्वात् फल-क्षयात् व्येति इति प्राप्ते; आह -- **अव्ययम्** इति।  
-न अस्य फलतः कर्मवत् व्ययः अस्तीति अव्ययम्।  
-अतः श्रद्धेयम् आत्म-ज्ञानम्॥  
-ये पुनः --,
-</details>
+॥9.2॥ --,**राज-विद्या** विद्यानां राजा; दीप्त्य्-अतिशयवत्त्वात् दीप्यते हि इयम् अतिशयेन ब्रह्म-विद्या सर्व-विद्यानाम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.2॥ --,**राजविद्या** विद्यानां राजा; दीप्त्यतिशयवत्त्वात् दीप्यते हि इयम् अतिशयेन ब्रह्मविद्या सर्वविद्यानाम्। तथा **राजगुह्यं** गुह्यानां राजा। **पवित्रं** पावनं **इदम् उत्तमं** सर्वेषां पावनानां शुद्धिकारणं ब्रह्मज्ञानम् उत्कृष्टतमम्। अनेकजन्मसहस्रसंचितमपि धर्माधर्मादि समूलं कर्म क्षणमात्रादेव भस्मीकरोति इत्यतः किं तस्य पावनत्वं वक्तव्यम्। किञ्च
--- **प्रत्यक्षावगमं** प्रत्यक्षेण सुखादेरिव अवगमो यस्य तत्
-प्रत्यक्षावगमम्। अनेकगुणवतोऽपि धर्मविरुद्धत्वं दृष्टम्; न तथा आत्मज्ञानं धर्मविरोधि; किंतु **धर्म्यं** धर्मादनपेतम्। एवमपि; स्याद्दुःखसंपाद्यमित्यत आह -- सुसुखं **कर्तुम्;** यथा रत्नविवेकविज्ञानम्। तत्र अल्पायासानामन्येषां कर्मणां सुखसंपाद्यानाम् अल्पफलत्वं दुष्कराणां च महाफलत्वं दृष्टमिति; इदं तु सुखसंपाद्यत्वात् फलक्षयात् व्येति इति प्राप्ते; आह -- **अव्ययम्** इति। न अस्य फलतः कर्मवत् व्ययः अस्तीति अव्ययम्। अतः श्रद्धेयम् आत्मज्ञानम्॥ ये पुनः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.2 And that is raja-vidya, the Sovereign Knowledge, the kind among
-sciences because of the abundance of its radiance. Indeed, this
-knowledge of Brahman shines most brilliantly among all kiinds of
-learning \[The word raja means a king, or figuratively, the greatest;
-or, derived from the root raj, to shine, it may mean shining.-Tr.\] So
-also, idam, this; is raja-guhyam, the Sovereign Profundity, the kind
-among profundities; uttamam, the best; pavitram, sanctifier. This
-knowledge of Brahman, which sanctifies all things that purify, is the
-greatest. Shine it reduces to ashes in a moment (the results of) all
-actions-righteous, unrighteous and others-together with their roots,
-accumulated over many thousands of births, therefore, what to speak of
-its sanctifying power! Besides, it is pratyaksavagamam, directly
-realizable, directly perceivable like happiness etc. Even though
-possessed of many alities, a thing may be noticed to be contrary to
-righteousness. The knowledge of the Self is not opposed to
-righteousness, in that way, but it is dharmyam, righteous, not divorced
-from righteousness. Eeve so, it may be difficult to practice. Hence the
-Lord says it is susukham, very easy; kartum to practise, like the
-knowledge of the distinction among jewels. It is seen (in the world)
-that, actions which reire little effort and are accomplished easily
-yield meagre results, whereas those that are difficult to accomplish
-yield great results. Thus the contingency arises that this (knowledge of
-Brahman), however. which is easily attained, perishes when its result
-gets exhausted. Therefore the Lord says it is avyayam, imperishable.
-From the point of view of its result, it is not perishable like (the
-results of) actions. Hence the knowledge of the Self should be highly
-regarded.
+9.2 And that is raja-vidya, the Sovereign Knowledge, the kind among sciences because of the abundance of its radiance.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.2॥ वह ज्ञान --, अतिशय प्रकाशयुक्त होनेके कारण समस्त विद्याओंका राजा
-है। ब्रह्मविद्या सब विद्याओंमें अतिशय देदीप्यमान है यह प्रसिद्ध ही है।
-तथा ( यह ज्ञान ) समस्त गुप्त रखनेयोग्य भावोंका भी राजा है। एवं यह बड़ा
-पवित्र और उत्तम भी है; अर्थात् सम्पूर्ण पवित्र करनेवालोंको पवित्र
-करनेवाला यह ब्रह्मज्ञान सबसे उत्कृष्ट है। जो अनेक सहस्र जन्मोंमें इकट्ठे
-हुए पुण्य पापादि कर्मोंको क्षणमात्रमें मूलसहित भस्म कर देता है उसकी
-पवित्रताका क्या कहना है साथ ही यह ज्ञान प्रत्यक्ष अनुभवमें आनेवाला है;
-अर्थात् सुख आदिकी भाँति जिसका प्रत्यक्ष अनुभव हो सके; ऐसा है। अनेक
-गुणोंसे युक्त वस्तुका भी धर्मसे विरोध देखा जाता है; परंतु आत्मज्ञान उनकी
-तरह धर्मविरोधी नहीं है बल्कि धर्म्य -- धर्ममय है अर्थात् धर्मसे युक्त
-है। ऐसा पदार्थ भी दुःसम्पाद्य ( प्राप्त करनेमें बड़ा कठिन ) हो सकता है।
-इसलिये कहते हैं कि वह ज्ञान रत्नोंके विवेकविज्ञानकी भाँति समझनेमें बड़ा
-सुगम है। परंतु संसारमें अल्प परिश्रमसे सुखपूर्वक सम्पन्न होनेवाले
-कर्मोंका अल्प फल और कठिनतासे सम्पन्न होनेवाले कर्मोंका महान् फल देखा गया
-है; अतः यह ज्ञान भी सुगमतासे सम्पन्न होनेवाला होनेके कारण अपने फलका क्षय
-होनेपर क्षीण हो जायगा; ऐसी शङ्का प्राप्त होनेपर कहते हैं -- यह ज्ञान
-अव्यय है अर्थात् कर्मोंकी भाँति फलनाशके द्वारा इसका नाश नहीं होता। अतः
-यह आत्मज्ञान श्रद्धा करने योग्य है।
+॥9.2॥ वह ज्ञान --, अतिशय प्रकाशयुक्त होनेके कारण समस्त विद्याओंका राजा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.2॥ तदाभिमुख्यसिद्धये तज्ज्ञानं स्तौति -- **तच्चेति।** ब्रह्मविद्या
-विद्यानां राजा श्रेष्ठेत्यत्र हेतुमाह -- **दीप्तीति।** कुतो
-ब्रह्मविद्याया विद्यान्तरेभ्यो दीप्त्यतिशयवत्त्वं तदाह -- **दीप्यते
-हीति।** दृश्यते हि विद्वदन्तरेभ्यो लोके पूजातिरेको ब्रह्मविदामिति भावः।
-उत्कृष्टतमं शुद्धिकारणं ब्रह्मज्ञानमित्येतदुपपादयति -- **अनेकेति।** तत्र
-च श्रुतिस्मृती प्रमाणयितव्ये। न शास्त्रैकगम्यमिदं ज्ञानं किंतु
-प्रत्यक्षप्रमेयमित्याह -- **किञ्चेति।** प्रत्यक्षमवगमो मानमस्मिन्निति
-तथा; यद्वावगम्यत इत्यवगमः फलं प्रत्यक्षोऽवगमोऽस्येति दृष्टफलत्वं
-ज्ञानस्योच्यते। धर्म्यमित्येतद्व्याकरोति -- **अनपेतमिति।** धर्मस्येव
-तस्य क्लेशसाध्यत्वमाशङ्क्याह -- **एवमपीति।** तत्र रत्नविषयं विवेकज्ञानं
-संप्रयोगादुपदेशापेक्षादनायासेन दृष्टं तथेदं ब्रह्मज्ञानमित्याह --
-**तथेति।** अव्ययमिति विशेषणमाशङ्कापूर्वकं विवृणोति -- **तत्रेत्यादिना।**
-व्यवहारभूमिः सप्तम्यर्थः। ज्ञानस्याक्षयफलत्वे फलितमाह -- **अत इति।**
+॥9.2॥ तदाभिमुख्यसिद्धये तज्ज्ञानं स्तौति -- **तच्चेति।** ब्रह्मविद्या विद्यानां राजा श्रेष्ठेत्यत्र हेतुमाह -- **दीप्तीति।** कुतो ब्रह्मविद्याया विद्यान्तरेभ्यो दीप्त्यतिशयवत्त्वं तदाह -- **दीप्यते हीति।** दृश्यते हि विद्वदन्तरेभ्यो लोके पूजातिरेको ब्रह्मविदामिति भावः।
+
+</details>
+
+</details>
+
+  
+तथा **राजगुह्यं** गुह्यानां राजा।   
+**पवित्रं** पावनं **इदम् उत्तमं** सर्वेषां पावनानां शुद्धि-कारणं ब्रह्म-ज्ञानम् उत्कृष्टतमम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, this knowledge of Brahman shines most brilliantly among all kiinds of learning \[The word raja means a king, or figuratively, the greatest; or, derived from the root raj, to shine, it may mean shining.-Tr.\] So also, idam, this; is raja-guhyam, the Sovereign Profundity, the kind among profundities; uttamam, the best; pavitram, sanctifier. This knowledge of Brahman, which sanctifies all things that purify, is the greatest. Shine it reduces to ashes in a moment (the results of) all actions-righteous, unrighteous and others-together with their roots, accumulated over many thousands of births, therefore, what to speak of its sanctifying power!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ब्रह्मविद्या सब विद्याओंमें अतिशय देदीप्यमान है यह प्रसिद्ध ही है। तथा ( यह ज्ञान ) समस्त गुप्त रखनेयोग्य भावोंका भी राजा है।
+
+</details>
+
+</details>
+
+  
+अनेक-जन्म-सहस्र-संचितम् अपि धर्माधर्मादि समूलं कर्म क्षणमात्राद् एव भस्मीकरोति इत्य्-अतः  
+किं तस्य पावनत्वं वक्तव्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, it is pratyaksavagamam, directly realizable, directly perceivable like happiness etc. Even though possessed of many alities, a thing may be noticed to be contrary to righteousness. The knowledge of the Self is not opposed to righteousness, in that way, but it is dharmyam, righteous, not divorced from righteousness. Eeve so, it may be difficult to practice.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+एवं यह बड़ा पवित्र और उत्तम भी है; अर्थात् सम्पूर्ण पवित्र करनेवालोंको पवित्र करनेवाला यह ब्रह्मज्ञान सबसे उत्कृष्ट है। जो अनेक सहस्र जन्मोंमें इकट्ठे हुए पुण्य पापादि कर्मोंको क्षणमात्रमें मूलसहित भस्म कर देता है उसकी पवित्रताका क्या कहना है साथ ही यह ज्ञान प्रत्यक्ष अनुभवमें आनेवाला है; अर्थात् सुख आदिकी भाँति जिसका प्रत्यक्ष अनुभव हो सके; ऐसा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उत्कृष्टतमं शुद्धिकारणं ब्रह्मज्ञानमित्येतदुपपादयति -- **अनेकेति।** तत्र च श्रुतिस्मृती प्रमाणयितव्ये।
+
+</details>
+
+</details>
+
+  
+किञ्च -- **प्रत्यक्षावगमं** प्रत्यक्षेण सुखादेर् इव अवगमो यस्य तत् प्रत्यक्षावगमम्।   
+अनेक-गुणवतो ऽपि धर्म-विरुद्धत्वं दृष्टम्; न तथा आत्म-ज्ञानं धर्मविरोधि; किंतु **धर्म्यं** धर्माद् अनपेतम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence the Lord says it is susukham, very easy; kartum to practise, like the knowledge of the distinction among jewels. It is seen (in the world) that, actions which reire little effort and are accomplished easily yield meagre results, whereas those that are difficult to accomplish yield great results.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अनेक गुणोंसे युक्त वस्तुका भी धर्मसे विरोध देखा जाता है; परंतु आत्मज्ञान उनकी तरह धर्मविरोधी नहीं है बल्कि धर्म्य -- धर्ममय है अर्थात् धर्मसे युक्त है। ऐसा पदार्थ भी दुःसम्पाद्य ( प्राप्त करनेमें बड़ा कठिन ) हो सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न शास्त्रैकगम्यमिदं ज्ञानं किंतु प्रत्यक्षप्रमेयमित्याह -- **किञ्चेति।** प्रत्यक्षमवगमो मानमस्मिन्निति तथा; यद्वावगम्यत इत्यवगमः फलं प्रत्यक्षोऽवगमोऽस्येति दृष्टफलत्वं ज्ञानस्योच्यते। धर्म्यमित्येतद्व्याकरोति -- **अनपेतमिति।**
+
+</details>
+
+</details>
+
+  
+एवम् अपि; स्याद् दुःख-संपाद्यमित्यत  
+आह -- सुसुखं **कर्तुम्;** यथा रत्न-विवेक-विज्ञानम्।   
+तत्र अल्पायासानामन्येषां कर्मणां सुख-संपाद्यानाम् अल्प-फलत्वं दुष्कराणां च महाफलत्वं दृष्टम् इति; इदं तु सुख-संपाद्यत्वात् फल-क्षयात् व्येति इति प्राप्ते; आह -- **अव्ययम्** इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus the contingency arises that this (knowledge of Brahman), however. which is easily attained, perishes when its result gets exhausted. Therefore the Lord says it is avyayam, imperishable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये कहते हैं कि वह ज्ञान रत्नोंके विवेकविज्ञानकी भाँति समझनेमें बड़ा सुगम है। परंतु संसारमें अल्प परिश्रमसे सुखपूर्वक सम्पन्न होनेवाले कर्मोंका अल्प फल और कठिनतासे सम्पन्न होनेवाले कर्मोंका महान् फल देखा गया है; अतः यह ज्ञान भी सुगमतासे सम्पन्न होनेवाला होनेके कारण अपने फलका क्षय होनेपर क्षीण हो जायगा; ऐसी शङ्का प्राप्त होनेपर कहते हैं -- यह ज्ञान अव्यय है अर्थात् कर्मोंकी भाँति फलनाशके द्वारा इसका नाश नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+धर्मस्येव तस्य क्लेशसाध्यत्वमाशङ्क्याह -- **एवमपीति।** तत्र रत्नविषयं विवेकज्ञानं संप्रयोगादुपदेशापेक्षादनायासेन दृष्टं तथेदं ब्रह्मज्ञानमित्याह -- **तथेति।** अव्ययमिति विशेषणमाशङ्कापूर्वकं विवृणोति -- **तत्रेत्यादिना।** व्यवहारभूमिः सप्तम्यर्थः। ज्ञानस्याक्षयफलत्वे फलितमाह -- **अत इति।**
+
+</details>
+
+</details>
+
+  
+न अस्य फलतः कर्मवत् व्ययः अस्तीति अव्ययम्।   
+अतः श्रद्धेयम् आत्म-ज्ञानम्॥   
+ये पुनः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From the point of view of its result, it is not perishable like (the results of) actions. Hence the knowledge of the Self should be highly regarded.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः यह आत्मज्ञान श्रद्धा करने योग्य है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -359,5 +409,4 @@ The Sovereign Science, the Sovereign Secret, the Supreme Purifier is this; immed
 ननु वक्ष्यमाण-ज्ञानस्याति–सुलभत्वेन सर्वे तद् अवष्टभ्य  
 त्वामेव प्रपद्यन्ते यदि तदा संसारिणां मृग्यत्वात् संसार-निवर्तक-शास्त्रस्य वैरल्यं स्याद् इत्य् अपेक्षायाम् अशुद्ध-चित्तानां तत्र श्रद्धा ऽनुदयेन  
 संसार-कलनाग्रौव्यात् तन्-निवर्तक-शास्त्रस्य नार्किंचित्करतेत्याह—
-</details>
 </details>

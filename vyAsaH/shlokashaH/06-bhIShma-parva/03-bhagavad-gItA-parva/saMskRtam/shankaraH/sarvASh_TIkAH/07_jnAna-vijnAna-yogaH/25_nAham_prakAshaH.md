@@ -6,79 +6,66 @@ title = "25 नाहम् प्रकाशः"
 
 ॥7.25॥ **नाहं प्रकाशः सर्वस्य** लोकस्य  
 केषांचिद् एव मद्-भक्तानां प्रकाशो ऽहम्  
-इत्य् अभिप्रायः।  
+इत्य् अभिप्रायः।   
 **योगम् आयासम् आवृतः** योगः गुणानां युक्तिः घटनं  
 सैव माया योगमाया  
-तया योगमायया समावृतः संछन्नः इत्य् अर्थः।  
-अत एव  
-**मूढो लोको ऽयं नाभिजानाति माम् अजम् अव्ययम्**॥  
-यया योगमायया समावृतं मां लोको नाभिजानाति  
-नासौ योगमाया मदीया सती  
-मम, ईश्वरस्य मायाविनो ज्ञानं प्रतिबध्नाति -  
-यथा अन्यस्यापि मायाविनो मायाज्ञानं, तद्वत्॥  
-  
-यतः एवम् अतः
-</details>
+तया योगमायया समावृतः संछन्नः इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.25॥ **नाहं प्रकाशः सर्वस्य** लोकस्य  
-केषांचिद् एव मद्-भक्तानां प्रकाशो ऽहम्  
-इत्यभिप्रायः।  
-**योगमायासमावृतः** योगः गुणानां युक्तिः घटनं  
-सैव माया योगमाया  
-तया योगमायया समावृतः संछन्नः इत्यर्थः।  
-अत एव  
-**मूढो लोको ऽयं नाभिजानाति माम् अजम् अव्ययम्**॥  
-यया योगमायया समावृतं मां लोको नाभिजानाति  
-नासौ योगमाया मदीया सती  
-मम, ईश्वरस्य मायाविनो ज्ञानं प्रतिबध्नाति -  
-यथा अन्यस्यापि मायाविनो मायाज्ञानं, तद्वत्॥  
-  
-यतः एवम् अतः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.25 Yoga-maya-samavrtah, being enveloped by yoga-maya-Yoga means the
-combination, the coming together, of the (three) gunas; that
-(combination) is itself maya, yoga-maya; being enveloped, i.e. veiled,
-by that yoga-maya; aham, I; na prakasah, do not become manifest;
-sarvasya, to all, to the world. The idea is that I become manifest only
-to some devotees of Mine. For this very reason, ayam, this; mudhah,
-deluded; lokah, world; na abhijanati, does not know; mam, Me; who am
-ajam, birthless; and avyayam, undecaying. \[In verse 13 the reason for
-the non-realization of the supreme, unalified Brahman was stated. The
-present verse states the reason for the non-realization of the alified
-Brahman.\] 'That yoga-maya, because of My being covered by which the
-world does not know Me- that yoga-maya, since it belongs to Me, does not
-obstruct the knowlege of Me who am God, the possessor of maya, just as
-the magic of any other magician does not cover his knowledge.' Since
-this is so, therefore-
+7.25 Yoga-maya-samavrtah, being enveloped by yoga-maya-Yoga means the combination, the coming together, of the (three) gunas; that (combination) is itself maya, yoga-maya; being enveloped, i.e. veiled, by that yoga-maya; aham, I; na prakasah, do not become manifest; sarvasya, to all, to the world.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.25॥ उनका वह अज्ञान किस कारणसे है सो बतलाते हैं तीनों गुणोंके
-मिश्रणका नाम योग है और वही माया है उस योगमायासे आच्छादित हुआ मैं समस्त
-प्राणिसमुदायके लिये प्रकट नहीं रहता हूँ अभिप्राय यह कि किन्हींकिन्हीं
-भक्तोंके लिये ही मैं प्रकट होता हूँ। इसलिये यह मूढ़ जगत् ( प्राणिसमुदाय
-) मुझ जन्मरहित अविनाशी परमात्माको नहीं जानता।
+॥7.25॥ उनका वह अज्ञान किस कारणसे है सो बतलाते हैं तीनों गुणोंके मिश्रणका नाम योग है और वही माया है उस योगमायासे आच्छादित हुआ मैं समस्त प्राणिसमुदायके लिये प्रकट नहीं रहता हूँ अभिप्राय यह कि किन्हींकिन्हीं भक्तोंके लिये ही मैं प्रकट होता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.25॥ अविवेक-रूपम् अज्ञानं भगवन्-निष्ठा-प्रतिबन्धकमुक्तं तस्मिन्नपि निमित्तं
-प्रश्न-पूर्वकम् अनाद्य्-अज्ञानम् उपन्यस्यति **तदीयमज्ञानमित्यादिना।**
-त्रिभिर् गुणमयैर् इत्य् अनौपाधिक-रूपस्याप्रतिपत्तौ कारणम् उक्तम् अत्र तु
-सोपाधिकस्यापीति विशेषं गृहीत्वा व्याचष्टे **नाहम् इति।** तर्हि
-भगवद्-भक्तिर् अनुपयुक्तेत्याशङ्क्याह **केषांचिदिति।** सर्वस्य लोकस्य न
-प्रकाशोऽहमित्य्-अत्र हेतुम् आह **योगेति।**
-अनाद्य-निर्वाच्याज्ञानाच्छन्नत्वाद् एव  
-मद्-विषये लोकस्य मौढ्यं ततश् च
-मदीय-स्वरूप–विवेकाभावान् मन्-निष्ठत्व-राहित्यमित्याह **अतएवेति।**
+॥7.25॥ अविवेक-रूपम् अज्ञानं भगवन्-निष्ठा-प्रतिबन्धकमुक्तं तस्मिन्नपि निमित्तं प्रश्न-पूर्वकम् अनाद्य्-अज्ञानम् उपन्यस्यति **तदीयमज्ञानमित्यादिना।** त्रिभिर् गुणमयैर् इत्य् अनौपाधिक-रूपस्याप्रतिपत्तौ कारणम् उक्तम् अत्र तु सोपाधिकस्यापीति विशेषं गृहीत्वा व्याचष्टे **नाहम् इति।** तर्हि भगवद्-भक्तिर् अनुपयुक्तेत्याशङ्क्याह **केषांचिदिति।** सर्वस्य लोकस्य न प्रकाशोऽहमित्य्-अत्र हेतुम् आह **योगेति।** अनाद्य-निर्वाच्याज्ञानाच्छन्नत्वाद् एव  
+मद्-विषये लोकस्य मौढ्यं ततश् च मदीय-स्वरूप–विवेकाभावान् मन्-निष्ठत्व-राहित्यमित्याह **अतएवेति।**
+
+</details>
+
+</details>
+
+  
+अत एव  
+**मूढो लोको ऽयं नाभिजानाति माम् अजम् अव्ययम्**॥   
+यया योगमायया समावृतं मां लोको नाभिजानाति  
+नासौ योगमाया मदीया सती  
+मम, ईश्वरस्य मायाविनो ज्ञानं प्रतिबध्नाति -  
+यथा अन्यस्यापि मायाविनो मायाज्ञानं, तद्वत्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is that I become manifest only to some devotees of Mine. For this very reason, ayam, this; mudhah, deluded; lokah, world; na abhijanati, does not know; mam, Me; who am ajam, birthless; and avyayam, undecaying. \[In verse 13 the reason for the non-realization of the supreme, unalified Brahman was stated. The present verse states the reason for the non-realization of the alified Brahman.\] 'That yoga-maya, because of My being covered by which the world does not know Me- that yoga-maya, since it belongs to Me, does not obstruct the knowlege of Me who am God, the possessor of maya, just as the magic of any other magician does not cover his knowledge.' Since this is so, therefore-
+
+</details>
+
+</details>
+
+  
+  
+यतः एवम् अतः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये यह मूढ़ जगत् ( प्राणिसमुदाय ) मुझ जन्मरहित अविनाशी परमात्माको नहीं जानता।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -309,5 +296,4 @@ I am not manifest to all, veiled (as I am) by Yoga-Mâyâ. This deluded world kn
 किम् इति तत्राह अजमव्ययमिति ।  
 षड्भाव–विकार-रहितत्वेनाविद्या-द्वयातीतम् इति न जानातीत्यर्थः ।  
 यथा त्वां लोको न जनाति तथा त्वम् अपि लोकं न जानासीत्यत आह-
-</details>
 </details>

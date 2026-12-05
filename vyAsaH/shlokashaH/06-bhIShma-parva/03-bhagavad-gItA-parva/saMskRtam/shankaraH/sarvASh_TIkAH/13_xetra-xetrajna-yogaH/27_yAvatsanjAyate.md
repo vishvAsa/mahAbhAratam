@@ -5,146 +5,150 @@ title = "27 यावत्सञ्जायते"
 <details><summary>शङ्करः</summary>
 
 ॥13.27॥ --,**यावत्** यत् किञ्चित् **संजायते** समुत्पद्यते **सत्त्वं** वस्तु किम् अविशेषेण नेत्याह -- **स्थावर-जङ्गमं** स्थावरं जङ्गमं च **क्षेत्र-क्षेत्रज्ञ-संयोगात् तत्** जायते  
-इत्य् एवं विद्धि जानीहि **भरतर्षभ**॥  
-  
-कः पुनः अयं क्षेत्र-क्षेत्र-ज्ञयोः संयोगः अभिप्रेतः  
-न तावत् रज्ज्व् एव घटस्य अवयव-संश्लेष-द्वारकः संबन्ध-विशेषः संयोगः क्षेत्रेण क्षेत्रज्ञस्य संभवति; आकाशवत् निरवयवत्वात्।  
-नापि समवाय-लक्षणः तन्तुपटयोर् इव  
-क्षेत्र-क्षेत्र-ज्ञयोः इतरेतर-कार्य-कारण-भावानभ्युपगमात् इति; उच्यते --  
-क्षेत्र-क्षेत्र-ज्ञयोः विषय-विषयिणोः भिन्न-स्वभावयोः इतरेतर तद् धर्माध्यास-लक्षणः संयोगः  
-क्षेत्र-क्षेत्रज्ञ–स्वरूप–विवेकाभाव-निबन्धनः; रज्जु-शुक्तिकादीनां तद् विवेक-ज्ञानाभावात् अध्यारोपित-सर्प-रजतादि-संयोगवत्।  
-सः अयं अध्यास-स्वरूपः क्षेत्र-क्षेत्रज्ञ-संयोगः मिथ्या-ज्ञान-लक्षणः।  
-यथाशास्त्रं क्षेत्र-क्षेत्रज्ञ-लक्षण-भेद-परिज्ञान-पूर्वकं प्राक् दर्शित-रूपात् क्षेत्रात् मुञ्जाद् इव इषीकां यथोक्त-लक्षणं क्षेत्र-ज्ञं प्रविभज्य  
-न सत्तन्नासदुच्यते इत्य् अनेन निरस्त-सर्वोपाधि-विशेषं ज्ञेयं ब्रह्मस्वरूपेण यः पश्यति; क्षेत्रं च माया-निर्मित-हस्ति-स्वप्न-दृष्टवस्तु-गन्धर्व-नगरादिवत् असद् एव सद् इव अवभासते  
-इति एवं निश्चित-विज्ञानः यः; तस्य यथोक्त-सम्यग्-दर्शन-विरोधात् अपगच्छति मिथ्याज्ञानम्।  
-तस्य जन्म-हेतोः अपगमात् य एवं वेत्ति  
-पुरुषं प्रकृतिं च गुणैः सह (गीता 13।23) इत्य्-अनेन विद्वान् भूयः न अभिजायते  
-इति यत् उक्तम्; तत् उपपन्नम् उक्तम्॥  
-न स भूयो ऽभिजायते इति सम्यग्-दर्शन-फलम् अविद्यादि-संसार-बीज-निवृत्ति-द्वारेण जन्माभावः उक्तः।  
-जन्म-कारणं च अविद्या-निमित्तकः क्षेत्र-क्षेत्रज्ञ-संयोगः उक्तः  
-अतः तस्याः अविद्यायाः निवर्तकं सम्यग्-दर्शनम् उक्तम् अपि पुनः शब्दान्तरेण उच्यते --,
-</details>
+इत्य् एवं विद्धि जानीहि **भरतर्षभ**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.27॥ --,**यावत्** यत् किञ्चित् **संजायते** समुत्पद्यते **सत्त्वं** वस्तु किम् अविशेषेण नेत्याह -- **स्थावरजङ्गमं** स्थावरं जङ्गमं च **क्षेत्रक्षेत्रज्ञसंयोगात् तत्** जायते इत्येवं विद्धि जानीहि **भरतर्षभ**॥  
-  
-कः पुनः अयं क्षेत्रक्षेत्रज्ञयोः संयोगः अभिप्रेतः न तावत् रज्ज्वेव घटस्य अवयवसंश्लेषद्वारकः संबन्धविशेषः संयोगः क्षेत्रेण क्षेत्रज्ञस्य संभवति; आकाशवत् निरवयवत्वात्। नापि समवायलक्षणः तन्तुपटयोरिव क्षेत्रक्षेत्रज्ञयोः इतरेतरकार्यकारणभावानभ्युपगमात् इति; उच्यते -- क्षेत्रक्षेत्रज्ञयोः विषयविषयिणोः भिन्नस्वभावयोः इतरेतरतद्धर्माध्यासलक्षणः संयोगः क्षेत्रक्षेत्रज्ञस्वरूपविवेकाभावनिबन्धनः; रज्जुशुक्तिकादीनां तद्विवेकज्ञानाभावात् अध्यारोपितसर्परजतादिसंयोगवत्। सः अयं अध्यासस्वरूपः क्षेत्रक्षेत्रज्ञसंयोगः मिथ्याज्ञानलक्षणः। यथाशास्त्रं क्षेत्रक्षेत्रज्ञलक्षणभेदपरिज्ञानपूर्वकं प्राक् दर्शितरूपात् क्षेत्रात् मुञ्जादिव इषीकां यथोक्तलक्षणं क्षेत्रज्ञं प्रविभज्य न सत्तन्नासदुच्यते इत्यनेन निरस्तसर्वोपाधिविशेषं ज्ञेयं ब्रह्मस्वरूपेण यः पश्यति; क्षेत्रं च मायानिर्मितहस्तिस्वप्नदृष्टवस्तुगन्धर्वनगरादिवत् असदेव सदिव अवभासते इति एवं निश्चितविज्ञानः यः; तस्य यथोक्तसम्यग्दर्शनविरोधात् अपगच्छति मिथ्याज्ञानम्। तस्य जन्महेतोः अपगमात् य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह (गीता 13।23) इत्यनेन विद्वान् भूयः न अभिजायते इति यत् उक्तम्; तत् उपपन्नमुक्तम्॥ न स भूयोऽभिजायते इति सम्यग्दर्शनफलम् अविद्यादिसंसारबीजनिवृत्तिद्वारेण जन्माभावः उक्तः। जन्मकारणं च अविद्यानिमित्तकः क्षेत्रक्षेत्रज्ञसंयोगः उक्तः अतः तस्याः अविद्यायाः निवर्तकं सम्यग्दर्शनम् उक्तमपि पुनः शब्दान्तरेण उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.27 Bharatarsabha, O scion of the Bharata dynasty; yavat kincit,
-whatever; sattvam, object;-as to whether they are without exception the
-Lord says-sthavara-jangamam, moving or non-moving; sanjayate, comes into
-being; viddhi, know; tat, that; as originating
-ksetra-ksetrajna-samyogat, from the association of the field and the
-Knower of the field. Objection: What, again, is meant by this
-'association of the field and the Knower of the field'; Since the Knower
-of the field is partless like space, therefore Its conjunction with the
-field cannot be a kind of relationship like coming together of a rope
-and a pot through the contact of their parts. Nor can it be an intimate
-and inseparable relation as between a thread and a cloth, since it is
-not admitted that the field and the Knower of the field are mutually
-related by way of being cause and effect. Reply: The answer is: The
-association of the field and the Knower of the field-which are the
-object and the subject, respectively, and are of different natures-is in
-the form of superimposition of each on the other an also of their
-alities, as a conseence of the absence of discrimination between the
-real natures of the field and the Knower of the field. This is like the
-association of a rope, nacre, etc. with the superimposed snake, silver,
-etc. owing to the absence of discrimination between them. This
-association of the field and the Knower of the field in the form of
-superimposition is described as false knowledge. After having known the
-distinction between and the characteristics of the field and the Knower
-of the field according to the scriptures, and having separated, like a
-stalk from the Munjagrass, the above-described Knower of the field from
-the field whose characteristics have been shown earlier, he who realizes
-the Knowable (i.e. the Knower of the field)-which, in accordance with
-'That is neither called being nor non-being' (12), is devoid of all
-distinctions created by adjuncts- as identical with Brahman; and he who
-has the firm realization that the field is surely unreal like an
-elephant created by magic, a thing seen in a dream, an imaginary city
-seen in the sky, etc., and it appears as though real-for him false
-knowledge becomes eradicated, since it is opposed to the right knowledge
-described above. Since the cause of his rirth has been eliminated.
-therefore what was said in, 'He who knows thus the Person and Nature
-along with the alities৷৷.', that the man of realization is not born
-again (23), has been a reasonable statement. In 'He৷৷.will not be born
-again' (23) has been stated the result of right knowledge, which is the
-absence of birth owing to the destruction of ignorance etc., the seeds
-of worldly existence. The cause of birth, viz the association of the
-field and the Knower of the field brought about by ignorance, has also
-been stated. Hence, although right knowledge, which is the remover of
-that ignorance, has been spoken of, still it is being stated over again
-in other words:
+13.27 Bharatarsabha, O scion of the Bharata dynasty; yavat kincit, whatever; sattvam, object;-as to whether they are without exception the Lord says-sthavara-jangamam, moving or non-moving; sanjayate, comes into being; viddhi, know; tat, that; as originating ksetra-ksetrajna-samyogat, from the association of the field and the Knower of the field. Objection: What, again, is meant by this 'association of the field and the Knower of the field'; Since the Knower of the field is partless like space, therefore Its conjunction with the field cannot be a kind of relationship like coming together of a rope and a pot through the contact of their parts.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.27॥ क्षेत्रज्ञ और ईश्वरकी एकताविषयक ज्ञान मोक्षका साधन है; यह बात
-यज्ज्ञात्वामृतमश्नुते इस वाक्यसे कही; परंतु वह ज्ञान किस कारणसे मोक्षका
-साधन है उस कारणको दिखानेके लिये यह श्लोक आरम्भ किया जाता है --, हे
-भरतश्रेष्ठ जो कुछ भी वस्तु उत्पन्न होती है; क्या यहाँ समानभावसे
-वस्तुमात्रका ग्रहण है इसपर कहते हैं कि जो कुछ स्थावरजंगम यानी चर और अचर
-वस्तु उत्पन्न होती है; वह सब क्षेत्र और क्षेत्रज्ञके संयोगसे ही उत्पन्न
-होती है; इस प्रकार तू जान। पू₀ -- इस क्षेत्र और क्षेत्रज्ञके संयोगसे
-क्या अभिप्राय है क्योंकि क्षेत्रज्ञ; आकाशके समान अवयवरहित है; इसलिये
-उसका क्षेत्रके साथ रस्सीसे घड़ेके सम्बन्धकी भाँति; अवयवोंके संसर्गसे
-होनेवाला सम्बन्धरूप संयोग नहीं हो सकता। वैसे ही आपसमें एकदूसरेका
-कार्यकारणभाव न होनेसे सूत और कपड़ेकी भाँति; क्षेत्र और क्षेत्रज्ञका
-समवायसम्बन्धरूप संयोग भी नहीं बन सकता। उ₀ -- बताया जाता है; ( सुनो )।
-क्षेत्र और क्षेत्रज्ञ; जो कि विषय और विषयी तथा भिन्न स्वभाववाले हैं;
-उनका; अन्यमें अन्यके धर्मोंका अध्यासरूप संयोग है; यह संयोग रज्जु और सीप
-आदिमें उनके स्वरूपसम्बन्धी ज्ञानके अभावसे अध्यारोपित सर्प और चाँदी आदिके
-संयोगकी भाँति; क्षेत्र और क्षेत्रज्ञके वास्तविक स्वरूपको न जाननेके कारण
-है। ऐसा यह अध्यासस्वरूप क्षेत्र और क्षेत्रज्ञका संयोग मिथ्या ज्ञान है।
-जो पुरुष शास्त्रोक्त रीतिसे क्षेत्र और क्षेत्रज्ञके लक्षण और भेदको
-जानकर; पहले जिसका स्वरूप दिखलाया गया है; उस क्षेत्रसे मूँजमेंसे सींक अलग
-करनेकी भाँति पूर्वोक्त लक्षणोंसे युक्त क्षेत्रज्ञको अलग करके देखता है
-अर्थात् उस ज्ञेयस्वरूप क्षेत्रज्ञको न सत्तन्नासदुच्यते इस वाक्यानुसार
-समस्त उपाधिरूप विशेषताओंसे अतीत ब्रह्मस्वरूपसे देख लेता है। तथा जो
-क्षेत्रको मायासे रचे हुए हाथी; स्वप्नमें देखी हुई वस्तु या गन्धर्वनगर
-आदिकी भाँति यह वास्तवमें नहीं है तो भी सत्की भाँति प्रतीत होता है; ऐसे
-निश्चयपूर्वक जान लेता है; उसका मिथ्याज्ञान उपर्युक्त यथार्थ ज्ञानसे
-विरुद्ध होनेके कारण नष्ट हो जाता है। पुनर्जन्मके कारणरूप उस
-मिथ्याज्ञानका अभाव हो जानेपर य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह इस
-श्लोकसे जो यह कहा गया है कि विद्वान् पुनः उत्पन्न नहीं होता सो
-युक्तियुक्त ही है।
+॥13.27॥ क्षेत्रज्ञ और ईश्वरकी एकताविषयक ज्ञान मोक्षका साधन है; यह बात यज्ज्ञात्वामृतमश्नुते इस वाक्यसे कही; परंतु वह ज्ञान किस कारणसे मोक्षका साधन है उस कारणको दिखानेके लिये यह श्लोक आरम्भ किया जाता है --, हे भरतश्रेष्ठ जो कुछ भी वस्तु उत्पन्न होती है; क्या यहाँ समानभावसे वस्तुमात्रका ग्रहण है इसपर कहते हैं कि जो कुछ स्थावरजंगम यानी चर और अचर वस्तु उत्पन्न होती है; वह सब क्षेत्र और क्षेत्रज्ञके संयोगसे ही उत्पन्न होती है; इस प्रकार तू जान।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.26॥ ऐक्यधीर्मुक्ति-हेतुर् इति प्राग् उक्तम् अनूद्य प्रश्न-पूर्वकं
-जिज्ञासित-हेतुपरत्वेन श्लोकम् अवतारयति -- **क्षेत्रेति।** सर्वस्य
-प्राणि-जातस्य क्षेत्र-क्षेत्रज्ञ-संबन्धाधीना
-यस्माद् उत्पत्तिस्तस्मात् क्षेत्रज्ञात्मक-परमात्मातिरेकेण
-प्राणि-निकायस्याभावाद् ऐक्य-ज्ञानाद् एव मुक्तिर् इत्याह -- **कस्माद् इति।**
-क्षेत्र-क्षेत्रज्ञ-संबन्धम् उक्तम् आक्षिपति -- **कः पुनर् इति।** क्षेत्रज्ञस्य
-क्षेत्रेण संबन्धः संयोगो वा समवायो वेति विकल्प्याद्यं दूषयति -- **न
-तावद् इति।** द्वितीयं निरस्यति -- **नापीति।** वास्तव-संबन्धाभावे ऽपि
-तयोर् अध्यास-स्वरूपः सो ऽस्तीति परिहरति -- **उच्यत इति।** भिन्न-स्वभावत्वे
-हेतुम् आह -- **विषयेति।** इतरेतरवत् क्षेत्रे क्षेत्रज्ञे वा तद् धर्मस्य
-क्षेत्रानधिकरणस्य क्षेत्रज्ञ-गतस्य चैतन्यस्य क्षेत्र-ज्ञानाधारस्य च
-क्षेत्र-निष्ठस्य जाड्यादेर् आरोपरूपो योगस् तयोर् इत्य् आह -- **इतरेति।** तत्र
-निमित्तम् आह -- **क्षेत्रेति।** अविवेकाद् आरोपित-संयोगे दृष्टान्तम् आह --
-**रज्जि्वति।** उक्तं संबन्धं निगमयति -- **सोऽयमिति।** तस्य
-निवृत्ति-योग्यत्वं सूचयति -- **मिथ्येति।** कथं तर्हि मिथ्याज्ञानस्य
-निवृत्तिर् इत्य् आशङ्क्याह -- **यथेति।**योऽयं विज्ञानमयः प्राणेषु इत्यादि
-त्वं-पदार्थ-विषयं शास्त्रम् अनुसृत्य विवेक-ज्ञानम् आपाद्य
-महा-भूतादि-धृत्यन्तात् क्षेत्राद् उपद्रष्टृत्वादि-लक्षणं प्राग्-उक्तं
-क्षेत्रज्ञं मुञ्जेषीका-न्यायेन विविच्य  
-सर्वोपाधि-विनिर्मुक्तं ब्रह्म
-स्वरूपेण ज्ञेयं योऽनुभवति तस्य मिथ्या-ज्ञानम् अपगच्छतीति संबन्धः।  
-कथम् अस्य
-निर्विशेषत्वं क्षेत्रज्ञस्य सविशेषत्व-हेतोः सत्त्वाद् इत्याशङ्क्याह --
-**क्षेत्रं चेति।** बहुदृष्टान्तोक्तेर्बहु-विधत्वं क्षेत्रस्य द्योत्यते।
-उक्त-ज्ञानान् मिथ्या-ज्ञानापगमे हेतुम् आह -- **यथोक्तेति।** तथापि कथं
-पुरुषार्थ-सिद्धिः कालान्तरे तुल्य-जातीय–मिथ्या-ज्ञानोदय-संभवाद् इत्याशङ्क्याह
--- **तस्येति।** सम्यग्-ज्ञानाद् अज्ञान तत्-कार्य-निवृत्त्या मुक्तिर् इति स्थिते
-फलितम् आह -- **य एवम् इति।**
+॥13.26॥ ऐक्यधीर्मुक्ति-हेतुर् इति प्राग् उक्तम् अनूद्य प्रश्न-पूर्वकं जिज्ञासित-हेतुपरत्वेन श्लोकम् अवतारयति -- **क्षेत्रेति।**
+
+</details>
+
+</details>
+
+  
+  
+कः पुनः अयं क्षेत्र-क्षेत्र-ज्ञयोः संयोगः अभिप्रेतः  
+न तावत् रज्ज्व् एव घटस्य अवयव-संश्लेष-द्वारकः संबन्ध-विशेषः संयोगः क्षेत्रेण क्षेत्रज्ञस्य संभवति; आकाशवत् निरवयवत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Nor can it be an intimate and inseparable relation as between a thread and a cloth, since it is not admitted that the field and the Knower of the field are mutually related by way of being cause and effect. Reply: The answer is: The association of the field and the Knower of the field-which are the object and the subject, respectively, and are of different natures-is in the form of superimposition of each on the other an also of their alities, as a conseence of the absence of discrimination between the real natures of the field and the Knower of the field.
+
+</details>
+
+</details>
+
+  
+नापि समवाय-लक्षणः तन्तुपटयोर् इव  
+क्षेत्र-क्षेत्र-ज्ञयोः इतरेतर-कार्य-कारण-भावानभ्युपगमात् इति; उच्यते --  
+क्षेत्र-क्षेत्र-ज्ञयोः विषय-विषयिणोः भिन्न-स्वभावयोः इतरेतर तद् धर्माध्यास-लक्षणः संयोगः  
+क्षेत्र-क्षेत्रज्ञ–स्वरूप–विवेकाभाव-निबन्धनः; रज्जु-शुक्तिकादीनां तद् विवेक-ज्ञानाभावात् अध्यारोपित-सर्प-रजतादि-संयोगवत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is like the association of a rope, nacre, etc. with the superimposed snake, silver, etc. owing to the absence of discrimination between them. This association of the field and the Knower of the field in the form of superimposition is described as false knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू₀ -- इस क्षेत्र और क्षेत्रज्ञके संयोगसे क्या अभिप्राय है क्योंकि क्षेत्रज्ञ; आकाशके समान अवयवरहित है; इसलिये उसका क्षेत्रके साथ रस्सीसे घड़ेके सम्बन्धकी भाँति; अवयवोंके संसर्गसे होनेवाला सम्बन्धरूप संयोग नहीं हो सकता। वैसे ही आपसमें एकदूसरेका कार्यकारणभाव न होनेसे सूत और कपड़ेकी भाँति; क्षेत्र और क्षेत्रज्ञका समवायसम्बन्धरूप संयोग भी नहीं बन सकता। उ₀ -- बताया जाता है; ( सुनो )। क्षेत्र और क्षेत्रज्ञ; जो कि विषय और विषयी तथा भिन्न स्वभाववाले हैं; उनका; अन्यमें अन्यके धर्मोंका अध्यासरूप संयोग है; यह संयोग रज्जु और सीप आदिमें उनके स्वरूपसम्बन्धी ज्ञानके अभावसे अध्यारोपित सर्प और चाँदी आदिके संयोगकी भाँति; क्षेत्र और क्षेत्रज्ञके वास्तविक स्वरूपको न जाननेके कारण है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वस्य प्राणि-जातस्य क्षेत्र-क्षेत्रज्ञ-संबन्धाधीना यस्माद् उत्पत्तिस्तस्मात् क्षेत्रज्ञात्मक-परमात्मातिरेकेण प्राणि-निकायस्याभावाद् ऐक्य-ज्ञानाद् एव मुक्तिर् इत्याह -- **कस्माद् इति।** क्षेत्र-क्षेत्रज्ञ-संबन्धम् उक्तम् आक्षिपति -- **कः पुनर् इति।** क्षेत्रज्ञस्य क्षेत्रेण संबन्धः संयोगो वा समवायो वेति विकल्प्याद्यं दूषयति -- **न तावद् इति।** द्वितीयं निरस्यति -- **नापीति।** वास्तव-संबन्धाभावे ऽपि तयोर् अध्यास-स्वरूपः सो ऽस्तीति परिहरति -- **उच्यत इति।** भिन्न-स्वभावत्वे हेतुम् आह -- **विषयेति।** इतरेतरवत् क्षेत्रे क्षेत्रज्ञे वा तद् धर्मस्य क्षेत्रानधिकरणस्य क्षेत्रज्ञ-गतस्य चैतन्यस्य क्षेत्र-ज्ञानाधारस्य च क्षेत्र-निष्ठस्य जाड्यादेर् आरोपरूपो योगस् तयोर् इत्य् आह -- **इतरेति।** तत्र निमित्तम् आह -- **क्षेत्रेति।**
+
+</details>
+
+</details>
+
+  
+सः अयं अध्यास-स्वरूपः क्षेत्र-क्षेत्रज्ञ-संयोगः मिथ्या-ज्ञान-लक्षणः।   
+यथाशास्त्रं क्षेत्र-क्षेत्रज्ञ-लक्षण-भेद-परिज्ञान-पूर्वकं प्राक् दर्शित-रूपात् क्षेत्रात् मुञ्जाद् इव इषीकां यथोक्त-लक्षणं क्षेत्र-ज्ञं प्रविभज्य  
+न सत्तन्नासदुच्यते इत्य् अनेन निरस्त-सर्वोपाधि-विशेषं ज्ञेयं ब्रह्मस्वरूपेण यः पश्यति; क्षेत्रं च माया-निर्मित-हस्ति-स्वप्न-दृष्टवस्तु-गन्धर्व-नगरादिवत् असद् एव सद् इव अवभासते  
+इति एवं निश्चित-विज्ञानः यः; तस्य यथोक्त-सम्यग्-दर्शन-विरोधात् अपगच्छति मिथ्याज्ञानम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After having known the distinction between and the characteristics of the field and the Knower of the field according to the scriptures, and having separated, like a stalk from the Munjagrass, the above-described Knower of the field from the field whose characteristics have been shown earlier, he who realizes the Knowable (i.e. the Knower of the field)-which, in accordance with 'That is neither called being nor non-being' (12), is devoid of all distinctions created by adjuncts- as identical with Brahman; and he who has the firm realization that the field is surely unreal like an elephant created by magic, a thing seen in a dream, an imaginary city seen in the sky, etc., and it appears as though real-for him false knowledge becomes eradicated, since it is opposed to the right knowledge described above.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा यह अध्यासस्वरूप क्षेत्र और क्षेत्रज्ञका संयोग मिथ्या ज्ञान है। जो पुरुष शास्त्रोक्त रीतिसे क्षेत्र और क्षेत्रज्ञके लक्षण और भेदको जानकर; पहले जिसका स्वरूप दिखलाया गया है; उस क्षेत्रसे मूँजमेंसे सींक अलग करनेकी भाँति पूर्वोक्त लक्षणोंसे युक्त क्षेत्रज्ञको अलग करके देखता है अर्थात् उस ज्ञेयस्वरूप क्षेत्रज्ञको न सत्तन्नासदुच्यते इस वाक्यानुसार समस्त उपाधिरूप विशेषताओंसे अतीत ब्रह्मस्वरूपसे देख लेता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अविवेकाद् आरोपित-संयोगे दृष्टान्तम् आह -- **रज्जि्वति।** उक्तं संबन्धं निगमयति -- **सोऽयमिति।** तस्य निवृत्ति-योग्यत्वं सूचयति -- **मिथ्येति।** कथं तर्हि मिथ्याज्ञानस्य निवृत्तिर् इत्य् आशङ्क्याह -- **यथेति।**योऽयं विज्ञानमयः प्राणेषु इत्यादि त्वं-पदार्थ-विषयं शास्त्रम् अनुसृत्य विवेक-ज्ञानम् आपाद्य महा-भूतादि-धृत्यन्तात् क्षेत्राद् उपद्रष्टृत्वादि-लक्षणं प्राग्-उक्तं क्षेत्रज्ञं मुञ्जेषीका-न्यायेन विविच्य  
+सर्वोपाधि-विनिर्मुक्तं ब्रह्म स्वरूपेण ज्ञेयं योऽनुभवति तस्य मिथ्या-ज्ञानम् अपगच्छतीति संबन्धः। कथम् अस्य निर्विशेषत्वं क्षेत्रज्ञस्य सविशेषत्व-हेतोः सत्त्वाद् इत्याशङ्क्याह -- **क्षेत्रं चेति।**
+
+</details>
+
+</details>
+
+  
+तस्य जन्म-हेतोः अपगमात् य एवं वेत्ति  
+पुरुषं प्रकृतिं च गुणैः सह (गीता 13।23) इत्य्-अनेन विद्वान् भूयः न अभिजायते  
+इति यत् उक्तम्; तत् उपपन्नम् उक्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since the cause of his rirth has been eliminated. therefore what was said in, 'He who knows thus the Person and Nature along with the alities৷৷.', that the man of realization is not born again (23), has been a reasonable statement. In 'He৷৷.will not be born again' (23) has been stated the result of right knowledge, which is the absence of birth owing to the destruction of ignorance etc., the seeds of worldly existence. The cause of birth, viz the association of the field and the Knower of the field brought about by ignorance, has also been stated.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो क्षेत्रको मायासे रचे हुए हाथी; स्वप्नमें देखी हुई वस्तु या गन्धर्वनगर आदिकी भाँति यह वास्तवमें नहीं है तो भी सत्की भाँति प्रतीत होता है; ऐसे निश्चयपूर्वक जान लेता है; उसका मिथ्याज्ञान उपर्युक्त यथार्थ ज्ञानसे विरुद्ध होनेके कारण नष्ट हो जाता है। पुनर्जन्मके कारणरूप उस मिथ्याज्ञानका अभाव हो जानेपर य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह इस श्लोकसे जो यह कहा गया है कि विद्वान् पुनः उत्पन्न नहीं होता सो युक्तियुक्त ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बहुदृष्टान्तोक्तेर्बहु-विधत्वं क्षेत्रस्य द्योत्यते। उक्त-ज्ञानान् मिथ्या-ज्ञानापगमे हेतुम् आह -- **यथोक्तेति।**
+
+</details>
+
+</details>
+
+  
+न स भूयो ऽभिजायते इति सम्यग्-दर्शन-फलम् अविद्यादि-संसार-बीज-निवृत्ति-द्वारेण जन्माभावः उक्तः।   
+जन्म-कारणं च अविद्या-निमित्तकः क्षेत्र-क्षेत्रज्ञ-संयोगः उक्तः  
+अतः तस्याः अविद्यायाः निवर्तकं सम्यग्-दर्शनम् उक्तम् अपि पुनः शब्दान्तरेण उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, although right knowledge, which is the remover of that ignorance, has been spoken of, still it is being stated over again in other words:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि कथं पुरुषार्थ-सिद्धिः कालान्तरे तुल्य-जातीय–मिथ्या-ज्ञानोदय-संभवाद् इत्याशङ्क्याह -- **तस्येति।** सम्यग्-ज्ञानाद् अज्ञान तत्-कार्य-निवृत्त्या मुक्तिर् इति स्थिते फलितम् आह -- **य एवम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -274,5 +278,4 @@ He sees, who sees the Supreme Lord, remaining the same in all beings, the undyin
 क्षेत्र-क्षेत्रज्ञ-याथात्म्या-परिज्ञानात् जन्मादिः संसारो ऽविरलतापद्ं भजतीति विजानीहीत्यर्थः ।  
 क्षेत्र-क्षेत्रज्ञ-याथात्म्याज्ञान-प्रभव-संसार-निवर्तकं  
 तद् याथात्म्य-ज्ञानम् उक्तम् अपि तस्यातिसूक्ष्मत्वेन दुर्विज्ञेयत्वाद् अधिकारिभेदानुग्रहार्थं पुनः शब्दान्तरेण स्फुटयति-
-</details>
 </details>

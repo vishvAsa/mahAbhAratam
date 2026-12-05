@@ -8,54 +8,75 @@ title = "11 बलम् बलवताम्"
 तृष्णा असंनिकृष्टेषु विषयेषु रागो रञ्जना  
 प्राप्तेषु विषयेषु ताभ्यां कामरागाभ्यां विवर्जितं  
 देहादि-धारणमात्रार्थं बलं सत्त्वम् अहम् अस्मि  
-न तु यत् संसारिणां तृष्णाराग-कारणम्।  
-किञ्च **धर्माविरुद्धः** धर्मेण शास्त्रार्थेन अविरुद्धो यः प्राणिषु **भूतेषु कामः** यथा देह-धारणमात्राद्य्-अर्थः  
-अशन-पानादि-विषयः स कामः **अस्मि** हे **भरतर्षभ**॥  
-किञ्च
-</details>
+न तु यत् संसारिणां तृष्णाराग-कारणम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.11॥ **बलं** सामर्थ्यम् ओजो **बलवताम् अहम्** तच्च बलं **कामरागविवर्जितम्** कामश्च रागश्च कामरागौ कामः तृष्णा असंनिकृष्टेषु विषयेषु रागो रञ्जना प्राप्तेषु विषयेषु ताभ्यां कामरागाभ्यां विवर्जितं देहादिधारणमात्रार्थं बलं सत्त्वमहमस्मि न तु यत्संसारिणां तृष्णारागकारणम्। किञ्च **धर्माविरुद्धः** धर्मेण शास्त्रार्थेन अविरुद्धो यः प्राणिषु **भूतेषु कामः** यथा देहधारणमात्राद्यर्थः अशनपानादिविषयः स कामः **अस्मि** हे **भरतर्षभ**॥ किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.11 I am the balam, strength, ability, virility; balavatam, of the
-strong. That strength, again, is kama-raga-vivarjitam, devoid of passion
-and attachment. Kamah is passion, hankering for things not at hand.
-Ragah is attachment, fondness for things acired. I am the strength that
-is devoid of them and is necessary merely for the maintenance of the
-body etc., but not that strength of the worldly which causes hankering
-and attachment. Further, bhutesu, among creatures; I am that kamah,
-desire-such desires as for eating, drinking, etc. which are for the mere
-maintenance of the body and so on; which is dharma-aviruddhah, not
-contrary to righteousness, not opposed to scriptural injunctions;
-bharatarsabha, O scion of the Bharata dynasty. Moreover,
+7.11 I am the balam, strength, ability, virility; balavatam, of the strong. That strength, again, is kama-raga-vivarjitam, devoid of passion and attachment.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.11॥ बलवानोंका जो कामना और आसक्तिसे रहित बल ओज सामर्थ्य है वह मैं
-हूँ। ( अभिप्राय यह कि ) अप्राप्त विषयोंकी जो तृष्णा है उसका नाम काम है
-और प्राप्त विषयोंमें जो प्रीतितन्मयता है उसका नाम राग है उन दोनोंसे रहित
-केवल देह आदिको धारण करनेके लिये जो बल है वह मैं हूँ। जो संसारी जीवोंका
-बल कामना और आसक्तिका कारण है वह मैं नहीं हूँ। तथा हे भरतश्रेष्ठ
-प्राणियोंमें जो धर्मसे अविरुद्ध शास्त्रानुकूल कामना है जैसे
-देहधारणमात्रके लिये खानेपीनेकी इच्छा आदि वह ( इच्छारूप) काम भी मैं ही
-हूँ।
+॥7.11॥ बलवानोंका जो कामना और आसक्तिसे रहित बल ओज सामर्थ्य है वह मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.11॥ यच् च बलवतां बलं तद् भूते मयि तेषां प्रोतत्वमित्याह **बलम् इति।**
-कामक्रोधादि-पूर्वकस्यापि बलस्यानुमतिं वारयति **तच् चेति।**
-कामरागयोर् एकार्थत्वमाशङ्क्यार्थ-भेदम् आवेदयति **कामस्तृष्णेत्यादिना।**
-विशेषण-सामर्थ्य-सिद्धं व्यावर्त्य दर्शयति **नत्विति।**
-शास्त्रार्थाविरुद्ध-काम-भूते मयि तथा-विध-कामवतां भूतानां प्रोतत्वं
-विवक्षित्वाह **कि़ञ्चेति।** धर्माविरुद्धं काममुदाहरति **यथेति।**
+॥7.11॥ यच् च बलवतां बलं तद् भूते मयि तेषां प्रोतत्वमित्याह **बलम् इति।** कामक्रोधादि-पूर्वकस्यापि बलस्यानुमतिं वारयति **तच् चेति।**
+
+</details>
+
+</details>
+
+  
+किञ्च **धर्माविरुद्धः** धर्मेण शास्त्रार्थेन अविरुद्धो यः प्राणिषु **भूतेषु कामः** यथा देह-धारणमात्राद्य्-अर्थः  
+अशन-पानादि-विषयः स कामः **अस्मि** हे **भरतर्षभ**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Kamah is passion, hankering for things not at hand. Ragah is attachment, fondness for things acired. I am the strength that is devoid of them and is necessary merely for the maintenance of the body etc., but not that strength of the worldly which causes hankering and attachment. Further, bhutesu, among creatures; I am that kamah, desire-such desires as for eating, drinking, etc. which are for the mere maintenance of the body and so on; which is dharma-aviruddhah, not contrary to righteousness, not opposed to scriptural injunctions; bharatarsabha, O scion of the Bharata dynasty.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( अभिप्राय यह कि ) अप्राप्त विषयोंकी जो तृष्णा है उसका नाम काम है और प्राप्त विषयोंमें जो प्रीतितन्मयता है उसका नाम राग है उन दोनोंसे रहित केवल देह आदिको धारण करनेके लिये जो बल है वह मैं हूँ। जो संसारी जीवोंका बल कामना और आसक्तिका कारण है वह मैं नहीं हूँ। तथा हे भरतश्रेष्ठ प्राणियोंमें जो धर्मसे अविरुद्ध शास्त्रानुकूल कामना है जैसे देहधारणमात्रके लिये खानेपीनेकी इच्छा आदि वह ( इच्छारूप) काम भी मैं ही हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कामरागयोर् एकार्थत्वमाशङ्क्यार्थ-भेदम् आवेदयति **कामस्तृष्णेत्यादिना।** विशेषण-सामर्थ्य-सिद्धं व्यावर्त्य दर्शयति **नत्विति।**
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शास्त्रार्थाविरुद्ध-काम-भूते मयि तथा-विध-कामवतां भूतानां प्रोतत्वं विवक्षित्वाह **कि़ञ्चेति।** धर्माविरुद्धं काममुदाहरति **यथेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -171,5 +192,4 @@ And of the energetic am I the energy devoid of passion and attachment; and in (a
 यद् वा सर्व-भूतेषु तत् तद् आश्रमोक्त-धर्म-शास्त्राविरुद्धः शरीर-स्थिति-मात्र-प्रयोजकाभिलाषः कामो ऽस्मि ।  
 स्वाधिष्ठेय-प्रकृतेस् त्रि-गुणात्मकत्वेन प्राणिनाम् अपि  
 त्रैविध्यात्तेषां कारणमहमेवेत्याह—
-</details>
 </details>

@@ -12,48 +12,29 @@ title = "43 शौर्यन् तेजो"
 देय-द्रव्येषु मुक्त-हस्तता; **ईश्वर-भावश् च** ईश्वरस्य भावः;  
 प्रभु-शक्ति-प्रकटी-करणम् ईशितव्यान् प्रति; **  
 क्षात्रं कर्म** क्षत्रिय-जातेः विहितं कर्म क्षात्रं कर्म **स्वभाव-जम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.43॥ --,**शौर्यं** शूरस्य भावः; **तेजः** प्रागल्भ्यम्; **धृतिः** धारणम्; सर्वावस्थासु अनवसादः भवति यया धृत्या उत्तम्भितस्य; **दाक्ष्यं** दक्षस्य भावः; सहसा प्रत्युत्पन्नेषु कार्येषु अव्यामोहेन प्रवृत्तिः; **युद्धे चापि अपलायनम्** अपराङ्मुखीभावः शत्रुभ्यः; **दानं** देयद्रव्येषु मुक्तहस्तता; **ईश्वरभावश्च** ईश्वरस्य भावः; प्रभुशक्तिप्रकटीकरणम् ईशितव्यान् प्रति; **क्षात्रं कर्म** क्षत्रियजातेः विहितं कर्म क्षात्रं कर्म **स्वभावजम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.43 Svabhavajam, the natural; ksatra-karma, \[A variant reading is
-ksatram karma.-Tr.\] enjoined duties of the Ksatriyas, of the Ksatriya
-caste; are sauryam, heroism; tejah, boldness; dhrtih, fortitude, as is
-seen in the case of one who is not depressed under all circumstances,
-being sustained by doggedness; daksyam, capability engagement without
-confusion in duties which suddenly present them-selves; api ca, and
-also; apalayanam, not retreating; yuddhe, from battle, not fleeing from
-enemies; danam, generosity, being free in the distribution of gifts;
-isvarabhavah, lordliness, manifesting (exercising) rulership over those
-who have to be ruled.
+18.43 Svabhavajam, the natural; ksatra-karma, \[A variant reading is ksatram karma.-Tr.\] enjoined duties of the Ksatriyas, of the Ksatriya caste; are sauryam, heroism; tejah, boldness; dhrtih, fortitude, as is seen in the case of one who is not depressed under all circumstances, being sustained by doggedness; daksyam, capability engagement without confusion in duties which suddenly present them-selves; api ca, and also; apalayanam, not retreating; yuddhe, from battle, not fleeing from enemies; danam, generosity, being free in the distribution of gifts; isvarabhavah, lordliness, manifesting (exercising) rulership over those who have to be ruled.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.43॥ शौर्यशूरवीरता; तेज दूसरोंसे न दबनेका स्वभाव; धृति --
-धारणाशक्ति; जिस शक्तिसे उत्साहित हुए मनुष्यका सभी अवस्थाओंमें अनवसाद (
-नाश या शोकका अभाव ) होता है; दक्षता -- सहसा प्राप्त हुए बहुतसे
-कार्योंमें बिना घबड़ाहटके प्रवृत्त होनेका स्वभाव तथा युद्धमें न
-भागनाशत्रुको पीठ न दिखानेका भाव। दान -- देनेयोग्य पदार्थोंको खुले हाथ
-देनेका स्वभाव और ईश्वरभाव यानी जिनका शासन करना है; उनके प्रति प्रभुत्व
-प्रकट करना। ये सब क्षत्रियोंके कर्म अर्थात् क्षत्रियजातिके लिये विहित
-उनके स्वाभाविक कर्म हैं।
+॥18.43॥ शौर्यशूरवीरता; तेज दूसरोंसे न दबनेका स्वभाव; धृति -- धारणाशक्ति; जिस शक्तिसे उत्साहित हुए मनुष्यका सभी अवस्थाओंमें अनवसाद ( नाश या शोकका अभाव ) होता है; दक्षता -- सहसा प्राप्त हुए बहुतसे कार्योंमें बिना घबड़ाहटके प्रवृत्त होनेका स्वभाव तथा युद्धमें न भागनाशत्रुको पीठ न दिखानेका भाव। दान -- देनेयोग्य पदार्थोंको खुले हाथ देनेका स्वभाव और ईश्वरभाव यानी जिनका शासन करना है; उनके प्रति प्रभुत्व प्रकट करना। ये सब क्षत्रियोंके कर्म अर्थात् क्षत्रियजातिके लिये विहित उनके स्वाभाविक कर्म हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.43॥ शूरस्य भावो विक्रमो बलवत्तरान् अपि प्रहर्तुं प्रवृत्तिः;
-प्रागल्भ्यं परैर् अधर्षणीयत्वम्।  
-महत्याम् अपि विपदि देहेन्द्रियोत्तम्भनी
-चित्त-वृत्तिर् धृतिर् इति व्याचष्टे -- **सर्वावस्थास्व् इति।** दक्षस्य भावम् एव
-विभजते -- **सहसेति।** स्वभावस् तु पूर्ववत्।
+॥18.43॥ शूरस्य भावो विक्रमो बलवत्तरान् अपि प्रहर्तुं प्रवृत्तिः; प्रागल्भ्यं परैर् अधर्षणीयत्वम्। महत्याम् अपि विपदि देहेन्द्रियोत्तम्भनी चित्त-वृत्तिर् धृतिर् इति व्याचष्टे -- **सर्वावस्थास्व् इति।** दक्षस्य भावम् एव विभजते -- **सहसेति।** स्वभावस् तु पूर्ववत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -159,5 +140,4 @@ Bravery, boldness, fortitude, promptness, not flying from battle, generosity and
 ईशितव्यान्र्पति स्व-शक्ति-प्रकटी-करणम् ईश्वर-भावश् च क्षत्रिय-जातेः कर्तव्यं कर्म  
 क्षात्रं क्षत्रिय-स्वभाव–जम् इत्यर्थः ।  
 वैश्य-शूद्रयोः कर्माचष्टे—
-</details>
 </details>

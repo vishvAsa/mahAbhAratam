@@ -8,40 +8,50 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 अनभिसंधाय च यज्ञादि-कर्मणः **फलं यज्ञ-तपः-क्रियाः**  
 यज्ञ-क्रियाश् च तपः-क्रियाश् च यज्ञ-तपः-क्रियाः **  
 दान-क्रियाश् च विविधाः** क्षेत्र-हिरण्य-प्रदानादि-लक्षणाः **क्रियन्ते** निर्वर्त्यन्ते **  
-मोक्ष-काङ्क्षिभिः** मोक्षार्थिभिः मुमुक्षुभिः॥  
-ओंतच्छब्दयोः विनियोगः उक्तः।  
-अथ इदानीं सच्छब्दस्य विनियोगः कथ्यते --,
-</details>
+मोक्ष-काङ्क्षिभिः** मोक्षार्थिभिः मुमुक्षुभिः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.25॥ --,**तम् इति अनभिसंधाय;** तत् इति ब्रह्माभिधानम् उच्चार्य अनभिसंधाय च यज्ञादिकर्मणः **फलं यज्ञतपःक्रियाः** यज्ञक्रियाश्च तपःक्रियाश्च यज्ञतपःक्रियाः **दानक्रियाश्च विविधाः** क्षेत्रहिरण्यप्रदानादिलक्षणाः **क्रियन्ते** निर्वर्त्यन्ते **मोक्षकाङ्क्षिभिः** मोक्षार्थिभिः मुमुक्षुभिः॥ ओंतच्छब्दयोः विनियोगः उक्तः। अथ इदानीं सच्छब्दस्य विनियोगः कथ्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.25 After uttering the word tat, which is a name of Brahman,
-yajna-tapah-kriyah, acts of sacrifice and austerity; ca, as also;
-vividhah, the various; dana-kriyah, acts of charity, such as gift of
-land, gold, etc.; kriyante, are performed; anabhisandhaya, without
-regard for; phalam, results of actions; moksa-kanksibhih, by persons
-aspiring for Liberation. The use of the words Om and tat has been
-stated. Thereafter, the use of the word sat is bieng presently stated:
+17.25 After uttering the word tat, which is a name of Brahman, yajna-tapah-kriyah, acts of sacrifice and austerity; ca, as also; vividhah, the various; dana-kriyah, acts of charity, such as gift of land, gold, etc.; kriyante, are performed; anabhisandhaya, without regard for; phalam, results of actions; moksa-kanksibhih, by persons aspiring for Liberation. The use of the words Om and tat has been stated.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.25॥ तत् ऐसे इस ब्रह्मके नामका उच्चारण करके और कर्मोंके फलको न चाहकर
-नाना प्रकारकी यज्ञ और तपरूप तथा दान अर्थात् भूमि; सोना आदिका दान करनारूप
-क्रियाएँ मोक्षको चाहनेवाले मुमुक्षु पुरुषोंद्वारा की जाती हैं।
+॥17.25॥ तत् ऐसे इस ब्रह्मके नामका उच्चारण करके और कर्मोंके फलको न चाहकर नाना प्रकारकी यज्ञ और तपरूप तथा दान अर्थात् भूमि; सोना आदिका दान करनारूप क्रियाएँ मोक्षको चाहनेवाले मुमुक्षु पुरुषोंद्वारा की जाती हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.25॥ शब्दस्य विनियोगमुक्त्वा तच्छब्दस्य विनियोगमाह --
-**तदित्यादिना।**
+॥17.25॥
+
+</details>
+
+</details>
+
+  
+ओंतच्छब्दयोः विनियोगः उक्तः।   
+अथ इदानीं सच्छब्दस्य विनियोगः कथ्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thereafter, the use of the word sat is bieng presently stated:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शब्दस्य विनियोगमुक्त्वा तच्छब्दस्य विनियोगमाह -- **तदित्यादिना।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -127,5 +137,4 @@ With 'Tat,' without aiming at the fruits, are the acts of sacrifice and austerit
 यज्ञादि-कर्म-फलम् अनभिसंधाय यज्ञ-क्रियाः  
 तपः-क्रियाश् च क्षेत्र-हिरण्यादि-भेदेन विविधा दान-क्रियाश् च क्रियन्ते निर्वर्त्यन्ते ।  
 ब्रह्मणस्तृतीयं निर्देशं निर्दिशति—सदिति द्वाभ्याम् ।
-</details>
 </details>

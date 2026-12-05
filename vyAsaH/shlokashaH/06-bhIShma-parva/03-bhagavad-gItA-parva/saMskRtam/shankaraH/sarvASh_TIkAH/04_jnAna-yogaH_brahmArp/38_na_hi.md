@@ -5,50 +5,55 @@ title = "38 न हि"
 <details><summary>शङ्करः</summary>
 
 ॥4.38॥ **न हि ज्ञानेन सदृशं** तुल्यं **पवित्रं** पावनं शुद्धिकरम् **इह विद्यते।  
-तत्** ज्ञानं **स्वयम् एव योग-संसिद्धः** योगेन कर्मयोगेन समाधियोगेन च संसिद्धः संस्कृतः योग्यताम् आपन्नः सन् मुमुक्षुः **कालेन** महता **आत्मनि विन्दति** लभते इत्य् अर्थः॥  
-येन एकान्तेन ज्ञान-प्राप्तिः भवति स उपायः उपदिश्यते
-</details>
+तत्** ज्ञानं **स्वयम् एव योग-संसिद्धः** योगेन कर्मयोगेन समाधियोगेन च संसिद्धः संस्कृतः योग्यताम् आपन्नः सन् मुमुक्षुः **कालेन** महता **आत्मनि विन्दति** लभते इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.38॥ **न हि ज्ञानेन सदृशं** तुल्यं **पवित्रं** पावनं शुद्धिकरम् **इह विद्यते। तत्** ज्ञानं **स्वयमेव योगसंसिद्धः** योगेन कर्मयोगेन समाधियोगेन च संसिद्धः संस्कृतः योग्यताम् आपन्नः सन् मुमुक्षुः **कालेन** महता **आत्मनि विन्दति** लभते इत्यर्थः॥ येन एकान्तेन ज्ञानप्राप्तिः भवति स उपायः उपदिश्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.38 Hi, indeed; na vidyate, there is nothing; pavitram, purifying,
-sanctifying; iha, here; sadrsam, comparable; jnanena, to Knowledge.
-Yoga-samsiddhah, one who has become perfected, who as attained fitness
-through yoga-the seeker after Liberation who has become samsiddhah,
-purified, qualified; yogena, through the yoga of Karma and the yoga of
-concentration-; kalena, after a long time; vindati, realizes, i.e.
-attains; tat, That, Knowledge; verily svayam, by himself; atmani, in his
-own heart. That means by which Knowledge is invariably attained is being
-taught:
+4.38 Hi, indeed; na vidyate, there is nothing; pavitram, purifying, sanctifying; iha, here; sadrsam, comparable; jnanena, to Knowledge. Yoga-samsiddhah, one who has become perfected, who as attained fitness through yoga-the seeker after Liberation who has become samsiddhah, purified, qualified; yogena, through the yoga of Karma and the yoga of concentration-; kalena, after a long time; vindati, realizes, i.e. attains; tat, That, Knowledge; verily svayam, by himself; atmani, in his own heart.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.38॥ क्योंकि ज्ञानका इतना प्रभाव है इसलिये ज्ञानके समान पवित्र
-करनेवाला शुद्ध करनेवाला इस लोकमें ( दूसरा कोई ) नहीं है। कर्मयोग या
-समाधियोगद्वारा बहुत कालमें भली प्रकार शुद्धान्तःकरण हुआ अर्थात् वैसी
-योग्यताको प्राप्त हुआ मुमुक्ष स्वयं अपने आत्मामें ही उस ज्ञानको पाता है
-यानी साक्षात् किया करता है।
+॥4.38॥ क्योंकि ज्ञानका इतना प्रभाव है इसलिये ज्ञानके समान पवित्र करनेवाला शुद्ध करनेवाला इस लोकमें ( दूसरा कोई ) नहीं है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.38॥ नन्व् अन्येनैव परिशुद्धि-करेण केनचिदश्वमेधादिना
-परम-पुरुषार्थ-सिद्धेर् अलम् आत्म-ज्ञानेनेत्याशङ्क्याह **यत** **इति।**
-पूर्वोक्तेन प्रकारेण ज्ञान-माहात्म्यं यतः सिद्धमतस् तेन ज्ञानेन तुल्यं
-परिशुद्धिकरं परम-पुरुषार्थौपयिकम् इह व्यवहार-भूमौ नास्तीत्यर्थः।
-तत्पुनर् आत्म-विषयं ज्ञानं सर्वेषां किम् इति झटिति नोत्पद्यते तत्राह
-**तत् स्वयम् इति।** महता कालेन यथोक्तेन साधनेन योग्यतामापन्नस् तद् अधिकृतः
-स्वयं तदात्मनि ज्ञानं विन्दतीति योजना।  
-सर्वेषां झटिति ज्ञानानुदयो
-योग्यतावैधुर्याद् इति भावः।
+॥4.38॥ नन्व् अन्येनैव परिशुद्धि-करेण केनचिदश्वमेधादिना परम-पुरुषार्थ-सिद्धेर् अलम् आत्म-ज्ञानेनेत्याशङ्क्याह **यत** **इति।** पूर्वोक्तेन प्रकारेण ज्ञान-माहात्म्यं यतः सिद्धमतस् तेन ज्ञानेन तुल्यं परिशुद्धिकरं परम-पुरुषार्थौपयिकम् इह व्यवहार-भूमौ नास्तीत्यर्थः। तत्पुनर् आत्म-विषयं ज्ञानं सर्वेषां किम् इति झटिति नोत्पद्यते तत्राह **तत् स्वयम् इति।** महता कालेन यथोक्तेन साधनेन योग्यतामापन्नस् तद् अधिकृतः स्वयं तदात्मनि ज्ञानं विन्दतीति योजना।
+
+</details>
+
+</details>
+
+  
+येन एकान्तेन ज्ञान-प्राप्तिः भवति स उपायः उपदिश्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That means by which Knowledge is invariably attained is being taught:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कर्मयोग या समाधियोगद्वारा बहुत कालमें भली प्रकार शुद्धान्तःकरण हुआ अर्थात् वैसी योग्यताको प्राप्त हुआ मुमुक्ष स्वयं अपने आत्मामें ही उस ज्ञानको पाता है यानी साक्षात् किया करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वेषां झटिति ज्ञानानुदयो योग्यतावैधुर्याद् इति भावः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -181,5 +186,4 @@ Verily, there exists here no purifier equal to wisdom. He who is perfected by Yo
 दीर्घ-कालेन निष्काम-कर्मानुष्ठानं योगः,  
 तेन संसिद्धः समुत्पन्न-चित्त-शुद्धिः पुरुषः परा भिन्न-प्रत्यगात्मनि प्रत्यक्-परैक्य-विषयकं यज्ज्ञानं तदनायासेन विन्दति लभत इत्य् अर्थः ।  
 मद्-आराधन-लक्षण-निष्काम् अकर्मानुष्ठानतः समुत्पन्न-चित्त-शुद्धेः ज्ञानोत्पत्तावन्तरङ्गसाधनमुपदिशति—
-</details>
 </details>

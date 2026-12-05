@@ -4,52 +4,87 @@ title = "27 यज्ञे तपसि"
 
 <details><summary>शङ्करः</summary>
 
-॥17.27॥ --,**यज्ञे** यज्ञ-कर्मणि या स्थितिः; **तपसि** च या स्थितिः; **दाने च** या **स्थितिः;** सा **सत् इति च उच्यते** विद्वद्भिः।  
-**कर्म च एव** **तद् अर्थीयं** यज्ञ-दानतपो ऽर्थीयम् अथवा; यस्य अभिधान-त्रयं प्रकृतं तद् अर्थीयं यज्ञ-दानतपो ऽर्थीयम् ईश्वरार्थीयम् इत्य् एतत् **सत् इत्य् एव** **अभिधीयते।** तत् एतत् यज्ञ-दानतपआदि कर्म असात्त्विकं विगुणम् अपि  
-श्रद्धापूर्वकं ब्रह्मणः अभिधान-त्रय-प्रयोगेण सगुणं सात्त्विकं संपादितं भवति॥  
-तत्र च सर्वत्र श्रद्धाप्रधानतया सर्वं संपाद्यते यस्मात्; तस्मात्
---,
-</details>
+॥17.27॥ --,**यज्ञे** यज्ञ-कर्मणि या स्थितिः; **तपसि** च या स्थितिः; **दाने च** या **स्थितिः;** सा **सत् इति च उच्यते** विद्वद्भिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.27॥ --,**यज्ञे** यज्ञकर्मणि या स्थितिः; **तपसि** च या स्थितिः; **दाने च** या **स्थितिः;** सा **सत् इति च उच्यते** विद्वद्भिः। **कर्म च एव** **तदर्थीयं** यज्ञदानतपोऽर्थीयम् अथवा; यस्य अभिधानत्रयं प्रकृतं तदर्थीयं यज्ञदानतपोऽर्थीयम् ईश्वरार्थीयम् इत्येतत् **सत् इत्येव** **अभिधीयते।** तत् एतत् यज्ञदानतपआदि कर्म असात्त्विकं विगुणमपि श्रद्धापूर्वकं ब्रह्मणः अभिधानत्रयप्रयोगेण सगुणं सात्त्विकं संपादितं भवति॥ तत्र च सर्वत्र श्रद्धाप्रधानतया सर्वं संपाद्यते यस्मात्; तस्मात्
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.27 And sthitih, steadfastness; that is yajne, in sacrifice, in the
-act of sacrifice; the steadfastness that is tapasi, in austerity; and
-the steadfastness that is dane, in charity; that ucyate, is spoken of;
-sat iti, as sat, by learned persons. And eva, even; the karma, action;
-tad-arthiyam, meant for these-for sacrifice, charity and austerity, or
-for Him whose names are under discussion, i.e. for God; is eva, verily;
-abhidhiyate, called; sat iti, as sat (good). Thus, in this way, the acts
-of sacrifice, austerity, etc., even when they are devoid of sattva and
-goodness, become good and endued with sattva by he use of the three
-names of Brahman with faith. And as regards those (sacrifice etc.),
-since in all cases everything is performed with a predominance of faith,
-therefore-
+17.27 And sthitih, steadfastness; that is yajne, in sacrifice, in the act of sacrifice; the steadfastness that is tapasi, in austerity; and the steadfastness that is dane, in charity; that ucyate, is spoken of; sat iti, as sat, by learned persons.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.27॥ जो यज्ञकर्ममें स्थिति है; जो तपमें स्थिति है और जो दानमें
-स्थिति है; वह भी सत् है ऐसा विद्वानोंद्वारा कहा जाता है। तथा उन
-यज्ञादिके लिये जो कर्म है अथवा जिसके तीन नामोंका प्रकरण चल रहा है; उस
-ईश्वरके लिये जो कर्म है; वह भी सत् है यही कहा जाता है। इस प्रकार किये
-हुए यज्ञ और तप आदि कर्म; यदि असात्त्विक और विगुण हों तो भी श्रद्धापूर्वक
-परमात्माके तीनों नामोंके प्रयोगसे सगुण और सात्त्विक बना लिये जाते हैं।
+॥17.27॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥17.27॥ प्रकारान्तरेण सच्छब्दस्य विनियोगमाह -- **यज्ञ इति।**
-नामत्रयोच्चारणेन साद्गुण्यं सिध्यतीति प्रकरणार्थमुपसंहरति --
-**तदेतदिति।**
+
+</details>
+
+</details>
+
+  
+**कर्म च एव** **तद् अर्थीयं** यज्ञ-दानतपो ऽर्थीयम् अथवा; यस्य अभिधान-त्रयं प्रकृतं तद् अर्थीयं यज्ञ-दानतपो ऽर्थीयम् ईश्वरार्थीयम् इत्य् एतत् **सत् इत्य् एव** **अभिधीयते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And eva, even; the karma, action; tad-arthiyam, meant for these-for sacrifice, charity and austerity, or for Him whose names are under discussion, i.e. for God; is eva, verily; abhidhiyate, called; sat iti, as sat (good).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो यज्ञकर्ममें स्थिति है; जो तपमें स्थिति है और जो दानमें स्थिति है; वह भी सत् है ऐसा विद्वानोंद्वारा कहा जाता है। तथा उन यज्ञादिके लिये जो कर्म है अथवा जिसके तीन नामोंका प्रकरण चल रहा है; उस ईश्वरके लिये जो कर्म है; वह भी सत् है यही कहा जाता है।
+
+</details>
+
+</details>
+
+तत् एतत् यज्ञ-दानतपआदि कर्म असात्त्विकं विगुणम् अपि  
+श्रद्धापूर्वकं ब्रह्मणः अभिधान-त्रय-प्रयोगेण सगुणं सात्त्विकं संपादितं भवति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, in this way, the acts of sacrifice, austerity, etc., even when they are devoid of sattva and goodness, become good and endued with sattva by he use of the three names of Brahman with faith.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार किये हुए यज्ञ और तप आदि कर्म; यदि असात्त्विक और विगुण हों तो भी श्रद्धापूर्वक परमात्माके तीनों नामोंके प्रयोगसे सगुण और सात्त्विक बना लिये जाते हैं।
+
+</details>
+
+</details>
+
+  
+तत्र च सर्वत्र श्रद्धाप्रधानतया सर्वं संपाद्यते यस्मात्; तस्मात् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And as regards those (sacrifice etc.), since in all cases everything is performed with a predominance of faith, therefore-
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नामत्रयोच्चारणेन साद्गुण्यं सिध्यतीति प्रकरणार्थमुपसंहरति -- **तदेतदिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -192,5 +227,4 @@ Devotion to sacrifice, austerity and gift is also spoken of as 'Sat'; and even a
 तद् एतद् यज्ञादिकं कर्म रजस्-तमो-दोषेण विगुणत्वं गतम् अपि ॐ तत्-सद् इति ब्रह्मणो ऽभिधान-योगात् सात्त्विकत्वम् उपेत्य साद्-गुण्यं भजेद् इत्यर्थः ।  
 यतः श्रद्धा-पूर्वकम् अनुष्ठीयमानं कर्म चित्त-शुद्धि-गम्य-ज्ञान-द्वारा मोक्ष-हेतुर् भवति,  
 अतो ऽश्रद्धया ऽनुष्ठीयमानं कर्म-जातं सर्वमसदेवेत्युपसंहरति—
-</details>
 </details>

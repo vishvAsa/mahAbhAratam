@@ -4,39 +4,68 @@ title = "24 पुरोधसाञ् च"
 
 <details><summary>शङ्करः</summary>
 
-॥10.24॥ --,**पुरोधसां** च राज-पुरोहितानां च **मुख्यं** प्रधानं **मां विद्धि** हे **पार्थ बृहस्पतिम्।** स हि इन्द्रस्येति मुख्यः स्यात् पुरोधाः।  
-**सेनानीनां** सेनापतीनाम् **अहं स्कन्दः** देव-सेनापतिः।  
-**सरसां** यानि देवखातानि सरांसि तेषां सरसां सागरः अस्मि भवामि॥
-</details>
+॥10.24॥ --,**पुरोधसां** च राज-पुरोहितानां च **मुख्यं** प्रधानं **मां विद्धि** हे **पार्थ बृहस्पतिम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.24॥ --,**पुरोधसां** च राजपुरोहितानां च **मुख्यं** प्रधानं **मां विद्धि** हे **पार्थ बृहस्पतिम्।** स हि इन्द्रस्येति मुख्यः स्यात् पुरोधाः। **सेनानीनां** सेनापतीनाम् **अहं स्कन्दः** देवसेनापतिः। **सरसां** यानि देवखातानि सरांसि तेषां सरसां सागरः अस्मि भवामि॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.24 O son of Prtha viddhi, know; mam, Me; to be Brahaspati, mukhyam,
-the foremost; purodhasam, among the priests of kings. Being as he is the
-priest of Indra, he should be the foremost. Senaninam, among ;ners of
-armies; I am Skanda, the ;nder of the armies of gods. Sarasam, among
-large expanses of water, among reservoirs dug by gods (i.e. among nature
-reservoirs); I am sagarah, the sea.
+10.24 O son of Prtha viddhi, know; mam, Me; to be Brahaspati, mukhyam, the foremost; purodhasam, among the priests of kings.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.24॥ हे पार्थ पुरोहितोंमें यानी राजपुरोहितोंमें तू मुझे प्रधान
-पुरोहित बृहस्पति समझ क्योंकि वे ही इन्द्रके मुख्य पुरोहित हैं।
-सेनापतियोंमें मैं देवोंका सेनापति कार्तिकेय हूँ तथा सरोवरोंमें अर्थात्
-जो देवनिर्मित सरोवर हैं उनमें समुद्र हूँ।
+॥10.24॥ हे पार्थ पुरोहितोंमें यानी राजपुरोहितोंमें तू मुझे प्रधान पुरोहित बृहस्पति समझ क्योंकि वे ही इन्द्रके मुख्य पुरोहित हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.24॥ पुरोहितेषु बृहस्पतेर्मुख्यत्वे हेतुमाह -- **स हीति।**
+॥10.24॥
+
+</details>
+
+</details>
+
+स हि इन्द्रस्येति मुख्यः स्यात् पुरोधाः।   
+**सेनानीनां** सेनापतीनाम् **अहं स्कन्दः** देव-सेनापतिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Being as he is the priest of Indra, he should be the foremost. Senaninam, among ;ners of armies; I am Skanda, the ;nder of the armies of gods.
+
+</details>
+
+</details>
+
+  
+**सरसां** यानि देवखातानि सरांसि तेषां सरसां सागरः अस्मि भवामि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sarasam, among large expanses of water, among reservoirs dug by gods (i.e. among nature reservoirs); I am sagarah, the sea.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सेनापतियोंमें मैं देवोंका सेनापति कार्तिकेय हूँ तथा सरोवरोंमें अर्थात् जो देवनिर्मित सरोवर हैं उनमें समुद्र हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुरोहितेषु बृहस्पतेर्मुख्यत्वे हेतुमाह -- **स हीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -104,5 +133,4 @@ And of the household priests of kings, O son of Prithâ, know Me the chief one, 
 अकुण्ठित-पराक्रमत्वात् ।  
 सरसां देव-खातानां समुद्रो ऽस्मीत्याह—सागर इति ।  
 भृग्वेकाक्षर-जपयज्ञहिमाद्रयो ऽपि मद्धिभूतित्वेन सेव्या इत्याचष्टे—
-</details>
 </details>

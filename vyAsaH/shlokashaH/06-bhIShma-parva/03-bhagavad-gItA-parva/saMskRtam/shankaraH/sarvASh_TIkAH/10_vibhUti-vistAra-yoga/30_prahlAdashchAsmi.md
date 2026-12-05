@@ -4,39 +4,33 @@ title = "30 प्रह्लादश्चास्मि"
 
 <details><summary>शङ्करः</summary>
 
-॥10.30॥ --,**प्रह्लादो** नाम **च अस्मि दैत्याना** दितिवंश्यानाम्।  
+॥10.30॥ --,**प्रह्लादो** नाम **च अस्मि दैत्याना** दितिवंश्यानाम्।   
 **कालः कलयतां** कलनं गणनं कुर्वताम् **अहम्।  
 मृगाणां च मृगेन्द्रः** सिंहो व्याघ्रो वा **अहम्।  
 वैनतेयश् च** गरुत्मान् विनतासुतः **पक्षिणां** पतत्रिणाम्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.30॥ --,**प्रह्लादो** नाम **च अस्मि दैत्याना** दितिवंश्यानाम्। **कालः कलयतां** कलनं गणनं कुर्वताम् **अहम्। मृगाणां च मृगेन्द्रः** सिंहो व्याघ्रो वा **अहम्। वैनतेयश्च** गरुत्मान् विनतासुतः **पक्षिणां** पतत्रिणाम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.30 Daityanam, among demons, the descendants of Diti, I am the one
-called Prahlada. And I am kalah, Time; kalayatam, among reckoners of
-time, of those who calculate. And mrganam, among animals; I am
-mrgendrah, the loin, or the tiger. And paksinam, among birds; (I am)
-vainateyah, Garuda, the son of Vinata.
+10.30 Daityanam, among demons, the descendants of Diti, I am the one called Prahlada. And I am kalah, Time; kalayatam, among reckoners of time, of those who calculate. And mrganam, among animals; I am mrgendrah, the loin, or the tiger. And paksinam, among birds; (I am) vainateyah, Garuda, the son of Vinata.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.30॥ दैत्योंमें अर्थात् दितिके वंशजोंमें मैं प्रह्लाद नामक दैत्य हूँ
-और कलना -- गणना करनेवालोंमें मैं काल हूँ। पशुओंमें पशुओंका राजा सिंह या
-व्याघ्र और पक्षियोंमें विनतापुत्र -- गरुड़ मैं हूँ।
+॥10.30॥ दैत्योंमें अर्थात् दितिके वंशजोंमें मैं प्रह्लाद नामक दैत्य हूँ और कलना -- गणना करनेवालोंमें मैं काल हूँ। पशुओंमें पशुओंका राजा सिंह या व्याघ्र और पक्षियोंमें विनतापुत्र -- गरुड़ मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.30॥ प्रजनयतीति व्युत्पत्तिमाश्रित्याह -- **प्रजनयितेति।** सर्पा
-नागाश्च जातिभेदाद्भिद्यन्ते।
+॥10.30॥ प्रजनयतीति व्युत्पत्तिमाश्रित्याह -- **प्रजनयितेति।** सर्पा नागाश्च जातिभेदाद्भिद्यन्ते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -97,5 +91,4 @@ And Prahlâda am I of Diti's progeny, of reckoners I am Time, and of beasts I am
 पक्षिणां पक्षिराजो विनताया अपत्यमहमस्मीत्याह— वैनतेय इति ।  
 मनो-जवत्वात् ।  
 पवन-रामम् अकर-जाह्नव्यो मद्-भूतित्वेन चिन्त्या इत्याह—
-</details>
 </details>

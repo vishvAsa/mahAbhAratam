@@ -6,56 +6,49 @@ title = "26 माञ् च"
 
 ॥14.26॥ --,**मां च** ईश्वरं नारायणं सर्व-भूत-हृदयाश्रितं **यो** यतिः कर्मी वा **अव्यभिचारेण** न कदाचित् यो व्यभिचरति **भक्ति-योगेन** भजनं भक्तिः सैव योगः  
 तेन भक्ति-योगेन **सेवते; सः गुणान् समतीत्य एतान्** यथोक्तान् **ब्रह्म-भूयाय;** भवनं भूयः;  
-ब्रह्म-भूयाय ब्रह्म-भवनाय मोक्षाय **कल्पते** समर्थो भवति इत्य् अर्थः॥  
-कुत एतद् इति उच्यते --,
-</details>
+ब्रह्म-भूयाय ब्रह्म-भवनाय मोक्षाय **कल्पते** समर्थो भवति इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.26॥ --,**मां च** ईश्वरं नारायणं सर्वभूतहृदयाश्रितं **यो** यतिः कर्मी वा **अव्यभिचारेण** न कदाचित् यो व्यभिचरति **भक्तियोगेन** भजनं भक्तिः सैव योगः तेन भक्तियोगेन **सेवते; सः गुणान् समतीत्य एतान्** यथोक्तान् **ब्रह्मभूयाय;** भवनं भूयः; ब्रह्मभूयाय ब्रह्मभवनाय मोक्षाय **कल्पते** समर्थो भवति इत्यर्थः॥ कुत एतदिति उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.26 And he-be he a monk or a man of action (rites and duties)-, yah,
-who; sevate, serves; mam, Me, God, Narayana residing in the hearts of
-all beings; avyabhicarena, through the unswerving-that which never
-wavers-; bhakti-yogena, Yoga of Devotion-devotion \[Bhakti (devotion),
-supreme Love, through which one becomes united (with God) is yoga.\]
-itself being the Yoga-; sah, he; samatitya, having transcended; etan,
-these; gunan, alities as described; kalpate, alifies, i.e. becomes fit;
-brahma-bhuyaya,-bhuyah is the same as bhavanam-, for becoming Brahman,
-for Liberation. How this is so is being stated:
+14.26 And he-be he a monk or a man of action (rites and duties)-, yah, who; sevate, serves; mam, Me, God, Narayana residing in the hearts of all beings; avyabhicarena, through the unswerving-that which never wavers-; bhakti-yogena, Yoga of Devotion-devotion \[Bhakti (devotion), supreme Love, through which one becomes united (with God) is yoga.\] itself being the Yoga-; sah, he; samatitya, having transcended; etan, these; gunan, alities as described; kalpate, alifies, i.e. becomes fit; brahma-bhuyaya,-bhuyah is the same as bhavanam-, for becoming Brahman, for Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.26॥ मनुष्य इन तीनों गुणोंसे किस प्रकार अतीत होता है इस प्रश्नका
-उत्तर अब देते हैं --, जो संन्यासी या कर्मयोगी सब भूतोंके हृदयमें स्थित
-मुझ परमेश्वर नारायणको; कभी व्यभिचरित ( विचलित ) न होनेवाले अव्यभिचारी
-भक्तियोगद्वारा सेवन करता है -- भजनका नाम भक्ति है; वही योग है; उस
-भक्तियोगके द्वारा जो मेरी सेवा करता है -- वह इन ऊपर कहे हुए गुणोंको
-अतिक्रमण करके ब्रह्मलोकको पानेके लिये; अर्थात् मोक्ष प्राप्त करनेके लिये
-योग्य समझा जाता है; अर्थात् ( मोक्ष प्राप्त करनेमें ) समर्थ होता है।
+॥14.26॥ मनुष्य इन तीनों गुणोंसे किस प्रकार अतीत होता है इस प्रश्नका उत्तर अब देते हैं --, जो संन्यासी या कर्मयोगी सब भूतोंके हृदयमें स्थित मुझ परमेश्वर नारायणको; कभी व्यभिचरित ( विचलित ) न होनेवाले अव्यभिचारी भक्तियोगद्वारा सेवन करता है -- भजनका नाम भक्ति है; वही योग है; उस भक्तियोगके द्वारा जो मेरी सेवा करता है -- वह इन ऊपर कहे हुए गुणोंको अतिक्रमण करके ब्रह्मलोकको पानेके लिये; अर्थात् मोक्ष प्राप्त करनेके लिये योग्य समझा जाता है; अर्थात् ( मोक्ष प्राप्त करनेमें ) समर्थ होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥14.26॥ प्रश्न-द्वयम् एवं परिहृत्य तृतीयं प्रश्नं परिहरति -- **अधुनेति।**
-मच्छब्दस्य संसारि-विषयत्वं व्यावर्तयति -- **ईश्वरम् इति।** तत्रैव
-नारायण-शब्दान् मूर्ति-भेदो व्यावर्त्यते।  
-तस्य ताटस्थ्यं व्यवच्छिनत्ति --
-**सर्वेति।** मुख्यामुख्याधिकारि-भेदेन विकल्पः।  
-भक्ति-योगस्य यादृच्छिकत्वं
-व्यवच्छेत्तुमव्यभिचारेणेत्युक्तम्।  
-तद् व्याचष्टे -- **नेति।** भजनं
-परम-प्रेमा स एव युज्यते ऽनेनेति योगः।  
-सेवते पराक्चित्ततां विना
-सदानुसंदधातीत्यर्थः।  
-स भगवद्-अनुकृत-सम्यग्धीसंपन्नो
-विद्वाञ्जीवन्नेवेत्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+कुत एतद् इति उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How this is so is being stated:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मच्छब्दस्य संसारि-विषयत्वं व्यावर्तयति -- **ईश्वरम् इति।** तत्रैव नारायण-शब्दान् मूर्ति-भेदो व्यावर्त्यते। तस्य ताटस्थ्यं व्यवच्छिनत्ति -- **सर्वेति।** मुख्यामुख्याधिकारि-भेदेन विकल्पः। भक्ति-योगस्य यादृच्छिकत्वं व्यवच्छेत्तुमव्यभिचारेणेत्युक्तम्। तद् व्याचष्टे -- **नेति।** भजनं परम-प्रेमा स एव युज्यते ऽनेनेति योगः। सेवते पराक्चित्ततां विना सदानुसंदधातीत्यर्थः। स भगवद्-अनुकृत-सम्यग्धीसंपन्नो विद्वाञ्जीवन्नेवेत्य् अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -310,5 +303,4 @@ And he who serves Me with unfailing Devotion of Love, he, crossing beyond those 
 तादृश-कैवल्य-प्रापकम् अनन्य-भक्ति-योग-लक्षणं सम्यग्-ज्ञानं  
 कीदृशमित्य् अपृष्टम् अपि तद् विवक्षया  
 वैराग्याभावे सम्यग्-ज्ञानानुदयात् तद् अर्थम् अध्यायादौ संसारं वर्णयन् सम्यग्-ज्ञानं श्री-भगवानुवाच —
-</details>
 </details>

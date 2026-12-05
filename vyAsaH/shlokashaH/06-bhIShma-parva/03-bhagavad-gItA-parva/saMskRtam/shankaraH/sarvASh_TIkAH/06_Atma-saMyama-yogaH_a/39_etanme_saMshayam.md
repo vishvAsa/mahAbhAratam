@@ -5,39 +5,55 @@ title = "39 एतन्मे संशयम्"
 <details><summary>शङ्करः</summary>
 
 ॥6.39॥ **एतत् मे** मम **संशयं कृष्ण** **छेत्तुम्** अपनेतुम् **अर्हसि अशेषतः।  
-त्वद्-अन्यः** त्वत्तः अन्यः ऋषिः देवो वा च्छेत्ता नाशयिता **संशयस्य अस्य न हि** यस्मात् **उपपद्यते** न संभवति।  
-अतः त्वम् एव छेत्तुम् अर्हसि इत्य् अर्थः॥**श्रीभगवानुवाच**
-</details>
+त्वद्-अन्यः** त्वत्तः अन्यः ऋषिः देवो वा च्छेत्ता नाशयिता **संशयस्य अस्य न हि** यस्मात् **उपपद्यते** न संभवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.39॥ **एतत् मे** मम **संशयं कृष्ण** **छेत्तुम्** अपनेतुम् **अर्हसि अशेषतः। त्वदन्यः** त्वत्तः अन्यः ऋषिः देवो वा च्छेत्ता नाशयिता **संशयस्य अस्य न हि** यस्मात् **उपपद्यते** न संभवति। अतः त्वमेव छेत्तुमर्हसि इत्यर्थः॥**श्रीभगवानुवाच**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.39 O krsna, arhasi, You should; asesatah, totally; chettum, eradicate,
-remove; etat, this; samsayam, doubt; me, of mine. Hi, for; na tvad
-anyah, none other than You, be he a sage or a god; upapadyate, can be;
-chetta, the despeller, the destroyer; asya, of this; samsayasya, doubt.
-Therefore you Yourself should dispel (the doubt). This is the meaning.
+6.39 O krsna, arhasi, You should; asesatah, totally; chettum, eradicate, remove; etat, this; samsayam, doubt; me, of mine. Hi, for; na tvad anyah, none other than You, be he a sage or a god; upapadyate, can be; chetta, the despeller, the destroyer; asya, of this; samsayasya, doubt.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.39॥ हे कृष्ण मेरे इस संशयको निःशेषतासे काटनेके लिये अर्थात् नष्ट
-करनेके लिये आप हीसमर्थ हैं क्योंकि आपको छोड़कर दूसरा कोई ऋषि या देवता इस
-संशयका नाश करनेवाला सम्भव नहीं है। अतः आपको ही इसका नाश करना चाहिये यह
-अभिप्राय है।
+॥6.39॥ हे कृष्ण मेरे इस संशयको निःशेषतासे काटनेके लिये अर्थात् नष्ट करनेके लिये आप हीसमर्थ हैं क्योंकि आपको छोड़कर दूसरा कोई ऋषि या देवता इस संशयका नाश करनेवाला सम्भव नहीं है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.39॥ यथोपदर्शित-संशया पाकरणार्थमर्जुनो भगवन्तं प्रेरयन्नाह **एतद् इति।**
-मत्तो ऽन्यः कश्चिद् ऋषिर् वा देवो वा त्वदीयं संशयं छेत्स्यतीत्याशङ्क्याह
-**त्वद्-अन्य इति।** अन्यस्य संशयच्छेत्तुर्-अभावे फलितम् आह **अत इति।**
+॥6.39॥ यथोपदर्शित-संशया पाकरणार्थमर्जुनो भगवन्तं प्रेरयन्नाह **एतद् इति।** मत्तो ऽन्यः कश्चिद् ऋषिर् वा देवो वा त्वदीयं संशयं छेत्स्यतीत्याशङ्क्याह **त्वद्-अन्य इति।**
+
+</details>
+
+</details>
+
+  
+अतः त्वम् एव छेत्तुम् अर्हसि इत्य् अर्थः॥ **श्रीभगवानुवाच**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore you Yourself should dispel (the doubt). This is the meaning.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः आपको ही इसका नाश करना चाहिये यह अभिप्राय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अन्यस्य संशयच्छेत्तुर्-अभावे फलितम् आह **अत इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -138,5 +154,4 @@ This doubt of mine, O Krishna, do Thou dispel completely ; for none other than T
 हे कृष्ण ! हि यस्मात् अस्य संशयस्य च्छेत्ता निवर्तकः त्वद्-अन्यो नोपपद्यते  
 तस्मात्त्वम् एव मे संशयमशेषतः छेत्तुम् अर्हसि ।  
 योग-भ्रष्टस्य नाशशङ्कामुन्मूलयन् प्रश्नोत्तरं श्रीभगवानुवाच —
-</details>
 </details>

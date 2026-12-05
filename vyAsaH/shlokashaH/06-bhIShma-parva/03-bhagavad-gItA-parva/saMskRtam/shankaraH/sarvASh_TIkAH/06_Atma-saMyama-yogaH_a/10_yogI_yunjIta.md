@@ -4,67 +4,104 @@ title = "10 योगी युञ्जीत"
 
 <details><summary>शङ्करः</summary>
 
-॥6.10॥ **योगी** ध्यायी **युञ्जीत** समादध्यात् **सततं** सर्वदा **आत्मानम्** अन्तःकरणं **रहसि** एकान्ते गिरि-गुहादौ **स्थितः** सन् **एकाकी** असहायः।  
-रहसि स्थितः एकाकी च इति विशेषणात् संन्यासं कृत्वा इत्यर्थः।  
-यत-चित्तात्मा चित्तम् अन्तःकरणम् आत्मा  
-देहश् च संयतौ यस्य सः **यत-चित्तात्मा** **निराशीः** वीत-तृष्णः **अपरिग्रहः** परिग्रह-रहितश्चेत्यर्थः।  
-संन्यासित्वेऽपि त्यक्त-सर्व-परिग्रहः सन् युञ्जीत इत्यर्थः॥  
-अथेदानीं योगं युञ्जतः आसनाहार-विहारादीनां योग-साधनत्वेन नियमो वक्तव्यः  
-प्राप्त-योगस्य लक्षणं तत्-फलादि च इत्यत आरभ्यते।  
-तत्र आसनम् एव तावत् प्रथममुच्यते
-</details>
+॥6.10॥ **योगी** ध्यायी **युञ्जीत** समादध्यात् **सततं** सर्वदा **आत्मानम्** अन्तःकरणं **रहसि** एकान्ते गिरि-गुहादौ **स्थितः** सन् **एकाकी** असहायः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.10॥ **योगी** ध्यायी **युञ्जीत** समादध्यात् **सततं** सर्वदा **आत्मानम्** अन्तःकरणं **रहसि** एकान्ते गिरिगुहादौ **स्थितः** सन् **एकाकी** असहायः। रहसि स्थितः एकाकी च इति विशेषणात् संन्यासं कृत्वा इत्यर्थः। यतचित्तात्मा चित्तम् अन्तःकरणम् आत्मा देहश्च संयतौ यस्य सः **यतचित्तात्मा** **निराशीः** वीततृष्णः **अपरिग्रहः** परिग्रहरहितश्चेत्यर्थः। संन्यासित्वेऽपि त्यक्तसर्वपरिग्रहः सन् युञ्जीत इत्यर्थः॥ अथेदानीं योगं युञ्जतः आसनाहारविहारादीनां योगसाधनत्वेन नियमो वक्तव्यः प्राप्तयोगस्य लक्षणं तत्फलादि च इत्यत आरभ्यते। तत्र आसनमेव तावत् प्रथममुच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.10 A yogi, a man of meditation; satatam yunjita, should constantly
-concentrate; atmanam, his mind; sthitah, by staying; rahasi, in a
-solitary place, in mountain caves etc.; ekaki, alone, without any
-companion; yata-citta-atma, with mind and body controlled; nirasih,
-without expectations, free from hankering; and aparigrahah, free from
-acisition. From the uise of the alifying words, 'in a solitary place'
-and 'alone', it follows that (he has to undertake all these) after
-espousing monasticism. And even after renunciation, he should
-concentrate his mind by desisting from all acisition. This is the
-meaning. Now then have to be stated the rules regarding seat, food,
-movements, etc. as disciplines for yoga in the case of one practising
-concentration; as also the signs of one who has succeeded in Yoga, and
-the conseent result etc. Hence this is begun. Among these, the seat is
-being first spoken of:
+6.10 A yogi, a man of meditation; satatam yunjita, should constantly concentrate; atmanam, his mind; sthitah, by staying; rahasi, in a solitary place, in mountain caves etc.; ekaki, alone, without any companion; yata-citta-atma, with mind and body controlled; nirasih, without expectations, free from hankering; and aparigrahah, free from acisition.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.10॥ अतः ऐसे उत्तम फलकी प्राप्तिके लिये ध्यान करनेवाला योगी अकेला
-किसीको साथ न लेकर पहाड़की गुफा आदि एकान्त स्थानमें स्थित हुआ निरन्तर
-अपने अन्तःकरणको ध्यानमें स्थिर किया करे। एकान्त स्थानमें स्थित हुआ और
-अकेला इन विशेषणोंसे यह भाव पाया जाता है कि संन्यास ग्रहण करके योगका साधन
-करे। जिसका चित्त अन्तःकरण और आत्मा शरीर ( दोनों ) जीते हुए हैं ऐसा
-यतचित्तात्मा निराशी तृष्णाहीन और संग्रहरहित होकर अर्थात् संन्यासी होनेपर
-भी सब संग्रहका त्याग करके योगका अभ्यास करे।
+॥6.10॥ अतः ऐसे उत्तम फलकी प्राप्तिके लिये ध्यान करनेवाला योगी अकेला किसीको साथ न लेकर पहाड़की गुफा आदि एकान्त स्थानमें स्थित हुआ निरन्तर अपने अन्तःकरणको ध्यानमें स्थिर किया करे।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.10॥ यथोक्त-विशेषणवतो योगारूढेषूत्तमत्वे योगानुष्ठाने
-प्रयतितव्यमित्य् अङ्गाभिधानानन्तरं प्रधानम् अभिदधाति **अत एवम् इति।**
-आदरनैर् अन्तर्य-दीर्घ-कालत्वं विशेषण-त्रयं योगस्य सूचयति **सततम् इति।** तस्यैव
-पञ्चाङ्गान्य् उपन्यस्यति **रहसीत्यादिना।**
-सर्वदेत्यादर-दीर्घ-कालयोर् उपलक्षणम्।  
-प्रत्यगात्मानं व्यावर्तयति
-**अन्तःकरणम् इति।** गिरि-गुहादावित्यादि-शब्देन योग-प्रतिबन्धक-दुर्जनादि-विधुरो
-देशो गृह्यते।  
-विशेषण-द्वयस्य तात्पर्यम् आह **रहसीति।** योगं युञ्जानस्य
-संन्यासिनो विशेषणान्तराणि दर्शशति **यतेति।** सति संन्यासित्वे
-किम् इत्य् अपरिग्रह-ग्रहणम् अर्थ-पुनर्-उक्तेर्  
-इत्य् आशङ्क्य कौपीनाच्छादनादिष्वपि
-शक्ति-निवृत्त्यर्थमित्याह **संन्यासित्वेऽपीति।**
+॥6.10॥
+
+</details>
+
+</details>
+
+  
+रहसि स्थितः एकाकी च इति विशेषणात् संन्यासं कृत्वा इत्यर्थः।   
+यत-चित्तात्मा चित्तम् अन्तःकरणम् आत्मा  
+देहश् च संयतौ यस्य सः **यत-चित्तात्मा** **निराशीः** वीत-तृष्णः **अपरिग्रहः** परिग्रह-रहितश्चेत्यर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From the uise of the alifying words, 'in a solitary place' and 'alone', it follows that (he has to undertake all these) after espousing monasticism. And even after renunciation, he should concentrate his mind by desisting from all acisition.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यथोक्त-विशेषणवतो योगारूढेषूत्तमत्वे योगानुष्ठाने प्रयतितव्यमित्य् अङ्गाभिधानानन्तरं प्रधानम् अभिदधाति **अत एवम् इति।** आदरनैर् अन्तर्य-दीर्घ-कालत्वं विशेषण-त्रयं योगस्य सूचयति **सततम् इति।** तस्यैव पञ्चाङ्गान्य् उपन्यस्यति **रहसीत्यादिना।** सर्वदेत्यादर-दीर्घ-कालयोर् उपलक्षणम्। प्रत्यगात्मानं व्यावर्तयति **अन्तःकरणम् इति।**
+
+</details>
+
+</details>
+
+  
+संन्यासित्वेऽपि त्यक्त-सर्व-परिग्रहः सन् युञ्जीत इत्यर्थः॥   
+अथेदानीं योगं युञ्जतः आसनाहार-विहारादीनां योग-साधनत्वेन नियमो वक्तव्यः  
+प्राप्त-योगस्य लक्षणं तत्-फलादि च इत्यत आरभ्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the meaning. Now then have to be stated the rules regarding seat, food, movements, etc. as disciplines for yoga in the case of one practising concentration; as also the signs of one who has succeeded in Yoga, and the conseent result etc. Hence this is begun.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+एकान्त स्थानमें स्थित हुआ और अकेला इन विशेषणोंसे यह भाव पाया जाता है कि संन्यास ग्रहण करके योगका साधन करे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+गिरि-गुहादावित्यादि-शब्देन योग-प्रतिबन्धक-दुर्जनादि-विधुरो देशो गृह्यते। विशेषण-द्वयस्य तात्पर्यम् आह **रहसीति।** योगं युञ्जानस्य संन्यासिनो विशेषणान्तराणि दर्शशति **यतेति।**
+
+</details>
+
+</details>
+
+  
+तत्र आसनम् एव तावत् प्रथममुच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Among these, the seat is being first spoken of:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिसका चित्त अन्तःकरण और आत्मा शरीर ( दोनों ) जीते हुए हैं ऐसा यतचित्तात्मा निराशी तृष्णाहीन और संग्रहरहित होकर अर्थात् संन्यासी होनेपर भी सब संग्रहका त्याग करके योगका अभ्यास करे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सति संन्यासित्वे किम् इत्य् अपरिग्रह-ग्रहणम् अर्थ-पुनर्-उक्तेर्  
+इत्य् आशङ्क्य कौपीनाच्छादनादिष्वपि शक्ति-निवृत्त्यर्थमित्याह **संन्यासित्वेऽपीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -223,5 +260,4 @@ Let the Yogin try constantly to keep the mind steady, remaining in seclusion, al
 शरीर-स्थिति-मात्र-हेतु-परिग्रहेतरः परिग्रहो न यस्यास्ति सो ऽयमपरिग्रहः ।  
 एकाकीत्यादि-विशेषण-सामर्थ्यात् सर्व-कर्म-संन्यासिन एवोक्त-लक्षण-ध्यानाधिकारो द्योत्यत इत्य् अर्थः ।  
 आदावासननियममाह—शुचाविति द्वाभ्याम् ।
-</details>
 </details>

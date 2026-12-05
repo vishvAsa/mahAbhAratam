@@ -6,61 +6,50 @@ title = "22 यत्तु"
 
 ॥18.22॥ --,**यत्** (तु गी0 में) ज्ञानं **कृत्स्नवत्** समस्तवत् सर्व-विषयम् इव **एकस्मिन् कार्ये** देहे  
 बहिर् वा प्रतिमादौ **सक्तम्** एतावानेव आत्मा  
-ईश्वरो वा; न अतः परम् अस्ति इति; यथा नग्न-क्षपणकादीनां शरीरान्तर्-वर्ती देह-परिमाणो जीवः; ईश्वरो वा पाषाण-दार्वादि-मात्रम्; इत्य्-एवम् एकस्मिन् कार्ये सक्तम्; **अहैतुकं** हेतु-वर्जितं निर्युक्तिकम्; **अतत्त्वार्थवत्** अयथा-भूतार्थवत्; यथाभूतः अर्थः तत्त्वार्थः; सः अस्य ज्ञेय-भूतः अस्तीति तत्त्वार्थवत्; न तत्त्वार्थवत् अतत्त्वार्थवत् अहैतुकत्वाद् एव **अल्पं च;** अल्प-विषयत्वात् अल्प-फलत्वाद् वा।  
-**तत् तामसम् उदाहृतम्।** तामसानां हि प्राणिनाम् अविवेकिनाम् ईदृशं ज्ञानं दृश्यते॥  
-अथ इदानीं कर्मणः त्रैविध्यम् उच्यते --,
-</details>
+ईश्वरो वा; न अतः परम् अस्ति इति; यथा नग्न-क्षपणकादीनां शरीरान्तर्-वर्ती देह-परिमाणो जीवः; ईश्वरो वा पाषाण-दार्वादि-मात्रम्; इत्य्-एवम् एकस्मिन् कार्ये सक्तम्; **अहैतुकं** हेतु-वर्जितं निर्युक्तिकम्; **अतत्त्वार्थवत्** अयथा-भूतार्थवत्; यथाभूतः अर्थः तत्त्वार्थः; सः अस्य ज्ञेय-भूतः अस्तीति तत्त्वार्थवत्; न तत्त्वार्थवत् अतत्त्वार्थवत् अहैतुकत्वाद् एव **अल्पं च;** अल्प-विषयत्वात् अल्प-फलत्वाद् वा।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.22॥ --,**यत्** (तु गी0 में) ज्ञानं **कृत्स्नवत्** समस्तवत् सर्वविषयमिव **एकस्मिन् कार्ये** देहे बहिर्वा प्रतिमादौ **सक्तम्** एतावानेव आत्मा ईश्वरो वा; न अतः परम् अस्ति इति; यथा नग्नक्षपणकादीनां शरीरान्तर्वर्ती देहपरिमाणो जीवः; ईश्वरो वा पाषाणदार्वादिमात्रम्; इत्येवम् एकस्मिन् कार्ये सक्तम्; **अहैतुकं** हेतुवर्जितं निर्युक्तिकम्; **अतत्त्वार्थवत्** अयथाभूतार्थवत्; यथाभूतः अर्थः तत्त्वार्थः; सः अस्य ज्ञेयभूतः अस्तीति तत्त्वार्थवत्; न तत्त्वार्थवत् अतत्त्वार्थवत् अहैतुकत्वादेव **अल्पं च;** अल्पविषयत्वात् अल्पफलत्वाद्वा। **तत् तामसम् उदाहृतम्।** तामसानां हि प्राणिनाम् अविवेकिनाम् ईदृशं ज्ञानं दृश्यते॥ अथ इदानीं कर्मणः त्रैविध्यम् उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.22 But tat, that knowledge; is udahrtam, said to be; tamasam, born of
-tamas; yat, which is; saktam, confined; ekasmin, to one; karye, from, to
-one body or to an external image etc., krtsnavat, as though it were all,
-as though it comprehended everything, thinking, 'The Self, or God, is
-only this much; there is nothing beyond it,'-as the naked Jainas hold
-that the soul conforms to and has the size of the body, or (as others
-hold) that God is merely a stone or wood-, remaining confined thus to
-one form; ahaitukam, which is irrational, bereft of logic;
-a-tattvarthavat, not concerned with truth-tattvartha, truth, means
-some-thing just as it is; that (knowledge) which has this (truth) as its
-object of comprehension is tattvarthavat; that without this is ;
-a-tattvarthavat-; and which, on account of the very fact of its being
-irrational, is alpam, trivial, because it is concerned with trifles or
-is productive of little result. This kind of knowledge is indeed found
-in non-discriminating creatures in whom tamas predominates. Now is being
-stated the threehold division of action:
+18.22 But tat, that knowledge; is udahrtam, said to be; tamasam, born of tamas; yat, which is; saktam, confined; ekasmin, to one; karye, from, to one body or to an external image etc., krtsnavat, as though it were all, as though it comprehended everything, thinking, 'The Self, or God, is only this much; there is nothing beyond it,'-as the naked Jainas hold that the soul conforms to and has the size of the body, or (as others hold) that God is merely a stone or wood-, remaining confined thus to one form; ahaitukam, which is irrational, bereft of logic; a-tattvarthavat, not concerned with truth-tattvartha, truth, means some-thing just as it is; that (knowledge) which has this (truth) as its object of comprehension is tattvarthavat; that without this is ; a-tattvarthavat-; and which, on account of the very fact of its being irrational, is alpam, trivial, because it is concerned with trifles or is productive of little result. This kind of knowledge is indeed found in non-discriminating creatures in whom tamas predominates.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.22॥ जो ज्ञान; किसी एक कार्यमें; शरीरमें या शरीरसे बाहर
-प्रतिमादिमें; सर्ववस्तुविषयक सम्पूर्ण ज्ञानकी भाँति आसक्त है; अर्थात् (
-यह समझता है कि ) यह आत्मा या ईश्वर इतना ही है इससे परे और कुछ भी नहीं
-है; जैसे दिगम्बर जैनियोंका ( माना हुआ ) आत्मा शरीरमें रहनेवाला और शरीरके
-बराबर है और पत्थर या काष्ठ ( की प्रतिमा ) मात्र ही ईश्वर है; इसी प्रकार
-जो ज्ञान किसी एक कार्यमें ही आसक्त है। तता जो हेतुरहित -- युक्तिरहित और
-तत्त्वार्थसे भी रहित है। यथार्थ अर्थका नाम तत्त्वार्थ है; ऐसा तत्त्वार्थ
-जिस ज्ञानका ज्ञेय हो; वह ज्ञान तत्त्वार्थयुक्त होता है और जो
-तत्त्वार्थयुक्त न हो वह अतत्त्वार्थवत् अर्थात् तत्त्वार्थसे रहित होता
-है। एवं जो हेतुरहित होनेके कारण ही अल्प है अथवा अल्पविषयक होनेसे या अल्प
-फलवाला होनेसे अल्प है; वह ज्ञान तामस कहा गया है क्योंकि अविवेकी तामसी
-प्राणियोंमें ही ऐसा ज्ञान देखा जाता है॥
+॥18.22॥ जो ज्ञान; किसी एक कार्यमें; शरीरमें या शरीरसे बाहर प्रतिमादिमें; सर्ववस्तुविषयक सम्पूर्ण ज्ञानकी भाँति आसक्त है; अर्थात् ( यह समझता है कि ) यह आत्मा या ईश्वर इतना ही है इससे परे और कुछ भी नहीं है; जैसे दिगम्बर जैनियोंका ( माना हुआ ) आत्मा शरीरमें रहनेवाला और शरीरके बराबर है और पत्थर या काष्ठ ( की प्रतिमा ) मात्र ही ईश्वर है; इसी प्रकार जो ज्ञान किसी एक कार्यमें ही आसक्त है। तता जो हेतुरहित -- युक्तिरहित और तत्त्वार्थसे भी रहित है। यथार्थ अर्थका नाम तत्त्वार्थ है; ऐसा तत्त्वार्थ जिस ज्ञानका ज्ञेय हो; वह ज्ञान तत्त्वार्थयुक्त होता है और जो तत्त्वार्थयुक्त न हो वह अतत्त्वार्थवत् अर्थात् तत्त्वार्थसे रहित होता है। एवं जो हेतुरहित होनेके कारण ही अल्प है अथवा अल्पविषयक होनेसे या अल्प फलवाला होनेसे अल्प है; वह ज्ञान तामस कहा गया है क्योंकि अविवेकी तामसी प्राणियोंमें ही ऐसा ज्ञान देखा जाता है॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.22॥ सक्तत्वमेव व्यनक्ति -- **एतावानिति।** एकस्मिन्कार्ये ज्ञानस्य
-सक्तत्वमेव दृष्टान्तेन साधयति -- **यथेत्यादिना।** यन्निर्युक्तिकत्वं
-तदेव ज्ञानस्याभासत्वे कारणमित्याह -- **अहैतुकत्वादिति।** स्वरूपतो
-विषयतश्चाभासत्वं फलतो वेत्याह -- **अल्पेमिति।** तामसं
-ज्ञानमुक्तलक्षणमित्यत्रानुभवं प्रमाणयति -- **तामसानां हीति।**
+॥18.22॥ सक्तत्वमेव व्यनक्ति -- **एतावानिति।** एकस्मिन्कार्ये ज्ञानस्य सक्तत्वमेव दृष्टान्तेन साधयति -- **यथेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+**तत् तामसम् उदाहृतम्।** तामसानां हि प्राणिनाम् अविवेकिनाम् ईदृशं ज्ञानं दृश्यते॥   
+अथ इदानीं कर्मणः त्रैविध्यम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now is being stated the threehold division of action:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यन्निर्युक्तिकत्वं तदेव ज्ञानस्याभासत्वे कारणमित्याह -- **अहैतुकत्वादिति।** स्वरूपतो विषयतश्चाभासत्वं फलतो वेत्याह -- **अल्पेमिति।** तामसं ज्ञानमुक्तलक्षणमित्यत्रानुभवं प्रमाणयति -- **तामसानां हीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -234,5 +223,4 @@ But that which clings to one single effect as if it were all, without reason, ha
 तामस-प्राणि-ज्ञानम् ईदृशमित्यर्थः ।  
 ज्ञानस्य त्रैविध्यम् उक्त्वा कर्मणस्  
 त्रै-विध्यम् आह —नियमिति त्रिभिः ।
-</details>
 </details>

@@ -5,48 +5,75 @@ title = "43 तत्र तम्"
 <details><summary>शङ्करः</summary>
 
 ॥6.43॥ **तत्र** योगिनां कुले **तं बुद्धि-संयोगं** बुद्ध्या  
-संयोगं बुद्धि-संयोगं **लभते पौर्वदेहिकं** पूर्वस्मिन् देहे भवं पौर्वदेहिकम्।  
-**यतते च** प्रयत्नं च करोति **ततः** तस्मात् पूर्व-कृतात् संस्कारात् **भूयः**  
-बहुतरं **संसिद्धौ** संसिद्धि-निमित्तं हे **कुरु-नन्दन**॥  
-कथं पूर्व-देह-बुद्धि-संयोग इति तदुच्यते
-</details>
+संयोगं बुद्धि-संयोगं **लभते पौर्वदेहिकं** पूर्वस्मिन् देहे भवं पौर्वदेहिकम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.43॥ **तत्र** योगिनां कुले **तं बुद्धिसंयोगं** बुद्ध्या संयोगं बुद्धिसंयोगं **लभते पौर्वदेहिकं** पूर्वस्मिन् देहे भवं पौर्वदेहिकम्। **यतते च** प्रयत्नं च करोति **ततः** तस्मात् पूर्वकृतात् संस्कारात् **भूयः** बहुतरं **संसिद्धौ** संसिद्धिनिमित्तं हे **कुरुनन्दन**॥ कथं पूर्वदेहबुद्धिसंयोग इति तदुच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.43 Tatra, there, in the family of yogis; labhate, tam buddhisamyogam,
-he becomes endowed with that wisdom; paurva-dehikam, acired in the
-previous body. And yatate, he strives; bhuyah, more intensely; tatah,
-than before, more intensely than that tendency acired in the previous
-birth; samsiddau, for, for the sake of, perfection; kuru-nandana, O
-scion of the Kuru dynasty. How does he become endowed with the wisdom
-acired in the previous body; That is being answered:
+6.43 Tatra, there, in the family of yogis; labhate, tam buddhisamyogam, he becomes endowed with that wisdom; paurva-dehikam, acired in the previous body.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.43॥ क्योंकि वहाँ योगियोंके कुलमें पहले शरीरमें होनेवाले उस बुद्धिके
-संयोगको पाता है अर्थात् योगीकुलमें जन्म लेते ही उसका पूर्वजन्ममें
-प्राप्त हुई बुद्धिसे सम्बन्ध हो जाता है और हे कुरुनन्दन वह उस पूर्वकृत
-संस्कारके बलसे पूर्ण सिद्धि प्राप्त करनेके लिये फिर और भी अधिक प्रयत्न
-करता है।
+॥6.43॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.43॥ यद् उत्तमतरं जन्मोक्तं तस्योत्तमत्वे हेत्वन्तरम् आह **यस्माद् इति।**
-बुद्ध्येत्यात्म-विषययेति शेषः।  
-पूर्वस्मिन् देहे भवं
-तत्रानुष्ठित-साधन-विशेष-युक्तम् इत्यर्थः।  
-तर्हि यथोक्त-जन्मनि
-साधनानुष्ठानमन्तरेणैव बुद्धि-संबन्धः स्याद् इत्याशङ्क्याह **यतते चेति।**
+॥6.43॥ यद् उत्तमतरं जन्मोक्तं तस्योत्तमत्वे हेत्वन्तरम् आह **यस्माद् इति।** बुद्ध्येत्यात्म-विषययेति शेषः। पूर्वस्मिन् देहे भवं तत्रानुष्ठित-साधन-विशेष-युक्तम् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+**यतते च** प्रयत्नं च करोति **ततः** तस्मात् पूर्व-कृतात् संस्कारात् **भूयः**  
+बहुतरं **संसिद्धौ** संसिद्धि-निमित्तं हे **कुरु-नन्दन**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And yatate, he strives; bhuyah, more intensely; tatah, than before, more intensely than that tendency acired in the previous birth; samsiddau, for, for the sake of, perfection; kuru-nandana, O scion of the Kuru dynasty.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि वहाँ योगियोंके कुलमें पहले शरीरमें होनेवाले उस बुद्धिके संयोगको पाता है अर्थात् योगीकुलमें जन्म लेते ही उसका पूर्वजन्ममें प्राप्त हुई बुद्धिसे सम्बन्ध हो जाता है और हे कुरुनन्दन वह उस पूर्वकृत संस्कारके बलसे पूर्ण सिद्धि प्राप्त करनेके लिये फिर और भी अधिक प्रयत्न करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि यथोक्त-जन्मनि साधनानुष्ठानमन्तरेणैव बुद्धि-संबन्धः स्याद् इत्याशङ्क्याह **यतते चेति।**
+
+</details>
+
+</details>
+
+  
+कथं पूर्व-देह-बुद्धि-संयोग इति तदुच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How does he become endowed with the wisdom acired in the previous body; That is being answered:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 प्रयत्नः श्रवणाद्य्-अनुष्ठान-विषयः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -215,5 +242,4 @@ There he gains touch with the knowledge that was acquired in the former body and
 ततः पूर्व-जन्म-कृत-श्रवणादि-संस्कारात् भूयः  
 पुनर्-अधिकतरं संसिद्धौ ब्रह्मस्वरूपावस्थान-लक्षणायां मुक्तौ यतते यत्नं करोतीत्यर्थः ।  
 पूर्वाभ्यास-बलादयत्नाद् योग-प्रवृत्तिः स्यादित्याह-
-</details>
 </details>

@@ -7,40 +7,55 @@ title = "28 यथा नदीनाम्"
 ॥11.28॥ --,**यथा नदीनां** स्रवन्तीनां **बहवः** अनेके अम्बूनां वेगाः **  
 अम्बु-वेगाः** त्वराविशेषाः **समुद्रम् एव अभिमुखाः**  
 प्रतिमुखाः **द्रवन्ति** प्रविशन्ति; **तथा** तद्वत; **तव अमी** भीष्मादयः **नर-लोक-वीराः** मनुष्य-लोके  
-शूराः **विशन्ति वक्त्राणि अभिविज्वलन्ति** प्रकाशमानानि॥  
-ते किमर्थं प्रविशन्ति कथं च इत्याह --,
-</details>
+शूराः **विशन्ति वक्त्राणि अभिविज्वलन्ति** प्रकाशमानानि॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.28॥ --,**यथा नदीनां** स्रवन्तीनां **बहवः** अनेके अम्बूनां वेगाः **अम्बुवेगाः** त्वराविशेषाः **समुद्रमेव अभिमुखाः** प्रतिमुखाः **द्रवन्ति** प्रविशन्ति; **तथा** तद्वत; **तव अमी** भीष्मादयः **नरलोकवीराः** मनुष्यलोके शूराः **विशन्ति वक्त्राणि अभिविज्वलन्ति** प्रकाशमानानि॥ ते किमर्थं प्रविशन्ति कथं च इत्याह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.28 Yatha, as; the bahavah, numerous; ambu-vegah, currents of the
-waters, particularly the swift ones; nadinam, of flowing rivers;
-dravanti abhimukhah, rush towards, enter into; the samudram, sea; eva,
-alone; tatha, so also; do ami, those; nara-loka-virah, heroes of the
-human world-Bhisma and others; visanti, enter into; tava, Your;
-abhi-vijvalanti, blazing, glowing; vaktrani, mouths. Why do they enter,
-and how; In answer Arjuna says:
+11.28 Yatha, as; the bahavah, numerous; ambu-vegah, currents of the waters, particularly the swift ones; nadinam, of flowing rivers; dravanti abhimukhah, rush towards, enter into; the samudram, sea; eva, alone; tatha, so also; do ami, those; nara-loka-virah, heroes of the human world-Bhisma and others; visanti, enter into; tava, Your; abhi-vijvalanti, blazing, glowing; vaktrani, mouths.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.28॥ वे किस प्रकार मुखोंमें प्रवेश करते हैं; सो कहते हैं --, जैसे
-चलती हुई नदियोंके बहुतसे जलप्रवाह बड़े वेगसे समुद्रके सम्मुख हुए ही
-दौड़ते हैं -- समुद्रमें ही प्रवेश करते हैं; वैसे ही यह मनुष्यलोकके
-शूरवीर भीष्मादि आपके प्रज्वलित प्रकाशमान मुखोंमें प्रवेश कर रहे हैं।
+॥11.28॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.28॥ उभयोरपि सेनयोरवस्थितानां राज्ञां भगवन्मुखप्रवेशं निदर्शनेन
-विशदयति -- **कथमित्यादिना।**
+॥11.28॥
+
+</details>
+
+</details>
+
+  
+ते किमर्थं प्रविशन्ति कथं च इत्याह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Why do they enter, and how; In answer Arjuna says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे किस प्रकार मुखोंमें प्रवेश करते हैं; सो कहते हैं --, जैसे चलती हुई नदियोंके बहुतसे जलप्रवाह बड़े वेगसे समुद्रके सम्मुख हुए ही दौड़ते हैं -- समुद्रमें ही प्रवेश करते हैं; वैसे ही यह मनुष्यलोकके शूरवीर भीष्मादि आपके प्रज्वलित प्रकाशमान मुखोंमें प्रवेश कर रहे हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उभयोरपि सेनयोरवस्थितानां राज्ञां भगवन्मुखप्रवेशं निदर्शनेन विशदयति -- **कथमित्यादिना।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -100,5 +115,4 @@ As many torrents of rivers flow direct towards the sea, so do these heroes in th
 सर्वतः प्रदीन्यमानानि तव वक्त्राणि प्रविशन्ति ।  
 नदी-दृष्टान्ते नाबुद्धि-पूर्वक-प्रवेशम् उक्त्वा  
 पतङ्ग-दृष्टान्तेन बुद्धिपूर्वकप्रवेशमाचष्टे—
-</details>
 </details>

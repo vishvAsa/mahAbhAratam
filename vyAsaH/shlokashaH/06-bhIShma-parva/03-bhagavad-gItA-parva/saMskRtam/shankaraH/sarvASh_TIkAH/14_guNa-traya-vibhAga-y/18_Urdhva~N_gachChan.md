@@ -5,74 +5,81 @@ title = "18 ऊर्ध्वङ् गच्छन्ति"
 <details><summary>शङ्करः</summary>
 
 ॥14.18॥ --,**ऊर्ध्वं गच्छन्ति** देव-लोकादिषु उत्पद्यन्ते **  
-सत्त्वस्थाः** सत्त्व-गुण-वृत्तस्थाः।  
-**मध्ये तिष्ठन्ति** मनुष्येषु उत्पद्यन्ते **राजसाः।** **जघन्य-गुण-वृत्तस्थाः**  
+सत्त्वस्थाः** सत्त्व-गुण-वृत्तस्थाः।   
+**मध्ये तिष्ठन्ति** मनुष्येषु उत्पद्यन्ते **राजसाः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+14.18 Sattvasthah, people who conform to sattva, to the actions of sattva ality; gacchanti, go, are born; undhavam, higher up, in the worlds of gods and others. Rajasah, those who conform to rajas; \[Those who are endowed with sense-knowledge and actions conseent on the preponderance of rajas.\] tisthanti, stay, are born; madhye, in the middle, among human beings.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥14.18॥
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥14.18॥ सात्त्विकादि-ज्ञान-कर्म-फलान्युक्त्वानुक्त-संग्रहार्थं सामान्येनोपसंहरति -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+**जघन्य-गुण-वृत्तस्थाः**  
 जघन्यश् च असौ गुणश् च जघन्य-गुणः  
 तमः; तस्य वृत्तं निद्रा-लस्यादि; तस्मिन् स्थिताः  
-जघन्य-गुण-वृत्तस्थाः मूढाः **अधः गच्छन्ति** पश्वादिषु उत्पद्यन्ते **तामसाः**॥  
+जघन्य-गुण-वृत्तस्थाः मूढाः **अधः गच्छन्ति** पश्वादिषु उत्पद्यन्ते **तामसाः**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tamasah, those who conform to tamas, jaghanya-gunavrttasthah \[A variant reading is vrttisthah.-Tr.\], who conform to actions of the lowest ality of tamas, those who are attached to its actions-sleep, laziness, etc.-, the foolish; gacchanti, go; adhah, down, (i.e.) they are born among cattle etc. The association, owing to the false ignorance in the form of 'being seated in Nature', that an individual soul has with the gunas-in the form of happiness, sorrow and delusion, and which are matters of experience in such ways as, 'I am happy,' 'I am sorrowful,' 'I am ignorant,'-that (association) is the cause of the individual soul's mundane existence characterized by coming to have births in good and bad species. This was stated briefly in the earlier chapter. Elaborating that here in the text beginning with, 'the alities, viz sattva, rajas and tamas, born of Nature' (5), the Lord has said that the nature of the alities, the conduct conforming to the alities, and the power to bind that the alities have through actions conforming to them, and also the course of a person under the bondage, of behaviour conforming to the alities,-all this is false knowledge; it has ignorance as its root and is the cause of bondage.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, सत्त्वगुणमें यानी सात्त्विक भावोंमें स्थित पुरुष उच्च स्थानको जाते हैं अर्थात् देवलोक आदि उच्च लोकोंमें उत्पन्न होते हैं। और राजस पुरुष बीचमें रहते हैं अर्थात् मनुष्ययोनियोंमें उत्पन्न होते हैं। तथा जघन्य गुणके आचरणोंमें स्थित हुए अर्थात् जो जघन्य -- निन्दनीय गुण है; उस तमोगुणके कार्य -- निद्रा और आलस्य आदिमें स्थित हुए मूढ़ -- तामसी पुरुष नीचे गिरते हैं -- वे पशु; पक्षी आदि योनियोंमें उत्पन्न होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वक्ष्यमाण-फल-द्वारापि सत्त्वादि-ज्ञानम् इत्यर्थः। सत्त्व-गुणस्य वृत्तं शोभनं ज्ञानं कर्म वा तत्र तिष्ठन्तीति तथा।
+
+</details>
+
+</details>
+
+  
   
 पुरुषस्य प्रकृति-स्थत्व-रूपेण मिथ्याज्ञानेन युक्तस्य भोग्येषु गुणेषु  
 सुख-दुःख-मोहात्मकेषु सुखी दुःखी मूढः अहम् अस्मि इत्य्-एवं-रूपः यः सङ्गः तत्कारणं पुरुषस्य सदसद्-योनि-जन्मप्राप्ति-लक्षणस्य संसारस्य इति समासेन  
 पूर्वाध्याये यत् उक्तम्; तत् इह सत्त्वं रजस्तम इति गुणाः प्रकृति-संभवाः (गीता 14।5) इति आरभ्य गुण-स्वरूपम्; गुण-वृत्तम्; स्व-वृत्तेन च गुणानां बन्धकत्वम्; गुण-वृत्त-निबद्धस्य च पुरुषस्य या गतिः; इत्य् एतत् सर्वं मिथ्या-ज्ञान-मूलं बन्ध-कारणं विस्तरेण उक्त्वा; अधुना सम्यग्-दर्शनान्  
 मोक्षो वक्तव्यः इत्य् अत आह भगवान् --,
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.18॥ --,**ऊर्ध्वं गच्छन्ति** देवलोकादिषु उत्पद्यन्ते **सत्त्वस्थाः** सत्त्वगुणवृत्तस्थाः। **मध्ये तिष्ठन्ति** मनुष्येषु उत्पद्यन्ते **राजसाः।** **जघन्यगुणवृत्तस्थाः** जघन्यश्च असौ गुणश्च जघन्यगुणः तमः; तस्य वृत्तं निद्रालस्यादि; तस्मिन् स्थिताः जघन्यगुणवृत्तस्थाः मूढाः **अधः गच्छन्ति** पश्वादिषु उत्पद्यन्ते **तामसाः**॥  
-  
-पुरुषस्य प्रकृतिस्थत्वरूपेण मिथ्याज्ञानेन युक्तस्य भोग्येषु गुणेषु सुखदुःखमोहात्मकेषु सुखी दुःखी मूढः अहम् अस्मि इत्येवंरूपः यः सङ्गः तत्कारणं पुरुषस्य सदसद्योनिजन्मप्राप्तिलक्षणस्य संसारस्य इति समासेन पूर्वाध्याये यत् उक्तम्; तत् इह सत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाः (गीता 14।5) इति आरभ्य गुणस्वरूपम्; गुणवृत्तम्; स्ववृत्तेन च गुणानां बन्धकत्वम्; गुणवृत्तनिबद्धस्य च पुरुषस्य या गतिः; इत्येतत् सर्वं मिथ्याज्ञानमूलं बन्धकारणं विस्तरेण उक्त्वा; अधुना सम्यग्दर्शनान्मोक्षो वक्तव्यः इत्यत आह भगवान् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.18 Sattvasthah, people who conform to sattva, to the actions of
-sattva ality; gacchanti, go, are born; undhavam, higher up, in the
-worlds of gods and others. Rajasah, those who conform to rajas; \[Those
-who are endowed with sense-knowledge and actions conseent on the
-preponderance of rajas.\] tisthanti, stay, are born; madhye, in the
-middle, among human beings. Tamasah, those who conform to tamas,
-jaghanya-gunavrttasthah \[A variant reading is vrttisthah.-Tr.\], who
-conform to actions of the lowest ality of tamas, those who are attached
-to its actions-sleep, laziness, etc.-, the foolish; gacchanti, go;
-adhah, down, (i.e.) they are born among cattle etc. The association,
-owing to the false ignorance in the form of 'being seated in Nature',
-that an individual soul has with the gunas-in the form of happiness,
-sorrow and delusion, and which are matters of experience in such ways
-as, 'I am happy,' 'I am sorrowful,' 'I am ignorant,'-that (association)
-is the cause of the individual soul's mundane existence characterized by
-coming to have births in good and bad species. This was stated briefly
-in the earlier chapter. Elaborating that here in the text beginning
-with, 'the alities, viz sattva, rajas and tamas, born of Nature' (5),
-the Lord has said that the nature of the alities, the conduct conforming
-to the alities, and the power to bind that the alities have through
-actions conforming to them, and also the course of a person under the
-bondage, of behaviour conforming to the alities,-all this is false
-knowledge; it has ignorance as its root and is the cause of bondage.
-Now, it is necessary to state that Liberation follows from right
-knowledge. Hence the Lord says:
-</details>
+Now, it is necessary to state that Liberation follows from right knowledge. Hence the Lord says:
 
-<details><summary>हरिकृष्णदासः</summary>
-
-॥14.18॥ तथा --, सत्त्वगुणमें यानी सात्त्विक भावोंमें स्थित पुरुष उच्च
-स्थानको जाते हैं अर्थात् देवलोक आदि उच्च लोकोंमें उत्पन्न होते हैं। और
-राजस पुरुष बीचमें रहते हैं अर्थात् मनुष्ययोनियोंमें उत्पन्न होते हैं।
-तथा जघन्य गुणके आचरणोंमें स्थित हुए अर्थात् जो जघन्य -- निन्दनीय गुण है;
-उस तमोगुणके कार्य -- निद्रा और आलस्य आदिमें स्थित हुए मूढ़ -- तामसी
-पुरुष नीचे गिरते हैं -- वे पशु; पक्षी आदि योनियोंमें उत्पन्न होते हैं।
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.18॥ सात्त्विकादि-ज्ञान-कर्म-फलान्युक्त्वानुक्त-संग्रहार्थं
-सामान्येनोपसंहरति -- **किञ्चेति।** वक्ष्यमाण-फल-द्वारापि
-सत्त्वादि-ज्ञानम् इत्यर्थः।  
-सत्त्व-गुणस्य वृत्तं शोभनं ज्ञानं कर्म वा तत्र
-तिष्ठन्तीति तथा।  
 राजसा रजो-गुण-निमित्ते ज्ञाने कर्मणि वा निरताः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -197,5 +204,4 @@ Those who follow Sattva go upwards; the Râjasic remain in the middle; and the T
 एतावती द्वैत-निष्ठा संसार-गतिः ।  
 यत एतत् सर्वं क्षेत्र-क्षेत्रज्ञयाथाऽऽत्म्याज्ञान-कल्पितम् अतः सर्वं मिथ्यैव ।  
 ततः परं यद् वक्तव्यम् अद्वैत-निर्गुण-ब्रह्मात्म-सम्यग्-ज्ञानं तदुच्यते—
-</details>
 </details>

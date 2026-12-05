@@ -5,41 +5,49 @@ title = "08 परित्राणाय साधूनाम्"
 <details><summary>शङ्करः</summary>
 
 ॥4.8॥ **परित्राणाय** परिरक्षणाय **साधूनां** सन्मार्ग-स्थानाम् **विनाशाय च दुष्कृतां** पापकारिणाम् किञ्च **धर्म-संस्थापनार्थाय**  
-धर्मस्य सम्यक् स्थापनं तदर्थं **संभवामि युगे युगे** प्रतियुगम्॥  
-तत्
-</details>
+धर्मस्य सम्यक् स्थापनं तदर्थं **संभवामि युगे युगे** प्रतियुगम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.8॥ **परित्राणाय** परिरक्षणाय **साधूनां** सन्मार्गस्थानाम् **विनाशाय च दुष्कृतां** पापकारिणाम् किञ्च **धर्मसंस्थापनार्थाय** धर्मस्य सम्यक् स्थापनं तदर्थं **संभवामि युगे युगे** प्रतियुगम्॥ तत्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.8 Paritranaya, for the protection; sadhunam, of the pious, the
-followers of the virtuous path; vinasaya, for the destruction; duskrtam,
-of the evil-doers, of the sinful ones; and also dharmasamsthapanarthaya,
-for establishing virtue fully;-for that purpose, sambhavami, I manifest
-Myself; yuge yuge, in every age.
+4.8 Paritranaya, for the protection; sadhunam, of the pious, the followers of the virtuous path; vinasaya, for the destruction; duskrtam, of the evil-doers, of the sinful ones; and also dharmasamsthapanarthaya, for establishing virtue fully;-for that purpose, sambhavami, I manifest Myself; yuge yuge, in every age.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.8॥ किसलिये सत्मार्गमें स्थित साधुओंका परित्राण अर्थात् ( उनकी )
-रक्षा करनेके के लिये पापकर्म करनेवाले दुष्टोंका नाश करनेके लिये और
-धर्मकी अच्छी प्रकार स्थापना करनेके लिये मैं युगयुगमें अर्थात् प्रत्येक
-युगमें प्रकट हुआ करता हूँ।
+॥4.8॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.8॥ यथोक्ते काले कृतकृत्यस्य भगवतो मायाकृते जन्मनि प्रश्नपूर्वकं
-प्रयोजनम् आह **किम्-अर्थम् इत्यादिना।** यथा साधूनां रक्षणम् असाधूनां निग्रहश् च
-भगवद्-अवतारफलं तथा फलान्तरम् अपि तस्यास्तीत्याह **किञ्चेति।** धर्मे हि
-स्थापिते जगद् एव स्थापितं भवत्य् अन्यथा भिन्नमर्यादं
-जगदसंगतत्वमापद्येतेत्यर्थः।
+॥4.8॥ यथोक्ते काले कृतकृत्यस्य भगवतो मायाकृते जन्मनि प्रश्नपूर्वकं प्रयोजनम् आह **किम्-अर्थम् इत्यादिना।** यथा साधूनां रक्षणम् असाधूनां निग्रहश् च भगवद्-अवतारफलं तथा फलान्तरम् अपि तस्यास्तीत्याह **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+तत्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किसलिये सत्मार्गमें स्थित साधुओंका परित्राण अर्थात् ( उनकी ) रक्षा करनेके के लिये पापकर्म करनेवाले दुष्टोंका नाश करनेके लिये और धर्मकी अच्छी प्रकार स्थापना करनेके लिये मैं युगयुगमें अर्थात् प्रत्येक युगमें प्रकट हुआ करता हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+धर्मे हि स्थापिते जगद् एव स्थापितं भवत्य् अन्यथा भिन्नमर्यादं जगदसंगतत्वमापद्येतेत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -138,5 +146,4 @@ For the protection of the good, for the destruction of evil-doers, for the firm 
 साधून् कृत्वा परिपालयितृत्वात् तद्धननम् अपि स्वानुरूपमेवेत्यर्थः ।  
 ममेश्वरस्य जन्म मायिकम्, जगत्-सर्ग-स्थिति-भङ्ग-लक्षणं यत् कर्म  
 तद् अपि मायिकं न पारमार्थिकम् इति जानतः स्व-पदप्राप्तिं प्रकटयति—
-</details>
 </details>

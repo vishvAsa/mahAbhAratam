@@ -4,56 +4,97 @@ title = "04 ततः पदम्"
 
 <details><summary>शङ्करः</summary>
 
-॥15.4॥ --,**ततः** पश्चात् यत् **पदं** वैष्णवं **तत् परिमार्गितव्यम्;** परिमार्गणम् अन्वेषणं ज्ञातव्यम् इत्यर्थः।  
-**यस्मिन्** पदे **गताः** प्रविष्टाः **न** **निवर्तन्ति**  
-न आवर्तन्ते **भूयः** पुनः संसाराय।  
-कथं परिमार्गितव्यम् इति आह -- **तम् एव च** यः पद-शब्देन उक्तः **  
-आद्यम्** आदौ भवम् आद्यं **पुरुषं प्रपद्ये**  
-इत्य्-एवं परिमार्गितव्यं तच्छरणतया इत्य् अर्थः।  
-कः असौ पुरुषः इति; उच्यते -- **यतः** यस्मात् पुरुषात् संसारमायावृक्ष**प्रवृत्तिः प्रसृता** निःसृता; ऐन्द्र-जालिकादिव माया; **पुराणी** चिरंतनी॥  
-कथंभूताः तत् पदं गच्छन्तीति; उच्यते --,
-</details>
+॥15.4॥ --,**ततः** पश्चात् यत् **पदं** वैष्णवं **तत् परिमार्गितव्यम्;** परिमार्गणम् अन्वेषणं ज्ञातव्यम् इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.4॥ --,**ततः** पश्चात् यत् **पदं** वैष्णवं **तत् परिमार्गितव्यम्;** परिमार्गणम् अन्वेषणं ज्ञातव्यमित्यर्थः। **यस्मिन्** पदे **गताः** प्रविष्टाः **न** **निवर्तन्ति** न आवर्तन्ते **भूयः** पुनः संसाराय। कथं परिमार्गितव्यमिति आह -- **तमेव च** यः पदशब्देन उक्तः **आद्यम्** आदौ भवम् आद्यं **पुरुषं प्रपद्ये** इत्येवं परिमार्गितव्यं तच्छरणतया इत्यर्थः। कः असौ पुरुषः इति; उच्यते -- **यतः** यस्मात् पुरुषात् संसारमायावृक्ष**प्रवृत्तिः प्रसृता** निःसृता; ऐन्द्रजालिकादिव माया; **पुराणी** चिरंतनी॥ कथंभूताः तत् पदं गच्छन्तीति; उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.4 Tatah, thereafter; tat, that; padam, State of Visnu;
-parimargitavyam, has to be sought for, i.e. realized; gatah, going,
-entering; yasmin, where, into which State; they na, do not; nivartanti,
-return; bhuyah, again, for worldly life. As to how It is to be sought
-for, the Lord says: Prapadye, I take refuge; tam, in that; adyam,
-Primeval-existing from the beginning; purusam, Person, who has been
-mentioned by the word State; eva, Himself. The search has to be carried
-on thus, i.e., by taking refuge in Him. Who is that Person; That is
-being stated: Yatah, from whom, from which Person; prasrta, has ensued,
-like jugglery from a magician; purani, the eternal; pravrttih,
-Manifestation, the magic Tree of the World. What kind of persons reach
-that State; This is being answered:
+15.4 Tatah, thereafter; tat, that; padam, State of Visnu; parimargitavyam, has to be sought for, i.e. realized; gatah, going, entering; yasmin, where, into which State; they na, do not; nivartanti, return; bhuyah, again, for worldly life.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.4॥ उसके पश्चात् उस परम वैष्णवपदको खोजना चाहिये अर्थात् जानना चाहिये
-कि जिस पदमें पहुँचे हुए पुरुष; फिर संसारमें नहीं लौटते -- पुनर्जन्म
-ग्रहण नहीं करते। ( उस पदको ) कैसे खोजना चाहिये सो कहते हैं -- जो
-पदशब्दसे कहा गया है; उसी आदिपुरुषकी मैं शरण हूँ; इस भावसे अर्थात् उसके
-शरणागत होकर खोजना चाहिये। वह पुरुष कौन है; सो बतलाते हैं -- जिस पुरुषसे
-बाजीगरकी मायाके समान इस मायारचित संसारवृक्षकी सनातन प्रवृत्ति विस्तारको
-प्राप्त हुई है -- प्रकट हुई है।
+॥15.4॥ उसके पश्चात् उस परम वैष्णवपदको खोजना चाहिये अर्थात् जानना चाहिये कि जिस पदमें पहुँचे हुए पुरुष; फिर संसारमें नहीं लौटते -- पुनर्जन्म ग्रहण नहीं करते।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.4॥ उद्धृत्य किं कर्तव्यं तदाह -- **तत इति।** पश्चादश्वत्थादूर्ध्वं
-व्यवस्थितमित्यर्थः। किं तत्पदं यदन्विष्य ज्ञातव्यं तदाह --
-**यस्मिन्निति।** येन सर्वं पूर्णं पूर्षु वा शयानं पुरुषं प्रपद्ये शरणं
-गतोऽस्मीत्यर्थः। विवर्तवादानुरोधिनं दृष्टान्तमाह -- **ऐन्द्रेति।**
+॥15.4॥
+
+</details>
+
+</details>
+
+  
+**यस्मिन्** पदे **गताः** प्रविष्टाः **न** **निवर्तन्ति**  
+न आवर्तन्ते **भूयः** पुनः संसाराय।   
+कथं परिमार्गितव्यम् इति आह -- **तम् एव च** यः पद-शब्देन उक्तः **  
+आद्यम्** आदौ भवम् आद्यं **पुरुषं प्रपद्ये**  
+इत्य्-एवं परिमार्गितव्यं तच्छरणतया इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As to how It is to be sought for, the Lord says: Prapadye, I take refuge; tam, in that; adyam, Primeval-existing from the beginning; purusam, Person, who has been mentioned by the word State; eva, Himself. The search has to be carried on thus, i.e., by taking refuge in Him.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उद्धृत्य किं कर्तव्यं तदाह -- **तत इति।** पश्चादश्वत्थादूर्ध्वं व्यवस्थितमित्यर्थः। किं तत्पदं यदन्विष्य ज्ञातव्यं तदाह -- **यस्मिन्निति।** येन सर्वं पूर्णं पूर्षु वा शयानं पुरुषं प्रपद्ये शरणं गतोऽस्मीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+कः असौ पुरुषः इति; उच्यते -- **यतः** यस्मात् पुरुषात् संसारमायावृक्ष**प्रवृत्तिः प्रसृता** निःसृता; ऐन्द्र-जालिकादिव माया; **पुराणी** चिरंतनी॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Who is that Person; That is being stated: Yatah, from whom, from which Person; prasrta, has ensued, like jugglery from a magician; purani, the eternal; pravrttih, Manifestation, the magic Tree of the World.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( उस पदको ) कैसे खोजना चाहिये सो कहते हैं -- जो पदशब्दसे कहा गया है; उसी आदिपुरुषकी मैं शरण हूँ; इस भावसे अर्थात् उसके शरणागत होकर खोजना चाहिये।
+
+</details>
+
+</details>
+
+  
+कथंभूताः तत् पदं गच्छन्तीति; उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What kind of persons reach that State; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह पुरुष कौन है; सो बतलाते हैं -- जिस पुरुषसे बाजीगरकी मायाके समान इस मायारचित संसारवृक्षकी सनातन प्रवृत्ति विस्तारको प्राप्त हुई है -- प्रकट हुई है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विवर्तवादानुरोधिनं दृष्टान्तमाह -- **ऐन्द्रेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -195,5 +236,4 @@ Then That Goal should be sought for, whither having gone none return again. "I s
 
 तत इति । ततः संसारविषवृक्षच्छेदनानन्तरं यस्मिन् संसारवृक्षादूर्ध्वपदे गतास्तद्भावापन्ना यतयो न निवर्तन्ति भूयः पुनः संसाराय नावर्तन्ते । यतः पुरुषोत्तमात् तदज्ञानभवसंसारविषवृक्षप्रवृत्तिः ऐन्द्रजालिकरचिता मायेव पुराणी चिरंतनी प्रसृता, यः पद्यत इति पदशब्देनोक्तः, तमाद्यं भवमाद्यं भूमब्रह्मरूपेण सर्वपरिपूर्णात् पुरुषं प्रत्यगभेदेन प्रपद्य इत्येवं तदेतद्वैष्णवं पदं परिमार्गितव्यं परिमार्गणमन्वेषणं कर्तव्यं ज्ञातव्यमित्यर्थः ।  
 के पुनरेवं ज्ञात्वा तत्पदं गच्छन्तीत्यपेक्षायामाह-
-</details>
 </details>

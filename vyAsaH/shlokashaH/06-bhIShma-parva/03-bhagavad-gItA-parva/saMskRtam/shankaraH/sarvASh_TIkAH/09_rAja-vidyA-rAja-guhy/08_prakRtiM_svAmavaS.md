@@ -5,43 +5,43 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 <details><summary>शङ्करः</summary>
 
 ॥9.8॥ --,**प्रकृतिं स्वां** स्वीयाम् **अवष्टभ्य** वशीकृत्य **  
-विसृजामि पुनः पुनः** प्रकृतितो जातं **भूत-ग्रामं** भूत-समुदायम् **इमं** वर्तमानं **कृत्स्नं** समग्रम् **अवशम्** अस्वतन्त्रम्; अविद्यादि-दोषैः परवशीकृतम्; **प्रकृतेः वशात्** स्वभाव-वशात्॥  
-तर्हि तस्य ते परमेश्वरस्य; भूत-ग्रामम् इमं विषमं विदधतः; तन्-निमित्ताभ्यां धर्माधर्माभ्यां संबन्धः स्याद् इति; इदम् आह भगवान् --,
-</details>
+विसृजामि पुनः पुनः** प्रकृतितो जातं **भूत-ग्रामं** भूत-समुदायम् **इमं** वर्तमानं **कृत्स्नं** समग्रम् **अवशम्** अस्वतन्त्रम्; अविद्यादि-दोषैः परवशीकृतम्; **प्रकृतेः वशात्** स्वभाव-वशात्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.8॥ --,**प्रकृतिं स्वां** स्वीयाम् **अवष्टभ्य** वशीकृत्य **विसृजामि पुनः पुनः** प्रकृतितो जातं **भूतग्रामं** भूतसमुदायम् **इमं** वर्तमानं **कृत्स्नं** समग्रम् **अवशम्** अस्वतन्त्रम्; अविद्यादिदोषैः परवशीकृतम्; **प्रकृतेः वशात्** स्वभाववशात्॥ तर्हि तस्य ते परमेश्वरस्य; भूतग्रामम् इमं विषमं विदधतः; तन्निमित्ताभ्यां धर्माधर्माभ्यां संबन्धः स्यादिति; इदम् आह भगवान् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.8 Thus avastabhya, keeping under control; svam, My own; prakrtim,
-Prakrti, which is charcterized as nescience; visrjami, I project forth;
-punah, punah, again and again; the krtsnam, whole of; imam, this;
-existing bhuta-gramam, multitude of beings which are born of Prakrti;
-which, being under another's sub-jugation due to such defects \[See
-under 8.19, introductory Commentary.-Tr.\] as ignorance etc., are
-avasam, powerless, not independent; prakrteh vasat, under the influence
-of their own nature. 'In that case, You, who are the supreme God and who
-ordain this multitude of beings uneally, will become associated with
-virtue and vice as a result of that act;' In aswer the Lord says this"
+9.8 Thus avastabhya, keeping under control; svam, My own; prakrtim, Prakrti, which is charcterized as nescience; visrjami, I project forth; punah, punah, again and again; the krtsnam, whole of; imam, this; existing bhuta-gramam, multitude of beings which are born of Prakrti; which, being under another's sub-jugation due to such defects \[See under 8.19, introductory Commentary.-Tr.\] as ignorance etc., are avasam, powerless, not independent; prakrteh vasat, under the influence of their own nature. 'In that case, You, who are the supreme God and who ordain this multitude of beings uneally, will become associated with virtue and vice as a result of that act;' In aswer the Lord says this"
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.8॥ इस प्रकार अविद्यारूप --, अपनी प्रकृतिको वशमें करके; मैं प्रकृतिसे
-उत्पन्न हुए इस विद्यमान समग्र अस्वतन्त्र भूतसमुदायको; जो कि स्वभाववश
-अविद्यादि दोषोंसे परवश हो रहा है; बारंबार रचता हूँ।
+॥9.8॥ इस प्रकार अविद्यारूप --, अपनी प्रकृतिको वशमें करके; मैं प्रकृतिसे उत्पन्न हुए इस विद्यमान समग्र अस्वतन्त्र भूतसमुदायको; जो कि स्वभाववश अविद्यादि दोषोंसे परवश हो रहा है; बारंबार रचता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.8॥ तर्हि कीदृशी प्रकृतिः सा च कथं सृष्टाव् उपयुक्तेत्याशङ्क्याह --
-**एवम् इति।** संसारस्यानादित्वद्योतनार्थं पुनःपुनर् इत्युक्तम्।
-भूत-समुदायस्याविद्यास्मितादि-दोष–परवशत्वे हेतुम् आह -- **स्वभाव–वशाद् इति।**
+॥9.8॥
+
+</details>
+
+</details>
+
+  
+तर्हि तस्य ते परमेश्वरस्य; भूत-ग्रामम् इमं विषमं विदधतः; तन्-निमित्ताभ्यां धर्माधर्माभ्यां संबन्धः स्याद् इति; इदम् आह भगवान् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि कीदृशी प्रकृतिः सा च कथं सृष्टाव् उपयुक्तेत्याशङ्क्याह -- **एवम् इति।** संसारस्यानादित्वद्योतनार्थं पुनःपुनर् इत्युक्तम्। भूत-समुदायस्याविद्यास्मितादि-दोष–परवशत्वे हेतुम् आह -- **स्वभाव–वशाद् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -124,5 +124,4 @@ Resorting to My Prakriti, I again and again send forth this whole multitude of b
 कदा ? पुनः पुनः प्रतिकल्पम् इत्यर्थः ।  
 वीप्सातः संसारस्यानादित्वं द्योत्यते ।  
 स्वाज्ञान-परवशं भूत-ग्रामं विषमं विदधतस् तव तत् तद् धर्मादि-संबन्धतो जीववद् अनीश्वरत्वं किं न स्यादित्याकाङ्क्षायामाह-
-</details>
 </details>

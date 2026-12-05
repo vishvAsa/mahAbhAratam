@@ -5,64 +5,48 @@ title = "30 साधिभूताधिदैवम् माम्"
 <details><summary>शङ्करः</summary>
 
 ॥7.30॥ **साधिभूताधिदैवम्** अधिभूतं च अधिदैवं च अधिभूताधिदैवम् सह अधिभूताधिदैवेन वर्तते  
-इति साधिभूताधिदैवं च **मां ये विदुः** **साधियज्ञं** च सह अधियज्ञेन साधियज्ञं ये विदुः **प्रयाण-काले अपि च** मरण-काले अपि च **मां ते विदुः युक्त-चेतसः** समाहित-चित्ता इति॥  
-इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये  
-  
-सप्तमो ऽध्यायः॥
-</details>
+इति साधिभूताधिदैवं च **मां ये विदुः** **साधियज्ञं** च सह अधियज्ञेन साधियज्ञं ये विदुः **प्रयाण-काले अपि च** मरण-काले अपि च **मां ते विदुः युक्त-चेतसः** समाहित-चित्ता इति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.30॥ **साधिभूताधिदैवम्** अधिभूतं च अधिदैवं च अधिभूताधिदैवम् सह अधिभूताधिदैवेन वर्तते इति साधिभूताधिदैवं च **मां ये विदुः** **साधियज्ञं** च सह अधियज्ञेन साधियज्ञं ये विदुः **प्रयाणकाले अपि च** मरणकाले अपि च **मां ते विदुः युक्तचेतसः** समाहितचित्ता इति॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्यश्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-सप्तमोऽध्यायः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.30 Ye, those who; viduh, know; mam, Me; sa-adhi-bhuta-adhidaivam, as
-existing in the physical and the divine planes; ca, and also;
-sa-adhiyajnam, as existing in the context of the sacrifice; te, they;
-yukta-cetasah, of concentrated minds-those who have their minds absorbed
-in God; viduh, know; mam, Me; api ca, even; prayanakale, at the time of
-death. \[For those who are devoted to God, there is not only the
-knowledge of Brahman as identified with all individuals and all actions
-(see previous verse), but also the knowledge of It as existing in all
-things on the physical, the divine and the sacrificial planes. Those who
-realize Brhaman as existing in the context of all the five, viz of the
-individual, of actions, of the physical,of the divine, and of the
-sacrifices-for them with such a realization there is no forgetting, loss
-of awareness, of Brahman even at the critical moment of death.\]
+7.30 Ye, those who; viduh, know; mam, Me; sa-adhi-bhuta-adhidaivam, as existing in the physical and the divine planes; ca, and also; sa-adhiyajnam, as existing in the context of the sacrifice; te, they; yukta-cetasah, of concentrated minds-those who have their minds absorbed in God; viduh, know; mam, Me; api ca, even; prayanakale, at the time of death. \[For those who are devoted to God, there is not only the knowledge of Brahman as identified with all individuals and all actions (see previous verse), but also the knowledge of It as existing in all things on the physical, the divine and the sacrificial planes. Those who realize Brhaman as existing in the context of all the five, viz of the individual, of actions, of the physical,of the divine, and of the sacrifices-for them with such a realization there is no forgetting, loss of awareness, of Brahman even at the critical moment of death.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.30॥ ( इसी प्रकार ) जो मनुष्य मुझ परमेश्वरको साधिभूताधिदैव अर्थात्
-अधिभूत और अधिदैवके सहित जानते हैं एवं साधियज्ञ अर्थात् अधियज्ञके सहित भी
-जानते हैं वे निरुद्धचित्त योगी लोग मरणकालमें भी मुझे यथावत् जानते हैं।
+॥7.30॥ ( इसी प्रकार ) जो मनुष्य मुझ परमेश्वरको साधिभूताधिदैव अर्थात् अधिभूत और अधिदैवके सहित जानते हैं एवं साधियज्ञ अर्थात् अधियज्ञके सहित भी जानते हैं वे निरुद्धचित्त योगी लोग मरणकालमें भी मुझे यथावत् जानते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.30॥ न केवलं भगवन्-निष्ठानां सर्वाध्यात्मिक-कर्मात्मक-ब्रह्म-वित्त्वम् एव
-किंत्वधिभूतादि-सहितं तद् वेदित्वम् अपि सिध्यतीत्याह **साधिभूतेति।** अध्यात्मं
-कर्माधिभूतम् अधिदैवम् अधियज्ञश् चेति पञ्चकम् एतद् ब्रह्म ये विदुस्तेषां
-यथोक्त-ज्ञानवतां समाहित-चेत-सामा-पदवस्थायाम् अपि  
-भगवत्-तत्त्व-ज्ञानम् अप्रतिहतं
-तिष्ठतीत्याह **प्रयाणेति।**अपि चेति निपाताभ्यां तस्याम् अवस्थायां
-करणग्रामस्य व्यग्रतया ज्ञानासंभवे ऽपि मयि  
-समाहित-चित्तानाम् उक्त-ज्ञानवतां
-भगवत्-तत्त्व-ज्ञानम् अयत्न-लभ्यम् इति द्योत्यते।  
-तद् अनेन सप्तमेनोत्तममधिकारिणं
-प्रति ज्ञेयं निरूपयता तद् अर्थम् एव  
-सर्वात्मकत्वादिकमुपदिशता
-प्रकृति-द्वय-द्वारेण सर्व-कारणत्वाद् इति च वदता तत्-पद-वाच्यं तल्-लक्ष्यं
-चोपक्षिप्तम्।  
-इति
-श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-ज्ञान0
-सप्तमो ऽध्यायः॥7॥
+॥7.30॥ न केवलं भगवन्-निष्ठानां सर्वाध्यात्मिक-कर्मात्मक-ब्रह्म-वित्त्वम् एव किंत्वधिभूतादि-सहितं तद् वेदित्वम् अपि सिध्यतीत्याह **साधिभूतेति।** अध्यात्मं कर्माधिभूतम् अधिदैवम् अधियज्ञश् चेति पञ्चकम् एतद् ब्रह्म ये विदुस्तेषां यथोक्त-ज्ञानवतां समाहित-चेत-सामा-पदवस्थायाम् अपि  
+भगवत्-तत्त्व-ज्ञानम् अप्रतिहतं तिष्ठतीत्याह **प्रयाणेति।**अपि चेति निपाताभ्यां तस्याम् अवस्थायां करणग्रामस्य व्यग्रतया ज्ञानासंभवे ऽपि मयि  
+समाहित-चित्तानाम् उक्त-ज्ञानवतां भगवत्-तत्त्व-ज्ञानम् अयत्न-लभ्यम् इति द्योत्यते।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये  
+  
+सप्तमो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् अनेन सप्तमेनोत्तममधिकारिणं प्रति ज्ञेयं निरूपयता तद् अर्थम् एव  
+सर्वात्मकत्वादिकमुपदिशता प्रकृति-द्वय-द्वारेण सर्व-कारणत्वाद् इति च वदता तत्-पद-वाच्यं तल्-लक्ष्यं चोपक्षिप्तम्। इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-ज्ञान0 सप्तमो ऽध्यायः॥7॥
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -198,5 +182,4 @@ Those who realise Me in the Adhibhûta (physical region), in the Adhidaiva (the 
 सप्त-पर्याय-सर्वस्वमष्टमेनाह माधवः ॥  
 सप्तमाध्यायान्ते ऽते ब्रह्म तद् विदुः कृत्स्नम्ऽ इत्य्-आदिना भगवद्-उपदिष्ट-प्रश्न-बीजम् उपलभ्य  
 ब्रह्माध्यात्मदि-सप्त-विधार्थं जिज्ञासुर् अर्जुन उवाच — किम् इति द्वाभ्याम् ।
-</details>
 </details>

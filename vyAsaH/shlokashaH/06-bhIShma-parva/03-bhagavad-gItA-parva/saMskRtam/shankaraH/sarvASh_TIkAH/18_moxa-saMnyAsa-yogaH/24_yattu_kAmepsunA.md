@@ -4,78 +4,104 @@ title = "24 यत्तु कामेप्सुना"
 
 <details><summary>शङ्करः</summary>
 
-॥18.24॥ --,**यत् तु कामेप्सुना** कर्म-फल-प्रेप्सुना इत्य् अर्थः; **कर्म साहंकारेण** (वा गी0) इति न तत्त्व-ज्ञानापेक्षया।  
-किं तर्हि लौकिक-श्रोत्रिय-निरहंकारापेक्षया।  
-यो हि परमार्थ-निरहंकारः आत्मवित्; न तस्य कामेप्सुत्व-बहुलायास-कर्तृत्व-प्राप्तिः अस्ति।  
-सात्त्विकस्यापि कर्मणः अनात्मवित् साहंकारः कर्ता; किमुत राजस-तामसयोः।  
-लोके अनात्म-विद् अपि श्रोत्रियो निरहंकारः उच्यते निरहंकारः अयं ब्राह्मणः इति।  
-तस्मात् तद् अपेक्षयैव साहंकारेण वा इति उक्तम्।  
-**पुनः**शब्दः पाद-पूरणार्थः।  
-**क्रियते** **बहुलायासं** कर्त्रा महता आयासेन निर्वर्त्यते; **  
-तत्** कर्म **राजसम् उदाहृतम्**॥
-</details>
+॥18.24॥ --,**यत् तु कामेप्सुना** कर्म-फल-प्रेप्सुना इत्य् अर्थः; **कर्म साहंकारेण** (वा गी0) इति न तत्त्व-ज्ञानापेक्षया।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.24॥ --,**यत्तु कामेप्सुना** कर्मफलप्रेप्सुना इत्यर्थः; **कर्म साहंकारेण** (वा गी0) इति न तत्त्वज्ञानापेक्षया। किं तर्हि लौकिकश्रोत्रियनिरहंकारापेक्षया। यो हि परमार्थनिरहंकारः आत्मवित्; न तस्य कामेप्सुत्वबहुलायासकर्तृत्वप्राप्तिः अस्ति। सात्त्विकस्यापि कर्मणः अनात्मवित् साहंकारः कर्ता; किमुत राजसतामसयोः। लोके अनात्मविदपि श्रोत्रियो निरहंकारः उच्यते निरहंकारः अयं ब्राह्मणः इति। तस्मात् तदपेक्षयैव साहंकारेण वा इति उक्तम्। **पुनः**शब्दः पादपूरणार्थः। **क्रियते** **बहुलायासं** कर्त्रा महता आयासेन निर्वर्त्यते; **तत्** कर्म **राजसम् उदाहृतम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.24 But tat, that; karma, action; udahrtam, is said to be; rajasam,
-born of rajas; yat, which; is kriyate, done; kamepsuna by one desirous
-of results; va, or; saahankarena, by one who is egotistic; and
-bahulaayasam, which is highly strenuous, accomplished by the agent with
-great effort. 'Egotistic' is not used in contrast to knowledge of Truth.
-What then; It is used in contrast to the absence of egotism in an
-ordinary person versed in the Vedic path. For in the case of the knower
-of the Self, who is not egotistic in the real sense, there is no estion
-of his being desirous of results or of being an agent of actions reiring
-great effort. Even of actions born of sattva, the agent is one who has
-not realized the Self and is possessed of egoism; what to speak of
-actions born of rajas and tamas! In common parlance, a person versed in
-the Vedic path, even though not possessing knowledge of the Self, is
-spoken of as being free from egotism thus-'This Brahmana is free from
-egotism'. Therefore, 'sahan-karena va' is said in contrast to him only.
-Punah (again) is used to complete the meter.
+18.24 But tat, that; karma, action; udahrtam, is said to be; rajasam, born of rajas; yat, which; is kriyate, done; kamepsuna by one desirous of results; va, or; saahankarena, by one who is egotistic; and bahulaayasam, which is highly strenuous, accomplished by the agent with great effort. 'Egotistic' is not used in contrast to knowledge of Truth. What then; It is used in contrast to the absence of egotism in an ordinary person versed in the Vedic path.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.24॥ जो कर्म; भोगरूप फलकी इच्छावाले पुरुषद्वारा या अहंकारयुक्त
-पुरुषद्वारा ( किया जाता है )। इस श्लोकमें साहंकारेण पद तत्त्वज्ञानकी
-अपेक्षासे नहीं है। तो क्या है वेदशास्त्रको जाननेवाले लौकिक निरहंकारीकी
-अपेक्षासे है क्योंकि जो वास्तविक निरहंकारी आत्मवेत्ता है; उसमें तो
-फलेच्छुकता और बहुत परिश्रमयुक्त कर्तृत्वकी आशंका ही नहीं हो सकती।
-सात्त्विक कर्मका भी कर्ता; आत्मतत्त्वको न जाननेवाला अहंकारयुक्त मनुष्य
-ही होता है; फिर राजसतामस कर्मोंके कर्ताकी तो बात ही क्या है संसारमें
-आत्मतत्त्वको न जाननेवाला भी; वेदशास्त्रका ज्ञाता पुरुष निरहंकारी कहा
-जाता है। जैसे अमुक ब्राह्मण निरहंकारी है ऐसा प्रयोग होता है। सुतरां ऐसे
-पुरुषकी अपेक्षासे ही इस श्लोकमें साहंकारेण वा यह वचन कहा गया है। पुनः
-शब्द पादपूर्ण करनेके लिये है। तथा जो कर्म बहुत परिश्रमसे युक्त है;
-अर्थात् करनेवाला जिसको बहुत परिश्रमसे कर पाता है; वह कर्म राजस कहा गया
-है।
+॥18.24॥ जो कर्म; भोगरूप फलकी इच्छावाले पुरुषद्वारा या अहंकारयुक्त पुरुषद्वारा ( किया जाता है )। इस श्लोकमें साहंकारेण पद तत्त्वज्ञानकी अपेक्षासे नहीं है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.24॥ राजसं कर्म निर्दिशति -- **यत्त्विति।** फल-प्रेप्सुना कर्त्रा
-यत् कर्म क्रियते तद् राजसमित्य् उत्तरत्र संबन्धः।  
-तत्त्व-ज्ञानवता निरहंकारेण
-साहंकारेण तत्व-ज्ञेन क्रियते कर्मेति विवक्षां वारयति -- **साहंकारेणेति।**
-तत्त्व-ज्ञानवता निरहंकारेण कृतं कर्मापेक्ष्य साहंकारेणाज्ञेन
-कृतम् एतत् कर्मेति न विवक्ष्यते चेत् तर्हि किम् अत्र विवक्षितम् इति पृच्छति --
-**किं तर्हीति।** यो हि दुरित-रहितः श्रोत्रियो लोकाद् अनपेतस् तस्य
-यद् अहंकार-वर्जितं कर्म तद् अपेक्षयेदं साहंकारेण कृतं कर्मेत्युक्तमित्याह --
-**लौकिकेति।** ननु तत्त्व-ज्ञानवतो निरहं-कारस्य कर्म-कर्तृत्वम् अपेक्ष्य
-साहंकारेणेत्यादि किं नेष्यते तत्राह -- **यो हीति।** विशेषणान्तर-वशाद् एव
-तत्त्व-विदो निवारितत्वान्न तद् अपेक्षम् इदं विशेषणमित्य् अर्थः।  
-साहंकारस्यैव
-राजसे कर्मणि कर्तृत्वम् इत्य् एतत् कैमुतिक-न्यायेन साधयति --
-**सात्त्विकस्येति।** नन्व् आत्म-विदो ऽन्यस्य निरहंकारत्वायोगात् कथं तद् अपेक्षया
-साहंकारेणेत्युक्तं तत्राह -- **लोक इति।**
+॥18.24॥ राजसं कर्म निर्दिशति -- **यत्त्विति।** फल-प्रेप्सुना कर्त्रा यत् कर्म क्रियते तद् राजसमित्य् उत्तरत्र संबन्धः। तत्त्व-ज्ञानवता निरहंकारेण साहंकारेण तत्व-ज्ञेन क्रियते कर्मेति विवक्षां वारयति -- **साहंकारेणेति।**
+
+</details>
+
+</details>
+
+  
+किं तर्हि लौकिक-श्रोत्रिय-निरहंकारापेक्षया।   
+यो हि परमार्थ-निरहंकारः आत्मवित्; न तस्य कामेप्सुत्व-बहुलायास-कर्तृत्व-प्राप्तिः अस्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For in the case of the knower of the Self, who is not egotistic in the real sense, there is no estion of his being desirous of results or of being an agent of actions reiring great effort. Even of actions born of sattva, the agent is one who has not realized the Self and is possessed of egoism; what to speak of actions born of rajas and tamas!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो क्या है वेदशास्त्रको जाननेवाले लौकिक निरहंकारीकी अपेक्षासे है क्योंकि जो वास्तविक निरहंकारी आत्मवेत्ता है; उसमें तो फलेच्छुकता और बहुत परिश्रमयुक्त कर्तृत्वकी आशंका ही नहीं हो सकती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्त्व-ज्ञानवता निरहंकारेण कृतं कर्मापेक्ष्य साहंकारेणाज्ञेन कृतम् एतत् कर्मेति न विवक्ष्यते चेत् तर्हि किम् अत्र विवक्षितम् इति पृच्छति -- **किं तर्हीति।** यो हि दुरित-रहितः श्रोत्रियो लोकाद् अनपेतस् तस्य यद् अहंकार-वर्जितं कर्म तद् अपेक्षयेदं साहंकारेण कृतं कर्मेत्युक्तमित्याह -- **लौकिकेति।** ननु तत्त्व-ज्ञानवतो निरहं-कारस्य कर्म-कर्तृत्वम् अपेक्ष्य साहंकारेणेत्यादि किं नेष्यते तत्राह -- **यो हीति।**
+
+</details>
+
+</details>
+
+  
+सात्त्विकस्यापि कर्मणः अनात्मवित् साहंकारः कर्ता; किमुत राजस-तामसयोः।   
+लोके अनात्म-विद् अपि श्रोत्रियो निरहंकारः उच्यते निरहंकारः अयं ब्राह्मणः इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In common parlance, a person versed in the Vedic path, even though not possessing knowledge of the Self, is spoken of as being free from egotism thus-'This Brahmana is free from egotism'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सात्त्विक कर्मका भी कर्ता; आत्मतत्त्वको न जाननेवाला अहंकारयुक्त मनुष्य ही होता है; फिर राजसतामस कर्मोंके कर्ताकी तो बात ही क्या है संसारमें आत्मतत्त्वको न जाननेवाला भी; वेदशास्त्रका ज्ञाता पुरुष निरहंकारी कहा जाता है। जैसे अमुक ब्राह्मण निरहंकारी है ऐसा प्रयोग होता है।
+
+</details>
+
+</details>
+
+  
+तस्मात् तद् अपेक्षयैव साहंकारेण वा इति उक्तम्।   
+**पुनः**शब्दः पाद-पूरणार्थः।   
+**क्रियते** **बहुलायासं** कर्त्रा महता आयासेन निर्वर्त्यते; **  
+तत्** कर्म **राजसम् उदाहृतम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, 'sahan-karena va' is said in contrast to him only. Punah (again) is used to complete the meter.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां ऐसे पुरुषकी अपेक्षासे ही इस श्लोकमें साहंकारेण वा यह वचन कहा गया है। पुनः शब्द पादपूर्ण करनेके लिये है। तथा जो कर्म बहुत परिश्रमसे युक्त है; अर्थात् करनेवाला जिसको बहुत परिश्रमसे कर पाता है; वह कर्म राजस कहा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विशेषणान्तर-वशाद् एव तत्त्व-विदो निवारितत्वान्न तद् अपेक्षम् इदं विशेषणमित्य् अर्थः। साहंकारस्यैव राजसे कर्मणि कर्तृत्वम् इत्य् एतत् कैमुतिक-न्यायेन साधयति -- **सात्त्विकस्येति।** नन्व् आत्म-विदो ऽन्यस्य निरहंकारत्वायोगात् कथं तद् अपेक्षया साहंकारेणेत्युक्तं तत्राह -- **लोक इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -161,5 +187,4 @@ But the action which is done by one longing for pleasures or done by the egotist
 फल्गु-फलापेक्षया बहुलायास-साध्यं तत्कर्म राजसमुदाहृतम् ।  
 रजो-गुण-प्राणिनिर्वर्त्यमित्यर्थः ।  
 तामसं कर्माह—
-</details>
 </details>

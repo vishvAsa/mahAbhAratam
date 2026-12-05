@@ -4,70 +4,79 @@ title = "70 अध्येष्यते च"
 
 <details><summary>शङ्करः</summary>
 
-॥18.70॥ --,**अध्येष्यते च** पठिष्यति **यः इमं धर्म्यं** धर्माद् अनपेतं संवाद-रूपं ग्रन्थं **आवयोः;** तेन इदं कृतं स्यात्।  
-**ज्ञान-यज्ञेन** -- विधि-जपोपांशु-मानसानां यज्ञानां ज्ञान-यज्ञः मानसत्वात् विशिष्टतमः इत्य् अतः **  
-तेन** ज्ञान-यज्ञेन गीताशास्त्रस्य अध्ययनं स्तूयते फल-विधिर् एव वा; देवतादि-विषय-ज्ञान–यज्ञ-फल-तुल्यम् अस्य फलं भवतीति --  
-तेन अध्ययनेन **अहम् इष्टः** पूजितः **स्यां** भवेयम् **इति मे** मम **मतिः** निश्चयः॥  
-अथ श्रोतुः इदं फलम् --,
-</details>
+॥18.70॥ --,**अध्येष्यते च** पठिष्यति **यः इमं धर्म्यं** धर्माद् अनपेतं संवाद-रूपं ग्रन्थं **आवयोः;** तेन इदं कृतं स्यात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.70॥ --,**अध्येष्यते च** पठिष्यति **यः इमं धर्म्यं** धर्मादनपेतं संवादरूपं ग्रन्थं **आवयोः;** तेन इदं कृतं स्यात्। **ज्ञानयज्ञेन** -- विधिजपोपांशुमानसानां यज्ञानां ज्ञानयज्ञः मानसत्वात् विशिष्टतमः इत्यतः **तेन** ज्ञानयज्ञेन गीताशास्त्रस्य अध्ययनं स्तूयते फलविधिरेव वा; देवतादिविषयज्ञानयज्ञफलतुल्यम् अस्य फलं भवतीति -- तेन अध्ययनेन **अहम् इष्टः** पूजितः **स्यां** भवेयम् **इति मे** मम **मतिः** निश्चयः॥ अथ श्रोतुः इदं फलम् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.70 Ca, and; even he yah, who; adhyesyate, will study; imam, this;
-samvadam, conversation, the text in the form of a dialogue; between
-avayoh, us two; which is dharmyam, conducive to virtue, not divorced
-from virtue; tena, by him; this will be accomplished through that study;
-aham, I; syam, shall be; istah, adored; jnana-yajnena, through the
-Sacrifice in the form of Knowledge. Iti, this is me, My; matih,
-judgement. As compared with the various sacrifices, viz rituals, loud
-prayer, prayer uttered in a low voice and mental prayer, the Sacrifice
-in the from of Knowledge is the best \[See 4.33.\] because it is mental.
-Hence, the study of the scripture Gita is praised as that Sacrifice in
-the form of Knowledge. Or, this (verse) may merely be a judgement about
-the result. The idea is that the result of the study is comparable to
-the result of the Sacrifice in the form of the knowledge of gods and
-others. Now, this is the reward for the hearer:
+18.70 Ca, and; even he yah, who; adhyesyate, will study; imam, this; samvadam, conversation, the text in the form of a dialogue; between avayoh, us two; which is dharmyam, conducive to virtue, not divorced from virtue; tena, by him; this will be accomplished through that study; aham, I; syam, shall be; istah, adored; jnana-yajnena, through the Sacrifice in the form of Knowledge.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.70॥ जो भी कोई --, जो मनुष्य; हम दोनोंके संवादरूप इस धर्मयुक्त
-गीताग्रन्थको पढ़ेगा; उसके द्वारा यह होगा कि मैं ज्ञानयज्ञसे ( पूजित
-होऊँगा ); विधियज्ञ; जपयज्ञ; उपांशुयज्ञ और मानसयज्ञ -- इन चार यज्ञोंमें
-ज्ञानयज्ञ मानस है इसलिये श्रेष्ठतम है। अतः उस ज्ञानयज्ञकी समानतासे
-गीताशास्त्रके अध्ययनकी स्तुति करते हैं। अथवा यों समझो कि यह फलविधि है
-यानी इसका फल देवतादिविषयक ज्ञानयज्ञके समान होता है। उस अध्ययनसे मैं (
-ज्ञानयज्ञद्वारा ) पूजित होता हूँ; ऐसा मेरा निश्चय है।  
-  
-,
+॥18.70॥ जो भी कोई --, जो मनुष्य; हम दोनोंके संवादरूप इस धर्मयुक्त गीताग्रन्थको पढ़ेगा; उसके द्वारा यह होगा कि मैं ज्ञानयज्ञसे ( पूजित होऊँगा ); विधियज्ञ; जपयज्ञ; उपांशुयज्ञ और मानसयज्ञ -- इन चार यज्ञोंमें ज्ञानयज्ञ मानस है इसलिये श्रेष्ठतम है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.70॥ संप्रदाय-प्रवक्तुः सर्वाधिकं फलंस वक्ता विष्णुर् इत्य् उक्तो न स
-विश्वाधिदैवतम् इति न्यायेनोक्त्वा संप्रत्यध्येतुर् विवक्षितं फलम् आह --
-**योऽपीति।** यथोक्तस्य शास्त्रस्य योऽप्यध्येता तेनेदं कृतं स्याद् इति
-संबन्धः।  
-तद् एवाह -- **अध्येष्यत इति।** तेनेदं कृतमित्य् अत्रेदं-शब्दार्थं
-विशदयति -- **ज्ञानेति।** तेनाहम् इष्टः स्याम् इति संबन्धः।  
-चतुर्विधानां
-यज्ञानां मध्ये ज्ञान-यज्ञस्य श्रेयान् द्रव्यमयाद्य्-अज्ञाज् ज्ञान-यज्ञः इति
-विशिष्टत्वाभिधानात्तेनाहम्-इष्टः स्याम्  
-इत्य् अध्ययनस्य स्तुतिर् अभिमतेत्याह --
-**विधीति।** पक्षान्तरम् आह -- **फलेति।** फल-विधिम् एव प्रकटयति --
-**देवतादीति।** यद् धि ज्ञान-यज्ञस्य फलं कैवल्यं तेन तुल्यमस्याध्येतुः
-संपद्यते तच् च देवताद्य्-आत्मत्वमित्य् अर्थः।  
-कथम् अध्ययनाद् एव सर्वात्मत्वं फलं
-लभ्यते तस्मात् सर्वम् अभवत इति श्रुतिस् तत्राह -- **तेनेति।** तेनाध्येत्रा
-ज्ञान-यज्ञ-तुल्येनाध्ययनेन भगवानिष्टस् तथा च तज्-ज्ञानाद् उक्तं
-फलमविरुद्धमित्य् अर्थः।
+॥18.70॥
+
+</details>
+
+</details>
+
+  
+**ज्ञान-यज्ञेन** -- विधि-जपोपांशु-मानसानां यज्ञानां ज्ञान-यज्ञः मानसत्वात् विशिष्टतमः इत्य् अतः **  
+तेन** ज्ञान-यज्ञेन गीताशास्त्रस्य अध्ययनं स्तूयते फल-विधिर् एव वा; देवतादि-विषय-ज्ञान–यज्ञ-फल-तुल्यम् अस्य फलं भवतीति --  
+तेन अध्ययनेन **अहम् इष्टः** पूजितः **स्यां** भवेयम् **इति मे** मम **मतिः** निश्चयः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Iti, this is me, My; matih, judgement. As compared with the various sacrifices, viz rituals, loud prayer, prayer uttered in a low voice and mental prayer, the Sacrifice in the from of Knowledge is the best \[See 4.33.\] because it is mental. Hence, the study of the scripture Gita is praised as that Sacrifice in the form of Knowledge. Or, this (verse) may merely be a judgement about the result.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः उस ज्ञानयज्ञकी समानतासे गीताशास्त्रके अध्ययनकी स्तुति करते हैं। अथवा यों समझो कि यह फलविधि है यानी इसका फल देवतादिविषयक ज्ञानयज्ञके समान होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संप्रदाय-प्रवक्तुः सर्वाधिकं फलंस वक्ता विष्णुर् इत्य् उक्तो न स विश्वाधिदैवतम् इति न्यायेनोक्त्वा संप्रत्यध्येतुर् विवक्षितं फलम् आह -- **योऽपीति।** यथोक्तस्य शास्त्रस्य योऽप्यध्येता तेनेदं कृतं स्याद् इति संबन्धः। तद् एवाह -- **अध्येष्यत इति।** तेनेदं कृतमित्य् अत्रेदं-शब्दार्थं विशदयति -- **ज्ञानेति।** तेनाहम् इष्टः स्याम् इति संबन्धः। चतुर्विधानां यज्ञानां मध्ये ज्ञान-यज्ञस्य श्रेयान् द्रव्यमयाद्य्-अज्ञाज् ज्ञान-यज्ञः इति विशिष्टत्वाभिधानात्तेनाहम्-इष्टः स्याम्  
+इत्य् अध्ययनस्य स्तुतिर् अभिमतेत्याह -- **विधीति।** पक्षान्तरम् आह -- **फलेति।** फल-विधिम् एव प्रकटयति -- **देवतादीति।** यद् धि ज्ञान-यज्ञस्य फलं कैवल्यं तेन तुल्यमस्याध्येतुः संपद्यते तच् च देवताद्य्-आत्मत्वमित्य् अर्थः। कथम् अध्ययनाद् एव सर्वात्मत्वं फलं लभ्यते तस्मात् सर्वम् अभवत इति श्रुतिस् तत्राह -- **तेनेति।** तेनाध्येत्रा ज्ञान-यज्ञ-तुल्येनाध्ययनेन भगवानिष्टस् तथा च तज्-ज्ञानाद् उक्तं फलमविरुद्धमित्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+अथ श्रोतुः इदं फलम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is that the result of the study is comparable to the result of the Sacrifice in the form of the knowledge of gods and others. Now, this is the reward for the hearer:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस अध्ययनसे मैं ( ज्ञानयज्ञद्वारा ) पूजित होता हूँ; ऐसा मेरा निश्चय है।  
+  
+,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -169,5 +178,4 @@ And he who will study this sacred dialogue of ours, by him I shall have been wor
 यः पुमानावयोः कृष्णार्जुनयोर् इमं धर्माद् अनपेतं धर्म्यं संवाद-मध्येष्यते जप-रूपेण पठिष्यति  
 तेन पुंसा उच्चैर् उपांशु मानसानां यज्ञानां ज्ञान-यज्ञस्य मानसत्वात् वैशिष्ट्यम् इति गीताशास्त्राध्ययन-रूप–ज्ञान-यज्ञेनाहम्-इष्टः प्रसादितः स्याम् इति मे मम परमेश्वरस्य मतिः ।  
 अन्यस्य पठतः श्रोतुः श्रवण-फलम् आह —
-</details>
 </details>

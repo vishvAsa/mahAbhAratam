@@ -6,52 +6,49 @@ title = "06 यं यम्"
 
 ॥8.6॥ --,**यं यं वापि** यं यं **भावं** देवताविशेषं स्मरन् चिन्तयन् **त्यजति** परित्यजति **अन्ते** अन्तकाले प्राण-वियोग-काले **कलेवरं** शरीरं **  
 तं** **तम् एव** स्मृतं भावम् एव **एति** नान्यं **कौन्तेय सदा** सर्वदा **तद् भाव-भावितः**  
-तस्मिन् भावः तद् भावः स भावितः स्मर्यमाणतया अभ्यस्तः येन सः तद् भाव-भावितः सन्॥  
-यस्मात् एवम् अन्त्या भावना देहान्तर-प्राप्तौ कारणम्
---,
-</details>
+तस्मिन् भावः तद् भावः स भावितः स्मर्यमाणतया अभ्यस्तः येन सः तद् भाव-भावितः सन्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.6॥ --,**यं यं वापि** यं यं **भावं** देवताविशेषं स्मरन् चिन्तयन् **त्यजति** परित्यजति **अन्ते** अन्तकाले प्राणवियोगकाले **कलेवरं** शरीरं **तं** **तमेव** स्मृतं भावमेव **एति** नान्यं **कौन्तेय सदा** सर्वदा **तद्भावभावितः** तस्मिन् भावः तद्भावः स भावितः स्मर्यमाणतया अभ्यस्तः येन सः तद्भावभावितः सन्॥ यस्मात् एवम् अन्त्या भावना देहान्तरप्राप्तौ कारणम्
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.6 O Son of Kunti, smaran, thinking of; bhavam, any entity, any
-particular deity; yam yam va api, which ever it may be; tyajati, one
-gives up; the kalevaram, body; ante, at the end, at the time of the
-departure of life; eti, he attains; tam tam eva, that very one, that
-very entity which is remembered-none else; having been sada, always;
-tadbhava-bhavitah, engrossed in its thought. Engrossment in it is
-tad-bhavah; one by whom that is remembered as a matter of habitual
-recollection is tadbhava-bhavitah. Since the last thought is thus the
-cause of aciring the next body-
+8.6 O Son of Kunti, smaran, thinking of; bhavam, any entity, any particular deity; yam yam va api, which ever it may be; tyajati, one gives up; the kalevaram, body; ante, at the end, at the time of the departure of life; eti, he attains; tam tam eva, that very one, that very entity which is remembered-none else; having been sada, always; tadbhava-bhavitah, engrossed in its thought. Engrossment in it is tad-bhavah; one by whom that is remembered as a matter of habitual recollection is tadbhava-bhavitah.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.6॥ केवल मेरे विषयमें ही यह नियम नहीं है किंतु --, हे कुन्तीपुत्र
-प्राणवियोगके समय ( यह जीव ) जिसजिस भी भावका अर्थात् ( जिस किसी भी )
-देवताविशेषका चिन्तन करता हुआ शरीर छोड़ता है उस भावसे भावित हुआ वह पुरुष
-सदा उस स्मरण किये हुए भावको ही प्राप्त होता है अन्यको नहीं। उपास्य
-देवविषयक भावनाका नाम तद्भाव है वह जिसने भावित यानी बारंबार चिन्तन करनेके
-द्वारा अभ्यस्त किया हो उसका नाम तद्भावभावित है ऐसा होता हुआ ( उसीको
-प्राप्त होता है )।
+॥8.6॥ केवल मेरे विषयमें ही यह नियम नहीं है किंतु --, हे कुन्तीपुत्र प्राणवियोगके समय ( यह जीव ) जिसजिस भी भावका अर्थात् ( जिस किसी भी ) देवताविशेषका चिन्तन करता हुआ शरीर छोड़ता है उस भावसे भावित हुआ वह पुरुष सदा उस स्मरण किये हुए भावको ही प्राप्त होता है अन्यको नहीं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.6॥ अन्त-काले भगवन्तमनुध्यायतो भगवत्-प्राप्ति-नियमवद् अन्यम् अपि तत्-काले
-देवादि-विशेषं ध्यायतो देहं त्यजतस् तत्-प्राप्तिर् अवश्यं-भाविनीति दर्शयति --
-**नेत्यादिना।** कथं पुनर्-अन्त-काले पर-वशस्य नियत-विषयस्मृतिर्भवितुम् उत्सहते
-तत्राह -- **सदेति।** देवादि-विशेषस्तस्मिन्निति सप्तम्य्-अर्थः।  
-भावो भावना
-वासना स भावो भावितः संपादितो येन पुंसा स तथाविधः सन् यं यं भावं स्मरति
-तं तम् एव देह-त्यागाद् ऊर्ध्वं गच्छतीति संबन्धः।
+॥8.6॥ अन्त-काले भगवन्तमनुध्यायतो भगवत्-प्राप्ति-नियमवद् अन्यम् अपि तत्-काले देवादि-विशेषं ध्यायतो देहं त्यजतस् तत्-प्राप्तिर् अवश्यं-भाविनीति दर्शयति -- **नेत्यादिना।** कथं पुनर्-अन्त-काले पर-वशस्य नियत-विषयस्मृतिर्भवितुम् उत्सहते तत्राह -- **सदेति।** देवादि-विशेषस्तस्मिन्निति सप्तम्य्-अर्थः। भावो भावना वासना स भावो भावितः संपादितो येन पुंसा स तथाविधः सन् यं यं भावं स्मरति तं तम् एव देह-त्यागाद् ऊर्ध्वं गच्छतीति संबन्धः।
+
+</details>
+
+</details>
+
+  
+यस्मात् एवम् अन्त्या भावना देहान्तर-प्राप्तौ कारणम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since the last thought is thus the cause of aciring the next body-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उपास्य देवविषयक भावनाका नाम तद्भाव है वह जिसने भावित यानी बारंबार चिन्तन करनेके द्वारा अभ्यस्त किया हो उसका नाम तद्भावभावित है ऐसा होता हुआ ( उसीको प्राप्त होता है )।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -206,5 +203,4 @@ Of whatever Being thinking at the end a man leaves the body, Him alone, O son of
 एवं भावयतो ऽन्तकाले प्राणोत्क्रमण-यातनापर-वशस्यापि तद् भाव-स्मरण-वशाद् भवतीत्यर्थः ।  
 यस्मात् सतत-भावना प्रतिनियत-फल-प्राप्ति-निमित्त-चरमश्वासकाल-स्मृति-हेतुः  
 तस्मात् सदा मामनुस्मरेत्याह—
-</details>
 </details>

@@ -4,86 +4,114 @@ title = "66 नास्ति बुद्धिरयुक्तस्य"
 
 <details><summary>शङ्करः</summary>
 
-॥2.66॥  
+॥2.66॥   
   
 **नास्ति** न विद्यते न भवतीत्यर्थः **बुद्धिः**  
-आत्म-स्वरूप-विषया **अयुक्तस्य** असमाहितान्तःकरणस्य।  
-**न च** अस्ति **अयुक्तस्य** **भावना** आत्म-ज्ञानाभिनिवेशः।  
-तथा **न च** अस्ति **अभावयतः** आत्मज्ञानाभिनिवेशमकुर्वतः **शान्तिः** उपशमः।  
-**अशान्तस्य कुतः सुखम्** इन्द्रियाणां हि विषय-सेवातृष्णातः निवृत्तिर्या तत्सुखम् न विषय-विषया तृष्णा।  
-दुःखम् एव हि सा।  
-न तृष्णायां सत्यां सुखस्य गन्ध-मात्रम् अप्य् उपपद्यते इत्य् अर्थः॥  
-अयुक्तस्य कस्माद् बुद्धिर् नास्ति इत्युच्यते
-</details>
+आत्म-स्वरूप-विषया **अयुक्तस्य** असमाहितान्तःकरणस्य।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.66॥  
-  
-**नास्ति** न विद्यते न भवतीत्यर्थः **बुद्धिः** आत्मस्वरूपविषया **अयुक्तस्य** असमाहितान्तःकरणस्य। **न च** अस्ति **अयुक्तस्य** **भावना** आत्मज्ञानाभिनिवेशः। तथा **न च** अस्ति **अभावयतः** आत्मज्ञानाभिनिवेशमकुर्वतः **शान्तिः** उपशमः। **अशान्तस्य कुतः सुखम्** इन्द्रियाणां हि विषयसेवातृष्णातः निवृत्तिर्या तत्सुखम् न विषयविषया तृष्णा। दुःखमेव हि सा। न तृष्णायां सत्यां सुखस्य गन्धमात्रमप्युपपद्यते इत्यर्थः॥  
-अयुक्तस्य कस्माद्बुद्धिर्नास्ति इत्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.66 Ayuktasya, for the unsteady, for one who does not have a
-concentrated mind; na asti, there is no, i.e. there does not arise;
-buddhih, wisdom, with regard to the nature of the Self; ca, and; there
-is no bhavana, meditation, earnest longing \[Longing to have a
-continuous remembrance of the knowledge of Brahman which arises in the
-mind from hearing the great Upanisadic sayings (maha-vakyas).\] for the
-knowledge of the Self; ayuktasya, for an unsteady man. And similarly,
-abhavayatah, for an unmeditative man, who does not ardently desire the
-knowledge of the Self; there is no santih, peace, restraint of the
-senses. Kutah, how can there be; sukham, happiness; asantasya, for one
-without peace; That indeed is happiness which consists in the freedom of
-the senses from the thirst for enjoyment of objects; not the thirst for
-objects that is misery to be sure. The implication is that, so long as
-thirst persists, there is no possibility of even an iota of happiness!
-It is being stated why a man without concentration does not possess
-wisdom:
+2.66 Ayuktasya, for the unsteady, for one who does not have a concentrated mind; na asti, there is no, i.e. there does not arise; buddhih, wisdom, with regard to the nature of the Self; ca, and; there is no bhavana, meditation, earnest longing \[Longing to have a continuous remembrance of the knowledge of Brahman which arises in the mind from hearing the great Upanisadic sayings (maha-vakyas).\] for the knowledge of the Self; ayuktasya, for an unsteady man.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.66॥ उस प्रसन्नताकी स्तुति की जाती है  
-  
-अयुक्त पुरुषमें अर्थात् जिसका अन्तःकरण समाहित नहीं है ऐसे पुरुषमें
-आत्मस्वरूपविषयक बुद्धि नहीं होती अर्थात् नहीं रहती और उस अयुक्त पुरुषमें
-भावना अर्थात् आत्मज्ञानमें प्रगाढ प्रवेश अतिशय प्रीति भी नहीं होती।  
-तथा भावना न करनेवालेको अर्थात् आत्मज्ञानके साधनमें प्रीतिपूर्वक संलग्न न
-होनेवालेको शान्ति अर्थात् उपशमता भी नहीं मिलती।  
-शान्तिरहित पुरुषको भला सुख कहाँ क्योंकि विषयसेवनसम्बन्धी तृष्णासे जो
-इन्द्रियोंका निवृत्त होना है वही सुख है विषयसम्बन्धी तृष्णा कदापि सुख
-नहीं है वह तो दुःख ही है।  
-अभिप्राय यह कि तृष्णाके रहते हुए तो सुखकी गन्धमात्र भी नहीं मिलती।
+॥2.66॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.66॥ किं पुनः सत्त्वशुद्ध्यैव यथोक्त-बुद्धिः सिध्यति नेत्याह 
-**सेयम् इति।** असमाहितस्यापि बुद्धि-मात्रम् उत्पद्यमानं प्रतिभातीत्याशङ्क्य
-विशिनष्टि **आत्म-स्वरूपेति।** नहि विक्षिप्त-चित्तस्यात्म-स्वरूप-विषया
-बुद्धिर् उदेतुमर्हतीत्यत्र हेतुम् आह **न चेति।** आत्म-ज्ञाने शब्दाद् आपाततो
-जाते स्मृतिसन्तान-करणं साक्षात्-कारार्थमभिनिवेशो भावनेति चोच्यते।  
-न चासौ
-विक्षिप्त-बुद्धेः सिध्यतीति हेत्वर्थं विवक्षित्वाह **आत्म-ज्ञानेति।**
-भावनाद् वारा साक्षात्-काराभावे ऽपि का क्षतिर् इत्य् आशङ्क्याह **तथेति।**
-असमाहितस्य भावनाभाववदिति यावत्।  
-आत्मन्यापाततो ज्ञाते
-श्रवणाद्यावृत्ति-रूपां
-स्मृतिमनातन्वानस्यापरोक्ष-बुद्ध्यभावेनानर्थ-निवृत्तिः सिध्यतीत्याह **उपशम
-इति।** अनिवृत्तानर्थस्य परम् आनन्द-सागराद् विभक्तस्य संसार-वारिधौ निमग्नस्य
-सुखाविर्भावो न संभवतीत्याह **अशान्तस्येति।** तस्यापि विषयसेवातो
-वैषयिकं सुखं संभवतीत्याशङ्क्याह **इन्द्रियाणां हीति।** तृष्णाक्षयस्य
-शास्त्र-प्रसिद्धमानुभविकं च सुखत्वम् इति वक्तुं हि शब्दः।  
-विषय-सेवातृष्णयापि
-विषयोपभोग-द्वारा सुखमुपलब्धमित्याशङ्क्याह **दुःखम् एवेति।** तत्रापि
-हि शब्दो ऽनुभवद्योती।  
-तद् एव स्पष्टयति  **नेत्यादिना।  
+॥2.66॥ किं पुनः सत्त्वशुद्ध्यैव यथोक्त-बुद्धिः सिध्यति नेत्याह **सेयम् इति।** असमाहितस्यापि बुद्धि-मात्रम् उत्पद्यमानं प्रतिभातीत्याशङ्क्य विशिनष्टि **आत्म-स्वरूपेति।** नहि विक्षिप्त-चित्तस्यात्म-स्वरूप-विषया बुद्धिर् उदेतुमर्हतीत्यत्र हेतुम् आह **न चेति।**
+
+</details>
+
+</details>
+
+  
+**न च** अस्ति **अयुक्तस्य** **भावना** आत्म-ज्ञानाभिनिवेशः।   
+तथा **न च** अस्ति **अभावयतः** आत्मज्ञानाभिनिवेशमकुर्वतः **शान्तिः** उपशमः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And similarly, abhavayatah, for an unmeditative man, who does not ardently desire the knowledge of the Self; there is no santih, peace, restraint of the senses.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस प्रसन्नताकी स्तुति की जाती है  
+  
+अयुक्त पुरुषमें अर्थात् जिसका अन्तःकरण समाहित नहीं है ऐसे पुरुषमें आत्मस्वरूपविषयक बुद्धि नहीं होती अर्थात् नहीं रहती और उस अयुक्त पुरुषमें भावना अर्थात् आत्मज्ञानमें प्रगाढ प्रवेश अतिशय प्रीति भी नहीं होती। तथा भावना न करनेवालेको अर्थात् आत्मज्ञानके साधनमें प्रीतिपूर्वक संलग्न न होनेवालेको शान्ति अर्थात् उपशमता भी नहीं मिलती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्म-ज्ञाने शब्दाद् आपाततो जाते स्मृतिसन्तान-करणं साक्षात्-कारार्थमभिनिवेशो भावनेति चोच्यते। न चासौ विक्षिप्त-बुद्धेः सिध्यतीति हेत्वर्थं विवक्षित्वाह **आत्म-ज्ञानेति।** भावनाद् वारा साक्षात्-काराभावे ऽपि का क्षतिर् इत्य् आशङ्क्याह **तथेति।** असमाहितस्य भावनाभाववदिति यावत्।
+
+</details>
+
+</details>
+
+  
+**अशान्तस्य कुतः सुखम्** इन्द्रियाणां हि विषय-सेवातृष्णातः निवृत्तिर्या तत्सुखम् न विषय-विषया तृष्णा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Kutah, how can there be; sukham, happiness; asantasya, for one without peace; That indeed is happiness which consists in the freedom of the senses from the thirst for enjoyment of objects; not the thirst for objects that is misery to be sure. The implication is that, so long as thirst persists, there is no possibility of even an iota of happiness!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+शान्तिरहित पुरुषको भला सुख कहाँ क्योंकि विषयसेवनसम्बन्धी तृष्णासे जो इन्द्रियोंका निवृत्त होना है वही सुख है विषयसम्बन्धी तृष्णा कदापि सुख नहीं है वह तो दुःख ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मन्यापाततो ज्ञाते श्रवणाद्यावृत्ति-रूपां स्मृतिमनातन्वानस्यापरोक्ष-बुद्ध्यभावेनानर्थ-निवृत्तिः सिध्यतीत्याह **उपशम इति।** अनिवृत्तानर्थस्य परम् आनन्द-सागराद् विभक्तस्य संसार-वारिधौ निमग्नस्य सुखाविर्भावो न संभवतीत्याह **अशान्तस्येति।** तस्यापि विषयसेवातो वैषयिकं सुखं संभवतीत्याशङ्क्याह **इन्द्रियाणां हीति।** तृष्णाक्षयस्य शास्त्र-प्रसिद्धमानुभविकं च सुखत्वम् इति वक्तुं हि शब्दः।
+
+</details>
+
+</details>
+
+  
+दुःखम् एव हि सा।   
+न तृष्णायां सत्यां सुखस्य गन्ध-मात्रम् अप्य् उपपद्यते इत्य् अर्थः॥   
+अयुक्तस्य कस्माद् बुद्धिर् नास्ति इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is being stated why a man without concentration does not possess wisdom:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि तृष्णाके रहते हुए तो सुखकी गन्धमात्र भी नहीं मिलती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विषय-सेवातृष्णयापि विषयोपभोग-द्वारा सुखमुपलब्धमित्याशङ्क्याह **दुःखम् एवेति।** तत्रापि हि शब्दो ऽनुभवद्योती। तद् एव स्पष्टयति  **नेत्यादिना।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -251,5 +279,4 @@ There is no wisdom to the unsteady, and no meditation to the unsteady, and to th
 अतश् च विषयासक्ति-मूलको यो मनसो निष्काम-कर्म-योगाभावस् तद् एव दुःखस्य जीवितम्।(दुःखस्य मूल-कारणं तद् एव।  
 तत्र दुःखमपरिहार्यम् इति यावत्।  
 तथा च निष्काम-कर्मयोग-प्राप्तये) इन्द्रिय-निग्रहस्याऽऽवश्यकत्वं सिद्धं भवति॥६६॥
-</details>
 </details>

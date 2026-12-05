@@ -4,46 +4,50 @@ title = "40 इन्द्रियाणि मनो"
 
 <details><summary>शङ्करः</summary>
 
-॥3.40॥ **इन्द्रियाणि मनः बुद्धि**श्च **अस्य** कामस्य **अधिष्ठानम्** आश्रयः **उच्यते**।  
-**एतैः** इन्द्रियादिभिः आश्रयैः **विमोहयति** विविधं मोहयति**एष** कामः **ज्ञानम् आवृत्य** आच्छाद्य **देहिनं** शरीरिणम्॥  
-यतः एवम्
-</details>
+॥3.40॥ **इन्द्रियाणि मनः बुद्धि**श्च **अस्य** कामस्य **अधिष्ठानम्** आश्रयः **उच्यते**।   
+**एतैः** इन्द्रियादिभिः आश्रयैः **विमोहयति** विविधं मोहयति**एष** कामः **ज्ञानम् आवृत्य** आच्छाद्य **देहिनं** शरीरिणम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.40॥ **इन्द्रियाणि मनः बुद्धि**श्च **अस्य** कामस्य **अधिष्ठानम्** आश्रयः **उच्यते**। **एतैः** इन्द्रियादिभिः आश्रयैः **विमोहयति** विविधं मोहयति**एष** कामः **ज्ञानम् आवृत्य** आच्छाद्य **देहिनं** शरीरिणम्॥ यतः एवम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.40 Indriyani, the organs; manah, mind; and buddhih, the intellect;
-ucyate, are said to be; asya, its, desire's; adhisthanam, abode. Esah,
-this one, desire; vimohayati, diversely deludes; dehinam, the embodied
-being; avrtya, by veiling; jnanam, Knowledg; etaih, with the help of
-these, with the organs etc. which are its abodes. \[The activities of
-the organs etc. are the media for the expression of desire. Desire
-covers the Knoweldge of the Self by stimulating these.\]
+3.40 Indriyani, the organs; manah, mind; and buddhih, the intellect; ucyate, are said to be; asya, its, desire's; adhisthanam, abode. Esah, this one, desire; vimohayati, diversely deludes; dehinam, the embodied being; avrtya, by veiling; jnanam, Knowledg; etaih, with the help of these, with the organs etc. which are its abodes. \[The activities of the organs etc. are the media for the expression of desire. Desire covers the Knoweldge of the Self by stimulating these.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.40॥ ज्ञानको आच्छादित करनेवाला होनेके कारण जो सबका वैरी है वह काम
-कहाँ रहनेवाला है अर्थात् उसका आश्रय क्या है क्योंकि शत्रुके रहनेका स्थान
-जान लेनेपर सहजमें ही उसका नाश किया जा सकता है। इसपर कहते हैं इन्द्रियाँ
-मन और बुद्धि यह सब इस कामके अधिष्ठान अर्थात् रहनेके स्थान बतलाये जाते
-हैं। यह काम इन आश्रयभूत इन्द्रियादिके द्वारा ज्ञानको आच्छादित करके इस
-जीवात्माको नाना प्रकारसे मोहित किया करता है।
+॥3.40॥ ज्ञानको आच्छादित करनेवाला होनेके कारण जो सबका वैरी है वह काम कहाँ रहनेवाला है अर्थात् उसका आश्रय क्या है क्योंकि शत्रुके रहनेका स्थान जान लेनेपर सहजमें ही उसका नाश किया जा सकता है। इसपर कहते हैं इन्द्रियाँ मन और बुद्धि यह सब इस कामके अधिष्ठान अर्थात् रहनेके स्थान बतलाये जाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.40॥ कामस्य निराश्रयस्य कार्य-करकत्वाभावं मत्वा प्रश्न-पूर्वकम् आश्रयं
-दर्शयति **किम् अधिष्ठान इति।** कामस्य नित्य-वैरित्वेन परिजिहीर्षितस्य
-किम् इत्य् अधिष्ठानं ज्ञाप्यते तत्राह **ज्ञाते हीति।** इन्द्रियादीनां
-कामाधिष्ठानत्वं प्रकटयति **एतैर् इति।** नन्व् एताभिर् इति वक्तव्ये
-कथम् एतैरित्युच्यते तत्राह **इन्द्रियादिभिर् इति।**
+॥3.40॥ कामस्य निराश्रयस्य कार्य-करकत्वाभावं मत्वा प्रश्न-पूर्वकम् आश्रयं दर्शयति **किम् अधिष्ठान इति।** कामस्य नित्य-वैरित्वेन परिजिहीर्षितस्य किम् इत्य् अधिष्ठानं ज्ञाप्यते तत्राह **ज्ञाते हीति।**
+
+</details>
+
+</details>
+
+  
+यतः एवम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह काम इन आश्रयभूत इन्द्रियादिके द्वारा ज्ञानको आच्छादित करके इस जीवात्माको नाना प्रकारसे मोहित किया करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इन्द्रियादीनां कामाधिष्ठानत्वं प्रकटयति **एतैर् इति।** नन्व् एताभिर् इति वक्तव्ये कथम् एतैरित्युच्यते तत्राह **इन्द्रियादिभिर् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -132,5 +136,4 @@ The senses, mind, and reason are said to be its seat; veiling wisdom through the
 स्वाधिष्ठा नैर् एतैः इन्द्रियादिभिः देहिनं संसाराटवीं प्रापय्य  
 तत्रैव विविधं मोहयति तद् गतं स्नेहं न मुञ्चतीत्यर्थः ।  
 काम-मूलं प्रदर्श्य तत्समूलोत्पाटनोपायमाह—
-</details>
 </details>

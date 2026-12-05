@@ -4,63 +4,77 @@ title = "12 युक्तः कर्मफलम्"
 
 <details><summary>शङ्करः</summary>
 
-॥5.12॥ **युक्तः** ईश्वराय कर्माणि करोमि न मम फलाय इत्य्-एवं समाहितः सन् **कर्म-फलं त्यक्त्वा** परित्यज्य शान्तिं मोक्षाख्याम् **आप्नोति नैष्ठिकीं** निष्ठायां भवां सत्त्व-शुद्धि-ज्ञान-प्राप्ति-सर्व-कर्म-संन्यास-ज्ञान-निष्ठाक्रमेणेति वाक्य-शेषः।  
-यस् तु पुनः अयुक्तः असमाहितः **कामकारेण** करणं कारः कामस्य कारः  
-कामकारः तेन कामकारेण काम-प्रेरिततय  
-इत्यर्थः मम फलाय इदं करोमि कर्म इत्य्-एवं **फले सक्तः निबध्यते।** अतः त्वं युक्तो भव इत्य् अर्थः॥  
-यस् तु परमार्थदर्शी सः
-</details>
+॥5.12॥ **युक्तः** ईश्वराय कर्माणि करोमि न मम फलाय इत्य्-एवं समाहितः सन् **कर्म-फलं त्यक्त्वा** परित्यज्य शान्तिं मोक्षाख्याम् **आप्नोति नैष्ठिकीं** निष्ठायां भवां सत्त्व-शुद्धि-ज्ञान-प्राप्ति-सर्व-कर्म-संन्यास-ज्ञान-निष्ठाक्रमेणेति वाक्य-शेषः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.12॥ **युक्तः** ईश्वराय कर्माणि करोमि न मम फलाय इत्येवं समाहितः सन् **कर्मफलं त्यक्त्वा** परित्यज्य शान्तिं मोक्षाख्याम् **आप्नोति नैष्ठिकीं** निष्ठायां भवां सत्त्वशुद्धिज्ञानप्राप्तिसर्वकर्मसंन्यासज्ञाननिष्ठाक्रमेणेति वाक्यशेषः। यस्तु पुनः अयुक्तः असमाहितः **कामकारेण** करणं कारः कामस्य कारः कामकारः तेन कामकारेण कामप्रेरिततयेत्यर्थः मम फलाय इदं करोमि कर्म इत्येवं **फले सक्तः निबध्यते।** अतः त्वं युक्तो भव इत्यर्थः॥ यस्तु परमार्थदर्शी सः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.12 Tyaktva, giving up; karma-phalam, the result of work; yuktah, by
-becoming resolute in faith, by having this conviction thus-'Actions are
-for God, not for my gain'; apnoti, attains; santim, Peace, called
-Liberation; naisthikim arising from steadfastness. It is to be
-understood that he attains this through the stages of purification of
-the heart, acisition of Knowledge, renunciation of all actions, and
-steadfastness in Knowledge. On the other hand, however, he who is
-ayuktah, lacking in resolute faith; he, phale saktah, being attached to
-result; thinking, 'I am doing this work for my gain'; kama-karena, under
-the impulsion of desire-kara is the same as karana (action); the action
-of desire (kama-kara; under that impulsion of desire, i.e. being
-prompted by desire; nibadhyate, gets bound. Therefore you become
-resolute in faith. This is the idea. But one who has experienced the
-supreme Reality-
+5.12 Tyaktva, giving up; karma-phalam, the result of work; yuktah, by becoming resolute in faith, by having this conviction thus-'Actions are for God, not for my gain'; apnoti, attains; santim, Peace, called Liberation; naisthikim arising from steadfastness.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.12॥ क्योंकि सब कर्म ईश्वरके लिये ही हैं मेरे फलके लिये नहीं इस
-प्रकार निश्चयवाला योगी कर्मफलका त्याग करके ज्ञाननिष्ठामें होनेवाली
-मोक्षरूप परम शान्तिको प्राप्त हो जाता है। यहाँ पहले अन्तःकरणकी शुद्धि
-फिर ज्ञानप्राप्ति फिर सर्वकर्मसंन्यासरूप ज्ञाननिष्ठाकी प्राप्ति इस
-प्रकार क्रमसे परम शान्तिको प्राप्त होता है इतना वाक्य अधिक समझ लेना
-चाहिये। परंतु जो अयुक्त है अर्थात् उपर्युक्त निश्चयवाला नहीं है वह कामकी
-प्रेरणासे अपने फलके लिये यह कर्म मैं करता हूँ इस प्रकार फलमें आसक्त होकर
-बँधता है। इसलिये तू युक्त हो अर्थात् उपर्युक्त निश्चयवाला हो यह अभिप्राय
-है। करणका नाम कार है कामके करणका नाम कामकार है उसमें तृतीया विभक्ति
-जो़ड़नेसे कामके कारणसे अर्थात् कामकी प्रेरणासे यह अर्थ हुआ।
+॥5.12॥ क्योंकि सब कर्म ईश्वरके लिये ही हैं मेरे फलके लिये नहीं इस प्रकार निश्चयवाला योगी कर्मफलका त्याग करके ज्ञाननिष्ठामें होनेवाली मोक्षरूप परम शान्तिको प्राप्त हो जाता है। यहाँ पहले अन्तःकरणकी शुद्धि फिर ज्ञानप्राप्ति फिर सर्वकर्मसंन्यासरूप ज्ञाननिष्ठाकी प्राप्ति इस प्रकार क्रमसे परम शान्तिको प्राप्त होता है इतना वाक्य अधिक समझ लेना चाहिये।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.12॥ इतश् च सङ्गं त्यक्त्वा कर्मानुष्ठानं त्वया कर्तव्यम् इत्याह
-**यस्माच् चेति।** युक्तः सन्फलं त्यक्त्वा  
-कर्म कुर्वन्मोक्षाख्यां शान्तिं
-यस्माद् आप्नोति तस्माच् च त्वया सङ्गं त्यक्त्वा कर्म कर्तव्यम् इति योजना।
-विपक्षे दोषम् आह **अयुक्त इति।** युक्तत्वं व्याकरोति **ईश्वरायेति।** फलं
-परित्यज्य कर्म कुर्वन्निति शेषः।  
-नैष्ठिकी शान्तिर् इत्य् एतद् एव विशदयति
-**सत्त्वेति।** द्वितीयमर्धं विभजते **यस्त्विति।** असमाधाने दोषाद् अर्जुनस्य
-नियोगं दर्शयति **अतस्त्वम् इति।**
+॥5.12॥ इतश् च सङ्गं त्यक्त्वा कर्मानुष्ठानं त्वया कर्तव्यम् इत्याह **यस्माच् चेति।** युक्तः सन्फलं त्यक्त्वा  
+कर्म कुर्वन्मोक्षाख्यां शान्तिं यस्माद् आप्नोति तस्माच् च त्वया सङ्गं त्यक्त्वा कर्म कर्तव्यम् इति योजना। विपक्षे दोषम् आह **अयुक्त इति।** युक्तत्वं व्याकरोति **ईश्वरायेति।** फलं परित्यज्य कर्म कुर्वन्निति शेषः।
+
+</details>
+
+</details>
+
+  
+यस् तु पुनः अयुक्तः असमाहितः **कामकारेण** करणं कारः कामस्य कारः  
+कामकारः तेन कामकारेण काम-प्रेरिततय  
+इत्यर्थः मम फलाय इदं करोमि कर्म इत्य्-एवं **फले सक्तः निबध्यते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is to be understood that he attains this through the stages of purification of the heart, acisition of Knowledge, renunciation of all actions, and steadfastness in Knowledge. On the other hand, however, he who is ayuktah, lacking in resolute faith; he, phale saktah, being attached to result; thinking, 'I am doing this work for my gain'; kama-karena, under the impulsion of desire-kara is the same as karana (action); the action of desire (kama-kara; under that impulsion of desire, i.e. being prompted by desire; nibadhyate, gets bound. Therefore you become resolute in faith. This is the idea. But one who has experienced the supreme Reality-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो अयुक्त है अर्थात् उपर्युक्त निश्चयवाला नहीं है वह कामकी प्रेरणासे अपने फलके लिये यह कर्म मैं करता हूँ इस प्रकार फलमें आसक्त होकर बँधता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नैष्ठिकी शान्तिर् इत्य् एतद् एव विशदयति **सत्त्वेति।**
+
+</details>
+
+</details>
+
+अतः त्वं युक्तो भव इत्य् अर्थः॥   
+यस् तु परमार्थदर्शी सः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये तू युक्त हो अर्थात् उपर्युक्त निश्चयवाला हो यह अभिप्राय है। करणका नाम कार है कामके करणका नाम कामकार है उसमें तृतीया विभक्ति जो़ड़नेसे कामके कारणसे अर्थात् कामकी प्रेरणासे यह अर्थ हुआ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्वितीयमर्धं विभजते **यस्त्विति।** असमाधाने दोषाद् अर्जुनस्य नियोगं दर्शयति **अतस्त्वम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -173,5 +187,4 @@ The steady-minded one, abandoning the fruit of action, attains the peace born of
 यत एवम् अतः त्वं युक्तो भव सदेत्यर्थः ।  
 चित्त-शुद्धि-विकलस्यैवं तावत् केवल-कर्म-संन्यासात् कर्मयोगो विशिष्यत इत्य् उक्त्वा  
 विशुद्ध-चित्तस्य सर्व-संन्यास एव श्रेष्ठ इत्युपदिशति—
-</details>
 </details>

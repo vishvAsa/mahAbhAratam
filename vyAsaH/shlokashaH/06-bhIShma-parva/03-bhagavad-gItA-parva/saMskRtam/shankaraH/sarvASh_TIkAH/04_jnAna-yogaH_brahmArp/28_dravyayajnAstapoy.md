@@ -5,64 +5,91 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 <details><summary>शङ्करः</summary>
 
 ॥4.28॥ **द्रव्य-यज्ञाः** तीर्थेषु द्रव्य-विनियोगं  
-यज्ञ-बुद्ध्या कुर्वन्ति ये ते द्रव्य-यज्ञाः।  
-**तपो-यज्ञाः** तपः यज्ञः येषां तपस्विनां ते तपो-यज्ञाः।  
-**योग-यज्ञाः** प्राणायाम-प्रत्याहारादि-लक्षणो योगो यज्ञो येषां ते योग-यज्ञाः।  
-**तथा अपरे स्वाध्याय-ज्ञान-यज्ञाश् च** स्वाध्यायः  
-यथाविधि ऋगाद्य्-अभ्यासः यज्ञः येषां ते स्वाध्याय-यज्ञाः।  
-ज्ञान-यज्ञाः ज्ञानं शास्त्रार्थ-परिज्ञानं यज्ञः येषां ते ज्ञान-यज्ञाश् च **यतयः** यतन-शीलाः **संशित-व्रताः** सम्यक् शितानि तनू-कृतानि तीक्ष्णीकृतानि व्रतानि येषां ते संशित-व्रताः॥  
-किञ्च
-</details>
+यज्ञ-बुद्ध्या कुर्वन्ति ये ते द्रव्य-यज्ञाः।   
+**तपो-यज्ञाः** तपः यज्ञः येषां तपस्विनां ते तपो-यज्ञाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.28॥ **द्रव्ययज्ञाः** तीर्थेषु द्रव्यविनियोगं यज्ञबुद्ध्या कुर्वन्ति ये ते द्रव्ययज्ञाः। **तपोयज्ञाः** तपः यज्ञः येषां तपस्विनां ते तपोयज्ञाः। **योगयज्ञाः** प्राणायामप्रत्याहारादिलक्षणो योगो यज्ञो येषां ते योगयज्ञाः। **तथा अपरे स्वाध्यायज्ञानयज्ञाश्च** स्वाध्यायः यथाविधि ऋगाद्यभ्यासः यज्ञः येषां ते स्वाध्याययज्ञाः। ज्ञानयज्ञाः ज्ञानं शास्त्रार्थपरिज्ञानं यज्ञः येषां ते ज्ञानयज्ञाश्च **यतयः** यतनशीलाः **संशितव्रताः** सम्यक् शितानि तनूकृतानि तीक्ष्णीकृतानि व्रतानि येषां ते संशितव्रताः॥ किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.28 Tatha, similarly; apare, others; are dravya-yajnah, perfomers of
-sacrifices through wealth-those sacrificers who spend wealth (dravya) in
-holy places under the idea of performing sacrifices; tapo-yajnah,
-performers of sacrifices through austerity, men of austerity, to whom
-austerity is a sacrifice; \[This is according to Ast.-Tr.\] yogayajnah,
-performers of sacrifice through yoga-those to whom the yoga consisting
-in the control of the vital forces, withdrawal of the organs, etc., is a
-sacrifice; and svadhyaya-jnana-yajnah, performers of sacrifices through
-study and knowledge. Sacrificers through study are those to whom the
-study of Rg-veda etc. accroding to rules is a sacrifice. And sacrificers
-through knowledge are those to whom proper understanding of the meaing
-of the scriptures is a sacrifice. Others are yatayah, ascetics, who are
-deligent; samsita-vratah, in following severe vows. Those whose vows
-(vratah) have been fully sharpened (samsita), made very rigid, are
-samsita-vratah. \[Six kinds of sacrifices have been enumerated in this
-verse.\] Further,
+4.28 Tatha, similarly; apare, others; are dravya-yajnah, perfomers of sacrifices through wealth-those sacrificers who spend wealth (dravya) in holy places under the idea of performing sacrifices; tapo-yajnah, performers of sacrifices through austerity, men of austerity, to whom austerity is a sacrifice; \[This is according to Ast.-Tr.\] yogayajnah, performers of sacrifice through yoga-those to whom the yoga consisting in the control of the vital forces, withdrawal of the organs, etc., is a sacrifice; and svadhyaya-jnana-yajnah, performers of sacrifices through study and knowledge.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.28॥ जो यज्ञबुद्धिसे तीर्थादिमें द्रव्य लगाते हैं वे द्रव्ययज्ञा यानी
-द्रव्यसम्बन्धी यज्ञ करनेवाले हैं। जो तपस्वी हैं वे तपोयज्ञा यानी तपरूप
-यज्ञ करनेवाले हैं। प्राणायाम प्रत्याहाररूप योग ही जिनका यज्ञ है वे
-योगयज्ञा यानी योगरूप यज्ञ करनेवाले हैं। वैसे ही अन्य कई स्वाध्याययज्ञ और
-ज्ञानयज्ञकरनेवाले भी हैं। जिनका यथाविधि ऋग्वेद आदिका अभ्यासरूप स्वाध्याय
-ही यज्ञ है वे स्वाध्याययज्ञ करनेवाले हैं और शास्त्रोंका अर्थ जाननारूप
-ज्ञान जिनका यज्ञ है वे ज्ञानयज्ञ करनेवाले हैं। इसी तरह कई यत्नशील संशित
-व्रतवाले हैं। जिनके व्रतनियम अच्छी प्रकार तीक्ष्ण किये हुए यानी
-सूक्ष्मशुद्ध किये हुए होते हैं वे पुरुष संशितव्रत कहलाते हैं।
+॥4.28॥ जो यज्ञबुद्धिसे तीर्थादिमें द्रव्य लगाते हैं वे द्रव्ययज्ञा यानी द्रव्यसम्बन्धी यज्ञ करनेवाले हैं। जो तपस्वी हैं वे तपोयज्ञा यानी तपरूप यज्ञ करनेवाले हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.28॥ यज्ञषट्कम् अवतारयति **द्रव्येति।** तत्र द्रव्यय-ज्ञान्पुरुषान् उपादाय
-विभजते **तीर्थेष्व् इति।** तपस्विनां यज्ञ-बुद्ध्या  
-तपो ऽनुतिष्ठन्तो नियमवन्त
-इत्य् अर्थः।  
-प्रत्याहारादीत्यादि-शब्देन यम-नियमासन-ध्यान-धारणासमाधयो गृह्यन्ते
-यथाविधि प्राङ्मुखत्व–पवित्र-पाणित्वाद्य्–अङ्ग-विधि-मनतिक्रम्येति यावत् व्रतानां
-तीक्ष्णीकरणमतिदृढत्वम्।
+॥4.28॥ यज्ञषट्कम् अवतारयति **द्रव्येति।** तत्र द्रव्यय-ज्ञान्पुरुषान् उपादाय विभजते **तीर्थेष्व् इति।** तपस्विनां यज्ञ-बुद्ध्या  
+तपो ऽनुतिष्ठन्तो नियमवन्त इत्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+**योग-यज्ञाः** प्राणायाम-प्रत्याहारादि-लक्षणो योगो यज्ञो येषां ते योग-यज्ञाः।   
+**तथा अपरे स्वाध्याय-ज्ञान-यज्ञाश् च** स्वाध्यायः  
+यथाविधि ऋगाद्य्-अभ्यासः यज्ञः येषां ते स्वाध्याय-यज्ञाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sacrificers through study are those to whom the study of Rg-veda etc. accroding to rules is a sacrifice. And sacrificers through knowledge are those to whom proper understanding of the meaing of the scriptures is a sacrifice.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्राणायाम प्रत्याहाररूप योग ही जिनका यज्ञ है वे योगयज्ञा यानी योगरूप यज्ञ करनेवाले हैं। वैसे ही अन्य कई स्वाध्याययज्ञ और ज्ञानयज्ञकरनेवाले भी हैं। जिनका यथाविधि ऋग्वेद आदिका अभ्यासरूप स्वाध्याय ही यज्ञ है वे स्वाध्याययज्ञ करनेवाले हैं और शास्त्रोंका अर्थ जाननारूप ज्ञान जिनका यज्ञ है वे ज्ञानयज्ञ करनेवाले हैं।
+
+</details>
+
+</details>
+
+  
+ज्ञान-यज्ञाः ज्ञानं शास्त्रार्थ-परिज्ञानं यज्ञः येषां ते ज्ञान-यज्ञाश् च **यतयः** यतन-शीलाः **संशित-व्रताः** सम्यक् शितानि तनू-कृतानि तीक्ष्णीकृतानि व्रतानि येषां ते संशित-व्रताः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Others are yatayah, ascetics, who are deligent; samsita-vratah, in following severe vows. Those whose vows (vratah) have been fully sharpened (samsita), made very rigid, are samsita-vratah. \[Six kinds of sacrifices have been enumerated in this verse.\] Further,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसी तरह कई यत्नशील संशित व्रतवाले हैं।
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिनके व्रतनियम अच्छी प्रकार तीक्ष्ण किये हुए यानी सूक्ष्मशुद्ध किये हुए होते हैं वे पुरुष संशितव्रत कहलाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रत्याहारादीत्यादि-शब्देन यम-नियमासन-ध्यान-धारणासमाधयो गृह्यन्ते यथाविधि प्राङ्मुखत्व–पवित्र-पाणित्वाद्य्–अङ्ग-विधि-मनतिक्रम्येति यावत् व्रतानां तीक्ष्णीकरणमतिदृढत्वम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -280,5 +307,4 @@ Others are sacrificers by their wealth, sacrificers by austerity, sacrificers by
 ते ब्रह्म-लोकेषु परान्त-काले परामृताः परिमुच्यन्ति सर्वे ॥  
 ’ इति श्रुतेः ।  
 केवल-हठ-योगिनः किं कुर्वन्तीति तत्राह—
-</details>
 </details>

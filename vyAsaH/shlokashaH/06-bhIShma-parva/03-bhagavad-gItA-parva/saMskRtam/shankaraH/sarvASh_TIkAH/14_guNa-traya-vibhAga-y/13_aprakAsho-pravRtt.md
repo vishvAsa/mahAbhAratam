@@ -5,47 +5,56 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 <details><summary>शङ्करः</summary>
 
 ॥14.13॥ --,**अप्रकाशः** अविवेकः; अत्यन्तम् **अप्रवृत्तिश् च** प्रवृत्त्य्-अभावः  
-तत्-कार्यं **प्रमादो मोह एव च** अविवेकः मूढता इत्य् अर्थः।  
-**तमसि** गुणे **विवृद्धे एतानि** लिङ्गानि **जायन्ते** हे **कुरु-नन्दन**॥  
-मरणद्वारेणापि यत् फलं प्राप्यते; तद् अपि सङ्गराग-हेतुकं सर्वं गौणम् एव इति दर्शयन् आह --,
-</details>
+तत्-कार्यं **प्रमादो मोह एव च** अविवेकः मूढता इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.13॥ --,**अप्रकाशः** अविवेकः; अत्यन्तम् **अप्रवृत्तिश्च** प्रवृत्त्यभावः तत्कार्यं **प्रमादो मोह एव च** अविवेकः मूढता इत्यर्थः। **तमसि** गुणे **विवृद्धे एतानि** लिङ्गानि **जायन्ते** हे **कुरुनन्दन**॥ मरणद्वारेणापि यत् फलं प्राप्यते; तदपि सङ्गरागहेतुकं सर्वं गौणमेव इति दर्शयन् आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.13 Kuru-nandana, O descendant of the Kuru dynasty; when the ality of
-tamas vivrddhe, predominates; etani, these indications; eva, surely;
-jayante, come into being; extreme aprakasah, non-discrimination; and
-apravrttih, inactivity; its \[i.e. of non-discrimination.\] effects,
-pramadah, in-advertence; and mohah, delusion, i.e. stupidity, which is a
-from of non-discrimination. Whatever result is achieved even after
-death, that is also owing to attachment and desire; every-thing is
-certainly caused by the alities. By way of showing this the Lord says:
+14.13 Kuru-nandana, O descendant of the Kuru dynasty; when the ality of tamas vivrddhe, predominates; etani, these indications; eva, surely; jayante, come into being; extreme aprakasah, non-discrimination; and apravrttih, inactivity; its \[i.e. of non-discrimination.\] effects, pramadah, in-advertence; and mohah, delusion, i.e. stupidity, which is a from of non-discrimination. Whatever result is achieved even after death, that is also owing to attachment and desire; every-thing is certainly caused by the alities.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.13॥ हे कुरुनन्दन अप्रकाश अर्थात् अत्यन्त अविवेक; प्रवृत्तिका अभाव;
-उसका कार्य प्रमाद और मोह अर्थात् अविवेकरूप मूढ़ता -- ये सब चिह्न
-तमोगुणकी वृद्धि होनेपर उत्पन्न होते हैं।
+॥14.13॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.13॥ उद्भूतस्य तमसो लिङ्गम् आह -- **अप्रकाश इति।** सर्वथैव
-ज्ञान-कर्मणोर् अभावो विशेषणाभ्याम् उक्तः।  
-तत्कार्यम् इति तच्छब्दो
-दर्शिता-विवेकार्थः।  
-प्रमादो व्याख्यातः।  
-मोहो वेदितव्यस्यान्यथा-वेदनम्।
-तस्यैव मौढ्यान्तरम् आह -- **अविवेक इति।** अविवेकातिशयादिना प्रवृद्धं तमो
-ज्ञेयम् इति भावः।
+॥14.13॥
+
+</details>
+
+</details>
+
+  
+**तमसि** गुणे **विवृद्धे एतानि** लिङ्गानि **जायन्ते** हे **कुरु-नन्दन**॥   
+मरणद्वारेणापि यत् फलं प्राप्यते; तद् अपि सङ्गराग-हेतुकं सर्वं गौणम् एव इति दर्शयन् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By way of showing this the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे कुरुनन्दन अप्रकाश अर्थात् अत्यन्त अविवेक; प्रवृत्तिका अभाव; उसका कार्य प्रमाद और मोह अर्थात् अविवेकरूप मूढ़ता -- ये सब चिह्न तमोगुणकी वृद्धि होनेपर उत्पन्न होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उद्भूतस्य तमसो लिङ्गम् आह -- **अप्रकाश इति।** सर्वथैव ज्ञान-कर्मणोर् अभावो विशेषणाभ्याम् उक्तः। तत्कार्यम् इति तच्छब्दो दर्शिता-विवेकार्थः। प्रमादो व्याख्यातः। मोहो वेदितव्यस्यान्यथा-वेदनम्। तस्यैव मौढ्यान्तरम् आह -- **अविवेक इति।** अविवेकातिशयादिना प्रवृद्धं तमो ज्ञेयम् इति भावः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -129,5 +138,4 @@ Darkness, heedlessness, inertness, and error,—these arise when Tamas is predom
 मोहो मिथ्या ऽभिनिवेश एव च तमसि प्रवृद्धे सत्य् एतानि लिङ्गानि जायन्ते ।  
 एतैर् लिङ्गैः तमसो वृद्धिं जानीयादित्यर्थः ।  
 मरण-काले विवृद्धानां सत्त्वादीनाम् अपि फल-विशेषं विवृणोति — यद् एति द्वाभ्याम्—
-</details>
 </details>

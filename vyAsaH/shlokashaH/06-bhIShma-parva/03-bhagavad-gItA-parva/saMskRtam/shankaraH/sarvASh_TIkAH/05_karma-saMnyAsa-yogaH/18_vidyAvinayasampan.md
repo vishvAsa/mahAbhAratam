@@ -6,82 +6,103 @@ title = "18 विद्याविनयसम्पन्ने"
 
 ॥5.18॥ **विद्या-विनय-संपन्ने** विद्या च विनयश् च विद्याविनयौ विद्या आत्मनो बोधो विनयः उपशमः ताभ्यां विद्या-विनयाभ्यां संपन्नः  
 विद्या-विनय-संपन्नः विद्वान् विनीतश् च यो ब्राह्मणः  
-तस्मिन् **ब्राह्मणे गवि हस्तिनि शुनि चैव श्वपाके च पण्डिताः सम-दर्शिनः।** विद्या-विनय-संपन्ने उत्तम-संस्कारवति ब्राह्मणे सात्त्विके मध्यमायां च राजस्यां गवि संस्कार-हीनायाम् अत्यन्तम् एव केवलताम् असे हस्त्यादौ च सत्त्वादि-गुणैः  
-तज्जैश् च संस्कारैः तथा राजसैः तथा तामसैश् च संस्कारैः अत्यन्तम् एव अस्पृष्टं समम् एकम् अविक्रियं  
-तत् ब्रह्म द्रष्टुं शीलं येषां ते पण्डिताः समदर्शिनः॥  
-  
-ननु अभोज्यान्नाः ते दोषवन्तः समा-समाभ्यां विषम-समे पूजातः (गौ0 स्म0 17.20) इति स्मृतेः।  
-न ते दोषवन्तः।  
-कथम्
-</details>
+तस्मिन् **ब्राह्मणे गवि हस्तिनि शुनि चैव श्वपाके च पण्डिताः सम-दर्शिनः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.18॥ **विद्याविनयसंपन्ने** विद्या च विनयश्च विद्याविनयौ विद्या आत्मनो बोधो विनयः उपशमः ताभ्यां विद्याविनयाभ्यां संपन्नः विद्याविनयसंपन्नः विद्वान् विनीतश्च यो ब्राह्मणः तस्मिन् **ब्राह्मणे गवि हस्तिनि शुनि चैव श्वपाके च पण्डिताः समदर्शिनः।** विद्याविनयसंपन्ने उत्तमसंस्कारवति ब्राह्मणे सात्त्विके मध्यमायां च राजस्यां गवि संस्कारहीनायाम् अत्यन्तमेव केवलतामसे हस्त्यादौ च सत्त्वादिगुणैः तज्जैश्च संस्कारैः तथा राजसैः तथा तामसैश्च संस्कारैः अत्यन्तमेव अस्पृष्टं समम् एकम् अविक्रियं तत् ब्रह्म द्रष्टुं शीलं येषां ते पण्डिताः समदर्शिनः॥  
-  
-ननु अभोज्यान्नाः ते दोषवन्तः समासमाभ्यां विषमसमे पूजातः (गौ0 स्म0 17.20) इति स्मृतेः। न ते दोषवन्तः। कथम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.18 Panditah, the learned ones; sama-darsinah, look with equanimity;
-brahmane, on a Brahmana; vidya-vinayasampanne, endowed with learning and
-humility-vidya means knowledge of the Self, and vinaya means
-pridelessness-, on a Brahmana who has Self-knowledge and modesty; gavi,
-on a cow; hastini, on an elephant; ca eva, and even; suni, on a dog; ca,
-as well as; svapake, on an eater of dog's meat.Those learned ones who
-are habituated to see (equally) the unchanging, same and one Brahman,
-absolutely untouched by the qualities of sattva etc. and the tendencies
-created by it, as also by the tendencies born of rajas and tamas, in a
-Brahmana, who is endowed with Knowledge and tranquillity, who is
-possessed of good tendencies and the quality of sattva; in a cow, which
-is possessed of the middling quality of rajas and is not spiritually
-refined; and in an elephant etc., which are wholly and absolutely imbued
-with the quality of tamas-they are seers of equality.Objection: On the
-strength of the text, 'A sacrificer incurs sin by not adoring equally
-one who is an equal, and by adoring equally one who is an equal, to
-himself' (Gau. Sm. 17.20), are not they sinful, whose food should not be
-eaten;Reply: They are not open to the charge.Objection: How;
+5.18 Panditah, the learned ones; sama-darsinah, look with equanimity; brahmane, on a Brahmana; vidya-vinayasampanne, endowed with learning and humility-vidya means knowledge of the Self, and vinaya means pridelessness-, on a Brahmana who has Self-knowledge and modesty; gavi, on a cow; hastini, on an elephant; ca eva, and even; suni, on a dog; ca, as well as; svapake, on an eater of dog's meat.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.18॥ जिनके आत्माका अज्ञान ज्ञानद्वारा नष्ट हो चुका है वे पण्डितजन
-परमार्थतत्त्वको कैसे देखते हैं सो कहते हैं विद्या और विनययुक्त
-ब्राह्मणमें अर्थात् विद्याआत्मबोध और विनयउपरामता इन दोनों गुणोंसे
-सम्पन्न जो विद्वान् और विनीत ब्राह्मण है उस ब्राह्मणमें गौमें हाथीमें
-कुत्ते और चाण्डालमें भी पण्डितजन समभावसे देखनेवाले ( होते हैं )।
-अभिप्राय यह कि उत्तम प्राणी संस्कारयुक्त विद्याविनयसम्पन्न सात्त्विक
-ब्राह्मणमें मध्यम प्राणीसंस्काररहित रजोगुणयुक्त गौमें और ( कनिष्ठ प्राणी
-) अतिशय मूढ़ केवल तमोगुणयुक्त हाथी आदिमें सत्त्वादि गुणोंसे और उनके
-संस्कारोंसे तथा राजस और तामस संस्कारोंसे सर्वथा ही निर्लेप रहनेवाले सम
-एक निर्विकार ब्रह्मको देखना ही जिनका स्वभाव है वे पण्डित समदर्शी हैं।
-पू₀ वे ( इस प्रकार देखनेवाले ) दोषयुक्त हैं उनका अन्न भोजन करने योग्य
-नहीं क्योंकि यह स्मृतिका प्रमाण है कि समान गुणशीलवालोंकी विषम पूजा
-करनेसे और विषम गुणशीलवालोंकी सम पूजा करनेसे ( यजमान दोषी होता है )।
+॥5.18॥ जिनके आत्माका अज्ञान ज्ञानद्वारा नष्ट हो चुका है वे पण्डितजन परमार्थतत्त्वको कैसे देखते हैं सो कहते हैं विद्या और विनययुक्त ब्राह्मणमें अर्थात् विद्याआत्मबोध और विनयउपरामता इन दोनों गुणोंसे सम्पन्न जो विद्वान् और विनीत ब्राह्मण है उस ब्राह्मणमें गौमें हाथीमें कुत्ते और चाण्डालमें भी पण्डितजन समभावसे देखनेवाले ( होते हैं )।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥5.18॥ यद् अपुनर्-आवृत्ति-साधनं तत्त्व-ज्ञानं  
-तद् एव प्रश्नद्वारेण विवृणोति
-**येषाम् इत्य्-आदिना।** विद्या वेदार्थ-विज्ञानमित्य् अङ्गीकृत्य विनय व्याचष्टे
-**विनय इति।** उपशमो निरहंकारत्वम् अनौद्धत्यम्।  
-पदार्थम् एवम् उक्त्वा वाक्यार्थं
-दर्शयति **विद्वान् इति।** गवीत्याद्य्-अनूद्य वाक्यार्थं कथयति **विद्येति।**
-हस्त्यादौ पण्डिताः समदर्शिन इत्य्-उत्तरत्र संबन्धः।  
-तत्र तत्र प्राणि-भेदेषु
-तत् तद् गुणैस् तत्-तन्-निमित्त-संस्कारैश् च संस्पृष्टत्व-संभवान्न ब्रह्मणः
-समत्वमित्याशङ्क्याह **सत्त्वादीति।** तज्जैश्चेत्यत्र तच्छब्देन सत्त्वम् एव
-गृह्यते।  
-सात्त्विक-संस्कारैर् इव राजस-संस्कारैर् अपि सर्वथैवासंस्पृष्टं
-ब्रह्मेत्याह **तथेति।** राजसैर् इव तामसैर् अपि
-संस्कारैर् ब्रह्मात्यन्तमेवास्पृष्टमित्याह **तथा तामसैर् इति।**
-ब्रह्मणो ऽद्वितीयत्वं कूटस्थत्वमसङ्गत्वं चोक्तेऽर्थे हेतुर् इति मत्वा
-सम-शब्दार्थम् आह **समम् इति।** समदर्शित्वम् एव पाण्डित्यं तद् व्याचष्टे
-**ब्रह्मेति।**
+तद् एव प्रश्नद्वारेण विवृणोति **येषाम् इत्य्-आदिना।** विद्या वेदार्थ-विज्ञानमित्य् अङ्गीकृत्य विनय व्याचष्टे **विनय इति।** उपशमो निरहंकारत्वम् अनौद्धत्यम्। पदार्थम् एवम् उक्त्वा वाक्यार्थं दर्शयति **विद्वान् इति।**
+
+</details>
+
+</details>
+
+विद्या-विनय-संपन्ने उत्तम-संस्कारवति ब्राह्मणे सात्त्विके मध्यमायां च राजस्यां गवि संस्कार-हीनायाम् अत्यन्तम् एव केवलताम् असे हस्त्यादौ च सत्त्वादि-गुणैः  
+तज्जैश् च संस्कारैः तथा राजसैः तथा तामसैश् च संस्कारैः अत्यन्तम् एव अस्पृष्टं समम् एकम् अविक्रियं  
+तत् ब्रह्म द्रष्टुं शीलं येषां ते पण्डिताः समदर्शिनः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those learned ones who are habituated to see (equally) the unchanging, same and one Brahman, absolutely untouched by the qualities of sattva etc. and the tendencies created by it, as also by the tendencies born of rajas and tamas, in a Brahmana, who is endowed with Knowledge and tranquillity, who is possessed of good tendencies and the quality of sattva; in a cow, which is possessed of the middling quality of rajas and is not spiritually refined; and in an elephant etc., which are wholly and absolutely imbued with the quality of tamas-they are seers of equality.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि उत्तम प्राणी संस्कारयुक्त विद्याविनयसम्पन्न सात्त्विक ब्राह्मणमें मध्यम प्राणीसंस्काररहित रजोगुणयुक्त गौमें और ( कनिष्ठ प्राणी ) अतिशय मूढ़ केवल तमोगुणयुक्त हाथी आदिमें सत्त्वादि गुणोंसे और उनके संस्कारोंसे तथा राजस और तामस संस्कारोंसे सर्वथा ही निर्लेप रहनेवाले सम एक निर्विकार ब्रह्मको देखना ही जिनका स्वभाव है वे पण्डित समदर्शी हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+गवीत्याद्य्-अनूद्य वाक्यार्थं कथयति **विद्येति।** हस्त्यादौ पण्डिताः समदर्शिन इत्य्-उत्तरत्र संबन्धः। तत्र तत्र प्राणि-भेदेषु तत् तद् गुणैस् तत्-तन्-निमित्त-संस्कारैश् च संस्पृष्टत्व-संभवान्न ब्रह्मणः समत्वमित्याशङ्क्याह **सत्त्वादीति।** तज्जैश्चेत्यत्र तच्छब्देन सत्त्वम् एव गृह्यते।
+
+</details>
+
+</details>
+
+  
+  
+ननु अभोज्यान्नाः ते दोषवन्तः समा-समाभ्यां विषम-समे पूजातः (गौ0 स्म0 17.20) इति स्मृतेः।   
+न ते दोषवन्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: On the strength of the text, 'A sacrificer incurs sin by not adoring equally one who is an equal, and by adoring equally one who is an equal, to himself' (Gau. Sm. 17.20), are not they sinful, whose food should not be eaten;Reply: They are not open to the charge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू₀ वे ( इस प्रकार देखनेवाले ) दोषयुक्त हैं उनका अन्न भोजन करने योग्य नहीं क्योंकि यह स्मृतिका प्रमाण है कि समान गुणशीलवालोंकी विषम पूजा करनेसे और विषम गुणशीलवालोंकी सम पूजा करनेसे ( यजमान दोषी होता है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सात्त्विक-संस्कारैर् इव राजस-संस्कारैर् अपि सर्वथैवासंस्पृष्टं ब्रह्मेत्याह **तथेति।** राजसैर् इव तामसैर् अपि संस्कारैर् ब्रह्मात्यन्तमेवास्पृष्टमित्याह **तथा तामसैर् इति।** ब्रह्मणो ऽद्वितीयत्वं कूटस्थत्वमसङ्गत्वं चोक्तेऽर्थे हेतुर् इति मत्वा सम-शब्दार्थम् आह **समम् इति।**
+
+</details>
+
+</details>
+
+  
+कथम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: How;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+समदर्शित्वम् एव पाण्डित्यं तद् व्याचष्टे **ब्रह्मेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -218,5 +239,4 @@ In a Brāhmaṇa endued with wisdom and humility, in a cow, in an elephant, as a
 उत्तम-मध्यमाधमाधमाधम-सम-दर्शन-प्रभव-दोषाक्रान्त-विवेकत्वात्  
 कथं ते पाण्डित्यम् अर्हन्तीत्यपेक्षायां ब्राह्मणादि-श्वपचान्त-गत-विषम-भावस्य तत् तद् उपाधि-निष्ठत्वेनोपाधीनां मायिकत्वेन च मिथ्यात्वात्  
 तत् तद् उपाध्य्-अवच्छिन्न-सत्ताया घट-शरावाद्य्-अवच्छिन्न-व्योमवद् एक-रूपत्वेन समत्वात् साम्य-ब्रह्मणो निर्दोषत्वेन प्रसिद्धत्वाद् एवं-भूत-साम्य-ब्रह्म-दर्शिनां पाण्डित्यं निरङ्कुशमित्याह--
-</details>
 </details>

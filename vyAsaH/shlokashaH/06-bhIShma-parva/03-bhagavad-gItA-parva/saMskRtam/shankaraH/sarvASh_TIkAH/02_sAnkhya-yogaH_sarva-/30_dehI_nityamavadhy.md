@@ -4,63 +4,83 @@ title = "30 देही नित्यमवध्योऽयम्"
 
 <details><summary>शङ्करः</summary>
 
-॥2.30॥  
+॥2.30॥   
   
 देही शरीरी नित्यं सर्वदा सर्वावस्थासु अवध्यः  
 निरवयवत्वान्नित्यत्वाच् च तत्र अवध्यो ऽयं देहे शरीरे सर्वस्य सर्व-गतत्वात्  
 स्थावरादिषु स्थितो ऽपि सर्वस्य प्राणि-जातस्य देहे वध्यमाने ऽपि अयं देही न वध्यः  
-यस्मात् तस्मात् भीष्मादीनि सर्वाणि भूतानि उद्दिश्य न त्वं शोचितुम् अर्हसि॥  
-इह परमार्थ-तत्त्वापेक्षायां शोको मोहो वा न संभवतीत्युक्तम्।  
-न केवलं परमार्थ-तत्त्वापेक्षायाम् एव।  
-किं तु
-</details>
+यस्मात् तस्मात् भीष्मादीनि सर्वाणि भूतानि उद्दिश्य न त्वं शोचितुम् अर्हसि॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.30॥  
-  
-देही शरीरी नित्यं सर्वदा सर्वावस्थासु अवध्यः निरवयवत्वान्नित्यत्वाच्च तत्र अवध्योऽयं देहे शरीरे सर्वस्य सर्वगतत्वात्स्थावरादिषु स्थितोऽपि सर्वस्य प्राणिजातस्य देहे वध्यमानेऽपि अयं देही न वध्यः यस्मात् तस्मात् भीष्मादीनि सर्वाणि भूतानि उद्दिश्य न त्वं शोचितुमर्हसि॥  
-इह परमार्थतत्त्वापेक्षायां शोको मोहो वा न संभवतीत्युक्तम्। न केवलं परमार्थतत्त्वापेक्षायामेव। किं तु
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.30 Because of being partless and eternal, ayam, this dehi, embodied
-Self; nityam avadhyah, can never be killed, under any condition. That
-being so, although existing sarvasya dehe, in all bodies, in trees etc.,
-this One cannot be killed on account of Its being allpervasive. Since
-the indewelling One cannot be killed although the body of everyone of
-the living beings be killed, tasmat, therefore; tvam, you; na arhasi,
-ought not; socitum, to grieve; for sarvani bhutani, all (these) beings,
-for Bhisma and others. Here \[i.e. in the earlier verse.\] it has been
-said that, from the standpoint of the supreme Reality, there is no
-occasion for sorrow or delusion. (This is so) not merely from the
-standpoint of the supreme Reality, but
+2.30 Because of being partless and eternal, ayam, this dehi, embodied Self; nityam avadhyah, can never be killed, under any condition. That being so, although existing sarvasya dehe, in all bodies, in trees etc., this One cannot be killed on account of Its being allpervasive. Since the indewelling One cannot be killed although the body of everyone of the living beings be killed, tasmat, therefore; tvam, you; na arhasi, ought not; socitum, to grieve; for sarvani bhutani, all (these) beings, for Bhisma and others.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.30॥ अब यहाँ प्रकरणके विषयका उपसंहार करते हुए कहते हैं  
-  
-यह जीवात्मा सर्वव्यापी होनेके कारण सबके स्थावरजंगम आदि शरीरोंमें स्थित
-है तो भी अवयवरहित और नित्य होनेके कारण सदा सब अवस्थाओंमें अवश्य ही है।  
-जिससे कि सम्पूर्ण प्राणियोंके शरीरोंका नाश किये जानेपर भी इस आत्माका नाश
-नहीं किया जा सकता इसलिये भीष्मादि सब प्राणियोंके उद्देश्यसे तुझे शोक
-करना उचित नहीं है।
+॥2.30॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.30॥ श्लोकान्तरमुत्थापयति **अथेति।** आत्मनो
-दुर्ज्ञानत्व-प्रदर्शनानन्तरम् इति यावत्।  
-वस्तुवृत्तापेक्षया
-शोक-मोहयोर् अकर्तव्यत्वं प्रकरणार्थः।  
-देहे वध्यमाने ऽपि देहिनो वध्यत्वाभावे
-फलितम् आह **यस्माद् इति।** हेतु-भागं विभजते **सर्वस्येति।**
-फलितप्रदर्शनपरं श्लोकार्धं व्याचष्टे **तस्माद्भीष्मादीनीति।  
+॥2.30॥ श्लोकान्तरमुत्थापयति **अथेति।** आत्मनो दुर्ज्ञानत्व-प्रदर्शनानन्तरम् इति यावत्। वस्तुवृत्तापेक्षया शोक-मोहयोर् अकर्तव्यत्वं प्रकरणार्थः। देहे वध्यमाने ऽपि देहिनो वध्यत्वाभावे फलितम् आह **यस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+इह परमार्थ-तत्त्वापेक्षायां शोको मोहो वा न संभवतीत्युक्तम्।   
+न केवलं परमार्थ-तत्त्वापेक्षायाम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Here \[i.e. in the earlier verse.\] it has been said that, from the standpoint of the supreme Reality, there is no occasion for sorrow or delusion.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अब यहाँ प्रकरणके विषयका उपसंहार करते हुए कहते हैं  
+  
+यह जीवात्मा सर्वव्यापी होनेके कारण सबके स्थावरजंगम आदि शरीरोंमें स्थित है तो भी अवयवरहित और नित्य होनेके कारण सदा सब अवस्थाओंमें अवश्य ही है।
+
+</details>
+
+</details>
+
+  
+किं तु
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(This is so) not merely from the standpoint of the supreme Reality, but
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिससे कि सम्पूर्ण प्राणियोंके शरीरोंका नाश किये जानेपर भी इस आत्माका नाश नहीं किया जा सकता इसलिये भीष्मादि सब प्राणियोंके उद्देश्यसे तुझे शोक करना उचित नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हेतु-भागं विभजते **सर्वस्येति।** फलितप्रदर्शनपरं श्लोकार्धं व्याचष्टे **तस्माद्भीष्मादीनीति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -142,5 +162,4 @@ He, the embodied (Self) in every one's body, can never be killed, O descendant o
 तत्र वद त्वम् एवात्र किं शोच्यत इति।  
 सामान्यतश् च विचारे क्रियमाणेऽपि चार्जुन  
 कथम् इदं न ज्ञायते त्वया शोकोऽयं कदाऽपि नानवद्य इति॥३०॥
-</details>
 </details>

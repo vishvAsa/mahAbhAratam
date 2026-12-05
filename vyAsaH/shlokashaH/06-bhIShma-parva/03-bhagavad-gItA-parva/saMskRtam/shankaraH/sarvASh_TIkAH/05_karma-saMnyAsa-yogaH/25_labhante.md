@@ -6,45 +6,49 @@ title = "25 लभन्ते"
 
 ॥5.25॥ **लभन्ते ब्रह्म-निर्वाणं** मोक्षम् **ऋषयः** सम्यग्-दर्शिनः संन्यासिनः **क्षीण-कल्मषाः**  
 क्षीण-पापाः निर्दोषाः **छिन्नद्वैधाः** छिन्न-संशयाः **  
-यतात्मानः** संयतेन्द्रियाः **सर्व-भूत-हिते रताः** सर्वेषां भूतानां हिते आनुकूल्ये रताः अहिंसका इत्य् अर्थः॥  
-किञ्च
-</details>
+यतात्मानः** संयतेन्द्रियाः **सर्व-भूत-हिते रताः** सर्वेषां भूतानां हिते आनुकूल्ये रताः अहिंसका इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.25॥ **लभन्ते ब्रह्मनिर्वाणं** मोक्षम् **ऋषयः** सम्यग्दर्शिनः संन्यासिनः **क्षीणकल्मषाः** क्षीणपापाः निर्दोषाः **छिन्नद्वैधाः** छिन्नसंशयाः **यतात्मानः** संयतेन्द्रियाः **सर्वभूतहिते रताः** सर्वेषां भूतानां हिते आनुकूल्ये रताः अहिंसका इत्यर्थः॥ किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.25 Rsayah, the seers, those who have full realization, the monks;
-ksina-kalmasah, whose sins, defects like sin etc., have been attenuated;
-chinna-dvaidhah, who are freed from doubt; yata-atmanah, whose organs
-are under control; ratah, who are engaged; sarvabhutahite, in doing good
-to all beings-favourably disposed towards all, i.e. harmless; labhante,
-attain; brahma-nirvanam, absorption in Brahman, Liberation. Further,
+5.25 Rsayah, the seers, those who have full realization, the monks; ksina-kalmasah, whose sins, defects like sin etc., have been attenuated; chinna-dvaidhah, who are freed from doubt; yata-atmanah, whose organs are under control; ratah, who are engaged; sarvabhutahite, in doing good to all beings-favourably disposed towards all, i.e. harmless; labhante, attain; brahma-nirvanam, absorption in Brahman, Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.25॥ और भी जिनके पापादि दोष नष्ट हो गये हैं जिनके सब संशय क्षीण हो
-गये हैं जो जितेन्द्रिय हैं जो सब भूतोंके हितमें अर्थात् अनुकूल आचरणमें
-रत हैं अर्थात् अहिंसक हैं ऐसे ऋषिजन सम्यक् ज्ञानीसंन्यासी लोग
-ब्रह्मनिर्वाणको अर्थात् मोक्षको प्राप्त होते हैं।
+॥5.25॥ और भी जिनके पापादि दोष नष्ट हो गये हैं जिनके सब संशय क्षीण हो गये हैं जो जितेन्द्रिय हैं जो सब भूतोंके हितमें अर्थात् अनुकूल आचरणमें रत हैं अर्थात् अहिंसक हैं ऐसे ऋषिजन सम्यक् ज्ञानीसंन्यासी लोग ब्रह्मनिर्वाणको अर्थात् मोक्षको प्राप्त होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.25॥ मुक्ति-हेतोर् ज्ञानस्य साधनान्तरम् आह **किंचेति।**
-यज्ञादि-नित्य-कर्मानुष्ठानात् पापादि-लक्षणं कल्मषं क्षीयते ततश् च
-श्रवणाद्यावृत्तेः सम्यग्-दर्शनं जायते ततो मुक्तिरप्रयत्नेन भवतीत्याह
-**लभन्त इति।** ज्ञान-प्राप्त्य्-उपायान्तरं दर्शयति **छिन्नेति।** श्रवणादिना
-संशय-निरसनं कार्य-करण-नियमनं च दयालुत्वेनाहिंसकत्वमित्य् एतद् अपि
-सम्यग्-ज्ञान-प्राप्तौ कारणमित्य् अर्थः।  
-अक्षर-व्याख्यानं स्पष्टत्वान्न
-व्याख्यायते।
+॥5.25॥ मुक्ति-हेतोर् ज्ञानस्य साधनान्तरम् आह **किंचेति।** यज्ञादि-नित्य-कर्मानुष्ठानात् पापादि-लक्षणं कल्मषं क्षीयते ततश् च श्रवणाद्यावृत्तेः सम्यग्-दर्शनं जायते ततो मुक्तिरप्रयत्नेन भवतीत्याह **लभन्त इति।** ज्ञान-प्राप्त्य्-उपायान्तरं दर्शयति **छिन्नेति।** श्रवणादिना संशय-निरसनं कार्य-करण-नियमनं च दयालुत्वेनाहिंसकत्वमित्य् एतद् अपि सम्यग्-ज्ञान-प्राप्तौ कारणमित्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अक्षर-व्याख्यानं स्पष्टत्वान्न व्याख्यायते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -134,5 +138,4 @@ The sages attain Brahman's bliss,—they whose sins have been destroyed and doub
 त एव ब्रह्म-निर्वाणं कैवल्यं लभन्त इत्य् अर्थः ।  
 उक्त-विशेषण-विशिष्टत्वेन काम-क्रोध-वेग-कुण्ठनकारिणाम् ऋषीणाम् अपि  
 देह-पत-नानन्तरम् एव कैवल्यावाप्तिः नार्वागित्युएवं प्राप्ते तत्रोच्यते—
-</details>
 </details>

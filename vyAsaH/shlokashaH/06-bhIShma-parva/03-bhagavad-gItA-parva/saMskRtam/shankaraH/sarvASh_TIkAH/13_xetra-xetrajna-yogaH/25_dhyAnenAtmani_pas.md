@@ -7,93 +7,109 @@ title = "25 ध्यानेनात्मनि पश्यन्ति"
 ॥13.25॥ -- **ध्यानेन;** ध्यानं नाम शब्दादिभ्यो विषयेभ्यः श्रोत्रादीनि करणानि मनसि उपसंहृत्य;  
 मनश् च प्रत्यक् चेतयितरि; एकाग्रतया  
 यत् चिन्तनं तत् ध्यानम् तथा; ध्यायतीव बकः; ध्यायतीव  
-पृथिवी; ध्यायन्तीव पर्वताः (छा0 उ₀ 7।6।1) इति उपमोपादानात्।  
-तैल-धारावत् संततः अविच्छिन्न-प्रत्ययो ध्यानम् तेन ध्यानेन **आत्मनि** बुद्धौ **पश्यन्ति आत्मानं** प्रत्यक् चेतनम् **आत्मना** स्वेनैव प्रत्यक् चेतनेन ध्यान-संस्कृतेन अन्तःकरणेन **केचित्** योगिनः।  
-**अन्ये साङ्ख्येन योगेन;** साङ्ख्यं नाम इमे सत्त्व-रजस्तमांसि गुणाः मया दृश्या अहं तेभ्यो ऽन्यः तद् व्यापार-साक्षि-भूतः नित्यः  
-गुण-विलक्षणः आत्मा इति चिन्तनम् एषः साङ्ख्यो योगः;  
-तेन,पश्यन्ति आत्मानम् आत्मना इति वर्तते।  
-**कर्मयोगेन;** कर्मैव योगः; ईश्वरार्पण-बुद्ध्या अनुष्ठीयमानं  
-घटन-रूपं योगार्थत्वात् योगः उच्यते गुणतः  
-तेन सत्त्व-शुद्धि-ज्ञानोत्पत्तिद्वारेण **च अपरे**॥
-</details>
+पृथिवी; ध्यायन्तीव पर्वताः (छा0 उ₀ 7।6।1) इति उपमोपादानात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.25॥ -- **ध्यानेन;** ध्यानं नाम शब्दादिभ्यो विषयेभ्यः श्रोत्रादीनि करणानि मनसि उपसंहृत्य; मनश्च प्रत्यक्चेतयितरि; एकाग्रतया यत् चिन्तनं तत् ध्यानम् तथा; ध्यायतीव बकः; ध्यायतीव पृथिवी; ध्यायन्तीव पर्वताः (छा0 उ₀ 7।6।1) इति उपमोपादानात्। तैलधारावत् संततः अविच्छिन्नप्रत्ययो ध्यानम् तेन ध्यानेन **आत्मनि** बुद्धौ **पश्यन्ति आत्मानं** प्रत्यक्चेतनम् **आत्मना** स्वेनैव प्रत्यक्चेतनेन ध्यानसंस्कृतेन अन्तःकरणेन **केचित्** योगिनः। **अन्ये साङ्ख्येन योगेन;** साङ्ख्यं नाम इमे सत्त्वरजस्तमांसि गुणाः मया दृश्या अहं तेभ्योऽन्यः तद्व्यापारसाक्षिभूतः नित्यः गुणविलक्षणः आत्मा इति चिन्तनम् एषः साङ्ख्यो योगः; तेन,पश्यन्ति आत्मानमात्मना इति वर्तते। **कर्मयोगेन;** कर्मैव योगः; ईश्वरार्पणबुद्ध्या अनुष्ठीयमानं घटनरूपं योगार्थत्वात् योगः उच्यते गुणतः तेन सत्त्वशुद्धिज्ञानोत्पत्तिद्वारेण **च अपरे**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.25 Dhyanena, through meditation: Meditation means contemplation (on
-the Self) after withdrawing into the mind with concentration the organs
-of hearing etc. from the objects like sound etc., and then withdrawing
-the mind into the indwelling conscious Self. Thus, from the citation of
-such illustrations as, 'the crane meditates, as it were, 'the earth
-meditates, as it were; the mountains meditate, as it were' (Ch. 7.6.1),
-it follows that meditation is a constant and uninterrupted current of
-thought like a line of pouring oil. Through that meditation, kecit, some
-yogis; pasyanti, realize; the indwelling conscious atmanam, Self;
-atmani, in (their) intellect; atmana, with the help of the internal
-organ that has been purified by meditation. Anye, others; sankhyena
-yogena, through Sankhya-yoga: Sankhya means thinking, 'These alities,
-viz sattva, rajas and tamas, are objects of my perception; I am the
-Self, distinct from them, a witness of their functions, eternal and
-different from the alities.' This Sankhya is Yoga. \[By Sankhya is meant
-that knowledge which arises from the foregoing reflection. This
-knowledge is itself called Yoga (concentration of mind) inasmuch as it
-is similar to Yoga in leading to the realization of the Self.\] Through
-that they realize the Self with the help of the internal organ. This is
-how it is to be construed. And anye, others; karma-yogena, through
-Karma-yoga-action itself being the Yoga: Action performed with the idea
-of dedication to God is figuratively called Yoga since it leads to Yoga.
-(others realize) with the help of that (action), through purification of
-the mind and rise of Knowledge. \[The best among the yogis are competent
-for meditation (dhyana); the modiocre for reflection (Sankhya); and the
-lowest for Karma-yoga.\]
+13.25 Dhyanena, through meditation: Meditation means contemplation (on the Self) after withdrawing into the mind with concentration the organs of hearing etc. from the objects like sound etc., and then withdrawing the mind into the indwelling conscious Self. Thus, from the citation of such illustrations as, 'the crane meditates, as it were, 'the earth meditates, as it were; the mountains meditate, as it were' (Ch. 7.6.1), it follows that meditation is a constant and uninterrupted current of thought like a line of pouring oil.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.25॥ यहाँ आत्मदर्शनके विषयमें ये ध्यान आदि भिन्नभिन्न साधन विकल्पसे
-कहे जाते हैं --, शब्दादि विषयोंसे श्रोत्रादि इन्द्रियोंको हटाकर उनका
-मनमें निरोध करके और मनको अन्तरात्मामें ( निरोध करके ) जो एकाग्रभावसे
-चिन्तन करते रहना है; उसका नाम ध्यान है। तथा जैसे बगुला ध्यान करता है
-जैसे पृथिवी ध्यान करती है जैसे पर्वत ध्यान करते हैं इत्यादि उपमा दी
-जानेके कारण तैलधाराकी भाँति निरन्तर अविच्छिन्नभावसे चिन्तन करनेका नाम
-ध्यान है; उस ध्यानद्वारा कितने ही योगीलोग आत्मामें -- बुद्धिमें; आत्माको
-यानी प्रत्यक्चेतनको आत्मासे -- ध्यानाभ्यासद्वारा शुद्ध हुए अन्तःकरणसे --
-देखते हैं। अन्य कई योगीजन साङ्ख्ययोगके द्वारा ( देखते हैं ) -- सत्त्व; रज
-और तम -- ये तीनों गुण मुझसे देखे जानेवाले हैं और मैं उनसे भिन्न उनके
-व्यापारका साक्षी; उन गुणोंसे विलक्षण और नित्य ( चेतन ) आत्मा हूँ इस
-प्रकारके चिन्तनका नाम साङ्ख्य है; यही योग है; ऐसे साङ्ख्ययोगके द्वारा --
-आत्मामें आत्माको देखते हैं। तथा अपर योगीजन कर्मयोगके द्वारा --
-ईश्वरार्पणबुद्धिसे अनुष्ठान की हुई चेष्टाका नाम कर्म है; वही योगका साधन
-होनेके कारण गौणरूपसे योग कहा जाता है; उस कर्मयोगके द्वारा -- अन्तःकरणकी
-शुद्धि और,ज्ञानप्राप्तिके क्रमसे; ( आत्मामें आत्माको देखते हैं )।
+॥13.25॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.24॥ ज्ञेयं यत्तदित्यादिना तत्-पदार्थस्त्वं-पदार्थश् चानन्तरम् एव शोधितौ
-तयोर् ऐक्यं चक्षेत्रज्ञं चापि मां विद्धि इत्य्-उक्तम् इदानीं
-तद् दृष्टि-हेतून् यथाधिकारं कथयति -- **अत्रेति।** ध्यानाख्यं साधनं
-किं-रूपम् इति पृच्छति -- **ध्यानं** **नामेति।** तद् रूपं वदन्नुत्तरम् आह --
-**शब्दादिभ्य इति।** एकाग्रतयोपसंहृत्येति संबन्धः।  
-यच्-चिन्तनं
-प्रत्यक्चेतयितरीति पूर्वेणान्वयः।  
-किं तच्चिन्तनमित्य् उक्ते
-दृष्टान्त-द्वारा श्रुत्य्-अवष्टम्भेन ध्यानं प्रपञ्चयति -- **तथेति।**
-विवक्षितध्यानानुरोधेनेति यावत्; आत्मानं पश्यन्ति परमात्मतयेति शेषः।
-केचिद् इत्य् उत्तमाधिकारिणो गृह्यन्ते।  
-मध्यमाधिकारिणो निर्दिशति -- **अन्य
-इति।** साङ्ख्य-शब्दितं साधनं किं नामेत्युक्ते विचार-जन्यं ज्ञानं तद् एव
-ज्ञानं,हेतुतया योग-तुल्यत्वाद् योगशब्दितमित्याह -- **साङ्ख्यम् इति।**
-अधमानधिकारिणः संगिरते -- **कर्मेति।** चित्तैकाग्र्यं योगस्तादर्थ्यं
-कर्मणः शुद्धि-हेतोर् अस्ति तेन गौण्या वृत्त्या योग-शब्दितं कर्मेत्याह --
-**गुणत इति।** अपरे पश्यन्त्य् आत्मानम् आत्मनेति पूर्ववद् अनुषङ्गमङ्गीकृत्याह --
-**तेनेति।**
+॥13.24॥ ज्ञेयं यत्तदित्यादिना तत्-पदार्थस्त्वं-पदार्थश् चानन्तरम् एव शोधितौ तयोर् ऐक्यं चक्षेत्रज्ञं चापि मां विद्धि इत्य्-उक्तम् इदानीं तद् दृष्टि-हेतून् यथाधिकारं कथयति -- **अत्रेति।** ध्यानाख्यं साधनं किं-रूपम् इति पृच्छति -- **ध्यानं** **नामेति।** तद् रूपं वदन्नुत्तरम् आह -- **शब्दादिभ्य इति।**
+
+</details>
+
+</details>
+
+  
+तैल-धारावत् संततः अविच्छिन्न-प्रत्ययो ध्यानम् तेन ध्यानेन **आत्मनि** बुद्धौ **पश्यन्ति आत्मानं** प्रत्यक् चेतनम् **आत्मना** स्वेनैव प्रत्यक् चेतनेन ध्यान-संस्कृतेन अन्तःकरणेन **केचित्** योगिनः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Through that meditation, kecit, some yogis; pasyanti, realize; the indwelling conscious atmanam, Self; atmani, in (their) intellect; atmana, with the help of the internal organ that has been purified by meditation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ आत्मदर्शनके विषयमें ये ध्यान आदि भिन्नभिन्न साधन विकल्पसे कहे जाते हैं --, शब्दादि विषयोंसे श्रोत्रादि इन्द्रियोंको हटाकर उनका मनमें निरोध करके और मनको अन्तरात्मामें ( निरोध करके ) जो एकाग्रभावसे चिन्तन करते रहना है; उसका नाम ध्यान है। तथा जैसे बगुला ध्यान करता है जैसे पृथिवी ध्यान करती है जैसे पर्वत ध्यान करते हैं इत्यादि उपमा दी जानेके कारण तैलधाराकी भाँति निरन्तर अविच्छिन्नभावसे चिन्तन करनेका नाम ध्यान है; उस ध्यानद्वारा कितने ही योगीलोग आत्मामें -- बुद्धिमें; आत्माको यानी प्रत्यक्चेतनको आत्मासे -- ध्यानाभ्यासद्वारा शुद्ध हुए अन्तःकरणसे -- देखते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एकाग्रतयोपसंहृत्येति संबन्धः। यच्-चिन्तनं प्रत्यक्चेतयितरीति पूर्वेणान्वयः। किं तच्चिन्तनमित्य् उक्ते दृष्टान्त-द्वारा श्रुत्य्-अवष्टम्भेन ध्यानं प्रपञ्चयति -- **तथेति।** विवक्षितध्यानानुरोधेनेति यावत्; आत्मानं पश्यन्ति परमात्मतयेति शेषः।
+
+</details>
+
+</details>
+
+  
+**अन्ये साङ्ख्येन योगेन;** साङ्ख्यं नाम इमे सत्त्व-रजस्तमांसि गुणाः मया दृश्या अहं तेभ्यो ऽन्यः तद् व्यापार-साक्षि-भूतः नित्यः  
+गुण-विलक्षणः आत्मा इति चिन्तनम् एषः साङ्ख्यो योगः;  
+तेन,पश्यन्ति आत्मानम् आत्मना इति वर्तते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Anye, others; sankhyena yogena, through Sankhya-yoga: Sankhya means thinking, 'These alities, viz sattva, rajas and tamas, are objects of my perception; I am the Self, distinct from them, a witness of their functions, eternal and different from the alities.' This Sankhya is Yoga. \[By Sankhya is meant that knowledge which arises from the foregoing reflection. This knowledge is itself called Yoga (concentration of mind) inasmuch as it is similar to Yoga in leading to the realization of the Self.\] Through that they realize the Self with the help of the internal organ. This is how it is to be construed. And anye, others; karma-yogena, through Karma-yoga-action itself being the Yoga: Action performed with the idea of dedication to God is figuratively called Yoga since it leads to Yoga.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अन्य कई योगीजन साङ्ख्ययोगके द्वारा ( देखते हैं ) -- सत्त्व; रज और तम -- ये तीनों गुण मुझसे देखे जानेवाले हैं और मैं उनसे भिन्न उनके व्यापारका साक्षी; उन गुणोंसे विलक्षण और नित्य ( चेतन ) आत्मा हूँ इस प्रकारके चिन्तनका नाम साङ्ख्य है; यही योग है; ऐसे साङ्ख्ययोगके द्वारा -- आत्मामें आत्माको देखते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+केचिद् इत्य् उत्तमाधिकारिणो गृह्यन्ते। मध्यमाधिकारिणो निर्दिशति -- **अन्य इति।** साङ्ख्य-शब्दितं साधनं किं नामेत्युक्ते विचार-जन्यं ज्ञानं तद् एव ज्ञानं,हेतुतया योग-तुल्यत्वाद् योगशब्दितमित्याह -- **साङ्ख्यम् इति।** अधमानधिकारिणः संगिरते -- **कर्मेति।** चित्तैकाग्र्यं योगस्तादर्थ्यं कर्मणः शुद्धि-हेतोर् अस्ति तेन गौण्या वृत्त्या योग-शब्दितं कर्मेत्याह -- **गुणत इति।**
+
+</details>
+
+</details>
+
+  
+**कर्मयोगेन;** कर्मैव योगः; ईश्वरार्पण-बुद्ध्या अनुष्ठीयमानं  
+घटन-रूपं योगार्थत्वात् योगः उच्यते गुणतः  
+तेन सत्त्व-शुद्धि-ज्ञानोत्पत्तिद्वारेण **च अपरे**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(others realize) with the help of that (action), through purification of the mind and rise of Knowledge. \[The best among the yogis are competent for meditation (dhyana); the modiocre for reflection (Sankhya); and the lowest for Karma-yoga.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा अपर योगीजन कर्मयोगके द्वारा -- ईश्वरार्पणबुद्धिसे अनुष्ठान की हुई चेष्टाका नाम कर्म है; वही योगका साधन होनेके कारण गौणरूपसे योग कहा जाता है; उस कर्मयोगके द्वारा -- अन्तःकरणकी शुद्धि और,ज्ञानप्राप्तिके क्रमसे; ( आत्मामें आत्माको देखते हैं )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अपरे पश्यन्त्य् आत्मानम् आत्मनेति पूर्ववद् अनुषङ्गमङ्गीकृत्याह -- **तेनेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -304,5 +320,4 @@ Yet others, not knowing thus, worship, having heard from others; they, too, cros
 अपरे योगिनः परमेश्वरार्पण-धिया ऽनुष्ठीयमानं कर्मैव योगः,  
 तेन कर्मयोगेन चित्त-शुद्धि-गम्य-ज्ञान-द्वारा आत्मन्यात्मना आत्मानं पश्यन्तीति पूर्ववद् अनुषज्यते ।  
 अधमतराधिकारिणां मोक्ष-मार्गप्रवृत्तिं प्रत्याययति—
-</details>
 </details>

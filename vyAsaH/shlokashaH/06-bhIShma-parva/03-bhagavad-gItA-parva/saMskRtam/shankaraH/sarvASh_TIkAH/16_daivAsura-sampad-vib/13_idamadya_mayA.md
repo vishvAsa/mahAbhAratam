@@ -5,41 +5,56 @@ title = "13 इदमद्य मया"
 <details><summary>शङ्करः</summary>
 
 ॥16.13॥ --,**इदं** द्रव्यं **अद्य** इदानीं **मया लब्धम्।  
-इदं** च अन्यत् **प्राप्स्ये मनोरथं** मनस्तुष्टिकरम्।  
-**इदं** च **अस्ति इदम् अपि मे भविष्यति** आगामिनि संवत्सरे **पुनः धनं**  
-तेन अहं धनी विख्यातः भविष्यामि इति॥
-</details>
+इदं** च अन्यत् **प्राप्स्ये मनोरथं** मनस्तुष्टिकरम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.13॥ --,**इदं** द्रव्यं **अद्य** इदानीं **मया लब्धम्। इदं** च अन्यत् **प्राप्स्ये मनोरथं** मनस्तुष्टिकरम्। **इदं** च **अस्ति इदमपि मे भविष्यति** आगामिनि संवत्सरे **पुनः धनं** तेन अहं धनी विख्यातः भविष्यामि इति॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.13 Idam, this thing; labham, has been gained; maya, by me; adya,
-today; prapsye, I shall acire; idam, this other; manoratham, desired
-object which is delectable to the mind. And idam, this; asti, is in
-hand; punah, again; idam, this; dhanam, wealth; api, also; bhavisyati,
-will come; me, to me, in the next year. Thery I shall become rich and
-famous.
+16.13 Idam, this thing; labham, has been gained; maya, by me; adya, today; prapsye, I shall acire; idam, this other; manoratham, desired object which is delectable to the mind.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.13॥ तथा उनका अभिप्राय ऐसा होता है कि --, आज इस समय तो मैंने यह
-द्रव्य प्राप्त किया है तथा अमुक मनोरथ -- मनको संतुष्ट करनेवाला पदार्थ और
-प्राप्त करूँगा। इतना धन तो मेरे पास है और यह इतना धन मेरे पास अगले वर्ष
-में फिर हो जायगा; उससे मैं धनवान् विख्यात हो जाऊँगा।
+॥16.13॥ तथा उनका अभिप्राय ऐसा होता है कि --, आज इस समय तो मैंने यह द्रव्य प्राप्त किया है तथा अमुक मनोरथ -- मनको संतुष्ट करनेवाला पदार्थ और प्राप्त करूँगा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.13॥ तेषामभिप्रायो ऽपि विवेकविरोधीत्याह -- **ईदृशश् चेति।** द्रव्यं
-गोहिरण्यादि।  
+॥16.13॥ तेषामभिप्रायो ऽपि विवेकविरोधीत्याह -- **ईदृशश् चेति।** द्रव्यं गोहिरण्यादि।
+
+</details>
+
+</details>
+
+  
+**इदं** च **अस्ति इदम् अपि मे भविष्यति** आगामिनि संवत्सरे **पुनः धनं**  
+तेन अहं धनी विख्यातः भविष्यामि इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And idam, this; asti, is in hand; punah, again; idam, this; dhanam, wealth; api, also; bhavisyati, will come; me, to me, in the next year. Thery I shall become rich and famous.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इतना धन तो मेरे पास है और यह इतना धन मेरे पास अगले वर्ष में फिर हो जायगा; उससे मैं धनवान् विख्यात हो जाऊँगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 इदम् अन्यद् बुद्धौ प्रार्थ्यमानत्वेन विपरिवर्तमानमित्य् एतत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -100,5 +115,4 @@ This to-day has been gained by me; this desire I shall attain; this is mine, and
 मद्रिपूणां यद् इदं धनम् अस्ति तद् इदम् अपि मे मम पुनर्-आगामिवर्षे भविष्यति ।  
 अत ऊर्ध्वम् अहं धनी स्याम् इत्यर्थः ।  
 निःसपत्नं मनोर् अज्यं करोतीत्याह—
-</details>
 </details>

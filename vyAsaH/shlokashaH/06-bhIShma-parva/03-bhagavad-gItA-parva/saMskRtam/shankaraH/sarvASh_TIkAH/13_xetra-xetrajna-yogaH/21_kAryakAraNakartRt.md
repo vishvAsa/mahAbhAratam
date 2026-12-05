@@ -4,148 +4,226 @@ title = "21 कार्यकारणकर्तृत्वे हेतु�
 
 <details><summary>शङ्करः</summary>
 
-॥13.21॥ --,**कार्य-करण-कर्तृत्वे** -- कार्यं शरीरं करणानि तत् स्थानि त्रयोदश।  
+॥13.21॥ --,**कार्य-करण-कर्तृत्वे** -- कार्यं शरीरं करणानि तत् स्थानि त्रयोदश।   
 देहस्यारम्भकाणि भूतानि पञ्च विषयाश् च प्रकृति-संभवाः विकाराः पूर्वोक्ताः  
-इह कार्य-ग्रहणेन गृह्यन्ते।  
-गुणाश् च प्रकृति-संभवाः सुख-दुःख-मोहात्मकाः करणाश्रयत्वात् करण-ग्रहणेन गृह्यन्ते।  
+इह कार्य-ग्रहणेन गृह्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+13.21 Karya-karana-kartrtve, with regard to the source of body and organs: Karya is the body, and karana are the thirteen \[Five sense organs, five motor organs, mind, intellect and ego.\] organs existing in it. Here, by the word karya are understood the aforesaid elements that produce the body as also the objects which are modifications born of Nature.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥13.21॥
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥13.20॥ विकाराणां गुणानां प्रकृतेश्च स्वरूपमाकाङ्क्षाद्वारा निर्णेतुमुत्तरश्लोकपूर्वार्धं पातयति -- **के** **पुनरिति।**
+
+</details>
+
+</details>
+
+  
+गुणाश् च प्रकृति-संभवाः सुख-दुःख-मोहात्मकाः करणाश्रयत्वात् करण-ग्रहणेन गृह्यन्ते।   
 तेषां कार्य-करणानां कर्तृत्वम् उत्पादकत्वं यत् तत् कार्य-करण-कर्तृत्वं  
-तस्मिन् कार्य-करण-कर्तृत्वे **हेतुः** कारणम् आरम्भकत्वेन **प्रकृतिः उच्यते।** एवं कार्य-करण-कर्तृत्वेन संसारस्य कारणं प्रकृतिः।  
+तस्मिन् कार्य-करण-कर्तृत्वे **हेतुः** कारणम् आरम्भकत्वेन **प्रकृतिः उच्यते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And since the alities-which are born of Nature and manifest themselves as happiness, sorrow and delusion-are dependent on the organs, (therefore) they are implied by the word karana, organs. The kartrtvam, (lit) agentship, with regard to these body and organs consists in being the source of the body and organs. With regard to this source of the body and organs, prakrtih, Nature; ucyate, is said to be; the hetuh, cause, in the sense of being the originator.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रकृतिसे उत्पन्न हुए वे विकार और गुण कौनसे हैं --, कार्य शरीरको कहते हैं और उसमें स्थित ( मन; बुद्धि; अहंकार तथा दश इन्द्रियाँ -- ये ) तेरह कारण हैं। इनके कर्त्तापनमें ( हेतु प्रकृति है )।
+
+</details>
+
+</details>
+
+एवं कार्य-करण-कर्तृत्वेन संसारस्य कारणं प्रकृतिः।   
 कार्य-कारण-कर्तृत्वे इत्यस्मिन्नपि पाठे; कार्यं यत् यस्य विपरिणामः  
-तत् तस्य कार्यं विकारः विकारि कारणं तयोः विकारविकारिणोः कार्य-कारणयोः कर्तृत्वे इति।  
+तत् तस्य कार्यं विकारः विकारि कारणं तयोः विकारविकारिणोः कार्य-कारणयोः कर्तृत्वे इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, by virtue of being the source of body and organs, Nature is the cause of mundane existence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+शरीरको उत्पन्न करनेवाले पाँच भूत और शब्द आदि पाँच विषय ये पहले कहे हुए प्रकृतिजन्य दश विकार तो यहाँ कार्यके ग्रहणसे ग्रहण किये जाते हैं और सुखदुःख; मोह आदिके रूपमें परिणत हुए प्रकृतिजन्य समस्त गुण बुद्धि आदि कारणोंके आश्रित होनेके कारण करणोंके ग्रहणसे ग्रहण किये जाते हैं। उन कार्य और करणोंका जो कर्तापन अर्थात् उनको उत्पन्न करनेका भाव है उसका नाम कार्यकरण कर्तृत्व है; उन कार्यकरणोंके कर्तृत्वमें आरम्भ करनेवाली होनेसे प्रकृति कारण कही जाती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुरुषस्यानादित्वकृतं बन्धहेतुत्वमाह -- **पुरुष इति।** पूर्वार्धं व्याचष्टे -- **कार्यमित्यादिना।** ज्ञानेन्द्रियपञ्चकं कर्मेन्द्रियपञ्चकं मनो बुद्धिरहंकारश्चेति त्रयोदश करणानि। तथापि भूतानां विषयाणां च ग्रहणात्कथं तेषां प्रकृतिकार्यतेत्याशङ्क्याह -- **देहेति।** तथापि गुणानामिहाग्रहणान्न प्रकृतिकार्यत्वं तत्राह -- **गुणाश्चेति।** उक्तरीत्या निष्पन्नमर्थमाह -- **एवमिति।**
+
+</details>
+
+</details>
+
+  
 अथवा; षोडश विकाराः कार्यं सप्त प्रकृति-विकृतयः कारणम् तान्येव कार्य-कारणान्युच्यन्ते  
-तेषां कर्तृत्वे हेतुः प्रकृतिः उच्यते; आरम्भकत्वेनैव।  
+तेषां कर्तृत्वे हेतुः प्रकृतिः उच्यते; आरम्भकत्वेनैव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Even if the reading be karya-karana-kartrtva, karya (effect, modification) will mean anything that is the transformation of something; and karana (cause) will be that which becomes transformed. So the meaning of the compund will be: 'with regard to the source of the effect and the cause'. Or, karya means the sixteen \[The eleven organs (five sensory, five motor, and mind) and the five objects (sound etc.).\] modificaitons, and karana means the seven \[Mahat, egoism, and the five subtle elements.\] transformations of Nature.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार कार्यकरणोंको उत्पन्न करनेवाली होनेसे प्रकृति संसारकी कारण है। कार्यकारणकर्तृत्वे ऐसा पाठ माननेसे भी यही अर्थ होगा कि जो जिसका परिणाम है; वह उसका कार्य अर्थात् विकार है; और कारण विकारी -- विकृत होनेवाला -- है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पाठान्तरमनूद्य व्याख्यापूर्वकमर्थाभेदमाह -- **कार्येत्यादिना।** व्याख्यान्तरमाह -- **अथवेति।**
+
+</details>
+
+</details>
+
+  
 पुरुषश् च संसारस्य कारणं यथा स्यात् तत् उच्यते -- **पुरुषः** जीवः क्षेत्र-ज्ञः भोक्ता  
-इति पर्यायः; **सुख-दुःखानां** भोग्यानां **भोक्तृत्वे** उपलब्धृत्वे **हेतुः उच्यते**॥  
+इति पर्यायः; **सुख-दुःखानां** भोग्यानां **भोक्तृत्वे** उपलब्धृत्वे **हेतुः उच्यते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+They themselves are called effect and cuase.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एकादशेन्द्रियाणि पञ्च विषया इति षोडशसंख्याकविकारोऽत्र कार्यशब्दार्थः; महानहंकारो भूततन्मात्राणीति प्रकृतिविकृतयः सप्त कारणं; तेषामारम्भकत्वेन कर्तृत्वेन हेतुराश्रयो मूलप्रकृतिरित्यर्थः। उत्तरार्धस्य तात्पर्यमाह -- **पुरुषश्चेति।** तस्य परमात्मत्वं व्यवच्छिनत्ति -- **जीव इति।**
+
+</details>
+
+</details>
+
+  
 कथं पुनः अनेन कार्य-करण-कर्तृत्वेन सुख-दुःख-भोक्तृत्वेन च प्रकृति-पुरुषयोः संसार-कारणत्वमुच्यते  
 इति; अत्र उच्यते -- कार्य-करण-सुख-दुःख-रूपेण हेतु-फलात्मना प्रकृतेः परिणामाभावे;  
 पुरुषस्य च चेतनस्य असति तद् उपलब्धृत्वे;  
 कुतः संसारः स्यात् यदा पुनः कार्य-करण-सुख-दुःख-स्वरूपेण हेतु-फलात्मना परिणतया प्रकृत्या  
 भोग्यया पुरुषस्य तद् विपरीतस्य भोक्तृत्वे  
-न अविद्यारूपः संयोगः स्यात्; तदा संसारः स्यात् इति।  
-अतः यत् प्रकृति-पुरुषयोः कार्य-करण-कर्तृत्वेन सुख-दुःख-भोक्तृत्वेन च संसार-कारणत्वम् उक्तम्; तत् युक्तम्।  
-कः पुनः अयं संसारो नाम सुख-दुःख-संभोगः संसारः।  
-पुरुषस्य च सुख-दुःखानां संभोक्तृत्वं संसारित्वम् इति॥  
-यत् पुरुषस्य सुख-दुःखानां भोक्तृत्वं संसारित्वम् इति उक्तं  
-तस्य तत् किं निमित्तम् इति उच्यते --,
-</details>
+न अविद्यारूपः संयोगः स्यात्; तदा संसारः स्यात् इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.21॥ --,**कार्यकरणकर्तृत्वे** -- कार्यं शरीरं करणानि तत्स्थानि त्रयोदश। देहस्यारम्भकाणि भूतानि पञ्च विषयाश्च प्रकृतिसंभवाः विकाराः पूर्वोक्ताः इह कार्यग्रहणेन गृह्यन्ते। गुणाश्च प्रकृतिसंभवाः सुखदुःखमोहात्मकाः करणाश्रयत्वात् करणग्रहणेन गृह्यन्ते। तेषां कार्यकरणानां कर्तृत्वम् उत्पादकत्वं यत् तत् कार्यकरणकर्तृत्वं तस्मिन् कार्यकरणकर्तृत्वे **हेतुः** कारणम् आरम्भकत्वेन **प्रकृतिः उच्यते।** एवं कार्यकरणकर्तृत्वेन संसारस्य कारणं प्रकृतिः। कार्यकारणकर्तृत्वे इत्यस्मिन्नपि पाठे; कार्यं यत् यस्य विपरिणामः तत् तस्य कार्यं विकारः विकारि कारणं तयोः विकारविकारिणोः कार्यकारणयोः कर्तृत्वे इति। अथवा; षोडश विकाराः कार्यं सप्त प्रकृतिविकृतयः कारणम् तान्येव कार्यकारणान्युच्यन्ते तेषां कर्तृत्वे हेतुः प्रकृतिः उच्यते; आरम्भकत्वेनैव। पुरुषश्च संसारस्य कारणं यथा स्यात् तत् उच्यते -- **पुरुषः** जीवः क्षेत्रज्ञः भोक्ता इति पर्यायः; **सुखदुःखानां** भोग्यानां **भोक्तृत्वे** उपलब्धृत्वे **हेतुः उच्यते**॥ कथं पुनः अनेन कार्यकरणकर्तृत्वेन सुखदुःखभोक्तृत्वेन च प्रकृतिपुरुषयोः संसारकारणत्वमुच्यते इति; अत्र उच्यते -- कार्यकरणसुखदुःखरूपेण हेतुफलात्मना प्रकृतेः परिणामाभावे; पुरुषस्य च चेतनस्य असति तदुपलब्धृत्वे; कुतः संसारः स्यात् यदा पुनः कार्यकरणसुखदुःखस्वरूपेण हेतुफलात्मना परिणतया प्रकृत्या भोग्यया पुरुषस्य तद्विपरीतस्य भोक्तृत्वे न अविद्यारूपः संयोगः स्यात्; तदा संसारः स्यात् इति। अतः यत् प्रकृतिपुरुषयोः कार्यकरणकर्तृत्वेन सुखदुःखभोक्तृत्वेन च संसारकारणत्वमुक्तम्; तत् युक्तम्। कः पुनः अयं संसारो नाम सुखदुःखसंभोगः संसारः। पुरुषस्य च सुखदुःखानां संभोक्तृत्वं संसारित्वमिति॥ यत् पुरुषस्य सुखदुःखानां भोक्तृत्वं संसारित्वम् इति उक्तं तस्य तत् किं निमित्तमिति उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.21 Karya-karana-kartrtve, with regard to the source of body and
-organs: Karya is the body, and karana are the thirteen \[Five sense
-organs, five motor organs, mind, intellect and ego.\] organs existing in
-it. Here, by the word karya are understood the aforesaid elements that
-produce the body as also the objects which are modifications born of
-Nature. And since the alities-which are born of Nature and manifest
-themselves as happiness, sorrow and delusion-are dependent on the
-organs, (therefore) they are implied by the word karana, organs. The
-kartrtvam, (lit) agentship, with regard to these body and organs
-consists in being the source of the body and organs. With regard to this
-source of the body and organs, prakrtih, Nature; ucyate, is said to be;
-the hetuh, cause, in the sense of being the originator. Thus, by virtue
-of being the source of body and organs, Nature is the cause of mundane
-existence. Even if the reading be karya-karana-kartrtva, karya (effect,
-modification) will mean anything that is the transformation of
-something; and karana (cause) will be that which becomes transformed. So
-the meaning of the compund will be: 'with regard to the source of the
-effect and the cause'. Or, karya means the sixteen \[The eleven organs
-(five sensory, five motor, and mind) and the five objects (sound
-etc.).\] modificaitons, and karana means the seven \[Mahat, egoism, and
-the five subtle elements.\] transformations of Nature. They themselves
-are called effect and cuase. So far as the agentship with regard to
-these is concerned Nature is said to be the cause, because of the same
-reason of being their originator. As to how the soul can be the cause of
-mundane existence is being stated: Purusah, the soul, the empirical
-being, the knower of the field-all these are synonymous; is the hetuh,
-cause; bhoktrtve, so far as enjoyership, the fact of being the
-perceiver; sukha-duhkhanam, of happiness and sorrow-which are objects of
-experience, is concerned. How, again, is it asserted with respect to
-Nature and soul that, they are the causes of mundane existence by virtue
-of this fact of their (respectively) being the source of body and
-organs, and the perceiver of happiness and sorrow; As to this the answer
-is being stated: How can there be any mundane existence if there be no
-modification of Nature in the form of body and organs, happiness and
-sorrow, and cause and effect, and there be no soul, the conscious being,
-to experience them; On the other hand, there can be mundane existence
-when there is a contact, in the form of ignorance, between
-Nature-modified in the form of body and organs, and cause and effect as
-an object of experience and the soul opposed to it as the experiencer.
-Therefore it was reasonable to have said that, Nature and soul become
-the cause of mundane existence by (respectively) becoming the
-originators of the body and organs, and the perceiver of happiness and
-sorrow. What again is this that is called worldly existence; Worldly
-existence consists in the experience of happiness and sorrow; and the
-state of mundane existence of the soul consists in its being the
-experiencer of happiness and sorrow. It has been asserted that the state
-of mundane existence of the soul consists in its being the experiencer
-of happiness and sorrow. How does it come about; This is being answered:
+So far as the agentship with regard to these is concerned Nature is said to be the cause, because of the same reason of being their originator. As to how the soul can be the cause of mundane existence is being stated: Purusah, the soul, the empirical being, the knower of the field-all these are synonymous; is the hetuh, cause; bhoktrtve, so far as enjoyership, the fact of being the perceiver; sukha-duhkhanam, of happiness and sorrow-which are objects of experience, is concerned.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.21॥ प्रकृतिसे उत्पन्न हुए वे विकार और गुण कौनसे हैं --, कार्य
-शरीरको कहते हैं और उसमें स्थित ( मन; बुद्धि; अहंकार तथा दश इन्द्रियाँ --
-ये ) तेरह कारण हैं। इनके कर्त्तापनमें ( हेतु प्रकृति है )। शरीरको
-उत्पन्न करनेवाले पाँच भूत और शब्द आदि पाँच विषय ये पहले कहे हुए
-प्रकृतिजन्य दश विकार तो यहाँ कार्यके ग्रहणसे ग्रहण किये जाते हैं और
-सुखदुःख; मोह आदिके रूपमें परिणत हुए प्रकृतिजन्य समस्त गुण बुद्धि आदि
-कारणोंके आश्रित होनेके कारण करणोंके ग्रहणसे ग्रहण किये जाते हैं। उन
-कार्य और करणोंका जो कर्तापन अर्थात् उनको उत्पन्न करनेका भाव है उसका नाम
-कार्यकरण कर्तृत्व है; उन कार्यकरणोंके कर्तृत्वमें आरम्भ करनेवाली होनेसे
-प्रकृति कारण कही जाती है। इस प्रकार कार्यकरणोंको उत्पन्न करनेवाली होनेसे
-प्रकृति संसारकी कारण है। कार्यकारणकर्तृत्वे ऐसा पाठ माननेसे भी यही अर्थ
-होगा कि जो जिसका परिणाम है; वह उसका कार्य अर्थात् विकार है; और कारण
-विकारी -- विकृत होनेवाला -- है। उन विकारी और विकाररूप कारण और कार्योंके
-उत्पन्न करनेमें ( प्रकृति हेतु है )। अथवा सोलह विकार तो कार्य और सात
-प्रकृति विकृति कारण हैं; इस प्रकार ये ( तेईस तत्त्व ) ही कार्यकारणके
-नामसे कहे जाते हैं। इनके कर्तापनमें प्रारम्भकत्वसे ही प्रकृति हेतु कही
-जाती है। पुरुष भी जिस प्रकार संसारका कारण होता है; सो कहा जाता है --
-पुरुष अर्थात् जीव; क्षेत्रज्ञ; भोक्ता इत्यादि जिसके पर्याय शब्द है; वह
-सुखदुःख आदि भोगोंके भोक्तापनमें,अर्थात् उनका उपभोग करनेमें हेतु कहा जाता
-है। पू₀ -- परंतु इस कार्यकरणके कर्तापनसे और सुख दुःखके भोक्तापनसे
-प्रकृति और पुरुष दोनोंको संसारका कारण कैसे बतलाया जाता है उ₀ -- कार्यकरण
-और सुखदुःखादिरूप हेतु और फलके आकारमें प्रकृतिका परिणाम न होनेपर तथा चेतन
-पुरुषमें उन सबका भोक्तापन न होनेसे संसार कैसे सिद्ध होगा। जब कार्यकरणरूप
-हेतु और फलके आकारमें परिणत हुई भोग्यरूपा प्रकृतिके साथ उससे विपरीत
-धर्मवाले पुरुषका; भोक्ता भावसे अविद्यारूप संयोग होगा; तभी संसार ( प्रतीत
-) होगा। इसलिये प्रकृतिके कार्यकरणविषयक कर्तापन और पुरुषके सुख दुःखविषयक
-भोक्तापनको लेकर जो उन दोनोंका संसारकारणत्व प्रतिपादन किया गया; वह उचित
-ही है। पू₀ -- तो यह संसारनामक वस्तु क्या है उ₀ -- सुख दुःखोंका भोग ही
-संसार है और पुरुषमें जो सुखदुःखोंका भोक्तृत्व है; यही उसका संसारित्व है।
+उन विकारी और विकाररूप कारण और कार्योंके उत्पन्न करनेमें ( प्रकृति हेतु है )। अथवा सोलह विकार तो कार्य और सात प्रकृति विकृति कारण हैं; इस प्रकार ये ( तेईस तत्त्व ) ही कार्यकारणके नामसे कहे जाते हैं। इनके कर्तापनमें प्रारम्भकत्वसे ही प्रकृति हेतु कही जाती है। पुरुष भी जिस प्रकार संसारका कारण होता है; सो कहा जाता है -- पुरुष अर्थात् जीव; क्षेत्रज्ञ; भोक्ता इत्यादि जिसके पर्याय शब्द है; वह सुखदुःख आदि भोगोंके भोक्तापनमें,अर्थात् उनका उपभोग करनेमें हेतु कहा जाता है। पू₀ -- परंतु इस कार्यकरणके कर्तापनसे और सुख दुःखके भोक्तापनसे प्रकृति और पुरुष दोनोंको संसारका कारण कैसे बतलाया जाता है उ₀ -- कार्यकरण और सुखदुःखादिरूप हेतु और फलके आकारमें प्रकृतिका परिणाम न होनेपर तथा चेतन पुरुषमें उन सबका भोक्तापन न होनेसे संसार कैसे सिद्ध होगा। जब कार्यकरणरूप हेतु और फलके आकारमें परिणत हुई भोग्यरूपा प्रकृतिके साथ उससे विपरीत धर्मवाले पुरुषका; भोक्ता भावसे अविद्यारूप संयोग होगा; तभी संसार ( प्रतीत ) होगा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.20॥ विकाराणां गुणानां प्रकृतेश्च स्वरूपमाकाङ्क्षाद्वारा
-निर्णेतुमुत्तरश्लोकपूर्वार्धं पातयति -- **के** **पुनरिति।**
-पुरुषस्यानादित्वकृतं बन्धहेतुत्वमाह -- **पुरुष इति।** पूर्वार्धं
-व्याचष्टे -- **कार्यमित्यादिना।** ज्ञानेन्द्रियपञ्चकं कर्मेन्द्रियपञ्चकं
-मनो बुद्धिरहंकारश्चेति त्रयोदश करणानि। तथापि भूतानां विषयाणां च
-ग्रहणात्कथं तेषां प्रकृतिकार्यतेत्याशङ्क्याह -- **देहेति।** तथापि
-गुणानामिहाग्रहणान्न प्रकृतिकार्यत्वं तत्राह -- **गुणाश्चेति।**
-उक्तरीत्या निष्पन्नमर्थमाह -- **एवमिति।** पाठान्तरमनूद्य
-व्याख्यापूर्वकमर्थाभेदमाह -- **कार्येत्यादिना।** व्याख्यान्तरमाह --
-**अथवेति।** एकादशेन्द्रियाणि पञ्च विषया इति षोडशसंख्याकविकारोऽत्र
-कार्यशब्दार्थः; महानहंकारो भूततन्मात्राणीति प्रकृतिविकृतयः सप्त कारणं;
-तेषामारम्भकत्वेन कर्तृत्वेन हेतुराश्रयो मूलप्रकृतिरित्यर्थः।
-उत्तरार्धस्य तात्पर्यमाह -- **पुरुषश्चेति।** तस्य परमात्मत्वं
-व्यवच्छिनत्ति -- **जीव इति।** तस्य प्राणधारणनिमित्तस्य तदर्थं चेतनत्वमाह
--- **क्षेत्रज्ञ इति।** तस्यानौपाधिकत्वं वारयति -- **भोक्तेति।**
-तयोः,संसारकारणत्वमुपपादयितुं शङ्कते -- **कथमिति।** अन्वयव्यतिरेकाभ्यां
-तयोस्तथात्वमित्याह -- **अत्रेति।** तत्र व्यतिरेकं दर्शयति --
-**कार्येति।** नहि नित्यमुक्तस्यात्मनः स्वतः संसारोऽस्तीत्यर्थः।
-इदानीमन्वयमाह -- **यदेति।** अन्वयादिफलमुपसंहरति -- **अत इति।**
-आत्मनोऽविक्रियस्य संसरणं नोचितमित्याक्षिपति -- **कः पुनरिति।**
-सुखदुःखान्यतरसाक्षात्कारो भोगः स चाविक्रियस्यैव द्रष्टुः
-संसारस्तथाविधभोक्तृत्वमस्य संसारित्वमित्युत्तरमाह -- **सुखेति।**
-श्लोकव्याख्यासमाप्तावितिशब्दः।
+तस्य प्राणधारणनिमित्तस्य तदर्थं चेतनत्वमाह -- **क्षेत्रज्ञ इति।** तस्यानौपाधिकत्वं वारयति -- **भोक्तेति।** तयोः,संसारकारणत्वमुपपादयितुं शङ्कते -- **कथमिति।**
+
+</details>
+
+</details>
+
+  
+अतः यत् प्रकृति-पुरुषयोः कार्य-करण-कर्तृत्वेन सुख-दुःख-भोक्तृत्वेन च संसार-कारणत्वम् उक्तम्; तत् युक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How, again, is it asserted with respect to Nature and soul that, they are the causes of mundane existence by virtue of this fact of their (respectively) being the source of body and organs, and the perceiver of happiness and sorrow; As to this the answer is being stated: How can there be any mundane existence if there be no modification of Nature in the form of body and organs, happiness and sorrow, and cause and effect, and there be no soul, the conscious being, to experience them; On the other hand, there can be mundane existence when there is a contact, in the form of ignorance, between Nature-modified in the form of body and organs, and cause and effect as an object of experience and the soul opposed to it as the experiencer. Therefore it was reasonable to have said that, Nature and soul become the cause of mundane existence by (respectively) becoming the originators of the body and organs, and the perceiver of happiness and sorrow.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अन्वयव्यतिरेकाभ्यां तयोस्तथात्वमित्याह -- **अत्रेति।** तत्र व्यतिरेकं दर्शयति -- **कार्येति।** नहि नित्यमुक्तस्यात्मनः स्वतः संसारोऽस्तीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+कः पुनः अयं संसारो नाम सुख-दुःख-संभोगः संसारः।   
+पुरुषस्य च सुख-दुःखानां संभोक्तृत्वं संसारित्वम् इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What again is this that is called worldly existence; Worldly existence consists in the experience of happiness and sorrow; and the state of mundane existence of the soul consists in its being the experiencer of happiness and sorrow. It has been asserted that the state of mundane existence of the soul consists in its being the experiencer of happiness and sorrow.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये प्रकृतिके कार्यकरणविषयक कर्तापन और पुरुषके सुख दुःखविषयक भोक्तापनको लेकर जो उन दोनोंका संसारकारणत्व प्रतिपादन किया गया; वह उचित ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इदानीमन्वयमाह -- **यदेति।** अन्वयादिफलमुपसंहरति -- **अत इति।** आत्मनोऽविक्रियस्य संसरणं नोचितमित्याक्षिपति -- **कः पुनरिति।**
+
+</details>
+
+</details>
+
+  
+यत् पुरुषस्य सुख-दुःखानां भोक्तृत्वं संसारित्वम् इति उक्तं  
+तस्य तत् किं निमित्तम् इति उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How does it come about; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू₀ -- तो यह संसारनामक वस्तु क्या है उ₀ -- सुख दुःखोंका भोग ही संसार है और पुरुषमें जो सुखदुःखोंका भोक्तृत्व है; यही उसका संसारित्व है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सुखदुःखान्यतरसाक्षात्कारो भोगः स चाविक्रियस्यैव द्रष्टुः संसारस्तथाविधभोक्तृत्वमस्य संसारित्वमित्युत्तरमाह -- **सुखेति।** श्लोकव्याख्यासमाप्तावितिशब्दः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -370,5 +448,4 @@ Purusha,'when seated in Prakṛiti, experiences the qualities born of Prakṛiti
 भोक्तृत्वं तु सुख-दुःख-संवेदनम् ।  
 तस्य प्रकृत्य्-अवच्छिन्न-चेतन-धर्मत्वादित्यर्थः ।  
 पुरुषस्य निर्विकारत्वेन सद्धोधानन्द-रूपत्वात् तस्य सुख-दुःख-भोक्तृत्वं किं-निमित्तम् इति तत्राह—
-</details>
 </details>

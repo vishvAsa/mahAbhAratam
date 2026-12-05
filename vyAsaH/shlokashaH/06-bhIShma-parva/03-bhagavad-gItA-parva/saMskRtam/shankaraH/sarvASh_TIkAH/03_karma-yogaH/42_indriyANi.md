@@ -6,73 +6,90 @@ title = "42 इन्द्रियाणि"
 
 ॥3.42॥ **इन्द्रियाणि** श्रोत्रादीनि पञ्च देहं स्थूलं बाह्यं परिच्छिन्नं च अपेक्ष्य  
 सौक्ष्म्यान्तरत्व-व्यापित्वाद्य्-अपेक्षया **  
-पराणि** प्रकृष्टानि **आहुः** पण्डिताः।  
-तथा **इन्द्रियेभ्यः परं मनः** संकल्प-विकल्पात्मकम्।  
-तथा **मनसः** तु **परा बुद्धिः** निश्चयात्मिका।  
-तथा **यः** सर्व-दृश्येभ्यः बुद्ध्य्-अन्तेभ्यः  
-आभ्यन्तरः यं देहिनम् इन्द्रियादिभिः आश्रयैः युक्तः कामः ज्ञानावरण-द्वारेण मोहयति इत्य्-उक्तम्।  
-**बुद्धेः परतस् तु सः** **सः बुद्धेः** द्रष्टा परमात्मा॥  
-ततः किम्
-</details>
+पराणि** प्रकृष्टानि **आहुः** पण्डिताः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.42॥ **इन्द्रियाणि** श्रोत्रादीनि पञ्च देहं स्थूलं बाह्यं परिच्छिन्नं च अपेक्ष्य सौक्ष्म्यान्तरत्वव्यापित्वाद्यपेक्षया **पराणि** प्रकृष्टानि **आहुः** पण्डिताः। तथा **इन्द्रियेभ्यः परं मनः** संकल्पविकल्पात्मकम्। तथा **मनसः** तु **परा बुद्धिः** निश्चयात्मिका। तथा **यः** सर्वदृश्येभ्यः बुद्ध्यन्तेभ्यः आभ्यन्तरः यं देहिनम् इन्द्रियादिभिः आश्रयैः युक्तः कामः ज्ञानावरणद्वारेण मोहयति इत्युक्तम्। **बुद्धेः परतस्तु सः** **सः बुद्धेः** द्रष्टा परमात्मा॥ ततः किम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.42 The learned ones ahuh, say; that indriyani, the five \[Five
-sense-organs: of vision, hearning, taste, smell and touch; five
-motor-organs: hands, feet, speech, and for excretion and
-generation-these latter five are also understood in the present
-context.\] organs-ear etc., are parani, superior, to the external, gross
-and limited body, from the point of view of subtlety, inner position,
-pervasiveness, etc. So also, manah, the mind, having the nature of
-thinking and doubting; \[Sankalpa: will, volition, intention, thought,
-reflection, imangination, etc. vikalpa:doubt, uncertainly, indecision,
-suspicion, error, etc.-V.S.A.\] is param, superior; indriyhyah, to the
-organs. Similarly, buddhih, the intellect, having the nature of
-determination; is para, superior; manasah, to the mind. And yah, the one
-who is innermost as compared with all the objects of perception ending
-with the intellect, and with regard to which Dweller in the body it has
-been said that desire, in association with its 'abodes' counting from
-the organs, deludes It by shrouding Knowledge; sah, that one; is tu,
-however; paratah, superior; buddheh, to the intellect- He, the supreme
-Self, is the witness of the intellect. \[The portion, 'with regard to
-which Dweller৷৷.the supreme Self,' is translated from Ast. Which has the
-same reading here as the A.A. The G1. Pr. Makes the "abode'' counting
-from the organs' an adjective of 'the Dweller in the body', and omits
-the portion, 'is tu, however৷৷.buddheh, to the intellect'.-Tr.\]
+3.42 The learned ones ahuh, say; that indriyani, the five \[Five sense-organs: of vision, hearning, taste, smell and touch; five motor-organs: hands, feet, speech, and for excretion and generation-these latter five are also understood in the present context.\] organs-ear etc., are parani, superior, to the external, gross and limited body, from the point of view of subtlety, inner position, pervasiveness, etc. So also, manah, the mind, having the nature of thinking and doubting; \[Sankalpa: will, volition, intention, thought, reflection, imangination, etc. vikalpa:doubt, uncertainly, indecision, suspicion, error, etc.-V.S.A.\] is param, superior; indriyhyah, to the organs.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.42॥ पहले इन्द्रियोंको वशमें करके कामरूप शत्रुका त्याग कर ऐसा कहा सो
-किसका आश्रय लेकर इसका त्याग करना चाहिये यह बतलाते हैं पण्डितजन बाह्य
-परिच्छिन्न और स्थूल देहकी अपेक्षा सूक्ष्म अन्तरस्थ और व्यापक आदि गुणोंसे
-युक्त होनेके कारण श्रोत्रादि पञ्च ज्ञानेन्द्रियोंको पर अर्थात् श्रेष्ठ
-कहते हैं। तथा इन्द्रियोंकी अपेक्षा संकल्पविकल्पात्मक मनको श्रेष्ठ कहते
-हैं और मनकी अपेक्षा निश्चयात्मिका बुद्धिको श्रेष्ठ बताते हैं। एवं जो
-बुद्धिपर्यन्त समस्त दृश्य पदार्थोंके अन्तरव्यापी है जिसके विषयमें कहा है
-कि उस आत्माको इन्द्रियादि आश्रयोंसे युक्त काम ज्ञानावरणद्वारा मोहित किया
-करता है वह बुद्धिका ( भी ) द्रष्टा परमात्मा ( सबसे श्रेष्ठ ) है।
+॥3.42॥ पहले इन्द्रियोंको वशमें करके कामरूप शत्रुका त्याग कर ऐसा कहा सो किसका आश्रय लेकर इसका त्याग करना चाहिये यह बतलाते हैं पण्डितजन बाह्य परिच्छिन्न और स्थूल देहकी अपेक्षा सूक्ष्म अन्तरस्थ और व्यापक आदि गुणोंसे युक्त होनेके कारण श्रोत्रादि पञ्च ज्ञानेन्द्रियोंको पर अर्थात् श्रेष्ठ कहते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.42॥ पूर्वोक्तम् अनूद्य कामत्यागस्य दुष्करत्वं मन्वानो
-रसोऽप्यस्येत्यत्रोक्तमेव स्पष्टीकर्तुं प्रश्न-पूर्वकं श्लोकान्तरम् अवतारयति
-**इन्द्रियाणीत्यादिना।** पञ्चेति ज्ञानेन्द्रियवत् कर्मेन्द्रियाण्यपि
-वागादीनि गृह्यन्ते।  
-किम् अपेक्षया तेषां परत्वं तत्राह **देहम् इति।** तथापि
-केन प्रकारेण परत्वं तद् आह **सौक्ष्म्येति।** आदिशब्देन कारणत्वादि गृह्यते।
-इन्द्रियापेक्षया सूक्ष्मत्वादिना मनसः स्वरूपोक्तिपूर्वकं परत्वं कथयति
-**तथेति।** मनसि दर्शितं न्यायं बुद्धाव् अतिदिशति **तथा मनसस्त्व् इति।** यो
-बुद्धेर् इत्यादि व्याचष्टे **तथेत्यादिना।**
-आत्मनो यथोक्त-विशेषणस्याप्रकृतत्वमाशङ्क्याह **यं देहिनम् इति।**
+॥3.42॥ पूर्वोक्तम् अनूद्य कामत्यागस्य दुष्करत्वं मन्वानो रसोऽप्यस्येत्यत्रोक्तमेव स्पष्टीकर्तुं प्रश्न-पूर्वकं श्लोकान्तरम् अवतारयति **इन्द्रियाणीत्यादिना।**
+
+</details>
+
+</details>
+
+  
+तथा **इन्द्रियेभ्यः परं मनः** संकल्प-विकल्पात्मकम्।   
+तथा **मनसः** तु **परा बुद्धिः** निश्चयात्मिका।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly, buddhih, the intellect, having the nature of determination; is para, superior; manasah, to the mind.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा इन्द्रियोंकी अपेक्षा संकल्पविकल्पात्मक मनको श्रेष्ठ कहते हैं और मनकी अपेक्षा निश्चयात्मिका बुद्धिको श्रेष्ठ बताते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पञ्चेति ज्ञानेन्द्रियवत् कर्मेन्द्रियाण्यपि वागादीनि गृह्यन्ते। किम् अपेक्षया तेषां परत्वं तत्राह **देहम् इति।** तथापि केन प्रकारेण परत्वं तद् आह **सौक्ष्म्येति।**
+
+</details>
+
+</details>
+
+  
+तथा **यः** सर्व-दृश्येभ्यः बुद्ध्य्-अन्तेभ्यः  
+आभ्यन्तरः यं देहिनम् इन्द्रियादिभिः आश्रयैः युक्तः कामः ज्ञानावरण-द्वारेण मोहयति इत्य्-उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आदिशब्देन कारणत्वादि गृह्यते। इन्द्रियापेक्षया सूक्ष्मत्वादिना मनसः स्वरूपोक्तिपूर्वकं परत्वं कथयति **तथेति।** मनसि दर्शितं न्यायं बुद्धाव् अतिदिशति **तथा मनसस्त्व् इति।** यो बुद्धेर् इत्यादि व्याचष्टे **तथेत्यादिना।** आत्मनो यथोक्त-विशेषणस्याप्रकृतत्वमाशङ्क्याह **यं देहिनम् इति।**
+
+</details>
+
+</details>
+
+  
+**बुद्धेः परतस् तु सः** **सः बुद्धेः** द्रष्टा परमात्मा॥   
+ततः किम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And yah, the one who is innermost as compared with all the objects of perception ending with the intellect, and with regard to which Dweller in the body it has been said that desire, in association with its 'abodes' counting from the organs, deludes It by shrouding Knowledge; sah, that one; is tu, however; paratah, superior; buddheh, to the intellect- He, the supreme Self, is the witness of the intellect. \[The portion, 'with regard to which Dweller৷৷.the supreme Self,' is translated from Ast. Which has the same reading here as the A.A. The G1. Pr. Makes the "abode'' counting from the organs' an adjective of 'the Dweller in the body', and omits the portion, 'is tu, however৷৷.buddheh, to the intellect'.-Tr.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+एवं जो बुद्धिपर्यन्त समस्त दृश्य पदार्थोंके अन्तरव्यापी है जिसके विषयमें कहा है कि उस आत्माको इन्द्रियादि आश्रयोंसे युक्त काम ज्ञानावरणद्वारा मोहित किया करता है वह बुद्धिका ( भी ) द्रष्टा परमात्मा ( सबसे श्रेष्ठ ) है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -332,5 +349,4 @@ They say that the senses are superior; superior to the senses is mind; superior 
 
 इन्द्रियाणीति । स्वग्राह्यदेहादिविषयेभ्यः चक्षुरादीनीन्द्रियाणि पराण्याहुः; पण्डिता इति शेषः । तद्ग्राहकत्वेन सूक्ष्मत्वात् तथेन्द्रियेभ्यः संकल्पविकल्पात्मकं मनः परमुत्कृष्टं मम चक्षुः पट्वित्यादिना चक्षुरादीन्द्रियग्राहकत्वेन तत्प्रवर्तकत्वेन च सूक्ष्मत्वात् । तथा मनसस्तु निश्चयात्मिका बुद्धिः परा; मनोगतसंकल्पादिवृत्तेः निश्चयपूर्वकत्वेन तच्चालकत्वेन तद्विलक्षणत्वेन च सुसूक्ष्मत्वात् । यः पुनः विषयजाततद्ग्राहकेन्द्रियतद्ग्राहकमनस्तद्ग्राहकबुद्धितद्वृत्तीनां भावाभावप्रकाशकत्वेन सर्वान्तरो भवति, स एव खलु ‘एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम्’ इति देहिशब्दार्थत्वेन प्रसिद्धः प्रत्यगात्मैव परामृश्यत इत्यर्थः ।  
 इन्द्रियादिनिग्रहपूर्वकं निष्कामकर्मानुष्ठानचित्तशुद्धिप्राप्यसर्वकर्मसंन्यासलक्षणप्रत्यगभिन्नब्रह्मज्ञानात् समूलं कामोन्मूलन‌ं भवतीत्युपसंहरति—
-</details>
 </details>

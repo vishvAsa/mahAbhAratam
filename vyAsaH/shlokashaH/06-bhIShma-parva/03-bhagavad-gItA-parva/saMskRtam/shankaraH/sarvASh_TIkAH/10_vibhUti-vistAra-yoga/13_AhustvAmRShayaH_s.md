@@ -6,43 +6,29 @@ title = "13 आहुस्त्वामृषयः सर्वे"
 
 ॥10.13॥ --,**आहुः** कथयन्ति **त्वाम् ऋषयः** वसिष्ठादयः **सर्वे देवर्षिः नारदः तथा।  
 असितः देवलो**ऽपि एवम् एवाह; **व्यास**श्च; **स्वयं चैव** त्वं च **ब्रवीषि मे**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.13॥ --,**आहुः** कथयन्ति **त्वाम् ऋषयः** वसिष्ठादयः **सर्वे देवर्षिः नारदः तथा। असितः देवलो**ऽपि एवमेवाह; **व्यास**श्च; **स्वयं चैव** त्वं च **ब्रवीषि मे**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.13 Bhavan, You; are the param brahma, supreme Brahman, the supreme
-Self; the param dhama, supreme Light; the paramam pavitram, supreme
-Sanctifier. Sarve, all; rsayah, the sages-Vasistha and others; tatha, as
-also; the devarisih, divine sage; naradah, Narada; Asita and Devala
-ahuh, call; tvam, You; thus: Sasvatam, the eternal; divyam, divine;
-purusam, Person; adi-devam, the Primal God, the God who preceded all the
-gods; ajam, the birthless; vibhum, the Omnipresent-capable of assuming
-diverse forms. And even Vyasa also speaks in this very way. Ca, and;
-svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
+10.13 Bhavan, You; are the param brahma, supreme Brahman, the supreme Self; the param dhama, supreme Light; the paramam pavitram, supreme Sanctifier. Sarve, all; rsayah, the sages-Vasistha and others; tatha, as also; the devarisih, divine sage; naradah, Narada; Asita and Devala ahuh, call; tvam, You; thus: Sasvatam, the eternal; divyam, divine; purusam, Person; adi-devam, the Primal God, the God who preceded all the gods; ajam, the birthless; vibhum, the Omnipresent-capable of assuming diverse forms. And even Vyasa also speaks in this very way. Ca, and; svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.13॥ ऐसे --, आपका वसिष्ठादि सब महर्षिगण वर्णन करते हैं तथा असित;
-देवल; व्यास और देवर्षि नारद भी इसी प्रकार कहते हैं एवं स्वयं आप भी मुझसे
-ऐसा ही कह रहे हैं।
+॥10.13॥ ऐसे --, आपका वसिष्ठादि सब महर्षिगण वर्णन करते हैं तथा असित; देवल; व्यास और देवर्षि नारद भी इसी प्रकार कहते हैं एवं स्वयं आप भी मुझसे ऐसा ही कह रहे हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.13॥ उक्त-विशेषणं त्वामृषयः सर्वे यस्माद् आहुस्तस्मात् तद् वचनात्तवोक्तं
-ब्रह्मत्वं युक्तम् इत्याह -- **ईदृशम् इति।** ऋषि-ग्रहणेन गृहीतानाम् अपि
-नारदादीनां विशिष्टत्वात् पृथग्-ग्रहणम्।  
-असितो देवलस्य पिता।  
-किमन्यैस्त्वं
-स्वयमेवात्मानम् उक्त-रूपं मह्यमुक्तवानित्याह -- **स्वयं चेति।**
+॥10.13॥ उक्त-विशेषणं त्वामृषयः सर्वे यस्माद् आहुस्तस्मात् तद् वचनात्तवोक्तं ब्रह्मत्वं युक्तम् इत्याह -- **ईदृशम् इति।** ऋषि-ग्रहणेन गृहीतानाम् अपि नारदादीनां विशिष्टत्वात् पृथग्-ग्रहणम्। असितो देवलस्य पिता। किमन्यैस्त्वं स्वयमेवात्मानम् उक्त-रूपं मह्यमुक्तवानित्याह -- **स्वयं चेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -109,5 +95,4 @@ svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
 तस्मात् परं ब्रह्मेत्यादि मद्-उक्तं युक्तम् इत्यर्थः ।  
 ऋषयः सर्व इति गृहीतानां नारदादीनां पृथग्-ग्रहणं विशिष्टत्वाद् उपपद्यत इत्य् अर्थः ।  
 ऋषिभिस् त्वया चोक्तत्वात् त्वद्-विभूतावसंभावना निवृत्तेत्याह—
-</details>
 </details>

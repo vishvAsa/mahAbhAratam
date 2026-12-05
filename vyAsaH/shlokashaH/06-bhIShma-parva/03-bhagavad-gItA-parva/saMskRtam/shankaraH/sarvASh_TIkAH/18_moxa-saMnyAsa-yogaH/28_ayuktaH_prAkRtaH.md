@@ -8,49 +8,30 @@ title = "28 अयुक्तः प्राकृतः"
 अलसः** अप्रवृत्तिशीलः कर्तव्येष्व् अपि; **विषादी** विषादवान् सर्वदा अवसन्नस्वभावः; **  
 दीर्घ-सूत्री** च कर्तव्यानां दीर्घ-प्रसारणः; सर्वदा मन्दस्वभावः;  
 यत् अद्य श्वो वा कर्तव्यं तत् मासेनापि न करोति; यश् च एवं-भूतः; सः **कर्ता तामसः उच्यते**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.28॥ --,**अयुक्तः** न युक्तः असमाहितः; **प्राकृतः** अत्यन्तासंस्कृतबुद्धिः बालसमः; **स्तब्धः** दण्डवत् न नमति कस्मैचित्; **शठः** मायावी शक्तिगूहनकारी; **नैष्कृतिकः** परविभेदनपरः; **अलसः** अप्रवृत्तिशीलः कर्तव्येष्वपि; **विषादी** विषादवान् सर्वदा अवसन्नस्वभावः; **दीर्घसूत्री** च कर्तव्यानां दीर्घप्रसारणः; सर्वदा मन्दस्वभावः; यत् अद्य श्वो वा कर्तव्यं तत् मासेनापि न करोति; यश्च एवंभूतः; सः **कर्ता तामसः उच्यते**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.28 The agent who is ayuktah, unsteady; prakrtah, naive, of very
-unrefined intelligence, like a child; stabdhah, unbending like a
-staff-he does not bend down to anyone; sathah, deceitful, cunning,
-hiding his own powers; naiskrtikah, wicked, given to destroying the
-livelihood of others; alasah, lazy, not inclined even to his own duties;
-visadi, morose, ever in a mood of dejection; and dirghasutri,
-procrastinating, postponing duties for long, \[Ast. adds here, 'sarvada
-mandasvabhavah, always slow by nature'.-Tr.\] not accomplishing even in
-a month what is to be done today or tomorrow;-one who is such, he
-ucyate, is said to be; tamasah, possessed of tamas.
+18.28 The agent who is ayuktah, unsteady; prakrtah, naive, of very unrefined intelligence, like a child; stabdhah, unbending like a staff-he does not bend down to anyone; sathah, deceitful, cunning, hiding his own powers; naiskrtikah, wicked, given to destroying the livelihood of others; alasah, lazy, not inclined even to his own duties; visadi, morose, ever in a mood of dejection; and dirghasutri, procrastinating, postponing duties for long, \[Ast. adds here, 'sarvada mandasvabhavah, always slow by nature'.-Tr.\] not accomplishing even in a month what is to be done today or tomorrow;-one who is such, he ucyate, is said to be; tamasah, possessed of tamas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.28॥ जो कर्ता अयुक्त है -- जिसका चित्त समाहित नहीं है; जो बालकके
-समान प्राकृत -- अत्यन्त संस्कारहीन बुद्धिवाला है; जो स्तब्ध है -- दण्डकी
-भाँति किसीके सामने नहीं झुकता; जो शठ अर्थात् अपनी सामर्थ्यको गुप्त
-रखनेवाला कपटी है; जो नैष्कृतिक -- दूसरोंकी वृत्तिका छेदन करनेमें तत्पर
-और आलसी है -- जिसका कर्तव्यकार्यमें भी प्रवृत्त होनेका स्वभाव नहीं है;
-जो विषादी -- सदा शोकयुक्त स्वभाववाला और दीर्घसूत्री है -- कर्तव्यमें
-बहुत विलम्ब करनेवाला है अर्थात् आज या कल कर लेनेयोग्य कार्यको महीनेभरमें
-भी समाप्त नहीं कर पाता; जो ऐसा कर्ता है वह तामस कहा जाता है।
+॥18.28॥ जो कर्ता अयुक्त है -- जिसका चित्त समाहित नहीं है; जो बालकके समान प्राकृत -- अत्यन्त संस्कारहीन बुद्धिवाला है; जो स्तब्ध है -- दण्डकी भाँति किसीके सामने नहीं झुकता; जो शठ अर्थात् अपनी सामर्थ्यको गुप्त रखनेवाला कपटी है; जो नैष्कृतिक -- दूसरोंकी वृत्तिका छेदन करनेमें तत्पर और आलसी है -- जिसका कर्तव्यकार्यमें भी प्रवृत्त होनेका स्वभाव नहीं है; जो विषादी -- सदा शोकयुक्त स्वभाववाला और दीर्घसूत्री है -- कर्तव्यमें बहुत विलम्ब करनेवाला है अर्थात् आज या कल कर लेनेयोग्य कार्यको महीनेभरमें भी समाप्त नहीं कर पाता; जो ऐसा कर्ता है वह तामस कहा जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.28॥ दीर्घं सूत्रयितुं शीलम् अस्येति व्युत्पत्तिं गृहीत्वा
-विवक्षितम् अर्थम् आह -- **कर्तव्यानाम् इति।** एवं क्रियमाणे सत्य् अनिष्टम् इदं
-कथंचिद् आपद्येत यदा पुनर् एवं क्रियते  
-तदा त्वनिष्टम् एव संभावनोपनीतम् इति
-चिन्तापरं-परायां मन्थर-प्रवृत्तिर् इत्यर्थः।  
-तद् एव स्पष्टयति -- **यद् अद्येति।**
+॥18.28॥ दीर्घं सूत्रयितुं शीलम् अस्येति व्युत्पत्तिं गृहीत्वा विवक्षितम् अर्थम् आह -- **कर्तव्यानाम् इति।** एवं क्रियमाणे सत्य् अनिष्टम् इदं कथंचिद् आपद्येत यदा पुनर् एवं क्रियते  
+तदा त्वनिष्टम् एव संभावनोपनीतम् इति चिन्तापरं-परायां मन्थर-प्रवृत्तिर् इत्यर्थः। तद् एव स्पष्टयति -- **यद् अद्येति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -167,5 +148,4 @@ Unsteady, vulgar, unbending, deceptive, wicked, indolent, desponding, and procra
 त्रै-विध्यम् उक्तम् इति ज्ञातव्यम् इति भावः ।  
 ज्ञान-कर्म-कर्तॄणां त्रैविध्यम् उक्त्वा  
 ऽथ बुद्धि-धृत्योस् त्रैविध्यं प्रतिपादयितुं भूमिकां करोति—
-</details>
 </details>

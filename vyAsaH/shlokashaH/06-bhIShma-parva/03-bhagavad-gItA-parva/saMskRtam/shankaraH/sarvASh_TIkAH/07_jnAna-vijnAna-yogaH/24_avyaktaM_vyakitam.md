@@ -4,50 +4,56 @@ title = "24 अव्यक्तं व्यक्तिमापन्नम�
 
 <details><summary>शङ्करः</summary>
 
-॥7.24॥ **अव्यक्तम्** अप्रकाशं **व्यक्तिम् आपन्नं** प्रकाशं गतम् इदानीं **मन्यन्ते मां** नित्य-प्रसिद्धम् ईश्वरम् अपि सन्तम् **अबुद्धयः** अविवेकिनः **परं** **भावं** परमात्मस्वरूपम् **अजानन्तः** अविवेकिनः **मम अव्ययं** व्यय-रहितम् **अनुत्तमं** निरतिशयं मदीयं भावम् अजानन्तः मन्यन्ते इत्य् अर्थः॥  
-तद् अज्ञानं किंनिमित्तमित्युच्यते
-</details>
+॥7.24॥ **अव्यक्तम्** अप्रकाशं **व्यक्तिम् आपन्नं** प्रकाशं गतम् इदानीं **मन्यन्ते मां** नित्य-प्रसिद्धम् ईश्वरम् अपि सन्तम् **अबुद्धयः** अविवेकिनः **परं** **भावं** परमात्मस्वरूपम् **अजानन्तः** अविवेकिनः **मम अव्ययं** व्यय-रहितम् **अनुत्तमं** निरतिशयं मदीयं भावम् अजानन्तः मन्यन्ते इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.24॥ **अव्यक्तम्** अप्रकाशं **व्यक्तिम् आपन्नं** प्रकाशं गतम् इदानीं **मन्यन्ते मां** नित्यप्रसिद्धमीश्वरमपि सन्तम् **अबुद्धयः** अविवेकिनः **परं** **भावं** परमात्मस्वरूपम् **अजानन्तः** अविवेकिनः **मम अव्ययं** व्ययरहितम् **अनुत्तमं** निरतिशयं मदीयं भावमजानन्तः मन्यन्ते इत्यर्थः॥ तदज्ञानं किंनिमित्तमित्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.24 Abuddhayah, the unintelligent, the non-discriminating ones;
-ajanantah, unaware; mama, of My; param, supreme; bhavam, state, My
-reality as the supreme Self; which is avyayam, immutable, undecaying;
-and anuttanam, unsurpassable; manyante, think; mam, of Me; as avyaktam,
-the unmanifest, the invisible; apannam, that has become; vyaktim,
-manifest, visible, at present \[At present, after being embodied as an
-Incarnation.\]-though I am the ever well-known God. They think so
-because they are unaware of My reality. This is the idea. What is the
-reason for their ignorance; This is being stated:
+7.24 Abuddhayah, the unintelligent, the non-discriminating ones; ajanantah, unaware; mama, of My; param, supreme; bhavam, state, My reality as the supreme Self; which is avyayam, immutable, undecaying; and anuttanam, unsurpassable; manyante, think; mam, of Me; as avyaktam, the unmanifest, the invisible; apannam, that has become; vyaktim, manifest, visible, at present \[At present, after being embodied as an Incarnation.\]-though I am the ever well-known God. They think so because they are unaware of My reality.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.24॥ वे मुझ परमेश्वरकी ही शरणमें क्यों नहीं आते सो बतलाते हैं मेरे
-अविनाशी निरतिशय परम भावको अर्थात् परमात्मस्वरूपको न जाननेवाले बुद्धिरहित
-विवेकहीन मनुष्य मुझको यद्यपि मैं नित्यप्रसिद्ध सबका ईश्वर हूँ तो भी ऐसा
-समझते हैं कि यह पहले प्रकट नहीं थे अब प्रकट हुए हैं। अभिप्राय यह कि मेरे
-वास्तविक प्रभावको न समझनेके कारण वे ऐसा मानते हैं।
+॥7.24॥ वे मुझ परमेश्वरकी ही शरणमें क्यों नहीं आते सो बतलाते हैं मेरे अविनाशी निरतिशय परम भावको अर्थात् परमात्मस्वरूपको न जाननेवाले बुद्धिरहित विवेकहीन मनुष्य मुझको यद्यपि मैं नित्यप्रसिद्ध सबका ईश्वर हूँ तो भी ऐसा समझते हैं कि यह पहले प्रकट नहीं थे अब प्रकट हुए हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.24॥ भगवद्-भजनस्योत्तम-फलत्वे ऽपि प्राणिनां प्रायेण तन्-निष्ठत्वाभावे
-प्रश्न-पूर्वकं निमित्तं निवेदयति **किंनिमित्तम् इत्यादिना।** अप्रकाशं
-शरीर-ग्रहणात् पूर्वम् इति शेषः।  
-इदानीं लीला-विग्रह-परिग्रहावस्थायामित्यर्थः।
-प्रकाशस्य तर्हि कादाचित्कत्वं भगवति प्राप्तं नेत्य् आह **नित्येति।** कथं
-तर्हि भगवन्तम् आगन्तुक-प्रकाशं मन्यन्ते  
+॥7.24॥ भगवद्-भजनस्योत्तम-फलत्वे ऽपि प्राणिनां प्रायेण तन्-निष्ठत्वाभावे प्रश्न-पूर्वकं निमित्तं निवेदयति **किंनिमित्तम् इत्यादिना।** अप्रकाशं शरीर-ग्रहणात् पूर्वम् इति शेषः। इदानीं लीला-विग्रह-परिग्रहावस्थायामित्यर्थः। प्रकाशस्य तर्हि कादाचित्कत्वं भगवति प्राप्तं नेत्य् आह **नित्येति।** कथं तर्हि भगवन्तम् आगन्तुक-प्रकाशं मन्यन्ते  
 तत्राबुद्धय इत्य् उत्तरम्।
-तद् विवृणोति **परम् इति।** परमनुत्तमम् इति विशेषण-द्वयं
-सोपाधिक-निरुपाधिक-भावार्थम्।
+
+</details>
+
+</details>
+
+  
+तद् अज्ञानं किंनिमित्तमित्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the idea. What is the reason for their ignorance; This is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि मेरे वास्तविक प्रभावको न समझनेके कारण वे ऐसा मानते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् विवृणोति **परम् इति।** परमनुत्तमम् इति विशेषण-द्वयं सोपाधिक-निरुपाधिक-भावार्थम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -312,5 +318,4 @@ The foolish regard Me as the unmanifested coming into manifestation, knowing not
 भक्तबृन्दस्व-पद-प्राप्त्य्-उपाय-भूताप्राकृत-दिव्य-मङ्गल-विग्रहं सकलं भावम् अप्य् अजानन्तः सन्तो ऽविद्या-द्वय तत्-कार्य-जात-पाञ्चभौतिकीं व्यक्तिं मूर्तिं मां मन्यन्ते ।  
 तद् दोषेणैव मामनादृत्य क्षुद्र-देवतौपासनम् एव कुर्वन्तीत्यर्थः ।  
 एवं-भावारूढानां स्वाज्ञाने हेतुमाह—
-</details>
 </details>

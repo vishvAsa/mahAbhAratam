@@ -4,68 +4,65 @@ title = "61 तानि सर्वाणि"
 
 <details><summary>शङ्करः</summary>
 
-॥2.61॥  
+॥2.61॥   
   
 **तानि सर्वाणि संयम्य** संयमनं वशीकरणं कृत्वा **  
 युक्तः** समाहितः सन् **आसीत मत्परः** अहं वासुदेवः सर्व-प्रत्यगात्मा  
-परो यस्य सः मत्परः न अन्यो ऽहं तस्मात् इति आसीत इत्य् अर्थः।  
-एवमासीनस्य यतेः **वशे हि यस्य इन्द्रियाणि** वर्तन्ते  
-अभ्यासबलात् **तस्य प्रज्ञा प्रतिष्ठिता॥  
-अथेदानीं पराभविष्यतः सर्वानर्थ-मूलम् इदमुच्यते  
-  
-**
-</details>
+परो यस्य सः मत्परः न अन्यो ऽहं तस्मात् इति आसीत इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.61॥  
-  
-**तानि सर्वाणि संयम्य** संयमनं वशीकरणं कृत्वा **युक्तः** समाहितः सन् **आसीत मत्परः** अहं वासुदेवः सर्वप्रत्यगात्मा परो यस्य सः मत्परः न अन्योऽहं तस्मात् इति आसीत इत्यर्थः। एवमासीनस्य यतेः **वशे हि यस्य इन्द्रियाणि** वर्तन्ते अभ्यासबलात् **तस्य प्रज्ञा प्रतिष्ठिता॥  
-अथेदानीं पराभविष्यतः सर्वानर्थमूलमिदमुच्यते  
-  
-**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.61 Samyamya, controlling, having subdued; sarvani, all; tani, of them;
-asita, one should remain; yuktah, concentrated; mat-parah, on Me as the
-supreme he to whom I, Vasudeva, the inmost Self of all, am the supreme
-(parah) is mat-parah. The idea is, he should remain (concentrated)
-thinking, 'I am not different from Him.' Hi, for; the prajna, wisdom;
-tasya, of one, of the sannyasin remaining thus concentrated; yasya,
-whose; indriyani, organs; are vase, under control, by dint of practice;
-\[The organs come under control either by constantly thinking of oneself
-as non-different from the Self, or by constantly being mindful of the
-evils that result from objects.\] pratisthita, becomes steadfast. Now,
-then, is being stated this \[This:what is described in the following two
-verses, and is also a matter of common experience.\] root, cause of all
-the evils that beset one who is the verge of being overwhelmed:
+2.61 Samyamya, controlling, having subdued; sarvani, all; tani, of them; asita, one should remain; yuktah, concentrated; mat-parah, on Me as the supreme he to whom I, Vasudeva, the inmost Self of all, am the supreme (parah) is mat-parah.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.61॥ जब कि यह बात है इसलिये  
   
-उन सब इन्द्रियोंको रोककर यानी वशमें करके और युक्त समाहितचित्त हो मेरे
-परायण होकर बैठना चाहिये। अर्थात् सबका अन्तरात्मारूप मैं वासुदेव ही जिसका
-सबसे पर हूँ वह मत्पर है अर्थात् मैं उस परमात्मासे भिन्न नहीं हूँ। इस
-प्रकार मुझसे अपनेको अभिन्न माननेवाला होकर बैठना चाहिये।  
-क्योंकि इस प्रकार बैठनेवाले जिस यतिकी इन्द्रियाँ अभ्यासबलसे ( उसके )
-वशमें है उसकी प्रज्ञा प्रतिष्ठित है।
+उन सब इन्द्रियोंको रोककर यानी वशमें करके और युक्त समाहितचित्त हो मेरे परायण होकर बैठना चाहिये। अर्थात् सबका अन्तरात्मारूप मैं वासुदेव ही जिसका सबसे पर हूँ वह मत्पर है अर्थात् मैं उस परमात्मासे भिन्न नहीं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.61॥ इन्द्रियाणां स्व-वशत्वसंपादनानन्तरं कर्तव्यम् अर्थम् आह **तानीति।**
-एवमासीनस्य किं स्याद् इति तद् आह **वशे हीति।** समाहितस्य विक्षेप-विकलस्य
-कथमासनमित्य् अपेक्षायाम् आह **मत्पर इति।** परापर-भेदशङ्कामपाकृत्यासनम् एव
-स्फोरयति **नान्योऽहमिति।** उत्तरार्धं व्याकरोति **एवम् इति।**
-हि शब्दार्थं स्फुटयति **अभ्यासेति।** परस्माद् आत्मनो नाहमन्यो ऽस्मीति
-प्रागुक्तानुसंधानस्यादरेण नैरन्तर्य-दीर्घ-कालानुष्ठान-सामर्थ्यादित्यर्थः।
-अथवा विषयेषु दोष-दर्शनाभ्यास-सामर्थ्याद् इन्द्रियाणि संयतानीत्यर्थः।
+॥2.61॥ इन्द्रियाणां स्व-वशत्वसंपादनानन्तरं कर्तव्यम् अर्थम् आह **तानीति।** एवमासीनस्य किं स्याद् इति तद् आह **वशे हीति।** समाहितस्य विक्षेप-विकलस्य कथमासनमित्य् अपेक्षायाम् आह **मत्पर इति।** परापर-भेदशङ्कामपाकृत्यासनम् एव स्फोरयति **नान्योऽहमिति।** उत्तरार्धं व्याकरोति **एवम् इति।**
+
+</details>
+
+</details>
+
+  
+एवमासीनस्य यतेः **वशे हि यस्य इन्द्रियाणि** वर्तन्ते  
+अभ्यासबलात् **तस्य प्रज्ञा प्रतिष्ठिता॥  
+अथेदानीं पराभविष्यतः सर्वानर्थ-मूलम् इदमुच्यते  
+  
+**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is, he should remain (concentrated) thinking, 'I am not different from Him.' Hi, for; the prajna, wisdom; tasya, of one, of the sannyasin remaining thus concentrated; yasya, whose; indriyani, organs; are vase, under control, by dint of practice; \[The organs come under control either by constantly thinking of oneself as non-different from the Self, or by constantly being mindful of the evils that result from objects.\] pratisthita, becomes steadfast. Now, then, is being stated this \[This:what is described in the following two verses, and is also a matter of common experience.\] root, cause of all the evils that beset one who is the verge of being overwhelmed:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार मुझसे अपनेको अभिन्न माननेवाला होकर बैठना चाहिये। क्योंकि इस प्रकार बैठनेवाले जिस यतिकी इन्द्रियाँ अभ्यासबलसे ( उसके ) वशमें है उसकी प्रज्ञा प्रतिष्ठित है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हि शब्दार्थं स्फुटयति **अभ्यासेति।** परस्माद् आत्मनो नाहमन्यो ऽस्मीति प्रागुक्तानुसंधानस्यादरेण नैरन्तर्य-दीर्घ-कालानुष्ठान-सामर्थ्यादित्यर्थः। अथवा विषयेषु दोष-दर्शनाभ्यास-सामर्थ्याद् इन्द्रियाणि संयतानीत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -418,5 +415,4 @@ Restraining them all, a man should remain steadfast, intent on Me. His knowledge
 सा हि महानर्थकारिणी।  
 वरं केवलो बाह्य-विषय-संबन्धो न त्वन्तरासक्तिः कथम् अपि।  
 अतोऽत्र प्रज्ञास्थैर्य-प्रदर्शनमुखेन सर्वथाऽऽसक्त्यभावः प्रदर्शितः॥२॥६१॥
-</details>
 </details>

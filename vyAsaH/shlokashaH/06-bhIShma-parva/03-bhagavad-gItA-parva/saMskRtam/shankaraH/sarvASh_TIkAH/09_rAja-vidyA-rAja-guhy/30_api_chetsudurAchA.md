@@ -5,41 +5,33 @@ title = "30 अपि चेत्सुदुराचारो"
 <details><summary>शङ्करः</summary>
 
 ॥9.30॥ --,**अपि चेत्** यद्यपि **सुदुराचारः** सुष्ठु दुराचारः अतीव कुत्सिताचारो ऽपि **भजते  
-माम् अनन्यभाक्** अनन्य-भक्तिः सन्; **साधुर् एव** सम्यग्-वृत्त एव **सः मन्तव्यः** ज्ञातव्यः **सम्यक्** यथावत् **व्यवसितो** हि सः; यस्मात् साधुनिश् चयः सः॥  
-उत्सृज्य च बाह्यां दुराचारताम् अन्तः सम्यग्-व्यवसाय-सामर्थ्यात् --,
-</details>
+माम् अनन्यभाक्** अनन्य-भक्तिः सन्; **साधुर् एव** सम्यग्-वृत्त एव **सः मन्तव्यः** ज्ञातव्यः **सम्यक्** यथावत् **व्यवसितो** हि सः; यस्मात् साधुनिश् चयः सः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.30॥ --,**अपि चेत्** यद्यपि **सुदुराचारः** सुष्ठु दुराचारः अतीव कुत्सिताचारोऽपि **भजते माम् अनन्यभाक्** अनन्यभक्तिः सन्; **साधुरेव** सम्यग्वृत्त एव **सः मन्तव्यः** ज्ञातव्यः **सम्यक्** यथावत् **व्यवसितो** हि सः; यस्मात् साधुनिश्चयः सः॥ उत्सृज्य च बाह्यां दुराचारताम् अन्तः सम्यग्व्यवसायसामर्थ्यात् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.30 Api cet, even if; su-duracarah, a man of very bad conduct, of
-extremely vile behaviour, of very condemnable character; bhajate,
-worships; mam, Me; ananyabhak, with one-pointed devotion, with his mind
-not given to anybody else; he; mantavyah, is to be considered, deemed;
-eva, verily; sadhuh, good, as well behaved; hi, for; sah, he;
-samyakvyavasitah, has resolved rightly, has virtuous intentions.
+9.30 Api cet, even if; su-duracarah, a man of very bad conduct, of extremely vile behaviour, of very condemnable character; bhajate, worships; mam, Me; ananyabhak, with one-pointed devotion, with his mind not given to anybody else; he; mantavyah, is to be considered, deemed; eva, verily; sadhuh, good, as well behaved; hi, for; sah, he; samyakvyavasitah, has resolved rightly, has virtuous intentions.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.30॥ मेरी भक्तिकी महिमा सुन --, यदि कोई सुदुराचारी अर्थात् अतिशय बुरे
-आचरणवाला मनुष्य भी अनन्य प्रेमसे युक्त हुआ मुझ ( परमेश्वर ) को भजता है
-तो उसे साधु ही मानना चाहिये अर्थात् उसे यथार्थ आचरण करनेवाला ही समझना
-चाहिये क्योंकि यह यथार्थ निश्चययुक्त हो चुका है -- उत्तम निश्चयवाला हो
-गया है।
+॥9.30॥ मेरी भक्तिकी महिमा सुन --, यदि कोई सुदुराचारी अर्थात् अतिशय बुरे आचरणवाला मनुष्य भी अनन्य प्रेमसे युक्त हुआ मुझ ( परमेश्वर ) को भजता है तो उसे साधु ही मानना चाहिये अर्थात् उसे यथार्थ आचरण करनेवाला ही समझना चाहिये क्योंकि यह यथार्थ निश्चययुक्त हो चुका है -- उत्तम निश्चयवाला हो गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.30॥ प्रकृतां भगवद्भक्तिं स्तुवन्पापीयसामपि तत्राधिकारोऽस्तीति सूचयति
--- **शृण्विति।** सम्यग्वृत्त एव भगवद्भक्तो ज्ञातव्य इत्यत्र हेतुमाह --
-**सम्यगिति।**
+॥9.30॥ प्रकृतां भगवद्भक्तिं स्तुवन्पापीयसामपि तत्राधिकारोऽस्तीति सूचयति -- **शृण्विति।** सम्यग्वृत्त एव भगवद्भक्तो ज्ञातव्य इत्यत्र हेतुमाह -- **सम्यगिति।**
+
+</details>
+
+</details>
+
+  
+उत्सृज्य च बाह्यां दुराचारताम् अन्तः सम्यग्-व्यवसाय-सामर्थ्यात् --,
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -145,5 +137,4 @@ If one of even very evil life worships Me, resorting to none else, he must indee
 ततो निष्कल ब्रह्माहमस्मीति प्रत्यगभिन्न–ब्रह्म-ज्ञान-लक्षणानन्य-भक्तितः सुदुराचार-बीज-भागो ऽपि विलीयते ।  
 यत एवम् अतो ऽनन्य-भाक्त्वतः सुदुर्-आचार-निवृत्तेः कृत-कृत्यता-प्राप्तेश् च न तयोर् अन्योन्याश्रयादि-दोषावकाश इत्य् अर्थः ।  
 कथं पुनस् त्वद्-अनन्य-भाक्त्वतो दुराचार-निवृत्तिर् इति तत्राह-
-</details>
 </details>

@@ -5,53 +5,64 @@ title = "71 श्रद्धावाननसूयश्च"
 <details><summary>शङ्करः</summary>
 
 ॥18.71॥ --,**श्रद्धावान्** श्रद्दधानः **अनसूयश् च** असूयावर्जितः सन् इमं ग्रन्थं **श्रृणुयादपि  
-यो नरः;** अपि शब्दात् किमुत अर्थ-ज्ञानवान्; **सो ऽपि** पापात् **मुक्तः शुभान्** प्रशस्तान् **लोकान् प्राप्नुयात् पुण्य-कर्मणाम्** अग्निहोत्रादि-कर्मवताम्॥  
-शिष्यस्य शास्त्रार्थ-ग्रहणाग्रहण-विवेक-बुभुत्सया पृच्छति।  
-तद् अग्रहणे ज्ञाते पुनः ग्राहयिष्यामि उपायान्तरेणापि इति प्रष्टुः अभिप्रायः।  
-यत्नान्तरं च आस्थाय शिष्यस्य कृतार्थता कर्तव्या  
-इति आचार्य-धर्मः प्रदर्शितो भवति --,
-</details>
+यो नरः;** अपि शब्दात् किमुत अर्थ-ज्ञानवान्; **सो ऽपि** पापात् **मुक्तः शुभान्** प्रशस्तान् **लोकान् प्राप्नुयात् पुण्य-कर्मणाम्** अग्निहोत्रादि-कर्मवताम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.71॥ --,**श्रद्धावान्** श्रद्दधानः **अनसूयश्च** असूयावर्जितः सन् इमं ग्रन्थं **श्रृणुयादपि यो नरः;** अपिशब्दात् किमुत अर्थज्ञानवान्; **सोऽपि** पापात् **मुक्तः शुभान्** प्रशस्तान् **लोकान् प्राप्नुयात् पुण्यकर्मणाम्** अग्निहोत्रादिकर्मवताम्॥ शिष्यस्य शास्त्रार्थग्रहणाग्रहणविवेकबुभुत्सया पृच्छति। तदग्रहणे ज्ञाते पुनः ग्राहयिष्यामि उपायान्तरेणापि इति प्रष्टुः अभिप्रायः। यत्नान्तरं च आस्थाय शिष्यस्य कृतार्थता कर्तव्या इति आचार्यधर्मः प्रदर्शितो भवति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.71 Yah narah, any man who; being sraddhavan, reverential; and
-anasuyah, free from cavilling; srnuyat api, might even hear this
-text-the word even suggests that one who knows the meaning (of the
-Scripture) hardly needs to be mentioned-; sah api, he too; becoming
-muktah, free from sin; prapnuyat, shall attain; subhan, the blessed,
-auspicious; lokan, worlds; punya-karmanam, of those who perform virtuous
-deeds, of those who perform rites like Agnihotra etc. In order to
-ascertaini whether or not the disciple has comprehended the meaning of
-the Scripture, the Lord asks (the following estion), the intention of
-the estioner beings, 'If it is known that it has not been comprehended,
-I shall again make him grasp it through other means.' Hery is shown the
-duty of the teacher that a student should be made to achieve his goal by
-taking the help of a different method.
+18.71 Yah narah, any man who; being sraddhavan, reverential; and anasuyah, free from cavilling; srnuyat api, might even hear this text-the word even suggests that one who knows the meaning (of the Scripture) hardly needs to be mentioned-; sah api, he too; becoming muktah, free from sin; prapnuyat, shall attain; subhan, the blessed, auspicious; lokan, worlds; punya-karmanam, of those who perform virtuous deeds, of those who perform rites like Agnihotra etc. In order to ascertaini whether or not the disciple has comprehended the meaning of the Scripture, the Lord asks (the following estion), the intention of the estioner beings, 'If it is known that it has not been comprehended, I shall again make him grasp it through other means.' Hery is shown the duty of the teacher that a student should be made to achieve his goal by taking the help of a different method.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.71॥ तथा श्रोताको यह ( आगे बतलाया जानेवाला ) फल मिलता है --, जो
-मनुष्य; इस ग्रन्थको श्रद्धायुक्त और दोषदृष्टिरहित होकर केवल सुनता ही है;
-वह भी पापोंसे मुक्त होकर; पुण्यकारियोंके अर्थात् अग्निहोत्रादि
-श्रेष्ठकर्म करनेवालोंके; शुभ लोकोंको प्राप्त हो जाता है। अपिशब्दसे यह
-पाया जाता है कि अर्थ समझनेवालेकी तो बात ही क्या है। शिष्यने शास्त्रका
-अभिप्राय ग्रहण किया या नहीं यह विवेचन करनेके लिये भगवान् पूछते हैं।
-इसमें पूछनेवालेका यह अभिप्राय है कि शास्त्रका अभिप्राय श्रोताने ग्रहण
-नहीं किया है -- यह मालूम होनेपर; फिर किसी और उपायसे ग्रहण कराऊँगा।
+॥18.71॥ तथा श्रोताको यह ( आगे बतलाया जानेवाला ) फल मिलता है --, जो मनुष्य; इस ग्रन्थको श्रद्धायुक्त और दोषदृष्टिरहित होकर केवल सुनता ही है; वह भी पापोंसे मुक्त होकर; पुण्यकारियोंके अर्थात् अग्निहोत्रादि श्रेष्ठकर्म करनेवालोंके; शुभ लोकोंको प्राप्त हो जाता है। अपिशब्दसे यह पाया जाता है कि अर्थ समझनेवालेकी तो बात ही क्या है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.71॥ प्रवक्तुरध्येतुश्च फलमुक्त्वा श्रोतुरिदानीं फलं कथयति --
-**अथेति।**
+॥18.71॥
+
+</details>
+
+</details>
+
+  
+शिष्यस्य शास्त्रार्थ-ग्रहणाग्रहण-विवेक-बुभुत्सया पृच्छति।   
+तद् अग्रहणे ज्ञाते पुनः ग्राहयिष्यामि उपायान्तरेणापि इति प्रष्टुः अभिप्रायः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+शिष्यने शास्त्रका अभिप्राय ग्रहण किया या नहीं यह विवेचन करनेके लिये भगवान् पूछते हैं।
+
+</details>
+
+</details>
+
+  
+यत्नान्तरं च आस्थाय शिष्यस्य कृतार्थता कर्तव्या  
+इति आचार्य-धर्मः प्रदर्शितो भवति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसमें पूछनेवालेका यह अभिप्राय है कि शास्त्रका अभिप्राय श्रोताने ग्रहण नहीं किया है -- यह मालूम होनेपर; फिर किसी और उपायसे ग्रहण कराऊँगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रवक्तुरध्येतुश्च फलमुक्त्वा श्रोतुरिदानीं फलं कथयति -- **अथेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -130,5 +141,4 @@ And the man also who hears, full of faith and free from malice, even he, liberat
 त्वयैकाग्र-चित्तेन मद्-उपदिष्टार्थः  
 किं यथावद् गृहीतः येन स्वाज्ञान-जमोह-निवृत्तिः स्यात्, यदि ते मद्-उपदेशतः स्व-प्रबोधो नोदितः  
 तदा पुनर् उपदेशं करोमीत्याशयेन श्रीभगवानुवाच—
-</details>
 </details>

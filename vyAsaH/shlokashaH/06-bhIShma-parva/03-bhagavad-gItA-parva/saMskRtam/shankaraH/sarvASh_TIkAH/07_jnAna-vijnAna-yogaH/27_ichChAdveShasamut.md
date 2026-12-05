@@ -5,115 +5,160 @@ title = "27 इच्छाद्वेषसमुत्थेन"
 <details><summary>शङ्करः</summary>
 
 ॥7.27॥ **इच्छा-द्वेष-समुत्थेन** इच्छा च द्वेषश् च इच्छाद्वेषौ ताभ्यां समुत्तिष्ठतीति  
-इच्छा-द्वेष-समुत्थः तेन इच्छा-द्वेष-समुत्थेन।  
-केनेति विशेषापेक्षायाम् इदम् आह **द्वन्द्व-मोहेन**  
-द्वन्द्व-निमित्तः मोहः द्वन्द्व-मोहः तेन।  
-तावेव इच्छाद्वेषौ शीतोष्णवत् परस्पर-विरुद्धौ  
-सुख-दुःख–तद्धेतुविषयौ यथाकालं सर्व-भूतैः संबध्यमानौ  
-द्वन्द्व-शब्देन अभिधीयेते।  
-तत्र यदा इच्छाद्वेषौ सुख-दुःख–तद्धेतुसंप्राप्त्या  
-लब्धात्मकौ भवतः तदा तौ सर्व-भूतानां प्रज्ञायाः स्व-वशापादन-द्वारेण परमार्थात्म-तत्त्व-विषय-ज्ञानोत्पत्ति-प्रतिबन्ध-कारणं मोहं जनयतः।  
-न हि इच्छा-द्वेष-दोष-वशी-कृत-चित्तस्य यथाभूतार्थ-विषय-ज्ञानम् उत्पद्यते  
-बहिरपि किमु वक्तव्यं ताभ्याम् आविष्ट-बुद्धेः संमूढस्य प्रत्यगात्मनि बहु-प्रतिबन्धे ज्ञानं नोत्पद्यत इति।  
-अतः तेन इच्छा-द्वेष-समुत्थेन द्वन्द्वमोहेन भारत भरतान्वयज **सर्व-भूतानि** संमोहितानि सन्ति **संमोहं** संमूढतां **सर्गे** जन्मनि उत्पत्ति-काले इत्य् एतत् **यान्ति** गच्छन्ति हे **परं-तप।** मोह-वशान्येव सर्व-भूतानि जायमानानि जायन्ते इत्य् अभिप्रायः।  
-यतः एवम् अतः तेन द्वन्द्वमोहेन प्रतिबद्ध-प्रज्ञानानि  
-सर्व-भूतानि संमोहितानि मामात्म-भूतं न जानन्ति  
-अत एव आत्मभावेन मां न भजन्ते॥  
-के पुनः अनेन द्वन्द्वमोहेन निर्मुक्ताः सन्तः  
-त्वां विदित्वा यथा-शास्त्रम् आत्मभावेन भजन्ते  
-इत्य् अपेक्षितम् अर्थं दर्शयितुम् उच्यते
-</details>
+इच्छा-द्वेष-समुत्थः तेन इच्छा-द्वेष-समुत्थेन।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.27॥ **इच्छाद्वेषसमुत्थेन** इच्छा च द्वेषश्च इच्छाद्वेषौ ताभ्यां समुत्तिष्ठतीति इच्छाद्वेषसमुत्थः तेन इच्छाद्वेषसमुत्थेन। केनेति विशेषापेक्षायामिदमाह **द्वन्द्वमोहेन** द्वन्द्वनिमित्तः मोहः द्वन्द्वमोहः तेन। तावेव इच्छाद्वेषौ शीतोष्णवत् परस्परविरुद्धौ सुखदुःखतद्धेतुविषयौ यथाकालं सर्वभूतैः संबध्यमानौ द्वन्द्वशब्देन अभिधीयेते। तत्र यदा इच्छाद्वेषौ सुखदुःखतद्धेतुसंप्राप्त्या लब्धात्मकौ भवतः तदा तौ सर्वभूतानां प्रज्ञायाः स्ववशापादनद्वारेण परमार्थात्मतत्त्वविषयज्ञानोत्पत्तिप्रतिबन्धकारणं मोहं जनयतः। न हि इच्छाद्वेषदोषवशीकृतचित्तस्य यथाभूतार्थविषयज्ञानमुत्पद्यते बहिरपि किमु वक्तव्यं ताभ्यामाविष्टबुद्धेः संमूढस्य प्रत्यगात्मनि बहुप्रतिबन्धे ज्ञानं नोत्पद्यत इति। अतः तेन इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन भारत भरतान्वयज **सर्वभूतानि** संमोहितानि सन्ति **संमोहं** संमूढतां **सर्गे** जन्मनि उत्पत्तिकाले इत्येतत् **यान्ति** गच्छन्ति हे **परंतप।** मोहवशान्येव सर्वभूतानि जायमानानि जायन्ते इत्यभिप्रायः। यतः एवम् अतः तेन द्वन्द्वमोहेन प्रतिबद्धप्रज्ञानानि सर्वभूतानि संमोहितानि मामात्मभूतं न जानन्ति अत एव आत्मभावेन मां न भजन्ते॥ के पुनः अनेन द्वन्द्वमोहेन निर्मुक्ताः सन्तः त्वां विदित्वा यथाशास्त्रमात्मभावेन भजन्ते इत्यपेक्षितमर्थं दर्शयितुम् उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.27 Iccha-dvesa-samutthena, by what arises from likes and dislikes:
-iccha, likes, and dvesa, dislikes, are iccha-dvesau; anything arising
-from them is icchadvesa-samutthah. (Creatures are duluded) by that. By
-what; When that is thus sought to be known in particular, the Lord
-answers: dvandva-mohena, by the delusion of duality. Delusion (moha)
-that originates from duality (advandva) is dvandva-moha. Those very
-likes and dislikes, which are mutually opposed like heat and cold, which
-relate to happiness and sorrow and their causes, and which come into
-association with all beings in due course, are termed as duality (and
-this deludes all creatures). As regards them, when likes and dislikes
-arise from the experience of happiness, sorrow and their causes, then,
-by bringing the wisdom of all beings under their control, they create
-bewilderment which is the cause of the impediment to the rise of
-knowledg about the reality of Self, the suprem Truth. Indeed, exact
-knowledg about objects even in the external world does not arise in one
-whose mind is overpowered by the defects, viz likes and dislikes. It
-goes without saying that knowledge of the indwelling Self, beset with
-many obstacles as it is, does not arise in a completely bewildered
-person whose intelligence has been overcome by them. Therefore, bharata,
-O scion of the Bharata dynasty; owing to that delusion of duality
-arising from likes and dislikes, sarvabhutani, all creatures become
-deluded. Parantapa, O destroyer of foes; they yanti sammoham, become
-bewildered, come under delusion; sarge, at the time of their birth, i.e.
-at the time of their origination. The idea is that all creatures that
-come into being do so prepossessed by delusion. 'Since this is so,
-therefore all creatures, being deluded and having their wisdom
-obstructed by that delusion of duality, do not know Me who am their
-Self. Hence, they do not adore Me as their Self.' 'Who, again, are those
-that, becoming free from the delusion of duality, come to know You, and
-adore You as the Self in accordance with the scriptures;' In order to
-elaborate the subject enired about, it is being said:
+7.27 Iccha-dvesa-samutthena, by what arises from likes and dislikes: iccha, likes, and dvesa, dislikes, are iccha-dvesau; anything arising from them is icchadvesa-samutthah.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.27॥ आपका तत्त्व जाननेमें ऐसा कौन प्रतिबन्धक है जिससे मोहित हुए सभी
-उत्पत्तिशील प्राणी आपको नहीं जान पाते यह जाननेकी इच्छा होनेपर कहते हैं
-इच्छा और द्वेष इन दोनोंसे जो उत्पन्न होता है उसका नाम इच्छाद्वेषसमुत्थ
-है उससे ( प्राणी मोहित होते हैं। ) वह कौन है ऐसी विशेष जिज्ञासा होनेपर
-यह कहते हैं द्वन्द्वोंके निमित्तसे होनेवाला जो मोह है उस द्वन्द्वमोहसे (
-सब मोहित होते हैं )। शीत और उष्णकी भाँति परस्परविरुद्ध ( स्वभाववाले ) और
-सुखदुःख तथा उनके कारणोंमें रहनेवाले वे इच्छा और द्वेष ही यथासमय सब
-भूतप्राणियोंसे सम्बन्धयुक्त होकर द्वन्द्व नामसे कहे जाते हैं। सो ये
-इच्छा और द्वेष जब इस प्रकार सुखदुःख और उनके कारणकी प्राप्ति होनेपर प्रकट
-होते हैं तब वे सब भूतोंकी बुद्धिको अपने वशमें करके परमार्थतत्त्वविषयक
-ज्ञानकी उत्पत्तिका प्रतिबन्ध करनेवाले मोहको उत्पन्न करते हैं। जिसका
-चित्त इच्छाद्वेषरूप दोषोंके वशमें फँस रहा है उसको बाहरी विषयोंके भी
-यथार्थ तत्त्वका ज्ञान प्राप्त नहीं होता फिर उन दोनोंसे जिसकी बुद्धि
-आच्छादित हो रही है ऐसे मूढ़ पुरुषको अनेकों प्रतिबन्धोंवाले अन्तरात्माके
-सम्बन्धमें ज्ञान नहीं होता इसमें तो कहना ही क्या है इसलिये हे भारत
-अर्थात् भरतवंशमें उत्पन्न अर्जुन उस इच्छाद्वेषजन्य द्वन्द्वनिमित्तक
-मोहके द्वारा मोहित हुए समस्त प्राणी हे परंतप जन्मकालमें उत्पन्न होते ही
-मूढ़भावमें फँस जाते हैं। अभिप्राय यह है कि उत्पत्तिशील समस्त प्राणी
-मोहके वशीभूत हुए ही उत्पन्न होते हैं। ऐसा होनेके कारण द्वन्द्वमोहसे
-जिनका ज्ञान प्रतिबद्ध हो गया है वे मोहित हुए समस्त प्राणी अपने आत्मारूप
-मुझ ( परमात्मा ) को नहीं जानते और इसीलिये वे आत्मभावसे मुझे नहीं भजते।
+॥7.27॥ आपका तत्त्व जाननेमें ऐसा कौन प्रतिबन्धक है जिससे मोहित हुए सभी उत्पत्तिशील प्राणी आपको नहीं जान पाते यह जाननेकी इच्छा होनेपर कहते हैं इच्छा और द्वेष इन दोनोंसे जो उत्पन्न होता है उसका नाम इच्छाद्वेषसमुत्थ है उससे ( प्राणी मोहित होते हैं। ) वह कौन है ऐसी विशेष जिज्ञासा होनेपर यह कहते हैं द्वन्द्वोंके निमित्तसे होनेवाला जो मोह है उस द्वन्द्वमोहसे ( सब मोहित होते हैं )।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.27॥ भगवत्-तत्त्व-विज्ञान-प्रतिबन्धकं मूलाज्ञानातिरिक्तं
-प्रश्नद्वारेणोदाहरति **केनेत्यादिना।** पुनः-शब्दात् प्रतिबन्धकान्तर-विवक्षा
-गम्यते।  
-अपरोक्षम् अवान्तर-प्रतिबन्धकमिदमा गृह्यते।  
-विशेषम् आकाङ्क्षा-पूर्वकं
-निक्षिपति **केनेति।** **विशेषापेक्षायाम् इति।** द्वन्द्व-शब्देन
-गृहीतयोर् अपीच्छाद्वेषयोर् ग्रहणं
-द्वन्द्व-शब्दार्थोपलक्षणार्थमित्य् अभिप्रेत्याह **तावेवेति।**
-तयोरपर्यायमेकत्रानुपपत्तिं गृहीत्वा विशिनष्टि **यथा-कालम् इति।** न च
-तयोर् अनधिकरणं किंचिद् अपि भूतं संसार-मण्डले संभवतीत्याह **सर्व-भूतैर् इति।**
-तथापि कथं तयोर् मोह-हेतुत्वमित्याशङ्क्याह **तत्रेति।** तयोर् आश्रयः
-सप्तम्य्-अर्थः।  
-उक्तम् एवार्थं कैमुतिक-न्यायेन प्रपञ्चयति **नहीति।**
-पूर्व-भागानुवाद-पूर्वकम् उत्तर-भागेन फलितम् आह **अत इति।**
-प्रत्यग्-आत्मन्यहंकारादि-प्रतिबन्ध-प्रभावतो ज्ञानोत्पत्तेरसंभवो ऽतः-शब्दार्थः।
-कुल-प्रसूत्य्-अभिमानेन स्वरूप-शक्त्या च युक्तस्यैव
-यथोक्त-प्रतिबन्ध-प्रतिविधान-सामर्थ्यम् इति द्योतनार्थं भारत परं-तपेति
-संबोधन-द्वयम्।  
-तत्त्व-ज्ञान-प्रतिबन्धे प्रकृत-भवान्तर-कारणमुपसंहरति
-**मोहेति।** जायमान-भूतानां मोह-पर-तन्त्रत्वे फलितम् आह **यत इति।**
+॥7.27॥ भगवत्-तत्त्व-विज्ञान-प्रतिबन्धकं मूलाज्ञानातिरिक्तं प्रश्नद्वारेणोदाहरति **केनेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+केनेति विशेषापेक्षायाम् इदम् आह **द्वन्द्व-मोहेन**  
+द्वन्द्व-निमित्तः मोहः द्वन्द्व-मोहः तेन।   
+तावेव इच्छाद्वेषौ शीतोष्णवत् परस्पर-विरुद्धौ  
+सुख-दुःख–तद्धेतुविषयौ यथाकालं सर्व-भूतैः संबध्यमानौ  
+द्वन्द्व-शब्देन अभिधीयेते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(Creatures are duluded) by that. By what; When that is thus sought to be known in particular, the Lord answers: dvandva-mohena, by the delusion of duality. Delusion (moha) that originates from duality (advandva) is dvandva-moha.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुनः-शब्दात् प्रतिबन्धकान्तर-विवक्षा गम्यते। अपरोक्षम् अवान्तर-प्रतिबन्धकमिदमा गृह्यते। विशेषम् आकाङ्क्षा-पूर्वकं निक्षिपति **केनेति।** **विशेषापेक्षायाम् इति।** द्वन्द्व-शब्देन गृहीतयोर् अपीच्छाद्वेषयोर् ग्रहणं द्वन्द्व-शब्दार्थोपलक्षणार्थमित्य् अभिप्रेत्याह **तावेवेति।**
+
+</details>
+
+</details>
+
+  
+तत्र यदा इच्छाद्वेषौ सुख-दुःख–तद्धेतुसंप्राप्त्या  
+लब्धात्मकौ भवतः तदा तौ सर्व-भूतानां प्रज्ञायाः स्व-वशापादन-द्वारेण परमार्थात्म-तत्त्व-विषय-ज्ञानोत्पत्ति-प्रतिबन्ध-कारणं मोहं जनयतः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those very likes and dislikes, which are mutually opposed like heat and cold, which relate to happiness and sorrow and their causes, and which come into association with all beings in due course, are termed as duality (and this deludes all creatures).
+
+</details>
+
+</details>
+
+  
+न हि इच्छा-द्वेष-दोष-वशी-कृत-चित्तस्य यथाभूतार्थ-विषय-ज्ञानम् उत्पद्यते  
+बहिरपि किमु वक्तव्यं ताभ्याम् आविष्ट-बुद्धेः संमूढस्य प्रत्यगात्मनि बहु-प्रतिबन्धे ज्ञानं नोत्पद्यत इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As regards them, when likes and dislikes arise from the experience of happiness, sorrow and their causes, then, by bringing the wisdom of all beings under their control, they create bewilderment which is the cause of the impediment to the rise of knowledg about the reality of Self, the suprem Truth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+शीत और उष्णकी भाँति परस्परविरुद्ध ( स्वभाववाले ) और सुखदुःख तथा उनके कारणोंमें रहनेवाले वे इच्छा और द्वेष ही यथासमय सब भूतप्राणियोंसे सम्बन्धयुक्त होकर द्वन्द्व नामसे कहे जाते हैं। सो ये इच्छा और द्वेष जब इस प्रकार सुखदुःख और उनके कारणकी प्राप्ति होनेपर प्रकट होते हैं तब वे सब भूतोंकी बुद्धिको अपने वशमें करके परमार्थतत्त्वविषयक ज्ञानकी उत्पत्तिका प्रतिबन्ध करनेवाले मोहको उत्पन्न करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोरपर्यायमेकत्रानुपपत्तिं गृहीत्वा विशिनष्टि **यथा-कालम् इति।** न च तयोर् अनधिकरणं किंचिद् अपि भूतं संसार-मण्डले संभवतीत्याह **सर्व-भूतैर् इति।** तथापि कथं तयोर् मोह-हेतुत्वमित्याशङ्क्याह **तत्रेति।**
+
+</details>
+
+</details>
+
+  
+अतः तेन इच्छा-द्वेष-समुत्थेन द्वन्द्वमोहेन भारत भरतान्वयज **सर्व-भूतानि** संमोहितानि सन्ति **संमोहं** संमूढतां **सर्गे** जन्मनि उत्पत्ति-काले इत्य् एतत् **यान्ति** गच्छन्ति हे **परं-तप।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, exact knowledg about objects even in the external world does not arise in one whose mind is overpowered by the defects, viz likes and dislikes. It goes without saying that knowledge of the indwelling Self, beset with many obstacles as it is, does not arise in a completely bewildered person whose intelligence has been overcome by them. Therefore, bharata, O scion of the Bharata dynasty; owing to that delusion of duality arising from likes and dislikes, sarvabhutani, all creatures become deluded. Parantapa, O destroyer of foes; they yanti sammoham, become bewildered, come under delusion; sarge, at the time of their birth, i.e. at the time of their origination.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिसका चित्त इच्छाद्वेषरूप दोषोंके वशमें फँस रहा है उसको बाहरी विषयोंके भी यथार्थ तत्त्वका ज्ञान प्राप्त नहीं होता फिर उन दोनोंसे जिसकी बुद्धि आच्छादित हो रही है ऐसे मूढ़ पुरुषको अनेकों प्रतिबन्धोंवाले अन्तरात्माके सम्बन्धमें ज्ञान नहीं होता इसमें तो कहना ही क्या है इसलिये हे भारत अर्थात् भरतवंशमें उत्पन्न अर्जुन उस इच्छाद्वेषजन्य द्वन्द्वनिमित्तक मोहके द्वारा मोहित हुए समस्त प्राणी हे परंतप जन्मकालमें उत्पन्न होते ही मूढ़भावमें फँस जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोर् आश्रयः सप्तम्य्-अर्थः। उक्तम् एवार्थं कैमुतिक-न्यायेन प्रपञ्चयति **नहीति।**
+
+</details>
+
+</details>
+
+मोह-वशान्येव सर्व-भूतानि जायमानानि जायन्ते इत्य् अभिप्रायः।   
+यतः एवम् अतः तेन द्वन्द्वमोहेन प्रतिबद्ध-प्रज्ञानानि  
+सर्व-भूतानि संमोहितानि मामात्म-भूतं न जानन्ति  
+अत एव आत्मभावेन मां न भजन्ते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि उत्पत्तिशील समस्त प्राणी मोहके वशीभूत हुए ही उत्पन्न होते हैं। ऐसा होनेके कारण द्वन्द्वमोहसे जिनका ज्ञान प्रतिबद्ध हो गया है वे मोहित हुए समस्त प्राणी अपने आत्मारूप मुझ ( परमात्मा ) को नहीं जानते और इसीलिये वे आत्मभावसे मुझे नहीं भजते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पूर्व-भागानुवाद-पूर्वकम् उत्तर-भागेन फलितम् आह **अत इति।** प्रत्यग्-आत्मन्यहंकारादि-प्रतिबन्ध-प्रभावतो ज्ञानोत्पत्तेरसंभवो ऽतः-शब्दार्थः। कुल-प्रसूत्य्-अभिमानेन स्वरूप-शक्त्या च युक्तस्यैव यथोक्त-प्रतिबन्ध-प्रतिविधान-सामर्थ्यम् इति द्योतनार्थं भारत परं-तपेति संबोधन-द्वयम्। तत्त्व-ज्ञान-प्रतिबन्धे प्रकृत-भवान्तर-कारणमुपसंहरति **मोहेति।** जायमान-भूतानां मोह-पर-तन्त्रत्वे फलितम् आह **यत इति।**
+
+</details>
+
+</details>
+
+  
+के पुनः अनेन द्वन्द्वमोहेन निर्मुक्ताः सन्तः  
+त्वां विदित्वा यथा-शास्त्रम् आत्मभावेन भजन्ते  
+इत्य् अपेक्षितम् अर्थं दर्शयितुम् उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is that all creatures that come into being do so prepossessed by delusion. 'Since this is so, therefore all creatures, being deluded and having their wisdom obstructed by that delusion of duality, do not know Me who am their Self. Hence, they do not adore Me as their Self.' 'Who, again, are those that, becoming free from the delusion of duality, come to know You, and adore You as the Self in accordance with the scriptures;' In order to elaborate the subject enired about, it is being said:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 भगवत्-तत्त्व-वेदनाभावे तन्-निष्ठत्व-वैधुर्यं फलतीत्याह **अतएवेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -319,5 +364,4 @@ From the delusion of pairs caused by desire and aversion, O Bhârata, all beings
 ऽथ वेदान्त-श्रवणाद्य्-अनुष्ठानेन मां भजन्ति हि ।  
 तेषामेवं-भूतानां विद्यमानत्वात् मद्-भजन-प्रतिपादक-वेद-शास्त्र-पुराणानि  
 न वैतथ्यपदमर्हन्तीत्याह—
-</details>
 </details>

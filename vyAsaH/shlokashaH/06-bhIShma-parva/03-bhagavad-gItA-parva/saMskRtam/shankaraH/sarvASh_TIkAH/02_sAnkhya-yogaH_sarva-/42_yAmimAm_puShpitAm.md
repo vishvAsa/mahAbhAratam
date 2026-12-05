@@ -4,92 +4,97 @@ title = "42 यामिमाम् पुष्पिताम्"
 
 <details><summary>शङ्करः</summary>
 
-॥2.42॥  
+॥2.42॥   
   
-**याम् इमां** वक्ष्यमाणां **पुष्पितां** पुष्पित इव वृक्षः शोभमानां श्रूयमाण-रमणीयां **वाचं** वाक्य-लक्षणां **प्रवदन्ति**। के? **अविपश्चितः** - अमेधसः अविवेकिन इत्यर्थः, **वेदवादरताः** बह्व्-अर्थ-वाद--फल-साधन-प्रकाशकेषु वेद-वाक्येषु रताः। हे **पार्थ** न **अन्यत्** स्वर्ग-पश्वादि-फल-साधनेभ्यः कर्मभ्यः **अस्ति इति** एवं**वादिनः** वदनशीलाः॥ ते च …
-</details>
+**याम् इमां** वक्ष्यमाणां **पुष्पितां** पुष्पित इव वृक्षः शोभमानां श्रूयमाण-रमणीयां **वाचं** वाक्य-लक्षणां **प्रवदन्ति**।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.42॥  
-  
-**याम् इमां** वक्ष्यमाणां **पुष्पितां** पुष्पित इव वृक्षः शोभमानां श्रूयमाण-रमणीयां **वाचं** वाक्य-लक्षणां **प्रवदन्ति**। के? **अविपश्चितः** - अमेधसः अविवेकिन इत्यर्थः, **वेदवादरताः** बह्व्-अर्थ-वाद--फल-साधन-प्रकाशकेषु वेद-वाक्येषु रताः। हे **पार्थ** न **अन्यत्** स्वर्ग-पश्वादि-फल-साधनेभ्यः कर्मभ्यः **अस्ति इति** एवं**वादिनः** वदनशीलाः॥ ते च …
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.42 Partha, O son of Prtha; those devoid of one-pointed conviction, who
-pravadanti, utter; imam, this; yam puspitam vacam, flowery talk, which
-is going to be stated, which is beautiful like a tree in bloom, pleasant
-to hear, and appears to be (meaningful) sentences \[Sentences that can
-be called really meaningful are only those that reveal the self.-Tr.\];
-who are they; they are avipascitah, people who are undiscerning, of poor
-intellect, i.e. non-discriminating; veda-vada-ratah, who remain
-engrossed in the utterances of the Vedas, in the Vedic sentences which
-reveal many panegyrics, fruits of action and their means; and vadinah,
-who declare, are apt tosay; iti, that; na anyat, nothing else \[God,
-Liberation, etc.\]; asti, exists, apart from the rites and duties
-conducive to such results as attainment of heaven etc. And they are
-kamatmanah, have their minds full of desires, i.e. they are swayed by
-desires, they are, by nature, full of desires; (and) svarga-parah, have
-heaven as the goal. Those who accept heaven (svarga) as the supreme
-(para) human goal, to whom heaven is the highest, are svarga-parah. They
-utter that speech ( this is supplied to construct the sentence ) which
-janma-karma-phala-pradam, promises birth as a result of rites and
-duties. The result (phala) of rites and duties (karma) is karma-phala.
-Birth (janma) itself is the karma-phala. That (speech) which promises
-this is janma-karma-phala-prada. (This speech) is kriya-visesa-bahulam,
-full of various special rites; bhoga-aisvarya-gatim-prati, for the
-attainment of enjoyment and affluence. Special (visesa) rites (kriya)
-are kriya-visesah. The speech that is full (bahula) of these, the speech
-by which that is full (bahula) of these, the speech by which these, viz
-objects such as heaven, animals and sons, are revealed plentifully, is
-kriya-visesa-bahula. Bhoga, enjoyment, and aisvarya, affluence, are
-bhoga-aisvarya. Their attainment (gatih) is bhoga-aisvarya-gatih. (They
-utter a speech) that is full of the specialized rites, prati, meant for
-that (attainment). The fools who utter that speech move in the cycle of
-transmigration. This is the idea.
+2.42 Partha, O son of Prtha; those devoid of one-pointed conviction, who pravadanti, utter; imam, this; yam puspitam vacam, flowery talk, which is going to be stated, which is beautiful like a tree in bloom, pleasant to hear, and appears to be (meaningful) sentences \[Sentences that can be called really meaningful are only those that reveal the self.-Tr.\]; who are they; they are avipascitah, people who are undiscerning, of poor intellect, i.e. non-discriminating; veda-vada-ratah, who remain engrossed in the utterances of the Vedas, in the Vedic sentences which reveal many panegyrics, fruits of action and their means; and vadinah, who declare, are apt tosay; iti, that; na anyat, nothing else \[God, Liberation, etc.\]; asti, exists, apart from the rites and duties conducive to such results as attainment of heaven etc. And they are kamatmanah, have their minds full of desires, i.e. they are swayed by desires, they are, by nature, full of desires; (and) svarga-parah, have heaven as the goal. Those who accept heaven (svarga) as the supreme (para) human goal, to whom heaven is the highest, are svarga-parah. They utter that speech ( this is supplied to construct the sentence ) which janma-karma-phala-pradam, promises birth as a result of rites and duties.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.42॥ जिनमें निश्चयात्मिका बुद्धि नहीं है वे  
   
-इस आगे कही जानेवाली पुष्पित वृक्षोंजैसी शोभित सुननेमें ही रमणीय जिस
-वाणीको कहा करते हैँ।  
-कौन कहा करते हैं अज्ञानी अर्थात् अल्पबुद्धिवाले अविवेकी जो कि बहुत
-अर्थवाद और फलसाधनोंको प्रकाश करनेवाले वेदवाक्योंमें रत हैं।  
-तथा हे पार्थ जो ऐसे भी कहनेवाले हैं कि स्वर्गप्राप्ति आदि फलके साधनरूप
-कर्मोंसे अतिरिक्त अन्य कुछ है ही नहीं।
+इस आगे कही जानेवाली पुष्पित वृक्षोंजैसी शोभित सुननेमें ही रमणीय जिस वाणीको कहा करते हैँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.42॥ यदि साङ्ख्य-योग-रूपैकैव प्रमाण-भूता बुद्धिस् तर्हि सैव सर्वेषां
-चित्ते किम् इति स्थिरा न भवति तत्राह **येषाम् इति।** ते यामिमां पुष्पितां
-वाचं प्रवदन्ति तयापहृत-चेतसां कामिनाम्।  
-काम-वशान्निश्चयात्मिका बुद्धिर् न
-प्रायः स्थिरा भवतीत्याह **ते।  
-यामिति।** इमाम् इत्य् अध्ययन-विध्य्-उपात्तत्वेन
-प्रसिद्धत्वं कर्म-काण्ड-रूपाया वाचो विवक्ष्यते।  
-वक्ष्यमाणत्वं
-क्रिया-विशेष-बहुलामित्यादौ द्रष्टव्यम्।  
-किंशुको हि पुष्प-शाली
-शोभमानो ऽनुभूयते न पुरुष–भोग्य-फलभागी लक्ष्यते  
-तथेयम् अपि कर्मकाण्डात्मिका
-श्रूयमाण-दशायां रमणीया वागुपलभ्यते  
-साध्य-साधन-संबन्ध-प्रतिभानान्न त्वेषा
-निरतिशय-फल-भागिनी भवति कर्मानुष्ठान-फलस्यानित्यत्वाद् इति मत्वाह
-**पुष्पिताम् इति।** वाक्यत्वेन लक्ष्यते ऽर्थवत्त्व-प्रतिभानाद् वस्तुतस् तु न
-वाक्यम् अर्थाभासत्वाद् इत्य् आह **वाक्य-लक्षणाम् इति।** प्रवक्तॄणां
-वेद-वाक्य-तात्पर्य-परिज्ञानाभावं सूचयति **अविपश्चित इति।** वेदवादा
-वेद-वाक्यानि तानि च बहूनाम् अर्थ-वादानां फलानां साधनानां च विधि-शेषाणां
-प्रकाशकानि तेषु रतिर् आसक्तिस् तन्-निष्ठत्वं तद्वत्त्वम् अपि तेषां
-विशेषणमित्याह **वेद-वादेति।** कर्म-काण्ड-निष्ठत्वं फलं कथयति
-**नान्यदिति।** ईश्वरो वा मोक्षो वा नास्तीत्येवं वदन्तो नास्तिकाः सन्तः
-सम्यग्-ज्ञानवन्तो न भवन्तीत्यर्थः।
+॥2.42॥ यदि साङ्ख्य-योग-रूपैकैव प्रमाण-भूता बुद्धिस् तर्हि सैव सर्वेषां चित्ते किम् इति स्थिरा न भवति तत्राह **येषाम् इति।** ते यामिमां पुष्पितां वाचं प्रवदन्ति तयापहृत-चेतसां कामिनाम्।
+
+</details>
+
+</details>
+
+के? **अविपश्चितः** - अमेधसः अविवेकिन इत्यर्थः, **वेदवादरताः** बह्व्-अर्थ-वाद--फल-साधन-प्रकाशकेषु वेद-वाक्येषु रताः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The result (phala) of rites and duties (karma) is karma-phala. Birth (janma) itself is the karma-phala. That (speech) which promises this is janma-karma-phala-prada. (This speech) is kriya-visesa-bahulam, full of various special rites; bhoga-aisvarya-gatim-prati, for the attainment of enjoyment and affluence.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+काम-वशान्निश्चयात्मिका बुद्धिर् न प्रायः स्थिरा भवतीत्याह **ते।  
+यामिति।** इमाम् इत्य् अध्ययन-विध्य्-उपात्तत्वेन प्रसिद्धत्वं कर्म-काण्ड-रूपाया वाचो विवक्ष्यते। वक्ष्यमाणत्वं क्रिया-विशेष-बहुलामित्यादौ द्रष्टव्यम्।
+
+</details>
+
+</details>
+
+हे **पार्थ** न **अन्यत्** स्वर्ग-पश्वादि-फल-साधनेभ्यः कर्मभ्यः **अस्ति इति** एवं**वादिनः** वदनशीलाः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Special (visesa) rites (kriya) are kriya-visesah. The speech that is full (bahula) of these, the speech by which that is full (bahula) of these, the speech by which these, viz objects such as heaven, animals and sons, are revealed plentifully, is kriya-visesa-bahula. Bhoga, enjoyment, and aisvarya, affluence, are bhoga-aisvarya. Their attainment (gatih) is bhoga-aisvarya-gatih.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कौन कहा करते हैं अज्ञानी अर्थात् अल्पबुद्धिवाले अविवेकी जो कि बहुत अर्थवाद और फलसाधनोंको प्रकाश करनेवाले वेदवाक्योंमें रत हैं। तथा हे पार्थ जो ऐसे भी कहनेवाले हैं कि स्वर्गप्राप्ति आदि फलके साधनरूप कर्मोंसे अतिरिक्त अन्य कुछ है ही नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किंशुको हि पुष्प-शाली शोभमानो ऽनुभूयते न पुरुष–भोग्य-फलभागी लक्ष्यते  
+तथेयम् अपि कर्मकाण्डात्मिका श्रूयमाण-दशायां रमणीया वागुपलभ्यते  
+साध्य-साधन-संबन्ध-प्रतिभानान्न त्वेषा निरतिशय-फल-भागिनी भवति कर्मानुष्ठान-फलस्यानित्यत्वाद् इति मत्वाह **पुष्पिताम् इति।** वाक्यत्वेन लक्ष्यते ऽर्थवत्त्व-प्रतिभानाद् वस्तुतस् तु न वाक्यम् अर्थाभासत्वाद् इत्य् आह **वाक्य-लक्षणाम् इति।** प्रवक्तॄणां वेद-वाक्य-तात्पर्य-परिज्ञानाभावं सूचयति **अविपश्चित इति।** वेदवादा वेद-वाक्यानि तानि च बहूनाम् अर्थ-वादानां फलानां साधनानां च विधि-शेषाणां प्रकाशकानि तेषु रतिर् आसक्तिस् तन्-निष्ठत्वं तद्वत्त्वम् अपि तेषां विशेषणमित्याह **वेद-वादेति।**
+
+</details>
+
+</details>
+
+ते च …
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(They utter a speech) that is full of the specialized rites, prati, meant for that (attainment). The fools who utter that speech move in the cycle of transmigration. This is the idea.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्म-काण्ड-निष्ठत्वं फलं कथयति **नान्यदिति।** ईश्वरो वा मोक्षो वा नास्तीत्येवं वदन्तो नास्तिकाः सन्तः सम्यग्-ज्ञानवन्तो न भवन्तीत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -278,5 +283,4 @@ No conviction of a resolute nature is formed in the mind of those who are attach
 कर्मण एव केवलं श्रेष्ठतां प्रस्थापयन्ति संसारे चास्मिञ्जन्म गृहीत्वा  
 यज्ञादि कर्म कृत्वा सर्वोत्कृष्टं स्वर्ग-सुखं भोक्तव्यम्।  
 एतद् अन्तरेण चान्यत्र क्वापि नास्त्य् एव सर्वथा सुखमित्य् एवम् अनेक-प्रकारेण यथा श्रोतॄणां हृद्यं स्यात् तथा प्रतिपादयन्ति ते दुर्बुद्धय एव॥४२॥
-</details>
 </details>

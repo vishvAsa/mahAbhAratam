@@ -4,122 +4,130 @@ title = "02 श्री भगवानुवाच"
 
 <details><summary>शङ्करः</summary>
 
-**Sanskrit Commentary By Sri Shankaracharya**
-
 ॥18.2॥ --,**काम्यानाम्** अश्व-मेधादीनां **कर्मणां न्यासं संन्यास**  
-शब्दार्थम्; अनुष्ठेयत्वेन प्राप्तस्य अनुष्ठानम्; **कवयः** पण्डिताः केचित् **विदुः** विजानन्ति।  
-नित्य-नैमित्तिकानाम् अनुष्ठीयमानानां  
-सर्व-कर्मणाम् आत्म-संबन्धितया प्राप्तस्य फलस्य परित्यागः  
-सर्व-कर्म-फल-त्यागः तं **प्राहुः** कथयन्ति **त्यागं**  
-त्याग-शब्दार्थं **विचक्षणाः** पण्डिताः।  
-यदि काम्य-कर्म-परित्यागः फल-परित्यागो वा अर्थः वक्तव्यः;  
-सर्वथा परित्याग-मात्रं संन्यास-त्याग-शब्दयोः एकः अर्थः स्यात्; न घट-पट-शब्दाव् इव जात्यन्तर-भूतार्थौ॥  
-  
-ननु नित्य-नैमित्तिकानां कर्मणां फलम् एव नास्ति इति आहुः।  
-कथम् उच्यते तेषां फल-त्यागः; यथा वन्ध्यायाः  
-पुत्र-त्यागः नैष दोषः; नित्यानाम् अपि कर्मणां भगवता फलवत्त्वस्य इष्टत्वात्।  
-वक्ष्यति हि भगवान् अनिष्टमिष्टं मिश्रं च (गीता 18।12) इति न तु संन्यासिनाम् (गीता 18।12) इति च।  
-संन्यासिनाम् एव हि केवलं कर्म-फलासंबन्धं दर्शयन् असंन्यासिनां नित्य-कर्म-फल-प्राप्तिम् भवत्य् अत्यागिनां प्रेत्य (गीता 18।12) इति दर्शयति॥
-</details>
+शब्दार्थम्; अनुष्ठेयत्वेन प्राप्तस्य अनुष्ठानम्; **कवयः** पण्डिताः केचित् **विदुः** विजानन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-**Sanskrit Commentary By Sri Shankaracharya**
-
-॥18.2॥ --,**काम्यानाम्** अश्वमेधादीनां **कर्मणां न्यासं संन्यास**शब्दार्थम्; अनुष्ठेयत्वेन प्राप्तस्य अनुष्ठानम्; **कवयः** पण्डिताः केचित् **विदुः** विजानन्ति। नित्यनैमित्तिकानाम् अनुष्ठीयमानानां सर्वकर्मणाम् आत्मसंबन्धितया प्राप्तस्य फलस्य परित्यागः सर्वकर्मफलत्यागः तं **प्राहुः** कथयन्ति **त्यागं** त्यागशब्दार्थं **विचक्षणाः** पण्डिताः। यदि काम्यकर्मपरित्यागः फलपरित्यागो वा अर्थः वक्तव्यः; सर्वथा परित्यागमात्रं संन्यासत्यागशब्दयोः एकः अर्थः स्यात्; न घटपटशब्दाविव जात्यन्तरभूतार्थौ॥  
-  
-ननु नित्यनैमित्तिकानां कर्मणां फलमेव नास्ति इति आहुः। कथम् उच्यते तेषां फलत्यागः; यथा वन्ध्यायाः पुत्रत्यागः नैष दोषः; नित्यानामपि कर्मणां भगवता फलवत्त्वस्य इष्टत्वात्। वक्ष्यति हि भगवान् अनिष्टमिष्टं मिश्रं च (गीता 18।12) इति न तु संन्यासिनाम् (गीता 18।12) इति च। संन्यासिनामेव हि केवलं कर्मफलासंबन्धं दर्शयन् असंन्यासिनां नित्यकर्मफलप्राप्तिम् भवत्यत्यागिनां प्रेत्य (गीता 18।12) इति दर्शयति॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.2 Some kavayah, learned ones; viduh, know; sannyasam, sannyasa, the
-meaning of the word sannyasa, the non-performance of what comes as a
-duty; to be the nyasam, giving up; karmanam, of actions; kamyanam, done
-with a desire for reward, e.g. Horse-sacrifice etc.
-Sarva-karma-phala-tyagah, abandonment of the results of all actions,
-means the giving up of the results accruing to oneself from all actions-
-the daily obligatory and the occasional (nitya and naimittika) that are
-performed. Vicaksanah, the adepts, the learned ones; prahuh, call, speak
-of that; as tyagam, tyaga, as the meaning of the word tyaga. Even if
-'the giving up of actions for desired results' or 'the abandonment of
-results' be the intended meaning, in either case the one meaning of the
-words sannyasa and tyaga amounts only to tyaga (giving up); they do not
-imply distinct categories as do the words 'pot' and 'cloth'. Objection:
-Well, is it not that they say the daily obligatory (nitya) and the
-occasional (naimittika) rites and duties have no results at all; How is
-the giving up of their results spoken of-like the abandoning of a son of
-a barren woman;! Reply: This defect does not desire. It is the intention
-of the Lord that the nitya-karmas (daily obligatory duties) also have
-results; for the Lord will say, 'The threefold results of actions-the
-undesirable, the desirable and the mixed-accrue after death to those who
-do not resort to tyaga', and also, 'but never to those who resort to
-sannyasa (monks)' (12). Indeed, by showing that, it is only in the case
-of sannyasins (monks) alone that there is no connection with the results
-of actions, the Lord asserts in, '৷৷.accrue after death to those who do
-not resort to tyaga (renunciation)' (abid.), that the result of daily
-obligatory (nitya) duties accrue to those who are not sannyasins
-(monks).
+18.2 Some kavayah, learned ones; viduh, know; sannyasam, sannyasa, the meaning of the word sannyasa, the non-performance of what comes as a duty; to be the nyasam, giving up; karmanam, of actions; kamyanam, done with a desire for reward, e.g.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-**Hindi Translation Of Sri Shankaracharya's Sanskrit Commentary By Sri
-Harikrishnadas Goenka**
+॥18.2॥
 
-॥18.2॥ पहले अध्यायोंमें जिनका जगहजगह निर्देश किया गया है; वे संन्यास और
-त्याग -- दोनों शब्द स्पष्टार्थयुक्त नहीं हैं; इसलिये ( उनका स्पष्ट अर्थ
-जाननेकी इच्छासे ) पूछनेवाले अर्जुनको उनका निर्णय सुनानेके लिये
-श्रीभगवान् बोले --, कितने ही बुद्धिमान -- पण्डित लोग; अश्वमेधादि सकाम
-कर्मोंके त्यागको संन्यास समझते हैं अर्थात् कर्तव्यरूपसे प्राप्त (
-शास्त्रविहित ) सकाम कर्मोंके न करनेको संन्यास शब्दका अर्थ समझते हैं। कुछ
-विचक्षण पण्डितजन अनुष्ठान किये जानेवाले नित्यनैमित्तिक सम्पूर्ण
-कर्मोंके; अपनेसे सम्बन्ध रखनेवाले फलका परित्याग करनारूप जो
-सर्वकर्मफलत्याग है; उसे ही त्याग कहते हैं; अर्थात् त्याग शब्दका वे ऐसा
-अभिप्राय बतलाते हैं। कहनेका अभिप्राय; चाहे काम्य कर्मोंका ( स्वरूपसे )
-त्याग करना हो और चाहे समस्त कर्मोंका फल छोड़ना ही हो; सभी प्रकारसे
-संन्यास और त्याग इन दोनों शब्दोंका अर्थ तो; एकमात्र त्याग ही है। ये
-दोनों शब्द घड़ा और वस्त्र आदि शब्दोंकी भाँति भिन्न जातीय अर्थके बोधक
-नहीं हैं। पू₀ -- जब ऐसा कहा जाता है; कि नित्य और नैमित्तिक कर्मोंका तो
-फल ही नहीं होता; फिर यहां वन्ध्याके पुत्रत्यागकी भाँति; उनके फलका त्याग
-करनेके लिये कैसे कहा जाता है उ₀ -- नित्यकर्मोंका भी फल होता है -- यह बात
-भगवान्को इष्ट है; इसलिये यह दोष नहीं है। क्योंकि भगवान् स्वयं कहेंगे कि
-मरनेके बाद कर्मोंका अच्छाबुरा और मिला हुआ फल असंन्यासियोंको होता
-है;,संन्यासियोंको नहीं इस प्रकार वहाँ केवल संन्यासियोंके लिये कर्मफलकी
-अभाव दिखाकर; असंन्यासियोंके लिये कर्मफलकी प्राप्ति अवश्यम्भावी
-दिखलायेंगे।
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-**Sanskrit Commentary By Sri Anandgiri**
+॥18.2॥ ननु पूर्वेष्व् अध्यायेषु तत्र तत्र संन्यास-त्यागयोर् उक्तत्वात्किमिति पुनस्तौ पृच्छ्येते ज्ञाते तदयोगात्तत्राह -- **तत्र तत्रेति।** न निर्लुण्ठितार्थौ न निकृष्टार्थौ न विविक्तार्थावित्यर्थः। बुभुत्सया प्रश्नस्य प्रवृत्तत्वात् प्रष्टुर् अभिप्रायं प्रश्नेन प्रतिपद्य भगवानुत्तरमुक्तवानित्याह -- **अत इति।** पक्ष-द्वयोपन्यासेन संन्यास-त्याग-शब्दयोर् अर्थ-भेदं कथयति -- **काम्यानाम् इति।**
 
-॥18.2॥ ननु पूर्वेष्व् अध्यायेषु तत्र तत्र संन्यास-त्यागयोर् उक्तत्वात्किमिति
-पुनस्तौ पृच्छ्येते ज्ञाते तदयोगात्तत्राह -- **तत्र तत्रेति।** न
-निर्लुण्ठितार्थौ न निकृष्टार्थौ न विविक्तार्थावित्यर्थः।  
-बुभुत्सया
-प्रश्नस्य प्रवृत्तत्वात् प्रष्टुर् अभिप्रायं प्रश्नेन प्रतिपद्य
-भगवानुत्तरमुक्तवानित्याह -- **अत इति।** पक्ष-द्वयोपन्यासेन
-संन्यास-त्याग-शब्दयोर् अर्थ-भेदं कथयति -- **काम्यानाम् इति।** तत् किम् इदानीं
-संन्यास-त्याग-शब्दयोर् आत्यन्तिकं भिन्नार्थत्वं तथा प्रसिद्धि-विरोधः
-स्याद् इत्याशङ्क्यावान्तर-भेदे ऽपि नात्यन्तिकभेदोऽस्तीत्याह -- **यदीति।**
-पुत्राभावाद् वन्ध्यायास् तत्-त्यागा-योगवन्नित्य-नैमित्तिक-कर्मणामफलानां
-फलत्यागानुपपत्तेर् उक्तस् त्याग-शब्दार्थो न सिद्ध्यतीति शङ्कते --
-**नन्व् इति।** नित्य-नैमित्तिक-कर्म-फलस्य
-वन्ध्या-पुत्र-सादृश्याभावात् तत्-त्याग-संभवाद् उक्तस् त्याग-शब्दार्थः संभवतीति
-समाधत्ते -- **नैष दोष इति।** भगवता तेषां फलवत्त्वमिष्टमित्यत्र
-वाक्य-शेषम् अनुकूलयति -- **वक्ष्यतीति।** तर्हि संन्यासिनाम् असंन्यासिनां च
-नित्याद्य्-अनुष्ठायिनाम् अविशेषेण तत्फलं स्याद् इति चेन्नैवेत्याह --
-**नत्विति।** वक्ष्यतीत्यनुकर्षणं च कारार्थः।  
-प्रसक्तस्य वचसो ऽर्थं
-प्रकृतोपयोगित्वेन संगृह्य स्मारयति -- **संन्यासिनाम् इति।**
+</details>
+
+</details>
+
+  
+नित्य-नैमित्तिकानाम् अनुष्ठीयमानानां  
+सर्व-कर्मणाम् आत्म-संबन्धितया प्राप्तस्य फलस्य परित्यागः  
+सर्व-कर्म-फल-त्यागः तं **प्राहुः** कथयन्ति **त्यागं**  
+त्याग-शब्दार्थं **विचक्षणाः** पण्डिताः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Horse-sacrifice etc. Sarva-karma-phala-tyagah, abandonment of the results of all actions, means the giving up of the results accruing to oneself from all actions- the daily obligatory and the occasional (nitya and naimittika) that are performed. Vicaksanah, the adepts, the learned ones; prahuh, call, speak of that; as tyagam, tyaga, as the meaning of the word tyaga.
+
+</details>
+
+</details>
+
+  
+यदि काम्य-कर्म-परित्यागः फल-परित्यागो वा अर्थः वक्तव्यः;  
+सर्वथा परित्याग-मात्रं संन्यास-त्याग-शब्दयोः एकः अर्थः स्यात्; न घट-पट-शब्दाव् इव जात्यन्तर-भूतार्थौ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Even if 'the giving up of actions for desired results' or 'the abandonment of results' be the intended meaning, in either case the one meaning of the words sannyasa and tyaga amounts only to tyaga (giving up); they do not imply distinct categories as do the words 'pot' and 'cloth'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पहले अध्यायोंमें जिनका जगहजगह निर्देश किया गया है; वे संन्यास और त्याग -- दोनों शब्द स्पष्टार्थयुक्त नहीं हैं; इसलिये ( उनका स्पष्ट अर्थ जाननेकी इच्छासे ) पूछनेवाले अर्जुनको उनका निर्णय सुनानेके लिये श्रीभगवान् बोले --, कितने ही बुद्धिमान -- पण्डित लोग; अश्वमेधादि सकाम कर्मोंके त्यागको संन्यास समझते हैं अर्थात् कर्तव्यरूपसे प्राप्त ( शास्त्रविहित ) सकाम कर्मोंके न करनेको संन्यास शब्दका अर्थ समझते हैं। कुछ विचक्षण पण्डितजन अनुष्ठान किये जानेवाले नित्यनैमित्तिक सम्पूर्ण कर्मोंके; अपनेसे सम्बन्ध रखनेवाले फलका परित्याग करनारूप जो सर्वकर्मफलत्याग है; उसे ही त्याग कहते हैं; अर्थात् त्याग शब्दका वे ऐसा अभिप्राय बतलाते हैं। कहनेका अभिप्राय; चाहे काम्य कर्मोंका ( स्वरूपसे ) त्याग करना हो और चाहे समस्त कर्मोंका फल छोड़ना ही हो; सभी प्रकारसे संन्यास और त्याग इन दोनों शब्दोंका अर्थ तो; एकमात्र त्याग ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत् किम् इदानीं संन्यास-त्याग-शब्दयोर् आत्यन्तिकं भिन्नार्थत्वं तथा प्रसिद्धि-विरोधः स्याद् इत्याशङ्क्यावान्तर-भेदे ऽपि नात्यन्तिकभेदोऽस्तीत्याह -- **यदीति।**
+
+</details>
+
+</details>
+
+  
+  
+ननु नित्य-नैमित्तिकानां कर्मणां फलम् एव नास्ति इति आहुः।   
+कथम् उच्यते तेषां फल-त्यागः; यथा वन्ध्यायाः  
+पुत्र-त्यागः नैष दोषः; नित्यानाम् अपि कर्मणां भगवता फलवत्त्वस्य इष्टत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, is it not that they say the daily obligatory (nitya) and the occasional (naimittika) rites and duties have no results at all; How is the giving up of their results spoken of-like the abandoning of a son of a barren woman;! Reply: This defect does not desire.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ये दोनों शब्द घड़ा और वस्त्र आदि शब्दोंकी भाँति भिन्न जातीय अर्थके बोधक नहीं हैं। पू₀ -- जब ऐसा कहा जाता है; कि नित्य और नैमित्तिक कर्मोंका तो फल ही नहीं होता; फिर यहां वन्ध्याके पुत्रत्यागकी भाँति; उनके फलका त्याग करनेके लिये कैसे कहा जाता है उ₀ -- नित्यकर्मोंका भी फल होता है -- यह बात भगवान्को इष्ट है; इसलिये यह दोष नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुत्राभावाद् वन्ध्यायास् तत्-त्यागा-योगवन्नित्य-नैमित्तिक-कर्मणामफलानां फलत्यागानुपपत्तेर् उक्तस् त्याग-शब्दार्थो न सिद्ध्यतीति शङ्कते -- **नन्व् इति।** नित्य-नैमित्तिक-कर्म-फलस्य वन्ध्या-पुत्र-सादृश्याभावात् तत्-त्याग-संभवाद् उक्तस् त्याग-शब्दार्थः संभवतीति समाधत्ते -- **नैष दोष इति।** भगवता तेषां फलवत्त्वमिष्टमित्यत्र वाक्य-शेषम् अनुकूलयति -- **वक्ष्यतीति।**
+
+</details>
+
+</details>
+
+  
+वक्ष्यति हि भगवान् अनिष्टमिष्टं मिश्रं च (गीता 18।12) इति न तु संन्यासिनाम् (गीता 18।12) इति च।   
+संन्यासिनाम् एव हि केवलं कर्म-फलासंबन्धं दर्शयन् असंन्यासिनां नित्य-कर्म-फल-प्राप्तिम् भवत्य् अत्यागिनां प्रेत्य (गीता 18।12) इति दर्शयति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is the intention of the Lord that the nitya-karmas (daily obligatory duties) also have results; for the Lord will say, 'The threefold results of actions-the undesirable, the desirable and the mixed-accrue after death to those who do not resort to tyaga', and also, 'but never to those who resort to sannyasa (monks)' (12). Indeed, by showing that, it is only in the case of sannyasins (monks) alone that there is no connection with the results of actions, the Lord asserts in, '৷৷.accrue after death to those who do not resort to tyaga (renunciation)' (abid.), that the result of daily obligatory (nitya) duties accrue to those who are not sannyasins (monks).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि भगवान् स्वयं कहेंगे कि मरनेके बाद कर्मोंका अच्छाबुरा और मिला हुआ फल असंन्यासियोंको होता है;,संन्यासियोंको नहीं इस प्रकार वहाँ केवल संन्यासियोंके लिये कर्मफलकी अभाव दिखाकर; असंन्यासियोंके लिये कर्मफलकी प्राप्ति अवश्यम्भावी दिखलायेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि संन्यासिनाम् असंन्यासिनां च नित्याद्य्-अनुष्ठायिनाम् अविशेषेण तत्फलं स्याद् इति चेन्नैवेत्याह -- **नत्विति।** वक्ष्यतीत्यनुकर्षणं च कारार्थः। प्रसक्तस्य वचसो ऽर्थं प्रकृतोपयोगित्वेन संगृह्य स्मारयति -- **संन्यासिनाम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
-
-**Sanskrit Commentary By Sri Neelkanth**
 
 ॥18.2॥ अत्रोत्तरं श्री-भगवानुवाच -- **काम्यानाम् इति।** काम्यानां रागतः
 प्राप्तानां पुत्र-कामेष्ट्यादीनां न तु फलस्य कामनाविषयत्वात् सर्वस्य
@@ -155,8 +163,6 @@ Harikrishnadas Goenka**
 </details>
 
 <details><summary>धनपतिः</summary>
-
-**Sanskrit Commentary By Sri Dhanpati**
 
 ॥18.2॥ एवं पृष्टो ज्ञातार्जुनाभिप्रायः सर्वेष्व् अध्यायेषु तत्र-तत्र
 निर्दिष्टौ संन्यास-त्याग-शब्दौ न विविक्तार्थावित्यतः प्रश्नौचित्यं मत्वा
@@ -210,8 +216,6 @@ Harikrishnadas Goenka**
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
-
-**Sanskrit Commentary By Sri Madhusudan Saraswati**
 
 ॥18.2॥ तत्रान्तिमस्य सूची-कटाह-न्यायेन निराकरणायोत्तरं श्री-भगवानुवाच --
 काम्यानाम् इति।  
@@ -415,5 +419,4 @@ Sages understand 'samnyâsa' to be the renouncement of interested works; the aba
 कंथमुपपद्यते इति चेन्न, नित्यादि-कर्मणाम् अपि फलवत्त्व-प्रदर्शनाद् अनिष्टमिष्टं मिश्रं चेत्यादिना ।  
 अविदुषः कर्म-फल-त्याग एव त्याग-शब्दार्थो न कर्म-त्याग  
 इति मतान्तरमुपन्यस्यति-
-</details>
 </details>

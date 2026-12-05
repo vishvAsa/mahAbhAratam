@@ -6,46 +6,29 @@ title = "14 यदा सत्त्वे"
 
 ॥14.14॥ --,**यदा सत्त्वे प्रवृद्धे** उद्भूते **तु प्रलयं** मरणं **याति** प्रतिपद्यते **  
 देहभृत्** आत्मा; **तदा उत्तम-विदां** महद्-आदि-तत्त्व-विदाम् इत्य् एतत्; **लोकान् अमलान्** मल-रहितान् **प्रतिपद्यते** प्राप्नोति इत्य् एतत्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.14॥ --,**यदा सत्त्वे प्रवृद्धे** उद्भूते **तु प्रलयं** मरणं **याति** प्रतिपद्यते **देहभृत्** आत्मा; **तदा उत्तमविदां** महदादितत्त्वविदाम् इत्येतत्; **लोकान् अमलान्** मलरहितान् **प्रतिपद्यते** प्राप्नोति इत्येतत्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.14 Yada, when; deha-bhrt, an embodied one, the soul; yati, undergoes;
-pralayam, death; sattve pravrddhe, while sattva is predominant; tu,
-exclusively; \[Tu is used to exclude rajas and tamas.-S.\] tada, then;
-pratipadyate, he attains, i.e. gains; the amalan, tainless, stainless;
-lokan, worlds; \[The worlds of Brahma, etc., which are free from the
-impurity of predominance either of rajas or tamas.\] uttamavidam, of
-those who know the highest, i.e. of those who have known the
-principles-mahat and the rest.
+14.14 Yada, when; deha-bhrt, an embodied one, the soul; yati, undergoes; pralayam, death; sattve pravrddhe, while sattva is predominant; tu, exclusively; \[Tu is used to exclude rajas and tamas.-S.\] tada, then; pratipadyate, he attains, i.e. gains; the amalan, tainless, stainless; lokan, worlds; \[The worlds of Brahma, etc., which are free from the impurity of predominance either of rajas or tamas.\] uttamavidam, of those who know the highest, i.e. of those who have known the principles-mahat and the rest.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.14॥ मरणसमयकी अवस्थाके द्वारा जो फल मिलता है; वह सब भी आसक्ति और
-रागसे ही होनेवाला तथा गुणजन्य ही होता है; यह दिखानेके लिये कहते हैं --,
-जब यह शरीरधारी जीव; सत्त्वगुणकी वृद्धिमें मृत्युको प्राप्त होता है; तब
-उत्तम तत्त्वको जाननेवालोंके अर्थात् महत्तत्त्वादिको जाननेवालोंके निर्मल
--- मलरहित लोकोंको प्राप्त होता है।
+॥14.14॥ मरणसमयकी अवस्थाके द्वारा जो फल मिलता है; वह सब भी आसक्ति और रागसे ही होनेवाला तथा गुणजन्य ही होता है; यह दिखानेके लिये कहते हैं --, जब यह शरीरधारी जीव; सत्त्वगुणकी वृद्धिमें मृत्युको प्राप्त होता है; तब उत्तम तत्त्वको जाननेवालोंके अर्थात् महत्तत्त्वादिको जाननेवालोंके निर्मल -- मलरहित लोकोंको प्राप्त होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.14॥ सात्त्विकादीनां भावानां पार-लौकिकं फल-विभागमुदाहरति --
-**मरणेति।** सङ्गः सक्ती रागस् तृष्णा तद् बलाद् अनुष्ठान-द्वारा
-लभ्यमानमित्यर्थः।  
-गौणं सत्त्वादि-गुण-प्रयुक्तम् इति यावत्।  
-तत्र
-सत्त्व-गुण-वृद्धि-कृत-फल-विशेषम् आह -- **यद् एति।**
-मल-रहिताव्रजस्-तमसोर् अन्यतरस्योद्भवो मलं तेन
-रहितानागमसिद्धान् ब्रह्म-लोकादीनित्यर्थः।
+॥14.14॥ सात्त्विकादीनां भावानां पार-लौकिकं फल-विभागमुदाहरति -- **मरणेति।** सङ्गः सक्ती रागस् तृष्णा तद् बलाद् अनुष्ठान-द्वारा लभ्यमानमित्यर्थः। गौणं सत्त्वादि-गुण-प्रयुक्तम् इति यावत्। तत्र सत्त्व-गुण-वृद्धि-कृत-फल-विशेषम् आह -- **यद् एति।** मल-रहिताव्रजस्-तमसोर् अन्यतरस्योद्भवो मलं तेन रहितानागमसिद्धान् ब्रह्म-लोकादीनित्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -128,5 +111,4 @@ If the embodied one meets death when Sattva is predominant, then he attains to t
 तदोत्तमान् हिरण्य-गर्भादीन् विदन्तीत्युत्तम् अविदः, तेषां ये लोकाः  
 अमलाः सुख-भोग-स्थान-विशेषास्तान् लोकान् प्रतिपद्यते ।  
 रजस्-तमसोरेद्रके मरणं प्रपन्नस्य फल-विशेषं विवृणोति—
-</details>
 </details>

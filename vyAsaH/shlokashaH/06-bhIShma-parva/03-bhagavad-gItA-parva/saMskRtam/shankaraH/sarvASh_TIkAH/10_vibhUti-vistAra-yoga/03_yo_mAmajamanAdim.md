@@ -9,48 +9,49 @@ title = "03 यो मामजमनादिम्"
 अतः अहम् अजः अनादिश् च अनादित्वम् अजत्वे हेतुः;  
 तं माम् अजम् अनादिं च यः **वेत्ति** विजानाति **  
 लोक-महेश्वरं** लोकानां महान्तम् ईश्वरं तुरीयम् अज्ञान तत्-कार्य-वर्जितम् **असंमूढः** संमोह-वर्जितः **सः मर्त्येषु** मनुष्येषु; **  
-सर्व-पापैः** सर्वैः पापैः मति-पूर्वामतिपूर्व-कृतैः **प्रमुच्यते** प्रमोक्ष्यते॥  
-इतश्चाहं महेश्वरो लोकानाम् --,
-</details>
+सर्व-पापैः** सर्वैः पापैः मति-पूर्वामतिपूर्व-कृतैः **प्रमुच्यते** प्रमोक्ष्यते॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.3॥ --,**यः माम् अजम् अनादिं** च; यस्मात् अहम् आदिः देवानां महर्षीणां च; न मम अन्यः आदिः विद्यते अतः अहम् अजः अनादिश्च अनादित्वम् अजत्वे हेतुः; तं माम् अजम् अनादिं च यः **वेत्ति** विजानाति **लोकमहेश्वरं** लोकानां महान्तम् ईश्वरं तुरीयम् अज्ञानतत्कार्यवर्जितम् **असंमूढः** संमोहवर्जितः **सः मर्त्येषु** मनुष्येषु; **सर्वपापैः** सर्वैः पापैः मतिपूर्वामतिपूर्वकृतैः **प्रमुच्यते** प्रमोक्ष्यते॥ इतश्चाहं महेश्वरो लोकानाम् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.3 Yah, he who; vetti, knows; mam, Me; ajam, the birthless; and
-anadim, the beginningless: Since I am the source of the gods and the
-great sages, and nothing else exists as My origin, therefore I am
-birthless and beginningless. Being without an origin is the cause of
-being birthless. He who knows Me who am thus birthless and
-beginningless, and loka-maheswaram, the great Lord of the worlds, the
-transcendental One devoid of ignorance and its effects; sah, he; the
-asammudhah, undeluded one; martyesu, among mortals, among human beings;
-pramucyate, becomes freed; sarva-papaih, from all sins-committed
-knowingly or unknowingly. 'For the following reason also I am the great
-Lord of the worlds:'
+10.3 Yah, he who; vetti, knows; mam, Me; ajam, the birthless; and anadim, the beginningless: Since I am the source of the gods and the great sages, and nothing else exists as My origin, therefore I am birthless and beginningless. Being without an origin is the cause of being birthless. He who knows Me who am thus birthless and beginningless, and loka-maheswaram, the great Lord of the worlds, the transcendental One devoid of ignorance and its effects; sah, he; the asammudhah, undeluded one; martyesu, among mortals, among human beings; pramucyate, becomes freed; sarva-papaih, from all sins-committed knowingly or unknowingly. 'For the following reason also I am the great Lord of the worlds:'
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.3॥ तथा --, क्योंकि मैं महर्षियोंका और देवोंका आदिकारण हूँ; मेरा आदि
-दूसरा कोई नहीं है; इसलिये मैं अजन्मा और अनादि हूँ। अनादित्व ही जन्मरहित
-होनेमें कारण है। इस प्रकार जो मुझे जन्मरहित अनादि और लोकोंका महान् ईश्वर
-अर्थात् अज्ञान और उसके कार्यसे रहित ( जाग्रत; स्वप्न; सुषुप्ति -- इन
-तीनों अवस्थाओंसे अतीत ) चतुर्थ अवस्थायुक्त जानता है; वह ( इस प्रकार
-जाननेवाला ) मनुष्योंमें ज्ञानी है अर्थात् मोहसे रहित श्रेष्ठ पुरुष है और
-वह जानबूझकर किये हुए या बिना जाने किये हुए सभी पापोंसे मुक्त हो जाता है।
+॥10.3॥ तथा --, क्योंकि मैं महर्षियोंका और देवोंका आदिकारण हूँ; मेरा आदि दूसरा कोई नहीं है; इसलिये मैं अजन्मा और अनादि हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.3॥ इतश्च कश्चिदेव भगवत्प्रभावं वेत्तीत्याह -- **किञ्चेति।** कोऽसौ
-प्रभावो भगवतो यं बहवो न विदुरित्यपेक्षायां पारमार्थिकं प्रभावं तद्धीफलं
-च कथयति -- **यो मामिति।** पदद्वयापौनरुक्त्यमाह -- **अनादित्वमिति।**
+॥10.3॥ इतश्च कश्चिदेव भगवत्प्रभावं वेत्तीत्याह -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+इतश्चाहं महेश्वरो लोकानाम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अनादित्व ही जन्मरहित होनेमें कारण है। इस प्रकार जो मुझे जन्मरहित अनादि और लोकोंका महान् ईश्वर अर्थात् अज्ञान और उसके कार्यसे रहित ( जाग्रत; स्वप्न; सुषुप्ति -- इन तीनों अवस्थाओंसे अतीत ) चतुर्थ अवस्थायुक्त जानता है; वह ( इस प्रकार जाननेवाला ) मनुष्योंमें ज्ञानी है अर्थात् मोहसे रहित श्रेष्ठ पुरुष है और वह जानबूझकर किये हुए या बिना जाने किये हुए सभी पापोंसे मुक्त हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कोऽसौ प्रभावो भगवतो यं बहवो न विदुरित्यपेक्षायां पारमार्थिकं प्रभावं तद्धीफलं च कथयति -- **यो मामिति।** पदद्वयापौनरुक्त्यमाह -- **अनादित्वमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -232,5 +233,4 @@ He who knows Me as unborn and beginningless, as the great Lord of the worlds, he
 ऽज्ञानम् उत्पद्यते पुंसां क्षयात् पापस्य कर्मणःऽ इति स्मरणात् सत्त्व-प्रथानया मद्-उपास्त्या  
 सर्व-पाप-विनिर्मुक्तः सन् ज्ञानं प्राप्य मुक्तो भवतीत्यर्थः ।  
 स्वोपास्त्या सर्व-पाप-विनिर्मुक्तानां मुमुक्षूणां स्वस्माद् एव ज्ञान-साधनं च भवतीत्याह—
-</details>
 </details>

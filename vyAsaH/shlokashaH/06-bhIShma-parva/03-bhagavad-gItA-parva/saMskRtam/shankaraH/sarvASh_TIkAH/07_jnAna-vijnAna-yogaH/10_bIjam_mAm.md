@@ -4,43 +4,32 @@ title = "10 बीजम् माम्"
 
 <details><summary>शङ्करः</summary>
 
-॥7.10॥ **बीजं** प्ररोह-कारणं **मां विद्धि सर्व-भूतानां** हे **पार्थ सनातनं** चिरन्तनम्।  
+॥7.10॥ **बीजं** प्ररोह-कारणं **मां विद्धि सर्व-भूतानां** हे **पार्थ सनातनं** चिरन्तनम्।   
 किञ्च **बुद्धिः** विवेक-शक्तिः अन्तःकरणस्य **बुद्धिमतां** विवेक-शक्तिमताम् **अस्मि  
 तेजः** प्रागल्भ्यं तद्वतां **तेजस्विनाम् अहम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.10॥ **बीजं** प्ररोहकारणं **मां विद्धि सर्वभूतानां** हे **पार्थ सनातनं** चिरन्तनम्। किञ्च **बुद्धिः** विवेकशक्तिः अन्तःकरणस्य **बुद्धिमतां** विवेकशक्तिमताम् **अस्मि तेजः** प्रागल्भ्यं तद्वतां **तेजस्विनाम् अहम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.10 O Partha, viddhi, know, mam, Me; to be the sanatanam, eternal;
-bijam, seed, the source of growth; sarva-bhutanam, of all beings.
-Besides, I am the buddhih, intellect, the power of discrimination of the
-mind; buddhimatam, of the intelligent, of people having the power of
-discrimination. I am the tejah, courage; tejasvinam, of the courageous,
-of those possessed of that.
+7.10 O Partha, viddhi, know, mam, Me; to be the sanatanam, eternal; bijam, seed, the source of growth; sarva-bhutanam, of all beings. Besides, I am the buddhih, intellect, the power of discrimination of the mind; buddhimatam, of the intelligent, of people having the power of discrimination. I am the tejah, courage; tejasvinam, of the courageous, of those possessed of that.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.10॥ हे पार्थ मुझे तू सब भूतोंका सनातन पुरातन बीज अर्थात् उनकी
-उत्पत्तिका मूल कारण जान। तथा मैं ही बुद्धिमानोंकी बुद्धि अर्थात्
-विवेकशक्ति और तेजस्वियों अर्थात् प्रभावशाली पुरुषोंका तेज प्रभाव हूँ।
+॥7.10॥ हे पार्थ मुझे तू सब भूतोंका सनातन पुरातन बीज अर्थात् उनकी उत्पत्तिका मूल कारण जान। तथा मैं ही बुद्धिमानोंकी बुद्धि अर्थात् विवेकशक्ति और तेजस्वियों अर्थात् प्रभावशाली पुरुषोंका तेज प्रभाव हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.10॥ ननु सर्वाणि भूतानि स्व-कारणे प्रोतानि कथं तेषां त्वयि प्रोतत्वं
-तत्राह **बीजम् इति।** बीजान्तरापेक्षयानवस्थां वारयति **सनातनम् इति।**
-चैतन्यस्याभिव्यञ्जकं तत्त्व-निश्चय-सामर्थ्यं बुद्धिस् तद्वतां या
-बुद्धिस् तद् भूते मयि सर्वे बुद्धिम् अन्तः प्रोता भवन्तीत्याह **कि़ञ्चेति।**
-प्रागल्भ्यवतां यत् प्रागल्भ्यं तद् भूते मयि तद्वन्तः प्रोता इत्य् आह **तेज
-इति।** तद् धि प्रागल्भ्यं यत् पराभिभव-सामर्थ्यं परैश्चाप्रधृष्यत्वम्।
+॥7.10॥ ननु सर्वाणि भूतानि स्व-कारणे प्रोतानि कथं तेषां त्वयि प्रोतत्वं तत्राह **बीजम् इति।** बीजान्तरापेक्षयानवस्थां वारयति **सनातनम् इति।** चैतन्यस्याभिव्यञ्जकं तत्त्व-निश्चय-सामर्थ्यं बुद्धिस् तद्वतां या बुद्धिस् तद् भूते मयि सर्वे बुद्धिम् अन्तः प्रोता भवन्तीत्याह **कि़ञ्चेति।** प्रागल्भ्यवतां यत् प्रागल्भ्यं तद् भूते मयि तद्वन्तः प्रोता इत्य् आह **तेज इति।** तद् धि प्रागल्भ्यं यत् पराभिभव-सामर्थ्यं परैश्चाप्रधृष्यत्वम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -202,5 +191,4 @@ Know Me, O Pârtha, as the eternal seed of all beings; I am the intelligence of 
 तथा तेजस्विनां सर्वोत्कृष्टं तेजः प्रागल्भ्यम् अहम् अस्मि;  
 सर्व-सामर्थ्य-रूपे मयि समर्थानां प्रोतत्वात् ।  
 बलकामावप्यहमेवेत्याह—
-</details>
 </details>

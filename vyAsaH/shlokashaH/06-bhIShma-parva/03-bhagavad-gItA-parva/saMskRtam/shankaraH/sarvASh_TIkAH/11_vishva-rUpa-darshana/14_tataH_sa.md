@@ -4,48 +4,72 @@ title = "14 ततः स"
 
 <details><summary>शङ्करः</summary>
 
-॥11.14॥ --,**ततः** तं दृष्ट्वा **सः** विस्मयेन आविष्टः **विस्मयाविष्टः** हृष्टानि रोमाणि यस्य **सः** अयं **हृष्टरोमा** च अभवत् **धनं-जयः।** **प्रणम्य** प्रकर्षेण नमनं कृत्वा  
-प्रह्वीभूतः सन् **शिरसा देवं** विश्वरूप-धरं **कृताञ्जलिः**  
-नमस्कारार्थं संपुटी-कृतहस्तः सन् **अभाषत** उक्तवान्॥  
-कथम् यत् त्वया दर्शितं विश्वरूपम्; तत् अहं पश्यामीति  
-स्वानुभवमाविष्कुर् वन् अर्जुन उवाच --,**अर्जुन उवाच --,**
-</details>
+॥11.14॥ --,**ततः** तं दृष्ट्वा **सः** विस्मयेन आविष्टः **विस्मयाविष्टः** हृष्टानि रोमाणि यस्य **सः** अयं **हृष्टरोमा** च अभवत् **धनं-जयः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.14॥ --,**ततः** तं दृष्ट्वा **सः** विस्मयेन आविष्टः **विस्मयाविष्टः** हृष्टानि रोमाणि यस्य **सः** अयं **हृष्टरोमा** च अभवत् **धनंजयः।** **प्रणम्य** प्रकर्षेण नमनं कृत्वा प्रह्वीभूतः सन् **शिरसा देवं** विश्वरूपधरं **कृताञ्जलिः** नमस्कारार्थं संपुटीकृतहस्तः सन् **अभाषत** उक्तवान्॥ कथम् यत् त्वया दर्शितं विश्वरूपम्; तत् अहं पश्यामीति स्वानुभवमाविष्कुर्वन् अर्जुन उवाच --,**अर्जुन उवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.14 Tatah, then, having seen Him; sah, he, Dhananjaya; became
-vismaya-avistah, filled with wonder; and hrsta-roma, had his hairs
-standing on end. Becoming filled with humility, pranamya, bowing down,
-bowing down fully; \[With abundant respect and devotion.\] sirasa, with
-his head; devam, to the Lord, who had assumed the Cosmic form; abhasata,
-he said; krta-anjalih, with folded hands, with palms joined in
-salutation: How; 'I am seeing the Cosmic form that has been revealed by
-You'-thus expressing his own experience,
+11.14 Tatah, then, having seen Him; sah, he, Dhananjaya; became vismaya-avistah, filled with wonder; and hrsta-roma, had his hairs standing on end.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.14॥ फिर; उसको देखकर वह धनंजय आश्चर्ययुक्त और प्रफुल्लित रोमवाला हो
-गया अर्थात् उसके रोंगटे खड़े हो गये; फिर वह विश्वरूपधारी परमात्मदेवको
-शिरसे प्रणाम करके अर्थात् नम्रतापूर्वक भली प्रकार नमस्कार करके पुनः
-नमस्कारके लिये हाथ जोड़कर बोला।  
-  
-,
+॥11.14॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.14॥ विश्वरूप-धरस्य भगवतस्तस्मिन्नेकी-भूत–जगतश्चोक्तविशेषणस्य
-दर्शनानन्तरं किमकरोदित्य् अपेक्षायाम् आह -- **तत इति।**
-आश्चर्य-बुद्धिर् विस्मयः; रोम्णां हृष्टत्वं पुलकितत्वं; प्रकर्षो
-भक्तिश्रद्धयोर् अतिशयः।
+॥11.14॥
+
+</details>
+
+</details>
+
+**प्रणम्य** प्रकर्षेण नमनं कृत्वा  
+प्रह्वीभूतः सन् **शिरसा देवं** विश्वरूप-धरं **कृताञ्जलिः**  
+नमस्कारार्थं संपुटी-कृतहस्तः सन् **अभाषत** उक्तवान्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Becoming filled with humility, pranamya, bowing down, bowing down fully; \[With abundant respect and devotion.\] sirasa, with his head; devam, to the Lord, who had assumed the Cosmic form; abhasata, he said; krta-anjalih, with folded hands, with palms joined in salutation: How; 'I am seeing the Cosmic form that has been revealed by You'-thus expressing his own experience,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विश्वरूप-धरस्य भगवतस्तस्मिन्नेकी-भूत–जगतश्चोक्तविशेषणस्य दर्शनानन्तरं किमकरोदित्य् अपेक्षायाम् आह -- **तत इति।**
+
+</details>
+
+</details>
+
+  
+कथम् यत् त्वया दर्शितं विश्वरूपम्; तत् अहं पश्यामीति  
+स्वानुभवमाविष्कुर् वन् अर्जुन उवाच --,**अर्जुन उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर; उसको देखकर वह धनंजय आश्चर्ययुक्त और प्रफुल्लित रोमवाला हो गया अर्थात् उसके रोंगटे खड़े हो गये; फिर वह विश्वरूपधारी परमात्मदेवको शिरसे प्रणाम करके अर्थात् नम्रतापूर्वक भली प्रकार नमस्कार करके पुनः नमस्कारके लिये हाथ जोड़कर बोला।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आश्चर्य-बुद्धिर् विस्मयः; रोम्णां हृष्टत्वं पुलकितत्वं; प्रकर्षो भक्तिश्रद्धयोर् अतिशयः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -114,5 +138,4 @@ Then he, Dhanañjaya, filled with amazement, with his hair standing on end, bowe
 हृष्टानि पुलकितानि रोमाणि यस्य सो ऽयं हृष्ट-रोमा सन् देवं देदीप्यमानं विष्णुं प्रणम्य  
 भक्ति-श्रद्धा ऽतिशयेन कृताञ्जलिः संपुटी-कृत-हस्तो भूत्वा ऽभाषत उक्तवान् ।  
 भगवद्-अनुग्रहात् तद् विश्व-रूपं यथा दृष्टं तथा स्वानुभवमाविष्कुर् वन् अर्जुन उवाच—पश्यामीति सप्तभिः ।
-</details>
 </details>

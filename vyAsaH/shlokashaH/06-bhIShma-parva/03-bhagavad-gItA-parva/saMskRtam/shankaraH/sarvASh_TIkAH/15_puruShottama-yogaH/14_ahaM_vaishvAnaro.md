@@ -7,67 +7,81 @@ title = "14 अहं वैश्वानरो"
 ॥15.14॥ -- **अहमे**व **वैश्वानरः** उदरस्थः अग्निः भूत्वा --  
 अयम् अग्निर् वैश्वानरो योऽयमन्तः पुरुषे येनेदम् अन्नं पच्यते (बृ0 उ₀ 5।9।1) इत्यादि-श्रुतेः  
 वैश्वानरः सन् प्राणिनां प्राणवतां **देहम् आश्रितः** प्रविष्टः **  
-प्राणापानसम् आयुक्तः** प्राणापानाभ्यां समायुक्तः संयुक्तः **पचामि** पक्तिं करोमि अन्नम् अशनं **चतुर्विधं** चतुष्-प्रकारं भोज्यं भक्ष्यं चोष्यं लेह्यं च।  
-भोक्ता वैश्वानरः अग्निः; अग्नेः भोज्यम् अन्नं सोमः;  
-तद् एतत् उभयम् अग्नीषोमौ सर्वम् इति पश्यतः अन्न-दोष-लेपः न भवति॥  
-किं च
---,
-</details>
+प्राणापानसम् आयुक्तः** प्राणापानाभ्यां समायुक्तः संयुक्तः **पचामि** पक्तिं करोमि अन्नम् अशनं **चतुर्विधं** चतुष्-प्रकारं भोज्यं भक्ष्यं चोष्यं लेह्यं च।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.14॥ -- **अहमे**व **वैश्वानरः** उदरस्थः अग्निः भूत्वा -- अयमग्निर्वैश्वानरो योऽयमन्तः पुरुषे येनेदमन्नं पच्यते (बृ0 उ₀ 5।9।1) इत्यादिश्रुतेः वैश्वानरः सन् प्राणिनां प्राणवतां **देहम् आश्रितः** प्रविष्टः **प्राणापानसमायुक्तः** प्राणापानाभ्यां समायुक्तः संयुक्तः **पचामि** पक्तिं करोमि अन्नम् अशनं **चतुर्विधं** चतुष्प्रकारं भोज्यं भक्ष्यं चोष्यं लेह्यं च। भोक्ता वैश्वानरः अग्निः; अग्नेः भोज्यम् अन्नं सोमः; तदेतत् उभयम् अग्नीषोमौ सर्वम् इति पश्यतः अन्नदोषलेपः न भवति॥ किं च
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.14 Bhutva, taking the form of; vaisvanarah, Vaisvanara, the fire in
-the stomach, mentioned in such Upanisadic texts as, 'This fire that is
-within man and digests the food (that is eaten) is Vaisvanara' (Br.
-5.9.1); becoming that Vaisvanara, and asritah, residing in, entering;
-deham, the bodies; praninam, of creatures, of living beings; aham, I
-Myself; prana-apana-samayuktah, in association \[i.e. kindled, inflamed,
-by Prana and Apana.\] with Prana and Apana; \[Prana-that vital force
-which goes upward and has its seat really in the heart (cf. Tai. Br.
-3.10.8.5), but it said to be located at the tip of the nose since its
-presence is directly felt there. Apana-that vital force which goes
-downward, below the navel, and has its seat in the organs of
-excertion.-Tr.\] pacami, digest; the caturvidham, four kinds of; annam,
-food-those that are eaten by masticating, swallowing, sucking and
-licking. The eater is the fire called Vaisvanara, and the eaten is the
-food Soma. One who looks upon all that there is as being these two, fire
-and Soma, is not affected by the impurity of food. Further,
+15.14 Bhutva, taking the form of; vaisvanarah, Vaisvanara, the fire in the stomach, mentioned in such Upanisadic texts as, 'This fire that is within man and digests the food (that is eaten) is Vaisvanara' (Br. 5.9.1); becoming that Vaisvanara, and asritah, residing in, entering; deham, the bodies; praninam, of creatures, of living beings; aham, I Myself; prana-apana-samayuktah, in association \[i.e. kindled, inflamed, by Prana and Apana.\] with Prana and Apana; \[Prana-that vital force which goes upward and has its seat really in the heart (cf. Tai. Br. 3.10.8.5), but it said to be located at the tip of the nose since its presence is directly felt there. Apana-that vital force which goes downward, below the navel, and has its seat in the organs of excertion.-Tr.\] pacami, digest; the caturvidham, four kinds of; annam, food-those that are eaten by masticating, swallowing, sucking and licking.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.14॥ तथा --, मैं ही; पेटमें रहनेवाला जठराग्नि होकर अर्थात् यह अग्नि
-वैश्वानर है जो कि पुरुषके भीतर स्थित है और जिससे यह ( खाया हुआ ) अन्न
-पचता है इत्यादि श्रुतियोंसे जिसका वर्णन किया गया है; वह वैश्वानर होकर;
-प्राणियोंके शरीरमें स्थित -- प्रविष्ट होकर प्राण और अपानवायुसे संयुक्त
-हुआ भक्ष्य; भोज्य; लेह्य और चोष्य -- ऐसे चार प्रकारके अन्नोंको पचाता
-हूँ। वैश्वानर अग्नि खानेवाला है और सोम खाया जानेवाला अन्न है। सुतरां यह
-सारा जगत् अग्नि और सोमस्वरूप है; इस प्रकार देखनेवाला मनुष्य अन्नके दोषसे
-लिप्त नहीं होता।
+॥15.14॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.14॥ भगवतः सर्वात्मत्वे हेत्वन्तरमाह -- **किञ्चेति।**
-अहमेवेत्यहंशब्देन परो लक्ष्यते; भूत्वा पचामीति संबन्धः। परस्यैव
-जाठरात्मना स्थितौ श्रुतिं प्रमाणयति -- **अयमिति।** बाह्यं भौममग्निं
-व्यावर्तयति -- **योऽयमिति।** देहान्तरारम्भकं तृतीयं भूतं व्यवच्छिनत्ति
--- **येनेति।** जाठरात्मना परः स्थितश्चेत्तस्य देहांश्रितत्वं सिद्धमिति न
-पृथग्वक्तव्यमित्याशङ्क्यपुरुषविधं पुरुषेऽन्तः प्रतिष्ठितं वेद इति
-श्रुतिमाश्रित्याह -- **प्रविष्ट इति।** परस्य जाठरात्मनोऽन्नपाके
-सहकारिकारणमाह -- **प्राणेति।** संयुक्तत्वं संधुक्षितत्वम्। अन्नस्य
-चातुर्विध्यं प्रकटयति -- **भोज्यमिति।** भोक्तरि वैश्वानरदृष्टिर्भोज्ये
-सोमदृष्टिरेवं भोक्तृभोज्यरूपं सर्वं जगदग्नीषोमात्मना भुक्तिकाले ध्यायतो
-भोक्तुरन्नकृतो दोषो नेति प्रासङ्गिकं सफलं ध्यानं दर्शयति --
-**भोक्तेति।**
+॥15.14॥ भगवतः सर्वात्मत्वे हेत्वन्तरमाह -- **किञ्चेति।** अहमेवेत्यहंशब्देन परो लक्ष्यते; भूत्वा पचामीति संबन्धः।
+
+</details>
+
+</details>
+
+  
+भोक्ता वैश्वानरः अग्निः; अग्नेः भोज्यम् अन्नं सोमः;  
+तद् एतत् उभयम् अग्नीषोमौ सर्वम् इति पश्यतः अन्न-दोष-लेपः न भवति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The eater is the fire called Vaisvanara, and the eaten is the food Soma. One who looks upon all that there is as being these two, fire and Soma, is not affected by the impurity of food.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, मैं ही; पेटमें रहनेवाला जठराग्नि होकर अर्थात् यह अग्नि वैश्वानर है जो कि पुरुषके भीतर स्थित है और जिससे यह ( खाया हुआ ) अन्न पचता है इत्यादि श्रुतियोंसे जिसका वर्णन किया गया है; वह वैश्वानर होकर; प्राणियोंके शरीरमें स्थित -- प्रविष्ट होकर प्राण और अपानवायुसे संयुक्त हुआ भक्ष्य; भोज्य; लेह्य और चोष्य -- ऐसे चार प्रकारके अन्नोंको पचाता हूँ। वैश्वानर अग्नि खानेवाला है और सोम खाया जानेवाला अन्न है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परस्यैव जाठरात्मना स्थितौ श्रुतिं प्रमाणयति -- **अयमिति।** बाह्यं भौममग्निं व्यावर्तयति -- **योऽयमिति।** देहान्तरारम्भकं तृतीयं भूतं व्यवच्छिनत्ति -- **येनेति।** जाठरात्मना परः स्थितश्चेत्तस्य देहांश्रितत्वं सिद्धमिति न पृथग्वक्तव्यमित्याशङ्क्यपुरुषविधं पुरुषेऽन्तः प्रतिष्ठितं वेद इति श्रुतिमाश्रित्याह -- **प्रविष्ट इति।** परस्य जाठरात्मनोऽन्नपाके सहकारिकारणमाह -- **प्राणेति।**
+
+</details>
+
+</details>
+
+  
+किं च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह सारा जगत् अग्नि और सोमस्वरूप है; इस प्रकार देखनेवाला मनुष्य अन्नके दोषसे लिप्त नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संयुक्तत्वं संधुक्षितत्वम्। अन्नस्य चातुर्विध्यं प्रकटयति -- **भोज्यमिति।** भोक्तरि वैश्वानरदृष्टिर्भोज्ये सोमदृष्टिरेवं भोक्तृभोज्यरूपं सर्वं जगदग्नीषोमात्मना भुक्तिकाले ध्यायतो भोक्तुरन्नकृतो दोषो नेति प्रासङ्गिकं सफलं ध्यानं दर्शयति -- **भोक्तेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -240,5 +254,4 @@ Abiding in the body of living beings as Vaisvânara, associated footnote{Kindled
 एवं भोक्तृ-भोज्य-रूपम् इदं सर्वम् अग्नीषोमात्मकम् इति भुक्तिक़ाले यो ध्यायति,  
 तस्य भोक्तुर् अन्नकृतो दोषो न भवतीति भावः ।  
 इतश् च स्वस्य सर्वात्मकत्वे हेत्वन्तरं स्फुटयति—
-</details>
 </details>

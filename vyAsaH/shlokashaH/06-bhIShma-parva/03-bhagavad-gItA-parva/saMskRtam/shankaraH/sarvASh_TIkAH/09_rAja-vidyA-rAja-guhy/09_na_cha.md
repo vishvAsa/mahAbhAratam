@@ -4,63 +4,106 @@ title = "09 न च"
 
 <details><summary>शङ्करः</summary>
 
-॥9.9॥ --,**न च माम्** ईश्वरं **तानि** भूत-ग्रामस्य विषम-सर्ग-निमित्तानि **कर्माणि निबध्नन्ति धनं-जय।** तत्र कर्मणां असंबन्धित्वे कारणम् आह -- **उदासीनवत् आसीनं** यथा उदासीनः उपेक्षकः कश्चित् तद्वत् आसीनम्; आत्मनः अविक्रियत्वात्; **असक्तं** फलासङ्ग-रहितम्; अभिमान-वर्जितम् अहं करोमि इति **तेषु कर्मसु।** अतः अन्यस्यापि कर्तृत्वाभिमानाभावः  
-फलासङ्गाभावश् च असंबन्ध-कारणम्; अन्यथा कर्मभिः बध्यते मूढः कोशकारवत् इत्य् अभिप्रायः॥  
-तत्र भूत-ग्रामम् इमं विसृजामि उदासीन् अवद् आसीनम् इति च विरुद्धम् उच्यते; इति तत्-परिहारार्थम् आह --,
-</details>
+॥9.9॥ --,**न च माम्** ईश्वरं **तानि** भूत-ग्रामस्य विषम-सर्ग-निमित्तानि **कर्माणि निबध्नन्ति धनं-जय।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.9॥ --,**न च माम्** ईश्वरं **तानि** भूतग्रामस्य विषमसर्गनिमित्तानि **कर्माणि निबध्नन्ति धनंजय।** तत्र कर्मणां असंबन्धित्वे कारणमाह -- **उदासीनवत् आसीनं** यथा उदासीनः उपेक्षकः कश्चित् तद्वत् आसीनम्; आत्मनः अविक्रियत्वात्; **असक्तं** फलासङ्गरहितम्; अभिमानवर्जितम् अहं करोमि इति **तेषु कर्मसु।** अतः अन्यस्यापि कर्तृत्वाभिमानाभावः फलासङ्गाभावश्च असंबन्धकारणम्; अन्यथा कर्मभिः बध्यते मूढः कोशकारवत् इत्यभिप्रायः॥ तत्र भूतग्राममिमं विसृजामि उदासीनवदासीनम् इति च विरुद्धम् उच्यते; इति तत्परिहारार्थम् आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.9 O Dhananjaya, na ca, nor do; tani, those; karmani, actions-which are
-the sources of the creation of the multitude of beings uneally;
-nibadhnanti, bind; mam, Me, who am God. As to that, the Lord states the
-reason for His not becoming associated with the actions: Asinam,
-remaining (as I do); udasinavat, like one unconcerned, like some
-indifferent spectator- for the Self is not subject to any change; and
-asaktam, unattached; tesu karmasu, to those actions-free from attachment
-to results, free from the egoism that 'I do.' Hence, even int he case of
-any other person also, the absence of the idea of agentship and the
-absence of attachment to results are the causes of not getting bound.
-Otherwise, like the silkworm, a foolish man becomes bound by acitons.
-This is the idea. There (in th previous two verses) it involves a
-contradiction to say, 'Remaining like one unconcerned, I project forth
-this multitude of beings.' In order to dispel this doubt the Lord says:
+9.9 O Dhananjaya, na ca, nor do; tani, those; karmani, actions-which are the sources of the creation of the multitude of beings uneally; nibadhnanti, bind; mam, Me, who am God.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.9॥ तब तो भूतसमुदायको विषम रचनेवाले आप परमेश्वरका उस विषम रचनाजनित
-पुण्यपापसे भी सम्बन्ध होता ही होगा ऐसी शङ्का होनेपर भगवान् ये वचन बोले
---, हे धनंजय भूतसमुदायकी विषम रचनानिमित्तक वे कर्म; मुझ ईश्वरको बन्धनमें
-नहीं डालते। उन कर्मोंका सम्बन्ध न होनेमें कारण बतलाते हैं -- मैं उन
-कर्मोंमें उदासीनकी भाँति स्थित रहता हूँ अर्थात् आत्मा निर्विकार है;
-इसलिये जैसे कोई उदासीन -- उपेक्षा करनेवाला स्थित हो उसीकी भाँति मैं
-स्थित रहता हूँ। तथा उन कर्मोंमें फलसम्बन्धी आसक्तिसे और मैं करता हूँ इस
-अभिमानसे भी मैं रहित हूँ ( इस कारण वे कर्म मुझे नहीं बाँधते )। इससे यह
-अभिप्राय समझ लेना चाहिये कि कर्तापनके अभिमानका अभाव और फलसम्बन्धी
-आसक्तिका अभाव दूसरोंको भी बन्धनरहित कर देनेवाला है। इसके सिवा अन्य
-प्रकारसे किये हुए कर्मोंद्वारा मूर्खलोग कोशकार ( रेशमके कीड़े ) की भाँति
-बन्धनमें पड़ते हैं।  
-  
-,
+॥9.9॥ तब तो भूतसमुदायको विषम रचनेवाले आप परमेश्वरका उस विषम रचनाजनित पुण्यपापसे भी सम्बन्ध होता ही होगा ऐसी शङ्का होनेपर भगवान् ये वचन बोले --, हे धनंजय भूतसमुदायकी विषम रचनानिमित्तक वे कर्म; मुझ ईश्वरको बन्धनमें नहीं डालते।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.9॥ यदि प्राकृतं भूत-ग्रामं स्वभावाद् अविद्यादि-तन्त्रं विषमं विदधासि
-तर्हि तव विषम-सृष्टि-प्रयुक्तं धर्मादिमत्त्वमित्य् अनीश्वरत्वापत्तिर् इति
-शङ्क्यते -- **तर्हीति।** तत्रेति सप्तम्या परमेश्वरो निरुच्यते।  
-ईश्वरस्य
-फलासङ्गाभावात् कर्तृत्वाभिमानाभावाच् च कर्मासंबन्धवद् ईश्वराद् अन्यस्यापि
-तद् उभयाभावो धर्माद्यसंबन्धे कारणमित्याह -- **अतो ऽन्यस्येति।** यदि कर्मसु
-कर्तृत्वाभिमानो वा कस्यचित् कर्म-फल-सङ्गो वा स्यात्तत्राह -- **अन्यथेति।**
+॥9.9॥ यदि प्राकृतं भूत-ग्रामं स्वभावाद् अविद्यादि-तन्त्रं विषमं विदधासि तर्हि तव विषम-सृष्टि-प्रयुक्तं धर्मादिमत्त्वमित्य् अनीश्वरत्वापत्तिर् इति शङ्क्यते -- **तर्हीति।**
+
+</details>
+
+</details>
+
+तत्र कर्मणां असंबन्धित्वे कारणम् आह -- **उदासीनवत् आसीनं** यथा उदासीनः उपेक्षकः कश्चित् तद्वत् आसीनम्; आत्मनः अविक्रियत्वात्; **असक्तं** फलासङ्ग-रहितम्; अभिमान-वर्जितम् अहं करोमि इति **तेषु कर्मसु।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As to that, the Lord states the reason for His not becoming associated with the actions: Asinam, remaining (as I do); udasinavat, like one unconcerned, like some indifferent spectator- for the Self is not subject to any change; and asaktam, unattached; tesu karmasu, to those actions-free from attachment to results, free from the egoism that 'I do.' Hence, even int he case of any other person also, the absence of the idea of agentship and the absence of attachment to results are the causes of not getting bound. Otherwise, like the silkworm, a foolish man becomes bound by acitons.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन कर्मोंका सम्बन्ध न होनेमें कारण बतलाते हैं -- मैं उन कर्मोंमें उदासीनकी भाँति स्थित रहता हूँ अर्थात् आत्मा निर्विकार है; इसलिये जैसे कोई उदासीन -- उपेक्षा करनेवाला स्थित हो उसीकी भाँति मैं स्थित रहता हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्रेति सप्तम्या परमेश्वरो निरुच्यते।
+
+</details>
+
+</details>
+
+अतः अन्यस्यापि कर्तृत्वाभिमानाभावः  
+फलासङ्गाभावश् च असंबन्ध-कारणम्; अन्यथा कर्मभिः बध्यते मूढः कोशकारवत् इत्य् अभिप्रायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the idea.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा उन कर्मोंमें फलसम्बन्धी आसक्तिसे और मैं करता हूँ इस अभिमानसे भी मैं रहित हूँ ( इस कारण वे कर्म मुझे नहीं बाँधते )। इससे यह अभिप्राय समझ लेना चाहिये कि कर्तापनके अभिमानका अभाव और फलसम्बन्धी आसक्तिका अभाव दूसरोंको भी बन्धनरहित कर देनेवाला है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ईश्वरस्य फलासङ्गाभावात् कर्तृत्वाभिमानाभावाच् च कर्मासंबन्धवद् ईश्वराद् अन्यस्यापि तद् उभयाभावो धर्माद्यसंबन्धे कारणमित्याह -- **अतो ऽन्यस्येति।**
+
+</details>
+
+</details>
+
+  
+तत्र भूत-ग्रामम् इमं विसृजामि उदासीन् अवद् आसीनम् इति च विरुद्धम् उच्यते; इति तत्-परिहारार्थम् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There (in th previous two verses) it involves a contradiction to say, 'Remaining like one unconcerned, I project forth this multitude of beings.' In order to dispel this doubt the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा अन्य प्रकारसे किये हुए कर्मोंद्वारा मूर्खलोग कोशकार ( रेशमके कीड़े ) की भाँति बन्धनमें पड़ते हैं।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यदि कर्मसु कर्तृत्वाभिमानो वा कस्यचित् कर्म-फल-सङ्गो वा स्यात्तत्राह -- **अन्यथेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -169,5 +212,4 @@ Nor do these acts, O Dhananjaya, bind Me, remaining like one unconcerned, unatta
 तथा कूट-स्थरूपेणासीनं नित्य-शुद्ध-बुद्धा-परिमप्तानन्दं फल्गुफलवन्ति कर्माणि स्प्रष्टुमपि न पारयन्तीत्यर्थः ।  
 एवं मद्-भावारूढस्य यस्य कस्यचित् फल-कामना-कर्तृत्वाभिमानाभावो धर्माधर्माश्लेषे कारणम् इति भावः ।  
 तवेश्वरस्य जगत्-स्रष्टृत्वं तत्रोदासीनत्वं च तमःप्रकाशवद्विरुद्धमित्याशङ्क्याह—
-</details>
 </details>

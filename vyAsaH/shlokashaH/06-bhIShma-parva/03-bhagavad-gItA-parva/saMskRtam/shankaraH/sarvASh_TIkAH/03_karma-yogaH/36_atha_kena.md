@@ -8,89 +8,97 @@ title = "36 अथ केन"
 इति राग-द्वेषौ ह्यस्य परिपन्थिनौ इति च +उक्तम्,  
 विक्षिप्तम् अनवधारितं च तद् उक्तम्।
 
-तत् संक्षिप्तं निश्चितं च इदम् एवेति  
-ज्ञातुम् इच्छन् अर्जुनः उवाच ज्ञाते हि तस्मिन् तद् उच्छेदाय यत्नं कुर्याम् इति अर्जुन उवाच -
-
-॥3.36॥ **अथ केन** हेतु-भूतेन **प्रयुक्तः** सन् राज्ञेव भृत्यः **  
-अयं पापं** कर्म **चरति** आचरति **पूरुषः** पुरुषः स्वयम् **अनिच्छन् अपि** हे **वार्ष्णेय** वृष्णि-कुल-प्रसूत **  
-बलात् इव नियोजितः** राज्ञेव इत्य् उक्तो दृष्टान्तः॥  
-शृणु त्वं तं वैरिणं सर्वानर्थ-करं यं त्वं पृच्छसि इति भगवान् उवाच
-</details>
-
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>शङ्करः - मूलम्</summary>
-
-यद्य् अपि अनर्थमूलम् ध्यायतो विषयान् पुंसः (गीता 2.62) इति रागद्वेषौ ह्यस्य परिपन्थिनौ इति च +उक्तम्,  
-विक्षिप्तम् अनवधारितं च तदुक्तम्।
-
-तत् संक्षिप्तं निश्चितं च इदम् एवेति ज्ञातुम् इच्छन् अर्जुनः उवाच ज्ञाते हि तस्मिन् तदुच्छेदाय यत्नं कुर्याम् इति अर्जुन उवाच -
-
-॥3.36॥ **अथ केन** हेतुभूतेन **प्रयुक्तः** सन् राज्ञेव भृत्यः **अयं पापं** कर्म **चरति** आचरति **पूरुषः** पुरुषः स्वयम् **अनिच्छन् अपि** हे **वार्ष्णेय** वृष्णिकुलप्रसूत **बलात् इव नियोजितः** राज्ञेव इत्युक्तो दृष्टान्तः॥ शृणु त्वं तं वैरिणं सर्वानर्थकरं यं त्वं पृच्छसि इति भगवान् उवाच
-</details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Although the root cause of evil was stated in, 'In the case of a
-person who dwells on objects' (2.62) and 'because they (attraction
-and repulsion) are his adversaries' (34), that was presented desultorily
-and vaguely. Wishing to know it briefly and definitely as, 'This is
-thus, to be sure', Arjuna, with the idea, 'When this indeed becomes
-known, I shall make effort for its eradication', said:
+Although the root cause of evil was stated in, 'In the case of a person who dwells on objects' (2.62) and 'because they (attraction and repulsion) are his adversaries' (34), that was presented desultorily and vaguely.
 
-
-3.36 Atha, now then; varsneya, O scion of the Vrsni dynasty; being
-prayuktah, impelled; kena, by what acting as the cause; as a servant is
-by a king, does ayam, this; purusah, man; carati, commit; papam, sin, a
-sinful act; api, even; anicchan, against his wish, though not himself
-willing; niyojitah, being constrained; balat, by force; iva, as it
-were-as if by a king, which illustration has already been given; The
-Lord (Bhaga-van) said: 'You hear about that enemy, the source of all
-evil, of which you ask-.' 'Bhaga is said to consist of all kinds of
-majesty, virtue, fame, beauty, detachment as well as Liberation
-\[Liberation stands for its cause, Illumination.\], (V.P.6.5.74). That
-Vasudeva, in whom reside for ever, unimpeded and in their fullness, the
-six alities of majesty etc. and who has the knowledge of such subjects
-as creation etc., is called Bhaga-van. 'He is spoken of as Bhaga-van who
-is aware of creation and dissolution, gain and loss, \[Gain and loss
-stand for future prosperity and adversity.\] ignorance and Illumination
-of all beings' (ibid. 78).
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.36॥ अर्जुन बोला यद्यपि ध्यायतो विषयान् पुंसः रागद्वेषौ ह्यस्य
-परिपन्थिनौ इत्यादि प्रकरणोंमें अनर्थका मूल कारणबतलाया गया पर वह
-भिन्नभिन्न प्रकरणोंमें और अनिश्चितरूपसे कहा गया है। इसलिये वह अनर्थोंका
-कारण ठीक यही है। इस प्रकार निश्चयपूर्वक और संक्षेपसे जाननेमें आ जाय तो
-मैं उसके उच्छेदके लिये प्रयत्न करूँ इस विचारसे उसके जाननेकी इच्छा करता
-हुआ अर्जुन बोला हे वृष्णिकुलमें उत्पन्न हुए कृष्ण किस प्रधान कारणसे
-प्रयुक्त किया हुआ यह पुरुष स्वयं न चाहता हुआ भी राजासे प्रयुक्त किये हुए
-सेवककी तरह बलपूर्वक लगाया हुआसा पापकर्मका आचरण किया करता है। जिसको तू
-पूछता है सर्व अनर्थोंके कारणरूप उस वैरीके विषयमें सुन ( इस उद्देश्यसे )
-भगवान् बोले आचार्य पहले भगवान् शब्दका अर्थ करते हैं। सम्पूर्ण ऐश्वर्य
-धर्म यश लक्ष्मी वैराग्य और मोक्ष इन छःका नाम भग है यह ऐश्वर्य आदि छहों
-गुण बिना प्रतिबन्धके सम्पूर्णतासे जिस वासुदेवमें सदा रहते हैं। तथा
-उत्पत्ति और प्रलयको भूतोंके आने और जानेको एवं विद्या और अविद्याको जो
-जानता है उसका नाम भगवान् है अतः उत्पत्ति आदि सब विषयोंको जो भलीभाँति
-जानते हैं वे वासुदेव भगवान् नामसे वाच्य हैं।
+॥3.36॥ अर्जुन बोला यद्यपि ध्यायतो विषयान् पुंसः रागद्वेषौ ह्यस्य परिपन्थिनौ इत्यादि प्रकरणोंमें अनर्थका मूल कारणबतलाया गया पर वह भिन्नभिन्न प्रकरणोंमें और अनिश्चितरूपसे कहा गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.36॥ प्राग् एवानर्थ-मूलस्योक्तत्वात्पुनस्तज्-जिज्ञासया
-प्रश्नानुपपत्तिर् इत्य् आशङ्क्याह **यद्य् अपीति।** विक्षिप्तं विविधेषु
-प्रदेशेषु क्षिप्तं दर्शितम् इति यावत् अनवधारितमनेकत्रोक्तत्वाद् अनेकधा
-विवेक-कामादिभिर् विकल्पितत्वादित्यर्थः।  
-नन्व् अनर्थ-मूलं परिहर्तव्यं तत् किम् इति
-ज्ञातुम् इष्यते तत्राह **ज्ञाते हीति।** कुर्याम् इति।  
-तज्-ज्ञानम् अर्थवद् इति
-शेषः।  
-वाक्यारम्भार्थत्वम् अथ-शब्दस्य गृहीत्वा प्रश्न-वाक्यं व्याकरोति
-**अथेत्यादिना।** अनिच्छतो ऽपि बलाद् एव दुश्चरित-प्रेरितत्वे दृष्टान्तमाचष्टे
-**राज्ञेवेति।** विनियोज्यत्वस्येच्छा-सापेक्षत्वात्  
-तद् अभावे तदसिद्धिम् आशङ्क्य
-प्राग्-उक्तं स्मारयति **राज्ञेवेत्य् उक्त इति।**
+॥3.36॥ प्राग् एवानर्थ-मूलस्योक्तत्वात्पुनस्तज्-जिज्ञासया प्रश्नानुपपत्तिर् इत्य् आशङ्क्याह **यद्य् अपीति।**
+
+</details>
+
+</details>
+
+तत् संक्षिप्तं निश्चितं च इदम् एवेति  
+ज्ञातुम् इच्छन् अर्जुनः उवाच ज्ञाते हि तस्मिन् तद् उच्छेदाय यत्नं कुर्याम् इति अर्जुन उवाच -
+
+॥3.36॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये वह अनर्थोंका कारण ठीक यही है। इस प्रकार निश्चयपूर्वक और संक्षेपसे जाननेमें आ जाय तो मैं उसके उच्छेदके लिये प्रयत्न करूँ इस विचारसे उसके जाननेकी इच्छा करता हुआ अर्जुन बोला हे वृष्णिकुलमें उत्पन्न हुए कृष्ण किस प्रधान कारणसे प्रयुक्त किया हुआ यह पुरुष स्वयं न चाहता हुआ भी राजासे प्रयुक्त किये हुए सेवककी तरह बलपूर्वक लगाया हुआसा पापकर्मका आचरण किया करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विक्षिप्तं विविधेषु प्रदेशेषु क्षिप्तं दर्शितम् इति यावत् अनवधारितमनेकत्रोक्तत्वाद् अनेकधा विवेक-कामादिभिर् विकल्पितत्वादित्यर्थः। नन्व् अनर्थ-मूलं परिहर्तव्यं तत् किम् इति ज्ञातुम् इष्यते तत्राह **ज्ञाते हीति।** कुर्याम् इति। तज्-ज्ञानम् अर्थवद् इति शेषः।
+
+</details>
+
+</details>
+
+**अथ केन** हेतु-भूतेन **प्रयुक्तः** सन् राज्ञेव भृत्यः **  
+अयं पापं** कर्म **चरति** आचरति **पूरुषः** पुरुषः स्वयम् **अनिच्छन् अपि** हे **वार्ष्णेय** वृष्णि-कुल-प्रसूत **  
+बलात् इव नियोजितः** राज्ञेव इत्य् उक्तो दृष्टान्तः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Wishing to know it briefly and definitely as, 'This is thus, to be sure', Arjuna, with the idea, 'When this indeed becomes known, I shall make effort for its eradication', said:
+
+3.36 Atha, now then; varsneya, O scion of the Vrsni dynasty; being prayuktah, impelled; kena, by what acting as the cause; as a servant is by a king, does ayam, this; purusah, man; carati, commit; papam, sin, a sinful act; api, even; anicchan, against his wish, though not himself willing; niyojitah, being constrained; balat, by force; iva, as it were-as if by a king, which illustration has already been given; The Lord (Bhaga-van) said: 'You hear about that enemy, the source of all evil, of which you ask-.' 'Bhaga is said to consist of all kinds of majesty, virtue, fame, beauty, detachment as well as Liberation \[Liberation stands for its cause, Illumination.\], (V.P.6.5.74).
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वाक्यारम्भार्थत्वम् अथ-शब्दस्य गृहीत्वा प्रश्न-वाक्यं व्याकरोति **अथेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+शृणु त्वं तं वैरिणं सर्वानर्थ-करं यं त्वं पृच्छसि इति भगवान् उवाच
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That Vasudeva, in whom reside for ever, unimpeded and in their fullness, the six alities of majesty etc. and who has the knowledge of such subjects as creation etc., is called Bhaga-van. 'He is spoken of as Bhaga-van who is aware of creation and dissolution, gain and loss, \[Gain and loss stand for future prosperity and adversity.\] ignorance and Illumination of all beings' (ibid. 78).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिसको तू पूछता है सर्व अनर्थोंके कारणरूप उस वैरीके विषयमें सुन ( इस उद्देश्यसे ) भगवान् बोले आचार्य पहले भगवान् शब्दका अर्थ करते हैं। सम्पूर्ण ऐश्वर्य धर्म यश लक्ष्मी वैराग्य और मोक्ष इन छःका नाम भग है यह ऐश्वर्य आदि छहों गुण बिना प्रतिबन्धके सम्पूर्णतासे जिस वासुदेवमें सदा रहते हैं। तथा उत्पत्ति और प्रलयको भूतोंके आने और जानेको एवं विद्या और अविद्याको जो जानता है उसका नाम भगवान् है अतः उत्पत्ति आदि सब विषयोंको जो भलीभाँति जानते हैं वे वासुदेव भगवान् नामसे वाच्य हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनिच्छतो ऽपि बलाद् एव दुश्चरित-प्रेरितत्वे दृष्टान्तमाचष्टे **राज्ञेवेति।** विनियोज्यत्वस्येच्छा-सापेक्षत्वात्  
+तद् अभावे तदसिद्धिम् आशङ्क्य प्राग्-उक्तं स्मारयति **राज्ञेवेत्य् उक्त इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -200,5 +208,4 @@ But by what dragged on, O Vârshneya, does a man, though reluctant, commit sin, 
 न चानर्थ-मूलस्य परिहर्तव्यत्वेन  
 तद् भेदनेस्या किंचित्करत्वात् न तत्-प्रश्नार्हम् इति वाच्यम् , तद्याथाऽऽत्म्य-ज्ञानाभावे परिहर्तुमशक्यत्वात् तद् अर्थः प्रश्नः उपपद्यत इत्य् अर्थः ।  
 अर्जुन-प्रश्नानुरूपं प्रतिवचनं श्रीभगवानुवाच—
-</details>
 </details>

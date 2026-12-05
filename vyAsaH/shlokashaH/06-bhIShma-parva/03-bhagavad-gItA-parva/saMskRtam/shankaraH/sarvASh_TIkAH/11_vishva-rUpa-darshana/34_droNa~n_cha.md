@@ -4,77 +4,160 @@ title = "34 द्रोणञ् च"
 
 <details><summary>शङ्करः</summary>
 
-॥11.34॥ --,**द्रोणं च;** येषु येषु योधेषु अर्जुनस्य आशङ्का तांस्तान् व्यपदिशति भगवान्; मया हतान् इति।  
-तत्र द्रोणभीष्मयोः तावत् प्रसिद्धम् आशङ्काकारणम्।  
-द्रोणस् तु धनुर्वेदाचार्यः दिव्यास्त्र-संपन्नः; आत्मनश् च विशेषतः गुरुः गरिष्ठः।  
-भीष्मश् च स्वच्छन्द-मृत्युः दिव्यास्त्र-संपन्नश् च पर-शुरामेण  
-द्वन्द्व-युद्धम् अगमत्; न च पराजितः।  
-तथा जयद्-रथः; यस्य पिता तपः चरति मम पुत्रस्य शिरः भूमौ निपातयिष्यति  
-यः; तस्यापि शिरः पतिष्यति इति।  
-कर्णो ऽपि वासवदत्तया शक्त्या त्वमोघया संपन्नः सूर्य-पुत्रः कानीनः यतः; अतः तन्नाम्नैव निर्देशः।  
-**मया हतान् त्वं जहि** निमित्त-मात्रेण।  
-**मा व्यथिष्ठाः** तेभ्यः भयं मा कार्षीः।  
-**युध्यस्व जेतासि** दुर्योधन-प्रभृतीन् **रणे** युद्धे **सपत्नान्** शत्रून्॥**संजय उवाच --,**
-</details>
+॥11.34॥ --,**द्रोणं च;** येषु येषु योधेषु अर्जुनस्य आशङ्का तांस्तान् व्यपदिशति भगवान्; मया हतान् इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.34॥ --,**द्रोणं च;** येषु येषु योधेषु अर्जुनस्य आशङ्का तांस्तान् व्यपदिशति भगवान्; मया हतानिति। तत्र द्रोणभीष्मयोः तावत् प्रसिद्धम् आशङ्काकारणम्। द्रोणस्तु धनुर्वेदाचार्यः दिव्यास्त्रसंपन्नः; आत्मनश्च विशेषतः गुरुः गरिष्ठः। भीष्मश्च स्वच्छन्दमृत्युः दिव्यास्त्रसंपन्नश्च परशुरामेण द्वन्द्वयुद्धम् अगमत्; न च पराजितः। तथा जयद्रथः; यस्य पिता तपः चरति मम पुत्रस्य शिरः भूमौ निपातयिष्यति यः; तस्यापि शिरः पतिष्यति इति। कर्णोऽपि वासवदत्तया शक्त्या त्वमोघया संपन्नः सूर्यपुत्रः कानीनः यतः; अतः तन्नाम्नैव निर्देशः। **मया हतान् त्वं जहि** निमित्तमात्रेण। **मा व्यथिष्ठाः** तेभ्यः भयं मा कार्षीः। **युध्यस्व जेतासि** दुर्योधनप्रभृतीन् **रणे** युद्धे **सपत्नान्** शत्रून्॥**संजय उवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.34 By saying, 'who have been killed by Me,' the Lord names Drona and
-those very warriors with regard to whom Arjuna had (his) doubts. Now
-then, uncertainty with regard to Drona and Bhisma is well-founded. Drona
-was the teacher of the science of archery, and was eipped with heavenly
-weapons; and particularly, he was his (Arjuna's) own teacher and most
-respected. Bhisma was destined to die at will, and possessed heavenly
-weapons. He fought a duel with Parasurama and remained unvanished. So
-also Jayadratha-whose father was performing an austerity with the idea
-that anyone who made his son's head fall on the ground would have even
-his own head fall. Since Karna also was eipped with an unerring spear
-given by Indra, and was a son of the Sun, born of a maiden (Kunti),
-therefore he is referred to by his own name itself. As a mere
-instrument, tvam, you; jahi, destory them; who have been hatan, killed;
-maya, by Me. Ma, do not; vyathisthah, be afraid of them. Yuddhyasva,
-fight. Jetasi, you shall coner; the sapatnan, enemies-Duryodhana and
-others; rane, in battle.
+11.34 By saying, 'who have been killed by Me,' the Lord names Drona and those very warriors with regard to whom Arjuna had (his) doubts.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.34॥ द्रोण आदि जिनजिन शूरवीरोंसे अर्जुनको आशङ्का थी ( जिनके कारण
-पराजय होनेका डर था ) उनउनका नाम लेकर भगवान् कहते हैं कि तू मुझसे मारे
-हुओंको मार इत्यादि। उनमेंसे द्रोण और भीष्मसे भय होनेका कारण प्रसिद्ध ही
-है क्योंकि द्रोण तो धनुर्वेदके आचार्य दिव्य अस्त्रोंसे युक्त और
-विशेषरूपसे अपने सर्वोत्तम गुरु हैं तथा भीष्म सबसे बड़े स्वेच्छामृत्यु और
-दिव्य अस्त्रोंसे सम्पन्न हैं जो कि परशुरामजीके साथ द्वन्द्व युद्ध करनेपर
-भी उनसे पराजित नहीं हुए। वैसा ही जयद्रथ भी है जिसका पिता इस उद्देश्यसे
-तप कर रहा है कि जो कोई मेरे पुत्रका शिर भूमिपर गिरावेगा; उसका भी शिर गिर
-जायगा। कर्ण भी ( बड़ा शूरवीर है ) क्योंकि वह इन्द्रद्वारा दी हुई अमोघ
-शक्तिसे युक्त है और कन्यासे जन्मा हुआ सूर्यका पुत्र है; इसलिये उसके
-नामका भी निर्देश किया गया है। ( अभिप्राय यह कि द्रोण; भीष्म; जयद्रथ और
-कर्ण; तथा अन्यान्य शूरवीर योद्धा ) जो कि मेरेद्वारा मारे हुए,हैं; उनको
-तू निमित्तमात्रसे मार; उनसे भय मत कर। युद्ध कर; तू संग्राममें
-दुर्योधनादि शत्रुओंको जीतेगा।
+॥11.34॥ द्रोण आदि जिनजिन शूरवीरोंसे अर्जुनको आशङ्का थी ( जिनके कारण पराजय होनेका डर था ) उनउनका नाम लेकर भगवान् कहते हैं कि तू मुझसे मारे हुओंको मार इत्यादि।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.34॥ मयैवेत्यादिनोक्तं प्रपञ्चयति -- **द्रोणं चेति।** किमिति
-कतिचिदेवात्र द्रोणादयो गण्यन्ते तत्राह -- **येष्विति।** द्रोणादिषु कुतः
-शङ्केत्याशङ्क्य द्वयोः शङ्कानिमित्तमाह -- **तत्रेत्यादिना।**
-जयद्रथेऽपि,शङ्कानिमित्तमाह -- **तथेति।** दिव्यास्त्रसंपन्न इति संबन्धः।
-तत्र शङ्कायां कारणान्तरमाह -- **यस्येति।** कर्णेऽपि तत्कारणत्वं कथयति --
-**कर्णोऽपीति।** पूर्ववदेव संबन्धः। हेत्वन्तरमाह -- **वासवेति।** सा
-खल्वमोघा पुरुषमेकमत्यन्तसमर्थं घातयित्वैव निवर्तते। जन्मनापि तस्य
-शङ्कनीयत्वमाह -- **सूर्येति।** कुन्ती हि कन्यावस्थायांमन्त्रप्रभावं
-ज्ञातुमादित्यमाजुहाव ततस्तस्यामेवावस्थायामयमुद्बभूव तदाह -- **कानीन
-इति।** एतदेवाभिप्रेत्य कर्णग्रहणमित्याह -- **यत इति।** उक्तेष्वन्येषु च
-न त्वया शङ्कितव्यमित्याह -- **मयेति।**
+॥11.34॥ मयैवेत्यादिनोक्तं प्रपञ्चयति -- **द्रोणं चेति।**
+
+</details>
+
+</details>
+
+  
+तत्र द्रोणभीष्मयोः तावत् प्रसिद्धम् आशङ्काकारणम्।   
+द्रोणस् तु धनुर्वेदाचार्यः दिव्यास्त्र-संपन्नः; आत्मनश् च विशेषतः गुरुः गरिष्ठः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now then, uncertainty with regard to Drona and Bhisma is well-founded. Drona was the teacher of the science of archery, and was eipped with heavenly weapons; and particularly, he was his (Arjuna's) own teacher and most respected.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किमिति कतिचिदेवात्र द्रोणादयो गण्यन्ते तत्राह -- **येष्विति।** द्रोणादिषु कुतः शङ्केत्याशङ्क्य द्वयोः शङ्कानिमित्तमाह -- **तत्रेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+भीष्मश् च स्वच्छन्द-मृत्युः दिव्यास्त्र-संपन्नश् च पर-शुरामेण  
+द्वन्द्व-युद्धम् अगमत्; न च पराजितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Bhisma was destined to die at will, and possessed heavenly weapons. He fought a duel with Parasurama and remained unvanished.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उनमेंसे द्रोण और भीष्मसे भय होनेका कारण प्रसिद्ध ही है क्योंकि द्रोण तो धनुर्वेदके आचार्य दिव्य अस्त्रोंसे युक्त और विशेषरूपसे अपने सर्वोत्तम गुरु हैं तथा भीष्म सबसे बड़े स्वेच्छामृत्यु और दिव्य अस्त्रोंसे सम्पन्न हैं जो कि परशुरामजीके साथ द्वन्द्व युद्ध करनेपर भी उनसे पराजित नहीं हुए।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जयद्रथेऽपि,शङ्कानिमित्तमाह -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+तथा जयद्-रथः; यस्य पिता तपः चरति मम पुत्रस्य शिरः भूमौ निपातयिष्यति  
+यः; तस्यापि शिरः पतिष्यति इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also Jayadratha-whose father was performing an austerity with the idea that anyone who made his son's head fall on the ground would have even his own head fall.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसा ही जयद्रथ भी है जिसका पिता इस उद्देश्यसे तप कर रहा है कि जो कोई मेरे पुत्रका शिर भूमिपर गिरावेगा; उसका भी शिर गिर जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दिव्यास्त्रसंपन्न इति संबन्धः। तत्र शङ्कायां कारणान्तरमाह -- **यस्येति।** कर्णेऽपि तत्कारणत्वं कथयति -- **कर्णोऽपीति।** पूर्ववदेव संबन्धः। हेत्वन्तरमाह -- **वासवेति।** सा खल्वमोघा पुरुषमेकमत्यन्तसमर्थं घातयित्वैव निवर्तते। जन्मनापि तस्य शङ्कनीयत्वमाह -- **सूर्येति।** कुन्ती हि कन्यावस्थायांमन्त्रप्रभावं ज्ञातुमादित्यमाजुहाव ततस्तस्यामेवावस्थायामयमुद्बभूव तदाह -- **कानीन इति।** एतदेवाभिप्रेत्य कर्णग्रहणमित्याह -- **यत इति।**
+
+</details>
+
+</details>
+
+  
+कर्णो ऽपि वासवदत्तया शक्त्या त्वमोघया संपन्नः सूर्य-पुत्रः कानीनः यतः; अतः तन्नाम्नैव निर्देशः।   
+**मया हतान् त्वं जहि** निमित्त-मात्रेण।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since Karna also was eipped with an unerring spear given by Indra, and was a son of the Sun, born of a maiden (Kunti), therefore he is referred to by his own name itself. As a mere instrument, tvam, you; jahi, destory them; who have been hatan, killed; maya, by Me.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कर्ण भी ( बड़ा शूरवीर है ) क्योंकि वह इन्द्रद्वारा दी हुई अमोघ शक्तिसे युक्त है और कन्यासे जन्मा हुआ सूर्यका पुत्र है; इसलिये उसके नामका भी निर्देश किया गया है।
+
+</details>
+
+</details>
+
+  
+**मा व्यथिष्ठाः** तेभ्यः भयं मा कार्षीः।   
+**युध्यस्व जेतासि** दुर्योधन-प्रभृतीन् **रणे** युद्धे **सपत्नान्** शत्रून्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Ma, do not; vyathisthah, be afraid of them. Yuddhyasva, fight. Jetasi, you shall coner; the sapatnan, enemies-Duryodhana and others; rane, in battle.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( अभिप्राय यह कि द्रोण; भीष्म; जयद्रथ और कर्ण; तथा अन्यान्य शूरवीर योद्धा ) जो कि मेरेद्वारा मारे हुए,हैं; उनको तू निमित्तमात्रसे मार; उनसे भय मत कर।
+
+</details>
+
+</details>
+
+**संजय उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+युद्ध कर; तू संग्राममें दुर्योधनादि शत्रुओंको जीतेगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तेष्वन्येषु च न त्वया शङ्कितव्यमित्याह -- **मयेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -192,5 +275,4 @@ Droṇa and Bhîshma, Jayadratha, Karṇa and other brave warriors, —these, ki
 निःशङ्कं युध्यस्व ।  
 त्वत्सपत्नान् दुर्योधन-प्रभृतीन् जेतासि ।  
 कृष्णार्जुन-वृत्तान्तं धृतराष्ट्रं प्रति संजय उवाच—
-</details>
 </details>

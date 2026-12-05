@@ -6,36 +6,29 @@ title = "21 यत्तु प्रत्युपकारार्थम्"
 
 ॥17.21॥ --,**यत् तु दानं प्रत्य्-उपकारार्थं** काले तु अयं मां प्रत्य्-उपकरिष्यति  
 इत्य्-एवम्-अर्थम्; **फलं वा** अस्य दानस्य मे भविष्यति अदृष्टम् इति; तत् **उद्दिश्य पुनः दीयते च परिक्लिष्टं** खेद-संयुक्तम्; **तत्** दानं **राजसं स्मृतम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.21॥ --,**यत्तु दानं प्रत्युपकारार्थं** काले तु अयं मां प्रत्युपकरिष्यति इत्येवमर्थम्; **फलं वा** अस्य दानस्य मे भविष्यति अदृष्टम् इति; तत् **उद्दिश्य पुनः दीयते च परिक्लिष्टं** खेदसंयुक्तम्; **तत्** दानं **राजसं स्मृतम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.21 Tu, but; the danam, gift; yat, which; diyate, is made;
-prati-upakara-artham, expecting reciprocation-with this purpose in view:
-'In time, he will render service in return'-; va punah, or again;
-uddisya, with a desire for; its phalam, result-that, 'To me will accrue
-some unseen reward of this gift'-; and which is diyate, given;
-pariklistam, grudgingly, with reluctance; tat, that; is smrtam,
-considered to be; rajasam, born of rajas.
+17.21 Tu, but; the danam, gift; yat, which; diyate, is made; prati-upakara-artham, expecting reciprocation-with this purpose in view: 'In time, he will render service in return'-; va punah, or again; uddisya, with a desire for; its phalam, result-that, 'To me will accrue some unseen reward of this gift'-; and which is diyate, given; pariklistam, grudgingly, with reluctance; tat, that; is smrtam, considered to be; rajasam, born of rajas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.21॥ जो दान प्रत्युपकारके लिये अर्थात् कालान्तरमें यह मेरा
-प्रत्युपकार करेगा; इस अभिप्रायसे अथवा इस दानसे मुझे परलोकमें फल मिलेगा
-ऐसे उद्देश्यसे क्लेश -- खेदपूर्वक दिया जाता है; वह राजस कहा गया है।
+॥17.21॥ जो दान प्रत्युपकारके लिये अर्थात् कालान्तरमें यह मेरा प्रत्युपकार करेगा; इस अभिप्रायसे अथवा इस दानसे मुझे परलोकमें फल मिलेगा ऐसे उद्देश्यसे क्लेश -- खेदपूर्वक दिया जाता है; वह राजस कहा गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥17.21॥ राजसतामसदान-विभजनं स्पष्टार्थम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -83,5 +76,4 @@ And that gift which is given with a view to a return of the good, or looking for
 अयं तु समये मां प्रत्युपकरिष्यतीति प्रत्युपकारार्थं  
 पुनर् अस्य दानस्येद-महामुत्रसुख-प्रापकं भवेद् इति फलम् उद्दिश्य वा परिक्लिष्टं दुःखान्वितं यद् दीयते तद् दानं राजसमुदाहृतम् ।  
 तामसं दानं व्यनक्ति—
-</details>
 </details>

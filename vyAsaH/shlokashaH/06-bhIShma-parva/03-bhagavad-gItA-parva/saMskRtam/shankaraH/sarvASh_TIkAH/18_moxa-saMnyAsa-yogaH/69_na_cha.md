@@ -5,54 +5,63 @@ title = "69 न च"
 <details><summary>शङ्करः</summary>
 
 ॥18.69॥ --,**न च तस्मात्** शास्त्र-संप्रदाय-कृतः **मनुष्येषु** मनुष्याणां मध्ये **कश्चित्** मे मम **प्रिय-कृत्तमः** अतिशयेन प्रियकरः;  
-अन्यः प्रिय-कृत्तमः; नास्त्य् एव इत्य् अर्थः वर्तमानेषु।  
-**न च भविता** भविष्यत्य् अपि काले **तस्मात्** द्वितीयः **  
-अन्यः प्रियतरः** प्रिय-कृत्तरः **भुवि** लोके ऽस्मिन् न भविता॥  
-योऽपि --,
-</details>
+अन्यः प्रिय-कृत्तमः; नास्त्य् एव इत्य् अर्थः वर्तमानेषु।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.69॥ --,**न च तस्मात्** शास्त्रसंप्रदायकृतः **मनुष्येषु** मनुष्याणां मध्ये **कश्चित्** मे मम **प्रियकृत्तमः** अतिशयेन प्रियकरः; अन्यः प्रियकृत्तमः; नास्त्येव इत्यर्थः वर्तमानेषु। **न च भविता** भविष्यत्यपि काले **तस्मात्** द्वितीयः **अन्यः प्रियतरः** प्रियकृत्तरः **भुवि** लोकेऽस्मिन् न भविता॥ योऽपि --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.69 Ca, and; tasmat, as compared with him, with the one who hands down
-the Scripture; na kascit, none else; manusyesu, among human beings; is
-priya-krt-tamah, the best accomplisher of what is dear; me, to Me, i.e.,
-among the present human beings, surely none else other than him exists
-who is a better accomplisher of what I cherish. Moreover, na bhavita,
-nor will there be in future; anyah, anyone else, a second person; bhuvi,
-in he world, here; priyatarah, dearer; tasmat, than him. \[It may be
-argued that, since for a seeker of Liberation meditation is the best
-means for It, therefore he will have no inclination to transmit
-scriptural teachings. To this the Lord's answer is: One longing for
-Liberation has a duty to impart this scriptural teaching to one
-possessing the aforesaid alities.\]
+18.69 Ca, and; tasmat, as compared with him, with the one who hands down the Scripture; na kascit, none else; manusyesu, among human beings; is priya-krt-tamah, the best accomplisher of what is dear; me, to Me, i.e., among the present human beings, surely none else other than him exists who is a better accomplisher of what I cherish.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.69॥ तथा --, उस गीताशास्त्रकी परम्परा चलानेवाले भक्तसे बढ़कर; मेरा
-अधिक प्रिय कार्य करनेवाला; मनुष्योंमें; कोई भी नहीं है। अर्थात् वह मेरा
-अतिशय प्रिय करनेवाला है; वर्तमान मनुष्योंमें उससे बढ़कर प्रियतम कार्य
-करनेवाला और कोई नहीं है; तथा भविष्यमें भी इस भूलोकमें उससे बढ़कर प्रियतर
-कोई दूसरा नहीं होगा।
+॥18.69॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.69॥ ननु सर्वेषां मुक्ति-साधनानां ध्यानस्य श्रेष्ठत्वात् तन्-निष्ठस्य
-मुमुक्षोर् नास्ति विद्यासंप्रदाने प्रवृत्तिर् इति तत्राह -- **किञ्चेति।**
-इतश् च विद्यासंप्रदानं मुमुक्षुणा यथोक्त-विशेषणवते कर्तव्यम् इत्यर्थः।
-वर्तमानेषु मध्ये त्वत्तो ऽन्यो नास्त्य् एव प्रिय-कृत्तमो नाप्य् अतीतेषु
-तादृक्कश्चिद् आसीद् इति शेषः।  
-तस्माद् विद्या-संप्रदाय-कर्तुः सकाशाद् इत्यर्थः।
-ध्यान-निष्ठस्य श्रेष्ठत्वे ऽपि स्व-संप्रदाय-प्रवक्तुः श्रेष्ठतमत्वाद् उचिता
-विद्यासंप्रदाने प्रवृत्तिर् इति भावः।
+॥18.69॥ ननु सर्वेषां मुक्ति-साधनानां ध्यानस्य श्रेष्ठत्वात् तन्-निष्ठस्य मुमुक्षोर् नास्ति विद्यासंप्रदाने प्रवृत्तिर् इति तत्राह -- **किञ्चेति।** इतश् च विद्यासंप्रदानं मुमुक्षुणा यथोक्त-विशेषणवते कर्तव्यम् इत्यर्थः। वर्तमानेषु मध्ये त्वत्तो ऽन्यो नास्त्य् एव प्रिय-कृत्तमो नाप्य् अतीतेषु तादृक्कश्चिद् आसीद् इति शेषः।
+
+</details>
+
+</details>
+
+  
+**न च भविता** भविष्यत्य् अपि काले **तस्मात्** द्वितीयः **  
+अन्यः प्रियतरः** प्रिय-कृत्तरः **भुवि** लोके ऽस्मिन् न भविता॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover, na bhavita, nor will there be in future; anyah, anyone else, a second person; bhuvi, in he world, here; priyatarah, dearer; tasmat, than him. \[It may be argued that, since for a seeker of Liberation meditation is the best means for It, therefore he will have no inclination to transmit scriptural teachings. To this the Lord's answer is: One longing for Liberation has a duty to impart this scriptural teaching to one possessing the aforesaid alities.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, उस गीताशास्त्रकी परम्परा चलानेवाले भक्तसे बढ़कर; मेरा अधिक प्रिय कार्य करनेवाला; मनुष्योंमें; कोई भी नहीं है। अर्थात् वह मेरा अतिशय प्रिय करनेवाला है; वर्तमान मनुष्योंमें उससे बढ़कर प्रियतम कार्य करनेवाला और कोई नहीं है; तथा भविष्यमें भी इस भूलोकमें उससे बढ़कर प्रियतर कोई दूसरा नहीं होगा।
+
+</details>
+
+</details>
+
+  
+योऽपि --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्माद् विद्या-संप्रदाय-कर्तुः सकाशाद् इत्यर्थः। ध्यान-निष्ठस्य श्रेष्ठत्वे ऽपि स्व-संप्रदाय-प्रवक्तुः श्रेष्ठतमत्वाद् उचिता विद्यासंप्रदाने प्रवृत्तिर् इति भावः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -144,5 +153,4 @@ Nor is there any among men who does dearer service to Me than he; nor shall ther
 तस्मान् महानुभावान् मम परमेश्वरस्य कश्चिद् अप्य् अन्यः प्रिय-कृत्तमो  
 न चास्ति लोके ऽस्मिन् भुवि तस्माद् अन्यः प्रियतरो न च भविता न भविष्यतीत्यर्थः ।  
 पाठयितुः फलमाह—
-</details>
 </details>

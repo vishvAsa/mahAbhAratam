@@ -6,88 +6,95 @@ title = "20 ये तु"
 
 ॥12.20॥ --,**ये तु** संन्यासिनः **धर्म्यामृतं** धर्माद् अनपेतं धर्म्यं च तत् अमृतं च तत्; अमृतत्व-हेतुत्वात्; **इदं यथोक्तम्;** अद्वेष्टा  
 सर्व-भूतानाम् इत्य्-आदिना **पर्युपासते** अनुतिष्ठन्ति **  
-श्रद्-दधानाः** सन्तः **मत्-परमाः** यथोक्तः अहं अक्षरात्मा परमः निरतिशया गतिः येषां ते मत्परमाः; मद्-भक्ताः च उत्तमां परमार्थ-ज्ञान-लक्षणां भक्तिमाश्रिताः; **ते अतीव मे प्रियाः।** प्रियो हि ज्ञानिनो ऽत्यर्थम् इति यत् सूचितं तत् व्याख्याय इह उपसंहृतम् भक्तास् ते ऽतीव मे प्रियाः इति।  
-यस्मात् धर्म्यामृतम् इदं यथोक्तमनुतिष्ठन् भगवतः विष्णोः परमेश्वरस्य अतीव प्रियः भवति;  
-तस्मात् इदं धर्म्यामृतं मुमुक्षुणा यत्नतः अनुष्ठेयं विष्णोः प्रियं परं धाम जिगमिषुणा इति वाक्यार्थः॥  
-इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
-  
-द्वादशो ऽध्यायः॥
-</details>
+श्रद्-दधानाः** सन्तः **मत्-परमाः** यथोक्तः अहं अक्षरात्मा परमः निरतिशया गतिः येषां ते मत्परमाः; मद्-भक्ताः च उत्तमां परमार्थ-ज्ञान-लक्षणां भक्तिमाश्रिताः; **ते अतीव मे प्रियाः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.20॥ --,**ये तु** संन्यासिनः **धर्म्यामृतं** धर्मादनपेतं धर्म्यं च तत् अमृतं च तत्; अमृतत्वहेतुत्वात्; **इदं यथोक्तम्;** अद्वेष्टा सर्वभूतानाम् इत्यादिना **पर्युपासते** अनुतिष्ठन्ति **श्रद्दधानाः** सन्तः **मत्परमाः** यथोक्तः अहं अक्षरात्मा परमः निरतिशया गतिः येषां ते मत्परमाः; मद्भक्ताः च उत्तमां परमार्थज्ञानलक्षणां भक्तिमाश्रिताः; **ते अतीव मे प्रियाः।** प्रियो हि ज्ञानिनोऽत्यर्थम् इति यत् सूचितं तत् व्याख्याय इह उपसंहृतम् भक्तास्तेऽतीव मे प्रियाः इति। यस्मात् धर्म्यामृतमिदं यथोक्तमनुतिष्ठन् भगवतः विष्णोः परमेश्वरस्य अतीव प्रियः भवति; तस्मात् इदं धर्म्यामृतं मुमुक्षुणा यत्नतः अनुष्ठेयं विष्णोः प्रियं परं धाम जिगमिषुणा इति वाक्यार्थः॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य,श्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-द्वादशोऽध्यायः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.20 Tu, but; ye bhaktah, those devotees of Mine, the monks who have
-resorted to the highest devotion consisting in the knowledge of the
-supreme Reality; mat-paramah, who accept Me as the supreme Goal, to whom
-I, as mentioned above, who am identical with the Immutable, am the
-highest (parama), unsurpassable Goal; and sraddadhanah, with faith;
-paryupasate, seek for, practise; idam, this; dharmyamrtam, ambrosia that
-is indistinguishable from the virtues-that which is indistinguishable
-from dharma (virtue) is dharmya, and this is called amrta (ambrosia)
-since it leads to Immortality-; yatha-uktam, as stated above in, 'He who
-is not hateful towards any creature,' etc.; te, they; are ativa, very;
-priyah, dear; me, to Me. After having explained what was hinted in, 'For
-I am very much dear to the man of Knowledge৷৷.'(7.17), that has been
-concluded here in, 'Those devotees are very dear to Me.' Since by
-seeking for this ambrosia which is indistinguishable from the virtues as
-stated above one becomes very dear to Me, who am theLord Vishnu, the
-supreme God, therefore this nectar which is indistinguishable from the
-virtues has to be diligently sought for by one who is a seeker of
-Liberation, who wants to attain the coveted Abode of Visnu. This is the
-purport of the sentence. \[Thus, after the consummation of meditation on
-the alified Brahman, one who aspires after the unalified Brahman, who
-has the alifications mentioned in, 'He who is not hateful towards any
-creature,' etc., who is pre-eminently fit for this purpose, and who
-practises sravana etc. has the possibility of realizing the Truth from
-which his Liberation logically follows. Hence, the conclusion is that
-the meaning of the word tat (in the sentence tattvamasi) has to be
-sought for, since his has the power to arouse the comprehension of the
-meaning of that sentence, which is the means to Liberation.\]
+12.20 Tu, but; ye bhaktah, those devotees of Mine, the monks who have resorted to the highest devotion consisting in the knowledge of the supreme Reality; mat-paramah, who accept Me as the supreme Goal, to whom I, as mentioned above, who am identical with the Immutable, am the highest (parama), unsurpassable Goal; and sraddadhanah, with faith; paryupasate, seek for, practise; idam, this; dharmyamrtam, ambrosia that is indistinguishable from the virtues-that which is indistinguishable from dharma (virtue) is dharmya, and this is called amrta (ambrosia) since it leads to Immortality-; yatha-uktam, as stated above in, 'He who is not hateful towards any creature,' etc.; te, they; are ativa, very; priyah, dear; me, to Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.20॥ समस्त तृष्णासे निवृत्त हुए; परमार्थज्ञाननिष्ठ अक्षरोपासक
-संन्यासियोंके अद्वेष्टा सर्वभूतानाम् इस श्लोकद्वारा प्रारम्भ किये हुए
-धर्मसमूहका उपसंहार किया जाता है --, जो संन्यासी इस धर्ममय अमृतको अर्थात्
-जो धर्मसे ओतप्रोत है और अमृतत्वका हेतु होनेसे अमृत भी है ऐसे इस
-अद्वेष्टा सर्वभूतानाम् इत्यादि श्लोकोंद्वारा ऊपर कहे हुए ( उपदेश ) का
-श्रद्धालु होकर सेवन करते हैं -- उसका अनुष्ठान करते हैं; वे मेरे परायण
-अर्थात् मैं अक्षरस्वरूप परमात्मा ही जिनकी निरतिशय गति हूँ ऐसे; यथार्थ
-ज्ञानरूप उत्तम भक्तिका अवलम्बन करनेवाले मेरे भक्त; मुझे अत्यन्त प्रिय
-हैं। प्रियो हि ज्ञानिनोऽत्यर्थम् इस प्रकार जो विषय सूत्ररूपसे कहा गया था
-यहाँ उसकी व्याख्या करके भक्तास्तेऽतीव मे प्रियाः इस वचनसे उसका उपसंहार
-किया गया है। कहनेका अभिप्राय यह है कि इस यथोक्त धर्मयुक्त अमृतरूप
-उपदेशका अनुष्ठान करनेवाला मनुष्य मुझ साक्षात् परमेश्वर विष्णुभगवान्का
-अत्यन्त प्रिय हो जाता है; इसलिये विष्णुके प्यारे परमधामको प्राप्त करनेकी
-इच्छावाले मुमुक्षु पुरुषको इस धर्मयुक्त अमृतका यत्नपूर्वक अनुष्ठान करना
-चाहिये।
+॥12.20॥ समस्त तृष्णासे निवृत्त हुए; परमार्थज्ञाननिष्ठ अक्षरोपासक संन्यासियोंके अद्वेष्टा सर्वभूतानाम् इस श्लोकद्वारा प्रारम्भ किये हुए धर्मसमूहका उपसंहार किया जाता है --, जो संन्यासी इस धर्ममय अमृतको अर्थात् जो धर्मसे ओतप्रोत है और अमृतत्वका हेतु होनेसे अमृत भी है ऐसे इस अद्वेष्टा सर्वभूतानाम् इत्यादि श्लोकोंद्वारा ऊपर कहे हुए ( उपदेश ) का श्रद्धालु होकर सेवन करते हैं -- उसका अनुष्ठान करते हैं; वे मेरे परायण अर्थात् मैं अक्षरस्वरूप परमात्मा ही जिनकी निरतिशय गति हूँ ऐसे; यथार्थ ज्ञानरूप उत्तम भक्तिका अवलम्बन करनेवाले मेरे भक्त; मुझे अत्यन्त प्रिय हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.20॥ अद्वेष्टेत्यादि-धर्म-जातं ज्ञानवतो लक्षणमुक्तं
-तद् उपपादितमनूद्योपसंहारश्लोकम् अवतारयति -- **अद्वेष्टेत्यादिना।**
-चतुर्थ-पादस्य तात्पर्यम् आह -- **प्रियो हीति।** यद्यपि यथोक्तं धर्म-जातं
-ज्ञानवतो लक्षणं तथापि जिज्ञासूनां ज्ञानोपायत्वेन यत्नाद् अनुष्ठेयम् इति
-वाक्यार्थमुपसंहरति -- **यस्माद् इति।** तद् एवं
-सोपाधिकाभिध्यान-परिपाकान्निरुपाधिकमनुसंदधानस्याद् वेष्टा
-सर्व-भूतानाम् इत्यादि-धर्म-विशिष्टस्य मुख्यस्याधिकारिणः
-श्रवणाद्यावर्तयतस् तत्त्व–साक्षात्-कार-संभवात्ततो
-मुक्त्य्-उपपत्तेस् तद्धेतुवाक्यार्थधीविष(योऽन्व)य योग्यस् तत्-पदार्थो ऽनुसंधेय
-इति सिद्धम्।  
-इति
-श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ
-द्वादशो ऽध्यायः॥12॥
+॥12.20॥
+
+</details>
+
+</details>
+
+प्रियो हि ज्ञानिनो ऽत्यर्थम् इति यत् सूचितं तत् व्याख्याय इह उपसंहृतम् भक्तास् ते ऽतीव मे प्रियाः इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After having explained what was hinted in, 'For I am very much dear to the man of Knowledge৷৷.'(7.17), that has been concluded here in, 'Those devotees are very dear to Me.' Since by seeking for this ambrosia which is indistinguishable from the virtues as stated above one becomes very dear to Me, who am theLord Vishnu, the supreme God, therefore this nectar which is indistinguishable from the virtues has to be diligently sought for by one who is a seeker of Liberation, who wants to attain the coveted Abode of Visnu.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रियो हि ज्ञानिनोऽत्यर्थम् इस प्रकार जो विषय सूत्ररूपसे कहा गया था यहाँ उसकी व्याख्या करके भक्तास्तेऽतीव मे प्रियाः इस वचनसे उसका उपसंहार किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अद्वेष्टेत्यादि-धर्म-जातं ज्ञानवतो लक्षणमुक्तं तद् उपपादितमनूद्योपसंहारश्लोकम् अवतारयति -- **अद्वेष्टेत्यादिना।** चतुर्थ-पादस्य तात्पर्यम् आह -- **प्रियो हीति।**
+
+</details>
+
+</details>
+
+  
+यस्मात् धर्म्यामृतम् इदं यथोक्तमनुतिष्ठन् भगवतः विष्णोः परमेश्वरस्य अतीव प्रियः भवति;  
+तस्मात् इदं धर्म्यामृतं मुमुक्षुणा यत्नतः अनुष्ठेयं विष्णोः प्रियं परं धाम जिगमिषुणा इति वाक्यार्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यद्यपि यथोक्तं धर्म-जातं ज्ञानवतो लक्षणं तथापि जिज्ञासूनां ज्ञानोपायत्वेन यत्नाद् अनुष्ठेयम् इति वाक्यार्थमुपसंहरति -- **यस्माद् इति।** तद् एवं सोपाधिकाभिध्यान-परिपाकान्निरुपाधिकमनुसंदधानस्याद् वेष्टा सर्व-भूतानाम् इत्यादि-धर्म-विशिष्टस्य मुख्यस्याधिकारिणः श्रवणाद्यावर्तयतस् तत्त्व–साक्षात्-कार-संभवात्ततो मुक्त्य्-उपपत्तेस् तद्धेतुवाक्यार्थधीविष(योऽन्व)य योग्यस् तत्-पदार्थो ऽनुसंधेय इति सिद्धम्।
+
+</details>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the purport of the sentence. \[Thus, after the consummation of meditation on the alified Brahman, one who aspires after the unalified Brahman, who has the alifications mentioned in, 'He who is not hateful towards any creature,' etc., who is pre-eminently fit for this purpose, and who practises sravana etc. has the possibility of realizing the Truth from which his Liberation logically follows. Hence, the conclusion is that the meaning of the word tat (in the sentence tattvamasi) has to be sought for, since his has the power to arouse the comprehension of the meaning of that sentence, which is the means to Liberation.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कहनेका अभिप्राय यह है कि इस यथोक्त धर्मयुक्त अमृतरूप उपदेशका अनुष्ठान करनेवाला मनुष्य मुझ साक्षात् परमेश्वर विष्णुभगवान्का अत्यन्त प्रिय हो जाता है; इसलिये विष्णुके प्यारे परमधामको प्राप्त करनेकी इच्छावाले मुमुक्षु पुरुषको इस धर्मयुक्त अमृतका यत्नपूर्वक अनुष्ठान करना चाहिये।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
+  
+द्वादशो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ द्वादशो ऽध्यायः॥12॥
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -337,5 +344,4 @@ They, verily, who follow this immortal Law described above, endued with faith, l
 भगवद्-रूपा भवन्तीत्याकाङ्क्षा-पूरणार्थं वा त्रयो-दशाध्यायोपक्रमः ।  
 सप्तमाध्याये परमात्मनः अपरा परेति च द्वे प्रकृती सूचिते याभ्याम् इदं जगदाविर्भाव-तिरो-भाव-हेतुतामापन्नम् इव लक्ष्यते  
 तत् प्रकृति-द्वयस्वरूप-कथनेन तत्-कल्पनाऽऽस्पद-ब्रह्मात्म-तत्त्वं प्रतिपिपादयिषुः श्रीभगवानुवाच—
-</details>
 </details>

@@ -5,41 +5,74 @@ title = "27 वक्त्राणि ते"
 <details><summary>शङ्करः</summary>
 
 ॥11.27॥ --,**वक्त्राणि** मुखानि ते तव **त्वरमाणाः** त्वरायुक्ताः सन्तः **विशन्ति;** किं-विशिष्टानि मुखानि **  
-दंष्ट्राकरालानि भयानकानि** भयंकराणि।  
-किञ्च; **केचित्** मुखानि प्रविष्टानां मध्ये **विलग्नाः दशनान्तरेषु** मांसम् इव भक्षितं **संदृश्यन्ते** उपलभ्यन्ते **चूर्णितैः** चूर्णी-कृतैः **उत्तमाङ्गैः** शिरोभिः॥  
-कथं प्रविशन्ति मुखानि इत्याह --,
-</details>
+दंष्ट्राकरालानि भयानकानि** भयंकराणि।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.27॥ --,**वक्त्राणि** मुखानि ते तव **त्वरमाणाः** त्वरायुक्ताः सन्तः **विशन्ति;** किंविशिष्टानि मुखानि **दंष्ट्राकरालानि भयानकानि** भयंकराणि। किञ्च; **केचित्** मुखानि प्रविष्टानां मध्ये **विलग्नाः दशनान्तरेषु** मांसमिव भक्षितं **संदृश्यन्ते** उपलभ्यन्ते **चूर्णितैः** चूर्णीकृतैः **उत्तमाङ्गैः** शिरोभिः॥ कथं प्रविशन्ति मुखानि इत्याह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.27 Visanti, they enter; tvarmanah, rapidly, in great haste; into te,
-Your; vaktrani, mouths;-what kind of mouths;-bhayanakani, terrible;
-damstra-karalani, with cruel teeth. Besides, among these who have
-entered the mouths, kecit, some; samdrsyante, are see; vilagna,
-sticking, like meat eaten; dasanantaresu, in the gaps between the teeth;
-uttamangaih, with their heads; curnitaih, crushed. As to how they enter,
-he says:
+11.27 Visanti, they enter; tvarmanah, rapidly, in great haste; into te, Your; vaktrani, mouths;-what kind of mouths;-bhayanakani, terrible; damstra-karalani, with cruel teeth.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.27॥ तथा --, शीघ्रतासे -- बड़ी जल्दीके साथ आपके मुखोंमें प्रवेश कर
-रहे हैं। किस प्रकारके मुखोंमें दाढ़ोंवाले विकराल भयंकर मुखोंमें। तथा उन
-मुखोंमें प्रविष्ट हुए पुरुषोंमेंसे भी कितने ही विचूर्णित मस्तकोंसहित
-दाँतोंके बीचमें भक्षण किये हुए मांसकी भाँति चिपके हुए दीख रहे हैं।
+॥11.27॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.27॥ भगवद्रूपस्योग्रत्वे हेत्वन्तरमाह -- **किञ्चेति।** प्रविष्टानां
-मध्ये केचिदिति संबन्धः।
+॥11.27॥
+
+</details>
+
+</details>
+
+  
+किञ्च; **केचित्** मुखानि प्रविष्टानां मध्ये **विलग्नाः दशनान्तरेषु** मांसम् इव भक्षितं **संदृश्यन्ते** उपलभ्यन्ते **चूर्णितैः** चूर्णी-कृतैः **उत्तमाङ्गैः** शिरोभिः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, among these who have entered the mouths, kecit, some; samdrsyante, are see; vilagna, sticking, like meat eaten; dasanantaresu, in the gaps between the teeth; uttamangaih, with their heads; curnitaih, crushed.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, शीघ्रतासे -- बड़ी जल्दीके साथ आपके मुखोंमें प्रवेश कर रहे हैं। किस प्रकारके मुखोंमें दाढ़ोंवाले विकराल भयंकर मुखोंमें।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवद्रूपस्योग्रत्वे हेत्वन्तरमाह -- **किञ्चेति।** प्रविष्टानां मध्ये केचिदिति संबन्धः।
+
+</details>
+
+</details>
+
+  
+कथं प्रविशन्ति मुखानि इत्याह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As to how they enter, he says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा उन मुखोंमें प्रविष्ट हुए पुरुषोंमेंसे भी कितने ही विचूर्णित मस्तकोंसहित दाँतोंके बीचमें भक्षण किये हुए मांसकी भाँति चिपके हुए दीख रहे हैं।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -99,5 +132,4 @@ he says:
 तव वक्त्राणि प्रविष्टानां मध्ये केचिद्दशनान्तरेषु विलग्नाः सन्तः चूर्णितैर् उत्तमाङ्गैः शिरोभिः संदृश्यन्ते ।  
 दन्त-पङ्क्ति-संलग्नमांसखण्डवत् समुपलभ्यन्त इत्यर्थः ।  
 भगवद्-वक्त्र-प्रवेशम् एव दृष्टान्तेन स्पष्टयति—
-</details>
 </details>

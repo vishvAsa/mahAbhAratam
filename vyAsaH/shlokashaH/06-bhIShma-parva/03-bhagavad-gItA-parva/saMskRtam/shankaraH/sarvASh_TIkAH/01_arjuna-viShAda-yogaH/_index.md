@@ -2,7 +2,7 @@
 title = "_index"
 +++
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>शङ्करः</summary>
 
 ## मङ्गलम्  
 नारायणः परोऽव्यक्ताद्  

@@ -4,108 +4,112 @@ title = "45 त्रैगुण्यविषया वेदा"
 
 <details><summary>शङ्करः</summary>
 
-॥2.45॥ **त्रैगुण्यविषयाः** त्रैगुण्यं संसारो विषयः प्रकाशयितव्यः येषां ते **वेदाः** त्रैगुण्यविषयाः। 
-
-त्वं तु **निस्त्रैगुण्यो भव अर्जुन** निष्-कामो भव इत्यर्थः। 
-
-**निर्द्वन्द्वः** सुख-दुःख-हेतू सप्रतिपक्षौ पदार्थौ द्वन्द्व-शब्द-वाच्यौ, ततः निर्गतः निर्द्वन्द्वो भव।
-
-**नित्यसत्त्वस्थः** सदा सत्त्व-गुणाश्रितो भव। 
-
-तथा **निर्योगक्षेमः** अनुपात्तस्य उपादानं योगः, उपात्तस्य रक्षणं क्षेमः, योग-क्षेम-प्रधानस्य श्रेयसि प्रवृत्तिर् दुष्करा इत्यतः- निर्-योग-क्षेमो भव।
-
-**आत्मवान्** अप्रमत्तश् च भव। एष तव उपदेशः स्वधर्ममनुतिष्ठतः॥
-</details>
+॥2.45॥ **त्रैगुण्यविषयाः** त्रैगुण्यं संसारो विषयः प्रकाशयितव्यः येषां ते **वेदाः** त्रैगुण्यविषयाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.45॥ **त्रैगुण्यविषयाः** त्रैगुण्यं संसारो विषयः प्रकाशयितव्यः येषां ते **वेदाः** त्रैगुण्यविषयाः। 
-
-त्वं तु **निस्त्रैगुण्यो भव अर्जुन** निष्-कामो भव इत्यर्थः। 
-
-**निर्द्वन्द्वः** सुख-दुःख-हेतू सप्रतिपक्षौ पदार्थौ द्वन्द्व-शब्द-वाच्यौ, ततः निर्गतः निर्द्वन्द्वो भव।
-
-**नित्यसत्त्वस्थः** सदा सत्त्व-गुणाश्रितो भव। 
-
-तथा **निर्योगक्षेमः** अनुपात्तस्य उपादानं योगः, उपात्तस्य रक्षणं क्षेमः, योग-क्षेम-प्रधानस्य श्रेयसि प्रवृत्तिर् दुष्करा इत्यतः- निर्-योग-क्षेमो भव।
-
-**आत्मवान्** अप्रमत्तश् च भव। एष तव उपदेशः स्वधर्ममनुतिष्ठतः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.45 To those who are thus devoid of discriminating wisdom, who indulge
-in pleasure, \[Here Ast. adds 'yat phalam tad aha, what result accrues,
-that the Lord states:'-Tr.\] O Arjuna, vedah, the Vedas;
-traigunya-visayah, have the three alities as their object, have the
-three gunas, \[Traigunya means the collection of the three alities, viz
-sattva (purity), rajas (energy) and tamas (darkness); i.e. the
-collection of virtuous, vicious and mixed activities, as also their
-results. In this derivative sense traigunya means the worldly life.\]
-i.e. the worldly life, as the object to be revealed. But you bhava,
-become; nistraigunyah, free from the three alities, i.e. be free from
-desires. \[There is a seeming conflict between the advices to be free
-from the three alities and to be ever-poised in the ality of sattva.
-Hence, the Commentator takes the phrase nistraigunya to mean niskama,
-free from desires.\] (Be) nirdvandvah, free from the pairs of duality by
-the word dvandva, duality, are meant the conflicting pairs \[Of heat and
-cold, etc.\] which are the causes of happiness and sorrow; you become
-free from them. \[From heat, cold, etc. That is, forbear them.\] You
-become nitya-sattvasthah, ever-poised in the ality of sattva; (and) so
-also niryoga-ksemah, without (desire for) acisition and protection. Yoga
-means acisition of what one has not, and ksema means the protection of
-what one has. For one who as 'acisition and protection' foremost in his
-mind, it is difficult to seek Liberation. Hence, you be free from
-acisition and protection. And also be atmavan, self-collected, vigilant.
-This is the advice given to you while you are engaged in your own duty.
-\[And not from the point of view of seeking Liberation.\]
+2.45 To those who are thus devoid of discriminating wisdom, who indulge in pleasure, \[Here Ast. adds 'yat phalam tad aha, what result accrues, that the Lord states:'-Tr.\] O Arjuna, vedah, the Vedas; traigunya-visayah, have the three alities as their object, have the three gunas, \[Traigunya means the collection of the three alities, viz sattva (purity), rajas (energy) and tamas (darkness); i.e. the collection of virtuous, vicious and mixed activities, as also their results. In this derivative sense traigunya means the worldly life.\] i.e. the worldly life, as the object to be revealed.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.45॥ जो इस प्रकार विवेकबुद्धिसे रहित हैं उन कामपरायण पुरुषोंके  
   
-वेद त्रैगुण्यविषयक हैं अर्थात् तीनों गुणोंके कार्यरूप संसारको ही
-प्रकाशित करनेवाले हैं। परंतु हे अर्जुन तू असंसारी हो निष्कामी हो।  
-तथा निर्द्वन्द्व हो अर्थात् सुखदुःखके हेतु जो परस्पर विरोधी ( युग्म )
-पदार्थ हैं उनका नाम द्वन्द्व है उनसे रहित हो और नित्य सत्त्वस्थ हो
-अर्थात् सदा सत्त्वगुणके आश्रित हो।  
-तथा निर्योगक्षेम हो। अप्राप्त वस्तुको प्राप्त करनेका नाम योग है और
-प्राप्त वस्तुके रक्षणका नाम क्षेम है योगक्षेमको प्रधान माननेवालेकी
-कल्याणमार्गमें प्रवृत्ति होनी अत्यन्त कठिन है अतः तू योगक्षेमको न
-चाहनेवाला हो।  
-तथा आत्मवान् हो अर्थात् ( आत्मविषयोंमें ) प्रमादरहित हो। तुझ
-स्वधर्मानुष्ठानमें लगे हुएके लिये यह उपदेश है।
+वेद त्रैगुण्यविषयक हैं अर्थात् तीनों गुणोंके कार्यरूप संसारको ही प्रकाशित करनेवाले हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.45॥ अविवेकिनाम् अपि वेदाभ्यासवतां विवेक-बुद्धिर् उदेष्य्-अतीत्याशङ्क्याह **य
-एवम् इति।** तर्हि वेदार्थतया कामात्मता प्रशस्तेत्याशङ्क्याह
-**निस्त्रैगुण्य इति।** भवेति पदं निर्द्वन्द्वादि-विशेषणेष्व् अपि प्रत्येकं
-संबध्यते।  
-त्रयाणां सत्त्वादीनां गुणानां
-पुण्य-पाप-व्यामिश्र-कर्म तत्-फल-संबन्ध-लक्षणः समाहारस् त्रैगुण्यमित्य् अङ्गीकृत्य
-व्याचष्टे **संसार इति।** वेद-शब्देनात्र कर्म-काण्डम् एव गृह्यते
-तद् अभ्यासवतां तद् अर्थानुष्ठान-द्वारा संसार-ध्रौव्यान्न विवेकावसरो ऽस्तीत्यर्थः।
-तर्हि संसार-परिवर्जनार्थं विवेक-सिद्धये किं कर्तव्यम् इत्याशङ्क्याह  **त्वं
-त्विति।** कथं निस्त्रैगुण्यो भवेति गुण-त्रय-राहित्यं विधीयते
-नित्य-सत्त्वस्थो भवेति वाक्य-शेष-विरोधाद् इत्याशङ्क्याह **निष्काम**
-**इति।** सप्रतिपक्षत्वं परस्पर-विरोधित्वं पदार्थौ शीतोष्णादि-लक्षणौ।
+॥2.45॥ अविवेकिनाम् अपि वेदाभ्यासवतां विवेक-बुद्धिर् उदेष्य्-अतीत्याशङ्क्याह **य एवम् इति।** तर्हि वेदार्थतया कामात्मता प्रशस्तेत्याशङ्क्याह **निस्त्रैगुण्य इति।**
+
+</details>
+
+</details>
+
+
+
+त्वं तु **निस्त्रैगुण्यो भव अर्जुन** निष्-कामो भव इत्यर्थः।
+
+**निर्द्वन्द्वः** सुख-दुःख-हेतू सप्रतिपक्षौ पदार्थौ द्वन्द्व-शब्द-वाच्यौ, ततः निर्गतः निर्द्वन्द्वो भव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But you bhava, become; nistraigunyah, free from the three alities, i.e. be free from desires. \[There is a seeming conflict between the advices to be free from the three alities and to be ever-poised in the ality of sattva. Hence, the Commentator takes the phrase nistraigunya to mean niskama, free from desires.\] (Be) nirdvandvah, free from the pairs of duality by the word dvandva, duality, are meant the conflicting pairs \[Of heat and cold, etc.\] which are the causes of happiness and sorrow; you become free from them. \[From heat, cold, etc. That is, forbear them.\] You become nitya-sattvasthah, ever-poised in the ality of sattva; (and) so also niryoga-ksemah, without (desire for) acisition and protection. Yoga means acisition of what one has not, and ksema means the protection of what one has. For one who as 'acisition and protection' foremost in his mind, it is difficult to seek Liberation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु हे अर्जुन तू असंसारी हो निष्कामी हो।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भवेति पदं निर्द्वन्द्वादि-विशेषणेष्व् अपि प्रत्येकं संबध्यते। त्रयाणां सत्त्वादीनां गुणानां पुण्य-पाप-व्यामिश्र-कर्म तत्-फल-संबन्ध-लक्षणः समाहारस् त्रैगुण्यमित्य् अङ्गीकृत्य व्याचष्टे **संसार इति।** वेद-शब्देनात्र कर्म-काण्डम् एव गृह्यते तद् अभ्यासवतां तद् अर्थानुष्ठान-द्वारा संसार-ध्रौव्यान्न विवेकावसरो ऽस्तीत्यर्थः। तर्हि संसार-परिवर्जनार्थं विवेक-सिद्धये किं कर्तव्यम् इत्याशङ्क्याह  **त्वं त्विति।** कथं निस्त्रैगुण्यो भवेति गुण-त्रय-राहित्यं विधीयते नित्य-सत्त्वस्थो भवेति वाक्य-शेष-विरोधाद् इत्याशङ्क्याह **निष्काम** **इति।** सप्रतिपक्षत्वं परस्पर-विरोधित्वं पदार्थौ शीतोष्णादि-लक्षणौ।
+
+</details>
+
+</details>
+
+**नित्यसत्त्वस्थः** सदा सत्त्व-गुणाश्रितो भव।
+
+तथा **निर्योगक्षेमः** अनुपात्तस्य उपादानं योगः, उपात्तस्य रक्षणं क्षेमः, योग-क्षेम-प्रधानस्य श्रेयसि प्रवृत्तिर् दुष्करा इत्यतः- निर्-योग-क्षेमो भव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, you be free from acisition and protection.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा निर्द्वन्द्व हो अर्थात् सुखदुःखके हेतु जो परस्पर विरोधी ( युग्म ) पदार्थ हैं उनका नाम द्वन्द्व है उनसे रहित हो और नित्य सत्त्वस्थ हो अर्थात् सदा सत्त्वगुणके आश्रित हो। तथा निर्योगक्षेम हो। अप्राप्त वस्तुको प्राप्त करनेका नाम योग है और प्राप्त वस्तुके रक्षणका नाम क्षेम है योगक्षेमको प्रधान माननेवालेकी कल्याणमार्गमें प्रवृत्ति होनी अत्यन्त कठिन है अतः तू योगक्षेमको न चाहनेवाला हो।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 निष्कामत्वे द्वन्द्वान् निर्गतत्वं  
-शीतोष्णादि-सहिष्णुत्वं हेतुम् उक्त्वा
-तत्रापि हेत्व्-अपेक्षायां सदा सत्व-गुणाश्रितत्वं हेतुम् आह **नित्येति।**
-योग-क्षेम-व्यापृत-चेतसो रजस्-तमोभ्यामसंस्पृष्टे सत्त्व-मात्रे
-समाश्रितत्वमशक्यमित्याशङ्क्याह **तथेति।** योग-क्षेमयोर् जीवन-हेतुतया
-पुरुषार्थ-साधनत्वान्निर्योगक्षेमो भवेति कुतो विधिर् इत्य् आशङ्क्याह 
-**योगेति।** योग-क्षेम-प्रधानत्वं सर्वस्य स्वारसिकम् इति ततो
-निर्गमनमशक्यमित्याशङ्क्याह **आत्मवान् इति।** अप्रमादो मनसो
-विषय-पार-वश्य-शून्यत्वम्।  
-अथ यथोक्तोपदेशस्य मुमुक्षु-विषयत्वाद् अर्जुनस्य
-मुमुक्षुत्वम् इह विवक्षितम् इति नेत्य् आह **एष इति।  
+शीतोष्णादि-सहिष्णुत्वं हेतुम् उक्त्वा तत्रापि हेत्व्-अपेक्षायां सदा सत्व-गुणाश्रितत्वं हेतुम् आह **नित्येति।** योग-क्षेम-व्यापृत-चेतसो रजस्-तमोभ्यामसंस्पृष्टे सत्त्व-मात्रे समाश्रितत्वमशक्यमित्याशङ्क्याह **तथेति।** योग-क्षेमयोर् जीवन-हेतुतया पुरुषार्थ-साधनत्वान्निर्योगक्षेमो भवेति कुतो विधिर् इत्य् आशङ्क्याह **योगेति।**
+
+</details>
+
+</details>
+
+**आत्मवान्** अप्रमत्तश् च भव। एष तव उपदेशः स्वधर्ममनुतिष्ठतः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And also be atmavan, self-collected, vigilant. This is the advice given to you while you are engaged in your own duty. \[And not from the point of view of seeking Liberation.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा आत्मवान् हो अर्थात् ( आत्मविषयोंमें ) प्रमादरहित हो। तुझ स्वधर्मानुष्ठानमें लगे हुएके लिये यह उपदेश है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+योग-क्षेम-प्रधानत्वं सर्वस्य स्वारसिकम् इति ततो निर्गमनमशक्यमित्याशङ्क्याह **आत्मवान् इति।** अप्रमादो मनसो विषय-पार-वश्य-शून्यत्वम्। अथ यथोक्तोपदेशस्य मुमुक्षु-विषयत्वाद् अर्जुनस्य मुमुक्षुत्वम् इह विवक्षितम् इति नेत्य् आह **एष इति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -355,5 +359,4 @@ The Vedas treat of the triad of the gunas. Be, O Arjuna, free from the triad of 
 द्वं-द्वातीतत्वं च द्वंद्वसत्त्वेऽपि द्वंद्व-घटकयोः सुख-दुःखाद्योर्यद्वैषम्यं तन्मूलकस्य चित्त-वृत्तौ परिणामस्याभावः।  
 निर्योगक्षेमः—योगक्षोमानुषक्तचित्तवृत्तिशून्यः।  
 आत्मवान्—आत्मैकप्रवणचित्तवृत्तियुतः।
-</details>
 </details>

@@ -4,46 +4,56 @@ title = "10 यातयामङ् गतरसम्"
 
 <details><summary>शङ्करः</summary>
 
-॥17.10॥ --,**यात् अयामं** मन्दपक्वम्; निर्वीर्यस्य गत-रस-शब्देन उक्तत्वात्।  
-**गतरसं** रस-वियुक्तम्; **पूति** दुर्गन्धि; **पर्युषितं च** पक्वं सत् रात्र्य्-अन्तरितं च **यत्; उच्छिष्टम् अपि** च भुक्त-शिष्टम् उच्छिष्टम्; **अमेध्यम्** अयज्ञार्हम्; **भोजनम्** ईदृशं **तामस-प्रियम्**॥  
-अथ इदानीं यज्ञः त्रि-विधः उच्यते --,
-</details>
+॥17.10॥ --,**यात् अयामं** मन्दपक्वम्; निर्वीर्यस्य गत-रस-शब्देन उक्तत्वात्।   
+**गतरसं** रस-वियुक्तम्; **पूति** दुर्गन्धि; **पर्युषितं च** पक्वं सत् रात्र्य्-अन्तरितं च **यत्; उच्छिष्टम् अपि** च भुक्त-शिष्टम् उच्छिष्टम्; **अमेध्यम्** अयज्ञार्हम्; **भोजनम्** ईदृशं **तामस-प्रियम्**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.10॥ --,**यातयामं** मन्दपक्वम्; निर्वीर्यस्य गतरसशब्देन उक्तत्वात्। **गतरसं** रसवियुक्तम्; **पूति** दुर्गन्धि; **पर्युषितं च** पक्वं सत् रात्र्यन्तरितं च **यत्; उच्छिष्टमपि** च भुक्तशिष्टम् उच्छिष्टम्; **अमेध्यम्** अयज्ञार्हम्; **भोजनम्** ईदृशं **तामसप्रियम्**॥ अथ इदानीं यज्ञः त्रिविधः उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.10 Bhojanam, food; which is yata-yamam, not properly cooked
-\[Yata-yamam lit. means 'crooked three hours ago', that which has lost
-its essence; but here it is translated as 'not properly cooked to avoid
-tautology, for the next word gata-rasam, too, means lacking in
-essence.-Tr.\] (-because food that has lost its essence is referred to
-by the word gatarasam-); gata-rasam, lacking in essence; puti, putrid;
-and paryusitam, stale, cooked on the previous day and kept over-night;
-and even ucchistam, ort, remnants of a meal; and amedhyam, that which is
-unfit for sacrifice;- this kind of food is tamasa-priyam, dear to one
-possessed of tamas. Now then, sacrifices of three kinds are being
-stated:
+17.10 Bhojanam, food; which is yata-yamam, not properly cooked \[Yata-yamam lit. means 'crooked three hours ago', that which has lost its essence; but here it is translated as 'not properly cooked to avoid tautology, for the next word gata-rasam, too, means lacking in essence.-Tr.\] (-because food that has lost its essence is referred to by the word gatarasam-); gata-rasam, lacking in essence; puti, putrid; and paryusitam, stale, cooked on the previous day and kept over-night; and even ucchistam, ort, remnants of a meal; and amedhyam, that which is unfit for sacrifice;- this kind of food is tamasa-priyam, dear to one possessed of tamas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.10॥ यातयाम -- अधपका; गतरस -- रसरहित; पूति -- दुर्गन्धयुक्त और बासी
-अर्थात् जिसको पके हुए एक रात बीत गयी हो; तथा उच्छिष्ट -- खानेके पश्चात्
-बचा हुआ और अमेध्य -- जो यज्ञके योग्य न हो; ऐसा भोजन तामसी मनुष्योंको
-प्रिय होता है। यहाँ; यातयामका अर्थ अधपका किया गया है क्योंकि निर्वीर्य (
-सारहीन भोजनको गतरस शब्दसे कहा गया है।
+॥17.10॥ यातयाम -- अधपका; गतरस -- रसरहित; पूति -- दुर्गन्धयुक्त और बासी अर्थात् जिसको पके हुए एक रात बीत गयी हो; तथा उच्छिष्ट -- खानेके पश्चात् बचा हुआ और अमेध्य -- जो यज्ञके योग्य न हो; ऐसा भोजन तामसी मनुष्योंको प्रिय होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.10॥ तामसप्रियमाहारमुदाहरति -- **यातयाममिति।** ननु निर्वीर्यं
-यातयाममुच्यते न पुनः सामिपक्वमिति नेत्याह -- **निर्वीर्यस्येति।**
+॥17.10॥ तामसप्रियमाहारमुदाहरति -- **यातयाममिति।**
+
+</details>
+
+</details>
+
+  
+अथ इदानीं यज्ञः त्रि-विधः उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now then, sacrifices of three kinds are being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ; यातयामका अर्थ अधपका किया गया है क्योंकि निर्वीर्य ( सारहीन भोजनको गतरस शब्दसे कहा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु निर्वीर्यं यातयाममुच्यते न पुनः सामिपक्वमिति नेत्याह -- **निर्वीर्यस्येति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -187,5 +197,4 @@ The food which is stale, tasteless, putrid and rotten, refuse and impure, is dea
 कलञ्जाद्यमेध्यम्, एवं-विधं भोजनं तामस-प्रकृति-विशिष्ट-पुरुष-भोज्यं प्रियम् ।  
 सात्त्विक-प्रकृतिमिच्छतैतदपि त्याज्यम् इत्यर्थः ।  
 अथेदानीं यज्ञस्यापि त्रैविध्यमुच्यते—अफलेति त्रिभिः ।
-</details>
 </details>

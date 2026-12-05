@@ -5,56 +5,70 @@ title = "17 कर्मणो ह्यपि"
 <details><summary>शङ्करः</summary>
 
 ॥4.17॥ **कर्मणः** शास्त्र-विहितस्य **हि** यस्मात् **अपि** अस्ति **बोद्धव्यम् बोद्धव्यं च** अस्त्य् एव **विकर्मणः** प्रतिषिद्धस्य तथा **अकर्मणश् च** तूष्णींभावस्य **बोद्धव्यम्** अस्ति  
-इति त्रिष्वप्य् अध्याहारः कर्तव्यः।  
-यस्मात् **गहना** विषमा दुर्ज्ञेया **कर्मणः**  
-इति उपलक्षणार्थं कर्मादीनाम् कर्माकर्म-विकर्मणां **गतिः** याथात्म्यं तत्त्वम् इत्य् अर्थः॥  
-किं पुनस्तत्त्वं कर्मादेः यत् बोद्धव्यं वक्ष्यामि इति प्रतिज्ञातम् उच्यते
-</details>
+इति त्रिष्वप्य् अध्याहारः कर्तव्यः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.17॥ **कर्मणः** शास्त्रविहितस्य **हि** यस्मात् **अपि** अस्ति **बोद्धव्यम् बोद्धव्यं च** अस्त्येव **विकर्मणः** प्रतिषिद्धस्य तथा **अकर्मणश्च** तूष्णींभावस्य **बोद्धव्यम्** अस्ति इति त्रिष्वप्यध्याहारः कर्तव्यः। यस्मात् **गहना** विषमा दुर्ज्ञेया **कर्मणः** इति उपलक्षणार्थं कर्मादीनाम् कर्माकर्मविकर्मणां **गतिः** याथात्म्यं तत्त्वम् इत्यर्थः॥ किं पुनस्तत्त्वं कर्मादेः यत् बोद्धव्यं वक्ष्यामि इति प्रतिज्ञातम् उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.17 Hi, for; there is something boddhavyam, to be known; api, even;
-karmanah, about action enjoined by the scriptures; and there is
-certainly something to be known vikarmanah, about prohibited action; so,
-also, there is something to be known akarmanah, about inaction, about
-sitting ietly. (The words 'there is' are to be supplied in all the three
-cases.) Because gatih, the true nature, i.e. the essential nature;
-karmanah, of action-implying karma etc., viz action, prohibited action
-and inaction; is gahana, inscrutable, hard to understand. 'What, again,
-is the essential nature of action etc. which has to be understood, and
-about which it was promised, "I shall tell you৷৷." (16);' This is being
-stated:
+4.17 Hi, for; there is something boddhavyam, to be known; api, even; karmanah, about action enjoined by the scriptures; and there is certainly something to be known vikarmanah, about prohibited action; so, also, there is something to be known akarmanah, about inaction, about sitting ietly.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.17॥ तुझे यह नहीं समझना चाहिये कि केवल देहादिकी चेष्टाका नाम कर्म है
-और उसे न करके चुपचाप बैठ रहनेका नाम अकर्म है उसमें जाननेकी बात ही क्या
-है यह तो लोकमें प्रसिद्ध ही है। क्यों ( ऐसा नहीं समझना चाहिये ) इस पर
-कहते हैं कर्मकाशास्त्रविहित क्रियाका भी ( रहस्य ) जानना चाहिये
-विकर्मकाशास्त्रवर्जित कर्मका भी ( रहस्य ) जानना चाहिये और अकर्मका
-अर्थात् चुपचाप बैठ रहनेका भी ( रहस्य ) समझना चाहिये। क्योंकि कर्मोंकी
-अर्थात् कर्म अकर्म और विकर्मकी गति उनका यथार्थ स्वरूप तत्त्व बड़ा गहन है
-समझनेमें बड़ा ही कठिन है।
+॥4.17॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.17॥ तत्र हेत्व्-आकाङ्क्षा-पूर्वकम् अनन्तरं श्लोकम् अवतारयति **कस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+यस्मात् **गहना** विषमा दुर्ज्ञेया **कर्मणः**  
+इति उपलक्षणार्थं कर्मादीनाम् कर्माकर्म-विकर्मणां **गतिः** याथात्म्यं तत्त्वम् इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(The words 'there is' are to be supplied in all the three cases.) Because gatih, the true nature, i.e. the essential nature; karmanah, of action-implying karma etc., viz action, prohibited action and inaction; is gahana, inscrutable, hard to understand. 'What, again, is the essential nature of action etc. which has to be understood, and about which it was promised, "I shall tell you৷৷." (16);' This is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तुझे यह नहीं समझना चाहिये कि केवल देहादिकी चेष्टाका नाम कर्म है और उसे न करके चुपचाप बैठ रहनेका नाम अकर्म है उसमें जाननेकी बात ही क्या है यह तो लोकमें प्रसिद्ध ही है। क्यों ( ऐसा नहीं समझना चाहिये ) इस पर कहते हैं कर्मकाशास्त्रविहित क्रियाका भी ( रहस्य ) जानना चाहिये विकर्मकाशास्त्रवर्जित कर्मका भी ( रहस्य ) जानना चाहिये और अकर्मका अर्थात् चुपचाप बैठ रहनेका भी ( रहस्य ) समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 त्रिष्वपि कर्माकर्मविकर्मसु बोद्धव्यमस्तीति  
-यस्माद् अध्याहारस्तस्मान् मदीयं
-प्रवचनम् अर्थवद् इति योजना।  
-बोद्धव्य-सद्-भावे हेतुम् आह **यस्माद् इति।** त्रितयं
-प्रकृत्यान्यतम् अस्य
-गहनत्व-वचनमयुक्तमित्याशङ्क्यान्यतमग्रहणस्योपलक्षणार्थत्वम् उपेत्य
-विवक्षितम्-अर्थम् आह **कर्मादीनाम् इति।**
+यस्माद् अध्याहारस्तस्मान् मदीयं प्रवचनम् अर्थवद् इति योजना। बोद्धव्य-सद्-भावे हेतुम् आह **यस्माद् इति।** त्रितयं प्रकृत्यान्यतम् अस्य गहनत्व-वचनमयुक्तमित्याशङ्क्यान्यतमग्रहणस्योपलक्षणार्थत्वम् उपेत्य विवक्षितम्-अर्थम् आह **कर्मादीनाम् इति।**
+
+</details>
+
+</details>
+
+  
+किं पुनस्तत्त्वं कर्मादेः यत् बोद्धव्यं वक्ष्यामि इति प्रतिज्ञातम् उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि कर्मोंकी अर्थात् कर्म अकर्म और विकर्मकी गति उनका यथार्थ स्वरूप तत्त्व बड़ा गहन है समझनेमें बड़ा ही कठिन है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -206,5 +220,4 @@ For, thou hast to know something even of action, something to know of unlawful a
 तद्याथाऽऽत्म्यविदु तेछ् देशं विना न स्वेन ज्ञातुं शक्यमित्य् अर्थः ।  
 ऽगहना कर्मणो गतिःऽ इति पूर्वश्लोक-चतुर्थ-पादार्थं  
 व्यक्तीकर्तुं कर्मादीनां दुर्विज्ञेयतां स्फुटयति —
-</details>
 </details>

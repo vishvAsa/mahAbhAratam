@@ -5,49 +5,56 @@ title = "47 श्री भगवानुवाच"
 <details><summary>शङ्करः</summary>
 
 ॥11.47॥ --,**मया प्रसन्नेन;** प्रसादो नाम त्वयि अनुग्रह-बुद्धिः;  
-तद्वता प्रसन्नेन मया **तव** हे **अर्जुन; इदं परं रूपं** विश्वरूपं **दर्शितम् आत्म-योगात्** आत्मनः ऐश्वर्यस्य सामर्थ्यात्।  
-**तेजोमयं** तेजः-प्रायं **विश्वं** समस्तम् अनन्तम् अन्तरहितं आदौ भवम् **आद्यं यत्** रूपं **मे** मम त्वद्-अन्येन **त्वत्तः अन्येन** केनचित् **न दृष्टपूर्वम्**॥  
-आत्मनः मम रूप-दर्शनेन कृतार्थ एव त्वं संवृत्तः इति तत् स्तौति --,
-</details>
+तद्वता प्रसन्नेन मया **तव** हे **अर्जुन; इदं परं रूपं** विश्वरूपं **दर्शितम् आत्म-योगात्** आत्मनः ऐश्वर्यस्य सामर्थ्यात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.47॥ --,**मया प्रसन्नेन;** प्रसादो नाम त्वयि अनुग्रहबुद्धिः; तद्वता प्रसन्नेन मया **तव** हे **अर्जुन; इदं परं रूपं** विश्वरूपं **दर्शितम् आत्मयोगात्** आत्मनः ऐश्वर्यस्य सामर्थ्यात्। **तेजोमयं** तेजःप्रायं **विश्वं** समस्तम् अनन्तम् अन्तरहितं आदौ भवम् **आद्यं यत्** रूपं **मे** मम त्वदन्येन **त्वत्तः अन्येन** केनचित् **न दृष्टपूर्वम्**॥ आत्मनः मम रूपदर्शनेन कृतार्थ एव त्वं संवृत्तः इति तत् स्तौति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.47 Prasannena, out of grace-grace means the intention of favouring
-you; O Arjuna, idam, this; param, supreme; tejomayam, abundantly
-radiant; visvam, Cosmic, all-comprehensive; anantam, infinite,
-limitless; adyam, primeval-that which existed in the beginning; rupam,
-form, the Cosmic form; yat which form; me, of Mine; na drsta-purvam, has
-not been seen before; tvat-anyena, by anyone other than you; daristam,
-has been shown; tava, to you; maya, by Me-who am racious, being
-possessed of that (intention of favouring you); atma-yogat, through the
-power of My own Yoga, through the power of My own Godhood. 'You have
-certainly got all your ends accomplished by the vision of the form of
-Mine who am the Self \[The word atmanah (who am the Self) does not occur
-in some editions.-Tr.\] .' Saying so, He eulogizes that (vision):
+11.47 Prasannena, out of grace-grace means the intention of favouring you; O Arjuna, idam, this; param, supreme; tejomayam, abundantly radiant; visvam, Cosmic, all-comprehensive; anantam, infinite, limitless; adyam, primeval-that which existed in the beginning; rupam, form, the Cosmic form; yat which form; me, of Mine; na drsta-purvam, has not been seen before; tvat-anyena, by anyone other than you; daristam, has been shown; tava, to you; maya, by Me-who am racious, being possessed of that (intention of favouring you); atma-yogat, through the power of My own Yoga, through the power of My own Godhood. 'You have certainly got all your ends accomplished by the vision of the form of Mine who am the Self \[The word atmanah (who am the Self) does not occur in some editions.-Tr.\] .' Saying so, He eulogizes that (vision):
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.47॥ अर्जुनको भयभीत देखकर; विश्वरूपका उपसंहार करके प्रिय वचनोंसे
-धैर्य देते हुए श्रीभगवान् बोले --, हे अर्जुन प्रसन्न हुए मुझ परमात्माने
--- तुझपर जो अनुग्रहबुद्धि है उसका नाम प्रसाद है उससे युक्त मुझ
-परमेश्वरने -- अपने ऐश्वर्यकी सामर्थ्यसे यह परम श्रेष्ठ तेजोमय -- तेजसे
-परिपूर्ण अनन्त -- अन्तरहित सबसे पहले होनेवाला अनादि विश्वरूप तुझे दिखाया
-है; जो मेरा रूप तेरे सिवा पहले और किसीसे भी नहीं देखा गया।
+॥11.47॥ अर्जुनको भयभीत देखकर; विश्वरूपका उपसंहार करके प्रिय वचनोंसे धैर्य देते हुए श्रीभगवान् बोले --, हे अर्जुन प्रसन्न हुए मुझ परमात्माने -- तुझपर जो अनुग्रहबुद्धि है उसका नाम प्रसाद है उससे युक्त मुझ परमेश्वरने -- अपने ऐश्वर्यकी सामर्थ्यसे यह परम श्रेष्ठ तेजोमय -- तेजसे परिपूर्ण अनन्त -- अन्तरहित सबसे पहले होनेवाला अनादि विश्वरूप तुझे दिखाया है; जो मेरा रूप तेरे सिवा पहले और किसीसे भी नहीं देखा गया।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.47॥ अर्जुनेन स्थाने हृषीकेशेत्यादिनोक्तस्य भगवतो वचनमवतारयति --
-**अर्जुनमिति।** भगवत्प्रसादैकोपायलभ्यं तद्दर्शनमित्याशयेत्यानाह --
-**मयेति।**
+॥11.47॥
+
+</details>
+
+</details>
+
+  
+**तेजोमयं** तेजः-प्रायं **विश्वं** समस्तम् अनन्तम् अन्तरहितं आदौ भवम् **आद्यं यत्** रूपं **मे** मम त्वद्-अन्येन **त्वत्तः अन्येन** केनचित् **न दृष्टपूर्वम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अर्जुनेन स्थाने हृषीकेशेत्यादिनोक्तस्य भगवतो वचनमवतारयति -- **अर्जुनमिति।**
+
+</details>
+
+</details>
+
+  
+आत्मनः मम रूप-दर्शनेन कृतार्थ एव त्वं संवृत्तः इति तत् स्तौति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवत्प्रसादैकोपायलभ्यं तद्दर्शनमित्याशयेत्यानाह -- **मयेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -129,5 +136,4 @@ By Me, gracious to thee, O Arjuna, this Supreme Form has been shown,—by my sov
 तेजोमयम् , विश्वरूपत्वाद् विश्वम् , अव्ययत्त्वाद् अनन्तम् , आदावेव सिद्धत्वाद् आद्यम् , अविद्या-तत्कर्यात् परं  
 यन् मे रूपं तव दर्शितं तन् मद्-रूप-दर्शनेन कृतार्थो भवसीत्यर्थः ।  
 विश्वरूप-संदर्शनेनार्जुनस्य कृतार्थतां व्यक्तीकरोति—
-</details>
 </details>

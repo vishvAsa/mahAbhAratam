@@ -4,43 +4,33 @@ title = "05 श्री भगवानुवाच"
 
 <details><summary>शङ्करः</summary>
 
-॥11.5॥ --,**पश्य मे पार्थ; रूपाणि शतशः** अथ सहस्रशः; अनेकशः इत्यर्थः।  
+॥11.5॥ --,**पश्य मे पार्थ; रूपाणि शतशः** अथ सहस्रशः; अनेकशः इत्यर्थः।   
 तानि च **नाना-विधानि** अनेक-प्रकाराणि दिवि भवानि **दिव्यानि** अप्राकृतानि **नाना-वर्णाकृतीनि** च नाना विलक्षणाः  
 नील-पीतादि-प्रकाराः वर्णाः तथा आकृतयश् च अवयव-संस्थान-विशेषाः  
 येषां रूपाणां तानि नाना-वर्णाकृतीनि च॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.5॥ --,**पश्य मे पार्थ; रूपाणि शतशः** अथ सहस्रशः; अनेकशः इत्यर्थः। तानि च **नानाविधानि** अनेकप्रकाराणि दिवि भवानि **दिव्यानि** अप्राकृतानि **नानावर्णाकृतीनि** च नाना विलक्षणाः नीलपीतादिप्रकाराः वर्णाः तथा आकृतयश्च अवयवसंस्थानविशेषाः येषां रूपाणां तानि नानावर्णाकृतीनि च॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.5 O son of Prtha, pasya, behold; me, My; rupani, forms; satasah, in
-(their) hundreds; atha, and; sahasrasah, in thousands, i.e. in large
-numbers. And they are nana-vidhani, of different kinds; divyani,
-celestial, supernatural; and nana-varna-akrtini, of various colours and
-shapes-forms which have different (nana) colours (varna) such as blue,
-yellow, etc. as also (different) shapes (akrtayah), having their parts
-differently arranged.
+11.5 O son of Prtha, pasya, behold; me, My; rupani, forms; satasah, in (their) hundreds; atha, and; sahasrasah, in thousands, i.e. in large numbers. And they are nana-vidhani, of different kinds; divyani, celestial, supernatural; and nana-varna-akrtini, of various colours and shapes-forms which have different (nana) colours (varna) such as blue, yellow, etc. as also (different) shapes (akrtayah), having their parts differently arranged.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.5॥ अर्जुन इस प्रकार प्रेरित हुए श्रीभगवान् बोले --, हे पार्थ तू
-मेरे सैकड़ोंहजारों अर्थात् अनेकों रूपोंको देख; जो कि नाना प्रकारके
-भेदवाले और दिव्य अर्थात् देवलोकमें होनेवाले -- अलौकिक हैं तथा नाना
-प्रकारके वर्ण और आकृतिवाले हैं अर्थात् जिनके नील; पीत आदि नाना प्रकारके
-वर्ण और अनेक आकारवाले अवयव हैं; ऐसे रूपोंको देख।
+॥11.5॥ अर्जुन इस प्रकार प्रेरित हुए श्रीभगवान् बोले --, हे पार्थ तू मेरे सैकड़ोंहजारों अर्थात् अनेकों रूपोंको देख; जो कि नाना प्रकारके भेदवाले और दिव्य अर्थात् देवलोकमें होनेवाले -- अलौकिक हैं तथा नाना प्रकारके वर्ण और आकृतिवाले हैं अर्थात् जिनके नील; पीत आदि नाना प्रकारके वर्ण और अनेक आकारवाले अवयव हैं; ऐसे रूपोंको देख।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.5॥ अर्जुनमतिभक्तं सखायं प्रार्थितप्रतिश्रवणेनाश्वासयितुमाह --
-**एवमिति।**
+॥11.5॥ अर्जुनमतिभक्तं सखायं प्रार्थितप्रतिश्रवणेनाश्वासयितुमाह -- **एवमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -130,5 +120,4 @@ See, O son of Pṛithâ, My heavenly forms, by hundreds and thousands, of differ
 नाना-वर्णाकृतीनि चेति नाना-वर्णाकृतित्वमुपपद्यत इत्य् अर्थः ।  
 तत्र यान्यप्राकृतानि रूपाणि मे सन्ति  
 तान्येकदेशेनानुक्रामति— पश्येत्यादिना ।
-</details>
 </details>

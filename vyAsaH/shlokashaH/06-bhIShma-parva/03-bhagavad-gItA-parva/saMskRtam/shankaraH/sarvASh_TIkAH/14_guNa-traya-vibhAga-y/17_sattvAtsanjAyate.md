@@ -4,39 +4,50 @@ title = "17 सत्त्वात्सञ्जायते"
 
 <details><summary>शङ्करः</summary>
 
-॥14.17॥ --,**सत्त्वात्** लब्धात्मकात् **संजायते** समुत्पद्यते **ज्ञानम्; रजसो लोभ एव च; प्रमादमोहौ** च उभौ **तमसो भवतः; अज्ञानमेव च** भवति॥ किं च --,
-</details>
+॥14.17॥ --,**सत्त्वात्** लब्धात्मकात् **संजायते** समुत्पद्यते **ज्ञानम्; रजसो लोभ एव च; प्रमादमोहौ** च उभौ **तमसो भवतः; अज्ञानमेव च** भवति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.17॥ --,**सत्त्वात्** लब्धात्मकात् **संजायते** समुत्पद्यते **ज्ञानम्; रजसो लोभ एव च; प्रमादमोहौ** च उभौ **तमसो भवतः; अज्ञानमेव च** भवति॥ किं च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.17 Sattvat, from sattva, when it predominates; sanjayate, is born;
-jnanam, knowledge; and rajasah, from rajas; is verily born lobhah,
-avarice. Tamasah, from tamas; bhavatah, are born; both pramada-mohau,
-in-advertence and delusion; as also ajnanam, ignorance \[Absence of
-discrimination.\]; eva ca, to be sure. Further,
+14.17 Sattvat, from sattva, when it predominates; sanjayate, is born; jnanam, knowledge; and rajasah, from rajas; is verily born lobhah, avarice. Tamasah, from tamas; bhavatah, are born; both pramada-mohau, in-advertence and delusion; as also ajnanam, ignorance \[Absence of discrimination.\]; eva ca, to be sure.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥14.17॥ गुणोंसे क्या उत्पन्न होता है ( सो कहते हैं -- )  
   
-उत्कर्षको प्राप्त हुए सत्त्वगुणसे ज्ञान उत्पन्न होता है और रजोगुणसे लोभ
-होता है तथा तमोगुणसे प्रमाद और मोह -- ये दोनों होते हैं और अज्ञान भी
-होता है।
+उत्कर्षको प्राप्त हुए सत्त्वगुणसे ज्ञान उत्पन्न होता है और रजोगुणसे लोभ होता है तथा तमोगुणसे प्रमाद और मोह -- ये दोनों होते हैं और अज्ञान भी होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.17॥ विहित-प्रतिषिद्ध-ज्ञान-कर्माणि सत्त्वादीनां लक्षणानि संक्षिप्य
-दर्शयति -- **किञ्चेति।** ज्ञानं सर्व-करण-द्वारकम्।  
-अज्ञानं विवेकाभावः।
+॥14.17॥ विहित-प्रतिषिद्ध-ज्ञान-कर्माणि सत्त्वादीनां लक्षणानि संक्षिप्य दर्शयति -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+किं च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानं सर्व-करण-द्वारकम्। अज्ञानं विवेकाभावः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -120,5 +131,4 @@ From Sattva arises wisdom, and greed from Rajas; heedlessness and error arise fr
 रजसो दुःख-हेतुत्वात् तत्-पूर्वकस्य कर्मणः दुःखम् एव फलं भवति ।  
 तमसस्तमौद्रिक्त-कर्मणः प्रमादमोहौ फलं भवतः अज्ञानम् एव च ।  
 सत्त्वादि-प्रवृत्ति-प्रधानानां फल-भेदं प्रत्याययति—
-</details>
 </details>

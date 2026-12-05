@@ -5,51 +5,83 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 <details><summary>शङ्करः</summary>
 
 ॥16.22॥ --,**एतैः विमुक्तः कौन्तेय तमोद्वारैः** तमसः नरकस्य दुःख-मोहात्मकस्य द्वाराणि कामादयः  
-तैः; एतैः **त्रिभिः** विमुक्तः **नरः आचरति** अनुतिष्ठति।  
-किम् **आत्मनः श्रेयः।** यत् प्रतिबद्धः पूर्वं न आचचार; तद् अपगमात् आचरति।  
-**ततः** तदाचरणात् **याति परां गतिं** मोक्षम् अपि इति॥  
-सर्वस्य एतस्य आसुरी-संपत्परिवर्जनस्य श्रेयआचरणस्य च शास्त्रं कारणम्।  
-शास्त्र-प्रमाणात् उभयं शक्यं कर्तुम्; न अन्यथा।  
-अतः --,
-</details>
+तैः; एतैः **त्रिभिः** विमुक्तः **नरः आचरति** अनुतिष्ठति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.22॥ --,**एतैः विमुक्तः कौन्तेय तमोद्वारैः** तमसः नरकस्य दुःखमोहात्मकस्य द्वाराणि कामादयः तैः; एतैः **त्रिभिः** विमुक्तः **नरः आचरति** अनुतिष्ठति। किम् **आत्मनः श्रेयः।** यत्प्रतिबद्धः पूर्वं न आचचार; तदपगमात् आचरति। **ततः** तदाचरणात् **याति परां गतिं** मोक्षमपि इति॥ सर्वस्य एतस्य आसुरीसंपत्परिवर्जनस्य श्रेयआचरणस्य च शास्त्रं कारणम्। शास्त्रप्रमाणात् उभयं शक्यं कर्तुम्; न अन्यथा। अतः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.22 O son of Kunti, narah, a person; who is vimuktah, free; etaih,
-from these; tribhih, three; tamo-dvaraih, doors to darkness, i.e.,
-passion etc. which are doors to the darkness of hell consisting of
-sorrow and delusion; freed from three three which are such, acarati,
-strives for;-for what;-sreyah, the good; atmanah, of the soul: darred by
-which (doors) he could not strive earlier, and on the dispelling of
-which he strives. Tatah, thery, as a result of that striving; yati, he
-attains; the param, suprme; gatim, Goal, i.e. Liberation, as well. \[Not
-only does he attain Liberation by renouncing the demoniacal alities, but
-he also secures happiness in this world.\] The scripture is instrumental
-in this complete renunciation of the demoniacal alities and striving for
-what is good. Both can be undertaken on the authority of the scriptures,
-not otherwise. Hence,
+16.22 O son of Kunti, narah, a person; who is vimuktah, free; etaih, from these; tribhih, three; tamo-dvaraih, doors to darkness, i.e., passion etc. which are doors to the darkness of hell consisting of sorrow and delusion; freed from three three which are such, acarati, strives for;-for what;-sreyah, the good; atmanah, of the soul: darred by which (doors) he could not strive earlier, and on the dispelling of which he strives.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.22॥ हे कुन्तीपुत्र ये काम आदि दुःख और मोहरूप अन्धकारमय नरकके द्वार
-हैं इन तीनों अवगुणोंसे छूटा हुआ मनुष्य आचरण करता है -- साधन करता है।
-क्या साधन करता है आत्मकल्याणका साधन; पहले जिन कामादिके वशमें होनेसे नहीं
-करता था; अब उनका नाश हो जानेसे करता है; और उस साधनसे ( वह ) परमगतिको;
-अर्थात् मोक्षको भी प्राप्त कर लेता है।
+॥16.22॥ हे कुन्तीपुत्र ये काम आदि दुःख और मोहरूप अन्धकारमय नरकके द्वार हैं इन तीनों अवगुणोंसे छूटा हुआ मनुष्य आचरण करता है -- साधन करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.22॥ न केवलं श्रेयः समाचरन्नासुरीं च संपदं वर्जयन्मोक्षम् एव
-सम्यग्धीद्वारा लभते किंतु लौकिकम् अपि सुखमित्य् अपेरर्थः।
+॥16.22॥
+
+</details>
+
+</details>
+
+  
+किम् **आत्मनः श्रेयः।** यत् प्रतिबद्धः पूर्वं न आचचार; तद् अपगमात् आचरति।   
+**ततः** तदाचरणात् **याति परां गतिं** मोक्षम् अपि इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tatah, thery, as a result of that striving; yati, he attains; the param, suprme; gatim, Goal, i.e. Liberation, as well. \[Not only does he attain Liberation by renouncing the demoniacal alities, but he also secures happiness in this world.\] The scripture is instrumental in this complete renunciation of the demoniacal alities and striving for what is good.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न केवलं श्रेयः समाचरन्नासुरीं च संपदं वर्जयन्मोक्षम् एव सम्यग्धीद्वारा लभते किंतु लौकिकम् अपि सुखमित्य् अपेरर्थः।
+
+</details>
+
+</details>
+
+  
+सर्वस्य एतस्य आसुरी-संपत्परिवर्जनस्य श्रेयआचरणस्य च शास्त्रं कारणम्।   
+शास्त्र-प्रमाणात् उभयं शक्यं कर्तुम्; न अन्यथा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Both can be undertaken on the authority of the scriptures, not otherwise.
+
+</details>
+
+</details>
+
+  
+अतः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्या साधन करता है आत्मकल्याणका साधन; पहले जिन कामादिके वशमें होनेसे नहीं करता था; अब उनका नाश हो जानेसे करता है; और उस साधनसे ( वह ) परमगतिको; अर्थात् मोक्षको भी प्राप्त कर लेता है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -132,5 +164,4 @@ A man who is released from these, the three gates to darkness, O son of Kuntî, 
 तेन नरकानर्हत्वात् नरः स्वात्मनः श्रेयः-साधनं निष्काम-कर्म-तपो-योग-भगवद्-भक्त्यादिकमाचरति,  
 ततस् तद् अनुष्ठान-प्रभव-प्रत्यग्-अभिन्न-ब्रह्म-ज्ञानेन स्वाविद्यातत्-कार्य-लक्षणासुरी-संपदः परां गतिं मुक्तिं याति प्राप्नोति ।  
 सर्वासुर् असंपत्त्याग-हेतु-निःश्रेयस-साधनाचरणस्य शास्त्र-मूलकत्वात् तद् एव प्रमाणम्, तद् व्यतिरेकेण काम-कारेण वर्तमानस्य पूर्वविपरीतफलमाह-
-</details>
 </details>

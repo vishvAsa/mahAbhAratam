@@ -4,85 +4,72 @@ title = "53 श्रुतिविप्रतिपन्ना ते"
 
 <details><summary>शङ्करः</summary>
 
-॥2.53॥  
+॥2.53॥   
   
 **श्रुति-विप्रतिपन्ना** अनेक-साध्य-साधन-संबन्ध-प्रकाशन-श्रुतिभिः श्रवणैः प्रवृत्ति-निवृत्ति-लक्षणैः विप्रतिपन्ना नानाप्रतिपन्ना विक्षिप्ता सती ते तव बुद्धिः **यदा** यस्मिन् काले **स्थास्यति** स्थिरीभूता भविष्यति **निश्चला**  
-विक्षेप-चलन-वर्जिता सती **समाधौ** समाधीयते चित्तमस्मिन्निति समाधिः आत्मा तस्मिन् आत्मनि इत्य् एतत्।  
-**अचला** तत्रापि विकल्प-वर्जिता इत्य् एतत्।  
-**बुद्धिः** अन्तःकरणम्।  
-**तदा** तस्मिन् काले **योगम् अवाप्स्यसि** विवेक-प्रज्ञां समाधिं प्राप्स्यसि॥  
-प्रश्न-बीजं प्रतिलभ्य अर्जुन उवाच लब्ध-समाधि-प्रज्ञस्य लक्षण-बुभुत्सया  
-  
-अर्जुन उवाच
-</details>
+विक्षेप-चलन-वर्जिता सती **समाधौ** समाधीयते चित्तमस्मिन्निति समाधिः आत्मा तस्मिन् आत्मनि इत्य् एतत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.53॥  
-  
-**श्रुतिविप्रतिपन्ना** अनेकसाध्यसाधनसंबन्धप्रकाशनश्रुतिभिः श्रवणैः प्रवृत्तिनिवृत्तिलक्षणैः विप्रतिपन्ना नानाप्रतिपन्ना विक्षिप्ता सती ते तव बुद्धिः **यदा** यस्मिन् काले **स्थास्यति** स्थिरीभूता भविष्यति **निश्चला** विक्षेपचलनवर्जिता सती **समाधौ** समाधीयते चित्तमस्मिन्निति समाधिः आत्मा तस्मिन् आत्मनि इत्येतत्। **अचला** तत्रापि विकल्पवर्जिता इत्येतत्। **बुद्धिः** अन्तःकरणम्। **तदा** तस्मिन्काले **योगम् अवाप्स्यसि** विवेकप्रज्ञां समाधिं प्राप्स्यसि॥  
-प्रश्नबीजं प्रतिलभ्य अर्जुन उवाच लब्धसमाधिप्रज्ञस्य लक्षणबुभुत्सया  
-  
-अर्जुन उवाच
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.53 If it be asked, 'By becoming possessed of the wisdom arising from
-the discrimination about the Self after overcoming the turbidity of
-delusion, when shall I attain the yoga of the supreme Reality which is
-the fruit that results from Karma-yoga;', then listen to that; Yada,
-when at the time when; te, your; buddhih, mind; that has become
-sruti-vi-pratipanna, bewildered, tossed about, by hearing (the Vedas)
-that reveal the diverse ends, means, and (their) relationship, i.e. are
-filled with divergent ideas; sthasyati, will become; niscala,
-unshakable, free from the trubulence in the form of distractions; and
-acala, steadfast, that is to say, free from doubt even in that
-(unshakable) state; samadhau, in samadhi, that is to say, in the Self
-samadhi being derived in the sense of that in which the mind is fixed;
-tada, then, at that time; avapsyasi, you will attain; yogam, Yoga, the
-enlightenment, Self-absorption, that arises from discrimination. Having
-got an occasion for iniry, Arjuna, with a view to knowing the
-characteristics of one who has the realization of the Self, \[By the
-word samadhi is meant the enlightenment arising from discrimination,
-which has been spoken of in the commentary on the previous verse. The
-steadfastness which the monks have in that enlightenment is called
-steadfastness in Knowledge. Or the phrase may mean, 'the enlightenment
-achieved through meditation on the Self', i.e. the realization of the
-supreme Goal.\] asked:
+2.53 If it be asked, 'By becoming possessed of the wisdom arising from the discrimination about the Self after overcoming the turbidity of delusion, when shall I attain the yoga of the supreme Reality which is the fruit that results from Karma-yoga;', then listen to that; Yada, when at the time when; te, your; buddhih, mind; that has become sruti-vi-pratipanna, bewildered, tossed about, by hearing (the Vedas) that reveal the diverse ends, means, and (their) relationship, i.e. are filled with divergent ideas; sthasyati, will become; niscala, unshakable, free from the trubulence in the form of distractions; and acala, steadfast, that is to say, free from doubt even in that (unshakable) state; samadhau, in samadhi, that is to say, in the Self samadhi being derived in the sense of that in which the mind is fixed; tada, then, at that time; avapsyasi, you will attain; yogam, Yoga, the enlightenment, Self-absorption, that arises from discrimination.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.53॥ यदि तू पूछे कि मोहरूप मलिनतासे पार होकर आत्मविवेकजन्य बुद्धिको
-प्राप्त हुआ मैं कर्मयोगके फलरूप परमार्थयोगको ( ज्ञानको ) कब पाऊँगा तो
-सुन  
+॥2.53॥ यदि तू पूछे कि मोहरूप मलिनतासे पार होकर आत्मविवेकजन्य बुद्धिको प्राप्त हुआ मैं कर्मयोगके फलरूप परमार्थयोगको ( ज्ञानको ) कब पाऊँगा तो सुन  
   
-अनेक साध्य साधन और उनका सम्बन्ध बतलानेवाली श्रुतियोंसे विप्रतिपन्न
-अर्थात् नाना भावोंको प्राप्त हुई विक्षिप्त हुई तेरी बुद्धि जब समाधिमें
-यानी जिसमें चित्तका समाधान किया जाय वह समाधि है इस व्युत्पत्तिसे आत्माका
-नाम समाधि है उसमें अचल और दृढ़ स्थिर हो जायगी यानी विक्षेपरूप चलनसे और
-विकल्पसे रहित होकर स्थिर हो जायगी।  
-तब तू योगको प्राप्त होगा अर्थात् विवेकजनित बुद्धिरूप समाधिनिष्ठाको
-पावेगा।
+अनेक साध्य साधन और उनका सम्बन्ध बतलानेवाली श्रुतियोंसे विप्रतिपन्न अर्थात् नाना भावोंको प्राप्त हुई विक्षिप्त हुई तेरी बुद्धि जब समाधिमें यानी जिसमें चित्तका समाधान किया जाय वह समाधि है इस व्युत्पत्तिसे आत्माका नाम समाधि है उसमें अचल और दृढ़ स्थिर हो जायगी यानी विक्षेपरूप चलनसे और विकल्पसे रहित होकर स्थिर हो जायगी।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.53॥ बुद्धि-शुद्धि-विवेक-वैराग्या-सिद्धाव् अपि  
-पूर्वोक्त-बुद्धि-प्राप्ति-कालो
-दर्शितो न भवतीति शङ्कते **मोहेति।**
-प्राग्-उक्त-विवेकादि-युक्त-बुद्धेरात्मनि स्थैर्यावस्थायां
-प्रकृत-बुद्धि-सिद्धिर् इत्य् आह **तच्छृण्विति।** पृष्टं काल-विशेषाख्यं वस्तु
-तच्छब्देन गृह्यते बुद्धेः श्रुति-विप्रतिपन्नत्वं विशदयति **अनेकेति।**
-नाना-श्रुति-प्रतिपन्नत्वम् एव संक्षिपति **विक्षिप्तेति।** उक्तं
-हेतुद्वयमनुरुध्य वैराग्य-परिपाकावस्था काल-शब्दार्थः नैश्चल्यं
-विक्षेप-राहित्यम् अचलत्वं विकल्प-शून्यत्वं विक्षेपो विपर्ययः विकल्पः संशय
-इति विवेकः।  
-विवेक-द्वारा जाता प्रज्ञा प्राग्-उक्ता बुद्धिः समाधिस्तत्रैव
-निष्ठा।
+॥2.53॥
+
+</details>
+
+</details>
+
+  
+**अचला** तत्रापि विकल्प-वर्जिता इत्य् एतत्।   
+**बुद्धिः** अन्तःकरणम्।   
+**तदा** तस्मिन् काले **योगम् अवाप्स्यसि** विवेक-प्रज्ञां समाधिं प्राप्स्यसि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बुद्धि-शुद्धि-विवेक-वैराग्या-सिद्धाव् अपि  
+पूर्वोक्त-बुद्धि-प्राप्ति-कालो दर्शितो न भवतीति शङ्कते **मोहेति।** प्राग्-उक्त-विवेकादि-युक्त-बुद्धेरात्मनि स्थैर्यावस्थायां प्रकृत-बुद्धि-सिद्धिर् इत्य् आह **तच्छृण्विति।** पृष्टं काल-विशेषाख्यं वस्तु तच्छब्देन गृह्यते बुद्धेः श्रुति-विप्रतिपन्नत्वं विशदयति **अनेकेति।** नाना-श्रुति-प्रतिपन्नत्वम् एव संक्षिपति **विक्षिप्तेति।** उक्तं हेतुद्वयमनुरुध्य वैराग्य-परिपाकावस्था काल-शब्दार्थः नैश्चल्यं विक्षेप-राहित्यम् अचलत्वं विकल्प-शून्यत्वं विक्षेपो विपर्ययः विकल्पः संशय इति विवेकः। विवेक-द्वारा जाता प्रज्ञा प्राग्-उक्ता बुद्धिः समाधिस्तत्रैव निष्ठा।
+
+</details>
+
+</details>
+
+  
+प्रश्न-बीजं प्रतिलभ्य अर्जुन उवाच लब्ध-समाधि-प्रज्ञस्य लक्षण-बुभुत्सया  
+  
+अर्जुन उवाच
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Having got an occasion for iniry, Arjuna, with a view to knowing the characteristics of one who has the realization of the Self, \[By the word samadhi is meant the enlightenment arising from discrimination, which has been spoken of in the commentary on the previous verse. The steadfastness which the monks have in that enlightenment is called steadfastness in Knowledge. Or the phrase may mean, 'the enlightenment achieved through meditation on the Self', i.e. the realization of the supreme Goal.\] asked:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तब तू योगको प्राप्त होगा अर्थात् विवेकजनित बुद्धिरूप समाधिनिष्ठाको पावेगा।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -342,5 +329,4 @@ When thy mind, perplexed by what thou hast heard, shall stand firm and steady in
 प्रविश्यमानान् विषयानियं नैवानुकूलत्वेन नापि प्रतिकूलत्वेन प्रवेशयति।  
 इयं हि या साम्यावस्था स एव योग इत्युच्यते।  
 एतद् एवोक्तं तदा योगम् अवाप्स्यसीति।
-</details>
 </details>

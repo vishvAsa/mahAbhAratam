@@ -7,173 +7,201 @@ title = "03 श्री भगवानुवाच"
 ॥3.3॥ **लोके अस्मिन्** शास्त्रार्थानुष्ठानाधिकृतानां त्रैवर्णिकानां **द्विविधा** द्वि-प्रकारा **निष्ठा**  
 स्थितिः अनुष्ठेय-तात्पर्यं **पुरा** पूर्वं सर्गादौ प्रजाः सृष्ट्वा  
 तासाम् अभ्युदय-निःश्रेयस-प्राप्ति-साधनं वेदार्थ-संप्रदायमाविष्कुर्वता **प्रोक्ता  
-मया** सर्वज्ञेन ईश्वरेण हे **अनघ** अपाप।  
-तत्र का सा द्विविधा निष्ठा इत्य् आह तत्र **ज्ञान-योगेन**  
-ज्ञानम् एव योगः तेन **साङ्ख्यानाम्** अत्मानात्म-विषय-विवेक-विज्ञानवतां ब्रह्म-चर्याश्रमाद् एव  
-कृत-संन्यासानां वेदान्त-विज्ञानसुनिश्चितार्थानां परमहंस-परिव्राजकानां ब्रह्मण्येव अवस्थितानां निष्ठा प्रोक्ता।  
-**कर्मयोगेन** कर्मैव योगः कर्मयोगः तेन कर्मयोगेन **योगिनां** कर्मिणां निष्ठा प्रोक्ता इत्य् अर्थः।  
-यदि च एकेन पुरुषेण एकस्मै पुरुषार्थाय ज्ञानं कर्म च समुच्चित्य अनुष्ठेयं भगवता इष्टम् उक्तं वक्ष्यमाणं वा गीतासु वेदेषु चोक्तम् कथम् इह अर्जुनाय उपसन्नाय प्रियाय विशिष्ट-भिन्न-पुरुष-कर्तृके एव ज्ञान-कर्म-निष्ठे ब्रूयात् यदि पुनः अर्जुनः ज्ञानं कर्म च द्वयं श्रुत्वा  
-स्वयमेवानुष्ठास्यति अन्येषां तु भिन्न-पुरुषानुष्ठेयतां वक्ष्यामि इति मतं भगवतः कल्प्येत तदा राग-द्वेषवान् अप्रमाण-भूतो भगवान् कल्पितः स्यात्।  
-तच्चायुक्तम्।  
-तस्मात् कयापि युक्त्या न समुच्चयो ज्ञान-कर्मणोः॥  
-यत् अर्जुनेन उक्तं कर्मणो ज्यायस्त्वं  
-बुद्धेः तच् च स्थितम् अनिराकरणात्।  
-तस्याश् च ज्ञान-निष्ठायाः संन्यासिनाम् एवानुष्ठेयत्वम् भिन्न-पुरुषानुष्ठेयत्व-वचनात्।  
-भगवतः एवम् एव अनुमतम् इति गम्यते॥  
-मां च बन्ध-कारणे कर्मण्येव नियोजयसि इति विषण्ण-मन-समर्जुनम् कर्म  
-नारभे इत्य् एवं मन्वानम् आलक्ष्य  
-आह भगवान् न कर्मणामनारम्भात् इति।  
-अथवा ज्ञान-कर्म-निष्ठयोः परस्पर-विरोधात् एकेन पुरुषेण युगपत् अनुष्ठातुमशक्यत्वे सति  
-इतरेतरानपेक्षयोर् एव पुरुषार्थ-हेतुत्वे  
-प्राप्ते कर्म-निष्ठाया ज्ञान-निष्ठा-प्राप्ति-हेतुत्वेन पुरुषार्थ-हेतुत्वम् न स्वातन्त्र्येण ज्ञान-निष्ठा तु कर्म-निष्ठोपाय-लब्धात्मिका सती  
-स्वातन्त्र्येण पुरुषार्थ-हेतुः अन्यानपेक्षा इत्य् एतम् अर्थं प्रदर्शयिष्यन् आह भगवान्
-</details>
+मया** सर्वज्ञेन ईश्वरेण हे **अनघ** अपाप।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.3॥ **लोके अस्मिन्** शास्त्रार्थानुष्ठानाधिकृतानां त्रैवर्णिकानां **द्विविधा** द्विप्रकारा **निष्ठा** स्थितिः अनुष्ठेयतात्पर्यं **पुरा** पूर्वं सर्गादौ प्रजाः सृष्ट्वा तासाम् अभ्युदयनिःश्रेयसप्राप्तिसाधनं वेदार्थसंप्रदायमाविष्कुर्वता **प्रोक्ता मया** सर्वज्ञेन ईश्वरेण हे **अनघ** अपाप। तत्र का सा द्विविधा निष्ठा इत्याह तत्र **ज्ञानयोगेन** ज्ञानमेव योगः तेन **साङ्ख्यानाम्** अत्मानात्मविषयविवेकविज्ञानवतां ब्रह्मचर्याश्रमादेव कृतसंन्यासानां वेदान्तविज्ञानसुनिश्चितार्थानां परमहंसपरिव्राजकानां ब्रह्मण्येव अवस्थितानां निष्ठा प्रोक्ता। **कर्मयोगेन** कर्मैव योगः कर्मयोगः तेन कर्मयोगेन **योगिनां** कर्मिणां निष्ठा प्रोक्ता इत्यर्थः। यदि च एकेन पुरुषेण एकस्मै पुरुषार्थाय ज्ञानं कर्म च समुच्चित्य अनुष्ठेयं भगवता इष्टम् उक्तं वक्ष्यमाणं वा गीतासु वेदेषु चोक्तम् कथमिह अर्जुनाय उपसन्नाय प्रियाय विशिष्टभिन्नपुरुषकर्तृके एव ज्ञानकर्मनिष्ठे ब्रूयात् यदि पुनः अर्जुनः ज्ञानं कर्म च द्वयं श्रुत्वा स्वयमेवानुष्ठास्यति अन्येषां तु भिन्नपुरुषानुष्ठेयतां वक्ष्यामि इति मतं भगवतः कल्प्येत तदा रागद्वेषवान् अप्रमाणभूतो भगवान् कल्पितः स्यात्। तच्चायुक्तम्। तस्मात् कयापि युक्त्या न समुच्चयो ज्ञानकर्मणोः॥ यत् अर्जुनेन उक्तं कर्मणो ज्यायस्त्वं बुद्धेः तच्च स्थितम् अनिराकरणात्। तस्याश्च ज्ञाननिष्ठायाः संन्यासिनामेवानुष्ठेयत्वम् भिन्नपुरुषानुष्ठेयत्ववचनात्। भगवतः एवमेव अनुमतमिति गम्यते॥ मां च बन्धकारणे कर्मण्येव नियोजयसि इति विषण्णमनसमर्जुनम् कर्म नारभे इत्येवं मन्वानमालक्ष्य आह भगवान् न कर्मणामनारम्भात् इति। अथवा ज्ञानकर्मनिष्ठयोः परस्परविरोधात् एकेन पुरुषेण युगपत् अनुष्ठातुमशक्यत्वे सति इतरेतरानपेक्षयोरेव पुरुषार्थहेतुत्वे प्राप्ते कर्मनिष्ठाया ज्ञाननिष्ठाप्राप्तिहेतुत्वेन पुरुषार्थहेतुत्वम् न स्वातन्त्र्येण ज्ञाननिष्ठा तु कर्मनिष्ठोपायलब्धात्मिका सती स्वातन्त्र्येण पुरुषार्थहेतुः अन्यानपेक्षा इत्येतमर्थं प्रदर्शयिष्यन् आह भगवान्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.3 Anagha, O unblemished one, O sinless one; \[This word of address
-suggests that Arjuna is alified to receive the Lord's instruction.\]
-dvividha, two kinds of ; nistha, steadfastness, persistence in what is
-undertaken; asmin loke, in this world, for the people of the three
-castes who are alified for following the scriptures; prokta, were spoken
-of; maya, by Me, the omniscient God, who had revealed for them the
-traditional teachings of the Vedas, which are the means of securing
-prosperity and the highest Goal; pura, in the days of yore, in the
-beginning the creation, after having brought into being the creatures.
-Now then, which is that steadfastness of two kinds; In answer the Lord
-says: The steadfastness jnanayogena, through the Yoga of
-Knowledge-Knowledge itself being the Yoga \[Here jnana, Knowledge,
-refers to the knowledge of the supreme Reality, and Yoga is used in the
-derivative sense of 'that (Knowledge) through which one gets united with
-Brahman'.\]-; had been stated sankhyanam, for the men of
-realization-those possessed of the Knowledge arising from the
-discrimination with regard to the Self and the not-Self, those who have
-espoused monasticism from the stage of Celibacy; itself, those to whom
-the entity presented by the Vedantic knowledge has become fully
-ascertained (see Mu. 3.2.6)-,the monks who are known as the
-parama-hamsas, those who are established in Brahman alone. And the
-steadfastness karma-yogena, through the Yoga of Action-action itself
-being the Yoga \[Yoga here means 'that through which one gets united
-with, comes to have, prosperity', i.e. such actions as go by the name of
-righteousness and are prescribed by the scriptures.\] had been stated
-yoginam, for the yogis, the men of action (rites and duties). This is
-the idea. Again, had it been intended or stated or if it will be stated
-in the Gita by the Lord-and if it has also been so stated in the
-Vedas-that Knowledge and action are to be practised in combination by
-one and the same person for attaining the same human Goal, why then
-should He here tell His dear supplicant Arjuna, that steadfastness in
-either Knowledge or action is to be practised only by different persons
-who are respectively alified; If, on the other hand, it be supposed that
-the Lord's idea is, 'After hearing about both Knowledge and action,
-Arjuna will himself practise them (in combination); but, to others, I
-shall speak of them as being meant to be pursued by different persons',
-then the Lord would be imagined to be unreliable, being possessed of
-likes and dislikes! And that is untenable. So, from no point of view
-whatsoever can there be a combination of Knowledge and action. And what
-has been said by Arjuna regarding superiority of Wisdom over action,
-that stands confirmed for not having been refuted; and (it also stands
-confirmed) that steadfastness in Knowledge is suitable for being
-practised by monks alone. And from the statement that they (Knowledge
-and action) are to be followed by different persons, it is understood
-that this has the Lord's approval. Noticing that Arjuna had become
-dejected under the impression, 'You are urging me to that very action
-which is a source of bondage', and was thinking thus, 'I shall not
-undertake action', the Lord said, 'Na karmanam anarambhat, not by
-abstaining from action,' etc. Or:-When steadfastness in Knowledge and
-steadfastness in action become incapable of being pursued simultaneously
-by one and the same person owing to mutual contradiction, then, since it
-may be concluded that they become the cause of attaining the human Goal
-independently of each other, therefore, in order to show-that the
-steadfastness in action is a means to the human Goal, not independently,
-but by virtue of being instrumental in securing steadfastness in
-Knowledge; and that, on the other hand, steadfastness in Knowledge,
-having come into being through the means of steadfastness in action,
-leads to the human Goal independently without anticipating anything
-else-,the Lord said:
+3.3 Anagha, O unblemished one, O sinless one; \[This word of address suggests that Arjuna is alified to receive the Lord's instruction.\] dvividha, two kinds of ; nistha, steadfastness, persistence in what is undertaken; asmin loke, in this world, for the people of the three castes who are alified for following the scriptures; prokta, were spoken of; maya, by Me, the omniscient God, who had revealed for them the traditional teachings of the Vedas, which are the means of securing prosperity and the highest Goal; pura, in the days of yore, in the beginning the creation, after having brought into being the creatures.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.3॥ प्रश्नके अनुसार ही उत्तर देते हुए श्रीभगवान् बोले हे निष्पाप
-अर्जुन इस मनुष्यलोकमें शास्त्रोक्त कर्म और ज्ञानके जो अधिकारी हैं ऐसे
-तीनों वर्णवालोंके लिये ( अर्थात् ब्राह्मण क्षत्रिय और वैश्योंके लिये )
-दो प्रकारकी निष्ठास्थिति अर्थात् कर्तव्य तत्परता पहलेसृष्टिके आदिकालमें
-प्रजाको रचकर उनकी लौकिक उन्नति और मोक्षकी प्राप्तिके साधनरूप वैदिक
-सम्प्रदायको आविष्कार करनेवाले मुझ सर्वज्ञ ईश्वरद्वारा कही गयी हैं। वह दो
-प्रकारकी निष्ठा कौनसी हैं सो कहते हैं जो आत्मअनात्मके विषयमें विवेकजन्य
-ज्ञानसे सम्पन्न हैं जिन्होंने ब्रह्मचर्यआश्रमसे ही संन्यास ग्रहण कर लिया
-है जिन्होंने वेदान्तके विज्ञानद्वारा आत्मतत्त्वका भलीभाँति निश्चय कर
-लिया है जो परमहंस संन्यासी हैं जो निरन्तर ब्रह्ममें स्थित हैं ऐसे
-साङ्ख्ययोगियोंकी निष्ठा ज्ञानरूप योगसे कही है। तथा कर्मयोगसे
-कर्मयोगियोंकी अर्थात् कर्म करनेवालोंकी निष्ठा कही है। यदि एक पुरुषद्वारा
-एक ही प्रयोजनकी सिद्धिके लिये ज्ञान और कर्म दोनों एक साथ अनुष्ठान करने
-योग्य हैं ऐसा अपना अभिप्राय भगवान्द्वारा गीतामें पहले कहीं कहा गया होता
-या आगे कहा जानेवाला होता अथवा वेदमें कहा गया होता तो शरणमें आये हुए
-प्रिय अर्जुनको यहाँ भगवान् यह कैसे कहते कि ज्ञाननिष्ठा और कर्मनिष्ठा
-अलगअलग भिन्नभिन्न अधिकारियोंद्वारा ही अनुष्ठान की जानेयोग्य हैं। यदि
-भगावन्का यह अभिप्राय मान लिया जाय कि ज्ञान और कर्म दोनोंको सुनकर अर्जुन
-स्वयं ही दोनोंका अनुष्ठान कर लेगा दोनोंको भिन्न भिन्न पुरुषोंद्वारा
-अनुष्ठान करनेयोग्य तो दूसरोंके लिये कहूँगा। तब तो भगवान्को रागद्वेषयुक्त
-और अप्रामाणिक मानना हुआ। ऐसा मानना सर्वथा अनुचित है। इसलिये किसी भी
-युक्तिसे ज्ञान और कर्मका समुच्चय नहीं माना जा सकता। कर्मोंकी अपेक्षा
-ज्ञानकी श्रेष्ठता जो अर्जुनने कही थी वह तो सिद्ध है ही क्योंकि भगवान्ने
-उसका निराकरण नहीं किया। उस ज्ञाननिष्ठाके अनुष्ठानका अधिकार संन्यासियोंका
-ही है क्योंकि दोनों निष्ठा भिन्नभिन्न पुरुषोंद्वारा अनुष्ठान करनेयोग्य
-बतलायी गयी हैं। इस कारण भगवान्की यही सम्मति है। यह प्रतीत होता है।
-बन्धनके हेतुरूप कर्मोंमें ही भगवान् मुझे लगाते हैं ऐसा समझकर व्यथितचित्त
-हुए और मैं कर्म नहींकरूँगा ऐसा माननेवाले अर्जुनको देखकर भगवान् बोले न
-कर्मणामनारम्भात् इति। अथवा ज्ञाननिष्ठाका और कर्मनिष्ठाका परस्पर विरोध
-होनेके कारण एक पुरुषद्वारा एक कालमें दोनोंका अनुष्ठान नहीं किया जा सकता।
-इससे एक दूसरेकी अपेक्षा न रखकर दोनों अलगअलग मोक्षमें हेतु हैं ऐसा शंका
-होनेपर
+॥3.3॥ प्रश्नके अनुसार ही उत्तर देते हुए श्रीभगवान् बोले हे निष्पाप अर्जुन इस मनुष्यलोकमें शास्त्रोक्त कर्म और ज्ञानके जो अधिकारी हैं ऐसे तीनों वर्णवालोंके लिये ( अर्थात् ब्राह्मण क्षत्रिय और वैश्योंके लिये ) दो प्रकारकी निष्ठास्थिति अर्थात् कर्तव्य तत्परता पहलेसृष्टिके आदिकालमें प्रजाको रचकर उनकी लौकिक उन्नति और मोक्षकी प्राप्तिके साधनरूप वैदिक सम्प्रदायको आविष्कार करनेवाले मुझ सर्वज्ञ ईश्वरद्वारा कही गयी हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.3॥ समुच्चय-विरोधितया प्रश्नं व्याख्याय तद्विरोधित्वेनैव
-प्रतिवचनम् उत्थापयति **प्रश्नेति।** येयं व्यवहार-भूमिरुपलभ्यते तत्र
-त्रैवर्णिका ज्ञानं कर्म वा शास्त्रीयमनुष्ठातुमधिक्रियन्ते।  
-तेषां द्विधा
-स्थितिर् मया प्रोक्तेति पूर्वार्धं योजयति **लोकेऽस्मिन्निति।** स्थितिम् एव
-व्याकरोति **अनुष्ठेयेति।** पूर्वं प्रवचन-प्रसङ्गं प्रदर्शयन्प्रवक्तारं
-विशिनष्टि **सर्गादाविति।** प्रवचनस्यायथार्थत्वशङ्कां वारयति
-**सर्वज्ञेनेति।** अर्जुनस्य भगवद्-उपदेश-योग्यत्वं सूचयति **अनघेति।**
-निर्धारणार्थे तत्रेति सप्तमी।  
-ज्ञानं परमार्थ-वस्तु-विषयं तद् एव योग-शब्दितं
-युज्यते ऽनेन ब्रह्मणेति व्युत्पत्तेस् तेन।  
-निष्ठेत्यनुवर्तते।
-उक्त-ज्ञानोपायमुपदिदिक्षुः साङ्ख्य-शब्दार्थम् आह **आत्मेति।** तेषामेव
-कर्म-निष्ठत्वं व्यावर्तयति **ब्रह्मचर्येति।** तेषां जपादि-पार-वश्येन
-श्रवणादि-पराङ्मुखत्वं पराकरोति **वेदान्तेति।** उक्त-विशेषणवतां
-मुख्य-संन्यासित्वेन फलावस्थत्वं दर्शयति **परमहंसेति।** कर्म
-वर्णाश्रम-विहितं धर्माख्यं तद् एव युज्यते  
-तेनाभ्युदयेनेति योगस् तेन निष्ठा
-कर्मिणां प्रोक्तेत्यनुषङ्गं दर्शयन्नाह **कर्मैवेत्यादिना।** एवं
-प्रतिवचन-वाक्य-स्थान्यक्षराणि व्याख्याय  
-तस्यैव तात्पर्यार्थं कथयति **यदि
-चेति।** इष्टस्यापि दुर्बोधत्वमाशङ्क्याह **उक्तम् इति।** ज्ञानस्यापि
-मूल-विकलतया विभ्रमत्वमाशङ्क्याह **वेदेष्व् इति।**
-तस्याशिष्यत्वबुद्ध्यान् यथाकथनमित्याशङ्क्याह **उपसन्नायेति।** तथापि
-तस्मिन्नौदासीन् याद् अन्यथोक्तिरित्याशङ्क्याह **प्रियायेति।** ब्रवीति च
-भिन्न-पुरुष-कर्तृकं निष्ठाद्वयं तेन समुच्चयो भगवद्-अभीष्टः शास्त्रार्थो न
-भवतीति शेषः।  
-नन्व् अर्जुनस्य
-प्रेक्षा-पूर्व-कारित्वाज् ज्ञान-कर्म-श्रवणानन्तरम् उभय-निर्देशानुपपत्त्या
-समुच्चयानुष्ठानं संपत्स्यते तद् व्यतिरिक्तानां तु
-ज्ञान-कर्मणोर् भिन्न-पुरुषानुष्ठेयत्वं श्रुत्वा प्रत्येकं तद् अनुष्ठानं
-भविष्यतीति भगवतो मतं कल्प्यते तस्यार्जुने ऽनुरागातिरेकादितरेषु च
-तद् अभावाद् इति तत्राह **यदि पुनर् इति।** अप्रमाण-भूतत्वमनाप्तत्वम्।  
-न च भगवतो
-रागादि-मत्त्वेनानाप्तत्वं युक्तं-समं सर्वेषु भूतेषु तिष्ठन्तम्
-इत्यादि-विरोधाद् इत्याह **तच् चेति।** निष्ठाद्वयस्य
-भिन्न-पुरुषानुष्ठेयत्व-निर्देशफलमुपसंहरति **तस्माद् इति।**
+॥3.3॥ समुच्चय-विरोधितया प्रश्नं व्याख्याय तद्विरोधित्वेनैव प्रतिवचनम् उत्थापयति **प्रश्नेति।**
+
+</details>
+
+</details>
+
+  
+तत्र का सा द्विविधा निष्ठा इत्य् आह तत्र **ज्ञान-योगेन**  
+ज्ञानम् एव योगः तेन **साङ्ख्यानाम्** अत्मानात्म-विषय-विवेक-विज्ञानवतां ब्रह्म-चर्याश्रमाद् एव  
+कृत-संन्यासानां वेदान्त-विज्ञानसुनिश्चितार्थानां परमहंस-परिव्राजकानां ब्रह्मण्येव अवस्थितानां निष्ठा प्रोक्ता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now then, which is that steadfastness of two kinds; In answer the Lord says: The steadfastness jnanayogena, through the Yoga of Knowledge-Knowledge itself being the Yoga \[Here jnana, Knowledge, refers to the knowledge of the supreme Reality, and Yoga is used in the derivative sense of 'that (Knowledge) through which one gets united with Brahman'.\]-; had been stated sankhyanam, for the men of realization-those possessed of the Knowledge arising from the discrimination with regard to the Self and the not-Self, those who have espoused monasticism from the stage of Celibacy; itself, those to whom the entity presented by the Vedantic knowledge has become fully ascertained (see Mu. 3.2.6)-,the monks who are known as the parama-hamsas, those who are established in Brahman alone.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह दो प्रकारकी निष्ठा कौनसी हैं सो कहते हैं जो आत्मअनात्मके विषयमें विवेकजन्य ज्ञानसे सम्पन्न हैं जिन्होंने ब्रह्मचर्यआश्रमसे ही संन्यास ग्रहण कर लिया है जिन्होंने वेदान्तके विज्ञानद्वारा आत्मतत्त्वका भलीभाँति निश्चय कर लिया है जो परमहंस संन्यासी हैं जो निरन्तर ब्रह्ममें स्थित हैं ऐसे साङ्ख्ययोगियोंकी निष्ठा ज्ञानरूप योगसे कही है। तथा कर्मयोगसे कर्मयोगियोंकी अर्थात् कर्म करनेवालोंकी निष्ठा कही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+येयं व्यवहार-भूमिरुपलभ्यते तत्र त्रैवर्णिका ज्ञानं कर्म वा शास्त्रीयमनुष्ठातुमधिक्रियन्ते। तेषां द्विधा स्थितिर् मया प्रोक्तेति पूर्वार्धं योजयति **लोकेऽस्मिन्निति।** स्थितिम् एव व्याकरोति **अनुष्ठेयेति।** पूर्वं प्रवचन-प्रसङ्गं प्रदर्शयन्प्रवक्तारं विशिनष्टि **सर्गादाविति।**
+
+</details>
+
+</details>
+
+  
+**कर्मयोगेन** कर्मैव योगः कर्मयोगः तेन कर्मयोगेन **योगिनां** कर्मिणां निष्ठा प्रोक्ता इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And the steadfastness karma-yogena, through the Yoga of Action-action itself being the Yoga \[Yoga here means 'that through which one gets united with, comes to have, prosperity', i.e. such actions as go by the name of righteousness and are prescribed by the scriptures.\] had been stated yoginam, for the yogis, the men of action (rites and duties). This is the idea.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रवचनस्यायथार्थत्वशङ्कां वारयति **सर्वज्ञेनेति।** अर्जुनस्य भगवद्-उपदेश-योग्यत्वं सूचयति **अनघेति।** निर्धारणार्थे तत्रेति सप्तमी।
+
+</details>
+
+</details>
+
+  
+यदि च एकेन पुरुषेण एकस्मै पुरुषार्थाय ज्ञानं कर्म च समुच्चित्य अनुष्ठेयं भगवता इष्टम् उक्तं वक्ष्यमाणं वा गीतासु वेदेषु चोक्तम् कथम् इह अर्जुनाय उपसन्नाय प्रियाय विशिष्ट-भिन्न-पुरुष-कर्तृके एव ज्ञान-कर्म-निष्ठे ब्रूयात् यदि पुनः अर्जुनः ज्ञानं कर्म च द्वयं श्रुत्वा  
+स्वयमेवानुष्ठास्यति अन्येषां तु भिन्न-पुरुषानुष्ठेयतां वक्ष्यामि इति मतं भगवतः कल्प्येत तदा राग-द्वेषवान् अप्रमाण-भूतो भगवान् कल्पितः स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, had it been intended or stated or if it will be stated in the Gita by the Lord-and if it has also been so stated in the Vedas-that Knowledge and action are to be practised in combination by one and the same person for attaining the same human Goal, why then should He here tell His dear supplicant Arjuna, that steadfastness in either Knowledge or action is to be practised only by different persons who are respectively alified; If, on the other hand, it be supposed that the Lord's idea is, 'After hearing about both Knowledge and action, Arjuna will himself practise them (in combination); but, to others, I shall speak of them as being meant to be pursued by different persons', then the Lord would be imagined to be unreliable, being possessed of likes and dislikes!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि एक पुरुषद्वारा एक ही प्रयोजनकी सिद्धिके लिये ज्ञान और कर्म दोनों एक साथ अनुष्ठान करने योग्य हैं ऐसा अपना अभिप्राय भगवान्द्वारा गीतामें पहले कहीं कहा गया होता या आगे कहा जानेवाला होता अथवा वेदमें कहा गया होता तो शरणमें आये हुए प्रिय अर्जुनको यहाँ भगवान् यह कैसे कहते कि ज्ञाननिष्ठा और कर्मनिष्ठा अलगअलग भिन्नभिन्न अधिकारियोंद्वारा ही अनुष्ठान की जानेयोग्य हैं। यदि भगावन्का यह अभिप्राय मान लिया जाय कि ज्ञान और कर्म दोनोंको सुनकर अर्जुन स्वयं ही दोनोंका अनुष्ठान कर लेगा दोनोंको भिन्न भिन्न पुरुषोंद्वारा अनुष्ठान करनेयोग्य तो दूसरोंके लिये कहूँगा। तब तो भगवान्को रागद्वेषयुक्त और अप्रामाणिक मानना हुआ। ऐसा मानना सर्वथा अनुचित है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानं परमार्थ-वस्तु-विषयं तद् एव योग-शब्दितं युज्यते ऽनेन ब्रह्मणेति व्युत्पत्तेस् तेन। निष्ठेत्यनुवर्तते। उक्त-ज्ञानोपायमुपदिदिक्षुः साङ्ख्य-शब्दार्थम् आह **आत्मेति।** तेषामेव कर्म-निष्ठत्वं व्यावर्तयति **ब्रह्मचर्येति।** तेषां जपादि-पार-वश्येन श्रवणादि-पराङ्मुखत्वं पराकरोति **वेदान्तेति।** उक्त-विशेषणवतां मुख्य-संन्यासित्वेन फलावस्थत्वं दर्शयति **परमहंसेति।** कर्म वर्णाश्रम-विहितं धर्माख्यं तद् एव युज्यते  
+तेनाभ्युदयेनेति योगस् तेन निष्ठा कर्मिणां प्रोक्तेत्यनुषङ्गं दर्शयन्नाह **कर्मैवेत्यादिना।** एवं प्रतिवचन-वाक्य-स्थान्यक्षराणि व्याख्याय  
+तस्यैव तात्पर्यार्थं कथयति **यदि चेति।**
+
+</details>
+
+</details>
+
+  
+तच्चायुक्तम्।   
+तस्मात् कयापि युक्त्या न समुच्चयो ज्ञान-कर्मणोः॥   
+यत् अर्जुनेन उक्तं कर्मणो ज्यायस्त्वं  
+बुद्धेः तच् च स्थितम् अनिराकरणात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And that is untenable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये किसी भी युक्तिसे ज्ञान और कर्मका समुच्चय नहीं माना जा सकता। कर्मोंकी अपेक्षा ज्ञानकी श्रेष्ठता जो अर्जुनने कही थी वह तो सिद्ध है ही क्योंकि भगवान्ने उसका निराकरण नहीं किया।
+
+</details>
+
+</details>
+
+  
+तस्याश् च ज्ञान-निष्ठायाः संन्यासिनाम् एवानुष्ठेयत्वम् भिन्न-पुरुषानुष्ठेयत्व-वचनात्।   
+भगवतः एवम् एव अनुमतम् इति गम्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So, from no point of view whatsoever can there be a combination of Knowledge and action. And what has been said by Arjuna regarding superiority of Wisdom over action, that stands confirmed for not having been refuted; and (it also stands confirmed) that steadfastness in Knowledge is suitable for being practised by monks alone.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस ज्ञाननिष्ठाके अनुष्ठानका अधिकार संन्यासियोंका ही है क्योंकि दोनों निष्ठा भिन्नभिन्न पुरुषोंद्वारा अनुष्ठान करनेयोग्य बतलायी गयी हैं। इस कारण भगवान्की यही सम्मति है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इष्टस्यापि दुर्बोधत्वमाशङ्क्याह **उक्तम् इति।** ज्ञानस्यापि मूल-विकलतया विभ्रमत्वमाशङ्क्याह **वेदेष्व् इति।** तस्याशिष्यत्वबुद्ध्यान् यथाकथनमित्याशङ्क्याह **उपसन्नायेति।** तथापि तस्मिन्नौदासीन् याद् अन्यथोक्तिरित्याशङ्क्याह **प्रियायेति।** ब्रवीति च भिन्न-पुरुष-कर्तृकं निष्ठाद्वयं तेन समुच्चयो भगवद्-अभीष्टः शास्त्रार्थो न भवतीति शेषः। नन्व् अर्जुनस्य प्रेक्षा-पूर्व-कारित्वाज् ज्ञान-कर्म-श्रवणानन्तरम् उभय-निर्देशानुपपत्त्या समुच्चयानुष्ठानं संपत्स्यते तद् व्यतिरिक्तानां तु ज्ञान-कर्मणोर् भिन्न-पुरुषानुष्ठेयत्वं श्रुत्वा प्रत्येकं तद् अनुष्ठानं भविष्यतीति भगवतो मतं कल्प्यते तस्यार्जुने ऽनुरागातिरेकादितरेषु च तद् अभावाद् इति तत्राह **यदि पुनर् इति।**
+
+</details>
+
+</details>
+
+  
+मां च बन्ध-कारणे कर्मण्येव नियोजयसि इति विषण्ण-मन-समर्जुनम् कर्म  
+नारभे इत्य् एवं मन्वानम् आलक्ष्य  
+आह भगवान् न कर्मणामनारम्भात् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And from the statement that they (Knowledge and action) are to be followed by different persons, it is understood that this has the Lord's approval.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह प्रतीत होता है। बन्धनके हेतुरूप कर्मोंमें ही भगवान् मुझे लगाते हैं ऐसा समझकर व्यथितचित्त हुए और मैं कर्म नहींकरूँगा ऐसा माननेवाले अर्जुनको देखकर भगवान् बोले न कर्मणामनारम्भात् इति।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अप्रमाण-भूतत्वमनाप्तत्वम्। न च भगवतो रागादि-मत्त्वेनानाप्तत्वं युक्तं-समं सर्वेषु भूतेषु तिष्ठन्तम् इत्यादि-विरोधाद् इत्याह **तच् चेति।** निष्ठाद्वयस्य भिन्न-पुरुषानुष्ठेयत्व-निर्देशफलमुपसंहरति **तस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+अथवा ज्ञान-कर्म-निष्ठयोः परस्पर-विरोधात् एकेन पुरुषेण युगपत् अनुष्ठातुमशक्यत्वे सति  
+इतरेतरानपेक्षयोर् एव पुरुषार्थ-हेतुत्वे  
+प्राप्ते कर्म-निष्ठाया ज्ञान-निष्ठा-प्राप्ति-हेतुत्वेन पुरुषार्थ-हेतुत्वम् न स्वातन्त्र्येण ज्ञान-निष्ठा तु कर्म-निष्ठोपाय-लब्धात्मिका सती  
+स्वातन्त्र्येण पुरुषार्थ-हेतुः अन्यानपेक्षा इत्य् एतम् अर्थं प्रदर्शयिष्यन् आह भगवान्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Noticing that Arjuna had become dejected under the impression, 'You are urging me to that very action which is a source of bondage', and was thinking thus, 'I shall not undertake action', the Lord said, 'Na karmanam anarambhat, not by abstaining from action,' etc. Or:-When steadfastness in Knowledge and steadfastness in action become incapable of being pursued simultaneously by one and the same person owing to mutual contradiction, then, since it may be concluded that they become the cause of attaining the human Goal independently of each other, therefore, in order to show-that the steadfastness in action is a means to the human Goal, not independently, but by virtue of being instrumental in securing steadfastness in Knowledge; and that, on the other hand, steadfastness in Knowledge, having come into being through the means of steadfastness in action, leads to the human Goal independently without anticipating anything else-,the Lord said:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा ज्ञाननिष्ठाका और कर्मनिष्ठाका परस्पर विरोध होनेके कारण एक पुरुषद्वारा एक कालमें दोनोंका अनुष्ठान नहीं किया जा सकता। इससे एक दूसरेकी अपेक्षा न रखकर दोनों अलगअलग मोक्षमें हेतु हैं ऐसा शंका होनेपर
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -441,5 +469,4 @@ In this world a twofold path was taught by Me at first, O sinless one : that of 
 स पुरस्ताद् एव भगवद्-भाष्य-काराभ्यां निराकृत इत्य् अर्थः ।  
 यतः चित्त-शुद्धि-ज्ञान-हेतूपायोपेय-भेदेन निष्ठाद्वयम् उक्तम् ; अतः चित्त-शुद्ध्या ज्ञानोत्पत्ति-पर्यन्तं तत् तद् वर्णाश्रमोचितानि कर्माणि मुमुक्षुणा कर्तव्यान्य् एव ; अन्यथा चित्त-शुद्ध्य्-अनुदयेन  
 ज्ञानानुत्पत्त्या कदा ऽपि पुरुषार्थो न सिध्यतीत्याह-
-</details>
 </details>

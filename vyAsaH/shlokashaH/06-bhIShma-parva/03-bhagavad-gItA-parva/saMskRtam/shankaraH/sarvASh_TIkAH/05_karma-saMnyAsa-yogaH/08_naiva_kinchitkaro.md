@@ -5,65 +5,98 @@ title = "08 नैव किञ्चित्करोमीति"
 <details><summary>शङ्करः</summary>
 
 ॥5.8 5.9॥ **नैव किञ्चित् करोमीति युक्तः** समाहितः सन् **मन्येत** चिन्तयेत् **तत्त्व-वित्** आत्मनो याथात्म्यं तत्त्वं वेत्तीति  
-तत्त्व-वित् परमार्थ-दर्शीत्यर्थः॥  
-कदा कथं वा तत्त्वम् अवधारयन् मन्येत इति उच्यते पश्यन्निति।  
-मन्येत इति पूर्वेण संबन्धः।  
-यस्य एवं तत्त्व-विदः सर्व-कार्य-करण-चेष्टासु कर्मसु अकर्मैव पश्यतः सम्यग्-दर्शिनः तस्य सर्व-कर्म-संन्यासे एव अधिकारः कर्मणः अभाव-दर्शनात्।  
-न हि मृग-तृष्णिकायाम् उदक-बुद्ध्या पानाय प्रवृत्तः  
-उदकाभाव-ज्ञाने ऽपि तत्रैव पान-प्रयोजनाय प्रवर्तते॥  
-  
-यस् तु पुनः अतत्त्व-वित् प्रवृत्तश् च कर्मयोगे
-</details>
+तत्त्व-वित् परमार्थ-दर्शीत्यर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.8 5.9॥ **नैव किञ्चित् करोमीति युक्तः** समाहितः सन् **मन्येत** चिन्तयेत् **तत्त्ववित्** आत्मनो याथात्म्यं तत्त्वं वेत्तीति तत्त्ववित् परमार्थदर्शीत्यर्थः॥ कदा कथं वा तत्त्वमवधारयन् मन्येत इति उच्यते पश्यन्निति। मन्येत इति पूर्वेण संबन्धः। यस्य एवं तत्त्वविदः सर्वकार्यकरणचेष्टासु कर्मसु अकर्मैव पश्यतः सम्यग्दर्शिनः तस्य सर्वकर्मसंन्यासे एव अधिकारः कर्मणः अभावदर्शनात्। न हि मृगतृष्णिकायाम् उदकबुद्ध्या पानाय प्रवृत्तः उदकाभावज्ञानेऽपि तत्रैव पानप्रयोजनाय प्रवर्तते॥  
-  
-यस्तु पुनः अतत्त्ववित् प्रवृत्तश्च कर्मयोगे
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.8 Yuktah, remaining absorbed in the Self; tattva-vit, the knower of
-Reality-knower of the real nature of Truth, of the Self, i.e., the seer
-of the supreme Reality; manyeta, should think; 'na karomi eva, I
-certainly do not do; kincit, anything.' Having realized the Truth, when
-or how should he think; This is being answered; Api, even; pasyan, while
-seeing; srnvan, hearing; sprsan, touching; jighran, smelling; asnan,
-eating; gacchan, moving; svapan, sleeping; svasan, breathing; pralapan,
-speaking; visrjan, releasing; grhnan, holding; unmisan, opening;
-nimisan, closing the eyes. All these are to be connected with the above
-manyeta (should think). For the man who has known the Truth thus, who
-finds nothing but inaction in action-in all the movements of the body
-and organs-, and who has full realization, there is competence only for
-giving up all actions because of his realization of the nonexistence of
-actions. Indeed, one who proceeds to drink water in a mirage thinking
-that water is there, surely does not go there itself for drinking water
-even after knowing that no water exists there!
+5.8 Yuktah, remaining absorbed in the Self; tattva-vit, the knower of Reality-knower of the real nature of Truth, of the Self, i.e., the seer of the supreme Reality; manyeta, should think; 'na karomi eva, I certainly do not do; kincit, anything.' Having realized the Truth, when or how should he think; This is being answered; Api, even; pasyan, while seeing; srnvan, hearing; sprsan, touching; jighran, smelling; asnan, eating; gacchan, moving; svapan, sleeping; svasan, breathing; pralapan, speaking; visrjan, releasing; grhnan, holding; unmisan, opening; nimisan, closing the eyes.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.8॥ तत्त्वको समझकर कब और किस प्रकार ऐसे माने सो कहते हैं ( देखता
-सुनता छूता सूँघता खाता चलता सोता श्वास लेता बोलता त्याग करता ग्रहण करता
-तथा आँखोंको खोलता और मूँदता हुआ भी इन्द्रियाँ इन्द्रियोंके विषयमें बर्त
-रही हैं ऐसे समझकर ) ऐसे माने कि मैं कुछ भी नहीं करता। इस प्रकार इसका
-पहलेके आधे श्लोकसे सम्बन्ध है। जो इस प्रकार तत्त्वज्ञानी है अर्थात् सब
-इन्द्रियाँ और अन्तःकरणोंकी चेष्टारूप कर्मोंमें अकर्म देखनेवाला है वह
-अपनेमें कर्मोंका अभाव देखता है इसलिये उस यथार्थ ज्ञानीका
-सर्वकर्मसंन्यासमें ही अधिकार है। क्योंकि मृगतृष्णिकामें जल समझकर उसको
-पीनेके लिये प्रवृत्त हुआ मनुष्य उसमें जलके अभावका ज्ञान हो जानेपर फिर भी
-वही जल पीनेके लिये प्रवृत्त नहीं होता।
+॥5.8॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.8॥ कर्माण्य् अङ्गीकृत्य तैरस्य विदुषो बन्धो नास्तीत्युक्तम् इदानीं
-वस्तुतस् तस्य कर्माण्य् एव न सन्तीत्याह **न चेति।** लोक-दृष्ट्या विदुषो ऽपि
-कर्माणि सन्तीत्याशङ्क्य स्व-दृष्ट्या  
+॥5.8॥
+
+</details>
+
+</details>
+
+  
+कदा कथं वा तत्त्वम् अवधारयन् मन्येत इति उच्यते पश्यन्निति।   
+मन्येत इति पूर्वेण संबन्धः।   
+यस्य एवं तत्त्व-विदः सर्व-कार्य-करण-चेष्टासु कर्मसु अकर्मैव पश्यतः सम्यग्-दर्शिनः तस्य सर्व-कर्म-संन्यासे एव अधिकारः कर्मणः अभाव-दर्शनात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+All these are to be connected with the above manyeta (should think).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तत्त्वको समझकर कब और किस प्रकार ऐसे माने सो कहते हैं ( देखता सुनता छूता सूँघता खाता चलता सोता श्वास लेता बोलता त्याग करता ग्रहण करता तथा आँखोंको खोलता और मूँदता हुआ भी इन्द्रियाँ इन्द्रियोंके विषयमें बर्त रही हैं ऐसे समझकर ) ऐसे माने कि मैं कुछ भी नहीं करता। इस प्रकार इसका पहलेके आधे श्लोकसे सम्बन्ध है। जो इस प्रकार तत्त्वज्ञानी है अर्थात् सब इन्द्रियाँ और अन्तःकरणोंकी चेष्टारूप कर्मोंमें अकर्म देखनेवाला है वह अपनेमें कर्मोंका अभाव देखता है इसलिये उस यथार्थ ज्ञानीका सर्वकर्मसंन्यासमें ही अधिकार है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्माण्य् अङ्गीकृत्य तैरस्य विदुषो बन्धो नास्तीत्युक्तम् इदानीं वस्तुतस् तस्य कर्माण्य् एव न सन्तीत्याह **न चेति।**
+
+</details>
+
+</details>
+
+  
+न हि मृग-तृष्णिकायाम् उदक-बुद्ध्या पानाय प्रवृत्तः  
+उदकाभाव-ज्ञाने ऽपि तत्रैव पान-प्रयोजनाय प्रवर्तते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For the man who has known the Truth thus, who finds nothing but inaction in action-in all the movements of the body and organs-, and who has full realization, there is competence only for giving up all actions because of his realization of the nonexistence of actions.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+लोक-दृष्ट्या विदुषो ऽपि कर्माणि सन्तीत्याशङ्क्य स्व-दृष्ट्या  
 तद् अभावमभिप्रेत्याह **नैवेति।**
+
+</details>
+
+</details>
+
+  
+  
+यस् तु पुनः अतत्त्व-वित् प्रवृत्तश् च कर्मयोगे
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, one who proceeds to drink water in a mirage thinking that water is there, surely does not go there itself for drinking water even after knowing that no water exists there!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि मृगतृष्णिकामें जल समझकर उसको पीनेके लिये प्रवृत्त हुआ मनुष्य उसमें जलके अभावका ज्ञान हो जानेपर फिर भी वही जल पीनेके लिये प्रवृत्त नहीं होता।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -141,5 +174,4 @@ even after knowing that no water exists there!
 <details><summary>Mahadeva Sastri</summary>
 
 ‘I do nothing at all’; thus should the truth-knower think, steadfast,—though seeing, hearing, touching, smelling, eating, going, sleeping, breathing, speaking, letting go, seizing, opening and closing the eyes,—remembering that the senses move among sense-objects,
-</details>
 </details>

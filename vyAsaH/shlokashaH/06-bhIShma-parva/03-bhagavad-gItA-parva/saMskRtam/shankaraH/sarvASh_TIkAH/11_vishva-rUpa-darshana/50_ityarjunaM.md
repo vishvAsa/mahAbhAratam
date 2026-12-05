@@ -5,45 +5,64 @@ title = "50 इत्यर्जुनं"
 <details><summary>शङ्करः</summary>
 
 ॥11.50॥ --,**इति** एवम् **अर्जुनं वासुदेवः तथा**भूतं वचनम् **उक्त्वा;  
-स्वकं** वसुदेवस्य गृहे जातं **रूपं दर्शयाम् आस** दर्शितवान् **भूयः** पुनः।  
-**आश्वासयाम् आस च** आश्वासितवान् **भीतम् एनम्; भूत्वा  
-पुनः सौम्य-वपुः** प्रसन्नदेहः **महात्मा**॥**अर्जुन उवाच --,**
-</details>
+स्वकं** वसुदेवस्य गृहे जातं **रूपं दर्शयाम् आस** दर्शितवान् **भूयः** पुनः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.50॥ --,**इति** एवम् **अर्जुनं वासुदेवः तथा**भूतं वचनम् **उक्त्वा; स्वकं** वसुदेवस्य गृहे जातं **रूपं दर्शयामास** दर्शितवान् **भूयः** पुनः। **आश्वासयामास च** आश्वासितवान् **भीतम् एनम्; भूत्वा पुनः सौम्यवपुः** प्रसन्नदेहः **महात्मा**॥**अर्जुन उवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.50 Iti, thus; uktva, having spoken; arjunam, to Arjuna; tatha, in
-that manner, the words as stated above; Vasudeva darsayamasa, showed;
-svakam, His own; rupam, form, as was born in the house of Vasudeva;
-bhuyah, again. And the mahatma, exalted One; asvasayamasa, reassured;
-enam, this; bhitam, terrified one; bhutva, by becoming; punah, again;
-saumya-vapuh, serene in form, graceful in body.
+11.50 Iti, thus; uktva, having spoken; arjunam, to Arjuna; tatha, in that manner, the words as stated above; Vasudeva darsayamasa, showed; svakam, His own; rupam, form, as was born in the house of Vasudeva; bhuyah, again.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.50॥ संजय बोला -- इस प्रकार भगवान् वासुदेवने पूर्वोक्त वचन कहकर
-अर्जुनको अपनावसुदेवके घरमें प्रकट हुआ रूप दिखलाया। फिर सौम्यमूर्ति होकर
-अर्थात् प्रसन्न देहसे युक्त होकर महात्मा कृष्णने इस भयभीत अर्जुनको
-पुनःपुनः धैर्य दिया।  
-  
-,
+॥11.50॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.50॥ तद् इदं वृत्तं राज्ञे सूतो निवेदितवानित्याह -- **संजय इति।**
-तथाभूतं वचनं मया प्रसन्नेनेत्यादि-चतुर्-भुजं रूपं।  
-किं तस्य रूपस्य
-परिचित-पूर्वस्य प्रदर्शनेन प्रसन्न-देहत्वेन चार्जुनं प्रत्याश्वासनं भगवतो
-युक्तमित्यत्र हेतुम् आह -- **महात्मेति।**
+॥11.50॥ तद् इदं वृत्तं राज्ञे सूतो निवेदितवानित्याह -- **संजय इति।** तथाभूतं वचनं मया प्रसन्नेनेत्यादि-चतुर्-भुजं रूपं।
+
+</details>
+
+</details>
+
+  
+**आश्वासयाम् आस च** आश्वासितवान् **भीतम् एनम्; भूत्वा  
+पुनः सौम्य-वपुः** प्रसन्नदेहः **महात्मा**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And the mahatma, exalted One; asvasayamasa, reassured; enam, this; bhitam, terrified one; bhutva, by becoming; punah, again; saumya-vapuh, serene in form, graceful in body.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+संजय बोला -- इस प्रकार भगवान् वासुदेवने पूर्वोक्त वचन कहकर अर्जुनको अपनावसुदेवके घरमें प्रकट हुआ रूप दिखलाया। फिर सौम्यमूर्ति होकर अर्थात् प्रसन्न देहसे युक्त होकर महात्मा कृष्णने इस भयभीत अर्जुनको पुनःपुनः धैर्य दिया।  
+  
+,
+
+</details>
+
+</details>
+
+**अर्जुन उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किं तस्य रूपस्य परिचित-पूर्वस्य प्रदर्शनेन प्रसन्न-देहत्वेन चार्जुनं प्रत्याश्वासनं भगवतो युक्तमित्यत्र हेतुम् आह -- **महात्मेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -116,5 +135,4 @@ Sañjaya said: Having thus spoken to Arjuna, Vâsudeva again showed His own form
 भगवान् सौम्य-वपुर् भूत्वा विश्वरूप-दर्शनतो भीतमेनं-मर्जुनं पुनः पुनर् आश्वासयाम् आस ।  
 स्वस्थ-चित्तं निर्भयं कृतवानित्यर्थः ।  
 एवं भगवदाश्व् अस्तो निर्भयः सन् भगवन्तं प्रत्यर्जुन उवाच—
-</details>
 </details>

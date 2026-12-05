@@ -6,44 +6,68 @@ title = "10 सहयज्ञाः प्रजाः"
 
 ॥3.10॥ **सहयज्ञाः** यज्ञ-सहिताः **प्रजाः** त्रयो वर्णाः  
 ताः **सृष्ट्वा** उत्पाद्य पुरा पूर्वं सर्गादौ **उवाच** उक्तवान् **प्रजापतिः**  
-प्रजानां स्रष्टा **अनेन** यज्ञेन **प्रसविष्यध्वं** प्रसवः वृद्धिः उत्पत्तिः तं कुरुध्वम्।  
-**एष** यज्ञः वः युष्माकम् **अस्तु** भवतु **इष्टकामधुक्** इष्टान् अभिप्रेतान् कामान् फल-विशेषान् दोग्धीति इष्टकामधुक्॥  
-कथम्
-</details>
+प्रजानां स्रष्टा **अनेन** यज्ञेन **प्रसविष्यध्वं** प्रसवः वृद्धिः उत्पत्तिः तं कुरुध्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.10॥ **सहयज्ञाः** यज्ञसहिताः **प्रजाः** त्रयो वर्णाः ताः **सृष्ट्वा** उत्पाद्य पुरा पूर्वं सर्गादौ **उवाच** उक्तवान् **प्रजापतिः** प्रजानां स्रष्टा **अनेन** यज्ञेन **प्रसविष्यध्वं** प्रसवः वृद्धिः उत्पत्तिः तं कुरुध्वम्। **एष** यज्ञः वः युष्माकम् **अस्तु** भवतु **इष्टकामधुक्** इष्टान् अभिप्रेतान् कामान् फलविशेषान् दोग्धीति इष्टकामधुक्॥ कथम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.10 Pura, in the days of yore, in the beginning of creation; srstva,
-having created; prajah, the beings, the people of the three castes;
-saha-yajnah, together with the sacrifices; Prajapati, the creator of
-beings, uvaca, said; 'Anena, by this sacrifice; prasavisyadhvam, you
-multiply.' Prasava means origination, growth. 'You accomplish that. Esah
-astu, let this sacrifice be; vah, your; ista-kama-dhuk, yielder of
-coveted objects of desire.' That which yields (dhuk) coveted (ista)
-objects of desire (kama), particular results, is istakama-dhuk. How;
+3.10 Pura, in the days of yore, in the beginning of creation; srstva, having created; prajah, the beings, the people of the three castes; saha-yajnah, together with the sacrifices; Prajapati, the creator of beings, uvaca, said; 'Anena, by this sacrifice; prasavisyadhvam, you multiply.' Prasava means origination, growth. 'You accomplish that. Esah astu, let this sacrifice be; vah, your; ista-kama-dhuk, yielder of coveted objects of desire.' That which yields (dhuk) coveted (ista) objects of desire (kama), particular results, is istakama-dhuk.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.10॥ इस आगे बतलाये जानेवाले कारणसे भी अधिकारीको कर्म करना चाहिये
-सृष्टिके आदिकालमें यज्ञसहित प्रजाको अर्थात् ( ब्राह्मण क्षत्रिय और वैश्य
-इन ) तीनों वर्णोंको रचकर जगत्के रचयिता प्रजापतिने कहा कि इस यज्ञसे
-तुमलोग प्रसवउत्पत्ति यानी वृद्धिलाभ करो। यह यज्ञतुमलोगोंको इष्ट
-कामनाओंका देनेवाला अर्थात् इच्छित फलरूप नाना भोगोंको देनेवाला हो।
+॥3.10॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.10॥ नित्यस्य कर्मणो नैमित्तिक-सहितस्याधिकृतेन कर्तव्यत्वे
-हेत्वन्तर-परत्वेनानन्तर-श्लोकम् अवतारयति **इतश् चेति।** कथं पुनर् अनेन यज्ञेन
-वृद्धिर् अस्माभिः शक्या कर्तुम् इत्य् आशङ्क्याह **एष इति।**
+॥3.10॥
+
+</details>
+
+</details>
+
+  
+**एष** यज्ञः वः युष्माकम् **अस्तु** भवतु **इष्टकामधुक्** इष्टान् अभिप्रेतान् कामान् फल-विशेषान् दोग्धीति इष्टकामधुक्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस आगे बतलाये जानेवाले कारणसे भी अधिकारीको कर्म करना चाहिये सृष्टिके आदिकालमें यज्ञसहित प्रजाको अर्थात् ( ब्राह्मण क्षत्रिय और वैश्य इन ) तीनों वर्णोंको रचकर जगत्के रचयिता प्रजापतिने कहा कि इस यज्ञसे तुमलोग प्रसवउत्पत्ति यानी वृद्धिलाभ करो।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नित्यस्य कर्मणो नैमित्तिक-सहितस्याधिकृतेन कर्तव्यत्वे हेत्वन्तर-परत्वेनानन्तर-श्लोकम् अवतारयति **इतश् चेति।** कथं पुनर् अनेन यज्ञेन वृद्धिर् अस्माभिः शक्या कर्तुम् इत्य् आशङ्क्याह **एष इति।**
+
+</details>
+
+</details>
+
+  
+कथम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह यज्ञतुमलोगोंको इष्ट कामनाओंका देनेवाला अर्थात् इच्छित फलरूप नाना भोगोंको देनेवाला हो।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -148,5 +172,4 @@ Having first created mankind together with sacrifices, the Prajâpati said, "By 
 एष यज्ञः वो युष्माकम् इष्टान् कामानभिप्रेतान् विषयान् दोग्धीति इष्ट-कामधुगस्तु भवतु ।  
 कथं पुनः यज्ञस्याभीष्ट-फल-हेतुत्वं देवता-प्रसाद-सम्यग्-ज्ञानाभ्याम् ऋते  
 ऽभ्युदय-निःश्रेयसयोर् दुष्प्राप्तत्वाद् इति तत्राह--
-</details>
 </details>

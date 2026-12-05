@@ -4,41 +4,50 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 
 <details><summary>शङ्करः</summary>
 
-॥10.26॥ --,**अश्वत्थः सर्व-वृक्षाणाम्; देवर्षीणां च नारदः** देवाः एव सन्तः ऋषित्वं प्राप्ताः मन्त्र-दर्शित्वात्ते देवर्षयः; तेषां नारदः अस्मि।  
-**गन्धर्वाणां चित्र-रथः** नाम गन्धर्वः अस्मि।  
-**सिद्धानां** जन्मनैव धर्म-ज्ञान–वैराग्यैश्वर्यातिशयं प्राप्तानां **कपिलो मुनिः**॥
-</details>
+॥10.26॥ --,**अश्वत्थः सर्व-वृक्षाणाम्; देवर्षीणां च नारदः** देवाः एव सन्तः ऋषित्वं प्राप्ताः मन्त्र-दर्शित्वात्ते देवर्षयः; तेषां नारदः अस्मि।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.26॥ --,**अश्वत्थः सर्ववृक्षाणाम्; देवर्षीणां च नारदः** देवाः एव सन्तः ऋषित्वं प्राप्ताः मन्त्रदर्शित्वात्ते देवर्षयः; तेषां नारदः अस्मि। **गन्धर्वाणां चित्ररथः** नाम गन्धर्वः अस्मि। **सिद्धानां** जन्मनैव धर्मज्ञानवैराग्यैश्वर्यातिशयं प्राप्तानां **कपिलो मुनिः**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.26 Sarva-vrksanam, among all trees, (I am) the Asvatta; and Narada
-devarsinam, among the divine sages-those who were gods and became sages
-by virtue of visualizing Vedic mantras; among them I am Narada.
-Gandharvanam, among the gandharvas, I am the gandharva called
-Citraratha. Siddhanam, among the perfected ones, among those who, from
-their very birth, were endowed with an abundance of the wealth of
-virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
+10.26 Sarva-vrksanam, among all trees, (I am) the Asvatta; and Narada devarsinam, among the divine sages-those who were gods and became sages by virtue of visualizing Vedic mantras; among them I am Narada. Gandharvanam, among the gandharvas, I am the gandharva called Citraratha.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.26॥ समस्त वृक्षोंमें पीपलका वृक्ष और देवर्षियोंमें अर्थात् जो देव
-होकर मन्त्रोंके द्रष्टा होनेके कारण ऋषिभावको प्राप्त हुए हैं; उनमें मैं
-नारद हूँ। गन्धर्वोंमें मैं चित्ररथ नामक गन्धर्व हूँ; सिद्धोंमें अर्थात्
-जन्मसे ही अतिशय धर्म; ज्ञान; वैराग्य और ऐश्वर्यको प्राप्त हुए पुरुषोंमें
-मैं कपिलमुनि हूँ।
+॥10.26॥ समस्त वृक्षोंमें पीपलका वृक्ष और देवर्षियोंमें अर्थात् जो देव होकर मन्त्रोंके द्रष्टा होनेके कारण ऋषिभावको प्राप्त हुए हैं; उनमें मैं नारद हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.26॥ सर्व-वृक्षाणामित्यत्र सर्व-शब्देन वनस्पतयो गृह्यन्ते।
+
+</details>
+
+</details>
+
+  
+**गन्धर्वाणां चित्र-रथः** नाम गन्धर्वः अस्मि।   
+**सिद्धानां** जन्मनैव धर्म-ज्ञान–वैराग्यैश्वर्यातिशयं प्राप्तानां **कपिलो मुनिः**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Siddhanam, among the perfected ones, among those who, from their very birth, were endowed with an abundance of the wealth of virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+गन्धर्वोंमें मैं चित्ररथ नामक गन्धर्व हूँ; सिद्धोंमें अर्थात् जन्मसे ही अतिशय धर्म; ज्ञान; वैराग्य और ऐश्वर्यको प्राप्त हुए पुरुषोंमें मैं कपिलमुनि हूँ।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -96,5 +105,4 @@ Of all trees (I am) the Asvattha, and Nârada of divine Rishis, Chitraratha of G
 गायकोत्तमत्वात् ।  
 जातमात्रेणावगत-परमार्थ-तत्त्वानां राजा ऽस्मीत्याह— कपिलो मुनिर् इति ।  
 उच्चैःश्रवऐरा सेर्मोन्तनराधिपा मद्-भूतित्वेन सेव्या इत्य् आह —
-</details>
 </details>

@@ -9,63 +9,53 @@ title = "11 यतन्तो योगिनश्चैनम्"
 इति उपलभन्ते **आत्मनि** स्वस्यां बुद्धौ **अवस्थितम्।  
 यतन्तो ऽपि** शास्त्रादि-प्रमाणैः; **अकृतात्मानः**  
 असंस्कृतात्मानः तपसा इन्द्रिय-जयेन च; दुश्चरितात् अनुपरताः;  
-अशान्त-दर्पाः; प्रयत्नं कुर्वन्तो ऽपि **न एनं पश्यन्ति अचेतसः** अविवेकिनः॥  
+अशान्त-दर्पाः; प्रयत्नं कुर्वन्तो ऽपि **न एनं पश्यन्ति अचेतसः** अविवेकिनः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+15.11 And some, however, yoginah, the yogis of concentrated minds; yatantah, who are diligent; pasyanti, see; evam, this one, the Self under discussion; as avasthitam, existing; atmani, in themselves, in their own intelligence. They realize, 'I am This.' Acetasah, the non-discriminating ones; akrta-atmanah, who lack self-control, who have not purified themselves through austerity and control of the organs, who have not desisted from bad conduct, who are not tranil and are proud by nature; na, do not; pasyanti, see; enam, this one; api, though; (they be) yatantah, diligent-even though they be striving with the help of the valid means of knowledge such as the scriptures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥15.11॥ और कई एक --, प्रयत्न करनेवाले; समाहितचित्त योगीजन; इस आत्माको; जिसका कि प्रकरण चल रहा है; अपने अन्तःकरणमें स्थित देखते हैं अर्थात् यही मैं हूँ इस प्रकार आत्मस्वरूपका साक्षात् किया करते हैं। परंतु जिन्होंने तप और इन्द्रियजय आदि साधनोंद्वारा अपने अन्तःकरणका संस्कार नहीं किया है; जो बुरे आचरणोंसे उपराम नहीं हुए हैं; जो अशान्त और घमण्डी हैं; वे अविवेकी पुरुष; शास्त्रादिके प्रमाणोंसे प्रयत्न करते हुए भी; इस आत्माको नहीं देख पाते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥15.11॥ ज्ञानचक्षुःशब्देन न्यायानुगृहीतं शास्त्रं ज्ञानसाधनमुक्तं तत्किमिदानीं शास्त्रमात्रेण न्यायानुगृहीतेनात्मानं पश्यन्ति नेत्याह -- **केचित्त्विति।** प्रयत्नः श्रवणमननात्मकः शास्त्रादिप्रमाणैर्यतन्तोऽपीति संबन्धः।
+
+</details>
+
+</details>
+
+  
 यत् पदं सर्वस्य अवभासकम् अपि अग्न्यादित्यादिकं ज्योतिः  
 न अवभासयते; यत् प्राप्ताश् च मुमुक्षवः पुनः संसाराभिमुखाः  
 न निवर्तन्ते; यस्य च पदस्य उपाधि-भेदम् अनुविधीयमानाः  
 जीवाः -- घटाकाशादयः इव आकाशस्य -- अंशाः; तस्य पदस्य सर्वात्मत्वं  
 सर्व-व्यवहारास्पदत्वं च विवक्षुः चतुर्भिः श्लोकैः विभूति-संक्षेपम् आह भगवान् --,
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.11॥ --,**यतन्तः** प्रयत्नं कुर्वन्तः **योगिनश्च** समाहितचित्ताः **एनं** प्रकृतम् आत्मानं **पश्यन्ति** अयम् अहम् अस्मि इति उपलभन्ते **आत्मनि** स्वस्यां बुद्धौ **अवस्थितम्। यतन्तोऽपि** शास्त्रादिप्रमाणैः; **अकृतात्मानः** असंस्कृतात्मानः तपसा इन्द्रियजयेन च; दुश्चरितात् अनुपरताः; अशान्तदर्पाः; प्रयत्नं कुर्वन्तोऽपि **न एनं पश्यन्ति अचेतसः** अविवेकिनः॥ यत् पदं सर्वस्य अवभासकमपि अग्न्यादित्यादिकं ज्योतिः न अवभासयते; यत् प्राप्ताश्च मुमुक्षवः पुनः संसाराभिमुखाः न निवर्तन्ते; यस्य च पदस्य उपाधिभेदम् अनुविधीयमानाः जीवाः -- घटाकाशादयः इव आकाशस्य -- अंशाः; तस्य पदस्य सर्वात्मत्वं सर्वव्यवहारास्पदत्वं च विवक्षुः चतुर्भिः श्लोकैः विभूतिसंक्षेपमाह भगवान् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.11 And some, however, yoginah, the yogis of concentrated minds;
-yatantah, who are diligent; pasyanti, see; evam, this one, the Self
-under discussion; as avasthitam, existing; atmani, in themselves, in
-their own intelligence. They realize, 'I am This.' Acetasah, the
-non-discriminating ones; akrta-atmanah, who lack self-control, who have
-not purified themselves through austerity and control of the organs, who
-have not desisted from bad conduct, who are not tranil and are proud by
-nature; na, do not; pasyanti, see; enam, this one; api, though; (they
-be) yatantah, diligent-even though they be striving with the help of the
-valid means of knowledge such as the scriptures. With a view to speaking
-of the all-pervasiveness of the State and the fact of Its being the
-substratum of all empirical dealings, the Lord speaks in brief through
-the following four verses of the divine manifestations of that State
-which the light of fire, sun, etc. do not illumine though they are the
-illuminators of everything; and reaching which the aspirants of
-Liberation do not return again towards mundane existence; and of which
-State the individual souls, owing to their conformity with the diversity
-of limiting adjuncts, are parts, just as spaces enclosed in pot etc. are
-'parts' of Space:
-</details>
+With a view to speaking of the all-pervasiveness of the State and the fact of Its being the substratum of all empirical dealings, the Lord speaks in brief through the following four verses of the divine manifestations of that State which the light of fire, sun, etc. do not illumine though they are the illuminators of everything; and reaching which the aspirants of Liberation do not return again towards mundane existence; and of which State the individual souls, owing to their conformity with the diversity of limiting adjuncts, are parts, just as spaces enclosed in pot etc. are 'parts' of Space:
 
-<details><summary>हरिकृष्णदासः</summary>
-
-॥15.11॥ और कई एक --, प्रयत्न करनेवाले; समाहितचित्त योगीजन; इस आत्माको;
-जिसका कि प्रकरण चल रहा है; अपने अन्तःकरणमें स्थित देखते हैं अर्थात् यही
-मैं हूँ इस प्रकार आत्मस्वरूपका साक्षात् किया करते हैं। परंतु जिन्होंने
-तप और इन्द्रियजय आदि साधनोंद्वारा अपने अन्तःकरणका संस्कार नहीं किया है;
-जो बुरे आचरणोंसे उपराम नहीं हुए हैं; जो अशान्त और घमण्डी हैं; वे अविवेकी
-पुरुष; शास्त्रादिके प्रमाणोंसे प्रयत्न करते हुए भी; इस आत्माको नहीं देख
-पाते।
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.11॥ ज्ञानचक्षुःशब्देन न्यायानुगृहीतं शास्त्रं ज्ञानसाधनमुक्तं
-तत्किमिदानीं शास्त्रमात्रेण न्यायानुगृहीतेनात्मानं पश्यन्ति नेत्याह --
-**केचित्त्विति।** प्रयत्नः श्रवणमननात्मकः शास्त्रादिप्रमाणैर्यतन्तोऽपीति
-संबन्धः। असंस्कृतात्मत्वं प्रकटयति -- **तपसेति।** दुश्चरितादविरतिफलं
-कथयति -- **अशान्तेति।** अशुद्धबुद्धीनामविवेकिनां सदपि श्रवणादि न फलवदिति
-मत्वाह -- **प्रयत्नमिति।**
+असंस्कृतात्मत्वं प्रकटयति -- **तपसेति।** दुश्चरितादविरतिफलं कथयति -- **अशान्तेति।** अशुद्धबुद्धीनामविवेकिनां सदपि श्रवणादि न फलवदिति मत्वाह -- **प्रयत्नमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -199,5 +189,4 @@ Those who strive, endued with Yoga, perceive Him dwelling in the self; though st
 न पुनर्-आवर्तते, यत् पदं सर्वात्मकत्वेन  
 सर्व-व्यवहारास्पदं भवति, तत्-पदं प्रकटयितुं  
 स्व-विभूति-संक्षेपम् आदिशति भगवान् वासुदेवः यद् इदि चतुर्भिः ।
-</details>
 </details>

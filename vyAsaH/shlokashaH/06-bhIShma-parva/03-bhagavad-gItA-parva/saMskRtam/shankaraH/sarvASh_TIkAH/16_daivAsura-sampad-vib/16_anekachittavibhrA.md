@@ -6,48 +6,44 @@ title = "16 अनेकचित्तविभ्रान्ता"
 
 ॥16.16॥ --,**अनेक-चित्त-विभ्रान्ताः** उक्त-प्रकारैः अनेकैः चित्तैः विविधं भ्रान्ताः  
 अनेक-चित्त-विभ्रान्ताः; **मोह-जाल-समावृताः** मोहः अविवेकः अज्ञानं  
-तद् एव जालम् इव आवरणात्मकत्वात्; तेन समावृताः।  
-**प्रसक्ताः काम-भोगेषु** तत्रैव निषण्णाः सन्तः  
-तेन उपचित-कल्मषाः **पतन्ति नरके अशुचौ** वैतरण्यादौ॥
-</details>
+तद् एव जालम् इव आवरणात्मकत्वात्; तेन समावृताः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.16॥ --,**अनेकचित्तविभ्रान्ताः** उक्तप्रकारैः अनेकैः चित्तैः विविधं भ्रान्ताः अनेकचित्तविभ्रान्ताः; **मोहजालसमावृताः** मोहः अविवेकः अज्ञानं तदेव जालमिव आवरणात्मकत्वात्; तेन समावृताः। **प्रसक्ताः कामभोगेषु** तत्रैव निषण्णाः सन्तः तेन उपचितकल्मषाः **पतन्ति नरके अशुचौ** वैतरण्यादौ॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.16 Aneka-citta-vibhrantah, bewildered by numerous thoughts,
-confounded variously by thoughts of the kind stated above;
-moha-jala-samavrtah, caught in the net of delusion-moha is
-non-discrimination, lack of understanding; that itself is like a net
-because of its nature of covering; enshrouded by that; prasaktah,
-engrossed; kama-bhogesu, in the enjoyment of desirable objects, being
-immersed in that itself; they patanti, fall, owing to the sins
-accumulated thery; asucau, into a foul; narake, hell, such as Vaitarani.
-\[Vaitarani: It is the most terrible place of punishment; a river filled
-with all kinds of filth-blood, hair, bones etc., and running with great
-impetuosity, hot and fetid. The other hells are Tamisra, Andhatamisra,
-Raurava, Kumbhipaka, and so on.\]
+16.16 Aneka-citta-vibhrantah, bewildered by numerous thoughts, confounded variously by thoughts of the kind stated above; moha-jala-samavrtah, caught in the net of delusion-moha is non-discrimination, lack of understanding; that itself is like a net because of its nature of covering; enshrouded by that; prasaktah, engrossed; kama-bhogesu, in the enjoyment of desirable objects, being immersed in that itself; they patanti, fall, owing to the sins accumulated thery; asucau, into a foul; narake, hell, such as Vaitarani. \[Vaitarani: It is the most terrible place of punishment; a river filled with all kinds of filth-blood, hair, bones etc., and running with great impetuosity, hot and fetid. The other hells are Tamisra, Andhatamisra, Raurava, Kumbhipaka, and so on.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.16॥ उपर्युक्त अनेक प्रकारके विचारोंसे भ्रान्तचित्त हुए और मोहरूप
-जालमें फँसे हुए; अर्थात् अविवेक ही मोह है; वह जालकी भाँति फँसानेवाला
-होनेसे जाल है; उसमे फँसे हुए; तथा विषय भोगोंमें अत्यन्त आसक्त हुए --
-उन्हींमें गहरे डूबे हुए मनुष्य; उन भोगोंके द्वारा पापोंका सञ्चय करके;
-वैतरणी आदि अशुद्ध नरकोंमें गिरते हैं।
+॥16.16॥ उपर्युक्त अनेक प्रकारके विचारोंसे भ्रान्तचित्त हुए और मोहरूप जालमें फँसे हुए; अर्थात् अविवेक ही मोह है; वह जालकी भाँति फँसानेवाला होनेसे जाल है; उसमे फँसे हुए; तथा विषय भोगोंमें अत्यन्त आसक्त हुए -- उन्हींमें गहरे डूबे हुए मनुष्य; उन भोगोंके द्वारा पापोंका सञ्चय करके; वैतरणी आदि अशुद्ध नरकोंमें गिरते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.16॥ उक्त-प्रकार-विपर्ययेण कृत्याकृत्य्–अविवेक-विकलानां किं
-स्याद् इत्य् अपेक्षायाम् आह -- **अनेकेति।** कामा विषयास्तेषां भोगेषु
-तत्-प्रयुक्तेषूप-भोगेष्व् इति यावत्।
+॥16.16॥ उक्त-प्रकार-विपर्ययेण कृत्याकृत्य्–अविवेक-विकलानां किं स्याद् इत्य् अपेक्षायाम् आह -- **अनेकेति।**
+
+</details>
+
+</details>
+
+  
+**प्रसक्ताः काम-भोगेषु** तत्रैव निषण्णाः सन्तः  
+तेन उपचित-कल्मषाः **पतन्ति नरके अशुचौ** वैतरण्यादौ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कामा विषयास्तेषां भोगेषु तत्-प्रयुक्तेषूप-भोगेष्व् इति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -125,5 +121,4 @@ Bewildered by many a fancy, entangled in the snare of delusion, addicted to the 
 कामोपभोगेष्व् अभिनिविष्टाः अशुचौ रौरवादि-नरके पतन्ति ।  
 वैदिकानाम् आसुर-धर्म-प्रवृत्ताव् अपि  
 नरक-पातो नास्तीति तन्नाह—आत्मेति द्वाभ्याम् ।
-</details>
 </details>

@@ -4,7 +4,7 @@ title = "46 यदि मामप्रतीकारमशस्त्रम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>शङ्करः</summary>
 
 1.46 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>

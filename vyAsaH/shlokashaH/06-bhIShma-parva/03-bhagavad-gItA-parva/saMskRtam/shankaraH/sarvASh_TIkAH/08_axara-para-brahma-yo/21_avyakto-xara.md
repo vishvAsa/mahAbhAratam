@@ -6,45 +6,49 @@ title = "21 अव्यक्तोऽक्षर"
 
 ॥8.21॥ --,योऽसौ **अव्यक्तः अक्षरः इत्य्-उक्तः तम् एव** अक्षर-संज्ञकम् अव्यक्तं भावम् **आहुः परमां** प्रकृष्टां **गतिम्।  
 यं** परं भावं **प्राप्य** गत्वा **न** **निवर्तन्ते** संसाराय  
-तत् **धाम** स्थानं **परमं** प्रकृष्टं **मम** विष्णोः परमं पदम् इत्यर्थः॥  
-तल्-लब्धेः उपायः उच्यते --,
-</details>
+तत् **धाम** स्थानं **परमं** प्रकृष्टं **मम** विष्णोः परमं पदम् इत्यर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.21॥ --,योऽसौ **अव्यक्तः अक्षरः इत्युक्तः तमेव** अक्षरसंज्ञकम् अव्यक्तं भावम् **आहुः परमां** प्रकृष्टां **गतिम्। यं** परं भावं **प्राप्य** गत्वा **न** **निवर्तन्ते** संसाराय तत् **धाम** स्थानं **परमं** प्रकृष्टं **मम** विष्णोः परमं पदमित्यर्थः॥ तल्लब्धेः उपायः उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.21 He Himself who has been uktah, meantioned; as avyaktah, Unmanifest;
-the aksarah, Immutable; ahuh, they call; tam, Him-that very unmanifest
-Reality which is termed as the Immutable; the paramam, supreme; gatim,
-Goal. Tat, That; is the paramam, supreme; dhama, abode, i.e. the supreme
-State; mama, of Mine, of Visnu; yam prapya, reaching which Reality; na
-nivartante, they do not return to the worldly state. The means for
-gaining That is being stated:
+8.21 He Himself who has been uktah, meantioned; as avyaktah, Unmanifest; the aksarah, Immutable; ahuh, they call; tam, Him-that very unmanifest Reality which is termed as the Immutable; the paramam, supreme; gatim, Goal. Tat, That; is the paramam, supreme; dhama, abode, i.e. the supreme State; mama, of Mine, of Visnu; yam prapya, reaching which Reality; na nivartante, they do not return to the worldly state.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.21॥ जो वह अव्यक्त अक्षर ऐसे कहा गया है उसी अक्षर नामक अव्यक्तभावको
-परम -- श्रेष्ठ गति कहते हैं। जिस परम भावको प्राप्त होकर ( मनुष्य ) फिर
-संसारमें नहीं लौटते वह मेरा परम श्रेष्ठ स्थान है अर्थात् मुझ विष्णुका
-परमपद है।
+॥8.21॥ जो वह अव्यक्त अक्षर ऐसे कहा गया है उसी अक्षर नामक अव्यक्तभावको परम -- श्रेष्ठ गति कहते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.21॥ यथोक्तेऽव्यक्ते भावे श्रुतिसंमतिमाह -- **अव्यक्त इति।** तस्य
-परमगतित्वं साधयति -- **यं प्राप्येति।** योऽसावव्यक्तो भावोऽत्र दर्शितः
-सयेनाक्षरं पुरुषं वेद सत्यम् इत्यादिश्रुतावक्षर इत्युक्तस्तं वाक्षरं
-भावं परमां गतिंपुरुषान्न परं किंचित्सा काष्ठा सा परा गतिः इत्याद्याः
-श्रुतयो वदन्तीत्याह -- **योऽसाविति।** परमपुरुषस्य परमगतित्वमुक्तं
-व्यनक्ति -- **यं भावमिति।**तद्विष्णोः परमं पदम् इति श्रुतिमत्र संवादयति
--- **तद्धामेति।**
+॥8.21॥ यथोक्तेऽव्यक्ते भावे श्रुतिसंमतिमाह -- **अव्यक्त इति।** तस्य परमगतित्वं साधयति -- **यं प्राप्येति।** योऽसावव्यक्तो भावोऽत्र दर्शितः सयेनाक्षरं पुरुषं वेद सत्यम् इत्यादिश्रुतावक्षर इत्युक्तस्तं वाक्षरं भावं परमां गतिंपुरुषान्न परं किंचित्सा काष्ठा सा परा गतिः इत्याद्याः श्रुतयो वदन्तीत्याह -- **योऽसाविति।** परमपुरुषस्य परमगतित्वमुक्तं व्यनक्ति -- **यं भावमिति।**तद्विष्णोः परमं पदम् इति श्रुतिमत्र संवादयति -- **तद्धामेति।**
+
+</details>
+
+</details>
+
+  
+तल्-लब्धेः उपायः उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The means for gaining That is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिस परम भावको प्राप्त होकर ( मनुष्य ) फिर संसारमें नहीं लौटते वह मेरा परम श्रेष्ठ स्थान है अर्थात् मुझ विष्णुका परमपद है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -172,5 +176,4 @@ What is called the Unmanifested and the Imperishable, That, they say, is the hig
 ’ इति श्रुतेः ।  
 सर्वोप्येत्यत्वेन सूरि-पटल-प्राप्ताव् उपायः क इत्य् अपेक्षायां यथोक्ता  
 ऽनन्य-भक्तिर् एवाकुण्ठित उपाय इत्याचष्टे—
-</details>
 </details>

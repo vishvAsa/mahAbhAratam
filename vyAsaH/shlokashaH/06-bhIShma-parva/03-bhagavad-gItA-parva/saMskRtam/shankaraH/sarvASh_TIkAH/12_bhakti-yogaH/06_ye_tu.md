@@ -6,44 +6,55 @@ title = "06 ये तु"
 
 ॥12.6॥ --,**ये तु सर्वाणि कर्माणि मयि** ईश्वरे **संन्य् अस्य मत्पराः** अहं परः येषां ते मत्पराः सन्तः **  
 अनन्येनैव** अविद्यमानम् अन्यत् आलम्बनं विश्वरूपं देवम् आत्मानं मुक्त्वा  
-यस्य सः अनन्यः तेन अनन्येनैव केन **योगेन** समाधिना **मां ध्यायन्तः** चिन्तयन्तः **उपासते**॥  
-तेषां किम्
---,
-</details>
+यस्य सः अनन्यः तेन अनन्येनैव केन **योगेन** समाधिना **मां ध्यायन्तः** चिन्तयन्तः **उपासते**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.6॥ --,**ये तु सर्वाणि कर्माणि मयि** ईश्वरे **संन्यस्य मत्पराः** अहं परः येषां ते मत्पराः सन्तः **अनन्येनैव** अविद्यमानम् अन्यत् आलम्बनं विश्वरूपं देवम् आत्मानं मुक्त्वा यस्य सः अनन्यः तेन अनन्येनैव केन **योगेन** समाधिना **मां ध्यायन्तः** चिन्तयन्तः **उपासते**॥ तेषां किम्
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.6 Tu, as for; ye, those who; sannyasya, having dedicated; sarvani,
-all; karmani, actions; mayi, to Me who am God; and matparah, having
-accepted Me as the supreme; upasate, meditate; dhyayantah, by thinking;
-mam, of Me; ananyena, with single-minded; yogena, concentration; eva,
-only-. That (yoga) is single-minded which has no other object than the
-Cosmic Deity, the Self. By thinking exclusively with that single-minded
-\[The Ast. and the A.A. read 'kena, what;' in place of 'kevalena,
-exclusively'.-Tr.\] (yoga)-. What comes to them;
+12.6 Tu, as for; ye, those who; sannyasya, having dedicated; sarvani, all; karmani, actions; mayi, to Me who am God; and matparah, having accepted Me as the supreme; upasate, meditate; dhyayantah, by thinking; mam, of Me; ananyena, with single-minded; yogena, concentration; eva, only-. That (yoga) is single-minded which has no other object than the Cosmic Deity, the Self. By thinking exclusively with that single-minded \[The Ast. and the A.A. read 'kena, what;' in place of 'kevalena, exclusively'.-Tr.\] (yoga)-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.6॥ परंतु जो समस्त कर्मोंको मुझ ईश्वरके समर्पण करके मेरे परायण होकर
-अर्थात् मैं ही जिनकी परमगति हूँ ऐसे होकर केवल अनन्ययोगसे अर्थात्
-विश्वरूप आत्मदेवको छोड़कर जिसमें अन्य अवलम्बन नहीं है; ऐसे अनन्य
-समाधियोगसे ही मेरा चिन्तन करते हुए मेरी उपासना करते हैं।
+॥12.6॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.6॥ यद् यक्षरोपासका मामेवाप्नुवन्तीति विशिष्यन्ते तत् किं
-सगुणोपासकास्त्वां नाप्नुवन्ति न तेषामपि क्रमेण मत्-प्राप्तेर् इत्य् आह --
-**ये त्विति।** तुशब्दः शङ्का-निवृत्त्य्-अर्थः।
+॥12.6॥ यद् यक्षरोपासका मामेवाप्नुवन्तीति विशिष्यन्ते तत् किं सगुणोपासकास्त्वां नाप्नुवन्ति न तेषामपि क्रमेण मत्-प्राप्तेर् इत्य् आह -- **ये त्विति।**
+
+</details>
+
+</details>
+
+  
+तेषां किम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What comes to them;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो समस्त कर्मोंको मुझ ईश्वरके समर्पण करके मेरे परायण होकर अर्थात् मैं ही जिनकी परमगति हूँ ऐसे होकर केवल अनन्ययोगसे अर्थात् विश्वरूप आत्मदेवको छोड़कर जिसमें अन्य अवलम्बन नहीं है; ऐसे अनन्य समाधियोगसे ही मेरा चिन्तन करते हुए मेरी उपासना करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तुशब्दः शङ्का-निवृत्त्य्-अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -171,5 +182,4 @@ But those who worship Me, renouncing all actions in Me, regarding Me Supreme, me
 तत एवानन्येन न विद्यते मद्-व्यतिरिक्तं बुद्धेर् आलम्बनं यत्र सो ऽनन्यस् तेनैव योगेन समाधिना मां विश्वरूपं सर्वात्मकं परमेश्वरं ध्यायन्त उपासते ।  
 मद्-आकार-वृत्त्या सदा माम् एव ये भजन्तीत्यर्थः ।  
 एवं सगुणोपास्त्या शुद्धात्मनामक्षरोपास्तिस्तत्-फल-प्राप्तिश् च सुलभेति सूचयितुं सगुणोपास्तेः फलमाह—
-</details>
 </details>

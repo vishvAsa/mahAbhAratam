@@ -4,46 +4,51 @@ title = "09 एतान् दृष्टिमवष्टभ्य"
 
 <details><summary>शङ्करः</summary>
 
-॥16.9॥ --,**एतां दृष्टिम् अवष्टभ्य** आश्रित्य **नष्टात्मानः** नष्ट-स्वभावाः विभ्रष्ट-पर-लोक-साधनाः **अल्प-बुद्धयः** विषय-विषया अल्पैव बुद्धिः येषां ते अल्प-बुद्धयः **प्रभवन्ति** उद्भवन्ति **उग्र-कर्माणः** क्रूर-कर्माणः हिंसात्मकाः।  
-**क्षयाय जगतः** प्रभवन्ति इति संबन्धः॥  
-जगतः **अहिताः;** शत्रवः इत्य् अर्थः॥  
-ते च --,
-</details>
+॥16.9॥ --,**एतां दृष्टिम् अवष्टभ्य** आश्रित्य **नष्टात्मानः** नष्ट-स्वभावाः विभ्रष्ट-पर-लोक-साधनाः **अल्प-बुद्धयः** विषय-विषया अल्पैव बुद्धिः येषां ते अल्प-बुद्धयः **प्रभवन्ति** उद्भवन्ति **उग्र-कर्माणः** क्रूर-कर्माणः हिंसात्मकाः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.9॥ --,**एतां दृष्टिम् अवष्टभ्य** आश्रित्य **नष्टात्मानः** नष्टस्वभावाः विभ्रष्टपरलोकसाधनाः **अल्पबुद्धयः** विषयविषया अल्पैव बुद्धिः येषां ते अल्पबुद्धयः **प्रभवन्ति** उद्भवन्ति **उग्रकर्माणः** क्रूरकर्माणः हिंसात्मकाः। **क्षयाय जगतः** प्रभवन्ति इति संबन्धः॥ जगतः **अहिताः;** शत्रवः इत्यर्थः॥ ते च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.9 Avastabhya, holding on to; etam, this; drstim, view; (these people)
-who are nasta-atmanah, of depraved character, who have deviated from the
-disciplines leading to the other world; alpa-budhayah, of poor
-intellect, whose intellect is indeed limited, engrossed with material
-things; ugra-kamanah, given to fearful actions-who are cruel by nature;
-and ahitah, harmful; i.e. inimical to the world; prabhavanti, wax
-strong; ksayaya, for the ruin; jagatah, of the world. This is the
-construction.
+16.9 Avastabhya, holding on to; etam, this; drstim, view; (these people) who are nasta-atmanah, of depraved character, who have deviated from the disciplines leading to the other world; alpa-budhayah, of poor intellect, whose intellect is indeed limited, engrossed with material things; ugra-kamanah, given to fearful actions-who are cruel by nature; and ahitah, harmful; i.e. inimical to the world; prabhavanti, wax strong; ksayaya, for the ruin; jagatah, of the world.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.9॥ इस दृष्टिका अवलम्बन -- आश्रय लेकर जिनका स्वभाव नष्ट हो गया है;
-जो परलोकसाधनसे भ्रष्ट हो गये हैं; जो अल्पबुद्धि हैं -- जिनकी बुद्धि केवल
-भोगोंको ही विषय करनेवाली है; ऐसे वे अल्पबुद्धि; उग्रकर्मा -- क्रूर कर्म
-करनेवाले; हिंसापरायण संसारके शत्रु; संसारका नाश करनेके लिये ही उत्पन्न
-होते हैं।
+॥16.9॥ इस दृष्टिका अवलम्बन -- आश्रय लेकर जिनका स्वभाव नष्ट हो गया है; जो परलोकसाधनसे भ्रष्ट हो गये हैं; जो अल्पबुद्धि हैं -- जिनकी बुद्धि केवल भोगोंको ही विषय करनेवाली है; ऐसे वे अल्पबुद्धि; उग्रकर्मा -- क्रूर कर्म करनेवाले; हिंसापरायण संसारके शत्रु; संसारका नाश करनेके लिये ही उत्पन्न होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.9॥ यथोक्ता दृष्टिर् ब्रह्म-दृष्टिवदिष्टैवेत्याशङ्क्याह --
-**एताम् इति।** प्राग्-उपदिष्टाम् एतां लोकायतिक-दृष्टिमवलम्ब्येति यावत्।
-नष्ट-स्वभावत्वम् एव स्पष्टयति -- **विभ्रष्टेति।** विषय-बुद्धेर् अल्पत्वं
-दृष्ट-मात्रोद्देशेन प्रवृत्तत्वं; जगतः प्राणिजातस्येति यावत्।
+॥16.9॥
+
+</details>
+
+</details>
+
+  
+**क्षयाय जगतः** प्रभवन्ति इति संबन्धः॥   
+जगतः **अहिताः;** शत्रवः इत्य् अर्थः॥   
+ते च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the construction.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यथोक्ता दृष्टिर् ब्रह्म-दृष्टिवदिष्टैवेत्याशङ्क्याह -- **एताम् इति।** प्राग्-उपदिष्टाम् एतां लोकायतिक-दृष्टिमवलम्ब्येति यावत्। नष्ट-स्वभावत्वम् एव स्पष्टयति -- **विभ्रष्टेति।** विषय-बुद्धेर् अल्पत्वं दृष्ट-मात्रोद्देशेन प्रवृत्तत्वं; जगतः प्राणिजातस्येति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -123,5 +128,4 @@ Holding this view, these ruined souls of small intellect, of fierce deeds, rise 
 प्राणि-मात्रस्य जगतो ऽहिताः शत्रवः सन्तः उग्रं क्रूरं हिंसाऽऽत्मकं कर्म  
 येषां त उग्रकर्माणो भूत्वा जगतः क्षयाय प्रभवन्ति प्रादुर्भवन्तीत्यर्थः ।  
 तानेव प्रकारान्तरेण व्यनक्ति—
-</details>
 </details>

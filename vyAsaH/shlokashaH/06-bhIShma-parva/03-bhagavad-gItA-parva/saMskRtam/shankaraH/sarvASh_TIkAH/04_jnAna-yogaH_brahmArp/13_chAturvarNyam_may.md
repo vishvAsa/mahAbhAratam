@@ -5,7 +5,31 @@ title = "13 चातुर्वर्ण्यम् मया"
 <details><summary>शङ्करः</summary>
 
 ॥4.13॥ चत्वार एव वर्णाः **चातुर्वर्ण्यं मया**  
-ईश्वरेण **सृष्टम्** उत्पादितम् ब्राह्मणो ऽस्य मुखमासीत् इत्यादि-श्रुतेः।  
+ईश्वरेण **सृष्टम्** उत्पादितम् ब्राह्मणो ऽस्य मुखमासीत् इत्यादि-श्रुतेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+4.13 Catur-varnyam-meaning the same as catvarah varnah, the four castes; srstam, have been created; maya, by Me who am God, which accords with such Vedic texts as, 'The Brahmanas were His face৷৷.' (Rg. 10.90.12); guna-karma-vibhagasah, through a classification of the gunas and duties. \[A.G. writes: guna-vibhagena karma-vibhagah, classification of the duties, determined by the classification of the gunas.-Tr\] By the gunas are meant sattva, rajas and tamas (see note under 2.45; also see Chapter 14).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥4.13॥ मनुष्यलोकमें ही वर्णाश्रम आदिके कर्मोंका अधिकार है अन्य लोकोंमें नहीं यह नियम किस कारणसे है यह बतानेके लिये ( अगला श्लोक कहते हैं ) अथवा वर्णाश्रम आदि विभागसे युक्त हुए मनुष्य सब प्रकारसे मेरे मार्गके अनुसार बर्तते हैं ऐसा आपने कहा सो नियमपूर्वक वे आपके ही मार्गका अनुसरण क्यों करते हैं दूसरेके मार्गका क्यों नहीं करते इसपर कहते हैं ( ब्राह्मण क्षत्रिय वैश्य और शूद्र इन ) चारों वर्णोंका नाम चातुर्वर्ण्य है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥4.13॥ मनुष्य-लोके चातुर्वर्ण्यं चातुराश्रम्यमित्य् अनेन द्वारेण कर्माधिकार-नियमे कारणं पृच्छति **मानुष एवेति।** आदि-शब्देनावस्था-विशेषा विवक्ष्यन्ते। प्रकारान्तरेण वृत्तानुवाद-पूर्वकं चोद्यम् उत्थापयति **अथवेत्यादिना।**
+
+</details>
+
+</details>
+
+  
 **गुण-कर्म-विभागशः-गुण-विभागशः कर्म-विभागशश् च।  
 गुणाः सत्त्व-रजस्तमांसि।  
 तत्र सात्त्विकस्य सत्त्व-प्रधानस्य ब्राह्मणस्य शमो  
@@ -13,102 +37,53 @@ title = "13 चातुर्वर्ण्यम् मया"
 तच् च इदं चातुर्वर्ण्यं न अन्येषु लोकेषु अतः मानुषे लोके इति विशेषणम्।  
 हन्त तर्हि चातुर्वर्ण्यस्य सर्गादेः कर्मणः कर्तृत्वात् तत्-फलेन युज्यसे  
 अतः न त्वं नित्यम् उक्तः नित्येश्वरश् च इति उच्यते  
-यद्यपि मायासंव्यवहारेण** तस्य **कर्मणः** कर्तारम् अपि **सन्तं** मां **परमार्थतः** विद्धि अकर्तारम्।  
-**अत एव** अव्ययम् **असंसारिणं च मां विद्धि॥  
-येषां तु कर्मणां कर्तारं मां मन्यसे परमार्थतः तेषाम् अकर्ता एवाहम् यतः**
-</details>
+यद्यपि मायासंव्यवहारेण** तस्य **कर्मणः** कर्तारम् अपि **सन्तं** मां **परमार्थतः** विद्धि अकर्तारम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.13॥ चत्वार एव वर्णाः **चातुर्वर्ण्यं मया** ईश्वरेण **सृष्टम्** उत्पादितम् ब्राह्मणोऽस्य मुखमासीत् इत्यादिश्रुतेः। **गुणकर्मविभागशःगुणविभागशः कर्मविभागशश्च। गुणाः सत्त्वरजस्तमांसि। तत्र सात्त्विकस्य सत्त्वप्रधानस्य ब्राह्मणस्य शमो दमस्तपः इत्यादीनि कर्माणि सत्त्वोपसर्जनरजःप्रधानस्य क्षत्रियस्य शौर्यतेजःप्रभृतीनि कर्माणि तमउपसर्जनरजःप्रधानस्य वैश्यस्य कृष्यादीनि कर्माणि रजउपसर्जनतमःप्रधानस्य शूद्रस्य शुश्रूषैव कर्म इत्येवं गुणकर्मविभागशः चातुर्वर्ण्यं मया सृष्टम् इत्यर्थः। तच्च इदं चातुर्वर्ण्यं न अन्येषु लोकेषु अतः मानुषे लोके इति विशेषणम्। हन्त तर्हि चातुर्वर्ण्यस्य सर्गादेः कर्मणः कर्तृत्वात् तत्फलेन युज्यसे अतः न त्वं नित्यमुक्तः नित्येश्वरश्च इति उच्यते यद्यपि मायासंव्यवहारेण** तस्य **कर्मणः** कर्तारमपि **सन्तं** मां **परमार्थतः** विद्धि अकर्तारम्। **अत एव** अव्ययम् **असंसारिणं च मां विद्धि॥ येषां तु कर्मणां कर्तारं मां मन्यसे परमार्थतः तेषाम् अकर्ता एवाहम् यतः**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.13 Catur-varnyam-meaning the same as catvarah varnah, the four castes;
-srstam, have been created; maya, by Me who am God, which accords with
-such Vedic texts as, 'The Brahmanas were His face৷৷.' (Rg. 10.90.12);
-guna-karma-vibhagasah, through a classification of the gunas and duties.
-\[A.G. writes: guna-vibhagena karma-vibhagah, classification of the
-duties, determined by the classification of the gunas.-Tr\] By the gunas
-are meant sattva, rajas and tamas (see note under 2.45; also see Chapter
-14). As to that, the control of the mind and body, austerity, etc. are
-the duties of the Brahmanas, who are sattvika, i.e. have a predominance
-of the ality of sattva (purity, goodness, etc.). Courage, valour, etc.
-are the duties of the Ksatriyas, in whom sattva becomes secondary and
-rajas (passion, attachment, etc.) preponderates. Agriculture etc. are
-the duties of the Vaisya, in whom tamas (indolence, ignorance, etc.) is
-secondary and rajas is predominant. Service is the only duty of the
-Sudra, in whom rajas is secondary and tamas predominates (see chapters
-14, 16,17 and 18). In this way, the four castes have been created by Me
-through a classification of the gunas and duties. This is the idea. And
-these four castes do not prevail in the other worlds. Hence the
-specification, 'in the human world'. 'Well, in that caste, by virtues of
-Your being he agent of the acts of creation of the four castes,etc. You
-become subject tothe conseence of those actions; Therefore you are not
-eternally free and the eternal Lord!' This is being answered: Api, even
-though; I am kartaram, the agent; tasya, of that act, from the empirical
-standpoint of maya; still, from the highest standpoint, viddhi, know;
-mam, Me; to be akartaram, a non-agent; and therefore, also know Me to be
-avyayam, changeless, not subject to the cycle of births and deaths. 'In
-reality, however, I am not the agent of those actions of which you think
-I am the agent.' Because
+As to that, the control of the mind and body, austerity, etc. are the duties of the Brahmanas, who are sattvika, i.e. have a predominance of the ality of sattva (purity, goodness, etc.). Courage, valour, etc. are the duties of the Ksatriyas, in whom sattva becomes secondary and rajas (passion, attachment, etc.) preponderates. Agriculture etc. are the duties of the Vaisya, in whom tamas (indolence, ignorance, etc.) is secondary and rajas is predominant. Service is the only duty of the Sudra, in whom rajas is secondary and tamas predominates (see chapters 14, 16,17 and 18). In this way, the four castes have been created by Me through a classification of the gunas and duties. This is the idea. And these four castes do not prevail in the other worlds. Hence the specification, 'in the human world'. 'Well, in that caste, by virtues of Your being he agent of the acts of creation of the four castes,etc. You become subject tothe conseence of those actions; Therefore you are not eternally free and the eternal Lord!' This is being answered: Api, even though; I am kartaram, the agent; tasya, of that act, from the empirical standpoint of maya; still, from the highest standpoint, viddhi, know; mam, Me; to be akartaram, a non-agent; and therefore, also know Me to be avyayam, changeless, not subject to the cycle of births and deaths. 'In reality, however, I am not the agent of those actions of which you think I am the agent.' Because
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.13॥ मनुष्यलोकमें ही वर्णाश्रम आदिके कर्मोंका अधिकार है अन्य लोकोंमें
-नहीं यह नियम किस कारणसे है यह बतानेके लिये ( अगला श्लोक कहते हैं ) अथवा
-वर्णाश्रम आदि विभागसे युक्त हुए मनुष्य सब प्रकारसे मेरे मार्गके अनुसार
-बर्तते हैं ऐसा आपने कहा सो नियमपूर्वक वे आपके ही मार्गका अनुसरण क्यों
-करते हैं दूसरेके मार्गका क्यों नहीं करते इसपर कहते हैं ( ब्राह्मण
-क्षत्रिय वैश्य और शूद्र इन ) चारों वर्णोंका नाम चातुर्वर्ण्य है। सत्त्व
-रज तम इन तीनों गुणोंके विभागसे तथा कर्मोंके विभागसे यह चारों वर्ण मुझ
-ईश्वरद्वारा रचे हुए उत्पन्न किये हुए हैं। ब्राह्मण इस पुरुषका मुख हुआ
-इत्यादि श्रुतियोंसे यह प्रमाणित है। उनमेंसे सात्त्विक सत्त्वगुणप्रधान
-ब्राह्मणके शम दम तप इत्यादि कर्म हैं। जिसमें सत्त्वगुण गौण है और रजोगुण
-प्रधान है उस क्षत्रियके शूरवीरता तेज प्रभृति कर्म हैं। जिसमें तमोगुण गौण
-और रजोगुण प्रधान है ऐसे वैश्यके कृषि आदि कर्म हैं। तथा जिसमें रजोगुण गौण
-और तमोगुण प्रधान है उस शूद्रका केवल सेवा ही कर्म है। इस प्रकार गुण और
-कर्मोंके विभागसे चारों वर्ण मेरेद्वारा उत्पन्न किये गये हैं यह अभिप्राय
-है। ऐसी यह चार वर्णोंकी अलगअलग व्यवस्था दूसरे लोकोंमें नहीं है इसलिये (
-पूर्वश्लोकमें ) मानुषे लोके यह विशेषण लगाया गया है। यदि चातुर्वर्ण्यकी
-रचना आदि कर्मके आप कर्ता हैं तब तो उसके फलसे भी आपका सम्बन्ध होता ही
-होगा इसलिये आप नित्यमुक्त और नित्यईश्वर भी नहीं हो सकते इसपर कहा जाता है
-यद्यपि मायिक व्यवहारसे मैं उस कर्मका कर्ता हूँ तो भी वास्तवमें मुझे तू
-अकर्ता ही जान तथा इसीलिये मुझे अव्यय और असंसारी ही समझ।
+सत्त्व रज तम इन तीनों गुणोंके विभागसे तथा कर्मोंके विभागसे यह चारों वर्ण मुझ ईश्वरद्वारा रचे हुए उत्पन्न किये हुए हैं। ब्राह्मण इस पुरुषका मुख हुआ इत्यादि श्रुतियोंसे यह प्रमाणित है। उनमेंसे सात्त्विक सत्त्वगुणप्रधान ब्राह्मणके शम दम तप इत्यादि कर्म हैं। जिसमें सत्त्वगुण गौण है और रजोगुण प्रधान है उस क्षत्रियके शूरवीरता तेज प्रभृति कर्म हैं। जिसमें तमोगुण गौण और रजोगुण प्रधान है ऐसे वैश्यके कृषि आदि कर्म हैं। तथा जिसमें रजोगुण गौण और तमोगुण प्रधान है उस शूद्रका केवल सेवा ही कर्म है। इस प्रकार गुण और कर्मोंके विभागसे चारों वर्ण मेरेद्वारा उत्पन्न किये गये हैं यह अभिप्राय है। ऐसी यह चार वर्णोंकी अलगअलग व्यवस्था दूसरे लोकोंमें नहीं है इसलिये ( पूर्वश्लोकमें ) मानुषे लोके यह विशेषण लगाया गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.13॥ मनुष्य-लोके चातुर्वर्ण्यं चातुराश्रम्यमित्य् अनेन द्वारेण
-कर्माधिकार-नियमे कारणं पृच्छति **मानुष एवेति।** आदि-शब्देनावस्था-विशेषा
-विवक्ष्यन्ते।  
-प्रकारान्तरेण वृत्तानुवाद-पूर्वकं चोद्यम् उत्थापयति
-**अथवेत्यादिना।** प्रश्न-द्वयं परिहरति **उच्यत इति।** तर्हि तव
-कर्तृत्व-भोक्तृत्व-संभवाद् अस्मद्-आदि-तुल्यत्वेन  
-अनीश्वरत्वमित्याशङ्क्याह
-**तस्येति।** ईश्वरस्य विषमसृष्टिं विदधानस्य  
-सृष्टि-वैषम्य-निर्वाहकं कथ-यति
-**गुणेति।** गुण-विभागेन कर्म-विभागस् तेन चातुर्वर्ण्यस्य सृष्टिमेवोपदिष्टां
-स्पष्टयति **तत्रेत्यादिना।** प्रश्न-द्वय-प्रतिविधानं प्रकृतमुपसंहरति
-**तच् चेदम् इति।** मनुष्य-लोके परं वर्णाश्रमादि-पूर्वके कर्मण्य् अधिकारस्तत्रैव
-वर्णादेरीश्वरेण सृष्टत्वान्न लोकान्तरेषु तत्र वर्णाद्यभावादीश्वरम् एव
-चातुर्वर्ण्याश्रमादि-विभाग-भागिनो ऽधिकारिणोऽनुवर्तन्ते तेनैव
-वर्णादेस्तद्-व्यापारस्य च सृष्टत्वात्  
-तद् अनुवर्तनस्य युक्तत्वादित्यर्थः।
-तस्येत्यादि द्वितीय-भागापोह्यं चोद्यम् अनुद्रवति **हन्तेति।** यदि
-चातुर्वर्ण्यादि-कर्तृत्वादीश्वरस्य प्राग्-उक्तो नियमो ऽभिमतस् तर्हि
-तद् विषयसृष्ट्यादेस् तन्-निष्ठ-व्यापारस्य च धर्मादेर् निवर्तकत्वात् तत्-फलस्य
-कर्तृ-गामित्वात् कर्तृत्व-भोक्तृत्वयोस्त्वयि प्रसङ्गात् नित्य-मुक्तत्वादि
-ते न स्याद् इत्यर्थः।  
-मायया कर्तृत्वं
-परमार्थतश्चाकर्तृत्वमित्य् अभ्युपगमान् नित्य-मुक्तत्वादि सिध्य्-अतीत्युत्तरम् आह
-**उच्यत इति।** माया-वृत्यादि-संव्यवहारेण चातुर्वर्ण्यादेस्तत्कर्मणश् च
-यद्यपि कर्ताहं तथापि तथाविधं मां परमार्थतोऽकर्तारं विद्धीति योजना।
+प्रश्न-द्वयं परिहरति **उच्यत इति।** तर्हि तव कर्तृत्व-भोक्तृत्व-संभवाद् अस्मद्-आदि-तुल्यत्वेन  
+अनीश्वरत्वमित्याशङ्क्याह **तस्येति।** ईश्वरस्य विषमसृष्टिं विदधानस्य  
+सृष्टि-वैषम्य-निर्वाहकं कथ-यति **गुणेति।** गुण-विभागेन कर्म-विभागस् तेन चातुर्वर्ण्यस्य सृष्टिमेवोपदिष्टां स्पष्टयति **तत्रेत्यादिना।** प्रश्न-द्वय-प्रतिविधानं प्रकृतमुपसंहरति **तच् चेदम् इति।** मनुष्य-लोके परं वर्णाश्रमादि-पूर्वके कर्मण्य् अधिकारस्तत्रैव वर्णादेरीश्वरेण सृष्टत्वान्न लोकान्तरेषु तत्र वर्णाद्यभावादीश्वरम् एव चातुर्वर्ण्याश्रमादि-विभाग-भागिनो ऽधिकारिणोऽनुवर्तन्ते तेनैव वर्णादेस्तद्-व्यापारस्य च सृष्टत्वात्  
+तद् अनुवर्तनस्य युक्तत्वादित्यर्थः। तस्येत्यादि द्वितीय-भागापोह्यं चोद्यम् अनुद्रवति **हन्तेति।** यदि चातुर्वर्ण्यादि-कर्तृत्वादीश्वरस्य प्राग्-उक्तो नियमो ऽभिमतस् तर्हि तद् विषयसृष्ट्यादेस् तन्-निष्ठ-व्यापारस्य च धर्मादेर् निवर्तकत्वात् तत्-फलस्य कर्तृ-गामित्वात् कर्तृत्व-भोक्तृत्वयोस्त्वयि प्रसङ्गात् नित्य-मुक्तत्वादि ते न स्याद् इत्यर्थः। मायया कर्तृत्वं परमार्थतश्चाकर्तृत्वमित्य् अभ्युपगमान् नित्य-मुक्तत्वादि सिध्य्-अतीत्युत्तरम् आह **उच्यत इति।** माया-वृत्यादि-संव्यवहारेण चातुर्वर्ण्यादेस्तत्कर्मणश् च यद्यपि कर्ताहं तथापि तथाविधं मां परमार्थतोऽकर्तारं विद्धीति योजना।
+
+</details>
+
+</details>
+
+  
+**अत एव** अव्ययम् **असंसारिणं च मां विद्धि॥  
+येषां तु कर्मणां कर्तारं मां मन्यसे परमार्थतः तेषाम् अकर्ता एवाहम् यतः**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि चातुर्वर्ण्यकी रचना आदि कर्मके आप कर्ता हैं तब तो उसके फलसे भी आपका सम्बन्ध होता ही होगा इसलिये आप नित्यमुक्त और नित्यईश्वर भी नहीं हो सकते इसपर कहा जाता है यद्यपि मायिक व्यवहारसे मैं उस कर्मका कर्ता हूँ तो भी वास्तवमें मुझे तू अकर्ता ही जान तथा इसीलिये मुझे अव्यय और असंसारी ही समझ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 अकर्तृत्वाद् एवाभोक्तृत्व-सिद्धिर् इत्याह **अतएवेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -288,5 +263,4 @@ The fourfold caste has been created by Me according to the distribution of energ
 अतश्चातुर्वण्यादेर् मिथ्यात्वात् कर्तृत्वादिः  
 न मे ऽस्तीति परमो ऽयं सिद्धान्त इत्य् अर्थः ।  
 एवं-रूपेण वर्तमानं प्रत्यग्-अभिन्न-ब्रह्म-रूपम् अपि मां तूलाविद्या-विलसित-कर्मणां यदि कर्तारं मन्यसे तदा स्व-दृष्टि-दोषेण तवापि कर्तृत्वादि-दोषतो जन्म-मरणादि-संसार-प्रवाहस्याविरलता भवेत् ; यद्य् अविद्या-द्वयातीतत्वेन माम-कर्तारमभोक्तारं मन्यसे तदा त्वम् अपि कर्म-बन्धाद् विमोक्ष्यस इत्युपदिशति-
-</details>
 </details>

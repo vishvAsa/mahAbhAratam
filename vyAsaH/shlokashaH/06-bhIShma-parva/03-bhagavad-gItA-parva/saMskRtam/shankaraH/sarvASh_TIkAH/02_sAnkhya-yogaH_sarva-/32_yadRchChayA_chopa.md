@@ -4,61 +4,36 @@ title = "32 यदृच्छया चोपपन्नम्"
 
 <details><summary>शङ्करः</summary>
 
-॥2.32॥  
+॥2.32॥   
   
 यद् ऋच्छया च अप्रार्थिततया उपपन्नम् आगतं स्वर्ग-द्वारम् अपावृतम् उद्धाटितं  
 ये एतत् ईदृशं युद्धं लभन्ते क्षत्रियाः हे पार्थ किं न सुखिनः ते  
 एवं कर्तव्यता-प्राप्तम् अपि
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.32॥  
-  
-यदृच्छया च अप्रार्थिततया उपपन्नम् आगतं स्वर्गद्वारम् अपावृतम् उद्धाटितं ये एतत् ईदृशं युद्धं लभन्ते क्षत्रियाः हे पार्थ किं न सुखिनः ते  
-एवं कर्तव्यताप्राप्तमपि
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.32 Why, again, does that battle become a duty; This is being answered
-(as follows) \[A specific rule is more authoritative than a general
-rule. Non-violence is a general rule enjoined by the scriptures, but the
-duty of fighting is a specific rule for a Ksatriya.\]: Partha, O son of
-Partha; are not those Ksatiryas sukhinah, happy \[Happy in this world as
-also in the other.\] who labhante, come across; a yuddham, battle;
-idrsam, of this kind; upapannam, which presents itself; yadrcchaya,
-unsought for; and which is an apavrtam, open; svarga-dvaram, gate to
-heaven; \[Rites and duties like sacrifices etc. yield their results
-after the lapse of some time. But the Ksatriyas go to heaven immediatley
-after dying in battle, because, unlike the minds of others, their minds
-remaind fully engaged in their immediate duty.\]
+2.32 Why, again, does that battle become a duty; This is being answered (as follows) \[A specific rule is more authoritative than a general rule. Non-violence is a general rule enjoined by the scriptures, but the duty of fighting is a specific rule for a Ksatriya.\]: Partha, O son of Partha; are not those Ksatiryas sukhinah, happy \[Happy in this world as also in the other.\] who labhante, come across; a yuddham, battle; idrsam, of this kind; upapannam, which presents itself; yadrcchaya, unsought for; and which is an apavrtam, open; svarga-dvaram, gate to heaven; \[Rites and duties like sacrifices etc. yield their results after the lapse of some time. But the Ksatriyas go to heaven immediatley after dying in battle, because, unlike the minds of others, their minds remaind fully engaged in their immediate duty.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.32॥ और भी वह युद्ध किसलिये कर्तव्य है सो कहते हैं  
   
-हे पार्थ अनिच्छासे प्राप्त बिना माँगे मिले हुए ऐसे खुले हुए
-स्वर्गद्वाररूप युद्धको जो क्षत्रिय पाते हैं क्या वे सुखी नहीं हैं।
+हे पार्थ अनिच्छासे प्राप्त बिना माँगे मिले हुए ऐसे खुले हुए स्वर्गद्वाररूप युद्धको जो क्षत्रिय पाते हैं क्या वे सुखी नहीं हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.32॥ युद्धस्य
-गुर्वाद्य्-अनेक-प्राणि-हिंसात्मकस्याहिंसा-शास्त्र-विरोधान् नास्ति कर्तव्यतेति
-शङ्कते **कुतश् चेति।** अग्नीषोमीय-हिंसादिवद्युद्धम् अपि क्षत्रियस्य
-विहितत्वाद् अनुष्ठेयं सामान्य-शास्त्रतो विशेष-शास्त्रस्य बलीयस्त्वादित्याह
-**उच्यत इति।** तथापि युद्धे प्रवृत्तानामैहिकामुष्मिकस्यापि
-सुखा-भावाद् उपरतिर् एव ततो युक्ता प्रतिभातीत्याशङ्क्याह **यद् ऋच्छयेति।**
-चिरेण चिरतरेण कालेन च यागाद्य्-अनुष्ठायिनः स्वर्गादि-भाजो भवन्ति
-युध्यमानास् तु क्षत्रिया बहिर्-मुखताविहीनाः सहसैव स्वर्गादि-सुख-भोक्तारस् तेन
-तव कर्तव्यम् एव युद्धम् इति व्याख्यानेन स्फुटयति **यद् ऋच्छयेत्यादिना।**
-इहामुत्र च भाविसुखवताम् एव क्षत्रियाणां
-स्व-धर्म-भूत–युद्ध-सिद्धेस् ताद् अर्थ्येनोत्थानं शोक-मोहौ हित्वा
-कर्तव्यमित्य् अर्थः।
+॥2.32॥ युद्धस्य गुर्वाद्य्-अनेक-प्राणि-हिंसात्मकस्याहिंसा-शास्त्र-विरोधान् नास्ति कर्तव्यतेति शङ्कते **कुतश् चेति।** अग्नीषोमीय-हिंसादिवद्युद्धम् अपि क्षत्रियस्य विहितत्वाद् अनुष्ठेयं सामान्य-शास्त्रतो विशेष-शास्त्रस्य बलीयस्त्वादित्याह **उच्यत इति।** तथापि युद्धे प्रवृत्तानामैहिकामुष्मिकस्यापि सुखा-भावाद् उपरतिर् एव ततो युक्ता प्रतिभातीत्याशङ्क्याह **यद् ऋच्छयेति।** चिरेण चिरतरेण कालेन च यागाद्य्-अनुष्ठायिनः स्वर्गादि-भाजो भवन्ति युध्यमानास् तु क्षत्रिया बहिर्-मुखताविहीनाः सहसैव स्वर्गादि-सुख-भोक्तारस् तेन तव कर्तव्यम् एव युद्धम् इति व्याख्यानेन स्फुटयति **यद् ऋच्छयेत्यादिना।** इहामुत्र च भाविसुखवताम् एव क्षत्रियाणां स्व-धर्म-भूत–युद्ध-सिद्धेस् ताद् अर्थ्येनोत्थानं शोक-मोहौ हित्वा कर्तव्यमित्य् अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -207,5 +182,4 @@ Happy Kshatriyas, O son of Prithâ, find such a battle as this, come of itself, 
 ये च सुकृतातिशय-शालिनः क्षत्-त्रियास्तेषामेवेदृशः संग्राम उपस्थितो भवति।  
 यथा पथि गच्छतस्तादृशस्याकस्माच् चिन्ता-मणिर् उपस्थितो भवति यथा वा जृम्भया मुखे प्रसृते तत्राकस्माद् अमृत-धारा पतति  
 तथाऽयं युद्ध-प्रसङ्गस्तवोपस्थितः॥३२॥
-</details>
 </details>

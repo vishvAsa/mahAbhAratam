@@ -13,69 +13,43 @@ title = "53 अहङ्कारम् बलम्"
 प्राप्तः तं च **विमुच्य** परित्यज्य; परम-हंस-परिव्राजको भूत्वा;  
 देह-जीवन-मात्रे ऽपि निर्गतममभावः **निर्ममः;**  
 अत एव **शान्तः** उपरतः; यः संहृत-हर्षायासः यतिः ज्ञान-निष्ठः **ब्रह्म-भूयाय**  
-ब्रह्म-भवनाय **कल्पते** समर्थो भवति॥  
-अनेन क्रमेण --,
-</details>
+ब्रह्म-भवनाय **कल्पते** समर्थो भवति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.53॥ --,**अहंकारम्** अहंकरणम् अहंकारः देहादिषु तम्; **बलं** सामर्थ्यं कामरागसंयुक्तम् -- न इतरत् शरीरादिसामर्थ्यं स्वाभाविकत्वेन तत्त्यागस्य अशक्यत्वात् -- दर्पं दर्पो नाम हर्षानन्तरभावी धर्मातिक्रमहेतुः हृष्टो दृप्यति दृप्तो धर्ममतिक्रामति इति स्मरणात् तं च; **कामम्** इच्छां **क्रोधं** द्वेषं **परिग्रहम्** इन्द्रियमनोगतदोषपरित्यागेऽपि शरीरधारणप्रसङ्गेन धर्मानुष्ठाननिमित्तेन वा बाह्यः परिग्रहः; प्राप्तः तं च **विमुच्य** परित्यज्य; परमहंसपरिव्राजको भूत्वा; देहजीवनमात्रेऽपि निर्गतममभावः **निर्ममः;** अत एव **शान्तः** उपरतः; यः संहृतहर्षायासः यतिः ज्ञाननिष्ठः **ब्रह्मभूयाय** ब्रह्मभवनाय **कल्पते** समर्थो भवति॥ अनेन क्रमेण --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.53 (That person) vimucya, having discarded; ahan-karam, egotism,
-thinking of the body, organs, etc. as the ego; balam, force-which is
-associated with desire and attachment; not the other kind of strength
-consisting in the fitness of the body etc., becuase being natural it
-cannot be descarded-; darpam, pride, which follows elation and leads to
-transgresson of righteousness-for the Smrti says, 'An elated person
-becomes proud; a proud man transgresses righteousness' (Ap. Dh. Su.
-1.13.4); kamam, desire; krodham, anger, aversion; parigraham,
-superfluous possessions-even after removing the defects in the organs
-and the mind, there arises the possibility of acceptance of gifts either
-for the maintenance of the body or for righteous duties; discarding them
-as well, i.e. becoming a mendicant of the param-hamsa class; nirmamah,
-free from the idea of possession, becoming devoid of the idea of 'me'
-and 'mine' even with regard to so much as one's body and life; and for
-the very same reason, santah, serene, withdrawn; the monk who is
-effortless and steadfast in Knowledge, kalpate, becomes fit;
-brahma-bhuyaya, for becoming Brahman.
+18.53 (That person) vimucya, having discarded; ahan-karam, egotism, thinking of the body, organs, etc. as the ego; balam, force-which is associated with desire and attachment; not the other kind of strength consisting in the fitness of the body etc., becuase being natural it cannot be descarded-; darpam, pride, which follows elation and leads to transgresson of righteousness-for the Smrti says, 'An elated person becomes proud; a proud man transgresses righteousness' (Ap. Dh. Su. 1.13.4); kamam, desire; krodham, anger, aversion; parigraham, superfluous possessions-even after removing the defects in the organs and the mind, there arises the possibility of acceptance of gifts either for the maintenance of the body or for righteous duties; discarding them as well, i.e. becoming a mendicant of the param-hamsa class; nirmamah, free from the idea of possession, becoming devoid of the idea of 'me' and 'mine' even with regard to so much as one's body and life; and for the very same reason, santah, serene, withdrawn; the monk who is effortless and steadfast in Knowledge, kalpate, becomes fit; brahma-bhuyaya, for becoming Brahman.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.53॥ तथा --, अहंकार; बल और दर्पको छोड़कर शरीरइन्द्रियादिमें अहंभाव
-करनेका नाम अहंकार है। कामना और आसक्तिसे युक्त जो सामर्थ्य है उसका नाम बल
-है यहाँ शरीरादिकी साधारण सामर्थ्यका नाम बल नहीं है; क्योंकि वह स्वाभाविक
-है इसलिये उसका त्याग अशक्य है; हर्षके साथ होनेवाला और धर्मउल्लङ्घनका
-कारण जो गर्व है उसका नाम दर्प है क्योंकि स्मृतिमें कहा है कि हर्षयुक्त
-पुरुष दर्प करता है; दर्प करनेवाला धर्मका उल्लङ्घन किया करता है इत्यादि।
-तथा इच्छाका नाम काम है; द्वेषका नाम क्रोध है; इनका और परिग्रहका भी त्याग
-करके अर्थात् इन्द्रिय और मनमें रहनेवाले दोषोंका त्याग करनेके पश्चात् भी;
-शरीरधारणके प्रसङ्गसे या धर्मानुष्ठानके निमित्तसे जो बाह्य संग्रहकी
-प्राप्ति होती है उसका भी परित्याग करके; तथा परमहंस परिव्राजक ( संन्यासी
-) होकर; एवं देहजीवनमात्रमें भी ममतारहित और इसीलिये जो शान्त --
-उपरतियुक्त है; ऐसा जो सब परिश्रमोंसे रहित ज्ञाननिष्ठ यति है; वह
-ब्रह्मरूप होनेके योग्य होता है।
+॥18.53॥ तथा --, अहंकार; बल और दर्पको छोड़कर शरीरइन्द्रियादिमें अहंभाव करनेका नाम अहंकार है। कामना और आसक्तिसे युक्त जो सामर्थ्य है उसका नाम बल है यहाँ शरीरादिकी साधारण सामर्थ्यका नाम बल नहीं है; क्योंकि वह स्वाभाविक है इसलिये उसका त्याग अशक्य है; हर्षके साथ होनेवाला और धर्मउल्लङ्घनका कारण जो गर्व है उसका नाम दर्प है क्योंकि स्मृतिमें कहा है कि हर्षयुक्त पुरुष दर्प करता है; दर्प करनेवाला धर्मका उल्लङ्घन किया करता है इत्यादि। तथा इच्छाका नाम काम है; द्वेषका नाम क्रोध है; इनका और परिग्रहका भी त्याग करके अर्थात् इन्द्रिय और मनमें रहनेवाले दोषोंका त्याग करनेके पश्चात् भी; शरीरधारणके प्रसङ्गसे या धर्मानुष्ठानके निमित्तसे जो बाह्य संग्रहकी प्राप्ति होती है उसका भी परित्याग करके; तथा परमहंस परिव्राजक ( संन्यासी ) होकर; एवं देहजीवनमात्रमें भी ममतारहित और इसीलिये जो शान्त -- उपरतियुक्त है; ऐसा जो सब परिश्रमोंसे रहित ज्ञाननिष्ठ यति है; वह ब्रह्मरूप होनेके योग्य होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.53॥ ज्ञाननिष्ठस्य यतेर्विशेषणान्तरं समुच्चिनोति -- **किञ्चेति।**
-नित्यं ध्यानयोगपरत्वे समुच्चितं कारणान्तरं विवृणोति -- **अहंकरणमिति।**
-सामर्थ्यमात्रे बलशब्दादुपलभ्यमाने किमिति विशेषवचनमित्याशङ्क्याह --
-**स्वाभाविकत्वेनेति।** उक्तेर्थे मानमाह -- **हृष्ट इति।** वैराग्यशब्देन
-लब्धस्यापि कामत्यागस्य पुनर्वचनं प्रकृष्टत्वख्यापनार्थम्।
-अहंकारादित्यागे परिग्रहप्राप्त्यभावात्तत्त्यागोक्तिरयुक्तेत्याशङ्क्याह
--- **इन्द्रियेति।** परिग्रहाभावे ममत्वविषयाभावान्निर्ममत्वं
-कथमित्याशङ्क्याह -- **देहेति।** अहंकारममकारयोरभावेन
-प्राप्तामन्तःकरणोपरतिमनुवदति -- **अतएवेति।** उक्तमनूद्य जीवन्नेवासौ
-ब्रह्मीभवतीति फलितमाह -- **यः संहृतेति।** ज्ञाननिष्ठपदादूर्ध्वं स शब्दो
-द्रष्टव्यः। ब्रह्मणो भवनमनुसन्धानपरिपाकपर्यन्तं साक्षात्करणं तदर्थमिति
-यावत्।
+॥18.53॥ ज्ञाननिष्ठस्य यतेर्विशेषणान्तरं समुच्चिनोति -- **किञ्चेति।** नित्यं ध्यानयोगपरत्वे समुच्चितं कारणान्तरं विवृणोति -- **अहंकरणमिति।** सामर्थ्यमात्रे बलशब्दादुपलभ्यमाने किमिति विशेषवचनमित्याशङ्क्याह -- **स्वाभाविकत्वेनेति।** उक्तेर्थे मानमाह -- **हृष्ट इति।** वैराग्यशब्देन लब्धस्यापि कामत्यागस्य पुनर्वचनं प्रकृष्टत्वख्यापनार्थम्। अहंकारादित्यागे परिग्रहप्राप्त्यभावात्तत्त्यागोक्तिरयुक्तेत्याशङ्क्याह -- **इन्द्रियेति।** परिग्रहाभावे ममत्वविषयाभावान्निर्ममत्वं कथमित्याशङ्क्याह -- **देहेति।** अहंकारममकारयोरभावेन प्राप्तामन्तःकरणोपरतिमनुवदति -- **अतएवेति।** उक्तमनूद्य जीवन्नेवासौ ब्रह्मीभवतीति फलितमाह -- **यः संहृतेति।**
+
+</details>
+
+</details>
+
+  
+अनेन क्रमेण --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञाननिष्ठपदादूर्ध्वं स शब्दो द्रष्टव्यः। ब्रह्मणो भवनमनुसन्धानपरिपाकपर्यन्तं साक्षात्करणं तदर्थमिति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -293,5 +267,4 @@ Having abandoned egotism, strength, arrogance, desire, enmity, property, free fr
 ब्रह्मात्म-रूपावस्थान-लक्षणं कैवल्यं ब्रह्म-भूयम्, तस्मै ब्रह्म-भूयाय  
 कैवल्याय कल्पते समर्थो भवतीत्यर्थः ।  
 ब्रह्मभवनावस्थानलक्षणफलमाह—
-</details>
 </details>

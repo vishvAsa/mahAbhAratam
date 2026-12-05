@@ -4,63 +4,57 @@ title = "15 यं हि"
 
 <details><summary>शङ्करः</summary>
 
-॥2.15॥  
+॥2.15॥   
   
 **यं हि पुरुषं** समे दुःख-सुखे यस्य तं **समदुःख-सुखं** सुख-दुःख-प्राप्तौ हर्ष-विषाद-रहितं धीरं धीमन्तं **न व्यथयन्ति** न चालयन्ति नित्यात्म-दर्शनाद् एते यथोक्ताः शीतोष्णादयः **स** नित्यात्म-स्वरूप–दर्शन-निष्ठो  
 द्वन्द्व-सहिष्णुः **अमृतत्वाय** अमृत-भावाय मोक्षाय  
-इत्यर्थः **कल्पते** समर्थो भवति॥  
-इतश् च शोकमोहौ अकृत्वा शीतोष्णादि-सहनं युक्तं यस्मात्
-</details>
+इत्यर्थः **कल्पते** समर्थो भवति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.15॥  
-  
-**यं हि पुरुषं** समे दुःखसुखे यस्य तं **समदुःखसुखं** सुखदुःखप्राप्तौ हर्षविषादरहितं धीरं धीमन्तं **न व्यथयन्ति** न चालयन्ति नित्यात्मदर्शनाद् एते यथोक्ताः शीतोष्णादयः **स** नित्यात्मस्वरूपदर्शननिष्ठो द्वन्द्वसहिष्णुः **अमृतत्वाय** अमृतभावाय मोक्षायेत्यर्थः **कल्पते** समर्थो भवति॥  
-इतश्च शोकमोहौ अकृत्वा शीतोष्णादिसहनं युक्तं यस्मात्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.15 What will happen to one who bears cold and heat; Listen: Verily,
-the person৷৷.,'etc. (O Arjuna) hi, verily; yam purusam, the person whom;
-ete, these, cold and heat mentioned above; na, do not; vyathayanti,
-torment, do not perturb; dhiram, the wise man; sama-duhkha-sukham, to
-whom sorrow and happiness are the same, who is free from happiness and
-sorrow when subjected to pleasure and pain, because of his realization
-of the enternal Self; sah, he, who is established in the realization of
-the enternal Self, who forbears the opposites; kalpate, becomes fit;
-amrtattvaya, for Immortality, for the state of Immortality, i.e. for
-Liberation.
+2.15 What will happen to one who bears cold and heat; Listen: Verily, the person৷৷.,'etc. (O Arjuna) hi, verily; yam purusam, the person whom; ete, these, cold and heat mentioned above; na, do not; vyathayanti, torment, do not perturb; dhiram, the wise man; sama-duhkha-sukham, to whom sorrow and happiness are the same, who is free from happiness and sorrow when subjected to pleasure and pain, because of his realization of the enternal Self; sah, he, who is established in the realization of the enternal Self, who forbears the opposites; kalpate, becomes fit; amrtattvaya, for Immortality, for the state of Immortality, i.e. for Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.15॥ शीतउष्णादि सहन करनेवालेको क्या ( लाभ ) होता है सो सुन  
-  
-सुखदुःखको समान समझनेवाले अर्थात् जिसकी दृष्टिमें सुखदुःख समान हैं
-सुखदुःखकी प्राप्तिमें जो हर्षविषादसे रहित रहता है ऐसे जिस धीर बुद्धिमान्
-पुरुषको ये उपर्युक्त शीतोष्णादि व्यथा नहीं पहँचा सकते अर्थात् नित्य
-आत्मदर्शनसे विचलित नहीं कर सकते।  
-वह नित्य आत्मदर्शननिष्ठ और शीतोष्णादि द्वन्द्वोंको सहन करनेवाला पुरुष
-मृत्युसे अतीत हो जानेके लिये यानी मोक्षके लिये समर्थ होता है।
+॥2.15॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.15॥ अधिकारि-विशेषणं तितिक्षुत्वं नोपयुक्तं केवलस्य तस्य
-पुम्-अर्थाहेतुत्वाद् इति शङ्कते **शीतेति।** विवेक-वैराग्यादि-सहितं
-तन्-मोक्ष-हेतु-ज्ञान-द्वारा तद् अर्थम् इति परिहरति **श्रृण्विति।**
-तितिक्षमाणस्य विवक्षितं लाभम् उपलम्भयति **यं हीति।**
-हर्ष-विषादरहितमित्यत्र शमादि-साधन-संपन्नत्वमुच्यते **धीमन्तम् इति।**
-नित्यानित्य-विवेकभागित्वमेतच्चोभयं वैराग्यादेर् उपलक्षणम्।  
-नित्यात्म-दर्शनं
-त्वम् अर्थ-ज्ञानं साधनचतुष्टयवन्तमधिकारिणम् अनूद्य  
-त्वं-पदार्थ-ज्ञानवतस् तस्य
-मोक्षौपयिक-वाक्यार्थ-ज्ञान-योग्यताम् आह **स नित्येति।  
+॥2.15॥ अधिकारि-विशेषणं तितिक्षुत्वं नोपयुक्तं केवलस्य तस्य पुम्-अर्थाहेतुत्वाद् इति शङ्कते **शीतेति।** विवेक-वैराग्यादि-सहितं तन्-मोक्ष-हेतु-ज्ञान-द्वारा तद् अर्थम् इति परिहरति **श्रृण्विति।** तितिक्षमाणस्य विवक्षितं लाभम् उपलम्भयति **यं हीति।** हर्ष-विषादरहितमित्यत्र शमादि-साधन-संपन्नत्वमुच्यते **धीमन्तम् इति।**
+
+</details>
+
+</details>
+
+  
+इतश् च शोकमोहौ अकृत्वा शीतोष्णादि-सहनं युक्तं यस्मात्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+शीतउष्णादि सहन करनेवालेको क्या ( लाभ ) होता है सो सुन  
+  
+सुखदुःखको समान समझनेवाले अर्थात् जिसकी दृष्टिमें सुखदुःख समान हैं सुखदुःखकी प्राप्तिमें जो हर्षविषादसे रहित रहता है ऐसे जिस धीर बुद्धिमान् पुरुषको ये उपर्युक्त शीतोष्णादि व्यथा नहीं पहँचा सकते अर्थात् नित्य आत्मदर्शनसे विचलित नहीं कर सकते। वह नित्य आत्मदर्शननिष्ठ और शीतोष्णादि द्वन्द्वोंको सहन करनेवाला पुरुष मृत्युसे अतीत हो जानेके लिये यानी मोक्षके लिये समर्थ होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नित्यानित्य-विवेकभागित्वमेतच्चोभयं वैराग्यादेर् उपलक्षणम्। नित्यात्म-दर्शनं त्वम् अर्थ-ज्ञानं साधनचतुष्टयवन्तमधिकारिणम् अनूद्य  
+त्वं-पदार्थ-ज्ञानवतस् तस्य मोक्षौपयिक-वाक्यार्थ-ज्ञान-योग्यताम् आह **स नित्येति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -573,5 +567,4 @@ That wise man whom, verily, these afflict not, O chief of men, to whom pleasure 
 
 > कलौ लुब्धा नरा नार्यो ह्यासक्ताः काम्य-कर्मणि।  
 > क्षणं क्रीडन्ति विश्रान्त्यै सायं वेदान्त-चर्चया॥ इति।
-</details>
 </details>

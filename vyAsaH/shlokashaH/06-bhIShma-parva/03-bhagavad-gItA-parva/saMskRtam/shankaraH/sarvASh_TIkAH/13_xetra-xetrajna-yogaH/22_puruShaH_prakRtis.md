@@ -4,126 +4,233 @@ title = "22 पुरुषः प्रकृतिस्थो"
 
 <details><summary>शङ्करः</summary>
 
-॥13.22॥ -- **पुरुषः** भोक्ता **प्रकृतिस्थः** प्रकृतौ अविद्या-लक्षणायां कार्य-करण-रूपेण परिणतायां स्थितः प्रकृतिस्थः; प्रकृतिमात्मत्वेन गतः इत्य् एतत्; **हि** यस्मात्; तस्मात् **भुङ्क्ते** उपलभते इत्य् अर्थः।  
-**प्रकृतिजान्** प्रकृतितः जातान् सुख-दुःख-मोहाकाराभिव्यक्तान् **गुणान्** सुखी; दुःखी; मूढः; पण्डितः अहम् इत्य्-एवम्।  
-सत्याम् अपि अविद्यायां सुख-दुःख-मोहेषु गुणेषु भुज्यमानेषु  
-यः सङ्गः आत्मभावः संसारस्य सः प्रधानं कारणं जन्मनः; सः यथा-कामो भवति तत्क्रतुर्भवति (बृह0 उ₀ 4।4।5) इत्यादि-श्रुतेः।  
-तद् एतत् आह -- **कारणं** हेतुः **गुण-सङ्गः** गुणेषु सङ्गः **  
-अस्य** पुरुषस्य भोक्तुः **सदसद्-योनिजन्मसु;** सत्यश् च असत्यश् च योनयः सदसद्योनयः तासु सदसद्योनिषु जन्मानि  
-सदसद्-योनि-जन्मानि; तेषु सदसद्-योनिजन्मसु विषय-भूतेषु कारणं गुण-सङ्गः।  
-अथवा; सदसद्-योनिजन्मसु अस्य संसारस्य कारणं गुण-सङ्गः  
-इति संसार-पदम् अध्याहार्यम्।  
-सद्योनयः देवादि-योनयः असद्-योनयः पश्वादि-योनयः।  
-सामर्थ्यात् सदसद्योनयः मनुष्ययोनयो ऽपि अविरुद्धाः द्रष्टव्याः॥  
-एतत् उक्तं भवति -- प्रकृति-स्थत्वाख्या अविद्या; गुणेषु च सङ्गः कामः; संसारस्य कारणम् इति।  
-तच् च परिवर्जनाय उच्यते।  
-अस्य च निवृत्ति-कारणं ज्ञान–वैराग्ये  
-ससंन्यासे गीताशास्त्रे प्रसिद्धम्।  
-तच् च ज्ञानं पुरस्तात् उपन्यस्तं क्षेत्र-क्षेत्रज्ञ-विषयम् यज्ज्ञात्वामृतम् अश्नुते इति।  
-उक्तं च अन्यापोहेन अतद्-धर्माध्यारोपेण च॥  
-तस्यैव पुनः साक्षात् निर्देशः क्रियते --,
-</details>
+॥13.22॥ -- **पुरुषः** भोक्ता **प्रकृतिस्थः** प्रकृतौ अविद्या-लक्षणायां कार्य-करण-रूपेण परिणतायां स्थितः प्रकृतिस्थः; प्रकृतिमात्मत्वेन गतः इत्य् एतत्; **हि** यस्मात्; तस्मात् **भुङ्क्ते** उपलभते इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.22॥ -- **पुरुषः** भोक्ता **प्रकृतिस्थः** प्रकृतौ अविद्यालक्षणायां कार्यकरणरूपेण परिणतायां स्थितः प्रकृतिस्थः; प्रकृतिमात्मत्वेन गतः इत्येतत्; **हि** यस्मात्; तस्मात् **भुङ्क्ते** उपलभते इत्यर्थः। **प्रकृतिजान्** प्रकृतितः जातान् सुखदुःखमोहाकाराभिव्यक्तान् **गुणान्** सुखी; दुःखी; मूढः; पण्डितः अहम् इत्येवम्। सत्यामपि अविद्यायां सुखदुःखमोहेषु गुणेषु भुज्यमानेषु यः सङ्गः आत्मभावः संसारस्य सः प्रधानं कारणं जन्मनः; सः यथाकामो भवति तत्क्रतुर्भवति (बृह0 उ₀ 4।4।5) इत्यादिश्रुतेः। तदेतत् आह -- **कारणं** हेतुः **गुणसङ्गः** गुणेषु सङ्गः **अस्य** पुरुषस्य भोक्तुः **सदसद्योनिजन्मसु;** सत्यश्च असत्यश्च योनयः सदसद्योनयः तासु सदसद्योनिषु जन्मानि सदसद्योनिजन्मानि; तेषु सदसद्योनिजन्मसु विषयभूतेषु कारणं गुणसङ्गः। अथवा; सदसद्योनिजन्मसु अस्य संसारस्य कारणं गुणसङ्गः इति संसारपदमध्याहार्यम्। सद्योनयः देवादियोनयः असद्योनयः पश्वादियोनयः। सामर्थ्यात् सदसद्योनयः मनुष्ययोनयोऽपि अविरुद्धाः द्रष्टव्याः॥ एतत् उक्तं भवति -- प्रकृतिस्थत्वाख्या अविद्या; गुणेषु च सङ्गः कामः; संसारस्य कारणमिति। तच्च परिवर्जनाय उच्यते। अस्य च निवृत्तिकारणं ज्ञानवैराग्ये ससंन्यासे गीताशास्त्रे प्रसिद्धम्। तच्च ज्ञानं पुरस्तात् उपन्यस्तं क्षेत्रक्षेत्रज्ञविषयम् यज्ज्ञात्वामृतमश्नुते इति। उक्तं च अन्यापोहेन अतद्धर्माध्यारोपेण च॥ तस्यैव पुनः साक्षात् निर्देशः क्रियते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.22 Hi, since; purusah, the soul, the experiencer; is prakrtisthah,
-seated in Nature, which is characterized as ignorance and gets
-transformed into body and organs, i.e., (since the soul) has become
-identified with Nature; therefore, bhunkte, \[Bhunkte, lit. enjoys, here
-means 'experiences'.-Tr.\] it enjoys, i.e. experiences; gunan, the
-alities-manifest as happiness, sorrow and delusion; prakrtijan, born of
-Nature, thinking thus, 'I am happy, sorrowful, deluded, learned.' Even
-though ignorance continues as a cause, still the main cause of worldly
-existence, of birth, is the contact, the self-identification, with the
-alities-happiness,sorrow, and delusion-when they are experienced, as is
-affirmed by the Upanisadic text, 'What it desires, it resolves' (Br.
-4.4.5) \[See Sankaracarya's Comm. on this.-Tr.\]. That very fact is
-stated here: Gunasangah, contact with the alities; is karanam, the
-cause; asya, of its, the soul's, the experiencer's;
-sad-asad-yoni-janmasu, births in good and evil wombs.
-Self-identification with the alities is the cause of the experience of
-births in good and evil wombs. Or the meaning is, 'Self-identification
-with the alities is the cause or its worldly existence through birth in
-good and evil wombs,' where the words 'of worldly existence' have to be
-supplied. The good wombs are he wombs of gods and others; evil wombs are
-the wombs of gods and others; evil wombs are the wombs of beasts etc.
-From the force of the context it is to be understood that there is no
-contradiction in including even human wombs among 'good and evil wombs'.
-It amounts to saying that ignorance-called 'being seated in Nature'-and
-the contact with. i.e. the desire for, the alities are the causes of
-worldly existence. And this is said so that they can be avoided. And in
-the scripture Gita it is a well-known fact that knowledge and
-dispassion, accompanied with renunciation, are the causes of removing
-this (ignorance and self-identification with the alities). That
-knowledge about the field and the Knower of the field, too, has been
-presented earlier. This has also been said in, '৷৷.by realizing which
-one attains Immortality' (12), etc., through the process of refutation
-of elements alien (to the Self) and superimposition of alities belonging
-to others (that are not the Self). \[Verse 12 deals with the refutation
-of alien elements, and vere 13 with the superimposition of alities
-belonging to others.\] A direct presentation is again being made of that
-(knowledge) itself:
+13.22 Hi, since; purusah, the soul, the experiencer; is prakrtisthah, seated in Nature, which is characterized as ignorance and gets transformed into body and organs, i.e., (since the soul) has become identified with Nature; therefore, bhunkte, \[Bhunkte, lit. enjoys, here means 'experiences'.-Tr.\] it enjoys, i.e. experiences; gunan, the alities-manifest as happiness, sorrow and delusion; prakrtijan, born of Nature, thinking thus, 'I am happy, sorrowful, deluded, learned.' Even though ignorance continues as a cause, still the main cause of worldly existence, of birth, is the contact, the self-identification, with the alities-happiness,sorrow, and delusion-when they are experienced, as is affirmed by the Upanisadic text, 'What it desires, it resolves' (Br. 4.4.5) \[See Sankaracarya's Comm. on this.-Tr.\].
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.22॥ यह जो कहा कि सुखदुःखोंका भोक्तृत्व ही पुरुषका संसारित्व है; सो
-वह उसमें किस कारणसे है यह बतलाते हैं --, क्योंकि पुरुष -- जीवात्मा
-प्रकृतिमें स्थित है अर्थात् कार्य और करणके रूपमें परिणत हुई अविद्यारूपा
-प्रकृतिमें स्थित है -- प्रकृतिको अपना स्वरूप मानता है; इसलिये वह
-प्रकृतिसे उत्पन्न हुए सुखदुःख और मोहरूपसे प्रकट गुणोंको मैं सुखी हूँ;
-दुःखी हूँ; मूढ़ हूँ; पण्डित हूँ इस प्रकार मानता हुआ भोगता है अर्थात्
-उनका उपभोग करता है। यद्यपि जन्मका कारण अविद्या है तो भी भोगे जाते हुए
-सुखदुःख और मोहरूप गुणोंमें जो आसक्त हो जाना है -- तद्रूप हो जाना है; वह
-जन्मरूप संसारका प्रधान कारण है। वह जैसी कामनावाला होता है वैसा ही कर्म
-करता है इस श्रुतिसे भी यही बात सिद्ध होती है। इसी बातको भगवान् कहते हैं
-कि गुणोंका सङ्ग ही अर्थात् गुणोंमें जो आसक्ति है वही इस भोक्ता पुरुषके
-अच्छीबुरी योनियोंमें जन्म लेनेका कारण है। अच्छी और बुरी योनियोंका नाम
-सदसत् योनि है; उनमें जन्मोंका होना सदसद्योनिजन्म है; इन भोग्यरूप
-सदसद्योनिजन्मोंका कारण गुणोंका सङ्ग ही है। अथवा संसारपदका अध्याहार करके
-यह अर्थ कर लेना चाहिये कि अच्छी औरबुरी योनियोंमें जन्म लेकर गुणोंका सङ्ग
-करना ही इस संसारका कारण है। देवादि योनियाँ सत् योनि हैं और पशु आदि
-योनियाँ असत् योनि हैं। प्रकरणकी सामर्थ्यसे मनुष्ययोनियोंको भी सत् असत्
-योनियाँ माननेमें ( किसी प्रकारका ) विरोध नहीं समझना चाहिये। कहनेका
-तात्पर्य यह है कि प्रकृतिमें स्थित होनारूप अविद्या और गुणोंका सङ्ग --
-आसक्ति ये ही दोनों संसारके कारण हैं और वे छोड़नेके लिये ही बतलाये गये
-हैं। गीताशास्त्रमें इनकी निवृत्तिके साधन संन्यासके सहित ज्ञान और वैराग्य
-प्रसिद्ध हैं। वह क्षेत्रक्षेत्रज्ञविषयक ज्ञान पहले बतलाया ही गया है। साथ
-ही ( न सत्तन्नासदुच्यते इत्यादि कथनसे ) अन्यों ( धर्मों ) का निषेध करके
-और ( सर्वतः पाणिपादम् इत्यादि कथनसे ) अनात्म धर्मोंका अध्यारोप करके
-ज्ञेयके स्वरूपका भी यज्ज्ञात्वामृतमश्नुते आदि वचनोंसे प्रतिपादन किया गया
-है।
+॥13.22॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.21॥ श्लोकान्तरं प्रश्नोत्तरत्वेनावतारयति -- **यदिति।** निमित्तं
-वक्तुमादौ संसारित्वमस्याविद्यैक्याध्यासादित्याह -- **पुरुष इति।**
-यस्मात्प्रकृतिमात्मत्वेन गतस्तस्माद्भुङ्क्त इति योजना। गुणविषयं
-भोगमभिनयति -- **सुखीति।** अविद्याया भोगहेतुत्वात्किं
-कारणान्वेषणयेत्याशङ्क्याह -- **सत्यमपीति।** सङ्गस्य जन्मादौ संसारे
-प्रधानहेतुत्वे मानमाह -- **स यथेति।** उक्तेऽर्थे द्वितीयार्धमवतार्य
-व्याचष्टे -- **तदेतदित्यादिना।** साध्याहारं योजनान्तरमाह -- **अथवेति।**
-सदसद्योनीर्विविच्य व्याचष्टे -- **सद्योनय इति।**
-योनिद्वयनिर्देशान्मध्यवर्तिन्यो मनुष्ययोनयोऽपि ध्वनिता इत्याह --
-**सामर्थ्यादिति।** सङ्गस्य संसारकारणत्वे
-नाविद्यायास्तत्कारणत्वमेकस्मादेव हेतोस्तदुपपत्तेरित्याशङ्क्याह --
-**एतदिति।** अविद्योपादानं सङ्गो निमित्तमित्युभयोरपि कारणत्वं
-सिध्यतीत्यर्थः। द्विविधहेतूक्तेर्विवक्षितं फलमाह -- **तच्चेति।**
-सासङ्गस्याज्ञानस्य स्वतोऽनिवृत्तेस्तन्निवर्तकं वाच्यमित्याशङ्क्याह --
-**अस्येति।** वैराग्ये सति संन्यासस्तत्पूर्वकं च ज्ञानं
-सासङ्गाज्ञाननिवर्तकमित्यर्थः। उक्ते ज्ञाने मानमाह -- **गीतेति।**
-अध्यायादौ चोक्तं ज्ञानमुदाहृतमित्याह -- **तच्चेति।** तदेव ज्ञानं
-यज्ज्ञात्वेत्यादिना न सत्तन्नासदित्यन्तेनान्यनिषेधेन
-सर्वतःपाणिपादमित्यादिना चातद्धर्माध्यासेनोक्तमित्याह --
-**यज्ज्ञात्वेति।**
+॥13.21॥ श्लोकान्तरं प्रश्नोत्तरत्वेनावतारयति -- **यदिति।**
+
+</details>
+
+</details>
+
+  
+**प्रकृतिजान्** प्रकृतितः जातान् सुख-दुःख-मोहाकाराभिव्यक्तान् **गुणान्** सुखी; दुःखी; मूढः; पण्डितः अहम् इत्य्-एवम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That very fact is stated here: Gunasangah, contact with the alities; is karanam, the cause; asya, of its, the soul's, the experiencer's; sad-asad-yoni-janmasu, births in good and evil wombs.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह जो कहा कि सुखदुःखोंका भोक्तृत्व ही पुरुषका संसारित्व है; सो वह उसमें किस कारणसे है यह बतलाते हैं --, क्योंकि पुरुष -- जीवात्मा प्रकृतिमें स्थित है अर्थात् कार्य और करणके रूपमें परिणत हुई अविद्यारूपा प्रकृतिमें स्थित है -- प्रकृतिको अपना स्वरूप मानता है; इसलिये वह प्रकृतिसे उत्पन्न हुए सुखदुःख और मोहरूपसे प्रकट गुणोंको मैं सुखी हूँ; दुःखी हूँ; मूढ़ हूँ; पण्डित हूँ इस प्रकार मानता हुआ भोगता है अर्थात् उनका उपभोग करता है। यद्यपि जन्मका कारण अविद्या है तो भी भोगे जाते हुए सुखदुःख और मोहरूप गुणोंमें जो आसक्त हो जाना है -- तद्रूप हो जाना है; वह जन्मरूप संसारका प्रधान कारण है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+निमित्तं वक्तुमादौ संसारित्वमस्याविद्यैक्याध्यासादित्याह -- **पुरुष इति।** यस्मात्प्रकृतिमात्मत्वेन गतस्तस्माद्भुङ्क्त इति योजना।
+
+</details>
+
+</details>
+
+  
+सत्याम् अपि अविद्यायां सुख-दुःख-मोहेषु गुणेषु भुज्यमानेषु  
+यः सङ्गः आत्मभावः संसारस्य सः प्रधानं कारणं जन्मनः; सः यथा-कामो भवति तत्क्रतुर्भवति (बृह0 उ₀ 4।4।5) इत्यादि-श्रुतेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Self-identification with the alities is the cause of the experience of births in good and evil wombs.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह जैसी कामनावाला होता है वैसा ही कर्म करता है इस श्रुतिसे भी यही बात सिद्ध होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+गुणविषयं भोगमभिनयति -- **सुखीति।** अविद्याया भोगहेतुत्वात्किं कारणान्वेषणयेत्याशङ्क्याह -- **सत्यमपीति।**
+
+</details>
+
+</details>
+
+  
+तद् एतत् आह -- **कारणं** हेतुः **गुण-सङ्गः** गुणेषु सङ्गः **  
+अस्य** पुरुषस्य भोक्तुः **सदसद्-योनिजन्मसु;** सत्यश् च असत्यश् च योनयः सदसद्योनयः तासु सदसद्योनिषु जन्मानि  
+सदसद्-योनि-जन्मानि; तेषु सदसद्-योनिजन्मसु विषय-भूतेषु कारणं गुण-सङ्गः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or the meaning is, 'Self-identification with the alities is the cause or its worldly existence through birth in good and evil wombs,' where the words 'of worldly existence' have to be supplied.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसी बातको भगवान् कहते हैं कि गुणोंका सङ्ग ही अर्थात् गुणोंमें जो आसक्ति है वही इस भोक्ता पुरुषके अच्छीबुरी योनियोंमें जन्म लेनेका कारण है। अच्छी और बुरी योनियोंका नाम सदसत् योनि है; उनमें जन्मोंका होना सदसद्योनिजन्म है; इन भोग्यरूप सदसद्योनिजन्मोंका कारण गुणोंका सङ्ग ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सङ्गस्य जन्मादौ संसारे प्रधानहेतुत्वे मानमाह -- **स यथेति।** उक्तेऽर्थे द्वितीयार्धमवतार्य व्याचष्टे -- **तदेतदित्यादिना।**
+
+</details>
+
+</details>
+
+  
+अथवा; सदसद्-योनिजन्मसु अस्य संसारस्य कारणं गुण-सङ्गः  
+इति संसार-पदम् अध्याहार्यम्।   
+सद्योनयः देवादि-योनयः असद्-योनयः पश्वादि-योनयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The good wombs are he wombs of gods and others; evil wombs are the wombs of gods and others; evil wombs are the wombs of beasts etc. From the force of the context it is to be understood that there is no contradiction in including even human wombs among 'good and evil wombs'. It amounts to saying that ignorance-called 'being seated in Nature'-and the contact with. i.e. the desire for, the alities are the causes of worldly existence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा संसारपदका अध्याहार करके यह अर्थ कर लेना चाहिये कि अच्छी औरबुरी योनियोंमें जन्म लेकर गुणोंका सङ्ग करना ही इस संसारका कारण है। देवादि योनियाँ सत् योनि हैं और पशु आदि योनियाँ असत् योनि हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+साध्याहारं योजनान्तरमाह -- **अथवेति।** सदसद्योनीर्विविच्य व्याचष्टे -- **सद्योनय इति।** योनिद्वयनिर्देशान्मध्यवर्तिन्यो मनुष्ययोनयोऽपि ध्वनिता इत्याह -- **सामर्थ्यादिति।**
+
+</details>
+
+</details>
+
+  
+सामर्थ्यात् सदसद्योनयः मनुष्ययोनयो ऽपि अविरुद्धाः द्रष्टव्याः॥   
+एतत् उक्तं भवति -- प्रकृति-स्थत्वाख्या अविद्या; गुणेषु च सङ्गः कामः; संसारस्य कारणम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And this is said so that they can be avoided.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रकरणकी सामर्थ्यसे मनुष्ययोनियोंको भी सत् असत् योनियाँ माननेमें ( किसी प्रकारका ) विरोध नहीं समझना चाहिये। कहनेका तात्पर्य यह है कि प्रकृतिमें स्थित होनारूप अविद्या और गुणोंका सङ्ग -- आसक्ति ये ही दोनों संसारके कारण हैं और वे छोड़नेके लिये ही बतलाये गये हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सङ्गस्य संसारकारणत्वे नाविद्यायास्तत्कारणत्वमेकस्मादेव हेतोस्तदुपपत्तेरित्याशङ्क्याह -- **एतदिति।** अविद्योपादानं सङ्गो निमित्तमित्युभयोरपि कारणत्वं सिध्यतीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+तच् च परिवर्जनाय उच्यते।   
+अस्य च निवृत्ति-कारणं ज्ञान–वैराग्ये  
+ससंन्यासे गीताशास्त्रे प्रसिद्धम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And in the scripture Gita it is a well-known fact that knowledge and dispassion, accompanied with renunciation, are the causes of removing this (ignorance and self-identification with the alities).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+गीताशास्त्रमें इनकी निवृत्तिके साधन संन्यासके सहित ज्ञान और वैराग्य प्रसिद्ध हैं। वह क्षेत्रक्षेत्रज्ञविषयक ज्ञान पहले बतलाया ही गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्विविधहेतूक्तेर्विवक्षितं फलमाह -- **तच्चेति।** सासङ्गस्याज्ञानस्य स्वतोऽनिवृत्तेस्तन्निवर्तकं वाच्यमित्याशङ्क्याह -- **अस्येति।**
+
+</details>
+
+</details>
+
+  
+तच् च ज्ञानं पुरस्तात् उपन्यस्तं क्षेत्र-क्षेत्रज्ञ-विषयम् यज्ज्ञात्वामृतम् अश्नुते इति।   
+उक्तं च अन्यापोहेन अतद्-धर्माध्यारोपेण च॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That knowledge about the field and the Knower of the field, too, has been presented earlier.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वैराग्ये सति संन्यासस्तत्पूर्वकं च ज्ञानं सासङ्गाज्ञाननिवर्तकमित्यर्थः। उक्ते ज्ञाने मानमाह -- **गीतेति।**
+
+</details>
+
+</details>
+
+  
+तस्यैव पुनः साक्षात् निर्देशः क्रियते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This has also been said in, '৷৷.by realizing which one attains Immortality' (12), etc., through the process of refutation of elements alien (to the Self) and superimposition of alities belonging to others (that are not the Self). \[Verse 12 deals with the refutation of alien elements, and vere 13 with the superimposition of alities belonging to others.\] A direct presentation is again being made of that (knowledge) itself:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+साथ ही ( न सत्तन्नासदुच्यते इत्यादि कथनसे ) अन्यों ( धर्मों ) का निषेध करके और ( सर्वतः पाणिपादम् इत्यादि कथनसे ) अनात्म धर्मोंका अध्यारोप करके ज्ञेयके स्वरूपका भी यज्ज्ञात्वामृतमश्नुते आदि वचनोंसे प्रतिपादन किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अध्यायादौ चोक्तं ज्ञानमुदाहृतमित्याह -- **तच्चेति।** तदेव ज्ञानं यज्ज्ञात्वेत्यादिना न सत्तन्नासदित्यन्तेनान्यनिषेधेन सर्वतःपाणिपादमित्यादिना चातद्धर्माध्यासेनोक्तमित्याह -- **यज्ज्ञात्वेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -478,5 +585,4 @@ Spectator and Permitter, Supporter, Enjoyer, the Great Lord, and also spoken of 
 ‘यज् ज्ञात्वा मोक्ष्यसे ऽशुभात्’ इत्य्-आदिना  
 क्षेत्रज्ञयाथाऽऽत्म्य-वेदनं ज्ञानं तद्ध्येयं क्षेत्रज्ञ-शब्द-वाच्यं ज्ञेयम् इति चोक्तम् ।  
 तादृश-क्षेत्रज्ञस्य स्वयाथाऽऽत्म्याज्ञान-लक्षण–प्रकृति तत्-कार्य-सङ्गात्, संसारित्वं पुनः स्वयाथाऽऽत्म्य्-अज्ञानक-बलित–प्रकृति तत्-कार्य तत्-सङ्गतः स्व-स्वरूपत्वं प्रतिपादयति—
-</details>
 </details>

@@ -6,53 +6,43 @@ title = "20 त्रैविद्या माम्"
 
 ॥9.20॥ --,**त्रैविद्याः** ऋग्यजुः-साम-विदः **मां** वस्वादि-देव-रूपिणं **सोमपाः** सोमं पिबन्तीति सोमपाः;  
 तेनैव सोम-पानेन **पूत-पापाः** शुद्ध-किल्बिषाः; **यज्ञैः** अग्निष्टोमादिभिः **इष्ट्वा**  
-पूजयित्वा **स्वर्गतिं** स्वर्ग-गमनं स्वरेव गतिः स्वर्गतिः ताम्; **प्रार्थयन्ते।** **ते** च **पुण्यं** पुण्य-फलम् **आसाद्य**  
-संप्राप्य **सुरेन्द्र-लोकं** शत-क्रतोः स्थानम् **अश्नन्ति** भुञ्जते **दिव्यान् दिवि** भवान् अप्राकृतान् **देव-भोगान्** देवानां भोगान्॥
-</details>
+पूजयित्वा **स्वर्गतिं** स्वर्ग-गमनं स्वरेव गतिः स्वर्गतिः ताम्; **प्रार्थयन्ते।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.20॥ --,**त्रैविद्याः** ऋग्यजुःसामविदः **मां** वस्वादिदेवरूपिणं **सोमपाः** सोमं पिबन्तीति सोमपाः; तेनैव सोमपानेन **पूतपापाः** शुद्धकिल्बिषाः; **यज्ञैः** अग्निष्टोमादिभिः **इष्ट्वा** पूजयित्वा **स्वर्गतिं** स्वर्गगमनं स्वरेव गतिः स्वर्गतिः ताम्; **प्रार्थयन्ते।** **ते** च **पुण्यं** पुण्यफलम् **आसाद्य** संप्राप्य **सुरेन्द्रलोकं** शतक्रतोः स्थानम् **अश्नन्ति** भुञ्जते **दिव्यान् दिवि** भवान् अप्राकृतान् **देवभोगान्** देवानां भोगान्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.20 Those, again, who are ignorant and desirous of pleasures,
-trai-vidyah, who are versed in the three Vedas, who know the Rk, Yajus
-and Sama Vedas; somapah, who are drinkers of Soma; and who, as a result
-of that very drinking of Soma, are puta-papah, purified of sin;
-prarthayante, pray for; the svargatim, heavenly goal, the attainment of
-heaven-heaven itself being the goal \[Ast. adds this portion-svareva
-gatih, heaven itself being the goal.-Tr.\]-; istva, by worshipping; mam,
-Me, existing in the forms of gods such as the Vasus and others; yajnaih,
-through sacrifices such as the Agnistoma etc. And asadya, having
-reached; surendra-lokam, the place (world) of the kind of gods, of
-Indra; (which is) punyam, the result of righteousness; te, they;
-asnanti, enjoy; divi, in heaven; the devyan, divine, heavenly,
-supernatural;; deva-bhogan, pleasures of gods.
+9.20 Those, again, who are ignorant and desirous of pleasures, trai-vidyah, who are versed in the three Vedas, who know the Rk, Yajus and Sama Vedas; somapah, who are drinkers of Soma; and who, as a result of that very drinking of Soma, are puta-papah, purified of sin; prarthayante, pray for; the svargatim, heavenly goal, the attainment of heaven-heaven itself being the goal \[Ast. adds this portion-svareva gatih, heaven itself being the goal.-Tr.\]-; istva, by worshipping; mam, Me, existing in the forms of gods such as the Vasus and others; yajnaih, through sacrifices such as the Agnistoma etc. And asadya, having reached; surendra-lokam, the place (world) of the kind of gods, of Indra; (which is) punyam, the result of righteousness; te, they; asnanti, enjoy; divi, in heaven; the devyan, divine, heavenly, supernatural;; deva-bhogan, pleasures of gods.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.20॥ परंतु जो विषयवासनायुक्त अज्ञानी --, ऋक्; यजु और साम -- इन तीनों
-वेदोंको जाननेवाले; सोमरसका पान करनेवाले और पापरहित हुए अर्थात् सोमरसका
-पान करनेसे जिनके पाप नष्ट हो गये हैं ऐसे सकाम पुरुष वसु आदि देवोंके
-रूपमें स्थित मुझ परमात्माका अग्निष्टोमादि यज्ञोंद्वारा पूजन करके
-स्वर्गप्राप्तिकी इच्छा करते हैं। वे अपने पुण्यके फलस्वरूप इन्द्रके
-स्थानको पाकर स्वर्गमें देवताओंके दिव्य भोगोंको भोगते हैं अर्थात्
-देवताओंके जो स्वर्गमें होनेवाले अप्राकृत भोग हैं उनको भोगते हैं।
+॥9.20॥ परंतु जो विषयवासनायुक्त अज्ञानी --, ऋक्; यजु और साम -- इन तीनों वेदोंको जाननेवाले; सोमरसका पान करनेवाले और पापरहित हुए अर्थात् सोमरसका पान करनेसे जिनके पाप नष्ट हो गये हैं ऐसे सकाम पुरुष वसु आदि देवोंके रूपमें स्थित मुझ परमात्माका अग्निष्टोमादि यज्ञोंद्वारा पूजन करके स्वर्गप्राप्तिकी इच्छा करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.20॥ भगवद्-भक्तानाम् अपि निष्कामाना(णा)मेव मुक्तिर् इति दर्शयितुं सकामानां
-पुंसां संसारम् अवतारयति -- **ये पुनर् इति।** तिस्रो विद्या अधीयते विदन्तीति
-वा; त्रैविद्या वेद-विदस् तद् आह -- **ऋग् इति।** वस्वादीत्यादि-शब्देन
-सवन-द्वयेशानाद् इत्यारुद्राश् च गृह्यन्ते।  
-शुद्ध-किल्बिषाः निरस्त-पापा इति
-यावत्।
+॥9.20॥ भगवद्-भक्तानाम् अपि निष्कामाना(णा)मेव मुक्तिर् इति दर्शयितुं सकामानां पुंसां संसारम् अवतारयति -- **ये पुनर् इति।** तिस्रो विद्या अधीयते विदन्तीति वा; त्रैविद्या वेद-विदस् तद् आह -- **ऋग् इति।** वस्वादीत्यादि-शब्देन सवन-द्वयेशानाद् इत्यारुद्राश् च गृह्यन्ते। शुद्ध-किल्बिषाः निरस्त-पापा इति यावत्।
+
+</details>
+
+</details>
+
+**ते** च **पुण्यं** पुण्य-फलम् **आसाद्य**  
+संप्राप्य **सुरेन्द्र-लोकं** शत-क्रतोः स्थानम् **अश्नन्ति** भुञ्जते **दिव्यान् दिवि** भवान् अप्राकृतान् **देव-भोगान्** देवानां भोगान्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे अपने पुण्यके फलस्वरूप इन्द्रके स्थानको पाकर स्वर्गमें देवताओंके दिव्य भोगोंको भोगते हैं अर्थात् देवताओंके जो स्वर्गमें होनेवाले अप्राकृत भोग हैं उनको भोगते हैं।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -169,5 +159,4 @@ Men of the three Vedas, the soma-drinkers, purified from sin, worshipping Me by 
 तेनैव पूत-पापा विगत-कल्मषाः सन्तः स्वर्गतिं स्वर्ग-लोक-गमनं प्रति ये प्रार्थयन्ते ते कामिनः पुण्य-फलं सुरेन्द्र-लोकमासाद्य  
 दिवि स्वर्गे दिव्यानानुत्तमान् देव-भोगान् अश्नन्ति भुञ्जते ।  
 स्वर्ग-प्राप्तिर् अपि भगवत्-प्राप्ति-तुल्येति तत्राह--
-</details>
 </details>

@@ -7,43 +7,57 @@ title = "22 वेदानां सामवेदोऽस्मि"
 ॥10.22॥ --,**वेदानां** मध्ये **साम-वेदः अस्मि।  
 देवानां** रुद्राद् इत्यादीनां **वासवः** इन्द्रः **अस्मि।  
 इन्द्रियाणाम्** एकादशानां चक्षुरादीनां **मनश् च** **अस्मि**  
-संकल्प-विकल्पात्मकं मनश्चास्मि।  
-**भूतानाम् अस्मि चेतना** कार्य-करण-संघाते  
-नित्याभिव्यक्ता बुद्धि-वृत्तिः चेतना॥
-</details>
+संकल्प-विकल्पात्मकं मनश्चास्मि।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.22॥ --,**वेदानां** मध्ये **सामवेदः अस्मि। देवानां** रुद्रादित्यादीनां **वासवः** इन्द्रः **अस्मि। इन्द्रियाणाम्** एकादशानां चक्षुरादीनां **मनश्च** **अस्मि** संकल्पविकल्पात्मकं मनश्चास्मि। **भूतानाम् अस्मि चेतना** कार्यकरणसंघाते नित्याभिव्यक्ता बुद्धिवृत्तिः चेतना॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.22 Vedanam, among the Vedas; I am the Sama-veda. Devanam, among the
-gods-such as Rudras, Adityas and others; I am vasavah, Indra.
-Indriyanam, among the eleven organs, viz eye etc.; I am the manah, mind.
-I am the mind which is of the nature of reflection and doubt. And I am
-the cetana, intelligence \[It is the medium for the manifestation of
-Consciousness.\], the function of the intellect ever manifest in the
-aggregate of body and organs; bhtanam, in creatures.
+10.22 Vedanam, among the Vedas; I am the Sama-veda. Devanam, among the gods-such as Rudras, Adityas and others; I am vasavah, Indra. Indriyanam, among the eleven organs, viz eye etc.; I am the manah, mind.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.22॥ मैं वेदोमें सामवेद हूँ; रुद्र; आदित्य आदि देवोंमें इन्द्र हूँ
-और चक्षु आदि एकादश इन्द्रियोंमें संकल्पविकल्पात्मक मन हूँ। सब
-प्राणियोंमें ( मैं ) चेतना हूँ। कार्यकरणके समुदायरूप शरीरमें सदा
-प्रकाशित रहनेवाली जो बुद्धिवृत्ति है; उसका नाम चेतना है।
+॥10.22॥ मैं वेदोमें सामवेद हूँ; रुद्र; आदित्य आदि देवोंमें इन्द्र हूँ और चक्षु आदि एकादश इन्द्रियोंमें संकल्पविकल्पात्मक मन हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.22॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति।
+
+</details>
+
+</details>
+
+  
+**भूतानाम् अस्मि चेतना** कार्य-करण-संघाते  
+नित्याभिव्यक्ता बुद्धि-वृत्तिः चेतना॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+I am the mind which is of the nature of reflection and doubt. And I am the cetana, intelligence \[It is the medium for the manifestation of Consciousness.\], the function of the intellect ever manifest in the aggregate of body and organs; bhtanam, in creatures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सब प्राणियोंमें ( मैं ) चेतना हूँ। कार्यकरणके समुदायरूप शरीरमें सदा प्रकाशित रहनेवाली जो बुद्धिवृत्ति है; उसका नाम चेतना है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 ध्यानान्तरमुदाहरति -- **वेदानाम् इति।** संघाते  
-जीवाधिष्ठिते यावत्-पञ्चत्वं
-सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
+जीवाधिष्ठिते यावत्-पञ्चत्वं सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -131,5 +145,4 @@ Of the Vedas I am the Sâma-Veda, I am Vâsava of the Gods, and of the senses I 
 मनआदि-सर्वेन्द्रियाणां चेतयति प्रकाशयतीति चेतना बुद्धिर् अहम् अस्मि ।  
 भूतानां चेतनेत्यादिषु संबन्धषष्ठी ।  
 शंकर-वित्तेशपावकमेर् अवो मद्-विभूतित्वेनोपास्या इत्याह—
-</details>
 </details>

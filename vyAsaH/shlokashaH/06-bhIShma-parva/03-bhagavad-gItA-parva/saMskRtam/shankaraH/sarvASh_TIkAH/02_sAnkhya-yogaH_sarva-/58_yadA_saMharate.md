@@ -4,70 +4,64 @@ title = "58 यदा संहरते"
 
 <details><summary>शङ्करः</summary>
 
-॥2.58॥  
+॥2.58॥   
   
 **यदा संहरते** सम्यग् उपसंहरते **च अयं** ज्ञान-निष्ठायां प्रवृत्तो यतिः **कूर्मः अङ्गानि** इव यथा कूर्मः भयात् स्वान्यङ्गानि उपसंहरति **  
-सर्वशः** सर्वतः एवं ज्ञान-निष्ठः **इन्द्रियाणि इन्द्रियार्थेभ्यः** सर्व-विषयेभ्यः उपसंहरते।  
-**तस्य प्रज्ञा प्रतिष्ठिता** इत्य्-उक्तार्थं वाक्यम्॥  
-तत्र विषयाननाहरतः आतुर् अस्यापि इन्द्रियाणि कूर्माङ्गानीव संह्रियन्ते  
-न तु तद् विषयो रागः स कथं संह्रियते इति उच्यते
-</details>
+सर्वशः** सर्वतः एवं ज्ञान-निष्ठः **इन्द्रियाणि इन्द्रियार्थेभ्यः** सर्व-विषयेभ्यः उपसंहरते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.58॥  
-  
-**यदा संहरते** सम्यगुपसंहरते **च अयं** ज्ञाननिष्ठायां प्रवृत्तो यतिः **कूर्मः अङ्गानि** इव यथा कूर्मः भयात् स्वान्यङ्गानि उपसंहरति **सर्वशः** सर्वतः एवं ज्ञाननिष्ठः **इन्द्रियाणि इन्द्रियार्थेभ्यः** सर्वविषयेभ्यः उपसंहरते। **तस्य प्रज्ञा प्रतिष्ठिता** इत्युक्तार्थं वाक्यम्॥  
-तत्र विषयाननाहरतः आतुरस्यापि इन्द्रियाणि कूर्माङ्गानीव संह्रियन्ते न तु तद्विषयो रागः स कथं संह्रियते इति उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.58 And besides, yada, when; ayam, this one, the sannyasin practising
-steadfastness in Knowledge; samharate, fully withdraws; \['Fully'
-suggests absolute firmness in withdrawal, and 'withdraws' suggests full
-control over the organs\] indriyani, the senses; indriya-arthhyah, from
-all the objects of the senses; iva, as; kurmah, a tortoise; sarvasah,
-wholly (withdraws); angani, its limbs, from all sides out of fear; when
-the man engaged in steadfastness to Knowledge withdraws thus, then
-tasya, his; prajna, wisdom; pratisthita, remains established (the
-meaning of this portion has already been explained). As to that, \[That
-is , so far as the phenomenal world is concerned.\] the organs of a sick
-person, too, cease to be active when the refrains from sense-objects;
-they get fully withdrawn like the limbs of a tortoise. but not so the
-hankering for those objects. How that (hankering) gets completely
-withdrawn is being stated:
+2.58 And besides, yada, when; ayam, this one, the sannyasin practising steadfastness in Knowledge; samharate, fully withdraws; \['Fully' suggests absolute firmness in withdrawal, and 'withdraws' suggests full control over the organs\] indriyani, the senses; indriya-arthhyah, from all the objects of the senses; iva, as; kurmah, a tortoise; sarvasah, wholly (withdraws); angani, its limbs, from all sides out of fear; when the man engaged in steadfastness to Knowledge withdraws thus, then tasya, his; prajna, wisdom; pratisthita, remains established (the meaning of this portion has already been explained). As to that, \[That is , so far as the phenomenal world is concerned.\] the organs of a sick person, too, cease to be active when the refrains from sense-objects; they get fully withdrawn like the limbs of a tortoise. but not so the hankering for those objects.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.58॥ तथा  
   
-जब यह ज्ञाननिष्ठामें स्थित हुआ संन्यासी कछुएके अङ्गोंकी भाँति अर्थात्
-जैसे कछुआ भयके कारण सब ओरसे अपने अङ्गोंको संकुचित कर लेता है उसी तरह
-सम्पूर्ण विषयोंसे सब ओरसे इन्द्रियोंको खींच लेता है भलीभाँति रोक लेता है
-तब उसकी बुद्धि प्रतिष्ठित होती है। इस वाक्यका अर्थ पहले कहा हुआ है।
+जब यह ज्ञाननिष्ठामें स्थित हुआ संन्यासी कछुएके अङ्गोंकी भाँति अर्थात् जैसे कछुआ भयके कारण सब ओरसे अपने अङ्गोंको संकुचित कर लेता है उसी तरह सम्पूर्ण विषयोंसे सब ओरसे इन्द्रियोंको खींच लेता है भलीभाँति रोक लेता है तब उसकी बुद्धि प्रतिष्ठित होती है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.58॥ जिज्ञासोर् एव कर्तव्यान्तरं सूचयति **किञ्चेति।** इन्द्रियाणां
-विषयेभ्यो वैमुख्यस्य प्रज्ञास्थैर्ये कारणत्वाद् आदौ जिज्ञासुना
-तद् अनुष्ठेयमित्याह **यद् एति।** मुमुक्षुणा मोक्षहेतुं प्रज्ञां
-प्रार्थयमानेन सर्वेभ्यो विषयेभ्यः सर्वाणीन्द्रियाणि विमुखानि
-कर्तव्यानीति श्लोक-व्याख्यानेन कथयति **यद् एत्यादिना।** उपसंहारः
-स्व-वशत्वापादनं तस्य च सम्यक्त्वमतिदृढत्वम्।  
-अयम् इति
-प्रकृत-स्थित-प्रज्ञ-ग्रहणं व्यावर्तयति **ज्ञान-निष्ठायाम् इति।**
-इन्द्रियोपसंहारस्य प्रलय-रूपत्वं व्यावर्त्य  
-संकोचात्मकत्वं दृष्टान्तेन
-दर्शयति **कूर्म इति।** दृष्टान्तं व्याकरोति **यथेति।**
-दार्ष्टान्तिके योजयन्ज्ञान-निष्ठापदं तत्र प्रवर्तयति **एवम् इति।**
-इन्द्रियाणां विषयेभ्यो वैमुख्य-करणं प्रज्ञास्थैर्य-हेतुर् इत्युक्तमुपसंहरति
-**तस्येति।  
+॥2.58॥ जिज्ञासोर् एव कर्तव्यान्तरं सूचयति **किञ्चेति।** इन्द्रियाणां विषयेभ्यो वैमुख्यस्य प्रज्ञास्थैर्ये कारणत्वाद् आदौ जिज्ञासुना तद् अनुष्ठेयमित्याह **यद् एति।** मुमुक्षुणा मोक्षहेतुं प्रज्ञां प्रार्थयमानेन सर्वेभ्यो विषयेभ्यः सर्वाणीन्द्रियाणि विमुखानि कर्तव्यानीति श्लोक-व्याख्यानेन कथयति **यद् एत्यादिना।**
+
+</details>
+
+</details>
+
+  
+**तस्य प्रज्ञा प्रतिष्ठिता** इत्य्-उक्तार्थं वाक्यम्॥   
+तत्र विषयाननाहरतः आतुर् अस्यापि इन्द्रियाणि कूर्माङ्गानीव संह्रियन्ते  
+न तु तद् विषयो रागः स कथं संह्रियते इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How that (hankering) gets completely withdrawn is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस वाक्यका अर्थ पहले कहा हुआ है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उपसंहारः स्व-वशत्वापादनं तस्य च सम्यक्त्वमतिदृढत्वम्। अयम् इति प्रकृत-स्थित-प्रज्ञ-ग्रहणं व्यावर्तयति **ज्ञान-निष्ठायाम् इति।** इन्द्रियोपसंहारस्य प्रलय-रूपत्वं व्यावर्त्य  
+संकोचात्मकत्वं दृष्टान्तेन दर्शयति **कूर्म इति।** दृष्टान्तं व्याकरोति **यथेति।** दार्ष्टान्तिके योजयन्ज्ञान-निष्ठापदं तत्र प्रवर्तयति **एवम् इति।** इन्द्रियाणां विषयेभ्यो वैमुख्य-करणं प्रज्ञास्थैर्य-हेतुर् इत्युक्तमुपसंहरति **तस्येति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -129,5 +123,4 @@ When he completely withdraws the senses from sense-objects, as the tortoise (wit
 यथा कूर्म आनन्दितः स्वयम् एव स्वावयवान् प्रसारयतीच्छा-मात्रेण च पुनः स्वयम् एव संकोचयति  
 तथा यस्योक्ति-मात्रेण तद् अधीनानीन्द्रियाणि  
 तद् उक्तं साधयन्ति तस्य प्रज्ञा स्थितेत्यवगन्तव्यम्॥५८॥
-</details>
 </details>

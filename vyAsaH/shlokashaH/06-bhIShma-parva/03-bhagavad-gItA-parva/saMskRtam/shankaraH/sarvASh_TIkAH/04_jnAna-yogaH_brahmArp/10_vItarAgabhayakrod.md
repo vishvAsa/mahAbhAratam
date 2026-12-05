@@ -6,60 +6,62 @@ title = "10 वीतरागभयक्रोधा मन्मया"
 
 ॥4.10॥ **वीतराग-भय-क्रोधाः** रागश् च भयं च क्रोधश् च वीताः विगताः येभ्यः ते वीत-राग-भय-क्रोधाः **  
 मन्मयाः** ब्रह्म-विदः ईश्वरा-भेद-दर्शिनः **माम् एव** च परमेश्वरम् **उपाश्रिताः**  
-केवल-ज्ञान-निष्ठा इत्य् अर्थः।  
-**बहवः** अनेके **ज्ञान-तपसा** ज्ञानम् एव च परमात्म-विषयं तपः  
-तेन ज्ञान-तपसा **पूताः** परां शुद्धिं गताः सन्तः **मद्-भावम्** ईश्वर-भावं मोक्षम् **आगताः** समनुप्राप्ताः।  
-इतर-तपो-निरपेक्ष-ज्ञान-निष्ठा इत्य् अस्य **लिङ्गम्** ज्ञान-तपसा इति विशेषणम्॥  
-तव तर्हि राग-द्वेषौ स्तः येन केभ्यश् चिद् एव आत्मभावं प्रयच्छसि न सर्वेभ्यः इत्युच्यते
-</details>
+केवल-ज्ञान-निष्ठा इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.10॥ **वीतरागभयक्रोधाः** रागश्च भयं च क्रोधश्च वीताः विगताः येभ्यः ते वीतरागभयक्रोधाः **मन्मयाः** ब्रह्मविदः ईश्वराभेददर्शिनः **मामेव** च परमेश्वरम् **उपाश्रिताः** केवलज्ञाननिष्ठा इत्यर्थः। **बहवः** अनेके **ज्ञानतपसा** ज्ञानमेव च परमात्मविषयं तपः तेन ज्ञानतपसा **पूताः** परां शुद्धिं गताः सन्तः **मद्भावम्** ईश्वरभावं मोक्षम् **आगताः** समनुप्राप्ताः। इतरतपोनिरपेक्षज्ञाननिष्ठा इत्यस्य **लिङ्गम्** ज्ञानतपसा इति विशेषणम्॥ तव तर्हि रागद्वेषौ स्तः येन केभ्यश्चिदेव आत्मभावं प्रयच्छसि न सर्वेभ्यः इत्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.10 Bahavah, many; vita-raga-bhaya-krodhah, who were devoid of
-attachment, fear and anger; manmayah, who were absorbed in Me, who were
-knowers of Brahman, who were seers of (their) identity with God; mam
-upasrithah, who had taken refuge only in Me, the supreme God, i.e. who
-were steadfast in Knowledge alone; and were putah, purified, who had
-become supremely sanctified; jnana-tapasa, by the austerity of
-Knowledge-Knowledge itself, about the supreme Reality, being the
-austerity; becoming sanctified by that austerity of Knowledge-; agatah,
-have attained; madbhavam, My state, Goodhood, Liberation. The particular
-mention of 'the austerity of Knowledge' is to indicate that
-steadfastness in Knowledge does not depend on any other austerity. 'In
-that case, You have love and aversion, because of which You grant the
-state of identity with Yourself only to a few but not to others;' The
-answer is:
+4.10 Bahavah, many; vita-raga-bhaya-krodhah, who were devoid of attachment, fear and anger; manmayah, who were absorbed in Me, who were knowers of Brahman, who were seers of (their) identity with God; mam upasrithah, who had taken refuge only in Me, the supreme God, i.e. who were steadfast in Knowledge alone; and were putah, purified, who had become supremely sanctified; jnana-tapasa, by the austerity of Knowledge-Knowledge itself, about the supreme Reality, being the austerity; becoming sanctified by that austerity of Knowledge-; agatah, have attained; madbhavam, My state, Goodhood, Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.10॥ यह मोक्षमार्ग अभी आरम्भ हुआ है ऐसी बात नहीं किंतु पहले भी जिनके
-राग भय और क्रोध चले गये हैं ऐसे रागादि दोषोंसे रहित ईश्वरमें तन्मय हुए
-ईश्वरसे अपना अभेद समझनेवाले ब्रह्मवेत्ता और मुझ परमेश्वरके ही आश्रित
-केवल ज्ञाननिष्ठामें स्थित ऐसे बहुतसे महापुरुष परमात्मविषयक ज्ञानरूप तपसे
-परमशुद्धिको प्राप्त होकर मुझ ईश्वरके भावको मोक्षको प्राप्त हो गये हैं।
-ज्ञानतपसा यह विशेषण इस बातका द्योतक है कि ज्ञाननिष्ठा अन्य तपोंकी
-अपेक्षा नहीं रखती।
+॥4.10॥ यह मोक्षमार्ग अभी आरम्भ हुआ है ऐसी बात नहीं किंतु पहले भी जिनके राग भय और क्रोध चले गये हैं ऐसे रागादि दोषोंसे रहित ईश्वरमें तन्मय हुए ईश्वरसे अपना अभेद समझनेवाले ब्रह्मवेत्ता और मुझ परमेश्वरके ही आश्रित केवल ज्ञाननिष्ठामें स्थित ऐसे बहुतसे महापुरुष परमात्मविषयक ज्ञानरूप तपसे परमशुद्धिको प्राप्त होकर मुझ ईश्वरके भावको मोक्षको प्राप्त हो गये हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.10॥ संप्रति प्रस्तुत-मोक्ष-मार्गस्य नूतनत्वेन  
-अव्यवस्थितत्वम् आशङ्क्य
-परिहरति **नैष इति।** मन्मयत्वस्य मद्-भावगमनेनापौनरुक्त्यं दर्शयति
-**ब्रह्म-विद इति।** आत्मनो भिन्नत्वेन भिन्नाभिन्नत्वेन वा ब्रह्मणो वेदनं
-व्यावर्तयति **ईश्वरेति।** अभेद-दर्शनेन समुच्चित्य कर्मानुष्ठानं
-प्रत्याचष्टे **मामेवेति।** तद् उपाश्रयत्वम् एव विशदयति **केवलेति।**
-मामुपाश्रिता इति केवल-ज्ञान-निष्ठत्वम् उक्त्वा  
-ज्ञान-तपसा पूता इति किमर्थं
-पुनरुच्यते तत्राह **इतरेति।**
+॥4.10॥
+
+</details>
+
+</details>
+
+  
+**बहवः** अनेके **ज्ञान-तपसा** ज्ञानम् एव च परमात्म-विषयं तपः  
+तेन ज्ञान-तपसा **पूताः** परां शुद्धिं गताः सन्तः **मद्-भावम्** ईश्वर-भावं मोक्षम् **आगताः** समनुप्राप्ताः।
+
+  
+इतर-तपो-निरपेक्ष-ज्ञान-निष्ठा इत्य् अस्य **लिङ्गम्** ज्ञान-तपसा इति विशेषणम्॥   
+तव तर्हि राग-द्वेषौ स्तः येन केभ्यश् चिद् एव आत्मभावं प्रयच्छसि न सर्वेभ्यः इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The particular mention of 'the austerity of Knowledge' is to indicate that steadfastness in Knowledge does not depend on any other austerity. 'In that case, You have love and aversion, because of which You grant the state of identity with Yourself only to a few but not to others;' The answer is:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ज्ञानतपसा यह विशेषण इस बातका द्योतक है कि ज्ञाननिष्ठा अन्य तपोंकी अपेक्षा नहीं रखती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संप्रति प्रस्तुत-मोक्ष-मार्गस्य नूतनत्वेन  
+अव्यवस्थितत्वम् आशङ्क्य परिहरति **नैष इति।** मन्मयत्वस्य मद्-भावगमनेनापौनरुक्त्यं दर्शयति **ब्रह्म-विद इति।** आत्मनो भिन्नत्वेन भिन्नाभिन्नत्वेन वा ब्रह्मणो वेदनं व्यावर्तयति **ईश्वरेति।** अभेद-दर्शनेन समुच्चित्य कर्मानुष्ठानं प्रत्याचष्टे **मामेवेति।** तद् उपाश्रयत्वम् एव विशदयति **केवलेति।** मामुपाश्रिता इति केवल-ज्ञान-निष्ठत्वम् उक्त्वा  
+ज्ञान-तपसा पूता इति किमर्थं पुनरुच्यते तत्राह **इतरेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -210,5 +212,4 @@ Free from passion, fear and anger, absorbed in Me, taking refuge in Me, purified
 केषांचिन्निष्ठाद्वय-बहिःष्ठानां यदि तन् न दास्यसि तदा तव  
 विषम-दृष्टित्वेन सर्वत्र राग-द्वेषादिमत्त्वेन च सर्व-समत्व-लक्षणेश्वरता  
 कथं सिद्धुं पारयतीति प्राप्ते, तत्रोच्यते—
-</details>
 </details>

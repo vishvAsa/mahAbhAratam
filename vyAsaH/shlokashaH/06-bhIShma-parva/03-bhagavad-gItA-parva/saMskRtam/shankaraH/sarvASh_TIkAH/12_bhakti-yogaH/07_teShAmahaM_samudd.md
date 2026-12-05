@@ -6,48 +6,49 @@ title = "07 तेषामहं समुद्धर्ता"
 
 ॥12.7॥ --,**तेषां** मद्-उपासनैक-पराणाम् **अहम्** ईश्वरः **समुद्धर्ता।** कुतः  
 इति आह -- **मृत्यु-संसार-सागरात्** मृत्यु-युक्तः संसारः मृत्यु-संसारः;  
-स एव सागर इव सागरः; दुस्तरत्वात्; तस्मात् मृत्यु-संसार-सागरात् अहं तेषां समुद्धर्ता **भवामि न चिरात्।** किं तर्हि क्षिप्रम् एव हे **पार्थ;  
-मयि आवेशित-चेतसां** मयि विश्वरूपे आवेशितं समाहितं चेतः येषां ते मय्यावेशित-चेतसः तेषाम्॥
-</details>
+स एव सागर इव सागरः; दुस्तरत्वात्; तस्मात् मृत्यु-संसार-सागरात् अहं तेषां समुद्धर्ता **भवामि न चिरात्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.7॥ --,**तेषां** मदुपासनैकपराणाम् **अहम्** ईश्वरः **समुद्धर्ता।** कुतः इति आह -- **मृत्युसंसारसागरात्** मृत्युयुक्तः संसारः मृत्युसंसारः; स एव सागर इव सागरः; दुस्तरत्वात्; तस्मात् मृत्युसंसारसागरात् अहं तेषां समुद्धर्ता **भवामि न चिरात्।** किं तर्हि क्षिप्रमेव हे **पार्थ; मयि आवेशितचेतसां** मयि विश्वरूपे आवेशितं समाहितं चेतः येषां ते मय्यावेशितचेतसः तेषाम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.7 O son of Prtha, tesam, for them who are solely devoted to
-meditating on Me; avesita-cetasam mayi, who have their minds absorbed
-in, fixed on, merged in, Me who am the Cosmic Person; aham, I, God;
-bhavami, become; na cirat, without delay;-what then; soon indeed-the
-samuddharta, Deliverer-. Wherefrom; In answer the Lord says,
-mrtyu-samsara-sagarat, from the sea of the world which is fraught with
-death. Samsara (world) fraught with mrtyu (death) is mrtyu-samsara. That
-itself is like a sea, being difficult to cross. I become their deliverer
-from that sea of transmigration which is fraught with death. Since this
-is so, therefore,
+12.7 O son of Prtha, tesam, for them who are solely devoted to meditating on Me; avesita-cetasam mayi, who have their minds absorbed in, fixed on, merged in, Me who am the Cosmic Person; aham, I, God; bhavami, become; na cirat, without delay;-what then; soon indeed-the samuddharta, Deliverer-. Wherefrom; In answer the Lord says, mrtyu-samsara-sagarat, from the sea of the world which is fraught with death. Samsara (world) fraught with mrtyu (death) is mrtyu-samsara.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.7॥ उनका क्या होता है --, हे पार्थ मुझ विश्वरूप परमेश्वरमें ही जिनका
-चित्त समाहित है ऐसे केवल एक मुझ परमेश्वरकी उपासनामें ही लगे हुए उन
-भक्तोंका मैं ईश्वर उद्धार करनेवाला होता हूँ। किससे ( उनका उद्धार करते
-हैं ) सो कहते हैं कि मृत्युयुक्त संसारसमुद्रसे। मृत्युयुक्त संसारका नाम
-मृत्युसंसार है; वही पार उतरनेमें कठिन होनेके कारण सागरकी भाँति सागर है;
-उससे मैं उनका विलम्बसे नहीं; किंतु शीघ्र ही उद्धार कर देता हूँ।
+॥12.7॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.7॥ तेषां भगवद्-ध्यायिनां किं फलतीति शङ्कामनुभाष्य फलम् आह --
-**तेषामित्यादिना।** समुद्धर्ता सम्यग्-ऊर्ध्वं नेता
-ज्ञानावष्टम्भ-दानेनेत्य् अर्थः।  
-मृत्युर् अज्ञानं मरणाद्य्-अनर्थ-हेतुत्वात् तेन
-कार्यतया युक्तः संसारः।
+॥12.7॥ तेषां भगवद्-ध्यायिनां किं फलतीति शङ्कामनुभाष्य फलम् आह -- **तेषामित्यादिना।** समुद्धर्ता सम्यग्-ऊर्ध्वं नेता ज्ञानावष्टम्भ-दानेनेत्य् अर्थः। मृत्युर् अज्ञानं मरणाद्य्-अनर्थ-हेतुत्वात् तेन कार्यतया युक्तः संसारः।
+
+</details>
+
+</details>
+
+किं तर्हि क्षिप्रम् एव हे **पार्थ;  
+मयि आवेशित-चेतसां** मयि विश्वरूपे आवेशितं समाहितं चेतः येषां ते मय्यावेशित-चेतसः तेषाम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That itself is like a sea, being difficult to cross. I become their deliverer from that sea of transmigration which is fraught with death. Since this is so, therefore,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उनका क्या होता है --, हे पार्थ मुझ विश्वरूप परमेश्वरमें ही जिनका चित्त समाहित है ऐसे केवल एक मुझ परमेश्वरकी उपासनामें ही लगे हुए उन भक्तोंका मैं ईश्वर उद्धार करनेवाला होता हूँ। किससे ( उनका उद्धार करते हैं ) सो कहते हैं कि मृत्युयुक्त संसारसमुद्रसे। मृत्युयुक्त संसारका नाम मृत्युसंसार है; वही पार उतरनेमें कठिन होनेके कारण सागरकी भाँति सागर है; उससे मैं उनका विलम्बसे नहीं; किंतु शीघ्र ही उद्धार कर देता हूँ।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -204,5 +205,4 @@ is so, therefore,
 मरणाद्यनर्थ-निदानत्वात् , तत्-कार्यं संसारः  
 स एव समुद्रः, तस्मान् मृत्यु-संसार-सागरात् मज्-ज्ञान-प्लवदानेनोद्धर्ता भवामि ॥ ६, ७ ॥  
 यतो मद्-उपासना विशिष्ट-फला अतः तन्-निष्ठायां प्रयतितव्यमित्याह—
-</details>
 </details>

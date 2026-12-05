@@ -4,89 +4,142 @@ title = "24 अग्निर्ज्योतिरहः शुक्लः"
 
 <details><summary>शङ्करः</summary>
 
-॥8.24॥ -- **अग्निः** कालाभिमानिनी देवता।  
-तथा **ज्योति**रपि देवतैव कालाभिमानिनी।  
-अथवा अग्नि-ज्योतिषी यथा श्रुते एव देवते।  
-भूयसा तु निर्देशो यत्र काले (गीता 8।23) तं कालम् (गीता 8।23) इति आम्रवणवत्।  
-तथा अहः देवता अहरभिमानिनी अहः **शुक्लः**  
-शुक्ल-पक्ष-देवता **षण्मासा उत्तरायणम्** तत्रापि देवतैव मार्ग-भूता इति स्थितः अन्यत्र अयं न्यायः।  
-**तत्र** तस्मिन् मार्गे **प्रयाताः** मृताः **गच्छन्ति ब्रह्म  
-ब्रह्म-विदो** ब्रह्मोपासकाः ब्रह्मोपासन-परा **जनाः।** क्रमेण इति वाक्य-शेषः।  
-न हि सद्यो मुक्ति-भाजां सम्यग्-दर्शन-निष्ठानां गतिः  
-आगतिर् वा क्वचित् अस्ति न तस्य प्राणा उत्क्रामन्ति इति श्रुतेः।  
-ब्रह्म-संलीन-प्राणा एव ते ब्रह्ममया ब्रह्म-भूता एव ते।
-</details>
+॥8.24॥ -- **अग्निः** कालाभिमानिनी देवता।   
+तथा **ज्योति**रपि देवतैव कालाभिमानिनी।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.24॥ -- **अग्निः** कालाभिमानिनी देवता। तथा **ज्योति**रपि देवतैव कालाभिमानिनी। अथवा अग्निज्योतिषी यथा श्रुते एव देवते। भूयसा तु निर्देशो यत्र काले (गीता 8।23) तं कालम् (गीता 8।23) इति आम्रवणवत्। तथा अहः देवता अहरभिमानिनी अहः **शुक्लः** शुक्लपक्षदेवता **षण्मासा उत्तरायणम्** तत्रापि देवतैव मार्गभूता इति स्थितः अन्यत्र अयं न्यायः। **तत्र** तस्मिन् मार्गे **प्रयाताः** मृताः **गच्छन्ति ब्रह्म ब्रह्मविदो** ब्रह्मोपासकाः ब्रह्मोपासनपरा **जनाः।** क्रमेण इति वाक्यशेषः। न हि सद्योमुक्तिभाजां सम्यग्दर्शननिष्ठानां गतिः आगतिर्वा क्वचित् अस्ति न तस्य प्राणा उत्क्रामन्ति इति श्रुतेः। ब्रह्मसंलीनप्राणा एव ते ब्रह्ममया ब्रह्मभूता एव ते।
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.24 Agnih, fire-is a deity presiding over a period of time; similarly,
-jyotih, light-also is a deity presiding over a period of time. Or fire
-and light are the well-known Vedic deities. As the expression 'mango
-grove' is used with regard to a place where mango trees are more
-numerous, similarly, the expressions 'at which time' and 'that time' (in
-the earlier verse) are used in view of the predominance (of the deities
-presiding over time). \[If the first two (fire and light) are taken as
-Vedic deities, then the remaining three are the only deities of time.
-Still, the latter being numerically greater, all the five deities are
-referred to as deities of time. The deities of both the Paths-of gods
-and manes, or of the Northern and the Southern Paths as they are
-called-who are gods of time, are referred to here as 'time' by such
-words as day, fortnight, six months, etc.\] So also, ahah, daytime,
-means the deity of daytime. Suklah, the bright fortnight, implies the
-deity presiding over the bright fortnight. Sanmasah uttarayanam, the six
-months of the Northern solstice-here, too, is understood the deity
-presiding over the Path. This is the principle (of interpretation
-followed elsewhere (in the Upanisads also). Tatra, following this Path;
-janah, persons; who are brahma-vidah, knowers of Brahman, those engaged
-in meditation on (the alified) Brahman; gacchanti, attain; brahma,
-Brahman; prayatah, when they die. It is understood that they attain
-Brahman through stages. Indeed, according to the Upanisadic text, 'His
-vital forces do not depart' (Br. 4.4.46), there is neither going nor
-coming back for those established in full realization, who are fit for
-immediate Liberation. Having their organs merged in Brahman, they are
-suffused with Brahman, they are verily identified with Brahman.
+8.24 Agnih, fire-is a deity presiding over a period of time; similarly, jyotih, light-also is a deity presiding over a period of time.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.24॥ यहाँ अग्नि कालाभिमानी देवताका वाचक है तथा ज्योति भी कालाभिमानी
-देवताका ही वाचक है अथवा अग्नि और ज्योति नामवाले दोनों प्रसिद्ध वैदिक
-देवता ही हैं। जिस वनमें आमके पेड़ अधिक होते हैं उसको जैसे आमका वन कहते
-हैं उसी प्रकार यहाँ कालाभिमानी देवताओंका वर्णन अधिक होनेसे यत्र काले तं
-कालम् इत्यादि कालवाचक शब्दोंका प्रयोग किया गया है। ( अभिप्राय यह कि जिस
-मार्गमें अग्निदेवता ज्योतिदेवता ) दिनका देवता शुक्लपक्षका देवता और
-उत्तरायणके छः महीनोंका देवता है उस मार्गमें ( अर्थात् उपर्युक्त
-देवताओंके अधिकारमें ) मरकर गये हुए ब्रह्मवेत्ता यानी ब्रह्मकी उपासनामें
-तत्पर हुए पुरुष क्रमसे ब्रह्मको प्राप्त होते हैं। यहाँ उत्तरायण मार्ग भी
-देवताका ही वाचक हैं क्योंकि अन्यत्र ( ब्रह्मसूत्रमें ) भी यही न्याय माना
-गया है। जो पूर्ण ज्ञाननिष्ठ सद्योमुक्तिके पात्र होते हैं उनका आनाजाना
-कहीं नहीं होता श्रुति भी कहती है उसके प्राण निकलकर कहीं नहीं जाते। वे तो
-ब्रह्मसंलीनप्राण अर्थात् ब्रह्ममय -- ब्रह्मरूप ही हैं।
+॥8.24॥ यहाँ अग्नि कालाभिमानी देवताका वाचक है तथा ज्योति भी कालाभिमानी देवताका ही वाचक है अथवा अग्नि और ज्योति नामवाले दोनों प्रसिद्ध वैदिक देवता ही हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.24॥ यथोपक्रमं व्याख्याय यथाश्रुतं व्याख्याति -- **अथवेति।** कथं
-तर्हि देवतानामतिनेत्रीणां ग्रहणे कालप्राधान्येन निर्देशः श्लिष्यते
-तत्राह -- **भूयसां त्विति।** मार्गद्वयेऽपि कालाद्यभिमानिन्यो देवताः
-कालशब्देनोच्यन्ते। कालाभिमानिनीनां भूयस्त्वात्कालशब्देन सर्वासां
-देवतानामुपलक्षणत्वं विवक्षित्वा कालकथनमित्यर्थः। यथाम्राणां
-भूयस्त्वाद्विद्यमानेष्वपि द्रुमान्तरेषु आम्रैरेव वनं निर्दिश्यते
-तद्वदित्युदाहरणमाह -- **आम्रेति।** ननु मार्गचिह्नानां भोगभूमीनां वा
-तत्तच्छब्दैरुपादानसंभवे किमिति
-देवताग्रहणमित्याशङ्क्यातिवाहिकास्तल्लिङ्गादिति न्यायेनोत्तरमाह -- **इति
-स्थित इति।** तेषामग्न्यादीनां समीपमिति सामीप्ये तत्रेति सप्तमी। ब्रह्म
-कार्योपाधिकं परं वा ब्रह्म परंपरया मुक्त्यालम्बनम्। अतएव
-क्रमेणेत्युक्तम्। निर्गुणमप्रपञ्चं ब्रह्मास्मीति विद्यावतो व्यवच्छिनत्ति
--- **ब्रह्मोपासनेति।** ननु ब्रह्मशब्दस्य मुख्यार्थत्वार्थं
-परब्रह्मविदामेवेयं गतिरुच्यते न बादर्यधिकरणविरोधादित्याह -- **नहीति।**
+॥8.24॥ यथोपक्रमं व्याख्याय यथाश्रुतं व्याख्याति -- **अथवेति।**
+
+</details>
+
+</details>
+
+  
+अथवा अग्नि-ज्योतिषी यथा श्रुते एव देवते।   
+भूयसा तु निर्देशो यत्र काले (गीता 8।23) तं कालम् (गीता 8।23) इति आम्रवणवत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or fire and light are the well-known Vedic deities.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिस वनमें आमके पेड़ अधिक होते हैं उसको जैसे आमका वन कहते हैं उसी प्रकार यहाँ कालाभिमानी देवताओंका वर्णन अधिक होनेसे यत्र काले तं कालम् इत्यादि कालवाचक शब्दोंका प्रयोग किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं तर्हि देवतानामतिनेत्रीणां ग्रहणे कालप्राधान्येन निर्देशः श्लिष्यते तत्राह -- **भूयसां त्विति।** मार्गद्वयेऽपि कालाद्यभिमानिन्यो देवताः कालशब्देनोच्यन्ते।
+
+</details>
+
+</details>
+
+  
+तथा अहः देवता अहरभिमानिनी अहः **शुक्लः**  
+शुक्ल-पक्ष-देवता **षण्मासा उत्तरायणम्** तत्रापि देवतैव मार्ग-भूता इति स्थितः अन्यत्र अयं न्यायः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As the expression 'mango grove' is used with regard to a place where mango trees are more numerous, similarly, the expressions 'at which time' and 'that time' (in the earlier verse) are used in view of the predominance (of the deities presiding over time). \[If the first two (fire and light) are taken as Vedic deities, then the remaining three are the only deities of time. Still, the latter being numerically greater, all the five deities are referred to as deities of time. The deities of both the Paths-of gods and manes, or of the Northern and the Southern Paths as they are called-who are gods of time, are referred to here as 'time' by such words as day, fortnight, six months, etc.\] So also, ahah, daytime, means the deity of daytime. Suklah, the bright fortnight, implies the deity presiding over the bright fortnight.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( अभिप्राय यह कि जिस मार्गमें अग्निदेवता ज्योतिदेवता ) दिनका देवता शुक्लपक्षका देवता और उत्तरायणके छः महीनोंका देवता है उस मार्गमें ( अर्थात् उपर्युक्त देवताओंके अधिकारमें ) मरकर गये हुए ब्रह्मवेत्ता यानी ब्रह्मकी उपासनामें तत्पर हुए पुरुष क्रमसे ब्रह्मको प्राप्त होते हैं। यहाँ उत्तरायण मार्ग भी देवताका ही वाचक हैं क्योंकि अन्यत्र ( ब्रह्मसूत्रमें ) भी यही न्याय माना गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कालाभिमानिनीनां भूयस्त्वात्कालशब्देन सर्वासां देवतानामुपलक्षणत्वं विवक्षित्वा कालकथनमित्यर्थः। यथाम्राणां भूयस्त्वाद्विद्यमानेष्वपि द्रुमान्तरेषु आम्रैरेव वनं निर्दिश्यते तद्वदित्युदाहरणमाह -- **आम्रेति।** ननु मार्गचिह्नानां भोगभूमीनां वा तत्तच्छब्दैरुपादानसंभवे किमिति देवताग्रहणमित्याशङ्क्यातिवाहिकास्तल्लिङ्गादिति न्यायेनोत्तरमाह -- **इति स्थित इति।**
+
+</details>
+
+</details>
+
+  
+**तत्र** तस्मिन् मार्गे **प्रयाताः** मृताः **गच्छन्ति ब्रह्म  
+ब्रह्म-विदो** ब्रह्मोपासकाः ब्रह्मोपासन-परा **जनाः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sanmasah uttarayanam, the six months of the Northern solstice-here, too, is understood the deity presiding over the Path. This is the principle (of interpretation followed elsewhere (in the Upanisads also). Tatra, following this Path; janah, persons; who are brahma-vidah, knowers of Brahman, those engaged in meditation on (the alified) Brahman; gacchanti, attain; brahma, Brahman; prayatah, when they die. It is understood that they attain Brahman through stages. Indeed, according to the Upanisadic text, 'His vital forces do not depart' (Br. 4.4.46), there is neither going nor coming back for those established in full realization, who are fit for immediate Liberation. Having their organs merged in Brahman, they are suffused with Brahman, they are verily identified with Brahman.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषामग्न्यादीनां समीपमिति सामीप्ये तत्रेति सप्तमी। ब्रह्म कार्योपाधिकं परं वा ब्रह्म परंपरया मुक्त्यालम्बनम्।
+
+</details>
+
+</details>
+
+क्रमेण इति वाक्य-शेषः।   
+न हि सद्यो मुक्ति-भाजां सम्यग्-दर्शन-निष्ठानां गतिः  
+आगतिर् वा क्वचित् अस्ति न तस्य प्राणा उत्क्रामन्ति इति श्रुतेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो पूर्ण ज्ञाननिष्ठ सद्योमुक्तिके पात्र होते हैं उनका आनाजाना कहीं नहीं होता श्रुति भी कहती है उसके प्राण निकलकर कहीं नहीं जाते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अतएव क्रमेणेत्युक्तम्।
+
+</details>
+
+</details>
+
+  
+ब्रह्म-संलीन-प्राणा एव ते ब्रह्ममया ब्रह्म-भूता एव ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे तो ब्रह्मसंलीनप्राण अर्थात् ब्रह्ममय -- ब्रह्मरूप ही हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+निर्गुणमप्रपञ्चं ब्रह्मास्मीति विद्यावतो व्यवच्छिनत्ति -- **ब्रह्मोपासनेति।** ननु ब्रह्मशब्दस्य मुख्यार्थत्वार्थं परब्रह्मविदामेवेयं गतिरुच्यते न बादर्यधिकरणविरोधादित्याह -- **नहीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -303,5 +356,4 @@ Fire, light, day-time, the bright fortnight, the six months of the northern sols
 धूमादिमार्गस्य पुनर्-आवृत्ति-हेतुत्वेन  
 तन्-निरूपणमकिंचित्करमित्यत्र धूमादिमार्गस्य गता-गतत्वाद् अर्चिरादिमार्गस्य पुनर् निर्गमनाभावात् धूमादि-मार्गापेक्षया  
 ऽर्चिरादि-मार्गो महीयान् इति स्तोतुं धूमादिमार्गस्यापि वक्तव्यत्वान्नाकिंचित्करतेत्याह—
-</details>
 </details>

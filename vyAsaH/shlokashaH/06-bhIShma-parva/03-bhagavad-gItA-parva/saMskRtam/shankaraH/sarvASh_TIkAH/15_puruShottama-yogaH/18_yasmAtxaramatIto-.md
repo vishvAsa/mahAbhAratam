@@ -4,55 +4,82 @@ title = "18 यस्मात्क्षरमतीतोऽहमक्ष�
 
 <details><summary>शङ्करः</summary>
 
-॥15.18॥ --,**यस्मात् क्षरम् अतीतः अहं** संसारमायावृक्षम् अश्वत्थाख्यम् अतिक्रान्तः अहम् **अक्षराद् अपि** संसारमाया-रूप-वृक्ष-बीज-भूताद् अपि **च उत्तमः** उत्कृष्टतमः ऊर्ध्वतमो वा; **अतः** ताभ्यां क्षराक्षराभ्याम् उत्तमत्वात् **अस्मि लोके वेदे च प्रथितः** प्रख्यातः।  
-**पुरुषोत्तमः** इत्य्-एवं मां भक्त-जनाः विदुः।  
-कवयः काव्यादिषु च इदं नाम निबध्नन्ति।  
-पुरुषोत्तम इत्यनेनाभिधानेनाभिगृणन्ति॥  
-अथ इदानीं यथानिरुक्तम् आत्मानं यो वेद; तस्य इदं फलम् उच्यते --,
-</details>
+॥15.18॥ --,**यस्मात् क्षरम् अतीतः अहं** संसारमायावृक्षम् अश्वत्थाख्यम् अतिक्रान्तः अहम् **अक्षराद् अपि** संसारमाया-रूप-वृक्ष-बीज-भूताद् अपि **च उत्तमः** उत्कृष्टतमः ऊर्ध्वतमो वा; **अतः** ताभ्यां क्षराक्षराभ्याम् उत्तमत्वात् **अस्मि लोके वेदे च प्रथितः** प्रख्यातः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.18॥ --,**यस्मात् क्षरम् अतीतः अहं** संसारमायावृक्षम् अश्वत्थाख्यम् अतिक्रान्तः अहम् **अक्षरादपि** संसारमायारूपवृक्षबीजभूतादपि **च उत्तमः** उत्कृष्टतमः ऊर्ध्वतमो वा; **अतः** ताभ्यां क्षराक्षराभ्याम् उत्तमत्वात् **अस्मि लोके वेदे च प्रथितः** प्रख्यातः। **पुरुषोत्तमः** इत्येवं मां भक्तजनाः विदुः। कवयः काव्यादिषु च इदं नाम निबध्नन्ति। पुरुषोत्तम इत्यनेनाभिधानेनाभिगृणन्ति॥ अथ इदानीं यथानिरुक्तम् आत्मानं यो वेद; तस्य इदं फलम् उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.18 Yasmat, since; aham, I; am atitah, transcendental; ksaram, to the
-mutable-I am beyond the Tree of Maya, called the Peepul Tree, which this
-worldly existence is; and uttamah, above, most excellent or the highest;
-as compared with api, even; the akasarat, immutable, which is the seed
-of the Tree of worldly existence; atah, hence, by virtue of being the
-most excellent as compared with the mutable and the immutable; aham, I;
-am prathitah, well known; loke, in the world; and vede, in the Vedas; as
-purusottamah, the supreme Person. Devoted persons know Me thus, and
-poets also use this name 'Purusottama' in their poetry etc.; they extol
-Me with this name. Thereafter, now is stated this result attained by one
-who knows the Self as described:
+15.18 Yasmat, since; aham, I; am atitah, transcendental; ksaram, to the mutable-I am beyond the Tree of Maya, called the Peepul Tree, which this worldly existence is; and uttamah, above, most excellent or the highest; as compared with api, even; the akasarat, immutable, which is the seed of the Tree of worldly existence; atah, hence, by virtue of being the most excellent as compared with the mutable and the immutable; aham, I; am prathitah, well known; loke, in the world; and vede, in the Vedas; as purusottamah, the supreme Person.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.18॥ उपर्युक्त ईश्वरका पुरुषोत्तम् यह नाम प्रसिद्ध है; उसका यह नाम
-किस कारणसे हुआ इसकी हेतुसहित उपपत्ति बतलाकर; नामकी सार्थकता दिखलाते हुए
-भगवान् अपने स्वरूपको प्रकट करते हैं कि मैं निरतिशय ईश्वर हूँ --, क्योंकि
-मैं क्षरभावसे अतीत हूँ अर्थात् अश्वत्थ नामक मायामय संसारवृक्षका अतिक्रमण
-किये हुए हूँ और संसारवृक्षके बीजस्वरूप अक्षरसे ( मूल प्रकृतिसे ) भी
-उत्तम -- अतिशय उत्कृष्ट अथवा अतिशय उच्च हूँ। इसीलिये अर्थात् क्षर और
-अक्षरसे उत्तम होनेके कारण; लोक और वेदमें; मैं पुरुषोत्तम नामसे विख्यात
-हूँ। भक्तजन मुझे इसी प्रकार जानते हैं और कविजन भी काव्यादिमें इसी नामका
-प्रयोग करते हैं अर्थात् पुरुषोत्तम् इसी नामसे ही मेरा वर्णन करते हैं।
+॥15.18॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.18॥ किञ्च लोकवेदयोर्भगवतो नामप्रसिद्ध्या सिद्धमप्रपञ्चत्वमित्याह --
-**यथेति।** अश्वकर्णादिवदस्य नाम्नो रूढत्वादर्थविशेषाभावाद्भगवतोऽपि
-लौकिकेश्वरवदीश्वरत्वं सातिशयमिति नेत्याह -- **तस्येति।**
-यस्मादित्यस्यापेक्षितं निक्षिपति -- **अत इति।** उत्तमः पुरुष इति
-वाक्यशेषः।
+॥15.18॥ किञ्च लोकवेदयोर्भगवतो नामप्रसिद्ध्या सिद्धमप्रपञ्चत्वमित्याह -- **यथेति।**
+
+</details>
+
+</details>
+
+  
+**पुरुषोत्तमः** इत्य्-एवं मां भक्त-जनाः विदुः।   
+कवयः काव्यादिषु च इदं नाम निबध्नन्ति।   
+पुरुषोत्तम इत्यनेनाभिधानेनाभिगृणन्ति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Devoted persons know Me thus, and poets also use this name 'Purusottama' in their poetry etc.; they extol Me with this name.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उपर्युक्त ईश्वरका पुरुषोत्तम् यह नाम प्रसिद्ध है; उसका यह नाम किस कारणसे हुआ इसकी हेतुसहित उपपत्ति बतलाकर; नामकी सार्थकता दिखलाते हुए भगवान् अपने स्वरूपको प्रकट करते हैं कि मैं निरतिशय ईश्वर हूँ --, क्योंकि मैं क्षरभावसे अतीत हूँ अर्थात् अश्वत्थ नामक मायामय संसारवृक्षका अतिक्रमण किये हुए हूँ और संसारवृक्षके बीजस्वरूप अक्षरसे ( मूल प्रकृतिसे ) भी उत्तम -- अतिशय उत्कृष्ट अथवा अतिशय उच्च हूँ। इसीलिये अर्थात् क्षर और अक्षरसे उत्तम होनेके कारण; लोक और वेदमें; मैं पुरुषोत्तम नामसे विख्यात हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अश्वकर्णादिवदस्य नाम्नो रूढत्वादर्थविशेषाभावाद्भगवतोऽपि लौकिकेश्वरवदीश्वरत्वं सातिशयमिति नेत्याह -- **तस्येति।** यस्मादित्यस्यापेक्षितं निक्षिपति -- **अत इति।**
+
+</details>
+
+</details>
+
+  
+अथ इदानीं यथानिरुक्तम् आत्मानं यो वेद; तस्य इदं फलम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thereafter, now is stated this result attained by one who knows the Self as described:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+भक्तजन मुझे इसी प्रकार जानते हैं और कविजन भी काव्यादिमें इसी नामका प्रयोग करते हैं अर्थात् पुरुषोत्तम् इसी नामसे ही मेरा वर्णन करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उत्तमः पुरुष इति वाक्यशेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -165,5 +192,4 @@ Because I transcend the perishable and am even higher than the imperishable, the
 अतस् तस्मात्ताभ्यां क्षराक्षराभ्यामुत्तमत्वात् पुरुषोत्तम इति लोके वेदे च प्रथितः प्रख्यात  
 इति कवयः सर्वत्रेदं नाम निबध्नन्ति ।  
 यथोक्तं पुरुषोत्तम-तत्त्वं यो वेद तस्य सर्वज्ञत्वं फलमादिशति—
-</details>
 </details>

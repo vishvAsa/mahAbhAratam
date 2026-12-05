@@ -5,66 +5,76 @@ title = "22 पुरुषः स"
 <details><summary>शङ्करः</summary>
 
 ॥8.22॥ --,**पुरुषः** पुरि शयनात् पूर्णत्वाद् वा **स परः पार्थ** परः निरतिशयः  
-यस्मात् पुरुषात् न परं किञ्चित्।  
-सः **भक्त्या लभ्यस्तु** ज्ञान-लक्षणया **अनन्यया** आत्म-विषयया।  
-**यस्य** पुरुषस्य **अन्तः-स्थानि** मध्यस्थानि **भूतानि** कार्य-भूतानि कार्यं हि कारणस्य अन्तर्-वर्ति भवति।  
-**येन** पुरुषेण **सर्वं इदं** जगत् **ततं** व्याप्तम् आकाशेनेव घटादि॥  
-प्रकृतानां योगिनां प्रणवावेशित-ब्रह्म-बुद्धीनां कालान्तरम् उक्ति-भाजां ब्रह्म-प्रतिपत्तये उत्तरो मार्गो वक्तव्य इति यत्र काले इत्यादि विवक्षितार्थ-समर्पणार्थम् उच्यते आवृत्तिमार्गोपन्यासः इतरमार्ग-स्तुत्य्-अर्थः
---,
-</details>
+यस्मात् पुरुषात् न परं किञ्चित्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.22॥ --,**पुरुषः** पुरि शयनात् पूर्णत्वाद्वा **स परः पार्थ** परः निरतिशयः यस्मात् पुरुषात् न परं किञ्चित्। सः **भक्त्या लभ्यस्तु** ज्ञानलक्षणया **अनन्यया** आत्मविषयया। **यस्य** पुरुषस्य **अन्तःस्थानि** मध्यस्थानि **भूतानि** कार्यभूतानि कार्यं हि कारणस्य अन्तर्वर्ति भवति। **येन** पुरुषेण **सर्वं इदं** जगत् **ततं** व्याप्तम् आकाशेनेव घटादि॥ प्रकृतानां योगिनां प्रणवावेशितब्रह्मबुद्धीनां कालान्तरमुक्तिभाजां ब्रह्मप्रतिपत्तये उत्तरो मार्गो वक्तव्य इति यत्र काले इत्यादि विवक्षितार्थसमर्पणार्थम् उच्यते आवृत्तिमार्गोपन्यासः इतरमार्गस्तुत्यर्थः
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.22 O son of Prtha, sah, that; parah purusah, supreme, unsurpassable
-Person-(the word purusa) derived in the sense of 'residing in the heart'
-or 'all-pervasiveness'; that Person, compared to whom there is nothing
-superior-; yasya, in whom, in which Person; antahsthani, are included;
-bhutani, (all) the beings which are Its products-for a product remains
-inherent in its cause; and yena, by whom, by which Person; tatam, is
-pervaded; sarvam, all; idam, this, the Universe, as pot etc. are by
-space; is tu, indeed; labhyah, reached; through ananyaya, one-pointed;
-bhaktya, through devotion, characterized as Knowledge; ananyaya, which
-is one pointed, which relates to the Self. The Northern Path meant for
-the attainment of Braman by the yogis under discussion, who have
-superimposed the idea of Brahman on the syllable Om and who are destined
-to get Liberation in due course, has to be stated. Hence, in order to
-present the intended idea the verse, '(O best of the Bharata dynasty) of
-that time৷৷.at which,' etc. is being recited. The description of the
-Path of Return (in verse 25) is by way of praising the other Path (of
-Departure, in verse 24):
+8.22 O son of Prtha, sah, that; parah purusah, supreme, unsurpassable Person-(the word purusa) derived in the sense of 'residing in the heart' or 'all-pervasiveness'; that Person, compared to whom there is nothing superior-; yasya, in whom, in which Person; antahsthani, are included; bhutani, (all) the beings which are Its products-for a product remains inherent in its cause; and yena, by whom, by which Person; tatam, is pervaded; sarvam, all; idam, this, the Universe, as pot etc. are by space; is tu, indeed; labhyah, reached; through ananyaya, one-pointed; bhaktya, through devotion, characterized as Knowledge; ananyaya, which is one pointed, which relates to the Self.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.22॥ उस परमधामकी प्राप्तिका उपाय बतलाया जाता है --, शरीररूप पुरमें
-शयन करनेसे या सर्वत्र परिपूर्ण होनेसे परमात्माका नाम पुरुष है। हे पार्थ
-वह निरतिशय परमपुरुष जिससे पर ( सूक्ष्मश्रेष्ठ ) अन्य कुछ भी नहीं है जिस
-पुरुषके अन्तर्गत समस्त कार्यरूप भूत स्थित हैं -- क्योंकि कार्य कारणके
-अन्तर्वर्ती हुआ करता है -- और जिस पुरुषसे यह सारा संसार आकाशसे घट आदिकी
-भाँति व्याप्त है। ऐसा परमात्मा अनन्य भक्तिसे अर्थात् आत्मविषयक ज्ञानरूप
-भक्तिसे प्राप्त होने योग्य है। ,
+॥8.22॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.22॥ नन्वव्यक्तादतिरिक्तस्य तद्विलक्षणस्य परमपुरुषस्य प्राप्तौ
-कश्चिदसाधारणो हेतुरेषितव्यो यस्मिन्प्रेक्षापूर्वकारी तत्प्रेक्षया
-प्रवृत्तो निर्वृणोति तत्राह -- **तल्लब्धेरिति।** परस्य पुरुषस्य
-सर्वकारणत्वं सर्वव्यापकत्वं च विशेषणद्वयमुदाहरति -- **यस्येति।**
-निरतिशयत्वं विशदयति -- **यस्मादिति।** तुशब्दोऽवधारणार्थः। भक्तिर्भजनम्
-सेवा प्रदक्षिणप्रणामादिलक्षणा तां व्यावर्तयति -- **ज्ञानेति।** उक्ताया
-भक्तेर्विषयतो वैशिष्ट्यमाह -- **अनन्ययेति।** कोऽसौ पुरुषो यद्विषया
-भक्तिस्तत्प्राप्तौ पर्याप्तेत्याशङ्क्योत्तरार्धं व्याचष्टे --
-**यस्येति।** कथंभूतानां तदन्तःस्थत्वं तत्राह -- **कार्यं हीति।**स
-पर्यगात् इति श्रुतिमाश्रित्याह -- **येनेति।**
+॥8.22॥ नन्वव्यक्तादतिरिक्तस्य तद्विलक्षणस्य परमपुरुषस्य प्राप्तौ कश्चिदसाधारणो हेतुरेषितव्यो यस्मिन्प्रेक्षापूर्वकारी तत्प्रेक्षया प्रवृत्तो निर्वृणोति तत्राह -- **तल्लब्धेरिति।**
+
+</details>
+
+</details>
+
+  
+सः **भक्त्या लभ्यस्तु** ज्ञान-लक्षणया **अनन्यया** आत्म-विषयया।   
+**यस्य** पुरुषस्य **अन्तः-स्थानि** मध्यस्थानि **भूतानि** कार्य-भूतानि कार्यं हि कारणस्य अन्तर्-वर्ति भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The Northern Path meant for the attainment of Braman by the yogis under discussion, who have superimposed the idea of Brahman on the syllable Om and who are destined to get Liberation in due course, has to be stated. Hence, in order to present the intended idea the verse, '(O best of the Bharata dynasty) of that time৷৷.at which,' etc. is being recited.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस परमधामकी प्राप्तिका उपाय बतलाया जाता है --, शरीररूप पुरमें शयन करनेसे या सर्वत्र परिपूर्ण होनेसे परमात्माका नाम पुरुष है। हे पार्थ वह निरतिशय परमपुरुष जिससे पर ( सूक्ष्मश्रेष्ठ ) अन्य कुछ भी नहीं है जिस पुरुषके अन्तर्गत समस्त कार्यरूप भूत स्थित हैं -- क्योंकि कार्य कारणके अन्तर्वर्ती हुआ करता है -- और जिस पुरुषसे यह सारा संसार आकाशसे घट आदिकी भाँति व्याप्त है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परस्य पुरुषस्य सर्वकारणत्वं सर्वव्यापकत्वं च विशेषणद्वयमुदाहरति -- **यस्येति।** निरतिशयत्वं विशदयति -- **यस्मादिति।** तुशब्दोऽवधारणार्थः। भक्तिर्भजनम् सेवा प्रदक्षिणप्रणामादिलक्षणा तां व्यावर्तयति -- **ज्ञानेति।** उक्ताया भक्तेर्विषयतो वैशिष्ट्यमाह -- **अनन्ययेति।** कोऽसौ पुरुषो यद्विषया भक्तिस्तत्प्राप्तौ पर्याप्तेत्याशङ्क्योत्तरार्धं व्याचष्टे -- **यस्येति।** कथंभूतानां तदन्तःस्थत्वं तत्राह -- **कार्यं हीति।**स पर्यगात् इति श्रुतिमाश्रित्याह -- **येनेति।**
+
+</details>
+
+</details>
+
+  
+**येन** पुरुषेण **सर्वं इदं** जगत् **ततं** व्याप्तम् आकाशेनेव घटादि॥   
+प्रकृतानां योगिनां प्रणवावेशित-ब्रह्म-बुद्धीनां कालान्तरम् उक्ति-भाजां ब्रह्म-प्रतिपत्तये उत्तरो मार्गो वक्तव्य इति यत्र काले इत्यादि विवक्षितार्थ-समर्पणार्थम् उच्यते आवृत्तिमार्गोपन्यासः इतरमार्ग-स्तुत्य्-अर्थः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The description of the Path of Return (in verse 25) is by way of praising the other Path (of Departure, in verse 24):
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा परमात्मा अनन्य भक्तिसे अर्थात् आत्मविषयक ज्ञानरूप भक्तिसे प्राप्त होने योग्य है।  ,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -318,5 +328,4 @@ Now, that Highest Purusha, O son of Pṛithâ, within Whom all beings dwell, by 
 इति नैष्कर्म्यसिद्धिकारवचनात् ।  
 प्रत्यगभिन्नब्रह्मज्ञानात्परमपुरुषप्राप्तिरुक्ता । न च तादृशं ज्ञानमर्चिरादि द्वारमपेक्षते, तस्य स्वफलप्राप्तौ साधनान्तरासहत्वात् ‘ब्रह्म वेद ब्रह्मैव भवति’ इत्यादिश्रुत्या वेदनान्तरसाधनाभावश्रवणात्तथा ऽपि विद्वानुत्क्रम्य ब्रह्मभावमुपैतीति चेन्न ; विदुषो गत्युत्क्रान्तिनिषेधश्रवणात्, ‘न तस्य प्राणा उत्क्रामन्त्यत्रैव समवलीयन्ते, ब्रह्मैव सन् ब्रह्माप्येति’ इत्यादिश्रुतेः । तथा सति ‘तद्य इत्थं विदुर्ये चेमे ऽरण्ये श्रद्धा तप इत्युपासते ते ऽर्चिषमभि संभवन्त्यर्चिषो ऽहरह आपूर्यमाणपक्षमापूर्यमाणपक्षाद्यान् षडुदङ्ङेति मासांस्तान्मासेभ्यः संवत्सरं संवत्सरादादित्यमादित्याच्चन्द्रमसं चन्द्रमसो विद्युत्तं तत्पुरुषो ऽमानवः स एनान् ब्रह्म गमयत्येष देवयानः पन्था इत्यथ इमे ग्राम इष्टापूर्ते दत्तमित्युपासते ते धूममभि संभवन्ति धूमाद्रात्रिं रात्रेरपरपक्षमपरपक्षाद्यान् षड् दक्षिणेति मासांस्तान्नैते संवत्सरमभि प्राप्नुवन्ति मासेभ्यः  
 पितृलोकं पितृलोकादाकाशमाकाशाच्चन्द्रमसमेष सोमो राजा तं देवानामन्नं तं देवा भक्षयन्ति तस्मिन् यावत्संपातमुषित्वा ऽथैतमेवाध्वानं पुनर्निवर्तन्तेऽ इति देवपितृमार्गसद्भावप्रमाणभूतश्रुतेः का गतिरित्याकाङ्क्षायां निष्कलप्रत्यगभिन्नब्रह्मचरमसाक्षात्कारहेतुसम्यग्ज्ञानिषु मार्गद्वयप्रमाणभूतश्रुतिगतिकुण्ठने ऽपि सकलब्रह्मप्राप्त्युपायशरणेष्विष्टापूर्तादिकर्मानुष्ठायिषु च मार्गद्वयप्रमाणभूता श्रुतिः गतिमर्हतीति व्याचष्टे—
-</details>
 </details>

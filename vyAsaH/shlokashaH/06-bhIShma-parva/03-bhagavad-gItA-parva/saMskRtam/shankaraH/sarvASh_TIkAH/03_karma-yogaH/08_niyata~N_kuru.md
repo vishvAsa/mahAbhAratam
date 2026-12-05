@@ -5,60 +5,76 @@ title = "08 नियतङ् कुरु"
 <details><summary>शङ्करः</summary>
 
 ॥3.8॥ **नियतं** नित्यं शास्त्रोपदिष्टम् यो यस्मिन् कर्मणि अधिकृतः फलाय च अश्रुतं तत् नियतं **कर्म**  
-तत् **कुरु त्वं** हे अर्जुन यतः **कर्म ज्यायः** अधिकतरं फलतः **हि** यस्मात् **अकर्मणः** अकरणात् अनारम्भात्।  
-कथम् **शरीर-यात्रा** शरीर-स्थितिः अपि **च ते** तव **न प्रसिध्येत्** प्रसिद्धिं न गच्छेत् **अकर्मणः** अकरणात्।  
-अतः दृष्टः कर्माकर्मणोर् विशेषो लोके॥  
-यच् च मन्यसे बन्धार्थत्वात् कर्म न कर्तव्यम् इति तद् अप्य् असत्।  
-कथम्
-</details>
+तत् **कुरु त्वं** हे अर्जुन यतः **कर्म ज्यायः** अधिकतरं फलतः **हि** यस्मात् **अकर्मणः** अकरणात् अनारम्भात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.8॥ **नियतं** नित्यं शास्त्रोपदिष्टम् यो यस्मिन् कर्मणि अधिकृतः फलाय च अश्रुतं तत् नियतं **कर्म** तत् **कुरु त्वं** हे अर्जुन यतः **कर्म ज्यायः** अधिकतरं फलतः **हि** यस्मात् **अकर्मणः** अकरणात् अनारम्भात्। कथम् **शरीरयात्रा** शरीरस्थितिः अपि **च ते** तव **न प्रसिध्येत्** प्रसिद्धिं न गच्छेत् **अकर्मणः** अकरणात्। अतः दृष्टः कर्माकर्मणोर्विशेषो लोके॥ यच्च मन्यसे बन्धार्थत्वात् कर्म न कर्तव्यमिति तदप्यसत्। कथम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.8 Tvam, you, O Arjuna; kuru, perform; niyatam, the obligatory; karma,
-duties, those daily obligatory duties (nitya-karmas) or which one is
-competent (according to the scriptures), and which are not heard of
-\[although no result of daily obligatory duties is mentioned in the
-scriptures, still Sankaracarya holds that it is either heaven or
-purification of the heart, because something done must have its
-conseence.-Tr.\] as productive of any result; hi, for, from the point of
-view of result; karma, action; is jyayah, superior; akarmanah, to
-inaction, to non-performance (of duties). Why; Ca, and; akarmanah,
-through inaction; api, even; te sarira-yatra, the maintenance of your
-body; na prasiddhyet, will not be possible. Therefore, the distinction
-between action and in action is abvious in this world. 'And as regards
-your ideea that action should not be udnertaken because it leads to
-bondage-that too is wrong.' How;
+3.8 Tvam, you, O Arjuna; kuru, perform; niyatam, the obligatory; karma, duties, those daily obligatory duties (nitya-karmas) or which one is competent (according to the scriptures), and which are not heard of \[although no result of daily obligatory duties is mentioned in the scriptures, still Sankaracarya holds that it is either heaven or purification of the heart, because something done must have its conseence.-Tr.\] as productive of any result; hi, for, from the point of view of result; karma, action; is jyayah, superior; akarmanah, to inaction, to non-performance (of duties).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.8॥ ऐसा होनेके कारण हे अर्जुन जो कर्म श्रुतिमें किसी फलके लिये नहीं
-बताया गया है ऐसे जिस कर्मका जो अधिकारी है उसके लिये वह नियत कर्म है उस
-नियत अर्थात् नित्य कर्मका तू आचरण कर क्योंकि कर्मोंके न करनेकी अपेक्षा
-कर्म करना परिणाममें बहुत श्रेष्ठ है। क्योंकि कुछ भी न करनेसे तो तेरी
-शरीरयात्रा भी नहीं चलेगी अर्थात् तेरे शरीरका निर्वाह भी नहीं होगा।
-इसलिये कर्म करने और न करनेमें जो अन्तर है वह संसारमें प्रत्यक्ष है।
+॥3.8॥ ऐसा होनेके कारण हे अर्जुन जो कर्म श्रुतिमें किसी फलके लिये नहीं बताया गया है ऐसे जिस कर्मका जो अधिकारी है उसके लिये वह नियत कर्म है उस नियत अर्थात् नित्य कर्मका तू आचरण कर क्योंकि कर्मोंके न करनेकी अपेक्षा कर्म करना परिणाममें बहुत श्रेष्ठ है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.8॥ कर्मानुष्ठायिनो वैशिष्ट्यम् उपदिष्टम् अनूद्य तद् अनुष्ठानम् अधिकृतेन
-कर्तव्यम् इति निगमयति **यत इति।** उक्तम् एव हेतुं भगवद्-अनुमतिकथनेन स्फुटयति
-**कर्मेति।** इतश् च त्वया कर्तव्यं कर्मेत्याह **शरीरेति।** तन्-नियतं
-तस्याधिकृतस्येति संबन्धः।  
-स्वर्गादिफले दर्शपूर्णमासादावधिकृतस्य तस्य
-तद् अपि नित्यं स्याद् इत्य् आशङ्क्य विशिनष्टि **फलायेति।** नित्यं कर्मेति
-नियमेन कर्तव्यमित्यत्र हेतुम् आह **यत इति।** हि शब्दोपात्तम् उक्तम् एव
-हेतुमनुवदति **यस्माद् इति।** करणस्याकरणाज्ज्यायस्त्वं प्रश्नपूर्वकं
-प्रकटयति **कथम् इत्य्-आदिना।** सत्य् एव कर्मणि देहादि-चेष्टाद् वारा शरीरं
-स्थातुं पारयति तद् अभावे जीवनम् एव दुर्लभं भवेद् इति फलितम् आह **अत इति।**
+॥3.8॥
+
+</details>
+
+</details>
+
+  
+कथम् **शरीर-यात्रा** शरीर-स्थितिः अपि **च ते** तव **न प्रसिध्येत्** प्रसिद्धिं न गच्छेत् **अकर्मणः** अकरणात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Why; Ca, and; akarmanah, through inaction; api, even; te sarira-yatra, the maintenance of your body; na prasiddhyet, will not be possible.
+
+</details>
+
+</details>
+
+  
+अतः दृष्टः कर्माकर्मणोर् विशेषो लोके॥   
+यच् च मन्यसे बन्धार्थत्वात् कर्म न कर्तव्यम् इति तद् अप्य् असत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि कुछ भी न करनेसे तो तेरी शरीरयात्रा भी नहीं चलेगी अर्थात् तेरे शरीरका निर्वाह भी नहीं होगा। इसलिये कर्म करने और न करनेमें जो अन्तर है वह संसारमें प्रत्यक्ष है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मानुष्ठायिनो वैशिष्ट्यम् उपदिष्टम् अनूद्य तद् अनुष्ठानम् अधिकृतेन कर्तव्यम् इति निगमयति **यत इति।** उक्तम् एव हेतुं भगवद्-अनुमतिकथनेन स्फुटयति **कर्मेति।** इतश् च त्वया कर्तव्यं कर्मेत्याह **शरीरेति।** तन्-नियतं तस्याधिकृतस्येति संबन्धः। स्वर्गादिफले दर्शपूर्णमासादावधिकृतस्य तस्य तद् अपि नित्यं स्याद् इत्य् आशङ्क्य विशिनष्टि **फलायेति।** नित्यं कर्मेति नियमेन कर्तव्यमित्यत्र हेतुम् आह **यत इति।** हि शब्दोपात्तम् उक्तम् एव हेतुमनुवदति **यस्माद् इति।** करणस्याकरणाज्ज्यायस्त्वं प्रश्नपूर्वकं प्रकटयति **कथम् इत्य्-आदिना।** सत्य् एव कर्मणि देहादि-चेष्टाद् वारा शरीरं स्थातुं पारयति तद् अभावे जीवनम् एव दुर्लभं भवेद् इति फलितम् आह **अत इति।**
+
+</details>
+
+</details>
+
+  
+कथम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, the distinction between action and in action is abvious in this world. 'And as regards your ideea that action should not be udnertaken because it leads to bondage-that too is wrong.' How;
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -198,5 +214,4 @@ Do thou perform (thy) bounden duty; for, action is superior to inaction. And eve
 अकर्मणः कर्माकर्तुस्तव आधि-व्याधिभिः शीर्यत इति शरीरं तस्य यात्रा तद् धारण-रूपा स्थितिर् अपि न प्रसिद्ध्येत् कर्मायत्तत्वाच् छरीरस्येत्यर्थः ।  
 कर्म-फलाकाङ्क्षया शरीर-स्थित्य्-अर्थं वा कर्म कुर्विति यद् उक्तं तन् न रमणीयम्, कर्मणः  
 फल-पर्यवसायित्वेन तत्-फलस्य च पुनर्-जन्मादि-हेतुत्वेन चारमणीयत्वात् कर्म-करणात् कर्माकरणं ज्याय इति तत्राह-
-</details>
 </details>

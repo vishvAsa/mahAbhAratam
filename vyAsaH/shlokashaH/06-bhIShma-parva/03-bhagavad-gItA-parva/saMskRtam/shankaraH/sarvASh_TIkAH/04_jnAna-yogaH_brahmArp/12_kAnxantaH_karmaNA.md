@@ -6,106 +6,114 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 
 ॥4.12॥ **काङ्क्षन्तः** अभीप्सन्तः **कर्मणां सिद्धिं** फलनिष्पत्तिं प्रार्थयन्तः **यजन्ते इह** अस्मिन् लोके **देवताः** इन्द्राग्न्याद्याः  
 अथ योऽन्यां देवताम् उपास्ते अन्योऽसावन्यो ऽहमस्मीति  
-न स वेद यथा पशुर् एवं स देवानाम् (बृ0 उ₀ 1.4.10) इति श्रुतेः।  
-तेषां हि भिन्न-देवता-याजिनां फलाकाङ्क्षिणां क्षिप्रं शीघ्रं हि यस्मात् **मानुषे लोके** मनुष्य लोके हि शास्त्राधिकारः।  
-क्षिप्रं हि मानुषे लोके इति विशेषणात् अन्येष्व् अपि कर्मफलसिद्धिं दर्शयति भगवान्।  
-मानुषे लोके वर्णाश्रमादि-कर्माणि इति विशेषः  
-तेषां च वर्णाश्रमाद्य्-अधिकारि-कर्मणां फल**सिद्धिः** क्षिप्रं **भवति।  
-कर्म-जा** कर्मणो जाता॥  
-मानुषे एव लोके वर्णाश्रमादि-कर्माधिकारः  
-न अन्येषु लोकेषु इति नियमः किंनिमित्त  
-इति अथवा वर्णाश्रमादि-प्रविभागो पेताः मनुष्याः मम वर्त्म अनुवर्तन्ते सर्वशः इत्य् उक्तम्।  
-कस्मात् पुनः कारणात् नियमेन तवैव वर्त्म अनुवर्तन्ते न अन्यस्य इति उच्यते
-</details>
+न स वेद यथा पशुर् एवं स देवानाम् (बृ0 उ₀ 1.4.10) इति श्रुतेः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.12॥ **काङ्क्षन्तः** अभीप्सन्तः **कर्मणां सिद्धिं** फलनिष्पत्तिं प्रार्थयन्तः **यजन्ते इह** अस्मिन् लोके **देवताः** इन्द्राग्न्याद्याः अथ योऽन्यां देवतामुपास्ते अन्योऽसावन्योऽहमस्मीति न स वेद यथा पशुरेवं स देवानाम् (बृ0 उ₀ 1.4.10) इति श्रुतेः। तेषां हि भिन्नदेवतायाजिनां फलाकाङ्क्षिणां क्षिप्रं शीघ्रं हि यस्मात् **मानुषे लोके** मनुष्यलोके हि शास्त्राधिकारः। क्षिप्रं हि मानुषे लोके इति विशेषणात् अन्येष्वपि कर्मफलसिद्धिं दर्शयति भगवान्। मानुषे लोके वर्णाश्रमादिकर्माणि इति विशेषः तेषां च वर्णाश्रमाद्यधिकारिकर्मणां फल**सिद्धिः** क्षिप्रं **भवति। कर्मजा** कर्मणो जाता॥ मानुषे एव लोके वर्णाश्रमादिकर्माधिकारः न अन्येषु लोकेषु इति नियमः किंनिमित्त इति अथवा वर्णाश्रमादिप्रविभागोपेताः मनुष्याः मम वर्त्म अनुवर्तन्ते सर्वशः इत्युक्तम्। कस्मात्पुनः कारणात् नियमेन तवैव वर्त्म अनुवर्तन्ते न अन्यस्य इति उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.12 Kanksantah, longing for, praying for; siddim, fruition,
-fructification of the results; karmanam, of actions; yajante, they
-worship; iha, here, in this world; devatah, the gods, Indra, Fire and
-others- which accords with the Upanisadic text, 'While he who worships
-another god thinking, "He is one, and I am another," does not know. He
-is like an animal to the gods' (Br. 1.4.10). \[This text points out that
-the reason for adoring other deties is the ignorance of the Self, which
-gives rise to the ideas of difference between the worshipped and the
-worshipper. As animals are beneficial to human beings, so also is the
-sacrificer to the gods, because through oblations he works for their
-pleasure!\] Hi, for, in the case of those, indeed, who sacrifice to
-other gods and long for results; (siddhih, success; karmaja, from
-action;) bhavati, comes; ksiparm, ickly; manuse-loke, in the human
-world, because the authority of the scriptures extends only over the
-human world. By the specific statement, 'For, in the human world,
-success comes ickly,' the Lord shows that results of actions can accrue
-even in the other worlds. The difference lies in this that, in the human
-world eligibility for \[Ast. and A.A. omit 'adhikara, elegibility for',
-and read karmani.-Tr.\] actions is according to castes, stages of life,
-etc. The fruition of the results of those actions of persons who are
-eligible according to castes, stages of life, etc. comes ickly. What is
-the reason for the rule that the competence for rites and duties
-according to castes, stages of life, etc. obtains only in the human
-world, but not in the other worlds; Or:-It has been said, 'Human beings,
-having such divisions as castes, stages of life, etc., follow My path in
-every way.' For what reason, again, do they as a rule follow Your path
-alone, but not of others; This is being answered:
+4.12 Kanksantah, longing for, praying for; siddim, fruition, fructification of the results; karmanam, of actions; yajante, they worship; iha, here, in this world; devatah, the gods, Indra, Fire and others- which accords with the Upanisadic text, 'While he who worships another god thinking, "He is one, and I am another," does not know. He is like an animal to the gods' (Br. 1.4.10). \[This text points out that the reason for adoring other deties is the ignorance of the Self, which gives rise to the ideas of difference between the worshipped and the worshipper. As animals are beneficial to human beings, so also is the sacrificer to the gods, because through oblations he works for their pleasure!\] Hi, for, in the case of those, indeed, who sacrifice to other gods and long for results; (siddhih, success; karmaja, from action;) bhavati, comes; ksiparm, ickly; manuse-loke, in the human world, because the authority of the scriptures extends only over the human world.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.12॥ यदि रागादि दोषोंका अभाव होनेके कारण सभी प्राणियोंपर आप ईश्वरकी
-दया समान है एवं आप सब फल देनेमें समर्थ भी हैं तो फिर सभी मनुष्य मुमुक्षु
-होकर यह सारा विश्व वासुदेवरूप है इस प्रकारके ज्ञानसे केवल आपको ही क्यों
-नहीं भजते इसका कारण सुन कर्मोंकी सिद्धि चाहनेवाले अर्थात् फलप्राप्तिकी
-कामना करनेवाले मनुष्य इस लोकमें इन्द्र अग्नि आदि देवोंकी पूजा किया करते
-हैं। श्रुतिमें कहा है कि जो अन्य देवताकी इस भावसे उपासना करता है कि वह (
-देवता ) दूसरा है और मैं ( उपासक ) दूसरा हूँ वह कुछ नहीं जानता जैसे पशु
-होता है वैसे ही वह देवताओंका पशु है। ऐसे उन भिन्नरूपसे देवताओंका पूजन
-करनेवाले फलेच्छुक मनुष्योंकी इस मनुष्यलोकमें ( कर्मसे उत्पन्न हुई )
-सिद्धि शीघ्र ही हो जाती है क्योंकि मनुष्यलोकमें शास्त्रका अधिकार है ( यह
-विशेषता है )। क्षिप्रं हि मानुषे लोके इस वाक्यमें क्षिप्र विशेषणसे
-भगवान् अन्य लोकोंमें भी कर्मफलकी सिद्धि दिखलाते हैं। पर मनुष्यलोकमें
-वर्णआश्रम आदिके कर्मोंका अधिकार है यह विशेषता है। उन वर्णाश्रम आदिमें
-अधिकार रखनेवालोंके कर्मोंकी कर्मजनित फलसिद्धि शीघ्र होती है।
+॥4.12॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.12॥ अनुग्राह्याणां ज्ञान-कर्मानुरोधेन भगवता तेष्वनुग्रह-विधानात् तस्य
-रागद्वेषौ यदि न भवतस् तर्हि तस्य रागाद्य्-अभावाद् एव सर्वेषु
-प्राणिष्वनुग्रहेच्छा तुल्या प्राप्ता न च तस्यां सत्याम् एव फलस्याल्पीयसः
-संपादने सामर्थ्यं न तु भगवतो महतो मोक्षाख्यस्य फलस्य प्रदाने ऽशक्तिर् इति
-युक्तम् अप्रतिहत-ज्ञानेच्छा-क्रिया-शक्ति-मतस् तव सर्व-फल-प्रदान-सामर्थ्यात् तथाच
-यथोक्तानुजिघृक्षायां सत्यां त्वयि च यथोक्त-सामर्थ्यवति सति सर्वे
-फल्गुफलाद् अभ्युदयाद् विमुखा मोक्षमेवापेक्षमाणा ज्ञानेन त्वामेव किम् इति न
-प्रतिपद्येरन्निति चोदयति **यद् ईति।** मोक्षापेक्षाभावात् तद् उपाय-भूत-ज्ञानाद् अपि
-वैमुख्याद् भगवत्-प्राप्त्य्-अभावे हेतुमभिदधानः समाधत्ते **शृण्व् इति।**
-कर्म-फल-सिद्धिम् इच्छता किम् इति मानुषे लोके देवता-पूजनम् इष्यते तत्राह
-**क्षिप्रं हीति।** कर्म-फल-संपत्त्य्-अर्थिनां यष्टृयष्टव्य-विभाग-दर्शिनां
-तद् दर्शने कारणम् आत्म-ज्ञानमित्य् अत्र  
-बृहद्-आरण्यक-श्रुति-मुदाहरति **अथेति।**
-अविद्या-प्रकरणोपक्रमार्थमथेत्युक्तम्।  
-उपासनं भेददर्शनमित्य् अनूद्य
-कारणम् आत्माज्ञानं न तत्रेति दर्शयति **नेति।** यथास्मद्-आदीनां हल-वहनादिना
-पशुरुपकरोत्य् एवम् अज्ञो देवादीनां यागादिभिर् उपकरोतीत्याह **यथेति।** किम् इति ते
-फलाकाङ्क्षिणो भिन्न-देवता-याजिनो ज्ञान-मार्गं नापेक्षन्ते
-तत्रोत्तरार्धमुत्तरत्वेन योजयति **तेषामित्यादिना।**
-यस्माद् यथोक्तानाम् अधिकारिणां कर्म-प्रयुक्तं फलं लोक-विशेषे झटिति सिध्यति
-तस्मात्तेषां मोक्ष-मार्गाद् अस्ति वैमुख्यम् इत्यर्थः।  
-मानुष-लोक-विशेषणं
-किमर्थमित्याशङ्क्याह **मनुष्य-लोके हीति।** लोकान्तरेषु तर्हि
-कर्म-फल-सिद्धिर् नास्तीत्याशङ्क्य  
-क्षि-प्रविशेषणस्य तात्पर्यम् आह
-**क्षिप्रम् इति।** क्वचित् कर्म-फल-सिद्धिर् अविलम्बेन भवत्य् अन्यत्र तु विलम्बेनेति
-विभागे को हेतुर् इत्य् आशङ्क्य सामग्री-भावाभावाभ्यामित्याह **मानुष इति।**
-मनुष्य-लोके कर्म-फल-सिद्धेः शैघ्र्यात्  
-तद् अभिमुखानां ज्ञानमार्गवैमुख्यं
-प्रायिकमित्युपसंहरति **तेषामिति।**
+॥4.12॥ अनुग्राह्याणां ज्ञान-कर्मानुरोधेन भगवता तेष्वनुग्रह-विधानात् तस्य रागद्वेषौ यदि न भवतस् तर्हि तस्य रागाद्य्-अभावाद् एव सर्वेषु प्राणिष्वनुग्रहेच्छा तुल्या प्राप्ता न च तस्यां सत्याम् एव फलस्याल्पीयसः संपादने सामर्थ्यं न तु भगवतो महतो मोक्षाख्यस्य फलस्य प्रदाने ऽशक्तिर् इति युक्तम् अप्रतिहत-ज्ञानेच्छा-क्रिया-शक्ति-मतस् तव सर्व-फल-प्रदान-सामर्थ्यात् तथाच यथोक्तानुजिघृक्षायां सत्यां त्वयि च यथोक्त-सामर्थ्यवति सति सर्वे फल्गुफलाद् अभ्युदयाद् विमुखा मोक्षमेवापेक्षमाणा ज्ञानेन त्वामेव किम् इति न प्रतिपद्येरन्निति चोदयति **यद् ईति।**
+
+</details>
+
+</details>
+
+  
+तेषां हि भिन्न-देवता-याजिनां फलाकाङ्क्षिणां क्षिप्रं शीघ्रं हि यस्मात् **मानुषे लोके** मनुष्य लोके हि शास्त्राधिकारः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By the specific statement, 'For, in the human world, success comes ickly,' the Lord shows that results of actions can accrue even in the other worlds.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि रागादि दोषोंका अभाव होनेके कारण सभी प्राणियोंपर आप ईश्वरकी दया समान है एवं आप सब फल देनेमें समर्थ भी हैं तो फिर सभी मनुष्य मुमुक्षु होकर यह सारा विश्व वासुदेवरूप है इस प्रकारके ज्ञानसे केवल आपको ही क्यों नहीं भजते इसका कारण सुन कर्मोंकी सिद्धि चाहनेवाले अर्थात् फलप्राप्तिकी कामना करनेवाले मनुष्य इस लोकमें इन्द्र अग्नि आदि देवोंकी पूजा किया करते हैं। श्रुतिमें कहा है कि जो अन्य देवताकी इस भावसे उपासना करता है कि वह ( देवता ) दूसरा है और मैं ( उपासक ) दूसरा हूँ वह कुछ नहीं जानता जैसे पशु होता है वैसे ही वह देवताओंका पशु है।
+
+</details>
+
+</details>
+
+  
+क्षिप्रं हि मानुषे लोके इति विशेषणात् अन्येष्व् अपि कर्मफलसिद्धिं दर्शयति भगवान्।   
+मानुषे लोके वर्णाश्रमादि-कर्माणि इति विशेषः  
+तेषां च वर्णाश्रमाद्य्-अधिकारि-कर्मणां फल**सिद्धिः** क्षिप्रं **भवति।  
+कर्म-जा** कर्मणो जाता॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसे उन भिन्नरूपसे देवताओंका पूजन करनेवाले फलेच्छुक मनुष्योंकी इस मनुष्यलोकमें ( कर्मसे उत्पन्न हुई ) सिद्धि शीघ्र ही हो जाती है क्योंकि मनुष्यलोकमें शास्त्रका अधिकार है ( यह विशेषता है )। क्षिप्रं हि मानुषे लोके इस वाक्यमें क्षिप्र विशेषणसे भगवान् अन्य लोकोंमें भी कर्मफलकी सिद्धि दिखलाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मोक्षापेक्षाभावात् तद् उपाय-भूत-ज्ञानाद् अपि वैमुख्याद् भगवत्-प्राप्त्य्-अभावे हेतुमभिदधानः समाधत्ते **शृण्व् इति।** कर्म-फल-सिद्धिम् इच्छता किम् इति मानुषे लोके देवता-पूजनम् इष्यते तत्राह **क्षिप्रं हीति।** कर्म-फल-संपत्त्य्-अर्थिनां यष्टृयष्टव्य-विभाग-दर्शिनां तद् दर्शने कारणम् आत्म-ज्ञानमित्य् अत्र  
+बृहद्-आरण्यक-श्रुति-मुदाहरति **अथेति।** अविद्या-प्रकरणोपक्रमार्थमथेत्युक्तम्। उपासनं भेददर्शनमित्य् अनूद्य कारणम् आत्माज्ञानं न तत्रेति दर्शयति **नेति।** यथास्मद्-आदीनां हल-वहनादिना पशुरुपकरोत्य् एवम् अज्ञो देवादीनां यागादिभिर् उपकरोतीत्याह **यथेति।** किम् इति ते फलाकाङ्क्षिणो भिन्न-देवता-याजिनो ज्ञान-मार्गं नापेक्षन्ते तत्रोत्तरार्धमुत्तरत्वेन योजयति **तेषामित्यादिना।** यस्माद् यथोक्तानाम् अधिकारिणां कर्म-प्रयुक्तं फलं लोक-विशेषे झटिति सिध्यति तस्मात्तेषां मोक्ष-मार्गाद् अस्ति वैमुख्यम् इत्यर्थः। मानुष-लोक-विशेषणं किमर्थमित्याशङ्क्याह **मनुष्य-लोके हीति।** लोकान्तरेषु तर्हि कर्म-फल-सिद्धिर् नास्तीत्याशङ्क्य  
+क्षि-प्रविशेषणस्य तात्पर्यम् आह **क्षिप्रम् इति।** क्वचित् कर्म-फल-सिद्धिर् अविलम्बेन भवत्य् अन्यत्र तु विलम्बेनेति विभागे को हेतुर् इत्य् आशङ्क्य सामग्री-भावाभावाभ्यामित्याह **मानुष इति।** मनुष्य-लोके कर्म-फल-सिद्धेः शैघ्र्यात्  
+तद् अभिमुखानां ज्ञानमार्गवैमुख्यं प्रायिकमित्युपसंहरति **तेषामिति।**
+
+</details>
+
+</details>
+
+  
+मानुषे एव लोके वर्णाश्रमादि-कर्माधिकारः  
+न अन्येषु लोकेषु इति नियमः किंनिमित्त  
+इति अथवा वर्णाश्रमादि-प्रविभागो पेताः मनुष्याः मम वर्त्म अनुवर्तन्ते सर्वशः इत्य् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The difference lies in this that, in the human world eligibility for \[Ast. and A.A. omit 'adhikara, elegibility for', and read karmani.-Tr.\] actions is according to castes, stages of life, etc. The fruition of the results of those actions of persons who are eligible according to castes, stages of life, etc. comes ickly.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पर मनुष्यलोकमें वर्णआश्रम आदिके कर्मोंका अधिकार है यह विशेषता है।
+
+</details>
+
+</details>
+
+  
+कस्मात् पुनः कारणात् नियमेन तवैव वर्त्म अनुवर्तन्ते न अन्यस्य इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What is the reason for the rule that the competence for rites and duties according to castes, stages of life, etc. obtains only in the human world, but not in the other worlds; Or:-It has been said, 'Human beings, having such divisions as castes, stages of life, etc., follow My path in every way.' For what reason, again, do they as a rule follow Your path alone, but not of others; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन वर्णाश्रम आदिमें अधिकार रखनेवालोंके कर्मोंकी कर्मजनित फलसिद्धि शीघ्र होती है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -229,5 +237,4 @@ They who long after success in actions sacrifice here to the Gods; for, soon in 
 मानुषे लोके क्षि-प्रसिद्धिर् भवतीति विशेषणान् मानुषेतर-लोकेष्व् अपि वर्णाश्रमादि-व्यवस्थाऽभावे ऽपि चिर-कालतः कर्म-फल-सिद्धिर् अस्तीति प्रतीयत इत्य् अर्थः ।  
 उत्तम-मध्यमाधम-वर्णाश्रमादि-वैचित्र्यं नैष्कर्म्य-निष्कास–काम्य-कर्म-वैचित्र्यं  
 कर्तृ-कर्त्राद्य्-अधिकारि-भेद-वैचित्र्यं च विदधतः तव वैषम्याद्य्-असिद्धिः कथम् इति तत्राह--
-</details>
 </details>

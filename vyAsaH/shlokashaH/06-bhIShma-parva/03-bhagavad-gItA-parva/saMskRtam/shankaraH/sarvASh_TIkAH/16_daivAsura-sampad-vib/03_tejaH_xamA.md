@@ -4,82 +4,141 @@ title = "03 तेजः क्षमा"
 
 <details><summary>शङ्करः</summary>
 
-॥16.3॥ --,**तेजः** प्रागल्भ्यं न त्वग्-गता दीप्तिः।  
-**क्षमा** आक्रुष्टस्य ताडितस्य वा अन्तर्विक्रियानुत्पत्तिः; उत्पन्नायां विक्रियायाम् उपशमन् अक्रोधः इति अवोचाम।  
-इत्थं क्षमायाः अक्रोधस्य च विशेषः।  
-**धृतिः** देहेन्द्रियेषु अवसादं प्राप्तेषु तस्य प्रतिषेधकः  
-अन्तःकरण-वृत्ति-विशेषः; येन उत्तम्भितानि करणानि देहश् च न अवसीदन्ति।  
-**शौचं** द्वि-विधं मृज्-जल-कृतं बाह्यम् आभ्यन्तरं च मनो-बुद्ध्योः नैर्मल्यं माया-रागादि-कालुष्याभावः एवं द्वि-विधं शौचम्।  
-**अद्रोहः** पर-जिघांसाभावः अहिंसनम्।  
-**नातिमानिता** अत्यर्थं मानः अतिमानः; सः यस्य विद्यते सः अतिमानी; तद् भावः अतिमानिता; तद् अभावः नातिमानिता आत्मनः पूज्यतातिशय-भावनाभाव इत्य् अर्थः।  
-**भवन्ति** अभयादीनि एतद् अन्तानि **संपदं अभिजातस्य।** किं विशिष्टां संपदम् **दैवीं** देवानां या संपत् ताम् अभिलक्ष्य जातस्य देव-विभूत्य्-अर्हस्य भाविकल्याणस्य इत्य् अर्थः; हे **भारत**॥  
-अथ इदानीं आसुरी संपत् उच्यते --,
-</details>
+॥16.3॥ --,**तेजः** प्रागल्भ्यं न त्वग्-गता दीप्तिः।   
+**क्षमा** आक्रुष्टस्य ताडितस्य वा अन्तर्विक्रियानुत्पत्तिः; उत्पन्नायां विक्रियायाम् उपशमन् अक्रोधः इति अवोचाम।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.3॥ --,**तेजः** प्रागल्भ्यं न त्वग्गता दीप्तिः। **क्षमा** आक्रुष्टस्य ताडितस्य वा अन्तर्विक्रियानुत्पत्तिः; उत्पन्नायां विक्रियायाम् उपशमन् अक्रोधः इति अवोचाम। इत्थं क्षमायाः अक्रोधस्य च विशेषः। **धृतिः** देहेन्द्रियेषु अवसादं प्राप्तेषु तस्य प्रतिषेधकः अन्तःकरणवृत्तिविशेषः; येन उत्तम्भितानि करणानि देहश्च न अवसीदन्ति। **शौचं** द्विविधं मृज्जलकृतं बाह्यम् आभ्यन्तरं च मनोबुद्ध्योः नैर्मल्यं मायारागादिकालुष्याभावः एवं द्विविधं शौचम्। **अद्रोहः** परजिघांसाभावः अहिंसनम्। **नातिमानिता** अत्यर्थं मानः अतिमानः; सः यस्य विद्यते सः अतिमानी; तद्भावः अतिमानिता; तदभावः नातिमानिता आत्मनः पूज्यतातिशयभावनाभाव इत्यर्थः। **भवन्ति** अभयादीनि एतदन्तानि **संपदं अभिजातस्य।** किं विशिष्टां संपदम् **दैवीं** देवानां या संपत् ताम् अभिलक्ष्य जातस्य देवविभूत्यर्हस्य भाविकल्याणस्य इत्यर्थः; हे **भारत**॥ अथ इदानीं आसुरी संपत् उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.3 Tajah, vigour, not the brightness of the skin; ksama, forgiveness,
-absence of internal perturbation when offened or assulated-absence of
-anger has been explained by us as the calming down of a perturbed mind;
-thus, forgiveness and absence of anger are distinguished; dhrtih,
-fortitude, a particular function of the mind which removes the tedium of
-the body and organs when they become exhausted, and being rejuvenated by
-which the body and organs do not feel any fatigue; saucam, purity-is of
-two kinds: external, with the help of earth and water; and internal, the
-cleanliness of mind and intellect, the absence of such impurities as
-trickery, attachment, etc.; purity of these two kinds; adrohah, freedom
-from malice, absence of the desire to injure others, absence of hatred;
-na-atimanita, absence of haughtiness-too much self-esteem (mana) is
-atimanah; one having that is atimani; its abstract form is atimanita;
-absence of that, na-atimanita, i.e., absence of the feeling of one's
-being too honourable. These (alities) beginning with fearlessness and
-ending with this, O scion of the Bharata dynasty, bhavanti, are; (the
-alities) abhijatasya, of one destined to have;-what kind of nature;-the
-daivim, divine; sampadam, nature-of one destined to have divine
-attributes, of one who is worthy of the excellence of the gods, i.e., of
-one who would be illustrations in future. Thereafter, the demoniacal
-nature is now being stated:
+16.3 Tajah, vigour, not the brightness of the skin; ksama, forgiveness, absence of internal perturbation when offened or assulated-absence of anger has been explained by us as the calming down of a perturbed mind; thus, forgiveness and absence of anger are distinguished; dhrtih, fortitude, a particular function of the mind which removes the tedium of the body and organs when they become exhausted, and being rejuvenated by which the body and organs do not feel any fatigue; saucam, purity-is of two kinds: external, with the help of earth and water; and internal, the cleanliness of mind and intellect, the absence of such impurities as trickery, attachment, etc.; purity of these two kinds; adrohah, freedom from malice, absence of the desire to injure others, absence of hatred; na-atimanita, absence of haughtiness-too much self-esteem (mana) is atimanah; one having that is atimani; its abstract form is atimanita; absence of that, na-atimanita, i.e., absence of the feeling of one's being too honourable.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.3॥ तथा --, तेज प्रागल्भ्य ( तेजस्विता ); चमड़ीकी चमक नहीं। क्षमा --
-गाली दी जाने या ताड़ना दी जानेपर भी अन्तःकरणमें विकार उत्पन्न न होना।
-उत्पन्न हुए विकारको शान्ति कर देना तो पहले अक्रोधके नामसे कह चुके हैं।
-क्षमा और अक्रोधका इतना ही भेद है। धृति शरीर और इन्द्रियादिमें थकावट
-उत्पन्न होनेपर; उस थकावटको हटानेवाली जो अन्तःकरणकी वृत्ति है; उसका नाम
-धृति है; जिसके द्वारा उत्साहित की हुई इन्द्रियाँ और शरीर कार्यमें नहीं
-थकते। शौच दो प्रकारकी शुद्धि; अर्थात् मिट्टी और जल आदिसे बाहरकी शुद्धि;
-एवं कपट और रागादिकी कालिमाका अभाव होकर मनबुद्धिकी निर्मलतारूप भीतरकी
-शुद्धि; इस प्रकार दो तरह की शुद्धि। अद्रोह -- दूसरेका घात करनेकी इच्छाका
-अभाव; यानी हिंसा न करना। अतिमानिताका अभाव अत्यन्त मानका नाम अतिमान है;
-वह जिसमें हो वह अतिमानी है; उसका भाव अतिमानिता है; उसका जो अभाव है वह
-नातिमानिता है; अर्थात् अपनेमें अतिशय पूज्य भावनाका न होना। हे भारत अभय
-से लेकर यहाँतकके ये सब लक्षण; सम्पत्तियुक्त उत्पन्न हुए पुरुषमें होते
-हैं। कैसी सम्पत्तिसे युक्त पुरुषमें होते हैं जो दैवी सम्पत्तिको साथ लेकर
-उत्पन्न हुआ है; अर्थात् जो देवताओंकी विभूतिका योग्य पात्र है और
-भविष्यमें जिसका कल्याण होना निश्चित है; उस पुरुषके ये लक्षण होते हैं।
+॥16.3॥ तथा --, तेज प्रागल्भ्य ( तेजस्विता ); चमड़ीकी चमक नहीं। क्षमा -- गाली दी जाने या ताड़ना दी जानेपर भी अन्तःकरणमें विकार उत्पन्न न होना।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.3॥ दैवीं संपदं प्राप्तस्य विशेषणान्तराण्यपि सन्तीत्याह --
-**किञ्चेति।** व्यावर्त्यं कीर्तयति -- **नेति।** अध्यात्माधिकारादिति
-शेषः। क्षमाक्रोधयोरेकार्थत्वेन पौनरुक्त्यमाशङ्क्य परिहरति --
-**उत्पन्नायामिति।** तयोरेवं विशेषादपौनरुक्त्यं फलतीत्याह --
-**इत्थमिति।** वृत्तिविशेषमेव विशदयति -- **येनेति।** शौचस्य द्वैविध्यमेव
-प्रकटयति -- **मृज्जलेत्यादिना।** नैर्मल्यमेव स्फोरयति -- **मायेति।**
-उक्तमुपसंहरति -- **एवमिति।** अतिमानित्वाभावमेव व्यनक्ति -- **आत्मन
-इति।** कस्यैतानि विशेषणानीत्यपेक्षायामाह -- **भवन्तीति।** साधकस्य
-मनुष्यदेहस्थस्यैव कथं दैवीं संपदमभिलक्ष्य जातत्वमित्याशङ्क्याह --
-**दैवीति।**
+॥16.3॥ दैवीं संपदं प्राप्तस्य विशेषणान्तराण्यपि सन्तीत्याह -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+इत्थं क्षमायाः अक्रोधस्य च विशेषः।   
+**धृतिः** देहेन्द्रियेषु अवसादं प्राप्तेषु तस्य प्रतिषेधकः  
+अन्तःकरण-वृत्ति-विशेषः; येन उत्तम्भितानि करणानि देहश् च न अवसीदन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उत्पन्न हुए विकारको शान्ति कर देना तो पहले अक्रोधके नामसे कह चुके हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्यावर्त्यं कीर्तयति -- **नेति।** अध्यात्माधिकारादिति शेषः।
+
+</details>
+
+</details>
+
+  
+**शौचं** द्वि-विधं मृज्-जल-कृतं बाह्यम् आभ्यन्तरं च मनो-बुद्ध्योः नैर्मल्यं माया-रागादि-कालुष्याभावः एवं द्वि-विधं शौचम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+These (alities) beginning with fearlessness and ending with this, O scion of the Bharata dynasty, bhavanti, are; (the alities) abhijatasya, of one destined to have;-what kind of nature;-the daivim, divine; sampadam, nature-of one destined to have divine attributes, of one who is worthy of the excellence of the gods, i.e., of one who would be illustrations in future.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्षमा और अक्रोधका इतना ही भेद है। धृति शरीर और इन्द्रियादिमें थकावट उत्पन्न होनेपर; उस थकावटको हटानेवाली जो अन्तःकरणकी वृत्ति है; उसका नाम धृति है; जिसके द्वारा उत्साहित की हुई इन्द्रियाँ और शरीर कार्यमें नहीं थकते। शौच दो प्रकारकी शुद्धि; अर्थात् मिट्टी और जल आदिसे बाहरकी शुद्धि; एवं कपट और रागादिकी कालिमाका अभाव होकर मनबुद्धिकी निर्मलतारूप भीतरकी शुद्धि; इस प्रकार दो तरह की शुद्धि।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्षमाक्रोधयोरेकार्थत्वेन पौनरुक्त्यमाशङ्क्य परिहरति -- **उत्पन्नायामिति।** तयोरेवं विशेषादपौनरुक्त्यं फलतीत्याह -- **इत्थमिति।** वृत्तिविशेषमेव विशदयति -- **येनेति।**
+
+</details>
+
+</details>
+
+  
+**अद्रोहः** पर-जिघांसाभावः अहिंसनम्।   
+**नातिमानिता** अत्यर्थं मानः अतिमानः; सः यस्य विद्यते सः अतिमानी; तद् भावः अतिमानिता; तद् अभावः नातिमानिता आत्मनः पूज्यतातिशय-भावनाभाव इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अद्रोह -- दूसरेका घात करनेकी इच्छाका अभाव; यानी हिंसा न करना। अतिमानिताका अभाव अत्यन्त मानका नाम अतिमान है; वह जिसमें हो वह अतिमानी है; उसका भाव अतिमानिता है; उसका जो अभाव है वह नातिमानिता है; अर्थात् अपनेमें अतिशय पूज्य भावनाका न होना।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शौचस्य द्वैविध्यमेव प्रकटयति -- **मृज्जलेत्यादिना।** नैर्मल्यमेव स्फोरयति -- **मायेति।**
+
+</details>
+
+</details>
+
+  
+**भवन्ति** अभयादीनि एतद् अन्तानि **संपदं अभिजातस्य।** किं विशिष्टां संपदम् **दैवीं** देवानां या संपत् ताम् अभिलक्ष्य जातस्य देव-विभूत्य्-अर्हस्य भाविकल्याणस्य इत्य् अर्थः; हे **भारत**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे भारत अभय से लेकर यहाँतकके ये सब लक्षण; सम्पत्तियुक्त उत्पन्न हुए पुरुषमें होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तमुपसंहरति -- **एवमिति।** अतिमानित्वाभावमेव व्यनक्ति -- **आत्मन इति।**
+
+</details>
+
+</details>
+
+  
+अथ इदानीं आसुरी संपत् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thereafter, the demoniacal nature is now being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसी सम्पत्तिसे युक्त पुरुषमें होते हैं जो दैवी सम्पत्तिको साथ लेकर उत्पन्न हुआ है; अर्थात् जो देवताओंकी विभूतिका योग्य पात्र है और भविष्यमें जिसका कल्याण होना निश्चित है; उस पुरुषके ये लक्षण होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कस्यैतानि विशेषणानीत्यपेक्षायामाह -- **भवन्तीति।** साधकस्य मनुष्यदेहस्थस्यैव कथं दैवीं संपदमभिलक्ष्य जातत्वमित्याशङ्क्याह -- **दैवीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -238,5 +297,4 @@ Energy, forgiveness, fortitude, purity, absence of hatred, absence of pride; the
 स एव प्रत्यगभिन्न-ब्रह्म-ज्ञानाधिकारी, नेतर इत्य् अर्थः ।  
 ज्ञानाधिकारि-निर्देशार्थं दैवीं संपदम् उक्त्वा  
 तद् अनधिकारिणं निर्देष्टुमासुरीं संपदमाचष्टे—
-</details>
 </details>

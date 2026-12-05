@@ -4,59 +4,97 @@ title = "17 अविभक्तञ् च"
 
 <details><summary>शङ्करः</summary>
 
-॥13.17॥ --,**अविभक्तं च** प्रतिदेहं व्योमवत् तद् एकम्।  
+॥13.17॥ --,**अविभक्तं च** प्रतिदेहं व्योमवत् तद् एकम्।   
 **भूतेषु** सर्वप्राणिषु **विभक्तम् इव च स्थितं**  
-देहेष्व् एव विभाव्यमानत्वात्।  
-**भूत-भर्तृ च** भूतानि बिभर्तीति **तत् ज्ञेयं** भूत-भर्तृ च स्थिति-काले।  
-प्रलय-काले **गृसिष्णु** ग्रसनशीलम्।  
-उत्पत्ति-काले **प्रभविष्णु च** प्रभवन-शीलं यथा रज्जवादिः सर्पादेः मिथ्याकल्पितस्य॥  
-किञ्च; सर्वत्र विद्यमानम् अपि सत् न उपलभ्यते चेत्; ज्ञेयं तमः तर्हि न।  
-किं तर्हि --,
-</details>
+देहेष्व् एव विभाव्यमानत्वात्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.17॥ --,**अविभक्तं च** प्रतिदेहं व्योमवत् तदेकम्। **भूतेषु** सर्वप्राणिषु **विभक्तमिव च स्थितं** देहेष्वेव विभाव्यमानत्वात्। **भूतभर्तृ च** भूतानि बिभर्तीति **तत् ज्ञेयं** भूतभर्तृ च स्थितिकाले। प्रलयकाले **गृसिष्णु** ग्रसनशीलम्। उत्पत्तिकाले **प्रभविष्णु च** प्रभवनशीलं यथा रज्जवादिः सर्पादेः मिथ्याकल्पितस्य॥ किञ्च; सर्वत्र विद्यमानमपि सत् न उपलभ्यते चेत्; ज्ञेयं तमः तर्हि न। किं तर्हि --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.17 And further, tat, that; jneyam, Knowable; though avibhaktam,
-undivided, remaining the same in all beings like space; iva sthitam,
-appears to be existing; as vibhaktam, divided; bhutesu, in all beings,
-because It is perceived as existing in the bodies themselves. And just
-as a rope etc. are with regard to a snake etc. That are falsely
-imagined, similarly that Knowable is bhutabhartr, the sustainer of all
-beings, sinced It sustains all during the period of their existence;
-grasisnu, the devourer, at the time of dissolution; and prabhavisnu, the
-originator, at the time of creation. Further, it the Knowable is not
-perceived though existing everywhere, then It is darkness; Not! What
-then;
+13.17 And further, tat, that; jneyam, Knowable; though avibhaktam, undivided, remaining the same in all beings like space; iva sthitam, appears to be existing; as vibhaktam, divided; bhutesu, in all beings, because It is perceived as existing in the bodies themselves.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.17॥ तथा --, वह ज्ञेय प्रत्येक शरीरमें आकाशके समान अविभक्त और एक है।
-तो भी समस्त प्राणियोंमें विभक्त हुआसा स्थित है क्योंकि उसकी प्रतीति
-शरीरोंमें ही हो रही है। तथा वह ज्ञेय स्थितिकालमें भूतभर्तृ -- भूतोंका
-धारणपोषण करनेवाला; प्रलयकालमें ग्रसिष्णु -- सबका संहार करनेवाला और
-उत्पत्तिके समय प्रभविष्णु -- सबको उत्पन्न करनेवाला है; जैसे कि
-मिथ्याकल्पित सर्पादिके ( उत्पत्ति; स्थिति और नाशके कारण ) रज्जु आदि होते
-हैं।
+॥13.17॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.16॥ ज्ञेयस्यास्तित्वे हेत्वन्तरमाह -- **किञ्चेति।** तद्धि प्रतिदेहं
-नभोवदेकं तद्भेदे मानाभावाद्भिन्नत्वे च घटवदनात्मत्वापातादतोऽद्वितीयं
-सर्वत्र प्रत्यग्भूतं ज्ञेयं नास्तीत्यतिसाहसमित्याह -- **अविभक्तं चेति।**
-कथं तर्हि देहादेर्भेदधीरित्याशङ्क्य कल्पनयेत्याह -- **भूतेष्विति।** तत्र
-हेतुः -- **देहेष्विति।** कार्याणां स्थितिहेतुत्वाच्च ज्ञेयमस्तीत्याह --
-**भूतेति।** निमित्तोपादानतया तेषां प्रलये प्रभवे च कारणत्वाच्च
-तदस्तीत्याह -- **प्रलयेति।** तर्हि,कार्यकारणत्वस्य
-वस्तुत्वान्नाद्वैतमित्याशङ्क्याह -- **यथेति।**
+॥13.16॥ ज्ञेयस्यास्तित्वे हेत्वन्तरमाह -- **किञ्चेति।** तद्धि प्रतिदेहं नभोवदेकं तद्भेदे मानाभावाद्भिन्नत्वे च घटवदनात्मत्वापातादतोऽद्वितीयं सर्वत्र प्रत्यग्भूतं ज्ञेयं नास्तीत्यतिसाहसमित्याह -- **अविभक्तं चेति।**
+
+</details>
+
+</details>
+
+  
+**भूत-भर्तृ च** भूतानि बिभर्तीति **तत् ज्ञेयं** भूत-भर्तृ च स्थिति-काले।   
+प्रलय-काले **गृसिष्णु** ग्रसनशीलम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And just as a rope etc. are with regard to a snake etc. That are falsely imagined, similarly that Knowable is bhutabhartr, the sustainer of all beings, sinced It sustains all during the period of their existence; grasisnu, the devourer, at the time of dissolution; and prabhavisnu, the originator, at the time of creation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, वह ज्ञेय प्रत्येक शरीरमें आकाशके समान अविभक्त और एक है।
+
+</details>
+
+</details>
+
+  
+उत्पत्ति-काले **प्रभविष्णु च** प्रभवन-शीलं यथा रज्जवादिः सर्पादेः मिथ्याकल्पितस्य॥   
+किञ्च; सर्वत्र विद्यमानम् अपि सत् न उपलभ्यते चेत्; ज्ञेयं तमः तर्हि न।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further, it the Knowable is not perceived though existing everywhere, then It is darkness; Not!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो भी समस्त प्राणियोंमें विभक्त हुआसा स्थित है क्योंकि उसकी प्रतीति शरीरोंमें ही हो रही है। तथा वह ज्ञेय स्थितिकालमें भूतभर्तृ -- भूतोंका धारणपोषण करनेवाला; प्रलयकालमें ग्रसिष्णु -- सबका संहार करनेवाला और उत्पत्तिके समय प्रभविष्णु -- सबको उत्पन्न करनेवाला है; जैसे कि मिथ्याकल्पित सर्पादिके ( उत्पत्ति; स्थिति और नाशके कारण ) रज्जु आदि होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं तर्हि देहादेर्भेदधीरित्याशङ्क्य कल्पनयेत्याह -- **भूतेष्विति।** तत्र हेतुः -- **देहेष्विति।** कार्याणां स्थितिहेतुत्वाच्च ज्ञेयमस्तीत्याह -- **भूतेति।**
+
+</details>
+
+</details>
+
+  
+किं तर्हि --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What then;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+निमित्तोपादानतया तेषां प्रलये प्रभवे च कारणत्वाच्च तदस्तीत्याह -- **प्रलयेति।** तर्हि,कार्यकारणत्वस्य वस्तुत्वान्नाद्वैतमित्याशङ्क्याह -- **यथेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -249,5 +287,4 @@ The Light even of lights, That is said to be beyond darkness. Knowledge, the Kno
 न च कार्य-कारणयोर् भेदात् नाद्वैत-सिद्धिर् इति वाच्यम् ।  
 कार्य-मात्रस्य कारण-विवर्त्तत्वात् यथा ऽनुवृत्तरज्जौ व्यावृत्तसर्पादिकमनुवृत्तरज्जु-व्यतिरेकेण निरूपयितुम् अशक्यम्, तथैवानुवृत्त-ब्रह्मातिरेकेण व्यावृत्त-कार्य-जातस्य निरूपयितुमशक्यत्वात् नाद्वैतत्त्व-व्याहृतिर् इत्यर्थः ।  
 इतश् च क्षेत्रज्ञस्य सर्वावभासकत्वेन तमसः परत्वेन ज्ञेयत्वं स्फुटयति—
-</details>
 </details>

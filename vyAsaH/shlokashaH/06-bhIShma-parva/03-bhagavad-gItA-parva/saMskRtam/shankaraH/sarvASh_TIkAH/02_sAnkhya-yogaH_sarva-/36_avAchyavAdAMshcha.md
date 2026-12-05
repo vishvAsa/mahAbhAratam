@@ -4,53 +4,63 @@ title = "36 अवाच्यवादांश्च बहून्"
 
 <details><summary>शङ्करः</summary>
 
-॥2.36॥  
+॥2.36॥   
   
 **अवाच्य-वादान्** अवक्तव्य-वादां**श्च बहून्** अनेक-प्रकारान् **वदिष्यन्ति  
 तव अहिताः** शत्रवः **निन्दन्तः** कुत्सयन्तः **  
-तव** त्वदीयं **सामर्थ्यं** निवातक-वचादि-युद्ध-निमित्तम्।  
-ततः तस्मात् निन्दा-प्राप्तेर् दुःखात् **दुःखतरं नु किम्** ततः कष्टतरं दुःखं नास्तीत्यर्थः॥  
-युद्धे पुनः क्रियमाणे कर्णादिभिः
-</details>
+तव** त्वदीयं **सामर्थ्यं** निवातक-वचादि-युद्ध-निमित्तम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.36॥  
-  
-**अवाच्यवादान्** अवक्तव्यवादां**श्च बहून्** अनेकप्रकारान् **वदिष्यन्ति तव अहिताः** शत्रवः **निन्दन्तः** कुत्सयन्तः **तव** त्वदीयं **सामर्थ्यं** निवातकवचादियुद्धनिमित्तम्। ततः तस्मात् निन्दाप्राप्तेर्दुःखात् **दुःखतरं नु किम्** ततः कष्टतरं दुःखं नास्तीत्यर्थः॥  
-युद्धे पुनः क्रियमाणे कर्णादिभिः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.36 Ca, and besieds; tava, your; ahitah, enemies; vadisyanti, will
-speak; bahun, many, various kinds of; avacya-vadan, indecent words,
-unutterable words; nindantah, while denigrating, scorning; tava, your;
-samarthyam, might earned from battles against Nivatakavaca and others.
-Therefore, kim nu, what can be; duhkhataram, more painful; tatah, than
-that, than the sorrow arising from being scorned; That is to say, there
-is no greater pain than it.
+2.36 Ca, and besieds; tava, your; ahitah, enemies; vadisyanti, will speak; bahun, many, various kinds of; avacya-vadan, indecent words, unutterable words; nindantah, while denigrating, scorning; tava, your; samarthyam, might earned from battles against Nivatakavaca and others.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.36॥ तथा  
   
-वे तेरे शत्रुगण निवातकवचादिके साथ युद्ध करनेमें दिखलाये हुए तेरे
-सामर्थ्यकी निन्दा करते हुए बहुतसे अनेक प्रकारके न कहने योग्य वाक्य भी
-तुझे कहेंगे।  
-उस निन्दाजनित दुःखसे अधिक बड़ा दुःख क्या है अर्थात् उससे अधिक कष्टकर कोई
-भी दुःख नहीं है।
+वे तेरे शत्रुगण निवातकवचादिके साथ युद्ध करनेमें दिखलाये हुए तेरे सामर्थ्यकी निन्दा करते हुए बहुतसे अनेक प्रकारके न कहने योग्य वाक्य भी तुझे कहेंगे।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.36॥ इतश् च मा त्वं युद्धाद् उपरमं कार्षीर् इत्याह **किञ्चेति।** ननु
-भीष्मद्रोणादिवध-प्रयुक्तं कष्टतरं दुःखम् असहमानो युद्धान् निवृत्तः
-स्व-सामर्थ्य-निन्दनादि शत्रुकृतं सोढुं शक्ष्यामीत्याशङ्क्याह **तत इति।  
+॥2.36॥ इतश् च मा त्वं युद्धाद् उपरमं कार्षीर् इत्याह **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+ततः तस्मात् निन्दा-प्राप्तेर् दुःखात् **दुःखतरं नु किम्** ततः कष्टतरं दुःखं नास्तीत्यर्थः॥   
+युद्धे पुनः क्रियमाणे कर्णादिभिः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, kim nu, what can be; duhkhataram, more painful; tatah, than that, than the sorrow arising from being scorned; That is to say, there is no greater pain than it.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस निन्दाजनित दुःखसे अधिक बड़ा दुःख क्या है अर्थात् उससे अधिक कष्टकर कोई भी दुःख नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु भीष्मद्रोणादिवध-प्रयुक्तं कष्टतरं दुःखम् असहमानो युद्धान् निवृत्तः स्व-सामर्थ्य-निन्दनादि शत्रुकृतं सोढुं शक्ष्यामीत्याशङ्क्याह **तत इति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -147,5 +157,4 @@ Thy enemies, too, scorning thy power, will talk many abusive words. What is more
 किंचात् स्मात् प्रदेशान्निर्गच्छन्तं पलायमानम् अपि च त्वामेते स्तम्भयेयुः प्रसह्य-गृहीत्वा चोपहसेयुः शृण्व्-अन्त एव च त्वां वाक्-पारुष्यम् आलब्यभूयोभिः कटु-शब्दैर् भर्त्सयेयुस् तदा ते हृदयं स्फुटितं भवेत्  
 तद् अपेक्षयेदानीमेव शौर्यम् आलम्ब्य कुतो न युध्यते।  
 एते पराजिताश् चेद् राज्यम् उपभोक्तव्यं भवति॥३६॥
-</details>
 </details>

@@ -7,45 +7,29 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 ॥9.23॥ --,**ये ऽपि अन्य-देवताभक्ताः** अन्यासु देवतासु भक्ताः  
 अन्य-देवताभक्ताः सन्तः **यजन्ते** पूजयन्ति **श्रद्धया** आस्तिक्य-बुद्ध्या **अन्विताः** अनुगताः; **  
 ते ऽपि माम् एव कौन्तेय यजन्ति अविधि-पूर्वकम्** अविधिः अज्ञानं तत्पूर्वकं यजन्ते इत्यर्थः॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.23॥ --,**येऽपि अन्यदेवताभक्ताः** अन्यासु देवतासु भक्ताः अन्यदेवताभक्ताः सन्तः **यजन्ते** पूजयन्ति **श्रद्धया** आस्तिक्यबुद्ध्या **अन्विताः** अनुगताः; **तेऽपि मामेव कौन्तेय यजन्ति अविधिपूर्वकम्** अविधिः अज्ञानं तत्पूर्वकं यजन्ते इत्यर्थः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.23 Api, even; ye, those who; anya-devata-bhaktah, being devoted to
-tother deities; and anvitah sraddhaya, endowed with faith; yajante,
-worship (them), te api, they also; O son of Kunti, yajanti, worship;
-mam, Me; eva, alone; (though) avidhi-purvakam, following the wrong
-method. Avidhi implies ignorance. So the idea is that they worship (Me)
-ignorantly. 'How it is that they worship (Me) ignorantly;' \[i.e. the
-worshippers of other deities worship them knowingly, and hence, how can
-the estion of their ignorance arise;\] This is being answered: Because-
+9.23 Api, even; ye, those who; anya-devata-bhaktah, being devoted to tother deities; and anvitah sraddhaya, endowed with faith; yajante, worship (them), te api, they also; O son of Kunti, yajanti, worship; mam, Me; eva, alone; (though) avidhi-purvakam, following the wrong method. Avidhi implies ignorance. So the idea is that they worship (Me) ignorantly. 'How it is that they worship (Me) ignorantly;' \[i.e. the worshippers of other deities worship them knowingly, and hence, how can the estion of their ignorance arise;\] This is being answered: Because-
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.23॥ यदि कहो कि अन्य देव भी आप ही हैं; अतः उनके भक्त भी आपहीका पूजन
-करते हैं तो यह बात ठीक है --, जो कोई अन्य देवोंके भक्त -- अन्य
-देवताओंमें भक्ति रखनेवाले; श्रद्धासे -- आस्तिकबुद्धिसे युक्त हुए (उनका )
-पूजन करते हैं; हे कुन्तीपुत्र वे भी मेरा ही पूजन कहते हैं ( परंतु )
-अविधिपूर्वक ( करते हैं )। अविधि अज्ञानको करते हैं; सो वे अज्ञानपूर्वक
-मेरा पूजन करते हैं।
+॥9.23॥ यदि कहो कि अन्य देव भी आप ही हैं; अतः उनके भक्त भी आपहीका पूजन करते हैं तो यह बात ठीक है --, जो कोई अन्य देवोंके भक्त -- अन्य देवताओंमें भक्ति रखनेवाले; श्रद्धासे -- आस्तिकबुद्धिसे युक्त हुए (उनका ) पूजन करते हैं; हे कुन्तीपुत्र वे भी मेरा ही पूजन कहते हैं ( परंतु ) अविधिपूर्वक ( करते हैं )। अविधि अज्ञानको करते हैं; सो वे अज्ञानपूर्वक मेरा पूजन करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.23॥ तत्तद्देवतात्मना परस्यैवात्मनः
-स्थित्यभ्युपगमाद्देवतान्तरपराणामपि
-भगवच्छरणत्वाविशेषात्तदेकनिष्ठत्वमकिंचित्करमिति मन्वानः शङ्कते --
-**नन्विति।** उक्तमङ्गीकृत्य परिहरति -- **सत्यमित्यादिना।**
-देवतान्तरयाजिनां भगवद्याजिभ्यो विशेषमाह -- **अविधीति।** तद्व्याकरोति --
-**अविधिरिति।**
+॥9.23॥ तत्तद्देवतात्मना परस्यैवात्मनः स्थित्यभ्युपगमाद्देवतान्तरपराणामपि भगवच्छरणत्वाविशेषात्तदेकनिष्ठत्वमकिंचित्करमिति मन्वानः शङ्कते -- **नन्विति।** उक्तमङ्गीकृत्य परिहरति -- **सत्यमित्यादिना।** देवतान्तरयाजिनां भगवद्याजिभ्यो विशेषमाह -- **अविधीति।** तद्व्याकरोति -- **अविधिरिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -119,5 +103,4 @@ Even those who, devoted to other Gods, worship Them with faith, worship Myself, 
 धीः विधिर् ज्ञानं तद् विपरीतम् अविधिः मदज्ञानम्, तत्-पूर्वकं यतो यजन्त्यतः ते गतागत-लक्षणं संसारं लभन्ते ।  
 न मां प्रत्यग्-अभिन्न–ब्रह्म-रूपम्, मत्-प्राप्तेः मज्-ज्ञान-गम्यत्वादित्यर्थः ।  
 पूर्व-श्लोके यो ऽर्थो ऽभिहितः तम् एव पुनर्विऋणोति—
-</details>
 </details>

@@ -5,36 +5,29 @@ title = "13 तत्रैकस्थञ्"
 <details><summary>शङ्करः</summary>
 
 ॥11.13॥ --,**तत्र** तस्मिन् विश्वरूपे एकस्मिन् स्थितम् **एकस्थं जगत् कृत्स्नं प्रविभक्तम् अनेकधा** देव-पितृ-मनुष्यादि-भेदैः **अपश्यत्** दृष्टवान् **देवदेवस्य** हरेः **शरीरे पाण्डवः** अर्जुनः **तदा**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.13॥ --,**तत्र** तस्मिन् विश्वरूपे एकस्मिन् स्थितम् **एकस्थं जगत् कृत्स्नं प्रविभक्तम् अनेकधा** देवपितृमनुष्यादिभेदैः **अपश्यत्** दृष्टवान् **देवदेवस्य** हरेः **शरीरे पाण्डवः** अर्जुनः **तदा**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.13 Tada, at that time; pandavah, Pandava, Arjuna; apasyat, saw;
-tatra, there, in that Cosmic form; sarire, in the body; devadevasya, of
-the God of gods, of Hari; krtsnam, the whole; jagat, Universe; anekadha,
-deversely; pravibhaktam, differentiated-into groups of gods, manes,
-human beings, and others; ekastham, united in the one (Consmic form).
+11.13 Tada, at that time; pandavah, Pandava, Arjuna; apasyat, saw; tatra, there, in that Cosmic form; sarire, in the body; devadevasya, of the God of gods, of Hari; krtsnam, the whole; jagat, Universe; anekadha, deversely; pravibhaktam, differentiated-into groups of gods, manes, human beings, and others; ekastham, united in the one (Consmic form).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.13॥ तथा --, उस समय पाण्डुपुत्र अर्जुनने देव; पितृ और मनुष्यादि
-भेदसे अनेक प्रकार विभक्त हुए समस्त जगत्को उस विश्वरूप देवाधिदेव हरिके
-शरीरमें ही एकत्र स्थित देखा।
+॥11.13॥ तथा --, उस समय पाण्डुपुत्र अर्जुनने देव; पितृ और मनुष्यादि भेदसे अनेक प्रकार विभक्त हुए समस्त जगत्को उस विश्वरूप देवाधिदेव हरिके शरीरमें ही एकत्र स्थित देखा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.13॥ न केवलम् उक्तमेवार्जुनो दृष्टवान् किंतु तत्रैव विश्वरूपे सर्वं
-जगद् एकस्मिन्नवस्थितमनुभूतवानित्याह -- **किञ्चेति।** तदा विश्वरूपस्य
-भगवद्-रूपस्य दर्शन-दशायामित्यर्थः।
+॥11.13॥ न केवलम् उक्तमेवार्जुनो दृष्टवान् किंतु तत्रैव विश्वरूपे सर्वं जगद् एकस्मिन्नवस्थितमनुभूतवानित्याह -- **किञ्चेति।** तदा विश्वरूपस्य भगवद्-रूपस्य दर्शन-दशायामित्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -115,5 +108,4 @@ There, in the body of the God of Gods, the son of Pâṇḍu then beheld the who
 तत्रेति ।  
 पाण्डवो ऽर्जुनस् तदा विश्वरूप-दर्शन-समये देवदेवस्य विश्वरूप-धरस्य भगवतः शरीरे तत्र शरीरैकदेशे तिष्ठतीत्येक-स्थमनेकधा देवर्षिमनुष्यादिभेदतः प्रविभक्तं चेतनाचेतनात्मकं कृत्स्नं जगदपश्यत् सम्यग् अनुभूतवानित्यर्थः ।  
 तद् अपरोक्षानन्तरं किं कृतवानित्यपेक्षायामाह—
-</details>
 </details>

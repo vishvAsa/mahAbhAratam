@@ -6,55 +6,57 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 
 ॥11.33॥ --,**तस्मात् त्वम् उत्तिष्ठ** भीष्म-प्रभृतयः  
 अतिरथाः अजेयाः देवैर् अपि; अर्जुनेन जिताः  
-इति **यशः लभस्व** केवलं पुण्यैः हि तत् प्राप्यते।  
-**जित्वा शत्रून्** दुर्योधन-प्रभृतीन् **भुङ्क्ष्व राज्यं** समृद्धम् असपत्नम् अकण्टकम्।  
-**मया एव एते निहताः** निश्चयेन हताः प्राणैः वियोजिताः **पूर्वम् एव।  
-निमित्त-मात्रं भव** त्वं हे **सव्यसाचिन्;** सव्येन वामेनापि हस्तेन शराणां क्षेप्ता सव्यसाची इति उच्यते अर्जुनः॥
-</details>
+इति **यशः लभस्व** केवलं पुण्यैः हि तत् प्राप्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.33॥ --,**तस्मात् त्वम् उत्तिष्ठ** भीष्मप्रभृतयः अतिरथाः अजेयाः देवैरपि; अर्जुनेन जिताः इति **यशः लभस्व** केवलं पुण्यैः हि तत् प्राप्यते। **जित्वा शत्रून्** दुर्योधनप्रभृतीन् **भुङ्क्ष्व राज्यं** समृद्धम् असपत्नम् अकण्टकम्। **मया एव एते निहताः** निश्चयेन हताः प्राणैः वियोजिताः **पूर्वमेव। निमित्तमात्रं भव** त्वं हे **सव्यसाचिन्;** सव्येन वामेनापि हस्तेन शराणां क्षेप्ता सव्यसाची इति उच्यते अर्जुनः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.33 Tasmat, therefore; tvam, you; uttistha, rise up; (and) labhasva,
-gain; the yasah, fame, that Arjuna has conered the Atirathas
-\[Atiratha-see note under 1.4.6.-Tr.\], Bhisma, Drona and others, who
-are unconerable even by the gods. Such fame can be acired only by
-virtuous actions. Jitva, by defeating; satrun, the enemies, Duryodhana
-and others; bhunksva, enjoy; a rajyam, kingdom; that is samrddham,
-propersous, free from enemies and obstacles. Ete, these; nihatah, have
-been definitely killed, made lifeless; eva maya, verily by Me; eva
-purvam, even earlier. Bhava, be you; nimitta-matram, merely an
-instrument, O Savyasachin. Arjuna was called so because he could shoot
-arrows even with his left hand.
+11.33 Tasmat, therefore; tvam, you; uttistha, rise up; (and) labhasva, gain; the yasah, fame, that Arjuna has conered the Atirathas \[Atiratha-see note under 1.4.6.-Tr.\], Bhisma, Drona and others, who are unconerable even by the gods. Such fame can be acired only by virtuous actions.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.33॥ क्योंकि ऐसा है --, इसलिये तू खड़ा हो और देवोंसे भी न जीते
-जानेवाले भीष्म; द्रोण आदि महारथियोंको अर्जुनने जीत लिया ऐसे निर्मल यशको
-लाभ कर। ऐसा यश पुण्योंसे ही मिलता है। दुर्योधनादि शत्रुओंको जीतकर
-समृद्धिसम्पन्न निष्कण्टक राज्य भोग। ये सब ( शूरवीर ) मेरेद्वारा
-निःसन्देह पहले ही मारे हुए हैं अर्थात् प्राणविहीन किये हुए हैं। हे
-सव्यसाचिन् तू केवल निमित्तमात्र बन जा। बायें हाथसे भी बाण चलानेका अभ्यास
-होनेके कारण अर्जुन सव्यसाची कहलाता है।
+॥11.33॥ क्योंकि ऐसा है --, इसलिये तू खड़ा हो और देवोंसे भी न जीते जानेवाले भीष्म; द्रोण आदि महारथियोंको अर्जुनने जीत लिया ऐसे निर्मल यशको लाभ कर। ऐसा यश पुण्योंसे ही मिलता है। दुर्योधनादि शत्रुओंको जीतकर समृद्धिसम्पन्न निष्कण्टक राज्य भोग।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.33॥ तवौदासीन्येऽपि प्रतिकूलानीकस्था मत्प्रातिकूल्यादेव न
-भविष्यन्तीत्येवं यस्मान्निश्चितं तस्मात्त्वदौदासीन्यमकिंचित्करमित्याह --
-**यस्मादिति।** उत्तिष्ठ युद्धायोन्मुखीभवेत्यर्थः। यशोलाभमभिनयति --
-**भीष्मेति।** किं तेनापुमर्थेनेत्याशङ्क्याह -- **पुण्यैरिति।**
-राज्यभोगेऽपेक्षिते किमनपेक्षितेनेत्याशङ्क्याह -- **जित्वेति।**
-भीष्मादिष्वतिरथेषु सत्सु कुतो जयाशङ्केत्याशङ्क्याह -- **मयैवैत इति।**
-तर्हि मृतमारणार्थं न मे प्रवृत्तिस्तत्राह -- **निमित्तेति।** सव्यसाचीपदं
-विभजते -- **वामेनेति।**
+॥11.33॥ तवौदासीन्येऽपि प्रतिकूलानीकस्था मत्प्रातिकूल्यादेव न भविष्यन्तीत्येवं यस्मान्निश्चितं तस्मात्त्वदौदासीन्यमकिंचित्करमित्याह -- **यस्मादिति।** उत्तिष्ठ युद्धायोन्मुखीभवेत्यर्थः। यशोलाभमभिनयति -- **भीष्मेति।** किं तेनापुमर्थेनेत्याशङ्क्याह -- **पुण्यैरिति।**
+
+</details>
+
+</details>
+
+  
+**जित्वा शत्रून्** दुर्योधन-प्रभृतीन् **भुङ्क्ष्व राज्यं** समृद्धम् असपत्नम् अकण्टकम्।   
+**मया एव एते निहताः** निश्चयेन हताः प्राणैः वियोजिताः **पूर्वम् एव।  
+निमित्त-मात्रं भव** त्वं हे **सव्यसाचिन्;** सव्येन वामेनापि हस्तेन शराणां क्षेप्ता सव्यसाची इति उच्यते अर्जुनः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Jitva, by defeating; satrun, the enemies, Duryodhana and others; bhunksva, enjoy; a rajyam, kingdom; that is samrddham, propersous, free from enemies and obstacles. Ete, these; nihatah, have been definitely killed, made lifeless; eva maya, verily by Me; eva purvam, even earlier. Bhava, be you; nimitta-matram, merely an instrument, O Savyasachin. Arjuna was called so because he could shoot arrows even with his left hand.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ये सब ( शूरवीर ) मेरेद्वारा निःसन्देह पहले ही मारे हुए हैं अर्थात् प्राणविहीन किये हुए हैं। हे सव्यसाचिन् तू केवल निमित्तमात्र बन जा। बायें हाथसे भी बाण चलानेका अभ्यास होनेके कारण अर्जुन सव्यसाची कहलाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+राज्यभोगेऽपेक्षिते किमनपेक्षितेनेत्याशङ्क्याह -- **जित्वेति।** भीष्मादिष्वतिरथेषु सत्सु कुतो जयाशङ्केत्याशङ्क्याह -- **मयैवैत इति।** तर्हि मृतमारणार्थं न मे प्रवृत्तिस्तत्राह -- **निमित्तेति।** सव्यसाचीपदं विभजते -- **वामेनेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -164,5 +166,4 @@ Therefore do thou arise and obtain fame. Conquer the enemies and enjoy the unriv
 दक्षिण-पाणिनेव सव्येनापि पाणिना बाण-क्षेपण-निपुणत्वात् हे सव्यसाचिन्! मयैव ते निहता  
 अपि तद्धनने निमित्त-मात्रं भव ।  
 ‘यद् वा जयेम यदि वा नो जयेयुः’ इत्यादि-शङ्कां शातयति—
-</details>
 </details>

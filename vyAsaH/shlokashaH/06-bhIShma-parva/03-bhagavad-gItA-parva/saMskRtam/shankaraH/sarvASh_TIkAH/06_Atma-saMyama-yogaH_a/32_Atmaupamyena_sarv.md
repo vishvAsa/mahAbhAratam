@@ -7,69 +7,97 @@ title = "32 आत्मौपम्येन सर्वत्र"
 ॥6.32॥ आत्मौपम्येन आत्मा स्वयम् एव उपमीयते  
 अनया इत्य् उपमा तस्या उपमाया भावः औपम्यं  
 तेन आत्मौपम्येन सर्वत्र सर्व-भूतेषु समं तुल्यं **पश्यति यः अर्जुन** स च किं समं पश्यति इत्युच्यते  
-यथा मम **सुखम्** इष्टं तथा सर्व-प्राणिनां सुखम् अनुकूलम्।  
-**वा**शब्दः चार्थे।  
-**यदि वा** यच् च **दुःखं** मम प्रतिकूलम् अनिष्टं यथा तथा सर्व-प्राणिनां दुःखम् अनिष्टं प्रतिकूलं इत्य्-एवम् आत्मौपम्येन सुख-दुःखे अनुकूल-प्रतिकूले तुल्यतया  
-सर्व-भूतेषु समं पश्यति न कस्यचित् प्रतिकूलमाचरति अहिंसक इत्य् अर्थः।  
-यः एवम् अहिंसकः सम्यग्-दर्शन-निष्ठः **स योगी परमः** उत्कृष्टः **मतः** अभिप्रेतः सर्व-योगिनां मध्ये॥  
-एतस्य यथोक्तस्य सम्यग्-दर्शन-लक्षणस्य योगस्य दुःख-संपाद्यताम् आलक्ष्य  
-शुश्रूषुः ध्रुवं तत्-प्राप्त्य्-उपायम् **अर्जुन उवाच**
-</details>
+यथा मम **सुखम्** इष्टं तथा सर्व-प्राणिनां सुखम् अनुकूलम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.32॥ आत्मौपम्येन आत्मा स्वयमेव उपमीयते अनया इत्युपमा तस्या उपमाया भावः औपम्यं तेन आत्मौपम्येन सर्वत्र सर्वभूतेषु समं तुल्यं **पश्यति यः अर्जुन** स च किं समं पश्यति इत्युच्यते यथा मम **सुखम्** इष्टं तथा सर्वप्राणिनां सुखम् अनुकूलम्। **वा**शब्दः चार्थे। **यदि वा** यच्च **दुःखं** मम प्रतिकूलम् अनिष्टं यथा तथा सर्वप्राणिनां दुःखम् अनिष्टं प्रतिकूलं इत्येवम् आत्मौपम्येन सुखदुःखे अनुकूलप्रतिकूले तुल्यतया सर्वभूतेषु समं पश्यति न कस्यचित् प्रतिकूलमाचरति अहिंसक इत्यर्थः। यः एवमहिंसकः सम्यग्दर्शननिष्ठः **स योगी परमः** उत्कृष्टः **मतः** अभिप्रेतः सर्वयोगिनां मध्ये॥ एतस्य यथोक्तस्य सम्यग्दर्शनलक्षणस्य योगस्य दुःखसंपाद्यतामालक्ष्य शुश्रूषुः ध्रुवं तत्प्राप्त्युपायम् **अर्जुन उवाच**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.32 Atma-aupamyena: Atma means the self, i.e. oneself. That by which a
-comparison is made is an upama. The abstract from of that is aupamya.
-Atma-aupamya means a standard as would be applicable to oneself. O
-Arjuna, yah, he who; pasyati, judges; sarvatra, in all beings; samam, by
-the same standard, in the same manner; atma-aupamyena, as he would apply
-to himself-. And what does he view with sameness; That is being stated:
-As sukham, happiness, is dear to me, so also is happiness agreeable to
-all creatures. Va, and-the word va is (used) in the sense of and; just
-as yadi, whatever; duhkham, sorrow is unfavourable, unwelcome to me, so
-also is sorrow unwelcome and unfavourable to all creatures. In this way,
-he looks upon happiness and sorrow as pleasant and unpleasant to all
-bengs, by the same standard as he would apply to himself. He does not
-act against anyone. That is , he is non-injurious. He who is thus
-non-injurious and steadfast in full Illumination, sah, that yogi;
-paramah matah, is considered as the best among all the yogis. Noticing
-that his Yoga-as spoken of and consisting in full Illumination- is hard
-to acire, Arjuna, with a view to hearing the sure means to its
-attainment, said:
+6.32 Atma-aupamyena: Atma means the self, i.e. oneself. That by which a comparison is made is an upama. The abstract from of that is aupamya. Atma-aupamya means a standard as would be applicable to oneself. O Arjuna, yah, he who; pasyati, judges; sarvatra, in all beings; samam, by the same standard, in the same manner; atma-aupamyena, as he would apply to himself-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.32॥ तथा और भी कहते हैं आत्मा अर्थात् स्वयं आप और जिसके द्वारा उपमित
-किया जाय वह उपमा उस उपमाके भावको ( सादृश्यको ) औपम्य कहते हैं। हे अर्जुन
-उस आत्मौपम्यद्वारा अर्थात् अपनी सदृशतासे जो योगी सर्वत्र सब भूतोंमें
-तुल्य देखता है। वह तुल्य क्या देखता है सो कहते हैं जैसे मुझे सुख प्रिय
-है वैसे ही सभी प्राणियोंको सुख अनुकूल है और जैसे दुःख मुझे अप्रिय
-प्रतिकूल है वैसे ही वह सब प्राणियोंको अप्रिय प्रतिकूल है। इस प्रकार जो
-सब प्राणियोंमें अपने समान ही सुख और दुःखको तुल्यभावसे अनुकूल और प्रतिकूल
-देखता है किसीके भी प्रतिकूल आचरण नहीं करता यानी अहिंसक है। यहाँ वा
-शब्दका प्रयोग च के अर्थमें हुआ है। जो इस प्रकारका अहिंसक पुरुष पूर्ण
-ज्ञानमें स्थित है वह योगी अन्य सब योगियोंमें परम उत्कृष्ट माना जाता है।
+॥6.32॥ तथा और भी कहते हैं आत्मा अर्थात् स्वयं आप और जिसके द्वारा उपमित किया जाय वह उपमा उस उपमाके भावको ( सादृश्यको ) औपम्य कहते हैं। हे अर्जुन उस आत्मौपम्यद्वारा अर्थात् अपनी सदृशतासे जो योगी सर्वत्र सब भूतोंमें तुल्य देखता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥6.32॥ स्वैराचरणस्याप्रतिबन्धकत्व-कथनात्  
-पर-पीडनस्य योगिनः सम्यग्-दर्शनं
-प्रत्यप्रतिबन्धकत्व-प्रसक्ताव् उक्तं **किञ्चेति।** अन्यद् अपि किञ्चिदुच्यते
-परम-योगिनो निर्देश-द्वारा योग-माहात्म्यमित्य् अर्थः।  
-उपमैवोपम्यमात्मा च
-तद् औपम्यं च तेन सर्व-भूतेषु यः समं पश्यतीत्युक्ते तद् एव सम-दर्शनं
-प्रश्न-पूर्वकं विवृणोति **किमित्यादिना।** विकल्पार्थत्वं वारयति **वाशब्द
-इति।** उपदर्शित-सम-दर्शन-फलम् अभिलषति **न कस्यचिद् इति।** किम् अपेक्षया तस्य
-परमत्वं तत्राह **सर्वेति।**
+पर-पीडनस्य योगिनः सम्यग्-दर्शनं प्रत्यप्रतिबन्धकत्व-प्रसक्ताव् उक्तं **किञ्चेति।** अन्यद् अपि किञ्चिदुच्यते परम-योगिनो निर्देश-द्वारा योग-माहात्म्यमित्य् अर्थः। उपमैवोपम्यमात्मा च तद् औपम्यं च तेन सर्व-भूतेषु यः समं पश्यतीत्युक्ते तद् एव सम-दर्शनं प्रश्न-पूर्वकं विवृणोति **किमित्यादिना।**
+
+</details>
+
+</details>
+
+  
+**वा**शब्दः चार्थे।   
+**यदि वा** यच् च **दुःखं** मम प्रतिकूलम् अनिष्टं यथा तथा सर्व-प्राणिनां दुःखम् अनिष्टं प्रतिकूलं इत्य्-एवम् आत्मौपम्येन सुख-दुःखे अनुकूल-प्रतिकूले तुल्यतया  
+सर्व-भूतेषु समं पश्यति न कस्यचित् प्रतिकूलमाचरति अहिंसक इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And what does he view with sameness; That is being stated: As sukham, happiness, is dear to me, so also is happiness agreeable to all creatures. Va, and-the word va is (used) in the sense of and; just as yadi, whatever; duhkham, sorrow is unfavourable, unwelcome to me, so also is sorrow unwelcome and unfavourable to all creatures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह तुल्य क्या देखता है सो कहते हैं जैसे मुझे सुख प्रिय है वैसे ही सभी प्राणियोंको सुख अनुकूल है और जैसे दुःख मुझे अप्रिय प्रतिकूल है वैसे ही वह सब प्राणियोंको अप्रिय प्रतिकूल है। इस प्रकार जो सब प्राणियोंमें अपने समान ही सुख और दुःखको तुल्यभावसे अनुकूल और प्रतिकूल देखता है किसीके भी प्रतिकूल आचरण नहीं करता यानी अहिंसक है। यहाँ वा शब्दका प्रयोग च के अर्थमें हुआ है।
+
+</details>
+
+</details>
+
+  
+यः एवम् अहिंसकः सम्यग्-दर्शन-निष्ठः **स योगी परमः** उत्कृष्टः **मतः** अभिप्रेतः सर्व-योगिनां मध्ये॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In this way, he looks upon happiness and sorrow as pleasant and unpleasant to all bengs, by the same standard as he would apply to himself. He does not act against anyone. That is , he is non-injurious. He who is thus non-injurious and steadfast in full Illumination, sah, that yogi; paramah matah, is considered as the best among all the yogis.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो इस प्रकारका अहिंसक पुरुष पूर्ण ज्ञानमें स्थित है वह योगी अन्य सब योगियोंमें परम उत्कृष्ट माना जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विकल्पार्थत्वं वारयति **वाशब्द इति।** उपदर्शित-सम-दर्शन-फलम् अभिलषति **न कस्यचिद् इति।**
+
+</details>
+
+</details>
+
+  
+एतस्य यथोक्तस्य सम्यग्-दर्शन-लक्षणस्य योगस्य दुःख-संपाद्यताम् आलक्ष्य  
+शुश्रूषुः ध्रुवं तत्-प्राप्त्य्-उपायम् **अर्जुन उवाच**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Noticing that his Yoga-as spoken of and consisting in full Illumination- is hard to acire, Arjuna, with a view to hearing the sure means to its attainment, said:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किम् अपेक्षया तस्य परमत्वं तत्राह **सर्वेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -433,5 +461,4 @@ Whoso, by comparison with himself, sees the same everywhere, O Arjuna, be it ple
 यः समं पश्यति सर्वेषां सुखम् एव वाञ्छति  
 न कस्यचिद् दुःखं स योगी परमः सर्वोत्कृष्टत्वेन मे मतः संमत इत्य् अर्थः ।  
 भगवद्-उक्त-साम्य-योगं विस्पष्टं ज्ञातुमिच्छन्नर्जुन उवाच—यो ऽयमिति द्वाभ्याम् ।
-</details>
 </details>

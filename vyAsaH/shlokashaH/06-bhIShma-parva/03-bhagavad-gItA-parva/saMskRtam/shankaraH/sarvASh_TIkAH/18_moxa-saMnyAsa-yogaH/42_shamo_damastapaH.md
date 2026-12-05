@@ -6,52 +6,29 @@ title = "42 शमो दमस्तपः"
 
 ॥18.42॥ --,**शमः दमश् च** यथा-व्याख्यातार्थौ; **तपः** यथोक्तं शारीरादि; **शौचं** व्याख्यातम्; **क्षान्तिः** क्षमा; **आर्जवम्** ऋजुता **एव च ज्ञानं विज्ञानम्; आस्तिक्यम्** आस्तिक-भावः श्रद्-दधानता आगमार्थेषु; **ब्रह्म-कर्म**  
 ब्राह्मण-जातेः कर्म **स्वभाव-जम्** -- यत् उक्तं स्वभाव-प्रभवैर् गुणैः प्रविभक्तानि इति तद् एवोक्तं स्वभाव-जम् इति॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.42॥ --,**शमः दमश्च** यथाव्याख्यातार्थौ; **तपः** यथोक्तं शारीरादि; **शौचं** व्याख्यातम्; **क्षान्तिः** क्षमा; **आर्जवम्** ऋजुता **एव च ज्ञानं विज्ञानम्; आस्तिक्यम्** आस्तिकभावः श्रद्दधानता आगमार्थेषु; **ब्रह्मकर्म** ब्राह्मणजातेः कर्म **स्वभावजम्** -- यत् उक्तं स्वभावप्रभवैर्गुणैः प्रविभक्तानि इति तदेवोक्तं स्वभावजम् इति॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.42 Svabhavajam brahma-karma, the natural duties of the Brhamanas, of
-the Brahmana caste; are samah, control of the internal organs; damah,
-control of the external organs-these bear the meanings as explained
-earlier (see 6.3, 10.4, 16.1); tapah, austerity-bodily austerity, as
-explained before (17.14); saucam, purity, as already explained (in 13.7,
-16.3); ksantih, forgiveness; arjavam, straightforwardness, simplicity;
-jnanam, knowledge; eva ca, as also vijnanam, wisdom; astikyam, faith,
-the idea of truth \[Truth of the scritpures, existence of God, etc. In
-place of asti-bhavah Ast reads astika-bhavah, the feeling of conviction
-with regard to the existence of God and the other world. Tr.\] respect
-for the teaching of the scriptures. By svabhavajam (natural) is conveyed
-the very same idea as was expressed in 'classified according to the
-gunas born from Nature' (41).
+18.42 Svabhavajam brahma-karma, the natural duties of the Brhamanas, of the Brahmana caste; are samah, control of the internal organs; damah, control of the external organs-these bear the meanings as explained earlier (see 6.3, 10.4, 16.1); tapah, austerity-bodily austerity, as explained before (17.14); saucam, purity, as already explained (in 13.7, 16.3); ksantih, forgiveness; arjavam, straightforwardness, simplicity; jnanam, knowledge; eva ca, as also vijnanam, wisdom; astikyam, faith, the idea of truth \[Truth of the scritpures, existence of God, etc. In place of asti-bhavah Ast reads astika-bhavah, the feeling of conviction with regard to the existence of God and the other world. Tr.\] respect for the teaching of the scriptures. By svabhavajam (natural) is conveyed the very same idea as was expressed in 'classified according to the gunas born from Nature' (41).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.42॥ वे कर्म कौनसे हैं यह बतलाया जाता है --, जिनके अर्थकी व्याख्या
-पहले की जा चुकी है वे शम और दम तथा पहले कहा हुआ शारीरिकादिभेदसे तीन
-प्रकारका तप; एवं पूर्वोक्त ( दो प्रकारका ) शौच; क्षान्तिक्षमा;
-आर्जवअन्तःकरणकी सरलता तथा ज्ञान; विज्ञान और आस्तिकता अर्थात् शास्त्रके
-वचनोंमें श्रद्धा विश्वास -- ये सब ब्राह्मणके स्वाभाविक कर्म हैं अर्थात्
-ब्राह्मणजातिके कर्म हैं। जो बात स्वभावजन्य गुणोंसे कर्म विभक्त किये गये
-हैं इस वाक्यसे कही थी; वही यहाँ स्वभावजम् पदसे कही गयी है।
+॥18.42॥ वे कर्म कौनसे हैं यह बतलाया जाता है --, जिनके अर्थकी व्याख्या पहले की जा चुकी है वे शम और दम तथा पहले कहा हुआ शारीरिकादिभेदसे तीन प्रकारका तप; एवं पूर्वोक्त ( दो प्रकारका ) शौच; क्षान्तिक्षमा; आर्जवअन्तःकरणकी सरलता तथा ज्ञान; विज्ञान और आस्तिकता अर्थात् शास्त्रके वचनोंमें श्रद्धा विश्वास -- ये सब ब्राह्मणके स्वाभाविक कर्म हैं अर्थात् ब्राह्मणजातिके कर्म हैं। जो बात स्वभावजन्य गुणोंसे कर्म विभक्त किये गये हैं इस वाक्यसे कही थी; वही यहाँ स्वभावजम् पदसे कही गयी है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.42॥ प्रविभक्तानि कर्माण्येव प्रश्नद्वारा विविच्य दर्शयति --
-**कानीत्यादिना।** अन्तःकरणोपशमः शमो दमो बाह्यकरणोपरतिरित्युक्तं स्मारयति
--- **यथेति।** त्रिविधं तपः सप्तदशे दर्शितमित्याह -- **तप इति।** शौचमपि
-बाह्यान्तरभेदेन प्रागेवोक्तमित्याह -- **शौचमिति।** क्षमा नामाक्रुष्टस्य
-ताडितस्य वा मनसि विकारराहित्यं; ज्ञानं शास्त्रीयपदार्थज्ञानं; विज्ञानं
-शास्त्रार्थस्य स्वानुभवायत्तत्वापादनं त्रिधा व्याख्यातं
-स्वभावशब्दार्थमुपेत्याह -- **यदुक्तमिति।**
+॥18.42॥ प्रविभक्तानि कर्माण्येव प्रश्नद्वारा विविच्य दर्शयति -- **कानीत्यादिना।** अन्तःकरणोपशमः शमो दमो बाह्यकरणोपरतिरित्युक्तं स्मारयति -- **यथेति।** त्रिविधं तपः सप्तदशे दर्शितमित्याह -- **तप इति।** शौचमपि बाह्यान्तरभेदेन प्रागेवोक्तमित्याह -- **शौचमिति।** क्षमा नामाक्रुष्टस्य ताडितस्य वा मनसि विकारराहित्यं; ज्ञानं शास्त्रीयपदार्थज्ञानं; विज्ञानं शास्त्रार्थस्य स्वानुभवायत्तत्वापादनं त्रिधा व्याख्यातं स्वभावशब्दार्थमुपेत्याह -- **यदुक्तमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -234,5 +211,4 @@ Serenity, self-restraint, austerity, purity, forgiveness, and also uprightness, 
 ब्राह्मण-जातेः स्वभावजम् एतत् ब्राह्मं कर्म स्वभाव-जं सहजमित्य् अर्थः ।  
 स्वभाव-प्रभवैर् गुणैर् इत्युक्तत्वात् ।  
 क्षात्रस्वभावकर्माह—
-</details>
 </details>

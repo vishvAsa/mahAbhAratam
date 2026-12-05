@@ -4,39 +4,56 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 <details><summary>शङ्करः</summary>
 
-॥10.27॥ --,**उच्चैःश्रवसम् अश्वानां** उच्चैःश्रवाः नाम अश्वराजः तं **मां विद्धि** विजानीहि **अमृतोद्भवम्** अमृत-निमित्तम् अथनोद्भवम्।  
-**ऐरावतम्** इरावत्याः अपत्यं **गजेन्द्राणां** हस्तीश्वराणाम्; तम् मां विद्धि इति अनुवर्तते।  
-**नराणां च** मनुष्याणां **नराधिपं** राजानं मां विद्धि जानीहि॥
-</details>
+॥10.27॥ --,**उच्चैःश्रवसम् अश्वानां** उच्चैःश्रवाः नाम अश्वराजः तं **मां विद्धि** विजानीहि **अमृतोद्भवम्** अमृत-निमित्तम् अथनोद्भवम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.27॥ --,**उच्चैःश्रवसम् अश्वानां** उच्चैःश्रवाः नाम अश्वराजः तं **मां विद्धि** विजानीहि **अमृतोद्भवम्** अमृतनिमित्तमथनोद्भवम्। **ऐरावतम्** इरावत्याः अपत्यं **गजेन्द्राणां** हस्तीश्वराणाम्; तम् मां विद्धि इति अनुवर्तते। **नराणां च** मनुष्याणां **नराधिपं** राजानं मां विद्धि जानीहि॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.27 Asvanam, among horses; viddhi, know; mam, Me; to be the horse
-named Uccaihsravas; amrta-udbhavam, born of nectar-born when (the sea
-was) churned (by the gods) for nectar. Airavata, the son of Iravati,
-gajendranam, among the Lordly elephants; 'know Me to be so' remains
-understood. And naranam, among men; know Me as the naradhipam, King of
-men.
+10.27 Asvanam, among horses; viddhi, know; mam, Me; to be the horse named Uccaihsravas; amrta-udbhavam, born of nectar-born when (the sea was) churned (by the gods) for nectar. Airavata, the son of Iravati, gajendranam, among the Lordly elephants; 'know Me to be so' remains understood.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.27॥ घोड़ोंमें; जो अमृतप्राप्तिके निमित्त किये हुए समुद्रमन्थनसे
-उत्पन्न उच्चैःश्रवा नामक घोड़ा है; उसको तू मेरा स्वरूप समझ।
-गजेन्द्रोंमें -- मुख्य हाथियोंमें -- इरावतीका पुत्र जो ऐरावत नामक हाथी
-है; उसको तू मेरा स्वरूप जान और मनुष्योंमें मुझे तू राजा समझ।
+॥10.27॥ घोड़ोंमें; जो अमृतप्राप्तिके निमित्त किये हुए समुद्रमन्थनसे उत्पन्न उच्चैःश्रवा नामक घोड़ा है; उसको तू मेरा स्वरूप समझ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.27॥ सर्व-वृक्षाणामित्यत्र सर्व-शब्देन वनस्पतयो गृह्यन्ते।
+॥10.27॥
+
+</details>
+
+</details>
+
+  
+**ऐरावतम्** इरावत्याः अपत्यं **गजेन्द्राणां** हस्तीश्वराणाम्; तम् मां विद्धि इति अनुवर्तते।   
+**नराणां च** मनुष्याणां **नराधिपं** राजानं मां विद्धि जानीहि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And naranam, among men; know Me as the naradhipam, King of men.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+गजेन्द्रोंमें -- मुख्य हाथियोंमें -- इरावतीका पुत्र जो ऐरावत नामक हाथी है; उसको तू मेरा स्वरूप जान और मनुष्योंमें मुझे तू राजा समझ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्व-वृक्षाणामित्यत्र सर्व-शब्देन वनस्पतयो गृह्यन्ते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -88,5 +105,4 @@ Know Me among horses as Uchchaissravas, born of Amrita, of lordly elephants the 
 मद्भूतिं विद्धीत्य्-अर्थः ।  
 नराणामधिपतिं मां विद्धीत्याह — नराधिपम् इति ।  
 वज्र-कामधुक्कंदर्प-वासुकयो मद्-विभूतय इत्यादिशति—
-</details>
 </details>

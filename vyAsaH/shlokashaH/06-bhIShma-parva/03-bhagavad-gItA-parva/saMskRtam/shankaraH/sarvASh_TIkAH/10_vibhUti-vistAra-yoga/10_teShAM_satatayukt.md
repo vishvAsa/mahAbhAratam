@@ -4,70 +4,86 @@ title = "10 तेषां सततयुक्तानाम्"
 
 <details><summary>शङ्करः</summary>
 
-॥10.10॥ --,**तेषां सतत-युक्तानां** नित्याभियुक्तानां निवृत्त–सर्व-बाह्यैषणानां भजतां सेवमानानाम्।  
-किम् अर्थित्वादिना कारणेन नेत्य् आह -- **प्रीति-पूर्वकं** प्रीतिः स्नेहः तत्-पूर्वकं मां भजताम् इत्य् अर्थः।  
-**ददामि** प्रयच्छामि **बुद्धि-योगं** बुद्धिः सम्यग्-दर्शनं मत्-तत्त्व-विषयं  
-तेन योगः बुद्धि-योगः **तं** बुद्धि-योगम्; **येन** बुद्धि-योगेन सम्यग्-दर्शन-लक्षणेन **मां** परमेश्वरम् आत्म-भूतम् आत्मत्वेन **उपयान्ति** प्रतिपद्यन्ते।  
-के **ते** ये मच्-चित्तत्वादि-प्रकारैः मां भजन्ते॥  
-किमर्थम्; कस्य वा; त्वत्-प्राप्ति-प्रतिबन्ध-हेतोः नाशकं बुद्धि-योगं  
-तेषां त्वद्-भक्तानां ददासि इत्य् अपेक्षायाम् आह --,
-</details>
+॥10.10॥ --,**तेषां सतत-युक्तानां** नित्याभियुक्तानां निवृत्त–सर्व-बाह्यैषणानां भजतां सेवमानानाम्।   
+किम् अर्थित्वादिना कारणेन नेत्य् आह -- **प्रीति-पूर्वकं** प्रीतिः स्नेहः तत्-पूर्वकं मां भजताम् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.10॥ --,**तेषां सततयुक्तानां** नित्याभियुक्तानां निवृत्तसर्वबाह्यैषणानां भजतां सेवमानानाम्। किम् अर्थित्वादिना कारणेन नेत्याह -- **प्रीतिपूर्वकं** प्रीतिः स्नेहः तत्पूर्वकं मां भजतामित्यर्थः। **ददामि** प्रयच्छामि **बुद्धियोगं** बुद्धिः सम्यग्दर्शनं मत्तत्त्वविषयं तेन योगः बुद्धियोगः **तं** बुद्धियोगम्; **येन** बुद्धियोगेन सम्यग्दर्शनलक्षणेन **मां** परमेश्वरम् आत्मभूतम् आत्मत्वेन **उपयान्ति** प्रतिपद्यन्ते। के **ते** ये मच्चित्तत्वादिप्रकारैः मां भजन्ते॥ किमर्थम्; कस्य वा; त्वत्प्राप्तिप्रतिबन्धहेतोः नाशकं बुद्धियोगं तेषां त्वद्भक्तानां ददासि इत्यपेक्षायामाह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.10 Tesam, to them, who, becoming devotees, adore Me in the manner
-described earlier; satata-yuktanam, who are ever devoted, ever attached,
-who have become free from all external desires; and bhajatam, who
-worship-. Is it because of hankering for possessions; The Lord says: No,
-(they worship) priti-purvakam, with love. To them who worship Me with
-that (love), dadami, I grant; tam, that; buddhi-yogam, possession of
-wisdom-buddhi means full enlightenment with regard to My real nature;
-coming in possession (yoga) of that is buddhi-yoga; yena, by which
-possession of wisdom consisting in full enlightenment; upayanti, they
-reach, realize as their own Self; mam, Me, the supreme God who is the
-Self. Who do so; Te, they, who adore Me through such disciplines as
-fixing their minds on Me, etc. 'For what purpose, or as the destroyer of
-what cause standing as an obstacle on the way of reaching You, do You
-bestow that possession of wisdom to those devotees of Yours;' In reply
-to such a ery the Lord says:
+10.10 Tesam, to them, who, becoming devotees, adore Me in the manner described earlier; satata-yuktanam, who are ever devoted, ever attached, who have become free from all external desires; and bhajatam, who worship-. Is it because of hankering for possessions; The Lord says: No, (they worship) priti-purvakam, with love.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.10॥ जो पुरुष मुझमें प्रेम रखते हुए उपर्युक्त प्रकारसे मेरा भजन करते
-हैं --, उन समस्त बाह्य तृष्णाओंसे रहित निरन्तर तत्पर होकर भजन -- सेवन
-करनेवाले पुरुषोंको; किसी वस्तुकी इच्छा आदि कारणोंसे भजनेवालोंको नहीं;
-किंतु प्रीतिपूर्वक भजनेवालोंको यानी प्रेमपूर्वक मेरा भजन करनेवालोंको;
-मैं वह बुद्धियोग देता हूँ। मेरे तत्त्वके यथार्थ ज्ञानका नाम बुद्धि है;
-उससे युक्त होना ही बुद्धियोग है। वह ऐसा बुद्धियोग मैं ( उनको ) देता हूँ
-कि जिस पूर्णज्ञानरूप बुद्धियोगसे वे मुझ आत्मरूप परमेश्वरको आत्मरूपसे समझ
-लेते हैं। वे कौन हैं जो मच्चित्ताः आदि ऊपर कहे हुए प्रकारोंसे मेरा भजन
-करते हैं।  
-  
-,
+॥10.10॥ जो पुरुष मुझमें प्रेम रखते हुए उपर्युक्त प्रकारसे मेरा भजन करते हैं --, उन समस्त बाह्य तृष्णाओंसे रहित निरन्तर तत्पर होकर भजन -- सेवन करनेवाले पुरुषोंको; किसी वस्तुकी इच्छा आदि कारणोंसे भजनेवालोंको नहीं; किंतु प्रीतिपूर्वक भजनेवालोंको यानी प्रेमपूर्वक मेरा भजन करनेवालोंको; मैं वह बुद्धियोग देता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.10॥ यद् उक्तं सो ऽविकम्पेनेत्यादि तदर्थं भूमिकां कृत्वा
-तद् इदानीमुदाहरति -- **ये यथोक्तेति।** नित्याभियुक्तानाम् अनवरतं
-भगवत्य् ऐकाग्र्य-संपन्नानामित्य् अर्थः।  
-पुत्रादि-लोक-त्रय-हेत्व्-अर्थित्वेन वा
-गर्भ-दासत्वेन वा प्रत्यहं जीवनोपाय-सिद्धये वा भजनम् इति शङ्कित्वा दूषयति --
-**किम् इत्य्-आदिना।** प्राग्-उक्तां ज्ञानाख्यां भक्तिं स्नेहेन
-कुर्वताम् इत्य् अर्थः।  
+॥10.10॥ यद् उक्तं सो ऽविकम्पेनेत्यादि तदर्थं भूमिकां कृत्वा तद् इदानीमुदाहरति -- **ये यथोक्तेति।** नित्याभियुक्तानाम् अनवरतं भगवत्य् ऐकाग्र्य-संपन्नानामित्य् अर्थः। पुत्रादि-लोक-त्रय-हेत्व्-अर्थित्वेन वा गर्भ-दासत्वेन वा प्रत्यहं जीवनोपाय-सिद्धये वा भजनम् इति शङ्कित्वा दूषयति -- **किम् इत्य्-आदिना।** प्राग्-उक्तां ज्ञानाख्यां भक्तिं स्नेहेन कुर्वताम् इत्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+**ददामि** प्रयच्छामि **बुद्धि-योगं** बुद्धिः सम्यग्-दर्शनं मत्-तत्त्व-विषयं  
+तेन योगः बुद्धि-योगः **तं** बुद्धि-योगम्; **येन** बुद्धि-योगेन सम्यग्-दर्शन-लक्षणेन **मां** परमेश्वरम् आत्म-भूतम् आत्मत्वेन **उपयान्ति** प्रतिपद्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+To them who worship Me with that (love), dadami, I grant; tam, that; buddhi-yogam, possession of wisdom-buddhi means full enlightenment with regard to My real nature; coming in possession (yoga) of that is buddhi-yoga; yena, by which possession of wisdom consisting in full enlightenment; upayanti, they reach, realize as their own Self; mam, Me, the supreme God who is the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मेरे तत्त्वके यथार्थ ज्ञानका नाम बुद्धि है; उससे युक्त होना ही बुद्धियोग है। वह ऐसा बुद्धियोग मैं ( उनको ) देता हूँ कि जिस पूर्णज्ञानरूप बुद्धियोगसे वे मुझ आत्मरूप परमेश्वरको आत्मरूपसे समझ लेते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 तेभ्यो ऽहं तत्त्व-ज्ञानं प्रयच्छामीत्याह -- **ददामीति।**
-उक्त-बुद्धि-संबन्धस्य फलम् आह -- **येनेति।**
-ध्यान-जन्य–प्रकर्ष-काष्ठागतान्तःकरण-परिणामे
-निरस्ताशेष-विशेष-भगवद्-रूप-प्राप्ति-हेतौ बुद्धि-योगे
-प्रश्न-पूर्वकमुक्तान् अधिकारिणो दर्शयति -- **के त इति।**
+
+</details>
+
+</details>
+
+  
+के **ते** ये मच्-चित्तत्वादि-प्रकारैः मां भजन्ते॥   
+किमर्थम्; कस्य वा; त्वत्-प्राप्ति-प्रतिबन्ध-हेतोः नाशकं बुद्धि-योगं  
+तेषां त्वद्-भक्तानां ददासि इत्य् अपेक्षायाम् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Who do so; Te, they, who adore Me through such disciplines as fixing their minds on Me, etc. 'For what purpose, or as the destroyer of what cause standing as an obstacle on the way of reaching You, do You bestow that possession of wisdom to those devotees of Yours;' In reply to such a ery the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे कौन हैं जो मच्चित्ताः आदि ऊपर कहे हुए प्रकारोंसे मेरा भजन करते हैं।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्त-बुद्धि-संबन्धस्य फलम् आह -- **येनेति।** ध्यान-जन्य–प्रकर्ष-काष्ठागतान्तःकरण-परिणामे निरस्ताशेष-विशेष-भगवद्-रूप-प्राप्ति-हेतौ बुद्धि-योगे प्रश्न-पूर्वकमुक्तान् अधिकारिणो दर्शयति -- **के त इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -149,5 +165,4 @@ To these, ever devout, worshipping Me with love, I give that devotion of knowled
 सततं यावज्-जीवं मय्येव युक्तानां प्रीति-पूर्वकं मां परमेश्वरं प्रत्यगभेदेन भजतां मद्-भक्तानां येन अविकम्प-योगेन  
 स्वात्मानमात्मत्वेनोपयान्ति, ब्रह्मात्म-विषयकाखण्डाकार-वृत्तिः बुद्धिः, सैव योगः, तं बुद्धि-योगम् अविकम्प-योगं ददामि प्रयच्छामीत्यर्थः ।  
 तेषां स्वाज्ञान-संभवेन त्वद्-दत्त-बुद्धि-योगस्याकिंचित्करत्वं स्याद् इत्य् अपेक्षायां स्व-ज्ञानं दत्त्वा स्वाज्ञानमुन्मूलयामीत्याह—
-</details>
 </details>

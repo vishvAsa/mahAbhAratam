@@ -7,76 +7,48 @@ title = "28 वेदेषु यज्ञेषु"
 ॥8.28॥ --,**वेदेषु** सम्यग्-अधीतेषु **यज्ञेषु** च साद्-गुण्येन अनुष्ठितेषु **तपःसु** च सुतप्तेषु **दानेषु** च सम्यग्-दत्तेषु **यद्** एतेषु यत् **पुण्य-फलं प्रदिष्टं** शास्त्रेण **अत्येति** अतीत्य गच्छति **  
 तत् सर्वं** फल-जातम् **इदं विदित्वा** सप्त-प्रश्न-निर्णयद्वारेण उक्तम् अर्थं सम्यक् अवधार्य अनुष्ठाय **  
 योगी परम्** उत्कृष्टम् ऐश्वरं **स्थानम् उपैति** च प्रतिपद्यते **  
-आद्यम्** आदौ भवम् कारणं ब्रह्म इत्य् अर्थः॥  
-इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
-  
-अष्टमो ऽध्यायः॥
-</details>
+आद्यम्** आदौ भवम् कारणं ब्रह्म इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.28॥ --,**वेदेषु** सम्यगधीतेषु **यज्ञेषु** च साद्गुण्येन अनुष्ठितेषु **तपःसु** च सुतप्तेषु **दानेषु** च सम्यग्दत्तेषु **यद्** एतेषु यत् **पुण्यफलं प्रदिष्टं** शास्त्रेण **अत्येति** अतीत्य गच्छति **तत् सर्वं** फलजातम् **इदं विदित्वा** सप्तप्रश्ननिर्णयद्वारेण उक्तम् अर्थं सम्यक् अवधार्य अनुष्ठाय **योगी परम्** उत्कृष्टम् ऐश्वरं **स्थानम् उपैति** च प्रतिपद्यते **आद्यम्** आदौ भवम् कारणं ब्रह्म इत्यर्थः॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य,श्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-अष्टमोऽध्यायः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.28 Viditva, having known; idam, this-having fully ascertained and
-practised what was spoken in the course of determining the answers to
-the seven estions (put by Arjuna in verse 1 and 2); the yogi atyeti,
-transcends, goes beyond; tat sarvam, all those; punya-phalam, results of
-righteous deeds, aggregate of rewards; yat, that are; pradistam,
-declared by the scriptures; with regard to these,viz vedesu, with regard
-to teh Vedas which have been properly \[Sitting facing eastward after
-having washed one's hands, face, etc.\] studied; yajnesu, with regard to
-sacrifices performed together with their accessories; tapahsu, with
-regard to austerities practised correctly \[With concentrated mind,
-intellect, etc.\]; ca eva, and also; danesu, with regard to charities
-rightly \[Taking into consideration place, time and fitness of the
-recipient.\] given; and upaiti, he reaches; the param, supreme; sthanam,
-State of God; adyam, which is primordial, the Cause that existed in the
-beginning, i.e. Brahman.
+8.28 Viditva, having known; idam, this-having fully ascertained and practised what was spoken in the course of determining the answers to the seven estions (put by Arjuna in verse 1 and 2); the yogi atyeti, transcends, goes beyond; tat sarvam, all those; punya-phalam, results of righteous deeds, aggregate of rewards; yat, that are; pradistam, declared by the scriptures; with regard to these,viz vedesu, with regard to teh Vedas which have been properly \[Sitting facing eastward after having washed one's hands, face, etc.\] studied; yajnesu, with regard to sacrifices performed together with their accessories; tapahsu, with regard to austerities practised correctly \[With concentrated mind, intellect, etc.\]; ca eva, and also; danesu, with regard to charities rightly \[Taking into consideration place, time and fitness of the recipient.\] given; and upaiti, he reaches; the param, supreme; sthanam, State of God; adyam, which is primordial, the Cause that existed in the beginning, i.e. Brahman.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.28॥ योगका माहात्म्य सुन --, इनको जानकर अर्थात् इन सात प्रश्नोंके
-निर्णयद्वारा कहे हुए रहस्यको यथार्थ समझकर और उसका अनुष्ठान करके योगी
-पुरुष भलीभाँति पढ़े हुए वेद श्रेष्ठ गुणोंसहित सम्पादन किये हुए यज्ञ भली
-प्रकार किये हुए तप और यथार्थ पात्रको दिये हुए दान इन सबका शास्त्रोंने जो
-पुण्यफल बतलाया है उस सबको अतिक्रम कर जाता है और आदिमें होनेवाले सबके
-कारणरूप परम श्रेष्ठ ऐश्वरपदको अर्थात् ब्रह्मको पा लेता है।
+॥8.28॥ योगका माहात्म्य सुन --, इनको जानकर अर्थात् इन सात प्रश्नोंके निर्णयद्वारा कहे हुए रहस्यको यथार्थ समझकर और उसका अनुष्ठान करके योगी पुरुष भलीभाँति पढ़े हुए वेद श्रेष्ठ गुणोंसहित सम्पादन किये हुए यज्ञ भली प्रकार किये हुए तप और यथार्थ पात्रको दिये हुए दान इन सबका शास्त्रोंने जो पुण्यफल बतलाया है उस सबको अतिक्रम कर जाता है और आदिमें होनेवाले सबके कारणरूप परम श्रेष्ठ ऐश्वरपदको अर्थात् ब्रह्मको पा लेता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.28॥ श्रद्धा-विवृद्ध्य्-अर्थं योगं स्तौति -- **शृण्व् इति।**
-पवित्र-पाणित्व-प्राङ्मुखत्वादि-साहित्यम् अध्ययनस्य सम्यक्त्वम्।
-अङ्गोपाङ्गोपेतत्वमनुष्ठानस्य साद्गुण्यम्।  
-तपसां सुतप्तत्वं
-मनो-बुद्ध्याद्यैकाग्र्य-पूर्वकत्वम्।  
-दानस्य च सम्यक्त्वं
-देश-काल-पात्रानुगुणत्वम्।  
-इदं विदित्वेत्य् अत्रेदं-शब्दार्थम् एव स्फुटयति --
-**सप्तेति।** यद्यपिकिं तद् ब्रह्म इत्य्-आदौअधियज्ञः कथं को ऽत्र इत्य्-अत्र
-प्रश्न-द्वयं प्रतिभासानुसारेण कैश्चिदुक्तं तथापि प्रतिवचनालोचनायां
-द्वित्व-प्रतीत्य्-अभावात् प्रकार-भेद-विवक्षया चशब्द-द्वयस्य प्रतिनियतत्वान्न
-सप्तेति विरुध्यते।  
-न चेदं वेदनम् आपातिकं किंत्व् अनुष्ठानपर्यन्तमित्याह --
-**सम्यग् इति।** प्रकृतो ध्यान-निष्ठो योगीत्युच्यते।  
-ऐश्वर्यं विष्णोः परमं
-पदं तद् एव तिष्ठत्यस्मिन्नशेषम् इति स्थानं
-योगानुष्ठानाद् अशेष-फलातिशायि-मोक्ष-लक्षणं फलं क्रमेण लब्धुं शक्यम् इति भावः।
-तद् अनेन सप्त-प्रश्न-प्रतिवचनेन  
-योग-मार्गं दर्शयता ध्येयत्वेन तत्-पदार्थो
-व्याख्यातः।  
-इति
-श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृत0  
+॥8.28॥ श्रद्धा-विवृद्ध्य्-अर्थं योगं स्तौति -- **शृण्व् इति।** पवित्र-पाणित्व-प्राङ्मुखत्वादि-साहित्यम् अध्ययनस्य सम्यक्त्वम्। अङ्गोपाङ्गोपेतत्वमनुष्ठानस्य साद्गुण्यम्। तपसां सुतप्तत्वं मनो-बुद्ध्याद्यैकाग्र्य-पूर्वकत्वम्। दानस्य च सम्यक्त्वं देश-काल-पात्रानुगुणत्वम्। इदं विदित्वेत्य् अत्रेदं-शब्दार्थम् एव स्फुटयति -- **सप्तेति।** यद्यपिकिं तद् ब्रह्म इत्य्-आदौअधियज्ञः कथं को ऽत्र इत्य्-अत्र प्रश्न-द्वयं प्रतिभासानुसारेण कैश्चिदुक्तं तथापि प्रतिवचनालोचनायां द्वित्व-प्रतीत्य्-अभावात् प्रकार-भेद-विवक्षया चशब्द-द्वयस्य प्रतिनियतत्वान्न सप्तेति विरुध्यते।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
+  
+अष्टमो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न चेदं वेदनम् आपातिकं किंत्व् अनुष्ठानपर्यन्तमित्याह -- **सम्यग् इति।** प्रकृतो ध्यान-निष्ठो योगीत्युच्यते। ऐश्वर्यं विष्णोः परमं पदं तद् एव तिष्ठत्यस्मिन्नशेषम् इति स्थानं योगानुष्ठानाद् अशेष-फलातिशायि-मोक्ष-लक्षणं फलं क्रमेण लब्धुं शक्यम् इति भावः। तद् अनेन सप्त-प्रश्न-प्रतिवचनेन  
+योग-मार्गं दर्शयता ध्येयत्वेन तत्-पदार्थो व्याख्यातः। इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृत0  
   
 अष्टमो ऽध्यायः॥8॥
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -243,5 +215,4 @@ Whatever fruit of merit is declared to accrue from the Vedas, sacrifices, auster
 किम् इदानीं रचितं तत्राह—आद्यमिति ।  
 यदविद्यापदत्तत्-कार्याध्यारोपापवाद् विकल्पासहं त्रिपात् पर-ब्रह्म-तत्त्वं सत्ता-सामान्यम् इति विख्यातं तद् एवाद्यं स्थानम् ।  
 इतिशब्दः अध्याय-परिसमाप्त्य्-अर्थः ।
-</details>
 </details>

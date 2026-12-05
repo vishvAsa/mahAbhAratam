@@ -5,99 +5,145 @@ title = "09 इन्द्रियार्थेषु"
 <details><summary>शङ्करः</summary>
 
 ॥13.9॥ --,**इन्द्रियार्थेषु** शब्दादिषु दृष्टादृष्टेषु भोगेषु विराग-भावो **वैराग्यम् अनहंकारः**  
-अहंकाराभावः **एव च जन्म-मृत्युजराव्याधि-दुःख-दोषानुदर्शनं** जन्म च मृत्युश् च जरा च व्याधयश् च दुःखानि च तेषु जन्मादि-दुःखान्तेषु प्रत्येकं दोषानुदर्शनम्।  
-जन्मनि गर्भ-वास-योनिद्वार-निःसरणं दोषः;  
-तस्य अनुदर्शनम् आलोचनम्।  
-तथा मृत्यौ दोषानुदर्शनम्।  
-तथा जरायां प्रज्ञा-शक्ति-तेजो-निरोध-दोषानुदर्शनं परिभूतता चेति।  
-तथा व्याधिषु शिरोरोगादिषु दोषानुदर्शनम्।  
-तथा दुःखेषु अध्यात्माधिभूताधिदैव-निमित्तेषु।  
-अथवा दुःखान्येव दोषः दुःख-दोषः तस्य जन्मादिषु पूर्ववत् अनुदर्शनम् -- दुःखं जन्म;  
-दुःखं मृत्युः; दुःखं जरा; दुःखं व्याधयः।  
-दुःख-निमित्तत्वात् जन्मादयः दुःखम्; न पुनः स्वरूपेणैव दुःखम् इति।  
-एवं जन्मादिषु दुःख-दोषानुदर्शनात् देहेन्द्रियादि-विषय-भोगेषु वैराग्यम् उपजायते।  
-ततः प्रत्यगात्मनि प्रवृत्तिः करणानाम् आत्म-दर्शनाय।  
-एवं,ज्ञान-हेतुत्वात् ज्ञानमुच्यते जन्मादि-दुःख-दोषानुदर्शनम्॥  
-किञ्च --,
-</details>
+अहंकाराभावः **एव च जन्म-मृत्युजराव्याधि-दुःख-दोषानुदर्शनं** जन्म च मृत्युश् च जरा च व्याधयश् च दुःखानि च तेषु जन्मादि-दुःखान्तेषु प्रत्येकं दोषानुदर्शनम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.9॥ --,**इन्द्रियार्थेषु** शब्दादिषु दृष्टादृष्टेषु भोगेषु विरागभावो **वैराग्यम् अनहंकारः** अहंकाराभावः **एव च जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनं** जन्म च मृत्युश्च जरा च व्याधयश्च दुःखानि च तेषु जन्मादिदुःखान्तेषु प्रत्येकं दोषानुदर्शनम्। जन्मनि गर्भवासयोनिद्वारनिःसरणं दोषः; तस्य अनुदर्शनमालोचनम्। तथा मृत्यौ दोषानुदर्शनम्। तथा जरायां प्रज्ञाशक्तितेजोनिरोधदोषानुदर्शनं परिभूतता चेति। तथा व्याधिषु शिरोरोगादिषु दोषानुदर्शनम्। तथा दुःखेषु अध्यात्माधिभूताधिदैवनिमित्तेषु। अथवा दुःखान्येव दोषः दुःखदोषः तस्य जन्मादिषु पूर्ववत् अनुदर्शनम् -- दुःखं जन्म; दुःखं मृत्युः; दुःखं जरा; दुःखं व्याधयः। दुःखनिमित्तत्वात् जन्मादयः दुःखम्; न पुनः स्वरूपेणैव दुःखमिति। एवं जन्मादिषु दुःखदोषानुदर्शनात् देहेन्द्रियादिविषयभोगेषु वैराग्यमुपजायते। ततः प्रत्यगात्मनि प्रवृत्तिः करणानामात्मदर्शनाय। एवं,ज्ञानहेतुत्वात् ज्ञानमुच्यते जन्मादिदुःखदोषानुदर्शनम्॥ किञ्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.9 Vairagyam, non-attachment, the attitude of dispassion;
-indriya-arthesu, with regard to objects of the senses, viz sound etc.,
-with regard to seen or unseen objects of enjoyment; eva ca, and also;
-anahankarah, absence of egotism, absence of pride;
-janma-mrtyu-jara-vyadhi-duhkha-dosa-anudarsanam, seeing the evil in
-birth, death, old age, diseases and miseries-seeing the evil in each one
-of them from 'birth' to 'miseries'. The evil in birth consists in lying
-in the womb and coming out of it; seeing, i.e. thinking, of it.
-Similarly, thinking of the evil in death; so also, seeing in old age the
-evil in the form of deprivation of intelligence, strength and vigour,
-and becoming an object of contempt. In the same way, thinking of the
-evil in diseases like headtache etc.; so also with regard to miseries
-arising from causes physical, natural and supernatural. Or, duhkha-dosa
-may mean the miseries themselves which are evil. Seeing, as before, that
-(evil in the form of miseries) in birth etc.-birth is miserable, death
-is miserable, old age is miserable, diseases are miserable. Birth etc.
-are miserable because they cause misery; not that they are miseries in
-themselves. \[Birth etc. are perceivable events, and as such are not
-miseries in themselves.\] Thus, when one thinks of the evil in the form
-of miseries in birth etc. dispassion arises with regard to the pleasures
-in the body, organs and objects. From that follows the tendency of the
-organs towards the indwelling Self for the realization of the Self. The
-seeing of the evil in the form of misery in birth etc. is called
-Knowledge because it thus becomes a cuase of the rise of Knowledge.
-Moreover,
+13.9 Vairagyam, non-attachment, the attitude of dispassion; indriya-arthesu, with regard to objects of the senses, viz sound etc., with regard to seen or unseen objects of enjoyment; eva ca, and also; anahankarah, absence of egotism, absence of pride; janma-mrtyu-jara-vyadhi-duhkha-dosa-anudarsanam, seeing the evil in birth, death, old age, diseases and miseries-seeing the evil in each one of them from 'birth' to 'miseries'.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.9॥ तथा --, इन्द्रियोंके शब्दादि विषयोंमें वैराग्य अर्थात् ऐहिक और
-पारलौकिक भोगोंमें आसक्तिका अभाव और,अनहंकार -- अहंकारका अभाव। तथा जन्म;
-मृत्यु; जरा; रोग और दुःखोंमें अर्थात् जन्मसे लेकर दुःखपर्यन्त
-प्रत्येकमें अलगअलग दोषोंका देखना। जन्ममें गर्भवास और योनिद्वारा बाहर
-निकलनारूप जो दोष है उसको देखना -- उसपर विचार करना। वैसे ही मृत्युमें दोष
-देखना; एवं बुढ़ापेमें प्रज्ञाशक्ति और तेजका तिरोभाव और तिरस्काररूप दोष
-देखना; तथा शिरपीड़ादि रोगरूप व्याधियोंमें दोषोंका देखना; अध्यात्म;
-अधिभूत और अधिदैवके निमित्तसे होनेवाले तीनों प्रकारके दुःखोंमें दोष
-देखना। अथवा ( यह भी अर्थ किया जा सकता है कि ) दुःख ही दोष है; इस दुःखरूप
-दोषको पहले कहे हुए प्रकारसे जन्मादिमें देखना अर्थात् जन्म दुःखमय है;
-मरना दुःख है; बुढ़ापा दुःख है और सब रोग दुःख हैं -- इस प्रकार देखना;
-परंतु ( यह ध्यान रहे कि ) ये जन्मादि दुःखके कारण होनेसे ही दुःख हैं;
-स्वरूपसे दुःख नहीं हैं। इस प्रकार जन्मादिमें दुःखरूप दोषको बारंबार
-देखनेसे शरीर; इन्द्रिय और विषयभोगोंमें वैराग्य उत्पन्न हो जाता है। उससे
-मनइन्द्रियादि करणोंकी आत्मसाक्षात्कार करनेके लिये अन्तरात्मामें
-प्रवृत्ति हो जाती है। इस प्रकार ज्ञानका कारण होनेसे जन्मादिमें दुःखरूप
-दोषकी बारंबार आलोचना करना ज्ञान कहा जाता है।
+॥13.9॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.8॥ न केवलममानित्वादीन्येव ज्ञानस्यान्तरङ्गसाधनानि किंतु
-वैराग्यादीन्यपि तथाविधानि सन्तीत्याह -- **किञ्चेति।**
-दृष्टादृष्टेष्वनेकार्थेषु रागे तत्प्रतिबद्धं ज्ञानं नोत्पद्येतेति मत्वा
-व्याकरोति -- **इन्द्रियेति।** आविर्भूतो गर्वोऽहंकारस्तदभावोऽपि
-ज्ञानहेतुरित्याह -- **अनहंकार इति।** इन्द्रियार्थेषु
-वैराग्यमुक्तमुपपादयति -- **जन्मेति।** प्रत्येकं दोषानुदर्शनमित्युक्तं
-तत्र जन्मनि दोषानुदर्शनं विशदयति -- **जन्मनीति।** यथा जन्मनि
-दोषानुसंधानं तथा मृत्यौ दोषस्य सर्वमर्मनिकृन्तनादेरालोचनं कार्यमित्याह
--- **तथेति।** जन्मनि मृत्यौ च दोषानुसंधानवज्जरादिष्वपि दोषानुसंधानं
-कर्तव्यमित्याह -- **तथेति।** व्याधिषु दोषस्यासह्यतारूपस्यानुसंधानं;
-दुःखेषु त्रिविधेष्वपि दोषानुसंधानं प्रसिद्धम्। व्याख्यानान्तरमाह --
-**अथवेति।** यथा जन्मादिषु दुःखान्तेषु दोषदर्शनमुक्तं तथा तेष्वेव
-दुःखाख्यदोषस्य दर्शनं स्फुटयति -- **दुःखमित्यादिना।** कथं जन्मादीनां
-बाह्येन्द्रियग्राह्याणां दुःखत्वं तत्राह -- **दुःखेति।** जन्मादिषु
-दोषानुदर्शनकृतं फलमाह -- **एवमिति।** वैराग्ये सत्यात्मदृष्ट्यर्थं
-करणानां तदाभिमुख्येन प्रवृत्तिरिति वैराग्यफलमाह -- **तत इति।**
-जन्मादिदुःखदोषानुदर्शनं ज्ञानहेतुषु किमित्युपसंख्यातमित्याशङ्क्य
-वैराग्यद्वारा धीहेतुत्वादित्याह -- **एवमिति।**
+॥13.8॥ न केवलममानित्वादीन्येव ज्ञानस्यान्तरङ्गसाधनानि किंतु वैराग्यादीन्यपि तथाविधानि सन्तीत्याह -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+जन्मनि गर्भ-वास-योनिद्वार-निःसरणं दोषः;  
+तस्य अनुदर्शनम् आलोचनम्।   
+तथा मृत्यौ दोषानुदर्शनम्।   
+तथा जरायां प्रज्ञा-शक्ति-तेजो-निरोध-दोषानुदर्शनं परिभूतता चेति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The evil in birth consists in lying in the womb and coming out of it; seeing, i.e. thinking, of it. Similarly, thinking of the evil in death; so also, seeing in old age the evil in the form of deprivation of intelligence, strength and vigour, and becoming an object of contempt.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, इन्द्रियोंके शब्दादि विषयोंमें वैराग्य अर्थात् ऐहिक और पारलौकिक भोगोंमें आसक्तिका अभाव और,अनहंकार -- अहंकारका अभाव।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टादृष्टेष्वनेकार्थेषु रागे तत्प्रतिबद्धं ज्ञानं नोत्पद्येतेति मत्वा व्याकरोति -- **इन्द्रियेति।** आविर्भूतो गर्वोऽहंकारस्तदभावोऽपि ज्ञानहेतुरित्याह -- **अनहंकार इति।** इन्द्रियार्थेषु वैराग्यमुक्तमुपपादयति -- **जन्मेति।** प्रत्येकं दोषानुदर्शनमित्युक्तं तत्र जन्मनि दोषानुदर्शनं विशदयति -- **जन्मनीति।** यथा जन्मनि दोषानुसंधानं तथा मृत्यौ दोषस्य सर्वमर्मनिकृन्तनादेरालोचनं कार्यमित्याह -- **तथेति।** जन्मनि मृत्यौ च दोषानुसंधानवज्जरादिष्वपि दोषानुसंधानं कर्तव्यमित्याह -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+तथा व्याधिषु शिरोरोगादिषु दोषानुदर्शनम्।   
+तथा दुःखेषु अध्यात्माधिभूताधिदैव-निमित्तेषु।   
+अथवा दुःखान्येव दोषः दुःख-दोषः तस्य जन्मादिषु पूर्ववत् अनुदर्शनम् -- दुःखं जन्म;  
+दुःखं मृत्युः; दुःखं जरा; दुःखं व्याधयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In the same way, thinking of the evil in diseases like headtache etc.; so also with regard to miseries arising from causes physical, natural and supernatural. Or, duhkha-dosa may mean the miseries themselves which are evil.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जन्म; मृत्यु; जरा; रोग और दुःखोंमें अर्थात् जन्मसे लेकर दुःखपर्यन्त प्रत्येकमें अलगअलग दोषोंका देखना। जन्ममें गर्भवास और योनिद्वारा बाहर निकलनारूप जो दोष है उसको देखना -- उसपर विचार करना। वैसे ही मृत्युमें दोष देखना; एवं बुढ़ापेमें प्रज्ञाशक्ति और तेजका तिरोभाव और तिरस्काररूप दोष देखना; तथा शिरपीड़ादि रोगरूप व्याधियोंमें दोषोंका देखना; अध्यात्म; अधिभूत और अधिदैवके निमित्तसे होनेवाले तीनों प्रकारके दुःखोंमें दोष देखना। अथवा ( यह भी अर्थ किया जा सकता है कि ) दुःख ही दोष है; इस दुःखरूप दोषको पहले कहे हुए प्रकारसे जन्मादिमें देखना अर्थात् जन्म दुःखमय है; मरना दुःख है; बुढ़ापा दुःख है और सब रोग दुःख हैं -- इस प्रकार देखना; परंतु ( यह ध्यान रहे कि ) ये जन्मादि दुःखके कारण होनेसे ही दुःख हैं; स्वरूपसे दुःख नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्याधिषु दोषस्यासह्यतारूपस्यानुसंधानं; दुःखेषु त्रिविधेष्वपि दोषानुसंधानं प्रसिद्धम्।
+
+</details>
+
+</details>
+
+  
+दुःख-निमित्तत्वात् जन्मादयः दुःखम्; न पुनः स्वरूपेणैव दुःखम् इति।   
+एवं जन्मादिषु दुःख-दोषानुदर्शनात् देहेन्द्रियादि-विषय-भोगेषु वैराग्यम् उपजायते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Seeing, as before, that (evil in the form of miseries) in birth etc.-birth is miserable, death is miserable, old age is miserable, diseases are miserable. Birth etc. are miserable because they cause misery; not that they are miseries in themselves. \[Birth etc. are perceivable events, and as such are not miseries in themselves.\] Thus, when one thinks of the evil in the form of miseries in birth etc. dispassion arises with regard to the pleasures in the body, organs and objects.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्याख्यानान्तरमाह -- **अथवेति।** यथा जन्मादिषु दुःखान्तेषु दोषदर्शनमुक्तं तथा तेष्वेव दुःखाख्यदोषस्य दर्शनं स्फुटयति -- **दुःखमित्यादिना।** कथं जन्मादीनां बाह्येन्द्रियग्राह्याणां दुःखत्वं तत्राह -- **दुःखेति।** जन्मादिषु दोषानुदर्शनकृतं फलमाह -- **एवमिति।** वैराग्ये सत्यात्मदृष्ट्यर्थं करणानां तदाभिमुख्येन प्रवृत्तिरिति वैराग्यफलमाह -- **तत इति।**
+
+</details>
+
+</details>
+
+  
+ततः प्रत्यगात्मनि प्रवृत्तिः करणानाम् आत्म-दर्शनाय।   
+एवं,ज्ञान-हेतुत्वात् ज्ञानमुच्यते जन्मादि-दुःख-दोषानुदर्शनम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From that follows the tendency of the organs towards the indwelling Self for the realization of the Self. The seeing of the evil in the form of misery in birth etc. is called Knowledge because it thus becomes a cuase of the rise of Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार जन्मादिमें दुःखरूप दोषको बारंबार देखनेसे शरीर; इन्द्रिय और विषयभोगोंमें वैराग्य उत्पन्न हो जाता है। उससे मनइन्द्रियादि करणोंकी आत्मसाक्षात्कार करनेके लिये अन्तरात्मामें प्रवृत्ति हो जाती है। इस प्रकार ज्ञानका कारण होनेसे जन्मादिमें दुःखरूप दोषकी बारंबार आलोचना करना ज्ञान कहा जाता है।
+
+</details>
+
+</details>
+
+  
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जन्मादिदुःखदोषानुदर्शनं ज्ञानहेतुषु किमित्युपसंख्यातमित्याशङ्क्य वैराग्यद्वारा धीहेतुत्वादित्याह -- **एवमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -369,5 +415,4 @@ Unattachment, absence of affection for son, wife, home and the like, and constan
 दुःखेष्वध्यात्मिकादिषु विक्षिप्त-चित्तत्वम् ।  
 तेषु जन्मादिषु पञ्चसु दोष-दर्शनं दोषानुसंधानं सदा कर्तव्यम् इत्यर्थः ।  
 पुनर्ज्ञानस्यान्तरङ्गत्वेन हेत्वन्तरमाह-
-</details>
 </details>

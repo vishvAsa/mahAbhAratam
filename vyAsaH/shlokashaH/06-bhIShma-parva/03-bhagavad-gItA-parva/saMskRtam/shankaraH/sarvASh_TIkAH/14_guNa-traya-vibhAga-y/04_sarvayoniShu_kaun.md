@@ -7,47 +7,49 @@ title = "04 सर्वयोनिषु कौन्तेय"
 ॥14.4॥ --,देव-पितृ-मनुष्य-पशु-मृगादि**सर्वयोनिषु कौन्तेय;**  
 मूर्तयः देह-संस्थान-लक्षणाः मूर्छिताङ्गावयवाः **मूर्तयः संभवन्ति याः; तासां** मूर्तीनां **ब्रह्म  
 महत्** सर्वावस्थं **योनिः** कारणम् **अहम्** ईश्वरः **  
-बीज-प्रदः** गर्भाधानस्य कर्ता **पिता**॥  
-के गुणाः कथं बध्नन्तीति; उच्यते
---,
-</details>
+बीज-प्रदः** गर्भाधानस्य कर्ता **पिता**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.4॥ --,देवपितृमनुष्यपशुमृगादि**सर्वयोनिषु कौन्तेय;** मूर्तयः देहसंस्थानलक्षणाः मूर्छिताङ्गावयवाः **मूर्तयः संभवन्ति याः; तासां** मूर्तीनां **ब्रह्म महत्** सर्वावस्थं **योनिः** कारणम् **अहम्** ईश्वरः **बीजप्रदः** गर्भाधानस्य कर्ता **पिता**॥ के गुणाः कथं बध्नन्तीति; उच्यते
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.4 O son of Kunti, yah, whatever; murtayah, forms-that have their
-parts and limbs integrated, which is characteristic of the formation of
-bodies; sambhavanti, are born; sarva-yonisu, from all wombs-from the
-wombs of gods, manes, humans, cattle, beasts, etc.; tasam, of them, of
-those forms; mahat brahma, the great-sustainer, which exists as all the
-(various) forms; is the yonih, womb, source. Aham, I, God; am the pita,
-father; bija-pradah, who desposits the seed, the agent of impregnation.
-(Now) is being stated which are the alities and how they bind:
+14.4 O son of Kunti, yah, whatever; murtayah, forms-that have their parts and limbs integrated, which is characteristic of the formation of bodies; sambhavanti, are born; sarva-yonisu, from all wombs-from the wombs of gods, manes, humans, cattle, beasts, etc.; tasam, of them, of those forms; mahat brahma, the great-sustainer, which exists as all the (various) forms; is the yonih, womb, source. Aham, I, God; am the pita, father; bija-pradah, who desposits the seed, the agent of impregnation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.4॥ हे कुन्तीपुत्र देव; पितृ; मनुष्य; पशु और मृग आदि समस्त
-योनियोंमें जो मूर्तियाँ; अर्थात् शरीराकार अलगअलग अङ्गोंके अवयवोंकी
-रचनायुक्त व्यक्तियाँ उत्पन्न होती हैं; उन सब मूर्तियोंकी सब प्रकारसे
-स्थित महत् ब्रह्मरूप मेरी माया तो गर्भ धारण करनेवाली योनि है; और मैं
-ईश्वर बीज प्रदान करनेवाला अर्थात् गर्भाधान करनेवाला पिता हूँ।
+॥14.4॥ हे कुन्तीपुत्र देव; पितृ; मनुष्य; पशु और मृग आदि समस्त योनियोंमें जो मूर्तियाँ; अर्थात् शरीराकार अलगअलग अङ्गोंके अवयवोंकी रचनायुक्त व्यक्तियाँ उत्पन्न होती हैं; उन सब मूर्तियोंकी सब प्रकारसे स्थित महत् ब्रह्मरूप मेरी माया तो गर्भ धारण करनेवाली योनि है; और मैं ईश्वर बीज प्रदान करनेवाला अर्थात् गर्भाधान करनेवाला पिता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.4॥ ननु कथम् उक्त-कारणानुरोधेन हिरण्य-गर्भोद्भवम् अभ्युपेत्य
-भूतानाम् उत्पत्तिरुच्यते देवादि-जाति-विशेषेषु देह-विशेषाणां कारणान्तरस्य
-संभवात्तत्राह -- **सर्वयोनिष्विति।** तत्र तत्र हेत्वन्तर-प्रतिभासे
-कुतो ऽस्य हेतुत्वमित्याशङ्क्य तद् रूपेणास्यैवावस्थानाद् इत्याह --
-**सर्वावस्थम् इति।**
+॥14.4॥ ननु कथम् उक्त-कारणानुरोधेन हिरण्य-गर्भोद्भवम् अभ्युपेत्य भूतानाम् उत्पत्तिरुच्यते देवादि-जाति-विशेषेषु देह-विशेषाणां कारणान्तरस्य संभवात्तत्राह -- **सर्वयोनिष्विति।**
+
+</details>
+
+</details>
+
+  
+के गुणाः कथं बध्नन्तीति; उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+(Now) is being stated which are the alities and how they bind:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र तत्र हेत्वन्तर-प्रतिभासे कुतो ऽस्य हेतुत्वमित्याशङ्क्य तद् रूपेणास्यैवावस्थानाद् इत्याह -- **सर्वावस्थम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -155,5 +157,4 @@ Whatever forms are produced, O son of Kuntî, in any wombs whatsoever, the Great
 स एव स्वाविद्यया संसरतीत्यर्थाद् उक्तं भवतीति भावः ।  
 एवम् ईश्वराधीन–क्षेत्र-क्षेत्रज्ञ-संयोगतो भूतोत्पत्तिं निरूप्येदानीं प्रकृति-गुण-संयोगेन  
 पुरुषस्य संसारित्वं साधयति—सत्त्वमित्यादिभिश्चतुर्दशभिः —
-</details>
 </details>

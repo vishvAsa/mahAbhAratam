@@ -12,56 +12,31 @@ title = "16 चतुर्विधा भजन्ते"
 **अर्थार्थी** धन-कामः  
 **ज्ञानी** विष्णोस् तत्त्वविच् च  
 हे **भर-तर्ष-भ**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.16॥ **चतुर्विधाः** चतुःप्रकाराः  
-**भजन्ते** सेवन्ते **मां  
-जनाः सुकृतिनः** पुण्यकर्माणः हे **अर्जुन।  
-आर्तः** आर्तिपरिगृहीतः तस्करव्याघ्ररोगादिना अभिभूतः आपन्नः  
-**जिज्ञासुः** भगवत्तत्त्वं ज्ञातुमिच्छति यः  
-**अर्थार्थी** धनकामः  
-**ज्ञानी** विष्णोस् तत्त्वविच् च  
-हे **भरतर्षभ**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.16 Again, O Arjuna, foremost of the Bharata dynasty, caturvidhah, four
-classes; of janah, people; who are eminent among human beings and are
-pious in actions, and are sukrtinah, of virtuous deeds; bhajante, adore;
-mam, Me; artah, the afflicted-one who is overcome by sorrow, who is in
-distress, \['One who, being in distress and seeking to be saved from it,
-takes refuge (in Me).'\] being over-whelmed by thieves, tigers, disease,
-etc.; jijnasuh, the seeker of Knowledge, who wants to know the reality
-of the Lord; artharthi, the seeker of wealth; and jnani, the man of
-Knowledge, \[i.e. one who, already having intellectual knowledge,
-aspires for Liberation.\] who knows the reality of Visnu.
+7.16 Again, O Arjuna, foremost of the Bharata dynasty, caturvidhah, four classes; of janah, people; who are eminent among human beings and are pious in actions, and are sukrtinah, of virtuous deeds; bhajante, adore; mam, Me; artah, the afflicted-one who is overcome by sorrow, who is in distress, \['One who, being in distress and seeking to be saved from it, takes refuge (in Me).'\] being over-whelmed by thieves, tigers, disease, etc.; jijnasuh, the seeker of Knowledge, who wants to know the reality of the Lord; artharthi, the seeker of wealth; and jnani, the man of Knowledge, \[i.e. one who, already having intellectual knowledge, aspires for Liberation.\] who knows the reality of Visnu.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.16॥ परंतु जो पुण्यकर्म करनेवाले नरश्रेष्ठ हैं ( वे क्या करते हैं सो
-बतलाते हैं )  
+॥7.16॥ परंतु जो पुण्यकर्म करनेवाले नरश्रेष्ठ हैं ( वे क्या करते हैं सो बतलाते हैं )  
   
-हे भारत आर्त अर्थात् चोर व्याघ्र रोग आदिके वशमें होकर किसी आपत्तिसे
-युक्त हुआ जिज्ञासु अर्थात् भगवान्का तत्त्व जाननेकी इच्छावाला अर्थार्थी
-यानी धनकी कामनावाला और ज्ञानी अर्थात् विष्णुके तत्त्वको जाननेवाला हे
-अर्जुन ये चार प्रकारके पुण्यकर्मकारी मनुष्य मेरा भजनसेवन करते हैं।
+हे भारत आर्त अर्थात् चोर व्याघ्र रोग आदिके वशमें होकर किसी आपत्तिसे युक्त हुआ जिज्ञासु अर्थात् भगवान्का तत्त्व जाननेकी इच्छावाला अर्थार्थी यानी धनकी कामनावाला और ज्ञानी अर्थात् विष्णुके तत्त्वको जाननेवाला हे अर्जुन ये चार प्रकारके पुण्यकर्मकारी मनुष्य मेरा भजनसेवन करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.16॥ केषां तर्हि तन्-निष्ठता सुकरेति तत्राह **ये पुनर् इति।** ते भजन्ते
-भगवन्तम् इति शेषः।  
-ये त्वां भजन्ते ते किं सर्वे मायां तरन्ति नैव
-प्रार्थनावैचित्र्यादित्याह **चतुर्-विधा इति।**
-आपन्नस्तन्निवृत्तिमिच्छन्निति शेषः।  
-तत्त्वविद् इति।
-शब्द-ज्ञान-वानात्म-तत्त्व-साक्षात्कार-मात्रार्थी मुमुक्षुर् इत्यर्थः।
+॥7.16॥ केषां तर्हि तन्-निष्ठता सुकरेति तत्राह **ये पुनर् इति।** ते भजन्ते भगवन्तम् इति शेषः। ये त्वां भजन्ते ते किं सर्वे मायां तरन्ति नैव प्रार्थनावैचित्र्यादित्याह **चतुर्-विधा इति।** आपन्नस्तन्निवृत्तिमिच्छन्निति शेषः। तत्त्वविद् इति। शब्द-ज्ञान-वानात्म-तत्त्व-साक्षात्कार-मात्रार्थी मुमुक्षुर् इत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -199,5 +174,4 @@ Four kinds of virtuous men worship Me, O Arjuna,—the distressed, the seeker of
 चतुर्विधा इति । हे अर्जुन ! अनेककोटिजन्मसुकृतपरिपाकवशादीश्वराराधनलक्षणनिष्कामकर्मानुष्ठानात्मिका शोभना कृतिः येषां ते सुकृतिनः  
 परमेश्वरं मां भजन्ते । के त इति तत्राह—जना इति । भगवद्भजनतो ऽस्माकं जन्मादि नास्तीति दृढनिश्चयवन्तो ये ते जना उच्यन्ते । ते कतिविधा इति तत्राह—चतुर्विधा इति । चतुर्णां नाम निर्दिशति— आर्त इत्यादिना । यो राजचोरव्याघ्ररोगकृत्याग्रहादिना ऽभिभवमापन्नस्तन्निवृत्तये मां भजति सो ऽयमर्त इत्युच्यते । तत्र कश्चिद्राजादिकृतार्तिमोचने मामनादृत्य क्षुद्रदेवतां भजति, न मद्भक्तः स भवति । यो मत्तत्त्वं श्रुत्याचार्यमुखेण ज्ञातुमिच्छति स जिज्ञासुरुच्यते । य इहामुत्र च स्वभोगसाधनीभूतस्रक्चन्दनादिस्वर्गादिवाञ्छया मां भजति सो ऽर्थार्थीत्युच्यते । यः सर्वप्रत्यगभेदेन ब्रह्मरूपं मां जानाति स च ज्ञानीत्युच्यते । हे भरतर्षभ ! एवं स्वकृतसुकृततारतम्यभेदेन चतुर्विधा मद्भक्ता मां भजन्तीत्यर्थः ।  
 एवंप्रकारेण त्वां भजतां मध्ये कः श्रेष्ठ इति तत्राह—
-</details>
 </details>

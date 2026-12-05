@@ -4,81 +4,82 @@ title = "11 न हि"
 
 <details><summary>शङ्करः</summary>
 
-॥18.11॥ -- **न हि** यस्मात् **देह-भृता;** देहं बिभर्तीति देहभृत्; देहात्माभिमानवान् देहभृत् उच्यते; न विवेकी स हि वेदाविनाशिनम् (गीता 2।21) इत्य्-आदिना कर्तृत्वाधिकारात् निवर्तितः।  
-अतः तेन देह-भृता अज्ञेन न **शक्यं त्यक्तुं** संन्यसितुं **कर्माणि अशेषतः** निःशेषेण।  
-तस्मात् **यस् तु** अज्ञः अधिकृतः नित्यानि कर्माणि कुर्वन् **कर्म-फल-त्यागी** कर्म-फलाभि-संधि-मात्र-संन्यासी **सः त्यागी इति अभिधीयते** कर्मी अपि सन् इति स्तुत्य्-अभिप्रायेण।  
-तस्मात् परमार्थ-दर्शिनैव अदेह-भृता देहात्मभाव-रहितेन अशेष-कर्म-संन्यासः शक्यते कर्तुम्॥  
-किं पुनः तत् प्रयोजनम्; यत् सर्व-कर्मसंन्यासात् स्याद् इति; उच्यते --,
-</details>
+॥18.11॥ -- **न हि** यस्मात् **देह-भृता;** देहं बिभर्तीति देहभृत्; देहात्माभिमानवान् देहभृत् उच्यते; न विवेकी स हि वेदाविनाशिनम् (गीता 2।21) इत्य्-आदिना कर्तृत्वाधिकारात् निवर्तितः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.11॥ -- **न हि** यस्मात् **देहभृता;** देहं बिभर्तीति देहभृत्; देहात्माभिमानवान् देहभृत् उच्यते; न विवेकी स हि वेदाविनाशिनम् (गीता 2।21) इत्यादिना कर्तृत्वाधिकारात् निवर्तितः। अतः तेन देहभृता अज्ञेन न **शक्यं त्यक्तुं** संन्यसितुं **कर्माणि अशेषतः** निःशेषेण। तस्मात् **यस्तु** अज्ञः अधिकृतः नित्यानि कर्माणि कुर्वन् **कर्मफलत्यागी** कर्मफलाभिसंधिमात्रसंन्यासी **सः त्यागी इति अभिधीयते** कर्मी अपि सन् इति स्तुत्यभिप्रायेण। तस्मात् परमार्थदर्शिनैव अदेहभृता देहात्मभावरहितेन अशेषकर्मसंन्यासः शक्यते कर्तुम्॥ किं पुनः तत् प्रयोजनम्; यत् सर्वकर्मसंन्यासात् स्यादिति; उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.11 Deha-bhrta, for one who holds on to a body-one who maintains
-(bibharti) a body (deha) is called a deha-bhrt. One who has
-self-indentification with the body is called a deha-bhrt, but not a so a
-man of discrimination; for he has been excluded from the eligibility for
-agentship by such texts as, 'He who knows this One is indestructible৷৷.'
-etc. Hence, for that unenlightened person who holds on to the body, he,
-since; it is na, not; sakyam, possible; tyaktum, to give up, renounce;
-karmani, actions; asesatah, entirely, totally; therefore the ignorant
-person who is competent (for rites and duties), yah, who; tu, on the
-other hand; karma-phala-tyagi, renounces results of actions, relinishes
-only the hankering for the results of actions while performing the
-nityakarmas; sah, he; is abhidhiyate, called; tyagi iti, a man of
-renunciation-even though he continues to be a man of rites and duties.
-This is said by way of eulogy. Therefore total renunciation of actions
-is possible only for one who has realized the supreme Truth, who does
-not hold on to the body, and who is devoid of the idea that the body is
-the Self. Again, what is that purpose which is accomplished through
-renunciation of all actions; This is being stated:
+18.11 Deha-bhrta, for one who holds on to a body-one who maintains (bibharti) a body (deha) is called a deha-bhrt.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.11॥ परंतु जो पुरुष कर्माधिकारी है और शरीरमें आत्माभिमान रखनेवाला
-होनेके कारण देहधारी अज्ञानी है; आत्मविषयक कर्तृत्वज्ञान नष्ट न होनेके
-कारण जो मैं करता हूँ ऐसी निश्चित बुद्धिवाला है उससे कर्मका अशेष त्याग
-होना असम्भव होनेके कारण; उसका कर्मफलत्यागके सहित विहित कर्मोंके
-अनुष्ठानमें ही अधिकार है; उनके त्यागमें नहीं। यह अभिप्राय दिखलानेके लिये
-कहते हैं --, देहधारीदेहको धारण करे सो देहधारी; इस व्युत्पत्तिके अनुसार
-शरीरमें आत्माभिमान रखनेवाला देहभृत् कहा जाता है; विवेकी नहीं। क्योंकि
-वेदाविनाशिनम् इत्यादि श्लोकोंसे वह ( विवेकी ) कर्तापनके अधिकारसे अलग कर
-दिया गया है। अतः ( यह अभिप्राय समझना चाहिये कि ) जिस कारण उस
-देहधारीअज्ञानीसे समस्त कर्मोंका पूर्णतया त्याग किया जाना सम्भव नहीं है;
-इसलिये जो तत्त्वज्ञानरहित अधिकारी; नित्यकर्मोंका अनुष्ठान करता हुआ उन
-कर्मोंके फलका त्यागी है; अर्थात् कर्मफलकी वासनामात्रको छोड़नेवाला है; वह
-कर्म करनेवाला होनेपर भी स्तुतिके अभिप्रायसे त्यागी कहा जाता है। सुतरां
-यह सिद्ध हुआ कि देहात्माभिमानसे रहित परमार्थज्ञानीके द्वारा ही
-निःशेषभावसे कर्मसंन्यास किया जा सकता है।
+॥18.11॥ परंतु जो पुरुष कर्माधिकारी है और शरीरमें आत्माभिमान रखनेवाला होनेके कारण देहधारी अज्ञानी है; आत्मविषयक कर्तृत्वज्ञान नष्ट न होनेके कारण जो मैं करता हूँ ऐसी निश्चित बुद्धिवाला है उससे कर्मका अशेष त्याग होना असम्भव होनेके कारण; उसका कर्मफलत्यागके सहित विहित कर्मोंके अनुष्ठानमें ही अधिकार है; उनके त्यागमें नहीं। यह अभिप्राय दिखलानेके लिये कहते हैं --, देहधारीदेहको धारण करे सो देहधारी; इस व्युत्पत्तिके अनुसार शरीरमें आत्माभिमान रखनेवाला देहभृत् कहा जाता है; विवेकी नहीं। क्योंकि वेदाविनाशिनम् इत्यादि श्लोकोंसे वह ( विवेकी ) कर्तापनके अधिकारसे अलग कर दिया गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.11॥ आत्म-ज्ञानवतः सर्व-कर्म-त्याग-संभावनाम् उक्त्वा तद् धीनस्य तदसंभवे
-हेतु-वचनत्वेनानन्तर-श्लोकम् अवतारयति -- **यः पुनर् इति।** न बाधितमात्मनि
-कर्तृत्व-विज्ञानमस्येत्यज्ञस् तथा तस्य भावस्तत्ता तयेति यावत्; एतम् अर्थं
-दर्शयितुम् अज्ञस्य सर्व-कर्म-संन्यासासंभवे हेतुमाहेति योजना।  
-यस्माद् इत्यस्य
-तस्माद् इत्य् उत्तरेण संबन्धः।  
-विवेकिनो ऽपि देह-धारितया देह-भृत्त्वाविशेषे
-कर्माधिकारः स्याद् इत्य् आशङ्क्याह -- **नहीति।** कर्तृत्वाधिकारस् तत्-पूर्वकं
-कर्मानुष्ठानं तस्माद् इति यावत्।  
-ज्ञानवतो देह-धारणे ऽपि
-तद् अभिमानित्वाभावो ऽतः-शब्दार्थः।  
-अज्ञस्य सर्व-कर्म-त्यागा-योगमुक्तं हेतूकृत्य
-फलितम् आह -- **तस्माद् इति।**
-कर्मानुष्ठायिनस्त्यागित्वोक्तिर-युक्तेत्याशङ्क्याह -- **कर्म्यपीति।**
-कर्मिणापि फल-त्यागेन त्यागित्व-वचनं फल-त्याग-स्तुत्य्-अर्थम् इत्यर्थः।  
-कस्य तर्हि
-सर्व-कर्म-त्यागः संभवतीत्याशङ्क्य विवेक-वैराग्यादि-मतो
-देहाभिमान-हीनस्येत्युक्तं निगमयति -- **तस्माद् इति।**
+॥18.11॥
+
+</details>
+
+</details>
+
+  
+अतः तेन देह-भृता अज्ञेन न **शक्यं त्यक्तुं** संन्यसितुं **कर्माणि अशेषतः** निःशेषेण।   
+तस्मात् **यस् तु** अज्ञः अधिकृतः नित्यानि कर्माणि कुर्वन् **कर्म-फल-त्यागी** कर्म-फलाभि-संधि-मात्र-संन्यासी **सः त्यागी इति अभिधीयते** कर्मी अपि सन् इति स्तुत्य्-अभिप्रायेण।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+One who has self-indentification with the body is called a deha-bhrt, but not a so a man of discrimination; for he has been excluded from the eligibility for agentship by such texts as, 'He who knows this One is indestructible৷৷.' etc. Hence, for that unenlightened person who holds on to the body, he, since; it is na, not; sakyam, possible; tyaktum, to give up, renounce; karmani, actions; asesatah, entirely, totally; therefore the ignorant person who is competent (for rites and duties), yah, who; tu, on the other hand; karma-phala-tyagi, renounces results of actions, relinishes only the hankering for the results of actions while performing the nityakarmas; sah, he; is abhidhiyate, called; tyagi iti, a man of renunciation-even though he continues to be a man of rites and duties. This is said by way of eulogy. Therefore total renunciation of actions is possible only for one who has realized the supreme Truth, who does not hold on to the body, and who is devoid of the idea that the body is the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः ( यह अभिप्राय समझना चाहिये कि ) जिस कारण उस देहधारीअज्ञानीसे समस्त कर्मोंका पूर्णतया त्याग किया जाना सम्भव नहीं है; इसलिये जो तत्त्वज्ञानरहित अधिकारी; नित्यकर्मोंका अनुष्ठान करता हुआ उन कर्मोंके फलका त्यागी है; अर्थात् कर्मफलकी वासनामात्रको छोड़नेवाला है; वह कर्म करनेवाला होनेपर भी स्तुतिके अभिप्रायसे त्यागी कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्म-ज्ञानवतः सर्व-कर्म-त्याग-संभावनाम् उक्त्वा तद् धीनस्य तदसंभवे हेतु-वचनत्वेनानन्तर-श्लोकम् अवतारयति -- **यः पुनर् इति।** न बाधितमात्मनि कर्तृत्व-विज्ञानमस्येत्यज्ञस् तथा तस्य भावस्तत्ता तयेति यावत्; एतम् अर्थं दर्शयितुम् अज्ञस्य सर्व-कर्म-संन्यासासंभवे हेतुमाहेति योजना। यस्माद् इत्यस्य तस्माद् इत्य् उत्तरेण संबन्धः। विवेकिनो ऽपि देह-धारितया देह-भृत्त्वाविशेषे कर्माधिकारः स्याद् इत्य् आशङ्क्याह -- **नहीति।** कर्तृत्वाधिकारस् तत्-पूर्वकं कर्मानुष्ठानं तस्माद् इति यावत्। ज्ञानवतो देह-धारणे ऽपि तद् अभिमानित्वाभावो ऽतः-शब्दार्थः। अज्ञस्य सर्व-कर्म-त्यागा-योगमुक्तं हेतूकृत्य फलितम् आह -- **तस्माद् इति।** कर्मानुष्ठायिनस्त्यागित्वोक्तिर-युक्तेत्याशङ्क्याह -- **कर्म्यपीति।** कर्मिणापि फल-त्यागेन त्यागित्व-वचनं फल-त्याग-स्तुत्य्-अर्थम् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+तस्मात् परमार्थ-दर्शिनैव अदेह-भृता देहात्मभाव-रहितेन अशेष-कर्म-संन्यासः शक्यते कर्तुम्॥   
+किं पुनः तत् प्रयोजनम्; यत् सर्व-कर्मसंन्यासात् स्याद् इति; उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, what is that purpose which is accomplished through renunciation of all actions; This is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह सिद्ध हुआ कि देहात्माभिमानसे रहित परमार्थज्ञानीके द्वारा ही निःशेषभावसे कर्मसंन्यास किया जा सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कस्य तर्हि सर्व-कर्म-त्यागः संभवतीत्याशङ्क्य विवेक-वैराग्यादि-मतो देहाभिमान-हीनस्येत्युक्तं निगमयति -- **तस्माद् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -278,5 +279,4 @@ Verily, it is not possible for an embodied being to abandon actions completely; 
 देहाभिमानिना कर्म त्यक्तुमशक्यमित्य् उक्त्या  
 देहाभिमान-विकलेन निःशेषतः सर्वाणि कर्माणि त्यक्तुं शक्यम् इति द्योत्यते ।  
 कर्म तत्फलमाचष्टे—
-</details>
 </details>

@@ -6,49 +6,50 @@ title = "28 युञ्जन्नेवं सदाऽऽत्मानम�
 
 ॥6.28॥ **युञ्जन् एवं** यथोक्तेन क्रमेण **योगी** योगान्तराय-वर्जितः **सदा सर्वदा आत्मानं विगत-कल्मषः**  
 विगत-पापः **सुखेन** अनायासेन **ब्रह्म-संस्पर्शं**  
-ब्रह्मणा परेण संस्पर्शो यस्य तत् ब्रह्म-संस्पर्शं **सुखम् अत्यन्तम्** अन्तमतीत्य वर्तत इत्य् अत्यन्तम् उत्कृष्टं निरतिशयम् अश्नुते व्याप्नोति॥  
-इदानीं योगस्य यत् फलं ब्रह्मैकत्व-दर्शनं  
-सर्व-संसार-विच्छेद-कारणं तत् प्रदर्श्यते
-</details>
+ब्रह्मणा परेण संस्पर्शो यस्य तत् ब्रह्म-संस्पर्शं **सुखम् अत्यन्तम्** अन्तमतीत्य वर्तत इत्य् अत्यन्तम् उत्कृष्टं निरतिशयम् अश्नुते व्याप्नोति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.28॥ **युञ्जन् एवं** यथोक्तेन क्रमेण **योगी** योगान्तरायवर्जितः **सदा सर्वदा आत्मानं विगतकल्मषः** विगतपापः **सुखेन** अनायासेन **ब्रह्मसंस्पर्शं** ब्रह्मणा परेण संस्पर्शो यस्य तत् ब्रह्मसंस्पर्शं **सुखम् अत्यन्तम्** अन्तमतीत्य वर्तत इत्यत्यन्तम् उत्कृष्टं निरतिशयम् अश्नुते व्याप्नोति॥ इदानीं योगस्य यत् फलं ब्रह्मैकत्वदर्शनं सर्वसंसारविच्छेदकारणं तत् प्रदर्श्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.28 Sada yunjan, by constantly concentrating; atmanam, his mind; evam,
-thus, in the process stated; vigata-kalmasah, the taintles, sinless
-yogi, free from the obstacles to Yoga; sukhena, easily; asnute, attains;
-atayantam, absolute-that which exists by transcending limits-, supreme,
-unsurpassable; sukham, Bliss; of brahma-samsparsam, contact with
-Brahman-the Bliss that is in touch \[In touch with, i.e. identified
-with, homogeneous with, in essential oneness with.\] with the supreme
-Brahman. Now is being shown that result of Yoga which is the realization
-of identity with Brahman and which is the cause of the extinction of the
-whole mundane existence . \[Liberation is conceived of in two ways-total
-cessation of sorrows, and attainment of unsurpassable Bliss.\]
+6.28 Sada yunjan, by constantly concentrating; atmanam, his mind; evam, thus, in the process stated; vigata-kalmasah, the taintles, sinless yogi, free from the obstacles to Yoga; sukhena, easily; asnute, attains; atayantam, absolute-that which exists by transcending limits-, supreme, unsurpassable; sukham, Bliss; of brahma-samsparsam, contact with Brahman-the Bliss that is in touch \[In touch with, i.e. identified with, homogeneous with, in essential oneness with.\] with the supreme Brahman.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.28॥ योगविषयक विघ्नोंसे रहित हुआ विगतकल्मषनिष्पाप योगी उपर्युक्त
-क्रमसे सदा चित्तको समाहित करता हुआ अनायास ही ब्रह्मप्राप्तिरूप निरतिशय
-उत्कृष्ट सुखका अनुभव करता है अर्थात् जिसका परब्रह्मसे सम्बन्ध है और जो
-अन्तसे अतीतअनन्त है ऐसे परम सुखको प्राप्त हो जाता है।
+॥6.28॥ योगविषयक विघ्नोंसे रहित हुआ विगतकल्मषनिष्पाप योगी उपर्युक्त क्रमसे सदा चित्तको समाहित करता हुआ अनायास ही ब्रह्मप्राप्तिरूप निरतिशय उत्कृष्ट सुखका अनुभव करता है अर्थात् जिसका परब्रह्मसे सम्बन्ध है और जो अन्तसे अतीतअनन्त है ऐसे परम सुखको प्राप्त हो जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.28॥ उत्तमं सुखं योगिनो भवतीत्युक्तं तद् एव स्फुटयति **युञ्जन्निति।**
-क्रमो यथोक्तो मनसैवेन्द्रिय-ग्राममित्यादिः योगान्तरायो रागद्वेषादिः
-सद्-आत्मानं युञ्जन्निति संबन्धः।  
-पाप-पदम् उपलक्षणं पुण्यस्यापि।
-संस्पर्शस्तादात्म्यमैकरस्यम्।  
-उत्कर्षो विषयासंस्पर्शः।
+॥6.28॥ उत्तमं सुखं योगिनो भवतीत्युक्तं तद् एव स्फुटयति **युञ्जन्निति।** क्रमो यथोक्तो मनसैवेन्द्रिय-ग्राममित्यादिः योगान्तरायो रागद्वेषादिः सद्-आत्मानं युञ्जन्निति संबन्धः।
+
+</details>
+
+</details>
+
+  
+इदानीं योगस्य यत् फलं ब्रह्मैकत्व-दर्शनं  
+सर्व-संसार-विच्छेद-कारणं तत् प्रदर्श्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now is being shown that result of Yoga which is the realization of identity with Brahman and which is the cause of the extinction of the whole mundane existence . \[Liberation is conceived of in two ways-total cessation of sorrows, and attainment of unsurpassable Bliss.\]
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पाप-पदम् उपलक्षणं पुण्यस्यापि। संस्पर्शस्तादात्म्यमैकरस्यम्। उत्कर्षो विषयासंस्पर्शः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -244,5 +245,4 @@ Thus always keeping the self steadfast, the Yogin, freed from sins, attains with
 एवम् उक्त-प्रकारेणासंप्रज्ञात-समाधियोगे मनो युञ्जन् योजयन्सन् सुखेनैवानायासेन प्रत्यग्-अभिन्न-ब्रह्मणः संस्पर्शः स्वाविद्या-द्वय तत्-कार्य-निवर्तक-ब्रह्मात्म-साक्षात्कारः,  
 तं ब्रह्म-संस्पर्शं वैषयिक-सुखस्य क्षणिकत्वात् अन्तं ब्रह्म-सुखस्य तद् अतीतत्वेन वर्तमानत्वाद् अत्यन्तं सर्वोत्कृष्टानन्त-सुखम् अश्नुते ; अपरिमित-नन्द-समुद्रो भवतीत्यर्थः ।  
 सातिशयाविद्या-द्वय-दुःख-निवृत्ति-द्वारा निरतिशयानन्दाविर्भाव-लक्षणो मोक्षः सिध्यतीत्याह-
-</details>
 </details>

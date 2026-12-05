@@ -5,69 +5,101 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 <details><summary>शङ्करः</summary>
 
 ॥12.5॥ --,**क्लेशः अधिकतरः;** यद्यपि मत्कर्मादि-पराणां क्लेशः अधिक एव  
-क्लेशः अधिकतरस्तु अक्षरात्मनां परमात्म-दर्शिनां देहाभिमान-परित्यागनिमित्तः।  
-**अव्यक्तासक्त-चेतसाम्** अव्यक्ते आसक्तं चेतः येषां ते अव्यक्तासक्त-चेतसः  
-**तेषाम्** अव्यक्तासक्त-चेतसाम्।  
-
-**अव्यक्ता हि** यस्मात् या **गतिः** अक्षरात्मिका  
-**दुःखं** सा **देहवद्भिः** देहाभिमानवद्भिः **अवाप्यते;** अतः क्लेशः अधिकतरः॥  
-अक्षरोपासकानां यद् वर्तनम्; तत् उपरिष्टाद् वक्ष्यामः --,
-</details>
+क्लेशः अधिकतरस्तु अक्षरात्मनां परमात्म-दर्शिनां देहाभिमान-परित्यागनिमित्तः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.5॥ --,**क्लेशः अधिकतरः;** यद्यपि मत्कर्मादिपराणां क्लेशः अधिक एव  
-क्लेशः अधिकतरस्तु अक्षरात्मनां परमात्मदर्शिनां देहाभिमान-परित्यागनिमित्तः।  
-**अव्यक्तासक्तचेतसाम्** अव्यक्ते आसक्तं चेतः येषां ते अव्यक्तासक्तचेतसः  
-**तेषाम्** अव्यक्तासक्तचेतसाम्।  
-
-**अव्यक्ता हि** यस्मात् या **गतिः** अक्षरात्मिका  
-**दुःखं** सा **देहवद्भिः** देहाभिमानवद्भिः **अवाप्यते;** अतः क्लेशः अधिकतरः॥  
-अक्षरोपासकानां यद् वर्तनम्; तत् उपरिष्टाद्वक्ष्यामः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.5 Tesam, for them; avyakta-asakta-cetasam, who have their minds
-attached to the Unmanifest; klesah,the struggle; is adhika-tarah,
-greater. Although the trouble is certainly great for those who are
-engaged in works etc. for Me, still owing to the need of giving up
-self-identification with the body, it is greater in the case of those
-who accept the Immutable as the Self and who kept in view the supreme
-Reality. Hi, for; avyakta gatih, the Goal which is the Unmanifest-(the
-goal) which stands in the form of the Immutable; that is avapyate,
-attained; duhkham, with difficulty; dehavadbhih, by the embodied ones,
-by those who identify themselves with the body. Hence the struggle is
-greater. We shall speak later of the conduct of those who meditate on
-the Unmanifest.
+12.5 Tesam, for them; avyakta-asakta-cetasam, who have their minds attached to the Unmanifest; klesah,the struggle; is adhika-tarah, greater.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.5॥ किंतु --, ( उनको ) क्लेश अधिकतर होता है। यद्यपि मेरे ही लिये
-कर्मादि करनेमें लगे हुए साधकोंको भी बहुत क्लेश होता है; परंतु जिनका
-चित्त अव्यक्तमें आसक्त है; उन अक्षरचिन्तक परमार्थदर्शियोंको तो
-देहाभिमानका परित्याग करना पड़ता है; इसलिये उन्हें और भी अधिक क्लेश उठाना
-पड़ता है। क्योंकि जो अक्षरात्मिका अव्यक्तगति है वह देहाभिमानयुक्त
-पुरुषोंको बड़े कष्टसे प्राप्त होती है; अतः उनको अधिकतर क्लेश होता है। उन
-अक्षरोपासकोंका जैसा आचारविचारव्यवहार होता है वह आगे ( अद्वेष्टाइत्यादि
-श्लोकोंसे बतलायेंगे।
+॥12.5॥ किंतु --, ( उनको ) क्लेश अधिकतर होता है। यद्यपि मेरे ही लिये कर्मादि करनेमें लगे हुए साधकोंको भी बहुत क्लेश होता है; परंतु जिनका चित्त अव्यक्तमें आसक्त है; उन अक्षरचिन्तक परमार्थदर्शियोंको तो देहाभिमानका परित्याग करना पड़ता है; इसलिये उन्हें और भी अधिक क्लेश उठाना पड़ता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.5॥ सगुणोपासकेष्व् अपि कथम् इत्याह -- **किंत्व् इति।** अक्षरोपासनस्य
-दुष्करत्वाद् उपासनान्तरस्य सुकरत्वाद् इत्य् अभिप्रेत्याह -- **क्लेश इति।** अधिक
-एवेतरेभ्यो द्वैतदर्शिभ्यः कामिभ्य इति शेषः।  
-तेषां क्लेशस्याधिकतरत्वे
-हेतुं मत्वा विशिनष्टि -- **देहेति।** अव्यक्तम् अत्यन्तसूक्ष्मं
-निर्विशेषमक्षरं तस्मिन्नासक्तमभिनिविष्टं चेतो येषां तेषामिति यावत्।
-अक्षरोपासकानां क्लेशस्याधिकतरत्वे भगवानेव हेतुम् आह -- **अव्यक्तेति।**
-दुःखं दुःखेन कृच्छ्रेणेति यावत्; अतो देहाभिमानत्यागादित्यर्थः।  
-ते कथं
-वर्तन्ते तत्राह -- **अक्षरेति।**
+॥12.5॥ सगुणोपासकेष्व् अपि कथम् इत्याह -- **किंत्व् इति।**
+
+</details>
+
+</details>
+
+  
+**अव्यक्तासक्त-चेतसाम्** अव्यक्ते आसक्तं चेतः येषां ते अव्यक्तासक्त-चेतसः  
+**तेषाम्** अव्यक्तासक्त-चेतसाम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Although the trouble is certainly great for those who are engaged in works etc. for Me, still owing to the need of giving up self-identification with the body, it is greater in the case of those who accept the Immutable as the Self and who kept in view the supreme Reality.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अक्षरोपासनस्य दुष्करत्वाद् उपासनान्तरस्य सुकरत्वाद् इत्य् अभिप्रेत्याह -- **क्लेश इति।** अधिक एवेतरेभ्यो द्वैतदर्शिभ्यः कामिभ्य इति शेषः। तेषां क्लेशस्याधिकतरत्वे हेतुं मत्वा विशिनष्टि -- **देहेति।** अव्यक्तम् अत्यन्तसूक्ष्मं निर्विशेषमक्षरं तस्मिन्नासक्तमभिनिविष्टं चेतो येषां तेषामिति यावत्।
+
+</details>
+
+</details>
+
+  
+ **अव्यक्ता हि** यस्मात् या **गतिः** अक्षरात्मिका  
+**दुःखं** सा **देहवद्भिः** देहाभिमानवद्भिः **अवाप्यते;** अतः क्लेशः अधिकतरः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hi, for; avyakta gatih, the Goal which is the Unmanifest-(the goal) which stands in the form of the Immutable; that is avapyate, attained; duhkham, with difficulty; dehavadbhih, by the embodied ones, by those who identify themselves with the body. Hence the struggle is greater.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि जो अक्षरात्मिका अव्यक्तगति है वह देहाभिमानयुक्त पुरुषोंको बड़े कष्टसे प्राप्त होती है; अतः उनको अधिकतर क्लेश होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अक्षरोपासकानां क्लेशस्याधिकतरत्वे भगवानेव हेतुम् आह -- **अव्यक्तेति।** दुःखं दुःखेन कृच्छ्रेणेति यावत्; अतो देहाभिमानत्यागादित्यर्थः।
+
+</details>
+
+</details>
+
+  
+अक्षरोपासकानां यद् वर्तनम्; तत् उपरिष्टाद् वक्ष्यामः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+We shall speak later of the conduct of those who meditate on the Unmanifest.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन अक्षरोपासकोंका जैसा आचारविचारव्यवहार होता है वह आगे ( अद्वेष्टाइत्यादि श्लोकोंसे बतलायेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ते कथं वर्तन्ते तत्राह -- **अक्षरेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -214,5 +246,4 @@ Greater is their trouble whose thoughts are set on the Unmanifest; for, the Goal
 न स्व-दृष्ट्या, स्वानन्द-कवलित-सर्व-क्लेशत्वादित्यर्थः ।  
 निष्कल-भक्ति-निष्ठा ये ऽते प्राप्नुवन्ति मामेवऽ इत्य्-अवधारणापूर्वकमव्यवधानेन त्वत्-प्राप्तेर् उक्तत्वात् सकल-ब्रह्म-भक्ति-निष्ठानां त्वत्-प्राप्तिर्विरल  
 इत्यपेक्षायां तेषां ज्ञानाभावे ऽपि मच्छरणत्वात्तानहमुद्धरामीत्याह—ये त्विति द्वाभ्याम् ।
-</details>
 </details>

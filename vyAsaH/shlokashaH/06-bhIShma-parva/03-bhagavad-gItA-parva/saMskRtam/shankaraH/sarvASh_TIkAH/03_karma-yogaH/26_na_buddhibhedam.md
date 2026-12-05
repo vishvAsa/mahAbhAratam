@@ -5,52 +5,75 @@ title = "26 न बुद्धिभेदम्"
 <details><summary>शङ्करः</summary>
 
 ॥3.26॥ बुद्धेर् भेदः **बुद्धि-भेदः** मया इदं कर्तव्यं भोक्तव्यं चास्य कर्मणः फलम् इति निश्चय-रूपाया  
-बुद्धेः भेदनं चालनं बुद्धि-भेदः तं न **जनयेत्** न उत्पादयेत् **अज्ञानाम्** अविवेकिनां **कर्म-सङ्गिनां** कर्मणि आसक्तानां आसङ्गवताम्।  
-किं नु कुर्यात् **जोषयेत्** कारयेत् **सर्व-कर्माणि विद्वान्** स्वयं  
-तद् एव अविदुषां कर्म **युक्तः** अभियुक्तः **समाचरन्**॥  
-अविद्वानज्ञः कथं कर्मसु सज्जते इत्याह
-</details>
+बुद्धेः भेदनं चालनं बुद्धि-भेदः तं न **जनयेत्** न उत्पादयेत् **अज्ञानाम्** अविवेकिनां **कर्म-सङ्गिनां** कर्मणि आसक्तानां आसङ्गवताम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.26॥ बुद्धेर्भेदः **बुद्धिभेदः** मया इदं कर्तव्यं भोक्तव्यं चास्य कर्मणः फलम् इति निश्चयरूपाया बुद्धेः भेदनं चालनं बुद्धिभेदः तं न **जनयेत्** न उत्पादयेत् **अज्ञानाम्** अविवेकिनां **कर्मसङ्गिनां** कर्मणि आसक्तानां आसङ्गवताम्। किं नु कुर्यात् **जोषयेत्** कारयेत् **सर्वकर्माणि विद्वान्** स्वयं तदेव अविदुषां कर्म **युक्तः** अभियुक्तः **समाचरन्**॥ अविद्वानज्ञः कथं कर्मसु सज्जते इत्याह
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.26 Vidvan the enlightened man; na janayet, should not create;
-buddhi-bhedam, disturbance in the beliefs-disturbance in the firm
-belief, 'This has to be done; and the result of this action is to be
-reaped by me'; ajnanam, of the ignorant, of the non-discriminating one;
-karma-sanginam, who are attached to work. But what should he do; Himself
-samacaran, working, performing those very activities of the ignorant;
-yuktah, while remaining diligent; josayet, he should make them do;
-sarva-karmani, all the duties. How does an anillumined, ignorant person
-be come attached to actions; In reply the Lord says:
+3.26 Vidvan the enlightened man; na janayet, should not create; buddhi-bhedam, disturbance in the beliefs-disturbance in the firm belief, 'This has to be done; and the result of this action is to be reaped by me'; ajnanam, of the ignorant, of the non-discriminating one; karma-sanginam, who are attached to work.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.26॥ इस प्रकार लोकसंग्रह करनेकी इच्छावाले मुझ परमात्माका या दूसरे
-आत्मज्ञानीका लोकसंग्रहको छोड़कर दूसरा कोई कर्तव्य नहीं रह गया है। अतः उस
-आत्मवेत्ताके लिये यह उपदेश किया जाता है बुद्धिको विचलित करनेका नाम
-बुद्धिभेद है ( ज्ञानीको चाहिये कि ) कर्मोंमें आसक्तिवाले विवेकरहित
-अज्ञानियोंकी बुद्धिमें भेद उत्पन्न न करे अर्थात् मेरा यह कर्तव्य है इस
-कर्मका फल मुझे भोगना है इस प्रकार जो उनकी निश्चितरूपा बुद्धि बनी हुई है
-उसको विचलित करना बुद्धिभेद करना है सो न करे। तो फिर क्या करे समाहितचित्त
-विद्वान् स्वयं अज्ञानियोंके ही ( सदृश ) उन कर्मोंका ( शास्त्रानुकूल )
-आचरण करता हुआ उनसे सब कर्म करावे।
+॥3.26॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.26॥ वृत्तम् अनूद्योत्तर-श्लोकमवतारयति **एवम् इति।** कर्तव्यं कर्मेति शेषः।
-पूर्वार्धम् एवं व्याख्यायोत्तरार्धं प्रश्न-पूर्वकमवतार्य व्याचष्टे **किंतु
-कुर्याद् इति।** सर्व-कर्माणि कारयेत्तेषु प्रीतिं कुर्वन्निति शेषः।  
-कथं
-कारयेदित्याकाङ्क्षायाम् आह **तदेवेति।**
+॥3.26॥ वृत्तम् अनूद्योत्तर-श्लोकमवतारयति **एवम् इति।** कर्तव्यं कर्मेति शेषः। पूर्वार्धम् एवं व्याख्यायोत्तरार्धं प्रश्न-पूर्वकमवतार्य व्याचष्टे **किंतु कुर्याद् इति।**
+
+</details>
+
+</details>
+
+  
+किं नु कुर्यात् **जोषयेत्** कारयेत् **सर्व-कर्माणि विद्वान्** स्वयं  
+तद् एव अविदुषां कर्म **युक्तः** अभियुक्तः **समाचरन्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But what should he do; Himself samacaran, working, performing those very activities of the ignorant; yuktah, while remaining diligent; josayet, he should make them do; sarva-karmani, all the duties.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार लोकसंग्रह करनेकी इच्छावाले मुझ परमात्माका या दूसरे आत्मज्ञानीका लोकसंग्रहको छोड़कर दूसरा कोई कर्तव्य नहीं रह गया है। अतः उस आत्मवेत्ताके लिये यह उपदेश किया जाता है बुद्धिको विचलित करनेका नाम बुद्धिभेद है ( ज्ञानीको चाहिये कि ) कर्मोंमें आसक्तिवाले विवेकरहित अज्ञानियोंकी बुद्धिमें भेद उत्पन्न न करे अर्थात् मेरा यह कर्तव्य है इस कर्मका फल मुझे भोगना है इस प्रकार जो उनकी निश्चितरूपा बुद्धि बनी हुई है उसको विचलित करना बुद्धिभेद करना है सो न करे। तो फिर क्या करे समाहितचित्त विद्वान् स्वयं अज्ञानियोंके ही ( सदृश ) उन कर्मोंका ( शास्त्रानुकूल ) आचरण करता हुआ उनसे सब कर्म करावे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्व-कर्माणि कारयेत्तेषु प्रीतिं कुर्वन्निति शेषः।
+
+</details>
+
+</details>
+
+  
+अविद्वानज्ञः कथं कर्मसु सज्जते इत्याह
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How does an anillumined, ignorant person be come attached to actions; In reply the Lord says:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं कारयेदित्याकाङ्क्षायाम् आह **तदेवेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -143,5 +166,4 @@ Let no wise man cause unsettlement in the minds of the ignorant who are attached
 तस्माद् उभय-भ्रंशः स्याद् इति मत्वा  
 स्वस्य कर्तव्याभावे ऽपि तद् अनुकम्पया स्वयं कुर्वन् तैरपि यथावत्कारयेद् इति भावः ।  
 अविदुषेव विदुषा ऽपि कर्म कर्तव्यं चेत्तयोः को विशेष इत्य् अत आह—प्रकृतेरिति द्वाभ्याम् ।
-</details>
 </details>

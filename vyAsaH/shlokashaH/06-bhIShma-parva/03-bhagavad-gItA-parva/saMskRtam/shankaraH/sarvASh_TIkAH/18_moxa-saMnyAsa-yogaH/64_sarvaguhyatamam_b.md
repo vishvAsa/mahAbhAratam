@@ -6,50 +6,82 @@ title = "64 सर्वगुह्यतमम् भूयः"
 
 ॥18.64॥ --,**सर्व-गुह्यतमं** सर्वेभ्यः गुह्येभ्यः  
 अत्यन्तगुह्यतमम् अत्यन्तरहस्यम्; उक्तम् अपि असकृत् **भूयः**  
-पुनः **श्रृणु मे** मम **परमं** प्रकृष्टं **वचः** वाक्यम्।  
-न भयात् नापि अर्थ-कारणाद् वा वक्ष्याभि किं तर्हि **इष्टः** प्रियः **  
-असि मे** मम **दृढम्** अव्यभिचारेण **इति** कृत्वा **  
-ततः** तेन कारणेन **वक्ष्यामि** कथयिष्यामि **ते** तव **हितं** परमं ज्ञान-प्राप्ति-साधनम्; तद् धि सर्व-हितानां हिततमम्॥  
-किं तत् इति; आह --,
-</details>
+पुनः **श्रृणु मे** मम **परमं** प्रकृष्टं **वचः** वाक्यम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.64॥ --,**सर्वगुह्यतमं** सर्वेभ्यः गुह्येभ्यः अत्यन्तगुह्यतमम् अत्यन्तरहस्यम्; उक्तमपि असकृत् **भूयः** पुनः **श्रृणु मे** मम **परमं** प्रकृष्टं **वचः** वाक्यम्। न भयात् नापि अर्थकारणाद्वा वक्ष्याभि किं तर्हि **इष्टः** प्रियः **असि मे** मम **दृढम्** अव्यभिचारेण **इति** कृत्वा **ततः** तेन कारणेन **वक्ष्यामि** कथयिष्यामि **ते** तव **हितं** परमं ज्ञानप्राप्तिसाधनम्; तद्धि सर्वहितानां हिततमम्॥ किं तत् इति; आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.64 Srnu, listen; bhuyah, again; to me, My; paramam, highest; vacah,
-utternace; which is sarva-guhyatamam, profundest of all, most secret of
-all secrets, though it has been repeatedly stated. Neither from fear nor
-even for the sake of money am I speaking! What then; Iti, since,
-considering that; asi, you are; drdham, ever, unwaveringly; istah, dear;
-me, to Me; tatah, therefore, for that reason; vaksyami, I shall speak;
-what is hitam, beneficial; te, to you, what is the highest means of
-attaining Knowledge. That is indeed the most beneficial of all
-beneficial things. 'What is that (You are going to tell me);' In answer
-the Lord says:
+18.64 Srnu, listen; bhuyah, again; to me, My; paramam, highest; vacah, utternace; which is sarva-guhyatamam, profundest of all, most secret of all secrets, though it has been repeatedly stated.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.64॥ फिर भी मैं जो कुछ कहता हूँ उसे सुन --, सर्व गुह्योंमें अत्यन्त
-गुह्य -- रहस्ययुक्त मेरे परम उत्तम वचन तू फिर भी सुन अर्थात् जो वचन
-मैंने पहले अनेक बार कहे हैं उनको तू फिरसे सुन। मैं ( जो कुछ कहूँगा वह )
-भयसे अथवा स्वार्थके लिये नहीं कहूँगा किंतु तू मेरा दृढ़ ऐकान्तिक प्रिय
-है; यह समझकर -- केवल इसी कारणसे तेरे हितकी बात अर्थात् परम
-ज्ञानप्राप्तिका साधन कहूँगा क्योंकि यही साधन सब हितोंमें उत्तम हित है।
+॥18.64॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.64॥ गीताशास्त्रस्य पौर्वापर्येण विमर्शनद्वारा तात्पर्यार्थं
-प्रतिपत्तुमसमर्थं प्रत्याह -- **भूयोऽपीति।**
-किमर्थमिच्छन्पुनःपुनरभिदधासीत्याशङ्क्याह -- **न भयादिति।** हितमिति
-साधारणनिर्देशे कथं परममित्यादिविशेषणमित्याशङ्क्याह -- **तद्धीति।**
+॥18.64॥
+
+</details>
+
+</details>
+
+  
+न भयात् नापि अर्थ-कारणाद् वा वक्ष्याभि किं तर्हि **इष्टः** प्रियः **  
+असि मे** मम **दृढम्** अव्यभिचारेण **इति** कृत्वा **  
+ततः** तेन कारणेन **वक्ष्यामि** कथयिष्यामि **ते** तव **हितं** परमं ज्ञान-प्राप्ति-साधनम्; तद् धि सर्व-हितानां हिततमम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Neither from fear nor even for the sake of money am I speaking! What then; Iti, since, considering that; asi, you are; drdham, ever, unwaveringly; istah, dear; me, to Me; tatah, therefore, for that reason; vaksyami, I shall speak; what is hitam, beneficial; te, to you, what is the highest means of attaining Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर भी मैं जो कुछ कहता हूँ उसे सुन --, सर्व गुह्योंमें अत्यन्त गुह्य -- रहस्ययुक्त मेरे परम उत्तम वचन तू फिर भी सुन अर्थात् जो वचन मैंने पहले अनेक बार कहे हैं उनको तू फिरसे सुन।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+गीताशास्त्रस्य पौर्वापर्येण विमर्शनद्वारा तात्पर्यार्थं प्रतिपत्तुमसमर्थं प्रत्याह -- **भूयोऽपीति।** किमर्थमिच्छन्पुनःपुनरभिदधासीत्याशङ्क्याह -- **न भयादिति।**
+
+</details>
+
+</details>
+
+  
+किं तत् इति; आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That is indeed the most beneficial of all beneficial things. 'What is that (You are going to tell me);' In answer the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मैं ( जो कुछ कहूँगा वह ) भयसे अथवा स्वार्थके लिये नहीं कहूँगा किंतु तू मेरा दृढ़ ऐकान्तिक प्रिय है; यह समझकर -- केवल इसी कारणसे तेरे हितकी बात अर्थात् परम ज्ञानप्राप्तिका साधन कहूँगा क्योंकि यही साधन सब हितोंमें उत्तम हित है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हितमिति साधारणनिर्देशे कथं परममित्यादिविशेषणमित्याशङ्क्याह -- **तद्धीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -173,5 +205,4 @@ Hear thou again My word supreme, the most secret of all; because thou art My fir
 दृढम् अव्यभिचारेण मे मम परमेश्वरस्येष्टो भक्तो ऽसीति  
 ते तव हितं हिततमं ततः कारणात् वक्ष्यामि न भयान्नाप्य् अर्थान्तर-काङ्क्षयेत्यर्थः ।  
 यद् एतद् वक्ष्यामीत्युक्तं तदेवाह—
-</details>
 </details>

@@ -4,83 +4,124 @@ title = "73 नष्टो मोहः"
 
 <details><summary>शङ्करः</summary>
 
-॥18.73॥ -- **नष्टः मोहः** अज्ञानजः समस्त-संसारानर्थ-हेतुः; सागर इव दुरुत्तरः।  
+॥18.73॥ -- **नष्टः मोहः** अज्ञानजः समस्त-संसारानर्थ-हेतुः; सागर इव दुरुत्तरः।   
 **स्मृति**श्च आत्म-तत्त्व-विषया **लब्धा;**  
 यस्याः लाभात् सर्व-हृदय-ग्रन्थीनां विप्रमोक्षः **  
-त्वत्-प्रसादात्** तव प्रसादात् **मया** त्वत्-प्रसादम् आश्रितेन **अच्युत।** अनेन मोह-नाश-प्रश्न-प्रतिवचनेन  
-सर्व-शास्त्रार्थ-ज्ञान-फलम् एतावद् एवेति निश्चितं दर्शितं भवति; यतः ज्ञानात् मोह-नाशः आत्म-स्मृति-लाभश् चेति।  
-तथा च श्रुतौ अनात्मवित् शोचामि (छा0 उ₀ 7।1।3) इति उपन्यस्य आत्म-ज्ञानेन सर्व-ग्रन्थीनां विप्रमोक्षः उक्तः भिद्यते हृदय-ग्रन्थिः (मु0 उ₀ 2।2।8) तत्र को मोहः कः शोकः एकत्वमनुपश्यतः (ई0 उ₀ 7) इति च मन्त्र-वर्णः।  
-अथ इदानीं त्वच्-छासने **स्थितः अस्मि गत-संदेहः** मुक्त-संशयः।  
-**करिष्ये वचनं तव।** अहं त्वत्-प्रसादात् कृतार्थः;  
-न मे कर्तव्यम् अस्ति इत्य् अभिप्रायः॥  
-परिसमाप्तः शास्त्रार्थः।  
-अथ इदानीं कथा-संबन्ध-प्रदर्शनार्थं संजयः उवाच --,**संजय उवाच --,**
-</details>
+त्वत्-प्रसादात्** तव प्रसादात् **मया** त्वत्-प्रसादम् आश्रितेन **अच्युत।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.73॥ -- **नष्टः मोहः** अज्ञानजः समस्तसंसारानर्थहेतुः; सागर इव दुरुत्तरः। **स्मृति**श्च आत्मतत्त्वविषया **लब्धा;** यस्याः लाभात् सर्वहृदयग्रन्थीनां विप्रमोक्षः **त्वत्प्रसादात्** तव प्रसादात् **मया** त्वत्प्रसादम् आश्रितेन **अच्युत।** अनेन मोहनाशप्रश्नप्रतिवचनेन सर्वशास्त्रार्थज्ञानफलम् एतावदेवेति निश्चितं दर्शितं भवति; यतः ज्ञानात् मोहनाशः आत्मस्मृतिलाभश्चेति। तथा च श्रुतौ अनात्मवित् शोचामि (छा0 उ₀ 7।1।3) इति उपन्यस्य आत्मज्ञानेन सर्वग्रन्थीनां विप्रमोक्षः उक्तः भिद्यते हृदयग्रन्थिः (मु0 उ₀ 2।2।8) तत्र को मोहः कः शोकः एकत्वमनुपश्यतः (ई0 उ₀ 7) इति च मन्त्रवर्णः। अथ इदानीं त्वच्छासने **स्थितः अस्मि गतसंदेहः** मुक्तसंशयः। **करिष्ये वचनं तव।** अहं त्वत्प्रसादात् कृतार्थः; न मे कर्तव्यम् अस्ति इत्यभिप्रायः॥ परिसमाप्तः शास्त्रार्थः। अथ इदानीं कथासंबन्धप्रदर्शनार्थं संजयः उवाच --,**संजय उवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.73 O Acyuta, (my) mohah, born of ignorance and the cause of all evil
-in the form of mundane existence, and difficult to cross like an ocean;l
-nastah has been destroyed. And smrtih, memory, regarding the reality of
-the Self-on the acisition of which follows the loosening of all the
-bonds; labdha, has been regained, tvat-prasadat, through Your grace
-maya, by me, who am dependent on Your grace. By this estion about the
-destruction of delusion and the answer to it, it becomes conclusively
-revealed that the fruit derived from understanding the import of the
-entire Scripture is this much alone-which is the destruction of delusion
-arising from ignorance and the regaining of the memory about the Self.
-And similarly, in the Upanisadic text beginning with 'I grieve because I
-am not a knower of the Self' (Ch. 7.1.3), it is shown that all bonds
-become destroyed when the Self is realized. There are also the words of
-the Upanisadic verses, 'The knot of the heart gets untied' (Mu. 2.2.8);
-'at that time (or to that Self) what delusion and what sorrow can there
-be for that seer of oneness;' (Is.7). Now then, sthitah, asmi, I stand
-under Your ;nd; gata-sandehah, with (my) doubts removed. Karisye, I
-shall follow; tava, Your; vacanam, instruction. By Your grace I have
-achieved the goal of life. The idea is, there is no duty, as such, for
-me. The teaching of the Scripture is concluded. There-after, now in
-order to show the connection (of this) with the (main) narrative-.
+18.73 O Acyuta, (my) mohah, born of ignorance and the cause of all evil in the form of mundane existence, and difficult to cross like an ocean;l nastah has been destroyed. And smrtih, memory, regarding the reality of the Self-on the acisition of which follows the loosening of all the bonds; labdha, has been regained, tvat-prasadat, through Your grace maya, by me, who am dependent on Your grace.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.73॥ अर्जुन बोला -- हे अच्युत मेरा अज्ञानजन्य मोह; जो कि समस्त
-संसाररूप अनर्थका कारण था और समुद्रकी भाँति दुस्तर था; नष्ट हो गया है। और
-हे अच्युत आपकी कृपाके आश्रित होकर मैंने आपकी कृपासे आत्मविषयक ऐसी स्मृति
-भी प्राप्त कर ली है कि जिसके प्राप्त होनेसे समस्त ग्रन्थियाँ -- संशय
-विच्छिन्न हो जाते हैं। इस मोहनाशविषयक प्रश्नोत्तरसे यह बात निश्चितरूपसे
-दिखलायी गयी है कि जो यह अज्ञानजनित मोहका नाश और आत्मविषयक स्मृतिका लाभ
-है; बस; इतना ही समस्त शास्त्रोंके अर्थज्ञानका फल है। इसी तरह ( छान्दोग्य
-) श्रुतिमें भी मैं आत्माको न जाननेवाला शोक करता हूँ इस प्रकार प्रकरण
-उठाकर आत्मज्ञान होनेपर समस्त ग्रन्थियोंका विच्छेद बतलाया है। तथा हृदयकी
-ग्रन्थि विच्छिन्न हो जाती है वहाँ एकताका अनुभव करनेवालेको कैसा मोह और
-कैसा शोक इत्यादि मन्त्रवर्ण भी हैं। अब मैं संशयरहित हुआ आपकी आज्ञाके
-अधीन खड़ा हूँ। मैं आपका कहना करूँगा। अभिप्राय यह है कि मैं आपकी कृपासे
-कृतार्थ हो गया हूँ ( अब ) मेरा कोई कर्तव्य शेष नहीं है।
+॥18.73॥ अर्जुन बोला -- हे अच्युत मेरा अज्ञानजन्य मोह; जो कि समस्त संसाररूप अनर्थका कारण था और समुद्रकी भाँति दुस्तर था; नष्ट हो गया है। और हे अच्युत आपकी कृपाके आश्रित होकर मैंने आपकी कृपासे आत्मविषयक ऐसी स्मृति भी प्राप्त कर ली है कि जिसके प्राप्त होनेसे समस्त ग्रन्थियाँ -- संशय विच्छिन्न हो जाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.73॥ प्रेमोपदिष्टात्मज्ञानस्य अज्ञानसंदेहविपर्यासरहितस्य पृष्टस्य
-भगवदनुग्रहप्राप्तिकथनेन भगवन्तं परितोषयिष्यन्नर्जुनो विज्ञापितवानित्याह
--- **अर्जुन इति।** अज्ञानोत्थस्याविवेकस्य नष्टत्वमेव स्पष्टयति --
-**समस्त** **इति।** स्वयंज्योतिषि प्रतीचि ब्रह्मण्यविद्याभ्रमं
-विद्यापनयति नाविदितं प्रकाशयतीति मत्वाह -- **स्मृतिश्चेति।** स्मृतिलाभे
-किं स्यादिति चेत्तदाह -- **यस्या इति।** मोहनाशे स्मृतिप्रतिलम्भे
-चासाधारणं कारणमाह -- **त्वत्प्रसादादिति।** प्रकृतेन प्रश्नप्रतिवचनेन
-लब्धमर्थं कथयति -- **अनेनेति।** यदुक्तं स्मृतिप्रतिलम्भादशेषतो
-हृदयग्रन्थीनां विप्रमोक्षः स्यादिति तत्र प्रमाणमाह -- **तथाचेति।**
-ज्ञानादज्ञानतत्कार्यनिवृत्तौ श्रुत्यन्तरमपि संवादयति -- **भिद्यत इति।**
-भगवदनुग्रहादज्ञानकृतमोहदाहानन्तरमात्मज्ञाने प्रतिलब्धे
-त्वदाज्ञाप्रतीक्षोऽहमित्युत्तरार्धं व्याकरोति -- **अथेति।** तव वचनं
-करिष्येऽहमित्यत्र तात्पर्यमाह -- **अहमिति।**
+॥18.73॥
+
+</details>
+
+</details>
+
+अनेन मोह-नाश-प्रश्न-प्रतिवचनेन  
+सर्व-शास्त्रार्थ-ज्ञान-फलम् एतावद् एवेति निश्चितं दर्शितं भवति; यतः ज्ञानात् मोह-नाशः आत्म-स्मृति-लाभश् चेति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By this estion about the destruction of delusion and the answer to it, it becomes conclusively revealed that the fruit derived from understanding the import of the entire Scripture is this much alone-which is the destruction of delusion arising from ignorance and the regaining of the memory about the Self. And similarly, in the Upanisadic text beginning with 'I grieve because I am not a knower of the Self' (Ch. 7.1.3), it is shown that all bonds become destroyed when the Self is realized.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस मोहनाशविषयक प्रश्नोत्तरसे यह बात निश्चितरूपसे दिखलायी गयी है कि जो यह अज्ञानजनित मोहका नाश और आत्मविषयक स्मृतिका लाभ है; बस; इतना ही समस्त शास्त्रोंके अर्थज्ञानका फल है।
+
+</details>
+
+</details>
+
+  
+तथा च श्रुतौ अनात्मवित् शोचामि (छा0 उ₀ 7।1।3) इति उपन्यस्य आत्म-ज्ञानेन सर्व-ग्रन्थीनां विप्रमोक्षः उक्तः भिद्यते हृदय-ग्रन्थिः (मु0 उ₀ 2।2।8) तत्र को मोहः कः शोकः एकत्वमनुपश्यतः (ई0 उ₀ 7) इति च मन्त्र-वर्णः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+There are also the words of the Upanisadic verses, 'The knot of the heart gets untied' (Mu. 2.2.8); 'at that time (or to that Self) what delusion and what sorrow can there be for that seer of oneness;' (Is.7).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसी तरह ( छान्दोग्य ) श्रुतिमें भी मैं आत्माको न जाननेवाला शोक करता हूँ इस प्रकार प्रकरण उठाकर आत्मज्ञान होनेपर समस्त ग्रन्थियोंका विच्छेद बतलाया है। तथा हृदयकी ग्रन्थि विच्छिन्न हो जाती है वहाँ एकताका अनुभव करनेवालेको कैसा मोह और कैसा शोक इत्यादि मन्त्रवर्ण भी हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रेमोपदिष्टात्मज्ञानस्य अज्ञानसंदेहविपर्यासरहितस्य पृष्टस्य भगवदनुग्रहप्राप्तिकथनेन भगवन्तं परितोषयिष्यन्नर्जुनो विज्ञापितवानित्याह -- **अर्जुन इति।** अज्ञानोत्थस्याविवेकस्य नष्टत्वमेव स्पष्टयति -- **समस्त** **इति।** स्वयंज्योतिषि प्रतीचि ब्रह्मण्यविद्याभ्रमं विद्यापनयति नाविदितं प्रकाशयतीति मत्वाह -- **स्मृतिश्चेति।** स्मृतिलाभे किं स्यादिति चेत्तदाह -- **यस्या इति।** मोहनाशे स्मृतिप्रतिलम्भे चासाधारणं कारणमाह -- **त्वत्प्रसादादिति।** प्रकृतेन प्रश्नप्रतिवचनेन लब्धमर्थं कथयति -- **अनेनेति।** यदुक्तं स्मृतिप्रतिलम्भादशेषतो हृदयग्रन्थीनां विप्रमोक्षः स्यादिति तत्र प्रमाणमाह -- **तथाचेति।** ज्ञानादज्ञानतत्कार्यनिवृत्तौ श्रुत्यन्तरमपि संवादयति -- **भिद्यत इति।**
+
+</details>
+
+</details>
+
+  
+अथ इदानीं त्वच्-छासने **स्थितः अस्मि गत-संदेहः** मुक्त-संशयः।   
+**करिष्ये वचनं तव।** अहं त्वत्-प्रसादात् कृतार्थः;  
+न मे कर्तव्यम् अस्ति इत्य् अभिप्रायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now then, sthitah, asmi, I stand under Your ;nd; gata-sandehah, with (my) doubts removed. Karisye, I shall follow; tava, Your; vacanam, instruction. By Your grace I have achieved the goal of life. The idea is, there is no duty, as such, for me.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अब मैं संशयरहित हुआ आपकी आज्ञाके अधीन खड़ा हूँ। मैं आपका कहना करूँगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवदनुग्रहादज्ञानकृतमोहदाहानन्तरमात्मज्ञाने प्रतिलब्धे त्वदाज्ञाप्रतीक्षोऽहमित्युत्तरार्धं व्याकरोति -- **अथेति।** तव वचनं करिष्येऽहमित्यत्र तात्पर्यमाह -- **अहमिति।**
+
+</details>
+
+</details>
+
+  
+परिसमाप्तः शास्त्रार्थः।   
+अथ इदानीं कथा-संबन्ध-प्रदर्शनार्थं संजयः उवाच --,**संजय उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The teaching of the Scripture is concluded. There-after, now in order to show the connection (of this) with the (main) narrative-.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि मैं आपकी कृपासे कृतार्थ हो गया हूँ ( अब ) मेरा कोई कर्तव्य शेष नहीं है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -235,5 +276,4 @@ Destroyed is delusion, and I have gained recognition through Thy Grace, O Achyut
 न मे कर्तृत्वम् अस्ति, त्वद्-उपदेशतो मम कृतार्थत्वादित्यर्थः ।  
 एवं कृष्णार्जुन-संवादं धृतराष्ट्रं प्रत्युक्त्वा  
 ऽथ कथा-संबन्ध-प्रदर्शनार्थं संजय उवाच—
-</details>
 </details>

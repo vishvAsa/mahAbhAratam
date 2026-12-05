@@ -5,39 +5,56 @@ title = "21 आदित्यानामहं"
 <details><summary>शङ्करः</summary>
 
 ॥10.21॥ --,**आदित्यानां** द्वादशानां **विष्णुः** नाम आदित्यः **अहम्।  
-ज्योतिषां रविः** प्रकाशयितॄणाम् **अंशुमान्** रश्मिमान्।  
-**मरीचिः** नाम **मरुतां** मरुद् देवता-भेदानाम् **अस्मि।  
-नक्षत्राणाम् अहं शशी** चन्द्रमाः॥
-</details>
+ज्योतिषां रविः** प्रकाशयितॄणाम् **अंशुमान्** रश्मिमान्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.21॥ --,**आदित्यानां** द्वादशानां **विष्णुः** नाम आदित्यः **अहम्। ज्योतिषां रविः** प्रकाशयितॄणाम् **अंशुमान्** रश्मिमान्। **मरीचिः** नाम **मरुतां** मरुद्देवताभेदानाम् **अस्मि। नक्षत्राणाम् अहं शशी** चन्द्रमाः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.21 Adityanam, among the twelve Adityas; aham, I; am the Aditya called
-Visnu. Jyotisam, among the luminaries; amsuman, the radiant; ravih, sun.
-Marutam, among the different gods called Maruts; asmi, I am; the one
-called Marici. Naksatranam, among the stars; I am sasi, the moon.
+10.21 Adityanam, among the twelve Adityas; aham, I; am the Aditya called Visnu. Jyotisam, among the luminaries; amsuman, the radiant; ravih, sun.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.21॥ तथा इस प्रकार भी मेरा ध्यान किया जा सकता है --, द्वादश
-आदित्योंमें मैं विष्णु नामक आदित्य हूँ। प्रकाश करनेवाली ज्योतियोंमें मैं
-किरणोंवाला सूर्य हूँ। वायुसम्बन्धी देवताओंके भेदोंमें मैं मरीचि नामक
-देवता हूँ और नक्षत्रोंमें मैं शशी -- चन्द्रमा हूँ।
+॥10.21॥ तथा इस प्रकार भी मेरा ध्यान किया जा सकता है --, द्वादश आदित्योंमें मैं विष्णु नामक आदित्य हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.21॥ उक्तध्यानाशक्तेभ्यो व्यस्तं विभूतियोगमुपदिशति -- **एवंचेति।**
-तत्र तत्र प्रधानत्वेन परस्य ध्येयत्वम्। एवंशब्दार्थमेव दर्शयति --
-**आदित्यानामित्यादिना।**
+
+</details>
+
+</details>
+
+  
+**मरीचिः** नाम **मरुतां** मरुद् देवता-भेदानाम् **अस्मि।  
+नक्षत्राणाम् अहं शशी** चन्द्रमाः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Marutam, among the different gods called Maruts; asmi, I am; the one called Marici. Naksatranam, among the stars; I am sasi, the moon.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रकाश करनेवाली ज्योतियोंमें मैं किरणोंवाला सूर्य हूँ। वायुसम्बन्धी देवताओंके भेदोंमें मैं मरीचि नामक देवता हूँ और नक्षत्रोंमें मैं शशी -- चन्द्रमा हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र तत्र प्रधानत्वेन परस्य ध्येयत्वम्। एवंशब्दार्थमेव दर्शयति -- **आदित्यानामित्यादिना।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -159,5 +176,4 @@ Of the Âdityas I am Vishṇu; of the radiances, the resplendent Sun; I am Marî
 मरुतां वायूनां मरीचिर् नाम मरुत् मद्-बुद्धयोपास्य इत्याचष्टे—मरीचिरिति ।  
 नक्षत्राणां शश्य् अहम् इति निर्द्दिशति—शशीति ।  
 साम-वास-वमनो-बुद्धयो मद्-विभूतित्वेनोपास्या इत्याह—
-</details>
 </details>

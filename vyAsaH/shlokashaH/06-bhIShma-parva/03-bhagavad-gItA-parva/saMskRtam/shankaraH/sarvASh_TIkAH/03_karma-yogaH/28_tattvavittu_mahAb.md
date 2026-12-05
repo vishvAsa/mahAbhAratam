@@ -4,53 +4,64 @@ title = "28 तत्त्ववित्तु महाबाहो"
 
 <details><summary>शङ्करः</summary>
 
-॥3.28॥ **तत्त्व-वित् तु महा-बाहो**।  
-कस्य तत्त्व-वित् **गुण-कर्म-विभागयोः** गुण-विभागस्य कर्म-विभागस्य च तत्त्व-वित् इत्य् अर्थः।  
-**गुणाः** करणात्मकाः **गुणेषु** विषयात्मकेषु **वर्तन्ते** न आत्मा **  
-इति मत्वा** **न** **सज्जते** सक्तिं न करोति॥  
-ये पुनः
-</details>
+॥3.28॥ **तत्त्व-वित् तु महा-बाहो**।   
+कस्य तत्त्व-वित् **गुण-कर्म-विभागयोः** गुण-विभागस्य कर्म-विभागस्य च तत्त्व-वित् इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.28॥ **तत्त्ववित् तु महाबाहो**। कस्य तत्त्ववित् **गुणकर्मविभागयोः** गुणविभागस्य कर्मविभागस्य च तत्त्ववित् इत्यर्थः। **गुणाः** करणात्मकाः **गुणेषु** विषयात्मकेषु **वर्तन्ते** न आत्मा **इति मत्वा** **न** **सज्जते** सक्तिं न करोति॥ ये पुनः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.28 Tu, but, on the other hand; he who is a knower, tattva-vit, a
-knower of the facts;-knower of what kinds of
-facts;-guna-karma-vibhagayoh, about the varieties of the gunas and
-actions, i.e. a knower of the diversity of the gunas and the diversity
-of acitons; \[Guna-vibhaga means the products of Prakrti which consists
-of the three gunas. They are the five subtle elements, mind, intellect,
-ego, five sensory organs, five motor organs and five objects (sound
-etc.) of the senses. Karma-vibhaga means the varieties of inter-actions
-among these.-Tr.\] na sajjate, does not become attached; iti matva,
-thinking thus; 'Gunah, the gunas in the form of organs;-not the
-Self-vartante, rest (act); gunesu, on the gunus in the form of objects
-of the organs.'
+3.28 Tu, but, on the other hand; he who is a knower, tattva-vit, a knower of the facts;-knower of what kinds of facts;-guna-karma-vibhagayoh, about the varieties of the gunas and actions, i.e. a knower of the diversity of the gunas and the diversity of acitons; \[Guna-vibhaga means the products of Prakrti which consists of the three gunas. They are the five subtle elements, mind, intellect, ego, five sensory organs, five motor organs and five objects (sound etc.) of the senses. Karma-vibhaga means the varieties of inter-actions among these.-Tr.\] na sajjate, does not become attached; iti matva, thinking thus; 'Gunah, the gunas in the form of organs;-not the Self-vartante, rest (act); gunesu, on the gunus in the form of objects of the organs.'
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.28॥ परंतु जो ज्ञानी है हे महाबाहो वह तत्त्ववेत्ता किसका तत्त्ववेत्ता
-गुणकर्मविभागका अर्थात् गुणविभाग और कर्मविभागके तत्त्वको जाननेवाला ज्ञानी
-इन्द्रियादिरूप गुण ही विषयरूप गुणोंमें बर्त रहे हैं आत्मा नहीं बर्तता
-ऐसे मानकर आसक्त नहीं होता। उन कर्मोंमें प्रीति नहीं करता।
+॥3.28॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.28॥ अज्ञस्य कर्मसु शक्तिम् उक्त्वा विदुषस्तद्-अभावम् अभिदधाति **यः
-पुनर् इति।** तत्त्वं याथार्थ्यं वेत्तीति व्युत्पत्त्या तत्त्वविदिति
-तुशब्देनाज्ञाद्विशिष्टे निर्दिष्ट-प्रश्न-पूर्वकं द्वितीय-पादम् अवतार्य
-व्याचष्टे **कस्येत्यादिना।** गुणानाम् एव गुणेषु वर्तमानत्वमयुक्तं
-निर्गुणत्वात्तेषामित्याशङ्क्य विभजते **गुणा इति।** कार्य-करणानाम् एव
-विषयेषु प्रवृत्तिर् आत्मनस् तु कूट-स्थत्वान्मैवम् इति ज्ञात्वा
-तत्त्ववित्कर्मसु दृढतरं कर्तव्याभिमानं न करोतीत्यर्थः।
+॥3.28॥
+
+</details>
+
+</details>
+
+  
+**गुणाः** करणात्मकाः **गुणेषु** विषयात्मकेषु **वर्तन्ते** न आत्मा **  
+इति मत्वा** **न** **सज्जते** सक्तिं न करोति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो ज्ञानी है हे महाबाहो वह तत्त्ववेत्ता किसका तत्त्ववेत्ता गुणकर्मविभागका अर्थात् गुणविभाग और कर्मविभागके तत्त्वको जाननेवाला ज्ञानी इन्द्रियादिरूप गुण ही विषयरूप गुणोंमें बर्त रहे हैं आत्मा नहीं बर्तता ऐसे मानकर आसक्त नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अज्ञस्य कर्मसु शक्तिम् उक्त्वा विदुषस्तद्-अभावम् अभिदधाति **यः पुनर् इति।** तत्त्वं याथार्थ्यं वेत्तीति व्युत्पत्त्या तत्त्वविदिति तुशब्देनाज्ञाद्विशिष्टे निर्दिष्ट-प्रश्न-पूर्वकं द्वितीय-पादम् अवतार्य व्याचष्टे **कस्येत्यादिना।** गुणानाम् एव गुणेषु वर्तमानत्वमयुक्तं निर्गुणत्वात्तेषामित्याशङ्क्य विभजते **गुणा इति।** कार्य-करणानाम् एव विषयेषु प्रवृत्तिर् आत्मनस् तु कूट-स्थत्वान्मैवम् इति ज्ञात्वा तत्त्ववित्कर्मसु दृढतरं कर्तव्याभिमानं न करोतीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+ये पुनः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन कर्मोंमें प्रीति नहीं करता।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -263,5 +274,4 @@ But he who knows the truth, O mighty-armed, about the divisions of the energies 
 तद् आस्पदत्वेन च स्वभिन्नेन्द्रियेन्द्रियार्थ-वर्गाभावात् न मे प्रवृत्तिः निवृत्तिर् वा कदाचित् कुत्रचिद् अप्य् अस्तीति मत्वा  
 कर्तृत्वाद्य्-अभिमान-वैकल्येन न सज्जते, आकाशवदसङ्गत्वान् , ‘असङ्गो न हि सज्जते꣡’ इति श्रुतेः ।  
 ‘न बुद्धि-भेदं जनयेत्’ इति श्लोकोक्तमर्थमुपसंहरति—
-</details>
 </details>

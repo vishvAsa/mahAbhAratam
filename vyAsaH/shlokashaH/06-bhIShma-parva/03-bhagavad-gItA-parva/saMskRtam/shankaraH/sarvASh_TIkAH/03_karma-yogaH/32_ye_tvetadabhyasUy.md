@@ -6,49 +6,59 @@ title = "32 ये त्वेतदभ्यसूयन्तो"
 
 ॥3.32॥ **ये तु** तद् विपरीताः **एतत्** मम मतम् **अभ्यसूयन्तः  
 निन्दन्तः न अनुतिष्ठन्ति** नानुवर्तन्ते **  
-मे मतम्** सर्वेषु ज्ञानेषु विविधं मूढाः ते।  
-**सर्व-ज्ञान-विमूढान् तान् विद्धि** जानीहि **नष्टान्** नाशं गतान् **अचेतसः** अविवेकिनः॥  
-कस्मात् पुनः कारणात् त्वदीयं मतं नानुतिष्ठन्ति  
-पर-धर्मान् अनुतिष्ठन्ति स्व-धर्मं च नानुवर्तन्ते  
-त्वत्-प्रतिकूलाः कथं न बिभ्यति त्वच्छासनातिक्रम-दोषात् तत्राह
-</details>
+मे मतम्** सर्वेषु ज्ञानेषु विविधं मूढाः ते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.32॥ **ये तु** तद्विपरीताः **एतत्** मम मतम् **अभ्यसूयन्तः निन्दन्तः न अनुतिष्ठन्ति** नानुवर्तन्ते **मे मतम्** सर्वेषु ज्ञानेषु विविधं मूढाः ते। **सर्वज्ञानविमूढान् तान् विद्धि** जानीहि **नष्टान्** नाशं गतान् **अचेतसः** अविवेकिनः॥ कस्मात् पुनः कारणात् त्वदीयं मतं नानुतिष्ठन्ति परधर्मान् अनुतिष्ठन्ति स्वधर्मं च नानुवर्तन्ते त्वत्प्रतिकूलाः कथं न बिभ्यति त्वच्छासनातिक्रमदोषात् तत्राह
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.32 Tu, but; ye, those who are the opposite of them (the former); who
-abhyasuyantah, decrying; etat, this instruction of Mine; na, do not;
-anutisthanti, follow; me, My; matam, teaching, they are deluded in
-various ways with respect to all knowledge. Viddhi, know; tan, them;
-sarva-jnana-vimudhan, who are deluded about off knowledge; acetasah, who
-are devoid of discrimination; nastan, to have gone to ruin. 'For what
-reason, again, do they not follow your teachings, perform duties that
-are not theirs and not follow their own duties; How is it that by
-remaining opposed to You, they do not fear the evil which will arise
-from transgressing Your ;ndments; As to that, the Lord says:
+3.32 Tu, but; ye, those who are the opposite of them (the former); who abhyasuyantah, decrying; etat, this instruction of Mine; na, do not; anutisthanti, follow; me, My; matam, teaching, they are deluded in various ways with respect to all knowledge.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.32॥ परंतु जो उनसे विपरीत हैं मेरे इस मतको निन्दा करते हुए इस मेरे
-मतके अनुसार आचरण नहीं करते वे समस्त ज्ञानोंमें अनेक प्रकारसे मूढ़ हैं।
-सब ज्ञानोंमें मोहित हुए उन अविवेकियोंको तो तू नाशको प्राप्त हुए ही जान।
+॥3.32॥ परंतु जो उनसे विपरीत हैं मेरे इस मतको निन्दा करते हुए इस मेरे मतके अनुसार आचरण नहीं करते वे समस्त ज्ञानोंमें अनेक प्रकारसे मूढ़ हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.32॥ भगवन्-मताननुवर्तिनां प्रत्यवायित्वं प्रत्याययति **ये त्विति।**
-तद् विपरीतत्वं भगवन्-मतानुवर्तिभ्यो वैपरीत्यंतदेव दर्शयति
-**एतद् इत्य्-आदिना।** अभ्यसूयन्तस्तत्रासन्तम् अपि  
-दोषम् उद्भावयन्त इत्य् अर्थः।
-सर्व-ज्ञानानि सगुण-निर्गुण-विषयाणि।  
-प्रमाण-प्रमेय-प्रयोजन-विभागतो विविधत्वम्।
+॥3.32॥ भगवन्-मताननुवर्तिनां प्रत्यवायित्वं प्रत्याययति **ये त्विति।** तद् विपरीतत्वं भगवन्-मतानुवर्तिभ्यो वैपरीत्यंतदेव दर्शयति **एतद् इत्य्-आदिना।**
+
+</details>
+
+</details>
+
+  
+**सर्व-ज्ञान-विमूढान् तान् विद्धि** जानीहि **नष्टान्** नाशं गतान् **अचेतसः** अविवेकिनः॥   
+कस्मात् पुनः कारणात् त्वदीयं मतं नानुतिष्ठन्ति  
+पर-धर्मान् अनुतिष्ठन्ति स्व-धर्मं च नानुवर्तन्ते  
+त्वत्-प्रतिकूलाः कथं न बिभ्यति त्वच्छासनातिक्रम-दोषात् तत्राह
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Viddhi, know; tan, them; sarva-jnana-vimudhan, who are deluded about off knowledge; acetasah, who are devoid of discrimination; nastan, to have gone to ruin. 'For what reason, again, do they not follow your teachings, perform duties that are not theirs and not follow their own duties; How is it that by remaining opposed to You, they do not fear the evil which will arise from transgressing Your ;ndments; As to that, the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सब ज्ञानोंमें मोहित हुए उन अविवेकियोंको तो तू नाशको प्राप्त हुए ही जान।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अभ्यसूयन्तस्तत्रासन्तम् अपि  
+दोषम् उद्भावयन्त इत्य् अर्थः। सर्व-ज्ञानानि सगुण-निर्गुण-विषयाणि। प्रमाण-प्रमेय-प्रयोजन-विभागतो विविधत्वम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -130,5 +140,4 @@ But those who, carping at this, My teaching, practise it not,—know them as del
 यान्विना क्षण-मात्रम् अपि जगच्-चक्रं न चलति ऽभीषा ऽस्माद्वातः पवतेऽ इत्यादि श्रुत्य्-अनुरोधेन तादृशा वातादयो ऽपि महा-क्रोध-वशंवदप्राणान्तिक-दण्डोद्यत-कर-राज-परिसर-वर्ति-भृत्या इव नित्यं भीताः सन्तः  
 अद्यापि यच्-छासनं शिरसा धृत्वा स्वे स्वे कर्मणि प्रवर्तन्ते ।  
 एवं चण्ड-शासने त्वयि सति सर्वे त्वन्-मतानुसारेण निष्कामाः सन्तः सर्वेन्द्रिय-निग्रह-पूर्वकं स्वधर्मानुष्ठानं विना पर-धर्मान् कस्मात् कुर्वन्तीति तत्राह—
-</details>
 </details>

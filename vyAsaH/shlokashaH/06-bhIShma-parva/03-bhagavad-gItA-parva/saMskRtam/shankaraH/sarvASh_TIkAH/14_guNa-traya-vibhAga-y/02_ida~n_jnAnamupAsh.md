@@ -4,60 +4,95 @@ title = "02 इदञ् ज्ञानमुपाश्रित्य"
 
 <details><summary>शङ्करः</summary>
 
-॥14.2॥ --,**इदं ज्ञानं** यथोक्तमु**पाश्रित्य;** ज्ञान-साधनम् अनुष्ठाय इत्य् एतत्; **मम** परमेश्वरस्य **साधर्म्यं** मत्-स्वरूपताम् **आगताः** प्राप्ताः इत्य् अर्थः।  
-न तु समान-धर्मता साधर्म्यम्; क्षेत्रज्ञेश्वरयोः भेदानभ्युपगमात् गीताशास्त्रे।  
-फल-वादश् च अयं स्तुत्य्-अर्थम् उच्यते।  
-**सर्गे ऽपि** सृष्टि-काले ऽपि न **उपजायन्ते।** न उत्पद्यन्ते।  
-**प्रलये** ब्रह्मणो ऽपि विनाश-काले न **व्यथन्ति च** व्यथां न आपद्यन्ते; न च्यवन्ति इत्य् अर्थः॥  
-क्षेत्र-क्षेत्रज्ञ-संयोगः ईदृशः भूत-कारणम् इत्याह --,
-</details>
+॥14.2॥ --,**इदं ज्ञानं** यथोक्तमु**पाश्रित्य;** ज्ञान-साधनम् अनुष्ठाय इत्य् एतत्; **मम** परमेश्वरस्य **साधर्म्यं** मत्-स्वरूपताम् **आगताः** प्राप्ताः इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.2॥ --,**इदं ज्ञानं** यथोक्तमु**पाश्रित्य;** ज्ञानसाधनम् अनुष्ठाय इत्येतत्; **मम** परमेश्वरस्य **साधर्म्यं** मत्स्वरूपताम् **आगताः** प्राप्ताः इत्यर्थः। न तु समानधर्मता साधर्म्यम्; क्षेत्रज्ञेश्वरयोः भेदानभ्युपगमात् गीताशास्त्रे। फलवादश्च अयं स्तुत्यर्थम् उच्यते। **सर्गेऽपि** सृष्टिकालेऽपि न **उपजायन्ते।** न उत्पद्यन्ते। **प्रलये** ब्रह्मणोऽपि विनाशकाले न **व्यथन्ति च** व्यथां न आपद्यन्ते; न च्यवन्ति इत्यर्थः॥ क्षेत्रक्षेत्रज्ञसंयोगः ईदृशः भूतकारणम् इत्याह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.2 Agatah, those who attain; mama sadharmyam, identity with Me the
-supreme God, unity with My real nature-sadharmyam, however, does not
-mean similarity of attributes, for, in the scripture Gita, distinction
-between the Knower of the field and God is not admitted; and this
-statement of the result is by way of eulogy-; upasritya, by resorting to
-i.e. by following; idam, this; jnanam, Knowledge as described, i.e., by
-following the means to Knowledge; na, are not; upajayante, born,
-produced; api, even; sarge, during creation; nor do they vyathanti,
-suffer pain, i.e. they do not perish; pralaye, during dissolution, when
-even Brahma perishes. The Lord says that association of this kind
-between the field and the Knower of the field is the origin of all
-beings:
+14.2 Agatah, those who attain; mama sadharmyam, identity with Me the supreme God, unity with My real nature-sadharmyam, however, does not mean similarity of attributes, for, in the scripture Gita, distinction between the Knower of the field and God is not admitted; and this statement of the result is by way of eulogy-; upasritya, by resorting to i.e. by following; idam, this; jnanam, Knowledge as described, i.e., by following the means to Knowledge; na, are not; upajayante, born, produced; api, even; sarge, during creation; nor do they vyathanti, suffer pain, i.e. they do not perish; pralaye, during dissolution, when even Brahma perishes.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.2॥ इस ( ज्ञानद्वारा प्राप्त हुई ) सिद्धिकी अव्यभिचारिता -- नित्यता
-दिखलाते हैं --, इस उपर्युक्त ज्ञानका भलीभाँति आश्रय लेकर; अर्थात्
-ज्ञानके साधनोंका अनुष्ठान करके; मुझ परमेश्वरकी समानताको -- मेरे साथ
-एकरूपताको प्राप्त हुए पुरुष सृष्टिके उत्पत्तिकालमें भी; फिर उत्पन्न नहीं
-होते और प्रलयकालमें -- ब्रह्माके विनाशकालमें भी व्यथाको प्राप्त नहीं
-होते; अर्थात् गिरते नहीं। यह फलका वर्णन ज्ञानकी स्तुतिके लिये किया गया
-है। यहाँ साधर्म्य का अर्थ समानधर्मता नहीं है क्योंकि गीताशास्त्रमें
-क्षेत्रज्ञ और ईश्वरका भेद स्वीकार नहीं किया गया।
+॥14.2॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.2॥ ज्ञानफलस्य कर्मफलवैलक्षण्यमाह -- **अस्याश्चेति।** कथं
-ज्ञानाश्रयणं तद्धेतुश्रवणादिसामग्रीसंपत्तिद्वारेत्याह -- **ज्ञानेति।**
-साधर्म्ये गोगवययोरिव विद्वदीश्वरयोरपि भेदः स्यादित्याशङ्क्याह --
-**मत्स्वरूपतामिति।** साधर्म्यस्य मुख्यत्वे
-भेदध्रौव्याद्गीताशास्त्रविरोधः स्यादित्याह -- **नत्विति।** ज्ञानस्तुतये
-तत्फलस्य विवक्षितत्वाच्च नात्र सारूप्यमिष्टमित्याह -- **फलेति।**
-सारूप्ये धीफलं हित्वा ध्यानफलमप्रस्तुतं प्रसज्येतेत्यर्थः। ईश्वरात्मतां
-गतानामेवावान्तरसर्गादौ जन्माद्यभावेऽपि महासर्गादौ
-तद्भविष्यतीत्याशङ्क्याह -- **सर्गेऽपीति।**
+॥14.2॥ ज्ञानफलस्य कर्मफलवैलक्षण्यमाह -- **अस्याश्चेति।**
+
+</details>
+
+</details>
+
+  
+न तु समान-धर्मता साधर्म्यम्; क्षेत्रज्ञेश्वरयोः भेदानभ्युपगमात् गीताशास्त्रे।   
+फल-वादश् च अयं स्तुत्य्-अर्थम् उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस ( ज्ञानद्वारा प्राप्त हुई ) सिद्धिकी अव्यभिचारिता -- नित्यता दिखलाते हैं --, इस उपर्युक्त ज्ञानका भलीभाँति आश्रय लेकर; अर्थात् ज्ञानके साधनोंका अनुष्ठान करके; मुझ परमेश्वरकी समानताको -- मेरे साथ एकरूपताको प्राप्त हुए पुरुष सृष्टिके उत्पत्तिकालमें भी; फिर उत्पन्न नहीं होते और प्रलयकालमें -- ब्रह्माके विनाशकालमें भी व्यथाको प्राप्त नहीं होते; अर्थात् गिरते नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं ज्ञानाश्रयणं तद्धेतुश्रवणादिसामग्रीसंपत्तिद्वारेत्याह -- **ज्ञानेति।** साधर्म्ये गोगवययोरिव विद्वदीश्वरयोरपि भेदः स्यादित्याशङ्क्याह -- **मत्स्वरूपतामिति।**
+
+</details>
+
+</details>
+
+  
+**सर्गे ऽपि** सृष्टि-काले ऽपि न **उपजायन्ते।** न उत्पद्यन्ते।   
+**प्रलये** ब्रह्मणो ऽपि विनाश-काले न **व्यथन्ति च** व्यथां न आपद्यन्ते; न च्यवन्ति इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह फलका वर्णन ज्ञानकी स्तुतिके लिये किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+साधर्म्यस्य मुख्यत्वे भेदध्रौव्याद्गीताशास्त्रविरोधः स्यादित्याह -- **नत्विति।** ज्ञानस्तुतये तत्फलस्य विवक्षितत्वाच्च नात्र सारूप्यमिष्टमित्याह -- **फलेति।**
+
+</details>
+
+</details>
+
+  
+क्षेत्र-क्षेत्रज्ञ-संयोगः ईदृशः भूत-कारणम् इत्याह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The Lord says that association of this kind between the field and the Knower of the field is the origin of all beings:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ साधर्म्य का अर्थ समानधर्मता नहीं है क्योंकि गीताशास्त्रमें क्षेत्रज्ञ और ईश्वरका भेद स्वीकार नहीं किया गया।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सारूप्ये धीफलं हित्वा ध्यानफलमप्रस्तुतं प्रसज्येतेत्यर्थः। ईश्वरात्मतां गतानामेवावान्तरसर्गादौ जन्माद्यभावेऽपि महासर्गादौ तद्भविष्यतीत्याशङ्क्याह -- **सर्गेऽपीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -163,5 +198,4 @@ They who, having resorted to this knowledge, have attained to unity with Me, are
 संभूति-प्रलय-हेतु-स्वाज्ञानाभावादित्यर्थः ।  
 एवं ज्ञान-प्रशंसया श्रोतारम् अभिमुखी-कृत्य  
 क्षेत्र-क्षेत्रज्ञ-संयोगो निखिल-कारणम् इति प्रकाशयति—
-</details>
 </details>

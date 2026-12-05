@@ -7,42 +7,51 @@ title = "29 यथा प्रदीप्तम्"
 ॥11.29॥ --,**यथा प्रदीप्तं ज्वलनम्** अग्निं **पतङ्गाः**  
 पक्षिणः **विशन्ति नाशाय** विनाशाय **समृद्ध-वेगाः** समृद्धः उद्भूतः वेगः गतिः  
 येषां ते समृद्ध-वेगाः; **तथैव नाशाय विशन्ति लोकाः**  
-प्राणिनः **तवापि वक्त्राणि समृद्ध-वेगाः**॥  
-त्वं पुनः --,
-</details>
+प्राणिनः **तवापि वक्त्राणि समृद्ध-वेगाः**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.29॥ --,**यथा प्रदीप्तं ज्वलनम्** अग्निं **पतङ्गाः** पक्षिणः **विशन्ति नाशाय** विनाशाय **समृद्धवेगाः** समृद्धः उद्भूतः वेगः गतिः येषां ते समृद्धवेगाः; **तथैव नाशाय विशन्ति लोकाः** प्राणिनः **तवापि वक्त्राणि समृद्धवेगाः**॥ त्वं पुनः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.29 Yatha, as; patangah, moths, flying insects; visanti, enter;
-samrddha-vegah, with increased haste; into a pradiptam, glowing;
-jvalanam, fire; nasaya, for destruction; tatha eva, in that very way; do
-the lokah, creatures; visanti, enter into; tava, Your; vaktrani, mouths;
-api, too; samrddha-vegah, with increased hurry; nasaya, for destruction.
-You, again-
+11.29 Yatha, as; patangah, moths, flying insects; visanti, enter; samrddha-vegah, with increased haste; into a pradiptam, glowing; jvalanam, fire; nasaya, for destruction; tatha eva, in that very way; do the lokah, creatures; visanti, enter into; tava, Your; vaktrani, mouths; api, too; samrddha-vegah, with increased hurry; nasaya, for destruction.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.29॥ वे किसलिये और किस प्रकार प्रवेश कर रहे हैं; सो कहते हैं --,
-जैसे पतंग -- पक्षीगण अपने नाशके लिये दौड़दौड़कर अत्यन्त वेगसे प्रदीप्त
-अग्निमें प्रवेश करते हैं; वैसे ही ( ये सब ) प्राणी भी नष्ट होनेके लिये
-दौड़दौड़कर अत्यन्त वेगके साथ आपके मुखोंमें प्रवेश कर रहे हैं। जिनका वेग
--- गति बढ़ी हुई हो; वे समृद्धवेग कहलाते हैं।  
-  
-,
+॥11.29॥ वे किसलिये और किस प्रकार प्रवेश कर रहे हैं; सो कहते हैं --, जैसे पतंग -- पक्षीगण अपने नाशके लिये दौड़दौड़कर अत्यन्त वेगसे प्रदीप्त अग्निमें प्रवेश करते हैं; वैसे ही ( ये सब ) प्राणी भी नष्ट होनेके लिये दौड़दौड़कर अत्यन्त वेगके साथ आपके मुखोंमें प्रवेश कर रहे हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.29॥ प्रवेशप्रयोजनं तत्प्रकारविशेषं चोदाहरणान्तरेण स्फोरयति -- **ते
-किमर्थमित्यादिना।**
+॥11.29॥ प्रवेशप्रयोजनं तत्प्रकारविशेषं चोदाहरणान्तरेण स्फोरयति -- **ते किमर्थमित्यादिना।**
+
+</details>
+
+</details>
+
+  
+त्वं पुनः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+You, again-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिनका वेग -- गति बढ़ी हुई हो; वे समृद्धवेग कहलाते हैं।  
+  
+,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -103,5 +112,4 @@ As moths hurriedly rush into a blazing fire for destruction, just so do these cr
 तथैव बुद्धि-पूर्वकं स्वनाशाय लोकाः प्राणिनः समृद्ध-वेगाः सन्तः तवापि वक्त्राणि विशन्ति ।  
 अपि शब्द-स्वारस्यात् कार्य-भूतानि स्व-कारणावशेषाणि भवन्तीति द्योत्यते ।  
 ततः किमित्यत आह—
-</details>
 </details>

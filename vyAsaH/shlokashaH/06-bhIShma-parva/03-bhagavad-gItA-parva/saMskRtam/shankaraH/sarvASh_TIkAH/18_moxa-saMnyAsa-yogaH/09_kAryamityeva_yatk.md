@@ -4,132 +4,202 @@ title = "09 कार्यमित्येव यत्कर्म"
 
 <details><summary>शङ्करः</summary>
 
-॥18.9॥ --,**कार्यं** कर्तव्यम् **इत्य् एव यत् कर्म नियतं** नित्यं **क्रियते** निर्वर्त्यते हे **अर्जुन; सङ्गं त्यक्त्वा फलं च एव।** एतत् नित्यानां कर्मणां फलवत्त्वे  
-भगवद्-वचनं प्रमाणम् अवोचाम।  
-अथवा; यद्यपि फलं न श्रूयते नित्यस्य कर्मणः;  
-तथापि नित्यं कर्म कृतम् आत्म-संस्कारं प्रत्यवाय-परिहारं वा फलं करोति आत्मनः इति कल्पयत्य् एव अज्ञः।  
-तत्र तामपि कल्पनां निवारयति फलं त्यक्त्वा इत्य् अनेन।  
-अतः साधु उक्तम् सङ्गं त्यक्त्वा फलं च इति।  
-**सः त्यागः** नित्यकर्मसु सङ्ग-फल-परित्यागः **सात्त्विकः** सत्त्व-निर्वृत्तः **मतः** अभिप्रेतः॥  
-  
-ननु कर्म-परित्यागः त्रि-विधः संन्यासः इति च प्रकृतः।  
-तत्र तामसो राजसश् च उक्तः त्यागः।  
-कथम् इह सङ्ग-फल-त्यागः तृतीयत्वेन उच्यते यथा त्रयो ब्राह्मणाः आगताः; तत्र षडङ्ग-विदौ द्वौ; क्षत्रियः तृतीयः इति तद्वत्।  
-नैष दोषः त्याग-सामान्येन स्तुत्य्-अर्थत्वात्।  
-अस्ति हि कर्म-संन्यासस्य फलाभिसंधि-त्यागस्य च त्यागत्व-सामान्यम्।  
-तत्र राजस-तामसत्वेन कर्म-त्याग-निन्दया  
-कर्म-फलाभिसंधि-त्यागः सात्त्विकत्वेन स्तूयते स त्यागः सात्त्विको मतः (गीता 18।9) इति॥  
-यस् तु अधिकृतः सङ्गं त्यक्त्वा फलाभिसंधिं च नित्यं कर्म करोति; तस्य फलरागादिना  
-अकलुषीक्रियमाणम् अन्तःकरणं नित्यैश् च कर्मभिः संस्क्रियमाणं विशुध्यति।  
-तत् विशुद्धं प्रसन्नम् आत्मा-लोचन-क्षमं भवति।  
-तस्यैव नित्य-कर्मानुष्ठानेन विशुद्धान्तःकरणस्य आत्म-ज्ञानाभिमुखस्य क्रमेण यथा तन्-निष्ठा स्यात्; तत् वक्तव्यम् इति आह --,
-</details>
+॥18.9॥ --,**कार्यं** कर्तव्यम् **इत्य् एव यत् कर्म नियतं** नित्यं **क्रियते** निर्वर्त्यते हे **अर्जुन; सङ्गं त्यक्त्वा फलं च एव।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.9॥ --,**कार्यं** कर्तव्यम् **इत्येव यत् कर्म नियतं** नित्यं **क्रियते** निर्वर्त्यते हे **अर्जुन; सङ्गं त्यक्त्वा फलं च एव।** एतत् नित्यानां कर्मणां फलवत्त्वे भगवद्वचनं प्रमाणम् अवोचाम। अथवा; यद्यपि फलं न श्रूयते नित्यस्य कर्मणः; तथापि नित्यं कर्म कृतम् आत्मसंस्कारं प्रत्यवायपरिहारं वा फलं करोति आत्मनः इति कल्पयत्येव अज्ञः। तत्र तामपि कल्पनां निवारयति फलं त्यक्त्वा इत्यनेन। अतः साधु उक्तम् सङ्गं त्यक्त्वा फलं च इति। **सः त्यागः** नित्यकर्मसु सङ्गफलपरित्यागः **सात्त्विकः** सत्त्वनिर्वृत्तः **मतः** अभिप्रेतः॥  
-  
-ननु कर्मपरित्यागः त्रिविधः संन्यासः इति च प्रकृतः। तत्र तामसो राजसश्च उक्तः त्यागः। कथम् इह सङ्गफलत्यागः तृतीयत्वेन उच्यते यथा त्रयो ब्राह्मणाः आगताः; तत्र षडङ्गविदौ द्वौ; क्षत्रियः तृतीयः इति तद्वत्। नैष दोषः त्यागसामान्येन स्तुत्यर्थत्वात्। अस्ति हि कर्मसंन्यासस्य फलाभिसंधित्यागस्य च त्यागत्वसामान्यम्। तत्र राजसतामसत्वेन कर्मत्यागनिन्दया कर्मफलाभिसंधित्यागः सात्त्विकत्वेन स्तूयते स त्यागः सात्त्विको मतः (गीता 18।9) इति॥ यस्तु अधिकृतः सङ्गं त्यक्त्वा फलाभिसंधिं च नित्यं कर्म करोति; तस्य फलरागादिना अकलुषीक्रियमाणम् अन्तःकरणं नित्यैश्च कर्मभिः संस्क्रियमाणं विशुध्यति। तत् विशुद्धं प्रसन्नम् आत्मालोचनक्षमं भवति। तस्यैव नित्यकर्मानुष्ठानेन विशुद्धान्तःकरणस्य आत्मज्ञानाभिमुखस्य क्रमेण यथा तन्निष्ठा स्यात्; तत् वक्तव्यमिति आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.9 Yat, whatever; niyatam karma, daily obligatory duty; kriyate, is
-performed, accomplished; iti eva, just because; it is karyam, a bounden
-duty; O Arjuna, tyaktva, by giving up; sangam, attachment; and phalam,
-the result; ca eva, as well; sah, that; tyagah, renunciation, giving up
-of attachment and (hankering for) the resutls of daily obligatory
-duties; matah, is considered; to be sattvikah, based on sattva, arising
-from sattva. We said that the Lord's utterance is proof of the
-fruitfulness of daily obligatory duties. Or, even if the niyakarmas be
-understood (from the Lord's worlds) to be fruitless, still the ignorant
-man does certainly imagine that the nityakarmas (daily obligatory
-duites) when performed produce for oneself a result either in the form
-of purification of the mind or avoidance of evil. As to this, the Lord
-aborts even that imagination by saying, 'by giving up the result'. Hence
-it has been well said, 'by giving up attachment and the result'.
-Objection: Well, is not the threefold relinishment of actions, also
-called sannyasa, under discussion; As regards this, the renunciation
-based on tamas and rajas have been stated. Why is the relinishment of
-attachment and (desire for their) results spoken of here as the third;
-This is like somody saying, 'Three Brahmanas have come. Of them two are
-versed in the six auxiliaries \[The six auxiliaries are: Siksa
-(Phonetics), Kalpa (Code of Rituals and Sacrifices), Vyakarana
-(Grammar), Nirukta (Etymology), Chandas (Meter, Prosody), and Jyotisa
-(Astronomy).-Tr.\] of the Vedas; the third is a Ksatirya!' Reply: This
-is not wrong, for this is meant as a eulogy on the basis of the common
-factor of renunciation. Between renunciation of actions and
-renunciation. of hankering for results, there is, indeed, the similarity
-of the fact of renunciation. While on this subject, by condemning
-'renunciation of actions' on account of its being based on rajas and
-tamas, the 'renunciation of desire for results of actions' is being
-praised on account of its being based on sattva, by saying, 'that
-renunciation is considered to be based on sattva.' The internal organ of
-a person who is alified for rites and duties, who performs the
-nityakarmas by giving up attachment and hankering for results, becomes
-pure on account of its being untainted by attachment to results etc. and
-refined by the nitya-karmas. When it is pure and tranil, it becomes
-capable of contemplating on the Self. Since, for that very person whose
-internal organ has become purified by performing the nityakarmas and who
-has become ready for the knowledge of the Self, the process by which he
-can become steadfast in it has to be stated, therefore the Lord says:
+18.9 Yat, whatever; niyatam karma, daily obligatory duty; kriyate, is performed, accomplished; iti eva, just because; it is karyam, a bounden duty; O Arjuna, tyaktva, by giving up; sangam, attachment; and phalam, the result; ca eva, as well; sah, that; tyagah, renunciation, giving up of attachment and (hankering for) the resutls of daily obligatory duties; matah, is considered; to be sattvikah, based on sattva, arising from sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥18.9॥ तो फिर सात्त्विक त्याग कौनसा है  
   
-हे अर्जुन करना चाहिये -- कर्तव्य है; ऐसा समझकर; जो नित्यकर्म आसक्ति और
-फल छोड़कर सम्पादन किये जाते हैं। नित्यकर्मोंका फल होता है; इस विषयमें
-पहले भगवान्के वचनोंका प्रमाण दे चुके हैं। अथवा यों समझो कि यद्यपि
-नित्यकर्मोंका फल नहीं सुना जाता है; तो भी अज्ञ मनुष्य ऐसी कल्पना कर ही
-लेता है कि किया हुआ नित्यकर्म अन्तःकरणकी शुद्धि या प्रत्यवायकी
-निवृत्तिरूप फल देता है; सुतरां फलं त्यक्त्वा इस कथनसे ऐसा कल्पनाका भी
-निषेध करते हैं। अतः सङ्गं त्यक्त्वा फलं च यह कहना बहुत ही उचित है। वह
-त्याग अर्थात् नित्यकर्मोंमें आसक्ति और फलका त्याग सात्त्विक --
-सत्त्वगुणसे किया हुआ त्याग माना गया,है। पू₀ -- तीन प्रकारका कर्मपरित्याग
-संन्यास है; यह प्रकरण है। उसमें तामस और राजस तो त्याग बतलाये गये; परंतु
-तीसरे ( सात्त्विक ) त्यागकी जगह ( कर्मोंका त्याग न कहकर ) आसक्ति और फलका
-त्याग कैसे कहते हैं जैसे कोई कहे कि तीन ब्राह्मण आये हैं; उनमें दो तो
-वेदके छहों अङ्गोंको जाननेवाले हैं और तीसरा क्षत्रिय है; उसीके समान यह
-कथन भी प्रकरणविरुद्ध है। उ₀ -- यह दोष नहीं है क्योंकि त्यागमात्रकी
-समानतासे कर्मफलत्यागकी स्तुतिके लिये ऐसा कहा है। कर्मसंन्यासकी और
-फलासक्तिके त्यागकी; त्यागमात्रमें तो समानता है ही। उनमें ( स्वरूपसे )
-कर्मोंके त्यागको राजस और तामस त्याग बतलाकर उसकी निन्दा करके; स त्यागः
-सात्त्विको मतः इस कथनसे कर्मफल और आसक्तिके त्यागको सात्त्विक त्याग
-बतलाकर उसकी स्तुति की जाती है। जो अधिकारी; आसक्ति और फलवासना छोड़कर
-नित्यकर्म करता है; उसका फलासक्ति आदि दोषोंसे दूषित न किया हुआ अन्तःकरण;
-नित्यकर्मोंके अनुष्ठानद्वारा संस्कृत होकर विशुद्ध हो जाता है।
+हे अर्जुन करना चाहिये -- कर्तव्य है; ऐसा समझकर; जो नित्यकर्म आसक्ति और फल छोड़कर सम्पादन किये जाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.9॥ कर्म-त्यागस्तामसो राजसश् चेति द्विविधो दर्शितः; संप्रति सात्त्विकं
-त्यागं प्रश्न-पूर्वकं वर्णयति -- **कः** **पुनर् इति।**
-कर्तव्यम् इत्येवेत्य् एव कारेण नित्यस्य भाव्यान्तरं निषिध्यते।  
-नित्यानां
-विध्य्-उद्देशे फला-श्रवणात्तेषां फलं त्यक्त्वेत्ययुक्तमित्याशङ्क्याह --
-**नित्यानाम् इति।** फलं त्यक्त्वेत्य् अस्य विधान्तरेण तात्पर्यम् आह --
-**अथवेति।** नहि विधिना कृतं कर्मानर्थकं विध्यानर्थ-क्यात्तेन
-श्रौत-फलाभावे ऽपि नित्यं कर्म
-विधितो ऽनुतिष्ठन्नात्मानमजानन्ननुपहतमनस्त्वोक्त्या
-तस्मिन् कर्मण्य्-आत्म-संस्कारं फलं कल्पयति  
-तद् अकरणे प्रत्यवाय-स्मृत्या तत्-करणं
-कर्तुर् आत्मनस्तन्निवृत्तिं करोतीति वा नित्ये कर्मण्य् उक्तां
-कल्पनामनुनिष्पादित-फल-कल्पनां च फलं त्यक्त्वेत्य् अस्य भगवान्निवारयतीत्यर्थः।
-नित्यकर्मसु फल-त्यागोक्तेः संभवे फलितम् आह -- **अत इति।** कर्म तत्-फल-त्यागस्य
-त्याग-संन्यास-शब्दाभ्यां प्रकृतस्य त्यागो हीति त्रैविध्यं प्रतिज्ञाय
-प्रतिज्ञानुरोधेन द्वे विधे व्युत्पाद्य तृतीयां विधां तद् विरोधेन
-व्युत्पादयतो भगवतो ऽकौशलमापतितम् इति शङ्कते -- **नन्व् इति।**
-प्रक्रम-प्रतिकूलम् उपसंहार-वचनमनुचितमित्यत्र दृष्टान्तम् आह -- **यथेति।**
-पूर्वोत्तर-विरोधेन प्राप्तमकौशलं प्रत्यादिशति -- **नैष दोष इति।**
-कर्म-त्याग-फल-त्यागयोस् त्यागत्वेन  
-सादृश्यात् कर्म-त्याग-निन्दया
-तत्-फल-त्याग-स्तुत्य्-अर्थम् इदं वचनमित्य् उपगमान्न विरोधो ऽस्तीत्युक्तम् एव
-व्यक्तीकुर्वन्नादौ त्याग-सामान्यं विशदयति -- **अस्तीति।** सति सामान्ये
-निर्देशस्य स्तुत्य्-अर्थत्वं समर्थयते -- **तत्रेति।**
+॥18.9॥
+
+</details>
+
+</details>
+
+एतत् नित्यानां कर्मणां फलवत्त्वे  
+भगवद्-वचनं प्रमाणम् अवोचाम।   
+अथवा; यद्यपि फलं न श्रूयते नित्यस्य कर्मणः;  
+तथापि नित्यं कर्म कृतम् आत्म-संस्कारं प्रत्यवाय-परिहारं वा फलं करोति आत्मनः इति कल्पयत्य् एव अज्ञः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+We said that the Lord's utterance is proof of the fruitfulness of daily obligatory duties.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+नित्यकर्मोंका फल होता है; इस विषयमें पहले भगवान्के वचनोंका प्रमाण दे चुके हैं। अथवा यों समझो कि यद्यपि नित्यकर्मोंका फल नहीं सुना जाता है; तो भी अज्ञ मनुष्य ऐसी कल्पना कर ही लेता है कि किया हुआ नित्यकर्म अन्तःकरणकी शुद्धि या प्रत्यवायकी निवृत्तिरूप फल देता है; सुतरां फलं त्यक्त्वा इस कथनसे ऐसा कल्पनाका भी निषेध करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्म-त्यागस्तामसो राजसश् चेति द्विविधो दर्शितः; संप्रति सात्त्विकं त्यागं प्रश्न-पूर्वकं वर्णयति -- **कः** **पुनर् इति।** कर्तव्यम् इत्येवेत्य् एव कारेण नित्यस्य भाव्यान्तरं निषिध्यते। नित्यानां विध्य्-उद्देशे फला-श्रवणात्तेषां फलं त्यक्त्वेत्ययुक्तमित्याशङ्क्याह -- **नित्यानाम् इति।** फलं त्यक्त्वेत्य् अस्य विधान्तरेण तात्पर्यम् आह -- **अथवेति।** नहि विधिना कृतं कर्मानर्थकं विध्यानर्थ-क्यात्तेन श्रौत-फलाभावे ऽपि नित्यं कर्म विधितो ऽनुतिष्ठन्नात्मानमजानन्ननुपहतमनस्त्वोक्त्या तस्मिन् कर्मण्य्-आत्म-संस्कारं फलं कल्पयति  
+तद् अकरणे प्रत्यवाय-स्मृत्या तत्-करणं कर्तुर् आत्मनस्तन्निवृत्तिं करोतीति वा नित्ये कर्मण्य् उक्तां कल्पनामनुनिष्पादित-फल-कल्पनां च फलं त्यक्त्वेत्य् अस्य भगवान्निवारयतीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+तत्र तामपि कल्पनां निवारयति फलं त्यक्त्वा इत्य् अनेन।   
+अतः साधु उक्तम् सङ्गं त्यक्त्वा फलं च इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or, even if the niyakarmas be understood (from the Lord's worlds) to be fruitless, still the ignorant man does certainly imagine that the nityakarmas (daily obligatory duites) when performed produce for oneself a result either in the form of purification of the mind or avoidance of evil. As to this, the Lord aborts even that imagination by saying, 'by giving up the result'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः सङ्गं त्यक्त्वा फलं च यह कहना बहुत ही उचित है।
+
+</details>
+
+</details>
+
+  
+**सः त्यागः** नित्यकर्मसु सङ्ग-फल-परित्यागः **सात्त्विकः** सत्त्व-निर्वृत्तः **मतः** अभिप्रेतः॥   
+  
+ननु कर्म-परित्यागः त्रि-विधः संन्यासः इति च प्रकृतः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence it has been well said, 'by giving up attachment and the result'.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नित्यकर्मसु फल-त्यागोक्तेः संभवे फलितम् आह -- **अत इति।**
+
+</details>
+
+</details>
+
+  
+तत्र तामसो राजसश् च उक्तः त्यागः।   
+कथम् इह सङ्ग-फल-त्यागः तृतीयत्वेन उच्यते यथा त्रयो ब्राह्मणाः आगताः; तत्र षडङ्ग-विदौ द्वौ; क्षत्रियः तृतीयः इति तद्वत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, is not the threefold relinishment of actions, also called sannyasa, under discussion; As regards this, the renunciation based on tamas and rajas have been stated.
+
+</details>
+
+</details>
+
+  
+नैष दोषः त्याग-सामान्येन स्तुत्य्-अर्थत्वात्।   
+अस्ति हि कर्म-संन्यासस्य फलाभिसंधि-त्यागस्य च त्यागत्व-सामान्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Why is the relinishment of attachment and (desire for their) results spoken of here as the third; This is like somody saying, 'Three Brahmanas have come. Of them two are versed in the six auxiliaries \[The six auxiliaries are: Siksa (Phonetics), Kalpa (Code of Rituals and Sacrifices), Vyakarana (Grammar), Nirukta (Etymology), Chandas (Meter, Prosody), and Jyotisa (Astronomy).-Tr.\] of the Vedas; the third is a Ksatirya!' Reply: This is not wrong, for this is meant as a eulogy on the basis of the common factor of renunciation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह त्याग अर्थात् नित्यकर्मोंमें आसक्ति और फलका त्याग सात्त्विक -- सत्त्वगुणसे किया हुआ त्याग माना गया,है। पू₀ -- तीन प्रकारका कर्मपरित्याग संन्यास है; यह प्रकरण है।
+
+</details>
+
+</details>
+
+  
+तत्र राजस-तामसत्वेन कर्म-त्याग-निन्दया  
+कर्म-फलाभिसंधि-त्यागः सात्त्विकत्वेन स्तूयते स त्यागः सात्त्विको मतः (गीता 18।9) इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Between renunciation of actions and renunciation. of hankering for results, there is, indeed, the similarity of the fact of renunciation. While on this subject, by condemning 'renunciation of actions' on account of its being based on rajas and tamas, the 'renunciation of desire for results of actions' is being praised on account of its being based on sattva, by saying, 'that renunciation is considered to be based on sattva.' The internal organ of a person who is alified for rites and duties, who performs the nityakarmas by giving up attachment and hankering for results, becomes pure on account of its being untainted by attachment to results etc. and refined by the nitya-karmas.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उसमें तामस और राजस तो त्याग बतलाये गये; परंतु तीसरे ( सात्त्विक ) त्यागकी जगह ( कर्मोंका त्याग न कहकर ) आसक्ति और फलका त्याग कैसे कहते हैं जैसे कोई कहे कि तीन ब्राह्मण आये हैं; उनमें दो तो वेदके छहों अङ्गोंको जाननेवाले हैं और तीसरा क्षत्रिय है; उसीके समान यह कथन भी प्रकरणविरुद्ध है। उ₀ -- यह दोष नहीं है क्योंकि त्यागमात्रकी समानतासे कर्मफलत्यागकी स्तुतिके लिये ऐसा कहा है। कर्मसंन्यासकी और फलासक्तिके त्यागकी; त्यागमात्रमें तो समानता है ही। उनमें ( स्वरूपसे ) कर्मोंके त्यागको राजस और तामस त्याग बतलाकर उसकी निन्दा करके; स त्यागः सात्त्विको मतः इस कथनसे कर्मफल और आसक्तिके त्यागको सात्त्विक त्याग बतलाकर उसकी स्तुति की जाती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्म तत्-फल-त्यागस्य त्याग-संन्यास-शब्दाभ्यां प्रकृतस्य त्यागो हीति त्रैविध्यं प्रतिज्ञाय प्रतिज्ञानुरोधेन द्वे विधे व्युत्पाद्य तृतीयां विधां तद् विरोधेन व्युत्पादयतो भगवतो ऽकौशलमापतितम् इति शङ्कते -- **नन्व् इति।** प्रक्रम-प्रतिकूलम् उपसंहार-वचनमनुचितमित्यत्र दृष्टान्तम् आह -- **यथेति।** पूर्वोत्तर-विरोधेन प्राप्तमकौशलं प्रत्यादिशति -- **नैष दोष इति।** कर्म-त्याग-फल-त्यागयोस् त्यागत्वेन  
+सादृश्यात् कर्म-त्याग-निन्दया तत्-फल-त्याग-स्तुत्य्-अर्थम् इदं वचनमित्य् उपगमान्न विरोधो ऽस्तीत्युक्तम् एव व्यक्तीकुर्वन्नादौ त्याग-सामान्यं विशदयति -- **अस्तीति।**
+
+</details>
+
+</details>
+
+  
+यस् तु अधिकृतः सङ्गं त्यक्त्वा फलाभिसंधिं च नित्यं कर्म करोति; तस्य फलरागादिना  
+अकलुषीक्रियमाणम् अन्तःकरणं नित्यैश् च कर्मभिः संस्क्रियमाणं विशुध्यति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When it is pure and tranil, it becomes capable of contemplating on the Self.
+
+</details>
+
+</details>
+
+  
+तत् विशुद्धं प्रसन्नम् आत्मा-लोचन-क्षमं भवति।   
+तस्यैव नित्य-कर्मानुष्ठानेन विशुद्धान्तःकरणस्य आत्म-ज्ञानाभिमुखस्य क्रमेण यथा तन्-निष्ठा स्यात्; तत् वक्तव्यम् इति आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since, for that very person whose internal organ has become purified by performing the nityakarmas and who has become ready for the knowledge of the Self, the process by which he can become steadfast in it has to be stated, therefore the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो अधिकारी; आसक्ति और फलवासना छोड़कर नित्यकर्म करता है; उसका फलासक्ति आदि दोषोंसे दूषित न किया हुआ अन्तःकरण; नित्यकर्मोंके अनुष्ठानद्वारा संस्कृत होकर विशुद्ध हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सति सामान्ये निर्देशस्य स्तुत्य्-अर्थत्वं समर्थयते -- **तत्रेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -364,5 +434,4 @@ Whatever obligatory work is done, O Arjuna, merely because it ought to be done, 
 हे अर्जुन ! नियतम् अवश्य-कर्तव्यतया स्वाश्रमोचितं नित्यं कर्म,  
 तत्र सङ्गं तत्फलं च त्यक्त्वा कार्यम् इत्येव क्रियत इति यत्तत्कर्म सङ्ग-फल-त्यागः सात्त्विको मतः निश्चित इत्य् अर्थः ।  
 एवं सात्त्विक-त्यागिनो लक्षणमाह—
-</details>
 </details>

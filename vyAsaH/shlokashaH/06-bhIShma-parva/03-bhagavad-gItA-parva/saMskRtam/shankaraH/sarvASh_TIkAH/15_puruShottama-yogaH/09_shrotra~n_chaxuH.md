@@ -4,38 +4,48 @@ title = "09 श्रोत्रञ् चक्षुः"
 
 <details><summary>शङ्करः</summary>
 
-॥15.9॥ --,**श्रोत्रं चक्षुः स्पर्शनं च** त्वगिन्द्रियं **रसनं घ्राणमेव च मनश्च** षष्ठं प्रत्येकम् इन्द्रियेण सह; **अधिष्ठाय** देहस्थः **विषयान्** शब्दादीन् **उपसेवते**॥ एवं देहगतं देहात् --,
-</details>
+॥15.9॥ --,**श्रोत्रं चक्षुः स्पर्शनं च** त्वगिन्द्रियं **रसनं घ्राणमेव च मनश्च** षष्ठं प्रत्येकम् इन्द्रियेण सह; **अधिष्ठाय** देहस्थः **विषयान्** शब्दादीन् **उपसेवते**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.9॥ --,**श्रोत्रं चक्षुः स्पर्शनं च** त्वगिन्द्रियं **रसनं घ्राणमेव च मनश्च** षष्ठं प्रत्येकम् इन्द्रियेण सह; **अधिष्ठाय** देहस्थः **विषयान्** शब्दादीन् **उपसेवते**॥ एवं देहगतं देहात् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.9 Seated in the body, it upasevate, enjoys; visayan, the
-objects-sound etc.; adhisthaya, by presiding over; srotram, the ear;
-caksuh, eyes; sparsanam, skin, the organ of touch; rasanam, tongue; eva
-ca, as also; the ghranam, nose; and manah, the mind, the
-sixth-(presiding over) each one of them along with its (corresponding)
-organ.
+15.9 Seated in the body, it upasevate, enjoys; visayan, the objects-sound etc.; adhisthaya, by presiding over; srotram, the ear; caksuh, eyes; sparsanam, skin, the organ of touch; rasanam, tongue; eva ca, as also; the ghranam, nose; and manah, the mind, the sixth-(presiding over) each one of them along with its (corresponding) organ.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.9॥ वे ( मनसहित छः इन्द्रियाँ ) कौनसी हैं, यह शरीरमें स्थित (
-जीवात्मा ) श्रोत्र; चक्षु; त्वचा; रसना और नासिका इनमेंसे प्रत्येक
-इन्द्रियको और उसके छठे मनको; आश्रय बनाकर; शब्दादि विषयोंका सेवन किया
-करता है।
+॥15.9॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.9॥ मनःषष्ठानीन्द्रियाण्येव प्रश्नद्वारा विशेषतो दर्शयति --
-**कानीति।**
+॥15.9॥
+
+</details>
+
+</details>
+
+एवं देहगतं देहात् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे ( मनसहित छः इन्द्रियाँ ) कौनसी हैं, यह शरीरमें स्थित ( जीवात्मा ) श्रोत्र; चक्षु; त्वचा; रसना और नासिका इनमेंसे प्रत्येक इन्द्रियको और उसके छठे मनको; आश्रय बनाकर; शब्दादि विषयोंका सेवन किया करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मनःषष्ठानीन्द्रियाण्येव प्रश्नद्वारा विशेषतो दर्शयति -- **कानीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -127,5 +137,4 @@ The ear, the eye and the touch, the taste and the smell, using these and the man
 ऽशरीरं यद् अवाप्नोतिऽ इत्य्-आदिना शरीरेन्द्रियादिभ्यो  
 जीवस्य वैलक्षण्यम् उक्तम् ।  
 एवं शरीरेन्द्रिय-संघात-भावाभाव-वेत्तारं कूट-स्थमात्मानं सर्वे किम् इति न पश्यन्तीत्यपेक्षायामाह-
-</details>
 </details>

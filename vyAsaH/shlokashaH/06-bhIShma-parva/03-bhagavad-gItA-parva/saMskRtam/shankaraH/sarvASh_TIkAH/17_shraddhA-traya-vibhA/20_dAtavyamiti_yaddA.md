@@ -5,42 +5,29 @@ title = "20 दातव्यमिति यद्दानम्"
 <details><summary>शङ्करः</summary>
 
 ॥17.20॥ --,**दातव्यम् इति** एवं मनः कृत्वा **यत् दानं दीयते अनुपकारिणे** प्रत्य्-उपकारासमर्थाय; समर्थायापि निरपेक्षं दीयते; **देशे** पुण्ये कुरुक्षेत्रादौ; **काले** संक्रान्त्य्-आदौ; **पात्रे च** षडङ्गविद् वेद-पारग इत्यादौ; **तत् दानं सात्त्विकं स्मृतम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.20॥ --,**दातव्यमिति** एवं मनः कृत्वा **यत् दानं दीयते अनुपकारिणे** प्रत्युपकारासमर्थाय; समर्थायापि निरपेक्षं दीयते; **देशे** पुण्ये कुरुक्षेत्रादौ; **काले** संक्रान्त्यादौ; **पात्रे च** षडङ्गविद्वेदपारग इत्यादौ; **तत् दानं सात्त्विकं स्मृतम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.20 Tat, that; danam, gift; is smrtam, referred to; as sattvikam, born
-of sattva; yat, which gift; is diyate, given; with the idea in mind
-datavyam iti, that it ought to be given without consideration;
-anupakarine, to one who will not serve in return, and even to oen who
-can; and dese, at the (proper) place-in holy places like Kuruksetra etc.
-; kale, at the (proper) time-during Sankranti \[During the passage of
-the sun or any planetary body from one zodiacal sign into
-another.-V.S.A.\] etc.; and patre, to a (proper) person-to one who is
-versed in the Vedas together with their six branches, and such others.
+17.20 Tat, that; danam, gift; is smrtam, referred to; as sattvikam, born of sattva; yat, which gift; is diyate, given; with the idea in mind datavyam iti, that it ought to be given without consideration; anupakarine, to one who will not serve in return, and even to oen who can; and dese, at the (proper) place-in holy places like Kuruksetra etc. ; kale, at the (proper) time-during Sankranti \[During the passage of the sun or any planetary body from one zodiacal sign into another.-V.S.A.\] etc.; and patre, to a (proper) person-to one who is versed in the Vedas together with their six branches, and such others.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.20॥ अब दानके भेद कहे जाते हैं --, जो दान देना ही उचित है मनमें ऐसा
-विचार करके अनुपकारीको; जो कि प्रत्युपकार करनेमें समर्थ न हो; यदि समर्थ
-हो तो भी जिससे प्रत्युपकार चाहा न गया हो; ऐसे अधिकारीको दिया जाता है तथा
-जो कुरुक्षेत्र आदि पुण्यभूमिमें; संक्रान्ति आदि पुण्यकालमें और छहों
-अङ्गोंके सहित वेदको जाननेवाले ब्राह्मण आदि श्रेष्ठ पात्रको दिया जाता है
-वह दान सात्त्विक कहा गया है।
+॥17.20॥ अब दानके भेद कहे जाते हैं --, जो दान देना ही उचित है मनमें ऐसा विचार करके अनुपकारीको; जो कि प्रत्युपकार करनेमें समर्थ न हो; यदि समर्थ हो तो भी जिससे प्रत्युपकार चाहा न गया हो; ऐसे अधिकारीको दिया जाता है तथा जो कुरुक्षेत्र आदि पुण्यभूमिमें; संक्रान्ति आदि पुण्यकालमें और छहों अङ्गोंके सहित वेदको जाननेवाले ब्राह्मण आदि श्रेष्ठ पात्रको दिया जाता है वह दान सात्त्विक कहा गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.20॥ क्रम् अप्राप्तं दानस्य गुण-निमित्त-भेदम् आह -- **इदानीम् इति।**
-दातव्यम् इत्य् एवं मनः कृत्वा दानम् एव मया भाव्यं न फलमित्य् अभिसंधायेत्यर्थः।
+॥17.20॥ क्रम् अप्राप्तं दानस्य गुण-निमित्त-भेदम् आह -- **इदानीम् इति।** दातव्यम् इत्य् एवं मनः कृत्वा दानम् एव मया भाव्यं न फलमित्य् अभिसंधायेत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -140,5 +127,4 @@ That gift which is given—knowing it to be a duty to give—to one who does no 
 अनुपकारिणे प्रत्य्-उपकारासमर्थाय निरपेक्षं यथा भवति  
 तथा दातव्यम् इति यद् दानं दीयते कुरु-क्षेत्रादि-पुण्य-देशे संक्रान्ति-ग्रहणादि-पुण्य-काले च सषडङ्ग-वेद–पारगब्रह्म-विदादौ पात्रे च तद् दानं सात्त्विकं स्मृतम् ।  
 राजसं दानमाह—
-</details>
 </details>

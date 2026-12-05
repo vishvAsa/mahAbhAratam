@@ -7,35 +7,29 @@ title = "76 राजन्संस्मृत्य संस्मृत्�
 ॥18.76॥ --,हे **राजन्** धृतराष्ट्र; **संस्मृत्य संस्मृत्य  
 प्रतिक्षणं संवादम् इमम् अद्भुतं केश-वार्जुनयोः पुण्यम्** इमं श्रवणेनापि  
 पाप-हरं श्रुत्वा **हृष्यामि च मुहुर्मुहुः** प्रतिक्षणम्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.76॥ --,हे **राजन्** धृतराष्ट्र; **संस्मृत्य संस्मृत्य प्रतिक्षणं संवादम् इमम् अद्भुतं केशवार्जुनयोः पुण्यम्** इमं श्रवणेनापि पापहरं श्रुत्वा **हृष्यामि च मुहुर्मुहुः** प्रतिक्षणम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.76 And, rajan, O king, Dhrtarastra; after having heard, samsmrtya
-samsmrtya, while repeatedly remembering; imam, this; adbhuttam, unie;
-samvadam, dialogue; kesava-arjunayoh, between Kesava and Arjuna; which
-is punyam, sacred, removes sin even when heard; hrsyami, I rejoice;
-muhuh, muhuh, every moment.
+18.76 And, rajan, O king, Dhrtarastra; after having heard, samsmrtya samsmrtya, while repeatedly remembering; imam, this; adbhuttam, unie; samvadam, dialogue; kesava-arjunayoh, between Kesava and Arjuna; which is punyam, sacred, removes sin even when heard; hrsyami, I rejoice; muhuh, muhuh, every moment.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.76॥ हे राजन् धृतराष्ट्र केशव और अर्जुनके इस ( परम ) पवित्र --
-सुननेमात्रसे पापोंका नाश करनेवाले; अद्भुत संवादको सुनकर और बारम्बार
-स्मरण करके; मैं प्रतिक्षण बारम्बार हर्षित हो रहा हूँ।
+॥18.76॥ हे राजन् धृतराष्ट्र केशव और अर्जुनके इस ( परम ) पवित्र -- सुननेमात्रसे पापोंका नाश करनेवाले; अद्भुत संवादको सुनकर और बारम्बार स्मरण करके; मैं प्रतिक्षण बारम्बार हर्षित हो रहा हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.76॥ यथोक्तं संवादं भगवतः श्रुत्वा किमुपेक्षसे नेत्याह --
-**राजन्निति।** पुण्यत्वं साधयति -- **श्रवणादपीति।**
+॥18.76॥ यथोक्तं संवादं भगवतः श्रुत्वा किमुपेक्षसे नेत्याह -- **राजन्निति।** पुण्यत्वं साधयति -- **श्रवणादपीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -104,5 +98,4 @@ O king, remembering every moment this wonderful and holy dialogue between Kesava
 हे राजन् धृतराष्ट्र ! सकृच् छ्रवण-मात्रतः सर्व-पाप-हरत्वात् पुण्यं केश-वार्जुनयोः अद्भुतममं संवादं संस्मृत्य  
 संस्मृत्य मुहुर्-मुहुः हृष्यामि ॥  
 भगवद्-रूपस्मर णतो ऽपि हृष्यामीत्याह-
-</details>
 </details>

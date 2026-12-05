@@ -7,40 +7,29 @@ title = "19 तानहन् द्विषतः"
 ॥16.19॥ --,**तान् अहं** सन्मार्ग-प्रतिपक्ष-भूतान् साधुद्वेषिणः **द्विषतश्**च मां **क्रूरान् संसारेषु** एव अनेक-नरक-संसरण-मार्गेषु **नराधमान्** अधर्म-दोषवत्त्वात् **क्षिपामि** प्रक्षिपामि **अजस्रं** संततम् **अशुभान्** अशुभ-कर्मकारिणः **  
 आसुरीष्वेव** क्रूर-कर्म-प्रायासु व्याघ्र-सिंहादि**  
 योनिषु** क्षिपामि इत्य्-अनेन संबन्धः॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.19॥ --,**तान् अहं** सन्मार्गप्रतिपक्षभूतान् साधुद्वेषिणः **द्विषतश्**च मां **क्रूरान् संसारेषु** एव अनेकनरकसंसरणमार्गेषु **नराधमान्** अधर्मदोषवत्त्वात् **क्षिपामि** प्रक्षिपामि **अजस्रं** संततम् **अशुभान्** अशुभकर्मकारिणः **आसुरीष्वेव** क्रूरकर्मप्रायासु व्याघ्रसिंहादि**योनिषु** क्षिपामि इत्यनेन संबन्धः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.19 Because of their defect of unrighteousness, aham, I; ksipami,
-cast, hurl; ajasram, for ever; all tan, those; who are dvisatah, hateful
-of Me; kruran, cruel; and asubhan, who are evil doers; samsaresu, in the
-worlds-who are on the paths leading to hell; who are the nara-adhaman,
-vilest of human beings, who are opposed to the right path, who are
-hostile to the pious people; eva, verily; asurisu, into the demoniacal;
-yonisu, classes-tigers, loins, etc., which are full of evil deeds. The
-verb cast is to be connected with 'into the classes'.
+16.19 Because of their defect of unrighteousness, aham, I; ksipami, cast, hurl; ajasram, for ever; all tan, those; who are dvisatah, hateful of Me; kruran, cruel; and asubhan, who are evil doers; samsaresu, in the worlds-who are on the paths leading to hell; who are the nara-adhaman, vilest of human beings, who are opposed to the right path, who are hostile to the pious people; eva, verily; asurisu, into the demoniacal; yonisu, classes-tigers, loins, etc., which are full of evil deeds. The verb cast is to be connected with 'into the classes'.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.19॥ सन्मार्गके प्रतिपक्षी और मेरे तथा साधुपुरुषोंके साथ द्वेष
-करनेवाले उन सब अशुभकर्मकारी क्रूर नराधमोंको; मैं बारंबार संसारमें --
-नरकप्राप्तिके मार्गमें जो प्रायः क्रूर कर्म करनेवाली व्याघ्रसिंह आदि
-आसुरी योनियाँ हैं उनमें ही सदा गिराता हूँ क्योंकि वे पापादि दोषोंसे
-युक्त हैं। क्षिपामि इस क्रियापदका; योनिषु के साथ सम्बन्ध है।
+॥16.19॥ सन्मार्गके प्रतिपक्षी और मेरे तथा साधुपुरुषोंके साथ द्वेष करनेवाले उन सब अशुभकर्मकारी क्रूर नराधमोंको; मैं बारंबार संसारमें -- नरकप्राप्तिके मार्गमें जो प्रायः क्रूर कर्म करनेवाली व्याघ्रसिंह आदि आसुरी योनियाँ हैं उनमें ही सदा गिराता हूँ क्योंकि वे पापादि दोषोंसे युक्त हैं। क्षिपामि इस क्रियापदका; योनिषु के साथ सम्बन्ध है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.19॥ तेषामुक्तविशेषणवतामासुराणां किं स्यादिति तदाह -- **तानिति।**
-भगवतो नैर्घृण्यप्रसङ्गं प्रत्यादिशति -- **अधर्मेति।**
+॥16.19॥ तेषामुक्तविशेषणवतामासुराणां किं स्यादिति तदाह -- **तानिति।** भगवतो नैर्घृण्यप्रसङ्गं प्रत्यादिशति -- **अधर्मेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -153,5 +142,4 @@ These cruel haters, worst of men, I hurl these evil-doers for ever in the worlds
 आसुर-वैदिका ये तान् सन्मार्ग-प्रतिपक्षान् स्वात्म-पर-देहेषु मामीश्वरं द्विषतो नराधमान् अत एव क्रूरानशुभाचारानासुरीषु व्याघ्रसर्पादियो निष्वेवाजस्रं क्षिपामि ।  
 परमेश्वरो ऽहं तेषां तादृशं फलं ददामीत्यर्थः ।  
 आसुर-वैदिकानाम् अपि बहूनां जन्मनामन्ते श्रेयो भविष्यतीति तत्राह—
-</details>
 </details>

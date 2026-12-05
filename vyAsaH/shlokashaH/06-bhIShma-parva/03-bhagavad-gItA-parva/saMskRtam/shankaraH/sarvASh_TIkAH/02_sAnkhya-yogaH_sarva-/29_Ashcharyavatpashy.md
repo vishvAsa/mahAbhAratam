@@ -4,88 +4,114 @@ title = "29 आश्चर्यवत्पश्यति"
 
 <details><summary>शङ्करः</summary>
 
-॥2.29॥  
+॥2.29॥   
   
 आश्चर्यवत् आश्चर्यम् अदृष्ट-पूर्वम् अद्भुतम् अकस्माद्दृश्यमानं  
-तेन तुल्यं आश्चर्यवत् आश्चर्यम् इव एनम् आत्मानं पश्यति कश्चित्।  
-आश्चर्यवत् एनं वदति तथैव च अन्यः।  
-आश्चर्य-वच् च एनम् अन्यः श्रृणोति।  
-श्रुत्वा दृष्ट्वा उक्त्वापि एनम् आत्मानं वेद न चैव कश्चित्।  
-अथवा योऽयमात्मानं पश्यति स आश्चर्य-तुल्यः यो वदति यश् च श्रृणोति सः अनेक-सहस्रेषु कश्चिद् एव भवति।  
-अतो दुर्बोध आत्मा इत्य् अभिप्रायः॥  
-अथेदानीं प्रकरणार्थमुपसंहरन्ब्रूते
-</details>
+तेन तुल्यं आश्चर्यवत् आश्चर्यम् इव एनम् आत्मानं पश्यति कश्चित्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.29॥  
-  
-आश्चर्यवत् आश्चर्यम् अदृष्टपूर्वम् अद्भुतम् अकस्माद्दृश्यमानं तेन तुल्यं आश्चर्यवत् आश्चर्यमिव एनम् आत्मानं पश्यति कश्चित्। आश्चर्यवत् एनं वदति तथैव च अन्यः। आश्चर्यवच्च एनमन्यः श्रृणोति। श्रुत्वा दृष्ट्वा उक्त्वापि एनमात्मानं वेद न चैव कश्चित्। अथवा योऽयमात्मानं पश्यति स आश्चर्यतुल्यः यो वदति यश्च श्रृणोति सः अनेकसहस्रेषु कश्चिदेव भवति। अतो दुर्बोध आत्मा इत्यभिप्रायः॥  
-अथेदानीं प्रकरणार्थमुपसंहरन्ब्रूते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.29 'This Self under discussion is inscrutable. Why should I blame you
-alone regarding a thing that is a source of delusion to all!' How is
-this Self inscrutable; \[It may be argued that the Self is the object of
-egoism. The answer is: Although the individualized Self is the object of
-egoism, the absolute Self is not.\] This is being answered in, 'Someone
-visualizes It as a wonder,' etc. Kascit, someone; pasyati, visualizes;
-enam, It, the Self; ascaryavat, as a wonder, as though It were a wonder
-a wonder is something not seen before, something strange, something seen
-all on a sudden; what is comparable to that is ascarya-vat; ca, and;
-tatha, similarly; eva, indeed; kascit, someone; anyah, else; vadati,
-talks of It as a wonder. And someone else srnoti, hears of It as a
-wonder. And someone, indeed, na, does not; veda, realize It; api, even;
-srutva, after hearing, seeing and speaking about It. Or, (the meaning
-is) he who sees the Self is like a wonder. He who speaks of It and the
-who hears of It is indeed rare among many thousands. Therefore, the idea
-is that the Self is difficult to understand. Now, in the course of
-concluding the topic under discussion, \[viz the needlessness of sorrow
-and delusion,from the point of view of the nature of things.\] He says,
-'O descendant of Bharata, this embodied Self', etc.
+2.29 'This Self under discussion is inscrutable. Why should I blame you alone regarding a thing that is a source of delusion to all!' How is this Self inscrutable; \[It may be argued that the Self is the object of egoism. The answer is: Although the individualized Self is the object of egoism, the absolute Self is not.\] This is being answered in, 'Someone visualizes It as a wonder,' etc. Kascit, someone; pasyati, visualizes; enam, It, the Self; ascaryavat, as a wonder, as though It were a wonder a wonder is something not seen before, something strange, something seen all on a sudden; what is comparable to that is ascarya-vat; ca, and; tatha, similarly; eva, indeed; kascit, someone; anyah, else; vadati, talks of It as a wonder. And someone else srnoti, hears of It as a wonder.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.29॥ जिसका प्रकरण चल रहा है यह आत्मतत्त्व दुर्विज्ञेय है।
-सर्वसाधारणको भ्रान्ति करा देनेवाले विषयमें केवल एक तुझे ही क्या उलाहना
-दूँ यह आत्मा दुर्विज्ञेय कैसे है सो कहते हैं  
-पहले जो नहीं देखा गया हो अकस्माद् दृष्टिगोचर हुआ हो ऐसे अद्भुत पदार्थका
-नाम आश्चर्य है उसके सदृशका नाम आश्चर्यवत् है इस आत्माको कोई ( महापुरुष )
-ही आश्चर्यमय वस्तुकी भाँति देखता है।  
-वैसे ही दूसरा ( कोई एक ) इसको आश्चर्यवत् कहता है अन्य ( कोई ) इसको
-आश्चर्यवत् सुनता है एवं कोई इस आत्माको सुनकर देखकर और कहकर भी नहीं
-जानता।  
-अथवा जो इस आत्माको देखता है वह आश्चर्यके तुल्य है जो कहता है और जो सुनता
-है वह भी ( आश्चर्यके तुल्य है )। अभिप्राय यह कि अनेक सहस्रोंमेंसे कोई एक
-ही ऐसा होता है। इसलिये आत्मा बड़ा दुर्बोध है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.29॥ अर्जुनं प्रत्य्-उपालम्भं दर्शयित्वा प्रकृतस्यात्मनो
-दुर्विज्ञेयत्वात् तं प्रत्य्-उपालम्भो न संभवतीति मन्वानः सन्नाह
-**दुर्विज्ञेय इति।** तथाचात्माज्ञान-निमित्त-विप्रलम्भस्य
-साधारणत्वाद् असाधारणोपलम्भस्य निरवकाशतेत्याह **किं त्वामेवेति।**
-अहं-प्रत्यय-वेद्यत्वाद् आत्मनो दुर्विज्ञेयत्वम् असिद्धम् इति शङ्कते **कथम् इति।**
-विशिष्टस्यात्मनो ऽहं-प्रत्ययस्य दृष्टत्वे ऽपि केवलस्य तद् अभावाद् अस्ति
-दुर्विज्ञेयतेति श्लोकम् अवतारयति **आहेति।** आश्चर्यवद् इत्य्-आद्येन
-पादेनात्म-विषय-दर्शनस्य दुर्लभत्वं दर्शयता  
-द्रष्टुर् दौर्लभ्यमुच्यते
-द्वितीयेन च तद् विषय-वेदनस्य दुर्लभत्वोक्तेस्तद्-उपदेष्टुस्तथात्वं कथ्यते
-तृतीयेन तदीय-श्रवणस्य दुर्लभत्वद्-वारा श्रोतुर् विरलता विवक्षिता
-श्रवण-दर्शनोक्तीनां भावे ऽपि तद् विषय-साक्षात्-कारस्यात्यन्तायास-लभ्यत्वं
-चतुर्थेनाभिप्रेतम् इति विभागः।  
-आत्म-गोचर-दर्शनादि-दुर्लभत्वद्-वारा
-दुर्बोधत्वम् आत्मनः साधयति **आश्चर्यवदिति।** संप्रत्यात्मनि
-दृष्टुर्वक्तुः श्रोतुः साक्षात्-कर्तुश् च दुर्लभत्वाभिधानेन तदीयं
-दुर्बोधत्वं कथयति **अथवेति।** व्याख्यान-द्वये ऽपि फलितम् आह **अत**
-**इति।  
+॥2.29॥ अर्जुनं प्रत्य्-उपालम्भं दर्शयित्वा प्रकृतस्यात्मनो दुर्विज्ञेयत्वात् तं प्रत्य्-उपालम्भो न संभवतीति मन्वानः सन्नाह **दुर्विज्ञेय इति।**
+
+</details>
+
+</details>
+
+  
+आश्चर्यवत् एनं वदति तथैव च अन्यः।   
+आश्चर्य-वच् च एनम् अन्यः श्रृणोति।   
+श्रुत्वा दृष्ट्वा उक्त्वापि एनम् आत्मानं वेद न चैव कश्चित्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And someone, indeed, na, does not; veda, realize It; api, even; srutva, after hearing, seeing and speaking about It. Or, (the meaning is) he who sees the Self is like a wonder.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सर्वसाधारणको भ्रान्ति करा देनेवाले विषयमें केवल एक तुझे ही क्या उलाहना दूँ यह आत्मा दुर्विज्ञेय कैसे है सो कहते हैं  
+पहले जो नहीं देखा गया हो अकस्माद् दृष्टिगोचर हुआ हो ऐसे अद्भुत पदार्थका नाम आश्चर्य है उसके सदृशका नाम आश्चर्यवत् है इस आत्माको कोई ( महापुरुष ) ही आश्चर्यमय वस्तुकी भाँति देखता है। वैसे ही दूसरा ( कोई एक ) इसको आश्चर्यवत् कहता है अन्य ( कोई ) इसको आश्चर्यवत् सुनता है एवं कोई इस आत्माको सुनकर देखकर और कहकर भी नहीं जानता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथाचात्माज्ञान-निमित्त-विप्रलम्भस्य साधारणत्वाद् असाधारणोपलम्भस्य निरवकाशतेत्याह **किं त्वामेवेति।** अहं-प्रत्यय-वेद्यत्वाद् आत्मनो दुर्विज्ञेयत्वम् असिद्धम् इति शङ्कते **कथम् इति।** विशिष्टस्यात्मनो ऽहं-प्रत्ययस्य दृष्टत्वे ऽपि केवलस्य तद् अभावाद् अस्ति दुर्विज्ञेयतेति श्लोकम् अवतारयति **आहेति।**
+
+</details>
+
+</details>
+
+  
+अथवा योऽयमात्मानं पश्यति स आश्चर्य-तुल्यः यो वदति यश् च श्रृणोति सः अनेक-सहस्रेषु कश्चिद् एव भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+He who speaks of It and the who hears of It is indeed rare among many thousands. Therefore, the idea is that the Self is difficult to understand.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा जो इस आत्माको देखता है वह आश्चर्यके तुल्य है जो कहता है और जो सुनता है वह भी ( आश्चर्यके तुल्य है )। अभिप्राय यह कि अनेक सहस्रोंमेंसे कोई एक ही ऐसा होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आश्चर्यवद् इत्य्-आद्येन पादेनात्म-विषय-दर्शनस्य दुर्लभत्वं दर्शयता  
+द्रष्टुर् दौर्लभ्यमुच्यते द्वितीयेन च तद् विषय-वेदनस्य दुर्लभत्वोक्तेस्तद्-उपदेष्टुस्तथात्वं कथ्यते तृतीयेन तदीय-श्रवणस्य दुर्लभत्वद्-वारा श्रोतुर् विरलता विवक्षिता श्रवण-दर्शनोक्तीनां भावे ऽपि तद् विषय-साक्षात्-कारस्यात्यन्तायास-लभ्यत्वं चतुर्थेनाभिप्रेतम् इति विभागः। आत्म-गोचर-दर्शनादि-दुर्लभत्वद्-वारा दुर्बोधत्वम् आत्मनः साधयति **आश्चर्यवदिति।**
+
+</details>
+
+</details>
+
+  
+अतो दुर्बोध आत्मा इत्य् अभिप्रायः॥   
+अथेदानीं प्रकरणार्थमुपसंहरन्ब्रूते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now, in the course of concluding the topic under discussion, \[viz the needlessness of sorrow and delusion,from the point of view of the nature of things.\] He says, 'O descendant of Bharata, this embodied Self', etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये आत्मा बड़ा दुर्बोध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संप्रत्यात्मनि दृष्टुर्वक्तुः श्रोतुः साक्षात्-कर्तुश् च दुर्लभत्वाभिधानेन तदीयं दुर्बोधत्वं कथयति **अथवेति।** व्याख्यान-द्वये ऽपि फलितम् आह **अत** **इति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -838,5 +864,4 @@ One sees Him as a wonder; and so also another speaks of Him as a wonder; and as 
 किमर्थं तर्हि नित्यानित्यवस्तु-विवेको भगवतोच्यत इति चेत्।  
 भीष्मादि-विनाश-संभावना-निमित्तस्यार्जुन-मनसि जायमानस्य शोकस्य निवारणायैव हि तथोक्तम्।  
 तदेवाशोच्यत्वस्य कारणम् अवध्यत्वमात्मन उपसंहरति— देही नित्यम् अवध्योऽयमिति (२। ३०)।
-</details>
 </details>

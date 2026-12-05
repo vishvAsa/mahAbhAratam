@@ -5,44 +5,43 @@ title = "13 विधिहीनमसृष्टान्नम्"
 <details><summary>शङ्करः</summary>
 
 ॥17.13॥ --,**विधि-हीनं** यथा-चोदित-विपरीतम्; **असृष्टान्नं** ब्राह्मणेभ्यो न सृष्टं न दत्तम् अन्नं यस्मिन् यज्ञे  
-सः असृष्टान्नः तम् असृष्टान्नम्; मन्त्र-हीनं मन्त्रतः स्वरतो वर्णतो वा वियुक्तं **मन्त्र-हीनम्; अदक्षिणम्** उक्त-दक्षिणा-रहितम्; **श्रद्धाविरहितं यज्ञं तामसं परिचक्षते** तमो-निर्वृत्तं कथयन्ति॥  
-अथ इदानीं तपः त्रि-विधम् उच्यते
---,
-</details>
+सः असृष्टान्नः तम् असृष्टान्नम्; मन्त्र-हीनं मन्त्रतः स्वरतो वर्णतो वा वियुक्तं **मन्त्र-हीनम्; अदक्षिणम्** उक्त-दक्षिणा-रहितम्; **श्रद्धाविरहितं यज्ञं तामसं परिचक्षते** तमो-निर्वृत्तं कथयन्ति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.13॥ --,**विधिहीनं** यथाचोदितविपरीतम्; **असृष्टान्नं** ब्राह्मणेभ्यो न सृष्टं न दत्तम् अन्नं यस्मिन् यज्ञे सः असृष्टान्नः तम् असृष्टान्नम्; मन्त्रहीनं मन्त्रतः स्वरतो वर्णतो वा वियुक्तं **मन्त्रहीनम्; अदक्षिणम्** उक्तदक्षिणारहितम्; **श्रद्धाविरहितं यज्ञं तामसं परिचक्षते** तमोनिर्वृत्तं कथयन्ति॥ अथ इदानीं तपः त्रिविधम् उच्यते
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.13 Paricaksate, they delclare; that yajnam, sacrifice; as tamasam,
-done through tamas; which is vidhi-hinam, contrary to injunction,
-opposed to what is enjoined; asrstannam, in which food is not
-distributed-a sacrifice in which food (annam) is not distributed
-(asrstam) to Brahmanas; mantra-hinam, in which mantras are not used,
-which is bereft of mantras, intonation and distinct pronunciation;
-adaksinam, in which offerings are not made to priests as prescribed; and
-which is sraddha-virahitam, devoid of faith. After that, now is being
-stated the three kinds of austerity:
+17.13 Paricaksate, they delclare; that yajnam, sacrifice; as tamasam, done through tamas; which is vidhi-hinam, contrary to injunction, opposed to what is enjoined; asrstannam, in which food is not distributed-a sacrifice in which food (annam) is not distributed (asrstam) to Brahmanas; mantra-hinam, in which mantras are not used, which is bereft of mantras, intonation and distinct pronunciation; adaksinam, in which offerings are not made to priests as prescribed; and which is sraddha-virahitam, devoid of faith.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.13॥ जो यज्ञ शास्त्रविधिसे रहित -- शास्त्रोक्त प्रकारसे विपरीत और
-असृष्टान्न होता है अर्थात् जिस यज्ञमें ब्राह्मणोंको अन्न नहीं दिया जाता
-तथा जो मन्त्रहीन -- मन्त्र; स्वर और वर्णसे रहित; एवं बतलायी हुई दक्षिणा
-और श्रद्धासे भी रहित होता है; उस यज्ञको ( श्रेष्ठ पुरुष ) तामसी --
-तमोगुणसे किया हुआ बतलाते हैं।
+॥17.13॥ जो यज्ञ शास्त्रविधिसे रहित -- शास्त्रोक्त प्रकारसे विपरीत और असृष्टान्न होता है अर्थात् जिस यज्ञमें ब्राह्मणोंको अन्न नहीं दिया जाता तथा जो मन्त्रहीन -- मन्त्र; स्वर और वर्णसे रहित; एवं बतलायी हुई दक्षिणा और श्रद्धासे भी रहित होता है; उस यज्ञको ( श्रेष्ठ पुरुष ) तामसी -- तमोगुणसे किया हुआ बतलाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥17.13॥ तामसं यज्ञं हानार्थमेवोदाहरति -- **विधीति।**
+
+</details>
+
+</details>
+
+  
+अथ इदानीं तपः त्रि-विधम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After that, now is being stated the three kinds of austerity:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -117,5 +116,4 @@ They declare that worship to be Tâmasic which is contrary to the ordinances, in
 यस्मिन् यज्ञे ऽन्नमसृष्टमदत्तं सो ऽयमसृष्टान्नस्तम्, मन्त्रैर् हीनम्, तत्र हेतुरदक्षिणम् उक्ति-मात्र-दक्षिणं पश्चाद्दास्याम इति, अत एव श्रद्धाविरहितं च यज्ञं तामसम् इति शिष्टाः परिचक्षते कथयन्ति ।  
 ऐहिकामुष्मिक-फल-वैरल्यात् राजस-तामस-यज्ञौ सात्त्विकैः त्याज्यावित्यर्थः ।  
 अथेदानीं शारीरादि-भेदेन तपसस्त्रैविध्यमुच्यते—देवेति त्रिभिः ।
-</details>
 </details>

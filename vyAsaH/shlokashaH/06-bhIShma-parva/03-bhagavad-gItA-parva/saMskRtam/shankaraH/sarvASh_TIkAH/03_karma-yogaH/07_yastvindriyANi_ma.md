@@ -4,46 +4,52 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 
 <details><summary>शङ्करः</summary>
 
-॥3.7॥ **यस् तु** पुनः कर्मण्य्-अधिकृतः अज्ञः बुद्धीन्द्रियाणि **मनसा नियम्य आरभते अर्जुन कर्मेन्द्रियैः** वाक्-पाण्यादिभिः।  
-किमारभते इत्याह **कर्मयोगम् असक्तः** सन् फलाभिसंधि-वर्जितः **सः विशिष्यते** इतरस्मात् मिथ्याचारात्॥  
-यतः एवम् अतः
-</details>
+॥3.7॥ **यस् तु** पुनः कर्मण्य्-अधिकृतः अज्ञः बुद्धीन्द्रियाणि **मनसा नियम्य आरभते अर्जुन कर्मेन्द्रियैः** वाक्-पाण्यादिभिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.7॥ **यस्तु** पुनः कर्मण्यधिकृतः अज्ञः बुद्धीन्द्रियाणि **मनसा नियम्य आरभते अर्जुन कर्मेन्द्रियैः** वाक्पाण्यादिभिः। किमारभते इत्याह **कर्मयोगम् असक्तः** सन् फलाभिसंधिवर्जितः **सः विशिष्यते** इतरस्मात् मिथ्याचारात्॥ यतः एवम् अतः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.7 Tu, but, on the other hand, O Arjuna; yah, one who is unenlightened
-and who is eligible for action; arabhate, engages in;-what does he
-engage in; the Lord says in answer-karma yogam, Karma-yoga;
-karma-indriyaih, with the organs of action, with speech, hands, etc.;
-niyamya, controlling; indriyani, the sense-organs; manasa, with the
-mind; and becoming asaktah unattached; \[Here Ast; adds
-'phalabhisandhi-varjitah, free from hankering for results'.-Tr.\] sah,
-that one; visisyate, excels the other one, the hypocrite. This being so,
-therefore,
+3.7 Tu, but, on the other hand, O Arjuna; yah, one who is unenlightened and who is eligible for action; arabhate, engages in;-what does he engage in; the Lord says in answer-karma yogam, Karma-yoga; karma-indriyaih, with the organs of action, with speech, hands, etc.; niyamya, controlling; indriyani, the sense-organs; manasa, with the mind; and becoming asaktah unattached; \[Here Ast; adds 'phalabhisandhi-varjitah, free from hankering for results'.-Tr.\] sah, that one; visisyate, excels the other one, the hypocrite.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.7॥ परंतु हे अर्जुन जो कर्मोंका अधिकारी अज्ञानी ज्ञानेन्द्रियोंको
-मनसे रोककर वाणी हाथ इत्यादि कर्मेन्द्रियोंसे आचरण करता है। किसका आचरण
-करता है सो कहते हैं आसक्तिरहित होकर कर्मयोगका आचरण करता है वह ( कर्मयोगी
-) दूसरेकी अपेक्षा अर्थात् मिथ्याचारियोंकी अपेक्षा श्रेष्ठ है।
+॥3.7॥ परंतु हे अर्जुन जो कर्मोंका अधिकारी अज्ञानी ज्ञानेन्द्रियोंको मनसे रोककर वाणी हाथ इत्यादि कर्मेन्द्रियोंसे आचरण करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.7॥ अनात्मज्ञस्य चोदितमकुर्वतो जाग्रतो
-विषयान्तर-दर्शन-ध्रौव्यान् मिथ्या-चारत्वेन प्रत्यवायित्वम् उक्त्वा
-विहितमनुतिष्ठतस् तस्यैव फलाभिलाष-विकलस्य सदाचारत्वेन वैशिष्ट्यमाचष्टे
-**यस्त्विन्द्रियाणीति।** विहितमनुतिष्ठतो मूर्खात् कर्म त्यजतो
-वैशिष्ट्यम् अक्षर-योजनया स्पष्टयति **यस् तु पुनर् इति।**
+॥3.7॥ अनात्मज्ञस्य चोदितमकुर्वतो जाग्रतो विषयान्तर-दर्शन-ध्रौव्यान् मिथ्या-चारत्वेन प्रत्यवायित्वम् उक्त्वा विहितमनुतिष्ठतस् तस्यैव फलाभिलाष-विकलस्य सदाचारत्वेन वैशिष्ट्यमाचष्टे **यस्त्विन्द्रियाणीति।** विहितमनुतिष्ठतो मूर्खात् कर्म त्यजतो वैशिष्ट्यम् अक्षर-योजनया स्पष्टयति **यस् तु पुनर् इति।**
+
+</details>
+
+</details>
+
+  
+किमारभते इत्याह **कर्मयोगम् असक्तः** सन् फलाभिसंधि-वर्जितः **सः विशिष्यते** इतरस्मात् मिथ्याचारात्॥
+
+  
+यतः एवम् अतः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This being so, therefore,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किसका आचरण करता है सो कहते हैं आसक्तिरहित होकर कर्मयोगका आचरण करता है वह ( कर्मयोगी ) दूसरेकी अपेक्षा अर्थात् मिथ्याचारियोंकी अपेक्षा श्रेष्ठ है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -167,5 +173,4 @@ But whoso, restraining the senses by mind, O Arjuna, engages in Karma-Yoga, unat
 वागादिभिः कर्मेन्द्रियैः कर्मयोगम् असक्तः कर्म-फलाभिलाष-रहितः सन् आरभते स पुरुषो मिथ्याऽऽचारात् विशिष्यते ; उत्कृष्ट इत्य् अर्थः ।  
 ज्ञान–तद्धेतुचित्त-शुद्धि-विकलानां कर्म-संन्यासापेक्षया कर्तव्यं कर्म भोक्तव्यं  
 तत् फलम् इति फलाभिसंधि-पूर्वकं वा कर्म-करणम् एव श्रेय इत्याह-
-</details>
 </details>

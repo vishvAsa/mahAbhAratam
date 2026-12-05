@@ -9,64 +9,31 @@ title = "48 न वेदयज्ञाध्ययनैर्न"
 अग्निहोत्रादिभिः श्रौतादिभिः; **न** अपि **तपोभिः उग्रैः** चान्द्रायणादिभिः उग्रैः घोरैः; **  
 एवं-रूपः** यथादर्शितं विश्वरूपं यस्य सो ऽहम् एवं-रूपः न **शक्यः  
 अहं नृलो**के मनुष्य-लोके **द्रष्टुं त्वद्-अन्येन** त्वत्तः अन्येन **कुरु-प्रवीर**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.48॥ --,**न वेदयज्ञाध्ययनैः** चतुर्णामपि वेदानाम् अध्ययनैः यथावत् यज्ञाध्ययनैश्च -- वेदाध्ययनैरेव यज्ञाध्ययनस्य सिद्धत्वात् पृथक् यज्ञाध्ययनग्रहणं यज्ञविज्ञानोपलक्षणार्थम् -- तथा **न दानैः** तुलापुरुषादिभिः; **न च क्रियाभिः** अग्निहोत्रादिभिः श्रौतादिभिः; **न** अपि **तपोभिः उग्रैः** चान्द्रायणादिभिः उग्रैः घोरैः; **एवंरूपः** यथादर्शितं विश्वरूपं यस्य सोऽहम् एवंरूपः न **शक्यः अहं नृलो**के मनुष्यलोके **द्रष्टुं त्वदन्येन** त्वत्तः अन्येन **कुरुप्रवीर**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.48 Na veda-yajna-adhyayanaih, not by the study of the Vedas and
-sacrifices, (i.e.) not by the methodical study of even the four Vedas
-and the study of the sacrifices-since the study of the sacrifices is
-achieved by the very study of the Vedas, the separate mention of the
-study of sacrifices is for suggesting detailed knowledge of sacrifices;
-\[This separate mention of the study of sacrifices is necessary because
-the ancients understood the study of Vedas to mean learing them by
-rote.\] so also, na danaih, not by gifts-in such forms as distributing
-wealth eal to the weight of the giver; na ca kriyabhih, not even by
-rituals-by Vedic and other rituals like Agnihotra etc.; nor even ugraih
-tapobhih, by severe austerities such a Candrayana \[A religious
-observance or expiatory penance regulated by the moon's phases. In it
-the daily antity of food, which consists of fifteen mouthfuls at the
-full-moon, is curtailed by one mouthful during the dark fornight till it
-is reduced to nothing at the new moon; and it is increased in a like
-manner during the bright fortnight.-V.S.A.\] etc. which are frightful;
-sakyah aham, can I; evam rupam, in this form-possessing the Cosmic form
-as was shown; drastum, be perceived; nrloke, in the human world;
-tvad-anyena, by anyone other than you; kuru-pravira, O most valiant
-among the Kurus.
+11.48 Na veda-yajna-adhyayanaih, not by the study of the Vedas and sacrifices, (i.e.) not by the methodical study of even the four Vedas and the study of the sacrifices-since the study of the sacrifices is achieved by the very study of the Vedas, the separate mention of the study of sacrifices is for suggesting detailed knowledge of sacrifices; \[This separate mention of the study of sacrifices is necessary because the ancients understood the study of Vedas to mean learing them by rote.\] so also, na danaih, not by gifts-in such forms as distributing wealth eal to the weight of the giver; na ca kriyabhih, not even by rituals-by Vedic and other rituals like Agnihotra etc.; nor even ugraih tapobhih, by severe austerities such a Candrayana \[A religious observance or expiatory penance regulated by the moon's phases. In it the daily antity of food, which consists of fifteen mouthfuls at the full-moon, is curtailed by one mouthful during the dark fornight till it is reduced to nothing at the new moon; and it is increased in a like manner during the bright fortnight.-V.S.A.\] etc. which are frightful; sakyah aham, can I; evam rupam, in this form-possessing the Cosmic form as was shown; drastum, be perceived; nrloke, in the human world; tvad-anyena, by anyone other than you; kuru-pravira, O most valiant among the Kurus.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.48॥ मेरे रूपका दर्शन करके तू निःसंदेह कृतार्थ हो गया है। इस प्रकार
-उस रूपदर्शनकी स्तुति करते हैं --, न तो वेद और यज्ञोंके अध्ययनद्वारा
-अर्थात् न तो चारों वेदोंका यथावत् अध्ययन करनेसे और न यज्ञोंका अध्ययन
-करनेसे ही ( मैं दर्शन दे सकता हूँ )। वेदोंके अध्ययनसे ही यज्ञोंका अध्ययन
-सिद्ध हो सकता था; उसपर भी जो अलग यज्ञोंके अध्ययनका ग्रहण है; वह
-यज्ञविषयक विशेष विज्ञानके उपलक्षणके लिये है। वैसे ही न मनुष्यके बराबर
-तोलकर सुवर्णादि दान करनेसे; न श्रौतस्मार्तादि अग्निहोत्ररूप क्रियाओंसे
-और न चान्द्रायण आदि उग्र तपोंसे ही मैं अपने ऐसे रूपका दर्शन दे सकता हूँ।
-हे कुरुप्रवीर जैसा विश्वरूप तुझे दिखाया गया है वैसा मैं तेरे सिवा इस
-मनुष्यलोकमें और किसीके द्वारा नहीं देखा जा सकता।
+॥11.48॥ मेरे रूपका दर्शन करके तू निःसंदेह कृतार्थ हो गया है। इस प्रकार उस रूपदर्शनकी स्तुति करते हैं --, न तो वेद और यज्ञोंके अध्ययनद्वारा अर्थात् न तो चारों वेदोंका यथावत् अध्ययन करनेसे और न यज्ञोंका अध्ययन करनेसे ही ( मैं दर्शन दे सकता हूँ )। वेदोंके अध्ययनसे ही यज्ञोंका अध्ययन सिद्ध हो सकता था; उसपर भी जो अलग यज्ञोंके अध्ययनका ग्रहण है; वह यज्ञविषयक विशेष विज्ञानके उपलक्षणके लिये है। वैसे ही न मनुष्यके बराबर तोलकर सुवर्णादि दान करनेसे; न श्रौतस्मार्तादि अग्निहोत्ररूप क्रियाओंसे और न चान्द्रायण आदि उग्र तपोंसे ही मैं अपने ऐसे रूपका दर्शन दे सकता हूँ। हे कुरुप्रवीर जैसा विश्वरूप तुझे दिखाया गया है वैसा मैं तेरे सिवा इस मनुष्यलोकमें और किसीके द्वारा नहीं देखा जा सकता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.48॥ तच्छब्देन प्रकृतं दर्शनं परामृश्यते।
-वेदाध्ययनात् पृथग्-यज्ञाध्ययन-ग्रहणं  
-पुनर्-उक्तेरयुक्तमित्याशङ्क्याह -- **न
-वेदेति।** न च वेदाध्ययन-ग्रहणाद् एव यज्ञ-विज्ञानम् अपि
-गृहीतमध्ययनस्यार्थावबोधान्तत्वाद् इति वाच्यं;  
-तस्याक्षर-ग्रहणान्ततया
-वृद्धैः साधितत्वाद् इति भावः।  
-श्लोक-पूरणार्थम् असंहित-करणं; त्वत्तो ऽन्येन
-मद्-अनुग्रहविहीनेनेति शेषः।
+॥11.48॥ तच्छब्देन प्रकृतं दर्शनं परामृश्यते। वेदाध्ययनात् पृथग्-यज्ञाध्ययन-ग्रहणं  
+पुनर्-उक्तेरयुक्तमित्याशङ्क्याह -- **न वेदेति।** न च वेदाध्ययन-ग्रहणाद् एव यज्ञ-विज्ञानम् अपि गृहीतमध्ययनस्यार्थावबोधान्तत्वाद् इति वाच्यं;  
+तस्याक्षर-ग्रहणान्ततया वृद्धैः साधितत्वाद् इति भावः। श्लोक-पूरणार्थम् असंहित-करणं; त्वत्तो ऽन्येन मद्-अनुग्रहविहीनेनेति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -172,5 +139,4 @@ Not by study of the Vedas and of the sacrifices, nor by gifts, nor by rituals, n
 अपि तु त्वम् एव केवलं मत्-प्रसादेनेदं दृष्ट्वा कृतार्थो भवसीत्यर्थः ।  
 विश्वरूप-दर्शनम् एवं स्तुत्वा यतो विश्वरूपं दृष्ट्वा बिभेष्यतः तद् उपसंहृत्य  
 त्वदीप्सितं रूपं दर्शयामीत्याह—
-</details>
 </details>

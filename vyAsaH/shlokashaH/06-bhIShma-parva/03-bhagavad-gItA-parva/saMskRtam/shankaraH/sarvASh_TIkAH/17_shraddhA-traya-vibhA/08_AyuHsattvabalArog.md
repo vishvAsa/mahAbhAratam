@@ -9,44 +9,29 @@ title = "08 आयुःसत्त्वबलारोग्यसुखप�
 ते च **रस्याः** रसोपेताः; **स्निग्धाः** स्नेहवन्तः; **स्थिराः**  
 चिर-काल-स्थायिनः देहे; **हृद्याः** हृदय-प्रियाः **  
 आहाराः सात्त्विक-प्रियाः** सात्त्विकस्य इष्टाः॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.8॥ --,आयुश्च सत्त्वं च बलं च आरोग्यं च सुखं च प्रीतिश्च **आयुःसत्त्वबलारोग्यसुखप्रीतयः** तासां **विवर्धनाः** आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः; ते च **रस्याः** रसोपेताः; **स्निग्धाः** स्नेहवन्तः; **स्थिराः** चिरकालस्थायिनः देहे; **हृद्याः** हृदयप्रियाः **आहाराः सात्त्विकप्रियाः** सात्त्विकस्य इष्टाः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.8 Aharah, foods; ayuh-sattva-bala-arogya-sukha-priti-vivardhanah,
-that augment life, firmneess of mind, strength, health delight; \[Life-a
-brilliant life; firmness of mind or vigour; strength-ability of body and
-organs; happiness-pleasure of mind; delight-great joy even at seeing
-other persons prosperous.\] and which are rasyah, succulent; snigdhah,
-oleaginous; sthirah, substantial, lasing in the body for long;
-\[Beneficial to the body for long.\] and hrdyah, agreeable, to one's
-liking; are sattvika-priyah, dear to one endowed with sattva.
+17.8 Aharah, foods; ayuh-sattva-bala-arogya-sukha-priti-vivardhanah, that augment life, firmneess of mind, strength, health delight; \[Life-a brilliant life; firmness of mind or vigour; strength-ability of body and organs; happiness-pleasure of mind; delight-great joy even at seeing other persons prosperous.\] and which are rasyah, succulent; snigdhah, oleaginous; sthirah, substantial, lasing in the body for long; \[Beneficial to the body for long.\] and hrdyah, agreeable, to one's liking; are sattvika-priyah, dear to one endowed with sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.8॥ आयु; बुद्धि; बल; आरोग्यता; सुख और प्रीति; इन सबको बढ़ानेवाले तथा
-रस्यरसयुक्त; स्निग्ध -- चिकने; स्थिर -- शरीरमें बहुत कालतक ( साररूपसे )
-रहनेवाले और हृद्य -- हृदयको प्रिय लगनेवाले ऐसे आहार **((৷৷)** भोजन
-करनेके पदार्थ ) सात्त्विक पुरुषको प्रिय -- इष्ट होते हैं।
+॥17.8॥ आयु; बुद्धि; बल; आरोग्यता; सुख और प्रीति; इन सबको बढ़ानेवाले तथा रस्यरसयुक्त; स्निग्ध -- चिकने; स्थिर -- शरीरमें बहुत कालतक ( साररूपसे ) रहनेवाले और हृद्य -- हृदयको प्रिय लगनेवाले ऐसे आहार **((৷৷)** भोजन करनेके पदार्थ ) सात्त्विक पुरुषको प्रिय -- इष्ट होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.8॥ सात्त्विक-प्रीति-विषयम् आहार-विशेषमुदाहरति -- **आयुर् इति।**
-आयुर् जीवनं; सत्त्वं चित्त-स्थैर्यं; वीर्यं वा बलं कार्य-करण-सामर्थ्यम्;
-आरोग्यं नीरोगता; सुखम् अन्तराह्लादः; प्रीतिः परेषाम् अपि संपन्नानां
-दर्शनात् परमो हर्षस्तासां विवर्धनाः विवर्धयन्तीति व्युत्पत्तेः।  
-रसोपेता
-रसयितव्याः सरसाः।  
-देहे चिर-काल-स्थायित्वं चिर-शरीरोपकार-हेतुत्वम्।
+॥17.8॥ सात्त्विक-प्रीति-विषयम् आहार-विशेषमुदाहरति -- **आयुर् इति।** आयुर् जीवनं; सत्त्वं चित्त-स्थैर्यं; वीर्यं वा बलं कार्य-करण-सामर्थ्यम्; आरोग्यं नीरोगता; सुखम् अन्तराह्लादः; प्रीतिः परेषाम् अपि संपन्नानां दर्शनात् परमो हर्षस्तासां विवर्धनाः विवर्धयन्तीति व्युत्पत्तेः। रसोपेता रसयितव्याः सरसाः। देहे चिर-काल-स्थायित्वं चिर-शरीरोपकार-हेतुत्वम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -141,5 +126,4 @@ The foods which increase life, energy, strength, health, joy and cheerfulness, w
 चिर-काल-स्थायिनः स्थिराः, आस्वादन-मात्रेण हृदय-प्रिया हृद्याः,  
 एवं-भूता आहाराः सात्त्विक-प्रकृति-विशिष्ट-पुरुष-प्रियाः सात्त्विकैर् एव भोज्या इत्य् अर्थः ।  
 राजसाद्यम् आहार-विशेषं दर्शयति—
-</details>
 </details>

@@ -4,49 +4,76 @@ title = "31 क्षिप्रम् भवति"
 
 <details><summary>शङ्करः</summary>
 
-॥9.31॥ --,**क्षिप्रं** शीघ्रं **भवति धर्मात्मा** धर्म-चित्तः एव।  
-**शश्वत्** नित्यं **शान्तिं** च उपशमं **निगच्छति** प्राप्नोति।  
-श्रृणु परमार्थम्; **कौन्तेय** **प्रतिजानीहि** निश्चितां प्रतिज्ञां कुरु; **न मे** मम **भक्तः**  
-मयि समर्पितान्तरात्मा मद्-भक्तः न **प्रणश्यति** इति॥  
-किञ्च --,
-</details>
+॥9.31॥ --,**क्षिप्रं** शीघ्रं **भवति धर्मात्मा** धर्म-चित्तः एव।   
+**शश्वत्** नित्यं **शान्तिं** च उपशमं **निगच्छति** प्राप्नोति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.31॥ --,**क्षिप्रं** शीघ्रं **भवति धर्मात्मा** धर्मचित्तः एव। **शश्वत्** नित्यं **शान्तिं** च उपशमं **निगच्छति** प्राप्नोति। श्रृणु परमार्थम्; **कौन्तेय** **प्रतिजानीहि** निश्चितां प्रतिज्ञां कुरु; **न मे** मम **भक्तः** मयि समर्पितान्तरात्मा मद्भक्तः न **प्रणश्यति** इति॥ किञ्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.31 Having given up his external evil behaviour due to the strength of
-his internal proper resolves, ksipram bhavati, he soon becomes; verily
-dharma-atma, possessed of a virtuous mind; and nigaccahti, he attains;
-sasvat, everlasting; santim, peace, ietude \[Cessation of evil acts.\].
-O son of Kunti, listen to the supreme Truth: Pratijanihi, do you
-proclaim boldly, make a firm declaration; that me, My; bhaktah, devotee,
-who has dedicated his inner being to Me; na, does not; pranasyati, get
-ruined. Moreover,
+9.31 Having given up his external evil behaviour due to the strength of his internal proper resolves, ksipram bhavati, he soon becomes; verily dharma-atma, possessed of a virtuous mind; and nigaccahti, he attains; sasvat, everlasting; santim, peace, ietude \[Cessation of evil acts.\].
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.31॥ आन्तरिक यथार्थ निश्चयकी शक्तिसे बाहरी दुराचारिताको छोड़कर --, वह
-शीघ्र ही धर्मात्मा -- धार्मिक चित्तवाला बन जाता है और सदा रहनेवाली नित्य
-शान्ति -- उपरतिको पा लेता है। हे कुन्तीपुत्र तू यथार्थ बात सुन; तू यह
-निश्चित प्रतिज्ञा कर अर्थात् दृढ़ निश्चय कर ले कि जिसने मुझ परमात्मामें
-अपना अन्तःकरण समर्पित कर दिया है वह मेरा भक्त कभी नष्ट नहीं होता;
-अर्थात् उसका कभी पतन नहीं होता।
+॥9.31॥ आन्तरिक यथार्थ निश्चयकी शक्तिसे बाहरी दुराचारिताको छोड़कर --, वह शीघ्र ही धर्मात्मा -- धार्मिक चित्तवाला बन जाता है और सदा रहनेवाली नित्य शान्ति -- उपरतिको पा लेता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.31॥ हेत्वर्थमेव प्रपञ्चयति -- **उत्सृज्येति।** भगवन्तं भजमानस्य कथं
-दुराचारता परित्यक्ता भवतीत्याशङ्क्याह -- **क्षिप्रमिति।** सति दुराचारे
-कथं धर्मचित्तत्वं तदाह -- **शश्वदिति।** उपशमो दुराचारादुपरमः। किमिति
-त्वद्भक्तस्य दुराचारादुपरतिरुच्यते दुराचारोपहतचेतस्तया किमित्यसौ न
-नङ्क्ष्यतीत्याशङ्क्याह -- **शृण्विति।**
+॥9.31॥ हेत्वर्थमेव प्रपञ्चयति -- **उत्सृज्येति।**
+
+</details>
+
+</details>
+
+  
+श्रृणु परमार्थम्; **कौन्तेय** **प्रतिजानीहि** निश्चितां प्रतिज्ञां कुरु; **न मे** मम **भक्तः**  
+मयि समर्पितान्तरात्मा मद्-भक्तः न **प्रणश्यति** इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+O son of Kunti, listen to the supreme Truth: Pratijanihi, do you proclaim boldly, make a firm declaration; that me, My; bhaktah, devotee, who has dedicated his inner being to Me; na, does not; pranasyati, get ruined.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवन्तं भजमानस्य कथं दुराचारता परित्यक्ता भवतीत्याशङ्क्याह -- **क्षिप्रमिति।** सति दुराचारे कथं धर्मचित्तत्वं तदाह -- **शश्वदिति।**
+
+</details>
+
+</details>
+
+  
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे कुन्तीपुत्र तू यथार्थ बात सुन; तू यह निश्चित प्रतिज्ञा कर अर्थात् दृढ़ निश्चय कर ले कि जिसने मुझ परमात्मामें अपना अन्तःकरण समर्पित कर दिया है वह मेरा भक्त कभी नष्ट नहीं होता; अर्थात् उसका कभी पतन नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उपशमो दुराचारादुपरमः। किमिति त्वद्भक्तस्य दुराचारादुपरतिरुच्यते दुराचारोपहतचेतस्तया किमित्यसौ न नङ्क्ष्यतीत्याशङ्क्याह -- **शृण्विति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -187,5 +214,4 @@ Soon he becomes righteous and attains eternal peace; do thou, O son of Kuntî, p
 ततः सभा-सदस्-त्वत्-प्रसाद-लब्ध-विवेकाः सन्तः कृतार्थ-तापदमश्नुवीरन्नित्यर्थः ।  
 ‘न मे भक्तः प्रणश्यति’ इति यद् उक्तं तत् सत्यम् अस्तु,  
 तथा ऽपि त्वद्-भक्तिः सत्कुल-प्रसूतानेव कृतार्थान् कुर्यान्नेतरान् इति तत्राह—
-</details>
 </details>

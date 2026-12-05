@@ -4,39 +4,44 @@ title = "51 दृष्ट्वेदम् मानुषम्"
 
 <details><summary>शङ्करः</summary>
 
-॥11.51॥ --,**दृष्ट्वा इदं मानुषं रूपं** मत्सखं प्रसन्नं **तव सौम्यं जनार्दन; इदानीम्;** अधुना **अस्मि संवृत्तः** संजातः। किम् **सचेताः** प्रसन्नचित्तः **प्रकृतिं** स्वभावं **गतश्च** अस्मि॥**श्रीभगवानुवाच
---,**
-</details>
+॥11.51॥ --,**दृष्ट्वा इदं मानुषं रूपं** मत्सखं प्रसन्नं **तव सौम्यं जनार्दन; इदानीम्;** अधुना **अस्मि संवृत्तः** संजातः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.51॥ --,**दृष्ट्वा इदं मानुषं रूपं** मत्सखं प्रसन्नं **तव सौम्यं जनार्दन; इदानीम्;** अधुना **अस्मि संवृत्तः** संजातः। किम् **सचेताः** प्रसन्नचित्तः **प्रकृतिं** स्वभावं **गतश्च** अस्मि॥**श्रीभगवानुवाच
---,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.51 O Janardana, drstva, having seen; idam, this; saumyam, serene;
-manusam, human; rupam, form; tava, of Yours-gracious, as of my friend;
-asmi, I have; idanim, now; samvrttah, become;-what;-sacetah, calm in
-mind; and gatah, restored; prakrtim, to my own nature.
+11.51 O Janardana, drstva, having seen; idam, this; saumyam, serene; manusam, human; rupam, form; tava, of Yours-gracious, as of my friend; asmi, I have; idanim, now; samvrttah, become;-what;-sacetah, calm in mind; and gatah, restored; prakrtim, to my own nature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.51॥ अर्जुन बोला -- हे जनार्दन अब मैं अपने मित्रकी आकृतिमें आपके इस
-प्रसन्नमुख सौम्य मानुषरूपको देखकर सचेता यानी प्रसन्नचित्त हुआ हूँ और
-अपनी प्रकृतिको -- वास्तविक स्थितिको प्राप्त हुआ हूँ।  
+॥11.51॥ अर्जुन बोला -- हे जनार्दन अब मैं अपने मित्रकी आकृतिमें आपके इस प्रसन्नमुख सौम्य मानुषरूपको देखकर सचेता यानी प्रसन्नचित्त हुआ हूँ और अपनी प्रकृतिको -- वास्तविक स्थितिको प्राप्त हुआ हूँ।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.51॥ एवं भगवदाश्वासितः सन्नर्जुनस्तं प्रत्युक्तवानित्याह -- **अर्जुन
-इति।**
+॥11.51॥
+
+</details>
+
+</details>
+
+किम् **सचेताः** प्रसन्नचित्तः **प्रकृतिं** स्वभावं **गतश्च** अस्मि॥ **श्रीभगवानुवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एवं भगवदाश्वासितः सन्नर्जुनस्तं प्रत्युक्तवानित्याह -- **अर्जुन इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -93,5 +98,4 @@ Arjuna said: Having seen this Thy gentle human form, O Janârdana, now I have gr
 हे जनार्दन ! त वेदं मत्-सखत्वेन प्रसिद्धं सौम्यं मानुषं रूपं दृष्ट्वा  
 ऽहं सचेताः प्रसन्न-चित्तो भूत्वेदानीं संवृत्तः संजात-स्मृतिः सन् प्रकृतिं स्वस्थ-चित्ततां गतो ऽस्मि ।  
 सर्व-जनोपासनाहं स्वकं विश्वरूपं स्तुवन् श्रीभगवानुवाच—
-</details>
 </details>

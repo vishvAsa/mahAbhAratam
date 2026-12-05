@@ -4,87 +4,104 @@ title = "34 तद्विद्धि प्रणिपातेन"
 
 <details><summary>शङ्करः</summary>
 
-॥4.34॥ **तत् विद्धि** विजानीहि येन विधिना प्राप्यते इति।  
+॥4.34॥ **तत् विद्धि** विजानीहि येन विधिना प्राप्यते इति।   
 आचार्यान् अभिगम्य **प्रणिपातेन** प्रकर्षेण नीचैः पतनं प्रणिपातः  
 दीर्घ-नमस्कारः तेन कथं बन्धः कथं मोक्षः का विद्या का चाविद्या  
-इति **परिप्रश्नेन सेवया** गुरु-शुश्रूषया एवम्-आदिना।  
-प्रश्रयेण आवर्जिता आचार्या **उपदेक्ष्यन्ति** कथयिष्यन्ति **ते ज्ञानं** यथोक्त-विशेषणं **ज्ञानिनः**।  
-ज्ञानवन्तो ऽपि केचित् यथावत् तत्त्व-दर्शन-शीलाः अपरे न अतो विशिनष्टि **तत्त्व-दर्शिनः** इति।  
-ये सम्यग्-दर्शिनः तैः उपदिष्टं ज्ञानं कार्य-क्षमं भवति नेतरत् इति भगवतो मतम्॥  
-तथा च सति इदम् अपि समर्थं वचनम्
-</details>
+इति **परिप्रश्नेन सेवया** गुरु-शुश्रूषया एवम्-आदिना।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.34॥ **तत् विद्धि** विजानीहि येन विधिना प्राप्यते इति। आचार्यान् अभिगम्य **प्रणिपातेन** प्रकर्षेण नीचैः पतनं प्रणिपातः दीर्घनमस्कारः तेन कथं बन्धः कथं मोक्षः का विद्या का चाविद्या इति **परिप्रश्नेन सेवया** गुरुशुश्रूषया एवमादिना। प्रश्रयेण आवर्जिता आचार्या **उपदेक्ष्यन्ति** कथयिष्यन्ति **ते ज्ञानं** यथोक्तविशेषणं **ज्ञानिनः**। ज्ञानवन्तोऽपि केचित् यथावत् तत्त्वदर्शनशीलाः अपरे न अतो विशिनष्टि **तत्त्वदर्शिनः** इति। ये सम्यग्दर्शिनः तैः उपदिष्टं ज्ञानं कार्यक्षमं भवति नेतरत् इति भगवतो मतम्॥ तथा च सति इदमपि समर्थं वचनम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.34 Viddhi, know; tat, that, the process by which It is acired; by
-approaching teachers pranipatena, through prostration, by lying fully
-streched on the ground with face downward, with prolonged salutation;
-pariprasnena, through iniry, as to how bondage and Liberation come, and
-what are Knowledge and ignorance; and sevaya, through the service of the
-guru. (Know it) through these and other (disciplines) \[Other
-disciplines such as control of the mind, body, etc. Sankaracarya's own
-words in the Commentary are evamadina, after which Ast. puts a full
-stop, and agreeing with this, A.G. says that the word viddhi (know) is
-to be connected with evamadina. Hence this translation. Alternatively,
-those words have to be taken with prasrayena. Then the meaning will be,
-'Being pleased with such and other forms of humility৷৷.'-Tr.\]. Being
-pleased with humility, jnaninah, the wise ones, the teachers;
-tattva-darsinah, who have realized the Truth; upadeksyanti, will impart,
-will tell; te, you; jnanam, the Knowledge as described above. Although
-people may be wise, some of them are apt to know Truth just as it is,
-while others may not be so. Hence the alification, 'who have realized
-the Truth'. The considered view of the Lord is that Knowledge imparted
-by those who have full enlightenment becomes effective, not any other.
-That being so, the next verse also becomes appropriate:
+4.34 Viddhi, know; tat, that, the process by which It is acired; by approaching teachers pranipatena, through prostration, by lying fully streched on the ground with face downward, with prolonged salutation; pariprasnena, through iniry, as to how bondage and Liberation come, and what are Knowledge and ignorance; and sevaya, through the service of the guru. (Know it) through these and other (disciplines) \[Other disciplines such as control of the mind, body, etc. Sankaracarya's own words in the Commentary are evamadina, after which Ast. puts a full stop, and agreeing with this, A.G. says that the word viddhi (know) is to be connected with evamadina. Hence this translation. Alternatively, those words have to be taken with prasrayena. Then the meaning will be, 'Being pleased with such and other forms of humility৷৷.'-Tr.\].
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.34॥ इस प्रकारसे श्रेष्ठ बतलाया हुआ वह ज्ञान किस उपायसे मिलता है सो
-कहते हैं वह ज्ञान जिस विधिसे प्राप्त होता है वह तू जान यानी सुन आचार्यके
-समीप जाकर भलीभाँति दण्डवत् प्रणाम करनेसे एवं किस तरह बन्धन हुआ कैसे
-मुक्ति होगी विद्या क्या है अविद्या क्या है इस प्रकार ( निष्कपट भावसे )
-प्रश्न करनेसे और गुरुकी यथायोग्य सेवा करनेसे ( वह ज्ञान प्राप्त होता है
-)। अभिप्राय यह कि इस प्रकार सेवा और विनय आदिसे प्रसन्न हुए तत्त्वदर्शी
-ज्ञानी आचार्य तुझे उपर्युक्त विशेषणोंवाले ज्ञानका उपदेश करेंगे।
-ज्ञानवान् भी कोईकोई ही यथार्थ तत्त्वको जाननेवाले होते हैं सब नहीं होते।
-इसलिये ज्ञानीके साथ तत्त्वदर्शी यह विशेषण लगाया है। इससे भगवान्का यह
-अभिप्राय है कि जो यथार्थ तत्त्वको जाननेवाले होते हैं उनके द्वारा उपदेश
-किया हुआ ही ज्ञान अपने कार्यको सिद्ध करनेमें समर्थ होता है दूसरा नहीं।
+॥4.34॥ इस प्रकारसे श्रेष्ठ बतलाया हुआ वह ज्ञान किस उपायसे मिलता है सो कहते हैं वह ज्ञान जिस विधिसे प्राप्त होता है वह तू जान यानी सुन आचार्यके समीप जाकर भलीभाँति दण्डवत् प्रणाम करनेसे एवं किस तरह बन्धन हुआ कैसे मुक्ति होगी विद्या क्या है अविद्या क्या है इस प्रकार ( निष्कपट भावसे ) प्रश्न करनेसे और गुरुकी यथायोग्य सेवा करनेसे ( वह ज्ञान प्राप्त होता है )।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.34॥ यद्य् एवं प्रशस्यतरम् इदं ज्ञानं तर्हि केनोपायेन तत्-प्राप्तिर् इति
-पृच्छति **तद् एतद् इति।** ज्ञान-प्राप्तौ प्रत्यासन्नमुपायम् उपदिशति **उच्यत
-इति।** तद् विज्ञानं गुरुभ्यो विद्धि गुरवश् च
-प्रणिपातादिभिर् उपायैर् आवर्जित-चेतसो वदिष्यन्तीत्याह **तद् विद्धीति।**
-उपदेष्टृत्वम् उपदेश-कर्तृत्वम्।  
-परोक्ष-ज्ञान-मात्रेण न भवतीत्याह
-**उपदेक्ष्यन्तीति।** तद् इति प्रेप्सितं ज्ञान-साधनं गृह्यते येन विधिनेति
-शेष-दर्शनात्।  
-यद् वा येनाचार्यावर्जन-प्रकारेण तद् उपदेश-वशाद् अपेक्षितं ज्ञानं
-लभ्यते तथा तज्-ज्ञानम् आचार्येभ्यो लभस्वेत्यर्थः।  
-तद् एव स्फुटयति **आचार्या
-इति।** एवमादि-नेत्यादि-शब्देन शमादयो गृह्यन्ते एवम्-आदिना विद्धीति पूर्वेण
-संबन्धः।  
-उत्तरार्धं व्याचष्टे **प्रश्रयेणेति।** प्रश्रयो
-भक्तिश्रद्धापूर्वको निरतिशयो नतिविशेषः  
-यथोक्त-विशेषणं पूर्वोक्तेन
-प्रकारेण प्रशस्यतममित्यर्थः।  
-विशेषणस्य पौनरुक्त्यपरिहारार्थम् अर्थ-भेदं
-कथयति **ज्ञानवन्तो ऽपीति।** ज्ञानिन इत्य् उक्त्वा पुनस्तत्त्वदर्शिन इति
-ब्रुवतो भगवतो ऽभिप्रायम् आह **ये सम्यग् इति।** बहुवचनं चैतदाचार्य-विषयं
-बहुभ्यः श्रोतव्यं बहुधा चेति सामान्यन्यायाभ्यनुज्ञानार्थं न
-त्वात्म-ज्ञानम् अधिकृत्याचार्य-बहुत्वं विवक्षितम् तस्य
-तत्त्व-साक्षात्कारवद् आचार्य-मात्रोपदेशाद् एवोदय-संभवात्।
+॥4.34॥ यद्य् एवं प्रशस्यतरम् इदं ज्ञानं तर्हि केनोपायेन तत्-प्राप्तिर् इति पृच्छति **तद् एतद् इति।** ज्ञान-प्राप्तौ प्रत्यासन्नमुपायम् उपदिशति **उच्यत इति।** तद् विज्ञानं गुरुभ्यो विद्धि गुरवश् च प्रणिपातादिभिर् उपायैर् आवर्जित-चेतसो वदिष्यन्तीत्याह **तद् विद्धीति।**
+
+</details>
+
+</details>
+
+  
+प्रश्रयेण आवर्जिता आचार्या **उपदेक्ष्यन्ति** कथयिष्यन्ति **ते ज्ञानं** यथोक्त-विशेषणं **ज्ञानिनः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Being pleased with humility, jnaninah, the wise ones, the teachers; tattva-darsinah, who have realized the Truth; upadeksyanti, will impart, will tell; te, you; jnanam, the Knowledge as described above. Although people may be wise, some of them are apt to know Truth just as it is, while others may not be so.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि इस प्रकार सेवा और विनय आदिसे प्रसन्न हुए तत्त्वदर्शी ज्ञानी आचार्य तुझे उपर्युक्त विशेषणोंवाले ज्ञानका उपदेश करेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उपदेष्टृत्वम् उपदेश-कर्तृत्वम्। परोक्ष-ज्ञान-मात्रेण न भवतीत्याह **उपदेक्ष्यन्तीति।**
+
+</details>
+
+</details>
+
+  
+ज्ञानवन्तो ऽपि केचित् यथावत् तत्त्व-दर्शन-शीलाः अपरे न अतो विशिनष्टि **तत्त्व-दर्शिनः** इति।   
+ये सम्यग्-दर्शिनः तैः उपदिष्टं ज्ञानं कार्य-क्षमं भवति नेतरत् इति भगवतो मतम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence the alification, 'who have realized the Truth'. The considered view of the Lord is that Knowledge imparted by those who have full enlightenment becomes effective, not any other.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ज्ञानवान् भी कोईकोई ही यथार्थ तत्त्वको जाननेवाले होते हैं सब नहीं होते। इसलिये ज्ञानीके साथ तत्त्वदर्शी यह विशेषण लगाया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् इति प्रेप्सितं ज्ञान-साधनं गृह्यते येन विधिनेति शेष-दर्शनात्। यद् वा येनाचार्यावर्जन-प्रकारेण तद् उपदेश-वशाद् अपेक्षितं ज्ञानं लभ्यते तथा तज्-ज्ञानम् आचार्येभ्यो लभस्वेत्यर्थः। तद् एव स्फुटयति **आचार्या इति।** एवमादि-नेत्यादि-शब्देन शमादयो गृह्यन्ते एवम्-आदिना विद्धीति पूर्वेण संबन्धः। उत्तरार्धं व्याचष्टे **प्रश्रयेणेति।** प्रश्रयो भक्तिश्रद्धापूर्वको निरतिशयो नतिविशेषः  
+यथोक्त-विशेषणं पूर्वोक्तेन प्रकारेण प्रशस्यतममित्यर्थः। विशेषणस्य पौनरुक्त्यपरिहारार्थम् अर्थ-भेदं कथयति **ज्ञानवन्तो ऽपीति।** ज्ञानिन इत्य् उक्त्वा पुनस्तत्त्वदर्शिन इति ब्रुवतो भगवतो ऽभिप्रायम् आह **ये सम्यग् इति।** बहुवचनं चैतदाचार्य-विषयं बहुभ्यः श्रोतव्यं बहुधा चेति सामान्यन्यायाभ्यनुज्ञानार्थं न त्वात्म-ज्ञानम् अधिकृत्याचार्य-बहुत्वं विवक्षितम् तस्य तत्त्व-साक्षात्कारवद् आचार्य-मात्रोपदेशाद् एवोदय-संभवात्।
+
+</details>
+
+</details>
+
+  
+तथा च सति इदम् अपि समर्थं वचनम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That being so, the next verse also becomes appropriate:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इससे भगवान्का यह अभिप्राय है कि जो यथार्थ तत्त्वको जाननेवाले होते हैं उनके द्वारा उपदेश किया हुआ ही ज्ञान अपने कार्यको सिद्ध करनेमें समर्थ होता है दूसरा नहीं।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -217,5 +234,4 @@ Know this: by long prostration, by enquiry, by service, those men of wisdom who 
 तज्-ज्ञानं कैवल्य-साधनं विद्धीत्य्-अर्थः ।  
 एवं गुरूप-देशतः स्वाज्ञान-निवृत्ति-द्वारा  
 स्व-ज्ञानावाप्तिं प्रकटयति—
-</details>
 </details>

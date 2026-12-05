@@ -4,42 +4,48 @@ title = "14 सर्वमेतदृतम् मन्ये"
 
 <details><summary>शङ्करः</summary>
 
-॥10.14॥ --,**सर्वमेतत्** यथोक्तम् ऋषिभिः त्वया च एतत् **ऋतं** सत्यमेव **मन्ये; यत् मां** प्रति **वदसि** भाषसे **हे केशव।** न **हि ते** तव **भगवन्,**व्यक्तिं **प्रभवं** विदुः **न** देवाः; न दानवाः**॥ यतः त्वं देवादीनाम् आदिः; अतः --,**
-</details>
+॥10.14॥ --,**सर्वमेतत्** यथोक्तम् ऋषिभिः त्वया च एतत् **ऋतं** सत्यमेव **मन्ये; यत् मां** प्रति **वदसि** भाषसे **हे केशव।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.14॥ --,**सर्वमेतत्** यथोक्तम् ऋषिभिः त्वया च एतत् **ऋतं** सत्यमेव **मन्ये; यत् मां** प्रति **वदसि** भाषसे **हे केशव।** न **हि ते** तव **भगवन्,**व्यक्तिं **प्रभवं** विदुः **न** देवाः; न दानवाः**॥ यतः त्वं देवादीनाम् आदिः; अतः --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.14 O Kesava, manye, I accept; to be rtam, true indeed; sarvam, all;
-etat, this that has been said by sages and You; yat, which; vadasi, You
-tell, speak; mam, to Me. Hi, certainly; bhagavan, O Lord; na devah,
-neither the gods; na danavah, nor the demons; viduh, comprehend; te,
-Your; vyaktim, glory \[Prabhavam in the Commentary is the same as
-prabhavam, glory, the unalified State.\]. Since You are the origin of
-the gods and others, therefore,
+10.14 O Kesava, manye, I accept; to be rtam, true indeed; sarvam, all; etat, this that has been said by sages and You; yat, which; vadasi, You tell, speak; mam, to Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.14॥ हे केशव उपर्युक्त प्रकारसे ऋषियोंद्वारा और आपके द्वारा कही हुई
-ये सब बातें जो कि आप मुझसे कह रहे हैं; मैं सत्य मानता हूँ क्योंकि हे
-भगवन् आपकी उत्पत्तिको न देवता जानते हैं और न दानव ही जानते हैं।
+॥10.14॥ हे केशव उपर्युक्त प्रकारसे ऋषियोंद्वारा और आपके द्वारा कही हुई ये सब बातें जो कि आप मुझसे कह रहे हैं; मैं सत्य मानता हूँ क्योंकि हे भगवन् आपकी उत्पत्तिको न देवता जानते हैं और न दानव ही जानते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.14॥ ऋषिभिस् त्वया चोक्तत्वाद् उक्तं सर्वं सत्यम् एवेति मम मनीषेत्याह --
-**सर्वम् इति।** किं तद् इत्य् आशङ्क्यात्म-रूपम् इत्याह -- **यन्मामिति।**
-देवादिभिः सर्वैरुच्यमानतया त्वद्रूपे
-विशिष्ट-वक्तृ-ग्रहणमनर्थकमित्याशङ्क्याह -- **नहीति।** प्रभवो नाम प्रभावो
-निरुपाधिक-स्वभावः; यदा देवादीनाम् अपि दुर्विज्ञेयं तव रूपं तदा का कथा
-मनुष्याणाम् इत्यर्थः।
+॥10.14॥ ऋषिभिस् त्वया चोक्तत्वाद् उक्तं सर्वं सत्यम् एवेति मम मनीषेत्याह -- **सर्वम् इति।** किं तद् इत्य् आशङ्क्यात्म-रूपम् इत्याह -- **यन्मामिति।**
+
+</details>
+
+</details>
+
+न **हि ते** तव **भगवन्,**व्यक्तिं **प्रभवं** विदुः **न** देवाः; न दानवाः**॥ यतः त्वं देवादीनाम् आदिः; अतः --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hi, certainly; bhagavan, O Lord; na devah, neither the gods; na danavah, nor the demons; viduh, comprehend; te, Your; vyaktim, glory \[Prabhavam in the Commentary is the same as prabhavam, glory, the unalified State.\]. Since You are the origin of the gods and others, therefore,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+देवादिभिः सर्वैरुच्यमानतया त्वद्रूपे विशिष्ट-वक्तृ-ग्रहणमनर्थकमित्याशङ्क्याह -- **नहीति।** प्रभवो नाम प्रभावो निरुपाधिक-स्वभावः; यदा देवादीनाम् अपि दुर्विज्ञेयं तव रूपं तदा का कथा मनुष्याणाम् इत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -109,5 +115,4 @@ I believe to be true all this which Thou sayest to me; for neither the Gods nor 
 तथा दानवा अपि अस्मद्-दौरात्म्योत् पाटनेन सन्मार्गे नियोजयितुम् इति न विदुर् एव ।  
 हि शब्दो ऽवधारणार्थः ।  
 यतस् त्वद्-रूपं देवादीनाम् अपि दुर्विज्ञेयम् अतः त्वम् एव जानासीत्याह—
-</details>
 </details>

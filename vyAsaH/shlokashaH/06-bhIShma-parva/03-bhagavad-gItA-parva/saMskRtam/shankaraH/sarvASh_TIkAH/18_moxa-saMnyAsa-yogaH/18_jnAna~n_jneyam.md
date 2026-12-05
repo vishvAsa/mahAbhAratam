@@ -4,110 +4,107 @@ title = "18 ज्ञानञ् ज्ञेयम्"
 
 <details><summary>शङ्करः</summary>
 
-॥18.18॥ --,**ज्ञानं** ज्ञायते अनेन इति सर्व-विषयम् अविशेषेण उच्यते।  
-तथा **ज्ञेयं** ज्ञातव्यम्; तद् अपि सामान्येनैव सर्वम् उच्यते।  
-तथा **परिज्ञाता** उपाधि-लक्षणः अविद्याकल्पितः भोक्ता।  
-इति एतत् त्रयम् अविशेषेण सर्व-कर्मणां प्रवर्तिका **त्रिविधा** त्रि-प्रकारा कर्म-चोदना।  
-ज्ञानादीनां हि त्रयाणां संनिपाते हानोपादानादि-प्रयोजनः सर्व-कर्मारम्भः स्यात्।  
-ततः पञ्चभिः अधिष्ठानादिभिः आरब्धं वाङ्मनः-कायाश्रय-भेदेन त्रिधा राशीभूतं त्रिषु करणादिषु संगृह्यते  
-इत्य् एतत् उच्यते -- **करणं** क्रियते अनेन इति बाह्यं श्रोत्रादि; अन्तःस्थं बुद्ध्यादि; **कर्म** ईप्सिततमं कर्तुः क्रियया व्याप्यमानम्; **कर्ता** करणानां व्यापारयिता उपाधि-लक्षणः; **  
-इति त्रिविधः** त्रि-प्रकारः **कर्म-संग्रहः;** संगृह्यते अस्मिन्निति संग्रहः; कर्मणः संग्रहः  
-कर्म-संग्रहः; कर्म एषु हि त्रिषु समवैति;  
-तेन अयं त्रिविधः कर्म-संग्रहः॥  
-अथ इदानीं क्रिया-कारक-फलानां सर्वेषां गुणात्मकत्वात् सत्त्व-रजस्-तमो-गुणभेदतः  
-त्रि-विधः भेदः वक्तव्य इति आरभ्यते --,
-</details>
+॥18.18॥ --,**ज्ञानं** ज्ञायते अनेन इति सर्व-विषयम् अविशेषेण उच्यते।   
+तथा **ज्ञेयं** ज्ञातव्यम्; तद् अपि सामान्येनैव सर्वम् उच्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.18॥ --,**ज्ञानं** ज्ञायते अनेन इति सर्वविषयम् अविशेषेण उच्यते। तथा **ज्ञेयं** ज्ञातव्यम्; तदपि सामान्येनैव सर्वम् उच्यते। तथा **परिज्ञाता** उपाधिलक्षणः अविद्याकल्पितः भोक्ता। इति एतत् त्रयम् अविशेषेण सर्वकर्मणां प्रवर्तिका **त्रिविधा** त्रिप्रकारा कर्मचोदना। ज्ञानादीनां हि त्रयाणां संनिपाते हानोपादानादिप्रयोजनः सर्वकर्मारम्भः स्यात्। ततः पञ्चभिः अधिष्ठानादिभिः आरब्धं वाङ्मनःकायाश्रयभेदेन त्रिधा राशीभूतं त्रिषु करणादिषु संगृह्यते इत्येतत् उच्यते -- **करणं** क्रियते अनेन इति बाह्यं श्रोत्रादि; अन्तःस्थं बुद्ध्यादि; **कर्म** ईप्सिततमं कर्तुः क्रियया व्याप्यमानम्; **कर्ता** करणानां व्यापारयिता उपाधिलक्षणः; **इति त्रिविधः** त्रिप्रकारः **कर्मसंग्रहः;** संगृह्यते अस्मिन्निति संग्रहः; कर्मणः संग्रहः कर्मसंग्रहः; कर्म एषु हि त्रिषु समवैति; तेन अयं त्रिविधः कर्मसंग्रहः॥ अथ इदानीं क्रियाकारकफलानां सर्वेषां गुणात्मकत्वात् सत्त्वरजस्तमोगुणभेदतः त्रिविधः भेदः वक्तव्य इति आरभ्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.18 Jnanam, knowledge (-being derived in the sense of 'that through
-which something is known', jnana means knowledge concerning all things
-in general-): so also jneyam, the object of knowledge (-that also is a
-reference to all objects in general-); similarly, parijnata, the knower,
-the experiencer, a product of ignorance, who partakes of the nature of
-the limiting adjuncts;-thus, this tripartite group formed by these is
-the trividha, threefold; karma-codana, inducement ot action, inducer of
-all actions in general. For, it is when the three, viz knowledge etc.,
-combine that commencement of all actions meant either for acceptance or
-rejection \[Acceptance, rejection or indifference.\] are possible. After
-that, what are initiated by the five, viz locus etc., and are grouped in
-three ways according to the differences of their being based on speech,
-mind and body become comprehended under the three, viz instrument etc.
-This is what is being stated: Karma-sangrahah, the comprehension \[It is
-well know that actions are based on the three-instrument etc.\] of
-actions; iti, comes under; trividhah, three heads, three classes; viz
-karanam, the instrument (-derived in the sense of that through which
-anything is done-), i.e. the external (organs) (ear etc.) and the
-internal (organs) (intellect etc.); karma, the object (-derivatively
-meaning that which is most cherished by the subject and is achieved
-through an act-); and karta, the subject (agent), who employs the
-instrument etc., who partakes of the nature of the limiting adjuncts.
-Sangrahah is derived thus: that in which something is comprehended. The
-comprehension of action (karma) is karma-sangrahah. Indeed, action
-becomes included in these three. Hence is this 'threefold comprehension
-of action'. Now then, since action, instrument and result are all
-constituted by the gunas, it becomes necessary to state the three fold
-variety in them based on the differences among the gunas, viz sattva,
-rajas and tamas. Hence it is begun:
+18.18 Jnanam, knowledge (-being derived in the sense of 'that through which something is known', jnana means knowledge concerning all things in general-): so also jneyam, the object of knowledge (-that also is a reference to all objects in general-); similarly, parijnata, the knower, the experiencer, a product of ignorance, who partakes of the nature of the limiting adjuncts;-thus, this tripartite group formed by these is the trividha, threefold; karma-codana, inducement ot action, inducer of all actions in general. For, it is when the three, viz knowledge etc., combine that commencement of all actions meant either for acceptance or rejection \[Acceptance, rejection or indifference.\] are possible.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.18॥ इस प्रकार शास्त्रके आशयका उपसंहार करके अब कर्मोंका प्रवर्तक
-बतलाया जाता है --, ज्ञान -- जिसके द्वारा कोई पदार्थ जाना जाय। यहाँ ज्ञान
-शब्दसे सामान्यभावसे सर्व पदार्थविषयक ज्ञान कहा गया है। वैसे ही ज्ञेय
-अर्थात् जाननेमें आनेवाला पदार्थ; यह भी सामान्य भावसे समस्तका ही वर्णन
-है। तथा परिज्ञाता अर्थात् उपाधियुक्त अविद्याकल्पित भोक्ता; इस प्रकार जो
-यह इन तीनोंका समुदाय है; यही सामान्यभावसे समस्त कर्मोंकी प्रवर्तक तीन
-प्रकारकी कर्मचोदना है। क्योंकि उक्त ज्ञान आदि तीनोंके सम्मिलित होनेपर ही
-त्याग और ग्रहण आदि जिनके प्रयोजन हैं; ऐसे समस्त कर्मोंका आरम्भ होता है।
-अब अधिष्ठानादि पाँच हेतुओंसे जिसकी उत्पत्ति है तथा मन; वाणी और शरीररूप
-आश्रयोंके भेदसे जिसके तीन वर्ग किये गये हैं; ऐसे समस्त कर्म; करण आदि तीन
-कारकोंमें संगृहीत हैं। यह बात बतलायी जाती है -- करण -- जिसके द्वारा कर्म
-किया जाय; अर्थात् श्रोत्रादि दस बाह्य इन्द्रियाँ और बुद्धि आदि
-चार,अन्तःकरण। कर्म -- जो कर्ताका अत्यन्त इष्ट हो और क्रियाद्वारा सम्पादन
-किया जाय। कर्ता -- श्रोत्रादि करणोंको अपनेअपने व्यापारमें नियुक्त
-करनेवाला उपाधिस्वरूप जीव। इस प्रकार यह त्रिविध कर्मसंग्रह है। जिनमें कुछ
-संगृहीत किया जाय उसका नाम संग्रह है; अतः कर्मोंके संग्रहका नाम
-कर्मसंग्रह है क्योंकि इन तीन कारकोंमें ही कर्म संगृहीत है। इसलिये यह तीन
-प्रकारका कर्मसंग्रह है।
+॥18.18॥ इस प्रकार शास्त्रके आशयका उपसंहार करके अब कर्मोंका प्रवर्तक बतलाया जाता है --, ज्ञान -- जिसके द्वारा कोई पदार्थ जाना जाय। यहाँ ज्ञान शब्दसे सामान्यभावसे सर्व पदार्थविषयक ज्ञान कहा गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.18॥ शास्त्रार्थोपसंहारानन्तर्यमथेत्युक्तम् इदानीम् इति
-प्रवर्तकोपदेशापेक्षावस्थोक्ता।  
-कर्मणां; येषु विदुषां नाधिकारो ऽविदुषां
-चाधिकारस्तेषामित्यर्थः।  
-ज्ञान-शब्दस्य करण-व्युत्पत्त्या
-ज्ञानमात्रार्थत्वम् आह -- **ज्ञानम् इति।** ज्ञेय-शब्दस्यापि तद्वद् एव
-ज्ञातव्य-मात्रार्थत्वम् आह -- **तथेति।** उपाधि-लक्षणत्वं
-तत्-प्रधानत्वमुपहितत्वं तस्यावस्तुत्वार्थम् अविद्या-कल्पित-विशेषणम्।  
-एतद् एव
-त्रयं सर्व-कर्म-प्रवर्तकमित्याह -- **इत्य् एतद् इति।** सर्व-कर्मणां
-प्रवर्तकमित्य् अध्याहर्तव्यम्।  
-चोदनेति क्रियायाः प्रवर्तकं वचनम् इति
-भाष्यानुसारेण चोदना-शब्दार्थम् आह -- **प्रवर्तिकेति।** सर्व-कर्मणाम् इति
-पूर्वेण संबन्धः।  
-त्रैविध्यं ज्ञानादिना प्राग् उक्तं; कर्मणां चोदनेति
-विग्रहः।  
-तेषां सर्व-कर्म-प्रवर्तकत्वमनुभवेन साधयति -- **ज्ञानादीनाम् इति।**
-हानोपादानादीत्यादि-पदेनोपेक्षा विवक्षिता।  
-करणम् इत्यादेस्तात्पर्यम् आह --
-**तत इति।** ज्ञानादीनां प्रवर्तकत्वादित्यर्थः।  
-उक्ते ऽर्थे
-श्लोक-भागम् अवतारयति -- **इत्य् एतद् इति।** बाह्यमन्तःस्थं च द्विविधं करणं
-करण-व्युत्पत्त्या कथयति -- **करणम् इति।** उक्त-लक्षणं कर्मैव स्फुटयति --
-**कर्तुर् इति।** स्व-तन्त्रो हि कर्ता स्वातन्त्र्यं च कारकाप्रयोज्यस्य
-तत्-प्रयोक्तृत्वमित्याह -- **कर्तेति।** कथम् उक्ते त्रिविधे कर्म संगृह्यते
-तत्राह -- **कर्मेति।** कर्मणो हि प्रसिद्धं कारकाश्रयत्वम् इति भावः।
+॥18.18॥ शास्त्रार्थोपसंहारानन्तर्यमथेत्युक्तम् इदानीम् इति प्रवर्तकोपदेशापेक्षावस्थोक्ता।
+
+</details>
+
+</details>
+
+  
+तथा **परिज्ञाता** उपाधि-लक्षणः अविद्याकल्पितः भोक्ता।   
+इति एतत् त्रयम् अविशेषेण सर्व-कर्मणां प्रवर्तिका **त्रिविधा** त्रि-प्रकारा कर्म-चोदना।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After that, what are initiated by the five, viz locus etc., and are grouped in three ways according to the differences of their being based on speech, mind and body become comprehended under the three, viz instrument etc. This is what is being stated: Karma-sangrahah, the comprehension \[It is well know that actions are based on the three-instrument etc.\] of actions; iti, comes under; trividhah, three heads, three classes; viz karanam, the instrument (-derived in the sense of that through which anything is done-), i.e. the external (organs) (ear etc.) and the internal (organs) (intellect etc.); karma, the object (-derivatively meaning that which is most cherished by the subject and is achieved through an act-); and karta, the subject (agent), who employs the instrument etc., who partakes of the nature of the limiting adjuncts. Sangrahah is derived thus: that in which something is comprehended. The comprehension of action (karma) is karma-sangrahah.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसे ही ज्ञेय अर्थात् जाननेमें आनेवाला पदार्थ; यह भी सामान्य भावसे समस्तका ही वर्णन है। तथा परिज्ञाता अर्थात् उपाधियुक्त अविद्याकल्पित भोक्ता; इस प्रकार जो यह इन तीनोंका समुदाय है; यही सामान्यभावसे समस्त कर्मोंकी प्रवर्तक तीन प्रकारकी कर्मचोदना है। क्योंकि उक्त ज्ञान आदि तीनोंके सम्मिलित होनेपर ही त्याग और ग्रहण आदि जिनके प्रयोजन हैं; ऐसे समस्त कर्मोंका आरम्भ होता है। अब अधिष्ठानादि पाँच हेतुओंसे जिसकी उत्पत्ति है तथा मन; वाणी और शरीररूप आश्रयोंके भेदसे जिसके तीन वर्ग किये गये हैं; ऐसे समस्त कर्म; करण आदि तीन कारकोंमें संगृहीत हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मणां; येषु विदुषां नाधिकारो ऽविदुषां चाधिकारस्तेषामित्यर्थः। ज्ञान-शब्दस्य करण-व्युत्पत्त्या ज्ञानमात्रार्थत्वम् आह -- **ज्ञानम् इति।** ज्ञेय-शब्दस्यापि तद्वद् एव ज्ञातव्य-मात्रार्थत्वम् आह -- **तथेति।** उपाधि-लक्षणत्वं तत्-प्रधानत्वमुपहितत्वं तस्यावस्तुत्वार्थम् अविद्या-कल्पित-विशेषणम्। एतद् एव त्रयं सर्व-कर्म-प्रवर्तकमित्याह -- **इत्य् एतद् इति।** सर्व-कर्मणां प्रवर्तकमित्य् अध्याहर्तव्यम्। चोदनेति क्रियायाः प्रवर्तकं वचनम् इति भाष्यानुसारेण चोदना-शब्दार्थम् आह -- **प्रवर्तिकेति।** सर्व-कर्मणाम् इति पूर्वेण संबन्धः। त्रैविध्यं ज्ञानादिना प्राग् उक्तं; कर्मणां चोदनेति विग्रहः।
+
+</details>
+
+</details>
+
+  
+ज्ञानादीनां हि त्रयाणां संनिपाते हानोपादानादि-प्रयोजनः सर्व-कर्मारम्भः स्यात्।   
+ततः पञ्चभिः अधिष्ठानादिभिः आरब्धं वाङ्मनः-कायाश्रय-भेदेन त्रिधा राशीभूतं त्रिषु करणादिषु संगृह्यते  
+इत्य् एतत् उच्यते -- **करणं** क्रियते अनेन इति बाह्यं श्रोत्रादि; अन्तःस्थं बुद्ध्यादि; **कर्म** ईप्सिततमं कर्तुः क्रियया व्याप्यमानम्; **कर्ता** करणानां व्यापारयिता उपाधि-लक्षणः; **  
+इति त्रिविधः** त्रि-प्रकारः **कर्म-संग्रहः;** संगृह्यते अस्मिन्निति संग्रहः; कर्मणः संग्रहः  
+कर्म-संग्रहः; कर्म एषु हि त्रिषु समवैति;  
+तेन अयं त्रिविधः कर्म-संग्रहः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, action becomes included in these three. Hence is this 'threefold comprehension of action'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह बात बतलायी जाती है -- करण -- जिसके द्वारा कर्म किया जाय; अर्थात् श्रोत्रादि दस बाह्य इन्द्रियाँ और बुद्धि आदि चार,अन्तःकरण। कर्म -- जो कर्ताका अत्यन्त इष्ट हो और क्रियाद्वारा सम्पादन किया जाय। कर्ता -- श्रोत्रादि करणोंको अपनेअपने व्यापारमें नियुक्त करनेवाला उपाधिस्वरूप जीव। इस प्रकार यह त्रिविध कर्मसंग्रह है। जिनमें कुछ संगृहीत किया जाय उसका नाम संग्रह है; अतः कर्मोंके संग्रहका नाम कर्मसंग्रह है क्योंकि इन तीन कारकोंमें ही कर्म संगृहीत है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषां सर्व-कर्म-प्रवर्तकत्वमनुभवेन साधयति -- **ज्ञानादीनाम् इति।** हानोपादानादीत्यादि-पदेनोपेक्षा विवक्षिता। करणम् इत्यादेस्तात्पर्यम् आह -- **तत इति।** ज्ञानादीनां प्रवर्तकत्वादित्यर्थः। उक्ते ऽर्थे श्लोक-भागम् अवतारयति -- **इत्य् एतद् इति।** बाह्यमन्तःस्थं च द्विविधं करणं करण-व्युत्पत्त्या कथयति -- **करणम् इति।** उक्त-लक्षणं कर्मैव स्फुटयति -- **कर्तुर् इति।** स्व-तन्त्रो हि कर्ता स्वातन्त्र्यं च कारकाप्रयोज्यस्य तत्-प्रयोक्तृत्वमित्याह -- **कर्तेति।** कथम् उक्ते त्रिविधे कर्म संगृह्यते तत्राह -- **कर्मेति।** कर्मणो हि प्रसिद्धं कारकाश्रयत्वम् इति भावः।
+
+</details>
+
+</details>
+
+  
+अथ इदानीं क्रिया-कारक-फलानां सर्वेषां गुणात्मकत्वात् सत्त्व-रजस्-तमो-गुणभेदतः  
+त्रि-विधः भेदः वक्तव्य इति आरभ्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now then, since action, instrument and result are all constituted by the gunas, it becomes necessary to state the three fold variety in them based on the differences among the gunas, viz sattva, rajas and tamas. Hence it is begun:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये यह तीन प्रकारका कर्मसंग्रह है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -746,5 +743,4 @@ Knowledge, the object known, the knower, (form) the threefold impulse to action 
 यतः संप्रदानादि-कारक-त्रयं परं-परया  
 क्रिया-निर्वर्तकं न तु साक्षात्, अतः करणादि-त्रितयम् एव क्रिया-हेतुर् इति भावः ।  
 क्रिया-कारक-फलानां गुणात्मकत्वेन तद्भेदप्रकटनायावतारयति—
-</details>
 </details>

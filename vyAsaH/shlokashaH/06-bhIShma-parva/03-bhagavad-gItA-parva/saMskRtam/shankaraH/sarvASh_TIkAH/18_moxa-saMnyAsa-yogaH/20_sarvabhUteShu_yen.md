@@ -8,59 +8,56 @@ title = "20 सर्वभूतेषु येनैकम्"
 येन** ज्ञानेन **एकं भावं** वस्तु -- भाव-शब्दः वस्तु-वाची; एकम् आत्मवस्तु इत्य्-अर्थः **अव्ययं** न व्येति स्वात्मना स्व-धर्मेण वा; कूटस्थम् इत्य् अर्थः **ईक्षते** पश्यति  
 येन झानेन; तं च भावम् **अविभक्तं** प्रतिदेहं **विभक्तेषु**  
 देह-भेदेषु न विभक्तं तत् आत्मवस्तु; व्योमवत् निरन्तरम्  
-इत्यर्थः **तत् ज्ञानं** साक्षात् सम्यग्-दर्शनम् अद्वैतात्म-विषयं **सात्त्विकं विद्धि** इति॥  
-यानि द्वैत-दर्शनानि तानि असम्यग्-भूतानि राजसानि  
-तामसानि च इति न साक्षात् संसारोच्छित्तये भवन्ति --,
-</details>
+इत्यर्थः **तत् ज्ञानं** साक्षात् सम्यग्-दर्शनम् अद्वैतात्म-विषयं **सात्त्विकं विद्धि** इति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.20॥ --,**सर्वभूतेषु** अव्यक्तादिस्थावरान्तेषु भूतेषु **येन** ज्ञानेन **एकं भावं** वस्तु -- भावशब्दः वस्तुवाची; एकम् आत्मवस्तु इत्यर्थः **अव्ययं** न व्येति स्वात्मना स्वधर्मेण वा; कूटस्थम् इत्यर्थः **ईक्षते** पश्यति येन झानेन; तं च भावम् **अविभक्तं** प्रतिदेहं **विभक्तेषु** देहभेदेषु न विभक्तं तत् आत्मवस्तु; व्योमवत् निरन्तरमित्यर्थः **तत् ज्ञानं** साक्षात् सम्यग्दर्शनम् अद्वैतात्मविषयं **सात्त्विकं विद्धि** इति॥ यानि द्वैतदर्शनानि तानि असम्यग्भूतानि राजसानि तामसानि च इति न साक्षात् संसारोच्छित्तये भवन्ति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.20 Viddhi, know; tat, that; jnanam, knowledge, realization of the
-Self as non-dual, complete realization; to be sattvikam, originating
-from sattva; yena, through which knowledge; iksate, one sees; ekam, a
-single; avyayam, undecaying-that which does not undergo mutation either
-in itself or by the mutation of its alities-' i.e. eternal and
-immutable; bhavam, Entity-the word bhava is used to imply an entity-,
-i.e. the single Reality which is the Self; sarvabhutesu, in all things,
-in all things begining from the Unmanifest to the unmoving things; and
-through which knowledge one sees that Entity to be avibhaktam,
-undivided; in every body, vibhaktesu, in all the deversified things, in
-the different bodies. The idea is: that Reality which is the Self
-remains, like Space, undivided. Being based on rajas and tamas, those
-that are the dualistic philosophies are incomplete, and hence are not by
-themselves adeate for the eradication of worldly existence.
+18.20 Viddhi, know; tat, that; jnanam, knowledge, realization of the Self as non-dual, complete realization; to be sattvikam, originating from sattva; yena, through which knowledge; iksate, one sees; ekam, a single; avyayam, undecaying-that which does not undergo mutation either in itself or by the mutation of its alities-' i.e. eternal and immutable; bhavam, Entity-the word bhava is used to imply an entity-, i.e. the single Reality which is the Self; sarvabhutesu, in all things, in all things begining from the Unmanifest to the unmoving things; and through which knowledge one sees that Entity to be avibhaktam, undivided; in every body, vibhaktesu, in all the deversified things, in the different bodies. The idea is: that Reality which is the Self remains, like Space, undivided.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.20॥ पहले ( तीन श्लोकोंद्वारा ) ज्ञानके तीन भेद कहे जाते हैं।  
-  
-जिस ज्ञानके द्वारा मनुष्य; अव्यक्तसे लेकर स्थावरपर्यन्त समस्त भूतोंमें
-एकभाव -- एक आत्मवस्तु; जो कि अपने स्वरूपसे या धर्मसे कभी क्षय नहीं होता;
-ऐसा अविनाशी और कूटस्थ नित्यतत्त्व देखता है। यहाँ भाव शब्द वस्तुवाचक है।
-तथा ( जिस ज्ञानके द्वारा ) उस आत्मतत्त्वको अलगअलग प्रत्येक शरीरमें
-विभागरहित अर्थात् आकाशके समान समभावसे स्थित देखता है; उस ज्ञानको अर्थात्
-अद्वैतभावसे आत्मसाक्षात्कार कर लेनेको तू सात्त्विक ज्ञान पूर्ण ज्ञान
-जान। जो द्वैतदर्शनरूप अयथार्थ ज्ञान है; वे राजसतामस हैं; अतः वे संसारका
-उच्छेद करनेमें साक्षात् हेतु नहीं हैं।
+॥18.20॥ पहले ( तीन श्लोकोंद्वारा ) ज्ञानके तीन भेद कहे जाते हैं। जिस ज्ञानके द्वारा मनुष्य; अव्यक्तसे लेकर स्थावरपर्यन्त समस्त भूतोंमें एकभाव -- एक आत्मवस्तु; जो कि अपने स्वरूपसे या धर्मसे कभी क्षय नहीं होता; ऐसा अविनाशी और कूटस्थ नित्यतत्त्व देखता है। यहाँ भाव शब्द वस्तुवाचक है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.20॥ ज्ञानादीनां प्रत्येकं त्रैविध्यं ज्ञातव्यं प्रतिज्ञाय
-ज्ञानत्रैविध्यार्थं श्लोकत्रयमवतारयति -- **ज्ञानस्येति।** तत्र
-सात्त्विकं ज्ञानमुपन्यस्यति -- **सर्वेति।** भूतानि
-कार्यकारणात्मकान्युपाधिजातानि; अद्वितीयमखण्डैकरसं प्रत्यगात्मभूतमबाधितं
-तत्त्वं ज्ञेयत्वेन विवक्षितमित्याह -- **एकमिति।** विवक्षितमव्ययत्वं
-संक्षिपति -- **कूटस्थेति।** प्रतिदेहमविभक्तमित्युक्तं व्यनक्ति --
-**विभक्तेष्विति।** तज्ज्ञानमित्यादिव्याकरोति -- **अद्वैतेति।**
+॥18.20॥ ज्ञानादीनां प्रत्येकं त्रैविध्यं ज्ञातव्यं प्रतिज्ञाय ज्ञानत्रैविध्यार्थं श्लोकत्रयमवतारयति -- **ज्ञानस्येति।** तत्र सात्त्विकं ज्ञानमुपन्यस्यति -- **सर्वेति।**
+
+</details>
+
+</details>
+
+  
+यानि द्वैत-दर्शनानि तानि असम्यग्-भूतानि राजसानि  
+तामसानि च इति न साक्षात् संसारोच्छित्तये भवन्ति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Being based on rajas and tamas, those that are the dualistic philosophies are incomplete, and hence are not by themselves adeate for the eradication of worldly existence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा ( जिस ज्ञानके द्वारा ) उस आत्मतत्त्वको अलगअलग प्रत्येक शरीरमें विभागरहित अर्थात् आकाशके समान समभावसे स्थित देखता है; उस ज्ञानको अर्थात् अद्वैतभावसे आत्मसाक्षात्कार कर लेनेको तू सात्त्विक ज्ञान पूर्ण ज्ञान जान। जो द्वैतदर्शनरूप अयथार्थ ज्ञान है; वे राजसतामस हैं; अतः वे संसारका उच्छेद करनेमें साक्षात् हेतु नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भूतानि कार्यकारणात्मकान्युपाधिजातानि; अद्वितीयमखण्डैकरसं प्रत्यगात्मभूतमबाधितं तत्त्वं ज्ञेयत्वेन विवक्षितमित्याह -- **एकमिति।** विवक्षितमव्ययत्वं संक्षिपति -- **कूटस्थेति।** प्रतिदेहमविभक्तमित्युक्तं व्यनक्ति -- **विभक्तेष्विति।** तज्ज्ञानमित्यादिव्याकरोति -- **अद्वैतेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -228,5 +225,4 @@ That by which a man sees the one Indestructible Reality in all beings, inseparat
 प्रत्यग्-अभिन्न-ब्रह्म-तत्त्वं येन ज्ञानेनेक्षते पश्यति  
 तत्तु परमाद्वैत-प्रत्यग्-अभिन्न-ब्रह्म-ज्ञानं सात्त्विकम् इति विद्धि जानी-हीत्यर्थः ।  
 सात्त्विक-ज्ञानम् उक्त्वा राजसज्ञानमाह—
-</details>
 </details>

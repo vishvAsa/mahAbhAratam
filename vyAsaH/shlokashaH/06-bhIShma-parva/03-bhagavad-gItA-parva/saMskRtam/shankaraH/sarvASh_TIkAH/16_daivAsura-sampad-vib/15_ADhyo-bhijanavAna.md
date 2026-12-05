@@ -5,47 +5,57 @@ title = "15 आढ्योऽभिजनवानस्मि"
 <details><summary>शङ्करः</summary>
 
 ॥16.15॥ --,**आढ्यः** धनेन; **अभिजनवान्** सप्त-पुरुषं श्रोत्रियत्वादि-संपन्नः --  
-तेनापि न मम तुल्यः अस्ति कश्चित्।  
-**कः अन्यः अस्ति सदृशः** तुल्यः **मया** किं च; **यक्ष्ये** यागेनापि अन्यान् अभिभविष्यामि; **दास्यामि** नटादिभ्यः; **मोदिष्ये** हर्षं च अतिशयं प्राप्स्यामि; **  
-इति** एवम् **अज्ञान-विमोहिताः** अज्ञानेन विमोहिताः  
-विविधम् अविवेक-भावम् आपन्नाः॥
-</details>
+तेनापि न मम तुल्यः अस्ति कश्चित्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.15॥ --,**आढ्यः** धनेन; **अभिजनवान्** सप्तपुरुषं श्रोत्रियत्वादिसंपन्नः -- तेनापि न मम तुल्यः अस्ति कश्चित्। **कः अन्यः अस्ति सदृशः** तुल्यः **मया** किं च; **यक्ष्ये** यागेनापि अन्यान् अभिभविष्यामि; **दास्यामि** नटादिभ्यः; **मोदिष्ये** हर्षं च अतिशयं प्राप्स्यामि; **इति** एवम् **अज्ञानविमोहिताः** अज्ञानेन विमोहिताः विविधम् अविवेकभावम् आपन्नाः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.15 Adhyah, I am rich in wealth; abhi-janavan, high-born in respect of
-my lineage; my seven generations are endowed with Vedic learnig etc.
-From that point of view also there is none eal to me. Kah anyah, who
-else; asti, is there; sadrsah, similar; maya, to me; Besides, yaksye, I
-shall perform sacrifices; in respect of sacrifices also I shall defeat
-others. Dasyami, I shall give-to actors and others; modisye, I shall
-rejoice, and I shall derive intense joy. Iti, thus; are they
-ajnana-vimohitah, diversely deluded by non-discrimination, subject to
-various indiscrimination.
+16.15 Adhyah, I am rich in wealth; abhi-janavan, high-born in respect of my lineage; my seven generations are endowed with Vedic learnig etc. From that point of view also there is none eal to me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.15॥ मैं धनसे सम्पन्न हूँ और वंशकी अपेक्षासे अत्यन्त कुलीन हूँ;
-अर्थात् सात पीढ़ियोंसे श्रोत्रिय आदि गुणोंसे सम्पन्न हूँ। सुतरां धन और
-कुलमें भी मेरे समान दूसरा कौन है। अर्थात् कोई नहीं है। मैं यज्ञ करूँगा
-अर्थात् यज्ञद्वारा भी दूसरोंका अपमान करूँगा; नट आदिको धन दूँगा और मोद --
-अतिशय हर्षको प्राप्त होऊँगा इस प्रकार वे मनुष्य अज्ञानसे मोहित अर्थात्
-नाना प्रकारकी अविवेकभावनासे युक्त होते हैं।
+॥16.15॥ मैं धनसे सम्पन्न हूँ और वंशकी अपेक्षासे अत्यन्त कुलीन हूँ; अर्थात् सात पीढ़ियोंसे श्रोत्रिय आदि गुणोंसे सम्पन्न हूँ। सुतरां धन और कुलमें भी मेरे समान दूसरा कौन है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.15॥ विद्यावृत्तधनाभिजनैर्मत्तुल्यो नास्तीत्याह -- **आढ्य इति।**
-तथापि यागदानाभ्यां तत्फलेन वा कश्चिदधिको भविष्यतीत्याशङ्क्याह
-**किञ्चेति।** नच तेषामेषोऽभिप्रायः साधीयानित्याह -- **इत्येवमिति।**
+॥16.15॥
+
+</details>
+
+</details>
+
+  
+**कः अन्यः अस्ति सदृशः** तुल्यः **मया** किं च; **यक्ष्ये** यागेनापि अन्यान् अभिभविष्यामि; **दास्यामि** नटादिभ्यः; **मोदिष्ये** हर्षं च अतिशयं प्राप्स्यामि; **  
+इति** एवम् **अज्ञान-विमोहिताः** अज्ञानेन विमोहिताः  
+विविधम् अविवेक-भावम् आपन्नाः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Kah anyah, who else; asti, is there; sadrsah, similar; maya, to me; Besides, yaksye, I shall perform sacrifices; in respect of sacrifices also I shall defeat others. Dasyami, I shall give-to actors and others; modisye, I shall rejoice, and I shall derive intense joy. Iti, thus; are they ajnana-vimohitah, diversely deluded by non-discrimination, subject to various indiscrimination.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् कोई नहीं है। मैं यज्ञ करूँगा अर्थात् यज्ञद्वारा भी दूसरोंका अपमान करूँगा; नट आदिको धन दूँगा और मोद -- अतिशय हर्षको प्राप्त होऊँगा इस प्रकार वे मनुष्य अज्ञानसे मोहित अर्थात् नाना प्रकारकी अविवेकभावनासे युक्त होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्यावृत्तधनाभिजनैर्मत्तुल्यो नास्तीत्याह -- **आढ्य इति।** तथापि यागदानाभ्यां तत्फलेन वा कश्चिदधिको भविष्यतीत्याशङ्क्याह **किञ्चेति।** नच तेषामेषोऽभिप्रायः साधीयानित्याह -- **इत्येवमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -152,5 +162,4 @@ various indiscrimination.
 यज्ञ-दानादि-कर्तृभ्यो ऽधिकां प्रतिष्ठामारोढुं यक्ष्ये ; अहं नट-विटगायकेभ्यो दास्यामि स्वार्जितं धनम् ; एतादृश-संपदा मत्तुल्यो नास्तीति मोदिष्य इत्यज्ञानेन विमोहिताः ।  
 वैदिका अप्य् एवं मुह्यन्तीत्यर्थः ।  
 कृत्याकृत्य्–अविवेक-विकलानां परम-फलं प्रकटयति—
-</details>
 </details>

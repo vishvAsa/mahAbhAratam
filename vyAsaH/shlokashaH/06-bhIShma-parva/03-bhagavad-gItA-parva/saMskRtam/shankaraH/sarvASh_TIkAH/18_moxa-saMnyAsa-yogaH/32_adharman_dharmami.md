@@ -7,40 +7,29 @@ title = "32 अधर्मन् धर्ममिति"
 ॥18.32॥ --,**अधर्मं** प्रतिषिद्धं **धर्मं** विहितम् **इति या मन्यते** जानाति **  
 तमसा आवृता** सती; **सर्वार्थान्** सर्वान् एव  
 ज्ञेय-पदार्थान् **विपरीतांश् च** विपरीतान् एव विजानाति; **बुद्धिः सा पार्थ; तामसी**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.32॥ --,**अधर्मं** प्रतिषिद्धं **धर्मं** विहितम् **इति या मन्यते** जानाति **तमसा आवृता** सती; **सर्वार्थान्** सर्वानेव ज्ञेयपदार्थान् **विपरीतांश्च** विपरीतानेव विजानाति; **बुद्धिः सा पार्थ; तामसी**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.32 O Partha, sa, that; buddhih, intellect; tamasi, is born of tamas;
-ya, which; tamasavrta, being covered by darkness; manyate, considers,
-understands; adharmam, vice, what is prohibited; iti, as; dharmam,
-virtue, what is prescribed; and ca, verily; perceives sarvarthan, all
-things, all objects of knowledge without exception; viparitan, contrary
-to what they are.
+18.32 O Partha, sa, that; buddhih, intellect; tamasi, is born of tamas; ya, which; tamasavrta, being covered by darkness; manyate, considers, understands; adharmam, vice, what is prohibited; iti, as; dharmam, virtue, what is prescribed; and ca, verily; perceives sarvarthan, all things, all objects of knowledge without exception; viparitan, contrary to what they are.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.32॥ हे पार्थ जो तमोगुणसे आवृत हुई बुद्धि अधर्मको -- निषिद्ध
-कार्यको; धर्म मान लेती है; यानी शास्त्रविहित मान लेती है; तथा जाननेयोग्य
-अन्यान्य समस्त पदार्थोंको भी; जो विपरीत ही समझती है; वह तामसी है।
+॥18.32॥ हे पार्थ जो तमोगुणसे आवृत हुई बुद्धि अधर्मको -- निषिद्ध कार्यको; धर्म मान लेती है; यानी शास्त्रविहित मान लेती है; तथा जाननेयोग्य अन्यान्य समस्त पदार्थोंको भी; जो विपरीत ही समझती है; वह तामसी है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.32॥ धर्म-शब्दो नपुंसक-लिङ्गो ऽपीत्य्-अभिप्रेत्य धर्ममित्य् उक्तम्।  
-तमसावृता
-अविवेकेन वेष्टितेत्यर्थः।  
-कार्याकार्यादीनुक्तान् अनुक्तांश् च संग्रहीतुं
-सर्वार्थानित्युक्तं तद् व्याचष्टे -- **सर्वान् एवेति।** विपरीतांश् चेति
-च कारम् अवधारणे गृहीत्वा विपरीतानेवेत्य् उक्तम्।
+॥18.32॥ धर्म-शब्दो नपुंसक-लिङ्गो ऽपीत्य्-अभिप्रेत्य धर्ममित्य् उक्तम्। तमसावृता अविवेकेन वेष्टितेत्यर्थः। कार्याकार्यादीनुक्तान् अनुक्तांश् च संग्रहीतुं सर्वार्थानित्युक्तं तद् व्याचष्टे -- **सर्वान् एवेति।** विपरीतांश् चेति च कारम् अवधारणे गृहीत्वा विपरीतानेवेत्य् उक्तम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -92,5 +81,4 @@ That which, enveloped in darkness, sees adharma as dharma and all things pervert
 अधर्मम् इति ।  
 हे पार्थ ! शास्त्रप्रतिषिद्धमधर्मं शास्त्र-विहितं धर्मम् इति सर्वानैव ज्ञेय-पदार्थान् विपरीतान् या बुद्धिस् तमसा ऽऽवृता सती मन्यते सा बुद्धिः तामसी ।  
 इदानीं धृतेस्त्रैविध्यमाचष्टे—धृत्येति त्रिभिः ।
-</details>
 </details>

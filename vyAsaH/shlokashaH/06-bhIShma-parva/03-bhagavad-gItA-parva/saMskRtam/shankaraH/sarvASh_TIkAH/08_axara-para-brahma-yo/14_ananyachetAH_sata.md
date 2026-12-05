@@ -4,60 +4,102 @@ title = "14 अनन्यचेताः सततम्"
 
 <details><summary>शङ्करः</summary>
 
-॥8.14॥ --,**अनन्य-चेताः** न अन्य-विषये चेतः यस्य सो ऽयम् अनन्य-चेताः योगी **सततं** सर्वदा **यः मां** परमेश्वरं **स्मरति नित्यशः।** सततम् इति नैरन्तर्यम् उच्यते नित्यशः  
-इति दीर्घ-कालत्वम् उच्यते।  
-न षण्मासं संवत्सरं वा किं तर्हि यावज्-जीवं नैरन्तर्येण यः मां स्मरतीत्यर्थः।  
-**तस्य** योगिनः **अहं सुलभः** सुखेन लभ्यः हे **पार्थ  
-नित्य-युक्तस्य** सदा समाहित-चित्तस्य **योगिनः।** यतः  
-एवम् अतः अनन्य-चेताः सन् मयि सदा समाहितः भवेत्॥  
-तव सौलभ्येन किं स्यात् इत्युच्यते श्रृणु तत् मम सौलभ्येन यत् भवति --,
-</details>
+॥8.14॥ --,**अनन्य-चेताः** न अन्य-विषये चेतः यस्य सो ऽयम् अनन्य-चेताः योगी **सततं** सर्वदा **यः मां** परमेश्वरं **स्मरति नित्यशः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.14॥ --,**अनन्यचेताः** न अन्यविषये चेतः यस्य सोऽयम् अनन्यचेताः योगी **सततं** सर्वदा **यः मां** परमेश्वरं **स्मरति नित्यशः।** सततम् इति नैरन्तर्यम् उच्यते नित्यशः इति दीर्घकालत्वम् उच्यते। न षण्मासं संवत्सरं वा किं तर्हि यावज्जीवं नैरन्तर्येण यः मां स्मरतीत्यर्थः। **तस्य** योगिनः **अहं सुलभः** सुखेन लभ्यः हे **पार्थ नित्ययुक्तस्य** सदा समाहितचित्तस्य **योगिनः।** यतः एवम् अतः अनन्यचेताः सन् मयि सदा समाहितः भवेत्॥ तव सौलभ्येन किं स्यात् इत्युच्यते श्रृणु तत् मम सौलभ्येन यत् भवति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.14 Partha, O son of Prtha, tasya yoginah, to that yogi;
-nitya-yuktasya, of constant concentration, who is ever absorbed (in
-God); and ananya-cetah, of single-minded attention, a yogi whose mind is
-not drawn to any other object; yah, who; smarati, remembers; mam, Me,
-the supreme God; satatam, uninteruptedly; and nityasah, for long-. By
-satatam, uninterrupteldy, is meant 'without any break'. By niryasah, is
-meant along duration. Not six months, nor even a year! What then; The
-meaning is: He who remembers Me for his whole life, continuously. To
-that yogi aham, I; am sulabhah, easy of attainment. Since this is so,
-therefore one should remain ever absorbed in Me, with mind given to
-nothing else. 'What follows from Your being easy of attainment;' This is
-being answered: 'Hear what follows from My being easy of attainment.'
+8.14 Partha, O son of Prtha, tasya yoginah, to that yogi; nitya-yuktasya, of constant concentration, who is ever absorbed (in God); and ananya-cetah, of single-minded attention, a yogi whose mind is not drawn to any other object; yah, who; smarati, remembers; mam, Me, the supreme God; satatam, uninteruptedly; and nityasah, for long-. By satatam, uninterrupteldy, is meant 'without any break'.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.14॥ तथा --, अनन्यचित्तवाला अर्थात् जिसका चित्त अन्य किसी भी विषयका
-चिन्तन नहीं करता ऐसा जो योगी सर्वदा निरन्तर प्रतिदिन मुझ परमेश्वरका
-स्मरण किया करता है। यहाँ सततम् इस शब्दसे निरन्तरताका कथन है और नित्यशः
-इस शब्दसे दीर्घकालका कथन है अतः यह समझना चाहिये कि छः महीने या एक वर्ष
-ही नहीं किंतु जीवनपर्यन्त जो निरन्तर मेरा स्मरण करता है। हे पार्थ उस
-नित्यसमाधिस्थ योगीके लिये मैं सुलभ हूँ। अर्थात् उसको मैं अनायास प्राप्त
-हो जाता हूँ। जब कि यह बात है इसलिये ( मनुष्यको ) अनन्य चित्तवाला होकर
-सदा ही मुझमें समाहितचित्त रहना चाहिये।
+॥8.14॥ तथा --, अनन्यचित्तवाला अर्थात् जिसका चित्त अन्य किसी भी विषयका चिन्तन नहीं करता ऐसा जो योगी सर्वदा निरन्तर प्रतिदिन मुझ परमेश्वरका स्मरण किया करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.14॥ ननु वायु-निरोध-विधुराणाम् उदीरितया रीत्या
-स्वेच्छा-प्रयुक्तोत्क्रमणा-संभवाद् दुर्लभा परमा गतिर् आपतेद् इति तत्राह --
-**किञ्चेति।** इतश् च भगवद्-अनुस्मरणे प्रयतितव्यमित्य् अर्थः।  
-सततं नित्यश इति
-विशेषणयोरपुनर्-उक्तत्वम् आह -- **सततम् इत्य्-आदिना।** उक्तमेवापौनरुक्त्यं
-व्यक्तीकरोति -- **नेत्यादिना।** जितासुरिच्छया देहं त्यजति तद् इतरस् तु
-कर्म-क्षयेणैवेति विशेषं विवक्षयन्नाह -- **यत इति।** अनन्य-चेतसं
-समाहित-चेतसं प्रतीश्वरस्य सौलभ्यम् एवमित्युच्यते।
+॥8.14॥
+
+</details>
+
+</details>
+
+सततम् इति नैरन्तर्यम् उच्यते नित्यशः  
+इति दीर्घ-कालत्वम् उच्यते।   
+न षण्मासं संवत्सरं वा किं तर्हि यावज्-जीवं नैरन्तर्येण यः मां स्मरतीत्यर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By niryasah, is meant along duration. Not six months, nor even a year!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ सततम् इस शब्दसे निरन्तरताका कथन है और नित्यशः इस शब्दसे दीर्घकालका कथन है अतः यह समझना चाहिये कि छः महीने या एक वर्ष ही नहीं किंतु जीवनपर्यन्त जो निरन्तर मेरा स्मरण करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु वायु-निरोध-विधुराणाम् उदीरितया रीत्या स्वेच्छा-प्रयुक्तोत्क्रमणा-संभवाद् दुर्लभा परमा गतिर् आपतेद् इति तत्राह -- **किञ्चेति।** इतश् च भगवद्-अनुस्मरणे प्रयतितव्यमित्य् अर्थः। सततं नित्यश इति विशेषणयोरपुनर्-उक्तत्वम् आह -- **सततम् इत्य्-आदिना।** उक्तमेवापौनरुक्त्यं व्यक्तीकरोति -- **नेत्यादिना।** जितासुरिच्छया देहं त्यजति तद् इतरस् तु कर्म-क्षयेणैवेति विशेषं विवक्षयन्नाह -- **यत इति।**
+
+</details>
+
+</details>
+
+  
+**तस्य** योगिनः **अहं सुलभः** सुखेन लभ्यः हे **पार्थ  
+नित्य-युक्तस्य** सदा समाहित-चित्तस्य **योगिनः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What then; The meaning is: He who remembers Me for his whole life, continuously. To that yogi aham, I; am sulabhah, easy of attainment.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे पार्थ उस नित्यसमाधिस्थ योगीके लिये मैं सुलभ हूँ। अर्थात् उसको मैं अनायास प्राप्त हो जाता हूँ।
+
+</details>
+
+</details>
+
+यतः  
+एवम् अतः अनन्य-चेताः सन् मयि सदा समाहितः भवेत्॥   
+तव सौलभ्येन किं स्यात् इत्युच्यते श्रृणु तत् मम सौलभ्येन यत् भवति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since this is so, therefore one should remain ever absorbed in Me, with mind given to nothing else. 'What follows from Your being easy of attainment;' This is being answered: 'Hear what follows from My being easy of attainment.'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जब कि यह बात है इसलिये ( मनुष्यको ) अनन्य चित्तवाला होकर सदा ही मुझमें समाहितचित्त रहना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनन्य-चेतसं समाहित-चेतसं प्रतीश्वरस्य सौलभ्यम् एवमित्युच्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -321,5 +363,4 @@ Whoso constantly thinks of Me and long, to him I am easily accessible, O son of 
 ऽति मृत्युम् एति’ ‘तरति शोकम् आत्म-वित्’ ‘गुहा-ग्रन्थिभ्यो विमुक्तो ऽमृतो भवति’ इत्यादि-श्रुतेः ।  
 अतस् ते सम्यग्-ज्ञान-फलात्मकत्वेन परमां सर्वोत्कृष्टं सिद्धिं मत्-स्वरूपावस्थान-लक्षणां मुक्तिं गताः प्राप्ताः, नान्यथेत्यर्थः ।  
 ‘न च पुनर्-आवर्तते१’ इति श्रुत्या ब्रह्म-लोक-गामिनाम् अप्य् अपुनर्-आवृत्ति-दर्शनात् त्वत्-प्राप्तेर् अपि तत् तुल्यत्वात् तयोः को विशेष इत्य् एवं प्राप्ते, तत्रोच्यते—
-</details>
 </details>

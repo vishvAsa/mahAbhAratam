@@ -4,45 +4,76 @@ title = "08 न तु"
 
 <details><summary>शङ्करः</summary>
 
-॥11.8॥ --,**न तु मां** विश्व-रूप-धरं **शक्यसे द्रष्टुम् अनेनैव** प्राकृतेन **स्व-चक्षुषा** स्वकीयेन चक्षुषा।  
-येन तु शक्यसे द्रष्टुं दिव्येन; तत् **दिव्यं ददामि ते** तुभ्यं **चक्षुः।** तेन **पश्य मे योगम्** **ऐश्वरम्** ईश्वरस्य मम ऐश्वरं योगं  
-योग-शक्त्य्-अतिशयम् इत्य् अर्थः॥**संजय उवाच --,**
-</details>
+॥11.8॥ --,**न तु मां** विश्व-रूप-धरं **शक्यसे द्रष्टुम् अनेनैव** प्राकृतेन **स्व-चक्षुषा** स्वकीयेन चक्षुषा।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.8॥ --,**न तु मां** विश्वरूपधरं **शक्यसे द्रष्टुम् अनेनैव** प्राकृतेन **स्वचक्षुषा** स्वकीयेन चक्षुषा। येन तु शक्यसे द्रष्टुं दिव्येन; तत् **दिव्यं ददामि ते** तुभ्यं **चक्षुः।** तेन **पश्य मे योगम्** **ऐश्वरम्** ईश्वरस्य मम ऐश्वरं योगं योगशक्त्यतिशयम् इत्यर्थः॥**संजय उवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.8 Tu, but; na sakyase, you are not able; drastum, to see; mam, Me,
-who have assumed the Cosmic form; eva, merely; anena, with this natural;
-sva-caksusa, eye of yours. However, dadami, I grant; te, you; the
-divyam, supernatural; caksuh, eye, by which supernatural eye you shall
-be able to see Pasya, behold with that; me, My, God's aisvaram, divine;
-yogam, Yoga, i.e. the superabundance of the power of Yoga \[The power of
-accomplishing the impossible.-M.S.\].
+11.8 Tu, but; na sakyase, you are not able; drastum, to see; mam, Me, who have assumed the Cosmic form; eva, merely; anena, with this natural; sva-caksusa, eye of yours.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.8॥ किंतु --, तू मुझ विश्वरूपधारी परमेश्वरको अपने इन प्राकृत
-नेत्रोंसे नहीं देख सकेगा। जिन दिव्य नेत्रोंद्वारा तू मुझे देख सकेगा; वे
-दिव्य नेत्र ( मैं ) तुझे देता हूँ; उनके द्वारा तू मुझ ईश्वरके ऐश्वर्य और
-योगको अर्थात् अतिशय योगसामर्थ्यको देख।  
-  
-,
+॥11.8॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.8॥ मन्यसे यदीत्युक्तमनुवदति -- **किंत्विति।** सप्रपञ्चमनवच्छिन्नं
-मां स्वचक्षुषा न शक्नोषि द्रष्टुमित्याह -- **नत्विति।** कथं तर्हि त्वां
-द्रष्टुं शक्नुयामित्याशङ्क्याह -- **येनेति।** दिव्यस्य चक्षुषो
-वक्ष्यमाणयोगशक्त्यतिशयदर्शने विनियोगं दर्शयति -- **तेनेति।**
+॥11.8॥ मन्यसे यदीत्युक्तमनुवदति -- **किंत्विति।** सप्रपञ्चमनवच्छिन्नं मां स्वचक्षुषा न शक्नोषि द्रष्टुमित्याह -- **नत्विति।**
+
+</details>
+
+</details>
+
+  
+येन तु शक्यसे द्रष्टुं दिव्येन; तत् **दिव्यं ददामि ते** तुभ्यं **चक्षुः।** तेन **पश्य मे योगम्** **ऐश्वरम्** ईश्वरस्य मम ऐश्वरं योगं  
+योग-शक्त्य्-अतिशयम् इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+However, dadami, I grant; te, you; the divyam, supernatural; caksuh, eye, by which supernatural eye you shall be able to see Pasya, behold with that; me, My, God's aisvaram, divine; yogam, Yoga, i.e. the superabundance of the power of Yoga \[The power of accomplishing the impossible.-M.S.\].
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किंतु --, तू मुझ विश्वरूपधारी परमेश्वरको अपने इन प्राकृत नेत्रोंसे नहीं देख सकेगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं तर्हि त्वां द्रष्टुं शक्नुयामित्याशङ्क्याह -- **येनेति।**
+
+</details>
+
+</details>
+
+**संजय उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिन दिव्य नेत्रोंद्वारा तू मुझे देख सकेगा; वे दिव्य नेत्र ( मैं ) तुझे देता हूँ; उनके द्वारा तू मुझ ईश्वरके ऐश्वर्य और योगको अर्थात् अतिशय योगसामर्थ्यको देख।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दिव्यस्य चक्षुषो वक्ष्यमाणयोगशक्त्यतिशयदर्शने विनियोगं दर्शयति -- **तेनेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -119,5 +150,4 @@ Thou art not indeed able to see Me with this thy eye alone; I give thee a divine
 येन दिव्य-चक्षुषा मां द्रष्टुं प्रभवसि, तादृशं मद्-दर्शन-क्षमं दिव्यं ज्ञानात्मकं चक्षुः ते तुभ्यम् अहं ददामि ।  
 तेन दिव्येन चक्षुषा मे ममैश्वरं योगं युक्तिम-घटित-घटना-चातुर्यं पश्य ।  
 इमं वृत्तान्तं धृतराष्ट्राय संजय उवाच—एवमिति षड्भिः ।
-</details>
 </details>

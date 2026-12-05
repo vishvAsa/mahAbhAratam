@@ -5,59 +5,72 @@ title = "39 वायुर्यमोऽग्निर्वरुणः"
 <details><summary>शङ्करः</summary>
 
 ॥11.39॥ --,**वायुः** त्वं **यम**श्च **अग्निः वरुणः** अपां पतिः **शशाङ्कः** चन्द्रमाः **प्रजापतिः** **  
-त्वं** कश्यपादिः **प्रपितामहश् च** पितामहस्यापि पिता प्रपितामहः; ब्रह्मणो ऽपि पिता इत्यर्थः।  
-**नमो नमः ते** तुभ्यम् **अस्तु सहस्र-कृत्वः।  
-पुनश् च भूयो ऽपि नमो नमः ते।** बहुशो नमस्कार-क्रियाभ्यासावृत्ति-गणनं कृत्वसुचा उच्यते।  
-पुनश् च भूयो ऽपि इति श्रद्धाभक्त्य्-अतिशयात् अपरितोषम् आत्मनः दर्शयति॥  
-तथा --,
-</details>
+त्वं** कश्यपादिः **प्रपितामहश् च** पितामहस्यापि पिता प्रपितामहः; ब्रह्मणो ऽपि पिता इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.39॥ --,**वायुः** त्वं **यम**श्च **अग्निः वरुणः** अपां पतिः **शशाङ्कः** चन्द्रमाः **प्रजापतिः** **त्वं** कश्यपादिः **प्रपितामहश्च** पितामहस्यापि पिता प्रपितामहः; ब्रह्मणोऽपि पिता इत्यर्थः। **नमो नमः ते** तुभ्यम् **अस्तु सहस्रकृत्वः। पुनश्च भूयोऽपि नमो नमः ते।** बहुशो नमस्कारक्रियाभ्यासावृत्तिगणनं कृत्वसुचा उच्यते। पुनश्च भूयोऽपि इति श्रद्धाभक्त्यतिशयात् अपरितोषम् आत्मनः दर्शयति॥ तथा --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.39 You are vayuh, Air; yamah, Death; and agnih, Fire; varunah, the
-god of the waters; sasankah, the moon; prajapatih, the Lord of the
-creatures- Kasyapa and others \[See note on p.2.-Tr.\]; and
-pra-pitamahah, the Great-grandfather, i.e. the Father ever of Brahma
-(Hiranyagarbha). Namo, salutations; namah, salutation; astu, be; te, to
-You; sahasra-krtvah, a thousand times. Punah ca bhuyah api namo te,
-salutation to You again and again; namah, salutation! The suffix
-krtvasuc (after sahasra) indicates performance and repetition of the act
-of salutation a number of times. The words punah ca bhuyah api (again
-and again) indicate his own dissatisfaction \[Dissatisfaction with only
-a few salutations.\] owing to abundance of reverence and devotion. So
-also,
+11.39 You are vayuh, Air; yamah, Death; and agnih, Fire; varunah, the god of the waters; sasankah, the moon; prajapatih, the Lord of the creatures- Kasyapa and others \[See note on p.2.-Tr.\]; and pra-pitamahah, the Great-grandfather, i.e. the Father ever of Brahma (Hiranyagarbha).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.39॥ तथा --, आप ही वायु; यम; अग्नि; जलके राजा वरुण; चन्द्रमा और
-कश्यपादि प्रजापति हैं और आप ही पितामहके भी पिता प्रपितामह हैं अर्थात्
-ब्रह्माके भी पिता हैं। आपको हजारों बार नमस्कार हो; नमस्कार हो फिर भी
-बारंबार आपको नमस्कार हो; नमस्कार हो। सहस्र शब्दसे कृत्वसुच् प्रत्यय कर
-देनेसे अनेकोंबार नमस्कार क्रियाके अभ्यास और आवृत्तिकी गणनाका प्रतिपादन
-हो जाता है परंतु फिर भी पुनश्च भूयोऽपि इन शब्दोंसे अर्जुन अतिशय श्रद्धा
-और भक्तिके कारण नमस्कार करताकरता मैं तृप्त नहीं हुआ हूँ ऐसा अपना भाव
-दिखलाता है।  
-  
-,
+॥11.39॥ तथा --, आप ही वायु; यम; अग्नि; जलके राजा वरुण; चन्द्रमा और कश्यपादि प्रजापति हैं और आप ही पितामहके भी पिता प्रपितामह हैं अर्थात् ब्रह्माके भी पिता हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.39॥ तस्य सर्वात्मत्वे हेत्वन्तरमाह -- **किञ्चेति।**
-कश्यपादिरित्यादिशब्देन विराड्दक्षादयो गृह्यन्ते। पितामहो ब्रह्मा तस्य
-पिता सूत्रात्मान्तर्यामी चेत्याह -- **ब्रह्मणोऽपीति।**
-सर्वदेवतास्त्वमेवेत्युक्ते फलितमाह -- **नम इति।** सहस्रकृत्व इति
-कृत्वसुचो विवक्षितमर्थमाह -- **बहुश इति।** पुनरुक्तितात्पर्यमाह --
-**पुनश्चेति।** श्रद्धाभक्त्योरतिशयात्कृतेऽपि नमस्कारे परितोषाभावो
-बुद्धेरात्मनोऽलंप्रत्ययराहित्यं तद्दर्शनार्थं पुनरुक्तिरित्यर्थः।
+॥11.39॥ तस्य सर्वात्मत्वे हेत्वन्तरमाह -- **किञ्चेति।** कश्यपादिरित्यादिशब्देन विराड्दक्षादयो गृह्यन्ते। पितामहो ब्रह्मा तस्य पिता सूत्रात्मान्तर्यामी चेत्याह -- **ब्रह्मणोऽपीति।**
+
+</details>
+
+</details>
+
+  
+**नमो नमः ते** तुभ्यम् **अस्तु सहस्र-कृत्वः।  
+पुनश् च भूयो ऽपि नमो नमः ते।** बहुशो नमस्कार-क्रियाभ्यासावृत्ति-गणनं कृत्वसुचा उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Namo, salutations; namah, salutation; astu, be; te, to You; sahasra-krtvah, a thousand times. Punah ca bhuyah api namo te, salutation to You again and again; namah, salutation! The suffix krtvasuc (after sahasra) indicates performance and repetition of the act of salutation a number of times.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आपको हजारों बार नमस्कार हो; नमस्कार हो फिर भी बारंबार आपको नमस्कार हो; नमस्कार हो। सहस्र शब्दसे कृत्वसुच् प्रत्यय कर देनेसे अनेकोंबार नमस्कार क्रियाके अभ्यास और आवृत्तिकी गणनाका प्रतिपादन हो जाता है परंतु फिर भी पुनश्च भूयोऽपि इन शब्दोंसे अर्जुन अतिशय श्रद्धा और भक्तिके कारण नमस्कार करताकरता मैं तृप्त नहीं हुआ हूँ ऐसा अपना भाव दिखलाता है।  
+  
+,
+
+</details>
+
+</details>
+
+  
+पुनश् च भूयो ऽपि इति श्रद्धाभक्त्य्-अतिशयात् अपरितोषम् आत्मनः दर्शयति॥   
+तथा --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The words punah ca bhuyah api (again and again) indicate his own dissatisfaction \[Dissatisfaction with only a few salutations.\] owing to abundance of reverence and devotion. So also,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वदेवतास्त्वमेवेत्युक्ते फलितमाह -- **नम इति।** सहस्रकृत्व इति कृत्वसुचो विवक्षितमर्थमाह -- **बहुश इति।** पुनरुक्तितात्पर्यमाह -- **पुनश्चेति।** श्रद्धाभक्त्योरतिशयात्कृतेऽपि नमस्कारे परितोषाभावो बुद्धेरात्मनोऽलंप्रत्ययराहित्यं तद्दर्शनार्थं पुनरुक्तिरित्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -155,5 +168,4 @@ Thou art Vâyu, Yama, Agni, Varuna, the Moon, Prajâpati, and the Great Grand-Fa
 सहस्र-कृत्वः ते तुभ्यं नमो नमो ऽस्तु ।  
 पुनश् च भूयो ऽपि नमो नमस्त इति श्रद्धा-भक्त्य्-अतिशय-ख्यापनार्थम् ।  
 प्रकारान्तरेण भगवद्-भावम् अनुभूय स्वाभिमुखी-करणाय प्रह्वीभावं करोति—
-</details>
 </details>

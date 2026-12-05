@@ -4,56 +4,73 @@ title = "33 किम् पुनर्ब्राह्मणाः"
 
 <details><summary>शङ्करः</summary>
 
-॥9.33॥ --,**किं पुनः ब्राह्मणाः पुण्याः** पुण्य-योनयः **भक्ताः राजर्षयः तथा** राजानश् च ते ऋषयश् च इति राजर्षयः।  
-यतः एवम्; अतः **अनित्यं** क्षण-भङ्गुरम् **असुखं** च सुख-वर्जितम्  
-**इमं लोकं** मनुष्य-लोकं **प्राप्य**  
-पुरुषार्थ-साधनं दुर्लभं मनुष्यत्वं लब्ध्वा  
-**भजस्व** सेवस्व **माम्**॥  
-कथम् --,
-</details>
+॥9.33॥ --,**किं पुनः ब्राह्मणाः पुण्याः** पुण्य-योनयः **भक्ताः राजर्षयः तथा** राजानश् च ते ऋषयश् च इति राजर्षयः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.33॥ --,**किं पुनः ब्राह्मणाः पुण्याः** पुण्ययोनयः **भक्ताः राजर्षयः तथा** राजानश्च ते ऋषयश्च इति राजर्षयः।  
-यतः एवम्; अतः **अनित्यं** क्षणभङ्गुरम् **असुखं** च सुखवर्जितम्  
-**इमं लोकं** मनुष्यलोकं **प्राप्य**  
-पुरुषार्थसाधनं दुर्लभं मनुष्यत्वं लब्ध्वा  
-**भजस्व** सेवस्व **माम्**॥ कथम् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.33 Kim punah, what to speak of; the punyah brahmanah, holy Bramanas,
-of sacred birth; tatha, as also; of the bhaktah, devout; rajarsayah,
-kind-sages-those who are kings and, at the same time, sages! Since this
-is so, therefore, prapya, having come; imam, to this; anityam,
-ephemeral, ever changeful; and asukham, miserable, unhappy; lokam,
-world, the human world-having attained this human life which is a means
-to Liberation; bhajasva, do you worship, devoted yourself; mam to Me.
-How;
+9.33 Kim punah, what to speak of; the punyah brahmanah, holy Bramanas, of sacred birth; tatha, as also; of the bhaktah, devout; rajarsayah, kind-sages-those who are kings and, at the same time, sages!
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.33॥ फिर जो पुण्ययोनि ब्राह्मण और राजर्षि भक्त हैं उनका तो कहना ही
-क्या है जो राजा भी हों और ऋषि भी हों; वे राजर्षि कहलाते हैं। क्योंकि यह
-बात है; इसलिये इस अनित्य; क्षणभङ्गुर और सुखरहित मनुष्यलोकको पाकर अर्थात्
-परम पुरुषार्थके साधनरूप दुर्लभ मनुष्यशरीरको पाकर मुझ ईश्वरका ही भजन कर
--- मेरी ही सेवा कर।
+॥9.33॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.33॥ यदि पाप-योनिः पापाचारश् च त्वद्-भक्त्या परां गतिं गच्छति तर्हि
-किम् उत्तम-जाति-निमित्तेन संन्यासादिना  
-किं वा सद्-वृत्तेनेत्याशङ्क्याह --
-**किं पुनर् इति।** उत्तम् अजातिमतां ब्राह्मणादीनामतिशयेन परा गतिर्यतो
-लभ्यते ऽतो भगवद्-भजनं तैरेकान्तेन विधातव्यमित्याह -- **यत इति।**
-मनुष्य-देहातिरिक्तेषु पश्वादि-देहेषु  
-भगवद्-भजन-योग्यताभावात् प्राप्ते
-मनुष्यत्वे तद् भजने प्रयतितव्यमित्याह -- **दुर्लभम् इति।**
+॥9.33॥ यदि पाप-योनिः पापाचारश् च त्वद्-भक्त्या परां गतिं गच्छति तर्हि किम् उत्तम-जाति-निमित्तेन संन्यासादिना  
+किं वा सद्-वृत्तेनेत्याशङ्क्याह -- **किं पुनर् इति।** उत्तम् अजातिमतां ब्राह्मणादीनामतिशयेन परा गतिर्यतो लभ्यते ऽतो भगवद्-भजनं तैरेकान्तेन विधातव्यमित्याह -- **यत इति।** मनुष्य-देहातिरिक्तेषु पश्वादि-देहेषु  
+भगवद्-भजन-योग्यताभावात् प्राप्ते मनुष्यत्वे तद् भजने प्रयतितव्यमित्याह -- **दुर्लभम् इति।**
+
+</details>
+
+</details>
+
+  
+यतः एवम्; अतः **अनित्यं** क्षण-भङ्गुरम् **असुखं** च सुख-वर्जितम्  
+**इमं लोकं** मनुष्य-लोकं **प्राप्य**  
+पुरुषार्थ-साधनं दुर्लभं मनुष्यत्वं लब्ध्वा  
+**भजस्व** सेवस्व **माम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since this is so, therefore, prapya, having come; imam, to this; anityam, ephemeral, ever changeful; and asukham, miserable, unhappy; lokam, world, the human world-having attained this human life which is a means to Liberation; bhajasva, do you worship, devoted yourself; mam to Me.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर जो पुण्ययोनि ब्राह्मण और राजर्षि भक्त हैं उनका तो कहना ही क्या है जो राजा भी हों और ऋषि भी हों; वे राजर्षि कहलाते हैं।
+
+</details>
+
+</details>
+
+  
+कथम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि यह बात है; इसलिये इस अनित्य; क्षणभङ्गुर और सुखरहित मनुष्यलोकको पाकर अर्थात् परम पुरुषार्थके साधनरूप दुर्लभ मनुष्यशरीरको पाकर मुझ ईश्वरका ही भजन कर -- मेरी ही सेवा कर।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -156,5 +173,4 @@ How much more then the holy brâhmaṇas and devoted royal saints. Having reache
 दुर्लभ-मनुष्य-लोकस्य प्राप्तत्वात् कालान्तरे भजनीयम् इति तत्राह—अनित्यमिति ।  
 क्षण-भङ्गुरत्वात् सुखाभासमप्यसुखमिमं लोकं प्राप्य त्वया ऽहं भजनीय इति भावः ।  
 भजन-प्रकारं दर्शयन्नुपसंहरति—
-</details>
 </details>

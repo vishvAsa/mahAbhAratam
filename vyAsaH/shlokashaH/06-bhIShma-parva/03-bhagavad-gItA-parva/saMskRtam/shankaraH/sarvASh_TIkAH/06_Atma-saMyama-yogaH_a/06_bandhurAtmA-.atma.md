@@ -6,59 +6,57 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 
 ॥6.6॥ **बन्धुः आत्मा आत्मनः तस्य** तस्य आत्मनः स आत्मा बन्धुः **  
 येन आत्मना आत्मैव जितः** आत्मा कार्य-करण-संघातो  
-येन वशीकृतः जितेन्द्रिय इत्य् अर्थः।  
-**अनात्मनस्तु** अजितात्मनस्तु **शत्रुत्वे** शत्रुभावे **वर्तेत आत्मैव शत्रुवत्** यथा अनात्मा शत्रुः आत्मनः अपकारी तथा आत्मा आत्मन अपकारे वर्तेत इत्य् अर्थः॥
-</details>
+येन वशीकृतः जितेन्द्रिय इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.6॥ **बन्धुः आत्मा आत्मनः तस्य** तस्य आत्मनः स आत्मा बन्धुः **येन आत्मना आत्मैव जितः** आत्मा कार्यकरणसंघातो येन वशीकृतः जितेन्द्रिय इत्यर्थः। **अनात्मनस्तु** अजितात्मनस्तु **शत्रुत्वे** शत्रुभावे **वर्तेत आत्मैव शत्रुवत्** यथा अनात्मा शत्रुः आत्मनः अपकारी तथा आत्मा आत्मन अपकारे वर्तेत इत्यर्थः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.6 Tasya, of him; yena, by whom; jitah, has been conered, subdued; his
-eva atma, very self, the aggregate of body and organs; that atma, self;
-is bandhuh, the friend; atmanah, of his self. The idea is that he is a
-coneror of his senses. Tu, but; anatmanah, for one who has not conered
-his self, who has no self-control; atma eva, his self itself; varteta,
-acts; satruvat, like an enemy; satrutve, inimically, with the attitude
-of an enemy. As an enemy, who is different from oneself, does harm to
-oneself, similarly one's self behaves like an enemy to oneself. This is
-the meaning. \[If the body and organs are under control, they are
-helpful in concentrating one's mind on the Self; but, if they are not
-under control, they oppose this concentration.\]
+6.6 Tasya, of him; yena, by whom; jitah, has been conered, subdued; his eva atma, very self, the aggregate of body and organs; that atma, self; is bandhuh, the friend; atmanah, of his self. The idea is that he is a coneror of his senses.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.6॥ आप ही अपना मित्र है और आप ही अपना शत्रु है यह बात कही गयी उसमें
-किन लक्षणोंवाला पुरुष तो ( आप ही ) अपना मित्र होता है और कौन ( आप ही )
-अपना शत्रु होता है सो कहा जाता है उस जीवात्माका तो वही आप मित्र है कि
-जिसने स्वयमेव कार्यकरणके समुदाय शरीररूप आत्माको अपने वशमें कर लिया हो
-अर्थात् जो जितेन्द्रिय हो। जिसने ( कार्यकरणके संघात ) शरीररूप आत्माको
-अपने वशमें नहीं किया उसका वह आपही शत्रुकी भाँति शत्रुभावमें बर्तता है।
-अर्थात् जैसे दूसरा शत्रु अपना अनिष्ट करनेवाला होता है वैसे ही वह आप ही
-अपना अनिष्ट करनेमें लगा रहता है।
+॥6.6॥ आप ही अपना मित्र है और आप ही अपना शत्रु है यह बात कही गयी उसमें किन लक्षणोंवाला पुरुष तो ( आप ही ) अपना मित्र होता है और कौन ( आप ही ) अपना शत्रु होता है सो कहा जाता है उस जीवात्माका तो वही आप मित्र है कि जिसने स्वयमेव कार्यकरणके समुदाय शरीररूप आत्माको अपने वशमें कर लिया हो अर्थात् जो जितेन्द्रिय हो।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.6॥ उक्तम् अनूद्य प्रश्न-पूर्वकं श्लोकान्तरम् अवतारयति **आत्मैवेत्यादिना।**
-एकस्यैवात्मनो मिथो विरुद्धं बन्धुत्वं रिपुत्वं च
-लक्षण-भेदम् अन्तरेणायुक्तम् इति चोदिते  
-वशीकृत-संघातस्यात्मानं प्रति
-बन्धुत्वम् इतरस्य शत्रुत्वम् इत्य् अविरोधं दर्शयति **बन्धुर् इत्य्-आदिना।**
-वशीकृत-संघातस्य विक्षेपाभावादात्मनि समाधान-संभवाद् उपपन्नमात्मानं प्रति
-बन्धुत्वम् इति साधयति **तस्येति।** अवशीकृत-संघातस्य
-पुनर्विक्षेपोपपत्तेरात्मनि समाधानायोगाद् आत्मानं प्रति शत्र्-उभावे
-प्रसिद्धशत्रुवद् आत्मैव शत्रुत्वेन वर्तेतेत्युत्तरार्धं व्याकरोति
-**अनात्मन इति।** दृष्टान्तं व्याचष्टे
-**यथेति।  
-उक्त-दृष्टान्त-वशाद् अवशीकृत-संघातः स्वस्य हितानाचरणाद् आत्मानं प्रति
-शत्रुर् एवेति दार्ष्टान्तिकम् आह** तथेति।
+॥6.6॥ उक्तम् अनूद्य प्रश्न-पूर्वकं श्लोकान्तरम् अवतारयति **आत्मैवेत्यादिना।** एकस्यैवात्मनो मिथो विरुद्धं बन्धुत्वं रिपुत्वं च लक्षण-भेदम् अन्तरेणायुक्तम् इति चोदिते  
+वशीकृत-संघातस्यात्मानं प्रति बन्धुत्वम् इतरस्य शत्रुत्वम् इत्य् अविरोधं दर्शयति **बन्धुर् इत्य्-आदिना।**
+
+</details>
+
+</details>
+
+  
+**अनात्मनस्तु** अजितात्मनस्तु **शत्रुत्वे** शत्रुभावे **वर्तेत आत्मैव शत्रुवत्** यथा अनात्मा शत्रुः आत्मनः अपकारी तथा आत्मा आत्मन अपकारे वर्तेत इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tu, but; anatmanah, for one who has not conered his self, who has no self-control; atma eva, his self itself; varteta, acts; satruvat, like an enemy; satrutve, inimically, with the attitude of an enemy. As an enemy, who is different from oneself, does harm to oneself, similarly one's self behaves like an enemy to oneself. This is the meaning. \[If the body and organs are under control, they are helpful in concentrating one's mind on the Self; but, if they are not under control, they oppose this concentration.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिसने ( कार्यकरणके संघात ) शरीररूप आत्माको अपने वशमें नहीं किया उसका वह आपही शत्रुकी भाँति शत्रुभावमें बर्तता है। अर्थात् जैसे दूसरा शत्रु अपना अनिष्ट करनेवाला होता है वैसे ही वह आप ही अपना अनिष्ट करनेमें लगा रहता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वशीकृत-संघातस्य विक्षेपाभावादात्मनि समाधान-संभवाद् उपपन्नमात्मानं प्रति बन्धुत्वम् इति साधयति **तस्येति।** अवशीकृत-संघातस्य पुनर्विक्षेपोपपत्तेरात्मनि समाधानायोगाद् आत्मानं प्रति शत्र्-उभावे प्रसिद्धशत्रुवद् आत्मैव शत्रुत्वेन वर्तेतेत्युत्तरार्धं व्याकरोति **अनात्मन इति।** दृष्टान्तं व्याचष्टे **यथेति।  
+उक्त-दृष्टान्त-वशाद् अवशीकृत-संघातः स्वस्य हितानाचरणाद् आत्मानं प्रति शत्रुर् एवेति दार्ष्टान्तिकम् आह** तथेति।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -181,5 +179,4 @@ To him who has conquered himself by himself, his own self is the friend of himse
 अनात्मनस्त्व् अवशीकृत-मनसस् तु विषयाकार-परिणतान्तःकरण-रूप आत्मैव प्रसिद्धशत्रुवत् शत्रुभावे वर्तेत वर्तते ।  
 वशीकृत-मनसो निर्विक्षेपत्वेन समाधि-संभवात् तद् विपर्ययस्य तदसंभवाच् च बन्धुत्वादिकं संभवतीत्यर्थः ।  
 कथं पुनः संयतान्तःकरणस्य बन्धुर् आत्मेति उच्यते—
-</details>
 </details>

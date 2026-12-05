@@ -5,48 +5,56 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 <details><summary>शङ्करः</summary>
 
 ॥12.10॥ **अभ्यासे अपि असमर्थः असि** अशक्तः असि;  
-तर्हि **मत्कर्मपरमः** भव मदर्थं कर्म मत्कर्म तत्परमः मत्कर्मपरमः; मत्कर्मप्रधानः इत्यर्थः। 
-
-अभ्यासेन विना **मदर्थमपि कर्माणि** केवलं **कुर्वन् सिद्धिं** सत्त्व-शुद्धि-योग-ज्ञान-प्राप्ति-द्वारेण **अवाप्स्यसि**॥
-</details>
+तर्हि **मत्कर्मपरमः** भव मदर्थं कर्म मत्कर्म तत्परमः मत्कर्मपरमः; मत्कर्मप्रधानः इत्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.10॥ **अभ्यासे अपि असमर्थः असि** अशक्तः असि;  
-तर्हि **मत्कर्मपरमः** भव मदर्थं कर्म मत्कर्म तत्परमः मत्कर्मपरमः; मत्कर्मप्रधानः इत्यर्थः। 
-
-अभ्यासेन विना **मदर्थमपि कर्माणि** केवलं **कुर्वन् सिद्धिं** सत्त्व-शुद्धि-योग-ज्ञान-प्राप्ति-द्वारेण **अवाप्स्यसि**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.10 If asamarthah asi, you are unable; api, even; abhyase, to
-practise; then, bhava, be; mat-karma-paramah, intent on works for
-Me-works (karma) meant for Me (mat) are mat-karma-i.e., you be such that
-works meant for Me become most important to you. In the absence of
-Practice, api, even; kurvan, by undertaking; karmani, works alone;
-madartham, for Me; avapsyasi, you will attain; siddhim, perfection-by
-gradually aciring purification of mind, concentration and Knowledge.
+12.10 If asamarthah asi, you are unable; api, even; abhyase, to practise; then, bhava, be; mat-karma-paramah, intent on works for Me-works (karma) meant for Me (mat) are mat-karma-i.e., you be such that works meant for Me become most important to you.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.10॥ ( यदि तू ) अभ्यासमें भी असमर्थ है तो मेरे लिये कर्म करनेमें
-तत्पर हो -- मदर्थकर्मका नाम मत्कर्म है; उसमें तत्पर हो अर्थात् मेरे लिये
-कर्म करनेको ही प्रधान समझनेवाला हो। अभ्यासके बिना केवल मेरे लिये कर्म
-करता हुआ भी तू अन्तःकरणकी शुद्धि और ज्ञानयोगकी प्राप्तिद्वारा परमसिद्धि
-प्राप्त कर लेगा।
+॥12.10॥ ( यदि तू ) अभ्यासमें भी असमर्थ है तो मेरे लिये कर्म करनेमें तत्पर हो -- मदर्थकर्मका नाम मत्कर्म है; उसमें तत्पर हो अर्थात् मेरे लिये कर्म करनेको ही प्रधान समझनेवाला हो।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.10॥ द्वैताभिनिवेशाद् अभ्यासाधीने योगे ऽपि सामर्थ्याभावे
-पुनर्-उपायान्तरम् आह -- **अभ्यासे ऽपीति।** अभ्यास-योगेन विना भगवद्-अर्थं कर्माणि
-कुर्वाणस्य किं स्याद् इत्य् आशङ्क्याह -- **अभ्यासेनेति।**
-सिद्धिर् ब्रह्म-भावः।  
-अपिरुक्त-व्यवधि-सूचनार्थः।
+॥12.10॥ द्वैताभिनिवेशाद् अभ्यासाधीने योगे ऽपि सामर्थ्याभावे पुनर्-उपायान्तरम् आह -- **अभ्यासे ऽपीति।**
+
+</details>
+
+</details>
+
+
+
+अभ्यासेन विना **मदर्थमपि कर्माणि** केवलं **कुर्वन् सिद्धिं** सत्त्व-शुद्धि-योग-ज्ञान-प्राप्ति-द्वारेण **अवाप्स्यसि**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In the absence of Practice, api, even; kurvan, by undertaking; karmani, works alone; madartham, for Me; avapsyasi, you will attain; siddhim, perfection-by gradually aciring purification of mind, concentration and Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभ्यासके बिना केवल मेरे लिये कर्म करता हुआ भी तू अन्तःकरणकी शुद्धि और ज्ञानयोगकी प्राप्तिद्वारा परमसिद्धि प्राप्त कर लेगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अभ्यास-योगेन विना भगवद्-अर्थं कर्माणि कुर्वाणस्य किं स्याद् इत्य् आशङ्क्याह -- **अभ्यासेनेति।** सिद्धिर् ब्रह्म-भावः। अपिरुक्त-व्यवधि-सूचनार्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -138,5 +146,4 @@ gradually aciring purification of mind, concentration and Knowledge.
 मद्-अर्थम् एवं-रूपं कर्म कुर्वंस्त्वं  
 तद् उदित-चित्त–शुद्धि-प्राप्य-ज्ञान-द्वारा सिद्धिं मुक्तिमवाप्स्यसि ।  
 मत्कर्मयोगमनुष्ठातुमप्यसमर्थस्योपायान्तरमादिशति—
-</details>
 </details>

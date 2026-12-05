@@ -7,45 +7,29 @@ title = "21 पृथक्त्वेन तु"
 ॥18.21॥ --,**पृथक्त्वेन तु** भेदेन प्रतिशरीरम् अन्यत्वेन **यत् ज्ञानं नानाभावान्** भिन्नान् आत्मनः **पृथग्-विधान्** पृथक्-प्रकारान् भिन्न-लक्षणान् इत्य् अर्थः; **वेत्ति** विजानाति  
 यत् ज्ञानं **सर्वेषु भूतेषु;** ज्ञानस्य कर्तृत्वासंभवात् येन ज्ञानेन वेत्ति इत्य् अर्थः; **  
 तत् ज्ञानं विद्धि राजसं** रजो-गुण-निर्वृत्तम्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.21॥ --,**पृथक्त्वेन तु** भेदेन प्रतिशरीरम् अन्यत्वेन **यत् ज्ञानं नानाभावान्** भिन्नान् आत्मनः **पृथग्विधान्** पृथक्प्रकारान् भिन्नलक्षणान् इत्यर्थः; **वेत्ति** विजानाति यत् ज्ञानं **सर्वेषु भूतेषु;** ज्ञानस्य कर्तृत्वासंभवात् येन ज्ञानेन वेत्ति इत्यर्थः; **तत् ज्ञानं विद्धि राजसं** रजोगुणनिर्वृत्तम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.21 Tu, but; viddhi, know; tat, that; jnanam, knowledge; to be
-rajasam, originating from rajas; yat, which; sarvesu bhutesu, amidst all
-things; vetti, apprehends-since knowledge cannot be an agent of
-hends-since knowledge cannot be an agent of action, therefore the
-meaning implied is, 'that, knowledge৷৷.through which one
-apprehends৷৷.'-; nana-bhavan, the different entities; prthagvidhan, of
-various kinds, i.e., those possessing diverse characteristics and
-different from oneself; prthakrvena, as distinct, as separate in each
-body.
+18.21 Tu, but; viddhi, know; tat, that; jnanam, knowledge; to be rajasam, originating from rajas; yat, which; sarvesu bhutesu, amidst all things; vetti, apprehends-since knowledge cannot be an agent of hends-since knowledge cannot be an agent of action, therefore the meaning implied is, 'that, knowledge৷৷.through which one apprehends৷৷.'-; nana-bhavan, the different entities; prthagvidhan, of various kinds, i.e., those possessing diverse characteristics and different from oneself; prthakrvena, as distinct, as separate in each body.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.21॥ और जो ज्ञान; सम्पूर्ण भूतोंमें भिन्नभिन्न प्रकारके भिन्नभिन्न
-भावोंको; आत्मासे अलग विलक्षण पृथक्रूपसे देखता है; अर्थात् प्रत्येक
-शरीरमें अलगअलग अपनेसे दूसरा आत्मा समझता है; उस ज्ञानको तू राजस यानी
-रजोगुणसे उत्पन्न हुआ जान। ज्ञानमें कर्तापन होना असम्भव है; इसलिये जो
-ज्ञान देखता है इसका आशय यह है कि जिस ज्ञानके द्वारा मनुष्य देखता है।
+॥18.21॥ और जो ज्ञान; सम्पूर्ण भूतोंमें भिन्नभिन्न प्रकारके भिन्नभिन्न भावोंको; आत्मासे अलग विलक्षण पृथक्रूपसे देखता है; अर्थात् प्रत्येक शरीरमें अलगअलग अपनेसे दूसरा आत्मा समझता है; उस ज्ञानको तू राजस यानी रजोगुणसे उत्पन्न हुआ जान। ज्ञानमें कर्तापन होना असम्भव है; इसलिये जो ज्ञान देखता है इसका आशय यह है कि जिस ज्ञानके द्वारा मनुष्य देखता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.21॥ द्वैतदर्शनान्यपि कानिचिद्भवन्ति सत्त्वनिर्वृत्तानि
-सम्यञ्चीत्याशङ्क्याह -- **यानीति।** तेषामसम्यक्त्वे हेतुमाह --
-**राजसानीति।** प्रतिदेहमन्यत्वेन भिन्नात्मनो येन ज्ञानेन जानाति
-तज्ज्ञानं राजसमिति व्याचष्टे -- **भेदेनेति।** पृथक्त्वं पृथग्विधत्वं च
-पुनरुक्तमित्याशङ्क्य हेतुहेतुमत्त्वेन विभागं विवक्षित्वाह --
-**भिन्नेति।** ज्ञानस्य ज्ञानकर्तृत्वमयुक्तमित्याशङ्क्याह -- **येनेति।**
+॥18.21॥ द्वैतदर्शनान्यपि कानिचिद्भवन्ति सत्त्वनिर्वृत्तानि सम्यञ्चीत्याशङ्क्याह -- **यानीति।** तेषामसम्यक्त्वे हेतुमाह -- **राजसानीति।** प्रतिदेहमन्यत्वेन भिन्नात्मनो येन ज्ञानेन जानाति तज्ज्ञानं राजसमिति व्याचष्टे -- **भेदेनेति।** पृथक्त्वं पृथग्विधत्वं च पुनरुक्तमित्याशङ्क्य हेतुहेतुमत्त्वेन विभागं विवक्षित्वाह -- **भिन्नेति।** ज्ञानस्य ज्ञानकर्तृत्वमयुक्तमित्याशङ्क्याह -- **येनेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -164,5 +148,4 @@ But that knowledge which, by differentiation, sees in all the creatures various 
 भूतेषु शरीरेषु वेत्ति विजानाति ज्ञानस्य कर्तृत्वासंभवात् येन ज्ञानेन वेत्ति  
 तज्-ज्ञानं राजसं रजो-गुण-निर्वृत्तं विद्धि ।  
 तामसज्ञानमाह—
-</details>
 </details>

@@ -5,74 +5,86 @@ title = "16 मनःप्रसादः सौम्यत्वम्"
 <details><summary>शङ्करः</summary>
 
 ॥17.16॥ --,**मनः-प्रसादः** मनसः प्रशान्तिः; स्वच्छतापादनं मनसः प्रसादः; **सौम्यत्वं**  
-यत् सौमनस्यम् आहुः -- मुखादि-प्रसादादि-कार्योन्नेया अन्तःकरणस्य वृत्तिः।  
-**मौनं** वाङ्नियमो ऽपि मनः-संयमपूर्वको भवति  
-इति कार्येण कारणम् उच्यते मनः-संयमो मौनम् इति।  
-**आत्म-विनिग्रहः** मनो-निरोधः सर्वतः सामान्य-रूपः  
-आत्म-विनिग्रहः; वाग्विषयस्यैव मनसः संयमः मौनम् इति विशेषः।  
-**भाव-संशुद्धिः** परैः व्यवहार-काले अमायावित्वं भाव-संशुद्धिः।  
-**इत्य् एतत् तपः मानसम् उच्यते**॥  
-यथोक्तं कायिकं वाचिकं मानसं च तपः तप्तं नरैः सत्त्वादि-गुण-भेदेन  
-कथं त्रि-विधं भवतीति; उच्यते --,
-</details>
+यत् सौमनस्यम् आहुः -- मुखादि-प्रसादादि-कार्योन्नेया अन्तःकरणस्य वृत्तिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.16॥ --,**मनःप्रसादः** मनसः प्रशान्तिः; स्वच्छतापादनं मनसः प्रसादः; **सौम्यत्वं** यत् सौमनस्यम् आहुः -- मुखादिप्रसादादिकार्योन्नेया अन्तःकरणस्य वृत्तिः। **मौनं** वाङ्नियमोऽपि मनःसंयमपूर्वको भवति इति कार्येण कारणम् उच्यते मनःसंयमो मौनमिति। **आत्मविनिग्रहः** मनोनिरोधः सर्वतः सामान्यरूपः आत्मविनिग्रहः; वाग्विषयस्यैव मनसः संयमः मौनम् इति विशेषः। **भावसंशुद्धिः** परैः व्यवहारकाले अमायावित्वं भावसंशुद्धिः। **इत्येतत् तपः मानसम् उच्यते**॥ यथोक्तं कायिकं वाचिकं मानसं च तपः तप्तं नरैः सत्त्वादिगुणभेदेन कथं त्रिविधं भवतीति; उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.16 Manah-prasadah, tranillity of mind, making the mind free from
-anxiety; saumyatvam, gentleness-that which is called kindliness of
-spirit, \[Kindliness towards all, and also not entertaining any evil
-thought towards anybody.\] a certain condition of the mind resulting in
-calmness of the face, etc.; maunam, reticence-since even the control of
-speech follows from the control of mind, therefore the cause is implied
-by the effect; so maunam means control of the mind; \[Or, maunam may
-mean thinking of the Self, the attitude of a meditator. The context
-being of 'mental austerity', reticence is explained as control of the
-mind with regard to speech.\] atma-vinigrahah, withdrawal of the
-mind-withdrawal of the mind in a general way, from everything; maunam
-(control of the mind) is the mind's withdrawal with regard to speech
-alone; this is the distinction-; bhava-samsuddhih, purity of heart,
-absence of trickery while dealing with others; iti etat, these are; what
-is ucyate, called; manasam, mental; tapah, austerity. How the
-above-described bodily, verbal and mental austerities undertaken by
-poeple are divided into three classes-of sattva etc.-is being stated:
+17.16 Manah-prasadah, tranillity of mind, making the mind free from anxiety; saumyatvam, gentleness-that which is called kindliness of spirit, \[Kindliness towards all, and also not entertaining any evil thought towards anybody.\] a certain condition of the mind resulting in calmness of the face, etc.; maunam, reticence-since even the control of speech follows from the control of mind, therefore the cause is implied by the effect; so maunam means control of the mind; \[Or, maunam may mean thinking of the Self, the attitude of a meditator. The context being of 'mental austerity', reticence is explained as control of the mind with regard to speech.\] atma-vinigrahah, withdrawal of the mind-withdrawal of the mind in a general way, from everything; maunam (control of the mind) is the mind's withdrawal with regard to speech alone; this is the distinction-; bhava-samsuddhih, purity of heart, absence of trickery while dealing with others; iti etat, these are; what is ucyate, called; manasam, mental; tapah, austerity.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.16॥ मनका प्रसाद अर्थात् मनकी परम शान्ति -- स्वच्छता सम्पादन कर
-लेना; सौम्यता -- जिसको सुमनसता कहते हैं वह मुखादिको प्रसन्न करनेवाली
-अन्तःकरणकी शुद्धवृत्ति; मौन -- अन्तःकरणका संयम; क्योंकि वाणीका संयम भी
-मनःसंयमपूर्वक ही होता है; अतः कार्यसे कारण कहा जाता है; मनका निरोध
-अर्थात् सब ओरसे साधारणभावसे मनका निग्रह और भली प्रकार भावकी शुद्धि
-अर्थात् दूसरोंके साथ व्यवहार करनेमें छलकपटसे रहित होना; यह मानसिक तप
-कहलाता है। केवल वाणीविषयक मनके संयमका नाम मौन है और सामान्यभावसे संयम
-करनेका नाम आत्मनिग्रह है -- यह भेद है।
+॥17.16॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.16॥ मानसं तपः संक्षिपति -- **मन इति।** प्रशान्ति-फलम् एव व्यनक्ति --
-**स्वच्छतेति।** मनसः स्वाच्छ्यमनाकुलता।  
-नैश्चिन्त्यम् इत्य् अर्थः।  
-सौमनस्यं
-सर्वेभ्यो हितैषित्व-महिताचिन्तनं च।  
-तत् कथं गम्यते तत्राह, --
-**मुखादीति।** तस्य स्वरूपम् आह -- **अन्तःकरणस्येति।** ननु मौनं वाङ्नियमनं
-वाङ्मये तपस्यन्तर्भवति तत् कथं मानसे तपसि व्यपदिश्यते तत्र वाचः संयम् अस्य
-कार्यत्वान् मनः-संयम् अस्य कारणत्वात् कार्येण कारण-ग्रहणान् मानसे तपसि
-मौनमुक्तमित्याह -- **वागिति।** यद् वा मौनं मुनि-भावो मननम् आत्मनो मनसो
-विनिग्रहो निरोधः।  
-नन्वेनं मौनस्य मनो-निग्रहस्य च
-मनः-संयमत्वेनैकत्वात्पौनरुक्त्यं नेत्य् आह -- **सर्वत इति।** भावस्य हृदयस्य
-संशुद्धी रागादि-मल-विकलतेति व्याचष्टे -- **परैर् इति।** मानसं मनसा प्रधानेन
-निर्वर्त्यमित्य् अर्थः।
+॥17.16॥
+
+</details>
+
+</details>
+
+  
+**मौनं** वाङ्नियमो ऽपि मनः-संयमपूर्वको भवति  
+इति कार्येण कारणम् उच्यते मनः-संयमो मौनम् इति।   
+**आत्म-विनिग्रहः** मनो-निरोधः सर्वतः सामान्य-रूपः  
+आत्म-विनिग्रहः; वाग्विषयस्यैव मनसः संयमः मौनम् इति विशेषः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मानसं तपः संक्षिपति -- **मन इति।** प्रशान्ति-फलम् एव व्यनक्ति -- **स्वच्छतेति।** मनसः स्वाच्छ्यमनाकुलता। नैश्चिन्त्यम् इत्य् अर्थः। सौमनस्यं सर्वेभ्यो हितैषित्व-महिताचिन्तनं च। तत् कथं गम्यते तत्राह, -- **मुखादीति।** तस्य स्वरूपम् आह -- **अन्तःकरणस्येति।** ननु मौनं वाङ्नियमनं वाङ्मये तपस्यन्तर्भवति तत् कथं मानसे तपसि व्यपदिश्यते तत्र वाचः संयम् अस्य कार्यत्वान् मनः-संयम् अस्य कारणत्वात् कार्येण कारण-ग्रहणान् मानसे तपसि मौनमुक्तमित्याह -- **वागिति।** यद् वा मौनं मुनि-भावो मननम् आत्मनो मनसो विनिग्रहो निरोधः। नन्वेनं मौनस्य मनो-निग्रहस्य च मनः-संयमत्वेनैकत्वात्पौनरुक्त्यं नेत्य् आह -- **सर्वत इति।** भावस्य हृदयस्य संशुद्धी रागादि-मल-विकलतेति व्याचष्टे -- **परैर् इति।**
+
+</details>
+
+</details>
+
+  
+**भाव-संशुद्धिः** परैः व्यवहार-काले अमायावित्वं भाव-संशुद्धिः।   
+**इत्य् एतत् तपः मानसम् उच्यते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मनका प्रसाद अर्थात् मनकी परम शान्ति -- स्वच्छता सम्पादन कर लेना; सौम्यता -- जिसको सुमनसता कहते हैं वह मुखादिको प्रसन्न करनेवाली अन्तःकरणकी शुद्धवृत्ति; मौन -- अन्तःकरणका संयम; क्योंकि वाणीका संयम भी मनःसंयमपूर्वक ही होता है; अतः कार्यसे कारण कहा जाता है; मनका निरोध अर्थात् सब ओरसे साधारणभावसे मनका निग्रह और भली प्रकार भावकी शुद्धि अर्थात् दूसरोंके साथ व्यवहार करनेमें छलकपटसे रहित होना; यह मानसिक तप कहलाता है।
+
+</details>
+
+</details>
+
+  
+यथोक्तं कायिकं वाचिकं मानसं च तपः तप्तं नरैः सत्त्वादि-गुण-भेदेन  
+कथं त्रि-विधं भवतीति; उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How the above-described bodily, verbal and mental austerities undertaken by poeple are divided into three classes-of sattva etc.-is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+केवल वाणीविषयक मनके संयमका नाम मौन है और सामान्यभावसे संयम करनेका नाम आत्मनिग्रह है -- यह भेद है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मानसं मनसा प्रधानेन निर्वर्त्यमित्य् अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -187,5 +199,4 @@ Serenity of mind, good-heartedness, silence, self-control, purity of nature,—t
 मनसः प्रसादः संकल्प-त्यागतः स्वच्छताऽऽपादनम्, मुखादि-प्रसाद-हेत्व्-अन्तःकरण-वृत्तेः सौमनस्यं सौम्यत्वम्, ऽयच्छेद्वाङ् मनसी प्राज्ञः꣡ऽ इति श्रुत्य्-अनुरोधेन वाक्-संयम् अस्यापि मनः-संयमहेतुत्वाद् इति मनः-संयमो मौनं मननं वा, आत्मनः करणग्रामस्य स्वार्थेभ्यो निरोध आत्म-विनिग्रहः,  
 परैर् व्यवहार-काले ऽपि कुटि-लतावैरल्यं यत् तत्-तपो मान-समुच्यते ।  
 कायवाङ्मनो निर्वर्त्यं तपः कथं त्रैविध्यम् अर्हतीति तत्राह—श्रद्धयेति त्रिभिः ।
-</details>
 </details>

@@ -8,49 +8,55 @@ title = "21 सुखमात्यन्तिकं"
 यत् तत् बुद्धि-ग्राह्यं** बुद्ध्यैव इन्द्रिय-निरपेक्षया गृह्यते  
 इति बुद्धि-ग्राह्यम् **अतीन्द्रियम्** इन्द्रिय-गोचरातीतम् अविषय-जनितम् इत्य् अर्थः **वेत्ति**  
 तत् ईदृशं सुखम् अनुभवति **यत्र** यस्मिन् काले **न च एव अयं** विद्वान् आत्म-स्वरूपे **स्थितः**  
-तस्मात् नैव **चलति तत्त्वतः** तत्त्व-स्वरूपात् न प्रच्य्-अवते इत्य् अर्थः॥  
-किञ्च
-</details>
+तस्मात् नैव **चलति तत्त्वतः** तत्त्व-स्वरूपात् न प्रच्य्-अवते इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.21॥ **सुखम्** आत्यन्तिकं अत्यन्तमेव भवति इत्या**त्यन्तिकम्** अनन्तमित्यर्थः **यत् तत् बुद्धिग्राह्यं** बुद्ध्यैव इन्द्रियनिरपेक्षया गृह्यते इति बुद्धिग्राह्यम् **अतीन्द्रियम्** इन्द्रियगोचरातीतम् अविषयजनितमित्यर्थः **वेत्ति** तत् ईदृशं सुखमनुभवति **यत्र** यस्मिन् काले **न च एव अयं** विद्वान् आत्मस्वरूपे **स्थितः** तस्मात् नैव **चलति तत्त्वतः** तत्त्वस्वरूपात् न प्रच्यवते इत्यर्थः॥ किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.21 Yatra, when, at the time when; vetti, one experiences; tat, that;
-atyantikam, absolute-which is verily limitless, i.e. infinite; sukham,
-Bliss; yat, which; buddhi-grahyam, can be intuited by the intellect,
-intuited by the intellect alone, without the help of the senses; and
-which is atindriyam, beyond the senses, i.e. not objective; (-when one
-experieneces this kind of Bliss) and sthitah, being established in the
-nature of the Self; ayam, this person, the illumined one; eva, surely;
-na calati, does not swerve; tattvatah, from that Reality-i.e. does not
-deviate from the nature of Reality-. Further,
+6.21 Yatra, when, at the time when; vetti, one experiences; tat, that; atyantikam, absolute-which is verily limitless, i.e. infinite; sukham, Bliss; yat, which; buddhi-grahyam, can be intuited by the intellect, intuited by the intellect alone, without the help of the senses; and which is atindriyam, beyond the senses, i.e. not objective; (-when one experieneces this kind of Bliss) and sthitah, being established in the nature of the Self; ayam, this person, the illumined one; eva, surely; na calati, does not swerve; tattvatah, from that Reality-i.e. does not deviate from the nature of Reality-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.21॥ तथा जो सुख अत्यन्त यानी अन्तसे रहित अनन्त है जो इन्द्रियोंकी कुछ
-भी अपेक्षा न करके केवल बुद्धिसे ही ग्रहण किया जानेयोग्य है जो
-इन्द्रियोंकी पहुँचसे अतीत है यानी जो विषयजनित सुख नहीं है ऐसे सुखको यह
-योगी जिस कालमें अनुभव कर लेता है जिस कालमें अपने स्वरूपमें स्थित हुआ यह
-ज्ञानी उसतत्त्वसे वास्तविक स्वरूपसे चलायमान नहीं होता विचलित नहीं होता।
+॥6.21॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.21॥ योग-सिद्धि-कालं प्रकारान्तरेण प्रकटयति **किञ्चेति।** बुद्धि-शब्दः
-स्वानुभव-विषयः।  
-इन्द्रिय-निरपेक्ष-स्वानुभव-गम्यत्वोक्तेरतीन्द्रियम् इति
-पुनरुक्तमित्याशङ्क्याह अविषयेति।  
-पदच्छेदः **न चेत्यादि।** अपेक्षित-पूरणम्
-**आत्म-स्वरूप इति।** तस्मात्तत्त्वत इति संबन्धः नैवेत्य् एव कार-संबन्धोक्तिः
-चकारः सप्तम्या संबन्धनीयः।  
+॥6.21॥ योग-सिद्धि-कालं प्रकारान्तरेण प्रकटयति **किञ्चेति।** बुद्धि-शब्दः स्वानुभव-विषयः। इन्द्रिय-निरपेक्ष-स्वानुभव-गम्यत्वोक्तेरतीन्द्रियम् इति पुनरुक्तमित्याशङ्क्याह अविषयेति। पदच्छेदः **न चेत्यादि।** अपेक्षित-पूरणम् **आत्म-स्वरूप इति।** तस्मात्तत्त्वत इति संबन्धः नैवेत्य् एव कार-संबन्धोक्तिः चकारः सप्तम्या संबन्धनीयः।
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो सुख अत्यन्त यानी अन्तसे रहित अनन्त है जो इन्द्रियोंकी कुछ भी अपेक्षा न करके केवल बुद्धिसे ही ग्रहण किया जानेयोग्य है जो इन्द्रियोंकी पहुँचसे अतीत है यानी जो विषयजनित सुख नहीं है ऐसे सुखको यह योगी जिस कालमें अनुभव कर लेता है जिस कालमें अपने स्वरूपमें स्थित हुआ यह ज्ञानी उसतत्त्वसे वास्तविक स्वरूपसे चलायमान नहीं होता विचलित नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 यत्रेति पूर्ववत् संबन्धः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -174,5 +180,4 @@ When he knows that Infinite Joy which, transcending the senses, can be grasped b
 तूलाविद्या-विलसितावस्था-त्रयम् अतीत्य वर्तत इत्य् अर्थः ।  
 ऽप्राप्ते ज्ञानेन विज्ञाने ज्ञेये परमात्मनि हृदि संस्थिते देहे लब्ध-शान्ति-पदं गते तदा प्रभा मनो-बुद्धि-शून्यं भवतिऽ इति श्रुतेः ।  
 स्वात्म-लाभम् उपेयुषस् तादृश-योगि-चित्तस्य चलनाभावं विशिनष्टि-
-</details>
 </details>

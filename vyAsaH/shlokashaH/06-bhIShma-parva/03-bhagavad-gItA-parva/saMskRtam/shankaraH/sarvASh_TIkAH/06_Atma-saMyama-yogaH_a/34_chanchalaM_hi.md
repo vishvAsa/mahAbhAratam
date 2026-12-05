@@ -4,68 +4,121 @@ title = "34 चञ्चलं हि"
 
 <details><summary>शङ्करः</summary>
 
-॥6.34॥ **चञ्चलं हि मनः कृष्ण** इति कृष्यतेः विलेखनार्थस्य रूपम्।  
-भक्त-जन-पापादि-दोषा-कर्षणात् कृष्णः तस्य संबुद्धिः हे कृष्ण।  
-हि यस्मात् मनः चञ्चलं न केवलम् अत्यर्थं चञ्चलम् **प्रमाथि** च प्रमथन-शीलम् प्रमथ्नाति शरीरम् इन्द्रियाणि च विक्षिपत् सत् परवशीकरोति।  
-किञ्च **बलवत्** प्रबलम् न केनचित् नियन्तुं शक्यम् दुर्निवारत्वात्।  
-किञ्च **दृढं** तन्तुनागवत् अच्छेद्यम्।  
-**तस्य** एवं-भूतस्य मनसः **अहं निग्रहं** निरोधं **मन्ये वायोर् इव** यथा वायोः दुष्करो निग्रहः  
-ततो ऽपि **दुष्करं** मन्ये इत्य् अभिप्रायः॥  
-श्री-भगवानुवाच एवम् एतत् यथा ब्रवीषि **श्री-भगवानुवाच**
-</details>
+॥6.34॥ **चञ्चलं हि मनः कृष्ण** इति कृष्यतेः विलेखनार्थस्य रूपम्।   
+भक्त-जन-पापादि-दोषा-कर्षणात् कृष्णः तस्य संबुद्धिः हे कृष्ण।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.34॥ **चञ्चलं हि मनः कृष्ण** इति कृष्यतेः विलेखनार्थस्य रूपम्। भक्तजनपापादिदोषाकर्षणात् कृष्णः तस्य संबुद्धिः हे कृष्ण। हि यस्मात् मनः चञ्चलं न केवलमत्यर्थं चञ्चलम् **प्रमाथि** च प्रमथनशीलम् प्रमथ्नाति शरीरम् इन्द्रियाणि च विक्षिपत् सत् परवशीकरोति। किञ्च **बलवत्** प्रबलम् न केनचित् नियन्तुं शक्यम् दुर्निवारत्वात्। किञ्च **दृढं** तन्तुनागवत् अच्छेद्यम्। **तस्य** एवंभूतस्य मनसः **अहं निग्रहं** निरोधं **मन्ये वायोरिव** यथा वायोः दुष्करो निग्रहः ततोऽपि **दुष्करं** मन्ये इत्यभिप्रायः॥ श्रीभगवानुवाच एवम् एतत् यथा ब्रवीषि **श्रीभगवानुवाच**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.34 Hi, for, O Krsna-the word krsna is derived from the root krs
-\[Another derivative meaning may be-'the capacity to draw towards
-Himself all glorious things of this and the other world'.\], in the
-sense of 'uprooting'; He is Krsna because He uproots the defects such as
-sin etc. of devotees-; manah, the mind; is cancalam, unsteady. Not only
-is it very unsteady, it is also pramathi, turbulent. It torments,
-agitates, the body and the organs. It brings them under extraneous
-control. Besides, it is balavat, strong, not amenable ot anybody's
-restraint. Again, it is drdham, obstinate, hard as the (large shark
-called) Tantu-naga (also known as Varjuna-pasa). Aham, I; manye,
-consider; tasya, its-of the mind which is of this kind; nigrahah,
-control, restraint; to be (suduskaram, greatly difficult;) vayoh iva, as
-of the wind. Control of the wind is difficult. I consider the control of
-the mind to be even more difficult than that. This is the idea. 'This is
-just as you say.'
+6.34 Hi, for, O Krsna-the word krsna is derived from the root krs \[Another derivative meaning may be-'the capacity to draw towards Himself all glorious things of this and the other world'.\], in the sense of 'uprooting'; He is Krsna because He uproots the defects such as sin etc. of devotees-; manah, the mind; is cancalam, unsteady. Not only is it very unsteady, it is also pramathi, turbulent.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.34॥ क्योंकि हे कृष्ण यह मन बड़ा ही चञ्चल है। विलेखनके अर्थमें जो कृष
-धातु है उसका रूप कृष्ण है। भक्तजनोंके पापादि दोषोंको निवृत्त करनेवाले
-होनेके कारण भगवान्का नाम कृष्ण है। यह मन केवल अत्यन्त चञ्चल है इतना ही
-नही किंतु प्रमथनशील भी है अर्थात् शरीरको क्षुब्ध और इन्द्रियोंको
-विक्षिप्त यानी परवश कर देता है। तथा बड़ा बलवान् है किसीसे भी वशमें किया
-जाना अशक्य है। साथ ही यह बड़ा दृढ़ भी है। अर्थात् तन्तुनाग ( गोह ) नामक
-जलचर जीवकी भाँति अच्छेद्य है। ऐसे लक्षणोंवाले इस मनका विरोध करना मैं
-वायुकी भाँति दुष्कर मानता हूँ। अभिप्राय यह कि जैसे वायुका रोकना दुष्कर
-है उससे भी अधिक दुष्कर मैं मनका रोकना मानता हूँ।
+॥6.34॥ क्योंकि हे कृष्ण यह मन बड़ा ही चञ्चल है। विलेखनके अर्थमें जो कृष धातु है उसका रूप कृष्ण है। भक्तजनोंके पापादि दोषोंको निवृत्त करनेवाले होनेके कारण भगवान्का नाम कृष्ण है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.34॥ कृष्ण-पद-परिनिष्पत्ति-प्रकारं सूचयति **कृष्णेतीति।** कथं
-कर्षकत्वम् आप्त-कामस्य भगवतः संभवतीत्याशङ्क्याह **भक्तेति।**
-ऐहिकामुष्मिक-सर्व-संपदाम् आकर्षण-शीलत्वाच् चेति द्रष्टव्यम्।  
-प्रमथ्नाति
-क्षोभयति।  
+॥6.34॥ कृष्ण-पद-परिनिष्पत्ति-प्रकारं सूचयति **कृष्णेतीति।**
+
+</details>
+
+</details>
+
+  
+हि यस्मात् मनः चञ्चलं न केवलम् अत्यर्थं चञ्चलम् **प्रमाथि** च प्रमथन-शीलम् प्रमथ्नाति शरीरम् इन्द्रियाणि च विक्षिपत् सत् परवशीकरोति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It torments, agitates, the body and the organs. It brings them under extraneous control.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं कर्षकत्वम् आप्त-कामस्य भगवतः संभवतीत्याशङ्क्याह **भक्तेति।** ऐहिकामुष्मिक-सर्व-संपदाम् आकर्षण-शीलत्वाच् चेति द्रष्टव्यम्। प्रमथ्नाति क्षोभयति।
+
+</details>
+
+</details>
+
+  
+किञ्च **बलवत्** प्रबलम् न केनचित् नियन्तुं शक्यम् दुर्निवारत्वात्।   
+किञ्च **दृढं** तन्तुनागवत् अच्छेद्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, it is balavat, strong, not amenable ot anybody's restraint. Again, it is drdham, obstinate, hard as the (large shark called) Tantu-naga (also known as Varjuna-pasa).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह मन केवल अत्यन्त चञ्चल है इतना ही नही किंतु प्रमथनशील भी है अर्थात् शरीरको क्षुब्ध और इन्द्रियोंको विक्षिप्त यानी परवश कर देता है। तथा बड़ा बलवान् है किसीसे भी वशमें किया जाना अशक्य है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 तद् एव क्षोभकत्वं प्रकटयति **विक्षिपतीति।**
-दुर्निवारत्वमभिप्रेताद् विषयादाक्रष्टुमशक्यत्वं विशेषणान्तरम् आह
-**किञ्चेति।** अच्छेद्यत्वं विशेषणान्तरम् आह **किञ्चदृढम् इति।** तन्तुनागो
-वरुण-पाश-शब्दितो जलचारी पदार्थो ऽत्यन्त-दृढतया छेत्तुम् अशक्यत्वेन प्रसिद्धो
-विवक्षितः।  
-वायोर् इत्य् उक्तं व्यनक्ति **यथेति।**
+
+</details>
+
+</details>
+
+  
+**तस्य** एवं-भूतस्य मनसः **अहं निग्रहं** निरोधं **मन्ये वायोर् इव** यथा वायोः दुष्करो निग्रहः  
+ततो ऽपि **दुष्करं** मन्ये इत्य् अभिप्रायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Aham, I; manye, consider; tasya, its-of the mind which is of this kind; nigrahah, control, restraint; to be (suduskaram, greatly difficult;) vayoh iva, as of the wind. Control of the wind is difficult.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+साथ ही यह बड़ा दृढ़ भी है। अर्थात् तन्तुनाग ( गोह ) नामक जलचर जीवकी भाँति अच्छेद्य है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दुर्निवारत्वमभिप्रेताद् विषयादाक्रष्टुमशक्यत्वं विशेषणान्तरम् आह **किञ्चेति।** अच्छेद्यत्वं विशेषणान्तरम् आह **किञ्चदृढम् इति।** तन्तुनागो वरुण-पाश-शब्दितो जलचारी पदार्थो ऽत्यन्त-दृढतया छेत्तुम् अशक्यत्वेन प्रसिद्धो विवक्षितः। वायोर् इत्य् उक्तं व्यनक्ति **यथेति।**
+
+</details>
+
+</details>
+
+  
+श्री-भगवानुवाच एवम् एतत् यथा ब्रवीषि **श्री-भगवानुवाच**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+I consider the control of the mind to be even more difficult than that. This is the idea. 'This is just as you say.'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसे लक्षणोंवाले इस मनका विरोध करना मैं वायुकी भाँति दुष्कर मानता हूँ। अभिप्राय यह कि जैसे वायुका रोकना दुष्कर है उससे भी अधिक दुष्कर मैं मनका रोकना मानता हूँ।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -239,5 +292,4 @@ The mind verily, is, O Krishna, restless, turbulent, strong and obstinate. There
 यथा खेचरस्य वायोः घटादिषु निरोधनमशक्यं  
 तथैकत्र तस्य मनसो निग्रहं कर्तुं सुदुष्करं मन्ये ।  
 अर् फ़ोल्क्स्नोक्तमनश्चाञ्चल्यादिकमङ्गीकृत्यैव तन्-निग्रहोपायं श्रीभगवानुवाच—असंशयमिति द्वाभ्याम् ।
-</details>
 </details>

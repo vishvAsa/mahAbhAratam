@@ -5,72 +5,73 @@ title = "04 निश्चयं श्रृणु"
 <details><summary>शङ्करः</summary>
 
 ॥18.4॥ --,**निश्चयं श्रृणु** अवधारय **मे** मम वचनात् **तत्र त्यागे** त्याग-संन्यास-विकल्पे यथादर्शिते **  
-भरत-सत्तम** भरतानां साधुतम।  
-**त्यागो हि;** त्याग-संन्यास-शब्द-वाच्यो हि यः अर्थः सः एक एवेति अभिप्रेत्य आह -- त्यागो हि इति।  
-**पुरुष-व्याघ्र; त्रि-विधः** त्रि-प्रकारः तामसादि-प्रकारैः **संप्रकीर्तितः** शास्त्रेषु सम्यक् कथितः  
-यस्मात् तामसादि-भेदेन त्याग-संन्यास-शब्द-वाच्यः अर्थः अधिकृतस्य कर्मिणः अनात्मज्ञस्य त्रि-विधः संभवति;  
-न परमार्थ-दर्शिनः; इत्य् अयम् अर्थः दुर्ज्ञानः;  
-तस्मात् अत्र तत्त्वं न अन्यः वक्तुं समर्थः।  
-तस्मात् निश्चयं परमार्थ-शास्त्रार्थविषयम् अध्यवसायम् ऐश्वरं मे मत्तः श्रृणु॥  
-कः पुनः असौ निश्चयः इति; आह --,
-</details>
+भरत-सत्तम** भरतानां साधुतम।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.4॥ --,**निश्चयं श्रृणु** अवधारय **मे** मम वचनात् **तत्र त्यागे** त्यागसंन्यासविकल्पे यथादर्शिते **भरतसत्तम** भरतानां साधुतम। **त्यागो हि;** त्यागसंन्यासशब्दवाच्यो हि यः अर्थः सः एक एवेति अभिप्रेत्य आह -- त्यागो हि इति। **पुरुषव्याघ्र; त्रिविधः** त्रिप्रकारः तामसादिप्रकारैः **संप्रकीर्तितः** शास्त्रेषु सम्यक् कथितः यस्मात् तामसादिभेदेन त्यागसंन्यासशब्दवाच्यः अर्थः अधिकृतस्य कर्मिणः अनात्मज्ञस्य त्रिविधः संभवति; न परमार्थदर्शिनः; इत्ययमर्थः दुर्ज्ञानः; तस्मात् अत्र तत्त्वं न अन्यः वक्तुं समर्थः। तस्मात् निश्चयं परमार्थशास्त्रार्थविषयम् अध्यवसायम् ऐश्वरं मे मत्तः श्रृणु॥ कः पुनः असौ निश्चयः इति; आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.4 Bharata-sattama, O the most excellent among the descendants of
-Bharata; srnu, hear, understand; me, from Me, from My statement;
-niscayam, the firm conclusion; tatra tyage, regarding that tyaga,
-regarding these alternative veiws on tyaga and sannyasa as they have
-been shown. Hi, for; purusavyaghra, O greatest among men; tyagah, tyaga;
-samprakirtitah, has been clearly declared, has been distinctly spoken of
-in the scriptures; to be trividhah, of three kinds, threefold, under the
-classes of tamasa (those based on tamas \[Tamas: darkness, mental
-darkness, ignorance; one of the three alities of everything in Nature.
-Also see 14.8, and note under 2.45.-Tr.\], etc. The Lord has used the
-word tyaga with the idea that the (primary) meanings of tyaga and
-sannyasa are verily the same. Since it is difficult to comprehend this
-idea, that the primary meanings of the words tyaga and sannyasa can be
-threefold under the classification based on tamas etc. in the case of
-one who is unenlightened and who is alified for rites and duties-but not
-in the case of one who has realized the supreme Goal-,therefore no one
-else is capable of speaking the truth in this connection. Hence, listen
-to the firm conclusion of the Lord with regard to the supreme Truth as
-revealved by the scriptures. Which, again, is this firm conclusion; In
-reply the Lord says:
+18.4 Bharata-sattama, O the most excellent among the descendants of Bharata; srnu, hear, understand; me, from Me, from My statement; niscayam, the firm conclusion; tatra tyage, regarding that tyaga, regarding these alternative veiws on tyaga and sannyasa as they have been shown.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.4॥ इन विकल्पभेदोंमें --, हे भरतवंशियोंमें श्रेष्ठतम अर्जुन उस
-पूर्वदर्शित त्यागके विषयमें; अर्थात् त्यागसंन्यास सम्बन्धी विकल्पोंके
-विषयमें; तू मेरा निश्चय सुन; अर्थात् मेरे वचनोंसे कहा हुआ तत्त्व भली
-प्रकार समझ। त्याग और संन्यासशब्दका जो वाच्यार्थ है वह एक ही है; इस
-अभिप्रायसे केवल त्यागके नामसे ही,( प्रश्नका ) उत्तर देते हैं। हे
-पुरुषसिंह ( उस ) त्यागका शास्त्रोंमें तामस आदि तीन प्रकारके भेदोंसे भली
-प्रकार निरूपण किया गया है। जिससे कि आत्मज्ञानरहित कर्माधिकारी -- कर्मी
-पुरुषका ही त्यागसंन्यासशब्दका वाच्यार्थ ( संन्यास ) तामस आदि भेदोंसे तीन
-प्रकारका होना सम्भव है; परमार्थज्ञानी नहीं यह अभिप्राय समझमें आना बड़ा
-कठिन है; इसलिये इस विषयमें यथार्थ तत्त्व बतलानेको दूसरा कोई समर्थ नहीं
-है; अतः तू मुझ ईश्वरका शास्त्रोंके यथार्थ अभिप्रायसे युक्त निश्चय सुन।
+॥18.4॥ इन विकल्पभेदोंमें --, हे भरतवंशियोंमें श्रेष्ठतम अर्जुन उस पूर्वदर्शित त्यागके विषयमें; अर्थात् त्यागसंन्यास सम्बन्धी विकल्पोंके विषयमें; तू मेरा निश्चय सुन; अर्थात् मेरे वचनोंसे कहा हुआ तत्त्व भली प्रकार समझ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.4॥ कर्माधिकृतान् प्रत्येवोक्त-विकल्प-प्रवृत्ताव् अपि कुतो
-निर्धारण-सिद्धिस् तत्राह -- **तत्रेति।** तम् एव निश्चयं दर्शयितुम् आदौ
-त्याग-गतम् अवान्तर-विभागम् आह -- **त्यागो हीति।** ननु त्याग-संन्यासयोर् उभयोर् अपि
-प्रकृतत्वाविशेषे त्यागस्यैवावान्तर-विभागाभिधाने
-संन्यासस्योपेक्षितत्वमापद्येत नेत्य् आह -- **त्यागेति।** सात्त्विको
-राजसस् तामसश् चेत् युक्ते ऽर्थे त्रैविध्ये ऽपि स्वयम् एव निश्चया-संभवात्किमत्र
-भागवतेन निश्चयेनेत्याशङ्क्याह -- **यस्माद् इति।** भगवतो ऽन्येनोक्त-विभागे
-तत्त्वा निश्चयाद् भागवत-निश्चयस्य श्रोतव्यतेति निगमयति -- **तस्माद् इति।**
+॥18.4॥ कर्माधिकृतान् प्रत्येवोक्त-विकल्प-प्रवृत्ताव् अपि कुतो निर्धारण-सिद्धिस् तत्राह -- **तत्रेति।**
+
+</details>
+
+</details>
+
+  
+**त्यागो हि;** त्याग-संन्यास-शब्द-वाच्यो हि यः अर्थः सः एक एवेति अभिप्रेत्य आह -- त्यागो हि इति।   
+**पुरुष-व्याघ्र; त्रि-विधः** त्रि-प्रकारः तामसादि-प्रकारैः **संप्रकीर्तितः** शास्त्रेषु सम्यक् कथितः  
+यस्मात् तामसादि-भेदेन त्याग-संन्यास-शब्द-वाच्यः अर्थः अधिकृतस्य कर्मिणः अनात्मज्ञस्य त्रि-विधः संभवति;  
+न परमार्थ-दर्शिनः; इत्य् अयम् अर्थः दुर्ज्ञानः;  
+तस्मात् अत्र तत्त्वं न अन्यः वक्तुं समर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hi, for; purusavyaghra, O greatest among men; tyagah, tyaga; samprakirtitah, has been clearly declared, has been distinctly spoken of in the scriptures; to be trividhah, of three kinds, threefold, under the classes of tamasa (those based on tamas \[Tamas: darkness, mental darkness, ignorance; one of the three alities of everything in Nature. Also see 14.8, and note under 2.45.-Tr.\], etc. The Lord has used the word tyaga with the idea that the (primary) meanings of tyaga and sannyasa are verily the same. Since it is difficult to comprehend this idea, that the primary meanings of the words tyaga and sannyasa can be threefold under the classification based on tamas etc. in the case of one who is unenlightened and who is alified for rites and duties-but not in the case of one who has realized the supreme Goal-,therefore no one else is capable of speaking the truth in this connection. Hence, listen to the firm conclusion of the Lord with regard to the supreme Truth as revealved by the scriptures. Which, again, is this firm conclusion; In reply the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+त्याग और संन्यासशब्दका जो वाच्यार्थ है वह एक ही है; इस अभिप्रायसे केवल त्यागके नामसे ही,( प्रश्नका ) उत्तर देते हैं। हे पुरुषसिंह ( उस ) त्यागका शास्त्रोंमें तामस आदि तीन प्रकारके भेदोंसे भली प्रकार निरूपण किया गया है। जिससे कि आत्मज्ञानरहित कर्माधिकारी -- कर्मी पुरुषका ही त्यागसंन्यासशब्दका वाच्यार्थ ( संन्यास ) तामस आदि भेदोंसे तीन प्रकारका होना सम्भव है; परमार्थज्ञानी नहीं यह अभिप्राय समझमें आना बड़ा कठिन है; इसलिये इस विषयमें यथार्थ तत्त्व बतलानेको दूसरा कोई समर्थ नहीं है; अतः तू मुझ ईश्वरका शास्त्रोंके यथार्थ अभिप्रायसे युक्त निश्चय सुन।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तम् एव निश्चयं दर्शयितुम् आदौ त्याग-गतम् अवान्तर-विभागम् आह -- **त्यागो हीति।** ननु त्याग-संन्यासयोर् उभयोर् अपि प्रकृतत्वाविशेषे त्यागस्यैवावान्तर-विभागाभिधाने संन्यासस्योपेक्षितत्वमापद्येत नेत्य् आह -- **त्यागेति।**
+
+</details>
+
+</details>
+
+  
+तस्मात् निश्चयं परमार्थ-शास्त्रार्थविषयम् अध्यवसायम् ऐश्वरं मे मत्तः श्रृणु॥   
+कः पुनः असौ निश्चयः इति; आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सात्त्विको राजसस् तामसश् चेत् युक्ते ऽर्थे त्रैविध्ये ऽपि स्वयम् एव निश्चया-संभवात्किमत्र भागवतेन निश्चयेनेत्याशङ्क्याह -- **यस्माद् इति।** भगवतो ऽन्येनोक्त-विभागे तत्त्वा निश्चयाद् भागवत-निश्चयस्य श्रोतव्यतेति निगमयति -- **तस्माद् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -190,5 +191,4 @@ Learn from Me the truth about this abandonment, O best of the Bharatas; abandonm
 यस्मान्न तत्-तत्त्वमन्यो वक्तुं पारयति  
 तस्माद् ऐश्वरं मतम् अवधारयेति भावः ।  
 कः पुनरसौ त्वदीयो निश्चय इत्यपेक्षायामाह—यज्ञेति द्वाभ्याम् ।
-</details>
 </details>

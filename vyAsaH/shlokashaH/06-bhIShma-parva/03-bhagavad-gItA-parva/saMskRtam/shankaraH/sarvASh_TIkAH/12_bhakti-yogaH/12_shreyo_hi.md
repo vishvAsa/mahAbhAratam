@@ -6,263 +6,355 @@ title = "12 श्रेयो हि"
 
 इदानीं सर्व-कर्म-फल-त्यागं स्तौति --,
 
-॥12.12॥ 
+॥12.12॥
 
-**श्रेयः हि** प्रशस्यतरं **ज्ञानम्।**  
-कस्मात्? अविवेक-पूर्वकात् **अभ्यासात्।**  
-तस्माद् अपि **ज्ञानात्** ज्ञान-पूर्वकं **ध्यानं विशिष्यते।**  
-ज्ञानवतो **ध्यानात्** अपि **कर्म-फल-त्यागः;** विशिष्यते इति अनुषज्यते।  
-
-एवं कर्म-फल-त्यागात् पूर्व-विशेषणवतः  
-**शान्तिः** उपशमः  
-सहेतुकस्य संसारस्य **अनन्तरम्** एव स्यात्;  
-न तु कालान्तरम् अपेक्षते॥ 
-
-अज्ञस्य कर्मणि प्रवृत्तस्य पूर्वोपदिष्टोपायानुष्ठानाशक्तौ  
-सर्व-कर्मणां फल-त्यागः श्रेयः-साधनम् उपदिष्टम्; न प्रथमम् एव।  
-अतश् च श्रेयो हि ज्ञानम् अभ्यासात् इत्य् उत्तरोत्तर-विशिष्टत्वोपदेशेन सर्व-कर्म-फल-त्यागः स्तूयते; संपन्न-साधनानुष्ठानाशक्तौ अनुष्ठेयत्वेन श्रुतत्वात्।  
-केन साधर्म्येण स्तुतित्वम् यदा सर्वे प्रमुच्यन्ते (क0 उ₀ 6।14) इति सर्व-काम-प्रहाणात् अमृतत्वम् उक्तम् तत् प्रसिद्धम्।  
-कामाश् च सर्वे श्रौतस्मार्त-कर्मणां फलानि।  
-तत्-त्यागे च विदुषः ध्यान-निष्ठस्य अनन्तरैव शान्तिः  
-इति सर्वकाम-त्याग-सामान्यम् अज्ञ-कर्म-फल-त्यागस्य अस्ति इति तत्-सामान्यात् सर्व-कर्म-फल-त्याग-स्तुतिः इयं प्ररोचनार्था।  
-यथा अगस्त्येन ब्राह्मणेन समुद्रः पीतः  
-इति इदानींतनाः अपि ब्राह्मणाः ब्राह्मणत्व-सामान्यात् स्तूयन्ते; एवं कर्म-फल-त्यागात् कर्मयोगस्य श्रेयः-साधनत्वम् अभिहितम्॥  
-
-अत्र चात्मेश्वर-भेदम् आश्रित्य  
-विश्व-रूपय् ईश्वरे  
-चेतःसमाधान-लक्षणो योग उक्तः;  
-ईश्वरार्थं कर्मानुष्ठानादि च।  
-
-"अथैतद् अप्य् अशक्तो ऽसि" (गीता 12।11) इत्य् अज्ञान-कार्य-सूचनात्  
-
-> नाभेद-दर्शिनो ऽक्षरोपासकस्य कर्मयोग उपपद्यते  
-
-इति दर्शयति  
-तथा कर्म-योगिनो ऽक्षरोपासनानुपपत्तिम्।  
-
-ते प्राप्नुवन्ति माम् एव (गीता 12।4)  
-इत्य् अक्षरोपासकानां कैवल्य-प्राप्तौ स्वातन्त्र्यम् उक्त्वा;  
-इतरेषां पार-तन्त्र्याद् ईश्वराधीनतां दर्शितवान्  
-"तेषाम् अहं समुद्धर्ता" (गीता 12।7) इति।  
-
-यदि हीश्वरस्यात्म-भूतास् ते मता अभेद-दर्शित्वात्;  
-"अक्षर-स्वरूपा एव त" इति समुद्धरण-कर्म-वचनं  
-तान् प्रत्य् अपेशलं स्यात्।
-यस्माच् चार्जुनस्यात्यन्तम् एव हितैषी भगवान्  
-तस्य सम्यग्-दर्शनानन्वितं कर्मयोगं  
-भेद-दृष्टिम् अन्तम् एवोपदिशति।  
-न चात्मानम् ईश्वरं प्रमाणतो बुद्ध्वा  
-कस्यचिद् गुण-भावं जिगमिषति कश्चिद्; विरोधात्।
-</details>
+**श्रेयः हि** प्रशस्यतरं **ज्ञानम्।**   
+कस्मात्?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-इदानीं सर्वकर्मफलत्यागं स्तौति --,
-
-॥12.12॥ 
-
-**श्रेयः हि** प्रशस्यतरं **ज्ञानम्।**  
-कस्मात्? अविवेक-पूर्वकात् **अभ्यासात्।**  
-तस्माद् अपि **ज्ञानात्** ज्ञानपूर्वकं **ध्यानं विशिष्यते।**  
-ज्ञानवतो **ध्यानात्** अपि **कर्मफलत्यागः;** विशिष्यते इति अनुषज्यते।  
-
-एवं कर्म-फल-त्यागात् पूर्व-विशेषणवतः  
-**शान्तिः** उपशमः  
-सहेतुकस्य संसारस्य **अनन्तरम्** एव स्यात्;  
-न तु कालान्तरम् अपेक्षते॥ 
-
-अज्ञस्य कर्मणि प्रवृत्तस्य पूर्वोपदिष्टोपायानुष्ठानाशक्तौ सर्वकर्मणां फलत्यागः श्रेयःसाधनम् उपदिष्टम्; न प्रथममेव। अतश्च श्रेयो हि ज्ञानमभ्यासात् इत्युत्तरोत्तरविशिष्टत्वोपदेशेन सर्वकर्मफलत्यागः स्तूयते; संपन्नसाधनानुष्ठानाशक्तौ अनुष्ठेयत्वेन श्रुतत्वात्। केन साधर्म्येण स्तुतित्वम् यदा सर्वे प्रमुच्यन्ते (क0 उ₀ 6।14) इति सर्वकामप्रहाणात् अमृतत्वम् उक्तम् तत् प्रसिद्धम्। कामाश्च सर्वे श्रौतस्मार्तकर्मणां फलानि। तत्त्यागे च विदुषः ध्याननिष्ठस्य अनन्तरैव शान्तिः इति सर्वकामत्यागसामान्यम् अज्ञकर्मफलत्यागस्य अस्ति इति तत्सामान्यात् सर्वकर्मफलत्यागस्तुतिः इयं प्ररोचनार्था। यथा अगस्त्येन ब्राह्मणेन समुद्रः पीतः इति इदानींतनाः अपि ब्राह्मणाः ब्राह्मणत्वसामान्यात् स्तूयन्ते; एवं कर्मफलत्यागात् कर्मयोगस्य श्रेयःसाधनत्वमभिहितम्॥  
-
-अत्र चात्मेश्वरभेदम् आश्रित्य  
-विश्वरूपय् ईश्वरे  
-चेतःसमाधान-लक्षणो योग उक्तः;  
-ईश्वरार्थं कर्मानुष्ठानादि च।  
-
-"अथैतद् अप्य् अशक्तोऽसि" (गीता 12।11) इत्य् अज्ञान-कार्य-सूचनात्  
-
-> नाभेद-दर्शिनो ऽक्षरोपासकस्य कर्मयोग उपपद्यते  
-
-इति दर्शयति  
-तथा कर्मयोगिनो ऽक्षरोपासनानुपपत्तिम्।  
-
-ते प्राप्नुवन्ति मामेव (गीता 12।4)  
-इत्य् अक्षरोपासकानां कैवल्यप्राप्तौ स्वातन्त्र्यम् उक्त्वा;  
-इतरेषां पारतन्त्र्याद् ईश्वराधीनतां दर्शितवान्  
-"तेषाम् अहं समुद्धर्ता" (गीता 12।7) इति।  
-
-यदि हीश्वरस्यात्मभूतास् ते मता अभेददर्शित्वात्;  
-"अक्षर-स्वरूपा एव त" इति समुद्धरण-कर्म-वचनं  
-तान् प्रत्य् अपेशलं स्यात्।
-यस्माच् चार्जुनस्यात्यन्तम् एव हितैषी भगवान्  
-तस्य सम्यग्दर्शनानन्वितं कर्मयोगं भेददृष्टिमन्तम् एवोपदिशति।  
-न चात्मानम् ईश्वरं प्रमाणतो बुद्ध्वा  
-कस्यचिद् गुणभावं जिगमिषति कश्चिद्; विरोधात्।
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.12 Jnanam, knowledge; \[Firm conviction about the Self arrived at
-through Vedic texts and reasoning.\] is hi, surely; sreyah, superior;
--to what;-abhyasat, to practice \[Practice-repeated effort to ascertain
-the true meaning of Vedic texts, in order to acire knowledge.\] which is
-not preceded by discrimination. Dhyanam, meditation, undertaken along
-with knowledge; visisyate, surpasses even jnanat, that knowledge.
-Karma-phala-tyagah, renunciation of the results of works; excels even
-dhyanat, meditation associated with knowledge. ('Excels' has to be
-supplied.) Tyagat, from this renunciation of the results of actions, in
-the way described before; \[By dedicating all actions to God with the
-idea, 'May God be pleased.'\] santih, Peace, the cessation of
-transmigratory existence together with its cause; follows anantaram,
-immediately; not that it awaits another accasion. Should the
-unenlightened person engaged in works be unable to practise the
-disciplines enjoined earlier, then, for him has been enjoined
-renunciation of the results of all works as a means to Liberation. But
-this has not been done at the very beginning. And for this reason
-renunciation of the results of all works has been praised in, 'Knowledge
-is surely superior to practice,' etc. by teaching about the successive
-excellence. For it has been taught as being fit to be adopted by one in
-case he is unable to practise the disciplines already presented
-\[Presented from verse 3 onwards.\] Objection: From what similarly does
-the eulogy follow; Reply: In the verse, 'When all desires clinging to
-one's heart fall off' (Ka, 2.3.14), it has been stated that Immortality
-results from the rejection of all desires. That is well known. And 'all
-desires' means the 'result of all rites and duties enjoined in the Vedas
-and Smrtis'. From the renunciation of these, Peace surely comes
-immediately to the enlightened man who is steadfast in Knowledge. There
-is a similarity between renunciation of all desires and renunciation of
-the results of actions by an unenlightened person. Hence, on account of
-that similarity this eulogy of renunciation of the results of all
-actions is meant for rousing interest. As for instance, by saying that
-the sea was drunk up by the Brahmana Agastya, the Brahmanas of the
-present day are also praised owing to the similarity of Brahminhood. In
-this way it was been said that Karma-yoga becomes a means for
-Liberation,since it involves renunciaton of the rewards of works. Here,
-again, the Yoga consisting in the concentration of mind on God as the
-Cosmic Person, as also the performance of actions etc. for God, have
-been spoken of by assuming a difference between God and Self. In, 'If
-you are unable to do even this' (11) since it has been hinted that it
-(Karma-yoga) is an effect of ignorance, therefore the Lord is pointing
-out that Karma-yoga is not suitable for the meditator on the Immutable,
-who is aware of idenity (of the Self with God). The Lord is similarly
-pointing out the impossibility of a karma-yogin's meditation on the
-Immutable. In (the verse), 'they৷৷.attain Me alone' (4), having declared
-that those who meditate on the Immutable are independent so far as the
-attainment of Liberation is concerned, the Lord has shown in, '৷৷.I
-become the Deliverer' (7), that others have no independence; they are
-dependent on God. For, if they (the former) be considered to have become
-identified with God, they would be the same as the Immutable on account
-of (their) having realized non-difference. Conseently, speaking of them
-as objects of the act of deliverance will become inappropriate! And,
-since the Lord in surely the greatest well-wisher of Arjuna, He imparts
-instructions only about Karma-yoga, which involves perception of duality
-and is not associated with full Illumination. Also, no one who has
-realized his Self as God through valid means of knowledge would like
-subordination to another, since it involves a contradiction. Therefore,
-with the idea, 'I shall speak of the group of virtues (as stated in),
-"He hwo is not hateful towards any creature," etc. which are the direct
-means to Immortality, to those monks who meditate on the Immutable,who
-are steadfast in full enlightenment and have given up all desires,' the
-Lord proceeds:
+12.12 Jnanam, knowledge; \[Firm conviction about the Self arrived at through Vedic texts and reasoning.\] is hi, surely; sreyah, superior; -to what;-abhyasat, to practice \[Practice-repeated effort to ascertain the true meaning of Vedic texts, in order to acire knowledge.\] which is not preceded by discrimination.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.12॥ अब सर्व कर्मोंके फलत्यागकी स्तुति करते हैं --, निःसंन्देह ज्ञान
-श्रेष्ठतर है। किससे अविवेकपूर्वक किये हुए अभ्याससे उस ज्ञानसे भी
-ज्ञानपूर्वक ध्यान श्रेष्ठ है; और ( इसी प्रकार ) ज्ञानयुक्त ध्यानसे भी
-कर्मफलका त्याग अधिक श्रेष्ठ है। पहले बतलाये हुए विशेषणोंसे युक्त पुरुषको
-इस कर्मफलत्यागसे तुरंत ही शान्ति हो जाती है; अर्थात् हेतुसहित समस्त
-संसारकी निवृत्ति तत्काल ही हो जाती है। कालान्तरकी अपेक्षा नहीं रहती।
-कर्मोंमें लगे हुए अज्ञानीके लिये; पूर्वोक्त उपायोंका अनुष्ठान करनेमें
-असमर्थ होनेपर ही; सर्वकर्मोंके फलत्यागरूप कल्याणसाधनका उपदेश किया गया
-है; सबसे पहले नहीं। इसलिये श्रेयो हि ज्ञानमभ्यासात् इत्यादिसे उत्तरोत्तर
-श्रेष्ठता बतलाकर सर्वकर्मोंके फलत्यागकी स्तुति करते हैं क्योंकि उत्तम
-साधनोंका अनुष्ठान करनेमें असमर्थ होनेपर यह साधन भी अनुष्ठान करने योग्य
-माना गया है। पू₀ -- कौनसी समानताके कारण यह स्तुति की गयी हैं उ₀ -- जब (इसके हृदयमें स्थित ) समस्त कामनाएँ नष्ट हो जाती हैं इस श्रुतिसे समस्त
-कामनाओंके नाशसे अमृतत्वकी प्राप्ति बतलायी गयी है; यह प्रसिद्ध है। समस्त
-श्रौतस्मार्तकर्मोंके फलोंका नाम काम है; उनके त्यागसे ज्ञाननिष्ठ
-विद्वान्को तुरंत ही शान्ति मिलती है। 
+॥12.12॥
 
-अज्ञानीके कर्मफलत्यागमें भी सर्व कामनाओंका त्याग है ही;  
-अतः इस सर्व कामनाओंके त्यागकी समानताके कारण रुचि उत्पन्न करनेके लिये  
-यह सर्वकर्मफलत्यागकी स्तुति की गयी। जैसे अगस्त्य
-ब्राह्मणने समुद्र पी लिया था इसलिये आजकलके ब्राह्मणोंके भी ब्राह्मणत्वकी
-समानताके कारण स्तुति की जाती है। इस प्रकार कर्मफलके त्यागसे कर्मयोगकी
-कल्याणसाधनता बतलायी गयी है। यहाँ आत्मा और ईश्वरके भेदको स्वीकार करके
-विश्वरूप ईश्वरमें चित्तका समाधान करनारूप योग कहा है और ईश्वरके लिये कर्म
-करने आदिका भी उपदेश किया है। परंतु अथैतदप्यशक्तोऽसि इस कथनके द्वारा (
-कर्मयोगको ) अज्ञानका कार्य सूचित करते हुए भगवान् यह दिखलाते हैं कि जो
-अव्यक्त अक्षरकी उपासना करनेवाले अभेददर्शी हैं उनके लिये कर्मयोग सम्भव
-नहीं है। 
-
-साथ ही कर्मयोगियोंके लिये  
-अक्षरकी उपासना असम्भव दिखलाते हैं।  
-
-इसके सिवाय ( उन्होंने ) "ते प्राप्नुवन्ति मामेव" इस कथनसे  
-अक्षरकी उपासना करनेवालोंके लिये  
-मोक्षप्राप्तिमें स्वतन्त्रता बतलाकर  
-"तेषामहं समुद्धर्ता" इस कथनसे दूसरोंके लिये परतन्त्रता अर्थात् ईश्वराधीनता दिखलायी है।
-
-क्योंकि यदि वे ( कर्मयोगी भी ) ईश्वरके स्वरूप ही माने गये हैं  
-तब तो अभेददर्शी होनेके कारण  
-वे अक्षरस्वरूप ही हुए;  
-फिर उनके लिये उद्धार करनेका कथन असंगत होगा। 
-
-भगवान् अर्जुनके अत्यन्त ही हितैषी हैं;  
-इसलिये उसको सम्यक्ज्ञानसे जो मिश्रित नहीं है;  
-ऐसे भेददृष्टियुक्त केवल कर्मयोगका ही उपदेश करते हैं। ( ज्ञानकर्मके समुच्चयका नहीं )।  
-
-तथा ( यह भी युक्तिसिद्ध है कि ) ईश्वरभाव और सेवकभाव परस्परविरुद्ध है  
-इस कारण प्रमाणद्वारा आत्माको साक्षात् ईश्वररूपजान लेनेके बाद;  
-कोई भी; किसीका सेवक बनना नहीं चाहता।
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.12॥ उत्तर-श्लोक-तात्पर्यम् आह -- **इदानीम् इति।** ज्ञानं
-शब्द-युक्तिभ्याम् आत्म-निश्चयः।  
-अभ्यासो ज्ञानार्थ-श्रवणाभ्यासो निश्चय-पूर्वको
-ध्यानाभ्यासो वा।  
-तस्य विशिष्यमाणत्वे साक्षात्-कार-हेतुत्वं हेतुः।  
-त्यागस्य
-विशिष्टत्वे हेतुम् आह -- **एवम् इति।** प्रीणातु भगवान् इति
-तस्मिन् कर्म-संन्यास-पूर्वकम् इत्यर्थः।  
-पूर्व-विशेषणवतो नियत-चित्तस्य पुंसो
-यथोक्तत्यागादित्यर्थः।  
-अनन्तरम् एवेत्युक्तं व्यनक्ति -- **नत्विति।** न तु
-कर्म-फल-त्यागस्य सद्यः-शान्तिकरत्वे सम्यग्धीरेव तथेति
-श्रुति-स्मृति-प्रसिद्धिर् विरुध्येत तत्राह -- **अज्ञस्येति।** दीर्घेण
-कालेनादरनैरन्तर्यानुष्ठिताद्ध्यानाद् वस्तु-साक्षात्-कार-द्वारा
-संसार-दुःखोपशान्तेस् तथा-विधाद् ध्यानात् त्यागस्य
-विशिष्टत्वोक्तेस्तदीय-स्तुतिरत्रेष्टेत्याह -- **अतश् चेति।** तत्र हेतुम् आह
--- **संपन्नेति।** संपन्नानि प्राप्तानि  
+॥12.12॥
+
+</details>
+
+</details>
+
+अविवेक-पूर्वकात् **अभ्यासात्।**   
+तस्माद् अपि **ज्ञानात्** ज्ञान-पूर्वकं **ध्यानं विशिष्यते।**   
+ज्ञानवतो **ध्यानात्** अपि **कर्म-फल-त्यागः;** विशिष्यते इति अनुषज्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Dhyanam, meditation, undertaken along with knowledge; visisyate, surpasses even jnanat, that knowledge. Karma-phala-tyagah, renunciation of the results of works; excels even dhyanat, meditation associated with knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अब सर्व कर्मोंके फलत्यागकी स्तुति करते हैं --, निःसंन्देह ज्ञान श्रेष्ठतर है। किससे अविवेकपूर्वक किये हुए अभ्याससे उस ज्ञानसे भी ज्ञानपूर्वक ध्यान श्रेष्ठ है; और ( इसी प्रकार ) ज्ञानयुक्त ध्यानसे भी कर्मफलका त्याग अधिक श्रेष्ठ है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उत्तर-श्लोक-तात्पर्यम् आह -- **इदानीम् इति।** ज्ञानं शब्द-युक्तिभ्याम् आत्म-निश्चयः। अभ्यासो ज्ञानार्थ-श्रवणाभ्यासो निश्चय-पूर्वको ध्यानाभ्यासो वा। तस्य विशिष्यमाणत्वे साक्षात्-कार-हेतुत्वं हेतुः। त्यागस्य विशिष्टत्वे हेतुम् आह -- **एवम् इति।**
+
+</details>
+
+</details>
+
   
-साधनान्यक्षरोपासनादीनि तेषां मध्ये
-पूर्व-पूर्वस्यानुष्ठानाशक्तावुत्तरोत्तरस्यानुष्ठेयत्वेनोपदेशात् त्यागे
-चोपदेश-पर्यवसानादित्यर्थः।  
-त्यागे विशिष्टत्व-वचनस्य केन साधर्म्येण तं
-प्रति स्तुतित्वम् इति पृच्छति -- **केनेति।** उत्तरम् आह -- **यद् एति।**
-अमृतत्वमुक्तम्अथ मर्त्यो ऽमृतो भवति इति शेषाद् इति शेषः।
-कामप्रहाणस्यामृतत्वार्थत्वमथाकामयमान इत्यादावपि सिद्धमित्याह --
-**तद् इति।** कामत्यागस्यामृतत्व-हेतुत्वे ऽपि कथं कर्म-फल-त्यागस्य
-तद्धेतुत्वमित्याशङ्क्याह -- **कामाश् चेति।** कर्म-फल-त्यागाद् एव
-शान्तिश्चेज्ज्ञान-निष्ठोपेक्षितेत्याशङ्क्याह -- **तत्-त्यागे चेति।** तथापि
-कथम् अज्ञस्य कर्म-फल-त्याग-स्तुतिर् इत्य् आशङ्क्याह -- **इति सर्वेति।**
-विद्यावतस्त्यागवदविद्वत्त्यागस्यापि
-त्यागत्वाविशेषाद् विशिष्टत्वोक्तिर्युक्तेति स्तुतिमुपसंहरति --
-**इति,**तत्-सामान्याद् इति।  
-**किमर्था स्तुतिर् इत्य् आशङ्क्य त्यागे
-रुचिम् उत्पाद्य प्रवर्तयितुमित्याह --** प्ररोचनार्थेति।  
-**त्यागस्तुतिं
-दृष्टान्तेन स्पष्टयति --** यथेति।  
-**फल-त्यागः
-श्रेयो हेतुश् चेत् कर्मत्यागाद् अपि फल-त्याग-सिद्धेर् अलं
-कर्मानुष्ठानेनेत्याशङ्क्याह --** एवं कर्मेति।  
-**फलाभिलाषं त्यक्त्वा
-कर्मानुष्ठानस्यार्पितस्येश्वरे श्रेयो-हेतुतया
-विवक्षितत्वान्नानुष्ठानानर्थक्यमित्य् अर्थः।**
+ एवं कर्म-फल-त्यागात् पूर्व-विशेषणवतः  
+**शान्तिः** उपशमः  
+सहेतुकस्य संसारस्य **अनन्तरम्** एव स्यात्;  
+न तु कालान्तरम् अपेक्षते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+('Excels' has to be supplied.) Tyagat, from this renunciation of the results of actions, in the way described before; \[By dedicating all actions to God with the idea, 'May God be pleased.'\] santih, Peace, the cessation of transmigratory existence together with its cause; follows anantaram, immediately; not that it awaits another accasion. Should the unenlightened person engaged in works be unable to practise the disciplines enjoined earlier, then, for him has been enjoined renunciation of the results of all works as a means to Liberation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पहले बतलाये हुए विशेषणोंसे युक्त पुरुषको इस कर्मफलत्यागसे तुरंत ही शान्ति हो जाती है; अर्थात् हेतुसहित समस्त संसारकी निवृत्ति तत्काल ही हो जाती है।
+
+</details>
+
+</details>
+
+
+
+अज्ञस्य कर्मणि प्रवृत्तस्य पूर्वोपदिष्टोपायानुष्ठानाशक्तौ  
+सर्व-कर्मणां फल-त्यागः श्रेयः-साधनम् उपदिष्टम्; न प्रथमम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But this has not been done at the very beginning. And for this reason renunciation of the results of all works has been praised in, 'Knowledge is surely superior to practice,' etc. by teaching about the successive excellence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कालान्तरकी अपेक्षा नहीं रहती। कर्मोंमें लगे हुए अज्ञानीके लिये; पूर्वोक्त उपायोंका अनुष्ठान करनेमें असमर्थ होनेपर ही; सर्वकर्मोंके फलत्यागरूप कल्याणसाधनका उपदेश किया गया है; सबसे पहले नहीं।
+
+</details>
+
+</details>
+
+  
+अतश् च श्रेयो हि ज्ञानम् अभ्यासात् इत्य् उत्तरोत्तर-विशिष्टत्वोपदेशेन सर्व-कर्म-फल-त्यागः स्तूयते; संपन्न-साधनानुष्ठानाशक्तौ अनुष्ठेयत्वेन श्रुतत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये श्रेयो हि ज्ञानमभ्यासात् इत्यादिसे उत्तरोत्तर श्रेष्ठता बतलाकर सर्वकर्मोंके फलत्यागकी स्तुति करते हैं क्योंकि उत्तम साधनोंका अनुष्ठान करनेमें असमर्थ होनेपर यह साधन भी अनुष्ठान करने योग्य माना गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रीणातु भगवान् इति तस्मिन् कर्म-संन्यास-पूर्वकम् इत्यर्थः। पूर्व-विशेषणवतो नियत-चित्तस्य पुंसो यथोक्तत्यागादित्यर्थः। अनन्तरम् एवेत्युक्तं व्यनक्ति -- **नत्विति।** न तु कर्म-फल-त्यागस्य सद्यः-शान्तिकरत्वे सम्यग्धीरेव तथेति श्रुति-स्मृति-प्रसिद्धिर् विरुध्येत तत्राह -- **अज्ञस्येति।** दीर्घेण कालेनादरनैरन्तर्यानुष्ठिताद्ध्यानाद् वस्तु-साक्षात्-कार-द्वारा संसार-दुःखोपशान्तेस् तथा-विधाद् ध्यानात् त्यागस्य विशिष्टत्वोक्तेस्तदीय-स्तुतिरत्रेष्टेत्याह -- **अतश् चेति।**
+
+</details>
+
+</details>
+
+  
+केन साधर्म्येण स्तुतित्वम् यदा सर्वे प्रमुच्यन्ते (क0 उ₀ 6।14) इति सर्व-काम-प्रहाणात् अमृतत्वम् उक्तम् तत् प्रसिद्धम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For it has been taught as being fit to be adopted by one in case he is unable to practise the disciplines already presented \[Presented from verse 3 onwards.\] Objection: From what similarly does the eulogy follow; Reply: In the verse, 'When all desires clinging to one's heart fall off' (Ka, 2.3.14), it has been stated that Immortality results from the rejection of all desires. That is well known. And 'all desires' means the 'result of all rites and duties enjoined in the Vedas and Smrtis'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू₀ -- कौनसी समानताके कारण यह स्तुति की गयी हैं उ₀ -- जब (इसके हृदयमें स्थित ) समस्त कामनाएँ नष्ट हो जाती हैं इस श्रुतिसे समस्त कामनाओंके नाशसे अमृतत्वकी प्राप्ति बतलायी गयी है; यह प्रसिद्ध है। समस्त श्रौतस्मार्तकर्मोंके फलोंका नाम काम है; उनके त्यागसे ज्ञाननिष्ठ विद्वान्को तुरंत ही शान्ति मिलती है।
+
+</details>
+
+</details>
+
+  
+कामाश् च सर्वे श्रौतस्मार्त-कर्मणां फलानि।   
+तत्-त्यागे च विदुषः ध्यान-निष्ठस्य अनन्तरैव शान्तिः  
+इति सर्वकाम-त्याग-सामान्यम् अज्ञ-कर्म-फल-त्यागस्य अस्ति इति तत्-सामान्यात् सर्व-कर्म-फल-त्याग-स्तुतिः इयं प्ररोचनार्था।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From the renunciation of these, Peace surely comes immediately to the enlightened man who is steadfast in Knowledge. There is a similarity between renunciation of all desires and renunciation of the results of actions by an unenlightened person.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अज्ञानीके कर्मफलत्यागमें भी सर्व कामनाओंका त्याग है ही;  
+अतः इस सर्व कामनाओंके त्यागकी समानताके कारण रुचि उत्पन्न करनेके लिये  
+यह सर्वकर्मफलत्यागकी स्तुति की गयी।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र हेतुम् आह -- **संपन्नेति।** संपन्नानि प्राप्तानि  
+  
+साधनान्यक्षरोपासनादीनि तेषां मध्ये पूर्व-पूर्वस्यानुष्ठानाशक्तावुत्तरोत्तरस्यानुष्ठेयत्वेनोपदेशात् त्यागे चोपदेश-पर्यवसानादित्यर्थः। त्यागे विशिष्टत्व-वचनस्य केन साधर्म्येण तं प्रति स्तुतित्वम् इति पृच्छति -- **केनेति।** उत्तरम् आह -- **यद् एति।** अमृतत्वमुक्तम्अथ मर्त्यो ऽमृतो भवति इति शेषाद् इति शेषः। कामप्रहाणस्यामृतत्वार्थत्वमथाकामयमान इत्यादावपि सिद्धमित्याह -- **तद् इति।** कामत्यागस्यामृतत्व-हेतुत्वे ऽपि कथं कर्म-फल-त्यागस्य तद्धेतुत्वमित्याशङ्क्याह -- **कामाश् चेति।** कर्म-फल-त्यागाद् एव शान्तिश्चेज्ज्ञान-निष्ठोपेक्षितेत्याशङ्क्याह -- **तत्-त्यागे चेति।**
+
+</details>
+
+</details>
+
+  
+यथा अगस्त्येन ब्राह्मणेन समुद्रः पीतः  
+इति इदानींतनाः अपि ब्राह्मणाः ब्राह्मणत्व-सामान्यात् स्तूयन्ते; एवं कर्म-फल-त्यागात् कर्मयोगस्य श्रेयः-साधनत्वम् अभिहितम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, on account of that similarity this eulogy of renunciation of the results of all actions is meant for rousing interest. As for instance, by saying that the sea was drunk up by the Brahmana Agastya, the Brahmanas of the present day are also praised owing to the similarity of Brahminhood.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे अगस्त्य ब्राह्मणने समुद्र पी लिया था इसलिये आजकलके ब्राह्मणोंके भी ब्राह्मणत्वकी समानताके कारण स्तुति की जाती है।
+
+</details>
+
+</details>
+
+  
+ अत्र चात्मेश्वर-भेदम् आश्रित्य  
+विश्व-रूपय् ईश्वरे  
+चेतःसमाधान-लक्षणो योग उक्तः;  
+ईश्वरार्थं कर्मानुष्ठानादि च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In this way it was been said that Karma-yoga becomes a means for Liberation,since it involves renunciaton of the rewards of works. Here, again, the Yoga consisting in the concentration of mind on God as the Cosmic Person, as also the performance of actions etc. for God, have been spoken of by assuming a difference between God and Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार कर्मफलके त्यागसे कर्मयोगकी कल्याणसाधनता बतलायी गयी है। यहाँ आत्मा और ईश्वरके भेदको स्वीकार करके विश्वरूप ईश्वरमें चित्तका समाधान करनारूप योग कहा है और ईश्वरके लिये कर्म करने आदिका भी उपदेश किया है।
+
+</details>
+
+</details>
+
+  
+ "अथैतद् अप्य् अशक्तो ऽसि" (गीता 12।11) इत्य् अज्ञान-कार्य-सूचनात्  
+
+> नाभेद-दर्शिनो ऽक्षरोपासकस्य कर्मयोग उपपद्यते  
+
+इति दर्शयति  
+तथा कर्म-योगिनो ऽक्षरोपासनानुपपत्तिम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In, 'If you are unable to do even this' (11) since it has been hinted that it (Karma-yoga) is an effect of ignorance, therefore the Lord is pointing out that Karma-yoga is not suitable for the meditator on the Immutable, who is aware of idenity (of the Self with God). The Lord is similarly pointing out the impossibility of a karma-yogin's meditation on the Immutable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु अथैतदप्यशक्तोऽसि इस कथनके द्वारा ( कर्मयोगको ) अज्ञानका कार्य सूचित करते हुए भगवान् यह दिखलाते हैं कि जो अव्यक्त अक्षरकी उपासना करनेवाले अभेददर्शी हैं उनके लिये कर्मयोग सम्भव नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि कथम् अज्ञस्य कर्म-फल-त्याग-स्तुतिर् इत्य् आशङ्क्याह -- **इति सर्वेति।**
+
+</details>
+
+</details>
+
+  
+ ते प्राप्नुवन्ति माम् एव (गीता 12।4)  
+इत्य् अक्षरोपासकानां कैवल्य-प्राप्तौ स्वातन्त्र्यम् उक्त्वा;  
+इतरेषां पार-तन्त्र्याद् ईश्वराधीनतां दर्शितवान्  
+"तेषाम् अहं समुद्धर्ता" (गीता 12।7) इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In (the verse), 'they৷৷.attain Me alone' (4), having declared that those who meditate on the Immutable are independent so far as the attainment of Liberation is concerned, the Lord has shown in, '৷৷.I become the Deliverer' (7), that others have no independence; they are dependent on God.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+साथ ही कर्मयोगियोंके लिये  
+अक्षरकी उपासना असम्भव दिखलाते हैं। इसके सिवाय ( उन्होंने ) "ते प्राप्नुवन्ति मामेव" इस कथनसे  
+अक्षरकी उपासना करनेवालोंके लिये  
+मोक्षप्राप्तिमें स्वतन्त्रता बतलाकर  
+"तेषामहं समुद्धर्ता" इस कथनसे दूसरोंके लिये परतन्त्रता अर्थात् ईश्वराधीनता दिखलायी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्यावतस्त्यागवदविद्वत्त्यागस्यापि त्यागत्वाविशेषाद् विशिष्टत्वोक्तिर्युक्तेति स्तुतिमुपसंहरति -- **इति,**तत्-सामान्याद् इति। **किमर्था स्तुतिर् इत्य् आशङ्क्य त्यागे रुचिम् उत्पाद्य प्रवर्तयितुमित्याह --** प्ररोचनार्थेति।
+
+</details>
+
+</details>
+
+  
+ यदि हीश्वरस्यात्म-भूतास् ते मता अभेद-दर्शित्वात्;  
+"अक्षर-स्वरूपा एव त" इति समुद्धरण-कर्म-वचनं  
+तान् प्रत्य् अपेशलं स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, if they (the former) be considered to have become identified with God, they would be the same as the Immutable on account of (their) having realized non-difference. Conseently, speaking of them as objects of the act of deliverance will become inappropriate! And, since the Lord in surely the greatest well-wisher of Arjuna, He imparts instructions only about Karma-yoga, which involves perception of duality and is not associated with full Illumination.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि यदि वे ( कर्मयोगी भी ) ईश्वरके स्वरूप ही माने गये हैं  
+तब तो अभेददर्शी होनेके कारण  
+वे अक्षरस्वरूप ही हुए;  
+फिर उनके लिये उद्धार करनेका कथन असंगत होगा।
+
+</details>
+
+</details>
+
+यस्माच् चार्जुनस्यात्यन्तम् एव हितैषी भगवान्  
+तस्य सम्यग्-दर्शनानन्वितं कर्मयोगं  
+भेद-दृष्टिम् अन्तम् एवोपदिशति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Also, no one who has realized his Self as God through valid means of knowledge would like subordination to another, since it involves a contradiction.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+भगवान् अर्जुनके अत्यन्त ही हितैषी हैं;  
+इसलिये उसको सम्यक्ज्ञानसे जो मिश्रित नहीं है;  
+ऐसे भेददृष्टियुक्त केवल कर्मयोगका ही उपदेश करते हैं। ( ज्ञानकर्मके समुच्चयका नहीं )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**त्यागस्तुतिं दृष्टान्तेन स्पष्टयति --** यथेति। **फल-त्यागः श्रेयो हेतुश् चेत् कर्मत्यागाद् अपि फल-त्याग-सिद्धेर् अलं कर्मानुष्ठानेनेत्याशङ्क्याह --** एवं कर्मेति।
+
+</details>
+
+</details>
+
+  
+न चात्मानम् ईश्वरं प्रमाणतो बुद्ध्वा  
+कस्यचिद् गुण-भावं जिगमिषति कश्चिद्; विरोधात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, with the idea, 'I shall speak of the group of virtues (as stated in), "He hwo is not hateful towards any creature," etc. which are the direct means to Immortality, to those monks who meditate on the Immutable,who are steadfast in full enlightenment and have given up all desires,' the Lord proceeds:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा ( यह भी युक्तिसिद्ध है कि ) ईश्वरभाव और सेवकभाव परस्परविरुद्ध है  
+इस कारण प्रमाणद्वारा आत्माको साक्षात् ईश्वररूपजान लेनेके बाद;  
+कोई भी; किसीका सेवक बनना नहीं चाहता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**फलाभिलाषं त्यक्त्वा कर्मानुष्ठानस्यार्पितस्येश्वरे श्रेयो-हेतुतया विवक्षितत्वान्नानुष्ठानानर्थक्यमित्य् अर्थः।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -692,5 +784,4 @@ Better indeed is knowledge than practice; than knowledge is meditation more este
 अतः तद् अर्जुन-प्ररोचनार्थम् इति सिद्धम् ।  
 सकल-ब्रह्म-निष्ठानां तत्-प्राप्तौ साधनम् उक्त्वा  
 निष्कल-ब्रह्म-निष्ठानां संन्यासिनां धर्म-पूगम् उपन्यस्यति - अद्वेष्टेत्यादिभिरष्टभिः ।
-</details>
 </details>

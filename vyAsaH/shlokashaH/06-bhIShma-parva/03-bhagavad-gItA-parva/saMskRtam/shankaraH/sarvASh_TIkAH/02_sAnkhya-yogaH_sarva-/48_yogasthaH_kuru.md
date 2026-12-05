@@ -7,84 +7,77 @@ title = "48 योगस्थः कुरु"
 यदि कर्म-फल-प्रयुक्तेन न कर्तव्यं, कर्म  
 कथं तर्हि कर्तव्यम् इति उच्यते -
 
-॥2.48॥  
+॥2.48॥   
   
-**योग-स्थः** सन् **कुरु कर्माणि** केवलम् ईश्वरार्थम् तत्रापि ईश्वरो मे तुष्यतु इति **सङ्गं त्यक्त्वा धनञ्जय।** फल-तृष्णाशून्येन क्रियमाणे कर्मणि सत्त्व-शुद्धि-जा ज्ञान-प्राप्ति-लक्षणा सिद्धिः तद् विपर्यय-जा  
-असिद्धिः तयोः **सिद्ध्यसिद्ध्योः** अपि **समः** तुल्यः **भूत्वा** कुरु कर्माणि।  
-को ऽसौ योगः यत्र-स्थः कुरु इति उक्तम् इदम् एव तत् सिद्ध्यसिद्ध्योः **समत्वं योगः उच्यते॥  
-यत् पुनः समत्व-बुद्धि-युक्तम् ईश्वराराधनार्थं कर्मोक्तम् एतस्मात् कर्मणः  
-  
-**
-</details>
+**योग-स्थः** सन् **कुरु कर्माणि** केवलम् ईश्वरार्थम् तत्रापि ईश्वरो मे तुष्यतु इति **सङ्गं त्यक्त्वा धनञ्जय।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-यदि कर्म-फल-प्रयुक्तेन न कर्तव्यं, कर्म कथं तर्हि कर्तव्यमिति उच्यते -
-
-॥2.48॥  
-  
-**योगस्थः** सन् **कुरु कर्माणि** केवलमीश्वरार्थम् तत्रापि ईश्वरो मे तुष्यतु इति **सङ्गं त्यक्त्वा धनञ्जय।** फलतृष्णाशून्येन क्रियमाणे कर्मणि सत्त्वशुद्धिजा ज्ञानप्राप्तिलक्षणा सिद्धिः तद्विपर्ययजा असिद्धिः तयोः **सिद्ध्यसिद्ध्योः** अपि **समः** तुल्यः **भूत्वा** कुरु कर्माणि। कोऽसौ योगः यत्रस्थः कुरु इति उक्तम् इदमेव तत् सिद्ध्यसिद्ध्योः **समत्वं योगः उच्यते॥  
-यत्पुनः समत्वबुद्धियुक्तमीश्वराराधनार्थं कर्मोक्तम् एतस्मात्कर्मणः  
-  
-**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.48 If action is not to be undertaken by one who is under the impulsion
-of the fruits of action, how then are they to be undertaken; This is
-being stated: Yogasthah, by becoming established in Yoga; O Dhanajaya,
-kuru, undertake; karmani, actions, for the sake of God alone; even
-there, tyaktva, casting off; sangam, attachment, in the form, 'God will
-be pleased with me.' \['Undertake work for pleasing God, but not for
-propitiating Him to become favourable towards yourself.'\] Undertake
-actions bhutva, remaining; samah, eipoised; siddhi-asidhyoh, in success
-and failure even in the success characterized by the attainment of
-Knowledge that arises from the purification of the mind when one
-performs actions without hankering for the results, and in the failure
-that arises from its opposite. \[Ignorance, arising from the impurity of
-the mind.\] What is that Yoga with regard to being established in which
-it is said, 'undertake'; This indeed is that: the samatvam, eanimity in
-success and failure; ucyate, is called; yogah, Yoga.
+2.48 If action is not to be undertaken by one who is under the impulsion of the fruits of action, how then are they to be undertaken; This is being stated: Yogasthah, by becoming established in Yoga; O Dhanajaya, kuru, undertake; karmani, actions, for the sake of God alone; even there, tyaktva, casting off; sangam, attachment, in the form, 'God will be pleased with me.' \['Undertake work for pleasing God, but not for propitiating Him to become favourable towards yourself.'\] Undertake actions bhutva, remaining; samah, eipoised; siddhi-asidhyoh, in success and failure even in the success characterized by the attainment of Knowledge that arises from the purification of the mind when one performs actions without hankering for the results, and in the failure that arises from its opposite. \[Ignorance, arising from the impurity of the mind.\] What is that Yoga with regard to being established in which it is said, 'undertake'; This indeed is that: the samatvam, eanimity in success and failure; ucyate, is called; yogah, Yoga.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.48॥ यदि कर्मफलसे प्रेरित होकर कर्म नहीं करने चाहिये तो फिर किस
-प्रकार करने चाहिये इसपर कहते हैं  
+॥2.48॥ यदि कर्मफलसे प्रेरित होकर कर्म नहीं करने चाहिये तो फिर किस प्रकार करने चाहिये इसपर कहते हैं  
   
-हे धनंजय योगमें स्थित होकर केवल ईश्वरके लिय कर्म कर। उनमें भी ईश्वर
-मुझपर प्रसन्न हों। इस आशारूप आसक्तिको भी छोड़कर कर।  
-फलतृष्णारहित पुरुषद्वारा कर्म किये जानेपर अन्तःकरणकी शुद्धिसे उत्पन्न
-होनेवाली ज्ञानप्राप्ति तो सिद्धि है और उससे विपरीत ( ज्ञानप्राप्तिका न
-होना ) असिद्धि है ऐसी सिद्धि और असिद्धिमें भी सम होकर अर्थात् दोनोंको
-तुल्य समझकर कर्म कर।  
-वह कौनसा योग है जिसमें स्थित होकर कर्म करनेके लिये कहा है यही जो सिद्धि
-और असिद्धिमें समत्व है इसीको योग कहते हैं।
+हे धनंजय योगमें स्थित होकर केवल ईश्वरके लिय कर्म कर।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.48॥ आसक्तिर् अकरणे न युक्ता चेत् तर्हि क्लेशात्मकं कर्म किम्-उद्दिश्य
-कर्तव्यमित्याशङ्काम् अनूद्य श्लोकान्तरम् अवतारयति **यदीत्यादिना।**
-वक्ष्यमाण-योगम् उद्दिश्य तन्-निष्ठो भूत्वा कर्माणि क्लेशात्मकान्यपि
-विहितत्वाद् अनुष्ठेयानीत्याह **योगस्थः सन्निति।**
-कर्मानुष्ठानस्योद्देश्यं दर्शयति **केवलम् इति।**
+॥2.48॥ आसक्तिर् अकरणे न युक्ता चेत् तर्हि क्लेशात्मकं कर्म किम्-उद्दिश्य कर्तव्यमित्याशङ्काम् अनूद्य श्लोकान्तरम् अवतारयति **यदीत्यादिना।** वक्ष्यमाण-योगम् उद्दिश्य तन्-निष्ठो भूत्वा कर्माणि क्लेशात्मकान्यपि विहितत्वाद् अनुष्ठेयानीत्याह **योगस्थः सन्निति।** कर्मानुष्ठानस्योद्देश्यं दर्शयति **केवलम् इति।**
+
+</details>
+
+</details>
+
+फल-तृष्णाशून्येन क्रियमाणे कर्मणि सत्त्व-शुद्धि-जा ज्ञान-प्राप्ति-लक्षणा सिद्धिः तद् विपर्यय-जा  
+असिद्धिः तयोः **सिद्ध्यसिद्ध्योः** अपि **समः** तुल्यः **भूत्वा** कुरु कर्माणि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उनमें भी ईश्वर मुझपर प्रसन्न हों। इस आशारूप आसक्तिको भी छोड़कर कर।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 फलान्तरापेक्षामन्तरेणेश्वरार्थं  
-तत्-प्रसादनार्थम् अनुष्ठानम् इत्यर्थः।
-तर्हीश्वर-संतोषो ऽभिलाषगोचरी-भूतो भविष्यति नेत्य् आह **तत्रापीति।**
-ईश्वर-प्रसादनार्थे कर्मानुष्ठाने स्थिते ऽपीत्यर्थः।  
-सङ्गं त्यक्त्वा
-कुर्व् इति पूर्वेण संबन्धः।  
-आकाङ्क्षितं पूरयित्वा सिद्धि-शब्दार्थम् आह
-**फलेति।** तद् विपर्ययजा सत्त्वाशुद्धि-जन्या।  
-ज्ञान-प्राप्ति-लक्षणेति
-यावत्।  
-कर्माननुतिष्ठतो योगम् उद्दिश्य शेषतया प्रकृतम् आकाङ्क्षा-पूर्वकं
-प्रकटयति **कोऽसावित्यादिना।  
+तत्-प्रसादनार्थम् अनुष्ठानम् इत्यर्थः। तर्हीश्वर-संतोषो ऽभिलाषगोचरी-भूतो भविष्यति नेत्य् आह **तत्रापीति।** ईश्वर-प्रसादनार्थे कर्मानुष्ठाने स्थिते ऽपीत्यर्थः। सङ्गं त्यक्त्वा कुर्व् इति पूर्वेण संबन्धः। आकाङ्क्षितं पूरयित्वा सिद्धि-शब्दार्थम् आह **फलेति।** तद् विपर्ययजा सत्त्वाशुद्धि-जन्या। ज्ञान-प्राप्ति-लक्षणेति यावत्।
+
+</details>
+
+</details>
+
+  
+को ऽसौ योगः यत्र-स्थः कुरु इति उक्तम् इदम् एव तत् सिद्ध्यसिद्ध्योः **समत्वं योगः उच्यते॥  
+यत् पुनः समत्व-बुद्धि-युक्तम् ईश्वराराधनार्थं कर्मोक्तम् एतस्मात् कर्मणः  
+  
 **
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फलतृष्णारहित पुरुषद्वारा कर्म किये जानेपर अन्तःकरणकी शुद्धिसे उत्पन्न होनेवाली ज्ञानप्राप्ति तो सिद्धि है और उससे विपरीत ( ज्ञानप्राप्तिका न होना ) असिद्धि है ऐसी सिद्धि और असिद्धिमें भी सम होकर अर्थात् दोनोंको तुल्य समझकर कर्म कर। वह कौनसा योग है जिसमें स्थित होकर कर्म करनेके लिये कहा है यही जो सिद्धि और असिद्धिमें समत्व है इसीको योग कहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्माननुतिष्ठतो योगम् उद्दिश्य शेषतया प्रकृतम् आकाङ्क्षा-पूर्वकं प्रकटयति **कोऽसावित्यादिना।  
+**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -1016,5 +1009,4 @@ Steadfast in devotion do thy works, O Dhanamjaya, casting off attachment, being 
 इत्येवं न मन्यते कर्म-योगी।  
 तथा कर्म-जं बुद्धि-युक्ता हि फलं त्यक्त्वा' (२।५१) इत्य्-अत्रापि फल-त्यागो विशेष-रूपेणैव फल-संबन्धेऽपि न ' अहं सुखी अहं दुःखी' इत्य्-एवं विशेष-रूपेण कर्म-योगी मन्यते।  
 सर्वत्र तद् बुद्धेर् एक-विधत्वात्।
-</details>
 </details>

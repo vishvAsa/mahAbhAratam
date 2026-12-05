@@ -7,66 +7,76 @@ title = "19 बहूनाञ् जन्मनामन्ते"
 ज्ञानी पुनर् अपि स्तूयते -
 
 ॥7.19॥ **बहूनां जन्मनां** ज्ञानार्थ-संस्काराश्रयाणाम् **अन्ते** समाप्तौ  
-**ज्ञानवान्** प्राप्तपरिपाक-ज्ञानः **मां** वासुदेवं प्रत्यग्-आत्मानं प्रत्यक्षतः **प्रपद्यते**।  
-
-कथम् **वासुदेवः सर्वम् इति।**  
-यः एवं सर्वात्मानं मां नारायणं प्रतिपद्यते  
-**सः महात्मा** न तत्समः अन्यः अस्ति अधिको वा।  
-अतः **सुदुर्लभः** मनुष्याणां सहस्रेषु इति हि उक्तम्॥
-</details>
+**ज्ञानवान्** प्राप्तपरिपाक-ज्ञानः **मां** वासुदेवं प्रत्यग्-आत्मानं प्रत्यक्षतः **प्रपद्यते**।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-ज्ञानी पुनरपि स्तूयते -
-
-॥7.19॥ **बहूनां जन्मनां** ज्ञानार्थ-संस्काराश्रयाणाम् **अन्ते** समाप्तौ  
-**ज्ञानवान्** प्राप्तपरिपाक-ज्ञानः **मां** वासुदेवं प्रत्यग्-आत्मानं प्रत्यक्षतः **प्रपद्यते**।  
-
-कथम् **वासुदेवः सर्वम् इति।**  
-यः एवं सर्वात्मानं मां नारायणं प्रतिपद्यते  
-**सः महात्मा** न तत्समः अन्यः अस्ति अधिको वा।  
-अतः **सुदुर्लभः** मनुष्याणां सहस्रेषु इति हि उक्तम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.19 Ante, at the end, after the completion; bahunam, of many; janmanam,
-births, which becme the repository for accumulating \[Ast. omits this
-word.-Tr.\] the tendencies leading to Knowledge; jnanavan, the man of
-Knowledge, who has got hiis Knowledge matured; directly prapadyate,
-attains; mam, Me, Vasudeva, who am the inmost Self; (realizing)-in what
-way;-iti, that; Vasudeva is sarvam, all. Sah, such a one, who realizes
-Me \[Here Ast. adds the word Narayana.-Tr.\] thus as the Self of all; is
-mahatma, a high-souled one. There is none else who can eal or excel him.
-Therefore he is su-durlabhah, very rare among thousands of men, as it
-has been said (in verse 3). The reason why one does not realize that all
-this is verily Vasudeva, the Self, is being stated:
+7.19 Ante, at the end, after the completion; bahunam, of many; janmanam, births, which becme the repository for accumulating \[Ast. omits this word.-Tr.\] the tendencies leading to Knowledge; jnanavan, the man of Knowledge, who has got hiis Knowledge matured; directly prapadyate, attains; mam, Me, Vasudeva, who am the inmost Self; (realizing)-in what way;-iti, that; Vasudeva is sarvam, all.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.19॥ फिर भी ज्ञानीकी स्तुति करते हैं ज्ञानप्राप्तिके लिये जिनमें
-संस्कारोंका संग्रह किया जाय ऐसे बहुतसे जन्मोंका अन्तसमाप्ति होनेपर (
-अन्तिम जन्ममें ) परिपक्व ज्ञानको प्राप्त हुआ ज्ञानी अन्तरात्मारूप मुझ
-वासुदेवको सब कुछ वासुदेव ही है इस प्रकार प्रत्यक्षरूपसे प्राप्त होता है।
-जो इस प्रकार सर्वात्मरूप मुझ परमात्माको प्रत्यक्षरूपसे प्राप्त हो जाता
-है वह महात्मा है उसके समान याउससे अधिक और कोई नहीं है अतः कहा है कि
-हजारों मनुष्योंमें भी ऐसा पुरुष अत्यन्त दुर्लभ है।
+॥7.19॥ फिर भी ज्ञानीकी स्तुति करते हैं ज्ञानप्राप्तिके लिये जिनमें संस्कारोंका संग्रह किया जाय ऐसे बहुतसे जन्मोंका अन्तसमाप्ति होनेपर ( अन्तिम जन्ममें ) परिपक्व ज्ञानको प्राप्त हुआ ज्ञानी अन्तरात्मारूप मुझ वासुदेवको सब कुछ वासुदेव ही है इस प्रकार प्रत्यक्षरूपसे प्राप्त होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.19॥ उत्तर-श्लोकस्य गतार्थत्वं परिहरति **ज्ञानीति।** ज्ञानार्थ-संस्कारो
-वासना तत्तज्-जन्मनि पुण्य-कर्मानुष्ठान-जनिता बुद्धि-शुद्धिस् तद् आश्रयाणां
-तद्वतामनन्तानां जन्मनाम् इति यावत्।  
-ज्ञानवत्त्वं प्राक्तनेष्व् अपि जन्मसु
-संभावितमित्याशङ्क्याह **प्राप्तेति।** ज्ञानवतो भगवत्प्रतिपत्तिं
-प्रश्नद्वारा विवृणोति **कथम् इति।** यथोक्त-ज्ञानस्य तद्वतश् च दुर्लभत्वं
-सूचयति **य एवम् इति।** महत्-सर्वोत्कृष्टम् आत्म-शब्दितं वैभवम् अस्येति महात्मा।
-महात्मत्वे फलितम् आह **अत इति।** तत्र वाक्योपक्रमानुकूल्यं कथयति
-**मनुष्याणाम् इति।**
+॥7.19॥ उत्तर-श्लोकस्य गतार्थत्वं परिहरति **ज्ञानीति।** ज्ञानार्थ-संस्कारो वासना तत्तज्-जन्मनि पुण्य-कर्मानुष्ठान-जनिता बुद्धि-शुद्धिस् तद् आश्रयाणां तद्वतामनन्तानां जन्मनाम् इति यावत्। ज्ञानवत्त्वं प्राक्तनेष्व् अपि जन्मसु संभावितमित्याशङ्क्याह **प्राप्तेति।**
+
+</details>
+
+</details>
+
+  
+ कथम् **वासुदेवः सर्वम् इति।**   
+यः एवं सर्वात्मानं मां नारायणं प्रतिपद्यते  
+**सः महात्मा** न तत्समः अन्यः अस्ति अधिको वा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sah, such a one, who realizes Me \[Here Ast. adds the word Narayana.-Tr.\] thus as the Self of all; is mahatma, a high-souled one. There is none else who can eal or excel him. Therefore he is su-durlabhah, very rare among thousands of men, as it has been said (in verse 3).
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानवतो भगवत्प्रतिपत्तिं प्रश्नद्वारा विवृणोति **कथम् इति।** यथोक्त-ज्ञानस्य तद्वतश् च दुर्लभत्वं सूचयति **य एवम् इति।** महत्-सर्वोत्कृष्टम् आत्म-शब्दितं वैभवम् अस्येति महात्मा।
+
+</details>
+
+</details>
+
+  
+अतः **सुदुर्लभः** मनुष्याणां सहस्रेषु इति हि उक्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The reason why one does not realize that all this is verily Vasudeva, the Self, is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो इस प्रकार सर्वात्मरूप मुझ परमात्माको प्रत्यक्षरूपसे प्राप्त हो जाता है वह महात्मा है उसके समान याउससे अधिक और कोई नहीं है अतः कहा है कि हजारों मनुष्योंमें भी ऐसा पुरुष अत्यन्त दुर्लभ है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+महात्मत्वे फलितम् आह **अत इति।** तत्र वाक्योपक्रमानुकूल्यं कथयति **मनुष्याणाम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -248,5 +258,4 @@ At the end of many births, the man of wisdom comes to Me, (realising) that Vâsu
 तत्रोओत् समो ऽन्यो नास्तीत्य्-अर्थः ।  
 सर्वेषाम् ऽवासुदेवः सर्वम्ऽ इति ब्रह्मात्मैक्य-रूपैक-भक्तिः कुतो नोदेतीत्यत्र हेतुः  
 ऽन मां दुष्कृतिनःऽ इति श्लोकेनोक्तमपि पुनर्हेत्वन्तरमाह—कामैरिति चतुर्भिः ।
-</details>
 </details>

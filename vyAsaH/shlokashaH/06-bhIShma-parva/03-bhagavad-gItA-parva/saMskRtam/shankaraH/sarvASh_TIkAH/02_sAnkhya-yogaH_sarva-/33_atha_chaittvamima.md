@@ -4,54 +4,38 @@ title = "33 अथ चैत्त्वमिमम्"
 
 <details><summary>शङ्करः</summary>
 
-॥2.33॥  
+॥2.33॥   
   
 **अथ चेत् त्वम् इमं धर्म्यं** धर्माद् अनपेतं विहितं **संग्रामं**  
 युद्धं **न करिष्यसि** चेत् **ततः** तदकरणात् **स्व-धर्मं कीर्तिं च** महा-देवादि-समागम-निमित्तां **हित्वा** केवलं **पापम् अवाप्स्यसि॥  
 न केवलं स्व-धर्म-कीर्ति-परित्यागः  
   
 **
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.33॥  
-  
-**अथ चेत् त्वम् इमं धर्म्यं** धर्मादनपेतं विहितं **संग्रामं** युद्धं **न करिष्यसि** चेत् **ततः** तदकरणात् **स्वधर्मं कीर्तिं च** महादेवादिसमागमनिमित्तां **हित्वा** केवलं **पापम् अवाप्स्यसि॥  
-न केवलं स्वधर्मकीर्तिपरित्यागः  
-  
-**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.33 Atha, on the other hand; cet, if; tvam, you; na karisyasi, will not
-fight; even imam, this; dharmyam, righteous; samgramam, battle, which
-has presented itself as a duty, which is not opposed to righteousness,
-and which is enjoined (by the scriptures); tatah, then, because of not
-undertaking that; hitva, forsaking; sva-dharmam, your own duty; ca, and;
-kritim, fame, earned from encountering Mahadeva (Lord Siva) and others;
-avapsyasi, you will incur; only papam, sin.
+2.33 Atha, on the other hand; cet, if; tvam, you; na karisyasi, will not fight; even imam, this; dharmyam, righteous; samgramam, battle, which has presented itself as a duty, which is not opposed to righteousness, and which is enjoined (by the scriptures); tatah, then, because of not undertaking that; hitva, forsaking; sva-dharmam, your own duty; ca, and; kritim, fame, earned from encountering Mahadeva (Lord Siva) and others; avapsyasi, you will incur; only papam, sin.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.33॥ इस प्रकार कर्तव्यरूपसे प्राप्त होनेपर भी  
   
-यदि तू यह धर्मयुक्त धर्मसे ओतप्रोत युद्ध नहीं करेगा तो उस युद्धके न
-करनेके कारण अपने धर्मको और महादेव आदिके साथ युद्ध करनेसे प्राप्त हुई
-कीर्तिको नष्ट करके केवल पापको ही प्राप्त होगा।
+यदि तू यह धर्मयुक्त धर्मसे ओतप्रोत युद्ध नहीं करेगा तो उस युद्धके न करनेके कारण अपने धर्मको और महादेव आदिके साथ युद्ध करनेसे प्राप्त हुई कीर्तिको नष्ट करके केवल पापको ही प्राप्त होगा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.33॥ स्व-धर्मस्य युद्धस्य श्रद्धया करणे स्वर्गादि-महा-फलप्राप्तिं
-प्रदर्श्य तद् अकरणे प्रत्यवायप्राप्तिं प्रदर्शयन्नुत्तरश्लोक-गताथ-शब्दार्थं
-कथयति  **एवम् इति।** विहितत्वं फलवत्त्वमित्य्-अनेन प्रकारेणेत्यर्थः
-अन्वयार्थः पुनश् चेद् इत्य् अनूद्यते महादेवादीत्यादि-शब्देन महेन्द्रादयो
-गृह्यन्ते।
+॥2.33॥ स्व-धर्मस्य युद्धस्य श्रद्धया करणे स्वर्गादि-महा-फलप्राप्तिं प्रदर्श्य तद् अकरणे प्रत्यवायप्राप्तिं प्रदर्शयन्नुत्तरश्लोक-गताथ-शब्दार्थं कथयति  **एवम् इति।** विहितत्वं फलवत्त्वमित्य्-अनेन प्रकारेणेत्यर्थः अन्वयार्थः पुनश् चेद् इत्य् अनूद्यते महादेवादीत्यादि-शब्देन महेन्द्रादयो गृह्यन्ते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -170,5 +154,4 @@ Now if thou wouldst not fight this lawful battle, then, having abandoned thine o
 तथैव धर्मो न चेत् तादृशस्य जीवितस्यावस्थानं भवति।  
 यथा च युद्धे जीवित-विरहितं प्रेतीभूतं शरीरं सर्वतो गृध्रैर् विदीर्यते  
 तथा धर्म-विरहितं जीवितं सर्वतो महा-दोषैर् आकम्पते॥३३॥
-</details>
 </details>

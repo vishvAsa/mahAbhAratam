@@ -5,58 +5,65 @@ title = "12 इष्टान्भोगान्हि वो"
 <details><summary>शङ्करः</summary>
 
 ॥3.12॥ **इष्टान्** अभिप्रेतान् **भोगान् हि वः** युष्मभ्यं **देवाः दास्यन्ते** वितरिष्यन्ति  
-स्त्री-पशु-पुत्रादीन् **यज्ञ-भाविताः** यज्ञैः वर्धिताः तोषिताः इत्य् अर्थः।  
-**तैः** देवैः **दत्तान्** भोगान् **अप्रदाय** अदत्त्वा  
-आनृण्यम् अकृत्वा इत्य् अर्थः **एभ्यः** देवेभ्यः **यः भुङ्क्ते**  
-स्वदेहेन्द्रियाण्येव तर्पयति **स्तेन एव** तस्कर एव **सः** देवादि-स्वापहारी॥  
-ये पुनः
-</details>
+स्त्री-पशु-पुत्रादीन् **यज्ञ-भाविताः** यज्ञैः वर्धिताः तोषिताः इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.12॥ **इष्टान्** अभिप्रेतान् **भोगान् हि वः** युष्मभ्यं **देवाः दास्यन्ते** वितरिष्यन्ति स्त्रीपशुपुत्रादीन् **यज्ञभाविताः** यज्ञैः वर्धिताः तोषिताः इत्यर्थः। **तैः** देवैः **दत्तान्** भोगान् **अप्रदाय** अदत्त्वा आनृण्यमकृत्वा इत्यर्थः **एभ्यः** देवेभ्यः **यः भुङ्क्ते** स्वदेहेन्द्रियाण्येव तर्पयति **स्तेन एव** तस्कर एव **सः** देवादिस्वापहारी॥ ये पुनः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.12 'Yajna-bhavitah, being nourished, i.e. being satisfied, by
-sacrifices; devah, the gods; dasyante hi, will indeed give, will
-distribute; among vah, you; the istan, coveted; bhogan, enjoyments, such
-as wife, childeren and cattle. Sah, he; is eva, certainly; a stenah,
-thief, a stealer of the wealth of gods and others; yah, who; bhunkte,
-enjoys, gratifies only his own body and organs; with dattan, what
-enjoyable things have been given; taih, by them, by the gods; apradaya,
-without offering (these); hyah, to them, i.e. without repaying the d
-\[The three kinds of d-to the gods, to the rsis (sage), and to the
-manes-are repaid by satisfying them through sacrifices, celibacy
-(including study of the Vedas, etc.), and procreation, respectively.
-Unless one repays these ds, he incurs sin.\] to them.'
+3.12 'Yajna-bhavitah, being nourished, i.e. being satisfied, by sacrifices; devah, the gods; dasyante hi, will indeed give, will distribute; among vah, you; the istan, coveted; bhogan, enjoyments, such as wife, childeren and cattle.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.12॥ दूसरी बात यह भी है कि यज्ञद्वारा बढ़ाये हुए संतुष्ट किये हुए
-देवता लोग तुमलोगोंको स्त्री पशु पुत्र आदि इच्छित भोग देंगे। उन
-देवोंद्वारा दिये हुए भोगोंको उन्हें न देकर अर्थात् उनका ऋण न चुकाकर जो
-खाता है केवल अपने शरीर और इन्द्रियोंको ही तृप्त करता है वह देवताओंके
-स्वत्वको हरण करनेवाला चोर ही है।
+॥3.12॥ दूसरी बात यह भी है कि यज्ञद्वारा बढ़ाये हुए संतुष्ट किये हुए देवता लोग तुमलोगोंको स्त्री पशु पुत्र आदि इच्छित भोग देंगे।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.12॥ इतश् चाधिकृतेन कर्म कर्तव्यम् इत्याह **किञ्चेति।**
-कथम् अस्माभिर् भाविताः सन्तो देवा भावयिष्यन्त्य् अस्मान् इति तद् आह **इष्टान् इति।**
-यज्ञानुष्ठानेन पूर्वोक्त-रीत्या स्वर्गापवर्गयोर् भावे ऽपि कथं
-स्त्री-पशुपुत्रादि-सिद्धिर् इत्याशङ्क्य पूर्वार्धं व्याकरोति
-**इष्टानभिप्रेतान् इति।** पश्वादिभिश् च यज्ञानुष्ठान-द्वारा भोगो
-निवर्तनीयो ऽन्यथा प्रत्यवाय-प्रसङ्गाद् इत्य् उत्तरार्धं व्याचष्टे **तैरिति।**
-आनृण्यम् अकृत्वेत्य् अर्थः।  
-अथम् अर्थः देवानामृषीणां पितॄणां च यज्ञेन
-ब्रह्मचर्येण प्रजया च संतोषमनापाद्य  
-स्वकीयं कार्य-करण-संघातम् एव पोष्टुं
-भुञ्जानस्तस्करो भवतीति।
+॥3.12॥ इतश् चाधिकृतेन कर्म कर्तव्यम् इत्याह **किञ्चेति।** कथम् अस्माभिर् भाविताः सन्तो देवा भावयिष्यन्त्य् अस्मान् इति तद् आह **इष्टान् इति।** यज्ञानुष्ठानेन पूर्वोक्त-रीत्या स्वर्गापवर्गयोर् भावे ऽपि कथं स्त्री-पशुपुत्रादि-सिद्धिर् इत्याशङ्क्य पूर्वार्धं व्याकरोति **इष्टानभिप्रेतान् इति।**
+
+</details>
+
+</details>
+
+  
+**तैः** देवैः **दत्तान्** भोगान् **अप्रदाय** अदत्त्वा  
+आनृण्यम् अकृत्वा इत्य् अर्थः **एभ्यः** देवेभ्यः **यः भुङ्क्ते**  
+स्वदेहेन्द्रियाण्येव तर्पयति **स्तेन एव** तस्कर एव **सः** देवादि-स्वापहारी॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sah, he; is eva, certainly; a stenah, thief, a stealer of the wealth of gods and others; yah, who; bhunkte, enjoys, gratifies only his own body and organs; with dattan, what enjoyable things have been given; taih, by them, by the gods; apradaya, without offering (these); hyah, to them, i.e. without repaying the d \[The three kinds of d-to the gods, to the rsis (sage), and to the manes-are repaid by satisfying them through sacrifices, celibacy (including study of the Vedas, etc.), and procreation, respectively. Unless one repays these ds, he incurs sin.\] to them.'
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पश्वादिभिश् च यज्ञानुष्ठान-द्वारा भोगो निवर्तनीयो ऽन्यथा प्रत्यवाय-प्रसङ्गाद् इत्य् उत्तरार्धं व्याचष्टे **तैरिति।** आनृण्यम् अकृत्वेत्य् अर्थः। अथम् अर्थः देवानामृषीणां पितॄणां च यज्ञेन ब्रह्मचर्येण प्रजया च संतोषमनापाद्य  
+स्वकीयं कार्य-करण-संघातम् एव पोष्टुं भुञ्जानस्तस्करो भवतीति।
+
+</details>
+
+</details>
+
+  
+ये पुनः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन देवोंद्वारा दिये हुए भोगोंको उन्हें न देकर अर्थात् उनका ऋण न चुकाकर जो खाता है केवल अपने शरीर और इन्द्रियोंको ही तृप्त करता है वह देवताओंके स्वत्वको हरण करनेवाला चोर ही है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -155,5 +162,4 @@ Unless one repays these ds, he incurs sin.\] to them.'
 केवलं कार्य-कारण-संघात-लक्षणस्वकले वर-पोषणाय यो भुङ्क्ते देवर्षिपितृ-स्वापहारित्वेन,  
 स स्तेनः तस्कर एव भवतीत्यर्थः ।  
 देवर्षिपितृभ्यो विभागशः स्वस्व-भाग-प्रदानान्तरं भुञ्जानस्य पापाभावं प्रकटयति-
-</details>
 </details>

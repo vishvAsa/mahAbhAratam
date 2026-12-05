@@ -6,52 +6,56 @@ title = "23 तत्सदिति निर्देशो"
 
 ॥17.23॥ --, **तत् सत् इति** एवं **निर्देशः;** निर्दिश्यते  
 अनेनेति निर्देशः; **त्रि-विधो** नाम-निर्देशः **  
-ब्रह्मणः स्मृतः** चिन्तितः वेदान्तेषु ब्रह्मविद्भिः।  
-**ब्राह्मणाः तेन** निर्देशेन त्रि-विधेन **वेदा**श्च **यज्ञाश् च विहिताः**  
-निर्मिताः **पुरा** पूर्वम् इति निर्देश-स्तुत्य्-अर्थम् उच्यते॥
-</details>
+ब्रह्मणः स्मृतः** चिन्तितः वेदान्तेषु ब्रह्मविद्भिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.23॥ --, **तत् सत् इति** एवं **निर्देशः;** निर्दिश्यते अनेनेति निर्देशः; **त्रिविधो** नामनिर्देशः **ब्रह्मणः स्मृतः** चिन्तितः वेदान्तेषु ब्रह्मविद्भिः। **ब्राह्मणाः तेन** निर्देशेन त्रिविधेन **वेदा**श्च **यज्ञाश्च विहिताः** निर्मिताः **पुरा** पूर्वम् इति निर्देशस्तुत्यर्थम् उच्यते॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.23 Om, tat, sat-iti, this; is smrtah, considered, regarded, in the
-Vedanta, by the knowers of Brahman; to be the trividhah, threefold;
-nirdesah, designation, mention by name-nirdesa is that by which a thing
-is specified; brahmanah, of Brahman. The Brahmanas and the Vedas and the
-sacrifices were vihitah, ordainded, \[When some defect arises in
-sacrifice etc., then this is corrected by uttering one of these
-words-Om, tat, sat.\] created; tena, by that threefold designation;
-pura, in the days of yore \[In the beginning of creation by
-Prajapati.\]-this is said by way of eulogizing the designation.
+17.23 Om, tat, sat-iti, this; is smrtah, considered, regarded, in the Vedanta, by the knowers of Brahman; to be the trividhah, threefold; nirdesah, designation, mention by name-nirdesa is that by which a thing is specified; brahmanah, of Brahman.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.23॥ यज्ञ; दान और तप आदिको सद्गुणसम्पन्न बनानेके लिये यह उपदेश दिया
-जाता है --, ओम् तत् सत् -- यह तीन प्रकारका ब्रह्मका निर्देश है। जिससे
-कोई वस्तु बतलायी जाय उसका नाम निर्देश है; अतः यह ब्रह्मका तीन प्रकारका
-नाम है; ऐसा वेदान्तमें ब्रह्मज्ञानियोंद्वारा माना गया है। पूर्वकालमें इस
-तीन प्रकारके नामसे ही ब्राह्मण; वेद और यज्ञये सब रचे गये हैं। यह
-ब्रह्मके नामकी स्तुति करनेके लिये कहा जाता है।
+॥17.23॥ यज्ञ; दान और तप आदिको सद्गुणसम्पन्न बनानेके लिये यह उपदेश दिया जाता है --, ओम् तत् सत् -- यह तीन प्रकारका ब्रह्मका निर्देश है। जिससे कोई वस्तु बतलायी जाय उसका नाम निर्देश है; अतः यह ब्रह्मका तीन प्रकारका नाम है; ऐसा वेदान्तमें ब्रह्मज्ञानियोंद्वारा माना गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.23॥ विहितानां कर्मणां प्रमाद-युक्ते वैगुण्ये कथं परिहारः
-स्याद् इत्याशङ्क्याह -- **यज्ञेति।**मिति ब्रह्म इत्यादि-श्रुतेः ओम् इति
-तावद् ब्रह्मणो नाम-निर्देशः;तत्त्वम् असि इति श्रुतेः तद् इत्य् अपि ब्रह्मणो
-नाम-निर्देशः;सद् एव सोम्येदम् इति श्रुतेः सदित्य् अपि तस्य नामेति मत्वाह --
-**ओम् इति।** कथं निर्देशेन तेषां विधानम् इत्याशङ्क्याह -- **निर्दिश्यत
-इति।** यज्ञादीनां वैगुण्यप्रतीतिकाले यथोक्त-नाम्नामन्यतमोच्चारणादवैगुण्यं
-सिध्यतीति भावः।  
-कर्म-साद्गुण्य-कारणं त्रिविधं नाम स्तौति -- **ब्राह्मणा
-इति।** पूर्वं सर्गादौ निर्माणं च प्रजापतिकर्तृकम्।
+॥17.23॥ विहितानां कर्मणां प्रमाद-युक्ते वैगुण्ये कथं परिहारः स्याद् इत्याशङ्क्याह -- **यज्ञेति।**मिति ब्रह्म इत्यादि-श्रुतेः ओम् इति तावद् ब्रह्मणो नाम-निर्देशः;तत्त्वम् असि इति श्रुतेः तद् इत्य् अपि ब्रह्मणो नाम-निर्देशः;सद् एव सोम्येदम् इति श्रुतेः सदित्य् अपि तस्य नामेति मत्वाह -- **ओम् इति।**
+
+</details>
+
+</details>
+
+  
+**ब्राह्मणाः तेन** निर्देशेन त्रि-विधेन **वेदा**श्च **यज्ञाश् च विहिताः**  
+निर्मिताः **पुरा** पूर्वम् इति निर्देश-स्तुत्य्-अर्थम् उच्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The Brahmanas and the Vedas and the sacrifices were vihitah, ordainded, \[When some defect arises in sacrifice etc., then this is corrected by uttering one of these words-Om, tat, sat.\] created; tena, by that threefold designation; pura, in the days of yore \[In the beginning of creation by Prajapati.\]-this is said by way of eulogizing the designation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पूर्वकालमें इस तीन प्रकारके नामसे ही ब्राह्मण; वेद और यज्ञये सब रचे गये हैं। यह ब्रह्मके नामकी स्तुति करनेके लिये कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं निर्देशेन तेषां विधानम् इत्याशङ्क्याह -- **निर्दिश्यत इति।** यज्ञादीनां वैगुण्यप्रतीतिकाले यथोक्त-नाम्नामन्यतमोच्चारणादवैगुण्यं सिध्यतीति भावः। कर्म-साद्गुण्य-कारणं त्रिविधं नाम स्तौति -- **ब्राह्मणा इति।** पूर्वं सर्गादौ निर्माणं च प्रजापतिकर्तृकम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -186,5 +190,4 @@ Prajapati.\]-this is said by way of eulogizing the designation.
 त्रितयोच्चारणेनान्यतमोच्चारणेन वा रजस्-तमो-दोष-प्रयुक्तं वैगुण्यम् अपि यज्ञादिकस्य साङ्गुण्यं भवेद् इत्यर्थः ।  
 पुरा सर्गादौ विधात्रा तेन निर्देश-त्रयेण ब्राह्मणा वेदाश् च यज्ञाश् च विहिता निर्मिताः ।  
 ओंकारादीनां प्राशस्त्यं प्रकटयति—
-</details>
 </details>

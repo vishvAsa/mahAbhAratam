@@ -4,49 +4,56 @@ title = "27 जातस्य हि"
 
 <details><summary>शङ्करः</summary>
 
-॥2.27॥  
+॥2.27॥   
   
-जातस्य हि लब्ध-जन्मनः ध्रुवः अव्यभिचारी मृत्युः मरणं ध्रुवं जन्म मृतस्य च।  
-तस्मादपरिहार्यो ऽयं जन्मम् अरण-लक्षणो ऽर्थः।  
-तस्मिन्नपरिहार्ये ऽर्थे न त्वं शोचितुम् अर्हसि॥  
-कार्य-करण-संघातात्मकान्यपि भूतान्य् उद्दिश्य शोको न युक्तः कर्तुम् यतः
-</details>
+जातस्य हि लब्ध-जन्मनः ध्रुवः अव्यभिचारी मृत्युः मरणं ध्रुवं जन्म मृतस्य च।   
+तस्मादपरिहार्यो ऽयं जन्मम् अरण-लक्षणो ऽर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.27॥  
-  
-जातस्य हि लब्धजन्मनः ध्रुवः अव्यभिचारी मृत्युः मरणं ध्रुवं जन्म मृतस्य च। तस्मादपरिहार्योऽयं जन्ममरणलक्षणोऽर्थः। तस्मिन्नपरिहार्येऽर्थे न त्वं शोचितुमर्हसि॥  
-कार्यकरणसंघातात्मकान्यपि भूतान्युद्दिश्य शोको न युक्तः कर्तुम् यतः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.27 This being so, 'death of anyone born', etc. Hi, for; mrtyuh, death;
-jatasya, of anyone born; dhruvah, is certain; is without exception; ca,
-and mrtasya, of the dead; janmah, (re-) birth; is dhruvam, a certainly.
-Tasmat, therefore, this fact, viz birth and death, is inevitable. With
-regard to that (fact), apariharye, over an enevitable; arthe, fact;
-tvam, you; na arhasi, ought not; socitum, to grieve.
+2.27 This being so, 'death of anyone born', etc. Hi, for; mrtyuh, death; jatasya, of anyone born; dhruvah, is certain; is without exception; ca, and mrtasya, of the dead; janmah, (re-) birth; is dhruvam, a certainly. Tasmat, therefore, this fact, viz birth and death, is inevitable.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.27॥ ऐसा होनेसे  
   
-जिसने जन्म लिया है उसका मरण ध्रुव निश्चित है और जो मर गया है उसका जन्म
-ध्रुव निश्चित है इसलिये यह जन्ममरणरूप भाव अपरिहार्य है अर्थात् किसी
-प्रकार भी इसका प्रतिकार नहीं किया जा सकता इस अपरिहार्य विषयके निमित्त
-तुझे शोक करना उचित नहीं।
+जिसने जन्म लिया है उसका मरण ध्रुव निश्चित है और जो मर गया है उसका जन्म ध्रुव निश्चित है इसलिये यह जन्ममरणरूप भाव अपरिहार्य है अर्थात् किसी प्रकार भी इसका प्रतिकार नहीं किया जा सकता इस अपरिहार्य विषयके निमित्त तुझे शोक करना उचित नहीं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.27॥ तयोर् अवश्यं-भावित्वे सत्य् अनु शोकस्याकर्तव्यत्वे हेत्वन्तरम् आह
-**तथा चेति।  
+॥2.27॥
+
+</details>
+
+</details>
+
+  
+तस्मिन्नपरिहार्ये ऽर्थे न त्वं शोचितुम् अर्हसि॥   
+कार्य-करण-संघातात्मकान्यपि भूतान्य् उद्दिश्य शोको न युक्तः कर्तुम् यतः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+With regard to that (fact), apariharye, over an enevitable; arthe, fact; tvam, you; na arhasi, ought not; socitum, to grieve.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोर् अवश्यं-भावित्वे सत्य् अनु शोकस्याकर्तव्यत्वे हेत्वन्तरम् आह **तथा चेति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -547,5 +554,4 @@ To that which is born, death is indeed certain; and to that which is dead, birth
 स्व-धर्म-त्यागिन्यर्जुने भीष्मद्रोणादीनां पूर्ववत् प्रेमासंभवात्।  
 यतो दयया न्यस्त-शस्त्रम् अप्य् अर्जुनं भीष्मद्रोणादयो न बहु मन्येरन्निति।  
 एवं द्वितीयादि-पञ्चमान्तैश्चतुर्भिः प्रकरणैर् यत् कारण-चतुष्टयं प्रतिपादितं तस्याऽऽवश्यकत्वं प्रदर्शितम्।
-</details>
 </details>

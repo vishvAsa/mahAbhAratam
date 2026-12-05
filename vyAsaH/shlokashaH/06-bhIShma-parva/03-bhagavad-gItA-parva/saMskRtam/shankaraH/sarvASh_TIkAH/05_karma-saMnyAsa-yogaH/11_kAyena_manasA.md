@@ -5,56 +5,72 @@ title = "11 कायेन मनसा"
 <details><summary>शङ्करः</summary>
 
 ॥5.11॥ **कायेन** देहेन **मनसा बुद्ध्या** च **केवलैः** ममत्व-वर्जितैः  
-ईश्वरायैव कर्म करोमि न मम फलाय इति ममत्व-बुद्धि-शून्यैः**इन्द्रियैर् अपि** केवल-शब्दः कायादिभिर् अपि प्रत्येकं संबध्यते सर्व-व्यापारेषु ममतावर्जनाय।  
-**योगिनः** कर्मिणः **कर्म कुर्वन्ति सङ्गं त्यक्त्वा**  
-फल-विषयम् **आत्म-शुद्धये** सत्त्व-शुद्धये इत्य् अर्थः।  
-तस्मात् तत्रैव तव अधिकारः इति कुरु कर्मैव॥  
-यस्माच् च
-</details>
+ईश्वरायैव कर्म करोमि न मम फलाय इति ममत्व-बुद्धि-शून्यैः**इन्द्रियैर् अपि** केवल-शब्दः कायादिभिर् अपि प्रत्येकं संबध्यते सर्व-व्यापारेषु ममतावर्जनाय।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.11॥ **कायेन** देहेन **मनसा बुद्ध्या** च **केवलैः** ममत्ववर्जितैः ईश्वरायैव कर्म करोमि न मम फलाय इति ममत्वबुद्धिशून्यैः**इन्द्रियैरपि** केवलशब्दः कायादिभिरपि प्रत्येकं संबध्यते सर्वव्यापारेषु ममतावर्जनाय। **योगिनः** कर्मिणः **कर्म कुर्वन्ति सङ्गं त्यक्त्वा** फलविषयम् **आत्मशुद्धये** सत्त्वशुद्धये इत्यर्थः। तस्मात् तत्रैव तव अधिकारः इति कुरु कर्मैव॥ यस्माच्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.11 Since tyaktva, by giving up sangam, attachment with regard to
-results; yoginah, the yogis, men of action; kurvanti, undertake; karma,
-work; kevalaih, merely- this word is to be construed with each of the
-words, body etc., so as to deny the idea of ownership with regard to all
-actions-; kayena, through the body; manasa, through the mind; buddhya,
-through the intellect; and api, even; indriyaih, through the organs,
-which are devoid of the idea of ownership, which are unassociated with
-ownership thus: 'I act only for God, and not for my gain'; atmasudhaye,
-for the purification of themselves, i.e., for the purification of the
-heart, therefore you have competence only for that. So you undertake
-action alone. And also since,
+5.11 Since tyaktva, by giving up sangam, attachment with regard to results; yoginah, the yogis, men of action; kurvanti, undertake; karma, work; kevalaih, merely- this word is to be construed with each of the words, body etc., so as to deny the idea of ownership with regard to all actions-; kayena, through the body; manasa, through the mind; buddhya, through the intellect; and api, even; indriyaih, through the organs, which are devoid of the idea of ownership, which are unassociated with ownership thus: 'I act only for God, and not for my gain'; atmasudhaye, for the purification of themselves, i.e., for the purification of the heart, therefore you have competence only for that.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.11॥ उसके कर्मोंका फल तो केवल अन्तःकरणकी शुद्धिमात्र ही होता है
-क्योंकि योगी लोग केवल यानी मैं सब कर्म ईश्वरके लिये ही करता हूँ अपने
-फलके लिये नहीं। इस भावसे जिनमें ममत्वबुद्धि नहीं रही है ऐसे शरीर मन
-बुद्धि और इन्द्रियोंसे फलविषयक आसक्तिको छोड़कर आत्मशुद्धिके लिये अर्थात्
-अन्तःकरणकी शुद्धिके लिये कर्म करते हैं। सभी क्रियाओंमें ममताका निषेध
-करनेके लिये केवल शब्दका काया आदि सभी शब्दोंके साथ सम्बन्ध है। तेरा भी
-उसीमें अधिकार है इसलिये तू भी कर्म ही कर।
+॥5.11॥ उसके कर्मोंका फल तो केवल अन्तःकरणकी शुद्धिमात्र ही होता है क्योंकि योगी लोग केवल यानी मैं सब कर्म ईश्वरके लिये ही करता हूँ अपने फलके लिये नहीं। इस भावसे जिनमें ममत्वबुद्धि नहीं रही है ऐसे शरीर मन बुद्धि और इन्द्रियोंसे फलविषयक आसक्तिको छोड़कर आत्मशुद्धिके लिये अर्थात् अन्तःकरणकी शुद्धिके लिये कर्म करते हैं। सभी क्रियाओंमें ममताका निषेध करनेके लिये केवल शब्दका काया आदि सभी शब्दोंके साथ सम्बन्ध है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.11॥ अविदुषस् तर्हि कृतेन कर्मणा किं स्याद् इत्याशङ्क्याह **केवलम् इति।**
-अज्ञस्येश्वरार्पण-बुद्ध्यानुष्ठितं कर्म  
-बुद्धि-शुद्धि-फलम् इत्यत्रैव हेतुम् आह
-**यस्माद् इति।** केवल-शब्दस्य प्रत्येकं संबन्धे प्रयोजनम् आह
-**सर्व-व्यापारेष्व् इति।** कर्मणश् चित्त-शुद्धि-फलत्वे तादर्थ्येन
-कर्मानुष्ठानम् एव तव कर्तव्यम् इति  
-यस्माद् इत्यस्यापेक्षितं वदन्फलितम् आह
-**तस्माद् इति।**
+॥5.11॥ अविदुषस् तर्हि कृतेन कर्मणा किं स्याद् इत्याशङ्क्याह **केवलम् इति।** अज्ञस्येश्वरार्पण-बुद्ध्यानुष्ठितं कर्म  
+बुद्धि-शुद्धि-फलम् इत्यत्रैव हेतुम् आह **यस्माद् इति।** केवल-शब्दस्य प्रत्येकं संबन्धे प्रयोजनम् आह **सर्व-व्यापारेष्व् इति।**
+
+</details>
+
+</details>
+
+  
+**योगिनः** कर्मिणः **कर्म कुर्वन्ति सङ्गं त्यक्त्वा**  
+फल-विषयम् **आत्म-शुद्धये** सत्त्व-शुद्धये इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So you undertake action alone.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तेरा भी उसीमें अधिकार है इसलिये तू भी कर्म ही कर।
+
+</details>
+
+</details>
+
+  
+तस्मात् तत्रैव तव अधिकारः इति कुरु कर्मैव॥   
+यस्माच् च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And also since,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मणश् चित्त-शुद्धि-फलत्वे तादर्थ्येन कर्मानुष्ठानम् एव तव कर्तव्यम् इति  
+यस्माद् इत्यस्यापेक्षितं वदन्फलितम् आह **तस्माद् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -154,5 +170,4 @@ By the body, by the mind, by the intellect, by mere senses also, Yogins perform 
 नित्य-नैमित्तिकादि कर्म कुर्वन्ति ।  
 येनैव कर्मणा कश्चिद् बध्यते तेनैव कर्मणा कश्चिन्मुच्यत  
 इत्य्-अत्र कर्म-फलसङ्गासङ्गनिष्ठौ बन्धमोक्षावित्याह—
-</details>
 </details>

@@ -6,58 +6,82 @@ title = "08 असत्यमप्रतिष्ठन् ते"
 
 ॥16.8॥ --,**असत्यं** यथा वयम् अनृत-प्रायाः तथा इदं जगत् सर्वम् असत्यम्; **अप्रतिष्ठं** च न अस्य धर्माधर्मौ प्रतिष्ठा  
 अतः अप्रतिष्ठं च; इति **ते** आसुराः जनाः **जगत् आहुः; अनीश्वरम्** न च धर्माधर्मसव्यपेक्षकः अस्य शासिता ईश्वरः विद्यते  
-इति अतः अनीश्वरं जगत् आहुः।  
-किं च; **अपरस्पर-संभूतं** काम-प्रयुक्तयोः स्त्रीपुरुषयोः अन्योन्य-संयोगात् जगत् सर्वं संभूतम्।  
-**किम् अन्यत् काम-हैतुकं** काम-हेतुकम् एव काम-हैतुकम्।  
-किम् अन्यत् जगतः कारणम् न किञ्चित् अदृष्टं धर्माधर्मादि कारणान्तरं विद्यते  
-जगतः काम एव प्राणिनां कारणम् इति लोकायतिक-दृष्टिः इयम्॥
-</details>
+इति अतः अनीश्वरं जगत् आहुः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.8॥ --,**असत्यं** यथा वयम् अनृतप्रायाः तथा इदं जगत् सर्वम् असत्यम्; **अप्रतिष्ठं** च न अस्य धर्माधर्मौ प्रतिष्ठा अतः अप्रतिष्ठं च; इति **ते** आसुराः जनाः **जगत् आहुः; अनीश्वरम्** न च धर्माधर्मसव्यपेक्षकः अस्य शासिता ईश्वरः विद्यते इति अतः अनीश्वरं जगत् आहुः। किं च; **अपरस्परसंभूतं** कामप्रयुक्तयोः स्त्रीपुरुषयोः अन्योन्यसंयोगात् जगत् सर्वं संभूतम्। **किमन्यत् कामहैतुकं** कामहेतुकमेव कामहैतुकम्। किमन्यत् जगतः कारणम् न किञ्चित् अदृष्टं धर्माधर्मादि कारणान्तरं विद्यते जगतः काम एव प्राणिनां कारणम् इति लोकायतिकदृष्टिः इयम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.8 Te, they, the domoniacal persons; ahuh, say; that the jagat, world;
-is asatyam, unreal-as we ourselves are prone to falsehood, so is this
-whole world unreal; apratistham, it has no basis, it does not have
-righteousness and unrighteousness as its basis; it is anisvaram, without
-a God-nor is there a God who rules this (world) according to
-rigtheousness and unrighteousness (of beings). Hence they say that the
-world is godless. Moreover, it is aparaspara-sambhutam, born of mutual
-union. The whole world is born of the union of the male and female
-impelled by passion. (That union is) kama-haitukam, brought about by
-passion. Kama-haitukam and kama-hetukam are the same. Kim anyat, what
-other (cause can there be); There exists to other unseen cause such as
-righteousness, unrigtheousness, etc. Certainly, the passion of living
-beings is the cause of the world. This is the view of the materialists.
+16.8 Te, they, the domoniacal persons; ahuh, say; that the jagat, world; is asatyam, unreal-as we ourselves are prone to falsehood, so is this whole world unreal; apratistham, it has no basis, it does not have righteousness and unrighteousness as its basis; it is anisvaram, without a God-nor is there a God who rules this (world) according to rigtheousness and unrighteousness (of beings). Hence they say that the world is godless.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.8॥ तथा --, वे आसुर स्वभाववाले मनुष्य कहा करते हैं कि जैसे हम झूठसे
-भरे हुए हैं; वैसे ही यह सारा संसार भी झूठा और प्रतिष्ठारहित है; अर्थात्
-धर्मअधर्म आदि इसका कोई आधार नहीं है; अतः निराधार है तथा अनीश्वर है;
-अर्थात् पुण्यपापकी अपेक्षासे इसका शासन करनेवाला कोई स्वामी नहीं है; अतः
-यह जगत् बिना ईश्वरका है। तथा कामसे प्रेरित हुए स्त्रीपुरुषोंका आपसमें
-संयोग हो जानेसे ही सारा जगत् उत्पन्न हुआ है; अतः इस जगत्का कारण काम ही
-है; दूसरा और क्या हो सकता है अर्थात् ( इसका ) धर्मअधर्मादि कोई दूसरा
-अदृष्ट कारण नहीं है; केवल काम ही प्राणियोंका कारण है। यह लोकायतिकों की
-दृष्टि है।
+॥16.8॥ तथा --, वे आसुर स्वभाववाले मनुष्य कहा करते हैं कि जैसे हम झूठसे भरे हुए हैं; वैसे ही यह सारा संसार भी झूठा और प्रतिष्ठारहित है; अर्थात् धर्मअधर्म आदि इसका कोई आधार नहीं है; अतः निराधार है तथा अनीश्वर है; अर्थात् पुण्यपापकी अपेक्षासे इसका शासन करनेवाला कोई स्वामी नहीं है; अतः यह जगत् बिना ईश्वरका है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥16.8॥ असुराणां जनानां विशेषणान्तराण्य् अपि सन्तीत्याह -- **किञ्चेति।**
-विद्यत इत्याहुरिति पूर्वेण संबन्धः।  
-शास्त्रैकगम्यमदृष्टं निमित्तीकृत्य
-प्रकृत्य्-अधिष्ठात्रात्मकेन ब्रह्मणा रहितं जगद् इष्यते चेत्कथं
-तद् उत्पत्तिर् इत्य् आशङ्क्याह -- **किञ्चेति।** किम् अन्यद् इत्यादेर् आक्षेपस्य
-तात्पर्यम् आह -- **न किंचिद् इति।**
+
+</details>
+
+</details>
+
+  
+किं च; **अपरस्पर-संभूतं** काम-प्रयुक्तयोः स्त्रीपुरुषयोः अन्योन्य-संयोगात् जगत् सर्वं संभूतम्।   
+**किम् अन्यत् काम-हैतुकं** काम-हेतुकम् एव काम-हैतुकम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover, it is aparaspara-sambhutam, born of mutual union. The whole world is born of the union of the male and female impelled by passion. (That union is) kama-haitukam, brought about by passion. Kama-haitukam and kama-hetukam are the same.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा कामसे प्रेरित हुए स्त्रीपुरुषोंका आपसमें संयोग हो जानेसे ही सारा जगत् उत्पन्न हुआ है; अतः इस जगत्का कारण काम ही है; दूसरा और क्या हो सकता है अर्थात् ( इसका ) धर्मअधर्मादि कोई दूसरा अदृष्ट कारण नहीं है; केवल काम ही प्राणियोंका कारण है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्यत इत्याहुरिति पूर्वेण संबन्धः। शास्त्रैकगम्यमदृष्टं निमित्तीकृत्य प्रकृत्य्-अधिष्ठात्रात्मकेन ब्रह्मणा रहितं जगद् इष्यते चेत्कथं तद् उत्पत्तिर् इत्य् आशङ्क्याह -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+किम् अन्यत् जगतः कारणम् न किञ्चित् अदृष्टं धर्माधर्मादि कारणान्तरं विद्यते  
+जगतः काम एव प्राणिनां कारणम् इति लोकायतिक-दृष्टिः इयम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Kim anyat, what other (cause can there be); There exists to other unseen cause such as righteousness, unrigtheousness, etc. Certainly, the passion of living beings is the cause of the world. This is the view of the materialists.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह लोकायतिकों की दृष्टि है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किम् अन्यद् इत्यादेर् आक्षेपस्य तात्पर्यम् आह -- **न किंचिद् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -292,5 +316,4 @@ They say, "the universe is unreal, without a basis, without a Lord, born of mutu
 एवं काम-हेतुकम् ।  
 न हि कामातिरेकेण धर्माधर्मादि-कारणान्तरं विद्यत इति लौकायतिक-दृष्टिम् आश्रित्य प्राहुर् इत्यर्थः ।  
 कां दृष्टिमवष्टभ्यैवम् एते वदन्तीति तत्राह—
-</details>
 </details>

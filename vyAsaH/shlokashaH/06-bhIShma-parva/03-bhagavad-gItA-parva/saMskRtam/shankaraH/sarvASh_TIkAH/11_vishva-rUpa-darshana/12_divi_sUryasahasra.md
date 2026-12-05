@@ -4,46 +4,49 @@ title = "12 दिवि सूर्यसहस्रस्य"
 
 <details><summary>शङ्करः</summary>
 
-॥11.12॥ --,**दिवि** अन्तरिक्षे तृतीयस्यां वा दिवि सूर्याणां सहस्रं सूर्य-सहस्रं तस्य युगपद् उत्थितस्य सूर्य-सहस्रस्य या **युगपद् उत्थिता भाः; सा यदि; सदृशी स्यात् तस्य महात्मनः** विश्व-रूपस्यैव **भासः।** यदि वा न स्यात्; ततः विश्व-रूपस्यैव भाः अतिरिच्यते इत्य् अभिप्रायः॥  
-किञ्च --,
-</details>
+॥11.12॥ --,**दिवि** अन्तरिक्षे तृतीयस्यां वा दिवि सूर्याणां सहस्रं सूर्य-सहस्रं तस्य युगपद् उत्थितस्य सूर्य-सहस्रस्य या **युगपद् उत्थिता भाः; सा यदि; सदृशी स्यात् तस्य महात्मनः** विश्व-रूपस्यैव **भासः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.12॥ --,**दिवि** अन्तरिक्षे तृतीयस्यां वा दिवि सूर्याणां सहस्रं सूर्यसहस्रं तस्य युगपदुत्थितस्य सूर्यसहस्रस्य या **युगपदुत्थिता भाः; सा यदि; सदृशी स्यात् तस्य महात्मनः** विश्वरूपस्यैव **भासः।** यदि वा न स्यात्; ततः विश्वरूपस्यैव भाः अतिरिच्यते इत्यभिप्रायः॥ किञ्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.12 Should the bhah, effulgence; surya-sahasrasya, of a thousand suns;
-utthita bhavet, blaze forth; yugapat, simultaneously; divi, in the sky,
-or in heaven which is the third as counted (from this earth);sa, that;
-yadi syat, might be-or it might not be-; sadrsi, similar; to the bhasah,
-radiance; tasya, of that; mahat-manah, exalted One, the Cosmic Person
-Himself. The idea is that the brillinace of the Cosmic Person surely
-excels even this! Further,
+11.12 Should the bhah, effulgence; surya-sahasrasya, of a thousand suns; utthita bhavet, blaze forth; yugapat, simultaneously; divi, in the sky, or in heaven which is the third as counted (from this earth);sa, that; yadi syat, might be-or it might not be-; sadrsi, similar; to the bhasah, radiance; tasya, of that; mahat-manah, exalted One, the Cosmic Person Himself. The idea is that the brillinace of the Cosmic Person surely excels even this!
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.12॥ भगवान्के विराट्रूपकी जो प्रभा -- प्रकाश है; उसकी उपमा कहते हैं
---, द्युलोकमें अर्थात् आकाशमें या तीसरे स्वर्गलोकमें एक साथ उदय हुए
-हजारों सूर्योंका जो एक साथ उत्पन्न हुआ प्रकाश हो; वह प्रकाश उस महात्मन्
--- विश्वरूपके प्रकाशके सदृश कदाचित् हो तो हो; अथवा सम्भव है कि न भी हो
-अर्थात् उससे भी विश्वरूपका प्रकाश ही अधिक हो सकता है।
+॥11.12॥ भगवान्के विराट्रूपकी जो प्रभा -- प्रकाश है; उसकी उपमा कहते हैं --, द्युलोकमें अर्थात् आकाशमें या तीसरे स्वर्गलोकमें एक साथ उदय हुए हजारों सूर्योंका जो एक साथ उत्पन्न हुआ प्रकाश हो; वह प्रकाश उस महात्मन् -- विश्वरूपके प्रकाशके सदृश कदाचित् हो तो हो; अथवा सम्भव है कि न भी हो अर्थात् उससे भी विश्वरूपका प्रकाश ही अधिक हो सकता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.12॥ ननु प्रकृष्टस्य भगवतो रूपस्य दीप्तिर् अस्ति न वा; न
-चेत् काष्ठादि-साम्यं; यद्य् अस्ति कीदृशी सेत्याशङ्क्याह -- **या पुनर् इति।** सा
-यदि स्यात् तद् भासः सदृशी सेति योजना।  
-असंभाविताभ्युपगमार्थो यदि-शब्दः।
-स्याच् छब्दो निश्चयार्थः।  
-सा कथंचित्सदृशी संभवति ननु भवत्य् एवेति
-विवक्षित्वाह -- **यदि वेति।**
+॥11.12॥ ननु प्रकृष्टस्य भगवतो रूपस्य दीप्तिर् अस्ति न वा; न चेत् काष्ठादि-साम्यं; यद्य् अस्ति कीदृशी सेत्याशङ्क्याह -- **या पुनर् इति।** सा यदि स्यात् तद् भासः सदृशी सेति योजना।
+
+</details>
+
+</details>
+
+यदि वा न स्यात्; ततः विश्व-रूपस्यैव भाः अतिरिच्यते इत्य् अभिप्रायः॥   
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+असंभाविताभ्युपगमार्थो यदि-शब्दः। स्याच् छब्दो निश्चयार्थः। सा कथंचित्सदृशी संभवति ननु भवत्य् एवेति विवक्षित्वाह -- **यदि वेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -137,5 +140,4 @@ If the splendour of a thousand suns were ever to present itself at once in the s
 भगवत्-प्रभैवातिरिच्यत इति भावः ।  
 न केवलम् अनन्त–कोटि-सूर्य–भारूपं दृष्टवान्, किं तु तद् एक-देशे  
 विश्वकलनामनुभूतवानित्याह—
-</details>
 </details>

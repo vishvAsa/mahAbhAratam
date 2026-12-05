@@ -5,81 +5,107 @@ title = "39 आवृतञ् ज्ञानमेतेन"
 <details><summary>शङ्करः</summary>
 
 ॥3.39॥ **आवृतम् एतेन ज्ञानं ज्ञानिनः नित्य-वैरिणा** ज्ञानी हि जानाति  
-अनेन अहम् अनर्थे प्रयुक्तः इति पूर्वम् एव।  
-दुःखी च भवति नित्यम् एव।  
-अतः असौ ज्ञानिनो नित्य-वैरी न तु मूर्खस्य।  
-स हि कामं तृष्णाकाले मित्रम् इव पश्यन् तत्कार्ये दुःखे प्राप्ते जानाति  
-तृष्णया अहं दुःखित्वमापादितः इति न पूर्वम् एव।  
-अतः ज्ञानिन एव नित्य-वैरी।  
-किं-रूपेण कामरूपेण कामः इच्छैव रूपम् अस्य इति कामरूपः  
-तेन दुष्पूरेण दुःखेन पूरणम् अस्य इति दुष्पूरः  
-तेन अनलेन न अस्य अलं पर्याप्तिः विद्यते इत्य् अनलः तेन च॥  
-किम् अधिष्ठानः पुनः कामः ज्ञानस्य आवरणत्वेन वैरी सर्वस्य लोकस्य इत्य् अपेक्षायाम् आह ज्ञाते हि शत्रोर् अधिष्ठाने  
-सुखेन निबर्हणं कर्तुं शक्यत इति
-</details>
+अनेन अहम् अनर्थे प्रयुक्तः इति पूर्वम् एव।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.39॥ **आवृतम् एतेन ज्ञानं ज्ञानिनः नित्यवैरिणा** ज्ञानी हि जानाति अनेन अहमनर्थे प्रयुक्तः इति पूर्वमेव। दुःखी च भवति नित्यमेव। अतः असौ ज्ञानिनो नित्यवैरी न तु मूर्खस्य। स हि कामं तृष्णाकाले मित्रमिव पश्यन् तत्कार्ये दुःखे प्राप्ते जानाति तृष्णया अहं दुःखित्वमापादितः इति न पूर्वमेव। अतः ज्ञानिन एव नित्यवैरी। किंरूपेण कामरूपेण कामः इच्छैव रूपमस्य इति कामरूपः तेन दुष्पूरेण दुःखेन पूरणमस्य इति दुष्पूरः तेन अनलेन न अस्य अलं पर्याप्तिः विद्यते इत्यनलः तेन च॥ किमधिष्ठानः पुनः कामः ज्ञानस्य आवरणत्वेन वैरी सर्वस्य लोकस्य इत्यपेक्षायामाह ज्ञाते हि शत्रोरधिष्ठाने सुखेन निबर्हणं कर्तुं शक्यत इति
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.39 Jnanam, Knowledge; is avrtam, covered; etena, by this;
-nityavairina, constant enemy; jnaninah, of the wise. For the wise person
-knows even earlier, 'I am being induced by this into evil.' And he
-always \[Both at the time when desire arises in him, and also when he is
-forced to act by it.\] feels distressed. Therefore, it is the constant
-enemy of the wise but not of a fool. For the fool looks upon desire as a
-friend so long as hankering lasts. When sorrow comes as a conseence, he
-realizes, 'I have been driven into sorrow because of longings', but
-certainly not earlier. Therefore it is the constant enemy of the wise
-alone. In what form; Kama-rupena, in the form of desire-tha which has
-wish itself as its expression is kama-rupa; in that form-; (and)
-duspurena, which is an insatiable; analena, fire. That which is
-difficult to satisfy is duspurah; and (derivatively) that which never
-has enough (alam) is analam. Again, having what as its abode does
-desire, in the form of a viel over Knowledge, become the enemy of all;
-Since when the abode of an enemy is known, it is possible to easily slay
-the enemy, therefore the Lord says:
+3.39 Jnanam, Knowledge; is avrtam, covered; etena, by this; nityavairina, constant enemy; jnaninah, of the wise. For the wise person knows even earlier, 'I am being induced by this into evil.' And he always \[Both at the time when desire arises in him, and also when he is forced to act by it.\] feels distressed.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.39॥ जिसका ( उपर्युक्त श्लोकमें ) इदम् शब्दसे संकेत किया गया है जो
-कामसे आच्छादित है वह कौन है सो कहा जाता है ज्ञानीके ( विवेकीके ) इस
-कामरूप नित्य वैरीसे ज्ञान ढका हुआ है। ज्ञानी ही पहलेसे जानता है कि इसके
-द्वारा मैं अनर्थोंमें नियुक्त किया गया हूँ। इससे वह सदा दुखी भी होता है।
-इसलिये यह ज्ञानीका ही नित्य वैरी है मूर्खका नहीं क्योंकि वह मूर्ख तो
-तृष्णाके समय उसको मित्रके समान समझता है। फिर जब उसका परिणामरूप दुःख
-प्राप्त होता है तब समझता है कि तृष्णाके द्वारा मैं दुखी किया गया हूँ
-पहले नहीं जानता इसलिये यह काम ज्ञानीका ही नित्य वैरी है। कैसे कामके
-द्वारा ( ज्ञान आच्छादित है इसपर कहते हैं ) कामना इच्छा ही जिसका स्वरूप
-है जो अति कष्टसे पूर्ण होता है तथा जो अनल है भोगोंसे कभी भी तृप्त नहीं
-होता ऐसे कामनारूप वैरीद्वारा (ज्ञान आच्छादित है )।
+॥3.39॥ जिसका ( उपर्युक्त श्लोकमें ) इदम् शब्दसे संकेत किया गया है जो कामसे आच्छादित है वह कौन है सो कहा जाता है ज्ञानीके ( विवेकीके ) इस कामरूप नित्य वैरीसे ज्ञान ढका हुआ है। ज्ञानी ही पहलेसे जानता है कि इसके द्वारा मैं अनर्थोंमें नियुक्त किया गया हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.39॥ सामान्यतो निर्दिष्टं विशेषतो
-निर्देष्टुमाकाङ्क्षा-पूर्वकम् अनन्तर-श्लोकम् अवतारयति **किं पुनर् इति।** कामस्य
-ज्ञानं प्रत्यावरण-सिद्ध्य्-अर्थं ज्ञानिनो नित्य-वैरिणेत्यादि-विशेषणम्।
-प्रतीकम् आदाय व्याकरोति **आवृतम् इत्य्-आदिना।** ज्ञानिनां प्रतिवैरित्वेऽपि
-नित्य-वैरित्वं कामस्य कथम् इत्य् आशङ्क्याह **ज्ञानी हीति।**
+॥3.39॥ सामान्यतो निर्दिष्टं विशेषतो निर्देष्टुमाकाङ्क्षा-पूर्वकम् अनन्तर-श्लोकम् अवतारयति **किं पुनर् इति।** कामस्य ज्ञानं प्रत्यावरण-सिद्ध्य्-अर्थं ज्ञानिनो नित्य-वैरिणेत्यादि-विशेषणम्। प्रतीकम् आदाय व्याकरोति **आवृतम् इत्य्-आदिना।** ज्ञानिनां प्रतिवैरित्वेऽपि नित्य-वैरित्वं कामस्य कथम् इत्य् आशङ्क्याह **ज्ञानी हीति।**
+
+</details>
+
+</details>
+
+  
+दुःखी च भवति नित्यम् एव।   
+अतः असौ ज्ञानिनो नित्य-वैरी न तु मूर्खस्य।   
+स हि कामं तृष्णाकाले मित्रम् इव पश्यन् तत्कार्ये दुःखे प्राप्ते जानाति  
+तृष्णया अहं दुःखित्वमापादितः इति न पूर्वम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, it is the constant enemy of the wise but not of a fool. For the fool looks upon desire as a friend so long as hankering lasts. When sorrow comes as a conseence, he realizes, 'I have been driven into sorrow because of longings', but certainly not earlier.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इससे वह सदा दुखी भी होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 अनर्थ-प्राप्तिम् अन्तरेण कामस्य प्रसङ्गावस्था  
-पूर्वमेवेत्युच्यते अतः-शब्देन
-काम-प्रसक्तिर् एव परामृश्यते नित्यमेवेत्युत्पत्त्य्-अवस्था कार्यावस्था च
-कामस्य कथ्यते।  
-ननु सर्वस्यापि कामात्मता न प्रशस्तेति कामो नित्य-वैरी भवति
-ततः कुतो ज्ञानिविशेषणमित्याशङ्क्याह **नत्विति।** अज्ञस्य नासौ
-नित्य-वैरीत्य् एतद् उपपादयति **स** **हीति।** कार्य-प्राप्ति-प्राग्-अवस्था
-पूर्वम् इत्य् उक्ता अज्ञं प्रति वैरित्वे सत्य् अपि कामस्य नित्य-वैरित्वाभावे
-फलितम् आह **अत** **इति।** स्वरूपतो नित्य-वैरित्वाविशेषे ऽपि
-ज्ञानाज्ञानाभ्याम् अवान्तर-भेद-सिद्धिर् इत्यर्थः।  
-आकाङ्क्षाद् वारा प्रकृतं
-वैरिणम् एव स्फोरयति **किं-रूपेणेत्यादिना।**
+पूर्वमेवेत्युच्यते अतः-शब्देन काम-प्रसक्तिर् एव परामृश्यते नित्यमेवेत्युत्पत्त्य्-अवस्था कार्यावस्था च कामस्य कथ्यते। ननु सर्वस्यापि कामात्मता न प्रशस्तेति कामो नित्य-वैरी भवति ततः कुतो ज्ञानिविशेषणमित्याशङ्क्याह **नत्विति।**
+
+</details>
+
+</details>
+
+  
+अतः ज्ञानिन एव नित्य-वैरी।   
+किं-रूपेण कामरूपेण कामः इच्छैव रूपम् अस्य इति कामरूपः  
+तेन दुष्पूरेण दुःखेन पूरणम् अस्य इति दुष्पूरः  
+तेन अनलेन न अस्य अलं पर्याप्तिः विद्यते इत्य् अनलः तेन च॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore it is the constant enemy of the wise alone. In what form; Kama-rupena, in the form of desire-tha which has wish itself as its expression is kama-rupa; in that form-; (and) duspurena, which is an insatiable; analena, fire. That which is difficult to satisfy is duspurah; and (derivatively) that which never has enough (alam) is analam.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये यह ज्ञानीका ही नित्य वैरी है मूर्खका नहीं क्योंकि वह मूर्ख तो तृष्णाके समय उसको मित्रके समान समझता है। फिर जब उसका परिणामरूप दुःख प्राप्त होता है तब समझता है कि तृष्णाके द्वारा मैं दुखी किया गया हूँ पहले नहीं जानता इसलिये यह काम ज्ञानीका ही नित्य वैरी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अज्ञस्य नासौ नित्य-वैरीत्य् एतद् उपपादयति **स** **हीति।** कार्य-प्राप्ति-प्राग्-अवस्था पूर्वम् इत्य् उक्ता अज्ञं प्रति वैरित्वे सत्य् अपि कामस्य नित्य-वैरित्वाभावे फलितम् आह **अत** **इति।** स्वरूपतो नित्य-वैरित्वाविशेषे ऽपि ज्ञानाज्ञानाभ्याम् अवान्तर-भेद-सिद्धिर् इत्यर्थः। आकाङ्क्षाद् वारा प्रकृतं वैरिणम् एव स्फोरयति **किं-रूपेणेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+किम् अधिष्ठानः पुनः कामः ज्ञानस्य आवरणत्वेन वैरी सर्वस्य लोकस्य इत्य् अपेक्षायाम् आह ज्ञाते हि शत्रोर् अधिष्ठाने  
+सुखेन निबर्हणं कर्तुं शक्यत इति
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, having what as its abode does desire, in the form of a viel over Knowledge, become the enemy of all; Since when the abode of an enemy is known, it is possible to easily slay the enemy, therefore the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे कामके द्वारा ( ज्ञान आच्छादित है इसपर कहते हैं ) कामना इच्छा ही जिसका स्वरूप है जो अति कष्टसे पूर्ण होता है तथा जो अनल है भोगोंसे कभी भी तृप्त नहीं होता ऐसे कामनारूप वैरीद्वारा (ज्ञान आच्छादित है )।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -225,5 +251,4 @@ Covered, O son of Kuntī, is wisdom by this constant enemy of the wise, in the f
 यत एवम् अतो हविषा ऽग्नेरिवालं पर्याप्तिः न विद्यत इत्य् अनलः ।  
 तेनैवं-विशेषण-विशिष्टेन कामेन श्रुत्य्-आचार्य-प्रसाद-लब्धम् अपि ज्ञानम् आवृतम् इत्यर्थः ।  
 राग-द्वेष-मूलतां कामस्योक्त्वा इदानीं काममूलं तज्-जयोपायं चाह— इन्द्रियाणीति द्वाभ्याम् ।
-</details>
 </details>

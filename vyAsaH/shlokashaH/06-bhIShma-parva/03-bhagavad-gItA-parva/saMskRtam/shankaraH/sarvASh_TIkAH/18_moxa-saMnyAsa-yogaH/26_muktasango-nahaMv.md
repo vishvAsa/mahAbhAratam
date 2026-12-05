@@ -9,52 +9,49 @@ title = "26 मुक्तसङ्गोऽनहंवादी"
 धृत्य्-उत्साह-समन्वितः** धृतिः धारणम् उत्साहः  
 उद्यमः ताभ्यां समन्वितः संयुक्तः धृत्य्-उत्साह-समन्वितः; **सिद्ध्यसिद्ध्योः** क्रियमाणस्य कर्मणः  
 फल-सिद्धौ असिद्धौ च सिद्ध्यसिद्ध्योः **निर्विकारः;**  
-केवलं शास्त्रप्रमाणेन प्रयुक्तः न फलरागादिना यः सः निर्विकारः उच्यते।  
-एवं-भूतः **कर्ता** यः सः **सात्त्विकः उच्यते**॥
-</details>
+केवलं शास्त्रप्रमाणेन प्रयुक्तः न फलरागादिना यः सः निर्विकारः उच्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.26॥ --,**मुक्तसङ्गः** मुक्तः परित्यक्तः सङ्गः येन सः मुक्तसङ्गः; **अनहंवादी** न अहंवदनशीलः; **धृत्युत्साहसमन्वितः** धृतिः धारणम् उत्साहः उद्यमः ताभ्यां समन्वितः संयुक्तः धृत्युत्साहसमन्वितः; **सिद्ध्यसिद्ध्योः** क्रियमाणस्य कर्मणः फलसिद्धौ असिद्धौ च सिद्ध्यसिद्ध्योः **निर्विकारः;** केवलं शास्त्रप्रमाणेन प्रयुक्तः न फलरागादिना यः सः निर्विकारः उच्यते। एवंभूतः **कर्ता** यः सः **सात्त्विकः उच्यते**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.26 Karta, the agent; who is mukta-sangah, free from attachment-one by
-whom attachment has been given up; anahamvadi, not egotisic, not given
-to asserting his ego; dhrti-utsaha-samanvitah, endowed with fortitude
-and diligenc; and nirvikarah, unperturbed; siddhi-asiddhyoh, by success
-and failure, in the fruition and non-fruition of any action
-under-taken-led only by the authority of the scriptures, not by
-attachment to results etc. \[Etc. stands for attachment to work.\];-the
-agent who is such, he is ucyate, said to be; sattvikah, possessed of
-sattva.
+18.26 Karta, the agent; who is mukta-sangah, free from attachment-one by whom attachment has been given up; anahamvadi, not egotisic, not given to asserting his ego; dhrti-utsaha-samanvitah, endowed with fortitude and diligenc; and nirvikarah, unperturbed; siddhi-asiddhyoh, by success and failure, in the fruition and non-fruition of any action under-taken-led only by the authority of the scriptures, not by attachment to results etc. \[Etc. stands for attachment to work.\];-the agent who is such, he is ucyate, said to be; sattvikah, possessed of sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.26॥ जो कर्ता मुक्तसङ्ग है -- जिसने आसक्तिका त्याग कर दिया है; जो
-निरहंवादी है -- जिसका मैं कर्ता हूँ ऐसे कहनेका स्वभाव नहीं रह गया है; जो
-धृति और उत्साहसे युक्त है -- धृति यानी धारणाशक्ति,और उत्साह यानी उद्यम
--- इन दोनोंसे जो युक्त है; तथा जो किये हुए कर्मके फलकी सिद्धि होने या न
-होनेमें निर्विकार है। जो ऐसा कर्ता है; वह सात्त्विक कहा जाता है। जो केवल
-शास्त्रप्रमाणसे ही कर्ममें प्रयुक्त होता है; फलेच्छा या आसक्ति आदिसे
-नहीं; वह निर्विकार कहा जाता है।
+॥18.26॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.26॥ इदानीं कर्तृ-त्रैविध्यं ब्रुवन् नादौ सात्त्विकं कर्तारं दर्शयति
--- **मुक्तेति।** सङ्गो नाम फलाभिसन्धिर्बा कर्तृत्वाभिमानो वा;
-नाहं-वदनशीलः कर्ताहम् इति वदन-शीलो न भवतीत्यर्थः।  
-धारणं धैर्यम्।  
-क्रियमाणस्य
-कर्मणो यदि फलानभिसन्धिस् तर्हि नानुष्ठान-विश्रम्भः संभवेद् इत्याशङ्क्याह --
-**केवलम् इति।** फलरागादि-नेत्यादि-शब्देन कर्मरागो गृह्यते।  
-अयुक्त इति
-च्छेदः।
+॥18.26॥ इदानीं कर्तृ-त्रैविध्यं ब्रुवन् नादौ सात्त्विकं कर्तारं दर्शयति -- **मुक्तेति।** सङ्गो नाम फलाभिसन्धिर्बा कर्तृत्वाभिमानो वा; नाहं-वदनशीलः कर्ताहम् इति वदन-शीलो न भवतीत्यर्थः। धारणं धैर्यम्। क्रियमाणस्य कर्मणो यदि फलानभिसन्धिस् तर्हि नानुष्ठान-विश्रम्भः संभवेद् इत्याशङ्क्याह -- **केवलम् इति।**
+
+</details>
+
+</details>
+
+  
+एवं-भूतः **कर्ता** यः सः **सात्त्विकः उच्यते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो कर्ता मुक्तसङ्ग है -- जिसने आसक्तिका त्याग कर दिया है; जो निरहंवादी है -- जिसका मैं कर्ता हूँ ऐसे कहनेका स्वभाव नहीं रह गया है; जो धृति और उत्साहसे युक्त है -- धृति यानी धारणाशक्ति,और उत्साह यानी उद्यम -- इन दोनोंसे जो युक्त है; तथा जो किये हुए कर्मके फलकी सिद्धि होने या न होनेमें निर्विकार है। जो ऐसा कर्ता है; वह सात्त्विक कहा जाता है। जो केवल शास्त्रप्रमाणसे ही कर्ममें प्रयुक्त होता है; फलेच्छा या आसक्ति आदिसे नहीं; वह निर्विकार कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+फलरागादि-नेत्यादि-शब्देन कर्मरागो गृह्यते। अयुक्त इति च्छेदः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -135,5 +132,4 @@ Free from attachment, not given to egotism, endued with firmness and vigour, una
 स मुक्त-सङ्गः, अनहं-वादी अहं करोमीति गर्वाभिनिवेश-वैकल्यात्, धैर्यं धृतिरुद्यम उत्साहः  
 ताभ्यां समन्वितः, केवलस्वाश्रमोचित-कर्मफलसिद्धय-सिद्धयोः लाभालाभयोः निर्विकारः कर्तृत्वाभिमान-विकलो यः कर्ता स सात्त्विक उच्यते ।  
 राजसकर्मकर्तारमाह—
-</details>
 </details>

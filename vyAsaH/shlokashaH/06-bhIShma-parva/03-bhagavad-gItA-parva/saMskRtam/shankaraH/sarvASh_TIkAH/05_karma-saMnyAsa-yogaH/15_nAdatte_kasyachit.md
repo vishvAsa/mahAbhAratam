@@ -4,50 +4,56 @@ title = "15 नादत्ते कस्यचित्पापम्"
 
 <details><summary>शङ्करः</summary>
 
-॥5.15॥ **न आदत्ते** न च गृह्णाति भक्तस्यापि **कस्यचित् पापम्।** न **चैव** आदत्ते **सुकृतं** भक्तैः प्रयुक्तं **विभुः।** किमर्थं तर्हि भक्तैः  
-पूजादि-लक्षणं यागदानहोमादिकं च सुकृतं प्रयुज्यते  
-इत्य् आह **अज्ञानेन आवृतं ज्ञानं** विवेक-विज्ञानम् **तेन मुह्यन्ति** करोमि कारयामि भोक्ष्ये भोजयामि इत्य्-एवं मोहं गच्छन्ति अविवेकिनः संसारिणो **जन्तवः**॥
-</details>
+॥5.15॥ **न आदत्ते** न च गृह्णाति भक्तस्यापि **कस्यचित् पापम्।** न **चैव** आदत्ते **सुकृतं** भक्तैः प्रयुक्तं **विभुः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.15॥ **न आदत्ते** न च गृह्णाति भक्तस्यापि **कस्यचित् पापम्।** न **चैव** आदत्ते **सुकृतं** भक्तैः प्रयुक्तं **विभुः।** किमर्थं तर्हि भक्तैः पूजादिलक्षणं यागदानहोमादिकं च सुकृतं प्रयुज्यते इत्याह **अज्ञानेन आवृतं ज्ञानं** विवेकविज्ञानम् **तेन मुह्यन्ति** करोमि कारयामि भोक्ष्ये भोजयामि इत्येवं मोहं गच्छन्ति अविवेकिनः संसारिणो **जन्तवः**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.15 Vibhuh, the Omnipresent; na adatte, neither accetps; kasyacit,
-anybody's-even a adevotee's; papam, sin; na ca eva, nor even; does He
-accept sukrtam, virtue offered by devotees. Why then are such virtuous
-acts as worship etc. as also sacrifices, charity, oblation, etc. worship
-etc. as also sacrifices, charity, oblation, etc. offered by devotees; To
-this the Lord says: Jnanam, knowledge, discriminating wisdom; remains
-avrtam, covered; ajnanena, by ignorance. Tena, thery; jantavah, the
-creatures, the non-discriminating people in the world; muhyanti, become
-deluded thus-'I do; I make others do; I eat; I make others eat.'
+5.15 Vibhuh, the Omnipresent; na adatte, neither accetps; kasyacit, anybody's-even a adevotee's; papam, sin; na ca eva, nor even; does He accept sukrtam, virtue offered by devotees. Why then are such virtuous acts as worship etc. as also sacrifices, charity, oblation, etc. worship etc. as also sacrifices, charity, oblation, etc. offered by devotees; To this the Lord says: Jnanam, knowledge, discriminating wisdom; remains avrtam, covered; ajnanena, by ignorance.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.15॥ वास्तवमें तो विभु ( सर्वव्यापी परमात्मा ) किसी भक्तके पापको भी
-ग्रहण नहीं करता और भक्तोंद्वारा अर्पण किये हुए सुकृतको भी वह नहीं लेता।
-तो फिर भक्तोंद्वारा पूजा आदि अच्छे कर्म एवं यज्ञ दान होम आदि सुकृत कर्म
-किस लिये अर्पण किये जाते हैं इसपर कहते हैं जीवोंका विवेकविज्ञान अज्ञानसे
-ढका हुआ है। इस कारण अविवेकी संसारी जीव ही करता हूँ कराता हूँ खाता हूँ
-खिलाता हूँ इस प्रकार मोहको प्राप्त हो रहे हैं।
+॥5.15॥ वास्तवमें तो विभु ( सर्वव्यापी परमात्मा ) किसी भक्तके पापको भी ग्रहण नहीं करता और भक्तोंद्वारा अर्पण किये हुए सुकृतको भी वह नहीं लेता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.15॥ कर्तृत्व-भोक्तृत्वैश्वर्याण्य् आत्मनो ऽविद्या-कृतानीत्य् उक्तम् इदानीम् ईश्वरे
-संन्यस्त-समस्त-व्यापारस्य तद् एक-शरणस्य दुरितं सुकृतं वा तद् अनुग्रहार्थं
-भगवानादत्ते मद्-एक-शरणो मत्-प्रीत्य्-अर्थं कर्म कुर्वाणो
-दुष्कृताद्य्-अनुमोदनेनानुग्राह्यो मयेति प्रत्ययभाक्त्वादित्याशङ्क्य सो ऽपि
-परमार्थतो नास्यास्त्य-विक्रियत्वाद् इत्याह **परमार्थतस्त्व् इति।**
-पूर्वार्धगतान्यक्षराणि व्याख्यायाकाङ्क्षा-पूर्वकम् उत्तरार्धम् अवतार्य
-व्याचष्टे **किमर्थमित्यादिना।**
+॥5.15॥ कर्तृत्व-भोक्तृत्वैश्वर्याण्य् आत्मनो ऽविद्या-कृतानीत्य् उक्तम् इदानीम् ईश्वरे संन्यस्त-समस्त-व्यापारस्य तद् एक-शरणस्य दुरितं सुकृतं वा तद् अनुग्रहार्थं भगवानादत्ते मद्-एक-शरणो मत्-प्रीत्य्-अर्थं कर्म कुर्वाणो दुष्कृताद्य्-अनुमोदनेनानुग्राह्यो मयेति प्रत्ययभाक्त्वादित्याशङ्क्य सो ऽपि परमार्थतो नास्यास्त्य-विक्रियत्वाद् इत्याह **परमार्थतस्त्व् इति।**
+
+</details>
+
+</details>
+
+किमर्थं तर्हि भक्तैः  
+पूजादि-लक्षणं यागदानहोमादिकं च सुकृतं प्रयुज्यते  
+इत्य् आह **अज्ञानेन आवृतं ज्ञानं** विवेक-विज्ञानम् **तेन मुह्यन्ति** करोमि कारयामि भोक्ष्ये भोजयामि इत्य्-एवं मोहं गच्छन्ति अविवेकिनः संसारिणो **जन्तवः**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tena, thery; jantavah, the creatures, the non-discriminating people in the world; muhyanti, become deluded thus-'I do; I make others do; I eat; I make others eat.'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो फिर भक्तोंद्वारा पूजा आदि अच्छे कर्म एवं यज्ञ दान होम आदि सुकृत कर्म किस लिये अर्पण किये जाते हैं इसपर कहते हैं जीवोंका विवेकविज्ञान अज्ञानसे ढका हुआ है। इस कारण अविवेकी संसारी जीव ही करता हूँ कराता हूँ खाता हूँ खिलाता हूँ इस प्रकार मोहको प्राप्त हो रहे हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पूर्वार्धगतान्यक्षराणि व्याख्यायाकाङ्क्षा-पूर्वकम् उत्तरार्धम् अवतार्य व्याचष्टे **किमर्थमित्यादिना।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -320,5 +326,4 @@ The Lord takes neither the evil nor even the good deed of any; wisdom is envelop
 महा-मोह-निद्रामनुभवन्तीत्यर्थः ।  
 सर्वेषां जन्तूनाम् अज्ञानावृतत्वेन  
 संसारानिवृत्त्या तन्-निवर्तक-शास्त्रवैय्यर्थ्यं स्याद् इति तत्राह—
-</details>
 </details>

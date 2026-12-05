@@ -5,47 +5,43 @@ title = "08 दुःखमित्येव यत्कर्म"
 <details><summary>शङ्करः</summary>
 
 ॥18.8॥ --,**दुःखम् इति एव यत् कर्म काय-क्लेश-भयात्** शरीर-दुःख-भयात् **त्यजेत्; सः कृत्वा  
-राजसं** रजो निर्वर्त्यं **त्यागं** नैव **त्याग-फलं** ज्ञान-पूर्वकस्य सर्व-कर्म-त्यागस्य फलं मोक्षाख्यं न **लभेत्** नैव लभेत॥  
-कः पुनः सात्त्विकः त्यागः इति; आह --,
-</details>
+राजसं** रजो निर्वर्त्यं **त्यागं** नैव **त्याग-फलं** ज्ञान-पूर्वकस्य सर्व-कर्म-त्यागस्य फलं मोक्षाख्यं न **लभेत्** नैव लभेत॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.8॥ --,**दुःखम् इति एव यत् कर्म कायक्लेशभयात्** शरीरदुःखभयात् **त्यजेत्; सः कृत्वा राजसं** रजोनिर्वर्त्यं **त्यागं** नैव **त्यागफलं** ज्ञानपूर्वकस्य सर्वकर्मत्यागस्य फलं मोक्षाख्यं न **लभेत्** नैव लभेत॥ कः पुनः सात्त्विकः त्यागः इति; आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.8 Yat, whatever; karma, action; tyajet, one may relinish, eva,
-merely; iti, as being; kuhkham, painful; \[As being impossible to
-accomplish.\] kaya-klesa-bhayat, from fear of physical suffering, out of
-fear of bodily pain; sah, he; krtva, having resorted; tyagam, to
-renunciation; rajasam, based on rajas, arising from rajas; will eva,
-surely; na labhet (shuld rather be labhate), not acire; tyaga-phalam,
-fruits of renunciation, the result called Liberation, which follows from
-renunciation of all actions as a conseence of Illumination. Which,
-again, is the renunciation based on sattva;
+18.8 Yat, whatever; karma, action; tyajet, one may relinish, eva, merely; iti, as being; kuhkham, painful; \[As being impossible to accomplish.\] kaya-klesa-bhayat, from fear of physical suffering, out of fear of bodily pain; sah, he; krtva, having resorted; tyagam, to renunciation; rajasam, based on rajas, arising from rajas; will eva, surely; na labhet (shuld rather be labhate), not acire; tyaga-phalam, fruits of renunciation, the result called Liberation, which follows from renunciation of all actions as a conseence of Illumination.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.8॥ तथा --, समस्त कर्म दुःखरूप हैं; ऐसा मानकर जो कोई शारीरिक क्लेशके
-भयसे कर्मोंको छोड़ बैठता है; वह,( ऐसा ) राजस त्याग करके; त्यागका फल
-अर्थात् ज्ञानपूर्वक किये हुए सर्वकर्मसंन्यासका मोक्षरूप फल; नहीं पाता।
+॥18.8॥ तथा --, समस्त कर्म दुःखरूप हैं; ऐसा मानकर जो कोई शारीरिक क्लेशके भयसे कर्मोंको छोड़ बैठता है; वह,( ऐसा ) राजस त्याग करके; त्यागका फल अर्थात् ज्ञानपूर्वक किये हुए सर्वकर्मसंन्यासका मोक्षरूप फल; नहीं पाता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.8॥ इतश् च नित्य-कर्म-त्यागो नाज्ञस्य संभवतीत्याह -- **किञ्चेति।** ननु
-मोहं विनैव दुःखात्मकं कर्म काय-क्लेश-भयात् त्यजति।  
-करणानि हि कार्यं जनयन्ति
-श्राम्यन्ति च; तथाच न तत्-त्यागस्तामसो युक्तस् तत्राह
---,**दुःखम् इत्येवेति।** यत् कर्म दुःखात्मकम् अशक्य-साध्यमित्य् एवालोच्य ततो
-निवर्तते देहस्येन्द्रियाणां च क्लेशात्मनो भयात् त्यजति स तत्त्यक्त्वा
-रजो निमित्तं त्यागं कृत्वापि न तत्-फलं मोक्षं लभते; किंतु कृतेनैव राजसेन
-त्यागेन तद् अनुरूपं नरकं प्रतिपद्यत इत्य् आह -- **दुःखम् इत्येवेत्यादिना।**
+॥18.8॥ इतश् च नित्य-कर्म-त्यागो नाज्ञस्य संभवतीत्याह -- **किञ्चेति।** ननु मोहं विनैव दुःखात्मकं कर्म काय-क्लेश-भयात् त्यजति। करणानि हि कार्यं जनयन्ति श्राम्यन्ति च; तथाच न तत्-त्यागस्तामसो युक्तस् तत्राह --,**दुःखम् इत्येवेति।** यत् कर्म दुःखात्मकम् अशक्य-साध्यमित्य् एवालोच्य ततो निवर्तते देहस्येन्द्रियाणां च क्लेशात्मनो भयात् त्यजति स तत्त्यक्त्वा रजो निमित्तं त्यागं कृत्वापि न तत्-फलं मोक्षं लभते; किंतु कृतेनैव राजसेन त्यागेन तद् अनुरूपं नरकं प्रतिपद्यत इत्य् आह -- **दुःखम् इत्येवेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+कः पुनः सात्त्विकः त्यागः इति; आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Which, again, is the renunciation based on sattva;
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -131,5 +127,4 @@ Whatever act one may abandon because it is painful, from fear of bodily trouble,
 स राजसः पुरुषः एवं राजसं त्यागं कृत्वा  
 ज्ञान-पूर्वक-सर्व-कर्म-संन्यास-लक्षणस्य त्यागस्य फलं मोक्षं न लभेत् न लभेतेत्यर्थः ।  
 सात्त्विक-त्यागं विशिनष्टि—
-</details>
 </details>

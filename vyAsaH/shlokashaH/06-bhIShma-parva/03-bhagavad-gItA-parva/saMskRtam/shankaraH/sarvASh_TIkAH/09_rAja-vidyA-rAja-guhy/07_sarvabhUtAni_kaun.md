@@ -5,50 +5,50 @@ title = "07 सर्वभूतानि कौन्तेय"
 <details><summary>शङ्करः</summary>
 
 ॥9.7॥ --,**सर्व-भूतानि कौन्तेय प्रकृतिं** त्रिगुणात्मिकाम् अपरां निकृष्टां **  
-यान्ति मामिकां** मदीयां **कल्प-क्षये** प्रलय-काले।  
-**पुनः** भूयः **तानि** भूतानि उत्पत्ति-काले **कल्पादौ विसृजामि** उत्पादयामि अहं पूर्ववत्॥  
-एवम् अविद्यालक्षणाम् --,
-</details>
+यान्ति मामिकां** मदीयां **कल्प-क्षये** प्रलय-काले।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.7॥ --,**सर्वभूतानि कौन्तेय प्रकृतिं** त्रिगुणात्मिकाम् अपरां निकृष्टां **यान्ति मामिकां** मदीयां **कल्पक्षये** प्रलयकाले। **पुनः** भूयः **तानि** भूतानि उत्पत्तिकाले **कल्पादौ विसृजामि** उत्पादयामि अहं पूर्ववत्॥ एवम् अविद्यालक्षणाम् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.7 Kaunteya, O son of Kunti; sarva-bhutani, all the beings-all the
-beings which, like wind abiding in space, abide thus in Me during their
-period of existence; yanti, go back; kalpa-ksaye, at the end of a cycle,
-at the time of dissolution; mamikam prakrtim, to My Prakrti which
-consists of the three gunas (alities; see 7.13) and is (called My) lower
-Nature. Punah, again; aham, I; visrjami, project forth, create; tani,
-them, the beings, as before \[As before: as in previous cycles of
-creation.\]; kalpadau, at the beginning of a cycle, at the time of
-creation.
+9.7 Kaunteya, O son of Kunti; sarva-bhutani, all the beings-all the beings which, like wind abiding in space, abide thus in Me during their period of existence; yanti, go back; kalpa-ksaye, at the end of a cycle, at the time of dissolution; mamikam prakrtim, to My Prakrti which consists of the three gunas (alities; see 7.13) and is (called My) lower Nature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.7॥ इस प्रकार जगत्के स्थितिकालमें; आकाशमें वायुकी भाँति; मुझमें स्थित
-जो समस्त भूत हैं वे --, सम्पूर्ण प्राणी; हे कुन्तीपुत्र प्रलयकालमें मेरी
-त्रिगुणमयी -- अपरानिकृष्ट प्रकृतिको प्राप्त हो जाते हैं और फिर कल्पके
-आदिमें अर्थात् उत्पत्तिकालमें मैं पहलेकी भाँति पुनः उन प्राणियोंको रचता
-हूँ -- उत्पन्न करता हूँ।
+॥9.7॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.7॥ आकाशे वाय्वादिस्थितिवदाकाशादीनि भूतानि स्थितिकाले परमेश्वरे
-स्थितानि चेत्तर्हि प्रलयकाले ततोऽन्यत्र तिष्ठेयुरित्याशङ्क्याह --
-**एवमिति।** प्रकृतिशब्दस्य स्वभाववचनत्वं व्यावर्तयति --
-**त्रिगुणात्मिकामिति।** सा चापरेयमिति प्रागेव सूचितेत्याह --
-**अपरामिति।** तस्याश्चेश्वराधीनत्वेनास्वातन्त्र्यमाह -- **मदीयामिति।**
-प्रलयकाले भूतानि यथोक्तां प्रकृतिं यान्ति चेदुत्पत्तिकालेऽपि
-ततस्तेषामुत्पत्तेरीश्वराधीनत्वं भूतसृष्टेर्न स्यादित्याशङ्क्याह --
-**पुनरिति।**
+॥9.7॥ आकाशे वाय्वादिस्थितिवदाकाशादीनि भूतानि स्थितिकाले परमेश्वरे स्थितानि चेत्तर्हि प्रलयकाले ततोऽन्यत्र तिष्ठेयुरित्याशङ्क्याह -- **एवमिति।** प्रकृतिशब्दस्य स्वभाववचनत्वं व्यावर्तयति -- **त्रिगुणात्मिकामिति।** सा चापरेयमिति प्रागेव सूचितेत्याह -- **अपरामिति।** तस्याश्चेश्वराधीनत्वेनास्वातन्त्र्यमाह -- **मदीयामिति।** प्रलयकाले भूतानि यथोक्तां प्रकृतिं यान्ति चेदुत्पत्तिकालेऽपि ततस्तेषामुत्पत्तेरीश्वराधीनत्वं भूतसृष्टेर्न स्यादित्याशङ्क्याह -- **पुनरिति।**
+
+</details>
+
+</details>
+
+  
+**पुनः** भूयः **तानि** भूतानि उत्पत्ति-काले **कल्पादौ विसृजामि** उत्पादयामि अहं पूर्ववत्॥   
+एवम् अविद्यालक्षणाम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Punah, again; aham, I; visrjami, project forth, create; tani, them, the beings, as before \[As before: as in previous cycles of creation.\]; kalpadau, at the beginning of a cycle, at the time of creation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार जगत्के स्थितिकालमें; आकाशमें वायुकी भाँति; मुझमें स्थित जो समस्त भूत हैं वे --, सम्पूर्ण प्राणी; हे कुन्तीपुत्र प्रलयकालमें मेरी त्रिगुणमयी -- अपरानिकृष्ट प्रकृतिको प्राप्त हो जाते हैं और फिर कल्पके आदिमें अर्थात् उत्पत्तिकालमें मैं पहलेकी भाँति पुनः उन प्राणियोंको रचता हूँ -- उत्पन्न करता हूँ।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -157,5 +157,4 @@ All beings, O son of Kuntî, go into My Prakriti at the end of a kalpa. I send t
 प्रकृतेर् जडत्वात् भूतानां चेतनत्वे ऽपि प्रकृति-पर-तन्त्रत्वाद्दीश्वरस्यापि स्वेतरवस्तु-शून्यत्वेन  
 कार्य-कारणताऽनुपपत्तेर् इत्य् एवं प्राप्ते, तत्रोच्यते ।  
 परमेश्वरस्य स्वेतरवस्तु-शून्यत्वे ऽपि प्रकृत्य्-अवष्टम्भतः कार्यत्वं कारणत्वं चोमुपपद्यत इत्याह —
-</details>
 </details>

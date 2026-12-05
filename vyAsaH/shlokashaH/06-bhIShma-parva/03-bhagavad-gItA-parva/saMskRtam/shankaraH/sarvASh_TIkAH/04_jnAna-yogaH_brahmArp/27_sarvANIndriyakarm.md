@@ -9,48 +9,29 @@ title = "27 सर्वाणीन्द्रियकर्माणि"
 तानि **च अपरे आत्म-संयम् अयोगाग्नौ** आत्मनि संयमः  
 आत्म-संयमः स एव योगाग्निः तस्मिन् आत्म-संयम् अयोगाग्नौ **जुह्वति** प्रक्षिपन्ति **ज्ञान-दीपिते**  
 स्नेहेनेव प्रदीपे विवेक-विज्ञानेन उज्ज्वल-भावम् आपादिते जुह्वति प्रविलापयन्ति इत्य् अर्थः॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.27॥ **सर्वाणि इन्द्रियकर्माणि** इन्द्रियाणां कर्माणि इन्द्रियकर्माणि तथा **प्राणकर्माणि** प्राणो वायुः आध्यात्मिकः तत्कर्माणि आकुञ्चनप्रसारणादीनि तानि **च अपरे आत्मसंयमयोगाग्नौ** आत्मनि संयमः आत्मसंयमः स एव योगाग्निः तस्मिन् आत्मसंयमयोगाग्नौ **जुह्वति** प्रक्षिपन्ति **ज्ञानदीपिते** स्नेहेनेव प्रदीपे विवेकविज्ञानेन उज्ज्वलभावम् आपादिते जुह्वति प्रविलापयन्ति इत्यर्थः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.27 Further, apare, others; juhvati, offer, i.e. merge; sarvani, all;
-indriya-karmani, the activities of the organs; and also the
-prana-karmani, activities of the vital force- prana means the air in the
-body; they offer its activities such as contraction, expansion, etc;
-atma-samyama yoga-agnau, into the fire of the yoga of
-self-control-withdrawal (samyama) \[Samyama consists of concentration,
-meditation, and Self-absorption. The idea conveyed by the verse is that
-by stopping all activities, they concentrate the mind on the Self.\]
-into the Self (atma) is self-control (atma-samyama); that itself is the
-fire of yoga (yoga-agni); (they offer) into that fire; jnana-dipite,
-which has been lighted by Knowledge, made to blaze up by discriminating
-knowledge, as if lighted up by oil.
+4.27 Further, apare, others; juhvati, offer, i.e. merge; sarvani, all; indriya-karmani, the activities of the organs; and also the prana-karmani, activities of the vital force- prana means the air in the body; they offer its activities such as contraction, expansion, etc; atma-samyama yoga-agnau, into the fire of the yoga of self-control-withdrawal (samyama) \[Samyama consists of concentration, meditation, and Self-absorption. The idea conveyed by the verse is that by stopping all activities, they concentrate the mind on the Self.\] into the Self (atma) is self-control (atma-samyama); that itself is the fire of yoga (yoga-agni); (they offer) into that fire; jnana-dipite, which has been lighted by Knowledge, made to blaze up by discriminating knowledge, as if lighted up by oil.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.27॥ तथा दूसरे साधक इन्द्रियोंके सम्पूर्ण कर्मोंको और शरीरके भीतर
-रहनेवाला वायु जो प्राण कहलाता है उसके संकुचित होने फैलने आदि कर्मोंको
-ज्ञानसे प्रकाशित हुई आत्मसंयमरूप योगाग्निमें हवन करते हैं। आत्मविषयक
-संयमका नाम आत्मसंयम है वही यहाँ योगाग्नि है। घृतादि चिकनी वस्तुसे
-प्रज्वलित हुई अग्निकी भाँति विवेकविज्ञानसे उज्ज्वलताको प्राप्त हुई (
-धारणाध्यानसमाधिरूप ) उस आत्मसंयम योगाग्निमें ( वे प्राण और इन्द्रियोंके
-कर्मोंको ) विलीन कर देते हैं।
+॥4.27॥ तथा दूसरे साधक इन्द्रियोंके सम्पूर्ण कर्मोंको और शरीरके भीतर रहनेवाला वायु जो प्राण कहलाता है उसके संकुचित होने फैलने आदि कर्मोंको ज्ञानसे प्रकाशित हुई आत्मसंयमरूप योगाग्निमें हवन करते हैं। आत्मविषयक संयमका नाम आत्मसंयम है वही यहाँ योगाग्नि है। घृतादि चिकनी वस्तुसे प्रज्वलित हुई अग्निकी भाँति विवेकविज्ञानसे उज्ज्वलताको प्राप्त हुई ( धारणाध्यानसमाधिरूप ) उस आत्मसंयम योगाग्निमें ( वे प्राण और इन्द्रियोंके कर्मोंको ) विलीन कर देते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.27॥ यज्ञान्तरं कथयति **किञ्चेति।** इन्द्रियाणां कर्माणि
-श्रवणवदनादीन्यात्मनि संयमो धारणाध्यान-समाधिलक्षणः।  
-सर्वम् अपि व्यापारं
-निरुध्यात्मनि चित्त-समाधानं कुर्वन्तीत्याह **विवेकेति।**
+॥4.27॥ यज्ञान्तरं कथयति **किञ्चेति।** इन्द्रियाणां कर्माणि श्रवणवदनादीन्यात्मनि संयमो धारणाध्यान-समाधिलक्षणः। सर्वम् अपि व्यापारं निरुध्यात्मनि चित्त-समाधानं कुर्वन्तीत्याह **विवेकेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -219,5 +200,4 @@ And others sacrifice all the functions of the senses and the functions of the vi
 प्राण-कर्माणि च ध्येय-विषय-ज्ञानेन दीपिते काम-संकल्पादि-वृत्ति-भावाभाव-प्रकाशकत्वेनोज्ज्वलिते प्रत्यगात्मनि संयमो योगः,  
 स एवाग्निः तस्मिन् प्रत्यग्-अभिन्ने ब्रह्मणि जुह्वति;  
 सर्व-व्यापारोपरता भवन्तीत्यर्थः ।
-</details>
 </details>

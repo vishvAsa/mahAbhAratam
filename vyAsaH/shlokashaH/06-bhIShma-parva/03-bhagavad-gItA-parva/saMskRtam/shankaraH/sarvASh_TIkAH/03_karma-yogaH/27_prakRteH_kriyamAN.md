@@ -11,52 +11,29 @@ title = "27 प्रकृतेः क्रियमाणानि"
 कार्य-करणाभिमानी अविद्यया कर्माणि आत्मनि मन्यमानः  
 तत् तत्-कर्मणाम्** अहं कर्ता इति मन्यते**॥  
 यः पुनर् विद्वान्**
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.27॥ **प्रकृतेः** प्रकृतिः प्रधानं सत्त्वरजस्तमसां गुणानां साम्यावस्था तस्याः प्रकृतेः **गुणैः** विकारैः कार्यकरणरूपैः **क्रियमाणानि कर्माणिलौकिकानि शास्त्रीयाणि च** सर्वशः **सर्वप्रकारैः** अहंकारविमूढात्मा **कार्यकरणसंघातात्मप्रत्ययः अहंकारः तेन विविधं नानाविधं मूढः आत्मा अन्तःकरणं यस्य सः अयं कार्यकरणधर्मा कार्यकरणाभिमानी अविद्यया कर्माणि आत्मनि मन्यमानः तत्तत्कर्मणाम्** अहं कर्ता इति मन्यते**॥ यः पुनर्विद्वान्**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.27 Karmani kriyamanani, while actions, secular and scriptural, are
-being done; sarvasah, in ever way; gunaih, by the gunas, (i.e.) by the
-modifications in the form of body and organs; (born) prakrteh, of
-Nature-Nature, (otherwise known as) Pradhana \[Pradhana, Maya, the Power
-of God.\], being the state of eilibrium of the three alities of sattva,
-rajas and tamas; ahankara-vimudha-atma, one who is deluded by egoism;
-manyate, thinks; iti, thus; 'Aham karta, I am the doer.' Ahankara is
-self-identification with the aggregate of body and organs. He whose
-atma, mind, is vimudham, diluded in diverse ways, by that (ahankara) is
-ahankara-vimudha-atma. He who imagines the characteristics of the body
-and organs to be his own, who has self-identification with the body and
-the organs, and who, through ignorance, believes the activities to be
-his own-, he thinks, 'I am the doer of those diverse activities.'
+3.27 Karmani kriyamanani, while actions, secular and scriptural, are being done; sarvasah, in ever way; gunaih, by the gunas, (i.e.) by the modifications in the form of body and organs; (born) prakrteh, of Nature-Nature, (otherwise known as) Pradhana \[Pradhana, Maya, the Power of God.\], being the state of eilibrium of the three alities of sattva, rajas and tamas; ahankara-vimudha-atma, one who is deluded by egoism; manyate, thinks; iti, thus; 'Aham karta, I am the doer.' Ahankara is self-identification with the aggregate of body and organs. He whose atma, mind, is vimudham, diluded in diverse ways, by that (ahankara) is ahankara-vimudha-atma. He who imagines the characteristics of the body and organs to be his own, who has self-identification with the body and the organs, and who, through ignorance, believes the activities to be his own-, he thinks, 'I am the doer of those diverse activities.'
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.27॥ मूर्ख अज्ञानी मनुष्य कर्मोंमें किस प्रकार आसक्त होता है सो कहते
-हैं सत्त्व रजस् और तमस् इन तीनों गुणोंकी जो साम्यावस्था है उसका नाम
-प्रधान या प्रकृति है उस प्रकृतिके गुणोंसे अर्थात् कार्य और करणरूप समस्त
-विकारोंसे लौकिक और शास्त्रीय सम्पूर्ण कर्म सब प्रकारसे किये जाते हैं।
-परंतु अहंकारविमूढात्मा कार्य और करणके संघातरूप शरीरमें आत्मभावकी
-प्रतीतिका नाम अहंकार है उस अहंकारसे जिसका अन्तःकरण अनेक प्रकारसे मोहित
-हो चुका है ऐसा देहेन्द्रियके धर्मको अपना धर्म माननेवाला देहाभिमानी पुरुष
-अविद्यावश प्रकृतिके कर्मोंको अपनेमें मानता हुआ उनउन कर्मोंका मैं कर्ता
-हूँ ऐसा मान बैठता है।
+॥3.27॥ मूर्ख अज्ञानी मनुष्य कर्मोंमें किस प्रकार आसक्त होता है सो कहते हैं सत्त्व रजस् और तमस् इन तीनों गुणोंकी जो साम्यावस्था है उसका नाम प्रधान या प्रकृति है उस प्रकृतिके गुणोंसे अर्थात् कार्य और करणरूप समस्त विकारोंसे लौकिक और शास्त्रीय सम्पूर्ण कर्म सब प्रकारसे किये जाते हैं। परंतु अहंकारविमूढात्मा कार्य और करणके संघातरूप शरीरमें आत्मभावकी प्रतीतिका नाम अहंकार है उस अहंकारसे जिसका अन्तःकरण अनेक प्रकारसे मोहित हो चुका है ऐसा देहेन्द्रियके धर्मको अपना धर्म माननेवाला देहाभिमानी पुरुष अविद्यावश प्रकृतिके कर्मोंको अपनेमें मानता हुआ उनउन कर्मोंका मैं कर्ता हूँ ऐसा मान बैठता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.27॥ अज्ञानां कर्म-सङ्गिनाम् इत्युक्तं तेनोत्तर-श्लोकस्य संगतिमाह
-**अविद्वान् इति।** कर्तृत्वम् आत्मनो वास्तवमित्य् अभ्युपगमाद् विद्वान् कथं
-कुर्वन्नेव तस्याभावं पश्यतीत्याशङ्क्याह **प्रकृतेर् इति।** कर्मस्व-विदुषः
-सक्ति-प्रकारं प्रकटयन्व्याकरोति **प्रकृतेर् इत्यादिना।** प्रधान-शब्देन
-माया-शक्तिरुच्यते अविद्ययेत्युभयतः संबध्यते।
+॥3.27॥ अज्ञानां कर्म-सङ्गिनाम् इत्युक्तं तेनोत्तर-श्लोकस्य संगतिमाह **अविद्वान् इति।** कर्तृत्वम् आत्मनो वास्तवमित्य् अभ्युपगमाद् विद्वान् कथं कुर्वन्नेव तस्याभावं पश्यतीत्याशङ्क्याह **प्रकृतेर् इति।** कर्मस्व-विदुषः सक्ति-प्रकारं प्रकटयन्व्याकरोति **प्रकृतेर् इत्यादिना।** प्रधान-शब्देन माया-शक्तिरुच्यते अविद्ययेत्युभयतः संबध्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -171,5 +148,4 @@ Actions are wrought in all cases by the energies of Nature. He whose mind is del
 लौकिक–वैदिक-कर्माणि, तेषामहम् एव कर्तेति मन्यते ।  
 अविद्वन्निष्ठं कर्तृत्वात्मकं विशेषम् उक्त्वा  
 तद् वैपरीत्येन विदुषो विशेषमाचष्टे—
-</details>
 </details>

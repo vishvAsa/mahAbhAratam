@@ -6,55 +6,89 @@ title = "20 असुरीं योनिमापन्ना"
 
 ॥16.20॥ --,**आसुरीं योनिम् आपन्नाः** प्रतिपन्नाः **मूढाः** अविवेकिनः **जन्मनि जन्मनि** प्रतिजन्म  
 तमो बहुलास्व् एव योनिषु जायमानाः अधो गच्छन्तो मूढाः **  
-माम्** ईश्वरम् **अप्राप्य** अनासाद्य **एव** हे **कौन्तेय; ततः** तस्माद् अपि **यान्ति अधमां** गतिं निकृष्टतमां **गतिम्।** माम् अप्राप्यैव इति न मत्प्राप्तौ काचिद् अपि आशङ्का अस्ति;  
-अतः मच्छिष्ट-साधुमार्गम् अप्राप्य इत्यर्थः॥  
-सर्वस्या आसुर्याः संपदः संक्षेपः अयम् उच्यते; यस्मिन् त्रिविधे सर्वः आसुरी-संपद्-भेदः अनन्तो ऽपि अन्तर्भवति।  
-यत् परिहारेण परिहृतश् च भवति; यत् मूलं सर्वस्य अनर्थस्य; तत् एतत् उच्यते --,
-</details>
+माम्** ईश्वरम् **अप्राप्य** अनासाद्य **एव** हे **कौन्तेय; ततः** तस्माद् अपि **यान्ति अधमां** गतिं निकृष्टतमां **गतिम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.20॥ --,**आसुरीं योनिम् आपन्नाः** प्रतिपन्नाः **मूढाः** अविवेकिनः **जन्मनि जन्मनि** प्रतिजन्म तमोबहुलास्वेव योनिषु जायमानाः अधो गच्छन्तो मूढाः **माम्** ईश्वरम् **अप्राप्य** अनासाद्य **एव** हे **कौन्तेय; ततः** तस्मादपि **यान्ति अधमां** गतिं निकृष्टतमां **गतिम्।** माम् अप्राप्यैव इति न मत्प्राप्तौ काचिदपि आशङ्का अस्ति; अतः मच्छिष्टसाधुमार्गम् अप्राप्य इत्यर्थः॥ सर्वस्या आसुर्याः संपदः संक्षेपः अयम् उच्यते; यस्मिन् त्रिविधे सर्वः आसुरीसंपद्भेदः अनन्तोऽपि अन्तर्भवति। यत्परिहारेण परिहृतश्च भवति; यत् मूलं सर्वस्य अनर्थस्य; तत् एतत् उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.20 Apannah, being born, having acired; (births) asurim, among the
-demoniacal; yonim, species; janmani janmani, in births after births; the
-mudhah, fools, non-discriminating ones; being born in every birth into
-species in which tamas prevails, and going downwards, aprapya eva,
-without ever reaching, approaching; mam, Me, who am God; O son of Kunti,
-yanti, they attain; gatim, conditions; tatah adhamam, lower even than
-that. Since there is not the least possibility of attaining Me, what is
-implied by saying, 'without ever reachin Me', is, 'by not attaining the
-virtuous path enjoined by Me.' This is being stated as a summary of all
-the demoniacal alities. The triplet-under which are comprehended all the
-different demoniacal alities though they are infinite in number, (and)
-by the avoidance of which (three) they (all the demaniacal alities)
-become rejected, and which is the root of all evils- is being stated:
+16.20 Apannah, being born, having acired; (births) asurim, among the demoniacal; yonim, species; janmani janmani, in births after births; the mudhah, fools, non-discriminating ones; being born in every birth into species in which tamas prevails, and going downwards, aprapya eva, without ever reaching, approaching; mam, Me, who am God; O son of Kunti, yanti, they attain; gatim, conditions; tatah adhamam, lower even than that.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.20॥ वे मूढ -- अविवेकीजन; जन्मजन्ममें यानी प्रत्येक जन्ममें आसुरी
-योनिको पाते हुए अर्थात् जिनमें तमोगुणकी बहुलता है; ऐसी योनियोंमें जन्मते
-हुए; नीचे गिरतेगिरते मुझ ईश्वरको न पाकर; उन पूर्वप्राप्त योनियोंकी
-अपेक्षा भी अधिक अधमगतिको प्राप्त होते हैं। मुझे प्राप्त न होकर ऐसा
-कहनेका तात्पर्य यह है कि मेरे द्वारा कहे हुए श्रेष्ठ मार्गको भी न पाकर;
-क्योंकि मेरी प्राप्तिकी तो उनके लिये कोई आशङ्का ही नहीं है।  
-  
-,
+॥16.20॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.20॥ ननु तेषामपि क्रमेण बहूनां जन्मनामन्ते श्रेयो भविष्यति नेत्याह
--- **असुरीम् इति।** तेषामीश्वर-प्राप्तिशङ्काभावे कथं तन्निषेधः
-स्यादित्याशङ्क्याह -- **मामित्यादिना।** यस्माद् आसुरी संपद्-अनर्थ-परंपरया
-सर्व-पुरुषार्थ-परिपन्थिनी तस्मात् यावत्पुरुषः स्व-तन्त्रो न
-कांचित्पारवश्यकरीं योनिमापन्नस्तावदेव तेनासौ परिहरणीयेति समुदायार्थः।
+॥16.20॥
+
+</details>
+
+</details>
+
+माम् अप्राप्यैव इति न मत्प्राप्तौ काचिद् अपि आशङ्का अस्ति;  
+अतः मच्छिष्ट-साधुमार्गम् अप्राप्य इत्यर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since there is not the least possibility of attaining Me, what is implied by saying, 'without ever reachin Me', is, 'by not attaining the virtuous path enjoined by Me.' This is being stated as a summary of all the demoniacal alities.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु तेषामपि क्रमेण बहूनां जन्मनामन्ते श्रेयो भविष्यति नेत्याह -- **असुरीम् इति।**
+
+</details>
+
+</details>
+
+  
+सर्वस्या आसुर्याः संपदः संक्षेपः अयम् उच्यते; यस्मिन् त्रिविधे सर्वः आसुरी-संपद्-भेदः अनन्तो ऽपि अन्तर्भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे मूढ -- अविवेकीजन; जन्मजन्ममें यानी प्रत्येक जन्ममें आसुरी योनिको पाते हुए अर्थात् जिनमें तमोगुणकी बहुलता है; ऐसी योनियोंमें जन्मते हुए; नीचे गिरतेगिरते मुझ ईश्वरको न पाकर; उन पूर्वप्राप्त योनियोंकी अपेक्षा भी अधिक अधमगतिको प्राप्त होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषामीश्वर-प्राप्तिशङ्काभावे कथं तन्निषेधः स्यादित्याशङ्क्याह -- **मामित्यादिना।** यस्माद् आसुरी संपद्-अनर्थ-परंपरया सर्व-पुरुषार्थ-परिपन्थिनी तस्मात् यावत्पुरुषः स्व-तन्त्रो न कांचित्पारवश्यकरीं योनिमापन्नस्तावदेव तेनासौ परिहरणीयेति समुदायार्थः।
+
+</details>
+
+</details>
+
+  
+यत् परिहारेण परिहृतश् च भवति; यत् मूलं सर्वस्य अनर्थस्य; तत् एतत् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The triplet-under which are comprehended all the different demoniacal alities though they are infinite in number, (and) by the avoidance of which (three) they (all the demaniacal alities) become rejected, and which is the root of all evils- is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मुझे प्राप्त न होकर ऐसा कहनेका तात्पर्य यह है कि मेरे द्वारा कहे हुए श्रेष्ठ मार्गको भी न पाकर; क्योंकि मेरी प्राप्तिकी तो उनके लिये कोई आशङ्का ही नहीं है।  
+  
+,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -155,5 +189,4 @@ Entering into demoniac wombs, the deluded ones, in birth after birth, without ev
 कदाचिद् अपि तेषां नास्तीति द्योत्यते ।  
 उक्तासुरी-दोष-परिहारोपायाभावात् कस्यापि निःश्रेयस-प्रवृत्तिर् विरला  
 भवेदित्याशङ्कायाम् आसुरी-दोष-मूले भगवद्-भक्तिखड्गतो निर्मूलिते निःश्रेयस-प्रवृत्तिः स्यादित्युपदिशति—त्रिविधमिति द्वाभ्याम् ।
-</details>
 </details>

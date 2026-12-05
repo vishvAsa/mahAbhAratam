@@ -5,45 +5,56 @@ title = "62 तमेव शरणम्"
 <details><summary>शङ्करः</summary>
 
 ॥18.62॥ --,**तम् एव** ईश्वरं **शरणम्** आश्रयं संसारार्तिहरणार्थं **गच्छ** आश्रय **  
-सर्वभावेन** सर्वात्मना हे **भारत।** ततः **तत्-प्रसादात्** ईश्वरानुग्रहात् **परां**  
-प्रकृष्टां **शान्तिम्** उपरतिं **स्थानं** च मम विष्णोः परमं पदं  
-प्राप्स्यसि **शाश्वतं** नित्यम्॥
-</details>
+सर्वभावेन** सर्वात्मना हे **भारत।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.62॥ --,**तमेव** ईश्वरं **शरणम्** आश्रयं संसारार्तिहरणार्थं **गच्छ** आश्रय **सर्वभावेन** सर्वात्मना हे **भारत।** ततः **तत्प्रसादात्** ईश्वरानुग्रहात् **परां** प्रकृष्टां **शान्तिम्** उपरतिं **स्थानं** च मम विष्णोः परमं पदं प्राप्स्यसि **शाश्वतं** नित्यम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.62 Gaccha saranam, take refuge; tam eva, in Him, the Lord alone;
-sarva-bhavena, with your whole being, for getting rid of your mundane
-sufferings, O scion of the Bharata dynasty. Tat-prasadat, through His
-grace, through God's grace; prapsyasi, you will attain; param, the
-supreme; santim, Peace, the highest Tranillity; and the sasvatam,
-eternal; sthanam, Abode, the supreme State of Mine who am Visnu.
+18.62 Gaccha saranam, take refuge; tam eva, in Him, the Lord alone; sarva-bhavena, with your whole being, for getting rid of your mundane sufferings, O scion of the Bharata dynasty.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.62॥ हे भारत तू सर्वभावसे उस ईश्वरकी ही शरणमें जा अर्थात् संसारके
-समस्त क्लेशोंका नाश करनेके लिये मन; वाणी और शरीरद्वारा सब प्रकारसे उस
-ईश्वरका ही आश्रय ग्रहण कर। फिर उस ईश्वरके अनुग्रहसे परम -- उत्तम
-शान्तिको; अर्थात् उपरतिको और शाश्वत स्थानको अर्थात् मुझ विष्णुके परम
-नित्यधामको प्राप्त करेगा।
+॥18.62॥ हे भारत तू सर्वभावसे उस ईश्वरकी ही शरणमें जा अर्थात् संसारके समस्त क्लेशोंका नाश करनेके लिये मन; वाणी और शरीरद्वारा सब प्रकारसे उस ईश्वरका ही आश्रय ग्रहण कर।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.62॥ ईश्वरः सर्वाणि भूतानि प्रेरयति चेत् प्राप्त-कैवल्यस्यापि
-पुरुष-कारस्यानर्थक्यमित्याशङ्क्याह -- **तम् एवेति।** सर्वात्मना मनो-वृत्त्या
-वाचा कर्मणा चेत्य्-अर्थः।  
-ईश्वरस्यानुग्रहात् तत्त्व-ज्ञानोत्पत्ति-पर्यन्ताद् इति
-शेषः।  
-मुक्तास्तिष्ठन्त्यस्मिन्निति स्थानम्।
+॥18.62॥ ईश्वरः सर्वाणि भूतानि प्रेरयति चेत् प्राप्त-कैवल्यस्यापि पुरुष-कारस्यानर्थक्यमित्याशङ्क्याह -- **तम् एवेति।** सर्वात्मना मनो-वृत्त्या वाचा कर्मणा चेत्य्-अर्थः।
+
+</details>
+
+</details>
+
+ततः **तत्-प्रसादात्** ईश्वरानुग्रहात् **परां**  
+प्रकृष्टां **शान्तिम्** उपरतिं **स्थानं** च मम विष्णोः परमं पदं  
+प्राप्स्यसि **शाश्वतं** नित्यम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tat-prasadat, through His grace, through God's grace; prapsyasi, you will attain; param, the supreme; santim, Peace, the highest Tranillity; and the sasvatam, eternal; sthanam, Abode, the supreme State of Mine who am Visnu.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर उस ईश्वरके अनुग्रहसे परम -- उत्तम शान्तिको; अर्थात् उपरतिको और शाश्वत स्थानको अर्थात् मुझ विष्णुके परम नित्यधामको प्राप्त करेगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ईश्वरस्यानुग्रहात् तत्त्व-ज्ञानोत्पत्ति-पर्यन्ताद् इति शेषः। मुक्तास्तिष्ठन्त्यस्मिन्निति स्थानम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -130,5 +141,4 @@ Fly unto Him for refuge with all thy being, O Bhârata; by His Grace shalt thou 
 एवं करोषि चेद् उपात्त-दुरित-क्षय-द्वारे प्रोदुच्त्श्वर-कटाक्षस्त्वयि भवेत् ।  
 तत्-प्रसादात् परां सर्वोत्कृष्टामविद्या-द्वय तत्-कार्य-लक्षण-संसारशान्तिं नित्यं पारमेश्वरं स्थानं मम विष्णोः परम-पदं पाप्त्स्यसि ।  
 सर्वगीताऽर्थमुपसंहरति—
-</details>
 </details>

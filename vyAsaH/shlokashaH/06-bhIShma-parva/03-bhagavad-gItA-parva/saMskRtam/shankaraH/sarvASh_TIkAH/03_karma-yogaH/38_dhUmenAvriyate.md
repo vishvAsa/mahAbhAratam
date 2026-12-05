@@ -4,42 +4,49 @@ title = "38 धूमेनाव्रियते"
 
 <details><summary>शङ्करः</summary>
 
-॥3.38॥ **धूमेन** सहजेन **आव्रियते वह्निः** प्रकाशात्मकः अप्रकाशात्मकेन **यथा** वा **आदर्शो मलेन च यथा उल्बेन** च जरायुणा गर्भवेष्टनेन **आवृतः** आच्छादितः **गर्भः तथा तेन इदम् आवृतम्**॥  
-किं पुनस् तत् इदं-शब्द-वाच्यं यत् कामेनावृतमित्युच्यते
-</details>
+॥3.38॥ **धूमेन** सहजेन **आव्रियते वह्निः** प्रकाशात्मकः अप्रकाशात्मकेन **यथा** वा **आदर्शो मलेन च यथा उल्बेन** च जरायुणा गर्भवेष्टनेन **आवृतः** आच्छादितः **गर्भः तथा तेन इदम् आवृतम्**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.38॥ **धूमेन** सहजेन **आव्रियते वह्निः** प्रकाशात्मकः अप्रकाशात्मकेन **यथा** वा **आदर्शो मलेन च यथा उल्बेन** च जरायुणा गर्भवेष्टनेन **आवृतः** आच्छादितः **गर्भः तथा तेन इदम् आवृतम्**॥ किं पुनस्तत् इदंशब्दवाच्यं यत् कामेनावृतमित्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.38 Yatha, as; vahnih, fire, which is naturally bright; avriyate, is
-enveloped; dhumena, by smoke, which is born concomitantly (with fire)
-and is naturally dark; or as adarsah, a mirror; is covered malena, by
-dirt; ca, and; garbhah, a foetus; is avrtah, enclosed; ulbena, in the
-womb by the amnion; tatha, so; is idam, this; avrtam, shrouded; tena, by
-that. Again, what is that which is indicated by the word idam (this),
-and which is covered by desire; The answer is:
+3.38 Yatha, as; vahnih, fire, which is naturally bright; avriyate, is enveloped; dhumena, by smoke, which is born concomitantly (with fire) and is naturally dark; or as adarsah, a mirror; is covered malena, by dirt; ca, and; garbhah, a foetus; is avrtah, enclosed; ulbena, in the womb by the amnion; tatha, so; is idam, this; avrtam, shrouded; tena, by that.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.38॥ यह काम किस प्रकार वैरी है सो दृष्टान्तोंसे समझाते हैं जैसे
-प्रकाशस्वरूप अग्नि अपने साथ उत्पन्न हुए अन्धकाररूप धूएँसे और दर्पण जैसे
-मलसे आच्छादित हो जाता है तथा जैसे गर्भ अपने आवरणरूप जेरसे आच्छादित होता
-है वैसे ही उस कामसे यह ( ज्ञान ) ढका हुआ है।
+॥3.38॥ यह काम किस प्रकार वैरी है सो दृष्टान्तोंसे समझाते हैं जैसे प्रकाशस्वरूप अग्नि अपने साथ उत्पन्न हुए अन्धकाररूप धूएँसे और दर्पण जैसे मलसे आच्छादित हो जाता है तथा जैसे गर्भ अपने आवरणरूप जेरसे आच्छादित होता है वैसे ही उस कामसे यह ( ज्ञान ) ढका हुआ है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.38॥ उत्तर-श्लोकम् अवतारयति **कथम् इति।** अनेक-दृष्टान्तोपादानं
-प्रतिपत्ति-सौकर्यार्थम्।  
-सहजस्य धूमस्य प्रकाशात्मकवह्निं
-प्रत्यावरकत्व-सिद्ध्य्-अर्थं विशिनष्टि **अप्रकाशात्मकेनेति।**
+॥3.38॥ उत्तर-श्लोकम् अवतारयति **कथम् इति।**
+
+</details>
+
+</details>
+
+  
+किं पुनस् तत् इदं-शब्द-वाच्यं यत् कामेनावृतमित्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, what is that which is indicated by the word idam (this), and which is covered by desire; The answer is:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनेक-दृष्टान्तोपादानं प्रतिपत्ति-सौकर्यार्थम्। सहजस्य धूमस्य प्रकाशात्मकवह्निं प्रत्यावरकत्व-सिद्ध्य्-अर्थं विशिनष्टि **अप्रकाशात्मकेनेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -125,5 +132,4 @@ As fire is surrounded by smoke, as a mirror by rust, as the fœtus is enclosed i
 तेन कबलितत्वात् तथा प्रकारलयवत् स्व-व्याप्येन  
 अप्रकाशकेन कामेनेदं प्रकाशात्मकम् अपि ज्ञानम् आवृतं कबलितमित्यर्थः ।  
 इदं-शब्दार्थ-ज्ञानावरणस्य कामस्य वैरित्वं प्रत्याययति—
-</details>
 </details>

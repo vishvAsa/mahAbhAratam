@@ -7,40 +7,29 @@ title = "31 ये मे"
 ॥3.31॥ **ये मे** मदीयम् **इदं मतं** नित्यम् **अनुतिष्ठन्ति** अनुवर्तन्ते **  
 मानवाः** मनुष्याः **श्रद्धावन्तः** श्रद्दधानाः **अनसूयन्तः** असूयां च मयि  
 परम-गुरौ वासुदेवे अकुर्वन्तः **मुच्यन्ते ते ऽपि** एवं-भूताः **कर्मभिः** धर्माधर्माख्यैः॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.31॥ **ये मे** मदीयम् **इदं मतं** नित्यम् **अनुतिष्ठन्ति** अनुवर्तन्ते **मानवाः** मनुष्याः **श्रद्धावन्तः** श्रद्दधानाः **अनसूयन्तः** असूयां च मयि परमगुरौ वासुदेवे अकुर्वन्तः **मुच्यन्ते तेऽपि** एवंभूताः **कर्मभिः** धर्माधर्माख्यैः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.31 Ye, those; manavah, men; who (nityam, ever;) anutisthanti, follow
-accordingly; me matam, My teaching- this teaching of Mine, viz that
-'duty must be performed', which has been stated with valid reasoning;
-sraddhavantah, with faith; and anasuyantah, without cavil, without
-detracing Me, Vasudeva, the Teacher \[Here Ast. adds 'parama,
-supreme'-Tr.\]; te api, they also, who are such; mucyante, become freed;
-karmabhih, from actions called the righteous and the unrighteous.
+3.31 Ye, those; manavah, men; who (nityam, ever;) anutisthanti, follow accordingly; me matam, My teaching- this teaching of Mine, viz that 'duty must be performed', which has been stated with valid reasoning; sraddhavantah, with faith; and anasuyantah, without cavil, without detracing Me, Vasudeva, the Teacher \[Here Ast. adds 'parama, supreme'-Tr.\]; te api, they also, who are such; mucyante, become freed; karmabhih, from actions called the righteous and the unrighteous.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.31॥ कर्म करने चाहिये ऐसा जो यह मत प्रमाणसहित कहा गया वह यथार्थ है (
-ऐसा मानकर ) जो श्रद्धायुक्त मनुष्य गुरुस्वरूप मुझ वासुदेवमें असूया न
-करते हुए ( मेरे गुणोंमें दोष न देखते हुए ) मेरे इस मतके अनुसार चलते हैं
-वे ऐसे मनुष्य भी पुण्यपापरूप कर्मोंसे मुक्त हो जाते हैं।
+॥3.31॥ कर्म करने चाहिये ऐसा जो यह मत प्रमाणसहित कहा गया वह यथार्थ है ( ऐसा मानकर ) जो श्रद्धायुक्त मनुष्य गुरुस्वरूप मुझ वासुदेवमें असूया न करते हुए ( मेरे गुणोंमें दोष न देखते हुए ) मेरे इस मतके अनुसार चलते हैं वे ऐसे मनुष्य भी पुण्यपापरूप कर्मोंसे मुक्त हो जाते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.31॥ प्रकृतं भगवतो मतम् उक्त-प्रकारमनुसृत्यैवानुतिष्ठतां क्रमम् उक्ति-फलं
-कथयति **यद् एतद् इति।** शास्त्राचार्योपदिष्टे ऽदृष्टार्थे विश्वासवत्त्वं
-श्रद्-दधानत्वं गुणेषु दोषा-विष्करणम् असूया अपिर्यथोक्ताया
-मुक्तेर् अमुख्यत्वद्योतनार्थः।
+॥3.31॥ प्रकृतं भगवतो मतम् उक्त-प्रकारमनुसृत्यैवानुतिष्ठतां क्रमम् उक्ति-फलं कथयति **यद् एतद् इति।** शास्त्राचार्योपदिष्टे ऽदृष्टार्थे विश्वासवत्त्वं श्रद्-दधानत्वं गुणेषु दोषा-विष्करणम् असूया अपिर्यथोक्ताया मुक्तेर् अमुख्यत्वद्योतनार्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -120,5 +109,4 @@ Men who constantly practise this teaching of Mine with faith and without cavilli
 चित्त-शुद्धिपर्यन्तमनुतिष्ठन्ति,  
 ते ऽपि चित्त-शुद्धि-गम्य-ज्ञान-द्वारा कर्मभिः कर्म-बन्धैः विमुच्यन्ते क्रमेण मुक्ता भवन्तीत्यर्थः ।  
 स्व-मत-विपरीतानुसारिणां प्रत्यवायं प्रकटयति—
-</details>
 </details>

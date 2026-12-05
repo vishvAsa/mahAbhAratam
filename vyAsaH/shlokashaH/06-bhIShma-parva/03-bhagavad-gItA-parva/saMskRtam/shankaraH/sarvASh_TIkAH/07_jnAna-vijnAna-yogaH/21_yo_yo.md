@@ -6,50 +6,50 @@ title = "21 यो यो"
 
 तेषां च कामिनाम्  
 ॥7.21॥ **यः यः** कामी **यां यां** देवता**तनुं श्रद्धया** संयुक्तः **भक्त**श्च सन् **अर्चितुं** पूजयितुम् **इच्छति  
-तस्य तस्य** कामिनः **अचलां** स्थिरां **श्रद्धां तामेव विदधामि** स्थिरीकरोमि॥  
-ययैव पूर्वं प्रवृत्तः स्वभावतो यः यां देवतातनुं श्रद्धया अर्चितुम् इच्छति
-</details>
+तस्य तस्य** कामिनः **अचलां** स्थिरां **श्रद्धां तामेव विदधामि** स्थिरीकरोमि॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-तेषां च कामिनाम्  
-॥7.21॥ **यः यः** कामी **यां यां** देवता**तनुं श्रद्धया** संयुक्तः **भक्त**श्च सन् **अर्चितुं** पूजयितुम् **इच्छति तस्य तस्य** कामिनः **अचलां** स्थिरां **श्रद्धां तामेव विदधामि** स्थिरीकरोमि॥ ययैव पूर्वं प्रवृत्तः स्वभावतो यः यां देवतातनुं श्रद्धया अर्चितुम् इच्छति
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.21 Yam yam, whichever; tanum, form of a deity; yah, any covetous
-person- among these people with desires; who, being endowed sraddhaya,
-with faith; and being a bhaktah, devotee; icchati, wants; arcitum, to
-worship; tam eva, that very; acalam, firm, steady; sraddham, faith;
-tasya, of his, of that particular covetous person-that very faith with
-which he desires to worship whatever form of a deity, in which (worship)
-he was earlier engaged under the impulsion of his own nature-; \[Ast.
-takes the portion 'svabhavatah yo yam devata-tanum sraddhaya arcitum
-icchati' with the next verse.-Tr.\] vidadhami, I strengthen.
+7.21 Yam yam, whichever; tanum, form of a deity; yah, any covetous person- among these people with desires; who, being endowed sraddhaya, with faith; and being a bhaktah, devotee; icchati, wants; arcitum, to worship; tam eva, that very; acalam, firm, steady; sraddham, faith; tasya, of his, of that particular covetous person-that very faith with which he desires to worship whatever form of a deity, in which (worship) he was earlier engaged under the impulsion of his own nature-; \[Ast. takes the portion 'svabhavatah yo yam devata-tanum sraddhaya arcitum icchati' with the next verse.-Tr.\] vidadhami, I strengthen.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.21॥ उन कामी पुरुषोंमेंसे जोजो सकाम भक्त जिसजिस देवताके स्वरूपका
-श्रद्धा और भक्तियुक्त होकर अर्चनपूजन करना चाहता है उसउस भक्तकी
-देवताविषयक उस श्रद्धाको मैं अचल स्थिर कर देता हूँ। अभिप्राय यह कि जो
-पुरुष पहले स्वभावसे ही प्रवृत्त हुआ जिस श्रद्धाद्वारा जिस देवताके
-स्वरूपका पूजन करना चाहता है (उस पुरुषकी उसी श्रद्धाको मैं स्थिर कर देता
-हूँ )।
+॥7.21॥ उन कामी पुरुषोंमेंसे जोजो सकाम भक्त जिसजिस देवताके स्वरूपका श्रद्धा और भक्तियुक्त होकर अर्चनपूजन करना चाहता है उसउस भक्तकी देवताविषयक उस श्रद्धाको मैं अचल स्थिर कर देता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥7.21॥ तत् तद् देवता-प्रसादात् कामिनाम् अपि  
-सर्वेश्वरे सर्वात्मके वासुदेवे
-क्रमेण भक्तिर् भविष्यतीत्याशङ्क्याह **तेषां चेति।** स्वभावतो
-जन्मान्तरीय-संस्कार-वशादित्यर्थः।  
-भगवद्-विहितया स्थिरया श्रद्धया
-संस्काराधीनया देवता-विशेषमाराधयतो ऽपि भगवद्-अनुग्रहाद् एव फल-प्राप्तिर् इत्य् आह
-**यो यो यां यामिति।**
+सर्वेश्वरे सर्वात्मके वासुदेवे क्रमेण भक्तिर् भविष्यतीत्याशङ्क्याह **तेषां चेति।**
+
+</details>
+
+</details>
+
+  
+ययैव पूर्वं प्रवृत्तः स्वभावतो यः यां देवतातनुं श्रद्धया अर्चितुम् इच्छति
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि जो पुरुष पहले स्वभावसे ही प्रवृत्त हुआ जिस श्रद्धाद्वारा जिस देवताके स्वरूपका पूजन करना चाहता है (उस पुरुषकी उसी श्रद्धाको मैं स्थिर कर देता हूँ )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्वभावतो जन्मान्तरीय-संस्कार-वशादित्यर्थः। भगवद्-विहितया स्थिरया श्रद्धया संस्काराधीनया देवता-विशेषमाराधयतो ऽपि भगवद्-अनुग्रहाद् एव फल-प्राप्तिर् इत्य् आह **यो यो यां यामिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -164,5 +164,4 @@ Whatever devotee seeks to worship with faith what form soever, that same faith o
 तेषां मद्-अन्य देवता-याजिनां मध्ये यो यो यस्यां यस्या देवताया भक्तः मदभिन्नां यां यां तनुं मूर्तिं श्रद्धया भक्त्या चार्चितुं पूजयितुम्  
 इच्छति तस्य तस्य तत् तद् देवता-भक्तस्य कामिनः तामेव तत् तद् देवता-विषयामचलां निश्चलां श्रद्धाम् आस्तिक्यबुद्धिं भक्तिं च विदधामि प्रयच्छामीत्यर्थः ।  
 ततः किमित्यत आह—
-</details>
 </details>

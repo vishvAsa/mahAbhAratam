@@ -5,43 +5,69 @@ title = "58 मच्चित्तः सर्वदुर्गाणि"
 <details><summary>शङ्करः</summary>
 
 ॥18.58॥ --,**मच्चितः सर्वदुर्गाणि** सर्वाणि दुस्तराणि  
-संसार-हेतु-जातानि **मत्-प्रसादात् तरिष्यसि** अतिक्रमिष्यसि।  
-**अथ चेत्** यदि **त्वं** मद् उक्तम् **अहं-कारात्** पण्डितः अहम् इति **न श्रोष्यसि** न ग्रहीष्यसि; ततः त्वं **विनङ्क्ष्यसि** विनाशं गमिष्यसि॥  
-इदं च त्वया न मन्तव्यम् स्वतन्त्रः  
-अहम्; किमर्थं परोक्तं करिष्यामि इति --,
-</details>
+संसार-हेतु-जातानि **मत्-प्रसादात् तरिष्यसि** अतिक्रमिष्यसि।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.58॥ --,**मच्चितः सर्वदुर्गाणि** सर्वाणि दुस्तराणि संसारहेतुजातानि **मत्प्रसादात् तरिष्यसि** अतिक्रमिष्यसि। **अथ चेत्** यदि **त्वं** मदुक्तम् **अहंकारात्** पण्डितः अहम् इति **न श्रोष्यसि** न ग्रहीष्यसि; ततः त्वं **विनङ्क्ष्यसि** विनाशं गमिष्यसि॥ इदं च त्वया न मन्तव्यम् स्वतन्त्रः अहम्; किमर्थं परोक्तं करिष्यामि इति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.58 Maccittah, having your mind fixed on Me; tarisyasi, you will cross
-over; sarva-durgani, alldifficulties, all cuases of transmigration which
-are difficult to overcome; mat-prasadat, through My grace. Atha cet, if,
-on the other hand; tvam, you; na srosyasi, will not listen to, will not
-accept, My words; ahankarat, out of egotism, thinking 'I am learned';
-then vinanksyasi, you will get destroyed, will court ruin. And this
-should not be thought of by you-'I am independent. Why should I follow
-another's bidding;'
+18.58 Maccittah, having your mind fixed on Me; tarisyasi, you will cross over; sarva-durgani, alldifficulties, all cuases of transmigration which are difficult to overcome; mat-prasadat, through My grace.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.58॥ मुझमें चित्तवाला होकर तू समस्त कठिनाइयोंको अर्थात् जन्ममरणरूप
-संसारके समस्त कारणोंको मेरे अनुग्रहसे तर जायगा -- सबसे पार हो जायगा।
-परंतु यदि तू मेरे कहे हुए वचनोंको अहंकारसे मैं पण्डित हूँ ऐसा समझकर;
-नहीं सुनेगाग्रहण नहीं करेगा; तो नष्ट हो जायगा -- नाशको प्राप्त हो जायगा।
+॥18.58॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.58॥ किमतो भवति तदाह -- **मच्चित्त इति।** भीत्यापि प्रवर्तेतेति
-मन्वानो विपर्यये दोषमाह -- **अथ** **चेदिति।**
+॥18.58॥
+
+</details>
+
+</details>
+
+  
+**अथ चेत्** यदि **त्वं** मद् उक्तम् **अहं-कारात्** पण्डितः अहम् इति **न श्रोष्यसि** न ग्रहीष्यसि; ततः त्वं **विनङ्क्ष्यसि** विनाशं गमिष्यसि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Atha cet, if, on the other hand; tvam, you; na srosyasi, will not listen to, will not accept, My words; ahankarat, out of egotism, thinking 'I am learned'; then vinanksyasi, you will get destroyed, will court ruin. And this should not be thought of by you-'I am independent.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मुझमें चित्तवाला होकर तू समस्त कठिनाइयोंको अर्थात् जन्ममरणरूप संसारके समस्त कारणोंको मेरे अनुग्रहसे तर जायगा -- सबसे पार हो जायगा। परंतु यदि तू मेरे कहे हुए वचनोंको अहंकारसे मैं पण्डित हूँ ऐसा समझकर; नहीं सुनेगाग्रहण नहीं करेगा; तो नष्ट हो जायगा -- नाशको प्राप्त हो जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किमतो भवति तदाह -- **मच्चित्त इति।** भीत्यापि प्रवर्तेतेति मन्वानो विपर्यये दोषमाह -- **अथ** **चेदिति।**
+
+</details>
+
+</details>
+
+  
+इदं च त्वया न मन्तव्यम् स्वतन्त्रः  
+अहम्; किमर्थं परोक्तं करिष्यामि इति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Why should I follow another's bidding;'
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -138,5 +164,4 @@ Fixing thy heart in Me, thou shalt, by My Grace, cross over all difficulties; bu
 त्वम् अहंकारात् पण्डितो ऽहमिति मद्-उक्तं न श्रोष्यसि  
 तदा विनङ्क्ष्यसि पुरुषार्थात् भ्रश्यसे ।  
 विनङ्क्ष्यामि चेद् अपि बन्धुभिर् युद्धं न करोमीति मन्यमानमालक्ष्याह—
-</details>
 </details>

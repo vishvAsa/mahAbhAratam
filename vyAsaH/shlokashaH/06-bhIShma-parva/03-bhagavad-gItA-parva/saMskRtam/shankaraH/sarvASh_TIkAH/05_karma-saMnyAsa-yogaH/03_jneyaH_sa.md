@@ -4,62 +4,83 @@ title = "03 ज्ञेयः स"
 
 <details><summary>शङ्करः</summary>
 
-॥5.3॥ **ज्ञेयः** ज्ञातव्यः स कर्म-योगी **नित्य-संन्यासी** इति **यो न द्वेष्टि** किञ्चित् न **काङ्क्षति** दुःख-सुखे तत्-साधने च।  
-एवं-विधो यः कर्मणि वर्तमानो ऽपि स नित्य-संन्यासी इति ज्ञातव्यः इत्य् अर्थः।  
-**निर्द्वन्द्वः** द्वन्द्व-वर्जितः **हि** यस्मात् **महा-बाहो सुखं बन्धात्** अनायासेन **प्रमुच्यते**॥  
-संन्यास-कर्मयोगयोः भिन्न-पुरुषानुष्ठेययोः विरुद्धयोः फले ऽपि विरोधो युक्तः  
-न तु उभयोः निःश्रेय-सकरत्वम् एव इति प्राप्ते इदम् उच्यते
-</details>
+॥5.3॥ **ज्ञेयः** ज्ञातव्यः स कर्म-योगी **नित्य-संन्यासी** इति **यो न द्वेष्टि** किञ्चित् न **काङ्क्षति** दुःख-सुखे तत्-साधने च।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.3॥ **ज्ञेयः** ज्ञातव्यः स कर्मयोगी **नित्यसंन्यासी** इति **यो न द्वेष्टि** किञ्चित् न **काङ्क्षति** दुःखसुखे तत्साधने च। एवंविधो यः कर्मणि वर्तमानोऽपि स नित्यसंन्यासी इति ज्ञातव्यः इत्यर्थः। **निर्द्वन्द्वः** द्वन्द्ववर्जितः **हि** यस्मात् **महाबाहो सुखं बन्धात्** अनायासेन **प्रमुच्यते**॥ संन्यासकर्मयोगयोः भिन्नपुरुषानुष्ठेययोः विरुद्धयोः फलेऽपि विरोधो युक्तः न तु उभयोः निःश्रेयसकरत्वमेव इति प्राप्ते इदम् उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.3 For, O mighty-armed one, he who is free from duality becomes easily
-freed from bondage. That performer of Karma-yoga, yah, who; na dvesti,
-does not hate anything; and na kanksati, does not crave; jneyah, should
-be known; as nitya-sannyasi, a man of constant \[A man of constant
-renunciation: He is a man of renunciation ever before the realization of
-the actionless Self.\] renunciation. The meaning is that he who
-continues to be like this in the midst of sorrow, happiness and their
-sources should be known as a man of constant renunciation, even though
-engaged in actions. Hi, for; mahabaho, O mighty-armed one; nirdvandvah,
-one who is free from duality; pramucyate, becomes freed; sukham, easily,
-without trouble; bandhat, from bondage. It is reasonable that in the
-case of renunciation and Karma-yoga, which are opposed to each other and
-can be undertaken by different persons, there should be opposition even
-between their results; but it canot be that both of them surely lead to
-Liberation. When such a estion arises, this is the answer stated:
+5.3 For, O mighty-armed one, he who is free from duality becomes easily freed from bondage. That performer of Karma-yoga, yah, who; na dvesti, does not hate anything; and na kanksati, does not crave; jneyah, should be known; as nitya-sannyasi, a man of constant \[A man of constant renunciation: He is a man of renunciation ever before the realization of the actionless Self.\] renunciation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.3॥ ( कर्मयोग श्रेष्ठ ) कैसे है इसपर कहते हैं उस कर्मयोगीको सदा
-संन्यासी ही समझना चाहिये कि जो न तो द्वेष करता है और न किसी वस्तुकी
-आकाङ्क्षा ही करता है। अर्थात् जो सुख दुःख और उनके साधनोंमें उक्त
-प्रकारसे रागद्वेषरहित हो गया है वह कर्ममें बर्तता हुआ भी सदा संन्यासी ही
-है ऐसे समझना चाहिये। क्योंकि हे महाबाहो रागद्वेषादि द्वन्द्वोंसे रहित
-हुआ पुरुष सुखपूर्वक अनायास ही बन्धनसे मुक्त हो जाता है।
+॥5.3॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.3॥ कर्म हि बन्ध-कारणं प्रसिद्धं तत् कथं निःश्रेयसकरं स्याद् इति शङ्कते
-**कस्माद् इति।** अकर्त्रात्म-विज्ञानात्  
-प्राग् अपि सर्वदासौ संन्यासी ज्ञेयो यो
-राग-द्वेषौ क्वचिद् अपि न करोतीत्याह **इत्याहेति।** यथानुष्ठीयमानानि कर्माणि
-संन्यासिनं न निबध्नन्ति कृतानि च वैराग्येन्द्रिय-संयमादिना निवर्तन्ते
-तथैवानभिसंहित-फलानि नित्य-नैमित्तिकानि योगिनम् अपि न निबध्नन्ति निवर्तयन्ति च
-संचितं दुरितमित्य् अभिप्रेत्याह **निर्द्वन्द्वो हीति।** कर्म-योगिनो
-नित्य-संन्यासित्व-ज्ञानम् अन्यथा-ज्ञानत्वान् मिथ्या-ज्ञानमित्याशङ्क्याह **एवं-विध
-इति।** कर्मिणोऽपि राग-द्वेषाभावेन संन्यासित्वं ज्ञातुमुचितमित्यर्थः।
-राग-द्वेष-रहितस्यानायासेन बन्ध-प्रध्वंस-सिद्धेश् च युक्तं तस्य
-संन्यासित्वमित्याह **निर्द्वन्द्व इति।**
+॥5.3॥ कर्म हि बन्ध-कारणं प्रसिद्धं तत् कथं निःश्रेयसकरं स्याद् इति शङ्कते **कस्माद् इति।** अकर्त्रात्म-विज्ञानात्  
+प्राग् अपि सर्वदासौ संन्यासी ज्ञेयो यो राग-द्वेषौ क्वचिद् अपि न करोतीत्याह **इत्याहेति।**
+
+</details>
+
+</details>
+
+  
+एवं-विधो यः कर्मणि वर्तमानो ऽपि स नित्य-संन्यासी इति ज्ञातव्यः इत्य् अर्थः।   
+**निर्द्वन्द्वः** द्वन्द्व-वर्जितः **हि** यस्मात् **महा-बाहो सुखं बन्धात्** अनायासेन **प्रमुच्यते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The meaning is that he who continues to be like this in the midst of sorrow, happiness and their sources should be known as a man of constant renunciation, even though engaged in actions. Hi, for; mahabaho, O mighty-armed one; nirdvandvah, one who is free from duality; pramucyate, becomes freed; sukham, easily, without trouble; bandhat, from bondage.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( कर्मयोग श्रेष्ठ ) कैसे है इसपर कहते हैं उस कर्मयोगीको सदा संन्यासी ही समझना चाहिये कि जो न तो द्वेष करता है और न किसी वस्तुकी आकाङ्क्षा ही करता है। अर्थात् जो सुख दुःख और उनके साधनोंमें उक्त प्रकारसे रागद्वेषरहित हो गया है वह कर्ममें बर्तता हुआ भी सदा संन्यासी ही है ऐसे समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यथानुष्ठीयमानानि कर्माणि संन्यासिनं न निबध्नन्ति कृतानि च वैराग्येन्द्रिय-संयमादिना निवर्तन्ते तथैवानभिसंहित-फलानि नित्य-नैमित्तिकानि योगिनम् अपि न निबध्नन्ति निवर्तयन्ति च संचितं दुरितमित्य् अभिप्रेत्याह **निर्द्वन्द्वो हीति।** कर्म-योगिनो नित्य-संन्यासित्व-ज्ञानम् अन्यथा-ज्ञानत्वान् मिथ्या-ज्ञानमित्याशङ्क्याह **एवं-विध इति।**
+
+</details>
+
+</details>
+
+  
+संन्यास-कर्मयोगयोः भिन्न-पुरुषानुष्ठेययोः विरुद्धयोः फले ऽपि विरोधो युक्तः  
+न तु उभयोः निःश्रेय-सकरत्वम् एव इति प्राप्ते इदम् उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is reasonable that in the case of renunciation and Karma-yoga, which are opposed to each other and can be undertaken by different persons, there should be opposition even between their results; but it canot be that both of them surely lead to Liberation. When such a estion arises, this is the answer stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि हे महाबाहो रागद्वेषादि द्वन्द्वोंसे रहित हुआ पुरुष सुखपूर्वक अनायास ही बन्धनसे मुक्त हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मिणोऽपि राग-द्वेषाभावेन संन्यासित्वं ज्ञातुमुचितमित्यर्थः। राग-द्वेष-रहितस्यानायासेन बन्ध-प्रध्वंस-सिद्धेश् च युक्तं तस्य संन्यासित्वमित्याह **निर्द्वन्द्व इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -191,5 +212,4 @@ He should be known as a perpetual renouncer who neither hates nor desires; for, 
 तस्मात् सुखमनायासेन सम्यग्-ज्ञान-द्वारा तूलाविद्या-विजृम्भित-संसार-बन्धात् प्रमुच्यते मुक्तो भवतीत्यर्थः ।  
 कर्म-संन्यास-कर्मयोगयोर् विरुद्ध-फलकत्वेन समुच्चयानुपपत्त्या  
 भिन्न-पुरुषानुष्ठेयत्वात् तुल्यम् उक्ति-प्रदत्वं कथम् इति तत्राह—
-</details>
 </details>

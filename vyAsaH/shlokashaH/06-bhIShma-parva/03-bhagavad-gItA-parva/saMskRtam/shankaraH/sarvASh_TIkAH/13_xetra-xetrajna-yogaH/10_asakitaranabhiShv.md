@@ -4,79 +4,130 @@ title = "10 असक्तिरनभिष्वङ्गः"
 
 <details><summary>शङ्करः</summary>
 
-॥13.10॥ --,**असक्तिः** सक्तिः सङ्ग-निमित्तेषु विषयेषु प्रीति-मात्रम्; तद् अभावः असक्तिः।  
-**अनभिष्वङ्गः** अभिष्व् अङ्गाभावः।  
-अभिष्वङ्गो नाम आसक्ति-विशेष एव अनन्यात्म-भावना-लक्षणः यथा अन्यस्मिन् सुखिनि दुःखिनि वा अहम् एव सुखी; दुःखी च; जीवति मृते वा अहम् एव जीवामि मरिष्यामि च इति।  
-क्व इति आह -- **पुत्र-दार-गृहादिषु;** पुत्रेषु दारेषु गृहेषु आदि-ग्रहणात् अन्येष्व् अपि अत्यन्तेष्टेषु दास-वर्गादिषु।  
-तच् च उभयं ज्ञानार्थत्वात् ज्ञानमुच्यते।  
-**नित्यं च सम-चित्तत्वं** तुल्य-चित्तता।  
-क्व **इष्टानिष्टोपपत्तिषु** इष्टानाम् अनिष्टानां च उपपत्तयः संप्राप्तयः  
-तासु इष्टानिष्टोपपत्तिषु नित्यम् एव तुल्य-चित्तता।  
-इष्टोपपत्तिषु न हृष्यति; न कुप्यति च अनिष्टोपपत्तिषु।  
-तच्च एतत् नित्यं समचित्तत्वं ज्ञानम्॥  
-किञ्च
---,
-</details>
+॥13.10॥ --,**असक्तिः** सक्तिः सङ्ग-निमित्तेषु विषयेषु प्रीति-मात्रम्; तद् अभावः असक्तिः।   
+**अनभिष्वङ्गः** अभिष्व् अङ्गाभावः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.10॥ --,**असक्तिः** सक्तिः सङ्गनिमित्तेषु विषयेषु प्रीतिमात्रम्; तदभावः असक्तिः। **अनभिष्वङ्गः** अभिष्वङ्गाभावः। अभिष्वङ्गो नाम आसक्तिविशेष एव अनन्यात्मभावनालक्षणः यथा अन्यस्मिन् सुखिनि दुःखिनि वा अहमेव सुखी; दुःखी च; जीवति मृते वा अहमेव जीवामि मरिष्यामि च इति। क्व इति आह -- **पुत्रदारगृहादिषु;** पुत्रेषु दारेषु गृहेषु आदिग्रहणात् अन्येष्वपि अत्यन्तेष्टेषु दासवर्गादिषु। तच्च उभयं ज्ञानार्थत्वात् ज्ञानमुच्यते। **नित्यं च समचित्तत्वं** तुल्यचित्तता। क्व **इष्टानिष्टोपपत्तिषु** इष्टानामनिष्टानां च उपपत्तयः संप्राप्तयः तासु इष्टानिष्टोपपत्तिषु नित्यमेव तुल्यचित्तता। इष्टोपपत्तिषु न हृष्यति; न कुप्यति च अनिष्टोपपत्तिषु। तच्च एतत् नित्यं समचित्तत्वं ज्ञानम्॥ किञ्च
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.10 Asaktih, non-attachment-attachment means merely the kind for
-things arising from association; the absence of that is asaktih; and
-anabhisvangah, absence of fondness-abhisvangah, is in fact a special
-kind of attachment consisting of the idea of self-identification; as for
-instance, thinking 'I myself am happy,' or, 'I am sorrowful,' when
-somody else is happy or unhappy, and thinking 'I live', or, 'I shall
-die,' when some- body else lives or dies-With regard to what; In answer
-the Lord says: putra-dara-grhadisu, with regard to sons, wives, homes,
-etc. From the use of 'etc.' (it is understood that this fondness is)
-even with regard to others who are liked very much-retinue of sevants
-and so on. And since both these (absence of attachment and fondness)
-lead to Knowledge, therefore they are called Knowledge. And nityam,
-constant; sama-cittatvam, eanimity of mind, mental eipoise;-with regard
-to what;-ista-anista-upapattisu, the attainment of the desirable and the
-undesirable; mental eipoise with regard to them, always, without
-exception. One does not become happy on the attainment of the desirable,
-nor does he become angry on the attainment of the undesirable. And that
-constant eanimity of mind which is of this kind is Knowledge Further,
+13.10 Asaktih, non-attachment-attachment means merely the kind for things arising from association; the absence of that is asaktih; and anabhisvangah, absence of fondness-abhisvangah, is in fact a special kind of attachment consisting of the idea of self-identification; as for instance, thinking 'I myself am happy,' or, 'I am sorrowful,' when somody else is happy or unhappy, and thinking 'I live', or, 'I shall die,' when some- body else lives or dies-With regard to what; In answer the Lord says: putra-dara-grhadisu, with regard to sons, wives, homes, etc. From the use of 'etc.' (it is understood that this fondness is) even with regard to others who are liked very much-retinue of sevants and so on.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.10॥ तथा --, असक्ति -- आसत्तिनिमित्तक विषयोंमें प्रीतिमात्रका नाम
-सक्ति है; उसका अभाव। अनभिष्वंग -- अभिष्वगंका अभाव। मोहपूर्वक अनन्य
-आत्मभावनारूप जो विशेष आसक्ति है उसका नाम अभिष्वंग है। जैसे दूसरेके सुखी
-या दुःखी होनेपर यह मानना कि मैं ही सुखीदुःखी हूँ। अथवा किसी अन्यके
-जीनेमरनेपर मैं ही जीता हूँ या मर जाऊँगा; ऐसा मानना। ( ऐसा अभिष्वंग )
-कहाँ होता है ( सो कहते हैं ) पुत्र; स्त्री और घर आदिमें अर्थात्
-पुत्रमें; स्त्रीमें; घरमें तथा आदि शब्दका ग्रहण होनेसे अन्य जो कोई
-दासवर्ग आदि अत्यन्त प्रिय होते हैँ उनमें भी। असक्ति और अनभिष्वंग ये
-दोनों ही ज्ञानके साधन हैं; इसलिये इनको भी ज्ञान कहते हैं। तथा नित्य
-समचित्तता अर्थात् निरन्तर चित्तकी समानता -- किसमें इष्ट अथवा अनिष्टकी
-प्राप्तिमें; अर्थात् प्रिय और अप्रियकी जो बारंबार प्राप्ति होती रहती है
-उसमें सदा ही चित्तका सम रहना। इस साधनवाला प्रियकी प्राप्तिमें हर्षित
-नहीं होता और अप्रियकी प्राप्तिमें क्रोधयुक्त नहीं होता। इस प्रकारकी जो
-चित्तकी नित्य समता है वह भी ज्ञान है।
+॥13.10॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥13.9॥ ज्ञानस्यान्तरङ्गमेव हेत्वन्तरमाह -- **किञ्चेति।**
-नन्वसक्तिरेवाभिष्वङ्गाभावस्तथाच
-पुनरुक्तिरित्याशङ्क्याभिष्वङ्गोक्तिद्वारा निरस्यति -- **अभिष्वङ्गो
-नामेति।** अन्यस्मिन्नेव पुत्रादावन्यत्वधिया तद्गते सुखादावात्मनि
-तद्भावनाख्यं शक्तिविशेषमेवोदाहरति -- **यथेति।**
-उक्तविशेषणयोराकाङ्क्षाद्वारा विषयमाह -- **क्वेत्यादिना।**
-उक्तविशेषणयोर्ज्ञानशब्दस्योपपत्तिमाह -- **तच्चेति।** सदा
-हर्षविषादशून्यमनस्त्वमपि ज्ञानहेतुरित्याह -- **नित्यं चेति।** तदेव
-विभजते -- **इष्टेति।** तस्य ज्ञानहेतुत्वं निगमयति -- **तच्चैतदिति।**
+
+</details>
+
+</details>
+
+  
+अभिष्वङ्गो नाम आसक्ति-विशेष एव अनन्यात्म-भावना-लक्षणः यथा अन्यस्मिन् सुखिनि दुःखिनि वा अहम् एव सुखी; दुःखी च; जीवति मृते वा अहम् एव जीवामि मरिष्यामि च इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And since both these (absence of attachment and fondness) lead to Knowledge, therefore they are called Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, असक्ति -- आसत्तिनिमित्तक विषयोंमें प्रीतिमात्रका नाम सक्ति है; उसका अभाव। अनभिष्वंग -- अभिष्वगंका अभाव। मोहपूर्वक अनन्य आत्मभावनारूप जो विशेष आसक्ति है उसका नाम अभिष्वंग है। जैसे दूसरेके सुखी या दुःखी होनेपर यह मानना कि मैं ही सुखीदुःखी हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नन्वसक्तिरेवाभिष्वङ्गाभावस्तथाच पुनरुक्तिरित्याशङ्क्याभिष्वङ्गोक्तिद्वारा निरस्यति -- **अभिष्वङ्गो नामेति।** अन्यस्मिन्नेव पुत्रादावन्यत्वधिया तद्गते सुखादावात्मनि तद्भावनाख्यं शक्तिविशेषमेवोदाहरति -- **यथेति।**
+
+</details>
+
+</details>
+
+  
+क्व इति आह -- **पुत्र-दार-गृहादिषु;** पुत्रेषु दारेषु गृहेषु आदि-ग्रहणात् अन्येष्व् अपि अत्यन्तेष्टेषु दास-वर्गादिषु।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा किसी अन्यके जीनेमरनेपर मैं ही जीता हूँ या मर जाऊँगा; ऐसा मानना। ( ऐसा अभिष्वंग ) कहाँ होता है ( सो कहते हैं ) पुत्र; स्त्री और घर आदिमें अर्थात् पुत्रमें; स्त्रीमें; घरमें तथा आदि शब्दका ग्रहण होनेसे अन्य जो कोई दासवर्ग आदि अत्यन्त प्रिय होते हैँ उनमें भी।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तविशेषणयोराकाङ्क्षाद्वारा विषयमाह -- **क्वेत्यादिना।** उक्तविशेषणयोर्ज्ञानशब्दस्योपपत्तिमाह -- **तच्चेति।**
+
+</details>
+
+</details>
+
+  
+तच् च उभयं ज्ञानार्थत्वात् ज्ञानमुच्यते।   
+**नित्यं च सम-चित्तत्वं** तुल्य-चित्तता।   
+क्व **इष्टानिष्टोपपत्तिषु** इष्टानाम् अनिष्टानां च उपपत्तयः संप्राप्तयः  
+तासु इष्टानिष्टोपपत्तिषु नित्यम् एव तुल्य-चित्तता।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And nityam, constant; sama-cittatvam, eanimity of mind, mental eipoise;-with regard to what;-ista-anista-upapattisu, the attainment of the desirable and the undesirable; mental eipoise with regard to them, always, without exception. One does not become happy on the attainment of the desirable, nor does he become angry on the attainment of the undesirable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+असक्ति और अनभिष्वंग ये दोनों ही ज्ञानके साधन हैं; इसलिये इनको भी ज्ञान कहते हैं। तथा नित्य समचित्तता अर्थात् निरन्तर चित्तकी समानता -- किसमें इष्ट अथवा अनिष्टकी प्राप्तिमें; अर्थात् प्रिय और अप्रियकी जो बारंबार प्राप्ति होती रहती है उसमें सदा ही चित्तका सम रहना।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सदा हर्षविषादशून्यमनस्त्वमपि ज्ञानहेतुरित्याह -- **नित्यं चेति।** तदेव विभजते -- **इष्टेति।**
+
+</details>
+
+</details>
+
+  
+इष्टोपपत्तिषु न हृष्यति; न कुप्यति च अनिष्टोपपत्तिषु।   
+तच्च एतत् नित्यं समचित्तत्वं ज्ञानम्॥   
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And that constant eanimity of mind which is of this kind is Knowledge Further,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस साधनवाला प्रियकी प्राप्तिमें हर्षित नहीं होता और अप्रियकी प्राप्तिमें क्रोधयुक्त नहीं होता। इस प्रकारकी जो चित्तकी नित्य समता है वह भी ज्ञान है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्य ज्ञानहेतुत्वं निगमयति -- **तच्चैतदिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -169,5 +220,4 @@ Unflinching devotion to Me in Yoga of non-separation, resort to solitary places,
 इष्टं सुख-मनिष्टं दुःखम् ।  
 तदुपपत्तिषु हर्ष-विषाद-राहित्यं ज्ञानसाधनमित्याह—समचित्तत्वमिति ।  
 उक्तेभ्यो ज्ञानस्यान्तरङ्गसाधनमाह—
-</details>
 </details>

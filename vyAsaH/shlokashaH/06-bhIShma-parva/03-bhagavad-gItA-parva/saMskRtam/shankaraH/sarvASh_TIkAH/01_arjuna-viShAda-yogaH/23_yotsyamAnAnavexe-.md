@@ -4,7 +4,7 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>शङ्करः</summary>
 
 1.23 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>

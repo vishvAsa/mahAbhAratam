@@ -7,48 +7,45 @@ title = "12 आशापाशशतैर्बद्धाः"
 ॥16.12॥ --,**आशापाश-शतैः** आशा एव पाशाः तच्छतैः **बद्धाः** नियन्त्रिताः सन्तः सर्वतः आकृष्यमाणाः; **  
 काम-क्रोध-परायणाः** कामक्रोधौ परम्,अयनम् आश्रयः येषां ते कामक्रोध-परायणाः; **ईहन्ते** चेष्टन्ते **काम-भोगार्थं**  
 काम-भोग-प्रयोजनाय न धर्मार्थम्; **अन्यायेन**  
-परस्वाप-हरणादिना इत्य् अर्थः किम् **अर्थ-संचयान्** अर्थ-प्रचयान्॥  
-ईदृशश् च तेषाम् अभिप्रायः --,
-</details>
+परस्वाप-हरणादिना इत्य् अर्थः किम् **अर्थ-संचयान्** अर्थ-प्रचयान्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.12॥ --,**आशापाशशतैः** आशा एव पाशाः तच्छतैः **बद्धाः** नियन्त्रिताः सन्तः सर्वतः आकृष्यमाणाः; **कामक्रोधपरायणाः** कामक्रोधौ परम्,अयनम् आश्रयः येषां ते कामक्रोधपरायणाः; **ईहन्ते** चेष्टन्ते **कामभोगार्थं** कामभोगप्रयोजनाय न धर्मार्थम्; **अन्यायेन** परस्वापहरणादिना इत्यर्थः किम् **अर्थसंचयान्** अर्थप्रचयान्॥ ईदृशश्च तेषाम् अभिप्रायः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.12 Baddhah, bound, being impelled, being lured from all sides;
-asa-pasa-sataih, by hundreds of shackles in the from of hope-the hopes
-themselves are the shackles; by hundreds of these;
-kama-krodha-parayanah, giving themselves wholly to passion and anger,
-having passion and anger as their highest resort; ihante, they
-endeavour; artha-sancayan, to amass wealth; anyayena, through foul
-means, i.e. by stealing others' wealth, etc.; kama-bhoga-artham, for the
-enjoyment of desirable objects-in order to enjoy desirable objects, not
-for righteous acts. Their intentions, too, are of this kind:
+16.12 Baddhah, bound, being impelled, being lured from all sides; asa-pasa-sataih, by hundreds of shackles in the from of hope-the hopes themselves are the shackles; by hundreds of these; kama-krodha-parayanah, giving themselves wholly to passion and anger, having passion and anger as their highest resort; ihante, they endeavour; artha-sancayan, to amass wealth; anyayena, through foul means, i.e. by stealing others' wealth, etc.; kama-bhoga-artham, for the enjoyment of desirable objects-in order to enjoy desirable objects, not for righteous acts.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.12॥ तथा सैकड़ों आशारूप पाशोंसे बँधे हुएजकड़े हुए; सब ओरसे खींचे
-जाते हुए; काम क्रोधके परायण हुए अर्थात् कामक्रोध ही जिनका परम अयन --
-आश्रय है; ऐसे काम क्रोधपरायण पुरुष; धर्मके लिये नहीं; बल्कि भोग्य
-वस्तुओंका भोग करनेके लिये; अन्यायपूर्वक अर्थात् दूसरेका सत्त्व हरण करना
-आदि अनेक पापमय युक्तियोंद्वारा धनसमुदायको इकट्ठा करनेकी चेष्टा किया करते
-हैं।  
+॥16.12॥ तथा सैकड़ों आशारूप पाशोंसे बँधे हुएजकड़े हुए; सब ओरसे खींचे जाते हुए; काम क्रोधके परायण हुए अर्थात् कामक्रोध ही जिनका परम अयन -- आश्रय है; ऐसे काम क्रोधपरायण पुरुष; धर्मके लिये नहीं; बल्कि भोग्य वस्तुओंका भोग करनेके लिये; अन्यायपूर्वक अर्थात् दूसरेका सत्त्व हरण करना आदि अनेक पापमय युक्तियोंद्वारा धनसमुदायको इकट्ठा करनेकी चेष्टा किया करते हैं।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.12॥ आसुरानेव पुनर्विशिनष्टि -- **आशेति।**
-अशक्योपायार्थविषयाऽनवगतोपायार्थविषया वा प्रार्थना आशास्ताः पाशा इव
-पाशास्तेषां शतैर्बद्धा इव श्रेयसः प्रच्याव्येत ततो नीयमाना इत्याह --
-**आशा एवेति।**
+॥16.12॥ आसुरानेव पुनर्विशिनष्टि -- **आशेति।** अशक्योपायार्थविषयाऽनवगतोपायार्थविषया वा प्रार्थना आशास्ताः पाशा इव पाशास्तेषां शतैर्बद्धा इव श्रेयसः प्रच्याव्येत ततो नीयमाना इत्याह -- **आशा एवेति।**
+
+</details>
+
+</details>
+
+  
+ईदृशश् च तेषाम् अभिप्रायः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Their intentions, too, are of this kind:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -129,5 +126,4 @@ Bound by hundreds of bands of hope, given over to lust and wrath, they strive to
 ते काम-क्रोध-परायणा भूत्वा, कामित-विषय-भोगार्थं  
 काम-भोग-प्रयोजनाय न धर्मार्थम्, अन्यायेन चौर्यादिना ऽर्थानां संचयान्नाशीनीहन्ते इच्छन्ति ।  
 तेषां मनोर् अज्य-प्रभावतो नरकप्राप्तिं प्रकटयति—इदमिति चतुर्भिः ।
-</details>
 </details>

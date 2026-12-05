@@ -6,41 +6,43 @@ title = "15 रजसि प्रलयम्"
 
 ॥14.15॥ --,**रजसि** गुणे विवृद्धे **प्रलयं** मरणं **गत्वा**  
 प्राप्य **कर्मसङ्गिषु** कर्मासक्ति-युक्तेषु मनुष्येषु **जायते।  
-तथा** तद्वद् एव **प्रलीनः** मृतः **तमसि** विवृद्धे **मूढयोनिषु** पश्वादियोनिषु **जायते**॥  
-अतीत-श्लोकार्थस्यैव संक्षेपः उच्यते --,
-</details>
+तथा** तद्वद् एव **प्रलीनः** मृतः **तमसि** विवृद्धे **मूढयोनिषु** पश्वादियोनिषु **जायते**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.15॥ --,**रजसि** गुणे विवृद्धे **प्रलयं** मरणं **गत्वा** प्राप्य **कर्मसङ्गिषु** कर्मासक्तियुक्तेषु मनुष्येषु **जायते। तथा** तद्वदेव **प्रलीनः** मृतः **तमसि** विवृद्धे **मूढयोनिषु** पश्वादियोनिषु **जायते**॥ अतीतश्लोकार्थस्यैव संक्षेपः उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.15 Pralayam gatva, when one does; rajasi, while the ality of rajas
-predominates; jayate, he is born; karma-sangisu, among people attached
-to activity, among human beings having attachment to work. Tatha,
-similarly, in that very way; pralinah, when one dies; tamasi, while
-tamas predominates; jayate, he takes birth; mudha-yonisu, among the
-stupid species, such as animals etc. A summary of the idea of the
-preceding (three) verses is being stated:
+14.15 Pralayam gatva, when one does; rajasi, while the ality of rajas predominates; jayate, he is born; karma-sangisu, among people attached to activity, among human beings having attachment to work. Tatha, similarly, in that very way; pralinah, when one dies; tamasi, while tamas predominates; jayate, he takes birth; mudha-yonisu, among the stupid species, such as animals etc. A summary of the idea of the preceding (three) verses is being stated:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.15॥ रजोगुणकी वृद्धिके समय मरनेपर कर्मसंगियोंमें अर्थात् कर्मोंमें
-आसक्त हुए मनुष्योंमें उत्पन्न होता है और वैसे ही तमोगुणके बढ़नेपर मरा
-हुआ मनुष्य मूढ़योनिमें अर्थात् पशु आदि योनियोंमें उत्पन्न होता है।
+॥14.15॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.15॥ रजः-समुद्रेके मृतस्य फल-विशेषं दर्शयति -- **रजसीति।** जायते शरीरं
-गृह्णातीत्यर्थः।  
-यथा सत्त्वे रजसि च प्रवृद्धे मृतो ब्रह्म-लोकादिषु
-मनुष्य-लोके च देवादिषु मनुष्येषु च जायते तथैवेत्याह -- **तद्वद् इति।**
+॥14.15॥ रजः-समुद्रेके मृतस्य फल-विशेषं दर्शयति -- **रजसीति।** जायते शरीरं गृह्णातीत्यर्थः। यथा सत्त्वे रजसि च प्रवृद्धे मृतो ब्रह्म-लोकादिषु मनुष्य-लोके च देवादिषु मनुष्येषु च जायते तथैवेत्याह -- **तद्वद् इति।**
+
+</details>
+
+</details>
+
+  
+अतीत-श्लोकार्थस्यैव संक्षेपः उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+रजोगुणकी वृद्धिके समय मरनेपर कर्मसंगियोंमें अर्थात् कर्मोंमें आसक्त हुए मनुष्योंमें उत्पन्न होता है और वैसे ही तमोगुणके बढ़नेपर मरा हुआ मनुष्य मूढ़योनिमें अर्थात् पशु आदि योनियोंमें उत्पन्न होता है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -116,5 +118,4 @@ Meeting death in Rajas, he is born among those attached to action; and, dying in
 तमसि विवृद्धे सति तथा प्रलीनो मृतो जन्तुः पश्चादिमूढयोनिषु जायते ।  
 इदानीं सत्त्वादीनां स्वानुरूप-कर्म-द्वारतो  
 विचित्र-फल-हेतुत्वं प्रकटयति—
-</details>
 </details>

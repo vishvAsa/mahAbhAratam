@@ -4,53 +4,84 @@ title = "05 दैवी सम्पद्विमोक्षाय"
 
 <details><summary>शङ्करः</summary>
 
-॥16.5॥ --,**दैवी संपत्** या; सा **विमोक्षाय** संसार-बन्धनात्।  
-**निबन्धाय** नियतः बन्धः निबन्धः तदर्थम् **आसुरी** संपत् **मता** अभिप्रेता।  
-तथा,राक्षसी च।  
-तत्र एवम् उक्ते सति अर्जुनस्य अन्तर्गतं भावम् किम् अहम् आसुर-संपद्युक्तः किं वा दैव-संपद्युक्तः इत्य् एवम् आलोचनारूपम् आलक्ष्य  
-आह भगवान् -- **मा शुचः** शोकं मा कार्षीः।  
-**संपदं दैवीम् अभिजातः असि** अभिलक्ष्य  
-जातो ऽसि; भाविकल्याणः त्वम् असि इत्य् अर्थः; हे **पाण्डव**॥
-</details>
+॥16.5॥ --,**दैवी संपत्** या; सा **विमोक्षाय** संसार-बन्धनात्।   
+**निबन्धाय** नियतः बन्धः निबन्धः तदर्थम् **आसुरी** संपत् **मता** अभिप्रेता।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.5॥ --,**दैवी संपत्** या; सा **विमोक्षाय** संसारबन्धनात्। **निबन्धाय** नियतः बन्धः निबन्धः तदर्थम् **आसुरी** संपत् **मता** अभिप्रेता। तथा,राक्षसी च। तत्र एवम् उक्ते सति अर्जुनस्य अन्तर्गतं भावम् किम् अहम् आसुरसंपद्युक्तः किं वा दैवसंपद्युक्तः इत्येवम् आलोचनारूपम् आलक्ष्य आह भगवान् -- **मा शुचः** शोकं मा कार्षीः। **संपदं दैवीम् अभिजातः असि** अभिलक्ष्य जातोऽसि; भाविकल्याणः त्वम् असि इत्यर्थः; हे **पाण्डव**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.5 That which is daivi, divine; sampad, nature; is vimoksaya, for
-Liberation from the bondage of the world. The asuri, demoniacal nature;
-mata, is considered to be; nibandhaya, for inevitable bondage. So also
-is the fiendish nature. Now, when such a statement was made, the Lord,
-noticing Arjuna having this kind of inner cogitation-'Am I endowed with
-the demoniacal nature, or am I endowed with the divine nature;'-, says:
-ma, do not; sacah, grieve, O son of Pandu! Asi, you are; abhijatah,
-destined to have, born with the good fortune of having; daivim, the
-divine; sampadam, nature; i.e., you are destined for an illustrious
-future.
+16.5 That which is daivi, divine; sampad, nature; is vimoksaya, for Liberation from the bondage of the world. The asuri, demoniacal nature; mata, is considered to be; nibandhaya, for inevitable bondage.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.5॥ इन दोनों सम्पत्तियोंका कार्य बतलाया जाता है --, जो दैवी सम्पत्ति
-है; वह तो संसारबन्धनसे मुक्त करनेके लिये है; तथा आसुरी और राक्षसी
-सम्पत्ति निःसन्देह बन्धनके लिये मानी गयी है। निश्चित बन्धनका नाम निबन्ध
-है; उसके लिये मानी गयी है। इतना कहनेके उपरान्त अर्जुनके अन्तःकरणमें यह
-संशययुक्त विचार उत्पन्न हुआ देखकर; कि क्या मैं आसुरी सम्पत्तिसे युक्त
-हूँ अथवा दैवी सम्पत्तिसे भगवान् बोले -- हे पाण्डव शोक मत कर; तू दैवी
-सम्पत्तिको लेकर उत्पन्न हुआ है। अर्थात् भविष्यमें तेरा कल्याण होनेवाला
-है।
+॥16.5॥ इन दोनों सम्पत्तियोंका कार्य बतलाया जाता है --, जो दैवी सम्पत्ति है; वह तो संसारबन्धनसे मुक्त करनेके लिये है; तथा आसुरी और राक्षसी सम्पत्ति निःसन्देह बन्धनके लिये मानी गयी है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.5॥ कार्यं फलविभागः। आसुरीत्युपलक्षणं राक्षसी चेति द्रष्टव्यमित्याह
--- **तथेति।** फलविभागे संपदोरेवमुक्ते प्रतीत्यार्जुनस्याभिप्रायं भगवतो
-वचनमित्याह -- **तत्रेति।** तत्राभिजात्यं हेतुं करोति -- **पाण्डवेति।**
+॥16.5॥ कार्यं फलविभागः।
+
+</details>
+
+</details>
+
+  
+तथा,राक्षसी च।   
+तत्र एवम् उक्ते सति अर्जुनस्य अन्तर्गतं भावम् किम् अहम् आसुर-संपद्युक्तः किं वा दैव-संपद्युक्तः इत्य् एवम् आलोचनारूपम् आलक्ष्य  
+आह भगवान् -- **मा शुचः** शोकं मा कार्षीः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also is the fiendish nature. Now, when such a statement was made, the Lord, noticing Arjuna having this kind of inner cogitation-'Am I endowed with the demoniacal nature, or am I endowed with the divine nature;'-, says: ma, do not; sacah, grieve, O son of Pandu!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+निश्चित बन्धनका नाम निबन्ध है; उसके लिये मानी गयी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आसुरीत्युपलक्षणं राक्षसी चेति द्रष्टव्यमित्याह -- **तथेति।** फलविभागे संपदोरेवमुक्ते प्रतीत्यार्जुनस्याभिप्रायं भगवतो वचनमित्याह -- **तत्रेति।**
+
+</details>
+
+</details>
+
+  
+**संपदं दैवीम् अभिजातः असि** अभिलक्ष्य  
+जातो ऽसि; भाविकल्याणः त्वम् असि इत्य् अर्थः; हे **पाण्डव**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Asi, you are; abhijatah, destined to have, born with the good fortune of having; daivim, the divine; sampadam, nature; i.e., you are destined for an illustrious future.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इतना कहनेके उपरान्त अर्जुनके अन्तःकरणमें यह संशययुक्त विचार उत्पन्न हुआ देखकर; कि क्या मैं आसुरी सम्पत्तिसे युक्त हूँ अथवा दैवी सम्पत्तिसे भगवान् बोले -- हे पाण्डव शोक मत कर; तू दैवी सम्पत्तिको लेकर उत्पन्न हुआ है। अर्थात् भविष्यमें तेरा कल्याण होनेवाला है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्राभिजात्यं हेतुं करोति -- **पाण्डवेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -130,5 +161,4 @@ The divine nature is deemed for liberation, the demoniac for bondage. Grieve not
 नो चेत् मच्छिष्यत्वं मद्-दर्शनादिर् वा कथं ते भवेत् ।  
 यत एवम् अतस्त्वं मा शुचः आसुरीं संपदम् अभि जातो ऽस्मीवेति शोकं मा कार्षीर् इत्यर्थः ।  
 निर्दया राक्षसी संपदस्ति चेत् कस्मात् सा नोक्तेत्यपेक्षायां तस्यास्तावदासुर्यामेवान्तर्भावात् सा पृथङ् न वक्तव्येत्याह—
-</details>
 </details>

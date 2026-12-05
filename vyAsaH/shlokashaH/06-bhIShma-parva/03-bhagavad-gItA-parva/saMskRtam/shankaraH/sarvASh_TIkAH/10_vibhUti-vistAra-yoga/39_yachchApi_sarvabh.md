@@ -5,47 +5,56 @@ title = "39 यच्चापि सर्वभूतानाम्"
 <details><summary>शङ्करः</summary>
 
 ॥10.39॥ --,**यच्चापि सर्वभूतानां बीजं** प्ररोह-कारणम्; **तत् अहम् अर्जुन।** प्रकरणोपसंहारार्थं  
-विभूतिसंक्षेपम् आह -- **न तत् अस्ति भूतं चराचरं** चरम् अचरं वा; **मया विना यत्** **स्यात्** भवेत्।  
-मया अपकृष्टं परित्यक्तं निरात्मकं शून्यं हि तत् स्यात्।  
-अतः मदात्मकं सर्वमित्य् अर्थः॥
-</details>
+विभूतिसंक्षेपम् आह -- **न तत् अस्ति भूतं चराचरं** चरम् अचरं वा; **मया विना यत्** **स्यात्** भवेत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.39॥ --,**यच्चापि सर्वभूतानां बीजं** प्ररोहकारणम्; **तत् अहम् अर्जुन।** प्रकरणोपसंहारार्थं विभूतिसंक्षेपमाह -- **न तत् अस्ति भूतं चराचरं** चरम् अचरं वा; **मया विना यत्** **स्यात्** भवेत्। मया अपकृष्टं परित्यक्तं निरात्मकं शून्यं हि तत् स्यात्। अतः मदात्मकं सर्वमित्यर्थः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.39 Ca, moreover; O Arjuna, yat api, whatsoever; is the bijam, seed,
-the source of growth ; sarva-bhutanam, of all beings; tat, that I am. As
-a conclusion of the topic the Lord states in brief His divine
-manifestations: Na tat asti bhutam, there is no thing; cara-acaram,
-moving or non-moving; yat, which; syat, can exist; vina maya, without
-Me. For whatever is rejected by Me, from whatever I withdraw Myself will
-have no substance, and will become a non-entity. Hence the meaning is
-that everything has Me as its essence.
+10.39 Ca, moreover; O Arjuna, yat api, whatsoever; is the bijam, seed, the source of growth ; sarva-bhutanam, of all beings; tat, that I am. As a conclusion of the topic the Lord states in brief His divine manifestations: Na tat asti bhutam, there is no thing; cara-acaram, moving or non-moving; yat, which; syat, can exist; vina maya, without Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.39॥ हे अर्जुन सर्वभूतोंका जो बीज अर्थात् उत्पत्तिका कारण है; वह मैं
-हूँ। प्रकरणका उपसंहार करनेके लिये समस्त विभूतियोंका सार कहते हैं -- ऐसा
-वह चर या अचर कोई भी भूत प्राणी नहीं है जो मेरे बिना हो। क्योंकि जो मुझसे
-रहित होगा वह सत्तारहित -- शून्य होगा; अतः यह सिद्ध हुआ कि सब कुछ मेरा ही
-स्वरूप है।
+॥10.39॥ हे अर्जुन सर्वभूतोंका जो बीज अर्थात् उत्पत्तिका कारण है; वह मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.39॥ जाड्य-मात्र-प्रतिबिम्बितं चैतन्यं बीजम्।  
-किम् इति स्थावरं जङ्गमं वा
-त्वद्-अतिरेकेण न भवति तत्राह -- **मयेति।** तस्यापि स्वरूपेण
-सत्त्वम् आशङ्क्योक्तं -- **शून्यं हीति।** आत्मनो ऽपकर्षादित्यर्थः।  
-मयैव
-सच्चिद्-आनन्द-स्वरूपेण सर्वस्य सिद्धेरित्यतः-शब्दार्थः।
+॥10.39॥ जाड्य-मात्र-प्रतिबिम्बितं चैतन्यं बीजम्। किम् इति स्थावरं जङ्गमं वा त्वद्-अतिरेकेण न भवति तत्राह -- **मयेति।**
+
+</details>
+
+</details>
+
+  
+मया अपकृष्टं परित्यक्तं निरात्मकं शून्यं हि तत् स्यात्।   
+अतः मदात्मकं सर्वमित्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For whatever is rejected by Me, from whatever I withdraw Myself will have no substance, and will become a non-entity. Hence the meaning is that everything has Me as its essence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रकरणका उपसंहार करनेके लिये समस्त विभूतियोंका सार कहते हैं -- ऐसा वह चर या अचर कोई भी भूत प्राणी नहीं है जो मेरे बिना हो। क्योंकि जो मुझसे रहित होगा वह सत्तारहित -- शून्य होगा; अतः यह सिद्ध हुआ कि सब कुछ मेरा ही स्वरूप है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्यापि स्वरूपेण सत्त्वम् आशङ्क्योक्तं -- **शून्यं हीति।** आत्मनो ऽपकर्षादित्यर्थः। मयैव सच्चिद्-आनन्द-स्वरूपेण सर्वस्य सिद्धेरित्यतः-शब्दार्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -132,5 +141,4 @@ And what is the seed of all beings, that also am I, O Arjuna. There is no being,
 तत्र हेतुमाह—न तद् इति ।  
 मया परमेश्वरेण विना चराचरात्मकं भूत-जातं यत्स्याद् इति मन्यसे तत्सर्वं नास्तीति निश्चिन्वित्यर्थः ।  
 स्वविभूतीनां परिमितत्वशङ्कां शातयति—
-</details>
 </details>

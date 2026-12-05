@@ -6,44 +6,49 @@ title = "22 अदेशकाले"
 
 ॥17.22॥ --,**अदेश-काले** अदेशे अपुण्य-देशे म्लेच्छा-शुच्यादि-संकीर्णे अकाले पुण्य-हेतुत्वेन  
 अप्रख्याते संक्रान्त्य्-आदि-विशेष-रहिते **अपात्रेभ्यश्**च मूर्खतस्करादिभ्यः;  
-देशादि-संपत्तौ वा असत्-कृतं च प्रिय-वचन-पाद-प्रक्षालन-पूजादि-रहितम् **अवज्ञातं** पात्र-परिभव-युक्तं च **यत् दानम्; तत् तामसम् उदाहृतम्**॥  
-यज्ञ-दान-तपः-प्रभृतीनां साद्-गुण्य-करणाय अयम् उपदेशः उच्यते --,
-</details>
+देशादि-संपत्तौ वा असत्-कृतं च प्रिय-वचन-पाद-प्रक्षालन-पूजादि-रहितम् **अवज्ञातं** पात्र-परिभव-युक्तं च **यत् दानम्; तत् तामसम् उदाहृतम्**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.22॥ --,**अदेशकाले** अदेशे अपुण्यदेशे म्लेच्छाशुच्यादिसंकीर्णे अकाले पुण्यहेतुत्वेन अप्रख्याते संक्रान्त्यादिविशेषरहिते **अपात्रेभ्यश्**च मूर्खतस्करादिभ्यः; देशादिसंपत्तौ वा असत्कृतं च प्रियवचनपादप्रक्षालनपूजादिरहितम् **अवज्ञातं** पात्रपरिभवयुक्तं च **यत् दानम्; तत् तामसम् उदाहृतम्**॥ यज्ञदानतपःप्रभृतीनां साद्गुण्यकरणाय अयम् उपदेशः उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.22 Tat, that; danam, gift; yat, which; diyate, is given; adesakale,
-at an improper place and time-in an unholy place full of barbarians and
-impure things, etc.; at an improper time: which is not well known as
-productive of merit; without such specially as Sankranti etc.-; and
-apatrhyah, to undeserving persons, to fools, thieves and others;-and
-even when the place etc. are proper-asatkrtam, without proper treatment,
-without sweet words, washing of feet, worship, etc.; and avajnatam, with
-disdain, with insults to the recipient; is udahrtam, declared to be;
-tamasam, born of tamas. This advice is being imparted for making
-sacrifices, gifts, austerities, etc. perfect:
+17.22 Tat, that; danam, gift; yat, which; diyate, is given; adesakale, at an improper place and time-in an unholy place full of barbarians and impure things, etc.; at an improper time: which is not well known as productive of merit; without such specially as Sankranti etc.-; and apatrhyah, to undeserving persons, to fools, thieves and others;-and even when the place etc. are proper-asatkrtam, without proper treatment, without sweet words, washing of feet, worship, etc.; and avajnatam, with disdain, with insults to the recipient; is udahrtam, declared to be; tamasam, born of tamas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.22॥ जो दान अयोग्य देशकालमें अर्थात् अशुद्ध वस्तुओं और म्लेच्छादिसे
-युक्त पापमय देशमें; तथा पुण्यके हेतु बतलाये हुए संक्रान्ति आदि विशेषतासे
-रहित कालमें और मूर्ख; चोर आदि अपात्रोंको दिया जाता है तथा जो अच्छे
-देशकालादिमें भी बिना सत्कार किये -- प्रिय वचन; पादप्रक्षालन और पूजादि
-सम्मानसे रहित तथा पात्रका अपमान करते हुए दिया जाता है; वह तामस कहा गया
-हैं।
+॥17.22॥ जो दान अयोग्य देशकालमें अर्थात् अशुद्ध वस्तुओं और म्लेच्छादिसे युक्त पापमय देशमें; तथा पुण्यके हेतु बतलाये हुए संक्रान्ति आदि विशेषतासे रहित कालमें और मूर्ख; चोर आदि अपात्रोंको दिया जाता है तथा जो अच्छे देशकालादिमें भी बिना सत्कार किये -- प्रिय वचन; पादप्रक्षालन और पूजादि सम्मानसे रहित तथा पात्रका अपमान करते हुए दिया जाता है; वह तामस कहा गया हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.22॥ राजसतामसदान-विभजनं स्पष्टार्थम्।
+॥17.22॥
+
+</details>
+
+</details>
+
+  
+यज्ञ-दान-तपः-प्रभृतीनां साद्-गुण्य-करणाय अयम् उपदेशः उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This advice is being imparted for making sacrifices, gifts, austerities, etc. perfect:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+राजसतामसदान-विभजनं स्पष्टार्थम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -121,5 +126,4 @@ The gift that is given at a wrong place or time, to unworthy persons, without re
 देश-काल-पात्र-संपत्तावपि म्लेच्छादि-संकीर्णः  
 पापदेशो यो ऽयमदेशः तस्मिन्, संक्रान्त्य्-आदि-विशेष-रहितत्वात् अकाले नट-विटगायकेभ्यो ऽपात्रेभ्यो यद् दानं दीयते, प्रमादतो देशादि-संपत्तौ वा तत्र प्रिय-वचन–पाद-प्रक्षालन-पूजाऽऽदिवैरल्यादसत्-कृतं स्वनीच-बुद्धितो ऽवज्ञातं च तद् दानं ताम-समुदाहृतम् ।  
 आहार–यज्ञतपोदानानां राज-सत्वादि–दोषापनुत्तये को ऽयमुपाय इत्य् अपेक्षायां तेषां साङ्गुण्यायेममुपायमाह—
-</details>
 </details>

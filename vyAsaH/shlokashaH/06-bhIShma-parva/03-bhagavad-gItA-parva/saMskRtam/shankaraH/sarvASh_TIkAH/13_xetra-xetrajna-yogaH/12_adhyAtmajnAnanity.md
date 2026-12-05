@@ -4,100 +4,176 @@ title = "12 अध्यात्मज्ञाननित्यत्वन�
 
 <details><summary>शङ्करः</summary>
 
-॥13.12॥ --,**अध्यात्म-ज्ञान-नित्यत्वम्** आत्मादि-विषयं ज्ञानम् अध्यात्म-ज्ञानम्; तस्मिन् नित्य-भावः नित्यत्वम्।  
-अमानित्वादीनां ज्ञान-साधनानां भावना-परिपाक-निमित्तं  
-तत्त्व-ज्ञानम्; तस्य अर्थः मोक्षः संसारोपरमः तस्य आलोचनं **तत्त्व-ज्ञानार्थ-दर्शनम्** तत्त्व-ज्ञान-फला-लोचने हि तत्-साधनानुष्ठाने प्रवृत्तिः स्याद् इति।  
-**एतत्** अमानित्वादि-तत्त्व-ज्ञानार्थ-दर्शनान्तमुक्तं **ज्ञानम् इति प्रोक्तं** ज्ञानार्थत्वात्।  
-**अज्ञानं यत् अतः** अस्मात् यथोक्तात् **अन्यथा** विपर्ययेण।  
-मानित्वं दम्भित्वं हिंसा अक्षान्तिः अनार्जवम् इत्यादि अज्ञानं विज्ञेयं परिहरणाय;  
-संसार-प्रवृत्तिकारणत्वात् इति॥  
-यथोक्तेन ज्ञानेन ज्ञातव्यं किम् इत्य् आकाङ्क्षायाम् आह -- ज्ञेयं यत् तत् इत्यादि।  
-ननु यमाः नियमाश् च अमानित्वादयः।  
-न तैः ज्ञेयं ज्ञायते।  
-न हि अमानित्वादि कस्यचित् वस्तुनः परिच्छेदकं दृष्टम्।  
-सर्वत्रैव च यद् विषयं ज्ञानं तद् एव तस्य ज्ञेयस्य परिच्छेदकं दृश्यते।  
-न हि अन्य-विषयेण ज्ञानेन अन्यत् उपलभ्यते; यथा घट-विषयेण ज्ञानेन अग्निः।  
-नैष दोषः; ज्ञान-निमित्तत्वात् ज्ञानमुच्यते  
-इति हि अवोचाम ज्ञान-सहकारि-कारणत्वाच् च --,
-</details>
+॥13.12॥ --,**अध्यात्म-ज्ञान-नित्यत्वम्** आत्मादि-विषयं ज्ञानम् अध्यात्म-ज्ञानम्; तस्मिन् नित्य-भावः नित्यत्वम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.12॥ --,**अध्यात्मज्ञाननित्यत्वम्** आत्मादिविषयं ज्ञानम् अध्यात्मज्ञानम्; तस्मिन् नित्यभावः नित्यत्वम्। अमानित्वादीनां ज्ञानसाधनानां भावनापरिपाकनिमित्तं तत्त्वज्ञानम्; तस्य अर्थः मोक्षः संसारोपरमः तस्य आलोचनं **तत्त्वज्ञानार्थदर्शनम्** तत्त्वज्ञानफलालोचने हि तत्साधनानुष्ठाने प्रवृत्तिः स्यादिति। **एतत्** अमानित्वादितत्त्वज्ञानार्थदर्शनान्तमुक्तं **ज्ञानम् इति प्रोक्तं** ज्ञानार्थत्वात्। **अज्ञानं यत् अतः** अस्मात् यथोक्तात् **अन्यथा** विपर्ययेण। मानित्वं दम्भित्वं हिंसा अक्षान्तिः अनार्जवम् इत्यादि अज्ञानं विज्ञेयं परिहरणाय; संसारप्रवृत्तिकारणत्वात् इति॥ यथोक्तेन ज्ञानेन ज्ञातव्यं किम् इत्याकाङ्क्षायामाह -- ज्ञेयं यत्तत् इत्यादि। ननु यमाः नियमाश्च अमानित्वादयः। न तैः ज्ञेयं ज्ञायते। न हि अमानित्वादि कस्यचित् वस्तुनः परिच्छेदकं दृष्टम्। सर्वत्रैव च यद्विषयं ज्ञानं तदेव तस्य ज्ञेयस्य परिच्छेदकं दृश्यते। न हि अन्यविषयेण ज्ञानेन अन्यत् उपलभ्यते; यथा घटविषयेण ज्ञानेन अग्निः। नैष दोषः; ज्ञाननिमित्तत्वात् ज्ञानमुच्यते इति हि अवोचाम ज्ञानसहकारिकारणत्वाच्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.12 Adhyatma-jnana-nityatvam, steadfastness in the knowledge of the
-Self: adhyatma-jnanam is the knowledge of the Self, etc.; constant
-dwelling in that is nityatvam. Tattva-jnanartha-darsanam, contemplating
-on the Goal of the knowledge of Reality: Tattva-jnanam is that
-(realization of Truth) which arises from the fruition of application to
-the disciplines like humility etc. which are the means to knowledge. Its
-Goal (artha) is Liberation, the cessation of mundane existence.
-Contemplation (darsana) on that is tattva-jnana-artha-darsanam. For,
-when one engages in contemplation on the result of the knowledge of
-Reality, one gets the urge to undertake the disciplines which are its
-means. Etat, this-those that have been stated from 'humility' etc. to
-'contemplation on the Goal of the knowledge of Reality'; proktam, is
-spoken of; iti, as; jnanam, Knowledge, because they are meant to lead
-one to Knowledge. Ajnanam, ignorance; is yat, that which is; anyatha,
-other; atah, than this-what has been stated above. Contrarily,
-arrogance, pretentiousness, cruelty, revenge, insincerity, etc. are to
-be known as ignorance so that, since they are the cause of the
-origination of worldly existence, they can be avoided. To the estion as
-to what is to be known through the aforesaid Knowledge, the Lord says,
-'I shall speak of that which is to be known,' etc. Objection: Do not
-humility etc. constitute yama and niyama \[See fn. on p. 239.-Tr.\]; The
-Knowable is not known through them. For humility etc. are not seen to
-determine the nature of anything. Moreover, everywhere it is observed
-that whatever knowledge reveals its own object, that itself ascertains
-the nature of that object of knowledge (the knowable). Indeed, nothing
-else is known through a knowledge concerning some other object. As for
-instance, fire is not known through the knowledge of a pot. Reply: This
-is not a defect, for we have said that they are called 'Knowledge'
-because they lead one to Knowledge, and because they are auxiliary
-causes of Knowledge.
+13.12 Adhyatma-jnana-nityatvam, steadfastness in the knowledge of the Self: adhyatma-jnanam is the knowledge of the Self, etc.; constant dwelling in that is nityatvam.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.12॥ तथा --, अध्यात्मज्ञाननित्यत्व आत्मादिविषयक ज्ञानका नाम
-अध्यात्मज्ञान है; उसमें नित्यस्थिति। तत्त्वज्ञानके अर्थकी आलोचना अर्थात्
-अमानित्वादि ज्ञानसाधनोंकी परिपक्व भावनासे उत्पन्न होनेवाला जो
-तत्त्वज्ञान है उसका अर्थ जो संसारकी उपरतिरूप मोक्ष है; उसकी आलोचना।
-क्योंकि तत्त्वज्ञानके फलकी आलोचना करनेसे ही उसके साधनोंमें प्रवृत्ति
-होगी। अमानित्व से लेकर तत्त्वज्ञानके अर्थकी आलोचनापर्यन्त कहा हुआ समस्त
-साधनसमुदाय ज्ञानका साधन होनेके कारण ज्ञान इस नामसे कहा गया है। इससे
-अर्थात् उपर्युक्त ज्ञानसाधनोंके समुदायसे विपरीत जो मानित्व; दम्भित्व;
-हिंसा; क्षमाका अभाव; कुटिलता इत्यादि अवगुणसमुदाय है वह संसारमें प्रवृत्त
-करनेका हेतु होनेसे उसे त्याग करनेके लिये अज्ञान समझना चाहिये। उपर्युक्त
-ज्ञानद्वारा जाननेयोग्य क्या है इस आकाङ्क्षापर ज्ञेयं यत्तत् इत्यादि
-श्लोक कहते हैं -- पू₀ -- अमानित्व आदि गुण तो यम और नियम हैं; उनसे ज्ञेय
-वस्तु नहीं जानी जा सकती क्योंकि अमानित्वादि सद्गुण किसी वस्तुके ज्ञापक
-नहीं देखे गये हैं। सभी जगह यह देखा जाता है कि जो ज्ञान जिस वस्तुको विषय
-करनेवाला होता है वही उसका ज्ञापक होता है; अन्य वस्तुविषयक ज्ञानसे अन्य
-वस्तु नहीं जानी जाती। जैसे घटविषयक ज्ञानसे अग्नि नहीं जाना जाता।
+॥13.12॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.11॥ साधनान्तरम् आह -- **किञ्चेति।**
-आत्मादीत्यादि-शब्दो ऽनात्मार्थस् तद् विषयं ज्ञानं विवेकस् तन्-नित्यत्वं तत्रैव
-निष्ठावत्त्वं; विवेक-निष्ठो हि वाक्यार्थ-ज्ञान-समर्थो भवति।  
-तेषां
-भावना-परिपाको नाम यत्नेन साधितानां प्रकर्ष-पर्यन्तत्वं तन्-निमित्तं
-तत्त्व-ज्ञानम् ऐक्य-साक्षात्कारः।  
-तत्-फलालोचनं किमर्थमित्याशङ्क्याह --
-**तत्त्वेति।** प्रवृत्तिः स्यादित्यतस्तत्त्व-ज्ञानार्थ-दर्शनम् अर्थवद् इति
-शेषः।  
-ज्ञानस्यान्तरङ्ग-हेतुमुक्तमुपसंहरति -- **एतद् इति।** किम् इति तस्य
-विज्ञेयत्वमित्याशङ्क्याह -- **परिहरणायेति।** तत्र हेतुः -- **संसारेति।**
-तस्य प्रवृत्तिरुत्पत्तिस्तद्धेतुत्वान्मानित्वादि त्याज्यं ज्ञाते च
-त्याज्यत्वे तेन तस्य ज्ञेयतेत्यर्थः।  
+॥13.11॥
+
+</details>
+
+</details>
+
+  
+अमानित्वादीनां ज्ञान-साधनानां भावना-परिपाक-निमित्तं  
+तत्त्व-ज्ञानम्; तस्य अर्थः मोक्षः संसारोपरमः तस्य आलोचनं **तत्त्व-ज्ञानार्थ-दर्शनम्** तत्त्व-ज्ञान-फला-लोचने हि तत्-साधनानुष्ठाने प्रवृत्तिः स्याद् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tattva-jnanartha-darsanam, contemplating on the Goal of the knowledge of Reality: Tattva-jnanam is that (realization of Truth) which arises from the fruition of application to the disciplines like humility etc. which are the means to knowledge. Its Goal (artha) is Liberation, the cessation of mundane existence. Contemplation (darsana) on that is tattva-jnana-artha-darsanam.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, अध्यात्मज्ञाननित्यत्व आत्मादिविषयक ज्ञानका नाम अध्यात्मज्ञान है; उसमें नित्यस्थिति।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+साधनान्तरम् आह -- **किञ्चेति।** आत्मादीत्यादि-शब्दो ऽनात्मार्थस् तद् विषयं ज्ञानं विवेकस् तन्-नित्यत्वं तत्रैव निष्ठावत्त्वं; विवेक-निष्ठो हि वाक्यार्थ-ज्ञान-समर्थो भवति। तेषां भावना-परिपाको नाम यत्नेन साधितानां प्रकर्ष-पर्यन्तत्वं तन्-निमित्तं तत्त्व-ज्ञानम् ऐक्य-साक्षात्कारः। तत्-फलालोचनं किमर्थमित्याशङ्क्याह -- **तत्त्वेति।** प्रवृत्तिः स्यादित्यतस्तत्त्व-ज्ञानार्थ-दर्शनम् अर्थवद् इति शेषः।
+
+</details>
+
+</details>
+
+  
+**एतत्** अमानित्वादि-तत्त्व-ज्ञानार्थ-दर्शनान्तमुक्तं **ज्ञानम् इति प्रोक्तं** ज्ञानार्थत्वात्।   
+**अज्ञानं यत् अतः** अस्मात् यथोक्तात् **अन्यथा** विपर्ययेण।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For, when one engages in contemplation on the result of the knowledge of Reality, one gets the urge to undertake the disciplines which are its means. Etat, this-those that have been stated from 'humility' etc. to 'contemplation on the Goal of the knowledge of Reality'; proktam, is spoken of; iti, as; jnanam, Knowledge, because they are meant to lead one to Knowledge. Ajnanam, ignorance; is yat, that which is; anyatha, other; atah, than this-what has been stated above.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तत्त्वज्ञानके अर्थकी आलोचना अर्थात् अमानित्वादि ज्ञानसाधनोंकी परिपक्व भावनासे उत्पन्न होनेवाला जो तत्त्वज्ञान है उसका अर्थ जो संसारकी उपरतिरूप मोक्ष है; उसकी आलोचना। क्योंकि तत्त्वज्ञानके फलकी आलोचना करनेसे ही उसके साधनोंमें प्रवृत्ति होगी।
+
+</details>
+
+</details>
+
+  
+मानित्वं दम्भित्वं हिंसा अक्षान्तिः अनार्जवम् इत्यादि अज्ञानं विज्ञेयं परिहरणाय;  
+संसार-प्रवृत्तिकारणत्वात् इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Contrarily, arrogance, pretentiousness, cruelty, revenge, insincerity, etc. are to be known as ignorance so that, since they are the cause of the origination of worldly existence, they can be avoided.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अमानित्व से लेकर तत्त्वज्ञानके अर्थकी आलोचनापर्यन्त कहा हुआ समस्त साधनसमुदाय ज्ञानका साधन होनेके कारण ज्ञान इस नामसे कहा गया है। इससे अर्थात् उपर्युक्त ज्ञानसाधनोंके समुदायसे विपरीत जो मानित्व; दम्भित्व; हिंसा; क्षमाका अभाव; कुटिलता इत्यादि अवगुणसमुदाय है वह संसारमें प्रवृत्त करनेका हेतु होनेसे उसे त्याग करनेके लिये अज्ञान समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानस्यान्तरङ्ग-हेतुमुक्तमुपसंहरति -- **एतद् इति।**
+
+</details>
+
+</details>
+
+  
+यथोक्तेन ज्ञानेन ज्ञातव्यं किम् इत्य् आकाङ्क्षायाम् आह -- ज्ञेयं यत् तत् इत्यादि।   
+ननु यमाः नियमाश् च अमानित्वादयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+To the estion as to what is to be known through the aforesaid Knowledge, the Lord says, 'I shall speak of that which is to be known,' etc. Objection: Do not humility etc. constitute yama and niyama \[See fn. on p. 239.-Tr.\]; The Knowable is not known through them. For humility etc. are not seen to determine the nature of anything.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उपर्युक्त ज्ञानद्वारा जाननेयोग्य क्या है इस आकाङ्क्षापर ज्ञेयं यत्तत् इत्यादि श्लोक कहते हैं -- पू₀ -- अमानित्व आदि गुण तो यम और नियम हैं; उनसे ज्ञेय वस्तु नहीं जानी जा सकती क्योंकि अमानित्वादि सद्गुण किसी वस्तुके ज्ञापक नहीं देखे गये हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किम् इति तस्य विज्ञेयत्वमित्याशङ्क्याह -- **परिहरणायेति।**
+
+</details>
+
+</details>
+
+  
+न तैः ज्ञेयं ज्ञायते।   
+न हि अमानित्वादि कस्यचित् वस्तुनः परिच्छेदकं दृष्टम्।   
+सर्वत्रैव च यद् विषयं ज्ञानं तद् एव तस्य ज्ञेयस्य परिच्छेदकं दृश्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover, everywhere it is observed that whatever knowledge reveals its own object, that itself ascertains the nature of that object of knowledge (the knowable). Indeed, nothing else is known through a knowledge concerning some other object.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र हेतुः -- **संसारेति।** तस्य प्रवृत्तिरुत्पत्तिस्तद्धेतुत्वान्मानित्वादि त्याज्यं ज्ञाते च त्याज्यत्वे तेन तस्य ज्ञेयतेत्यर्थः।
+
+</details>
+
+</details>
+
+  
+न हि अन्य-विषयेण ज्ञानेन अन्यत् उपलभ्यते; यथा घट-विषयेण ज्ञानेन अग्निः।   
+नैष दोषः; ज्ञान-निमित्तत्वात् ज्ञानमुच्यते  
+इति हि अवोचाम ज्ञान-सहकारि-कारणत्वाच् च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As for instance, fire is not known through the knowledge of a pot. Reply: This is not a defect, for we have said that they are called 'Knowledge' because they lead one to Knowledge, and because they are auxiliary causes of Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सभी जगह यह देखा जाता है कि जो ज्ञान जिस वस्तुको विषय करनेवाला होता है वही उसका ज्ञापक होता है; अन्य वस्तुविषयक ज्ञानसे अन्य वस्तु नहीं जानी जाती। जैसे घटविषयक ज्ञानसे अग्नि नहीं जाना जाता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 इतिशब्दः साधनाधिकार-समाप्त्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -295,5 +371,4 @@ That which has to be known I shall describe; knowing which one attains the Immor
 अनित्य-संसार-हेतुत्वात् , तत्-परिहर्तव्यम् ।  
 अमानित्वादीनां ज्ञान-साधनत्वेन ज्ञानत्वम् अभिधाय  
 तेन यज्-ज्ञातव्यं क्षेत्र-ज्ञयाथाऽऽत्म्य-स्वरूपं तद्विशदयति—ज्ञेयमिति षड्भिः ।
-</details>
 </details>

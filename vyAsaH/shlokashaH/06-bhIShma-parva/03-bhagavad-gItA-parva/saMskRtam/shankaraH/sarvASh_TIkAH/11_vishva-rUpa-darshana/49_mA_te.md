@@ -5,44 +5,69 @@ title = "49 मा ते"
 <details><summary>शङ्करः</summary>
 
 ॥11.49॥ --,**मा ते व्यथा** मा भूत् ते भयम्; **मा च विमूढ-भावः**  
-विमूढ-चित्तता; **दृष्ट्वा** उपलभ्य **रूपं घोरम् ईदृक्** यथादर्शितं **मम इदम्।** **व्यपेतभीः** विगत-भयः; **प्रीतमना**श्च सन् **पुनः** भूयः **  
-त्वं** **तद् एव** चतुर्भुजं रूपं शङ्ख-चक्र-गदाधरं तव इष्टं **रूपम् इदं प्रपश्य**॥**संजय उवाच --,**
-</details>
+विमूढ-चित्तता; **दृष्ट्वा** उपलभ्य **रूपं घोरम् ईदृक्** यथादर्शितं **मम इदम्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.49॥ --,**मा ते व्यथा** मा भूत् ते भयम्; **मा च विमूढभावः** विमूढचित्तता; **दृष्ट्वा** उपलभ्य **रूपं घोरम् ईदृक्** यथादर्शितं **मम इदम्।** **व्यपेतभीः** विगतभयः; **प्रीतमना**श्च सन् **पुनः** भूयः **त्वं** **तदेव** चतुर्भुजं रूपं शङ्खचक्रगदाधरं तव इष्टं **रूपम् इदं प्रपश्य**॥**संजय उवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.49 Ma te vyatha, may you have no fear; and ma vimudha-bhavah, may not
-there be bewilderment of the mind; drstva, by seeing, perceiving; idam,
-this rupam, form; mama, of Mine; idrk ghoram, so terrible, as was
-revealed. Vyapetabhih, becoming free from fear; and becoming
-prita-manah, gladdened in mind; punah, again; prapasya, see; idam, this;
-eva, very; tat, earlier; rupam, form; me, of Mine, with four hands,
-holding a conch, a discus and a mace, which is dear to you.
+11.49 Ma te vyatha, may you have no fear; and ma vimudha-bhavah, may not there be bewilderment of the mind; drstva, by seeing, perceiving; idam, this rupam, form; mama, of Mine; idrk ghoram, so terrible, as was revealed.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.49॥ जैसा पहले दिखाया जा चुका है; वैसे मेरे इस घोर रूपको देखकर तुझे
-भय न होना चाहिये और विमूढभाव अर्थात् चित्तकी मूढावस्था भी नहीं होनी
-चाहिये। तू भयरहित और प्रसन्नमन हुआ वही अपना इष्ट यह शङ्खचक्रगदाधारी
-चतुर्भुजरूप फिर भी देख।  
-  
-,
+॥11.49॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.49॥ विश्व-रूप-दर्शनम् एवं स्तुत्वा यद्यस्माद्दृश्यमानाद् बिभेषि तर्हि
-तद् उपसंहरामीत्याह -- **मा ते व्यथेति।**
-बहु-विधम् अनुभूतत्वमभिप्रेत्येदृगित्युक्तम् इदम् इति प्रत्यक्ष-योग्यत्वम्।
+॥11.49॥ विश्व-रूप-दर्शनम् एवं स्तुत्वा यद्यस्माद्दृश्यमानाद् बिभेषि तर्हि तद् उपसंहरामीत्याह -- **मा ते व्यथेति।** बहु-विधम् अनुभूतत्वमभिप्रेत्येदृगित्युक्तम् इदम् इति प्रत्यक्ष-योग्यत्वम्।
+
+</details>
+
+</details>
+
+**व्यपेतभीः** विगत-भयः; **प्रीतमना**श्च सन् **पुनः** भूयः **  
+त्वं** **तद् एव** चतुर्भुजं रूपं शङ्ख-चक्र-गदाधरं तव इष्टं **रूपम् इदं प्रपश्य**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vyapetabhih, becoming free from fear; and becoming prita-manah, gladdened in mind; punah, again; prapasya, see; idam, this; eva, very; tat, earlier; rupam, form; me, of Mine, with four hands, holding a conch, a discus and a mace, which is dear to you.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसा पहले दिखाया जा चुका है; वैसे मेरे इस घोर रूपको देखकर तुझे भय न होना चाहिये और विमूढभाव अर्थात् चित्तकी मूढावस्था भी नहीं होनी चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 **तद् एवेत्युक्तं इदम् इति।**
+
+</details>
+
+</details>
+
+**संजय उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तू भयरहित और प्रसन्नमन हुआ वही अपना इष्ट यह शङ्खचक्रगदाधारी चतुर्भुजरूप फिर भी देख।  
+  
+,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -112,5 +137,4 @@ Be not afraid nor bewildered on seeing such a terrible form of Mine as this; fre
 विमूढ-भावो विक्षिप्त-चेतस्त्वं च मा ऽस्तु ।  
 त्वं व्यपेतभीः निर्भयो भूत्वा प्रीतमनाः संतुष्ट-चित्तः सन् त्वया बहु-तिथमनुभूतं यत् पुनस् तदेव शङ्ख-चक्र-गदा-पद्म-धरं त्वत्-सखं मद्-रूपं पश्य ।  
 भगवान् एवमर्जुनायोक्त्वा पूर्व-रूपं दर्शित-वानिति धृतराष्ट्रं प्रति संजय उवाच—
-</details>
 </details>

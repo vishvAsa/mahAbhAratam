@@ -4,113 +4,95 @@ title = "59 विषया विनिवर्तन्ते"
 
 <details><summary>शङ्करः</summary>
 
-॥2.59॥  
+॥2.59॥   
   
 यद्यपि **विषयाः** विषयोपलक्षितानि विषय-शब्द-वाच्यानि इन्द्रियाणि **निराहारस्य** अनाह्रियमाण-विषयस्य कष्टे तपसि स्थितस्य मूर्खस्यापि **विनिवर्तन्ते  
-देहिनो** देहवतः रस-वर्जं रसो रागो विषयेषु यः तं वर्जयित्वा।  
-रस-शब्दो रागे प्रसिद्धः स्वरसेन प्रवृत्तः रसिकः रसज्ञः इत्यादि-दर्शनात्।  
-**सो ऽपि रसो** रञ्जनारूपः सूक्ष्मः **अस्य** यतेः **परं** परमार्थ-तत्त्वं ब्रह्म **दृष्ट्वा** उपलभ्य  
-अहम् एव तत् इति वर्तमानस्य **निवर्तते** निर्बीजं विषय-विज्ञानं संपद्यते इत्य् अर्थः।  
-न असति सम्यग्-दर्शने रसस्य उच्छेदः।  
-तस्मात् सम्यग्-दर्शनात्मिकायाः प्रज्ञायाः स्थैर्यं कर्तव्यमित्य् अभिप्रायः॥  
-सम्यग्-दर्शन-लक्षण-प्रज्ञास्थैर्यं चिकीर्षता आदौ इन्द्रियाणि  
-स्व-वशे स्थापयितव्यानि यस्मात् तद् अनवस्थापने दोषम् आह
-</details>
+देहिनो** देहवतः रस-वर्जं रसो रागो विषयेषु यः तं वर्जयित्वा।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.59॥  
-  
-यद्यपि **विषयाः** विषयोपलक्षितानि विषयशब्दवाच्यानि इन्द्रियाणि **निराहारस्य** अनाह्रियमाणविषयस्य कष्टे तपसि स्थितस्य मूर्खस्यापि **विनिवर्तन्ते देहिनो** देहवतः रसवर्जं रसो रागो विषयेषु यः तं वर्जयित्वा। रसशब्दो रागे प्रसिद्धः स्वरसेन प्रवृत्तः रसिकः रसज्ञः इत्यादिदर्शनात्। **सोऽपि रसो** रञ्जनारूपः सूक्ष्मः **अस्य** यतेः **परं** परमार्थतत्त्वं ब्रह्म **दृष्ट्वा** उपलभ्य अहमेव तत् इति वर्तमानस्य **निवर्तते** निर्बीजं विषयविज्ञानं संपद्यते इत्यर्थः। न असति सम्यग्दर्शने रसस्य उच्छेदः। तस्मात् सम्यग्दर्शनात्मिकायाः प्रज्ञायाः स्थैर्यं कर्तव्यमित्यभिप्रायः॥  
-सम्यग्दर्शनलक्षणप्रज्ञास्थैर्यं चिकीर्षता आदौ इन्द्रियाणि स्ववशे स्थापयितव्यानि यस्मात्तदनवस्थापने दोषमाह
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.59 Although visayah, the objects, (i.e.) the organs, figuratively
-implied and expressed by the word 'objects', or, the objects themselves;
-vinivartante, recede; niraharasya dehinah, from an abstinent man, from
-an embodied being, even from a fool who engages in painful austerity and
-abstains from objects; (still, they do so) rasavarjam, with the
-exception of the taste (for them), with the exception of the hankering
-that one has for objects. The word rasa is well known as referring to
-the sense of taste (hankering), as in such expressions as, 'sva-rasena
-pravrttah, induced by his own taste (i.e. willingly)', 'rasikah, a man
-of tastes', 'rasajnah, a connoisseur (of tastes)', etc. Api, even that;
-rasah, taste of the nature of subtle attachment; asya, of this person,
-of the sannyasin; nivartate, falls away, i.e. his objective perception
-becomes seedless; when drstva, after attaining; param, the Absolute, the
-Reality which is the supreme Goal, Brahman, he continues in life with
-the realization, 'I verily am That (Brahman).' In the absence of full
-realization there can be no eradication of the 'hankering'. The idea
-conveyed is that, one should therefore stabilize one's wisdom which is
-characterized by full realization. \[If it be held that attachment
-cannot be eliminated without the knowledge of Brahman, and at the same
-time that the knowledge of Brahman cannot arise until attachment is
-eradicated, then we get involved in a vicious circle. In answer it is
-said that gross attachments are eliminated through discrimination which
-restrains the senses from being overpowered by objects. And the full
-Knowledge arising thereof eliminates the subtle inclinations as well.
-Hence there is no vicious circle involved.\] Since the organs have to be
-first brought under his own control by one who desires to establish
-firmly the wisdom which is characterized by full realization, therefore
-the Lord speaks of the evil that arises from not keeping them under
-control:
+2.59 Although visayah, the objects, (i.e.) the organs, figuratively implied and expressed by the word 'objects', or, the objects themselves; vinivartante, recede; niraharasya dehinah, from an abstinent man, from an embodied being, even from a fool who engages in painful austerity and abstains from objects; (still, they do so) rasavarjam, with the exception of the taste (for them), with the exception of the hankering that one has for objects.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.59॥ विषयोंका ग्रहण न करनेवाले रोगी मनुष्यकी भी इन्द्रियाँ तो
-विषयोंसे हट जाती हैं यानी कछुएके अङ्गोंकी भाँति संकुचित हो जाती हैं
-परन्तु विषयसम्बन्धी राग ( आसक्ति ) नष्ट नहीं होता। उसका नाश कैसे होता है
-सो कहते हैं  
-  
-यद्यपि विषयोंको ग्रहण न करनेवाले कष्टकर तपमें स्थित देहाभिमानी अज्ञानी
-पुरुषकी भी विषयशब्दवाच्य इन्द्रियाँ अथवा केवल शब्दादि विषय तो निवृत्त हो
-जाते हैं परंतु उन विषयोंमें रहनेवाला जो रस अर्थात् आसक्ति है उसको छोड़कर
-निवृत्त होते हैं अर्थात् उनमें रहनेवाली आसक्ति निवृत्त नहीं होती।  
-रस शब्द राग ( आसक्ति ) का वाचक प्रसिद्ध है क्योंकि स्वरसेन प्रवृत्तो
-रसिको रसज्ञः इत्यादि वाक्य देखे जाते हैं।  
-वह रागात्मक सूक्ष्म आसक्ति भी इस यतिकी परमार्थतत्त्वरूप ब्रह्मका
-प्रत्यक्ष दर्शन होनेपर निवृत्त हो जाती है अर्थात् मैं ही वह ब्रह्म हूँ
-इस प्रकारका भाव दृढ़ हो जानेपर उसका विषयविज्ञान निर्बीज हो जाता है।  
-अभिप्राय यह कि यथार्थ ज्ञान हुए बिना रागका मूलोच्छेद नहीं होता अतः
-यथार्थ ज्ञानरूप बुद्धिकी स्थिरता कर लेनी चाहिये।
+॥2.59॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.59॥ इन्द्रियाणां विषयेभ्यो वैमुख्ये ऽपि तद् विषय-रागानुवृत्तौ कथं
-प्रज्ञालाभः स्याद् इति शङ्कते **तत्रेति।** व्यवहार-भूमिः सप्तम्य्-अर्थः।
-विषयाननाहरतस् तद् उपभोग-विमुखस्येत्यर्थः।  
-रागश्चेन्नोपसंह्रियते न तर्हि
-प्रज्ञालाभः संभवति रागस्य तत्-परिपन्थित्वाद् इति मत्वाह **स कथम् इति।**
-राग-निवृत्त्य्-उपायमुपदिशन्नुत्तरम् आह **उच्यत इति।** विषयोपभोग-पराङ्मुखस्य
-कुतो विषय-परावृत्तिस् तत्-परावृत्तिश्चाप्रस्तुतेत्याशङ्क्याह
-**यद्य् अपीति।** निराहारस्येत्यस्य व्याख्यानम् अनाह्रियमाण-विषयस्येति।  
-यो हि
-विषय-प्रवणो न भवति तस्यात्यन्तिके तपसि क्लेशात्मके व्यवस्थितस्य
-विद्या-हीनस्यापीन्द्रियाणि विषयेभ्यः सकाशाद्यद्य् अपि संह्रियन्ते तथापि
-रागो ऽवशिष्यते स च तत्त्व-ज्ञानाद् उच्छिद्यत इत्य् अर्थः।  
-रस-शब्दस्य
-माधुर्यादिषड्विधर–सविषयत्वं निषेधति **रस-शब्द इति।** वृद्ध-प्रयोगम् अन्तरेण
-कथं प्रसिद्धिर् इत्य् आशङ्क्याह **स्वरसेनेति।** स्वेच्छयेति यावत्।  
-रसिकः
-स्वेच्छावश-वर्ती रसज्ञो  
+॥2.59॥
+
+</details>
+
+</details>
+
   
-विवक्षि-तापेक्षित-ज्ञातेत्यर्थः।  
-कथं तर्हि तस्य निवृत्तिस्तत्राह
-**सो ऽपीति।** दृष्टिमेवोपलब्धि-पर्यायां स्पष्टयति **अहम् एवेति।**
-रागापगमे सिद्धम् अर्थम् आह **निर्बीजम् इति।** ननु सम्यग्-ज्ञानम् अन्तरेण रागो
-नापगच्छति चेत् तद् अपगमाद् ऋते रागवतः सम्यग्-ज्ञानोदया-योगाद् इतरेतराश्रयतेति
-नेत्य् आह **नासतीति।** इन्द्रियाणां विषय-पारवश्ये विवेक-द्वारा परिहृते
-स्थूलो रागो व्यावर्तते ततश् च सम्यग्-ज्ञानोत्पत्त्या सूक्ष्मस्यापि रागस्य
-सर्वात्मना निवृत्त्य्-उपपत्तेर् नेतरेतराश्रयतेत्यर्थः।  
-प्रज्ञास्थैर्यस्य
-सफलत्वे स्थिते फलितम् आह **तस्माद् इति।  
+रस-शब्दो रागे प्रसिद्धः स्वरसेन प्रवृत्तः रसिकः रसज्ञः इत्यादि-दर्शनात्।   
+**सो ऽपि रसो** रञ्जनारूपः सूक्ष्मः **अस्य** यतेः **परं** परमार्थ-तत्त्वं ब्रह्म **दृष्ट्वा** उपलभ्य  
+अहम् एव तत् इति वर्तमानस्य **निवर्तते** निर्बीजं विषय-विज्ञानं संपद्यते इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The word rasa is well known as referring to the sense of taste (hankering), as in such expressions as, 'sva-rasena pravrttah, induced by his own taste (i.e. willingly)', 'rasikah, a man of tastes', 'rasajnah, a connoisseur (of tastes)', etc. Api, even that; rasah, taste of the nature of subtle attachment; asya, of this person, of the sannyasin; nivartate, falls away, i.e. his objective perception becomes seedless; when drstva, after attaining; param, the Absolute, the Reality which is the supreme Goal, Brahman, he continues in life with the realization, 'I verily am That (Brahman).' In the absence of full realization there can be no eradication of the 'hankering'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+विषयोंका ग्रहण न करनेवाले रोगी मनुष्यकी भी इन्द्रियाँ तो विषयोंसे हट जाती हैं यानी कछुएके अङ्गोंकी भाँति संकुचित हो जाती हैं परन्तु विषयसम्बन्धी राग ( आसक्ति ) नष्ट नहीं होता। उसका नाश कैसे होता है सो कहते हैं  
+  
+यद्यपि विषयोंको ग्रहण न करनेवाले कष्टकर तपमें स्थित देहाभिमानी अज्ञानी पुरुषकी भी विषयशब्दवाच्य इन्द्रियाँ अथवा केवल शब्दादि विषय तो निवृत्त हो जाते हैं परंतु उन विषयोंमें रहनेवाला जो रस अर्थात् आसक्ति है उसको छोड़कर निवृत्त होते हैं अर्थात् उनमें रहनेवाली आसक्ति निवृत्त नहीं होती। रस शब्द राग ( आसक्ति ) का वाचक प्रसिद्ध है क्योंकि स्वरसेन प्रवृत्तो रसिको रसज्ञः इत्यादि वाक्य देखे जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इन्द्रियाणां विषयेभ्यो वैमुख्ये ऽपि तद् विषय-रागानुवृत्तौ कथं प्रज्ञालाभः स्याद् इति शङ्कते **तत्रेति।** व्यवहार-भूमिः सप्तम्य्-अर्थः। विषयाननाहरतस् तद् उपभोग-विमुखस्येत्यर्थः। रागश्चेन्नोपसंह्रियते न तर्हि प्रज्ञालाभः संभवति रागस्य तत्-परिपन्थित्वाद् इति मत्वाह **स कथम् इति।** राग-निवृत्त्य्-उपायमुपदिशन्नुत्तरम् आह **उच्यत इति।** विषयोपभोग-पराङ्मुखस्य कुतो विषय-परावृत्तिस् तत्-परावृत्तिश्चाप्रस्तुतेत्याशङ्क्याह **यद्य् अपीति।** निराहारस्येत्यस्य व्याख्यानम् अनाह्रियमाण-विषयस्येति। यो हि विषय-प्रवणो न भवति तस्यात्यन्तिके तपसि क्लेशात्मके व्यवस्थितस्य विद्या-हीनस्यापीन्द्रियाणि विषयेभ्यः सकाशाद्यद्य् अपि संह्रियन्ते तथापि रागो ऽवशिष्यते स च तत्त्व-ज्ञानाद् उच्छिद्यत इत्य् अर्थः। रस-शब्दस्य माधुर्यादिषड्विधर–सविषयत्वं निषेधति **रस-शब्द इति।** वृद्ध-प्रयोगम् अन्तरेण कथं प्रसिद्धिर् इत्य् आशङ्क्याह **स्वरसेनेति।** स्वेच्छयेति यावत्। रसिकः स्वेच्छावश-वर्ती रसज्ञो  
+  
+विवक्षि-तापेक्षित-ज्ञातेत्यर्थः। कथं तर्हि तस्य निवृत्तिस्तत्राह **सो ऽपीति।** दृष्टिमेवोपलब्धि-पर्यायां स्पष्टयति **अहम् एवेति।** रागापगमे सिद्धम् अर्थम् आह **निर्बीजम् इति।**
+
+</details>
+
+</details>
+
+  
+न असति सम्यग्-दर्शने रसस्य उच्छेदः।   
+तस्मात् सम्यग्-दर्शनात्मिकायाः प्रज्ञायाः स्थैर्यं कर्तव्यमित्य् अभिप्रायः॥
+
+  
+सम्यग्-दर्शन-लक्षण-प्रज्ञास्थैर्यं चिकीर्षता आदौ इन्द्रियाणि  
+स्व-वशे स्थापयितव्यानि यस्मात् तद् अनवस्थापने दोषम् आह
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea conveyed is that, one should therefore stabilize one's wisdom which is characterized by full realization. \[If it be held that attachment cannot be eliminated without the knowledge of Brahman, and at the same time that the knowledge of Brahman cannot arise until attachment is eradicated, then we get involved in a vicious circle. In answer it is said that gross attachments are eliminated through discrimination which restrains the senses from being overpowered by objects. And the full Knowledge arising thereof eliminates the subtle inclinations as well. Hence there is no vicious circle involved.\] Since the organs have to be first brought under his own control by one who desires to establish firmly the wisdom which is characterized by full realization, therefore the Lord speaks of the evil that arises from not keeping them under control:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह रागात्मक सूक्ष्म आसक्ति भी इस यतिकी परमार्थतत्त्वरूप ब्रह्मका प्रत्यक्ष दर्शन होनेपर निवृत्त हो जाती है अर्थात् मैं ही वह ब्रह्म हूँ इस प्रकारका भाव दृढ़ हो जानेपर उसका विषयविज्ञान निर्बीज हो जाता है। अभिप्राय यह कि यथार्थ ज्ञान हुए बिना रागका मूलोच्छेद नहीं होता अतः यथार्थ ज्ञानरूप बुद्धिकी स्थिरता कर लेनी चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु सम्यग्-ज्ञानम् अन्तरेण रागो नापगच्छति चेत् तद् अपगमाद् ऋते रागवतः सम्यग्-ज्ञानोदया-योगाद् इतरेतराश्रयतेति नेत्य् आह **नासतीति।** इन्द्रियाणां विषय-पारवश्ये विवेक-द्वारा परिहृते स्थूलो रागो व्यावर्तते ततश् च सम्यग्-ज्ञानोत्पत्त्या सूक्ष्मस्यापि रागस्य सर्वात्मना निवृत्त्य्-उपपत्तेर् नेतरेतराश्रयतेत्यर्थः। प्रज्ञास्थैर्यस्य सफलत्वे स्थिते फलितम् आह **तस्माद् इति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -342,5 +324,4 @@ Objects withdraw from an abstinent man, but not the taste. On seeing the Supreme
 पर-ब्रह्मानुभवेन तु निःशेषाः सर्व एव विषयाः स्वभावत एव स्वयम् एव चेन्द्रियेभ्यो दूरम् अपसृता भवन्ति।  
 तदा ह्यात्मैक्य-प्रतीति-प्रत्यक्षे (मनो-वृत्तिर् लीना भवति) शरीरात्मभावो विनश्यति  
 मनोनुसारीणीन्द्रियाणि विषयान् सर्वथा विस्मरन्त्य् एव॥५९॥
-</details>
 </details>

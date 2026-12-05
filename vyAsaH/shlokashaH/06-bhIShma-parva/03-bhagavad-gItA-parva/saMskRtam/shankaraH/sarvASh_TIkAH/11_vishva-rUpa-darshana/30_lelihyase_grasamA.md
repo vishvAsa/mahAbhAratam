@@ -5,49 +5,76 @@ title = "30 लेलिह्यसे ग्रसमानः"
 <details><summary>शङ्करः</summary>
 
 ॥11.30॥ --,**लेलिह्यसे** आस्वादयसि **ग्रसमानः** अन्तः प्रवेशयन् समन्तात् समन्ततः **लोकान् समग्रान्** समस्तान् **वदनैः** वक्त्रैः **ज्वलद्भिः** दीप्यमानैः **  
-तेजोभिः आपूर्य** संव्याप्य **जगत् समग्रं** सह अग्रेण समस्तम् इत्य् एतत्।  
-किञ्च; **भासः** दीप्तयः **तव उग्राः** क्रूराः **प्रतपन्ति** प्रतापं कुर्वन्ति हे **विष्णो** व्यापनशील॥  
-यतः एवम् उग्र-स्वभावः; अतः --,
-</details>
+तेजोभिः आपूर्य** संव्याप्य **जगत् समग्रं** सह अग्रेण समस्तम् इत्य् एतत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.30॥ --,**लेलिह्यसे** आस्वादयसि **ग्रसमानः** अन्तः प्रवेशयन् समन्तात् समन्ततः **लोकान् समग्रान्** समस्तान् **वदनैः** वक्त्रैः **ज्वलद्भिः** दीप्यमानैः **तेजोभिः आपूर्य** संव्याप्य **जगत् समग्रं** सह अग्रेण समस्तम् इत्येतत्। किञ्च; **भासः** दीप्तयः **तव उग्राः** क्रूराः **प्रतपन्ति** प्रतापं कुर्वन्ति हे **विष्णो** व्यापनशील॥ यतः एवमुग्रस्वभावः; अतः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.30 O Visnu, Your fierce rays are acorching. \[M.S., S., and S.S.
-construe 'completely৷৷.heat' to alify 'fierce rays' in the second
-sentence. However, the use of kim ca (moreover) in the Comm. suggests
-the translation as above.-Tr.\] Lelihyase, You lick Your lips, You
-taste; grasamanah, while devouring, while taking in; samagran, all;
-lokan, the creatures; samantat, from all sides; jvaladbhih, with
-flaming; vadanaih, mouths; which are apurya, completely filling;
-samagram, the whole- together (saha) with the foremost (agrena); jagat,
-world; tejobhih, with heat. Moreover, O Visnu, the all-pervading One,
-tava, Your; ugrah, fierce; bhasah, rays; are pratapanti, scorching.
-Since You are of such a terrible nature, therefore-
+11.30 O Visnu, Your fierce rays are acorching. \[M.S., S., and S.S. construe 'completely৷৷.heat' to alify 'fierce rays' in the second sentence. However, the use of kim ca (moreover) in the Comm. suggests the translation as above.-Tr.\] Lelihyase, You lick Your lips, You taste; grasamanah, while devouring, while taking in; samagran, all; lokan, the creatures; samantat, from all sides; jvaladbhih, with flaming; vadanaih, mouths; which are apurya, completely filling; samagram, the whole- together (saha) with the foremost (agrena); jagat, world; tejobhih, with heat.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.30॥ और आप --, ( उन ) समस्त लोकोंको देदीप्यमान मुखोंद्वारा सब ओरसे
-निगलते हुए चाट रहे हैं अर्थात् उनका आस्वादन कर रहे हैं। तथा हे विष्णो --
-व्यापनशील परमात्मन् आपकी उग्र -- कठोर प्रभाएँ समग्र जगत्को अर्थात् समस्त
-जगत्को अपने तेजसे व्याप्त करके तप रही हैं -- तेज फैला रही हैं।  
-  
-,
+॥11.30॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.30॥ योद्धुकामानां राज्ञां भगवन्-मुख-प्रवेश-प्रकारं प्रदर्श्य तस्यां
-दशायां भगवतस् तद् भासां च प्रवृत्ति-प्रकारं प्रत्याय यति -- **त्वं
-पुनर् इति।** भगवत्-प्रवृत्तिम् एव प्रत्याय्य तदीय-भासां प्रवृत्तिं प्रकटयतिं
--- **किञ्चेति।**
+॥11.30॥
+
+</details>
+
+</details>
+
+  
+किञ्च; **भासः** दीप्तयः **तव उग्राः** क्रूराः **प्रतपन्ति** प्रतापं कुर्वन्ति हे **विष्णो** व्यापनशील॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover, O Visnu, the all-pervading One, tava, Your; ugrah, fierce; bhasah, rays; are pratapanti, scorching.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और आप --, ( उन ) समस्त लोकोंको देदीप्यमान मुखोंद्वारा सब ओरसे निगलते हुए चाट रहे हैं अर्थात् उनका आस्वादन कर रहे हैं। तथा हे विष्णो -- व्यापनशील परमात्मन् आपकी उग्र -- कठोर प्रभाएँ समग्र जगत्को अर्थात् समस्त जगत्को अपने तेजसे व्याप्त करके तप रही हैं -- तेज फैला रही हैं।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+योद्धुकामानां राज्ञां भगवन्-मुख-प्रवेश-प्रकारं प्रदर्श्य तस्यां दशायां भगवतस् तद् भासां च प्रवृत्ति-प्रकारं प्रत्याय यति -- **त्वं पुनर् इति।**
+
+</details>
+
+</details>
+
+  
+यतः एवम् उग्र-स्वभावः; अतः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since You are of such a terrible nature, therefore-
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवत्-प्रवृत्तिम् एव प्रत्याय्य तदीय-भासां प्रवृत्तिं प्रकटयतिं -- **किञ्चेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -140,5 +167,4 @@ Thou lickest up devouring all worlds on every side with Thy flaming mouths, fill
 जगद् आपूर्य प्रतपन्ति संतापं कुर्वन्तीत्यर्थः ।  
 भगवद्-रूपस्यार्जुनेन ज्ञात-पूर्वत्वात् तस्य तज्-जिज्ञासा कथम् उदित  
 इत्याशङ्क्यं भगवद्-याथात्म्या-परिज्ञानात् जिज्ञासोचितेत्याह—
-</details>
 </details>

@@ -6,45 +6,49 @@ title = "19 यथा दीपो"
 
 ॥6.19॥ **यथा दीपः** प्रदीपः **निवातस्थः** निवाते वातवर्जिते देशे स्थितः **  
 न इङ्गते** न चलति **सा उपमा** उपमीयते अनया इत्य् उपमा योगज्ञैः चित्त-प्रचार-दर्शिभिः **स्मृता** चिन्तिता **योगिनो यत-चित्तस्य** संयतान्तःकरणस्य **युञ्जतो योगम्** अनुतिष्ठतः **  
-आत्मनः** समाधिमनुतिष्ठत इत्य् अर्थः॥  
-एवं योगाभ्यास-बलाद् एकाग्रीभूतं निवात-प्रदीप-कल्पं सत्
-</details>
+आत्मनः** समाधिमनुतिष्ठत इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.19॥ **यथा दीपः** प्रदीपः **निवातस्थः** निवाते वातवर्जिते देशे स्थितः **न इङ्गते** न चलति **सा उपमा** उपमीयते अनया इत्युपमा योगज्ञैः चित्तप्रचारदर्शिभिः **स्मृता** चिन्तिता **योगिनो यतचित्तस्य** संयतान्तःकरणस्य **युञ्जतो योगम्** अनुतिष्ठतः **आत्मनः** समाधिमनुतिष्ठत इत्यर्थः॥ एवं योगाभ्यासबलादेकाग्रीभूतं निवातप्रदीपकल्पं सत्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.19 Yatha, as; a dipah, lamp; nivata-sthah, kept in a windless place;
-na ingate, does not flicker; sa upama, such is the simile-that with
-which something is compared is an upama (smile)-; smrta, thought of, by
-the knowers of Yoga who understand the movements of the mind; yoginah,
-for the yogi; yata-citasya, whose mind is under control; and yunjatah,
-who is engaged in; yogam, concentration; atmanah, on the Self, i.e. who
-is practising Self-absorption. By dint of practising Yoga thus, when the
-mind, comparable to a lamp in a windless place, becomes concentrated,
-then-
+6.19 Yatha, as; a dipah, lamp; nivata-sthah, kept in a windless place; na ingate, does not flicker; sa upama, such is the simile-that with which something is compared is an upama (smile)-; smrta, thought of, by the knowers of Yoga who understand the movements of the mind; yoginah, for the yogi; yata-citasya, whose mind is under control; and yunjatah, who is engaged in; yogam, concentration; atmanah, on the Self, i.e. who is practising Self-absorption.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.19॥ उस योगीका जो समाधिस्थ चित्त है उसकी उपमा कही जाती है जैसे
-वायुरहित स्थानमें रखा हुआ दीपक विचलित नहीं होता वही उपमा आत्मध्यानका
-अभ्यास करनेवाले समाधिमें स्थित हुए योगीके जीते हुए अन्तःकरणकी चित्तगतिको
-प्रत्यक्ष देखनेवाले योगवेत्ता पुरुषोंने मानी है। जिससे किसीकी समानता की
-जाय उसका नाम उपमा है।
+॥6.19॥ उस योगीका जो समाधिस्थ चित्त है उसकी उपमा कही जाती है जैसे वायुरहित स्थानमें रखा हुआ दीपक विचलित नहीं होता वही उपमा आत्मध्यानका अभ्यास करनेवाले समाधिमें स्थित हुए योगीके जीते हुए अन्तःकरणकी चित्तगतिको प्रत्यक्ष देखनेवाले योगवेत्ता पुरुषोंने मानी है। जिससे किसीकी समानता की जाय उसका नाम उपमा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.19॥ उपमा योगिनश् चित्त-स्थैर्यस्योदाहरणमित्य् अर्थः।  
-उपमाशब्दस्य
-प्रदीप-विषयत्व-सिद्ध्य्-अर्थं करणव्युत्पत्तिं दर्शयति **उपमीयत इति।** योगिनो
-यथोक्त-विशेषणवतश् चित्त-स्थैर्यस्यैति शेषः।
+॥6.19॥ उपमा योगिनश् चित्त-स्थैर्यस्योदाहरणमित्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+एवं योगाभ्यास-बलाद् एकाग्रीभूतं निवात-प्रदीप-कल्पं सत्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By dint of practising Yoga thus, when the mind, comparable to a lamp in a windless place, becomes concentrated, then-
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उपमाशब्दस्य प्रदीप-विषयत्व-सिद्ध्य्-अर्थं करणव्युत्पत्तिं दर्शयति **उपमीयत इति।** योगिनो यथोक्त-विशेषणवतश् चित्त-स्थैर्यस्यैति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -202,5 +206,4 @@ then-
 <details><summary>Mahadeva Sastri</summary>
 
 'As a lamp in a sheltered spot does not flicker,'—this has been thought as the simile of a Yogin of subdued thought, practising Yoga in the Self.
-</details>
 </details>

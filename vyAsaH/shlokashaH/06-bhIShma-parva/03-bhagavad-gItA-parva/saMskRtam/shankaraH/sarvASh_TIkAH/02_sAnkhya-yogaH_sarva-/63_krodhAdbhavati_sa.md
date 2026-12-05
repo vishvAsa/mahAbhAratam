@@ -4,96 +4,147 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 
 <details><summary>शङ्करः</summary>
 
-॥2.63॥  
+॥2.63॥   
   
-**क्रोधात् भवति संमोहः** अविवेकः कार्याकार्य-विषयः।  
-क्रुद्धो हि संमूढः सन् गुरुम् अप्य् आक्रोशति।  
-**संमोहात् स्मृति-विभ्रमः** शास्त्राचार्योपदेशाहित-संस्कार-जनितायाः स्मृतेः स्यात् विभ्रमो भ्रंशः स्मृत्य्-उत्पत्ति-निमित्त-प्राप्तौ अनुत्पत्तिः।  
-ततः **स्मृति-भ्रंशात् बुद्धि-नाशः** बुद्धेर् नाशः।  
-कार्याकार्य-विषय-विवेकायोग्यता अन्तःकरणस्य बुद्धेर् नाश उच्यते।  
-**बुद्धि-नाशात् प्रणश्यति।** तावद् एव हि पुरुषः  
-यावद्-अन्तःकरणं तदीयं कार्याकार्य-विषय-विवेक-योग्यम्।  
-तद् अयोग्यत्वे नष्ट एव पुरुषो भवति।  
-अतः तस्यान्तःकरणस्य बुद्धेर् नाशात् प्रणश्यति  
-पुरुषार्थायोग्यो भवतीत्यर्थः॥  
-सर्वानर्थस्य मूलमुक्तं विषयाभिध्यानम्।  
-अथ इदानीं मोक्ष-कारणम् इदमुच्यते
-</details>
+**क्रोधात् भवति संमोहः** अविवेकः कार्याकार्य-विषयः।   
+क्रुद्धो हि संमूढः सन् गुरुम् अप्य् आक्रोशति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.63॥  
-  
-**क्रोधात् भवति संमोहः** अविवेकः कार्याकार्यविषयः। क्रुद्धो हि संमूढः सन् गुरुमप्याक्रोशति। **संमोहात् स्मृतिविभ्रमः** शास्त्राचार्योपदेशाहितसंस्कारजनितायाः स्मृतेः स्यात् विभ्रमो भ्रंशः स्मृत्युत्पत्तिनिमित्तप्राप्तौ अनुत्पत्तिः। ततः **स्मृतिभ्रंशात् बुद्धिनाशः** बुद्धेर्नाशः। कार्याकार्यविषयविवेकायोग्यता अन्तःकरणस्य बुद्धेर्नाश उच्यते। **बुद्धिनाशात् प्रणश्यति।** तावदेव हि पुरुषः यावदन्तःकरणं तदीयं कार्याकार्यविषयविवेकयोग्यम्। तदयोग्यत्वे नष्ट एव पुरुषो भवति। अतः तस्यान्तःकरणस्य बुद्धेर्नाशात् प्रणश्यति पुरुषार्थायोग्यो भवतीत्यर्थः॥  
-सर्वानर्थस्य मूलमुक्तं विषयाभिध्यानम्। अथ इदानीं मोक्षकारणमिदमुच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.63 Pumsah, in the case of a person; dhyayatah, who dwells on, thinks
-of; visayan, the objects, the specialities \[Specialities: The charms
-imagined in them.\] of the objects such as sound etc.; upajayate, there
-arises; sangah, attachment, fondness, love; tesu, for them, for those
-objects. Sangat, from attachment, from love; sanjayate, grows; kamah,
-hankering, thirst. When that is obstructed from any arter, kamat, from
-hankering; abhijayate, springs; krodhah, anger. Krodhat, from anger;
-bhavati, follows; sammohah, delusion, absence of discrimination with
-regard to what should or should not be done. For, an angry man, becoming
-deluded, abuses even a teacher. Sammohat, from delusion; (comes)
-smrti-vibhramah, failure of memory originating from the impressions
-acired from the instructions of the scriptures and teachers. When there
-is an occasion for memory to rise, it does not occur. Smrti-bhramsat,
-from that failure of memory; (results) buddhi-nasah, loss of
-understanding. The unfitness of the mind to discriminate between what
-should or should not be done is called loss of understanding.
-Buddhi-nasat, from the loss of understanding; pranasyati, he perishes.
-Indeed, a man continues tobe himself so long as his mind remains fit to
-distinguish between what he ought to and ought not do. When it becomes
-unfit, a man is verily ruined. Therefore, when his internal organ, his
-understanding, is destroyed, a man is ruined, i.e. he becomes unfit for
-the human Goal. Thinking of objects has been said to be the root of all
-evils. After that, this which is the cause of Liberation is being now
-stated: \[If even the memory of objects be a source of evil, then their
-enjoyment is more so. Hence, a sannyasin seeking Liberation cannot avoid
-this evil, since he has to move about for food which is necessary for
-the maintenance of his body. The present verse is an answer to this
-apprehension.\]
+2.63 Pumsah, in the case of a person; dhyayatah, who dwells on, thinks of; visayan, the objects, the specialities \[Specialities: The charms imagined in them.\] of the objects such as sound etc.; upajayate, there arises; sangah, attachment, fondness, love; tesu, for them, for those objects. Sangat, from attachment, from love; sanjayate, grows; kamah, hankering, thirst.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.63॥ क्रोधसे संमोह अर्थात् कर्तव्यअकर्तव्यविषयक अविवेक उत्पन्न होता
-है क्योंकि क्रोधी मनुष्य मोहित होकर गुरुको ( बड़ेको ) भी गोली दे दिया
-करता है।  
-मोहसे स्मृतिका विभ्रम होता है अर्थात् शास्त्र और आचार्यद्वारा सुने हुए
-उपदेशके संस्कारोंसे जो स्मृति उत्पन्न होती है उसके प्रकट होनेका निमित्त
-प्राप्त होनेपर वह प्रकट नहीं होती।  
-इस प्रकार स्मृतिविभ्रम होनेसे बुद्धिका नाश हो जाता है। अन्तःकरणमें
-कार्यअकार्यविषयक विवेचनकी योग्यताका न रहना बुद्धिका नाश कहा जाता है।  
-बुद्धिका नाश होनेसे ( यह मनुष्य ) नष्ट हो जाता है क्योंकि वह तबतक ही
-मनुष्य है जबतक उसका अन्तःकरण कार्यअकार्यके विवेचनमें समर्थ है ऐसी
-योग्यता न रहनेपर मनुष्य नष्टप्राय ( मनुष्यतासे हीन ) हो जाता है।  
-अतः उस अन्तःकरणकी ( विवेकशक्तिरूप ) बुद्धिका नाश होनेसे पुरुषका नाश हो
-जाता है। इस कथनका यह अभिप्राय है कि वह पुरुषार्थके अयोग्य हो जाता है।
+॥2.63॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥2.63॥ क्रोधस्य संमोह-हेतुत्वमनुभवेन द्रढयति **क्रुद्धो हीति।**
-आक्रोशत्यधिक्षिपति तद् अयोग्यत्वमपेरर्थः।  
-संमोह-कार्यं कथयति
-**संमोहाद् इति।** स्मृतेर् निमित्त-निवेदन-द्वारा स्वरूपं निरूपयति
-**शास्त्रेति।** क्षणिकत्वाद् एव तस्याः स्वतो नाश-संभवान्न संमोहाधीनत्वं
-तस्येत्याशङ्क्याह **स्मृतीति।** स्मृति-भ्रंशे ऽपि कथं बुद्धि-नाशः
-स्वरूपतः सिध्यति तत्राह **कार्येति।** ननु पुरुषस्य नित्य-सिद्धस्य
-बुद्धि-नाशे ऽपि प्रणाशो न कल्पते तत्राह **तावद् एवेति।**
-कार्याकार्य-विवेचन–योग्यान्तःकरणाभावे सतो ऽपि पुरुषस्य
-करणाभावाद् अपगत-तत्त्व–विवेक-विवक्षया  
-नष्टत्व-व्यपदेशः तद् एतद् आह
-**पुरुषार्थेति।  
+
+</details>
+
+</details>
+
+  
+**संमोहात् स्मृति-विभ्रमः** शास्त्राचार्योपदेशाहित-संस्कार-जनितायाः स्मृतेः स्यात् विभ्रमो भ्रंशः स्मृत्य्-उत्पत्ति-निमित्त-प्राप्तौ अनुत्पत्तिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When that is obstructed from any arter, kamat, from hankering; abhijayate, springs; krodhah, anger. Krodhat, from anger; bhavati, follows; sammohah, delusion, absence of discrimination with regard to what should or should not be done. For, an angry man, becoming deluded, abuses even a teacher. Sammohat, from delusion; (comes) smrti-vibhramah, failure of memory originating from the impressions acired from the instructions of the scriptures and teachers.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्रोधसे संमोह अर्थात् कर्तव्यअकर्तव्यविषयक अविवेक उत्पन्न होता है क्योंकि क्रोधी मनुष्य मोहित होकर गुरुको ( बड़ेको ) भी गोली दे दिया करता है। मोहसे स्मृतिका विभ्रम होता है अर्थात् शास्त्र और आचार्यद्वारा सुने हुए उपदेशके संस्कारोंसे जो स्मृति उत्पन्न होती है उसके प्रकट होनेका निमित्त प्राप्त होनेपर वह प्रकट नहीं होती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आक्रोशत्यधिक्षिपति तद् अयोग्यत्वमपेरर्थः।
+
+</details>
+
+</details>
+
+  
+ततः **स्मृति-भ्रंशात् बुद्धि-नाशः** बुद्धेर् नाशः।   
+कार्याकार्य-विषय-विवेकायोग्यता अन्तःकरणस्य बुद्धेर् नाश उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When there is an occasion for memory to rise, it does not occur. Smrti-bhramsat, from that failure of memory; (results) buddhi-nasah, loss of understanding.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार स्मृतिविभ्रम होनेसे बुद्धिका नाश हो जाता है। अन्तःकरणमें कार्यअकार्यविषयक विवेचनकी योग्यताका न रहना बुद्धिका नाश कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संमोह-कार्यं कथयति **संमोहाद् इति।** स्मृतेर् निमित्त-निवेदन-द्वारा स्वरूपं निरूपयति **शास्त्रेति।** क्षणिकत्वाद् एव तस्याः स्वतो नाश-संभवान्न संमोहाधीनत्वं तस्येत्याशङ्क्याह **स्मृतीति।** स्मृति-भ्रंशे ऽपि कथं बुद्धि-नाशः स्वरूपतः सिध्यति तत्राह **कार्येति।**
+
+</details>
+
+</details>
+
+  
+**बुद्धि-नाशात् प्रणश्यति।** तावद् एव हि पुरुषः  
+यावद्-अन्तःकरणं तदीयं कार्याकार्य-विषय-विवेक-योग्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The unfitness of the mind to discriminate between what should or should not be done is called loss of understanding. Buddhi-nasat, from the loss of understanding; pranasyati, he perishes.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु पुरुषस्य नित्य-सिद्धस्य बुद्धि-नाशे ऽपि प्रणाशो न कल्पते तत्राह **तावद् एवेति।** कार्याकार्य-विवेचन–योग्यान्तःकरणाभावे सतो ऽपि पुरुषस्य करणाभावाद् अपगत-तत्त्व–विवेक-विवक्षया  
+नष्टत्व-व्यपदेशः तद् एतद् आह **पुरुषार्थेति।  
 **
+
+</details>
+
+</details>
+
+  
+तद् अयोग्यत्वे नष्ट एव पुरुषो भवति।   
+अतः तस्यान्तःकरणस्य बुद्धेर् नाशात् प्रणश्यति  
+पुरुषार्थायोग्यो भवतीत्यर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, a man continues tobe himself so long as his mind remains fit to distinguish between what he ought to and ought not do. When it becomes unfit, a man is verily ruined. Therefore, when his internal organ, his understanding, is destroyed, a man is ruined, i.e. he becomes unfit for the human Goal.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+बुद्धिका नाश होनेसे ( यह मनुष्य ) नष्ट हो जाता है क्योंकि वह तबतक ही मनुष्य है जबतक उसका अन्तःकरण कार्यअकार्यके विवेचनमें समर्थ है ऐसी योग्यता न रहनेपर मनुष्य नष्टप्राय ( मनुष्यतासे हीन ) हो जाता है। अतः उस अन्तःकरणकी ( विवेकशक्तिरूप ) बुद्धिका नाश होनेसे पुरुषका नाश हो जाता है।
+
+</details>
+
+</details>
+
+  
+सर्वानर्थस्य मूलमुक्तं विषयाभिध्यानम्।   
+अथ इदानीं मोक्ष-कारणम् इदमुच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thinking of objects has been said to be the root of all evils. After that, this which is the cause of Liberation is being now stated: \[If even the memory of objects be a source of evil, then their enjoyment is more so. Hence, a sannyasin seeking Liberation cannot avoid this evil, since he has to move about for food which is necessary for the maintenance of his body. The present verse is an answer to this apprehension.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस कथनका यह अभिप्राय है कि वह पुरुषार्थके अयोग्य हो जाता है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -292,5 +343,4 @@ From wrath arises delusion; from delusion, failure of memory; from failure of me
 इति द्वितीयोऽध्यायः।
 
 **इति श्रीमद्-भगवद्गीतायाः प्रथमद्वितीयाध्यायौ।**
-</details>
 </details>

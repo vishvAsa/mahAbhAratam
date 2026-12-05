@@ -8,63 +8,49 @@ title = "20 यत्रोपरमते चित्तम्"
 सर्वतो निवारित-प्रचारं **योग-सेवया** योगानुष्ठानेन **  
 यत्र चैव** यस्मिंश्च काले **आत्मना** समाधि-परिशुद्धेन अन्तःकरणेन **  
 आत्मानं** परं चैतन्यं ज्योतिः-स्वरूपं **पश्यन्** उपलभमानः  
-स्वे एव **आत्मनि तुष्यति** तुष्टिं भजते॥  
-किञ्च
-</details>
+स्वे एव **आत्मनि तुष्यति** तुष्टिं भजते॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.20॥ **यत्र** यस्मिन् काले **उपरमते चित्तम्** उपरतिं गच्छति **निरुद्धं** सर्वतो निवारितप्रचारं **योगसेवया** योगानुष्ठानेन **यत्र चैव** यस्मिंश्च काले **आत्मना** समाधिपरिशुद्धेन अन्तःकरणेन **आत्मानं** परं चैतन्यं ज्योतिःस्वरूपं **पश्यन्** उपलभमानः स्वे एव **आत्मनि तुष्यति** तुष्टिं भजते॥ किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.20 Yatra, at the time when; cittam, the mind; niruddham, restrained,
-entirely prevented from wandering; uparamate, gets withdrawn;
-yoga-sevaya, through the practice of Yoga; ca, and; yatra eva, just
-when, at the very moment when; pasyan, by seeing, by experiencing;
-atmanam, the Self, which by nature is the supreme light of
-Consciousness; atmana, by the self, by the mind purified by
-concentration; tusyati, one remains contented, gets delighted; atmani
-eva, in one's own Self alone-. \[Samadhi is of two kinds, Samprajnata
-and Asamprajnata. The concentration called right knowledge (Samprajnata)
-is that which is followed by reasoning, discrimination, blisss and
-unqualified egoism. Asamprajnata is that which is attained by the
-constant practice of cessation of all mental activity, in which the
-citta retains only the unmanifested impressions.-Cf. C. W., Vol. I,
-1962, pp. 210, 212. According to A.G. the verses upto 6.20 state in a
-general way the characteristics of samadhi. From the present verse to
-the 25th, Asamprajnata-samadhi is introduced and defined.-Tr.\] Besides,
+6.20 Yatra, at the time when; cittam, the mind; niruddham, restrained, entirely prevented from wandering; uparamate, gets withdrawn; yoga-sevaya, through the practice of Yoga; ca, and; yatra eva, just when, at the very moment when; pasyan, by seeing, by experiencing; atmanam, the Self, which by nature is the supreme light of Consciousness; atmana, by the self, by the mind purified by concentration; tusyati, one remains contented, gets delighted; atmani eva, in one's own Self alone-. \[Samadhi is of two kinds, Samprajnata and Asamprajnata. The concentration called right knowledge (Samprajnata) is that which is followed by reasoning, discrimination, blisss and unqualified egoism. Asamprajnata is that which is attained by the constant practice of cessation of all mental activity, in which the citta retains only the unmanifested impressions.-Cf. C. W., Vol. I, 1962, pp. 210, 212. According to A.G. the verses upto 6.20 state in a general way the characteristics of samadhi. From the present verse to the 25th, Asamprajnata-samadhi is introduced and defined.-Tr.\] Besides,
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.20॥ इस प्रकार योगाभ्यासके बलसे वायुरहित स्थानमें रखे हुए दीपककी
-भाँति एकाग्र किया हुआ योगसाधनसे निरुद्ध किया हुआ सब ओरसे चञ्चलतारहित
-किया हुआ चित्त जिस समय उपरत होता है उपरतिको प्राप्त होता है। तथा जिस
-कालमें समाधिद्वारा अति निर्मल ( स्वच्छ ) हुए अन्तःकरणसे परम चैतन्य
-ज्योतिःस्वरूप आत्माका साक्षात् करता हुआ वह अपने आपमें ही संतुष्ट हो जाता
-है तृप्ति लाभ कर लेता है।
+॥6.20॥ इस प्रकार योगाभ्यासके बलसे वायुरहित स्थानमें रखे हुए दीपककी भाँति एकाग्र किया हुआ योगसाधनसे निरुद्ध किया हुआ सब ओरसे चञ्चलतारहित किया हुआ चित्त जिस समय उपरत होता है उपरतिको प्राप्त होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.20॥ द्वि-विधः समाधिः संप्रज्ञातो ऽसंप्रज्ञातश् च
-ध्येयैकाकार-सत्त्व-वृत्तिर् भेदेन कथंचिज्ज्ञायमाना संप्रज्ञातः समाधिः कथम् अपि
-पृथग् अज्ञायमाना सैव सत्त्व-वृत्तिर् असंप्रज्ञातः समाधिः तत्र सामान्येन
-समाधिलक्षणमभिधाया-संप्रज्ञातस्य समाधेरधुना लक्षणं विवक्षन्नाह **एवम् इति।**
-काले समाध्युपलक्षिते।  
-एव कारस् तुष्यतीत्यनेन संबध्यते।  
-चकारस्य संबन्धम् आह
-**यस्मिंश्चेति।** कालस् तु पूर्ववत्।  
-कर्म-कारकत्वेन निर्दिष्टमात्मानं
-तत्-पदार्थत्वेन व्याचष्टे **परम् इति।** आत्मनीत्य् अस्य त्वं-पदार्थ-विषयत्वम् आह
-**स्व एवेति।** परमात्मानं प्रतीच्येव
-तद् भावेनापरोक्षी-कुर्वन्न-तुष्टि-हेत्वभावात्तुष्यत्य् एवेत्यर्थः।  
-तस्मिन् काले
-योग-सिद्धिर् भवतीति शेषः।
+॥6.20॥ द्वि-विधः समाधिः संप्रज्ञातो ऽसंप्रज्ञातश् च ध्येयैकाकार-सत्त्व-वृत्तिर् भेदेन कथंचिज्ज्ञायमाना संप्रज्ञातः समाधिः कथम् अपि पृथग् अज्ञायमाना सैव सत्त्व-वृत्तिर् असंप्रज्ञातः समाधिः तत्र सामान्येन समाधिलक्षणमभिधाया-संप्रज्ञातस्य समाधेरधुना लक्षणं विवक्षन्नाह **एवम् इति।** काले समाध्युपलक्षिते। एव कारस् तुष्यतीत्यनेन संबध्यते। चकारस्य संबन्धम् आह **यस्मिंश्चेति।**
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जिस कालमें समाधिद्वारा अति निर्मल ( स्वच्छ ) हुए अन्तःकरणसे परम चैतन्य ज्योतिःस्वरूप आत्माका साक्षात् करता हुआ वह अपने आपमें ही संतुष्ट हो जाता है तृप्ति लाभ कर लेता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कालस् तु पूर्ववत्। कर्म-कारकत्वेन निर्दिष्टमात्मानं तत्-पदार्थत्वेन व्याचष्टे **परम् इति।** आत्मनीत्य् अस्य त्वं-पदार्थ-विषयत्वम् आह **स्व एवेति।** परमात्मानं प्रतीच्येव तद् भावेनापरोक्षी-कुर्वन्न-तुष्टि-हेत्वभावात्तुष्यत्य् एवेत्यर्थः। तस्मिन् काले योग-सिद्धिर् भवतीति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -161,5 +147,4 @@ When thought is quiescent, restrained by the practice of Yoga; when, seeing the 
 तत्-पद-लक्ष्यं परमात्मानं त्वं-पद-लक्ष्ये प्रत्यगात्मन्य-प्रतिबद्धापरोक्षतया पश्यंस्तुष्यति अखण्डानन्द-भरितो भवति तदा मत्-स्वरूपो भवतीत्यर्थः ।  
 ऽजीवात्म-परमात्मैक्यावस्था त्रि-पुटि-रहिता परमानन्द-स्वरूपा शुद्धचैतन्यात्मिका समाधिःऽ इति श्रुतेः ।  
 आत्मनि तुष्यतीति यद् उक्तं तद्विवृणोति—
-</details>
 </details>

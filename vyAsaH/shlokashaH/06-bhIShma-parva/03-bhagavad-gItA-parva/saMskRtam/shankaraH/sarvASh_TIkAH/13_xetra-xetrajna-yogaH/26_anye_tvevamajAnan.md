@@ -6,64 +6,85 @@ title = "26 अन्ये त्वेवमजानन्तः"
 
 ॥13.26॥ --,**अन्ये तु** एषु विकल्पेषु अन्यतरेणापि **एवं** यथोक्तम् आत्मानम् **अजानन्तः अन्येभ्यः** आचार्येभ्यः **श्रुत्वा**  
 इदम् एव चिन्तयत इति उक्ताः **उपासते**  
-श्रद्-दधानाः सन्तः चिन्तयन्ति।  
-**ते ऽपि च अतितरन्त्य् एव** अतिक्रामन्त्य् एव **मृत्युम्;** मृत्यु-युक्तं संसारम् इत्य् एतत्।  
-**श्रुति-परायणाः** श्रुतिः श्रवणं परम् अयनं गमनं मोक्ष-मार्ग-प्रवृत्तौ परं साधनं येषां ते श्रुति-परायणाः केवल-परोपदेश-प्रमाणाः स्वयं विवेक-रहिताः इत्य् अभिप्रायः।  
-किमु वक्तव्यम् प्रमाणं प्रति स्वतन्त्राः विवेकिनः मृत्युम् अतितरन्ति इति अभिप्रायः॥  
-क्षेत्रज्ञेश्वरैकत्व-विषयं ज्ञानं मोक्ष-साधनम् यज्ज्ञात्वामृतम् अश्नुते इत्य् उक्तम्; तत् कस्मात् हेतोर् इति;  
-तद्धेतुप्रदर्शनार्थं श्लोकः आरभ्यते --,
-</details>
+श्रद्-दधानाः सन्तः चिन्तयन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.26॥ --,**अन्ये तु** एषु विकल्पेषु अन्यतरेणापि **एवं** यथोक्तम् आत्मानम् **अजानन्तः अन्येभ्यः** आचार्येभ्यः **श्रुत्वा** इदमेव चिन्तयत इति उक्ताः **उपासते** श्रद्दधानाः सन्तः चिन्तयन्ति। **तेऽपि च अतितरन्त्येव** अतिक्रामन्त्येव **मृत्युम्;** मृत्युयुक्तं संसारम् इत्येतत्। **श्रुतिपरायणाः** श्रुतिः श्रवणं परम् अयनं गमनं मोक्षमार्गप्रवृत्तौ परं साधनं येषां ते श्रुतिपरायणाः केवलपरोपदेशप्रमाणाः स्वयं विवेकरहिताः इत्यभिप्रायः। किमु वक्तव्यम् प्रमाणं प्रति स्वतन्त्राः विवेकिनः मृत्युम् अतितरन्ति इति अभिप्रायः॥ क्षेत्रज्ञेश्वरैकत्वविषयं ज्ञानं मोक्षसाधनम् यज्ज्ञात्वामृतमश्नुते इत्युक्तम्; तत् कस्मात् हेतोरिति; तद्धेतुप्रदर्शनार्थं श्लोकः आरभ्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.26 Anye tu, others again; ajanantah, who do not know the Self as
-described above; evam, thus, even in one of these alternative ways;
-upasate, take to thinking, take to reflection, being imbued with faith;
-srutva, after hearing; anyhyah, from others, from the teachers, having
-been told, 'Think only of this.' Te api ca, they, too; sruti-parayanah,
-who are devoted to hearing, to whom hearing is the supreme course, the
-best discipline for starting on the path to Liberation, i.e., those who,
-themselves lacking in discrimination, accept only others' advice as most
-authoritative; eva, certainly; ati-taranti, overcome; mrtyum, death,
-i.e. the mundane existence which is fraught with death. The implication
-is; It goes without saying that those discriminating people who are
-idenpendent in the application of the valid means of knowledge, cross
-over death. That the knowledge of the identity of the Knower of the
-field and God leads to Liberation has been stated in, '৷৷.by realizing
-which one attains Immortality' (12). For what reason is it so; To point
-out that reason the (next) verse is begun:
+13.26 Anye tu, others again; ajanantah, who do not know the Self as described above; evam, thus, even in one of these alternative ways; upasate, take to thinking, take to reflection, being imbued with faith; srutva, after hearing; anyhyah, from others, from the teachers, having been told, 'Think only of this.' Te api ca, they, too; sruti-parayanah, who are devoted to hearing, to whom hearing is the supreme course, the best discipline for starting on the path to Liberation, i.e., those who, themselves lacking in discrimination, accept only others' advice as most authoritative; eva, certainly; ati-taranti, overcome; mrtyum, death, i.e. the mundane existence which is fraught with death.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.26॥ अन्य कई एक साधकजन उपर्युक्त विकल्पोंमेंसे किसी एकके भी द्वारा
-पूर्वोक्त आत्मतत्त्वको न जानते हुए अन्य आचार्योंसे सुनकर -- उनकी ऐसी
-आज्ञा पाकर कि तुम इसीका चिन्तन किया करो उपासना करते हैं -- श्रद्धापूर्वक
-चिन्तन करते हैं। वे केवल सुननेके परायण हुए पुरुष भी अर्थात् जिनके मतमें
-श्रवण करना ही मोक्षमार्गसम्बन्धी प्रवृत्तिमें परम आश्रय -- गति; परम साधन
-है; ऐसे केवल अन्य आचार्योंके उपदेशको ही प्रमाण माननेवाले; स्वयं विवेकहीन
-श्रुतिपरायण पुरुष भी मृत्युको यानी मृत्युयुक्त संसारको निःसंन्देह पार कर
-जाते हैं। फिर प्रमाण करनेमें जो स्वतन्त्र हैं वे विवेकी पुरुष
-मृत्युयुक्त संसारसे तर जाते हैं; इसमें तो कहना ही क्या है यह अभिप्राय
-है।  
-  
-,
+॥13.26॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.25॥ अधमतमानधिकारिणो मोक्षमार्गे प्रवृत्तिं प्रतिलम्भयति -- **अन्ये
-त्विति।** आचार्याधीनां श्रुतिमेवाभिनयति -- **इदमिति।** उपासनमेव विवृणोति
--- **श्रद्दधाना इति।** परोपदेशात्प्रवृत्तानामपि प्रवृत्तेः,साफल्यमाह --
-**तेऽपीति।** तेषां मुख्याधिकारित्वं व्यावर्तयति -- **श्रुतीति।**
-तेऽपीत्यपिना सूचितमर्थमाह -- **किमिति।**
+॥13.25॥ अधमतमानधिकारिणो मोक्षमार्गे प्रवृत्तिं प्रतिलम्भयति -- **अन्ये त्विति।** आचार्याधीनां श्रुतिमेवाभिनयति -- **इदमिति।** उपासनमेव विवृणोति -- **श्रद्दधाना इति।**
+
+</details>
+
+</details>
+
+  
+**ते ऽपि च अतितरन्त्य् एव** अतिक्रामन्त्य् एव **मृत्युम्;** मृत्यु-युक्तं संसारम् इत्य् एतत्।   
+**श्रुति-परायणाः** श्रुतिः श्रवणं परम् अयनं गमनं मोक्ष-मार्ग-प्रवृत्तौ परं साधनं येषां ते श्रुति-परायणाः केवल-परोपदेश-प्रमाणाः स्वयं विवेक-रहिताः इत्य् अभिप्रायः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The implication is; It goes without saying that those discriminating people who are idenpendent in the application of the valid means of knowledge, cross over death. That the knowledge of the identity of the Knower of the field and God leads to Liberation has been stated in, '৷৷.by realizing which one attains Immortality' (12).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अन्य कई एक साधकजन उपर्युक्त विकल्पोंमेंसे किसी एकके भी द्वारा पूर्वोक्त आत्मतत्त्वको न जानते हुए अन्य आचार्योंसे सुनकर -- उनकी ऐसी आज्ञा पाकर कि तुम इसीका चिन्तन किया करो उपासना करते हैं -- श्रद्धापूर्वक चिन्तन करते हैं। वे केवल सुननेके परायण हुए पुरुष भी अर्थात् जिनके मतमें श्रवण करना ही मोक्षमार्गसम्बन्धी प्रवृत्तिमें परम आश्रय -- गति; परम साधन है; ऐसे केवल अन्य आचार्योंके उपदेशको ही प्रमाण माननेवाले; स्वयं विवेकहीन श्रुतिपरायण पुरुष भी मृत्युको यानी मृत्युयुक्त संसारको निःसंन्देह पार कर जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परोपदेशात्प्रवृत्तानामपि प्रवृत्तेः,साफल्यमाह -- **तेऽपीति।**
+
+</details>
+
+</details>
+
+  
+किमु वक्तव्यम् प्रमाणं प्रति स्वतन्त्राः विवेकिनः मृत्युम् अतितरन्ति इति अभिप्रायः॥   
+क्षेत्रज्ञेश्वरैकत्व-विषयं ज्ञानं मोक्ष-साधनम् यज्ज्ञात्वामृतम् अश्नुते इत्य् उक्तम्; तत् कस्मात् हेतोर् इति;  
+तद्धेतुप्रदर्शनार्थं श्लोकः आरभ्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For what reason is it so; To point out that reason the (next) verse is begun:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर प्रमाण करनेमें जो स्वतन्त्र हैं वे विवेकी पुरुष मृत्युयुक्त संसारसे तर जाते हैं; इसमें तो कहना ही क्या है यह अभिप्राय है।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषां मुख्याधिकारित्वं व्यावर्तयति -- **श्रुतीति।** तेऽपीत्यपिना सूचितमर्थमाह -- **किमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -188,5 +209,4 @@ Whatever being is born, the unmoving or the moving, know thou, O best of the Bha
 अपि शब्दात् प्रमाण-ज्ञान-कुशला मृत्युम् अतिक्रामन्तीति किमु वक्तव्यम् इति द्योत्यते ।  
 ‘यज्ज्ञात्वा मोक्ष्यसे ऽशुभात्’ इति क्षेत्रज्ञ-याथात्म्य-ज्ञानं मोक्ष-साधनमित्युक्तम्; तन्निवर्त्यः संसारः  
 कस्मात् संभूत इत्य् आकाङ्क्षायां क्षेत्रक्षेत्रज्ञयाथात्म्याज्ञानादित्याचष्टे-
-</details>
 </details>

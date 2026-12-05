@@ -4,38 +4,54 @@ title = "19 मूढग्राहेणात्मनो"
 
 <details><summary>शङ्करः</summary>
 
-॥17.19॥ --,**मूढग्राहेण** अविवेकनिश्चयेन **आत्मनः पीडया यत् क्रियते तपः परस्य उत्सादनार्थं** विनाशार्थं **वा; तत् तामसं** तपः **उदाहृतम्**॥ इदानीं दानत्रैविध्यम् उच्यते --,
-</details>
+॥17.19॥ --,**मूढग्राहेण** अविवेकनिश्चयेन **आत्मनः पीडया यत् क्रियते तपः परस्य उत्सादनार्थं** विनाशार्थं **वा; तत् तामसं** तपः **उदाहृतम्**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.19॥ --,**मूढग्राहेण** अविवेकनिश्चयेन **आत्मनः पीडया यत् क्रियते तपः परस्य उत्सादनार्थं** विनाशार्थं **वा; तत् तामसं** तपः **उदाहृतम्**॥ इदानीं दानत्रैविध्यम् उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.19 Yat, that; tapah, austerity; which is kriyate, under-taken;
-mudha-grahena, with a foolish intent, with a conviction arising out of
-non-discriminating; pidaya, causing pain; atmanah, to oneself (to one's
-body etc.); va, or; utsadanartham, for the destruction; parasya, of
-another; tat, that; is udahrtam, said to be; an austerity tamasam, born
-of tamas. Now the classification of charity is being spoken of:
+17.19 Yat, that; tapah, austerity; which is kriyate, under-taken; mudha-grahena, with a foolish intent, with a conviction arising out of non-discriminating; pidaya, causing pain; atmanah, to oneself (to one's body etc.); va, or; utsadanartham, for the destruction; parasya, of another; tat, that; is udahrtam, said to be; an austerity tamasam, born of tamas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.19॥ जो तप अपने शरीरको पीड़ा पहुँचाकर या दूसरेका बुरा करनेके लिये
-मूढ़तापूर्वक आग्रहसे अर्थात् अज्ञानपूर्वक निश्चयसे किया जाता है; वह
-तामसी तप कहा गया है।
+॥17.19॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.19॥ तामसं तपः संगृह्णाति -- **मूढेति।** मूढोऽत्यन्ताविवेकी तस्य
-ग्राहो नामाग्रहोऽभिनिवेशस्तेनेत्याह -- **अविवेकेति।** आत्मनः स्वस्य
-देहादेरित्यर्थः।
+॥17.19॥ तामसं तपः संगृह्णाति -- **मूढेति।**
+
+</details>
+
+</details>
+
+इदानीं दानत्रैविध्यम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now the classification of charity is being spoken of:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो तप अपने शरीरको पीड़ा पहुँचाकर या दूसरेका बुरा करनेके लिये मूढ़तापूर्वक आग्रहसे अर्थात् अज्ञानपूर्वक निश्चयसे किया जाता है; वह तामसी तप कहा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मूढोऽत्यन्ताविवेकी तस्य ग्राहो नामाग्रहोऽभिनिवेशस्तेनेत्याह -- **अविवेकेति।** आत्मनः स्वस्य देहादेरित्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -96,5 +112,4 @@ That austerity which is practised out of a foolish notion, with self-torture, or
 मूढेति ।  
 मूढ-ग्राहो ऽविवेकिनिश्चयः, तेन मूढग्राहेणात्मनः पीडया परस्योत्सादनार्थं नाशनाथं वा यत् क्रियते तत्-तपः ताम-समुदाहृतम् ।  
 दानस्यापि त्रैविध्यं यत् प्रतिज्ञातं तत्र सात्त्विकं दानं संक्षिपति—
-</details>
 </details>

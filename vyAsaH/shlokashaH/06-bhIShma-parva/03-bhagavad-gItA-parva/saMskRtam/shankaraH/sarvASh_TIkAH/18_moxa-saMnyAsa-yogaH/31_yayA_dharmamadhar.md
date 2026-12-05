@@ -6,44 +6,29 @@ title = "31 यया धर्ममधर्मम्"
 
 ॥18.31॥ --,**यया धर्मं** शास्त्र-चोदितम् **अधर्मं च** तत्-प्रतिषिद्धं **कार्यं च अकार्यम् एव च** पूर्वोक्ते एव कार्याकार्ये **  
 अयथावत्** न यथावत् सर्वतः निर्णयेन न **प्रजानाति; बुद्धिः सा पार्थ; राजसी**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.31॥ --,**यया धर्मं** शास्त्रचोदितम् **अधर्मं च** तत्प्रतिषिद्धं **कार्यं च अकार्यमेव च** पूर्वोक्ते एव कार्याकार्ये **अयथावत्** न यथावत् सर्वतः निर्णयेन न **प्रजानाति; बुद्धिः सा पार्थ; राजसी**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.31 O Partha, sa, that; buddhih, intellect; is rajasi, born of rajas;
-yaya, with which; prajanati, one understands; ayathavat, wrongly, not
-truly, not by discerning it from all points of view; dharmam, virtue, as
-prescribed by the scritpures; and adharmam, vice, what is prohibited by
-them; \[By dharma and adharma are implied the seen and the unseen
-results of actions as revealed by the scriptures; karya and akarya
-respectively refer to the actual doing of what ought to be done and the
-not doing of what ought not to be done.\] ca eva, as also; karyam, what
-ought to be done; and akaryam, what ought not to be done-those very
-'duty' and 'what is not duty' as stated earlier.
+18.31 O Partha, sa, that; buddhih, intellect; is rajasi, born of rajas; yaya, with which; prajanati, one understands; ayathavat, wrongly, not truly, not by discerning it from all points of view; dharmam, virtue, as prescribed by the scritpures; and adharmam, vice, what is prohibited by them; \[By dharma and adharma are implied the seen and the unseen results of actions as revealed by the scriptures; karya and akarya respectively refer to the actual doing of what ought to be done and the not doing of what ought not to be done.\] ca eva, as also; karyam, what ought to be done; and akaryam, what ought not to be done-those very 'duty' and 'what is not duty' as stated earlier.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.31॥ हे पार्थ जिस बुद्धिके द्वारा मनुष्य शास्त्रविहित धर्मको और
-शास्त्रप्रतिषिद्ध अधर्मको; एवं पूर्वोक्त कर्तव्य और अकर्तव्यको;
-यथार्थरूपसे -- सर्वतोभावसे निर्णयपूर्वक; नहीं जानता; वह बुद्धि राजसी है।
+॥18.31॥ हे पार्थ जिस बुद्धिके द्वारा मनुष्य शास्त्रविहित धर्मको और शास्त्रप्रतिषिद्ध अधर्मको; एवं पूर्वोक्त कर्तव्य और अकर्तव्यको; यथार्थरूपसे -- सर्वतोभावसे निर्णयपूर्वक; नहीं जानता; वह बुद्धि राजसी है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.31॥ कार्याकार्ययोर् धर्माधर्माभ्यां पौनरुक्त्यं परिहरति --
-**पूर्वोक्ते इति।** पूर्वश्लोके कार्याकार्य-शब्दाभ्यां
-दृष्टादृष्टार्थानां कर्मणां करणाकरणे निर्दिष्टे तयोरेवात्रापि ग्रहान् न
-धर्माधर्माभ्यां पूर्व-पर्यायाभ्यां गतार्थतेत्यर्थः।  
-या (सा) बुद्धिर् यया
-बुद्ध्या बोद्धा निर्णयेन न जानातीत्यर्थः।
+॥18.31॥ कार्याकार्ययोर् धर्माधर्माभ्यां पौनरुक्त्यं परिहरति -- **पूर्वोक्ते इति।** पूर्वश्लोके कार्याकार्य-शब्दाभ्यां दृष्टादृष्टार्थानां कर्मणां करणाकरणे निर्दिष्टे तयोरेवात्रापि ग्रहान् न धर्माधर्माभ्यां पूर्व-पर्यायाभ्यां गतार्थतेत्यर्थः। या (सा) बुद्धिर् यया बुद्ध्या बोद्धा निर्णयेन न जानातीत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -100,5 +85,4 @@ That by which one wrongly understands dharma and a-dharma, and also what ought t
 ययेति ।  
 हे पार्थ ! पुमान्यया बुद्ध्या शास्त्र-चोदितं धर्मं शास्त्रप्रतिषिद्धमधर्मं च कर्तव्यं कार्यं चाकर्तव्यमकार्यम् एव च अयथावत् संदेहास्पदत्वेन प्रजानाति सा बुद्धिः राजसी ।  
 तामसबुद्धिमाह—
-</details>
 </details>

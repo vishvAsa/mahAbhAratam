@@ -4,90 +4,81 @@ title = "52 यदा ते"
 
 <details><summary>शङ्करः</summary>
 
-॥2.52॥  
+॥2.52॥   
   
 **यदा** यस्मिन् काले **ते** तव **मोह-कलिलं** मोहात्मकम् अविवेक-रूपं कालुष्यं  
 येन आत्मानात्म-विवेक-बोधं कलुषीकृत्य विषयं प्रत्यन्तःकरणं प्रवर्तते  
-तत् तव **बुद्धिः व्यतितरिष्यति** व्यतिक्रमिष्यति अतिशुद्ध-भावम् आपत्स्यते इत्य् अर्थः।  
-**तदा** तस्मिन् काले **गन्तासि** प्राप्स्यसि **निर्वेदं** वैराग्यं **श्रोतव्यस्य श्रुतस्य च** तदा श्रोतव्यं श्रुतं च ते निष्फलं प्रतिभातीत्यभिप्रायः॥  
-मोह-कलिलात्यय-द्वारेण लब्धात्म-विवेकज-प्रज्ञः कदा कर्मयोग-जं फलं परमार्थ-योगम् अवाप्स्यामीति चेत् तत् श्रृणु
-</details>
+तत् तव **बुद्धिः व्यतितरिष्यति** व्यतिक्रमिष्यति अतिशुद्ध-भावम् आपत्स्यते इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.52॥  
-  
-**यदा** यस्मिन्काले **ते** तव **मोहकलिलं** मोहात्मकमविवेकरूपं कालुष्यं येन आत्मानात्मविवेकबोधं कलुषीकृत्य विषयं प्रत्यन्तःकरणं प्रवर्तते तत् तव **बुद्धिः व्यतितरिष्यति** व्यतिक्रमिष्यति अतिशुद्धभावमापत्स्यते इत्यर्थः। **तदा** तस्मिन् काले **गन्तासि** प्राप्स्यसि **निर्वेदं** वैराग्यं **श्रोतव्यस्य श्रुतस्य च** तदा श्रोतव्यं श्रुतं च ते निष्फलं प्रतिभातीत्यभिप्रायः॥  
-मोहकलिलात्ययद्वारेण लब्धात्मविवेकजप्रज्ञः कदा कर्मयोगजं फलं परमार्थयोगमवाप्स्यामीति चेत् तत् श्रृणु
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.52 When is attained that wisdom which arises from the purification of
-the mind brought about by the pursuit of (karma-) yoga; This is being
-stated: Yada, when, \[Yada: when maturity of discrimination is
-attained.\] at the time when; te, your; buddhih, mind; vyatitarisyati,
-will go beyond, cross over; moha-kalilam, the turbidity of delusion, the
-dirt in the form of delusion, in the form of non-discrimination, which,
-after confounding one's understanding about the distinction between the
-Self and the not-Self, impels the mind towards objects that is to say,
-when your mind will attain the state of purity; tada, then, \[Tada:
-then, when the mind, becoming purified, leads to the rise of
-discrimination, which in turn matures into detachment.\] at that time;
-gantasi, you will acire; nirvedam, despassion; for srotavyasya, what has
-to be heard; ca, and; srutasya, what has been heard. The idea implied is
-that, at that time what has to be heard and what has been heard \[What
-has to be heard৷৷.has been heard, i.e. the scriptures other than those
-relating to Self-knowledge. When discrimination referred to above gets
-matured, then the fruitlessness of all things other than Self-knowledge
-becomes apparent.\] becomes fruitless.
+2.52 When is attained that wisdom which arises from the purification of the mind brought about by the pursuit of (karma-) yoga; This is being stated: Yada, when, \[Yada: when maturity of discrimination is attained.\] at the time when; te, your; buddhih, mind; vyatitarisyati, will go beyond, cross over; moha-kalilam, the turbidity of delusion, the dirt in the form of delusion, in the form of non-discrimination, which, after confounding one's understanding about the distinction between the Self and the not-Self, impels the mind towards objects that is to say, when your mind will attain the state of purity; tada, then, \[Tada: then, when the mind, becoming purified, leads to the rise of discrimination, which in turn matures into detachment.\] at that time; gantasi, you will acire; nirvedam, despassion; for srotavyasya, what has to be heard; ca, and; srutasya, what has been heard.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.52॥ योगानुष्ठानजनित सत्त्वशुद्धिसे उत्पन्न हुई बुद्धि कब प्राप्त
-होती है इसपर कहते हैं  
-  
-जब तेरी बुद्धि मोहकलिलको अर्थात् जिसके द्वारा आत्मानात्मके
-विवेकविज्ञानको कलुषित करके अन्तःकरण विषयोंमें प्रवृत्त किया जाता है उस
-मोहात्मक अविवेककालिमाको उल्लङ्घन कर जायगी अर्थात् जब तेरी बुद्धि बिल्कुल
-शुद्ध हो जायगी।  
-तब उस समय तू सुननेयोग्यसे और सुने हुएसे वैराग्यको प्राप्त हो जायगा।
-अर्थात् तब तेरे लिये सुननेयोग्य और सुने हुए ( सब विषय ) निष्फल हो जायँगे
-यह अभिप्राय है।
+॥2.52॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.52॥ यस्मिन् कर्मणि क्रियमाणे परमार्थ-दर्शन-लक्षणा बुद्धिर् उद्देश्यतया
-युज्यते तस्मात् कर्मणः सकाशादितरत्-कर्म
-तथा-विधोद्देश्य-भूत-बुद्धि-संबन्ध-विधुरमतिशयेन निष्कृष्यते ततश् च
-परमार्थ-बुद्धि-मुद्देश्यत्वेनाश्रित्य कर्मानुष्ठातव्यं
-परिच्छिन्न-फलान्तरम् उद्दिश्य तद् अनुष्ठाने कार्पण्य-प्रसङ्गात् किञ्च
-परमार्थ-बुद्धि-मुद्देश्यम् आश्रित्य  
-कर्मानुतिष्ठतः करण-शुद्धि-द्वारा
-परमार्थ-दर्शन-सिद्धौ जीवत्य् एव देहे सुकृतादि हित्वा मोक्षमधिगच्छति।  
-तथाच
-परमार्थ-दर्शन-लक्षण-योगार्थं मनो धारयितव्यं योग-शब्दितं हि
-परमार्थ-दर्शनम् उद्देश्यतया कर्मस्व् अनुतिष्ठतो नैपुण्यम् इष्यते यदि च
-परमार्थ-दर्शनम् उद्दिश्य तद् युताः सन्तः समारभेरन्कर्माणि तदा
-तद् अनुष्ठान-जनित-बुद्धि-शुद्ध्या ज्ञानिनो भूत्वा कर्म-जं फलं परित्यज्य
-निर्मुक्त-बन्धना मुक्ति-भाजो भवन्तीत्येवम् अस्मिन् पक्षे श्लोक-त्रयाक्षराणि
-व्याख्यातव्यानि।  
-यथोक्त-बुद्धि-प्राप्ति-कालं प्रश्न-पूर्वकं प्रकटयति
-**योगेति।** श्रुतं श्रोतव्यं दृष्टं द्रष्टव्यम् इत्यादौ
-फलाभिलाष-प्रतिबन्धान्नोक्ता बुद्धिरुदेष्य्-अतीत्याशङ्क्याह **यद् एति।**
-विवेक-परिपाकावस्था काल-शब्देनोच्यते।  
-कालुष्यस्य दोष-पर्यवसायित्वं
-दर्शयन्विशिनष्टि **येनेति।** तद् अनर्थ-रूपं कालुष्यं तवेत्य् अन्वयार्थं
-पुनर्-वचनम्।  
-बुद्धि-शुद्धि-फलस्य विवेकस्य प्राप्त्या वैराग्यप्राप्तिं
-दर्शयति **तद् एति।** अध्यात्म-शास्त्रातिरिक्तं शास्त्रं श्रोतव्यादि-शब्देन
-गृह्यते।  
-उक्तं वैराग्यम् एव स्फोरयति **श्रोतव्यम् इति।** यथोक्त-विवेक-सिद्धौ
-सर्वस्मिन्ननात्म-विषये नैष्फल्यं प्रतिभातीत्यर्थः।
+॥2.52॥ यस्मिन् कर्मणि क्रियमाणे परमार्थ-दर्शन-लक्षणा बुद्धिर् उद्देश्यतया युज्यते तस्मात् कर्मणः सकाशादितरत्-कर्म तथा-विधोद्देश्य-भूत-बुद्धि-संबन्ध-विधुरमतिशयेन निष्कृष्यते ततश् च परमार्थ-बुद्धि-मुद्देश्यत्वेनाश्रित्य कर्मानुष्ठातव्यं परिच्छिन्न-फलान्तरम् उद्दिश्य तद् अनुष्ठाने कार्पण्य-प्रसङ्गात् किञ्च परमार्थ-बुद्धि-मुद्देश्यम् आश्रित्य  
+कर्मानुतिष्ठतः करण-शुद्धि-द्वारा परमार्थ-दर्शन-सिद्धौ जीवत्य् एव देहे सुकृतादि हित्वा मोक्षमधिगच्छति।
+
+</details>
+
+</details>
+
+  
+**तदा** तस्मिन् काले **गन्तासि** प्राप्स्यसि **निर्वेदं** वैराग्यं **श्रोतव्यस्य श्रुतस्य च** तदा श्रोतव्यं श्रुतं च ते निष्फलं प्रतिभातीत्यभिप्रायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+योगानुष्ठानजनित सत्त्वशुद्धिसे उत्पन्न हुई बुद्धि कब प्राप्त होती है इसपर कहते हैं  
+  
+जब तेरी बुद्धि मोहकलिलको अर्थात् जिसके द्वारा आत्मानात्मके विवेकविज्ञानको कलुषित करके अन्तःकरण विषयोंमें प्रवृत्त किया जाता है उस मोहात्मक अविवेककालिमाको उल्लङ्घन कर जायगी अर्थात् जब तेरी बुद्धि बिल्कुल शुद्ध हो जायगी। तब उस समय तू सुननेयोग्यसे और सुने हुएसे वैराग्यको प्राप्त हो जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथाच परमार्थ-दर्शन-लक्षण-योगार्थं मनो धारयितव्यं योग-शब्दितं हि परमार्थ-दर्शनम् उद्देश्यतया कर्मस्व् अनुतिष्ठतो नैपुण्यम् इष्यते यदि च परमार्थ-दर्शनम् उद्दिश्य तद् युताः सन्तः समारभेरन्कर्माणि तदा तद् अनुष्ठान-जनित-बुद्धि-शुद्ध्या ज्ञानिनो भूत्वा कर्म-जं फलं परित्यज्य निर्मुक्त-बन्धना मुक्ति-भाजो भवन्तीत्येवम् अस्मिन् पक्षे श्लोक-त्रयाक्षराणि व्याख्यातव्यानि। यथोक्त-बुद्धि-प्राप्ति-कालं प्रश्न-पूर्वकं प्रकटयति **योगेति।** श्रुतं श्रोतव्यं दृष्टं द्रष्टव्यम् इत्यादौ फलाभिलाष-प्रतिबन्धान्नोक्ता बुद्धिरुदेष्य्-अतीत्याशङ्क्याह **यद् एति।** विवेक-परिपाकावस्था काल-शब्देनोच्यते। कालुष्यस्य दोष-पर्यवसायित्वं दर्शयन्विशिनष्टि **येनेति।** तद् अनर्थ-रूपं कालुष्यं तवेत्य् अन्वयार्थं पुनर्-वचनम्। बुद्धि-शुद्धि-फलस्य विवेकस्य प्राप्त्या वैराग्यप्राप्तिं दर्शयति **तद् एति।**
+
+</details>
+
+</details>
+
+  
+मोह-कलिलात्यय-द्वारेण लब्धात्म-विवेकज-प्रज्ञः कदा कर्मयोग-जं फलं परमार्थ-योगम् अवाप्स्यामीति चेत् तत् श्रृणु
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea implied is that, at that time what has to be heard and what has been heard \[What has to be heard৷৷.has been heard, i.e. the scriptures other than those relating to Self-knowledge. When discrimination referred to above gets matured, then the fruitlessness of all things other than Self-knowledge becomes apparent.\] becomes fruitless.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् तब तेरे लिये सुननेयोग्य और सुने हुए ( सब विषय ) निष्फल हो जायँगे यह अभिप्राय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अध्यात्म-शास्त्रातिरिक्तं शास्त्रं श्रोतव्यादि-शब्देन गृह्यते। उक्तं वैराग्यम् एव स्फोरयति **श्रोतव्यम् इति।** यथोक्त-विवेक-सिद्धौ सर्वस्मिन्ननात्म-विषये नैष्फल्यं प्रतिभातीत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -328,5 +319,4 @@ When thy mind shall cross beyond the mire of delusion, then wilt thou attain to 
 अन्यथा 'कर्तरि कर्म-व्यतिहारे' (पा०सू० १।३।१४) इत्यनेनाऽऽत्मने पद-प्रसङ्गात्।  
 एवं निर्वेद-प्राप्ति-योग्यं कालं प्रदर्श्य  
 तद् उत्तरं योग-प्राप्ति-कालं प्रदर्शयति
-</details>
 </details>

@@ -10,84 +10,58 @@ title = "49 असक्तबुद्धिः सर्वत्र"
 यस्मात् निष्क्रिय-ब्रह्मात्म-संबोधात् सः निष्कर्मा  
 तस्य भावः नैष्कर्म्यम्; नैष्कर्म्यं च तत् सिद्धिश् च सा नैष्कर्म्य-सिद्धिः; निष्कर्मत्वस्य वा निष्क्रियात्म-रूपावस्थान-लक्षणस्य सिद्धिः निष्पत्तिः;  
 तां नैष्कर्म्यसिद्धिं **परमां** प्रकृष्टां कर्मज-सिद्धि-विलक्षणां सद्यो मुक्त्य्-अवस्थान-रूपां संन्यासेन सम्यग्-दर्शनेन  
-तत्-पूर्वकेण वा सर्व-कर्म-संन्यासेन अधिगच्छति प्राप्नोति।  
-तथा च उक्तम् -- सर्व-कर्माणि मनसा संन्य् अस्य नैव कुर्वन्न कारयन्नास् ते (गीता 5।13) इति॥  
-पूर्वोक्तेन स्व-कर्मानुष्ठानेन ईश्वराभ्यर्चन-रूपेण  
-जनितां प्राग्-उक्त-लक्षणां सिद्धिं प्राप्तस्य उत्पन्नात्म-विवेक-ज्ञानस्य केवलात्म-ज्ञान-निष्ठा-रूपा नैष्कर्म्य-लक्षणा सिद्धिः  
-येन क्रमेण भवति; तत् वक्तव्यम् इति आह --,
-</details>
+तत्-पूर्वकेण वा सर्व-कर्म-संन्यासेन अधिगच्छति प्राप्नोति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.49॥ -- **असक्तबुद्धिः** असक्ता सङ्गरहिता बुद्धिः अन्तःकरणं यस्य सः असक्तबुद्धिः **सर्वत्र** पुत्रदारादिषु आसक्तिनिमित्तेषु; **जितात्मा** जितः वशीकृतः आत्मा अन्तःकरणं यस्य सः जितात्मा; **विगतस्पृहः** विगता स्पृहा तृष्णा देहजीवितभोगेषु यस्मात् सः विगतस्पृहः; यः एवंभूतः आत्मज्ञः सः **नैष्कर्म्यसिद्धिं** निर्गतानि कर्माणि यस्मात् निष्क्रियब्रह्मात्मसंबोधात् सः निष्कर्मा तस्य भावः नैष्कर्म्यम्; नैष्कर्म्यं च तत् सिद्धिश्च सा नैष्कर्म्यसिद्धिः; निष्कर्मत्वस्य वा निष्क्रियात्मरूपावस्थानलक्षणस्य सिद्धिः निष्पत्तिः; तां नैष्कर्म्यसिद्धिं **परमां** प्रकृष्टां कर्मजसिद्धिविलक्षणां सद्योमुक्त्यवस्थानरूपां संन्यासेन सम्यग्दर्शनेन तत्पूर्वकेण वा सर्वकर्मसंन्यासेन अधिगच्छति प्राप्नोति। तथा च उक्तम् -- सर्वकर्माणि मनसा संन्यस्य नैव कुर्वन्न कारयन्नास्ते (गीता 5।13) इति॥ पूर्वोक्तेन स्वकर्मानुष्ठानेन ईश्वराभ्यर्चनरूपेण जनितां प्रागुक्तलक्षणां सिद्धिं प्राप्तस्य उत्पन्नात्मविवेकज्ञानस्य केवलात्मज्ञाननिष्ठारूपा नैष्कर्म्यलक्षणा सिद्धिः येन क्रमेण भवति; तत् वक्तव्यमिति आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.49 Asakta-buddhih, he whose intellect, the internal organ, remains
-unattached; sarvatra, to everything, with regard to son, wife and others
-who are the cuases of attachment; jitatma, who has conered his internal
-organs; and vigata-sprhah, who is desireless, whose thirst for his body,
-life and objects of enjoyment have been eradicated;-he who is such a
-knower of the Self, adhigaccahti, attains; sannyasena, through
-monasticism, through perfect knowledge or through renunciation of all
-actions preceded by this knowledge; the paramam, supreme, most
-excellent; naiskarmya-siddhim, perfection consisting in the state of one
-free from duties. One is said to be free from duties from whom duties
-have daparted as a result of realizing that the actionless Brahman is
-his Self; his state is naiskarmyam. That siddhi (perfection) which is
-this naiskarmya is naiskarmya-siddhi. Or, this phrase means 'achievement
-of naiskarmya', i.e., achievement of the state of remaining established
-in one's own real nature as the actionless Self-which is different from
-the success arising from Karma (-yoga), and is of the form of being
-established in the state of immediate Liberation. Accordingly has it
-been said, '৷৷.having given up all actions mentally,৷৷.without doing or
-causing (others) to do anything at all' (5.13). The stages through which
-one who has attained success-which has the aforesaid characteristics and
-which arises from the performance of one's own duties mentioned earlier
-as worship of God-, and in whom has arisen discriminative knowledge,
-achieves perfection-in the form of exclusive adherence to Knowledge of
-the Self and consisting in the state of one free from duties-have to be
-stated. With this is view the Lord says:
+18.49 Asakta-buddhih, he whose intellect, the internal organ, remains unattached; sarvatra, to everything, with regard to son, wife and others who are the cuases of attachment; jitatma, who has conered his internal organs; and vigata-sprhah, who is desireless, whose thirst for his body, life and objects of enjoyment have been eradicated;-he who is such a knower of the Self, adhigaccahti, attains; sannyasena, through monasticism, through perfect knowledge or through renunciation of all actions preceded by this knowledge; the paramam, supreme, most excellent; naiskarmya-siddhim, perfection consisting in the state of one free from duties. One is said to be free from duties from whom duties have daparted as a result of realizing that the actionless Brahman is his Self; his state is naiskarmyam. That siddhi (perfection) which is this naiskarmya is naiskarmya-siddhi. Or, this phrase means 'achievement of naiskarmya', i.e., achievement of the state of remaining established in one's own real nature as the actionless Self-which is different from the success arising from Karma (-yoga), and is of the form of being established in the state of immediate Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.49॥ ज्ञाननिष्ठाकी योग्यताप्राप्तिरूप जो कर्मजनित सिद्धि कही गयी है;
-उसकी फलभूत ज्ञाननिष्ठारूप नैष्कर्म्यसिद्धि भी कही जानी चाहिये। इसलिये
-अगला श्लोक आरम्भ किया जाता है --, जो सर्वत्र असक्तबुद्धि है -- पुत्र;
-स्त्री आदि जो आसक्तिके स्थान हैं; उन सबमें जिसका अन्तःकरण आसक्तिसे --
-प्रीतिसे रहित हो चुका है। जो जितात्मा है -- जिसका आत्मा यानी अन्तःकरण
-जीता हुआ है अर्थात् वशमें किया हुआ है। जो स्पृहारहित है -- शरीर; जीवन और
-भोगोंमें भी जिसकी स्पृहा -- तृष्णा नष्ट हो गयी है। जो ऐसा आत्मज्ञानी है;
-वह परम नैष्कर्म्यसिद्धिको ( प्राप्त करता है )। निष्क्रिय ब्रह्म ही आत्मा
-है यह ज्ञान होनेके कारण जिसके सर्वकर्म निवृत्त हो गये हैं वह निष्कर्मा
-है। उसके भावका नाम नैष्कर्म्य है और निष्कर्मतारूप सिद्धिका नाम
-नैष्कर्म्यसिद्धि है। अथवा निष्क्रिय आत्मस्वरूपसे स्थित होनारूप
-निष्कर्मताका सिद्ध होना ही नैष्कर्म्यसिद्धि है। ऐसी जो कर्मजनित सिद्धिसे
-विलक्षण और सद्योमुक्तिमें स्थित होनारूप उत्तम सिद्धि है; उसको संन्यासके
-द्वारा; यानी यथार्थ ज्ञानसे अथवा ज्ञानपूर्वक सर्वकर्मसंन्यासके द्वारा;
-लाभ करता है ऐसा ही कहा भी है कि सब कर्मोंको मनसे छोड़कर न करता हुआ और न
-करवाता हुआ रहता है।
+॥18.49॥ ज्ञाननिष्ठाकी योग्यताप्राप्तिरूप जो कर्मजनित सिद्धि कही गयी है; उसकी फलभूत ज्ञाननिष्ठारूप नैष्कर्म्यसिद्धि भी कही जानी चाहिये। इसलिये अगला श्लोक आरम्भ किया जाता है --, जो सर्वत्र असक्तबुद्धि है -- पुत्र; स्त्री आदि जो आसक्तिके स्थान हैं; उन सबमें जिसका अन्तःकरण आसक्तिसे -- प्रीतिसे रहित हो चुका है। जो जितात्मा है -- जिसका आत्मा यानी अन्तःकरण जीता हुआ है अर्थात् वशमें किया हुआ है। जो स्पृहारहित है -- शरीर; जीवन और भोगोंमें भी जिसकी स्पृहा -- तृष्णा नष्ट हो गयी है। जो ऐसा आत्मज्ञानी है; वह परम नैष्कर्म्यसिद्धिको ( प्राप्त करता है )। निष्क्रिय ब्रह्म ही आत्मा है यह ज्ञान होनेके कारण जिसके सर्वकर्म निवृत्त हो गये हैं वह निष्कर्मा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.49॥ विदुषः सर्वकर्मत्यागेऽपि नाविदुषस्तथेत्युक्तम्;
-इदानीमुक्तमनूद्यानन्तरश्लोकतात्पर्यमाह -- **या च** **कर्मजेति।**
-चोऽवधारणार्थो भिन्नक्रमो वक्तव्य इत्यत्र संबध्यते।
-साधनान्युपदिशन्नैष्कर्म्यसिद्धिं व्यपदिशति -- **असक्तेति।**
-पुत्रादिविषये चेतसः सङ्गाभावेऽपि तस्यास्वाधीनत्वमाशङ्क्याह --
-**जितात्मेति।** असक्तिमुक्त्वा स्पृहाभावं वदता
-पुनरुक्तिरिष्टेत्याशङ्क्याह -- **देहेति।** उक्तमनूद्य तत्फलं लम्भयति --
-**य एवमिति।** कर्मणां निर्गतौ हेतुमाह -- **निष्क्रियेति।**
-सम्यग्ज्ञानार्थत्वेन नैष्कर्म्यसिद्धिशब्दं व्याख्यायार्थान्तरमाह --
-**नैष्कर्म्यस्येति।** प्रकर्षमेव प्रकटयति -- **कर्मजेति।** संन्यासस्य
-श्रुतिस्मृत्योः सम्यग्दर्शनत्वाप्रसिद्धेरयुक्तं तादात्म्यमित्याशङ्क्य
-पक्षान्तरमाह -- **तत्पूर्वकेणेति।** संन्यासान्नैष्कर्म्यप्राप्तिरित्यत्र
-वाक्योपक्रमानुकूल्यमाह -- **तथाचेति।**
+॥18.49॥ विदुषः सर्वकर्मत्यागेऽपि नाविदुषस्तथेत्युक्तम्; इदानीमुक्तमनूद्यानन्तरश्लोकतात्पर्यमाह -- **या च** **कर्मजेति।** चोऽवधारणार्थो भिन्नक्रमो वक्तव्य इत्यत्र संबध्यते। साधनान्युपदिशन्नैष्कर्म्यसिद्धिं व्यपदिशति -- **असक्तेति।** पुत्रादिविषये चेतसः सङ्गाभावेऽपि तस्यास्वाधीनत्वमाशङ्क्याह -- **जितात्मेति।** असक्तिमुक्त्वा स्पृहाभावं वदता पुनरुक्तिरिष्टेत्याशङ्क्याह -- **देहेति।**
+
+</details>
+
+</details>
+
+  
+तथा च उक्तम् -- सर्व-कर्माणि मनसा संन्य् अस्य नैव कुर्वन्न कारयन्नास् ते (गीता 5।13) इति॥   
+पूर्वोक्तेन स्व-कर्मानुष्ठानेन ईश्वराभ्यर्चन-रूपेण  
+जनितां प्राग्-उक्त-लक्षणां सिद्धिं प्राप्तस्य उत्पन्नात्म-विवेक-ज्ञानस्य केवलात्म-ज्ञान-निष्ठा-रूपा नैष्कर्म्य-लक्षणा सिद्धिः  
+येन क्रमेण भवति; तत् वक्तव्यम् इति आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Accordingly has it been said, '৷৷.having given up all actions mentally,৷৷.without doing or causing (others) to do anything at all' (5.13). The stages through which one who has attained success-which has the aforesaid characteristics and which arises from the performance of one's own duties mentioned earlier as worship of God-, and in whom has arisen discriminative knowledge, achieves perfection-in the form of exclusive adherence to Knowledge of the Self and consisting in the state of one free from duties-have to be stated. With this is view the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उसके भावका नाम नैष्कर्म्य है और निष्कर्मतारूप सिद्धिका नाम नैष्कर्म्यसिद्धि है। अथवा निष्क्रिय आत्मस्वरूपसे स्थित होनारूप निष्कर्मताका सिद्ध होना ही नैष्कर्म्यसिद्धि है। ऐसी जो कर्मजनित सिद्धिसे विलक्षण और सद्योमुक्तिमें स्थित होनारूप उत्तम सिद्धि है; उसको संन्यासके द्वारा; यानी यथार्थ ज्ञानसे अथवा ज्ञानपूर्वक सर्वकर्मसंन्यासके द्वारा; लाभ करता है ऐसा ही कहा भी है कि सब कर्मोंको मनसे छोड़कर न करता हुआ और न करवाता हुआ रहता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तमनूद्य तत्फलं लम्भयति -- **य एवमिति।** कर्मणां निर्गतौ हेतुमाह -- **निष्क्रियेति।** सम्यग्ज्ञानार्थत्वेन नैष्कर्म्यसिद्धिशब्दं व्याख्यायार्थान्तरमाह -- **नैष्कर्म्यस्येति।** प्रकर्षमेव प्रकटयति -- **कर्मजेति।** संन्यासस्य श्रुतिस्मृत्योः सम्यग्दर्शनत्वाप्रसिद्धेरयुक्तं तादात्म्यमित्याशङ्क्य पक्षान्तरमाह -- **तत्पूर्वकेणेति।** संन्यासान्नैष्कर्म्यप्राप्तिरित्यत्र वाक्योपक्रमानुकूल्यमाह -- **तथाचेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -266,5 +240,4 @@ He whose reason is not attached anywhere, whose self is subdued, from whom desir
 निष्क्रिय-ब्रह्मात्म-प्रबोधान्निर्गतानि  
 कर्माणि यस्मात् स निष्कर्मा, तस्य भावो नैष्कर्म्यं च तन्-निष्क्रिय-ब्रह्मात्म-स्वरूपावस्थान-लक्षणा सिद्धिश् च तां नैष्कर्म्यसिद्धिं कर्मज-सिद्धेः परमां सर्व-कर्म-संन्यासेनाधिगच्छति, विदेहमुक्तो भवतीत्यर्थः ।  
 एवं-भूतस्य परमहंसस्य निष्ठां निगमयति—सिद्धिमिति षड्भिः ।
-</details>
 </details>

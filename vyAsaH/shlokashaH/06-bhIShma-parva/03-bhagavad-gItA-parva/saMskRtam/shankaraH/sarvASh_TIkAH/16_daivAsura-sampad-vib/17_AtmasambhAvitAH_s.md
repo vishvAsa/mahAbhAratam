@@ -4,45 +4,51 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 
 <details><summary>शङ्करः</summary>
 
-॥16.17॥ --,**आत्म-संभाविताः** सर्व-गुण-विशिष्टतया आत्मनैव संभाविताः आत्म-संभाविताः; न साधुभिः।  
-**स्तब्धाः** अप्रणतात्मानः।  
-**धन-मानमदान्विताः** धन-निमित्तः मानः मदश् च; ताभ्यां धन-मानमदाभ्याम् अन्विताः।  
-**यजन्ते नाम-यज्ञैः** नाम-मात्रैः यज्ञैः **ते दम्भेन** धर्म-ध्वजितया **अविधि-पूर्वकं** विधिविहिताङ्गेति-कर्तव्यता-रहितम्॥
-</details>
+॥16.17॥ --,**आत्म-संभाविताः** सर्व-गुण-विशिष्टतया आत्मनैव संभाविताः आत्म-संभाविताः; न साधुभिः।   
+**स्तब्धाः** अप्रणतात्मानः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.17॥ --,**आत्मसंभाविताः** सर्वगुणविशिष्टतया आत्मनैव संभाविताः आत्मसंभाविताः; न साधुभिः। **स्तब्धाः** अप्रणतात्मानः। **धनमानमदान्विताः** धननिमित्तः मानः मदश्च; ताभ्यां धनमानमदाभ्याम् अन्विताः। **यजन्ते नामयज्ञैः** नाममात्रैः यज्ञैः **ते दम्भेन** धर्मध्वजितया **अविधिपूर्वकं** विधिविहिताङ्गेतिकर्तव्यतारहितम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.17 Atma-sambhavitah, self-conceited, considering themselves by
-themselves to be possessed of good alities-not considered to be so by
-holy men; stabdhah, haughty, having minds that are not humble;
-dhana-mana-mada-anvitah, filled with (anvita) the pride (mana) and
-intoxication (mada) of wealth (dhana); te, they; yajnate, perform
-sacrifices; namayajnaih, which are so in name only; dambhena, with
-ostentation, with religious hypocricy; avidhi-purvakam, regardless of
-the injunctions-without subsidiary rites and proper methods of
-performance as enjoined.
+16.17 Atma-sambhavitah, self-conceited, considering themselves by themselves to be possessed of good alities-not considered to be so by holy men; stabdhah, haughty, having minds that are not humble; dhana-mana-mada-anvitah, filled with (anvita) the pride (mana) and intoxication (mada) of wealth (dhana); te, they; yajnate, perform sacrifices; namayajnaih, which are so in name only; dambhena, with ostentation, with religious hypocricy; avidhi-purvakam, regardless of the injunctions-without subsidiary rites and proper methods of performance as enjoined.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.17॥ और वे अपने आपको सर्वगुणसम्पन्न मानकर; आप ही अपनेको बड़ा
-माननेवाले; साधु पुरुषोंद्वारा श्रेष्ठ न माने हुए; स्तब्ध -- विनयरहित;
-धनमानमदान्वित -- धनहेतुक मान और मदसे युक्त पुरुष; पाखण्डसे; अर्थात्
-धर्मध्वजीपनसे; अविधिपूर्वक -- विहित अंगकी कर्तव्यताके ज्ञानसे रहित केवल
-नाममात्रके यज्ञोंद्वारा पूजन किया करते हैं।
+॥16.17॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.17॥ ननु तेषामपि केषांचिद्वैदिके कर्मणि यागदानादौ
-प्रवृत्ति-प्रतिपत्तेर् अयुक्तं वैतरण्यादौ पतनम् इति चेत्तत्राह -- **आत्मेति।**
+॥16.17॥
+
+</details>
+
+</details>
+
+  
+**धन-मानमदान्विताः** धन-निमित्तः मानः मदश् च; ताभ्यां धन-मानमदाभ्याम् अन्विताः।   
+**यजन्ते नाम-यज्ञैः** नाम-मात्रैः यज्ञैः **ते दम्भेन** धर्म-ध्वजितया **अविधि-पूर्वकं** विधिविहिताङ्गेति-कर्तव्यता-रहितम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और वे अपने आपको सर्वगुणसम्पन्न मानकर; आप ही अपनेको बड़ा माननेवाले; साधु पुरुषोंद्वारा श्रेष्ठ न माने हुए; स्तब्ध -- विनयरहित; धनमानमदान्वित -- धनहेतुक मान और मदसे युक्त पुरुष; पाखण्डसे; अर्थात् धर्मध्वजीपनसे; अविधिपूर्वक -- विहित अंगकी कर्तव्यताके ज्ञानसे रहित केवल नाममात्रके यज्ञोंद्वारा पूजन किया करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु तेषामपि केषांचिद्वैदिके कर्मणि यागदानादौ प्रवृत्ति-प्रतिपत्तेर् अयुक्तं वैतरण्यादौ पतनम् इति चेत्तत्राह -- **आत्मेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -134,5 +140,4 @@ Self-honored, stubborn, filled with the pride and intoxication of wealth, they p
 तथा नाम-यज्ञैः वाचारम्भण-पर्यवसानैः यजन्ते ।  
 तादृश-यज्ञ-फलं रौरवादावनुभवन्तीत्यर्थः ।  
 आसुरवैदिकानामविधि-पूर्वकत्वम् एव प्रपञ्चयति—
-</details>
 </details>

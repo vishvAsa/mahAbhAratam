@@ -4,79 +4,102 @@ title = "50 बुद्धियुक्तो जहातीह"
 
 <details><summary>शङ्करः</summary>
 
-॥2.50॥  
+॥2.50॥   
   
 **बुद्धि-युक्तः** कर्म-समत्व-विषयया बुद्ध्या युक्तः बुद्धि-युक्तः सः **जहाति** परित्यजति **इह** अस्मिन् लोके  
 उभे **सुकृत-दुष्कृते** पुण्य-पापे सत्त्व-शुद्धि-ज्ञान-प्राप्ति-द्वारेण यतः **  
-तस्मात्** समत्व-बुद्धि**योगाय युज्यस्व** घटस्व।  
-**योगो** हि **कर्मसु कौशलम्** स्वधर्माख्येषु  
-कर्मसु वर्तमानस्य या सिद्ध्यसिद्ध्योः समत्व-बुद्धिः ईश्वरार्पित-चेतस्तया तत् कौशलं कुशल-भावः।  
-तद् धि कौशलं यत् बन्धन-स्वभावान्यपि कर्माणि समत्व-बुद्ध्या स्वभावात् निवर्तन्ते।  
-तस्मात् समत्व-बुद्धि-युक्तो भव त्वम्॥  
-यस्मात्
-</details>
+तस्मात्** समत्व-बुद्धि**योगाय युज्यस्व** घटस्व।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.50॥  
-  
-**बुद्धियुक्तः** कर्मसमत्वविषयया बुद्ध्या युक्तः बुद्धियुक्तः सः **जहाति** परित्यजति **इह** अस्मिन् लोके उभे **सुकृतदुष्कृते** पुण्यपापे सत्त्वशुद्धिज्ञानप्राप्तिद्वारेण यतः **तस्मात्** समत्वबुद्धि**योगाय युज्यस्व** घटस्व। **योगो** हि **कर्मसु कौशलम्** स्वधर्माख्येषु कर्मसु वर्तमानस्य या सिद्ध्यसिद्ध्योः समत्वबुद्धिः ईश्वरार्पितचेतस्तया तत् कौशलं कुशलभावः। तद्धि कौशलं यत् बन्धनस्वभावान्यपि कर्माणि समत्वबुद्ध्या स्वभावात् निवर्तन्ते। तस्मात्समत्वबुद्धियुक्तो भव त्वम्॥  
-यस्मात्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.50 Listen to the result that one possessed of the wisdom of eanimity
-attains by performing one's own duties: Buddhi-yuktah, possessed of
-wisdom, possessed of the wisdom of eanimity; since one jahati, rejects;
-iha, here, in this world; ubhe, both; sukrta-duskrte, virtue and vice
-(righteousness and unrighteousness), through the purification of the
-mind and acisition of Knowledge; tasmat, therefore; yujyasva, devote
-yourself; yogaya, to (Karma-) yoga, the wisdom of eanimity. For Yoga is
-kausalam, skilfulness; karmasu, in action. Skilfulness means the
-attitude of the skilful, the wisdom of eanimity with regard to one's
-success and failure while engaged in actions (karma) called one's own
-duties (sva-dharma) with the mind dedicated to God. That indeed is
-skilfulness which, through eanimity, makes actions that by their very
-nature bind give up their nature! Therefore, be you devoted to the
-wisdom of eanimity.
+2.50 Listen to the result that one possessed of the wisdom of eanimity attains by performing one's own duties: Buddhi-yuktah, possessed of wisdom, possessed of the wisdom of eanimity; since one jahati, rejects; iha, here, in this world; ubhe, both; sukrta-duskrte, virtue and vice (righteousness and unrighteousness), through the purification of the mind and acisition of Knowledge; tasmat, therefore; yujyasva, devote yourself; yogaya, to (Karma-) yoga, the wisdom of eanimity.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.50॥ समत्वबुद्धिसे युक्त होकर स्वधर्माचरण करनेवाला पुरुष जिस फलको
-पाता है वह सुन  
-  
-समत्वयोगविषयक बुद्धिसे युक्त हुआ पुरुष अन्तःकरणकी शुद्धिके और
-ज्ञानप्राप्तिके द्वारा सुकृतदुष्कृतको पुण्यपाप दोनोंको यहीं त्याग देता
-है इसी लोकमें कर्मबन्धनसे मुक्त हो जाता है। इसलिये तू समत्वबुद्धिरूप
-योगकी प्राप्तिके लिये यत्न कर चेष्टा कर।  
-क्योंकि योग ही तो कर्मोंमें कुशलता है अर्थात् स्वधर्मरूप कर्ममें लगे हुए
-पुरुषका जो ईश्वरसमर्पित बुद्धिसे उत्पन्न हुआ सिद्धिअसिद्धिविषयक समत्वभाव
-है वही कुशलता है।  
-यही इसमें कौशल है कि स्वभावसे ही बन्धन करनेवाले जो कर्म हैं वे भी समत्व
-बुद्धिके प्रभावसे अपने स्वभावको छोड़ देते हैं अतः तू समत्वबुद्धिसे युक्त
-हो।
+॥2.50॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.50॥ पूर्वोक्तसमत्वबुद्धियुक्तस्य स्वधर्मानुष्ठाने प्रवृत्तस्य किं
-स्यादित्याशङ्क्याह **समत्वेति।** बुद्धियुक्तः स्वधर्माख्यं
-कर्मानुतिष्ठन्निति शेषः। बुद्धियोगस्य फलवत्त्वे फलितमाह **तस्मादिति।**
-पूर्वार्धं व्याचष्टे **बुद्धीत्यादिना।** ननु समत्वबुद्धिमात्रान्न
-पुण्यपापनिवृत्तिर्युक्ता परमार्थदर्शनवतस्तन्निवृत्तिप्रसिद्धेरिति तत्राह
-**सत्त्वेति।** उत्तरार्धं व्याचष्टे **तस्मादिति।** स्वधर्ममनुतिष्ठतो
-यथोक्तयोगार्थं किमर्थं मनो योजनीयमित्याशङ्क्याह **योगो हीति।** तर्हि
-यथोक्तयोगसामर्थ्यादेव दर्शितफलसिद्धेरनास्था स्वधर्मानुष्ठाने
-प्राप्तेत्याशङ्क्याह **स्वधर्माख्येष्विति।** ईश्वरार्पितचेतस्तया
-कर्मसु वर्तमानस्यानुष्ठाननिष्ठस्य या यथोक्ता बुद्धिस्तत्तेषु कौशलमिति
-योजना। कर्मणां बन्धस्वभावत्वात्तदनुष्ठाने बन्धानुबन्धः स्यादित्याशङ्क्य
-कौशलमेव विशदयति **तद्धीति।** समत्वबुद्धेरेवं फलत्वे स्थिते
-फलितमुपसंहरति **तस्मादिति।  
+॥2.50॥ पूर्वोक्तसमत्वबुद्धियुक्तस्य स्वधर्मानुष्ठाने प्रवृत्तस्य किं स्यादित्याशङ्क्याह **समत्वेति।**
+
+</details>
+
+</details>
+
+  
+**योगो** हि **कर्मसु कौशलम्** स्वधर्माख्येषु  
+कर्मसु वर्तमानस्य या सिद्ध्यसिद्ध्योः समत्व-बुद्धिः ईश्वरार्पित-चेतस्तया तत् कौशलं कुशल-भावः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For Yoga is kausalam, skilfulness; karmasu, in action. Skilfulness means the attitude of the skilful, the wisdom of eanimity with regard to one's success and failure while engaged in actions (karma) called one's own duties (sva-dharma) with the mind dedicated to God.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+समत्वबुद्धिसे युक्त होकर स्वधर्माचरण करनेवाला पुरुष जिस फलको पाता है वह सुन  
+  
+समत्वयोगविषयक बुद्धिसे युक्त हुआ पुरुष अन्तःकरणकी शुद्धिके और ज्ञानप्राप्तिके द्वारा सुकृतदुष्कृतको पुण्यपाप दोनोंको यहीं त्याग देता है इसी लोकमें कर्मबन्धनसे मुक्त हो जाता है। इसलिये तू समत्वबुद्धिरूप योगकी प्राप्तिके लिये यत्न कर चेष्टा कर।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बुद्धियुक्तः स्वधर्माख्यं कर्मानुतिष्ठन्निति शेषः। बुद्धियोगस्य फलवत्त्वे फलितमाह **तस्मादिति।** पूर्वार्धं व्याचष्टे **बुद्धीत्यादिना।** ननु समत्वबुद्धिमात्रान्न पुण्यपापनिवृत्तिर्युक्ता परमार्थदर्शनवतस्तन्निवृत्तिप्रसिद्धेरिति तत्राह **सत्त्वेति।** उत्तरार्धं व्याचष्टे **तस्मादिति।** स्वधर्ममनुतिष्ठतो यथोक्तयोगार्थं किमर्थं मनो योजनीयमित्याशङ्क्याह **योगो हीति।** तर्हि यथोक्तयोगसामर्थ्यादेव दर्शितफलसिद्धेरनास्था स्वधर्मानुष्ठाने प्राप्तेत्याशङ्क्याह **स्वधर्माख्येष्विति।** ईश्वरार्पितचेतस्तया कर्मसु वर्तमानस्यानुष्ठाननिष्ठस्य या यथोक्ता बुद्धिस्तत्तेषु कौशलमिति योजना।
+
+</details>
+
+</details>
+
+  
+तद् धि कौशलं यत् बन्धन-स्वभावान्यपि कर्माणि समत्व-बुद्ध्या स्वभावात् निवर्तन्ते।   
+तस्मात् समत्व-बुद्धि-युक्तो भव त्वम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That indeed is skilfulness which, through eanimity, makes actions that by their very nature bind give up their nature!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि योग ही तो कर्मोंमें कुशलता है अर्थात् स्वधर्मरूप कर्ममें लगे हुए पुरुषका जो ईश्वरसमर्पित बुद्धिसे उत्पन्न हुआ सिद्धिअसिद्धिविषयक समत्वभाव है वही कुशलता है। यही इसमें कौशल है कि स्वभावसे ही बन्धन करनेवाले जो कर्म हैं वे भी समत्व बुद्धिके प्रभावसे अपने स्वभावको छोड़ देते हैं अतः तू समत्वबुद्धिसे युक्त हो।
+
+</details>
+
+</details>
+
+  
+यस्मात्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, be you devoted to the wisdom of eanimity.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मणां बन्धस्वभावत्वात्तदनुष्ठाने बन्धानुबन्धः स्यादित्याशङ्क्य कौशलमेव विशदयति **तद्धीति।** समत्वबुद्धेरेवं फलत्वे स्थिते फलितमुपसंहरति **तस्मादिति।  
 **
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -213,5 +236,4 @@ He who is endued with wisdom casts off here both good deeds and bad deeds. Where
 अतः सदा योग-युक्तो भवेत्य् अर्थः ।  
 पूर्वश्लोक-चतुर्थ-पादोक्तार्था-विष्करणाय  
 कर्मणो मोक्ष-साधनत्वं विशिनष्टि—
-</details>
 </details>

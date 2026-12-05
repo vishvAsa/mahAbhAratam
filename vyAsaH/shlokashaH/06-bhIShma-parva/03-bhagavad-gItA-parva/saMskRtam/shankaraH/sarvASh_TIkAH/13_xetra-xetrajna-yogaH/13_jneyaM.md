@@ -4,335 +4,506 @@ title = "13 ज्ञेयं"
 
 <details><summary>शङ्करः</summary>
 
-॥13.13॥ --,**ज्ञेयं** ज्ञातव्यं **यत् तत् प्रवक्ष्यामि** प्रकर्षेण यथावत् वक्ष्यामि।  
+॥13.13॥ --,**ज्ञेयं** ज्ञातव्यं **यत् तत् प्रवक्ष्यामि** प्रकर्षेण यथावत् वक्ष्यामि।   
 किं फलं तत् इति प्ररोचनेन श्रोतुः अभिमुखीकरणाय आह -- **यत्** ज्ञेयं **ज्ञात्वा  
-अमृतम्** अमृतत्वम् **अश्नुते;** न पुनः म्रियते इत्य् अर्थः।  
-**अनादिमत्** आदिः अस्य अस्तीति आदिमत्; न आदिमत् अनादिमत् किं तत् **परं** निरतिशयं **ब्रह्म;** ज्ञेयम् इति प्रकृतम्॥  
-अत्र केचित् अनादि मत्परम् इति पदं छिन्दन्ति; बहुव्रीहिणा उक्ते अर्थे मतुपः आनर्थक्यम् अनिष्टं स्यात् इति।  
-अर्थ-विशेषं च दर्शयन्ति -- अहं वासुदेवाख्या परा शक्तिः यस्य तत् मत्परम् इति।  
-सत्यम् एवम् अपुनर् उक्तं स्यात्; अर्थः चेत् संभवति।  
-न तु अर्थः संभवति; ब्रह्मणः सर्व-विशेष-प्रतिषेधेनैव विजिज्ञापयिषितत्वात् न सत्तन्नासदुच्यते इति।  
-विशिष्ट-शक्तिमत्त्व-प्रदर्शनं विशेष-प्रतिषेधश् च इति विप्रतिषिद्धम्।  
-तस्मात् मतुपः बहुव्रीहिणा समानार्थत्वे ऽपि प्रयोगः श्लोक-पूरणार्थः॥  
-अमृतत्व-फलं ज्ञेयं मया उच्यते इति प्ररोचनेन अभिमुखी-कृत्य आह -- **न सत् तत्** ज्ञेयमुच्यते  
-इति न अपि **असत्** तत् उच्यते॥  
-  
-ननु महता परिकर-बन्धेन कण्ठरवेण उद्धुष्य  
-ज्ञेयं प्रवक्ष्यामि इति; अननुरूपमुक्तं न सत्तन्नासदुच्यते इति।  
-न; अनुरूपम् एव उक्तम्।  
-कथम् सर्वासु हि उपनिषत्सु ज्ञेयं ब्रह्म नेति नेति (बृह0 उ₀ 4।4।22) अस्थूलम् अनणु (बृह0 उ₀ 3।3।8) इत्यादि-विशेष-प्रतिषेधेनैव निर्दिश्यते;  
-न इदं तत् इति; वाचः अगोचरत्वात्॥  
-ननु न तद् अस्ति; यद्वस्तु अस्ति-शब्देन नोच्यते।  
-अथ अस्ति-शब्देन नोच्यते; नास्ति तत् ज्ञेयम्।  
-विप्रतिषिद्धं च -- ज्ञेयं तत् ; अस्ति-शब्देन नोच्यते इति च।  
-न तावन्नास्ति; नास्ति-बुद्ध्य्-अविषयत्वात्॥  
-ननु सर्वाः बुद्धयः अस्ति-नास्ति-बुद्ध्य्-अनुगताः एव।  
-तत्र एवं सति ज्ञेयम् अपि अस्ति-बुद्ध्य्-अनुगत-प्रत्यय-विषयं वा स्यात्; नास्ति-बुद्ध्य्-अनुगत-प्रत्यय-विषयं वा स्यात्।  
-न; अतीन्द्रियत्वेन उभय-बुद्ध्य्-अनुगत-प्रत्यया विषयत्वात्।  
-यद् धि इन्द्रिय-गम्यं वस्तु घटादिकम्; तत् अस्ति-बुद्ध्य्-अनुगत-प्रत्यय-विषयं वा स्यात्; नास्ति-बुद्ध्य्-अनुगत-प्रत्यय-विषयं वा स्यात्।  
-इदं तु ज्ञेयम् अतीन्द्रियत्वेन शब्दैक-प्रमाण-गम्यत्वात् न घटादि-वत् उभय-बुद्ध्य्-अनुगत-प्रत्यय-विषयम् इत्य्-अतः  
-न सत्तन्नासत् इति उच्यते॥  
-  
-यत् तु उक्तम् -- विरुद्धमुच्यते; ज्ञेयं तत् न सत्तन्नासदुच्यते  
-इति -- न विरुद्धम्; अन्यद् एव तद् विदितादथो अविदिताद् अधि (के0 उ₀ 1।3) इति श्रुतेः।  
-श्रुतिर् अपि विरुद्धार्था इति चेत् -- यथा यज्ञाय शालाम् आरभ्य  
-यद्यमुष्मिल्ँ लोके ऽस्ति वा न वेति (तै0 सं0 6।1।1) इत्य्-एवम् इति चेत्; न विदिताविदिताभ्याम् अन्यत्व-श्रुतेः अवश्य-विज्ञेयार्थ-प्रतिपादन-परत्वात् यद्यमुष्मिन् इत्यादि तु विधिशेषः अर्थ-वादः।  
-उपपत्तेश् च सदसद्-आदि-शब्दैः ब्रह्म नोच्यते इति।  
-सर्वो हि शब्दः अर्थ-प्रकाशनाय प्रयुक्तः; श्रूयमाणश् च श्रोतृभिः; जाति-क्रिया-गुण-संबन्ध-द्वारेण संकेत-ग्रहण-सव्यपेक्षः  
-अर्थं प्रत्याययति न अन्यथा; अदृष्टत्वात्।  
-तत् यथा --  
-गौः अश्वः इति वा जातितः;  
-पचति पठति इति वा क्रियातः;  
-शुक्लः कृष्णः इति वा गुणतः;  
-धनी गोमान् इति वा संबन्धतः।  
-न तु ब्रह्म जातिमत्; अतः न सद्-आदि-शब्द-वाच्यम्।  
-नापि गुणवत्; येन गुण-शब्देन उच्येत; निर्गुणत्वात्।  
-नापि क्रिया-शब्द-वाच्यं निष्क्रियत्वात् "निष्कलं निष्क्रियं शान्तम्" (श्वे0 उ₀ 6।19) इति श्रुतेः।  
-न च संबन्धी; एकत्वात्।  
-अद्वयत्वात् अविषयत्वात् आत्मत्वाच् च  
-न केनचित् शब्देन उच्यते इति युक्तम्  
-"यतो वाचो निवर्तन्ते" (तै0 उ₀ 2।4।9) इत्यादि-श्रुतिभिश् च॥ 
-
-सच्छब्दप्रत्यया विषयत्वात् असत्त्वाशङ्कायां ज्ञेयस्य सर्व-प्राणि-करणोपाधि-द्वारेण  
-तद् अस्तित्वं प्रतिपादयन् तद् आशङ्का-निवृत्त्य्-अर्थम् आह
---,
-</details>
+अमृतम्** अमृतत्वम् **अश्नुते;** न पुनः म्रियते इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.13॥ --,**ज्ञेयं** ज्ञातव्यं **यत् तत् प्रवक्ष्यामि** प्रकर्षेण यथावत् वक्ष्यामि। किं फलं तत् इति प्ररोचनेन श्रोतुः अभिमुखीकरणाय आह -- **यत्** ज्ञेयं **ज्ञात्वा अमृतम्** अमृतत्वम् **अश्नुते;** न पुनः म्रियते इत्यर्थः। **अनादिमत्** आदिः अस्य अस्तीति आदिमत्; न आदिमत् अनादिमत् किं तत् **परं** निरतिशयं **ब्रह्म;** ज्ञेयम् इति प्रकृतम्॥ अत्र केचित् अनादि मत्परम् इति पदं छिन्दन्ति; बहुव्रीहिणा उक्ते अर्थे मतुपः आनर्थक्यम् अनिष्टं स्यात् इति। अर्थविशेषं च दर्शयन्ति -- अहं वासुदेवाख्या परा शक्तिः यस्य तत् मत्परम् इति। सत्यमेवमपुनरुक्तं स्यात्; अर्थः चेत् संभवति। न तु अर्थः संभवति; ब्रह्मणः सर्वविशेषप्रतिषेधेनैव विजिज्ञापयिषितत्वात् न सत्तन्नासदुच्यते इति। विशिष्टशक्तिमत्त्वप्रदर्शनं विशेषप्रतिषेधश्च इति विप्रतिषिद्धम्। तस्मात् मतुपः बहुव्रीहिणा समानार्थत्वेऽपि प्रयोगः श्लोकपूरणार्थः॥ अमृतत्वफलं ज्ञेयं मया उच्यते इति प्ररोचनेन अभिमुखीकृत्य आह -- **न सत् तत्** ज्ञेयमुच्यते इति न अपि **असत्** तत् उच्यते॥  
-  
-ननु महता परिकरबन्धेन कण्ठरवेण उद्धुष्य ज्ञेयं प्रवक्ष्यामि इति; अननुरूपमुक्तं न सत्तन्नासदुच्यते इति। न; अनुरूपमेव उक्तम्। कथम् सर्वासु हि उपनिषत्सु ज्ञेयं ब्रह्म नेति नेति (बृह0 उ₀ 4।4।22) अस्थूलमनणु (बृह0 उ₀ 3।3।8) इत्यादिविशेषप्रतिषेधेनैव निर्दिश्यते; न इदं तत् इति; वाचः अगोचरत्वात्॥ ननु न तदस्ति; यद्वस्तु अस्तिशब्देन नोच्यते। अथ अस्तिशब्देन नोच्यते; नास्ति तत् ज्ञेयम्। विप्रतिषिद्धं च -- ज्ञेयं तत् ; अस्तिशब्देन नोच्यते इति च। न तावन्नास्ति; नास्तिबुद्ध्यविषयत्वात्॥ ननु सर्वाः बुद्धयः अस्तिनास्तिबुद्ध्यनुगताः एव। तत्र एवं सति ज्ञेयमपि अस्तिबुद्ध्यनुगतप्रत्ययविषयं वा स्यात्; नास्तिबुद्ध्यनुगतप्रत्ययविषयं वा स्यात्। न; अतीन्द्रियत्वेन उभयबुद्ध्यनुगतप्रत्ययाविषयत्वात्। यद्धि इन्द्रियगम्यं वस्तु घटादिकम्; तत् अस्तिबुद्ध्यनुगतप्रत्ययविषयं वा स्यात्; नास्तिबुद्ध्यनुगतप्रत्ययविषयं वा स्यात्। इदं तु ज्ञेयम् अतीन्द्रियत्वेन शब्दैकप्रमाणगम्यत्वात् न घटादिवत् उभयबुद्ध्यनुगतप्रत्ययविषयम् इत्यतः न सत्तन्नासत् इति उच्यते॥  
-  
-यत्तु उक्तम् -- विरुद्धमुच्यते; ज्ञेयं तत् न सत्तन्नासदुच्यते इति -- न विरुद्धम्; अन्यदेव तद्विदितादथो अविदितादधि (के0 उ₀ 1।3) इति श्रुतेः। श्रुतिरपि विरुद्धार्था इति चेत् -- यथा यज्ञाय शालामारभ्य यद्यमुष्मिल्ँ लोकेऽस्ति वा न वेति (तै0 सं0 6।1।1) इत्येवमिति चेत्; न विदिताविदिताभ्यामन्यत्वश्रुतेः अवश्यविज्ञेयार्थप्रतिपादनपरत्वात् यद्यमुष्मिन् इत्यादि तु विधिशेषः अर्थवादः। उपपत्तेश्च सदसदादिशब्दैः ब्रह्म नोच्यते इति। सर्वो हि शब्दः अर्थप्रकाशनाय प्रयुक्तः; श्रूयमाणश्च श्रोतृभिः; जातिक्रियागुणसंबन्धद्वारेण संकेतग्रहणसव्यपेक्षः अर्थं प्रत्याययति न अन्यथा; अदृष्टत्वात्।  
-तत् यथा --  
-गौः अश्वः इति वा जातितः;  
-पचति पठति इति वा क्रियातः;  
-शुक्लः कृष्णः इति वा गुणतः;  
-धनी गोमान् इति वा संबन्धतः।  
-न तु ब्रह्म जातिमत्; अतः न सदादिशब्दवाच्यम्।  
-नापि गुणवत्; येन गुणशब्देन उच्येत; निर्गुणत्वात्। नापि क्रियाशब्दवाच्यं निष्क्रियत्वात् "निष्कलं निष्क्रियं शान्तम्" (श्वे0 उ₀ 6।19) इति श्रुतेः। न च संबन्धी; एकत्वात्। अद्वयत्वात् अविषयत्वात् आत्मत्वाच्च  
-न केनचित् शब्देन उच्यते इति युक्तम्  
-"यतो वाचो निवर्तन्ते" (तै0 उ₀ 2।4।9) इत्यादिश्रुतिभिश्च॥ 
-
-सच्छब्दप्रत्ययाविषयत्वात् असत्त्वाशङ्कायां ज्ञेयस्य सर्वप्राणिकरणोपाधिद्वारेण तदस्तित्वं प्रतिपादयन् तदाशङ्कानिवृत्त्यर्थमाह
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.13 Pravaksyami, I shall speak of, fully describe just as it is; tat,
-that; yat, which; is jenyam, to be known. In order to interest the
-hearer through inducement, the Lord speaks of what its result is:
-Jnatva, by realizing; yat, which Knowable; asnute, one attains; amrtam,
-Immortality, i.e.; he does not die again. Anadimat, without
-beginning-one having a beginning (adi) is adimat; one not having a
-beginning is anadimat. What is that; The param, supreme, unsurpassable;
-brahma, Brahman, which is under discussion as the Knowable. Here, some
-split up the phrase anadimatparam as anadi and matparam because, if the
-word anadimat is taken as a Bahuvrihi compound, \['That which has no
-(a), beginning (adi) is anadi.' Matup is used to denote possession.
-Since the idea of possession is a already implied in anadi, therefore
-matup, if added after it, becomes redundant.\] then the suffix mat
-(matup) becomes redundant, which is undesirable. And they show a
-distintive meaning: (Brahman is anadi, beginningless, and is) matparam,
-that of which I am the supreme (para) power called Vasudeva. Trully, the
-redundance could be avoided in this way if that meanig were possible.
-But that meaning is not possible, because what is intended is to make
-Brahman known only through a negation of all attributes by saying, 'It
-is called neither being nor non-being.' It is contradictory to show a
-possession of a distinctive power and to negate attributes. Therefore,
-although matup and a bahuvrihi compound convey the same meaning of
-'possession', its (matup's) use is for completing the verse. \[The
-Commentator accepts anadimat as a nan-tatpurusa compund. If, however,
-the Bahuvrihi is insisted on, then the mat after anadi should be taken
-as completing the number of syllables needed for versification. So, nat
-need not be compounded with param.\] Having aroused an interest through
-inducement by saying, 'The Knowable which has Immortality as its result
-is beeing spoken of by Me,' the Lord says: Tat, that Knowable; ucyate,
-is called; na sat, neither being; nor is it called asat, non-being.
-Objection: After strongly girding up the loins and declaring with a loud
-voice, 'I shall speak of the Knowable,' is it not incongruous to say,
-'That is called neither being nor non-being'; Reply: No. What has been
-said is surely consistent. Objection: How; Reply: For in all the
-Upanisads, the Knowable, i.e. Brahman, has been indicated only by
-negation of all attributes-'Not this, not this' (Br. 4.4.22), 'Not
-gross, not subtle' (op. cit. 3.3.8), etc.; but not as 'That is this',
-for It is beyond speech. Objection: Is it not that a thing which cannot
-be expressed by the word 'being' does not exist; Like-wise, if the
-Knowable cannot be expressed by the word 'being', It does not exist. And
-it is contradictory to say, 'It is the Knowable', and 'It cannot be
-expressed by the word "being".' Counter-objection: As to that, no that
-It does not exist, because It is not the object of the idea, 'It is
-non-being.' Objection: Do not all cognitions verily involve the idea of
-being or non-being; This being so, the Knowable should either be an
-object of a cognition involving the idea of existence, or it should be
-an object of a cognition involving the idea of non-existence. Reply: No,
-because, by virtue of Its being super-sensuous, It is not an object of
-cognition involving either, of the two ideas. Indeed, any object
-perceivable by the senses, such as pot etc., can be either an object of
-cognition involving the idea of existence, or it can be an object of
-cognition involving the idea of non-existence. But this Knowable, being
-supersensuous and known from the scriptures, which are the sole means of
-(Its) knowledge, is not, like pot etc., an object of cognition involving
-either of the two ideas. Therefore It is called neither being nor
-non-being. As for your objection that it is contradictory to say, 'It is
-the Knowable, but it is neither called being nor non-being,'-it is not
-contradictory; for the Upanisad says, 'That (Brahman) is surely
-different from the known and, again, It is above the unknown' (Ke. 1.4).
-Objection: May it not be that even the Upanisad is contradictory in its
-meaning; May it not be (contradictory) as it is when, after beginning
-with the topic of a shed for a sacrifice, \[Cf. 'Pracinavamsam karoti,
-he constructs (i.e. shall construct) (the sacrificial shed) with its
-supporting beam turned east-ward' (Tai, Sam.; also see Sanskrit-English
-Dictionary, Monier Williams).-Tr.\] it is said, 'Who indeed knows
-whether there exists anything in the other world or not!' (Tai. Sam.
-6.1.1); Reply: No, since the Upanisad speaking of something that is
-different from the known and the unknown is meant for establishing an
-entity that must be realized. \[The Upanisadic text is not to be
-rejected on the ground that it is paradoxical, for it is meant to
-present Brahman as indentical with one's own inmost Self.\] But,
-'৷৷.whether there exists anything in the other world,' etc. is merely an
-arthavada \[See note on p. 40. Here, the passage, '৷৷.whether there
-exists৷৷.,' etc. is to be interpreted as an arthavada emphasizing, the
-need of raising a shed, irrespective of any other consideration.-Tr.\]
-connected with an injunction. From reason who it follows that Brahman
-cannot be expressed by such words as being, non-being, etc. For, every
-word used for expressing an object, when heard by listeners, makes them
-understand its meaning through the comprehension of its significance
-with the help of genus, action, ality and relation; not in any other
-way, because that is not a matter of experience. To illustrate this: a
-cow, or a horse, etc. (is comprehended) through genus; cooking or
-reading, through action; white or black, through ality; a rich person or
-an owner of cows, through relation. But Brahman does not belong to any
-genus. Hence it is not expressible by words like 'being' etc.; neither
-is It possessed of any alitity with the help of which It could be
-expressed through alifying words, for It is free from alities; nor can
-It be expressed by a word implying action, It being free from
-actions-which accords with the Upanisadic text, 'Partless, actionless,
-calm' (Sv. 6.19). Nor has It any relation, since It is one, non-dual,
-not an object of the senses, and It is the Self. Therefore it is logical
-that It cannot be expressed by any word. And this follows from such
-Upanisadic texts as, 'From which, words trun back' (Tai. 2.4.1), etc.
-Therefore it is logical that It cannot be expressed by any word. And
-this follows from such Upanisadic texts as, 'From which, words turn
-back' (Tai. 2.4.1), etc. Since the Knowable (Brahman) is not an object
-of the word or thought of 'being', there arises the apprehension of Its
-nonexistence. Hence, for dispelling that apprehension by establishing
-Its existence with the help of the adjuncts in the form of the organs of
-all creatures, the Lord says:
+13.13 Pravaksyami, I shall speak of, fully describe just as it is; tat, that; yat, which; is jenyam, to be known. In order to interest the hearer through inducement, the Lord speaks of what its result is: Jnatva, by realizing; yat, which Knowable; asnute, one attains; amrtam, Immortality, i.e.; he does not die again.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.13॥ उ₀ -- यह दोष नहीं है। क्योंकि हम पहले ही कह चुके हैं कि यह
-अमानित्वादि सद्गुण ज्ञानके साधन होनेसे और उसके सहकारी कारण होनेसे ज्ञान
-नामसे कहे गये हैं --, जो जाननेयोग्य है उसको भली प्रकार यथार्थ रूपसे
-कहूँगा। वह ज्ञेय कैसे फलवाला है यह बात; श्रोतामें रुचि उत्पन्न करके उसे
-सम्मुख करनेके लिये कहते हैं -- जिस जाननेयोग्य ( परमात्माके स्वरूप ) को
-जानकर ( मनुष्य ) अमृतको अर्थात् अमरभावको लाभ कर लेता है; फिर नहीं मरता।
-वह ज्ञेय अनादिमत् है। जिसकी आदि हो वह आदिमत् और जो आदिमत् न हो वह
-अनादिमत् कहलाता है। वह कौन है वही परम -- निरतिशय ब्रह्म जो कि इस
-प्रकरणमें ज्ञेयरूपसे वर्णित है। यहाँ कई एक टीकाकार अनादि मत्परम् इस
-प्रकार पदच्छेद करते हैं। ( कारण यह बतलाते हैं कि ) बहुव्रीहि समासद्वारा
-बतलाये हुए अर्थमें मतुप् प्रत्ययके प्रयोगकी निरर्थकता है; अतः वह अनिष्ट
-है। वे ( टीकाकार ऐसा पदच्छेद करके ) अलग अर्थ भी दिखाते हैं कि मैं
-वासुदेव कृष्ण ही जिसकी परम शक्ति हूँ वह ज्ञेय मत्पर है। ठीक है; यदि
-उपर्युक्त अर्थ सम्भव होता तो ऐसा पदच्छेद करनेसे पुनरुक्तिके दोषका निवारण
-हो सकता था; परंतु यह अर्थ ही सम्भव नहीं है क्योंकि यहाँ ब्रह्मका स्वरूप
-न सत्तन्नासदुच्यते आदि वचनोंसे सर्व विशेषणोंके प्रतिषेधद्वारा ही बतलाना
-इष्ट है। ज्ञेयको किसी विशेष शक्तिवाला बतलाना और विशेषणोंका प्रतिषेध भी
-करते जाना यह परस्परविरुद्ध है। सुतरां ( यही समझना चाहिये कि ) मतुप्
-प्रत्ययका और बहुव्रीहि समासका समान अर्थ होनेपर भी यहाँ श्लोकपूर्तिके
-लिये यह प्रयोग किया गया है। जिसका फल अमृतत्व है ऐसा ज्ञेय मेरेद्वारा कहा
-जाता है इस कथनसे रुचि उत्पन्न कर ( अर्जुनको ) सम्मुख करके कहते हैं -- उस
-ज्ञेयको न सत् कहा जा सकता है और न असत् ही कहा जा सकता है। पू₀ -- कटिबद्ध
-होकर बड़े गम्भीर स्वरसे यह घोषणा करके कि मैं ज्ञेय वस्तुको भली प्रकार
-बतलाऊँगा फिर यह कहना कि वह न सत् कहा जा सकता है और न असत् ही उस घोषणाके
-अनुरूप नहीं है। उ₀ -- यह नहीं; भगवान्का कहना तो प्रतिज्ञाके अनुरूप ही है
-क्योंकि वाणीका विषय न होनेके कारण सब उपनिषदोंमें भी ज्ञेय ब्रह्म ऐसा
-नहीं; ऐसा नहीं स्थूल नहीं; सूक्ष्म नहीं इस प्रकार विशेषोंके
-प्रतिषेधद्वारा ही लक्ष्य कराया गया है; ऐसा नहीं कहा गया कि वह ज्ञेय अमुक
-है। पू₀ -- जो वस्तु अस्ति शब्दसे नहीं कही जा सकती; वह है भी नहीं। यदि
-ज्ञेय अस्ति शब्दसे नहीं कहा जा सकता तो वह भी वास्तवमें नहीं है। फिर यह
-कहना अति विरुद्ध है कि वह ज्ञेय है और अस्ति शब्दसे नहीं कहा जा सकता। उ₀
--- वह ( ब्रह्म ) नहीं है; सो नहीं क्योंकि वह नहीं है इस ज्ञानका भी विषय
-नहीं है। पू₀ -- सभी ज्ञान अस्ति या नास्ति इन बुद्धियोंमेंसे ही किसी एकके
-अनुगत होते हैं। इसलिये ज्ञेय भी या तो अस्ति ज्ञानसे अनुगत प्रतीतिका विषय
-होगा या नास्ति ज्ञानसे अनुगत प्रतीतिका विषय होगा। उ₀ -- यह बात नहीं है।
-क्योंकि वह ब्रह्म इन्द्रियोंसे अगोचर होनेके कारण दोनों प्रकारके ही
-ज्ञानयसे अनुगत प्रतीतिका विषय नहीं है। इन्द्रियोंद्वारा जाननेमें आनेवाले
-जो कोई घट आदि पदार्थ होते हैं; वे ही या तो अस्ति इस ज्ञानसे अनुगत
-प्रतीतिके या अस्ति इस ज्ञानसे अनुगत प्रतीतिके विषय होते हैं। परंतु यह
-ज्ञेय ( ब्रह्म ) इन्द्रियातीत होनेके कारण; केवल एक शब्दप्रमाणसे ही
-प्रमाणित हो सकता है;,इसलिये घट आदि पदार्थोंकी भाँति यह है नहीं है इन
-दोनों प्रकारके ही ज्ञानोंके अनुगत प्रतीतिका विषय नहीं है; सुतरां वह न तो
-सत् कहा जा सकता है और न असत् ही कहा जा सकता है। तथा तुमने जो यह कहा कि
-ज्ञेय है किंतु वह न सत् कहा जाता है और न असत् कहा जाता है; यह कहना
-विरुद्ध है; सो विरुद्ध नहीं है क्योंकि वह ब्रह्म जाने हुएसे और न जाने
-हुएसे भी अन्य है इस श्रुतिप्रमाणसे यह बात सिद्ध है। पू₀ -- यदि यह श्रुति
-भी विरुद्ध अर्थवाली हो तो अर्थात् जैसे यज्ञके लिये यज्ञशाला बनानेका
-विधान करके वहाँ कहा है कि उस बातको कौन जानता है कि परलोकमें यह सब है या
-नहीं इस श्रुतिके समान यह श्रुति भी विरुद्धार्थयुक्त हो तो उ₀ -- यह बात
-नहीं है क्योंकि यह जाने हुएसे और न जाने हुएसे विलक्षणत्व प्रतिपादन
-करनेवाली श्रुति निस्सन्देह अवश्य ही ज्ञेय पदार्थका होना प्रतिपादन
-करनेवाली है और यह सब परलोकमें है या नहीं इत्यादि श्रुतिवाक्य विधिके
-अन्तका अर्थवाद है ( अतः उसके साथ इसकी समानता नहीं हो सकती )। युक्तिसे भी
-यह बात सिद्ध है कि ब्रह्म सत्असत् आदि शब्दोंद्वारा नहीं कहा जा सकता
-क्योंकि अर्थका प्रकाश करनेके लिये वक्ताद्वारा बोले जानेवाले और
-श्रोताद्वारा सुने जानेवाले सभी शब्द जाति; क्रिया; गुण और सम्बन्धद्वारा
-संकेत ग्रहण करवाकर ही अर्थकी प्रतीति कराते हैं; अन्य प्रकारसे नहीं।
-कारण; अन्य प्रकारसे प्रतीति होती नहीं देखी जाती। जैसे गौ या घोड़ा यह
-जातिसे; पकाना या पढ़ना यह क्रियासे; सफेद या काला यह गुणसे और धनवान् या
-गौओंवाला यह सम्बन्धसे ( जाने जाते हैं। इसी तरह सबका ज्ञान होता है )।
-परंतु ब्रह्म जातिवाला नहीं है; इसलिये सत् आदि शब्दोंद्वारा नहीं कहा जा
-सकता निर्गुण होनेके कारण वह गुणवान् भी नहीं है; जिससे कि गुणवाचक
-शब्दोंसे कहा जा सके और क्रियारहित होनेके कारण क्रियावाचक शब्दोंसे भी
-नहीं कहा जा सकता। ब्रह्म कलारहित; क्रियारहित और शान्त है इस श्रुतिसे भी
-यही बात सिद्ध होती है। तथा एक; अद्वितीय; इन्द्रियोंका अविषय और आत्मरूप
-होनेके कारण ( वह ब्रह्म ) किसीका सम्बन्धी भी नहीं है। अतः यह कहना उचित
-ही है कि ब्रह्म किसी भी शब्दसे नहीं कहा जा सकता। जहाँसे वाणी निवृत्त हो
-जाती है इत्यादि श्रुतिप्रमाणोंसे भी यही बात सिद्ध होती है।
+॥13.13॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.12॥ उत्तरग्रन्थमवतारयति -- **यथोक्तेति।** अमानित्वादीनां
-ज्ञानत्वमाक्षिपति -- **नन्विति।** वस्तुपरिच्छेदकत्वाज्ज्ञानत्वमाशङ्क्याह
--- **नहीति।** परिच्छेदकत्वाज्ज्ञानत्वं
-ज्ञानत्वात्परिच्छेदकत्वमित्यन्योन्याश्रयादित्यभिप्रेत्याह --
-**सर्वत्रेति।** स्वार्थस्यैव ज्ञानं परिच्छेदकमित्येतद्व्यतिरेकद्वारा
-विशदयति -- **नहीति।** व्यतिरेकदृष्टान्तमाह -- **यथेति।** अमानित्वादीनां
-ज्ञानत्वमाक्षिप्तं प्रतिक्षिपति -- **नैष दोष इति।** तत्र हेतुत्वेनोक्तं
-स्मारयति -- **ज्ञानेति।** तेषु ज्ञानशब्दे हेत्वन्तरमाह -- **ज्ञानेति।**
-अमानित्वादीनां ज्ञानत्वमुक्त्वा ज्ञातव्यमवतारयति -- **ज्ञेयमिति।**
-प्रश्नद्वारा ज्ञेयप्रवचनस्य फलमुक्त्वा प्ररोचनं कृत्वा तेन
-श्रोतुराभिमुख्यमापादयितुं प्ररोचनफलोक्तिपरमनन्तरवाक्यमित्याह --
-**किमित्यादिना।** तदेव विशिनष्टि -- **अनादिमदिति।**
-आदिमत्त्वराहित्यमव्याकृतस्याप्यस्त्यतो विशेषं दर्शयति -- **किं तदिति।**
-भोक्तुरपि,भोग्यात्परत्वमित्यतो विशिनष्टि -- **ब्रह्मेति।** अनादीत्येकं
-पदं मत्परमिति चापरमिति पदच्छेदान्न पुनरुक्तिरिति मतान्तरमुत्थापयति --
-**अत्रेति।** एकपदत्वसंभवे किमिति पदद्वयमित्याशङ्क्याह --
-**बहुव्रीहिणेति।** आदिरस्य नास्तीति यो
-बहुव्रीहिणोक्तोऽर्थस्तस्मिन्नादिमत्त्वनिषेधे नास्ति मतुपोऽर्थवत्त्वमिति
-मतुबानर्थक्यमनिष्टं स्यादिति मत्त्वा पदं छिन्दन्तीति पूर्वेण संबन्धः।
-आदिरस्य नास्तीत्यनादीत्युक्त्वा मत्परमित्युच्यमाने कोऽर्थः
-स्यादित्याशङ्क्याह -- **अर्थेति।** उक्तव्याख्यानस्यायुक्तत्वान्नायं
-पुनरुक्तिसमाधिरित्याह -- **सत्यमिति।** अर्थासंभवं समर्थयते -- **ब्रह्मण
-इति।** तथापि विशिष्टशक्तिमत्त्वं किं न स्यादित्याशङ्क्याह --
-**विशिष्टेति।** तथापि मतुपो बहुव्रीहिणा तुल्यस्यार्थस्य कथं नानर्थक्यं
-तत्राह -- **तस्मादिति।** अनादिमत्परं ब्रह्मेत्यत्र पक्षान्तरं
-प्रतिक्षिप्य स्वपक्षः समर्थितः; संप्रति ब्रह्मणो ब्रह्मत्वादेव
-कार्यकारणात्मकत्वप्राप्तावुक्तानुवादद्वारा न सदित्याद्यवतारयति --
-**अमृतत्वेति।** सत्कार्यमभिव्यक्तनामरूपत्वात्; असत्कारणं तद्विपर्ययादिति
-विभागः। ज्ञेयप्रवचनमनिर्वाच्यविषयत्वात्प्रक्रमप्रतिकूलमित्याक्षिपति --
-**नन्विति।** निर्विशेषस्य वस्तुनो ज्ञेयत्वात्तद्विषयं प्रवचनं
-प्रक्रमानुकूलमित्युत्तरमाह -- **नेत्यादिना।** अनिर्वाच्यत्वे न
-सत्तन्नासदित्युच्यमाने कथमिदमनुरूपमिति पृच्छति -- **कथमिति।**
-ब्रह्मात्मप्रकाशस्य सिद्धत्वात्तदर्थं
-विधिमुखेनोपदेशायोगादध्यस्ततद्धर्मनिवृत्तये निषेधद्वारोपदेशस्य वेदान्तेषु
-प्रसिद्धेरारोपितविशेषनिषेधरूपमिदं प्रवचनमुचितमिति परिहरति --
-**सर्वास्विति।** ज्ञेयस्य ब्रह्मणो विधिमुखोपदेशायोगे हेतुमाह -- **वाच
-इति।** ब्रह्मणोऽस्तिशब्दावाच्यत्वे नरविषाणवन्नास्तित्वमित्यनिष्टमाशङ्कते
--- **नन्विति।** एवमुत्सर्गेऽपि ब्रह्मणि किमायातमित्याशङ्क्याह --
-**अथेति।** ज्ञेयस्यास्तिशब्दावाच्यत्वे व्याघातश्चेत्याह --
-**विप्रतिषिद्धं चेति।** अस्तिशब्दावाच्यत्वादवस्तु
-ब्रह्मेत्यत्राप्रयोजकत्वमाह -- **न तावदिति।**
-नास्तिबुद्धिविषयत्वमेवावस्तुत्वे निमित्तमतस्तदभावाद्ब्रह्मणो
-नावस्तुतेत्येतदेव व्यक्तीकर्तुं चोदयति -- **नन्विति।** सर्वासां
-धियामस्तिधीत्वेन नास्तिधीत्वेन वानुगतत्वेऽन्यतरधीगोचरत्वाभावे
-ब्रह्मणोऽनिर्वाच्यत्वं दुर्वारमिति फलितमाह -- **तत्रेति।** ब्रह्मणो
-घटादिवैलक्षण्यादुभयबुद्ध्यविषयत्वेऽपि नानिर्वाच्यतेत्याह --
-**नेत्यादिना।** घटादेरिन्द्रियग्राह्यस्योभयबुद्धिविषयत्वेऽपि
-ब्रह्मणस्तदग्राह्यस्य नोभयधीविषयत्वं तथापि नानिर्वाच्यत्वं
-सच्चिदेकतानस्य शब्दप्रमाणादविषयत्वेन दृष्टत्वादित्युक्तमेव प्रपञ्चयति --
-**यद्धीति।** परोक्तं विरोधमनुवदति -- **यत्त्विति।** श्रुत्यवष्टम्भेन
-निराचष्टे -- **न विरुद्धमिति।** सापि विरुद्धार्थत्वानुमानं
-बोधकस्याविरोधापेक्षत्वादिति शङ्कते -- **श्रुतिरिति।** तस्या
-विरुद्धार्थत्वेनाप्रामाण्ये दृष्टान्तमाह -- **यथेति।** प्राचीनवंशं
-करोतीति पारलौकिकफलयज्ञानुष्ठानार्थं शालानिर्माणं प्रस्तुत्य को हि
-तद्वेदेत्याद्या परलोकसत्त्वे संदिहाना यथा विरुद्धार्था श्रुतिरप्रमाणमेवं
-विदिताविदितान्यत्वश्रुतिरपीत्यर्थः। नेयं श्रुतिर्विरुद्धत्वेनामानतया
-हातव्या ब्रह्मण्यद्वितीये प्रत्यक्ताप्रतिपादनेन मानत्वादित्युत्तरमाह --
-**न विदितेति।** यत्तु विरुद्धार्थत्वे को हीत्युदाहृतं तदसदर्थवादस्य
-विधिशेषस्य स्वार्थेतात्पर्यादित्याह -- **यदीति।** यत्र जात्यादिमत्त्वं
-तत्र वाच्यत्वं यथा गवादौ न ब्रह्मणि
-जात्यादिमत्त्वमतस्तस्यावाच्यत्वान्निषेधेनैव बोध्यत्वमित्याह --
-**उपपत्तेश्चेति।** नोच्यत इति निषेधेनैव तस्योपदेश इति शेषः।
-जात्यादिमतोऽर्थस्यैव वाच्यत्वं तत्रैव संगतिग्रहादिति प्रपञ्चयति --
-**सर्वो हीति।** अश्रुतस्य जात्यादिद्वारेणाज्ञातसङ्गतेर्वा शब्दस्य न
-बोधकत्वमदृष्टेरित्याह -- **नान्यथेति।** जात्यादेः सच्छब्दविषयत्वमुदाहरति
--- **तद्यथेत्यादिना।**
-ब्रह्मणस्त्वगोत्रत्वमवर्णत्वमित्यादिश्रुतेर्जात्यादिमत्त्वाभावान्न
-शब्दवाच्यतेत्याह -- **नत्विति।** केवलो निर्गुणश्चेति श्रुतेर्गुणद्वारा
-ब्रह्मणो न वाच्यतेत्याह -- **नापीति।** निष्क्रियत्वे मानमाह --
-**निष्कलमिति।** ब्रह्मणोऽद्वितीयत्वस्याशेषोपनिषत्सु
-सिद्धत्वाद्विशिष्टस्य संबन्धस्य तस्मिन्नसिद्धेर्न तद्द्वारापि तस्य
-वाच्यतेत्याह -- **नचेति।** ब्रह्मण्यभिधावृत्याशब्दाप्रवृत्तौ
-हेत्वन्तराण्याह -- **अद्वयत्वादिति।** ब्रह्मणोऽवाच्यत्वे श्रुतमपि
-संवादयति -- **यत इति।**
+॥13.12॥ उत्तरग्रन्थमवतारयति -- **यथोक्तेति।**
+
+</details>
+
+</details>
+
+  
+**अनादिमत्** आदिः अस्य अस्तीति आदिमत्; न आदिमत् अनादिमत् किं तत् **परं** निरतिशयं **ब्रह्म;** ज्ञेयम् इति प्रकृतम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Anadimat, without beginning-one having a beginning (adi) is adimat; one not having a beginning is anadimat. What is that; The param, supreme, unsurpassable; brahma, Brahman, which is under discussion as the Knowable.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ -- यह दोष नहीं है। क्योंकि हम पहले ही कह चुके हैं कि यह अमानित्वादि सद्गुण ज्ञानके साधन होनेसे और उसके सहकारी कारण होनेसे ज्ञान नामसे कहे गये हैं --, जो जाननेयोग्य है उसको भली प्रकार यथार्थ रूपसे कहूँगा। वह ज्ञेय कैसे फलवाला है यह बात; श्रोतामें रुचि उत्पन्न करके उसे सम्मुख करनेके लिये कहते हैं -- जिस जाननेयोग्य ( परमात्माके स्वरूप ) को जानकर ( मनुष्य ) अमृतको अर्थात् अमरभावको लाभ कर लेता है; फिर नहीं मरता। वह ज्ञेय अनादिमत् है। जिसकी आदि हो वह आदिमत् और जो आदिमत् न हो वह अनादिमत् कहलाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अमानित्वादीनां ज्ञानत्वमाक्षिपति -- **नन्विति।** वस्तुपरिच्छेदकत्वाज्ज्ञानत्वमाशङ्क्याह -- **नहीति।** परिच्छेदकत्वाज्ज्ञानत्वं ज्ञानत्वात्परिच्छेदकत्वमित्यन्योन्याश्रयादित्यभिप्रेत्याह -- **सर्वत्रेति।**
+
+</details>
+
+</details>
+
+  
+अत्र केचित् अनादि मत्परम् इति पदं छिन्दन्ति; बहुव्रीहिणा उक्ते अर्थे मतुपः आनर्थक्यम् अनिष्टं स्यात् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Here, some split up the phrase anadimatparam as anadi and matparam because, if the word anadimat is taken as a Bahuvrihi compound, \['That which has no (a), beginning (adi) is anadi.' Matup is used to denote possession. Since the idea of possession is a already implied in anadi, therefore matup, if added after it, becomes redundant.\] then the suffix mat (matup) becomes redundant, which is undesirable.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्वार्थस्यैव ज्ञानं परिच्छेदकमित्येतद्व्यतिरेकद्वारा विशदयति -- **नहीति।** व्यतिरेकदृष्टान्तमाह -- **यथेति।**
+
+</details>
+
+</details>
+
+  
+अर्थ-विशेषं च दर्शयन्ति -- अहं वासुदेवाख्या परा शक्तिः यस्य तत् मत्परम् इति।   
+सत्यम् एवम् अपुनर् उक्तं स्यात्; अर्थः चेत् संभवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And they show a distintive meaning: (Brahman is anadi, beginningless, and is) matparam, that of which I am the supreme (para) power called Vasudeva.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह कौन है वही परम -- निरतिशय ब्रह्म जो कि इस प्रकरणमें ज्ञेयरूपसे वर्णित है। यहाँ कई एक टीकाकार अनादि मत्परम् इस प्रकार पदच्छेद करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अमानित्वादीनां ज्ञानत्वमाक्षिप्तं प्रतिक्षिपति -- **नैष दोष इति।** तत्र हेतुत्वेनोक्तं स्मारयति -- **ज्ञानेति।** तेषु ज्ञानशब्दे हेत्वन्तरमाह -- **ज्ञानेति।**
+
+</details>
+
+</details>
+
+  
+न तु अर्थः संभवति; ब्रह्मणः सर्व-विशेष-प्रतिषेधेनैव विजिज्ञापयिषितत्वात् न सत्तन्नासदुच्यते इति।   
+विशिष्ट-शक्तिमत्त्व-प्रदर्शनं विशेष-प्रतिषेधश् च इति विप्रतिषिद्धम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Trully, the redundance could be avoided in this way if that meanig were possible.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अमानित्वादीनां ज्ञानत्वमुक्त्वा ज्ञातव्यमवतारयति -- **ज्ञेयमिति।** प्रश्नद्वारा ज्ञेयप्रवचनस्य फलमुक्त्वा प्ररोचनं कृत्वा तेन श्रोतुराभिमुख्यमापादयितुं प्ररोचनफलोक्तिपरमनन्तरवाक्यमित्याह -- **किमित्यादिना।** तदेव विशिनष्टि -- **अनादिमदिति।**
+
+</details>
+
+</details>
+
+  
+तस्मात् मतुपः बहुव्रीहिणा समानार्थत्वे ऽपि प्रयोगः श्लोक-पूरणार्थः॥   
+अमृतत्व-फलं ज्ञेयं मया उच्यते इति प्ररोचनेन अभिमुखी-कृत्य आह -- **न सत् तत्** ज्ञेयमुच्यते  
+इति न अपि **असत्** तत् उच्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But that meaning is not possible, because what is intended is to make Brahman known only through a negation of all attributes by saying, 'It is called neither being nor non-being.' It is contradictory to show a possession of a distinctive power and to negate attributes. Therefore, although matup and a bahuvrihi compound convey the same meaning of 'possession', its (matup's) use is for completing the verse. \[The Commentator accepts anadimat as a nan-tatpurusa compund. If, however, the Bahuvrihi is insisted on, then the mat after anadi should be taken as completing the number of syllables needed for versification. So, nat need not be compounded with param.\] Having aroused an interest through inducement by saying, 'The Knowable which has Immortality as its result is beeing spoken of by Me,' the Lord says: Tat, that Knowable; ucyate, is called; na sat, neither being; nor is it called asat, non-being.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( कारण यह बतलाते हैं कि ) बहुव्रीहि समासद्वारा बतलाये हुए अर्थमें मतुप् प्रत्ययके प्रयोगकी निरर्थकता है; अतः वह अनिष्ट है। वे ( टीकाकार ऐसा पदच्छेद करके ) अलग अर्थ भी दिखाते हैं कि मैं वासुदेव कृष्ण ही जिसकी परम शक्ति हूँ वह ज्ञेय मत्पर है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आदिमत्त्वराहित्यमव्याकृतस्याप्यस्त्यतो विशेषं दर्शयति -- **किं तदिति।** भोक्तुरपि,भोग्यात्परत्वमित्यतो विशिनष्टि -- **ब्रह्मेति।** अनादीत्येकं पदं मत्परमिति चापरमिति पदच्छेदान्न पुनरुक्तिरिति मतान्तरमुत्थापयति -- **अत्रेति।**
+
+</details>
+
+</details>
+
+  
+  
+ननु महता परिकर-बन्धेन कण्ठरवेण उद्धुष्य  
+ज्ञेयं प्रवक्ष्यामि इति; अननुरूपमुक्तं न सत्तन्नासदुच्यते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: After strongly girding up the loins and declaring with a loud voice, 'I shall speak of the Knowable,' is it not incongruous to say, 'That is called neither being nor non-being'; Reply: No.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ठीक है; यदि उपर्युक्त अर्थ सम्भव होता तो ऐसा पदच्छेद करनेसे पुनरुक्तिके दोषका निवारण हो सकता था; परंतु यह अर्थ ही सम्भव नहीं है क्योंकि यहाँ ब्रह्मका स्वरूप न सत्तन्नासदुच्यते आदि वचनोंसे सर्व विशेषणोंके प्रतिषेधद्वारा ही बतलाना इष्ट है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एकपदत्वसंभवे किमिति पदद्वयमित्याशङ्क्याह -- **बहुव्रीहिणेति।** आदिरस्य नास्तीति यो बहुव्रीहिणोक्तोऽर्थस्तस्मिन्नादिमत्त्वनिषेधे नास्ति मतुपोऽर्थवत्त्वमिति मतुबानर्थक्यमनिष्टं स्यादिति मत्त्वा पदं छिन्दन्तीति पूर्वेण संबन्धः।
+
+</details>
+
+</details>
+
+  
+न; अनुरूपम् एव उक्तम्।   
+कथम् सर्वासु हि उपनिषत्सु ज्ञेयं ब्रह्म नेति नेति (बृह0 उ₀ 4।4।22) अस्थूलम् अनणु (बृह0 उ₀ 3।3।8) इत्यादि-विशेष-प्रतिषेधेनैव निर्दिश्यते;  
+न इदं तत् इति; वाचः अगोचरत्वात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+What has been said is surely consistent.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ज्ञेयको किसी विशेष शक्तिवाला बतलाना और विशेषणोंका प्रतिषेध भी करते जाना यह परस्परविरुद्ध है। सुतरां ( यही समझना चाहिये कि ) मतुप् प्रत्ययका और बहुव्रीहि समासका समान अर्थ होनेपर भी यहाँ श्लोकपूर्तिके लिये यह प्रयोग किया गया है। जिसका फल अमृतत्व है ऐसा ज्ञेय मेरेद्वारा कहा जाता है इस कथनसे रुचि उत्पन्न कर ( अर्जुनको ) सम्मुख करके कहते हैं -- उस ज्ञेयको न सत् कहा जा सकता है और न असत् ही कहा जा सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आदिरस्य नास्तीत्यनादीत्युक्त्वा मत्परमित्युच्यमाने कोऽर्थः स्यादित्याशङ्क्याह -- **अर्थेति।** उक्तव्याख्यानस्यायुक्तत्वान्नायं पुनरुक्तिसमाधिरित्याह -- **सत्यमिति।** अर्थासंभवं समर्थयते -- **ब्रह्मण इति।**
+
+</details>
+
+</details>
+
+  
+ननु न तद् अस्ति; यद्वस्तु अस्ति-शब्देन नोच्यते।   
+अथ अस्ति-शब्देन नोच्यते; नास्ति तत् ज्ञेयम्।   
+विप्रतिषिद्धं च -- ज्ञेयं तत् ; अस्ति-शब्देन नोच्यते इति च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: How; Reply: For in all the Upanisads, the Knowable, i.e. Brahman, has been indicated only by negation of all attributes-'Not this, not this' (Br. 4.4.22), 'Not gross, not subtle' (op. cit. 3.3.8), etc.; but not as 'That is this', for It is beyond speech.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू₀ -- कटिबद्ध होकर बड़े गम्भीर स्वरसे यह घोषणा करके कि मैं ज्ञेय वस्तुको भली प्रकार बतलाऊँगा फिर यह कहना कि वह न सत् कहा जा सकता है और न असत् ही उस घोषणाके अनुरूप नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि विशिष्टशक्तिमत्त्वं किं न स्यादित्याशङ्क्याह -- **विशिष्टेति।** तथापि मतुपो बहुव्रीहिणा तुल्यस्यार्थस्य कथं नानर्थक्यं तत्राह -- **तस्मादिति।** अनादिमत्परं ब्रह्मेत्यत्र पक्षान्तरं प्रतिक्षिप्य स्वपक्षः समर्थितः; संप्रति ब्रह्मणो ब्रह्मत्वादेव कार्यकारणात्मकत्वप्राप्तावुक्तानुवादद्वारा न सदित्याद्यवतारयति -- **अमृतत्वेति।**
+
+</details>
+
+</details>
+
+  
+न तावन्नास्ति; नास्ति-बुद्ध्य्-अविषयत्वात्॥   
+ननु सर्वाः बुद्धयः अस्ति-नास्ति-बुद्ध्य्-अनुगताः एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Is it not that a thing which cannot be expressed by the word 'being' does not exist; Like-wise, if the Knowable cannot be expressed by the word 'being', It does not exist.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ -- यह नहीं; भगवान्का कहना तो प्रतिज्ञाके अनुरूप ही है क्योंकि वाणीका विषय न होनेके कारण सब उपनिषदोंमें भी ज्ञेय ब्रह्म ऐसा नहीं; ऐसा नहीं स्थूल नहीं; सूक्ष्म नहीं इस प्रकार विशेषोंके प्रतिषेधद्वारा ही लक्ष्य कराया गया है; ऐसा नहीं कहा गया कि वह ज्ञेय अमुक है। पू₀ -- जो वस्तु अस्ति शब्दसे नहीं कही जा सकती; वह है भी नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सत्कार्यमभिव्यक्तनामरूपत्वात्; असत्कारणं तद्विपर्ययादिति विभागः। ज्ञेयप्रवचनमनिर्वाच्यविषयत्वात्प्रक्रमप्रतिकूलमित्याक्षिपति -- **नन्विति।** निर्विशेषस्य वस्तुनो ज्ञेयत्वात्तद्विषयं प्रवचनं प्रक्रमानुकूलमित्युत्तरमाह -- **नेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+तत्र एवं सति ज्ञेयम् अपि अस्ति-बुद्ध्य्-अनुगत-प्रत्यय-विषयं वा स्यात्; नास्ति-बुद्ध्य्-अनुगत-प्रत्यय-विषयं वा स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And it is contradictory to say, 'It is the Knowable', and 'It cannot be expressed by the word "being".' Counter-objection: As to that, no that It does not exist, because It is not the object of the idea, 'It is non-being.' Objection: Do not all cognitions verily involve the idea of being or non-being; This being so, the Knowable should either be an object of a cognition involving the idea of existence, or it should be an object of a cognition involving the idea of non-existence. Reply: No, because, by virtue of Its being super-sensuous, It is not an object of cognition involving either, of the two ideas.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि ज्ञेय अस्ति शब्दसे नहीं कहा जा सकता तो वह भी वास्तवमें नहीं है। फिर यह कहना अति विरुद्ध है कि वह ज्ञेय है और अस्ति शब्दसे नहीं कहा जा सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनिर्वाच्यत्वे न सत्तन्नासदित्युच्यमाने कथमिदमनुरूपमिति पृच्छति -- **कथमिति।** ब्रह्मात्मप्रकाशस्य सिद्धत्वात्तदर्थं विधिमुखेनोपदेशायोगादध्यस्ततद्धर्मनिवृत्तये निषेधद्वारोपदेशस्य वेदान्तेषु प्रसिद्धेरारोपितविशेषनिषेधरूपमिदं प्रवचनमुचितमिति परिहरति -- **सर्वास्विति।**
+
+</details>
+
+</details>
+
+  
+न; अतीन्द्रियत्वेन उभय-बुद्ध्य्-अनुगत-प्रत्यया विषयत्वात्।   
+यद् धि इन्द्रिय-गम्यं वस्तु घटादिकम्; तत् अस्ति-बुद्ध्य्-अनुगत-प्रत्यय-विषयं वा स्यात्; नास्ति-बुद्ध्य्-अनुगत-प्रत्यय-विषयं वा स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, any object perceivable by the senses, such as pot etc., can be either an object of cognition involving the idea of existence, or it can be an object of cognition involving the idea of non-existence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ -- वह ( ब्रह्म ) नहीं है; सो नहीं क्योंकि वह नहीं है इस ज्ञानका भी विषय नहीं है। पू₀ -- सभी ज्ञान अस्ति या नास्ति इन बुद्धियोंमेंसे ही किसी एकके अनुगत होते हैं। इसलिये ज्ञेय भी या तो अस्ति ज्ञानसे अनुगत प्रतीतिका विषय होगा या नास्ति ज्ञानसे अनुगत प्रतीतिका विषय होगा।
+
+</details>
+
+</details>
+
+  
+इदं तु ज्ञेयम् अतीन्द्रियत्वेन शब्दैक-प्रमाण-गम्यत्वात् न घटादि-वत् उभय-बुद्ध्य्-अनुगत-प्रत्यय-विषयम् इत्य्-अतः  
+न सत्तन्नासत् इति उच्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But this Knowable, being supersensuous and known from the scriptures, which are the sole means of (Its) knowledge, is not, like pot etc., an object of cognition involving either of the two ideas. Therefore It is called neither being nor non-being.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ -- यह बात नहीं है। क्योंकि वह ब्रह्म इन्द्रियोंसे अगोचर होनेके कारण दोनों प्रकारके ही ज्ञानयसे अनुगत प्रतीतिका विषय नहीं है। इन्द्रियोंद्वारा जाननेमें आनेवाले जो कोई घट आदि पदार्थ होते हैं; वे ही या तो अस्ति इस ज्ञानसे अनुगत प्रतीतिके या अस्ति इस ज्ञानसे अनुगत प्रतीतिके विषय होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञेयस्य ब्रह्मणो विधिमुखोपदेशायोगे हेतुमाह -- **वाच इति।** ब्रह्मणोऽस्तिशब्दावाच्यत्वे नरविषाणवन्नास्तित्वमित्यनिष्टमाशङ्कते -- **नन्विति।** एवमुत्सर्गेऽपि ब्रह्मणि किमायातमित्याशङ्क्याह -- **अथेति।** ज्ञेयस्यास्तिशब्दावाच्यत्वे व्याघातश्चेत्याह -- **विप्रतिषिद्धं चेति।** अस्तिशब्दावाच्यत्वादवस्तु ब्रह्मेत्यत्राप्रयोजकत्वमाह -- **न तावदिति।** नास्तिबुद्धिविषयत्वमेवावस्तुत्वे निमित्तमतस्तदभावाद्ब्रह्मणो नावस्तुतेत्येतदेव व्यक्तीकर्तुं चोदयति -- **नन्विति।**
+
+</details>
+
+</details>
+
+  
+  
+यत् तु उक्तम् -- विरुद्धमुच्यते; ज्ञेयं तत् न सत्तन्नासदुच्यते  
+इति -- न विरुद्धम्; अन्यद् एव तद् विदितादथो अविदिताद् अधि (के0 उ₀ 1।3) इति श्रुतेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As for your objection that it is contradictory to say, 'It is the Knowable, but it is neither called being nor non-being,'-it is not contradictory; for the Upanisad says, 'That (Brahman) is surely different from the known and, again, It is above the unknown' (Ke. 1.4).
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वासां धियामस्तिधीत्वेन नास्तिधीत्वेन वानुगतत्वेऽन्यतरधीगोचरत्वाभावे ब्रह्मणोऽनिर्वाच्यत्वं दुर्वारमिति फलितमाह -- **तत्रेति।** ब्रह्मणो घटादिवैलक्षण्यादुभयबुद्ध्यविषयत्वेऽपि नानिर्वाच्यतेत्याह -- **नेत्यादिना।** घटादेरिन्द्रियग्राह्यस्योभयबुद्धिविषयत्वेऽपि ब्रह्मणस्तदग्राह्यस्य नोभयधीविषयत्वं तथापि नानिर्वाच्यत्वं सच्चिदेकतानस्य शब्दप्रमाणादविषयत्वेन दृष्टत्वादित्युक्तमेव प्रपञ्चयति -- **यद्धीति।**
+
+</details>
+
+</details>
+
+  
+श्रुतिर् अपि विरुद्धार्था इति चेत् -- यथा यज्ञाय शालाम् आरभ्य  
+यद्यमुष्मिल्ँ लोके ऽस्ति वा न वेति (तै0 सं0 6।1।1) इत्य्-एवम् इति चेत्; न विदिताविदिताभ्याम् अन्यत्व-श्रुतेः अवश्य-विज्ञेयार्थ-प्रतिपादन-परत्वात् यद्यमुष्मिन् इत्यादि तु विधिशेषः अर्थ-वादः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: May it not be that even the Upanisad is contradictory in its meaning; May it not be (contradictory) as it is when, after beginning with the topic of a shed for a sacrifice, \[Cf. 'Pracinavamsam karoti, he constructs (i.e. shall construct) (the sacrificial shed) with its supporting beam turned east-ward' (Tai, Sam.; also see Sanskrit-English Dictionary, Monier Williams).-Tr.\] it is said, 'Who indeed knows whether there exists anything in the other world or not!' (Tai. Sam. 6.1.1); Reply: No, since the Upanisad speaking of something that is different from the known and the unknown is meant for establishing an entity that must be realized. \[The Upanisadic text is not to be rejected on the ground that it is paradoxical, for it is meant to present Brahman as indentical with one's own inmost Self.\] But, '৷৷.whether there exists anything in the other world,' etc. is merely an arthavada \[See note on p. 40. Here, the passage, '৷৷.whether there exists৷৷.,' etc. is to be interpreted as an arthavada emphasizing, the need of raising a shed, irrespective of any other consideration.-Tr.\] connected with an injunction. From reason who it follows that Brahman cannot be expressed by such words as being, non-being, etc. For, every word used for expressing an object, when heard by listeners, makes them understand its meaning through the comprehension of its significance with the help of genus, action, ality and relation; not in any other way, because that is not a matter of experience.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परोक्तं विरोधमनुवदति -- **यत्त्विति।** श्रुत्यवष्टम्भेन निराचष्टे -- **न विरुद्धमिति।**
+
+</details>
+
+</details>
+
+  
+उपपत्तेश् च सदसद्-आदि-शब्दैः ब्रह्म नोच्यते इति।   
+सर्वो हि शब्दः अर्थ-प्रकाशनाय प्रयुक्तः; श्रूयमाणश् च श्रोतृभिः; जाति-क्रिया-गुण-संबन्ध-द्वारेण संकेत-ग्रहण-सव्यपेक्षः  
+अर्थं प्रत्याययति न अन्यथा; अदृष्टत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+To illustrate this: a cow, or a horse, etc. (is comprehended) through genus; cooking or reading, through action; white or black, through ality; a rich person or an owner of cows, through relation.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु यह ज्ञेय ( ब्रह्म ) इन्द्रियातीत होनेके कारण; केवल एक शब्दप्रमाणसे ही प्रमाणित हो सकता है;,इसलिये घट आदि पदार्थोंकी भाँति यह है नहीं है इन दोनों प्रकारके ही ज्ञानोंके अनुगत प्रतीतिका विषय नहीं है; सुतरां वह न तो सत् कहा जा सकता है और न असत् ही कहा जा सकता है। तथा तुमने जो यह कहा कि ज्ञेय है किंतु वह न सत् कहा जाता है और न असत् कहा जाता है; यह कहना विरुद्ध है; सो विरुद्ध नहीं है क्योंकि वह ब्रह्म जाने हुएसे और न जाने हुएसे भी अन्य है इस श्रुतिप्रमाणसे यह बात सिद्ध है। पू₀ -- यदि यह श्रुति भी विरुद्ध अर्थवाली हो तो अर्थात् जैसे यज्ञके लिये यज्ञशाला बनानेका विधान करके वहाँ कहा है कि उस बातको कौन जानता है कि परलोकमें यह सब है या नहीं इस श्रुतिके समान यह श्रुति भी विरुद्धार्थयुक्त हो तो उ₀ -- यह बात नहीं है क्योंकि यह जाने हुएसे और न जाने हुएसे विलक्षणत्व प्रतिपादन करनेवाली श्रुति निस्सन्देह अवश्य ही ज्ञेय पदार्थका होना प्रतिपादन करनेवाली है और यह सब परलोकमें है या नहीं इत्यादि श्रुतिवाक्य विधिके अन्तका अर्थवाद है ( अतः उसके साथ इसकी समानता नहीं हो सकती )। युक्तिसे भी यह बात सिद्ध है कि ब्रह्म सत्असत् आदि शब्दोंद्वारा नहीं कहा जा सकता क्योंकि अर्थका प्रकाश करनेके लिये वक्ताद्वारा बोले जानेवाले और श्रोताद्वारा सुने जानेवाले सभी शब्द जाति; क्रिया; गुण और सम्बन्धद्वारा संकेत ग्रहण करवाकर ही अर्थकी प्रतीति कराते हैं; अन्य प्रकारसे नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सापि विरुद्धार्थत्वानुमानं बोधकस्याविरोधापेक्षत्वादिति शङ्कते -- **श्रुतिरिति।** तस्या विरुद्धार्थत्वेनाप्रामाण्ये दृष्टान्तमाह -- **यथेति।** प्राचीनवंशं करोतीति पारलौकिकफलयज्ञानुष्ठानार्थं शालानिर्माणं प्रस्तुत्य को हि तद्वेदेत्याद्या परलोकसत्त्वे संदिहाना यथा विरुद्धार्था श्रुतिरप्रमाणमेवं विदिताविदितान्यत्वश्रुतिरपीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+तत् यथा --  
+गौः अश्वः इति वा जातितः;  
+पचति पठति इति वा क्रियातः;  
+शुक्लः कृष्णः इति वा गुणतः;  
+धनी गोमान् इति वा संबन्धतः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But Brahman does not belong to any genus.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नेयं श्रुतिर्विरुद्धत्वेनामानतया हातव्या ब्रह्मण्यद्वितीये प्रत्यक्ताप्रतिपादनेन मानत्वादित्युत्तरमाह -- **न विदितेति।** यत्तु विरुद्धार्थत्वे को हीत्युदाहृतं तदसदर्थवादस्य विधिशेषस्य स्वार्थेतात्पर्यादित्याह -- **यदीति।** यत्र जात्यादिमत्त्वं तत्र वाच्यत्वं यथा गवादौ न ब्रह्मणि जात्यादिमत्त्वमतस्तस्यावाच्यत्वान्निषेधेनैव बोध्यत्वमित्याह -- **उपपत्तेश्चेति।** नोच्यत इति निषेधेनैव तस्योपदेश इति शेषः।
+
+</details>
+
+</details>
+
+  
+न तु ब्रह्म जातिमत्; अतः न सद्-आदि-शब्द-वाच्यम्।   
+नापि गुणवत्; येन गुण-शब्देन उच्येत; निर्गुणत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence it is not expressible by words like 'being' etc.; neither is It possessed of any alitity with the help of which It could be expressed through alifying words, for It is free from alities; nor can It be expressed by a word implying action, It being free from actions-which accords with the Upanisadic text, 'Partless, actionless, calm' (Sv. 6.19). Nor has It any relation, since It is one, non-dual, not an object of the senses, and It is the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कारण; अन्य प्रकारसे प्रतीति होती नहीं देखी जाती। जैसे गौ या घोड़ा यह जातिसे; पकाना या पढ़ना यह क्रियासे; सफेद या काला यह गुणसे और धनवान् या गौओंवाला यह सम्बन्धसे ( जाने जाते हैं। इसी तरह सबका ज्ञान होता है )। परंतु ब्रह्म जातिवाला नहीं है; इसलिये सत् आदि शब्दोंद्वारा नहीं कहा जा सकता निर्गुण होनेके कारण वह गुणवान् भी नहीं है; जिससे कि गुणवाचक शब्दोंसे कहा जा सके और क्रियारहित होनेके कारण क्रियावाचक शब्दोंसे भी नहीं कहा जा सकता। ब्रह्म कलारहित; क्रियारहित और शान्त है इस श्रुतिसे भी यही बात सिद्ध होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जात्यादिमतोऽर्थस्यैव वाच्यत्वं तत्रैव संगतिग्रहादिति प्रपञ्चयति -- **सर्वो हीति।** अश्रुतस्य जात्यादिद्वारेणाज्ञातसङ्गतेर्वा शब्दस्य न बोधकत्वमदृष्टेरित्याह -- **नान्यथेति।**
+
+</details>
+
+</details>
+
+  
+नापि क्रिया-शब्द-वाच्यं निष्क्रियत्वात् "निष्कलं निष्क्रियं शान्तम्" (श्वे0 उ₀ 6।19) इति श्रुतेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore it is logical that It cannot be expressed by any word.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जात्यादेः सच्छब्दविषयत्वमुदाहरति -- **तद्यथेत्यादिना।** ब्रह्मणस्त्वगोत्रत्वमवर्णत्वमित्यादिश्रुतेर्जात्यादिमत्त्वाभावान्न शब्दवाच्यतेत्याह -- **नत्विति।**
+
+</details>
+
+</details>
+
+  
+न च संबन्धी; एकत्वात्।   
+अद्वयत्वात् अविषयत्वात् आत्मत्वाच् च  
+न केनचित् शब्देन उच्यते इति युक्तम्  
+"यतो वाचो निवर्तन्ते" (तै0 उ₀ 2।4।9) इत्यादि-श्रुतिभिश् च॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And this follows from such Upanisadic texts as, 'From which, words trun back' (Tai. 2.4.1), etc. Therefore it is logical that It cannot be expressed by any word. And this follows from such Upanisadic texts as, 'From which, words turn back' (Tai. 2.4.1), etc. Since the Knowable (Brahman) is not an object of the word or thought of 'being', there arises the apprehension of Its nonexistence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा एक; अद्वितीय; इन्द्रियोंका अविषय और आत्मरूप होनेके कारण ( वह ब्रह्म ) किसीका सम्बन्धी भी नहीं है। अतः यह कहना उचित ही है कि ब्रह्म किसी भी शब्दसे नहीं कहा जा सकता। जहाँसे वाणी निवृत्त हो जाती है इत्यादि श्रुतिप्रमाणोंसे भी यही बात सिद्ध होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+केवलो निर्गुणश्चेति श्रुतेर्गुणद्वारा ब्रह्मणो न वाच्यतेत्याह -- **नापीति।** निष्क्रियत्वे मानमाह -- **निष्कलमिति।** ब्रह्मणोऽद्वितीयत्वस्याशेषोपनिषत्सु सिद्धत्वाद्विशिष्टस्य संबन्धस्य तस्मिन्नसिद्धेर्न तद्द्वारापि तस्य वाच्यतेत्याह -- **नचेति।** ब्रह्मण्यभिधावृत्याशब्दाप्रवृत्तौ हेत्वन्तराण्याह -- **अद्वयत्वादिति।** ब्रह्मणोऽवाच्यत्वे श्रुतमपि संवादयति -- **यत इति।**
+
+</details>
+
+</details>
+
+
+
+सच्छब्दप्रत्यया विषयत्वात् असत्त्वाशङ्कायां ज्ञेयस्य सर्व-प्राणि-करणोपाधि-द्वारेण  
+तद् अस्तित्वं प्रतिपादयन् तद् आशङ्का-निवृत्त्य्-अर्थम् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, for dispelling that apprehension by establishing Its existence with the help of the adjuncts in the form of the organs of all creatures, the Lord says:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -1196,5 +1367,4 @@ With hands and feet everywhere, with eyes and heads and mouths everywhere, with 
 नापि धनी गोमान् इति वा संबन्धतो ज्ञेयत्वम्, अद्वैतत्वात् ‘एकम् एवाद्वितीयम्’ इति श्रुतेः ।  
 तद् विलक्षणत्वेन ज्ञेयत्वं सिद्धमित्य् अभिप्रेत्य  
 सर्व-प्रत्यगभेदेन ज्ञेयत्वं प्रत्यादिशति—
-</details>
 </details>

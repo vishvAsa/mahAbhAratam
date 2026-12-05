@@ -4,44 +4,56 @@ title = "29 बुद्धेर्भेदन् धृतेश्चैव"
 
 <details><summary>शङ्करः</summary>
 
-॥18.29॥ --,**बुद्धेः** भेदं **धृतेश्चैव** भेदं **गुणतः** सत्त्वादि-गुणतः **त्रि-विधं श्रृणु** इति सूत्रोपन्यासः।  
-**प्रोच्यमानं** कथ्यमानम् **अशेषेण** निरवशेषतः यथावत् **पृथक्त्वेन** विवेकतः **  
-धनं-जय;** दिग्विजये मानुषं दैवं **च** प्रभूतं धनं जितवान्; तेन असौ धनं-जयः अर्जुनः॥
-</details>
+॥18.29॥ --,**बुद्धेः** भेदं **धृतेश्चैव** भेदं **गुणतः** सत्त्वादि-गुणतः **त्रि-विधं श्रृणु** इति सूत्रोपन्यासः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.29॥ --,**बुद्धेः** भेदं **धृतेश्चैव** भेदं **गुणतः** सत्त्वादिगुणतः **त्रिविधं श्रृणु** इति सूत्रोपन्यासः। **प्रोच्यमानं** कथ्यमानम् **अशेषेण** निरवशेषतः यथावत् **पृथक्त्वेन** विवेकतः **धनंजय;** दिग्विजये मानुषं दैवं **च** प्रभूतं धनं जितवान्; तेन असौ धनंजयः अर्जुनः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.29 O Dhananjaya, srnu, listen; bhedam, to the classification;
-buddheh, of the intellect; ca eva, as also; the classification dhrteh,
-of fortitude; trividham, which is threefold; gunatah, according to the
-gunas, sattva etc. -this much is an apporistic statement-; procyamanam,
-while it is being stated; asesena, elaborately, just as it is, without
-omitting anything; and prthaktvena, severally. Arjuna is called
-Dhananjaya because, in the course of his expedition to coner all the
-qaurters. he won immense human and divine wealth (dhana).
+18.29 O Dhananjaya, srnu, listen; bhedam, to the classification; buddheh, of the intellect; ca eva, as also; the classification dhrteh, of fortitude; trividham, which is threefold; gunatah, according to the gunas, sattva etc. -this much is an apporistic statement-; procyamanam, while it is being stated; asesena, elaborately, just as it is, without omitting anything; and prthaktvena, severally.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.29॥ हे धनञ्जय बुद्धिके और धृतिके भी सत्त्वादि गुणोंके अनुसार तीनतीन
-प्रकारके भेद तू विभागपूर्वक सम्पूर्णतासे यथावत् कहे हुए सुन। यह
-सूत्ररूपसे कहना है। दिग्विजयके समय अर्जुनने मनुष्योंका और देवोंका बहुतसा
-धन जीता था; इसलिये उसका नाम धनञ्जय हुआ।
+॥18.29॥ हे धनञ्जय बुद्धिके और धृतिके भी सत्त्वादि गुणोंके अनुसार तीनतीन प्रकारके भेद तू विभागपूर्वक सम्पूर्णतासे यथावत् कहे हुए सुन।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.29॥ ज्ञानादीनां प्रत्येकं त्रैविध्यमुक्त्वा वृत्तिमत्या
-बुद्धेस्तद्वृत्तेश्च धृत्याख्यायास्त्रैविध्यं सूचयति -- **बुद्धेरिति।**
-सूत्रविवरणं प्रतिजानीते -- **प्रोच्यमानमिति।** अर्जुनस्य धनंजयत्वं
-व्युत्पादयति -- **दिगिति।**
+॥18.29॥ ज्ञानादीनां प्रत्येकं त्रैविध्यमुक्त्वा वृत्तिमत्या बुद्धेस्तद्वृत्तेश्च धृत्याख्यायास्त्रैविध्यं सूचयति -- **बुद्धेरिति।**
+
+</details>
+
+</details>
+
+  
+**प्रोच्यमानं** कथ्यमानम् **अशेषेण** निरवशेषतः यथावत् **पृथक्त्वेन** विवेकतः **  
+धनं-जय;** दिग्विजये मानुषं दैवं **च** प्रभूतं धनं जितवान्; तेन असौ धनं-जयः अर्जुनः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Arjuna is called Dhananjaya because, in the course of his expedition to coner all the qaurters. he won immense human and divine wealth (dhana).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह सूत्ररूपसे कहना है। दिग्विजयके समय अर्जुनने मनुष्योंका और देवोंका बहुतसा धन जीता था; इसलिये उसका नाम धनञ्जय हुआ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सूत्रविवरणं प्रतिजानीते -- **प्रोच्यमानमिति।** अर्जुनस्य धनंजयत्वं व्युत्पादयति -- **दिगिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -134,5 +146,4 @@ The threefold division of intellect and firmness according to qualities, about t
 
 बुद्धेर् इति ।  
 हे धनं-जय ! मानुष-दैवधन-योजितत्वात् ; सत्त्वादि-गुणतो बुद्धेर् धृतेश् च भेदं त्रि-विधमशेषेण प्रोच्यमानं पृथक्त्वेन विवेकतः शृणु ।
-</details>
 </details>

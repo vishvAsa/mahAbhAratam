@@ -5,49 +5,95 @@ title = "16 अनेकबाहूदरवक्त्रनेत्रम�
 <details><summary>शङ्करः</summary>
 
 ॥11.16॥ --,**अनेक-बाहूदर-वक्त्रनेत्रम्** अनेके बाहवः उदराणि वक्त्राणि नेत्राणि च यस्य तव सः त्वम् अनेक-बाहूदर-वक्त्रनेत्रः  
-तम् अनेक-बाहूदर-वक्त्रनेत्रम्।  
-**पश्यामि त्वा** त्वां **सर्वतः** सर्वत्र **अनन्त-रूपम्** अनन्तानि रूपाणि अस्य इति अनन्त-रूपः तम् अनन्त-रूपम्।  
-,**न अन्तम्;** अन्तः अवसानम्; **न मध्यम्;** मध्यं नाम  
-द्वयोः कोट्योः अन्तरम्; न **पुनः तव आदिम्** -- न देवस्य अन्तं **पश्यामि;**  
-न मध्यं पश्यामि; न पुनः आदिं पश्यामि; हे **विश्वेश्वर विश्वरूप**॥  
-किञ्च --,
-</details>
+तम् अनेक-बाहूदर-वक्त्रनेत्रम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.16॥ --,**अनेकबाहूदरवक्त्रनेत्रम्** अनेके बाहवः उदराणि वक्त्राणि नेत्राणि च यस्य तव सः त्वम् अनेकबाहूदरवक्त्रनेत्रः तम् अनेकबाहूदरवक्त्रनेत्रम्। **पश्यामि त्वा** त्वां **सर्वतः** सर्वत्र **अनन्तरूपम्** अनन्तानि रूपाणि अस्य इति अनन्तरूपः तम् अनन्तरूपम्। ,**न अन्तम्;** अन्तः अवसानम्; **न मध्यम्;** मध्यं नाम द्वयोः कोट्योः अन्तरम्; न **पुनः तव आदिम्** -- न देवस्य अन्तं **पश्यामि;** न मध्यं पश्यामि; न पुनः आदिं पश्यामि; हे **विश्वेश्वर विश्वरूप**॥ किञ्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.16 Pasyami, I see; tvam, You; aneka-bahu-udara-vaktra-netram, as
-possessed of numerous arms, bellies, mouths and eyes; ananta-rupam,
-having infinite forms; sarvatah, all around. Visveswara, O Lord of the
-Universe; visva-rupa, O Cosmic Person; na pasyami, I see not; \['I do
-not see-because of Your all-pervasiveness.'\] tava, Your; antam, end; na
-madhyam, nor the middle-what lies between two extremities; na punah, nor
-again; the adim, beginning-I see not the limit (end) nor the middle, nor
-again the beginning, of You who are God! Furthermore,
+11.16 Pasyami, I see; tvam, You; aneka-bahu-udara-vaktra-netram, as possessed of numerous arms, bellies, mouths and eyes; ananta-rupam, having infinite forms; sarvatah, all around.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.16॥ मैं आपको अनेकों भुजा; उदर; मुख और नेत्रोंवाला अर्थात् आपके जिस
-स्वरूपमें अनेकों भुजा; उदर; मुख और नेत्र हैं ऐसे रूपवाला तथा सब ओरसे
-अनन्त रूपवाला अर्थात् जिसके सर्वत्र अनन्त रूप हैं ऐसा; देख रहा हूँ। हे
-विश्वेश्वर हे विश्वरूप मैं आपका न तो अन्त अर्थात् समाप्ति; न मध्य
-अर्थात् आदि और अन्तके बीचकी अवस्था और न आदि ही देखता हूँ; अभिप्राय यह कि
-मुझे आप परमात्मदेवका न अन्त दिखलायी देता है; न मध्य दीखता है और न आपका
-आदि ही दिखलायी देता है।
+॥11.16॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.16॥ यत्र भगवद्देहे सर्वमिदं दृष्टं तमेव विशिनष्टि -- **अनेकेति।**
-आदिशब्देन मूलमुच्यते। नान्तं न मध्यमित्यत्रापि पश्यामीत्यस्य प्रत्येकं
-संबन्धं सूचयति -- **नान्तं पश्यामीति।**
+॥11.16॥
+
+</details>
+
+</details>
+
+  
+**पश्यामि त्वा** त्वां **सर्वतः** सर्वत्र **अनन्त-रूपम्** अनन्तानि रूपाणि अस्य इति अनन्त-रूपः तम् अनन्त-रूपम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मैं आपको अनेकों भुजा; उदर; मुख और नेत्रोंवाला अर्थात् आपके जिस स्वरूपमें अनेकों भुजा; उदर; मुख और नेत्र हैं ऐसे रूपवाला तथा सब ओरसे अनन्त रूपवाला अर्थात् जिसके सर्वत्र अनन्त रूप हैं ऐसा; देख रहा हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यत्र भगवद्देहे सर्वमिदं दृष्टं तमेव विशिनष्टि -- **अनेकेति।**
+
+</details>
+
+</details>
+
+  
+,**न अन्तम्;** अन्तः अवसानम्; **न मध्यम्;** मध्यं नाम  
+द्वयोः कोट्योः अन्तरम्; न **पुनः तव आदिम्** -- न देवस्य अन्तं **पश्यामि;**  
+न मध्यं पश्यामि; न पुनः आदिं पश्यामि; हे **विश्वेश्वर विश्वरूप**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Visveswara, O Lord of the Universe; visva-rupa, O Cosmic Person; na pasyami, I see not; \['I do not see-because of Your all-pervasiveness.'\] tava, Your; antam, end; na madhyam, nor the middle-what lies between two extremities; na punah, nor again; the adim, beginning-I see not the limit (end) nor the middle, nor again the beginning, of You who are God!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे विश्वेश्वर हे विश्वरूप मैं आपका न तो अन्त अर्थात् समाप्ति; न मध्य अर्थात् आदि और अन्तके बीचकी अवस्था और न आदि ही देखता हूँ; अभिप्राय यह कि मुझे आप परमात्मदेवका न अन्त दिखलायी देता है; न मध्य दीखता है और न आपका आदि ही दिखलायी देता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आदिशब्देन मूलमुच्यते।
+
+</details>
+
+</details>
+
+  
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Furthermore,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नान्तं न मध्यमित्यत्रापि पश्यामीत्यस्य प्रत्येकं संबन्धं सूचयति -- **नान्तं पश्यामीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -131,5 +177,4 @@ I see Thee of boundless form on every side with multitudinous arms, stomachs, mo
 हे विश्वेश्वर ! तव रूपस्यादिं मूलं मध्यम् अन्तम् अवसानं वा न पुनः पश्यामि ।  
 त वेश्वरस्योत्पत्ति-स्थिति-भङ्ग-वैकल्येन त्रि-विध-परिच्छेद-शून्यत्वात् ।  
 पुनः प्रकारान्तरेण प्रत्याययति—
-</details>
 </details>

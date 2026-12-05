@@ -4,169 +4,200 @@ title = "19 इहैव तैर्जितः"
 
 <details><summary>शङ्करः</summary>
 
-॥5.19॥ **इह एव** जीवद्भिर् एव **तैः** सम-दर्शिभिः पण्डितैः **जितः** वशीकृतः **सर्गः** जन्म **येषां साम्ये** सर्व-भूतेषु ब्रह्मणि समभावे **स्थितं** निश्चलीभूतं **मनः** अन्तःकरणम्।  
-**निर्दोषं** यद्यपि दोषवत्सु श्वपाकादिषु मूढैः तद् दोषैः दोषवत् इव विभाव्यते  
-तथापि तद् दोषैः अस्पृष्टम् इति निर्दोषं दोष-वर्जितं हि यस्मात् नापि स्व-गुण-भेद-भिन्नम् निर्गुणत्वात् चैतन्यस्य।  
-वक्ष्यति च भगवान् इच्छादीनां क्षेत्र-धर्मत्वम् अनादित्वान् निर्गुणत्वात् (गीता 13.31) इति च।  
-नापि अन्त्या विशेषाः आत्मनो भेदकाः सन्ति प्रतिशरीरं  
-तेषां सत्त्वे प्रमाणानुपपत्तेः।  
-अतः **समं ब्रह्म** एकं च।  
-**तस्मात् ब्रह्मणि** एव **ते स्थिताः।** तस्मात् न दोष-गन्ध-मात्रम् अपि  
-तान् स्पृशति देहादि-संघात् आत्म-दर्शनाभिमानाभावात् तेषाम्।  
-देहादि-संघात् आत्म-दर्शनाभिमानवद् विषयं तु तत् सूत्रम् समासमाभ्यां  
-विषम-समे पूजातः (गौ0 स्मृ0 17.20) इति पूजाविषयत्वेन विशेषणात्।  
-दृश्यते हि ब्रह्म-वित् षडङ्ग-वित् चतुर्-वेद-वित् इति पूजादानादौ गुण-विशेष-संबन्धः कारणम्।  
-ब्रह्म तु सर्व-गुण-दोष-संबन्धवर्जितमित्यतः  
-ब्रह्मणि ते स्थिताः इति युक्तम्।  
-कर्म-विषयं च समासमाभ्याम् इत्यादि।  
-इदं तु सर्व-कर्म-संन्यास-विषयं प्रस्तुतम् सर्व-कर्माणि मनसा (गीता 5.13)  
-इत्य् आरभ्य आध्याय-परिसमाप्तेः॥  
-यस्मात् निर्दोषं समं ब्रह्म आत्मा तस्मात्
-</details>
+॥5.19॥ **इह एव** जीवद्भिर् एव **तैः** सम-दर्शिभिः पण्डितैः **जितः** वशीकृतः **सर्गः** जन्म **येषां साम्ये** सर्व-भूतेषु ब्रह्मणि समभावे **स्थितं** निश्चलीभूतं **मनः** अन्तःकरणम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.19॥ **इह एव** जीवद्भिरेव **तैः** समदर्शिभिः पण्डितैः **जितः** वशीकृतः **सर्गः** जन्म **येषां साम्ये** सर्वभूतेषु ब्रह्मणि समभावे **स्थितं** निश्चलीभूतं **मनः** अन्तःकरणम्। **निर्दोषं** यद्यपि दोषवत्सु श्वपाकादिषु मूढैः तद्दोषैः दोषवत् इव विभाव्यते तथापि तद्दोषैः अस्पृष्टम् इति निर्दोषं दोषवर्जितं हि यस्मात् नापि स्वगुणभेदभिन्नम् निर्गुणत्वात् चैतन्यस्य। वक्ष्यति च भगवान् इच्छादीनां क्षेत्रधर्मत्वम् अनादित्वान्निर्गुणत्वात् (गीता 13.31) इति च। नापि अन्त्या विशेषाः आत्मनो भेदकाः सन्ति प्रतिशरीरं तेषां सत्त्वे प्रमाणानुपपत्तेः। अतः **समं ब्रह्म** एकं च। **तस्मात् ब्रह्मणि** एव **ते स्थिताः।** तस्मात् न दोषगन्धमात्रमपि तान् स्पृशति देहादिसंघातात्मदर्शनाभिमानाभावात् तेषाम्। देहादिसंघातात्मदर्शनाभिमानवद्विषयं तु तत् सूत्रम् समासमाभ्यां विषमसमे पूजातः (गौ0 स्मृ0 17.20) इति पूजाविषयत्वेन विशेषणात्। दृश्यते हि ब्रह्मवित् षडङ्गवित् चतुर्वेदवित् इति पूजादानादौ गुणविशेषसंबन्धः कारणम्। ब्रह्म तु सर्वगुणदोषसंबन्धवर्जितमित्यतः ब्रह्मणि ते स्थिताः इति युक्तम्। कर्मविषयं च समासमाभ्याम् इत्यादि। इदं तु सर्वकर्मसंन्यासविषयं प्रस्तुतम् सर्वकर्माणि मनसा (गीता 5.13) इत्यारभ्य आध्यायपरिसमाप्तेः॥ यस्मात् निर्दोषं समं ब्रह्म आत्मा तस्मात्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.19 Iha eva, here itself, even while they are living; is sargah, rirth;
-jitah, conered, overcome; taih, by them, by the learned ones who see
-with eanimity; yesam, whose; manah, minds, the internal organs; are
-sthitam, established, made steadfast; samye, on sameness, in Brahman
-that exists as the same in all beings. It is nirdosam, free from
-defects. Because of Its existence in such mean objects as an eater of
-dog's meat, etc., though It is supposed by fools to be affected by the
-defects of those (objects), still It remains untouched by those
-blemishes, hi, because It is free from defects. Nor even is It
-differentiated by Its alities, since Consciousness is free from
-alifications. And the Lord will speak of desires etc. (cf. 13.6 etc.) as
-the attributes of the aggregate of body and organs, and will also say,
-'Being without beginning and without alities' (13.31). Nor even are
-there the ultimate distinctions which can create differentiation in the
-Self, \[According to the Vaisesikas, everything is possessed of not only
-alities but also of antya-visesa (ultimate distinction), which is a
-category like substance, ality, action, etc. This distinction makes
-every entity different from other entities. Thus, individual souls have
-their own ultimate distinctions by the very fact that they are
-individuals. Vedanta denies such a category. Besides, the Self is one
-and omnipresent. Therefore there is nothing else from which It can be
-distinguished.-Tr.\] because there is nothing to prove that these
-ultimate distinctions exist in every body. Hence, samam brahma, Brahman
-is the same and one. Tasmat, therefore; te, they; sthitah, are
-established; brahmani, in Brahman Itself. As a result, not even a shade
-of defect touches them. For they have no self-identification in the form
-of perceiving the aggregate of body etc. as the Self. On the other hand,
-that statement (Gau. Sm. 17.20) refers to the man who has
-self-identification in the form of perceiving the aggregate of body,
-(organs) etc. as the Self, for that statement-'A sacrificer incurs sin
-by not adoring eally one who is an eal, and by adoring eally one who is
-not eal to himself, pointedly refers to persons who are the objects of
-adoration. It is indeed seen that in worship, charity, etc. the
-determining factors are the possession of such special alities as being
-'a knower of Brahman', 'versed in the six auxiliary branches of Vedic
-learning', and 'versed in the four Vedas'. But Brahman is bereft of
-association with all alities and defects. This being so, it is logical
-that they are established in Brahman. And 'adoring an eal, ৷৷.an uneal,'
-etc. has reference to men of action. \[Those engaged in actions with a
-sense of agentship, etc.-Tr.\] But this subject under consideration,
-beginning from 'The embodied man৷৷.having given up all actions mentally'
-(13) to the end of the chapter, is concerning one who has given up all
-actions. Since the Self is Brahman which is without blemish and is the
-same (in all), therefore-
+5.19 Iha eva, here itself, even while they are living; is sargah, rirth; jitah, conered, overcome; taih, by them, by the learned ones who see with eanimity; yesam, whose; manah, minds, the internal organs; are sthitam, established, made steadfast; samye, on sameness, in Brahman that exists as the same in all beings. It is nirdosam, free from defects.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.19॥ उ₀ वे दोषी नहीं हैं क्योंकि जिनका अन्तःकरण समतामें अर्थात् सब
-भूतोंके अन्तर्गत ब्रह्मरूप समभावमें स्थित यानी निश्चल हो गया है उन
-समदर्शी पण्डितोंने यहाँ जीवितावस्थामें ही सर्गको यानी जन्मको जीत लिया है
-अर्थात् उसे अपने अधीन कर लिया है। क्योंकि ब्रह्म निर्दोष ( और सम ) है।
-यद्यपि मूर्ख लोगोंको दोषयुक्त चाण्डालादिमें उनके दोषोंके कारण आत्मा
-दोषयुक्तसा प्रतीत होता है तो भी वास्तवमें वह ( आत्मा ) उनके दोषोंसे
-निर्लिप्त ही है। चेतन आत्मा निर्गुण होनेके कारण अपने गुणके भेदसे भी
-भिन्न नहीं है। भगवान् भी इच्छादिको क्षेत्रके ही धर्म बतलावेंगे तथा अनादि
-और निर्गुण होनेके कारण ( आत्मा लिप्त नहीं होता ) यह भी कहेंगे। ( वैशेषिक
-शास्त्रमें बतलाये हुए नित्य द्रव्यगत ) अन्त्य विशेष भी आत्मामें भेद
-उत्पन्न करनेवाले नहीं हैं क्योंकि प्रत्येक शरीरमें उन अन्त्य विशेषोंके
-होनेका कोई प्रमाण सम्भव नहीं है। अतः ( यह सिद्ध हुआ कि ) ब्रह्म सम है और
-एक ही है। इसलिये वे समदर्शी पुरुष ब्रह्ममें ही स्थित हैं इसी कारण उनको
-दोषकी गन्ध भी स्पर्श नहीं कर पाती क्योंकि उनमेंसे देहादि संघातको
-आत्मारूपसे देखनेका अभिमान जाता रहा है॥ समासमाभ्यां विषमसमे पूजातः यह
-सूत्र पूजाविषयक विशेषणसे युक्त होनेके कारण देहादि संघातमें आत्मदृष्टिके
-अभिमानवाले पुरुषोंके विषयमें है। क्योंकि पूजा दान आदि कर्मोंमें (
-भेदबुद्धिका ) कारण ब्रह्मवेत्ता छओं अङ्गोंको जाननेवाला चारों वेदोंको
-जाननेवाला इत्यादि विशेष गुणोंका सम्बन्ध देखा जाता है। परंतु ब्रह्म
-सम्पूर्ण गुणदोषोंके सम्बन्धसे रहित है इसलिये यह ( कहना ) ठीक है कि वे
-ब्रह्ममें स्थित हैं। इसके अतिरिक्त समासमाभ्याम् इत्यादि कथन तो
-कर्मियोंके विषयमें है और यह सर्वकर्माणि मनसा इस श्लोकसे लेकर
-अध्यायसमाप्तितक सारा प्रकरण सर्वकर्मसंन्यासी के विषयमें है।
+॥5.19॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.19॥ सात्त्विकेषु राजसेषु तामसेषु च सत्वेषु समत्व-दर्शनम् अनुचितम् इति
-शङ्कते **नन्व् इति।** सर्वत्र समदर्शिनस्तच्छब्देन परामृश्यन्ते।  
-तेषां
-दोषवत्त्वाद् अभोज्यान्नत्वमित्यत्र प्रमाणम् आह **समासमाभ्याम् इति।**
-समानाम् अध्यय-नादिभिः।  
-समान-धर्मकाणां वस्त्रालंकारादिपूजया विषमे
-प्रतिपत्ति-विशेषे क्रियमाणे सत्य-समानां चासमान-धर्मकाणां
-कस्यचिद् एक-वेदत्वमपरस्य द्विवेदत्वमित्यादि-धर्मवतां प्राग्-उक्ततया पूजया समे
-प्रतिपत्ति-विशेषे पूजयिता पुरुष-विशेषं ज्ञात्वा
-प्रतिपत्तिमकुर्वन्धनाद् धर्माच् च हीयते  
-तेन सात्त्विके राजस-तामसयोश् च
-समबुद्धिं कुर्वन्प्रत्यवैतीत्यर्थः।  
-उत्तरत्वेनोत्तरश्लोकम् अवतारयति **न ते
-दोषवन्त इति।** स्मृत्य्-अवष्टम्भेन  
-सर्व-सत्त्वेषु समत्व-दर्शिनां
-दोषवत्त्वमुक्तं कथं नास्तीति प्रतिज्ञामात्रेण सिध्यतीति शङ्कते
-**कथम् इति।** स्मृतेर् गतिम् अग्रे वदिष्यन्निर्दोषत्वं समत्व-दर्शिनां विशदयति
-**इहैवेति।** सर्वेषां चेतनानां साम्ये प्रवण-मनसां ब्रह्म-लोक-गमनम् अन्तरेण
-तस्मिन्नेव देहे परिभूत-जन्मनाम् अशेष-दोष-राहित्ये हेतुम् आह **निर्दोषं हीति।**
-वर्तमानो देहः सप्तम्या परिगृह्यते।  
-तानेव सम-दर्शिनो विशिनष्टि
-**येषाम् इति।** ननु ब्रह्मणो निर्दोषत्वमसिद्धं दोषवत्सु श्वपाकादिषु
-तद् दोषैर् दोषवत्त्वोपलम्भ-संभवात्तत्राह **यद्य् अपीति।** यस्मात् तन्-निर्दोषं
-तस्मात् तस्मिन् ब्रह्मणि स्थितैर् निर्दोषैः सर्गो जित इति संबन्धः।  
-ब्रह्मणो
-गुणभूयस्त्वादल्पीयान्दोषो ऽपि स्याद् इत्याशङ्क्याह **नापीति।** चेतनस्य
-स्व-गुण-विशेषविशिष्टत्वमनिष्टं निर्गुणत्व-श्रवणाद् इत्य-युक्तम् इच्छादीनां
-परिशेषाद् आत्म-धर्मत्वस्य कैश्चिन्निश्चितत्वाद् इत्याशङ्क्याह **वक्ष्यति
-चेति।** आत्मनो निर्गुणत्वे वाक्य-शेषं प्रमाणयति **अनादित्वाद् इति।** चकारो
-वक्ष्यतीत्यनेन संबन्धार्थः।  
-गुण-दोष-वशाद् आत्मनो भेदाभावे ऽपि
-भेदो ऽन्त्यविशेषेभ्यो भविष्यतीत्यतिप्रसङ्गाद् आशङ्क्य दूषयति **नापीति।**
-प्रतिशरीरम् आत्म-भेद-सिद्धौ तद्धेतुत्वेन तेषां सत्त्वं तेषां च सत्त्वे
-प्रतिशरीरम् आत्मनो भेद-सिद्धिर् इति परस्-पराश्रयत्वम् अभिप्रेत्य हेतुम् आह
-प्रतिशरीरम् इति।  
-आत्मनो भेदकाभावे फलितम् आह **अत इति।** समत्वम् एव व्याकरोति
-**एकं चेति।** ब्रह्मणो निर्विशेषत्वेनैकत्वाज्जीवानां च
-भेदकाभावेनैकत्वस्योक्तत्वाद् एक-लक्षणत्वाद् एकत्वं जीव-ब्रह्मणोर् एष्टव्यम् इत्य् आह
-**तस्माद् इति।** जीव-ब्रह्मणोर् एकत्वे  
-जीवानां ब्रह्मवन्निर्दोषत्वं
-सिध्य्-अतीत्याह **तस्मान्नेति।** तच्छब्दार्थम् एव स्फोरयति **देहादीति।** यदि
-सर्व-सत्त्वेषु समत्व-दर्शनम् अदुष्टमिष्टं तर्हि कथं गौतमसूत्रमित्याशङ्क्याह
-**देहादि-संघातेति।** सूत्रस्य यथोक्ताभिमानवद् विषयत्वे गमकम् आह **पूजेति।**
-यदि वा चतुर्-वेदानाम् एव सतां पूजया वैषम्यं यदि वा चतुर्-वेदानां षडङ्ग-विदां
-च पूजया साम्यं तदा तेषामुक्त-पूजा-विषयाणां केषांचिन्मनो-विकार-संभवे कर्ता
-प्रत्यवैतीत्यविद्वद्विषयत्वं सूत्रस्य प्रतिभातीत्यर्थः।  
-तत्रैव
-चानुभवमनुकूलत्वेनोदाहरति **दृश्यते हीति।** देहादि-संघाताभिमानवतां
-गुण-दोष-संबन्ध-संभवात् तद् विषयं सूत्रमित्य् उक्तम् इदानीं
-ब्रह्मात्म-दर्शनाभिमानवतां गुण-दोषासंबन्धान्न तद् विषयं
-सूत्रमित्य् अभिप्रेत्याह **ब्रह्म त्विति।** इतश् च नेदं सूत्रं
-ब्रह्मविद्विषयमित्याह **कर्मीति।** तत्रैव पूजा-परिभव-संभवादित्यर्थः।  
-ननु
-यत्र समत्व-दर्शनं तत्रैव त्विदं सूत्रं न तु कर्मिण्यकर्मिणि वेति
-विभागो ऽस्ति तत्राह **इदं त्विति।** समत्व-दर्शनस्य संन्यासि-विषयत्वेन
-प्रस्तुतत्वे हेतुम् आह **सर्व-कर्माणीति।**
-आऽध्याय-परिसमाप्तेः सर्व-कर्माणीत्यारभ्य तत्र तत्र
-सर्व-कर्म-संन्यासाभिधानात् तद् विषयम् इदं समत्व-दर्शनं गम्यते तत्र तन्-निरहंकारे
-निरवकाशं सूत्रमित्य् अर्थः।
+॥5.19॥
+
+</details>
+
+</details>
+
+  
+**निर्दोषं** यद्यपि दोषवत्सु श्वपाकादिषु मूढैः तद् दोषैः दोषवत् इव विभाव्यते  
+तथापि तद् दोषैः अस्पृष्टम् इति निर्दोषं दोष-वर्जितं हि यस्मात् नापि स्व-गुण-भेद-भिन्नम् निर्गुणत्वात् चैतन्यस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Because of Its existence in such mean objects as an eater of dog's meat, etc., though It is supposed by fools to be affected by the defects of those (objects), still It remains untouched by those blemishes, hi, because It is free from defects. Nor even is It differentiated by Its alities, since Consciousness is free from alifications.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ वे दोषी नहीं हैं क्योंकि जिनका अन्तःकरण समतामें अर्थात् सब भूतोंके अन्तर्गत ब्रह्मरूप समभावमें स्थित यानी निश्चल हो गया है उन समदर्शी पण्डितोंने यहाँ जीवितावस्थामें ही सर्गको यानी जन्मको जीत लिया है अर्थात् उसे अपने अधीन कर लिया है। क्योंकि ब्रह्म निर्दोष ( और सम ) है। यद्यपि मूर्ख लोगोंको दोषयुक्त चाण्डालादिमें उनके दोषोंके कारण आत्मा दोषयुक्तसा प्रतीत होता है तो भी वास्तवमें वह ( आत्मा ) उनके दोषोंसे निर्लिप्त ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सात्त्विकेषु राजसेषु तामसेषु च सत्वेषु समत्व-दर्शनम् अनुचितम् इति शङ्कते **नन्व् इति।** सर्वत्र समदर्शिनस्तच्छब्देन परामृश्यन्ते। तेषां दोषवत्त्वाद् अभोज्यान्नत्वमित्यत्र प्रमाणम् आह **समासमाभ्याम् इति।** समानाम् अध्यय-नादिभिः। समान-धर्मकाणां वस्त्रालंकारादिपूजया विषमे प्रतिपत्ति-विशेषे क्रियमाणे सत्य-समानां चासमान-धर्मकाणां कस्यचिद् एक-वेदत्वमपरस्य द्विवेदत्वमित्यादि-धर्मवतां प्राग्-उक्ततया पूजया समे प्रतिपत्ति-विशेषे पूजयिता पुरुष-विशेषं ज्ञात्वा प्रतिपत्तिमकुर्वन्धनाद् धर्माच् च हीयते  
+तेन सात्त्विके राजस-तामसयोश् च समबुद्धिं कुर्वन्प्रत्यवैतीत्यर्थः। उत्तरत्वेनोत्तरश्लोकम् अवतारयति **न ते दोषवन्त इति।** स्मृत्य्-अवष्टम्भेन  
+सर्व-सत्त्वेषु समत्व-दर्शिनां दोषवत्त्वमुक्तं कथं नास्तीति प्रतिज्ञामात्रेण सिध्यतीति शङ्कते **कथम् इति।** स्मृतेर् गतिम् अग्रे वदिष्यन्निर्दोषत्वं समत्व-दर्शिनां विशदयति **इहैवेति।** सर्वेषां चेतनानां साम्ये प्रवण-मनसां ब्रह्म-लोक-गमनम् अन्तरेण तस्मिन्नेव देहे परिभूत-जन्मनाम् अशेष-दोष-राहित्ये हेतुम् आह **निर्दोषं हीति।** वर्तमानो देहः सप्तम्या परिगृह्यते। तानेव सम-दर्शिनो विशिनष्टि **येषाम् इति।** ननु ब्रह्मणो निर्दोषत्वमसिद्धं दोषवत्सु श्वपाकादिषु तद् दोषैर् दोषवत्त्वोपलम्भ-संभवात्तत्राह **यद्य् अपीति।** यस्मात् तन्-निर्दोषं तस्मात् तस्मिन् ब्रह्मणि स्थितैर् निर्दोषैः सर्गो जित इति संबन्धः।
+
+</details>
+
+</details>
+
+  
+वक्ष्यति च भगवान् इच्छादीनां क्षेत्र-धर्मत्वम् अनादित्वान् निर्गुणत्वात् (गीता 13.31) इति च।   
+नापि अन्त्या विशेषाः आत्मनो भेदकाः सन्ति प्रतिशरीरं  
+तेषां सत्त्वे प्रमाणानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And the Lord will speak of desires etc. (cf. 13.6 etc.) as the attributes of the aggregate of body and organs, and will also say, 'Being without beginning and without alities' (13.31). Nor even are there the ultimate distinctions which can create differentiation in the Self, \[According to the Vaisesikas, everything is possessed of not only alities but also of antya-visesa (ultimate distinction), which is a category like substance, ality, action, etc. This distinction makes every entity different from other entities. Thus, individual souls have their own ultimate distinctions by the very fact that they are individuals. Vedanta denies such a category. Besides, the Self is one and omnipresent. Therefore there is nothing else from which It can be distinguished.-Tr.\] because there is nothing to prove that these ultimate distinctions exist in every body.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+चेतन आत्मा निर्गुण होनेके कारण अपने गुणके भेदसे भी भिन्न नहीं है। भगवान् भी इच्छादिको क्षेत्रके ही धर्म बतलावेंगे तथा अनादि और निर्गुण होनेके कारण ( आत्मा लिप्त नहीं होता ) यह भी कहेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ब्रह्मणो गुणभूयस्त्वादल्पीयान्दोषो ऽपि स्याद् इत्याशङ्क्याह **नापीति।** चेतनस्य स्व-गुण-विशेषविशिष्टत्वमनिष्टं निर्गुणत्व-श्रवणाद् इत्य-युक्तम् इच्छादीनां परिशेषाद् आत्म-धर्मत्वस्य कैश्चिन्निश्चितत्वाद् इत्याशङ्क्याह **वक्ष्यति चेति।** आत्मनो निर्गुणत्वे वाक्य-शेषं प्रमाणयति **अनादित्वाद् इति।** चकारो वक्ष्यतीत्यनेन संबन्धार्थः। गुण-दोष-वशाद् आत्मनो भेदाभावे ऽपि भेदो ऽन्त्यविशेषेभ्यो भविष्यतीत्यतिप्रसङ्गाद् आशङ्क्य दूषयति **नापीति।** प्रतिशरीरम् आत्म-भेद-सिद्धौ तद्धेतुत्वेन तेषां सत्त्वं तेषां च सत्त्वे प्रतिशरीरम् आत्मनो भेद-सिद्धिर् इति परस्-पराश्रयत्वम् अभिप्रेत्य हेतुम् आह प्रतिशरीरम् इति। आत्मनो भेदकाभावे फलितम् आह **अत इति।**
+
+</details>
+
+</details>
+
+  
+अतः **समं ब्रह्म** एकं च।   
+**तस्मात् ब्रह्मणि** एव **ते स्थिताः।** तस्मात् न दोष-गन्ध-मात्रम् अपि  
+तान् स्पृशति देहादि-संघात् आत्म-दर्शनाभिमानाभावात् तेषाम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, samam brahma, Brahman is the same and one. Tasmat, therefore; te, they; sthitah, are established; brahmani, in Brahman Itself.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( वैशेषिक शास्त्रमें बतलाये हुए नित्य द्रव्यगत ) अन्त्य विशेष भी आत्मामें भेद उत्पन्न करनेवाले नहीं हैं क्योंकि प्रत्येक शरीरमें उन अन्त्य विशेषोंके होनेका कोई प्रमाण सम्भव नहीं है। अतः ( यह सिद्ध हुआ कि ) ब्रह्म सम है और एक ही है। इसलिये वे समदर्शी पुरुष ब्रह्ममें ही स्थित हैं इसी कारण उनको दोषकी गन्ध भी स्पर्श नहीं कर पाती क्योंकि उनमेंसे देहादि संघातको आत्मारूपसे देखनेका अभिमान जाता रहा है॥
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+समत्वम् एव व्याकरोति **एकं चेति।**
+
+</details>
+
+</details>
+
+  
+देहादि-संघात् आत्म-दर्शनाभिमानवद् विषयं तु तत् सूत्रम् समासमाभ्यां  
+विषम-समे पूजातः (गौ0 स्मृ0 17.20) इति पूजाविषयत्वेन विशेषणात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As a result, not even a shade of defect touches them. For they have no self-identification in the form of perceiving the aggregate of body etc. as the Self. On the other hand, that statement (Gau. Sm. 17.20) refers to the man who has self-identification in the form of perceiving the aggregate of body, (organs) etc. as the Self, for that statement-'A sacrificer incurs sin by not adoring eally one who is an eal, and by adoring eally one who is not eal to himself, pointedly refers to persons who are the objects of adoration.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+समासमाभ्यां विषमसमे पूजातः यह सूत्र पूजाविषयक विशेषणसे युक्त होनेके कारण देहादि संघातमें आत्मदृष्टिके अभिमानवाले पुरुषोंके विषयमें है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ब्रह्मणो निर्विशेषत्वेनैकत्वाज्जीवानां च भेदकाभावेनैकत्वस्योक्तत्वाद् एक-लक्षणत्वाद् एकत्वं जीव-ब्रह्मणोर् एष्टव्यम् इत्य् आह **तस्माद् इति।** जीव-ब्रह्मणोर् एकत्वे  
+जीवानां ब्रह्मवन्निर्दोषत्वं सिध्य्-अतीत्याह **तस्मान्नेति।** तच्छब्दार्थम् एव स्फोरयति **देहादीति।** यदि सर्व-सत्त्वेषु समत्व-दर्शनम् अदुष्टमिष्टं तर्हि कथं गौतमसूत्रमित्याशङ्क्याह **देहादि-संघातेति।**
+
+</details>
+
+</details>
+
+  
+दृश्यते हि ब्रह्म-वित् षडङ्ग-वित् चतुर्-वेद-वित् इति पूजादानादौ गुण-विशेष-संबन्धः कारणम्।   
+ब्रह्म तु सर्व-गुण-दोष-संबन्धवर्जितमित्यतः  
+ब्रह्मणि ते स्थिताः इति युक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is indeed seen that in worship, charity, etc. the determining factors are the possession of such special alities as being 'a knower of Brahman', 'versed in the six auxiliary branches of Vedic learning', and 'versed in the four Vedas'.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सूत्रस्य यथोक्ताभिमानवद् विषयत्वे गमकम् आह **पूजेति।** यदि वा चतुर्-वेदानाम् एव सतां पूजया वैषम्यं यदि वा चतुर्-वेदानां षडङ्ग-विदां च पूजया साम्यं तदा तेषामुक्त-पूजा-विषयाणां केषांचिन्मनो-विकार-संभवे कर्ता प्रत्यवैतीत्यविद्वद्विषयत्वं सूत्रस्य प्रतिभातीत्यर्थः। तत्रैव चानुभवमनुकूलत्वेनोदाहरति **दृश्यते हीति।** देहादि-संघाताभिमानवतां गुण-दोष-संबन्ध-संभवात् तद् विषयं सूत्रमित्य् उक्तम् इदानीं ब्रह्मात्म-दर्शनाभिमानवतां गुण-दोषासंबन्धान्न तद् विषयं सूत्रमित्य् अभिप्रेत्याह **ब्रह्म त्विति।**
+
+</details>
+
+</details>
+
+  
+कर्म-विषयं च समासमाभ्याम् इत्यादि।   
+इदं तु सर्व-कर्म-संन्यास-विषयं प्रस्तुतम् सर्व-कर्माणि मनसा (गीता 5.13)  
+इत्य् आरभ्य आध्याय-परिसमाप्तेः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But Brahman is bereft of association with all alities and defects. This being so, it is logical that they are established in Brahman. And 'adoring an eal, ৷৷.an uneal,' etc. has reference to men of action. \[Those engaged in actions with a sense of agentship, etc.-Tr.\] But this subject under consideration, beginning from 'The embodied man৷৷.having given up all actions mentally' (13) to the end of the chapter, is concerning one who has given up all actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि पूजा दान आदि कर्मोंमें ( भेदबुद्धिका ) कारण ब्रह्मवेत्ता छओं अङ्गोंको जाननेवाला चारों वेदोंको जाननेवाला इत्यादि विशेष गुणोंका सम्बन्ध देखा जाता है। परंतु ब्रह्म सम्पूर्ण गुणदोषोंके सम्बन्धसे रहित है इसलिये यह ( कहना ) ठीक है कि वे ब्रह्ममें स्थित हैं। इसके अतिरिक्त समासमाभ्याम् इत्यादि कथन तो कर्मियोंके विषयमें है और यह सर्वकर्माणि मनसा इस श्लोकसे लेकर अध्यायसमाप्तितक सारा प्रकरण सर्वकर्मसंन्यासी के विषयमें है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इतश् च नेदं सूत्रं ब्रह्मविद्विषयमित्याह **कर्मीति।** तत्रैव पूजा-परिभव-संभवादित्यर्थः। ननु यत्र समत्व-दर्शनं तत्रैव त्विदं सूत्रं न तु कर्मिण्यकर्मिणि वेति विभागो ऽस्ति तत्राह **इदं त्विति।** समत्व-दर्शनस्य संन्यासि-विषयत्वेन प्रस्तुतत्वे हेतुम् आह **सर्व-कर्माणीति।** आऽध्याय-परिसमाप्तेः सर्व-कर्माणीत्यारभ्य तत्र तत्र सर्व-कर्म-संन्यासाभिधानात् तद् विषयम् इदं समत्व-दर्शनं गम्यते तत्र तन्-निरहंकारे निरवकाशं सूत्रमित्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+यस्मात् निर्दोषं समं ब्रह्म आत्मा तस्मात्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since the Self is Brahman which is without blemish and is the same (in all), therefore-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -456,5 +487,4 @@ Even here birth is overcome by them whose mind rests on equality. Spotless, inde
 प्रत्यग्-दृष्टया कबलित-विषम-भावे पर-ब्रह्मणि तद् भावमापद्य स्थिताः,  
 अत एव निर्दुष्टाः पण्डिता इत्य् अर्थः ।  
 साम्यब्रह्मभावापन्नपण्डितलक्षणमाह—
-</details>
 </details>

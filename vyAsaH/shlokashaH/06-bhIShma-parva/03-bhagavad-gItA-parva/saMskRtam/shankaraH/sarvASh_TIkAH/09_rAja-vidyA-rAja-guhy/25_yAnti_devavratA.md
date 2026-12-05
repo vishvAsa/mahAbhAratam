@@ -4,72 +4,114 @@ title = "25 यान्ति देवव्रता"
 
 <details><summary>शङ्करः</summary>
 
-ये ऽपि अन्य-देवताभक्तिमत्त्वेन अविधि-पूर्वकं यजन्ते; तेषामपि याग-फलं अवश्यंभावि।  
+ये ऽपि अन्य-देवताभक्तिमत्त्वेन अविधि-पूर्वकं यजन्ते; तेषामपि याग-फलं अवश्यंभावि।   
 कथम् --,  
-॥9.25॥ --,**यान्ति** गच्छन्ति **देव-व्रताः** देवेषु व्रतं नियमो भक्तिश् च येषां ते देव-व्रताः **देवान्** यान्ति।  
-**पितॄन्** अग्निष्वात्तादीन् **यान्ति पितृ-व्रताः** श्राद्धादि-क्रिया-पराः पितृ-भक्ताः।  
-**भूतानि** विनायक-मातृगण-चतुर्-भगिन्यादीनि **यान्ति भूतेज्याः** भूतानां पूजकाः।  
-**यान्ति मद्याजिनः** मद्यजन-शीलाः वैष्णवाः **माम् एव** यान्ति।  
-समाने अपि आयासे माम् एव न भजन्ते अज्ञानात्; तेन ते अल्प-फल-भाजः भवन्ति इत्य् अर्थः॥
-</details>
+॥9.25॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-येऽपि अन्यदेवताभक्तिमत्त्वेन अविधिपूर्वकं यजन्ते; तेषामपि यागफलं अवश्यंभावि। कथम् --,  
-॥9.25॥ --,**यान्ति** गच्छन्ति **देवव्रताः** देवेषु व्रतं नियमो भक्तिश्च येषां ते देवव्रताः **देवान्** यान्ति। **पितॄन्** अग्निष्वात्तादीन् **यान्ति पितृव्रताः** श्राद्धादिक्रियापराः पितृभक्ताः। **भूतानि** विनायकमातृगणचतुर्भगिन्यादीनि **यान्ति भूतेज्याः** भूतानां पूजकाः। **यान्ति मद्याजिनः** मद्यजनशीलाः वैष्णवाः **मामेव** यान्ति। समाने अपि आयासे मामेव न भजन्ते अज्ञानात्; तेन ते अल्पफलभाजः भवन्ति इत्यर्थः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.25 Deva-vratah, votaries of the gods, those whose religious
-observances \[Making offerings and presents, circumambulation, bowing
-down, etc.\] and devotion are directed to the gods; yanti, reach, go to;
-devan, the gods. Pitr-vratah, the votaries of the manes, those who are
-occupied with such rites as obseies etc., who are devoted to the manes;
-go pitrn, to the manes such as Agnisvatta and others. Bhutejyah, the
-Beings such as Vinayaka, the group of Sixteen (divine) Mothers, the Four
-Sisters, and others. And madyajinah, those who worship Me, those who are
-given to worshipping Me, the devotees of Visnu; reach mam, Me alone.
-Although the effort (involved) is the same, still owing to ingorance
-they do not worship Me exclusively. Thery they attain lesser results.
-This is the meaning. 'Not only do My devotees get the everlasting result
-in the form of non-return (to this world), but My worship also is easy.'
-How;
+9.25 Deva-vratah, votaries of the gods, those whose religious observances \[Making offerings and presents, circumambulation, bowing down, etc.\] and devotion are directed to the gods; yanti, reach, go to; devan, the gods.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.25॥ जो भक्त अन्य देवताओंकी भक्तिके रूपमें अविधिपूर्वक भी मेरा पूजन
-करते हैं उनको भी यज्ञका फल अवश्य मिलता है। कैसे ( सो कहा जाता है -- )  
-  
-जिनका नियम और भक्ति देवोंके लिये ही है वे देवउपासकगण देवोंको प्राप्त
-होते हैं। श्राद्ध आदि क्रियाके परायण हुए पितृभक्त अग्निष्वात्तादि
-पितरोंको पाते हैं। भूतोंकी पूजा करनेवाले विनायक; षोडशमातृकागण और
-चतुर्भगिनी आदि भूतगणोंको पाते हैं तथा मेरा पूजन करनेवाले वैष्णव भक्त
-अवश्यमेव मुझे ही पाते हैं। अभिप्राय यह कि समान परिश्रम होनेपर भी वे (
-अन्यदेवोपासक ) अज्ञानके कारण केवल मुझ परमेश्वरको ही नहीं भजते इसीसे वे
-अल्प फलके भागी होते हैं।  
-  
-,
+॥9.25॥ जो भक्त अन्य देवताओंकी भक्तिके रूपमें अविधिपूर्वक भी मेरा पूजन करते हैं उनको भी यज्ञका फल अवश्य मिलता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.25॥ यद्य् अन्य-देवता-भक्ता भगवत्-तत्त्वाज्ञानात् कर्म-फलाच् च्यवन्ते तर्हि
-तेषां देवतान्तर-यजनमकिंचित्करमित्याशङ्क्याह -- **ये ऽपीति।**
-देवतान्तर-याजिनाम् अनावृत्ति-फलाभावे ऽपि
-तत् तद् देवता-यागानुरूप-फल-प्राप्ति-ध्रौव्यान्न तदकिंचित्करमित्यर्थः।
-देवतान्तर-याजिनाम् आवश्यकं तत् फलम् आशङ्कापूर्वकमुदाहरति -- **कथम् इत्य्-आदिना।**
+॥9.25॥ यद्य् अन्य-देवता-भक्ता भगवत्-तत्त्वाज्ञानात् कर्म-फलाच् च्यवन्ते तर्हि तेषां देवतान्तर-यजनमकिंचित्करमित्याशङ्क्याह -- **ये ऽपीति।** देवतान्तर-याजिनाम् अनावृत्ति-फलाभावे ऽपि तत् तद् देवता-यागानुरूप-फल-प्राप्ति-ध्रौव्यान्न तदकिंचित्करमित्यर्थः। देवतान्तर-याजिनाम् आवश्यकं तत् फलम् आशङ्कापूर्वकमुदाहरति -- **कथम् इत्य्-आदिना।**
+
+</details>
+
+</details>
+
+--,**यान्ति** गच्छन्ति **देव-व्रताः** देवेषु व्रतं नियमो भक्तिश् च येषां ते देव-व्रताः **देवान्** यान्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Pitr-vratah, the votaries of the manes, those who are occupied with such rites as obseies etc., who are devoted to the manes; go pitrn, to the manes such as Agnisvatta and others. Bhutejyah, the Beings such as Vinayaka, the group of Sixteen (divine) Mothers, the Four Sisters, and others. And madyajinah, those who worship Me, those who are given to worshipping Me, the devotees of Visnu; reach mam, Me alone.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे ( सो कहा जाता है -- )  
+  
+जिनका नियम और भक्ति देवोंके लिये ही है वे देवउपासकगण देवोंको प्राप्त होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 नियमो बल्य्-उपहार-प्रदक्षिण-प्रह्वीभावादिर् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+**पितॄन्** अग्निष्वात्तादीन् **यान्ति पितृ-व्रताः** श्राद्धादि-क्रिया-पराः पितृ-भक्ताः।   
+**भूतानि** विनायक-मातृगण-चतुर्-भगिन्यादीनि **यान्ति भूतेज्याः** भूतानां पूजकाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Although the effort (involved) is the same, still owing to ingorance they do not worship Me exclusively. Thery they attain lesser results.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्राद्ध आदि क्रियाके परायण हुए पितृभक्त अग्निष्वात्तादि पितरोंको पाते हैं। भूतोंकी पूजा करनेवाले विनायक; षोडशमातृकागण और चतुर्भगिनी आदि भूतगणोंको पाते हैं तथा मेरा पूजन करनेवाले वैष्णव भक्त अवश्यमेव मुझे ही पाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 देवतान्तराराधनस्यान्तवत् फलम् उक्त्वा  
-भगवद्-आराधनस्यानन्त-फलत्वम् आह --
-**यान्तीति।** भगवद्-आराधनस्यानन्त-फलत्वे  
-देवतान्तराराधनं त्यक्त्वा
-भगवद्-आराधनम् एव युक्तम् आयास-साभ्यात् फलातिरेकाच्चेत्याशङ्क्याह --
-**समाने ऽपीति।** अज्ञानाधीनत्वेन देवतान्तराराधनवतां फलतो न्यूनतां दर्शयति
--- **तेनेति।**
+भगवद्-आराधनस्यानन्त-फलत्वम् आह -- **यान्तीति।**
+
+</details>
+
+</details>
+
+  
+**यान्ति मद्याजिनः** मद्यजन-शीलाः वैष्णवाः **माम् एव** यान्ति।   
+समाने अपि आयासे माम् एव न भजन्ते अज्ञानात्; तेन ते अल्प-फल-भाजः भवन्ति इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the meaning. 'Not only do My devotees get the everlasting result in the form of non-return (to this world), but My worship also is easy.' How;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि समान परिश्रम होनेपर भी वे ( अन्यदेवोपासक ) अज्ञानके कारण केवल मुझ परमेश्वरको ही नहीं भजते इसीसे वे अल्प फलके भागी होते हैं।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवद्-आराधनस्यानन्त-फलत्वे  
+देवतान्तराराधनं त्यक्त्वा भगवद्-आराधनम् एव युक्तम् आयास-साभ्यात् फलातिरेकाच्चेत्याशङ्क्याह -- **समाने ऽपीति।** अज्ञानाधीनत्वेन देवतान्तराराधनवतां फलतो न्यूनतां दर्शयति -- **तेनेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -189,5 +231,4 @@ Votaries of the Gods go to the Gods; to the Pitṛis go the votaries of the Pit�
 माम् एव जीवन्मुक्त-पटल-गम्यं यान्ति ।  
 सद्यो मुक्ता भवन्तीत्यर्थः ।  
 बहुलतरायास-लभ्यदेवादि-प्राप्तिफलमन्तवन्मत्-प्राप्ति-फलम् अनन्तम् अपि कर्तुमतिसुकरमित्युपदिशति-
-</details>
 </details>

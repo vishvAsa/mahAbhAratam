@@ -8,39 +8,29 @@ title = "34 यया तु"
 तान् धर्म-कामार्थान् **धृत्या** यया **धारयते** मनसि नित्यम् एव कर्तव्य-रूपान् अवधारयति हे **अर्जुन; प्रसङ्गेन**  
 यस्य यस्य धर्मादेः धारण-प्रसङ्गः  
 तेन तेन प्रसङ्गेन **फलाकाङ्क्षी** च भवति यः पुरुषः; तस्य **धृतिः** या; **सा पार्थ; राजसी**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.34॥ --,**यया तु धर्मकामार्थान्** धर्मश्च कामश्च अर्थश्च धर्मकामार्थाः तान् धर्मकामार्थान् **धृत्या** यया **धारयते** मनसि नित्यमेव कर्तव्यरूपान् अवधारयति हे **अर्जुन; प्रसङ्गेन** यस्य यस्य धर्मादेः धारणप्रसङ्गः तेन तेन प्रसङ्गेन **फलाकाङ्क्षी** च भवति यः पुरुषः; तस्य **धृतिः** या; **सा पार्थ; राजसी**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.34 Tu, but, O Partha; the dhrtya, firmness; yaya, with which; a
-person dharayate, holds on to; dharma-kama-arthan, righteousness,
-covetable things and wealth-entertains the conviction in the mind that
-these ought to be pursued always; and becomes phala-akanksi, desirous of
-their fruits; prasangena, as the occasion for each arises, according as
-the situation arises for holding on to any one of dharma etc.; sa, that;
-dhrtih, firmness; is rajasi, born of rajas.
+18.34 Tu, but, O Partha; the dhrtya, firmness; yaya, with which; a person dharayate, holds on to; dharma-kama-arthan, righteousness, covetable things and wealth-entertains the conviction in the mind that these ought to be pursued always; and becomes phala-akanksi, desirous of their fruits; prasangena, as the occasion for each arises, according as the situation arises for holding on to any one of dharma etc.; sa, that; dhrtih, firmness; is rajasi, born of rajas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.34॥ हे अर्जुन जिस धृतिके द्वारा मनुष्य धर्म; काम और अर्थोंको धारण
-करता है; अर्थात् जिस धृतिद्वारा मनुष्य इन सबको मनमें अवश्यकर्तव्यरूपसे
-निश्चय किया करता है। तथा जिसजिस धर्म; अर्थ आदिके धारण करनेका प्रसङ्ग आता
-है; उसउस प्रसङ्गसे ही जो मनुष्य फल चाहनेवाला है; हे पार्थ उसकी जो धृति
-है वह राजसी होती है।
+॥18.34॥ हे अर्जुन जिस धृतिके द्वारा मनुष्य धर्म; काम और अर्थोंको धारण करता है; अर्थात् जिस धृतिद्वारा मनुष्य इन सबको मनमें अवश्यकर्तव्यरूपसे निश्चय किया करता है। तथा जिसजिस धर्म; अर्थ आदिके धारण करनेका प्रसङ्ग आता है; उसउस प्रसङ्गसे ही जो मनुष्य फल चाहनेवाला है; हे पार्थ उसकी जो धृति है वह राजसी होती है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.34॥ राजसीं धृतिं दर्शयति -- **यया त्विति।** तेषां धारणप्रकारमभिनयति
--- **मनसीति।** फलाकाङ्क्षीति कस्य विशेषणं तत्राह -- **यः पुरुष इति।**
+॥18.34॥ राजसीं धृतिं दर्शयति -- **यया त्विति।** तेषां धारणप्रकारमभिनयति -- **मनसीति।** फलाकाङ्क्षीति कस्य विशेषणं तत्राह -- **यः पुरुष इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -108,5 +98,4 @@ But the firmness with which one holds fast to dharma and pleasures and wealth, d
 हे अर्जुन ! धर्मश् च कामश्चार्थश् च तान् धर्म-कामार्थान् मनसि कर्तव्य-रूपान् न्यया धृत्या धारयते, यः पुरुषः प्रसङ्गेन  
 फलाकाङ्क्षी च भवति, हे पार्थ ! तस्य सा धृतिः राजसी स्मृता ।  
 तामसीं धृतिमाह—
-</details>
 </details>

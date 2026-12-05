@@ -7,41 +7,29 @@ title = "36 द्यूतञ् छलयतामस्मि"
 ॥10.36॥ --,**द्यूतम्** अक्ष-देवनादि-लक्षणं **छलयतां** छलस्य कर्तॄणाम् **अस्मि।  
 तेजस्विनां तेजः अहम्।  
 जयः अस्मि** जेतॄणाम्; **व्यवसायः अस्मि** व्यवसायिनाम्; **सत्त्वं सत्त्ववतां** सात्त्विकानाम् **अहम्**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.36॥ --,**द्यूतम्** अक्षदेवनादिलक्षणं **छलयतां** छलस्य कर्तॄणाम् **अस्मि। तेजस्विनां तेजः अहम्। जयः अस्मि** जेतॄणाम्; **व्यवसायः अस्मि** व्यवसायिनाम्; **सत्त्वं सत्त्ववतां** सात्त्विकानाम् **अहम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.36 Chalayatam, of the fraudulent, of the deceitful; I am the dyutam,
-gambling, such as playing with dice. I am the tejah, irresistible ;nd;
-tejasvinam, of the mighty. \[Some translate this as 'the splendour of
-the splendid'.-Tr.\] I am the jayah, excellence of the excellent. \[Some
-translate this as 'the victory of the victorious'.-Tr.\] I am the
-vyavasayah, effort of the persevering. I am the sattvam, sattva ality;
-\[The result of sattva, viz virtue, knowledge, detachment, etc.\]
-sattvavatam, of those possessed of sattva.
+10.36 Chalayatam, of the fraudulent, of the deceitful; I am the dyutam, gambling, such as playing with dice. I am the tejah, irresistible ;nd; tejasvinam, of the mighty. \[Some translate this as 'the splendour of the splendid'.-Tr.\] I am the jayah, excellence of the excellent. \[Some translate this as 'the victory of the victorious'.-Tr.\] I am the vyavasayah, effort of the persevering. I am the sattvam, sattva ality; \[The result of sattva, viz virtue, knowledge, detachment, etc.\] sattvavatam, of those possessed of sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.36॥ छल करनेवालोंमें जो पासोंसे खेलना आदि द्यूत है वह मैं हूँ।
-तेजस्वियोंका मैं तेज हूँ। जीतनेवालोंका मैं विजय हूँ। निश्चय करनेवालोंका
-निश्चय ( अथवा उद्यमशीलोंका उद्यम ) हूँ और सत्त्वयुक्त पुरुषोंका अर्थात्
-सात्त्विक पुरुषोंका मैं सत्त्वगुण हूँ।
+॥10.36॥ छल करनेवालोंमें जो पासोंसे खेलना आदि द्यूत है वह मैं हूँ। तेजस्वियोंका मैं तेज हूँ। जीतनेवालोंका मैं विजय हूँ। निश्चय करनेवालोंका निश्चय ( अथवा उद्यमशीलोंका उद्यम ) हूँ और सत्त्वयुक्त पुरुषोंका अर्थात् सात्त्विक पुरुषोंका मैं सत्त्वगुण हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.36॥ द्यूतम् उक्त-लक्षणं सर्वस्वापहार-कारणम् अन्यापदेशेन पराभिप्रेतं
-निघ्नतां स्वाभिप्रेतं वा संपादयतामित्याह -- **छलस्येति।**
-तेजो ऽप्रतिहताज्ञा; उत्कर्षो जयः; व्यवसायः फल-हेतुर् उद्यमः;
-धर्म-ज्ञान–वैराग्यादि सत्त्व-कार्यं सत्त्वम्।
+॥10.36॥ द्यूतम् उक्त-लक्षणं सर्वस्वापहार-कारणम् अन्यापदेशेन पराभिप्रेतं निघ्नतां स्वाभिप्रेतं वा संपादयतामित्याह -- **छलस्येति।** तेजो ऽप्रतिहताज्ञा; उत्कर्षो जयः; व्यवसायः फल-हेतुर् उद्यमः; धर्म-ज्ञान–वैराग्यादि सत्त्व-कार्यं सत्त्वम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -128,5 +116,4 @@ I am the gambling of the fraudulent, I am the splendour of the splendid, I am vi
 फल-पर्यवसायित्वात् ।  
 सत्त्ववतां धर्मज्ञानवैराग्यादिसत्त्वकार्यमहमहमित्याह-सत्त्वमिति ।  
 वासुदेव-धनं-जय-व्यासकवयो मद्भूतय इति ज्ञेया इत्याह-
-</details>
 </details>

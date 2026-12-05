@@ -6,72 +6,84 @@ title = "40 न तदस्ति"
 
 ॥18.40॥ --,**न तत् अस्ति** तत् नास्ति **पृथिव्यां वा** मनुष्यादिषु सत्त्वं प्राणि-जातम् अन्यद् वा अप्राणि; **दिवि देवेषु वा पुनः सत्त्वम्; प्रकृतिजैः** प्रकृतितः जातैः **  
 एभिः त्रिभिः गुणैः** सत्त्वादिभिः **मुक्तं** परित्यक्तं  
-यत् स्यात्; न तत् अस्ति इति पूर्वेण संबन्धः॥  
-  
-सर्वः संसारः क्रिया-कारक-फल-लक्षणः सत्त्व-रजस्-तमो-गुणात्मकः अविद्या-परिकल्पितः समूलः अनर्थः उक्तः;  
-वृक्ष-रूप-कल्पनया च ऊर्ध्व-मूलम् (गीता 15।1) इत्य्-आदिना; तं च असङ्ग-शस्त्रेण दृढेन च्छित्त्वा (गीता 15।3) ततः पदं तत्-परिमार्गितव्यम् (गीता 15।4) इति च उक्तम्।  
-तत्र च सर्वस्य त्रि-गुणात्मकत्वात् संसार-कारण-निवृत्त्य्-अनुपपत्तौ  
-प्राप्तायाम्; यथा तन्-निवृत्तिः स्यात् तथा वक्तव्यम्; सर्वश् च गीताशास्त्रार्थः उपसंहर्तव्यः;  
-एतावान् एव च सर्व-वेद-स्मृत्य्-अर्थः पुरुषार्थम् इच्छद्भिः अनुष्ठेयः इत्य्-एवम्-अर्थम् ब्राह्मण-क्षत्रिय-विशाम् इत्य्-आदिः आरभ्यते --,
-</details>
+यत् स्यात्; न तत् अस्ति इति पूर्वेण संबन्धः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.40॥ --,**न तत् अस्ति** तत् नास्ति **पृथिव्यां वा** मनुष्यादिषु सत्त्वं प्राणिजातम् अन्यद्वा अप्राणि; **दिवि देवेषु वा पुनः सत्त्वम्; प्रकृतिजैः** प्रकृतितः जातैः **एभिः त्रिभिः गुणैः** सत्त्वादिभिः **मुक्तं** परित्यक्तं यत् स्यात्; न तत् अस्ति इति पूर्वेण संबन्धः॥  
-  
-सर्वः संसारः क्रियाकारकफललक्षणः सत्त्वरजस्तमोगुणात्मकः अविद्यापरिकल्पितः समूलः अनर्थः उक्तः; वृक्षरूपकल्पनया च ऊर्ध्वमूलम् (गीता 15।1) इत्यादिना; तं च असङ्गशस्त्रेण दृढेन च्छित्त्वा (गीता 15।3) ततः पदं तत्परिमार्गितव्यम् (गीता 15।4) इति च उक्तम्। तत्र च सर्वस्य त्रिगुणात्मकत्वात् संसारकारणनिवृत्त्यनुपपत्तौ प्राप्तायाम्; यथा तन्निवृत्तिः स्यात् तथा वक्तव्यम्; सर्वश्च गीताशास्त्रार्थः उपसंहर्तव्यः; एतावानेव च सर्ववेदस्मृत्यर्थः पुरुषार्थम् इच्छद्भिः अनुष्ठेयः इत्येवमर्थम् ब्राह्मणक्षत्रियविशाम् इत्यादिः आरभ्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.40 Na asti, there is no; tat, such; sattvam, entity, living creatures
-like men and others, or non-living things; prthivyam, in the world; va
-punah, or, again; an entity devesu, among the gods; divi, in heaven;
-yat, which; syat, can be \[-this is connected with the preceding portion
-'na tat, there is no such (entity)'-\]; muktam, free; hih, from these;
-trubhih, three; gunaih, gunas, sattva etc.; prakrti-jaih, born of
-Nature. It has been said that the entire transmigratory state together
-with its roots, characterized by action, agent and resuls-consisting of
-the gunas, sattva, rajas and tamas-, and projected by ignorance, is an
-evil. And this also has been said through the imagery of the Tree in the
-verse, '৷৷.which has its roots upward' etc. (15.1). It has been further
-said that, 'after felling that (Tree), with the strong sword of
-detachment, thereafter, that State has to be sought for' (15.3-4). And,
-as to that, since all things consist of the three gunas, there arises
-the impossibility of the eradication of the cause of worldly existence.
-Hence, it has to be shown how it can be eradicated. Besides, the purport
-of the scripture Gita has to be summed up, and it has also to be shown
-that the import of all the Vedas and the Smrtis, which must be put into
-practice by those who long for the Goal of human life, is verily this
-much. Hence begin the verses, 'The duties of the Brahmanas, the
-Ksatriyas and the Vaisyas৷৷.', etc.
+18.40 Na asti, there is no; tat, such; sattvam, entity, living creatures like men and others, or non-living things; prthivyam, in the world; va punah, or, again; an entity devesu, among the gods; divi, in heaven; yat, which; syat, can be \[-this is connected with the preceding portion 'na tat, there is no such (entity)'-\]; muktam, free; hih, from these; trubhih, three; gunaih, gunas, sattva etc.; prakrti-jaih, born of Nature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.40॥ इसके उपरान्त अब प्रकरणका उपसंहार करनेवाला श्लोक कहा जाता है --,
-ऐसा कोई सत्त्व; अर्थात् मनुष्यादि प्राणी या अन्य कोई भी प्राणरहित
-वस्तुमात्र; पृथिवीमें; स्वर्गमें अथवा देवताओंमें भी नहीं है; जो कि इन
-प्रकृतिसे उत्पन्न हुए सत्त्वादि तीनों गुणोंसे मुक्त अर्थात् रहित हो। ऐसा
-कोई नहीं है इस पूर्वके पदसे इस वाक्यका सम्बन्ध है। क्रिया; कारक और फल ही
-जिसका स्वरूप है; ऐसा यह सारा संसार सत्त्व; रज और तम -- इन तीनों गुणोंका
-ही विस्तार है; अविद्यासे कल्पित है और अनर्थरूप है; ( पंद्रहवें अध्यायमें
-) वृक्षरूपकी कल्पना करके ऊर्ध्वमूलम् इत्यादि वाक्योंद्वारा मूलसहित इसका
-वर्णन किया गया है। तथा यह भी कहा है कि उसको दृढ़ असङ्गशस्त्रद्वारा छेदन
-करके उसके पश्चात् उस परम पदको खोजना चाहिये। उसमें यह शङका होती है कि तब
-तो सब कुछ तीनों गुणोंका ही कार्य होनेसे संसारके कारणकी निवृत्ति नहीं हो
-सकती। इसलिये जिस उपायसे उसकी निवृत्ति हो; वह बतलाना चाहिये।
+॥18.40॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.40॥ क्रिया-कारक-फलात्मनः संसारस्य प्रत्येकं सात्त्विकादि-भेदेन
-त्रैविध्यम् उक्त्वा संसारान्तर्भूतम् एव किंचिद् गुण-त्रयास्पृष्टम् अपि
-क्वचिद् भविष्यतीत्याशङ्क्याह -- **अथेति।** संसारस्य सर्वस्यैव
-गुण-त्रय-संस्पृष्टत्वं प्रकरणम्; अन्यद्वाऽप्राणीत्यत्राप्राणि-शब्देन
-प्रसिद्ध्या स्थावरादि गृह्यते।
+॥18.40॥
+
+</details>
+
+</details>
+
+  
+  
+सर्वः संसारः क्रिया-कारक-फल-लक्षणः सत्त्व-रजस्-तमो-गुणात्मकः अविद्या-परिकल्पितः समूलः अनर्थः उक्तः;  
+वृक्ष-रूप-कल्पनया च ऊर्ध्व-मूलम् (गीता 15।1) इत्य्-आदिना; तं च असङ्ग-शस्त्रेण दृढेन च्छित्त्वा (गीता 15।3) ततः पदं तत्-परिमार्गितव्यम् (गीता 15।4) इति च उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It has been said that the entire transmigratory state together with its roots, characterized by action, agent and resuls-consisting of the gunas, sattva, rajas and tamas-, and projected by ignorance, is an evil. And this also has been said through the imagery of the Tree in the verse, '৷৷.which has its roots upward' etc. (15.1). It has been further said that, 'after felling that (Tree), with the strong sword of detachment, thereafter, that State has to be sought for' (15.3-4). And, as to that, since all things consist of the three gunas, there arises the impossibility of the eradication of the cause of worldly existence. Hence, it has to be shown how it can be eradicated. Besides, the purport of the scripture Gita has to be summed up, and it has also to be shown that the import of all the Vedas and the Smrtis, which must be put into practice by those who long for the Goal of human life, is verily this much.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके उपरान्त अब प्रकरणका उपसंहार करनेवाला श्लोक कहा जाता है --, ऐसा कोई सत्त्व; अर्थात् मनुष्यादि प्राणी या अन्य कोई भी प्राणरहित वस्तुमात्र; पृथिवीमें; स्वर्गमें अथवा देवताओंमें भी नहीं है; जो कि इन प्रकृतिसे उत्पन्न हुए सत्त्वादि तीनों गुणोंसे मुक्त अर्थात् रहित हो। ऐसा कोई नहीं है इस पूर्वके पदसे इस वाक्यका सम्बन्ध है। क्रिया; कारक और फल ही जिसका स्वरूप है; ऐसा यह सारा संसार सत्त्व; रज और तम -- इन तीनों गुणोंका ही विस्तार है; अविद्यासे कल्पित है और अनर्थरूप है; ( पंद्रहवें अध्यायमें ) वृक्षरूपकी कल्पना करके ऊर्ध्वमूलम् इत्यादि वाक्योंद्वारा मूलसहित इसका वर्णन किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्रिया-कारक-फलात्मनः संसारस्य प्रत्येकं सात्त्विकादि-भेदेन त्रैविध्यम् उक्त्वा संसारान्तर्भूतम् एव किंचिद् गुण-त्रयास्पृष्टम् अपि क्वचिद् भविष्यतीत्याशङ्क्याह -- **अथेति।**
+
+</details>
+
+</details>
+
+  
+तत्र च सर्वस्य त्रि-गुणात्मकत्वात् संसार-कारण-निवृत्त्य्-अनुपपत्तौ  
+प्राप्तायाम्; यथा तन्-निवृत्तिः स्यात् तथा वक्तव्यम्; सर्वश् च गीताशास्त्रार्थः उपसंहर्तव्यः;  
+एतावान् एव च सर्व-वेद-स्मृत्य्-अर्थः पुरुषार्थम् इच्छद्भिः अनुष्ठेयः इत्य्-एवम्-अर्थम् ब्राह्मण-क्षत्रिय-विशाम् इत्य्-आदिः आरभ्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence begin the verses, 'The duties of the Brahmanas, the Ksatriyas and the Vaisyas৷৷.', etc.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा यह भी कहा है कि उसको दृढ़ असङ्गशस्त्रद्वारा छेदन करके उसके पश्चात् उस परम पदको खोजना चाहिये। उसमें यह शङका होती है कि तब तो सब कुछ तीनों गुणोंका ही कार्य होनेसे संसारके कारणकी निवृत्ति नहीं हो सकती। इसलिये जिस उपायसे उसकी निवृत्ति हो; वह बतलाना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संसारस्य सर्वस्यैव गुण-त्रय-संस्पृष्टत्वं प्रकरणम्; अन्यद्वाऽप्राणीत्यत्राप्राणि-शब्देन प्रसिद्ध्या स्थावरादि गृह्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -160,5 +172,4 @@ There is no being on earth, or again in heaven among the Devas, that can be free
 दिवि देवेषु वा क्वापि पुनस् तत्-सत्त्वं नास्तीत्यर्थः ।  
 क्रिया-कारक-फलात्मकं सर्वम् अपि प्राणिजातं त्रैगुण्यात्मकं चेत् तस्य कथं तन्मुक्तिः स्याद् इत्य् अपेक्षायां निष्काम-कर्मानुष्ठान-जनित-चित्त-शुद्धि-प्राप्य-प्रत्यगभिन्न-ब्रह्म-ज्ञानात् स्वाज्ञानतत्-कार्य-गुण-त्रयम् अतीत्य  
 कैवल्यं यातीति सर्व-वेदान्त-सार-संग्रह-भूतगीताशास्त्रार्थसारं संग्रहेण प्रकटयति—ब्राह्मणेत्यादि यावद्-अध्याय-परिसमाप्ति ।
-</details>
 </details>

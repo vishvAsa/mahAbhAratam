@@ -6,90 +6,109 @@ title = "22 श्री भगवानुवाच"
 
 ॥14.22॥ --,**प्रकाशं च** सत्त्व-कार्यं **प्रवृत्तिं च** रजः-कार्यं **मोहम् एव च** तमःकार्यम् इत्य् एतानि **न द्वेष्टि संप्रवृत्तानि** सम्यग्-विषय-भावेन उद्भूतानि -- मम तामसः प्रत्ययो जातः;  
 तेन अहं मूढः तथा राजसी प्रवृत्तिः मम उत्पन्ना दुःखात्मिका; तेन अहं रजसा प्रवर्तितः प्रचलितः स्वरूपात् कष्टं मम वर्तते यः अयं मत्-स्वरूपावस्थानात् भ्रंशः तथा सात्त्विको गुणः प्रकाशात्मा  
-मां विवेकित्वम् आपादयन् सुखे च सञ्जयन् बध्नाति इति तानि द्वेष्टि असम्यग्-दर्शित्वेन।  
-तत् एवं गुणातीतो न द्वेष्टि संप्रवृत्तानि।  
-यथा च सात्त्विकादि-पुरुषः सत्त्वादि-कार्याणि आत्मानं प्रति प्रकाश्य निवृत्तानि काङ्क्षति;  
-न तथा गुणातीतो **निवृत्तानि काङ्क्षति** इत्यर्थः।  
-एतत् न पर-प्रत्यक्षं लिङ्गम्।  
-किं तर्हि स्वात्म-प्रत्यक्षत्वात् आत्मार्थम् एव एतत् लक्षणम्।  
-न हि स्वात्म-विषयं द्वेषम् आकाङ्क्षां वा परः पश्यति॥  
-अथ इदानीम् गुणातीतः किम् आचारः इति प्रश्नस्य प्रतिवचनम् आह --,
-</details>
+मां विवेकित्वम् आपादयन् सुखे च सञ्जयन् बध्नाति इति तानि द्वेष्टि असम्यग्-दर्शित्वेन।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.22॥ --,**प्रकाशं च** सत्त्वकार्यं **प्रवृत्तिं च** रजःकार्यं **मोहमेव च** तमःकार्यम् इत्येतानि **न द्वेष्टि संप्रवृत्तानि** सम्यग्विषयभावेन उद्भूतानि -- मम तामसः प्रत्ययो जातः; तेन अहं मूढः तथा राजसी प्रवृत्तिः मम उत्पन्ना दुःखात्मिका; तेन अहं रजसा प्रवर्तितः प्रचलितः स्वरूपात् कष्टं मम वर्तते यः अयं मत्स्वरूपावस्थानात् भ्रंशः तथा सात्त्विको गुणः प्रकाशात्मा मां विवेकित्वम् आपादयन् सुखे च सञ्जयन् बध्नाति इति तानि द्वेष्टि असम्यग्दर्शित्वेन। तत् एवं गुणातीतो न द्वेष्टि संप्रवृत्तानि। यथा च सात्त्विकादिपुरुषः सत्त्वादिकार्याणि आत्मानं प्रति प्रकाश्य निवृत्तानि काङ्क्षति; न तथा गुणातीतो **निवृत्तानि काङ्क्षति** इत्यर्थः। एतत् न परप्रत्यक्षं लिङ्गम्। किं तर्हि स्वात्मप्रत्यक्षत्वात् आत्मार्थमेव एतत् लक्षणम्। न हि स्वात्मविषयं द्वेषमाकाङ्क्षां वा परः पश्यति॥ अथ इदानीम् गुणातीतः किमाचारः इति प्रश्नस्य प्रतिवचनम् आह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.22 Na dvesti, he neither dislikes these; prakasam, illumination
-(knowledge), an effect of sattva; pravrttim, activity, an effect of
-rajas; and moham, delusion, an effect of tamas; sampravrttani, when they
-appear, when they fully emerge in the form of objects (of experience)-.
-'In me has arisen a perception which is a result of tamas; thery I have
-become deluded'; so also, 'In me has risen (the inclination to) action
-which is painful and is born of rajas. By that rajas I have been
-actuated, carried away from my own nature. This is a matter of sorrow to
-me that there has been a deviation from my own nature'; similarly, 'The
-ality of sattva, in the form of illumination that is knowledge, binds me
-by attributing discrimination to me and making me attached to
-happiness'-(by thinking) in these ways one dislikes them because of his
-being not fully enlightened. The person who has transcended the alities
-does not dislike them in this manner. Unlike a person having sattva
-etc., who longs for the effects of sattva etc. which withdraw themselves
-after becoming manifest to him, the person who has gone beyond the
-alities na kanksati, does not long for them in that way; nivrttani, when
-they disappear. This is the idea. This is not an indication that can be
-perceived by others. What then; Since this characteristic is perceivable
-to oneself, it is merely subjective. For dislike or longing, which is a
-subjective experience of a person, is not seen by another. Now, then,
-the Lord gives the reply to the estion, 'What is the behaviour of one
-who has gone beyond the alities;':
+14.22 Na dvesti, he neither dislikes these; prakasam, illumination (knowledge), an effect of sattva; pravrttim, activity, an effect of rajas; and moham, delusion, an effect of tamas; sampravrttani, when they appear, when they fully emerge in the form of objects (of experience)-. 'In me has arisen a perception which is a result of tamas; thery I have become deluded'; so also, 'In me has risen (the inclination to) action which is painful and is born of rajas. By that rajas I have been actuated, carried away from my own nature. This is a matter of sorrow to me that there has been a deviation from my own nature'; similarly, 'The ality of sattva, in the form of illumination that is knowledge, binds me by attributing discrimination to me and making me attached to happiness'-(by thinking) in these ways one dislikes them because of his being not fully enlightened. The person who has transcended the alities does not dislike them in this manner. Unlike a person having sattva etc., who longs for the effects of sattva etc. which withdraw themselves after becoming manifest to him, the person who has gone beyond the alities na kanksati, does not long for them in that way; nivrttani, when they disappear.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.22॥ इस ( उपर्युक्त ) श्लोकमें अर्जुनने गुणातीतके लक्षण और गुणातीत
-होनेका उपाय पूछा है; उन दोनों प्रश्नोंका उत्तर देनेके लिये श्रीभगवान्
-बोले कि पहले गुणातीत पुरुष किनकिन लक्षणोंसे युक्त होता है उसे सुन --,
-सत्त्वगुणका कार्य प्रकाश; रजोगुणका कार्य प्रवृत्ति और तमोगुणका कार्य
-मोह; ये जब प्राप्त होते हैं अर्थात् भली प्रकार विषयभावसे उपलब्ध होते है;
-तब वह इनसे द्वेष नहीं किया करता। अभिप्राय यह कि मुझमें तामसभाव उत्पन्न
-हो गया; उससे मैं मोहित हो गया और दुःखरूप राजसी प्रवृत्ति मुझमें उत्पन्न
-हुई; उस राजसभावने मुझे प्रवृत्त कर दिया; इसने मुझे स्वरूपसे विचलित कर
-दिया; यह जो अपनी स्वरूपस्थितिसे विचलित होना है; वह मेरे लिये बड़ा भारी
-दुःख है तथा प्रकाशमय सात्त्विक गुण; मुझे विवेकित्व प्रदान करके और सुखमें
-नियुक्त करके बाँधता है; इस प्रकार साधारण मनुष्य अयथार्थदर्शी होनेके कारण
-उन गुणोंसे द्वेष किया करते हैं; परंतु गुणातीत पुरुष उनकी प्राप्ति होनेपर
-उनसे द्वेष नहीं करता। तथा जैसे सात्त्विक; राजस और तामस पुरुष; जब
-सात्त्विक आदि भाव अपना स्वरूप प्रत्यक्ष कराकर निवृत्त हो जाते हैं; तब (
-पुनः ) उनको चाहते हैं। वैसे गुणातीत उन निवृत्त हुए गुणोंके कार्योंको
-नहीं चाहता यह अभिप्राय है।  
-  
-( परंतु ये **2()৷৷)** 2सब लक्षण दूसरोंको प्रत्यक्ष होनेवाले नहीं हैं। तो
-कैसे हैं अपने आपको ही प्रत्यक्ष होनेके कारण ये स्वसंवेद्य ही हैं क्योंकि
-अपने आपमें होनेवाले द्वेष या आकाङ्क्षाको दूसरा नहीं देख सकता।
+॥14.22॥ इस ( उपर्युक्त ) श्लोकमें अर्जुनने गुणातीतके लक्षण और गुणातीत होनेका उपाय पूछा है; उन दोनों प्रश्नोंका उत्तर देनेके लिये श्रीभगवान् बोले कि पहले गुणातीत पुरुष किनकिन लक्षणोंसे युक्त होता है उसे सुन --, सत्त्वगुणका कार्य प्रकाश; रजोगुणका कार्य प्रवृत्ति और तमोगुणका कार्य मोह; ये जब प्राप्त होते हैं अर्थात् भली प्रकार विषयभावसे उपलब्ध होते है; तब वह इनसे द्वेष नहीं किया करता। अभिप्राय यह कि मुझमें तामसभाव उत्पन्न हो गया; उससे मैं मोहित हो गया और दुःखरूप राजसी प्रवृत्ति मुझमें उत्पन्न हुई; उस राजसभावने मुझे प्रवृत्त कर दिया; इसने मुझे स्वरूपसे विचलित कर दिया; यह जो अपनी स्वरूपस्थितिसे विचलित होना है; वह मेरे लिये बड़ा भारी दुःख है तथा प्रकाशमय सात्त्विक गुण; मुझे विवेकित्व प्रदान करके और सुखमें नियुक्त करके बाँधता है; इस प्रकार साधारण मनुष्य अयथार्थदर्शी होनेके कारण उन गुणोंसे द्वेष किया करते हैं; परंतु गुणातीत पुरुष उनकी प्राप्ति होनेपर उनसे द्वेष नहीं करता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.22॥ प्रश्न-स्वरूपम् अनूद्य तद् उत्तरं दर्शयति -- **गुणातीतस्येति।**
-पृष्टो भगवान् इति संबन्धः।  
-किं-वृत्तस्य त्रिधा
-प्रयोग-दर्शनात् प्रश्नद्वयार्थमित्य् उपलक्षणं प्रश्नत्रयार्थम् इति
-द्रष्टव्यम्।  
-उत्तरम् अवतार्यानन्तर-श्लोक-तात्पर्यम् आह -- **यत्तावदिति।** तानि
-सम्यग्दर्शी न द्वेष्टीत्युक्तम् एव स्पष्टयितुं निषेध्यमसम्यग्-दर्शिनो
-द्वेषं तेषु प्रकटयति -- **ममेत्यादिना।** सम्यग्-दर्शिनः संप्रवृत्तेषु
-प्रकाशादिषु द्वेषाभावमुपसंहरति -- **तद् एवम् इति।** न निवृत्तानीत्यादि
-व्याचष्टे -- **यथा चेति।** तेषामनात्मीयत्वं
-सम्यक् पश्यन्नात्मानुकूलप्रतिकूलतारोपणेन नोद्विजते तेभ्यश् च न
-स्पृहयतीत्यर्थः।  
-स्वानुभव-सिद्धं गुणातीतस्य लक्षणम् उक्तम् इत्याह --
-**एतन्नेति।** पर-प्रत्यक्षत्वाभावं प्रपञ्चयति -- **नहीति।** आश्रयो विषयः।
+॥14.22॥ प्रश्न-स्वरूपम् अनूद्य तद् उत्तरं दर्शयति -- **गुणातीतस्येति।** पृष्टो भगवान् इति संबन्धः। किं-वृत्तस्य त्रिधा प्रयोग-दर्शनात् प्रश्नद्वयार्थमित्य् उपलक्षणं प्रश्नत्रयार्थम् इति द्रष्टव्यम्। उत्तरम् अवतार्यानन्तर-श्लोक-तात्पर्यम् आह -- **यत्तावदिति।** तानि सम्यग्दर्शी न द्वेष्टीत्युक्तम् एव स्पष्टयितुं निषेध्यमसम्यग्-दर्शिनो द्वेषं तेषु प्रकटयति -- **ममेत्यादिना।** सम्यग्-दर्शिनः संप्रवृत्तेषु प्रकाशादिषु द्वेषाभावमुपसंहरति -- **तद् एवम् इति।**
+
+</details>
+
+</details>
+
+  
+तत् एवं गुणातीतो न द्वेष्टि संप्रवृत्तानि।   
+यथा च सात्त्विकादि-पुरुषः सत्त्वादि-कार्याणि आत्मानं प्रति प्रकाश्य निवृत्तानि काङ्क्षति;  
+न तथा गुणातीतो **निवृत्तानि काङ्क्षति** इत्यर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the idea.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जैसे सात्त्विक; राजस और तामस पुरुष; जब सात्त्विक आदि भाव अपना स्वरूप प्रत्यक्ष कराकर निवृत्त हो जाते हैं; तब ( पुनः ) उनको चाहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न निवृत्तानीत्यादि व्याचष्टे -- **यथा चेति।**
+
+</details>
+
+</details>
+
+  
+एतत् न पर-प्रत्यक्षं लिङ्गम्।   
+किं तर्हि स्वात्म-प्रत्यक्षत्वात् आत्मार्थम् एव एतत् लक्षणम्।   
+न हि स्वात्म-विषयं द्वेषम् आकाङ्क्षां वा परः पश्यति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is not an indication that can be perceived by others. What then; Since this characteristic is perceivable to oneself, it is merely subjective.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसे गुणातीत उन निवृत्त हुए गुणोंके कार्योंको नहीं चाहता यह अभिप्राय है। ( परंतु ये **2()৷৷)** 2सब लक्षण दूसरोंको प्रत्यक्ष होनेवाले नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषामनात्मीयत्वं सम्यक् पश्यन्नात्मानुकूलप्रतिकूलतारोपणेन नोद्विजते तेभ्यश् च न स्पृहयतीत्यर्थः। स्वानुभव-सिद्धं गुणातीतस्य लक्षणम् उक्तम् इत्याह -- **एतन्नेति।** पर-प्रत्यक्षत्वाभावं प्रपञ्चयति -- **नहीति।**
+
+</details>
+
+</details>
+
+  
+अथ इदानीम् गुणातीतः किम् आचारः इति प्रश्नस्य प्रतिवचनम् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For dislike or longing, which is a subjective experience of a person, is not seen by another. Now, then, the Lord gives the reply to the estion, 'What is the behaviour of one who has gone beyond the alities;':
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो कैसे हैं अपने आपको ही प्रत्यक्ष होनेके कारण ये स्वसंवेद्य ही हैं क्योंकि अपने आपमें होनेवाले द्वेष या आकाङ्क्षाको दूसरा नहीं देख सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आश्रयो विषयः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -287,5 +306,4 @@ Light and activity and delusion present, O Pâṇḍava, he hates not, nor longs
 स्वात्मार्थम् एव तल्-लक्षणं स्वात्म-प्रत्यक्षत्वात् न हि स्वात्म-विषयं द्वेषम् आकाङ्क्षां वा परः पश्यति सो ऽयं गुणातीत उच्यत इति चतुर्थेनान्वयः ।  
 एवं स्व-संवेद्यं गुणातीत-लक्षणमुक्त्त्वेदानीं गुणातीतः किम् आचारः  
 इति द्वितीयप्रश्नप्रतिवचनमुपलम्भयति—उदासीनवदिति त्रिभिः ।
-</details>
 </details>

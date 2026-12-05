@@ -8,60 +8,29 @@ title = "14 अधिष्ठानन् तथा"
 अधिष्ठानं शरीरम्; **तथा कर्ता** उपाधि-लक्षणः भोक्ता; **करणं च** श्रोत्रादि-शब्दाद्य्-उपलब्धये **  
 पृथग्-विधं** नानाप्रकारं तत् द्वादश-संख्यं **विविधाश् च पृथक्-चेष्टाः** वायवीयाः  
 प्राणापानाद्याः **दैवं चैव** दैवम् एव च **अत्र** एतेषु चतुर्षु **पञ्चमं** पञ्चानां पूरणम् आदित्यादि चक्षुराद्य्-अनुग्राहकम्॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.14॥ --,**अधिष्ठानम्** इच्छाद्वेषसुखदुःखज्ञानादीनाम् अभिव्यक्तेराश्रयः अधिष्ठानं शरीरम्; **तथा कर्ता** उपाधिलक्षणः भोक्ता; **करणं च** श्रोत्रादिशब्दाद्युपलब्धये **पृथग्विधं** नानाप्रकारं तत् द्वादशसंख्यं **विविधाश्च पृथक्चेष्टाः** वायवीयाः प्राणापानाद्याः **दैवं चैव** दैवमेव च **अत्र** एतेषु चतुर्षु **पञ्चमं** पञ्चानां पूरणम् आदित्यादि चक्षुराद्यनुग्राहकम्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.14 Adhisthanam, the locus, the body, which is the seat, the basis, of
-the manifestation of desire, hatred, happiness, sorrow, knowledge, etc.;
-tatha, as also karta, the agent, the enjoyer \[The individual Self which
-has intelligence etc. as its limiting adjuncts, due to which it appears
-to possess their characteristics and become identified with them.\] who
-has assumed the characteristics of the limiting adjuncts; prthak vidham,
-the different kinds of; karanam, organs, the ears etc. which, twelve
-\[The five organs of knowledge (eyes, ears, nose, tongue and skin), the
-five organs of actions (hands, feet, speech, organ of excertion and that
-of generation), the mind and the intellect.\] in number, are of
-different kinds for the experience of sound etc.; the vividhah, many;
-and prthak, distinct; cesta, activities connected with air-exhalation,
-inhalation, etc.; ca eva, and; daivam, the divine, i.e. the Sun and the
-others who are the presiding deities of the eye etc.; is atra, here, in
-relation to these four; pancamam, the fifth-completing the five.
+18.14 Adhisthanam, the locus, the body, which is the seat, the basis, of the manifestation of desire, hatred, happiness, sorrow, knowledge, etc.; tatha, as also karta, the agent, the enjoyer \[The individual Self which has intelligence etc. as its limiting adjuncts, due to which it appears to possess their characteristics and become identified with them.\] who has assumed the characteristics of the limiting adjuncts; prthak vidham, the different kinds of; karanam, organs, the ears etc. which, twelve \[The five organs of knowledge (eyes, ears, nose, tongue and skin), the five organs of actions (hands, feet, speech, organ of excertion and that of generation), the mind and the intellect.\] in number, are of different kinds for the experience of sound etc.; the vividhah, many; and prthak, distinct; cesta, activities connected with air-exhalation, inhalation, etc.; ca eva, and; daivam, the divine, i.e. the Sun and the others who are the presiding deities of the eye etc.; is atra, here, in relation to these four; pancamam, the fifth-completing the five.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.14॥ वे ( पाँच कारण ) कौनसे हैं सो बतलाते हैं --, अधिष्ठान --
-इच्छाद्वेष; सुखदुःख और ज्ञान आदिकी अभिव्यक्तिका आश्रय शरीर; कर्ता --
-उपाधिस्वरूप भोक्ता जीव; भिन्नभिन्न प्रकारके कारण -- शब्दादि विषयोंको
-ग्रहण करनेवाले श्रोत्रादि अलगअलग बारह करण; नाना प्रकारकी चेष्टाएँ --
-श्वासप्रश्वास आदि अलगअलग वायुसम्बन्धी क्रियाएँ और इन चारोंके साथ पाँचवाँ
--- पाँचकी संख्याको पूर्ण करनेवाला कारण दैव है। अर्थात् चक्षु आदि
-इन्द्रियोंके अनुग्राहक सूर्यादि देव हैं।
+॥18.14॥ वे ( पाँच कारण ) कौनसे हैं सो बतलाते हैं --, अधिष्ठान -- इच्छाद्वेष; सुखदुःख और ज्ञान आदिकी अभिव्यक्तिका आश्रय शरीर; कर्ता -- उपाधिस्वरूप भोक्ता जीव; भिन्नभिन्न प्रकारके कारण -- शब्दादि विषयोंको ग्रहण करनेवाले श्रोत्रादि अलगअलग बारह करण; नाना प्रकारकी चेष्टाएँ -- श्वासप्रश्वास आदि अलगअलग वायुसम्बन्धी क्रियाएँ और इन चारोंके साथ पाँचवाँ -- पाँचकी संख्याको पूर्ण करनेवाला कारण दैव है। अर्थात् चक्षु आदि इन्द्रियोंके अनुग्राहक सूर्यादि देव हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.14॥ कर्मार्थान्यधिष्ठानादीनि मान-मूलत्वाज्ज्ञेयानीत्य् उक्तम् इदानीं
-प्रश्न-पूर्वकं विशेषतस्तानि निर्दिशति -- **कानीत्यादिना।** प्रतीकम् आदाय --
-व्याकरोति -- **अधिष्ठानम् इति।** उपाधि-लक्षणो
-बुद्ध्यादिर् उपाधिस् तल्-लक्षणस् तत्-स्वभावो बुद्ध्याद्य्-अनुविधायी
-तद्धर्मानात्मनि पश्यन्नुपहितस् तत्-प्रधान इत्य्-अर्थः।  
-तत्र
-कार्य-लिङ्गकम् अनुमानं सूचयति -- **शब्दादीति।** ज्ञानेन्द्रियाणि पञ्च; पञ्च
-कर्मेन्द्रियाणि मनो-बुद्धिश् चेति द्वादश-संख्यत्वम्।  
-चेष्टाया
-विविधत्वान्नाना-प्रकारत्वं तद् एव स्पष्टयति -- **वायवीया इति।**
-पृथक्त्वम् असंकीर्णत्वम्।  
-नहि प्राणापानादि-चेष्टानां मिथः संकरोस्ति।
-दैवम् एवेति विशदयति -- **आदित्यादीति।**
+॥18.14॥ कर्मार्थान्यधिष्ठानादीनि मान-मूलत्वाज्ज्ञेयानीत्य् उक्तम् इदानीं प्रश्न-पूर्वकं विशेषतस्तानि निर्दिशति -- **कानीत्यादिना।** प्रतीकम् आदाय -- व्याकरोति -- **अधिष्ठानम् इति।** उपाधि-लक्षणो बुद्ध्यादिर् उपाधिस् तल्-लक्षणस् तत्-स्वभावो बुद्ध्याद्य्-अनुविधायी तद्धर्मानात्मनि पश्यन्नुपहितस् तत्-प्रधान इत्य्-अर्थः। तत्र कार्य-लिङ्गकम् अनुमानं सूचयति -- **शब्दादीति।** ज्ञानेन्द्रियाणि पञ्च; पञ्च कर्मेन्द्रियाणि मनो-बुद्धिश् चेति द्वादश-संख्यत्वम्। चेष्टाया विविधत्वान्नाना-प्रकारत्वं तद् एव स्पष्टयति -- **वायवीया इति।** पृथक्त्वम् असंकीर्णत्वम्। नहि प्राणापानादि-चेष्टानां मिथः संकरोस्ति। दैवम् एवेति विशदयति -- **आदित्यादीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -264,5 +233,4 @@ The seat and actor and the various organs, and the several functions of various 
 पृथग्-भूताः प्राणादीनां चेष्टा व्यापाराः, एतेषु पञ्चमं चक्षुराद्य्-अनुग्राहकं दैवं  
 तद् अन्तर्यामि चैतन्यं वा पञ्च-संख्या-पूरकमित्यर्थः ।  
 तेषामधिष्ठानादीनां सर्व-कर्म-हेतुत्वं विवृणोति—
-</details>
 </details>

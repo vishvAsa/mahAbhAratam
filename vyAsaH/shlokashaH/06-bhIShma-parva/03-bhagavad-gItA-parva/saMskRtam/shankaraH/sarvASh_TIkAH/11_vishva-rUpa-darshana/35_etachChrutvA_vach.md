@@ -6,71 +6,104 @@ title = "35 एतच्छ्रुत्वा वचनम्"
 
 ॥11.35॥ --,**एतत् श्रुत्वा वचनं केशवस्य** पूर्वोक्तं **कृताञ्जलिः** सन् **वेपमानः** कम्पमानः **  
 किरीटी नमस्कृत्वा; भूयः** पुनः **एव आह** उक्तवान् **कृष्णं सगद्गदं** भयाविष्टस्य दुःखाभिघातात् स्नेहाविष्टस्य च हर्षोद्भवात्; अश्रुपूर्ण-नेत्रत्वे सति  
-श्लेष्मणा कण्ठावरोधः ततश् च वाचः अपाटवं मन्द-शब्दत्वं यत् स गद्गदः तेन सह वर्तत इति सगद्गदं वचनम् आह इति वचन-क्रिया-विशेषणम् एतत्।  
-**भीत-भीतः** पुनः पुनः भयाविष्ट-चेताः सन् **प्रणम्य** प्रह्वः भूत्वा;  
-आह इति व्यवहितेन संबन्धः॥  
-अत्र अवसरे संजय-वचनं साभिप्रायम्।  
-कथम् द्रोणादिषु अर्जुनेन निहतेषु अजेयेषु चतुर्षु; निराश्रयः दुर्योधनः  
-निहतः एव इति मत्वा धृतराष्ट्रः जयं प्रति निराशः सन् संधिं करिष्यति; ततः शान्तिः उभयेषां भविष्यति इति।  
-तद् अपि न अश्रौषीत् धृतराष्ट्रः भवित-व्यवशात्॥**अर्जुन उवाच --,**
-</details>
+श्लेष्मणा कण्ठावरोधः ततश् च वाचः अपाटवं मन्द-शब्दत्वं यत् स गद्गदः तेन सह वर्तत इति सगद्गदं वचनम् आह इति वचन-क्रिया-विशेषणम् एतत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.35॥ --,**एतत् श्रुत्वा वचनं केशवस्य** पूर्वोक्तं **कृताञ्जलिः** सन् **वेपमानः** कम्पमानः **किरीटी नमस्कृत्वा; भूयः** पुनः **एव आह** उक्तवान् **कृष्णं सगद्गदं** भयाविष्टस्य दुःखाभिघातात् स्नेहाविष्टस्य च हर्षोद्भवात्; अश्रुपूर्णनेत्रत्वे सति श्लेष्मणा कण्ठावरोधः ततश्च वाचः अपाटवं मन्दशब्दत्वं यत् स गद्गदः तेन सह वर्तत इति सगद्गदं वचनम् आह इति वचनक्रियाविशेषणम् एतत्। **भीतभीतः** पुनः पुनः भयाविष्टचेताः सन् **प्रणम्य** प्रह्वः भूत्वा; आह इति व्यवहितेन संबन्धः॥ अत्र अवसरे संजयवचनं साभिप्रायम्। कथम् द्रोणादिषु अर्जुनेन निहतेषु अजेयेषु चतुर्षु; निराश्रयः दुर्योधनः निहतः एव इति मत्वा धृतराष्ट्रः जयं प्रति निराशः सन् संधिं करिष्यति; ततः शान्तिः उभयेषां भविष्यति इति। तदपि न अश्रौषीत् धृतराष्ट्रः भवितव्यवशात्॥**अर्जुन उवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.35 Srutva, hearing; etat, this, aforesaid; vacanam, utterance;
-kesavasya, of Kesava; Kiriti, krtanjalih, with joined palms; and
-vepamanah, trembling; nama-skrtva, prostrating himself; aha, said;
-bhuyah eva, again; krsnam, to Krsna; sa-gadgadam, with a faltering
-voice-. A person's throat becomes choked with phlegm and his eyes full
-of tears when, on being struck with fear, he is overcome by sorrow, and
-when, on being overwhelmed with affection, he is filled with joy. The
-indistinctness and feleness of sound in speech that follows as a result
-is what is called faltering (gadgada). A speech that is accompanied with
-(saha) this is sa-gadgadam. It is used adverbially to the act of
-utterance. Pranamya, bowing down with humility; bhita-bhitah, overcome
-by fits of fear, with his mind struck again and again with fear-this is
-to be connected with the remote word aha (said). At this juncture the
-words of Sanjaya have a purpose in view. How; It is thus: Thinking that
-the helpless Duryodhana will be as good as dead when the four
-unconerable ones, viz Drona and others, are killed, Dhrtarastra, losing
-hope of victory, would conclude a treaty. From that will follow peace on
-either side. Under the influence of fate, Dhrtarastra did not even
-listen to that!
+11.35 Srutva, hearing; etat, this, aforesaid; vacanam, utterance; kesavasya, of Kesava; Kiriti, krtanjalih, with joined palms; and vepamanah, trembling; nama-skrtva, prostrating himself; aha, said; bhuyah eva, again; krsnam, to Krsna; sa-gadgadam, with a faltering voice-. A person's throat becomes choked with phlegm and his eyes full of tears when, on being struck with fear, he is overcome by sorrow, and when, on being overwhelmed with affection, he is filled with joy.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.35॥ संजय बोला -- केशवके इनउपर्युक्त वचनोंको सुनकर अर्जुन काँपता हुआ
-हाथ जोड़कर नमस्कार करके फिर श्रीकृष्णसे इस प्रकार गद्गद वाणीसे बोला। जब
-दुःख प्राप्त होनेके कारण भयभीत पुरुषके और हर्षोत्पत्तिके कारण स्नेहयुक्त
-पुरुषके नेत्र आँसुओंसे परिपूर्ण हो जाते हैं और कण्ठ कफसे रुक जाता है; उस
-समय जो वाणीमें अपटुता और शब्दमें मन्दता हो जाती है; उसका नाम गद्गद है;
-जो उससे युक्थ थे ऐसे सगद्गद वचन बोला। यहाँ सगद्गद शब्द बोलनारूप क्रियाका
-विशेषण है। इस प्रकार भयभीतभयसे बारंबार विह्वलचित्त हुआ प्रणाम करके
-अत्यन्त नम्र होकर बोला। यहाँपर संजयके वचन इस गूढ़ अभिप्रायसे भरे हुए हैं
-कि द्रोणादि चार अजेय शूरवीरोंका अर्जुनके द्वारा नाश हो जानेपर आश्रयरहित
-दुर्योधन तो मरा हुआ ही है; ऐसा मानकर विजयसे निराश हुआ धृतराष्ट्र सन्धि
-कर लेगा और उससे दोनों पक्षवालोंकी शान्ति हो जायगी। परंतु भावीके वशमें
-होकर धृतराष्ट्रने ऐसे वचन भी नहीं सुने।  
-  
-,
+॥11.35॥ संजय बोला -- केशवके इनउपर्युक्त वचनोंको सुनकर अर्जुन काँपता हुआ हाथ जोड़कर नमस्कार करके फिर श्रीकृष्णसे इस प्रकार गद्गद वाणीसे बोला। जब दुःख प्राप्त होनेके कारण भयभीत पुरुषके और हर्षोत्पत्तिके कारण स्नेहयुक्त पुरुषके नेत्र आँसुओंसे परिपूर्ण हो जाते हैं और कण्ठ कफसे रुक जाता है; उस समय जो वाणीमें अपटुता और शब्दमें मन्दता हो जाती है; उसका नाम गद्गद है; जो उससे युक्थ थे ऐसे सगद्गद वचन बोला।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.35॥ पराजय-भयात् करिष्यति सन्धिम् इति बुद्ध्या संजयो राज्ञे
-वृत्तान्तमुक्तवानित्याह -- **संजय इति।** पूर्वोक्त-वचनं कालो ऽस्मीत्यादि।
-विश्वरूप-दर्शन-दशायाम् अर्जुनस्य भगवता संवाद-वचनं किम् इति संजयो राज्ञे
-व्यजिज्ञपद् इत्य् आशङ्क्य तद् उक्तेस् तात्पर्यम् आह -- **अत्रेति।** तमेवाभिप्रायं
-प्रश्नद्वारा विशदयति -- **कथम् इत्यादिना।** तर्हि संजय-वचनं श्रुत्वा किम् इति
-राजा संधिं न कारयामासेति तत्राह -- **तद् अपीति।**
+॥11.35॥
+
+</details>
+
+</details>
+
+  
+**भीत-भीतः** पुनः पुनः भयाविष्ट-चेताः सन् **प्रणम्य** प्रह्वः भूत्वा;  
+आह इति व्यवहितेन संबन्धः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The indistinctness and feleness of sound in speech that follows as a result is what is called faltering (gadgada). A speech that is accompanied with (saha) this is sa-gadgadam. It is used adverbially to the act of utterance. Pranamya, bowing down with humility; bhita-bhitah, overcome by fits of fear, with his mind struck again and again with fear-this is to be connected with the remote word aha (said).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ सगद्गद शब्द बोलनारूप क्रियाका विशेषण है।
+
+</details>
+
+</details>
+
+  
+अत्र अवसरे संजय-वचनं साभिप्रायम्।   
+कथम् द्रोणादिषु अर्जुनेन निहतेषु अजेयेषु चतुर्षु; निराश्रयः दुर्योधनः  
+निहतः एव इति मत्वा धृतराष्ट्रः जयं प्रति निराशः सन् संधिं करिष्यति; ततः शान्तिः उभयेषां भविष्यति इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+At this juncture the words of Sanjaya have a purpose in view. How; It is thus: Thinking that the helpless Duryodhana will be as good as dead when the four unconerable ones, viz Drona and others, are killed, Dhrtarastra, losing hope of victory, would conclude a treaty.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार भयभीतभयसे बारंबार विह्वलचित्त हुआ प्रणाम करके अत्यन्त नम्र होकर बोला। यहाँपर संजयके वचन इस गूढ़ अभिप्रायसे भरे हुए हैं कि द्रोणादि चार अजेय शूरवीरोंका अर्जुनके द्वारा नाश हो जानेपर आश्रयरहित दुर्योधन तो मरा हुआ ही है; ऐसा मानकर विजयसे निराश हुआ धृतराष्ट्र सन्धि कर लेगा और उससे दोनों पक्षवालोंकी शान्ति हो जायगी।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पराजय-भयात् करिष्यति सन्धिम् इति बुद्ध्या संजयो राज्ञे वृत्तान्तमुक्तवानित्याह -- **संजय इति।** पूर्वोक्त-वचनं कालो ऽस्मीत्यादि। विश्वरूप-दर्शन-दशायाम् अर्जुनस्य भगवता संवाद-वचनं किम् इति संजयो राज्ञे व्यजिज्ञपद् इत्य् आशङ्क्य तद् उक्तेस् तात्पर्यम् आह -- **अत्रेति।** तमेवाभिप्रायं प्रश्नद्वारा विशदयति -- **कथम् इत्यादिना।**
+
+</details>
+
+</details>
+
+  
+तद् अपि न अश्रौषीत् धृतराष्ट्रः भवित-व्यवशात्॥ **अर्जुन उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+From that will follow peace on either side. Under the influence of fate, Dhrtarastra did not even listen to that!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु भावीके वशमें होकर धृतराष्ट्रने ऐसे वचन भी नहीं सुने।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि संजय-वचनं श्रुत्वा किम् इति राजा संधिं न कारयामासेति तत्राह -- **तद् अपीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -177,5 +210,4 @@ Having heard that speech of Keśava, the crowned one (Arjuna), with joined palms
 धृतराष्ट्रः तयोः संधिं करिष्यतीति संजयाभिप्रायः ।  
 भगवतः सत्य-संकल्पत्वेन तद् अन्यथा कर्तुम् अशक्यत्वात् धृतराष्ट्रः तद् वचः कथं श्रद्-दध्याद् इति भावः ।  
 भगवन्तं प्रत्यर्जुनः किं तद् गद्गद-वचनमुक्तवा नित्यपेक्षायाम् अर्जुन उवाचेत्यर्जुनवाक्यमनुक्रामति—स्थाने इत्य् एकादशभिः ।
-</details>
 </details>

@@ -7,88 +7,97 @@ title = "54 ब्रह्मभूतः प्रसन्नात्मा"
 ॥18.54॥ -- **ब्रह्म-भूतः** ब्रह्म-प्राप्तः **प्रसन्नात्मा**  
 लब्धाध्यात्म-प्रसाद-स्वभावः **न शोचति;** किञ्चित् अर्थ-वैकल्यम्; आत्मनः वैगुण्यं वा उद्दिश्य न शोचति न संतप्यते **न काङ्क्षति;**  
 न हि अप्राप्त-विषयाकाङ्क्षा ब्रह्म-विदः उपपद्यते  
-अतः ब्रह्म-भूतस्य अयं स्वभावः अनूद्यते -- न शोचति न काङ्क्षति इति।  
-न हृष्यति इति वा पाठान्तरम्।  
-**समः सर्वेषु भूतेषु;** आत्मौपम्येन सर्व-भूतेषु सुखं दुःखं वा समम् एव पश्यति इत्य् अर्थः।  
-न आत्म-सम-दर्शनम् इह; तस्य वक्ष्यमाणत्वात् भक्त्या माम् अभिजानाति (गीता 18।55) इति।  
-एवं-भूतः ज्ञान-निष्ठः; **मद्भक्तिं** मयि परमेश्वरे भक्तिं भजनं **पराम्** उत्तमां ज्ञान-लक्षणां चतुर्थीं **लभते;** चतुर्-विधा भजन्ते माम् (गीता 7।16) इति हि उक्तम्॥  
-ततः ज्ञान-लक्षणया --,
-</details>
+अतः ब्रह्म-भूतस्य अयं स्वभावः अनूद्यते -- न शोचति न काङ्क्षति इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.54॥ -- **ब्रह्मभूतः** ब्रह्मप्राप्तः **प्रसन्नात्मा** लब्धाध्यात्मप्रसादस्वभावः **न शोचति;** किञ्चित् अर्थवैकल्यम्; आत्मनः वैगुण्यं वा उद्दिश्य न शोचति न संतप्यते **न काङ्क्षति;** न हि अप्राप्तविषयाकाङ्क्षा ब्रह्मविदः उपपद्यते अतः ब्रह्मभूतस्य अयं स्वभावः अनूद्यते -- न शोचति न काङ्क्षति इति। न हृष्यति इति वा पाठान्तरम्। **समः सर्वेषु भूतेषु;** आत्मौपम्येन सर्वभूतेषु सुखं दुःखं वा सममेव पश्यति इत्यर्थः। न आत्मसमदर्शनम् इह; तस्य वक्ष्यमाणत्वात् भक्त्या मामभिजानाति (गीता 18।55) इति। एवंभूतः ज्ञाननिष्ठः; **मद्भक्तिं** मयि परमेश्वरे भक्तिं भजनं **पराम्** उत्तमां ज्ञानलक्षणां चतुर्थीं **लभते;** चतुर्विधा भजन्ते माम् (गीता 7।16) इति हि उक्तम्॥ ततः ज्ञानलक्षणया --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.54 Brahma-bhutah, one who has become Brahman, attained Brahman
-through the above process; and prasanna-atma, \[Prasada means the
-manifestation of the supreme Bliss of the Self as a result of the total
-cessation of all evils. Prasanna-atma is one who has attained this in
-the present life itself.\] has attained the blissful Self, the
-indwelling Self; na, does not; socati, grieve-does not lament for the
-loss of something or the lack of some ality in oneself; nor kanksati,
-desire. By saying 'he does not grieve nor desire', this nature of one
-who has attained Brahman is being restated. For it does not stand to
-reason that in the case of a knower of Brahman there can be any
-hankering for something unattained. Or, (in place of kanksati) teh
-reading may be na hrsyati, does not become elated. Becoming samah, the
-same; sarvesu bhutesu, towards all being-i.e., he verily judges what is
-happiness and sorrow in all beings by the same standard as he would
-apply to himself (cf. 6.32); but the meaning is not 'seeing the Self
-alike in all beings', for this will be spoken of in (the next verse),
-'Through devotion he knows Me'-; he, the one who is of this kind and
-steadfast in Knowledge, labhate, attains; param, supreme; madbhaktim,
-devotion to Me, to the supreme Lord; (he attains) devotion which is
-described as Knowledge, as the 'fourth' in, '৷৷.four classes of
-people৷৷.adore Me' (7.16). Then,
+18.54 Brahma-bhutah, one who has become Brahman, attained Brahman through the above process; and prasanna-atma, \[Prasada means the manifestation of the supreme Bliss of the Self as a result of the total cessation of all evils. Prasanna-atma is one who has attained this in the present life itself.\] has attained the blissful Self, the indwelling Self; na, does not; socati, grieve-does not lament for the loss of something or the lack of some ality in oneself; nor kanksati, desire.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.54॥ इस क्रमसे --, ब्रह्मको प्राप्त हुआ; प्रसन्नात्मा अर्थात् जिसको
-अध्यात्मप्रसाद लाभ हो चुका है ऐसा पुरुष; न शोक करता है और न आकाङ्क्षा ही
-करता है। अर्थात् न तो किसी पदार्थकी हानिके; या निजसम्बन्धी विगुणताके
-उद्देश्यसे सन्ताप करता है और न किसी वस्तुको चाहता ही है। न शोचति न
-काङ्क्षति इस कथनसे ब्रह्मभूत पुरुषके स्वभावका अनुवादमात्र किया गया है।
-क्योंकि ब्रह्मवेत्तामें अप्राप्त विषयोंकी आकाङ्क्षा बन ही नहीं सकती।
-अथवा न काङ्क्षति की जगह,न हृष्यति ऐसा पाठ समझना चाहिये। तथा जो सब
-भूतोंमें सम है अर्थात् अपने सदृश सब भूतोंमें सुख और दुःखको जो समान देखता
-है। इस वाक्यमें आत्माको समभावसे देखना नहीं कहा है क्योंकि वह तो भक्त्या
-मामभिजानाति इस पदसे आगे कहा जायगा। ऐसा ज्ञाननिष्ठ पुरुष; मुझ परमेश्वरकी
-भजनरूप पराभक्तिको पाता है; अर्थात् चतुर्विधा भजन्ते माम् इसमें जो चतुर्थ
-भक्ति कही गयी है उसको पाता है।
+॥18.54॥ इस क्रमसे --, ब्रह्मको प्राप्त हुआ; प्रसन्नात्मा अर्थात् जिसको अध्यात्मप्रसाद लाभ हो चुका है ऐसा पुरुष; न शोक करता है और न आकाङ्क्षा ही करता है। अर्थात् न तो किसी पदार्थकी हानिके; या निजसम्बन्धी विगुणताके उद्देश्यसे सन्ताप करता है और न किसी वस्तुको चाहता ही है। न शोचति न काङ्क्षति इस कथनसे ब्रह्मभूत पुरुषके स्वभावका अनुवादमात्र किया गया है। क्योंकि ब्रह्मवेत्तामें अप्राप्त विषयोंकी आकाङ्क्षा बन ही नहीं सकती।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.54॥ अपेक्षितं पूरयन्नुत्तरश्लोकम् अवतारयति -- **अनेनेति।** बुद्ध्या
-विशुद्धयेत्यादिर् अत्र क्रमः; ब्रह्म-प्राप्तो जीवन्नेव निवृत्ताशेषानर्थो
-निरतिशयानन्दं ब्रह्मात्मत्वेनानुभवन्नित्यर्थः।  
-अध्यात्मं प्रत्यग्-आत्मा
-तस्मिन् प्रसादः सर्वानर्थ-निवृत्त्या  
-परम् आनन्दाविर्भावः स लब्धो येन
-जीवन्मुक्तेन स तथा।  
-न शोचतीत्यादौ तात्पर्यम् आह -- **ब्रह्म-भूतस्येति।**
-प्राप्तव्य-परिहार्याभाव–निश्चयादित्यर्थः।  
-स्वभावानुवादमुपपादयति --
-**नहीति।** तस्याप्राप्त-विषयाभावान् नापि परिहार्यापरिहार-प्रयुक्तः शोकः
-परिहार्यस्यैवाभावादित्यर्थः।  
-पाठान्तरे तु रमणीयं प्राप्य न प्रमोदते
-तदभावादित्यर्थः।  
-विवक्षितं सम-दर्शनं विशदयति -- **आत्मेति।** ननु सर्वेषु
-भूतेष्व् आत्मनः समस्य निर्विशेषस्य दर्शनम्  
-अत्राभिप्रेतं किं नेष्यते तत्राह
--- **नात्मेति।** उक्त-विशेषणवतो जीवन्मुक्तस्य ज्ञान-निष्ठा प्राग्-उक्त-क्रमेण
-प्राप्ता सुप्रतिष्ठिता भवतीत्याह -- **एवं-भूत इति।**
-श्रवणम् अनन-निदिध्यासनवतः शमादि-युक्तस्याभ्यस्तैः
-श्रवणादिभिर् ब्रह्मात्मन्यपरोक्षं मोक्ष-फलं ज्ञानं सिध्यतीत्यर्थः।
-आर्तादि-भक्ति-त्रयापेक्षया ज्ञान-लक्षणा भक्तिश् चतुर्थीत्युक्ता।  
-तत्र
-सप्तम-स्थ-वाक्यम् अनुकूलयति -- **चतुर्-विधा इति।**
+॥18.54॥ अपेक्षितं पूरयन्नुत्तरश्लोकम् अवतारयति -- **अनेनेति।** बुद्ध्या विशुद्धयेत्यादिर् अत्र क्रमः; ब्रह्म-प्राप्तो जीवन्नेव निवृत्ताशेषानर्थो निरतिशयानन्दं ब्रह्मात्मत्वेनानुभवन्नित्यर्थः। अध्यात्मं प्रत्यग्-आत्मा तस्मिन् प्रसादः सर्वानर्थ-निवृत्त्या  
+परम् आनन्दाविर्भावः स लब्धो येन जीवन्मुक्तेन स तथा। न शोचतीत्यादौ तात्पर्यम् आह -- **ब्रह्म-भूतस्येति।**
+
+</details>
+
+</details>
+
+  
+न हृष्यति इति वा पाठान्तरम्।   
+**समः सर्वेषु भूतेषु;** आत्मौपम्येन सर्व-भूतेषु सुखं दुःखं वा समम् एव पश्यति इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By saying 'he does not grieve nor desire', this nature of one who has attained Brahman is being restated. For it does not stand to reason that in the case of a knower of Brahman there can be any hankering for something unattained.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा न काङ्क्षति की जगह,न हृष्यति ऐसा पाठ समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्राप्तव्य-परिहार्याभाव–निश्चयादित्यर्थः। स्वभावानुवादमुपपादयति -- **नहीति।** तस्याप्राप्त-विषयाभावान् नापि परिहार्यापरिहार-प्रयुक्तः शोकः परिहार्यस्यैवाभावादित्यर्थः।
+
+</details>
+
+</details>
+
+  
+न आत्म-सम-दर्शनम् इह; तस्य वक्ष्यमाणत्वात् भक्त्या माम् अभिजानाति (गीता 18।55) इति।   
+एवं-भूतः ज्ञान-निष्ठः; **मद्भक्तिं** मयि परमेश्वरे भक्तिं भजनं **पराम्** उत्तमां ज्ञान-लक्षणां चतुर्थीं **लभते;** चतुर्-विधा भजन्ते माम् (गीता 7।16) इति हि उक्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or, (in place of kanksati) teh reading may be na hrsyati, does not become elated. Becoming samah, the same; sarvesu bhutesu, towards all being-i.e., he verily judges what is happiness and sorrow in all beings by the same standard as he would apply to himself (cf. 6.32); but the meaning is not 'seeing the Self alike in all beings', for this will be spoken of in (the next verse), 'Through devotion he knows Me'-; he, the one who is of this kind and steadfast in Knowledge, labhate, attains; param, supreme; madbhaktim, devotion to Me, to the supreme Lord; (he attains) devotion which is described as Knowledge, as the 'fourth' in, '৷৷.four classes of people৷৷.adore Me' (7.16).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जो सब भूतोंमें सम है अर्थात् अपने सदृश सब भूतोंमें सुख और दुःखको जो समान देखता है। इस वाक्यमें आत्माको समभावसे देखना नहीं कहा है क्योंकि वह तो भक्त्या मामभिजानाति इस पदसे आगे कहा जायगा। ऐसा ज्ञाननिष्ठ पुरुष; मुझ परमेश्वरकी भजनरूप पराभक्तिको पाता है; अर्थात् चतुर्विधा भजन्ते माम् इसमें जो चतुर्थ भक्ति कही गयी है उसको पाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पाठान्तरे तु रमणीयं प्राप्य न प्रमोदते तदभावादित्यर्थः। विवक्षितं सम-दर्शनं विशदयति -- **आत्मेति।** ननु सर्वेषु भूतेष्व् आत्मनः समस्य निर्विशेषस्य दर्शनम्  
+अत्राभिप्रेतं किं नेष्यते तत्राह -- **नात्मेति।** उक्त-विशेषणवतो जीवन्मुक्तस्य ज्ञान-निष्ठा प्राग्-उक्त-क्रमेण प्राप्ता सुप्रतिष्ठिता भवतीत्याह -- **एवं-भूत इति।** श्रवणम् अनन-निदिध्यासनवतः शमादि-युक्तस्याभ्यस्तैः श्रवणादिभिर् ब्रह्मात्मन्यपरोक्षं मोक्ष-फलं ज्ञानं सिध्यतीत्यर्थः। आर्तादि-भक्ति-त्रयापेक्षया ज्ञान-लक्षणा भक्तिश् चतुर्थीत्युक्ता। तत्र सप्तम-स्थ-वाक्यम् अनुकूलयति -- **चतुर्-विधा इति।**
+
+</details>
+
+</details>
+
+  
+ततः ज्ञान-लक्षणया --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Then,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -263,5 +272,4 @@ Becoming Brahman, of serene self, he neither grieves nor desires, treating all b
 एवं-भूतो ज्ञान-निष्ठो योगी परां सर्वोत्कृष्टाम् ब्रह्मैव  
 अहम् अहम् एव ब्रह्मेति भजन-लक्षणां मद्भक्तिं लभते ।  
 ततः किमित्यपेक्षायामाह—
-</details>
 </details>

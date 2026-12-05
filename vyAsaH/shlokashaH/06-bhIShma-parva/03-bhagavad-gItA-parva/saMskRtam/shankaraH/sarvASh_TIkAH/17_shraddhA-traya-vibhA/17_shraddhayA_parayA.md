@@ -8,44 +8,29 @@ title = "17 श्रद्धया परया"
 तत्** प्रकृतं **त्रि-विधं** त्रि-प्रकारं त्र्यधिष्ठानं **नरैः** अनुष्ठातृभिः **  
 अफलाकाङ्क्षिभिः** फलाकाङ्क्षारहितैः **युक्तैः** समाहितैः यत् ईदृशं तपः;  
 तत् **सात्त्विकं** सत्त्व-निर्वृत्तं **परिचक्षते** कथयन्ति शिष्टाः॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.17॥ --,**श्रद्धया** आस्तिक्यबुद्ध्या **परया** प्रकृष्टया **तप्तम्** अनुष्ठितं **तपः तत्** प्रकृतं **त्रिविधं** त्रिप्रकारं त्र्यधिष्ठानं **नरैः** अनुष्ठातृभिः **अफलाकाङ्क्षिभिः** फलाकाङ्क्षारहितैः **युक्तैः** समाहितैः यत् ईदृशं तपः; तत् **सात्त्विकं** सत्त्वनिर्वृत्तं **परिचक्षते** कथयन्ति शिष्टाः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.17 When tat, that; trividham, threefold-based on three factors;
-tapah, austerity, which is being discussed; is taptam, undertaken,
-practised; paraya, with supreme, with the highest; sraddhaya, faith,
-belief in God and the other world; naraih, by people, by its performers;
-aphala-akanksibhih, who do not hanker after results,who are devoid of
-desire for results; and yuktaih, who are self-controlled;-that austerity
-which is of this kind, the noble people paricaksate, speak of it; as
-sattvikam, born of sattva.
+17.17 When tat, that; trividham, threefold-based on three factors; tapah, austerity, which is being discussed; is taptam, undertaken, practised; paraya, with supreme, with the highest; sraddhaya, faith, belief in God and the other world; naraih, by people, by its performers; aphala-akanksibhih, who do not hanker after results,who are devoid of desire for results; and yuktaih, who are self-controlled;-that austerity which is of this kind, the noble people paricaksate, speak of it; as sattvikam, born of sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.17॥ उपर्युक्त कायिक; वाचिक और मानसिक तप मनुष्योंद्वारा किये जानेपर;
-सात्त्विक आदि भेदोंसे,तीन प्रकारके कैसे होते हैं सो बतलाते हैं --, जिसका
-प्रकरण चल रहा है वह; तीन प्रकारका कायिक; वाचिक और मानसिक तप; जो
-फलाकाङ्क्षारहित और समाहितचित्त पुरुषोंद्वारा उत्तम श्रद्धापूर्वक --
-आस्तिकबुद्धिपूर्वक किया जाता है; ऐसे उस तपको श्रेष्ठ पुरुष सात्त्विक --
-सत्त्वगुणजनित कहते हैं।
+॥17.17॥ उपर्युक्त कायिक; वाचिक और मानसिक तप मनुष्योंद्वारा किये जानेपर; सात्त्विक आदि भेदोंसे,तीन प्रकारके कैसे होते हैं सो बतलाते हैं --, जिसका प्रकरण चल रहा है वह; तीन प्रकारका कायिक; वाचिक और मानसिक तप; जो फलाकाङ्क्षारहित और समाहितचित्त पुरुषोंद्वारा उत्तम श्रद्धापूर्वक -- आस्तिकबुद्धिपूर्वक किया जाता है; ऐसे उस तपको श्रेष्ठ पुरुष सात्त्विक -- सत्त्वगुणजनित कहते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.17॥ त्रिविधस्य तपसो यथासंभवं सात्त्विकादि-भावेन
-तन्त्रैविध्यमाकाङ्क्षाद् वारा निक्षिपति -- **यथोक्तम् इति।** अधिष्ठानं
-देहवाङ्मनोनिर्वर्त्यमित्य् अर्थः।  
-समाहितैः सिद्ध्यसिद्ध्योर् निर्विकारैर् इति
-यावत्।
+॥17.17॥ त्रिविधस्य तपसो यथासंभवं सात्त्विकादि-भावेन तन्त्रैविध्यमाकाङ्क्षाद् वारा निक्षिपति -- **यथोक्तम् इति।** अधिष्ठानं देहवाङ्मनोनिर्वर्त्यमित्य् अर्थः। समाहितैः सिद्ध्यसिद्ध्योर् निर्विकारैर् इति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -111,5 +96,4 @@ This threefold austerity, practised by devoutfootnote{Balanced in mind: unaffect
 अफलाकाङ्क्षिभिः फलाकाङ्क्षारहितैः फल-सङ्गतो नरकं भवतीति ये मन्यन्ते तैः सत्त्व-प्रकृतिभिः नरैः परया श्रद्धया युक्तैः  
 यत् तपः कायिक-वाचिक-मानस-भेदेन त्रि-विधं तप्तं तत्-तपः सत्त्व–निर्वृत्तत्वात् सात्त्विकम् इति परिचक्षते शिष्टाः कथयन्तीत्यर्थः ।  
 सात्त्विक-तपो-लक्षणम् उक्त्वा राजसतपोलक्षणमाह—
-</details>
 </details>

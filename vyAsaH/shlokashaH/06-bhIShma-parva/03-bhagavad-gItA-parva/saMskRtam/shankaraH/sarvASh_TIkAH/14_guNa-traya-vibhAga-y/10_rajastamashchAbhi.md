@@ -5,55 +5,96 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 <details><summary>शङ्करः</summary>
 
 ॥14.10॥ --,**रजः तमश् च** उभावपि **अभिभूय सत्त्वं भवति** उद्भवति वर्धते  
-यदा; तदा लब्धात्मकं सत्त्वं स्व-कार्यं ज्ञान-सुखादि आरभते हे **भारत।** तथा रजो-गुणः **सत्त्वं तमश् च एव उभा**वपि अभिभूय वर्धते  
-यदा; तदा कर्म तृष्णादि स्व-कार्यम् आरभते।  
-तम आख्यो गुणः **सत्त्वं रजश् च** उभावपि  
-अभिभूय **तथै**व वर्धते यदा; तदा ज्ञानावरणादि स्व-कार्यम् आरभते॥  
-यदा यो गुणः उद्भूतः भवति; तदा तस्य किं लिङ्गम् इति उच्यते --,
-</details>
+यदा; तदा लब्धात्मकं सत्त्वं स्व-कार्यं ज्ञान-सुखादि आरभते हे **भारत।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.10॥ --,**रजः तमश्च** उभावपि **अभिभूय सत्त्वं भवति** उद्भवति वर्धते यदा; तदा लब्धात्मकं सत्त्वं स्वकार्यं ज्ञानसुखादि आरभते हे **भारत।** तथा रजोगुणः **सत्त्वं तमश्च एव उभा**वपि अभिभूय वर्धते यदा; तदा कर्म तृष्णादि स्वकार्यम् आरभते। तम आख्यो गुणः **सत्त्वं रजश्च** उभावपि अभिभूय **तथै**व वर्धते यदा; तदा ज्ञानावरणादि स्वकार्यम् आरभते॥ यदा यो गुणः उद्भूतः भवति; तदा तस्य किं लिङ्गमिति उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.10 O scion of the Bharata dynasty, sattva bhavati, increases, comes
-into being; abhibhuya, by subduing both rajas and tamas. When sattva
-increases, then, coming to its own, it produces its own
-effects-knowledge, happiness, etc. Similarly, when the ality of rajas
-increases by overpowering both sattva and tamas, then it produces its
-own effects-activity and hankering. When the ality called tamas
-increases by similarly dominating over sattva and rajas, it then
-produces its own effects-obscuring of knowledge, etc. When any ality
-preponderates, then what is its indication; This is being answered:
+14.10 O scion of the Bharata dynasty, sattva bhavati, increases, comes into being; abhibhuya, by subduing both rajas and tamas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.10॥ ये तीनों गुण उपर्युक्त कार्य कब करते हैं सो कहते हैं --, हे
-भारत रजोगुण और तमोगुण -- इन दोनोंको दबाकर जब सत्त्वगुण उन्नत होता है --
-बढ़ता है; तब वह अपने स्वरूपको प्राप्त हुआ सत्त्वगुण अपने कार्यज्ञान और
-सुखादिका आरम्भ किया करता है। तथा सत्त्वगुण और तमोगुण -- इन दोनोंको ही
-दबाकर जब रजोगुण बढ़ता है तब वह कर्मोंमें तृष्णा आदि अपने कार्यका आरम्भ
-किया करता है। वैसे ही सत्त्वगुण और रजोगुण इन दोनोंको दबाकर जब तम नामक
-गुण बढ़ता है तब वह ज्ञानको आच्छादित करना आदि अपना कार्य आरम्भ किया करता
-है।  
-  
-,
+॥14.10॥ ये तीनों गुण उपर्युक्त कार्य कब करते हैं सो कहते हैं --, हे भारत रजोगुण और तमोगुण -- इन दोनोंको दबाकर जब सत्त्वगुण उन्नत होता है -- बढ़ता है; तब वह अपने स्वरूपको प्राप्त हुआ सत्त्वगुण अपने कार्यज्ञान और सुखादिका आरम्भ किया करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.10॥ इतरेतराविरोधेन वा सत्त्वादयो गुणा युगपदुत्कृष्यते विरोधेन वा
-क्रमेण वेति संदेहात्पृच्छति -- **उक्तमिति।**
-सत्त्वोत्कर्षार्थिनामितराभिभवार्थं क्रमपक्षमाश्रित्योत्तरमाह -- **उच्यत
-इति।** सत्त्वाभिवृद्धिमेव विवृणोति -- **तदेति।**
-रजस्तमसोस्तिरोधानदशायामिति यावत्। रजसो वृद्धिप्रकारं तत्कार्यं च कथयति
--- **तथेति।** तमसोऽपि विवृद्धिं तत्कार्यं च निर्दिशति -- **तम इति।**
+॥14.10॥ इतरेतराविरोधेन वा सत्त्वादयो गुणा युगपदुत्कृष्यते विरोधेन वा क्रमेण वेति संदेहात्पृच्छति -- **उक्तमिति।**
+
+</details>
+
+</details>
+
+तथा रजो-गुणः **सत्त्वं तमश् च एव उभा**वपि अभिभूय वर्धते  
+यदा; तदा कर्म तृष्णादि स्व-कार्यम् आरभते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When sattva increases, then, coming to its own, it produces its own effects-knowledge, happiness, etc. Similarly, when the ality of rajas increases by overpowering both sattva and tamas, then it produces its own effects-activity and hankering.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा सत्त्वगुण और तमोगुण -- इन दोनोंको ही दबाकर जब रजोगुण बढ़ता है तब वह कर्मोंमें तृष्णा आदि अपने कार्यका आरम्भ किया करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सत्त्वोत्कर्षार्थिनामितराभिभवार्थं क्रमपक्षमाश्रित्योत्तरमाह -- **उच्यत इति।** सत्त्वाभिवृद्धिमेव विवृणोति -- **तदेति।**
+
+</details>
+
+</details>
+
+  
+तम आख्यो गुणः **सत्त्वं रजश् च** उभावपि  
+अभिभूय **तथै**व वर्धते यदा; तदा ज्ञानावरणादि स्व-कार्यम् आरभते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When the ality called tamas increases by similarly dominating over sattva and rajas, it then produces its own effects-obscuring of knowledge, etc. When any ality preponderates, then what is its indication; This is being answered:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसे ही सत्त्वगुण और रजोगुण इन दोनोंको दबाकर जब तम नामक गुण बढ़ता है तब वह ज्ञानको आच्छादित करना आदि अपना कार्य आरम्भ किया करता है।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+रजस्तमसोस्तिरोधानदशायामिति यावत्। रजसो वृद्धिप्रकारं तत्कार्यं च कथयति -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+यदा यो गुणः उद्भूतः भवति; तदा तस्य किं लिङ्गम् इति उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तमसोऽपि विवृद्धिं तत्कार्यं च निर्दिशति -- **तम इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -149,5 +190,4 @@ Sattva arises, O Bhârata, predominating over Rajas and Tamas; and Rajas, over S
 तमो ऽपि भवति उद्रिक्तं भवति ।  
 ततः स्व-कार्य-प्रमादालस्यादौ सञ्जयति ।  
 इदानीं सत्त्वादीनां लिङ्गानि दर्शयति—सर्वद्वारेष्विति त्रिभिः ।
-</details>
 </details>

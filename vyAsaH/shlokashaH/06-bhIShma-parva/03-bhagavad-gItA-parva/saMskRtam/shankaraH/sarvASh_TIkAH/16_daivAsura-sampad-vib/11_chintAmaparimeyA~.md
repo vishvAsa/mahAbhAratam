@@ -5,47 +5,44 @@ title = "11 चिन्तामपरिमेयाञ् च"
 <details><summary>शङ्करः</summary>
 
 ॥16.11॥ --,**चिन्ताम् अपरिमेयां च;** न परिमातुं शक्यते  
-यस्याः चिन्तायाः इयत्ता सा अपरिमेया; ताम् अपरिमेयाम्; **प्रलयान्तां** मरणान्ताम् **उपाश्रिताः;** सदा चिन्तापराः इत्य् अर्थः।  
-**कामोपभोग-परमाः;** काम्यन्ते इति कामाः विषयाः शब्दादयः तद् उपभोग-परमाः  
-अयम् एव परमः पुरुषार्थः यः कामोपभोगः इत्य्-एवं निश्चितात्मानः; **एतावत् इति निश्चिताः**॥
-</details>
+यस्याः चिन्तायाः इयत्ता सा अपरिमेया; ताम् अपरिमेयाम्; **प्रलयान्तां** मरणान्ताम् **उपाश्रिताः;** सदा चिन्तापराः इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.11॥ --,**चिन्ताम् अपरिमेयां च;** न परिमातुं शक्यते यस्याः चिन्तायाः इयत्ता सा अपरिमेया; ताम् अपरिमेयाम्; **प्रलयान्तां** मरणान्ताम् **उपाश्रिताः;** सदा चिन्तापराः इत्यर्थः। **कामोपभोगपरमाः;** काम्यन्ते इति कामाः विषयाः शब्दादयः तदुपभोगपरमाः अयमेव परमः पुरुषार्थः यः कामोपभोगः इत्येवं निश्चितात्मानः; **एतावत् इति निश्चिताः**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.11 Upasritah, beset with; aparimeyam, innumerable; cintam,
-cares-worries that defy estimation of their limits!, i.e., constantly
-burdened with cares; pralayantam, which end (only) with death;
-kama-upabhoga-paramah, holding that the enjoyment of desirable objects
-is the highest goal-kama is derived in the sense of 'that which is
-desired for', viz sound etc.; considered their enjoyment to be the
-highest; having their minds convinced thus that this alone, viz the
-enjoyment of desirable objects, is the highest human goal; niscitah,
-feeling sure; iti, that; etavat, this is all-
+16.11 Upasritah, beset with; aparimeyam, innumerable; cintam, cares-worries that defy estimation of their limits!, i.e., constantly burdened with cares; pralayantam, which end (only) with death; kama-upabhoga-paramah, holding that the enjoyment of desirable objects is the highest goal-kama is derived in the sense of 'that which is desired for', viz sound etc.; considered their enjoyment to be the highest; having their minds convinced thus that this alone, viz the enjoyment of desirable objects, is the highest human goal; niscitah, feeling sure; iti, that; etavat, this is all-
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.11॥ तथा --, जिसकी इयत्ता न जानी जा सके; ऐसी अपरिमेय -- अपार;
-प्रलयतक -- मरणपर्यन्त रहनेवाली चिन्ताके आश्रित हुए; अर्थात् सदा
-चिन्ताग्रस्त हुए; तथा कामोपभोगके परायण -- जिनकी कामना की जाय वे शब्दादि
-विषय काम हैं; उनके उपभोगमें तत्पर हुए -- तथा विषयोंका उपभोग करना; बस यही
-परम पुरुषार्थ है; ऐसा निश्चय रखनेवाले।
+॥16.11॥ तथा --, जिसकी इयत्ता न जानी जा सके; ऐसी अपरिमेय -- अपार; प्रलयतक -- मरणपर्यन्त रहनेवाली चिन्ताके आश्रित हुए; अर्थात् सदा चिन्ताग्रस्त हुए; तथा कामोपभोगके परायण -- जिनकी कामना की जाय वे शब्दादि विषय काम हैं; उनके उपभोगमें तत्पर हुए -- तथा विषयोंका उपभोग करना; बस यही परम पुरुषार्थ है; ऐसा निश्चय रखनेवाले।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥16.11॥ तानेव विधान्तरेण विशिनष्टि -- **किञ्चेति।**
-चिन्ताम् आत्मीय-योग-क्षेमोपाया-लोचनात्मिकाम् अपरिमेय-विषयत्वात् परिमातुमशक्यामाश्रिता
-इति संबन्धः।  
-एष कामोपभोगः परमयनं सुखस्येत्येतावत् पारत्रिकं नु नास्ति
-सुखम् इति निश्चयवन्त इत्य् आह -- **एतावद् इतीति।**
+
+</details>
+
+</details>
+
+  
+**कामोपभोग-परमाः;** काम्यन्ते इति कामाः विषयाः शब्दादयः तद् उपभोग-परमाः  
+अयम् एव परमः पुरुषार्थः यः कामोपभोगः इत्य्-एवं निश्चितात्मानः; **एतावत् इति निश्चिताः**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+चिन्ताम् आत्मीय-योग-क्षेमोपाया-लोचनात्मिकाम् अपरिमेय-विषयत्वात् परिमातुमशक्यामाश्रिता इति संबन्धः। एष कामोपभोगः परमयनं सुखस्येत्येतावत् पारत्रिकं नु नास्ति सुखम् इति निश्चयवन्त इत्य् आह -- **एतावद् इतीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -145,5 +142,4 @@ Beset with immense cares ending only with death, sensual enjoyment their highest
 यतश् चैतन्य-विशिष्टः पुरुषः कामयते  
 अतः काम एव परम-पुरुषार्थ इति मन्यन्त इत्य् अर्थः ।  
 पुनः प्रकारान्तरेणासुरानाचष्टे—
-</details>
 </details>

@@ -4,53 +4,70 @@ title = "22 यं लब्ध्वा"
 
 <details><summary>शङ्करः</summary>
 
-॥6.22॥ **यं लब्ध्वा**यम् आत्मलाभं लब्ध्वा प्राप्य **च अपरम्** अन्यत् लाभं लाभान्तरं **ततः अधिकम्** अस्तीति न **मन्यते** न चिन्तयति।  
-किञ्च यस्मिन् आत्म-तत्त्वे **स्थितः दुःखेन** शस्त्रनिपातादि-लक्षणेन **गुरुणा** महता **अपि न विचाल्यते**॥  
-  
-यत्रोपरमते (गीता 6।20) इत्याद्य्-आरभ्य  
-यावद्भिः विशेषणैः विशिष्ट आत्मावस्था-विशेषः योग उक्तः
-</details>
+॥6.22॥ **यं लब्ध्वा**यम् आत्मलाभं लब्ध्वा प्राप्य **च अपरम्** अन्यत् लाभं लाभान्तरं **ततः अधिकम्** अस्तीति न **मन्यते** न चिन्तयति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.22॥ **यं लब्ध्वा**यम् आत्मलाभं लब्ध्वा प्राप्य **च अपरम्** अन्यत् लाभं लाभान्तरं **ततः अधिकम्** अस्तीति न **मन्यते** न चिन्तयति। किञ्च यस्मिन् आत्मतत्त्वे **स्थितः दुःखेन** शस्त्रनिपातादिलक्षणेन **गुरुणा** महता **अपि न विचाल्यते**॥  
-  
-यत्रोपरमते (गीता 6।20) इत्याद्यारभ्य यावद्भिः विशेषणैः विशिष्ट आत्मावस्थाविशेषः योग उक्तः
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.22 Labdhva, obtaining; yam, which-by aciring which Self-attainment; na
-manyate, one does not think; that there is aparam, any other; labham,
-acisition; tatah adhikam, superior to that; and also, sthitah,being
-established; yasmin, in which Reality of the Self; na vicalyate, one is
-not perturbed; api, even; guruna, by great; duhkhena, sorrow, as may be
-caused by being struck with weapons, etc.-. The yoga that has been
-spoken of as a particular state of the Self, distinguished by its
-characterisics in the verses beginning with 'At the time when the mind
-gets withdrawn,' (20) etc.-
+6.22 Labdhva, obtaining; yam, which-by aciring which Self-attainment; na manyate, one does not think; that there is aparam, any other; labham, acisition; tatah adhikam, superior to that; and also, sthitah,being established; yasmin, in which Reality of the Self; na vicalyate, one is not perturbed; api, even; guruna, by great; duhkhena, sorrow, as may be caused by being struck with weapons, etc.-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.22॥ तथा जिस आत्मप्राप्तिरूप लाभको प्राप्त होकर उससे अधिक कोई दूसरा
-लाभ है ऐसा नहीं मानता दूसरे लाभको स्मरण भी नहीं करता। एवं जिस
-आत्मतत्त्वमें स्थित हुआ योगी शस्त्राघात आदि बड़े भारी दुःखोंद्वारा भी
-विचलित नहीं किया जा सकता।
+॥6.22॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.22॥ प्रकारान्तरेण प्रकृतं योगं विशिनष्टि **किञ्चेति।** आत्म-लाभान्न
-परं विद्यत इति स्मृत्वा व्याचष्टे **यम् आत्म-लाभम् इति।** लाभान्तरं
-पुरुषार्थ-भूतं ततस् तस्माद् आत्म-लाभाद् इति यावत्।  
-तं विद्याद् इत्य् उत्तरत्र
-संबन्धः।  
-यस्मिन्नित्याद्य्-अवतारयति **किञ्चेति।** अपरिपक्व-योगो यथा दर्शितेन
-दुःखेन प्रच्याव्यते न चैवं विचाल्यते यस्मिन् स्थितो योगी तं योगं
-विद्याद् इति पूर्ववत्।
+॥6.22॥ प्रकारान्तरेण प्रकृतं योगं विशिनष्टि **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+किञ्च यस्मिन् आत्म-तत्त्वे **स्थितः दुःखेन** शस्त्रनिपातादि-लक्षणेन **गुरुणा** महता **अपि न विचाल्यते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जिस आत्मप्राप्तिरूप लाभको प्राप्त होकर उससे अधिक कोई दूसरा लाभ है ऐसा नहीं मानता दूसरे लाभको स्मरण भी नहीं करता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्म-लाभान्न परं विद्यत इति स्मृत्वा व्याचष्टे **यम् आत्म-लाभम् इति।** लाभान्तरं पुरुषार्थ-भूतं ततस् तस्माद् आत्म-लाभाद् इति यावत्। तं विद्याद् इत्य् उत्तरत्र संबन्धः। यस्मिन्नित्याद्य्-अवतारयति **किञ्चेति।** अपरिपक्व-योगो यथा दर्शितेन दुःखेन प्रच्याव्यते न चैवं विचाल्यते यस्मिन् स्थितो योगी तं योगं विद्याद् इति पूर्ववत्।
+
+</details>
+
+</details>
+
+  
+  
+यत्रोपरमते (गीता 6।20) इत्याद्य्-आरभ्य  
+यावद्भिः विशेषणैः विशिष्ट आत्मावस्था-विशेषः योग उक्तः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The yoga that has been spoken of as a particular state of the Self, distinguished by its characterisics in the verses beginning with 'At the time when the mind gets withdrawn,' (20) etc.-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+एवं जिस आत्मतत्त्वमें स्थित हुआ योगी शस्त्राघात आदि बड़े भारी दुःखोंद्वारा भी विचलित नहीं किया जा सकता।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -137,5 +154,4 @@ When, having obtained it, he thinks no other acquisition superior to it; when, t
 शीतोष्ण-सुख-दुःखादिना आध्यात्मिकादिना वा शस्त्र-पातेन वा ऽपि न विचाल्यते ।  
 स्वेतर-गुरु-लघु-सुख-दुःखाभावेन स्वस्वरूपान्न कदाचिद् अपि प्रच्य्-अवत इत्य् अर्थः ।  
 यत्रोपर-मत इत्य् आरभ्य यो ऽयमसंप्रज्ञात-समाधियोगः प्रतिपादितः तम् एव योगमुपसंहरति—
-</details>
 </details>

@@ -6,41 +6,49 @@ title = "39 यदग्रे चानुबन्धे"
 
 ॥18.39॥ --,**यत् अग्रे च अनुबन्धे च** अवसानोत्तर-काले च **सुखं मोहनं** मोहकरम् **आत्मनः निद्रालस्य प्रमादोत्थं**  
 निद्रा च आलस्यं च प्रमादश् च तेभ्यः समुत्तिष्ठतीति  
-निद्रालस्य प्रमादोत्थम्; **तत् तामसम् उदाहृतम्**॥  
-अथ इदानीं प्रकरणोपसंहारार्थः श्लोकः आरभ्यते --,
-</details>
+निद्रालस्य प्रमादोत्थम्; **तत् तामसम् उदाहृतम्**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.39॥ --,**यत् अग्रे च अनुबन्धे च** अवसानोत्तरकाले च **सुखं मोहनं** मोहकरम् **आत्मनः निद्रालस्यप्रमादोत्थं** निद्रा च आलस्यं च प्रमादश्च तेभ्यः समुत्तिष्ठतीति निद्रालस्यप्रमादोत्थम्; **तत् तामसम् उदाहृतम्**॥ अथ इदानीं प्रकरणोपसंहारार्थः श्लोकः आरभ्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.39 That joy is udahrtam, said to be; tamasam, born of tamas; yat,
-which; both agre, in the beginning; ca, and; anubandhe, in the seel,
-after the end (of enjoyment); is mohanam, delusive; atmanah, to oneself;
-and nidra-alasya-pramada-uttham, arises from sleep, laziness and
-inadvertence. Therefore, now is begun a verse in order to conclude this
-section \[The section showing that all things in the whole of creation
-are under the influence of the three gunas.\].
+18.39 That joy is udahrtam, said to be; tamasam, born of tamas; yat, which; both agre, in the beginning; ca, and; anubandhe, in the seel, after the end (of enjoyment); is mohanam, delusive; atmanah, to oneself; and nidra-alasya-pramada-uttham, arises from sleep, laziness and inadvertence.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.39॥ जो सुख आरम्भमें और परिणाममें भी अर्थात् उपभोगके पीछे भी;
-आत्माको मोहित करनेवाला होता है तथा निद्रा; आलस्य और प्रमादसे उत्पन्न हुआ
-है; अर्थात् जो निद्रा; आलस्य और प्रमाद इन तीनोंसे उत्पन्न होता है; वह
-सुख तामस कहा गया है।
+॥18.39॥ जो सुख आरम्भमें और परिणाममें भी अर्थात् उपभोगके पीछे भी; आत्माको मोहित करनेवाला होता है तथा निद्रा; आलस्य और प्रमादसे उत्पन्न हुआ है; अर्थात् जो निद्रा; आलस्य और प्रमाद इन तीनोंसे उत्पन्न होता है; वह सुख तामस कहा गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.39॥ तामसं सुखं त्यागार्थमेवोदाहरति -- **यदग्रे चेति।**
-अनुबन्धशब्दार्थमाह -- **अवसानेति।** मोहनं मोहकरम्। तदुत्पत्तिहेतुमाह --
-**निद्रेति।**
+॥18.39॥ तामसं सुखं त्यागार्थमेवोदाहरति -- **यदग्रे चेति।** अनुबन्धशब्दार्थमाह -- **अवसानेति।** मोहनं मोहकरम्।
+
+</details>
+
+</details>
+
+  
+अथ इदानीं प्रकरणोपसंहारार्थः श्लोकः आरभ्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, now is begun a verse in order to conclude this section \[The section showing that all things in the whole of creation are under the influence of the three gunas.\].
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तदुत्पत्तिहेतुमाह -- **निद्रेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -122,5 +130,4 @@ The pleasure which at first and in the sequel is delusive of the self, arising f
 इच्छाद्वेषादीनामप्यन्तःकरण-वृत्तित्वात् सर्वासां वृत्तीनाम् अपि  
 गुणतस् त्रैविध्यम् ऊह्यम् इति भावः ।  
 अनुक्तम् अपि संगृह्णन् प्रकरणार्थमुपसंहरति—
-</details>
 </details>

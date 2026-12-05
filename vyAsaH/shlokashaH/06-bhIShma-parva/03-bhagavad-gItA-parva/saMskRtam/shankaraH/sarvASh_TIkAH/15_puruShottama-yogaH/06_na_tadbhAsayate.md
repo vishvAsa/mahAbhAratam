@@ -4,78 +4,87 @@ title = "06 न तद्भासयते"
 
 <details><summary>शङ्करः</summary>
 
-॥15.6॥ -- **तत्** धाम इति व्यवहितेन धाम्ना संबध्यते।  
+॥15.6॥ -- **तत्** धाम इति व्यवहितेन धाम्ना संबध्यते।   
 तत् धाम तेजो-रूपं पदं  
 **न भासयते सूर्यः** आदित्यः  
-सर्वावभासन-शक्तिमत्त्वेऽपि सति।  
-तथा **न शशाङ्कः** चन्द्रः;  
-**न पावकः** न अग्निर् अपि।  
-**यत्** धाम वैष्णवं पदं **गत्वा** प्राप्य  
-**न निवर्तन्ते;** यच् च सूर्यादिः न भासयते;  
-**तत् धाम** पदं **परमं** विष्णोः **मम** पदम्; यत् गत्वा न निवर्तन्ते (गीता 15।6) इत्य् उक्तम्॥ 
-
-> ननु _सर्वा हि गतिः_ आगत्य्-अन्ता;  
-> "संयोगाः विप्रयोगान्ताः" इति प्रसिद्धम्।  
-> कथम् उच्यते तत् धाम गतानां नास्ति निवृत्तिः 
-
-इति श्रृणु तत्र कारणम् --,
-</details>
+सर्वावभासन-शक्तिमत्त्वेऽपि सति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.6॥ -- **तत्** धाम इति व्यवहितेन धाम्ना संबध्यते।  
-तत् धाम तेजोरूपं पदं  
-**न भासयते सूर्यः** आदित्यः  
-सर्वावभासन-शक्तिमत्त्वेऽपि सति।  
-तथा **न शशाङ्कः** चन्द्रः;  
-**न पावकः** न अग्निरपि।  
-**यत्** धाम वैष्णवं पदं **गत्वा** प्राप्य  
-**न निवर्तन्ते;** यच्च सूर्यादिः न भासयते;  
-**तत् धाम** पदं **परमं** विष्णोः **मम** पदम्; यत् गत्वा न निवर्तन्ते (गीता 15।6) इत्युक्तम्॥ 
-
-> ननु _सर्वा हि गतिः_ आगत्य्-अन्ता;  
-> "संयोगाः विप्रयोगान्ताः" इति प्रसिद्धम्।  
-> कथम् उच्यते तत् धाम गतानां नास्ति निवृत्तिः 
-
-इति श्रृणु तत्र कारणम् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.6 Na suryah, niether the sun-though possessed of the power of
-illumining everything; so also, na sasankah, nor the moon; na pavakah,
-nor even fire; bhasayate, illumines; tat, That \[-this (word) refers to
-the remote word dhama (Abode) at the end of the verse-\], that Abode
-which is of the nature of light. That abode, the State of Visnu, gatva,
-reaching, attaining; yat, which; they na, do not; nivartante, return,
-and which the sun etc. do not illumine; tat, that; is mama, My, Visnu's;
-paramam, supreme; dhama, Abode, State. Objection: It has been said,
-'reaching which they do not return'. Is it not well known that all
-goings end, verily, in returning, and unions are followed by
-separations; How is it said that there is no return for those who come
-to that Abode; Reply: As to that, listen to the reason:
+15.6 Na suryah, niether the sun-though possessed of the power of illumining everything; so also, na sasankah, nor the moon; na pavakah, nor even fire; bhasayate, illumines; tat, That \[-this (word) refers to the remote word dhama (Abode) at the end of the verse-\], that Abode which is of the nature of light.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.6॥ वही पद फिर अन्य विशेषणोंसे बतलाया जाता है --, तत् शब्दका आगेवाले
--- व्यवधानयुक्त धाम शब्दके साथ सम्बन्ध है। उस तेजोमय धामको यानी परमपदको;
-सूर्य -- आदित्य सबको प्रकाशित करनेकी शक्तिवाला होनेपर भी प्रकाशित नहीं
-कर सकता। वैसे ही शशाङ्क -- चन्द्रमा और पावक -- अग्नि भी प्रकाशित नहीं कर
-सकता। जिस परमधामको यानी वैष्णवपदको पाकर मनुष्य पीछे नहीं लौटते और जिसको
-सूर्यादि ज्योतियाँ प्रकाशित नहीं कर सकतीं; वह मुझ विष्णुका परमधाम -- पद
-है। पू₀ -- जहाँ जाकर फिर नहीं लौटते यह बात कही गयी। परंतु सभी गतियाँ;
-अन्तमें पुनरागमनयुक्त होती हैं और सभी संयोग अन्तमें वियोगवाले होते हैं;
-यह बात प्रसिद्ध है। फिर यह बात कैसे कही जाती है कि उस धामको प्राप्त हुए
-पुरुषोंका पुनरागमन नहीं होता
+॥15.6॥ वही पद फिर अन्य विशेषणोंसे बतलाया जाता है --, तत् शब्दका आगेवाले -- व्यवधानयुक्त धाम शब्दके साथ सम्बन्ध है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.6॥ तच् चेत् पदं वेद्यं कर्तुर् अन्यत् कर्मेति द्वैतापातो ऽवेद्यं
-चेदपुम्-अर्थत्वात् प्रेप्सितत्वासिद्धिर् इत्य् आशङ्क्याह -- **तद् एवेति।**
+॥15.6॥
+
+</details>
+
+</details>
+
+  
+तथा **न शशाङ्कः** चन्द्रः;  
+**न पावकः** न अग्निर् अपि।   
+**यत्** धाम वैष्णवं पदं **गत्वा** प्राप्य  
+**न निवर्तन्ते;** यच् च सूर्यादिः न भासयते;  
+**तत् धाम** पदं **परमं** विष्णोः **मम** पदम्; यत् गत्वा न निवर्तन्ते (गीता 15।6) इत्य् उक्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That abode, the State of Visnu, gatva, reaching, attaining; yat, which; they na, do not; nivartante, return, and which the sun etc. do not illumine; tat, that; is mama, My, Visnu's; paramam, supreme; dhama, Abode, State. Objection: It has been said, 'reaching which they do not return'.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस तेजोमय धामको यानी परमपदको; सूर्य -- आदित्य सबको प्रकाशित करनेकी शक्तिवाला होनेपर भी प्रकाशित नहीं कर सकता। वैसे ही शशाङ्क -- चन्द्रमा और पावक -- अग्नि भी प्रकाशित नहीं कर सकता। जिस परमधामको यानी वैष्णवपदको पाकर मनुष्य पीछे नहीं लौटते और जिसको सूर्यादि ज्योतियाँ प्रकाशित नहीं कर सकतीं; वह मुझ विष्णुका परमधाम -- पद है। पू₀ -- जहाँ जाकर फिर नहीं लौटते यह बात कही गयी।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तच् चेत् पदं वेद्यं कर्तुर् अन्यत् कर्मेति द्वैतापातो ऽवेद्यं चेदपुम्-अर्थत्वात् प्रेप्सितत्वासिद्धिर् इत्य् आशङ्क्याह -- **तद् एवेति।**
+
+</details>
+
+</details>
+
+
+
+> ननु _सर्वा हि गतिः_ आगत्य्-अन्ता;  
+> "संयोगाः विप्रयोगान्ताः" इति प्रसिद्धम्।
+  
+> कथम् उच्यते तत् धाम गतानां नास्ति निवृत्तिः
+
+इति श्रृणु तत्र कारणम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Is it not well known that all goings end, verily, in returning, and unions are followed by separations; How is it said that there is no return for those who come to that Abode; Reply: As to that, listen to the reason:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु सभी गतियाँ; अन्तमें पुनरागमनयुक्त होती हैं और सभी संयोग अन्तमें वियोगवाले होते हैं; यह बात प्रसिद्ध है। फिर यह बात कैसे कही जाती है कि उस धामको प्राप्त हुए पुरुषोंका पुनरागमन नहीं होता
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -319,5 +328,4 @@ That, the sun illumines not, nor the moon, nor fire; That is My Supreme Abode, t
 न विदुः सति संपत्स्यामहेऽ इत्यादि-श्रुत्य्-अनुरोधेन  
 प्रलय-काले सर्वेषां त्वत्-प्राप्तेरविशेषात् ।  
 तथा सति को नाम संसारी त्वद्-उक्त-साधन-संपत्त्या त्वद्-धाम गत्वा न निवर्तेतेत्याकाङ्क्षायामाह—ममेति पञ्चभिः—
-</details>
 </details>

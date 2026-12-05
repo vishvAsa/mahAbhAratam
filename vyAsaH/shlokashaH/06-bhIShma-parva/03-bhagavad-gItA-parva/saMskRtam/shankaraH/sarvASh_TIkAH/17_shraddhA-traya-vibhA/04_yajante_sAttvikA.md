@@ -5,52 +5,76 @@ title = "04 यजन्ते सात्त्विका"
 <details><summary>शङ्करः</summary>
 
 ॥17.4॥ --,**यजन्ते** पूजयन्ति **सात्त्विकाः** सत्त्व-निष्ठाः **  
-देवान्; यक्ष-रक्षांसि राजसाः; प्रेतान् भूत-गणांश् च** सप्त-मातृकादींश्च **अन्ये यजन्ते तामसाः जनाः**॥  
-एवं कार्यतो निर्णीताः सत्त्वादि-निष्ठाः शास्त्र-विध्य्-उत्सर्गे।  
-तत्र कश्चिद् एव सहस्रेषु देव-पूजादि-परः सत्त्व-निष्ठो भवति; बाहुल्येन तु रजो-निष्ठाः  
-तमो-निष्ठाश्चैव प्राणिनो भवन्ति।  
-कथम् --,
-</details>
+देवान्; यक्ष-रक्षांसि राजसाः; प्रेतान् भूत-गणांश् च** सप्त-मातृकादींश्च **अन्ये यजन्ते तामसाः जनाः**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.4॥ --,**यजन्ते** पूजयन्ति **सात्त्विकाः** सत्त्वनिष्ठाः **देवान्; यक्षरक्षांसि राजसाः; प्रेतान् भूतगणांश्च** सप्तमातृकादींश्च **अन्ये यजन्ते तामसाः जनाः**॥ एवं कार्यतो निर्णीताः सत्त्वादिनिष्ठाः शास्त्रविध्युत्सर्गे। तत्र कश्चिदेव सहस्रेषु देवपूजादिपरः सत्त्वनिष्ठो भवति; बाहुल्येन तु रजोनिष्ठाः तमोनिष्ठाश्चैव प्राणिनो भवन्ति। कथम् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.4 Sattvikah, those having the sattva ality, those steadfast in
-sattva; yajante, worship; devan, the gods; rajasah, those having rajas;
-(worship) yaksa-raksamsi, the demi-gods and ogres; and anye, other;
-janah, people; tamasah, possessed of tamas; yajante, worship; pretan,
-ghosts; and bhuta-ganan, the hosts of spirits-Sapta-matrkas (the Seven
-Mothers) and others. Thus, in the context of abandonment of scriptural
-injunctions, the states of sattva etc. have been determined through
-their effects. As regards that, it is only one in thousands who, being
-established in sattva, becomes devoted to the adoration of gods. But, to
-be sure, creatures are mostly rooted deeply in rajas or tamas. How;
+17.4 Sattvikah, those having the sattva ality, those steadfast in sattva; yajante, worship; devan, the gods; rajasah, those having rajas; (worship) yaksa-raksamsi, the demi-gods and ogres; and anye, other; janah, people; tamasah, possessed of tamas; yajante, worship; pretan, ghosts; and bhuta-ganan, the hosts of spirits-Sapta-matrkas (the Seven Mothers) and others. Thus, in the context of abandonment of scriptural injunctions, the states of sattva etc. have been determined through their effects.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.4॥ इसलिये कार्यरूप चिह्नसे अर्थात् ( उन श्रद्धाओंके कारण होनेवाली )
-देवादिकी पूजासे;,सात्त्विक आदि निष्ठाओंका अनुमान कर लेना चाहिये; यह कहते
-हैं --, सात्त्विक निष्ठावाले पुरुष देवोंका पूजन करते हैं; राजसी पुरुष
-यक्ष और राक्षसोंका तथा अन्य जो तामसी मनुष हैं; वे प्रेतों और
-सप्तमातृकादि भूतगणोंका पूजन किया करते हैं।
+॥17.4॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.4॥ तथापि कथं सत्त्वादि-निष्ठा यथोक्तस्य पुरुषस्य ज्ञातुं
-शक्येत्याशङ्क्याह -- **ततश् चेति।** अधिकृतस्य पुरुषस्य
-श्रद्धा-प्रधानत्वाद् इति यावत्; देवा वस्वादयः; यक्षाः कुबेर् आदयः; रक्षांसि
-नैः तादयः; स्व-धर्मात् प्रच्युता विप्रादयो देह-पाताद् ऊर्ध्वं वायु-देहमापन्नाः
-प्रेताः।  
-एभ्यश्च यथायथमाराध्य-देवादयः
-सात्त्विक-राजस-तामसान् प्रकामान् प्रयच्छन्तीति सामर्थ्याद् अवगन्तव्यम्।
+॥17.4॥
+
+</details>
+
+</details>
+
+  
+एवं कार्यतो निर्णीताः सत्त्वादि-निष्ठाः शास्त्र-विध्य्-उत्सर्गे।   
+तत्र कश्चिद् एव सहस्रेषु देव-पूजादि-परः सत्त्व-निष्ठो भवति; बाहुल्येन तु रजो-निष्ठाः  
+तमो-निष्ठाश्चैव प्राणिनो भवन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As regards that, it is only one in thousands who, being established in sattva, becomes devoted to the adoration of gods. But, to be sure, creatures are mostly rooted deeply in rajas or tamas.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि कथं सत्त्वादि-निष्ठा यथोक्तस्य पुरुषस्य ज्ञातुं शक्येत्याशङ्क्याह -- **ततश् चेति।** अधिकृतस्य पुरुषस्य श्रद्धा-प्रधानत्वाद् इति यावत्; देवा वस्वादयः; यक्षाः कुबेर् आदयः; रक्षांसि नैः तादयः; स्व-धर्मात् प्रच्युता विप्रादयो देह-पाताद् ऊर्ध्वं वायु-देहमापन्नाः प्रेताः।
+
+</details>
+
+</details>
+
+  
+कथम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये कार्यरूप चिह्नसे अर्थात् ( उन श्रद्धाओंके कारण होनेवाली ) देवादिकी पूजासे;,सात्त्विक आदि निष्ठाओंका अनुमान कर लेना चाहिये; यह कहते हैं --, सात्त्विक निष्ठावाले पुरुष देवोंका पूजन करते हैं; राजसी पुरुष यक्ष और राक्षसोंका तथा अन्य जो तामसी मनुष हैं; वे प्रेतों और सप्तमातृकादि भूतगणोंका पूजन किया करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एभ्यश्च यथायथमाराध्य-देवादयः सात्त्विक-राजस-तामसान् प्रकामान् प्रयच्छन्तीति सामर्थ्याद् अवगन्तव्यम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -131,5 +155,4 @@ Sâttvic men worship the Gods ; Râjasic, the Yakshasfootnote{★ Gods : such as
 लोके तावत् सहस्रेषु कश्चिद् एव सत्त्व-निष्ठो भूत्वा देवान् यजते ।  
 प्रायशो बाहुल्येन रजो-निष्ठास्तमो-निष्ठाश् च प्राणिनो भवन्तीति भावः ।  
 राजस-तामसेषु पुनर्विशेषमाह—अशास्त्रविहितमिति द्वाभ्याम् ।
-</details>
 </details>

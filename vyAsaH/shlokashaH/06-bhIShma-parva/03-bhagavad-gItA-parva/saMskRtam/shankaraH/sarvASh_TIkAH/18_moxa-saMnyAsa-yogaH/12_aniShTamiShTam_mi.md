@@ -10,94 +10,60 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 धर्माधर्म-लक्षणस्य** फलं **बाह्यान्  
 एक-कारक-व्यापार-निष्पन्नं सत् अविद्याकृतम् इन्द्र-जालम् आयोपमं  
 महा-मोहकरं प्रत्यगात्मोपसर्पि इव -- फल्गुतया लयम् अदर्शनं गच्छतीति फल-निर्वचनम् -- तत् एतत् एवं-लक्षणं फलं** भवति  
-अत्यागिनाम् **अज्ञानां कर्मिणां अपरमार्थ-संन्यासिनां** प्रेत्य **शरीर-पातात् ऊर्ध्वम्।** न तु संन्यासिनां **परमार्थ-संन्यासिनां परमहंस-परिव्राजकानां  
-केवल-ज्ञान-निष्ठानां** क्वचित्।  
+अत्यागिनाम् **अज्ञानां कर्मिणां अपरमार्थ-संन्यासिनां** प्रेत्य **शरीर-पातात् ऊर्ध्वम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+18.12 These trividham, threefold-of three kinds; phalam, results; karmanah, of actions characterized as the righteous and the unritheous; anistam, the undesirable, consisting in (birth in) hell, (among) animals, etc.; istam, the desirable, consisting in (birth as) gods and others; and misram, the mixed, having a mixture of the desirable and the undesirable, consisting in (birht as) human beings;-these results that are of these kinds, bhavati, accrues; pretya, after death, after the fall of the body; atyaginam, to those who do not resort to renunciation, to the unilllumined, the men with rites and duties, who are not men of renunciation in the truest sense. The derivative sense of the word phala (pha-la) is this: On accunt of being accomplished through the operation of diverse external accessories, and a result of ignorance, comparable to the charm cast by jugglery, a source of great delusion and appearing as though close to the indwelling Self, it is phalgu (unsubstantial), and as a conseence it undergoes layam (disappearance). (The result that is of this kind accrues to those who do not resort to renunciation).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥18.12॥ सर्व कर्मोंका त्याग करनेसे जो फल होता है; वह क्या है इसपर कहते हैं; --, अनिष्ट -- नरक और पशुपक्षी आदि योनिरूप इष्ट -- देवयोनिरूप तथा मिश्र -- इष्ट और अनिष्टमिश्रित मनुष्ययोनिरूप; इस प्रकार यह पुण्यपापरूप कर्मोंका फल तीन प्रकारका होता है। जो पदार्थ बाह्य कर्ता; कर्म; क्रिया आदि अनेक कारकोंद्वारा निष्पन्न हुआ हो और बाजीगरकी मायाके समान; अविद्याजनित; महामोहकारक हो; एवं जीवात्माके आश्रितसा प्रतीत होता हो और साररहित होनेके कारण तत्काल ही लय -- नष्ट हो जाताहो; उसका नाम फल है। यह फल शब्दकी व्याख्या है। ऐसा यह तीन प्रकारका फल; अत्यागियोंको अर्थात् परमार्थसंन्यास न करनेवाले कर्मनिष्ठ अज्ञानियोंको ही; मरनेके पीछे मिलता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥18.12॥ उक्ताधिकारिणः सर्वकर्मसंन्यासासंभवेऽपि फलाभावे कुतस्तस्य कर्तव्यतेति शङ्कते -- **किं** **पुनरिति।** गौणस्य मुख्यस्य वा संन्यासस्य फलं पिपृच्छिषितमिति विकल्पयति -- **उच्यत इति।** सर्वकर्मत्यागो नाम तदनुष्ठानेऽपि तत्फलाभिसन्धित्यागः। स चामुख्यसंन्यासस्तस्य फलमाह -- **अनिष्टमिति।** मुख्ये तु संन्यासे सर्वकर्मत्यागे सम्यग्धीद्वारा सर्वसंसारोच्छित्तिरेव फलमित्याह -- **नत्विति।** पादत्रयं व्याकरोति -- **अनिष्टमित्यादिना।** तिर्यगादीत्यादिपदमवशिष्टनिकृष्टयोनिसंग्रहार्थं;,देवादीत्यादिपदमवशिष्टोत्कृष्टयोनिग्रहणायेति विभागः। फलशब्दं व्युत्पादयति -- **बाह्येति।** करणद्वारकमनेकविधत्वमुक्त्वा मिथ्यात्वमाह -- **अविद्येति।** तत्कृतत्वेन दृष्टिमात्रदेहत्वे दृष्टान्तमाह -- **इन्द्रेति।** प्रतीतितो रमणीयत्वं सूचयति -- **महामोहेति।** अविद्योत्थस्याविद्याश्रितत्वादात्माश्रितत्वं वस्तुतो नास्तीत्याह -- **प्रत्यगिति।** उक्तं फलं कर्मिणामिष्यते चेदमुख्यसंन्यासफलोक्तिपरत्वं पादत्रयस्य कथमिष्टमित्याशङ्क्याह -- **अपरमार्थेति।** फलाभिसंधिविकलानां कर्मिणां देहपातादूर्ध्वं कर्मानुरोधिफलमावश्यकमित्यर्थः।
+
+</details>
+
+</details>
+
+न तु संन्यासिनां **परमार्थ-संन्यासिनां परमहंस-परिव्राजकानां  
+केवल-ज्ञान-निष्ठानां** क्वचित्।   
 **न हि केवल-सम्यग्-दर्शन-निष्ठा अविद्यादि-संसार-बीजं न उन्मूलयन्ति कदाचित् इत्य् अर्थः।  
 अतः परमार्थ-दर्शिनः एव अशेष-कर्म-संन्यासित्वं संभवति; अविद्याध्यारोपितत्वात् आत्मनि क्रिया-कारक-फलानाम् न तु अज्ञस्य अधिष्ठानादीनि  
 क्रिया-कर्तृकारकाणि आत्मत्वेनैव पश्यतः  
 अशेष-कर्म-संन्यासः संभवति॥  
 तद् एतत् उत्तरैः श्लोकैः दर्शयति --,**
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.12॥ --,**अनिष्टं** नरकतिर्गयादिलक्षणम्; **इष्टं** देवादिलक्षणम्; **मिश्रम्** इष्टानिष्टसंयुक्तं मनुष्यलक्षणं **च;** तत् **त्रिविधं** त्रिप्रकारं **कर्मणः,धर्माधर्मलक्षणस्य** फलं **बाह्यानेककारकव्यापारनिष्पन्नं सत् अविद्याकृतम् इन्द्रजालमायोपमं महामोहकरं प्रत्यगात्मोपसर्पि इव -- फल्गुतया लयम् अदर्शनं गच्छतीति फलनिर्वचनम् -- तत् एतत् एवंलक्षणं फलं** भवति अत्यागिनाम् **अज्ञानां कर्मिणां अपरमार्थसंन्यासिनां** प्रेत्य **शरीरपातात् ऊर्ध्वम्।** न तु संन्यासिनां **परमार्थसंन्यासिनां परमहंसपरिव्राजकानां केवलज्ञाननिष्ठानां** क्वचित्। **न हि केवलसम्यग्दर्शननिष्ठा अविद्यादिसंसारबीजं न उन्मूलयन्ति कदाचित् इत्यर्थः। अतः परमार्थदर्शिनः एव अशेषकर्मसंन्यासित्वं संभवति; अविद्याध्यारोपितत्वात् आत्मनि क्रियाकारकफलानाम् न तु अज्ञस्य अधिष्ठानादीनि क्रियाकर्तृकारकाणि आत्मत्वेनैव पश्यतः अशेषकर्मसंन्यासः संभवति॥ तदेतत् उत्तरैः श्लोकैः दर्शयति --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.12 These trividham, threefold-of three kinds; phalam, results;
-karmanah, of actions characterized as the righteous and the unritheous;
-anistam, the undesirable, consisting in (birth in) hell, (among)
-animals, etc.; istam, the desirable, consisting in (birth as) gods and
-others; and misram, the mixed, having a mixture of the desirable and the
-undesirable, consisting in (birht as) human beings;-these results that
-are of these kinds, bhavati, accrues; pretya, after death, after the
-fall of the body; atyaginam, to those who do not resort to renunciation,
-to the unilllumined, the men with rites and duties, who are not men of
-renunciation in the truest sense. The derivative sense of the word phala
-(pha-la) is this: On accunt of being accomplished through the operation
-of diverse external accessories, and a result of ignorance, comparable
-to the charm cast by jugglery, a source of great delusion and appearing
-as though close to the indwelling Self, it is phalgu (unsubstantial),
-and as a conseence it undergoes layam (disappearance). (The result that
-is of this kind accrues to those who do not resort to renunciation). Tu,
-but; na kvacit, never; sannyasinam, to those who resort tomonasticism
-for the sake of the highest Reality, to the class of monks called
-paramahamsas who remain steadfast in Knowledge alone. For, it cannot be
-that those who are devoted wholly to steadfastness in complete
-enlightenment do not dig out the seed of transmigration. This is the
-meaning. Therefore it is only for those who have realized the supreme
-Truth that it is possible to become a monk who renounces actions
-totally, because action, accessories and results are superimmpositions
-on the Self through ignorance. But the renunciation of all actions is
-not possible for an unenlightened person who perceives the locus (the
-body etc.), action, agentship and accessories as the Self. This the Lord
-shows in the following verses:
+Tu, but; na kvacit, never; sannyasinam, to those who resort tomonasticism for the sake of the highest Reality, to the class of monks called paramahamsas who remain steadfast in Knowledge alone. For, it cannot be that those who are devoted wholly to steadfastness in complete enlightenment do not dig out the seed of transmigration. This is the meaning. Therefore it is only for those who have realized the supreme Truth that it is possible to become a monk who renounces actions totally, because action, accessories and results are superimmpositions on the Self through ignorance. But the renunciation of all actions is not possible for an unenlightened person who perceives the locus (the body etc.), action, agentship and accessories as the Self. This the Lord shows in the following verses:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.12॥ सर्व कर्मोंका त्याग करनेसे जो फल होता है; वह क्या है इसपर कहते
-हैं; --, अनिष्ट -- नरक और पशुपक्षी आदि योनिरूप इष्ट -- देवयोनिरूप तथा
-मिश्र -- इष्ट और अनिष्टमिश्रित मनुष्ययोनिरूप; इस प्रकार यह पुण्यपापरूप
-कर्मोंका फल तीन प्रकारका होता है। जो पदार्थ बाह्य कर्ता; कर्म; क्रिया
-आदि अनेक कारकोंद्वारा निष्पन्न हुआ हो और बाजीगरकी मायाके समान;
-अविद्याजनित; महामोहकारक हो; एवं जीवात्माके आश्रितसा प्रतीत होता हो और
-साररहित होनेके कारण तत्काल ही लय -- नष्ट हो जाताहो; उसका नाम फल है। यह
-फल शब्दकी व्याख्या है। ऐसा यह तीन प्रकारका फल; अत्यागियोंको अर्थात्
-परमार्थसंन्यास न करनेवाले कर्मनिष्ठ अज्ञानियोंको ही; मरनेके पीछे मिलता
-है। केवल ज्ञाननिष्ठामें स्थित परमहंसपरिव्राजक वास्तविक संन्यासियोंको;
-कभी नहीं मिलता। क्योंकि ( वे ) केवल सम्यग्ज्ञाननिष्ठ पुरुष; संसारके
-बीजरूप अविद्यादि दोषोंका मूलोच्छेद नहीं करते; ऐसा कभी नहीं हो सकता।
+केवल ज्ञाननिष्ठामें स्थित परमहंसपरिव्राजक वास्तविक संन्यासियोंको; कभी नहीं मिलता। क्योंकि ( वे ) केवल सम्यग्ज्ञाननिष्ठ पुरुष; संसारके बीजरूप अविद्यादि दोषोंका मूलोच्छेद नहीं करते; ऐसा कभी नहीं हो सकता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.12॥ उक्ताधिकारिणः सर्वकर्मसंन्यासासंभवेऽपि फलाभावे कुतस्तस्य
-कर्तव्यतेति शङ्कते -- **किं** **पुनरिति।** गौणस्य मुख्यस्य वा संन्यासस्य
-फलं पिपृच्छिषितमिति विकल्पयति -- **उच्यत इति।** सर्वकर्मत्यागो नाम
-तदनुष्ठानेऽपि तत्फलाभिसन्धित्यागः। स चामुख्यसंन्यासस्तस्य फलमाह --
-**अनिष्टमिति।** मुख्ये तु संन्यासे सर्वकर्मत्यागे सम्यग्धीद्वारा
-सर्वसंसारोच्छित्तिरेव फलमित्याह -- **नत्विति।** पादत्रयं व्याकरोति --
-**अनिष्टमित्यादिना।**
-तिर्यगादीत्यादिपदमवशिष्टनिकृष्टयोनिसंग्रहार्थं;,देवादीत्यादिपदमवशिष्टोत्कृष्टयोनिग्रहणायेति
-विभागः। फलशब्दं व्युत्पादयति -- **बाह्येति।**
-करणद्वारकमनेकविधत्वमुक्त्वा मिथ्यात्वमाह -- **अविद्येति।** तत्कृतत्वेन
-दृष्टिमात्रदेहत्वे दृष्टान्तमाह -- **इन्द्रेति।** प्रतीतितो रमणीयत्वं
-सूचयति -- **महामोहेति।** अविद्योत्थस्याविद्याश्रितत्वादात्माश्रितत्वं
-वस्तुतो नास्तीत्याह -- **प्रत्यगिति।** उक्तं फलं कर्मिणामिष्यते
-चेदमुख्यसंन्यासफलोक्तिपरत्वं पादत्रयस्य कथमिष्टमित्याशङ्क्याह --
-**अपरमार्थेति।** फलाभिसंधिविकलानां कर्मिणां देहपातादूर्ध्वं
-कर्मानुरोधिफलमावश्यकमित्यर्थः। कर्मिणामेव
-सतामफलाभिसंधीनाममुख्यसंन्यासित्वात्तदीयामुख्यसंन्यासस्य फलमुक्त्वा
-चतुर्थपादं व्याचष्टे -- **नत्विति।** अमुख्यसंन्यासमनन्तरप्रकृतं
-व्यवच्छिनत्ति -- **परमार्थेति।** तेषां प्रधानं धर्ममुपदिशति --
-**केवलेति।** क्वचिद्देशे काले वा नास्ति यथोक्तं फलं तेषामिति संबन्धः।
-तर्हि परमार्थसंन्यासोऽफलत्वान्नानुष्ठियेतेत्याशङ्क्य तस्य
-मोक्षावसायित्वान्मैवमित्याह -- **नहीति।**
+कर्मिणामेव सतामफलाभिसंधीनाममुख्यसंन्यासित्वात्तदीयामुख्यसंन्यासस्य फलमुक्त्वा चतुर्थपादं व्याचष्टे -- **नत्विति।** अमुख्यसंन्यासमनन्तरप्रकृतं व्यवच्छिनत्ति -- **परमार्थेति।** तेषां प्रधानं धर्ममुपदिशति -- **केवलेति।** क्वचिद्देशे काले वा नास्ति यथोक्तं फलं तेषामिति संबन्धः। तर्हि परमार्थसंन्यासोऽफलत्वान्नानुष्ठियेतेत्याशङ्क्य तस्य मोक्षावसायित्वान्मैवमित्याह -- **नहीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -423,5 +389,4 @@ The threefold fruit of action,—evil, good, and mixed,—accrues after death to
 तन्-निवृत्तिर् वा न क्वचिद् अपि संभवतीत्यर्थः ।  
 कर्म कुर्वतः कर्म-फलं कथं न भवेदित्यपेक्षायां  
 तत्फल-सङ्गाभावात् तल्लेपो नास्तीत्याह—पञ्चैतानीति पञ्चभिः ।
-</details>
 </details>

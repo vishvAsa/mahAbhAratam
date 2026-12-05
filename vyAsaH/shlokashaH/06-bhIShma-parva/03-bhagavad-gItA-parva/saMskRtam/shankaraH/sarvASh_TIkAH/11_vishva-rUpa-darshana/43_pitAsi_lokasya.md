@@ -4,68 +4,91 @@ title = "43 पितासि लोकस्य"
 
 <details><summary>शङ्करः</summary>
 
-॥11.43॥ --,**पिता असि** जनयिता असि **लोकस्य** प्राणि-जातस्य **चराचरस्य** स्थावर-जङ्गमस्य।  
-न केवलं **त्वम् अस्य** जगतः पिता; **पूज्यश् च** पूजार्हः; यतः **गुरुः गरीयान्** गुरुतरः।  
-कस्मात् गुरुतरः त्वम् इति आह -- न **त्वत्समः** त्वत्तुल्यः **अस्ति।** न हि ईश्वर-द्वयं संभवति; अनेकेश्वरत्वे व्यवहारानुपपत्तेः।  
-त्वत्सम एव तावत् अन्यः न संभवति **कुतः** एव **अन्यः अभ्यधिकः** स्यात् **लोकत्रये ऽपि** सर्वस्मिन् अप्रतिम-प्रभाव प्रतिमीयते  
-यया सा प्रतिमा; न विद्यते प्रतिमा यस्य तव प्रभावस्य सः त्वम् अप्रतिम-प्रभावः; हे **अप्रतिम-प्रभाव** निरतिशय-प्रभाव इत्य् अर्थः॥  
-यतः एवम् --,
-</details>
+॥11.43॥ --,**पिता असि** जनयिता असि **लोकस्य** प्राणि-जातस्य **चराचरस्य** स्थावर-जङ्गमस्य।   
+न केवलं **त्वम् अस्य** जगतः पिता; **पूज्यश् च** पूजार्हः; यतः **गुरुः गरीयान्** गुरुतरः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.43॥ --,**पिता असि** जनयिता असि **लोकस्य** प्राणिजातस्य **चराचरस्य** स्थावरजङ्गमस्य। न केवलं **त्वम् अस्य** जगतः पिता; **पूज्यश्च** पूजार्हः; यतः **गुरुः गरीयान्** गुरुतरः। कस्मात् गुरुतरः त्वम् इति आह -- न **त्वत्समः** त्वत्तुल्यः **अस्ति।** न हि ईश्वरद्वयं संभवति; अनेकेश्वरत्वे व्यवहारानुपपत्तेः। त्वत्सम एव तावत् अन्यः न संभवति **कुतः** एव **अन्यः अभ्यधिकः** स्यात् **लोकत्रयेऽपि** सर्वस्मिन् अप्रतिमप्रभाव प्रतिमीयते यया सा प्रतिमा; न विद्यते प्रतिमा यस्य तव प्रभावस्य सः त्वम् अप्रतिमप्रभावः; हे **अप्रतिमप्रभाव** निरतिशयप्रभाव इत्यर्थः॥ यतः एवम् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.43 Asi, You are; pita, the Father, the Progenitor; lokasya, off all
-beings; cara-acarasya, moving and nonmoving. Not only are Yur are Father
-of this world, You are also pujyah, worthy of worship; since You are the
-guruh, Teacher; \[He is the Teacher since He introduce the line of
-teachers of what is virtue and vice, and of the knowledge of the Self.
-And He is greater than a teacher because He is the teacher even of
-Hiranyagarbha and others.\] gariyan, greater (than a teacher). How are
-You greater; In answer he says: Asti, there is; na, none other;
-tvat-samah, eal to You; for there is no possibility of two Gods. Because
-all dealings will come to naught if there be many Gods! When there is no
-possibility of another being eal toYou, kutah eva, how at all; can there
-be anyah, anyone; abhyadhikah, greater; api, even; loka-traye, in all
-the three worlds; apratima-prabhavah, O you of unrivalled power; That by
-which something is measured is pratima. You who have no measure for Your
-power (prabhava) are a pratima-prabhavah. Apratima-prabhava means 'O You
-of limitless power!' Since this is so,
+11.43 Asi, You are; pita, the Father, the Progenitor; lokasya, off all beings; cara-acarasya, moving and nonmoving. Not only are Yur are Father of this world, You are also pujyah, worthy of worship; since You are the guruh, Teacher; \[He is the Teacher since He introduce the line of teachers of what is virtue and vice, and of the knowledge of the Self. And He is greater than a teacher because He is the teacher even of Hiranyagarbha and others.\] gariyan, greater (than a teacher).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.43॥ क्योंकि आप --, इस स्थावरजंगमरूप समस्त जगत्के यानी प्राणिमात्रके
-उत्पन्न करनेवाले पिता हैं। केवल पिता ही नहीं; आप पूजनीय भी हैं; क्योंकि
-आप बड़ेसेबड़े गुरु हैं। आप कैसे गुरुतर हैं सो ( अर्जुन ) बतलाता है -- हे
-अप्रतिमप्रभाव सारी त्रिलोकीमें आपके समान दूसरा कोई नहीं है क्योंकि अनेक
-ईश्वर मान लेनेपर व्यवहार सिद्ध नहीं हो सकता। इसलिये ईश्वर दो नहीं हो
-सकते। जब कि सारे त्रिभुवनमें आपके समान ही दूसरा कोई नहीं है; फिर अधिक तो
-कोई हो ही कैसे सकता है जिससे किसी वस्तुकी समानता की जाय उसका नाम प्रतिमा
-है; जिन आपके प्रभावकी कोई प्रतिमा नहीं है; वह आप अप्रतिमप्रभाव हैं। इस
-प्रकार हे अप्रतिमप्रभाव अर्थात् हे निरतिशयप्रभाव ।  
-  
-,
+॥11.43॥ क्योंकि आप --, इस स्थावरजंगमरूप समस्त जगत्के यानी प्राणिमात्रके उत्पन्न करनेवाले पिता हैं। केवल पिता ही नहीं; आप पूजनीय भी हैं; क्योंकि आप बड़ेसेबड़े गुरु हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.43॥ वाचनिकं मदीयम् अपराध-जातं त्वया क्षन्तव्यमित्युक्तम् इदानीं
-मदीयो ऽपराधो न त्वया गृहीतव्यो गृहतो ऽपि सोढव्य इत्य् आह -- **यत इति।**
-गुणाधिक्यात् पूजार्हत्वं धर्मात्म-ज्ञान-संप्रदाय-प्रवर्तकत्वेन
-शिक्षयितृत्वाद्गुरुत्वं गुरूणामपि सूत्रादीनां गुरुत्वाद् गरीयस्त्वं तद् एव
-प्रश्नद्वारा साधयति -- **कस्माद् इति।** ईश्वरान्तरं तुल्यं
-भविष्यतीत्याशङ्क्याह -- **नहीति।** ईश्वर-भेदे प्रत्येकं
-स्वातन्त्र्यात्तदैकमत्ये हेत्व्-अभावान्नानामतित्वे चैकस्य सिसृक्षायाम् अन्यस्य
-संजिहीर्षासंभवाद् व्यवहार-लोपाद-युक्तम् ईश्वर-नानात्वमित्यर्थः।
-अभ्यधिकासत्त्वं कैमुतिक-न्यायेन दर्शयति -- **त्वत्-सम इति।** तत्र
-हेतुम् अवतार्य व्याकरोति -- **अप्रतिमेत्यादिना।**
+॥11.43॥
+
+</details>
+
+</details>
+
+  
+कस्मात् गुरुतरः त्वम् इति आह -- न **त्वत्समः** त्वत्तुल्यः **अस्ति।** न हि ईश्वर-द्वयं संभवति; अनेकेश्वरत्वे व्यवहारानुपपत्तेः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How are You greater; In answer he says: Asti, there is; na, none other; tvat-samah, eal to You; for there is no possibility of two Gods. Because all dealings will come to naught if there be many Gods!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आप कैसे गुरुतर हैं सो ( अर्जुन ) बतलाता है -- हे अप्रतिमप्रभाव सारी त्रिलोकीमें आपके समान दूसरा कोई नहीं है क्योंकि अनेक ईश्वर मान लेनेपर व्यवहार सिद्ध नहीं हो सकता। इसलिये ईश्वर दो नहीं हो सकते।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वाचनिकं मदीयम् अपराध-जातं त्वया क्षन्तव्यमित्युक्तम् इदानीं मदीयो ऽपराधो न त्वया गृहीतव्यो गृहतो ऽपि सोढव्य इत्य् आह -- **यत इति।** गुणाधिक्यात् पूजार्हत्वं धर्मात्म-ज्ञान-संप्रदाय-प्रवर्तकत्वेन शिक्षयितृत्वाद्गुरुत्वं गुरूणामपि सूत्रादीनां गुरुत्वाद् गरीयस्त्वं तद् एव प्रश्नद्वारा साधयति -- **कस्माद् इति।** ईश्वरान्तरं तुल्यं भविष्यतीत्याशङ्क्याह -- **नहीति।** ईश्वर-भेदे प्रत्येकं स्वातन्त्र्यात्तदैकमत्ये हेत्व्-अभावान्नानामतित्वे चैकस्य सिसृक्षायाम् अन्यस्य संजिहीर्षासंभवाद् व्यवहार-लोपाद-युक्तम् ईश्वर-नानात्वमित्यर्थः। अभ्यधिकासत्त्वं कैमुतिक-न्यायेन दर्शयति -- **त्वत्-सम इति।**
+
+</details>
+
+</details>
+
+  
+त्वत्सम एव तावत् अन्यः न संभवति **कुतः** एव **अन्यः अभ्यधिकः** स्यात् **लोकत्रये ऽपि** सर्वस्मिन् अप्रतिम-प्रभाव प्रतिमीयते  
+यया सा प्रतिमा; न विद्यते प्रतिमा यस्य तव प्रभावस्य सः त्वम् अप्रतिम-प्रभावः; हे **अप्रतिम-प्रभाव** निरतिशय-प्रभाव इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+When there is no possibility of another being eal toYou, kutah eva, how at all; can there be anyah, anyone; abhyadhikah, greater; api, even; loka-traye, in all the three worlds; apratima-prabhavah, O you of unrivalled power; That by which something is measured is pratima. You who have no measure for Your power (prabhava) are a pratima-prabhavah. Apratima-prabhava means 'O You of limitless power!' Since this is so,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जब कि सारे त्रिभुवनमें आपके समान ही दूसरा कोई नहीं है; फिर अधिक तो कोई हो ही कैसे सकता है जिससे किसी वस्तुकी समानता की जाय उसका नाम प्रतिमा है; जिन आपके प्रभावकी कोई प्रतिमा नहीं है; वह आप अप्रतिमप्रभाव हैं। इस प्रकार हे अप्रतिमप्रभाव अर्थात् हे निरतिशयप्रभाव ।  
+  
+,
+
+</details>
+
+</details>
+
+  
+यतः एवम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र हेतुम् अवतार्य व्याकरोति -- **अप्रतिमेत्यादिना।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -162,5 +185,4 @@ of limitless power!' Since this is so,
 <details><summary>Mahadeva Sastri</summary>
 
 Thou art the Father of this world, moving and unmoving. Thou art to be adored by this (world), Thou the Greatest Guru; (for) Thy equal exists not; whence another, superior to Thee, in the three worlds, O Being of unequalled greatness?
-</details>
 </details>

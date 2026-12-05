@@ -6,51 +6,74 @@ title = "30 अपरे नियताहाराः"
 
 ॥4.30॥ **अपरे नियताहाराः** नियतः परिमितः आहारः येषां ते नियताहाराः सन्तः **प्राणान्** वायु-भेदान् **प्राणेषु** एव **जुह्वति** यस्य यस्य वायोः जयः क्रियते  
 इतरान् वायु-भेदान् तस्मिन् तस्मिन् जुह्वति  
-ते तत्र प्रविष्टा इव भवन्ति।  
-**सर्वे ऽपि एते यज्ञ-विदः यज्ञक्ष-पितकल्मषाः** यज्ञैः यथोक्तैः क्षपितः नाशितः कल्मषो येषां ते यज्ञक्ष-पितकल्मषाः॥  
-एवं यथोक्तान् यज्ञान् निर्वर्त्य
-</details>
+ते तत्र प्रविष्टा इव भवन्ति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.30॥ **अपरे नियताहाराः** नियतः परिमितः आहारः येषां ते नियताहाराः सन्तः **प्राणान्** वायुभेदान् **प्राणेषु** एव **जुह्वति** यस्य यस्य वायोः जयः क्रियते इतरान् वायुभेदान् तस्मिन् तस्मिन् जुह्वति ते तत्र प्रविष्टा इव भवन्ति। **सर्वेऽपि एते यज्ञविदः यज्ञक्षपितकल्मषाः** यज्ञैः यथोक्तैः क्षपितः नाशितः कल्मषो येषां ते यज्ञक्षपितकल्मषाः॥ एवं यथोक्तान् यज्ञान् निर्वर्त्य
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.30 Besides, apare, others; niyata-aharah, having their food regulated;
-juhvati, offer; pranan, the vital forces, the different kinds of vital
-forces; pranesu, in the vital forces themselves. Whichever function of
-the vital forces is brought under control, in it they offer the other
-functions. These latter become, as it were, merged in the former. Sarve
-api, all; of ete, them; yajna-vidah, are knowers of the sacrifice; and
-yajna-ksapita-kamasah, have their sins destroyed by the sacrifices as
-mentioned above. After accomplishing the above-mentioned sacrifices,
+4.30 Besides, apare, others; niyata-aharah, having their food regulated; juhvati, offer; pranan, the vital forces, the different kinds of vital forces; pranesu, in the vital forces themselves. Whichever function of the vital forces is brought under control, in it they offer the other functions.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.30॥ तथा अन्य कितने ही नियताहारी अर्थात् जिनका आहार नियमित किया हुआ
-है ऐसे परिमित भोजन करनेवाले प्राणोंको यानी वायुके भिन्नभिन्न भेदोंको
-प्राणोंमें ही हवन किया करते हैं। भाव यह है कि वे जिसजिस वायुको जीत लेते
-हैं उसीमें वायुके दूसरे भेदोंको हवन कर देते हैं यानी वे सब वायुभेद उसमें
-विलीनसे हो जाते हैं। ये सभी पुरुष यज्ञोंको जाननेवाले और यज्ञोंद्वारा
-निष्पाप हो गये होते हैं अर्थात् उपर्युक्त यज्ञोंद्वारा जिनके सब पाप नष्ट
-हो गये हैं वे यज्ञक्षपितकल्मष कहलाते हैं।
+॥4.30॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.30॥ प्राणापानयोर् गती श्वास-प्रश्वासौ निरुध्य किं
-कुर्वन्तीत्यपेक्षायाम् आह **किञ्चेति।** प्राणापान-गति-निरोध-रूपं कुम्भकं
-कृत्वा पुनःपुनर् वायुजयं कुर्वन्तीत्यर्थः।  
-आहारस्य परिमितत्वं
-हितत्वमेध्यत्वोपलक्षणार्थम्।  
-प्राणानां प्राणेषु होमम् एव विभजते
-**यस्येति।** जितेषु वायु-भेदेष्व् अजितानां तेषां होम-प्रकारं प्रकटयति **ते
-तत्रेति।** प्रकृतान् यज्ञानुपसंहरति **सर्वे ऽपीति।**
+॥4.30॥ प्राणापानयोर् गती श्वास-प्रश्वासौ निरुध्य किं कुर्वन्तीत्यपेक्षायाम् आह **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+**सर्वे ऽपि एते यज्ञ-विदः यज्ञक्ष-पितकल्मषाः** यज्ञैः यथोक्तैः क्षपितः नाशितः कल्मषो येषां ते यज्ञक्ष-पितकल्मषाः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+These latter become, as it were, merged in the former. Sarve api, all; of ete, them; yajna-vidah, are knowers of the sacrifice; and yajna-ksapita-kamasah, have their sins destroyed by the sacrifices as mentioned above.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा अन्य कितने ही नियताहारी अर्थात् जिनका आहार नियमित किया हुआ है ऐसे परिमित भोजन करनेवाले प्राणोंको यानी वायुके भिन्नभिन्न भेदोंको प्राणोंमें ही हवन किया करते हैं। भाव यह है कि वे जिसजिस वायुको जीत लेते हैं उसीमें वायुके दूसरे भेदोंको हवन कर देते हैं यानी वे सब वायुभेद उसमें विलीनसे हो जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्राणापान-गति-निरोध-रूपं कुम्भकं कृत्वा पुनःपुनर् वायुजयं कुर्वन्तीत्यर्थः। आहारस्य परिमितत्वं हितत्वमेध्यत्वोपलक्षणार्थम्। प्राणानां प्राणेषु होमम् एव विभजते **यस्येति।** जितेषु वायु-भेदेष्व् अजितानां तेषां होम-प्रकारं प्रकटयति **ते तत्रेति।** प्रकृतान् यज्ञानुपसंहरति **सर्वे ऽपीति।**
+
+</details>
+
+</details>
+
+  
+एवं यथोक्तान् यज्ञान् निर्वर्त्य
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After accomplishing the above-mentioned sacrifices,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ये सभी पुरुष यज्ञोंको जाननेवाले और यज्ञोंद्वारा निष्पाप हो गये होते हैं अर्थात् उपर्युक्त यज्ञोंद्वारा जिनके सब पाप नष्ट हो गये हैं वे यज्ञक्षपितकल्मष कहलाते हैं।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -218,5 +241,4 @@ Others, with regulated food, offer life-breaths in life-breaths. All these are k
 यज्ञ-विदः स्वानुष्ठित-यज्ञैः क्ष-पितो नाशितः  
 कल्मषो येषां ते यज्ञक्ष-पितकल्मषाः निष्पापा भवन्तीत्यर्थः ।  
 पूर्वोक्त-यज्ञानुष्ठातॄणां फलमाचष्टे—
-</details>
 </details>

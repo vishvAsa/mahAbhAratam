@@ -7,57 +7,29 @@ title = "41 प्राप्य पुण्यकृताम्"
 ॥6.41॥ योग-मार्गे प्रवृत्तः संन्यासी सामर्थ्यात् **प्राप्य** गत्वा **  
 पुण्य-कृताम्** अश्व-मेधादि-याजिनां **लोकान्** तत्र च **उषित्वा**  
 वासम् अनुभूय **शाश्वतीः** नित्याः **समाः** संवत्सरान् तद् भोग-क्षये **शुचीनां** यथोक्तकारिणां **श्रीमतां** विभूति-मतां **गेहे** गृहे **योग-भ्रष्टः अभिजायते**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.41॥ योगमार्गे प्रवृत्तः संन्यासी सामर्थ्यात् **प्राप्य** गत्वा **पुण्यकृताम्** अश्वमेधादियाजिनां **लोकान्** तत्र च **उषित्वा** वासमनुभूय **शाश्वतीः** नित्याः **समाः** संवत्सरान् तद्भोगक्षये **शुचीनां** यथोक्तकारिणां **श्रीमतां** विभूतिमतां **गेहे** गृहे **योगभ्रष्टः अभिजायते**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.41 Prapya, attaining, reaching, lokan, the worlds; punya-krtam, of the
-righteous, of the performers of the Horse-sacrifice, etc.; and usitva,
-residing there, enjoying the stay; for sasvatih, eternal; samah, years;
-(then,) when the period of enjoyment is over, the yoga-bhrastah, man
-fallen from Yoga, the one who had set out on the path Yoga, i.e. a
-monk-as understood from the force of the context \[From Arjuna's estion
-it minght appear that he was asking about the fate of people who fall
-from both the paths, viz that of Karma and of Meditation. But the
-possibility of getting ruined by performing actios (rites and duties)
-according to Vedic instructions does not arise, since their results are
-inevitable. However, the estion of ruin is relevant in the case of a
-monk, for on the one hand he has renounced actions, and on the other he
-may fail to attain perfection in Yoga in the present life. Hence, the
-Lord's answer relates to the fall and ruin of a monk alone.\];
-abhijayate, is born; gehe, in the house; sucinam, of the pious, who
-perform actions according to scriptural instructions; and srimatam, who
-are prosperous.
+6.41 Prapya, attaining, reaching, lokan, the worlds; punya-krtam, of the righteous, of the performers of the Horse-sacrifice, etc.; and usitva, residing there, enjoying the stay; for sasvatih, eternal; samah, years; (then,) when the period of enjoyment is over, the yoga-bhrastah, man fallen from Yoga, the one who had set out on the path Yoga, i.e. a monk-as understood from the force of the context \[From Arjuna's estion it minght appear that he was asking about the fate of people who fall from both the paths, viz that of Karma and of Meditation. But the possibility of getting ruined by performing actios (rites and duties) according to Vedic instructions does not arise, since their results are inevitable. However, the estion of ruin is relevant in the case of a monk, for on the one hand he has renounced actions, and on the other he may fail to attain perfection in Yoga in the present life. Hence, the Lord's answer relates to the fall and ruin of a monk alone.\]; abhijayate, is born; gehe, in the house; sucinam, of the pious, who perform actions according to scriptural instructions; and srimatam, who are prosperous.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.41॥ तो फिर इस योगभ्रष्टका क्या होता है योगमार्गमें लगा हुआ योगभ्रष्ट
-संन्यासी पुण्यकर्म करनेवालोंके अर्थात् अश्वमेध आदि यज्ञ करनेवालोंके
-लोकोंमें जाकर वहाँ बहुत कालतक अर्थात् अनन्त वर्षोंतक वास करके उनके भोगका
-क्षय होनेपर शास्त्रोक्त कर्म करनेवाले शुद्ध और श्रीमान् पुरुषोंके घरमें
-जन्म लेता है। प्रकरणकी सामर्थ्यसे यहाँ योगभ्रष्टका अर्थ संन्यासी लिया
-गया है।
+॥6.41॥ तो फिर इस योगभ्रष्टका क्या होता है योगमार्गमें लगा हुआ योगभ्रष्ट संन्यासी पुण्यकर्म करनेवालोंके अर्थात् अश्वमेध आदि यज्ञ करनेवालोंके लोकोंमें जाकर वहाँ बहुत कालतक अर्थात् अनन्त वर्षोंतक वास करके उनके भोगका क्षय होनेपर शास्त्रोक्त कर्म करनेवाले शुद्ध और श्रीमान् पुरुषोंके घरमें जन्म लेता है। प्रकरणकी सामर्थ्यसे यहाँ योगभ्रष्टका अर्थ संन्यासी लिया गया है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.41॥ योग-भ्रष्टस्य लोक-द्वये ऽपि नाशाभावे किं भवतीति पृच्छति
-**किंत्व् इति।** तत्र श्लोकेनोत्तरम् आह **प्राप्येति।** कथं संन्यासीति
-विशेष्यते तत्राह **सामर्थ्याद् इति।** कर्मणि व्यापृतस्य कर्मिणो
-योग-मार्ग-प्रवृत्त्य्-अनुपपत्तेस् तत्-प्रवृत्ताव् अपि फलाभिलाष-विकलस्येश्वरे
-समर्पितसर्वकर्मणस् तद् भ्रंशाशङ्कानवकाशादित्यर्थः।  
-समानां नित्यत्वं
-मानुष-समाविलक्षणत्वम्।  
-वैराग्य-भाव-विवक्षया विभूतिमतां गृहे जन्मेति
-विशेष्यते।
+॥6.41॥ योग-भ्रष्टस्य लोक-द्वये ऽपि नाशाभावे किं भवतीति पृच्छति **किंत्व् इति।** तत्र श्लोकेनोत्तरम् आह **प्राप्येति।** कथं संन्यासीति विशेष्यते तत्राह **सामर्थ्याद् इति।** कर्मणि व्यापृतस्य कर्मिणो योग-मार्ग-प्रवृत्त्य्-अनुपपत्तेस् तत्-प्रवृत्ताव् अपि फलाभिलाष-विकलस्येश्वरे समर्पितसर्वकर्मणस् तद् भ्रंशाशङ्कानवकाशादित्यर्थः। समानां नित्यत्वं मानुष-समाविलक्षणत्वम्। वैराग्य-भाव-विवक्षया विभूतिमतां गृहे जन्मेति विशेष्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -165,5 +137,4 @@ are prosperous.
 तद् भोग-क्षयतः शुचीनां सन्मार्ग-गामिनां श्रीमताम् ऐश्वर्य-शालिनां गेहे अभिजायते,  
 सर्वैः श्लाघनीयं जन्म प्राप्नोतीत्यर्थः ।  
 चिर-कालाभ्यस्त-योग-भ्रष्टस्यैतो ऽप्याधिक्यद्योतनार्थं पक्षान्तरमाह—
-</details>
 </details>

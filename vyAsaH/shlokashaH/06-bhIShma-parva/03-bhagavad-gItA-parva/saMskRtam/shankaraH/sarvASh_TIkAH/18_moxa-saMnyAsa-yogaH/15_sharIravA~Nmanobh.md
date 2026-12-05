@@ -5,81 +5,84 @@ title = "15 शरीरवाङ्मनोभिर्यत्कर्म"
 <details><summary>शङ्करः</summary>
 
 ॥18.15॥ --,**शरीरवाङ्मनोभिः यत् कर्म** त्रिभिः एतैः **प्रारभते** निर्वर्तयति **नरः; न्याय्यं वा** धर्म्यं शास्त्रीयम्; **विपरीतं वा** अशास्त्रीयम् अधर्म्यं यच्चापि निमिषित-चेष्टितादि जीवन-हेतुः  
-तद् अपि पूर्व-कृत-धर्माधर्मयोर् एव कार्यम् इति न्याय्य-विपरीतयोर् एव ग्रहणेन गृहीतम्; **पञ्च एते** यथोक्ताः **तस्य** सर्वस्यैव कर्मणो **हेतवः** कारणानि॥  
-ननु एतानि अधिष्ठानादीनि सर्व-कर्मणां निर्वर्तकानि कथम् उच्यते शरीरवाङ्मनोभिः यत् कर्म प्रारभते इति नैष दोषः विधि-प्रतिषेध-लक्षणं सर्वं कर्म  
-शरीरादि-त्रय-प्रधानम् तद् अङ्गतया दर्शन-श्रवणादि च जीवन-लक्षणं त्रिधैव राशीकृतम् उच्यते शरीरादिभिः आरभते इति।  
-फलकाले ऽपि तत्-प्रधानैः साधनैः भुज्यते  
-इति पञ्चानाम् एव हेतुत्वं न विरुध्यते इति॥
-</details>
+तद् अपि पूर्व-कृत-धर्माधर्मयोर् एव कार्यम् इति न्याय्य-विपरीतयोर् एव ग्रहणेन गृहीतम्; **पञ्च एते** यथोक्ताः **तस्य** सर्वस्यैव कर्मणो **हेतवः** कारणानि॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.15॥ --,**शरीरवाङ्मनोभिः यत् कर्म** त्रिभिः एतैः **प्रारभते** निर्वर्तयति **नरः; न्याय्यं वा** धर्म्यं शास्त्रीयम्; **विपरीतं वा** अशास्त्रीयम् अधर्म्यं यच्चापि निमिषितचेष्टितादि जीवनहेतुः तदपि पूर्वकृतधर्माधर्मयोरेव कार्यमिति न्याय्यविपरीतयोरेव ग्रहणेन गृहीतम्; **पञ्च एते** यथोक्ताः **तस्य** सर्वस्यैव कर्मणो **हेतवः** कारणानि॥ ननु एतानि अधिष्ठानादीनि सर्वकर्मणां निर्वर्तकानि कथम् उच्यते शरीरवाङ्मनोभिः यत् कर्म प्रारभते इति नैष दोषः विधिप्रतिषेधलक्षणं सर्वं कर्म शरीरादित्रयप्रधानम् तदङ्गतया दर्शनश्रवणादि च जीवनलक्षणं त्रिधैव राशीकृतम् उच्यते शरीरादिभिः आरभते इति। फलकालेऽपि तत्प्रधानैः साधनैः भुज्यते इति पञ्चानामेव हेतुत्वं न विरुध्यते इति॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.15 Yat, whatever; karma, action; narah, a man; prarabhate, performs;
-with these three-sarira-van-manobhih, with the body, speech and mind; be
-it nyayyam, just, rigtheous, conforming to the scriptures; va, or;
-viparitam, its reverse, not conforming to the scriptures, unrighteous;
-and even such activities like closing the eyes etc. whch are conseent on
-the fact of living (i.e. instinctive acts)-they also are certainly the
-result of righteous and unrighteous acts done in earlier lives, and
-hence they are understood by the very, use of the words 'just and its
-reverse'-; tasya, of it, of all activities without exception; ete,
-these; panca, five, as mentioned; are the hetavah, causes. Objection:
-Well, are not the locus etc. the cause of all actions; Why is it said,
-'৷৷.performs with the body, speech and mind'; Reply: This fault does not
-arise. All actions described as 'enjoined' or 'prohibited' are mainly
-based on the three, body etc. Seeing, hearing, etc., which are
-characteristics of life and are subsidiaries to these (body etc.)
-\[Seeing etc. are accomplished by the eye etc., which are part and
-parcel of the body etc.\] , are divided into three groups and spoken of
-in, 'performs with the body,' etc. Even at the time of reaping the
-fruits (of actions), they are experienced mainly through these (three).
-Hence, there is no contradiction with the assertion that the five are
-the causes.
+18.15 Yat, whatever; karma, action; narah, a man; prarabhate, performs; with these three-sarira-van-manobhih, with the body, speech and mind; be it nyayyam, just, rigtheous, conforming to the scriptures; va, or; viparitam, its reverse, not conforming to the scriptures, unrighteous; and even such activities like closing the eyes etc. whch are conseent on the fact of living (i.e. instinctive acts)-they also are certainly the result of righteous and unrighteous acts done in earlier lives, and hence they are understood by the very, use of the words 'just and its reverse'-; tasya, of it, of all activities without exception; ete, these; panca, five, as mentioned; are the hetavah, causes.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.15॥ मन; वाणी और शरीरसे अर्थात् इन तीनोंके द्वारा मनुष्य जो कुछ
-न्याययुक्त -- धर्ममयशास्त्रीय अथवा धर्मविरुद्ध -- अशास्त्रीय कर्म करता
-है; उन सबके ये उपर्युक्त पाँच हेतु यानी कारण हैं। जीवनके लिये जो कुछ आँख
-खोलनेमूँदने आदिकी भी चेष्टाएँ की जाती हैं; वे भी; पहले किये हुए पुण्य और
-पापका ही परिणाम हैं। अतः न्याय और विपरीत ( अन्याय ) के ग्रहणसे ऐसी समस्त
-चेष्टाओंका भी ग्रहण हो जाता,है। पू₀ -- जब कि अधिष्ठानादि ही समस्त
-कर्मोंके कारण हैं; तब यह कैसे कहा जाता है कि मन; वाणी और शरीरसे कर्म
-करता है उ₀ -- यह दोष नहीं है। विहित और निषेधरूप सारे कर्म शरीर; वाणी और
-मन इन्हीं तीनोंकी प्रधानतासे होनेवाले हैं; तथा देखनासुनना आदि
-जीवननिमित्तक चेष्टाएँ भी उन्हीं कर्मोंकी अङ्गभूत हैं; इसलिये समस्त
-कर्मोंको तीन भागोंमें बाँटकर ऐसा कहते हैं कि जो कुछ भी शरीर आदिद्वारा
-कर्म करता है ( क्योंकि ) फलभोगके समय भी शरीर आदि प्रधान कारणोंद्वारा ही
-फल भोगा जाता है। सुतरां उपर्युक्त अधिष्ठानादि पाँच कारणोंकी हेतुता ठीक
-है; इसमें विरोध नहीं है।
+॥18.15॥ मन; वाणी और शरीरसे अर्थात् इन तीनोंके द्वारा मनुष्य जो कुछ न्याययुक्त -- धर्ममयशास्त्रीय अथवा धर्मविरुद्ध -- अशास्त्रीय कर्म करता है; उन सबके ये उपर्युक्त पाँच हेतु यानी कारण हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.15॥ पञ्चानाम् अधिष्ठानादीनामुक्तानां सर्व-कर्म-सिद्ध्य्-अर्थत्वं स्फुटयति
--- **शरीरेति।** ननु जीवन-कृतं निमेषोन्मेषादि-कर्मान्तरं साधारणम् अस्ति तत्कथं
-राशि-द्वय-करणम् इति तत्राह -- **यच् चेति।** अधिष्ठानादीनां कर्म-मात्र-हेतुत्वं
-प्रतिज्ञाय शारीरादि-त्रिविध-कर्म-हेतुत्वोक्तिरयुक्तेति शङ्कते --
-**नन्व् इति।** पूर्वापर-विरोधं परिहरति -- **नैष दोष इति।** ननु जीवन-कृतानि
-स्वाभाविकानि कर्माणि दर्शनादीनि विधि-निषेध-बाह्यत्वान्न
-देहादिनिर्वर्त्यानीत्याशङ्क्याह -- **तद् अङ्गतयेति।** तस्य देहादित्रयस्य
-प्रधानस्याङ्गं चक्षुर्-आदि तन्-निष्पाद्यत्वेन,जीवन-कृतं दर्शनादि
-प्रधान-कर्मण्य् अन्तर्भूतम् इति  
-त्रैविध्यमविरुद्धमित्यर्थः।  
-देहाद्यारम्भे
-त्रिविधे कर्मणि सर्व-कर्मान्तर्भावे ऽपि कथं पञ्चानामेवाधिष्ठानादीनां तत्र
-हेतुत्वं फलोपभोगकाले कारणान्तरापेक्षा-संभवाद् इत्याशङ्क्य जन्म-काल-भाविनो
-भोग-काल-भाविनश् च सर्वस्य कारणस्य  
-तेष्वेवान्तर्भावान्मैवमित्याह --
-**फलेति।**
+॥18.15॥
+
+</details>
+
+</details>
+
+  
+ननु एतानि अधिष्ठानादीनि सर्व-कर्मणां निर्वर्तकानि कथम् उच्यते शरीरवाङ्मनोभिः यत् कर्म प्रारभते इति नैष दोषः विधि-प्रतिषेध-लक्षणं सर्वं कर्म  
+शरीरादि-त्रय-प्रधानम् तद् अङ्गतया दर्शन-श्रवणादि च जीवन-लक्षणं त्रिधैव राशीकृतम् उच्यते शरीरादिभिः आरभते इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, are not the locus etc. the cause of all actions; Why is it said, '৷৷.performs with the body, speech and mind'; Reply: This fault does not arise. All actions described as 'enjoined' or 'prohibited' are mainly based on the three, body etc. Seeing, hearing, etc., which are characteristics of life and are subsidiaries to these (body etc.) \[Seeing etc. are accomplished by the eye etc., which are part and parcel of the body etc.\] , are divided into three groups and spoken of in, 'performs with the body,' etc. Even at the time of reaping the fruits (of actions), they are experienced mainly through these (three).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जीवनके लिये जो कुछ आँख खोलनेमूँदने आदिकी भी चेष्टाएँ की जाती हैं; वे भी; पहले किये हुए पुण्य और पापका ही परिणाम हैं। अतः न्याय और विपरीत ( अन्याय ) के ग्रहणसे ऐसी समस्त चेष्टाओंका भी ग्रहण हो जाता,है। पू₀ -- जब कि अधिष्ठानादि ही समस्त कर्मोंके कारण हैं; तब यह कैसे कहा जाता है कि मन; वाणी और शरीरसे कर्म करता है उ₀ -- यह दोष नहीं है। विहित और निषेधरूप सारे कर्म शरीर; वाणी और मन इन्हीं तीनोंकी प्रधानतासे होनेवाले हैं; तथा देखनासुनना आदि जीवननिमित्तक चेष्टाएँ भी उन्हीं कर्मोंकी अङ्गभूत हैं; इसलिये समस्त कर्मोंको तीन भागोंमें बाँटकर ऐसा कहते हैं कि जो कुछ भी शरीर आदिद्वारा कर्म करता है ( क्योंकि ) फलभोगके समय भी शरीर आदि प्रधान कारणोंद्वारा ही फल भोगा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पञ्चानाम् अधिष्ठानादीनामुक्तानां सर्व-कर्म-सिद्ध्य्-अर्थत्वं स्फुटयति -- **शरीरेति।** ननु जीवन-कृतं निमेषोन्मेषादि-कर्मान्तरं साधारणम् अस्ति तत्कथं राशि-द्वय-करणम् इति तत्राह -- **यच् चेति।** अधिष्ठानादीनां कर्म-मात्र-हेतुत्वं प्रतिज्ञाय शारीरादि-त्रिविध-कर्म-हेतुत्वोक्तिरयुक्तेति शङ्कते -- **नन्व् इति।** पूर्वापर-विरोधं परिहरति -- **नैष दोष इति।** ननु जीवन-कृतानि स्वाभाविकानि कर्माणि दर्शनादीनि विधि-निषेध-बाह्यत्वान्न देहादिनिर्वर्त्यानीत्याशङ्क्याह -- **तद् अङ्गतयेति।** तस्य देहादित्रयस्य प्रधानस्याङ्गं चक्षुर्-आदि तन्-निष्पाद्यत्वेन,जीवन-कृतं दर्शनादि प्रधान-कर्मण्य् अन्तर्भूतम् इति  
+त्रैविध्यमविरुद्धमित्यर्थः।
+
+</details>
+
+</details>
+
+  
+फलकाले ऽपि तत्-प्रधानैः साधनैः भुज्यते  
+इति पञ्चानाम् एव हेतुत्वं न विरुध्यते इति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, there is no contradiction with the assertion that the five are the causes.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां उपर्युक्त अधिष्ठानादि पाँच कारणोंकी हेतुता ठीक है; इसमें विरोध नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+देहाद्यारम्भे त्रिविधे कर्मणि सर्व-कर्मान्तर्भावे ऽपि कथं पञ्चानामेवाधिष्ठानादीनां तत्र हेतुत्वं फलोपभोगकाले कारणान्तरापेक्षा-संभवाद् इत्याशङ्क्य जन्म-काल-भाविनो भोग-काल-भाविनश् च सर्वस्य कारणस्य  
+तेष्वेवान्तर्भावान्मैवमित्याह -- **फलेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -212,5 +215,4 @@ Whatever action a man does by the body, speech and mind, right or the opposite, 
 त्रिष्वेवान्तर्भावात् शारीरं वाचिकं मानसं चेति कर्म त्रि-विधम् ।  
 तस्य त्रिविधस्य कर्मणः पञ्चैते अधिष्ठानादयो हेतवः कर्म-त्रयस्य तन्-निर्वर्त्यत्वात् ।  
 ततः किमित्यपेक्षायामाह—
-</details>
 </details>

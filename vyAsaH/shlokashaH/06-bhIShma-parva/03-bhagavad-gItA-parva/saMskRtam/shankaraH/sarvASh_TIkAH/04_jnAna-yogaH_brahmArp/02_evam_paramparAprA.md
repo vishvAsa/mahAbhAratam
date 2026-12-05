@@ -4,55 +4,77 @@ title = "02 एवम् परम्पराप्राप्तमिमम�
 
 <details><summary>शङ्करः</summary>
 
-॥4.2॥ **एवं** क्षत्रिय**परम्पराप्राप्तम् इमं राजर्षयः** राजानश् च ते ऋषयश् च राजर्षयः **विदुः** इमं योगम्।  
-**स योगः कालेन इह महता** दीर्घेण **नष्टः** विच्छिन्नसंप्रदायः संवृत्तः।  
-हे **परं-तप** आत्मनः विपक्ष-भूताः परा इति उच्यन्ते  
-तान् शौर्य-तेजोगभस्तिभिः भानुर् इव तापयतीति परं-तपः शत्रु-तापन इत्य् अर्थः॥  
-दुर्बलानजितेन्द्रियान् प्राप्य नष्टं योगम् इमम् उपलभ्य  
-लोकं च अपुरुषार्थ-संबन्धिनम्
-</details>
+॥4.2॥ **एवं** क्षत्रिय**परम्पराप्राप्तम् इमं राजर्षयः** राजानश् च ते ऋषयश् च राजर्षयः **विदुः** इमं योगम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.2॥ **एवं** क्षत्रिय**परम्पराप्राप्तम् इमं राजर्षयः** राजानश्च ते ऋषयश्च राजर्षयः **विदुः** इमं योगम्। **स योगः कालेन इह महता** दीर्घेण **नष्टः** विच्छिन्नसंप्रदायः संवृत्तः। हे **परंतप** आत्मनः विपक्षभूताः परा इति उच्यन्ते तान् शौर्यतेजोगभस्तिभिः भानुरिव तापयतीति परंतपः शत्रुतापन इत्यर्थः॥ दुर्बलानजितेन्द्रियान् प्राप्य नष्टं योगमिममुपलभ्य लोकं च अपुरुषार्थसंबन्धिनम्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.2 Rajarsayah, the king-sages, those who were kings and sages (at the
-same time); viduh, knew; imam, this Yoga; which was evam
-parampara-praptam, received thus through a regular succession of
-Ksatriyas. Sah, that; yogah, Yoga; nastah, is lost, has go its
-traditional line snapped; iha, now; mahata kalena, owing to a long lapse
-of time. parantapa, O destroyer of foes. By para are meant those against
-oneself. He who, like the sun, 'scorches' (tapayati) them by the 'rays'
-of the 'heat' of his prowess is parantapa, i.e. scorcher of antagonists.
-Noticing that the Yoga has got lost by reaching people who are weak and
-have no control of their organs, and that the world has become
-associated with goals that do not lead to Liberation,
+4.2 Rajarsayah, the king-sages, those who were kings and sages (at the same time); viduh, knew; imam, this Yoga; which was evam parampara-praptam, received thus through a regular succession of Ksatriyas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.2॥ इस प्रकार क्षत्रियोंकी परम्परासे प्राप्त हुए इस योगको
-राजर्षियोंने जो कि राजा और ऋषि दोनों थे जाना। हे परंतप ( अब ) वह योग इस
-मनुष्यलोकमें बहुत कालसे नष्ट हो गया है। अर्थात् उसकी सम्प्रदायपरम्परा
-टूट गयी है। अपने विपक्षियोंको पर कहते हैं उन्हें जो शौर्यरूप तेजकी
-किरणोंके द्वारा सूर्यके समान तपता है वह पपातप यानी शत्रुओंको तपानेवाला
-कहा जाता है।
+॥4.2॥ इस प्रकार क्षत्रियोंकी परम्परासे प्राप्त हुए इस योगको राजर्षियोंने जो कि राजा और ऋषि दोनों थे जाना।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.2॥ यथोक्ते योगे परंपरागते विशिष्ट-जन-संमतिमुदाहरति **एवम् इति।** तस्य
-कथं संप्रति वक्तव्यत्वं तद् आह **स कालेनेति।** पूर्वार्धं व्याकरोति
-**एवम् इत्य्-आदिना।** ऐश्वर्य-संपत्ती राजत्वं येषां तेषामेव
-सूक्ष्मार्थ-निरीक्षणक्षमत्वमृषित्वम्।  
-इहेति भगवतो ऽर्जुनेन सह
-संव्यवहार-कालो गृह्यते।  
-परं-तपेति संबोधनं विभजते **आत्मन इति।**
+॥4.2॥
+
+</details>
+
+</details>
+
+  
+**स योगः कालेन इह महता** दीर्घेण **नष्टः** विच्छिन्नसंप्रदायः संवृत्तः।   
+हे **परं-तप** आत्मनः विपक्ष-भूताः परा इति उच्यन्ते  
+तान् शौर्य-तेजोगभस्तिभिः भानुर् इव तापयतीति परं-तपः शत्रु-तापन इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sah, that; yogah, Yoga; nastah, is lost, has go its traditional line snapped; iha, now; mahata kalena, owing to a long lapse of time. parantapa, O destroyer of foes. By para are meant those against oneself. He who, like the sun, 'scorches' (tapayati) them by the 'rays' of the 'heat' of his prowess is parantapa, i.e. scorcher of antagonists.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे परंतप ( अब ) वह योग इस मनुष्यलोकमें बहुत कालसे नष्ट हो गया है। अर्थात् उसकी सम्प्रदायपरम्परा टूट गयी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यथोक्ते योगे परंपरागते विशिष्ट-जन-संमतिमुदाहरति **एवम् इति।** तस्य कथं संप्रति वक्तव्यत्वं तद् आह **स कालेनेति।** पूर्वार्धं व्याकरोति **एवम् इत्य्-आदिना।** ऐश्वर्य-संपत्ती राजत्वं येषां तेषामेव सूक्ष्मार्थ-निरीक्षणक्षमत्वमृषित्वम्। इहेति भगवतो ऽर्जुनेन सह संव्यवहार-कालो गृह्यते। परं-तपेति संबोधनं विभजते **आत्मन इति।**
+
+</details>
+
+</details>
+
+  
+दुर्बलानजितेन्द्रियान् प्राप्य नष्टं योगम् इमम् उपलभ्य  
+लोकं च अपुरुषार्थ-संबन्धिनम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Noticing that the Yoga has got lost by reaching people who are weak and have no control of their organs, and that the world has become associated with goals that do not lead to Liberation,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अपने विपक्षियोंको पर कहते हैं उन्हें जो शौर्यरूप तेजकी किरणोंके द्वारा सूर्यके समान तपता है वह पपातप यानी शत्रुओंको तपानेवाला कहा जाता है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -150,5 +172,4 @@ This, handed down thus in succession, the King-sages learnt. This Yoga, by long 
 नष्टः ; संप्रदाय-विच्छेद् आदित्यर्थः ।  
 पूर्वोक्तस्य योगस्याजितेन्द्रिय-पुरुष-कामादि-वृत्तिक-बलितत्वेन नष्टत्वान् मद्-अर्थम् इदानीं नवीनो योगो  
 भगवतोपदिश्यत इति तत्राह—
-</details>
 </details>

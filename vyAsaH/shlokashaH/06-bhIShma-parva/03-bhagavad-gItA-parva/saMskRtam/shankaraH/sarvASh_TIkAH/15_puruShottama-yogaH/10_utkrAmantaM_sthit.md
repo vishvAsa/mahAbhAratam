@@ -5,60 +5,58 @@ title = "10 उत्क्रामन्तं स्थितम्"
 <details><summary>शङ्करः</summary>
 
 ॥15.10॥ --,**उत्क्रामन्तं** देहं पूर्वोपात्तं परित्यजन्तं **स्थितं वा**पि देहे तिष्ठन्तं **भुञ्जानं वा** शब्दादीँश्च उपलभमानं **  
-गुणान्वितं** सुख-दुःख-मोहाद्यैः गुणैः अन्वितम् अनुगतं संयुक्तमित्यर्थः।  
-एवंभूतम**पि** एनम् अत्यन्त-दर्शन-गोचर-प्राप्तं **विमूढाः**  
-दृष्टादृष्ट-विषय-भोग-बला-कृष्ट-चेतस्तया अनेकधा मूढाः **  
-न अनुपश्यन्ति** -- अहो कष्टं वर्तते इति अनुक्रोशति च भगवान् --,ये तु पुनः प्रमाण-जनित-ज्ञान-चक्षुषः  
-ते एनं **पश्यन्ति ज्ञान-चक्षुषः** विविक्त-दृष्टयः इत्य् अर्थः॥
-</details>
+गुणान्वितं** सुख-दुःख-मोहाद्यैः गुणैः अन्वितम् अनुगतं संयुक्तमित्यर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.10॥ --,**उत्क्रामन्तं** देहं पूर्वोपात्तं परित्यजन्तं **स्थितं वा**पि देहे तिष्ठन्तं **भुञ्जानं वा** शब्दादीँश्च उपलभमानं **गुणान्वितं** सुखदुःखमोहाद्यैः गुणैः अन्वितम् अनुगतं संयुक्तमित्यर्थः। एवंभूतम**पि** एनम् अत्यन्तदर्शनगोचरप्राप्तं **विमूढाः** दृष्टादृष्टविषयभोगबलाकृष्टचेतस्तया अनेकधा मूढाः **न अनुपश्यन्ति** -- अहो कष्टं वर्तते इति अनुक्रोशति च भगवान् --,ये तु पुनः प्रमाणजनितज्ञानचक्षुषः ते एनं **पश्यन्ति ज्ञानचक्षुषः** विविक्तदृष्टयः इत्यर्थः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.10 Thus, the embodied soul, utkarmantam, when it is leaving the
-body-the body that was assumed earlier; or sthitam, while residing in
-the (present) body; or bhunjanam, experiencing sound etc.; or
-guna-anvitam, in association with, i.e. identified with, the alities
-called happiness, sorrow and delusion-even when, under such conditions,
-this one comes very much within the range of cognition; vimudhah, the
-persons who are diversely deluded as a result of their hearts being
-forcibly attracted by the enjoyments of seen and unseen objects; na, do
-not; anu-pasyanti, see. And the Lord regrets this saying, 'Alas! How
-sorrowful this is!' Those others, again, jnana-caksusah, who have the
-eye of knowledge, \[Jnana-caksuh means the scriptures supported by
-reasoning, which are the means of knowledge.\] who have the insight of
-under-standing which has arisen from the valid means of knowledge, i.e.,
-those having a clear vision; pasyanti, see this one.
+15.10 Thus, the embodied soul, utkarmantam, when it is leaving the body-the body that was assumed earlier; or sthitam, while residing in the (present) body; or bhunjanam, experiencing sound etc.; or guna-anvitam, in association with, i.e. identified with, the alities called happiness, sorrow and delusion-even when, under such conditions, this one comes very much within the range of cognition; vimudhah, the persons who are diversely deluded as a result of their hearts being forcibly attracted by the enjoyments of seen and unseen objects; na, do not; anu-pasyanti, see.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.10॥ इस प्रकार इस देहधारी ( जीवात्मा ) को शरीरसे --, उत्क्रमण करते
-हुएको अर्थात् पहले प्राप्त किये शरीरको छोड़कर जाते हुएको; अथवा शरीरमें
-स्थित रहते हुएको; या शब्दादि विषयोंका भोग करते हुएको; या सुखदुःखमोह आदि
-गुणोंसे युक्त हुएको भी; यानी इस प्रकार अत्यन्त दर्शनगोचर होते हुए भी इस
-आत्माको मूढ़ लोग; जो कि दृष्ट और अदृष्ट विषयभोगोंकी लालसाके बलसे चित्त
-आकृष्ट हो जानेके कारण अनेक प्रकारसे मोहित हो रहे हैं; नहीं देखते; अहो यह
-बड़े दुःखकी बात है; इस प्रकार भगवान् करुणा प्रकट करते हैं। परंतु जो
-प्रमाणजनित ज्ञाननेत्रोंसे युक्त हैं अर्थात् विवेकदृष्टिवाले हैं; वे इसे
-देखते हैं।
+॥15.10॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.10॥ शरीरमित्यादि-श्लोके देहादात्मनो ऽतिरेकम् उक्त्वा श्रोत्रं
-चक्षुर् इत्यादौ स्वाभिलषिते विषये यथायथं करणानां
-प्रवर्तकत्वात्तेभ्यो ऽतिरिक्तश्चात्मेत्युक्तं तर्हि तमुत्क्रान्त्यादि
-कुर्वन्तं स्वरूपत्वात्किमिति सर्वे न पश्यन्तीत्याशङ्क्याह -- **एवम् इति।**
-संनिहिततमत्वेन दर्शन-योग्यम् अपि विषय-परवशाद् आत्मानं सर्वे न
-पश्यन्तीति,भगवतो ऽनुक्रोशं दर्शयति -- **एवं-भूतम् इति।** तर्हि
-केषामात्म-दर्शनं तद् आह -- **ये तु पुनर् इति।**
+॥15.10॥
+
+</details>
+
+</details>
+
+  
+एवंभूतम**पि** एनम् अत्यन्त-दर्शन-गोचर-प्राप्तं **विमूढाः**  
+दृष्टादृष्ट-विषय-भोग-बला-कृष्ट-चेतस्तया अनेकधा मूढाः **  
+न अनुपश्यन्ति** -- अहो कष्टं वर्तते इति अनुक्रोशति च भगवान् --,ये तु पुनः प्रमाण-जनित-ज्ञान-चक्षुषः  
+ते एनं **पश्यन्ति ज्ञान-चक्षुषः** विविक्त-दृष्टयः इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And the Lord regrets this saying, 'Alas! How sorrowful this is!' Those others, again, jnana-caksusah, who have the eye of knowledge, \[Jnana-caksuh means the scriptures supported by reasoning, which are the means of knowledge.\] who have the insight of under-standing which has arisen from the valid means of knowledge, i.e., those having a clear vision; pasyanti, see this one.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार इस देहधारी ( जीवात्मा ) को शरीरसे --, उत्क्रमण करते हुएको अर्थात् पहले प्राप्त किये शरीरको छोड़कर जाते हुएको; अथवा शरीरमें स्थित रहते हुएको; या शब्दादि विषयोंका भोग करते हुएको; या सुखदुःखमोह आदि गुणोंसे युक्त हुएको भी; यानी इस प्रकार अत्यन्त दर्शनगोचर होते हुए भी इस आत्माको मूढ़ लोग; जो कि दृष्ट और अदृष्ट विषयभोगोंकी लालसाके बलसे चित्त आकृष्ट हो जानेके कारण अनेक प्रकारसे मोहित हो रहे हैं; नहीं देखते; अहो यह बड़े दुःखकी बात है; इस प्रकार भगवान् करुणा प्रकट करते हैं। परंतु जो प्रमाणजनित ज्ञाननेत्रोंसे युक्त हैं अर्थात् विवेकदृष्टिवाले हैं; वे इसे देखते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शरीरमित्यादि-श्लोके देहादात्मनो ऽतिरेकम् उक्त्वा श्रोत्रं चक्षुर् इत्यादौ स्वाभिलषिते विषये यथायथं करणानां प्रवर्तकत्वात्तेभ्यो ऽतिरिक्तश्चात्मेत्युक्तं तर्हि तमुत्क्रान्त्यादि कुर्वन्तं स्वरूपत्वात्किमिति सर्वे न पश्यन्तीत्याशङ्क्याह -- **एवम् इति।** संनिहिततमत्वेन दर्शन-योग्यम् अपि विषय-परवशाद् आत्मानं सर्वे न पश्यन्तीति,भगवतो ऽनुक्रोशं दर्शयति -- **एवं-भूतम् इति।** तर्हि केषामात्म-दर्शनं तद् आह -- **ये तु पुनर् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -208,5 +206,4 @@ Him who departs, stays and enjoys, who is conjoined with guṇas, the deluded pe
 श्रुत्य्-आचार्य-प्रसादतो विचारित–वेदान्त-सिद्धान्त-वाक्यार्थ-प्रत्यक्-परैक्य-ज्ञानम् एव चक्षुर्येषां विदुषां ते ज्ञान-चक्षुषो देहातिरिक्तं प्रत्यञ्चं पराभेदेन पश्यन्ति जानन्तीत्यर्थः ।  
 ऽपश्यन्ति ज्ञानचक्षुषःऽ इत्य् उक्तम् ।  
 किं सर्वे शास्त्रार्थ-दृशः पश्यन्तीत्यपेक्षायाम् एवम् अनेकेषु सत्सु केचिद् एव पश्यन्तीत्याह-
-</details>
 </details>

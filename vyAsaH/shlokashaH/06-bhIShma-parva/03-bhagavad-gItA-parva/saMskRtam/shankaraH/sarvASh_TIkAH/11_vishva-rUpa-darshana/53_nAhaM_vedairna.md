@@ -6,42 +6,49 @@ title = "53 नाहं वेदैर्न"
 
 ॥11.53॥ --,**न अहं वेदैः** ऋग्यजुः-सामाथर्व-वेदैः चतुर्भिरपि; **न तपसा** उग्रेण चान्द्रायणादिना; न **दानेन** गोभूहिरण्यादिना; **न च इज्यया**  
 यज्ञेन पूजया वा **शक्यः एवं-विधः** यथादर्शित-प्रकारः **  
-द्रष्टुं दृष्टवान् असि मां यथा** त्वम्॥  
-कथं पुनः शक्यः इति उच्यते --,
-</details>
+द्रष्टुं दृष्टवान् असि मां यथा** त्वम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.53॥ --,**न अहं वेदैः** ऋग्यजुःसामाथर्ववेदैः चतुर्भिरपि; **न तपसा** उग्रेण चान्द्रायणादिना; न **दानेन** गोभूहिरण्यादिना; **न च इज्यया** यज्ञेन पूजया वा **शक्यः एवंविधः** यथादर्शितप्रकारः **द्रष्टुं दृष्टवान् असि मां यथा** त्वम्॥ कथं पुनः शक्यः इति उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.53 Na vedaih, not through the Vedas, not even through the four
-Vedas-Rk, Yajus, Sama and Atharvan; na tapasa, not by austerity, not by
-severe austerities like the Candrayana; not danena, by gifts, by gifts
-of cattle, land, gold, etc.; na ca, nor even; ijyaya, by sacrifices or
-worship; sakyah aham, can I; drastum, be seen evamvidhah, in this form,
-in the manner as was shown; yatha, as; drstavan asi, you have seen mam,
-Me. 'How again, can You be seen; This is being answered:
+11.53 Na vedaih, not through the Vedas, not even through the four Vedas-Rk, Yajus, Sama and Atharvan; na tapasa, not by austerity, not by severe austerities like the Candrayana; not danena, by gifts, by gifts of cattle, land, gold, etc.; na ca, nor even; ijyaya, by sacrifices or worship; sakyah aham, can I; drastum, be seen evamvidhah, in this form, in the manner as was shown; yatha, as; drstavan asi, you have seen mam, Me. 'How again, can You be seen; This is being answered:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.53॥ किस लिये --, जिस प्रकार मुझे तूने देखा है ऐसे पहले दिखलाये हुए
-रूपवाला मैं न तो ऋक्; यजु; साम और अथर्व आदि चारों वेदोंसे; न चान्द्रायण
-आदि उग्र तपोंसे; न गौ; भूमि तथा सुवर्ण आदिके दानसे और न यजनसे ही देखा जा
-सकता हूँ अर्थात् यज्ञ या पूजासे भी मैं ( इस प्रकार ) नहीं देखा जा सकता।
+॥11.53॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥11.53॥ दर्शनोपायाभावाद्दुर्दर्शत्वमिति शङ्क्यते -- **कस्मादिति।**
-वेदादिषूपायेषु सत्स्वपि भगवानुक्तरूपो न शक्यो द्रष्टुमित्याह --
-**नाहमिति।** तर्हि दर्शनायोग्यत्वाद्द्रष्टुमशक्यत्वमित्याशङ्क्याह --
-**दृष्टवानिति।**
+
+</details>
+
+</details>
+
+  
+कथं पुनः शक्यः इति उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किस लिये --, जिस प्रकार मुझे तूने देखा है ऐसे पहले दिखलाये हुए रूपवाला मैं न तो ऋक्; यजु; साम और अथर्व आदि चारों वेदोंसे; न चान्द्रायण आदि उग्र तपोंसे; न गौ; भूमि तथा सुवर्ण आदिके दानसे और न यजनसे ही देखा जा सकता हूँ अर्थात् यज्ञ या पूजासे भी मैं ( इस प्रकार ) नहीं देखा जा सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वेदादिषूपायेषु सत्स्वपि भगवानुक्तरूपो न शक्यो द्रष्टुमित्याह -- **नाहमिति।** तर्हि दर्शनायोग्यत्वाद्द्रष्टुमशक्यत्वमित्याशङ्क्याह -- **दृष्टवानिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -96,5 +103,4 @@ Not by Vedas, nor by austerity, nor by gifts, nor by sacrifice, can I be seen in
 इति पुनः प्रतिपादनेन कर्मणां मोक्षं प्रति  
 साक्षात् साधनत्वं कथंचिद् अपि न सिध्यतीति सम्यक् सूचितं भवति ।  
 ननु वेदादीनाम् असाधनत्वे तर्हि केन तव साक्षात्कार इत्याकाङ्क्षायामाह-
-</details>
 </details>

@@ -7,34 +7,29 @@ title = "23 यदि ह्यहम्"
 ॥3.23॥ **यदि** हि पुनः **अहं** न **वर्तेय जातु** कदाचित् **कर्मणि  
 अतन्द्रितः** अनलसः सन् **मम** श्रेष्ठस्य सतः वर्त्म  
 मार्गम् **अनुवर्तन्ते मनुष्याः** हे **पार्थ सर्वशः** सर्व-प्रकारैः॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.23॥ **यदि** हि पुनः **अहं** न **वर्तेय जातु** कदाचित् **कर्मणि अतन्द्रितः** अनलसः सन् **मम** श्रेष्ठस्य सतः वर्त्म मार्गम् **अनुवर्तन्ते मनुष्याः** हे **पार्थ सर्वशः** सर्वप्रकारैः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.23 Again, O Partha, yadi, if; jatu, at any time; aham, I; an, do not;
-varteyam, continue; atandritah, vigilantly, untiringly; karmani, in
-action; manusyah, men: anuvartante, willl follow; mama, My; vartma,
-path; sarvasah, in every way, I being the Highest. And if that be so,
-what is the harm; In reply the Lord says: \[Ast. omits this sentence
-completely.-Tr.\]
+3.23 Again, O Partha, yadi, if; jatu, at any time; aham, I; an, do not; varteyam, continue; atandritah, vigilantly, untiringly; karmani, in action; manusyah, men: anuvartante, willl follow; mama, My; vartma, path; sarvasah, in every way, I being the Highest. And if that be so, what is the harm; In reply the Lord says: \[Ast. omits this sentence completely.-Tr.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.23॥ यदि मैं कदाचित् आलस्यरहित सावधान होकर कर्मोंमें न बरतूँ तो हे
-पार्थ ये मनुष्य सब प्रकारसे मुझ श्रेष्ठके मार्गका अनुकरण कर रहे हैं।
+॥3.23॥ यदि मैं कदाचित् आलस्यरहित सावधान होकर कर्मोंमें न बरतूँ तो हे पार्थ ये मनुष्य सब प्रकारसे मुझ श्रेष्ठके मार्गका अनुकरण कर रहे हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥3.23॥ लोक-संग्रहो ऽपि न ते कर्तव्यो विफलत्वाद् इत्य् आशङ्क्याह **यदि हीति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -109,5 +104,4 @@ For, should I not ever engage in action, unwearied, men would in all matters fol
 मार्गं सर्वशः सर्व-प्रकारैर् अनुवर्तन्ते अनुकरिष्यन्तीति निश्चयद्योतको हि शब्दः ।  
 सर्वेश्वरस्य तव वर्त्मानुवर्तनं मनुष्याणाम् उचितम् एव ;  
 तत्र तेषां का हानिर् इति तत्राह —
-</details>
 </details>

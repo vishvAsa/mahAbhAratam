@@ -6,51 +6,49 @@ title = "19 यो मामेवमसम्मूढो"
 
 ॥15.19॥ --,**यः माम्** ईश्वरं यथोक्त-विशेषणम् **एवं** यथोक्तेन प्रकारेण **असंमूढः** संमोह-वर्जितः सन् **जानाति** अयम् अहम् अस्मि  
 इति **पुरुषोत्तमं सः सर्व-वित्** सर्वात्मना सर्वं वेत्तीति  
-सर्वज्ञः सर्व-भूतस्थं **भजति मां सर्व-भावेन** सर्वात्मतया हे **भारत**॥  
-अस्मिन् अध्याये भगवत्-तत्त्व-ज्ञानं मोक्ष-फलम् उक्त्वा; अथ इदानीं तत् स्तौति --,
-</details>
+सर्वज्ञः सर्व-भूतस्थं **भजति मां सर्व-भावेन** सर्वात्मतया हे **भारत**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.19॥ --,**यः माम्** ईश्वरं यथोक्तविशेषणम् **एवं** यथोक्तेन प्रकारेण **असंमूढः** संमोहवर्जितः सन् **जानाति** अयम् अहम् अस्मि इति **पुरुषोत्तमं सः सर्ववित्** सर्वात्मना सर्वं वेत्तीति सर्वज्ञः सर्वभूतस्थं **भजति मां सर्वभावेन** सर्वात्मतया हे **भारत**॥ अस्मिन् अध्याये भगवत्तत्त्वज्ञानं मोक्षफलम् उक्त्वा; अथ इदानीं तत् स्तौति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.19 Bharata, O scion of the Bharata dynasty; yah, he who; asammudhah,
-being free from delusion; janati, knows; mam, Me, God, having the
-aforesaid alifications; purusottamam, the supreme Person; evam, thus, in
-the way described, as 'I am this One'; sah, he; is sarva-vit,
-all-knowing- he knows everything through self-identification with all-,
-i.e. (he becomes) omniscient; and bhajati, adores; mam, Me, existing in
-all things; sarva-bhavena, with his whole being, i.e. with his mind
-fixed on Me as the Self of all. Now then, having stated in this chapter
-the knowledge of the real nature of the Lord, which has Liberation as
-its fruit, it is being euligized:
+15.19 Bharata, O scion of the Bharata dynasty; yah, he who; asammudhah, being free from delusion; janati, knows; mam, Me, God, having the aforesaid alifications; purusottamam, the supreme Person; evam, thus, in the way described, as 'I am this One'; sah, he; is sarva-vit, all-knowing- he knows everything through self-identification with all-, i.e. (he becomes) omniscient; and bhajati, adores; mam, Me, existing in all things; sarva-bhavena, with his whole being, i.e. with his mind fixed on Me as the Self of all.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.19॥ अब इस प्रकार बतलाये हुए आत्मतत्त्वको जो जानता है उसके लिये यह
-फल बतलाया जाता है --, जो कोई अज्ञानसे रहित हुआ पुरुष; उपर्युक्त
-विशेषणोंसे युक्त मुझ पुरुषोत्तम ईश्वरको; ऊपर कहे हुए प्रकारसे यह जानता
-है कि यह ( पुरुषोत्तम ) मैं हूँ; वह सर्वज्ञ है -- वह सर्वात्मभावसे सबको
-जानता है; अतः सर्वज्ञ है और हे भारत ( वह ) सब भूतोंमें स्थित मुझ
-परमात्माको ही सर्वभावसे -- सबका आत्मा समझकर भजता है।
+॥15.19॥ अब इस प्रकार बतलाये हुए आत्मतत्त्वको जो जानता है उसके लिये यह फल बतलाया जाता है --, जो कोई अज्ञानसे रहित हुआ पुरुष; उपर्युक्त विशेषणोंसे युक्त मुझ पुरुषोत्तम ईश्वरको; ऊपर कहे हुए प्रकारसे यह जानता है कि यह ( पुरुषोत्तम ) मैं हूँ; वह सर्वज्ञ है -- वह सर्वात्मभावसे सबको जानता है; अतः सर्वज्ञ है और हे भारत ( वह ) सब भूतोंमें स्थित मुझ परमात्माको ही सर्वभावसे -- सबका आत्मा समझकर भजता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.19॥ आत्मनो ऽप्रपञ्चत्वं ज्ञान-फलोक्त्या स्तौति -- **अथेति।**
-यथोक्त-विशेषणं सर्वात्मत्वादि-विशेषणोपेतम् इति यावत्।  
-क्षराक्षरातीतत्वं
-यथोक्त-प्रकारः।  
-संमोह-वर्जितः संमोहेन देहादिष्वात्मात्मीयत्व-बुद्ध्या रहित
-इत्य् अर्थः।  
-भगवन्तं जानतः सर्व-वित्त्वं तस्यैव सर्वात्मना मेयत्वाद् इत्याह --
-**स सर्वविद् इति।** सर्वात्मनि मय्येवासक्त-चित्तत्वेनेत्य् अर्थः।
+॥15.19॥ आत्मनो ऽप्रपञ्चत्वं ज्ञान-फलोक्त्या स्तौति -- **अथेति।** यथोक्त-विशेषणं सर्वात्मत्वादि-विशेषणोपेतम् इति यावत्। क्षराक्षरातीतत्वं यथोक्त-प्रकारः। संमोह-वर्जितः संमोहेन देहादिष्वात्मात्मीयत्व-बुद्ध्या रहित इत्य् अर्थः। भगवन्तं जानतः सर्व-वित्त्वं तस्यैव सर्वात्मना मेयत्वाद् इत्याह -- **स सर्वविद् इति।**
+
+</details>
+
+</details>
+
+  
+अस्मिन् अध्याये भगवत्-तत्त्व-ज्ञानं मोक्ष-फलम् उक्त्वा; अथ इदानीं तत् स्तौति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Now then, having stated in this chapter the knowledge of the real nature of the Lord, which has Liberation as its fruit, it is being euligized:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वात्मनि मय्येवासक्त-चित्तत्वेनेत्य् अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -157,5 +155,4 @@ He who, undeluded,footnote{Never looking upon the physical body, etc., as himsel
 सो ऽयं विद्वान् सर्वात्मानं मां वेत्तीति सर्व-वित् सर्वज्ञो भवति ।  
 सर्वात्मभाव-लक्षणां विदेहमुक्तिं प्राप्नोतीत्यर्थः ।  
 स्व-तत्त्व-ज्ञानिनः कैवल्य-फलम् उक्त्वा ऽध्यायर्थमुपसंहरति—
-</details>
 </details>

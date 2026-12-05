@@ -7,56 +7,57 @@ title = "20 गुणानेतानतीत्य"
 ॥14.20॥ --,**गुणान् एतान्** यथोक्तान् **अतीत्य** जीवन्नेव अतिक्रम्य  
 मायोपाधिभूतान् **त्रीन् देही देह-समुद्भवान्** देहोत्पत्ति-बीज-भूतान् **जन्म-मृत्युजरादुःखैः** जन्म च मृत्युश् च जरा च दुःखानि च जन्म-मृत्युजरादुःखानि  
 तैः जीवन्नेव **विमुक्तः** सन् विद्वान् **अमृतम्** **अश्नुते;**  
-एवं मद्-भावम् अधिगच्छति इत्य् अर्थः॥  
-जीवन्नेव गुणान् अतीत्य अमृतम् अश्नुते  
-इति प्रश्न-बीजं प्रतिलभ्य; अर्जुन उवाच --,**अर्जुन उवाच
---,**
-</details>
+एवं मद्-भावम् अधिगच्छति इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.20॥ --,**गुणान् एतान्** यथोक्तान् **अतीत्य** जीवन्नेव अतिक्रम्य मायोपाधिभूतान् **त्रीन् देही देहसमुद्भवान्** देहोत्पत्तिबीजभूतान् **जन्ममृत्युजरादुःखैः** जन्म च मृत्युश्च जरा च दुःखानि च जन्ममृत्युजरादुःखानि तैः जीवन्नेव **विमुक्तः** सन् विद्वान् **अमृतम्** **अश्नुते;** एवं मद्भावम् अधिगच्छति इत्यर्थः॥ जीवन्नेव गुणान् अतीत्य अमृतम् अश्नुते इति प्रश्नबीजं प्रतिलभ्य; अर्जुन उवाच --,**अर्जुन उवाच
---,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.20 Atitya, having transcended, having gone beyond-even while living;
-etan, these; trin, three; gunan, alities as have been described, which
-constitute the limiting adjunct Maya; and dehasamudbhavan, which are the
-origin of the body, which are the seed of the birth of the body; dehi,
-the embodied one, the enlightened one; vimuktah, becoming free-even in
-this life; janma-mrtyu-jara-duhkhaih, from birth death, old age and
-sorrow; asnute, experiences; \[Some translate this as 'attains'.-Tr.\]
-amrtam, Immortality. In this way he attains My nature. This is the idea.
-Getting a clue to a estion from the statement that one experiences
-Immortality, even in this life, by going beyond the alities-
+14.20 Atitya, having transcended, having gone beyond-even while living; etan, these; trin, three; gunan, alities as have been described, which constitute the limiting adjunct Maya; and dehasamudbhavan, which are the origin of the body, which are the seed of the birth of the body; dehi, the embodied one, the enlightened one; vimuktah, becoming free-even in this life; janma-mrtyu-jara-duhkhaih, from birth death, old age and sorrow; asnute, experiences; \[Some translate this as 'attains'.-Tr.\] amrtam, Immortality. In this way he attains My nature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.20॥ कैसे प्राप्त होता है सो बतलाते हैं --, देहोत्पत्तिके बीजभूत; इन
-मायोपाधिक पूर्वोक्त तीनों गुणोंका उल्लंघन कर; अर्थात् जीवितावस्थामें ही
-इनका अतिक्रम करके; यह देहधारी विद्वान् जीता हुआ ही जन्म मृत्यु; बुढ़ापे
-और दुःखोंसे मुक्त होकर अमृतका अनुभव करता है। अभिप्राय यह कि इस प्रकार वह
-मेरे भावको प्राप्त हो जाता है।
+॥14.20॥ कैसे प्राप्त होता है सो बतलाते हैं --, देहोत्पत्तिके बीजभूत; इन मायोपाधिक पूर्वोक्त तीनों गुणोंका उल्लंघन कर; अर्थात् जीवितावस्थामें ही इनका अतिक्रम करके; यह देहधारी विद्वान् जीता हुआ ही जन्म मृत्यु; बुढ़ापे और दुःखोंसे मुक्त होकर अमृतका अनुभव करता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.20॥ अनर्थ-व्रात-रूपम् अपोह्य विद्वान् ब्रह्मत्वं
-प्राप्नोतीत्येतत् प्रश्न-द्वारा विवृणोति -- **कथम् इत्य्-आदिना।**
-यथोक्तानित्येतदेव व्याचष्टे -- **मायेति।**
-मायैवोपाधिस्तद्-भूतांस् तद् आत्मनः सत्त्वादीनन्-अर्थ-रूपानित्यर्थः।  
-एभ्यः
-समुद्भवन्तीति समुद्भवा देहस्य समुद्भवा  
-देह-समुद्भवास्तान् इति व्युत्पत्तिं
-गृहीत्वा व्याचष्टे -- **देहोत्पत्तीति।** यो
-विद्वानविद्यामयान् गुणाञ्जीवन्नेवातिक्रम्य स्थितस् तम् एव विशिनष्टि --
-**जन्मेति।** पुरस्ताद् विस्तरेणोक्तस्य प्रसङ्गाद् अत्र संक्षिप्तस्य
-सम्यग्-ज्ञानस्य फलमुपसंहरति -- **एवम् इति।**
+॥14.20॥ अनर्थ-व्रात-रूपम् अपोह्य विद्वान् ब्रह्मत्वं प्राप्नोतीत्येतत् प्रश्न-द्वारा विवृणोति -- **कथम् इत्य्-आदिना।** यथोक्तानित्येतदेव व्याचष्टे -- **मायेति।** मायैवोपाधिस्तद्-भूतांस् तद् आत्मनः सत्त्वादीनन्-अर्थ-रूपानित्यर्थः।
+
+</details>
+
+</details>
+
+  
+जीवन्नेव गुणान् अतीत्य अमृतम् अश्नुते  
+इति प्रश्न-बीजं प्रतिलभ्य; अर्जुन उवाच --,**अर्जुन उवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the idea. Getting a clue to a estion from the statement that one experiences Immortality, even in this life, by going beyond the alities-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि इस प्रकार वह मेरे भावको प्राप्त हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एभ्यः समुद्भवन्तीति समुद्भवा देहस्य समुद्भवा  
+देह-समुद्भवास्तान् इति व्युत्पत्तिं गृहीत्वा व्याचष्टे -- **देहोत्पत्तीति।** यो विद्वानविद्यामयान् गुणाञ्जीवन्नेवातिक्रम्य स्थितस् तम् एव विशिनष्टि -- **जन्मेति।** पुरस्ताद् विस्तरेणोक्तस्य प्रसङ्गाद् अत्र संक्षिप्तस्य सम्यग्-ज्ञानस्य फलमुपसंहरति -- **एवम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -214,5 +215,4 @@ Having crossed beyond these three guṇas, which are the source of the body, the
 जीवन्नेव विमुक्तः सन् अमृतं भूमानन्द-लक्षणं कैवल्यम् अश्नुते ।  
 गुणान् एतानतीत्यामृतमश्नुत इति प्रश्न-बीजम् उपलभ्य  
 गुणातीत-लक्षणं तद् आचारं गुण-त्यागोपायं च बुभुत्सुरर्जुन उवाच—
-</details>
 </details>

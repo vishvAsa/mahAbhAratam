@@ -4,59 +4,136 @@ title = "16 अहङ् क्रतुरहम्"
 
 <details><summary>शङ्करः</summary>
 
-॥9.16॥ --,**अहं क्रतुः** श्रौत-कर्मभेदः अहम् एव।  
-**अहं यज्ञः** स्मार्तः।  
-किञ्च **स्वधा** अन्नम् **अहम्;** पितृभ्यो यत् दीयते।  
-**अहम् औषधं** सर्व-प्राणिभिः यत् अद्यते  
-तत् औषध-शब्द-शब्दितं व्रीहियवादि-साधारणम्।  
-अथवा स्वधा इति सर्व-प्राणि-साधारणम् अन्नम्; औषधम् इति व्याध्य्-उपशमनार्थं भेषजम्।  
-**मन्त्रः अहम्;** येन पितृभ्यो देवताभ्यश् च हविः दीयते।  
-**अहम् एव आज्यं** हविश् च।  
-**अहम् अग्निः;** यस्मिन् हूयते हविः सः अग्निः अहम्।  
-**अहं हुतं** हवनकर्म च॥  
-किञ्च --,
-</details>
+॥9.16॥ --,**अहं क्रतुः** श्रौत-कर्मभेदः अहम् एव।   
+**अहं यज्ञः** स्मार्तः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.16॥ --,**अहं क्रतुः** श्रौतकर्मभेदः अहमेव। **अहं यज्ञः** स्मार्तः। किञ्च **स्वधा** अन्नम् **अहम्;** पितृभ्यो यत् दीयते। **अहम् औषधं** सर्वप्राणिभिः यत् अद्यते तत् औषधशब्दशब्दितं व्रीहियवादिसाधारणम्। अथवा स्वधा इति सर्वप्राणिसाधारणम् अन्नम्; औषधम् इति व्याध्युपशमनार्थं भेषजम्। **मन्त्रः अहम्;** येन पितृभ्यो देवताभ्यश्च हविः दीयते। **अहमेव आज्यं** हविश्च। **अहम् अग्निः;** यस्मिन् हूयते हविः सः अग्निः अहम्। **अहं हुतं** हवनकर्म च॥ किञ्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.16 Aham, I; am the kratuh, a kind of Vedic sacrifice; I Myself am the
-yajnah, sacrifice as prescribed by the Smrtis; further, I am svadha, the
-food that is offered to the manes; I am ausadham-by which word is meant
-the food that is eaten by all creatures. Or, svadha means food in
-general of all creatures, and ausadha means medicine for curing
-diseases. I am the mantra with which offering is made to manes and gods.
-I Myself am the ajyam, oblations; and I am agnih, the fire-I Myself am
-the fire into which the oblation is poured. And I am the hutam, act of
-offering. Besides,
+9.16 Aham, I; am the kratuh, a kind of Vedic sacrifice; I Myself am the yajnah, sacrifice as prescribed by the Smrtis; further, I am svadha, the food that is offered to the manes; I am ausadham-by which word is meant the food that is eaten by all creatures.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.16॥ यदि भक्तलोग बहुत प्रकारसे उपासना करते हैं तो आपकी ही उपासना कैसे
-करते हैं इसपर कहते हैं --, क्रतु -- श्रौतयज्ञविशेष मैं हूँ और
-यज्ञस्मार्तकर्मविशेष भी मैं ही हूँ। तथा जो पितरोंको दिया जाता है; वह
-स्वधा नामक अन्न भी मैं ही हूँ। सब प्राणियोंसे जो खायी जाती है; उसका नाम
-औषध है; वह औषध भी मैं ही हूँ। अथवा यों समझो कि सब प्राणियोंका साधारण
-अन्न स्वधा है और व्याधिका नाश करनेके लिये काममें ली जानेवाली भेषज औषध
-है। तथा जिसके द्वारा देव और पितरोंको हवि पहुँचायी जाती है वह मन्त्र भी
-मैं ही हूँ। इसके अतिरिक्त मैं ही आज्य हविघृत हूँ; जिसमें होम किया जाता
-है वह अग्नि भी मैं ही हूँ और मैं ही हवनरूपकर्म भी हूँ।
+॥9.16॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.16॥ भगवदेकविषयमुपासनं तर्हि न सिध्यतीति शङ्कते -- **यदीति।**
-प्रकारभेदमादाय ध्यायन्तोऽपि भगवन्तमेव ध्यायन्ति तस्य
-सर्वात्मकत्वादित्याह -- **अत आहेति।** क्रतुयज्ञशब्दयोरपौनरुक्त्यं
-दर्शयन् व्याचष्टे -- **श्रौत इत।** क्रियाकारकफलजातं भगवदतिरिक्तं
-नास्तीति समुदायार्थः।
+॥9.16॥
+
+</details>
+
+</details>
+
+  
+किञ्च **स्वधा** अन्नम् **अहम्;** पितृभ्यो यत् दीयते।   
+**अहम् औषधं** सर्व-प्राणिभिः यत् अद्यते  
+तत् औषध-शब्द-शब्दितं व्रीहियवादि-साधारणम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or, svadha means food in general of all creatures, and ausadha means medicine for curing diseases.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि भक्तलोग बहुत प्रकारसे उपासना करते हैं तो आपकी ही उपासना कैसे करते हैं इसपर कहते हैं --, क्रतु -- श्रौतयज्ञविशेष मैं हूँ और यज्ञस्मार्तकर्मविशेष भी मैं ही हूँ। तथा जो पितरोंको दिया जाता है; वह स्वधा नामक अन्न भी मैं ही हूँ। सब प्राणियोंसे जो खायी जाती है; उसका नाम औषध है; वह औषध भी मैं ही हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवदेकविषयमुपासनं तर्हि न सिध्यतीति शङ्कते -- **यदीति।**
+
+</details>
+
+</details>
+
+  
+अथवा स्वधा इति सर्व-प्राणि-साधारणम् अन्नम्; औषधम् इति व्याध्य्-उपशमनार्थं भेषजम्।   
+**मन्त्रः अहम्;** येन पितृभ्यो देवताभ्यश् च हविः दीयते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+I am the mantra with which offering is made to manes and gods.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा यों समझो कि सब प्राणियोंका साधारण अन्न स्वधा है और व्याधिका नाश करनेके लिये काममें ली जानेवाली भेषज औषध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकारभेदमादाय ध्यायन्तोऽपि भगवन्तमेव ध्यायन्ति तस्य सर्वात्मकत्वादित्याह -- **अत आहेति।**
+
+</details>
+
+</details>
+
+  
+**अहम् एव आज्यं** हविश् च।   
+**अहम् अग्निः;** यस्मिन् हूयते हविः सः अग्निः अहम्।   
+**अहं हुतं** हवनकर्म च॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+I Myself am the ajyam, oblations; and I am agnih, the fire-I Myself am the fire into which the oblation is poured. And I am the hutam, act of offering.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा जिसके द्वारा देव और पितरोंको हवि पहुँचायी जाती है वह मन्त्र भी मैं ही हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्रतुयज्ञशब्दयोरपौनरुक्त्यं दर्शयन् व्याचष्टे -- **श्रौत इत।**
+
+</details>
+
+</details>
+
+  
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके अतिरिक्त मैं ही आज्य हविघृत हूँ; जिसमें होम किया जाता है वह अग्नि भी मैं ही हूँ और मैं ही हवनरूपकर्म भी हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+क्रियाकारकफलजातं भगवदतिरिक्तं नास्तीति समुदायार्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -168,5 +245,4 @@ I am kratu, I am yajna, I am svadhâ, I am aushadha, I am mantra, Myself the but
 हवन-क्रिया ऽप्यहमित्यादिशति—हुतमिति ।  
 क्रिया-कारक-फलादिकं मद्-अतिरिक्तं नास्तीत्यर्थः ।  
 इतश् च सर्वात्मकत्वं स्फोरयति—
-</details>
 </details>

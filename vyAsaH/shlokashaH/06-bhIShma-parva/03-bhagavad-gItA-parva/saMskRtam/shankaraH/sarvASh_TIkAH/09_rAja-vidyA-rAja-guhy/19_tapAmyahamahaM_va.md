@@ -4,84 +4,123 @@ title = "19 तपाम्यहमहं वर्षम्"
 
 <details><summary>शङ्करः</summary>
 
-॥9.19॥ --,**तपामि अहम्** आदित्यो भूत्वा कैश्चित् रश्मिभिः उल्बणैः।  
-**अहं वर्षं** कैश्चित् रश्मिभिः **उत्सृजामि।** उत्सृज्य  
-पुनः **निगृह्णामि** कैश्चित् रश्मिभिः अष्टभिः मासैः पुनः उत्सृजामि प्रावृषि।  
-**अमृतं चैव** देवानाम्; **मृत्युश् च** मर्त्यानाम्।  
-**सत्** यस्य **यत्** संबन्धितया विद्यमानं  
-तत्; तद् विपरीतम् **असच् च** एव **अहम् अर्जुन।** न पुनः अत्यन्तम् एव असत् भगवान्; स्वयं कार्य-कारणे वा सदसती॥  
-ये पूर्वोक्तैः निवृत्ति-प्रकारैः एकत्व-पृथक्त्वादि-विज्ञानैः यज्ञैः मां पूजयन्तः उपासते  
-ज्ञान-विदः; ते यथाविज्ञानं माम् एव प्राप्नुवन्ति।  
-ये पुनः अज्ञाः काम-कामाः
---,
-</details>
+॥9.19॥ --,**तपामि अहम्** आदित्यो भूत्वा कैश्चित् रश्मिभिः उल्बणैः।   
+**अहं वर्षं** कैश्चित् रश्मिभिः **उत्सृजामि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.19॥ --,**तपामि अहम्** आदित्यो भूत्वा कैश्चित् रश्मिभिः उल्बणैः। **अहं वर्षं** कैश्चित् रश्मिभिः **उत्सृजामि।** उत्सृज्य पुनः **निगृह्णामि** कैश्चित् रश्मिभिः अष्टभिः मासैः पुनः उत्सृजामि प्रावृषि। **अमृतं चैव** देवानाम्; **मृत्युश्च** मर्त्यानाम्। **सत्** यस्य **यत्** संबन्धितया विद्यमानं तत्; तद्विपरीतम् **असच्च** एव **अहम् अर्जुन।** न पुनः अत्यन्तमेव असत् भगवान्; स्वयं कार्यकारणे वा सदसती॥ ये पूर्वोक्तैः निवृत्तिप्रकारैः एकत्वपृथक्त्वादिविज्ञानैः यज्ञैः मां पूजयन्तः उपासते ज्ञानविदः; ते यथाविज्ञानं मामेव प्राप्नुवन्ति। ये पुनः अज्ञाः कामकामाः
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.19 O Arjuna, aham, I, in the form of the sun; tapami, give heat
-through some intense rays. Through some rays utsrjami, I pour down;
-varsam, rain. Having poured down, again nigrhnami, I withdraw it through
-some rays-for eight months. Again I pour it down in the rainy season. I
-am eva ca, verily; the amrtam, nectar of the gods; and mrtyuh, death of
-the mortals. I Myself am sat, existence-the effect which has come into
-bneing in relation to its cause; and its opposite, asat, nonexistence.
-\[Nonexistence: the cause which has not become manifest as the effect
-possessing name and form, It cannot be admitted that the effect has
-absolute existence, for the Upanisad says, 'All transformation has
-speech as it basis, and it is name only' (Ch.6. 1. 4). Nor can it be
-said that the cause has absolute non-existence, for there is the
-text,'৷৷.by what logic can the existent come verily out of nonexistence;
-But surely,৷৷.all this was Existence, one without a second' (op. cit.
-6.2.2).\] It is not that the Lord is Himself absolutely nonexistence;
-nor are effect and cause (absolutely) existence and nonexistent
-(respectively). Those men of Knowledge who meditate of Me while
-worshpping Me according to the respective forms of sacrifices mentioned
-above-regardomg Me as one or multifirious, etc.-, they attain Me alone
-according to their conceptions.
+9.19 O Arjuna, aham, I, in the form of the sun; tapami, give heat through some intense rays.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.19॥ तथा --, मैं ही सूर्य होकर अपनी कुछ प्रखर रश्मियोंसे सबको तपाता
-हूँ और कुछ किरणोंसे वर्षा करता हूँ तथा वर्षा कर चुकनेपर फिर कुछ
-रश्मियोंद्वारा आठ महीनेतक जलका शोषण करता रहता हूँ और वर्षाकाल आनेपर फिर
-बरसा देता हूँ। हे अर्जुन देवोंका अमृत और मर्त्यलोकमें बसनेवालोंकी मृत्यु
-तथा सत् और असत् सब मैं ही हूँ अर्थात् जो जिसके सम्बन्धसे विद्यमान है वह
-और जो उसके विपरीत है वह भी मैं ही हूँ। परंतु ( यह ध्यानमें रखना चाहिये
-कि ) स्वयं भगवान् अत्यन्त असत् नहीं हैं। अथवा सत् और असत्का अर्थ यहाँ
-कार्य और कारण समझना चाहिये। जो ज्ञानी पहले कहे हुए क्रमानुसार
-एकत्वपृथक्त्व आदि विज्ञानरूप यज्ञोंसे पूजन करते हुए मेरी उपासना करते हैं
-वे अपने विज्ञानानुसार मुझे ही प्राप्त होते हैं।
+॥9.19॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.19॥ इतश् च सर्वात्मत्वे भगवतो न विवदितव्यमित्याह --
-**किञ्चेति।**आदित्याज् जायते वृष्टिः इति स्मृतिम् अवष्टभ्य व्याचष्टे --
-**कैश्चिदिति।** वर्षोत्सर्ग-निग्रहावेकस्यैकस्मिन् काले
-विरुद्धावित्याशङ्क्याह -- **अष्टभिर् इति।** ऋतु भेदेन वर्षस्य
-निग्रहोत्सर्गावेक-कर्तृकावविरुद्धावित्यर्थः।  
-यस्य कारणस्य
-संबन्धित्वेन,यत्-कार्यम् अभिषज्यते तद् इह सदित्युच्यते;
-कारण-संबन्धेनानभिव्यक्तं कारणम् एव  
-अनभिव्यक्त-नामरूपम् असद् इति व्यवह्रियते
-तद् एतद् आह -- **सद् इति।** शून्य-वादं व्युदस्यति -- **न पुनर् इति।**
-भगवतो ऽत्यन्तासत्त्वे कार्य-कारण-कल्पना निरधिष्ठाना न तिष्ठतीत्यर्थः।  
-तर्हि
-यथाश्रुतं कार्यस्य सत्त्वं कारणस्य चासत्त्वमास्थेयमित्याशङ्क्य वाशब्देन
-निषेधति -- **कार्येति।** नहि कार्यस्यात्यन्तिकं सत्त्वं
-वाचारम्भण-श्रुतेर्नापीतरस्यात्यन्तिकमसत्त्वं-कुतस् तु खलु
-इत्यादि-श्रुतेर् इत्यर्थः।  
-उक्तैर् ज्ञान-यज्ञैर् भगवद्-अभिनिविष्ट-बुद्धीनां किं
-फलमित्य् आशङ्क्यह सद्यो वा क्रमेण वा मुक्तिर् इत्य् आह -- **य इति।**
+॥9.19॥ इतश् च सर्वात्मत्वे भगवतो न विवदितव्यमित्याह -- **किञ्चेति।**आदित्याज् जायते वृष्टिः इति स्मृतिम् अवष्टभ्य व्याचष्टे -- **कैश्चिदिति।**
+
+</details>
+
+</details>
+
+उत्सृज्य  
+पुनः **निगृह्णामि** कैश्चित् रश्मिभिः अष्टभिः मासैः पुनः उत्सृजामि प्रावृषि।   
+**अमृतं चैव** देवानाम्; **मृत्युश् च** मर्त्यानाम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Through some rays utsrjami, I pour down; varsam, rain. Having poured down, again nigrhnami, I withdraw it through some rays-for eight months.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा --, मैं ही सूर्य होकर अपनी कुछ प्रखर रश्मियोंसे सबको तपाता हूँ और कुछ किरणोंसे वर्षा करता हूँ तथा वर्षा कर चुकनेपर फिर कुछ रश्मियोंद्वारा आठ महीनेतक जलका शोषण करता रहता हूँ और वर्षाकाल आनेपर फिर बरसा देता हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वर्षोत्सर्ग-निग्रहावेकस्यैकस्मिन् काले विरुद्धावित्याशङ्क्याह -- **अष्टभिर् इति।** ऋतु भेदेन वर्षस्य निग्रहोत्सर्गावेक-कर्तृकावविरुद्धावित्यर्थः।
+
+</details>
+
+</details>
+
+  
+**सत्** यस्य **यत्** संबन्धितया विद्यमानं  
+तत्; तद् विपरीतम् **असच् च** एव **अहम् अर्जुन।** न पुनः अत्यन्तम् एव असत् भगवान्; स्वयं कार्य-कारणे वा सदसती॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again I pour it down in the rainy season. I am eva ca, verily; the amrtam, nectar of the gods; and mrtyuh, death of the mortals. I Myself am sat, existence-the effect which has come into bneing in relation to its cause; and its opposite, asat, nonexistence. \[Nonexistence: the cause which has not become manifest as the effect possessing name and form, It cannot be admitted that the effect has absolute existence, for the Upanisad says, 'All transformation has speech as it basis, and it is name only' (Ch.6. 1. 4). Nor can it be said that the cause has absolute non-existence, for there is the text,'৷৷.by what logic can the existent come verily out of nonexistence; But surely,৷৷.all this was Existence, one without a second' (op. cit. 6.2.2).\] It is not that the Lord is Himself absolutely nonexistence; nor are effect and cause (absolutely) existence and nonexistent (respectively).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे अर्जुन देवोंका अमृत और मर्त्यलोकमें बसनेवालोंकी मृत्यु तथा सत् और असत् सब मैं ही हूँ अर्थात् जो जिसके सम्बन्धसे विद्यमान है वह और जो उसके विपरीत है वह भी मैं ही हूँ। परंतु ( यह ध्यानमें रखना चाहिये कि ) स्वयं भगवान् अत्यन्त असत् नहीं हैं। अथवा सत् और असत्का अर्थ यहाँ कार्य और कारण समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यस्य कारणस्य संबन्धित्वेन,यत्-कार्यम् अभिषज्यते तद् इह सदित्युच्यते; कारण-संबन्धेनानभिव्यक्तं कारणम् एव  
+अनभिव्यक्त-नामरूपम् असद् इति व्यवह्रियते तद् एतद् आह -- **सद् इति।** शून्य-वादं व्युदस्यति -- **न पुनर् इति।** भगवतो ऽत्यन्तासत्त्वे कार्य-कारण-कल्पना निरधिष्ठाना न तिष्ठतीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+ये पूर्वोक्तैः निवृत्ति-प्रकारैः एकत्व-पृथक्त्वादि-विज्ञानैः यज्ञैः मां पूजयन्तः उपासते  
+ज्ञान-विदः; ते यथाविज्ञानं माम् एव प्राप्नुवन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि यथाश्रुतं कार्यस्य सत्त्वं कारणस्य चासत्त्वमास्थेयमित्याशङ्क्य वाशब्देन निषेधति -- **कार्येति।**
+
+</details>
+
+</details>
+
+  
+ये पुनः अज्ञाः काम-कामाः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those men of Knowledge who meditate of Me while worshpping Me according to the respective forms of sacrifices mentioned above-regardomg Me as one or multifirious, etc.-, they attain Me alone according to their conceptions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो ज्ञानी पहले कहे हुए क्रमानुसार एकत्वपृथक्त्व आदि विज्ञानरूप यज्ञोंसे पूजन करते हुए मेरी उपासना करते हैं वे अपने विज्ञानानुसार मुझे ही प्राप्त होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नहि कार्यस्यात्यन्तिकं सत्त्वं वाचारम्भण-श्रुतेर्नापीतरस्यात्यन्तिकमसत्त्वं-कुतस् तु खलु इत्यादि-श्रुतेर् इत्यर्थः। उक्तैर् ज्ञान-यज्ञैर् भगवद्-अभिनिविष्ट-बुद्धीनां किं फलमित्य् आशङ्क्यह सद्यो वा क्रमेण वा मुक्तिर् इत्य् आह -- **य इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -239,5 +278,4 @@ I give heat, I hold back and send forth rain, I am the immortality as well as de
 ते स्व-कृतोपासनातारतम्येन सद्योमुक्तिं क्रममुक्तिं वा प्राप्नुवन्तीति प्रकटयितुम् ‘अवजानन्ति मां मूढाः’  
 इत्यादि-श्लोक-द्वयेन क्षिप्रफल-प्रतिपित्सया  
 मद्-अतिरिक्त-धिया देवताऽन्तर-याजकानां गतागतत्व-लक्षण-संसारगतिं निगमयति—त्रैविद्या इति द्वाभ्याम् ।
-</details>
 </details>

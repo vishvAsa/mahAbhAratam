@@ -5,37 +5,29 @@ title = "33 यथा सर्वगतम्"
 <details><summary>शङ्करः</summary>
 
 ॥13.33॥ --,**यथा सर्वगतं** व्यापि अपि सत् **सौक्ष्म्यात्** सूक्ष्मभावात् **आकाशं** खं न **उपलिप्यते** न संबध्यते; **सर्वत्र अवस्थितः देहे तथा आत्मा,**न उपलिप्यते**॥ किञ्च --,**
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.33॥ --,**यथा सर्वगतं** व्यापि अपि सत् **सौक्ष्म्यात्** सूक्ष्मभावात् **आकाशं** खं न **उपलिप्यते** न संबध्यते; **सर्वत्र अवस्थितः देहे तथा आत्मा,**न उपलिप्यते**॥ किञ्च --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.33 Yatha, as; sarva-gatam, the all-pervading; akasam, space;-though
-pervasive, still, na upalipyate, is not defiled, does not come into
-contact; saukmyat, because of its subtlety; tatha, similarly; atma, the
-Self; avasthitah, present, sarvatra, everywhere; dehe, in the body; na,
-is not; upalipyate, defiled. Further,
+13.33 Yatha, as; sarva-gatam, the all-pervading; akasam, space;-though pervasive, still, na upalipyate, is not defiled, does not come into contact; saukmyat, because of its subtlety; tatha, similarly; atma, the Self; avasthitah, present, sarvatra, everywhere; dehe, in the body; na, is not; upalipyate, defiled. Further,
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.33॥ परमात्मा किसीकी भाँति न करता है और न लिप्त होता है इसपर यहाँ
-दृष्टान्त कहते हैं --, जैसे आकाश; सर्वत्र व्याप्त हुआ भी सूक्ष्म होनेके
-कारण लिप्त नहीं होता -- सम्बन्धयुक्त नहीं होता; वैसे ही आत्मा भी शरीरमें
-सर्वत्र स्थित रहता हुआ भी ( उसके गुणदोषोंसे ) लिप्त नहीं होता।
+॥13.33॥ परमात्मा किसीकी भाँति न करता है और न लिप्त होता है इसपर यहाँ दृष्टान्त कहते हैं --, जैसे आकाश; सर्वत्र व्याप्त हुआ भी सूक्ष्म होनेके कारण लिप्त नहीं होता -- सम्बन्धयुक्त नहीं होता; वैसे ही आत्मा भी शरीरमें सर्वत्र स्थित रहता हुआ भी ( उसके गुणदोषोंसे ) लिप्त नहीं होता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.32॥ सूक्ष्मभावात् अप्रतिहत-स्वभावत्वादित्यर्थः।  
-न संबध्यते
-पङ्कादिभिर् इति शेषः।
+॥13.32॥ सूक्ष्मभावात् अप्रतिहत-स्वभावत्वादित्यर्थः। न संबध्यते पङ्कादिभिर् इति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -142,5 +134,4 @@ As the one sun illumines all this world, so does the embodied One, O Bhârata, i
 तथा ऽयं क्षेत्री प्रत्यग्-अभिन्नपरमात्मैको ऽपि सन्  
 महद्-आदि-धृत्यन्तमव्यक्तादि-स्थावरान्तं च कृत्स्नम् इदं क्षेत्रं प्रकाशयति रविवत् प्रकाश्य-गत-धर्मैर् न लिप्यत इत्य् अर्थः ।  
 क्षेत्राध्यायर्थं तज्ज्ञानफलं चोपसंहरति—
-</details>
 </details>

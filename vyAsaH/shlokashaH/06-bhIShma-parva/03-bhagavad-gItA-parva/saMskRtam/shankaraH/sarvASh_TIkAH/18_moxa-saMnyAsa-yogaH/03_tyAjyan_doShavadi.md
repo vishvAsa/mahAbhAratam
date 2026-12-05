@@ -4,241 +4,375 @@ title = "03 त्याज्यन् दोषवदित्येके"
 
 <details><summary>शङ्करः</summary>
 
-॥18.3॥ --,**त्याज्यं** त्यक्तव्यं **दोषवत्** दोषः अस्य अस्तीति दोषवत्।  
-किं तत् **कर्म** बन्ध-हेतुत्वात् सर्वम् एव।  
-अथवा; दोषः यथा रागादिः त्यज्यते; तथा त्याज्यम् **इति एके कर्म** प्राहुः **मनीषिणः** पण्डिताः साङ्ख्यादि-दृष्टिम् आश्रिताः; अधिकृतानां कर्मिणाम् अपि इति।  
-तत्रैव **यज्ञ-दान-तपः-कर्म ऩ त्याज्यम् इति च अपरे**॥  
-कर्मिणः एव अधिकृताः; तान् अपेक्ष्य एते विकल्पाः; न तु ज्ञान-निष्ठान् व्युत्थायिनः संन्यासिनः अपेक्ष्य।  
-ज्ञान-योगेन साङ्ख्यानां निष्ठा मया पुरा प्रोक्ता  
-इति कर्माधिकारात् अपोद्धृताः ये; न तान् प्रति चिन्ता॥  
-  
-ननु कर्मयोगेन योगिनाम् (गीता 3।3) इति अधिकृताः  
-पूर्वं विभक्त-निष्ठाः अपि इह सर्व-शास्त्रार्थोपसंहार-प्रकरणे यथा विचार्यन्ते;  
-तथा साङ्ख्या अपि ज्ञान-निष्ठाः विचार्यन्ताम् इति।  
-न; तेषां मोहदुःख-निमित्तत्यागानुपपत्तेः।  
-न काय-क्लेश-निमित्तं दुःखं साङ्ख्याः आत्मनि पश्यन्ति; इच्छादीनां क्षेत्र-धर्मत्वेनैव दर्शितत्वात्।  
-अतः ते न काय-क्लेश-दुःख-भयात् कर्म परित्यजन्ति।  
-नापि ते कर्माणि आत्मनि पश्यन्ति; येन नियतं कर्म मोहात् परित्यजेयुः।  
-गुणानां कर्म नैव किञ्चित् करोमि इति हि ते संन्य्-अस्यन्ति।  
-सर्व-कर्माणि मनसा संन्य् अस्य (गीता 5।13) इत्य्-आदिभिः तत्त्व-विदः संन्यास-प्रकारः उक्तः।  
-तस्मात् ये अन्ये अधिकृताः कर्मणि अनात्म-विदः; येषां च मोह-निमित्तः  
-त्यागः संभवति काय-क्लेश-भयाच् च; ते एव तामसाः त्यागिनः राजसाश् च इति निन्द्यन्ते कर्मिणाम् अनात्म-ज्ञानां कर्म-फल-त्याग-स्तुत्य्-अर्थम् सर्वारम्भ-परित्यागी (गीता 14।25) मौनी संतुष्टो येन केनचित् (गीता 12।19)।  
-अनिकेतः स्थिर-मतिः (गीता 12।19) इति गुणातीत-लक्षणे च परमार्थ-संन्यासिनः विशेषितत्वात्।  
-वक्ष्यति च निष्ठा ज्ञानस्य या परा (गीता 18।50) इति।  
-तस्मात् ज्ञान-निष्ठाः संन्यासिनः न इह विवक्षिताः।  
-कर्म-फल-त्यागः एव सात्त्विकत्वेन गुणेन ताम-सत्वाद्य्-अपेक्षया संन्यासः उच्यते;  
-न मुख्यः सर्व-कर्म-संन्यासः॥  
-  
-सर्व-कर्म-संन्यासा-संभवे च न हि देह-भृता इति हेतु-वचनात् मुख्य एव इति चेत्; न हेतु-वचनस्य स्तुत्य्-अर्थत्वात्।  
-यथा त्यागाच्छान्तिरनन्तरम् (गीता 12।12) इति कर्म-फल-त्याग-स्तुतिर् एव यथोक्तानेक-पक्षानुष्ठानाशक्तिमन्तम् अर्जुनम् अज्ञं प्रति विधानात् तथा इदम् अपि न हि देह-भृता शक्यम् (गीता 18।11) इति कर्म-फल-त्याग-स्तुत्य्-अर्थम् न सर्व-कर्माणि मनसा संन्य् अस्य नैव कुर्वन्न कारयन्नास्ते इत्य् अस्य पक्षस्य अपवादः केनचित् दर्शयितुं शक्यः।  
-तस्मात् कर्मणि अधिकृतान् प्रत्येव एषः संन्यास-त्याग-विकल्पः।  
-ये तु परमार्थ-दर्शिनः साङ्ख्याः; तेषां ज्ञान-निष्ठायाम् एव  
-सर्व-कर्म-संन्यास-लक्षणायाम् अधिकारः; न अन्यत्र; इति न ते विकल्पार्हाः।  
-तच् च उपपादितम् अस्माभिः वेदाविनाशिनम् (गीता 2।21) इत्य् अस्मिन् प्रदेशे; तृतीयादौ च॥  
-तत्र एतेषु विकल्प-भेदेषु --,
-</details>
+॥18.3॥ --,**त्याज्यं** त्यक्तव्यं **दोषवत्** दोषः अस्य अस्तीति दोषवत्।   
+किं तत् **कर्म** बन्ध-हेतुत्वात् सर्वम् एव।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.3॥ --,**त्याज्यं** त्यक्तव्यं **दोषवत्** दोषः अस्य अस्तीति दोषवत्। किं तत् **कर्म** बन्धहेतुत्वात् सर्वमेव। अथवा; दोषः यथा रागादिः त्यज्यते; तथा त्याज्यम् **इति एके कर्म** प्राहुः **मनीषिणः** पण्डिताः साङ्ख्यादिदृष्टिम् आश्रिताः; अधिकृतानां कर्मिणामपि इति। तत्रैव **यज्ञदानतपःकर्म ऩ त्याज्यम् इति च अपरे**॥ कर्मिणः एव अधिकृताः; तान् अपेक्ष्य एते विकल्पाः; न तु ज्ञाननिष्ठान् व्युत्थायिनः संन्यासिनः अपेक्ष्य। ज्ञानयोगेन साङ्ख्यानां निष्ठा मया पुरा प्रोक्ता इति कर्माधिकारात् अपोद्धृताः ये; न तान् प्रति चिन्ता॥  
-  
-ननु कर्मयोगेन योगिनाम् (गीता 3।3) इति अधिकृताः पूर्वं विभक्तनिष्ठाः अपि इह सर्वशास्त्रार्थोपसंहारप्रकरणे यथा विचार्यन्ते; तथा साङ्ख्या अपि ज्ञाननिष्ठाः विचार्यन्ताम् इति। न; तेषां मोहदुःखनिमित्तत्यागानुपपत्तेः। न कायक्लेशनिमित्तं दुःखं साङ्ख्याः आत्मनि पश्यन्ति; इच्छादीनां क्षेत्रधर्मत्वेनैव दर्शितत्वात्। अतः ते न कायक्लेशदुःखभयात् कर्म परित्यजन्ति। नापि ते कर्माणि आत्मनि पश्यन्ति; येन नियतं कर्म मोहात् परित्यजेयुः। गुणानां कर्म नैव किञ्चित्करोमि इति हि ते संन्यस्यन्ति। सर्वकर्माणि मनसा संन्यस्य (गीता 5।13) इत्यादिभिः तत्त्वविदः संन्यासप्रकारः उक्तः। तस्मात् ये अन्ये अधिकृताः कर्मणि अनात्मविदः; येषां च मोहनिमित्तः त्यागः संभवति कायक्लेशभयाच्च; ते एव तामसाः त्यागिनः राजसाश्च इति निन्द्यन्ते कर्मिणाम् अनात्मज्ञानां कर्मफलत्यागस्तुत्यर्थम् सर्वारम्भपरित्यागी (गीता 14।25) मौनी संतुष्टो येन केनचित् (गीता 12।19)। अनिकेतः स्थिरमतिः (गीता 12।19) इति गुणातीतलक्षणे च परमार्थसंन्यासिनः विशेषितत्वात्। वक्ष्यति च निष्ठा ज्ञानस्य या परा (गीता 18।50) इति। तस्मात् ज्ञाननिष्ठाः संन्यासिनः न इह विवक्षिताः। कर्मफलत्यागः एव सात्त्विकत्वेन गुणेन तामसत्वाद्यपेक्षया संन्यासः उच्यते; न मुख्यः सर्वकर्मसंन्यासः॥  
-  
-सर्वकर्मसंन्यासासंभवे च न हि देहभृता इति हेतुवचनात् मुख्य एव इति चेत्; न हेतुवचनस्य स्तुत्यर्थत्वात्। यथा त्यागाच्छान्तिरनन्तरम् (गीता 12।12) इति कर्मफलत्यागस्तुतिरेव यथोक्तानेकपक्षानुष्ठानाशक्तिमन्तम् अर्जुनम् अज्ञं प्रति विधानात् तथा इदमपि न हि देहभृता शक्यम् (गीता 18।11) इति कर्मफलत्यागस्तुत्यर्थम् न सर्वकर्माणि मनसा संन्यस्य नैव कुर्वन्न कारयन्नास्ते इत्यस्य पक्षस्य अपवादः केनचित् दर्शयितुं शक्यः। तस्मात् कर्मणि अधिकृतान् प्रत्येव एषः संन्यासत्यागविकल्पः। ये तु परमार्थदर्शिनः साङ्ख्याः; तेषां ज्ञाननिष्ठायामेव सर्वकर्मसंन्यासलक्षणायाम् अधिकारः; न अन्यत्र; इति न ते विकल्पार्हाः। तच्च उपपादितम् अस्माभिः वेदाविनाशिनम् (गीता 2।21) इत्यस्मिन्प्रदेशे; तृतीयादौ च॥ तत्र एतेषु विकल्पभेदेषु --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.3 Eke, some; manisinah, learned ones, subscribing to the views of the
-Sankhyas and others; prahuh, say; that dosavat, beset with evil (as it
-is);-What is it;- karma, action, all actions, becuase they are the cause
-of bondage; tyajyam, should be given up even by those who are eligible
-for actions (rites and duties). Or, it (action) is to be given up
-dosavat, just as defects such as attachment etc. are renounced. Ca and,
-in that very context; apare, others; (say) that yajana-dana-tapah-karma,
-the practice of sacrifice, charity and auterity; na tyajyam, should not
-be given up. These alternatives are with regard to only those who are
-alified for action, but not with regard to the monks who are steadfast
-in Knowledge and have gone beyond the stages of life. This discussion is
-not concerned with those who are held to be outside the scope of
-eligibility for action in the assertion (by the Lord), 'The
-steadfastness in the Yoga of Knowledge by men of realization was spoken
-of by Me in the days of yore' (see 3.3). Objection: Well, just as those
-who are alified for rites and duties and who have their distinct
-steadfastness are being considered here in the chapter summarizing the
-entire scripture, though they have been dealt with earlier in
-'৷৷.through the Yoga of Action for the yogis' (3.3), similarly, let even
-the men of realization who are steadfast in Knowledge be considered
-here. Reply: No, because it is not logical that their renunciation
-should result from delusion and sorrow (cf. 7 and 8). The men of
-realization do not perceive in the Self the sorrows arising from
-physical torment; for it has been shown that desire etc. are attributes
-only of the field (body) (see 13.6). Therefore, they do not renounce
-action but of fear for physical trouble and pain. Nor do they perceive
-actions in the Self, on account of which they should give up obligatory
-duties out of delusion. In fact, they renounce with the conviction that
-'action belongs to the organs' (see 3.28); 'I certainly do not do
-anything' (see 5.8); for, the mode of renunciation of an enlightened
-person was shown in, '৷৷.having given up all actions mentally' (5.13).
-Therefore, those others who are alified for rites and duties, who are
-unelightened about the Self, and for whom renunciation is possible out
-of delusion and from fear of physical trouble, are alone condemned as
-persons who, being possessed of tamas and rajas, resort to renunciation.
-And this is done with a veiw to eulogizing the renunciation of the
-results of rites and duties by the unenlightened men of action. Besides,
-the men of renunciation in the real sense have been particularly pointed
-out in, 'who has renounced ever undertaking,' 'who is silent, content
-with anything, homeless, steadyminded' (12.16, 19), and also (while
-determining) the characteristics of one who has transcended the gunas
-(Chapter 14). The Lord will further say, '৷৷.which is the supreme
-consummation of Knowledge' (50). Therefore the monks steadfast in
-Knowledge are not intended to be spoken of here. It is only the
-abandoning of the results of action which, by virtue of its being imbued
-with the ality of sattva, is spoken of as sannyasa in contrast to the
-renunciation of actions which is possessed of tamas etc.; it is not
-sannyasa in the primary-sense-the renunciation of all actions.
-Objection: According to the reason shown in the text, 'Since it is not
-possible for one who holds on to a body to give up actions entirely'
-(11), may it not be argued that the actions entirely' (11), may it not
-be argued that the word sannyasa is certainly used in the primary sense
-because it is impossible to abandon all works; Reply: No, for the next
-adducing the reason is meant for eulogy. Just as, 'From renunciation
-immediately (follows) Peace' (12.12), is a mere eulogy of renunciation
-of the fruits of action, it having been enjoined on Arjuna who was
-unenlightened and incapable of undertaking the various alternatives
-(paths) as stated earlier, so also is this sentence, 'Since it is not
-possible for one who holds on to a body to give up actions entirely'
-(11), meant for eulogizing the renunciation of the resorts of all
-actions. No one can point an exception to the proposition that 'having
-given up all actions mentally, (the embodied man of self-control)
-continues happily৷৷.without doing or causing (others) to do anything at
-all' (see 5.13). Therefore these alternative veiws regarding sannyasa
-and tyaga are concerned only with those who are alified for rites and
-duties. But the enlightened ones who have realized the supreme Truth are
-competent only for steadfastness in Knowledge, which is characterized by
-renunciation of all actions; not for anything else. Hence, they do not
-come within the purview of the alternative veiws. Thus has this been
-pointed out by us in connection with the text, '৷৷.he who knows this One
-as indestructible৷৷.' (2.21) as also in the beginning of the third
-chapter.
+18.3 Eke, some; manisinah, learned ones, subscribing to the views of the Sankhyas and others; prahuh, say; that dosavat, beset with evil (as it is);-What is it;- karma, action, all actions, becuase they are the cause of bondage; tyajyam, should be given up even by those who are eligible for actions (rites and duties).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.3॥ कितने ही साङ्ख्यादि मतावलम्बी पण्डितजन कहते हैं कि जिसमें दोष हो
-वह दोषवत् है। वह क्या है कि बन्धनके हेतु होनेके कारण सभी कर्म दोषयुक्त
-हैं; इसलिये कर्म करनेवाले कर्माधिकारी मनुष्योंके लिये भी वे त्याज्य हैं;
-अथवा जैसे रागद्वेष आदि दोष त्यागे जाते हैं; वैसे ही समस्त कर्म भी
-त्याज्य हैं। इसी विषयमें दूसरे विद्वान कहते हैं कि यज्ञ; दान और तपरूप
-कर्म त्याग करनेयोग्य नहीं हैं। ये सब विकल्प; कर्म करनेवाले
-कर्माधिकारियोंको लक्ष्य करके ही किये गये हैं। समस्त भोगोंसे विरक्त
-ज्ञाननिष्ट; संन्यासियोंको लक्ष्य करके नहीं। ( अभिप्राय यह कि )
-साङ्ख्ययोगियोंकी निष्ठा ज्ञानयोगके द्वारा मैं पहले कह चुका हूँ इस प्रकार
-जो,( संन्यासी ) कर्माधिकारसे अलग कर दिये गये हैं उनके विषयमें यहाँ कोई
-विचार नहीं करना है। पू₀ -- कर्मयोगियोंकी निष्ठा कर्मयोगसे कही गयी है इस
-कथनसे जिनकी निष्ठाका विभाग पहले किया जा चुका है; उन कर्माधिकारियोंके
-सम्बन्धमें जिस प्रकार यहाँ गीताशास्त्रके उपसंहारप्रकरणमें फिर विचार किया
-जाता है; वैसे ही; साङ्ख्यनिष्ठावाले संन्यासियोंके विषयमें भी तो किया जाना
-उचित ही है। उ₀ -- नहीं; क्योंकि उनका त्याग मोह या दुःखके निमित्तसे
-होनेवाला नहीं हो सकता। ( भगवान्ने क्षेत्राध्यायमें ) इच्छा और द्वेष
-आदिको शरीरके ही धर्म बतलाया है इसलिये साङ्ख्यनिष्ठ संन्यासी शारीरिक
-पीड़ाके निमित्तसे होनेवाले दुःखोंको आत्मामें नहीं देखते। अतः वे शारीरिक
-क्लेशजन्य दुःखके भयसे कर्म नहीं छोड़ते। तथा वे आत्मामें कर्मोंका
-अस्तित्त्व भी नहीं देखते; जिससे कि उनके द्वारा मोहसे नियत कर्मोंका
-परित्याग किया जा सकता हो। सारे कर्म गुणोंके हैं; मैं कुछ भी नहीं करता
-ऐसा समझकर ही वे कर्मसंन्यास करते हैं; क्योंकि सब कर्मोंको मनसे त्यागकर
-इत्यादि वाक्योंद्वारा तत्त्वज्ञानियोंके संन्यासका प्रकार ( ऐसा ही )
-बतलाया गया है। अतः जो अन्य आत्मज्ञानरहित कर्माधिकारी मनुष्य हैं जिनके
-द्वारा मोहपूर्वक या शारीरिक क्लेशके भयसे कर्मोंका त्याग किया जाना सम्भव
-है; वे ही तामस और राजस त्यागी हैं। ऐसा कहकर; आत्मज्ञानरहित
-कर्माधिकारियोंके कर्मफलत्यागकी स्तुति करनेके लिये; उन राजसतामस
-त्यागियोंकी निन्दा की जाती है। क्योंकि सर्वारम्भपरित्यागी मौनी संतुष्टो
-येन केनचित् अनिकेतः स्थिरमतिः इत्यादि विशेषणोंसे ( बारहवें अध्यायमें )
-और गुणातीतके लक्षणोंमें भी यथार्थ संन्यासीको पृथक् करके कहा गया है;
-तथा,ज्ञानकी जो परानिष्ठा है इस प्रकरणमें भी यही बात कहेंगे; इसलिये यहाँ
-यह विवेचन ज्ञाननिष्ठ संन्यासियोंके विषयमें नहीं है। कर्मफलत्याग (
-रूपसंन्यास ) ही सात्त्विकतारूप गुणसे युक्त होनेके कारण यहाँ तामसराजस
-त्यागकी अपेक्षा गौणरूपसे संन्यास कहा जाता है। यह ( सात्त्विक त्याग )
-सर्वकर्मसंन्यासरूप मुख्य संन्यास नहीं,है। पू₀ -- न हि देहभृता इत्यादि
-हेतुयुक्त कथनसे यह पाया जाता है कि स्वरूपसे सर्वकर्मोंका संन्यास असम्भव
-है; अतः कर्मफलत्याग ही मुख्य संन्यास है। उ₀ -- यह कहना ठीक नहीं; क्योंकि
-यह हेतुयुक्त कथन कर्मफलत्यागकी स्तुतिके लिये है। जिस प्रकार पूर्वोक्त
-अनेक साधनोंका अनुष्ठान करनेमें असमर्थ और आत्मज्ञानरहित अर्जुनके लिये
-विहित होनेके कारण,त्यागाच्छान्तिरनन्तरम् यह कहना कर्मफलत्यागकी
-स्तुतिमात्र है। वैसे ही न हि देहभृता शक्यम् यह कहना भी कर्मफलत्यागकी
-स्तुतिके लिये ही है। क्योंकि सब कर्मोंको मनसे छो़ड़कर न करता हुआ और न
-कराता हुआ रहता है इस पक्षका अपवाद; किसीके द्वारा भी दिखलाया जाना सम्भव
-नहीं है। सुतरां यह संन्यास और त्यागसम्बन्धी विकल्प; कर्माधिकारियोंके
-विषयमें ही है। जो यथार्थ ज्ञानी साङ्ख्ययोगी हैं; उनका केवल
-सर्वकर्मसंन्यासरूप ज्ञाननिष्ठामें ही अधिकार है; अन्यत्र नहीं; अतः वे
-विकल्पके पात्र नहीं हैं। यही सिद्धान्त हमने वेदाविनाशिनम् इस श्लोककी
-व्याख्यामें और तीसरे अध्यायके आरम्भमें सिद्ध किया है।
+॥18.3॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.3॥ काम्यानि वर्जयित्वा नित्य-नैमित्तिकानि फलाभिलाषाद् ऋते
-कर्तव्यानीत्य् उक्तं पक्षं प्रतिपक्ष-निराशेन द्रढयितुं विप्रतिपत्तिम् आह --
-**त्याज्यम् इति।** कर्मणः सर्वस्य दोषवत्त्वे हेतुम् आह -- **बन्धेति।**
-दोषवद् इत्य् एतद् दृष्टान्तत्वेन व्याचष्टे -- **अथवेति।**
-कर्मण्य् अनधिकृतानाम् अकर्मिणाम् एव कर्म त्याज्यं कर्मिणां तत्-त्यागे
-प्रत्यवायाद् इत्याशङ्क्याह -- **अधिकृतानाम् इति।** नहि तेषामपि कर्म त्यजतां
-प्रत्यवायो हिंसादि-युक्तस्य कर्मणो ऽनुष्ठाने परं प्रत्यवायाद् इति भावः।
-साङ्ख्यादि-पक्ष-समाप्ताव् इति-शब्दः।  
-मीमांसक-पक्षम् आह -- **तत्रैवेति।**
-कर्माधिकृतेष्व् एवेति यावत्।  
-कर्म नित्यं नैमित्तिकं च।  
-काम्यानां
-कर्मणामित्य् आरभ्य श्लोकाभ्यां कर्मिणोऽकर्मिणोऽधिकृताननधिकृतांश्चापेक्ष्य
-दर्शित-विकल्पानां प्रवृत्तिर् इत्य् आशङ्क्याह -- **कर्मिण इति।**
-एव कार-व्यवच्छेद्यम् आह -- **नत्विति।** तद् एव स्फुटयति -- **ज्ञानेति।**
-कर्माधिकृतानां ज्ञाननिष्ठातो विभक्त-निष्ठावत्त्वेन पूर्वोक्तानाम् अपि
-शास्त्रार्थोपसंहारे पुनर्विचार्यत्ववज् ज्ञान-निष्ठानाम् अपि
-विचार्यत्वमत्राविरुद्धम् इति शङ्कते -- **नन्व् इति।** साङ्ख्यानां
-परमार्थ-ज्ञान-निष्ठानां नात्र विचार्यतेत्युत्तरम् आह -- **न तेषामिति।** ननु
-तेषामपि स्वात्मनि क्लेश-दुःखादि पश्यतां तद् अनुरोधेन
-राजस-कर्म-त्याग-सिद्धेर् विचार्यत्वं नेत्य् आह -- **न कायेति।** तत्र
-क्षेत्राध्यायोक्तं हेतूकरोति -- **इच्छादीनाम् इति।** स्वात्मनि
-साङ्ख्यादीनां क्लेशाद्य्-अप्रतीतौ फलितम् आह -- **अत इति।** ननु तेषां
-क्लेशाद्य-दर्शने ऽपि स्वात्मनि कर्माणि पश्यतां तत्त्यागो युक्तस् तेषां
-काय-क्लेशादि-करत्वान्नेत्याह -- **नापीति।** अज्ञानां
-मोह-माहात्म्यान् नियतम् अपि कर्म त्यक्तुं न तत्त्व-विदां स्वात्मनि
-कर्मादर्शनेन तत्-त्यागे हेत्व्-अभावाद् इति मत्वाह -- **मोहाद् इति।** कथं तर्हि
-तेषामात्मनि कर्माण्य् अपश्यतां प्राप्त्य्-अभावे तत् त्यागः संन्यासस्तत्राह --
-**गुणानाम् इति।** अविवेकप्राप्तानां कर्मणां त्यागस् तत्त्व-विदामित्य् उक्तं
-स्मारयन्नप्राप्तप्रतिषेधं प्रत्यादिशति -- **सर्वेति।**
-तत्त्व-विदामत्राविचार्यत्वे फलितम् आह -- **तस्माद् इति।** ये ऽनात्म-विदस्त
-एवेत्युत्तरत्र संबन्धः।  
-कर्मण्य् अधिकृतानाम् अनात्म-विदां कर्म-त्याग-संभावनां
-दर्शयति -- **येषां चेति।** तन्-निन्दा कुत्रोपयुक्तेत्याशङ्क्याह --
-**कर्मिणाम् इति।** किञ्च परमार्थ-संन्यासिनां प्रशस्यत्वोपलम्भान्न
-निन्दाविषयत्वमित्याह -- **सर्वेति।** किंचात्रापि सिद्धिं प्राप्तो
-यथेत्यादिना ज्ञान-निष्ठाया वक्ष्यमाणत्वात्  
-तद्वतां नेह,विचार्यतेत्याह --
-**वक्ष्यतीति।** कर्माधिकृतानामेवात्र विवक्षितत्वं न
-ज्ञान-निष्ठानामित्युपसंहरति -- **तस्माद् इति।** ननु संन्यास-शब्देन
-सर्व-कर्म-संन्यासस्य ग्राह्यत्वात्  
-तथा-विध-संन्यासिनाम् इह विवक्षितत्वं
-प्रतिभाति तत्राह -- **कर्मेति।** संन्यास-शब्देन मुख्यस्यैव संन्यासस्य
-ग्रहणं गौणमुख्ययोर् मुख्ये कार्य-संप्रत्ययाद् अन्यथा तदसंभवे
-हेतूक्ति-वैयर्थ्याद् अप्राप्त-प्रतिषेधाद् इति शङ्कते -- **सर्वेति।** नेदं
-हेतु-वचनं सर्व-कर्म-संन्यास-संभव-साधकं कर्म-फल-त्याग-स्तुति-परत्वाद् इति परिहरति --
-**नेत्यादिना।** एतद् एव दृष्टान्तेन स्पष्टयति -- **यथेति।** दृष्टान्ते ऽपि
-यथाश्रुतार्थत्वं किं न स्याद् इत्याशङ्क्याह -- **यथोक्तेति।** नहि
-फल-त्यागाद् एव ज्ञानं विना मुक्तिर् युक्ता
-मुक्तेर् ज्ञानैकाधीनत्व-साधक-श्रुति-स्मृतिविरोधादद्वेष्टेत्यादिना चानन्तरम् एव
-ज्ञान-साधन-विधानानर्थक्यादतस् त्याग-स्तुतिरेवात्र ग्राह्येत्यर्थः।
-दृष्टान्त-गतम् अर्थं दार्ष्टान्तिके योजयति -- **तथेति।**
-प्राग्-उक्त-पक्षापवाद-विवक्षया हेतूक्तेर्मुख्यार्थत्वम् एव किं न
-स्याद् इत्याशङ्क्य तद् अपवादे हेत्वभावान्मैवमित्याह -- **न** **सर्वेति।** न
-चेयम् एव हेतूक्तिस्तद्-अपवादिकान् यथा-सिद्धेर् उक्तत्वाद् इति भावः।
-मुख्य-संन्यासापवादा-संभवे संन्यास-त्याग-विकल्पस्य कथं सावकाशतेत्याशङ्क्याह
--- **तस्माद् इति।** ज्ञान-निष्ठान् प्रत्युक्त-विकल्पानुपपत्तौ कुत्र
-तेषामधिकारस्तत्राह -- **ये त्विति।** संन्यासिनां विकल्पानर्हत्वेन
-ज्ञान-निष्ठायाम् एवाधिकारस्य भूयःसु प्रदेशेषु साधितत्वान्न
-साधनीयत्वापेक्षेत्याह -- **तथेति।**
+॥18.3॥
+
+</details>
+
+</details>
+
+  
+अथवा; दोषः यथा रागादिः त्यज्यते; तथा त्याज्यम् **इति एके कर्म** प्राहुः **मनीषिणः** पण्डिताः साङ्ख्यादि-दृष्टिम् आश्रिताः; अधिकृतानां कर्मिणाम् अपि इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or, it (action) is to be given up dosavat, just as defects such as attachment etc. are renounced.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कितने ही साङ्ख्यादि मतावलम्बी पण्डितजन कहते हैं कि जिसमें दोष हो वह दोषवत् है। वह क्या है कि बन्धनके हेतु होनेके कारण सभी कर्म दोषयुक्त हैं; इसलिये कर्म करनेवाले कर्माधिकारी मनुष्योंके लिये भी वे त्याज्य हैं; अथवा जैसे रागद्वेष आदि दोष त्यागे जाते हैं; वैसे ही समस्त कर्म भी त्याज्य हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+काम्यानि वर्जयित्वा नित्य-नैमित्तिकानि फलाभिलाषाद् ऋते कर्तव्यानीत्य् उक्तं पक्षं प्रतिपक्ष-निराशेन द्रढयितुं विप्रतिपत्तिम् आह -- **त्याज्यम् इति।** कर्मणः सर्वस्य दोषवत्त्वे हेतुम् आह -- **बन्धेति।** दोषवद् इत्य् एतद् दृष्टान्तत्वेन व्याचष्टे -- **अथवेति।**
+
+</details>
+
+</details>
+
+  
+तत्रैव **यज्ञ-दान-तपः-कर्म ऩ त्याज्यम् इति च अपरे**॥   
+कर्मिणः एव अधिकृताः; तान् अपेक्ष्य एते विकल्पाः; न तु ज्ञान-निष्ठान् व्युत्थायिनः संन्यासिनः अपेक्ष्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Ca and, in that very context; apare, others; (say) that yajana-dana-tapah-karma, the practice of sacrifice, charity and auterity; na tyajyam, should not be given up. These alternatives are with regard to only those who are alified for action, but not with regard to the monks who are steadfast in Knowledge and have gone beyond the stages of life. This discussion is not concerned with those who are held to be outside the scope of eligibility for action in the assertion (by the Lord), 'The steadfastness in the Yoga of Knowledge by men of realization was spoken of by Me in the days of yore' (see 3.3).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसी विषयमें दूसरे विद्वान कहते हैं कि यज्ञ; दान और तपरूप कर्म त्याग करनेयोग्य नहीं हैं। ये सब विकल्प; कर्म करनेवाले कर्माधिकारियोंको लक्ष्य करके ही किये गये हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मण्य् अनधिकृतानाम् अकर्मिणाम् एव कर्म त्याज्यं कर्मिणां तत्-त्यागे प्रत्यवायाद् इत्याशङ्क्याह -- **अधिकृतानाम् इति।** नहि तेषामपि कर्म त्यजतां प्रत्यवायो हिंसादि-युक्तस्य कर्मणो ऽनुष्ठाने परं प्रत्यवायाद् इति भावः। साङ्ख्यादि-पक्ष-समाप्ताव् इति-शब्दः। मीमांसक-पक्षम् आह -- **तत्रैवेति।**
+
+</details>
+
+</details>
+
+  
+ज्ञान-योगेन साङ्ख्यानां निष्ठा मया पुरा प्रोक्ता  
+इति कर्माधिकारात् अपोद्धृताः ये; न तान् प्रति चिन्ता॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Well, just as those who are alified for rites and duties and who have their distinct steadfastness are being considered here in the chapter summarizing the entire scripture, though they have been dealt with earlier in '৷৷.through the Yoga of Action for the yogis' (3.3), similarly, let even the men of realization who are steadfast in Knowledge be considered here.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+समस्त भोगोंसे विरक्त ज्ञाननिष्ट; संन्यासियोंको लक्ष्य करके नहीं। ( अभिप्राय यह कि ) साङ्ख्ययोगियोंकी निष्ठा ज्ञानयोगके द्वारा मैं पहले कह चुका हूँ इस प्रकार जो,( संन्यासी ) कर्माधिकारसे अलग कर दिये गये हैं उनके विषयमें यहाँ कोई विचार नहीं करना है। पू₀ -- कर्मयोगियोंकी निष्ठा कर्मयोगसे कही गयी है इस कथनसे जिनकी निष्ठाका विभाग पहले किया जा चुका है; उन कर्माधिकारियोंके सम्बन्धमें जिस प्रकार यहाँ गीताशास्त्रके उपसंहारप्रकरणमें फिर विचार किया जाता है; वैसे ही; साङ्ख्यनिष्ठावाले संन्यासियोंके विषयमें भी तो किया जाना उचित ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्माधिकृतेष्व् एवेति यावत्। कर्म नित्यं नैमित्तिकं च। काम्यानां कर्मणामित्य् आरभ्य श्लोकाभ्यां कर्मिणोऽकर्मिणोऽधिकृताननधिकृतांश्चापेक्ष्य दर्शित-विकल्पानां प्रवृत्तिर् इत्य् आशङ्क्याह -- **कर्मिण इति।**
+
+</details>
+
+</details>
+
+  
+  
+ननु कर्मयोगेन योगिनाम् (गीता 3।3) इति अधिकृताः  
+पूर्वं विभक्त-निष्ठाः अपि इह सर्व-शास्त्रार्थोपसंहार-प्रकरणे यथा विचार्यन्ते;  
+तथा साङ्ख्या अपि ज्ञान-निष्ठाः विचार्यन्ताम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Reply: No, because it is not logical that their renunciation should result from delusion and sorrow (cf. 7 and 8). The men of realization do not perceive in the Self the sorrows arising from physical torment; for it has been shown that desire etc. are attributes only of the field (body) (see 13.6).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ -- नहीं; क्योंकि उनका त्याग मोह या दुःखके निमित्तसे होनेवाला नहीं हो सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एव कार-व्यवच्छेद्यम् आह -- **नत्विति।** तद् एव स्फुटयति -- **ज्ञानेति।** कर्माधिकृतानां ज्ञाननिष्ठातो विभक्त-निष्ठावत्त्वेन पूर्वोक्तानाम् अपि शास्त्रार्थोपसंहारे पुनर्विचार्यत्ववज् ज्ञान-निष्ठानाम् अपि विचार्यत्वमत्राविरुद्धम् इति शङ्कते -- **नन्व् इति।** साङ्ख्यानां परमार्थ-ज्ञान-निष्ठानां नात्र विचार्यतेत्युत्तरम् आह -- **न तेषामिति।**
+
+</details>
+
+</details>
+
+  
+न; तेषां मोहदुःख-निमित्तत्यागानुपपत्तेः।   
+न काय-क्लेश-निमित्तं दुःखं साङ्ख्याः आत्मनि पश्यन्ति; इच्छादीनां क्षेत्र-धर्मत्वेनैव दर्शितत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, they do not renounce action but of fear for physical trouble and pain. Nor do they perceive actions in the Self, on account of which they should give up obligatory duties out of delusion.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( भगवान्ने क्षेत्राध्यायमें ) इच्छा और द्वेष आदिको शरीरके ही धर्म बतलाया है इसलिये साङ्ख्यनिष्ठ संन्यासी शारीरिक पीड़ाके निमित्तसे होनेवाले दुःखोंको आत्मामें नहीं देखते।
+
+</details>
+
+</details>
+
+  
+अतः ते न काय-क्लेश-दुःख-भयात् कर्म परित्यजन्ति।   
+नापि ते कर्माणि आत्मनि पश्यन्ति; येन नियतं कर्म मोहात् परित्यजेयुः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः वे शारीरिक क्लेशजन्य दुःखके भयसे कर्म नहीं छोड़ते। तथा वे आत्मामें कर्मोंका अस्तित्त्व भी नहीं देखते; जिससे कि उनके द्वारा मोहसे नियत कर्मोंका परित्याग किया जा सकता हो।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु तेषामपि स्वात्मनि क्लेश-दुःखादि पश्यतां तद् अनुरोधेन राजस-कर्म-त्याग-सिद्धेर् विचार्यत्वं नेत्य् आह -- **न कायेति।**
+
+</details>
+
+</details>
+
+  
+गुणानां कर्म नैव किञ्चित् करोमि इति हि ते संन्य्-अस्यन्ति।   
+सर्व-कर्माणि मनसा संन्य् अस्य (गीता 5।13) इत्य्-आदिभिः तत्त्व-विदः संन्यास-प्रकारः उक्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In fact, they renounce with the conviction that 'action belongs to the organs' (see 3.28); 'I certainly do not do anything' (see 5.8); for, the mode of renunciation of an enlightened person was shown in, '৷৷.having given up all actions mentally' (5.13). Therefore, those others who are alified for rites and duties, who are unelightened about the Self, and for whom renunciation is possible out of delusion and from fear of physical trouble, are alone condemned as persons who, being possessed of tamas and rajas, resort to renunciation. And this is done with a veiw to eulogizing the renunciation of the results of rites and duties by the unenlightened men of action.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सारे कर्म गुणोंके हैं; मैं कुछ भी नहीं करता ऐसा समझकर ही वे कर्मसंन्यास करते हैं; क्योंकि सब कर्मोंको मनसे त्यागकर इत्यादि वाक्योंद्वारा तत्त्वज्ञानियोंके संन्यासका प्रकार ( ऐसा ही ) बतलाया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र क्षेत्राध्यायोक्तं हेतूकरोति -- **इच्छादीनाम् इति।** स्वात्मनि साङ्ख्यादीनां क्लेशाद्य्-अप्रतीतौ फलितम् आह -- **अत इति।** ननु तेषां क्लेशाद्य-दर्शने ऽपि स्वात्मनि कर्माणि पश्यतां तत्त्यागो युक्तस् तेषां काय-क्लेशादि-करत्वान्नेत्याह -- **नापीति।** अज्ञानां मोह-माहात्म्यान् नियतम् अपि कर्म त्यक्तुं न तत्त्व-विदां स्वात्मनि कर्मादर्शनेन तत्-त्यागे हेत्व्-अभावाद् इति मत्वाह -- **मोहाद् इति।** कथं तर्हि तेषामात्मनि कर्माण्य् अपश्यतां प्राप्त्य्-अभावे तत् त्यागः संन्यासस्तत्राह -- **गुणानाम् इति।** अविवेकप्राप्तानां कर्मणां त्यागस् तत्त्व-विदामित्य् उक्तं स्मारयन्नप्राप्तप्रतिषेधं प्रत्यादिशति -- **सर्वेति।** तत्त्व-विदामत्राविचार्यत्वे फलितम् आह -- **तस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+तस्मात् ये अन्ये अधिकृताः कर्मणि अनात्म-विदः; येषां च मोह-निमित्तः  
+त्यागः संभवति काय-क्लेश-भयाच् च; ते एव तामसाः त्यागिनः राजसाश् च इति निन्द्यन्ते कर्मिणाम् अनात्म-ज्ञानां कर्म-फल-त्याग-स्तुत्य्-अर्थम् सर्वारम्भ-परित्यागी (गीता 14।25) मौनी संतुष्टो येन केनचित् (गीता 12।19)।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides, the men of renunciation in the real sense have been particularly pointed out in, 'who has renounced ever undertaking,' 'who is silent, content with anything, homeless, steadyminded' (12.16, 19), and also (while determining) the characteristics of one who has transcended the gunas (Chapter 14).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः जो अन्य आत्मज्ञानरहित कर्माधिकारी मनुष्य हैं जिनके द्वारा मोहपूर्वक या शारीरिक क्लेशके भयसे कर्मोंका त्याग किया जाना सम्भव है; वे ही तामस और राजस त्यागी हैं। ऐसा कहकर; आत्मज्ञानरहित कर्माधिकारियोंके कर्मफलत्यागकी स्तुति करनेके लिये; उन राजसतामस त्यागियोंकी निन्दा की जाती है। क्योंकि सर्वारम्भपरित्यागी मौनी संतुष्टो येन केनचित् अनिकेतः स्थिरमतिः इत्यादि विशेषणोंसे ( बारहवें अध्यायमें ) और गुणातीतके लक्षणोंमें भी यथार्थ संन्यासीको पृथक् करके कहा गया है; तथा,ज्ञानकी जो परानिष्ठा है इस प्रकरणमें भी यही बात कहेंगे; इसलिये यहाँ यह विवेचन ज्ञाननिष्ठ संन्यासियोंके विषयमें नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ये ऽनात्म-विदस्त एवेत्युत्तरत्र संबन्धः। कर्मण्य् अधिकृतानाम् अनात्म-विदां कर्म-त्याग-संभावनां दर्शयति -- **येषां चेति।** तन्-निन्दा कुत्रोपयुक्तेत्याशङ्क्याह -- **कर्मिणाम् इति।**
+
+</details>
+
+</details>
+
+  
+अनिकेतः स्थिर-मतिः (गीता 12।19) इति गुणातीत-लक्षणे च परमार्थ-संन्यासिनः विशेषितत्वात्।   
+वक्ष्यति च निष्ठा ज्ञानस्य या परा (गीता 18।50) इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The Lord will further say, '৷৷.which is the supreme consummation of Knowledge' (50). Therefore the monks steadfast in Knowledge are not intended to be spoken of here.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कर्मफलत्याग ( रूपसंन्यास ) ही सात्त्विकतारूप गुणसे युक्त होनेके कारण यहाँ तामसराजस त्यागकी अपेक्षा गौणरूपसे संन्यास कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किञ्च परमार्थ-संन्यासिनां प्रशस्यत्वोपलम्भान्न निन्दाविषयत्वमित्याह -- **सर्वेति।** किंचात्रापि सिद्धिं प्राप्तो यथेत्यादिना ज्ञान-निष्ठाया वक्ष्यमाणत्वात्  
+तद्वतां नेह,विचार्यतेत्याह -- **वक्ष्यतीति।** कर्माधिकृतानामेवात्र विवक्षितत्वं न ज्ञान-निष्ठानामित्युपसंहरति -- **तस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+तस्मात् ज्ञान-निष्ठाः संन्यासिनः न इह विवक्षिताः।   
+कर्म-फल-त्यागः एव सात्त्विकत्वेन गुणेन ताम-सत्वाद्य्-अपेक्षया संन्यासः उच्यते;  
+न मुख्यः सर्व-कर्म-संन्यासः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It is only the abandoning of the results of action which, by virtue of its being imbued with the ality of sattva, is spoken of as sannyasa in contrast to the renunciation of actions which is possessed of tamas etc.; it is not sannyasa in the primary-sense-the renunciation of all actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह ( सात्त्विक त्याग ) सर्वकर्मसंन्यासरूप मुख्य संन्यास नहीं,है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु संन्यास-शब्देन सर्व-कर्म-संन्यासस्य ग्राह्यत्वात्  
+तथा-विध-संन्यासिनाम् इह विवक्षितत्वं प्रतिभाति तत्राह -- **कर्मेति।**
+
+</details>
+
+</details>
+
+  
+  
+सर्व-कर्म-संन्यासा-संभवे च न हि देह-भृता इति हेतु-वचनात् मुख्य एव इति चेत्; न हेतु-वचनस्य स्तुत्य्-अर्थत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू₀ -- न हि देहभृता इत्यादि हेतुयुक्त कथनसे यह पाया जाता है कि स्वरूपसे सर्वकर्मोंका संन्यास असम्भव है; अतः कर्मफलत्याग ही मुख्य संन्यास है। उ₀ -- यह कहना ठीक नहीं; क्योंकि यह हेतुयुक्त कथन कर्मफलत्यागकी स्तुतिके लिये है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संन्यास-शब्देन मुख्यस्यैव संन्यासस्य ग्रहणं गौणमुख्ययोर् मुख्ये कार्य-संप्रत्ययाद् अन्यथा तदसंभवे हेतूक्ति-वैयर्थ्याद् अप्राप्त-प्रतिषेधाद् इति शङ्कते -- **सर्वेति।** नेदं हेतु-वचनं सर्व-कर्म-संन्यास-संभव-साधकं कर्म-फल-त्याग-स्तुति-परत्वाद् इति परिहरति -- **नेत्यादिना।** एतद् एव दृष्टान्तेन स्पष्टयति -- **यथेति।**
+
+</details>
+
+</details>
+
+  
+यथा त्यागाच्छान्तिरनन्तरम् (गीता 12।12) इति कर्म-फल-त्याग-स्तुतिर् एव यथोक्तानेक-पक्षानुष्ठानाशक्तिमन्तम् अर्जुनम् अज्ञं प्रति विधानात् तथा इदम् अपि न हि देह-भृता शक्यम् (गीता 18।11) इति कर्म-फल-त्याग-स्तुत्य्-अर्थम् न सर्व-कर्माणि मनसा संन्य् अस्य नैव कुर्वन्न कारयन्नास्ते इत्य् अस्य पक्षस्य अपवादः केनचित् दर्शयितुं शक्यः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: According to the reason shown in the text, 'Since it is not possible for one who holds on to a body to give up actions entirely' (11), may it not be argued that the actions entirely' (11), may it not be argued that the word sannyasa is certainly used in the primary sense because it is impossible to abandon all works; Reply: No, for the next adducing the reason is meant for eulogy. Just as, 'From renunciation immediately (follows) Peace' (12.12), is a mere eulogy of renunciation of the fruits of action, it having been enjoined on Arjuna who was unenlightened and incapable of undertaking the various alternatives (paths) as stated earlier, so also is this sentence, 'Since it is not possible for one who holds on to a body to give up actions entirely' (11), meant for eulogizing the renunciation of the resorts of all actions. No one can point an exception to the proposition that 'having given up all actions mentally, (the embodied man of self-control) continues happily৷৷.without doing or causing (others) to do anything at all' (see 5.13). Therefore these alternative veiws regarding sannyasa and tyaga are concerned only with those who are alified for rites and duties.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिस प्रकार पूर्वोक्त अनेक साधनोंका अनुष्ठान करनेमें असमर्थ और आत्मज्ञानरहित अर्जुनके लिये विहित होनेके कारण,त्यागाच्छान्तिरनन्तरम् यह कहना कर्मफलत्यागकी स्तुतिमात्र है। वैसे ही न हि देहभृता शक्यम् यह कहना भी कर्मफलत्यागकी स्तुतिके लिये ही है। क्योंकि सब कर्मोंको मनसे छो़ड़कर न करता हुआ और न कराता हुआ रहता है इस पक्षका अपवाद; किसीके द्वारा भी दिखलाया जाना सम्भव नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टान्ते ऽपि यथाश्रुतार्थत्वं किं न स्याद् इत्याशङ्क्याह -- **यथोक्तेति।** नहि फल-त्यागाद् एव ज्ञानं विना मुक्तिर् युक्ता मुक्तेर् ज्ञानैकाधीनत्व-साधक-श्रुति-स्मृतिविरोधादद्वेष्टेत्यादिना चानन्तरम् एव ज्ञान-साधन-विधानानर्थक्यादतस् त्याग-स्तुतिरेवात्र ग्राह्येत्यर्थः। दृष्टान्त-गतम् अर्थं दार्ष्टान्तिके योजयति -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+तस्मात् कर्मणि अधिकृतान् प्रत्येव एषः संन्यास-त्याग-विकल्पः।   
+ये तु परमार्थ-दर्शिनः साङ्ख्याः; तेषां ज्ञान-निष्ठायाम् एव  
+सर्व-कर्म-संन्यास-लक्षणायाम् अधिकारः; न अन्यत्र; इति न ते विकल्पार्हाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But the enlightened ones who have realized the supreme Truth are competent only for steadfastness in Knowledge, which is characterized by renunciation of all actions; not for anything else. Hence, they do not come within the purview of the alternative veiws.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह संन्यास और त्यागसम्बन्धी विकल्प; कर्माधिकारियोंके विषयमें ही है। जो यथार्थ ज्ञानी साङ्ख्ययोगी हैं; उनका केवल सर्वकर्मसंन्यासरूप ज्ञाननिष्ठामें ही अधिकार है; अन्यत्र नहीं; अतः वे विकल्पके पात्र नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्राग्-उक्त-पक्षापवाद-विवक्षया हेतूक्तेर्मुख्यार्थत्वम् एव किं न स्याद् इत्याशङ्क्य तद् अपवादे हेत्वभावान्मैवमित्याह -- **न** **सर्वेति।** न चेयम् एव हेतूक्तिस्तद्-अपवादिकान् यथा-सिद्धेर् उक्तत्वाद् इति भावः। मुख्य-संन्यासापवादा-संभवे संन्यास-त्याग-विकल्पस्य कथं सावकाशतेत्याशङ्क्याह -- **तस्माद् इति।** ज्ञान-निष्ठान् प्रत्युक्त-विकल्पानुपपत्तौ कुत्र तेषामधिकारस्तत्राह -- **ये त्विति।** संन्यासिनां विकल्पानर्हत्वेन ज्ञान-निष्ठायाम् एवाधिकारस्य भूयःसु प्रदेशेषु साधितत्वान्न साधनीयत्वापेक्षेत्याह -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+तच् च उपपादितम् अस्माभिः वेदाविनाशिनम् (गीता 2।21) इत्य् अस्मिन् प्रदेशे; तृतीयादौ च॥   
+तत्र एतेषु विकल्प-भेदेषु --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus has this been pointed out by us in connection with the text, '৷৷.he who knows this One as indestructible৷৷.' (2.21) as also in the beginning of the third chapter.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यही सिद्धान्त हमने वेदाविनाशिनम् इस श्लोककी व्याख्यामें और तीसरे अध्यायके आरम्भमें सिद्ध किया है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -471,5 +605,4 @@ That action should be abandoned as an evil, some philosophers declare; while oth
 ऽसर्व-कर्माणि मनसा संन्यस्यऽ ऽनैव कुर्वन्न कारयन्ऽ  
 ऽसर्वारम्भ-परित्यागीऽ ऽगुणातीतःऽ इत्य्-आदिना परमार्थ-सांख्यानां संन्यासिनां विशेषितत्वाज् ज्ञान-निष्ठाः संन्यासिनो नेह विचारम् अर्हन्ति ।  
 तेषां संन्यासिनां विकल्पानर्हत्वमर्थादुपन्स्य विकल्पभेदेषु स्वमतमुपन्यस्यति—
-</details>
 </details>

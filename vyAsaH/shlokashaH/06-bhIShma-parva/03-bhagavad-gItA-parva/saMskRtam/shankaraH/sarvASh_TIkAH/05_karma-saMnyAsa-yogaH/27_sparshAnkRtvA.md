@@ -6,74 +6,115 @@ title = "27 स्पर्शान्कृत्वा"
 
 ॥5.27 5.28॥ **स्पर्शान्** शब्दादीन् **कृत्वा बहिः बाह्यान्** श्रोत्रादि-द्वारेण अन्तः बुद्धौ प्रवेशिताः शब्दादयः विषयाः  
 तान् अचिन्तयतः शब्दादयो बाह्या बहिरेव कृताः भवन्ति  
-तान् एवं बहिः कृत्वा **चक्षुश्चैव अन्तरे भ्रुवोः** कृत्वा इति अनुषज्यते।  
-तथा **प्राणापानौ नासाभ्यन्तरचारिणौ समौ कृत्वा  
-यतेन्द्रिय-मनो-बुद्धिः** यतानि संयतानि इन्द्रियाणि मनः बुद्धिश् च यस्य सः यतेन्द्रिय-मनो-बुद्धिः मननात् **मुनिः** संन्यासी **मोक्ष-परायणः**  
-एवं देह-संस्थानात् मोक्ष-परायणः मोक्ष एव परम् अयनं परा गतिः यस्य सः अयं मोक्ष-परायणो मुनिः भवेत्।  
-**विगतेच्छाभय-क्रोधः** इच्छा च भयं च क्रोधश् च इच्छाभय-क्रोधाः  
-ते विगताः यस्मात् सः विगतेच्छाभय-क्रोधः **  
-यः** एवं वर्तते **सदा** संन्यासी **मुक्त एव सः** न तस्य मोक्षायान्यः कर्तव्यो ऽस्ति॥  
-एवं समाहित-चित्तेन किं विज्ञेयम् इति उच्यते **  
-भोक्तारं** यज्ञ-तपसां यज्ञानां तपसां च कर्तृ-रूपेण देवतारूपेण च **सर्व-लोक-महेश्वरं** सर्वेषां लोकानां महान्तम् ईश्वरं **सुहृदं** **सर्व-भूतानां** सर्व-प्राणिनां प्रत्य्-उपकार-निरपेक्षतया उपकारिणं सर्व-भूतानां हृदयेशयं सर्व-कर्म-फलाध्यक्षं  
-सर्व-प्रत्यय-साक्षिणं मां नारायणं **ज्ञात्वा  
-शान्तिं** सर्व-संसारोपरतिम् **ऋच्छति** प्राप्नोति॥  
-इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
-  
-पञ्चमो ऽध्यायः॥
-</details>
+तान् एवं बहिः कृत्वा **चक्षुश्चैव अन्तरे भ्रुवोः** कृत्वा इति अनुषज्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥5.27 5.28॥ **स्पर्शान्** शब्दादीन् **कृत्वा बहिः बाह्यान्** श्रोत्रादिद्वारेण अन्तः बुद्धौ प्रवेशिताः शब्दादयः विषयाः तान् अचिन्तयतः शब्दादयो बाह्या बहिरेव कृताः भवन्ति तान् एवं बहिः कृत्वा **चक्षुश्चैव अन्तरे भ्रुवोः** कृत्वा इति अनुषज्यते। तथा **प्राणापानौ नासाभ्यन्तरचारिणौ समौ कृत्वा यतेन्द्रियमनोबुद्धिः** यतानि संयतानि इन्द्रियाणि मनः बुद्धिश्च यस्य सः यतेन्द्रियमनोबुद्धिः मननात् **मुनिः** संन्यासी **मोक्षपरायणः** एवं देहसंस्थानात् मोक्षपरायणः मोक्ष एव परम् अयनं परा गतिः यस्य सः अयं मोक्षपरायणो मुनिः भवेत्। **विगतेच्छाभयक्रोधः** इच्छा च भयं च क्रोधश्च इच्छाभयक्रोधाः ते विगताः यस्मात् सः विगतेच्छाभयक्रोधः **यः** एवं वर्तते **सदा** संन्यासी **मुक्त एव सः** न तस्य मोक्षायान्यः कर्तव्योऽस्ति॥ एवं समाहितचित्तेन किं विज्ञेयम् इति उच्यते **भोक्तारं** यज्ञतपसां यज्ञानां तपसां च कर्तृरूपेण देवतारूपेण च **सर्वलोकमहेश्वरं** सर्वेषां लोकानां महान्तम् ईश्वरं **सुहृदं** **सर्वभूतानां** सर्वप्राणिनां प्रत्युपकारनिरपेक्षतया उपकारिणं सर्वभूतानां हृदयेशयं सर्वकर्मफलाध्यक्षं सर्वप्रत्ययसाक्षिणं मां नारायणं **ज्ञात्वा शान्तिं** सर्वसंसारोपरतिम् **ऋच्छति** प्राप्नोति॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्यश्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-पञ्चमोऽध्यायः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-5.27 Krtva, keeping; bahyan, the external; sparsan, objects-sound etc.;
-bahih, outside: To one who does not pay attention to the external
-objects like sound etc., brought to the intellect through the ear etc.,
-the objects become verily kept outside. Having kept them out in this
-way, and (keeping) the caksuh, eyes; antare, at the juncture; bhruvoh,
-of the eye-brows (-the word 'keeping' has to be supplied-); and
-similarly, samau krtva, making eal; prana-apanau, the outgoing and the
-incoming breaths; nasa-abhyantara-carinau, that move through the
-nostrils; munih, the contemplative-derived (from the root man) in the
-sense of contemplating-, the monk; yata-indriya-mano-buddhih, who has
-control over his organs, mind and intellect; should be moksa-para-yanah,
-fully intent on Liberation-keeping his body is such a posture, the
-contemplative should have Liberation itself as the supreme Goal. He
-should be vigata-iccha-bhaya-krodhah, free from desire, fear and anger.
-The monk yah, who; sada, ever remains thus; sah, he; is muktah yah,
-who;sada, ever remains thus; sah, he; is muktah, ever, verily free. He
-has no other Liberation to seek after. What is there to be realized by
-one who has his mind thus concentrated; The answer this is beig stated:
+5.27 Krtva, keeping; bahyan, the external; sparsan, objects-sound etc.; bahih, outside: To one who does not pay attention to the external objects like sound etc., brought to the intellect through the ear etc., the objects become verily kept outside.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.27॥ अब सम्यक् ज्ञानके अन्तरङ्ग साधनरूप ध्यानयोगको विस्तारपूर्वक
-कहूँगा यह विचारकर उस ध्यानयोगके सूत्रस्थानीय श्लोकोंका उपदेश करते हैं
-शब्दादि बाह्य विषयोंको बाहर करके यानी जो शब्दादि विषय श्रोत्रादि
-इन्द्रियोंद्वारा अन्तःकरणके भीतर प्रविष्ट कर लिये गये हैं उनका चिन्तन न
-करना ही बाह्य विषयोंको निकाल बाहर करना है इस प्रकार उनको बाहर करके एवं
-दोनों नेत्रों ( की दृष्टि ) को भृकुटिके मध्यस्थानमें स्थित करके तथा
-नासिका ( और कण्ठादि आभ्यन्तर भागों ) के भीतर विचरनेवाले प्राण और अपानको
-समान करके।
+॥5.27॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.27॥ वृत्तमनूद्योत्तरश्लोक-त्रयस्य तात्पर्यार्थम् आह **सम्यग्-दर्शनेति।**
-**ईश्वरार्पित-सर्वभावेनेति।** भगवति परस्मिन्नीश्वरे समर्पितः सर्वेषां
-देहेन्द्रिय-मनसां भावश्चेष्टाविशेषो न क्वचिद् अपि बहिस्तेषां
-व्यापारस्तेनेत्य् अर्थः।  
-कर्मयोगस्य तत्-फलस्य चाभिधानानन्तरमित्य् अथ-शब्दार्थः।
-स्वतो बाह्यानां विषयाणां कुतो बहिष्करणमित्याशङ्क्याह **श्रोत्रादीति।**
+॥5.27॥
+
+</details>
+
+</details>
+
+  
+तथा **प्राणापानौ नासाभ्यन्तरचारिणौ समौ कृत्वा  
+यतेन्द्रिय-मनो-बुद्धिः** यतानि संयतानि इन्द्रियाणि मनः बुद्धिश् च यस्य सः यतेन्द्रिय-मनो-बुद्धिः मननात् **मुनिः** संन्यासी **मोक्ष-परायणः**  
+एवं देह-संस्थानात् मोक्ष-परायणः मोक्ष एव परम् अयनं परा गतिः यस्य सः अयं मोक्ष-परायणो मुनिः भवेत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Having kept them out in this way, and (keeping) the caksuh, eyes; antare, at the juncture; bhruvoh, of the eye-brows (-the word 'keeping' has to be supplied-); and similarly, samau krtva, making eal; prana-apanau, the outgoing and the incoming breaths; nasa-abhyantara-carinau, that move through the nostrils; munih, the contemplative-derived (from the root man) in the sense of contemplating-, the monk; yata-indriya-mano-buddhih, who has control over his organs, mind and intellect; should be moksa-para-yanah, fully intent on Liberation-keeping his body is such a posture, the contemplative should have Liberation itself as the supreme Goal.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वृत्तमनूद्योत्तरश्लोक-त्रयस्य तात्पर्यार्थम् आह **सम्यग्-दर्शनेति।** **ईश्वरार्पित-सर्वभावेनेति।**
+
+</details>
+
+</details>
+
+  
+**विगतेच्छाभय-क्रोधः** इच्छा च भयं च क्रोधश् च इच्छाभय-क्रोधाः  
+ते विगताः यस्मात् सः विगतेच्छाभय-क्रोधः **  
+यः** एवं वर्तते **सदा** संन्यासी **मुक्त एव सः** न तस्य मोक्षायान्यः कर्तव्यो ऽस्ति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+He should be vigata-iccha-bhaya-krodhah, free from desire, fear and anger. The monk yah, who; sada, ever remains thus; sah, he; is muktah yah, who;sada, ever remains thus; sah, he; is muktah, ever, verily free.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवति परस्मिन्नीश्वरे समर्पितः सर्वेषां देहेन्द्रिय-मनसां भावश्चेष्टाविशेषो न क्वचिद् अपि बहिस्तेषां व्यापारस्तेनेत्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+एवं समाहित-चित्तेन किं विज्ञेयम् इति उच्यते **  
+भोक्तारं** यज्ञ-तपसां यज्ञानां तपसां च कर्तृ-रूपेण देवतारूपेण च **सर्व-लोक-महेश्वरं** सर्वेषां लोकानां महान्तम् ईश्वरं **सुहृदं** **सर्व-भूतानां** सर्व-प्राणिनां प्रत्य्-उपकार-निरपेक्षतया उपकारिणं सर्व-भूतानां हृदयेशयं सर्व-कर्म-फलाध्यक्षं  
+सर्व-प्रत्यय-साक्षिणं मां नारायणं **ज्ञात्वा  
+शान्तिं** सर्व-संसारोपरतिम् **ऋच्छति** प्राप्नोति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+He has no other Liberation to seek after. What is there to be realized by one who has his mind thus concentrated; The answer this is beig stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अब सम्यक् ज्ञानके अन्तरङ्ग साधनरूप ध्यानयोगको विस्तारपूर्वक कहूँगा यह विचारकर उस ध्यानयोगके सूत्रस्थानीय श्लोकोंका उपदेश करते हैं शब्दादि बाह्य विषयोंको बाहर करके यानी जो शब्दादि विषय श्रोत्रादि इन्द्रियोंद्वारा अन्तःकरणके भीतर प्रविष्ट कर लिये गये हैं उनका चिन्तन न करना ही बाह्य विषयोंको निकाल बाहर करना है इस प्रकार उनको बाहर करके एवं दोनों नेत्रों ( की दृष्टि ) को भृकुटिके मध्यस्थानमें स्थित करके तथा नासिका ( और कण्ठादि आभ्यन्तर भागों ) के भीतर विचरनेवाले प्राण और अपानको समान करके।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मयोगस्य तत्-फलस्य चाभिधानानन्तरमित्य् अथ-शब्दार्थः। स्वतो बाह्यानां विषयाणां कुतो बहिष्करणमित्याशङ्क्याह **श्रोत्रादीति।**
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
+  
+पञ्चमो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
 तेषां बहिःकरणं कीदृगित्याशङ्क्याह **तानिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -346,5 +387,4 @@ Shutting out all external contacts and fixing the sight between the eye-brows, e
 स एव परमयनं पर्यवसानं यस्य सो ऽयं मोक्ष-परायणः, विगता  
 इच्छाभय-क्रोधा यस्य सो ऽयं विगतेच्छ  
 अभय-क्रोधः ; एवं यो वर्तते सो ऽयं यतिः नित्यं सदा स्वदेहे पर-दृष्ट्या स्थिते मृते वा मुक्त एव भवतीत्यर्थः ॥ २७, २८ ॥
-</details>
 </details>

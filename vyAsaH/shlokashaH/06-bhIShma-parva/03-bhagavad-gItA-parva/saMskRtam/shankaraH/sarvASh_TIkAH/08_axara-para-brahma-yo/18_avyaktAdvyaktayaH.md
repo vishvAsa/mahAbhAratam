@@ -5,67 +5,72 @@ title = "18 अव्यक्ताद्व्यक्तयः"
 <details><summary>शङ्करः</summary>
 
 ॥8.18॥ --,**अव्यक्तात्** अव्यक्तं प्रजापतेः स्वापावस्था तस्मात् अव्यक्तात् **व्यक्तयः** व्यज्यन्त इति व्यक्तयः स्थावर-जङ्गम-लक्षणाः **सर्वाः** प्रजाः **प्रभवन्ति** अभिव्यज्यन्ते अह्नः आगमः अहरागमः  
-तस्मिन् **अहरागमे** काले ब्रह्मणः प्रबोध-काले।  
-तथा **रात्र्यागमे** ब्रह्मणः स्वाप-काले **प्रलीयन्ते**  
-सर्वाः व्यक्तयः **तत्रैव** पूर्वोक्ते **अव्यक्त-संज्ञके**॥  
-अकृताभ्यागम् अकृत-विप्रणाश-दोष-परिहारार्थम् बन्ध-मोक्ष-शास्त्र-प्रवृत्ति-साफल्य-प्रदर्शनार्थम् अविद्यादि-क्लेश-मूल-कर्माशय-वशाच् च अवशः  
-भूत-ग्रामः भूत्वा भूत्वा प्रलीयते इत्य् अतः संसारे वैराग्य-प्रदर्शनार्थं च इदम् आह --,
-</details>
+तस्मिन् **अहरागमे** काले ब्रह्मणः प्रबोध-काले।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.18॥ --,**अव्यक्तात्** अव्यक्तं प्रजापतेः स्वापावस्था तस्मात् अव्यक्तात् **व्यक्तयः** व्यज्यन्त इति व्यक्तयः स्थावरजङ्गमलक्षणाः **सर्वाः** प्रजाः **प्रभवन्ति** अभिव्यज्यन्ते अह्नः आगमः अहरागमः तस्मिन् **अहरागमे** काले ब्रह्मणः प्रबोधकाले। तथा **रात्र्यागमे** ब्रह्मणः स्वापकाले **प्रलीयन्ते** सर्वाः व्यक्तयः **तत्रैव** पूर्वोक्ते **अव्यक्तसंज्ञके**॥ अकृताभ्यागमकृतविप्रणाशदोषपरिहारार्थम् बन्धमोक्षशास्त्रप्रवृत्तिसाफल्यप्रदर्शनार्थम् अविद्यादिक्लेशमूलकर्माशयवशाच्च अवशः भूतग्रामः भूत्वा भूत्वा प्रलीयते इत्यतः संसारे वैराग्यप्रदर्शनार्थं च इदमाह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.18 Ahar-agame, with the coming of day, at the time when Brahma wakes;
-sarvah vyaktayah, all manifested things, all things that get manifested,
-all creatures characterized as moving and non-moving; prabhavanti,
-emerge, become manifested; avyaktat, from the Unmanifested-avyakta
-(Unmanifested) is the state of sleep of Prajapati; from that avyakta.
-Similarly, ratri-agame, when night comes, at the time when Brahma
-sleeps; praliyante, they, all the manifested things, merge; tatra eva,
-in that itself; avyakta-sanjnake, which is called the Unmanifested
-referred to above. In order to obviate the defect of the emergence of
-some unmerited result and the destruction of merited results; \[The
-following verse says that the very same multitude of beings continues in
-the different cycles of creation, and there-fore these two defects do
-not arise.\] for pointing out the meaningfulness of the scriptures \[For
-the earlier reason the scriptures do not lose their validity.\] dealing
-with bondage and Liberation; and with a view to propounding detachment
-from the world on the ground that the helpless multitude of beings
-perishes after being born again and again under the influence of
-accumulated results of actions that have for their origin such evils as
-ignorance etc. \[The five evils are: ignorance, egoism, attachment,
-aversion and clinging to life. (See P. Y. Su. 2.3)\], the Lord says
-this:
+8.18 Ahar-agame, with the coming of day, at the time when Brahma wakes; sarvah vyaktayah, all manifested things, all things that get manifested, all creatures characterized as moving and non-moving; prabhavanti, emerge, become manifested; avyaktat, from the Unmanifested-avyakta (Unmanifested) is the state of sleep of Prajapati; from that avyakta.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.18॥ प्रजापतिके दिनमें और रात्रिमें जो कुछ होता है उसका वर्णन किया
-जाता है --, दिनके आरम्भकालका नाम अहरागम है ब्रह्माके दिनके आरम्भकालमें
-अर्थात् ब्रह्माके प्रबोधकालमें अव्यक्तसे -- प्रजापतिकी निद्रावस्थासे
-समस्त व्यक्तियाँ -- स्थावरजङ्गमरूप समस्त प्रजाएँ उत्पन्न होती हैं --
-प्रकट होती हैं। जो व्यक्तप्रकट होती है उसका नाम व्यक्ति है। तथा रात्रिके
-आनेपर -- ब्रह्माके शयन करनेके समस्त उस पूर्वोक्त अव्यक्त नामक प्रजापतिकी
-निद्रावस्थामें ही समस्त प्राणी लीन हो जाते हैं।  
-  
-,
+॥8.18॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.18॥ यतः प्रजापते रहस् तद् युग-सहस्र-परिमितं या च तस्य रात्रिः सापि तथेति
-काल-विदामभिप्रायम् अनुसृत्य ब्राह्मस्याहोरात्रस्य काल-परिमाणं दर्शयित्वा
-तत्रैव विभज्य कार्यं कथयति -- **प्रजापतेर् इति।** अव्यक्तम् अव्याकृतम् इति
-शङ्कां वारयति -- **अव्यक्तमित्यादिना।** जाति-प्रतियोगि-भूता
-व्यक्तीर् व्यावर्तयति -- **स्थावरेति।** असदुत्पत्तिप्रसक्तिं प्रत्यादिशति
--- **अभिव्यज्यन्त इति।** पूर्वोक्तम् अव्यक्त-संज्ञकं स्वापावस्थं ब्रह्म
-प्रजा-पति-शब्दितं तस्मिन्निति यावत्।
+॥8.18॥ यतः प्रजापते रहस् तद् युग-सहस्र-परिमितं या च तस्य रात्रिः सापि तथेति काल-विदामभिप्रायम् अनुसृत्य ब्राह्मस्याहोरात्रस्य काल-परिमाणं दर्शयित्वा तत्रैव विभज्य कार्यं कथयति -- **प्रजापतेर् इति।** अव्यक्तम् अव्याकृतम् इति शङ्कां वारयति -- **अव्यक्तमित्यादिना।** जाति-प्रतियोगि-भूता व्यक्तीर् व्यावर्तयति -- **स्थावरेति।** असदुत्पत्तिप्रसक्तिं प्रत्यादिशति -- **अभिव्यज्यन्त इति।**
+
+</details>
+
+</details>
+
+  
+तथा **रात्र्यागमे** ब्रह्मणः स्वाप-काले **प्रलीयन्ते**  
+सर्वाः व्यक्तयः **तत्रैव** पूर्वोक्ते **अव्यक्त-संज्ञके**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly, ratri-agame, when night comes, at the time when Brahma sleeps; praliyante, they, all the manifested things, merge; tatra eva, in that itself; avyakta-sanjnake, which is called the Unmanifested referred to above.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रजापतिके दिनमें और रात्रिमें जो कुछ होता है उसका वर्णन किया जाता है --, दिनके आरम्भकालका नाम अहरागम है ब्रह्माके दिनके आरम्भकालमें अर्थात् ब्रह्माके प्रबोधकालमें अव्यक्तसे -- प्रजापतिकी निद्रावस्थासे समस्त व्यक्तियाँ -- स्थावरजङ्गमरूप समस्त प्रजाएँ उत्पन्न होती हैं -- प्रकट होती हैं। जो व्यक्तप्रकट होती है उसका नाम व्यक्ति है। तथा रात्रिके आनेपर -- ब्रह्माके शयन करनेके समस्त उस पूर्वोक्त अव्यक्त नामक प्रजापतिकी निद्रावस्थामें ही समस्त प्राणी लीन हो जाते हैं।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पूर्वोक्तम् अव्यक्त-संज्ञकं स्वापावस्थं ब्रह्म प्रजा-पति-शब्दितं तस्मिन्निति यावत्।
+
+</details>
+
+</details>
+
+  
+अकृताभ्यागम् अकृत-विप्रणाश-दोष-परिहारार्थम् बन्ध-मोक्ष-शास्त्र-प्रवृत्ति-साफल्य-प्रदर्शनार्थम् अविद्यादि-क्लेश-मूल-कर्माशय-वशाच् च अवशः  
+भूत-ग्रामः भूत्वा भूत्वा प्रलीयते इत्य् अतः संसारे वैराग्य-प्रदर्शनार्थं च इदम् आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In order to obviate the defect of the emergence of some unmerited result and the destruction of merited results; \[The following verse says that the very same multitude of beings continues in the different cycles of creation, and there-fore these two defects do not arise.\] for pointing out the meaningfulness of the scriptures \[For the earlier reason the scriptures do not lose their validity.\] dealing with bondage and Liberation; and with a view to propounding detachment from the world on the ground that the helpless multitude of beings perishes after being born again and again under the influence of accumulated results of actions that have for their origin such evils as ignorance etc. \[The five evils are: ignorance, egoism, attachment, aversion and clinging to life. (See P. Y. Su. 2.3)\], the Lord says this:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -273,5 +278,4 @@ From the Unmanifested all the manifestations proceed at the coming on of day; at
 ननु ब्रह्मणः प्रतिदिनं प्रत्यवान्तर-कल्पं प्राणि-पट-लस्याभिनवत्वेन  
 पूर्व-कल्प-कृत-पुण्य-पाप-कर्मणां निष्फलत्वाद् इदानीं प्रकृतकर्मणो ऽपि तथात्वात् बन्ध-मोक्षवतः प्राणि-पट-लस्याभावाद् एवं व्यवस्था-हेतु-कर्मोपासना-ज्ञान-काण्डानां साफल्यस्य वैरल्यं स्याद् इत्याशङ्क्य  
 प्रकटित–दोष–पूग-परिहारार्थं संसारिणां वैराग्य-संपादनाथं च प्रतिकल्पं प्राणि-पटलं त्वेकमेवाविद्या-काम-कर्म-वशाद् आविर्भावतिरोभावौ पुनः पुनर्-अनुभवतीति स्फोरयति—
-</details>
 </details>

@@ -5,114 +5,190 @@ title = "07 इच्छा द्वेषः"
 <details><summary>शङ्करः</summary>
 
 ॥13.7॥ --,**इच्छा;** यज् जातीयं सुख-हेतुम् अर्थम्; उपलब्धवान् पूर्वम्; पुनः  
-तज्-जातीयमुपलभमानः तम् आदातुम् इच्छति सुख-हेतुर् इति सा इयं इच्छा अन्तःकरण-धर्मः ज्ञेयत्वात् क्षेत्रम्।  
-तथा **द्वेषः;** यज् जातीयम् अर्थं दुःख-हेतुत्वेन अनुभूतवान्; पुनः  
-तज्-जातीयम् अर्थम् उपलभमानः तं द्वेष्टि सो ऽयं द्वेषः ज्ञेयत्वात् क्षेत्रम् एव।  
-तथा **सुखम्** अनुकूलं प्रसन्न-सत्त्वात्मकं ज्ञेयत्वात् क्षेत्रम् एव।  
-दुःखं प्रतिकूलात्मकम् ज्ञेयत्वात् तद् अपि क्षेत्रम्।  
-**संघातः** देहेन्द्रियाणां संहतिः।  
-तस्याम् अभिव्यक्तान्तःकरण-वृत्तिः;  
-तप्त इव लोह-पिण्डे अग्निः आत्मचैतन्याभासरस-विद्धा **चेतना** सा च क्षेत्रं ज्ञेयत्वात्।  
-**धृतिः** यया अवसाद् अप्राप्तानि देहेन्द्रियाणि ध्रियन्ते सा च ज्ञेयत्वात् क्षेत्रम्।  
-सर्वान्तःकरणधर्मोपलक्षणार्थम् इच्छादि-ग्रहणम्।  
-यत उक्तमुपसंहरति **एतत् क्षेत्रं समासेन  
-सविकारं** सह विकारेण महद्-आदिना **उदाहृतम्** उक्तम्॥  
-  
-यस्य क्षेत्र-भेद-जातस्य संहतिः इदं शरीरं क्षेत्रम् इति उक्तम्; तत् क्षेत्रं व्याख्यातं महा-भूतादि-भेद-भिन्नं धृत्य्-अन्तम्।  
-क्षेत्र-ज्ञः वक्ष्यमाण-विशेषणः -- यस्य सप्रभावस्य क्षेत्रज्ञस्य परिज्ञानात् अमृतत्वं भवति; तम् ज्ञेयं यत् तत्-प्रवक्ष्यामि (गीता 13।12) इत्य्-आदिना सविशेषणं स्वयम् एव वक्ष्यति भगवान्।  
-अधुना तु तज् ज्ञान-साधन-गणम् अमानित्वादि-लक्षणम्; यस्मिन् सति  
-तज्-ज्ञेय-विज्ञाने योग्यः अधिकृतः भवति; यत् परः संन्यासी ज्ञान-निष्ठः उच्यते; तम् अमानित्वादि-गणं ज्ञान-साधनत्वात् ज्ञान-शब्द-वाच्यं विदधाति भगवान् --,
-</details>
+तज्-जातीयमुपलभमानः तम् आदातुम् इच्छति सुख-हेतुर् इति सा इयं इच्छा अन्तःकरण-धर्मः ज्ञेयत्वात् क्षेत्रम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.7॥ --,**इच्छा;** यज्जातीयं सुखहेतुमर्थम्; उपलब्धवान् पूर्वम्; पुनः तज्जातीयमुपलभमानः तमादातुमिच्छति सुखहेतुरिति सा इयं इच्छा अन्तःकरणधर्मः ज्ञेयत्वात् क्षेत्रम्। तथा **द्वेषः;** यज्जातीयमर्थं दुःखहेतुत्वेन अनुभूतवान्; पुनः तज्जातीयमर्थमुपलभमानः तं द्वेष्टि सोऽयं द्वेषः ज्ञेयत्वात् क्षेत्रमेव। तथा **सुखम्** अनुकूलं प्रसन्नसत्त्वात्मकं ज्ञेयत्वात् क्षेत्रमेव। दुःखं प्रतिकूलात्मकम् ज्ञेयत्वात् तदपि क्षेत्रम्। **संघातः** देहेन्द्रियाणां संहतिः। तस्यामभिव्यक्तान्तःकरणवृत्तिः; तप्त इव लोहपिण्डे अग्निः आत्मचैतन्याभासरसविद्धा **चेतना** सा च क्षेत्रं ज्ञेयत्वात्। **धृतिः** यया अवसादप्राप्तानि देहेन्द्रियाणि ध्रियन्ते सा च ज्ञेयत्वात् क्षेत्रम्। सर्वान्तःकरणधर्मोपलक्षणार्थम् इच्छादिग्रहणम्। यत उक्तमुपसंहरति **एतत् क्षेत्रं समासेन सविकारं** सह विकारेण महदादिना **उदाहृतम्** उक्तम्॥  
-  
-यस्य क्षेत्रभेदजातस्य संहतिः इदं शरीरं क्षेत्रम् इति उक्तम्; तत् क्षेत्रं व्याख्यातं महाभूतादिभेदभिन्नं धृत्यन्तम्। क्षेत्रज्ञः वक्ष्यमाणविशेषणः -- यस्य सप्रभावस्य क्षेत्रज्ञस्य परिज्ञानात् अमृतत्वं भवति; तम् ज्ञेयं यत्तत्प्रवक्ष्यामि (गीता 13।12) इत्यादिना सविशेषणं स्वयमेव वक्ष्यति भगवान्। अधुना तु तज्ज्ञानसाधनगणममानित्वादिलक्षणम्; यस्मिन् सति तज्ज्ञेयविज्ञाने योग्यः अधिकृतः भवति; यत्परः संन्यासी ज्ञाननिष्ठः उच्यते; तम् अमानित्वादिगणं ज्ञानसाधनत्वात् ज्ञानशब्दवाच्यं विदधाति भगवान् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.7 Iccha, desire: Having experienced again an object of that kind
-which had given him the feeling of pleasure earlier, a man wants to have
-it under the idea that it is a source of pleasure. That is this desire
-which is an attribute of the internal organ, and is the 'field' since it
-is an object of knowledge. So also dvesah, repulsion: Having experienced
-again an object of that kind which he had earlier felt as a cause of
-sorrow, he hates it. That is this repulsion, and it is surely the
-'field' since it is an object of knowledge. Similarly, sukham,
-happiness- which is favourable, tranil, having the ality of sattva-is
-the 'field' since it is an object of knowledge. Duhkham, sorrow-which is
-by nature adverse-, that, too, is the 'field' since it is a knowable.
-Sanghatah is the aggregate, the combination, of body and organs. Cetana,
-sentience, is a state of the internal organ, manifest in that aggregate
-like fire in a heated lump of iron, and pervaded by an essence in the
-form of a semblance of Consciousness of the Self. That too is the
-'field' because it is an object of knowledge. Dhrtih, fortitude, by
-which are sustained the body and organs when they get exhausted-that too
-is the 'field' becuase it is an object of knowledge. Desire etc. have
-been selected as suggestive of all the alities of the internal organ.
-The Lord concludes what has been said: Etat, this; ksetram, field;
-savikaram, together with its modifications beginning from mahat
-(buddhi); has been samasena, briefly; udahrtam, spoken of. That 'field'
-which was referred to as, 'This body is called the field' (1), and is
-constituted by the aggregate of the constituents of the field has been
-explained in its different forms beginning from the great elements etc.
-ending with fortitude. The Knower of the field whose alities are going
-to be described, and by realizing which Knower of the field along with
-His majesty Immortality follows-of Him, togehter with His attributes,
-the Lord Himself will narrate in the verse, 'I shall speak of that which
-is to be known' (12). But, for the present, the Lord enjoins the group
-of disciplines characterized as humility etc. which lead one to the
-knowledge of That (Knower of the field)-that group of humility etc.
-which are referred to by the word Knowledge since they lead to
-Knowledge, and owing to the existence of which one becomes appropriately
-competent for the realization of that Knowable, and being endued with
-which a monk is said to be steadfast in Knowledge:
+13.7 Iccha, desire: Having experienced again an object of that kind which had given him the feeling of pleasure earlier, a man wants to have it under the idea that it is a source of pleasure. That is this desire which is an attribute of the internal organ, and is the 'field' since it is an object of knowledge.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.7॥ अब जिन इच्छा आदिको वैशेषिकमतावलम्बी आत्माके धर्म मानते हैं वे भी
-क्षेत्रके ही धर्म हैं आत्माके नहीं यह बात भगवान् कहते हैं --, इच्छा --
-जिस प्रकारके सुखदायक विषयका पहले उपभोग किया हो; फिर वैसे ही पदार्थके
-प्राप्त होनेपर उसको सुखका कारण समझकर मनुष्य उसे लेना चाहता है; उस चाहका
-नाम इच्छा है; वह अन्तःकरणका धर्म है और ज्ञेय होनेके कारण क्षेत्र है। तथा
-द्वेष -- जिस प्रकारके पदार्थको दुःखका कारण समझकर पहले अनुभव किया हो; फिर
-उसी जातिके पदार्थके प्राप्त होनेपर जो उससे मनुष्य द्वेष करता है; उस
-भावका नाम द्वेष है; वह भी ज्ञेय होनेके कारण क्षेत्र ही है। उसी प्रकार
-सुख; जो कि अनुकूल; प्रसन्नतारूप और सात्त्विक है; ज्ञेय होनेके कारण
-क्षेत्र ही है तथा प्रतिकूलतारूप दुःख भी ज्ञेय होनेके कारण क्षेत्र ही है।
-देह और इन्द्रियोंका समूह संघात कहलाता है। उसमें प्रकाशित हुई जो
-अन्तःकरणकी वृत्ति है जो कि अग्निसे प्रज्वलित लोहपिण्डकी भाँति
-आत्मचैतन्यके आभासरूपसे व्याप्त है; वह चेतना भी ज्ञेय होनेके कारण क्षेत्र
-ही है। व्याकुल हुए शरीर और इन्द्रियादि जिससे धारण किये जाते हैं; वह धृति
-भी ज्ञेय होनेसे क्षेत्र ही है। अन्तःकरणके समस्त धर्मोंका संकेत करनेके
-लिये यहाँ इच्छादि धर्मोंका ग्रहण किया गया है। जो कुछ कहा गया है; उसका
-उपसंहार करते हैं -- महत्तत्त्वादि विकारोंसे सहित क्षेत्रका यह स्वरूप
-संक्षेपसे कहा गया। अर्थात् जिन समस्त क्षेत्रभेदोंका समूह यह शरीर क्षेत्र
-है ऐसा कहा गया है; महाभूतोंसे लेकर धृतिपर्यन्त भेदोंसे विभिन्न हुए उस
-क्षेत्रकी व्याख्या कर दी गयी। जो आगे कहे जानेवाले विशेषणोंसे युक्त
-क्षेत्रज्ञ है; जिस क्षेत्रज्ञको प्रभावसहित जान लेनेसे ( मनुष्य ) अमृतरूप
-हो जाता है; उसको भगवान् स्वयं आगे चलकर ज्ञेयं यत्तत्प्रवक्ष्यामि इत्यादि
-वचनोंसे विशेषणोंके सहित कहेंगे।
+॥13.7॥ अब जिन इच्छा आदिको वैशेषिकमतावलम्बी आत्माके धर्म मानते हैं वे भी क्षेत्रके ही धर्म हैं आत्माके नहीं यह बात भगवान् कहते हैं --, इच्छा -- जिस प्रकारके सुखदायक विषयका पहले उपभोग किया हो; फिर वैसे ही पदार्थके प्राप्त होनेपर उसको सुखका कारण समझकर मनुष्य उसे लेना चाहता है; उस चाहका नाम इच्छा है; वह अन्तःकरणका धर्म है और ज्ञेय होनेके कारण क्षेत्र है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.7॥ ननूक्ते क्षेत्रे क्षेत्रज्ञो वक्तव्यस्तं हित्वा
-किमित्यन्यदुच्यते तत्राह -- **क्षेत्रज्ञ इति।** अनादिमदित्यादिना
-वक्ष्यमाणविशेषणं क्षेत्रज्ञं स्वयमेव भगवान्विवक्षितविशेषणसहितं ज्ञेयं
-यत्तदित्यादिना वक्ष्यतीति संबन्धः। किमिति क्षेत्रज्ञो वक्ष्यते तत्राह --
-**यस्येति।** ज्ञेयं यत्तदित्यतः प्राक्तनग्रन्थस्य तात्पर्यमाह --
-**अधुनेति।** अमानित्वादिलक्षणं विदधातीत्युत्तरत्र संबन्धः।
-ज्ञानसाधनसमुदायबोधनं कुत्रोपयुज्यते तत्राह -- **यस्मिन्निति**।  
+॥13.7॥ ननूक्ते क्षेत्रे क्षेत्रज्ञो वक्तव्यस्तं हित्वा किमित्यन्यदुच्यते तत्राह -- **क्षेत्रज्ञ इति।**
+
+</details>
+
+</details>
+
   
-योग्यमधिकृतमेव विवृणोति -- **यत्पर इति।** एतज्ज्ञानमिति वचनात्कथमिदं
-ज्ञानसाधनमित्याशङ्क्याह -- **तमिति।** तद्विधानस्य वक्तृद्वारा दार्ढ्यं
-सूचयति -- **भगवानिति।**
+तथा **द्वेषः;** यज् जातीयम् अर्थं दुःख-हेतुत्वेन अनुभूतवान्; पुनः  
+तज्-जातीयम् अर्थम् उपलभमानः तं द्वेष्टि सो ऽयं द्वेषः ज्ञेयत्वात् क्षेत्रम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also dvesah, repulsion: Having experienced again an object of that kind which he had earlier felt as a cause of sorrow, he hates it. That is this repulsion, and it is surely the 'field' since it is an object of knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा द्वेष -- जिस प्रकारके पदार्थको दुःखका कारण समझकर पहले अनुभव किया हो; फिर उसी जातिके पदार्थके प्राप्त होनेपर जो उससे मनुष्य द्वेष करता है; उस भावका नाम द्वेष है; वह भी ज्ञेय होनेके कारण क्षेत्र ही है। उसी प्रकार सुख; जो कि अनुकूल; प्रसन्नतारूप और सात्त्विक है; ज्ञेय होनेके कारण क्षेत्र ही है तथा प्रतिकूलतारूप दुःख भी ज्ञेय होनेके कारण क्षेत्र ही है।
+
+</details>
+
+</details>
+
+  
+तथा **सुखम्** अनुकूलं प्रसन्न-सत्त्वात्मकं ज्ञेयत्वात् क्षेत्रम् एव।   
+दुःखं प्रतिकूलात्मकम् ज्ञेयत्वात् तद् अपि क्षेत्रम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Similarly, sukham, happiness- which is favourable, tranil, having the ality of sattva-is the 'field' since it is an object of knowledge. Duhkham, sorrow-which is by nature adverse-, that, too, is the 'field' since it is a knowable.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनादिमदित्यादिना वक्ष्यमाणविशेषणं क्षेत्रज्ञं स्वयमेव भगवान्विवक्षितविशेषणसहितं ज्ञेयं यत्तदित्यादिना वक्ष्यतीति संबन्धः। किमिति क्षेत्रज्ञो वक्ष्यते तत्राह -- **यस्येति।**
+
+</details>
+
+</details>
+
+  
+**संघातः** देहेन्द्रियाणां संहतिः।   
+तस्याम् अभिव्यक्तान्तःकरण-वृत्तिः;  
+तप्त इव लोह-पिण्डे अग्निः आत्मचैतन्याभासरस-विद्धा **चेतना** सा च क्षेत्रं ज्ञेयत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sanghatah is the aggregate, the combination, of body and organs. Cetana, sentience, is a state of the internal organ, manifest in that aggregate like fire in a heated lump of iron, and pervaded by an essence in the form of a semblance of Consciousness of the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+देह और इन्द्रियोंका समूह संघात कहलाता है। उसमें प्रकाशित हुई जो अन्तःकरणकी वृत्ति है जो कि अग्निसे प्रज्वलित लोहपिण्डकी भाँति आत्मचैतन्यके आभासरूपसे व्याप्त है; वह चेतना भी ज्ञेय होनेके कारण क्षेत्र ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञेयं यत्तदित्यतः प्राक्तनग्रन्थस्य तात्पर्यमाह -- **अधुनेति।**
+
+</details>
+
+</details>
+
+  
+**धृतिः** यया अवसाद् अप्राप्तानि देहेन्द्रियाणि ध्रियन्ते सा च ज्ञेयत्वात् क्षेत्रम्।   
+सर्वान्तःकरणधर्मोपलक्षणार्थम् इच्छादि-ग्रहणम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That too is the 'field' because it is an object of knowledge. Dhrtih, fortitude, by which are sustained the body and organs when they get exhausted-that too is the 'field' becuase it is an object of knowledge.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अमानित्वादिलक्षणं विदधातीत्युत्तरत्र संबन्धः।
+
+</details>
+
+</details>
+
+  
+यत उक्तमुपसंहरति **एतत् क्षेत्रं समासेन  
+सविकारं** सह विकारेण महद्-आदिना **उदाहृतम्** उक्तम्॥   
+  
+यस्य क्षेत्र-भेद-जातस्य संहतिः इदं शरीरं क्षेत्रम् इति उक्तम्; तत् क्षेत्रं व्याख्यातं महा-भूतादि-भेद-भिन्नं धृत्य्-अन्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Desire etc. have been selected as suggestive of all the alities of the internal organ. The Lord concludes what has been said: Etat, this; ksetram, field; savikaram, together with its modifications beginning from mahat (buddhi); has been samasena, briefly; udahrtam, spoken of.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+व्याकुल हुए शरीर और इन्द्रियादि जिससे धारण किये जाते हैं; वह धृति भी ज्ञेय होनेसे क्षेत्र ही है। अन्तःकरणके समस्त धर्मोंका संकेत करनेके लिये यहाँ इच्छादि धर्मोंका ग्रहण किया गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानसाधनसमुदायबोधनं कुत्रोपयुज्यते तत्राह -- **यस्मिन्निति**। योग्यमधिकृतमेव विवृणोति -- **यत्पर इति।**
+
+</details>
+
+</details>
+
+  
+क्षेत्र-ज्ञः वक्ष्यमाण-विशेषणः -- यस्य सप्रभावस्य क्षेत्रज्ञस्य परिज्ञानात् अमृतत्वं भवति; तम् ज्ञेयं यत् तत्-प्रवक्ष्यामि (गीता 13।12) इत्य्-आदिना सविशेषणं स्वयम् एव वक्ष्यति भगवान्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That 'field' which was referred to as, 'This body is called the field' (1), and is constituted by the aggregate of the constituents of the field has been explained in its different forms beginning from the great elements etc. ending with fortitude. The Knower of the field whose alities are going to be described, and by realizing which Knower of the field along with His majesty Immortality follows-of Him, togehter with His attributes, the Lord Himself will narrate in the verse, 'I shall speak of that which is to be known' (12).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो कुछ कहा गया है; उसका उपसंहार करते हैं -- महत्तत्त्वादि विकारोंसे सहित क्षेत्रका यह स्वरूप संक्षेपसे कहा गया। अर्थात् जिन समस्त क्षेत्रभेदोंका समूह यह शरीर क्षेत्र है ऐसा कहा गया है; महाभूतोंसे लेकर धृतिपर्यन्त भेदोंसे विभिन्न हुए उस क्षेत्रकी व्याख्या कर दी गयी। जो आगे कहे जानेवाले विशेषणोंसे युक्त क्षेत्रज्ञ है; जिस क्षेत्रज्ञको प्रभावसहित जान लेनेसे ( मनुष्य ) अमृतरूप हो जाता है; उसको भगवान् स्वयं आगे चलकर ज्ञेयं यत्तत्प्रवक्ष्यामि इत्यादि वचनोंसे विशेषणोंके सहित कहेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एतज्ज्ञानमिति वचनात्कथमिदं ज्ञानसाधनमित्याशङ्क्याह -- **तमिति।**
+
+</details>
+
+</details>
+
+  
+अधुना तु तज् ज्ञान-साधन-गणम् अमानित्वादि-लक्षणम्; यस्मिन् सति  
+तज्-ज्ञेय-विज्ञाने योग्यः अधिकृतः भवति; यत् परः संन्यासी ज्ञान-निष्ठः उच्यते; तम् अमानित्वादि-गणं ज्ञान-साधनत्वात् ज्ञान-शब्द-वाच्यं विदधाति भगवान् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But, for the present, the Lord enjoins the group of disciplines characterized as humility etc. which lead one to the knowledge of That (Knower of the field)-that group of humility etc. which are referred to by the word Knowledge since they lead to Knowledge, and owing to the existence of which one becomes appropriately competent for the realization of that Knowable, and being endued with which a monk is said to be steadfast in Knowledge:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद्विधानस्य वक्तृद्वारा दार्ढ्यं सूचयति -- **भगवानिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -412,5 +488,4 @@ Humility, modesty, innocence, patience, uprightness, service of the teacher, pur
 इच्छाऽऽद्य्-अन्तःकरण-वृत्ति-सहस्राणां दृश्यत्वेन ज्ञेयत्वाद् एव न ते क्षेत्रज्ञ-धर्माः, किं तु क्षेत्र-धर्मा एवेत्युपसंहरति- एतद् इति ।  
 महा-भूतादिधृत्यन्त-विकारेण सह वर्तत इति सविकारं समासेन तद् एतत् क्षेत्रं यत्-संहतिर् इदं शरीरं तत् क्षेत्रमित्य् उदाहृतं व्याख्यातमित्य् अर्थः ।  
 क्षेत्रस्येयत्तां प्रतिपाद्य तद्याथाऽऽत्म्यज्ञानोदित–वैराग्यस्य क्षेत्रज्ञयाथाऽऽत्म्यज्ञानाधिकारः स्याद् इति तज्ज्ञानसाधनमादावुच्यते-
-</details>
 </details>

@@ -6,46 +6,54 @@ title = "08 मय्येव मन"
 
 यतः एवम्; तस्मात् --,
 
-॥12.8॥ --,**मयि एव** विश्वरूपे ईश्वरे **मनः** संकल्पविकल्पात्मकं **आधत्स्व** स्थापय। **मयि** एव अध्यवसायं कुर्वतीं **बुद्धिम्** आधत्स्व **निवेशय।** ततः ते किं स्यात् इति श्रृणु -- **निवसिष्यसि** निवत्स्यसि निश्चयेन मदात्मना **मयि** निवासं करिष्यसि **एव अतः** शरीरपातात् **ऊर्ध्वम्। न संशयः** संशयः अत्र न कर्तव्यः॥
-</details>
+॥12.8॥ --,**मयि एव** विश्वरूपे ईश्वरे **मनः** संकल्पविकल्पात्मकं **आधत्स्व** स्थापय।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-यतः एवम्; तस्मात् --,
-
-॥12.8॥ --,**मयि एव** विश्वरूपे ईश्वरे **मनः** संकल्पविकल्पात्मकं **आधत्स्व** स्थापय। **मयि** एव अध्यवसायं कुर्वतीं **बुद्धिम्** आधत्स्व **निवेशय।** ततः ते किं स्यात् इति श्रृणु -- **निवसिष्यसि** निवत्स्यसि निश्चयेन मदात्मना **मयि** निवासं करिष्यसि **एव अतः** शरीरपातात् **ऊर्ध्वम्। न संशयः** संशयः अत्र न कर्तव्यः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.8 Adhatsva, fix manah, the mind-possessed of the power of thinking
-and doubting; mayi, on Me, on God as the Cosmic Person; eva, alone.
-Mayi, in Me; eva, alone; nivesaya, rest; the buddhim, intellect, which
-engages in determining (things). Listen to what will happen to you
-thery: Na samsayah, there is no doubt-no doubt should be entertained
-with regard to this; that atah urdhvam, hereafter, after the fall of the
-body; nivasisyasi, you will dwell; mayi, in Me, live in identity withMe;
-eva, alone.
+12.8 Adhatsva, fix manah, the mind-possessed of the power of thinking and doubting; mayi, on Me, on God as the Cosmic Person; eva, alone.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.8॥ जब कि यह बात है तो --, तू मुझ विश्वरूप ईश्वरमें ही अपने संकल्प
-विकल्पात्मक मनको स्थिर कर और मुझमें ही निश्चय करनेवाली बुद्धिको स्थिर कर
--- लगा। उससे तेरा क्या ( लाभ ) होगा सो सुन -- इसके पश्चात् अर्थात्
-शरीरका पतन होनेके उपरान्त तू निःसन्देह एकात्मभावसे मुझमें ही निवास
-करेगा; इसमें कुछ भी संशय नहीं है अर्थात् इस विषयमें संशय नहीं करना
-चाहिये।
+॥12.8॥ जब कि यह बात है तो --, तू मुझ विश्वरूप ईश्वरमें ही अपने संकल्प विकल्पात्मक मनको स्थिर कर और मुझमें ही निश्चय करनेवाली बुद्धिको स्थिर कर -- लगा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.8॥ भगवदुपासना विशिष्टफलेत्येवं यतः सिद्धमतो भगवन्निष्ठायां
-प्रयतितव्यमित्याह -- **यत इति।** असंहिताकरणं श्लोकपूरणार्थम्।
-मनोबुद्ध्योर्भगवत्यवस्थापने प्रश्नपूर्वकं फलमाह -- **तत इति।**
-भगवन्निष्ठस्य तत्प्राप्तौ प्रतिबन्धाभावं सूचयति -- **संशयोऽत्रेति।**
+॥12.8॥
+
+</details>
+
+</details>
+
+**मयि** एव अध्यवसायं कुर्वतीं **बुद्धिम्** आधत्स्व **निवेशय।** ततः ते किं स्यात् इति श्रृणु -- **निवसिष्यसि** निवत्स्यसि निश्चयेन मदात्मना **मयि** निवासं करिष्यसि **एव अतः** शरीरपातात् **ऊर्ध्वम्। न संशयः** संशयः अत्र न कर्तव्यः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Mayi, in Me; eva, alone; nivesaya, rest; the buddhim, intellect, which engages in determining (things). Listen to what will happen to you thery: Na samsayah, there is no doubt-no doubt should be entertained with regard to this; that atah urdhvam, hereafter, after the fall of the body; nivasisyasi, you will dwell; mayi, in Me, live in identity withMe; eva, alone.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उससे तेरा क्या ( लाभ ) होगा सो सुन -- इसके पश्चात् अर्थात् शरीरका पतन होनेके उपरान्त तू निःसन्देह एकात्मभावसे मुझमें ही निवास करेगा; इसमें कुछ भी संशय नहीं है अर्थात् इस विषयमें संशय नहीं करना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवदुपासना विशिष्टफलेत्येवं यतः सिद्धमतो भगवन्निष्ठायां प्रयतितव्यमित्याह -- **यत इति।** असंहिताकरणं श्लोकपूरणार्थम्। मनोबुद्ध्योर्भगवत्यवस्थापने प्रश्नपूर्वकं फलमाह -- **तत इति।** भगवन्निष्ठस्य तत्प्राप्तौ प्रतिबन्धाभावं सूचयति -- **संशयोऽत्रेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -168,5 +176,4 @@ Fix thy mind in Me exclusively apply thy reason to Me. Thou shalt no doubt live 
 अतो देह-पतनाद् ऊर्ध्वं मय्येव परमात्मनि निवसिष्यसि मद्-रूपो भविष्यसि ।  
 नास्मिन्नर्थे संशयः कर्तव्यः ।  
 एवं कर्तुं न शक्नोषि यदि तदा अभ्यास-योगं वा कुर्वित्याह—
-</details>
 </details>

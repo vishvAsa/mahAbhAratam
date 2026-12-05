@@ -5,48 +5,50 @@ title = "36 अपि चेदसि"
 <details><summary>शङ्करः</summary>
 
 ॥4.36॥ **अपि चेत् असि पापेभ्यः** पाप**कृद्भ्यः** **सर्वेभ्यः**  
-अतिशयेन पाप-कृत् **पाप-कृत्तमः सर्वं ज्ञान-प्लवेनैव** ज्ञानम् एव प्लवं कृत्वा **वृजिनं** वृजिनार्णवं पाप-समुद्रं **संतरिष्यसि।** धर्मो ऽपि इह मुमुक्षोः पापम् उच्यते॥  
-ज्ञानं कथं नाशयति पापम् इति दृष्टान्त उच्यते
-</details>
+अतिशयेन पाप-कृत् **पाप-कृत्तमः सर्वं ज्ञान-प्लवेनैव** ज्ञानम् एव प्लवं कृत्वा **वृजिनं** वृजिनार्णवं पाप-समुद्रं **संतरिष्यसि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.36॥ **अपि चेत् असि पापेभ्यः** पाप**कृद्भ्यः** **सर्वेभ्यः** अतिशयेन पापकृत् **पापकृत्तमः सर्वं ज्ञानप्लवेनैव** ज्ञानमेव प्लवं कृत्वा **वृजिनं** वृजिनार्णवं पापसमुद्रं **संतरिष्यसि।** धर्मोऽपि इह मुमुक्षोः पापम् उच्यते॥ ज्ञानं कथं नाशयति पापमिति दृष्टान्त उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.36 Api cet asi, even if you be; papa-krt-tamah, the worst sinner,
-extremely sinful; sarvhyah, among all; paphyah, the sinners (papa, lit.
-sin, means here sinner) ; still santarisyasi, you will cross over;
-sarvam, all; the vrjinam, wickedness, the ocean of wickedness, sin;
-\[Ast. reads papa-samudram, (ocean of sin) in place of papam.-Tr.\]
-jnana-plavena eva, with the raft of Knowledge alone, by using Knowledge
-alone as a float. Here \[Here, in the scriptures imparting spiritual
-instructions.\], righteousness (formal religious observance), too, is
-said to be an evil in the case of one aspiring for Liberation. How
-Knowledge destroys sin is being told with the help of an illustration:
+4.36 Api cet asi, even if you be; papa-krt-tamah, the worst sinner, extremely sinful; sarvhyah, among all; paphyah, the sinners (papa, lit. sin, means here sinner) ; still santarisyasi, you will cross over; sarvam, all; the vrjinam, wickedness, the ocean of wickedness, sin; \[Ast. reads papa-samudram, (ocean of sin) in place of papam.-Tr.\] jnana-plavena eva, with the raft of Knowledge alone, by using Knowledge alone as a float. Here \[Here, in the scriptures imparting spiritual instructions.\], righteousness (formal religious observance), too, is said to be an evil in the case of one aspiring for Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.36॥ इस ज्ञान का माहात्म्य क्या है ( सो सुन ) यदि तू पाप करने वाले सब
-पापियों से अधिक पाप करनेवाला अति पापी भी है तो भी ज्ञानरूप नौका द्वारा
-अर्थात् ज्ञान को ही नौका बनाकर समस्त पापरूप समुद्रसे अच्छी तरह पार उतर
-जायगा। यहाँ मुमुक्षु के लिये धर्म भी पाप ही कहा जाता है।
+॥4.36॥ इस ज्ञान का माहात्म्य क्या है ( सो सुन ) यदि तू पाप करने वाले सब पापियों से अधिक पाप करनेवाला अति पापी भी है तो भी ज्ञानरूप नौका द्वारा अर्थात् ज्ञान को ही नौका बनाकर समस्त पापरूप समुद्रसे अच्छी तरह पार उतर जायगा। यहाँ मुमुक्षु के लिये धर्म भी पाप ही कहा जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.36॥ ज्ञानस्य प्रकारान्तरेण प्रशंसां प्रस्तौति **किञ्चेति।**
-पाप-कारिभ्यः सर्वेभ्यः सकाशाद् अतिशयेन  
-पाप-कारित्वमेकस्मिन्नसंभावितम् अपि
-ज्ञानमाहात्म्य-प्रसिद्ध्य्-अर्थम् अङ्गीकृत्य ब्रवीति **अपि चेद् इति।**
-ब्रह्मात्मैक्य-ज्ञानस्य सर्व-पाप-निवर्तकत्वेन माहात्म्यम् इदानीं प्रकटयति
-**सर्वम् इति।** अधर्मे निवृत्ते ऽपि धर्म-प्रतिबन्धाज्ज्ञानवतो ऽपि मोक्षः
-संभवतीत्याशङ्क्याह **धर्मो ऽपीति।** इहेत्य्-अध्यात्म-शास्त्रं गृह्यते।
+॥4.36॥ ज्ञानस्य प्रकारान्तरेण प्रशंसां प्रस्तौति **किञ्चेति।** पाप-कारिभ्यः सर्वेभ्यः सकाशाद् अतिशयेन  
+पाप-कारित्वमेकस्मिन्नसंभावितम् अपि ज्ञानमाहात्म्य-प्रसिद्ध्य्-अर्थम् अङ्गीकृत्य ब्रवीति **अपि चेद् इति।**
+
+</details>
+
+</details>
+
+धर्मो ऽपि इह मुमुक्षोः पापम् उच्यते॥   
+ज्ञानं कथं नाशयति पापम् इति दृष्टान्त उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How Knowledge destroys sin is being told with the help of an illustration:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ब्रह्मात्मैक्य-ज्ञानस्य सर्व-पाप-निवर्तकत्वेन माहात्म्यम् इदानीं प्रकटयति **सर्वम् इति।** अधर्मे निवृत्ते ऽपि धर्म-प्रतिबन्धाज्ज्ञानवतो ऽपि मोक्षः संभवतीत्याशङ्क्याह **धर्मो ऽपीति।** इहेत्य्-अध्यात्म-शास्त्रं गृह्यते।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -145,5 +147,4 @@ Even shouldst thou be the most sinful of all the sinful, thou shalt verily cross
 अन्यथा पाप-कृतो ऽपि भगवद्-दर्शनं तद् उपदेश-योग्यता वा कथम् उपपद्यते ?  
 भगवद्-दर्शनस्यानन्त-कोटि-जन्म–सुकृत-परिपाक-लभ्यत्वादित्यर्थः ।  
 ज्ञानेन वृजिनार्णव-लङ्घन-मात्रं न तन्-मूल-कर्म-नाशो भवेद् इति भ्रान्तिमुन्मूलयन् तन्-मूल-नाशं लौकिक-दृष्टान्तेन स्पष्टयति—
-</details>
 </details>

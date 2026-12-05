@@ -5,54 +5,69 @@ title = "03 सत्त्वानुरूपा सर्वस्य"
 <details><summary>शङ्करः</summary>
 
 ॥17.3॥ --,**सत्त्वानुरूपा** विशिष्ट-संस्कारोपेतान्तःकरणानुरूपा **  
-सर्वस्य** प्राणि-जातस्य **श्रद्धा भवति भारत।** यदि एवं ततः किं स्याद् इति; उच्यते -- **  
-श्रद्-धामयः अयं** श्रद्धाप्रायः **पुरुषः** संसारी जीवः।  
-कथम् **यः यच्छ्रद्धः** या श्रद्धा यस्य जीवस्य सः यच्छ्रद्धः **स एव** तच्छ्रद्धानुरूप एव सः जीवः॥  
-ततश् च कार्येण लिङ्गेन देवादि-पूजया सत्त्वादि-निष्ठा अनुमेया इत्याह --,
-</details>
+सर्वस्य** प्राणि-जातस्य **श्रद्धा भवति भारत।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.3॥ --,**सत्त्वानुरूपा** विशिष्टसंस्कारोपेतान्तःकरणानुरूपा **सर्वस्य** प्राणिजातस्य **श्रद्धा भवति भारत।** यदि एवं ततः किं स्यादिति; उच्यते -- **श्रद्धामयः अयं** श्रद्धाप्रायः **पुरुषः** संसारी जीवः। कथम् **यः यच्छ्रद्धः** या श्रद्धा यस्य जीवस्य सः यच्छ्रद्धः **स एव** तच्छ्रद्धानुरूप एव सः जीवः॥ ततश्च कार्येण लिङ्गेन देवादिपूजया सत्त्वादिनिष्ठा अनुमेया इत्याह --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.3 O scion of the Bharata dynasty, the sraddha, faith; sarvasya, of
-all beings; bhavati, is; sattva-anurupa, in accordance with their minds,
-in accordance with the internal organ which is imbued with particular
-impression. If this is so, what follows; The answer is: Ayam, this;
-purusah, person, the transmigrating soul; is sraddhamayah, made up of
-faith as the dominating factor. How; Sah, he, the individual soul; is
-eva, verily; sah, that; yah yat-sraddhah,which is the faith of that
-individual-he surely conforms to his faith. And, as a conseence, a
-person's steadfastness in sattva etc. is to be inferred from the grounds
-of his actions such as worship of gods etc. Hence the Lord says:
+17.3 O scion of the Bharata dynasty, the sraddha, faith; sarvasya, of all beings; bhavati, is; sattva-anurupa, in accordance with their minds, in accordance with the internal organ which is imbued with particular impression.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.3॥ वह श्रद्धा इस तरह तीन प्रकारकी होती है --, हे भारत सभी
-प्राणियोंकी श्रद्धा ( उनके ) भिन्नभिन्न संस्कारोंसे युक्त अन्तःकरणके
-अनुरूप होती है। यदि ऐसा है तो उससे क्या होगा इसपर कहते हैं -- यह पुरुष
-अर्थात् संसारी जीव श्रद्धामय है क्योंकि जो जिस श्रद्धावाला है अर्थात्
-जिस जीवकी जैसी श्रद्धा है; वह स्वयं भी वही है; अर्थात् उस श्रद्धाके
-अनुरूप ही है।
+॥17.3॥ वह श्रद्धा इस तरह तीन प्रकारकी होती है --, हे भारत सभी प्राणियोंकी श्रद्धा ( उनके ) भिन्नभिन्न संस्कारोंसे युक्त अन्तःकरणके अनुरूप होती है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.3॥ प्राचीनकर्मोद्बोधिता त्रिविधा वासना स्वभावशब्दिता त्रिविधायाः
-श्रद्धाया निमित्तमित्य् उक्तम् इदानीमुपादानं तस्य दर्शयति -- **सैवमिति।**
-विशिष्ट-चित्तोपादाना श्रद्धा तन्त्रैविध्ये त्रिविधेति पूर्वार्धस्यार्थः।
-कथं निष्ठायाः सात्त्विकादिप्रश्नद्वारा
-श्रद्धायास् त्रैविध्य-निरूपणम् उपयुक्तम् इति मन्वानः शङ्कते -- **यद्येवमिति।**
-श्रद्धेयं विषयमभिध्यायंस्तया तत्रैव वर्तत इति मन्वानः परिहरति -- **उच्यत
-इति।** श्रद्धामयत्वं प्रश्न-पूर्वकं कथयति -- **कथम् इति।** श्रद्धा
-खल्व् अधिकृते पुरुषे प्राचुर्येण प्रकृतेति तस्य
-श्रद्धामयत्व-सिद्धिर् इत्यर्थः।
+॥17.3॥ प्राचीनकर्मोद्बोधिता त्रिविधा वासना स्वभावशब्दिता त्रिविधायाः श्रद्धाया निमित्तमित्य् उक्तम् इदानीमुपादानं तस्य दर्शयति -- **सैवमिति।** विशिष्ट-चित्तोपादाना श्रद्धा तन्त्रैविध्ये त्रिविधेति पूर्वार्धस्यार्थः।
+
+</details>
+
+</details>
+
+यदि एवं ततः किं स्याद् इति; उच्यते -- **  
+श्रद्-धामयः अयं** श्रद्धाप्रायः **पुरुषः** संसारी जीवः।   
+कथम् **यः यच्छ्रद्धः** या श्रद्धा यस्य जीवस्य सः यच्छ्रद्धः **स एव** तच्छ्रद्धानुरूप एव सः जीवः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+If this is so, what follows; The answer is: Ayam, this; purusah, person, the transmigrating soul; is sraddhamayah, made up of faith as the dominating factor. How; Sah, he, the individual soul; is eva, verily; sah, that; yah yat-sraddhah,which is the faith of that individual-he surely conforms to his faith.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि ऐसा है तो उससे क्या होगा इसपर कहते हैं -- यह पुरुष अर्थात् संसारी जीव श्रद्धामय है क्योंकि जो जिस श्रद्धावाला है अर्थात् जिस जीवकी जैसी श्रद्धा है; वह स्वयं भी वही है; अर्थात् उस श्रद्धाके अनुरूप ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं निष्ठायाः सात्त्विकादिप्रश्नद्वारा श्रद्धायास् त्रैविध्य-निरूपणम् उपयुक्तम् इति मन्वानः शङ्कते -- **यद्येवमिति।** श्रद्धेयं विषयमभिध्यायंस्तया तत्रैव वर्तत इति मन्वानः परिहरति -- **उच्यत इति।** श्रद्धामयत्वं प्रश्न-पूर्वकं कथयति -- **कथम् इति।** श्रद्धा खल्व् अधिकृते पुरुषे प्राचुर्येण प्रकृतेति तस्य श्रद्धामयत्व-सिद्धिर् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+ततश् च कार्येण लिङ्गेन देवादि-पूजया सत्त्वादि-निष्ठा अनुमेया इत्याह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And, as a conseence, a person's steadfastness in sattva etc. is to be inferred from the grounds of his actions such as worship of gods etc. Hence the Lord says:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -194,5 +209,4 @@ The faith of each is in accordance with his nature, O Bhârata. The man is made 
 या श्रद्धा यस्य जीवस्य सो ऽयं यच् छ्रद्धः तच्छ्रद्धा-रूप एव स भवति ।  
 कथं पुनः पुरुषस्य सात्त्विकादिश्रद्धा ज्ञातुं शक्य  
 इत्यपेक्षायां कार्येणानुमेय इत्याह—
-</details>
 </details>

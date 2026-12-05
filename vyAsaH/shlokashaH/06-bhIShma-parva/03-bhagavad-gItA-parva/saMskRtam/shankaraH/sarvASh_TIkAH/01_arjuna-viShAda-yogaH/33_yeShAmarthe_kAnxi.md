@@ -4,7 +4,7 @@ title = "33 येषामर्थे काङ्क्षितम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>शङ्करः</summary>
 
 1.33 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>

@@ -6,38 +6,29 @@ title = "17 यो न"
 
 ॥12.17॥ --,**यः न हृष्यति** इष्ट-प्राप्तौ; **न द्वेष्टि** अनिष्ट-प्राप्तौ; **  
 न शोचति** प्रिय-वियोगे; न च अप्राप्तं **काङ्क्षति;** शुभाशुभे कर्मणी परित्यक्तुं शीलम् अस्य इति **शुभाशुभ-परित्यागी भक्तिमान् यः सः मे प्रियः**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.17॥ --,**यः न हृष्यति** इष्टप्राप्तौ; **न द्वेष्टि** अनिष्टप्राप्तौ; **न शोचति** प्रियवियोगे; न च अप्राप्तं **काङ्क्षति;** शुभाशुभे कर्मणी परित्यक्तुं शीलम् अस्य इति **शुभाशुभपरित्यागी भक्तिमान् यः सः मे प्रियः**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.17 Yah, he who; na hrsyati, does not rejoice on getting a coveted
-object; na dvesti, does not fret on getting an undesirable object; na
-socati, does not lament on the loss of a dear one; and na kanksati, does
-not hanker after an object not acired; subha-asubha-parityogi, who gives
-up good and bad, who is apt to give up good and bad actions; bhaktiman,
-who is full of devotion-he is dear to Me.
+12.17 Yah, he who; na hrsyati, does not rejoice on getting a coveted object; na dvesti, does not fret on getting an undesirable object; na socati, does not lament on the loss of a dear one; and na kanksati, does not hanker after an object not acired; subha-asubha-parityogi, who gives up good and bad, who is apt to give up good and bad actions; bhaktiman, who is full of devotion-he is dear to Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.17॥ तथा --, जो इष्ट वस्तुकी प्राप्तिमें हर्ष नहीं मानता; अनिष्टकी
-प्राप्तिमें द्वेष नहीं करता; प्रिय वस्तुका वियोग होनेपर शोक नहीं करता और
-अप्राप्त वस्तुकी आकाङ्क्षा नहीं करता; ऐसा जो शुभ और अशुभ कर्मोंका त्याग
-कर देनेवाला भक्तिमान् पुरुष है वह मेरा प्यारा है।
+॥12.17॥ तथा --, जो इष्ट वस्तुकी प्राप्तिमें हर्ष नहीं मानता; अनिष्टकी प्राप्तिमें द्वेष नहीं करता; प्रिय वस्तुका वियोग होनेपर शोक नहीं करता और अप्राप्त वस्तुकी आकाङ्क्षा नहीं करता; ऐसा जो शुभ और अशुभ कर्मोंका त्याग कर देनेवाला भक्तिमान् पुरुष है वह मेरा प्यारा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.17॥ द्वेषहर्षादिराहित्यमपि ज्ञानिनो लक्षणमित्याह -- **किञ्चेति।**
-सर्वारम्भपरित्यागीत्यनेन विहितकाम्यत्यागस्योक्तत्वाद्विहितादन्यत्र
-मासङ्कोचीति विशिनष्टि -- **शुभाशुभेति।**
+॥12.17॥ द्वेषहर्षादिराहित्यमपि ज्ञानिनो लक्षणमित्याह -- **किञ्चेति।** सर्वारम्भपरित्यागीत्यनेन विहितकाम्यत्यागस्योक्तत्वाद्विहितादन्यत्र मासङ्कोचीति विशिनष्टि -- **शुभाशुभेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -137,5 +128,4 @@ He who neither rejoices, nor hates, nor grieves, nor desires, renouncing good an
 निरय-प्रापकत्वात्, शुभाशुभे कर्मणी परित्यक्तुं संन्यसितुं शीलम् अस्येति  
 शुभाशुभ-परित्यागी यो ऽयमुक्त-लक्षण-विशिष्टो भक्तिमान् स मे प्रियः ।  
 सर्वत्र समत्वम् अपि ज्ञानिलक्षणमित्याह—
-</details>
 </details>

@@ -9,46 +9,45 @@ title = "22 रुद्रादित्या वसवो"
 असुराः विरोचन-प्रभृतयः सिद्धाः कपिलादयः  
 तेषां संघाः गन्धर्व-यक्षा-सुर-सिद्ध-संघाः;  
 ते **वीक्षन्ते** पश्यन्ति **त्वा** त्वां **विस्मिताः**  
-विस्मयमापन्नाः सन्तः ते **एव सर्वे**॥  
-यस्मात् --,
-</details>
+विस्मयमापन्नाः सन्तः ते **एव सर्वे**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.22॥ --,**रुद्रादित्याः वसवो ये च साध्याः** रुद्रादयः गणाः **विश्वे**देवाः **अश्विनौ च** देवौ **मरुतश्च ऊष्मपाश्च** पितरः; **गन्धर्वयक्षासुरसिद्धसंघाः** गन्धर्वाः हाहाहूहूप्रभृतयः यक्षाः कुबेरप्रभृतयः असुराः विरोचनप्रभृतयः सिद्धाः कपिलादयः तेषां संघाः गन्धर्वयक्षासुरसिद्धसंघाः; ते **वीक्षन्ते** पश्यन्ति **त्वा** त्वां **विस्मिताः** विस्मयमापन्नाः सन्तः ते **एव सर्वे**॥ यस्मात् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.22 Ye, those who are; the rudra-adityah, Rudras and Adityas; vasavah,
-the Vasus; and sadhyah, the Sadhyas-the groups of Rudras and other gods;
-the gods visve, Visve-devas; and asvinau, the two Asvins; marutah, the
-Maruts; and usmapah, the Usmapas, (a class of) manes; and
-gandharva-yaksa-asura-siddha-sanghah, hosts of Gandharvas-viz Haha, Huhu
-and others-, Yaksas-viz Kubera and others-, demons-Virocana and others-,
-and Siddhas-Kapila and others; sarve eva, all of those very ones;
-viksante, gaze; tva, (i.e.) tvam, at You; vismitah eva, being indeed
-struck with wonder. For,
+11.22 Ye, those who are; the rudra-adityah, Rudras and Adityas; vasavah, the Vasus; and sadhyah, the Sadhyas-the groups of Rudras and other gods; the gods visve, Visve-devas; and asvinau, the two Asvins; marutah, the Maruts; and usmapah, the Usmapas, (a class of) manes; and gandharva-yaksa-asura-siddha-sanghah, hosts of Gandharvas-viz Haha, Huhu and others-, Yaksas-viz Kubera and others-, demons-Virocana and others-, and Siddhas-Kapila and others; sarve eva, all of those very ones; viksante, gaze; tva, (i.e.) tvam, at You; vismitah eva, being indeed struck with wonder.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.22॥ तथा और भी --, जो रुद्र; आदित्य; वसु और साध्य आदि देवगण हैं; एवं
-जो विश्वेदेव; दोनों अश्विनीकुमार; वायुदेव और ऊष्मपा नामक पितृगण हैं तथा
-जो गन्धर्व; यक्ष; असुर और सिद्धोंके समुदाय हैं यानी हाहाहूहू आदि
-गन्धर्व; कुबेरादि यक्ष; विरोचनादि असुर और कपिलादि सिद्ध इन सबके समुदाय
-हैं; वे सभी आश्चर्ययुक्त हुए आपको देख रहे हैं।  
+॥11.22॥ तथा और भी --, जो रुद्र; आदित्य; वसु और साध्य आदि देवगण हैं; एवं जो विश्वेदेव; दोनों अश्विनीकुमार; वायुदेव और ऊष्मपा नामक पितृगण हैं तथा जो गन्धर्व; यक्ष; असुर और सिद्धोंके समुदाय हैं यानी हाहाहूहू आदि गन्धर्व; कुबेरादि यक्ष; विरोचनादि असुर और कपिलादि सिद्ध इन सबके समुदाय हैं; वे सभी आश्चर्ययुक्त हुए आपको देख रहे हैं।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.22॥ दृश्यमानस्य भगवद्-रूपस्य विस्मय-करत्वे हेत्वन्तरम् आह --
-**किञ्चेति।** त एवोक्ता रुद्रादयः सर्वे विस्मयमापन्नास्त्वां पश्यन्तीति
-संबन्धः।
+॥11.22॥ दृश्यमानस्य भगवद्-रूपस्य विस्मय-करत्वे हेत्वन्तरम् आह -- **किञ्चेति।** त एवोक्ता रुद्रादयः सर्वे विस्मयमापन्नास्त्वां पश्यन्तीति संबन्धः।
+
+</details>
+
+</details>
+
+  
+यस्मात् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -123,5 +122,4 @@ The Rudras, Âdityas, Vasus, and Sâdhyas, Visvas and Asvins, Maruts and Ûshmap
 गन्धर्वाः हाहा-हूहू प्रभृतयः यक्षाः कुबेर-प्रभृतयः,  
 असुरा विरोचन-प्रभृतयः, भूभार-भूता दुर्योधनादयश् च सिद्धाः कपिलादयश् च, तेषां संघाः सर्व एव विस्मिताः सन्तः त्वां वीक्षन्ते पश्यन्ति ।  
 भगवद्-रूप-दर्शनेतो लोक-त्रयं व्यथितमित्युपसंहरति—
-</details>
 </details>

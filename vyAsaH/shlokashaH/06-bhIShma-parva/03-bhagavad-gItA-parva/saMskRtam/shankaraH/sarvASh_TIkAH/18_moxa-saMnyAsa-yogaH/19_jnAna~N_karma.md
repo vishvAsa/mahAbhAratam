@@ -5,89 +5,128 @@ title = "19 ज्ञानङ् कर्म"
 <details><summary>शङ्करः</summary>
 
 ॥18.19॥ --,**ज्ञानं कर्म च;** कर्म क्रिया; न कारकं पारिभाषिकम् ईप्सिततमं कर्म; **कर्ता च** निर्वर्तकः क्रियाणां **त्रिधा एव;** अवधारणं गुण-व्यतिरिक्त-जात्य्-अन्तराभाव-प्रदर्शनार्थं **  
-गुणभेदतः** सत्त्वादि-भेदेन इत्य् अर्थः।  
-**प्रोच्यते** कथ्यते **गुण-संख्याने** कापिले शास्त्रे  
-तद् अपि गुण-संख्यान-शास्त्रं गुण-भोक्तृ-विषये प्रमाणम् एव।  
-परमार्थ-ब्रह्मैकत्व-विषये यद्यपि विरुध्यते;  
-तथापि ते हि कापिलाः गुण-गौण-व्यापार-निरूपणे अभियुक्ताः  
-इति तच्-छास्त्रम् अपि वक्ष्यमाणार्थ-स्तुत्य्-अर्थत्वेन उपादीयते इति न विरोधः।  
-**यथावत्** यथान्यायं यथाशास्त्रं **श्रृणु तान्यपि** ज्ञानादीनि  
-तद् भेद-जातानि गुण-भेद-कृतानि श्रृणु; वक्ष्यमाणे अर्थे मनःसमाधिं कुरु इत्य् अर्थः॥  
-ज्ञानस्य तु तावत् त्रि-विधत्वम् उच्यते --,
-</details>
+गुणभेदतः** सत्त्वादि-भेदेन इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.19॥ --,**ज्ञानं कर्म च;** कर्म क्रिया; न कारकं पारिभाषिकम् ईप्सिततमं कर्म; **कर्ता च** निर्वर्तकः क्रियाणां **त्रिधा एव;** अवधारणं गुणव्यतिरिक्तजात्यन्तराभावप्रदर्शनार्थं **गुणभेदतः** सत्त्वादिभेदेन इत्यर्थः। **प्रोच्यते** कथ्यते **गुणसंख्याने** कापिले शास्त्रे तदपि गुणसंख्यानशास्त्रं गुणभोक्तृविषये प्रमाणमेव। परमार्थब्रह्मैकत्वविषये यद्यपि विरुध्यते; तथापि ते हि कापिलाः गुणगौणव्यापारनिरूपणे अभियुक्ताः इति तच्छास्त्रमपि वक्ष्यमाणार्थस्तुत्यर्थत्वेन उपादीयते इति न विरोधः। **यथावत्** यथान्यायं यथाशास्त्रं **श्रृणु तान्यपि** ज्ञानादीनि तद्भेदजातानि गुणभेदकृतानि श्रृणु; वक्ष्यमाणे अर्थे मनःसमाधिं कुरु इत्यर्थः॥ ज्ञानस्य तु तावत् त्रिविधत्वम् उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.19 Jnanam, knowledge; karma, action-not the objective case in the
-technical sense, which is defined as 'that which is most cheirshed by
-the subject'; and karta, agent, the accomplisher of actions; procyate,
-are stated; guna-sankhyane, in the teaching about the gunas, in the
-philosophy of Kapila; to be eva, only (-only is used for emphasis, by
-way of showing that they have no classification other than that based on
-the gunas-); tridha, of three kinds; guna-bhedatah, according to the
-differences of the gunas, i.e. according to the differences of sattva
-etc. Even that philosophy teaching about the gunas is certainly vaild so
-far as it concerns the experiencer of the gunas, though it is
-contradictory so far as the non-duality of the supreme Reality, Brahman,
-is concerned. Those followers of Kapila are acknoweldge authorities in
-the ascertainment of the functions of the gunas and their derivatives.
-Hence, that scripture, too, is being referred to by way of eulogy of the
-subject-matter going to be spoken of. Therefore there is no
-contradiction. Srnu, hear; tani, about them; api, also; yathavat, as
-they are, as established by reason and as propounded in the scriptures.
-Hear about knowledge etc. and all their diversities created by the
-differences of the gunas. The idea is , 'Concentrate your mind on the
-subject going to be taught.' And now the threefold classification of
-knowledge is being stated:
+18.19 Jnanam, knowledge; karma, action-not the objective case in the technical sense, which is defined as 'that which is most cheirshed by the subject'; and karta, agent, the accomplisher of actions; procyate, are stated; guna-sankhyane, in the teaching about the gunas, in the philosophy of Kapila; to be eva, only (-only is used for emphasis, by way of showing that they have no classification other than that based on the gunas-); tridha, of three kinds; guna-bhedatah, according to the differences of the gunas, i.e. according to the differences of sattva etc. Even that philosophy teaching about the gunas is certainly vaild so far as it concerns the experiencer of the gunas, though it is contradictory so far as the non-duality of the supreme Reality, Brahman, is concerned.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.19॥ क्रिया; कारक और फल सभी त्रिगुणात्मक हैं; अतः सत्त्व; रज और तम
-इन तीनों गुणोंके भेदसे उन सबका त्रिविध भेद बतलाना है। सो आरम्भ करते हैं
---, यहाँ कर्म शब्दका अर्थ क्रिया है; कर्ताका अत्यन्त इष्ट पारिभाषिक शब्द
-कारकरूप कर्म नहीं। ज्ञान; कर्म और कर्ता अर्थात् क्रिया करनेवाला -- ये
-तीनों ही; गुणोंकी संख्या करनेवाले शास्त्रोंमें अर्थात् कपिलमुनिप्रणीत
-शास्त्रमें गुणोंके भेदसे यानी सात्त्विक आदि भेदसे; प्रत्येक तीनतीन
-प्रकारके बतलाये गये हैं। यहाँ त्रिधाके साथ एव शब्द जोड़कर यह आशय प्रकट
-किया गया है; कि उक्त तीनों पदार्थ गुणोंसे अतिरिक्त अन्य जातिके नहीं हैं।
-वह गुणोंकी संख्या करनेवाला कापिलशास्त्र यद्यपि परमार्थब्रह्मकी एकताके
-विषयमें (भगवान्के सिद्धान्तसे) विरुद्ध है तो भी गुणोंके भोक्ता ( जीव )
-के विषयमें तो प्रमाण है ही। वे कापिलसाङ्ख्यके अनुयायी; गुण और गुणके
-व्यापारका निरूपण करनेमें निपुण हैं। इसलिये उनका शास्त्र भी आगे कहे हुए
-अभिप्रायकी स्तुति करनेके लिये प्रमाणरूपसे ग्रहण किया जाता है; सुतरां कोई
-विरोध नहीं है। उनको अर्थात् ज्ञान; कर्म और कर्ताको तथा गुणोंके अनुसार
-किये हुए उनके सात्त्विक आदि समस्त भेदोंको; तू यथावत् -- जैसा शास्त्रमें
-न्यायानुसार कहा है उसी प्रकार सुन अर्थात् आगे कही जानेवाली बातमें चित्त
-लगा।
+॥18.19॥ क्रिया; कारक और फल सभी त्रिगुणात्मक हैं; अतः सत्त्व; रज और तम इन तीनों गुणोंके भेदसे उन सबका त्रिविध भेद बतलाना है। सो आरम्भ करते हैं --, यहाँ कर्म शब्दका अर्थ क्रिया है; कर्ताका अत्यन्त इष्ट पारिभाषिक शब्द कारकरूप कर्म नहीं। ज्ञान; कर्म और कर्ता अर्थात् क्रिया करनेवाला -- ये तीनों ही; गुणोंकी संख्या करनेवाले शास्त्रोंमें अर्थात् कपिलमुनिप्रणीत शास्त्रमें गुणोंके भेदसे यानी सात्त्विक आदि भेदसे; प्रत्येक तीनतीन प्रकारके बतलाये गये हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥18.19॥ अनन्तरश्लोकदशकतात्पर्यमाह -- **अथेति।**
-ज्ञानादिप्रस्तावानन्तर्यमथशब्दार्थः। इदानीं
-प्रस्तुतज्ञानाद्यवान्तरभेदापेक्षायामित्यर्थः। तेषां गुणभेदात्त्रैविध्ये
-हेतुमाह -- **गुणात्मकत्वादिति।** वक्तव्यो वक्ष्यमाणश्लोकनवकेनेति शेषः।
-एवं स्थिते प्रथममवान्तरभेदप्रतिज्ञा क्रियत इत्याह -- **इत्यारभ्यत इति।**
-कर्तुरीप्सिततमं कर्मेति यत्तत्परिभाष्यते तन्नात्र कर्मशब्दवाच्यमित्याह
--- **नेति।** गुणातिरेकेण विधान्तरं ज्ञानादिषु नेति
-निर्धारयितुमवधारणमित्याह -- **गुणेति।** ज्ञानादीनां प्रत्येकं
-गुणभेदप्रयुक्ते त्रैविध्ये प्रमाणमाह -- **प्रोच्यत** **इति।** नतु कापिलं
-पातञ्जलमित्यादि शास्त्रं विरुद्धार्थत्वादप्रमाणं कथमिह प्रमाणीक्रियते
-तत्राह -- **तदपीति।** विषयविशेषे विरोधेऽपि प्रकृतेऽर्थे
-प्रामाण्यमविरुद्धमित्यर्थः। यद्यपि कापिलादयो गुणवृत्तिविचारे
-गौणव्यापारस्य भोगादेर्निरूपणे च निपुणास्तथापि कथं तदीयं शास्त्रमत्र
-प्रमाणीकृतमित्याशङ्क्याह -- **ते हीति।** ज्ञानादिषु प्रत्येकमवान्तरभेदो
-वक्ष्यमाणोऽर्थस्तस्य तन्त्रान्तरेऽपि प्रसिद्धिकथनं स्तुतिस्तादर्थ्येन
-कापिलादिमतोपादानमिहोपयोगीत्यर्थः। तृतीयपादस्याविरुद्धार्थत्वं निगमयति --
-**नेति।** यथावदित्यादिव्याचष्टे -- **यथान्यायमिति।**
+
+</details>
+
+</details>
+
+  
+**प्रोच्यते** कथ्यते **गुण-संख्याने** कापिले शास्त्रे  
+तद् अपि गुण-संख्यान-शास्त्रं गुण-भोक्तृ-विषये प्रमाणम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those followers of Kapila are acknoweldge authorities in the ascertainment of the functions of the gunas and their derivatives. Hence, that scripture, too, is being referred to by way of eulogy of the subject-matter going to be spoken of.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ त्रिधाके साथ एव शब्द जोड़कर यह आशय प्रकट किया गया है; कि उक्त तीनों पदार्थ गुणोंसे अतिरिक्त अन्य जातिके नहीं हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानादिप्रस्तावानन्तर्यमथशब्दार्थः। इदानीं प्रस्तुतज्ञानाद्यवान्तरभेदापेक्षायामित्यर्थः। तेषां गुणभेदात्त्रैविध्ये हेतुमाह -- **गुणात्मकत्वादिति।** वक्तव्यो वक्ष्यमाणश्लोकनवकेनेति शेषः।
+
+</details>
+
+</details>
+
+  
+परमार्थ-ब्रह्मैकत्व-विषये यद्यपि विरुध्यते;  
+तथापि ते हि कापिलाः गुण-गौण-व्यापार-निरूपणे अभियुक्ताः  
+इति तच्-छास्त्रम् अपि वक्ष्यमाणार्थ-स्तुत्य्-अर्थत्वेन उपादीयते इति न विरोधः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore there is no contradiction. Srnu, hear; tani, about them; api, also; yathavat, as they are, as established by reason and as propounded in the scriptures.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह गुणोंकी संख्या करनेवाला कापिलशास्त्र यद्यपि परमार्थब्रह्मकी एकताके विषयमें (भगवान्के सिद्धान्तसे) विरुद्ध है तो भी गुणोंके भोक्ता ( जीव ) के विषयमें तो प्रमाण है ही।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एवं स्थिते प्रथममवान्तरभेदप्रतिज्ञा क्रियत इत्याह -- **इत्यारभ्यत इति।** कर्तुरीप्सिततमं कर्मेति यत्तत्परिभाष्यते तन्नात्र कर्मशब्दवाच्यमित्याह -- **नेति।** गुणातिरेकेण विधान्तरं ज्ञानादिषु नेति निर्धारयितुमवधारणमित्याह -- **गुणेति।** ज्ञानादीनां प्रत्येकं गुणभेदप्रयुक्ते त्रैविध्ये प्रमाणमाह -- **प्रोच्यत** **इति।** नतु कापिलं पातञ्जलमित्यादि शास्त्रं विरुद्धार्थत्वादप्रमाणं कथमिह प्रमाणीक्रियते तत्राह -- **तदपीति।** विषयविशेषे विरोधेऽपि प्रकृतेऽर्थे प्रामाण्यमविरुद्धमित्यर्थः। यद्यपि कापिलादयो गुणवृत्तिविचारे गौणव्यापारस्य भोगादेर्निरूपणे च निपुणास्तथापि कथं तदीयं शास्त्रमत्र प्रमाणीकृतमित्याशङ्क्याह -- **ते हीति।**
+
+</details>
+
+</details>
+
+  
+**यथावत्** यथान्यायं यथाशास्त्रं **श्रृणु तान्यपि** ज्ञानादीनि  
+तद् भेद-जातानि गुण-भेद-कृतानि श्रृणु; वक्ष्यमाणे अर्थे मनःसमाधिं कुरु इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hear about knowledge etc. and all their diversities created by the differences of the gunas.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वे कापिलसाङ्ख्यके अनुयायी; गुण और गुणके व्यापारका निरूपण करनेमें निपुण हैं। इसलिये उनका शास्त्र भी आगे कहे हुए अभिप्रायकी स्तुति करनेके लिये प्रमाणरूपसे ग्रहण किया जाता है; सुतरां कोई विरोध नहीं है। उनको अर्थात् ज्ञान; कर्म और कर्ताको तथा गुणोंके अनुसार किये हुए उनके सात्त्विक आदि समस्त भेदोंको; तू यथावत् -- जैसा शास्त्रमें न्यायानुसार कहा है उसी प्रकार सुन अर्थात् आगे कही जानेवाली बातमें चित्त लगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानादिषु प्रत्येकमवान्तरभेदो वक्ष्यमाणोऽर्थस्तस्य तन्त्रान्तरेऽपि प्रसिद्धिकथनं स्तुतिस्तादर्थ्येन कापिलादिमतोपादानमिहोपयोगीत्यर्थः।
+
+</details>
+
+</details>
+
+  
+ज्ञानस्य तु तावत् त्रि-विधत्वम् उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is , 'Concentrate your mind on the subject going to be taught.' And now the threefold classification of knowledge is being stated:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तृतीयपादस्याविरुद्धार्थत्वं निगमयति -- **नेति।** यथावदित्यादिव्याचष्टे -- **यथान्यायमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -286,5 +325,4 @@ Knowledge and action, and the agent, are said in the science of the guṇas to b
 प्रत्येकं त्रिधैव प्रोच्यते, तान्यपि वक्ष्यमाणानि ज्ञानादीनि यथावच्छृणु ।  
 त्रिधैवेत्येवकारतः सत्त्वादि-गुण-त्रयातिरेकेण जात्य्-अन्तराभावो द्योत्यते ।  
 इदानीं ज्ञानस्य तावत् त्रैविध्यमुच्यते—सर्वभूतेष्विति त्रिभिः ।
-</details>
 </details>

@@ -5,49 +5,31 @@ title = "75 व्यासप्रसादाच्छ्रुतवान�
 <details><summary>शङ्करः</summary>
 
 ॥18.75॥ --,**व्यास-प्रसादात्** ततः दिव्य-चक्षुर्लाभात् **श्रुतवान्** इमं संवादं **गुह्यतमं परं योगम्;** योगार्थत्वात् ग्रन्थो ऽपि योगः; संवादम् इमं योगम् एव वा **योगेश्वरात् कृष्णात् साक्षात् कथयतः स्वयम्;** न परम्परया॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.75॥ --,**व्यासप्रसादात्** ततः दिव्यचक्षुर्लाभात् **श्रुतवान्** इमं संवादं **गुह्यतमं परं योगम्;** योगार्थत्वात् ग्रन्थोऽपि योगः; संवादम् इमं योगमेव वा **योगेश्वरात् कृष्णात् साक्षात् कथयतः स्वयम्;** न परम्परया॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.75 And vyasa-prasadat, through the favour of Vyasa, by having
-received divine vision from him; aham, I; srutvan, heard; etat \[The
-Commentator uses etam in the masculine gender, in place of etat in the
-text, because it refers to the masculine word samvada.\] (should rather
-be etam), this; guhyam, secret dialogue, such as it is; concerning the
-param, supreme; Yogam, Yoga-or, this dialogue itself is the Yoga because
-it is meant for it-; krsnat, from Krsna; yogeswarat, from the Lord of
-yogas; kathayatah, while He was speaking; svayam, Himself; saksat,
-actually; not indirectly through others.
+18.75 And vyasa-prasadat, through the favour of Vyasa, by having received divine vision from him; aham, I; srutvan, heard; etat \[The Commentator uses etam in the masculine gender, in place of etat in the text, because it refers to the masculine word samvada.\] (should rather be etam), this; guhyam, secret dialogue, such as it is; concerning the param, supreme; Yogam, Yoga-or, this dialogue itself is the Yoga because it is meant for it-; krsnat, from Krsna; yogeswarat, from the Lord of yogas; kathayatah, while He was speaking; svayam, Himself; saksat, actually; not indirectly through others.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.75॥ और इसे --, मैंने ( भगवान् ) व्यासजीकी कृपासे उनसे दिव्यचक्षु
-पाकर इस परम गुह्य संवादको और परम योगको,( सुना ) अथवा ( यों समझो कि )
-योगविषयक होनेसे यह संवाद ही योग है; अतः इस संवादरूप योगको मैंने योगेश्वर
-भगवान् श्रीकृष्णसे; साक्षात् स्वयं कहते हुए सुना है; परम्परासे नहीं।
+॥18.75॥ और इसे --, मैंने ( भगवान् ) व्यासजीकी कृपासे उनसे दिव्यचक्षु पाकर इस परम गुह्य संवादको और परम योगको,( सुना ) अथवा ( यों समझो कि ) योगविषयक होनेसे यह संवाद ही योग है; अतः इस संवादरूप योगको मैंने योगेश्वर भगवान् श्रीकृष्णसे; साक्षात् स्वयं कहते हुए सुना है; परम्परासे नहीं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.75॥ प्रकृष्टं संवादं कथम् अश्रौषीर् इति चेत्तत्राह -- **तं चेति।**
-एतत्-पदं संवादपरत्वात्पुंल्लिङ्गत्वेन नेतव्यमित्याह -- **एतम् इति।**
-परम-पुरुषार्थौपयिकत्वात् परत्वं परं गुह्यम् अतिशयेन गुह्यं रहस्यम् इति वा।  
-योगो
-ज्ञानं कर्म च तद् अर्थत्वाद् अयं संवादो योग उक्तः;  
-अथवा चित्त-वृत्ति-निरोधस्य
-योगस्याङ्गत्वाद् अयं संवादो योग इत्य् आह -- **संवादम् इति।** योगानाम् ईश्वरो
-योगेश्वरस् तद् अनुग्रह-हेतुत्वाद् योग तत्-फलयोस् ततः साक्षाद् अव्यवधानेन श्रुतवान्न
-परं-परयेत्याह -- **योगेश्वराद् इति।** स्वयं स्वेन
-परमेश्वरेणातिरस्-कृत-ज्ञानैश्वर्य-रूपेण  
+॥18.75॥ प्रकृष्टं संवादं कथम् अश्रौषीर् इति चेत्तत्राह -- **तं चेति।** एतत्-पदं संवादपरत्वात्पुंल्लिङ्गत्वेन नेतव्यमित्याह -- **एतम् इति।** परम-पुरुषार्थौपयिकत्वात् परत्वं परं गुह्यम् अतिशयेन गुह्यं रहस्यम् इति वा। योगो ज्ञानं कर्म च तद् अर्थत्वाद् अयं संवादो योग उक्तः;  
+अथवा चित्त-वृत्ति-निरोधस्य योगस्याङ्गत्वाद् अयं संवादो योग इत्य् आह -- **संवादम् इति।** योगानाम् ईश्वरो योगेश्वरस् तद् अनुग्रह-हेतुत्वाद् योग तत्-फलयोस् ततः साक्षाद् अव्यवधानेन श्रुतवान्न परं-परयेत्याह -- **योगेश्वराद् इति।** स्वयं स्वेन परमेश्वरेणातिरस्-कृत-ज्ञानैश्वर्य-रूपेण  
 कथयतो व्याचक्षाणादित्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -147,5 +129,4 @@ Through the grace of Vyâsa have I heard this Supreme and most secret Yoga direc
 कस्माद् इति तत्राह-कृष्णादिति साक्षात्स्वयम् एव कथयत उपायोपेय-भूत-निष्ठाद्वयात्मकं गीताशास्त्रं  
 योगेश्वरात् कृष्णात् ब्रह्मादि-स्तम्बान्तदेशिकादित्यर्थः ।  
 एतद् एव स्मृत्वा सदा हृष्यामीत्याह-
-</details>
 </details>

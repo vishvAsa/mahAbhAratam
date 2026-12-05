@@ -7,46 +7,52 @@ title = "11 दिव्यमाल्याम्बरधरन्"
 ॥11.11॥ --,**दिव्य-माल्याम्बर-धरं** दिव्यानि माल्यानि पुष्पाणि अम्बराणि वस्त्राणि **च** ध्रियन्ते  
 येन ईश्वरेण तं दिव्य-माल्याम्बर-धरम्; दिव्य-गन्धानुलेपनं **दिव्यं  
 गन्धानुलेपनं** यस्य तं दिव्य-गन्धानुलेपनम्; **सर्वाश्चर्यम् अयं** सर्वाश्चर्य-प्रायं **देवम् अनन्तं** न अस्य अन्तः अस्ति इति अनन्तः  
-तम्; **विश्वतो मुखं** सर्वतो-मुखं सर्व-भूतात्म-भूतत्वात्; तं दर्शयाम् आस।  
-अर्जुनः ददर्श इति वा अध्याह्रियते॥  
-या पुनर् भगवतः विश्व-रूपस्य भाः; तस्या उपमा उच्यते --,
-</details>
+तम्; **विश्वतो मुखं** सर्वतो-मुखं सर्व-भूतात्म-भूतत्वात्; तं दर्शयाम् आस।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.11॥ --,**दिव्यमाल्याम्बरधरं** दिव्यानि माल्यानि पुष्पाणि अम्बराणि वस्त्राणि **च** ध्रियन्ते येन ईश्वरेण तं दिव्यमाल्याम्बरधरम्; दिव्यगन्धानुलेपनं **दिव्यं गन्धानुलेपनं** यस्य तं दिव्यगन्धानुलेपनम्; **सर्वाश्चर्यमयं** सर्वाश्चर्यप्रायं **देवम् अनन्तं** न अस्य अन्तः अस्ति इति अनन्तः तम्; **विश्वतोमुखं** सर्वतोमुखं सर्वभूतात्मभूतत्वात्; तं दर्शयामास। अर्जुनः ददर्श इति वा अध्याह्रियते॥ या पुनर्भगवतः विश्वरूपस्य भाः; तस्या उपमा उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.11 Divya-malya-ambara-dharam, wearing heavenly garlands and
-apparel-the God wearing celestial flowers and clothings;
-divya-gandha-anulepanam, anointed with heavenly scents;
-sarva-ascaryamayam, abounding in all kinds of wonder; devam,
-resplendent; anantam, infinite, boundless; and visvato-mukham, with
-faces everywhere-He being the Self of all beings. 'He showed (to
-Arjuna)', or 'Arjuna saw', is to be supplied. An illustration is once
-more being given of the effulgence of the Cosmic form of the Lord:
+11.11 Divya-malya-ambara-dharam, wearing heavenly garlands and apparel-the God wearing celestial flowers and clothings; divya-gandha-anulepanam, anointed with heavenly scents; sarva-ascaryamayam, abounding in all kinds of wonder; devam, resplendent; anantam, infinite, boundless; and visvato-mukham, with faces everywhere-He being the Self of all beings. 'He showed (to Arjuna)', or 'Arjuna saw', is to be supplied.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.11॥ तथा --, जिस ईश्वरने दिव्य पुष्पमालाओं और वस्त्रोंको धारण कर
-रक्खा है; जिसने दिव्य गन्धका अनुलेपन कर रक्खा है; जो समस्त आश्चर्यमय
-दृश्योंसे युक्त है; जो सब भूतोंका आत्मा होनेके कारण सब ओर मुखवाला है तथा
-जिसका अन्त नहीं है ऐसा अनन्त और दिव्य विराट्रूप भगवान्ने अर्जुनको
-दिखलाया; इस प्रकार पूर्वश्लोकसे अन्वय कर लेना चाहिये अथवा अर्जुनने ऐसा
-रूप देखा इस प्रकार अध्याहार कर लेना चाहिये।  
+॥11.11॥ तथा --, जिस ईश्वरने दिव्य पुष्पमालाओं और वस्त्रोंको धारण कर रक्खा है; जिसने दिव्य गन्धका अनुलेपन कर रक्खा है; जो समस्त आश्चर्यमय दृश्योंसे युक्त है; जो सब भूतोंका आत्मा होनेके कारण सब ओर मुखवाला है तथा जिसका अन्त नहीं है ऐसा अनन्त और दिव्य विराट्रूप भगवान्ने अर्जुनको दिखलाया; इस प्रकार पूर्वश्लोकसे अन्वय कर लेना चाहिये अथवा अर्जुनने ऐसा रूप देखा इस प्रकार अध्याहार कर लेना चाहिये।  
   
 ,
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.11॥ उक्त-रूपवन्तं भगवन्तं प्रकारान्तरेण विशिनष्टि --
-**किञ्चेति।**अर्जुन इति अध्याहारे ऽपि पद-संघटनासंभवात्।
+॥11.11॥
+
+</details>
+
+</details>
+
+  
+अर्जुनः ददर्श इति वा अध्याह्रियते॥   
+या पुनर् भगवतः विश्व-रूपस्य भाः; तस्या उपमा उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+An illustration is once more being given of the effulgence of the Cosmic form of the Lord:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्त-रूपवन्तं भगवन्तं प्रकारान्तरेण विशिनष्टि -- **किञ्चेति।**अर्जुन इति अध्याहारे ऽपि पद-संघटनासंभवात्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -123,5 +129,4 @@ Wearing heavenly garlands and vestures, anointed with heavenly unguents, all-won
 एवं-रूपं भगवन्तमर्जुनो ददर्शेत्यर्थः ।  
 भगवतो विश्व-रूपत्वेन विश्वस्य जडत्वेन चाभारूपत्वाद् यदि तस्य भारूपत्वमुच्येत  
 तदा तस्योपमा कीदृशीत्यत आह—
-</details>
 </details>

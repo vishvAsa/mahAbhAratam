@@ -4,50 +4,53 @@ title = "25 धूमो रात्रिस्तथा"
 
 <details><summary>शङ्करः</summary>
 
-॥8.25॥ --,**धूमो रात्रिः** धूमाभिमानिनी रात्र्य्-अभिमानिनी च देवता।  
-**तथा कृष्णः** कृष्ण-पक्ष-देवता।  
-**षण्मासा दक्षिणायनम्** इति च पूर्ववत् देवतैव।  
-**तत्र** चन्द्रमसि भवं **चान्द्रमसं ज्योतिः**  
-फलम् इष्टादि-कारी **योगी** कर्मी **प्राप्य** भुक्त्वा  
-तत्-क्षयात् इह पुनः **निवर्तते**॥
-</details>
+॥8.25॥ --,**धूमो रात्रिः** धूमाभिमानिनी रात्र्य्-अभिमानिनी च देवता।   
+**तथा कृष्णः** कृष्ण-पक्ष-देवता।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.25॥ --,**धूमो रात्रिः** धूमाभिमानिनी रात्र्यभिमानिनी च देवता। **तथा कृष्णः** कृष्णपक्षदेवता। **षण्मासा दक्षिणायनम्** इति च पूर्ववत् देवतैव। **तत्र** चन्द्रमसि भवं **चान्द्रमसं ज्योतिः** फलम् इष्टादिकारी **योगी** कर्मी **प्राप्य** भुक्त्वा तत्क्षयात् इह पुनः **निवर्तते**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.25 Dhuman, smoke; and ratrih night, are the deities presiding over
-smoke and night. Similarly, krsnah, the dark fornight, means the deity
-of the dark fortnight. Just as before, by sanmasah daksinayanam the six
-months of the Southern solstice, also is verily meant a deity. Tatra,
-following this Path; yogi, the yogi who performs sacrifices etc., the
-man of actions; prapya, having reached; candramasam jyotih, the lunar
-light-having enjoyed the results (of his actions); nivartate, returns,
-on their exhaustion.
+8.25 Dhuman, smoke; and ratrih night, are the deities presiding over smoke and night. Similarly, krsnah, the dark fornight, means the deity of the dark fortnight.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.25॥ जिस मार्गमें धूम और रात्रि है अर्थात् धूमाभिमानी और
-रात्रिअभिमानी देवता हैं तथा कृष्णपक्ष अर्थात् कृष्णपक्षका देवता है एवं
-दक्षिणायनके छः महीने हैं अर्थात् पूर्ववत् दक्षिणायन मार्गाभिमानी देवता
-है उस मार्गमें ( उन उपर्युक्त देवताओंके अधिकारमें मरकर ) गया हुआ योगी
-अर्थात् इष्टपूर्त आदि कर्म करनेवाला कर्मी चन्द्रमाकी ज्योतिको अर्थात्
-कर्मफलको प्राप्त होकर -- भोगकर उस कर्मफलका क्षय होनेपर लौट आता है।
+॥8.25॥ जिस मार्गमें धूम और रात्रि है अर्थात् धूमाभिमानी और रात्रिअभिमानी देवता हैं तथा कृष्णपक्ष अर्थात् कृष्णपक्षका देवता है एवं दक्षिणायनके छः महीने हैं अर्थात् पूर्ववत् दक्षिणायन मार्गाभिमानी देवता है उस मार्गमें ( उन उपर्युक्त देवताओंके अधिकारमें मरकर ) गया हुआ योगी अर्थात् इष्टपूर्त आदि कर्म करनेवाला कर्मी चन्द्रमाकी ज्योतिको अर्थात् कर्मफलको प्राप्त होकर -- भोगकर उस कर्मफलका क्षय होनेपर लौट आता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.25॥ प्रकृतं देवयानं पन्थानं स्तोतुं पितृयाणम् उपन्यस्यति -- **धूम
-इति।** अत्रापि मार्ग-चिह्नानि भोग-भूमीश् च व्यवच्छिद्याति-वाहिक-देवता-विषयत्वं
-धूमादि-पदानां विभजते -- **धूमेत्यादिना।** तत्रेति सप्तमी पूर्ववद् एव
-सामीप्यार्था इष्टादीत्यादि-शब्देन पूर्त-दत्ते गृह्येते।
-कृतात्यये ऽनुशय-वानिति न्यायं सूचयति -- **तत्-क्षयाद् इति।**
+॥8.25॥
+
+</details>
+
+</details>
+
+  
+**षण्मासा दक्षिणायनम्** इति च पूर्ववत् देवतैव।   
+**तत्र** चन्द्रमसि भवं **चान्द्रमसं ज्योतिः**  
+फलम् इष्टादि-कारी **योगी** कर्मी **प्राप्य** भुक्त्वा  
+तत्-क्षयात् इह पुनः **निवर्तते**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Just as before, by sanmasah daksinayanam the six months of the Southern solstice, also is verily meant a deity. Tatra, following this Path; yogi, the yogi who performs sacrifices etc., the man of actions; prapya, having reached; candramasam jyotih, the lunar light-having enjoyed the results (of his actions); nivartate, returns, on their exhaustion.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकृतं देवयानं पन्थानं स्तोतुं पितृयाणम् उपन्यस्यति -- **धूम इति।** अत्रापि मार्ग-चिह्नानि भोग-भूमीश् च व्यवच्छिद्याति-वाहिक-देवता-विषयत्वं धूमादि-पदानां विभजते -- **धूमेत्यादिना।** तत्रेति सप्तमी पूर्ववद् एव सामीप्यार्था इष्टादीत्यादि-शब्देन पूर्त-दत्ते गृह्येते। कृतात्यये ऽनुशय-वानिति न्यायं सूचयति -- **तत्-क्षयाद् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -167,5 +170,4 @@ Smoke, night-time, and the dark fortnight, the six months of the southern solsti
 सकल-ब्रह्म-शरणानां रात्रिकृष्ण-पक्ष-दक्षिणायनमरणतो ब्रह्म-प्राप्त्य्-अभावे प्राप्ते  
 तत्राग्न्यादि-शब्दाः तदभिमानि-देवतावाचका  
 इति वक्तुं मार्ग-द्वयस्य नित्यत्वं साधयति—
-</details>
 </details>

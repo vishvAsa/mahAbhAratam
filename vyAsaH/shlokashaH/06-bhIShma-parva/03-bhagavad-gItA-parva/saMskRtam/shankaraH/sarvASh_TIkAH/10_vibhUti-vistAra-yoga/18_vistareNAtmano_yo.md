@@ -5,53 +5,62 @@ title = "18 विस्तरेणात्मनो योगम्"
 <details><summary>शङ्करः</summary>
 
 ॥10.18॥ --,**विस्तरेण आत्मनः योगं** योगैश्वर्य-शक्ति-विशेषं **विभूतिं च** विस्तरं ध्येय-पदार्थानां हे **जनार्दन;** अर्दतेः गति-कर्मणः रूपम्; असुराणां देव-प्रतिपक्ष-भूतानां जनानां नरकादि-गमयितृत्वात् जनार्दनः  
-अभ्युदय-निःश्रेयस-पुरुषार्थ-प्रयोजनं सर्वैः जनैः याच्यते इति वा।  
-**भूयः** पूर्वम् उक्तम् अपि **कथय तृप्तिः** परितोषः **हि** यस्मात् **नास्ति  
-मे** मम **शृण्वतः** त्वन्-मुख-निःसृत-वाक्या**मृतम्**॥**श्री-भगवानुवाच --,**
-</details>
+अभ्युदय-निःश्रेयस-पुरुषार्थ-प्रयोजनं सर्वैः जनैः याच्यते इति वा।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.18॥ --,**विस्तरेण आत्मनः योगं** योगैश्वर्यशक्तिविशेषं **विभूतिं च** विस्तरं ध्येयपदार्थानां हे **जनार्दन;** अर्दतेः गतिकर्मणः रूपम्; असुराणां देवप्रतिपक्षभूतानां जनानां नरकादिगमयितृत्वात् जनार्दनः अभ्युदयनिःश्रेयसपुरुषार्थप्रयोजनं सर्वैः जनैः याच्यते इति वा। **भूयः** पूर्वम् उक्तमपि **कथय तृप्तिः** परितोषः **हि** यस्मात् **नास्ति मे** मम **शृण्वतः** त्वन्मुखनिःसृतवाक्या**मृतम्**॥**श्रीभगवानुवाच --,**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.18 O Janardana: ardana is derived from ard, in the sense of the act
-of going; by virtue of making the janas, the demons who are opposed to
-the gods, go to hell etc. He is called Jana-ardana. Or, He is called so
-because He is prayed to \[The verbal root ard has got a second meaning,
-'to pray'.\] by all beings for the sake of human goals, viz prosperity
-and Liberation. Kathaya, narrate to me; bhuyah, again, though spoken of
-earlier; atmanah, Your own; yogam, yoga-the special ability in the form
-of mystic powers; and vibhutaim, the (divine) manifestations-the variety
-of the objects of meditation; vistarena, elaborately. Hi, for; srnvatah,
-while hearing; (Your) amrtam, nectar-like speech issuing out of Your
-mouth; na asti, there is no; trptih, satiety; me, in me.
+10.18 O Janardana: ardana is derived from ard, in the sense of the act of going; by virtue of making the janas, the demons who are opposed to the gods, go to hell etc. He is called Jana-ardana. Or, He is called so because He is prayed to \[The verbal root ard has got a second meaning, 'to pray'.\] by all beings for the sake of human goals, viz prosperity and Liberation. Kathaya, narrate to me; bhuyah, again, though spoken of earlier; atmanah, Your own; yogam, yoga-the special ability in the form of mystic powers; and vibhutaim, the (divine) manifestations-the variety of the objects of meditation; vistarena, elaborately.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.18॥ हे जनार्दन अपने योगको -- अपनी योगैश्वर्यरूप विशेष शक्तिको और
-विभूतिको यानी चिन्तन करनेयोग्य पदार्थोंके विस्तारको; विस्तारपूर्वक
-कहिये। गमन जिसका कर्म है ऐसी अर्द धातुका रूप जनार्दन है। असुरोंको यानी
-देवोंके प्रतिपक्षी मनुष्योंको नरकादिमें भेजनेवाले होनेसे भगवान्का नाम
-जनार्दन है। अथवा उन्नति और कल्याण -- ये दोनों पुरुषार्थरूप प्रयोजन सब
-लोगोंके द्वारा भगवान्से माँगे जाते हैं; इसलिये भगवान्का नाम जनार्दन है
--- यद्यपि आप पहले कह चुके हैं तो भी फिर कहिये क्योंकि आपके मुखसे निकले
-हुए वाक्यरूप अमृतको सुनतेसुनते मुझे तृप्ति नहीं होती है -- संतोष नहीं
-होता है।
+॥10.18॥ हे जनार्दन अपने योगको -- अपनी योगैश्वर्यरूप विशेष शक्तिको और विभूतिको यानी चिन्तन करनेयोग्य पदार्थोंके विस्तारको; विस्तारपूर्वक कहिये। गमन जिसका कर्म है ऐसी अर्द धातुका रूप जनार्दन है। असुरोंको यानी देवोंके प्रतिपक्षी मनुष्योंको नरकादिमें भेजनेवाले होनेसे भगवान्का नाम जनार्दन है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.18॥ प्रकृतं प्रश्नमुपसंहरति -- **विस्तरेणेति।** अर्दतेर्गतिकर्मणो
-जनार्दनेति रूपम्; तद्व्युत्पादयति -- **असुराणामिति।** प्रकारान्तरेण
-शब्दार्थं व्युत्पादयति -- **अभ्युदयेति।** ननु पूर्वमेव सप्तमे नवमे च
-विभूतिरैश्वर्यं चेश्वरस्य दर्शितं तत्किमिति श्रोतुमिष्यते तत्राह --
-**भूय इति।** अमृतममृतप्रख्यमित्यर्थः।
+॥10.18॥ प्रकृतं प्रश्नमुपसंहरति -- **विस्तरेणेति।** अर्दतेर्गतिकर्मणो जनार्दनेति रूपम्; तद्व्युत्पादयति -- **असुराणामिति।** प्रकारान्तरेण शब्दार्थं व्युत्पादयति -- **अभ्युदयेति।** ननु पूर्वमेव सप्तमे नवमे च विभूतिरैश्वर्यं चेश्वरस्य दर्शितं तत्किमिति श्रोतुमिष्यते तत्राह -- **भूय इति।**
+
+</details>
+
+</details>
+
+  
+**भूयः** पूर्वम् उक्तम् अपि **कथय तृप्तिः** परितोषः **हि** यस्मात् **नास्ति  
+मे** मम **शृण्वतः** त्वन्-मुख-निःसृत-वाक्या**मृतम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hi, for; srnvatah, while hearing; (Your) amrtam, nectar-like speech issuing out of Your mouth; na asti, there is no; trptih, satiety; me, in me.
+
+</details>
+
+</details>
+
+**श्री-भगवानुवाच --,**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा उन्नति और कल्याण -- ये दोनों पुरुषार्थरूप प्रयोजन सब लोगोंके द्वारा भगवान्से माँगे जाते हैं; इसलिये भगवान्का नाम जनार्दन है -- यद्यपि आप पहले कह चुके हैं तो भी फिर कहिये क्योंकि आपके मुखसे निकले हुए वाक्यरूप अमृतको सुनतेसुनते मुझे तृप्ति नहीं होती है -- संतोष नहीं होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अमृतममृतप्रख्यमित्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -163,5 +172,4 @@ Tell me again in detail, O Janârdana, of Thy power and Glory, for there is no s
 हे जनार्दन ! हि यस्मात् सप्तम-नवम् आध्याययोर् उक्तम् अपि त्वन्-मुखारविन्द-निःसृतममृतोपमं वचः शृण्वतो मम तृप्तिः अलं-बुद्धिः नास्ति ।  
 तस्माद् आत्मनः तव योगं सर्व-ज्ञत्वादि-रूपम् ऐश्वर्यं विभूतिं वैभवं च भूयः पुनर् अपि कथय ।  
 अर्जुनेनैवं प्रार्थितो भगवान् तद् अनुरोधेन प्रतिवचनम् उवाच —
-</details>
 </details>

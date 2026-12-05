@@ -5,66 +5,89 @@ title = "12 ये चैव"
 <details><summary>शङ्करः</summary>
 
 ॥7.12॥ **ये चैव सात्त्विकाः** सत्त्व-निर्वृत्ताः **भावाः** पदार्थाः **राजसाः** रजो निर्वृत्ताः **तामसाः** तमो-निर्वृत्ताश्**च ये** केचित् प्राणिनां स्व-कर्म-वशात् जायन्ते भावाः **  
-तान् मत्त एव** जायमानान् **इति** एवं **विद्धि** सर्वान् समस्तान् एव।  
-यद्यपि ते मत्तः जायन्ते तथापि **न तु अहं तेषु** तद् अधीनः तद् वशः यथा संसारिणः।  
-**ते** पुनः **मयि** मद्-वशाः मद्-अधीनाः॥  
-एवं-भूतम् अपि परमेश्वरं नित्य-शुद्ध-बुद्ध-मुक्त-स्वभावं सर्वभूतात्मानं निर्गुणं संसार-दोष-बीज-प्रदाह-कारणं मां नाभिजानाति  
-जगत् इति अनुक्रोशं दर्शयति भगवान्।  
-त़च्च किंनिमित्तं जगतः अज्ञानमित्युच्यते
-</details>
+तान् मत्त एव** जायमानान् **इति** एवं **विद्धि** सर्वान् समस्तान् एव।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.12॥ **ये चैव सात्त्विकाः** सत्त्वनिर्वृत्ताः **भावाः** पदार्थाः **राजसाः** रजोनिर्वृत्ताः **तामसाः** तमोनिर्वृत्ताश्**च ये** केचित् प्राणिनां स्वकर्मवशात् जायन्ते भावाः **तान् मत्त एव** जायमानान् **इति** एवं **विद्धि** सर्वान् समस्तानेव। यद्यपि ते मत्तः जायन्ते तथापि **न तु अहं तेषु** तदधीनः तद्वशः यथा संसारिणः। **ते** पुनः **मयि** मद्वशाः मदधीनाः॥ एवंभूतमपि परमेश्वरं नित्यशुद्धबुद्धमुक्तस्वभावं सर्वभूतात्मानं निर्गुणं संसारदोषबीजप्रदाहकारणं मां नाभिजानाति जगत् इति अनुक्रोशं दर्शयति भगवान्। त़च्च किंनिमित्तं जगतः अज्ञानमित्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.12 Ye bhavah, those things; sattvikah eva, that indeed are made of
-(the ality of) sattva; and ye rajasah, those that are made (of the
-ality) of rajas; and tamasah, those that are made of (the ality of)
-tamas-whatever things are made (of sattva, rajas and tamas) according to
-the creatures's own actions: viddhi, know; tan, them, all without
-exception; mattah eva iti, to have sprung from Me alone when they come
-into being. Although they originate from Me, still, tu, however; aham,
-I; am na tesu, not in them-I am not subject to them, not under their
-control, as are the transmigrating bengs. Te, they, again; mayi, are in
-Me, subject to Me, under My control. \[For sattva, rajas, and tamas see
-note under 2.45 as also Chapters 14, 17 and 18.-Tr.\] 'The world does
-not know Me, the supreme Lord, even though I am of this kind, and am
-eternal, pure, intelligent and free by nature, \[See note on p.4.-Tr.\]
-the Self of all beings, free from all alities, the cause of burning away
-the seed of the evil of transmigration!'-in this way the Lord expresses
-regret. And what is the source of that ignorance in the world; That is
-being stated:
+7.12 Ye bhavah, those things; sattvikah eva, that indeed are made of (the ality of) sattva; and ye rajasah, those that are made (of the ality) of rajas; and tamasah, those that are made of (the ality of) tamas-whatever things are made (of sattva, rajas and tamas) according to the creatures's own actions: viddhi, know; tan, them, all without exception; mattah eva iti, to have sprung from Me alone when they come into being.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.12॥ तथा जो सात्त्विक सत्त्वगुणसे उत्पन्न हुए भाव पदार्थ हैं और जो
-राजस रजोगुणसे उत्पन्न हुए एवं तामस तमोगुणसे उत्पन्न हुए भाव पदार्थ हैं
-उन सबको अर्थात् प्राणियोंके अपने कर्मानुसार ये जो कुछ भी भाव उत्पन्न
-होते हैं उन सबको तू मुझसे ही उत्पन्न हुए जान। यद्यपि वे मुझसे उत्पन्न
-होते हैं तथापि मैं उनमें नहीं हूँ अर्थात् संसारी मनुष्योंकी भाँति मैं
-उनके वशमें नहीं हूँ परंतु वे मुझमें हैं यानी मेरे वशमें हैं मेरे अधीन
-हैं।
+॥7.12॥ तथा जो सात्त्विक सत्त्वगुणसे उत्पन्न हुए भाव पदार्थ हैं और जो राजस रजोगुणसे उत्पन्न हुए एवं तामस तमोगुणसे उत्पन्न हुए भाव पदार्थ हैं उन सबको अर्थात् प्राणियोंके अपने कर्मानुसार ये जो कुछ भी भाव उत्पन्न होते हैं उन सबको तू मुझसे ही उत्पन्न हुए जान।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.12॥ चिद्-आनन्दयोर् अभिव्यञ्जकानां
-भावानाम् ईश्वरात्मत्वाभिधानादन्येषामतद्-आत्मत्व-प्राप्ताव् उक्तं **कि़ञ्चेति।**
-प्राणिनां त्रैविध्ये हेतुं दर्शयन्वाक्यार्थम् आह **ये केचिद् इति।** तर्हि
-पितुर् इव पुत्राधीनत्वं त्वत्तो जायमानात् तद् अधीनत्वं तवापि स्याद् इति
-विक्रियावत्त्व-दूष्यत्व-प्रसक्तिर् इत्य् आशङ्क्याह **यद्य् अपीति।** मम
-परमार्थत्वात्तेषां कल्पितत्वान्न तद् गुण-दोषौ मयि स्याताम् इत्यर्थः।  
-तेषामपि
-तद्वद् एव स्व-तन्त्रता-संभवात् किम् इति कल्पितत्वमित्याशङ्क्याह **ते पुनर् इति।**
-त्रिविधानां भावानां न स्वातन्त्र्यम् ईश्वर-कार्यत्वेन तद् अधीनत्वात् तथा न
-कल्पितस्याधिष्ठान-सत्ता-प्रतीतिभ्याम् एव
-तद्वत्त्वात् तन्-मात्रत्व-सिद्धिर् इत्यर्थः।
+॥7.12॥ चिद्-आनन्दयोर् अभिव्यञ्जकानां भावानाम् ईश्वरात्मत्वाभिधानादन्येषामतद्-आत्मत्व-प्राप्ताव् उक्तं **कि़ञ्चेति।** प्राणिनां त्रैविध्ये हेतुं दर्शयन्वाक्यार्थम् आह **ये केचिद् इति।**
+
+</details>
+
+</details>
+
+  
+यद्यपि ते मत्तः जायन्ते तथापि **न तु अहं तेषु** तद् अधीनः तद् वशः यथा संसारिणः।   
+**ते** पुनः **मयि** मद्-वशाः मद्-अधीनाः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Although they originate from Me, still, tu, however; aham, I; am na tesu, not in them-I am not subject to them, not under their control, as are the transmigrating bengs. Te, they, again; mayi, are in Me, subject to Me, under My control. \[For sattva, rajas, and tamas see note under 2.45 as also Chapters 14, 17 and 18.-Tr.\] 'The world does not know Me, the supreme Lord, even though I am of this kind, and am eternal, pure, intelligent and free by nature, \[See note on p.4.-Tr.\] the Self of all beings, free from all alities, the cause of burning away the seed of the evil of transmigration!'-in this way the Lord expresses regret.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यद्यपि वे मुझसे उत्पन्न होते हैं तथापि मैं उनमें नहीं हूँ अर्थात् संसारी मनुष्योंकी भाँति मैं उनके वशमें नहीं हूँ परंतु वे मुझमें हैं यानी मेरे वशमें हैं मेरे अधीन हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि पितुर् इव पुत्राधीनत्वं त्वत्तो जायमानात् तद् अधीनत्वं तवापि स्याद् इति विक्रियावत्त्व-दूष्यत्व-प्रसक्तिर् इत्य् आशङ्क्याह **यद्य् अपीति।** मम परमार्थत्वात्तेषां कल्पितत्वान्न तद् गुण-दोषौ मयि स्याताम् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+एवं-भूतम् अपि परमेश्वरं नित्य-शुद्ध-बुद्ध-मुक्त-स्वभावं सर्वभूतात्मानं निर्गुणं संसार-दोष-बीज-प्रदाह-कारणं मां नाभिजानाति  
+जगत् इति अनुक्रोशं दर्शयति भगवान्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तेषामपि तद्वद् एव स्व-तन्त्रता-संभवात् किम् इति कल्पितत्वमित्याशङ्क्याह **ते पुनर् इति।**
+
+</details>
+
+</details>
+
+  
+त़च्च किंनिमित्तं जगतः अज्ञानमित्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And what is the source of that ignorance in the world; That is being stated:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+त्रिविधानां भावानां न स्वातन्त्र्यम् ईश्वर-कार्यत्वेन तद् अधीनत्वात् तथा न कल्पितस्याधिष्ठान-सत्ता-प्रतीतिभ्याम् एव तद्वत्त्वात् तन्-मात्रत्व-सिद्धिर् इत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -184,5 +207,4 @@ And whatever beings are of Sattva or of Rajas or of Tamas, know them to proceed 
 एवं सर्व-कल्पनाऽन्तर्यामित्वेन तद् भावाभाव-प्रकाशकत्वेन  
 तद् अध्यारोपाप-वादास्पदत्वेन तत्-संबन्धास्पृष्टत्वेन च प्रसिद्धं सर्वस्वतन्त्रं सर्वेश्वरं नित्य-शुद्ध-बुद्ध-परम् आनन्द-स्वभावं  
 त्वां किमर्थं सर्वे न जानन्तीति तत्राह—
-</details>
 </details>

@@ -4,64 +4,128 @@ title = "36 स्थाने हृषीकेश"
 
 <details><summary>शङ्करः</summary>
 
-॥11.36॥ --,**स्थाने** युक्तम्।  
+॥11.36॥ --,**स्थाने** युक्तम्।   
 किं तत् **तव प्रकीर्त्या** त्वन्माहात्म्य-कीर्तनेन श्रुतेन; हे **हृषीकेश;** यत् **जगत्** प्रहृष्यति प्रहर्षम् उपैति;  
-तत् स्थाने युक्तम्; इत्य् अर्थः।  
-अथवा विषय-विशेषणं स्थाने इति।  
-युक्तः हर्षादि-विषयः भगवान्; यतः ईश्वरः सर्वात्मा सर्व-भूतसुहृच्च इति।  
-तथा **अनुरज्यते** अनुरागं च उपैति तच् च विषये इति व्याख्येयम्।  
-किञ्च; **रक्षांसि भीतानि** भयाविष्टानि **दिशः द्रवन्ति** गच्छन्ति तच् च,स्थाने विषये।  
-**सर्वे नमस्यन्ति** नमस्-कुर्वन्ति च **सिद्ध-संघाः** सिद्धानां समुदायाः कपिलादीनाम्; तच् च स्थाने॥  
-भगवतो हर्षादि-विषयत्वे हेतुं दर्शयति --,
-</details>
+तत् स्थाने युक्तम्; इत्य् अर्थः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.36॥ --,**स्थाने** युक्तम्। किं तत् **तव प्रकीर्त्या** त्वन्माहात्म्यकीर्तनेन श्रुतेन; हे **हृषीकेश;** यत् **जगत्** प्रहृष्यति प्रहर्षम् उपैति; तत् स्थाने युक्तम्; इत्यर्थः। अथवा विषयविशेषणं स्थाने इति। युक्तः हर्षादिविषयः भगवान्; यतः ईश्वरः सर्वात्मा सर्वभूतसुहृच्च इति। तथा **अनुरज्यते** अनुरागं च उपैति तच्च विषये इति व्याख्येयम्। किञ्च; **रक्षांसि भीतानि** भयाविष्टानि **दिशः द्रवन्ति** गच्छन्ति तच्च,स्थाने विषये। **सर्वे नमस्यन्ति** नमस्कुर्वन्ति च **सिद्धसंघाः** सिद्धानां समुदायाः कपिलादीनाम्; तच्च स्थाने॥ भगवतो हर्षादिविषयत्वे हेतुं दर्शयति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.36 Sthane, it is proper; -what is that;-that the jagat, world;
-prahrsyati, becomes delighted; tava prakirtya, by Your praise, by
-reciting Your greatness and hearing it. This is befitting. This is the
-idea. Or, the word sthane may be taken as alifying the word 'subject'
-(understood) : It is proper that the Lord is the subject of joy etc.
-since the Lord is the Self of all beings and the Friend of all. So also
-it (the world) anurajyate, becomes attracted, becomes drawn (by that
-praise). That also is with regard to a proper subject. This is how it is
-to be explained. Further, that the raksamsi, Raksasas; bhitani, stricken
-with fear; dravanti, run; disah, in all directions-that also is with
-regard to a proper subject. And that sarve, all; the siddha-sanghah,
-groups of the Siddhas-Kapila and others; namasyanti, bow down-that also
-is befitting. He points out the reason for the Lord's being the object
-of delight etc.:
+11.36 Sthane, it is proper; -what is that;-that the jagat, world; prahrsyati, becomes delighted; tava prakirtya, by Your praise, by reciting Your greatness and hearing it. This is befitting.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.36॥ अर्जुन बोला -- यह उचित ही है। वह क्या कि हे हृषीकेश आपकी
-कीर्तिसे अर्थात् आपकी महिमाका कीर्तन और श्रवण करनेसे जो जगत् हर्षित हो
-रहा है सो उचित ही है। अथवा स्थाने यह शब्द विषयका विशेषण भी समझा जा सकता
-है। भगवान् हर्ष आदिके विषय हैं; यह मानना भी ठीक ही है; क्योंकि ईश्वर
-सबका आत्मा और सब भूतोंका सुहृद् है। यहाँ ऐसी व्याख्या करनी चाहिये कि
-जगत् जो भगवान्में अनुराग -- प्रेम करता है; यह उसका अनुराग करना उचित
-विषयमें ही है तथा राक्षसगण भयसे युक्त हुए सब दिशाओंमें भाग रहे हैं; यह
-भी ठीकठिकानेकी ही बात है। एवं समस्त कपिलादि सिद्धोंके समुदाय जो नमस्कार
-कर रहे हैं; यह भी उचित विषयमें ही है।
+॥11.36॥ अर्जुन बोला -- यह उचित ही है। वह क्या कि हे हृषीकेश आपकी कीर्तिसे अर्थात् आपकी महिमाका कीर्तन और श्रवण करनेसे जो जगत् हर्षित हो रहा है सो उचित ही है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.36॥ किं तदर्जुनो भगवन्तं प्रति सगद्गदं वचनमुक्तवानिति तदाह --
-**अर्जुन इति।** विषयविशेषणत्वमेव व्यनक्ति -- **युक्त इति।** भगवतो
-हर्षादिविषयत्वं युक्तमित्यत्र हेतुमाह -- **यत इति।** तव प्रकीर्त्या
-हर्षवदनुरागं च गच्छति जगदित्याह -- **तथेति।** तच्चेत्यनुरागगमनम्।
-रक्षःसु जगदेकदेशभूतेषु प्रतिपक्षेषु कुतो जगतो भवति
-हर्षानुरागावित्याशङ्क्याह -- **किञ्चेति।** इतश्च जगतो भगवति हर्षादि
-युक्तमित्याह -- **सर्व इति।**
+॥11.36॥
+
+</details>
+
+</details>
+
+  
+अथवा विषय-विशेषणं स्थाने इति।   
+युक्तः हर्षादि-विषयः भगवान्; यतः ईश्वरः सर्वात्मा सर्व-भूतसुहृच्च इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the idea. Or, the word sthane may be taken as alifying the word 'subject' (understood) : It is proper that the Lord is the subject of joy etc. since the Lord is the Self of all beings and the Friend of all.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अथवा स्थाने यह शब्द विषयका विशेषण भी समझा जा सकता है। भगवान् हर्ष आदिके विषय हैं; यह मानना भी ठीक ही है; क्योंकि ईश्वर सबका आत्मा और सब भूतोंका सुहृद् है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किं तदर्जुनो भगवन्तं प्रति सगद्गदं वचनमुक्तवानिति तदाह -- **अर्जुन इति।** विषयविशेषणत्वमेव व्यनक्ति -- **युक्त इति।**
+
+</details>
+
+</details>
+
+  
+तथा **अनुरज्यते** अनुरागं च उपैति तच् च विषये इति व्याख्येयम्।   
+किञ्च; **रक्षांसि भीतानि** भयाविष्टानि **दिशः द्रवन्ति** गच्छन्ति तच् च,स्थाने विषये।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also it (the world) anurajyate, becomes attracted, becomes drawn (by that praise). That also is with regard to a proper subject. This is how it is to be explained. Further, that the raksamsi, Raksasas; bhitani, stricken with fear; dravanti, run; disah, in all directions-that also is with regard to a proper subject.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ ऐसी व्याख्या करनी चाहिये कि जगत् जो भगवान्में अनुराग -- प्रेम करता है; यह उसका अनुराग करना उचित विषयमें ही है तथा राक्षसगण भयसे युक्त हुए सब दिशाओंमें भाग रहे हैं; यह भी ठीकठिकानेकी ही बात है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवतो हर्षादिविषयत्वं युक्तमित्यत्र हेतुमाह -- **यत इति।** तव प्रकीर्त्या हर्षवदनुरागं च गच्छति जगदित्याह -- **तथेति।**
+
+</details>
+
+</details>
+
+  
+**सर्वे नमस्यन्ति** नमस्-कुर्वन्ति च **सिद्ध-संघाः** सिद्धानां समुदायाः कपिलादीनाम्; तच् च स्थाने॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And that sarve, all; the siddha-sanghah, groups of the Siddhas-Kapila and others; namasyanti, bow down-that also is befitting.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तच्चेत्यनुरागगमनम्। रक्षःसु जगदेकदेशभूतेषु प्रतिपक्षेषु कुतो जगतो भवति हर्षानुरागावित्याशङ्क्याह -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+भगवतो हर्षादि-विषयत्वे हेतुं दर्शयति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+He points out the reason for the Lord's being the object of delight etc.:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+एवं समस्त कपिलादि सिद्धोंके समुदाय जो नमस्कार कर रहे हैं; यह भी उचित विषयमें ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इतश्च जगतो भगवति हर्षादि युक्तमित्याह -- **सर्व इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -201,5 +265,4 @@ It is meet, O Hrishîkesa, that the world is delighted and rejoices by Thy prais
 याग-व्रततपोदान-मन्त्र-तन्त्रादि-सिद्धानां संघाः  
 विशुद्ध-चित्तत्वात् नमस्यन्तीति यत् तद् अपि युक्तम् एव, न चित्रमित्य् अर्थः ।  
 उक्ते ऽर्थे हेत्वन्तरमाह—
-</details>
 </details>

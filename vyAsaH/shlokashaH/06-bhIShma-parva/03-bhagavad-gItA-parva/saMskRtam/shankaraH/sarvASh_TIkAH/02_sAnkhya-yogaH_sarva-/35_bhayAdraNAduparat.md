@@ -4,50 +4,67 @@ title = "35 भयाद्रणादुपरतम्"
 
 <details><summary>शङ्करः</summary>
 
-॥2.35॥  
+॥2.35॥   
   
-**भयात्** कर्णादिभ्यः **रणात्** युद्धात् **उपरतं** निवृत्तं **मंस्यन्ते** चिन्तयिष्यन्ति न कृपयेति **त्वां महारथाः** दुर्योधन-प्रभृतयः।  
-**येषां च त्वं** दुर्योधनादीनां **बहु-मतो** बहुभिः गुणैः युक्तः  
-इत्य्-एवं मतः बहु-मतः **भूत्वा** पुनः **यास्यसि लाघवं** लघु-भावम्॥  
-किञ्च
-</details>
+**भयात्** कर्णादिभ्यः **रणात्** युद्धात् **उपरतं** निवृत्तं **मंस्यन्ते** चिन्तयिष्यन्ति न कृपयेति **त्वां महारथाः** दुर्योधन-प्रभृतयः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.35॥  
-  
-**भयात्** कर्णादिभ्यः **रणात्** युद्धात् **उपरतं** निवृत्तं **मंस्यन्ते** चिन्तयिष्यन्ति न कृपयेति **त्वां महारथाः** दुर्योधनप्रभृतयः। **येषां च त्वं** दुर्योधनादीनां **बहुमतो** बहुभिः गुणैः युक्तः इत्येवं मतः बहुमतः **भूत्वा** पुनः **यास्यसि लाघवं** लघुभावम्॥  
-किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.35 Moreover, maharathah, the great chariot-riders, Duryodhana and
-others; mamsyante, will think; tvam, of you; as uparatam, having
-desisted; ranat, from the fight; not out of compassion, but bhayat, out
-of fear of Karna and others; ca, and ; yasyasi laghavam, you will again
-fall into disgrace before them, before Duryodhana and others; yesam, to
-whom; tvam, you; bahumato bhutva, had been estimable as endowed with
-many alities.
+2.35 Moreover, maharathah, the great chariot-riders, Duryodhana and others; mamsyante, will think; tvam, of you; as uparatam, having desisted; ranat, from the fight; not out of compassion, but bhayat, out of fear of Karna and others; ca, and ; yasyasi laghavam, you will again fall into disgrace before them, before Duryodhana and others; yesam, to whom; tvam, you; bahumato bhutva, had been estimable as endowed with many alities.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.35॥ तथा  
-  
-जिन दुर्योधनादिके मतमें तू पहले बहुमत अर्थात् बहुत गुणोंसे युक्त माना
-जाकर अब लघुताको प्राप्त होगा वे दुर्योधन आदि महारथीगण तुझे कर्णादिके
-भयसे ही युद्धसे निवृत्त हुआ मानेंगे दया करके हट गया है ऐसा नहीं।
+॥2.35॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.35॥ इतश् च त्वचा युद्धं कर्तव्यम् इत्याह **किञ्चेति।** प्राणिषु कृपया
-नाहं युद्धं करिष्यामीत्याशङ्क्याह **भयाद् इति।** महारथानेव विशिनष्टि
-**येषां चेति।** दुर्योधनादिभिस् तवोपहास्यता-निरसनाय संग्रामे
-प्रवृत्तिर् अवश्यं-भाविनीत्य्-अर्थः।
+॥2.35॥ इतश् च त्वचा युद्धं कर्तव्यम् इत्याह **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+**येषां च त्वं** दुर्योधनादीनां **बहु-मतो** बहुभिः गुणैः युक्तः  
+इत्य्-एवं मतः बहु-मतः **भूत्वा** पुनः **यास्यसि लाघवं** लघु-भावम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्राणिषु कृपया नाहं युद्धं करिष्यामीत्याशङ्क्याह **भयाद् इति।** महारथानेव विशिनष्टि **येषां चेति।**
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा  
+  
+जिन दुर्योधनादिके मतमें तू पहले बहुमत अर्थात् बहुत गुणोंसे युक्त माना जाकर अब लघुताको प्राप्त होगा वे दुर्योधन आदि महारथीगण तुझे कर्णादिके भयसे ही युद्धसे निवृत्त हुआ मानेंगे दया करके हट गया है ऐसा नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दुर्योधनादिभिस् तवोपहास्यता-निरसनाय संग्रामे प्रवृत्तिर् अवश्यं-भाविनीत्य्-अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -123,5 +140,4 @@ The great car-warriors will think thou hast withdrawn from the battle through fe
 योद्धुं समागतस्त्वं यद्यपि दयालुतया प्रतिनिर्गच्छसि  
 तथाऽपि तवैतेषां दुर्जनानां वैरिणां कीदृशी मतिः स्याद् इति।  
 नूनम् एतइत्थं वदिष्यन्त्य् अस्मान् दृष्ट्वा भीतः सन्निर्गत इति॥३५॥
-</details>
 </details>

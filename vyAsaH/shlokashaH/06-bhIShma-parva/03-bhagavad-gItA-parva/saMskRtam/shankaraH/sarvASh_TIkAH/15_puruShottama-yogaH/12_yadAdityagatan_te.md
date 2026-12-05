@@ -4,94 +4,144 @@ title = "12 यदादित्यगतन् तेजो"
 
 <details><summary>शङ्करः</summary>
 
-॥15.12॥ --,**यत् आदित्य-गतम्** आदित्याश्रयम्।  
+॥15.12॥ --,**यत् आदित्य-गतम्** आदित्याश्रयम्।   
 किं तत् **तेजः** दीप्तिः प्रकाशः **जगत् भासयते** प्रकाशयति **अखिलं** समस्तम् **यत् चन्द्रमसि** शश-भृति तेजः अवभासकं वर्तते; **  
-यच् च अग्नौ** हुतवहे; **तत् तेजः विद्धि** विजानीहि **मामकं** मदीयं मम विष्णोः तत् ज्योतिः।  
-अथवा; आदित्य-गतं तेजः चैतन्यात्मकं ज्योतिः;  
-यच्चन्द्रमसि; यच् च अग्नौ वर्ततेः  
-तत् तेजः विद्धि मामकं मदीयं मम विष्णोः तत् ज्योतिः॥  
-ननु स्थावरेषु जङ्गमेषु च तत् समानं चैतन्यात्मकं ज्योतिः।  
-तत्र कथम् इदं विशेषणम् -- यद् आदित्य-गतम् इत्यादि।  
-नैष दोषः; सत्त्वाधिक्यात् आविस्तरत्वोपपत्तेः।  
-आदित्यादिषु हि सत्त्वं अत्यन्त-प्रकाशम् अत्यन्त-भास्वरम् अतः तत्रैव आविस्तरं ज्योतिः  
-इति तत् विशिष्यते; न तु तत्रैव तत् अधिकम् इति।  
-यथा हि श्लोके तुल्ये ऽपि मुख-संस्थाने न काष्ठ-कुड्यादौ मुखम् आविर् भवति; आदर्शादौ तु स्वच्छे च तारतम्येन आविर् भवति तद्वत्॥  
-किं च --,
-</details>
+यच् च अग्नौ** हुतवहे; **तत् तेजः विद्धि** विजानीहि **मामकं** मदीयं मम विष्णोः तत् ज्योतिः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.12॥ --,**यत् आदित्यगतम्** आदित्याश्रयम्। किं तत् **तेजः** दीप्तिः प्रकाशः **जगत् भासयते** प्रकाशयति **अखिलं** समस्तम् **यत् चन्द्रमसि** शशभृति तेजः अवभासकं वर्तते; **यच्च अग्नौ** हुतवहे; **तत् तेजः विद्धि** विजानीहि **मामकं** मदीयं मम विष्णोः तत् ज्योतिः। अथवा; आदित्यगतं तेजः चैतन्यात्मकं ज्योतिः; यच्चन्द्रमसि; यच्च अग्नौ वर्ततेः तत् तेजः विद्धि मामकं मदीयं मम विष्णोः तत् ज्योतिः॥ ननु स्थावरेषु जङ्गमेषु च तत् समानं चैतन्यात्मकं ज्योतिः। तत्र कथम् इदं विशेषणम् -- यदादित्यगतम् इत्यादि। नैष दोषः; सत्त्वाधिक्यात् आविस्तरत्वोपपत्तेः। आदित्यादिषु हि सत्त्वं अत्यन्तप्रकाशम् अत्यन्तभास्वरम् अतः तत्रैव आविस्तरं ज्योतिः इति तत् विशिष्यते; न तु तत्रैव तत् अधिकमिति। यथा हि श्लोके तुल्येऽपि मुखसंस्थाने न काष्ठकुड्यादौ मुखम् आविर्भवति; आदर्शादौ तु स्वच्छे च तारतम्येन आविर्भवति तद्वत्॥ किं च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.12 Yat, that which is; aditya-gatam, in the sun, which abides in the
-sun;-what is that-the tejah, light, brilliance, radiance; which
-bhasayate, illumines, reveals; akhilam, the whole, entire; jagat, world;
-yat, that ulluminating light which is; candramasi, in the moon; ca, and
-yat, which is; agnau, in fire, the carrier of oblations; viddhi, know;
-tat, that; tejah, light; to be mamakam, Mine. That light belong to Me
-who am Visnu. Or: The light that is Consciousness, which is in the sun,
-which is in the moon, and which is in fire, know that light to be Mine.
-That light belongs to Me who am Visnu. Objection; Is it not that the
-light that is Consciousness exists eally in the moving and the
-non-moving; Such being the case, why is this particular mention, 'That
-light in the sun which৷৷.,'etc; Reply: This defect does not arise,
-because, owing to the abundance of the sattva ality, there can be an
-abundane \[Ast. reads avistaratva (amplitude) in place of adhikya.-Tr.\]
-(of Consciousness). Since in the sun etc. the sattva is very much in
-evidence, is greatly brilliant, therefore there is an abundance of the
-light (of Consciousness) in them alone. And so it (sun etc.) is
-specially mentioned. But it is not that it (Consciousness) is abundant
-only there. Indeed, as in the world, a face, though in the same
-position, is not reflected in wood, a wall, etc., but in a mirror etc.
-it is reflected according to the degree in which they are more and more
-transparent, so is it here. Further,
+15.12 Yat, that which is; aditya-gatam, in the sun, which abides in the sun;-what is that-the tejah, light, brilliance, radiance; which bhasayate, illumines, reveals; akhilam, the whole, entire; jagat, world; yat, that ulluminating light which is; candramasi, in the moon; ca, and yat, which is; agnau, in fire, the carrier of oblations; viddhi, know; tat, that; tejah, light; to be mamakam, Mine.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.12॥ सबको प्रकाशित करनेवाली अग्नि; सूर्य आदि ज्योतियाँ भी जिस
-परमपदको प्रकाशित नहीं कर सकतीं; जिस परमपदको प्राप्त हुए मुमुक्षुजन फिर
-संसारकी ओर नहीं लौटते; जैसे घट आदिके आकाश महाकाशके अंश हैं; वैसे ही
-उपाधिजनित भेदसे विभिन्न हुए जीव; जिस परमपदके ( कल्पितभावसे ) अंश हैं; उस
-परमपदका; सर्वात्मत्व और समस्त व्यवहारका आधारत्व; बतलानेकी इच्छासे भगवान्
-चार श्लोकोंद्वारा संक्षेपसे विभूतियोंका वर्णन करते हैं --, जो तेजदीप्ति
-प्रकाश; सूर्यमें स्थित हुआ अर्थात् सूर्यके आश्रित हुआ समस्त जगत्को
-प्रकाशित करता है; जो प्रकाश करनेवाला तेज शशाङ्क -- चन्द्रमामें स्थित है
-और जो अग्निमें वर्तमान है; उस तेजको तू मुझ विष्णुकी अपनी ज्योति समझ।
-अथवा जो तेज यानी चैतन्यमय ज्योति; सूर्यमें स्थित है; तथा जो चन्द्रमा और
-अग्निमें स्थित है; उस तेजको तू मुझ विष्णुकी स्वकीय ( चेतनमयी ) ज्योति
-समझ। पू₀ -- वह चेतनमयी ज्योति तो चराचर; सभी पदार्थोंमें समानभावसे स्थित
-है; फिर यह विशेषता कैसे बतलायी कि जो तेज सूर्यमें स्थित है इत्यादि। उ₀
--- सत्त्व -- स्वच्छताकी अधिकतासे उनमें अधिकता सम्भव होनेके कारण यह दोष
-नहीं है क्योंकि सूर्य आदिमें सत्त्वअत्यन्त प्रकाश अत्यन्त स्वच्छता है;
-अतः उनमें ही ब्रह्मज्योति अत्यन्त प्रत्यक्ष प्रतिभासित होती है; इसीसे
-उनकी विशेषता बतलायी गयी है। यह बात नहीं कि वहीं कुछ बह्मज्योति अधिक है।
-जैसे संसारमें देखा जाता है कि समान भावसे सम्मुखसामने स्थित होनेपर भी;
-काष्ठ या भित्ति आदिमें मुखका प्रतिबिम्ब नहीं दीखता; पर दर्पण आदि
-पदार्थमें; जो जितना स्वच्छ और स्वच्छतर होता है उसमें उसी तारतम्यसे;
-स्वच्छ और स्वच्छतर दीखता है; वैसे ही ( इस विषयमें समझो )।
+॥15.12॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.12॥ अनन्तर-श्लोक-चतुष्टयस्य वृत्तानुवाद-द्वारा तात्पर्यार्थम् आह --
-**यत् पदम् इति।** जीवात्मत्वेन चिद्-रूपत्वम् उक्त्वा
-तदीयचैतन्येनादित्यादीनामवभासकत्वाच् च ब्रह्मणश् चिद्-रूपत्वमित्याह --
-**यद् आदित्येति।** चिद्-रूपस्यैव ब्रह्मणः सर्वात्मकत्व-प्रतिपादकत्वेन श्लोकं
-व्याचष्टे -- **यद् इत्य्-आदिना।** आदित्यादौ तत्र तत्र स्थितं
-ब्रह्म-चैतन्य-ज्योतिः सर्वावभासकमित्यर्थः।  
-ब्रह्मणः सर्वज्ञत्वेन
-चिद्-रूपत्वम् अत्र विवक्षितम् इति व्याख्यान्तरम् आह -- **अथवेति।**
-चैतन्य-ज्योतिषः सर्वत्राविशेषादाद् इत्यादि-गतत्व-विशेषणम् अयुक्तम् इति शङ्कते --
-**नन्व् इति।** सर्वत्र सत्त्वे ऽपि क्वचिद् एवाभिव्यक्ति-विशेषाद् विशेषणम् इति
-परिहरति -- **नैष दोष इति।** तद् एव प्रपञ्चयति -- **आदित्यादिष्विति।**
-सर्वत्र चैतन्य-ज्योतिषस्तुल्यत्वे ऽपि क्वचिद् एवाभिव्यक्त्या विशेषणोपपत्तिं
-दृष्टान्तेन स्पष्टयति -- **यथाहीति।**
+॥15.12॥ अनन्तर-श्लोक-चतुष्टयस्य वृत्तानुवाद-द्वारा तात्पर्यार्थम् आह -- **यत् पदम् इति।**
+
+</details>
+
+</details>
+
+  
+अथवा; आदित्य-गतं तेजः चैतन्यात्मकं ज्योतिः;  
+यच्चन्द्रमसि; यच् च अग्नौ वर्ततेः  
+तत् तेजः विद्धि मामकं मदीयं मम विष्णोः तत् ज्योतिः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That light belong to Me who am Visnu. Or: The light that is Consciousness, which is in the sun, which is in the moon, and which is in fire, know that light to be Mine.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सबको प्रकाशित करनेवाली अग्नि; सूर्य आदि ज्योतियाँ भी जिस परमपदको प्रकाशित नहीं कर सकतीं; जिस परमपदको प्राप्त हुए मुमुक्षुजन फिर संसारकी ओर नहीं लौटते; जैसे घट आदिके आकाश महाकाशके अंश हैं; वैसे ही उपाधिजनित भेदसे विभिन्न हुए जीव; जिस परमपदके ( कल्पितभावसे ) अंश हैं; उस परमपदका; सर्वात्मत्व और समस्त व्यवहारका आधारत्व; बतलानेकी इच्छासे भगवान् चार श्लोकोंद्वारा संक्षेपसे विभूतियोंका वर्णन करते हैं --, जो तेजदीप्ति प्रकाश; सूर्यमें स्थित हुआ अर्थात् सूर्यके आश्रित हुआ समस्त जगत्को प्रकाशित करता है; जो प्रकाश करनेवाला तेज शशाङ्क -- चन्द्रमामें स्थित है और जो अग्निमें वर्तमान है; उस तेजको तू मुझ विष्णुकी अपनी ज्योति समझ। अथवा जो तेज यानी चैतन्यमय ज्योति; सूर्यमें स्थित है; तथा जो चन्द्रमा और अग्निमें स्थित है; उस तेजको तू मुझ विष्णुकी स्वकीय ( चेतनमयी ) ज्योति समझ।
+
+</details>
+
+</details>
+
+  
+ननु स्थावरेषु जङ्गमेषु च तत् समानं चैतन्यात्मकं ज्योतिः।   
+तत्र कथम् इदं विशेषणम् -- यद् आदित्य-गतम् इत्यादि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That light belongs to Me who am Visnu. Objection; Is it not that the light that is Consciousness exists eally in the moving and the non-moving; Such being the case, why is this particular mention, 'That light in the sun which৷৷.,'etc; Reply: This defect does not arise, because, owing to the abundance of the sattva ality, there can be an abundane \[Ast. reads avistaratva (amplitude) in place of adhikya.-Tr.\] (of Consciousness).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पू₀ -- वह चेतनमयी ज्योति तो चराचर; सभी पदार्थोंमें समानभावसे स्थित है; फिर यह विशेषता कैसे बतलायी कि जो तेज सूर्यमें स्थित है इत्यादि।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जीवात्मत्वेन चिद्-रूपत्वम् उक्त्वा तदीयचैतन्येनादित्यादीनामवभासकत्वाच् च ब्रह्मणश् चिद्-रूपत्वमित्याह -- **यद् आदित्येति।** चिद्-रूपस्यैव ब्रह्मणः सर्वात्मकत्व-प्रतिपादकत्वेन श्लोकं व्याचष्टे -- **यद् इत्य्-आदिना।** आदित्यादौ तत्र तत्र स्थितं ब्रह्म-चैतन्य-ज्योतिः सर्वावभासकमित्यर्थः।
+
+</details>
+
+</details>
+
+  
+नैष दोषः; सत्त्वाधिक्यात् आविस्तरत्वोपपत्तेः।   
+आदित्यादिषु हि सत्त्वं अत्यन्त-प्रकाशम् अत्यन्त-भास्वरम् अतः तत्रैव आविस्तरं ज्योतिः  
+इति तत् विशिष्यते; न तु तत्रैव तत् अधिकम् इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since in the sun etc. the sattva is very much in evidence, is greatly brilliant, therefore there is an abundance of the light (of Consciousness) in them alone. And so it (sun etc.) is specially mentioned.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उ₀ -- सत्त्व -- स्वच्छताकी अधिकतासे उनमें अधिकता सम्भव होनेके कारण यह दोष नहीं है क्योंकि सूर्य आदिमें सत्त्वअत्यन्त प्रकाश अत्यन्त स्वच्छता है; अतः उनमें ही ब्रह्मज्योति अत्यन्त प्रत्यक्ष प्रतिभासित होती है; इसीसे उनकी विशेषता बतलायी गयी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ब्रह्मणः सर्वज्ञत्वेन चिद्-रूपत्वम् अत्र विवक्षितम् इति व्याख्यान्तरम् आह -- **अथवेति।** चैतन्य-ज्योतिषः सर्वत्राविशेषादाद् इत्यादि-गतत्व-विशेषणम् अयुक्तम् इति शङ्कते -- **नन्व् इति।** सर्वत्र सत्त्वे ऽपि क्वचिद् एवाभिव्यक्ति-विशेषाद् विशेषणम् इति परिहरति -- **नैष दोष इति।**
+
+</details>
+
+</details>
+
+  
+यथा हि श्लोके तुल्ये ऽपि मुख-संस्थाने न काष्ठ-कुड्यादौ मुखम् आविर् भवति; आदर्शादौ तु स्वच्छे च तारतम्येन आविर् भवति तद्वत्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+But it is not that it (Consciousness) is abundant only there. Indeed, as in the world, a face, though in the same position, is not reflected in wood, a wall, etc., but in a mirror etc. it is reflected according to the degree in which they are more and more transparent, so is it here.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह बात नहीं कि वहीं कुछ बह्मज्योति अधिक है। जैसे संसारमें देखा जाता है कि समान भावसे सम्मुखसामने स्थित होनेपर भी; काष्ठ या भित्ति आदिमें मुखका प्रतिबिम्ब नहीं दीखता; पर दर्पण आदि पदार्थमें; जो जितना स्वच्छ और स्वच्छतर होता है उसमें उसी तारतम्यसे; स्वच्छ और स्वच्छतर दीखता है; वैसे ही ( इस विषयमें समझो )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एव प्रपञ्चयति -- **आदित्यादिष्विति।** सर्वत्र चैतन्य-ज्योतिषस्तुल्यत्वे ऽपि क्वचिद् एवाभिव्यक्त्या विशेषणोपपत्तिं दृष्टान्तेन स्पष्टयति -- **यथाहीति।**
+
+</details>
+
+</details>
+
+  
+किं च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -219,5 +269,4 @@ That light which residing in the sun illumines the whole world, that which is in
 यथा दर्पण-कुड्यादौ पार्थिवत्वेन समे ऽपि दर्पणस्य स्वच्छत्वेन तत्र सौरं तेजः स्फुटम् अवगम्यते,  
 न तथा कुड्यादौ, तेन न च सौर-तेजसः सर्व-समप्रकाशकत्व-व्याहतिस्तद्वद् इत्य्-अर्थः ।  
 इतश् च प्रकृत-पदस्य सार्वात्म्यं स्फोरयति—
-</details>
 </details>

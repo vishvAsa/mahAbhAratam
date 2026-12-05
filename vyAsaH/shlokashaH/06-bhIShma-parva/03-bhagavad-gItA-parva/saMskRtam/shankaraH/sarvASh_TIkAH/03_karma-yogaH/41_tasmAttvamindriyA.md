@@ -7,55 +7,43 @@ title = "41 तस्मात्त्वमिन्द्रियाण्�
 ॥3.41॥ **तस्मात् त्वम् इन्द्रियाणि आदौ** पूर्वम् एव **नियम्य** वशीकृत्य **  
 भरतर्षभ पाप्मानं** पापाचारं कामं **प्रजहिहि** परित्यज **एनं** प्रकृतं वैरिणं **ज्ञान-विज्ञान-नाशनं** ज्ञानं  
 शास्त्रतः आचार्यतश् च आत्मादीनाम् अवबोधः विज्ञानं विशेषतः तद् अनुभवः  
-तयोः ज्ञान-विज्ञानयोः श्रेयः-प्राप्ति-हेत्वोः नाशनं नाशकरं प्रज-हिहि आत्मनः परित्यजेत्यर्थः॥  
-इन्द्रियाण्यादौ नियम्य कामं शत्रुं जहिहि इत्य् उक्तम् तत्र किम् आश्रयः कामं जह्यात् इत्युच्यते
-</details>
+तयोः ज्ञान-विज्ञानयोः श्रेयः-प्राप्ति-हेत्वोः नाशनं नाशकरं प्रज-हिहि आत्मनः परित्यजेत्यर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.41॥ **तस्मात् त्वम् इन्द्रियाणि आदौ** पूर्वमेव **नियम्य** वशीकृत्य **भरतर्षभ पाप्मानं** पापाचारं कामं **प्रजहिहि** परित्यज **एनं** प्रकृतं वैरिणं **ज्ञानविज्ञाननाशनं** ज्ञानं शास्त्रतः आचार्यतश्च आत्मादीनाम् अवबोधः विज्ञानं विशेषतः तदनुभवः तयोः ज्ञानविज्ञानयोः श्रेयःप्राप्तिहेत्वोः नाशनं नाशकरं प्रजहिहि आत्मनः परित्यजेत्यर्थः॥ इन्द्रियाण्यादौ नियम्य कामं शत्रुं जहिहि इत्युक्तम् तत्र किमाश्रयः कामं जह्यात् इत्युच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.41 Since this is so, therefore, O scion of the Bharata dynasty, adau
-niyamya, after first controlling; indriyani, the organs; prajahihi,
-renounce; enam, this one, the enemy under consideration; which is
-papmanam, sinful-which is desire that is accustomed to sinning; and
-jnana-vijnana-nasanam, a destroyer of learning and wisdom, jnana,
-learning, means knowledge about the Self etc. from the scripures and a
-teacher. Vijnana, wisdom, means the full experience of that. Renounce,
-i.e. discard, from yourself the destroyer of those two-learning and
-wisdom, which are the means to the achievement Liberation. It has been
-said, 'After first controlling the organs, renounce desire the enemy'.
-As to that, by taking the support of what should one give up desire;
-This is being answered:
+3.41 Since this is so, therefore, O scion of the Bharata dynasty, adau niyamya, after first controlling; indriyani, the organs; prajahihi, renounce; enam, this one, the enemy under consideration; which is papmanam, sinful-which is desire that is accustomed to sinning; and jnana-vijnana-nasanam, a destroyer of learning and wisdom, jnana, learning, means knowledge about the Self etc. from the scripures and a teacher. Vijnana, wisdom, means the full experience of that. Renounce, i.e. discard, from yourself the destroyer of those two-learning and wisdom, which are the means to the achievement Liberation.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.41॥ जब कि ऐसा है इसलिये हे भरतर्षभ तू पहले इन्द्रियोंको वशमें करके
-ज्ञान और विज्ञानके नाशक इस ऊपर बतलाये हुए वैरी पापाचारी कामका परित्याग
-कर। अभिप्राय यह कि शास्त्र और आचार्यके उपदेशसे जो आत्माअनात्मा और
-विद्याअविद्या आदि पदार्थोंका बोध होता है उसका नाम ज्ञान है एवं उसका जो
-विशेषरूपसे अनुभव है उसका नाम विज्ञान है अपने कल्याणकी प्राप्तिके कारणरूप
-उन ज्ञान और विज्ञानको यह काम नष्ट करनेवाला है इसलिये इसका परित्याग कर।
+॥3.41॥ जब कि ऐसा है इसलिये हे भरतर्षभ तू पहले इन्द्रियोंको वशमें करके ज्ञान और विज्ञानके नाशक इस ऊपर बतलाये हुए वैरी पापाचारी कामका परित्याग कर। अभिप्राय यह कि शास्त्र और आचार्यके उपदेशसे जो आत्माअनात्मा और विद्याअविद्या आदि पदार्थोंका बोध होता है उसका नाम ज्ञान है एवं उसका जो विशेषरूपसे अनुभव है उसका नाम विज्ञान है अपने कल्याणकी प्राप्तिके कारणरूप उन ज्ञान और विज्ञानको यह काम नष्ट करनेवाला है इसलिये इसका परित्याग कर।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.41॥ तेषां कामाश्रयत्वे सिद्धे साश्रयस्य तस्य परिहर्तव्यत्वम् आह **यत
-इति।** तस्माद् इन्द्रियादीनामाश्रयत्वाद् इति यावत् पूर्वं
-काम-निरोधात् प्राग्-अवस्थायामित्य् अर्थः।  
-तेषु नियमितेषु मनो-बुद्ध्योर् नियमः
-सिध्यति तत्-प्रवृत्तेर् इतर-प्रवृत्ति-व्यतिरेकेणाफलत्वाद् इति भावः।  
-पाप-मूलतया
-कामस्य तच्छब्दवाच्यत्वमुन्नेयम्।  
-कामस्य परित्याज्यत्वे वैरित्वं हेतुं
-साधयति **ज्ञानेति।** ज्ञान-विज्ञान-शब्दयोर् अर्थ-भेदम् आवेदयति
-**ज्ञानमित्यादिना।**
+॥3.41॥ तेषां कामाश्रयत्वे सिद्धे साश्रयस्य तस्य परिहर्तव्यत्वम् आह **यत इति।** तस्माद् इन्द्रियादीनामाश्रयत्वाद् इति यावत् पूर्वं काम-निरोधात् प्राग्-अवस्थायामित्य् अर्थः। तेषु नियमितेषु मनो-बुद्ध्योर् नियमः सिध्यति तत्-प्रवृत्तेर् इतर-प्रवृत्ति-व्यतिरेकेणाफलत्वाद् इति भावः। पाप-मूलतया कामस्य तच्छब्दवाच्यत्वमुन्नेयम्। कामस्य परित्याज्यत्वे वैरित्वं हेतुं साधयति **ज्ञानेति।** ज्ञान-विज्ञान-शब्दयोर् अर्थ-भेदम् आवेदयति **ज्ञानमित्यादिना।**
+
+</details>
+
+</details>
+
+  
+इन्द्रियाण्यादौ नियम्य कामं शत्रुं जहिहि इत्य् उक्तम् तत्र किम् आश्रयः कामं जह्यात् इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+It has been said, 'After first controlling the organs, renounce desire the enemy'. As to that, by taking the support of what should one give up desire; This is being answered:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -175,5 +163,4 @@ Therefore, O lord of the Bharatas, restrain the senses first, do thou cast off t
 ज्ञानं च विज्ञानं च ज्ञान-विज्ञाने निःश्रेयसावाप्ति-साधने, तयोर् नाशकरत्वात् ज्ञान-विज्ञान-नाशनः, तम् ।  
 अत एवायं पाप्मा स्वाश्रितानां नरक-प्रापकत्वेन निर्घृणत्वात् तस्माद् यथोक्त-विशेषण-विशिष्टं स्वापकारिणं निर्दयं कामं निर्मूलयेत्यर्थः ।  
 केन हेतुना कामो जेतुं शक्य इति तत्राह—इन्द्रियाणीति द्वाभ्याम् ।
-</details>
 </details>

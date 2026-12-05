@@ -5,52 +5,58 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 <details><summary>शङ्करः</summary>
 
 ॥3.25॥ **सक्ताः कर्मणि** अस्य कर्मणः फलं मम भविष्यति  
-इति केचित् **अविद्वांसः यथा कुर्वन्ति भारत कुर्यात् विद्वान्** आत्मवित् **तथा असक्तः** सन्।  
-तद्वत् किम् अर्थं करोति तत् श्रृणु **चिकीर्षुः** कर्तुम् इच्छुः **लोक-संग्रहम्**॥  
-एवं लोक-संग्रहं चिकीर्षोः न मम आत्म-विदः कर्तव्यम् अस्ति  
-अन्यस्य वा लोक-संग्रहं मुक्त्वा।  
-ततः तस्य आत्म-विदः इदम् उपदिश्यते
-</details>
+इति केचित् **अविद्वांसः यथा कुर्वन्ति भारत कुर्यात् विद्वान्** आत्मवित् **तथा असक्तः** सन्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.25॥ **सक्ताः कर्मणि** अस्य कर्मणः फलं मम भविष्यति इति केचित् **अविद्वांसः यथा कुर्वन्ति भारत कुर्यात् विद्वान्** आत्मवित् **तथा असक्तः** सन्। तद्वत् किमर्थं करोति तत् श्रृणु **चिकीर्षुः** कर्तुमिच्छुः **लोकसंग्रहम्**॥ एवं लोकसंग्रहं चिकीर्षोः न मम आत्मविदः कर्तव्यमस्ति अन्यस्य वा लोकसंग्रहं मुक्त्वा। ततः तस्य आत्मविदः इदमुपदिश्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.25 O scion of the Bharata dynasty, yatha, as; some avidvamsah,
-unenlightened poele; kurvanti, act. saktah, with attachment; karmani, to
-work, (thinking) 'The reward of this work will accrue to me'; tatha, so;
-should vidvan, the enlightened person, the knower of the Self; kuryat,
-act; asaktah, without attachment, remaining unattached. \[Giving up the
-idea of agentship and the hankering for the rewards of actions to
-oneself.\] Whay does he (the enlightened person) act like him (the
-former); Listen to that: Cikirsuh, being desirous of achieving;
-lokasamgraham, prevention of people from going astray. 'Neither for Me
-who am a knower of the Self, nor for any other (knower of the Self) who
-wants thus prevent people from going astray, is there any duty apart
-from working for the welfare of the world. Hence, the following advice
-is being given to such a knower of the Self:'
+3.25 O scion of the Bharata dynasty, yatha, as; some avidvamsah, unenlightened poele; kurvanti, act. saktah, with attachment; karmani, to work, (thinking) 'The reward of this work will accrue to me'; tatha, so; should vidvan, the enlightened person, the knower of the Self; kuryat, act; asaktah, without attachment, remaining unattached. \[Giving up the idea of agentship and the hankering for the rewards of actions to oneself.\] Whay does he (the enlightened person) act like him (the former); Listen to that: Cikirsuh, being desirous of achieving; lokasamgraham, prevention of people from going astray. 'Neither for Me who am a knower of the Self, nor for any other (knower of the Self) who wants thus prevent people from going astray, is there any duty apart from working for the welfare of the world. Hence, the following advice is being given to such a knower of the Self:'
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.25॥ यदि मेरी तरह तू या दूसरा कोई कृतार्थबुद्धि आत्मवेत्ता हो तो उसको
-भी अपने लिये कर्तव्यका अभाव होनेपर भी केवल दूसरोंपर अनुग्रह ( करनेके
-लिये कर्म ) करना चाहिये हे भारत इस कर्मका फल मुझे मिलेगा इस प्रकार
-कर्मोंमें आसक्त हुए कई अज्ञानी मनुष्य जैसे कर्म करते हैं आत्मवेत्ता
-विद्वान्को भी आसक्तिरहित होकर उसी तरह कर्म करना चाहिये। आत्मज्ञानी उसकी
-तरह कर्म क्यों करता है सो सुन वह लोकसंग्रह करनेकी इच्छावाला है ( इसलिये
-करता है )।
+॥3.25॥ यदि मेरी तरह तू या दूसरा कोई कृतार्थबुद्धि आत्मवेत्ता हो तो उसको भी अपने लिये कर्तव्यका अभाव होनेपर भी केवल दूसरोंपर अनुग्रह ( करनेके लिये कर्म ) करना चाहिये हे भारत इस कर्मका फल मुझे मिलेगा इस प्रकार कर्मोंमें आसक्त हुए कई अज्ञानी मनुष्य जैसे कर्म करते हैं आत्मवेत्ता विद्वान्को भी आसक्तिरहित होकर उसी तरह कर्म करना चाहिये।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.25॥ दृष्टान्त-दार्ष्टान्तिक-रूपं श्लोकं व्याकरोति **सक्ता इत्य्-आदिना।**
-असक्तः सन् कर्तृत्वाभिमानं फलाभिसन्धिं वा कुर्वन्निति यावत्।
+॥3.25॥
+
+</details>
+
+</details>
+
+  
+तद्वत् किम् अर्थं करोति तत् श्रृणु **चिकीर्षुः** कर्तुम् इच्छुः **लोक-संग्रहम्**॥   
+एवं लोक-संग्रहं चिकीर्षोः न मम आत्म-विदः कर्तव्यम् अस्ति  
+अन्यस्य वा लोक-संग्रहं मुक्त्वा।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टान्त-दार्ष्टान्तिक-रूपं श्लोकं व्याकरोति **सक्ता इत्य्-आदिना।** असक्तः सन् कर्तृत्वाभिमानं फलाभिसन्धिं वा कुर्वन्निति यावत्।
+
+</details>
+
+</details>
+
+  
+ततः तस्य आत्म-विदः इदम् उपदिश्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आत्मज्ञानी उसकी तरह कर्म क्यों करता है सो सुन वह लोकसंग्रह करनेकी इच्छावाला है ( इसलिये करता है )।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -144,5 +150,4 @@ As ignorant men act attached to work, O Bhârata, so should the wise man act, un
 लोक-मर्यादा-स्थापन-मात्र-प्रयोजनत्वेन लोक-संग्रहं चिकीर्षुः सन् कर्तव्यम् इति कर्म कुर्यात् ।  
 स्व-फलम् इच्छतां बन्धकारिषु बहुलतरायास-साध्येषु कर्मसु कर्मठाः प्रवृत्ताः सन्तो मुधा क्लिश्यन्तीति कृपया तान्प्रति  
 सर्व-कर्म-संन्यास-लक्षण–ब्रह्मात्मैक्य-ज्ञानम् एवोपदेष्टव्यम् इति तत्राह—
-</details>
 </details>

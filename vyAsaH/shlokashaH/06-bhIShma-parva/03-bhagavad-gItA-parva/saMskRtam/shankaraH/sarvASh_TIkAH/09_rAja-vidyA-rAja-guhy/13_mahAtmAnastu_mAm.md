@@ -4,48 +4,48 @@ title = "13 महात्मानस्तु माम्"
 
 <details><summary>शङ्करः</summary>
 
-॥9.13॥ --,**महात्मानस्तु** अक्षुद्रचित्ताः **माम्** ईश्वरं **पार्थ दैवीं** देवानां **प्रकृतिं** शमदमदयाश्रद्धादिलक्षणाम् **आश्रिताः** सन्तः **भजन्ति** सेवन्ते **अनन्यमनसः** अनन्यचित्ताः **ज्ञात्वा भूतादिं** भूतानां वियदादीनां प्राणिनां च आदिं कारणम् **अव्ययम्**॥ कथम् -- --,
-</details>
+॥9.13॥ --,**महात्मानस्तु** अक्षुद्रचित्ताः **माम्** ईश्वरं **पार्थ दैवीं** देवानां **प्रकृतिं** शमदमदयाश्रद्धादिलक्षणाम् **आश्रिताः** सन्तः **भजन्ति** सेवन्ते **अनन्यमनसः** अनन्यचित्ताः **ज्ञात्वा भूतादिं** भूतानां वियदादीनां प्राणिनां च आदिं कारणम् **अव्ययम्**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.13॥ --,**महात्मानस्तु** अक्षुद्रचित्ताः **माम्** ईश्वरं **पार्थ दैवीं** देवानां **प्रकृतिं** शमदमदयाश्रद्धादिलक्षणाम् **आश्रिताः** सन्तः **भजन्ति** सेवन्ते **अनन्यमनसः** अनन्यचित्ताः **ज्ञात्वा भूतादिं** भूतानां वियदादीनां प्राणिनां च आदिं कारणम् **अव्ययम्**॥ कथम् -- --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.13 On the other hand, O son of Prtha, those mahat-manah, noble
-ones-who are not small-mined, who are imbued with faith, and who have
-set out on the path of Liberation, which is characerized by devotion to
-God; being asritah, possessed of; daivim, divine; prakrtim,
-nature-distinguished by mental and physical control, kindness, faith,
-etc.; tu, surely; bhajante, adore; mam, Me, God; ananya-manasah, with
-single-mindedness; jnatva, knowing Me; as the avyayam, immutable;
-bhutadim, source of all objects, of space etc. (i.e. th five elements)
-as well as of living beings. How;
+9.13 On the other hand, O son of Prtha, those mahat-manah, noble ones-who are not small-mined, who are imbued with faith, and who have set out on the path of Liberation, which is characerized by devotion to God; being asritah, possessed of; daivim, divine; prakrtim, nature-distinguished by mental and physical control, kindness, faith, etc.; tu, surely; bhajante, adore; mam, Me, God; ananya-manasah, with single-mindedness; jnatva, knowing Me; as the avyayam, immutable; bhutadim, source of all objects, of space etc. (i.e. th five elements) as well as of living beings.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.13॥ परन्तु जो श्रद्धायुक्त हैं और भगवद्भक्तिरूप मोक्षमार्गमें लगे
-हुए हैं वे --, हे पार्थ शम; दम; दया; श्रद्धा आदि सद्गुणरूप देवोंके
-स्वभावका अवलम्बन करनेवाले उदारचित्त महात्मा भक्तजन; मुझ ईश्वरको सब
-भूतोंका अर्थात् आकाशादि पञ्चभूतोंका और समस्त प्राणियोंका भी आदिकारण
-जानकर; एवं अविनाशी समझकर; अनन्य मनसे युक्त हुए भजते हैं अर्थात् मेरा
-चिन्तन किया करते हैं।
+॥9.13॥ परन्तु जो श्रद्धायुक्त हैं और भगवद्भक्तिरूप मोक्षमार्गमें लगे हुए हैं वे --, हे पार्थ शम; दम; दया; श्रद्धा आदि सद्गुणरूप देवोंके स्वभावका अवलम्बन करनेवाले उदारचित्त महात्मा भक्तजन; मुझ ईश्वरको सब भूतोंका अर्थात् आकाशादि पञ्चभूतोंका और समस्त प्राणियोंका भी आदिकारण जानकर; एवं अविनाशी समझकर; अनन्य मनसे युक्त हुए भजते हैं अर्थात् मेरा चिन्तन किया करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.13॥ के पुनर्भगवन्तं भजन्ते तानाह -- **ये पुनरिति।** महान्प्रकृष्टो
-यज्ञादिभिः शोधित आत्मा सत्त्वं येषामिति व्युत्पत्तिमाश्रित्याह --
-**अक्षुद्रेति।** तुशब्दोऽवधारणे। प्रकृतिं विशिनष्टि -- **शमेति।**
-अनन्यस्मिन् प्रत्यग्भूते मयि परस्मिन्नेव मनो येषामिति व्युत्पत्त्या
-व्याकरोति -- **अनन्यचित्ता इति।** अज्ञाते सेवानुपपत्तेः
-शास्त्रोपपत्तिभ्यामादौ ज्ञात्वा ततः सेवन्त इत्याह -- **ज्ञात्वेति।**
-अव्ययमविनाशिनम्।
+॥9.13॥ के पुनर्भगवन्तं भजन्ते तानाह -- **ये पुनरिति।** महान्प्रकृष्टो यज्ञादिभिः शोधित आत्मा सत्त्वं येषामिति व्युत्पत्तिमाश्रित्याह -- **अक्षुद्रेति।** तुशब्दोऽवधारणे। प्रकृतिं विशिनष्टि -- **शमेति।**
+
+</details>
+
+</details>
+
+कथम् -- --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How;
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनन्यस्मिन् प्रत्यग्भूते मयि परस्मिन्नेव मनो येषामिति व्युत्पत्त्या व्याकरोति -- **अनन्यचित्ता इति।** अज्ञाते सेवानुपपत्तेः शास्त्रोपपत्तिभ्यामादौ ज्ञात्वा ततः सेवन्त इत्याह -- **ज्ञात्वेति।** अव्ययमविनाशिनम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -155,5 +155,4 @@ The Mahâtmans, O son of Prithâ, partaking of the nature of the Devas, worship 
 परम-पुरुषे मयि मनो येषां ते अनन्यमनसो भूत्वा  
 परम-कारणत्वेन महद्-आदिभूतानामादिं महा-सत्ता-स्वभावत्वाद् अव्ययं मां श्रुत्य्-आचार्य-दिनकरानुगृहीत–वेदान्तज्ञान-दृष्ट्या ज्ञात्वा  
 अपरोक्षीकृत्य प्रत्यगभेदेन भजन्ति सेवन्त इत्य् अर्थः ।
-</details>
 </details>

@@ -4,44 +4,57 @@ title = "38 दण्डो दमयतामस्मि"
 
 <details><summary>शङ्करः</summary>
 
-॥10.38॥ --,**दण्डः दमयतां** दमयितॄणाम् **अस्मि** अदान्तानां दम्-अनकारण्।  
-**नीतिः अस्मि जिगीषतां** जेतुम् इच्छताम्।  
-**मौनं चैव अस्मि गुह्यानां** गोप्यानाम्।  
-**ज्ञानं ज्ञानवताम् अहम्**॥
-</details>
+॥10.38॥ --,**दण्डः दमयतां** दमयितॄणाम् **अस्मि** अदान्तानां दम्-अनकारण्।   
+**नीतिः अस्मि जिगीषतां** जेतुम् इच्छताम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.38॥ --,**दण्डः दमयतां** दमयितॄणाम् **अस्मि** अदान्तानां दमनकारण्। **नीतिः अस्मि जिगीषतां** जेतुमिच्छताम्। **मौनं चैव अस्मि गुह्यानां** गोप्यानाम्। **ज्ञानं ज्ञानवताम् अहम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.38 Damayatam, of the punishers; I am dandah, the rod, which is the
-means of controlling the lawless. I am the nitih, righteous policy;
-jagisatam, of those who desire to coner. And guhyanam, of things secret;
-I am verily maunam, silence. I am jnanam, knowledge; jnanavatam, of the
-men of knowledge.
+10.38 Damayatam, of the punishers; I am dandah, the rod, which is the means of controlling the lawless. I am the nitih, righteous policy; jagisatam, of those who desire to coner.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.38॥ दमन करनेवालोंका दण्ड अर्थात् उन्मार्गमें चलनेवालोंको दमन करनेकी
-शक्ति मैं हूँ। विजय चाहनेवालोंका न्याय मैं हूँ। गुप्त रखने योग्य
-भावोंमें मौन मैं हूँ। ज्ञानवानोंका ज्ञान मैं हूँ।
+॥10.38॥ दमन करनेवालोंका दण्ड अर्थात् उन्मार्गमें चलनेवालोंको दमन करनेकी शक्ति मैं हूँ। विजय चाहनेवालोंका न्याय मैं हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.38॥ अदान्तानुत्पथान् पथि प्रवर्तयतां दण्डो ऽहमुत्पथ-प्रवृत्तौ
-निग्रह-हेतुर् इत्यर्थः।  
-नीतिर् न्यायो धर्मस्य जयोपायस्य प्रकाशकः।  
-मौनं
-वाचंयमत्वम् उत्तमा वा चतुर्थाश्रम् अप्रवृत्तिः।  
-श्रवणादि-द्वारा
-परिपक्व-समाधिजन्यं,सम्यग्-ज्ञानं ज्ञानम्।
+॥10.38॥ अदान्तानुत्पथान् पथि प्रवर्तयतां दण्डो ऽहमुत्पथ-प्रवृत्तौ निग्रह-हेतुर् इत्यर्थः। नीतिर् न्यायो धर्मस्य जयोपायस्य प्रकाशकः।
+
+</details>
+
+</details>
+
+  
+**मौनं चैव अस्मि गुह्यानां** गोप्यानाम्।   
+**ज्ञानं ज्ञानवताम् अहम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And guhyanam, of things secret; I am verily maunam, silence. I am jnanam, knowledge; jnanavatam, of the men of knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+गुप्त रखने योग्य भावोंमें मौन मैं हूँ। ज्ञानवानोंका ज्ञान मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मौनं वाचंयमत्वम् उत्तमा वा चतुर्थाश्रम् अप्रवृत्तिः। श्रवणादि-द्वारा परिपक्व-समाधिजन्यं,सम्यग्-ज्ञानं ज्ञानम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -130,5 +143,4 @@ Of punishers I am the sceptre, of those who seek to conquer I am the polity, and
 ज्ञानवतां तुर्याश्रम् अप्रवृत्ति-हेतु-वेदान्त-श्रवणादि-जनित-विज्ञानानां चरम-साक्षात्-कार-हेतुः सम्यग्-ज्ञानं  
 तत्-प्रतिफलित-प्रत्यक् चैतन्यं वा ऽहमस्मीत्याह—ज्ञानमिति ।  
 सर्व-भूत-कारणं न मत्तो ऽन्यदित्याचष्टे—
-</details>
 </details>

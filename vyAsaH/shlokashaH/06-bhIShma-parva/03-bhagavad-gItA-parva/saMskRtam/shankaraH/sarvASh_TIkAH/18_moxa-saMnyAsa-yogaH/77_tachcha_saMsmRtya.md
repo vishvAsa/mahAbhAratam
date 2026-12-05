@@ -4,36 +4,42 @@ title = "77 तच्च संस्मृत्य"
 
 <details><summary>शङ्करः</summary>
 
-॥18.77॥ --,**त़च्च संस्मृत्य संस्मृत्य रूपम् अत्यद्भुतं हरेः** विश्वरूपं **विस्मयो मे महान् राजन्; हृष्यामि च पुनः पुनः**॥ किं बहुना
---,
-</details>
+॥18.77॥ --,**त़च्च संस्मृत्य संस्मृत्य रूपम् अत्यद्भुतं हरेः** विश्वरूपं **विस्मयो मे महान् राजन्; हृष्यामि च पुनः पुनः**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.77॥ --,**त़च्च संस्मृत्य संस्मृत्य रूपम् अत्यद्भुतं हरेः** विश्वरूपं **विस्मयो मे महान् राजन्; हृष्यामि च पुनः पुनः**॥ किं बहुना
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.77 And, rajan, O King; samsmrtya samsmrtya, repeatedly recollecting;
-tat, that; ati-adbhutam, greatly extraordinary; rupam, form, the Cosmic
-form; hareh, of Hari; mahan vismayah me, I am struck with great wonder.
-And hrsyami, I rejoice; punah punah, again and again.
+18.77 And, rajan, O King; samsmrtya samsmrtya, repeatedly recollecting; tat, that; ati-adbhutam, greatly extraordinary; rupam, form, the Cosmic form; hareh, of Hari; mahan vismayah me, I am struck with great wonder. And hrsyami, I rejoice; punah punah, again and again.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.77॥ तथा हे राजन् हरिके उस अति अद्भुत विश्वरूपको भी बारम्बार याद
-करके; मुझे बड़ा आश्चर्य हो रहा है और मैं बारम्बार हर्षित हो रहा हूँ।
+॥18.77॥ तथा हे राजन् हरिके उस अति अद्भुत विश्वरूपको भी बारम्बार याद करके; मुझे बड़ा आश्चर्य हो रहा है और मैं बारम्बार हर्षित हो रहा हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.77॥ यत् तु विश्व-रूपाख्यं रूपं स्व-गुणमर्जुनाय
-भगवान् दर्शितवान् ध्यानार्थं तद् इदानीं स्तौति -- **तच् चेति।**
+॥18.77॥
+
+</details>
+
+</details>
+
+किं बहुना --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यत् तु विश्व-रूपाख्यं रूपं स्व-गुणमर्जुनाय भगवान् दर्शितवान् ध्यानार्थं तद् इदानीं स्तौति -- **तच् चेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -122,5 +128,4 @@ And remembering every moment the most wonderful Form of Hari, great is my wonder
 हे राजन् ! हरेरत्यद्भुतं तच्च विश्वरूपं संस्मृत्य संस्मृत्य मे महान् विस्मयः प्रादुर्भूतः ।  
 तेनैवाहं पुनः पुनः हृष्यामि ।  
 एवं‌भूते भगवति प्रसन्ने सति पाण्डवानां पराजयशङ्का कुत इत्याह—
-</details>
 </details>

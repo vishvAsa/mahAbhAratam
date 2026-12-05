@@ -6,55 +6,81 @@ title = "28 शुभाशुभफलैरेवम्"
 
 ॥9.28॥ --,**शुभा-शुभ-फलैः** एवं शुभाशुभे इष्टानिष्टे फले येषां तानि शुभा-शुभ-फलानि कर्माणि  
 तैः शुभा-शुभ-फलैः **कर्म-बन्धनैः** कर्माण्य् एव बन्धनानि  
-कर्म-बन्धनानि तैः कर्म-बन्धनैः एवं मद्-अर्पणं कुर्वन् **मोक्ष्यसे।** सो ऽयं संन्यास-योगो नाम; संन्यासश् च असौ मत्-समर्पणतया कर्मत्वात् योगश् च असौ इति; तेन संन्यास-योगेन युक्तः आत्मा अन्तः-करणं यस्य तव सः त्वं **संन्यास-योग-युक्तात्मा**  
-सन् **विमुक्तः** कर्म-बन्धनैः जीवन्नेव पतिते चास्मिन् शरीरे **माम् उपैष्यसि** आगमिष्यसि॥  
-राग-द्वेषवान् तर्हि भगवान्; यतो भक्तान् अनुगृह्णाति; न इतरान् इति।  
-तत् न --,
-</details>
+कर्म-बन्धनानि तैः कर्म-बन्धनैः एवं मद्-अर्पणं कुर्वन् **मोक्ष्यसे।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.28॥ --,**शुभाशुभफलैः** एवं शुभाशुभे इष्टानिष्टे फले येषां तानि शुभाशुभफलानि कर्माणि तैः शुभाशुभफलैः **कर्मबन्धनैः** कर्माण्येव बन्धनानि कर्मबन्धनानि तैः कर्मबन्धनैः एवं मदर्पणं कुर्वन् **मोक्ष्यसे।** सोऽयं संन्यासयोगो नाम; संन्यासश्च असौ मत्समर्पणतया कर्मत्वात् योगश्च असौ इति; तेन संन्यासयोगेन युक्तः आत्मा अन्तःकरणं यस्य तव सः त्वं **संन्यासयोगयुक्तात्मा** सन् **विमुक्तः** कर्मबन्धनैः जीवन्नेव पतिते चास्मिन् शरीरे **माम् उपैष्यसि** आगमिष्यसि॥ रागद्वेषवान् तर्हि भगवान्; यतो भक्तान् अनुगृह्णाति; न इतरान् इति। तत् न --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.28 By dedicating to Me evam, thus; maksyase, you will become free;
-karma-bandhanaih, from bondage in the form of actions-actions themselves
-being the bonds; subha-asubha-phalaih, which are productive of good and
-bad results-i.e. from actions that have desirable (subha) and
-undesireable (asubha) results (phala). Sannyasa, renunciation, is that
-which results from dedication (of actions) to Me, and that is also yoga
-since it involves actions. He who has his mind (atma) endowed (yukta)
-with that yoga of renunciation (sannyasa-yoga) is
-sannyasa-yoga-yukta-atma. You, being such, having your mind endowed with
-the yoga of renunciation, and vimuktah, becoming free from the bonds of
-actions evern while living; upaisyasi, will attain, come; mam, to Me,
-when this body falls. In that case the Lord is possessed of love and
-hatred inasmuch as He favours the devotees, and not others; That is not
-so:
+9.28 By dedicating to Me evam, thus; maksyase, you will become free; karma-bandhanaih, from bondage in the form of actions-actions themselves being the bonds; subha-asubha-phalaih, which are productive of good and bad results-i.e. from actions that have desirable (subha) and undesireable (asubha) results (phala).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.28॥ ऐसा करनेसे तुझे जो लाभ होगा वह सुन --, इस प्रकार कर्मोंको मेरे
-अर्पण करके तू शुभाशुभ फलयुक्त कर्मबन्धनसे अर्थात् अच्छा और बुरा जिसका
-फल,है ऐसे कर्मरूप बन्धनसे छूट जायगा। तथा इस प्रकार तू
-संन्यासयोगयुक्तात्मा होकर; -- मेरे अर्पण करके कर्म किये जानेके कारण जो
-संन्यास है और कर्मरूप होनेके कारण जो योग है उस संन्यासरूप योगसे जिसका
-अन्तःकरण युक्त है उसका नाम संन्यासयोगयुक्तात्मा है; ऐसा होकर; -- तू इस
-जीवितावस्थामें ही कर्मबन्धनसे मुक्त होकर इस शरीरका नाश होनेपर मुझे ही
-प्राप्त हो जायगा। अर्थात् मुझमें ही विलीन हो जायगा।
+॥9.28॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.28॥ किमतो भवति तदाह -- **एवमिति।** भगवदर्पणबुद्ध्या सर्वकर्म कुर्वतो
-जीवन्मुक्तस्य प्रारब्धकर्मावसाने विदेहकैवल्यमावश्यकमित्याह --
-**शुभेत्यादिना।** भगवदर्पणकरणान्मुक्तिः संन्यासयोगाच्चेति साधनद्वयशङ्कां
-शातयति -- **सोऽयमिति।**
+॥9.28॥
+
+</details>
+
+</details>
+
+सो ऽयं संन्यास-योगो नाम; संन्यासश् च असौ मत्-समर्पणतया कर्मत्वात् योगश् च असौ इति; तेन संन्यास-योगेन युक्तः आत्मा अन्तः-करणं यस्य तव सः त्वं **संन्यास-योग-युक्तात्मा**  
+सन् **विमुक्तः** कर्म-बन्धनैः जीवन्नेव पतिते चास्मिन् शरीरे **माम् उपैष्यसि** आगमिष्यसि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Sannyasa, renunciation, is that which results from dedication (of actions) to Me, and that is also yoga since it involves actions. He who has his mind (atma) endowed (yukta) with that yoga of renunciation (sannyasa-yoga) is sannyasa-yoga-yukta-atma. You, being such, having your mind endowed with the yoga of renunciation, and vimuktah, becoming free from the bonds of actions evern while living; upaisyasi, will attain, come; mam, to Me, when this body falls.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ऐसा करनेसे तुझे जो लाभ होगा वह सुन --, इस प्रकार कर्मोंको मेरे अर्पण करके तू शुभाशुभ फलयुक्त कर्मबन्धनसे अर्थात् अच्छा और बुरा जिसका फल,है ऐसे कर्मरूप बन्धनसे छूट जायगा। तथा इस प्रकार तू संन्यासयोगयुक्तात्मा होकर; -- मेरे अर्पण करके कर्म किये जानेके कारण जो संन्यास है और कर्मरूप होनेके कारण जो योग है उस संन्यासरूप योगसे जिसका अन्तःकरण युक्त है उसका नाम संन्यासयोगयुक्तात्मा है; ऐसा होकर; -- तू इस जीवितावस्थामें ही कर्मबन्धनसे मुक्त होकर इस शरीरका नाश होनेपर मुझे ही प्राप्त हो जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किमतो भवति तदाह -- **एवमिति।** भगवदर्पणबुद्ध्या सर्वकर्म कुर्वतो जीवन्मुक्तस्य प्रारब्धकर्मावसाने विदेहकैवल्यमावश्यकमित्याह -- **शुभेत्यादिना।**
+
+</details>
+
+</details>
+
+  
+राग-द्वेषवान् तर्हि भगवान्; यतो भक्तान् अनुगृह्णाति; न इतरान् इति।   
+तत् न --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In that case the Lord is possessed of love and hatred inasmuch as He favours the devotees, and not others; That is not so:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् मुझमें ही विलीन हो जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भगवदर्पणकरणान्मुक्तिः संन्यासयोगाच्चेति साधनद्वयशङ्कां शातयति -- **सोऽयमिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -173,5 +199,4 @@ Thus shalt thou be liberated from the bonds of actions which are productive of g
 ननु त्वद्-भक्तिः सदाचारान् एव पुनाति  
 न दुराचारानित्याशङ्क-चानन्य-भक्तिः  
 दुराचारान् अपि सदाचारान् कृत्वा स्व-पदे नियोजयतीत्याह—
-</details>
 </details>

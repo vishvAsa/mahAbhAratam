@@ -4,51 +4,74 @@ title = "29 प्रकृतेर्गुणसम्मूढाः"
 
 <details><summary>शङ्करः</summary>
 
-॥3.29॥ **प्रकृतेः** गुणैः सम्यक् मूढाः संमोहिताः सन्तः **सज्जन्ते** गुणानां कर्मसु **गुणकर्मसु** वयं कर्म कुर्मः फलाय इति।  
-**तान्** कर्मसङ्गिनः **अकृत्स्नविदः** कर्मफल-मात्र-दर्शिनः **मन्दान्** मन्दप्रज्ञान् **कृत्स्न-वित्** आत्मवित् स्वयं **न विचालयेत्** बुद्धि-भेद-करणम् एव चालनं तत् न कुर्यात् इत्य् अर्थः॥  
-कथं पुनः कर्मण्य् अधिकृतेन अज्ञेन मुमुक्षुणा कर्म कर्तव्यम् इति उच्यते
-</details>
+॥3.29॥ **प्रकृतेः** गुणैः सम्यक् मूढाः संमोहिताः सन्तः **सज्जन्ते** गुणानां कर्मसु **गुणकर्मसु** वयं कर्म कुर्मः फलाय इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.29॥ **प्रकृतेः** गुणैः सम्यक् मूढाः संमोहिताः सन्तः **सज्जन्ते** गुणानां कर्मसु **गुणकर्मसु** वयं कर्म कुर्मः फलाय इति। **तान्** कर्मसङ्गिनः **अकृत्स्नविदः** कर्मफलमात्रदर्शिनः **मन्दान्** मन्दप्रज्ञान् **कृत्स्नवित्** आत्मवित् स्वयं **न विचालयेत्** बुद्धिभेदकरणमेव चालनं तत् न कुर्यात् इत्यर्थः॥ कथं पुनः कर्मण्यधिकृतेन अज्ञेन मुमुक्षुणा कर्म कर्तव्यमिति उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.29 Those again, guna-sammudhah, who are wholly deluded by the gunas;
-prakrteh, of Nature; sajjante, become attached; guna karmasu, to the
-activities of the gunas, thining, 'We do actions for results.'
-Krtsna-vit, the knower of the All, one who is himself a knower of the
-Self; na vicalayet, should not disturb; tan, those who are attached to
-actions; (who are) mandan, of dull intellect; akrtsnavidah, who do not
-know the All, who are all attention on the results of actions. Unsetting
-of beliefs is itself the disturbance. That he should not do. This is the
-idea. Again, in what manner should duties be under-taken by a seeker
-after Liberation who is not enlightened, who is alified for actions
-(rites and duties); As to this, the answer is being stated:
+3.29 Those again, guna-sammudhah, who are wholly deluded by the gunas; prakrteh, of Nature; sajjante, become attached; guna karmasu, to the activities of the gunas, thining, 'We do actions for results.' Krtsna-vit, the knower of the All, one who is himself a knower of the Self; na vicalayet, should not disturb; tan, those who are attached to actions; (who are) mandan, of dull intellect; akrtsnavidah, who do not know the All, who are all attention on the results of actions. Unsetting of beliefs is itself the disturbance.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.29॥ परंतु जो प्रकृतिके गुणोंसे अत्यन्त मोहित हुए पुरुष हम अमुक फलके
-लिये यह कर्म करते हैं इस प्रकार गुणोंके कर्मोंमें आसक्त होते हैं। उन
-पूर्णरूपसे न समझनेवाले कर्मफलमात्रको ही देखनेवाले और कर्मोंमें आसक्त
-मन्दबुद्धि पुरुषोंको अच्छी प्रकार समस्त तत्त्वको समझनेवाला आत्मज्ञानी
-पुरुष स्वयं चलायमान न करे। अभिप्राय यह कि बुद्धिभेद करना ही उनको चलायमान
-करना है सो न करे।
+॥3.29॥ परंतु जो प्रकृतिके गुणोंसे अत्यन्त मोहित हुए पुरुष हम अमुक फलके लिये यह कर्म करते हैं इस प्रकार गुणोंके कर्मोंमें आसक्त होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.29॥ विद्वान् अविद्वानित्युभावपि प्रकृत्य विद्वानविदुषो बुद्धि-भेदं न
-कुर्यादित्युपसंहरति **ये पुनर् इति।** प्रकृतेर् उक्त-गुणैर्देहादिभिर् विकारैः
-संमूढास्तानेवात्मत्वेन मन्यमाना ये ते गुणानां तेषामेव देहादीनां कर्मसु
-व्यापारेषु सज्जन्ते सक्तिं दृढतरामात्मीयबुद्धिं कुर्वन्तीत्याह
-**प्रकृतेर् इत्य्-आदिना।** तेषामनात्म-विदां स्वयम् आत्मविद् बुद्धि-भेदं
-नापादयेद् इत्य् आह **तानित्यादिना।**
+॥3.29॥ विद्वान् अविद्वानित्युभावपि प्रकृत्य विद्वानविदुषो बुद्धि-भेदं न कुर्यादित्युपसंहरति **ये पुनर् इति।**
+
+</details>
+
+</details>
+
+  
+**तान्** कर्मसङ्गिनः **अकृत्स्नविदः** कर्मफल-मात्र-दर्शिनः **मन्दान्** मन्दप्रज्ञान् **कृत्स्न-वित्** आत्मवित् स्वयं **न विचालयेत्** बुद्धि-भेद-करणम् एव चालनं तत् न कुर्यात् इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That he should not do. This is the idea.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उन पूर्णरूपसे न समझनेवाले कर्मफलमात्रको ही देखनेवाले और कर्मोंमें आसक्त मन्दबुद्धि पुरुषोंको अच्छी प्रकार समस्त तत्त्वको समझनेवाला आत्मज्ञानी पुरुष स्वयं चलायमान न करे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकृतेर् उक्त-गुणैर्देहादिभिर् विकारैः संमूढास्तानेवात्मत्वेन मन्यमाना ये ते गुणानां तेषामेव देहादीनां कर्मसु व्यापारेषु सज्जन्ते सक्तिं दृढतरामात्मीयबुद्धिं कुर्वन्तीत्याह **प्रकृतेर् इत्य्-आदिना।** तेषामनात्म-विदां स्वयम् आत्मविद् बुद्धि-भेदं नापादयेद् इत्य् आह **तानित्यादिना।**
+
+</details>
+
+</details>
+
+  
+कथं पुनः कर्मण्य् अधिकृतेन अज्ञेन मुमुक्षुणा कर्म कर्तव्यम् इति उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, in what manner should duties be under-taken by a seeker after Liberation who is not enlightened, who is alified for actions (rites and duties); As to this, the answer is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि बुद्धिभेद करना ही उनको चलायमान करना है सो न करे।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -170,5 +193,4 @@ Those deluded by the energies of Nature are attached to the functions of the ene
 यावत्तावच्छ्रौतस्मार्तानुगृहीत-स्वाश्रमोचितं नित्यादि कर्म कर्तव्यम् ।  
 न त्वं कृत्स्न-वित् सर्वत्रात्मत्वात्मीयत्वाभिमान-दर्शनात् ऽबहुविद-चित्तो भवतिऽ इति श्रुत्य्-अनुरोधेन  
 कृत्स्न-वित् पदारोहाय त्वया मद्-उक्त-प्रकारेण स्वाश्रमोचितं कर्मैव कर्तव्यम् इति निर्दिशति-
-</details>
 </details>

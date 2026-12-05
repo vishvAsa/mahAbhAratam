@@ -5,38 +5,43 @@ title = "59 यदहङ्कारमाश्रित्य न"
 <details><summary>शङ्करः</summary>
 
 ॥18.59॥ --,यदि चेत् त्वम् **अहं-कारम् आश्रित्य न योत्स्ये इति** न युद्धं करिष्यामि इति **मन्यसे** चिन्तयसि निश्चयं करोषि; **मिथ्या  
-एषः व्यवसायः** निश्चयः **ते** तव यस्मात् **प्रकृतिः** क्षत्रिय-स्वभावः **त्वां नियोक्ष्यति**॥  
-यस्माच्च --,
-</details>
+एषः व्यवसायः** निश्चयः **ते** तव यस्मात् **प्रकृतिः** क्षत्रिय-स्वभावः **त्वां नियोक्ष्यति**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.59॥ --,यदि चेत् त्वम् **अहंकारम् आश्रित्य न योत्स्ये इति** न युद्धं करिष्यामि इति **मन्यसे** चिन्तयसि निश्चयं करोषि; **मिथ्या एषः व्यवसायः** निश्चयः **ते** तव यस्मात् **प्रकृतिः** क्षत्रियस्वभावः **त्वां नियोक्ष्यति**॥ यस्माच्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.59 Yat, that; manyase, you think, resolve; this-'na yotsye, I shall
-not fight'; asritya, by relying; on ahankaram, egotism, mithya, vain; is
-esah, this; vyava-sayah, determination; te, of yours; because prakrtih,
-nature, your own nature of a Ksatriya; niyoksyati, will impell; ;tvam,
-you!
+18.59 Yat, that; manyase, you think, resolve; this-'na yotsye, I shall not fight'; asritya, by relying; on ahankaram, egotism, mithya, vain; is esah, this; vyava-sayah, determination; te, of yours; because prakrtih, nature, your own nature of a Ksatriya; niyoksyati, will impell; ;tvam, you!
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.59॥ तुझे यह भी नहीं समझना चाहिये कि मैं स्वतन्त्र हूँ; दूसरेका कहना
-क्यों करूँ --, जो तू अहंकारका आश्रय लेकर यह मान रहा है -- ऐसा निश्चय कर
-रहा है कि मैं युद्ध नहीं करूँगा सो यह तेरा निश्चय मिथ्या है क्योंकि तेरी
-प्रकृति -- तेरा क्षत्रियस्वभाव तुझे युद्धमें नियुक्त कर देगा।
+॥18.59॥ तुझे यह भी नहीं समझना चाहिये कि मैं स्वतन्त्र हूँ; दूसरेका कहना क्यों करूँ --, जो तू अहंकारका आश्रय लेकर यह मान रहा है -- ऐसा निश्चय कर रहा है कि मैं युद्ध नहीं करूँगा सो यह तेरा निश्चय मिथ्या है क्योंकि तेरी प्रकृति -- तेरा क्षत्रियस्वभाव तुझे युद्धमें नियुक्त कर देगा।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.59॥ स्वातन्त्र्ये सति भीतेरवकाशो नास्तीत्याशङ्क्याह -- **इदं
-चेति।**
+॥18.59॥
+
+</details>
+
+</details>
+
+  
+यस्माच्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्वातन्त्र्ये सति भीतेरवकाशो नास्तीत्याशङ्क्याह -- **इदं चेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -116,5 +121,4 @@ If, indulging egotism, thou thinkest 'I will not fight,' vain is this, thy resol
 तदेवाह—नियोक्ष्यतीति ।  
 रजो-गुण-रूपेण परिणता क्षत्रिय-प्रकृतिः त्वां युद्धे नियोक्ष्यति प्रेरयिष्यतीत्यर्थः ।  
 सर्वो हि जन्तुः स्वभाव-बद्धः, तथा त्वमपीत्याह—
-</details>
 </details>

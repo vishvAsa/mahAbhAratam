@@ -5,49 +5,81 @@ title = "33 अक्षराणामकारोऽस्मि"
 <details><summary>शङ्करः</summary>
 
 ॥10.33॥ --,**अक्षराणां** वर्णानाम् **अकारः** वर्णः **अस्मि।  
-द्वन्द्वः** समासः अस्मि **सामासिकस्य** च समास-समूहस्य।  
-किञ्च **अहम् एव अक्षयः** अक्षीणः **कालः** प्रसिद्धः क्षणाद्याख्यः;  
-अथवा परमेश्वरः कालस्यापि कालः अस्मि।  
-**धाता अहं** कर्म-फलस्य विधाता सर्व-जगतः **विश्वतो-मुखः** सर्वतो-मुखः॥
-</details>
+द्वन्द्वः** समासः अस्मि **सामासिकस्य** च समास-समूहस्य।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.33॥ --,**अक्षराणां** वर्णानाम् **अकारः** वर्णः **अस्मि। द्वन्द्वः** समासः अस्मि **सामासिकस्य** च समाससमूहस्य। किञ्च **अहमेव अक्षयः** अक्षीणः **कालः** प्रसिद्धः क्षणाद्याख्यः; अथवा परमेश्वरः कालस्यापि कालः अस्मि। **धाता अहं** कर्मफलस्य विधाता सर्वजगतः **विश्वतोमुखः** सर्वतोमुखः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.33 Aksaranam, of the letters; I am the akarah, letter a. Samasikasya,
-of the group of compound words, I am the compund (called) Dvandva.
-Besieds, aham eva, I Myself; am the aksayah, infinite, endless; kalah,
-time, well known as 'moment' etc.; or, I am the supreme God who is Kala
-(Time, the measurer) even of time. I am the dhata, Dispenser, the
-dispenser of the fruits of actions of the whole world; visvatomukhah,
-with faces everwhere.
+10.33 Aksaranam, of the letters; I am the akarah, letter a. Samasikasya, of the group of compound words, I am the compund (called) Dvandva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.33॥ अक्षरोंमें -- वर्णोंमें अकार -- अ वर्ण मैं हूँ। समास -- समूहमें
-द्वन्द्व नामक समास मैं हूँ तथा मैं ही अविनाशी काल -- जो क्षणघड़ी आदि
-नामोंसे प्रसिद्ध है वह समय; अथवा कालका भी काल परमेश्वर हूँ और मैं ही
-विधाता -- सब जगत्के कर्मफलका विधान करनेवाला तथा सब ओर मुखवाला परमात्मा
-हूँ।
+॥10.33॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.33॥ सर्व-हर-शब्दस्य मुख्यमर्थान्तरम् आह -- **अथवेति।**
-भाविकल्याणानामित्य् उक्तम् एव स्पष्टयति -- **उत्कर्षेति।**
-कीर्तिर् धार्मिकत्व-निमित्ता ख्यातिः।  
-श्रीर् लक्ष्मीः; कान्तिः शोभा;
-वाग्वाणी सर्वस्य प्रकाशिका; स्मृतिश्चिरानुभूत-स्मरण-शक्तिः; मेधा
-ग्रन्थ-धारण-शक्तिः; धृतिर् धैर्यम्; क्षमा मानापमानयोर् अविकृत-चित्तता।  
-स्त्रीषु
-कीर्त्यादीनामुत्तमत्वमुपपादयति -- **यासाम् इति।**
+
+</details>
+
+</details>
+
+  
+किञ्च **अहम् एव अक्षयः** अक्षीणः **कालः** प्रसिद्धः क्षणाद्याख्यः;  
+अथवा परमेश्वरः कालस्यापि कालः अस्मि।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besieds, aham eva, I Myself; am the aksayah, infinite, endless; kalah, time, well known as 'moment' etc.; or, I am the supreme God who is Kala (Time, the measurer) even of time.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अक्षरोंमें -- वर्णोंमें अकार -- अ वर्ण मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भाविकल्याणानामित्य् उक्तम् एव स्पष्टयति -- **उत्कर्षेति।** कीर्तिर् धार्मिकत्व-निमित्ता ख्यातिः।
+
+</details>
+
+</details>
+
+  
+**धाता अहं** कर्म-फलस्य विधाता सर्व-जगतः **विश्वतो-मुखः** सर्वतो-मुखः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+I am the dhata, Dispenser, the dispenser of the fruits of actions of the whole world; visvatomukhah, with faces everwhere.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+समास -- समूहमें द्वन्द्व नामक समास मैं हूँ तथा मैं ही अविनाशी काल -- जो क्षणघड़ी आदि नामोंसे प्रसिद्ध है वह समय; अथवा कालका भी काल परमेश्वर हूँ और मैं ही विधाता -- सब जगत्के कर्मफलका विधान करनेवाला तथा सब ओर मुखवाला परमात्मा हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+श्रीर् लक्ष्मीः; कान्तिः शोभा; वाग्वाणी सर्वस्य प्रकाशिका; स्मृतिश्चिरानुभूत-स्मरण-शक्तिः; मेधा ग्रन्थ-धारण-शक्तिः; धृतिर् धैर्यम्; क्षमा मानापमानयोर् अविकृत-चित्तता। स्त्रीषु कीर्त्यादीनामुत्तमत्वमुपपादयति -- **यासाम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -197,5 +229,4 @@ Of letters the letter 'A' am I, and dvandva of all compounds; I am, verily, the 
 विश्वतो-मुखः सर्व-कर्म-फल-दाता परमेश्वरः,  
 ऽकर्माध्यक्षः सर्वभूताधिवासःऽ इति श्रुतेः ।  
 मृत्य्-उद्भवकीर्त्त्यादयो मद्-भूतित्वेन भाव्या इत्याह—
-</details>
 </details>

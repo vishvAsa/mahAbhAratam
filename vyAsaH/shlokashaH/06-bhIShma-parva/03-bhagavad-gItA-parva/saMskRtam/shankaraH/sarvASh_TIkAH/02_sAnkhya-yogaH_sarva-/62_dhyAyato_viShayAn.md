@@ -4,79 +4,62 @@ title = "62 ध्यायतो विषयान्पुंसः"
 
 <details><summary>शङ्करः</summary>
 
-॥2.62॥  
+॥2.62॥   
   
 **ध्यायतः** चिन्तयतः **विषयान्** शब्दादीन् विषय-विशेषान् आलोचयतः **पुंसः** पुरुषस्य **सङ्गः**  
-आसक्तिः प्रीतिः **तेषु** विषयेषु **उपजायते** उत्पद्यते।  
-**सङ्गात्** प्रीतेः **संजायते** समुत्पद्यते **कामः** तृष्णा।  
-**कामात्** कुतश्चित् प्रतिहतात् **क्रोधः अभिजायते॥  
-**
-</details>
+आसक्तिः प्रीतिः **तेषु** विषयेषु **उपजायते** उत्पद्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.62॥  
-  
-**ध्यायतः** चिन्तयतः **विषयान्** शब्दादीन् विषयविशेषान् आलोचयतः **पुंसः** पुरुषस्य **सङ्गः** आसक्तिः प्रीतिः **तेषु** विषयेषु **उपजायते** उत्पद्यते। **सङ्गात्** प्रीतेः **संजायते** समुत्पद्यते **कामः** तृष्णा। **कामात्** कुतश्चित् प्रतिहतात् **क्रोधः अभिजायते॥  
-**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.62 Pumsah, in the case of a person; dhyayatah, who dwells on, thinks
-of; visayan, the objects, the specialities \[Specialities: The charms
-imagined in them.\] of the objects such as sound etc.; upajayate, there
-arises; sangah, attachment, fondness, love; tesu, for them, for those
-objects. Sangat, from attachment, from love; sanjayate, grows; kamah,
-hankering, thirst. When that is obstructed from any arter, kamat, from
-hankering; abhijayate, springs; krodhah, anger. Krodhat, from anger;
-bhavati, follows; sammohah, delusion, absence of discrimination with
-regard to what should or should not be done. For, an angry man, becoming
-deluded, abuses even a teacher. Sammohat, from delusion; (comes)
-smrti-vibhramah, failure of memory originating from the impressions
-acired from the instructions of the scriptures and teachers. When there
-is an occasion for memory to rise, it does not occur. Smrti-bhramsat,
-from that failure of memory; (results) buddhi-nasah, loss of
-understanding. The unfitness of the mind to discriminate between what
-should or should not be done is called loss of understanding.
-Buddhi-nasat, from the loss of understanding; pranasyati, he perishes.
-Indeed, a man continues tobe himself so long as his mind remains fit to
-distinguish between what he ought to and ought not do. When it becomes
-unfit, a man is verily ruined. Therefore, when his internal organ, his
-understanding, is destroyed, a man is ruined, i.e. he becomes unfit for
-the human Goal. Thinking of objects has been said to be the root of all
-evils. After that, this which is the cause of Liberation is being now
-stated: \[If even the memory of objects be a source of evil, then their
-enjoyment is more so. Hence, a sannyasin seeking Liberation cannot avoid
-this evil, since he has to move about for food which is necessary for
-the maintenance of his body. The present verse is an answer to this
-apprehension.\]
+2.62 Pumsah, in the case of a person; dhyayatah, who dwells on, thinks of; visayan, the objects, the specialities \[Specialities: The charms imagined in them.\] of the objects such as sound etc.; upajayate, there arises; sangah, attachment, fondness, love; tesu, for them, for those objects. Sangat, from attachment, from love; sanjayate, grows; kamah, hankering, thirst. When that is obstructed from any arter, kamat, from hankering; abhijayate, springs; krodhah, anger. Krodhat, from anger; bhavati, follows; sammohah, delusion, absence of discrimination with regard to what should or should not be done. For, an angry man, becoming deluded, abuses even a teacher. Sammohat, from delusion; (comes) smrti-vibhramah, failure of memory originating from the impressions acired from the instructions of the scriptures and teachers. When there is an occasion for memory to rise, it does not occur. Smrti-bhramsat, from that failure of memory; (results) buddhi-nasah, loss of understanding.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.62॥ इतना कहनेके उपरान्त अब यह पतनाभिमुख पुरुषके समस्त अनर्थोंका कारण
-बतलाया जाता है  
+॥2.62॥ इतना कहनेके उपरान्त अब यह पतनाभिमुख पुरुषके समस्त अनर्थोंका कारण बतलाया जाता है  
   
-विषयोंका ध्यान चिन्तन करनेवाले पुरुषकी अर्थात् शब्दादि विषयोंके भेदोंकी
-बारंबार आलोचना करनेवाले पुरुषकी उन विषयोंमें आसक्ति प्रीति उत्पन्न हो
-जाती है। आसक्तिसे कामना तृष्णा उत्पन्न होती है। कामसे अर्थात् किसी भी
-कारणवश विच्छिन्न हुई इच्छासे क्रोध उत्पन्न होता है।
+विषयोंका ध्यान चिन्तन करनेवाले पुरुषकी अर्थात् शब्दादि विषयोंके भेदोंकी बारंबार आलोचना करनेवाले पुरुषकी उन विषयोंमें आसक्ति प्रीति उत्पन्न हो जाती है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.62॥ समनन्तर-श्लोक-द्वय-तात्पर्यम् आह **अथेति।**
-पुरुषार्थोपायोपदेशानन्तर्यम् अथ-शब्दार्थः।  
-तन्-निष्ठत्व-राहित्यावस्थां दर्शयति
-**इदानीम् इति।** पराभविष्यतो महान्तम् अनर्थं गमिष्यतो
-विवेक-विज्ञान-विहीनस्येति यावत् सर्वानर्थ-मूलं विषयाभिध्यानं तस्य
-तथात्वम् अनुभव-सिद्धम् इति वक्तुम् इदमित्युक्तन्।  
-विषयेषु
-विशेषत्वमारोपितरमणीयत्वं प्रीतिर् आसक्तिर् इति साधारणासक्ति-मात्रं गृह्यते।
+॥2.62॥ समनन्तर-श्लोक-द्वय-तात्पर्यम् आह **अथेति।** पुरुषार्थोपायोपदेशानन्तर्यम् अथ-शब्दार्थः। तन्-निष्ठत्व-राहित्यावस्थां दर्शयति **इदानीम् इति।** पराभविष्यतो महान्तम् अनर्थं गमिष्यतो विवेक-विज्ञान-विहीनस्येति यावत् सर्वानर्थ-मूलं विषयाभिध्यानं तस्य तथात्वम् अनुभव-सिद्धम् इति वक्तुम् इदमित्युक्तन्। विषयेषु विशेषत्वमारोपितरमणीयत्वं प्रीतिर् आसक्तिर् इति साधारणासक्ति-मात्रं गृह्यते।
+
+</details>
+
+</details>
+
+  
+**सङ्गात्** प्रीतेः **संजायते** समुत्पद्यते **कामः** तृष्णा।   
+**कामात्** कुतश्चित् प्रतिहतात् **क्रोधः अभिजायते॥  
+**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The unfitness of the mind to discriminate between what should or should not be done is called loss of understanding. Buddhi-nasat, from the loss of understanding; pranasyati, he perishes. Indeed, a man continues tobe himself so long as his mind remains fit to distinguish between what he ought to and ought not do. When it becomes unfit, a man is verily ruined. Therefore, when his internal organ, his understanding, is destroyed, a man is ruined, i.e. he becomes unfit for the human Goal. Thinking of objects has been said to be the root of all evils. After that, this which is the cause of Liberation is being now stated: \[If even the memory of objects be a source of evil, then their enjoyment is more so. Hence, a sannyasin seeking Liberation cannot avoid this evil, since he has to move about for food which is necessary for the maintenance of his body. The present verse is an answer to this apprehension.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आसक्तिसे कामना तृष्णा उत्पन्न होती है। कामसे अर्थात् किसी भी कारणवश विच्छिन्न हुई इच्छासे क्रोध उत्पन्न होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 तृष्णेत्युद्रिका शक्तिर् उक्ता प्रतिबन्धेन प्रणाशेन वा प्रतिहतिः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -542,5 +525,4 @@ When a man thinks of objects, attachment for them arises. From attachment arises
 इह विषय-ध्यानादि-प्रणाशान्त-परम्परायां  
 विषय-ध्यान-जनित-सङ्ग-जन्य-कामस्य  
 क्रोध-रूपेण परिणामोऽवश्यं-भाव्येव न तु कदाचिद् अपि मध्ये कोपावस्थान्तो विराम इति ध्वनयितुं कोपस्यानुक्तिः॥६२॥
-</details>
 </details>

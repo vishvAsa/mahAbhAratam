@@ -5,57 +5,76 @@ title = "41 सखेति मत्वा"
 <details><summary>शङ्करः</summary>
 
 ॥11.41॥ --,**सखा** समान-वयाः **इति मत्वा** ज्ञात्वा विपरीत-बुद्ध्या **प्रसभम्** अभिभूय प्रसह्य **यत् उक्तं हे कृष्ण हे यादव हे सखेति** च **अजानता** अज्ञानिना मूढेन किम् अजानता  
-इति आह -- **महिमानं** माहात्म्यं **तव इदम्** ईश्वरस्य विश्वरूपम्।  
-तव इदं महिमानम् अजानता इति वैयधिकरण्येन संबन्धः।  
-तवेमम् इति पाठः यदि अस्ति; तदा सामानाधिकरण्यम् एव।  
-**मया प्रमादात्** विक्षिप्त-चित्ततया; **प्रणयेन वापि;** प्रणयो नाम  
-स्नेह निमित्तः विस्रम्भः; तेनापि कारणेन यत् उक्तवान् अस्मि॥
-</details>
+इति आह -- **महिमानं** माहात्म्यं **तव इदम्** ईश्वरस्य विश्वरूपम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.41॥ --,**सखा** समानवयाः **इति मत्वा** ज्ञात्वा विपरीतबुद्ध्या **प्रसभम्** अभिभूय प्रसह्य **यत् उक्तं हे कृष्ण हे यादव हे सखेति** च **अजानता** अज्ञानिना मूढेन किम् अजानता इति आह -- **महिमानं** माहात्म्यं **तव इदम्** ईश्वरस्य विश्वरूपम्। तव इदं महिमानम् अजानता इति वैयधिकरण्येन संबन्धः। तवेमम् इति पाठः यदि अस्ति; तदा सामानाधिकरण्यमेव। **मया प्रमादात्** विक्षिप्तचित्ततया; **प्रणयेन वापि;** प्रणयो नाम स्नेहनिमित्तः विस्रम्भः; तेनापि कारणेन यत् उक्तवान् अस्मि॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.41 Like a fool, ajanata, without knowing-. Not knowing what; In
-answer he says: idam, this; mahimanam, greatness-the Cosmic form; tava,
-of Yours, of God; yat, whatever; uktam, was said; maya, by me (to You);
-prasabham, rashly, slightingly; pramadat, through inadvertence, being in
-a distracted state of mind; va api, or even; pranayena, out of
-intimacy-itimacy is the familiarity arising out of love; whatever I have
-said because of that reason; erroneously matva, thinking (You); sakha
-iti, to be a friend, of the same age; iti, addressing You as, 'O Krsna,'
-'O Yadava,' 'O friend,'-. In the clause, 'tava idam mahimanam, ajanata,
-without knowing this greatness of Yours,' idam (this) (in the neutor
-gender) is connected with mahimanam (greatness) (in masculine gender) by
-a change of gender. If the reading be tava imam, then both the words
-would be in the same gender.
+11.41 Like a fool, ajanata, without knowing-. Not knowing what; In answer he says: idam, this; mahimanam, greatness-the Cosmic form; tava, of Yours, of God; yat, whatever; uktam, was said; maya, by me (to You); prasabham, rashly, slightingly; pramadat, through inadvertence, being in a distracted state of mind; va api, or even; pranayena, out of intimacy-itimacy is the familiarity arising out of love; whatever I have said because of that reason; erroneously matva, thinking (You); sakha iti, to be a friend, of the same age; iti, addressing You as, 'O Krsna,' 'O Yadava,' 'O friend,'-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.41॥ क्योंकि मैं आपकी महिमाको न जाननेका अपराधी रहा हूँ; इसलिये --,
-आपकी महिमाको अर्थात् आप ईश्वरके इस विश्वरूपको न जाननेवाले मुझ मूढ़द्वारा
-विपरीत बुद्धिसे आपको मित्रसमान अवस्थावाला समझकर जो अपमानपूर्वक हठसे हे
-कृष्ण हे यादव हे सखे इत्यादि वचन कहे गये हैं -- तव इदं महिमानम् अजानता
-इस पाठमें इदम् शब्द नपुंसक लिङ्ग है और महिमानम् शब्द पुंल्लिङ्ग है; अतः
-इनका आपसमें वैयधिकरण्यसे विशेष्यविशेषणभावसम्बन्ध है। यदि इदम् की जगह
-इमम् पाठ हो तो सामानाधिकरण्यसे सम्बन्ध हो सकता है। इसके सिवा प्रमादसे
-यानी विक्षिप्तचित्त होनेके कारण अथवा प्रणयसे भी -- स्नेहनिमित्तक
-विश्वासका नाम प्रणय है; उसके कारण भी मैंने जो कुछ कहा है।
+॥11.41॥ क्योंकि मैं आपकी महिमाको न जाननेका अपराधी रहा हूँ; इसलिये --, आपकी महिमाको अर्थात् आप ईश्वरके इस विश्वरूपको न जाननेवाले मुझ मूढ़द्वारा विपरीत बुद्धिसे आपको मित्रसमान अवस्थावाला समझकर जो अपमानपूर्वक हठसे हे कृष्ण हे यादव हे सखे इत्यादि वचन कहे गये हैं -- तव इदं महिमानम् अजानता इस पाठमें इदम् शब्द नपुंसक लिङ्ग है और महिमानम् शब्द पुंल्लिङ्ग है; अतः इनका आपसमें वैयधिकरण्यसे विशेष्यविशेषणभावसम्बन्ध है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.41॥ अज्ञाननिमित्तमपराधं क्षमापयति -- **यत इति।** इदं शब्दार्थमाह --
-**विश्वरूपमिति।** नहीदमित्यस्य महिमानमित्यस्य च सामानाधिकरण्यं
-लिङ्गव्यत्ययादित्याह -- **तवेति।** पाठान्तरसंभावनायां
-सामानाधिकरण्योपपत्तिमाह -- **तवेत्यादिना।** यदुक्तवानस्मि तदहं क्षामये
-त्वामिति संबन्धः।
+॥11.41॥ अज्ञाननिमित्तमपराधं क्षमापयति -- **यत इति।**
+
+</details>
+
+</details>
+
+  
+तव इदं महिमानम् अजानता इति वैयधिकरण्येन संबन्धः।   
+तवेमम् इति पाठः यदि अस्ति; तदा सामानाधिकरण्यम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In the clause, 'tava idam mahimanam, ajanata, without knowing this greatness of Yours,' idam (this) (in the neutor gender) is connected with mahimanam (greatness) (in masculine gender) by a change of gender. If the reading be tava imam, then both the words would be in the same gender.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि इदम् की जगह इमम् पाठ हो तो सामानाधिकरण्यसे सम्बन्ध हो सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इदं शब्दार्थमाह -- **विश्वरूपमिति।** नहीदमित्यस्य महिमानमित्यस्य च सामानाधिकरण्यं लिङ्गव्यत्ययादित्याह -- **तवेति।**
+
+</details>
+
+</details>
+
+  
+**मया प्रमादात्** विक्षिप्त-चित्ततया; **प्रणयेन वापि;** प्रणयो नाम  
+स्नेह निमित्तः विस्रम्भः; तेनापि कारणेन यत् उक्तवान् अस्मि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा प्रमादसे यानी विक्षिप्तचित्त होनेके कारण अथवा प्रणयसे भी -- स्नेहनिमित्तक विश्वासका नाम प्रणय है; उसके कारण भी मैंने जो कुछ कहा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पाठान्तरसंभावनायां सामानाधिकरण्योपपत्तिमाह -- **तवेत्यादिना।** यदुक्तवानस्मि तदहं क्षामये त्वामिति संबन्धः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -151,5 +170,4 @@ Whatever was rashly said by me from carelessness or love, addressing Thee as "O 
 अकुण्ठित-क्रिया-ज्ञानेच्छा-शक्ति-वैभवं चाजानता  
 ऽज्ञानिना मूढेन मया प्रमादात् विक्षिप्त-चेतो-निमित्तात् प्रणयेन स्नेह-परवशतो विस्रम्भेणापि वा हे कृष्ण हे यादव हे सखेति यद् उक्तं तत्क्षामय इत्य् उत्तरेणान्वयः ।  
 विहारादौ यन्मयोक्तं तद् अपि सोढव्यमित्याह—
-</details>
 </details>

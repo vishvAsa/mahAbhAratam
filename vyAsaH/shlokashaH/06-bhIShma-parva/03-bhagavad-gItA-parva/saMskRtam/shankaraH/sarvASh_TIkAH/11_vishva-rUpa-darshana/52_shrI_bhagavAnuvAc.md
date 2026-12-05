@@ -5,43 +5,51 @@ title = "52 श्री भगवानुवाच"
 <details><summary>शङ्करः</summary>
 
 ॥11.52॥ --,**सुदुर्दर्शं** सुष्ठु दुःखेन दर्शनम् अस्य  
-इति सुदुर्दर्शम्; **इदं रूपं दृष्टवान् असि यत् मम; देवाः अपि अस्य** मम **रूपस्य नित्यं** सर्वदा **दर्शन-काङ्क्षिणः** दर्शनेप्सवो ऽपि न त्वम् इव दृष्टवन्तः; न द्रक्ष्यन्ति च इति अभिप्रायः॥  
-कस्मात् --,
-</details>
+इति सुदुर्दर्शम्; **इदं रूपं दृष्टवान् असि यत् मम; देवाः अपि अस्य** मम **रूपस्य नित्यं** सर्वदा **दर्शन-काङ्क्षिणः** दर्शनेप्सवो ऽपि न त्वम् इव दृष्टवन्तः; न द्रक्ष्यन्ति च इति अभिप्रायः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.52॥ --,**सुदुर्दर्शं** सुष्ठु दुःखेन दर्शनम् अस्य इति सुदुर्दर्शम्; **इदं रूपं दृष्टवान् असि यत् मम; देवाः अपि अस्य** मम **रूपस्य नित्यं** सर्वदा **दर्शनकाङ्क्षिणः** दर्शनेप्सवोऽपि न त्वमिव दृष्टवन्तः; न द्रक्ष्यन्ति च इति अभिप्रायः॥ कस्मात् --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.52 Idam, this; rupam, form; mama, of Mine; yat, which; drstavan, asi,
-you have seen is; sudur-darsam, very difficult to see. Api, even; the
-devah, gods; are nityam, ever; darsana-kanksinah, desirous of a vision;
-asya, of this; rupasya, form of Mine. The idea is that though they want
-to see, they have not seen in the way you have, nor will they see! Why
-so;
+11.52 Idam, this; rupam, form; mama, of Mine; yat, which; drstavan, asi, you have seen is; sudur-darsam, very difficult to see. Api, even; the devah, gods; are nityam, ever; darsana-kanksinah, desirous of a vision; asya, of this; rupasya, form of Mine.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.52॥ श्रीभगवान् बोले -- मेरे जिस रूपको तूने देखा है; वह बड़ा
-दुर्दर्श है अर्थात् जिसका दर्शन बड़ी कठिनतासे हो; ऐसा है। देवता लोग भी
-मेरे इस रूपका दर्शन करनेकी सदा इच्छा करते हैं। अभिप्राय यह है कि दर्शनकी
-इच्छा करते हुए भी उन्होंने तेरी भाँति ( मेरा रूप ) देखा नहीं है और
-देखेंगे भी नहीं।  
-  
-,
+॥11.52॥ श्रीभगवान् बोले -- मेरे जिस रूपको तूने देखा है; वह बड़ा दुर्दर्श है अर्थात् जिसका दर्शन बड़ी कठिनतासे हो; ऐसा है। देवता लोग भी मेरे इस रूपका दर्शन करनेकी सदा इच्छा करते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.52॥ उपास्यत्वाय विश्वरूपं स्तोतुं भगवदुक्तिमुत्थापयति --
-**भगवानिति।** त्वद्व्यतिरिक्तानामिदं रूपं द्रष्टुमशक्यमित्येतद्विशदयति
--- **देवादय इति।**
+॥11.52॥ उपास्यत्वाय विश्वरूपं स्तोतुं भगवदुक्तिमुत्थापयति -- **भगवानिति।** त्वद्व्यतिरिक्तानामिदं रूपं द्रष्टुमशक्यमित्येतद्विशदयति -- **देवादय इति।**
+
+</details>
+
+</details>
+
+  
+कस्मात् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is that though they want to see, they have not seen in the way you have, nor will they see! Why so;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि दर्शनकी इच्छा करते हुए भी उन्होंने तेरी भाँति ( मेरा रूप ) देखा नहीं है और देखेंगे भी नहीं।  
+  
+,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -112,5 +120,4 @@ The Blessed Lord said: Very hard to see is this Form of Mine which thou hast see
 नाहम् इति ।  
 यथा येन प्रकारेणैवं-विधं विश्व-रूप-धरं मां दृष्टवानसि, तथा केवल-वेद-पारायणैः सर्वस्वदानेनेज्यया यज्ञेन वा ऽपि द्रष्टुं न शक्यः ।  
 तर्हि केनोपायेन द्रष्टुं शक्यो ऽसीति तत्राह—
-</details>
 </details>

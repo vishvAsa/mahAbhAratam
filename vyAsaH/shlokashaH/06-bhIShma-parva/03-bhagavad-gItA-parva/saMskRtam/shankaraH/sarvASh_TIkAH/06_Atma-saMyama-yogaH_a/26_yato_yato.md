@@ -7,61 +7,56 @@ title = "26 यतो यतो"
 ॥6.26॥ **यतो यतः** यस्माद्यस्मात् निमित्तात् शब्दादेः **निश्चरति** निर्गच्छति  
 स्वभाव-दोषात् **मनः चञ्चलम्** अत्यर्थं चलम् अत एव **अस्थिरम् ततस् ततः** तस्मात् तस्मात् शब्दादेः निमित्तात् **नियम्य**  
 तत्-तन्-निमित्तं याथात्म्यनिरूपणेन  
-आभासीकृत्य वैराग्य-भावनया च **एतत्** मनः **आत्मन्येव वशं नयेत्** आत्म-वश्यतामापादयेत्।  
-एवं योगाभ्यास-बलात् योगिनः आत्मन्येव प्रशाम्यति मनः॥
-</details>
+आभासीकृत्य वैराग्य-भावनया च **एतत्** मनः **आत्मन्येव वशं नयेत्** आत्म-वश्यतामापादयेत्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.26॥ **यतो यतः** यस्माद्यस्मात् निमित्तात् शब्दादेः **निश्चरति** निर्गच्छति स्वभावदोषात् **मनः चञ्चलम्** अत्यर्थं चलम् अत एव **अस्थिरम् ततस्ततः** तस्मात्तस्मात् शब्दादेः निमित्तात् **नियम्य** तत्तन्निमित्तं याथात्म्यनिरूपणेन आभासीकृत्य वैराग्यभावनया च **एतत्** मनः **आत्मन्येव वशं नयेत्** आत्मवश्यतामापादयेत्। एवं योगाभ्यासबलात् योगिनः आत्मन्येव प्रशाम्यति मनः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.26 In the beginning, the yogi who is thus engaged in making the mind
-established in the Self, etat vasamnayet, should bring this (mind) under
-the subjugation; atmani eva, of the Self Itself; niyamya, by
-restraining; etat. it; tatah tatah, from all those causes whatever, viz
-sound etc.; yatah yatah, due to which, doe to whatever objects like
-sound etc.; the cancalam, restless, very restless; and therefore
-asthiram, unsteady; manah, mind; niscarati, wanders away, goes out due
-to its inherent defects. (It should be restrained) by ascertaining
-through discrimination those causes to be mere appearances, and with an
-attitude of detachment. Thus, through the power of practice of Yoga, the
-mind of the yogi merges in the Self Itself.
+6.26 In the beginning, the yogi who is thus engaged in making the mind established in the Self, etat vasamnayet, should bring this (mind) under the subjugation; atmani eva, of the Self Itself; niyamya, by restraining; etat. it; tatah tatah, from all those causes whatever, viz sound etc.; yatah yatah, due to which, doe to whatever objects like sound etc.; the cancalam, restless, very restless; and therefore asthiram, unsteady; manah, mind; niscarati, wanders away, goes out due to its inherent defects. (It should be restrained) by ascertaining through discrimination those causes to be mere appearances, and with an attitude of detachment.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.26॥ इस प्रकार मनको आत्मामें स्थित करनेमें लगा हुआ योगी स्वाभाविक
-दोषके कारण जो अत्यन्त चञ्चल है तथा इसीलिये जो अस्थिर है ऐसा मन जिसजिस
-शब्दादि विषयके निमित्तसे विचलित होता है बाहर जाता है उसउस शब्दादि
-विषयरूप निमित्तसे ( इस मनको ) रोककर एवं उसउस विषयरूप निमित्तको यथार्थ
-तत्त्वनिरूपणद्वारा आभासमात्र दिखाकर वैराग्यकी भावनासे इस मनका ( बारंबार
-) आत्मामें ही निरोध करे अर्थात् इसे आत्माके ही वशीभूत किया करे। इस
-प्रकार योगाभ्यासके बलसे योगीका मन आत्मामें ही शान्त हो जाता है।
+॥6.26॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.26॥ ननु मनसः शब्दादि-निमित्तानुरोधेन
-राग-द्वेष-वशाद् अत्यन्त-चञ्चलस्यास्थिरस्य तत्र तत्र स्वभावेन प्रवृत्तस्य कुतो
-नैश्चल्यं नैश्चिन्त्यं चेति तत्राह **तत्रेति।** योग-प्रारम्भः
-सप्तम्य्-अर्थः।  
-एवं-शब्देन मनसैवेत्यादिर् उक्त-प्रकारो गृह्यते।  
-स्वाभाविको दोषो
-मिथ्या-ज्ञानाधीनो रागादिः।  
-शब्दादेर् मनसो नियमनं कथम् इत्य् आशङ्क्याह
-**तत्-तन्-निमित्तम् इति।** याथात्म्य-निरूपणं
-क्षयिष्णुत्वदुःख-संमिश्रत्वाद्यालोचनं  
-तेन तत्र तत्र वैराग्य-भावनया
-तत् तद् आभासीकृत्य ततस् ततो नियम्यैतन्मन इति संबन्धः।  
-मनो-वशीकरणेनोपशमे किं
-स्याद् इत्य् आशङ्क्याह **एवम् इति।** योगाभ्यासो विषय-विवेक-द्वारा
-मनो-निग्रहाद्यावृत्तिः।  
-प्रशान्तमात्मन्येव प्रलीनम् इति यावत्।
+॥6.26॥ ननु मनसः शब्दादि-निमित्तानुरोधेन राग-द्वेष-वशाद् अत्यन्त-चञ्चलस्यास्थिरस्य तत्र तत्र स्वभावेन प्रवृत्तस्य कुतो नैश्चल्यं नैश्चिन्त्यं चेति तत्राह **तत्रेति।** योग-प्रारम्भः सप्तम्य्-अर्थः। एवं-शब्देन मनसैवेत्यादिर् उक्त-प्रकारो गृह्यते। स्वाभाविको दोषो मिथ्या-ज्ञानाधीनो रागादिः। शब्दादेर् मनसो नियमनं कथम् इत्य् आशङ्क्याह **तत्-तन्-निमित्तम् इति।** याथात्म्य-निरूपणं क्षयिष्णुत्वदुःख-संमिश्रत्वाद्यालोचनं  
+तेन तत्र तत्र वैराग्य-भावनया तत् तद् आभासीकृत्य ततस् ततो नियम्यैतन्मन इति संबन्धः।
+
+</details>
+
+</details>
+
+  
+एवं योगाभ्यास-बलात् योगिनः आत्मन्येव प्रशाम्यति मनः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Thus, through the power of practice of Yoga, the mind of the yogi merges in the Self Itself.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार मनको आत्मामें स्थित करनेमें लगा हुआ योगी स्वाभाविक दोषके कारण जो अत्यन्त चञ्चल है तथा इसीलिये जो अस्थिर है ऐसा मन जिसजिस शब्दादि विषयके निमित्तसे विचलित होता है बाहर जाता है उसउस शब्दादि विषयरूप निमित्तसे ( इस मनको ) रोककर एवं उसउस विषयरूप निमित्तको यथार्थ तत्त्वनिरूपणद्वारा आभासमात्र दिखाकर वैराग्यकी भावनासे इस मनका ( बारंबार ) आत्मामें ही निरोध करे अर्थात् इसे आत्माके ही वशीभूत किया करे। इस प्रकार योगाभ्यासके बलसे योगीका मन आत्मामें ही शान्त हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मनो-वशीकरणेनोपशमे किं स्याद् इत्य् आशङ्क्याह **एवम् इति।** योगाभ्यासो विषय-विवेक-द्वारा मनो-निग्रहाद्यावृत्तिः। प्रशान्तमात्मन्येव प्रलीनम् इति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -293,5 +288,4 @@ By whatever cause the wavering and unsteady mind wanders away, from that let him
 एवं पुनः पुनर् अभ्यास-पाटवेनारुरुक्षोरारूढस्य वा स्व-कल्पितत्वेन गुण-त्रयमहामोहे तनुतां गते सति  
 इदानीं मन्मनो ब्रह्म-भावं गतम् इदानीं तृष्णया बहिर्-निर्गतम् इति भ्रान्तौ ब्रह्मातिरेकेण मनो नास्तीति प्रबोधतो निर्मूलितायां सत्यां  
 तत्-परत्वेन विभातं निरतिशयं सुखं स्वयमेवाविर्भवतीत्युपदिशति—
-</details>
 </details>

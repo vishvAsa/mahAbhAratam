@@ -6,57 +6,83 @@ title = "36 असंयतात्मना योगो"
 
 ॥6.36॥ **असंयतात्मना** अभ्यास-वैराग्याभ्यामसंयतः  
 आत्मा अन्तःकरणं यस्य सो ऽयम् असंयतात्मा  
-तेन असंयतात्मना **योगो दुष्प्रापः** दुःखेन प्राप्यत **इति मे मतिः।** यस् तु पुनः वश्यात्मा अभ्यास-वैराग्याभ्यां वश्यत्वमापादितः आत्मा मनः यस्य सो ऽयं वश्यात्मा  
-तेन **वश्यात्मना तु यतता** भूयो ऽपि प्रयत्नं कुर्वता **शक्यः  
-अवाप्तुं** योगः **उपायतः** यथोक्ताद् उपायात्॥  
-तत्र योगाभ्यासाङ्गीकरणेन इह लोक-पर-लोक-प्राप्ति-निमित्तानि कर्माणि संन्यस्तानि योग-सिद्धि-फलं च मोक्ष-साधनं सम्यग्-दर्शनं न प्राप्तम् इति योगी  
-योग-मार्गात् मरण-काले चलित-चित्तः इति तस्य नाशम् आशङ्क्य  
-अर्जुन उवाच **अर्जुन उवाच**
-</details>
+तेन असंयतात्मना **योगो दुष्प्रापः** दुःखेन प्राप्यत **इति मे मतिः।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.36॥ **असंयतात्मना** अभ्यासवैराग्याभ्यामसंयतः आत्मा अन्तःकरणं यस्य सोऽयम् असंयतात्मा तेन असंयतात्मना **योगो दुष्प्रापः** दुःखेन प्राप्यत **इति मे मतिः।** यस्तु पुनः वश्यात्मा अभ्यासवैराग्याभ्यां वश्यत्वमापादितः आत्मा मनः यस्य सोऽयं वश्यात्मा तेन **वश्यात्मना तु यतता** भूयोऽपि प्रयत्नं कुर्वता **शक्यः अवाप्तुं** योगः **उपायतः** यथोक्तादुपायात्॥ तत्र योगाभ्यासाङ्गीकरणेन इहलोकपरलोकप्राप्तिनिमित्तानि कर्माणि संन्यस्तानि योगसिद्धिफलं च मोक्षसाधनं सम्यग्दर्शनं न प्राप्तमिति योगी योगमार्गात् मरणकाले चलितचित्तः इति तस्य नाशमाशङ्क्य अर्जुन उवाच **अर्जुन उवाच**
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.36 Me, My; matih, conviction; is iti, that; Yoga is dusprapah,
-difficult to be attained; asamyata-atmana, by one of uncontrolled mind,
-by one who has not controlled his mind, the internal organ, by practice
-and detachment. Tu, but, on the other hand; sakyah, Yoga is possible;
-avaptum, to be attained; yatata, by one who strives, who repeatedly
-makes effort; upayatah, through the means described above; and
-vasyatmany, by one of controlled mind, by him whose mind has been
-brought under control through practice and detachment. As to that, by
-accepting the practice of Yoga, actions leading to the attainment of
-this or the next world may be renounced by a yogi, and yet he may not
-attain the result of perfection in Yoga, i.e. full Illumination, which
-is the means to Liberation. Conseently, at the time of death his mind
-may waver from the path of Yoga. Apprehending that he may be thery
-ruined.
+6.36 Me, My; matih, conviction; is iti, that; Yoga is dusprapah, difficult to be attained; asamyata-atmana, by one of uncontrolled mind, by one who has not controlled his mind, the internal organ, by practice and detachment.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.36॥ परंतु जिसका अन्तःकरण वशमें किया हुआ नहीं है उस मनको वशमें न
-करनेवाले पुरुषद्वारा अर्थात् जिसका अन्तःकरण अभ्यास और वैराग्यद्वारा संयत
-किया हुआ नहीं है ऐसे पुरुषद्वारा योग प्राप्त किया जाना कठिन है अर्थात्
-उसको योग कठिनतासे प्राप्त हो सकता है यह मेरा निश्चय है। परंतु जो स्वाधीन
-मनवाला है जिसका मन अभ्यासवैराग्यद्वारा वशमें किया हुआ है और जो फिर भी
-बारंबार यत्न करता ही जाता है ऐसे पुरुषद्वारा पूर्वोक्त उपायोंसे यह योग
-प्राप्त किया जा सकता है।
+॥6.36॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.36॥ संयतात्मनो योग-प्राप्तिः सुलभेत्युक्त्वा व्यतिरेकं दर्शयति **यः
-पुनर् इति।** व्यतिरेकोपन्यास-परं पूर्वार्धम् अनूद्य व्याकरोति **असंयतेति।**
-पूर्वोक्तान्वय-व्याख्यान-परम् उत्तरार्धं व्याचष्टे **यस्त्वित्यादिना।**
-अन्तःकरणस्य स्व-वशत्वे सिद्धे ऽपि वैराग्याद् आवास्थावता भवितव्यम् इत्याह
-**यततेति।** उपायो वैराग्यादि-पूर्वको मनो-निरोधः।
+॥6.36॥ संयतात्मनो योग-प्राप्तिः सुलभेत्युक्त्वा व्यतिरेकं दर्शयति **यः पुनर् इति।**
+
+</details>
+
+</details>
+
+यस् तु पुनः वश्यात्मा अभ्यास-वैराग्याभ्यां वश्यत्वमापादितः आत्मा मनः यस्य सो ऽयं वश्यात्मा  
+तेन **वश्यात्मना तु यतता** भूयो ऽपि प्रयत्नं कुर्वता **शक्यः  
+अवाप्तुं** योगः **उपायतः** यथोक्ताद् उपायात्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Tu, but, on the other hand; sakyah, Yoga is possible; avaptum, to be attained; yatata, by one who strives, who repeatedly makes effort; upayatah, through the means described above; and vasyatmany, by one of controlled mind, by him whose mind has been brought under control through practice and detachment.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जिसका अन्तःकरण वशमें किया हुआ नहीं है उस मनको वशमें न करनेवाले पुरुषद्वारा अर्थात् जिसका अन्तःकरण अभ्यास और वैराग्यद्वारा संयत किया हुआ नहीं है ऐसे पुरुषद्वारा योग प्राप्त किया जाना कठिन है अर्थात् उसको योग कठिनतासे प्राप्त हो सकता है यह मेरा निश्चय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्यतिरेकोपन्यास-परं पूर्वार्धम् अनूद्य व्याकरोति **असंयतेति।** पूर्वोक्तान्वय-व्याख्यान-परम् उत्तरार्धं व्याचष्टे **यस्त्वित्यादिना।** अन्तःकरणस्य स्व-वशत्वे सिद्धे ऽपि वैराग्याद् आवास्थावता भवितव्यम् इत्याह **यततेति।**
+
+</details>
+
+</details>
+
+  
+तत्र योगाभ्यासाङ्गीकरणेन इह लोक-पर-लोक-प्राप्ति-निमित्तानि कर्माणि संन्यस्तानि योग-सिद्धि-फलं च मोक्ष-साधनं सम्यग्-दर्शनं न प्राप्तम् इति योगी  
+योग-मार्गात् मरण-काले चलित-चित्तः इति तस्य नाशम् आशङ्क्य  
+अर्जुन उवाच **अर्जुन उवाच**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+As to that, by accepting the practice of Yoga, actions leading to the attainment of this or the next world may be renounced by a yogi, and yet he may not attain the result of perfection in Yoga, i.e. full Illumination, which is the means to Liberation. Conseently, at the time of death his mind may waver from the path of Yoga. Apprehending that he may be thery ruined.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो स्वाधीन मनवाला है जिसका मन अभ्यासवैराग्यद्वारा वशमें किया हुआ है और जो फिर भी बारंबार यत्न करता ही जाता है ऐसे पुरुषद्वारा पूर्वोक्त उपायोंसे यह योग प्राप्त किया जा सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उपायो वैराग्यादि-पूर्वको मनो-निरोधः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -199,5 +225,4 @@ Yoga, methinks, is hard to attain for a man of uncontrolled self; but by him who
 ध्यान-योगाभ्यासं कुर्वतः तत्-फलम् अप्य् अप्राप्तस्य  
 स्वारब्ध-कर्म-क्षयतः स्व-चेतसि चलिते कर्म-संन्यासात् कर्म-फलासिद्धेः सम्यग्-ज्ञानाभावात् योग-फला-सिद्धेश् च तत उभय-भ्रष्टो भूत्वा  
 योगी कां गतिं गच्छतीति तद्गतिं विविदिषुर् अर्जुन उवाच—अयतिरिति त्रिभिः ।
-</details>
 </details>

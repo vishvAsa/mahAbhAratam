@@ -5,39 +5,57 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 <details><summary>शङ्करः</summary>
 
 ॥10.23॥ --,**रुद्राणाम्** एकादशानां **शंकरश् च अस्मि।  
-वित्तेशः** कुबेरः **यक्ष-रक्षसां** यक्षाणां रक्षसां च।  
-**वसूनाम्** अष्टानां **पावकश् च अस्मि** अग्निः।  
-**मेरुः शिखरिणां** शिख-रवताम् **अहम्**॥
-</details>
+वित्तेशः** कुबेरः **यक्ष-रक्षसां** यक्षाणां रक्षसां च।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.23॥ --,**रुद्राणाम्** एकादशानां **शंकरश्च अस्मि। वित्तेशः** कुबेरः **यक्षरक्षसां** यक्षाणां रक्षसां च। **वसूनाम्** अष्टानां **पावकश्च अस्मि** अग्निः। **मेरुः शिखरिणां** शिखरवताम् **अहम्**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.23 Rudranam, among the eleven Rudras, I am Sankara; and
-yaksaraksasam, among the Yaksas and goblins; I am vittesah, Kubera.
-Vasunam, among the eight Vasus; I am pavakah, Fire; and sikharinam,
-among the peaked mountains, I am Meru.
+10.23 Rudranam, among the eleven Rudras, I am Sankara; and yaksaraksasam, among the Yaksas and goblins; I am vittesah, Kubera.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.23॥ एकादश रुद्रोंमें मैं शंकर हूँ। यक्ष और राक्षसोंमें मैं धनेश्वर
-कुबेर हूँ। आठ वसुओंमें मैं पावक -- अग्नि हूँ। शिखरवालोंमें ( पर्वतोंमें
-) मैं सुमेरु पर्वत हूँ।
+॥10.23॥ एकादश रुद्रोंमें मैं शंकर हूँ। यक्ष और राक्षसोंमें मैं धनेश्वर कुबेर हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.23॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति।
+
+</details>
+
+</details>
+
+  
+**वसूनाम्** अष्टानां **पावकश् च अस्मि** अग्निः।   
+**मेरुः शिखरिणां** शिख-रवताम् **अहम्**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vasunam, among the eight Vasus; I am pavakah, Fire; and sikharinam, among the peaked mountains, I am Meru.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आठ वसुओंमें मैं पावक -- अग्नि हूँ। शिखरवालोंमें ( पर्वतोंमें ) मैं सुमेरु पर्वत हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 ध्यानान्तरमुदाहरति -- **वेदानाम् इति।** संघाते  
-जीवाधिष्ठिते यावत्-पञ्चत्वं
-सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
+जीवाधिष्ठिते यावत्-पञ्चत्वं सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -107,5 +125,4 @@ And of the Rudras I am Śaṅkara, of the Yakshas and Râkshasas the Lord of wea
 तेषामधिपो ऽस्मीत्याह—मेरुरिति ।  
 लोक-त्रयाधारत्वात् ।  
 बृहस्-पतिस्कन्द-सागरा अपि मद्धिभूतित्वेनोपास्या इत्याह—
-</details>
 </details>

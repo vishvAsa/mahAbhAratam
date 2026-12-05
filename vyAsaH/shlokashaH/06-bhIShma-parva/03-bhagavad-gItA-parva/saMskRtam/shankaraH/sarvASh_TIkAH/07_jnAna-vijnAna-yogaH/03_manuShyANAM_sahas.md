@@ -4,48 +4,63 @@ title = "03 मनुष्याणां सहस्रेषु"
 
 <details><summary>शङ्करः</summary>
 
-॥7.3॥ **मनुष्याणां** मध्ये **सहस्रेषु** अनेकेषु **कश्चित् यतति** प्रयत्नं करोति **सिद्धये** सिद्ध्य्-अर्थम्।  
-तेषां **यतताम् अपि सिद्धानाम्** सिद्धा एव हि ते ये मोक्षाय  
-यतन्ते तेषां **कश्चित्** एव हि **मां वेत्ति तत्त्वतः** यथावत्॥  
-श्रोतारं प्ररोचनेन अभिमुखी-कृत्याह
-</details>
+॥7.3॥ **मनुष्याणां** मध्ये **सहस्रेषु** अनेकेषु **कश्चित् यतति** प्रयत्नं करोति **सिद्धये** सिद्ध्य्-अर्थम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥7.3॥ **मनुष्याणां** मध्ये **सहस्रेषु** अनेकेषु **कश्चित् यतति** प्रयत्नं करोति **सिद्धये** सिद्ध्यर्थम्। तेषां **यततामपि सिद्धानाम्** सिद्धा एव हि ते ये मोक्षाय यतन्ते तेषां **कश्चित्** एव हि **मां वेत्ति तत्त्वतः** यथावत्॥ श्रोतारं प्ररोचनेन अभिमुखीकृत्याह
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-7.3 Sahasresu manusyanam, among thousands, among a multitude of men;
-kascit, a rare one; yatati, endeavours; siddhaye, for perfection. \[For
-perfection: for the rise of Knowledge through the purification of the
-mind.\] Siddhanam api, even of the perfected one; yatatam, who are
-diligent-they (those diligent ones themselves) being (considered to be)
-verily perfect because they are striving for Liberation; of them-;
-kascit, one perchance, indeed; vetti, knows; mam, Me; tattvatah, in
-truth. Having drawn the attention of the hearer by arousing interest,
-the Lord says:
+7.3 Sahasresu manusyanam, among thousands, among a multitude of men; kascit, a rare one; yatati, endeavours; siddhaye, for perfection. \[For perfection: for the rise of Knowledge through the purification of the mind.\] Siddhanam api, even of the perfected one; yatatam, who are diligent-they (those diligent ones themselves) being (considered to be) verily perfect because they are striving for Liberation; of them-; kascit, one perchance, indeed; vetti, knows; mam, Me; tattvatah, in truth.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.3॥ यह ( दुलर्भ ) कैसे है सो कहते हैं हजारों मनुष्योंमें कोई एक ही (
-मोक्षरूप ) सिद्धिके लिये प्रयत्न करता है और उन यत्न करनेवाले सिद्धोंमें
-भी जो मोक्षके लिये यत्न करते हैं वे ( एक तरहसे ) सिद्ध ही हैं उनमें भी
-कोई एक ही मुझे तत्त्वसे यथार्थ जान पाता है।
+॥7.3॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.3॥ ज्ञानस्य दुर्लभत्वं प्रश्न-पूर्वकं प्रकटयति **कथम् इत्य्-आदिना।**
-सहस्र-शब्दस्य बहु-वाचकत्वम् उपेत्य व्याकरोति **अनेकेष्व् इति।** सिद्धये
-सत्त्व-शुद्धि-द्वारा ज्ञानोत्पत्त्य्-अर्थम् इत्यर्थः।  
-सिद्ध्य्-अर्थं यतमानानां कथं
-सिद्धत्वमित्याशङ्क्याह **सिद्धा एवेति।** सर्वेषाम् एव तेषां
-ज्ञानोदयात्तस्य सुलभत्वमित्याशङ्क्याह **तेषामिति।**
+॥7.3॥ ज्ञानस्य दुर्लभत्वं प्रश्न-पूर्वकं प्रकटयति **कथम् इत्य्-आदिना।** सहस्र-शब्दस्य बहु-वाचकत्वम् उपेत्य व्याकरोति **अनेकेष्व् इति।** सिद्धये सत्त्व-शुद्धि-द्वारा ज्ञानोत्पत्त्य्-अर्थम् इत्यर्थः।
+
+</details>
+
+</details>
+
+  
+तेषां **यतताम् अपि सिद्धानाम्** सिद्धा एव हि ते ये मोक्षाय  
+यतन्ते तेषां **कश्चित्** एव हि **मां वेत्ति तत्त्वतः** यथावत्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सिद्ध्य्-अर्थं यतमानानां कथं सिद्धत्वमित्याशङ्क्याह **सिद्धा एवेति।** सर्वेषाम् एव तेषां ज्ञानोदयात्तस्य सुलभत्वमित्याशङ्क्याह **तेषामिति।**
+
+</details>
+
+</details>
+
+  
+श्रोतारं प्ररोचनेन अभिमुखी-कृत्याह
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Having drawn the attention of the hearer by arousing interest, the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह ( दुलर्भ ) कैसे है सो कहते हैं हजारों मनुष्योंमें कोई एक ही ( मोक्षरूप ) सिद्धिके लिये प्रयत्न करता है और उन यत्न करनेवाले सिद्धोंमें भी जो मोक्षके लिये यत्न करते हैं वे ( एक तरहसे ) सिद्ध ही हैं उनमें भी कोई एक ही मुझे तत्त्वसे यथार्थ जान पाता है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -225,5 +240,4 @@ Among thousands of men, one perchance strives for perfection; even among those w
 एवं श्रोतारम् अभिमुखी-कृत्य प्रकृति-द्वयावष्टम्भेन  
 सृष्ट्य्-आदि-कर्तृत्वेन च तत्-पद-वाच्यार्थे  
 निरूपयितुं परापर-भेदेन व्यवस्थितं प्रकृति-द्वयं प्रत्याययति—
-</details>
 </details>

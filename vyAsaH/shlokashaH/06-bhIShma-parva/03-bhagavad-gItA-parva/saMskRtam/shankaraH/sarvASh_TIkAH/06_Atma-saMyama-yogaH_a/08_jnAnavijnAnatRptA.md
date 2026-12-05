@@ -6,55 +6,70 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 
 ॥6.8॥ **ज्ञान-विज्ञान-तृप्तात्मा** ज्ञानं शास्त्रोक्त-पदार्थानां परिज्ञानम् विज्ञानं तु शास्त्रतो ज्ञातानां तथैव स्वानुभव-करणम् ताभ्यां ज्ञान-विज्ञानाभ्यां तृप्तः संजातालं-प्रत्ययः  
 आत्मा अन्तःकरणं यस्य सः ज्ञान-विज्ञान-तृप्तात्मा **  
-कूटस्थः** अप्रकम्प्यः भवति इत्य् अर्थः **विजितेन्द्रिय**श्च।  
-य ईदृशः **युक्तः** समाहितः **इति स उच्यते** कथ्यते।  
-स **योगी समलोष्टाश्म-काञ्चनः** लोष्टाश्म-काञ्चनानि समानि यस्य सः समलोष्टाश्म-काञ्चनः॥  
-किञ्च
-</details>
+कूटस्थः** अप्रकम्प्यः भवति इत्य् अर्थः **विजितेन्द्रिय**श्च।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.8॥ **ज्ञानविज्ञानतृप्तात्मा** ज्ञानं शास्त्रोक्तपदार्थानां परिज्ञानम् विज्ञानं तु शास्त्रतो ज्ञातानां तथैव स्वानुभवकरणम् ताभ्यां ज्ञानविज्ञानाभ्यां तृप्तः संजातालंप्रत्ययः आत्मा अन्तःकरणं यस्य सः ज्ञानविज्ञानतृप्तात्मा **कूटस्थः** अप्रकम्प्यः भवति इत्यर्थः **विजितेन्द्रिय**श्च। य ईदृशः **युक्तः** समाहितः **इति स उच्यते** कथ्यते। स **योगी समलोष्टाश्मकाञ्चनः** लोष्टाश्मकाञ्चनानि समानि यस्य सः समलोष्टाश्मकाञ्चनः॥ किञ्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.8 A yogi, jnana-vijnana-trpta-atma, whose mind is satisfied with
-knowledge and realization-jnana is thorough knowledge of things
-presented by the scriptures, but vijnana is making those things known
-from the scriptures a subject of one's own realization just as they have
-been presented; he whose mind (atma) has become contented (trpta) with
-those jnana and vijnana is jnana-vijnana-trpta-atma-; kutasthah, who is
-unmoved, i.e. who becomes unshakable; and vijita-indriyah, who has his
-organs under control;- he who is of this kind, ucyate, is said to be;
-yuktah, Self-absorbed. That yogi sama-losta-asma-kancanah, treats eally
-a lump of earth, a stone and gold. Further,
+6.8 A yogi, jnana-vijnana-trpta-atma, whose mind is satisfied with knowledge and realization-jnana is thorough knowledge of things presented by the scriptures, but vijnana is making those things known from the scriptures a subject of one's own realization just as they have been presented; he whose mind (atma) has become contented (trpta) with those jnana and vijnana is jnana-vijnana-trpta-atma-; kutasthah, who is unmoved, i.e. who becomes unshakable; and vijita-indriyah, who has his organs under control;- he who is of this kind, ucyate, is said to be; yuktah, Self-absorbed.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.8॥ शास्त्रोक्त पदार्थोंको समझनेका नाम ज्ञान है और शास्त्रसे समझे हुए
-भावोंको वैसे ही अपने अन्तःकरणमें प्रत्यक्ष अनुभव करनेका नाम विज्ञान है
-ऐसे ज्ञान और विज्ञान से जिसका अन्तःकरण तृप्त है अर्थात् जिसके
-अन्तःकरणमें ऐसा विश्वास उत्पन्न हो गया है कि बस अब कुछ भी जानना बाकी
-नहीं है ऐसा जो ज्ञानविज्ञानसे तृप्त हुए अन्तःकरणवाला है तथा जो कूटस्थ
-यानी अविचल और जितेन्द्रिय हो जाता है वह युक्त यानी समाहित ( समाधिस्थ )
-कहा जाता है। वह योगी मिट्टी पत्थर और सुवर्णको समान समझनेवाला होता है
-अर्थात् उसकी दृष्टिमें मिट्टी पत्थर और सोना सब समान हैं ( एक ब्रह्मरूप
-है )।
+॥6.8॥ शास्त्रोक्त पदार्थोंको समझनेका नाम ज्ञान है और शास्त्रसे समझे हुए भावोंको वैसे ही अपने अन्तःकरणमें प्रत्यक्ष अनुभव करनेका नाम विज्ञान है ऐसे ज्ञान और विज्ञान से जिसका अन्तःकरण तृप्त है अर्थात् जिसके अन्तःकरणमें ऐसा विश्वास उत्पन्न हो गया है कि बस अब कुछ भी जानना बाकी नहीं है ऐसा जो ज्ञानविज्ञानसे तृप्त हुए अन्तःकरणवाला है तथा जो कूटस्थ यानी अविचल और जितेन्द्रिय हो जाता है वह युक्त यानी समाहित ( समाधिस्थ ) कहा जाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.8॥ चित्त-समाधानम् एव विशिष्ट-फलं चेदिष्टं तर्हि कथं-भूतः समाहितो
-व्यवह्रियते तत्राह **ज्ञानेति।** परोक्षापरोक्षाभ्यां ज्ञान-विज्ञानाभ्यां
-संजातालं-प्रत्ययो यस्मिन्नन्तःकरणे  
-सो ऽविक्रियो हर्ष-विषाद-काम-क्रोधादि-रहितो
-योगी युक्तः समाहित इति व्यवहारभागी भवतीति पाद-त्रय-व्याख्यानेन दर्शयति
-**ज्ञानमित्यादिना।** स च योगी परम-हंस-परिव्राजकः
-सर्वत्रोपेक्षा-बुद्धिर् अनतिशय–वैराग्यभागीति कथयति **स योगीति।**
+॥6.8॥
+
+</details>
+
+</details>
+
+  
+य ईदृशः **युक्तः** समाहितः **इति स उच्यते** कथ्यते।   
+स **योगी समलोष्टाश्म-काञ्चनः** लोष्टाश्म-काञ्चनानि समानि यस्य सः समलोष्टाश्म-काञ्चनः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That yogi sama-losta-asma-kancanah, treats eally a lump of earth, a stone and gold.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह योगी मिट्टी पत्थर और सुवर्णको समान समझनेवाला होता है अर्थात् उसकी दृष्टिमें मिट्टी पत्थर और सोना सब समान हैं ( एक ब्रह्मरूप है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+चित्त-समाधानम् एव विशिष्ट-फलं चेदिष्टं तर्हि कथं-भूतः समाहितो व्यवह्रियते तत्राह **ज्ञानेति।** परोक्षापरोक्षाभ्यां ज्ञान-विज्ञानाभ्यां संजातालं-प्रत्ययो यस्मिन्नन्तःकरणे  
+सो ऽविक्रियो हर्ष-विषाद-काम-क्रोधादि-रहितो योगी युक्तः समाहित इति व्यवहारभागी भवतीति पाद-त्रय-व्याख्यानेन दर्शयति **ज्ञानमित्यादिना।** स च योगी परम-हंस-परिव्राजकः सर्वत्रोपेक्षा-बुद्धिर् अनतिशय–वैराग्यभागीति कथयति **स योगीति।**
+
+</details>
+
+</details>
+
+  
+किञ्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Further,
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -175,5 +190,4 @@ The Yogin whose self is satisfied with knowledge and wisdom, who remains unshake
 ऽन्तःकरणं यस्य सो ऽयं ज्ञान-विज्ञान-तृप्तात्मा न बाह्य-विषयेण ।  
 तादृश-कौटस्थ्यसंभवाद् एवं विशेषण-विशिष्टो योगारूढ इत्य् अर्थः ।  
 पूर्वोक्तयोगारूढताप्राप्तावान्तरङ्गसाधनमुपदिशति-
-</details>
 </details>

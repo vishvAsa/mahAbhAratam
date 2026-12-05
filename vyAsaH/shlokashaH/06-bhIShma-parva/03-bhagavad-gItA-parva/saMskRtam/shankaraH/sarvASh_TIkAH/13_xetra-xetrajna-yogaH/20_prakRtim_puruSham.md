@@ -5,138 +5,168 @@ title = "20 प्रकृतिम् पुरुषम्"
 <details><summary>शङ्करः</summary>
 
 ॥13.20॥ --,**प्रकृतिं पुरुषं चैव** ईश्वरस्य प्रकृती तौ प्रकृति-पुरुषौ **उभावपि  
-अनादि विद्धि;** न विद्यते आदिः ययोः तौ अनादी।  
-नित्येश्वरत्वात् ईश्वरस्य तत्-प्रकृत्योर् अपि युक्तं नित्यत्वेन भवितुम्।  
-प्रकृति-द्वयवत्त्वम् एव हि ईश्वरस्य ईश्वरत्वम्।  
-याभ्यां प्रकृतिभ्याम् ईश्वरः जगद्-उत्पत्ति-स्थिति-प्रलय-हेतुः;  
-ते द्वे अनादी सत्यौ संसारस्य कारणम्॥  
-न आदी अनादी इति तत्-पुरुष-समासं केचित् वर्णयन्ति।  
-तेन हि किल ईश्वरस्य कारणत्वं सिध्यति।  
-यदि पुनः प्रकृति-पुरुषाव् एव नित्यौ स्यातां  
-तत्-कृतम् एव जगत् न ईश्वरस्य जगतः कर्तृत्वम्।  
-तत् असत् प्राक् प्रकृति-पुरुषयोः उत्पत्तेः ईशितव्याभावात् ईश्वरस्य अनीश्वरत्व-प्रसङ्गात्; संसारस्य निर्निमित्तत्वे  
-अनिर्मोक्ष-प्रसङ्गात् शास्त्रानर्थक्य-प्रसङ्गात् बन्ध-मोक्षाभाव-प्रसङ्गाच् च।  
-नित्यत्वे पुनः ईश्वरस्य प्रकृत्योः सर्वम् एतत् उपपन्नं भवेत्।  
-कथम् **विकारांश् च गुणांश्चैव** वक्ष्यमाणान् विकारान् बुद्ध्यादिदेहेन्द्रियान्तान् गुणांश् च सुख-दुःख-मोह-प्रत्ययाकार-परिणतान् **विद्धि** जानीहि **  
-प्रकृति-संभवान्;** प्रकृतिः ईश्वरस्य विकार-कारण-शक्तिः  
-त्रिगुणात्मिका माया; सा संभवो येषां विकाराणां गुणानां च तान् विकारान् गुणांश् च विद्धि  
-प्रकृति-संभवान् प्रकृति-परिणामान्॥  
-के पुनः ते विकाराः गुणाश् च प्रकृति-संभवाः --,
-</details>
+अनादि विद्धि;** न विद्यते आदिः ययोः तौ अनादी।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥13.20॥ --,**प्रकृतिं पुरुषं चैव** ईश्वरस्य प्रकृती तौ प्रकृतिपुरुषौ **उभावपि अनादि विद्धि;** न विद्यते आदिः ययोः तौ अनादी। नित्येश्वरत्वात् ईश्वरस्य तत्प्रकृत्योरपि युक्तं नित्यत्वेन भवितुम्। प्रकृतिद्वयवत्त्वमेव हि ईश्वरस्य ईश्वरत्वम्। याभ्यां प्रकृतिभ्याम् ईश्वरः जगदुत्पत्तिस्थितिप्रलयहेतुः; ते द्वे अनादी सत्यौ संसारस्य कारणम्॥ न आदी अनादी इति तत्पुरुषसमासं केचित् वर्णयन्ति। तेन हि किल ईश्वरस्य कारणत्वं सिध्यति। यदि पुनः प्रकृतिपुरुषावेव नित्यौ स्यातां तत्कृतमेव जगत् न ईश्वरस्य जगतः कर्तृत्वम्। तत् असत् प्राक् प्रकृतिपुरुषयोः उत्पत्तेः ईशितव्याभावात् ईश्वरस्य अनीश्वरत्वप्रसङ्गात्; संसारस्य निर्निमित्तत्वे अनिर्मोक्षप्रसङ्गात् शास्त्रानर्थक्यप्रसङ्गात् बन्धमोक्षाभावप्रसङ्गाच्च। नित्यत्वे पुनः ईश्वरस्य प्रकृत्योः सर्वमेतत् उपपन्नं भवेत्। कथम् **विकारांश्च गुणांश्चैव** वक्ष्यमाणान्विकारान् बुद्ध्यादिदेहेन्द्रियान्तान् गुणांश्च सुखदुःखमोहप्रत्ययाकारपरिणतान् **विद्धि** जानीहि **प्रकृतिसंभवान्;** प्रकृतिः ईश्वरस्य विकारकारणशक्तिः त्रिगुणात्मिका माया; सा संभवो येषां विकाराणां गुणानां च तान् विकारान् गुणांश्च विद्धि प्रकृतिसंभवान् प्रकृतिपरिणामान्॥ के पुनः ते विकाराः गुणाश्च प्रकृतिसंभवाः --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.20 Viddhi, know; ubhau, both; prakrtim Nature; and also the purusam,
-individual soul;-these two; Nature and the soul. the aspects of God-to
-be api, verily; anadi, without beginning. Those two that have no
-beginning (adi), are anadi. Since the godhood of God is eternal,
-therefore it is logical that even His aspects also should have
-eternality. For God's god-hood consists verily in having the two
-aspects. Those two aspects through which God becomes the cause of
-creation, continuance and dissolution of the Universe, and which are
-beginningless, are the sources of mundane existence. Some interpret the
-phrase anadi in the tatpurusa \[Tatpurusa: Name of a class of compounds
-in which the first member determines the sense of the other members, or
-in which the last member is defined or alified by the first, without
-losing its original independence.-V.S.A.\] sense of na adi, not primeval
-(not cause). (According to them) thery indeed is established the
-causality of God. Again, if Nature and soul themselves be eternal, the
-mundane existence would surely be their creation, and the causality of
-the mundane existence would not be God's. That is wrong because, there
-being nothing to rule over before the emergence of Nature and soul,
-there will arise the contingency of God ceasing to be God! And if the
-mundane state be uncaused \[Uncaused, i.e. not caused by Nature and
-soul, but by God independently of those two aspects.\] there arises the
-contingency of the absence of Liberation, \[If God were. Himself the
-sole cause of mundane existence, independently of His two aspects, then
-it would be endless because there would be nothing to prevent liberated
-souls from being put under bondage again.\] the scriptures becoming
-useless, and the absence of bondage and freedom. On the other hand, all
-these become justifiable if God and the two aspects be eternal. How;
-Viddhi, know; the vikaran, modifications that will be spoken of-the
-intellect etc., the body and the organs; ca eva, as also; gunan, the
-alities (sattva etc.)-manifest in the form of the mental states of
-happiness, sorrow and attachment; as prakriti-sambhavan, born of Nature.
-Nature, Maya, is the power of God, which is the cause of the
-modifications and which consists of the three alities. Those
-modifications and alities, which have that Nature as their source,-know
-those modifications and alities as 'born of Nature', as transformations
-of Nature. Which again, are those modifications and alities born of
-Nature;
+13.20 Viddhi, know; ubhau, both; prakrtim Nature; and also the purusam, individual soul;-these two; Nature and the soul. the aspects of God-to be api, verily; anadi, without beginning. Those two that have no beginning (adi), are anadi.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.20॥ सातवें अध्यायमें ईश्वरकी क्षेत्र और क्षेत्रज्ञरूप अपरा और परा
--- दो प्रकृतियाँ बतलायी गयी हैं तथा यह भी कहा गया है कि ये दोनों
-प्रकृतियाँ समस्त प्राणियोंकी योनि ( कारण ) हैं। अब यह बात बतलायी जाती है
-कि वे क्षेत्र और क्षेत्रज्ञरूप दोनों प्रकृतियाँ सब भूतोंकी योनि किस
-प्रकार हैं --, प्रकृति और पुरुष जो कि ईश्वरकी प्रकृतियाँ हैं; उन दोनोंको
-ही तू अनादि जान। जिनका आदि न हो उनका नाम अनादि है। ईश्वरका ईश्वरत्व
-नित्य होनेके कारण उसकी दोनों प्रकृतियोंका भी नित्य होना उचित ही है
-क्योंकि इन दोनों प्रकृतियोंसे युक्त होना ही ईश्वरकी ईश्वरता है। जिन
-दोनों प्रकृतियोंद्वारा ईश्वर जगत्की उत्पत्ति स्थिति और प्रलयका कारण है;
-वे दोनों अनादिसिद्ध ही संसारकी कारण हैं। कोईकोई टीकाकार जो आदि ( कारण )
-नहीं हैं वे अनादि कहे जाते हैं; इस प्रकार यहाँ तत्पुरुषसमासका वर्णन करते
-हैं ( और कहते हैं कि ) इससे केवल ईश्वर ही जगत्का कारण है; यह बात,सिद्ध
-होती है। यदि प्रकृति और पुरुषको नित्य माना जाय तो संसार उन्हींका रचा हुआ
-माना जायगा; ईश्वर जगत्का कर्ता सिद्ध न होगा। किंतु ऐसा मानना ठीक नहीं
-क्योंकि ( यदि प्रकृति और पुरुषको नित्य न माने तो ) प्रकृति और पुरुषकी
-उत्पत्तिसे पूर्व शासन करने योग्य वस्तुका अभाव होनेसे ईश्वरमें
-अनीश्वरताका प्रसङ्ग आ जाता है। तथा संसारको बिना निमित्तके उत्पन्न हुआ
-माननेसे उसके अन्तके अभावका प्रसङ्ग; शास्त्रकी व्यर्थताका प्रसङ्ग और
-बन्धमोक्षके अभावका प्रसङ्ग प्राप्त होता है; ( इसलिये भी उपर्युक्त अर्थ
-ठीक नहीं है। ) परंतु ईश्वरकी इन दोनों प्रकृतियोंको नित्य मान लेनेसे यह
-सब व्यवस्था ठीक हो जाती है। कैसे ( सो कहते हैं -- ) विकारोंको और गुणोंको
-तू प्रकृतिसे उत्पन्न जान अर्थात् बुद्धिसे लेकर शरीर और इन्द्रियोंतक अगले
-श्लोकमें बतलाये हुए विकारोंको तथा सुखदुःख और मोह आदि वृत्तियोंके रूपमें
-परिणत हुए तीनों गुणोंको तू प्रकृतिसे उत्पन्न हुए जान। अभिप्राय यह है कि
-विकारोंकी कारणरूपा जो ईश्वरकी त्रिगुणमयी माया शक्ति है; उसका नाम प्रकृति
-है। वह जिन विकारों और गुणोंको उत्पन्न करनेवाली है; उन विकारों और गुणोंको
-तू प्रकृतिजनित -- प्रकृतिके ही परिणाम समझ।
+॥13.20॥ सातवें अध्यायमें ईश्वरकी क्षेत्र और क्षेत्रज्ञरूप अपरा और परा -- दो प्रकृतियाँ बतलायी गयी हैं तथा यह भी कहा गया है कि ये दोनों प्रकृतियाँ समस्त प्राणियोंकी योनि ( कारण ) हैं। अब यह बात बतलायी जाती है कि वे क्षेत्र और क्षेत्रज्ञरूप दोनों प्रकृतियाँ सब भूतोंकी योनि किस प्रकार हैं --, प्रकृति और पुरुष जो कि ईश्वरकी प्रकृतियाँ हैं; उन दोनोंको ही तू अनादि जान। जिनका आदि न हो उनका नाम अनादि है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.19॥ प्रकृतिमित्यादि वक्ष्यमाणम् अनन्तर-पूर्व-ग्रन्थ-संबन्धीत्याशङ्क्य
-व्यवहितेन संबन्धार्थं व्यवहितमनुवदति -- **तत्रेति।** तयोश् च
-प्रकृत्योर् उक्तं भूत-कारणत्वमित्याह -- **एतद् इति।** भूतानाम् इव प्रकृत्योर् अपि
-प्रकृत्य्-अन्तरापेक्षयानवस्थानान्न भूत-योनितेति शङ्कते -- **क्षेत्रेति।**
-तत्राकृताभ्यागमादि-वारणाय बन्धस्य निदान-ज्ञानार्थमात्मनो
-विक्रियावत्त्वादि-दोष-निरासार्थं च प्रकृति-पुरुषयोर् अनादित्वं
-क्षेत्रत्वेनोक्तानां प्रकृतिंप्रति विकार-भावं च दर्शयति -- **अयम् अर्थ
-इति।** स च यो यत् स्वभावश्चेत्युद्दिष्टं व्याचष्टे -- **प्रकृतिम् इति।**
-ईश्वस्यापरा प्रकृतिर् अत्र प्रकृति-शब्देनोक्ता परा तु प्रकृतिर् जीवाख्या
-पुरुष-शब्देन विवक्षितेति व्याकरोति -- **ईश्वरस्येति।** तयोर् अनादित्वं
-व्युत्पादयति -- **नेत्यादिना।** तत्र युक्तिम् आह --
-**नित्यत्वाद् ईश्वरस्येति।** ईश्वरस्योक्त-प्रकृति-द्वयवत्त्वं
-कथम् इत्य् आशङ्क्याह -- **प्रकृतीति।** तस्य जगज्-जन्मादौ
-स्वातन्त्र्यम् एवेश्वरत्वं न प्रकृतिद्वयवत्वमित्याशङ्क्याह --
-**याभ्याम् इति।** प्रकृत्योर् अनादित्वं कुत्रोपयुक्तमित्याशङ्क्याह -- **ते
-इति।** मतान्तरम् आह -- **नेत्यादिना।** तयोर् मूल-कारणत्वाभावे कस्य
-तद् एष्टव्यम् इत्याशङ्क्याह -- **तेन हीति।** प्रकृत्योर् एव मूल-कारणत्वे
-श्रुति-स्मृति-सिद्धम् ईश्वरस्य तथात्वं न स्याद् इत्याह -- **यदीति।**
-प्रकृति-द्वयस्य कार्यत्व-पक्षं प्रत्याह -- **तद् असद् इति।** किञ्च
-प्रकृति-द्वयम् अनपेक्ष्येश्वरस्य संसार-हेतुत्वे स्वातन्त्र्यान् मुक्तानाम् अपि
-ततः  
+॥13.19॥ प्रकृतिमित्यादि वक्ष्यमाणम् अनन्तर-पूर्व-ग्रन्थ-संबन्धीत्याशङ्क्य व्यवहितेन संबन्धार्थं व्यवहितमनुवदति -- **तत्रेति।**
+
+</details>
+
+</details>
+
   
-संसाराप् तेरनिषेधान् मोक्ष-शास्त्राप्रामाण्यान्न तस्यैव संसार-हेतुतेत्याह --
-**संसारस्येति।** निर्निमित्तत्वं प्रकृति-द्वयापेक्षाम् ऋते परस्यैव
-निमित्तत्वम् इति यावत्।  
-किञ्च कार्यत्वे प्रकृत्योस् तद् उदयात् पूर्वं
-बन्धाभावे तद् विश्लेषात्मनो मोक्षस्याभावात् कदाचिद् उभयाभावे
-पुनस् तदप्रसङ्गान्न प्रकृति-द्वयस्य कार्यतेत्याह -- **बन्धेति।**
-प्रकृत्योर् मूल-कारणत्वे नानुपपत्तिर् इत्याह -- **नित्यत्व इति।** स्व-पक्षे
-दोषाभावं प्रश्न-पूर्वकं प्रपञ्चयति -- **कथम् इत्य्-आदिना।** संभवः
-सत्ता-प्रापको हेतुः प्रकृतेरनादित्वे विकाराणां गुणानां च
-तत्-कार्यत्वाद् आत्मनो निर्विकारत्वं निर्गुणत्वं च सिध्यतीति भावः।
+नित्येश्वरत्वात् ईश्वरस्य तत्-प्रकृत्योर् अपि युक्तं नित्यत्वेन भवितुम्।   
+प्रकृति-द्वयवत्त्वम् एव हि ईश्वरस्य ईश्वरत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since the godhood of God is eternal, therefore it is logical that even His aspects also should have eternality. For God's god-hood consists verily in having the two aspects.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोश् च प्रकृत्योर् उक्तं भूत-कारणत्वमित्याह -- **एतद् इति।** भूतानाम् इव प्रकृत्योर् अपि प्रकृत्य्-अन्तरापेक्षयानवस्थानान्न भूत-योनितेति शङ्कते -- **क्षेत्रेति।**
+
+</details>
+
+</details>
+
+  
+याभ्यां प्रकृतिभ्याम् ईश्वरः जगद्-उत्पत्ति-स्थिति-प्रलय-हेतुः;  
+ते द्वे अनादी सत्यौ संसारस्य कारणम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those two aspects through which God becomes the cause of creation, continuance and dissolution of the Universe, and which are beginningless, are the sources of mundane existence.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ईश्वरका ईश्वरत्व नित्य होनेके कारण उसकी दोनों प्रकृतियोंका भी नित्य होना उचित ही है क्योंकि इन दोनों प्रकृतियोंसे युक्त होना ही ईश्वरकी ईश्वरता है। जिन दोनों प्रकृतियोंद्वारा ईश्वर जगत्की उत्पत्ति स्थिति और प्रलयका कारण है; वे दोनों अनादिसिद्ध ही संसारकी कारण हैं।
+
+</details>
+
+</details>
+
+  
+न आदी अनादी इति तत्-पुरुष-समासं केचित् वर्णयन्ति।   
+तेन हि किल ईश्वरस्य कारणत्वं सिध्यति।   
+यदि पुनः प्रकृति-पुरुषाव् एव नित्यौ स्यातां  
+तत्-कृतम् एव जगत् न ईश्वरस्य जगतः कर्तृत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Some interpret the phrase anadi in the tatpurusa \[Tatpurusa: Name of a class of compounds in which the first member determines the sense of the other members, or in which the last member is defined or alified by the first, without losing its original independence.-V.S.A.\] sense of na adi, not primeval (not cause). (According to them) thery indeed is established the causality of God. Again, if Nature and soul themselves be eternal, the mundane existence would surely be their creation, and the causality of the mundane existence would not be God's. That is wrong because, there being nothing to rule over before the emergence of Nature and soul, there will arise the contingency of God ceasing to be God!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कोईकोई टीकाकार जो आदि ( कारण ) नहीं हैं वे अनादि कहे जाते हैं; इस प्रकार यहाँ तत्पुरुषसमासका वर्णन करते हैं ( और कहते हैं कि ) इससे केवल ईश्वर ही जगत्का कारण है; यह बात,सिद्ध होती है। यदि प्रकृति और पुरुषको नित्य माना जाय तो संसार उन्हींका रचा हुआ माना जायगा; ईश्वर जगत्का कर्ता सिद्ध न होगा। किंतु ऐसा मानना ठीक नहीं क्योंकि ( यदि प्रकृति और पुरुषको नित्य न माने तो ) प्रकृति और पुरुषकी उत्पत्तिसे पूर्व शासन करने योग्य वस्तुका अभाव होनेसे ईश्वरमें अनीश्वरताका प्रसङ्ग आ जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्राकृताभ्यागमादि-वारणाय बन्धस्य निदान-ज्ञानार्थमात्मनो विक्रियावत्त्वादि-दोष-निरासार्थं च प्रकृति-पुरुषयोर् अनादित्वं क्षेत्रत्वेनोक्तानां प्रकृतिंप्रति विकार-भावं च दर्शयति -- **अयम् अर्थ इति।** स च यो यत् स्वभावश्चेत्युद्दिष्टं व्याचष्टे -- **प्रकृतिम् इति।** ईश्वस्यापरा प्रकृतिर् अत्र प्रकृति-शब्देनोक्ता परा तु प्रकृतिर् जीवाख्या पुरुष-शब्देन विवक्षितेति व्याकरोति -- **ईश्वरस्येति।** तयोर् अनादित्वं व्युत्पादयति -- **नेत्यादिना।** तत्र युक्तिम् आह -- **नित्यत्वाद् ईश्वरस्येति।** ईश्वरस्योक्त-प्रकृति-द्वयवत्त्वं कथम् इत्य् आशङ्क्याह -- **प्रकृतीति।** तस्य जगज्-जन्मादौ स्वातन्त्र्यम् एवेश्वरत्वं न प्रकृतिद्वयवत्वमित्याशङ्क्याह -- **याभ्याम् इति।** प्रकृत्योर् अनादित्वं कुत्रोपयुक्तमित्याशङ्क्याह -- **ते इति।** मतान्तरम् आह -- **नेत्यादिना।** तयोर् मूल-कारणत्वाभावे कस्य तद् एष्टव्यम् इत्याशङ्क्याह -- **तेन हीति।** प्रकृत्योर् एव मूल-कारणत्वे श्रुति-स्मृति-सिद्धम् ईश्वरस्य तथात्वं न स्याद् इत्याह -- **यदीति।** प्रकृति-द्वयस्य कार्यत्व-पक्षं प्रत्याह -- **तद् असद् इति।**
+
+</details>
+
+</details>
+
+  
+तत् असत् प्राक् प्रकृति-पुरुषयोः उत्पत्तेः ईशितव्याभावात् ईश्वरस्य अनीश्वरत्व-प्रसङ्गात्; संसारस्य निर्निमित्तत्वे  
+अनिर्मोक्ष-प्रसङ्गात् शास्त्रानर्थक्य-प्रसङ्गात् बन्ध-मोक्षाभाव-प्रसङ्गाच् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And if the mundane state be uncaused \[Uncaused, i.e. not caused by Nature and soul, but by God independently of those two aspects.\] there arises the contingency of the absence of Liberation, \[If God were. Himself the sole cause of mundane existence, independently of His two aspects, then it would be endless because there would be nothing to prevent liberated souls from being put under bondage again.\] the scriptures becoming useless, and the absence of bondage and freedom. On the other hand, all these become justifiable if God and the two aspects be eternal.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा संसारको बिना निमित्तके उत्पन्न हुआ माननेसे उसके अन्तके अभावका प्रसङ्ग; शास्त्रकी व्यर्थताका प्रसङ्ग और बन्धमोक्षके अभावका प्रसङ्ग प्राप्त होता है; ( इसलिये भी उपर्युक्त अर्थ ठीक नहीं है। ) परंतु ईश्वरकी इन दोनों प्रकृतियोंको नित्य मान लेनेसे यह सब व्यवस्था ठीक हो जाती है।
+
+</details>
+
+</details>
+
+  
+नित्यत्वे पुनः ईश्वरस्य प्रकृत्योः सर्वम् एतत् उपपन्नं भवेत्।   
+कथम् **विकारांश् च गुणांश्चैव** वक्ष्यमाणान् विकारान् बुद्ध्यादिदेहेन्द्रियान्तान् गुणांश् च सुख-दुःख-मोह-प्रत्ययाकार-परिणतान् **विद्धि** जानीहि **  
+प्रकृति-संभवान्;** प्रकृतिः ईश्वरस्य विकार-कारण-शक्तिः  
+त्रिगुणात्मिका माया; सा संभवो येषां विकाराणां गुणानां च तान् विकारान् गुणांश् च विद्धि  
+प्रकृति-संभवान् प्रकृति-परिणामान्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How; Viddhi, know; the vikaran, modifications that will be spoken of-the intellect etc., the body and the organs; ca eva, as also; gunan, the alities (sattva etc.)-manifest in the form of the mental states of happiness, sorrow and attachment; as prakriti-sambhavan, born of Nature. Nature, Maya, is the power of God, which is the cause of the modifications and which consists of the three alities.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे ( सो कहते हैं -- ) विकारोंको और गुणोंको तू प्रकृतिसे उत्पन्न जान अर्थात् बुद्धिसे लेकर शरीर और इन्द्रियोंतक अगले श्लोकमें बतलाये हुए विकारोंको तथा सुखदुःख और मोह आदि वृत्तियोंके रूपमें परिणत हुए तीनों गुणोंको तू प्रकृतिसे उत्पन्न हुए जान। अभिप्राय यह है कि विकारोंकी कारणरूपा जो ईश्वरकी त्रिगुणमयी माया शक्ति है; उसका नाम प्रकृति है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+किञ्च प्रकृति-द्वयम् अनपेक्ष्येश्वरस्य संसार-हेतुत्वे स्वातन्त्र्यान् मुक्तानाम् अपि ततः  
+  
+संसाराप् तेरनिषेधान् मोक्ष-शास्त्राप्रामाण्यान्न तस्यैव संसार-हेतुतेत्याह -- **संसारस्येति।** निर्निमित्तत्वं प्रकृति-द्वयापेक्षाम् ऋते परस्यैव निमित्तत्वम् इति यावत्। किञ्च कार्यत्वे प्रकृत्योस् तद् उदयात् पूर्वं बन्धाभावे तद् विश्लेषात्मनो मोक्षस्याभावात् कदाचिद् उभयाभावे पुनस् तदप्रसङ्गान्न प्रकृति-द्वयस्य कार्यतेत्याह -- **बन्धेति।** प्रकृत्योर् मूल-कारणत्वे नानुपपत्तिर् इत्याह -- **नित्यत्व इति।** स्व-पक्षे दोषाभावं प्रश्न-पूर्वकं प्रपञ्चयति -- **कथम् इत्य्-आदिना।** संभवः सत्ता-प्रापको हेतुः प्रकृतेरनादित्वे विकाराणां गुणानां च तत्-कार्यत्वाद् आत्मनो निर्विकारत्वं निर्गुणत्वं च सिध्यतीति भावः।
+
+</details>
+
+</details>
+
+  
+के पुनः ते विकाराः गुणाश् च प्रकृति-संभवाः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Those modifications and alities, which have that Nature as their source,-know those modifications and alities as 'born of Nature', as transformations of Nature. Which again, are those modifications and alities born of Nature;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह जिन विकारों और गुणोंको उत्पन्न करनेवाली है; उन विकारों और गुणोंको तू प्रकृतिजनित -- प्रकृतिके ही परिणाम समझ।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -328,5 +358,4 @@ As the producer of the effect and the instrumentsfootnote{Or, (according to anot
 निर्विकारेश्वरस्य विकार-कारण-शक्तिः प्रकृतिः त्रिगुणात्मिका माया संभवो येषां  
 बुद्ध्यादि-देह-पर्यन्त-विकाराणां सुख-दुःख-मोहात्मकत्वेन परिणत-गुणानां च तान्प्रकृति-संभवान् इति विकारांश् च गुणांश्चैव विद्धि जानीहि ।  
 ईश्वरस्य निर्विकारत्व-निर्गुणत्व-स्थापनाथम् अपर-प्रकृतेः कर्तृत्वम्, पर-प्रकृत्य्-आत्म-पुरुषस्य भोक्तृत्वं चाह--
-</details>
 </details>

@@ -7,42 +7,29 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 ॥17.11॥ --,**अफलाकाङ्क्षिभिः** अफलार्थिभिः **यज्ञः विधि-दृष्टः** शास्त्र-चोदनाद् ऋष्टो **यः** यज्ञः **इज्यते** निर्वर्त्यते; **यष्टव्यम् एवेति**  
 यज्ञ-स्वरूप-निर्वर्तनम् एव कार्यम् इति **मनः समाधाय;**  
 न अनेन पुरुषार्थो मम कर्तव्यः इत्य्-एवं निश्चित्य; **सः सात्त्विकः** यज्ञः उच्यते॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.11॥ --,**अफलाकाङ्क्षिभिः** अफलार्थिभिः **यज्ञः विधिदृष्टः** शास्त्रचोदनादृष्टो **यः** यज्ञः **इज्यते** निर्वर्त्यते; **यष्टव्यमेवेति** यज्ञस्वरूपनिर्वर्तनमेव कार्यम् इति **मनः समाधाय;** न अनेन पुरुषार्थो मम कर्तव्यः इत्येवं निश्चित्य; **सः सात्त्विकः** यज्ञः उच्यते॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.11 Sah, that; yajnah, sacrifice; vidhi-drstah, which is in accordance
-with the injunctions, which is known through scriptural unjunctions;
-(and) yah, which; is ijyate, performed; a-phala-akanksibhih, by persons
-who do not hanker after results; manah samadhaya, with the mental
-conviction; iti, that; yastavyam, eva, it is surely obligatory, their
-duty is to accomplish the sacrifice just as it should be-with the firm
-idea, 'I have no human goal to achieve through this'-; is said to be a
-sacrifice which is sattvikah, done through sattva.
+17.11 Sah, that; yajnah, sacrifice; vidhi-drstah, which is in accordance with the injunctions, which is known through scriptural unjunctions; (and) yah, which; is ijyate, performed; a-phala-akanksibhih, by persons who do not hanker after results; manah samadhaya, with the mental conviction; iti, that; yastavyam, eva, it is surely obligatory, their duty is to accomplish the sacrifice just as it should be-with the firm idea, 'I have no human goal to achieve through this'-; is said to be a sacrifice which is sattvikah, done through sattva.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.11॥ अब तीन प्रकारके यज्ञ बतलाये जाते हैं --, फलकी इच्छा न करनेवाले
-पुरुषोंद्वारा; शास्त्रविधिसे नियत किये हुए जिस यज्ञका अनुष्ठान किया जाता
-है;,तथा यज्ञ करना ही यानी यज्ञके स्वरूपका सम्पादन करना ही कर्तव्य है इस
-प्रकार मनका समाधान करके अर्थात् इससे मुझे कोई पुरुषार्थ सिद्ध नहीं करना
-है ऐसा निश्चय करके जो यज्ञ किया जाता है; वह सात्त्विक कहलाता है।
+॥17.11॥ अब तीन प्रकारके यज्ञ बतलाये जाते हैं --, फलकी इच्छा न करनेवाले पुरुषोंद्वारा; शास्त्रविधिसे नियत किये हुए जिस यज्ञका अनुष्ठान किया जाता है;,तथा यज्ञ करना ही यानी यज्ञके स्वरूपका सम्पादन करना ही कर्तव्य है इस प्रकार मनका समाधान करके अर्थात् इससे मुझे कोई पुरुषार्थ सिद्ध नहीं करना है ऐसा निश्चय करके जो यज्ञ किया जाता है; वह सात्त्विक कहलाता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.11॥ हानादानार्थमाहारत्रैविध्यम् एवं विभज्य क्रम् अप्राप्तं
-यज्ञत्रैविध्यं कथयति -- **अथेति।** तत्र सात्त्विकं यज्ञं ज्ञापयति --
-**अफलेति।** फलाभिसन्धिं विना यज्ञ-स्वरूपम् एव भाव्यम् इति बुद्ध्या
-शास्त्रतो ऽनुष्ठीयमानो यज्ञः सात्त्विक इत्य् अर्थः।
+॥17.11॥ हानादानार्थमाहारत्रैविध्यम् एवं विभज्य क्रम् अप्राप्तं यज्ञत्रैविध्यं कथयति -- **अथेति।** तत्र सात्त्विकं यज्ञं ज्ञापयति -- **अफलेति।** फलाभिसन्धिं विना यज्ञ-स्वरूपम् एव भाव्यम् इति बुद्ध्या शास्त्रतो ऽनुष्ठीयमानो यज्ञः सात्त्विक इत्य् अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -112,5 +99,4 @@ That worship is Sâttvic which is offered by men desiring no fruit, as enjoined 
 यष्टव्यम् एवेति मनः समाधाय विधिना ऽऽवश्यकतया दृष्टो विहितो यो यज्ञः इज्यते अनुष्ठीयते  
 स सात्त्विको यज्ञः चित्त-शुद्धि-हेतुत्वात् ।  
 सात्त्विक-यज्ञम् उक्त्वा राजस-यज्ञं दर्शयति—
-</details>
 </details>

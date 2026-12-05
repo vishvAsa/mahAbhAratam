@@ -4,61 +4,113 @@ title = "02 अहिंसा"
 
 <details><summary>शङ्करः</summary>
 
-॥16.2॥ --,**अहिंसा** अहिंसनं प्राणिनां पीडावर्जनम्।  
-**सत्यम्** अप्रियानृत-वर्जितं यथा-भूतार्थ-वचनम्।  
-**अक्रोधः** परैः आक्रुष्टस्य अभिहतस्य वा प्राप्तस्य क्रोधस्य उपशमनम्।  
-**त्यागः** संन्यासः; पूर्वं दानस्य उक्तत्वात्।  
-**शान्तिः** अन्तःकरणस्य उपशमः।  
-**अपैशुनं** अपि शुनता परस्मै पर-रन्ध्र-प्रकटी-करणं पैशुनम्; तद् अभावः अपैशुनम्।  
-**दया** कृपा **भूतेषु** दुःखितेषु।  
-**अलोलुप्त्वम्** इन्द्रियाणां विषय-संनिधौ अविक्रिया।  
-**मार्दवं** मृदुता अक्रौर्यम्।  
-**ह्रीः** लज्जा।  
-**अचापलम्** असति प्रयोजने वाक्-पाणि-पादादीनाम् अव्यापारयितृत्वम्॥  
-किं च --,
-</details>
+॥16.2॥ --,**अहिंसा** अहिंसनं प्राणिनां पीडावर्जनम्।   
+**सत्यम्** अप्रियानृत-वर्जितं यथा-भूतार्थ-वचनम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.2॥ --,**अहिंसा** अहिंसनं प्राणिनां पीडावर्जनम्। **सत्यम्** अप्रियानृतवर्जितं यथाभूतार्थवचनम्। **अक्रोधः** परैः आक्रुष्टस्य अभिहतस्य वा प्राप्तस्य क्रोधस्य उपशमनम्। **त्यागः** संन्यासः; पूर्वं दानस्य उक्तत्वात्। **शान्तिः** अन्तःकरणस्य उपशमः। **अपैशुनं** अपिशुनता परस्मै पररन्ध्रप्रकटीकरणं पैशुनम्; तदभावः अपैशुनम्। **दया** कृपा **भूतेषु** दुःखितेषु। **अलोलुप्त्वम्** इन्द्रियाणां विषयसंनिधौ अविक्रिया। **मार्दवं** मृदुता अक्रौर्यम्। **ह्रीः** लज्जा। **अचापलम्** असति प्रयोजने वाक्पाणिपादादीनाम् अव्यापारयितृत्वम्॥ किं च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.2 Ahimsa, non-injury, abstaining from giving pain to creatures;
-satyam, truthfulness, speaking of things as they are, without
-unpleasantness and prevarication; akrodhah, absence of anger, control of
-anger that might result when offened or assulatd by others; tyagah,
-renunciation, monasticism-for, charity has been mentioned earlier;
-santih, control of the internal organ; apaisunam, absence of
-vilification-paisunam means backbiting; its absence is apaisunam; daya,
-kindness; bhutesu, to creatures in distress; aloluptvam,
-non-conveteousness, absence of excitement of the organs in the presence
-of objects; mardavam, gentleness, absence of hard-heartedness; hrih,
-modesty;; acapalam, freedom from restlessness, absence of unnecessary
-use of organs such as speech, hands and feet-. Besides,
+16.2 Ahimsa, non-injury, abstaining from giving pain to creatures; satyam, truthfulness, speaking of things as they are, without unpleasantness and prevarication; akrodhah, absence of anger, control of anger that might result when offened or assulatd by others; tyagah, renunciation, monasticism-for, charity has been mentioned earlier; santih, control of the internal organ; apaisunam, absence of vilification-paisunam means backbiting; its absence is apaisunam; daya, kindness; bhutesu, to creatures in distress; aloluptvam, non-conveteousness, absence of excitement of the organs in the presence of objects; mardavam, gentleness, absence of hard-heartedness; hrih, modesty;; acapalam, freedom from restlessness, absence of unnecessary use of organs such as speech, hands and feet-.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.2॥ तथा --, अहिंसा -- किसी भी प्राणीको कष्ट न देना; सत्यअप्रियता और
-असत्यसे रहित यथार्थ वचन। अक्रोध -- दूसरोंके द्वारा गाली दी जाने या
-ताड़ना दी जानेपर उत्पन्न हुए क्रोधको शान्त कर लेना। त्याग -- संन्यास (
-दान नहीं ) क्योंकि दान पहले कहा जा चुका है। शान्ति -- अन्तःकरणका
-संकल्परहित होना; अपैशुन -- अपिशुनता किसी दूसरेके सामने पराये छिद्रोंको
-प्रकट करना पिशुनता ( चुगली ) है; उसका न होना अपिशुनता है। भूतोंपर दया --
-दुखी प्राणियोंपर कृपा करना; अलोलुपता -- विषयोंके साथ संयोग होनेपर भी
-इन्द्रियोंमें विकार न होना; मार्दवकोमलता अर्थात् अक्रूरता। ह्री -- लज्जा
-और अचपलता -- बिना प्रयोजन वाणी; हाथ; पैर आदिकी व्यर्थ क्रियाओंका न करना।
+॥16.2॥ तथा --, अहिंसा -- किसी भी प्राणीको कष्ट न देना; सत्यअप्रियता और असत्यसे रहित यथार्थ वचन।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.2॥ दैवीं संपदमभिजातस्य विशेषणान्तराणि दर्शयति -- **किञ्चेति।**
+॥16.2॥
+
+</details>
+
+</details>
+
+  
+**अक्रोधः** परैः आक्रुष्टस्य अभिहतस्य वा प्राप्तस्य क्रोधस्य उपशमनम्।   
+**त्यागः** संन्यासः; पूर्वं दानस्य उक्तत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अक्रोध -- दूसरोंके द्वारा गाली दी जाने या ताड़ना दी जानेपर उत्पन्न हुए क्रोधको शान्त कर लेना।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दैवीं संपदमभिजातस्य विशेषणान्तराणि दर्शयति -- **किञ्चेति।**
+
+</details>
+
+</details>
+
+  
+**शान्तिः** अन्तःकरणस्य उपशमः।   
+**अपैशुनं** अपि शुनता परस्मै पर-रन्ध्र-प्रकटी-करणं पैशुनम्; तद् अभावः अपैशुनम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+त्याग -- संन्यास ( दान नहीं ) क्योंकि दान पहले कहा जा चुका है।
+
+</details>
+
+</details>
+
+  
+**दया** कृपा **भूतेषु** दुःखितेषु।   
+**अलोलुप्त्वम्** इन्द्रियाणां विषय-संनिधौ अविक्रिया।   
+**मार्दवं** मृदुता अक्रौर्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+शान्ति -- अन्तःकरणका संकल्परहित होना; अपैशुन -- अपिशुनता किसी दूसरेके सामने पराये छिद्रोंको प्रकट करना पिशुनता ( चुगली ) है; उसका न होना अपिशुनता है। भूतोंपर दया -- दुखी प्राणियोंपर कृपा करना; अलोलुपता -- विषयोंके साथ संयोग होनेपर भी इन्द्रियोंमें विकार न होना; मार्दवकोमलता अर्थात् अक्रूरता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 त्यागशब्देन दानं कस्मान्नोच्यते तत्राह -- **पूर्वमिति।**
+
+</details>
+
+</details>
+
+  
+**ह्रीः** लज्जा।   
+**अचापलम्** असति प्रयोजने वाक्-पाणि-पादादीनाम् अव्यापारयितृत्वम्॥   
+किं च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Besides,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+ह्री -- लज्जा और अचपलता -- बिना प्रयोजन वाणी; हाथ; पैर आदिकी व्यर्थ क्रियाओंका न करना।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 लज्जाऽकार्यनिवृत्तिहेतुगर्हानिमित्ता मनोवृत्तिः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -191,5 +243,4 @@ Harmlessness, truth, absence of anger, renunciation, serenity, absence of calumn
 
 अहिंसेति । प्राणिनामहिंसनमहिंसा । प्राण्‍यप्रियानृतवर्जनपूर्वकं यथाऽर्थवचनं सत्यम् । स्थावरजनकृतस्वपरिभवताडनादिभवक्रोधसहनमक्रोधः । सर्वसङ्गरपरित्यागलक्षणः संन्यासस्त्यागः, पूर्वमेव दानस्योक्तत्वात् । सर्वत्रालंमतिः शान्तिः । अन्यत्र पररन्ध्रप्रकटीकरणं पैशुनम्, अपैशुनं तद्भावः । दुःखितेषु भूतेषु कृपैव दया । विषयसंनिधाने ऽप्यविकृतचित्तत्वमलोलुप्त्वम् । अलोलुपत्वमिति वक्तव्ये अलोप आर्षः । कुत्रापि क्रौर्यानवकाशात् सर्वत्र मृदुत्वं मार्दवम् । अविद्वद्गोचरार्थप्रवृत्तौ लज्जैव ह्रीः । दुःसाधे ऽर्थे बाह्यान्तरिन्द्रियाव्यापारयितृत्वमचापलम् ।  
 प्रागल्भ्यादिकमपि दैवी संपदित्याह—
-</details>
 </details>

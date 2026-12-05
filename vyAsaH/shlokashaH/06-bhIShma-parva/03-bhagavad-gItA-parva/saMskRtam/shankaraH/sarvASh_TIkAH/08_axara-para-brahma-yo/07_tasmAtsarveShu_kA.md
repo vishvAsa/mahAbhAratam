@@ -4,63 +4,77 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 
 <details><summary>शङ्करः</summary>
 
-॥8.7॥ --,**तस्मात् सर्वेषु कालेषु माम् अनुस्मर** यथाशास्त्रम्।  
-**युध्य च** युद्धं च स्व-धर्मं कुरु।  
-मयि वासुदेवे अर्पिते मनोबुद्धी यस्य तव स त्वं **मयि अर्पितम् अनो-बुद्धिः** सन् **माम् एव** यथास्मृतम् **एष्यसि** आगमिष्यसि **असंशयः** न संशयः अत्र विद्यते॥  
-किञ्च --,
-</details>
+॥8.7॥ --,**तस्मात् सर्वेषु कालेषु माम् अनुस्मर** यथाशास्त्रम्।   
+**युध्य च** युद्धं च स्व-धर्मं कुरु।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥8.7॥ --,**तस्मात् सर्वेषु कालेषु माम् अनुस्मर** यथाशास्त्रम्। **युध्य च** युद्धं च स्वधर्मं कुरु। मयि वासुदेवे अर्पिते मनोबुद्धी यस्य तव स त्वं **मयि अर्पितमनोबुद्धिः** सन् **मामेव** यथास्मृतम् **एष्यसि** आगमिष्यसि **असंशयः** न संशयः अत्र विद्यते॥ किञ्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-8.7 Tasmat, therefore; anusmara, think of; mam, Me, in the way
-prescribed by the scriptures; sarvesu kalesu, at all times; and yudhya,
-fight, engage your-self in war, which is your own (caste) duty.
-Asamsayah, there is no doubt in this matter; that arpita-mano-buddhih,
-by dedicating your mind and intellect; mayi; to Me; esyasi, you-you who
-have thus dedicated our mind and intellect to Me, Vasudeva-will attain;
-mam eva, Me alone, as I shall be remembered. \[When the Lord instructs
-Arjuna to think of Him, and at the same time engage in war, it may seem
-that He envisages a combination of Knowledge and action. But this is not
-so, because when one thinks of all actions, accessories and results that
-come within the purview of the mind and the intellect as Brahman, it is
-denied that actions etc. have any separate reality apart from Brahman.
-Therefore no combination is involved here.\] Besides,
+8.7 Tasmat, therefore; anusmara, think of; mam, Me, in the way prescribed by the scriptures; sarvesu kalesu, at all times; and yudhya, fight, engage your-self in war, which is your own (caste) duty.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.7॥ क्योंकि इस प्रकार अन्तकालकी भावना ही अन्य शरीरकी प्राप्तिका कारण
-है --, इसलिये तू हर समय मेरा स्मरण कर और शास्त्राज्ञानुसार स्वधर्मरूप
-युद्ध भी कर। इस प्रकार मुझ वासुदेवमें जिसके मनबुद्धि अर्पित हैं ऐसा तू
-मुझमें अर्पित किये हुए मनबुद्धिवाला होकर मुझको ही अर्थात् मेरे
-यथाचिन्तित स्वरूपको ही प्राप्त हो जायगा इसमें संशय नहीं है।
+॥8.7॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.7॥ सतत-भावना
-प्रतिनियत-फल-प्राप्ति-निमित्तान्त्य-प्रत्यय-हेतुर्  
-इत्य् अङ्गीकृत्यानन्तर-श्लोकम् अवतारयति
--- **तस्माद् इति।** विशेषण-त्रयवतो भगवद्-अनुस्मरणस्य भगवत्-प्राप्ति-हेतुत्वं
-तस्मादित्युच्यते।  
-सर्वेषु कालेष्वादर-नैरन्तर्याभ्यां सहेति यावत्।
-भगवद्-अनुस्मरणे विशेषण-त्रय-साहित्यं यथा-शास्त्रम् इति द्योत्यते।  
-भगवद्-अनुसंधानं
-कर्तव्यम् उक्त्वा तेन सह स्व-धर्मम् अपि कुरु युद्धमित्य् उपदिशता भगवता समुच्चयो
-ज्ञान-कर्मणोर् अङ्गीकृतो भातीत्याशङ्क्याह -- **मयीति।** मनो-बुद्धि-गोचरं
-क्रिया-कारक-फल-जातं सकलम् अपि ब्रह्मैवेति  
-भावयन्युध्यस्वेति ब्रुवता
-क्रियादि-कलापस्य ब्रह्मातिरिक्तस्याभावाभिलापान् नात्र समुच्चयो विवक्षित
-इत्य् अर्थः।  
-उक्त-रीत्या स्व-धर्ममनुवर्तमानस्य प्रयोजनम् आह -- **माम् एवेति।**
+॥8.7॥ सतत-भावना प्रतिनियत-फल-प्राप्ति-निमित्तान्त्य-प्रत्यय-हेतुर्  
+इत्य् अङ्गीकृत्यानन्तर-श्लोकम् अवतारयति -- **तस्माद् इति।** विशेषण-त्रयवतो भगवद्-अनुस्मरणस्य भगवत्-प्राप्ति-हेतुत्वं तस्मादित्युच्यते। सर्वेषु कालेष्वादर-नैरन्तर्याभ्यां सहेति यावत्। भगवद्-अनुस्मरणे विशेषण-त्रय-साहित्यं यथा-शास्त्रम् इति द्योत्यते। भगवद्-अनुसंधानं कर्तव्यम् उक्त्वा तेन सह स्व-धर्मम् अपि कुरु युद्धमित्य् उपदिशता भगवता समुच्चयो ज्ञान-कर्मणोर् अङ्गीकृतो भातीत्याशङ्क्याह -- **मयीति।**
+
+</details>
+
+</details>
+
+  
+मयि वासुदेवे अर्पिते मनोबुद्धी यस्य तव स त्वं **मयि अर्पितम् अनो-बुद्धिः** सन् **माम् एव** यथास्मृतम् **एष्यसि** आगमिष्यसि **असंशयः** न संशयः अत्र विद्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Asamsayah, there is no doubt in this matter; that arpita-mano-buddhih, by dedicating your mind and intellect; mayi; to Me; esyasi, you-you who have thus dedicated our mind and intellect to Me, Vasudeva-will attain; mam eva, Me alone, as I shall be remembered. \[When the Lord instructs Arjuna to think of Him, and at the same time engage in war, it may seem that He envisages a combination of Knowledge and action. But this is not so, because when one thinks of all actions, accessories and results that come within the purview of the mind and the intellect as Brahman, it is denied that actions etc. have any separate reality apart from Brahman. Therefore no combination is involved here.\] Besides,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि इस प्रकार अन्तकालकी भावना ही अन्य शरीरकी प्राप्तिका कारण है --, इसलिये तू हर समय मेरा स्मरण कर और शास्त्राज्ञानुसार स्वधर्मरूप युद्ध भी कर।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मनो-बुद्धि-गोचरं क्रिया-कारक-फल-जातं सकलम् अपि ब्रह्मैवेति  
+भावयन्युध्यस्वेति ब्रुवता क्रियादि-कलापस्य ब्रह्मातिरिक्तस्याभावाभिलापान् नात्र समुच्चयो विवक्षित इत्य् अर्थः। उक्त-रीत्या स्व-धर्ममनुवर्तमानस्य प्रयोजनम् आह -- **माम् एवेति।**
+
+</details>
+
+</details>
+
+  
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार मुझ वासुदेवमें जिसके मनबुद्धि अर्पित हैं ऐसा तू मुझमें अर्पित किये हुए मनबुद्धिवाला होकर मुझको ही अर्थात् मेरे यथाचिन्तित स्वरूपको ही प्राप्त हो जायगा इसमें संशय नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 उक्त-साधन-वशात् फल-प्राप्तौ प्रतिबन्धाभावं सूचयति -- **असंशय इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -302,5 +316,4 @@ Therefore at all times do thou meditate on Me and fight: with mind and reason fi
 एवं सर्वदा स्मरणस्य बहिर्-अङ्ग-साधनं युध्य चेति  
 स्वाश्रमोचितनिष्कामकर्मानुष्ठानम् उक्त्वा  
 तदन्तरङ्गसाधनमभ्यासयोगमादिशति—
-</details>
 </details>

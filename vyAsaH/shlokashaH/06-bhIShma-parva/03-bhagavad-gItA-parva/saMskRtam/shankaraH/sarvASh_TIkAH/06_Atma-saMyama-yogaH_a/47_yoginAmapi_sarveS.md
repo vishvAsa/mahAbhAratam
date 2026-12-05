@@ -11,69 +11,36 @@ title = "47 योगिनामपि सर्वेषाम्"
 **भजते** सेवते  
 **यो माम्, स मे** मम  
 **युक्ततमः** अतिशयेन युक्तः  
-**मतः** अभिप्रेतः इति॥  
-  
-इति श्रीमत्-परम-हंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्यपाद-शिष्यस्य श्रीमच्-छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये षष्ठोऽध्यायः॥
-</details>
+**मतः** अभिप्रेतः इति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.47॥ **योगिनामपि सर्वेषां** रुद्रादित्यादिध्यानपराणां मध्ये  
-**मद्-गतेन** मयि वासुदेवे समाहितेन  
-**अन्तरात्मना** अन्तःकरणेन  
-**श्रद्धावान्** श्रद्दधानः सन्  
-**भजते** सेवते  
-**यो माम्, स मे** मम  
-**युक्ततमः** अतिशयेन युक्तः  
-**मतः** अभिप्रेतः इति॥  
-  
-इति श्रीमत्-परम-हंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्यपाद-शिष्यस्य श्रीमच्-छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये षष्ठोऽध्यायः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.47 Api, even; sarvesam yoginam, among all the yogis, among those who
-are immersed in meditation on Rudra, Aditya, and others; yah, he who;
-bhajate, adores; mam, Me; antaratmana,with his mind; madgatena, fixed on
-Me, concentrated on Me who am Vasudeva; and sraddhavan, with faith,
-becoming filled with faith; sah, he; is matah, considered; me, by Me; to
-be yukta-tamah, the best of the yogis, engaged in Yoga most intensely.
-\[It has been shown thus far that Karma-yoga has monasticism as its
-ultimate culmination. And in the course of expounding Dhyana-yoga
-together with its ausxiliaries, and instructing about the means to
-control the mind, the Lord rules out the possibility of absolute ruin
-for a person fallen from Yoga. He has also stated that steadfastness in
-Knowledge is for a man who knows the meaning of the word tvam (thou) (in
-'Thou are That'). All these instructions amount to declaring that
-Liberation comes from the knowledge of the great Upanisadic saying,
-'Thou art That.'\]
+6.47 Api, even; sarvesam yoginam, among all the yogis, among those who are immersed in meditation on Rudra, Aditya, and others; yah, he who; bhajate, adores; mam, Me; antaratmana,with his mind; madgatena, fixed on Me, concentrated on Me who am Vasudeva; and sraddhavan, with faith, becoming filled with faith; sah, he; is matah, considered; me, by Me; to be yukta-tamah, the best of the yogis, engaged in Yoga most intensely. \[It has been shown thus far that Karma-yoga has monasticism as its ultimate culmination. And in the course of expounding Dhyana-yoga together with its ausxiliaries, and instructing about the means to control the mind, the Lord rules out the possibility of absolute ruin for a person fallen from Yoga. He has also stated that steadfastness in Knowledge is for a man who knows the meaning of the word tvam (thou) (in 'Thou are That'). All these instructions amount to declaring that Liberation comes from the knowledge of the great Upanisadic saying, 'Thou art That.'\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.47॥ रुद्र आदित्य आदि देवोंके ध्यानमें लगे हुए समस्त योगियोंसे भी जो
-योगी श्रद्धायुक्त हुआ मुझ वासुदेवमें अच्छी प्रकार स्थित किये हुए
-अन्तःकरणसे मुझे ही भजता है उसे मैं युक्ततम अर्थात् अतिशय श्रेष्ठ योगी
-मानता हूँ।
+॥6.47॥ रुद्र आदित्य आदि देवोंके ध्यानमें लगे हुए समस्त योगियोंसे भी जो योगी श्रद्धायुक्त हुआ मुझ वासुदेवमें अच्छी प्रकार स्थित किये हुए अन्तःकरणसे मुझे ही भजता है उसे मैं युक्ततम अर्थात् अतिशय श्रेष्ठ योगी मानता हूँ।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.47॥ नन्व्-आदित्यो विराडात्मा सूत्रं कारणमक्षरमित्येतेषामुपासका भूयांसो
-योगिनो गम्यन्ते तेषां कतमः श्रेयानिष्यते तत्राह **योगिनाम् इति।** यो
-भगवन्तं सगुणं निर्गुणं वा यथोक्तेन चेतसा श्रद्-दधानः सन्ननवरतमनुसंधत्ते स
-युक्तानां मध्ये ऽतिशयेन युक्तः श्रेयानीश्वरस्याभिप्रेतो नहि
-तदीयो ऽभिप्रायो ऽन्यथा भवितुम् अर्हतीत्यर्थः।  
-तद् अनेनाध्यायेन कर्मयोगस्य
-संन्यास-हेतोर् मर्यादां दर्शयता साङ्गं च योगं विवृण्वता
-मनो-निग्रहोपायोपदेशेन योग-भ्रष्टस्य  
-अत्यन्तिक-नाश-शङ्कावकाशं शिथिलयता
-त्वं-पदार्थाभिज्ञस्य ज्ञान-निष्ठत्वोक्त्या  
-वाक्यार्थ-ज्ञानान् मुक्तिर् इति
-साधितम्।  
-इत्य् आनन्द-गिरि-कृत-गीताभाष्यटीकायां षष्ठो ऽध्यायः॥6॥
+॥6.47॥ नन्व्-आदित्यो विराडात्मा सूत्रं कारणमक्षरमित्येतेषामुपासका भूयांसो योगिनो गम्यन्ते तेषां कतमः श्रेयानिष्यते तत्राह **योगिनाम् इति।** यो भगवन्तं सगुणं निर्गुणं वा यथोक्तेन चेतसा श्रद्-दधानः सन्ननवरतमनुसंधत्ते स युक्तानां मध्ये ऽतिशयेन युक्तः श्रेयानीश्वरस्याभिप्रेतो नहि तदीयो ऽभिप्रायो ऽन्यथा भवितुम् अर्हतीत्यर्थः। तद् अनेनाध्यायेन कर्मयोगस्य संन्यास-हेतोर् मर्यादां दर्शयता साङ्गं च योगं विवृण्वता मनो-निग्रहोपायोपदेशेन योग-भ्रष्टस्य  
+अत्यन्तिक-नाश-शङ्कावकाशं शिथिलयता त्वं-पदार्थाभिज्ञस्य ज्ञान-निष्ठत्वोक्त्या  
+वाक्यार्थ-ज्ञानान् मुक्तिर् इति साधितम्। इत्य् आनन्द-गिरि-कृत-गीताभाष्यटीकायां षष्ठो ऽध्यायः॥6॥
+
+</details>
+
+</details>
+
+  
+  
+इति श्रीमत्-परम-हंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्यपाद-शिष्यस्य श्रीमच्-छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीता-भाष्ये षष्ठोऽध्यायः॥
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -263,5 +230,4 @@ Of all Yogins, whoso, full of faith, worships Me with his inner self abiding in 
 ऽ इति स्मृत्य्-अनुरोधेन जीवानां स्व-पद-प्राप्ति-विघ्ननिहननायोपायोपेयात्मक-निष्ठाद्वयात्मकं त्वं-पदार्थमुपन्यस्यार्जुनेनापृष्टम् अपि  
 ऽश्रद्धावान् भजते यो माम्ऽ इति षष्ठाध्यायान्त-प्रदर्शित-प्रश्न-बीजं स्वयम् एवोपलभ्य  
 तत्-पदार्थं विवेचयितुं मध्यमषट्कम् उवाच —
-</details>
 </details>

@@ -4,72 +4,88 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 
 <details><summary>शङ्करः</summary>
 
-॥4.31॥ **यज्ञ-शिष्टामृत-भुजः** यज्ञानां शिष्टं यज्ञ-शिष्टं यज्ञ-शिष्टं च तत् अमृतं च यज्ञ-शिष्टामृतं तत् भुञ्जते इति यज्ञ-शिष्टामृत-भुजः।  
-यथोक्तान् यज्ञान् कृत्वा तच्छिष्टेन कालेन यथाविधि-चोदितम् अन्नम् अमृताख्यं भुञ्जते  
-इति यज्ञ-शिष्टामृत-भुजः **यान्ति** गच्छन्ति **ब्रह्म सनातनं** चिरन्तनं मुमुक्षवश् चेत् कालातिक्रमापेक्षया इति सामर्थ्यात् गम्यते।  
-**न अयं लोकः** सर्व-प्राणि-साधारणो ऽपि **अस्ति** यथोक्तानां यज्ञानां एको ऽपि यज्ञः यस्य नास्ति सः **अयज्ञः** तस्य।  
-**कुतः अन्यो** विशिष्ट-साधन-साध्यः **कुरु-सत्तम**॥
-</details>
+॥4.31॥ **यज्ञ-शिष्टामृत-भुजः** यज्ञानां शिष्टं यज्ञ-शिष्टं यज्ञ-शिष्टं च तत् अमृतं च यज्ञ-शिष्टामृतं तत् भुञ्जते इति यज्ञ-शिष्टामृत-भुजः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥4.31॥ **यज्ञशिष्टामृतभुजः** यज्ञानां शिष्टं यज्ञशिष्टं यज्ञशिष्टं च तत् अमृतं च यज्ञशिष्टामृतं तत् भुञ्जते इति यज्ञशिष्टामृतभुजः। यथोक्तान् यज्ञान् कृत्वा तच्छिष्टेन कालेन यथाविधिचोदितम् अन्नम् अमृताख्यं भुञ्जते इति यज्ञशिष्टामृतभुजः **यान्ति** गच्छन्ति **ब्रह्म सनातनं** चिरन्तनं मुमुक्षवश्चेत् कालातिक्रमापेक्षया इति सामर्थ्यात् गम्यते। **न अयं लोकः** सर्वप्राणिसाधारणोऽपि **अस्ति** यथोक्तानां यज्ञानां एकोऽपि यज्ञः यस्य नास्ति सः **अयज्ञः** तस्य। **कुतः अन्यो** विशिष्टसाधनसाध्यः **कुरुसत्तम**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-4.31 Yajna-sista-amrta-bhujah, those who partake of the nectar left over
-after a sacrifice, i.e. those who, after performing the sacrifices
-described above, eat, during the leisure after the sacrifice, the food
-called nectar, as prescribed by the injunctions; yanti, reach; sanatanam
-brahma, the eternal Brahman. For the sake of consistency (with the
-Upanisads) it is understood that if they (the sacrificers) are seekers
-of liberation, (then they reach Brahman) in due course of time. \[The
-Upanisads describe the different stages through which those who do good
-deeds and practise meditation have to pass before reaching the alified
-Brahman after death. For liberation there is need also of purification
-of the heart, Thus, they reach Brahman by stages, and not immediately
-after death. (See Ch. 8.5 and subseent portion; also, Br. 4.3.35 to
-4.4.25, etc.)\] Even ayam lokah, this world, common to all beings; na
-asti, ceases to exist; ayajnasya, for one who does not perform
-sacrifices, for him who does not have to his credit even a single one of
-the above sacrifices. Kutah anyah, what to speak of the other world
-which can be achieved through special disciplines; kurusattama, O best
-among the Kurus!
+4.31 Yajna-sista-amrta-bhujah, those who partake of the nectar left over after a sacrifice, i.e. those who, after performing the sacrifices described above, eat, during the leisure after the sacrifice, the food called nectar, as prescribed by the injunctions; yanti, reach; sanatanam brahma, the eternal Brahman.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.31॥ इस प्रकार उपर्युक्त यज्ञोंका सम्पादन करके यज्ञोंके शेषका नाम
-यज्ञशिष्ट है वही अमृत है उसको जो भोगते हैं वे यज्ञशिष्ट अमृतभोजी हैं।
-उपर्युक्त यज्ञोंको करके उससे बचे हुए समयद्वारा यथाविधि प्राप्त अमृतरूप
-विहित अन्नको भक्षण करनेवाले यज्ञशिष्ट अमृतभोजी पुरुष सनातन यानी चिरन्तन
-ब्रह्मको प्राप्त होते हैं। यहाँ यान्ति इस गतिविषयक शब्दकी शक्तिसे यह
-पाया जाता है कि यदि यज्ञ करनेवाले मुमुक्षु होते हैं तो कालातिक्रमकी
-अपेक्षासे ( मरनेके बाद कितने ही कालतक ब्रह्मलोकमें रहकर फिर प्रलयके समय
-) ब्रह्मको प्राप्त होते हैं। हे कुरुश्रेष्ठ जो मनुष्य उपर्युक्त
-यज्ञोंमेंसे एक भी यज्ञ नहीं करता उस यज्ञरहित पुरुषको सब प्राणियोंके लिये
-जो साधारण है ऐसा यह लोक भी नहीं मिलता फिर विशेष साधनोंद्वारा प्राप्त
-होनेवाला अन्य लोक तो मिल ही कैसे सकता है।
+॥4.31॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.31॥ यथोक्त-यज्ञ-निर्वर्तनानन्तरं क्षीणे कल्मषे किं स्याद् इत्य् आशङ्क्याह
-**एवम् इति।** यथोक्तानां यज्ञानां मध्ये केनचिद् अपि यज्ञेनाविशेषितस्य
-पुरुषस्य प्रत्यवायं दर्शयति **नायम् इति।** कथं
-यथोक्त-यज्ञानुष्ठायिनामवशिष्टेन कालेन विहितान्नभुजां
-ब्रह्म-प्राप्तिर् इत्य् आशङ्क्य मुमुक्षुत्वे सति चित्त-शुद्धि-द्वारेत्याह
-**मुमुक्षवश् चेद् इति।** तत् किम् इदानीं साक्षाद् एव मोक्षो विवक्षितः तथाच
-गति-श्रुति-विरोधः स्याद् इत्य् आशङ्क्य
-गति-निर्देश-सामर्थ्यात्क्रममुक्तिरत्राभिप्रेतेत्याह **कालातीति।** तृतीयं
-पादं व्याचष्टे **नायम् इति।** विवक्षितं कैमुतिक-न्यायम् आह **कुत इति।**
-साधारण-लोकाभावे पुनर् असाधारण–लोक-प्राप्तिर् दूर-निरस्तेत्यर्थः।  
-यथोक्ते ऽर्थे
-बुद्धि-समाधानं कुरु-कुल-प्रधानस्यार्जुनस्यानायास-लभ्यम् इति वक्तुं
-कुरु-सत्तमेत्युक्तम्।
+॥4.31॥ यथोक्त-यज्ञ-निर्वर्तनानन्तरं क्षीणे कल्मषे किं स्याद् इत्य् आशङ्क्याह **एवम् इति।** यथोक्तानां यज्ञानां मध्ये केनचिद् अपि यज्ञेनाविशेषितस्य पुरुषस्य प्रत्यवायं दर्शयति **नायम् इति।**
+
+</details>
+
+</details>
+
+  
+यथोक्तान् यज्ञान् कृत्वा तच्छिष्टेन कालेन यथाविधि-चोदितम् अन्नम् अमृताख्यं भुञ्जते  
+इति यज्ञ-शिष्टामृत-भुजः **यान्ति** गच्छन्ति **ब्रह्म सनातनं** चिरन्तनं मुमुक्षवश् चेत् कालातिक्रमापेक्षया इति सामर्थ्यात् गम्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार उपर्युक्त यज्ञोंका सम्पादन करके यज्ञोंके शेषका नाम यज्ञशिष्ट है वही अमृत है उसको जो भोगते हैं वे यज्ञशिष्ट अमृतभोजी हैं। उपर्युक्त यज्ञोंको करके उससे बचे हुए समयद्वारा यथाविधि प्राप्त अमृतरूप विहित अन्नको भक्षण करनेवाले यज्ञशिष्ट अमृतभोजी पुरुष सनातन यानी चिरन्तन ब्रह्मको प्राप्त होते हैं। यहाँ यान्ति इस गतिविषयक शब्दकी शक्तिसे यह पाया जाता है कि यदि यज्ञ करनेवाले मुमुक्षु होते हैं तो कालातिक्रमकी अपेक्षासे ( मरनेके बाद कितने ही कालतक ब्रह्मलोकमें रहकर फिर प्रलयके समय ) ब्रह्मको प्राप्त होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं यथोक्त-यज्ञानुष्ठायिनामवशिष्टेन कालेन विहितान्नभुजां ब्रह्म-प्राप्तिर् इत्य् आशङ्क्य मुमुक्षुत्वे सति चित्त-शुद्धि-द्वारेत्याह **मुमुक्षवश् चेद् इति।** तत् किम् इदानीं साक्षाद् एव मोक्षो विवक्षितः तथाच गति-श्रुति-विरोधः स्याद् इत्य् आशङ्क्य गति-निर्देश-सामर्थ्यात्क्रममुक्तिरत्राभिप्रेतेत्याह **कालातीति।** तृतीयं पादं व्याचष्टे **नायम् इति।** विवक्षितं कैमुतिक-न्यायम् आह **कुत इति।**
+
+</details>
+
+</details>
+
+  
+**न अयं लोकः** सर्व-प्राणि-साधारणो ऽपि **अस्ति** यथोक्तानां यज्ञानां एको ऽपि यज्ञः यस्य नास्ति सः **अयज्ञः** तस्य।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For the sake of consistency (with the Upanisads) it is understood that if they (the sacrificers) are seekers of liberation, (then they reach Brahman) in due course of time. \[The Upanisads describe the different stages through which those who do good deeds and practise meditation have to pass before reaching the alified Brahman after death. For liberation there is need also of purification of the heart, Thus, they reach Brahman by stages, and not immediately after death. (See Ch. 8.5 and subseent portion; also, Br. 4.3.35 to 4.4.25, etc.)\] Even ayam lokah, this world, common to all beings; na asti, ceases to exist; ayajnasya, for one who does not perform sacrifices, for him who does not have to his credit even a single one of the above sacrifices.
+
+</details>
+
+</details>
+
+  
+**कुतः अन्यो** विशिष्ट-साधन-साध्यः **कुरु-सत्तम**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Kutah anyah, what to speak of the other world which can be achieved through special disciplines; kurusattama, O best among the Kurus!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे कुरुश्रेष्ठ जो मनुष्य उपर्युक्त यज्ञोंमेंसे एक भी यज्ञ नहीं करता उस यज्ञरहित पुरुषको सब प्राणियोंके लिये जो साधारण है ऐसा यह लोक भी नहीं मिलता फिर विशेष साधनोंद्वारा प्राप्त होनेवाला अन्य लोक तो मिल ही कैसे सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+साधारण-लोकाभावे पुनर् असाधारण–लोक-प्राप्तिर् दूर-निरस्तेत्यर्थः। यथोक्ते ऽर्थे बुद्धि-समाधानं कुरु-कुल-प्रधानस्यार्जुनस्यानायास-लभ्यम् इति वक्तुं कुरु-सत्तमेत्युक्तम्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -152,5 +168,4 @@ Eating of ambrosia, the remnant of the sacrifice, they go to Eternal Brahman. Th
 तस्य सर्व-प्राणि-साधारणो ऽयं मनुष्य-लोको ऽपि नास्ति ।  
 तद् विपरीतत्वेनान्य-स्वभाव–कवलिताविद्या-द्वय तत्-कार्यत्वेन प्रसिद्धो ब्रह्मात्म-लोकः क्रमाद-क्रमाद् वा कुतः कथं स्याद् इत्यर्थः ।  
 पूर्वोक्तय-ज्ञानां स्व-कपोल-कल्पितत्वात् न ते प्रमाण-भूत-वेदानुग्राह्या भवन्तीति तत्राह—
-</details>
 </details>

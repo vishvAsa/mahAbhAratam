@@ -7,43 +7,29 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 ॥14.12॥ --,**लोभः** पर-द्रव्यादित्सा; **प्रवृत्तिः** प्रवर्तनं सामान्य-चेष्टा; **आरम्भः** कस्य **कर्मणाम्।  
 अशमः** अनुपशमः; हर्षरागादि-प्रवृत्तिः **  
 स्पृहा** सर्व-सामान्यवस्तु-विषया तृष्णा -- **रजसि** गुणे **विवृद्धे एतानि** लिङ्गानि **जायन्ते** हे **भरतर्षभ**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥14.12॥ --,**लोभः** परद्रव्यादित्सा; **प्रवृत्तिः** प्रवर्तनं सामान्यचेष्टा; **आरम्भः** कस्य **कर्मणाम्। अशमः** अनुपशमः; हर्षरागादिप्रवृत्तिः **स्पृहा** सर्वसामान्यवस्तुविषया तृष्णा -- **रजसि** गुणे **विवृद्धे एतानि** लिङ्गानि **जायन्ते** हे **भरतर्षभ**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-14.12 O best of the Bharata dynasty, when the ality of rajas vivrddhe,
-becomes predominant; etani, these indications; jayante, come into being;
-lobhah, avarice, the desire to appropriate other's possessions;
-pravrtih, movement in general; arambhah, undertaking;-of what;-karmanam,
-of actions; asamah, unrest, lack of tranillity-(i.e.) manifestation of
-joy, attachment, etc.; and sprha, hankering, desire in general for all
-things.
+14.12 O best of the Bharata dynasty, when the ality of rajas vivrddhe, becomes predominant; etani, these indications; jayante, come into being; lobhah, avarice, the desire to appropriate other's possessions; pravrtih, movement in general; arambhah, undertaking;-of what;-karmanam, of actions; asamah, unrest, lack of tranillity-(i.e.) manifestation of joy, attachment, etc.; and sprha, hankering, desire in general for all things.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.12॥ उत्पन्न हुए रजोगुणके चिह्न ये होते हैं --, हे भरतवंशियोंमें
-श्रेष्ठ लोभ -- परद्रव्यको प्राप्त करनेकी इच्छा; प्रवृत्ति --
-सामान्यभावसे सांसारिक चेष्टा और कर्मोंका आरम्भ तथा अशान्ति -- उपरामताका
-अभाव; हर्ष और रागादिका प्रवृत्त होना तथा लालसा अर्थात् सामान्यभावसे
-समस्त वस्तुओंमें तृष्णा -- ये सब चिह्न रजोगुणके बढ़नेपर उत्पन्न होते
-हैं।
+॥14.12॥ उत्पन्न हुए रजोगुणके चिह्न ये होते हैं --, हे भरतवंशियोंमें श्रेष्ठ लोभ -- परद्रव्यको प्राप्त करनेकी इच्छा; प्रवृत्ति -- सामान्यभावसे सांसारिक चेष्टा और कर्मोंका आरम्भ तथा अशान्ति -- उपरामताका अभाव; हर्ष और रागादिका प्रवृत्त होना तथा लालसा अर्थात् सामान्यभावसे समस्त वस्तुओंमें तृष्णा -- ये सब चिह्न रजोगुणके बढ़नेपर उत्पन्न होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.12॥ अतिशयेनोद्भूतस्य रजसो लिङ्गमाह -- **रजस इति।**
-उपक्रमपर्यायस्यारम्भस्य विषयं पृच्छति -- **कस्येति।** काम्यानि
-निषिद्धानि च लौकिकानि कर्माणि विषयत्वेन निर्दिशति -- **कर्मणामिति।**
-अनुपशमो बाह्यान्तःकरणानामिति शेषः।
-लोभाद्युपलम्भाद्रजोवृद्धिर्बोद्धव्येति भावः।
+॥14.12॥ अतिशयेनोद्भूतस्य रजसो लिङ्गमाह -- **रजस इति।** उपक्रमपर्यायस्यारम्भस्य विषयं पृच्छति -- **कस्येति।** काम्यानि निषिद्धानि च लौकिकानि कर्माणि विषयत्वेन निर्दिशति -- **कर्मणामिति।** अनुपशमो बाह्यान्तःकरणानामिति शेषः। लोभाद्युपलम्भाद्रजोवृद्धिर्बोद्धव्येति भावः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -137,5 +123,4 @@ Greed, activity, the undertaking of works, unrest, desire,—these arise when Ra
 मुधाचेष्टाप्रवर्तनं प्रवृत्तिः, नित्य-नैमित्तिक-काम्य-प्रतिषिद्ध-कर्मणाम् उपक्रम  
 आरम्भः, अनिगृहीतेन्द्रियत्वम् अशमः, सर्व-सामान्यवस्तु-विषय-तृष्णा स्पृहा, एतानि लिङ्गानि जायन्ते प्रादुर्भवन्ति ।  
 उद्रिक्त-तमो-लिङ्गं स्फुटयति—
-</details>
 </details>

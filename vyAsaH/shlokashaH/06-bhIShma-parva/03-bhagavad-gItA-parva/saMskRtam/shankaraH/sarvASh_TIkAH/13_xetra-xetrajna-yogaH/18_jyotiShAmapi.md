@@ -11,72 +11,29 @@ title = "18 ज्योतिषामपि"
 तत् एतत् त्रयम् अपि **हृदि** बुद्धौ **सर्वस्य** प्राणिजातस्य **विष्ठितं** विशेषेण स्थिम्।  
 तत्रैव हि त्रयं विभाव्यते॥  
 यथोक्तार्थोपसंहारार्थः अयं श्लोकः आरभ्यते --,
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-(13.18॥ -- **ज्योतिषाम्** आदित्यादीनाम**पि** तत् ज्ञेयं **ज्योतिः।** आत्मचैतन्यज्योतिषा इद्धानि हि आदित्यादीनि ज्योतींषि दीप्यन्ते; येन सूर्यस्तपति तेजसेद्धः तस्य भासा सर्वमिदं विभाति (श्वे0 उ₀ 6।14) इत्यादिश्रुतिभ्यः स्मृतेश्च इहैव -- यदादित्यगतं तेजः इत्यादेः। **तमसः** अज्ञानात् **परम्** अस्पृष्टम् **उच्यते।** ज्ञानादेः दुःसंपादनबुद्ध्या प्राप्तावसादस्य उत्तम्भनार्थमाह -- **ज्ञानम्** अमानित्वादि **ज्ञेयम्** ज्ञेयं यत् तत् प्रवक्ष्यामि (गीता 13।12) इत्यादिना उक्तम् **ज्ञानगम्यम्** ज्ञेयमेव ज्ञातं सत् ज्ञानफलमिति ज्ञानगम्यमुच्यते ज्ञायमानं तु ज्ञेयम्। तत् एतत् त्रयमपि **हृदि** बुद्धौ **सर्वस्य** प्राणिजातस्य **विष्ठितं** विशेषेण स्थिम्। तत्रैव हि त्रयं विभाव्यते॥ यथोक्तार्थोपसंहारार्थः अयं श्लोकः आरभ्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-13.18 Tat, that Knowable; is the jyotih, Light; api, even; jyotisam, of
-the lights-of the sun etc. For the lights like the sun etc. shine
-because they are enkindled by the light of consciousness of the Self, as
-is known from Upanisadic texts like, 'Illumined by whose light the sun
-shines' (Tai. Br. 3.12.9.7), 'By Its light all this shines variously'
-(Sv. 6.14), and from the Smrti also, as here (in the Gita) itself: 'That
-light in the sun৷৷.' (15.12), etc. It is ucyate, spoken of as; param,
-beyond, untouched by; tamasah, darkness; ignorance. For cheering up
-anyone who may become disheartened by thinking that Knowledge etc. is
-difficult to attain, the Lord says: It is jnanam, Knowledge-humility
-etc. (verse 7, etc.); jneyam, the Knowable, which has been spoken of in,
-'I shall speak of that which is to be known' (12); and jnana-gamyam, the
-Known. The Knowable itself is referred to as jnanagamyam, when after
-being known, It becomes the result of Knowledge. But when It is an
-object to be known, It is called jneyam. All these three which are such,
-visthitam, specially exist; hrdi, in the hearts, in the intellects;
-sarvasya, of all, of all creatures. For these three are, indeed,
-perceived there. This verse is begun for concluding the topic under
-discussion:
+13.18 Tat, that Knowable; is the jyotih, Light; api, even; jyotisam, of the lights-of the sun etc. For the lights like the sun etc. shine because they are enkindled by the light of consciousness of the Self, as is known from Upanisadic texts like, 'Illumined by whose light the sun shines' (Tai. Br. 3.12.9.7), 'By Its light all this shines variously' (Sv. 6.14), and from the Smrti also, as here (in the Gita) itself: 'That light in the sun৷৷.' (15.12), etc. It is ucyate, spoken of as; param, beyond, untouched by; tamasah, darkness; ignorance. For cheering up anyone who may become disheartened by thinking that Knowledge etc. is difficult to attain, the Lord says: It is jnanam, Knowledge-humility etc. (verse 7, etc.); jneyam, the Knowable, which has been spoken of in, 'I shall speak of that which is to be known' (12); and jnana-gamyam, the Known. The Knowable itself is referred to as jnanagamyam, when after being known, It becomes the result of Knowledge. But when It is an object to be known, It is called jneyam. All these three which are such, visthitam, specially exist; hrdi, in the hearts, in the intellects; sarvasya, of all, of all creatures. For these three are, indeed, perceived there. This verse is begun for concluding the topic under discussion:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.18॥ यदि सर्वत्र विद्यमान होते हुए भी ज्ञेय प्रत्यक्ष नहीं होता; तो
-क्या वह अन्धकार है नहीं। तो क्या है --, वह ज्ञेय ( परमात्मा ) समस्त
-सूर्यादि ज्योतियोंका भी परम ज्योति है क्योंकि आत्मचैतन्यके प्रकाशसे
-देदीप्यमान होकर ही ये सूर्य आदि समस्त ज्योतियाँ प्रकाशित हो रही हैं। जिस
-तेजसे प्रदीप्त होकर सूर्य तपता है उसीके प्रकाशसे यह सब कुछ प्रकाशित है
-इत्यादि,श्रुतिप्रमाणोंसे और यहीं कहे हुए यदादित्यगतं तेजः इत्यादि
-स्मृतिवाक्योंसे भी उपर्युक्त बात ही सिद्ध होती है। तथा वह ज्ञेय
-अन्धकारसे -- अज्ञानसे परे अर्थात् अस्पृष्ट बतलाया जाता है। ज्ञान आदिका
-सम्पादन करना बहुत दुर्घट है -- ऐसी बुद्धिसे उत्साहरहित -- खिन्नचित्त हुए
-साधकको उत्साहित करनेके लिये कहते हैं -- ज्ञान अर्थात् अमानित्व आदि
-ज्ञानके साधन; ज्ञेय अर्थात् ज्ञेयं यत्तत्प्रवक्ष्यामि इत्यादि वाक्योंसे
-बतलाया हुआ परमात्माका स्वरूप और ज्ञानगम्य -- ज्ञेय ही जान लिया जानेपर
-ज्ञानका फल होनेके कारण ( पहले ) ज्ञानगम्य कहा जाता है और जब जान लिया
-जाता है उस अवस्थामें ज्ञेय कहलाता है। ये तीनों ही समस्त प्राणिमात्रके
-अन्तःकरणमें विशेषरूपसे स्थित हैं क्योंकि ये तीनों वहीं प्रकाशित होते
-हैं।
+॥13.18॥ यदि सर्वत्र विद्यमान होते हुए भी ज्ञेय प्रत्यक्ष नहीं होता; तो क्या वह अन्धकार है नहीं। तो क्या है --, वह ज्ञेय ( परमात्मा ) समस्त सूर्यादि ज्योतियोंका भी परम ज्योति है क्योंकि आत्मचैतन्यके प्रकाशसे देदीप्यमान होकर ही ये सूर्य आदि समस्त ज्योतियाँ प्रकाशित हो रही हैं। जिस तेजसे प्रदीप्त होकर सूर्य तपता है उसीके प्रकाशसे यह सब कुछ प्रकाशित है इत्यादि,श्रुतिप्रमाणोंसे और यहीं कहे हुए यदादित्यगतं तेजः इत्यादि स्मृतिवाक्योंसे भी उपर्युक्त बात ही सिद्ध होती है। तथा वह ज्ञेय अन्धकारसे -- अज्ञानसे परे अर्थात् अस्पृष्ट बतलाया जाता है। ज्ञान आदिका सम्पादन करना बहुत दुर्घट है -- ऐसी बुद्धिसे उत्साहरहित -- खिन्नचित्त हुए साधकको उत्साहित करनेके लिये कहते हैं -- ज्ञान अर्थात् अमानित्व आदि ज्ञानके साधन; ज्ञेय अर्थात् ज्ञेयं यत्तत्प्रवक्ष्यामि इत्यादि वाक्योंसे बतलाया हुआ परमात्माका स्वरूप और ज्ञानगम्य -- ज्ञेय ही जान लिया जानेपर ज्ञानका फल होनेके कारण ( पहले ) ज्ञानगम्य कहा जाता है और जब जान लिया जाता है उस अवस्थामें ज्ञेय कहलाता है। ये तीनों ही समस्त प्राणिमात्रके अन्तःकरणमें विशेषरूपसे स्थित हैं क्योंकि ये तीनों वहीं प्रकाशित होते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.17॥ इतोऽपि ज्ञेयस्यास्तित्वमित्याह -- **किञ्चेति।** हेत्वन्तरमेव
-स्फोरयितुं शङ्कते -- **सर्वत्रेति।** न तत्तमो मन्तव्यमित्याह --
-**नेति।** तर्हि किं तस्य रूपमिति पृच्छति -- **किं तर्हीति।** तत्रोत्तरं
--- **ज्योतिषामिति।** सूर्यादीनां बुद्ध्यादीनां च प्रकाशकत्वादस्ति ज्ञेयं
-ब्रह्मेत्याह -- **ज्योतिषामिति।** तदेवोपपादयति -- **आत्मेति।** तत्र
-श्रुतिद्वयं प्रमाणयति -- **येनेति।** उक्तेऽर्थे वाक्यशेषमपि दर्शयति --
-**स्मृतेश्चेति।** ज्ञेयस्यातमस्त्वेऽपि तमःस्पृष्टत्वमाशङ्क्योक्तं --
-**तमस इति।** उत्तरार्धस्य तात्पर्यमाह -- **ज्ञानादेरिति।**
-उत्तम्भनमुद्दीपनं प्रकटीकरणमिति यावत्। ज्ञानममानित्वादि
-करणव्युत्पत्त्येति शेषः। ज्ञानगम्यं ज्ञेयमिति पुनरुक्तिं शङ्कित्वोक्तं
--- **ज्ञेयमिति।** उक्तत्रयस्य बुद्धिस्थतया प्राकट्यं प्रकटयति --
-**तदेतदिति।** तत्रानुभवमनुकूलयति -- **तत्रैवेति।**
+॥13.17॥ इतोऽपि ज्ञेयस्यास्तित्वमित्याह -- **किञ्चेति।** हेत्वन्तरमेव स्फोरयितुं शङ्कते -- **सर्वत्रेति।** न तत्तमो मन्तव्यमित्याह -- **नेति।** तर्हि किं तस्य रूपमिति पृच्छति -- **किं तर्हीति।** तत्रोत्तरं -- **ज्योतिषामिति।** सूर्यादीनां बुद्ध्यादीनां च प्रकाशकत्वादस्ति ज्ञेयं ब्रह्मेत्याह -- **ज्योतिषामिति।** तदेवोपपादयति -- **आत्मेति।** तत्र श्रुतिद्वयं प्रमाणयति -- **येनेति।** उक्तेऽर्थे वाक्यशेषमपि दर्शयति -- **स्मृतेश्चेति।** ज्ञेयस्यातमस्त्वेऽपि तमःस्पृष्टत्वमाशङ्क्योक्तं -- **तमस इति।** उत्तरार्धस्य तात्पर्यमाह -- **ज्ञानादेरिति।** उत्तम्भनमुद्दीपनं प्रकटीकरणमिति यावत्। ज्ञानममानित्वादि करणव्युत्पत्त्येति शेषः। ज्ञानगम्यं ज्ञेयमिति पुनरुक्तिं शङ्कित्वोक्तं -- **ज्ञेयमिति।** उक्तत्रयस्य बुद्धिस्थतया प्राकट्यं प्रकटयति -- **तदेतदिति।** तत्रानुभवमनुकूलयति -- **तत्रैवेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -393,5 +350,4 @@ Thus the Kshetra, as well as knowledge and the Knowable, have been briefly set f
 सर्वस्य प्राणि-जातस्य हृदि प्रत्यग्-भेदेन विशेषतस्तिष्ठतीति विष्ठितम् ।  
 सर्वगम् अपि तत्रैवोपलभ्यमानत्वादित्यर्थः ।  
 क्षेत्र-क्षेत्रज्ञ-याथात्म्य-स्वरूपम् उक्त्वा तज्ज्ञानफलमुपसंहरति—
-</details>
 </details>

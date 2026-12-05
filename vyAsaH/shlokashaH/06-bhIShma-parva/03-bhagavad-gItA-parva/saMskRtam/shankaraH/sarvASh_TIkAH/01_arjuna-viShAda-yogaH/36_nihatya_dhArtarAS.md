@@ -4,7 +4,7 @@ title = "36 निहत्य धार्तराष्ट्रान्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
+<details><summary>शङ्करः</summary>
 
 1.36 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
 </details>

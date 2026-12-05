@@ -4,42 +4,68 @@ title = "63 इति ते"
 
 <details><summary>शङ्करः</summary>
 
-॥18.63॥ --,**इति** एतत् **ते** तुभ्यं **ज्ञानम् आख्यातं** कथितं **गुह्यात्** गोप्यात् **गुह्यतरम्** अतिशयेन गुह्यं रहस्यम् इत्यर्थः; **मया** सर्वज्ञेन ईश्वरेण।  
-**विमृश्य** विमर्शनम् आलोचनं कृत्वा **एतत्** यथोक्तं शास्त्रम् **अशेषेण** समस्तं यथोक्तं च अर्थ-जातं **यथा इच्छसि तथा कुरु**॥  
-भूयो ऽपि मया उच्यमानं श्रृणु --,
-</details>
+॥18.63॥ --,**इति** एतत् **ते** तुभ्यं **ज्ञानम् आख्यातं** कथितं **गुह्यात्** गोप्यात् **गुह्यतरम्** अतिशयेन गुह्यं रहस्यम् इत्यर्थः; **मया** सर्वज्ञेन ईश्वरेण।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.63॥ --,**इति** एतत् **ते** तुभ्यं **ज्ञानम् आख्यातं** कथितं **गुह्यात्** गोप्यात् **गुह्यतरम्** अतिशयेन गुह्यं रहस्यम् इत्यर्थः; **मया** सर्वज्ञेन ईश्वरेण। **विमृश्य** विमर्शनम् आलोचनं कृत्वा **एतत्** यथोक्तं शास्त्रम् **अशेषेण** समस्तं यथोक्तं च अर्थजातं **यथा इच्छसि तथा कुरु**॥ भूयोऽपि मया उच्यमानं श्रृणु --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.63 Te, to you; akhyatam, has been imparted, spoken of; maya, by Me
-who am the omniscient God; iti, this; jnanam, knowledge; which is
-guhyataram, more secret; guhyat, than any secret-i.e. it is extremely
-profound, mystical. Vimrsya, pondering over, contemplating on; etat,
-this, the Scripture as imparted; asesena, as a whole, and also on all
-the subjects dealt with; kuru, do; yatha icchasi tatha, as you like.
-'Once again, hear what is beng said by Me:'
+18.63 Te, to you; akhyatam, has been imparted, spoken of; maya, by Me who am the omniscient God; iti, this; jnanam, knowledge; which is guhyataram, more secret; guhyat, than any secret-i.e. it is extremely profound, mystical.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.63॥ मुझ सर्वज्ञ ईश्वरने तुझसे यह गुह्यसे भी गुह्य अत्यन्त गोपनीय
-रहस्ययुक्त ज्ञान कहा है। इस उपर्युक्त शास्त्रको; अर्थात् ऊपर कहे हुए
-समस्त अर्थको पूर्णरूपसे विचारकरइसके विषयमें भलीप्रकार आलोचना करके; तेरी
-जैसी इच्छा हो वैसे ही कर।
+॥18.63॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.63॥ शास्त्रमुपसंहर्तुमिच्छन्नाह -- **इति ते ज्ञानम् इति।** ज्ञानं
-करण-व्युत्पत्त्या गीताशास्त्रम्; यथेच्छसि तथा कुरु ज्ञानं कर्म वा यद् इष्टं
-तद् अनुतिष्ठेत्यर्थः।
+॥18.63॥ शास्त्रमुपसंहर्तुमिच्छन्नाह -- **इति ते ज्ञानम् इति।**
+
+</details>
+
+</details>
+
+  
+**विमृश्य** विमर्शनम् आलोचनं कृत्वा **एतत्** यथोक्तं शास्त्रम् **अशेषेण** समस्तं यथोक्तं च अर्थ-जातं **यथा इच्छसि तथा कुरु**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Vimrsya, pondering over, contemplating on; etat, this, the Scripture as imparted; asesena, as a whole, and also on all the subjects dealt with; kuru, do; yatha icchasi tatha, as you like. 'Once again, hear what is beng said by Me:'
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मुझ सर्वज्ञ ईश्वरने तुझसे यह गुह्यसे भी गुह्य अत्यन्त गोपनीय रहस्ययुक्त ज्ञान कहा है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञानं करण-व्युत्पत्त्या गीताशास्त्रम्; यथेच्छसि तथा कुरु ज्ञानं कर्म वा यद् इष्टं तद् अनुतिष्ठेत्यर्थः।
+
+</details>
+
+</details>
+
+  
+भूयो ऽपि मया उच्यमानं श्रृणु --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस उपर्युक्त शास्त्रको; अर्थात् ऊपर कहे हुए समस्त अर्थको पूर्णरूपसे विचारकरइसके विषयमें भलीप्रकार आलोचना करके; तेरी जैसी इच्छा हो वैसे ही कर।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -169,5 +195,4 @@ Thus has wisdom, more secret than all that is secret, been declared to thee by M
 मद्-उक्त-गीताशास्त्रस्यातिगम्भीरत्वेन  
 येन केनाप्य् अशेषतः पर्यालोचयितुमशक्यत्वं पर्यालोच्य  
 मन्द-प्रज्ञेष्व् अतिकृपया स्वयम् एव गीताशास्त्रार्थसारं संगृह्य प्रकाशयति—सर्वगुह्यतममिति त्रिभिः ।
-</details>
 </details>

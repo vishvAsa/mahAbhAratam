@@ -4,76 +4,99 @@ title = "65 प्रसादे सर्वदुःखानाम्"
 
 <details><summary>शङ्करः</summary>
 
-॥2.65॥  
+॥2.65॥   
   
-**प्रसादे सर्व-दुःखानाम्** आध्यात्मिकादीनां **हानिः** विनाशः **अस्य** यतेः **उपजायते**।  
-किञ्च **प्रसन्नचेतसः** स्वस्थान्तःकरणस्य **हि** यस्मात् **आशु** शीघ्रं **बुद्धिः पर्यवतिष्ठते** आकाशम् इव परि समन्तात् अवतिष्ठते  
-आत्म-स्वरूपेणैव निश्चली भवतीत्यर्थः॥  
-एवं प्रसन्नचेतसः अवस्थित-बुद्धेः कृतकृत्यता यतः  
-तस्मात् राग-द्वेष-वियुक्तैः इन्द्रियैः शास्त्राविरुद्धेषु अवर्जनीयेषु युक्तः समाचरेत् इति वाक्यार्थः॥  
-सेयं प्रसन्नता स्तूयते
-</details>
+**प्रसादे सर्व-दुःखानाम्** आध्यात्मिकादीनां **हानिः** विनाशः **अस्य** यतेः **उपजायते**।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.65॥  
-  
-**प्रसादे सर्वदुःखानाम्** आध्यात्मिकादीनां **हानिः** विनाशः **अस्य** यतेः **उपजायते**। किञ्च **प्रसन्नचेतसः** स्वस्थान्तःकरणस्य **हि** यस्मात् **आशु** शीघ्रं **बुद्धिः पर्यवतिष्ठते** आकाशमिव परि समन्तात् अवतिष्ठते आत्मस्वरूपेणैव निश्चलीभवतीत्यर्थः॥  
-एवं प्रसन्नचेतसः अवस्थितबुद्धेः कृतकृत्यता यतः तस्मात् रागद्वेषवियुक्तैः इन्द्रियैः शास्त्राविरुद्धेषु अवर्जनीयेषु युक्तः समाचरेत् इति वाक्यार्थः॥  
-सेयं प्रसन्नता स्तूयते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.65 Prasade, when there is serenity; upajayate, there follows; hanih,
-eradication; asya sarva-duhkhanam, of all his, the sannyasin's, sorrow
-on the physical and other planes. Moreover, (this is so) hi, because;
-buddhih, the wisdom; prasanna-cetasah, of one who has a serene mind, of
-one whose mind is poised in the Self; asu, soon; pari-avatisthate,
-becomes firmly established; remains steady (avatisthate) totally (pari),
-like the sky, i.e. it becomes unmoving in its very nature as the Self.
-The meaning of the sentence is this: Since a person with such a poised
-mind and well-established wisdom attains fulfilment, therefore a man of
-concentration \[A man who is free whom slavery to objects of the
-senses.\] ought to deal with the indispensable and scripturally
-non-forbidden objects through his senses that are free from love and
-hatred. That same serenity is being eulogized:
+2.65 Prasade, when there is serenity; upajayate, there follows; hanih, eradication; asya sarva-duhkhanam, of all his, the sannyasin's, sorrow on the physical and other planes.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.65॥ प्रसन्नता होनेसे क्या होता है सो कहते हैं  
-  
-प्रसन्नता प्राप्त होनेपर इस यतिके आध्यात्मिकादि तीनों प्रकारके समस्त
-दुःखोंका नाश हो जाता है।  
-क्योंकि ( उस ) प्रसन्नचित्तवालेकी अर्थात् स्वस्थ अन्तःकरणवाले पुरुषकी
-बुद्धि शीघ्र ही सब ओरसे आकाशकी भाँति स्थिर हो जाती है केवल आत्मरूपसे
-निश्चल हो जाती है।  
-इस वाक्यका अभिप्राय यह है कि इस प्रकार प्रसन्नचित्त और स्थिरबुद्धिवाले
-पुरुषको कृतकृत्यता मिलती है  
-  
-इसलिये साधक पुरुषको चाहिये कि रागद्वेषसे रहित की हुई इन्द्रियोंद्वारा
-शास्त्रके अविरोधी अनिवार्य विषयोंका सेवन करे।
+॥2.65॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.65॥ तथापि नाना-विध-दुःखाभिभूतत्वान्न स्वास्थ्यमास्थातुं शक्यमित्य् आशयेन
-पृच्छति **प्रसाद इति।  
+॥2.65॥
+
+</details>
+
+</details>
+
   
-श्लोकार्धेनोत्तरम् आह** उच्यत इति।  
-**सर्व-दुःख-हान्या बुद्धि-स्वास्थ्ये ऽपि
-प्रकृतं प्रज्ञास्थैर्यं कथं सिद्धमित्याशङ्क्याह** प्रसन्नेति।
-**बुद्धि-प्रसादस्यैव फलान्तरम् आह** किञ्चेति।  
-**तस्माद् बुद्धि-प्रसादार्थं
-प्रयतितव्यम् इति शेषः।  
-श्लोक-द्वयस्याक्षरोत्थमर्थम् उक्त्वा
-तात्पर्यार्थमुपसंहरति** एवम् इति।  
-**युक्तः समाहितो विषय-पारवश्य-शून्यः
-सन्निति यावत्।  
+किञ्च **प्रसन्नचेतसः** स्वस्थान्तःकरणस्य **हि** यस्मात् **आशु** शीघ्रं **बुद्धिः पर्यवतिष्ठते** आकाशम् इव परि समन्तात् अवतिष्ठते  
+आत्म-स्वरूपेणैव निश्चली भवतीत्यर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Moreover, (this is so) hi, because; buddhih, the wisdom; prasanna-cetasah, of one who has a serene mind, of one whose mind is poised in the Self; asu, soon; pari-avatisthate, becomes firmly established; remains steady (avatisthate) totally (pari), like the sky, i.e. it becomes unmoving in its very nature as the Self.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्रसन्नता होनेसे क्या होता है सो कहते हैं  
+  
+प्रसन्नता प्राप्त होनेपर इस यतिके आध्यात्मिकादि तीनों प्रकारके समस्त दुःखोंका नाश हो जाता है।
+
+</details>
+
+</details>
+
+  
+एवं प्रसन्नचेतसः अवस्थित-बुद्धेः कृतकृत्यता यतः  
+तस्मात् राग-द्वेष-वियुक्तैः इन्द्रियैः शास्त्राविरुद्धेषु अवर्जनीयेषु युक्तः समाचरेत् इति वाक्यार्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The meaning of the sentence is this: Since a person with such a poised mind and well-established wisdom attains fulfilment, therefore a man of concentration \[A man who is free whom slavery to objects of the senses.\] ought to deal with the indispensable and scripturally non-forbidden objects through his senses that are free from love and hatred.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि ( उस ) प्रसन्नचित्तवालेकी अर्थात् स्वस्थ अन्तःकरणवाले पुरुषकी बुद्धि शीघ्र ही सब ओरसे आकाशकी भाँति स्थिर हो जाती है केवल आत्मरूपसे निश्चल हो जाती है। इस वाक्यका अभिप्राय यह है कि इस प्रकार प्रसन्नचित्त और स्थिरबुद्धिवाले पुरुषको कृतकृत्यता मिलती है  
+  
+इसलिये साधक पुरुषको चाहिये कि रागद्वेषसे रहित की हुई इन्द्रियोंद्वारा शास्त्रके अविरोधी अनिवार्य विषयोंका सेवन करे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि नाना-विध-दुःखाभिभूतत्वान्न स्वास्थ्यमास्थातुं शक्यमित्य् आशयेन पृच्छति **प्रसाद इति।  
+  
+श्लोकार्धेनोत्तरम् आह** उच्यत इति। **सर्व-दुःख-हान्या बुद्धि-स्वास्थ्ये ऽपि प्रकृतं प्रज्ञास्थैर्यं कथं सिद्धमित्याशङ्क्याह** प्रसन्नेति। **बुद्धि-प्रसादस्यैव फलान्तरम् आह** किञ्चेति। **तस्माद् बुद्धि-प्रसादार्थं प्रयतितव्यम् इति शेषः।  
+श्लोक-द्वयस्याक्षरोत्थमर्थम् उक्त्वा तात्पर्यार्थमुपसंहरति** एवम् इति। **युक्तः समाहितो विषय-पारवश्य-शून्यः सन्निति यावत्।  
 **
+
+</details>
+
+</details>
+
+  
+सेयं प्रसन्नता स्तूयते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+That same serenity is being eulogized:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -152,5 +175,4 @@ In peace there is an end of all his miseries ; for, the reason of the tranquil-m
 ईषद् अपि न प्रकम्पते तथा योग-युक्तस्य बुद्धिः  
 परमात्मस्वरूपेऽवस्थिता न कदाऽपि ततः प्रच्य्-अवते।  
 तत्रैव स्थिरा भवति॥६५॥
-</details>
 </details>

@@ -8,50 +8,55 @@ title = "29 सर्वभूतस्थमात्मानं"
 सर्व-भूतानि च आत्मनि** ब्रह्मादीनि स्तम्ब-पर्यन्तानि च सर्व-भूतानि आत्मनि एकतां गतानि **ईक्षते** पश्यति **  
 योग-युक्तात्मा** समाहितान्तःकरणः **सर्वत्र सम-दर्शनः** सर्वेषु  
 ब्रह्मादि-स्थावरान्तेषु विषमेषु सर्व-भूतेषु समं निर्विशेषं ब्रह्मात्मैकत्व-विषयं दर्शनं ज्ञानं  
-यस्य स सर्वत्र सम-दर्शनः॥  
-एतस्य आत्मैकत्व-दर्शनस्य फलम् उच्यते
-</details>
+यस्य स सर्वत्र सम-दर्शनः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥6.29॥ **सर्वभूतस्थं** सर्वेषु भूतेषु स्थितं स्वम् **आत्मानं सर्वभूतानि च आत्मनि** ब्रह्मादीनि स्तम्बपर्यन्तानि च सर्वभूतानि आत्मनि एकतां गतानि **ईक्षते** पश्यति **योगयुक्तात्मा** समाहितान्तःकरणः **सर्वत्र समदर्शनः** सर्वेषु ब्रह्मादिस्थावरान्तेषु विषमेषु सर्वभूतेषु समं निर्विशेषं ब्रह्मात्मैकत्वविषयं दर्शनं ज्ञानं यस्य स सर्वत्र समदर्शनः॥ एतस्य आत्मैकत्वदर्शनस्य फलम् उच्यते
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.29 Yoga-yukta-atma, one who has his mind Self-absorbed through Yoga,
-whose mind is merged in samadhi; and sarvatra-sama-darsanah, who has the
-vision of sameness everywhere-who has the vision (darsana) of sameness
-(sama-tva), the knowledge of identity of the Self and Brahman everywhere
-(sarvatra) without exception, in all divergent objects beginning from
-Brahma to immovable things; iksate, sees; atmanam, the Self, his own
-Self; sarva-bhuta-stham, existing in everything; and sarva-bhutani,
-everything from Brahma to a clump of grass; unified atmani, in his Self.
-The fruit of this realization of the unity of the Self is being stated:
+6.29 Yoga-yukta-atma, one who has his mind Self-absorbed through Yoga, whose mind is merged in samadhi; and sarvatra-sama-darsanah, who has the vision of sameness everywhere-who has the vision (darsana) of sameness (sama-tva), the knowledge of identity of the Self and Brahman everywhere (sarvatra) without exception, in all divergent objects beginning from Brahma to immovable things; iksate, sees; atmanam, the Self, his own Self; sarva-bhuta-stham, existing in everything; and sarva-bhutani, everything from Brahma to a clump of grass; unified atmani, in his Self.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.29॥ अब योगका फल जो कि समस्त संसारका विच्छेद करा देनेवाला ब्रह्मके
-साथ एकताका देखना है वह दिखलाया जाता है समाहित अन्तःकरणसे युक्त और सब जगह
-समदृष्टिवाला योगी जिसका ब्रह्म और आत्माकी एकताको विषय करनेवाला ज्ञान
-ब्रह्मासे लेकर स्थावरपर्यन्त समस्त विभक्त प्राणियोंमें भेदभावसे रहित सम
-हो चुका है ऐसा पुरुष अपने आत्माको सब भूतोंमें स्थित (देखता है ) और
-आत्मामें सब भूतोंको देखता है। अर्थात् ब्रह्मासे लेकर स्तम्बपर्यन्त समस्त
-प्राणियोंको आत्मामें एकताको प्राप्त हुए देखता है।
+॥6.29॥ अब योगका फल जो कि समस्त संसारका विच्छेद करा देनेवाला ब्रह्मके साथ एकताका देखना है वह दिखलाया जाता है समाहित अन्तःकरणसे युक्त और सब जगह समदृष्टिवाला योगी जिसका ब्रह्म और आत्माकी एकताको विषय करनेवाला ज्ञान ब्रह्मासे लेकर स्थावरपर्यन्त समस्त विभक्त प्राणियोंमें भेदभावसे रहित सम हो चुका है ऐसा पुरुष अपने आत्माको सब भूतोंमें स्थित (देखता है ) और आत्मामें सब भूतोंको देखता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.29॥ योगम् अनुतिष्ठतो ब्रह्म-भूतस्य
-सर्वानर्थ-निवृत्ति-निरतिशय-सुख-प्राप्ति-लक्षणो द्विविधो मोक्षो हेतुना केन
-स्याद् इति शङ्कमानं प्रत्याह **इदानीम् इति।** स्वमात्मानमीक्षत इति संबन्धः।
-सर्व-भूतान्य् अपि तद् विशेषणत्वेन पश्यति चेन्न शुद्धवस्तु-ज्ञानम् इति
-नाविद्या-निवृत्तिर् इत्य् आशङ्क्याह **सर्व-भूतानीति।** उक्ते दर्शने
-चित्त-समाधानम् उपायं दर्शयति **योगेति।** विषमेषूपाधिषु तद् अनुरोधाद् विषमम् एव
-दर्शनं तद् उपदर्शित-दर्शन-प्रतिबन्धकं प्रत्युदस्यति **सर्वत्रेति।**
+॥6.29॥ योगम् अनुतिष्ठतो ब्रह्म-भूतस्य सर्वानर्थ-निवृत्ति-निरतिशय-सुख-प्राप्ति-लक्षणो द्विविधो मोक्षो हेतुना केन स्याद् इति शङ्कमानं प्रत्याह **इदानीम् इति।** स्वमात्मानमीक्षत इति संबन्धः। सर्व-भूतान्य् अपि तद् विशेषणत्वेन पश्यति चेन्न शुद्धवस्तु-ज्ञानम् इति नाविद्या-निवृत्तिर् इत्य् आशङ्क्याह **सर्व-भूतानीति।**
+
+</details>
+
+</details>
+
+  
+एतस्य आत्मैकत्व-दर्शनस्य फलम् उच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The fruit of this realization of the unity of the Self is being stated:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् ब्रह्मासे लेकर स्तम्बपर्यन्त समस्त प्राणियोंको आत्मामें एकताको प्राप्त हुए देखता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्ते दर्शने चित्त-समाधानम् उपायं दर्शयति **योगेति।** विषमेषूपाधिषु तद् अनुरोधाद् विषमम् एव दर्शनं तद् उपदर्शित-दर्शन-प्रतिबन्धकं प्रत्युदस्यति **सर्वत्रेति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -554,5 +559,4 @@ The Self abiding in all beings, and all beings (abiding) in the Self, sees he wh
 निष्कामकर्म-योगानुष्ठान-जनित-चित्त-शुद्धि-गम्य-प्रत्यगभिन्न-ब्रह्म-ज्ञान-प्राप्ये  
 मयि सर्वं व सत्य् अहं सर्वत्र वसामीति प्रबोध-बलेनाविद्या-द्वय-निवृत्तितो निरतिशयानन्द-लक्षणो मोक्षो भवतीत्यर्थः ।  
 एवम् आत्मैकत्व-दर्शनस्य फलमाह-
-</details>
 </details>

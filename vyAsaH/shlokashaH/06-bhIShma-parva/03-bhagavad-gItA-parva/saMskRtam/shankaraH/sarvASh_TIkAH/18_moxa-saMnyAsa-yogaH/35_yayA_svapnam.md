@@ -7,50 +7,50 @@ title = "35 यया स्वप्नम्"
 ॥18.35॥ --,**यया स्वप्नं** निद्रां **भयं** त्रासं **शोकं विषादं**  
 विषण्णतां **मदं** विषयसेवाम् आत्मनः बहु-मन्यमानः  
 मत्त इव मदम् **एव च** मनसि नित्यम् एव कर्तव्य-रूपतया कुर्वन् न **विमुञ्चति**  
-धारयत्य् एव **दुर्मेधाः** कुत्सितम् एधाः पुरुषः यः; तस्य **धृतिः** या; **सा तामसी मता**॥  
-गुण-भेदेन क्रियाणां कारकाणां च त्रिविधो भेदः उक्तः।  
-अथ इदानीं फलस्य सुखस्य त्रिविधो भेदः उच्यते --,
-</details>
+धारयत्य् एव **दुर्मेधाः** कुत्सितम् एधाः पुरुषः यः; तस्य **धृतिः** या; **सा तामसी मता**॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.35॥ --,**यया स्वप्नं** निद्रां **भयं** त्रासं **शोकं विषादं** विषण्णतां **मदं** विषयसेवाम् आत्मनः बहुमन्यमानः मत्त इव मदम् **एव च** मनसि नित्यमेव कर्तव्यरूपतया कुर्वन् न **विमुञ्चति** धारयत्येव **दुर्मेधाः** कुत्सितमेधाः पुरुषः यः; तस्य **धृतिः** या; **सा तामसी मता**॥ गुणभेदेन क्रियाणां कारकाणां च त्रिविधो भेदः उक्तः। अथ इदानीं फलस्य सुखस्य त्रिविधो भेदः उच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.35 That firmness is mata, considered to be; tamasi, born of tamas;
-yaya, due to which; durmedha, a person with a corrupt intellect; na
-vimuncati, does not give up-indeed, holds fast to; svapnam, sleep;
-bhayam, fear; sokam, sorrow; visadam, despondency; eva ca, as also;
-madam, sensuality, enjoyment of objects-mentally holding these as things
-that must always be resorted to, considering them to be greatly
-important to himself, like a drunkard thinking of wine. The threefold
-division of action as also of agents according to the differences of the
-gunas has been stated. After that, now is being stated the threefold
-division of results and happiness:
+18.35 That firmness is mata, considered to be; tamasi, born of tamas; yaya, due to which; durmedha, a person with a corrupt intellect; na vimuncati, does not give up-indeed, holds fast to; svapnam, sleep; bhayam, fear; sokam, sorrow; visadam, despondency; eva ca, as also; madam, sensuality, enjoyment of objects-mentally holding these as things that must always be resorted to, considering them to be greatly important to himself, like a drunkard thinking of wine. The threefold division of action as also of agents according to the differences of the gunas has been stated.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.35॥ जिस धृतिके द्वारा मनुष्य स्वप्न -- निद्रा; भय -- त्रास; शोक --
-दुःख और मदको नहीं छोड़ता। अर्थात् विषयसेवनको ही अपने लिये बहुत बड़ा
-पुरुषार्थ मानकर उन्मत्तकी भाँति मदको ही मनमें सदा कर्तव्यरूपसे समझता हुआ
-जो कुत्सित बुद्धिवाला मनुष्य इन सबको नहीं छोड़ता। यानी धारण ही किये रहता
-है। उसकी जो धृति है; वह तामसी मानी गयी है।
+॥18.35॥ जिस धृतिके द्वारा मनुष्य स्वप्न -- निद्रा; भय -- त्रास; शोक -- दुःख और मदको नहीं छोड़ता। अर्थात् विषयसेवनको ही अपने लिये बहुत बड़ा पुरुषार्थ मानकर उन्मत्तकी भाँति मदको ही मनमें सदा कर्तव्यरूपसे समझता हुआ जो कुत्सित बुद्धिवाला मनुष्य इन सबको नहीं छोड़ता।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.35॥ तामसीं धृतिं व्याचष्टे -- **ययेति।** शोकं प्रिय-वियोग-निमित्तं
-संतापम्।  
-विषण्णतामिन्द्रियाणां ग्लानिम्।  
-विषय-सेवा
-कुमार्ग-प्रवृत्तेर् उपलक्षणमुक्तं; स्वप्नादि-मदान्तं सर्वम् एव कर्तव्यतय् आत्मनो
-बहु मन्यमानो मनसि नित्यम् एव कुर्वन्दुर्मेधा न विमुञ्चति किंतु
-धारयत्य् एवेति योजना।
+॥18.35॥ तामसीं धृतिं व्याचष्टे -- **ययेति।** शोकं प्रिय-वियोग-निमित्तं संतापम्। विषण्णतामिन्द्रियाणां ग्लानिम्। विषय-सेवा कुमार्ग-प्रवृत्तेर् उपलक्षणमुक्तं; स्वप्नादि-मदान्तं सर्वम् एव कर्तव्यतय् आत्मनो बहु मन्यमानो मनसि नित्यम् एव कुर्वन्दुर्मेधा न विमुञ्चति किंतु धारयत्य् एवेति योजना।
+
+</details>
+
+</details>
+
+  
+गुण-भेदेन क्रियाणां कारकाणां च त्रिविधो भेदः उक्तः।   
+अथ इदानीं फलस्य सुखस्य त्रिविधो भेदः उच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After that, now is being stated the threefold division of results and happiness:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यानी धारण ही किये रहता है। उसकी जो धृति है; वह तामसी मानी गयी है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -124,5 +124,4 @@ That with which a stupid man does not give up sleep, fear, grief, depression and
 हे पार्थ ! आत्मानात्म-विवेक-वैकल्येन दुष्टा मेधा यस्य स यो ऽयं दुर्मेधाः पुरुषो यया धृत्या स्वप्नं निद्रां भयं त्रासं शोकं विषण्णतां सर्व-प्रकारेण मत्तुल्यः को ऽपि नास्तीति  
 मदम् एव च कदा ऽपि न विमुञ्चति, तस्य सा धृतिः तामसी स्मृतेत्यर्थः ।  
 सुखस्यापि त्रैविध्यं प्रतिजानीते—
-</details>
 </details>

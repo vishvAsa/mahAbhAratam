@@ -8,45 +8,29 @@ title = "15 यस्मान्नोद्विजते लोको"
 न संक्षुभ्यति **लोकः;** तथा **लोकात्** न **उद्विजते च यः; हर्षामर्ष-भयोद्वेगैः** हर्षश् च अमर्षश् च भयं च उद्वेगश् च तैः हर्षामर्षभयोद्वेगैः **मुक्तः** हर्षः प्रिय-लाभे अन्तःकरणस्य उत्कर्षः  
 रोमाञ्चनाश्रुपातादि-लिङ्गः; अमर्षः असहिष्णुता; भयं त्रासः  
 उद्वेगः उद्विग्नता; तैः मुक्तः **यः स च मे प्रियः**॥
-</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.15॥ --,**यस्मात्** संन्यासिनः **न उद्विजते** न उद्वेगं गच्छति न संतप्यते न संक्षुभ्यति **लोकः;** तथा **लोकात्** न **उद्विजते च यः; हर्षामर्षभयोद्वेगैः** हर्षश्च अमर्षश्च भयं च उद्वेगश्च तैः हर्षामर्षभयोद्वेगैः **मुक्तः** हर्षः प्रियलाभे अन्तःकरणस्य उत्कर्षः रोमाञ्चनाश्रुपातादिलिङ्गः; अमर्षः असहिष्णुता; भयं त्रासः उद्वेगः उद्विग्नता; तैः मुक्तः **यः स च मे प्रियः**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.15 Sah ca, he too; yasmat, owing to whom owing to which monk; lokah,
-the world; na udvijate, is not disturbed, not afflicted, not agitated;
-so also, yah na udvijate, he who is not disturbed; lokat, by the world;
-muktah, who is free; harsa-amarsa-bhaya-udvegaih, from joy, impatience,
-fear and anxiety;-harsa is elation of the mind on aciring a thing dear
-to oneself, and is manifested as horripillation, shedding of tears,
-etc.; amarsa is non-forbearance; bhaya is fright; udvega is distress; he
-who is free from them-, is priyah, dear; me, to Me.
+12.15 Sah ca, he too; yasmat, owing to whom owing to which monk; lokah, the world; na udvijate, is not disturbed, not afflicted, not agitated; so also, yah na udvijate, he who is not disturbed; lokat, by the world; muktah, who is free; harsa-amarsa-bhaya-udvegaih, from joy, impatience, fear and anxiety;-harsa is elation of the mind on aciring a thing dear to oneself, and is manifested as horripillation, shedding of tears, etc.; amarsa is non-forbearance; bhaya is fright; udvega is distress; he who is free from them-, is priyah, dear; me, to Me.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.15॥ जिस संन्यासीसे संसार उद्वेगको प्राप्त नहीं होता अर्थात् संतप्त
--- क्षुब्ध नहीं होता और जो स्वयं भी संसारसे उद्वेगयुक्त नहीं होता। जो
-हर्ष; अमर्ष; भय और उद्वेगसे रहित है -- प्रिय वस्तुके लाभसे अन्तःकरणमें
-जो उत्साह होता है; रोमाञ्च और अश्रुपात आदि जिसके चिह्न हैं उसका नाम हर्ष
-है; असहिष्णुताको अमर्ष कहते हैं; त्रासका नाम भय है और उद्विग्नता ही
-उद्वेग है इन सबसे जो मुक्त है वह मेरा प्यारा है।
+॥12.15॥ जिस संन्यासीसे संसार उद्वेगको प्राप्त नहीं होता अर्थात् संतप्त -- क्षुब्ध नहीं होता और जो स्वयं भी संसारसे उद्वेगयुक्त नहीं होता। जो हर्ष; अमर्ष; भय और उद्वेगसे रहित है -- प्रिय वस्तुके लाभसे अन्तःकरणमें जो उत्साह होता है; रोमाञ्च और अश्रुपात आदि जिसके चिह्न हैं उसका नाम हर्ष है; असहिष्णुताको अमर्ष कहते हैं; त्रासका नाम भय है और उद्विग्नता ही उद्वेग है इन सबसे जो मुक्त है वह मेरा प्यारा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.15॥ उद्वेगादि-राहित्यम् अपि ज्ञानवतो विशेषणमित्याह -- **यस्माद् इति।** न
-केवलम् उद्वेगं प्रत्यपादानत्वम् एव संन्यासिनो ऽनुपपन्नं किंतु
-तत्-कर्तृत्वम् अपीत्याह -- **तथेति।** असहिष्णुता परकीय-प्रकर्षस्येति शेषः।
-त्रासस्तस्करादि-दर्शनाधीनः।  
-उद्विग्नत्वमचेतनाच्चेतनाधीनस्य
-लोकाद् अगतित्वाद् इति यावत्।
+॥12.15॥ उद्वेगादि-राहित्यम् अपि ज्ञानवतो विशेषणमित्याह -- **यस्माद् इति।** न केवलम् उद्वेगं प्रत्यपादानत्वम् एव संन्यासिनो ऽनुपपन्नं किंतु तत्-कर्तृत्वम् अपीत्याह -- **तथेति।** असहिष्णुता परकीय-प्रकर्षस्येति शेषः। त्रासस्तस्करादि-दर्शनाधीनः। उद्विग्नत्वमचेतनाच्चेतनाधीनस्य लोकाद् अगतित्वाद् इति यावत्।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -153,5 +137,4 @@ He by whom the world is not afflicted and who is not afflicted by the world, who
 रोमाञ्चादि-लिङ्गो हर्षश् च तद् अलाभे पर-श्रेयस्य सहिष्णुता अमर्षश् च द्वैत-दर्शन-जं भयं त्रासश् च उद्वेगः सदा विक्षिप्त-चित्तता च, तैः हर्षामर्ष-भयोद्वेगैः  
 मुक्तो भवति, स च ब्रह्मात्मनिष्ठो मे प्रियः ।  
 निरपेक्षत्वादिकम् अपि ज्ञानिनो लक्षणमित्याह—
-</details>
 </details>

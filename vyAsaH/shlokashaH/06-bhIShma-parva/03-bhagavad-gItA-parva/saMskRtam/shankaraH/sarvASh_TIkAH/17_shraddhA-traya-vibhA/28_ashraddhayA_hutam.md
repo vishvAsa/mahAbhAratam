@@ -7,73 +7,45 @@ title = "28 अश्रद्धया हुतम्"
 ॥17.28॥ --,**अश्रद्धया हुतं** हवनं कृतम्; अश्रद्धया **दत्तं** ब्राह्मणेभ्यः;  
 अश्रद्धया **तपः तप्तम्** अनुष्ठितम्; तथा अश्रद्धयैव **कृतं यत्** स्तुति-नमस्-कारादि;  
 तत् सर्वम् **असत् इति उच्यते;** मत्-प्राप्ति-साधनमार्गबाह्यत्वात् **पार्थ।  
-न च तत्** बहुलायासम् अपि **प्रेत्य** फलाय **नो** अपि इहार्थम्; साधुभिः निन्दितत्वात् इति॥  
-इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
-  
-सप्तदशो ऽध्यायः॥
-</details>
+न च तत्** बहुलायासम् अपि **प्रेत्य** फलाय **नो** अपि इहार्थम्; साधुभिः निन्दितत्वात् इति॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.28॥ --,**अश्रद्धया हुतं** हवनं कृतम्; अश्रद्धया **दत्तं** ब्राह्मणेभ्यः; अश्रद्धया **तपः तप्तम्** अनुष्ठितम्; तथा अश्रद्धयैव **कृतं यत्** स्तुतिनमस्कारादि; तत् सर्वम् **असत् इति उच्यते;** मत्प्राप्तिसाधनमार्गबाह्यत्वात् **पार्थ। न च तत्** बहुलायासमपि **प्रेत्य** फलाय **नो** अपि इहार्थम्; साधुभिः निन्दितत्वात् इति॥ इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य,श्रीमच्छंकरभगवतः कृतौ श्रीमद्भगवद्गीताभाष्ये  
-  
-सप्तदशोऽध्यायः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.28 O son of Prtha, whatever is hutam, offered in sacrifice, poured as
-oblation; and dattam, given in charity to Brahmanas,without faith;
-whatever tapah, austerity; is taptam, performed without faith; so also,
-whatever is krtam, done without faith, e.g. praise, salutation, etc.;
-all that ucyate, is said to be; asat iti, of no avail, since it is
-outside th course of discipline leading to Me. Ca, and, although
-involving great effort; na ca tat, it is of no conseence; pretya, after
-death, for producing (some) result; na, nor even for any result; iha,
-because it is condemned by the wise. \[Thus it is established in this
-chapter that, among persons who are not at all versed in the scriptures,
-but are possessed of (either of the) three characterisitcs of sattva,
-(rajas) etc., only those shall attain to Liberation who steadfastly
-resort to sattva alone by partaking of sattvika food, (performing
-sattvika) sacrifices) etc. to te exclusion of rajasika and tamasika food
-etc., who destroy any defect that might arise in sacrifice etc. by
-uttering the names of Brahman, who have fully purified their intellect,
-and who have attained to the realization of Truth arising from one's
-being endowed with such disciplines as hearing and and thinking
-(sravana, manana) of, and meditation (nididhyasana) on Brahman.\]
+17.28 O son of Prtha, whatever is hutam, offered in sacrifice, poured as oblation; and dattam, given in charity to Brahmanas,without faith; whatever tapah, austerity; is taptam, performed without faith; so also, whatever is krtam, done without faith, e.g. praise, salutation, etc.; all that ucyate, is said to be; asat iti, of no avail, since it is outside th course of discipline leading to Me. Ca, and, although involving great effort; na ca tat, it is of no conseence; pretya, after death, for producing (some) result; na, nor even for any result; iha, because it is condemned by the wise. \[Thus it is established in this chapter that, among persons who are not at all versed in the scriptures, but are possessed of (either of the) three characterisitcs of sattva, (rajas) etc., only those shall attain to Liberation who steadfastly resort to sattva alone by partaking of sattvika food, (performing sattvika) sacrifices) etc. to te exclusion of rajasika and tamasika food etc., who destroy any defect that might arise in sacrifice etc. by uttering the names of Brahman, who have fully purified their intellect, and who have attained to the realization of Truth arising from one's being endowed with such disciplines as hearing and and thinking (sravana, manana) of, and meditation (nididhyasana) on Brahman.\]
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.28॥ क्योंकि सभी जगह श्रद्धाकी प्रधानतासे ही सब कुछ किया जाता है;
-इसलिये --, बिना श्रद्धाके किया हुआ हवन; बिना श्रद्धाके ब्राह्मणोंको दिया
-हुआ दान; तपा हुआ तप तथा और भी जो कुछ बिना श्रद्धाके किया हुआ स्तुति --
-नमस्कारादि कर्म है वह सब; हे पार्थ मेरी प्राप्तिके साधनमार्गसे बाह्य
-होनेके कारण असत् है; ऐसा कहा जाता है। क्योंकि वह बहुत परिश्रमयुक्त
-होनेपर भी साधु पुरुषोंद्वारा निन्दित होनेके कारण न तो मरनेके पश्चात् फल
-देनेवाला होता है और न इस लोकमें ही सुखदायक होता है।
+॥17.28॥ क्योंकि सभी जगह श्रद्धाकी प्रधानतासे ही सब कुछ किया जाता है; इसलिये --, बिना श्रद्धाके किया हुआ हवन; बिना श्रद्धाके ब्राह्मणोंको दिया हुआ दान; तपा हुआ तप तथा और भी जो कुछ बिना श्रद्धाके किया हुआ स्तुति -- नमस्कारादि कर्म है वह सब; हे पार्थ मेरी प्राप्तिके साधनमार्गसे बाह्य होनेके कारण असत् है; ऐसा कहा जाता है। क्योंकि वह बहुत परिश्रमयुक्त होनेपर भी साधु पुरुषोंद्वारा निन्दित होनेके कारण न तो मरनेके पश्चात् फल देनेवाला होता है और न इस लोकमें ही सुखदायक होता है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.28॥ अश्रद्धान्वितस्यापि कर्मणो नामत्रयोच्चारणादवैगुण्ये
-श्रद्धाप्राधान्यं न स्याद् इत्याशङ्क्याह -- **तत्र चेति।** सप्तमीभ्यां
-प्रकृतं यज्ञादि गृह्यते सर्वं यज्ञादि सगुणम् इति शेषः।  
-तस्यासत्त्वं साधयति
--- **मत्-प्राप्तीति।** ऐहिकामुष्मिकं वा फलम् अश्रद्धितेनापि कर्मणा
-संपत्स्यते कुतोऽस्यासत्त्वमित्याशङ्क्याह -- **न चेति।**
-तस्योभय-विध-फला-हेतुत्वे हेतुम् आह -- **साधुभिर् इति।** निन्दन्ति हि साधवः
-श्रद्धारहितं कर्मातो नैतदुभय-फलौपयिकमित्यर्थः।  
-तद् अनेन शास्त्रानभिज्ञानम् अपि
-श्रद्धावतां श्रद्धया सात्त्विकत्वादित्रैविध्य-भाजां
-राजस-ताम-साहारादि-त्यागेन सात्त्विकाहारादि-सेवया सत्त्वैक-शरणानां प्राप्तम् अपि
-यज्ञादि-वैगुण्यं ब्रह्म-नाम-निर्देशेन,परिहरतां परिशुद्ध-बुद्धीनां
-श्रवणादि-सामग्री-संजात–तत्त्व–साक्षात्-कारवतां मोक्षोपपत्तिर् इति स्थितम्।  
-इति
-श्रीमत्-परम-हंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ
-सप्तदशो ऽध्यायः॥17॥
+॥17.28॥ अश्रद्धान्वितस्यापि कर्मणो नामत्रयोच्चारणादवैगुण्ये श्रद्धाप्राधान्यं न स्याद् इत्याशङ्क्याह -- **तत्र चेति।** सप्तमीभ्यां प्रकृतं यज्ञादि गृह्यते सर्वं यज्ञादि सगुणम् इति शेषः। तस्यासत्त्वं साधयति -- **मत्-प्राप्तीति।** ऐहिकामुष्मिकं वा फलम् अश्रद्धितेनापि कर्मणा संपत्स्यते कुतोऽस्यासत्त्वमित्याशङ्क्याह -- **न चेति।** तस्योभय-विध-फला-हेतुत्वे हेतुम् आह -- **साधुभिर् इति।** निन्दन्ति हि साधवः श्रद्धारहितं कर्मातो नैतदुभय-फलौपयिकमित्यर्थः। तद् अनेन शास्त्रानभिज्ञानम् अपि श्रद्धावतां श्रद्धया सात्त्विकत्वादित्रैविध्य-भाजां राजस-ताम-साहारादि-त्यागेन सात्त्विकाहारादि-सेवया सत्त्वैक-शरणानां प्राप्तम् अपि यज्ञादि-वैगुण्यं ब्रह्म-नाम-निर्देशेन,परिहरतां परिशुद्ध-बुद्धीनां श्रवणादि-सामग्री-संजात–तत्त्व–साक्षात्-कारवतां मोक्षोपपत्तिर् इति स्थितम्।
+
+</details>
+
+</details>
+
+  
+इति श्रीमत्-परमहंस-परिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्-पूज्य-पाद-शिष्यस्य,श्रीमच्छंकर-भगवतः कृतौ श्रीमद्-भगवद्-गीताभाष्ये  
+  
+सप्तदशो ऽध्यायः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इति श्रीमत्-परम-हंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ सप्तदशो ऽध्यायः॥17॥
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -218,5 +190,4 @@ Whatever is sacrificed, given, or done, and whatever austerity is practised, wit
 कर्म-फल-मात्र-त्यागतः कर्मानुष्ठानम् उक्तम् ।  
 न हि मिथो विरुद्धं सर्वज्ञो भगवानुपदिशेत् ।  
 अतः कर्म-संन्यास-कर्म-फल-त्यागयोर् अविरोधं बुभुत्सुरर्जुन उवाच—
-</details>
 </details>

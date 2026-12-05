@@ -4,68 +4,81 @@ title = "67 इन्द्रियाणां हि"
 
 <details><summary>शङ्करः</summary>
 
-॥2.67॥  
+॥2.67॥   
   
 **इन्द्रियाणां हि** यस्मात् **चरतां** स्वस्व-विषयेषु प्रवर्तमानानां **यत् मनः अनुविधीयते** अनुप्रवर्तते **  
-तत्** इन्द्रिय-विषय-विकल्पनेन प्रवृत्तं मनः **अस्य** यतेः **हरति प्रज्ञाम्** आत्मानात्म-विवेकजां नाशयति।  
-कथम् **वायुः नावम् इव अम्भसि** उदके जिगमिषतां मार्गाद् उद्धृत्य उन्मार्गे  
-यथा वायुः नावं प्रवर्तयति एवम् आत्म-विषयां प्रज्ञां हृत्वा मनो विषय-विषयां करोति॥  
-यततो हि इत्य् उपन्यस्तस्यार्थस्य अनेकधा उपपत्तिम् उक्त्वा  
-तं चार्थम् उपपाद्य उपसंहरति
-</details>
+तत्** इन्द्रिय-विषय-विकल्पनेन प्रवृत्तं मनः **अस्य** यतेः **हरति प्रज्ञाम्** आत्मानात्म-विवेकजां नाशयति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.67॥  
-  
-**इन्द्रियाणां हि** यस्मात् **चरतां** स्वस्वविषयेषु प्रवर्तमानानां **यत् मनः अनुविधीयते** अनुप्रवर्तते **तत्** इन्द्रियविषयविकल्पनेन प्रवृत्तं मनः **अस्य** यतेः **हरति प्रज्ञाम्** आत्मानात्मविवेकजां नाशयति। कथम् **वायुः नावमिव अम्भसि** उदके जिगमिषतां मार्गादुद्धृत्य उन्मार्गे यथा वायुः नावं प्रवर्तयति एवमात्मविषयां प्रज्ञां हृत्वा मनो विषयविषयां करोति॥  
-यततो हि इत्युपन्यस्तस्यार्थस्य अनेकधा उपपत्तिमुक्त्वा तं चार्थमुपपाद्य उपसंहरति
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.67 Hi, for; yat manah, the mind which; anu-vidhiyate, follows in the
-wake of; caratam, the wandering; indriyani, senses that are tending
-towards their respective objects; tat, that, the mind engaged in
-thinking \[Perceiving objects like sound etc. in their respective
-varieties.\] of the objects of the senses; harati, carries away,
-destroys; asya, his, the sannyasin's; prajnam, wisdom born from the
-discrimination between the Self and the not-Self. How; Iva, like; vayuh,
-the wind; diverting a navam, boat; ambhasi, on the waters. As wind, by
-diverting a boat on the waters from its intended course, drives it along
-a wrong course, similarly the mind, by diverting the wisdom from the
-pursuit of the Self, makes it engage in objects. After having stated
-variously the reasons for the idea conveyed through the verse, 'For, O
-son of Kunti,' etc. (60), and having established that very idea, the
-Lord concludes thus:
+2.67 Hi, for; yat manah, the mind which; anu-vidhiyate, follows in the wake of; caratam, the wandering; indriyani, senses that are tending towards their respective objects; tat, that, the mind engaged in thinking \[Perceiving objects like sound etc. in their respective varieties.\] of the objects of the senses; harati, carries away, destroys; asya, his, the sannyasin's; prajnam, wisdom born from the discrimination between the Self and the not-Self.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.67॥ अयुक्त पुरुषमें बुद्धि क्यों नहीं होती इसपर कहते हैं  
-  
-क्योंकि अपनेअपने विषयमें विचरनेवाली अर्थात् विषयोंमें प्रवृत्त हुई
-इन्द्रियोंमेंसे जिसके पीछेपीछे यह मन जाता है विषयोंमें प्रवृत्त होता है
-वह उस इन्द्रियके विषयको विभागपूर्वक ग्रहण करनेमें लगा हुआ मन इस साधककी
-आत्मअनात्मसम्बन्धी विवेकज्ञानसे उत्पन्न हुई बुद्धिको हर लेता है अर्थात्
-नष्ट कर देता है।  
-कैसे जैसे जलमें नौकाको वायु हर लेता है वैसे ही अर्थात् जैसे जलमें चलनेकी
-इच्छावाले पुरुषोंकी नौकाको वायु गन्तव्य मार्गसे हटाकर उल्टे मार्गपर ले
-जाता है वैसे ही यह मन आत्मविषयक बुद्धिको विचलित करके विषयविषयक बना देता
-है।
+॥2.67॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.67॥ आकाङ्क्षाद् वारा श्लोकान्तरमुत्थापयति **अयुक्तस्येति।**
-विक्षिप्त-चेतसो भावनाभावे साक्षात्-कार-लक्षणा बुद्धिर् न भवतीति हेत्वन्तरेण
-साधयति **इन्द्रियाणाम् इति।** यत्-पदोपात्तं मनस् तत्-पदेनापि गृह्यते।
-इन्द्रियाणां श्रोत्रादीनां विषयाः शब्दादयस्तेषां विकल्पनं मिथो विभज्य
-ग्रहणं तेनेति यावत्।  
-दृष्टान्तं व्याकरोति **उदक** **इति।** करोति
-यस्मात्तस्मादयुक्तस्य नोत्पद्यते बुद्धिर् इति योजना।
+॥2.67॥ आकाङ्क्षाद् वारा श्लोकान्तरमुत्थापयति **अयुक्तस्येति।** विक्षिप्त-चेतसो भावनाभावे साक्षात्-कार-लक्षणा बुद्धिर् न भवतीति हेत्वन्तरेण साधयति **इन्द्रियाणाम् इति।** यत्-पदोपात्तं मनस् तत्-पदेनापि गृह्यते। इन्द्रियाणां श्रोत्रादीनां विषयाः शब्दादयस्तेषां विकल्पनं मिथो विभज्य ग्रहणं तेनेति यावत्।
+
+</details>
+
+</details>
+
+  
+कथम् **वायुः नावम् इव अम्भसि** उदके जिगमिषतां मार्गाद् उद्धृत्य उन्मार्गे  
+यथा वायुः नावं प्रवर्तयति एवम् आत्म-विषयां प्रज्ञां हृत्वा मनो विषय-विषयां करोति॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+How; Iva, like; vayuh, the wind; diverting a navam, boat; ambhasi, on the waters. As wind, by diverting a boat on the waters from its intended course, drives it along a wrong course, similarly the mind, by diverting the wisdom from the pursuit of the Self, makes it engage in objects.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अयुक्त पुरुषमें बुद्धि क्यों नहीं होती इसपर कहते हैं  
+  
+क्योंकि अपनेअपने विषयमें विचरनेवाली अर्थात् विषयोंमें प्रवृत्त हुई इन्द्रियोंमेंसे जिसके पीछेपीछे यह मन जाता है विषयोंमें प्रवृत्त होता है वह उस इन्द्रियके विषयको विभागपूर्वक ग्रहण करनेमें लगा हुआ मन इस साधककी आत्मअनात्मसम्बन्धी विवेकज्ञानसे उत्पन्न हुई बुद्धिको हर लेता है अर्थात् नष्ट कर देता है।
+
+</details>
+
+</details>
+
+  
+यततो हि इत्य् उपन्यस्तस्यार्थस्य अनेकधा उपपत्तिम् उक्त्वा  
+तं चार्थम् उपपाद्य उपसंहरति
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+After having stated variously the reasons for the idea conveyed through the verse, 'For, O son of Kunti,' etc. (60), and having established that very idea, the Lord concludes thus:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कैसे जैसे जलमें नौकाको वायु हर लेता है वैसे ही अर्थात् जैसे जलमें चलनेकी इच्छावाले पुरुषोंकी नौकाको वायु गन्तव्य मार्गसे हटाकर उल्टे मार्गपर ले जाता है वैसे ही यह मन आत्मविषयक बुद्धिको विचलित करके विषयविषयक बना देता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृष्टान्तं व्याकरोति **उदक** **इति।** करोति यस्मात्तस्मादयुक्तस्य नोत्पद्यते बुद्धिर् इति योजना।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -188,5 +201,4 @@ For, the mind which yields to the roving senses carries away his knowledge, as t
 उत्तरणस्य प्रवेशानुविधायित्वात्  
 तथाऽपि न तदर्थं हठाद् विषयोन्मुखेन भवितव्यम्।  
 किंत्वे तावत्-काल-पर्यन्तं यावान् विषयोपभोगो जातस्तावानेव तत्र पर्याप्तो भवति)॥६७॥
-</details>
 </details>

@@ -5,43 +5,49 @@ title = "09 कट्वम्ललवणात्युष्णतीक्�
 <details><summary>शङ्करः</summary>
 
 ॥17.9॥ --,**कट्वम्ललवणात्युष्णतीक्ष्ण-रूक्ष-विदाहिनः** इत्य्-अत्र  
-अतिशब्दः कट्वादिषु सर्वत्र योज्यः; अतिकटुः अतितीक्ष्णः इत्य्-एवम्।  
-कटुश् च अम्लश् च लवणश् च अत्युष्णश् च तीक्ष्णश् च रूक्षश् च विदाही च ते **आहाराः राजसस्य इष्टाः; दुःख-शोकामय-प्रदाः** दुःखं च शोकं च आमयं च प्रयच्छन्तीति दुःख-शोकामय-प्रदाः॥
-</details>
+अतिशब्दः कट्वादिषु सर्वत्र योज्यः; अतिकटुः अतितीक्ष्णः इत्य्-एवम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥17.9॥ --,**कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः** इत्यत्र अतिशब्दः कट्वादिषु सर्वत्र योज्यः; अतिकटुः अतितीक्ष्णः इत्येवम्। कटुश्च अम्लश्च लवणश्च अत्युष्णश्च तीक्ष्णश्च रूक्षश्च विदाही च ते **आहाराः राजसस्य इष्टाः; दुःखशोकामयप्रदाः** दुःखं च शोकं च आमयं च प्रयच्छन्तीति दुःखशोकामयप्रदाः॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-17.9 Foods that are katu-amla-lavana-atyusna-tiksna-ruksa-vidahinah,
-bitter, sour, salty, very hot (-'very' is to be connected with all, viz
-bitter etc.; that is very bitter, very sour, and so on-), pungent, dry
-\[Without fat.\] and burning; and duhkha-soka-amaya-pradah, which
-produce pain, sorrow and disease; \[Pain, immediate suffering; sorrow,
-grief arising from not having that desired food.\] are rajasasyaistah,
-dear to one having rajas.
+17.9 Foods that are katu-amla-lavana-atyusna-tiksna-ruksa-vidahinah, bitter, sour, salty, very hot (-'very' is to be connected with all, viz bitter etc.; that is very bitter, very sour, and so on-), pungent, dry \[Without fat.\] and burning; and duhkha-soka-amaya-pradah, which produce pain, sorrow and disease; \[Pain, immediate suffering; sorrow, grief arising from not having that desired food.\] are rajasasyaistah, dear to one having rajas.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.9॥ कड़वे; खट्टे; लवणयुक्त; आति उष्ण; तीक्ष्ण; रूखे और दाहकारक; एवं
-दुःख; चिन्ता और रोगोंको उत्पन्न करनेवाले अर्थात् जो दुःख; शोक और रोगोंको
-उत्पन्न करते हों; ऐसे आहार राजस पुरुषको प्रिय होते हैं। यहाँ अति शब्द
-सबके साथ जो़ड़ना चाहिये; जैसे अति कड़वे; अत्यन्त खट्टे; अति तीक्ष्ण
-इत्यादि।
+॥17.9॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.9॥ राजस-प्रीति-विषयम् आहार-विशेषं दर्शयति -- **कट्विति।** कटुस्तिक्तः
-कटुकस्य तीक्ष्ण-शब्देनोक्तत्वात्; रूक्षो विस्नेहः; विदाही संतापकः।
-अतिशब्दस्य सर्वत्र योजनमेवाभिनयति -- **अतिकटुर् इति।** दुःखं तात्कालिकी
-पीडा; इष्ट-वियोग-जं दुःखं शोकः; आमयो रोगः।
+॥17.9॥ राजस-प्रीति-विषयम् आहार-विशेषं दर्शयति -- **कट्विति।**
+
+</details>
+
+</details>
+
+  
+कटुश् च अम्लश् च लवणश् च अत्युष्णश् च तीक्ष्णश् च रूक्षश् च विदाही च ते **आहाराः राजसस्य इष्टाः; दुःख-शोकामय-प्रदाः** दुःखं च शोकं च आमयं च प्रयच्छन्तीति दुःख-शोकामय-प्रदाः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कड़वे; खट्टे; लवणयुक्त; आति उष्ण; तीक्ष्ण; रूखे और दाहकारक; एवं दुःख; चिन्ता और रोगोंको उत्पन्न करनेवाले अर्थात् जो दुःख; शोक और रोगोंको उत्पन्न करते हों; ऐसे आहार राजस पुरुषको प्रिय होते हैं। यहाँ अति शब्द सबके साथ जो़ड़ना चाहिये; जैसे अति कड़वे; अत्यन्त खट्टे; अति तीक्ष्ण इत्यादि।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कटुस्तिक्तः कटुकस्य तीक्ष्ण-शब्देनोक्तत्वात्; रूक्षो विस्नेहः; विदाही संतापकः। अतिशब्दस्य सर्वत्र योजनमेवाभिनयति -- **अतिकटुर् इति।** दुःखं तात्कालिकी पीडा; इष्ट-वियोग-जं दुःखं शोकः; आमयो रोगः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -128,5 +134,4 @@ The foods that are bitter, sour, saline, excessively hot, pungent, dry and burni
 तात्कालिक-हृदय-संतापादि दुःखम्, पश्चाद्भावि दौर्मनस्यं शोकः,  
 व्याधिर् आमयः, तान्प्रयच्छन्तीति दुःख-शोकामय-प्रदाः सात्त्विक-प्रकृतिम् इच्छता परित्याज्या इत्य् अर्थः ।  
 तामस-प्रकृति-भोज्यम् आहार-विशेषं दर्शयति—
-</details>
 </details>

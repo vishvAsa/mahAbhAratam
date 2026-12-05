@@ -4,38 +4,42 @@ title = "18 समः शत्रौ"
 
 <details><summary>शङ्करः</summary>
 
-॥12.18॥ --,**समः शत्रौ च मित्रे च; तथा मानापमानयोः** पूजापरिभवयोः; **शीतोष्णसुखदुःखेषु समः;** सर्वत्र च सङ्गविवर्जितः॥ किञ्च --,
-</details>
+॥12.18॥ --,**समः शत्रौ च मित्रे च; तथा मानापमानयोः** पूजापरिभवयोः; **शीतोष्णसुखदुःखेषु समः;** सर्वत्र च सङ्गविवर्जितः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥12.18॥ --,**समः शत्रौ च मित्रे च; तथा मानापमानयोः** पूजापरिभवयोः; **शीतोष्णसुखदुःखेषु समः;** सर्वत्र च सङ्गविवर्जितः॥ किञ्च --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-12.18 Samah, who is the same; satrau ca mitre, towards friend and foe;
-ca tatha, and so also; mana-apamanayoh, in honour and dishonour, in
-adoration and humiliation; who is the same sita-usna-sukha-duhkhesu,
-under cold, heat, happiness and sorrow; and sanga-vivar-jitah, free from
-attachment to everything; Moreover,
+12.18 Samah, who is the same; satrau ca mitre, towards friend and foe; ca tatha, and so also; mana-apamanayoh, in honour and dishonour, in adoration and humiliation; who is the same sita-usna-sukha-duhkhesu, under cold, heat, happiness and sorrow; and sanga-vivar-jitah, free from attachment to everything; Moreover,
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.18॥ जो शत्रुमित्रमें और मानापमानमें अर्थात् सत्कार और तिरस्कारमें
-समान रहता है एवं शीतउष्ण और सुखदुःखमें भी समभाववाला है तथा सर्वत्र
-आसक्तिसे रहित हो चुका है।
+॥12.18॥ जो शत्रुमित्रमें और मानापमानमें अर्थात् सत्कार और तिरस्कारमें समान रहता है एवं शीतउष्ण और सुखदुःखमें भी समभाववाला है तथा सर्वत्र आसक्तिसे रहित हो चुका है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.18॥**सम इति।** अद्वेष्टेत्यादिना द्वेषादि-विशेषाभाव उक्तः; संप्रति
-सर्वत्रैवाविकृत-चित्तत्वमुच्यते।  
-सर्वत्र चेतने स्त्रयाद् आवचेतने च
-चन्दनाद् आवित्यर्थः।
+॥12.18॥ **सम इति।**
+
+</details>
+
+</details>
+
+किञ्च --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अद्वेष्टेत्यादिना द्वेषादि-विशेषाभाव उक्तः; संप्रति सर्वत्रैवाविकृत-चित्तत्वमुच्यते। सर्वत्र चेतने स्त्रयाद् आवचेतने च चन्दनाद् आवित्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -160,5 +164,4 @@ He who is the same to foe and friend, and also in honor and dishonor; who is the
 यः स्वात्मातिरिक्तवस्तुनि जात्व् अपि न रमत इति नरो ज्ञानी ।  
 स हि मे प्रियो भक्तिमान् ।  
 निष्कल-ब्रह्म-भक्ति-निष्ठानां संन्यासिनामद्वेष्टेत्यादिना धर्म-पूगो यः प्रपञ्चितस्तमुपसंहरति—
-</details>
 </details>

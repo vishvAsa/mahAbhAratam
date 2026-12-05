@@ -6,46 +6,50 @@ title = "46 तपस्विभ्योऽधिको योगी"
 
 यस्माद् एवं तस्मात् -
 
-॥6.46॥ **तपस्विभ्यः अधिकः योगी ज्ञानिभ्यो ऽपि** ज्ञानम् अत्र शास्त्रार्थ-पाण्डित्यम् तद्वद्भ्यो ऽपि **मतः** ज्ञातः **अधिकः** श्रेष्ठः इति।  
-**कर्मिभ्यः** अग्निहोत्रादि कर्म तद्वद्भ्यः **अधिकः योगी** विशिष्टः  
-यस्मात् **तस्मात् योगी भव अर्जुन**॥
-</details>
+॥6.46॥ **तपस्विभ्यः अधिकः योगी ज्ञानिभ्यो ऽपि** ज्ञानम् अत्र शास्त्रार्थ-पाण्डित्यम् तद्वद्भ्यो ऽपि **मतः** ज्ञातः **अधिकः** श्रेष्ठः इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-यस्मादेवं तस्मात् -
-
-॥6.46॥ **तपस्विभ्यः अधिकः योगी ज्ञानिभ्योऽपि** ज्ञानमत्र शास्त्रार्थपाण्डित्यम् तद्वद्भ्योऽपि **मतः** ज्ञातः **अधिकः** श्रेष्ठः इति। **कर्मिभ्यः** अग्निहोत्रादि कर्म तद्वद्भ्यः **अधिकः योगी** विशिष्टः यस्मात् **तस्मात् योगी भव अर्जुन**॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-6.46 A yogi is adhikah, higher; tapasvibhyah, than men of austerity; he
-is matah, considered; adhikah, higher than, superior to; api, even;
-jnanibhyah, men of knowledge. Jnana here means scriptural learning. (A
-yogi is superior) to even those who possess that (learning). The yogi is
-adhikah, higher, greater; karmibhyah, than men of action-karma means
-Agnihotra etc.; (greater) than those who adhere to them. Since this is
-so, tasmat, therefore; O Arjuna, bhava, do you become a yogi.
+6.46 A yogi is adhikah, higher; tapasvibhyah, than men of austerity; he is matah, considered; adhikah, higher than, superior to; api, even; jnanibhyah, men of knowledge. Jnana here means scriptural learning. (A yogi is superior) to even those who possess that (learning).
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.46॥ ऐसा होनेके कारण तपस्वियों और ज्ञानियोंसे भी योगी अधिक है। यहाँ
-ज्ञान शास्त्रविषयक पाण्डित्यका नाम है उससे युक्त जो ज्ञानवान् हैं उनकी
-अपेक्षा योगी अधिक श्रेष्ठ है। तथा अग्निहोत्रादि कर्म करनेवालोंसे भी योगी
-अधिक श्रेष्ठ है इसलिये हे अर्जुन तू योगी है।
+॥6.46॥ ऐसा होनेके कारण तपस्वियों और ज्ञानियोंसे भी योगी अधिक है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.46॥ सम्यग्-ज्ञान-द्वारा मोक्ष-हेतुत्वं योगस्योक्तमनूद्य योगिनः
-सर्वाधिकत्वम् आह **यस्माद् इति।** योगस्य सर्वस्माद् उत्कर्षादवश्य-कर्तव्यत्वाय
-योगिनः सर्वाधिक्यं साधयति **तपस्विभ्य इति।** योगिनो ज्ञानिनश् च
-पर्यायत्वात् कथं तस्य ज्ञानिभ्योऽधिकत्वमित्याशङ्क्याह **ज्ञानम् इति।**
-योगिनः सर्वाधिकत्वे फलितम् आह **तस्माद् इति।**
+॥6.46॥ सम्यग्-ज्ञान-द्वारा मोक्ष-हेतुत्वं योगस्योक्तमनूद्य योगिनः सर्वाधिकत्वम् आह **यस्माद् इति।** योगस्य सर्वस्माद् उत्कर्षादवश्य-कर्तव्यत्वाय योगिनः सर्वाधिक्यं साधयति **तपस्विभ्य इति।** योगिनो ज्ञानिनश् च पर्यायत्वात् कथं तस्य ज्ञानिभ्योऽधिकत्वमित्याशङ्क्याह **ज्ञानम् इति।** योगिनः सर्वाधिकत्वे फलितम् आह **तस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+**कर्मिभ्यः** अग्निहोत्रादि कर्म तद्वद्भ्यः **अधिकः योगी** विशिष्टः  
+यस्मात् **तस्मात् योगी भव अर्जुन**॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The yogi is adhikah, higher, greater; karmibhyah, than men of action-karma means Agnihotra etc.; (greater) than those who adhere to them. Since this is so, tasmat, therefore; O Arjuna, bhava, do you become a yogi.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ ज्ञान शास्त्रविषयक पाण्डित्यका नाम है उससे युक्त जो ज्ञानवान् हैं उनकी अपेक्षा योगी अधिक श्रेष्ठ है। तथा अग्निहोत्रादि कर्म करनेवालोंसे भी योगी अधिक श्रेष्ठ है इसलिये हे अर्जुन तू योगी है।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -186,5 +190,4 @@ A Yogin is deemed superior to men of austerity, and superior to even men of know
 निष्काम-कर्मानुष्ठानं ये कुर्वन्ति ते कर्मिणः तेभ्यः कर्मिभ्यश्चापि प्रत्यग्-भिन्न-ब्रह्मापरोक्ष-सम्यग्-ज्ञानारूढो योगी अधिक इति मतो निश्चितः ।  
 यस्माद् एवं तस्मात् त्वम् असंप्रज्ञात-समाधिलक्षण-ध्यान-योगी भव ।  
 विराडाद्य्-उपासका बहवो वर्तन्ते, तेषां मध्ये कतमः श्रेयान् इति तत्राह-
-</details>
 </details>

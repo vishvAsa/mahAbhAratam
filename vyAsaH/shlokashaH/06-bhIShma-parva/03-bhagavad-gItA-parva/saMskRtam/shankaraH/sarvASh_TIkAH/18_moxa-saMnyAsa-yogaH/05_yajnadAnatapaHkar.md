@@ -5,43 +5,44 @@ title = "05 यज्ञदानतपःकर्म न"
 <details><summary>शङ्करः</summary>
 
 ॥18.5॥ --,यज्ञः दानं तपः इत्य् एतत् त्रिविधं **कर्म  
-न त्याज्यं** न त्यक्तव्यम्; **कार्यं** करणीयम् **एव तत्।** कस्मात् **यज्ञः  
-दानं तपश्चैव पावनानि** विशुद्धिकराणि **  
-मनीषिणां** फलानभिसंधीनाम् इत्य् एतत्॥
-</details>
+न त्याज्यं** न त्यक्तव्यम्; **कार्यं** करणीयम् **एव तत्।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥18.5॥ --,यज्ञः दानं तपः इत्येतत् त्रिविधं **कर्म न त्याज्यं** न त्यक्तव्यम्; **कार्यं** करणीयम् **एव तत्।** कस्मात् **यज्ञः दानं तपश्चैव पावनानि** विशुद्धिकराणि **मनीषिणां** फलानभिसंधीनाम् इत्येतत्॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-18.5 Yajna-dana-tapah-karma, the practice of sacrifice, charity and
-austerity-this threefold practice; na tyajyam, is not to be abandoned;
-tat, it; is eva, surely; karyam, to be undertaken. Why; Yajnah,
-sacrifice; danam, charity; and tapah, austerity; are eva, verily;
-pavanani, the purifiers, the causes of sanctification; manisinam, of the
-wise, i.e. of those who do not seek results for themselves.
+18.5 Yajna-dana-tapah-karma, the practice of sacrifice, charity and austerity-this threefold practice; na tyajyam, is not to be abandoned; tat, it; is eva, surely; karyam, to be undertaken. Why; Yajnah, sacrifice; danam, charity; and tapah, austerity; are eva, verily; pavanani, the purifiers, the causes of sanctification; manisinam, of the wise, i.e. of those who do not seek results for themselves.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.5॥ वह निश्चय क्या है इसपर कहते हैं --, यज्ञ; दान और तप; ये तीन
-प्रकारके कर्म त्यागनेयोग्य नहीं हैं अर्थात् इन तीनोंका त्याग करना उचित
-नहीं है; इन्हें तो करना ही चाहिये क्योंकि यज्ञ; दान और तप ये तीनों
-बुद्धिमानोंको अर्थात् फलकामनारहित पुरुषोंको; पवित्र करनेवाले हैं।
+॥18.5॥ वह निश्चय क्या है इसपर कहते हैं --, यज्ञ; दान और तप; ये तीन प्रकारके कर्म त्यागनेयोग्य नहीं हैं अर्थात् इन तीनोंका त्याग करना उचित नहीं है; इन्हें तो करना ही चाहिये क्योंकि यज्ञ; दान और तप ये तीनों बुद्धिमानोंको अर्थात् फलकामनारहित पुरुषोंको; पवित्र करनेवाले हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.5॥ तमेव भगवतो निश्चयं विशेषतो निर्धारयितुं
-प्रश्नपूर्वकमनन्तरश्लोकप्रवृत्तिं दर्शयति -- **कः पुनरिति।** यज्ञादीनां
-कर्तव्यत्वे हेतुमाह -- **यज्ञ इति।** न केवलमत्याज्यं किंतु
-कर्तव्यमेवेत्याह -- **कार्यमिति।** प्रतिज्ञातमेवं विभज्य हेतुं विभजते --
-**कस्मादिति।**
+॥18.5॥ तमेव भगवतो निश्चयं विशेषतो निर्धारयितुं प्रश्नपूर्वकमनन्तरश्लोकप्रवृत्तिं दर्शयति -- **कः पुनरिति।** यज्ञादीनां कर्तव्यत्वे हेतुमाह -- **यज्ञ इति।**
+
+</details>
+
+</details>
+
+कस्मात् **यज्ञः  
+दानं तपश्चैव पावनानि** विशुद्धिकराणि **  
+मनीषिणां** फलानभिसंधीनाम् इत्य् एतत्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न केवलमत्याज्यं किंतु कर्तव्यमेवेत्याह -- **कार्यमिति।** प्रतिज्ञातमेवं विभज्य हेतुं विभजते -- **कस्मादिति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -162,5 +163,4 @@ Practice of worship, gift, and austerity should not be given up; it is quite nec
 किम्-अर्थम् एतत् करणीयम् इति तत्राह—पावनानीति ।  
 कर्म-फलाभिलाष-विधुराणां मनीषिणां परमेश्वराराधनार्थमनुष्ठितानि यज्ञो दानं तपश्चैव पावनानि चित्त-शुद्धि-कराणीत्यर्थः ।  
 प्रतिज्ञातार्थमुपसंहरति—
-</details>
 </details>

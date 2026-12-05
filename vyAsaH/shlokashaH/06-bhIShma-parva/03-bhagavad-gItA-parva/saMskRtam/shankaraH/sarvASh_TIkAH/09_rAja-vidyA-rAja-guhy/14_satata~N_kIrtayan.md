@@ -7,46 +7,43 @@ title = "14 सततङ् कीर्तयन्तो"
 ॥9.14॥ --,**सततं** सर्वदा भगवन्तं ब्रह्मस्वरूपं **मां कीर्तयन्तः;** **यतन्तश् च** इन्द्रियोपसंहार-शम-दमदया-हिंसादि-लक्षणैः धर्मैः प्रयतन्तश्च; **  
 दृढ-व्रताः** दृढं स्थिरम् अचाल्यं व्रतं येषां ते दृढ-व्रताः **  
 नमस्य्-अन्तश् च मां** हृदयेशम् आत्मानं **भक्त्या  
-नित्य-युक्ताः** सन्तः **उपासते** सेवन्ते॥  
-ते केन केन प्रकारेण उपासते इत्युच्यते --,
-</details>
+नित्य-युक्ताः** सन्तः **उपासते** सेवन्ते॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.14॥ --,**सततं** सर्वदा भगवन्तं ब्रह्मस्वरूपं **मां कीर्तयन्तः;** **यतन्तश्च** इन्द्रियोपसंहारशमदमदयाहिंसादिलक्षणैः धर्मैः प्रयतन्तश्च; **दृढव्रताः** दृढं स्थिरम् अचाल्यं व्रतं येषां ते दृढव्रताः **नमस्यन्तश्च मां** हृदयेशम् आत्मानं **भक्त्या नित्ययुक्ताः** सन्तः **उपासते** सेवन्ते॥ ते केन केन प्रकारेण उपासते इत्युच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.14 Satatam, always; kirtayantah, glorifying; mam, Me, God, who am
-Brahman in reaility; ca, and; yatantah, striving, endeavouring with the
-help of such virtues as withdrawal of the organs, control of mind and
-body, kindness, non-injury, etc.; drdha-vratah, the men of firm vows
-those whose vows \[Vows such as celibacy\], those whosevows are
-unshakable; upasate, worship Me; namasyantah, by paying obeisance; mam,
-to Me, to the Self residing in the heart, ca, and; nitya-yuktah, being
-ever endowed; bhaktya, with devotion. The various ways in which they
-adore are being stated:
+9.14 Satatam, always; kirtayantah, glorifying; mam, Me, God, who am Brahman in reaility; ca, and; yatantah, striving, endeavouring with the help of such virtues as withdrawal of the organs, control of mind and body, kindness, non-injury, etc.; drdha-vratah, the men of firm vows those whose vows \[Vows such as celibacy\], those whosevows are unshakable; upasate, worship Me; namasyantah, by paying obeisance; mam, to Me, to the Self residing in the heart, ca, and; nitya-yuktah, being ever endowed; bhaktya, with devotion.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.14॥ किस प्रकार भजते हैं --, वे दृढ़व्रती भक्त अर्थात् जिनका निश्चय
-दृढ़स्थिरअचल है ऐसे वे भक्तजन सदानिरन्तर ब्रह्मस्वरूप मुझ भगवान्का
-कीर्तन करते हुए तथा इन्द्रियनिग्रह; शम; दम; दया और अहिंसा आदि धर्मोंसे
-युक्त होकर प्रयत्न करते हुए एवं हृदयमें वास करनेवाले मुझ परमात्माको
-भक्तिपूर्वक नमस्कार करते हुए और सदा मेरा चिन्तन करनेमें लगे रहकर; मेरी
-उपासना -- सेवा करते रहते हैं।
+॥9.14॥ किस प्रकार भजते हैं --, वे दृढ़व्रती भक्त अर्थात् जिनका निश्चय दृढ़स्थिरअचल है ऐसे वे भक्तजन सदानिरन्तर ब्रह्मस्वरूप मुझ भगवान्का कीर्तन करते हुए तथा इन्द्रियनिग्रह; शम; दम; दया और अहिंसा आदि धर्मोंसे युक्त होकर प्रयत्न करते हुए एवं हृदयमें वास करनेवाले मुझ परमात्माको भक्तिपूर्वक नमस्कार करते हुए और सदा मेरा चिन्तन करनेमें लगे रहकर; मेरी उपासना -- सेवा करते रहते हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.14॥ भजन-प्रकारं पृच्छति -- **कथम् इति।** तत्-प्रकारम् आह -- **सततम् इति।**
-सर्वदेति श्रवणावस्था गृह्यन्ते; कीर्तनं वेदान्त-श्रवणं प्रणव-जपश् च; व्रतं
-ब्रह्मचर्यादि; नमस्यन्तो मांप्रति चेतसा प्रह्वीभवन्तो भक्त्या परेण
-प्रेम्णा नित्य-युक्ताः सन्तः सदा संयुक्ताः।
+॥9.14॥ भजन-प्रकारं पृच्छति -- **कथम् इति।** तत्-प्रकारम् आह -- **सततम् इति।** सर्वदेति श्रवणावस्था गृह्यन्ते; कीर्तनं वेदान्त-श्रवणं प्रणव-जपश् च; व्रतं ब्रह्मचर्यादि; नमस्यन्तो मांप्रति चेतसा प्रह्वीभवन्तो भक्त्या परेण प्रेम्णा नित्य-युक्ताः सन्तः सदा संयुक्ताः।
+
+</details>
+
+</details>
+
+  
+ते केन केन प्रकारेण उपासते इत्युच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The various ways in which they adore are being stated:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -222,5 +219,4 @@ Always talking of Me, strenuous, firm in vows, and reverent, they worship Me wit
 प्रणमेद्दण्डवद्भूमावाश्व-चण्डाल-गोखरम् ॥  
 ’ इति श्रुतेः ।  
 पूर्वोक्ताधिकारिणः केन प्रकारेण त्वामुपासत इति तत्राह—
-</details>
 </details>

@@ -6,45 +6,49 @@ title = "27 यत्करोषि यदश्नासि"
 
 ॥9.27॥ --,**यत् करोषि** स्वतः प्राप्तम्; **यत् अश्नासि;  
 यच् च जुहोषि** हवनं निर्वर्तयसि श्रौतं स्मार्तं वा; **यत् ददासि** प्रयच्छसि ब्राह्मणादिभ्यः  
-हिरण्यान्नाज्यादि; यत् **तपस्यसि** तपः चरसि **कौन्तेय; तत्** कुरुष्व **मद्-अर्पणं** मत्-समर्पणम्॥  
-एवं कुर्वतः तव यत् भवति; तत् श्रृणु --,
-</details>
+हिरण्यान्नाज्यादि; यत् **तपस्यसि** तपः चरसि **कौन्तेय; तत्** कुरुष्व **मद्-अर्पणं** मत्-समर्पणम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥9.27॥ --,**यत् करोषि** स्वतः प्राप्तम्; **यत् अश्नासि; यच्च जुहोषि** हवनं निर्वर्तयसि श्रौतं स्मार्तं वा; **यत् ददासि** प्रयच्छसि ब्राह्मणादिभ्यः हिरण्यान्नाज्यादि; यत् **तपस्यसि** तपः चरसि **कौन्तेय; तत्** कुरुष्व **मदर्पणं** मत्समर्पणम्॥ एवं कुर्वतः तव यत् भवति; तत् श्रृणु --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-9.27 O son of Kunti, yat-karosi, whatever you do, what comes
-spontaneously; \[Actions such as walking etc. that are spontaneous,not
-injunctions of the scriptures.\] yad-asnasi, whatever you eat; and
-yat-juhosi, whatever you offer as a sacrifice, whatever sacrifices you
-perform-be it prescribed by the Vedas or by the Smrtis; yatadadasi,
-whatever you give-gold, food, clarified butter, etc. to Brahmanas and
-others; and yat-tapasyasi, whatever austerties you undertake; (all) tat,
-that; kurusva madarpanam, you offer to Me. 'Hear what happens to you
-when you act thus.'
+9.27 O son of Kunti, yat-karosi, whatever you do, what comes spontaneously; \[Actions such as walking etc. that are spontaneous,not injunctions of the scriptures.\] yad-asnasi, whatever you eat; and yat-juhosi, whatever you offer as a sacrifice, whatever sacrifices you perform-be it prescribed by the Vedas or by the Smrtis; yatadadasi, whatever you give-gold, food, clarified butter, etc. to Brahmanas and others; and yat-tapasyasi, whatever austerties you undertake; (all) tat, that; kurusva madarpanam, you offer to Me. 'Hear what happens to you when you act thus.'
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.27॥ क्योंकि यह बात है; इसलिये --, हे कुन्तीपुत्र तू जो कुछ भी
-स्वतःप्राप्त कर्म करता है; जो खाता; जो कुछ श्रौत या स्मार्त यज्ञरूप हवन
-करता है; जो कुछ सुवर्ण; अन्न; घृतादि वस्तु ब्राह्मणादि सत्पात्रोंको दान
-देता है और जो कुछ तपका आचरण करता है; वह सब मेरे समर्पण कर।
+॥9.27॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.27॥ तद् आराधनस्य सुकरत्वे तदेवावश्यकमित्याह -- **यत इति।** स्वतः
-शास्त्राद् ऋते प्राप्तं गमनादीति यावत्।  
-यद् अश्नासि यं कंचिद्भोगं भुङ्क्षे।
-हवनस्य स्वतस्त्वं वारयति **श्रौतम् इति।** मत्-समर्पणं तत् सर्वं मह्यं
-समर्पयेत्यर्थः।
+॥9.27॥ तद् आराधनस्य सुकरत्वे तदेवावश्यकमित्याह -- **यत इति।** स्वतः शास्त्राद् ऋते प्राप्तं गमनादीति यावत्। यद् अश्नासि यं कंचिद्भोगं भुङ्क्षे।
+
+</details>
+
+</details>
+
+  
+एवं कुर्वतः तव यत् भवति; तत् श्रृणु --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि यह बात है; इसलिये --, हे कुन्तीपुत्र तू जो कुछ भी स्वतःप्राप्त कर्म करता है; जो खाता; जो कुछ श्रौत या स्मार्त यज्ञरूप हवन करता है; जो कुछ सुवर्ण; अन्न; घृतादि वस्तु ब्राह्मणादि सत्पात्रोंको दान देता है और जो कुछ तपका आचरण करता है; वह सब मेरे समर्पण कर।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हवनस्य स्वतस्त्वं वारयति **श्रौतम् इति।** मत्-समर्पणं तत् सर्वं मह्यं समर्पयेत्यर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -133,5 +137,4 @@ Whatever thou doest, whatever thou eatest, whatever thou sacrificest, whatever t
 यत् करोषि, प्राप्तं प्राप्तं यद् अश्नासि, श्रौतं स्मार्तं वा यज् जुहोषि, ब्राह्मणादिभ्यो हिरण्यान्नादि  
 यद् ददासि, कृच्छ्र-चान्द्रायणादि यत्तपस्यसि, तत् सर्वं मद्-अर्पणं कुरुष्व समर्पयेत्यर्थः ।  
 त्वद्-अर्पण-बुद्ध्या सर्वं कुर्वतो मम किं स्याद् इत्याकाङ्क्षायां कर्मणां मयि समर्पितत्वात् निर्मुक्त-कर्म-बन्धनो भूत्वा विदेहमुक्तो भवसीत्याह—
-</details>
 </details>

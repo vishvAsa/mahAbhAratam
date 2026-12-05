@@ -5,52 +5,44 @@ title = "07 एतां विभूतिम्"
 <details><summary>शङ्करः</summary>
 
 ॥10.7॥ --,**एतां** यथोक्तां **विभूतिं** विस्तारं **योगं च** युक्तिं च आत्मनः घटनम्; अथवा योगैश्वर्य-सामर्थ्यं सर्वज्ञत्वं योग-जं योगः  
-उच्यते; **मम** मदीयं योगं **यः वेत्ति तत्त्वतः** तत्त्वेन यथावद् इत्य् एतत्; **सः अविकम्पेन** अप्रचलितेन योगेन सम्यग्-दर्शन-स्थैर्य-लक्षणेन **युज्यते** संबध्यते।  
-**न अत्र संशयः** न अस्मिन् अर्थे संशयः अस्ति॥  
-कीदृशेन अविकम्पेन योगेन युज्यते इत्युच्यते --,
-</details>
+उच्यते; **मम** मदीयं योगं **यः वेत्ति तत्त्वतः** तत्त्वेन यथावद् इत्य् एतत्; **सः अविकम्पेन** अप्रचलितेन योगेन सम्यग्-दर्शन-स्थैर्य-लक्षणेन **युज्यते** संबध्यते।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥10.7॥ --,**एतां** यथोक्तां **विभूतिं** विस्तारं **योगं च** युक्तिं च आत्मनः घटनम्; अथवा योगैश्वर्यसामर्थ्यं सर्वज्ञत्वं योगजं योगः उच्यते; **मम** मदीयं योगं **यः वेत्ति तत्त्वतः** तत्त्वेन यथावदित्येतत्; **सः अविकम्पेन** अप्रचलितेन योगेन सम्यग्दर्शनस्थैर्यलक्षणेन **युज्यते** संबध्यते। **न अत्र संशयः** न अस्मिन् अर्थे संशयः अस्ति॥ कीदृशेन अविकम्पेन योगेन युज्यते इत्युच्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-10.7 Yah, one who; vetti, knows; tattvatah, truly, i.e. just as it is;
-etam, this, aforesaid; vibhutim. majesty, (divine) manifestations;
-\[Omnipresence.\] and yogam, yoga, action, My own ability to achieve
-\[God's omnipotence. (God's power of accomplishing the
-impossible.-M.S.)\]-or, the capacity for mystic powers, the omniscience
-resulting from yoga (meditation), is called yoga; sah, he; yujyate,
-becomes imbued with; avikampena, unwavering; yogena, Yoga, consisting in
-steadfastness in perfect knowledge. \[After realizing the personal God,
-he attains the transcendental Reality; the earlier knowledge leads to
-the latter.\] There is no samsayah, doubt; atra, about this. With what
-kind of unwavering Yoga does he become endued; This is being answered:
+10.7 Yah, one who; vetti, knows; tattvatah, truly, i.e. just as it is; etam, this, aforesaid; vibhutim. majesty, (divine) manifestations; \[Omnipresence.\] and yogam, yoga, action, My own ability to achieve \[God's omnipotence. (God's power of accomplishing the impossible.-M.S.)\]-or, the capacity for mystic powers, the omniscience resulting from yoga (meditation), is called yoga; sah, he; yujyate, becomes imbued with; avikampena, unwavering; yogena, Yoga, consisting in steadfastness in perfect knowledge. \[After realizing the personal God, he attains the transcendental Reality; the earlier knowledge leads to the latter.\] There is no samsayah, doubt; atra, about this. With what kind of unwavering Yoga does he become endued; This is being answered:
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.7॥ मेरी इस उपर्युक्त विभूतिको अर्थात् विस्तारको और योग -- युक्तिको
-अर्थात् अपनी मायिक घटनाको; अथवा योगसे उत्पन्न हुई सर्वज्ञतारूप
-सामर्थ्यको जो कि योगशब्दसे कही जाती है; जो तत्त्वसे -- यथार्थ जानता है;
-वह पुरुष पूर्ण ज्ञानकी स्थिरतारूप निश्चल योगसे युक्त हो जाता है; इस
-विषयमें ( कुछ भी ) संशय नहीं है।
+॥10.7॥ मेरी इस उपर्युक्त विभूतिको अर्थात् विस्तारको और योग -- युक्तिको अर्थात् अपनी मायिक घटनाको; अथवा योगसे उत्पन्न हुई सर्वज्ञतारूप सामर्थ्यको जो कि योगशब्दसे कही जाती है; जो तत्त्वसे -- यथार्थ जानता है; वह पुरुष पूर्ण ज्ञानकी स्थिरतारूप निश्चल योगसे युक्त हो जाता है; इस विषयमें ( कुछ भी ) संशय नहीं है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.7॥ सोपाधिकं प्रभावं भगवतो दर्शयित्वा तज्ज्ञानफलमाह -- **एतामिति।**
-बुद्ध्याद्युपादानत्वेन विविधा भूतिर्भवनं वैभवं सर्वात्मकत्वं तदाह --
-**विस्तारमिति।** ईश्वरस्य तत्तदर्थसंपादनसामर्थ्यं योगस्तदाह -- **आत्मन**
-**इति।** योगस्तत्फलमैश्वर्यं सर्वज्ञत्वं सर्वेश्वरत्वं च मदीयं
-शक्तिज्ञानलेशमाश्रित्य मन्वादयो भृग्वादयश्चेशते जानते च तदाह --
-**अथवेति।** यथा तौ विभूतियोगौ तथा वेदनस्य निरङ्कुशत्वं दर्शयति --
-**यथावदिति।** सोपाधिकं ज्ञानं निरुपाधिकज्ञाने द्वारमित्याह --
-**सोऽविकम्पेनेति।** उक्तेऽर्थे प्रतिबन्धाभावमाह -- **नास्मिन्निति।**
+॥10.7॥ सोपाधिकं प्रभावं भगवतो दर्शयित्वा तज्ज्ञानफलमाह -- **एतामिति।** बुद्ध्याद्युपादानत्वेन विविधा भूतिर्भवनं वैभवं सर्वात्मकत्वं तदाह -- **विस्तारमिति।** ईश्वरस्य तत्तदर्थसंपादनसामर्थ्यं योगस्तदाह -- **आत्मन** **इति।** योगस्तत्फलमैश्वर्यं सर्वज्ञत्वं सर्वेश्वरत्वं च मदीयं शक्तिज्ञानलेशमाश्रित्य मन्वादयो भृग्वादयश्चेशते जानते च तदाह -- **अथवेति।**
+
+</details>
+
+</details>
+
+  
+**न अत्र संशयः** न अस्मिन् अर्थे संशयः अस्ति॥   
+कीदृशेन अविकम्पेन योगेन युज्यते इत्युच्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यथा तौ विभूतियोगौ तथा वेदनस्य निरङ्कुशत्वं दर्शयति -- **यथावदिति।** सोपाधिकं ज्ञानं निरुपाधिकज्ञाने द्वारमित्याह -- **सोऽविकम्पेनेति।** उक्तेऽर्थे प्रतिबन्धाभावमाह -- **नास्मिन्निति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -142,5 +134,4 @@ He who knows in truth this glory and power of Mine is endowed with unshaken Yoga
 सकल-ज्ञानस्य निष्कल-ज्ञान-हेतुत्वात् ।  
 अत्रास्मिन्नर्थे संशयो नास्तीत्यर्थः ।  
 पूर्वोक्त-सकलनिष्ठातो निष्कल-निष्ठा भवतीत्याह—अहमिति चतुर्भिः ।
-</details>
 </details>

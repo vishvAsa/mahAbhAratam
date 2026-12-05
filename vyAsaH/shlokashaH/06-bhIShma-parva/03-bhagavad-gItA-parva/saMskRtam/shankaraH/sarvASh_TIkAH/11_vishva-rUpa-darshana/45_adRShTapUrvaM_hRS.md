@@ -5,42 +5,55 @@ title = "45 अदृष्टपूर्वं हृषितोऽस्म�
 <details><summary>शङ्करः</summary>
 
 ॥11.45॥ --,**अदृष्ट-पूर्वं** न कदाचिद् अपि दृष्ट-पूर्वम् इदं विश्वरूपं तव मया अन्यैर् वा; तत् अहं **दृष्ट्वा हृषितः अस्मि।  
-भयेन च प्रव्यथितं मनः मे।** अतः **तद् एव मे** मम **दर्शय** हे **देव रूपं** यत् मत्-सखम्।  
-**प्रसीद देवेश; जगन्निवास** जगतो निवासो जगन्निवासः; हे जगन्निवास॥
-</details>
+भयेन च प्रव्यथितं मनः मे।**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.45॥ --,**अदृष्टपूर्वं** न कदाचिदपि दृष्टपूर्वम् इदं विश्वरूपं तव मया अन्यैर्वा; तत् अहं **दृष्ट्वा हृषितः अस्मि। भयेन च प्रव्यथितं मनः मे।** अतः **तदेव मे** मम **दर्शय** हे **देव रूपं** यत् मत्सखम्। **प्रसीद देवेश; जगन्निवास** जगतो निवासो जगन्निवासः; हे जगन्निवास॥
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.45 Asmi, I am; hrsitah, delighted; drstva, by seeing; adrsta-purvam,
-something not seen heretofore-by seeing this Cosmic form of Yours which
-has never been seen before by me or others. And me, my; manah, mind; is
-pravyathitam, stricken; bhayena, with fear. Therefore, deva, O Lord;
-darsaya, show; me, to me; tat eva, that very; rupam, form, which is of
-my friend. Devesa, O supreme God; jagan-nivasa, Abode of the Universe;
-prasida, be gracious!
+11.45 Asmi, I am; hrsitah, delighted; drstva, by seeing; adrsta-purvam, something not seen heretofore-by seeing this Cosmic form of Yours which has never been seen before by me or others. And me, my; manah, mind; is pravyathitam, stricken; bhayena, with fear.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.45॥ आपके जिस विश्वरूपको मैंने या अन्य किसीने पहले कभी नहीं देखा;
-ऐसे पहले न देखे हुए इस रूपको देखकर मैं हर्षित हो रहा हूँ। तथा साथ ही
-मेरा मन भयसे व्याकुल भी हो रहा है। इसलिये हे देव मुझे अपना वही रूप
-दिखलाइये जो मेरा मित्ररूप है। हे देवेश हे जगन्निवास आप प्रसन्न होइये।
-जगत्के निवासस्थानका नाम जगन्निवास है।
+॥11.45॥ आपके जिस विश्वरूपको मैंने या अन्य किसीने पहले कभी नहीं देखा; ऐसे पहले न देखे हुए इस रूपको देखकर मैं हर्षित हो रहा हूँ। तथा साथ ही मेरा मन भयसे व्याकुल भी हो रहा है।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥11.45॥ हेतूक्ति-पूर्वकं विश्वरूपोपसंहारं प्रार्थयते -- **अदृष्टेति।**
-हृषितो हृष्टस् तुष्ट इति यावत्।  
-भयेन तद्धेतुविकृत-दर्शनेनेत्य् अर्थः।
+
+</details>
+
+</details>
+
+अतः **तद् एव मे** मम **दर्शय** हे **देव रूपं** यत् मत्-सखम्।   
+**प्रसीद देवेश; जगन्निवास** जगतो निवासो जगन्निवासः; हे जगन्निवास॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore, deva, O Lord; darsaya, show; me, to me; tat eva, that very; rupam, form, which is of my friend. Devesa, O supreme God; jagan-nivasa, Abode of the Universe; prasida, be gracious!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये हे देव मुझे अपना वही रूप दिखलाइये जो मेरा मित्ररूप है। हे देवेश हे जगन्निवास आप प्रसन्न होइये। जगत्के निवासस्थानका नाम जगन्निवास है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हृषितो हृष्टस् तुष्ट इति यावत्। भयेन तद्धेतुविकृत-दर्शनेनेत्य् अर्थः।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -117,5 +130,4 @@ I am delighted, having seen what was unseen before; and (yet) my mind is confoun
 तद् एव तावकं पूर्वरूपं मे दर्शय ।  
 इतः त्वद्-विश्वरूपं द्रष्टुं न शक्नोमि, क्षिप्रं प्रसीद ।  
 किं तन्मे रूपमित्य् अपेक्षायाम् आह —
-</details>
 </details>

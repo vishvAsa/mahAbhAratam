@@ -4,70 +4,104 @@ title = "23 नैनञ् छिन्दन्ति"
 
 <details><summary>शङ्करः</summary>
 
-॥2.23॥  
+॥2.23॥   
   
-एनं प्रकृतं देहिनं न च्छिन्दन्ति शस्त्राणि निरवयवत्वात् न अवयव-विभागं कुर्वन्ति।  
-शस्त्राणि अस्यादीनि।  
-तथा न एनं दहति पावकः अग्निर् अपि न भस्मीकरोति।  
-तथा न च एनं क्लेदयन्ति आपः।  
-अपां हि सावयवस्य वस्तुनः आर्द्रीभाव-करणेन  
-अवयव-विश्लेषापादने सामर्थ्यम्।  
-तत् न निरवयवे आत्मनि संभवति।  
-तथा स्नेहवत् द्रव्यं स्नेह-शोषणेन नाशयति वायुः।  
-एनं तु आत्मानं न शोषयति मारुतो ऽपि॥  
-यतः एवं तस्मात्
-</details>
+एनं प्रकृतं देहिनं न च्छिन्दन्ति शस्त्राणि निरवयवत्वात् न अवयव-विभागं कुर्वन्ति।   
+शस्त्राणि अस्यादीनि।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥2.23॥  
-  
-एनं प्रकृतं देहिनं न च्छिन्दन्ति शस्त्राणि निरवयवत्वात् न अवयवविभागं कुर्वन्ति। शस्त्राणि अस्यादीनि। तथा न एनं दहति पावकः अग्निरपि न भस्मीकरोति। तथा न च एनं क्लेदयन्ति आपः। अपां हि सावयवस्य वस्तुनः आर्द्रीभावकरणेन अवयवविश्लेषापादने सामर्थ्यम्। तत् न निरवयवे आत्मनि संभवति। तथा स्नेहवत् द्रव्यं स्नेहशोषणेन नाशयति वायुः। एनं तु आत्मानं न शोषयति मारुतोऽपि॥  
-यतः एवं तस्मात्
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-2.23 Why does It verily remain unchanged; This is being answered in,
-'Weapons do not cut It,' etc. Sastrani, weapons; na, do not; chindanti,
-cut; enam, It, the embodied one under discussion. It being partless,
-weapons like sword etc. do not cut off Its limbs. So also, even pavakah,
-fire; na dahati enam, does not burn, does not reduce It to ashes. Ca,
-and similarly; apah, water; na enam kledayanti, does not moisten It. For
-water has the power of disintegrating a substance that has parts, by the
-process of moistening it. That is not possible in the case of the
-partless Self. Similarly, air destroys an oil substance by drying up the
-oil. Even marutah, air; na sosayati, does not dry; (enam, It,) one's own
-Self. \[Ast. reads 'enam tu atmanam, but this Self', in place of enam
-svatmanam.-Tr.\]
+2.23 Why does It verily remain unchanged; This is being answered in, 'Weapons do not cut It,' etc. Sastrani, weapons; na, do not; chindanti, cut; enam, It, the embodied one under discussion. It being partless, weapons like sword etc. do not cut off Its limbs.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.23॥ आत्मा सदा निर्विकार किस कारणसे है सो कहते हैं  
-  
-इस उपर्युक्त आत्माको शस्त्र नहीं काटते अभिप्राय यह कि अवयवरहित होनेके
-कारण तलवार आदि शस्त्र इसके अङ्गोंके टुकड़े नहीं कर सकते।  
-वैसे ही अग्नि इसको जला नहीं सकता अर्थात् अग्नि भी इसको भस्मीभूत नहीं कर
-सकता।  
-  
-  
-  
-जल इसको भिगो नहीं सकता क्योंकि सावयव वस्तुको ही भिगोकर उसके अङ्गोंको
-पृथक्पृथक् कर देनेमें जलकी सामर्थ्य है। निरवयव आत्मामें ऐसा होना सम्भव
-नहीं।  
-उसी तरह वायु आर्द्र द्रव्यका गीलापन शोषण करके उसको नष्ट करता है अतः वह
-वायु भी इस स्वस्वरूप आत्माका शोषण नहीं कर सकता।
+॥2.23॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.23॥ पृथिव्य्-आदि-भूत-चतुष्टय-प्रयुक्त-विक्रिया-भाक्त्वाद् आत्मनोऽसिद्धमविक्रियत्वम् इति
-शङ्कते **कस्माद् इति।** यतो न भूतान्य् आत्मानं गोचरयितुमर्हन्त्यतो
-युक्तम् आकाशवत्तस्याविक्रियत्वमित्याह **आहेत्यादिना।  
+॥2.23॥
+
+</details>
+
+</details>
+
+  
+तथा न एनं दहति पावकः अग्निर् अपि न भस्मीकरोति।   
+तथा न च एनं क्लेदयन्ति आपः।   
+अपां हि सावयवस्य वस्तुनः आर्द्रीभाव-करणेन  
+अवयव-विश्लेषापादने सामर्थ्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+So also, even pavakah, fire; na dahati enam, does not burn, does not reduce It to ashes. Ca, and similarly; apah, water; na enam kledayanti, does not moisten It.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आत्मा सदा निर्विकार किस कारणसे है सो कहते हैं  
+  
+इस उपर्युक्त आत्माको शस्त्र नहीं काटते अभिप्राय यह कि अवयवरहित होनेके कारण तलवार आदि शस्त्र इसके अङ्गोंके टुकड़े नहीं कर सकते। वैसे ही अग्नि इसको जला नहीं सकता अर्थात् अग्नि भी इसको भस्मीभूत नहीं कर सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पृथिव्य्-आदि-भूत-चतुष्टय-प्रयुक्त-विक्रिया-भाक्त्वाद् आत्मनोऽसिद्धमविक्रियत्वम् इति शङ्कते **कस्माद् इति।**
+
+</details>
+
+</details>
+
+  
+तत् न निरवयवे आत्मनि संभवति।   
+तथा स्नेहवत् द्रव्यं स्नेह-शोषणेन नाशयति वायुः।   
+एनं तु आत्मानं न शोषयति मारुतो ऽपि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+For water has the power of disintegrating a substance that has parts, by the process of moistening it. That is not possible in the case of the partless Self. Similarly, air destroys an oil substance by drying up the oil. Even marutah, air; na sosayati, does not dry; (enam, It,) one's own Self. \[Ast. reads 'enam tu atmanam, but this Self', in place of enam svatmanam.-Tr.\]
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जल इसको भिगो नहीं सकता क्योंकि सावयव वस्तुको ही भिगोकर उसके अङ्गोंको पृथक्पृथक् कर देनेमें जलकी सामर्थ्य है। निरवयव आत्मामें ऐसा होना सम्भव नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यतो न भूतान्य् आत्मानं गोचरयितुमर्हन्त्यतो युक्तम् आकाशवत्तस्याविक्रियत्वमित्याह **आहेत्यादिना।  
 **
+
+</details>
+
+</details>
+
+  
+यतः एवं तस्मात्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उसी तरह वायु आर्द्र द्रव्यका गीलापन शोषण करके उसको नष्ट करता है अतः वह वायु भी इस स्वस्वरूप आत्माका शोषण नहीं कर सकता।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -167,5 +201,4 @@ Him, weapons cut not; Him, fire burns not, and Him, water wets not; Him, wind dr
 अग्निना च न दग्धो भवति।  
 वायु-जन्यो महा-शोषश् चात्र विकृतिमुत्पादयितुं न प्रभवति।  
 अर्जुनायम् आत्मा नित्योऽचलः शाश्वतः परिपूर्णः सर्वत्र सदोदित एवाऽऽस्ते॥२४॥
-</details>
 </details>

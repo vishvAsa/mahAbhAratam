@@ -5,61 +5,78 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 <details><summary>शङ्करः</summary>
 
 ॥15.5॥ --,**निर्मान-मोहाः** मानश् च मोहश् च मानमोहौ; तौ निर्गतौ येभ्यः  
-ते निर्मान-मोहाः मान-मोह-वर्जिताः।  
-**जित-सङ्ग-दोषाः** सङ्ग एव दोषः सङ्ग-दोषः; जितः सङ्ग-दोषः यैः ते जित-सङ्ग-दोषाः।  
-**अध्यात्म-नित्याः** परमात्म-स्वरूपालोचन-नित्याः तत्-पराः।  
-**विनिवृत्त-कामाः** विशेषतो निर्लेपेन निवृत्ताः कामाः येषां ते विनिवृत्त-कामाः यतयः संन्यासिनः **द्वन्द्वैः** प्रियाप्रियादिभिः **विमुक्ताः सुख-दुःख-संज्ञैः** परित्यक्ताः **गच्छन्ति अमूढाः**  
-मोह-वर्जिताः **पदम् अव्ययं तत्** यथोक्तम्॥  
-तद् एव पदं पुनः विशेष्यते --,
-</details>
+ते निर्मान-मोहाः मान-मोह-वर्जिताः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥15.5॥ --,**निर्मानमोहाः** मानश्च मोहश्च मानमोहौ; तौ निर्गतौ येभ्यः ते निर्मानमोहाः मानमोहवर्जिताः। **जितसङ्गदोषाः** सङ्ग एव दोषः सङ्गदोषः; जितः सङ्गदोषः यैः ते जितसङ्गदोषाः। **अध्यात्मनित्याः** परमात्मस्वरूपालोचननित्याः तत्पराः। **विनिवृत्तकामाः** विशेषतो निर्लेपेन निवृत्ताः कामाः येषां ते विनिवृत्तकामाः यतयः संन्यासिनः **द्वन्द्वैः** प्रियाप्रियादिभिः **विमुक्ताः सुखदुःखसंज्ञैः** परित्यक्ताः **गच्छन्ति अमूढाः** मोहवर्जिताः **पदम् अव्ययं तत्** यथोक्तम्॥ तदेव पदं पुनः विशेष्यते --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-15.5 Amudhah, the wise ones, who are devoid of delusion; who are
-nirmana-mohah, free from (nir) pride (mana) and non-discrimination
-(moha); jita-sanga-dosah, who have conered (jita) the evil (dosa) of
-association (sanga)-association itself being the evil; those who have
-conered that; adhyatma-nityah, who are ever devoted to spirituality,
-ever engaged in reflecting on the nature of the supreme Self; engrossed
-in that; \[Engrossed in hearing, reflecting and meditating on the
-Self.\] vinivrtta-kamah, who are completely (vi) free from (nivrtta)
-desires (kamah), whose desires have completely gone away without trace
-(ni), the men of self-control, the monks; vimuktah, who are free from,
-have got rid of; dvandvaih, the dualities-likes, dislikes, etc.;
-sukha-duhkha-sanjnaih, called happiness and sorrow; gacchanti, reach;
-tat, that; avyayam, undecaying; padam, State, as has been described
-above. The very State is being elaborated again:
+15.5 Amudhah, the wise ones, who are devoid of delusion; who are nirmana-mohah, free from (nir) pride (mana) and non-discrimination (moha); jita-sanga-dosah, who have conered (jita) the evil (dosa) of association (sanga)-association itself being the evil; those who have conered that; adhyatma-nityah, who are ever devoted to spirituality, ever engaged in reflecting on the nature of the supreme Self; engrossed in that; \[Engrossed in hearing, reflecting and meditating on the Self.\] vinivrtta-kamah, who are completely (vi) free from (nivrtta) desires (kamah), whose desires have completely gone away without trace (ni), the men of self-control, the monks; vimuktah, who are free from, have got rid of; dvandvaih, the dualities-likes, dislikes, etc.; sukha-duhkha-sanjnaih, called happiness and sorrow; gacchanti, reach; tat, that; avyayam, undecaying; padam, State, as has been described above.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.5॥ उस परमपदको कैसे पुरुष प्राप्त करते हैं सो कहते हैं --, जो
-मानमोहसे मुक्त हैं -- जिनका अभिमान और अज्ञान नष्ट हो गया है; ऐसे जो
-मानमोह से रहित हैं; जो,जितसङ्गदोष हैं -- जिन्होंने आसक्तिरूप दोषको जीत
-लिया है; जो नित्य अध्यात्मविचारमें लगे हुए हैं -- सदा परमात्माके
-स्वरूपकी आलोचना करनेमें तत्पर हैं; जो कामनासे रहित हैं -- जिनकी समस्त
-कामनाएँ निर्लेपभावसे ( मूलसहित ) निवृत्त हो गयी हैं; ऐसे यति -- संन्यासी
-जो कि सुखदुःख नामक प्रिय और अप्रिय आदि द्वन्द्वोंसे छूटे हुए हैं; वे
-मोहरहित ज्ञानी; उस उपर्युक्त अविनाशी पदको पाते हैं।
+॥15.5॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.5॥ परिमार्गण-पूर्वकं वैष्णवं पदं गच्छताम् अङ्गान्तराण्याकाङ्क्षा-पूर्वकं
-कथयति -- **कथम् इत्य्-आदिना।** मानो ऽहंकारः;  
-मोहस्त्वविवेकः; जित-सङ्ग-दोषाः
-शत्रु-मित्र-संनिधाव् अपि द्वेष-प्रीति-वर्जिता इत्य् अर्थः।  
-तत्-परत्वं
-श्रवणादि-निष्ठत्वं; संन्यासिनो वैराग्य-द्वारा त्यक्त-सर्व-कर्माण इत्य् अर्थः।
-आदि-शब्देन तद्धेतुग्रहः।  
-मोह-वर्जितत्वम् उक्त-हेतुतः संजात-सम्यग्धीत्वम्।
+॥15.5॥
+
+</details>
+
+</details>
+
+  
+**जित-सङ्ग-दोषाः** सङ्ग एव दोषः सङ्ग-दोषः; जितः सङ्ग-दोषः यैः ते जित-सङ्ग-दोषाः।   
+**अध्यात्म-नित्याः** परमात्म-स्वरूपालोचन-नित्याः तत्-पराः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परिमार्गण-पूर्वकं वैष्णवं पदं गच्छताम् अङ्गान्तराण्याकाङ्क्षा-पूर्वकं कथयति -- **कथम् इत्य्-आदिना।** मानो ऽहंकारः;  
+मोहस्त्वविवेकः; जित-सङ्ग-दोषाः शत्रु-मित्र-संनिधाव् अपि द्वेष-प्रीति-वर्जिता इत्य् अर्थः।
+
+</details>
+
+</details>
+
+  
+**विनिवृत्त-कामाः** विशेषतो निर्लेपेन निवृत्ताः कामाः येषां ते विनिवृत्त-कामाः यतयः संन्यासिनः **द्वन्द्वैः** प्रियाप्रियादिभिः **विमुक्ताः सुख-दुःख-संज्ञैः** परित्यक्ताः **गच्छन्ति अमूढाः**  
+मोह-वर्जिताः **पदम् अव्ययं तत्** यथोक्तम्॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्-परत्वं श्रवणादि-निष्ठत्वं; संन्यासिनो वैराग्य-द्वारा त्यक्त-सर्व-कर्माण इत्य् अर्थः। आदि-शब्देन तद्धेतुग्रहः। मोह-वर्जितत्वम् उक्त-हेतुतः संजात-सम्यग्धीत्वम्।
+
+</details>
+
+</details>
+
+  
+तद् एव पदं पुनः विशेष्यते --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The very State is being elaborated again:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+उस परमपदको कैसे पुरुष प्राप्त करते हैं सो कहते हैं --, जो मानमोहसे मुक्त हैं -- जिनका अभिमान और अज्ञान नष्ट हो गया है; ऐसे जो मानमोह से रहित हैं; जो,जितसङ्गदोष हैं -- जिन्होंने आसक्तिरूप दोषको जीत लिया है; जो नित्य अध्यात्मविचारमें लगे हुए हैं -- सदा परमात्माके स्वरूपकी आलोचना करनेमें तत्पर हैं; जो कामनासे रहित हैं -- जिनकी समस्त कामनाएँ निर्लेपभावसे ( मूलसहित ) निवृत्त हो गयी हैं; ऐसे यति -- संन्यासी जो कि सुखदुःख नामक प्रिय और अप्रिय आदि द्वन्द्वोंसे छूटे हुए हैं; वे मोहरहित ज्ञानी; उस उपर्युक्त अविनाशी पदको पाते हैं।
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -191,5 +208,4 @@ Free from pride and delusion, with the evil of attachment conquered, ever dwelli
 द्वंद्वाभिभूतानामकामित्वं कुत इति तत्राह-विमुक्ता इति ।  
 शीतोष्ण-सुख-दुःख-प्रियाप्रियादिद्वंद्वैर्विमुक्तत्वात् तेषामकामित्वं निरङ्कुशम् इत्यर्थः ।  
 एवं-विशेषण-विशिष्टैः सूरिभिः यत् पदं प्राप्यते तद् एव पुनर्विशिनष्टि—
-</details>
 </details>

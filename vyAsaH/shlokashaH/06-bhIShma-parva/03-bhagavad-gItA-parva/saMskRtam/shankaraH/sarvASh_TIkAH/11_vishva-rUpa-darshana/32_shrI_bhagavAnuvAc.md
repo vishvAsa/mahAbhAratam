@@ -5,54 +5,72 @@ title = "32 श्री भगवानुवाच"
 <details><summary>शङ्करः</summary>
 
 ॥11.32॥ --,**कालः अस्मि लोक-क्षय-कृत्** लोकानां क्षयं करोतीति  
-लोक-क्षय-कृत् **प्रवृद्धः** वृद्धिं गतः।  
-यदर्थं प्रवृद्धः तत् श्रृणु -- **लोकान् समाहर्तुं** संहर्तुम् **इह** अस्मिन् काले **प्रवृत्तः।  
-ऋते ऽपि** विनापि **त्वा** त्वां **न भविष्यन्ति** भीष्म-द्रोण-कर्ण-प्रभृतयः **सर्वे;** येभ्यः  
-तव आशङ्का; **ये अवस्थिताः प्रत्यनीकेषु** अनीक-मनीकं प्रति प्रत्यनीकेषु प्रतिपक्ष-भूतेषु अनीकेषु **योधाः** योद्धारः॥  
-यस्मात् एवम्
---,
-</details>
+लोक-क्षय-कृत् **प्रवृद्धः** वृद्धिं गतः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥11.32॥ --,**कालः अस्मि लोकक्षयकृत्** लोकानां क्षयं करोतीति लोकक्षयकृत् **प्रवृद्धः** वृद्धिं गतः। यदर्थं प्रवृद्धः तत् श्रृणु -- **लोकान् समाहर्तुं** संहर्तुम् **इह** अस्मिन् काले **प्रवृत्तः। ऋतेऽपि** विनापि **त्वा** त्वां **न भविष्यन्ति** भीष्मद्रोणकर्णप्रभृतयः **सर्वे;** येभ्यः तव आशङ्का; **ये अवस्थिताः प्रत्यनीकेषु** अनीकमनीकं प्रति प्रत्यनीकेषु प्रतिपक्षभूतेषु अनीकेषु **योधाः** योद्धारः॥ यस्मात् एवम्
---,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-11.32 Asmi, I am; the loka-ksaya-krt, world-destroying; kalah, Time;
-pravrddhah, grown in stature. Hear the purpose for which I have grown in
-stature: I am iha, now; pravrttah, engaged; samahartum, in annihilating;
-lokan, the creatures. Api, even; rte tva, without you; sarve, all-from
-whom your apprehension had arisen; the yodhah, warriors-Bhisma, Drona,
-Karna and others; ye, who are; avasthitah, arrayed; pratyanikesu, in the
-connfronting armies-in every unit of the army confronting the other; na
-bhavisyanti, will cease to exist. Since this is so-
+11.32 Asmi, I am; the loka-ksaya-krt, world-destroying; kalah, Time; pravrddhah, grown in stature.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.32॥ श्रीभगवान् बोले -- मैं लोकोंका नाश करनेवाला बढ़ा हुआ काल हूँ।
-मैं जिसलिये बढ़ा हूँ वह सुन; इस समय मैं लोकोंका संहार करनेके लिये
-प्रवृत्त हुआ हूँ; इससे तेरे बिना भी ( अर्थात् तेरे युद्ध न करनेपर भी )
-ये सब भीष्म; द्रोण और कर्ण प्रभृति शूरवीर -- योद्धालोग जिनसे तुझे आशङ्का
-हो रही है एवं जो प्रतिपक्षियोंकी प्रत्येक सेनामें अलगअलग डटे हुए हैं --
-नहीं रहेंगे।  
-  
-,
+॥11.32॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.32॥ स्वयं यद् अर्था च स्व-प्रवृत्तिः तत् सर्वं भगवानुक्तवान् इत्याह --
-**श्री-भगवान् इति।** कालः क्रिया-शक्त्य्-उपहितः परमेश्वरः; अस्मिन्निति
-वर्तमान-युद्धोपलक्षितत्वं कालस्य विवक्षितम्।  
-लोक-संहारार्थं
-त्वत्-प्रवृत्ताव् अपि नासावर्थवती प्रतिपक्षाणां भीष्मादीनां मत्प्रवृत्तिं
-विना संहर्तुमशक्यत्वाद् इत्याशङ्क्याह -- **ऋते ऽपीति।**
+॥11.32॥
+
+</details>
+
+</details>
+
+  
+यदर्थं प्रवृद्धः तत् श्रृणु -- **लोकान् समाहर्तुं** संहर्तुम् **इह** अस्मिन् काले **प्रवृत्तः।  
+ऋते ऽपि** विनापि **त्वा** त्वां **न भविष्यन्ति** भीष्म-द्रोण-कर्ण-प्रभृतयः **सर्वे;** येभ्यः  
+तव आशङ्का; **ये अवस्थिताः प्रत्यनीकेषु** अनीक-मनीकं प्रति प्रत्यनीकेषु प्रतिपक्ष-भूतेषु अनीकेषु **योधाः** योद्धारः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Hear the purpose for which I have grown in stature: I am iha, now; pravrttah, engaged; samahartum, in annihilating; lokan, the creatures. Api, even; rte tva, without you; sarve, all-from whom your apprehension had arisen; the yodhah, warriors-Bhisma, Drona, Karna and others; ye, who are; avasthitah, arrayed; pratyanikesu, in the connfronting armies-in every unit of the army confronting the other; na bhavisyanti, will cease to exist.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्रीभगवान् बोले -- मैं लोकोंका नाश करनेवाला बढ़ा हुआ काल हूँ। मैं जिसलिये बढ़ा हूँ वह सुन; इस समय मैं लोकोंका संहार करनेके लिये प्रवृत्त हुआ हूँ; इससे तेरे बिना भी ( अर्थात् तेरे युद्ध न करनेपर भी ) ये सब भीष्म; द्रोण और कर्ण प्रभृति शूरवीर -- योद्धालोग जिनसे तुझे आशङ्का हो रही है एवं जो प्रतिपक्षियोंकी प्रत्येक सेनामें अलगअलग डटे हुए हैं -- नहीं रहेंगे।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्वयं यद् अर्था च स्व-प्रवृत्तिः तत् सर्वं भगवानुक्तवान् इत्याह -- **श्री-भगवान् इति।** कालः क्रिया-शक्त्य्-उपहितः परमेश्वरः; अस्मिन्निति वर्तमान-युद्धोपलक्षितत्वं कालस्य विवक्षितम्। लोक-संहारार्थं त्वत्-प्रवृत्ताव् अपि नासावर्थवती प्रतिपक्षाणां भीष्मादीनां मत्प्रवृत्तिं विना संहर्तुमशक्यत्वाद् इत्याशङ्क्याह -- **ऋते ऽपीति।**
+
+</details>
+
+</details>
+
+  
+यस्मात् एवम् --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Since this is so-
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -163,5 +181,4 @@ I am the mighty world-destroying Time, now engaged in destroying the worlds. Eve
 प्रत्यनीकेषु प्रतिपक्षेषु ये ऽवस्थिताः  
 भीष्मद्रोणादयः, ते सर्वे त्वामृते विना ऽपि न भविष्यन्ति न जीविष्यन्ति, मत्-प्रातिकूल्यात् तवौदासीन्यमकिंचित्करमित्यर्थः ।  
 भीष्मादयो मयैव हता अपि निमित्त-मात्रं त्वं भवेत्याह—
-</details>
 </details>

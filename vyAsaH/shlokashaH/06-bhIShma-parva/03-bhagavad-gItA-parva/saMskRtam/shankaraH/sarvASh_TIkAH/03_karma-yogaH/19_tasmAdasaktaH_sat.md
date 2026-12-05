@@ -4,44 +4,69 @@ title = "19 तस्मादसक्तः सततम्"
 
 <details><summary>शङ्करः</summary>
 
-॥3.19॥ **तस्मात् असक्तः** सङ्ग-वर्जितः **सततं** सर्वदा **कार्यं** कर्तव्यं नित्यं **कर्म समाचर** निर्वर्तय।  
-**असक्तो हि** यस्मात् समाचरन् ईश्वरार्थं**कर्म**  
-कुर्वन् **परं** मोक्षम् **आप्नोति पूरुषः** सत्त्व-शुद्धि-द्वारेण इत्य् अर्थः॥  
-यस्माच्च
-</details>
+॥3.19॥ **तस्मात् असक्तः** सङ्ग-वर्जितः **सततं** सर्वदा **कार्यं** कर्तव्यं नित्यं **कर्म समाचर** निर्वर्तय।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥3.19॥ **तस्मात् असक्तः** सङ्गवर्जितः **सततं** सर्वदा **कार्यं** कर्तव्यं नित्यं **कर्म समाचर** निर्वर्तय। **असक्तो हि** यस्मात् समाचरन् ईश्वरार्थं**कर्म** कुर्वन् **परं** मोक्षम् **आप्नोति पूरुषः** सत्त्वशुद्धिद्वारेण इत्यर्थः॥ यस्माच्च
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-3.19 Since this is so, therefore, asaktah, remaining unattached;
-samacara, perform; satatam, always; karyam, the obligatory; daily karma,
-duty; hi, for; acaran, by performing; (one's) karma, duty; asaktah,
-without attachment, by doing work as a dedication to God; purusah, a
-person; apnoti, attains; param, the Highest, Liberation, through the
-purification of the mind. This is meaning. And (you should perform your
-duty) for the following reason also:
+3.19 Since this is so, therefore, asaktah, remaining unattached; samacara, perform; satatam, always; karyam, the obligatory; daily karma, duty; hi, for; acaran, by performing; (one's) karma, duty; asaktah, without attachment, by doing work as a dedication to God; purusah, a person; apnoti, attains; param, the Highest, Liberation, through the purification of the mind.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.19॥ जब कि ऐसी बात है इसलिये तू आसक्तिरहित होकर कर्तव्य नित्यकर्मोंका
-सदा भलीभाँति आचरण किया कर। क्योंकिअनासक्त होकर कर्म करनेवाला अर्थात्
-ईश्वरार्थ कर्म करता हुआ पुरुष अन्तःकरणकी शुद्धिद्वारा मोक्षरूप परमपद पा
-लेता है।
+॥3.19॥
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.19॥ सम्यग्-ज्ञान-निष्ठत्वाभावे कर्मानुष्ठानमावश्यकमित्याह **यत इति।**
-तस्मात् ज्ञान-निष्ठा-राहित्याद् इति यावत्।  
-मोक्षमेवापेक्षमाणस्य कथं कर्मणि
-फलान्तर-वति नियोगः स्याद् इत्य् आशङ्क्याह **असक्तो हीति।**
+॥3.19॥
+
+</details>
+
+</details>
+
+  
+**असक्तो हि** यस्मात् समाचरन् ईश्वरार्थं**कर्म**  
+कुर्वन् **परं** मोक्षम् **आप्नोति पूरुषः** सत्त्व-शुद्धि-द्वारेण इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+This is meaning.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जब कि ऐसी बात है इसलिये तू आसक्तिरहित होकर कर्तव्य नित्यकर्मोंका सदा भलीभाँति आचरण किया कर। क्योंकिअनासक्त होकर कर्म करनेवाला अर्थात् ईश्वरार्थ कर्म करता हुआ पुरुष अन्तःकरणकी शुद्धिद्वारा मोक्षरूप परमपद पा लेता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सम्यग्-ज्ञान-निष्ठत्वाभावे कर्मानुष्ठानमावश्यकमित्याह **यत इति।** तस्मात् ज्ञान-निष्ठा-राहित्याद् इति यावत्। मोक्षमेवापेक्षमाणस्य कथं कर्मणि फलान्तर-वति नियोगः स्याद् इत्य् आशङ्क्याह **असक्तो हीति।**
+
+</details>
+
+</details>
+
+  
+यस्माच्च
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+And (you should perform your duty) for the following reason also:
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -130,5 +155,4 @@ Therefore, without attachment, constantly perform the action which should be don
 पुरुषो निष्काम् अकर्मानुष्ठाता स्वाश्रमोचितं कर्म  
 समाचरन् सन् चित्त-शुद्धि-संजात-ज्ञान-द्वारा ऽविद्या-द्वय तत्-कार्य-परत्वेन विमानात् परं ब्रह्मात्म-स्वरूपावस्थान-लक्षणं मोक्षम् आप्नोति, ‘ब्रह्मविद् आप्नोति परम्꣡’ इति श्रुतेः ।  
 कथं पुनर् निष्काम-कर्मानुष्ठानान् मोक्ष-प्राप्तिर् इत्य् अत्र शिष्टाचारं प्रमाणयति—
-</details>
 </details>

@@ -5,68 +5,98 @@ title = "06 द्वौ भूतसर्गौ"
 <details><summary>शङ्करः</summary>
 
 ॥16.6॥ -- **द्वौ** द्वि-संख्याकौ **भूत-सर्गौ** भूतानां मनुष्याणां सर्गौ सृष्टी भूत-सर्गौ सृज्येतेति सर्गौ भूतान्य् एव सृज्यमानानि दैवासुर-संपद्द्वय-युक्तानि  
-इति द्वौ भूत-सर्गौ इति उच्येते; द्वया ह वै प्राजापत्या देवाश्चासुराश् च (बृह0 उ₀ 1।3।1) इति श्रुतेः।  
-**लोके अस्मिन्;** संसारे इत्य् अर्थः; सर्वेषां द्वैविध्योपपत्तेः।  
-कौ तौ भूत-सर्गौ इति; उच्येते -- प्रकृताव् एव **दैव आसुर एव च।** उक्तयोर् एव पुनः अनुवादे प्रयोजनम् आह -- **दैवः** भूत-सर्गः अभयं सत्त्व-संशुद्धिः (गीता 16।1) इत्य्-आदिना **विस्तरशः** विस्तर-प्रकारैः **प्रोक्तः** कथितः; न तु आसुरः विस्तरशः  
-अतः तत्-परिवर्जनार्थम् **आसुरं पार्थ; मे** मम वचनात् उच्यमानं विस्तरशः **श्रृणु** अवधारय॥  
-आ अध्याय-परिसमाप्तेः आसुरी संपत् प्राणि-विशेषणत्वेन प्रदर्श्यते; प्रत्यक्षी-करणेन च शक्यते  
-तस्याः परिवर्जनं कर्तुम् इति --,
-</details>
+इति द्वौ भूत-सर्गौ इति उच्येते; द्वया ह वै प्राजापत्या देवाश्चासुराश् च (बृह0 उ₀ 1।3।1) इति श्रुतेः।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः - मूलम्</summary>
-
-॥16.6॥ -- **द्वौ** द्विसंख्याकौ **भूतसर्गौ** भूतानां मनुष्याणां सर्गौ सृष्टी भूतसर्गौ सृज्येतेति सर्गौ भूतान्येव सृज्यमानानि दैवासुरसंपद्द्वययुक्तानि इति द्वौ भूतसर्गौ इति उच्येते; द्वया ह वै प्राजापत्या देवाश्चासुराश्च (बृह0 उ₀ 1।3।1) इति श्रुतेः। **लोके अस्मिन्;** संसारे इत्यर्थः; सर्वेषां द्वैविध्योपपत्तेः। कौ तौ भूतसर्गौ इति; उच्येते -- प्रकृतावेव **दैव आसुर एव च।** उक्तयोरेव पुनः अनुवादे प्रयोजनम् आह -- **दैवः** भूतसर्गः अभयं सत्त्वसंशुद्धिः (गीता 16।1) इत्यादिना **विस्तरशः** विस्तरप्रकारैः **प्रोक्तः** कथितः; न तु आसुरः विस्तरशः अतः तत्परिवर्जनार्थम् **आसुरं पार्थ; मे** मम वचनात् उच्यमानं विस्तरशः **श्रृणु** अवधारय॥ आ अध्यायपरिसमाप्तेः आसुरी संपत् प्राणिविशेषणत्वेन प्रदर्श्यते; प्रत्यक्षीकरणेन च शक्यते तस्याः परिवर्जनं कर्तुमिति --,
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-16.6 Dvau, two, in number; are the (kinds of) bhuta-sargau, creation of
-beings, of men. Sarga is derived from srj in the sense of that which is
-created. The persons themselves, who are created with the natures of
-gods and demons, are being spoken of as 'two creations of beings', which
-accords with the Upanisadic text, 'There were two classes of Prajapati's
-sons, the gods and the demons' (Br. 1.3.1). For, asmin, in this; loke,
-world, all (persons) can rationally be divided into two classes. Which
-are those two creations of beings; The answer is, the two are the daiva,
-divine; eva ca, and; the asura, the demoniacal which are being
-discussed. The Lord speaks of the need of restating the two that have
-been already referred to: Daivah, the divine creation of beings;
-proktah, has been spoken of; vistarasah, elaborately-in, 'Fearlessness,
-purity of mind,' etc. (1-3). But the demoniacal has not been spoken of
-in extenso. Hence, O son of Prtha, srnu, hear of, understand; the
-asuram, demoniacal; me, from Me, from My speech which is being uttered
-in detail, so that this may be avoided. Upto the end of the chapter the
-demoniacal nature is being presented as the alities of creatures; for,
-when this is directly perceived, it becomes possible to eschew it:
+16.6 Dvau, two, in number; are the (kinds of) bhuta-sargau, creation of beings, of men. Sarga is derived from srj in the sense of that which is created.
+
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.6॥ इस संसारमें मनुष्योंकी दो सृष्टियाँ हैं। जिसकी रचना की जाय वह
-सृष्टि है; अतः दैवी,सम्पत्ति और आसुरी सम्पत्तिसे युक्त रचे हुए प्राणी
-ही; यहाँ भूतसृष्टिके नामसे कहे जाते हैं। प्रजापतिकी दो संतानें हैं देव
-और असुर इस श्रुतिसे भी यही बात सिद्ध होती है। क्योंकि इस संसारमें सभी
-प्राणियोंके दो प्रकार हो सकते हैं। प्राणियोंकी वे दो प्रकारकी सृष्टियाँ
-कौनसी हैं इसपर कहते हैं कि इस प्रकरणमें कही हुई दैवी और आसुरी। कही हुई
-दोनों सृष्टियोंका पुनः अनुवाद करनेका कारण बतलाते हैं -- दैवी सृष्टिका
-वर्णन तो अभयं सत्त्वसंशुद्धिः इत्यादि श्लोकोंद्वारा; विस्तारपूर्वक किया
-गया। परंतु आसुरी सृष्टिका वर्णन विस्तारसे नहीं हुआ। अतः हे पार्थ उसका
-त्याग करनेके लिये; उस आसुरी सृष्टिको; तू मुझसेमेरे वचनोंसे;
-विस्तारपूर्वक सुन; यानी सुनकर निश्चय कर।  
-  
-,
+॥16.6॥ इस संसारमें मनुष्योंकी दो सृष्टियाँ हैं।
+
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.6॥ निर्दयानां रक्षसां संपत्तृतीयास्ति सा
-कस्मान्नोक्तेत्याशङ्क्यासुर्यामन्तर्भावाद् इत्याह -- **द्वाविति।** भूतानां
-द्वैविध्ये मानत्वेनोद्गीथ-ब्राह्मणमुदाहरति -- **द्वया हेति।**
+॥16.6॥ निर्दयानां रक्षसां संपत्तृतीयास्ति सा कस्मान्नोक्तेत्याशङ्क्यासुर्यामन्तर्भावाद् इत्याह -- **द्वाविति।** भूतानां द्वैविध्ये मानत्वेनोद्गीथ-ब्राह्मणमुदाहरति -- **द्वया हेति।**
+
+</details>
+
+</details>
+
+  
+**लोके अस्मिन्;** संसारे इत्य् अर्थः; सर्वेषां द्वैविध्योपपत्तेः।   
+कौ तौ भूत-सर्गौ इति; उच्येते -- प्रकृताव् एव **दैव आसुर एव च।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The persons themselves, who are created with the natures of gods and demons, are being spoken of as 'two creations of beings', which accords with the Upanisadic text, 'There were two classes of Prajapati's sons, the gods and the demons' (Br. 1.3.1). For, asmin, in this; loke, world, all (persons) can rationally be divided into two classes. Which are those two creations of beings; The answer is, the two are the daiva, divine; eva ca, and; the asura, the demoniacal which are being discussed.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिसकी रचना की जाय वह सृष्टि है; अतः दैवी,सम्पत्ति और आसुरी सम्पत्तिसे युक्त रचे हुए प्राणी ही; यहाँ भूतसृष्टिके नामसे कहे जाते हैं। प्रजापतिकी दो संतानें हैं देव और असुर इस श्रुतिसे भी यही बात सिद्ध होती है। क्योंकि इस संसारमें सभी प्राणियोंके दो प्रकार हो सकते हैं।
+
+</details>
+
+</details>
+
+उक्तयोर् एव पुनः अनुवादे प्रयोजनम् आह -- **दैवः** भूत-सर्गः अभयं सत्त्व-संशुद्धिः (गीता 16।1) इत्य्-आदिना **विस्तरशः** विस्तर-प्रकारैः **प्रोक्तः** कथितः; न तु आसुरः विस्तरशः  
+अतः तत्-परिवर्जनार्थम् **आसुरं पार्थ; मे** मम वचनात् उच्यमानं विस्तरशः **श्रृणु** अवधारय॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+The Lord speaks of the need of restating the two that have been already referred to: Daivah, the divine creation of beings; proktah, has been spoken of; vistarasah, elaborately-in, 'Fearlessness, purity of mind,' etc. (1-3). But the demoniacal has not been spoken of in extenso. Hence, O son of Prtha, srnu, hear of, understand; the asuram, demoniacal; me, from Me, from My speech which is being uttered in detail, so that this may be avoided.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+प्राणियोंकी वे दो प्रकारकी सृष्टियाँ कौनसी हैं इसपर कहते हैं कि इस प्रकरणमें कही हुई दैवी और आसुरी। कही हुई दोनों सृष्टियोंका पुनः अनुवाद करनेका कारण बतलाते हैं -- दैवी सृष्टिका वर्णन तो अभयं सत्त्वसंशुद्धिः इत्यादि श्लोकोंद्वारा; विस्तारपूर्वक किया गया।
+
+</details>
+
+</details>
+
+  
+आ अध्याय-परिसमाप्तेः आसुरी संपत् प्राणि-विशेषणत्वेन प्रदर्श्यते; प्रत्यक्षी-करणेन च शक्यते  
+तस्याः परिवर्जनं कर्तुम् इति --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Upto the end of the chapter the demoniacal nature is being presented as the alities of creatures; for, when this is directly perceived, it becomes possible to eschew it:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु आसुरी सृष्टिका वर्णन विस्तारसे नहीं हुआ। अतः हे पार्थ उसका त्याग करनेके लिये; उस आसुरी सृष्टिको; तू मुझसेमेरे वचनोंसे; विस्तारपूर्वक सुन; यानी सुनकर निश्चय कर।  
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
 संपद्-द्वय-युतेभ्यो ऽतिरिक्तानाम् अपि  
-प्राणि-भेदानां संभवात् कुतो भूतानां
-द्वित्व-नियतिर् इत्य् आशङ्क्याह -- **सर्वेषाम् इति।**
+प्राणि-भेदानां संभवात् कुतो भूतानां द्वित्व-नियतिर् इत्य् आशङ्क्याह -- **सर्वेषाम् इति।**
+
+</details>
+
+</details>
+
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -202,5 +232,4 @@ when this is directly perceived, it becomes possible to eschew it:
 न चासुर-सर्गस्य परिहर्तव्यत्वेन  
 तद् वेदनम् अनर्थकम् इति वाच्यम्, तथाथाऽऽत्म्य-ज्ञानाभावे परिहर्तुमशक्यत्वात् तत्-परिहाराय तद् वेदनं युक्तमित्य् अर्थः ।  
 ज्ञात्वा खलु परिहर्तव्यमित्यासुरीं संपदं विस्तरशो निरूपयति--प्रवृत्तिं चेत्यादिभिर् द्वादशभिः ।
-</details>
 </details>
