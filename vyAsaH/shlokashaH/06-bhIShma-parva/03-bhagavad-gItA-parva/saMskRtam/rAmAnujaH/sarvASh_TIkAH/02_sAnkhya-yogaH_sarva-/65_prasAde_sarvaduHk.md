@@ -1,0 +1,124 @@
++++
+title = "65 प्रसादे सर्वदुःखानाम्"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥2.65॥ अस्य पुरुषस्य मनसः प्रसादे सति प्रकृति-संसर्ग-प्रयुक्त-सर्व-दुःखानां हानिर् उपजायते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+When the mind of this person gets serene, he gets rid of all sorrows originating from contact with matter.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**प्रसादे** इति श्लोके प्रसाद-हानि-शब्दयोः क्रमात् षष्ठी-द्वयान्वय-भ्रमं व्युदस्यन्न् अन्वय-प्रकारम् आह -- **अस्येति**।
+
+> दुःखाज्ञान-मला धर्माः प्रकृतेस् ते न चात्मनः \[वि.पु. 6।7।22\]
+
+इत्याद्य्-अभिप्रेतौपाधिकत्वेन हानि-योग्यत्वार्थम् आह -- **प्रकृतीति**।
+</details>
+</details>
+
+
+प्रसन्न-चेतस आत्मावलोकन-विरोधि-दोष-रहित-मनसस् तदानीम् एव हि विविक्तात्म-विषया बुद्धिर् मयि पर्यवतिष्ठते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+For, in respect of the peson whose mind is serene, i.e., is free from the evil which is antagonistic to the vision of the self, the Buddhi, having the pure self for its object, becomes established immediately.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रतिबन्धकाभावे ह्य् आशु कार्योत्पत्तिर् इत्य् अभिप्रायेण **प्रसन्न-चेतस** इत्य् अस्यार्थम् आह -- **आत्मावलोकन-विरोधि-दोष-रहित-मनस** इति।
+</details>
+</details>
+
+
+अतो मनः-प्रसादे सर्व-दुःखानां हानिर् भवत्य् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, when the mind is serene, the loss of all sorrow surely arises.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मनः-प्रसादस्य सर्व-दुःख-हानि-हेतुत्वम् आत्म-दर्शन-हेतुत्वाद् उपपद्यत इति हेत्व्-अर्थस्य **हि**-शब्दस्यार्थम् आह -- **अत** इति।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+Peacefootnote{Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.} (or purity) of mind attained, all afflictions to him are at an end. To the pure-minded, soon indeed comes wisdomfootnote{'Wisdom' is the transcendent consciousness with reference to ātmā (ātma-darśana).}'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P21]] Sloka 65
+
+प्रसादे  
+सर्वदु  
+:खानां  
+हानिरस्योपजायते  
+।  
+प्रसन्नचेतसो  
+ाशुह्य  
+ाशु बुद्धि  
+: पर्यवतिष्ठते  
+॥ 65 ॥  
+अस्य प्रसादे When this persons mind is clear or pure or at peace सर्वदु:खानां  
+हानि: उपजायते destruction of all grief happens. प्रसन्न चेतस: That such a  
+person who has pure mind, बुद्धि: his knowledge of the Atman आशु पर्यवतिष्ठते  
+shines forth soon. हि Is this not well known ?  
+
+Page 21 of 33
+
+[[P22]] अस्य  
+पुरुषस्य  
+मनसः  
+प्रसादे  
+सति  
+प्रकृतिसंसर्गप्रयुक्तसर्वदुः  
+प्रकृतिसंसर्गप्रयुक्तसर्वदुःखानां  
+खानां  
+हानिः  
+उपजायते  
+। प्रसन्नचेतसः  
+आत्मावलोकनविरोधिदोषरहितमनसः  
+तदानीम्  
+एव  
+हि  
+विविक्तात्मविषया  
+बुद्धिः  
+मयि  
+पर्यवतिष्ठते  
+; अतो  
+मनःप्रसादे  
+र्वदुःखानां  
+हानिः  
+भवति  
+एव  
+।  
+For such a person, if the mind becomes pure, all the दु:खs which come  
+
+due to the contact with matter will get destroyed. For such a person
+
+who is प्रसन्न चेतस – that is one who has a pure mind without the defects  
+preventing आत्मावलोकन, the ज्ञान of the शुद्धात्मन् who is different and  
+distinct compared to the प्रकृति arises. Due to that only when that  
+मन:प्रसाद happens, all the दु:खs will definitely get destroyed.  
+प्रकृतिसंसर्गप्रयुक्त – As told in Vishnu Purana, ‘दु:खाज्ञानमला धर्मा: प्रकृतेस्ते न चात्मन: ।  
+निर्वाणमय एवायम् आत्मा ज्ञानमयोऽमल: ॥‘ (वि.पु. 6-7-22) – The दु:खs are all  
+connected with प्रकृति and not आत्मन् and they appear as औपाधिक in the Atman  
+
+and so they are to be destroyed is the meaning.
+</details>

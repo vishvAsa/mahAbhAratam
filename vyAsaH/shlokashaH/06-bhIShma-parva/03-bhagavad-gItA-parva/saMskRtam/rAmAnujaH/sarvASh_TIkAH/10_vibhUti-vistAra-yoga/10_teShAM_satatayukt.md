@@ -1,0 +1,161 @@
++++
+title = "10 तेषां सततयुक्तानाम्"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥10.10॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.10॥ भगवद्-गुण-विभूति-ज्ञानस्य भक्त्य्-उत्पत्ति-विवृद्धि-हेतुत्वम् उक्तम्;  
+तथा-विध-विवृद्ध-भक्तेर् भगवत्-प्राप्ति-पूर्व-भावि-विशदतम-साक्षात्कार-रूपावस्था-विशेष-हेतुत्वं  
+भगवत्-प्रसादावान्तर-व्यापारकम् उच्यते -- **तेषाम्** इति।
+</details>
+</details>
+
+**तेषां सतत-युक्तानां** मयि सतत-योगम् आशंसमानानां मां भजमानानाम्  
+अहं **तम्** एव **बुद्धियोगं** विपाक-दशापन्नं **प्रीतिपूर्वकं ददामि  
+येन ते माम् उपयान्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+To those 'ceaselessly united with Me,' namely, those who desire ceaseless union with Me, and who are worshipping Me, I grant with love, that same 'Buddhi-yoga' or devotional attitude of a mature state. By that they come to Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**मयि सतत-योगम् आशंसमानानाम्** इति।  
+न हि सततं समाधान-रूपो योगः शक्यः।  
+सतत-शब्देन प्रतिदिन-विवक्षा च न स्वारसिकी;  
+न च प्राप्ति-रूप-सतत-योग इदानीं वृत्तः;  
+अत आशंसार्थत्वम् एव युक्तम् इति भावः।  
+
+**तम् एवेति** -- आशंसा-विषयान्तर्गतम् एवेत्य् अर्थः।  
+
+सतत-योगाशंसयैव भजने प्रीति-रूपत्वस्य फलितत्वात् **प्रीतिपूर्वकम्** इत्य् अस्य भजनान्वये प्रयोजनं नास्ति;  
+**ददामीत्य्** अनेनान्वये तु भजनावान्तर-व्यापार-कथन-रूपेण परमोदारत्वादि-भगवद्-गुण-गण-प्रकाशनेन च महत् प्रयोजनम् इत्य् अभिप्रायेण **प्रीतिपूर्वकं ददामीत्य्** अन्वय उक्तः।  
+
+**माम् उपयान्तीत्य्** अत्रापरामृष्ट-पद-पदार्थैर् मूढैर् ऐक्यापत्तिर् व्याख्याता।
+</details>
+</details>
+
+**किं च --**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Likewise:
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Them, ever athirst for union, I, in love, endow with that illuminated understanding by which they may pass to Me.'footnote{Vide Śrī Bhāshya, P: 562 (Telugu Edition).}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P23]] Sloka 10.10
+
+तेषां  
+तेषां सततयुक्तानां  
+सततयुक्तानां  
+सततयुक्तानां भजतां  
+भजतां  
+भजतां प्रीतिपूर्वकम्  
+प्रीतिपूर्वकम्  
+प्रीतिपूर्वकम् ।  
+ददामि  
+ददामि बुद्धियोगं  
+बुद्धियोगं  
+बुद्धियोगं तंतंतंतं येन  
+येन  
+येन मामुपयान्ति  
+मामुपयान्ति  
+मामुपयान्ति तेतेतेते ।।।।।।।। 10 ॥  
+10 ॥  
+तेषां सततयुक्तानां भजतां To such devotees who meditate upon ME desiring eternal communion with  
+ME ते येन माम् उपयान्ति by which Buddhi Yoga they attain ME तं बुद्धियोगं that Buddhi Yoga प्रीतिपूर्वकं  
+ददामि I will give them lovingly.  
+तेषां  
+तेषां सततयुक्तानां  
+सततयुक्तानां  
+सततयुक्तानां - मयि  
+मयि  
+मयि सततयोगम्  
+सततयोगम्  
+सततयोगम् आशंसमानानां  
+आशंसमानानां  
+आशंसमानानां मां  
+मां  
+मां भजमानानाम्  
+भजमानानाम्  
+भजमानानाम् अहं  
+अहं  
+अहं तमेव  
+मेव  
+मेव बुद्धियोगं  
+बुद्धियोगं  
+बुद्धियोगं विपाकदशापन्नं  
+विपाकदशापन्नं  
+विपाकदशापन्नं प्रीतिपूर्वकम्  
+प्रीतिपूर्वकम्  
+ददामि  
+ददामि; येन  
+येन  
+येन तेतेतेते माम्  
+माम्  
+माम् उपयान्ति  
+उपयान्ति  
+उपयान्ति ।  
+
+Page 23 of 77 [[P24]] To such devotees who meditate upon ME or do my Upasane desiring nityayoga with ME To such devotees who meditate upon ME or do my Upasane desiring nityayoga with ME – eternal communion with ME, I grant them lovingly that BuddhiYoga which has attained perfection. Through which BuddhiYoga they attain ME, such Bddhi perfection. Through which BuddhiYoga they attain ME, such BddhiYoga I grant them lovingly. Yoga I grant them lovingly.
+
+It was told that the knowledge of Bhagavan’s auspicious qualities and HIS sovereignty would lead to the rise and furthering of Bhakti. Now it is told here that such Bhakti would lead one to the state of vivid perception of Lord which happen just before attaining Bhagavan and that is also due to the wonderful grace of Bhagavan.
+
+सततयुक्तानाम् – Though the word युक्तानाम् means having attained already, it is not to be taken that  
+way in this context as such सततयोग is still not attained by the devotee. सतत is not to be used  
+along with Bhajana Yoga here. And सतत cannot be taken to mean ‘daily’ also here. सतत भजने is  
+not what is prayed here but सतत प्राप्ति of Bhagavan. And that is desired by such devotees.  
+Considering all these, bhashya is सततयोगम् आशंसमानानाम् – those desiring eternal communion.  
+
+Alwars say this all the time. Once they experience Bhagavan in the mind and immediately they
+
+show intense desire for बाह्य  
+संश्लेष – perceiving HIM directly – Oru NaaL kaaNa vaaraaye – alwar  
+says – I want to see your majestic walk – he prays. That is आशंसमानानाम् – desiring Bhagavan’s  
+
+eternal communion.
+
+प्रीतिपूर्वकं ददामि – This is a very significantly interpreted in our bhashya. The word भजताम् already  
+shows प्रीति – प्रीतिपूर्वमनुध्यानं भक्तिरित्यभिधीयते is told for Bhakti. And devotees who desire eternal  
+communion would worship HIM with love only. So प्रीतिपूर्वकं भजताम् would not be proper. And to  
+show the greatness of Bhagavan’s परमोदारत्व – supreme benevolence and grace etc., bhashya  
+is प्रीतिपूर्वकं ददामि.  
+And it is said न देवा दण्डमादाय रक्षन्ति पशुपालवत् । यं तु रक्षितुमिच्छन्ति बुद्ध्या संयोजयन्ति तम् । - Gods do  
+
+not protect using stick just as cow etc. Whoever they want to protect, they give them the right
+
+knowledge. Bhagavan says बुद्धियोगम् ददामि – knowledge of HIS essential nature, attributes,  
+
+sovereignty and so on.
+
+Page 24 of 77
+
+[[P25]] माम् उपयान्ति – The words माम् and उपयान्ति apply to Bhagavan and Devotees attaining HIM and  
+this clearly shows भेद between प्राप्य and the bhakti who attains HIM and this is established  
+
+through valid means.
+
+Shankara Bhashya – ददामि बुद्धियोगम् – ददामि प्रयच्छामि बुद्धियोगं बुद्धि: सम्यग्दर्शनं मत्-तत्वविषयं तेन योगो  
+बुद्धियोग: तं बुद्धियोगम् । येन बुद्धियोगेन सम्यग्दर्शनलक्षणेन मां परमेश्वरम् आत्मभूतम् आत्मत्वेन उपयान्ति प्रतिपद्यन्ते ।  
+
+Sloka
+</details>

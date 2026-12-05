@@ -1,0 +1,54 @@
++++
+title = "11 मयि चानन्ययोगेन"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥13.10॥ **मयि** सर्वेश्वरे **च** ऐकान्तिक-**योगेन** स्थिरा **भक्तिः**,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Constant devotion' means devotion with a single end, namely, Myself the Lord of all;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥13.11॥ **मयि** इत्य् अनेनान्य-भक्त्य्-उन्मूलनेनाव्यभिचारित्वोपयुक्ताकार-विवक्षामाह -- **मयि सर्वेश्वर** इति।  
+**अनन्य-योगेन** इति देवतान्तरादि-परित्यागः सङ्गृहीतः।  
+तत एव चाव्यभिचारित्वं तन्-मूलं स्थैर्यम्; अन्यथा पुनरुक्तेर् इत्य् अभिप्रायेणाह -- **ऐकान्त्य-योगेन स्थिरे**ति।  
+"अनन्य-योगेनापृथक्-समाधिना" इति शङ्करोक्तम् एतेन प्रत्युक्तम्।  
+न व्यभिचरितुं शीलम् अस्या इत्य् **अव्यभिचारिणी**ति।
+</details>
+</details>
+
+जन-वर्जित-देश-वासित्वं, जन-संसदि चाप्रीतिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'remaining in places free from people' means having no love for crowds of people.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+समाधि-विरोध-परिहाराद्य्-अर्थं **विविक्ते**त्यादि -- "अहेर् इव गणाद् भीतः" इत्यादिवत्।  
+उक्तं च मोक्षधर्मे --  
+
+> नैतादृशं ब्राह्मणस्यास्ति वित्तं  
+> यथैकता समता सत्यता च।  
+> सत्यं धृति(शीले स्थिति)र् दण्ड-निधानम् आर्जवं  
+> ततस्-ततश् चोपरमः क्रियाभ्यः \[म.भा.12।277।37\]  
+
+इति।  
+**जनो** ऽत्र सत्त्वोत्तरेतरः।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Fixture in soul-knowledge, and meditation on knowledge regarding (spiritual) truths. This is declared to be knowledge; what is contrary thereto is ignorance.'
+</details>

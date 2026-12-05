@@ -1,0 +1,151 @@
++++
+title = "24 उत्सीदेयुरिमे लोका"
++++
+
+<details><summary>रामानुजः</summary>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥3.24॥ शास्त्रम् एवानुसृत्य तवाकरणं नाद्रियेरन्न्  
+इत्य् अत्राह **उत्सीदेयुर्** इति।
+</details>
+</details>
+
+॥3.24॥ **अहं** कुलोचितं **कर्म** **न** चेत् **कुर्याम्**  
+एवम् एव सर्वे शिष्ट-**लोका** मद्-आचारायत्त-धर्म-निश्चया  
+
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+लोक-शब्दस्याचार-पर-जन-विषयताम् औचित्य-सिद्धाम् अभिप्रेत्योक्तं - **शिष्टलोका** इति।  
+**इमे** इतीदं-शब्द-बहुवचनयोः सामर्थ्यात् **सर्व+++(य्)+++** इत्युक्तम्।  
+सर्वेषां शास्त्रार्थानां सर्वैर् निश्चेतुम् अशक्यत्वाच्  
+छिष्टाचार-दत्त-दृष्टीनाम् उक्ताया अनुवृत्तेः प्रकारम् आलोच्योक्तं  
+**मदाचारेत्यादि**।
+</details>
+</details>
+
+अकरणाद् एव  
+**उत्सीदेयुः** नष्टा भवेयुः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+If I do not do the work suitable to My station in life, likewise all the virtuous men also, neglecting their duties by following My example, would be destroyed on account of not performing their duties. That is, they will become lost.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+विशरणाद्यर्थासम्भवात् पुरुषार्थहानाऽपुरुषार्थप्राप्तिरूपो नाश इहोत्साद इत्याह **नष्टा भवेयुर्** इति।  
+"असन्न् एव" (तै.आ.6) इत्य्-आदिवद् एतत्।
+</details>
+</details>
+
+
+
+शास्त्रीयाचाराणाम् अपालनात्  
+सर्वेषां शिष्ट-कुलानां  
+**सङ्करस्य च कर्ता स्याम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus I would be bringing about chaos among all virtuous men on account of My failure to conduct Myself as prescribed in the scriptures.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
++++(विहितस्य)+++ अकरणस्योत्साद-हेतुत्वे +++(सति)+++  
+अवान्तर-व्यापारः **सङ्करः**।  
+स च ब्राह्मणादि-धर्मस्य युद्ध-निवृत्त्य्-आदेः क्षत्रियादिभिर् अनुष्ठानम्।
+</details>
+</details>
+
+अत एव **इमाः प्रजा उपहन्याम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore I would be destroying all these people.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**उपहतिः** - पश्चाद् अपि कर्माऽनर्हता।
+</details>
+</details>
+
+
+एवम् एव त्वम् अपि  
+शिष्ट-जनाग्रेसर-पाण्डु-तनयः, युधिष्ठिरानुजो ऽर्जुनः सन्  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+स्वात्मनि दृष्टान्तभूते दर्शितम् अर्थं  
+दार्ष्टान्तिके ऽभिप्रेतं व्यञ्जयति  
+**एवम् एव त्वम्** इति।  
+"न मे पार्थास्ति" 3।22 इति पार्थ-शब्द-सम्बुद्ध्य्-अभिप्रेतम्  अनुविधेयत्वोपयोग्याकार-त्रयम् आह **शिष्टे**ति।  
+**युधिष्ठिर**-शब्दोपादानं युद्ध-प्रोत्साहनाय  
+रण-यज्ञाख्य-क्षेत्रे धर्म-निष्ठता-द्योतनार्थम्।  
+किं तव पित्रादि-प्रतिसम्बन्ध्य्-अन्तरेण  
+स्वयमेव हि **शिष्ट-जनाग्रेसर**तयोर्वशी--विराट-तनयादि-वृत्तान्तैः प्रसिद्धस् त्वम्  
+इत्य् अभिप्रायेणाह **अर्जुनः सन्न्** इति। 
+</details>
+</details>
+
+
+शिष्टतया यदि ज्ञान-निष्ठायाम् अधिकरोषि,  
+ततस् त्वद्-आचारानुवर्तिनो ऽकृत्स्न-विदः शिष्टाश् च मुमुक्षवः  
+स्वाधिकारम् अजानन्तः  
+कर्म-निष्ठायाम् अनधिकुर्वन्तो विनश्येयुः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Even so, if you, Arjuna, a son of Pandu and a brother of Yudhisthira and the foremost of the virtuous, claim to be qualified for Jnana Yoga, then the virtuous aspirants, who do not know everything and who follow your way, without knowing their own competency, would give up practising Karma Yoga and will be lost.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> "धर्मो हि शिष्टेनानुष्ठेयः।  
+ज्ञान-योगश् च परम-धर्मः।  
+ततश् च तद्-अनुवर्तनं लोकस्य मोक्षायैव स्याद्।" 
+
+इति लोक-रक्षैव भवेद् इति शङ्कायाम् उक्तं -  
+**स्वाधिकारम् अजानन्त** इति।  
+तद् अनधिकारिणां तत्रानुप्रवेशेनोभय-भ्रष्टता स्याद् इति भावः।+++(5)+++
+</details>
+</details>
+
+
+अतो व्यपदेश्येन विदुषा  
+कर्मैव कर्तव्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore work should be done by one who is recognised as learned and worthy.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"लोकसङग्रहं" 3।20 इत्यादिनोक्तम् उपसंहरति अत इति।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Did I not Myself perform work, all these worldsfootnote{The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."} would go to ruin. I would be creating disorder (saṅkara) and working the downfall of all those creatures.'
+</details>

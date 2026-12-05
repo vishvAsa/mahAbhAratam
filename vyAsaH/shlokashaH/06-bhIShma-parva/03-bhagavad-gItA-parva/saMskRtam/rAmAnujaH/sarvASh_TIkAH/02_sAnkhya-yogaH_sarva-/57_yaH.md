@@ -1,0 +1,124 @@
++++
+title = "57 यः"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥2.57॥ 
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अथ व्यतिरेक-सञ्ज्ञाख्या द्वितीया दशोच्यत इत्याह -- **ततो ऽर्वाचीन-दशेति**।
+</details>
+</details>
+
+**यः सर्वत्र** प्रियेषु **अनभिस्नेहः** उदासीनः,  
+प्रिय-संश्लेष-विश्लेष-रूपं **शुभाशुभं प्राप्य** अभिनन्दन-द्वेष-रहितः,  
+सो ऽपि स्थितप्रज्ञः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+He, who, has no love for all pleasing objects, i.e., who is indifferent to them, and who does not feel attraction or repulsion when he is united with or separated from attractive or repulsive objects respectively, who neither rejoices at the former, nor hates the latter - he also is of firm wisdom.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अप्रियेषु स्नेह-प्रसङ्गाभावात् प्रिय-मात्र-विषयः **सर्वत्र** इति शब्द इति दर्शयति -- **प्रियेष्व्** इति।  
+अभिस्नेहस्य प्रवृत्ति-पर्यन्ततया तद्-अभावो ऽत्र तद्-विशेषोपादान-वृत्ति-राहित्य-पर्यन्त इत्याह -- **उदासीन** इति।  
+
+एतेन **प्रियेत्यादिना** च व्यतिरेक-सञ्ज्ञात्वं व्यनक्ति।  
+अपक्वान् कषायान् पक्वेभ्यः पृथग् अनुसन्धाय तेषाम् अपि पाकापादन-दशा हि व्यतिरेक-सञ्ज्ञा।  
+तत्र स्वयं प्रियेषु प्रवृत्ति-रहितो दैवागत-प्रिय-संश्लेष-विश्लेषयोश् चाभिनन्दनादि-रहित इत्य् उक्ते  
+पक्वेतरेषां रागादीनां पाकाभिलाषेण मनो-व्यापार-विशेष-निवारणम् उक्तं स्यात्।  
+अभिनन्दनं चात्राभितो नन्दनम्, अनुबन्धिषु कालान्तरेषु च प्रीत्यनुवृत्ति-हेतु-भूत-नन्दनम् इत्यर्थः।  
+एवं द्वेषे ऽपि।
+</details>
+</details>
+
+ततो ऽर्वाचीन-दशा प्रोच्यते --  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna now mentions the next lower state.
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘His will (or consciousness) is (said to be) established who, nowhere, forms attachments; who neither exults when an auspicious event may befal, nor abhors an inauspicious event befalling.’footnote{This stage is called Vyatireka-Samjñā,}
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P11]] Sloka 57
+
+ततः  
+अर्वाचीनदशा  
+प्रोच्यते  
+
+–
+
+The state prior to that (एकेन्द्रियसंज्ञा) is being told here now -  
+यस्सर्वत्रानभिस्नेह  
+: तत्तत्  
+प्राप्य  
+शुभाशुभम्  
+।  
+नाभिनन्दति  
+नद्वेष्टि  
+तस्य  
+प्रज्ञा  
+प्रतिष्ठिता  
+॥ 57 ॥ (  
+तिरेकव्य  
+तिरेक संज्ञा  
+
+)
+
+य: One who is सर्वत्र in all matters अनभिस्नेह: is disinterested and तत्तत्  
+शुभाशुभं प्राप्य having obtained those good or bad things नाभिनन्दति न द्वेष्टि does  
+not enjoy or hate तस्य प्रज्ञा प्रतिष्ठिता his prajna is steadfast and firm.  
+यः  
+सव  
+सर्वत्र  
+प्रियेषु  
+अनभिस्नेहः  
+उदासीनः  
+प्रियसंश्लेषविश्लेषरूपं  
+शुभाशुभं  
+प्राप्य  
+अभिनन्दनद्वेषरहितः  
+सोऽपि  
+स्थितप्रज्ञः  
+।  
+One who is उदासीन – disinterested or not bothered – in all the aspects  
+which are dear, and even after having obtained शुभ-अशुभ of the nature of  
+
+coming in contact with things which are dear to him or losing things
+
+which are dear to him, does not get joy or hatred, he is also a स्थितप्रज्ञ.  
+सर्वत्रप्रियेषु अनभिस्नेह: - There is no question of स्नेह in matters related to अप्रिय  
+and so this word सर्वत्र applies to only that which is प्रिय is indicated as  
+सर्वत्र प्रियेषु.  
+This is explained by Swamy Deshika as ‘अपक्वान् कषायान् पक्वेभ्य: पृथगनुसन्धाय  
+तेषामपि पाक-आपादनदशा हि  
+तिरेकसंज्ञा’. One has to examine each of the defects  
+
+of the mind separately from the controlled ones and make them also come under control.
+
+Page 11 of 33
+
+[[P12]] He does not involve in things which are स्वयंप्रिय – dear by themselves. He  
+will not have any अभिनन्दन etc. (संतोष or द्वेष) towards प्रियसंश्लेष-प्रियविश्लेष caused  
+due to प्रारब्धकर्म or दैवागत. This means with regard to aspects which are not  
+controlled yet also, he will withdraw his मनो  
+ापार in order to control  
+राग etc.
+</details>

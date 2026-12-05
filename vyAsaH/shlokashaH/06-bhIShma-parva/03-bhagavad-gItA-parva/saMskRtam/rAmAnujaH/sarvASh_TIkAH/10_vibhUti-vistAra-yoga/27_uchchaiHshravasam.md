@@ -1,0 +1,50 @@
++++
+title = "27 उच्चैःश्रवसमश्वानां"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥10.27॥ सर्वेषाम् **अश्वानां** मध्ये **अमृत-मथनोद्भवम् उच्चैःश्रवसं मां विद्धि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥10.27॥ **अमृतोद्भवम्** इति जन्मतः प्रकर्ष-सूचनम्।  
+अमृतम् अत्र जलं मथ्यमानावस्था सुधैव वा।
+</details>
+</details>
+
+**गजेन्द्राणां** सर्वेषां मध्ये ऽमृत-मथनोद्भवम् **ऐरावतं** मां विद्धि। अमृतोद्भवम् इत्य् ऐरावतस्यापि विशेषणम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+गजेन्द्र-शब्देन दिग्-गजा विवक्षिताः।  
+तेषु प्रधानतया दिक्-पालेश्वरस्य शची-पतेर् औपवाह्य ऐरावतः।  
+अमृतोद्भवत्वं च काकाक्षि-न्यायाद् ऐरावते ऽप्य् अन्वेतव्यम्।  
+रथन्तर-सामोद्भवत्वं वा द्रष्टव्यम्।
+</details>
+</details>
+
+**नराणां** मध्ये राजानं मां विद्धि॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+(Note: Ādidevānanda's combined summary for 10.26–10.29 omits verse 10.27.)
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+नराधिप-शब्देनैव निर्वाहकत्व-लक्षणो ऽतिशयः सिद्धः।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘Of steeds, know, I am Ucchaiṣravas, the nectar-bornfootnote{Amṛita = the Milky Ocean. The horse Ucchaiṣravas was born at the time of its churning.}; of elephant monarchs, Airāvata; of men, the king,—their ruler.
+</details>

@@ -1,0 +1,263 @@
++++
+title = "34 अकीर्तिञ् चापि"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥2.34॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥2.34॥ एवं दृष्टादृष्ट-रूप-फल-हानिर् अदृष्ट-प्रत्यवायश् चोक्तः।  
+अथ दृष्ट-प्रत्यवायम् आह -- **अकीर्तिं चेति**।  
+अकीर्तिर् इह दुष्कीर्तिः।
+</details>
+</details>
+
+न केवलं निरतिशय-सुख-कीर्ति-हानि-मात्रम्।  
+पार्थो युद्धे प्रारब्धे पलायित इत्य् अव्ययां सर्व-देश-काल-व्यापिनीम् **अकीर्तिं च** समर्थान्य् असमर्थानि सर्वाणि **भूतानि कथयिष्यन्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+You will then incur not merely the loss of all happiness and honour but will be the object of disrespect by all people, the alifies and even the unalified, for all time. They will ridicule you saying, 'When the battle began, Arjuna ran away.'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**न ते केवलम्** इत्यादाव् अपि पारलौकिक-निरतिशय-पाप-मात्रम् इत्य् अनुसन्धेयम्।
+
+**प्रारब्धे पलायित** इति कान्दिशीकतया प्रथम-व्यापारम् अप्य् अकृत्वेति भावः।
+
+अव्यय-शब्देनाविनाशित्वाभिधानात् सर्व-काल-व्यापित्वम् उच्यतां,  
+सर्व-देश-व्यापित्वं तु कथम् उच्यते?  
+इत्थम् -- यद्य् अकीर्तिः सर्व-देश-व्यापिनी न स्यात्,  
+सर्व-काल-व्यापिन्य् अपि न स्यात्;  
+काल-क्रमेण सङ्कोचाद् विच्छेदोपपत्तेर् इति।  
+यद्वा देशतः कालतश् चान्यूनत्वम् एवात्राव्ययत्वं विवक्षितम्।
+
+**भूतान्य् अपीति** अपि-शब्दान्वयः।  
+चापीत्य् अनतिरिक्तार्थत्वे निष्प्रयोजनत्वन् ततो **भूतानि** इति सामान्य-निर्देशात्।  
+अपि-शब्दान्वय-बलाच् चोक्तं **समर्थान्य् असमर्थान्य् अपीत्यादि**।
+</details>
+</details>
+
+ततः किम् इति चेत् --  
+शौर्य-वीर्य-पराक्रमादिभिः सर्व-**सम्भावितस्य** तद्-विपर्यय-जा ह्य् **अकीर्तिर् मरणाद् अतिरिच्यते।**  
+एवं-विधाया अकीर्तेर् मरणम् एव तव श्रेय इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+It it be asked, 'What if it be so;", the reply is: 'To one who is honoured by all for courage, prowess, valour, etc., this kind of dishonour arising from the reverse of these attributes, is worse than death; The meaning is that itself would be better for you than this kind of dishonour.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अकीर्तेर् इष्टत्वम् आशङ्क्योत्तरार्धम् उच्यत इत्याह -- **ततः किम्** इति।  
+चश् शङ्का-निराकरणार्थः।  
+अर्जुनस्य सम्भावितत्व-हेतून् आह -- **शौर्येति**।  
+**सर्व-सम्भावितस्येति** -- पूर्व-निर्दिष्टैः समर्थैर् असमर्थैश् च भूतैः सम्भावितस्येत्य् अर्थः।
+
+ननु मरणाद् अतिरेकः किं हेयतया, उपादेयतया वा?  
+न प्रथमः -- "जीवन् भद्राणि पश्यति" (म.भा.), "आत्मार्थे पृथिवीं त्यजेत्" इत्यादिवचनात्।  
+न द्वितीयः -- प्रकरण-विरोधाद् इत्य् अत्राह -- **एवं-विधाया** इति।  
+"जीवन् भद्राणि" इत्यादिकं तु क्षत्रियापुत्रस्य ते ऽद्य नोपादेयम्।  
+न चेयम् अकीर्तिर् लघीयसी, येन मरणाच् छ्रेयसी स्यात्;  
+किन्त्व् एवं-विधा सर्व-काल-देश-व्यापिनी।  
+इयं च नरकायापि स्यात्, तथैव स्मृत्यादि-सिद्धत्वात्।  
+तथा चोत्तरस्मिन् रामायणे (वि. 7।45।12-13) रघुनाथ-वाक्यम् --
+
+> अकीर्तिर् यस्य गीयेत लोके भूतस्य कस्यचित्।  
+> पतत्य् एवाधमान् लोकान् यावच् छब्दः स कीर्त्यते॥ इति।
+
+युद्धे मरणं तु तत एव स्वर्गाय स्याद् इति भावः।
+</details>
+</details>
+
+बन्धु-स्नेहात् कारुण्याच् च युद्धान् निवृत्तस्य शूरस्य ममाकीर्तिः कथम् आगमिष्यतीत्य् अत्राह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+If it is said, 'How could dishonour accrue to me, who am a hero, but have withdrawn from the battle only out of love and compassion for my relatives;' the reply is as follows:
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Besides, people (the world) will be narrating of thy eternal disgrace; but disgrace to a man of honor is worse than death.'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P21]] Sloka 34
+
+अकीᳺत  
+चापि  
+भूतानि  
+कथयिष्यन्ति  
+तेऽ  
+याम्  
+तेऽव्य  
+।  
+संभावितस्य  
+चाकीर्ति  
+: मरणादतिरिच्यते  
+॥ 34 ॥  
+अपिच Also, भूतानि all beings ते अ  
+याम् अकीᳺत कथयिष्यन्ति will keep telling  
+about your never dieing ill fame संभावितस्य For a respected person च  
+अकीर्ति: such ill fame मरणात् अतिरिच्यते is bigger than death (means worse  
+
+than death).
+
+न तेतेतेते केवलं  
+निरतिशयसुखकीर्तिहानिमात्रम्  
+, पार्थो  
+युद्धे  
+प्रारब्धे  
+पलायित  
+: इत्यव्य  
+यां  
+
+–
+
+सर्वदेशकालव्य  
+ापिनीमकीᳺत  
+च समर्थान्यसमर्थान्यपि  
+सर्वाणि  
+भूभूभूभूतानि  
+तानि  
+कथयिष्यन्ति  
+। तत  
+: किमिति  
+चेत्  
+
+–
+
+शौय  
+शौर्य  
+-वीय  
+वीर्य  
+-पराक्रमादिभि  
+: सर्वसंभावितस्य  
+तद्विपर्ययजा  
+कीर्तिह्य  
+कीर्ति: मरणादतिरिच्यते  
+; एवं  
+एवंविधाया  
+विधाया  
+अकीर्ते  
+
+:
+
+मरणमेव  
+तव  
+श्रेय  
+इत्यर्थ  
+: ।  
+The दृष्ट-अदृष्टरूपफलहानि and अदृष्टप्रत्यवाय (papa) was told. Now the दृष्टप्रत्यवाय is  
+being told – what is seen and experienced here. Here अकीर्ति means दुष्कीर्ति.  
+न तेतेतेते केवलं  
+निरतिशयसुखकीर्तिहानिमात्रम्  
+
+, – Not only you will lose the fame which
+
+leads to निरतिशयसुख. Here न केवलं includes that not only निरतिशयपाप which is  
+पारलौकिक but even here you will get अकीर्ति.  
+पार्थो  
+युद्धे  
+प्रारब्धे  
+पलायित  
+
+: - Partha turned back and ran away when the war had started, not even taking the very first step being weak, shaken badly. Page 21 of 57
+
+[[P22]] इत्यव्य  
+यां  
+– सर्वदेशकालव्य  
+ापिनीमकीᳺत  
+– Bhashya gives special meaning for अ  
+यां –  
+सर्वदेशकालव्य  
+ापिनीम् – The word अ  
+य means अविनाशि that which does not get  
+destroyed. So, should it not just mean सर्वकालव्य  
+ापि and how can सर्वदेशव्य  
+ापित्व  
+be told? The answer is if it is not सर्वदेशव्य  
+ापिनी it would also not be  
+सर्वकालव्य  
+ापिनी because over a period of time it may get destroyed due to  
+सङ्कोच. So it is both.  
+च समर्थान्यसमर्थान्यपि  
+सर्वाणि  
+भूभूभूभूतानि  
+तानि  
+कथयिष्यन्ति  
+– The word चापि in mula sloka is  
+commented as समर्थान्यसमर्थान्यपि सर्वाणि भूतानि – everyone, whether capable or  
+
+incapable they all will talk ill of you.
+
+तत  
+: किमिति  
+चेत्  
+
+– Krishna says further thinking that Arjuna will say ‘so
+
+what if I get अकीर्ति, let me get it’.  
+शौय  
+शौर्य  
+-वीय  
+वीर्य  
+-पराक्रमादिभि  
+: सर्वसंभावितस्य  
+– Arjuna is a well-respected one, संभावित is  
+
+being told. You are well respected due to your valour, heroism,
+
+courage and other qualities. सर्वसंभावितस्य – means you were held in high  
+
+respect by both capable and the incapable as was told earlier.
+
+तद्विपर्ययजा  
+कीर्तिह्य  
+कीर्ति: मरणादतिरिच्यते  
+
+– Here a doubt may arise – it is told that it
+
+is greater than death or it exceeds death – So is death as उपादेय  
+(worthy of taking) or हेय (rejecting) ? It cannot be उपादेय because it is  
+told that one should live – जीवन् भद्राणि पश्यति (भा.वि. 38-44) (also in  
+Ramayana), ‘आत्मार्थे पृथिवीं त्यजेत्’ (भा. उ. 127-49). Here it is told that one  
+
+should live and then only one will see good things sometime ot the other and for protecting one’s sharira one should reject even the entire world. So what is wrong if he leaves this war ? is the doubt.
+
+It cannot be as हेय also – then it would become opposed to this प्रकरण as  
+it is told here to reject अकीर्ति and welcome even मरण in this धर्मयुद्ध.  
+एवंविधाया  
+अकीर्ते  
+: मरणमेव  
+तव  
+श्रेय  
+इत्यर्थ  
+: - This kind of अकीर्ति – that means जीवन्  
+भद्राणि पश्यति is not for you, who are the वीरक्षत्रिय son of a क्षत्रिया. And this  
+अकीर्ति is not small by which it may be better than death. If it is just  
+small infamy, he may live with it. But this अकीर्ति is सर्वदेशकालव्य  
+ापिनी –  
+bhashya says – it will also lead to नरक. It is told so in स्मृतिs. In  
+Uttara Ramayana, ‘अकिर्तिर्यस्य गीयेत लोके भूतस्य कस्यचित् । पतत्येवाधमान् लोकान् यावच्छब्दस्स  
+कीर्त्यते ॥‘ – as long as ones infamy is being talked about, one will not  
+get सद्गति but will be lying in अधमलोकs only. While death in a war such  
+as this will immediately get one स्वर्गलोक.  
+
+Page 22 of 57
+</details>

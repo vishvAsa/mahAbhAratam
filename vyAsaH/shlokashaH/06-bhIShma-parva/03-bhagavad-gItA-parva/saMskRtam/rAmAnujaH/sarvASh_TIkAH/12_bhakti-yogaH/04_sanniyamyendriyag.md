@@ -1,0 +1,228 @@
++++
+title = "04 सन्नियम्येन्द्रियग्रामं"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥12.4॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥12.4॥ अक्षर-निष्ठस्यापकर्षम् आह -- **ये त्व् अक्षरम्** इत्यादि-श्लोक-त्रयेण।
+</details>
+</details>
+
+**ये त्व् अक्षरं** प्रत्यग्-आत्म-स्वरूपम्  
+**अनिर्देश्यं** देहाद् अन्यतया देवादि-शब्दानिर्देश्यम्  
+अत एव चक्षुर्-आदि-करणानभिव्यक्तं  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+The individual self meditated upon by those who follow the path of the 'Aksara' (the Imperishable) is thus described: It cannot be 'defined' in terms indicated by expressions like gods and men etc., for It is different from the body; It is 'imperceptible' through the senses such as eyes;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सर्व-प्रकार-निर्देश-निषेधस्य स्व-वचन-विरोधादि-दुष्टत्वाद् यथावस्थित-स्वरूपे निषेध्यतया विवक्षितं निर्देश-विशेषं स-हेतुकम् आह -- **देहाद् अन्यतयेति**।  
+यद्यपि देहाद् अन्यस्मिन्न् अपि देहिनि देह-द्वारा देवादि-शब्दाः प्रवर्तन्ते,  
+तथापि विविच्य निर्देष्टव्ये प्रकृति-सम्बन्ध-रहिते चापवृक्तात्म-स्वरूपे तावत् तादृश-वृत्तिर् अपि न सम्भवतीत्य् अभिप्रायः।  
+तत एव देहाद् अन्यतयैवेत्य् अर्थः।  
+अत्यन्तानभिव्यक्तत्व-विवक्षायाम् "**उपासते**" इति स्व-वाक्येनापि विरोध इत्य् अभिप्रायेणाह -- **चक्षुर्-आदि-करणानभिव्यक्तम्** इति।
+</details>
+</details>
+
+**सर्वत्रगम् अचिन्त्यं च** सर्वत्र देवादि-देहेषु वर्तमानम् अपि  
+तद्-विसजातीयतया तेन तेन रूपेण चिन्तयितुम् अनर्हम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+It is 'omnipresent and unthinkable,' for though It exists everywhere in bodies such as those of gods and others, It cannot be conceived in terms of those bodies, as It is an entity of an altogether different kind;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सर्वत्रगम्** इत्य् अत्राणुत्व-श्रुति-विरोध-परिहारायाह -- **देवादि-देहेष्व्** इति।  
+यद् वा निषेध्यस्य चिन्त्यत्वस्य प्रसङ्गार्थं **सर्वत्रगम्** इत्य् उक्तम् इत्याह -- **देवादि-देहेषु वर्तमानम् अपीति**।  
+**तेन तेन रूपेणेति** -- आत्म-चिन्ता-विधि-विरोधाच् चिन्त्य-मात्र-निषेधो न शक्यत इति भावः।
+</details>
+</details>
+
+तत एव **कूटस्थं** सर्व-साधारणं  
+तत्-तद्-देवाद्य्-असाधारणाकारासम्बन्धम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+It is 'common to all beings' i.e., alike in all beings but different from the bodily forms distinguishing them;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**तत एव कूटस्थम्** इति -- तत्-तद्-विलक्षणत्वाद् इत्य् अर्थः।  
+अनेकेषां सन्तन्यमानानां पुरुषाणां साधारणो हि पूर्वः पुरुषः कूटस्थः;  
+अत्र तु साधारण्य-मात्रं लक्ष्यत इत्याह -- **सर्व-साधारणम्** इति।  
+एतेन कूट-शब्द-निर्दिष्ट-मायाध्यक्षत्वं वा राशि-वत्-स्थितत्वं वा वदन्तः प्रसिद्धार्थ-परित्यागादिभिर् निरस्ताः।  
+अतः "कूट इव निश्चलं वृद्धि-क्षयादि-रहितम्" इत्य् अप्य् अत्र मन्दम्।  
+नन्व् एकदा सर्व-साधारणत्वम् असिद्धं;  
+काल-भेदेन सर्व-जातीय-शरीर-परिग्रहे ऽपि सर्व-व्यक्ति-परिग्रहो नास्ति;  
+अतः कथं सर्व-साधारणत्वम्? इत्य् अत आह -- **देवादीति**।  
+न ह्य् असाधारणा देवत्वादय आत्मन्य् अव्यवधानेन सम्बध्यन्त इति भावः।
+</details>
+</details>
+
+अपरिणामित्वेन स्वासाधारणाकारान् न चलति;  
+न च्यवत इत्य् **अचलं**  
+तत एव **ध्रुवं** नित्यम्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+It is 'immovable' as It does not move out of Its unie nature, being unmodifiable, and therefore eternal.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उत्क्रान्त्यादि-मतो जीवस्य स्पन्द-निषेधादेर् अनुपपन्नत्वाद् अत्राचल-शब्द-विवक्षितम् आह -- **अपरिणामित्वेनेति**।  
+अनित्यत्वं हि परिणामेन व्याप्तम्।  
+ततश् च व्यापकाभावाद् व्याप्याभावो विवक्षित इत्य् अपुनरुक्तिर् इत्याह -- **तत एव ध्रुवम्** इति।
+</details>
+</details>
+
+**सन्नियम्येन्द्रिय-ग्रामं** चक्षुर्-आदिकम् इन्द्रिय-ग्रामं सर्व-स्व-व्यापारेभ्यः सम्यक् नियम्य  
+**सर्वत्र सम-बुद्धयः** सर्वत्र देवादि-विषमाकारेषु देहेष्व् अवस्थितेष्व् आत्मसु ज्ञानैकाकारतया सम-बुद्धयस्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Such aspirants are further described as those who, 'subduing their senses' like the eye from their natural operations, look upon all beings of different forms as 'eal' by virtue of their knowledge of the sameness of the nature of the selves as knowers in all.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"उपासते" \[12।2\] इत्य् अनेनैव मनो-नियमनस्य सिद्धत्वात्तद्-उपयुक्त-बाह्येन्द्रिय-व्यापार-नियमन-परतया व्याचष्टे -- **सम्यङ् नियम्येति**।
+
+> अहिंसा सत्यम् अस्तेयं ब्रह्मचर्य-परिग्रहः \[वि.ध.104।3; बृ.ना.31।76\]
+
+इत्यादिकम् अभिप्रेत्योक्तं **सर्वत्रेति**।
+
+> शुनि चैव श्व-पाके च पण्डिताः सम-दर्शिनः \[5।18\]
+
+इत्यादिकम् अभिप्रेत्य **आत्मसु ज्ञानैकाकारतया सम-बुद्धय** इत्य् उक्तम्।
+</details>
+</details>
+
+तत एव **सर्व-भूत-हिते रताः**  
+सर्व-भूताहित-रतित्वान् निवृत्ताः;  
+सर्व-भूताहित-रतित्वं ह्य् आत्मनो देवादि-विषमाकाराभिमान-निमित्तम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore they are not given 'to take pleasure in the misfortune of others,' as such feelings proceed from one's identification with one's own special bodily form.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**तत एव** -- सम-बुद्धित्वाद् एव।
+</details>
+</details>
+
+य एवम् अक्षरम् **उपासते ते** अपि **मां प्राप्नुवन्त्य् एव।**  
+मत्-समानाकारम् असंसारिणम् आत्मानं प्राप्नुवन्त्य् एवेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Those who meditate on the Imperishable Principle (individual self) in this way, even they come to Me. It means that they also realise their essential self, which, in respect of freedom from Samsara, is like My own Self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**य एवम् अक्षरम् उपासते** -- अक्षर-शब्द-वाच्यं प्रत्यग्-आत्मानं प्राप्यतया निश्चित्य परमात्मानं तत्-प्रापकतयोपासते।  
+**ते ऽपीति** -- मद्-व्यतिरिक्त-प्राप्यान्तर-निश्चयवन्तो ऽपीत्य् अर्थः।  
+**मां प्राप्नुवन्त्य् एव** -- "विष्णु-शक्तिः परा प्रोक्ता" \[वि.पु.6।7।61\] इत्य् उक्त-प्रकारेण "अविभागेन दृष्टत्वात्" \[ब्र.सू.4।4।3\] इत्य् अपृथक्-सिद्ध-विशेषण-भूतं मुक्त-स्वरूपं मत्-समानाकारं प्राप्नुवन्तीत्य् अर्थ इत्य् अर्थः।
+</details>
+</details>
+
+"मम साधर्म्यम् आगताः" (गीता 14।2) इति वक्ष्यते,  
+श्रूयते च -- "निरञ्जनः परमं साम्यम् उपैति" (मु॰ उ॰ 3।1।3) इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+So Sri Krsna will declare later on: 'Partaking of My nature' (14.2). Also the Sruti says: 'Untainted, he attains supreme eality' (Mun. U., 3.1.3).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रमेय-शरीरं साधीयः;  
+यदि प्रमाणम् उपलभामह इत्याशङ्क्य सोपबृंहण-श्रुतिम् उदाहरति -- **परमं साम्यम् उपैतीति**।
+</details>
+</details>
+
+तथा अक्षर-शब्द-निर्दिष्टात् कूटस्थाद् अन्यत्वं परस्य ब्रह्मणो वक्ष्यते --
+
+> कूटस्थो ऽक्षर उच्यते। (गीता 15।16)  
+> उत्तमः पुरुषस् त्व् अन्यः (गीता 15।17)
+
+इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Likewise He will declare the Supreme Brahman as being distinct from the freed self which is without modification and is denoted by the term 'Imperishable' (Aksara), and is described as unchanging (Kutastha). 'The Highest Person is other than this Imperishable' (15.16 - 17).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+ननु --
+
+> अथ परा यया तद् अक्षरम् अधिगम्यते \[मुं.उ.1।1।5\]  
+> अक्षरम् अम्बरान्त-धृतेः \[ब्र.सू.1।3।10\]
+
+इत्यादिषु पर-ब्रह्म-साधारणतया प्रयुज्यमानम् अक्षर-पदं कथं जीवात्म-वाचकम्?  
+उच्यते -- "अमृताक्षरं हरः" \[श्वे.उ.1।10\], "कूटस्थो ऽक्षर उच्यते" \[15।16\] इत्यादिषूक्तत्वाद् इत्याह -- **तथाक्षर-शब्द-निर्दिष्टाद्** इत्यादिना।
+</details>
+</details>
+
+"अथ परा यया तद् अक्षरम् अधिगम्यते" (मु॰ उ॰ 1।1।5)  
+इत्य् अक्षर-विद्यायां त्व् अक्षर-शब्द-निर्दिष्टं परम् एव ब्रह्म;  
+भूत-योनित्वाद् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+But in the teaching in Aksara-vidya 'Now that higher science by which that Aksara is known' (Mun. U., 1.5) the entity that is designated by the term Aksara is Supreme Brahman Himself; for He is the source of all beings, etc.
+</details>
+
+<details><summary>वेङ्कटनाथः - उत्तर-श्लोक-प्रसङ्गः (12.5)</summary>
+
+> पञ्चविंशकम् अव्यक्तं षड्विंशः पुरुषोत्तमः।  
+> एतज् ज्ञात्वा विमुच्यन्ते यतयः शान्त-बुद्धयः \[य.स्मृ.\]
+
+इत्य् उक्त-प्रकारेणाव्यक्त-जीवात्मासक्त-चेतसां **क्लेशस् त्व् अधिकतरः**;  
+मय्य् आवेशित-चेतस्त्वाभावात्।  
+**अव्यक्त-विषया मनो-वृत्तिः** सर्वेन्द्रियोपरति-रूपा।  
+ननु देहवत्त्वं सनकादीनाम् अपि सम्भवतीत्याशङ्क्य **देहात्माभिमान-युक्तैर्** इत्य् उक्तम्।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+Restraining well the group of senses, equal-minded everywhere, and well-disposed towards all beings, also reach Me.
+</details>

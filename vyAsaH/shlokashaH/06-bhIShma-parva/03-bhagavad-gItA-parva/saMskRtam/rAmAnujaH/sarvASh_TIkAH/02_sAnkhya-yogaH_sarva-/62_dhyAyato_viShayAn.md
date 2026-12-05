@@ -1,0 +1,435 @@
++++
+title = "62 ध्यायतो विषयान्पुंसः"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥2.62॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥2.62-2.63॥ उक्तान्योन्याश्रयण-फल-भूताया इन्द्रिय-जयात्म-दर्शनयोर् असिद्धेः प्रकारः श्लोक-द्वयेन प्रपञ्च्यत इत्याह -- **एवम्** इति।
+</details>
+</details>
+
+
+अनिरस्त-विषयानुरागस्य हि मय्य् अनिवेशित-मनस इन्द्रियाणि संयम्यावस्थितस्याप्य् अनादि-पाप-वासनया विषय-ध्यानम् अवर्जनीयं स्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Indeed, in respect of a person, whose attachment to sense-objects is expelled but whose mind is not focussed on Me, even though he controls the senses, contemplation on sense-objects is unavoidable on account of the impressions of sins from time immemorial.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अदृष्टात्म-स्वरूपस्य विषयान् ध्यायत इत्य् अनुवाद-सिद्धां विषयेषु स्वरस-वाहितां स-हेतुकाम् आह -- **अनिरस्तेति**।  
+अत्र **संयम्येति** निमीलनादि-मात्र-कृतं निवारणम् उच्यते।
+</details>
+</details>
+
+
+**ध्यायतो विषयान् पुंसः** पुनर् अपि **सङ्गो**ऽतिप्रवृद्धो जायते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Again attachment increases fully in 'a man who thinks about sense-objects'.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**उपजायत** इत्य् अत्रोपसर्गाभिप्रेतं विविच्य दर्शयति -- **अतिप्रवृद्धो जायत** इति।
+</details>
+</details>
+
+
+**सङ्गात् सञ्जायते कामः।** कामो नाम सङ्गस्य विपाक-दशा।  
+पुरुषो यां दशाम् आपन्नो विषयान् अभुक्त्वा स्थातुं न शक्नोति, स कामः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+From attachment arises desire.' What is called 'desire' is the further stage of attachment. After reaching that stage, it is not possible for a man to stay without experiencing the sense-objects.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सङ्ग-कामयोर् अभेदात् कार्य-कारण-भावानुपपत्तिर् इत्य् अत्राह -- **कामो नामेति**।  
+विपाक-दशा-शब्देन सामान्यत उक्तेऽपि व्यावृत्ताकार-प्रतिपत्तिर् न स्याद् इति तल्-लक्षणम् आह -- **पुरुष** इति।
+</details>
+</details>
+
+
+**कामात् क्रोधोऽभिजायते।** कामे वर्तमाने विषये चासन्निहिते सन्निहितान् पुरुषान् प्रत्य् एभिर् अस्मद्-इष्टं विहतम् इति क्रोधो भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'From such desire arises anger.' When a desire exists without its object being nearby, anger arises against persons nearby under the following. 'Our desire is thwarted by these persons.'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सर्वदा कामस्य क्रोध-हेतुत्वं नास्तीत्य् अत उक्तं -- **विषये चासन्निहित** इति।  
+न केवलं काम-प्रतिबन्धकानेव पुरुषान् प्रति क्रोधः,  
+अपितु कृत्याकृत्य-विवेकान्धतया तस्यां दशायाम् उपलभ्यमानान् सर्वान् प्रत्य् अपीति द्योतनाय **सन्निहितान्** इत्य् उक्तम्।
+
+ईश्वरोऽपि हि क्रोध-वेगम् अभिनयन् न कस्मिंश्चिद् एव रक्षसि द्रुह्यति --
+
+> स-देव-गन्धर्व-मनुष्य-पन्नगं जगत् स-शैलं परिवर्तयाम्य् अहम् \[वा.रा. 3।64।76\]
+
+इत्याह।  
+अयं चाभिजायत इत्य् अत्रोपसर्गाभिप्रेतार्थः -- अभितो जायत इत्य् अर्थः।
+</details>
+
+<details><summary>आदिदेवानन्दः - २.६३-प्रारम्भः</summary>
+
+'From anger there comes delusion'. Delusion is want of discrimination between what ought to be done and what ought not to be done. Not possessing that discrimination one does anything and everything. Then there follows the failure of memory, i.e., of the impressions of the earlier efforts of sense control, when one strives again to control the senses.
+</details>
+
+<details><summary>वेङ्कटनाथः - २.६३-व्याख्यानम्</summary>
+
+सम् इत्य् एकी-कारे ततोऽत्र **सम्मोहः** कृत्याकृत्य-विवेकात्मा मोह इत्य् अभिप्रायेणाह -- **कृत्येति**।  
+सम्मोहस्य स्मृति-भ्रंश-हेतुत्वेऽवान्तर-व्यापारम् आह -- **तयेति**।
+
+> क्रुद्धः पापं न कुर्यात् कः, क्रुद्धो हन्याद् गुरून् अपि \[म.भा. 3\]
+
+इत्याद्य्-अनुसारेणोक्तं **सर्वम्** इति।
+
+**ततश् चेति**। सावान्तर-व्यापारात् सम्मोहाद् इत्य् अर्थः।  
+स्मर्तव्ये प्रस्तुत-विषये स्मृति-भ्रंशं योजयति -- **प्रारब्ध** इति।  
+**स्मृति-भ्रंशाद्** इत्य् उत्तर-वाक्य-शृङ्खला-वशात् स्मृति-विभ्रम-शब्दस्य तद्-एकार्थत्वायोक्तं -- **स्मृति-भ्रंशो भवतीति**।
+
+**बुद्धि-नाश** इत्य् अत्र प्रकृतं बुद्धेर् विशेषम् आह -- **आत्मेति**।  
+न तावद् इह सामान्यतो ज्ञान-मात्रं बुद्धि-शब्दार्थः,  
+न चेतः पूर्वम् आत्म-दर्शनं सिद्धम्,  
+न च भविष्यद् आत्म-दर्शनादिकम् इदानीं नाश-योग्यम्।  
+अतस् तल्-लिप्सया कृतस् तद्-उपायानुष्ठानाध्यवसाय इहोपाय-स्मृति-साध्यो बुद्धि-शब्देनोच्यत इति भावः।
+
+**प्रणश्यतीत्य्** अत्र नित्यस्यात्मनो नाशो ह्य् असत्-समत्वम्।  
+तच् च यथावस्थिताकारानुपलम्भः।  
+स च देहात्म-भ्रमादि-कृतः, तत्रापि हेतुर् देह-सम्बन्ध इत्य् अभिप्रायेणोक्तं -- **संसारे निमग्न** इति।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+To the person who dotes on sense-objects, union therewith is generated. From union springs lust, and from lust springs hate (or wrath.)'
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P18]] Sloka 62, 63
+
+एवं  
+मयि  
+अनिवेश्य  
+मनः  
+स्वयत्नगौरवेणस्  
+वयत्नगौरवेणस्  
+वयत्नगौरवेण इन्द्रियजये  
+प्रवृत्तो  
+विनष्टो  
+भवति  
+इत्याह  
+
+– If one does not do like this – establishing the mind in ME but tries to win over the senses by his own efforts, he will be destroyed not being able to achieve it is told further in two slokas.
+
+ध्यायतो  
+विषयान्  
+पुंस  
+: सङ्गस्तेषूपजायते  
+।  
+सङ्गात्सञ्जायते  
+काम  
+: कामात्  
+क्रोधोऽभिजायते  
+॥ 62 ॥  
+क्रोधाद्भवति  
+संमोह  
+: संमोहात्  
+स्मृतिविभ्रमस्  
+मृतिविभ्रमस्  
+मृतिविभ्रम: ।  
+मृतिभ्रंशात्स्  
+मृतिभ्रंशात् बुद्धिनाश  
+: बुद्धिनाशात्  
+प्रणश्यति  
+॥ 63 ॥  
+विषयान् ध्यायत: पुंस: For a person who is thinking about sense objects तेषु  
+सङ्ग: उपजायते interest develops in them सङ्गात् काम: सञ्जायते From the interest  
+in sense objects uncontrollable desire develops कामात् क्रोध: अभिजायते From  
+such desire, anger arises. क्रोधात् संमोह: भवति From such anger, the  
+
+discriminatory capability of knowing what is right and what is wrong
+
+is lost. संमोहात् स्मृति विभ्रम: From such loss of discriminatory capability,  
+memory of mind is lost. स्मृति भ्रंशात् बुद्धिनाश: From that mind or knowledge is  
+lost. बुद्धिनाशात् प्रणश्यति from that one falls into this samsara and is  
+
+doomed.
+
+अनिरस्तविषयानुरागस्य  
+हि  
+मयि  
+अनिवेशितमनस  
+इन्द्रियाणि  
+संयम्य  
+अवस्थितस्य  
+अपि  
+अनादिपापवासनया  
+विषयध्यानम्  
+अवर्जनीयं  
+स्यात्स्  
+यात्स्  
+यात् । ध्यायतो  
+विषयान्  
+पुंसः  
+पुनरपि  
+सङ्गः  
+अतिप्रवृद्धो  
+जायते  
+। सङ्गात्  
+संजायते  
+कामः  
+। कामो  
+नाम  
+सङ्गस्य  
+विपाकदशा  
+। पुरुषो  
+यां  
+दशाम्  
+आपन्नो  
+विषयान्  
+अभुक्त्वा  
+स्थातुंस्  
+थातुंस्  
+थातुं न शक्नोति  
+स कामः  
+। कामात्  
+क्रोधः  
+अभिजायते  
+।  
+कामे  
+वर्तमाने  
+विषये  
+च असन्निहिते  
+सन्निहितान्  
+पुरुषान्  
+प्रति  
+एभिः  
+अस्मदिष्टं  
+विहतम्  
+इति  
+क्रोधो  
+भवति  
+। क्रोधाद्  
+भवति  
+संमोहः  
+। संमोहः  
+कृत्याकृत्यविवेकशून्यता  
+यया  
+या  
+सव  
+सर्वं  
+करोति  
+। तत  
+ततश्च  
+प्रारब्धे  
+इन्द्रियजयादिके  
+प्रयत्ने  
+स्मृतिभ्रंशोस्  
+मृतिभ्रंशोस्  
+मृतिभ्रंशो भवति  
+।  
+मृतिभ्रंशाद्स्  
+मृतिभ्रंशाद् बुद्धिनाशः  
+, आत्मज्ञाने  
+यो  
+वसायःव्य  
+वसायः कृतः  
+, तस्य  
+नाशः  
+स्यात्स्  
+यात्स्  
+यात् । बुद्धिनाशाद्  
+पुनरपि  
+संसारे  
+निमग्नो  
+वि  
+विनष्टो  
+नष्टो  
+भवति  
+।  
+अनिरस्तविषयानुरागस्य  
+हि  
+मयि  
+अनिवेशितमनस  
+इन्द्रियाणि  
+संयम्य  
+अवस्थितस्य  
+अपि  
+अनादिपापवासनया  
+विषयध्यानम्  
+अवर्जनीयं  
+स्यात्स्  
+यात्स्  
+यात् ।  
+
+Page 18 of 33 [[P19]] One who is not get his deep desire in sense objects by not establishing the mind in ME, though he can control the senses to some extent he cannot avoid thinking about the sense objects due to
+
+अनादिपापवासना.  
+Here संयम्यावस्थितस्य – means avoiding contact with sense objects by closing  
+
+eyes and such efforts only.
+
+ध्यायतो  
+विषयान्  
+पुंसः  
+पुनरपि  
+सङ्गः  
+अतिप्रवृद्धो  
+जायते  
+
+- For one who is thinking of sense objects thus, the desire in those sense objects will keep increasing to great level.
+
+सङ्गात्  
+संजायते  
+कामः  
+। कामो  
+नाम  
+सङ्गस्य  
+विपाकदशा  
+। पुरुषो  
+यां  
+दशाम्  
+आपन्नो  
+विषयान्  
+अभुक्त्वा  
+स्थातुंस्  
+थातुंस्  
+थातुं न शक्नोति  
+स  
+कामः  
+। - Then from that काम arises. काम is the saturation of desire. The  
+
+state which one reaches where he cannot stay without experiencing the
+
+senseobjects is called as काम (this is उत्कटावस्था).  
+The words सङ्ग and काम mean the same, so how can there be कार्यकारणभाव  
+between them which is told as सङ्गात् सञ्जायते काम: - This is made clear in  
+Bhashya as कामो नाम सङ्गस्य विपाकदशा and also explained further. The  
+highest state of सङ्ग is called काम.  
+कामात्  
+क्रोधः  
+अभिजायते  
+। कामे  
+वर्तमाने  
+विषये  
+च असन्निहिते  
+सन्निहितान्  
+पुरुषान्  
+प्रति  
+एभिः  
+अस्मदिष्टं  
+विहतम्  
+इति  
+क्रोधो  
+भवति  
+। - From this काम क्रोध arises. When such काम exists, and the  
+
+enjoyments are not accessible, then one gets angry with whoever is nearby thinking ‘from this person only I am not able to get these enjoyments’.
+
+Here विषये च असन्निहिते shows that काम does not give rise to क्रोध all the  
+
+time but only when the the sense objects are not accessible.
+
+Here सन्निहितान् पुरुषान् प्रति – shows anyone nearby not necessarily those  
+
+stopping one from fulfilling the desires. This can be seen in Sri Rama showing anger on everything when only Ravana has done something wrong,
+
+as – ‘सदेवजन्धर्वमनुष्यपन्नगं जगत्सशैलं परिवर्तयाम्यहम्’.  
+क्रोधाद्  
+भवति  
+संमोहः  
+। संमोहः  
+कृत्याकृत्यविवेकशून्यता  
+यया  
+या  
+सव  
+सर्वं  
+करोति  
+। तत  
+ततश्च  
+प्रारब्धे  
+इन्द्रियजयादिके  
+प्रयत्ने  
+स्मृतिभ्रंशोस्  
+मृतिभ्रंशोस्  
+मृतिभ्रंशो  
+भवति  
+।- From such anger, संमोह arises. संमोह means one loses the  
+
+discriminatory knowledge of the nature of ‘this has to be done’ and
+
+‘this should not be done’ (कृत्याकृत्यविवेक is lost). In this state, one can  
+
+do anything without thinking.
+
+यया सर्वं करोति - it is said in Ramayana – ‘क्रुद्ध: पापं न कुर्यात् क: क्रुद्धो हन्यात्  
+गुरूनपि’ (रा.सु. 55-4).  
+
+Page 19 of 33
+
+[[P20]] स्मृतिभ्रंशाद्स्  
+मृतिभ्रंशाद्स्  
+मृतिभ्रंशाद् बुद्धिनाशः  
+, आत्मज्ञाने  
+यो  
+वसायःव्य  
+वसायः कृतः  
+, तस्य  
+नाशः  
+स्यात्स्  
+यात्स्  
+यात् । - By this, he loses memory  
+मृतिभ्रंश happens of the purpose – that he started to win over senses etc.  
+Whatever decision one had taken with respect to attaining आत्मज्ञान will  
+
+be lost.
+
+आत्मज्ञाने यो  
+वसायः – The sloka has just बुद्धिनाश which is explained here as  
+which बुद्धिविशेष – it is आत्मज्ञानप्राप्तिव्य  
+वसाय. Here the word बुद्धि does not mean  
+mere ज्ञान and not even the आत्मदर्शन which is attained or going to be  
+attained. So the meaning is the अध्यवसाय done for उपायानुष्ठान for getting  
+आत्मज्ञान. The firm decision taken to implement the means to get the  
+
+atmajnana.
+
+बुद्धिनाशाद्  
+पुनरपि  
+संसारे  
+निमग्नो  
+वि  
+विनष्टो  
+नष्टो  
+भवति  
+
+- By this one gets deeply buried in the
+
+संसार only and attains downfall.  
+The sloka says प्रणश्यति – The आत्मन् being नित्य, the destruction is equal to  
+becoming like असत्, that is not being able to attain स्वरूप. Due to not  
+getting such यथावस्थितस्वरूपज्ञान – देहात्मभ्रम etc would ensue. So that is  
+indicated in Bhashya as संसारे निमग्न:.
+</details>

@@ -1,0 +1,90 @@
++++
+title = "38 सुखदुःखे समे"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥2.38॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥2.38॥ एवम् अस्थान-स्नेह-कारुण्य-धर्माधर्म-धियाकुलत्वम् उपशामितम्।  
+अथ धर्मत्वेन स्थापितस्य मुमुक्षु-विषयानुष्ठान-प्रकारं वदतीत्याह -- **मुमुक्षोर्** इति।  
+न हि राज्यादि-कामिनाम् ईदृशी बुद्धिर् अपेक्षिता;  
+अतो ऽल्पास्थिर-दुःख-मिश्र-युद्ध-साध्य-फलेन किं ममेति नाशङ्कनीयम् इति भावः।
+</details>
+</details>
+
+एवं देहातिरिक्तम् अस्पृष्ट-समस्त-देह-स्वभावं नित्यम् आत्मानं ज्ञात्वा,  
+युद्धे चावर्जनीय-शस्त्र-पातादि-निमित्त-सुख-दुःखार्थ-लाभालाभ-जय-पराजयेष्व् अविकृत-बुद्धिः,  
+स्वर्गादि-फलाभिसन्धि-रहितः, केवल-कार्य-बुद्ध्या युद्धम् आरभस्व।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, knowing the self to be eternal, different from the body and untouched by all corporeal alities, remaining unaffected by pleasure and pain resulting from the weapon-strokes etc., inevitable in a war, as also by gain and loss of wealth, victory and defeat, and keeping yourself free from attachment to heaven and such other frutis, begin the battle considering it merely as your own duty.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पूर्वोक्तम् आत्म-तत्त्व-ज्ञानम् अनुष्ठान-दशायाम् अनुवर्तनीयतया दर्शयति -- **एवम्** इति।  
+**देहातिरिक्तम्** इति -- सति धर्मिणि हेय-विरहादि-धर्म-चिन्तेति भावः।
+
+पौनरुक्त्य-भ्रम-परिहाराय लाभालाभयोर् धनादि-विषयत्वम् उक्तम्।
+
+विषमयोः सुख-दुःख-प्रवाहयोः समीकरणं कथम् इत्य् अत्रोक्तम् -- **अविकृत-बुद्धिर्** इति।  
+विकारो हर्ष-शोकादि-रूपः;  
+तद्-अभाव-कथनेन विवेकादि-सप्तकान्तर्गतानवसादानुद्धर्षयोर् ग्रहणम्।
+
+**युद्धायेति** -- तादर्थ्य-विभक्ति-सूचितान्यार्थत्व-निवृत्तिर् उच्यते **स्वर्गादीति**।  
+"मा फलेषु कदाचन" (2।47), "एतान्य् अपि तु" (18।6) इत्यादि वक्ष्यमाणम् अत्रानुहितम्।  
+**तत** इत्य् अस्योपयुक्त-हेतु-विशेष-परत्वम् एवोचितम्;  
+आनन्तर्यादि-परत्वं त्व् अनुपयुक्तम् इत्य् अभिप्रायेणाह -- **केवल-कार्य-बुद्ध्येति**।
+</details>
+</details>
+
+**एवं** कुर्वाणो **न पापम् अवाप्स्यसि** -- पापं दुःख-रूपं संसारं नावाप्स्यसि।  
+संसार-बन्धान् मोक्ष्यसे इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, you will incur no sin. Here sin means transmigratory existence which is misery. The purport is that you will be liberarted from the bondage of transmigratory existence.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पाप-शब्दो ऽत्र न गुरु-वधादि-शङ्कित-पाप-परः,  
+युद्धस्य स्व-धर्मता-मात्रेण तन्-निवृत्तौ सुख-दुःख-साम्यादि-बुद्धि-विशेषस्य **एवम्** इत्य् अनूदितस्य नैरर्थक्य-प्रसङ्गात्।  
+न च कृत-पाप-परः, **नावाप्स्यसीत्य्** अनन्वयात्।  
+करिष्यमाणे च न प्रायश्चित्तम्।  
+न च विद्या-व्यतिरिक्तेषूत्तराघाश्लेषः।
+
+अतो ऽत्रामृतत्व-प्रकरणान् मुमुक्ष्व्-अपेक्षयानिष्ट-फलत्वाविशेषेण पुण्य-पाप-रूप-सकल-सांसारिक-कर्म-परः।  
+ततश् च तत्-फल-भूतः संसारो ऽत्र लक्ष्यत इत्य् अभिप्रायेणाह -- **दुःख-रूपं संसारम्** इति।
+
+"नैवं पापम् अवाप्स्यसि" इत्य् उक्ते पाप-हेतुत्वाभाव-मात्रं प्रतिभातीत्य् अत्राह -- **संसार-बन्धाद्** इति।  
+परम्परयेति शेषः।  
+"सो ऽमृतत्वाय कल्पते" (2।15) इति पूर्वोक्तम् इह स्मारितम्।
+</details>
+</details>
+
+एवम् आत्म-याथात्म्य-ज्ञानम् उपदिश्य, तत्-पूर्वकं मोक्ष-साधन-भूतं कर्म-योगं वक्तुम् आरभते --
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, after teaching the knowledge of the real nature of the self, Sri Krsna begins to expound the Yoga of work, which, when preceded by it (i.e., knowledge of the self), constitutes the means for liberation.
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Making joy and grief equal, (so) gain and loss, victory and defeat, then engage in war. Thus shalt thou incur no sin.'
+</details>

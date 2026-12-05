@@ -1,0 +1,85 @@
++++
+title = "32 अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥13.31॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥13.32॥ आत्मनो नित्यत्वानित्यत्वापरिणामित्वादिभिर् उक्तं वैधर्म्यं सहेतुकं स्थिरीकरोति -- **अनादित्वाद्** इति श्लोकेन।
+</details>
+</details>
+
+**अयं परमात्मा** देहान् निष्कृष्य स्वभावेन निरूपितः;
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+This 'supreme self' (Atman) has been defined as having a nature different from that of the body.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+आपेक्षिक-परमात्मत्व-विषयेण **अयं परमात्मा** इत्य् अनेनाभिप्रेतम् आह -- **देहान् निष्कृष्येत्यादिना**।  
+ज्ञान-सङ्कोच-रूप-व्ययस्य देहादि-प्रेरण-रूप-कर्तृत्वस्य च प्रत्यक्षादि-सिद्धत्वात् कथम् अव्ययत्वादिर् इत्य् अत्राह -- **स्वभावेन निरूपित** इति।
+</details>
+</details>
+
+**शरीरस्थो ऽप्य् अनादित्वाद्** अनारभ्यत्वाद् **अव्ययः** व्यय-रहितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+While existing in the body, It is 'immutable', i.e., It is not liable to decay as It is 'without a beginning,' i.e., never created at any point of time.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अनादित्वादित्य्** अव्यय-हेतुर् उत्पत्ति-राहित्यं विवक्षितम् इत्याह -- **अनारभ्यत्वाद्** इति।  
+आरभ्यमाणम् एव हि व्येतीति दृष्टम् इति भावः।
+</details>
+</details>
+
+**निर्गुणत्वात्** सत्त्वादि-गुण-रहितत्वात् **न करोति न लिप्यते।**  
+देह-स्वभावैर् न लिप्यते; न बध्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Because It is 'free from Gunas,' being devoid of Sattva and other Gunas of Prakrti, It neither acts nor gets tainted; It is not tainted by the alities of the body.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**निर्गुणत्वात्** इति सामान्येन ज्ञानादि-गुण-निषेध-परिहारायाह -- **सत्त्वादि-गुण-रहितत्वाद्** इति।  
+एवं हेतु-द्वय-शक्त्य्-अनुसारेण यथायोग्यं साध्य-द्वयान्वयो दर्शितः।  
+लेप-शङ्का-प्रतिषेधयोः सम्भावित-विषययोर् एव युक्तत्वात्;  
+
+> "तत् सप्त-धातु त्रि-मलं द्वि-योनिं चतुर्-विधाहारमयं शरीरम्" [गर्भो.1]  
+
+इत्य् आम्नातस्य शरीरस्य पटादिषु पङ्कादेर् इव संसर्गेण लेपकत्व-स्वभावात् **शरीरस्थो ऽपीत्य्** अनेन सूचितम् आह -- **देह-स्वभावैर्** इति।
+</details>
+</details>
+
+यद्यपि निर्गुणत्वान् न करोति, नित्य-संयुक्तो देह-स्वभावैः कथं न लिप्यत इत्य् अत्राह --
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Granted that the self being without Gunas, does not act; but how is it possible that the Atman is not tainted by Its constant association with the alities of the body; To this, Sri Krsna replies:
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'As, being subtle, the all-pervading ākāṣa (space) is soiled not, so is ātma tainted not, though everywhere present in body.'
+</details>

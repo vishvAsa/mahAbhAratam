@@ -1,0 +1,170 @@
++++
+title = "23 शक्नोतीहैव यः"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥5.23॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥5.23॥ एवं बाह्य-स्पर्शेष्व् असक्तस्यात्मनि सुखं विन्दतः प्राकृत-भोगेषु दोष-दर्शिनः स्वरस-वाहिनीं दशाम् अनुवदंस्  
+तथा-भूतस्यात्म-साक्षात्कारे तदधीन-सुखे च योग्यताम् आह -- **शक्नोति** इति।
+</details>
+</details>
+
+**शरीर-विमोक्षणात् प्राग् इहैव** साधनानुष्ठान-दशायाम् एवात्मानुभव-प्रीत्या
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+आशरीर-पातात् काम-क्रोधौ दुर्जयाव् इत्य् अभिप्रायेणाह -- **शरीर-विमोक्षणात् प्राग्** इति।  
+साक्षात्कार-दशायां काम-क्रोध-प्रसङ्गो न विद्यत इति तत्-प्रसङ्ग-निवारण-दशा-ज्ञापनाय **इहैव** इत्य् अनेन साधनानुष्ठान-दशोच्यते।  
+"विन्दत्य् आत्मनि यः सुखम्" \[5।21\] इति पूर्वोक्त-हेतुं स्मारयति -- **आत्मानुभव-प्रीत्येति**।
+</details>
+</details>
+
+**काम-क्रोधोद्भवं** वेगं सोढुं निरोद्धुं **यः शक्नोति स युक्तः** आत्मानुभवायार्हः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+When a man is able to withstand, i.e., to control the impulses of emotions like desire and anger by his longing for the experience of self, he is released 'here itself from the body,' i.e., even during the state when he is practising the means for release, he gains the capacity for experiencing the self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वेगो ऽत्र मनो-वाक्-कायानाम् अतित्वरिता प्रवृत्तिः।  
+तत्रानुचित-विषयाभिध्यान-नीच-चाटु-नरपति-शुद्धान्त-प्रवेशादयः काम-जा वेगाः।  
+पर-हिंसाद्युपाय-चिन्तन-परुष-भाषण-प्रहारादयः क्रोध-जा वेगाः।  
+**सोढुम्** इत्य् अस्य तितिक्षार्थत्व-व्युदासायोक्तं **निरोद्धुम्** इति।  
+**शक्नोति** -- शक्तः सन्न् उत्सहत इत्य् अर्थः।  
+युक्त-शब्दो ऽत्र समाधि-लाभ-पर इत्याह -- **आत्मानुभवायार्ह** इति।
+</details>
+</details>
+
+शरीर-मोक्षणोत्तर-कालम् आत्मानुभव-सुखः सम्पत्स्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+But he becomes blessed by the experience and gets immersed in the bliss of the self only after the fall of the body (at the end of his Prarabdha or operative Karma). \[The implication is that in this system there is no Jivan-Mukti or complete liberation even when the body is alive. Only the state of Sthita-prajna or of 'one of steady wisdom' can be attained by an embodied Jiva.\]
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**प्राक् शरीर-विमोक्षणात्** इत्य् अस्य शरीरानन्तरम् एव फल-प्राप्तौ तात्पर्यम्, अन्यथा तद्-वचनस्य निष्फलत्व-प्रसङ्गाद् इत्य् अभिप्रायेण **स एव शरीर-विमोक्षोत्तर-कालम्** इत्य् उक्तम्।  
+"सुखम् अक्षयम् अश्नुते" \[2।21\] इत्याद्य्-उक्त-फल-भूत-भविष्यत्-सुख-योगो ऽत्रापि **स सुखी** इति व्यपदिश्यत इत्य् अभिप्रायेणाह -- **आत्मानुभवैक-सुखः सम्पत्स्यत** इति।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+That man is fit (yuktaḥ), and is happy, who, even here, before deliverance from body, is able to resist the violence born of lust and anger.’
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P51]] Sloka 23
+
+शक्नोतीहैव  
+शक्नोतीहैव यः  
+यः  
+यः सोढुं  
+सोढुं  
+सोढुं प्राक्शरीरविमोक्षणात्  
+प्राक्शरीरविमोक्षणात्  
+प्राक्शरीरविमोक्षणात् ।  
+कामक्रोधोद्भवं  
+कामक्रोधोद्भवं वेगं  
+वेगं  
+वेगं स युक्तः  
+युक्तः  
+युक्तः स सुखी  
+सुखी  
+सुखी नरः  
+नरः  
+नरः ।।।।।।।। 23 ॥  
+23 ॥  
+
+Page 51 of 63
+
+[[P52]] शरीरविमोक्षणात् प्राक् Bofore leaving the current body इहैव य: one who during the state of practicing  
+the means itself कामक्रोधोद्भवं वेगं सोढुं शक्नोति is able to control the force of desire and anger स: युक्त:  
+he is a Yogi स: सुखी नर: and he is the person who is at peace.  
+शरीरविमोक्षणात्  
+शरीरविमोक्षणात् प्राग्  
+प्राग्  
+प्राग् इह  
+इह  
+इह एव  
+एव  
+एव - साधनानुष्ठानदशायाम्  
+साधनानुष्ठानदशायाम्  
+साधनानुष्ठानदशायाम् एव  
+एव  
+एव आत्मानुभवप्रीत्या  
+आत्मानुभवप्रीत्या  
+आत्मानुभवप्रीत्या कामक्रोधोद्भवं  
+कामक्रोधोद्भवं  
+कामक्रोधोद्भवं वेगं  
+वेगं  
+वेगं सोढुं  
+सोढुं  
+सोढुं नि  
+नि  
+निरोद्धुं  
+रोद्धुं  
+रोद्धुं यः  
+यः  
+शक्नोति  
+शक्नोति स युक्तः  
+युक्तः  
+युक्तः - आत्मानुभवाय  
+आत्मानुभवाय  
+आत्मानुभवाय अर्हः  
+अर्हः  
+अर्हः । स एव  
+एव  
+एव शरीरविमोक्षोत्तरकालम्  
+शरीरविमोक्षोत्तरकालम्  
+शरीरविमोक्षोत्तरकालम् आत्मानुभवैक  
+आत्मानुभवैक  
+आत्मानुभवैक सुखः  
+सुखः  
+सुखः संपत्स्यते  
+संपत्स्यते  
+संपत्स्यते ।  
+
+Before leaving the current body, here itself Before leaving the current body, here itself – meaning during the time of practising the means meaning during the time of practising the means itself one who is able to block the force of desire a itself one who is able to block the force of desire and anger due to the intense love of the bliss nd anger due to the intense love of the bliss of the experience of the Self, such a person only is eligible for Self realization. Only such a person enjoys the joy of Self realization after the fall of the body. Having witnessed the defects of material enjoyments when one gets disinterested in them, the state that such a person naturally gets into is told here. And such a person becomes eligible for self realization and also for experiencing the bliss of the vision of self is told here.
+
+शरीरविमोक्षणात् प्राग् – What is meant by this is that desire and anger will exist till the fall of the  
+
+body and are unconquerable.
+
+इह एव - साधनानुष्ठानदशायाम् एव – This is because during the state of vision of Self, there will be no  
+
+scope for desire or anger.
+
+आत्मानुभवप्रीत्या कामक्रोधोद्भवं वेगं – वेग is the force of mind, speech and bodily functions. The  
+
+actions of desire are – reflecting on improper sensual pleasures, engaging in unparlimentary conversations, entering into harem of a King and so on. The force of anger leads to plot how to cause injury to others, speaking harsh words, hitting etc.
+
+सोढुं निरोद्धुं – The meaning here is not just tolerating but facing them and blocking or preventing  
+
+them.
+
+यः शक्नोति स युक्तः - आत्मानुभवाय अर्हः – This indicates that such a person has gained समाधि –  
+
+equanimity of mind and so becomes eligible for vision of Self. Page 52 of 63
+
+[[P53]] स एव शरीरविमोक्षोत्तरकालम् आत्मानुभवैक सुखः संपत्स्यते – The implication of प्राक्शरीरविमोक्षणात् is that the  
+fruits are obtained only after the fall of the body. What was told as सुखमक्षयमश्नुते in the 21st sloka  
+is told here as स: सुखी नर:. Bhashya is आत्मानुभवैक सुखः संपत्स्यते.
+</details>

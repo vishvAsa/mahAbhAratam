@@ -1,0 +1,82 @@
++++
+title = "36 असंयतात्मना योगो"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥6.36॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः - पूर्वश्लोक-सङ्गतिः (6.35)</summary>
+
+॥6.35॥ अथार्जुनेन कण्ठोक्तम् अनुवदन् बुभुत्सितम् उपायं श्लोक-द्वयेनाह भगवान्।  
+तत्र "**दुर्निग्रहं चलम्**" इति पद-द्वयम् अर्जुनोक्त-प्रतिज्ञा-हेत्व्-अनुवाद-रूपम् आह -- **चल-स्वभावतये**ति।  
+**असंशयम्** इत्य् एतत् "सत्यम्" इतिवद् अर्धाङ्गीकार-परम्।  
+तु-शब्दाभिप्रेतं विशेषं दर्शयति -- **तथापी**ति।  
+अनुकूलतया ऽभ्यासो हि तत्र प्रावण्य-हेतुः स्याद् इत्य् अभ्यास-विशेषं तत्-फलं च व्यनक्ति -- **आत्मन** इति।  
+नित्यत्व-ज्ञानत्वानन्दत्वाकर्म-वश्यत्वामलत्वादयो ऽत्र गुणाः।  
+**कथञ्चिद्** इत्य् अवधानार्थम्।
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥6.36॥ एवं मनसो ग्रहणोपाय उक्तः; ततश् च "एतस्याहं न पश्यामि" [6।33] इत्य् उक्तम् अर्थं विषय-विशेषे व्यवस्थापयति -- **असंयत** इति श्लोकेन।
+</details>
+</details>
+
+**असंयतात्मना** अजित-मनसा महतापि बलेन **योगो दुष्प्राप** एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Yoga is hard to attain even in spite of great efforts by one of unrestrained self, i.e., of unrestrained mind.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मनो-निग्रह-प्रकरणत्वाद् असंयत-वश्य-शब्द-समभिव्याहार-सामर्थ्याच् चात्र आत्म-शब्दो मनो-विषयः।  
+**महा-बाहु**-शब्द-सम्बुद्धि-सूचितम् आह -- **महतापि बलेने**ति।
+
+> उपायेन तु यच् छक्यं, न तच् छक्यं पराक्रमैः [पं.तं.]
+
+इति भावः।  
+**मे मतिः** इत्य् अनेन निस्-सन्देहत्वं विवक्षितम् इत्याह -- **दुष्प्राप एवे**ति।
+</details>
+</details>
+
+**उपायतस्** तु **वश्यात्मना** पूर्वोक्तेन मद्-आराधन-रूपेणान्तर्गत-ज्ञानेन कर्मणा जित-मनसा यतमानेनायम् एव सम-दर्शन-रूपो योगो **ऽवाप्तुं शक्यः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+But the same Yoga which is of the form of sameness of vision can be attained by proper means by one who is striving, whose 'mind is subdued,' i.e., by one whose mind is conered by works (Karma Yoga) taught before, which is of the nature of My worship and which includes within itself knowledge (Jnana).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**उपायतस् तु वश्यात्मने**ति व्याख्येयान्वय-प्रदर्शनम्।  
+तद्-व्याख्यानं **पूर्वे**त्यादि।  
+उक्त-लक्षणं कर्म-मात्रं मनो-निग्रहोपायः, अभ्यास-वैराग्ये तु तस्यैवाङ्गतयोक्ते इति भावः।  
+**यतमानेन** योगम् अभ्यस्यतेत्य् अर्थः।
+</details>
+</details>
+
+अथ "नेहाभिक्रम-नाशोऽस्ति" (गीता 2।40) इत्यादाव् एव श्रुतं योग-माहात्म्यं यथावत् श्रोतुम् अर्जुनः पृच्छति।  
+अन्तर्गतात्म-ज्ञानतया योग-शिरस्कतया च हि कर्म-योगस्य माहात्म्यं तत्रोदितं, तच् च योग-माहात्म्यम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Then Arjuna puts estions in order to hear the greatness of Yoga, as it really is, which he has already heard about at the beginning of the teaching, 'Here there is no loss of effort' (2.40). There the greatness of Karma Yoga as inclusive of knowledge of the self with Yoga as its culmination was taught. This alone is the real greatness of Yoga.
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'My belief is that yogafootnote{Yoga means here the quiescent state into which by practice &c., the mind is disciplined. It is the state of mind freed from all thoughts or trains of consciousness relating to worldly concerns. This state of mind functioning purely on the spiritual plane is called samādhi, when all consciousness of body and self are withdrawn for the time being. It is the state of trance, or spiritual ecstasy. (vide, my Lectures on Inspiration, Intuition and Ecstasy in 3 Parts).} is hard to be won by him of ungoverned mind; but can be won by him of mind mastered, using (proper) means (therefor).'
+</details>

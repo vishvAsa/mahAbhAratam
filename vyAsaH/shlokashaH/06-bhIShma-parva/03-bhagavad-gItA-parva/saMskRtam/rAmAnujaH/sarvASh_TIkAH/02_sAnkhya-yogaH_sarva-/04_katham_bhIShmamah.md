@@ -1,0 +1,95 @@
++++
+title = "04 कथम् भीष्ममहम्"
++++
+
+<details><summary>रामानुजः</summary>
+
+॥2.4॥ अर्जुन उवाच --  
+पुनरपि पार्थः स्नेह-कारुण्य-धर्माधर्म-भयाकुलो भगवद्-उक्तं हिततमम् अजानन्न् इदम् उवाच --
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Arjuna said Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousness for righteousness, and not understanding, i.e., not knowing the beneficial words of Sri Krsna, said as follows:
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥2.4॥ अथ भगवद्-उक्त-युद्धारम्भस्य परम्परया परम-निश्श्रेयस-हेतुत्व-रूप-हिततमत्वाज्ञानात्  
+तत्-प्रतिक्षेप-रूपस्यार्जुन-वाक्यस्योत्थानं  
+तथा-विधाज्ञानस्य चास्थान-स्नेहाद्याकुलता-मूलत्वं वदन्न्  
+उत्तरम् अवतारयति -- **पुनरपीति**।  
+उक्तार्थ-विषयतया **पुनरपीदम् उवाचेत्य्** उक्तम्।
+</details>
+</details>
+
+भीष्म-द्रोणादिकान् बहु-मन्तव्यान् **गुरून्** कथम् अहं हनिष्यामि?
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'How can I slay Bhisma, Drona and others worthy or reverence;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"**कथम्**" इत्यादि-श्लोके चकारस्यानुक्त-समुच्चयार्थत्व-प्रदर्शनाय **आदि**-शब्दः --  
+उपात्तस्यानुपात्तोपलक्षणतया वा।  
+"**पूजार्ह**"-शब्द-विवक्षित-बहु-मन्तव्यत्व-हेतुतयोत्तर-श्लोकस्थम् अत्राकृष्योक्तं **गुरून्** इति।  
+**बहु-मन्तव्यान्** इति "**महानुभावान्**" इत्य् उत्तर-श्लोकस्थानुसन्धानाद् वा ते स्वत एव बहु-मन्तव्याः।  
+पितामहत्व--धनुर्-वेदाचार्यत्वादिभिर् अत्यन्त-बहु-मन्तव्या इति भावः।
+
+पुष्पादिभिः पूजार्हाणां पूजादि-निवृत्तिर् एव साहसं, हननं त्व् अति-साहसं;  
+गुरु-भक्त्या च तद्-विरोधिभिः सह योद्धव्यं, न पुनर् गुरुभिर् इति  
+"**कथं गुरून् इषुभिः प्रतियोत्स्यामि**" इत्य् अस्य भावः।  
+**अहं**-शब्देन प्रख्यात-वंशत्वादिकम् अभिप्रेतम्।  
+"**इषुभिः प्रतियोत्स्यामि**" इत्य् अस्य हनन-पर्यन्त-प्रतियुद्धाभिप्रायत्वम् उत्तर-श्लोकेन विवृतम् इति **हनिष्यामीत्य्** उक्तम्।  
+**मधु-सूदन--अरि-सूदन**-शब्दाभ्यां न हि त्वम् अपि सान्दीपिन्यादि-सूदन इति सूचितम्।
+</details>
+</details>
+
+कथन्तरां भोगेष्व् अतिमात्र-सक्तान् तान् हत्वा, तैर् भुज्यमानान् तान् एव भोगान् तद्-रुधिरेणोपसिच्य तेष्व् आसनेषूपविश्य भुञ्जीय?
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+After slaying those elders, though they are intensely attached to enjoyments, how can I enjoy those very pleasures which are now being enjoyed by them; For, it will be mixed with their blood.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"**चर्तुम्**" इत्य् अत्र भाव-मात्रार्थस् तुमुन्, न तु क्रियार्थोपपदिकः।  
+यद्यपि या काचिज् जीविका ऽऽश्रयणीया,  
+तथापि गुरु-वध-लब्ध-भोगेभ्य इह लोके पर-धर्म-रूप-भैक्षाचरणम् अपि श्रेयः प्रशस्यतरम् --  
+महा-प्रभाव-गुरु-वध-साध्य-पारलौकिक-दुःखस्याति-महत्त्वाद् इति भावः।
+
+प्रकृत-विरुद्धार्थत्व-भ्रम-व्युदासाय  
+पूर्व-श्लोकस्थ-कथं-शब्दानुषङ्गाद् अतिनृशंसत्व-सामर्थ्यात् तु-शब्द-द्योतित-वैषम्याच् च  
+**कथन्तराम्** इत्य् उक्तम्।  
+"गर्हायां लडपिजात्वोः" (अष्टा. 3।3।142),  
+"विभाषा कथमि लिङ् च" (अष्टा. 3।3।143) इति गर्हार्थ इह लिङ्-प्रत्ययः।
+
+अत्र "**अर्थ-कामान्**" इत्य् अत्र द्वन्द्वादि-भ्रान्ति-निवर्तनाय समास-तदंश-द्वयार्थो **भोगेष्व् अतिमात्र-प्रसक्तान्** इत्य् उक्तः।  
+अर्थेषु कामो येषाम् इति विग्रहः --  
+अवर्ज्यो हि व्यधिकरणो बहुव्रीहिर् जन्माद्युत्तर-पदः।  
+अर्थ्यन्त इत्य् अर्था भोगाः, कामश् चातिमात्र-सङ्गो वक्ष्यते।  
+यद् वा अर्थं कामयन्त इत्य् अर्थ-कामाः;  
+ते निष्कामाश् चेत् तद्-भोग-हरणम् अपि सह्येत,  
+इदं तु क्षुधितानाम् ओदन-हरणवद् इति भावः।
+
+हननाद् अप्य् अतिनृशंसत्व-सूचनाय भोग-रुधिरादि-शब्दैर् अर्थ-सिद्धिः।  
+तु-शब्देन च द्योतितो विशेषस् **तैर्** इत्यादिना उक्तः।  
+"**इहैव**" इत्य् अनेन विवक्षितो नृशंसत्वातिशयस् **तेषु** इत्यादिना दर्शितः।  
+गुरु-वध-साध्य-भोगा रुधिर-प्रदिग्ध-गुरु-स्मृति-हेतुत्वात् स्वयम् अपि तथा-विधा इव दुर्भोजा भवन्तीत्य् ऐहलौकिक-सुखम् अपि नास्तीति रुधिर-प्रदिग्ध-शब्दाभिप्राय इत्याह -- **तद्-रुधिरेणोपसिच्येति**।  
+उपसेचनं हि स्वयम् अद्यमानं सद् अन्यस्यादन-हेतुः; इह तद् उभयम् अपि विपरीतम् इति भावः।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+Madhusūdana!footnote{See note 4, p. 18.} How can I, with darts, fight against Bhīshmafootnote{& 4. Both are preceptors of Pāṇḍavas and Kauravas. Bhīshma is the son of Śāntanu (See Geneal: Tree at end of Lec: I) and is a Kshatriya. He is called Bhīshma or "the Dreadful" because of his vow in abdicating the kingdom of his father in favor of a step-mother's sons. He is one of the leading characters of the Mahābhārata, a model of faithfulness and loyalty. In the great war he became the generalissimo of the Kaurava army. He was mortally wounded by Arjuna on the 10th day. Droṇa is a Brāhmaṇa by birth, the son of Rishi Bharadvāja. After his leaving the court of Pāñchāla in disgust, he was entrusted by Bhīshma with the education of the five Pāṇḍus and the hundred young Kuru princes. He assumed command of the Kuru army after Bhīshma's disablement.} and Droṇa?footnote{That is, Bhīshma and Droṇa.} O Striker of foes! are they not (on the other hand) fit to worship?
+</details>
