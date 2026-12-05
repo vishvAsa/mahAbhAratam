@@ -66,7 +66,7 @@ By saying 'he does not grieve nor desire', this nature of one who has attained B
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Or, (in place of kanksati) teh reading may be na hrsyati, does not become elated. Becoming samah, the same; sarvesu bhutesu, towards all being-i.e., he verily judges what is happiness and sorrow in all beings by the same standard as he would apply to himself (cf. 6.32); but the meaning is not 'seeing the Self alike in all beings', for this will be spoken of in (the next verse), 'Through devotion he knows Me'-; he, the one who is of this kind and steadfast in Knowledge, labhate, attains; param, supreme; madbhaktim, devotion to Me, to the supreme Lord; (he attains) devotion which is described as Knowledge, as the 'fourth' in, '৷৷.four classes of people৷৷.adore Me' (7.16).
+Or, (in place of kanksati) teh reading may be na hrsyati, does not become elated. Becoming samah, the same; sarvesu bhutesu, towards all being-i.e., he verily judges what is happiness and sorrow in all beings by the same standard as he would apply to himself (cf. 6.32); but the meaning is not 'seeing the Self alike in all beings', for this will be spoken of in (the next verse), 'Through devotion he knows Me'-; he, the one who is of this kind and steadfast in Knowledge, labhate, attains; param, supreme; madbhaktim, devotion to Me, to the supreme Lord; (he attains) devotion which is described as Knowledge, as the 'fourth' in, '…four classes of people…adore Me' (7.16).
 
 </details>
 

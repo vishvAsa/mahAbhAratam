@@ -63,7 +63,7 @@ Tatah, then; jnatva, having known; mam, Me, thus; tattvatah, in truth; visate, h
 
 <details><summary>गम्भीरानन्दः</summary>
 
-What then; What is meant is the absolute Knowledge itself that has to no other result, \[In place of phalantarabhava-jnana-matram eva, Ast. reads 'phalantarbhavat jnanamatram eva, absolute Knowledge itself, since there is no other result'.-Tr.\] for it has been said, 'And৷৷.understand Me to be the "Knower of the field", (13.2). Opponent: Has it not been contradictory to say, he knows Me through that which is the supreme steadliness (nistha) in Knowledge; Vedantin: If it be asked, How it is contradictory; Opponent: The answer is: Whenever any Knowledge of something arises in a knower, at that very moment the knower knows that object. Hence, he does not depend on steadfastness in Knowledge which consists in the repetition of the act of knowing.
+What then; What is meant is the absolute Knowledge itself that has to no other result, \[In place of phalantarabhava-jnana-matram eva, Ast. reads 'phalantarbhavat jnanamatram eva, absolute Knowledge itself, since there is no other result'.-Tr.\] for it has been said, 'And…understand Me to be the "Knower of the field", (13.2). Opponent: Has it not been contradictory to say, he knows Me through that which is the supreme steadliness (nistha) in Knowledge; Vedantin: If it be asked, How it is contradictory; Opponent: The answer is: Whenever any Knowledge of something arises in a knower, at that very moment the knower knows that object. Hence, he does not depend on steadfastness in Knowledge which consists in the repetition of the act of knowing.
 
 </details>
 
@@ -168,7 +168,7 @@ Immediately after that the idea of difference between the Lord and the Knower of
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), History, Mythology and Smrtis-, as for instance, 'Knowing (this very Self the Brahmanas) renounce৷৷.and lead a mendicant's life' (Br. 3.5.1), 'Therefore they speak of monasticism as excellent among these austerities' (Ma. Na. 24.1), 'Monasticism verily became supreme' (ibid. 21.2), which enjoin renunciation become meaningful. Thus, monasticism means renunciation of rites and duties.
+And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), History, Mythology and Smrtis-, as for instance, 'Knowing (this very Self the Brahmanas) renounce…and lead a mendicant's life' (Br. 3.5.1), 'Therefore they speak of monasticism as excellent among these austerities' (Ma. Na. 24.1), 'Monasticism verily became supreme' (ibid. 21.2), which enjoin renunciation become meaningful. Thus, monasticism means renunciation of rites and duties.
 
 </details>
 

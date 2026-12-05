@@ -39,7 +39,7 @@ title = "40 न तदस्ति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It has been said that the entire transmigratory state together with its roots, characterized by action, agent and resuls-consisting of the gunas, sattva, rajas and tamas-, and projected by ignorance, is an evil. And this also has been said through the imagery of the Tree in the verse, '৷৷.which has its roots upward' etc. (15.1). It has been further said that, 'after felling that (Tree), with the strong sword of detachment, thereafter, that State has to be sought for' (15.3-4). And, as to that, since all things consist of the three gunas, there arises the impossibility of the eradication of the cause of worldly existence. Hence, it has to be shown how it can be eradicated. Besides, the purport of the scripture Gita has to be summed up, and it has also to be shown that the import of all the Vedas and the Smrtis, which must be put into practice by those who long for the Goal of human life, is verily this much.
+It has been said that the entire transmigratory state together with its roots, characterized by action, agent and resuls-consisting of the gunas, sattva, rajas and tamas-, and projected by ignorance, is an evil. And this also has been said through the imagery of the Tree in the verse, '…which has its roots upward' etc. (15.1). It has been further said that, 'after felling that (Tree), with the strong sword of detachment, thereafter, that State has to be sought for' (15.3-4). And, as to that, since all things consist of the three gunas, there arises the impossibility of the eradication of the cause of worldly existence. Hence, it has to be shown how it can be eradicated. Besides, the purport of the scripture Gita has to be summed up, and it has also to be shown that the import of all the Vedas and the Smrtis, which must be put into practice by those who long for the Goal of human life, is verily this much.
 
 </details>
 
@@ -66,7 +66,7 @@ It has been said that the entire transmigratory state together with its roots, c
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence begin the verses, 'The duties of the Brahmanas, the Ksatriyas and the Vaisyas৷৷.', etc.
+Hence begin the verses, 'The duties of the Brahmanas, the Ksatriyas and the Vaisyas…', etc.
 
 </details>
 

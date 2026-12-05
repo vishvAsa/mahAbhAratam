@@ -81,7 +81,7 @@ In a similar manner, whatever utility, result of action, there is sarvesu, in al
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For there is the Upanisadic text, '৷৷.so all virtuous deeds performed by people get included in this one৷৷.who knows what he (Raikva) knows৷৷.' (Ch. 4.1.4).
+For there is the Upanisadic text, '…so all virtuous deeds performed by people get included in this one…who knows what he (Raikva) knows…' (Ch. 4.1.4).
 
 </details>
 

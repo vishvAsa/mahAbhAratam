@@ -20,8 +20,8 @@ title = "04 मया ततमिदम्"
 अस्य जगतो धारणार्थं नियमनार्थं च शेषित्वेन व्याप्तम् इत्य् अर्थः।  
 यथान्तर्यामि-ब्राह्मणे --
 
-> यः पृथिव्यां तिष्ठन् ৷৷. यं पृथिवी न वेद (बृ॰ उ॰ 3।7।3)  
-> यम् आत्मनि तिष्ठन् ৷৷. यम् आत्मा न वेद (श॰ प॰ ब्रा॰ 14।6।5।5।30)
+> यः पृथिव्यां तिष्ठन् … यं पृथिवी न वेद (बृ॰ उ॰ 3।7।3)  
+> यम् आत्मनि तिष्ठन् … यम् आत्मा न वेद (श॰ प॰ ब्रा॰ 14।6।5।5।30)
 
 इति चेतनाचेतन-वस्तु-जातैर् अदृष्टेनान्तर्यामिणा तत्र तत्र व्याप्तिर् उक्ता।
 
@@ -29,7 +29,7 @@ title = "04 मया ततमिदम्"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-9.4 This 'entire universe,' composed to sentient and non-sentient beings, is pervaded by Me, the inner controller, whose 'form is not manifest,' namely, whose essential nature is unmanifest. The meaning is that all this is pervaded by Me, the Principal (Sesi), so that I may sustain and rule this universe. This, the pervasion of all by the inner controller, who is invisible to the entire group of sentient and non-sentient beings, is taught in the following passage of the Antaryami-brahmana: 'He who dwells in the earth ৷৷. whom the earth 'does not know' (Br. U., 3.7.3) and 'He who dwells in the self ৷৷. whom the self does not know etc.,' (Br. U. Madh., 3.7.22).
+9.4 This 'entire universe,' composed to sentient and non-sentient beings, is pervaded by Me, the inner controller, whose 'form is not manifest,' namely, whose essential nature is unmanifest. The meaning is that all this is pervaded by Me, the Principal (Sesi), so that I may sustain and rule this universe. This, the pervasion of all by the inner controller, who is invisible to the entire group of sentient and non-sentient beings, is taught in the following passage of the Antaryami-brahmana: 'He who dwells in the earth … whom the earth 'does not know' (Br. U., 3.7.3) and 'He who dwells in the self … whom the self does not know etc.,' (Br. U. Madh., 3.7.22).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -66,7 +66,7 @@ title = "04 मया ततमिदम्"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Therefore 'all beings abide in Me'; all beings rest in Me who am their inner controller. In the same Brahmana it is taught that their existence and control are dependent on Him, as they are subject to His control and as they constitute His body: 'He whose body is the earth ৷৷. who controls the earth from within' (Br. U., 3.7.3) and 'He whose body is the self ৷৷. He who controls the self from within' (Br. U. Madh., 3.7.22). So also His primacy over everything is taught.
+Therefore 'all beings abide in Me'; all beings rest in Me who am their inner controller. In the same Brahmana it is taught that their existence and control are dependent on Him, as they are subject to His control and as they constitute His body: 'He whose body is the earth … who controls the earth from within' (Br. U., 3.7.3) and 'He whose body is the self … He who controls the self from within' (Br. U. Madh., 3.7.22). So also His primacy over everything is taught.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

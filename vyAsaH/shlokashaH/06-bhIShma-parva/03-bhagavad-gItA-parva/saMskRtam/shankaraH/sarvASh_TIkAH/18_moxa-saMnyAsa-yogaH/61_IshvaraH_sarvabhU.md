@@ -58,7 +58,7 @@ How does He reside; In answer the Lord says: bhramayan, revolving; mayaya, throu
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Bhramayan, revolving, is to be connected with tisthati, resides (conveying the idea, 'resides৷৷.while revolving').
+Bhramayan, revolving, is to be connected with tisthati, resides (conveying the idea, 'resides…while revolving').
 
 </details>
 

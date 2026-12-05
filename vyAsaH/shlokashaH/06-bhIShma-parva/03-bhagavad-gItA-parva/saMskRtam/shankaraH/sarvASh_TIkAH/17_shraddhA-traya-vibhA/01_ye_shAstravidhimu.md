@@ -37,7 +37,7 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But, on the other hand, those who, though aware of some scriptural injunction, discard them and worship the gods and others in ways contrary to the injunctions, are not meant here by 'those who, ignoring scriptural injunctions, adore৷৷.' Why; Because of the alifying phrase, 'being endued with faith'.
+But, on the other hand, those who, though aware of some scriptural injunction, discard them and worship the gods and others in ways contrary to the injunctions, are not meant here by 'those who, ignoring scriptural injunctions, adore…' Why; Because of the alifying phrase, 'being endued with faith'.
 
 </details>
 

@@ -37,7 +37,7 @@ title = "15 शरीरवाङ्मनोभिर्यत्कर्म"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Well, are not the locus etc. the cause of all actions; Why is it said, '৷৷.performs with the body, speech and mind'; Reply: This fault does not arise. All actions described as 'enjoined' or 'prohibited' are mainly based on the three, body etc. Seeing, hearing, etc., which are characteristics of life and are subsidiaries to these (body etc.) \[Seeing etc. are accomplished by the eye etc., which are part and parcel of the body etc.\] , are divided into three groups and spoken of in, 'performs with the body,' etc. Even at the time of reaping the fruits (of actions), they are experienced mainly through these (three).
+Objection: Well, are not the locus etc. the cause of all actions; Why is it said, '…performs with the body, speech and mind'; Reply: This fault does not arise. All actions described as 'enjoined' or 'prohibited' are mainly based on the three, body etc. Seeing, hearing, etc., which are characteristics of life and are subsidiaries to these (body etc.) \[Seeing etc. are accomplished by the eye etc., which are part and parcel of the body etc.\] , are divided into three groups and spoken of in, 'performs with the body,' etc. Even at the time of reaping the fruits (of actions), they are experienced mainly through these (three).
 
 </details>
 

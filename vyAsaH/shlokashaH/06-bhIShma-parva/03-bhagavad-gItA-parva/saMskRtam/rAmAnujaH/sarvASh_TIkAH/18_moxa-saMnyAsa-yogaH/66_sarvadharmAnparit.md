@@ -165,7 +165,7 @@ This is the Sastraic relinishment of all Dharmas.
 
 <details><summary>आदिदेवानन्दः</summary>
 
-It is firmly established in the beginning of this chapter commencing from, 'Listen regarding My decision, O Arjuna, about abandonment; for abandonment is declared to be of three kinds' (18.4), and 'Renouncing attachments and also the fruit, such abandonment is regarded as Sattvika ৷৷. for it is impossible for one who bears the body to abandon acts entirely. But he who gives up the fruits of works, is called the abandoner' (18.9-11).
+It is firmly established in the beginning of this chapter commencing from, 'Listen regarding My decision, O Arjuna, about abandonment; for abandonment is declared to be of three kinds' (18.4), and 'Renouncing attachments and also the fruit, such abandonment is regarded as Sattvika … for it is impossible for one who bears the body to abandon acts entirely. But he who gives up the fruits of works, is called the abandoner' (18.9-11).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

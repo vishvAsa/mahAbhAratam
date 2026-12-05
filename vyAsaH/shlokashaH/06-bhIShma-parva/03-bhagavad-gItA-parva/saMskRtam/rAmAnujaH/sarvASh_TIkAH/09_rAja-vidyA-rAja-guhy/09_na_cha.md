@@ -99,7 +99,7 @@ I am untouched by the ineality. I sit, as it were, apart from it as one unconcer
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, on account of (creation) being dependent, for so scripture declares' (Br. Su., 2.1.34), and 'If it be said that there is no Karma on account of non-distinction, it is replied that it is not proper to say so, because it is beginningless ৷৷.' (Ibid., 2.1.35). \[The idea is this: Creation has no first beginning. It is an eternal cyclic process of creation and dissolution of the universe. So the differentiation of Karma, Jiva and Isvara even before creation has to be accepted. Only in the creative cycle the differentiation becomes patent, and in the dissolved condition it remains latent.\]
+Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, on account of (creation) being dependent, for so scripture declares' (Br. Su., 2.1.34), and 'If it be said that there is no Karma on account of non-distinction, it is replied that it is not proper to say so, because it is beginningless …' (Ibid., 2.1.35). \[The idea is this: Creation has no first beginning. It is an eternal cyclic process of creation and dissolution of the universe. So the differentiation of Karma, Jiva and Isvara even before creation has to be accepted. Only in the creative cycle the differentiation becomes patent, and in the dissolved condition it remains latent.\]
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

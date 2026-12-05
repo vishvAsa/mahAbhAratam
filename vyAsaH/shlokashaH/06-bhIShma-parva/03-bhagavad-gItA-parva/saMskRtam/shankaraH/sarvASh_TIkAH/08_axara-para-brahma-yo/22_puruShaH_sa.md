@@ -37,7 +37,7 @@ title = "22 पुरुषः स"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The Northern Path meant for the attainment of Braman by the yogis under discussion, who have superimposed the idea of Brahman on the syllable Om and who are destined to get Liberation in due course, has to be stated. Hence, in order to present the intended idea the verse, '(O best of the Bharata dynasty) of that time৷৷.at which,' etc. is being recited.
+The Northern Path meant for the attainment of Braman by the yogis under discussion, who have superimposed the idea of Brahman on the syllable Om and who are destined to get Liberation in due course, has to be stated. Hence, in order to present the intended idea the verse, '(O best of the Bharata dynasty) of that time…at which,' etc. is being recited.
 
 </details>
 

@@ -213,7 +213,7 @@ That knowledge about the field and the Knower of the field, too, has been presen
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This has also been said in, '৷৷.by realizing which one attains Immortality' (12), etc., through the process of refutation of elements alien (to the Self) and superimposition of alities belonging to others (that are not the Self). \[Verse 12 deals with the refutation of alien elements, and vere 13 with the superimposition of alities belonging to others.\] A direct presentation is again being made of that (knowledge) itself:
+This has also been said in, '…by realizing which one attains Immortality' (12), etc., through the process of refutation of elements alien (to the Self) and superimposition of alities belonging to others (that are not the Self). \[Verse 12 deals with the refutation of alien elements, and vere 13 with the superimposition of alities belonging to others.\] A direct presentation is again being made of that (knowledge) itself:
 
 </details>
 

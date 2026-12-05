@@ -40,7 +40,7 @@ title = "09 कविम् पुराणमनुशासितार"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This verse is to be connected with the earlier itself thus: 'by meditating (on Him)৷৷.he attains Him.' Further,
+This verse is to be connected with the earlier itself thus: 'by meditating (on Him)…he attains Him.' Further,
 
 </details>
 

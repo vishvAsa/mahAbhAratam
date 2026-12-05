@@ -45,7 +45,7 @@ Arjuna said You are He whom the Srutis proclaim as the Supreme Brahman, the Supr
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Likewise He is the Supreme Light. The term 'Dhaman' connotes light. He is the Supreme Light as taught (in the Upanisads): 'Now, the light which shines higher than this heaven ৷৷.' (Cha. U., 3.13. 7); 'Attaining the Supreme Light. He appears with His own form' (Ibid., 8.12.2); 'The gods worship Him as the Light of lights' (Br. U., 4.4.16).
+Likewise He is the Supreme Light. The term 'Dhaman' connotes light. He is the Supreme Light as taught (in the Upanisads): 'Now, the light which shines higher than this heaven …' (Cha. U., 3.13. 7); 'Attaining the Supreme Light. He appears with His own form' (Ibid., 8.12.2); 'The gods worship Him as the Light of lights' (Br. U., 4.4.16).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -161,7 +161,7 @@ Sages are those who know in reality the higher truth (the Supreme Brahman), and 
 > यत्र नारायणो देवः परमात्मा सनातनः।  
 > तत्र कृत्स्नं जगत् पार्थ तीर्थान्य् आयतनानि च॥  
 > तत् पुण्यं तत् परं ब्रह्म तत् तीर्थं तत् तपोवनम्।  
-> ৷৷. तत्र देवर्षयः सिद्धाः सर्वे चैव तपो-धनाः॥  
+> … तत्र देवर्षयः सिद्धाः सर्वे चैव तपो-धनाः॥  
 > आदि-देवो महा-योगी यत्रास्ते मधुसूदनः।  
 > पुण्यानाम् अपि तत् पुण्यं मा भूत् ते संशयो ऽत्र वै॥ (महा॰ वन॰ 90।2832)
 
@@ -176,7 +176,7 @@ Sages are those who know in reality the higher truth (the Supreme Brahman), and 
 
 'This Narayana, Lord of Sri, the resident of the Milk Ocean, has come to the city of Mathura abandoning his Serpent-couch.'
 'Where Madhusudana is, there is the blessed Dvaravati. He is the Lord Himself, the ancient One and Eternal Dharma (Ma. Bh. Vana. 88. 24-25).
-Those who know the Vedas and those who know the self declare the great-minded Krsna to be the eternal Dharma. Of all sanctifiers, Govinda is said to be the most sanctifying, the most auspicious among the auspicious. The lotus-eyed God of gods, the eternal, abides as the three worlds ৷৷. Hari who is beyond thought, abides thus. Madhusudana is there alone' (Ma. Bha. Vana., 88.24-28). Similarly it is stated: 'O Arjuna, where the divine, the eternal Narayana the Supreme Self is, there the entire universe, the sacred water and the holy shrines are to be found. That is sacred, that is Supreme Brahman, that is sacred waters, that is the austerity grove ৷৷. there dwell the divine sages, the Siddhas and all those rich in austerities where the Primal Lord, the agent Yogin Madhusudana dwells. It is the most sacred among the sacred. For you, let there be no doubt about this' (Ibid., 90.28-32); 'Krsna Himself is the origin and dissolution of all beings. For, this universe, consisting of sentient and non-sentient entities, was generated for the sake of Krsna'
+Those who know the Vedas and those who know the self declare the great-minded Krsna to be the eternal Dharma. Of all sanctifiers, Govinda is said to be the most sanctifying, the most auspicious among the auspicious. The lotus-eyed God of gods, the eternal, abides as the three worlds … Hari who is beyond thought, abides thus. Madhusudana is there alone' (Ma. Bha. Vana., 88.24-28). Similarly it is stated: 'O Arjuna, where the divine, the eternal Narayana the Supreme Self is, there the entire universe, the sacred water and the holy shrines are to be found. That is sacred, that is Supreme Brahman, that is sacred waters, that is the austerity grove … there dwell the divine sages, the Siddhas and all those rich in austerities where the Primal Lord, the agent Yogin Madhusudana dwells. It is the most sacred among the sacred. For you, let there be no doubt about this' (Ibid., 90.28-32); 'Krsna Himself is the origin and dissolution of all beings. For, this universe, consisting of sentient and non-sentient entities, was generated for the sake of Krsna'
 (Ma. Bha. Sabha., 38.23).
 </details>
 

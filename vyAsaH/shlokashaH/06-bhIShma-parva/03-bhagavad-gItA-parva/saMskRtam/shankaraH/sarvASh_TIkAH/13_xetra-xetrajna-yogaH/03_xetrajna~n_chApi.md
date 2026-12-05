@@ -2127,7 +2127,7 @@ Objection: May it not be said that the (Self's) defect is surely this, that the 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is just like figuratively attributing the act of heating to fire merely because of its (natural) heat.  Just as it has been shown here by the Lord Himself that identification with action, cause and effect are absent in the Self, and that action, cause, etc. are figuratively attributed to the Self owing to their having been superimposed (on It) through ignorance, so has it been shown by Him in various places: 'He who thinks of this One as the killer৷৷.' (2.19), 'While actions are being done in ever way by the gunas of Nature' (3.27), 'The Omnipresent neither accepts anybody's sin৷৷.' (5.15), etc. It has been explained by us, too, in that very way, and in the following contexts also we shall explain accordingly.
+It is just like figuratively attributing the act of heating to fire merely because of its (natural) heat.  Just as it has been shown here by the Lord Himself that identification with action, cause and effect are absent in the Self, and that action, cause, etc. are figuratively attributed to the Self owing to their having been superimposed (on It) through ignorance, so has it been shown by Him in various places: 'He who thinks of this One as the killer…' (2.19), 'While actions are being done in ever way by the gunas of Nature' (3.27), 'The Omnipresent neither accepts anybody's sin…' (5.15), etc. It has been explained by us, too, in that very way, and in the following contexts also we shall explain accordingly.
 
 </details>
 
@@ -2177,7 +2177,7 @@ Objection: Well, in that case, if identification with action, cause and effect b
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Reply: It is true that is comes to this.  This very fact we shall explain under the verse, 'Since it is not possible for one who holds on to a body৷৷.' (18.11).
+Reply: It is true that is comes to this.  This very fact we shall explain under the verse, 'Since it is not possible for one who holds on to a body…' (18.11).
 
 </details>
 
@@ -2195,7 +2195,7 @@ Reply: It is true that is comes to this.  This very fact we shall explain under 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And, in the context dealing with the conclusion of the purport of the whole Scripture, we shall explain this elaborately under the verse, '৷৷.in brief indeed, O son of Kunti,৷৷.which is the supreme consummation of Knowledge' (ibid. 50) It is needless here to expatiate further, Hence we conclude.
+And, in the context dealing with the conclusion of the purport of the whole Scripture, we shall explain this elaborately under the verse, '…in brief indeed, O son of Kunti,…which is the supreme consummation of Knowledge' (ibid. 50) It is needless here to expatiate further, Hence we conclude.
 
 </details>
 
@@ -2225,7 +2225,7 @@ And, in the context dealing with the conclusion of the purport of the whole Scri
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The next verse, '(Hear about)৷৷.what that field is,' etc., summarizing the purport of the chapter dealing with the 'field' taught in the verses begining from 'This body৷৷.'etc., is being presented.  For it is proper to introduce briefly the subject-matter that is sought to be explained.
+The next verse, '(Hear about)…what that field is,' etc., summarizing the purport of the chapter dealing with the 'field' taught in the verses begining from 'This body…'etc., is being presented.  For it is proper to introduce briefly the subject-matter that is sought to be explained.
 
 </details>
 

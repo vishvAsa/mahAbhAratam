@@ -126,7 +126,7 @@ Although the expression 'eternal Dharma' is indicative of the conduct to be obse
 
 <details><summary>आदिदेवानन्दः</summary>
 
-The purport is this: It has been stated that seeking refuge with the Lord is the only means for transcending the Gunas and the attainment of self-realisation, prosperity and the Supreme Being in the earlier text beginning with, 'For this divine Maya of Mine consisting of the three Gunas is hard to break through, except for those who take refuge in Me alone ৷৷.' (7.14). Thus, seeking surrender to the Lord with one-pointed mind is the only means for transcending the Gunas and for the attainment of the state of brahman through that. \[Here Prapatti, surrender to the Lord, is mentioned as a limb of unswerving Bhakti Yoga according to some interpreters. This is however a disputable point, as some maintain that Prapatti is in itself an independent path\].
+The purport is this: It has been stated that seeking refuge with the Lord is the only means for transcending the Gunas and the attainment of self-realisation, prosperity and the Supreme Being in the earlier text beginning with, 'For this divine Maya of Mine consisting of the three Gunas is hard to break through, except for those who take refuge in Me alone …' (7.14). Thus, seeking surrender to the Lord with one-pointed mind is the only means for transcending the Gunas and for the attainment of the state of brahman through that. \[Here Prapatti, surrender to the Lord, is mentioned as a limb of unswerving Bhakti Yoga according to some interpreters. This is however a disputable point, as some maintain that Prapatti is in itself an independent path\].
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

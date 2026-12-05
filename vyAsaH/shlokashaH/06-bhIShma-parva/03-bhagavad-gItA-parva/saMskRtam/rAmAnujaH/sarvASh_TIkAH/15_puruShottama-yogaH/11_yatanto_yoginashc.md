@@ -65,7 +65,7 @@ But those of 'unrefined minds,' namely those who do not practise Prapatti to Me,
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Thus, it has been said that the self, whether released or not, is a manifestation of the glory (Vibhuti) of the Lord, Its light of knowledge illuminates even the luminaries such as the sun, moon and fire which help the senses to see by removing the darkness that prevents the contact of the senses with their objects as described (in the verses): 'That supreme light ৷৷. is Mine' (15.6) and 'An everlasting part of Myself having become the (bound) self in the world of life' (15.7). Now, He declares that even the lights of the sun and other luminaries, which form particular developments of Prakrti, are Vibhutis of the Lord:
+Thus, it has been said that the self, whether released or not, is a manifestation of the glory (Vibhuti) of the Lord, Its light of knowledge illuminates even the luminaries such as the sun, moon and fire which help the senses to see by removing the darkness that prevents the contact of the senses with their objects as described (in the verses): 'That supreme light … is Mine' (15.6) and 'An everlasting part of Myself having become the (bound) self in the world of life' (15.7). Now, He declares that even the lights of the sun and other luminaries, which form particular developments of Prakrti, are Vibhutis of the Lord:
 </details>
 </details>
 </details>

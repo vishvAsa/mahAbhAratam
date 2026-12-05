@@ -39,7 +39,7 @@ title = "06 महाभूतान्यहङ्कारो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Ahankarah, egoism, which is the source of the great elements and consists of the idea of 'I'. Buddhih, intellect, the source of egoism and consisting of the faculty of judgement; ca, and; its cause, the avyaktam eva, Unmanifest itself, the Undifferentiated, the power of God spoken of in, 'Maya of Mine৷৷.difficult to cross' (7.14). The word eva (itself) is used for singling out Prakrti (Nature). The Prakrti divided eightfold \[The undifferentiated (avyakta), mahat, egoism and the five uncompunded subtle elements\] is this much alone.
+Ahankarah, egoism, which is the source of the great elements and consists of the idea of 'I'. Buddhih, intellect, the source of egoism and consisting of the faculty of judgement; ca, and; its cause, the avyaktam eva, Unmanifest itself, the Undifferentiated, the power of God spoken of in, 'Maya of Mine…difficult to cross' (7.14). The word eva (itself) is used for singling out Prakrti (Nature). The Prakrti divided eightfold \[The undifferentiated (avyakta), mahat, egoism and the five uncompunded subtle elements\] is this much alone.
 
 </details>
 

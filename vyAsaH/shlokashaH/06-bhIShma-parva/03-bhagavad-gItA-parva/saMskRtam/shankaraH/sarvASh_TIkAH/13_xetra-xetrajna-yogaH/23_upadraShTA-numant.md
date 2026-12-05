@@ -211,7 +211,7 @@ He is maheswarah, the great God, because, as the Self of all and independent, He
 
 <details><summary>गम्भीरानन्दः</summary>
 
-What has been presented in, '৷৷.also understand Me to be the Knower of the field' (2), has been explained and conclude.
+What has been presented in, '…also understand Me to be the Knower of the field' (2), has been explained and conclude.
 
 </details>
 

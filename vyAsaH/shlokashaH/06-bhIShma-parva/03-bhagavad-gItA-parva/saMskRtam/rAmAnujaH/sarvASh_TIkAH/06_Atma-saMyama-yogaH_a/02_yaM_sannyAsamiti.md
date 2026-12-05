@@ -84,7 +84,7 @@ Sri Krsna substantiates this by the words, 'For no one whose delusive identifica
 
 <details><summary>आदिदेवानन्दः</summary>
 
-One who is not of this kind cannot become a Karma Yogin of the type described here. It has already been said: 'He whose every undertaking is free from desire for fruits and delusive identification of the body with the self ৷৷.' (4.19).
+One who is not of this kind cannot become a Karma Yogin of the type described here. It has already been said: 'He whose every undertaking is free from desire for fruits and delusive identification of the body with the self …' (4.19).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

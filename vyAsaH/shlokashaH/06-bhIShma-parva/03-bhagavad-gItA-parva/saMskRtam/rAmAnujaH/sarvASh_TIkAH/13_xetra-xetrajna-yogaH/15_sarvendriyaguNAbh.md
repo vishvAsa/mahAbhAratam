@@ -56,7 +56,7 @@ Sarvendriya-gunabhasam i.e., shining by the functions of the senses - means that
 
 <details><summary>आदिदेवानन्दः</summary>
 
-It is 'detached', namely, It is free, by nature, from attachment to the bodies of gods etc. 'Yet supporting all,' yet capable of supporting all bodies, such as of gods etc., as declared in the Sruti. 'It is one, is threefold ৷৷.' (Cha. U., 7.26.2).
+It is 'detached', namely, It is free, by nature, from attachment to the bodies of gods etc. 'Yet supporting all,' yet capable of supporting all bodies, such as of gods etc., as declared in the Sruti. 'It is one, is threefold …' (Cha. U., 7.26.2).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

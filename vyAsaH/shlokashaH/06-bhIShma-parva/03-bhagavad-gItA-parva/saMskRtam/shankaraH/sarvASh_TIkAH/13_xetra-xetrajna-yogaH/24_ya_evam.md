@@ -101,7 +101,7 @@ Besides, it is not understood that actions have distinctions \[Since all actions
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Otherwise, if the acired merits become destroyed, it will lead to loss of faith everywhere as well as to the purposelessness of scriptures. Therefore it has been illogical to say, 'he will not be born again.' Reply: No, for the burning away of all the actions of the man of knowledge has been stated in hundreds of Upanisadic texts such as: 'And all one's actions become dissipated' (Mu. 2.2.8); 'Anyone who knows (that supreme) Brahman, becomes Brahman' (op. cit. 3.2.9); 'For him the delay is for so long only (as he does not become freed)' (Ch. 6.14.2); 'As the fibres at the tip of a blade of reed (become completely burnt৷৷.,' so) all actions 'get completely burnt' (op. cit. 5.24.3).
+Otherwise, if the acired merits become destroyed, it will lead to loss of faith everywhere as well as to the purposelessness of scriptures. Therefore it has been illogical to say, 'he will not be born again.' Reply: No, for the burning away of all the actions of the man of knowledge has been stated in hundreds of Upanisadic texts such as: 'And all one's actions become dissipated' (Mu. 2.2.8); 'Anyone who knows (that supreme) Brahman, becomes Brahman' (op. cit. 3.2.9); 'For him the delay is for so long only (as he does not become freed)' (Ch. 6.14.2); 'As the fibres at the tip of a blade of reed (become completely burnt…,' so) all actions 'get completely burnt' (op. cit. 5.24.3).
 
 </details>
 
@@ -127,7 +127,7 @@ Otherwise, if the acired merits become destroyed, it will lead to loss of faith 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Here too the burning of all actions has been stated in, 'as a blazing fire reduces pieces of wood to ashes,৷৷.'etc. (4.37), and He will also say so (later) \[See 18.66: 'I shall free you from all sins,' etc.-Tr.\].
+Here too the burning of all actions has been stated in, 'as a blazing fire reduces pieces of wood to ashes,…'etc. (4.37), and He will also say so (later) \[See 18.66: 'I shall free you from all sins,' etc.-Tr.\].
 
 </details>
 

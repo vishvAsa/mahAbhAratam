@@ -109,7 +109,7 @@ This is the purport. Through the verse beginning with, 'The ladle is Brahman' et
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And sacrifices of various kinds have been taught. With the help of \[Some translate this as: As compared with৷৷.-Tr.\] those (sacrifices) that are meant for accomplishing desireable human ends, Knowledge (considered as a sacrifice) is being extolled: How;
+And sacrifices of various kinds have been taught. With the help of \[Some translate this as: As compared with…-Tr.\] those (sacrifices) that are meant for accomplishing desireable human ends, Knowledge (considered as a sacrifice) is being extolled: How;
 
 </details>
 

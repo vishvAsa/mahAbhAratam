@@ -167,7 +167,7 @@ It is indeed seen that in worship, charity, etc. the determining factors are the
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But Brahman is bereft of association with all alities and defects. This being so, it is logical that they are established in Brahman. And 'adoring an eal, ৷৷.an uneal,' etc. has reference to men of action. \[Those engaged in actions with a sense of agentship, etc.-Tr.\] But this subject under consideration, beginning from 'The embodied man৷৷.having given up all actions mentally' (13) to the end of the chapter, is concerning one who has given up all actions.
+But Brahman is bereft of association with all alities and defects. This being so, it is logical that they are established in Brahman. And 'adoring an eal, …an uneal,' etc. has reference to men of action. \[Those engaged in actions with a sense of agentship, etc.-Tr.\] But this subject under consideration, beginning from 'The embodied man…having given up all actions mentally' (13) to the end of the chapter, is concerning one who has given up all actions.
 
 </details>
 

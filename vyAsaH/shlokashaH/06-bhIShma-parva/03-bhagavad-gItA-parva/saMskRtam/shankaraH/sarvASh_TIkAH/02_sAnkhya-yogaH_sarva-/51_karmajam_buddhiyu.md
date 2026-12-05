@@ -67,7 +67,7 @@ title = "51 कर्मजम् बुद्धियुक्ता"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Or: Since it (buddhi) has been mentioned as the direct cause of the elimination of righteousness and unrighteousness, and so on, therefore what has been presented (in the three verses) beginning with, 'O Dhananjaya,৷৷.to the yoga of wisdom' (49), is enlightenment itself, which consists in the realization of the supreme Goal, which is comparable to a flood all around, and which arises from the purification of the mind as a result of Karma-yoga. \[In the first portion of the Commentary buddhi has been taken to mean samattva buddhi (wisdom of eanimity); the alternative meaning of buddhi has been taken as 'enlightenment'. So, action is to be performed by taking the help of the 'wisdom about the supreme Reality' which has been chosen as one's Goal.\]
+Or: Since it (buddhi) has been mentioned as the direct cause of the elimination of righteousness and unrighteousness, and so on, therefore what has been presented (in the three verses) beginning with, 'O Dhananjaya,…to the yoga of wisdom' (49), is enlightenment itself, which consists in the realization of the supreme Goal, which is comparable to a flood all around, and which arises from the purification of the mind as a result of Karma-yoga. \[In the first portion of the Commentary buddhi has been taken to mean samattva buddhi (wisdom of eanimity); the alternative meaning of buddhi has been taken as 'enlightenment'. So, action is to be performed by taking the help of the 'wisdom about the supreme Reality' which has been chosen as one's Goal.\]
 
 </details>
 

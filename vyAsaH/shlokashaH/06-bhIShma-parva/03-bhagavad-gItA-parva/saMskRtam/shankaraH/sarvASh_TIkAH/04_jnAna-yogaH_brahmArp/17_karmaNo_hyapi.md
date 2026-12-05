@@ -37,7 +37,7 @@ title = "17 कर्मणो ह्यपि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-(The words 'there is' are to be supplied in all the three cases.) Because gatih, the true nature, i.e. the essential nature; karmanah, of action-implying karma etc., viz action, prohibited action and inaction; is gahana, inscrutable, hard to understand. 'What, again, is the essential nature of action etc. which has to be understood, and about which it was promised, "I shall tell you৷৷." (16);' This is being stated:
+(The words 'there is' are to be supplied in all the three cases.) Because gatih, the true nature, i.e. the essential nature; karmanah, of action-implying karma etc., viz action, prohibited action and inaction; is gahana, inscrutable, hard to understand. 'What, again, is the essential nature of action etc. which has to be understood, and about which it was promised, "I shall tell you…" (16);' This is being stated:
 
 </details>
 

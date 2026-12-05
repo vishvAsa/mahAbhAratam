@@ -92,7 +92,7 @@ I shall declare that nature of the individual self (brahman) which is the object
 
 <details><summary>आदिदेवानन्दः</summary>
 
-'Matpara' means having Me for the Highest. Verily, it has been told: 'Know that which is other than this (lower nature), which is the life-principle, to be the highest Prakrti of Mine' (7.5). By virtue of being the body of the Lord, the nature of the self finds joy in being completely subsidiary to Him. So the Sruti declares: 'He who, dwelling in the self, is within the self, whom the self does not know, whose body the self is and who controls the self from within ৷৷.' (Br. U. Madh., 5.7.22). Similarly do the texts declare: 'He is the cause, Lord of Lords and of sense organs. He has no progenitor, nor lord' (Sve. U., 6.9); and 'He is the Lord of the Pradhana and of the individual selves, and the Lord of alities (Ibid., 6.16).
+'Matpara' means having Me for the Highest. Verily, it has been told: 'Know that which is other than this (lower nature), which is the life-principle, to be the highest Prakrti of Mine' (7.5). By virtue of being the body of the Lord, the nature of the self finds joy in being completely subsidiary to Him. So the Sruti declares: 'He who, dwelling in the self, is within the self, whom the self does not know, whose body the self is and who controls the self from within …' (Br. U. Madh., 5.7.22). Similarly do the texts declare: 'He is the cause, Lord of Lords and of sense organs. He has no progenitor, nor lord' (Sve. U., 6.9); and 'He is the Lord of the Pradhana and of the individual selves, and the Lord of alities (Ibid., 6.16).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

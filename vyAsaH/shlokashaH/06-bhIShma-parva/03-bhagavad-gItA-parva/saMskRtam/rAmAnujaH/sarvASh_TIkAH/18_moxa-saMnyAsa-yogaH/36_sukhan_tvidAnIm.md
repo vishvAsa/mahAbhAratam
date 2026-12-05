@@ -31,7 +31,7 @@ Now, hear about the pleasure to which the knowledge, action, agent etc., already
 
 <details><summary>आदिदेवानन्दः</summary>
 
-৷৷. That pleasure in which a person, through long practice extending over a long time, gradually attains to incomparable joy and never again is engulfed by the pain of life in Samsara.
+… That pleasure in which a person, through long practice extending over a long time, gradually attains to incomparable joy and never again is engulfed by the pain of life in Samsara.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

@@ -37,7 +37,7 @@ title = "05 न च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The Upanisadic text, too, similarly shows the absence of association (of the Self) due to Its being free from contact: '৷৷.unattached, for It is never attached' (Br. 3.9.26). Behold this other wonder: I am the bhuta-bhrt, sustainer of beings, though I am unattached.
+The Upanisadic text, too, similarly shows the absence of association (of the Self) due to Its being free from contact: '…unattached, for It is never attached' (Br. 3.9.26). Behold this other wonder: I am the bhuta-bhrt, sustainer of beings, though I am unattached.
 
 </details>
 

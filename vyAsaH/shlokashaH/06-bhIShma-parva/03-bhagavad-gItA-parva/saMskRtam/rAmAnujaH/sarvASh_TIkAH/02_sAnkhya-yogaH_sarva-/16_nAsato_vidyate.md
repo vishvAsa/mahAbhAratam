@@ -156,7 +156,7 @@ The meaning is this: Non-existence (i.e., perishableness) is the real nature of 
 
 <details><summary>आदिदेवानन्दः</summary>
 
-It is said here also: 'These bodies ৷৷. are said to have an end' (2.18) and 'Know That (the Atman) to be indestructible' (2.17).
+It is said here also: 'These bodies … are said to have an end' (2.18) and 'Know That (the Atman) to be indestructible' (2.17).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -234,7 +234,7 @@ Arjuna is deluded about the true nature of the body and the self; so what ought 
 
 <details><summary>आदिदेवानन्दः</summary>
 
-This (declaration) is introduced in the following way: 'For the dead, or for the living' (2.11). Again this poin is made clear immediately (by the words), 'Know that to be indestructible ৷৷.' (2.17) and 'These bodies ৷৷. are said to have an end' (2.18).
+This (declaration) is introduced in the following way: 'For the dead, or for the living' (2.11). Again this poin is made clear immediately (by the words), 'Know that to be indestructible …' (2.17) and 'These bodies … are said to have an end' (2.18).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

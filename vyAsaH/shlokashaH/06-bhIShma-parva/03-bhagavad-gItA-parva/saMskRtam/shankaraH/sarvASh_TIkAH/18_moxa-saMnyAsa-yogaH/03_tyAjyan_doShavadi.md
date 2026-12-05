@@ -88,7 +88,7 @@ Ca and, in that very context; apare, others; (say) that yajana-dana-tapah-karma,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Well, just as those who are alified for rites and duties and who have their distinct steadfastness are being considered here in the chapter summarizing the entire scripture, though they have been dealt with earlier in '৷৷.through the Yoga of Action for the yogis' (3.3), similarly, let even the men of realization who are steadfast in Knowledge be considered here.
+Objection: Well, just as those who are alified for rites and duties and who have their distinct steadfastness are being considered here in the chapter summarizing the entire scripture, though they have been dealt with earlier in '…through the Yoga of Action for the yogis' (3.3), similarly, let even the men of realization who are steadfast in Knowledge be considered here.
 
 </details>
 
@@ -182,7 +182,7 @@ Therefore, they do not renounce action but of fear for physical trouble and pain
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In fact, they renounce with the conviction that 'action belongs to the organs' (see 3.28); 'I certainly do not do anything' (see 5.8); for, the mode of renunciation of an enlightened person was shown in, '৷৷.having given up all actions mentally' (5.13). Therefore, those others who are alified for rites and duties, who are unelightened about the Self, and for whom renunciation is possible out of delusion and from fear of physical trouble, are alone condemned as persons who, being possessed of tamas and rajas, resort to renunciation. And this is done with a veiw to eulogizing the renunciation of the results of rites and duties by the unenlightened men of action.
+In fact, they renounce with the conviction that 'action belongs to the organs' (see 3.28); 'I certainly do not do anything' (see 5.8); for, the mode of renunciation of an enlightened person was shown in, '…having given up all actions mentally' (5.13). Therefore, those others who are alified for rites and duties, who are unelightened about the Self, and for whom renunciation is possible out of delusion and from fear of physical trouble, are alone condemned as persons who, being possessed of tamas and rajas, resort to renunciation. And this is done with a veiw to eulogizing the renunciation of the results of rites and duties by the unenlightened men of action.
 
 </details>
 
@@ -234,7 +234,7 @@ Besides, the men of renunciation in the real sense have been particularly pointe
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The Lord will further say, '৷৷.which is the supreme consummation of Knowledge' (50). Therefore the monks steadfast in Knowledge are not intended to be spoken of here.
+The Lord will further say, '…which is the supreme consummation of Knowledge' (50). Therefore the monks steadfast in Knowledge are not intended to be spoken of here.
 
 </details>
 
@@ -308,7 +308,7 @@ It is only the abandoning of the results of action which, by virtue of its being
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: According to the reason shown in the text, 'Since it is not possible for one who holds on to a body to give up actions entirely' (11), may it not be argued that the actions entirely' (11), may it not be argued that the word sannyasa is certainly used in the primary sense because it is impossible to abandon all works; Reply: No, for the next adducing the reason is meant for eulogy. Just as, 'From renunciation immediately (follows) Peace' (12.12), is a mere eulogy of renunciation of the fruits of action, it having been enjoined on Arjuna who was unenlightened and incapable of undertaking the various alternatives (paths) as stated earlier, so also is this sentence, 'Since it is not possible for one who holds on to a body to give up actions entirely' (11), meant for eulogizing the renunciation of the resorts of all actions. No one can point an exception to the proposition that 'having given up all actions mentally, (the embodied man of self-control) continues happily৷৷.without doing or causing (others) to do anything at all' (see 5.13). Therefore these alternative veiws regarding sannyasa and tyaga are concerned only with those who are alified for rites and duties.
+Objection: According to the reason shown in the text, 'Since it is not possible for one who holds on to a body to give up actions entirely' (11), may it not be argued that the actions entirely' (11), may it not be argued that the word sannyasa is certainly used in the primary sense because it is impossible to abandon all works; Reply: No, for the next adducing the reason is meant for eulogy. Just as, 'From renunciation immediately (follows) Peace' (12.12), is a mere eulogy of renunciation of the fruits of action, it having been enjoined on Arjuna who was unenlightened and incapable of undertaking the various alternatives (paths) as stated earlier, so also is this sentence, 'Since it is not possible for one who holds on to a body to give up actions entirely' (11), meant for eulogizing the renunciation of the resorts of all actions. No one can point an exception to the proposition that 'having given up all actions mentally, (the embodied man of self-control) continues happily…without doing or causing (others) to do anything at all' (see 5.13). Therefore these alternative veiws regarding sannyasa and tyaga are concerned only with those who are alified for rites and duties.
 
 </details>
 
@@ -361,7 +361,7 @@ But the enlightened ones who have realized the supreme Truth are competent only 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus has this been pointed out by us in connection with the text, '৷৷.he who knows this One as indestructible৷৷.' (2.21) as also in the beginning of the third chapter.
+Thus has this been pointed out by us in connection with the text, '…he who knows this One as indestructible…' (2.21) as also in the beginning of the third chapter.
 
 </details>
 

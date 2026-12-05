@@ -173,7 +173,7 @@ Enlightenment does not belong to the aggregate of body and senses. Therefore, as
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus, action being impossible for that man of Knowledge, the denial in, 'How can that person৷৷.,' etc. is reasonable.
+Thus, action being impossible for that man of Knowledge, the denial in, 'How can that person…,' etc. is reasonable.
 
 </details>
 
@@ -571,7 +571,7 @@ Also, the Self being changeless, the fact that such agentship etc. are cuased by
 
   
 तद् एतत् अविशेषेण विदुषः  
-सर्व-क्रियासु कर्तृत्वं हेतु-कर्तृत्वं च प्रतिषेधति भगवान् वासुदेवः विदुषः कर्माधिकाराभाव-प्रदर्शनार्थम् वेदाविनाशिनं৷৷. कथं स पुरुषः इत्य्-आदिना।
+सर्व-क्रियासु कर्तृत्वं हेतु-कर्तृत्वं च प्रतिषेधति भगवान् वासुदेवः विदुषः कर्माधिकाराभाव-प्रदर्शनार्थम् वेदाविनाशिनं… कथं स पुरुषः इत्य्-आदिना।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -635,7 +635,7 @@ Objection: May it not be argued that 'all actions' relates only to those of the 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: May it not be said that one has to mentally renounce all other activities except the mental functions which are the causes of scriptural rites and duties performed through speech and body; Vedantin: No, because it has been specifically expressed: 'without doing or causing (others) to do anything at all' (5.13). Objection: May it not be that this renunciation of all actions, as stated by the Lord, is with regard to a dying man, not one living; Vedantin: No, because (in that case) the specific statement, 'The embodied man৷৷.continues happily in the town of nine gates' (ibid.) will become illogical since it is not possible for a dead person, who neither acts nor makes others act, \[The words 'akurvatah akarayatah, (of him) who neither acts nor makes others act', have been taken as a part of the Commentator's arguement. But A.G. points out that they can also form a part of the next Objection. In that, case, the translation of the Objection will be this: Can it not be that the construction of the sentence (under discussion) is Neither doing nor making others do, he rest by depositing (sannyasya, by renouncing) in the body', but not 'he rests in the body by renouncing৷৷.';\] to rest in that body after renouncing all actions.
+Objection: May it not be said that one has to mentally renounce all other activities except the mental functions which are the causes of scriptural rites and duties performed through speech and body; Vedantin: No, because it has been specifically expressed: 'without doing or causing (others) to do anything at all' (5.13). Objection: May it not be that this renunciation of all actions, as stated by the Lord, is with regard to a dying man, not one living; Vedantin: No, because (in that case) the specific statement, 'The embodied man…continues happily in the town of nine gates' (ibid.) will become illogical since it is not possible for a dead person, who neither acts nor makes others act, \[The words 'akurvatah akarayatah, (of him) who neither acts nor makes others act', have been taken as a part of the Commentator's arguement. But A.G. points out that they can also form a part of the next Objection. In that, case, the translation of the Objection will be this: Can it not be that the construction of the sentence (under discussion) is Neither doing nor making others do, he rest by depositing (sannyasya, by renouncing) in the body', but not 'he rests in the body by renouncing…';\] to rest in that body after renouncing all actions.
 
 </details>
 
@@ -662,7 +662,7 @@ Objection: May it not be said that one has to mentally renounce all other activi
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Can it not be that the construction of the sentence (under discussion) is, '(he rests) by depositing (sannyasya, by renouncing) in the body', (but) not 'he rests in the body by renouncing৷৷.'; Vedantin: No, because everywhere it is categorically asserted that the Self is changeless.
+Objection: Can it not be that the construction of the sentence (under discussion) is, '(he rests) by depositing (sannyasya, by renouncing) in the body', (but) not 'he rests in the body by renouncing…'; Vedantin: No, because everywhere it is categorically asserted that the Self is changeless.
 
 </details>
 

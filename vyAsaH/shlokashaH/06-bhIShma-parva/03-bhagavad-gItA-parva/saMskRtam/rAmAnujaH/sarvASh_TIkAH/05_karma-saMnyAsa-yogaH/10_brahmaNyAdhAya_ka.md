@@ -53,7 +53,7 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Since Prakrti abides in the form of senses which are particular off-shoots of Prakrti, he who, as said in the passage beginning with 'Even though he is seeing, hearing ৷৷.' (5.8), understands that all actions proceed from Brahman (Prakrti); renounces all attachment while engaging himself in all actions, reflecting, 'I am doing nothing.'
+Since Prakrti abides in the form of senses which are particular off-shoots of Prakrti, he who, as said in the passage beginning with 'Even though he is seeing, hearing …' (5.8), understands that all actions proceed from Brahman (Prakrti); renounces all attachment while engaging himself in all actions, reflecting, 'I am doing nothing.'
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

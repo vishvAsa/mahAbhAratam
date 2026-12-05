@@ -48,7 +48,7 @@ title = "15 सर्वस्य चाहम्"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-So the Srutis declare in the following texts: 'Entering within, He is the ruler of all things and the Self of all' (Tai. A., 3.11), 'He who, dwelling in the earth ৷৷. He who, dwelling in the self, is within the self ৷৷. who controls the earth' (Br. U. Madh., 3.7. 3. 22); 'The heart which is comparable to an inverted lotus-bud' (Ma. Na., 11.7); and 'Now, here, in the city of brahman, is an abode, a small lotus-flower' (Cha. U., 8.1.1).
+So the Srutis declare in the following texts: 'Entering within, He is the ruler of all things and the Self of all' (Tai. A., 3.11), 'He who, dwelling in the earth … He who, dwelling in the self, is within the self … who controls the earth' (Br. U. Madh., 3.7. 3. 22); 'The heart which is comparable to an inverted lotus-bud' (Ma. Na., 11.7); and 'Now, here, in the city of brahman, is an abode, a small lotus-flower' (Cha. U., 8.1.1).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

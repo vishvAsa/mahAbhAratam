@@ -107,7 +107,7 @@ Objection: Well, is it not that they say the daily obligatory (nitya) and the oc
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is the intention of the Lord that the nitya-karmas (daily obligatory duties) also have results; for the Lord will say, 'The threefold results of actions-the undesirable, the desirable and the mixed-accrue after death to those who do not resort to tyaga', and also, 'but never to those who resort to sannyasa (monks)' (12). Indeed, by showing that, it is only in the case of sannyasins (monks) alone that there is no connection with the results of actions, the Lord asserts in, '৷৷.accrue after death to those who do not resort to tyaga (renunciation)' (abid.), that the result of daily obligatory (nitya) duties accrue to those who are not sannyasins (monks).
+It is the intention of the Lord that the nitya-karmas (daily obligatory duties) also have results; for the Lord will say, 'The threefold results of actions-the undesirable, the desirable and the mixed-accrue after death to those who do not resort to tyaga', and also, 'but never to those who resort to sannyasa (monks)' (12). Indeed, by showing that, it is only in the case of sannyasins (monks) alone that there is no connection with the results of actions, the Lord asserts in, '…accrue after death to those who do not resort to tyaga (renunciation)' (abid.), that the result of daily obligatory (nitya) duties accrue to those who are not sannyasins (monks).
 
 </details>
 

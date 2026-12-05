@@ -127,7 +127,7 @@ In Agnisomiya etc., no injury is caused to the animal to be immolated; for, acco
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Likewise the attainment of more beautiful bodies by those who die here in this war has been declared in the Gita, 'As a man casts off worn-out garments and takes others that are new ৷৷.' (2.22).
+Likewise the attainment of more beautiful bodies by those who die here in this war has been declared in the Gita, 'As a man casts off worn-out garments and takes others that are new …' (2.22).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

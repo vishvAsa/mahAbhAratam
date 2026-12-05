@@ -90,7 +90,7 @@ Krtam mean action.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That in which occurs the culmination (anta) of that krtam is krtantam, i.e. the termination of actions. In the texts, '৷৷.as much utility as a man has in a well' (2.46), and 'O son of Prtha, all actions in their totality culminate in Knowledge' (4.33), the Lord shows the cessation of all actions when the knowledge of the Self dawns.
+That in which occurs the culmination (anta) of that krtam is krtantam, i.e. the termination of actions. In the texts, '…as much utility as a man has in a well' (2.46), and 'O son of Prtha, all actions in their totality culminate in Knowledge' (4.33), the Lord shows the cessation of all actions when the knowledge of the Self dawns.
 
 </details>
 
@@ -119,7 +119,7 @@ That in which occurs the culmination (anta) of that krtam is krtantam, i.e. the 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence (it is said): '৷৷.which have been spoken of in that Vedanta where actions culminate and which is meant for the knowledge of the Self.' Which are they; This is being answered:
+Hence (it is said): '…which have been spoken of in that Vedanta where actions culminate and which is meant for the knowledge of the Self.' Which are they; This is being answered:
 
 </details>
 

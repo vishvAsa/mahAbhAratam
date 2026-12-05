@@ -5,7 +5,7 @@ title = "14 दैवी ह्येषा"
 <details><summary>आदिदेवानन्दः</summary>
 
 7.14 (a) For this divine Maya or Mine consisting of the three Gunas
-(assumed for purposes of sport) is hard to overcome৷৷. (b) ৷৷. But those who take refuge in Me (Prapadyante) alone shall pass beyond the Maya.
+(assumed for purposes of sport) is hard to overcome… (b) … But those who take refuge in Me (Prapadyante) alone shall pass beyond the Maya.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>

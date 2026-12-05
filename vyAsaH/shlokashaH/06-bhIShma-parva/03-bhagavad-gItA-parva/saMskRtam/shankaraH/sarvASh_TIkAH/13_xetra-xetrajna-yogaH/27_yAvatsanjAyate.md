@@ -110,7 +110,7 @@ After having known the distinction between and the characteristics of the field 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since the cause of his rirth has been eliminated. therefore what was said in, 'He who knows thus the Person and Nature along with the alities৷৷.', that the man of realization is not born again (23), has been a reasonable statement. In 'He৷৷.will not be born again' (23) has been stated the result of right knowledge, which is the absence of birth owing to the destruction of ignorance etc., the seeds of worldly existence. The cause of birth, viz the association of the field and the Knower of the field brought about by ignorance, has also been stated.
+Since the cause of his rirth has been eliminated. therefore what was said in, 'He who knows thus the Person and Nature along with the alities…', that the man of realization is not born again (23), has been a reasonable statement. In 'He…will not be born again' (23) has been stated the result of right knowledge, which is the absence of birth owing to the destruction of ignorance etc., the seeds of worldly existence. The cause of birth, viz the association of the field and the Knower of the field brought about by ignorance, has also been stated.
 
 </details>
 

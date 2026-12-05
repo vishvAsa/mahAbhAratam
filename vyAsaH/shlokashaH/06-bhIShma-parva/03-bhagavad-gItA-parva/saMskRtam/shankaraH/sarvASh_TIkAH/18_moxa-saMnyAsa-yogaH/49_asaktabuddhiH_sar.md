@@ -44,7 +44,7 @@ title = "49 असक्तबुद्धिः सर्वत्र"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Accordingly has it been said, '৷৷.having given up all actions mentally,৷৷.without doing or causing (others) to do anything at all' (5.13). The stages through which one who has attained success-which has the aforesaid characteristics and which arises from the performance of one's own duties mentioned earlier as worship of God-, and in whom has arisen discriminative knowledge, achieves perfection-in the form of exclusive adherence to Knowledge of the Self and consisting in the state of one free from duties-have to be stated. With this is view the Lord says:
+Accordingly has it been said, '…having given up all actions mentally,…without doing or causing (others) to do anything at all' (5.13). The stages through which one who has attained success-which has the aforesaid characteristics and which arises from the performance of one's own duties mentioned earlier as worship of God-, and in whom has arisen discriminative knowledge, achieves perfection-in the form of exclusive adherence to Knowledge of the Self and consisting in the state of one free from duties-have to be stated. With this is view the Lord says:
 
 </details>
 

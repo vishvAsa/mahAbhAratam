@@ -405,7 +405,7 @@ How; (Thus:) 'Since the daily obligatory duties (nityakarmas) certainly have no 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That being so, he who sees inaction in the daily obligatory duties (nitya-karmas) owing to the obsence of their results-in the same way as a cow that does not yield milk is said to be not a cow, though in reality it is so-so also, in the non-performance of the daily obligatory duties, i.e. in inaction, he who sees action since that yields results such as hell etc৷৷.' This explanation is not logical, because freedom from evil as a result of such knowledge is unreasonable, and the utterance of the Lord in the sentence, '৷৷.by knowing which you will become freed from evil', will be contradicted. How; Even if it be that liberation from evil follows from the performance of nitya-karmas, it cannot, however, follow from the knowledge of the absence of their results.
+That being so, he who sees inaction in the daily obligatory duties (nitya-karmas) owing to the obsence of their results-in the same way as a cow that does not yield milk is said to be not a cow, though in reality it is so-so also, in the non-performance of the daily obligatory duties, i.e. in inaction, he who sees action since that yields results such as hell etc…' This explanation is not logical, because freedom from evil as a result of such knowledge is unreasonable, and the utterance of the Lord in the sentence, '…by knowing which you will become freed from evil', will be contradicted. How; Even if it be that liberation from evil follows from the performance of nitya-karmas, it cannot, however, follow from the knowledge of the absence of their results.
 
 </details>
 

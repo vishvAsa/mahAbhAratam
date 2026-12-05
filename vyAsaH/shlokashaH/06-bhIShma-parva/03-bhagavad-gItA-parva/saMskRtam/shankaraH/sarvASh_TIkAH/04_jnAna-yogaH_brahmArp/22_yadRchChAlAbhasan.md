@@ -124,7 +124,7 @@ Thus, this is only a restatement of what has been said earilier. When a person w
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But if this becomes impossible for some reason and he continues to be engaged in those acitons as before, still he certainly does not do anything. This absence of action has been shown in the verse, 'Having given up attachment to the results of action৷৷.' (20).
+But if this becomes impossible for some reason and he continues to be engaged in those acitons as before, still he certainly does not do anything. This absence of action has been shown in the verse, 'Having given up attachment to the results of action…' (20).
 
 </details>
 

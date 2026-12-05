@@ -11,7 +11,7 @@ title = "13 चातुर्वर्ण्यम् मया"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.13 Catur-varnyam-meaning the same as catvarah varnah, the four castes; srstam, have been created; maya, by Me who am God, which accords with such Vedic texts as, 'The Brahmanas were His face৷৷.' (Rg. 10.90.12); guna-karma-vibhagasah, through a classification of the gunas and duties. \[A.G. writes: guna-vibhagena karma-vibhagah, classification of the duties, determined by the classification of the gunas.-Tr\] By the gunas are meant sattva, rajas and tamas (see note under 2.45; also see Chapter 14).
+4.13 Catur-varnyam-meaning the same as catvarah varnah, the four castes; srstam, have been created; maya, by Me who am God, which accords with such Vedic texts as, 'The Brahmanas were His face…' (Rg. 10.90.12); guna-karma-vibhagasah, through a classification of the gunas and duties. \[A.G. writes: guna-vibhagena karma-vibhagah, classification of the duties, determined by the classification of the gunas.-Tr\] By the gunas are meant sattva, rajas and tamas (see note under 2.45; also see Chapter 14).
 
 </details>
 

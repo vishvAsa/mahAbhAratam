@@ -61,7 +61,7 @@ title = "52 यदा ते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The idea implied is that, at that time what has to be heard and what has been heard \[What has to be heard৷৷.has been heard, i.e. the scriptures other than those relating to Self-knowledge. When discrimination referred to above gets matured, then the fruitlessness of all things other than Self-knowledge becomes apparent.\] becomes fruitless.
+The idea implied is that, at that time what has to be heard and what has been heard \[What has to be heard…has been heard, i.e. the scriptures other than those relating to Self-knowledge. When discrimination referred to above gets matured, then the fruitlessness of all things other than Self-knowledge becomes apparent.\] becomes fruitless.
 
 </details>
 

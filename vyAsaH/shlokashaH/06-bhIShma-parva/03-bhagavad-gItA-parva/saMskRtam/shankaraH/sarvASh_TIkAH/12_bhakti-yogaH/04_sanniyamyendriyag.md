@@ -39,7 +39,7 @@ title = "04 सन्नियम्येन्द्रियग्राम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As regards them it needs no saying that they attain Me, for it has been said, '৷৷.but the man of Knowledge is the very Self. (This is) My opinion' (7.18). It is certainly not proper to speak of being or not being the best among the yogis with regard to those who have attained identity with the Lord.
+As regards them it needs no saying that they attain Me, for it has been said, '…but the man of Knowledge is the very Self. (This is) My opinion' (7.18). It is certainly not proper to speak of being or not being the best among the yogis with regard to those who have attained identity with the Lord.
 
 </details>
 

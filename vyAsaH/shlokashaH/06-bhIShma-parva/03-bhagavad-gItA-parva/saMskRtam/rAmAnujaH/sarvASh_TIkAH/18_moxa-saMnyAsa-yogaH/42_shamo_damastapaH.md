@@ -100,7 +100,7 @@ title = "42 शमो दमस्तपः"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-That such is the meaning has been declared in the following text: 'Indeed I am to be known from all the Vedas' (15.15); 'I am the origin of all; from Me proced everything' (10.8), 'All this is strung on Me' (7.7), 'Knowing me as the enjoyer of all sacrifices and austerities ৷৷. he attains peace' (10.29), There is nothing greater than myself, Arjuna (7.7) 'He from whom proceeds the activity of all beings and by whom all this is pervaded - by worshipping Him with his duty, will a man reach perfection' (18.46); and 'He who knows Me as unborn, without a beginning and the great Lord of the worlds ৷৷.' (10.3)
+That such is the meaning has been declared in the following text: 'Indeed I am to be known from all the Vedas' (15.15); 'I am the origin of all; from Me proced everything' (10.8), 'All this is strung on Me' (7.7), 'Knowing me as the enjoyer of all sacrifices and austerities … he attains peace' (10.29), There is nothing greater than myself, Arjuna (7.7) 'He from whom proceeds the activity of all beings and by whom all this is pervaded - by worshipping Him with his duty, will a man reach perfection' (18.46); and 'He who knows Me as unborn, without a beginning and the great Lord of the worlds …' (10.3)
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

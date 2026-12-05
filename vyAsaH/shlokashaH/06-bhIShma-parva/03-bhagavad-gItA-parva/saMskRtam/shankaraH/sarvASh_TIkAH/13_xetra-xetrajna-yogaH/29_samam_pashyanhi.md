@@ -11,7 +11,7 @@ title = "29 समम् पश्यन्हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.29 Hi, since; pasyan, by seeing, by realizing; samam, eally; isvaram, God, i.e., (by realizing Him) as described in the immediately preceding verse; who is samavasthitam, present alike; sarvatra, everywhere, in all beings;-what follows from seeing eally;-he na, does not; hinasti, injure; his own atmanam, Self; atmana, by the Self, by his own Self; tatah, therefore, as a result of that non-injuring; yati, he attains; the param, supreme; gatim, Goal, called Liberation. Objection: Is it not that no creature whatsoever injures himself by himself; Why do you refer to an irrelevant thing by saying, 'He does not injure৷৷.,which is like saying, 'Fire should neither be lit on the earth nor in the sky,' etc.; Reply: This defect does not arise, because it is logical with reference to an unenlightened person's ignoring the Self.
+13.29 Hi, since; pasyan, by seeing, by realizing; samam, eally; isvaram, God, i.e., (by realizing Him) as described in the immediately preceding verse; who is samavasthitam, present alike; sarvatra, everywhere, in all beings;-what follows from seeing eally;-he na, does not; hinasti, injure; his own atmanam, Self; atmana, by the Self, by his own Self; tatah, therefore, as a result of that non-injuring; yati, he attains; the param, supreme; gatim, Goal, called Liberation. Objection: Is it not that no creature whatsoever injures himself by himself; Why do you refer to an irrelevant thing by saying, 'He does not injure…,which is like saying, 'Fire should neither be lit on the earth nor in the sky,' etc.; Reply: This defect does not arise, because it is logical with reference to an unenlightened person's ignoring the Self.
 
 </details>
 

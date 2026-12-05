@@ -38,7 +38,7 @@ title = "26 अन्ये त्वेवमजानन्तः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The implication is; It goes without saying that those discriminating people who are idenpendent in the application of the valid means of knowledge, cross over death. That the knowledge of the identity of the Knower of the field and God leads to Liberation has been stated in, '৷৷.by realizing which one attains Immortality' (12).
+The implication is; It goes without saying that those discriminating people who are idenpendent in the application of the valid means of knowledge, cross over death. That the knowledge of the identity of the Knower of the field and God leads to Liberation has been stated in, '…by realizing which one attains Immortality' (12).
 
 </details>
 

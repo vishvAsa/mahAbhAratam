@@ -102,7 +102,7 @@ For, that (Wisdom or action, which is a constituent of the combination) cannot b
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the other hand, \[If the opponent's view be that Knowledge is to be combined with rites and duties sanctioned by the Vedas and the Smrtis in the case of the householders only, whereas for others those sanctioned by the Smrtis alone are to be combined with Knowledge৷৷., then৷৷.\] if it be supposed that the combination (of Knowledge) with action sanctioned only by the Smrtis has been enjoined for all by the Lord, and Arjuna also comprehended (accordingly), then, how can the statement, 'Why then do you urge me to horrible action', be rational; Besides,
+On the other hand, \[If the opponent's view be that Knowledge is to be combined with rites and duties sanctioned by the Vedas and the Smrtis in the case of the householders only, whereas for others those sanctioned by the Smrtis alone are to be combined with Knowledge…, then…\] if it be supposed that the combination (of Knowledge) with action sanctioned only by the Smrtis has been enjoined for all by the Lord, and Arjuna also comprehended (accordingly), then, how can the statement, 'Why then do you urge me to horrible action', be rational; Besides,
 
 </details>
 
@@ -202,7 +202,7 @@ On the other hand, \[If the opponent's view be that Knowledge is to be combined 
 भगवतोक्ताएषा ते ऽभिहिता साङ्ख्ये बुद्धिः
 इति।  
 तथा योग-बुद्धिम् आश्रित्य कर्म-निष्ठोक्ता-योगे त्विमां शृणु
-इत्य् आरभ्य-कर्मण्येवाधिकारस् ते৷৷.मा ते सङ्गोऽस्त्वकर्मणि इत्य्-अन्तेन।  
+इत्य् आरभ्य-कर्मण्येवाधिकारस् ते…मा ते सङ्गोऽस्त्वकर्मणि इत्य्-अन्तेन।  
 न
 चानयोर् निष्ठयोर् अधिकारि-भेदः स्पष्टम् उपदिष्टो भगवता।  
 नचैकाधिकारिकत्वम् उभयोः

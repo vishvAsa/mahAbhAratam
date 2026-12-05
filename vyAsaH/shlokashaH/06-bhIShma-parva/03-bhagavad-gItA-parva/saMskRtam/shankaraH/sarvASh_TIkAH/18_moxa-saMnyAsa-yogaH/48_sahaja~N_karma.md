@@ -237,7 +237,7 @@ This is what the followers of Kanada say. \[Their view is that agentship consist
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: How is this known; Vedantin: Since the Lord as said, 'Of the unreal there is no being৷৷.,' etc. (2.16).
+Objection: How is this known; Vedantin: Since the Lord as said, 'Of the unreal there is no being…,' etc. (2.16).
 
 </details>
 
@@ -638,7 +638,7 @@ As thelast alternative, it is only the one entity called Existence that is imagi
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This veiw of the Lord has been stated in the verse, 'Of the unreal there is no being৷৷.' (2.16). For, the idea of existence is constant, while the others are inconstant. Objection: If the Self be immutable, then how does the 'renunciation of all actions' become illogical; Vedantin: If the adjuncts (i.e. body and organs) be real or imagined through ignorance, in either case, action, which is their attribute, is surely superimposed on the Self through ignorance.
+This veiw of the Lord has been stated in the verse, 'Of the unreal there is no being…' (2.16). For, the idea of existence is constant, while the others are inconstant. Objection: If the Self be immutable, then how does the 'renunciation of all actions' become illogical; Vedantin: If the adjuncts (i.e. body and organs) be real or imagined through ignorance, in either case, action, which is their attribute, is surely superimposed on the Self through ignorance.
 
 </details>
 

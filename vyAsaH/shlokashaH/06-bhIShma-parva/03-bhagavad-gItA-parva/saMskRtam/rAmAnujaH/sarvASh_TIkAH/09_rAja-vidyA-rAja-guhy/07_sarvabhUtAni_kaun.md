@@ -79,7 +79,7 @@ I again send forth the very same beings at the beginning of a cycle.
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Manu declares accordingly: 'This universe became Tamas ৷৷. by an act of will. He produced it out of His body' (Manu, 1.5.8).
+Manu declares accordingly: 'This universe became Tamas … by an act of will. He produced it out of His body' (Manu, 1.5.8).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

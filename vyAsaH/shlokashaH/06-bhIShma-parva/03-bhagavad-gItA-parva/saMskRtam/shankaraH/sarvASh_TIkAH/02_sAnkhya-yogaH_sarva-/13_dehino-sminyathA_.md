@@ -13,7 +13,7 @@ title = "13 देहिनोऽस्मिन्यथा देहे"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.13 As to that, to show how the Self is eternal, the Lord cites an illustration by saying,'৷৷.of the embodied,' etc. Yatha, as are, the manner in which; kaumaram, boyhood; yauvanam, youth, middle age; and jara, decrepitude, advance of age; dehinah, to an embodied being, to one who possesses a body (deha), to the Self possessing a body; asmin, in this, present; dehe, body .
+2.13 As to that, to show how the Self is eternal, the Lord cites an illustration by saying,'…of the embodied,' etc. Yatha, as are, the manner in which; kaumaram, boyhood; yauvanam, youth, middle age; and jara, decrepitude, advance of age; dehinah, to an embodied being, to one who possesses a body (deha), to the Self possessing a body; asmin, in this, present; dehe, body .
 
 </details>
 

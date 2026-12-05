@@ -82,7 +82,7 @@ The meaning is that he attains Me by means of infinite and unsurpassed Bhakti wh
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Here the term 'Tatah' (through) denotes that devotion is the cause of attainment; for it has been stated to be the cause of entrance n the text, 'But by singel-minded devotion it is possible ৷৷.' (11.54).
+Here the term 'Tatah' (through) denotes that devotion is the cause of attainment; for it has been stated to be the cause of entrance n the text, 'But by singel-minded devotion it is possible …' (11.54).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

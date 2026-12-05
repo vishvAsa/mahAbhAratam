@@ -202,7 +202,7 @@ In the case of the monk who has renounced all possessions, since owning food etc
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Under this circumstance, by way of pointing out the means of obtaining food etc. for the maintenance of the body of a monk as permitted by the text, 'What comes unasked for, without forethought and spontaneously৷৷.' \[Unasked for: what comes before the monk gets ready for going out for alms; without forethought: alms that are not given with abuses, and have not fallen on the ground, but collected from five or seven houses without any plan; spontaneously: alms brought to one spontaneously by devoted people.\] (Bo. Sm. 21. 8. 12) etc., the Lord says:
+Under this circumstance, by way of pointing out the means of obtaining food etc. for the maintenance of the body of a monk as permitted by the text, 'What comes unasked for, without forethought and spontaneously…' \[Unasked for: what comes before the monk gets ready for going out for alms; without forethought: alms that are not given with abuses, and have not fallen on the ground, but collected from five or seven houses without any plan; spontaneously: alms brought to one spontaneously by devoted people.\] (Bo. Sm. 21. 8. 12) etc., the Lord says:
 
 </details>
 

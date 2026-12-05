@@ -59,7 +59,7 @@ That light belong to Me who am Visnu. Or: The light that is Consciousness, which
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That light belongs to Me who am Visnu. Objection; Is it not that the light that is Consciousness exists eally in the moving and the non-moving; Such being the case, why is this particular mention, 'That light in the sun which৷৷.,'etc; Reply: This defect does not arise, because, owing to the abundance of the sattva ality, there can be an abundane \[Ast. reads avistaratva (amplitude) in place of adhikya.-Tr.\] (of Consciousness).
+That light belongs to Me who am Visnu. Objection; Is it not that the light that is Consciousness exists eally in the moving and the non-moving; Such being the case, why is this particular mention, 'That light in the sun which…,'etc; Reply: This defect does not arise, because, owing to the abundance of the sattva ality, there can be an abundane \[Ast. reads avistaratva (amplitude) in place of adhikya.-Tr.\] (of Consciousness).
 
 </details>
 

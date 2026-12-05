@@ -39,7 +39,7 @@ The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond th
 <details><summary>आदिदेवानन्दः</summary>
 
 This can be understood as implied in the statement that 'the form touches the Supreme Heaven.' It expresses the idea that it is the foundation of all - of the principle of the Prakrti with its conditions, and of the individual selves in all states. It has also been initially declared:
-'For by You alone are pervaded the interspace of heaven and earth ৷৷.'
+'For by You alone are pervaded the interspace of heaven and earth …'
 (11.20).
 </details>
 
@@ -47,7 +47,7 @@ This can be understood as implied in the statement that 'the form touches the Su
 
 अत्र प्रसिद्ध-प्राकृताकाश-परत्वे गार्गि-विद्योक्ताकाश-शब्दवन् मूल-प्रकृति-विषयत्वे वा को दोषः इत्यत्राह -- **स-विकारस्येति**।  
 
-> इहैकस्थं जगत् कृत्स्नं ৷৷. यच् चान्यद् द्रष्टुम् इच्छसि \[11।7\]  
+> इहैकस्थं जगत् कृत्स्नं … यच् चान्यद् द्रष्टुम् इच्छसि \[11।7\]  
 > बहून्य् अदृष्ट-पूर्वाणि पश्य \[11।6\]
 
 इत्यादिकं ह्य् उक्तम् इति भावः।  

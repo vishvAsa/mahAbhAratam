@@ -36,7 +36,7 @@ title = "20 ये तु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-After having explained what was hinted in, 'For I am very much dear to the man of Knowledge৷৷.'(7.17), that has been concluded here in, 'Those devotees are very dear to Me.' Since by seeking for this ambrosia which is indistinguishable from the virtues as stated above one becomes very dear to Me, who am theLord Vishnu, the supreme God, therefore this nectar which is indistinguishable from the virtues has to be diligently sought for by one who is a seeker of Liberation, who wants to attain the coveted Abode of Visnu.
+After having explained what was hinted in, 'For I am very much dear to the man of Knowledge…'(7.17), that has been concluded here in, 'Those devotees are very dear to Me.' Since by seeking for this ambrosia which is indistinguishable from the virtues as stated above one becomes very dear to Me, who am theLord Vishnu, the supreme God, therefore this nectar which is indistinguishable from the virtues has to be diligently sought for by one who is a seeker of Liberation, who wants to attain the coveted Abode of Visnu.
 
 </details>
 

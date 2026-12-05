@@ -253,7 +253,7 @@ In, 'If you are unable to do even this' (11) since it has been hinted that it (K
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In (the verse), 'they৷৷.attain Me alone' (4), having declared that those who meditate on the Immutable are independent so far as the attainment of Liberation is concerned, the Lord has shown in, '৷৷.I become the Deliverer' (7), that others have no independence; they are dependent on God.
+In (the verse), 'they…attain Me alone' (4), having declared that those who meditate on the Immutable are independent so far as the attainment of Liberation is concerned, the Lord has shown in, '…I become the Deliverer' (7), that others have no independence; they are dependent on God.
 
 </details>
 

@@ -61,7 +61,7 @@ The knowledge and memory of these creatures who perform good deeds come from Me 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In the verses beginning with, 'That light in the sun which৷৷.' (12), etc. have been stated briefly the majesty of God, the Lord called Naravana, which arise from special limiting adjuncts.
+In the verses beginning with, 'That light in the sun which…' (12), etc. have been stated briefly the majesty of God, the Lord called Naravana, which arise from special limiting adjuncts.
 
 </details>
 

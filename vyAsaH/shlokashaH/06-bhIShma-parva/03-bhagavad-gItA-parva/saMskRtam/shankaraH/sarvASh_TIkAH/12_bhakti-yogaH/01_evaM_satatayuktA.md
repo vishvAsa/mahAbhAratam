@@ -14,7 +14,7 @@ title = "01 एवं सततयुक्ता"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-12.1 The subject-matter stated in the immediately preceding verse, '৷৷.he who works for Me,' etc. is referred to by the word evam (thus).
+12.1 The subject-matter stated in the immediately preceding verse, '…he who works for Me,' etc. is referred to by the word evam (thus).
 
 </details>
 

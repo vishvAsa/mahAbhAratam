@@ -178,7 +178,7 @@ But he who performs the worship of the Supreme Person without desire for fruits 
 
 <details><summary>आदिदेवानन्दः</summary>
 
-That all activities are for performing the worship of the Supreme Person will be taught in the Gita verse, 'He from \`whom the activities of all beings arise and by whom all this is pervaded - by worshipping Him with his duty man reaches perfection' (18.46). Earlier also performance of activities without any attachment to the fruits is enjoined by the verse beginning with. 'You have the right to work alone ৷৷.' (2.47).
+That all activities are for performing the worship of the Supreme Person will be taught in the Gita verse, 'He from \`whom the activities of all beings arise and by whom all this is pervaded - by worshipping Him with his duty man reaches perfection' (18.46). Earlier also performance of activities without any attachment to the fruits is enjoined by the verse beginning with. 'You have the right to work alone …' (2.47).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -207,7 +207,7 @@ That all activities are for performing the worship of the Supreme Person will be
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Next for those whose intellect has been redeemed by this kind of discipline, is enjoined Jnana Yoga by the words, 'When a man renounces all the desires ৷৷.' (2.55).
+Next for those whose intellect has been redeemed by this kind of discipline, is enjoined Jnana Yoga by the words, 'When a man renounces all the desires …' (2.55).
 </details>
 </details>
 

@@ -85,7 +85,7 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-18.1 Arjuna said Both Sannyasa and Tyaga as a means for release are enjoined in such Srutis: 'Not by rituals, nor by progeny, nor by rituals, nor by progeny, nor by wealth but by Tyaga alone do some attain immortality ৷৷.' (Ma. Na., 5.14). Ascertaining the truth about the Supreme Reality from a knowledge of Vedanta, and becoming purified in mind by the means of Sannyasa Yoga, these Yatis (ascetics), at the dissolution of their bodies, attain the Lord who is higher than the freed selves and become liberated from bondage' (Man. U., 3.2.6).
+18.1 Arjuna said Both Sannyasa and Tyaga as a means for release are enjoined in such Srutis: 'Not by rituals, nor by progeny, nor by rituals, nor by progeny, nor by wealth but by Tyaga alone do some attain immortality …' (Ma. Na., 5.14). Ascertaining the truth about the Supreme Reality from a knowledge of Vedanta, and becoming purified in mind by the means of Sannyasa Yoga, these Yatis (ascetics), at the dissolution of their bodies, attain the Lord who is higher than the freed selves and become liberated from bondage' (Man. U., 3.2.6).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

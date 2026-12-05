@@ -266,7 +266,7 @@ Form the point of veiw of the difference between the convictions of the enlighte
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Is it that the direct or indirect agentship of the embodied one inheres in the Self and ceases to be after renunciation, as the movement of a traveller ceases with the stoppage of his movement; Or, is it that they do not exist owing to the very nature of the Self; As to this, the answer is: The Self by Its nature has neither direct nor indirect agentship. For it was stated, 'It is said that৷৷.This (Self) is unchangeable' (2.25). 'O son of Kunti, although existing in the body, It does not act, nor is It affected' (13.31).
+Objection: Is it that the direct or indirect agentship of the embodied one inheres in the Self and ceases to be after renunciation, as the movement of a traveller ceases with the stoppage of his movement; Or, is it that they do not exist owing to the very nature of the Self; As to this, the answer is: The Self by Its nature has neither direct nor indirect agentship. For it was stated, 'It is said that…This (Self) is unchangeable' (2.25). 'O son of Kunti, although existing in the body, It does not act, nor is It affected' (13.31).
 
 </details>
 

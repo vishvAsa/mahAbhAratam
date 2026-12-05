@@ -212,7 +212,7 @@ For what is called the 'self' does not remain unknown to anyone. But the scriptu
 
 <details><summary>गम्भीरानन्दः</summary>
 
-There is an Upanisadic text in support of this: '৷৷.the Brahman that is immediate and direct, the Self that is within all' (Br. 3.4.1). Since the Self is thus eternal and unchanging, tasmat, therefore; yudhyasva, you join the battle, i.e. do not desist from the war.
+There is an Upanisadic text in support of this: '…the Brahman that is immediate and direct, the Self that is within all' (Br. 3.4.1). Since the Self is thus eternal and unchanging, tasmat, therefore; yudhyasva, you join the battle, i.e. do not desist from the war.
 
 </details>
 
