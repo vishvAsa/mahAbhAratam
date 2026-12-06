@@ -56,6 +56,24 @@ Subduing all the senses like ear etc., which constitute the 'doorways' for sense
 संयमनम् अत्र शब्दादि-विषयौन्मुख्य-निवर्तनम् इत्य् अभिप्रायेणाह --  
 **स्व-व्यापारेभ्यो विनिवर्त्ये**ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+8.12 8.12, 8.13, 8.13
+
+सर्वद्वाराणि संयम्य Controlling or subduing all the senses which are the pathways to knowledge मनः हृदि निरुध्य arresting the mind in the heart आत्मनः प्राणं र्मूि᳔ आधाय pulling and stopping the prana
+
+’ (8 ’ (8-20), 20), 20), ‘अव्य क्तोऽक्षर अव्य क्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।' (8 ' (8-21) इति अनन्तरम् एव वक्ष्यते ।
+
+सर्वाणि श्रोत्रादीनि इन्द्रियाणि ज्ञानद्वारभूतानि संयम्य - स्वव्यापारेभ्यो विनिवर्त्य, - Withdrawing from their resp respective ective functions all sense organs such as organ of hearing श्रोत्रेन्द्रय and others, which are like doorways for perceiving knowledge,
+
+सर्वाणि श्रोत्रादीनि इन्द्रियाणि ज्ञानद्वारभूतानि – In order to show this is not about nine doorways (नवद्वाराणि) and also that this is about withdrawing the senses (प्रत्याहार of इन्द्रियs), bhashya is श्रोत्रादीनि इन्द्रियाणि. How are senses called द्वार is explained as ज्ञानद्वारभूतानि – for knowledge they are like doorways.
+
+संयम्य - स्वव्यापारेभ्यो विनिवर्त्य, - the natural functioning of the senses are with respect to objects of शब्द, स्पर्श, रस, रूप and गन्ध. Withdrawing them from acting towards their respective sense objects is संयमन told here. हृदयकमलनिविष्टे मयि अक्षरे मनो निरुध्य, योगाख्यां धारणाम् आस्थितः - मयि एव निश्च लां स्थितिम् आस्थितः, - The mula sloka says मनो हृदि निरुध्य – but it is not mere heart that is the object of meditation but Bhagavan who is अक्षर who resides in the lotus of the heart. The word हृत् connotes the पुरुष residing there. Else, what is told as माम् अनुस्मरन् will not make sense. ओम् इति एकाक्षरं ब्रह्म मद्वाचकं व्याहरन्, वाच्यं माम् अनुस्मरन्, - The syllable ओम् connotes Brahma and so is called Brahma itself. That is clear from bhashya as मद्वाचकम्. मन्त्र reveals अर्थविशेष and aids meditation. So the explanation is given as ‘remembering ME WHO is connoted by the word Brahma continuously’.
+
+Swamy Deshika quotes abundant references from shrutis and smrutis to show that प्रणव is भगवद्वाचक and is an accessory to Yoga. यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीमि ओमित्येतत्’ (कठ. 1-2-15), प्रणवो धनुः शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते’ (मु. 2-2-4), ‘ओमित्यात्मानं ध्यायथ’ (मु. 2-2-6), आत्मानमरणि कृत्वा प्रणवं चोत्तरारणिम् ।
+
+</details>
 </details>
 
 
@@ -76,6 +94,12 @@ holding the mind in Me, the imperishable 'seated within the lotus of the heart';
 
 हृच्-छब्दो ऽत्र तत्रत्य-पुरुष-लक्षकः;  
 अन्यथा "**माम् अनुस्मरन्**" इत्य् अनन्तरोक्तिर् न घटेतेति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+हृदयकमलनिविष्टे मयि अक्षरे मनो निरुध्य, - having arrested and fixed the mind on ME who is अक्षर residing in the lotus of the heart, heart,
+
 </details>
 </details>
 
@@ -107,6 +131,12 @@ practising 'steady abstraction of mind (Dharana) which is called concentration o
 
 धारणा-शब्दाधिक्याभिप्रेतम् आह --  
 **मय्य् एव निश्चलां स्थितिम्** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+योगाख्यां धारणाम् आस्थितः - मयि एव निश्च लां निश्च लां स्थितिम् आस्थितः, - having steadfastness or धारणा called Yoga – meaning having steadfast concentration on ME only,
+
 </details>
 </details>
 
@@ -297,6 +327,23 @@ uttering the sacred 'syllable Om,' the brahman which connotes Me; remembering Me
 
 अतः प्रणवस्य भगवद्-वाचकत्वं समाध्य्-उत्क्रमणाद्य्-अवस्थासु तेनैव भगवद्-अनुस्मरणं च सिद्धम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ओम् इति एकाक्षरं ब्रह्मब्र ह्म मद्वाचकं व्याहरन्, - uttering the single syllable ‘Om’ which is Brahman which connotes ME (or which is my NAME),
+
+वाच्यं माम् अनुस्मरन्, - remembering ME who is denoted by that word OM continuously,
+
+ध्याननिर्मथनाभ्यासत् पश्येत् ब्रह्माग्निगूढवत्’, ‘स्वदेहमरणि कृत्वा प्रणवं चोत्तरारणिम् । ध्याननिर्मथना भासात् देवं पश्येत् निगूढवत्’ (श्वे. 1-14), ‘यः पुनरेतं त्रिमात्रेण ओमित्येतेनैव अक्षरेण परं पुरुषमभिध्यायीत, स तेजसि सूर्ये संपन्नः’(प्र.5-5), ‘विष्णुं पश्येत् हृदि स्थितम्’ (योगयाज्ञवल्क्यपाठः’, ‘ॐ खं ब्रह्म ॐ खं पुराणम्’ (बृ. 7-1-2), ‘ओमिति ब्रह्म ओमितीदं सर्वम्’ (तै.8-1), ‘ओङ्कारमेवेदं सर्वम्’ (छा.2-23-2), ‘य ओङ्कारः स प्रणवः यः प्रणवः स सर्वव्यापी, यस्सर्वव्यापी सोऽनन्तो योऽनन्तस्तत्तारं यत्तारं तत्सूक्ष्मं यत्सूक्ष्मं तच्छुक्लं यच्छुक्लं तद्वैद्युतं यद्वैद्युतं तत्परं ब्रह्म’ (अथर्वशिखोपनिषत्), ‘देवतायाः परायाश्च ह्यालम्भः प्रणवःस्मृतः’, ‘ओङ्कारेण तथा चात्मा ह्युपास्ते स प्रसीदति’, ‘ओङ्कारेण तथा चात्मा ह् युपास्ते स प्रसीदति । सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च । मू᳕र्याधायात्मनः प्राणमास्थितो योगधारणाम् ।  
+ओमित्येकाक्षरं ब्रह्म व्याहरन् मामनुस्मरन् । यः प्रयाति त्यजन् देहं स याति परमां गतिम् । य एतं प्रणावेनाद्यमक्षरं
+
+प्रतिपद्यते ।… (याज्ञयल्क्यः), ‘क्लेशकर्मविपाकाशयैः अपरामृष्टः पुरुषविशेषः ईश्वरः’, ‘तस्य वाचकः प्रणवः’ (योगसूत्र- 1-
+
+24,25).
+
+Several such pramanas clearly say that ओङ्कार is भगवद्वाचक. So it gets established that through that pranava one has to contemplate on Bhagavan.
+
+</details>
 </details>
 
 
@@ -323,6 +370,24 @@ and fixing his 'life-breath within the head' - whosoever abandons the body and d
 इत्यादि-श्रुति-स्मृत्य्-अनुसाराद् मुमुक्षोर् उत्क्रमणौपयिकम् इदं मूर्ध्नि प्राणाधानम्।  
 
 "**त्यजन् यः प्रयाती**"ति त्यक्त्वा यः प्रयातीत्य् अर्थः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आत्मनः प्राणं मू᳕र्याधाय मू᳕र्याधाय मू᳕र्याधाय देहं त्यजन् यः प्रयाति; - placing the prana in the head one who departs leaving the body,
+
+स याति परमां गति - प्रकृतिवियुक्तं मत्समानाकारं अपुनरावृत्तिम् आत्मानं प्राप्नोति इत्यर्थः – He attains परमगति meaning he attains the pure Self dissociated from Prakruti and which is of similar nature as paramatman and from where there is no return,
+
+'यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ‘ (8
+
+‘ (8 ‘ (8-20), ‘ 20), ‘ 20), ‘ अव्य क्तोऽक्षर अव्य क्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ' (8-21 21 21) इति अनन्तरम् एव वक्ष्यते – It will be told later only as ‘one who does not perish even when all beings get destroyed that entity’ (8-20), ‘what is told as अव्य क्त, अक्षर that that that they say is paramagati’.
+
+paramagati’.
+
+आत्मनः प्राणं मू᳕र्याधाय देहं त्यजन् यः प्रयाति; स याति परमां गति - प्रकृतिवियुक्तं मत्समानाकारं अपुनरावृत्तिम् आत्मानं प्राप्नोति इत्यर्थः । 'यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ अव्य क्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।' (8।20,21) इति अनन्तरम् एव वक्ष्यते – A seeker after realization of Self attains आत्मन् only. That is told as परमां गतिम् here. Because of that it indicates it is अपुनरावृत्तिलक्षण. So it is about the pure Self dissociated from Prakruti – प्रकृतिवियुक्त आत्मा as commented in bhashya. Bhashyakarar quotes slokas from this adhyaya itself where आत्मन् is addressed as परमगति.
+
+Sloka
+
 </details>
 </details>
 
@@ -401,428 +466,6 @@ It is this state (of self-realization) that is discoursed on in verses:—
 'It was described as Avyakta, Akshara; this, they say, is the Exalted State' (Bh: Gī: VIII-20½)
 
 The modes of Divine Meditation suited to those who are fortune-seekers (aiṣvary-ārthinaḥ), and to those who aspire after their self or soul (kaivaly-ārthinaḥ) have thus been declared. The mode of Divine Meditation suited to the jñānī or the God-aspirer, and the nature of his Goal are now declared:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P23]] 8.12 8.12, 8.13 , 8.13
-
-सर्वद्वाराणि  
-सर्वद्वाराणि संयम्य  
-संयम्य  
-संयम्य मनो  
-मनो  
-मनो हृदि  
-हृदि  
-हृदि निरुध्य  
-निरुध्य  
-निरुध्य च ।  
-मू᳕र्याधायात्मनः  
-मू᳕र्याधायात्मनः प्राणमास्थितो  
-प्राणमास्थितो  
-प्राणमास्थितो योगधारणाम्  
-योगधारणाम्  
-योगधारणाम् ।।।।।।।। 12 ॥  
-12 ॥  
-ओमित्येकाक्षरं  
-ओमित्येकाक्षरं ब्रह्मब्र  
-ह्मब्र  
-ह्म व्य  
-ाहरन्मामनुस्मरन्व्य  
-ाहरन्मामनुस्मरन् ।  
-यः  
-यः प्रयाति  
-प्रयाति  
-प्रयाति त्यजन्देहं  
-त्यजन्देहं  
-त्यजन्देहं स याति  
-याति  
-याति परमां  
-परमां  
-परमां गतिम्  
-गतिम्  
-गतिम् ।।।।।।।। 13 ॥  
-13 ॥  
-सर्वद्वाराणि संयम्य Controlling or subduing all the senses which are the pathways to knowledge मन:  
-हृदि निरुध्य arresting the mind in the heart आत्मन: प्राणं र्मूि᳔ आधाय pulling and stopping the prana  
-
-Page 23 of 57
-
-[[P24]] vayu in the head योगधारणाम् आस्थित: ॐ इति एकाक्षरं ब्रह्म व्य  
-ाहरन् माम् अनुस्मरन् य: देहं त्यजन् प्रयाति स:  
-परमां गति याति  
-सर्वाणि  
-सर्वाणि श्रोत्रादीनि  
-श्रोत्रादीनि  
-श्रोत्रादीनि इन्द्रियाणि  
-इन्द्रियाणि  
-इन्द्रियाणि ज्ञानद्वारभूतानि  
-ज्ञानद्वारभूतानि  
-ज्ञानद्वारभूतानि संयम्य  
-संयम्य  
-संयम्य - स्वव्य  
-ापारेभ्योस्  
-वव्य  
-ापारेभ्यो विनिवर्त्य  
-विनिवर्त्य  
-विनिवर्त्य, हृदयकमलनिविष्टे  
-हृदयकमलनिविष्टे  
-हृदयकमलनिविष्टे मयि  
-मयि  
-मयि अक्षरे  
-अक्षरे  
-अक्षरे मनो  
-मनो  
-निरुध्य  
-निरुध्य, योगाख्यां  
-योगाख्यां  
-योगाख्यां धारणाम्  
-धारणाम्  
-धारणाम् आस्थितः  
-आस्थितः  
-आस्थितः - मयि  
-मयि  
-मयि एव  
-एव  
-एव निश्च  
-लां  
-निश्च  
-लां स्थितिम्  
-स्थितिम्  
-स्थितिम् आस्थितः  
-आस्थितः  
-आस्थितः, , , , ओम्  
-ओम्  
-ओम् इति  
-इति  
-इति एकाक्षरं  
-एकाक्षरं  
-एकाक्षरं ब्रह्मब्र  
-ह्मब्र  
-ह्म मद्वाचकं  
-मद्वाचकं  
-मद्वाचकं व्य  
-ाहरन्व्य  
-ाहरन्,  
-वाच्यं  
-वाच्यं माम्  
-माम्  
-माम् अनुस्मरन्  
-अनुस्मरन्  
-अनुस्मरन्, आत्मनः  
-आत्मनः  
-आत्मनः प्राणं  
-प्राणं  
-प्राणं मू᳕र्याधाय  
-मू᳕र्याधाय  
-मू᳕र्याधाय देहं  
-देहं  
-देहं त्यजन्  
-त्यजन्  
-त्यजन् यः  
-यः  
-यः प्रयाति  
-प्रयाति  
-प्रयाति; स याति  
-याति  
-याति परमां  
-परमां  
-परमां गति  
-गति  
-गति - प्रकृतिवियुक्तं  
-प्रकृतिवियुक्तं  
-प्रकृतिवियुक्तं मत्समानाकारं  
-मत्समानाकारं  
-अपुनरावृत्तिम्  
-अपुनरावृत्तिम् आत्मानं  
-आत्मानं  
-आत्मानं प्राप्नोति  
-प्राप्नोति  
-प्राप्नोति इत्य  
-इत्य  
-इत्यर्थः  
-र्थः  
-र्थः । 'यः  
-यः  
-यः स सर्वेषु  
-सर्वेषु  
-सर्वेषु भूतेषु  
-भूतेषु  
-भूतेषु नश्यत्सु  
-नश्यत्सु  
-नश्यत्सु न विनश्यति  
-विनश्यति  
-विनश्यति’ (8  
-
-’ (8 ’ (8-20), 20),
-
-20), ‘अव्य  
-क्तोऽक्षर  
-अव्य  
-क्तोऽक्षर इत्युक्तस्तमाहुः  
-इत्युक्तस्तमाहुः  
-परमां  
-परमां गतिम्  
-गतिम्  
-गतिम् ।' (8  
-
-' (8 ' (8-21)
-
-21)
-
-21) इति  
-इति  
-इति अनन्तरम्  
-अनन्तरम्  
-अनन्तरम् एव  
-एव  
-एव वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते ।  
-सर्वाणि  
-सर्वाणि श्रोत्रादीनि  
-श्रोत्रादीनि  
-श्रोत्रादीनि इन्द्रियाणि  
-इन्द्रियाणि  
-इन्द्रियाणि ज्ञानद्वारभूतानि  
-ज्ञानद्वारभूतानि  
-ज्ञानद्वारभूतानि संयम्य  
-संयम्य  
-संयम्य - स्वव्य  
-ापारेभ्योस्  
-वव्य  
-ापारेभ्यो विनिवर्त्य  
-विनिवर्त्य  
-विनिवर्त्य, , , , - Withdrawing from their  
-
-Withdrawing from their resp respective ective ective functions functions functions all sense organs such as organ of hearing all sense organs such as organ of hearing
-
-all sense organs such as organ of hearing श्रोत्रेन्द्रय  
-श्रोत्रेन्द्रय  
-श्रोत्रेन्द्रय and others, which are  
-
-and others, which are like doorways for perceiving knowledge,
-
-हृदयकमलनिविष्टे  
-हृदयकमलनिविष्टे मयि  
-मयि  
-मयि अक्षरे  
-अक्षरे  
-अक्षरे मनो  
-मनो  
-मनो निरुध्य  
-निरुध्य  
-निरुध्य, , , , - having arrested and fixed the mind on ME who is  
-
-having arrested and fixed the mind on ME who is
-
-having arrested and fixed the mind on ME who is अक्षर  
-अक्षर  
-
-residing in the lotus residing in the lotus of of of the the the heart, heart,
-
-योगाख्यां  
-योगाख्यां धारणाम्  
-धारणाम्  
-धारणाम् आस्थितः  
-आस्थितः  
-आस्थितः - मयि  
-मयि  
-मयि एव  
-एव  
-एव निश्च  
-लां  
-निश्च  
-लां स्थितिम्  
-स्थितिम्  
-स्थितिम् आस्थितः  
-आस्थितः  
-आस्थितः, , , , - having steadfastness or  
-
-having steadfastness or
-
-having steadfastness or धारणा  
-धारणा  
-धारणा called  
-
-called Yoga Yoga – meaning having steadfast concentration on ME only, meaning having steadfast concentration on ME only,
-
-ओम्  
-ओम् इति  
-इति  
-इति एकाक्षरं  
-एकाक्षरं  
-एकाक्षरं ब्रह्मब्र  
-ह्मब्र  
-ह्म मद्वाचकं  
-मद्वाचकं  
-मद्वाचकं व्य  
-ाहरन्व्य  
-ाहरन्, , , , - uttering the single syllable ‘Om’ which  
-
-uttering the single syllable ‘Om’ which uttering the single syllable ‘Om’ which is Brahman which is Brahman which connotes ME (or which is my NAME),
-
-वाच्यं  
-वाच्यं माम्  
-माम्  
-माम् अनुस्मरन्  
-अनुस्मरन्  
-अनुस्मरन्, , , , - remembering ME who is denoted by that word OM continuously,  
-
-remembering ME who is denoted by that word OM continuously,
-
-आत्मनः  
-आत्मनः प्राणं  
-प्राणं  
-प्राणं मू᳕र्याधाय  
-मू᳕र्याधाय  
-मू᳕र्याधाय देहं  
-देहं  
-देहं त्यजन्  
-त्यजन्  
-त्यजन् यः  
-यः  
-यः प्रयाति  
-प्रयाति  
-प्रयाति; ; ; ; - placing the prana in the head one who departs leaving  
-
-placing the prana in the head one who departs leaving the body,
-
-स याति  
-याति  
-याति परमां  
-परमां  
-परमां गति  
-गति  
-गति - प्रकृतिवियुक्तं  
-प्रकृतिवियुक्तं  
-प्रकृतिवियुक्तं मत्समानाकारं  
-मत्समानाकारं  
-मत्समानाकारं अपुनरावृत्तिम्  
-अपुनरावृत्तिम्  
-अपुनरावृत्तिम् आत्मानं  
-आत्मानं  
-आत्मानं प्राप्नोति  
-प्राप्नोति  
-प्राप्नोति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – He attains  
-
-He attains
-
-He attains परमगति  
-परमगति  
-
-meaning he attains the meaning he attains the pure pure pure Self dissociated from Prakruti and which is of similar nature as Self dissociated from Prakruti and which is of similar nature as paramatman paramatman and from where there is no return, and from where there is no return,
-
-'यः  
-यः  
-यः स सर्वेषु  
-सर्वेषु  
-सर्वेषु भूतेषु  
-भूतेषु  
-भूतेषु नश्यत्सु  
-नश्यत्सु  
-नश्यत्सु न विनश्यति  
-विनश्यति  
-विनश्यति ‘ (8  
-
-‘ (8 ‘ (8-20), ‘ 20), ‘
-
-20), ‘ अव्य  
-क्तोऽक्षर  
-अव्य  
-क्तोऽक्षर इत्युक्तस्तमाहुः  
-इत्युक्तस्तमाहुः  
-इत्युक्तस्तमाहुः परमां  
-परमां  
-परमां गतिम्  
-गतिम्  
-गतिम् ' (  
-
-' (' ( ' (8-21 21
-
-21) ) ) ) इति  
-इति  
-इति अनन्तरम्  
-अनन्तरम्  
-एव  
-एव वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते – It will be told later only as ‘one who does not perish even when all beings get  
-
-It will be told later only as ‘one who does not perish even when all beings get destroyed that entity’ (8 destroyed that entity’ (8-20), ‘what is told as 20), ‘what is told as
-
-20), ‘what is told as अव्यअव्यअव्यअव्य  
-क्त, , , , अक्षर  
-अक्षर  
-अक्षर that  
-
-that that they say is they say is they say is paramagati’.
-
-paramagati’.
-
-Page 24 of 57
-
-[[P25]] सर्वाणि श्रोत्रादीनि इन्द्रियाणि ज्ञानद्वारभूतानि – In order to show this is not about nine doorways  
-(नवद्वाराणि) and also that this is about withdrawing the senses (प्रत्याहार of इन्द्रियs), bhashya is  
-श्रोत्रादीनि इन्द्रियाणि. How are senses called द्वार is explained as ज्ञानद्वारभूतानि – for knowledge they  
-
-are they are like doorways.
-
-संयम्य - स्वव्य  
-ापारेभ्यो विनिवर्त्य, - the natural functioning of the senses are with respect to objects of  
-शब्द, स्पर्श, रस, रूप and गन्ध. Withdrawing them from acting towards their respective sense objects  
-is संयमन told here.  
-हृदयकमलनिविष्टे मयि अक्षरे मनो निरुध्य, योगाख्यां धारणाम् आस्थितः - मयि एव निश्च  
-लां स्थितिम् आस्थितः, - The  
-mula sloka says मनो हृदि निरुध्य – but it is not mere heart that is the object of meditation but  
-Bhagavan who is अक्षर who resides in the lotus of the heart. The word हृत् connotes the पुरुष  
-residing there. Else, what is told as माम् अनुस्मरन् will not make sense.  
-ओम् इति एकाक्षरं ब्रह्म मद्वाचकं व्य  
-ाहरन्, वाच्यं माम् अनुस्मरन्, - The syllable ओम् connotes Brahma and so  
-is called Brahma itself. That is clear from bhashya as मद्वाचकम्. मन्त्र reveals अर्थविशेष and aids  
-
-meditation. So the explanation is given as ‘remembering ME WHO is connoted by the word Brahma continuously’.
-
-Swamy Deshika quotes abundant references from shrutis and smrutis to show that प्रणव is  
-भगवद्वाचक and is an accessory to Yoga.  
-यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीमि ओमित्येतत्’ (कठ. 1-2-15), प्रणवो धनु: शरो ह्य  
-ात्मा ब्रह्म  
-तल्लक्ष्यमुच्यते’ (मु. 2-2-4), ‘ओमित्यात्मानं ध्यायथ’ (मु. 2-2-6), आत्मानमरणि कृत्वा प्रणवं चोत्तरारणिम् ।  
-ध्याननिर्मथनाभ्यासत् पश्येत् ब्रह्माग्निगूढवत्’, ‘स्वदेहमरणि कृत्वा प्रणवं चोत्तरारणिम् । ध्याननिर्मथना भासात् देवं पश्येत्  
-निगूढवत्’ (श्वे. 1-14), ‘य: पुनरेतं त्रिमात्रेण ओमित्येतेनैव अक्षरेण परं पुरुषमभिध्यायीत, स तेजसि सूर्ये संपन्न:’(प्र.5-5),  
-‘विष्णुं पश्येत् हृदि स्थितम्’ (योगयाज्ञवल्क्यपाठ:’, ‘ॐ खं ब्रह्म ॐ खं पुराणम्’ (बृ. 7-1-2), ‘ओमिति ब्रह्म ओमितीदं  
-सर्वम्’ (तै.8-1), ‘ओङ्कारमेवेदं सर्वम्’ (छा.2-23-2), ‘य ओङ्कार: स प्रणव: य: प्रणव: स सर्वव्य  
-ापी, यस्सर्वव्य  
-ापी  
-सोऽनन्तो योऽनन्तस्तत्तारं यत्तारं तत्सूक्ष्मं यत्सूक्ष्मं तच्छुक्लं यच्छुक्लं तद्वैद्युतं यद्वैद्युतं तत्परं ब्रह्म’ (अथर्वशिखोपनिषत्),  
-‘देवताया: परायाश्च  
-ह्य  
-ालम्भ: प्रणव:स्मृत:’, ‘ओङ्कारेण तथा चात्मा ह्युपास्ते स प्रसीदति’, ‘ओङ्कारेण तथा चात्मा ह्  
-युपास्ते स प्रसीदति । सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च । मू᳕र्याधायात्मन: प्राणमास्थितो योगधारणाम् ।  
-ओमित्येकाक्षरं ब्रह्म व्य  
-ाहरन् मामनुस्मरन् । य: प्रयाति त्यजन् देहं स याति परमां गतिम् । य एतं प्रणावेनाद्यमक्षरं  
-
-Page 25 of 57
-
-[[P26]] प्रतिपद्यते ।… (याज्ञयल्क्य:), ‘क्लेशकर्मविपाकाशयै: अपरामृष्ट: पुरुषविशेष: ईश्वर:’, ‘तस्य वाचक: प्रणव:’ (योगसूत्र- 1-  
-
-24,25).
-
-Several such pramanas clearly say that ओङ्कार is भगवद्वाचक. So it gets established that through  
-
-that pranava one has to contemplate on Bhagavan.
-
-आत्मनः प्राणं मू᳕र्याधाय देहं त्यजन् यः प्रयाति; स याति परमां गति - प्रकृतिवियुक्तं मत्समानाकारं अपुनरावृत्तिम् आत्मानं  
-प्राप्नोति इत्यर्थः । 'यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ अव्य  
-क्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।' (8।20,21) इति  
-अनन्तरम् एव वक्ष्यते – A seeker after realization of Self attains आत्मन् only. That is told as परमां गतिम्  
-here. Because of that it indicates it is अपुनरावृत्तिलक्षण. So it is about the pure Self dissociated  
-from Prakruti – प्रकृतिवियुक्त आत्मा as commented in bhashya. Bhashyakarar quotes slokas from  
-this adhyaya itself where आत्मन् is addressed as परमगति.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -49,6 +49,18 @@ This denotes the world of the manes etc., described by the term 'starting with s
 
 **पितृ-लोकादेर्** इत्य् आदि-शब्देनाकाश-चन्द्र-ग्रहणम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 8.25 8.25
+
+धूमः Dhuma, रात्रिः raatri, तथा कृष्णः and Krishna paksha षण्मासा दक्षिणायनं six months of dakshinaayana चान्द्रमसं ज्योतिः the brightness of moon, one who departs in this path तत्र प्राप्य having reached there योगी निवर्तते that Yogi comes back. एतत् च धूमादिमार्गस्थपितृलोकादेः प्रदर्शनम् । अत्र योगि शब्दः पुण्यकर्मसम्बन्धिविषयः ।
+
+This is also indicative of पितृलोक etc that are present in the path starting with Dhuma or
+
+धूमादिमार्ग. The word. The word योगी here means one who is associated with meritorious deeds.
+
+</details>
 </details>
 
 अत्र **योगि**-शब्दः पुण्य-कर्म-सम्बन्धि-विषयः।
@@ -70,6 +82,16 @@ Here the term Yogin connotes one associated with good actions.
 
 इत्यादिका श्रुतिर् अत्रोपबृंहिता।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एतत् च धूमादिमार्गस्थपितृलोकादेः प्रदर्शनम् । अत्र योगि शब्दः पुण्यकर्मसम्बन्धिविषयः – In the word पितृलोकादेः, आदि indicates आकाश, चन्द्र and others. The word योग here just means उपाय or mere association which is the general meaning of योग. Hence for such people धूमादिमार्ग and पुनरावृत्ति is told. And
+
+by the mention of धूमादिमार्ग we can infer that it is about पुण्यकर्मs because for such people only this is told in shruti as अथ य इमे ग्रामे इष्टापूर्ते दत्तमित्युपासते ते भूममभिसंभवन्ति । धूमाद्रात्रिम्, रात्रेरपरपक्षम्, अपरपक्षात् यान् षड्-दक्षिणैति मासान् तान्, न ते संवत्सरमभिप्राप्नुवन्ति । मासेभ्यः पितृलोकम्, पितृलोकात् आकाशम्, आकाशात् चन्द्रमसमेव सोमोराजा तद्देवानामन्नं तं देवा भक्षयन्ति (छा. 5-10-3,4).
+
+Sloka
+
+</details>
 </details>
 </details>
 
@@ -80,80 +102,6 @@ Here the term Yogin connotes one associated with good actions.
 [^gov_v_8_25_1]: This is called the Dhūm-ādi Mārga or Pitṛi-yāna.
 
 This indicates the Path of smoke etc., on which lies the Pitṛi-loka etc., (or the realms of the Manes). The term yogī here is used to denote the man of good deeds.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P51]] Sloka 8.25 8.25
-
-धूमो  
-धूमो रात्रिस्  
-तथा  
-रात्रिस्  
-तथा कृष्णः  
-कृष्णः  
-कृष्णः षण्मासा  
-षण्मासा  
-षण्मासा दक्षिणायनम्  
-दक्षिणायनम्  
-दक्षिणायनम् ।  
-तत्रतत्रतत्रतत्र चान्द्रमसं  
-चान्द्रमसं  
-चान्द्रमसं ज्योतिर्योगी  
-ज्योतिर्योगी  
-ज्योतिर्योगी प्राप्य  
-प्राप्य  
-प्राप्य निवर्तते  
-निवर्तते  
-निवर्तते ।।।।।।।। 25 ॥  
-25 ॥  
-धूम: Dhuma, रात्रि: raatri, तथा कृष्ण: and Krishna paksha षण्मासा दक्षिणायनं six months of  
-dakshinaayana चान्द्रमसं ज्योति: the brightness of moon, one who departs in this path तत्र प्राप्य  
-having reached there योगी निवर्तते that Yogi comes back.  
-एतत्  
-एतत् च धूमादिमार्गस्थपितृलोकादेः  
-धूमादिमार्गस्थपितृलोकादेः  
-धूमादिमार्गस्थपितृलोकादेः प्रदर्शनम्  
-प्रदर्शनम्  
-प्रदर्शनम् । अत्रअत्रअत्रअत्र योगि  
-योगि  
-योगि शब्दः  
-शब्दः  
-शब्दः पुण्यकर्मसम्बन्धिविषयः  
-पुण्यकर्मसम्बन्धिविषयः  
-पुण्यकर्मसम्बन्धिविषयः ।  
-
-This is also This is also indicative of indicative of
-
-indicative of पितृलोक  
-पितृलोक  
-पितृलोक etc that are present in the path starting with Dhuma or  
-
-etc that are present in the path starting with Dhuma or
-
-धूमादिमार्ग  
-धूमादिमार्ग. The word  
-
-. The word
-
-. The word योगी  
-योगी  
-योगी here means one who is associated with meritorious deeds.  
-
-here means one who is associated with meritorious deeds.
-
-एतत् च धूमादिमार्गस्थपितृलोकादेः प्रदर्शनम् । अत्र योगि शब्दः पुण्यकर्मसम्बन्धिविषयः – In the word पितृलोकादे:,  
-आदि indicates आकाश, चन्द्र and others. The word योग here just means उपाय or mere association  
-which is the general meaning of योग. Hence for such people धूमादिमार्ग and पुनरावृत्ति is told. And  
-
-Page 51 of 57
-
-[[P52]] by the mention of धूमादिमार्ग we can infer that it is about पुण्यकर्मs because for such people only  
-this is told in shruti as अथ य इमे ग्रामे इष्टापूर्ते दत्तमित्युपासते ते भूममभिसंभवन्ति । धूमाद्रात्रिम्, रात्रेरपरपक्षम्,  
-अपरपक्षात् यान् षड्-दक्षिणैति मासान् तान्, न ते संवत्सरमभिप्राप्नुवन्ति । मासेभ्य: पितृलोकम्, पितृलोकात् आकाशम्,  
-आकाशात् चन्द्रमसमेव सोमोराजा तद्देवानामन्नं तं देवा भक्षयन्ति (छा. 5-10-3,4).  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

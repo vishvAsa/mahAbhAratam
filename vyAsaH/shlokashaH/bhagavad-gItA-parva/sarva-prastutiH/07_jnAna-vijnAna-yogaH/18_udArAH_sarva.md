@@ -55,6 +55,12 @@ title = "18 उदाराः सर्व"
 तद् एव "उदाराः सर्वे" इति पादेन विशदीकृतम्।  
 तद्-एकोपायत्वस्य साधारण्यम् "माम् एवोपासत" इत्यनेन दर्शितम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एते सर्वे All these four types of devotees of Lord उदारा एव are generous only. ज्ञानी तु But a ज्ञानि is आत्मैव my very Self मे मतम् that is my opinion or sidhanta. हि For the reason that सः he युक्तात्मा having fixed his mind on ME only मामेव अनुत्तमां गतिम् आस्थितः he has taken refuge in ME as the most coveted, utmost goal to be attained.
+
+</details>
 </details>
 
 
@@ -74,6 +80,14 @@ Because they worship Me alone, all these are generous i.e., benefactors.
 उदार-शब्दस्यात्र  
 मन्द-प्रयोजनोत्कर्ष-मात्र-परत्व-व्युदासाय  
 प्रसिद्ध्य्-अनुरोधेनाह **वदान्या** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सर्वे एव एते माम् एव उपासते इति उदाराः - वदान्याः - The meanings of the previous sloka is again established firmly in this sloka as उदाराः सर्व एवैते. By telling that I am most dear to a ज्ञानि, it is also to be understood that HE is also little bit dear to others. That is explained as उदारा; सर्व एवैते.
+
+The common aspect in all these devotees is that they all have only Bhagavan as the means which is told as मामेव उपासते. The word उदाराः is not to merely show they are good and so commented as वदान्याः. They are so generous they say ‘अन्यं वद अन्यं वद”. ये मत्तो यत् किञ्चिद् अपि गृᳮन्ति, ते हि मम सर्वस्वदायिनः - How can one who has come to receive some benefit be called ‘generous’, should it not be in respect someone who gives? It is answered thus – Utmost generosity only is everything to Bhagavan. That is HIS nature of bestowing any and every benefit that exists – सकलफलप्रदत्व. That is HIS सर्वस्व. That great quality of Bhagavan shines forth only when there is someone to recive the benefit. If there is no one to receive, this quality of Bhagavan would not be known at all. As these bhaktas or devotees receive benefits from HIM only, they are the most generous as far as HE is concerned.
+
 </details>
 </details>
 
@@ -135,6 +149,18 @@ But I deem the man of knowledge to be My very self. I consider Myself as dependi
 प्रियत्वातिशय-प्रतिपादनाय  
 सावधारणो ऽयम् आत्मत्वारोपः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ज्ञानी तु आत्मा एव मे मतं - तदायत्तात्मधारणः अहम् इति मन्ये - All these worship ME only. So they are
+
+उदाराs means very generous. Those who receive any small thing from ME, they only provide ME with everything. Of them, a verything. Of them, a ज्ञानि is my Self only in my opinion – meaning I think that my existence is under his control.
+
+ज्ञानी तु आत्मा एव मे मतं - तदायत्तात्मधारणः अहम् इति मन्ये – Here ज्ञानी तु आत्मैव इति मे मतम् – the word मतम् is in neuter gender (नपुंसकलिङ्ग) and so the anvaya for मतम् is not to be taken with ज्ञानी. To show this इति is added for anvaya. The word taken as मतः by others is also not proper. Where is this told in Vedantas? In Vedantas, Bhagavan only is आत्मा is clearly told everywhere and no where it is said like this. Here Swamy Deshika comments thus – अयमर्थः त्रय्यन्तसिद्धान्तो भवतु वा मा वा; कृष्णसिद्धान्तस्तु अयम् इति भावः.
+
+ज्ञानी तु आत्मैव – This does not mean तादात्म्य because then it would be opposed to several valid testimonies, प्रमाणs. Also, it would be against the व्य तिरेक निर्देश - contrariety - that is मे आत्मा. That is why it is commented as तदायत्तात्मधारणः अहम्. The body is supported by the Self. The superimposition or आरोपण of आत्मता on a ज्ञानि indicates the abundance of love that Lord showers on such a devotee.
+
+</details>
 </details>
 
 
@@ -193,6 +219,16 @@ Because this person considers Me to be the highest and finds it impossible to su
 न तु फलान्तर-लवम् इत्यर्थः।  
 
 प्राप्यम् इति गति-शब्दोऽत्र गन्तव्य-परः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+कस्माद् एवं? यस्माद् अयं मया विना आत्मधारणासंभावनया माम् एव अनुत्तमं प्राप्यम् आस्थितः । अतः तेन विना मम अपि आत्मधारणं न संभवति । ततो मम आत्मा हि सः - For what reason is he my Self? Because he has taken refuge in ME as the most coveted goal to be attained knowing well that he cannot even exist without ME. For that reason only without him I also cannot support myself. Then it is clear that he is my Self.
+
+स हि युक्तात्मा – The word हि is in the sense of ‘because’ – युक्तात्मा इति आशंसायां क्तः - the क्त प्रत्यय is that sense according to grammar. परमात्मयोग-आशंसाविशिष्ट एव आत्मा यस्य सः अत्र युक्तात्मा. One whose mind is always wishing to be united with Paramatman. That is told in Bhashya as मया विना आत्मधारण-असंभावनया. It indicates one who is incapable of thinking anything else if he is not able to meditate on the Paramatman. If his mind is not associated with Paramatman, the very existence is impossible for such a jnani.
+
+कस्माद् एवं? यस्माद् अयं मया विना आत्मधारणासंभावनया माम् एव अनुत्तमं प्राप्यम् आस्थितः । अतः तेन विना मम अपि आत्मधारणं न संभवति । ततो मम आत्मा हि सः – A Jnani knows that Bhagavan who is the means or उपाय is only the goal to be attained – प्राप्य. Without Bhagavan a Jnani cannot sustain and such a Jnani gives Bhagavan HIS स्वरूप. So they cannot exist without each other is the भाव.. It is as though Bhagavan is telling that it is not just HIS opinion but even the devotes for whom Bhagavan is dear - as told in Mahabharata – न तस्यान्यः प्रियतरः प्रतिबुद्धैः महात्मभिः । विद्यते त्रिषु लोकेषु ततोऽस्म्येकान्तितां गतः । नारदैतद्धि ते सत्यं वचनं समुदाहृतम् । नास्य भक्तैः प्रियतरो लोके कश्च न विद्यते ॥ (भा.मो.353-65). Other devotees who are desirous of getting ऐश्वर्य and others from Bhagavan also cause अतिशय or excellence to the स्वरूप of Bhagavan. But a Jnani is responsible for the very existence of स् वरूप of Bhagavan. So according to the definition of आत्मा, it is the आधार and so a ज्ञानी is my आत्मा is the भाव.
+
 </details>
 </details>
 
@@ -276,317 +312,6 @@ Inasmuch as they all[^gov_7_18_1] resort to Me, they all are noble. Noble or gen
 As for the jñāni, I deem him as My own self (or soul), i. e., My very life depends on him. If it be asked how, the reason is that in the same manner that he cannot live without Me,—his Highest Goal,—I cannot live without him.
 
 Verily therefore is he My very life (ātma).
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P51]] Sloka 18
-
-उदाराः  
-उदाराः सर्व  
-सर्व  
-सर्व एवैते  
-एवैते  
-एवैते ज्ञानी  
-ज्ञानी  
-ज्ञानी त्वात्मैव  
-त्वात्मैव  
-त्वात्मैव मेमेमेमे मतम्  
-मतम्  
-मतम् ।  
-आस्थितः  
-आस्थितः स हि  
-हि  
-हि युयुयुयुक्तात्मा  
-क्तात्मा  
-क्तात्मा मामेवानुत्तमां  
-मामेवानुत्तमां  
-मामेवानुत्तमां गतिम्  
-गतिम्  
-गतिम् ।।।।।।।। 18 ॥  
-18 ॥  
-एते सर्वे All these four types of devotees of Lord उदारा एव are generous only. ज्ञानी तु But a ज्ञानि is  
-आत्मैव my very Self मे मतम् that is my opinion or sidhanta. हि For the reason that स: he युक्तात्मा  
-having fixed his mind on ME only मामेव अनुत्तमां गतिम् आस्थित: he has taken refuge in ME as the  
-
-most coveted, utmost goal to be attained.
-
-सर्वे  
-सर्वे एव  
-एव  
-एव एते  
-एते  
-एते माम्  
-माम्  
-माम् एव  
-एव  
-एव उपासते  
-उपासते  
-उपासते इति  
-इति  
-इति उदाराः  
-उदाराः  
-उदाराः - वदान्याः  
-वदान्याः  
-वदान्याः । । । । येयेयेये मत्तो  
-मत्तो  
-मत्तो यत्  
-यत्  
-यत् किञ्चिद्  
-किञ्चिद्  
-किञ्चिद् अपि  
-अपि  
-अपि गृᳮन्ति  
-गृᳮन्ति  
-गृᳮन्ति, , , , तेतेतेते हि  
-हि  
-हि मम  
-मम  
-मम सर्वस्वदायिनः  
-सर्वस्वदायिनः  
-सर्वस्वदायिनः ।  
-ज्ञानी  
-ज्ञानी तुतुतुतु आत्मा  
-आत्मा  
-आत्मा एव  
-एव  
-एव मेमेमेमे मतं  
-मतं  
-मतं - तदायत्तात्मधारणः  
-तदायत्तात्मधारणः  
-तदायत्तात्मधारणः अहम्  
-अहम्  
-अहम् इति  
-इति  
-इति मन्ये  
-मन्ये  
-मन्ये । कस्माद्  
-कस्माद्  
-कस्माद् एवं  
-एवं  
-एवं?  
-
-?
-
-? यस्माद्  
-यस्माद्  
-यस्माद् अयं  
-अयं  
-अयं मया  
-मया  
-मया विना  
-विना  
-आत्मधारणासंभावनया  
-आत्मधारणासंभावनया माम्  
-माम्  
-माम् एव  
-एव  
-एव अनुत्तमं  
-अनुत्तमं  
-अनुत्तमं प्राप्यम्  
-प्राप्यम्  
-प्राप्यम् आस्थितः  
-आस्थितः  
-आस्थितः । । । । अतः  
-अतः  
-अतः तेन  
-तेन  
-तेन विना  
-विना  
-विना मम  
-मम  
-मम अपि  
-अपि  
-अपि आत्मधारणं  
-आत्मधारणं  
-आत्मधारणं न संभवति  
-संभवति  
-संभवति । । । । ततो  
-ततो  
-ततो मम  
-मम  
-आत्मा  
-आत्मा हि  
-हि  
-हि सः  
-सः  
-सः ।  
-सर्वे  
-सर्वे एव  
-एव  
-एव एते  
-एते  
-एते माम्  
-माम्  
-माम् एव  
-एव  
-एव उपासते  
-उपासते  
-उपासते इति  
-इति  
-इति उदाराः  
-उदाराः  
-उदाराः - वदान्याः  
-वदान्याः  
-वदान्याः । । । । येयेयेये मत्तो  
-मत्तो  
-मत्तो यत्  
-यत्  
-यत् किञ्चिद्  
-किञ्चिद्  
-किञ्चिद् अपि  
-अपि  
-अपि गृᳮन्ति  
-गृᳮन्ति  
-गृᳮन्ति, , , , तेतेतेते हि  
-हि  
-हि मम  
-मम  
-मम सर्वस्वदायिनः  
-सर्वस्वदायिनः  
-सर्वस्वदायिनः ।  
-ज्ञानी  
-ज्ञानी तुतुतुतु आत्मा  
-आत्मा  
-आत्मा एव  
-एव  
-एव मेमेमेमे मतं  
-मतं  
-मतं - तदायत्तात्मधारणः  
-तदायत्तात्मधारणः  
-तदायत्तात्मधारणः अहम्  
-अहम्  
-अहम् इति  
-इति  
-इति मन्ये  
-मन्ये  
-मन्ये - All these worship ME only. So they are  
-
-All these worship ME only. So they are
-
-उदारा  
-उदाराs means very generous. Those who receive any small thing from ME, they only provide ME  
-
-s means very generous. Those who receive any small thing from ME, they only provide ME with e with everything. Of them, a verything. Of them, a
-
-verything. Of them, a ज्ञानि  
-ज्ञानि  
-ज्ञानि is my Self only in my opinion  
-
-is my Self only in my opinion is my Self only in my opinion – meaning I think that my meaning I think that my existence is under his control.
-
-Page 51 of 81
-
-[[P52]] कस्माद्  
-कस्माद् एवं  
-एवं  
-एवं?  
-
-?
-
-? यस्माद्  
-यस्माद्  
-यस्माद् अयं  
-अयं  
-अयं मया  
-मया  
-मया विना  
-विना  
-विना आत्मधारणासंभावनया  
-आत्मधारणासंभावनया  
-आत्मधारणासंभावनया माम्  
-माम्  
-माम् एव  
-एव  
-एव अनुत्तमं  
-अनुत्तमं  
-अनुत्तमं प्राप्यम्  
-प्राप्यम्  
-प्राप्यम् आस्थितः  
-आस्थितः  
-आस्थितः । । । । अतः  
-अतः  
-अतः तेन  
-तेन  
-तेन विना  
-विना  
-विना मम  
-मम  
-अपि  
-अपि आत्मधारणं  
-आत्मधारणं  
-आत्मधारणं न संभवति  
-संभवति  
-संभवति । । । । ततो  
-ततो  
-ततो मम  
-मम  
-मम आत्मा  
-त्मा  
-त्मा हि  
-हि  
-हि सः  
-सः  
-सः - For what reason is he my Self? Because he has  
-
-For what reason is he my Self? Because he has taken refuge in ME as the most coveted goal to be attained knowing well that he cannot even exist without ME. For that reason only without him I also cannot support myself. Then it is clear that he that he is my Self.
-
-is my Self.
-
-सर्वे एव एते माम् एव उपासते इति उदाराः - वदान्याः - The meanings of the previous sloka is again  
-established firmly in this sloka as उदारा: सर्व एवैते. By telling that I am most dear to a ज्ञानि, it is  
-also to be understood that HE is also little bit dear to others. That is explained as उदारा; सर्व एवैते.  
-
-The common aspect in all these devotees is that they all have only Bhagavan as the means
-
-which is told as मामेव उपासते.  
-The word उदारा: is not to merely show they are good and so commented as वदान्या:. They are so  
-generous they say ‘अन्यं वद अन्यं वद”.  
-ये मत्तो यत् किञ्चिद् अपि गृᳮन्ति, ते हि मम सर्वस्वदायिनः - How can one who has come to receive some  
-
-benefit be called ‘generous’, should it not be in respect someone who gives? It is answered thus – Utmost generosity only is everything to Bhagavan. That is HIS nature of bestowing any and
-
-every benefit that exists – सकलफलप्रदत्व. That is HIS सर्वस्व. That great quality of Bhagavan shines  
-
-forth only when there is someone to recive the benefit. If there is no one to receive, this quality of Bhagavan would not be known at all. As these bhaktas or devotees receive benefits from HIM only, they are the most generous as far as HE is concerned.
-
-ज्ञानी तु आत्मा एव मे मतं - तदायत्तात्मधारणः अहम् इति मन्ये – Here ज्ञानी तु आत्मैव इति मे मतम् – the word  
-मतम् is in neuter gender (नपुंसकलिङ्ग) and so the anvaya for मतम् is not to be taken with ज्ञानी. To  
-show this इति is added for anvaya. The word taken as मत: by others is also not proper.  
-Where is this told in Vedantas? In Vedantas, Bhagavan only is आत्मा is clearly told everywhere  
-and no where it is said like this. Here Swamy Deshika comments thus – अयमर्थ: त्रय्यन्तसिद्धान्तो  
-भवतु वा मा वा; कृष्णसिद्धान्तस्तु अयम् इति भाव:.  
-
-Page 52 of 81
-
-[[P53]] ज्ञानी तु आत्मैव – This does not mean तादात्म्य because then it would be opposed to several valid  
-testimonies, प्रमाणs. Also, it would be against the व्य  
-तिरेक निर्देश - contrariety - that is मे आत्मा. That  
-is why it is commented as तदायत्तात्मधारणः अहम्. The body is supported by the Self. The  
-superimposition or आरोपण of आत्मता on a ज्ञानि indicates the abundance of love that Lord showers  
-
-on such a devotee.
-
-स हि युक्तात्मा – The word हि is in the sense of ‘because’ – युक्तात्मा इति आशंसायां क्त: - the क्त प्रत्यय is  
-that sense according to grammar. परमात्मयोग-आशंसाविशिष्ट एव आत्मा यस्य स: अत्र युक्तात्मा. One  
-whose mind is always wishing to be united with Paramatman. That is told in Bhashya as मया  
-विना आत्मधारण-असंभावनया. It indicates one who is incapable of thinking anything else if he is not  
-
-able to meditate on the Paramatman. If his mind is not associated with Paramatman, the very existence is impossible for such a jnani.
-
-कस्माद् एवं? यस्माद् अयं मया विना आत्मधारणासंभावनया माम् एव अनुत्तमं प्राप्यम् आस्थितः । अतः तेन विना मम  
-अपि आत्मधारणं न संभवति । ततो मम आत्मा हि सः – A Jnani knows that Bhagavan who is the means or  
-उपाय is only the goal to be attained – प्राप्य.  
-Without Bhagavan a Jnani cannot sustain and such a Jnani gives Bhagavan HIS स्वरूप. So they  
-cannot exist without each other is the भाव.. It is as though Bhagavan is telling that it is not just  
-HIS opinion but even the devotes for whom Bhagavan is dear - as told in Mahabharata – न  
-तस्यान्य: प्रियतर: प्रतिबुद्धै: महात्मभि: । विद्यते त्रिषु लोकेषु ततोऽस्म्येकान्तितां गत: । नारदैतद्धि ते सत्यं वचनं  
-समुदाहृतम् । नास्य भक्तै: प्रियतरो लोके कश्च  
-न विद्यते ॥ (भा.मो.353-65).  
-Other devotees who are desirous of getting ऐश्वर्य and others from Bhagavan also cause अतिशय  
-or excellence to the स्वरूप of Bhagavan. But a Jnani is responsible for the very existence of स्  
-वरूप of Bhagavan. So according to the definition of आत्मा, it is the आधार and so a ज्ञानी is my  
-आत्मा is the भाव.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

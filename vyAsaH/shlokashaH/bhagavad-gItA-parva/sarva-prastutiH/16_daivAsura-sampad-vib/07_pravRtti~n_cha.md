@@ -56,6 +56,15 @@ The demoniac men do not know the 'path of action and renunciation,' viz., the Ve
 **न विदुः** इत्य् अत्र "**न सत्यं तेषु विद्यते**" इतिवद् असद्-भाव-मात्रं न विवक्षितम्;  
 अपितु शत-कृत्वः प्रतिपादिते ऽपि तमः-प्राचुर्याद् अपरिज्ञानम् इत्य् अभिप्रायेणाऽऽह -- **न जानन्ती**ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आसुराः जनाः People of aasura nature प्रवृत्ति च means needed for achieving wordly prosperity निवृत्ति च and means needed for moksha न विदुः both they do not know. तेषु शौचं न विद्यते They do not have the purity which is required as per shastra. आचारोऽपि न They do not have good conduct too. सत्यं न and they do not have satya also. प्रवृत्ति च निवृत्ति च - अभ्युदयसाधनं मोक्षसाधनं च वैदिकं धर्मम् आसुरा न विदुः - न जानन्ति । शौचं - वैदिककर्मयोग्यत्वं शास्त्रसिद्धम्, तत् बाह्य म् बाह्य म् आन्तरं च असुरेषु न विद्यते । न अपि च आचारः - तत् बाह्यान्तरशौचं येन सन्ध्यावन्दनादिना आचारेण जायते, सः अपि आचारः तेषु न विद्यते । यथा उक्तम् - 'सन्ध्याहीनोऽशुचिर्नित्यमनर्हः सर्वकर्मसु ।' (दक्षस्मृति. 2-23) इति । तथा सत्यं च तेषु न विद्यते - यथार्थज्ञानं भूतहितरूपभाषणं तेषु न विद्यते ।  
+प्रवृत्ति च निवृत्ति च - अभ्युदयसाधनं मोक्षसाधनं च वैदिकं धर्मम् आसुरा न विदुः - न जानन्ति – pravrutti is abhyudaya saadhana – means to attain wordly prosperity and nivrutti is – means to attain moksha – both as told in the Vedas – those of aasura prakruti do not know.
+
+अभ्युदय साधनम् – This is not about wordly means but vedic karmas to achieve wordly prosperity. That is told in bhashya as वैदिकं कर्म. In the sloka प्रवृत्ति च निवृत्ति च indicate that those of asura nature do not have the discriminatory knowledge needed to recognize the pravartaka and nivartaka dharmas needed for a mumukshu. In Bhagavatam it is said प्रवृत्तं च निवृत्तं च द्विविधं कर्म वैदिकम् । आवर्तते प्रवृत्तेन निवृत्तेनाश्नुतेऽमृतम् ॥. In Mahabharata it is said, प्रवृत्ति लक्षणं धर्मं प्रजापतिरथाब्रवीत्, निवृत्तिलक्षणं धर्मं ऋषिर्नारायणोऽब्रवीत्. Buth these are vaidika dharmas. न विदुः - Bhashya explains this as न जानन्ति they cannot know inspite of teaching them hundreds of times due to increased tamas is the meaning.
+
+</details>
 </details>
 
 **न** च **शौचं** वैदिक-कर्म-योग्यत्वं शास्त्र-सिद्धं, तद् बाह्यम् आभ्यन्तरं चासुरेषु न विद्यते।  
@@ -89,6 +98,20 @@ The demoniac men do not know the 'path of action and renunciation,' viz., the Ve
 व्यतिरेकोक्त्या हेतु-हेतुमद्-भावो ऽत्र दृढीकृतः।  
 इदं नित्य-कर्मान्तर-हानाद् अपि ग्राह्यम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+शौचं - वैदिककर्मयोग्यत्वं शास्त्रसिद्धम्, तत् बाह्य म् बाह्य म् आन्तरं च असुरेषु न विद्यते – eligibility as ordained in the lity as ordained in the shastra needed for performance of vaidika karmas. That is external as well as internal – both are absent in those having aasura prakruti.
+
+न अपि च आचारः - तत् बाह्यान्तरशौचं येन सन्ध्यावन्दनादिना आचारेण जायते, सः अपि आचारः तेषु न विद्यते –
+
+means they do not have the conduct – that means karmas such as sandhyavandana and others by the performance of (anushthaana) which such external and internal competence is acquired is also not present in asuras.
+
+यथा उक्तम् - 'सन्ध्याहीनोऽशुचिर्नित्यमनर्हः सर्वकर्मसु ।' (दक्षस्मृति. 2-23) इति – That is told as ‘one does not perform sandhyavandana is always impure and unfit for all vaidika karmas’.
+
+बाह्यान्तर शौचम् – Due to non-performance of ordained duties they do not have external purity. Due to absence of आत्मगुणs, they do not have internal purity as well. सन्ध्याहीनः अशुचिः - This applies to all the nitya karmas. Those who do not perform nityakarmas do not have the purity needed as per shastra for any vaidika karma is the bhaava.
+
+</details>
 </details>
 
 तथा **सत्यं** च **तेषु न विद्यते** सत्यं यथार्थ-ज्ञानं भूत-हित-रूप-भाषणं तेषु न विद्यते।
@@ -104,6 +127,12 @@ Likewise, 'truth' is not found among them, viz., that truthful speech, which is 
 
 **यथा-ज्ञानम्** इत्यादि -- विप्रलम्भ-रसिकत्वाद् अयथा-ज्ञानं भाषणाभावः;  
 हिंसा-स्वभावत्वाद् धित-रूप-भाषणाभावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तथा सत्यं च तेषु न विद्यते - यथार्थज्ञानं भूतहितरूपभाषणं तेषु न विद्यते – In the same way, they do not ha In the same way, they do not have ve satya also – means they do not speak the truth that does good to other beings.
+
 </details>
 </details>
 
@@ -137,270 +166,6 @@ The Non-divine (Āsura) do not understand these ways. Ṣuacham = Cleanliness of
 Satyam = The utterance of that which is in conformity with fact.
 
 These qualities are not to be found in the Non-divine natures.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P17]] Sloka 16.7
-
-प्रवृत्ति  
-प्रवृत्ति च निवृत्ति  
-निवृत्ति  
-निवृत्ति च जना  
-जना  
-जना न विदुरासुराः  
-विदुरासुराः  
-विदुरासुराः ।  
-न शौचं  
-शौचं  
-शौचं नापि  
-नापि  
-नापि चाचारो  
-चाचारो  
-चाचारो न सत्यं  
-सत्यं  
-सत्यं तेषु  
-तेषु  
-तेषु विद्यते  
-विद्यते  
-विद्यते ।।।।।।।। 7 ॥  
-7 ॥  
-आसुरा: जना: People of aasura nature प्रवृत्ति च means needed for achieving wordly prosperity  
-निवृत्ति च and means needed for moksha न विदु: both they do not know. तेषु शौचं न विद्यते They do  
-not have the purity which is required as per shastra. आचारोऽपि न They do not have good conduct  
-too. सत्यं न and they do not have satya also.  
-प्रवृत्ति  
-प्रवृत्ति च निवृत्ति  
-निवृत्ति  
-निवृत्ति च - अभ्युद  
-अभ्युद  
-अभ्युदयसाधनं  
-यसाधनं  
-यसाधनं मोक्षसाधनं  
-मोक्षसाधनं  
-मोक्षसाधनं च वैदिकं  
-वैदिकं  
-वैदिकं धर्मम्  
-धर्मम्  
-धर्मम् आसुरा  
-आसुरा  
-आसुरा न विदुः  
-विदुः  
-विदुः - न जानन्ति  
-जानन्ति  
-जानन्ति । शौचं  
-शौचं  
-शौचं -  
-वैदिककर्मयोग्यत्वं  
-वैदिककर्मयोग्यत्वं शास्त्रसिद्धम्  
-शास्त्रसिद्धम्  
-शास्त्रसिद्धम्, , , , तत्  
-तत्  
-तत् बाह्य  
-म्  
-बाह्य  
-म् आन्तरं  
-आन्तरं  
-आन्तरं च असुरेषु  
-असुरेषु  
-असुरेषु न विद्यते  
-विद्यते  
-विद्यते । न अपि  
-अपि  
-अपि च आचारः  
-आचारः  
-आचारः - तत्  
-तत्  
-तत् बाह्य  
-ान्तरशौचं  
-बाह्य  
-ान्तरशौचं येन  
-येन  
-सन्ध्यावन्दनादिना  
-सन्ध्यावन्दनादिना आचारेण  
-आचारेण  
-आचारेण जायते  
-जायते  
-जायते, , , , सः  
-सः  
-सः अपि  
-अपि  
-अपि आचारः  
-आचारः  
-आचारः तेषु  
-तेषु  
-तेषु न विद्यते  
-विद्यते  
-विद्यते । यथा  
-यथा  
-यथा उक्तम्  
-उक्तम्  
-उक्तम् - 'सन्ध्याहीनोऽशुचिर्नित्यमनर्हः  
-सन्ध्याहीनोऽशुचिर्नित्यमनर्हः  
-सर्वकर्मसु  
-सर्वकर्मसु ।' (  
-
-' (' (
-
-' (दक्षस्मृति  
-दक्षस्मृति  
-दक्षस्मृति. 2-23)  
-
-23)
-
-23) इति  
-इति  
-इति । तथा  
-तथा  
-तथा सत्यं  
-सत्यं  
-सत्यं च तेषु  
-तेषु  
-तेषु न विद्यते  
-विद्यते  
-विद्यते - यथार्थज्ञानं  
-यथार्थज्ञानं  
-यथार्थज्ञानं भूतहितरूपभाषणं  
-भूतहितरूपभाषणं  
-भूतहितरूपभाषणं तेषु  
-तेषु  
-तेषु न विद्यते  
-विद्यते  
-विद्यते ।  
-प्रवृत्ति  
-प्रवृत्ति च निवृत्ति  
-निवृत्ति  
-निवृत्ति च - अभ्युदयसाधनं  
-अभ्युदयसाधनं  
-अभ्युदयसाधनं मोक्षसाधनं  
-मोक्षसाधनं  
-मोक्षसाधनं च वैदिकं  
-वैदिकं  
-वैदिकं धर्मम्  
-धर्मम्  
-धर्मम् आसुरा  
-आसुरा  
-आसुरा न विदुः  
-विदुः  
-विदुः - न जानन्ति  
-जानन्ति  
-जानन्ति – pravrutti is  
-
-pravrutti is abhyudaya saadhana abhyudaya saadhana – means to attain wordly prosperity and nivrutti is means to attain wordly prosperity and nivrutti is means to attain wordly prosperity and nivrutti is – means to attain means to attain moksha moksha – both as told in the Vedas both as told in the Vedas both as told in the Vedas – those of aasura prakruti do not know. those of aasura prakruti do not know.
-
-शौचं  
-शौचं - वैदिककर्मयोग्यत्वं  
-वैदिककर्मयोग्यत्वं  
-वैदिककर्मयोग्यत्वं शास्त्रसिद्धम्  
-शास्त्रसिद्धम्  
-शास्त्रसिद्धम्, , , , तत्  
-तत्  
-तत् बाह्य  
-म्  
-बाह्य  
-म् आन्तरं  
-आन्तरं  
-आन्तरं च असुरेषु  
-असुरेषु  
-असुरेषु न विद्यते  
-विद्यते  
-विद्यते – eligibi  
-
-eligibi eligibility as ordained in the lity as ordained in the shastra needed for performance of vaidika karmas. That is external as well as internal shastra needed for performance of vaidika karmas. That is external as well as internal – both both are absent in those having aasura prakruti.
-
-न अपि  
-अपि  
-अपि च आचारः  
-आचारः  
-आचारः - तत्  
-तत्  
-तत् बाह्य  
-ान्तरशौचं  
-बाह्य  
-ान्तरशौचं येन  
-येन  
-येन सन्ध्यावन्दनादिना  
-सन्ध्यावन्दनादिना  
-सन्ध्यावन्दनादिना आचारेण  
-आचारेण  
-आचारेण जायते  
-जायते  
-जायते, , , , सः  
-सः  
-सः अपि  
-अपि  
-अपि आचारः  
-आचारः  
-आचारः तेषु  
-तेषु  
-तेषु न विद्य  
-विद्य  
-विद्यतेतेतेते –  
-
-means they do not have the conduct means they do not have the conduct – that means karmas such as sandhyavandana and others that means karmas such as sandhyavandana and others by the performance of (anushthaana) which such external and internal competence is acquired is also not present in asuras.
-
-यथा  
-यथा उक्तम्  
-उक्तम्  
-उक्तम् - 'सन्ध्याहीनोऽशुचिर्नित्य  
-सन्ध्याहीनोऽशुचिर्नित्य  
-सन्ध्याहीनोऽशुचिर्नित्यमनर्हः  
-मनर्हः  
-मनर्हः सर्वकर्मसु  
-सर्वकर्मसु  
-सर्वकर्मसु ।' (  
-
-' (' (
-
-' (दक्षस्मृति  
-दक्षस्मृति  
-दक्षस्मृति. 2-23)  
-
-23)
-
-23) इति  
-इति  
-इति – That is told as ‘one does not  
-
-That is told as ‘one does not perform sandhyavandana is always impure and unfit for all vaidika karmas’.
-
-तथा  
-तथा सत्यं  
-सत्यं  
-सत्यं च तेषु  
-तेषु  
-तेषु न विद्यते  
-विद्यते  
-विद्यते - यथार्थज्ञानं  
-यथार्थज्ञानं  
-यथार्थज्ञानं भूतहितरूपभाषणं  
-भूतहितरूपभाषणं  
-भूतहितरूपभाषणं तेषु  
-तेषु  
-तेषु न विद्यते  
-विद्यते  
-विद्यते – In the same way, they do not ha  
-
-In the same way, they do not ha In the same way, they do not have ve satya also satya also – means they do not speak the truth that does good to other beings. means they do not speak the truth that does good to other beings. Page 17 of 52
-
-[[P18]] अभ्युदय साधनम् – This is not about wordly means but vedic karmas to achieve wordly prosperity.  
-That is told in bhashya as वैदिकं कर्म. In the sloka प्रवृत्ति च निवृत्ति च indicate that those of asura  
-
-nature do not have the discriminatory knowledge needed to recognize the pravartaka and
-
-nivartaka dharmas needed for a mumukshu. In Bhagavatam it is said प्रवृत्तं च निवृत्तं च द्विविधं कर्म  
-वैदिकम् । आवर्तते प्रवृत्तेन निवृत्तेनाश्नुतेऽमृतम् ॥. In Mahabharata it is said, प्रवृत्ति लक्षणं धर्मं प्रजापतिरथाब्रवीत्,  
-निवृत्तिलक्षणं धर्मं ऋषिर्नारायणोऽब्रवीत्. Buth these are vaidika dharmas.  
-न विदु: - Bhashya explains this as न जानन्ति they cannot know inspite of teaching them hundreds  
-
-of times due to increased tamas is the meaning.
-
-बाह्य  
-ान्तर शौचम् – Due to non-performance of ordained duties they do not have external purity.  
-Due to absence of आत्मगुणs, they do not have internal purity as well.  
-सन्ध्याहीन: अशुचि: - This applies to all the nitya karmas. Those who do not perform nityakarmas do  
-
-not have the purity needed as per shastra for any vaidika karma is the bhaava.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

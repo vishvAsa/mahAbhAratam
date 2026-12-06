@@ -40,6 +40,22 @@ title = "71 विहाय कामान्यः"
 अदर्शनाविकारत्वावस्थयोः कारण-भूतां  
 विषय-सङ्ग्रहण--स्पृहा--ममकार--देहात्म-भ्रमाणां क्रमात् कार्य-कारण-भाव-निबन्धनानुलोम-प्रतिलोमान्वय-व्यतिरेक-द्वयानां निवृत्ति-रूपाम् अवस्थाम् आह -- **विहायेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यः पुमान् That person who सर्वान् कामान् विहाय having abandoned completely all the sense objects निस्पृहः having no desire in them निर्ममः having no selfish feeling निरहङ्कारः not having the idea of self in the body चरति does all acts सः शान्तिम् अधिगच्छति such a person gets peace.
+
+One who does all his acts abandoning all the sense objects, having given up desire completely in those sense objects, having given up selfish feeling and does not have the wrong knowledge that the body itself is the self, only such a person gets peace.
+
+कामाः means the sense objects which are desired. That person who having abandoned in totality all the sense objects such as शब्द etc., having no desire in them, having no idea of belonging to self in them and not having the idea of self in the body which is not the individual self, that person having seen the self or Atman, gets peace.
+
+If a doubt arises that is there no peace ever for a कामकामी as told in previous sloka? The answer is given here. How a कामकामी can attain peace is told here.
+
+Here two things are told – that which makes one not see the sense objects – this is by अन्वय and that which causes one to undergo disturbances or gets affected by sense objects – by
+
+तिरेक. The causes of मनोविकार – the changes in the mind or disturbances in the mind are – grasping the sense objects, having desire in them, having the idea of ‘belonging to self’ or ममता in them and having ‘देहात्मभ्रम’ or idea of atman in the body. All these disturb the mind and attract it in different directions. If one gets rid of these, then one attains the state of निवृत्ति. Then the experience of the Atman which is full of joy happens and one loses desire in the limited joy of the experience of the sense objects. Then one gets the experience of what was told as
+
+</details>
 </details>
 
 काम्यन्त इति कामाः शब्दादयो विषयाः।
@@ -71,6 +87,14 @@ The person, who wants peace must abandon all sense-objects such as sound, touch 
 **चरतीति** वर्तत इत्य् अर्थः।  
 आत्म-दर्शि-पुरुष-पर्व-भेद-विषयौ पूर्व-श्लोकौ, अयं त्व् आत्म-दर्शनार्थि-पुरुष-विषय इति विवेकं द्योतयति -- **आत्मानं दृष्ट्वेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+‘सा निशा पश्यतो मुनेः’. विहाय कामान् – here काम means the sense objects which are desired, काम्यन्ते इति कामाः शब्दादयो विषयाः Previous two slokas या निशा सर्वभूतानाम् and आपूर्यमाणम् अचलप्रतिष्ठं show the पर्वभेद – different states or levels of one who is having आत्मदर्शन. This sloka is about one who is interested in attaining such आत्मदर्शन – how such a one can attain it.
+
+The शान्ति that is told in this and previous sloka is of the nature of abandoning or getting rid of the experience of the sense objects such as शब्द etc.
+
+</details>
 </details>
 </details>
 
@@ -79,103 +103,6 @@ The person, who wants peace must abandon all sense-objects such as sound, touch 
 'Whichsoever person, abandoning all desires, is free from longing; who is void of 'my-ness' and 'I-ness', well attains to peace.'
 
 Kāmas=desires, or those things that are wished to be enjoyed, sound etc. Whichsoever person resigns these, and is free of craving therefor, and is free of 'my-ness' (nir-mamāḥ) therein, and free of 'I-ness' (nir-ahaṅkāraḥ), i. e., free of mistaking the un-ātmic body for ātmā, he sees ātmā, and attains peace.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P29]] Sloka 71
-
-विहाय  
-कामान्  
-य: सर्वान्  
-पुमां  
-रति  
-पुमांश्च  
-निस्पृह  
-: ।  
-निर्ममो  
-निरहङ्कार  
-: स शान्तिमधिगच्छति  
-॥ 71 ॥  
-य: पुमान् That person who सर्वान् कामान् विहाय having abandoned completely all  
-the sense objects निस्पृह: having no desire in them निर्मम: having no  
-selfish feeling निरहङ्कार: not having the idea of self in the body चरति  
-does all acts स: शान्तिम् अधिगच्छति such a person gets peace.  
-
-One who does all his acts abandoning all the sense objects, having given up desire completely in those sense objects, having given up Page 29 of 33 [[P30]] selfish feeling and does not have the wrong knowledge that the body itself is the self, only such a person gets peace.
-
-काम्यन्ते  
-इति  
-कामाः  
-शब्दा  
-शब्दादयो  
-दयो  
-विषयाः  
-। यः  
-पुमान्  
-शब्दादीन्  
-सर्वान्विषयान्  
-विहाय  
-तत्रतत्रतत्रतत्र निःस्पृहः  
-ममतारहित  
-ममतारहितश्च  
-अनात्मनि  
-देहे  
-आत्माभिमानरहितः  
-चरति  
-स आत्मानं  
-दृष्ट्वा  
-शान्तिम्  
-अधिगच्छति  
-।  
-कामा: means the sense objects which are desired. That person who having  
-abandoned in totality all the sense objects such as शब्द etc., having no  
-
-desire in them, having no idea of belonging to self in them and not having the idea of self in the body which is not the individual self, that person having seen the self or Atman, gets peace.
-
-If a doubt arises that is there no peace ever for a कामकामी as told in  
-previous sloka? The answer is given here. How a कामकामी can attain  
-
-peace is told here.
-
-Here two things are told – that which makes one not see the sense
-
-objects – this is by अन्वय and that which causes one to undergo  
-
-disturbances or gets affected by sense objects – by
-
-तिरेक.  
-The causes of मनोविकार – the changes in the mind or disturbances in the  
-
-mind are – grasping the sense objects, having desire in them, having
-
-the idea of ‘belonging to self’ or ममता in them and having ‘देहात्मभ्रम’ or  
-
-idea of atman in the body. All these disturb the mind and attract it in different directions. If one gets rid of these, then one attains
-
-the state of निवृत्ति. Then the experience of the Atman which is full of  
-
-joy happens and one loses desire in the limited joy of the experience of the sense objects. Then one gets the experience of what was told as
-
-‘सा निशा पश्यतो मुने:’.  
-विहाय कामान् – here काम means the sense objects which are desired, काम्यन्ते  
-इति  
-कामाः  
-शब्दादयो  
-विषयाः  
-Previous two slokas या निशा सर्वभूतानाम् and आपूर्यमाणम् अचलप्रतिष्ठं show the पर्वभेद –  
-different states or levels of one who is having आत्मदर्शन. This sloka is  
-about one who is interested in attaining such आत्मदर्शन – how such a one  
-
-can attain it.
-
-The शान्ति that is told in this and previous sloka is of the nature of  
-
-abandoning or getting rid of the experience of the sense objects such
-
-as शब्द etc.  
-
-Page 30 of 33
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

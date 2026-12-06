@@ -85,6 +85,34 @@ While all these selves are thus deluded, in the case of enlightened souls, their
 एतेन **परम्** इत्य् अत्र पदम् इति विशेष्याध्याहारः,  
 परमार्थ-तत्त्वम् इति विवक्षा च परोक्ता निरस्ता।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+'सर्वं ज्ञानप्लवेनैव वृजिनं संतरिष्यसि' (गीता 4।36) 'ज्ञानाग्निः सर्वकर्माणि भस्मसात्कुरुते तथा' (गीता 4।37) 'न हि ज्ञानेन सदृशं पवित्रम्' (गीता 4।38) इति पूर्वोक्तं स्वकाले संगमयति –
+
+What was taught earlier as ’You will cross over all sins by means of the boat of the nature of knowledge’ (4-36), ‘the fire of knowledge burns completely to ashes all the karmas’ (4-37), 37), ‘there is nothing as purifying as knowledge’ (4-38) is again praised and highlighted at the right context.
+
+So far what was told in the third chapter about the aspect reflecting upon the non-doership in various modes was established. Now the teachings of fourth chapter about the special characteristics of knowledge are going to be searched. स् वकाले – means while teaching the nature of knowledge after teaching the various ways of अकर्तृत्वानुसन्धान – how one should reflect upon the aspect of non-doership. Or, as taught by Lord ‘उपदेक्ष्यन्ति ते ज्ञानम्’ – at the time when one is ready to receive such knowledge. ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः ।
+
+येषां They whose तत् अज्ञानम् that ignorance which contracts the knowledge आत्मनः ज्ञानेन नाशितं is destroyed by the knowledge of the Self, तेषां their तत्परं ज्ञानम् that special knowledge आदित्यवत् प्रकाशयति shines forth like the Sun. एवं वर्तमानेषु सर्वात्मसु येषाम् आत्मनाम् उक्तलक्षणेन आत्मयाथात्म्योपदेशजनितेन आत्मविषयेण अहरहः अभ्यासाधेयातिशयेन निरतिशयपवित्रेण ज्ञानेन तत् – ज्ञानावरणम् अनादिकालप्रवृत्तानन्तकर्मसञ्चयरूपं अज्ञानं नाशितं, तेषां तत् स्वाभाविकं परं ज्ञानं अपरिमितम् असंकुचितम् आदित्यवत् सर्वम् यथावस्थितं प्रकाशयति ।
+
+Among such Selves, for whom the ignorance is destroyed by knowledge – knowledge which is exceedingly purifying, whose excellence is brought by the constant reflection every single day, about the nature of the Self acquired through teachings about the real nature of Self as taught here, by such knowledge, whose ignorance which is enveloping the knowledge, which is of the form of endless heap of karmas being performed from beginningless time, that ignorance is destroyed by the knowledge, for them the natural form of knowledge which is unlimited, without contraction and which is coveted enlightens everything just like the Sun.
+
+The word तेषां which is in plural and is addressing the Selves whose ignorance is destroyed, the plurality of Individual Selves which was taught at the beginning in thee second chapter as ‘It is not that I did not exist at any time or you or these kings but all existed all the time’ etc. is being taught with utmost clarity. This plurality of individual Selves told here is not due to any उपाधि or limiting adjunct because this is talking about those selves whose ignorance is destroyed and for them there can be not even a scent of उपाधि at that time. What is taught here as ‘Their knowledge is like the Sun’ by separating out knowledge from the Selves (व्य तिरेक), it is taught that knowledge is an attribute which is always existing as related to the essential nature of the
+
+Self. And by means of the example of Sun, it is taught here that the knower (ज्ञातृ) and the knowledge (ज्ञान) are existing just like the sunlight (प्रभा) and the Sun (प्रभावत्). For that reason
+
+only the contraction of knowledge during the state of births (संसारदशा) and its expansion in the state of liberation are reasonable.
+
+एवं वर्तमानेषु – Even though being immersed in मोह or misconception OR among those who are steadfast in Karmayoga.
+
+सर्वात्मसु येषाम् आत्मनाम् उक्तलक्षणेन आत्मयाथात्म्योपदेशजनितेन आत्मविषयेण अहरहः अभ्यासाधेयातिशयेन निरतिशयपवित्रेण ज्ञानेन – If knowledge is enveloped by ignorance, how can that ignorance be destroyed by knowledge itself? Is the doubt. That is answered in Bhashya starting with
+
+उक्तलक्षणेन till निरतिशयपवित्रेण. The meaning of आत्मनः in mula sloka is not about the doer but the knowledge of the nature of the Self. That is acquired through उपदेश about the real nature of Self.
+
+After acquiring such knowledge, one has to contemplate on it every day and such knowledge becomes exceedingly purifying in nature.
+
+</details>
 </details>
 
 तेषाम् इति विनष्टाज्ञानानां बहुत्वाभिधानाद्  
@@ -153,6 +181,20 @@ Hence knowledge is taught as an attribute inseparable from the essential nature 
 इत्यादि-साम्याच् च;  
 तद् एतद् अभिप्रेत्य तत्-फलितम् आह -- **आदित्य-दृष्टान्तेनेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तत् – ज्ञानावरणम् अनादिकालप्रवृत्तानन्तकर्मसञ्चयरूपं अज्ञानं नाशितं – The meaning of तत् in mula तदज्ञानम् is ज्ञानावरणम्. To show that such ignorance is very deep and that the purifying capacity of knowledge is unparalleled and it can destroy the entire collection of karmas amassed from beginningless time, it is explained as अनादिकालप्रवृत्त… etc तेषां तत् स्वाभाविकं परं ज्ञानं अपरिमितम् असंकुचितम् आदित्यवत् सर्वम् यथावस्थितं प्रकाशयति – The meaning of तत् in तत्परम् is स्वाभाविकम्. Self has consciousness as an attribute by nature. The word परम् is taken to qualify ज्ञानम्. परम् means अपरिमितम्, असङ्कुचितम् - unlimited, uncontracted and so through सामानाधिकरण्य it is qualifying knowledge here. With respect to knowledge when we say it is supreme, it means it can know everything or it is uncontracted and it shows everything ‘as is’
+
+यथावस्थितम् just like the Sun’s light. तेषाम् इति विनष्टाज्ञानानां बहुत्वाभिधानाद् आत्मस्वरूपबहुत्वम् - 'न त्वेवाहं जातु नासं न त्वं नेमे' (गीता 2।12) इति उपक्रमावगतम् अत्र स्पष्टतरम् उक्तम् । न च इदं बहुत्वम् उपाधिकृतं विनष्टाज्ञानानाम् उपाधिगन्धाभावात् – The word तेषाम् is in plural number and it is addressing those after the envelope of ignorance is removed with the knowledge of the Self. In the beginning of this shastra, the उपक्रमविरोध for अद्वैत was established in the sloka न त्वेवाहं जातु नासम् etc. Now again the भेद is reality is established clearly.
+
+The plurality told here is not due to भ्रान्ति and it is not औपाधिक also because it is the state after removal of ignorance. When karma and others which are called अज्ञान are destroyed, the उपाधिs such as शरीर, अन्तःकरण etc are also destroyed. But the आत्मस्वरूप of individual Selves who are many, are real and eternal will be present without these उपाधिs. 'तेषाम् आदित्यवज्ज्ञानम्' इति व्य तिरेकनिर्देशात् ज्ञानस्य स्वरूपानुबन्धि-धर्मत्वम् उक्तम् । आदित्यदृष्टान्तेन च ज्ञातृज्ञानयोःप्रभाप्रभावतोः इव अवस्थानं च - The word आदित्य is to be taken as आदित्यप्रभा. This is because Sun which is the source (प्रभावत्), lights everything through the rays of light (प्रभा). It is comparable to the attributive consciousness (ज्ञान) of the Self (ज्ञातृ) who in his essential nature is also consciousness.
+
+Pramanas such as यथा न क्रियते ज्योत्स्ना मलप्रक्षालनात् मणेः । दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥ (वि.धर्म.
+
+104-55). Just as the brightness of a Gem stone is not newly created when the dust covering it is removed, the knowledge of an Atman is not newly created when ignorance is eliminated.
+
+</details>
 </details>
 
 तत एव संसार-दशायां  
@@ -174,6 +216,12 @@ Therefore, it is appropriate to understand that knowledge contracts by Karma in 
 प्रभायाः प्रदीपादित्याद्य्-अपृथक्-सिद्ध-तेजो-द्रव्य-विशेषत्वं,  
 ज्ञानस्यात्म-धर्मत्वे ऽपि द्रव्यत्वं सङ्कोच-विकास-योगित्वादीनि च शारीरक-भाष्ये प्रपञ्चितानि।  
 एवं प्रभा-तुल्य-द्रव्यत्वोपपादनेन प्रकृतम् आवृतत्वादिकं युज्यत इत्याह -- **तत एवेति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तत एव संसारदशायां ज्ञानस्य कर्मणा संकोचः मोक्षदशायां विकासः च उपपन्नः – Just as the rays of light are an attribute of Sun, knowledge is also an attribute of the Selves. The प्रभा or light is inseparably associated with Sun, Lamp etc and it is special luminous material. In the same way, the attributive consciousness of the Self undergoes contraction during the bound state in संसार and expansion when liberated. So though ज्ञान is an आत्मधर्म, it is also a material as it undergoes contraction and expansion and is inseparably associated with the Self as an attribute. This is established in Vedartha sangraha, shribhashya etc.
+
 </details>
 </details>
 </details>
@@ -205,334 +253,6 @@ Hence it holds, that in the Saṃsāra[^gov_5_16_4] (conditioned) state, intelli
 [^gov_5_16_4]: See note 1, p. 61.
 
 [^gov_5_16_5]: Consciousness becomes universal; as the Chh: Up.° VII-26-2 says: 'sarvaṃ ha paśyaḥ paśyati,' and many another text. Read also, Bh: Gi: XIII-13, 14 and 15.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P36]] Sloka 16
-
-'सर्वं  
-सर्वं  
-सर्वं ज्ञानप्लवेनैव  
-ज्ञानप्लवेनैव  
-ज्ञानप्लवेनैव वृजिनं  
-वृजिनं  
-वृजिनं संतरिष्यसि  
-संतरिष्यसि  
-संतरिष्यसि' (  
-
-' (' (
-
-' (गीता  
-गीता  
-गीता 4।36) '  
-
-36) '
-
-36) 'ज्ञानाग्निः  
-ज्ञानाग्निः  
-ज्ञानाग्निः सर्वकर्माणि  
-सर्वकर्माणि  
-सर्वकर्माणि भस्मसात्कुरुते  
-भस्मसात्कुरुते  
-भस्मसात्कुरुते तथा  
-तथा  
-तथा' (  
-
-' (' (
-
-' (गीता  
-गीता  
-गीता 4।37) '  
-
-37) '
-
-37) 'न हि  
-हि  
-ज्ञानेन  
-ज्ञानेन सदृशं  
-सदृशं  
-सदृशं पवित्रम्  
-पवित्रम्  
-पवित्रम्' (  
-
-' (' (
-
-' (गीता  
-गीता  
-गीता 4।38)  
-
-38)
-
-38) इति  
-इति  
-इति पूर्वोक्तं  
-पूर्वोक्तं  
-पूर्वोक्तं स्वकालेस्  
-वकालेस्  
-वकाले संगमयति  
-संगमयति  
-संगमयति –  
-
-What was taught earlier as ’You will cross over all sins by means of the boat of the nature of knowledge’ (4 knowledge’ (4-36), ‘the fire of knowledge burns completely to ashes all the karmas’ (4 36), ‘the fire of knowledge burns completely to ashes all the karmas’ (4 36), ‘the fire of knowledge burns completely to ashes all the karmas’ (4-37), 37), ‘there is nothing as purifying as knowledge’ (4 ‘there is nothing as purifying as knowledge’ (4-38) is again praised and highlighted at the right 38) is again praised and highlighted at the right context.
-
-So far what was told in the third chapter about the aspect reflecting upon the non-doership in various modes was established. Now the teachings of fourth chapter about the special
-
-characteristics of knowledge are going to be searched. स्  
-वकाले – means while teaching the nature of knowledge after teaching the various ways of  
-अकर्तृत्वानुसन्धान – how one should reflect upon the aspect of non-doership. Or, as taught by Lord  
-‘उपदेक्ष्यन्ति ते ज्ञानम्’ – at the time when one is ready to receive such knowledge.  
-ज्ञानेन  
-ज्ञानेन तुतुतुतु तदज्ञानं  
-तदज्ञानं  
-तदज्ञानं येषां  
-येषां  
-येषां नाशितमात्मनः  
-नाशितमात्मनः  
-नाशितमात्मनः ।  
-तेषामादित्यवज्ज्ञानम्  
-तेषामादित्यवज्ज्ञानम् प्रकाशयति  
-प्रकाशयति  
-प्रकाशयति तत्परम्  
-तत्परम्  
-तत्परम् ।।।।।।।। 16 ॥  
-16 ॥  
-
-Page 36 of 63
-
-[[P37]] येषां They whose तत् अज्ञानम् that ignorance which contracts the knowledge आत्मन: ज्ञानेन नाशितं is  
-destroyed by the knowledge of the Self, तेषां their तत्परं ज्ञानम् that special knowledge आदित्यवत्  
-प्रकाशयति shines forth like the Sun.  
-एवं  
-एवं वर्तमानेषु  
-वर्तमानेषु  
-वर्तमानेषु सर्वात्मसु  
-सर्वात्मसु  
-सर्वात्मसु येषाम्  
-येषाम्  
-येषाम् आत्मनाम्  
-आत्मनाम्  
-आत्मनाम् उक्तलक्षणेन  
-उक्तलक्षणेन  
-उक्तलक्षणेन आत्मयाथात्म्योपदेशजनितेन  
-आत्मयाथात्म्योपदेशजनितेन  
-आत्मयाथात्म्योपदेशजनितेन आत्मविषयेण  
-आत्मविषयेण  
-आत्मविषयेण अहरहः  
-अहरहः  
-अभ्यासाधेयातिशयेन  
-अभ्यासाधेयातिशयेन निरतिशयपवित्रेण  
-निरतिशयपवित्रेण  
-निरतिशयपवित्रेण ज्ञानेन  
-ज्ञानेन  
-ज्ञानेन तत्  
-तत्  
-तत् – ज्ञानावरणम्  
-ज्ञानावरणम्  
-ज्ञानावरणम् अनादिकालप्रवृत्तानन्तकर्मसञ्चयरूपं  
-अनादिकालप्रवृत्तानन्तकर्मसञ्चयरूपं  
-अनादिकालप्रवृत्तानन्तकर्मसञ्चयरूपं अज्ञानं  
-अज्ञानं  
-अज्ञानं नाशितं  
-नाशितं  
-नाशितं, , , ,  
-तेषां  
-तेषां तत्  
-तत्  
-तत् स्वाभाविकंस्  
-वाभाविकंस्  
-वाभाविकं परं  
-परं  
-परं ज्ञानं  
-ज्ञानं  
-ज्ञानं अपरिमितम्  
-अपरिमितम्  
-अपरिमितम् असंकुचितम्  
-असंकुचितम्  
-असंकुचितम् आदित्यवत्  
-आदित्यवत्  
-आदित्यवत् सर्वम्  
-सर्वम्  
-सर्वम् यथावस्थितं  
-यथावस्थितं  
-यथावस्थितं प्रकाशयति  
-प्रकाशयति  
-प्रकाशयति ।  
-
-Among such Selves, for whom the ignorance is destroyed by knowledge – knowledge which is exceedingly purifying, whose excellence is brought by the constant reflection every single day, about the nature of the Self acquired through teachings about the real nature of Self as taught here, by such knowledge, whose ignorance which is enveloping the knowledge, which is of the form of endless heap of karmas being performed from beginningless time, that ignorance is destroyed by the knowledge, for them the natural form of knowledge which is unlimited, without contraction and which is coveted enlightens everything just like the Sun.
-
-तेषाम्  
-तेषाम् इति  
-इति  
-इति विनष्टाज्ञानानां  
-विनष्टाज्ञानानां  
-विनष्टाज्ञानानां बहुत्वाभिधानाद्  
-बहुत्वाभिधानाद्  
-बहुत्वाभिधानाद् आत्मस्वरूपबहुत्वम्  
-आत्मस्वरूपबहुत्वम्  
-आत्मस्वरूपबहुत्वम् - 'न त्वेवाहं  
-त्वेवाहं  
-त्वेवाहं जातु  
-जातु  
-जातु नासं  
-नासं  
-नासं न त्वं  
-त्वं  
-त्वं नेमे  
-नेमे  
-नेमे' (  
-
-' (' (
-
-' (गीता  
-गीता  
-गीता 2।12)  
-
-12)
-
-12) इति  
-इति  
-उपक्रमावगतम्  
-उपक्रमावगतम् अत्रअत्रअत्रअत्र स्पष्टतरम्स्  
-पष्टतरम्स्  
-पष्टतरम् उक्तम्  
-उक्तम्  
-उक्तम् । न च इदं  
-इदं  
-इदं बहुत्वम्  
-बहुत्वम्  
-बहुत्वम् उपाधिकृतं  
-उपाधिकृतं  
-उपाधिकृतं विनष्टाज्ञानानाम्  
-विनष्टाज्ञानानाम्  
-विनष्टाज्ञानानाम् उपाधिगन्धाभावात्  
-उपाधिगन्धाभावात्  
-उपाधिगन्धाभावात् । 'तेषाम्  
-तेषाम्  
-आदित्यवज्ज्ञानम्  
-आदित्यवज्ज्ञानम्' ' ' ' इति  
-इति  
-इति व्य  
-तिरेकनिर्देशात्व्य  
-तिरेकनिर्देशात् ज्ञानस्य  
-ज्ञानस्य  
-ज्ञानस्य स्वरूपानुबन्धिस्  
-वरूपानुबन्धिस्  
-वरूपानुबन्धि-धर्मत्वम्  
-धर्मत्वम्  
-धर्मत्वम् उक्तम्  
-उक्तम्  
-उक्तम् । आदित्यदृष्टान्तेन  
-आदित्यदृष्टान्तेन  
-आदित्यदृष्टान्तेन च  
-ज्ञातृज्ञानयोःप्रभाप्रभावतोः  
-ज्ञातृज्ञानयोःप्रभाप्रभावतोः इव  
-इव  
-इव अवस्थानं  
-अवस्थानं  
-अवस्थानं च । तत  
-तत  
-तत एव  
-एव  
-एव संसारदशायां  
-संसारदशायां  
-संसारदशायां ज्ञानस्य  
-ज्ञानस्य  
-ज्ञानस्य कर्मणा  
-कर्मणा  
-कर्मणा संकोचः  
-संकोचः  
-संकोचः मोक्षदशायां  
-मोक्षदशायां  
-मोक्षदशायां विकासः  
-विकासः  
-विकासः च  
-उपपन्नः  
-उपपन्नः ।  
-The word तेषां which is in plural and is addressing the Selves whose ignorance is destroyed, the  
-
-plurality of Individual Selves which was taught at the beginning in thee second chapter as ‘It is not that I did not exist at any time or you or these kings but all existed all the time’ etc. is being
-
-taught with utmost clarity. This plurality of individual Selves told here is not due to any उपाधि or  
-
-limiting adjunct because this is talking about those selves whose ignorance is destroyed and for
-
-them there can be not even a scent of उपाधि at that time. What is taught here as ‘Their  
-knowledge is like the Sun’ by separating out knowledge from the Selves (व्य  
-तिरेक), it is taught  
-
-that knowledge is an attribute which is always existing as related to the essential nature of the
-
-Self. And by means of the example of Sun, it is taught here that the knower (ज्ञातृ) and the  
-knowledge (ज्ञान) are existing just like the sunlight (प्रभा) and the Sun (प्रभावत्). For that reason  
-
-Page 37 of 63
-
-[[P38]] only the contraction of knowledge during the state of births (संसारदशा) and its expansion in the  
-
-state of liberation are reasonable.
-
-एवं वर्तमानेषु – Even though being immersed in मोह or misconception OR among those who are  
-
-steadfast in Karmayoga.
-
-सर्वात्मसु येषाम् आत्मनाम् उक्तलक्षणेन आत्मयाथात्म्योपदेशजनितेन आत्मविषयेण अहरहः अभ्यासाधेयातिशयेन  
-निरतिशयपवित्रेण ज्ञानेन – If knowledge is enveloped by ignorance, how can that ignorance be  
-
-destroyed by knowledge itself? Is the doubt. That is answered in Bhashya starting with
-
-उक्तलक्षणेन till निरतिशयपवित्रेण. The meaning of आत्मन: in mula sloka is not about the doer but the  
-knowledge of the nature of the Self. That is acquired through उपदेश about the real nature of Self.  
-
-After acquiring such knowledge, one has to contemplate on it every day and such knowledge becomes exceedingly purifying in nature.
-
-तत् – ज्ञानावरणम् अनादिकालप्रवृत्तानन्तकर्मसञ्चयरूपं अज्ञानं नाशितं – The meaning of तत् in mula तदज्ञानम् is  
-ज्ञानावरणम्. To show that such ignorance is very deep and that the purifying capacity of  
-
-knowledge is unparalleled and it can destroy the entire collection of karmas amassed from
-
-beginningless time, it is explained as अनादिकालप्रवृत्त… etc  
-तेषां तत् स्वाभाविकं परं ज्ञानं अपरिमितम् असंकुचितम् आदित्यवत् सर्वम् यथावस्थितं प्रकाशयति – The meaning of  
-तत् in तत्परम् is स्वाभाविकम्. Self has consciousness as an attribute by nature. The word परम् is  
-taken to qualify ज्ञानम्. परम् means अपरिमितम्, असङ्कुचितम् - unlimited, uncontracted and so  
-through सामानाधिकरण्य it is qualifying knowledge here. With respect to knowledge when we say it  
-
-is supreme, it means it can know everything or it is uncontracted and it shows everything ‘as is’
-
-यथावस्थितम् just like the Sun’s light.  
-तेषाम् इति विनष्टाज्ञानानां बहुत्वाभिधानाद् आत्मस्वरूपबहुत्वम् - 'न त्वेवाहं जातु नासं न त्वं नेमे' (गीता 2।12) इति  
-उपक्रमावगतम् अत्र स्पष्टतरम् उक्तम् । न च इदं बहुत्वम् उपाधिकृतं विनष्टाज्ञानानाम् उपाधिगन्धाभावात् – The word  
-तेषाम् is in plural number and it is addressing those after the envelope of ignorance is removed  
-with the knowledge of the Self. In the beginning of this shastra, the उपक्रमविरोध for अद्वैत was  
-established in the sloka न त्वेवाहं जातु नासम् etc. Now again the भेद is reality is established clearly.  
-
-Page 38 of 63
-
-[[P39]] The plurality told here is not due to भ्रान्ति and it is not औपाधिक also because it is the state after  
-removal of ignorance. When karma and others which are called अज्ञान are destroyed, the उपाधिs  
-such as शरीर, अन्त:करण etc are also destroyed. But the आत्मस्वरूप of individual Selves who are  
-many, are real and eternal will be present without these उपाधिs.  
-'तेषाम् आदित्यवज्ज्ञानम्' इति व्य  
-तिरेकनिर्देशात् ज्ञानस्य स्वरूपानुबन्धि-धर्मत्वम् उक्तम् । आदित्यदृष्टान्तेन च  
-ज्ञातृज्ञानयोःप्रभाप्रभावतोः इव अवस्थानं च - The word आदित्य is to be taken as आदित्यप्रभा. This is  
-because Sun which is the source (प्रभावत्), lights everything through the rays of light (प्रभा). It is  
-comparable to the attributive consciousness (ज्ञान) of the Self (ज्ञातृ) who in his essential nature is  
-
-also consciousness.
-
-Pramanas such as यथा न क्रियते ज्योत्स्ना मलप्रक्षालनात् मणे: । दोषप्रहाणान्न ज्ञानमात्मन: क्रियते तथा ॥ (वि.धर्म.  
-
-104-55). Just as the brightness of a Gem stone is not newly created when the dust covering it is removed, the knowledge of an Atman is not newly created when ignorance is eliminated.
-
-तत एव संसारदशायां ज्ञानस्य कर्मणा संकोचः मोक्षदशायां विकासः च उपपन्नः – Just as the rays of light are an  
-attribute of Sun, knowledge is also an attribute of the Selves. The प्रभा or light is inseparably  
-
-associated with Sun, Lamp etc and it is special luminous material. In the same way, the
-
-attributive consciousness of the Self undergoes contraction during the bound state in संसार and  
-expansion when liberated. So though ज्ञान is an आत्मधर्म, it is also a material as it undergoes  
-
-contraction and expansion and is inseparably associated with the Self as an attribute. This is established in Vedartha sangraha, shribhashya etc.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -58,6 +58,30 @@ Those pleasures which result from the contact of sense objects with the senses, 
 **दुःख-योनय** इत्य् अत्र तत्-पुरुष-विवक्षां दर्शयितुं **दुःखोदर्का** इत्य् उक्तम्।  
 संस्पर्शजत्वात् पर-लोके ऽपि दुःख-योनित्वं स्वध्यवसानम् इत्य् एव-काराभिप्रायः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+प्राकृतस्य भोगस्य सुत्यजतामाह –
+
+In the next sloka Krishna teaches Arjuna that it is easy to renounce the material enjoyments.s.s.s. This is answering the query that how is it possible for one to renounce the sensual enjoyments in which one is deeply indulging from beginningless time? Krishna says when one sees clearly the defects in attaining these enjoyments and also in maintaining, it will be possible to abandon them.
+
+कौन्तेय Hey Arjuna, ये संस्पर्शजा भोगाः The enjoyments due to association with senses ते दुःखयोनय एव are all causes of grief only. आद्यन्तवन्तः They have beginning and end (They come and go). बुधः तेषु न रमते Those who have understood their real nature do not indulge in them. विषयेन्द्रियस्पर्शजा ये भोगाः, दुःखयोनयः ते दुखोदर्काः,:,:, आद्यन्तवन्तः - अल्पकालवर्तिनो हि उपलभ्यन्ते; न तेषु तद्याथात्म्यविद् रमते ।
+
+The enjoyments coming from the association with senses and senseobjects are दुःखयोनय खयोनयः meaning having grief only as the result. They have beginning and end in the sense they are shortlived and happen here. Those who understand the tran shortlived and happen here. Those who understand the transience of these enjoyments do not sience of these enjoyments do not indulge in them.
+
+विषयेन्द्रियस्पर्शजा ये भोगाः – The word संस्पर्शजाः shows mere contact with them. This shows how meagre those enjoyments are.
+
+दुःखयोनयः ते दुखोदर्काः - They are causes of grief and so it is indicated as दुःखोदर्काः. आद्यन्तवन्तः - अल्पकालवर्तिनो हि उपलभ्यन्ते – The word एव in दुःखयोनय एव ते indicates that they cause grief even in other worlds as they are the enjoyments born of mere contact with sense objects.
+
+Even the enjoyments of हिरण्यगर्भ which is ultimate in this world is limited to his time of 100 years and is like that of a human and so is indicated as अल्पकालवर्तिनः. The aspect of their having a beginning and end is common. So the three defects of अल्पत्व, दुःखमिश्रत्व, अन्तवत्त्व were indicated
+
+by the three attributes संस्पर्शजाः, दुःखयोनयः and आद्यन्तवन्तः. And these do not need to be learnt through instruction or उपदेश as it can be directly known by all (प्रत्यक्षसिद्ध) and so Bhashya is उपलभ्यन्ते. न तेषु तद्याथात्म्यविद् रमते – The meaning of बुधः is one who has the knowledge that material enjoyments are filled with five types of defects and so they have to be abandoned. The defects are आर्जनदोष, रक्षणदोष, क्षयदोष, भोगदोष, हिसादोष. Swamy Deshika says न तेषु रमते किंतु क्रमादुपरमते –
+
+one will not indulge in it but slowly withdraw from it. The first defect is due to earning which involves serving others such as rulers or crossing sea etc which result in pain, insult and so on and till end of life they cause grief only he says. The second one is रक्षणदोष – protecting from rulers, fire, thieves, rodents and so on which cause grief. For money also it is said आये दुःखम्, व्य ये दुःखम्, रक्षणे दुःखमेव तु – if money comes also it causes worries, spending also is painful and protecting is again painful. The third is क्षयदोष as said स्वर्गे पि पातभीतस्य क्षयिष्णोः नास्ति निर्वृतिः (वि.पु.
+
+6-5-50). Even in heaven, one is scared of when he will fall back into this world. The next is
+
+</details>
 </details>
 
 आद्यन्तवन्तो ऽल्प-काल-वर्तिनो ह्य् उपलभ्यन्ते।
@@ -109,6 +133,12 @@ He who knows what they themselves are, i.e., know themselves as Atman, will not 
 
 उक्तं च तुष्टि-प्रकरणे साङ्ख्यैर् अपि -- "बाह्या विषयोपरमात् पञ्च" \[सां.का.50\] इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+भोगदोष – as it is said, न जातु कामः कामानामुपभोगेन शाम्यति । हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते (वि. 4-10- 22) – sensual enjoyments never get satisfied and the more one indulges in them the more the cravings for them just like a fire which only increases as more fuel is added to it. All these normally involve परहिसा or violence in some way and so all the grief coming from enjoyments here and in other worlds are all हिसादोषs. All these five types of defects can be known directly by everyone and even if they are continuing from beginningless time, ought to be given up by one. Abstinence from sense objects is possible when one understands the defects in them. This is also told in सांख्य कारिका -50 as बाह्या विषयोपरमात्पञ्च च नव तुष्टयो अभिमताः । They teach nine forms of contentments out of which five are due to abstinence from sense objects by seeing the defects in them.
+
+</details>
 </details>
 </details>
 
@@ -121,129 +151,6 @@ He who knows what they themselves are, i.e., know themselves as Atman, will not 
 That material (or sense-) joy is easily abondonable, is now shown :
 
 The contacts are the contacts of the senses with their objects. Joys are those born of such contacts. Wombs of grief, means that the sense-contacts are the source of pain and suffering. Moreover they are well-known to have beginnings and endings, or of a transient nature. He who knows their nature to be so, will not delight therein.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P49]] Sloka 22 Page 49 of 63
-
-[[P50]] प्राकृतस्य  
-प्राकृतस्य भोगस्य  
-भोगस्य  
-भोगस्य सुत्यजतामाह  
-सुत्यजतामाह  
-सुत्यजतामाह –  
-
-In the next sloka Krishna teaches Arjuna that it is easy to renounce the material enjoyment In the next sloka Krishna teaches Arjuna that it is easy to renounce the material enjoyments.s.s.s. This is answering the query that how is it possible for one to renounce the sensual enjoyments in which one is deeply indulging from beginningless time? Krishna says when one sees clearly the defects in attaining these enjoyments and also in maintaining, it will be possible to abandon them.
-
-येयेयेये हि  
-हि  
-हि संस्पर्शजा  
-संस्पर्शजा  
-संस्पर्शजा भोगा  
-भोगा  
-भोगा दुःखयोनय  
-दुःखयोनय  
-दुःखयोनय एव  
-एव  
-एव तेतेतेते ।  
-आद्यन्तवन्तः  
-आद्यन्तवन्तः कौन्तेय  
-कौन्तेय  
-कौन्तेय न तेषु  
-तेषु  
-तेषु रमते  
-रमते  
-रमते बुधः  
-बुधः  
-बुधः ।।।।।।।। 22 ॥  
-22 ॥  
-कौन्तेय Hey Arjuna, ये संस्पर्शजा भोगा: The enjoyments due to association with senses ते दु:खयोनय एव  
-are all causes of grief only. आद्यन्तवन्त: They have beginning and end (They come and go). बुध:  
-तेषु न रमते Those who have understood their real nature do not indulge in them.  
-विषयेन्द्रियस्पर्शजा  
-विषयेन्द्रियस्पर्शजा येयेयेये भोगाः  
-भोगाः  
-भोगाः, , , , दुःखयोनयः  
-दुःखयोनयः  
-दुःखयोनयः तेतेतेते दुखोदर्का  
-दुखोदर्का  
-दुखोदर्का:,  
-
-:,
-
-:, आद्यन्तवन्तः  
-आद्यन्तवन्तः  
-आद्यन्तवन्तः - अल्पकालवर्तिनो  
-अल्पकालवर्तिनो  
-अल्पकालवर्तिनो हि  
-हि  
-हि उपलभ्यन्ते  
-उपलभ्यन्ते  
-उपलभ्यन्ते; ; ; ; न तेषु  
-तेषु  
-तद्या  
-तद्याथात्म्यविद्  
-थात्म्यविद्  
-थात्म्यविद् रमते  
-रमते  
-रमते ।  
-
-The enjoyments coming from the association with senses and senseobjects are
-
-The enjoyments coming from the association with senses and senseobjects are दुदुदुदु:खयोनय  
-खयोनय  
-खयोनय: : : :  
-
-meaning having grief only as the result. They have beginning and end in the sense they are shortlived and happen here. Those who understand the tran shortlived and happen here. Those who understand the transience of these enjoyments do not sience of these enjoyments do not indulge in them.
-
-विषयेन्द्रियस्पर्शजा ये भोगाः – The word संस्पर्शजा: shows mere contact with them. This shows how  
-
-meagre those enjoyments are.
-
-दुःखयोनयः ते दुखोदर्का: - They are causes of grief and so it is indicated as दु:खोदर्का:.  
-आद्यन्तवन्तः - अल्पकालवर्तिनो हि उपलभ्यन्ते – The word एव in दु:खयोनय एव ते indicates that they cause  
-
-grief even in other worlds as they are the enjoyments born of mere contact with sense objects.
-
-Even the enjoyments of हिरण्यगर्भ which is ultimate in this world is limited to his time of 100 years  
-and is like that of a human and so is indicated as अल्पकालवर्तिन:. The aspect of their having a  
-beginning and end is common. So the three defects of अल्पत्व, दु:खमिश्रत्व, अन्तवत्त्व were indicated  
-
-Page 50 of 63
-
-[[P51]] by the three attributes संस्पर्शजा:, दु:खयोनय: and आद्यन्तवन्त:. And these do not need to be learnt  
-through instruction or उपदेश as it can be directly known by all (प्रत्यक्षसिद्ध) and so Bhashya is  
-उपलभ्यन्ते.  
-न तेषु तद्याथात्म्यविद् रमते – The meaning of बुध: is one who has the knowledge that material  
-
-enjoyments are filled with five types of defects and so they have to be abandoned. The defects
-
-are आर्जनदोष, रक्षणदोष, क्षयदोष, भोगदोष, हिसादोष. Swamy Deshika says न तेषु रमते किंतु क्रमादुपरमते –  
-
-one will not indulge in it but slowly withdraw from it. The first defect is due to earning which involves serving others such as rulers or crossing sea etc which result in pain, insult and so on
-
-and till end of life they cause grief only he says. The second one is रक्षणदोष – protecting from  
-rulers, fire, thieves, rodents and so on which cause grief. For money also it is said आये दु:खम्, व्य  
-ये  
-दु:खम्, रक्षणे दु:खमेव तु – if money comes also it causes worries, spending also is painful and  
-protecting is again painful. The third is क्षयदोष as said स्वर्गे पि पातभीतस्य क्षयिष्णो: नास्ति निर्वृति: (वि.पु.  
-
-6-5-50). Even in heaven, one is scared of when he will fall back into this world. The next is
-
-भोगदोष – as it is said, न जातु काम: कामानामुपभोगेन शाम्यति । हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते (वि. 4-10-  
-
-22) – sensual enjoyments never get satisfied and the more one indulges in them the more the cravings for them just like a fire which only increases as more fuel is added to it. All these
-
-normally involve परहिसा or violence in some way and so all the grief coming from enjoyments  
-here and in other worlds are all हिसादोषs. All these five types of defects can be known directly by  
-
-everyone and even if they are continuing from beginningless time, ought to be given up by one. Abstinence from sense objects is possible when one understands the defects in them. This is
-
-also told in सांख्य कारिका -50 as बाह्य  
-ा विषयोपरमात्पञ्च च नव तुष्टयो अभिमता: । They teach nine forms of  
-
-contentments out of which five are due to abstinence from sense objects by seeing the defects in them.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

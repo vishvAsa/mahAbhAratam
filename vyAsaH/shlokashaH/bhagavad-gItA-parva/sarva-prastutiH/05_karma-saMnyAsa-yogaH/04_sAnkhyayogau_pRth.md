@@ -72,6 +72,25 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 इत्यादि-प्रसिद्धं सदाचार्य-प्रसादैक-समधिगम्यार्थ-विषयं ज्ञानम् इह पाण्डित्यम्;  
 अतो **बालाः** इत्य् उक्ते ऽपि तद्-अभावोक्तिर् न पुनरुच्यत इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ज्ञानयोगकर्मयोगयोः आत्मप्राप्तिसाधनभावे अन्योन्य नैरपेक्ष्यम् आह – In respect of being the means to आत्मसाक्षात्कार or vision of Self, both Karmayoga and Jnanayoga do not have mutual dependence. This is explained here.
+
+The meaning of निःश्रेयसकरावुभौ told earlier will be explained in the next sloka. Here it is told that
+
+Karmayoga is capable of achieving directly the vision of the Self. There is no need to mix Jnanayoga with that. Similarly Jnanayoga is capable of resulting in the vision of Self and there is no need for karmayoga to be mixed with that. That is the bhava. This is a very subtle aspect explained here.
+
+सांख्ययोगौ Jnanayoga and karmayoga are पृथक् different in respect of their end result बालाः प्रवदन्ति thus say the ignorant one. पण्डिताः न those knowledgeable about the shastras do not say so. उभयोः एकमपि सम्यक् आस्थितः One who adopts any one of these two which have the same end result in a proper way फलं विन्दते gets the fruits.
+
+Those who opine that Jnanayoga and Karmayoga are different in respect of end result achieved are बालाः - meaning those who have not yet acquired the right knowledge. So they are न पण्डिताः
+- do not have the knowledge yet. ऊहापोहक्षमा बुद्धिः पण्डा सास्य सञ्जाता इति पण्डितः. That means those who say ‘Karmayoga can only beget Jnanayoga and Jnanayoga only can lead to आत्मसाक्षात्कार and so due to difference in result achieved they are different’ – such people are not पण्डितs. Since both the yogas have the same end result of the form of आत्मावलोकन, one who adopts any one of these would attain that result of आत्मावलोकन only. ज्ञानयोगकर्मयोगौ – The word सांख्ययोगौ does not indicate Kapila maharshi’s सांख्य दर्शन or पतञ्जलि’s योगदर्शन. That is not relevant in this context. Those darshanas are refuted in Brahmasutras very clearly. So they mean Jnanayoga and Karmayoga respectively – सांख्य means संख्यया बुद्ध्या अवधारणीयम् आत्मतत्त्वं सांख्यम्, तदवधारणरूपं सांख्यम् – that is Jnanayoga here and योग means
+
+Karmayoga.
+
+फलभेदात् पृथग्भूतौ ये प्रवदन्ति ते बालाः अनिष्पन्नप्रज्ञाः, न पण्डिताः - अकृत्स्नविदः । कर्मयोगो ज्ञानयोगम् एव साधयति, ज्ञानयोगस्तु एक आत्मावलोकनं साधयति इति तयोः फलभेदेन पृथक्त्वं वदन्तो न पण्डिता इत्यर्थः । उभयोः आत्मावलोकनैकफलयोः एकफलत्वेन एकम् अपि आस्थितः तद् एव फलं लभते - – The mula sloka has पृथक् बालाः प्रवदन्ति – The difference is not in their nature itself – they are different by nature – स्वरूपपृथक्त्व does exist, it is प्रामाणिक and that is not what is negated here but the difference in terms of the end result achieved by them. This is also told clearly in the next sloka itself as ‘यत्सांख्यैः प्राप्यते स् थानं तद्योगैरपि गम्यते’. So practicing both independently is established only. So Bhashya is फलभेदात् पृथग्भूतौ. In the next sloka, those who accept both as giving the same result are praised as यः पश्यति स पश्यति and here those who do not see so are ridiculed as बालाः. The meaning of न पण्डिताः in mula sloka is not ignorance which ends up in अशास्त्रीय अनुष्ठान – that is practicing what is not according to shastra. So Bhashya is अकृत्स्नविदः - meaning those who do not have complete knowledge.
+
+</details>
 </details>
 
 कर्म-योगो ज्ञान-योगम् एव साधयति, ज्ञान-योगस् त्व् एक आत्मावलोकनं साधयतीति  
@@ -133,151 +152,6 @@ Those are lads (or uninformed men), or to whom wisdom has not yet bloomed, who u
 But this is not the case, inasmuch as the aim of both the Paths is but one, viz., ātma-vision. And that is realized by both, so long as one firmly adopts any one of them.
 
 The same (view) is further expanded :—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P7]] Sloka 5.4
-
-ज्ञानयोगकर्मयोगयोः  
-ज्ञानयोगकर्मयोगयोः आत्मप्राप्तिसाधनभावे  
-आत्मप्राप्तिसाधनभावे  
-आत्मप्राप्तिसाधनभावे अन्योन्य  
-अन्योन्य  
-अन्योन्य नैरपेक्ष्यम्  
-नैरपेक्ष्यम्  
-नैरपेक्ष्यम् आह  
-आह  
-आह –  
-In respect of being the means to आत्मसाक्षात्कार or vision of Self, both Karmayoga and Jnanayoga  
-
-do not have mutual dependence. This is explained here.
-
-The meaning of नि:श्रेयसकरावुभौ told earlier will be explained in the next sloka. Here it is told that  
-
-Karmayoga is capable of achieving directly the vision of the Self. There is no need to mix Jnanayoga with that. Similarly Jnanayoga is capable of resulting in the vision of Self and there is no need for karmayoga to be mixed with that. That is the bhava. This is a very subtle aspect explained here.
-
-साङ्ख्ययोगौ  
-साङ्ख्ययोगौ पृथग्बालाः  
-पृथग्बालाः  
-पृथग्बालाः प्रवदन्ति  
-प्रवदन्ति  
-प्रवदन्ति न पण्डिताः  
-पण्डिताः  
-पण्डिताः ।  
-एकमप्यास्थितः  
-एकमप्यास्थितः सम्यगुभयोर्विन्दते  
-सम्यगुभयोर्विन्दते  
-सम्यगुभयोर्विन्दते फलम्  
-फलम्  
-फलम् ।।।।।।।। 4 ॥  
-4 ॥  
-सांख्ययोगौ Jnanayoga and karmayoga are पृथक् different in respect of their end result बाला: प्रवदन्ति  
-thus say the ignorant one. पण्डिता: न those knowledgeable about the shastras do not say so.  
-उभयो: एकमपि सम्यक् आस्थित: One who adopts any one of these two which have the same end  
-result in a proper way फलं विन्दते gets the fruits.  
-
-Page 7 of 63
-
-[[P8]] ज्ञानयोगकर्मयोगौ  
-ज्ञानयोगकर्मयोगौ फलभेदात्  
-फलभेदात्  
-फलभेदात् पृथग्भूतौ  
-पृथग्भूतौ  
-पृथग्भूतौ येयेयेये प्रवदन्ति  
-प्रवदन्ति  
-प्रवदन्ति तेतेतेते बालाः  
-बालाः  
-बालाः अनिष्पन्न  
-अनिष्पन्न  
-अनिष्पन्नप्रज्ञा  
-प्रज्ञा  
-प्रज्ञा:, , , , न पण्डिताः  
-पण्डिताः  
-पण्डिताः - अकृत्स्नविदः  
-कृत्स्नविदः  
-कृत्स्नविदः । कर्मयोगो  
-कर्मयोगो  
-ज्ञानयोगम्  
-ज्ञानयोगम् एव  
-एव  
-एव साधयति  
-साधयति  
-साधयति, , , , ज्ञानयोगस्तु  
-ज्ञानयोगस्तु  
-ज्ञानयोगस्तु एक  
-एक  
-एक आत्मावलोकनं  
-आत्मावलोकनं  
-आत्मावलोकनं सा  
-सा  
-साधयति  
-धयति  
-धयति इति  
-इति  
-इति तयोः  
-तयोः  
-तयोः फलभेदेन  
-फलभेदेन  
-फलभेदेन पृथक्त्वं  
-पृथक्त्वं  
-पृथक्त्वं वदन्तो  
-वदन्तो  
-वदन्तो न पण्डिता  
-पण्डिता  
-इत्यर्थः  
-इत्यर्थः । उभयोः  
-उभयोः  
-उभयोः आत्मावलोकनैकफलयोः  
-आत्मावलोकनैकफलयोः  
-आत्मावलोकनैकफलयोः एकफलत्वेन  
-एकफलत्वेन  
-एकफलत्वेन एकम्  
-एकम्  
-एकम् अपि  
-अपि  
-अपि आस्थितः  
-आस्थितः  
-आस्थितः तद्  
-तद्  
-तद् एव  
-एव  
-एव फलं  
-फलं  
-फलं लभते  
-लभते  
-लभते ।  
-
-Those who opine that Jnanayoga and Karmayoga are different in respect of end result achieved
-
-are बाला: - meaning those who have not yet acquired the right knowledge. So they are न पण्डिता:  
-- do not have the knowledge yet. ऊहापोहक्षमा बुद्धि: पण्डा सास्य सञ्जाता इति पण्डित:. That means those  
-who say ‘Karmayoga can only beget Jnanayoga and Jnanayoga only can lead to आत्मसाक्षात्कार  
-and so due to difference in result achieved they are different’ – such people are not पण्डितs.  
-Since both the yogas have the same end result of the form of आत्मावलोकन, one who adopts any  
-one of these would attain that result of आत्मावलोकन only.  
-ज्ञानयोगकर्मयोगौ – The word सांख्ययोगौ does not indicate Kapila maharshi’s सांख्य दर्शन or पतञ्जलि’s  
-योगदर्शन. That is not relevant in this context. Those darshanas are refuted in Brahmasutras very  
-clearly. So they mean Jnanayoga and Karmayoga respectively – सांख्य means संख्यया बुद्ध्या  
-अवधारणीयम् आत्मतत्त्वं सांख्यम्, तदवधारणरूपं सांख्यम् – that is Jnanayoga here and योग means  
-
-Karmayoga.
-
-फलभेदात् पृथग्भूतौ ये प्रवदन्ति ते बालाः अनिष्पन्नप्रज्ञा:, न पण्डिताः - अकृत्स्नविदः । कर्मयोगो ज्ञानयोगम् एव साधयति,  
-ज्ञानयोगस्तु एक आत्मावलोकनं साधयति इति तयोः फलभेदेन पृथक्त्वं वदन्तो न पण्डिता इत्यर्थः । उभयोः  
-आत्मावलोकनैकफलयोः एकफलत्वेन एकम् अपि आस्थितः तद् एव फलं लभते - – The mula sloka has पृथक् बाला:  
-प्रवदन्ति – The difference is not in their nature itself – they are different by nature – स्वरूपपृथक्त्व  
-does exist, it is प्रामाणिक and that is not what is negated here but the difference in terms of the  
-end result achieved by them. This is also told clearly in the next sloka itself as ‘यत्सांख्यै: प्राप्यते स्  
-थानं तद्योगैरपि गम्यते’. So practicing both independently is established only. So Bhashya is  
-फलभेदात् पृथग्भूतौ. In the next sloka, those who accept both as giving the same result are praised  
-as य: पश्यति स पश्यति and here those who do not see so are ridiculed as बाला:.  
-The meaning of न पण्डिता: in mula sloka is not ignorance which ends up in अशास्त्रीय अनुष्ठान – that  
-is practicing what is not according to shastra. So Bhashya is अकृत्स्नविद: - meaning those who do  
-
-not have complete knowledge.
-
-Page 8 of 63
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

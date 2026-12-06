@@ -52,6 +52,16 @@ title = "13 इदमद्य मया"
 अथ तत्र प्रवृत्तस्य व्यतिरेक-सञ्ज्ञा-संस्थावस्थित-योगिवल् लब्धालब्ध-कृताकृत-प्रत्यवेक्षणम् उच्यते -- **इदम् अद्येत्यादिना**।  
 एतेन पूर्वोक्त-चिन्ता-विषयानन्त्यम् अप्य् उदाहृतं भवति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+16.13
+
+इदं This wealth and others मया अद्य लब्धम् have been acquired by me only today. इमं मनोरथम् प्राप्स्ये I will also attain my desired goal. इदं धनं मे अस्ति This wealth is for me. इदमपि पुनः मे भविष्यति
+
+Whatever I am desiring now will also be acquired by me.
+
+</details>
 </details>
 
 **इदं** क्षेत्र-पुत्रादिकं सर्वं **मया** मत्-सामर्थ्येनैव **लब्धम्**, नादृष्टादिना।  
@@ -69,6 +79,16 @@ This land, sons etc., have I gained solely by my ability and not by the help of 
 सात्त्विकानाम् ईश्वराद्य्-अधीन-कृताकृत-प्रत्यवेक्षणा-व्यवच्छेदाय अहङ्कार-गर्भतया ऽपि तथा-विधानुसन्धानस्य भ्रान्ति-रूपत्वम् **मया** इत्य् अनेन सूच्यत इत्याह -- **मत्-सामर्थ्येनैवेति**।  
 एवकाराभिप्रेतं विवृणोति -- **नादृष्टादिनेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+इदं क्षेत्रपुत्रादिकं सर्वं मया - मत्सामर्थ्येन एव लब्धम्, - All these land, children and others – all these were obtained only by my capability and cleverness.
+
+न अदृष्टादिना, - And not due to adrushta and others.
+
+इदं क्षेत्रपुत्रादिकं सर्वं मया - मत्सामर्थ्येन एव लब्धम्, - When सात्विकाs attain such things, they know that it is due to ईश्वरानुग्रह for some सुकृत done earlier. That is not what is meant here. Hence it is explained in Bhashya as मत्सामर्थ्येनैव – only by my capability. There is no God or no one else who has any role in this they think.
+
+</details>
 </details>
 
 **इमं च मनोरथम्** अहम् एव **प्राप्स्ये**, नादृष्टादि-सहितः।  
@@ -84,6 +104,12 @@ I shall attain this desire also myself and not by good fortune or any other mean
 
 एवम् एवोत्तम-पुरुषाकृष्टाहं-शब्द-व्याख्यान-रूपे **अहम् एवेत्यादाव्** अप्य् अभिप्रायः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+इमं च मनोरथम् अहम् एव प्राप्स्ये, न अदृष्टादिसहितः, - This desire of mine also I will only attain and not t being assisted by adrushtaa and others.
+
+</details>
 </details>
 
 **इदं धनं** मत्-सामर्थ्येन लब्धं मे **अस्ति**;  
@@ -93,6 +119,16 @@ I shall attain this desire also myself and not by good fortune or any other mean
 <details><summary>आदिदेवानन्दः</summary>
 
 This wealth, gained solely by my ability, is with me.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+इदं धनं मत्सामर्थ्येन लब्धं मे अस्ति, इदम् अपि पुनः मे मत्सामर्थ्येन एव भविष्यति – This wealth also is mine being acquired solely by my own capability. This also again will be mine solely due to my own capability.
+
+It was told in previous sloka that they have firm resolve that the ultimate is only sensual pleasures as told – सहस्रभगसन्दर्शनात्मकश्च महानन्दलक्षणो मोक्षः - moksha is of great joy that one gets on seeing abundance of wealth. In this sloka, what will be the thinking of such a one told earlier with respect to wealth already acquired and not yet acquired.
+
+न अदृष्टादिना, इमं च मनोरथम् अहम् एव प्राप्स्ये, न अदृष्टादिसहितः, इदं धनं मत्सामर्थ्येन लब्धं मे अस्ति, इदम् अपि पुनः मे मत्सामर्थ्येन एव भविष्यति – They have in everything that अहंभाव – they reject Ishvara and think there is no greater power. Bhagavan says for any act five things are involved – अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् । विविधाश्च पृथक्चेष्टाः दैवं चैवात्र पञ्चमम् ।. The last one, daiva is most important. But those of aasura svabhaava do not recognize Ishvara is told in this sloka. How those of asura svabhavas think ishta praapti is through their own ability was told. shta praapti is through their own ability was told. Now what is their thinking with respect to अनिष्टनिवारण is going to be told.
+
 </details>
 </details>
 
@@ -119,176 +155,6 @@ And this also shall be mine through my own ability.
 This = Land, sons etc. They have all been acquired by me, i. e., by my own exertion; there is no other unseen cause therefor. And whatever be my heart's-desires manoratha), I shall be able to have them fulfilled by Myself; no other unseen Agent exists.
 
 'And this money that I have I have earned indeed, by my own single individual efforts. And I am going to have more of it too by my own effort.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P29]] 16.13
-
-इदमद्य  
-इदमद्य मया  
-मया  
-मया लब्धमिदं  
-लब्धमिदं  
-लब्धमिदं प्राप्स्ये  
-प्राप्स्ये  
-प्राप्स्ये मनोरथम्  
-मनोरथम्  
-मनोरथम् ।  
-इदमस्तीदमपि  
-इदमस्तीदमपि मेमेमेमे भविष्यति  
-भविष्यति  
-भविष्यति पुनर्धनम्  
-पुनर्धनम्  
-पुनर्धनम् ।।।।।।।। 13 ॥  
-13 ॥  
-इदं This wealth and others मया अद्य लब्धम् have been acquired by me only today. इमं मनोरथम् प्राप्स्ये  
-I will also attain my desired goal. इदं धनं मे अस्ति This wealth is for me. इदमपि पुन: मे भविष्यति  
-
-Whatever I am desiring now will also be acquired by me.
-
-इदंदंदंदं क्षेत्रपुत्रादिकं  
-क्षेत्रपुत्रादिकं  
-क्षेत्रपुत्रादिकं सर्वं  
-सर्वं  
-सर्वं मया  
-मया  
-मया - मत्सामर्थ्येन  
-मत्सामर्थ्येन  
-मत्सामर्थ्येन एव  
-एव  
-एव लब्धम्  
-लब्धम्  
-लब्धम्, , , , न अदृष्टादिना  
-अदृष्टादिना  
-अदृष्टादिना, , , , इमं  
-इमं  
-इमं च मनोरथम्  
-मनोरथम्  
-मनोरथम् अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव प्राप्स्ये  
-प्राप्स्ये  
-प्राप्स्ये, , , , न  
-अदृष्टादिसहितः  
-अदृष्टादिसहितः, , , , इदं  
-इदं  
-इदं धनं  
-धनं  
-धनं मत्सामर्थ्येन  
-मत्सामर्थ्येन  
-मत्सामर्थ्येन लब्धं  
-लब्धं  
-लब्धं मेमेमेमे अस्ति  
-अस्ति  
-अस्ति, , , , इदम्  
-इदम्  
-इदम् अपि  
-अपि  
-अपि पुनः  
-पुनः  
-पुनः मेमेमेमे मत्सामर्थ्येन  
-मत्सामर्थ्येन  
-मत्सामर्थ्येन एव  
-एव  
-एव भविष्यति  
-भविष्यति  
-भविष्यति ।  
-इदं  
-इदं क्षेत्रपुत्रादिकं  
-क्षेत्रपुत्रादिकं  
-क्षेत्रपुत्रादिकं सर्वं  
-सर्वं  
-सर्वं मया  
-मया  
-मया - मत्सामर्थ्येन  
-मत्सामर्थ्येन  
-मत्सामर्थ्येन एव  
-एव  
-एव लब्धम्  
-लब्धम्  
-लब्धम्, , , , - All these land, children and others  
-
-All these land, children and others All these land, children and others – all these were all these were obtained only by my capability and cleverness.
-
-न अदृष्टादिना  
-अदृष्टादिना  
-अदृष्टादिना, , , , - And not due to adrushta and others.  
-
-And not due to adrushta and others.
-
-इमं  
-इमं च मनोरथम्  
-मनोरथम्  
-मनोरथम् अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव प्राप्स्ये  
-प्राप्स्ये  
-प्राप्स्ये, , , , न अदृष्टादिसहितः  
-अदृष्टादिसहितः  
-अदृष्टादिसहितः, , , , - This desire of mine also I will only attain and no  
-
-This desire of mine also I will only attain and no This desire of mine also I will only attain and not t being assisted by adrushtaa and others.
-
-इदं  
-इदं धनं  
-धनं  
-धनं मत्सामर्थ्येन  
-मत्सामर्थ्येन  
-मत्सामर्थ्येन लब्धं  
-लब्धं  
-लब्धं मेमेमेमे अस्ति  
-अस्ति  
-अस्ति, , , , इदम्  
-इदम्  
-इदम् अपि  
-अपि  
-अपि पुनः  
-पुनः  
-पुनः मेमेमेमे मत्सामर्थ्येन  
-मत्सामर्थ्येन  
-मत्सामर्थ्येन एव  
-एव  
-एव भविष्यति  
-भविष्यति  
-भविष्यति – This wealth also is mine  
-
-This wealth also is mine being acquired solely by my own capability. This also again will be mine solely due to my own capability.
-
-Page 29 of 52 [[P30]] It was told in previous sloka that they have firm resolve that the ultimate is only sensual
-
-pleasures as told – सहस्रभगसन्दर्शनात्मकश्च  
-महानन्दलक्षणो मोक्ष: - moksha is of great joy that one gets  
-
-on seeing abundance of wealth. In this sloka, what will be the thinking of such a one told earlier with respect to wealth already acquired and not yet acquired.
-
-इदं क्षेत्रपुत्रादिकं सर्वं मया - मत्सामर्थ्येन एव लब्धम्, - When सात्विकाs attain such things, they know that it  
-is due to ईश्वरानुग्रह for some सुकृत done earlier. That is not what is meant here. Hence it is  
-explained in Bhashya as मत्सामर्थ्येनैव – only by my capability. There is no God or no one one else  
-
-who has any role in this they think.
-
-न अदृष्टादिना, इमं च मनोरथम् अहम् एव प्राप्स्ये, न अदृष्टादिसहितः, इदं धनं मत्सामर्थ्येन लब्धं मे अस्ति, इदम् अपि पुनः  
-मे मत्सामर्थ्येन एव भविष्यति – They have in everything that अहंभाव – they reject Ishvara and think  
-there is no greater power. Bhagavan says for any act five things are involved – अधिष्ठानं तथा कर्ता  
-करणं च पृथग्विधम् । विविधाश्च  
-पृथक्चेष्टा: दैवं चैवात्र पञ्चमम् ।. The last one, daiva is most important. But  
-
-those of aasura svabhaava do not recognize Ishvara is told in this sloka. How those of asura svabhavas think i How those of asura svabhavas think ishta praapti is through their own ability was told. shta praapti is through their own ability was told.
-
-shta praapti is through their own ability was told. Now Now what is their thinking with respect to
-
-what is their thinking with respect to अनिष्टनिवारण  
-अनिष्टनिवारण  
-अनिष्टनिवारण is going  
-
-is going is going to be told.
-
-to be told.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

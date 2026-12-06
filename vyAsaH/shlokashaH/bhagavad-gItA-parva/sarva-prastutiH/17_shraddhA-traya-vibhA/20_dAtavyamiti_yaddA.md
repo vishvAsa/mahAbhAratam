@@ -55,6 +55,20 @@ Gifts given without thought of return of favours and with the feelings, 'These g
 
 इत्यादिभिर् विवक्षितम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 17.20 17.20
+
+यत् दानं The daana which is दात मिति with the intent of only giving अनुपकारिणे देशे काले पात्रे च दीयते given to one who has not done any favour to us, and given in the right place and time, and to the deserving one तद्दानं सात्त्विकं स्मृतम् is said to be saatvika daana. फलाभिसन्धिरहितं दातव्य म् दातव्य म् इति देशे काले पात्रे च अनुपकारिणे यद् दानं दीयते तद् दानं सात्त्विकं स्मृतम्
+
+Without expecting any benefits, the daana which is given in the right place at the right time and to one who has not done any favours, such daana is said to be saatvika daana.
+
+फलाभिसन्धिरहितम् – While telling about राजसदान it is said फलमुद्दिश्य and so here it is understood that such daana is given without desire in svarga and such fruits. अनुपकारे – indicates absence of desire in fruits obtained here also – दृष्टफल. अनुपकारिणे – This itself includes सत्पात्र – one who deserves to be given. So the meaning can be extended as – even among सत्पात्रs one who has not done any favours is to be preferred. देशकाल – desha means Punya kshetras and kaala means parva kaalas – they are proper for daana.
+
+पात्रे च - One who deserves to be given –‘ न विद्यया केवलया जन्मना वापि पात्रताम् । यस्य व्रतमिमे चोक्ते तद्धि पात्रं प्रचक्षते’ (या.स्मृ.आ. 200). One whose conduct is good is a deserving person and not does not become deserving by mere education or birth it is said. Sloka
+
+</details>
 </details>
 </details>
 
@@ -63,83 +77,6 @@ Gifts given without thought of return of favours and with the feelings, 'These g
 'That is considered Sātvika-gift, which thus: 'it ought to be given,' is given, to one unable to return; (given) in place, in time, and to recipient, meet.'
 
 'The gift ought to be given,' as a duty, and not in expection of a reward. The gift is to be given to one who can render nothing back; in due place, at due time, and to a proper recipient. Such gift is said to be Sātvikam.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P35]] Sloka 17.20 17.20
-
-दात  
-मिति  
-दातव्य  
-मिति यद्दानम्  
-यद्दानम्  
-यद्दानम् दीयतेऽनुपकारिणे  
-दीयतेऽनुपकारिणे  
-दीयतेऽनुपकारिणे ।  
-देशे  
-देशे काले  
-काले  
-काले च पात्रे  
-पात्रे  
-पात्रे च तद्दानं  
-तद्दानं  
-तद्दानं सात्त्विकं  
-सात्त्विकं  
-सात्त्विकं स्मृतम्स्  
-मृतम्स्  
-मृतम् ।।।।।।।। 20 ॥  
-यत् दानं The daana which is दात  
-मिति with the intent of only giving अनुपकारिणे देशे काले पात्रे च दीयते  
-
-given to one who has not done any favour to us, and given in the right place and time, and to
-
-the deserving one तद्दानं सात्त्विकं स्मृतम् is said to be saatvika daana.  
-फलाभिसन्धिरहितं  
-फलाभिसन्धिरहितं दातव्य  
-म्  
-दातव्य  
-म् इति  
-इति  
-इति देशे  
-देशे  
-देशे काले  
-काले  
-काले पात्रे  
-पात्रे  
-पात्रे च अनुपकारिणे  
-अनुपकारिणे  
-अनुपकारिणे यद्  
-यद्  
-यद् दानं  
-दानं  
-दानं दीय  
-दीय  
-दीयतेतेतेते तद्  
-तद्  
-तद् दानं  
-दानं  
-दानं सात्त्विकं  
-सात्त्विकं  
-सात्त्विकं स्मृतम्स्  
-मृतम्स्  
-मृतम्  
-
-Without expecting any benefits, the daana which is given in the right place at the right time and to one who has not done any favours, such daana is said to be saatvika daana.
-
-फलाभिसन्धिरहितम् – While telling about राजसदान it is said फलमुद्दिश्य and so here it is understood  
-that such daana is given without desire in svarga and such fruits. अनुपकारे – indicates absence of  
-desire in fruits obtained here also – दृष्टफल.  
-अनुपकारिणे – This itself includes सत्पात्र – one who deserves to be given. So the meaning can be  
-extended as – even among सत्पात्रs one who has not done any favours is to be preferred.  
-देशकाल – desha means Punya kshetras and kaala means parva kaalas – they are proper for  
-
-daana.
-
-पात्रे च - One who deserves to be given –‘ न विद्यया केवलया जन्मना वापि पात्रताम् । यस्य व्रतमिमे चोक्ते  
-तद्धि पात्रं प्रचक्षते’ (या.स्मृ.आ. 200). One whose conduct is good is a deserving person and not does  
-
-not become deserving by mere education or birth it is said. Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

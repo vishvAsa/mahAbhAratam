@@ -53,6 +53,16 @@ title = "29 आश्चर्यवत्पश्यति"
 तद्-अधिकारि-दुर्लभत्वादि-कथनेन प्रशंसतीत्याह -- **एवम्** इति।  
 कतिपय-पद-विशेषितो ऽयम् अमौपनिषद एव "**आश्चर्यवद्**" इत्यादि-श्लोकः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवं शरीरात्मवादे अपि नास्ति शोकनिमित्तम् इति उक्त्वा शरीरातिरिक्त आ र्यस्वरूप आश्च आत्मनिाद्रष्टा वक्ता श्रोता श्रवणायत्तात्मनिश्चयः च दुर्लभ इत्याह
+
+–
+
+Having thus concluded the अन्वारुह्य वाद in the last three slokas starting with अथ चैनं नित्यजातं … till अ क्तादीनि भूतानि.., Lord Krishna starts to extol the wonderful nature of the Atman according to स्वसिद्धान्त and starts by telling how rare is the person who is an अधिकारि for such a ज्ञान in this world filled with the difficulties arising due to देहात्ममोह – wrong knowledge of thinking that body itself as the Atman.
+
+</details>
 </details>
 
 एवम् उक्त-स्वभावं स्वेतर-समस्त-वस्तु-विसजातीयतया **आश्चर्यवद्** अवस्थितम्  
@@ -81,6 +91,22 @@ Among innumerable beings, someone, who by great austerity has got rid of sins an
 
 इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आ र्यवत्पश्यति आश्च कि देनम् कश्चि आ र्यवद्वदति आश्च तथैव चान्यः ।  
+आ र्यवच्चैनमन्य आश्चः शृणोति श्रुत्वाऽप्येनं वेद न चैव कि त् कश्चि ॥ 29 ॥
+
+कि त् Some one who has done lots of good deeds, a bhaagyashaali आ र्यवत् एनं This Atman who is of a wonderful nature पश्यति sees him. तथैव In the same way अन्यः another punyashaali आ र्यवत् वदति tells,teaches about this Atman who is of wonderful nature. अन्यः Another punyashaali आ र्यवत् एनं शृणोति Listens to the teaching about such a wonderful Atman. श्रुत्वापि Inspite of having listened to such a teaching कि त् एनं नैव वेद च no one knew the real nature of this Atman.
+
+Deshika says that this sloka where Atman is qualified by several adjectives is as per what is established in the Upanishads.
+
+एवम् उक्तस्वभावं – This is the meaning of the word एनम् in mula sloka. वेतरसमस्तवस्तुविसजातीयतयास्वेतरसमस्तवस्तुविसजातीयतया आ र्यवद् आश्च अवस्थितम्
+- What was told earlier as अ क्तोऽयम् अचिन्त्योऽयम् etc which show that Atman belongs to a distinct class is told here by giving the reason as आ र्यत्व as स्वेतरसमस्तविसजातीयतया आ र्यवत् अवस्थितम्. आ र्यवत् अवस्थितम् also shows that the word आ र्यवत् is not a क्रियाविशेषण to पश्यति but it means one who exists having a wonderful nature. According to Bhashyakarar, the वैलक्षण्य of the Atman is to be told here and hence the meaning of the word आ र्यवत् is to be interpreted this way. (योऽयमात्मानं पश्यति स आ र्यतुल्यः etc. and दुर्बोधः आत्मा – as told in Shankara bhashya is not acceptable is shown by this explanation).
+
+अनन्तेषु जन्तुषु – the meaning of कि त् which means ‘some one’ is given as अनन्तेषु जन्तुषु. जन्तु means any being which is born including पशु etc. It is told that ज्ञानेन हीनः पशुभिः समानः - that is indicated here. महता तपसा क्षीणपाप उपचितपुण्यः कि त् कश्चि पश्यति – The gist (तात्पर्यार्थ) of the word कि त् is given as one who has done great तपस् and got rid of lot of पापs and one who has accumulated a lot of पुण्य as told ‘कषाये कर्मभिः पक्वे ततो ज्ञानं प्रवर्तते’. For getting ज्ञान, papas which are obstructing it have to be got rid of by various means such as tapas etc.
+
+</details>
 </details>
 
 तथा-विधः कश्चित् परस्मै **वदति**, एवं कश्चिद् एव **शृणोति**,
@@ -96,6 +122,16 @@ Such a one speaks of It to another. Thus, someone hears of It.
 
 अन्य-शब्दो ऽत्र पूर्वोत्तर-वाक्य-गत-कश्चिच्-छब्द-समानार्थः।  
 **परस्मै** इत्य् अर्थ-लब्धोक्तिः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तथाविधः कि त् कश्चि परस्मै वदति – The तात्पर्यार्थ of अन्यः is as given already – महता तपसा क्षीणपापः उपचितपुण्यः and this is indicated as तथाविधः. परस्मै – to tell others he should have known first.
+
+एवं कि द् कश्चि एव शृणोति
+
+– Same as before
+
 </details>
 </details>
 
@@ -113,6 +149,12 @@ And even after hearing of It, no one knows It exactly that It really exists.
 "श्रुत्वापि न वेद" इत्य् उक्ते व्याघात--शास्त्रानारम्भादि-दोषः स्याद् इत्याशङ्क्योक्तं -- **यथावद् अवस्थितं तत्त्वत** इति।  
 प्रामाणिक-समस्ताकार-युक्तम् अनारोपितेन प्रकारेणेत्य् अर्थः।  
 तत्त्व-वेदिनो ऽत्र दुर्लभत्व-मात्रे तात्पर्यम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+श्रुत्वा अपि एनं य़थावद् अवस्थितं तत्त्वतो न कि द् कश्चि वेद – If the meaning is simply given as श्रुत्वा अपि न वेद – then it would contradict the very starting of the shastra itself – if Atman cannot be known at all even by listening to the teachings, then what is the use of listening? So the meaning as per Bhashya is that it is not possible to know the real nature as it exists in totality. The complete nature of the Atman as per प्रमाणs without any superimposed (आरोपित) wrong qualities and in all its modes is very very difficult is the meaning. The तात्पर्य is the दुर्लभत्व of such a तत्त्ववेदि and not that Atman cannot be known at all – that is not the meaning here.
+
 </details>
 </details>
 
@@ -136,6 +178,22 @@ The term 'ca' (and) implies that even amongst the seers, the speakers and hearer
 अत्र देहातिरिक्तश् चेद् आत्मा, किं तथा नोपलभ्यते इति शङ्कापाकरणाय दुर्ज्ञानत्व-कथनम्।  
 "सर्वैर् ज्ञातुम् अशक्ये वा वस्तुनि किं त्वाम् एकम् उपालभे" इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+चकाराद् वक्तृश्रोतृषुद्रष्टृ वक्तृश्रोतृषु अपि तत्त्वतो दर्शनं तत्त्वतो वचनं तत्त्वतः श्रवणं दुर्लभम् इति उक्तं भवति –The word च indicates that among those who see, teach and hear, seeing the reality as it exists, teaching the reality as it exists, hearing the reality as it exists is very very rare is the meaning.
+
+shravaNalaabhopi mahaasukrutaphalamiti bhaava: kushalo vaktaa kushala: praaptaa cha durlabha: It is very difficult to find one who has realized that Atman is different and distinct from the body itself. That being the case, what to say of finding one who has actually seen the REAL nature of the Atman as it exists in all its wonderful nature? And, even if such a rare person is there, what to tell of such a person who can tell another the REAL nature as seen, all the रहस्यs as it exists in totality? And, even if such a very rare person is there, what to tell of one who can listen to such a teaching, that too in totality? There are so many views about Atmatatva – some say body itself is
+
+Atman, some say Atman is created from four elements – पृथिवि, अप्, तेजस्, and वायु, some say Atma is a flux and is क्षणिक and not नित्य, some others say Atma takes the size of the body in which it exists – in an elephant it has size of elephant, in an ant size of an ant etc. So it is not easy to know the real nature of Atma tatva is what is being told by Lord Krishna here. There is nothing in this world which is like it – it is स्वेतरसमस्तविसजातीय – such wonderful nature it has and that is why it is so very difficult to realize Atman.
+
+Here Krishna is praising Arjuna that Arjuna is such a श्रोता – one who has all the आत्मगुणs and बा गुणs – that is control of senses, doing वर्णाश्रमह्धर्मs and so one who has all बाान्तरसकलशिष्यगुणसम्पन्न as told ‘तस्मै स
+
+विद्वान् समुपन्नाय सम्यक् प्रशान्तचित्ताय शमान्विताय येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्मविद्याम्’ or ‘शान्तो दान्त उपरतः तितिक्षुः समाहितोभूत्वा आत्मान्येवात्मानं पश्यति सर्वमात्मानं पश्यति’ etc. That is why Yama praises Nachiketa as ‘त्वादृङ्नो भूयाः नचिकेतः प्रष्टा’. So the process for getting आत्मज्ञान् is – first श्रवण, then मनन because आत्मनिश्चय through मनन depends on श्रवण. Then one gets the योग्यता for वचन – telling/teaching another person. Even there, only by constant अभ्यास done for a long long time, one can teach यथावस्थित तत्त्व, then one has to do continuous meditation – निदिध्यासन which is तैलधारावदविच्छिन्नस्मृतिसन्ततिरूप - to get आत्मदर्शन. Then just like a person who has mastered the art of knowing all the qualities of a GEM by constant examination for a long time, the विशेषदर्शन happens by चिरनिरीक्षणसंस्कार. So, this is the order in which it happens.
+
+Here if one gets a doubt that if Atman is different and distinct from the body why do we not perceive that? To answer this doubt, it is told that we do not perceive it because it is extremely difficult to see that Atman is different and distinct and then to realize such an Atman of most wonderful nature in totality.
+
+</details>
 </details>
 </details>
 
@@ -146,285 +204,6 @@ The term 'ca' (and) implies that even amongst the seers, the speakers and hearer
 [^gov_v_2_29_1]: Cf. Śravaṇāyāpi bahubhir-yona labhyaḥ, śṛiṇvantopi bahavo yaṁ na vidyuh, āścharyo vaktā kuśalosya labdhā (Kat: Up. II-7). This Śruti-is with reference to Paramātma.
 
 Amongst innumerable beings, rarely is there one whose sins have become expunged by rigorous austerities, and who has so accumulated merit as to realize ātmā in its singularly distinct nature (as such) from all the rest of things, according to the description given above. Such a person talks about it to another. Another person similarly circumstanced gives it hearing and so on. But no one definitely understands the true nature of ātmā. The conjunctive particle cha used at the end of the verse is to cannote that even among the seers, talkers and hearers of ātmā, the definite seeing, the definite talking and the definite hearing, of what ātmā precisely is, is rare.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P11]] Sloka 29
-
-एवं  
-शरीरात्मवादे  
-अपि  
-नास्ति  
-शोकनिमित्तम्  
-इति  
-उक्त्वा  
-शरीरातिरिक्त  
-आ  
-र्यस्वरूप  
-आश्च  
-आत्मनि  
-ाद्रष्टाद्रष्टाद्रष्टा वक्ता  
-श्रोता  
-श्रवणायत्तात्मनिश्च  
-यः  
-च दुर्लभ  
-इत्याह  
-
-–
-
-Having thus concluded the अन्वारुह्य  
-वाद in the last three slokas starting  
-with अथ चैनं नित्यजातं … till अ  
-क्तादीनि भूतानि.., Lord Krishna starts to extol  
-the wonderful nature of the Atman according to स्वसिद्धान्त and starts by  
-telling how rare is the person who is an अधिकारि for such a ज्ञान in this  
-world filled with the difficulties arising due to देहात्ममोह – wrong  
-
-knowledge of thinking that body itself as the Atman.
-
-आ  
-र्यवत्पश्यति  
-आश्च  
-कि  
-देनम्  
-कश्चि  
-आ  
-र्यवद्वदति  
-आश्च  
-तथैव  
-चान्य  
-: ।  
-आ  
-र्यवच्चैनमन्य  
-आश्च  
-: शृणोति  
-श्रुत्वाऽप्येनं  
-वेद  
-न चैव  
-कि  
-त्  
-कश्चि  
-॥ 29 ॥  
-कि  
-त् Some one who has done lots of good deeds, a bhaagyashaali आ  
-र्यवत्  
-एनं This Atman who is of a wonderful nature पश्यति sees him. तथैव In the  
-same way अन्य: another punyashaali आ  
-र्यवत् वदति tells,teaches about this  
-Atman who is of wonderful nature. अन्य: Another punyashaali आ  
-र्यवत् एनं  
-शृणोति Listens to the teaching about such a wonderful Atman. श्रुत्वापि  
-Inspite of having listened to such a teaching कि  
-त् एनं नैव वेद च no one  
-
-knew the real nature of this Atman.
-
-Page 11 of 57 [[P12]] Deshika says that this sloka where Atman is qualified by several adjectives is as per what is established in the Upanishads.
-
-एवम्  
-उक्तस्वभावं  
-स्वेतरसमस्तवस्तुविसजातीयतयास्  
-वेतरसमस्तवस्तुविसजातीयतयास्  
-वेतरसमस्तवस्तुविसजातीयतया आ  
-र्यवद्  
-आश्च  
-अवस्थितम्  
-अनन्तेषु  
-जन्तुषु  
-महता  
-तपसा  
-क्षीणपाप  
-उपचितपुण्यः  
-कि  
-त्  
-कश्चि  
-पश्यति  
-। तथाविधः  
-कि  
-त्  
-कश्चि  
-परस्मै  
-वदति  
-। एवं  
-कि  
-द्  
-कश्चि  
-एव  
-शृणोति  
-। श्रुत्वा  
-अपि  
-एनं  
-य़थावद्  
-अवस्थितं  
-तत्त्वतो  
-न कि  
-द्  
-कश्चि  
-वेद  
-। चकाराद्  
-वक्तृश्रोतृषुद्रष्टृ  
-वक्तृश्रोतृषु अपि  
-तत्त्वतो  
-दर्शनं  
-तत्त्वतो  
-वचनं  
-तत्त्वतः  
-श्रवणं  
-दुर्लभम्  
-इति  
-उक्तं  
-भवति  
-।  
-एवम्  
-उक्तस्वभावं  
-– This is the meaning of the word एनम् in mula sloka.  
-वेतरसमस्तवस्तुविसजातीयतयास्  
-वेतरसमस्तवस्तुविसजातीयतया आ  
-र्यवद्  
-आश्च  
-अवस्थितम्  
-- What was told earlier as अ  
-क्तोऽयम्  
-अचिन्त्योऽयम् etc which show that Atman belongs to a distinct class is told  
-here by giving the reason as आ  
-र्यत्व as स्वेतरसमस्तविसजातीयतया आ  
-र्यवत् अवस्थितम्.  
-आ  
-र्यवत् अवस्थितम् also shows that the word आ  
-र्यवत् is not a क्रियाविशेषण to  
-पश्यति but it means one who exists having a wonderful nature. According  
-to Bhashyakarar, the वैलक्षण्य of the Atman is to be told here and hence  
-the meaning of the word आ  
-र्यवत् is to be interpreted this way.  
-(योऽयमात्मानं पश्यति स आ  
-र्यतुल्य: etc. and दुर्बोध: आत्मा – as told in Shankara  
-
-bhashya is not acceptable is shown by this explanation).
-
-अनन्ते  
-अनन्तेषुषुषुषु जन्तुषु  
-– the meaning of कि  
-त् which means ‘some one’ is given as अनन्तेषु  
-जन्तुषु. जन्तु means any being which is born including पशु etc. It is told  
-that ज्ञानेन हीन: पशुभि: समान: - that is indicated here.  
-महता  
-तपसा  
-क्षीणपाप  
-उपचितपुण्यः  
-कि  
-त्  
-कश्चि  
-पश्यति  
-– The gist (तात्पर्यार्थ) of the word कि  
-त् is  
-given as one who has done great तपस् and got rid of lot of पापs and one  
-who has accumulated a lot of पुण्य as told ‘कषाये कर्मभि: पक्वे ततो ज्ञानं प्रवर्तते’.  
-For getting ज्ञान, papas which are obstructing it have to be got rid of  
-
-by various means such as tapas etc.
-
-तथाविधः  
-कि  
-त्  
-कश्चि  
-परस्मै  
-वदति  
-– The तात्पर्यार्थ of अन्य: is as given already – महता तपसा  
-क्षीणपाप: उपचितपुण्य: and this is indicated as तथाविध:. परस्मै – to tell others  
-
-he should have known first.
-
-एवं  
-कि  
-द्  
-कश्चि  
-एव  
-शृणोति  
-
-– Same as before Page 12 of 57
-
-[[P13]] श्रुत्वा  
-अपि  
-एनं  
-य़थावद्  
-अवस्थितं  
-तत्त्वतो  
-न कि  
-द्  
-कश्चि  
-वेद  
-– If the meaning is simply given as श्रुत्वा  
-अपि न वेद – then it would contradict the very starting of the shastra  
-
-itself – if Atman cannot be known at all even by listening to the teachings, then what is the use of listening ? So the meaning as per Bhashya is that it is not possible to know the real nature as it
-
-exists in totality. The complete nature of the Atman as per प्रमाणs  
-without any superimposed (आरोपित) wrong qualities and in all its modes  
-is very very difficult is the meaning. The तात्पर्य is the दुर्लभत्व of such a  
-तत्त्ववेदि and not that Atman cannot be known at all – that is not the  
-
-meaning here.
-
-चकाराद्  
-वक्तृश्रोतृषुद्रष्टृ  
-वक्तृश्रोतृषु अपि  
-तत्त्वतो  
-दर्शनं  
-तत्त्वतो  
-वचनं  
-तत्त्वतः  
-श्रवणं  
-दुर्लभम्  
-इति  
-उक्तं  
-भवति  
-–The word च  
-
-indicates that among those who see, teach and hear, seeing the reality as it exists, teaching the reality as it exists, hearing the reality as it exists is very very rare is the meaning.
-
-shravaNalaabhopi mahaasukrutaphalamiti bhaava: kushalo vaktaa kushala: praaptaa cha durlabha: It is very difficult to find one who has realized that Atman is different and distinct from the body itself. That being the case, what to say of finding one who has actually seen the REAL nature of the Atman as it exists in all its wonderful nature? And, even if such a rare person is there, what to tell of such a person who can tell
-
-another the REAL nature as seen, all the रहस्यs as it exists in  
-
-totality? And, even if such a very rare person is there, what to tell of one who can listen to such a teaching, that too in totality? There are so many views about Atmatatva – some say body itself is
-
-Atman, some say Atman is created from four elements – पृथिवि, अप्, तेजस्,  
-and वायु, some say Atma is a flux and is क्षणिक and not नित्य, some others  
-
-say Atma takes the size of the body in which it exists – in an elephant it has size of elephant, in an ant size of an ant etc. So it is not easy to know the real nature of Atma tatva is what is being told by Lord Krishna here. There is nothing in this world which is
-
-like it – it is स्वेतरसमस्तविसजातीय – such wonderful nature it has and that  
-
-is why it is so very difficult to realize Atman.
-
-Here Krishna is praising Arjuna that Arjuna is such a श्रोता – one who  
-has all the आत्मगुणs and बा  
-गुणs – that is control of senses, doing  
-वर्णाश्रमह्धर्मs and so one who has all बा  
-ान्तरसकलशिष्यगुणसम्पन्न as told ‘तस्मै स  
-
-Page 13 of 57
-
-[[P14]] विद्वान् समुपन्नाय सम्यक् प्रशान्तचित्ताय शमान्विताय येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्मविद्याम्’  
-or ‘शान्तो दान्त उपरत: तितिक्षु: समाहितोभूत्वा आत्मान्येवात्मानं पश्यति सर्वमात्मानं पश्यति’ etc.  
-That is why Yama praises Nachiketa as ‘त्वादृङ्नो भूया: नचिकेत: प्रष्टा’.  
-So the process for getting आत्मज्ञान् is – first श्रवण, then मनन because  
-आत्मनिश्च  
-य through मनन depends on श्रवण. Then one gets the योग्यता for वचन –  
-telling/teaching another person. Even there, only by constant अभ्यास  
-done for a long long time, one can teach यथावस्थित तत्त्व, then one has to  
-do continuous meditation – निदिध्यासन which is तैलधारावदविच्छिन्नस्  
-मृतिसन्ततिरूप - to  
-get आत्मदर्शन. Then just like a person who has mastered the art of  
-
-knowing all the qualities of a GEM by constant examination for a long
-
-time, the विशेषदर्शन happens by चिरनिरीक्षणसंस्कार. So, this is the order in  
-
-which it happens.
-
-Here if one gets a doubt that if Atman is different and distinct from the body why do we not perceive that? To answer this doubt, it is told that we do not perceive it because it is extremely difficult to see that Atman is different and distinct and then to realize such an Atman of most wonderful nature in totality.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

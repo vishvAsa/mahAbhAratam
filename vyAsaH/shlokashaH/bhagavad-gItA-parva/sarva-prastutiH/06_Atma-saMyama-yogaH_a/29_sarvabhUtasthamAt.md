@@ -85,6 +85,34 @@ One whose mind is fixed in Yoga has the experience of the sameness of the nature
 आत्म-शब्दस्यात्रात्म-सामान्य-विषयत्व--परमात्म-विषयत्व-व्यावर्तनेन  
 स्व-पर्यायत्व-द्योतनाय **स्वात्म**-शब्दः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अथ योगविपाकदशा चतुष्प्रकारा उच्यते –
+
+Now the four stages in which meditation attains fruition is going to be told. Bhashyakarar gives unique explanation doing excellent समन्वय with the शास्त्रार्थs as found in all
+
+प्रमाणs. Known for his synthetic approach, this interpretation of Bhashyakarar is a great contribution to understanding the Bhagavad Gita.
+
+Here Bhashyakarar establishes four modes of attainment of the Vision of the Individual Self.
+
+जीवात्मसाक्षात्कार which is a necessary pre-requisite to परमात्मसाक्षात्कार is very different from the vision of the Lord. The Individual Self does not have a form which can be seen just like the Supreme Self who has a divine auspicious form – दिव्य मङ्गलविग्रह दिव्य मङ्गलविग्रह. So the vision of the Self is of. So the vision of the Self is of the nature of समदर्शन or साम्ययोग which is explained in great detail in the first six chapters. It is said as ब्रह्मसंस्पर्शम्ब्र ह्मसंस्पर्शम् which is आत्मानुभव and that has to be attained through ध्यान or meditation with pure mind. The mind becomes pure when he meditates on the divine form of the Lord and with
+
+प्राणायाम, आसन, प्रत्याहार etc he does आत्मचिन्तन and gets सुखेन ब्रह्मसंस्पर्शम्ब्र ह्मसंस्पर्शम् – without effort gains the experience of the Self.
+
+The final state of that vision is attained in four successive modes as taught here by Lord Krishna. The first stage is when the Self realizes similarity in the essential nature with all Individual Selves – आत्म-आत्म साम्य as the nature of all individual selves is pure consciousness all are ज्ञानस्वरूपs. The next stage is when the meditator realizes that the natur s. The next stage is when the meditator realizes that the nature of Individual Selves e of Individual Selves devoid of the defects of the nature of virtues and sins ( devoid of the defects of the nature of virtues and sins (पुण्य-पाप रूप दोष), is similar to even that of), is similar to even that of the Supreme Self in the aspect of being consciousness – आत्म-परमात्मसाम्य. The next stage is. The next stage is when the Self realizes that All Selves being modes of Supreme Self ( es being modes of Supreme Self ( es being modes of Supreme Self (परमात्मप्रकारs), they are similar in that they are all one with Supreme as HIS mode. Paramatman being the अन्तर्यामि in all, all are HIS prakara and in that aspect all are equal. The fourth stage is when the Self realises that the joy and sorrows are not connected to the nature of the Selves in the state of at the joy and sorrows are not connected to the nature of the Selves in the state of being dissociated with matter known as असम्बन्धसाम्य or analogy of non-relation. When a meditator on the nature of the Individual Self realizes this state he is said to have attained the ve attained the vision of the Self or आत्मसाक्षात्कार. This realization is not in mere words but in practice. Having. This realization is not in mere words but in practice. Having known these truths from the Shastras through a preceptor and then doing continuous, conscious, concentrated ‘chintana’ or contemplation on these truths, one starts to realize the same all the time. Then realizing the nature of the Self as subservient to the Supreme etc., he proceeds further to attain the vision of the Lord with utmost devotion. These aspects of self realization are explained in detail in the next four slokas. Swamy Deshika summarises these stages in four words thus – Jnaanaikaakaaratayaa, nirdoshatayaa, brahma-tadgunasambandhena itara-asambandhena. We can now take up the slokas and bhashya for study for the same.
+
+योगयुक्तात्मा One for whom meditation has matured sees आत्मानं सर्वभूतस्थं his own Self as similar to selves in all sentients सर्वभूतानि all sentients च आत्मनि as though existing in Self सर्वत्र समदर्शनः ईक्षते and so sees all sentients as equal being of the form consciousness. A yogi for whom yoga has attained fruition sees hisown self as existing in all and all selves as present in him and so sees all sentients as similar or equal being of the nature of consciousness. स् वात्मनःस्वात्मनः परेषां च भूतानां प्रकृतिवियुक्तस्वरूपाणां ज्ञानैकाकारतया साम्याद् – The essential nature of his own Self and other selves when dissociated from matter is of the same form of consciousness and so has similarity, as similarity,
+
+योगयुक्तात्मा प्रकृतिवियुक्तेषु आत्मसु सर्वत्र ज्ञानैकाकारतया समदर्शनः – One who has realized the nature of the Self in योगसमाधि is योगयुक्तात्मा and this leads to समदर्शित्व.
+
+सर्वभूतस्थं स्वात्मानं सर्वभूतानि च स्वात्मनि ईक्षते - सर्वभूतसमानाकारं स्वात्मानं स्वात्मसमानाकाराणि च सर्वभूतानि पश्यति इत्यर्थः - The word आत्म in सर्वभूतस्थम् आत्मानम् does not talk of mere Self or Supreme Self. This is addressing one’s own Self. This is indicated in Bhashya as स्वात्मानम् and स्वात्मनि. A doubt may arise here – how is the relation of आधाराधेय – supporter and supported – applicable to the Individual Self? The Self being atomic how can he be existing in all sentients? And, how can several sentients present in different places be present in the Self who is just located in one particular place? So should not the word आत्मा be taken to mean Paramatman? This is answered in Bhashya as सर्वभूतसमानाकारम्. एकस्मिन् आत्मनि दृष्टे सर्वस्य आत्मवस्तुनः तत्साम्यात् सर्वम् आत्मवस्तु दृष्टं भवति इत्यर्थः – Another doubt can be
+
+– how can one who is just engaged in the contemplation of one’s own Self realize the similarity with all other Selves? That is answered here as एकस्मिन् आत्मनिइ दृष्टे – it is like the स्थालीपुलाकन्याय
+
+– When there are innumerable members belonging to the same class, if one is known, all will be known just as if one grain of rice is checked to see if it is cooked, one can know that all are cooked.
+
+</details>
 </details>
 
 सर्व-भूत-समानाकारं स्वात्मानं स्वात्म-समानाकाराणि च सर्व-भूतानि पश्यतीत्य् अर्थः।
@@ -122,6 +150,16 @@ When one self is visualised, all selves become visulaised, because of the simila
 एक-जातीयेषु पदार्थेष्व् एक-व्यक्ति-दर्शनेनैव  
 स्थाली-पुलाक-न्यायात् तज्-जातीयं सर्वम् अपि तथात्वेनानुसंहितं हि भवतीति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+वैषम्यस्य चप्रकृतिगतत्वाद् - the differences are due to matter or prakruti
+
+योगयुक्तात्मा प्रकृतिवियुक्तेषु आत्मसु सर्वत्र ज्ञानैकाकारतया समदर्शनः – so one who has acquired the knowledge of the essential nature of the Self through meditation sees all sentients as similar in the aspect of their nature being of the form of consciousness alone
+
+सर्वभूतस्थं स्वात्मानं सर्वभूतानि च स्वात्मनि ईक्षते - सर्वभूतसमानाकारं स्वात्मानं स्वात्मसमानाकाराणि च सर्वभूतानि पश्यति इत्यर्थः – He sees his Self in all sentients and sees all sentients in himself ll sentients and sees all sentients in himself – meaning, he sees his Self as being of the same nature of consciousness as those in all embodied souls and also the selves in all sentients as being of the same nature of consciousness as his own Self.
+
+</details>
 </details>
 
 "सर्वत्र सम-दर्शनः" इति वचनात्,
@@ -154,6 +192,22 @@ This is supported by the statements: 'He sees sameness everywhere' (6.29). The s
 प्राग् अपि "विद्या-विनय..." (5।18) इत्यादौ साम्य-मात्रम् एवोक्तम्।  
 अतो ऽत्र जीवानां परस्पर-साम्यम् एव विवक्षितम् इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एकस्मिन् आत्मनि दृष्टे सर्वस्य आत्मवस्तुनः तत्साम्यात् सर्वम् आत्मवस्तु दृष्टं भवति इत्यर्थः – That means when the nature of one Self is known, the nature of all Selves would be known due to the fact all being similar in nature.
+
+’ (
+
+’ (याज्ञ) इति वच वचनात् 'योऽयं योगस्त्वया प्रोक्तः साम्येन' (गीता 6।33) इत्यनुभाषणाच्च 'निर्दोषं हि समं ब्र ह्मब्र ह्म' (गीता 5।19) इति वचनाच्च – This is true as it is told in Yoga Yajnyavalkyasmruti as ‘he sees similarity in all’ and also retold in the 33 rd sloka as ‘Hey Madhusudan sloka as ‘Hey Madhusudana, the slayer of Madhu, this a, the slayer of Madhu, this Yoga which you told based on similarity’ and also as told ‘The individual selves are equal when freed from the defect of association with matter’ (5-19). 19).
+
+The process of practicing Yoga was taught. It was also told that one has to meditate on the Self till the bliss of the vision of the Self is attained as per ‘आत्मलाभसुखं यावत् तावत् ध्यानमुदाहृतम्’. Now the four modes of the state of perfection of समदर्शित्वयोग or the Yoga which gives the knowledge of perceiving all selves as equal in their essential nature. The essential nature of individual selves is similar while the differences or inequalities in their modes are due to the limiting adjunct or उपाधि. स् वात्मनः परेषां च भूतानां प्रकृतिवियुक्तस्वरूपाणां ज्ञानैकाकारतया साम्याद् वैषम्यस्य चप्रकृतिगतत्वाद् – The word सर्वभूतस्थम् here though indicates the sentient qualified by अचित्, it is about the चेतनांश – the Self who is a sentient.
+
+‘सर्वत्र समदर्शनः’ (याज्ञ) इति वचनात् 'योऽयं योगस्त्वया प्रोक्तः साम्येन' (गीता 6।33) इत्यनुभाषणाच्च 'निर्दोषं हि समं ब्र ह्म' (गीता 5।19) इति वचनाच्च – To show that the words सर्वभूतस्थम् etc are meaning साम्य or similarity only, several references from this same text are given both from previous sections and later sections.
+
+सर्वत्र समदर्शनः - This indicates perception of mutual similarity – परस्पर साम्यदर्शन. Because this is जीवात्मयोगप्रकरण – meditation of the Individual Self, contemplation on the Supreme that is परमात्मानुसन्धान is not taught here. Even meditating on Paramatman which is needed for जीवात्मयोग is not told here because this is about the differences in the states of समाधि. Meditating on the divine auspicious form of Lord was told as उपकरण or an accessory. Here what is taught is the state of समाधि. Even in the sloka विद्याविनयसंपन्ने only साम्य or similarity was told. Hence there is no scope for ऐक्य as it is clearly told as समदर्शनः and so mutual similarity of Individual Selves only is intended here.
+
+</details>
 </details>
 </details>
 
@@ -178,397 +232,6 @@ The conclusion is that all ātmas being of one essential nature, when one ātma'
 This sameness was what was again alluded to in:—nirdoṣhaṁ &c):—'Verily is brahma (ātma) stainless and the same'[^gov_6_29_1] (V-19).
 
 [^gov_6_29_1]: Cp. 'Yastu sarvāṇi bhūtāni ātma-ny-ev-ānupaśyati &c.' (Īṣa: Upᵒ: 6).
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P40]] Sloka 29
-
-अथ  
-अथ योगविपाकदशा  
-योगविपाकदशा  
-योगविपाकदशा चतुष्प्रकारा  
-चतुष्प्रकारा  
-चतुष्प्रकारा उच्यते  
-उच्यते  
-उच्यते –  
-
-Now the four stages in which meditation attains fruition is going to be told. Bhashyakarar gives unique explanation doing excellent
-
-Bhashyakarar gives unique explanation doing excellent समन्वय  
-समन्वय  
-समन्वय with the  
-
-with the
-
-with the शास्त्रार्थ  
-शास्त्रार्थ  
-शास्त्रार्थs as found in all  
-
-s as found in all
-
-प्रमाण  
-प्रमाणs. Known for his synthetic approach,  
-
-s. Known for his synthetic approach, s. Known for his synthetic approach, this interpretation of Bhashyakarar is a great this interpretation of Bhashyakarar is a great contribution to understanding the Bhagavad Gita.
-
-Here Bhashyakarar establishes four modes of attainment of the Vision of the Individual Self.
-
-जीवात्मसाक्षात्कार  
-जीवात्मसाक्षात्कार which is a necessary pre  
-
-which is a necessary pre which is a necessary pre-requisite to requisite to
-
-requisite to परमात्मसा  
-परमात्मसा  
-परमात्मसाक्षात्कार  
-क्षात्कार  
-क्षात्कार is very different from the  
-
-is very different from the vision of the Lord. The Individual Self does not have a form which can be seen just like the Supreme Self who has a divine auspicious form
-
-Supreme Self who has a divine auspicious form – दिव्य  
-मङ्गलविग्रह  
-दिव्य  
-मङ्गलविग्रह. So the vision of the Self is of  
-
-. So the vision of the Self is of the nature of
-
-the nature of समदर्शन  
-समदर्शन  
-समदर्शन or  
-
-or
-
-or साम्य  
-साम्य  
-साम्ययोग  
-योग  
-योग which is explained in great detail in the first six chapters. It is  
-
-which is explained in great detail in the first six chapters. It is said as
-
-said as ब्रह्मसंस्पर्शम्ब्र  
-ह्मसंस्पर्शम्ब्र  
-ह्मसंस्पर्शम् which is  
-
-which is
-
-which is आत्मानुभव  
-आत्मानुभव  
-आत्मानुभव and that has to be attained through  
-
-and that has to be attained through
-
-and that has to be attained through ध्यान  
-ध्यान  
-ध्यान or meditation with  
-
-or meditation with pure mind. The mind becomes pure when he meditates on the divine form of the pure mind. The mind becomes pure when he meditates on the divine form of the Lord and with Lord and with
-
-प्राणायाम  
-प्राणायाम, , , , आसन  
-आसन  
-आसन, , , , प्रत्याहार  
-प्रत्याहार  
-प्रत्याहार etc he does  
-
-etc he does
-
-etc he does आत्मचिन्तन  
-आत्मचिन्तन  
-आत्मचिन्तन and gets  
-
-and gets
-
-and gets सुखेन  
-सुखेन  
-सुखेन ब्रह्मसंस्पर्शम्ब्र  
-ह्मसंस्पर्शम्ब्र  
-ह्मसंस्पर्शम् – without effort gains the  
-
-without effort gains the experience of the Self.
-
-The final state of that vision is attained in four successive modes as taught here by Lord Krishna. The first Krishna. The first stage is when the Self realizes similarity in the essential nature with all stage is when the Self realizes similarity in the essential nature with all Individual Selves
-
-Individual Selves – आत्म  
-आत्म  
-आत्म-आत्म  
-आत्म  
-आत्म साम्य  
-साम्य  
-साम्य as the nature of all individual selves is pure consciousness all  
-
-as the nature of all individual selves is pure consciousness all are
-
-are ज्ञानस्वरूप  
-ज्ञानस्वरूप  
-ज्ञानस्वरूपs. The next stage is when the meditator realizes that the natur  
-
-s. The next stage is when the meditator realizes that the natur s. The next stage is when the meditator realizes that the nature of Individual Selves e of Individual Selves devoid of the defects of the nature of virtues and sins (
-
-devoid of the defects of the nature of virtues and sins (पुण्य  
-पुण्य  
-पुण्य-पाप  
-पाप  
-पाप रूप  
-रूप  
-रूप दोष  
-दोष  
-दोष), is similar to even that of  
-
-), is similar to even that of the Supreme Self in the aspect of being consciousness
-
-the Supreme Self in the aspect of being consciousness – आत्म  
-आत्म  
-आत्म-परमात्मसाम्य  
-परमात्मसाम्य  
-परमात्मसाम्य. The next stage is  
-
-. The next stage is when the Self realizes that All Selv when the Self realizes that All Selves being modes of Supreme Self ( es being modes of Supreme Self (
-
-es being modes of Supreme Self (परमात्मप्रकार  
-परमात्मप्रकार  
-परमात्मप्रकारs), they are  
-
-s), they are similar in that they are all one with Supreme as HIS mode. Paramatman being the
-
-similar in that they are all one with Supreme as HIS mode. Paramatman being the अन्तर्यामि  
-अन्तर्यामि  
-अन्तर्यामि in  
-
-in Page 40 of 78 [[P41]] all, all are HIS prakara and in that aspect all are equal. The fourth stage is when the Self realises th realises that the joy and sorrows are not connected to the nature of the Selves in the state of at the joy and sorrows are not connected to the nature of the Selves in the state of being dissociated with matter known as
-
-being dissociated with matter known as असम्बन्धसाम्य  
-असम्बन्धसाम्य  
-असम्बन्धसाम्य or analogy of non  
-
-or analogy of non or analogy of non-relation. When a relation. When a meditator on the nature of the Individual Self realizes this state he is said to ha meditator on the nature of the Individual Self realizes this state he is said to have attained the ve attained the vision of the Self or
-
-vision of the Self or आत्मसाक्षात्कार  
-आत्मसाक्षात्कार  
-आत्मसाक्षात्कार. This realization is not in mere words but in practice. Having  
-
-. This realization is not in mere words but in practice. Having known these truths from the Shastras through a preceptor and then doing continuous, conscious, concentrated ‘chintana’ or contemplation on conscious, concentrated ‘chintana’ or contemplation on these truths, one starts to realize the these truths, one starts to realize the same all the time. Then realizing the nature of the Self as subservient to the Supreme etc., he proceeds further to attain the vision of the Lord with utmost devotion. These aspects of self realization are explained realization are explained in detail in the next four slokas. Swamy Deshika summarises these in detail in the next four slokas. Swamy Deshika summarises these stages in four words thus stages in four words thus – Jnaanaikaakaaratayaa, nirdoshatayaa, brahma Jnaanaikaakaaratayaa, nirdoshatayaa, brahma Jnaanaikaakaaratayaa, nirdoshatayaa, brahma-tadguna tadguna tadgunasambandhena itara sambandhena itara-asambandhena. We can now take up the slokas and bhashya for study for asambandhena. We can now take up the slokas and bhashya for study for the same.
-
-सर्वभूतस्थमात्मानं  
-सर्वभूतस्थमात्मानं सर्वभूतानि  
-सर्वभूतानि  
-सर्वभूतानि चात्मनि  
-चात्मनि  
-चात्मनि ।  
-ईक्षते  
-ईक्षते योगयुक्तात्मा  
-योगयुक्तात्मा  
-योगयुक्तात्मा सर्वत्र  
-सर्वत्र  
-सर्वत्र समदर्शनः  
-समदर्शनः  
-समदर्शनः ।।।।।।।। 29 ॥  
-29 ॥  
-योगयुक्तात्मा One for whom meditation has matured sees आत्मानं सर्वभूतस्थं his own Self as similar to  
-selves in all sentients सर्वभूतानि all sentients च आत्मनि as though existing in Self सर्वत्र समदर्शन: ईक्षते  
-
-and so sees all sentients as equal being of the form consciousness. A yogi for whom yoga has attained fruition sees hisown self as existing in all and all selves as present in him and so sees all sentients as similar or equal being of the nature of
-
-consciousness. स्  
-वात्मनःस्  
-वात्मनः परेषां  
-परेषां  
-परेषां च भूतानां  
-भूतानां  
-भूतानां प्रकृतिवियुक्तस्वरूपाणां  
-प्रकृतिवियुक्तस्वरूपाणां  
-प्रकृतिवियुक्तस्वरूपाणां ज्ञानैकाकारतया  
-ज्ञानैकाकारतया  
-ज्ञानैकाकारतया साम्याद्  
-साम्याद्  
-साम्याद् – The essential nature of his own  
-
-The essential nature of his own Self and other selves when dissociated from matter is of the same form of consciousness and so h so has similarity, as similarity,
-
-वैषम्यस्य  
-वैषम्यस्य चप्रकृतिगतत्वाद्  
-चप्रकृतिगतत्वाद्  
-चप्रकृतिगतत्वाद् - the differences are due to matter or prakruti  
-
-the differences are due to matter or prakruti Page 41 of 78
-
-[[P42]] योगयुक्तात्मा  
-योगयुक्तात्मा प्रकृतिवियुक्तेषु  
-प्रकृतिवियुक्तेषु  
-प्रकृतिवियुक्तेषु आत्मसु  
-आत्मसु  
-आत्मसु सर्वत्र  
-सर्वत्र  
-सर्वत्र ज्ञानैकाकारतया  
-ज्ञानैकाकारतया  
-ज्ञानैकाकारतया समदर्शनः  
-समदर्शनः  
-समदर्शनः – so one who has acquired the  
-
-so one who has acquired the knowledge of the essential nature of the Self through meditation knowledge of the essential nature of the Self through meditation sees all sentients as similar in sees all sentients as similar in the aspect of their nature being of the form of consciousness alone
-
-सर्वभूतस्थं  
-सर्वभूतस्थं स्वात्मानंस्  
-वात्मानंस्  
-वात्मानं सर्वभूतानि  
-सर्वभूतानि  
-सर्वभूतानि च स्वात्मनिस्  
-वात्मनिस्  
-वात्मनि ईक्षते  
-ईक्षते  
-ईक्षते - सर्वभूतसमानाकारं  
-सर्वभूतसमानाकारं  
-सर्वभूतसमानाकारं स्वात्मानंस्  
-वात्मानंस्  
-वात्मानं स्वात्मसमानाकाराणिस्  
-वात्मसमानाकाराणिस्  
-वात्मसमानाकाराणि च सर्वभूतानि  
-सर्वभूतानि  
-पश्यति  
-पश्यति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – He sees his Self in a  
-
-He sees his Self in a He sees his Self in all sentients and sees all sentients in himself ll sentients and sees all sentients in himself ll sentients and sees all sentients in himself – meaning, he meaning, he sees his Self as being of the same nature of consciousness as those in all embodied souls and also the selves in all sentients as being of the same nature of consciousness as his own Self.
-
-एकस्मि  
-एकस्मिन्न्न्न् आत्मनि  
-आत्मनि  
-आत्मनि दृष्टेदृष्टेदृष्टेदृष्टे सर्वस्य  
-सर्वस्य  
-सर्वस्य आत्मवस्तुनः  
-आत्मवस्तुनः  
-आत्मवस्तुनः तत्साम्यात्  
-तत्साम्यात्  
-तत्साम्यात् सर्वम्  
-सर्वम्  
-सर्वम् आत्मवस्तु  
-आत्मवस्तु  
-आत्मवस्तु दृष्टंदृष्टंदृष्टंदृष्टं भवति  
-भवति  
-भवति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – That means when the  
-
-That means when the nature of one Self is known, the nature of all Selves would be known due to the fact all being similar in nature.
-
-‘सर्वत्र  
-सर्वत्र  
-सर्वत्र समदर्शनः  
-समदर्शनः  
-समदर्शनः’ (  
-
-’ (
-
-’ (याज्ञ  
-याज्ञ  
-याज्ञ) ) ) ) इति  
-इति  
-इति वच  
-वच  
-वचनात्  
-नात्  
-नात् 'योऽयं  
-योऽयं  
-योऽयं योगस्त्वया  
-योगस्त्वया  
-योगस्त्वया प्रोक्तः  
-प्रोक्तः  
-प्रोक्तः साम्येन  
-साम्येन  
-साम्येन' (  
-
-' (' (
-
-' (गीता  
-गीता  
-गीता 6।33)  
-
-33)
-
-33) इत्यनुभाषणाच्च  
-इत्यनुभाषणाच्च  
-इत्यनुभाषणाच्च 'निर्दोषं  
-निर्दोषं  
-निर्दोषं हि  
-हि  
-हि समं  
-समं  
-समं ब्र  
-ह्मब्र  
-ह्म' (  
-
-' (' (
-
-' (गीता  
-गीता  
-गीता 5।19)  
-
-19)
-
-19) इति  
-इति  
-इति वचनाच्च  
-वचनाच्च  
-वचनाच्च – This is true as it is told in Yoga Yajnyavalkyasmruti as ‘he sees  
-
-This is true as it is told in Yoga Yajnyavalkyasmruti as ‘he sees similarity in all’ and also retold in the 33 rd sloka as ‘Hey Madhusudan sloka as ‘Hey Madhusudan sloka as ‘Hey Madhusudana, the slayer of Madhu, this a, the slayer of Madhu, this Yoga which you told based on similarity’ and also as told ‘The individual selves are equal when freed from the defect of association with matter’ (5 freed from the defect of association with matter’ (5-19).
-
-19).
-
-The process of practicing Yoga was taught. It was also told that one has to meditate on the Self
-
-till the bliss of the vision of the Self is attained as per ‘आत्मलाभसुखं यावत् तावत् ध्यानमुदाहृतम्’. Now  
-the four modes of the state of perfection of समदर्शित्वयोग or the Yoga which gives the knowledge  
-
-of perceiving all selves as equal in their essential nature. The essential nature of individual selves is similar while the differences or inequalities in their
-
-modes are due to the limiting adjunct or उपाधि. स्  
-वात्मनः परेषां च भूतानां प्रकृतिवियुक्तस्वरूपाणां ज्ञानैकाकारतया साम्याद् वैषम्यस्य चप्रकृतिगतत्वाद् – The word  
-सर्वभूतस्थम् here though indicates the sentient qualified by अचित्, it is about the चेतनांश – the Self  
-
-who is a sentient.
-
-योगयुक्तात्मा प्रकृतिवियुक्तेषु आत्मसु सर्वत्र ज्ञानैकाकारतया समदर्शनः – One who has realized the nature of  
-the Self in योगसमाधि is योगयुक्तात्मा and this leads to समदर्शित्व.  
-
-Page 42 of 78
-
-[[P43]] सर्वभूतस्थं स्वात्मानं सर्वभूतानि च स्वात्मनि ईक्षते - सर्वभूतसमानाकारं स्वात्मानं स्वात्मसमानाकाराणि च सर्वभूतानि  
-पश्यति इत्यर्थः - The word आत्म in सर्वभूतस्थम् आत्मानम् does not talk of mere Self or Supreme Self.  
-This is addressing one’s own Self. This is indicated in Bhashya as स्वात्मानम् and स्वात्मनि. A  
-doubt may arise here – how is the relation of आधाराधेय – supporter and supported – applicable to  
-
-the Individual Self? The Self being atomic how can he be existing in all sentients? And, how can several sentients present in different places be present in the Self who is just located in one
-
-particular place? So should not the word आत्मा be taken to mean Paramatman? This is  
-answered in Bhashya as सर्वभूतसमानाकारम्.  
-एकस्मिन् आत्मनि दृष्टे सर्वस्य आत्मवस्तुनः तत्साम्यात् सर्वम् आत्मवस्तु दृष्टं भवति इत्यर्थः – Another doubt can be  
-
-– how can one who is just engaged in the contemplation of one’s own Self realize the similarity
-
-with all other Selves? That is answered here as एकस्मिन् आत्मनिइ दृष्टे – it is like the स्थालीपुलाकन्याय  
-
-– When there are innumerable members belonging to the same class, if one is known, all will be known just as if one grain of rice is checked to see if it is cooked, one can know that all are cooked.
-
-‘सर्वत्र समदर्शनः’ (याज्ञ) इति वचनात् 'योऽयं योगस्त्वया प्रोक्तः साम्येन' (गीता 6।33) इत्यनुभाषणाच्च 'निर्दोषं हि समं ब्र  
-ह्म' (गीता 5।19) इति वचनाच्च – To show that the words सर्वभूतस्थम् etc are meaning साम्य or similarity  
-
-only, several references from this same text are given both from previous sections and later sections.
-
-सर्वत्र समदर्शन: - This indicates perception of mutual similarity – परस्पर साम्यदर्शन. Because this is  
-जीवात्मयोगप्रकरण – meditation of the Individual Self, contemplation on the Supreme that is  
-परमात्मानुसन्धान is not taught here. Even meditating on Paramatman which is needed for  
-जीवात्मयोग is not told here because this is about the differences in the states of समाधि. Meditating  
-on the divine auspicious form of Lord was told as उपकरण or an accessory. Here what is taught is  
-the state of समाधि. Even in the sloka विद्याविनयसंपन्ने only साम्य or similarity was told. Hence there  
-is no scope for ऐक्य as it is clearly told as समदर्शन: and so mutual similarity of Individual Selves  
-
-only is intended here.
-
-Page 43 of 78
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

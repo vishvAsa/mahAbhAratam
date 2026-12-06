@@ -52,6 +52,12 @@ title = "23 तत्सदिति निर्देशो"
 ॥17.23॥ उक्त-त्रैविध्यवद् उपर्य् अपि त्रैविध्यान्तरोक्तिर् इति शङ्का-व्युदासाय  
 उक्त-समस्त-लक्षण-परतयोत्तरम् अवतारयति -- **एवम्** इत्यादिना।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 17.23 17.23
+
+</details>
 </details>
 
 **ओं तत् सद् इति त्रिविधः** अयं **निर्देशः** शब्दः **ब्रह्मणः स्मृतः**;  
@@ -113,6 +119,30 @@ Here Brahman means the Veda. It is the secondary meaning of the expression, espe
 अतो वेदेनोपलक्षणेन वैदिकस्यैवायं त्रिधा निर्देश इति।  
 एतद् एव विवृणोति -- **वैदिकम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवं वैदिकानां यज्ञतपोदानानां सत्त्वादिगुणभेदेन भेद उक्तः । इदानीं तस्य एव वैदिकस्य यज्ञादेः प्रणवसंयोगेन तत्सच्छब्दव्य पदेश्यतया च लक्षणम् उच्यते –
+
+Thus the differences based on the three gunas satva, rajas and tamas in Yajna, Tapas and daana as ordained in the Vedas was told. Now for the same vaidika yajnas and others, the characteristics when associated with प्रणव and the words तत्, सत् will be told.
+
+In order to make it clear that just like the three types told earlier, Bhagavan is not telling one more way of division into three types, अवतारिका is given stating that what is going to be told is defining the characteristics of all that was told earlier when associated with the three shabdas namely Pranava, tat and sat. This is the सङ्गति given by Bhashyakarar. ॐ तत्सदिति निर्देशो ब्रह्मणस्त्रिविधःब्र ह्मणस्त्रिविधः स्मृतः । ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा ॥ 23 ॥
+
+ॐ तत् सत् इति Thus by the three words Om, tat and sat त्रिविधः निर्देशः three kinds of addressing ब्र ह्मणः स्मृतः is said for karmas ordained in Vedas. तेन Along with those three words ब्राह्मणाः those belonging to three varnas having vedaadhikaara वेदाश्च and Vedas यज्ञाश्च and also Yajnas पुरा विहिताः were created long back. ॐतत् सत् इति त्रिविधः अयं निर्देशः - शब्दः ब्रह्मणःब्र ह्मणः स्मृतः - ब्रह्मणःब्र ह्मणः अन्वयी भवति । ब्रह्मब्र ह्म च वेदः, वेदशब्देन वैदिकं कर्म उच्यते; वैदिकं – यज्ञादिकम्; यज्ञादिकं कर्म 'ॐतत् सत्' इति शब्दान्वितं भवति । 'ओम्' इति शब्दस्य अन्वयो वैदिककर्माङ्गत्वेन प्रयोगादौ प्रयुज्यमानतया; 'तत् सत्' इति शब्दयोः अन्वयः पूज्यत्वाय वाचकतया । तेन त्रिविधेन शब्देन अन्विता ब्राह्मणा वेदान्वयिनः त्रैवर्णिकाःत्रै वर्णिकाः वेदाः च यज्ञाः च पुरा विहिताः पुरा मया एव निर्मिता ता इत्यर्थः ।  
+ॐतत् सत् इति त्रिविधः अयं निर्देशः - शब्दः ब्रह्मणःब्र ह्मणः स्मृतः - ब्रह्मब्र ह्मणो णो अन्वयी भवति - Om, Tat, Sat – these three kinds of nirdesha or addressing – means words – ब्रह्मणब्र ह्मणः स्मृतः means are related to brahma.: means are related to brahma. ब्र ह्म च वेदः, वेदशब्देन वैदिकं कर्म उच्यते; - And Brahma is Veda. By the term Veda, vaidika karma is told.
+
+ह्मणः स्मृतः - Explained as ब्रह्मणो अन्वयी भवति – This indicates सम्बन्धसामान्य. A doubt is raised regarding the explanation यज्ञादिकं कर्म 'ॐतत् सत्' इति शब्दान्वितं भवति. That the words om, tat and sat – all three cannot denote vaidika karma and there is no need to reject
+
+मुख्यार्थ for Brahma shabda. t is well established in Shruti that all the three words Om, Tat and Sat denote साक्षात् परब्रह्म as in तत्ते पदं सङ्ग्रहेण ब्रवीमि ओमित्येतत् (कठ. 2-15), एतस्य महतो भूतस्य नाम भवति योऽस्यैतदेव नाम वेद ब्रह्म भवति (?), सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदायतनाः सत्प्रतिष्ठाः’ (छा. 6-8-6), and तत्त्वमसि (छा.) etc. and so it is primarily told in shastra for Upasakas to use as needed. And even if karma becomes defective, usage of the three terms of Brahma will eliminate the defects. Even in लौकिक usage, in acts such as yawning etc shishtas use these words. That is why at the beginning of chapter and end also everywhere these three words are used (like om-tat-saditi shreemadbhagavadgeetaasu etc) – is the doubt raised here.
+
+Answer is: we accept that brahma shabda is related to karma but in this context it is not proper to take like that. In this chapter there is no enquiry made in this aspect also. And it cannot be explained suitably for the term ब्राह्मणास्तेन in the second half of the sloka. Hence Brahma shabda is taken to mean Veda and through उपलक्षण, vaidika karmas are only meant by the three-fold addressing here is the explanation in Bhashya.
+
+That is explained as - वैदिकं – यज्ञादिकम्; यज्ञादिकं कर्म 'ॐतत् सत्' इति शब्दान्वितं भवति. ाह्मण – This word is related to Veda as denoted by Brahma earlier and hence addresses त्रै वर्णिकs. In the next sloka also it is said ब्रह्मवादिनाम्. By that the anvaya of pranava is also told as वेदान्वयिनः. विहिताः पुरा – sloka does not say who is the kartaa. That is as told earlier चातुर्वर्ण्यं मया सृष्टम् (गी. 4-
+13) and explained as मया पुरा निर्मिता. That fact that Vedas were taught is told as यो वै वेदांश्च प्रहिणोति तस्मै (श्वे. 6-17), अनादिनिधना ह्ये षा वागुत्सृष्टा स्वयम्भुवा (भा.मो. 234-93) and such shruti and smruti pramanas.
+
+Sloka
+
+</details>
 </details>
 
 ओम् इति शब्दस्यान्वयो वैदिक-कर्माङ्गत्वेन प्रयोगादौ प्रयुज्यमानतया;  
@@ -128,6 +158,16 @@ The connection of Om is that it should be invariably used at the commencement of
 <details><summary>वेङ्कटनाथः</summary>
 
 त्रयाणाम् अन्वय-प्रकारे ऽवान्तर-भेदं वक्ष्यमाणम् उपक्षिपति -- **ओम् इति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+वैदिकं – यज्ञादिकम्; यज्ञादिकं कर्म 'ॐतत् सत्' इति शब्दान्वितं भवति – Vaidika karma – those enjoined by the Veda get associated with the words Om, Tat and Sat.
+
+'ओम्' इति शब्दस्य अन्वयो वैदिककर्माङ्गत्वेन प्रयोगादौ प्रयुज्यमानतया; - Relation of the word OM in the form of accessory is seen as applied in the performance of Vaidika Karmas and that is how it is related.
+
+'तत् सत्' इति शब्दयोः अन्वयः पूज्यत्वाय वाचकतया – The words Tat and Sat denote a feeling of reverence.
+
 </details>
 </details>
 
@@ -146,6 +186,14 @@ The Brahmanas are those who are to preserve Vedic study as also the Vedas and th
 करणाद्य्-अर्थासम्भवाद् उपलक्षण-तृतीयार्थम् आह -- **तेन त्रिविधेन शब्देनान्विता** इति।  
 ब्राह्मण-शब्दो ऽत्र ब्रह्म-शब्द-विवक्षित-वेदान्वयात् त्रैवर्णिक-विषयः।  
 "ब्रह्मवादिनाम्" +++(शेषो ऽग्रिम-श्लोके)+++
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तेन त्रिविधेन शब्देन अन्विता ब्राह्मणा वेदान्वयिनः त्रैवर्णिकाःत्रै वर्णिकाः वेदाः च यज्ञाः च – Associated with these words are Braahmanaas, Vedas and also Yajnas. Braahmanaas means those belonging to three classes of brahmana, kshatriya and vaishya who have vedaadhikaara.
+
+– All of them were created by ME only in the past.
+
 </details>
 </details>
 
@@ -172,385 +220,6 @@ The triplicit formula 'OM, TAT, SAT,' is used with reference to Brahm. Brahm her
 Brāhmaṇas-are those who (from prescriptive right) have connection with these symbols; Brāhmaṇa representing the three Varṇas (=castes, Brahma, Kshatriya and Vaiṣya, eligible for Veda-observances.)
 
 They and the Vedas and the Yajñas were, of old, created by Myself.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P37]] Sloka 17.23 17.23
-
-एवं  
-एवं वैदिकानां  
-वैदिकानां  
-वैदिकानां यज्ञतपोदानानां  
-यज्ञतपोदानानां  
-यज्ञतपोदानानां सत्त्वादिगुणभेदेन  
-सत्त्वादिगुणभेदेन  
-सत्त्वादिगुणभेदेन भेद  
-भेद  
-भेद उक्तः  
-उक्तः  
-उक्तः । इदानीं  
-इदानीं  
-इदानीं तस्य  
-तस्य  
-तस्य एव  
-एव  
-एव वैदिकस्य  
-वैदिकस्य  
-वैदिकस्य यज्ञादेः  
-यज्ञादेः  
-यज्ञादेः प्रणवसं  
-प्रणवसं  
-प्रणवसंयोगेन  
-योगेन  
-तत्सच्छब्दव्य  
-पदेश्यतया  
-पदेश्यतया च लक्षणम्  
-लक्षणम्  
-लक्षणम् उच्यते  
-उच्यते  
-उच्यते –  
-
-Thus the differences based on the three gunas satva, rajas and tamas in Yajna, Tapas and daana as ordained in the Vedas was told. Now for the same vaidika yajnas and others, the characteristics when associat characteristics when associated with ed with
-
-ed with प्रणव  
-प्रणव  
-प्रणव and the words  
-
-and the words
-
-and the words तत्  
-तत्  
-तत्, , , , सत्  
-सत्  
-सत् will be told.  
-
-will be told.
-
-In order to make it clear that just like the three types told earlier, Bhagavan is not telling one
-
-more way of division into three types, अवतारिका is given stating that what is going to be told is  
-
-defining the characteristics of all that was told earlier when associated with the three shabdas
-
-namely Pranava, tat and sat. This is the सङ्गति given by Bhashyakarar.  
-ॐ तत्सदिति  
-तत्सदिति  
-तत्सदिति निर्देशो  
-निर्देशो  
-निर्देशो ब्रह्मणस्त्रिविधःब्र  
-ह्मणस्त्रिविधःब्र  
-ह्मणस्त्रिविधः स्मृतःस्  
-मृतःस्  
-मृतः । ब्र  
-ाह्मणास्तेनब्र  
-ाह्मणास्तेन वेदाश्च  
-वेदाश्च  
-यज्ञाश्च  
-यज्ञाश्च  
-विहिताः  
-विहिताः  
-विहिताः पुरा  
-पुरा  
-पुरा ।।।।।।।। 23 ॥  
-
-Page 37 of 48
-
-[[P38]] ॐ तत् सत् इति Thus by the three words Om, tat and sat त्रिविध: निर्देश: three kinds of addressing ब्र  
-ह्मण: स्मृत: is said for karmas ordained in Vedas. तेन Along with those three words ब्राह्मणा: those  
-belonging to three varnas having vedaadhikaara वेदाश्च  
-and Vedas यज्ञाश्च  
-and also Yajnas पुरा  
-विहिता: were created long back.  
-ॐतत्  
-ॐतत् सत्  
-सत्  
-सत् इति  
-इति  
-इति त्रिविधः  
-त्रिविधः  
-त्रिविधः अयं  
-अयं  
-अयं निर्देशः  
-निर्देशः  
-निर्देशः - शब्दः  
-शब्दः  
-शब्दः ब्रह्मणःब्र  
-ह्मणःब्र  
-ह्मणः स्मृतःस्  
-मृतःस्  
-मृतः - ब्रह्मणःब्र  
-ह्मणःब्र  
-ह्मणः अन्वयी  
-अन्वयी  
-अन्वयी भवति  
-भवति  
-भवति । ब्रह्मब्र  
-ह्मब्र  
-ह्म च वेदः  
-वेदः  
-वेदः, , , , वेदशब्देन  
-वेदशब्देन  
-वेदशब्देन वैदिकं  
-वैदिकं  
-वैदिकं कर्म  
-कर्म  
-उच्यते  
-; वैदिकं  
-वैदिकं  
-वैदिकं – यज्ञादिकम्  
-यज्ञादिकम्  
-; यज्ञादिकं  
-यज्ञादिकं  
-यज्ञादिकं कर्म  
-कर्म  
-कर्म 'ॐतत्  
-ॐतत्  
-ॐतत् सत्त्त्त्' इति  
-इति  
-इति शब्दान्वितं  
-शब्दान्वितं  
-शब्दान्वितं भवति  
-भवति  
-भवति । 'ओम्  
-ओम्  
-ओम्' ' ' ' इति  
-इति  
-इति शब्दस्य  
-शब्दस्य  
-शब्दस्य अन्वयो  
-अन्वयो  
-वैदिककर्माङ्गत्वेन  
-वैदिककर्माङ्गत्वेन प्रयोगादौ  
-प्रयोगादौ  
-प्रयोगादौ प्रयुज्यमानतया  
-प्रयुज्यमानतया  
-प्रयुज्यमानतया; '; '; '; 'तत्  
-तत्  
-तत् सत्  
-सत्  
-सत्' ' ' ' इति  
-इति  
-इति शब्दयोः  
-शब्दयोः  
-शब्दयोः अन्वयः  
-अन्वयः  
-अन्वयः पूज्यत्वाय  
-पूज्यत्वाय  
-पूज्यत्वाय वाचकतया  
-वाचकतया  
-वाचकतया । तेन  
-तेन  
-तेन त्रिविधेन  
-त्रिविधेन  
-त्रिविधेन शब्देन  
-शब्देन  
-अन्विता  
-अन्विता ब्राह्मणाब्र  
-ाह्मणाब्र  
-ाह्मणा वेदान्वयिनः  
-वेदान्वयिनः  
-वेदान्वयिनः त्रैवर्णिकाःत्रै  
-वर्णिकाःत्रै  
-वर्णिकाः वेदाः  
-वेदाः  
-वेदाः च यज्ञाः  
-यज्ञाः  
-यज्ञाः च पुरा  
-पुरा  
-पुरा विहिताः  
-विहिताः  
-विहिताः पुरा  
-पुरा  
-पुरा मया  
-मया  
-मया एव  
-एव  
-एव निर्मि  
-निर्मि  
-निर्मिता  
-ता  
-ता इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-ॐतत्  
-ॐतत् सत्  
-सत्  
-सत् इति  
-इति  
-इति त्रिविधः  
-त्रिविधः  
-त्रिविधः अयं  
-अयं  
-अयं निर्देशः  
-निर्देशः  
-निर्देशः - शब्दः  
-शब्दः  
-शब्दः ब्रह्मणःब्र  
-ह्मणःब्र  
-ह्मणः स्मृतःस्  
-मृतःस्  
-मृतः - ब्रह्मब्र  
-ह्मब्र  
-ह्मणो  
-णो  
-णो अन्वयी  
-अन्वयी  
-अन्वयी भवति  
-भवति  
-भवति - Om, Tat, Sat  
-
-Om, Tat, Sat Om, Tat, Sat – these three these three kinds of nirdesha or addressing kinds of nirdesha or addressing – means words means words
-
-means words – ब्रह्मणब्र  
-ह्मणब्र  
-ह्मण: : : : स्मृतस्  
-मृतस्  
-मृत: means are related to brahma.  
-
-: means are related to brahma.
-
-: means are related to brahma. ब्रब्रब्रब्र  
-ह्म च वेदः  
-वेदः  
-वेदः, , , , वेदशब्देन  
-वेदशब्देन  
-वेदशब्देन वैदिकं  
-वैदिकं  
-वैदिकं कर्म  
-कर्म  
-कर्म उच्यते  
-उच्यते  
-
-; - And Brahma is Veda. By the term Veda, vaidika karma is And Brahma is Veda. By the term Veda, vaidika karma is told.
-
-वैदिकं  
-वैदिकं – यज्ञादिकम्  
-यज्ञादिकम्  
-; यज्ञादिकं  
-यज्ञादिकं  
-यज्ञादिकं कर्म  
-कर्म  
-कर्म 'ॐतत्  
-ॐतत्  
-ॐतत् सत्त्त्त्' ' ' ' इति  
-इति  
-इति शब्दान्वितं  
-शब्दान्वितं  
-शब्दान्वितं भवति  
-भवति  
-भवति – Vaidika karma  
-
-Vaidika karma Vaidika karma – those enjoined by those enjoined by the Veda get associated with the words Om, Tat and Sat.
-
-'ओम्  
-ओम्  
-ओम्' ' ' ' इति  
-इति  
-इति शब्दस्य  
-शब्दस्य  
-शब्दस्य अन्वयो  
-अन्वयो  
-अन्वयो वैदिककर्माङ्गत्वेन  
-वैदिककर्माङ्गत्वेन  
-वैदिककर्माङ्गत्वेन प्रयोगादौ  
-प्रयोगादौ  
-प्रयोगादौ प्रयुज्यमानतया  
-प्रयुज्यमानतया  
-प्रयुज्यमानतया; - Relation of the word OM in the form  
-
-Relation of the word OM in the form of accessory is seen as applied in the performance of Vaidika Karmas and that is how it is related.
-
-'तत्  
-तत्  
-तत् सत्  
-सत्  
-सत्' ' ' ' इति  
-इति  
-इति शब्दयोः  
-शब्दयोः  
-शब्दयोः अन्वयः  
-अन्वयः  
-अन्वयः पूज्यत्वाय  
-पूज्यत्वाय  
-पूज्यत्वाय वाचकतया  
-वाचकतया  
-वाचकतया – The words Tat and Sat  
-
-The words Tat and Sat The words Tat and Sat denote a feeling of denote a feeling of reverence.
-
-तेन  
-तेन त्रिविधेन  
-त्रिविधेन  
-त्रिविधेन शब्देन  
-शब्देन  
-शब्देन अन्विता  
-अन्विता  
-अन्विता ब्राह्मणाब्र  
-ाह्मणाब्र  
-ाह्मणा वेदान्वयिनः  
-वेदान्वयिनः  
-वेदान्वयिनः त्रैवर्णिकाःत्रै  
-वर्णिकाःत्रै  
-वर्णिकाः वेदाः  
-वेदाः  
-वेदाः च यज्ञाः  
-यज्ञाः  
-यज्ञाः च – Associated with these words  
-
-Associated with these words are Braahmanaas, Vedas and also Yajnas. Braahmanaas means those belonging to three classes of brahmana, kshatriya classes of brahmana, kshatriya and vaishya who have vedaadhikaara. and vaishya who have vedaadhikaara.
-
-पुरा  
-पुरा विहिताः  
-विहिताः  
-विहिताः पुरा  
-पुरा  
-पुरा मया  
-मया  
-मया एव  
-एव  
-एव निर्मिता  
-निर्मिता  
-निर्मिता इत्यर्थः  
-इत्यर्थः  
-
-– All of them were created by ME only in the past.
-
-ह्मण: स्मृत: - Explained as ब्रह्मणो अन्वयी भवति – This indicates सम्बन्धसामान्य.  
-A doubt is raised regarding the explanation यज्ञादिकं कर्म 'ॐतत् सत्' इति शब्दान्वितं भवति. That the  
-
-words om, tat and sat – all three cannot denote vaidika karma and there is no need to reject Page 38 of 48
-
-[[P39]] मुख्यार्थ for Brahma shabda. t is well established in Shruti that all the three words Om, Tat and  
-Sat denote साक्षात् परब्रह्म as in तत्ते पदं सङ्ग्रहेण ब्रवीमि ओमित्येतत् (कठ. 2-15), एतस्य महतो भूतस्य नाम  
-भवति योऽस्यैतदेव नाम वेद ब्रह्म भवति (?), सन्मूला: सोम्येमा: सर्वा: प्रजा: सदायतना: सत्प्रतिष्ठा:’ (छा. 6-8-6), and  
-तत्त्वमसि (छा.) etc. and so it is primarily told in shastra for Upasakas to use as needed. And even  
-
-if karma becomes defective, usage of the three terms of Brahma will eliminate the defects. Even
-
-in लौकिक usage, in acts such as yawning etc shishtas use these words. That is why at the  
-
-beginning of chapter and end also everywhere these three words are used (like om-tat-saditi shreemadbhagavadgeetaasu etc) – is the doubt raised here.
-
-Answer is: we accept that brahma shabda is related to karma but in this context it is not proper to take like that. In this chapter there is no enquiry made in this aspect also. And it cannot be
-
-explained suitably for the term ब्राह्मणास्तेन in the second half of the sloka. Hence Brahma shabda  
-is taken to mean Veda and through उपलक्षण, vaidika karmas are only meant by the three-fold  
-
-addressing here is the explanation in Bhashya.
-
-That is explained as - वैदिकं – यज्ञादिकम्; यज्ञादिकं कर्म 'ॐतत् सत्' इति शब्दान्वितं भवति.  
-ाह्मण – This word is related to Veda as denoted by Brahma earlier and hence addresses त्रै  
-वर्णिकs. In the next sloka also it is said ब्रह्मवादिनाम्. By that the anvaya of pranava is also told as  
-वेदान्वयिन:.  
-विहिता: पुरा – sloka does not say who is the kartaa. That is as told earlier चातुर्वर्ण्यं मया सृष्टम् (गी. 4-  
-13) and explained as मया पुरा निर्मिता.  
-That fact that Vedas were taught is told as यो वै वेदांश्च  
-प्रहिणोति तस्मै (श्वे. 6-17), अनादिनिधना ह्ये  
-षा  
-वागुत्सृष्टा स्वयम्भुवा (भा.मो. 234-93) and such shruti and smruti pramanas.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

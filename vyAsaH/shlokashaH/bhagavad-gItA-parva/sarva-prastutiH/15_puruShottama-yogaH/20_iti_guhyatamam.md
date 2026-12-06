@@ -85,6 +85,22 @@ Thus, this Sastra, the most mysterious of all mysteries and which teaches My asp
 **मया** वक्तव्य-तत्त्व-वेदिना; त्वद्-अधिकार-वेदिना; तव सख्या चेत्य् अर्थः।  
 प्राग्-उक्त-शास्त्रानुवादता-भ्रम-व्युदासायाह -- **तवोक्तम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+इति एतत् पुरुषोत्तमत्ववेदनं पूजयति –
+
+Thus the knowledge of Bhagavan’s Purushottamatva is praised by Bhagavan. A doubt arises here – if the knowledge of Purushottamatva of Bhagavan gets one Bhagavan’s complete grace, what is the ue of Bhajane and others? Answer is that the knowledge that www.sadgopan.org Bhagavan is Purushottama as taught here is the cause of all further Jnana and Anushthanas. That is why it is praised as being equal to attaining everything. Hence having attained such knowledge one should be wise and become one who has done what ought to be done.
+
+अनघ O pure one, इति in this way, इदं गुह्य तमं शास्त्रं the meaning of this most secret shastra known as Purushottamatva मया उक्तम् was told by ME. भारत Hey Arjuna, एतद्बुद्ध्वा having known this बुद्धिमान् स्यात् you should become wise. कृतकृत्यश्च and one who has done what ought to be done.
+
+– In this way this shastra which is most secret teaching among secret teachings was taught to you because you are worthy of receiving this instruction as you are without any sins.
+
+सर्वेषां गुह्यानां गुह्य तमम् इदं शास्त्रं - The teaching of this chapter is concluded telling that it is the most secret teaching and hene has to be protected with utmost care as it begets the ultimate benefit one can aspire for with the sloka इति गुह्य तमं शास्त्रम्… त्वम् अनघतया योग्यतम इति कृत्वा – Addressing Arjuna as अनघ indicates that he is eligible to receive this instruction about Purushottamatva as he is sinless. Addressing Arjuna as भारत indicates that he is eligible by birth also belonging to such a noble clan.
+
+मया तव उक्तम् – The mula sloka इदं indicates that a very very rare one would receive such instruction as told in Kathopanishat – वक्ता श्रोता च दुर्लभः. And this shastra is more exalted than all others is also meant by this. That is as told by Acharyas, यस्मिन् प्रसादसुमुखे कवयोऽपि ते ते शास्त्राण्यशासुरिह तन्महिमाश्रयाणि । कृष्णेन तेन यदिह स्वयमेव गीतं शास्त्रस्य तस्य सदृशं किमिहास्ति शास्त्रम्. मया – means by ME who knowns what is the reality to be taught and who knows that you are eligible to receive this instruction and also by your friend.
+
+</details>
 </details>
 
 **एतद् बुद्ध्वा बुद्धिमान् स्यात् कृत-कृत्यश् च** --  
@@ -116,6 +132,16 @@ By understanding this, a man will become truly wise and will have fulfilled his 
 अन्येषां च "आयासायापरं कर्म" \[वि.पु.1।19\] इति निन्दनाद्  
 इत्य् अभिप्रायेणाह -- **यच् च तेन कर्तव्यम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एतद् बुद्ध्वा बुद्धिमान् स्यात् कृतकृत्यः च - मां प्रेप्सुना उपादेया या बुद्धिः सा सर्वा उपात्ता स्यात् – Knowing this all the intellect that is needed one who wants to attain ME would be acquired.
+
+यत् च तेन कर्तव्य म् कर्तव्य म्, तत् च सर्वं कृतं स्याद् इत्यर्थः – Whatever means have to be adopted by such a one desiring liberation would be fulfilled.
+
+तव उक्तम् - मां प्रेप्सुना उपादेया या बुद्धिः सा सर्वा उपात्ता स्यात् – Indicates that it is not just repetition of what was told earlier. Earlier Bhagavan said एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोन्यथा and Vishnu Purana says सा विद्या या विमुक्तये (वि.पु. 1-19-41), संदृश्यते वाप्यधिगम्यते वा तज्ज्ञानमतोन्यदुक्तम् (वि.पु. 6-5-87) – whether all these will be equal to अबुद्धि? To show that it is not so, the meaning of बुद्धिमान् is explained as मां प्राप्सुना उपादेया या बुद्धिः. एतद् बुद्ध्वा बुद्धिमान् स्यात् कृतकृत्यः च । यत् च तेन कर्तव्य म्, तत् च सर्वं कृतं स्याद् इत्यर्थः – The word कृत्य indicates what is desired by a मुमुक्षु. What is to be done – as told in Vishnu Purana, तत्कर्म यन्नबन्धाय (वि.पु. 1-19-41) and everything else आयासायापरं कर्म – all other actions are mere waste of energy.
+
+</details>
 </details>
 
 अनेन श्लोकेनानन्तरोक्तं पुरुषोत्तम-विषयं ज्ञानं  
@@ -145,6 +171,20 @@ He gets all spiritual fulfilment by this knowledge, except the direct vision of 
 इति कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु  
 श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां पञ्चदशोऽध्यायः॥15॥
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Purushottam that was told now in this sloka, though is acquired through shastra, will fulfill all these.
+
+न तु साक्षात्काररूपम् इति उच्यते – But it is not said to be that which causes direct vision of Lord. इत्थं मम पुरुषोत्तमत्वप्रतिपादनं – In order to show that this is not the end of the shastra as told by other commentators, Bhashyakarar says that in this chapter Purushottamatva is established in www.sadgopan.org this chapter. What is going to be taught next is that which is needed to make this knowledge stay firmly.
+
+अनेन श्लोकेन अनन्तरोक्तं पुरुषोत्तमविषयं ज्ञानं शास्त्रजन्यम् एव एतत् सर्वं करोति, - So why not praise such knowledge or the object of such knowledge, why shastra is needed? And what is taught in this sloka is repetition of what was taught in previous sloka. The शास्त्रज्ञान with becomes fruitful is only taught as एतत् बुद्ध्वा – so what is taught is अर्थज्ञान only. The word शास्त्र is used to indicate www.sadgopan.org that even the knowledge that arises out of mere shAstra, it has to culminate in yielding the ultimate benefits.
+
+Hey Arjuna, by knowing this, you have also become one who has done the required duties is the bhaava.
+
+ॐतत्सदिति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे पुरुषोत्तमयोगो नाम पञ्चदशोऽध्यायः www.sadgopan.org
+
+</details>
 </details>
 </details>
 
@@ -167,320 +207,6 @@ OM TAT SAT.
 Thus closes Discourse Fifteen Named The Purāṇa-Purushottama-Yoga, or The Way to the Primal Spirit Supreme, With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads Or the Chants of Śrī Bhagavān The Bhagavad-Gītā.[^gov_15_20_1]
 
 [^gov_15_20_1]: This Lecture contains an explicit explanation of the Three inevitable Postulates, viz., achit (matter) chit (soul) and Īṣvara (God) to render a complete solution of the mystery of Life and Universe. This is the fundamental Thesis of Rāmānuja's Visishtādvaitic Monism.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P49]] Sloka 15.20
-
-इति  
-इति एतत्  
-एतत्  
-एतत् पुपुपुपुरुषोत्तमत्ववेदनं  
-रुषोत्तमत्ववेदनं  
-रुषोत्तमत्ववेदनं पूजयति  
-पूजयति  
-पूजयति –  
-
-Thus the knowledge of Bhagavan’s Purushottamatva is praised by Bhagavan. A doubt arises here – if the knowledge of Purushottamatva of Bhagavan gets one Bhagavan’s complete grace, what is the ue of Bhajane and others? Answer is that the knowledge that www.sadgopan.org Page 49 of 52 [[P50]] Bhagavan is Purushottama as taught here is the cause of all further Jnana and Anushthanas. That is why it is praised as being equal to attaining everything. Hence having attained such knowledge one should be wise and become one who has done what ought to be done.
-
-इति  
-इति गु  
-तमं  
-गुह्य  
-तमं शास्त्रमिदमुक्तं  
-शास्त्रमिदमुक्तं  
-शास्त्रमिदमुक्तं मयानघ  
-मयानघ  
-मयानघ ।  
-एतद्बुद्ध्वा  
-एतद्बुद्ध्वा बुद्धिमान्स्यात्कृतकृत्यश्च  
-बुद्धिमान्स्यात्कृतकृत्यश्च  
-भारत  
-भारत  
-भारत ।।।।।।।। 20 ॥  
-20 ॥  
-अनघ O pure one, इति in this way, इदं गुह्य  
-तमं शास्त्रं the meaning of this most secret shastra known  
-as Purushottamatva मया उक्तम् was told by ME. भारत Hey Arjuna, एतद्बुद्ध्वा having known this  
-बुद्धिमान् स्यात् you should become wise. कृतकृत्यश्च  
-
-and one who has done what ought to be done.
-
-इत्थं  
-इत्थं मम  
-मम  
-मम पुरुषोत्तमत्वप्रतिपादनं  
-पुरुषोत्तमत्वप्रतिपादनं  
-पुरुषोत्तमत्वप्रतिपादनं सर्वेषां  
-सर्वेषां  
-सर्वेषां गुह्य  
-ानां  
-गुह्य  
-ानां गुह्य  
-तमम्  
-गुह्य  
-तमम् इदं  
-इदं  
-इदं शास्त्रं  
-शास्त्रं  
-शास्त्रं त्वम्  
-त्वम्  
-त्वम् अनघतया  
-अनघतया  
-अनघतया योग्यतम  
-योग्यतम  
-योग्यतम इति  
-इति  
-इति कृत्वा  
-कृत्वा  
-कृत्वा मया  
-मया  
-मया तव  
-तव  
-तव उक्तम्  
-उक्तम्  
-उक्तम् ।  
-एतद्  
-एतद् बुद्ध्वा  
-बुद्ध्वा  
-बुद्ध्वा बुद्धिमान्  
-बुद्धिमान्  
-बुद्धिमान् स्यात्स्  
-यात्स्  
-यात् कृतकृत्यः  
-कृतकृत्यः  
-कृतकृत्यः च - मां  
-मां  
-मां प्रेप्सुना  
-प्रेप्सुना  
-प्रेप्सुना उपादेया  
-उपादेया  
-उपादेया या  
-या  
-या बुद्धिः  
-बुद्धिः  
-बुद्धिः सा  
-सा  
-सा सर्वा  
-सर्वा  
-सर्वा उपात्ता  
-उपात्ता  
-उपात्ता स्यात्स्  
-यात्स्  
-यात् । यत्  
-यत्  
-यत् च तेन  
-तेन  
-तेन कर्तव्य  
-म्  
-कर्तव्य  
-म्, , , ,  
-तत्  
-तत् च सर्वं  
-सर्वं  
-सर्वं कृतं  
-कृतं  
-कृतं स्याद्स्  
-याद्स्  
-याद् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । अनेन  
-अनेन  
-अनेन श्लोकेनश्ल  
-ोकेनश्ल  
-ोकेन अनन्तरोक्तं  
-अनन्तरोक्तं  
-अनन्तरोक्तं पुरुषोत्तमविषयं  
-पुरुषोत्तमविषयं  
-पुरुषोत्तमविषयं ज्ञानं  
-ज्ञानं  
-ज्ञानं शास्त्रजन्यम्  
-शास्त्रजन्यम्  
-शास्त्रजन्यम् एव  
-एव  
-एव एतत्  
-तत्  
-तत् सर्वं  
-सर्वं  
-सर्वं करोति  
-करोति  
-करोति, , , , न तुतुतुतु  
-साक्षात्काररूपम्  
-साक्षात्काररूपम् इति  
-इति  
-इति उच्यते  
-उच्यते  
-उच्यते ।  
-इत्थं  
-इत्थं मम  
-मम  
-मम पुरुषोत्तमत्वप्रतिपादनं  
-पुरुषोत्तमत्वप्रतिपादनं  
-पुरुषोत्तमत्वप्रतिपादनं सर्वेषां  
-सर्वेषां  
-सर्वेषां गुह्य  
-ानां  
-गुह्य  
-ानां गुह्य  
-तमम्  
-गुह्य  
-तमम् इदं  
-इदं  
-इदं शास्त्रं  
-शास्त्रं  
-शास्त्रं त्वम्  
-त्वम्  
-त्वम् अनघतया  
-अनघतया  
-अनघतया योग्यतम  
-योग्यतम  
-योग्यतम इति  
-इति  
-इति कृत्वा  
-कृत्वा  
-कृत्वा मया  
-मया  
-मया तव  
-तव  
-तव उक्तम्  
-उक्तम्  
-
-– In this way this shastra which is most secret teaching among secret teachings was taught to you because you are worthy of receiving this instruction as you are without any sins.
-
-एतद्  
-एतद् बुद्ध्वा  
-बुद्ध्वा  
-बुद्ध्वा बुद्धिमान्  
-बुद्धिमान्  
-बुद्धिमान् स्यात्स्  
-यात्स्  
-यात् कृतकृत्यः  
-कृतकृत्यः  
-कृतकृत्यः च - मां  
-मां  
-मां प्रेप्सुना  
-प्रेप्सुना  
-प्रेप्सुना उपादेया  
-उपादेया  
-उपादेया या  
-या  
-या बुद्धिः  
-बुद्धिः  
-बुद्धिः सा  
-सा  
-सा सर्वा  
-सर्वा  
-सर्वा उपात्ता  
-उपात्ता  
-उपात्ता स्यात्स्  
-यात्स्  
-यात् – Knowing this all  
-
-the intellect that is needed one who wants to attain ME would be acquired.
-
-यत्  
-यत् च तेन  
-तेन  
-तेन कर्तव्य  
-म्  
-कर्तव्य  
-म्, , , , तत्  
-तत्  
-तत् च सर्वं  
-सर्वं  
-सर्वं कृतं  
-कृतं  
-कृतं स्याद्स्  
-याद्स्  
-याद् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – Whatever means have to be adopted by such a one  
-
-desiring liberation would be fulfilled.
-
-अनेन  
-अनेन श्लोकेनश्ल  
-ोकेनश्ल  
-ोकेन अनन्तरोक्तं  
-अनन्तरोक्तं  
-अनन्तरोक्तं पुरुषोत्तमविषयं  
-पुरुषोत्तमविषयं  
-पुरुषोत्तमविषयं ज्ञानं  
-ज्ञानं  
-ज्ञानं शास्त्रजन्यम्  
-शास्त्रजन्यम्  
-शास्त्रजन्यम् एव  
-एव  
-एव एतत्  
-एतत्  
-एतत् सर्वं  
-सर्वं  
-सर्वं करोति  
-करोति  
-करोति – This knowledge about  
-
-Purushottam that was told now in this sloka, though is acquired through shastra, will fulfill all these.
-
-न तुतुतुतु साक्षात्काररूपम्  
-साक्षात्काररूपम्  
-साक्षात्काररूपम् इति  
-इति  
-इति उच्यते  
-उच्यते  
-उच्यते – But it is not said to be that which causes direct vision of Lord.  
-इत्थं मम पुरुषोत्तमत्वप्रतिपादनं – In order to show that this is not the end of the shastra as told by  
-
-other commentators, Bhashyakarar says that in this chapter Purushottamatva is established in www.sadgopan.org Page 50 of 52 [[P51]] this chapter. What is going to be taught next is that which is needed to make this knowledge stay firmly.
-
-सर्वेषां गुह्य  
-ानां गुह्य  
-तमम् इदं शास्त्रं - The teaching of this chapter is concluded telling that it is the most  
-
-secret teaching and hene has to be protected with utmost care as it begets the ultimate benefit
-
-one can aspire for with the sloka इति गुह्य  
-तमं शास्त्रम्…  
-त्वम् अनघतया योग्यतम इति कृत्वा – Addressing Arjuna as अनघ indicates that he is eligible to receive  
-this instruction about Purushottamatva as he is sinless. Addressing Arjuna as भारत indicates  
-
-that he is eligible by birth also belonging to such a noble clan.
-
-मया तव उक्तम् – The mula sloka इदं indicates that a very very rare one would receive such  
-instruction as told in Kathopanishat – वक्ता श्रोता च दुर्लभ:. And this shastra is more exalted than all  
-others is also meant by this. That is as told by Acharyas, यस्मिन् प्रसादसुमुखे कवयोऽपि ते ते  
-शास्त्राण्यशासुरिह तन्महिमाश्रयाणि । कृष्णेन तेन यदिह स्वयमेव गीतं शास्त्रस्य तस्य सदृशं किमिहास्ति शास्त्रम्.  
-मया – means by ME who knowns what is the reality to be taught and who knows that you are  
-
-eligible to receive this instruction and also by your friend.
-
-तव उक्तम् - मां प्रेप्सुना उपादेया या बुद्धिः सा सर्वा उपात्ता स्यात् – Indicates that it is not just repetition of  
-what was told earlier. Earlier Bhagavan said एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोन्यथा and Vishnu Purana  
-says सा विद्या या विमुक्तये (वि.पु. 1-19-41), संदृश्यते वाप्यधिगम्यते वा तज्ज्ञानमज्ञानमतोन्यदुक्तम् (वि.पु. 6-5-87)  
-– whether all these will be equal to अबुद्धि? To show that it is not so, the meaning of बुद्धिमान् is  
-explained as मां प्राप्सुना उपादेया या बुद्धि:.  
-एतद् बुद्ध्वा बुद्धिमान् स्यात् कृतकृत्यः च । यत् च तेन कर्तव्य  
-म्, तत् च सर्वं कृतं स्याद् इत्यर्थः – The word कृत्य  
-indicates what is desired by a मुमुक्षु. What is to be done – as told in Vishnu Purana, तत्कर्म  
-यन्नबन्धाय (वि.पु. 1-19-41) and everything else आयासायापरं कर्म – all other actions are mere waste of  
-
-energy.
-
-अनेन श्लोकेन अनन्तरोक्तं पुरुषोत्तमविषयं ज्ञानं शास्त्रजन्यम् एव एतत् सर्वं करोति, - So why not praise such  
-
-knowledge or the object of such knowledge, why shastra is needed? And what is taught in this
-
-sloka is repetition of what was taught in previous sloka. The शास्त्रज्ञान with becomes fruitful is  
-only taught as एतत् बुद्ध्वा – so what is taught is अर्थज्ञान only. The word शास्त्र is used to indicate  
-
-www.sadgopan.org Page 51 of 52 [[P52]] that even the knowledge that arises out of mere shAstra, it has to culminate in yielding the ultimate benefits.
-
-Hey Arjuna, by knowing this, you have also become one who has done the required duties is the bhaava.
-
-ॐतत्सदिति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे पुरुषोत्तमयोगो नाम  
-पञ्चदशोऽध्यायः  
-
-www.sadgopan.org Page 52 of 52
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

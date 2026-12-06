@@ -63,6 +63,12 @@ I am the 'origin', namely, the cause of originating everything in this universe 
 प्रभव-शब्दस्यात्रोत्पत्ति-क्रियादि-मात्र-परत्व-व्युदासायाह -- **उत्पत्ति-कारणम्** इति।  
 अत्र वक्ष्यमाण-प्रकारेण सृष्ट्य्-उपयुक्त-कल्याण-गुण-योगो ऽपि गर्भितः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सर्वस्य प्रभवः - The word सर्वस्य here is to be taken without any reduction in sense and hence it is explained as including everything such as the Brahma and others who are also effects. So bhashya is विचित्रचिदचिद्प्रपञ्चस्य. The word प्रभवः is not meaning mere act of creation but being the cause of creation. So उत्पत्तिकारणम् is bahshya. It includes the association of all auspicious qualities such as सर्वज्ञत्व, सर्वशक्तित्व, वात्सल्य, दया etc which are all useful for creation. मत्तः सर्वं प्रवर्तते – This shows even all the powers that Brahma and others have are also under my control. स् वाभाविकं निरङ्कुशैश्वर्यम् – The word स्वाभाविकम् eliminates all other Demigods who are known as ईश्वरs. This ऐश्वर्य of Lord is established by shruti itself and not obtained from someone else and there is nothing above this. Shruti says न तस्य ईशे कश्च न. There is no other ईश्वर for HIM – no other ruler. He is the Supreme ruler and such Supremacy is natural to HIM.
+
+</details>
 </details>
 
 **सर्वं मत्त** एव **प्रवर्तते**;
@@ -104,6 +110,21 @@ Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endow
 
 **माम्** इत्य् अनेनात्र भजन-दशानुसन्धेय-गुण-गण-विशिष्ट-स्वरूपं विवक्षितम् इत्य् अभिप्रायेणोक्तं -- **सर्व-कल्याण-गुणान्वितम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+विभूतिज्ञानविपाकरूपां भक्तिवृद्धि दर्शयति –
+
+Increase in Bhakti of the form of perfection of the knowledge of Bhagavan’s sovereignty is shown with an example here: The meaning of earlier teachings is explained by showing an example. The knowledge of sovereignty of Lord itself gets modified as devotion is shown here.
+
+अहं सर्वस्य प्रभवः I am the cause of creation of the entire world consisting of sentient and non-sentients. सर्वं मत्तः प्रवर्तते Everything is being made to function by ME only इति मत्वा knowing thus बुधाः the knowledgeable ones or wise ones भावसमन्विताः seeking ME only and having developed great love towards ME मां भजन्ते they worship ME. अहं सर्वस्य विचित्रचिदचित्प्रपञ्चस्य, प्रभवः - उत्पत्तिकारणम्, सर्वं मत्त एव प्रवर्तते, इति इदं मम स्वाभाविकं निरङ्कुशैश्वर्यं, सौशील्यसौन्दर्यवात्सल्यादिकल्याणगुणगणयोगं च मत्वा बुधाः - ज्ञानिनो भावसमन्विताः मां - सर्वकल्याणगुणान्वितं भजन्ते । भा भावः - मनोवृत्तिविशेषः । मयि स्पृहयालवो मां भजन्त इत्यर्थः ।  
+अहं सर्वस्य विचित्रचिदचित्प्रपञ्चस्य, प्रभवः - उत्पत्तिकारणम्, - The meaning of सर्वस्य is the entirety of this world consisting of the wonderful collectivity of sentient and non-sentients, sentients, sentients, प्रभवः means here: means here cause of creation. (in the sloka नमे विदुः सुरगणाः प्रभवं न महर्षयः, it was explained as:, it was explained as प्रभाव) but here) but here it means उत्पत्तिकारणम्. सर्वं मत्त एव प्रवर्तते, इति इदं मम स्वाभाविकं नि निरङ्कुशैश्वर्यं, - Everything functions being ruled by ME only, thus knowing this natural sovereignty of MINE which is unchallenged,
+
+सौशील्यसौन्दर्यवात्सल्यादिकल्याणगुणगणयोगं च मत्वा – And the association of the groups of most auspicious attributes such as सौशील्य, सौन्दर्य, वात्सल्य etc. having known these,
+
+बुधाः - ज्ञानिनो भावसमन्विताः मां - सर्वकल्याणगुणान्वितं भजन्ते – बुधाः means the knowledgeable ones,: means the knowledgeable ones, worship ME as being endowed with all the auspicious qualities.
+
+</details>
 </details>
 
 भावो मनोवृत्ति-विशेषः; मयि स्पृहयालवो मां भजन्त इत्य् अर्थः। कथम् --
@@ -120,6 +141,16 @@ Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endow
 अनेकार्थस्य भाव-शब्दस्य प्रकृतानुगुणम् अर्थम् आह -- **भावो मनोवृत्ति-विशेष** इति।  
 तम् एव विशेषं विशदयति -- **मयि स्पृहयालव** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+भावः - मनोवृत्तिविशेषः । मयि स्पृहयालवो वो मां भजन्त इत्यर्थः – The meaning of भाव in भावसमन्विताः is a: is a particular function of the mind. That is explained as – desiring ME only they meditate upon ME is the meaning.
+
+मां भजन्ते – The अवतार सौलभ्य of Bhagavan is indicated by the word माम्. Lord Krishna says this directly. The wonderful auspicious qualities such as सौशील्य – a superior person mixing with the lowly ones as though there is no difference. These qualities are most useful for भजने and so association with such qualities is the meaning of योग in मम विभूति योगं च – explained as सौशील्य-सौन्दर्य-वात्सल्यादिकल्याणगुणगणयोगम्. One who is qualified by all these qualities is to be meditated upon. And these qualities are indicative of all other innumerable qualities associated with Lord.
+
+The word सौन्दर्य also indicates the groups of attributes of the most attractive divine auspicious form – आकर्षकतम-दिव्य मङ्गलविग्रह. मत्वा भावसमन्विताः - The meditative nature of mind arises out of such knowledge. And the nature of that knowledge is मयि स्पॄहयालवः - desiring ME intensely with utmost love.
+
+</details>
 </details>
 </details>
 
@@ -134,275 +165,6 @@ The wise are the illuminated sages (jñānis). And they comprehend Me in My nati
 The wise worship Me in such aspects. They are bhāva-samanvitāḥ. Bhāva is a certain function or attitude of the mind, when it is directed to Me in loving devotion. The wise work their minds in order that it may enter into such a mood.
 
 How?
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P19]] Sloka 10.8
-
-विभूतिज्ञानविपाकरूपां  
-विभूतिज्ञानविपाकरूपां भक्तिवृद्धि  
-भक्तिवृद्धि  
-भक्तिवृद्धि दर्शयति  
-दर्शयति  
-दर्शयति –  
-
-Increase in Bhakti of the form of perfection of the knowledge of Bhagavan’s sovereignty is shown with an example here: The meaning of earlier teachings is explained by showing an example. The knowledge of sovereignty of Lord itself gets modified as devotion is shown here.
-
-अहं  
-अहं सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रभवो  
-प्रभवो  
-प्रभवो मत्तः  
-मत्तः  
-मत्तः सर्वं  
-सर्वं  
-सर्वं प्रवर्तते  
-प्रवर्तते  
-प्रवर्तते ।  
-इति  
-इति मत्वा  
-मत्वा  
-मत्वा भजन्ते  
-भजन्ते  
-भजन्ते मां  
-मां  
-मां बुधा  
-बुधा  
-बुधा भावसमन्विताः  
-भावसमन्विताः  
-भावसमन्विताः ।।।।।।।। 8 ॥  
-8 ॥  
-अहं सर्वस्य प्रभव: I am the cause of creation of the entire world consisting of sentient and non-  
-sentients. सर्वं मत्त: प्रवर्तते Everything is being made to function by ME only इति मत्वा knowing thus  
-बुधा: the knowledgeable ones or wise ones भावसमन्विता: seeking ME only and having developed  
-great love towards ME मां भजन्ते they worship ME.  
-अहं  
-अहं सर्वस्य  
-सर्वस्य  
-सर्वस्य विचित्रचिदचित्प्रपञ्चस्य  
-विचित्रचिदचित्प्रपञ्चस्य  
-विचित्रचिदचित्प्रपञ्चस्य, प्रभवः  
-प्रभवः  
-प्रभवः - उत्पत्तिकारणम्  
-उत्पत्तिकारणम्  
-उत्पत्तिकारणम्, , , , सर्वं  
-सर्वं  
-सर्वं मत्त  
-मत्त  
-मत्त एव  
-एव  
-एव प्रवर्तते  
-प्रवर्तते  
-प्रवर्तते, , , , इति  
-इति  
-इति इदं  
-इदं  
-इदं मम  
-मम  
-मम स्वाभाविकंस्  
-वाभाविकंस्  
-वाभाविकं  
-निरङ्कुशैश्वर्यं  
-निरङ्कुशैश्वर्यं, सौशील्यसौन्दर्यवात्सल्यादिकल्याणगुणगणयोगं  
-सौशील्यसौन्दर्यवात्सल्यादिकल्याणगुणगणयोगं  
-सौशील्यसौन्दर्यवात्सल्यादिकल्याणगुणगणयोगं च मत्वा  
-मत्वा  
-मत्वा बुबुबुबुधाः  
-धाः  
-धाः - ज्ञानिनो  
-ज्ञानिनो  
-ज्ञानिनो भावसमन्विताः  
-भावसमन्विताः  
-भावसमन्विताः मां  
-मां  
-मां -  
-सर्वकल्याणगुणान्वितं  
-सर्वकल्याणगुणान्वितं भजन्ते  
-भजन्ते  
-भजन्ते । भा  
-भा  
-भाव: : : : - मनोवृत्तिविशेषः  
-मनोवृत्तिविशेषः  
-मनोवृत्तिविशेषः । मयि  
-मयि  
-मयि स्पृहयालवोस्  
-पृहयालवोस्  
-पृहयालवो मां  
-मां  
-मां भजन्त  
-भजन्त  
-भजन्त इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-अहं  
-अहं सर्वस्य  
-सर्वस्य  
-सर्वस्य विचित्रचिदचित्प्रपञ्चस्य  
-विचित्रचिदचित्प्रपञ्चस्य  
-विचित्रचिदचित्प्रपञ्चस्य, , , , प्रभवः  
-प्रभवः  
-प्रभवः - उत्पत्तिकारणम्  
-उत्पत्तिकारणम्  
-उत्पत्तिकारणम्, , , , - The meaning of  
-
-The meaning of
-
-The meaning of सर्वस्य  
-सर्वस्य  
-सर्वस्य is the entirety of this  
-
-is the entirety of this world consisting of world consisting of the wonderful collectivity of sentient and non the wonderful collectivity of sentient and non the wonderful collectivity of sentient and non-sentients, sentients,
-
-sentients, प्रभव  
-प्रभव  
-प्रभव: means here  
-
-: means here cause of creation. (in the sloka
-
-cause of creation. (in the sloka नमे  
-नमे  
-नमे विदु  
-विदु  
-विदु: : : : सुरगणा  
-सुरगणा  
-सुरगणा: : : : प्रभवं  
-प्रभवं  
-प्रभवं न महर्षय  
-महर्षय  
-महर्षय:, it was explained as  
-
-:, it was explained as
-
-:, it was explained as प्रभाव  
-प्रभाव  
-प्रभाव) but here  
-
-) but here it means
-
-it means उत्पत्तिकारणम्  
-उत्पत्तिकारणम्  
-उत्पत्तिकारणम्.  
-सर्वं  
-सर्वं मत्त  
-मत्त  
-मत्त एव  
-एव  
-एव प्रवर्तते  
-प्रवर्तते  
-प्रवर्तते, , , , इति  
-इति  
-इति इदं  
-इदं  
-इदं मम  
-मम  
-मम स्वाभाविकंस्  
-वाभाविकंस्  
-वाभाविकं नि  
-नि  
-निरङ्कुशैश्वर्यं  
-रङ्कुशैश्वर्यं  
-रङ्कुशैश्वर्यं, , , , - Everything functions being ruled by ME only,  
-
-Everything functions being ruled by ME only, thus knowing this natural sovereignty of MINE which is unchallenged,
-
-सौशील्यसौन्दर्यवात्सल्यादिकल्याणगुणगणयोगं  
-सौशील्यसौन्दर्यवात्सल्यादिकल्याणगुणगणयोगं च मत्वा  
-मत्वा  
-मत्वा – And the association of the groups of most  
-
-And the association of the groups of most auspicious attributes such as
-
-auspicious attributes such as सौशील्य  
-सौशील्य  
-सौशील्य, , , , सौन्दर्य  
-सौन्दर्य  
-सौन्दर्य, , , , वात्सल्य  
-वात्सल्य  
-वात्सल्य etc. having known these,  
-
-etc. having known these, Page 19 of 77
-
-[[P20]] बुधाः  
-बुधाः - ज्ञानिनो  
-ज्ञानिनो  
-ज्ञानिनो भावसमन्विताः  
-भावसमन्विताः  
-भावसमन्विताः मां  
-मां  
-मां - सर्वकल्याणगुणान्वितं  
-सर्वकल्याणगुणान्वितं  
-सर्वकल्याणगुणान्वितं भजन्ते  
-भजन्ते  
-भजन्ते – बुधा  
-बुधा  
-बुधा: means the knowledgeable ones,  
-
-: means the knowledgeable ones, worship ME as being endowed with all the auspicious qualities.
-
-भाव  
-भाव: : : : - मनोवृत्तिविशेषः  
-मनोवृत्तिविशेषः  
-मनोवृत्तिविशेषः । मयि  
-मयि  
-मयि स्पृहयालस्  
-पृहयालस्  
-पृहयालवो  
-वो  
-वो मां  
-मां  
-मां भजन्त  
-भजन्त  
-भजन्त इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – The meaning of  
-
-The meaning of
-
-The meaning of भाव  
-भाव  
-भाव in  
-
-in
-
-in भावसमन्विता  
-भावसमन्विता  
-भावसमन्विता: is a  
-
-: is a particular function of the mind. That is explained as particular function of the mind. That is explained as – desiring ME only they meditate upon ME desiring ME only they meditate upon ME is the meaning.
-
-सर्वस्य प्रभव: - The word सर्वस्य here is to be taken without any reduction in sense and hence it is  
-
-explained as including everything such as the Brahma and others who are also effects. So
-
-bhashya is विचित्रचिदचिद्प्रपञ्चस्य. The word प्रभव: is not meaning mere act of creation but being  
-the cause of creation. So उत्पत्तिकारणम् is bahshya. It includes the association of all auspicious  
-qualities such as सर्वज्ञत्व, सर्वशक्तित्व, वात्सल्य, दया etc which are all useful for creation.  
-मत्त: सर्वं प्रवर्तते – This shows even all the powers that Brahma and others have are also under my  
-control. स्  
-वाभाविकं निरङ्कुशैश्वर्यम् – The word स्वाभाविकम् eliminates all other Demigods who are known as  
-ईश्वरs. This ऐश्वर्य of Lord is established by shruti itself and not obtained from someone else and  
-there is nothing above this. Shruti says न तस्य ईशे कश्च  
-न. There is no other ईश्वर for HIM – no other  
-
-ruler. He is the Supreme ruler and such Supremacy is natural to HIM.
-
-मां भजन्ते – The अवतार सौलभ्य of Bhagavan is indicated by the word माम्. Lord Krishna says this  
-directly. The wonderful auspicious qualities such as सौशील्य – a superior person mixing with the  
-lowly ones as though there is no difference. These qualities are most useful for भजने and so  
-association with such qualities is the meaning of योग in मम विभूति योगं च – explained as सौशील्य-  
-सौन्दर्य-वात्सल्यादिकल्याणगुणगणयोगम्. One who is qualified by all these qualities is to be meditated  
-
-upon. And these qualities are indicative of all other innumerable qualities associated with Lord.
-
-The word सौन्दर्य also indicates the groups of attributes of the most attractive divine auspicious  
-form – आकर्षकतम-दिव्य  
-मङ्गलविग्रह.  
-मत्वा भावसमन्विता: - The meditative nature of mind arises out of such knowledge. And the nature  
-of that knowledge is मयि स्पॄहयालव: - desiring ME intensely with utmost love.  
-
-Page 20 of 77
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

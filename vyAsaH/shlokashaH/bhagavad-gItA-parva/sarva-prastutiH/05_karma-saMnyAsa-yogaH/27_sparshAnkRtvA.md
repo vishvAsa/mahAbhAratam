@@ -96,6 +96,22 @@ seated with his trunk straightened in a posture fit for meditation (Yoga);
 "नासाग्र-न्यस्त-लोचनः" इत्यादि-प्रकरणान्तरोक्त्या च  
 **भ्रुवोर् अन्तरे कृत्वा** इत्यस्यैकार्थ्यम् आह -- **नासाग्र** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+उक्तं कर्मयोगं स्वलक्ष्यभूतयोगशिरस्कम् उपसंहरति – The Karmayoga that was taught so far has योग which is of the nature of आत्मावलोकन or experience of the self as the prominent part is told here in conclusion. This also reminds of the
+
+गीतार्थसङ्ग्रह summary of the first 6 chapters – ज्ञानकर्मात्मिके निष्ठे योगलक्ष्ये सुसंस्कृते । आत्मानुभूतिसिद्ध्यर्थे पूर्वषट्केन चोदिते ॥. The word योग is explained by Deshika as ‘योगोऽत्र आसनादिविशेषपरिकरवान् साक्षात्कारार्थम् आत्मावलोकन अपरनामा चित्तसमाधानविशेषरूपो व्यापारः’. The ध्यानयोग which is taught in the next chapter is indicated here. स् पर्शान्कृत्वास्पर्शान्कृत्वा बहिर्बाह्यांश्च क्षुश्चै वान्तरेह्य वान्तरे भ्रुवोः ।
+
+बाान् स्पर्शान् बहिःकृत्वा Keeping the external senses away भ्रुवोः अन्तरे चक्षुः focusing the sight on the spot between the eye brows नासाभ्यन्तरचारिणौ प्राणापानौ समौकृत्वा maintaining the inhalation and exhalation (uchvaasa nishvaasa) which are acting inside the nose with equal pace यतेन्द्रियः मनोबुद्धिः having controlled the senses, mind and बुद्धि, विगतेच्छाभयक्रोधः being without desire, fear or anger मोक्षपरायणः having liberation as the sole purpose मुनिः यः one who is practicing only contemplation of the Self सः सदामुक्त एव such a person is as good as liberated only. बाह्यान्ान् वि विषयस्पर्शान् बहिः कृत्वा - बाह्ये न्द्रियव्यापारं बाह्येापारं सर्वम् उपसंहृत्य, योगयोग्यासने ऋजुकाय उपविश्य, चक्षुषी भ्रुवोः अन्तरे - नासाग्रे विन्यस्य, नासाभ्यन्तरचारिणौ प्राणापानौ समौ कृत्वा - उच्छ्वासनिः श्वासौ समगती कृत्वा, आत्मावलोकनात् अन्यत्र प्रवृत्त्यनर्हेन्द्रि प्रवृत्त्यनर्हेन्द्रियमनोबुद्धिः, ततएव विगतेच्छाभयक्रोधः,:,:, मोक्षपरायणः - मोक्षैकप्रयोजनः,:,:, मुनिः - आत्मावलोकनशीलो यः, सदा मुक्त एव सः - साध्यदशायाम् इव साधनदशायाम् अपि मुक्त एव स इत्यर्थः ।
+
+Keeping away the external senses – meaning withdrawing all activities of external senses organs, seating oneself in a proper seat fit for meditation of self positioning the body straight, focusing the gaze inbetween the eye brows – at the root of the nose, making प्राण and अपान equal meaning making the inhalation and exhalation equal in measure, having senses, mind and बुद्धि not capable of getting diverted to anything other than the contemplation of Self, for that reason only being free from desire, fear and anger, मोक्षपरायणः - having liberation as the sole purpose, मुनिः meaning being steadfast in the contemplation of the Self, one who is such as सदा मुक्त एव – meaning just as in the state of fulfillment of result, even during the state of practicing the means he will be as good as liberated only.
+
+=== additional notes ===
+
+योग is अष्टाङ्गयोग which is an accessory to even Bhaktiyoga but there paramatma dhyaana is done while here Jivatma dhyaana is done. Samadhi is angi while the remaining seven are angas or accessories. Yama, niyama, aasana (शुचौ देशे समासीनः or as told in Yoga darshana स्थिरसुखमासनम्) etc., praanaayaama, pratyaahaara (withdrawing senses from all sense objects), dhaarana, dhyaana. Samaadhi is angi that is achieved with these accessories.
+
+</details>
 </details>
 
 **नासाभ्यन्तर-चारिणौ प्राणापानौ समौ कृत्वा** उच्छ्वास-निश्श्वासौ सम-गती कृत्वा,
@@ -133,6 +149,16 @@ making the senses, Manas and intellect no longer capable of anything except the 
 साक्षात्कारात्यन्ताव्यवहित-पूर्वावस्था-विषयत्वाद् यत-शब्दस्य **प्रवृत्त्य्-अनर्हे**त्यर्थ उक्तः।  
 "स्पर्शान् कृत्वा बहिर् बाह्यान्" इत्यत्र प्रवृत्ति-निवारणम्;  
 "**यतेन्द्रिय**" इत्यादौ तु तत्-फल-भूता प्रवृत्त्य्-अनर्हतेत्यपुनरुक्तिर् इति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+बाान् विषयस्पर्शान् बहिः कृत्वा - बाह्ये न्द्रियव्यापारं सर्वम् उपसंहृत्य,– The mula has बाह्यान् स्पर्शान् – since the word स्पर्श indicates experience and brings to memory the objects of experience, it is commented as बाह्यान् विषयस्पर्शान्. The meaning of बहिः कृत्वा is thus commented as withdrawing all the functions of the outward senses. He should be like पश्यन्नपि न पश्यति, श्रुण्वन्नपि न शृणोति etc. This is pratyaahaara. आहार is anything taken in through any sense organ. योगयोग्यासने ऋजुकाय उपविश्य, चक्षुषी भ्रुवोः अन्तरे - नासाग्रे विन्यस्य, - The meaning is explained as योगयोग्यासने and नासाग्रे विन्यस्य in line with what is going to be told in next chapter as उपविश्यासने युᲴयात् (6-12) and संप्रेक्ष्य नासिकाग्रम् (6-13). If the sight is fixed inbetween eyebrows, one would not see anything else.
+
+नासाभ्यन्तरचारिणौ प्राणापानौ समौ कृत्वा - उच्छ्वासनिः श्वासौ समगती कृत्वा, - The breath which goes out of the nostril comes in and is called प्राण and अपान. So meaning of समौ कृत्वा is given as समगती कृत्वा. Since the movement of air happens by itself, the विधि is for समौ कृत्वा – since the place of movement cannot be same, the pace is to be made equal. Neither inhaling for too long not exhaling too long.
+
+All these are भौतिक or physical. Next one should control the mind is told. आत्मावलोकनात् अन्यत्र प्रवृत्त्यनर्हेन्द्रियमनोबुद्धिः, - For स्पर्शान् कृत्वा बहिर्बाह्यान् stoppage of functioning was told. So यतेन्द्रिय मनो बुद्धिः is explained as प्रवृत्यनर्हते in anything other than the Self which is the result of previous step and so there is no repetition or पुनरुक्ति. Since आत्मावलोकन is immediately prior to attaining vision of Self, it is told as प्रवृत्ति अनर्ह. ततएव विगतेच्छाभयक्रोधः, मोक्षपरायणः - मोक्षैकप्रयोजनः, मुनिः - आत्मावलोकनशीलो यः, - The word मुनिः indicates the state of realization of Self during योग. So commented as आत्मावलोकनशीलः. सदा मुक्त एव सः - साध्यदशायाम् इव साधनदशायाम् अपि मुक्त एव स इत्यर्थः – The meaning of मुक्त एव is मुक्तप्रायः.
+
 </details>
 </details>
 
@@ -183,230 +209,6 @@ Sri Krsna now says that Karma Yoga, described above, which is facilitated by the
 <details><summary>Govindacharya</summary>
 
 Shutting out all outward (sense-) contacts ; fixing the eyes between the brows ; equalizing the nasal currents prāṇa and apāna' ;
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P58]] Sloka 27, 28
-
-उक्तं  
-उक्तं कर्मयोगं  
-कर्मयोगं  
-कर्मयोगं स्वलक्ष्यभूतयोगशिरस्कम्स्  
-वलक्ष्यभूतयोगशिरस्कम्स्  
-वलक्ष्यभूतयोगशिरस्कम् उपसंहरति  
-उपसंहरति  
-उपसंहरति –  
-The Karmayoga that was taught so far has योग which is of the nature of आत्मावलोकन or  
-
-experience of the self as the prominent part is told here in conclusion. This also reminds of the
-
-गीतार्थसङ्ग्रह summary of the first 6 chapters – ज्ञानकर्मात्मिके निष्ठे योगलक्ष्ये सुसंस्कृते । आत्मानुभूतिसिद्ध्यर्थे  
-पूर्वषट्केन चोदिते ॥. The word योग is explained by Deshika as ‘योगोऽत्र आसनादिविशेषपरिकरवान्  
-साक्षात्कारार्थम् आत्मावलोकन अपरनामा चित्तसमाधानविशेषरूपो व्य  
-ापार:’. The ध्यानयोग which is taught in the  
-next chapter is indicated here. स्  
-पर्शान्कृत्वास्  
-पर्शान्कृत्वा बहिर्बा  
-बहिर्बा  
-बहिर्बाह्य  
-ांश्च  
-क्षुश्चै  
-वान्तरेह्य  
-वान्तरे भ्रुवोः  
-भ्रुवोः  
-भ्रुवोः ।  
-प्राणापानौ  
-प्राणापानौ समौ  
-समौ  
-समौ कृत्वा  
-कृत्वा  
-कृत्वा नासाभ्यन्तरचारिणौ  
-नासाभ्यन्तरचारिणौ  
-नासाभ्यन्तरचारिणौ ।।।।।।।। 27 ॥  
-27 ॥  
-यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः  
-यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः ।  
-विगतेच्छाभयक्रोधो  
-विगतेच्छाभयक्रोधो यः  
-यः  
-यः सदा  
-सदा  
-सदा मुक्त  
-मुक्त  
-मुक्त एव  
-एव  
-एव सः  
-सः  
-सः ।।।।।।।। 28 ॥  
-28 ॥  
-
-Page 58 of 63
-
-[[P59]] बा  
-ान् स्पर्शान् बहि:कृत्वा Keeping the external senses away भ्रुवो: अन्तरे चक्षु: focusing the sight on the  
-spot between the eye brows नासाभ्यन्तरचारिणौ प्राणापानौ समौकृत्वा maintaining the inhalation and  
-exhalation (uchvaasa nishvaasa) which are acting inside the nose with equal pace यतेन्द्रिय:  
-मनोबुद्धि: having controlled the senses, mind and बुद्धि, विगतेच्छाभयक्रोध: being without desire, fear  
-or anger मोक्षपरायण: having liberation as the sole purpose मुनि: य: one who is practicing only  
-contemplation of the Self स: सदामुक्त एव such a person is as good as liberated only.  
-बाह्य  
-ान्  
-ान् वि  
-वि  
-विषयस्पर्शान्  
-षयस्पर्शान्  
-षयस्पर्शान् बहिः  
-बहिः  
-बहिः कृत्वा  
-कृत्वा  
-कृत्वा - बाह्ये  
-न्द्रियव्य  
-ापारं  
-बाह्ये  
-ापारं सर्वम्  
-सर्वम्  
-सर्वम् उपसंहृत्य  
-उपसंहृत्य  
-उपसंहृत्य, , , , योगयोग्यासने  
-योगयोग्यासने  
-योगयोग्यासने ऋजुकाय  
-ऋजुकाय  
-ऋजुकाय उपविश्य  
-उपविश्य  
-उपविश्य, , , , चक्षुषी  
-चक्षुषी  
-चक्षुषी भ्रुवोः  
-भ्रुवोः  
-अन्तरे  
-अन्तरे - नासाग्रे  
-नासाग्रे  
-नासाग्रे विन्यस्य  
-विन्यस्य  
-विन्यस्य, , , , नासाभ्यन्तरचारिणौ  
-नासाभ्यन्तरचारिणौ  
-नासाभ्यन्तरचारिणौ प्राणापानौ  
-प्राणापानौ  
-प्राणापानौ समौ  
-समौ  
-समौ कृत्वा  
-कृत्वा  
-कृत्वा - उच्छ्वासनिः  
-उच्छ्वासनिः  
-उच्छ्वासनिः श्वासौ  
-श्वासौ  
-श्वासौ समगती  
-समगती  
-समगती कृत्वा  
-कृत्वा  
-कृत्वा, , , ,  
-आत्मावलोकनात्  
-आत्मावलोकनात् अन्यत्र  
-अन्यत्र  
-अन्यत्र प्रवृत्त्यनर्हेन्द्रि  
-प्रवृत्त्यनर्हेन्द्रि  
-प्रवृत्त्यनर्हेन्द्रियमनोबुद्धिः  
-यमनोबुद्धिः  
-यमनोबुद्धिः, , , , ततएव  
-ततएव  
-ततएव विगतेच्छाभयक्रोध  
-विगतेच्छाभयक्रोध  
-विगतेच्छाभयक्रोध:,  
-
-:,
-
-:, मोक्षपरायण  
-मोक्षपरायण  
-मोक्षपरायण: : : : - मोक्षैकप्रयोजन  
-मोक्षैकप्रयोजन  
-मोक्षैकप्रयोजन:,  
-
-:,
-
-:, मुनिः  
-मुनिः  
-मुनिः -  
-आत्मावलोकनशीलो  
-आत्मावलोकनशीलो यः  
-यः  
-यः, , , , सदा  
-सदा  
-सदा मुक्त  
-मुक्त  
-मुक्त एव  
-एव  
-एव स: : : : - साध्यदशायाम्  
-साध्यदशायाम्  
-साध्यदशायाम् इव  
-इव  
-इव साधनदशायाम्  
-साधनदशायाम्  
-साधनदशायाम् अपि  
-अपि  
-अपि मुक्त  
-मुक्त  
-मुक्त एव  
-एव  
-एव स इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-
-Keeping away the external senses – meaning withdrawing all activities of external senses organs, seating oneself in a proper seat fit for meditation of self positioning the body straight,
-
-focusing the gaze inbetween the eye brows – at the root of the nose, making प्राण and अपान  
-
-equal meaning making the inhalation and exhalation equal in measure, having senses, mind
-
-and बुद्धि not capable of getting diverted to anything other than the contemplation of Self, for that  
-reason only being free from desire, fear and anger, मोक्षपरायण: - having liberation as the sole  
-purpose, मुनि: meaning being steadfast in the contemplation of the Self, one who is such as सदा  
-मुक्त एव – meaning just as in the state of fulfillment of result, even during the state of practicing  
-
-the means he will be as good as liberated only.
-
-=== additional notes ===
-
-योग is अष्टाङ्गयोग which is an accessory to even Bhaktiyoga but there paramatma dhyaana is  
-
-done while here Jivatma dhyaana is done. Samadhi is angi while the remaining seven are
-
-angas or accessories. Yama, niyama, aasana (शुचौ देशे समासीन: or as told in Yoga darshana  
-स्थिरसुखमासनम्) etc., praanaayaama, pratyaahaara (withdrawing senses from all sense objects),  
-
-dhaarana, dhyaana. Samaadhi is angi that is achieved with these accessories. Page 59 of 63
-
-[[P60]] बा  
-ान् विषयस्पर्शान् बहिः कृत्वा - बाह्ये  
-न्द्रियव्य  
-ापारं सर्वम् उपसंहृत्य,– The mula has बाह्य  
-ान् स्पर्शान् – since  
-the word स्पर्श indicates experience and brings to memory the objects of experience, it is  
-commented as बाह्य  
-ान् विषयस्पर्शान्. The meaning of बहि: कृत्वा is thus commented as withdrawing  
-all the functions of the outward senses. He should be like पश्यन्नपि न पश्यति, श्रुण्वन्नपि न शृणोति etc.  
-This is pratyaahaara. आहार is anything taken in through any sense organ.  
-योगयोग्यासने ऋजुकाय उपविश्य, चक्षुषी भ्रुवोः अन्तरे - नासाग्रे विन्यस्य, - The meaning is explained as  
-योगयोग्यासने and नासाग्रे विन्यस्य in line with what is going to be told in next chapter as उपविश्यासने  
-युᲴयात् (6-12) and संप्रेक्ष्य नासिकाग्रम् (6-13). If the sight is fixed inbetween eyebrows, one would not  
-
-see anything else.
-
-नासाभ्यन्तरचारिणौ प्राणापानौ समौ कृत्वा - उच्छ्वासनिः श्वासौ समगती कृत्वा, - The breath which goes out of  
-the nostril comes in and is called प्राण and अपान. So meaning of समौ कृत्वा is given as समगती कृत्वा.  
-Since the movement of air happens by itself, the विधि is for समौ कृत्वा – since the place of  
-
-movement cannot be same, the pace is to be made equal. Neither inhaling for too long not exhaling too long.
-
-All these are भौतिक or physical. Next one should control the mind is told.  
-आत्मावलोकनात् अन्यत्र प्रवृत्त्यनर्हेन्द्रियमनोबुद्धिः, - For स्पर्शान् कृत्वा बहिर्बाह्य  
-ान् stoppage of functioning was  
-told. So यतेन्द्रिय मनो बुद्धि: is explained as प्रवृत्यनर्हते in anything other than the Self which is the  
-result of previous step and so there is no repetition or पुनरुक्ति. Since आत्मावलोकन is immediately  
-prior to attaining vision of Self, it is told as प्रवृत्ति अनर्ह.  
-ततएव विगतेच्छाभयक्रोध:, मोक्षपरायण: - मोक्षैकप्रयोजन:, मुनिः - आत्मावलोकनशीलो यः, - The word मुनि:  
-indicates the state of realization of Self during योग. So commented as आत्मावलोकनशील:.  
-सदा मुक्त एव स: - साध्यदशायाम् इव साधनदशायाम् अपि मुक्त एव स इत्यर्थः – The meaning of मुक्त एव is  
-मुक्तप्राय:.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

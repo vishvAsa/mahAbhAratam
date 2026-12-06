@@ -103,6 +103,29 @@ title = "10 अनेकवक्त्रनयनमनेकाद्भु�
 अतो यथा-श्रुत एवार्थः।  
 एतच् चारम्भ-भाष्य एव अचिन्त्य-शब्देन स्थापितम् इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तच्च ईदृ ईदृशम् –
+
+And that is of this nature -
+
+अनेक वक्त्रनयनम् Having many faces and eyes अनेकाद्भुतदर्शनम् having sights that are manifold and superlative अनेक दिव्याभरणं having many supernatural ornaments दिव्यानेकोद्यतायुधं having many supernatural weapons held high दिव्य माल्याम्बरधरं wearing supernatural garlands and cloths दिव्य गन्धानुलेपनं being smeared with supernatural perfumes सर्वाश्च र्यमयम् having all the wonders अनन्तं not limited by place, time etc विश्वतोमुखं having face in all directions of the world देवम् (रूपं दर्शयामास) resplendent with brilliance, such wonderful form HE revealed. देवं द्योतमानम्, अनन्तं – कालत्रयवर्ति-निखिलजगदाश्रयतया देशकालपरिच्छेदानर्हं, विश्तोमुखं – विश्वदिग्वर्तिमुखं, स् वोचितस्वोचित-दिव्याम्बर-गन्धमाल्याभरणायुधान्वितम् ।  
+दिव्य म् means dazzling with brilliant form, अनन्तम् means being the refuge of the entire world due to its existence at all three times that which cannot be thought of as limited by space or time,
+
+विश्वतोमुखम् means facing in all directions, adorned with divine raiments, divine perfumes, garlands, oranaments and weapons suitable to its unique form – Bhagavan revealed such form of HIS.
+
+अनेकवक्त्रनयनम् – The अनेकत्व or manifold nature in वक्त्र, आभरण and आयुध is through the variety in the many classes or जाति in each. The association of many वक्त्रs with several classes is taught for meditation of विश्वरूप in the आगमशास्त्रs. अनेकाद्भुतदर्शनम् – The vision is manifold and outstanding. There is nothing that exceeds that wonderful nature of that vision is the meaning.
+
+देवम् – This does not indicate जाति or class as in देव, मनुष्य etc. That meaning is of no use in this context. Here this word should be taken in the sense of ‘being associated with divine auspicious form’. That is explained in bhashya as द्योतमानम्. It is from the root द्यु कान्तौ. अनन्तम् – It is अनन्त because it is the refuge of the entire world. The aspect of not being limited by time or space happens through the essential nature and also through the divine auspicious form
+
+– स्वरूप and दिव्य मङ्गलविग्रहद्वारा. आनन्त्य is in स्वरूप. And because this word appears among the attributes of the divine form of Lord, it applies to the divine form only. दृष्ट्वाद्भुतं रूपमुग्रम् (गी. 11-
+
+20) is going to be told later by Arjuna. So it becomes clear that what is told as अनन्तायामविस्तार, अद्भुत and अत्युग्र are all applicable to the Form of Lord. Here the सर्वाश्रयत्व is not to be understood as through अस्त्रभूषणs because it is clearly stated as देव देवस्य शरीरे where the अनन्तायामविस्तार is told as an attribute of शरीर. These slokas are to be taken along with दर्शयामास told the previous sloka.
+
+Sloka
+
+</details>
 </details>
 
 **विश्वतोमुखं** विश्व-दिग्-वर्ति-मुखं,
@@ -161,128 +184,6 @@ He explains the same resplendence expressed by the term 'Divyam':
 <details><summary>Govindacharya</summary>
 
 Of countless mouths and eyes, the cynosure of marvels, of countless divine adornments, of countless divine weapons;
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P16]] Sloka 11.10, 11
-
-तच्च  
-तच्च ईदृ  
-ईदृ  
-ईदृशम्  
-शम्  
-शम् –  
-
-And that is of this nature And that is of this nature -
-
-अनेकवक्त्रनयनमनेकाद्भुतदर्शनम्  
-अनेकवक्त्रनयनमनेकाद्भुतदर्शनम् ।  
-अनेकदिव्य  
-ाभरणं  
-ाभरणं दिव्य  
-ानेकोद्यतायुधम्  
-दिव्य  
-ानेकोद्यतायुधम् ।।।।।।।। 10 ॥  
-10 ॥  
-दिव्य  
-माल्याम्बरधरं  
-माल्याम्बरधरं दिव्य  
-गन्धानुलेपनम्  
-दिव्य  
-गन्धानुलेपनम् ।  
-
-Page 16 of 89
-
-[[P17]] सवा  
-र्यमयं  
-सर्वाश्च  
-र्यमयं देवमनन्तं  
-देवमनन्तं  
-देवमनन्तं विश्वतोमुखम्  
-विश्वतोमुखम्  
-विश्वतोमुखम् ।।।।।।।। 11 ॥  
-11 ॥  
-अनेक वक्त्रनयनम् Having many faces and eyes अनेकाद्भुतदर्शनम् having sights that are manifold and  
-superlative अनेक दिव्य  
-ाभरणं having many supernatural ornaments दिव्य  
-ानेकोद्यतायुधं having many  
-supernatural weapons held high दिव्य  
-माल्याम्बरधरं wearing supernatural garlands and cloths  
-दिव्य  
-गन्धानुलेपनं being smeared with supernatural perfumes सर्वाश्च  
-र्यमयम् having all the wonders  
-अनन्तं not limited by place, time etc विश्वतोमुखं having face in all directions of the world देवम् (रूपं  
-दर्शयामास) resplendent with brilliance, such wonderful form HE revealed.  
-देवं  
-देवं द्योतमानम्द्य  
-ोतमानम्द्य  
-ोतमानम्, , , , अनन्तं  
-अनन्तं  
-अनन्तं – कालत्रयवर्ति  
-कालत्रयवर्ति  
-कालत्रयवर्ति-निखिलजगदाश्रयतया  
-निखिलजगदाश्रयतया  
-निखिलजगदाश्रयतया देशकालपरिच्छेदानर्हं  
-देशकालपरिच्छेदानर्हं  
-देशकालपरिच्छेदानर्हं, , , , विश्तोमुखं  
-विश्तोमुखं  
-विश्तोमुखं – विश्वदिग्वर्तिमुखं  
-विश्वदिग्वर्तिमुखं  
-विश्वदिग्वर्तिमुखं, , , , स्  
-वोचितस्  
-वोचित-दिव्य  
-ाम्बर  
-दिव्य  
-ाम्बर-गन्धमाल्याभरणायुधान्वितम्  
-गन्धमाल्याभरणायुधान्वितम्  
-गन्धमाल्याभरणायुधान्वितम् ।  
-दिव्य  
-म्  
-म् means dazzling with brilliant form,  
-
-means dazzling with brilliant form,
-
-means dazzling with brilliant form, अनन्तम्  
-अनन्तम्  
-अनन्तम् means being the refuge of the entire world  
-
-means being the refuge of the entire world means being the refuge of the entire world due due to its existence at all three times that which cannot be thought of as limited by space or time,
-
-विश्वतोमुखम्  
-विश्वतोमुखम् means facing in all directions, adorned with divine raiments, divine perfumes,  
-
-means facing in all directions, adorned with divine raiments, divine perfumes, garlands, oranaments and weapons suitable to its unique form garlands, oranaments and weapons suitable to its unique form – Bhagavan revealed such form Bhagavan revealed such form of HIS.
-
-अनेकवक्त्रनयनम् – The अनेकत्व or manifold nature in वक्त्र, आभरण and आयुध is through the variety in  
-the many classes or जाति in each. The association of many वक्त्रs with several classes is taught  
-for meditation of विश्वरूप in the आगमशास्त्रs.  
-अनेकाद्भुतदर्शनम् – The vision is manifold and outstanding. There is nothing that exceeds that  
-
-wonderful nature of that vision is the meaning.
-
-देवम् – This does not indicate जाति or class as in देव, मनुष्य etc. That meaning is of no use in this  
-
-context. Here this word should be taken in the sense of ‘being associated with divine auspicious
-
-form’. That is explained in bhashya as द्योतमानम्. It is from the root द्यु कान्तौ.  
-अनन्तम् – It is अनन्त because it is the refuge of the entire world. The aspect of not being limited by  
-
-time or space happens through the essential nature and also through the divine auspicious form
-
-– स्वरूप and दिव्य  
-मङ्गलविग्रहद्वारा. आनन्त्य is in स्वरूप. And because this word appears among the  
-attributes of the divine form of Lord, it applies to the divine form only. दृष्ट्वाद्भुतं रूपमुग्रम् (गी. 11-  
-
-Page 17 of 89
-
-[[P18]] 20) is going to be told later by Arjuna. So it becomes clear that what is told as अनन्तायामविस्तार,  
-अद्भुत and अत्युग्र are all applicable to the Form of Lord.  
-Here the सर्वाश्रयत्व is not to be understood as through अस्त्रभूषणs because it is clearly stated as देव  
-देवस्य शरीरे where the अनन्तायामविस्तार is told as an attribute of शरीर.  
-These slokas are to be taken along with दर्शयामास told the previous sloka.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

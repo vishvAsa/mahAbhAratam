@@ -70,6 +70,26 @@ title = "45 त्रैगुण्यविषया वेदा"
 स्वयं प्रसज्य प्रतिषेधे जम्बाल-मज्जन-क्षालन-समत्वाद् इत्य् अभिप्रायः।  
 **कथं वेति** -- वेद-विरुद्धं हि त्याज्यतयोपदेश्यं, न तु वेद-विहितम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+–
+
+Here an objection arise. Vedas are teaching what is हिततम, uttmost good, to all. But now, the kamya karmas that are ordained by the Vedas and also those who are interested in the fruits of those karmas are all ridiculed as not to be accepted by Arjuna. So, what is ordained,
+
+विहित is taught as त्याज्य, to be rejected and is that not wrong? Also, would it not lead to अप्रामाण्य of कर्मविधिशास्त्र, that is, invalidity of the part of the Vedas ordaining those karmas. If those are प्रमाण, valid, then the upadesha of rejecting them would become अप्रमाण, invalid. पुनर्जन्मप्रसवानि – means पुनर्जन्म येषां प्रसवभूतम् – re-birth comes from them. The देहविशेषपरिग्रह – obtaining a new body according to one’s karmas – happens due to the karmas which are left over after enjoying the fruits of some other karma in svarga etc.
+
+मातापितृसहस्रेभ्यो वत्सलतरं शास्त्रम् – Is told by Bhashyakarar and also Shankaracharya. Becasue Vedas teach us प्रिय and हित – so it is called as माता and पितृ – the word सहस्र indicates innumerable - that Vedas are continuing for ever in all our janmas unlike औपाधिकमातापितृs. वत्सलतर – means It is common to all आत्मs, and teach means for getting चतुर्विधपुरुषार्थs and what is needed to eliminate अपुरुषार्थ and are always present, are eternal. This is indicated by Bhashyakarar as आत्मोज्जीवने प्रवृत्ताः. किमर्थं वदन्ति – They are हितोपदेशिs and so there is no question of cheating.
+
+It is not also for simply attracting people and leading them to some other fruits. Because in each prakarana, the vaidika karmas are meant for specific fruits.
+
+So, it cannot be accepted that such Vedas would teach one means which would only lead to अपरिमितदुःख which is like विषसंपृक्तमधुभोजनोपदेशवत् and is not correct. If they do so, then it is to be rejected only.
+
+कथं वा वेदोदितानि त्याज्यतया उच्यन्ते – If something is to be rejected it cannot be वेदविहित is the भाव. गुण्यविषयात्रै गुण्यविषया वेदाः निस्त्रैगुण्यो भवार्जुन ।
+
+अर्जुन Hey Arjuna, वेदाः the Vedas are त्रैगुण्य विषयाः addressing those who have abundance of the gunas - satva, rajas and tamas. निस्त्रिगुण्यो भव You do not become one having abundance of the three gunas. निर्द्वन्द्वः Not being under the control of the dualities of samsara, नित्यसत्वस्थः having stayed steadfast in excess of satva guna alone निर्योगक्षेमः not focusing on attaining and protecting the wordly benefits आत्मवान् become one who has known the nature of the individual self, become one who knows जीवात्म वरूप. सर्वतः संप्लुतोदके उदपाने In a waterbed which has water all around यावानर्थः तावान् one needs as much as one has use for it. सर्वेषु वेदेषु In all theh Vedas विजानतः ब्राह्मणस्य for a Brahmin who is knowledgeable यावानर्थः तावान् only the beneficial part is to be used.
+
+</details>
 </details>
 
 ॥2.45॥ त्रयो गुणाः **त्रैगुण्यं** सत्त्व-रजस्-तमांसि;  
@@ -144,6 +164,36 @@ If the Vedas had not explained to these persons the means for the attainment of 
 
 **अत** इति -- उक्त-प्रकारेण काम्योपदेशस्य हिततमत्वाद् इत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+- Here the meaning of
+
+गुण्य is सत्वरजस्तमःप्रचुराः पुरुषाः - Vedas are स्वर्गादिफलकरण-इतिकत ता-अधिकारिविशेषादिविषयाः - so they are not mere सत्वरजस्तमोविषयाः. So सत्वरजस्तमःप्रचुराः is told. तत्तद्गुणप्राचुर्यात् पुरुषाः तत्तत् शब्देन उपचर्यन्ते – people who have abundance of these qualities are called by those names itself –
+
+one who has lot of सत्वगुण is called a सात्विक etc. तद्विषया वेदाः, तमः प्रचुराणां रजः प्रचुराणां सत्त्वप्रचुराणां च वत्सलतरतया एव हितम् अवबोधयन्ति वेदाः
+
+– Vedas address those people and they teach what is हित to all these अधिकारिs with great compassion. It is not that in one अधिकारि itself all the three gunas are in abundance. So that it is clearly stated in bhashya as तमःप्रचुराणां, रजःप्रचुराणां etc. Here the order of the adhikaris is reversed
+
+– Swamy Deshika observes that it is because there are more people who are तमःप्रचुराः, less are रजःप्रचुराः and even less are सत्वप्रचुराः. This order also indicates those who yearn for ऐहिक, आमुष्मिक and आपवर्गिक फलs. यदि एषां स्वगुणानुगुण्येन स्वर्गादिसाधनम् एव हितं न अवबोधयन्ति, तदा एव ते रजस्तमःप्रचुरतया सात्त्विकफलमोक्षविमुखाः स्वापेक्षितफलसाधनम् अजानन्तः कामप्रावण्यविवशा अनुपादेयेषु उपादेयभ्रान्त्या प्रविष्टाः प्रणष्टा भवेयुः
+
+– If it is not teaching according to one’s nature, then those who do not have सत्वगुणप्राचुर्य would not have any valid means to attain what they are interested in and they will indulge in all wrong things and resort to what is not to be accepted and will be totally lost.
+
+वगुणानुगुण्येन – Just as a doctor advices different people different medicines and foods based on their nature which may have वात-पित्त-कफ etc. and tells them what is not to be accepted/eaten etc. in the same way Vedas also teach different अधिकरिs different karmas according to their nature. If not, a person without getting such advice from a doctor, may consume poison and die. Or, people may resort to stealing and such acts.
+
+And, one who has thirst, immediately what is to be given is रसायन and such things which will remove the thirst.
+
+सात्त्विकफलमोक्षविमुखाः स्वापेक्षितफलसाधनम् अजानन्तः – मोक्षवैमुख्य and not knowing the means to स्वापेक्षितफल are due to तमस्. कामप्रावण्य etc is due to तमस् or रजस्. Those who are obsessed with other desires are not able to control themselves from not doing काम्यकर्मs. So they will resort to means which are not to be resorted to. They are
+
+पुरुषार्थयोग्यतागन्धरहिताः. अतः त्रैगुण्यविषयात्रै गुण्यविषयात्रै गुण्यविषया वेदाः – So because of all these reasons (अतः), for them काम्योपदेश only is हिततम and so the हिततमत्व of Vedas is also justified.
+
+And, Vedas are teaching what is good for all the different types of adhikaris.
+
+– Now that you are
+
+सत्वप्रचुर because you have surrendered unto me asking for ‘यत् मे निि तं श्रेयं तत् ब्रूहि शिषस्तेऽहं शाधि मां त्वां प्रपन्नम्’ – which shows सत्वप्राचुर्य. That is why here Krishna says ‘निस्त्रैगुण्यो भाव अर्जुन’. The words अर्जुन and अवदात are पर्याय शब्दs. अवदात means white, blameless, cleansed, pure, clean, excellent etc. And, सत्व is also addressed as शुक्ल and so by addressing him as अर्जुन the अधिकारिवैषम्य is shown.
+
+</details>
 </details>
 
 त्वं तु **निस्त्रैगुण्यो** भव।  
@@ -178,6 +228,24 @@ Be you free from the three Gunas. Try to acire Sattva in abundance; increase tha
 पुरुष-व्यापारासाध्यत्वेन प्रेषणानुपपत्तेर् आशीरूपाम् इव दृश्यत इत्य् अत्राह -- **न तद्** इति।  
 रजस्-तमः-प्राचुर्य-हेतु-भूताहारादिकं परित्यजेत्य् उक्तं भवति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+त्वं तदेव वर्धय – So you should try to increase that सत्वगुण only and not तमस् and रजस् by विहित-अकरण, and निषिद्धकरण. नान्योन्यसंकीर्णगुणत्रयप्रचुरो भव –Bhashya makes it very clear the meaning of निस्त्रिगुण्यो भव. Though the निषेध in निस्त्रिगुण्यो applies equally to all three gunas, how can it be taken only for सत्व? If such a doubt arises, Bhashyakarar answers it by this. The निषेध applies to all three gunas but it is सङ्कीर्णविषय – mixing up of all three gunas. Sometimes tamas being high, sometimes rajas being high etc. So the meaning of निस्त्रैगुण्यो भव is that eliminating dominance of तमस् and रजस्, always try to have icreased सत्व guna alone. If such a meaning is not given, the word नित्यसत्वस्थः cannot be explained properly.
+
+न तत्प्राचुर्यं वर्धय इत्यर्थः – How to become सत्वप्रचुर – is by rejecting food and others which will lead to प्राचुर्य of रजस् and तमस्. Do not do anything which will increase तमस् and रजस्. निर्द्वन्द्वः निर्गतसकलसांसारिकस्वभावः – The meaning of निर्द्वन्द्वः is very vast – it includes all types of dualities which are the cause of पुण्य and पाप and are of सांसारिकस्वभाव. नित्यसत्त्वस्थः गुणद्वयरहितनित्यप्रवृद्धसत्त्वस्थो भव
+
+– Be always established in increased satvaguna devoid of effects of rajas and tamas. Only if satvaguna is blocked by other gunas, you cannot become नित्यप्रवृद्धसत्वस्थ. So it is not just ‘सत्वस्थ’ because that can happen to all humans, but it is नित्यप्रवृद्धसत्वस्थ. अतः त्रैगुण्यविषयात्रै गुण्यविषयात्रै गुण्यविषया वेदाः, त्वं तु निस्त्रैगुण्यो भव, इदानीं सत्त्वप्रचुरः त्वं तदेव वर्धय, नान्योन्यसंकीर्णगुणत्रयप्रचुरो भव । न तत्प्राचुर्यं वर्धय इत्यर्थः । निर्द्वन्द्वः निर्गतसकलसांसारिकस्वभावः । नित्यसत्त्वस्थः गुणद्वयरहितनित्यप्रवृद्धसत्त्वस्थो भव ।
+
+- Now it is easier said than done – how can one know this is tamas, I am now increasing this, this is rajas, I am avoiding it etc.
+
+So can there be a विधि like this – सत्वं वर्धय. आर्जुन does not know the means to increase satva or reduce tamas/rajas etc. So if he gets a doubt, that is answered also says Bhashyakarar: If you ask how to do it? –
+
+निर्योगक्षेमः is in those which are outside of what is needed for a मुमुक्षु – मुमुक्षोर्विहितव्य तिरिक्तविषय. आत्मवान् भव – means आत्मस्वरूपान्वेषणपरो भव. What is gained from being like this?
+
+एवं – If you are like this, then रजस् and तमस् will subside and सत्व will increase. So Bhashyakarar makes clear the meaning of Krishna’s teaching – you should not do anything keeping the gunas themselves as the objects in focus but if you practice निर्योगक्षेम and become आत्मस्वरूपान्वेषणपर as told, then you will automatically leave असात्विक-आहार-सेवन etc. and they will increase satva and other guns would subside, is the bhaava.
+
+</details>
 </details>
 
 **निर्-द्वन्द्वः** निर्गत-सकल-सांसारिक-स्वभावः।  
@@ -201,6 +269,18 @@ Be free from the pairs of opposites; be free from all the characteristics of wor
 अत एव च प्रवृद्धत्वम्।  
 गुणान्तराभिभवे हि नित्य-प्रवृद्धिर् न स्याद् इति भावः।  
 सत्त्व-सम्बन्ध-मात्रस्य सर्व-क्षेत्रज्ञ-साधारणत्वान् **नित्य-प्रवृद्धेत्य्** उक्तम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Now the अधिकारिभेद is being made clear with a निदर्शन - न च वेदोदितं सर्वं सर्वस्य उपादेयम् – The धर्मs which are found in the Vedas are all meant for specific वर्ण, आश्रम, प्रवर, चरण etc. – for specific adhikAri specific karmas are told. This is well established in the Vedas.
+
+यथा सर्वार्थपरिकल्पिते – Having all the requirements of all aspirants based on the different specific requirements of each. OR, सर्व may mean all uses
+
+– a water front may be used by one for bath, one for washing cloths, one for getting water for pooja etc.
+
+सर्वतः संप्लुतोदके उदपाने – उदपान means कूप, तटाक etc. – well or pond etc. पिपासोः यावान् अर्थः यावद् एव प्रयोजनं पानीयम् तावद् एव तेन उपादीयते न सर्वम्; - One who is thirsty will drink as much water is needed to remove the thirst and not all the water in the pond.
+
 </details>
 </details>
 
@@ -230,6 +310,22 @@ If it is estioned how that is possible, the reply is as follows. Never care to a
 स्वस्यैवाप्रमत्तता-गर्भ-स्व-बुद्धि-विशेषतः प्राप्त्य्-अपेक्षया सम्बन्ध-विषयः प्रत्ययः।  
 यद्वा स्वरूपान्वेषणाद् एव ह्य् अयम् आत्मानं लभते, अन्यथा आत्म-हानिर् एव स्याद् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवम् सर्वेषु च वेदेषु ब्राह्मणस्य विजानतः वैदिकस्य मुमुक्षोः यदेव मोक्षसाधनं तद् एव उपादेयम्, न अन्यत् - The चकार in सर्वेषु च shows that it has everything – what is needed and not needed for a specific adhikari. That which is not needed for one might be needed for another.
+
+ाह्मणस्य विजानतः वैदिकस्य मुमुक्षोः – Bhashyakarar gives a very apt meaning for this here. The word ब्राह्मणस्य विजानतः - is commented as वैदिकस्य मुमुक्षोः - very
+
+special interpretation according to prakarana. ब्राह्मण here means वैदिक – one who is वेदाधिकारि or has studied the Vedas. If ब्राह्मण means जाति, then Arjuna being a क्षत्रिय it does not fit here. Also, since ब्रह्मविद्या is common to all three varnas, there is nothing that is specifically to be told about ब्राह्मण. Also, विजानतः - one who knows only can start doing the karmas which are told in कामाधिकार of purvamimamsa. So, Swami Deshika gives the निरुक्ति for this as per Bhashya – ब्रह्म अणतीतिाह्मणः - ब्रह्म here means वेदः. Here it is also specifically told as वेदेषु. So the ब्राह्मणशब्द is वैदिकमात्रपर. So there is no विरोध in teaching to a क्षत्रिय. In Shankarabhashya ब्राह्मणशब्द is given a meaning सन्यासि. We do not accept it. In our siddhanta all the ashramas are eligible for moksha, not just सन्यासाश्रम. In Chandogya it is said त्रयो धर्मस्कन्धाः - ब्रह्मचारि, गृहस्थ, वानप्रस्थ+सन्यासि and it says ब्रह्मसंस्थः अमृतत्वमेति – any of them can do upasana/prapatti and attain moksha, not just सन्यासि. विजानतः means विशिष्टज्ञानवत्वम् – that विशिष्टत्व is by knowing what is to be accepted (उपादेय) and what is to be rejected (हेय). A मुमुक्षु only will have that kind of knowledge.
+
+यदेव मोक्षसाधनं तद् एव उपादेयम्, न अन्यत् – तावान् means even if something is told in the Vedas, for a मुमुक्षु anything which is other than मोक्षसाधन is not उपादेय because he is not an adhikari for that as he does not aspire for those fruits. He aspires for only Moksha and he should consider only those means which will get him moksha.
+
+This is also told elsewhere as असारम् अल्पसारं च सारं सारतरं त्यजेत् । भजेत् सारतमं शास्त्रे रत्नाकर इवामृतम् ॥ - Though so many different things came during amruta mathana, they took only amruta.
+
+The dharmas of one varna, one ashrama is not upadeya for another varna or ashrama. That does not mean that Vedas should not tell them. Vedas being मातापितृसहस्रेभ्यो वत्सलतरं शास्त्रम्, tell everything useful for everyone. So, even if many things are told in the Vedas, a person should select those for his needs only and reject the others (in this case those which are मोक्षसाधनव्य तिरिक्त for a मुमुक्षु), is the bhaava.
+
+</details>
 </details>
 
 एवं वर्तमानस्य ते रजस्-तमः-प्रचुरता नश्यति, सत्त्वं च वर्धते।  
@@ -256,563 +352,6 @@ If you conduct yourself in this way, the preponderance of Rajas and Tamas will b
 <details><summary>Govindacharya</summary>
 
 The Vedas relate to (all) the three qualitiesfootnote{See Lect: XIV for an exhaustive treatment of the guṇas. These are the three main characteristicsof matter which keep the world moving. Satva is the tendency to produce goodness, purity, &c., Rajas is the tendency to act in the world with passions; and Tamas is the tendency to sloth, evil &c.}; be free, Arjuna! of the three qualities; be free from the 'pairs'; be ever wedded to 'satva'; be unconcerned about acquisitions and their care; be (ever) ātmā-concerned.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P42]] Sloka 45 Page 42 of 57
-
-[[P43]] एवम्  
-अत्यन्ताल्पफलानि  
-पुनर्जन्मप्रसवानि  
-कर्माणि  
-मातापितृसहसेभ्यः  
-अपि  
-वत्सलतरतया  
-आत्मोपजीवने  
-प्रवृत्ता  
-वेदाः  
-किमर्थं  
-वदन्ति  
-कथं  
-वा  
-वेदोदितानि  
-त्याज्यतया  
-उच्यन्ते  
-इति  
-अत्रअत्रअत्रअत्र आह  
-
-–
-
-Here an objection arise. Vedas are teaching what is हिततम, uttmost  
-
-good, to all. But now, the kamya karmas that are ordained by the Vedas and also those who are interested in the fruits of those karmas are all ridiculed as not to be accepted by Arjuna. So, what is ordained,
-
-विहित is taught as त्याज्य, to be rejected and is that not wrong ? Also,  
-would it not lead to अप्रामाण्य of कर्मविधिशास्त्र, that is, invalidity of the  
-part of the Vedas ordaining those karmas. If those are प्रमाण, valid,  
-then the upadesha of rejecting them would become अप्रमाण, invalid.  
-पुनर्जन्मप्रसवानि – means पुनर्जन्म येषां प्रसवभूतम् – re-birth comes from them. The  
-देहविशेषपरिग्रह – obtaining a new body according to one’s karmas – happens  
-
-due to the karmas which are left over after enjoying the fruits of some other karma in svarga etc.
-
-मातापितृसहस्रेभ्यो वत्सलतरं शास्त्रम् – Is told by Bhashyakarar and also  
-Shankaracharya. Becasue Vedas teach us प्रिय and हित – so it is called as  
-माता and पितृ – the word सहस्र indicates innumerable - that Vedas are  
-continuing for ever in all our janmas unlike औपाधिकमातापितृs. वत्सलतर –  
-means It is common to all आत्मs, and teach means for getting चतुर्विधपुरुषार्थs  
-and what is needed to eliminate अपुरुषार्थ and are always present, are  
-eternal. This is indicated by Bhashyakarar as आत्मोज्जीवने प्रवृत्ता:.  
-किमर्थं वदन्ति – They are हितोपदेशिs and so there is no question of cheating.  
-
-It is not also for simply attracting people and leading them to some other fruits. Because in each prakarana, the vaidika karmas are meant for specific fruits.
-
-So, it cannot be accepted that such Vedas would teach one means which
-
-would only lead to अपरिमितदु:ख which is like विषसंपृक्तमधुभोजनोपदेशवत् and is  
-
-not correct. If they do so, then it is to be rejected only.
-
-कथं वा वेदोदितानि त्याज्यतया उच्यन्ते – If something is to be rejected it cannot be  
-वेदविहित is the भाव.  
-गुण्यविषयात्रै  
-गुण्यविषया वेदा  
-: निस्त्रैगुण्यो  
-भवार्जुन  
-।  
-निर्द्वन्द्वो  
-नित्यसत्वस्थो  
-निर्योगक्षेम  
-आत्मवान्  
-॥ 45 ॥  
-
-Page 43 of 57
-
-[[P44]] यावानथ  
-यावानर्थ  
-उदपाने  
-सर्वत  
-: संप्लुतोदके  
-।  
-तावान्  
-सर्वेषु  
-वेदेषु  
-ब्राह्मणस्यब्र  
-ाह्मणस्यब्र  
-ाह्मणस्य विजानत  
-: ॥ 46 ॥  
-अर्जुन Hey Arjuna, वेदा: the Vedas are त्रैगुण्य विषया: addressing those who have  
-abundance of the gunas - satva, rajas and tamas. निस्त्रिगुण्यो भव You do not  
-become one having abundance of the three gunas. निर्द्वन्द्व: Not being under  
-the control of the dualities of samsara, नित्यसत्वस्थ: having stayed  
-steadfast in excess of satva guna alone निर्योगक्षेम: not focusing on  
-attaining and protecting the wordly benefits आत्मवान् become one who has  
-known the nature of the individual self, become one who knows जीवात्म  
-वरूप.  
-सर्वत: संप्लुतोदके उदपाने In a waterbed which has water all around यावानर्थ: तावान्  
-one needs as much as one has use for it. सर्वेषु वेदेषु In all theh Vedas  
-विजानत: ब्राह्मणस्य for a Brahmin who is knowledgeable यावानर्थ: तावान् only the  
-
-beneficial part is to be used.
-
-योत्र  
-यो गुणाः  
-त्रैगुण्यंत्रै  
-गुण्यंत्रै  
-गुण्यं सत्त्वरजस्तमांसि  
-; सत्त्वरजस्तमःप्रचुराः  
-पुरुषाः  
-त्रैगुण्यशब्देनत्रै  
-गुण्यशब्देनत्रै  
-गुण्यशब्देन उच्यन्ते  
-। तद्विषया  
-वेदाः  
-, तमः  
-प्रचुराणां  
-रजः  
-प्रचुराणां  
-सत्त्वप्र  
-सत्त्वप्रचुराणां  
-चुराणां  
-च वत्सलतरतया  
-एव  
-हितम्  
-अवबोधयन्ति  
-वेदाः  
-।यदि  
-एषां  
-स्वगुणानुगुण्येनस्  
-वगुणानुगुण्येनस्  
-वगुणानुगुण्येन स्वर्गादिसाधनम्स्  
-वर्गादिसाधनम्स्  
-वर्गादिसाधनम् एव  
-हितं  
-न अवबोधयन्ति  
-, तदा  
-एव  
-तेतेतेते रजस्तमःप्रचुरतया  
-सात्त्विकफलमोक्षविमुखाः  
-स्वापेक्षितफलसाधनम्स्  
-वापेक्षितफलसाधनम्स्  
-वापेक्षितफलसाधनम् अजानन्तः  
-कामप्रावण्यविवशा  
-अनुपादेयेषु  
-उपादेयभ्रान्त्या  
-प्रविष्टाः  
-प्रणष्टा  
-भवेयुः  
-। अतः  
-त्रैगुण्यविषयात्रै  
-गुण्यविषयात्रै  
-गुण्यविषया वेदाः  
-, त्वं  
-तुतुतुतु निस्त्रैगुण्यो  
-भव  
-
-,
-
-इदानीं  
-सत्त्वप्रचुरः  
-त्वं  
-तदेव  
-वर्धय  
-, नान्योन्यसंकीर्णगुणत्रयप्रचुरो  
-भव  
-। न तत्प्राचुर्यं  
-वर्धय  
-इत्यर्थः  
-। निर्द्वन्द्वः  
-निर्गतसकलसांसारिकस्वभावः  
-। नित्यसत्त्वस्थः  
-गुणद्वयरहितनित्यप्रवृ  
-गुणद्वयरहितनित्यप्रवृद्धसत्त्वस्थो  
-द्धसत्त्वस्थो  
-भव  
-। कथम्  
-? इति  
-चेत्  
-, निर्योगक्षेमः  
-आत्मस्वरूपतत्प्राप्त्युपायबहिर्भूतानाम्  
-अर्थानां  
-योगं  
-प्राप्तानां  
-च क्षेमं  
-परित्यज्य  
-आत्मवान्  
-भव  
-, आत्मस्वरूपान्वेषणपरो  
-भव  
-।  
-अप्राप्तस्  
-य  
-प्राप्तिः  
-योगः  
-, प्राप्तस्  
-य  
-परिरक्षणं  
-क्षेमः  
-। एवं  
-वर्तमानस्य  
-तेतेतेते रजस्तमः  
-प्रचुरता  
-नश्यति  
-सत्त्वं  
-च वर्धते  
-। 45 ।  
-योत्र  
-यो गुणाः  
-त्रैगुण्यंत्रै  
-गुण्यंत्रै  
-गुण्यं सत्त्वरजस्तमांसि  
-; सत्त्वरजस्तमःप्रचुराः  
-पुरुषाः  
-त्रैगुण्यशब्देनत्रै  
-गुण्यशब्देनत्रै  
-गुण्यशब्देन उच्यन्ते  
-
-- Here the meaning of
-
-गुण्य is सत्वरजस्तम:प्रचुरा: पुरुषा: - Vedas are स्वर्गादिफलकरण-इतिकत  
-ता-  
-अधिकारिविशेषादिविषया: - so they are not mere सत्वरजस्तमोविषया:. So  
-सत्वरजस्तम:प्रचुरा: is told. तत्तद्गुणप्राचुर्यात् पुरुषा: तत्तत् शब्देन उपचर्यन्ते – people who  
-
-have abundance of these qualities are called by those names itself –
-
-one who has lot of सत्वगुण is called a सात्विक etc.  
-तद्विषया  
-वेदाः  
-, तमः  
-प्रचुराणां  
-रजः  
-प्रचुराणां  
-सत्त्वप्रचुराणां  
-च वत्सलतरतया  
-एव  
-हितम्  
-अवबोधयन्ति  
-वेदाः  
-
-– Vedas
-
-address those people and they teach what is हित to all these अधिकारिs  
-with great compassion. It is not that in one अधिकारि itself all the  
-
-three gunas are in abundance. So that it is clearly stated in bhashya
-
-as तम:प्रचुराणां, रज:प्रचुराणां etc. Here the order of the adhikaris is reversed  
-
-Page 44 of 57 [[P45]] – Swamy Deshika observes that it is because there are more people who
-
-are तम:प्रचुरा:, less are रज:प्रचुरा: and even less are सत्वप्रचुरा:. This order  
-also indicates those who yearn for ऐहिक, आमुष्मिक and आपवर्गिक फलs.  
-यदि  
-एषां  
-स्वगुणानुगुण्येनस्  
-वगुणानुगुण्येनस्  
-वगुणानुगुण्येन स्वर्गादिसाधनम्स्  
-वर्गादिसाधनम्स्  
-वर्गादिसाधनम् एव  
-हितं  
-न अवबोधयन्ति  
-, तदा  
-एव  
-तेतेतेते रजस्तमःप्रचुरतया  
-सात्त्विकफलमोक्षविमुखाः  
-स्वापेक्षितफलसाधनम्स्  
-वापेक्षितफलसाधनम्स्  
-वापेक्षितफलसाधनम् अजानन्तः  
-कामप्रावण्यविवशा  
-अनुपादेयेषु  
-उपादेयभ्रान्त्या  
-प्रविष्टाः  
-प्रणष्टा  
-भवेयुः  
-
-– If it is not teaching according to one’s nature, then those who
-
-do not have सत्वगुणप्राचुर्य would not have any valid means to attain what  
-
-they are interested in and they will indulge in all wrong things and resort to what is not to be accepted and will be totally lost.
-
-वगुणानुगुण्येन – Just as a doctor advices different people different  
-medicines and foods based on their nature which may have वात-पित्त-कफ  
-
-etc. and tells them what is not to be accepted/eaten etc. in the same
-
-way Vedas also teach different अधिकरिs different karmas according to  
-
-their nature. If not, a person without getting such advice from a doctor, may consume poison and die. Or, people may resort to stealing and such acts.
-
-And, one who has thirst, immediately what is to be given is रसायन and  
-
-such things which will remove the thirst.
-
-सात्त्विकफलमोक्षविमुखाः स्वापेक्षितफलसाधनम् अजानन्तः – मोक्षवैमुख्य and not knowing the means  
-to स्वापेक्षितफल are due to तमस्.  
-कामप्रावण्य etc is due to तमस् or रजस्. Those who are obsessed with other  
-desires are not able to control themselves from not doing काम्यकर्मs. So  
-
-they will resort to means which are not to be resorted to. They are
-
-पुरुषार्थयोग्यतागन्धरहिता:.  
-अतः  
-त्रैगुण्यविषयात्रै  
-गुण्यविषयात्रै  
-गुण्यविषया वेदाः  
-– So because of all these reasons (अत:), for them  
-काम्योपदेश only is हिततम and so the हिततमत्व of Vedas is also justified.  
-
-And, Vedas are teaching what is good for all the different types of adhikaris.
-
-त्वं  
-तुतुतुतु निस्त्रैगुण्यो  
-भव  
-, इदानीं  
-सत्त्वप्रचुरः  
-त्वं  
-तदेव  
-वर्धय  
-, नान्योन्यसंकीर्णगुणत्रयप्रचुरो  
-भव  
-
-– Now that you are
-
-सत्वप्रचुर because you have surrendered unto me asking for ‘यत् मे निि  
-तं श्रेयं  
-तत् ब्रूहि शिषस्तेऽहं शाधि मां त्वां प्रपन्नम्’ – which shows सत्वप्राचुर्य. That is why here  
-Krishna says ‘निस्त्रैगुण्यो भाव अर्जुन’. The words अर्जुन and अवदात are पर्याय शब्दs.  
-अवदात means white, blameless, cleansed, pure, clean, excellent etc.  
-And, सत्व is also addressed as शुक्ल and so by addressing him as अर्जुन the  
-अधिकारिवैषम्य is shown.  
-
-Page 45 of 57
-
-[[P46]] त्वं तदेव वर्धय – So you should try to increase that सत्वगुण only and not तमस्  
-and रजस् by विहित-अकरण, and निषिद्धकरण.  
-नान्योन्यसंकीर्णगुणत्रयप्रचुरो भव –Bhashya makes it very clear the meaning of निस्त्रिगुण्यो  
-भव. Though the निषेध in निस्त्रिगुण्यो applies equally to all three gunas, how  
-can it be taken only for सत्व ? If such a doubt arises, Bhashyakarar  
-answers it by this. The निषेध applies to all three gunas but it is  
-सङ्कीर्णविषय – mixing up of all three gunas. Sometimes tamas being high,  
-sometimes rajas being high etc. So the meaning of निस्त्रैगुण्यो भव is that  
-eliminating dominance of तमस् and रजस्, always try to have icreased सत्व  
-guna alone. If such a meaning is not given, the word नित्यसत्वस्थ: cannot  
-
-be explained properly.
-
-न तत्प्राचुर्यं  
-वर्धय  
-इत्यर्थः  
-– How to become सत्वप्रचुर – is by rejecting food and others  
-which will lead to प्राचुर्य of रजस् and तमस्. Do not do anything which will  
-increase तमस् and रजस्.  
-निर्द्वन्द्वः  
-निर्गतसकलसांसारिकस्वभावः  
-– The meaning of निर्द्वन्द्व: is very vast – it includes  
-all types of dualities which are the cause of पुण्य and पाप and are of  
-सांसारिकस्वभाव.  
-नित्यसत्त्वस्थः  
-गुणद्वयरहितनित्यप्रवृद्धसत्त्वस्थो  
-भव  
-
-– Be always established in increased satvaguna devoid of effects of rajas and tamas. Only if satvaguna is
-
-blocked by other gunas, you cannot become नित्यप्रवृद्धसत्वस्थ. So it is not  
-just ‘सत्वस्थ’ because that can happen to all humans, but it is  
-नित्यप्रवृद्धसत्वस्थ.  
-अतः  
-त्रैगुण्यविषयात्रै  
-गुण्यविषयात्रै  
-गुण्यविषया वेदाः  
-, त्वं  
-तुतुतुतु निस्त्रैगुण्यो  
-भव  
-, इदानीं  
-सत्त्वप्रचुरः  
-त्वं  
-तदेव  
-वर्धय  
-, नान्योन्यसंकीर्णगुणत्रयप्रचुरो  
-भव  
-। न  
-तत्प्राचुर्यं  
-वर्धय  
-इत्यर्थः  
-। निर्द्वन्द्वः  
-निर्गतसकलसांसारिकस्वभावः  
-। नित्यसत्त्वस्थः  
-गुणद्वयरहितनित्यप्रवृद्धसत्त्वस्थो  
-भव  
-।  
-कथम्  
-? इति  
-चेत्  
-, निर्योगक्षेमः  
-आत्मस्वरूपतत्प्राप्त्युपायबहिर्भूतानाम्  
-अर्थानां  
-योगं  
-प्राप्तानां  
-च क्षेमं  
-परित्यज्य  
-आत्मवान्  
-भव  
-
-,
-
-आत्मस्वरूपान्वेषणपरो  
-भव  
-। अप्राप्तस्  
-य  
-प्राप्तिः  
-योगः  
-, प्राप्तस्  
-य  
-परिरक्षणं  
-क्षेमः  
-। एवं  
-वर्तमानस्य  
-तेतेतेते रजस्तमः  
-प्रचुरता  
-नश्यति  
-सत्त्वं  
-च वर्धते  
-
-- Now it is easier said than done – how can one know this is tamas, I am now increasing this, this is rajas, I am avoiding it etc.
-
-So can there be a विधि like this – सत्वं वर्धय. आर्जुन does not know the means  
-
-to increase satva or reduce tamas/rajas etc. So if he gets a doubt, that is answered also says Bhashyakarar: If you ask how to do it? –
-
-निर्योगक्षेम आत्मवान् – अप्राप्तस्  
-य प्राप्ति: योग: प्राप्तस्  
-य परिरक्षणं क्षेम: - So the निषेध in  
-
-Page 46 of 57
-
-[[P47]] निर्योगक्षेम: is in those which are outside of what is needed for a मुमुक्षु –  
-मुमुक्षोर्विहितव्य  
-तिरिक्तविषय.  
-आत्मवान् भव – means आत्मस्वरूपान्वेषणपरो भव. What is gained from being like  
-
-this ?
-
-एवं – If you are like this, then रजस् and तमस् will subside and सत्व will  
-
-increase. So Bhashyakarar makes clear the meaning of Krishna’s teaching – you should not do anything keeping the gunas themselves as
-
-the objects in focus but if you practice निर्योगक्षेम and become  
-आत्मस्वरूपान्वेषणपर as told, then you will automatically leave असात्विक-आहार-  
-सेवन etc. and they will increase satva and other guns would subside, is  
-
-the bhaava.
-
-The next sloka … यावानर्थ –  
-न च वेदोदितं  
-सव  
-सर्वं  
-सर्वस्य  
-उपादेयम्  
--यथा  
-सर्वार्थपरिकल्पिते  
-सर्वतः  
-संप्लुतोदके  
-उदपाने  
-पिपासोः  
-यावान्  
-अर्थः  
-यावद्  
-एव  
-प्रयोजनं  
-पानीयम्  
-तावद्  
-एव  
-तेन  
-उपादीयते  
-न सर्वम्  
-; एवम्  
-सर्वेषु  
-च वेदेषु  
-ब्राह्मणस्यब्र  
-ाह्मणस्यब्र  
-ाह्मणस्य विजानतः  
-वैदिकस्य  
-मुमुक्षोः  
-यदेव  
-मोक्षसाधनं  
-तद्  
-एव  
-उपादेयम्  
-, न अन्यत्  
-। 46 ।  
-Now the अधिकारिभेद is being made clear with a निदर्शन -  
-न च वेदोदितं सर्वं सर्वस्य उपादेयम् – The धर्मs which are found in the Vedas are all  
-meant for specific वर्ण, आश्रम, प्रवर, चरण etc. – for specific adhikAri  
-
-specific karmas are told. This is well established in the Vedas.
-
-यथा सर्वार्थपरिकल्पिते – Having all the requirements of all aspirants based on  
-the different specific requirements of each. OR, सर्व may mean all uses  
-
-– a water front may be used by one for bath, one for washing cloths, one for getting water for pooja etc.
-
-सर्वतः संप्लुतोदके उदपाने – उदपान means कूप, तटाक etc. – well or pond etc.  
-पिपासोः यावान् अर्थः यावद् एव प्रयोजनं पानीयम् तावद् एव तेन उपादीयते न सर्वम्; - One who is thirsty  
-
-will drink as much water is needed to remove the thirst and not all the water in the pond.
-
-एवम् सर्वेषु च वेदेषु ब्राह्मणस्य विजानतः वैदिकस्य मुमुक्षोः यदेव मोक्षसाधनं तद् एव उपादेयम्, न अन्यत् - The चकार  
-in सर्वेषु च shows that it has everything – what is needed and not needed  
-
-for a specific adhikari. That which is not needed for one might be needed for another.
-
-ाह्मणस्य विजानतः वैदिकस्य मुमुक्षोः – Bhashyakarar gives a very apt meaning for  
-this here. The word ब्राह्मणस्य विजानत: - is commented as वैदिकस्य मुमुक्षो: - very  
-
-Page 47 of 57
-
-[[P48]] special interpretation according to prakarana. ब्राह्मण here means वैदिक –  
-one who is वेदाधिकारि or has studied the Vedas. If ब्राह्मण means जाति, then  
-Arjuna being a क्षत्रिय it does not fit here. Also, since ब्रह्मविद्या is common  
-
-to all three varnas, there is nothing that is specifically to be told
-
-about ब्राह्मण. Also, विजानत: - one who knows only can start doing the  
-karmas which are told in कामाधिकार of purvamimamsa.  
-So, Swami Deshika gives the निरुक्ति for this as per Bhashya – ब्रह्म अणतीति  
-ाह्मण: - ब्रह्म here means वेद:. Here it is also specifically told as वेदेषु.  
-So the ब्राह्मणशब्द is वैदिकमात्रपर. So there is no विरोध in teaching to a क्षत्रिय.  
-In Shankarabhashya ब्राह्मणशब्द is given a meaning सन्यासि. We do not accept  
-
-it. In our siddhanta all the ashramas are eligible for moksha, not
-
-just सन्यासाश्रम. In Chandogya it is said त्रयो धर्मस्कन्धा: - ब्रह्मचारि, गृहस्थ,  
-वानप्रस्थ+सन्यासि and it says ब्रह्मसंस्थ: अमृतत्वमेति – any of them can do  
-upasana/prapatti and attain moksha, not just सन्यासि.  
-विजानत: means विशिष्टज्ञानवत्वम् – that विशिष्टत्व is by knowing what is to be  
-accepted (उपादेय) and what is to be rejected (हेय). A मुमुक्षु only will have  
-
-that kind of knowledge.
-
-यदेव मोक्षसाधनं तद् एव उपादेयम्, न अन्यत् – तावान् means even if something is told in  
-the Vedas, for a मुमुक्षु anything which is other than मोक्षसाधन is not उपादेय  
-
-because he is not an adhikari for that as he does not aspire for those fruits. He aspires for only Moksha and he should consider only those means which will get him moksha.
-
-This is also told elsewhere as असारम् अल्पसारं च सारं सारतरं त्यजेत् । भजेत् सारतमं  
-शास्त्रे रत्नाकर इवामृतम् ॥ - Though so many different things came during amruta  
-
-mathana, they took only amruta.
-
-The dharmas of one varna, one ashrama is not upadeya for another varna or ashrama. That does not mean that Vedas should not tell them. Vedas
-
-being मातापितृसहस्रेभ्यो वत्सलतरं शास्त्रम्, tell everything useful for everyone. So,  
-
-even if many things are told in the Vedas, a person should select those for his needs only and reject the others (in this case those
-
-which are मोक्षसाधनव्य  
-तिरिक्त for a मुमुक्षु), is the bhaava.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

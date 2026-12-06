@@ -58,6 +58,19 @@ title = "29 अपाने जुह्वति"
 **प्राणायाम-परायणा** इत्य् अनेन वर्ग-त्रयस्य सामान्य-सङ्ग्रहः क्रियत इति व्यञ्जनाय  
 **प्राणायामेषु निष्ठां कुर्वन्तीति** पृथग्-वाक्यं कृतम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अपरे नियताहाराः प्राणान्प्राणेषु जुह्वति । first half of sloka 30 ॥  
+first half of sloka 30 ॥
+
+अपरे प्राणायामपरायणाः Some others who are dedicated to Pranayaama नियताहाराः restricting food intake अपाने जुह्वति प्राणं offer as home Prana vayu in apana vayu. तथा प्राणे अपानम् In the same way some others offer Apanavayu in Pranavayu. अपरे Some others, प्राणापानगती रुद्ध्वा having arrested the movement of the prana and apana vayus प्राणेषु प्राणान् जुह्वति offer the various functional modes of prana in themselves.
+
+Some other Karmayogis are steadfast in pranayama and others. Those are of three types –
+
+रेचक, पूरक and कुम्भक. Offering Prana in Apana means पूरक. Offering Apana in Prana means रेचक. Arresting the movements of Prana and Apana, offering Pranas in Prana is कुम्भक. The word नियताहाराः applies to all these three involved in performing Pranayamas. अपरे कर्मयोगिनः प्राणायामेषु निष्ठां कुर्वन्ति – The word in mula sloka प्राणायामपरायणाः applies equally to all three types of karmayogis. That is why Bhashya is प्राणायामेषु निष्ठां कुर्वन्ति. They are all rooted in performing pranayamas.
+
+</details>
 </details>
 
 ते च त्रिविधाः पूरक-रेचक-कुम्भक-भेदेन --  
@@ -85,6 +98,12 @@ They are of three types because of the differences in inhalation, exhalation and
 वायोरूर्ध्वाधो-गमन-निवारणेनावस्थापनं कुम्भक इति  
 **प्राणापान-गती रुद्ध्वा** इत्यादेर् अभिप्रायः।  
 **प्राणान्** प्राण-वृत्ति-भेदान् इत्य् अर्थः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ते च त्रिविधाः पूरक रेचक कुम्भक भेदेन । अपाने जुह्वति प्राणम् इति पूरकः – Prana is that which moves up. Making it to go down is पूरक. That is told in sloka as जुह्वति in a secondary sense. Puraka is defined as – ऊर्ध्व प्रवृत्तस्य प्राणस्य अधः प्रवेशनं हि पूरकः. प्राणे अपानम् इति रेचकः – Similarly अधःस्थितस्य वायोः ऊर्ध्वप्रवर्तनं हि रेचकः. ‘प्राणापानगती रुद्ध्वा प्राणान्प्राणेषु जुह्वति’ इति कुम्भकः – Arresting the downward and upward movements and making the prana to stand still is called Kumbhaka. The meaning of प्राणान् is the various functional modes of Prana.
+
 </details>
 </details>
 
@@ -143,6 +162,16 @@ All these, according to their liking and capacity are engaged in performing the 
 इति पूर्व-व्याख्यात-तुल्यार्थत्वाद्  
 उपसंहार-स्थं **सनातनं ब्रह्म यान्तीत्य्** एतद् अपि व्याख्यातम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+प्राणायामपरेषु त्रिषु अपि अनुषज्यते नियताहारा इति – Since आहारनियम or controlled intake helps directly and indirectly, it is commonly applicable to all the three types of Pranayamas. niyata aahaara - controlling intake - aitareya upa (1-2-1 to 1-2-3) - after creation of humans, ashanaaya and pipaasa came and asked Brahman to show them a place where they both can
+
+have enough food to live - sa gaam aanayat - he brought a cow - they said 'न वै नोऽयमलमिति’.
+
+This is not certainly enough for us. Then he brought an horse – ashwa - then also they said 'na alam', then when he brought a man – they said 'sukrutam bata' – they were delighted to live there. Hunger and thirst always trouble people. man eats and drinks even when not hungry or thirsty - someone forced me and I ate off we say. And food has a direct effect on mind – ahaara shuddhau satva shuddhi:. So niyata aahaara is very important for a Karmayogi which ever type of karmayoga one has adopted.
+
+</details>
 </details>
 </details>
 
@@ -163,141 +192,6 @@ Other karma-yogis devote themselves to prāṇāyāma¹-practices. They consist 
 The practicers of these require regulated diet.[^gov_4_29_1]
 
 [^gov_4_29_1]: Cp. Bh: Gi: VI 16; XVII-7.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P77]] Sloka 29
-
-अपाने  
-अपाने जुह्वति  
-जुह्वति  
-जुह्वति प्राणं  
-प्राणं  
-प्राणं प्राणेऽपानं  
-प्राणेऽपानं  
-प्राणेऽपानं तथापरे  
-तथापरे  
-तथापरे ।  
-प्राणापानगती  
-प्राणापानगती रुद्ध्वा  
-रुद्ध्वा  
-रुद्ध्वा प्राणायामपरायणाः  
-प्राणायामपरायणाः  
-प्राणायामपरायणाः ।।।।।।।। 29 ॥  
-29 ॥  
-अपरे  
-अपरे नियताहाराः  
-नियताहाराः  
-नियताहाराः प्राणान्प्राणेषु  
-प्राणान्प्राणेषु  
-प्राणान्प्राणेषु जुह्वति  
-जुह्वति  
-जुह्वति । first half of sloka 30 ॥  
-first half of sloka 30 ॥  
-
-Page 77 of 105
-
-[[P78]] अपरे प्राणायामपरायणा: Some others who are dedicated to Pranayaama नियताहारा: restricting food  
-intake अपाने जुह्वति प्राणं offer as home Prana vayu in apana vayu. तथा प्राणे अपानम् In the same  
-way some others offer Apanavayu in Pranavayu. अपरे Some others, प्राणापानगती रुद्ध्वा having  
-arrested the movement of the prana and apana vayus प्राणेषु प्राणान् जुह्वति offer the various  
-
-functional modes of prana in themselves.
-
-अपरे  
-अपरे कर्मयोगिनः  
-कर्मयोगिनः  
-कर्मयोगिनः प्राणा  
-प्राणा  
-प्राणायामेषु  
-यामेषु  
-यामेषु निष्ठां  
-निष्ठां  
-निष्ठां कुर्वन्ति  
-कुर्वन्ति  
-कुर्वन्ति । तेतेतेते च त्रिविधाः  
-त्रिविधाः  
-त्रिविधाः पूरक  
-पूरक  
-पूरक रेचक  
-रेचक  
-रेचक कुम्भक  
-कुम्भक  
-कुम्भक भेदेन  
-भेदेन  
-भेदेन । अपाने  
-अपाने  
-अपाने जुह्वति  
-जुह्वति  
-जुह्वति प्राणम्  
-प्राणम्  
-प्राणम् इति  
-इति  
-पूरकः  
-पूरकः, , , , प्राणे  
-प्राणे  
-प्राणे अपानम्  
-अपानम्  
-अपानम् इति  
-इति  
-इति रेचकः  
-रेचकः  
-रेचकः, ‘  
-
-, ‘, ‘
-
-, ‘प्राणापानगती  
-प्राणापानगती  
-प्राणापानगती रुद्ध्वा  
-रुद्ध्वा  
-रुद्ध्वा प्राणान्प्राणेषु  
-प्राणान्प्राणेषु  
-प्राणान्प्राणेषु जुह्वति  
-जुह्वति  
-जुह्वति’ ’ ’ ’ इति  
-इति  
-इति कुम्भकः  
-कुम्भकः  
-कुम्भकः । प्राणायामपरेषु  
-प्राणायामपरेषु  
-प्राणायामपरेषु त्रिषु  
-त्रिषु  
-त्रिषु अपि  
-अपि  
-अनुषज्यते  
-अनुषज्यते नियताहारा  
-नियताहारा  
-नियताहारा इति  
-इति  
-इति ।  
-
-Some other Karmayogis are steadfast in pranayama and others. Those are of three types –
-
-रेचक, पूरक and कुम्भक. Offering Prana in Apana means पूरक. Offering Apana in Prana means रेचक.  
-Arresting the movements of Prana and Apana, offering Pranas in Prana is कुम्भक. The word  
-नियताहारा: applies to all these three involved in performing Pranayamas.  
-अपरे कर्मयोगिनः प्राणायामेषु निष्ठां कुर्वन्ति – The word in mula sloka प्राणायामपरायणा: applies equally to  
-all three types of karmayogis. That is why Bhashya is प्राणायामेषु निष्ठां कुर्वन्ति. They are all rooted  
-
-in performing pranayamas.
-
-ते च त्रिविधाः पूरक रेचक कुम्भक भेदेन । अपाने जुह्वति प्राणम् इति पूरकः – Prana is that which moves up.  
-Making it to go down is पूरक. That is told in sloka as जुह्वति in a secondary sense. Puraka is  
-defined as – ऊर्ध्व प्रवृत्तस्य प्राणस्य अध: प्रवेशनं हि पूरक:.  
-प्राणे अपानम् इति रेचकः – Similarly अध:स्थितस्य वायो: ऊर्ध्वप्रवर्तनं हि रेचक:.  
-‘प्राणापानगती रुद्ध्वा प्राणान्प्राणेषु जुह्वति’ इति कुम्भकः – Arresting the downward and upward  
-movements and making the prana to stand still is called Kumbhaka. The meaning of प्राणान् is  
-
-the various functional modes of Prana.
-
-प्राणायामपरेषु त्रिषु अपि अनुषज्यते नियताहारा इति – Since आहारनियम or controlled intake helps directly  
-
-and indirectly, it is commonly applicable to all the three types of Pranayamas. niyata aahaara - controlling intake - aitareya upa (1-2-1 to 1-2-3) - after creation of humans, ashanaaya and pipaasa came and asked Brahman to show them a place where they both can Page 78 of 105
-
-[[P79]] have enough food to live - sa gaam aanayat - he brought a cow - they said 'न वै नोऽयमलमिति’.  
-
-This is not certainly enough for us. Then he brought an horse – ashwa - then also they said 'na alam', then when he brought a man – they said 'sukrutam bata' sukrutam bata' – they were delighted to live there. Hunger and thirst always trouble people. man eats and drinks even when not hungry or thirsty - someone forced me and I ate off we say. And food has a direct effect on mind – ahaara shuddhau satva shuddhi:. So niyata aahaara is very important for a Karmayogi which ever type of karmayoga one has adopted.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

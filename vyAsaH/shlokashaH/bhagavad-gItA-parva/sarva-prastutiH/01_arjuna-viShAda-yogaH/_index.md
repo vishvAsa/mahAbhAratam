@@ -6,52 +6,34 @@ title = "+०१ अर्जुन-विषाद-योगः"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>नरसिंहन् (En) - अवतारिका</summary>
 
-प्रथमोऽध्याय:  
-भाष्यम् – एवं ज्ञात्वापि सर्वात्मना अन्धो धृतराष्ट्र: सुयोधनविजयबुभुत्सया सञ्जयं पप्रच्छ –  
+प्रथमोऽध्यायः भाष्यम् – एवं ज्ञात्वापि सर्वात्मना अन्धो धृतराष्ट्रः सुयोधनविजयबुभुत्सया सञ्जयं पप्रच्छ –
 
 Thus, inspite of knowing, Dhrutarashtra who was blind in all ways asked Sanjaya with a desire to hear that Suyodhana is going to be victorious.
 
-Now BhAshyakArar starts with the first sloka - ‘गीतोपनिषत्प्रस्तावनार्थम्’, in order to establish the  
-meanings as told in Gitopanishat. Bhagavadgita is like upanishat – ‘भगवद्गीतासु उपनिषत्सु ब्र  
-ह्मविद्यायां’ we say at the end of each chapter. He says even though Bhishma, Sanjaya and  
-others who had 'देवतापारमार्थ्यज्ञान’ did upadeśa, it is not possible for आसुरप्रकृतिs to get that  
+Now BhAshyakArar starts with the first sloka - ‘गीतोपनिषत्प्रस्तावनार्थम्’, in order to establish the meanings as told in Gitopanishat. Bhagavadgita is like upanishat – ‘भगवद्गीतासु उपनिषत्सु ब्र ह्मविद्यायां’ we say at the end of each chapter. He says even though Bhishma, Sanjaya and others who had 'देवतापारमार्थ्यज्ञान’ did upadeśa, it is not possible for आसुरप्रकृतिs to get that knowledge is being told here. This is as told by Alavandar in stotraratna –
 
-knowledge is being told here. This is as told by Alavandar in stotraratna –
-
-त्वां शीलरूपचरितै: परमप्रकृष्टसत्त्वेन सात्त्विकतया प्रबलश्च शास्त्रै: ।  
-प्रख्यातदैवपरमार्थविदां मतैश्च  
-नैवासुरप्रकृतय: प्रभवन्ति बोद्धुम् ॥  
+त्वां शीलरूपचरितैः परमप्रकृष्टसत्त्वेन सात्त्विकतया प्रबलश्च शास्त्रैः ।  
+प्रख्यातदैवपरमार्थविदां मतैश्च नैवासुरप्रकृतयः प्रभवन्ति बोद्धुम् ॥
 
 Dhrutarashtra says -
 
-जानामि धर्मं न च मे प्रवृत्ति: जानाम्यधर्मं न च मे निवृत्ति: , अन्येन केनापि बलेन नीत: मुह्य  
-ामि  
+जानामि धर्मं न च मे प्रवृत्तिः जानाम्यधर्मं न च मे निवृत्तिः, अन्येन केनापि बलेन नीतः मुह्यामि
 
 How did Sanjaya get this capability to see everything – He says to Dhrutarashtra,
 
 विद्या राजन् न ते विद्या मम विद्या न हीयते । विद्याहीनस्तमोध्वस्तो नाभिजानाति केशवम् ॥  
-मायां न सेवे भद्रं ते न वृथा धर्ममाचरे । शुद्धभावं गतो भक्त्या शास्त्राद्वेद्मि जनार्दनम् ॥  
-एवम् ज्ञात्वापि – 'evam' means in this way – starting with श्रिय:पति: all that was told about  
+मायां न सेवे भद्रं ते न वृथा धर्ममाचरे । शुद्धभावं गतो भक्त्या शास्त्राद्वेद्मि जनार्दनम् ॥
 
-paramAtman, Sri Krishna. Such upadeśa was given to him by Bhishma and others but still he was not able to act in the right way.
+एवम् ज्ञात्वापि – 'evam' means in this way – starting with श्रियःपतिः all that was told about paramAtman, Sri Krishna. Such upadeśa was given to him by Bhishma and others but still he was not able to act in the right way.
 
-
-सर्वात्मना अन्ध: - He was not only blind with respect to external organ eye, but not knowing what is  
-हित here and in the other world (इह-परत्र), he was blind with respect to his mind also (मनसापि  
-अन्ध:).  
-Dhrutarashtra did not have प्राकृत चक्षुस् as well as ज्ञान चक्षुस्स्. He always wanted to hear that his  
-
-son Duryodhana is winning.
+सर्वात्मना अन्धः - He was not only blind with respect to external organ eye, but not knowing what is हित here and in the other world (इह-परत्र), he was blind with respect to his mind also (मनसापि अन्धः). Dhrutarashtra did not have प्राकृत चक्षुस् as well as ज्ञान चक्षुस्. He always wanted to hear that his son Duryodhana is winning.
 
 This kind of blindness only lead him to ask Sanjaya the question – Dhrutarashtra had a desire deep in his mind that Suyodhana should win and that Sanjaya should tell him that Suyodhana is winning.
 
-सञ्जयं पप्रच्छ – Sanjaya had direct vision of entire Mahabharata Yuddha with the anugraha of  
-Vyasa. So Sanjaya is यथार्थदर्शी, यथार्थदृष्टार्थवादी – His आप्ततमत्व is known from this. He knew यथार्थ  
-and also had the courage to tell यथार्थ. Only to give the King due respect, he does not say right  
-in the beginning that his sons are not going to win. In the end he says, ‘यत्र योगेश्वर: कृष्णो यत्र पार्थो  
-धनुर्धर:’  
+सञ्जयं पप्रच्छ – Sanjaya had direct vision of entire Mahabharata Yuddha with the anugraha of Vyasa. So Sanjaya is यथार्थदर्शी, यथार्थदृष्टार्थवादी – His आप्ततमत्व is known from this. He knew यथार्थ and also had the courage to tell यथार्थ. Only to give the King due respect, he does not say right in the beginning that his sons are not going to win. In the end he says, ‘यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः’
 
 Now the slokas start:
+
 </details>
 </details>
 

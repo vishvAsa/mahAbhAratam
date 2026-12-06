@@ -65,6 +65,30 @@ If You think that Your form as all-creator, as all-ruler and as all-supporter, c
 "अश्वपतिर् धनपतिः" इत्यादिवद् गुण-भूयस्त्वापेक्षया गुणानाम् अपि नियमनेन वा योगेश्वर-शब्द इति भावः।  
 **त्वाम्** इति आत्म-शब्दस्यार्थान्तरं त्व् अयुक्तं, **माम्** इति च वक्ष्यत इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+प्रभो O Lord, योगेश्वर O Master of the yoga of auspicious qualities, तत् that divine wonderful form of yours मया द्रष्टुं शक्यम् इति यदि मन्यसे if you think it is possible for me to see ततः for that reason त्वम् आत्मानं मे अव्य यं दर्शय you reveal to me your form. तत् - सर्वस्य स्रष्टृ, सर्वस्य प्रशासितृ, सर्वस्य आधारभूतं त्वद्रूपं मया द्रष्टुं शक्यम् इति यदि मन्यसे, ततो योगेश्वर - योगो ज्ञानादिकल्याणगुणयोगः; 'पश्य मे योगमैश्वरम्' (11
+
+तत् - सर्वस्य स्रष्टृ, सर्वस्य प्रशासितृ, सर्वस्य आधारभूतं त्वद्रूपं मया द्रष्टुं शक्यम् इति यदि मन्यसे, - तत् means that form of yours which is the support for everything, creates everything, controls everything, that form of yours if you think it is possible for me to see,
+
+' (11।8) इति हि वक्ष्यते – For that reason only, Hey, Yogeshvara, Yoga means being associated with auspicious qualities such as ज्ञान etc. as it is going to be told later ‘see my kalyana guna yoga and vibhuti yoga’ (11-8). 8).
+
+त्वद्व्यतिरिक्तस्य कस्य अपि असंभावितानां – Being impossible of anyone other than you
+
+ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधे – An abode to ज्ञान, बल, ऐश्वर्य, वीर्य, शक्ति and तेजस्तेजस् आत्मानं त्वम् अव्य यं अव्य यं मे दर्शय – reveal to me your form completely.
+
+Here
+
+Here अव्य य अव्य य is a क्रियाविशेषण – qualifies the verb
+
+दर्शय – it is an adverb. Reveal everything about your self to me is the meaning.
+
+तत् – This indicates Bhagavan’s form which is supporting everything being the ruler and controlling creation, sustenance and functioning of every entiry. Here also the essential nature is mainly taught. Whether it is about form or about HIS modes, the extraordinary form of Bhagavan including everything is meant.
+
+योगेश्वर – In the group of auspicious qualities, even the ऐश्वर्य of the nature of अणिमा, महिमा etc are included. Arjuna desires to see the form that is going to be revealed by Bhagavan later. Krishna did not show अष्टाङ्गयोग etc. So the word योग means कल्याणगुणयोग. That is told as पश्य मे योगमैश्वरम्. ऐश्वरम् योगम् means being associated with the extraordinary power of rulership. प्रभो – This word in मया द्रष्टु म् इति प्रभो - indicates the bhaava ‘if you think so there is nothing impossible for you’. Or it may indicate the meaning of योगेश्वर. Just as words अश्वपति, धनपति etc denote lordship, one who rules over even the qualities which are limitless, he is called योगेश्वर. अव्य यम् – What Arjuna desires while wishing to see the wonderful vision of the Lord is indicated by this word. This denotes the form that is qualified by the entire set of auspicious qualities, vibhuti, roopa etc. That is commented in bhashya as सकलम्.
+
+</details>
 </details>
 
 **अव्ययम्** इति क्रिया-विशेषणम्। त्वां सकलं मे दर्शयेत्य् अर्थः।
@@ -106,292 +130,6 @@ If Thou so thinkest that Thy form, connotative of the Divine functions of 'all-C
 [^gov_11_4_1]: These are the Six Primary or Principal Attributes (explained elsewhere). Wisdom (jñāna)=Omniscience; Power (bala)=all-Supporting; Sovereignty (aiṣvarya)=all-Ruling; Energy (vīrya)=Exhaustlessness; Wonder (ṣakti)=miracle-working, and glory (tejas)=all-Overpowering. (Vide Tāt-Chan:p:3). These attributes have also been explained elsewhere.
 
 To supplicating Arjuna, who was so desirous, and whose voice was convulsive with rapturous emotion, spake the Blessed Lord thus:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P8]] Sloka 11.4
-
-मन्यसे  
-मन्यसे यदि  
-यदि  
-यदि तच्छक्यं  
-तच्छक्यं  
-तच्छक्यं मया  
-मया  
-मया द्रष्टु  
-मितिद्रष्टु  
-मिति प्रभो  
-प्रभो  
-प्रभो ।  
-योगेश्वर  
-योगेश्वर ततो  
-ततो  
-ततो मेमेमेमे त्वं  
-त्वं  
-त्वं दर्शयात्मानमव्य  
-यम्  
-दर्शयात्मानमव्य  
-यम् ।।।।।।।। 4 ॥  
-4 ॥  
-प्रभो O Lord, योगेश्वर O Master of the yoga of auspicious qualities, तत् that divine wonderful form of  
-yours मया द्रष्टुं  
-शक्यम् इति यदि मन्यसे if you think it is possible for me to see तत: for that reason त्वम्  
-आत्मानं मे अव्य  
-यं दर्शय you reveal to me your form.  
-तत्  
-तत् - सर्वस्य  
-सर्वस्य  
-सर्वस्य स्रष्टृस्रष्टृस्रष्टृस्रष्टृ, , , , सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रशासितृ  
-प्रशासितृ  
-प्रशासितृ, , , , सर्वस्य  
-सर्वस्य  
-सर्वस्य आधारभूतं  
-आधारभूतं  
-आधारभूतं त्वद्रूपं  
-त्वद्रूपं  
-त्वद्रूपं मया  
-मया  
-मया द्रष्टुंद्रष्टुंद्रष्टुंद्रष्टुं  
-शक्यम्  
-शक्यम्  
-शक्यम् इति  
-इति  
-इति यदि  
-यदि  
-यदि मन्यसे  
-मन्यसे  
-मन्यसे, , , , ततो  
-ततो  
-ततो योगेश्वर  
-योगेश्वर  
-योगेश्वर - योगो  
-योगो  
-ज्ञानादिकल्याणगुणयोगः  
-ज्ञानादिकल्याणगुणयोगः; '; '; '; 'पश्य  
-पश्य  
-पश्य मेमेमेमे योगमैश्वरम्  
-योगमैश्वरम्  
-योगमैश्वरम्' (11  
-
-' (11
-
-' (11।8)  
-
-8)
-
-8) इति  
-इति  
-इति हि  
-हि  
-हि वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते । त्वद्व्यतिरिक्तस्य  
-त्वद्व्यतिरिक्तस्य  
-त्वद्व्यतिरिक्तस्य कस्य  
-कस्य  
-कस्य अपि  
-अपि  
-अपि असंभावितानां  
-असंभावितानां  
-ज्ञानबलैश्वर्यवीर्यशक्तितेजसां  
-ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधे  
-निधे  
-निधे आत्मानं  
-आत्मानं  
-आत्मानं त्वम्  
-त्वम्  
-त्वम् अव्य  
-यं  
-अव्य  
-यं मेमेमेमे दर्शय  
-दर्शय  
-दर्शय । अव्य  
-यम्  
-अव्य  
-यम् इति  
-इति  
-इति क्रियाविशेषणम्  
-क्रियाविशेषणम्  
-क्रियाविशेषणम्, , , , त्वां  
-त्वां  
-त्वां सकलं  
-सकलं  
-सकलं मेमेमेमे दर्शय  
-दर्शय  
-इत्यर्थः  
-इत्यर्थः ।  
-तत्  
-तत् - सर्वस्य  
-सर्वस्य  
-सर्वस्य स्रष्टृस्रष्टृस्रष्टृस्रष्टृ, , , , सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रशासितृ  
-प्रशासितृ  
-प्रशासितृ, , , , सर्वस्य  
-सर्वस्य  
-सर्वस्य आधारभूतं  
-आधारभूतं  
-आधारभूतं त्वद्रूपं  
-त्वद्रूपं  
-त्वद्रूपं मया  
-मया  
-मया द्रष्टुंद्रष्टुंद्रष्टुंद्रष्टुं  
-शक्यम्  
-शक्यम्  
-शक्यम् इति  
-इति  
-इति यदि  
-यदि  
-यदि मन्यसे  
-मन्यसे  
-मन्यसे, , , , - तत्  
-तत्  
-तत् means that  
-
-means that form of yours which is the support for everything, creates everything, controls everything, that form of yours if you think it is possible for me to see,
-
-ततो  
-ततो योगेश्वर  
-योगेश्वर  
-योगेश्वर - योगो  
-योगो  
-योगो ज्ञानादिकल्याणगुणयोगः  
-ज्ञानादिकल्याणगुणयोगः  
-ज्ञानादिकल्याणगुणयोगः; '; '; '; 'पश्य  
-पश्य  
-पश्य मेमेमेमे योगमैश्वरम्  
-योगमैश्वरम्  
-योगमैश्वरम्' (11  
-
-' (11
-
-' (11।8)  
-
-8)
-
-8) इति  
-इति  
-इति हि  
-हि  
-हि वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते – For that reason only,  
-
-For that reason only, Hey, Yogeshvara, Yoga means being associated with auspicious qualities such as
-
-Hey, Yogeshvara, Yoga means being associated with auspicious qualities such as ज्ञान  
-ज्ञान  
-ज्ञान etc. as it  
-
-etc. as it is going to be told later ‘see my kalyana guna yoga and vibhuti yoga’ (11 is going to be told later ‘see my kalyana guna yoga and vibhuti yoga’ (11-8). 8).
-
-Page 8 of 89
-
-[[P9]] त्वद्व्यतिरिक्तस्य  
-त्वद्व्यतिरिक्तस्य कस्य  
-कस्य  
-कस्य अपि  
-अपि  
-अपि असंभावितानां  
-असंभावितानां  
-असंभावितानां – Being impossible  
-
-Being impossible Being impossible of anyone other than you of anyone other than you
-
-ज्ञानबलैश्वर्यवीर्यशक्तितेजसां  
-ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधे  
-निधे  
-निधे – An abode to  
-
-An abode to
-
-An abode to ज्ञान  
-ज्ञान  
-ज्ञान, , , , बल  
-बल  
-बल, , , , ऐश्वर्य  
-ऐश्वर्य  
-ऐश्वर्य, , , , वीर्य  
-वीर्य  
-वीर्य, , , , शक्ति  
-शक्ति  
-शक्ति and  
-
-and
-
-and तेजस्  
-तेजस्  
-आत्मानं  
-आत्मानं त्वम्  
-त्वम्  
-त्वम् अव्य  
-यं  
-अव्य  
-यं मेमेमेमे दर्शय  
-दर्शय  
-दर्शय – reveal to me your form completely.  
-
-reveal to me your form completely.
-
-अव्य  
-यम्  
-यम् इति  
-इति  
-इति क्रियाविशेषणम्  
-क्रियाविशेषणम्  
-क्रियाविशेषणम्, , , , त्वां  
-त्वां  
-त्वां सकलं  
-सकलं  
-सकलं मेमेमेमे दर्शय  
-दर्शय  
-दर्शय इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – Here  
-
-Here
-
-Here अव्य  
-य  
-अव्य  
-य is a  
-
-is a
-
-is a क्रियाविशेषण  
-क्रियाविशेषण  
-क्रियाविशेषण – qualifies the verb  
-
-qualifies the verb
-
-दर्शय  
-दर्शय – it is an adverb. Reveal everything about your self to me is the meaning.  
-
-it is an adverb. Reveal everything about your self to me is the meaning.
-
-तत् – This indicates Bhagavan’s form which is supporting everything being the ruler and  
-
-controlling creation, sustenance and functioning of every entiry. Here also the essential nature is mainly taught. Whether it is about form or about HIS modes, the extraordinary form of Bhagavan including everything is meant.
-
-योगेश्वर – In the group of auspicious qualities, even the ऐश्वर्य of the nature of अणिमा, महिमा etc are  
-
-included. Arjuna desires to see the form that is going to be revealed by Bhagavan later. Krishna
-
-did not show अष्टाङ्गयोग etc. So the word योग means कल्याणगुणयोग. That is told as पश्य मे  
-योगमैश्वरम्. ऐश्वरम् योगम् means being associated with the extraordinary power of rulership.  
-प्रभो – This word in मया द्रष्टु  
-म् इति प्रभो - indicates the bhaava ‘if you think so there is nothing  
-impossible for you’. Or it may indicate the meaning of योगेश्वर. Just as words अश्वपति, धनपति etc  
-denote lordship, one who rules over even the qualities which are limitless, he is called योगेश्वर.  
-अव्य  
-यम् – What Arjuna desires while wishing to see the wonderful vision of the Lord is indicated  
-
-by this word. This denotes the form that is qualified by the entire set of auspicious qualities,
-
-vibhuti, roopa etc. That is commented in bhashya as सकलम्.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -63,6 +63,21 @@ He, who, has no love for all pleasing objects, i.e., who is indifferent to them,
 अभिनन्दनं चात्राभितो नन्दनम्, अनुबन्धिषु कालान्तरेषु च प्रीत्यनुवृत्ति-हेतु-भूत-नन्दनम् इत्यर्थः।  
 एवं द्वेषे ऽपि।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+–
+
+The state prior to that (एकेन्द्रियसंज्ञा) is being told here now - यस्सर्वत्रानभिस्नेहः तत्तत् प्राप्य शुभाशुभम् ।
+
+नाभिनन्दति नद्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता ॥ 57 ॥ ( तिरेकव्य तिरेक संज्ञा)
+
+यः One who is सर्वत्र in all matters अनभिस्नेहः is disinterested and तत्तत् शुभाशुभं प्राप्य having obtained those good or bad things नाभिनन्दति न द्वेष्टि does not enjoy or hate तस्य प्रज्ञा प्रतिष्ठिता his prajna is steadfast and firm. यः सव सर्वत्र प्रियेषु अनभिस्नेहः उदासीनः प्रियसंश्लेषविश्लेषरूपं शुभाशुभं प्राप्य अभिनन्दनद्वेषरहितः सोऽपि स्थितप्रज्ञः ।  
+One who is उदासीन – disinterested or not bothered – in all the aspects which are dear, and even after having obtained शुभ-अशुभ of the nature of coming in contact with things which are dear to him or losing things which are dear to him, does not get joy or hatred, he is also a स्थितप्रज्ञ. सर्वत्रप्रियेषु अनभिस्नेहः - There is no question of स्नेह in matters related to अप्रिय and so this word सर्वत्र applies to only that which is प्रिय is indicated as सर्वत्र प्रियेषु. This is explained by Swamy Deshika as ‘अपक्वान् कषायान् पक्वेभ्यः पृथगनुसन्धाय तेषामपि पाक-आपादनदशा हि तिरेकसंज्ञा’. One has to examine each of the defects of the mind separately from the controlled ones and make them also come under control.
+
+He does not involve in things which are स्वयंप्रिय – dear by themselves. He will not have any अभिनन्दन etc. (संतोष or द्वेष) towards प्रियसंश्लेष-प्रियविश्लेष caused due to प्रारब्धकर्म or दैवागत. This means with regard to aspects which are not controlled yet also, he will withdraw his मनोापार in order to control राग etc.
+
+</details>
 </details>
 
 ततो ऽर्वाचीन-दशा प्रोच्यते --  
@@ -87,74 +102,6 @@ Nowhere forming attachments: means, to be in an indifferent, (passive or unconce
 This man also is the will-cultured (sthita-prajñaḥ).
 
 The next lower stage still, is:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P11]] Sloka 57
-
-ततः  
-अर्वाचीनदशा  
-प्रोच्यते  
-
-–
-
-The state prior to that (एकेन्द्रियसंज्ञा) is being told here now -  
-यस्सर्वत्रानभिस्नेह  
-: तत्तत्  
-प्राप्य  
-शुभाशुभम्  
-।  
-नाभिनन्दति  
-नद्वेष्टि  
-तस्य  
-प्रज्ञा  
-प्रतिष्ठिता  
-॥ 57 ॥ (  
-तिरेकव्य  
-तिरेक संज्ञा  
-
-)
-
-य: One who is सर्वत्र in all matters अनभिस्नेह: is disinterested and तत्तत्  
-शुभाशुभं प्राप्य having obtained those good or bad things नाभिनन्दति न द्वेष्टि does  
-not enjoy or hate तस्य प्रज्ञा प्रतिष्ठिता his prajna is steadfast and firm.  
-यः  
-सव  
-सर्वत्र  
-प्रियेषु  
-अनभिस्नेहः  
-उदासीनः  
-प्रियसंश्लेषविश्लेषरूपं  
-शुभाशुभं  
-प्राप्य  
-अभिनन्दनद्वेषरहितः  
-सोऽपि  
-स्थितप्रज्ञः  
-।  
-One who is उदासीन – disinterested or not bothered – in all the aspects  
-which are dear, and even after having obtained शुभ-अशुभ of the nature of  
-
-coming in contact with things which are dear to him or losing things
-
-which are dear to him, does not get joy or hatred, he is also a स्थितप्रज्ञ.  
-सर्वत्रप्रियेषु अनभिस्नेह: - There is no question of स्नेह in matters related to अप्रिय  
-and so this word सर्वत्र applies to only that which is प्रिय is indicated as  
-सर्वत्र प्रियेषु.  
-This is explained by Swamy Deshika as ‘अपक्वान् कषायान् पक्वेभ्य: पृथगनुसन्धाय  
-तेषामपि पाक-आपादनदशा हि  
-तिरेकसंज्ञा’. One has to examine each of the defects  
-
-of the mind separately from the controlled ones and make them also come under control.
-
-Page 11 of 33
-
-[[P12]] He does not involve in things which are स्वयंप्रिय – dear by themselves. He  
-will not have any अभिनन्दन etc. (संतोष or द्वेष) towards प्रियसंश्लेष-प्रियविश्लेष caused  
-due to प्रारब्धकर्म or दैवागत. This means with regard to aspects which are not  
-controlled yet also, he will withdraw his मनो  
-ापार in order to control  
-राग etc.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -47,6 +47,14 @@ Between these verses the Vulgate reads the 10th verse of Ch. VI of the present e
 
 इति प्राग्-उक्तं व्यनक्ति **विद्या-विनय** इति श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+विद्याविनयसंपन्ने Towards one who is learned and has humility, ब्राह्मणे towards a mere Brahmin, गवि a cow, हस्तिनि an elephant शुनिचैव and a dog श्वपाकेच and one who eats the flesh of a dog पण्डिताः समदर्शिनः the wise that is those who have realized the real nature of the Self perceive all of them as equal.
+
+The wise, that is those who have realized the real nature of the Self, perceive equally one who is learned and is endowed with humility, a mere Brahmin, a cow, an Elephant, a Dog and one who eats the flesh of a dog – all of these who seem to be having extreme dissimilarity ot differences in their forms. They realize that since the Selves existing in them are all of the nature of consciousness, all the selves are equal or similar. The wise see that kind of समत्व similarity.
+
+</details>
 </details>
 
 **विद्या-विनय-सम्पन्ने ब्राह्मणे**  
@@ -80,6 +88,18 @@ The sages are those who know the real nature of the self in all beings. They see
 अत्र समदर्शित्वोपयुक्तम् ऊहापोह-क्षमत्वं पण्डितत्वम् इति दर्शयितुम् **आत्म-याथात्म्य-विद** इत्य् उक्तम्।  
 सम द्रष्टुं शीलं येषां ते **समदर्शिनः**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+विषमाकारः तु प्रकृतेः, न आत्मनः; आत्मा तु सर्वत्र ज्ञानैकाकारतया समः इति पश्यन्ति इत्यर्थः - The differences in forms are due to प्रकृति or matter and not due to the Selves in them. The Self being of the nature of consciousness everywhere, it has the same form in all of them and so they perceive similarity in all of them.
+
+The nature of the state of Self realization is explained here which was mentioned earlier as ‘येन भूतान्यशेषेण द्रक्ष्यसि आत्मनि अथो मयि’ (गी. 4-35). विद्याविनयसंपन्ने, केवल ब्राह्मणे – The two words are to be taken separately. The word विद्याविनयसंपन्ने is not qualifying ब्राह्मणे here. The differences in external forms are shown by गवि, हस्तिनि etc. The words शुनि, श्वपाके show the differences in conduct. The word ब्राह्मणे indicates mere class ब्राहमणजातिमात्र. गोहस्तिश्वपचादिषु अत्यन्त विषमाकारतया प्रतीयमानेषु आत्मसु पण्डिताः - आत्मयाथात्म्यविदः ज्ञानैकाकारतया सर्वत्र समदर्शिनः - It is not possible to bar the differences in the bodies. One who is पण्डित has the capacity to infer and accept or reject right aspects – ऊहापोहक्षमत्व for perceiving समदर्शित्व – similarity in all. This is indicated as आत्मयाथात्म्यविदः in bhashya.
+
+समदर्शिनः - ‘समं द्रष्टुं शीलं येषां ते समदर्शिनः’ – those who have the capability to see similarity in the right way.
+
+विषमाकारः तु प्रकृतेः, न आत्मनः; आत्मा तु सर्वत्र ज्ञानैकाकारतया समः इति पश्यन्ति इत्यर्थः – The differences in bodies can be perceived directly as it is प्रत्यक्ष. Since the souls are embodied in the respective bodies, one cannot reject the differences in knowledge also. So how is it possible to posit similarity? Is the question which arises here. That is answered here. The differences are due to
+
+</details>
 </details>
 
 विषमाकारस् तु प्रकृतेर् नात्मनः --
@@ -100,6 +120,12 @@ The dissimilarity of the forms observed is due to Prakrti (body) and not to any 
 न च तत्तच्-छरीर-विशिष्टत्व-लक्षणं तन्-मूल-ज्ञान-सङ्कोचादि-लक्षणं वा वैषम्यम् अपह्नूयते अपि तु तस्यौपाधिकत्वम् उच्यते।  
 न च शरीरादि-विशिष्टत्वं विरोधि, स्वाभाविक-स्वरूप-साम्य-मात्र-परत्वात्।  
 न चैतद् अत्यन्त-स्थूलं, शुद्धानाम् आत्मनां स्वरूप-भेदस्य दुर्विवेचत्वात् स्फुट-विशेषाकारान्तराभावाद् इति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+प्रकृति – matter which is modified and present as body, senses etc. The aspect of देवत्व, मनुष्यत्व etc are due to association with matter and the experience of happiness or grief is also due to that. So the dissimilarity due to bodies is not rejected here. Even the contraction or expansion of knowledge due to such association is also not rejected. So the वैषम्य is in bodies and धर्मभूतज्ञान. All these are told as औपाधिक, due to the limiting adjunct. What is told as similar is in स्वरूप, the essential nature of the Individual Selves. The nature of pure selves is equal in all is what is told here. Since they are all of the same nature of pure consciousness, they are perceived as similar is the meaning. In reality, there is no difference in the essential nature of Selves (स्वरूप). Some darshanas say that the Self is of the size of the body – in an Elephant it is of the size of elephant, in an ant it is of the size of ant etc. This is against pramanas and we do not accept that. In their essential nature or svarupa, all selves are same. The bodily differences and differences in their attributive consciousness are due to the upadhi of karma.
+
 </details>
 </details>
 
@@ -130,139 +156,6 @@ Brāhmāṇa (by mere birth) or brāhmaṇa (the spiritual class in India; any s
 The equal-seeing (or regarding), for the knowers of ātma-nature, consists in the regarding of all ātmas (residing in those bodies) as equal, by reason of their essential characteristic, viz., intelligence (jñāna) being a common property. The varied appearances are due to (prakṛiti) matter; not to (ātma) spirit.
 
 The wise see that all ātmas (in whatever bodies they may chance to dwell) are equal, viewed by the standard of the attribute of intelligence being shared by them all in common.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P41]] Sloka 18
-
-विद्याविनयसम्पन्ने  
-विद्याविनयसम्पन्ने ब्राह्मणेब्र  
-ाह्मणेब्र  
-ाह्मणे गवि  
-गवि  
-गवि हस्तिनि  
-हस्तिनि  
-हस्तिनि ।  
-शुनि  
-शुनि चैव  
-चैव  
-चैव श्वपाके  
-श्वपाके  
-श्वपाके च पण्डिताः  
-पण्डिताः  
-पण्डिताः समदर्शिनः  
-समदर्शिनः  
-समदर्शिनः ।।।।।।।। 18 ॥  
-18 ॥  
-
-Page 41 of 63
-
-[[P42]] विद्याविनयसंपन्ने Towards one who is learned and has humility, ब्राह्मणे towards a mere Brahmin, गवि  
-a cow, हस्तिनि an elephant शुनिचैव and a dog श्वपाकेच and one who eats the flesh of a dog पण्डिता:  
-समदर्शिन: the wise that is those who have realized the real nature of the Self perceive all of them  
-
-as equal.
-
-विद्याविनयसंपन्ने  
-विद्याविनयसंपन्ने, , , , केवल  
-केवल  
-केवल ब्राह्मणेब्र  
-ाह्मणेब्र  
-ाह्मणे गोहस्तिश्वपचादिषु  
-गोहस्तिश्वपचादिषु  
-गोहस्तिश्वपचादिषु अत्यन्त  
-अत्यन्त  
-अत्यन्त विषमाकारतया  
-विषमाकारतया  
-विषमाकारतया प्रतीयमानेषु  
-प्रतीयमानेषु  
-प्रतीयमानेषु आत्मसु  
-आत्मसु  
-आत्मसु पण्डिताः  
-पण्डिताः  
-पण्डिताः -  
-आत्मयाथात्म्यविदः  
-आत्मयाथात्म्यविदः ज्ञानैकाकारतया  
-ज्ञानैकाकारतया  
-ज्ञानैकाकारतया सर्वत्र  
-सर्वत्र  
-सर्वत्र समदर्शिनः  
-समदर्शिनः  
-समदर्शिनः ।  
-
-The wise, that is those who have realized the real nature of the Self, perceive equally one who is learned and is endowed with humility, a mere Brahmin, a cow, an Elephant, a Dog and one who eats the flesh of a dog who eats the flesh of a dog – all of these who seem to all of these who seem to all of these who seem to be having extreme dissimilarity ot be having extreme dissimilarity ot differences in their forms. They realize that since the Selves existing in them are all of the nature of consciousness, all the selves are equal or similar. The wise see that kind of
-
-nature of consciousness, all the selves are equal or similar. The wise see that kind of समत्व  
-समत्व  
-
-similarity.
-
-विषमाकारः  
-विषमाकारः तुतुतुतु प्रकृतेः  
-प्रकृतेः  
-प्रकृतेः, , , , न आत्मनः  
-आत्मनः  
-आत्मनः; ; ; ; आत्मा  
-आत्मा  
-आत्मा तुतुतुतु सर्वत्र  
-सर्वत्र  
-सर्वत्र ज्ञानैकाकारतया  
-ज्ञानैकाकारतया  
-ज्ञानैकाकारतया समः  
-समः  
-समः इति  
-इति  
-इति पश्यन्ति  
-पश्यन्ति  
-पश्यन्ति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः - The differences in  
-
-The differences in forms are due to
-
-forms are due to प्रकृति  
-प्रकृति  
-प्रकृति or matter and not due to the Selves in them. The Self being of the nature  
-
-or matter and not due to the Selves in them. The Self being of the nature of consciousness everywhere, it has the same form in all of them of consciousness everywhere, it has the same form in all of them and so they perceive similarity and so they perceive similarity in all of them.
-
-The nature of the state of Self realization is explained here which was mentioned earlier as ‘येन  
-भूतान्यशेषेण द्रक्ष्  
-यसि आत्मनि अथो मयि’ (गी. 4-35).  
-विद्याविनयसंपन्ने, केवल ब्राह्मणे – The two words are to be taken separately. The word विद्याविनयसंपन्ने  
-is not qualifying ब्राह्मणे here. The differences in external forms are shown by गवि, हस्तिनि etc. The  
-words शुनि, श्वपाके show the differences in conduct. The word ब्राह्मणे indicates mere class ब्र  
-ाहमणजातिमात्र.  
-गोहस्तिश्वपचादिषु अत्यन्त विषमाकारतया प्रतीयमानेषु आत्मसु पण्डिताः - आत्मयाथात्म्यविदः ज्ञानैकाकारतया सर्वत्र  
-समदर्शिनः - It is not possible to bar the differences in the bodies. One who is पण्डित has the  
-capacity to infer and accept or reject right aspects – ऊहापोहक्षमत्व for perceiving समदर्शित्व –  
-similarity in all. This is indicated as आत्मयाथात्म्यविद: in bhashya.  
-
-Page 42 of 63
-
-[[P43]] समदर्शिन: - ‘समं द्रष्टुं  
-शीलं येषां ते समदर्शिन:’ – those who have the capability to see similarity in the  
-
-right way.
-
-विषमाकारः तु प्रकृतेः, न आत्मनः; आत्मा तु सर्वत्र ज्ञानैकाकारतया समः इति पश्यन्ति इत्यर्थः – The differences in  
-bodies can be perceived directly as it is प्रत्यक्ष. Since the souls are embodied in the respective  
-
-bodies, one cannot reject the differences in knowledge also. So how is it possible to posit similarity? Is the question which arises here. That is answered here. The differences are due to
-
-प्रकृति – matter which is modified and present as body, senses etc. The aspect of देवत्व, मनुष्यत्व  
-
-etc are due to association with matter and the experience of happiness or grief is also due to that. So the dissimilarity due to bodies is not rejected here. Even the contraction or expansion of
-
-knowledge due to such association is also not rejected. So the वैषम्य is in bodies and धर्मभूतज्ञान.  
-All these are told as औपाधिक, due to the limiting adjunct. What is told as similar is in स्वरूप, the  
-
-essential nature of the Individual Selves. The nature of pure selves is equal in all is what is told here. Since they are all of the same nature of pure consciousness, they are perceived as similar
-
-is the meaning. In reality, there is no difference in the essential nature of Selves (स्वरूप). Some  
-
-darshanas say that the Self is of the size of the body – in an Elephant it is of the size of elephant, in an ant it is of the size of ant etc. This is against pramanas and we do not accept that. In their essential nature or svarupa, all selves are same. The bodily differences and differences in their attributive consciousness are due to the upadhi of karma.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

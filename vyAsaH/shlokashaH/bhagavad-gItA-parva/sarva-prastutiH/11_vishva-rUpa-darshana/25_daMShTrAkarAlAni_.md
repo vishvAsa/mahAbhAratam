@@ -55,6 +55,13 @@ title = "25 दंष्ट्राकरालानि च"
 ॥11.25॥ अवयवान्तरेभ्यो मुखानाम् अति-भीषणत्व-व्यञ्जनाय "**दंष्ट्रा**" इति श्लोकः,  
 स्वस्याति-भीतत्व-प्रदर्शनेन प्रसादनार्थं च।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ते दंष्ट्राकरालानि कालानलसंनिभानि मुखानि Your mouths which are fierce with protruding teeth and like the blaze that arises during dissolution दृष्ट्वैव just by seeing them दिशो न जाने I have totally lost the sense of direction – I don’t know where to go. शर्म च न लभे I do not feel comfortable or happy. देवेश O Lord of Devas जगन्निवास the support of all worlds प्रसीद do grace me. युगान्तकालानलवत् सर्वसंहारे प्रवृत्तानि अतिघोराणि तव मुखानि दृष्ट्वा दिशो न जाने; सुखं च न लभे । जगतां निवास, देवेश - ब्रह्मादीनाम्ब्र ह्मादीनाम् ईश्वराणाम् अपि परममहेश्वर मां प्रति प्रसन्नो भव । यथा अहं प्रकृति गतो भवामि, तथा कुरु इत्यर्थः ।  
+युगान्तकालानलवत् सर्वसंहारे प्रवृत्तानि अतिघोराणि तव मुखानि दृष्ट्वा दिशो न जाने; सुखं च न लभे – Having seen your mouths which are most fierce and engaged in devouring everything like the blazing fire that exists at the end of a Yuga, I have totally lost the sense of direction and am not at peace either. f a Yuga, I have totally lost the sense of direction and am not at peace either.
+
+</details>
 </details>
 
 
@@ -98,6 +105,20 @@ O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even g
 
 किम् अर्जुने भगवतः क्रोधः, येन प्रसादः प्रार्थ्यते इत्यत्र प्रसाद-फलम् आह -- **यथाहम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+जगतां निवास, देवेश - ब्रह्मादीनाम्ब्र ह्मादीनाम् ईश्वराणाम् अपि परममहेश्वर मां प्रति प्रसन्नो भव – O Lord who is the abode to all the worlds, O Lord of Devas – means Supreme Lord of even चतुर्मुखब्रह्म and others who are Rulers, be gracious unto me.
+
+यथा अहं प्रकृति गतो भवामि, तथा कुरु इत्यर्थः – That means please do whatever makes me attain my earlier original state.
+
+While Vishvarupi Bhagavan’s all parts were fierce, the mouths were most frightful is told here. And Arjuna pleads Bhagavan to grace HIM as he was extremely scared.
+
+देवेश – In order to show that Arjuna had the vivid perception of Bhagavan’s Supreme Lordship which was taught to him as told in तमीश्वराणां परमं महेश्वरम् (श्वे. 6-7) and such shrutis, bhashya explains this word as ब्रह्मादीनाम् ईश्वराणां अपि परम महेश्वर. That shows Arjuna’s feeling that when such powerful Gods as Chaturmukha Brahma and others are not able to see your terrifying form, how can I who is so lowly compared to them.
+
+And Arjuna praying to Lord as प्रसीद does not indicate that Bhagavan was angry with him. So that is very well explained in bhashya as यथाहं प्रकृति गतो भवामि तथा कुरु.
+
+</details>
 </details>
 
 
@@ -134,186 +155,6 @@ In this manner did Pārtha's Charioteer[^gov_11_25_3] demonstrate to him how all
 Arjuna,—after having realized, with the spiritual eyes with which the Lord blessed Him, the Divine Powers of the Lord in His aspect as creating etc.,—now sees in the Lord, the all-Soul, with the self-same eyes, the event how all the hosts belonging to Dhṛitarāshtra meet their destruction,—though an event which has not actually yet happened.
 
 Arjuna continues:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P39]] Sloka 11.25
-
-दंष्ट्राकरालानि  
-दंष्ट्राकरालानि च तेतेतेते मुखानि  
-मुखानि  
-मुखानि दृष्ट्वैव  
-दृष्ट्वैव  
-दृष्ट्वैव कालानलसन्निभानि  
-कालानलसन्निभानि  
-कालानलसन्निभानि ।  
-दिशो  
-दिशो न जाने  
-जाने  
-जाने न लभे  
-लभे  
-लभे च शर्म  
-शर्म  
-शर्म प्रसीद  
-प्रसीद  
-प्रसीद देवेश  
-देवेश  
-देवेश जगन्निवास  
-जगन्निवास  
-जगन्निवास ।।।।।।।। 25 ॥  
-25 ॥  
-ते दंष्ट्राकरालानि कालानलसंनिभानि मुखानि Your mouths which are fierce with protruding teeth and like  
-the blaze that arises during dissolution दृष्ट्वैव just by seeing them दिशो न जाने I have totally lost  
-the sense of direction – I don’t know where to go. शर्म च न लभे I do not feel comfortable or happy.  
-देवेश O Lord of Devas जगन्निवास the support of all worlds प्रसीद do grace me.  
-युगान्तकालानलवत्  
-युगान्तकालानलवत् सर्वसंहारे  
-सर्वसंहारे  
-सर्वसंहारे प्रवृत्तानि  
-प्रवृत्तानि  
-प्रवृत्तानि अतिघोराणि  
-अतिघोराणि  
-अतिघोराणि तव  
-तव  
-तव मुखानि  
-मुखानि  
-मुखानि दृष्ट्वा  
-दृष्ट्वा  
-दृष्ट्वा दिशो  
-दिशो  
-दिशो न जाने  
-जाने  
-जाने; ; ; ; सुखं  
-सुखं  
-सुखं च न लभे  
-लभे  
-लभे । जगतां  
-जगतां  
-जगतां निवास  
-निवास  
-निवास, , , ,  
-देवेश  
-देवेश - ब्रह्मादीनाम्ब्र  
-ह्मादीनाम्ब्र  
-ह्मादीनाम् ईश्वराणाम्  
-ईश्वराणाम्  
-ईश्वराणाम् अपि  
-अपि  
-अपि परममहेश्वर  
-परममहेश्वर  
-परममहेश्वर मां  
-मां  
-मां प्रति  
-प्रति  
-प्रति प्रसन्नो  
-प्रसन्नो  
-प्रसन्नो भव  
-भव  
-भव । यथा  
-यथा  
-यथा अहं  
-अहं  
-अहं प्रकृति  
-प्रकृति  
-प्रकृति गतो  
-गतो  
-गतो भवामि  
-भवामि  
-भवामि, , , , तथा  
-तथा  
-तथा कुरु  
-कुरु  
-कुरु इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-युगान्तकालानलवत्  
-युगान्तकालानलवत् सर्वसंहारे  
-सर्वसंहारे  
-सर्वसंहारे प्रवृत्तानि  
-प्रवृत्तानि  
-प्रवृत्तानि अतिघोराणि  
-अतिघोराणि  
-अतिघोराणि तव  
-तव  
-तव मुखानि  
-मुखानि  
-मुखानि दृष्ट्वा  
-दृष्ट्वा  
-दृष्ट्वा दिशो  
-दिशो  
-दिशो न जाने  
-जाने  
-जाने; ; ; ; सुखं  
-सुखं  
-सुखं च न लभे  
-लभे  
-लभे – Having seen  
-
-Having seen your mouths which are most fierce and engaged in devouring everything like the blazing fire that exists at the end o exists at the end of a Yuga, I have totally lost the sense of direction and am not at peace either. f a Yuga, I have totally lost the sense of direction and am not at peace either.
-
-जगतां  
-जगतां निवास  
-निवास  
-निवास, , , , देवेश  
-देवेश  
-देवेश - ब्रह्मादीनाम्ब्र  
-ह्मादीनाम्ब्र  
-ह्मादीनाम् ईश्वराणाम्  
-ईश्वराणाम्  
-ईश्वराणाम् अपि  
-अपि  
-अपि परममहेश्वर  
-परममहेश्वर  
-परममहेश्वर मां  
-मां  
-मां प्रति  
-प्रति  
-प्रति प्रसन्नो  
-प्रसन्नो  
-प्रसन्नो भव  
-भव  
-भव – O Lord who is the abode  
-
-O Lord who is the abode to all the worlds, O Lord of Devas to all the worlds, O Lord of Devas – means Supreme Lord of even means Supreme Lord of even
-
-means Supreme Lord of even चतु  
-चतु  
-चतुर्मुखब्रह्म  
-र्मुखब्रह्म  
-र्मुखब्रह्म and others who are  
-
-and others who are Rulers, be gracious unto me.
-
-यथा  
-यथा अहं  
-अहं  
-अहं प्रकृति  
-प्रकृति  
-प्रकृति गतो  
-गतो  
-गतो भवामि  
-भवामि  
-भवामि, , , , तथा  
-तथा  
-तथा कुरु  
-कुरु  
-कुरु इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – That means please do whatever makes me attain my  
-
-That means please do whatever makes me attain my earlier original state.
-
-Page 39 of 89 [[P40]] While Vishvarupi Bhagavan’s all parts were fierce, the mouths were most frightful is told here. And Arjuna pleads Bhagavan to grace HIM as he was extremely scared.
-
-देवेश – In order to show that Arjuna had the vivid perception of Bhagavan’s Supreme Lordship  
-which was taught to him as told in तमीश्वराणां परमं महेश्वरम् (श्वे. 6-7) and such shrutis, bhashya  
-explains this word as ब्रह्मादीनाम् ईश्वराणां अपि परम महेश्वर. That shows Arjuna’s feeling that when  
-
-such powerful Gods as Chaturmukha Brahma and others are not able to see your terrifying form, how can I who is so lowly compared to them.
-
-And Arjuna praying to Lord as प्रसीद does not indicate that Bhagavan was angry with him. So  
-that is very well explained in bhashya as यथाहं प्रकृति गतो भवामि तथा कुरु.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

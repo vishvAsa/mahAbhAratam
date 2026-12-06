@@ -76,6 +76,20 @@ With a desire to overcome this mutual dependence between the subduing of the sen
 
 **युक्त**-शब्देनात्र विषय-स्वभावात् सुकरं चित्त-समाधानं विवक्षितम् इत्य् आह -- **समाहित** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तानि सर्वाणि संयम्य Having withdrawn all sense organs from respective sense objects मत्परः having established the mind in ME, युक्त आसीत one should stay with समाहितचित्त steady in that state. इन्द्रियाणि यस्य वशे One who has senses under control तस्य प्रज्ञा प्रतिष्ठिता हि his ज्ञान will be firm and steady only.
+
+Having decided to put a stop to all these, controlling the senses which are very difficult to be won over, establishing the mind in ME who is the शुभाश्रय of the mind, one should have समाधान or peace of mind.
+
+This way, if the mind is established in ME, entire sin will get burnt completely and such a mind which is clear, without any impurities and without any desire for sense-objects will be able to bring the senses under its control. Then such a mind which has control over senses will become capable of having आत्मदर्शन. This is told thus – Just as fire which has huge flames combines with air and burns dry wooden sticks, in the same way, Vishnu who is in the mind will destroy all sins of one who is meditating on Him. This has been told here as ‘one who has
+
+senses under control, his ज्ञान will be steady and firm’ (वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता). It was told that there is अन्योन्याश्रय between इन्द्रियजय and विषयराग. Then how can there be साध्य-साधनभाव? For that the answer is given here. It is impossible to win over the senses, so the solution is that one has to make the mind be firmly established in the Lord.
+
+अस्य सर्वस्य परिजिहीर्षया – अस्य means this defect of the nature of अन्योन्याश्रय विषयानुरागयुक्ततया दुर्जयानि इन्द्रियाणि संयम्य – Here what is told by संयम्य is not the state of winning over the senses but preventing the senses from contacting the sense objects alone.
+
+</details>
 </details>
 
 
@@ -117,6 +131,12 @@ As said in Visnu Purana, 'As the leaping fire fanned by the wind burns away a fo
 
 शुभाश्रयानुसन्धानस्य कल्मष-विनाशकत्वे स्मृत्य्-अन्तर-संवादम् आह -- **यथेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+चेतसः शुभाश्रयभूते मयि मनः अवस्थाप्य – मत्परः - shows the वक्तृविग्रहवैशिष्ट्य – which is शुभाश्रयविग्रहविशेषवत्व. The word शुभ shows it is not like that of हिरण्यगर्भ and others who are also under the influence of karma. आश्रय shows it is different from परिशुद्ध-आत्मस्वरूप also. समाहितः आसीत – The nature of the object, विषयस्वभाव is such it is easy to get चित्तसमाधान and that is told by युक्त आसीत in mula sloka. मनसि मद्विषये सति निर्दग्धाशेष -कल्मषतया – Here the doubt that just by telling मत्परः how can अन्योन्याश्रयदोष be removed? is answered. When the mind is established in HIM, all the कर्मs which are opposed to the means उपायविरोधिसर्वकर्म is destroyed completely. निर्मलीकृत विषयानुरागरहितं मन इन्द्रियाणि स्ववशानि करोति – निर्मलीकृत means without रजस् and तमस्. Due to that only it will be without desire for objects of senses such as शब्द, स्पर्श etc. ततो वश्येन्द्रियं मन आत्मदर्शनाय प्रभवति – Here the words प्रज्ञा प्रतिष्ठिता shows that such प्रज्ञा will be present till the fruit of ज्ञाननिष्ठा is realized and that is indicated in Bhashya as आत्मदर्शनाय. By the continuous remembrance of शुभाश्रय all the कल्मषs – karmas obstructing the उपाय will get destroyed. So the इन्द्रियजय will be got even before आत्मदर्शन. So there is no अन्योन्याश्रयदोष. A pramana from another स्मृति, विष्णुपुराण is shown for this: यथोक्तं – ‘यथाग्निरुद्धतशिखः कक्षं दहति सानिलः । तथा चित्तस्थितो विष्णुर्योगिनां सर्वकिल्बिषम् ’ ॥ (वि पु॰ 6।7।74) इति ।
+
+</details>
 </details>
 
 
@@ -133,6 +153,13 @@ Sri Krsna teaches the same here: 'He whose senses are under control, his knowled
 
 आत्म-दर्शनम् अन्तरेणैवेन्द्रिय-जय-सिद्धेर् नान्योन्याश्रयः।  
 अतः पूर्वोक्त-साध्य-साधन-भावोपपत्तिर् इत्य् उत्तरार्धेनोच्यत इत्य् आह -- **तदाहेति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तदाह – वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठता इति
+- By this the साध्यसाधनभाव which was told as आत्मदर्शनम् इन्द्रियजयाधीनम् also becomes reasonable.
+
 </details>
 </details>
 
@@ -165,185 +192,6 @@ And then it is that: 'His wisdom (or will) is confirmed[^gov_2_61_2] indeed, who
 [^gov_2_61_2]: This means that ātmā-consciousness becomes an actual fact to the neophyte &c, or in other words, ātmā is demonstrated to him, and is no more a hypothetical basis for belief.
 
 But with his mind not entered into Me, whoso attempts to win the senses over, by might of self-effort, is destined to fail, for;—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P16]] Sloka 61
-
-तानि  
-सर्वाणि  
-संयम्य  
-युक्त  
-आसीत  
-मत्पर  
-: ।  
-वशे  
-हि  
-यस्येन्द्रियाणि  
-तस्य  
-प्रज्ञा  
-प्रतिष्ठिता  
-॥ 61 ॥  
-तानि सर्वाणि संयम्य Having withdrawn all sense organs from respective sense  
-objects मत्पर: having established the mind in ME, युक्त आसीत one should  
-stay with समाहितचित्त steady in that state. इन्द्रियाणि यस्य वशे One who has  
-senses under control तस्य प्रज्ञा प्रतिष्ठिता हि his ज्ञान will be firm and steady  
-
-only.
-
-अस्य  
-सर्वस्य  
-परिजिहीर्षया  
-विषयानुरागयुक्ततया  
-दुर्जयानि  
-इन्द्रियाणि  
-संयम्य  
-चेतसः  
-शुभाश्रयभूते  
-मयि  
-मनः  
-अवस्थाप्य  
-समाहितः  
-आसीत  
-। मनसि  
-मद्विषये  
-सति  
-निर्दग्धाशेष  
--कल्मषतया  
-निर्मलीकृत  
-विषयानुरागरहितं  
-मन  
-इन्द्रियाणि  
-स्ववशानिस्  
-ववशानिस्  
-ववशानि  
-करोति  
-। ततो  
-वश्येन्द्रियं  
-मन  
-आत्मदर्शनाय  
-प्रभवति  
-। यथोक्तं  
-– ‘यथाग्निरुद्धतशिखः  
-कक्षं  
-दहति  
-सानिलः  
-। तथा  
-चित्तस्थितो  
-विष्णुर्योगिनां  
-सर्वकिल्बिषम्  
-’ ।।।।।।।। (वि  
-0 पु॰ 6।7।74) इति  
-। तदाह  
-– वशे  
-हि  
-यस्येन्द्रियाणि  
-तस्य  
-प्रज्ञा  
-प्रतिष्ठता  
-इति  
-।  
-
-Having decided to put a stop to all these, controlling the senses which are very difficult to be won over, establishing the mind in ME
-
-who is the शुभाश्रय of the mind, one should have समाधान or peace of mind.  
-
-This way, if the mind is established in ME, entire sin will get burnt completely and such a mind which is clear, without any impurities and without any desire for sense-objects will be able to bring the senses under its control. Then such a mind which has control over senses will
-
-become capable of having आत्मदर्शन. This is told thus – Just as fire  
-
-which has huge flames combines with air and burns dry wooden sticks, in the same way, Vishnu who is in the mind will destroy all sins of one who is meditating on Him. This has been told here as ‘one who has Page 16 of 33
-
-[[P17]] senses under control, his ज्ञान will be steady and firm’ (वशे हि यस्येन्द्रियाणि  
-तस्य प्रज्ञा प्रतिष्ठिता).  
-It was told that there is अन्योन्याश्रय between इन्द्रियजय and विषयराग. Then how  
-can there be साध्य-साधनभाव ? For that the answer is given here. It is  
-
-impossible to win over the senses, so the solution is that one has to make the mind be firmly established in the Lord.
-
-अस्य  
-सर्वस्य  
-परिजिहीर्षया  
-– अस्य means this defect of the nature of अन्योन्याश्रय  
-विषयानुरागयुक्ततया  
-दुर्जयानि  
-इन्द्रियाणि  
-संयम्य  
-– Here what is told by संयम्य is not the  
-
-state of winning over the senses but preventing the senses from contacting the sense objects alone.
-
-चेतसः  
-शुभाश्रयभूते  
-मयि  
-मनः  
-अवस्थाप्य  
-– मत्पर: - shows the वक्तृविग्रहवैशिष्ट्य – which is  
-शुभाश्रयविग्रहविशेषवत्व. The word शुभ shows it is not like that of हिरण्यगर्भ and  
-others who are also under the influence of karma. आश्रय shows it is  
-different from परिशुद्ध-आत्मस्वरूप also.  
-समाहितः  
-आसीत  
-– The nature of the object, विषयस्वभाव is such it is easy to  
-get चित्तसमाधान and that is told by युक्त आसीत in mula sloka.  
-मनसि  
-मद्विषये  
-सति  
-निर्दग्धाशेष  
--कल्मषतया  
-– Here the doubt that just by telling मत्पर:  
-how can अन्योन्याश्रयदोष be removed? is answered. When the mind is  
-established in HIM, all the कर्मs which are opposed to the means  
-उपायविरोधिसर्वकर्म is destroyed completely.  
-निर्मलीकृत  
-विषयानुरागरहितं  
-मन  
-इन्द्रियाणि  
-स्ववशानिस्  
-ववशानिस्  
-ववशानि करोति  
-– निर्मलीकृत means without रजस् and  
-तमस्. Due to that only it will be without desire for objects of senses  
-such as शब्द, स्पर्श etc.  
-ततो  
-वश्येन्द्रियं  
-मन  
-आत्मदर्शनाय  
-प्रभवति  
-– Here the words प्रज्ञा प्रतिष्ठिता shows that such प्रज्ञा  
-will be present till the fruit of ज्ञाननिष्ठा is realized and that is  
-indicated in Bhashya as आत्मदर्शनाय.  
-By the continuous remembrance of शुभाश्रय all the कल्मषs – karmas  
-obstructing the उपाय will get destroyed. So the इन्द्रियजय will be got even  
-before आत्मदर्शन. So there is no अन्योन्याश्रयदोष. A pramana from another स्मृति,  
-विष्णुपुराण is shown for this:  
-यथोक्तं  
-– ‘यथाग्निरुद्धतशिखः  
-कक्षं  
-दहति  
-सानिलः  
-। तथा  
-चित्तस्थितो  
-विष्णुर्योगिनां  
-सर्वकिल्बिषम्  
-’ ।।।।।।।। (वि  
-0 पु॰ 6।7।74)  
-इति  
-।  
-
-Page 17 of 33
-
-[[P18]] तदाह  
-– वशे  
-हि  
-यस्येन्द्रियाणि  
-तस्य  
-प्रज्ञा  
-प्रतिष्ठता  
-इति  
-- By this the साध्यसाधनभाव which was told  
-as आत्मदर्शनम् इन्द्रियजयाधीनम् also becomes reasonable.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

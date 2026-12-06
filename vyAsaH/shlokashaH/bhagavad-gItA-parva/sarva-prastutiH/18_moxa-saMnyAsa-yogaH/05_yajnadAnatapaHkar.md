@@ -38,6 +38,12 @@ title = "05 यज्ञदानतपःकर्म न"
 
 ॥18.5॥ एवं त्रिविध-त्यागानुवादस्य स्वरूप-त्याग-व्यवच्छेदार्थतोच्यते -- **यज्ञ-दान** इत्यादिना।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+वर्णाश्रमसम्बन्धीनि – This indicates that the view which says nitya naimittika karmas are also to be renounced is rejected.
+
+</details>
 </details>
 
 **यज्ञ-दान-तपः**-प्रभृति वैदिकं **कर्म** मुमुक्षुणा न कदाचिद् अपि **त्याज्यम्**,  
@@ -64,6 +70,28 @@ title = "05 यज्ञदानतपःकर्म न"
 > आप्रयाणात् तत्रापि हि दृष्टम् \[ब्र.सू.4।1।12\]
 
 इति। **अहरहर्** इति चोदित-कालोपलक्षणम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+18.5.5
+
+यज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत् ।  
+यज्ञदानतपः Yajna, daana, tapas and such कर्म vaidika karmas न त्याज्यम् are not to be renounced. तत् कार्यमेव Those karmas are certainly to be performed only. यज्ञदानतपःप्रभृति वैदिकं कर्म मुमुक्षुणा न कदाचिद् अपि त्याज्यम्, अपि तु आप्रयाणाद्अहरहः कार्यम् एव ।
+
+Yajna, daana, Tapas and such karmas ordained in the Vedas should not be renounced by mumukshus. That means they should be performed every day till final departure or death. Outright rejection or svarupa tyaaga of karmas such as Yajna, daana and tapas is negated here. In bhashya कदाचिदपि indicates that even after विविदिषोत्पत्ति or the desire to know Brahman arises, one should not renounce the karmas fully. Some say (like in advaita darshana) that one should perform karmas with phalasangatyaaga till vividisha arises and after that karmas should be fully given up and one should to brahma jijnaasa. But we do not accept that. Shruti says स खल्वेवं वर्तयन् यावदायुषम् ब्रह्मलोकमभिसम्पद्यते न च पुनरावर्तते न च पुनरावर्तते (छा. 8-15-1) – this is the final statement of Chandogya. That is explained in bhashya as आप्रयाणात् अहरहः कार्यम् एव. This is established in brahma sutra आप्रयाणात् तत्रापि हि दृष्टम् (ब्र.सू. 4-1-12) and upasana has to be done everyday is also told आवृत्तिरसकृदुपदेशात् etc. अहरहः means during the designated time every day.
+
+It does not mean 24 hrs a day but a specific time is designated and upaasanaa is done during that time as sandhyaavandana and all that has be done also.
+
+कुतः?
+
+Why should they be performed as told?
+
+erformed as told?
+
+मनीषिणां For manana sheelas or meditators or upasakas यज्ञोदानं तपश्चै व these karmas such as yajna, daana and tapas पावनानि are purifying. यज्ञदानतपःप्रभृतीनि वर्णाश्रमसम्बन्धीनि कर्माणि मनीषिणां - मननशीलानां पावनानि । मननम् उपासनम् । मुमुक्षूणां यावज्जीवम् उपासनं कुर्वताम् उपासननिष्पत्तिविरोधिप्राचीनकर्मविनाशनानि इत्यर्थः ।  
+यज्ञदानतपःप्रभृतीनि वर्णाश्रमसम्बन्धीनि कर्माणि – Karmas such as Yajna, daana, Tapas and others which are ordained as obligatory karmas for one’s station in life (varna and aashrama), gatory karmas for one’s station in life (varna and aashrama),
+
 </details>
 </details>
 
@@ -105,6 +133,14 @@ Acts like sacrifices, gifts and austerities associated with the different statio
 यज्ञादीनां सन्निपत्योपकार-द्योतनायोपकर्तव्य-ज्ञान-स्वरूप-परोऽत्र **मनीषि**-शब्द इत्य् अभिप्रायेणाऽऽह -- **मनन-शीलानाम्** इति।  
 "मनस ईषिणो मनीषिण" इति व्युत्पत्तौ फलितोक्तिर् इयम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+मनीषिणां - मननशीलानां पावनानि – those karmas bring purity to the meditators.
+
+मननशीलानाम् – Yajna and others help in meditation is indicated and so the word manana is interpreted as upaasana. मौन is said to be upaasana in upanishat. तस्मात् ब्राह्मणः पान्डित्यं निर्विद्य बाल्येन तिष्ठासेत् । पाण्डित्यं च बाल्यं च निर्विद्याथ मुनिः । तिष्ठासेत् should perform upaasana. ‘muni’ means manana sheela. In the same way here मनीषिणः is explained as those who are manana sheelas or upaasakas. It is also not manana which comes after shravana but it is upaasanaa here.
+
+</details>
 </details>
 
 मननम् उपासनम्।
@@ -119,6 +155,12 @@ Contemplation is worship.
 <details><summary>वेङ्कटनाथः</summary>
 
 श्रवणानन्तर-भावि-यौक्तिक-मनन-व्यवच्छेदायाऽऽह -- **मननम् उपासनम्** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+मननम् उपासनम् – Here maneeshinaam means mananasheelaanaam. Manana is upaasana and not mere thinking.
+
 </details>
 </details>
 
@@ -144,6 +186,18 @@ For the aspirants who perform such worship (Upasana) throughout their lives, the
 तच् च "स खल्व् एवं वर्तयन् यावद्-आयुषम्" इत्यादिभिर् वर्ण्यत इति भावः।  
 उपासनवद् उत्तराघ-निवर्तकत्वाभावात् **प्राचीन**-शब्दः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+मुमुक्षूणां यावज्जी यावज्जीवम् उपासनं कुर्वताम् – Mumukshus who are performing upaasana as long as they live,
+
+उपासननिष्पत्तिविरोधिप्राचीनकर्मविनाशनानि इत्यर्थः – the performance of these varnaashrama vihita karmas destroy the karmas of yore that are obstructing fulfillment of upaasana. aasana.
+
+मुमुक्षूणां यावज्जीवम् उपासनं कुर्वताम् – Why should Yajna, daana. Tapas and such varnaashrama dharmas be performed life long is the question. Upanishat says प्रयणान्तमᲂकारमभिध्यायीत … यः पुनरेतं त्रिमात्रेण ओमित्येतेन एव अक्षरेण परं पुरुषमभिध्यायीत (प्र. 5-5) etc ordaining that Upaasana has to be done life long. So any accessory to such upaasana also has to be performed life long is the reason. That is told as earlier स खल्वेवं वर्तयन् यावदायुषम् (छा. 8-15-1) etc. प्राचीनकर्मविनाशनानि – Upaasana has the power to make future sins not taint one – उत्तराघ अश्लेष is told for upaasana. But nitya naimittika karmas cannot do that. They can destroy praacheena karmas which are obstructing upaasana nishpatti. That is why प्राचीनकर्म विनाशनानि is told here.
+
+Sloka
+
+</details>
 </details>
 </details>
 
@@ -158,178 +212,6 @@ Because those acts pertaining as they do to the several varṇas and āśramas[^
 [^gov_18_5_1]: Vide., notes 1 and 2, page 65.
 
 The thoughtfulness or reflection here meant is upāsana or religious meditation, in which the Moksha-aspirant is supposed to be engaged till the last. And the practising of Yajña etc., destroy the past deeds (karma) which hinder progress of the aforesaid upāsana.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P15]] 18.5 .5
-
-यज्ञदानतपःकर्म  
-यज्ञदानतपःकर्म न त्याज्यं  
-त्याज्यं  
-त्याज्यं कार्यमेव  
-कार्यमेव  
-कार्यमेव तत्  
-तत्  
-तत् ।  
-यज्ञदानतप: Yajna, daana, tapas and such कर्म vaidika karmas न त्याज्यम् are not to be renounced.  
-तत् कार्यमेव Those karmas are certainly to be performed only.  
-यज्ञदानतपःप्रभृति  
-यज्ञदानतपःप्रभृति वैदिकं  
-वैदिकं  
-वैदिकं कर्म  
-कर्म  
-कर्म मुमुक्षुणा  
-मुमुक्षुणा  
-मुमुक्षुणा न कदाचिद्  
-कदाचिद्  
-कदाचिद् अपि  
-अपि  
-अपि त्याज्यम्  
-त्याज्यम्  
-त्याज्यम्, , , , अपि  
-अपि  
-अपि तुतुतुतु आप्रयाणाद्अहरहः  
-आप्रयाणाद्अहरहः  
-आप्रयाणाद्अहरहः कार्यम्  
-कार्यम्  
-कार्यम् एव  
-एव  
-एव ।  
-
-Yajna, daana, Tapas and such karmas ordained in the Vedas should not be renounced by mumukshus. That means they should be performed every day till final departure or death. Outright rejection or svarupa tyaaga of karmas such as Yajna, daana and tapas is negated
-
-here. In bhashya कदाचिदपि indicates that even after विविदिषोत्पत्ति or the desire to know Brahman  
-
-arises, one should not renounce the karmas fully. Some say (like in advaita darshana) that one should perform karmas with phalasangatyaaga till vividisha arises and after that karmas should
-
-be fully given up and one should to brahma jijnaasa. But we do not accept that. Shruti says स  
-खल्वेवं वर्तयन् यावदायुषम् ब्रह्मलोकमभिसम्पद्यते न च पुनरावर्तते न च पुनरावर्तते (छा. 8-15-1) – this is the final  
-statement of Chandogya. That is explained in bhashya as आप्रयाणात् अहरह: कार्यम् एव. This is  
-established in brahma sutra आप्रयाणात् तत्रापि हि दृष्टम् (ब्र.सू. 4-1-12) and upasana has to be done  
-everyday is also told आवृत्तिरसकृदुपदेशात् etc. अहरह: means during the designated time every day.  
-
-Page 15 of 83 [[P16]] It does not mean 24 hrs a day but a specific time is designated and upaasanaa is done during that time as sandhyaavandana and all that has be done also.
-
-कुतः  
-कुतः?  
-
-Why should they be p Why should they be performed as told?
-
-erformed as told?
-
-यज्ञो  
-यज्ञो दानं  
-दानं  
-दानं तपश्चै  
-व  
-तपश्चै  
-व पावनानि  
-पावनानि  
-पावनानि मनीषिणाम्  
-मनीषिणाम्  
-मनीषिणाम् ।।।।।।।। 5 ॥  
-5 ॥  
-मनीषिणां For manana sheelas or meditators or upasakas यज्ञोदानं तपश्चै  
-व these karmas such as  
-yajna, daana and tapas पावनानि are purifying.  
-यज्ञदानतपःप्रभृतीनि  
-यज्ञदानतपःप्रभृतीनि वर्णाश्रमसम्बन्धीनि  
-वर्णाश्रमसम्बन्धीनि  
-वर्णाश्रमसम्बन्धीनि कर्माणि  
-कर्माणि  
-कर्माणि मनीषिणां  
-मनीषिणां  
-मनीषिणां - मननशीलानां  
-मननशीलानां  
-मननशीलानां पावनानि  
-पावनानि  
-पावनानि । मननम्  
-मननम्  
-मननम् उपासनम्  
-उपासनम्  
-उपासनम् । मुमुक्षूणां  
-मुमुक्षूणां  
-यावज्जीवम्  
-यावज्जीवम् उपासनं  
-उपासनं  
-उपासनं कुर्वताम्  
-कुर्वताम्  
-कुर्वताम् उपासननिष्पत्तिविरोधिप्राचीनकर्मविनाशनानि  
-उपासननिष्पत्तिविरोधिप्राचीनकर्मविनाशनानि  
-उपासननिष्पत्तिविरोधिप्राचीनकर्मविनाशनानि इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-यज्ञदानतपःप्रभृतीनि  
-यज्ञदानतपःप्रभृतीनि वर्णाश्रमसम्बन्धीनि  
-वर्णाश्रमसम्बन्धीनि  
-वर्णाश्रमसम्बन्धीनि कर्माणि  
-कर्माणि  
-कर्माणि – Karmas such as Yajna, daana, Tapas and others  
-
-Karmas such as Yajna, daana, Tapas and others which are ordained as obli which are ordained as obligatory karmas for one’s station in life (varna and aashrama), gatory karmas for one’s station in life (varna and aashrama),
-
-मनीषिणां  
-मनीषिणां - मननशीलानां  
-मननशीलानां  
-मननशीलानां पावनानि  
-पावनानि  
-पावनानि – those karmas bring purity to the meditators.  
-
-those karmas bring purity to the meditators.
-
-मननम्  
-मननम् उपासनम्  
-उपासनम्  
-उपासनम् – Here maneeshinaam means mananasheelaanaam. Manana is upaasana and  
-
-Here maneeshinaam means mananasheelaanaam. Manana is upaasana and not mere thinking.
-
-मुमुक्षूणां  
-मुमुक्षूणां यावज्जी  
-यावज्जी  
-यावज्जीवम्  
-वम्  
-वम् उपासनं  
-उपासनं  
-उपासनं कुर्वताम्  
-कुर्वताम्  
-कुर्वताम् – Mumukshus who are performing upaasana as long as they live,  
-
-Mumukshus who are performing upaasana as long as they live,
-
-उपासननिष्पत्तिविरोधिप्राचीनकर्मविनाशनानि  
-उपासननिष्पत्तिविरोधिप्राचीनकर्मविनाशनानि इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – the performance of these varnaashrama vihita  
-
-the performance of these varnaashrama vihita karmas destroy the karmas of yore that are obstructing fulfillment of up karmas destroy the karmas of yore that are obstructing fulfillment of upaasana. aasana.
-
-वर्णाश्रमसम्बन्धीनि – This indicates that the view which says nitya naimittika karmas are also to be  
-
-renounced is rejected.
-
-मननशीलानाम् – Yajna and others help in meditation is indicated and so the word manana is  
-interpreted as upaasana. मौन is said to be upaasana in upanishat. तस्मात् ब्राह्मण: पान्डित्यं निर्विद्य  
-बाल्येन तिष्ठासेत् । पाण्डित्यं च बाल्यं च निर्विद्याथ मुनि: । तिष्ठासेत् should perform upaasana. ‘muni’ means  
-manana sheela. In the same way here मनीषिण: is explained as those who are manana sheelas  
-
-or upaasakas. It is also not manana which comes after shravana but it is upaasanaa here. Page 16 of 83
-
-[[P17]] मुमुक्षूणां यावज्जीवम् उपासनं कुर्वताम् – Why should Yajna, daana. Tapas and such varnaashrama  
-dharmas be performed life long is the question. Upanishat says प्रयणान्तमᲂकारमभिध्यायीत … य:  
-पुनरेतं त्रिमात्रेण ओमित्येतेन एव अक्षरेण परं पुरुषमभिध्यायीत (प्र. 5-5) etc ordaining that Upaasana has to  
-
-be done life long. So any accessory to such upaasana also has to be performed life long is the
-
-reason. That is told as earlier स खल्वेवं वर्तयन् यावदायुषम् (छा. 8-15-1) etc.  
-प्राचीनकर्मविनाशनानि – Upaasana has the power to make future sins not taint one – उत्तराघ अश्लेष is  
-
-told for upaasana. But nitya naimittika karmas cannot do that. They can destroy praacheena
-
-karmas which are obstructing upaasana nishpatti. That is why प्राचीनकर्म विनाशनानि is told here.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -50,6 +50,14 @@ title = "17 यस्य नाहङ्कृतो"
 
 ॥18.17॥ दुर्मति-प्रसङ्गे "कस् तर्हि सुमतिः" इति बुभुत्सायाम् एवं-विधाकर्तृत्वानुसन्धानस्य प्रयोजनम् उच्यते -- **यस्येति** श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 18.17 18.17
+
+यस्य For whom अहंकृतो भावः न the feeling that I am the doer does not exist यस्य बुद्धिः one whose intellect न लिप्यते is not tainted by the ideas of possessiveness and desire in fruits सः इमान् लोकान् हत्वापि such a person, even if he kills all in this world न हन्ति he does not kill. न निबध्यते he does not get bound by the fruits.
+
+</details>
 </details>
 
 परम-पुरुष-कर्तृत्वानुसन्धानेन  
@@ -76,6 +84,20 @@ He who, through the contemplation of the agency of the Supreme Being, is free fr
 तत्राऽऽह -- **अहं करोमीति**।  
 सावधारणम् इदं योज्यम्; अन्यथा साक्षात्-कर्तृत्व-विरोधात्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+परमपुरुषकर्तृत्वानुसन्धानेन – Attributing the doership to Paramapurusha,
+
+यस्य भावः कर्तृत्वविषयो मनोवृत्तिविशेषो न अहंकृतः - न अहमभिमानकृतः,- One whose bhaava – means the specific thinking of the mind in respect of doership, does not have the selfish feeling,
+
+'अहं करोमि' इति ज्ञानं यस्य न विद्यते इत्यर्थः – that means the thought that ‘I am doing’ does not exist, ht that ‘I am doing’ does not exist,
+
+भावः - means abhipraaya – feeling or understanding we can say. And based on context it is the understanding in respect of doership.
+
+न अहंकृतः - न अहमभिमानकृतः – The self is called अहमर्थ. Though the word अहंकृतः has the meaning of doer, since it is the function of mind that is meant here – that is told as bhaava, the explanation is that this kind of feeling is because of अहमभिमान and bhashya is अहमभिमानकृतः. Since self is अहमर्थ how can self give up that अहमभिमान – is by thinking that ‘I am not the doer’. बुद्धिः यस्य न लिप्यते - अस्मिन् कर्मणि मम कर्तृत्वाभावाद् एतत् फलं न मया संबध्यते – Since kartrutva tyaaga is told clearly, by this (buddhih yasya na lipyate) means phalasanga tyaaga.
+
+</details>
 </details>
 
 **बुद्धिर् यस्य न लिप्यते;** अस्मिन् कर्मणि मम कर्तृत्वाभावाद् एतत् फलं न मया सम्बध्यते;  
@@ -92,6 +114,14 @@ he whose understanding is not therefore tainted, and has come to be informed by 
 
 एवं कर्तृत्व-त्यागे कण्ठोक्ते  
 परिशेषात् तेनार्थ-सिद्धः फल-सङ्ग-त्यागो **बुद्धिर् यस्य न लिप्यते** इत्य् अनूद्यत इत्याह -- **अस्मिन्न्** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+बुद्धिः यस्य न लिप्यते - अस्मिन् कर्मणि मम कर्तृत्वाभावाद् एतत् फलं न मया संबध्यते । न च मदीयम् इदं कर्म इति यस्य बुद्धिः जायते इत्यर्थः – buddhih yasya na lipyate – means for whom the understanding of the nature of ‘Th of ‘The fruits of th e fruits of this karma are not related to me as I am not the doer or agent of this karma.
+
+This karma is also not mine’ arises,
+
 </details>
 </details>
 
@@ -121,6 +151,28 @@ he whose understanding is not therefore tainted, and has come to be informed by 
 
 "कथं भीष्मम्" \[2।4\] इत्यादेः प्रश्नस्य कैमुत्येन प्रतिक्षेपार्थम् **इमाल्ँ लोकान्** इति सामान्येनोच्यत इत्य् अभिप्रायेणाऽऽह -- **न केवलम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+स इमान् लोकान् युद्धे हत्वा अपि तान् न निहन्ति;- such a person, though having killed this entire world, does not kill them.
+
+न केवलं भीष्मादीन् इत्यर्थः – that means not just Bhishma and others but entire world.
+
+हत्वापि न हन्ति – The meaning of न हन्ति is that such a person who is told as यस्य नाहंकृतोभावः, is very distinct from one who has such ahambhaava and thinks he only kills and gets sambandha with the fruits of such acts.
+
+Swamy deshika cites other views here: Other commentaries which say that the fruits of adharma will not relate to the Atman who cannot kill etc. is not acceptable. Because in that case
+
+the adjectives told in यस्य नाहंकृतो भावः will be purposeless. And in other’s views, even one who is not knowledgeable has no kartrutva etc.
+
+न निबध्यते – He will not be bound by the fruits – means the fruits which result from karma and which are opposed to moksha will not bind such a one.
+
+न केवलं भीष्मादीन् इत्यर्थः – Arjuna asked कथं भीष्ममहं संख्ये (2-4) etc – so though sloka says हत्वापि स इमान् लोकान्, bhashya is not only Bhishma but entire world is meant connecting it with the context.
+
+युद्धे हत्वापि – As told in upanishat नाविरतो दुश्च रितात् – one should not engage in deeds prohibited in shastra. But himsa in yajna is allowed and said to be not himsa. Similarly yuddha is also dharmayuddha here and so is not प्रतिषिद्ध is the bhaava.
+
+Sloka
+
+</details>
 </details>
 
 ततस् तेन युद्धाख्येन कर्मणा **न निबध्यते;**  
@@ -142,6 +194,14 @@ Therefore, he is not bound by the actions known as battle. The meaning is that t
 **न निबध्यते** इत्य् अनेन कर्म-साध्य-मोक्ष-विरोधि-फलानन्वयो विवक्षित इत्य् अभिप्रायेणाऽऽह -- **तत्-फलं नानुभवतीति**।  
 एतेन "क्रिया-काले नाहङ्कारः क्रियोत्तर-काले मया कृतम् इति प्रतिसन्धानालेपः;  
 न हन्ति न निबध्यते इत्य् उभाभ्याम् ऐहिकामुष्मिक-प्रत्यवाय-प्रतिषेधः" इति योजनान्तरं निरस्तम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ततः तेन युद्धाख्येन कर्मणा न निबध्यते - तत्फलं न अनुभवति इत्यर्थः – Because of that he does not get bound to such karma known as yuddha. That means he does not experience t to such karma known as yuddha. That means he does not experience the fruits of such karma. he fruits of such karma.
+
+Acharyas say what is taught in this sloka is to be brought to anushthaana as it is very important. One who is told here is the opposite of one told earlier as durmati. That kind of akartrutvaanusandhaana is told here.
+
 </details>
 </details>
 
@@ -168,310 +228,6 @@ Self-ness (=ahaṅkṛiti=ahaṅkāra)=Egoity,=that function of the mind which a
 Whose mind is not tainted='Since I am no (independent) agent, the fruit resulting from the act, doth not concern me. The act itself is not mine.' Whose enlightenment is of this sort, his mind is said to be untainted. The inference is that though he kill all these people (lokān)—i. e., not merely Bhīshma etc., in the conflict, he killeth not. Hence by the act called war, he is not fettered i. e., he does not commit himself in a manner so as to be a party to share in the good or the evil fruit consequent on such an act.
 
 That this (higher) reflection of one's not being (independently) actor, arises from the prevalence of Satva-guṇa, that Satvam is therefore worthy of acquisition (or culture), and that differences in acts result from the Guṇas, are now explained at length in order to demonstrate wherein inducement or incentive to act lies.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P48]] Sloka 18.17 18.17
-
-यस्य  
-यस्य नाहङ्कृतो  
-नाहङ्कृतो  
-नाहङ्कृतो भावो  
-भावो  
-भावो बुद्धिर्यस्य  
-बुद्धिर्यस्य  
-बुद्धिर्यस्य न लिप्यते  
-लिप्यते  
-लिप्यते ।  
-हत्वापि  
-हत्वापि स इमाँल्लोकान्न  
-इमाँल्लोकान्न  
-इमाँल्लोकान्न हन्ति  
-हन्ति  
-हन्ति न निबध्यते  
-निबध्यते  
-निबध्यते ।।।।।।।। 17 ॥  
-17 ॥  
-यस्य For whom अहंकृतो भाव: न the feeling that I am the doer does not exist यस्य बुद्धि: one whose  
-intellect न लिप्यते is not tainted by the ideas of possessiveness and desire in fruits स: इमान् लोकान्  
-हत्वापि such a person, even if he kills all in this world न हन्ति he does not kill. न निबध्यते he does  
-
-not get bound by the fruits.
-
-परमपुरुषकर्तृत्वानुसन्धानेन  
-परमपुरुषकर्तृत्वानुसन्धानेन यस्य  
-यस्य  
-यस्य भावः  
-भावः  
-भावः - कर्तृत्वविषयो  
-कर्तृत्वविषयो  
-कर्तृत्वविषयो मनोवृत्तिविशेषो  
-मनोवृत्तिविशेषो  
-मनोवृत्तिविशेषो न अहंकृ  
-अहंकृ  
-अहंकृत: - न अहमभिमानकृतः  
-अहमभिमानकृतः  
-अहमभिमानकृतः, ' ' ' 'अहं  
-अहं  
-अहं करोमि  
-करोमि  
-करोमि' ' ' '  
-इति  
-इति ज्ञानं  
-ज्ञानं  
-ज्ञानं यस्य  
-यस्य  
-यस्य न विद्यते  
-विद्यते  
-विद्यते इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । बुद्धिः  
-बुद्धिः  
-बुद्धिः यस्य  
-यस्य  
-यस्य न लिप्यते  
-लिप्यते  
-लिप्यते - अस्मिन्  
-अस्मिन्  
-अस्मिन् कर्मणि  
-कर्मणि  
-कर्मणि मम  
-मम  
-मम कर्तृत्वाभावाद्  
-कर्तृत्वाभावाद्  
-कर्तृत्वाभावाद् एतत्  
-एतत्  
-एतत् फलं  
-फलं  
-फलं न मया  
-मया  
-मया संबध्यते  
-संबध्यते  
-। न च मदीयम्  
-मदीयम्  
-मदीयम् इदं  
-इदं  
-इदं कर्म  
-कर्म  
-कर्म इति  
-इति  
-इति यस्य  
-यस्य  
-यस्य बुद्धिः  
-बुद्धिः  
-बुद्धिः जायते  
-जायते  
-जायते इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । स इमान्  
-इमान्  
-इमान् लोकान्  
-लोकान्  
-लोकान् युद्धे  
-युद्धे  
-युद्धे हत्वा  
-हत्वा  
-हत्वा अपि  
-अपि  
-अपि तान्  
-तान्  
-तान् न निहन्ति  
-निहन्ति  
-निहन्ति; न केवलं  
-केवलं  
-भीष्मादीन्  
-भीष्मादीन् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । ततः  
-ततः  
-ततः तेन  
-तेन  
-तेन युद्धाख्येन  
-युद्धाख्येन  
-युद्धाख्येन कर्मणा  
-कर्मणा  
-कर्मणा न निबध्यते  
-निबध्यते  
-निबध्यते - तत्फलं  
-तत्फलं  
-तत्फलं न अनुभवति  
-अनुभवति  
-अनुभवति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-परमपुरुषकर्तृत्वानुसन्धानेन  
-परमपुरुषकर्तृत्वानुसन्धानेन – Attributing the doership to Paramapurusha,  
-
-Attributing the doership to Paramapurusha,
-
-यस्य  
-यस्य भावः  
-भावः  
-भावः कर्तृत्वविषयो  
-कर्तृत्वविषयो  
-कर्तृत्वविषयो मनोवृत्तिविशेषो  
-मनोवृत्तिविशेषो  
-मनोवृत्तिविशेषो न अहंकृत  
-अहंकृत  
-अहंकृत: - न अहमभिमानकृतः  
-अहमभिमानकृतः  
-अहमभिमानकृतः,- One whose bhaava  
-
-One whose bhaava One whose bhaava – means the means the specific thinking specific thinking of the mind in respect of doership, of the mind in respect of doership, of the mind in respect of doership, does not have the selfish feeling, does not have the selfish feeling, Page 48 of 83
-
-[[P49]] 'अहं  
-अहं  
-अहं करोमि  
-करोमि  
-करोमि' ' ' ' इति  
-इति  
-इति ज्ञानं  
-ज्ञानं  
-ज्ञानं यस्य  
-यस्य  
-यस्य न विद्यते  
-विद्यते  
-विद्यते इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – that means the thoug  
-
-that means the thoug that means the thought that ‘I am doing’ does not exist, ht that ‘I am doing’ does not exist,
-
-बुद्धिः  
-बुद्धिः यस्य  
-यस्य  
-यस्य न लिप्यते  
-लिप्यते  
-लिप्यते - अस्मिन्  
-अस्मिन्  
-अस्मिन् कर्मणि  
-कर्मणि  
-कर्मणि मम  
-मम  
-मम कर्तृत्वाभावाद्  
-कर्तृत्वाभावाद्  
-कर्तृत्वाभावाद् एतत्  
-एतत्  
-एतत् फलं  
-फलं  
-फलं न मया  
-मया  
-मया संबध्यते  
-संबध्यते  
-संबध्यते । न च मदीयम्  
-मदीयम्  
-मदीयम् इदं  
-इदं  
-इदं कर्म  
-कर्म  
-कर्म इति  
-इति  
-इति यस्य  
-यस्य  
-बुद्धिः  
-बुद्धिः जायते  
-जायते  
-जायते इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – buddhih yasya na lipyate  
-
-buddhih yasya na lipyate buddhih yasya na lipyate – means means means for whom the understanding of the nature for whom the understanding of the nature of ‘Th of ‘The fruits of th e fruits of th e fruits of this karma is karma is karma are are are not related to me as I am not the doer not related to me as I am not the doer not related to me as I am not the doer or agent of or agent of or agent of this karma.
-
-this karma.
-
-This karma is also not mine’ arises,
-
-स इमान्  
-इमान्  
-इमान् लोकान्  
-लोकान्  
-लोकान् युद्धे  
-युद्धे  
-युद्धे हत्वा  
-हत्वा  
-हत्वा अपि  
-अपि  
-अपि तान्  
-तान्  
-तान् न निहन्ति  
-निहन्ति  
-निहन्ति;- such a person, though having killed this entire world,  
-
-such a person, though having killed this entire world, does not kill them.
-
-न केकेकेकेवलं  
-वलं  
-वलं भीष्मादीन्  
-भीष्मादीन्  
-भीष्मादीन् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – that means not just Bhishma and others but entire world.  
-
-that means not just Bhishma and others but entire world.
-
-ततः  
-ततः तेन  
-तेन  
-तेन युद्धाख्येन  
-युद्धाख्येन  
-युद्धाख्येन कर्मणा  
-कर्मणा  
-कर्मणा न निबध्यते  
-निबध्यते  
-निबध्यते - तत्फलं  
-तत्फलं  
-तत्फलं न अनुभवति  
-अनुभवति  
-अनुभवति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – Because of that he does not get bound  
-
-Because of that he does not get bound to such karma known as yuddha. That means he does not experience t to such karma known as yuddha. That means he does not experience the fruits of such karma. he fruits of such karma.
-
-Acharyas say what is taught in this sloka is to be brought to anushthaana as it is very important. One who is told here is the opposite of one told earlier as durmati. That kind of akartrutvaanusandhaana is told here.
-
-भाव: - means abhipraaya – feeling or understanding we can say. And based on context it is the  
-
-understanding in respect of doership.
-
-न अहंकृत: - न अहमभिमानकृतः – The self is called अहमर्थ. Though the word अहंकृत: has the meaning of  
-
-doer, since it is the function of mind that is meant here – that is told as bhaava, the explanation
-
-is that this kind of feeling is because of अहमभिमान and bhashya is अहमभिमानकृत:. Since self is  
-अहमर्थ how can self give up that अहमभिमान – is by thinking that ‘I am not the doer’.  
-बुद्धिः यस्य न लिप्यते - अस्मिन् कर्मणि मम कर्तृत्वाभावाद् एतत् फलं न मया संबध्यते – Since kartrutva tyaaga is  
-
-told clearly, by this (buddhih yasya na lipyate) means phalasanga tyaaga.
-
-हत्वापि न हन्ति – The meaning of न हन्ति is that such a person who is told as यस्य नाहंकृतोभाव:, is  
-
-very distinct from one who has such ahambhaava and thinks he only kills and gets sambandha with the fruits of such acts.
-
-Swamy deshika cites other views here: Other commentaries which say that the fruits of adharma will not relate to the Atman who cannot kill etc. is not acceptable. Because in that case Page 49 of 83
-
-[[P50]] the adjectives told in यस्य नाहंकृतो भाव: will be purposeless. And in other’s views, even one who is  
-
-not knowledgeable has no kartrutva etc.
-
-न निबध्यते – He will not be bound by the fruits – means the fruits which result from karma and  
-
-which are opposed to moksha will not bind such a one.
-
-न केवलं भीष्मादीन् इत्यर्थः – Arjuna asked कथं भीष्ममहं संख्ये (2-4) etc – so though sloka says हत्वापि स  
-इमान् लोकान्, bhashya is not only Bhishma but entire world is meant connecting it with the  
-
-context.
-
-युद्धे हत्वापि – As told in upanishat नाविरतो दुश्च  
-रितात् – one should not engage in deeds prohibited in  
-
-shastra. But himsa in yajna is allowed and said to be not himsa. Similarly yuddha is also
-
-dharmayuddha here and so is not प्रतिषिद्ध is the bhaava.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

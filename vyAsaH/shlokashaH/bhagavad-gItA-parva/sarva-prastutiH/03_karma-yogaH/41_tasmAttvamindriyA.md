@@ -72,6 +72,32 @@ For whatever reason a person engaged in Jnana Yoga, which is of the nature of ab
 कर्म-योगार्थं चेन्द्रिय-नियमनं प्राग् अपि "**यस् त्व् इन्द्रियाणि मनसा**" [3।7] इत्यादाव् उक्तम्।  
 अतोऽत्रापि तथैव वर्णनीयम् इत्य् अभिप्रायेणोक्तम् -- "**इन्द्रिय-व्यापारानुरूप**" इत्यादि।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+भरतर्षभ Hey Arjuna, तस्मात् for that reason त्वम् आदौ when you start the means itself इन्द्रियाणि नियम्य having controlled the senses forcibly ज्ञानविज्ञाननाशनं पाप्मानम् एनं प्रजहि destroy this intense desire (kaama) which destroys the knowledge of the essential nature of the Self and the knowledge of the various differentiating aspects (vailakshanya jnaana) of the Self.
+
+For the reason that the काम or intense desire, which is an enemy, makes one who is trying to adopt the ज्ञानयोग which is of the nature of stoppage of all activities of all sense organs, turn away from the knowledge of the Self by making one turn towards sense experiences,
+
+तस्मात् प्रकृतिसंसृष्टतया इन्द्रियव्यापारप्रवणः त्वम् आदौ मोक्षोपायारम्भसमये एव इन्द्रियव्यापारानु रानुरूपे कर्मयोगे इन्द्रियाणि नियम्य, - for that reason you, who are deeply engaged in the activities of the senses due to the association with matter (prakruti), during the very beginning stage of adopting the means ation with matter (prakruti), during the very beginning stage of adopting the means to liberation, having controlled the senses being involved in karmayoga which is of the nature of employment of senses,
+
+एनं ज्ञानविज्ञाननाशनम्आत्मस्वरूपविषयस्य ज्ञानस्य तद्वि तद्विवेकविषयस्य च नाशनं पाप्मानं कामरूपं वैरिणं प्रजहि नाशय ।  
+destroy this enemy of the form of intense desire which destroys your knowledge of the essential nature of the Self and also the differentiating characteristics of the Self.
+
+यस्मात् सर्वेन्द्रियव्यापारोपरतिरूपे ज्ञानयोगे प्रवृत्तस्य अयं कामरूपः शत्रुः विषयाभिमुख्यकरणेन आत्मनि वैमुख्यं करोति;
+- The word तस्मात् in mula sloka is pertaining to the difficulties detailed so far in ज्ञानयोग which is being addressed here and so Bhashya starts यस्मात् तस्मात् प्रकृतिसंसृष्टतया इन्द्रियव्यापारप्रवणः त्वम् – The mula sloka says त्वम् which applies to the present state of Arjuna and hence Bhashya is प्रकृतिसंसृष्टतया इन्द्रियव्यापारप्रवणः त्वम्. आदौ मोक्षोपायारम्भसमये एव – The meaning of आदौ in mula sloka is explained as during the starting phase of means to liberation itself.
+
+इन्द्रियव्यापारानुरूपे कर्मयोगे इन्द्रियाणि नियम्य – The meaning of इन्द्रियाणि नियम्य in mula sloka is not complete stoppage of activities of senses because during starting of adoption of means itself that is impossible. Hence controlling senses for karmayoga is the interpretation as also told earlier in यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन (3-7). एनं ज्ञानविज्ञाननाशनम्आत्मस्वरूपविषयस्य ज्ञानस्य तद्विवेकविषयस्य च नाशनं – Here both ज्ञान and विज्ञान are with respect to the knowledge of the Self is well established based on the prakarana. So these are with respect to essential nature and differentiating characteristics of the Self and so there is no punarukti also. Such usage can be seen in Manusmruti ब्राह्मणेषु च विद्वांसो विद्वत्सु कृतबुद्धयः (मनु.
+
+1-97).
+
+विज्ञानं means विविच्य ज्ञानं, व्यावृत्ततया ज्ञानम् – the knowledge of the characteristics of the Self which differentiate it from others. The essential nature of the Individual Self is characterized by प्रत्यक्त्व, ज्ञानानन्दत्व etc. and the differentiating attributes or characteristics are अणुत्व (he is subtle in nature), ज्ञातृत्व (he is a knower), भोक्तृत्व (he is an enjoyer), कर्तृत्व (he is a doer) etc.
+
+It could also be that Self is distinct from the body is his nature and Self is characterized by
+
+प्रत्यक्त्व etc. could be the differentiating characteristics. Or, it could also be that all these are included in ज्ञान and विज्ञान can be the shastra which establishes the differentiating characteristics of the Self. In this case, both प्रमाण and प्रमेय can be understood.
+
+</details>
 </details>
 
 **एनं ज्ञान-विज्ञान-नाशनम्** --  
@@ -107,6 +133,12 @@ Sri Krsna speaks of that which is most important among the adversaries:
 "**एनं पाप्मानम्**" इत्य् अन्वादेशात् प्रस्तुत-काम-विषयः पाप्म-शब्दः;  
 तस्य पाप्म-शब्देनाभिधानं निषेध-विषयतया ज्ञान-विरोधित्वेनानिष्ट-फलत्वाच् चेत्य् अभिप्रेत्य --  
 "**काम-रूपं वैरिणम्**" इत्य् उक्तम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+पाप्मानं कामरूपं वैरिणं प्रजहि नाशय – Because काम is opposed to knowledge and gives undesired fruits, it is told as enemy and addressed as पाप्मा as it is something to be rejected.
+
 </details>
 </details>
 </details>
@@ -144,171 +176,6 @@ Vijñāna[^gov_3_41_4] is deeper, inner or discriminative knowledge of the same.
 The chief of the obstacles which hampers the understanding, is (now) mentioned :—[^gov_3_41_5]
 
 [^gov_3_41_5]: 3+4. For example, to know generally that there is an immortal entity, ātmā, constitutes jñāna, but to know it deeper in its nature as atomic, essentially blissful, and so on, constitutes vijñāna. Or jñāna is previous knowledge, and vijñāna, after-knowledge; vide Commentary on this verse and also on XVIII-42; XVIII-73. Vide also Vilakshaṇa mokshādhikāra nirṇaya, p. 51 (Telugu edition, 1891) on the various kinds of jñāna.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P102]] Sloka 41
-
-तस्मात्त्वमिन्द्रियाण्यादौ  
-तस्मात्त्वमिन्द्रियाण्यादौ नियम्य  
-नियम्य  
-नियम्य भरतर्षभ  
-भरतर्षभ  
-भरतर्षभ ।  
-
-Page 102 of 110
-
-[[P103]] पाप्मानं  
-पाप्मानं प्रजहिह्ये  
-नं  
-प्रजहिह्ये  
-नं ज्ञानविज्ञाननाशनम्  
-ज्ञानविज्ञाननाशनम्  
-ज्ञानविज्ञाननाशनम् ।।।।।।।। 41 ॥  
-41 ॥  
-भरतर्षभ Hey Arjuna, तस्मात् for that reason त्वम् आदौ when you start the means itself इन्द्रियाणि  
-नियम्य having controlled the senses forcibly ज्ञानविज्ञाननाशनं पाप्मानम् एनं प्रजहि destroy this intense  
-
-desire (kaama) which destroys the knowledge of the essential nature of the Self and the knowledge of the various differentiating aspects (vailakshanya jnaana) of the Self.
-
-यस्मात्  
-यस्मात् सर्वेन्द्रियव्य  
-ापारोपरतिरूपे  
-सर्वेन्द्रियव्य  
-ापारोपरतिरूपे ज्ञानयोगे  
-ज्ञानयोगे  
-ज्ञानयोगे प्रवृत्तस्य  
-प्रवृत्तस्य  
-प्रवृत्तस्य अयं  
-अयं  
-अयं कामरूपः  
-कामरूपः  
-कामरूपः शत्रुः  
-शत्रुः  
-शत्रुः विषयाभिमुख्यकरणेन  
-विषयाभिमुख्यकरणेन  
-विषयाभिमुख्यकरणेन आत्मनि  
-आत्मनि  
-आत्मनि वैमुख्यं  
-वैमुख्यं  
-वैमुख्यं करोति  
-करोति  
-करोति; ; ; ;  
-
-For the reason that the
-
-For the reason that the काम  
-काम  
-काम or intense desire, which is an enemy, makes one who is trying to  
-
-or intense desire, which is an enemy, makes one who is trying to adopt the
-
-adopt the ज्ञानयोग  
-ज्ञानयोग  
-ज्ञानयोग which is of the nature of stoppage of all activities of all sense organs, turn  
-
-which is of the nature of stoppage of all activities of all sense organs, turn away from the knowledge of the Self by making one turn away from the knowledge of the Self by making one turn towards sense experiences, towards sense experiences,
-
-तस्मात्  
-तस्मात् प्रकृतिसंसृष्टतया  
-प्रकृतिसंसृष्टतया  
-प्रकृतिसंसृष्टतया इन्द्रियव्य  
-ापारप्रवणः  
-इन्द्रियव्य  
-ापारप्रवणः त्वम्  
-त्वम्  
-त्वम् आदौ  
-आदौ  
-आदौ मोक्षोपायारम्भसमये  
-मोक्षोपायारम्भसमये  
-मोक्षोपायारम्भसमये एव  
-एव  
-एव इन्द्रियव्य  
-ापा  
-इन्द्रियव्य  
-ापारानु  
-रानु  
-रानुरूपे  
-रूपे  
-रूपे कर्मयोगे  
-कर्मयोगे  
-इन्द्रियाणि  
-इन्द्रियाणि नियम्य  
-नियम्य  
-नियम्य, , , , - for that reason you, who are deeply engaged in the activities of the senses due  
-
-for that reason you, who are deeply engaged in the activities of the senses due to the associ to the association with matter (prakruti), during the very beginning stage of adopting the means ation with matter (prakruti), during the very beginning stage of adopting the means to liberation, having controlled the senses being involved in karmayoga which is of the nature of employment of senses,
-
-एनं  
-एनं ज्ञानविज्ञाननाशनम्आत्मस्वरूपविषयस्य  
-ज्ञानविज्ञाननाशनम्आत्मस्वरूपविषयस्य  
-ज्ञानविज्ञाननाशनम्आत्मस्वरूपविषयस्य ज्ञानस्य  
-ज्ञानस्य  
-ज्ञानस्य तद्वि  
-तद्वि  
-तद्विवेकविषयस्य  
-वेकविषयस्य  
-वेकविषयस्य च नाशनं  
-नाशनं  
-नाशनं पाप्मानं  
-पाप्मानं  
-पाप्मानं कामरूपं  
-कामरूपं  
-कामरूपं वैरिणं  
-वैरिणं  
-वैरिणं प्रजहि  
-प्रजहि  
-प्रजहि नाशय  
-नाशय  
-नाशय ।  
-
-destroy this enemy of the form of intense desire which destroys your knowledge of the essential nature of the Self and also the differentiating characteristics of the Self.
-
-यस्मात् सर्वेन्द्रियव्य  
-ापारोपरतिरूपे ज्ञानयोगे प्रवृत्तस्य अयं कामरूपः शत्रुः विषयाभिमुख्यकरणेन आत्मनि वैमुख्यं करोति;  
-- The word तस्मात् in mula sloka is pertaining to the difficulties detailed so far in ज्ञानयोग which is  
-being addressed here and so Bhashya starts यस्मात्  
-तस्मात् प्रकृतिसंसृष्टतया इन्द्रियव्य  
-ापारप्रवणः त्वम् – The mula sloka says त्वम् which applies to the present  
-state of Arjuna and hence Bhashya is प्रकृतिसंसृष्टतया इन्द्रियव्य  
-ापारप्रवणः त्वम्.  
-आदौ मोक्षोपायारम्भसमये एव – The meaning of आदौ in mula sloka is explained as during the starting  
-
-phase of means to liberation itself.
-
-Page 103 of 110
-
-[[P104]] इन्द्रियव्य  
-ापारानुरूपे कर्मयोगे इन्द्रियाणि नियम्य – The meaning of इन्द्रियाणि नियम्य in mula sloka is not  
-
-complete stoppage of activities of senses because during starting of adoption of means itself that is impossible. Hence controlling senses for karmayoga is the interpretation as also told
-
-earlier in यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन (3-7).  
-एनं ज्ञानविज्ञाननाशनम्आत्मस्वरूपविषयस्य ज्ञानस्य तद्विवेकविषयस्य च नाशनं – Here both ज्ञान and विज्ञान are  
-
-with respect to the knowledge of the Self is well established based on the prakarana. So these are with respect to essential nature and differentiating characteristics of the Self and so there is
-
-no punarukti also. Such usage can be seen in Manusmruti ब्राह्मणेषु च विद्वांसो विद्वत्सु कृतबुद्धय: (मनु.  
-
-1-97).
-
-विज्ञानं means विविच्य ज्ञानं, व्य  
-ावृत्ततया ज्ञानम् – the knowledge of the characteristics of the Self which  
-differentiate it from others. The essential nature of the Individual Self is characterized by प्रत्यक्त्व,  
-ज्ञानानन्दत्व etc. and the differentiating attributes or characteristics are अणुत्व (he is subtle in  
-nature), ज्ञातृत्व (he is a knower), भोक्तृत्व (he is an enjoyer), कर्तृत्व (he is a doer) etc.  
-
-It could also be that Self is distinct from the body is his nature and Self is characterized by
-
-प्रत्यक्त्व etc. could be the differentiating characteristics.  
-Or, it could also be that all these are included in ज्ञान and विज्ञान can be the shastra which  
-establishes the differentiating characteristics of the Self. In this case, both प्रमाण and प्रमेय can be  
-
-understood.
-
-पाप्मानं कामरूपं वैरिणं प्रजहि नाशय – Because काम is opposed to knowledge and gives undesired  
-fruits, it is told as enemy and addressed as पाप्मा as it is something to be rejected.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

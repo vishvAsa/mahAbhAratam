@@ -43,6 +43,14 @@ title = "19 बहूनाञ् जन्मनामन्ते"
 
 इति भगवच्-छास्त्रं, "जन्मान्तर-सहस्रेषु" (पां॰ गी॰ 4) इत्यादिकां स्मृतिं चानुसन्दधान आह -- **नाल्पे**ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+‘, ‘
+
+This surrendering unto ME with the right knowledge of MY essential nature which is finding joy only in observing subservience to ME, is not the fruit possible to be obtained after a small number of meritorious births.
+
+</details>
 </details>
 
 ॥7.19॥ **बहूनां जन्मनां** पुण्य-जन्मनाम् **अन्ते** अवसाने  
@@ -65,6 +73,16 @@ Further after passing through innumerable auspicious births, one gets the knowle
 **बहूनां जन्मनाम्** इत्य् अत्र न तावद् बहु-जन्म-सद्-भाव-मात्रं विवक्षितं, तस्यात्रानुपयुक्तत्वात्।  
 न च बहु-जन्म-मात्रस्य ज्ञान-हेतुत्वम् उच्यते, सर्वेषाम् अयत्नतो ज्ञानित्व-प्रसङ्गात्; अतः **पुण्य-जन्मनाम्** इति विशेषितम्।  
 ईदृश-ज्ञानवत्त्वम् एवम्भूत-विशिष्ट-प्रपत्तौ हेतुर् इति दर्शयितुं, ज्ञानवतोऽनेक-जन्म-भ्रम-व्युदासाय च **ज्ञानवान् भूत्वे**त्य् उक्तम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अपि तु बहूनां जन्मनां - पुण्यजन्मनाम् अन्ते – अवसाने, - But at the end of many many births, meaning virtuous births.
+
+वासुदेवशेषतैकरसः अहं तदायत्तस्वरूपस्थिति-प्रवृत्तिः च, स च असंख्येयैः कल्याणगुणगणैः परतरः इति ज्ञानवान् भूत्वा, -
+
+Having acquired the knowledge that वासुदेवशेषतैकरसः अहं - I find joy only being subservient to Vasudeva, am depending on HIM only for existence, sustenance and all activities, and HE (Vasudeva) being an abode to innumerable groups of auspicious qualities is superior to everything else.
+
 </details>
 </details>
 
@@ -92,6 +110,14 @@ Conseent to this knowledge he resorts to Me, i.e., meditates on Me, realising, '
 इत्यादिकम् अपीहाभिप्रेतम्।  
 प्रपत्तेर् अत्रोपासनाङ्गत्वाद् आह -- **माम् उपास्त** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+वासुदेव एव मम परमप्राप्यं प्रा प्रापकं च, अन्यदपि यन्मनोरथवर्ति स एव मम तत् सर्वम् इति मां यः प्रपद्यते - माम् उपास्ते; - फ़्फ़्फ़्फ़्Vasudeva is only the ultimate means and goal too for me, such a Jnani thinks. Anyother desire which exists in my mind is also Vasudeva only. With this knowledge one who surrenders unto ME, meaning one who worships/meditates on ME,
+
+मां यः प्रपद्यते - माम् उपास्ते; स महात्मा - महामनाः सुदुर्लभः दुर्लभतरः लोके - The meaning of प्रपद्यते is explained as माम् उपास्ते as the prapatti told here is accessory to उपासना. The meaning of महात्मा is not स्वरूपमहत्व – because it is against all pramanas. And other types of greatness told of knowledgeable ones such as they cause purity to others etc are not relevant here. So Bhashya is महामनाः - the mind of such a Jnani which is great due to the greatness of the knowledge acquired.
+
+</details>
 </details>
 
 **स महात्मा** महा-मनाः **सुदुर्लभः** दुर्लभतरो लोके।
@@ -107,6 +133,16 @@ Such a great-souled person, i.e., great-minded man is hard to find. It is very h
 
 ज्ञानिनोऽपि स्व-रूप-महत्त्वं प्रमाण-विरुद्धम्, पङ्क्ति-पावनत्वादि-माहात्म्यं सद् अपि प्रकृतेऽनपेक्षितं, तस्माज् ज्ञान-विशेषाधीन-माहात्म्यम् इह विवक्षितम् इत्य् आह -- **महा-मना** इति।  
 फलान्तर-परस्यापि भगवद्-उपासकस्य दुर्लभत्वात् तद्-व्यवच्छेदाय सु-शब्द इति दर्शयितुं **दुर्लभतर** इत्य् उक्तम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+स महात्मा - महामनाः सुदुर्लभः दुर्लभतरः लोके । '। '। '। 'वासुदेवः सर्वम्' इत्यस्य अयम् एव अर्थः ।– Such a Jnani is endowed with great mind and in this world it is very difficult to find such a one. This is the e. This is the meaning of वासुदेवः सर्वम्’. ’. ’.
+
+’.
+
+सुदुर्लभः - It is not mere दुर्लभ but दुर्लभतर according to bhashya. Even other bhaktas who take refuge in Paramapurusha only are also rare but a Jnani is very very rare and that is indicated as
+
 </details>
 </details>
 
@@ -130,6 +166,14 @@ This is the only meaning of the statement that 'Vasudeva is all,' because of the
 अत्र ह्य् उपक्रमः प्राप्य-भेद-निबन्धनाधिकारि-भेद-परः।  
 प्रकरण-विरुद्धः प्रकरणानुपयुक्तो वाऽर्थः प्रकरण-विशेष-सिद्धोपयुक्ततमार्थे जागरूकेऽनादरणीय इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+'प्रियो हि ज्ञानिनोऽत्यर्थमहम्' (7 ' (7-17) 'आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम्' (7 ' (7-18) इति प्रक्रमात् ।ज्ञानवान् च अयम् उक्तलक्षण एव, अस्य एव पूर्वोक्तज्ञानित्वात्, - Because the teaching started as ‘I am most dear to a Jnani’ and ‘Such a Jnani is always associated with ME and thinks ME as the most coveted utmost goal to be attained’. So one who was told such is only a ज्ञानवान्. Because one told here. Because one told here is the same knowledgeable one told earlier.
+
+सु-दुर्लभः. ज्ञानवान् – The meaning of ज्ञानवान् is not either निर्विशेष ज्ञान or जीवमात्रज्ञान and that is again confirmed in Bhashya as उक्तलक्षण एव. That means वासुदेव शेषतैकरस स्वात्मवेदी. One who knows that he finds joy only in being subservient to Vasudeva.
+
+</details>
 </details>
 
 **ज्ञानवांश् चायम्** उक्त-लक्षण एवास्यैव पूर्वोक्त-ज्ञानित्वात्।
@@ -151,6 +195,12 @@ It is so, also because that Jnanin whose traits are given here, possesses the sa
 
 इति पूर्वोक्ते ज्ञानिनि कथम् उक्त-लक्षणत्वम् इत्य् अत्राह -- **भूमिर् आप** इत्यारभ्येति।  
 यद् वा पूर्वोक्त-ज्ञानित्वाद् इत्य् एक-भक्तित्वादिकं विवक्षितं, **भूमिर् आप** इत्यादिना हेत्व्-अन्तरोक्तिः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+And such a Jnanai is very rare. After many many meritorious births only one becomes a Jnani. are. After many many meritorious births only one becomes a Jnani. It is said ये जन्मकोटिभिः सिद्धाः तेषाम् अन्तेऽत्र संस्थितिः - those who have becomes siddhas after crores of births get to become Jnanis. Janma Kotibhi: - that is why it is said न अल्पसंख्या संख्यातानां पुण्यजन्मनां फलमिदं........ Incidentally this sloka is also quoted at the very end (can say last sentence before सर्वं समञ्जसम्) of SriBhashya by Bhashyakarar to end the commentary extolling a Jnani who attains Bhagavan. Now again the greatness of Jnani is going to be told by telling why such a one is rare.
+
 </details>
 </details>
 
@@ -185,6 +235,30 @@ For, it has been said that the two Prakrtis, the animate and the inanimate, have
 **कार्य-कारणोभयावस्थस्ये**ति कार्यत्व-कारणत्व-रूपोभयावस्था-विशिष्टस्येत्य् अर्थः।  
 स्व-रूप-स्थित्यादि-तादधीन्यं "मयि सर्वम्" (7।7), "रसोऽहम्" (7।8) इत्यादिषु व्यक्तम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+'भूमिरापः' इति ति आरभ्य 'अहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा । अपरेयमितस्त्वन्यां प्रकृति विद्धि मे पराम् ॥ जीवभूताम्' (7-4, 4, 4,5) इति हि चेतनाचेतनस्य प्रकृतिद्वयस्य परमपुरुष-शेषतैकरसता उक्ता; - The aspect of observing subservicence to the Paramapurusha is only joy to both the two oth the two प्रकृतिs which are चेतन or
+
+पराप्रकृति and अचेतन or अपराप्रकृति was taught earlier starting with ‘the earth, waters’ etc and till ‘ahankaara and thus my प्रकृति is eight fold. This is the lowly prakruti अपरा. Know my higher. Know my higher prakruti which is different from the ferent from the अपरा prakruti which is of the form of Individual Selves’.
+
+'अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा ‘, ‘
+
+‘, ‘
+
+‘, ‘मत्तः परतरं नान्यत् किञ्चिदस्ति धनंजय' (7 ' (7-6, 6, 6,7) इति आरभ्य ‘ये चैव सात्त्विका भावा राजसास्तामसाश्च ये । मत्त एवेति तान्विद्धि न त्वहं तेषु ते मयि ॥‘ (7
+
+‘ (7 ‘ (7-12) इति प्रकृतिद्वयस्य कार्यकारणोभयावस्थस्य परमपुरुषायत्त-स्वरूपस्थितिप्रवृत्तित्वं परमपुरुषस्य च सर्वैः प्रकारैः सर्वस्मात् परत्वम् उक्तम्; - And strating with ‘I am the created and final place of merging for the entire world’, ‘Hey Dhananja Dhananjaya, there is nothing else superior to ME’ and upto ‘Whatever exists as ya, there is nothing else superior to ME’ and upto ‘Whatever exists as सात्विक, राजस or
+
+तामस know all of them as created by ME only. But I am not in them, they are in ME’, thus the aspects of Paramapurusha being superior to everything else in all possible ways and the creation, existence and activities of the two प्रकृतिs in both the causal state and the state of effect being dependent on HIM was told.
+
+अतः स एव अत्र ज्ञानी इति उच्यते – So one who is endowed with knowledge is only told as ज्ञानि here.
+
+here.
+
+Again, the excellence of a Jnani is told here. Krishna says that one gets such knowledge as a result of a large number of meritorious births and that such a Jnani is very very rare.
+
+</details>
 </details>
 
 अतः स एवात्र **ज्ञानी**त्य् उच्यते।
@@ -200,6 +274,18 @@ Therefore the knower of this truth alone is here spoken of as a man of knowledge
 
 उक्त-लक्षणत्वं निगमयति -- **अत** इति।  
 **स एवे**ति वासुदेव-शेषतैक-रसोऽहम् इत्यादिनोक्त-लक्षण एवेत्य् अर्थः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+This does not say mere births because no where it is said that such exquisite knowledge arises from mere births. If it was possible, everyone would have been
+
+Jnaanis. So bhashya is पुण्यजन्मनाम्. Having such knowledge only would lead one to surrender unto Paramatman. So that is explained as – one would do righteous deeds in many births and gets better and better births and then becomes a ज्ञानवान् and takes refuge in Paramatman. 'वासुदेवः सर्वम्' इत्यस्य अयम् एव अर्थः – The intent of सामानाधिकरण्य in वासुदेवः सर्वम् is not तादात्म्य or अध्यास or बाधार्थ. According to the context the meanings established here through the body-soul relation (शरीर-शरीरि भाव) between everything and Vasudeva is only appropriate. That is why
+
+Bhashya explains as – ‘Vasudeva only is the means and goal. Whetever else is in the mind of a
+
+Jnani all that is Vasudeva only’. This is also as per pramanas – त्वमेव माता च पिता त्वमेव, and माता पिता भ्राता निवासः शरणं सुहृत् गतिः नारायणः (सु.6). The meaning of वासुदेवः सर्वमिति is explained and confirmed by bhashyakarar as 'वासुदेवः सर्वम्' इत्यस्य अयम् एव अर्थः. This is also inline with the four categories of अधिकारिs told based on the desired goal of each. By this the explanations found in other commentaries are refuted. So this explanation only is most appropriate for this context.
+
 </details>
 </details>
 </details>
@@ -243,828 +329,6 @@ It is evident from these (verses) that both the two Natures (Matter and Soul), i
 Hence, he who possesses this wisdom, is the jñānī.
 
 That such a jñānī is most rare is further dwelt on:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P53]] Sloka 19
-
-बहूनां  
-बहूनां जन्मनामन्ते  
-जन्मनामन्ते  
-जन्मनामन्ते ज्ञानवान्  
-ज्ञानवान्  
-ज्ञानवान् मां  
-मां  
-मां प्रपद्यते  
-प्रपद्यते  
-प्रपद्यते ।  
-वासुदेवः  
-वासुदेवः सर्वमिति  
-सर्वमिति  
-सर्वमिति स महात्मा  
-महात्मा  
-महात्मा सुदुर्लभः  
-सुदुर्लभः  
-सुदुर्लभः ।।।।।।।। 19 ॥  
-19 ॥  
-
-Page 53 of 81
-
-[[P54]] बहूनां जन्मनाम् अन्ते At the end of many many virtuous births ज्ञानवान् having acquired the  
-knowledge वासुदेव: सर्वमिति knowing that Vasudeva is everything मां प्रपद्यते he surrenders unto  
-ME. स: महात्मा He is a great soul सुदुर्लभ: and very rare.  
-न अल्पसंख्या  
-अल्पसंख्या  
-अल्पसंख्या संख्यातानां  
-संख्यातानां  
-संख्यातानां पुण्य  
-पुण्य  
-पुण्यजन्मनां  
-जन्मनां  
-जन्मनां फलम्  
-फलम्  
-फलम् इदं  
-इदं  
-इदं, , , , यत्  
-यत्  
-यत् मच्छेषतैकरसात्म  
-मच्छेषतैकरसात्म  
-मच्छेषतैकरसात्म-याथात्म्यज्ञानपूर्वकं  
-याथात्म्यज्ञानपूर्वकं  
-याथात्म्यज्ञानपूर्वकं मत्प्रपदनम्  
-मत्प्रपदनम्  
-मत्प्रपदनम्; ; ; ; अपि  
-अपि  
-अपि तुतुतुतु बहूनां  
-बहूनां  
-जन्मनां  
-जन्मनां - पुण्यजन्मनाम्  
-पुण्यजन्मनाम्  
-पुण्यजन्मनाम् अन्ते  
-अन्ते  
-अन्ते – अवसाने  
-अवसाने  
-अवसाने, , , , वासुदेवशेषतैकरसः  
-वासुदेवशेषतैकरसः  
-वासुदेवशेषतैकरसः अहं  
-अहं  
-अहं तदायत्तस्वरूपस्थिति  
-तदायत्तस्वरूपस्थिति  
-तदायत्तस्वरूपस्थिति-प्रवृत्तिः  
-प्रवृत्तिः  
-प्रवृत्तिः च, , , , स च असंख्येयैः  
-असंख्येयैः  
-कल्याणगुणगणैः  
-कल्याणगुणगणैः परतरः  
-परतरः  
-परतरः इति  
-इति  
-इति ज्ञानवान्  
-ज्ञानवान्  
-ज्ञानवान् भूत्वा  
-भूत्वा  
-भूत्वा, , , , वासुदेव  
-वासुदेव  
-वासुदेव एव  
-एव  
-एव मम  
-मम  
-मम पर  
-पर  
-परमप्राप्यं  
-मप्राप्यं  
-मप्राप्यं प्रापकं  
-प्रापकं  
-प्रापकं च, , , , अन्यदपि  
-अन्यदपि  
-अन्यदपि यन्मनोरथवर्ति  
-यन्मनोरथवर्ति  
-यन्मनोरथवर्ति स एव  
-एव  
-एव मम  
-मम  
-तत्  
-तत् सर्वम्  
-सर्वम्  
-सर्वम् इति  
-इति  
-इति मां  
-मां  
-मां यः  
-यः  
-यः प्रपद्यते  
-प्रपद्यते  
-प्रपद्यते - माम्  
-माम्  
-माम् उपास्ते  
-उपास्ते  
-उपास्ते; ; ; ; स महात्मा  
-महात्मा  
-महात्मा - महामनाः  
-महामनाः  
-महामनाः सुदुर्लभः  
-सुदुर्लभः  
-सुदुर्लभः दुर्लभतरः  
-दुर्लभतरः  
-दुर्लभतरः लोके  
-लोके  
-लोके । 'वासुदेवः  
-वासुदेवः  
-वासुदेवः सर्वम्  
-सर्वम्  
-सर्वम्' ' ' ' इत्यस्य  
-इत्यस्य  
-अयम्  
-अयम् एव  
-एव  
-एव अर्थः  
-अर्थः  
-अर्थः । 'प्रियो  
-प्रियो  
-प्रियो हि  
-हि  
-हि ज्ञानिनोऽत्यर्थमहम्  
-ज्ञानिनोऽत्यर्थमहम्  
-ज्ञानिनोऽत्यर्थमहम्' (7  
-
-' (7 ' (7-17) ' 17) '
-
-17) 'आस्थितः  
-आस्थितः  
-आस्थितः स हि  
-हि  
-हि युक्तात्मा  
-युक्तात्मा  
-युक्तात्मा मामे  
-मामे  
-मामेवानुत्तमां  
-वानुत्तमां  
-वानुत्तमां गतिम्  
-गतिम्  
-गतिम्' (7  
-
-' (7 ' (7-18)
-
-18)
-
-18) इति  
-इति  
-प्रक्रमात्  
-प्रक्रमात् ।ज्ञानवान्  
-।ज्ञानवान्  
-।ज्ञानवान् च अयम्  
-अयम्  
-अयम् उक्तलक्षण  
-उक्तलक्षण  
-उक्तलक्षण एव  
-एव  
-एव, , , , अस्य  
-अस्य  
-अस्य एव  
-एव  
-एव पूर्वोक्तज्ञानित्वात्  
-पूर्वोक्तज्ञानित्वात्  
-पूर्वोक्तज्ञानित्वात्, ', ', ', 'भूमिरापः  
-भूमिरापः  
-भूमिरापः' ' ' ' इति  
-इति  
-इति आरभ्य  
-आरभ्य  
-आरभ्य 'अहङ्कार  
-अहङ्कार  
-अहङ्कार इतीयं  
-इतीयं  
-इतीयं मेमेमेमे  
-भिन्ना  
-भिन्ना प्रकृतिरष्टधा  
-प्रकृतिरष्टधा  
-प्रकृतिरष्टधा । अपरेयमितस्त्वन्यां  
-अपरेयमितस्त्वन्यां  
-अपरेयमितस्त्वन्यां प्रकृति  
-प्रकृति  
-प्रकृति विद्धि  
-विद्धि  
-विद्धि मेमेमेमे पराम्  
-पराम्  
-पराम् ।।।।।।।। जीवभूताम्  
-जीवभूताम्  
-जीवभूताम्' (7  
-
-' (7 ' (7-4, 4, 4, 5)
-
-5)
-
-5) इति  
-इति  
-इति हि  
-हि  
-हि चेतनाचेतनस्य  
-चेतनाचेतनस्य  
-प्रकृ  
-प्रकृतिद्वयस्य  
-तिद्वयस्य  
-तिद्वयस्य परमपुरुष  
-परमपुरुष  
-परमपुरुष-शेषतैकरसता  
-शेषतैकरसता  
-शेषतैकरसता उक्ता  
-उक्ता  
-उक्ता; '; '; '; 'अहं  
-अहं  
-अहं कृत्स्नस्य  
-कृत्स्नस्य  
-कृत्स्नस्य जगतः  
-जगतः  
-जगतः प्रभवः  
-प्रभवः  
-प्रभवः प्रलयस्तथा  
-प्रलयस्तथा  
-प्रलयस्तथा ‘, ‘  
-
-‘, ‘
-
-‘, ‘मत्तः  
-मत्तः  
-मत्तः परतरं  
-परतरं  
-परतरं नान्यत्  
-नान्यत्  
-नान्यत् किञ्चिदस्ति  
-किञ्चिदस्ति  
-धनंजय  
-धनंजय' (7  
-
-' (7 ' (7-6, 6,6, 6, 7)
-
-7)
-
-7) इति  
-इति  
-इति आरभ्य  
-आरभ्य  
-आरभ्य ‘येयेयेये चैव  
-चैव  
-चैव सात्त्विका  
-सात्त्विका  
-सात्त्विका भावा  
-भावा  
-भावा राजसास्तामसाश्च  
-राजसास्तामसाश्च  
-येयेयेये । मत्त  
-मत्त  
-मत्त एवेति  
-एवेति  
-एवेति तान्विद्धि  
-तान्विद्धि  
-तान्विद्धि न त्वहं  
-त्वहं  
-त्वहं तेषु  
-तेषु  
-तेषु तेतेतेते मयि  
-मयि  
-मयि ।।।।।।।।‘ ‘ ‘ ‘  
-
-(7 (7-12)
-
-12)
-
-12) इति  
-इति  
-इति प्रकृतिद्वयस्य  
-प्रकृतिद्वयस्य  
-प्रकृतिद्वयस्य कार्यकारणोभयावस्थस्य  
-कार्यकारणोभयावस्थस्य  
-कार्यकारणोभयावस्थस्य परमपुरुषायत्त  
-परमपुरुषायत्त  
-परमपुरुषायत्त-स्वरूपस्थितिप्रवृत्तित्वंस्  
-वरूपस्थितिप्रवृत्तित्वंस्  
-वरूपस्थितिप्रवृत्तित्वं परमपुरुषस्य  
-परमपुरुषस्य  
-परमपुरुषस्य च सर्वैः  
-सर्वैः  
-सर्वैः प्रकारैः  
-प्रकारैः  
-सर्वस्मात्  
-सर्वस्मात् परत्वम्  
-परत्वम्  
-परत्वम् उक्तम्  
-उक्तम्  
-उक्तम्; ; ; ; अतः  
-अतः  
-अतः स एव  
-एव  
-एव अत्रअत्रअत्रअत्र ज्ञानी  
-ज्ञानी  
-ज्ञानी इति  
-इति  
-इति उच्यते  
-उच्यते  
-उच्यते ।  
-न अल्पसंख्या  
-अल्पसंख्या  
-अल्पसंख्या संख्यातानां  
-संख्यातानां  
-संख्यातानां पुण्यजन्मनां  
-पुण्यजन्मनां  
-पुण्यजन्मनां फलम्  
-फलम्  
-फलम् इदं  
-इदं  
-इदं, , , , यत्  
-यत्  
-यत् मच्छेषतैकरसात्म  
-मच्छेषतैकरसात्म  
-मच्छेषतैकरसात्म-याथात्म्यज्ञानपूर्वकं  
-याथात्म्यज्ञानपूर्वकं  
-याथात्म्यज्ञानपूर्वकं मत्प्रपदनम्  
-मत्प्रपदनम्  
-मत्प्रपदनम्; ; ; ; - This  
-
-This surrendering unto ME with the right knowledge of MY essential nature which is finding joy only in observing subservience to ME, is not the fruit possible to be obtained after a small number of meritorious births.
-
-अपि  
-अपि तुतुतुतु बहूनां  
-बहूनां  
-बहूनां जन्मनां  
-जन्मनां  
-जन्मनां - पुण्यजन्म  
-पुण्यजन्म  
-पुण्यजन्मनाम्  
-नाम्  
-नाम् अन्ते  
-अन्ते  
-अन्ते – अवसाने  
-अवसाने  
-अवसाने, , , , - But at the end of many many births, meaning  
-
-But at the end of many many births, meaning virtuous births.
-
-वासुदेवशेषतैकरसः  
-वासुदेवशेषतैकरसः अहं  
-अहं  
-अहं तदायत्तस्वरूपस्थिति  
-तदायत्तस्वरूपस्थिति  
-तदायत्तस्वरूपस्थिति-प्रवृत्तिः  
-प्रवृत्तिः  
-प्रवृत्तिः च, , , , स च असंख्येयैः  
-असंख्येयैः  
-असंख्येयैः कल्याणगुणगणैः  
-कल्याणगुणगणैः  
-कल्याणगुणगणैः परतरः  
-परतरः  
-परतरः इति  
-इति  
-इति ज्ञानवान्  
-ज्ञानवान्  
-ज्ञानवान् भूत्वा  
-भूत्वा  
-भूत्वा, , , , -  
-
-Having acquired the knowledge that
-
-Having acquired the knowledge that वासुदेवशेषतैकरसः  
-वासुदेवशेषतैकरसः  
-वासुदेवशेषतैकरसः अहं  
-अहं  
-अहं - I find joy only being subservient to  
-
-I find joy only being subservient to Vasudeva, am depending on HIM only for existence, sustenance and all activities, and HE (Vasudeva) being an abode to innumerable groups of auspicious qualities is superior to everything else.
-
-Page 54 of 81
-
-[[P55]] वासुदेव  
-वासुदेव एव  
-एव  
-एव मम  
-मम  
-मम परमप्राप्यं  
-परमप्राप्यं  
-परमप्राप्यं प्रा  
-प्रा  
-प्रापकं  
-पकं  
-पकं च, , , , अन्यदपि  
-अन्यदपि  
-अन्यदपि यन्मनोरथवर्ति  
-यन्मनोरथवर्ति  
-यन्मनोरथवर्ति स एव  
-एव  
-एव मम  
-मम  
-मम तत्  
-तत्  
-तत् सर्वम्  
-सर्वम्  
-सर्वम् इति  
-इति  
-इति मां  
-मां  
-मां यः  
-यः  
-यः प्रपद्यते  
-प्रपद्यते  
-प्रपद्यते - माम्  
-माम्  
-माम् उपास्ते  
-उपास्ते  
-उपास्ते; ; ; ; -  
-फ़्फ़्फ़्फ़्Vasudeva is only the ultimate means and goal too for me, such a Jnani thinks. Anyother  
-
-Vasudeva is only the ultimate means and goal too for me, such a Jnani thinks. Anyother desire which exists in my mind is also Vasudeva only. With this knowledge one desire which exists in my mind is also Vasudeva only. With this knowledge one who surrenders who surrenders unto ME, meaning one who worships/meditates on ME,
-
-स महात्मा  
-महात्मा  
-महात्मा - महामनाः  
-महामनाः  
-महामनाः सुदुर्लभः  
-सुदुर्लभः  
-सुदुर्लभः दुर्लभतरः  
-दुर्लभतरः  
-दुर्लभतरः लोके  
-लोके  
-लोके । '। '। '। 'वासुदेवः  
-वासुदेवः  
-वासुदेवः सर्वम्  
-सर्वम्  
-सर्वम्' ' ' ' इत्यस्य  
-इत्यस्य  
-इत्यस्य अयम्  
-अयम्  
-अयम् एव  
-एव  
-एव अर्थः  
-अर्थः  
-अर्थः ।– Such a Jnani is is  
-
-Such a Jnani is is endowed with great mind and in this world it is very difficult to find such a on endowed with great mind and in this world it is very difficult to find such a one. This is the e. This is the meaning of
-
-meaning of वासुदेव  
-वासुदेव  
-वासुदेव: : : : सर्वम्  
-सर्वम्  
-सर्वम्’. ’. ’.  
-
-’.
-
-'प्रियो  
-प्रियो  
-प्रियो हि  
-हि  
-हि ज्ञानिनोऽत्यर्थमहम्  
-ज्ञानिनोऽत्यर्थमहम्  
-ज्ञानिनोऽत्यर्थमहम्' (7  
-
-' (7 ' (7-17) ' 17) '
-
-17) 'आस्थितः  
-आस्थितः  
-आस्थितः स हि  
-हि  
-हि युक्तात्मा  
-युक्तात्मा  
-युक्तात्मा मामेवानुत्तमां  
-मामेवानुत्तमां  
-मामेवानुत्तमां गतिम्  
-गतिम्  
-गतिम्' (7  
-
-' (7 ' (7-18)
-
-18)
-
-18) इति  
-इति  
-इति प्रक्रमात्  
-प्रक्रमात्  
-प्रक्रमात् ।ज्ञानवान्  
-।ज्ञानवान्  
-।ज्ञानवान् च  
-अयम्  
-अयम् उक्तलक्षण  
-उक्तलक्षण  
-उक्तलक्षण एव  
-एव  
-एव, , , , अस्य  
-अस्य  
-अस्य एव  
-एव  
-एव पूर्वोक्तज्ञानित्वात्  
-पूर्वोक्तज्ञानित्वात्  
-पूर्वोक्तज्ञानित्वात्, , , , - Because the teaching started as ‘I am  
-
-Because the teaching started as ‘I am Because the teaching started as ‘I am most dear to a most dear to a Jnani’ and ‘Such a Jnani is always associated with ME and thinks ME as the most coveted utmost goal to be attained’. So one who was told such is only a
-
-utmost goal to be attained’. So one who was told such is only a ज्ञानवान्  
-ज्ञानवान्  
-ज्ञानवान्. Because one told here  
-
-. Because one told here is the same knowledgeable one told earlier.
-
-'भूमिरापः  
-भूमिरापः  
-भूमिरापः' ' ' ' इति  
-ति  
-ति आरभ्य  
-आरभ्य  
-आरभ्य 'अहङ्कार  
-अहङ्कार  
-अहङ्कार इतीयं  
-इतीयं  
-इतीयं मेमेमेमे भिन्ना  
-भिन्ना  
-भिन्ना प्रकृतिरष्टधा  
-प्रकृतिरष्टधा  
-प्रकृतिरष्टधा । अपरेयमितस्त्वन्यां  
-अपरेयमितस्त्वन्यां  
-अपरेयमितस्त्वन्यां प्रकृति  
-प्रकृति  
-प्रकृति विद्धि  
-विद्धि  
-विद्धि मेमेमेमे पराम्  
-पराम्  
-पराम् ।।।।।।।। जीवभूताम्  
-जीवभूताम्  
-जीवभूताम्' ' ' '  
-
-(7 (7-4, 4, 4, 5)
-
-5)
-
-5) इति  
-इति  
-इति हि  
-हि  
-हि चेतनाचेतनस्य  
-चेतनाचेतनस्य  
-चेतनाचेतनस्य प्रकृतिद्वयस्य  
-प्रकृतिद्वयस्य  
-प्रकृतिद्वयस्य परमपुरुष  
-परमपुरुष  
-परमपुरुष-शेषतैकरसता  
-शेषतैकरसता  
-शेषतैकरसता उक्ता  
-उक्ता  
-उक्ता; ; ; ; - The aspect of observing  
-
-The aspect of observing subservicence to the Paramapurusha is only joy to b subservicence to the Paramapurusha is only joy to both the two oth the two
-
-oth the two प्रकृति  
-प्रकृति  
-प्रकृतिs which are  
-
-s which are
-
-s which are चेतन  
-चेतन  
-चेतन or  
-
-or
-
-पराप्रकृति  
-पराप्रकृति and  
-
-and
-
-and अचेतन  
-अचेतन  
-अचेतन or  
-
-or
-
-or अपराप्रकृति  
-अपराप्रकृति  
-अपराप्रकृति was taught earlier starting with ‘the earth, waters’ etc and till  
-
-was taught earlier starting with ‘the earth, waters’ etc and till ‘ahankaara and thus my
-
-‘ahankaara and thus my प्रकृति  
-प्रकृति  
-प्रकृति is eight fold. This is the lowly prakruti  
-
-is eight fold. This is the lowly prakruti
-
-is eight fold. This is the lowly prakruti अपरा  
-अपरा  
-अपरा. Know my higher  
-
-. Know my higher prakruti which is dif prakruti which is different from the ferent from the
-
-ferent from the अपरा  
-अपरा  
-अपरा prakruti which is of the form of Individual Selves’.  
-
-prakruti which is of the form of Individual Selves’.
-
-'अहं  
-अहं  
-अहं कृत्स्नस्य  
-कृत्स्नस्य  
-कृत्स्नस्य जगतः  
-जगतः  
-जगतः प्रभवः  
-प्रभवः  
-प्रभवः प्रलयस्तथा  
-प्रलयस्तथा  
-प्रलयस्तथा ‘, ‘  
-
-‘, ‘
-
-‘, ‘मत्तः  
-मत्तः  
-मत्तः परतरं  
-परतरं  
-परतरं नान्यत्  
-नान्यत्  
-नान्यत् किञ्चिदस्ति  
-किञ्चिदस्ति  
-किञ्चिदस्ति धनंजय  
-धनंजय  
-धनंजय' (7  
-
-' (7 ' (7-6, 6, 6, 7)
-
-7)
-
-7) इति  
-इति  
-इति आरभ्य  
-आरभ्य  
-आरभ्य ‘येयेयेये चैव  
-चैव  
-सात्त्विका  
-सात्त्विका भावा  
-भावा  
-भावा राजसास्तामसाश्च  
-राजसास्तामसाश्च  
-येयेयेये । मत्त  
-मत्त  
-मत्त एवेति  
-एवेति  
-एवेति तान्विद्धि  
-तान्विद्धि  
-तान्विद्धि न त्वहं  
-त्वहं  
-त्वहं तेषु  
-तेषु  
-तेषु तेतेतेते मयि  
-मयि  
-मयि ।।।।।।।।‘ (7  
-
-‘ (7 ‘ (7-12)
-
-12)
-
-12) इति  
-इति  
-इति प्रकृतिद्वयस्य  
-प्रकृतिद्वयस्य  
-कार्यकारणोभयावस्थस्य  
-कार्यकारणोभयावस्थस्य परमपुरुषायत्त  
-परमपुरुषायत्त  
-परमपुरुषायत्त-स्वरूपस्थितिप्रवृत्तित्वंस्  
-वरूपस्थितिप्रवृत्तित्वंस्  
-वरूपस्थितिप्रवृत्तित्वं परमपुरुषस्य  
-परमपुरुषस्य  
-परमपुरुषस्य च सर्वैः  
-सर्वैः  
-सर्वैः प्रकारैः  
-प्रकारैः  
-प्रकारैः सर्वस्मात्  
-सर्वस्मात्  
-सर्वस्मात् परत्वम्  
-परत्वम्  
-परत्वम् उक्तम्  
-उक्तम्  
-उक्तम्;  
-
-; ; - And strating with ‘I am the created and final place of merging for the entire world’, ‘Hey Dhananja Dhananjaya, there is nothing else superior to ME’ and upto ‘Whatever exists as ya, there is nothing else superior to ME’ and upto ‘Whatever exists as
-
-ya, there is nothing else superior to ME’ and upto ‘Whatever exists as सात्विक  
-सात्विक  
-सात्विक, , , , राजस  
-राजस  
-राजस or  
-
-or
-
-तामस  
-तामस know all of them as created by ME only. But I am not in them, they are in ME’, thus the  
-
-know all of them as created by ME only. But I am not in them, they are in ME’, thus the aspects of Paramapurusha being superior to everything else in all possible aspects of Paramapurusha being superior to everything else in all possible ways and the ways and the creation, existence and activities of the two
-
-creation, existence and activities of the two प्रकृति  
-प्रकृति  
-प्रकृतिs in both the causal state and the state of effect  
-
-s in both the causal state and the state of effect being dependent on HIM was told.
-
-Page 55 of 81
-
-[[P56]] अतः  
-अतः स एव  
-एव  
-एव अत्रअत्रअत्रअत्र ज्ञानी  
-ज्ञानी  
-ज्ञानी इति  
-इति  
-इति उच्यते  
-उच्यते  
-उच्यते – So one who is endowed with knowledge is only told as  
-
-So one who is endowed with knowledge is only told as
-
-So one who is endowed with knowledge is only told as ज्ञानि  
-ज्ञानि  
-ज्ञानि here.  
-
-here.
-
-Again, the excellence of a Jnani is told here. Krishna says that one gets such knowledge as a result of a large number of meritorious births and that such a Jnani is very very rare.
-
-न अल्पसंख्या संख्यातानां पुण्यजन्मनां फलम् इदं, यत् मच्छेषतैकरसात्म-याथात्म्यज्ञानपूर्वकं मत्प्रपदनम्; अपि तु बहूनां  
-जन्मनां - पुण्यजन्मनाम् अन्ते – अवसाने, वासुदेवशेषतैकरसः अहं तदायत्तस्वरूपस्थिति-प्रवृत्तिः च, स च असंख्येयैः  
-कल्याणगुणगणैः परतरः इति ज्ञानवान् भूत्वा, वासुदेव एव मम परमप्राप्यं प्रापकं च, अन्यदपि यन्मनोरथवर्ति स एव मम  
-तत् सर्वम् इति - बहूनां जन्मनाम् – This does not say mere births because no where it is said that  
-
-such exquisite knowledge arises from mere births. If it was possible, everyone would have been
-
-Jnaanis. So bhashya is पुण्यजन्मनाम्. Having such knowledge only would lead one to surrender  
-
-unto Paramatman. So that is explained as – one would do righteous deeds in many births and
-
-gets better and better births and then becomes a ज्ञानवान् and takes refuge in Paramatman.  
-'वासुदेवः सर्वम्' इत्यस्य अयम् एव अर्थः – The intent of सामानाधिकरण्य in वासुदेव: सर्वम् is not तादात्म्य or  
-अध्यास or बाधार्थ. According to the context the meanings established here through the body-soul  
-relation (शरीर-शरीरि भाव) between everything and Vasudeva is only appropriate. That is why  
-
-Bhashya explains as – ‘Vasudeva only is the means and goal. Whetever else is in the mind of a
-
-Jnani all that is Vasudeva only’. This is also as per pramanas – त्वमेव माता च पिता त्वमेव, and माता  
-पिता भ्राता निवास: शरणं सुहृत् गति: नारायण: (सु.6). The meaning of वासुदेव: सर्वमिति is explained and  
-confirmed by bhashyakarar as 'वासुदेवः सर्वम्' इत्यस्य अयम् एव अर्थः. This is also inline with the four  
-categories of अधिकारिs told based on the desired goal of each. By this the explanations found in  
-
-other commentaries are refuted. So this explanation only is most appropriate for this context.
-
-मां यः प्रपद्यते - माम् उपास्ते; स महात्मा - महामनाः सुदुर्लभः दुर्लभतरः लोके - The meaning of प्रपद्यते is  
-explained as माम् उपास्ते as the prapatti told here is accessory to उपासना. The meaning of महात्मा  
-is not स्वरूपमहत्व – because it is against all pramanas. And other types of greatness told of  
-
-knowledgeable ones such as they cause purity to others etc are not relevant here. So Bhashya
-
-is महामना: - the mind of such a Jnani which is great due to the greatness of the knowledge  
-
-acquired.
-
-Page 56 of 81
-
-[[P57]] सुदुर्लभ: - It is not mere दुर्लभ but दुर्लभतर according to bhashya. Even other bhaktas who take  
-
-refuge in Paramapurusha only are also rare but a Jnani is very very rare and that is indicated as
-
-सु-दुर्लभ:.  
-ज्ञानवान् – The meaning of ज्ञानवान् is not either निर्विशेष ज्ञान or जीवमात्रज्ञान and that is again  
-confirmed in Bhashya as उक्तलक्षण एव. That means वासुदेव शेषतैकरस स्वात्मवेदी. One who knows  
-
-that he finds joy only in being subservient to Vasudeva.
-
-'प्रियो हि ज्ञानिनोऽत्यर्थमहम्' (7-17) 'आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम्' (7-18) इति प्रक्रमात् ।ज्ञानवान् च  
-अयम् उक्तलक्षण एव, अस्य एव पूर्वोक्तज्ञानित्वात्, 'भूमिरापः' इति आरभ्य 'अहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा ।  
-अपरेयमितस्त्वन्यां प्रकृति विद्धि मे पराम् ॥ जीवभूताम्' (7-4, 5) इति हि चेतनाचेतनस्य प्रकृतिद्वयस्य परमपुरुष-  
-शेषतैकरसता उक्ता; 'अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा ‘, ‘मत्तः परतरं नान्यत् किञ्चिदस्ति धनंजय' (7-6, 7) इति  
-आरभ्य ‘ये चैव सात्त्विका भावा राजसास्तामसाश्च  
-ये । मत्त एवेति तान्विद्धि न त्वहं तेषु ते मयि ॥‘ (7-12) इति  
-प्रकृतिद्वयस्य कार्यकारणोभयावस्थस्य परमपुरुषायत्त-स्वरूपस्थितिप्रवृत्तित्वं परमपुरुषस्य च सर्वैः प्रकारैः सर्वस्मात्  
-परत्वम् उक्तम्; अतः स एव अत्र ज्ञानी इति उच्यते ।  
-
-And such a Jnanai is very r And such a Jnanai is very rare. After many many meritorious births only one becomes a Jnani. are. After many many meritorious births only one becomes a Jnani. It is said
-
-It is said येयेयेये जन्मकोटिभि  
-जन्मकोटिभि  
-जन्मकोटिभि: : : : सिद्धा  
-सिद्धा  
-सिद्धा: : : : तेषाम्  
-तेषाम्  
-तेषाम् अन्तेऽत्र  
-अन्तेऽत्र  
-अन्तेऽत्र संस्थिति  
-संस्थिति  
-संस्थिति: : : : - those who have becomes siddhas after crores  
-
-those who have becomes siddhas after crores of births get to become Jnanis. Janma Kotibhi: of births get to become Jnanis. Janma Kotibhi: - that is why it is said that is why it is said
-
-that is why it is said न अल्पसंख्या  
-अल्पसंख्या  
-अल्पसंख्या संख्यातानां  
-संख्यातानां  
-पुण्यजन्मनां  
-पुण्यजन्मनां फलमिदं  
-फलमिदं  
-फलमिदं........  
-Incidentally this sloka is also quoted at the very end (can say last sentence before सर्वं समञ्जसम्)  
-
-of SriBhashya by Bhashyakarar to end the commentary extolling a Jnani who attains Bhagavan. Now again the greatness of Now again the greatness of Jnani is going to be told by telling why such a one is rare. Jnani is going to be told by telling why such a one is rare.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

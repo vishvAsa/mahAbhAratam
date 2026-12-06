@@ -93,6 +93,36 @@ Without forsaking any of the My special alities, as supreme rulership, birthless
 
 इत्यादिभिः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अवतार प्रकारम्, देहयाथात्म्यम्, जन्महेतुं च आह-
+
+This sloka is answering the three aspects as indicated in Bhashya avatarike for this sloka – the mode of manifestation, the reality about the form of Lord and the cause of HIS births or incarnations.
+
+अजोऽपि सन् Though I am without births, अ यात्मा am having a form which is imperishable and immutable, भूतानाम् ईश्वरोऽपि सन् am being the Lord or controller of all beings moving and non-moving - चराचर, प्रकृति स्वामधिष्ठाय taking up my own very nature, आत्ममायया सम्भवामि I manifest with my mere will. (सम्भवामि – सम्यक् – पूर्णतया in my complete form). HE Himself, by HIS own स्वभाव and HIS स्वेच्छे HIS own WILL. He has come out of HIS own will, in HIS true FORM, being AJA, sarvajna etc in reality. Vikara’s of prakruti and purusha are absent in HIM. – स्वरूपविकार, अपुरुषार्थ – अजः - कर्मकृत जन्म is not there. अव्य यः. ईश्वर – HIS jnana is always asankuchita
+
+अजत्वाव्य यत्व - सर्वेश्वरत्वादि सर्वं पारमेश्वरं प्रकारं अजहदेव स्वां प्रकृतिमधिष्ठाय आत्ममायया सम्भवामि । प्रकृतिः स् वभावस्वभावः,:,:, स्वमेव स्वभावमधिष्ठाय स्वेनैव रूपेण स्वेच्छया सम्भवामीत्यर्थः । - I manifest on my own will without leaving my aspects of being Overlord such as eing Overlord such as अजत्व, अव्य यत्व अव्य यत्व etc. and taking up my own nature.
+
+प्रकृतिः means: means स्वभाव or nature. Taking up my own very nature, in my own true form, of my will I manifest – is the meaning. स्वस्वरूपं हि, ‘आदित्यवर्णं तमसः परस्तात्’ (
+
+’ (
+
+’ (पुरुषसूक्तं),), ), - My nature being as established in the shrutis such as,
+
+‘आदुत्यवर्ण one who has the hue of Aditya and resides in the Paramapada which is beyond
+
+प्रकृतिमण्डल’,’,’,’, ‘क्षयन्तमस्य रजसः पराके’ (
+
+’ (
+
+’ (साम. सं. उत्तरप्रपा.17, 2,4,2), ‘HE who lives in a place beyond the Pra.17, 2,4,2), ‘HE who lives in a place beyond the Pra.17, 2,4,2), ‘HE who lives in a place beyond the Prakruti kruti mandala’,
+
+अजत्वाव्य ययत्व – These two words अजत्व and अव्य यत्व show that HE does not undergo any changes in HIS essential nature like प्रकृति or matter and also does not have modifications of attributive consciousness like the बद्धजीवs. Or they may also indicate the absence of birth and death due to karma. By this HIS हेयप्रत्यनीकत्व – being opposed to anything defiling is understood. Or, the word अज differentiates paramatman from अचित् and क्षेत्रज्ञs who have births by nature or through association with body. The word अव्य यात्मा indicates that at any time there is no contraction in
+
+HIS knowledge and thus differentiates Paramatman from Muktas (liberated selves) who at one time had contraction of attributive knowledge. The word ईश्वर indicates HE is the ruler and thus differentiates Paramatman from even Nityas who have eternal unchanging consciousness but do not have ईश्वरत्व. Here the first half of the sloka answers the first question – अवतार प्रकारम्, the third पाद which is प्रकृति स्वामधिष्ठाय answers the second question देहयाथात्म्य and the fourth पाद which is सम्भवाम्यात्ममायया answers the third question – जन्महेतु. सर्वेश्वरत्वादि – The word आदि includes सर्वज्ञत्व, सत्यसङ्कल्पत्व, अवाप्तसमस्तकामत्व and all those qualities which make Him ईश्वर. सर्वं – None of the attributes of HIS nature are affected even a bit is indicated. पारमेश्वरं – परमेश्वरसम्बन्धि परमेश्वरत्वप्रयुक्तम् – being associated with him as HE is Parameshvara. प्रकारं अजहदेव – Gives the meaning of mula sloka अपि सन् – which is in present tense. This also indicates that in all the manifestations and all situations during those incarnations the covering of HIS real पारमेश्वरस्वभाव is only due to HIS own WILL. This is also told in Varadaraastava by Sri Kurattalvan as ‘भवान् सर्वत्रैव त्वगणितमहामङ्गलगुणः’ (व.स्त.16). Though two qualities each of the षड्गुणs of Bhagavan shines forth in his vyuhas, He is always having all the innumerable incomparable auspicious qualities. During HIS manifestations also HIS परमेश्वरत्व is told clearly as in ‘ईशन्नपि महायोगी’ (भा.उ. 67-14), ‘कृष्ण एव हि लोकानां’ (भा.स.38-23), ‘व्य क्रमेष महायोगी परमात्मा’ (रा.यु. 114-14) and so on.
+
+</details>
 </details>
 
 **प्रकृतिः** स्वभावः।  
@@ -148,6 +178,20 @@ Prakrti means one's own nature. The meaning is that by employment of My own Natu
 **"स्वेनैव रूपेण"** इति तु तृतीय-पादस्य,  
 **"स्वेच्छया"** इति चतुर्थ-पादस्य।  
 अस्यां योजनायां प्रकृति-शब्दो ऽवतारोपादान-भूत-दिव्य-विग्रहम् एवाह।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+स्वां प्रकृतिमधिष्ठाय आत्ममायया सम्भवामि – Here the word प्रकृति does not mean matter made of त्रिगुणs as it is also seen being used in Gita itself such as ‘प्रकृति स्वामवष्टभ्य विसृजामि पुनः पुनः’ (गी. 9-8). Because during his अवतारs or manifestations, matter is not the cause of HIS divya mangala vigraha. This is told clearly in several places such as, ‘न भूतसङ्घसंस्थानो देहोऽस्य परमात्मनः’ (भा.), ‘न तस्य प्राकृता मूर्तिः मांसमेदोऽस्थिसम्भवा’ (वराह. पु.34-40) and so on. प्रकृतिः स्वभावः, - So the meaning of work प्रकृति has to be taken as that which is applicable in the context of HIS manifestation and that is स्वभावः. It is said in निघण्टु as ‘प्रकृतिः पञ्चभूतेषु स्वभावे मूलकारणे’ – so all these are possible meanings. It is also found in एकायनश्रुति as ‘नित्यलिङ्गा स् वभावसंसिद्धिः’ (रहस्याम्नायब्राह्मण). So as it is the extraordinary unique characteristic of paramatman alone and is without any limiting adjuncts (it is निरुपाधिक) it is said using स्वभाव shabda. स् वमेव स्वभावमधिष्ठाय – Though the word प्रकृति is taken in the sense of स्वभाव, Bhashya says स्वमेव in order to differentiate Paramatman from Jivatmans who may get associated with
+
+त्रिगुणात्मकप्रकृति. Bhashyakarar while commenting on अन्तरादित्याधिकरण – sutra ‘अन्तः तद्धर्मोपदेशात्’ (1-1-21) where he quotes this sloka of Gita comments: ‘प्रकृति स्वाम्’ इति प्रकृतिः स्वभावः । स्वमेव स् वभावमास्थाय; न संसारिणां स्वभावमित्यर्थः । आत्ममाययेति, स्वसङ्कल्परूपेण ज्ञानेनेत्यर्थः’ etc. स् वेनैव रूपेण – The word प्रकृति is indicating HIS vidyamangala vigraha and the word अधिष्ठाय indicates HIS freedom and these are indicated in Bhashya as स्वेनैव रूपेण. This is the meaning of third पाद. स् वेच्छया सम्भवामीत्यर्थः - This is the meaning of the fourth पाद. This way of interpreting clearly shows that prakruti is HIS vdivyamangala vigraha which is like the उपादान for अवतार. स् वस्वरूपं हि, ‘आदित्यवर्णं तमसः परस्तात्’ (पुरुषसूक्तं), ‘क्षयन्तमस्य रजसः पराके’ (साम. सं. उत्तरप्रपा.17, 2,4,2), ‘य एषोऽन्तरादित्ये हिरण्मयः पुरुषः’ (छा.1-6-6), ‘तस्मिन्नयं पुरुषो मनोमयः अमृतो हिरण्मयः’ (तै. 1-6-1), ‘सर्वे निमेषा जज्ञिरे विद्युतः पुरुषादधि’ (तै.ना.6-1-8), ‘भारूपः सत्यसङ्कल्पः आकाशात्मा सर्वकार्मा सर्वकामः सर्वगन्धः सर्वरसः’ (छा. 3-14-2), ‘महारजनं वासः’ (बृ. 4-3-6) इत्यादि श्रुतिसिद्धम् – HIS स्वरूप is being established by several pramanas – आदित्यवर्णं तमसः परस्तात् shows it is अप्राकृत and स्व-असाधारण-नोरतिशयदीप्तियुक्तत्व – non-
+
+material and having an effulgence which is unique and incomparable. In this context, we also have to understand HE resides in परमपद, is always being served by नित्यसूरिs and is लक्ष्मीपति
+
+and so on. रजसः पराके is having similar meaning as तमसः परस्तात् and the word रजस् means मूलप्रकृति and not what is found here which is a modification of mula prakruti. The word क्षयन्तम् which means HE resides shows that HE who is omnipresent has a form. By these two shruti pramanas, that fact of HIS having Paramapada and a nitya vigraha are established.
+
+The अवतारदशा of the same vigraha is established as ‘य एषोऽन्तरादित्ये हिरण्मयः पुरुषः’. The word हिरण्मय does not mean modification of gold but as told by द्रमिडाचार्य (who wrote Bhashya for chandogya and is referred to as Bhashyakarar by Udaiyavar) ‘रूप सामान्यात् चन्द्रमुखवत्’ (वे.सार 1-1- 21). OR HE can by HIS own WILL take up any form.
+
 </details>
 </details>
 
@@ -227,6 +271,36 @@ The character of My own Nature becomes evident from the following Srutis: 'Him w
 सर्वासु चासु श्रुतिषु विलक्षण-स्थान-विशिष्टत्व--वर्ण-विशेष--पुरुष-शब्दादिभिः  
 पूर्वोपात्त-पुरुष-सूक्त-वाक्यैकार्थत्वं सिद्धम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+‘य एषोऽन्तरादित्ये हिरण्मयः पुरुषः’ (:’ (:’ (छा.1.1.1-6-6), ‘the golden पुरुष who is seen in the आदित्य’,’,’,’, ‘तस्मिन्नयं पुरुषो मनोमयः अमृतो हिरण्मयः’ (:’ (:’ (तै. 1. 1. 1-6-1), ‘the Purusha who is in दहराकाश and who is अमृत and who is grasped by pure mind, is without blemish, golden in colour’,
+
+‘सर्वे निमेषा जज्ञिरे विद्युतः पुरुषादधि’ (
+
+’ (
+
+’ (तै.ना.6.6.6-1-8), ‘All divisions of time – निमेषs s – were created from that Purusha who is of the hue of lightening’,
+
+‘भारूपः सत्यसङ्कल्पः आकाशात्मा सर्वकार्मा सर्वकामः सर्वगन्धः सर्वरसः’ (:’ (:’ (छा. 3. 3. 3-14 14 14-2), ‘one who has an unsurpassed brilliant form’, ‘who is सत्यसङ्कल्प – of true will, आकाशात्मा – self of even the celestial ether, ether, सर्वगन्ध, सर्वरस – endowed with non-material odour and teste’,
+
+‘महारजनं वासः’ (:’ (:’ (बृ. 4. 4. 4-3-6) इत्यादि श्रुतिसिद्धम् । - ‘the form of that Purusha is like a cloth dyed with turmeric’ and so on.
+
+आत्ममायया आत्मीयया मायया, ‘, ‘, ‘, ‘मायावयुनंज्ञानम्’ (
+
+’ (
+
+’ (यास्क निघण्टु धर्मवर्ग-22) इति ज्ञानपर्यायोऽत्र मायाशब्दः । तथा चाभियुक्तप्रयोगः - ‘मायया सततं वेत्ति प्राणिनां च शुभाशुभम्’ ’ ’ ’ इति । आत्मीयेन ज्ञानेन – आत्मसङ्कल्पेनेत्यर्थः । - The
+
+The meaning of माया here is ज्ञानम् as per nighantu. Bhashyakarar also quotes an Acharya as ‘Paramatman always knows from his omniscience or सर्वज्ञता what is good and bad for all beings’. Here also Maayaa is us beings’. Here also Maayaa is used in the sense of knowing. So meaning of ed in the sense of knowing. So meaning of आत्ममायया is
+
+‘तस्मिन्नयं पुरुषो मनोमयः अमृतो हिरण्मयः’ (तै. 1-6-1) – This shruti says He only resides in the heart also. The word मनोमयः means परिशुद्धमनोग्राह्यः. This shows HE resides in the heart for purposes of उपासना. सर्वे निमेषा जज्ञिरे विद्युतः पुरुषादधि’ (तै.ना.6-1-8) – The fact of paramatman having a form is also seen in कारणवाक्यs – those which tell HIS being the cause of this universe. विद्युतः means having the colour of lightening – which again shows HE has a form.
+
+‘भारूपः सत्यसङ्कल्पः आकाशात्मा सर्वकार्मा सर्वकामः सर्वगन्धः सर्वरसः’ (छा. 3-14-2) – These qualities are told to be meditated upon and along with that HIS form is also established by भारूपः etc. – meaning brilliant form. This mantra is extension of सर्वं खल्विदं ब्रह्म तज्जलानिति शान्त उपासीत. ‘महारजनं वासः’ (बृ. 4-3-6) – This is from मूर्तामीर्तब्राह्मण of Bruhadaranyaka. While commenting on sutra ‘वृद्धिह्रासभाक्त्वम्…’ in उभयलिङ्गाधिकरण (3-2), Bhashyakarar quotes this shruti as – महारजनं वासः इत्यादिना आकारविशेषं चाभिदाय.
+
+We can find in all these shrutis paramatman’s having a unique special place, colour, name Purusha etc and are inline with the Purusha Sukta shruti quoted earlier.
+
+</details>
 </details>
 
 **आत्म-मायया** आत्मीयया मायया।  
@@ -266,6 +340,16 @@ The character of My own Nature becomes evident from the following Srutis: 'Him w
 ज्ञान-मात्रस्य कथम् अवतार-हेतुत्वं, तथा सति सर्वदावतार-प्रसङ्गाद् इत्य् अत्राह --  
 **"आत्म-सङ्कल्पेनेत्य् अर्थ" इति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आत्मसङ्कल्पेन – by HIS own WILLing.
+
+आत्ममायया आत्मीयया मायया, ‘मायावयुनंज्ञानम्’ (यास्क निघण्टु धर्मवर्ग-22) इति ज्ञानपर्यायोऽत्र मायाशब्दः । तथा चाभियुक्तप्रयोगः - ‘मायया सततं वेत्ति प्राणिनां च शुभाशुभम्’ इति । आत्मीयेन ज्ञानेन – आत्मसङ्कल्पेनेत्यर्थः - The meaning of Maayaa is ज्ञान only is established also with Purvacharya’s words. It is not as
+
+commented upon by other commentators. The meaning given is आत्मीयेन ज्ञानेन for आत्ममायया. How can mere ज्ञान be cause of अवतार? Is answered further as आत्मसङ्कल्पेन. अतः अपहतपाप्मत्वादि – The gist of all these is summarized here – अपहतपाप्मत्व etc as per दहरविद्याप्रकरण of छान्दोग्य (8th chapter), सुबालोपनिषत् etc. which establish HIS उभयलिङ्गत्व – निर्दोषत्व, मङ्गलगुणाकरत्व and so on. समस्तकल्याणगुणात्मकत्वं सर्वम् ऐशं स्वभावम् अजहत् – This reminds of Vishnu Purana sloka समस्तकल्याणगुणात्मकोऽसौ स्वशक्तिलेशाद्धृतभूतसर्गः । इच्छागृहीताभिमतोरुदेहः संसाधिताशेषजगद्धितोऽसौ’ (वि.पु. 6-5-84) etc. So the उभयलिङ्गत्व includes ALL the ईश्वरस्वभाव and is told as सर्वम् ऐशं स्वभावम् अजहदेव. स् वमेव रूपं देवमनुष्यादि सजातीयसंस्थानं कुर्वन् आत्मसङ्कल्पेन देवादिरूपः सम्भवामि – This is as per Vishnu purana – ‘समस्तशक्तिरूपाणि तत्करोति जनेश्वर । देवतिर्यङ्मनुष्याख्या चेष्टावन्ति स्वलीलया’ (वि.पु. 6-7-71). (All his actings are all by his own will and he hides his true nature. आत्मानं मानुषं मन्ये he said, In अतिमानुषस्तव Kurattalwan praises HIM saying HE could not hide his परत्व सर्वेश्वरत्व अतिमानुषस्वरूप – ( अब्धि न तेरिथ न जिग्यिथ राक्षसेन्द्रं नैवास्य जिज्ञिथ यदाच बलाबलं च। निस्संशयः सपदि तस्य पदेऽभ्यषिञ्चः तस्यानुजं कथमिदं हि विभीषणं च ॥). तदिदमाह – ‘अजायमानो बहुधा विजायते’ (पु.सू.) इति श्रुतिः । इतरपुरुषसाधारणं जन्म अकुर्वन् देवादिरूपेण स् वसङ्कल्पेन उक्तप्रक्रियया जायते इत्यर्थः - Now Bhashyakarar is quoting this to remove the contradiction that may arise as Lord’s manifestations are being told as well as that HE is not born. This is
+
+</details>
 </details>
 
 अतो ऽपहत-पाप्मत्वादि-समस्त-कल्याण-गुणात्मकत्वं  
@@ -302,6 +386,12 @@ Hence, without abandoning My essential attributes which belong to Me the Lord of
 > देव-तिर्यङ्-मनुष्यादि-चेष्टावन्ति स्व-लीलया॥ (वि॰ पु॰ 6।7।70)  
 
 इत्यादि भगवत्-पराशर-वचनं स्मारितम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अतः अपहतपाप्मत्वादि समस्तकल्याणगुणात्मकत्वं सर्वम् ऐशं स्वभावम् अजहत् स्वमेव रूपं देवमनुष्यादि सजातीयसंस्थानं कुर्वन् आत्मसङ्कल्पेन देवादिरूपः सम्भवामि । - For that reason only Bhagavan is telling that HE will be born out of HIS own WILL as देव etc. taking the form of the same class as देव, मनुष्य etc. ( etc. ( etc. (सजातीयसंस्थान) and without leaving HIS nature of being the OverLord () and without leaving HIS nature of being the OverLord () and without leaving HIS nature of being the OverLord (सर्वम् ऐशं स्वभावम् अजहत्) having HIS essential) having HIS essential ) having HIS essential nature of समस्तकल्याणगुणाकरत्व with attributes such as अपहतपाप्मत्व and others.
+
 </details>
 </details>
 
@@ -364,6 +454,40 @@ Thus constured, there is no contradiction also between what was taught earlier a
 न च माया-गृहीतस्य सर्व-वेदित्वं,  
 नापि मिथ्या-भूते सृष्टि-शब्दः,  
 न च त्रिगुण-प्रसूतस्य दिव्यत्वम् इति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तदिदमाह – ‘अजायमानो बहुधा विजायते’ (
+
+’ (
+
+’ (पु.सू.).).) इति श्रुतिः । इतरपुरुषसाधारणं जन्म अकुर्वन् देवादिरूपेण स् वसङ्कल्पेनस्वसङ्कल्पेन उक्तप्रक्रियया जायते इत्यर्थः । - That is told in shruti as ‘Though HE is unborn HE takes birth in many ways’. This means HE is born as told out of HIS own WILL taking the forms of देव and others which is unlike the births which are normal for others’.
+
+‘बहूनि मे व्य तीतानिव्य तीतानि जन्मानि तव चार्जुन । तान्यहं वेद सर्वाणि’ (
+
+’ (
+
+’ (
+
+’ (गी.4.4.4-7), ‘ 7), ‘ 7), ‘जन्म कर्म च मे दिव्य म् दिव्य म् एवं यो वेत्ति तत्त्वतः’ (:’ (:’ (गी.4.4.4-9) इति पूर्वापर-अविरोधाच्च । - Bhashyakarar quotes the slokas coming earlier and later here and declares that the meanings here have to beunderstood this way so that there is no contradiction among these teachings of Lord.
+
+सामान्य-विशेषन्याय. अजायमानः does सामान्यनिषेध – bars his births and बहुधा विजायते is विशेषविषय and so the निषेध is सङ्कुचित meaning it does not completely bar HIS births but says HE manifests in HIS own original form by HIS own WILL having HIS complete nature. This is not like बहु स्यां प्रजायेय where HE says I Will become many, but this is as told in Purushasukta – तस्य धीराः परिजानन्ति योनिम् – it is HIS अवताररहस्यज्ञान which is most useful to मुमुक्षुs. ‘बहूनि मे व्य तीतानि जन्मानि तव चार्जुन । तान्यहं वेद सर्वाणि’ (गी.4-5) ‘तदात्मानं सृजाम्यहम्’ (गी.4-7), ‘जन्म कर्म च मे दिव्य म् एवं यो वेत्ति तत्त्वतः’ (गी.4-9) इति पूर्वापर-अविरोधाच्च – The meaning of विग्रहपरत्व for प्रकृति स् वामधिष्ठाय and ज्ञानपरत्व for मायया which were given are further justified to remove any doubts
+
+regarding सत्य and मिथ्या. The words वेद, सृजामि, दिव्य म् establish the facts that HIS manifestations are बुद्धिपूर्वक, इच्छामात्रकृत and दिव्य. All these will not be possible if माया is commented as अविद्या. And so जन्म is not meaning जन्मप्रतिभास here – that is mere appearance. It is real. The word व्य तीतानि does not mean it is stultified बाधित. If it is मायागृहीत – false, सर्ववेदित्व is not possible. Something which is मिथ्या cannot be told by सृष्टिशब्द. That which is त्रिगुणात्मक cannot be told as दिव्य because दिव्य means अप्राक्रृत non-material. So the reality of Bhagavan’s अवतारs only is established here.
+
+********** additional points (Shankara bhashya – prakrtim maayayaa – trigunaatmika prakruti – vaishnaveem maayaam,
+
+देहवानिव भवामि - Shankara says जात इव – janma is not satya for them. Shankara says include इव in such places – अंशो नाना व्य पदेशात् – there also read it as अंश इव says Shankaracharya. आत्ममायया न तु परमार्थतः ) Veda says यो जा॒त ए॒व प्र॑थ॒मो मन॑स्वान् दे॒वो दे॒वान् क्रतु॑ना प॒र्यभू॑षत् । यस्य॒ शुष्मा॒द्रोद॑सी॒ अभ्य॑सेतां नृ॒म्णस्य॑ म॒ह्ना स ज॑नास॒ इन्द्रः॑ ॥ yaj.sam. 1.1.7.13.2
+
+Avyayaatmaa – For us sukha dukha all are there. For HIM none of these are present. HE comes in HIS complete form. Why is HE not seen thus? By HIS own WILL.
+
+Madhva Bhashya – जात इव प्रतीये - he also says like Shankara – Krishna says I am seen as though born but not so. Vasudeva and others are born with prakruti, I am not born. He looks as though HE is born as vaasudeva but is not born.
+
+जन्मकालमाह -
+
+The answer to the question ‘when do you manifest thus’ asked by Arjuna is given here and that is indicated in Bhashya as जन्मकालमाह.
+
 </details>
 </details>
 </details>
@@ -437,778 +561,6 @@ In declaring this sense, the previous verse, viz; 'Many births have past for Me;
 'Whoso understandeth rightly, thus, My births and Works etc.' (iv-9),—are one in agreement.
 
 The times of the Avatāras are now indicated:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P15]] Sloka 6
-
-अवतार  
-अवतार प्रकारम्  
-प्रकारम्  
-प्रकारम्, , , , देहयाथात्म्यम्  
-देहयाथात्म्यम्  
-देहयाथात्म्यम्, , , , जन्महेतुं  
-जन्महेतुं  
-जन्महेतुं च आह  
-आह  
-आह-  
-
-This sloka is answering the three aspects as indicated This sloka is answering the three aspects as indicated in Bhashya avatarike for this sloka in Bhashya avatarike for this sloka in Bhashya avatarike for this sloka – the the mode of manifestation, the reality about the form of Lord and the cause of HIS births or incarnations.
-
-अजोऽपि  
-अजोऽपि सन्नव्य  
-यात्मा  
-सन्नव्य  
-यात्मा भूतानामीश्वरोऽपि  
-भूतानामीश्वरोऽपि  
-भूतानामीश्वरोऽपि सन्  
-सन्  
-सन् ।  
-प्रकृति  
-प्रकृति स्वामधिष्ठायस्  
-वामधिष्ठायस्  
-वामधिष्ठाय सम्भवाम्यात्ममायया  
-सम्भवाम्यात्ममायया  
-सम्भवाम्यात्ममायया ॥ 6 ॥  
-6 ॥  
-
-Page 15 of 105
-
-[[P16]] अजोऽपि सन् Though I am without births, अ  
-यात्मा am having a form which is imperishable and  
-immutable, भूतानाम् ईश्वरोऽपि सन् am being the Lord or controller of all beings moving and non-  
-moving - चराचर, प्रकृति स्वामधिष्ठाय taking up my own very nature, आत्ममायया सम्भवामि I manifest  
-with my mere will. (सम्भवामि – सम्यक् – पूर्णतया in my complete form).  
-HE Himself, by HIS own स्वभाव and HIS स्वेच्छे HIS own WILL. He has come out of HIS own will,  
-
-in HIS true FORM, being AJA, sarvajna etc in reality. Vikara’s of prakruti and purusha are
-
-absent in HIM. – स्वरूपविकार, अपुरुषार्थ – अज: - कर्मकृत जन्म is not there. अव्य  
-य:. ईश्वर – HIS jnana is  
-
-always asankuchita
-
-अजत्वाव्य  
-यत्व  
-यत्व - सर्वेश्वरत्वादि  
-सर्वेश्वरत्वादि  
-सर्वेश्वरत्वादि सर्वं  
-सर्वं  
-सर्वं पारमेश्वरं  
-पारमेश्वरं  
-पारमेश्वरं प्रकारं  
-प्रकारं  
-प्रकारं अजहदेव  
-अजहदेव  
-अजहदेव स्वांस्  
-वांस्  
-वां प्रकृतिमधिष्ठाय  
-प्रकृतिमधिष्ठाय  
-प्रकृतिमधिष्ठाय आत्ममायया  
-आत्ममायया  
-आत्ममायया सम्भवामि  
-सम्भवामि  
-सम्भवामि । प्रकृति  
-प्रकृति  
-प्रकृति: : : : स्  
-वभावस्  
-वभाव:,  
-
-:,
-
-:, स्वमेवस्  
-वमेवस्  
-वमेव स्वभावमधिष्ठायस्  
-वभावमधिष्ठायस्  
-वभावमधिष्ठाय स्वेनैवस्  
-वेनैवस्  
-वेनैव रूपेण  
-रूपेण  
-रूपेण स्वेच्छयास्  
-वेच्छयास्  
-वेच्छया सम्भवामीत्यर्थ  
-सम्भवामीत्यर्थ  
-सम्भवामीत्यर्थ: : : : । - I manifest on my own will without  
-
-I manifest on my own will without leaving my aspects of b leaving my aspects of being Overlord such as eing Overlord such as
-
-eing Overlord such as अजत्व  
-अजत्व  
-अजत्व, , , , अव्य  
-यत्व  
-अव्य  
-यत्व etc. and taking up my own nature.  
-
-etc. and taking up my own nature.
-
-प्रकृति  
-प्रकृति: means  
-
-: means
-
-: means स्वभावस्  
-वभावस्  
-वभाव or nature. Taking up my own very nature, in my own true form, of my will I  
-
-or nature. Taking up my own very nature, in my own true form, of my will I manifest manifest – is the meaning.
-
-is the meaning.
-
-is the meaning. स्वस्वरूपंस्  
-वस्वरूपंस्  
-वस्वरूपं हि  
-हि  
-हि, , , ,  
-‘आदित्यवर्णं  
-आदित्यवर्णं  
-आदित्यवर्णं तमस  
-तमस  
-तमस: : : : परस्तात्  
-परस्तात्  
-परस्तात्’ (  
-
-’ (
-
-’ (पुरुषसूक्तं  
-पुरुषसूक्तं  
-पुरुषसूक्तं),  
-
-), ), - My nature being as established in the shrutis such as, My nature being as established in the shrutis such as,
-
-‘आदुत्यवर्ण  
-आदुत्यवर्ण  
-आदुत्यवर्ण one who has the hue of Aditya and resides in the Paramapada which is beyond  
-
-one who has the hue of Aditya and resides in the Paramapada which is beyond
-
-प्रकृतिमण्डल  
-प्रकृतिमण्डल’,’,’,’,  
-‘क्षयन्तमस्य  
-क्षयन्तमस्य  
-क्षयन्तमस्य रजस  
-रजस  
-रजस: : : : पराके  
-पराके  
-पराके’ (  
-
-’ (
-
-’ (साम  
-साम  
-साम. . . . संसंसंसं. . . . उत्तरप्रपा  
-उत्तरप्रपा  
-उत्तरप्रपा.17, 2,4,2), ‘HE who lives in a place beyond the Pra  
-
-.17, 2,4,2), ‘HE who lives in a place beyond the Pra .17, 2,4,2), ‘HE who lives in a place beyond the Prakruti kruti mandala’,
-
-‘य एषोऽन्तरादित्ये  
-एषोऽन्तरादित्ये  
-एषोऽन्तरादित्ये हिरण्मय  
-हिरण्मय  
-हिरण्मय: : : : पुरुष  
-पुरुष  
-पुरुष:’ (  
-
-:’ (
-
-:’ (छा  
-छा  
-छा.1  
-
-.1 .1-6-6), ‘the golden 6), ‘the golden
-
-6), ‘the golden पुरुष  
-पुरुष  
-पुरुष who is seen in the  
-
-who is seen in the
-
-who is seen in the आदित्य  
-आदित्य  
-आदित्य’,’,’,’,  
-‘तस्मिन्नयं  
-तस्मिन्नयं  
-तस्मिन्नयं पुरुषो  
-पुरुषो  
-पुरुषो मनोमय  
-मनोमय  
-मनोमय: : : : अमृतो  
-अमृतो  
-अमृतो हिरण्मय  
-हिरण्मय  
-हिरण्मय:’ (  
-
-:’ (
-
-:’ (तैतैतैतै. 1  
-
-. 1 . 1-6-1), ‘the Purusha who is in 1), ‘the Purusha who is in
-
-1), ‘the Purusha who is in दहराकाश  
-दहराकाश  
-दहराकाश and who is  
-
-and who is
-
-and who is अमृत  
-अमृत  
-
-and who is grasped by pure mind, is without and who is grasped by pure mind, is without blemish, golden in colour’, blemish, golden in colour’,
-
-‘सर्वे  
-सर्वे  
-सर्वे निमेषा  
-निमेषा  
-निमेषा जज्ञिरे  
-जज्ञिरे  
-जज्ञिरे विद्युत  
-विद्युत  
-विद्युत: : : : पुरुषादधि  
-पुरुषादधि  
-पुरुषादधि’ (  
-
-’ (
-
-’ (तैतैतैतै.ना  
-ना  
-ना.6  
-
-.6 .6-1-8), ‘All divisions of time 8), ‘All divisions of time
-
-8), ‘All divisions of time – निमेष  
-निमेष  
-निमेषs s s  
-
-s – were created from were created from that Purusha who is of the hue of lightening’, Page 16 of 105
-
-[[P17]] ‘भारूप  
-भारूप  
-भारूप: : : : सत्यसङ्कल्प  
-सत्यसङ्कल्प  
-सत्यसङ्कल्प: : : : आकाशात्मा  
-आकाशात्मा  
-आकाशात्मा सर्वकार्मा  
-सर्वकार्मा  
-सर्वकार्मा सर्वकाम  
-सर्वकाम  
-सर्वकाम: : : : सर्वगन्ध  
-सर्वगन्ध  
-सर्वगन्ध: : : : सर्वरस  
-सर्वरस  
-सर्वरस:’ (  
-
-:’ (
-
-:’ (छा  
-छा  
-छा. 3  
-
-. 3 . 3-14 14 14-2), ‘one who has an 2), ‘one who has an unsurpassed brilliant form’, ‘who is
-
-unsurpassed brilliant form’, ‘who is सत्यसङ्कल्प  
-सत्यसङ्कल्प  
-सत्यसङ्कल्प – of true will,  
-
-of true will,
-
-of true will, आकाशात्मा  
-आकाशात्मा  
-आकाशात्मा – self of even the celestial  
-
-self of even the celestial ether,
-
-ether, सर्वगन्ध  
-सर्वगन्ध  
-सर्वगन्ध, , , , सर्वरस  
-सर्वरस  
-सर्वरस – endowed with non  
-
-endowed with non endowed with non-material odour and teste’, material odour and teste’,
-
-‘महारजनं  
-महारजनं  
-महारजनं वास  
-वास  
-वास:’ (  
-
-:’ (
-
-:’ (बृबृबृबृ. 4  
-
-. 4 . 4-3-6)
-
-6)
-
-6) इत्यादि  
-इत्यादि  
-इत्यादि श्रुतिसिद्धम्  
-श्रुतिसिद्धम्  
-श्रुतिसिद्धम् । - ‘the form of that Purusha is like a cloth dyed with  
-
-‘the form of that Purusha is like a cloth dyed with turmeric’ and so on.
-
-आत्ममायया  
-आत्ममायया आत्मीयया  
-आत्मीयया  
-आत्मीयया मायया  
-मायया  
-मायया, ‘  
-
-, ‘, ‘
-
-, ‘मायावयुनंज्ञानम्  
-मायावयुनंज्ञानम्  
-मायावयुनंज्ञानम्’ (  
-
-’ (
-
-’ (यास्क  
-यास्क  
-यास्क निघण्टु  
-निघण्टु  
-निघण्टु धर्मवर्ग  
-धर्मवर्ग  
-धर्मवर्ग-22)  
-
-22)
-
-22) इति  
-इति  
-इति ज्ञानपर्यायोऽत्र  
-ज्ञानपर्यायोऽत्र  
-ज्ञानपर्यायोऽत्र मायाशब्द  
-मायाशब्द  
-मायाशब्द: : : : । तथा  
-तथा  
-चाभियुक्तप्रयोग  
-चाभियुक्तप्रयोग: : : : - ‘मायया  
-मायया  
-मायया सततं  
-सततं  
-सततं वेत्ति  
-वेत्ति  
-वेत्ति प्राणिनां  
-प्राणिनां  
-प्राणिनां च शुभाशुभम्  
-शुभाशुभम्  
-शुभाशुभम्’ ’ ’ ’ इति  
-इति  
-इति । आत्मीयेन  
-आत्मीयेन  
-आत्मीयेन ज्ञानेन  
-ज्ञानेन  
-ज्ञानेन – आत्मसङ्कल्पेनेत्यर्थ  
-आत्मसङ्कल्पेनेत्यर्थ  
-आत्मसङ्कल्पेनेत्यर्थ: : : : । - The  
-
-The meaning of
-
-meaning of माया  
-माया  
-माया here is  
-
-here is
-
-here is ज्ञानम्  
-ज्ञानम्  
-ज्ञानम् as per nighantu. Bhashyakarar also quotes an Acharya as  
-
-as per nighantu. Bhashyakarar also quotes an Acharya as ‘Paramatman always knows from his omniscience or
-
-‘Paramatman always knows from his omniscience or सर्वज्ञता  
-सर्वज्ञता  
-सर्वज्ञता what is good and bad for all  
-
-what is good and bad for all beings’. Here also Maayaa is us beings’. Here also Maayaa is used in the sense of knowing. So meaning of ed in the sense of knowing. So meaning of
-
-ed in the sense of knowing. So meaning of आत्ममायया  
-आत्ममायया  
-आत्ममायया is  
-
-is
-
-आत्मसङ्कल्पेन  
-आत्मसङ्कल्पेन – by HIS own WILLing.  
-
-by HIS own WILLing.
-
-अत  
-अत: : : : अपहतपाप्मत्वादि  
-अपहतपाप्मत्वादि  
-अपहतपाप्मत्वादि समस्तकल्याणगुणात्मकत्वं  
-समस्तकल्याणगुणात्मकत्वं  
-समस्तकल्याणगुणात्मकत्वं सर्वम्  
-सर्वम्  
-सर्वम् ऐशं  
-ऐशं  
-ऐशं स्वभावम्स्  
-वभावम्स्  
-वभावम् अजहत्  
-अजहत्  
-अजहत् स्वमेवस्  
-वमेवस्  
-वमेव रूपं  
-रूपं  
-रूपं देवमनुष्यादि  
-देवमनुष्यादि  
-सजातीयसंस्थानं  
-सजातीयसंस्थानं कुर्वन्  
-कुर्वन्  
-कुर्वन् आत्मसङ्कल्पेन  
-आत्मसङ्कल्पेन  
-आत्मसङ्कल्पेन देवादिरूप  
-देवादिरूप  
-देवादिरूप: : : : सम्भवामि  
-सम्भवामि  
-सम्भवामि । - For that  
-
-For that For that reason only Bhagavan is telling reason only Bhagavan is telling that HE will be born out of HIS own WILL as
-
-that HE will be born out of HIS own WILL as देव  
-देव  
-देव etc. taking the form of the same class as  
-
-etc. taking the form of the same class as
-
-etc. taking the form of the same class as देव  
-देव  
-देव, , , ,  
-मनुष्य  
-मनुष्य etc. (  
-
-etc. (
-
-etc. (सजातीयसंस्थान  
-सजातीयसंस्थान  
-सजातीयसंस्थान) and without leaving HIS nature of being the OverLord (  
-
-) and without leaving HIS nature of being the OverLord (
-
-) and without leaving HIS nature of being the OverLord (सर्वम्  
-सर्वम्  
-सर्वम् ऐशं  
-ऐशं  
-ऐशं स्वभावम्स्  
-वभावम्स्  
-वभावम्  
-अजहत्  
-अजहत्) having HIS essential  
-
-) having HIS essential ) having HIS essential nature of nature of
-
-nature of समस्तकल्याणगुणाकरत्व  
-समस्तकल्याणगुणाकरत्व  
-समस्तकल्याणगुणाकरत्व with attributes such as  
-
-with attributes such as
-
-with attributes such as अपहतपाप्मत्व  
-अपहतपाप्मत्व  
-
-and others.
-
-तदिदमाह  
-तदिदमाह – ‘अजायमानो  
-अजायमानो  
-अजायमानो बहुधा  
-बहुधा  
-बहुधा विजायते  
-विजायते  
-विजायते’ (  
-
-’ (
-
-’ (पुपुपुपु.सूसूसूसू.)  
-
-.)
-
-.) इति  
-इति  
-इति श्रुति  
-श्रुति  
-श्रुति: : : : । इतरपुरुषसाधारणं  
-इतरपुरुषसाधारणं  
-इतरपुरुषसाधारणं जन्म  
-जन्म  
-जन्म अकुर्वन्  
-अकुर्वन्  
-अकुर्वन् देवादिरूपेण  
-देवादिरूपेण  
-देवादिरूपेण स्  
-वसङ्कल्पेनस्  
-वसङ्कल्पेन उक्तप्रक्रियया  
-उक्तप्रक्रियया  
-उक्तप्रक्रियया जायते  
-जायते  
-जायते इत्यर्थ  
-इत्यर्थ  
-इत्यर्थ: : : : । - That is told in shruti as ‘Though HE is unborn HE takes birth  
-
-That is told in shruti as ‘Though HE is unborn HE takes birth in many ways’. This means HE is born as told out of HIS own WILL taking the forms of
-
-in many ways’. This means HE is born as told out of HIS own WILL taking the forms of देव  
-देव  
-देव and  
-
-and others which is unlike the births which are normal for others’.
-
-‘बहूनि  
-बहूनि  
-बहूनि मेमेमेमे व्य  
-तीतानिव्य  
-तीतानि जन्मानि  
-जन्मानि  
-जन्मानि तव  
-तव  
-तव चार्जु  
-चार्जु  
-चार्जुन । तान्यहं  
-तान्यहं  
-तान्यहं वेद  
-वेद  
-वेद सर्वाणि  
-सर्वाणि  
-सर्वाणि’ (  
-
-’ (
-
-’ (गी  
-गी  
-गी.4  
-
-.4 .4-5) ‘ 5) ‘
-
-5) ‘तदात्मानं  
-तदात्मानं  
-तदात्मानं सृजाम्यहम्  
-सृजाम्यहम्  
-सृजाम्यहम्’ (  
-
-’ (
-
-’ (गी  
-गी  
-गी.4  
-
-.4 .4-7), ‘ 7), ‘
-
-7), ‘जन्म  
-जन्म  
-जन्म कर्म  
-कर्म  
-कर्म च  
-मेमेमेमे दिव्य  
-म्  
-दिव्य  
-म् एवं  
-एवं  
-एवं यो  
-यो  
-यो वेत्ति  
-वेत्ति  
-वेत्ति तत्त्वत  
-तत्त्वत  
-तत्त्वत:’ (  
-
-:’ (
-
-:’ (गी  
-गी  
-गी.4  
-
-.4 .4-9)
-
-9)
-
-9) इति  
-इति  
-इति पूर्वापर  
-पूर्वापर  
-पूर्वापर-अविरोधाच्च  
-अविरोधाच्च  
-अविरोधाच्च । - Bhashyakarar quotes the slokas  
-
-Bhashyakarar quotes the slokas coming earlier and later here and declares that the meanings here have to beunderstood this way so that there is no contradiction among these teachings of Lord. Page 17 of 105
-
-[[P18]] अजत्वाव्य  
-ययत्व – These two words अजत्व and अव्य  
-यत्व show that HE does not undergo any changes  
-in HIS essential nature like प्रकृति or matter and also does not have modifications of attributive  
-consciousness like the बद्धजीवs. Or they may also indicate the absence of birth and death due to  
-karma. By this HIS हेयप्रत्यनीकत्व – being opposed to anything defiling is understood. Or, the word  
-अज differentiates paramatman from अचित् and क्षेत्रज्ञs who have births by nature or through  
-association with body. The word अव्य  
-यात्मा indicates that at any time there is no contraction in  
-
-HIS knowledge and thus differentiates Paramatman from Muktas (liberated selves) who at one
-
-time had contraction of attributive knowledge. The word ईश्वर indicates HE is the ruler and thus  
-
-differentiates Paramatman from even Nityas who have eternal unchanging consciousness but
-
-do not have ईश्वरत्व.  
-Here the first half of the sloka answers the first question – अवतार प्रकारम्, the third पाद which is  
-प्रकृति स्वामधिष्ठाय answers the second question देहयाथात्म्य and the fourth पाद which is  
-सम्भवाम्यात्ममायया answers the third question – जन्महेतु.  
-सर्वेश्वरत्वादि – The word आदि includes सर्वज्ञत्व, सत्यसङ्कल्पत्व, अवाप्तसमस्तकामत्व and all those qualities  
-which make Him ईश्वर.  
-सर्वं – None of the attributes of HIS nature are affected even a bit is indicated.  
-पारमेश्वरं – परमेश्वरसम्बन्धि परमेश्वरत्वप्रयुक्तम् – being associated with him as HE is Parameshvara.  
-प्रकारं अजहदेव – Gives the meaning of mula sloka अपि सन् – which is in present tense. This also  
-
-indicates that in all the manifestations and all situations during those incarnations the covering
-
-of HIS real पारमेश्वरस्वभाव is only due to HIS own WILL. This is also told in Varadaraastava by Sri  
-Kurattalvan as ‘भवान् सर्वत्रैव त्वगणितमहामङ्गलगुण:’ (व.स्त.16). Though two qualities each of the  
-षड्गुणs of Bhagavan shines forth in his vyuhas, He is always having all the innumerable  
-incomparable auspicious qualities. During HIS manifestations also HIS परमेश्वरत्व is told clearly  
-as in ‘ईशन्नपि महायोगी’ (भा.उ. 67-14), ‘कृष्ण एव हि लोकानां’ (भा.स.38-23), ‘व्य  
-क्रमेष महायोगी परमात्मा’  
-(रा.यु. 114-14) and so on.  
-
-Page 18 of 105
-
-[[P19]] स्वां प्रकृतिमधिष्ठाय आत्ममायया सम्भवामि – Here the word प्रकृति does not mean matter made of त्रिगुणs  
-as it is also seen being used in Gita itself such as ‘प्रकृति स्वामवष्टभ्य विसृजामि पुन: पुन:’ (गी. 9-8).  
-Because during his अवतारs or manifestations, matter is not the cause of HIS divya mangala  
-vigraha. This is told clearly in several places such as, ‘न भूतसङ्घसंस्थानो देहोऽस्य परमात्मन:’ (भा.), ‘न  
-तस्य प्राकृता मूर्ति: मांसमेदोऽस्थिसम्भवा’ (वराह. पु.34-40) and so on.  
-प्रकृति: स्वभाव:, - So the meaning of work प्रकृति has to be taken as that which is applicable in the  
-context of HIS manifestation and that is स्वभाव:. It is said in निघण्टु as ‘प्रकृति: पञ्चभूतेषु स्वभावे  
-मूलकारणे’ – so all these are possible meanings. It is also found in एकायनश्रुति as ‘नित्यलिङ्गा स्  
-वभावसंसिद्धि:’ (रहस्याम्नायब्राह्मण). So as it is the extraordinary unique characteristic of paramatman  
-alone and is without any limiting adjuncts (it is निरुपाधिक) it is said using स्वभाव shabda. स्  
-वमेव स्वभावमधिष्ठाय – Though the word प्रकृति is taken in the sense of स्वभाव, Bhashya says स्वमेव  
-
-in order to differentiate Paramatman from Jivatmans who may get associated with
-
-त्रिगुणात्मकप्रकृति. Bhashyakarar while commenting on अन्तरादित्याधिकरण – sutra ‘अन्त: तद्धर्मोपदेशात्’  
-(1-1-21) where he quotes this sloka of Gita comments: ‘प्रकृति स्वाम्’ इति प्रकृति: स्वभाव: । स्वमेव स्  
-वभावमास्थाय; न संसारिणां स्वभावमित्यर्थ: । आत्ममाययेति, स्वसङ्कल्परूपेण ज्ञानेनेत्यर्थ:’ etc. स्  
-वेनैव रूपेण – The word प्रकृति is indicating HIS vidyamangala vigraha and the word अधिष्ठाय  
-indicates HIS freedom and these are indicated in Bhashya as स्वेनैव रूपेण. This is the meaning of  
-third पाद. स्  
-वेच्छया सम्भवामीत्यर्थ: - This is the meaning of the fourth पाद. This way of interpreting clearly  
-shows that prakruti is HIS vdivyamangala vigraha which is like the उपादान for अवतार. स्  
-वस्वरूपं हि, ‘आदित्यवर्णं तमस: परस्तात्’ (पुरुषसूक्तं), ‘क्षयन्तमस्य रजस: पराके’ (साम. सं. उत्तरप्रपा.17, 2,4,2), ‘य  
-एषोऽन्तरादित्ये हिरण्मय: पुरुष:’ (छा.1-6-6), ‘तस्मिन्नयं पुरुषो मनोमय: अमृतो हिरण्मय:’ (तै. 1-6-1), ‘सर्वे निमेषा  
-जज्ञिरे विद्युत: पुरुषादधि’ (तै.ना.6-1-8), ‘भारूप: सत्यसङ्कल्प: आकाशात्मा सर्वकार्मा सर्वकाम: सर्वगन्ध: सर्वरस:’ (छा.  
-3-14-2), ‘महारजनं वास:’ (बृ. 4-3-6) इत्यादि श्रुतिसिद्धम् – HIS स्वरूप is being established by several  
-pramanas – आदित्यवर्णं तमस: परस्तात् shows it is अप्राकृत and स्व-असाधारण-नोरतिशयदीप्तियुक्तत्व – non-  
-
-material and having an effulgence which is unique and incomparable. In this context, we also
-
-have to understand HE resides in परमपद, is always being served by नित्यसूरिs and is लक्ष्मीपति  
-
-Page 19 of 105
-
-[[P20]] and so on. रजस: पराके is having similar meaning as तमस: परस्तात् and the word रजस् means  
-मूलप्रकृति and not what is found here which is a modification of mula prakruti. The word क्षयन्तम्  
-
-which means HE resides shows that HE who is omnipresent has a form. By these two shruti pramanas, that fact of HIS having Paramapada and a nitya vigraha are established.
-
-The अवतारदशा of the same vigraha is established as ‘य एषोऽन्तरादित्ये हिरण्मय: पुरुष:’. The word  
-हिरण्मय does not mean modification of gold but as told by द्रमिडाचार्य (who wrote Bhashya for  
-chandogya and is referred to as Bhashyakarar by Udaiyavar) ‘रूप सामान्यात् चन्द्रमुखवत्’ (वे.सार 1-1-  
-
-21). OR HE can by HIS own WILL take up any form.
-
-‘तस्मिन्नयं पुरुषो मनोमय: अमृतो हिरण्मय:’ (तै. 1-6-1) – This shruti says He only resides in the heart  
-also. The word मनोमय: means परिशुद्धमनोग्राह्य  
-
-:. This shows HE resides in the heart for purposes
-
-of उपासना.  
-सर्वे निमेषा जज्ञिरे विद्युत: पुरुषादधि’ (तै.ना.6-1-8) – The fact of paramatman having a form is also seen  
-in कारणवाक्यs – those which tell HIS being the cause of this universe. विद्युत: means having the  
-
-colour of lightening – which again shows HE has a form.
-
-‘भारूप: सत्यसङ्कल्प: आकाशात्मा सर्वकार्मा सर्वकाम: सर्वगन्ध: सर्वरस:’ (छा. 3-14-2) – These qualities are told  
-to be meditated upon and along with that HIS form is also established by भारूप: etc. – meaning  
-brilliant form. This mantra is extension of सर्वं खल्विदं ब्रह्म तज्जलानिति शान्त उपासीत.  
-‘महारजनं वास:’ (बृ. 4-3-6) – This is from मूर्तामीर्तब्राह्मण of Bruhadaranyaka. While commenting on  
-sutra ‘वृद्धिह्रासभाक्त्वम्…’ in उभयलिङ्गाधिकरण (3-2), Bhashyakarar quotes this shruti as – महारजनं  
-वास: इत्यादिना आकारविशेषं चाभिदाय.  
-
-We can find in all these shrutis paramatman’s having a unique special place, colour, name Purusha etc and are inline with the Purusha Sukta shruti quoted earlier.
-
-आत्ममायया आत्मीयया मायया, ‘मायावयुनंज्ञानम्’ (यास्क निघण्टु धर्मवर्ग-22) इति ज्ञानपर्यायोऽत्र मायाशब्द: । तथा  
-चाभियुक्तप्रयोग: - ‘मायया सततं वेत्ति प्राणिनां च शुभाशुभम्’ इति । आत्मीयेन ज्ञानेन – आत्मसङ्कल्पेनेत्यर्थ: - The  
-meaning of Maayaa is ज्ञान only is established also with Purvacharya’s words. It is not as  
-
-Page 20 of 105
-
-[[P21]] commented upon by other commentators. The meaning given is आत्मीयेन ज्ञानेन for आत्ममायया.  
-How can mere ज्ञान be cause of अवतार? Is answered further as आत्मसङ्कल्पेन.  
-अत: अपहतपाप्मत्वादि – The gist of all these is summarized here – अपहतपाप्मत्व etc as per  
-दहरविद्याप्रकरण of छान्दोग्य (8th chapter), सुबालोपनिषत् etc. which establish HIS उभयलिङ्गत्व –  
-निर्दोषत्व, मङ्गलगुणाकरत्व and so on.  
-समस्तकल्याणगुणात्मकत्वं सर्वम् ऐशं स्वभावम् अजहत् – This reminds of Vishnu Purana sloka  
-समस्तकल्याणगुणात्मकोऽसौ स्वशक्तिलेशाद्धृतभूतसर्ग: । इच्छागृहीताभिमतोरुदेह: संसाधिताशेषजगद्धितोऽसौ’ (वि.पु.  
-6-5-84) etc. So the उभयलिङ्गत्व includes ALL the ईश्वरस्वभाव and is told as सर्वम् ऐशं स्वभावम्  
-अजहदेव. स्  
-वमेव रूपं देवमनुष्यादि सजातीयसंस्थानं कुर्वन् आत्मसङ्कल्पेन देवादिरूप: सम्भवामि – This is as per Vishnu  
-purana – ‘समस्तशक्तिरूपाणि तत्करोति जनेश्वर । देवतिर्यङ्मनुष्याख्या चेष्टावन्ति स्वलीलया’ (वि.पु. 6-7-71).  
-(All his actings are all by his own will and he hides his true nature. आत्मानं मानुषं मन्ये he said, In  
-अतिमानुषस्तव Kurattalwan praises HIM saying HE could not hide his परत्व सर्वेश्वरत्व अतिमानुषस्वरूप –  
-( अब्धि न तेरिथ न जिग्यिथ राक्षसेन्द्रं नैवास्य जिज्ञिथ यदाच बलाबलं च। निस्संशय: सपदि तस्य पदेऽभ्यषिञ्च: तस्यानुजं  
-कथमिदं हि विभीषणं च ॥).  
-तदिदमाह – ‘अजायमानो बहुधा विजायते’ (पु.सू.) इति श्रुति: । इतरपुरुषसाधारणं जन्म अकुर्वन् देवादिरूपेण स्  
-वसङ्कल्पेन उक्तप्रक्रियया जायते इत्यर्थ: - Now Bhashyakarar is quoting this to remove the contradiction  
-
-that may arise as Lord’s manifestations are being told as well as that HE is not born. This is
-
-सामान्य-विशेषन्याय. अजायमान: does सामान्यनिषेध – bars his births and बहुधा विजायते is विशेषविषय and  
-so the निषेध is सङ्कुचित meaning it does not completely bar HIS births but says HE manifests in  
-HIS own original form by HIS own WILL having HIS complete nature. This is not like बहु स्यां  
-प्रजायेय where HE says I Will become many, but this is as told in Purushasukta – तस्य धीरा:  
-परिजानन्ति योनिम् – it is HIS अवताररहस्यज्ञान which is most useful to मुमुक्षुs.  
-‘बहूनि मे व्य  
-तीतानि जन्मानि तव चार्जुन । तान्यहं वेद सर्वाणि’ (गी.4-5) ‘तदात्मानं सृजाम्यहम्’ (गी.4-7), ‘जन्म कर्म च  
-मे दिव्य  
-म् एवं यो वेत्ति तत्त्वत:’ (गी.4-9) इति पूर्वापर-अविरोधाच्च – The meaning of विग्रहपरत्व for प्रकृति स्  
-वामधिष्ठाय and ज्ञानपरत्व for मायया which were given are further justified to remove any doubts  
-
-Page 21 of 105
-
-[[P22]] regarding सत्य and मिथ्या. The words वेद, सृजामि, दिव्य  
-म् establish the facts that HIS manifestations  
-are बुद्धिपूर्वक, इच्छामात्रकृत and दिव्य  
-. All these will not be possible if माया is commented as अविद्या.  
-And so जन्म is not meaning जन्मप्रतिभास here – that is mere appearance. It is real. The word व्य  
-तीतानि does not mean it is stultified बाधित. If it is मायागृहीत – false, सर्ववेदित्व is not possible.  
-Something which is मिथ्या cannot be told by सृष्टिशब्द. That which is त्रिगुणात्मक cannot be told as  
-दिव्य  
-because दिव्य  
-means अप्राक्रृत non-material. So the reality of Bhagavan’s अवतारs only is  
-
-established here.
-
-********** additional points (Shankara bhashya – prakrtim maayayaa – trigunaatmika prakruti – vaishnaveem maayaam,
-
-देहवानिव भवामि - Shankara says जात इव – janma is not satya for them. Shankara says include इव  
-in such places – अंशो नाना व्य  
-पदेशात् – there also read it as अंश इव says Shankaracharya.  
-आत्ममायया न तु परमार्थत: )  
-Veda says यो जा॒त ए॒व प्र॑थ॒मो मन॑स्वान् दे॒वो दे॒वान् क्रतु॑ना प॒र्यभू॑षत् । यस्य॒ शुष्मा॒द्रोद॑सी॒ अभ्य॑सेतां नृ॒म्णस्य॑ म॒ह्ना स  
-ज॑नास॒ इन्द्रः॑ ॥ yaj.sam. 1.1.7.13.2  
-
-Avyayaatmaa – For us sukha dukha all are there. For HIM none of these are present. HE comes in HIS complete form. Why is HE not seen thus? By HIS own WILL.
-
-Madhva Bhashya – जात इव प्रतीये - he also says like Shankara – Krishna says I am seen as  
-
-though born but not so. Vasudeva and others are born with prakruti, I am not born. He looks as though HE is born as vaasudeva but is not born.
-
-जन्मकालमाह  
-जन्मकालमाह -  
-
-The answer to the question ‘when do you manifest thus’ asked by Arjuna is given here and that
-
-is indicated in Bhashya as जन्मकालमाह.  
-
-Page 22 of 105
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

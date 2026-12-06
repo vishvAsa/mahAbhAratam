@@ -71,6 +71,19 @@ title = "48 न वेदयज्ञाध्ययनैर्न"
 एकान्त-भक्ति-रहितानाम् अवतार-रूप-दर्शनं तु  
 मनुष्यादि-सजातीयत्व-प्राकृतत्वादिरूपेणायथावस्थित-दर्शनम् एवेति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+भाष्यावतारिका – अनन्यभक्तिव्य तिरिक्तैः सर्वैः अपि उपायैः यथावद् अवस्थितः अहं द्रष्टुं न शक्य इति आह –
+
+Bhagavan says that HE cannot be seen as is with any means other than अनन्यभक्ति – exclusive devotion.
+
+To the question – ‘why no one other than me has seen such form? Is it not possible with some means or the other to see even for others?, answer is अनन्यभक्तिव्य तिरिक्तैः - through any means other than अनन्यभक्ति one cannot see such form of Bhagavan as is. न वेदयज्ञाध्ययनैर्न दानैः न च क्रियाभिर्न तपोभिरुग्रैः ।  
+एवंरूपः शक्य अहं नृलोके द्रष्टुं त्वदन्येन कुरुप्रवीर ॥ 48 ॥  
+कुरुप्रवीर Hey Arjuna who is most valiant of Kuru clan एवं रूपः अहं I in such from नृलोके त्वदन्येन द्रष्टुं to be seen in this world of men by anone other than you वेद यज्ञाध्ययनैः न शक्यः is not possible through mere knowledge of the Vedas, performance of sacrifices or study of Vedas, दानैः न I cannot be seen even with mere donation. क्रियाभिः न च Not even with mere karmas such as Agnihotra and others. उग्रैः तपोभिः न I cannot be seen with mere severe penance also. एवंरूपो यथावदवस्थितः अहं मयि भक्तिमतः त्वत्तः अन्येन ऐकान्तिकात्यन्तिक-भक्तिरहितेन केन अपि पुरुषेण वेदयज्ञादिभिः केवलैः द्रष्टुं न शक्यः ।  
+एवंरूपो यथावदवस्थितः अहं मयि भक्तिमतः त्वत्तः अन्येन – I who is in this non-material form of mine which is different from that of my human-like form, cannot be seen by anyone other than you who is devoted to ME,
+
+</details>
 </details>
 
 मयि भक्ति-मतस् त्वत्तो **ऽन्येन** ऐकान्तिकात्यन्तिक-भक्ति-रहितेन केनापि पुरुषेण
@@ -86,6 +99,12 @@ title = "48 न वेदयज्ञाध्ययनैर्न"
 > ज्ञातुं द्रष्टुं च तत्त्वेन \[11।54\]  
 
 इत्य् उत्तर-ग्रन्थ-विरोधापत्त्या भक्तिमद्-अन्यत्व-मात्रं विवक्षितम् इत्याह -- **एकान्त-भक्ति-रहितेन केनापीति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ऐकान्तिकात्यन्तिक-भक्तिरहितेन केन अपि पुरुषेण वेदयज्ञादिभिः केवलैः द्रष्टुं न शक्यः – means by anyone who is nyone who is without the devotion that rests in one and has single purpose, it is not possible to see ME directly with mere Veda, Yajna and others.
+
 </details>
 </details>
 
@@ -108,6 +127,14 @@ In this form, which represents My real nature, I cannot be realised by such mean
 
 इति श्रुत्या वेद-यज्ञादीनां भक्ति-द्वारा दर्शन-साधनत्व-प्रतीतेः कथमयं निषेध इति शङ्का-वारणाय **केवलैर्** इत्य् उक्तम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यथावदवस्थितः - Sloka says एवं रूपः न शक्य अहं नृलोके – If एवं रूपः is taken to mean अप्राकृतरूप, then HIS form being seen as such by all in Krishnavatara will not be reasonable. So यथावदवस्थितोऽहम् is the explanation with respect to Arjuna who has such bhakti. The form seen by Arjuna is
+
+अप्राकृत, मनुष्यादिविसजातीय. While for others who do not have such bhakti, the form seen is not यथावस्थित but just like any other human form etc. त्वदन्येन – The word त्वत् here indicates ‘you who are devoted’ and so explained as मयि भक्तिमतः त्वत्तः in bhashya. The meaning of अन्येन is not just anyone other than Arjuna but anyone other than Arjuna who does not have such bhakti - as it will be against what is told later as भक्त्या त्वनन्यया शक्यः (11-54) and so it is commented as एकान्त भक्तिरहितेन केनापि. न वेदयज्ञाध्ययनैः - The word वेद means श्रुतवेद as it is ordained श्रोतव्यः (बृ. 4-4-5). And क्रियाभिः which is told separately means होम and such karmas which are different from यज्ञ. And Shruti says तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन (बृ. 4-4-22) which means वेद, यज्ञ, दान etc are means through devotion for attaining a vivid perception दर्शन. But here it is said न वेदयज्ञाध्ययनैः..एवं रूपः शक्यः द्रष्टु म्. Is this not contradicting? This is answered in bhashya by the word केवलैः. Means mere Yajna or dana cannot be the means but combined with Bhakti they are means for attainment.
+
+</details>
 </details>
 </details>
 
@@ -118,171 +145,6 @@ In this form, which represents My real nature, I cannot be realised by such mean
 It is now shown that by no means whatever, except by exclusive Bhakti, is it possible to realize Me as I am:
 
 By means of Vedas, Yajñas etc., I am not to be seen in this kind of Form, — which reveals Me as I am in essence — by any one, who is devoid of intense and one-pointed love (bhakti) towards Me — by any one than thyself.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P77]] Sloka 11.48
-
-भाष्यावतारिका  
-भाष्यावतारिका –  
-अनन्यभक्तिव्य  
-तिरिक्तैः  
-तिरिक्तैः सर्वैः  
-सर्वैः  
-सर्वैः अपि  
-अपि  
-अपि उपायैः  
-उपायैः  
-उपायैः यथावद्  
-यथावद्  
-यथावद् अवस्थितः  
-अवस्थितः  
-अवस्थितः अहं  
-अहं  
-अहं द्रष्टुंद्रष्टुंद्रष्टुंद्रष्टुं  
-न शक्य  
-शक्य  
-शक्य इति  
-इति  
-इति आह  
-आह  
-आह –  
-
-Bhagavan says that HE cannot be seen as is with any means other than
-
-Bhagavan says that HE cannot be seen as is with any means other than अनन्यभक्ति  
-अनन्यभक्ति  
-अनन्यभक्ति – exclusive  
-
-exclusive devotion.
-
-To the question – ‘why no one other than me has seen such form? Is it not possible with some
-
-means or the other to see even for others?, answer is अनन्यभक्तिव्य  
-तिरिक्तै: - through any means  
-other than अनन्यभक्ति one cannot see such form of Bhagavan as is.  
-न वेदयज्ञाध्ययनैर्न  
-वेदयज्ञाध्ययनैर्न  
-वेदयज्ञाध्ययनैर्न दानैः  
-दानैः  
-दानैः न च क्रियाभिर्न  
-क्रियाभिर्न  
-क्रियाभिर्न तपोभिरुग्रैः  
-तपोभिरुग्रैः  
-तपोभिरुग्रैः ।  
-एवंरूपः  
-एवंरूपः शक्य  
-शक्य  
-शक्य अहं  
-अहं  
-अहं नृलोके  
-नृलोके  
-नृलोके द्रष्टुंद्रष्टुंद्रष्टुंद्रष्टुं  
-त्वदन्येन  
-त्वदन्येन  
-त्वदन्येन कुरुप्रवीर  
-कुरुप्रवीर  
-कुरुप्रवीर ।।।।।।।। 48 ॥  
-48 ॥  
-कुरुप्रवीर Hey Arjuna who is most valiant of Kuru clan एवं रूप: अहं I in such from नृलोके त्वदन्येन द्रष्टुं  
-
-to
-
-be seen in this world of men by anone other than you वेद यज्ञाध्ययनै: न शक्य: is not possible  
-through mere knowledge of the Vedas, performance of sacrifices or study of Vedas, दानै: न I  
-cannot be seen even with mere donation. क्रियाभि: न च Not even with mere karmas such as  
-Agnihotra and others. उग्रै: तपोभि: न I cannot be seen with mere severe penance also.  
-एवंरूपो  
-एवंरूपो यथावदवस्थितः  
-यथावदवस्थितः  
-यथावदवस्थितः अहं  
-अहं  
-अहं मयि  
-मयि  
-मयि भक्तिमतः  
-भक्तिमतः  
-भक्तिमतः त्वत्तः  
-त्वत्तः  
-त्वत्तः अन्येन  
-अन्येन  
-अन्येन ऐकान्तिकात्यन्तिक  
-ऐकान्तिकात्यन्तिक  
-ऐकान्तिकात्यन्तिक-भक्तिरहितेन  
-भक्तिरहितेन  
-भक्तिरहितेन केन  
-केन  
-केन अपि  
-अपि  
-अपि पुरुषेण  
-पुरुषेण  
-वेदयज्ञादिभिः  
-वेदयज्ञादिभिः केवलैः  
-केवलैः  
-केवलैः द्रष्टुंद्रष्टुंद्रष्टुंद्रष्टुं  
-न शक्यः  
-शक्यः  
-शक्यः ।  
-एवंरूपो  
-एवंरूपो यथावदवस्थितः  
-यथावदवस्थितः  
-यथावदवस्थितः अहं  
-अहं  
-अहं मयि  
-मयि  
-मयि भक्तिमतः  
-भक्तिमतः  
-भक्तिमतः त्वत्तः  
-त्वत्तः  
-त्वत्तः अन्येन  
-अन्येन  
-अन्येन – I who is in this non  
-
-I who is in this non I who is in this non-material form of mine which material form of mine which is different from that of my human is different from that of my human-like form, cannot be seen by anyone other than you who is like form, cannot be seen by anyone other than you who is devoted to ME,
-
-ऐकान्तिकात्यन्तिक  
-ऐकान्तिकात्यन्तिक-भक्तिरहितेन  
-भक्तिरहितेन  
-भक्तिरहितेन केन  
-केन  
-केन अपि  
-अपि  
-अपि पुरुषेण  
-पुरुषेण  
-पुरुषेण वेदयज्ञादिभिः  
-वेदयज्ञादिभिः  
-वेदयज्ञादिभिः केवलैः  
-केवलैः  
-केवलैः द्रष्टुंद्रष्टुंद्रष्टुंद्रष्टुं  
-न शक्यः  
-शक्यः  
-शक्यः – means by a  
-
-means by a means by anyone who is nyone who is without the devotion that rests in one and has single purpose, it is not possible to see ME directly with mere Veda, Yajna and others.
-
-Page 77 of 89
-
-[[P78]] यथावदवस्थित: - Sloka says एवं रूप: न शक्य अहं नृलोके – If एवं रूप: is taken to mean अप्राकृतरूप, then  
-HIS form being seen as such by all in Krishnavatara will not be reasonable. So यथावदवस्थितोऽहम्  
-
-is the explanation with respect to Arjuna who has such bhakti. The form seen by Arjuna is
-
-अप्राकृत, मनुष्यादिविसजातीय. While for others who do not have such bhakti, the form seen is not  
-यथावस्थित but just like any other human form etc.  
-त्वदन्येन – The word त्वत् here indicates ‘you who are devoted’ and so explained as मयि भक्तिमत:  
-त्वत्त: in bhashya. The meaning of अन्येन is not just anyone other than Arjuna but anyone other  
-than Arjuna who does not have such bhakti - as it will be against what is told later as भक्त्या  
-त्वनन्यया शक्य: (11-54) and so it is commented as एकान्त भक्तिरहितेन केनापि.  
-न वेदयज्ञाध्ययनै: - The word वेद means श्रुतवेद as it is ordained श्रोतव्य  
-: (बृ. 4-4-5). And क्रियाभि: which  
-is told separately means होम and such karmas which are different from यज्ञ. And Shruti says तमेतं  
-वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन (बृ. 4-4-22) which means वेद, यज्ञ, दान etc are  
-means through devotion for attaining a vivid perception दर्शन. But here it is said न  
-वेदयज्ञाध्ययनै:..एवं रूप: शक्य: द्रष्टु  
-म्. Is this not contradicting? This is answered in bhashya by the  
-word केवलै:. Means mere Yajna or dana cannot be the means but combined with Bhakti they are  
-
-means for attainment.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

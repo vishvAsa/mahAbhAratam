@@ -38,6 +38,14 @@ title = "24 तस्माच्छास्त्रम्"
 
 ॥16.24॥ अध्यायोक्तं सर्वम् एतद्-अर्थम् इत्य् अभिप्रायेणानुशिष्यते -- **तस्माच् छास्त्रम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 16.24 16.24
+
+तस्मात् For that reason, कार्याकार्यव्यवस्थितौ while deciding what ought to be done and what ought not to be done, ते शास्त्रं प्रमाणम् shastra only is the authority for you. शास्त्रविधानोक्तं ज्ञात्वा Knowing what is taught as per the commands of Shastra इह कर्मकर्तुम् अर्हसि you should engage in the performance of karmas.
+
+</details>
 </details>
 
 तस्मात् **कार्याकार्य-व्यवस्थितौ** उपादेयानुपादेय-व्यवस्थायां **शास्त्रम्** एव तव **प्रमाणम्।**
@@ -54,6 +62,30 @@ Hence, the Sastra is to be the only authority for you in determining what should
 अत्र कार्याकार्य-शब्दयोर् उत्पाद्यानुत्पाद्यादि-विषयत्वस्यासङ्गतिम् अभिप्रेत्याऽऽह -- **उपादेयानुपादेय-व्यवस्थायाम्** इति।  
 अनुष्ठान-विपर्ययस्य तत्त्व-विपर्ययस्य चासुर-स्वभावे प्रदर्शितत्वाद् अत्र च तद्-विपर्ययस्य विवक्षितत्वात् कार्याकार्य-शब्दौ तत्त्वातत्त्वयोः प्रदर्शनार्थाव् इत्य् अभिप्रायेणोपादेयादि-साधारण-शब्दः।  
 उपादानम् अत्र यथा-शास्त्रं मनसा स्वीकरणम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तस्मात् कार्यकार्यव्यवस्थितौ - उपादेयानुपादेयव्यवस्थायां – For that reason, while deciding what is to be accepted and what is not to be accepted,
+
+शास्त्रम् एव तव प्रमाणम् – shastra only is the authority for you.
+
+you.
+
+तस्मात् – For that reason – means for all the reasons told in this entire chapter. कार्यकार्यव्यवस्थितौ – उपादेयानुपादेयव्यवस्थायां – Here the words कार्य and अकार्य do not mean that which is created or that which is not created as that is not proper in this context. Here it gives the meaning of तत्त्व, अतत्त्व – what is reality and what is not reality. Wrong performance of karmas and wrong knowledge of reality are in the nature of those of aasura svabhaavas. Hence they are explained as उपादेय and अनुपादेय. The meaning of upaadeya here is accepting the authority of shastra whole heartedly. Yajnyavalkya Smruti says श्रुतिःस्मृतिस्सदाचारः (याज्ञ. 1-1-7) – so even dharmashastra, smruti, itihasa and purana are valid as they supplement Vedas. That is also
+
+सत्सम्प्रदाय. The word आदि in पुराणादि includes आचार. यद् एव पुरुषोत्तमाख्यं परं तत्त्वं – Here यद् एव eliminates what was told as यजन्त्यविधिपूर्वकम् (9-23), न तु मामभिजानन्ति (९-२४) etc. All shastras ordain that all karmas should be performed as worship of Parama Purusha only – either directly or indirectly. Bhagavan has taught what is परमतत्त्व as वेदैश्च सर्वैः अहमेव वेद्यः. अवबोधयन्ति – Indicates what Vedas do - अज्ञातज्ञापनरूपविधान. They remind one what is not known.
+
+They do it in the form of vidhi – command.
+
+At the end of Vedartha Sangraha Bhashyakarar says what is the sum and substance of entire
+
+Vedas – it is Narayana is paratatva. And the means to attain Parama Purusha, which is हित is told as तत्प्रीणनरूपं तत्प्राप्त्युपायभूतं च कर्म. All karmas performed renouncing the fruit, attachment etc – फल, सङ्ग, कर्तृत्व त्यागपूर्वक – have the nature of परब्रह्मप्राप्त्युपायत्व. कर्तुमर्हसि – This is told to indicate that karmas should never be performed in a way opposed what is told in shastra. Bhashya says तदेव उपादातुम् अर्हसि – अनुष्ठान-तत्त्व-अध्यवसाय-साधारण्यम् – adhyavasaya is dhrudha nishcaya – about tatva and anushthaana is indicated as तदेव उपादातुम्. The word त्वम् in bhashya indicates that Arjuna is of दैवीसम्पत् and hence is verily eligible to do this. Swamy Deshikan summarises these teachings very nicely – एतदुक्तं भवति – सत्त्वोत्तरेण भवता कुहकपुरुषकौशल-अतिशय-परिग्राहित-मोहनशास्त्राभास-प्रक्रियानुधावनेन नित्य-भगवदाज्ञारूप-वेदाख्यशास्त्र-सारभूताद्यथाधिकारं कर्मयोग-भक्तियोगरूप-भगवदनन्यभजन-परमधर्मात् न प्रच्युतेन भवितव्य म्; अपितु स एव नित्यमुपादेय इति ।
+
+इह – In this world where there is कर्माधिकार. Or it could mean in the state of being कर्मवश्य.
+
+===== additional notes =====
+
 </details>
 </details>
 
@@ -74,6 +106,30 @@ You should know, i.e., understand, neither more nor less than what constitutes t
 तत्र तत्त्व-हितयोर् "वेदैश् च सर्वैर् अहम् एव वेद्यः" [15।15] इत्य् उक्तं पर-तत्त्वं प्राग्-उक्त-समाख्यया स्मारयति -- **पुरुषोत्तमाख्यम्** इति।  
 **तत्-प्राप्त्य्-उपाय-भूतं चेति** -- सर्वेषां हि फल-सङ्गादि-त्यागेनानुष्ठितानां पर-ब्रह्म-प्राप्त्य्-उपायत्वम् एव स्वभाव इति भावः।  
 अत्र **अवबोधयन्तीत्य्** अनेनाज्ञात-ज्ञापन-रूप-विधान-शब्दार्थो विवृतः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+धर्मशास्त्रेतिहासपुराणाद्युपबृंहिता वेदा – Vedas which are supplemented by dharmashastra, itihasa, purana and others,
+
+यद् एव पुरुषोत्तमाख्यं परं तत्त्वं, तत्प्रीणनरूपं तत्प्राप्त्युपायभूतं च कर्म अवबोधयन्ति, - what they teach as the ultimate reality called Purushottama, and the karmas which are of the form of pleasing HIM and alled Purushottama, and the karmas which are of the form of pleasing HIM and also the means to attain HIM,
+
+तत् शास्त्रविधानोक्तं तत्त्वं कर्म च ज्ञात्वा – knowing that reality and the karmas as taught in the shastra,
+
+यथावद् अन्यूनातिरिक्तं विज्ञाय, - that that that means knowing thoroughly as it is taught, no more, no less,
+
+मातापितृसहस्रेभो वत्सलतरं शास्त्रम् – says Bhashyakarar and also Sri Shankaracharya. Mother and father are known for vaatsalya. Shastra has more vatsalya than thousands of mothers and fathers it is said because for ever it is teaching what is hita to entire world.
+
+Bhattar says – हर्तुं तमः सदसती च विवेक्तुमीशः मानं प्रदीपमिव कारुणिको ददाति । तेनावलोक्य कृतिनः परिभुञ्जते तं तत्रैव केऽपि चपलाः शलभी भवन्ति । - Maana is Pramana which is shastra – Vedas – Bhagavan who is most compassionate has given us this light which is shastra. Some virtuous ones realise the Brahman resorting to this light of knowledge while others who are given to following their own nature and not shastra get destroyed falling into it like the fire fly which gets attracted to fire and falls into it. Shvetashvatara upanishat says – यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश्च प्रहिणोति तस्मै । तं ह आत्मबुद्धिप्रकाशं मुमुक्षुर्वै शरणमहं प्रपद्ये ।. He created Brahma and gave him Vedas with which all further creation happens and an order is maintained in the world.
+
+And Vedas are very difficult to understand as they are very गूढ, दुरूह etc. So the teaching of those who have perceived the Vedas directly, understood the meanings and put it to practice –
+
+their words and practices are also equally authoritative. Bhashyakarar says धर्मशास्त्र, इतिहास, पुराणादि उपबृम्हिता वेदाः - Gauthama dharma sutra says वेदो धर्म मूलम्, तद्विदां च स्मृतिशीले – veda is the source of dharma and तद्विदां च – means those who know the meanings and have done अनुष्ठान also – their ‘smruti’ – teachings and ‘sheela’ – aacharanam – are also equally pramaana. Apastambhar says – धर्मज्ञ-समयः प्रमाणम् । वेदाश्च. He gave first place to those who are dharmajnas – have the knowledge of dharma or Veda. Their samaya means aacharane is pramaana. Vedas also he says. When we want to do some karma – should do as told in shaastra – if we do not understand ask one who knows – dharmajnas – their samaya – aacharane is pramana So upabruhmanas are very important to understand the teachings of Vedas and without it one cannot know fully and properly the meanings of Vedas.
+
+Summary of this chapter: 1. Daivee, aasuree sampath – daivee sampath vimokshaaya, nibandhaaya aasuree mataa 2. What is to be accepted and put to practice was taught and also what is to be rejected was told in detail 3. How those of aasura svabhaava will keep moving from birth to lower births only successively 4. To avoid such suffering, knowing all these taught here, one should renounce kaama krodha lobha, and act according to shaastra vidhi 5. one should acquire the knowledge of reality and the means to attain Bhagavan 6. Then perform karmas as ordained in shastra in such as way as to please Bhagavan. What is taught in this chapter is not directly related to karmayoga or jnanayoga or bhaktiyoga but general Maanava dharma applicable to all is told here. End of chapter 16.0
+
+ॐतत्सदिति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायांब्र ह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे दैवासुरसम्पद्विभागयोगो नाम षोडशोऽध्यायः
+
 </details>
 </details>
 
@@ -97,6 +153,12 @@ You should perform them; you should accept them alone.
 
 इति कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु भगवद्-रामानुज-विरचित-श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां षोडशोऽध्यायः॥16॥
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+कर्तुं त्वम् अर्हसि तद् एव उपादातुम् अर्हसि – you should accept and perform them only.
+
+</details>
 </details>
 </details>
 
@@ -111,292 +173,6 @@ What Ṣāstra-canons teach and enjoin are what the Vedas and their exegetic Cod
 OM TAT SAT
 
 Thus closes the Sixteenth Discourse, Named, Daiv-Āsura-Sampat-Vibhāga-Yoga, Or the Book of the Division of the Divine and the Undivine, With Ṣrī Rāmānujā's Commentary thereon, Between Ṣrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads, Of the Chants of Ṣrī, Bhagavān, The Bhagavad-Gītā.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P49]] Sloka 16.24 16.24
-
-तस्माच्छास्त्रम्  
-तस्माच्छास्त्रम् प्रमाणं  
-प्रमाणं  
-प्रमाणं तेतेतेते कार्याकार्यव्य  
-वस्थितौ  
-कार्याकार्यव्य  
-वस्थितौ ।  
-ज्ञात्वा  
-ज्ञात्वा शास्त्रविधानोक्तम्  
-शास्त्रविधानोक्तम्  
-शास्त्रविधानोक्तम् कर्म  
-कर्म  
-कर्म कर्तुमिहार्हसि  
-कर्तुमिहार्हसि  
-कर्तुमिहार्हसि ।।।।।।।। 24 ॥  
-24 ॥  
-तस्मात् For that reason, कार्याकार्यव्य  
-वस्थितौ while deciding what ought to be done and what ought  
-not to be done, ते शास्त्रं प्रमाणम् shastra only is the authority for you. शास्त्रविधानोक्तं ज्ञात्वा Knowing  
-what is taught as per the commands of Shastra इह कर्मकर्तुम् अर्हसि you should engage in the  
-
-performance of karmas.
-
-तस्मात्  
-तस्मात् कार्यकार्यव्य  
-वस्थितौ  
-कार्यकार्यव्य  
-वस्थितौ - उपादे  
-उपादे  
-उपादेयानुपादेयव्य  
-वस्थायां  
-यानुपादेयव्य  
-वस्थायां शास्त्रम्  
-शास्त्रम्  
-शास्त्रम् एव  
-एव  
-एव तव  
-तव  
-तव प्रमाणम्  
-प्रमाणम्  
-प्रमाणम् - धर्मशास्त्रेतिहासपुराणाद्युपबृंहिता  
-धर्मशास्त्रेतिहासपुराणाद्युपबृंहिता  
-वेदा  
-वेदा यद्  
-यद्  
-यद् एव  
-एव  
-एव पुरुषोत्तमाख्यं  
-पुरुषोत्तमाख्यं  
-पुरुषोत्तमाख्यं परं  
-परं  
-परं तत्त्वं  
-तत्त्वं  
-तत्त्वं, तत्प्रीणनरूपं  
-तत्प्रीणनरूपं  
-तत्प्रीणनरूपं तत्प्राप्त्युपायभूतं  
-तत्प्राप्त्युपायभूतं  
-तत्प्राप्त्युपायभूतं च कर्म  
-कर्म  
-कर्म अवबोधयन्ति  
-अवबोधयन्ति  
-अवबोधयन्ति, , , , तत्  
-तत्  
-तत् शास्त्रविधानोक्तं  
-शास्त्रविधानोक्तं  
-शास्त्रविधानोक्तं तत्त्वं  
-तत्त्वं  
-तत्त्वं कर्म  
-कर्म  
-च ज्ञात्वा  
-ज्ञात्वा  
-ज्ञात्वा - यथावद्  
-यथावद्  
-यथावद् अन्यूनातिरिक्तं  
-अन्यूनातिरिक्तं  
-अन्यूनातिरिक्तं विज्ञा  
-विज्ञा  
-विज्ञाय, कर्तुं  
-कर्तुं  
-कर्तुं त्वम्  
-त्वम्  
-त्वम् अर्हसि  
-अर्हसि  
-अर्हसि तद्  
-तद्  
-तद् एव  
-एव  
-एव उपादातुम्  
-उपादातुम्  
-उपादातुम् अर्हसि  
-अर्हसि  
-अर्हसि ।  
-तस्मात्  
-तस्मात् कार्यकार्यव्य  
-वस्थितौ  
-कार्यकार्यव्य  
-वस्थितौ - उपादेयानुपादेयव्य  
-वस्थायां  
-उपादेयानुपादेयव्य  
-वस्थायां – For that reason, while deciding what is to be  
-
-For that reason, while deciding what is to be accepted and what is not to be accepted,
-
-शास्त्रम्  
-शास्त्रम् एव  
-एव  
-एव तव  
-तव  
-तव प्रमाणम्  
-प्रमाणम्  
-प्रमाणम् – shastra only is the authority for  
-
-shastra only is the authority for shastra only is the authority for you.
-
-you.
-
-धर्मशास्त्रेतिहासपुराणाद्युपबृंहिता  
-धर्मशास्त्रेतिहासपुराणाद्युपबृंहिता वेदा  
-वेदा  
-वेदा – Vedas which are supplemented by dharmashastra, itihasa,  
-
-Vedas which are supplemented by dharmashastra, itihasa, purana and others,
-
-यद्  
-यद् एव  
-एव  
-एव पुरुषोत्तमाख्यं  
-पुरुषोत्तमाख्यं  
-पुरुषोत्तमाख्यं परं  
-परं  
-परं तत्त्वं  
-तत्त्वं  
-तत्त्वं, तत्प्रीणनरूपं  
-तत्प्रीणनरूपं  
-तत्प्रीणनरूपं तत्प्राप्त्युपायभूतं  
-तत्प्राप्त्युपायभूतं  
-तत्प्राप्त्युपायभूतं च कर्म  
-कर्म  
-कर्म अवबोधयन्ति  
-अवबोधयन्ति  
-अवबोधयन्ति, , , , - what they teach as the  
-
-what they teach as the ultimate reality c ultimate reality called Purushottama, and the karmas which are of the form of pleasing HIM and alled Purushottama, and the karmas which are of the form of pleasing HIM and also the means to attain HIM,
-
-तत्  
-तत् शास्त्रविधानोक्तं  
-शास्त्रविधानोक्तं  
-शास्त्रविधानोक्तं तत्त्वं  
-तत्त्वं  
-तत्त्वं कर्म  
-कर्म  
-कर्म च ज्ञात्वा  
-ज्ञात्वा  
-ज्ञात्वा – knowing that reality and the karmas as taught in the shastra,  
-
-knowing that reality and the karmas as taught in the shastra,
-
-यथावद्  
-यथावद् अन्यूनातिरिक्तं  
-अन्यूनातिरिक्तं  
-अन्यूनातिरिक्तं विज्ञाय  
-विज्ञाय  
-विज्ञाय, - that  
-
-that that means knowing thoroughly as it is taught, no more, no less, means knowing thoroughly as it is taught, no more, no less,
-
-कर्तुं  
-कर्तुं त्वम्  
-त्वम्  
-त्वम् अर्हसि  
-अर्हसि  
-अर्हसि तद्  
-तद्  
-तद् एव  
-एव  
-एव उपादातुम्  
-उपादातुम्  
-उपादातुम् अर्हसि  
-अर्हसि  
-अर्हसि – you should accept and perform them only.  
-
-you should accept and perform them only.
-
-Page 49 of 52
-
-[[P50]] तस्मात् – For that reason – means for all the reasons told in this entire chapter.  
-कार्यकार्यव्य  
-वस्थितौ – उपादेयानुपादेयव्य  
-वस्थायां – Here the words कार्य and अकार्य do not mean that which  
-
-is created or that which is not created as that is not proper in this context. Here it gives the
-
-meaning of तत्त्व, अतत्त्व – what is reality and what is not reality. Wrong performance of karmas  
-
-and wrong knowledge of reality are in the nature of those of aasura svabhaavas. Hence they
-
-are explained as उपादेय and अनुपादेय. The meaning of upaadeya here is accepting the authority  
-of shastra whole heartedly. Yajnyavalkya Smruti says श्रुति:स्मृतिस्सदाचार: (याज्ञ. 1-1-7) – so even  
-
-dharmashastra, smruti, itihasa and purana are valid as they supplement Vedas. That is also
-
-सत्सम्प्रदाय. The word आदि in पुराणादि includes आचार.  
-यद् एव पुरुषोत्तमाख्यं परं तत्त्वं – Here यद् एव eliminates what was told as यजन्त्यविधिपूर्वकम् (9-23), न तु  
-मामभिजानन्ति (९-२४) etc. All shastras ordain that all karmas should be performed as worship of  
-Parama Purusha only – either directly or indirectly. Bhagavan has taught what is परमतत्त्व as वेदैश्च  
-सर्वै: अहमेव वेद्य:.  
-अवबोधयन्ति – Indicates what Vedas do - अज्ञातज्ञापनरूपविधान. They remind one what is not known.  
-
-They do it in the form of vidhi – command.
-
-At the end of Vedartha Sangraha Bhashyakarar says what is the sum and substance of entire
-
-Vedas – it is Narayana is paratatva. And the means to attain Parama Purusha, which is हित is  
-told as तत्प्रीणनरूपं तत्प्राप्त्युपायभूतं च कर्म. All karmas performed renouncing the fruit, attachment etc  
-– फल, सङ्ग, कर्तृत्व त्यागपूर्वक – have the nature of परब्रह्मप्राप्त्युपायत्व.  
-कर्तुमर्हसि – This is told to indicate that karmas should never be performed in a way opposed what  
-is told in shastra. Bhashya says तदेव उपादातुम् अर्हसि – अनुष्ठान-तत्त्व-अध्यवसाय-साधारण्यम् –  
-adhyavasaya is dhrudha nishcaya – about tatva and anushthaana is indicated as तदेव उपादातुम्.  
-The word त्वम् in bhashya indicates that Arjuna is of दैवीसम्पत् and hence is verily eligible to do  
-this. Swamy Deshikan summarises these teachings very nicely – एतदुक्तं भवति – सत्त्वोत्तरेण भवता  
-कुहकपुरुषकौशल-अतिशय-परिग्राहित-मोहनशास्त्राभास-प्रक्रियानुधावनेन नित्य-भगवदाज्ञारूप-वेदाख्यशास्त्र-  
-सारभूताद्यथाधिकारं कर्मयोग-भक्तियोगरूप-भगवदनन्यभजन-परमधर्मात् न प्रच्युतेन भवितव्य  
-म्; अपितु स एव  
-नित्यमुपादेय इति ।  
-
-Page 50 of 52
-
-[[P51]] इह – In this world where there is कर्माधिकार. Or it could mean in the state of being कर्मवश्य.  
-
-===== additional notes =====
-
-मातापितृसहस्रेभो वत्सलतरं शास्त्रम् – says Bhashyakarar and also Sri Shankaracharya. Mother and  
-
-father are known for vaatsalya. Shastra has more vatsalya than thousands of mothers and fathers it is said because for ever it is teaching what is hita to entire world.
-
-Bhattar says – हर्तुं तम: सदसती च विवेक्तुमीश: मानं प्रदीपमिव कारुणिको ददाति । तेनावलोक्य कृतिन: परिभुञ्जते तं  
-तत्रैव केऽपि चपला: शलभी भवन्ति । - Maana is Pramana which is shastra – Vedas – Bhagavan who is  
-
-most compassionate has given us this light which is shastra. Some virtuous ones realise the Brahman resorting to this light of knowledge while others who are given to following their own nature and not shastra get destroyed falling into it like the fire fly which gets attracted to fire and
-
-falls into it. Shvetashvatara upanishat says – यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश्च  
-प्रहिणोति तस्मै । तं ह  
-आत्मबुद्धिप्रकाशं मुमुक्षुर्वै शरणमहं प्रपद्ये ।. He created Brahma and gave him Vedas with which all  
-
-further creation happens and an order is maintained in the world.
-
-And Vedas are very difficult to understand as they are very गूढ, दुरूह etc. So the teaching of  
-
-those who have perceived the Vedas directly, understood the meanings and put it to practice –
-
-their words and practices are also equally authoritative. Bhashyakarar says धर्मशास्त्र, इतिहास,  
-पुराणादि उपबृम्हिता वेदा: - Gauthama dharma sutra says वेदो धर्म मूलम्, तद्विदां च स्मृतिशीले – veda is  
-the source of dharma and तद्विदां च – means those who know the meanings and have done  
-अनुष्ठान also – their ‘smruti’ – teachings and ‘sheela’ – aacharanam – are also equally pramaana.  
-Apastambhar says – धर्मज्ञ-समय: प्रमाणम् । वेदाश्च  
-
-. He gave first place to those who are dharmajnas – have the knowledge of dharma or Veda. Their samaya means aacharane is pramaana. Vedas also he says. When we want to do some karma – should do as told in shaastra – if we do not understand ask one who knows – dharmajnas – their samaya – aacharane is pramana So upabruhmanas are very important to understand the teachings of Vedas and without it one cannot know fully and properly the meanings of Vedas.
-
-Summary of this chapter: Page 51 of 52 [[P52]] 1. Daivee, aasuree sampath – daivee sampath vimokshaaya, nibandhaaya aasuree mataa 2. What is to be accepted and put to practice was taught and also what is to be rejected was told in detail 3. How those of aasura svabhaava will keep moving from birth to lower births only successively 4. To avoid such suffering, knowing all these taught here, one should renounce kaama krodha lobha, and act according to shaastra vidhi 5. one should acquire the knowledge of reality and the means to attain Bhagavan 6. Then perform karmas as ordained in shastra in such as way as to please Bhagavan. What is taught in this chapter is not directly related to karmayoga or jnanayoga or bhaktiyoga but general Maanava dharma applicable to all is told here. End of chapter 16.0
-
-ॐतत्सदिति  
-ॐतत्सदिति श्रीमद्भगवद्गीतासु  
-श्रीमद्भगवद्गीतासु  
-श्रीमद्भगवद्गीतासु उपनिषत्सु  
-उपनिषत्सु  
-उपनिषत्सु ब्रह्मविद्यायांब्र  
-ह्मविद्यायांब्र  
-ह्मविद्यायां योगशास्त्रे  
-योगशास्त्रे  
-योगशास्त्रे श्रीकृष्णार्जुनसंवादे  
-श्रीकृष्णार्जुनसंवादे  
-श्रीकृष्णार्जुनसंवादे दैवासुर  
-दैवासुर  
-दैवासुरसम्पद्विभागयोगो  
-सम्पद्विभागयोगो  
-सम्पद्विभागयोगो नाम  
-नाम  
-षोडशोऽध्यायः  
-
-Page 52 of 52
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

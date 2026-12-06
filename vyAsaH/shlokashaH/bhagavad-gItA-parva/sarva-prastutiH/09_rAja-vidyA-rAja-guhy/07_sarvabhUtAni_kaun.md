@@ -47,6 +47,12 @@ title = "07 सर्वभूतानि कौन्तेय"
 अ-प्रस्तुत-सृष्टि-प्रलयाभिधानस्य सङ्गतिम् आह -- **सकलेति**।  
 "प्रवृत्तिश् चे"त्य् अर्थ-सिद्धोक्तिः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 9.7 9.7
+
+</details>
 </details>
 
 स्थावर-जङ्गमात्मकानि **सर्वाणि भूतानि मामिकां** मच्-छरीर-भूतां **प्रकृतिं** तमः-शब्द-वाच्यां नाम-रूप-विभागानर्हां **कल्प-क्षये** चतुर्-मुखावसान-समये मत्-सङ्कल्पाद् **यान्ति।**
@@ -79,6 +85,28 @@ All the mobile and immobile entities enter into My Prakrti at the end of a cycle
 मदीयां प्रकृतिं यापयामीत्य् अभिप्रायः।  
 तदाह -- **मत्-सङ्कल्पाद् यान्तीति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सकलेतरनिरपेक्षस्य भगवतः संकल्पात् सर्वेषां स्थितिः प्रवृत्तिः च उक्ता । तथा तत्संकल्पाद्एव सर्वेषाम् उत्पत्तिप्रलयौ अपि, इति आह –
+
+By the sankalpa of Bhagavan who has no need for anything else other than HIMSELF, the existence and functioning of everything was told. In the same way, the creation and dissolution of everything is also by HIS willing only is told here.
+
+ld here.
+
+What is the need for telling about creation and pralaya is told in this sangati bhashya for the sloka. While describing the greatness or eminence of Paramatman who is the goal to be attained, the creation and dissolution of this world just like creation are also under the control of Bhagavan is told here.
+
+कौन्तेय Hey Arjuna, सर्वभूतानि all beings कल्पक्षये when the duration of kalpa ends मामिकां प्रकृति यान्ति attain my body as the subtle state called tamas. तानि कल्पादौ अहं पुनः विसृजामि I will again create them at the beginning of the next kalpa in multifarious forms. स् थावरजङ्गमात्मकानिस्थावरजङ्गमात्मकानि सर्वाणि भूतानि, मामिकां – मच्छरीरभूतां, प्रकृति - तमःशब्दवाच्यां नामरूपविभागानर्हां, कल्पक्षये - चतुर्मुखावसानसमये मत्संकल्पाद् यान्ति । तानि एव भूतानि कल्पादौ पुनः विसृजामि अहम् । यथा आह मनुः - 'आसीदिदं तमोभूतम्' (मनु. 1-5) 'सोऽभिध्याय शरीरात् स्वात्' (मनु. 1-8) इति । श्रुतिरपि - 'यस्याव्य क्तं यस्याव्य क्तं शरीरम्' (सु. उ.7) इत्यादिका, 'अव्य क्तमक्षरे अव्य क्तमक्षरे लीयते अक्षरं तमसि लीयते, तमः परे देवे एकीभवति' (सु. उ.2) 'तम आसीत्तमसा गूढमग्रेऽप्रकेतम्' (ऋ. सं. 8-7-17
+
+17 17-3) इति च । स् थावरजङ्गमात्मकानिस्थावरजङ्गमात्मकानि सर्वाणि भूतानि, मामिकां – मच्छरीरभूतां, प्रकृति - तमःशब्दवाच्यां नामरूपविभागानर्हां, कल्पक्षये - चतुर्मुखावसानसमये मत्संकल्पाद् यान्ति – All beings existing in the form of n the form of स्थावर and जङ्गम –
+
+movables and immovables attain MY Prakruti – means that which is being my body and the subtle state known by the word तमस् which is incapable of being divided into name and form, at the time of the end of Chaturmukha’s life, by my willing alone.
+
+प्रकृति - तमःशब्दवाच्यां नामरूपविभागानर्हां, कल्पक्षये - चतुर्मुखावसानसमये मत्संकल्पाद् यान्ति – The meaning of चतुर्मुखावसानसमये is अन्तिम-ब्रह्मदिवस-अवसानसमये – It can also be taken as end of all kalpas or कल्प shabda here may be taken to mean the life span of Chaturmukha itself.
+
+यान्ति – The Vishnu purana says – संहर्ता च स्वयं प्रभुः (वि.पु. 1-2-67) and मनसैव जगत्सृष्टि संहारं च करोति यः (वि.पु. 5-22-15). These establish that the dissolution and creation are done by Bhagavan only and thru his own willing.
+
+</details>
 </details>
 
 **तानि** एव भूतानि **कल्पादौ पुनर् विसृजाम्य् अहम्।**
@@ -100,6 +128,16 @@ I again send forth the very same beings at the beginning of a cycle.
 इतिवत्।  
 यथा कुन्ती-शरीरात् तवोत्पत्तिस् त्वया ऽनुपलब्धाऽप्य् आप्त-वाक्याद् दृढ-प्रतिपन्ना; तथा मच्-छरीरात् प्रपञ्चस्योत्पत्तिं ममैव वाक्याद् अभ्युपगच्छेति **कौन्तेय** इत्य् अस्य भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तानि एव भूतानि कल्पादौ पुनः विसृजामि अहम् – The same beings I create again at the beginning of kalpa.
+
+तानि एव भूतानि कल्पादौ पुनः विसृजामि अहम् - Here also it is said पुनः तानि विसृजामि – which means they should exist during pralaya also. So the meaning is Bhagavan makes everything attain a very very subtle state by HIS sankalpa.
+
+कौन्तेय – Swamy Deshika gives an explanation for usage of this word. Just as you know that you are the son of Kunti through the word of आप्तs, in the same way know from ME the process of the creation of the entire world from my body.
+
+</details>
 </details>
 
 यथाह मनुः --
@@ -120,6 +158,22 @@ Manu declares accordingly: 'This universe became Tamas … by an act of will. He
 
 **मच्-छरीर-भूतां ... तमश्-शब्द-वाच्याम्** इति स्वोक्तम् अर्थं भेषजायमान-यत्-किञ्चनोक्तेर् मनोर् वचनेन संवादयति -- **यथाहेति**।  
 **आसीद् इदम्** इत्यादिकायां सप्त-श्लोक्यां नारायणस्यैव परम-कारणत्वं ब्रह्मादेर् अशेषस्य तद्-विसृष्टत्वं च सुव्यक्तम् उक्तम् अनुसन्धेयम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यथा आह मनुः - 'आसीदिदं तमोभूतम्' (मनु. 1-5) 'सोऽभिध्याय शरीरात् स्वात्' (मनु. 1-8) इति – Manu hs told thus – ‘This world existed in the form of Tamas’, ‘he willied and from the mixture of sentient and non-sentients existing as HIS body in the state of unmanifest’.
+
+Bhashyakarar quotes from मनुधर्मशास्त्र the slokas which explain the fact of everything existing as the body of Paramatman, being called as Tamas at the time of Pralaya. The slokas are quoted here:
+
+आसीदिदं तमोभूतम् अप्रज्ञातमलक्षणम् । अप्रतर्क्यम् अविज्ञेयं प्रसुप्तमिव सर्वतः ॥  
+ततः स्वयम्भूर्भगवान् अव्य क्तो व्य ञ्जयन्निदम् । महा भूतादि वृत्तौजाः प्रादुरासीत् तमोनुदः ॥  
+योऽसावतीन्द्रियग्राह्यः सूक्ष्मेऽव्य क्तः सनातनः । सर्वभूतमयोऽचिन्त्यः स एषः स्वयमुब्दभौ ॥  
+सोभिध्याय शरीरात् स्वात् सिसृक्षुः विविधाः प्रजाः । अप एव ससर्जादौ तासु वीर्यमपासृजत् ॥  
+तदण्डमभवद्धैमं सहस्रांशुसमप्रभम् । तस्मिन् जज्ञे स्वयं ब्रह्मा सर्वलोकपितामहः ॥
+
+In these slokas, the facts that Narayana is the ultimate cause of creation and HE only create everything starting with Chaturmukha Brahma are all very clearly established. Sloka
+
 </details>
 </details>
 
@@ -144,6 +198,14 @@ The Srutis also declare thus: 'He whose body is Avyakta' (Su. U., 7); 'The Avyak
 <details><summary>वेङ्कटनाथः</summary>
 
 कारणावस्थस्याप्य् अचिद्-द्रव्यस्य परमात्म-शरीरतया ऽत्यन्त-भिन्नत्वे तमश्-शब्द-वाच्यत्वादौ च मनोर् उपबृंहणीयां श्रुतिं दर्शयति -- **श्रुतिर् अपीति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+श्रुतिरपि - 'यस्याव्य क्तं यस्याव्य क्तं शरीरम्' (सु. उ.7) इत्यादिका, ', 'अव्य क्तमक्षरे अव्य क्तमक्षरे लीयते अक्षरं तमसि लीयते, तमः परे देवे एकीभवति' (सु. उ.2) 'तम आसीत्तमसा गूढमग्रेऽप्रकेतम्' (ऋ. सं. 8-7-17
+
+17 17-3) इति च – Shruti also says thus – ‘for whom the unmanifest is the body’, ‘the unmanifest merges into Akshara, Akshara merges into Tamas, Tamas gets united with paramatman as one’, ‘before creation the undifferentiated Tamas existed. Parabramhan existed having that Tamas as its body’ etc. स् थावरजङ्गमात्मकानि सर्वाणि भूतानि, मामिकां – मच्छरीरभूतां, - By the word मामिकाम्, the शेषत्व of everything gets established. And this subservicence is by means of being the body as known from shruti ‘यस्य तमः शरीरम्’. So Bhashya is मच्छरीरभूताम्. सर्वभूतानि – This word in sloka indicates everything existing as effect (कार्यावस्थे). And since it is told as सर्व भूतानि and प्रकृति यान्ति – it means it is प्राकृत प्रलय which happens at the end of Chaturmukha’s life span. It is not about दैनन्दिन प्रलय of चतुर्मुख is made clear. So Bhashya is चतुर्मुखावसानसमये.
+
 </details>
 </details>
 </details>
@@ -183,428 +245,6 @@ The self-same creatures do I bring forth again at the dawning of a Kalpa. Says M
 'It was tamas in the beginning, by tamas was all hidden and indiscernible (apraketam)'.[^gov_9_7_5]
 
 [^gov_9_7_5]: Tait: Brā: ii-8-9 and Ṛig Veda viii-7-17. (Tama āsīt tamasā gūdham agrezpraketam). apraketam = apra-jñāyamānām = incomprehensible,
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P16]] Sloka 9.7 9.7
-
-सकलेतरनिरपेक्षस्य  
-सकलेतरनिरपेक्षस्य भगवतः  
-भगवतः  
-भगवतः संकल्पात्  
-संकल्पात्  
-संकल्पात् सर्वेषां  
-सर्वेषां  
-सर्वेषां स्थितिः  
-स्थितिः  
-स्थितिः प्रवृत्तिः  
-प्रवृत्तिः  
-प्रवृत्तिः च उक्ता  
-उक्ता  
-उक्ता । । । । तथा  
-तथा  
-तथा तत्संकल्पाद्एव  
-तत्संकल्पाद्एव  
-तत्संकल्पाद्एव सर्वेषाम्  
-सर्वेषाम्  
-सर्वेषाम् उत्प  
-उत्प  
-उत्पत्तिप्रलयौ  
-त्तिप्रलयौ  
-त्तिप्रलयौ अपि  
-अपि  
-अपि, , , ,  
-इति  
-इति आह  
-आह  
-आह –  
-
-By the sankalpa of Bhagavan who has no need for anything else other than HIMSELF, the existence and functioning of everything was told. In the same way, the creation and dissolution of everything is also by HIS willing only is to of everything is also by HIS willing only is told here.
-
-ld here.
-
-What is the need for telling about creation and pralaya is told in this sangati bhashya for the sloka. While describing the greatness or eminence of Paramatman who is the goal to be attained, the creation and dissolution of this world just like creation are also under the control of Bhagavan is told here.
-
-सर्वभूतानि  
-सर्वभूतानि कौन्तेय  
-कौन्तेय  
-कौन्तेय प्रकृति  
-प्रकृति  
-प्रकृति यान्ति  
-यान्ति  
-यान्ति मामिकाम्  
-मामिकाम्  
-मामिकाम् ।  
-कल्पक्षये  
-कल्पक्षये पुनस्तानि  
-पुनस्तानि  
-पुनस्तानि कल्पादौ  
-कल्पादौ  
-कल्पादौ विसृजाम्यहम्  
-विसृजाम्यहम्  
-विसृजाम्यहम् ।।।।।।।। 7 ॥  
-7 ॥  
-कौन्तेय Hey Arjuna, सर्वभूतानि all beings कल्पक्षये when the duration of kalpa ends मामिकां प्रकृति यान्ति  
-attain my body as the subtle state called tamas. तानि कल्पादौ अहं पुन: विसृजामि I will again create  
-them at the beginning of the next kalpa in multifarious forms. स्  
-थावरजङ्गमात्मकानिस्  
-थावरजङ्गमात्मकानि सर्वाणि  
-सर्वाणि  
-सर्वाणि भूतानि  
-भूतानि  
-भूतानि, मामिकां  
-मामिकां  
-मामिकां – मच्छरीरभूतां  
-मच्छरीरभूतां  
-मच्छरीरभूतां, प्रकृति  
-प्रकृति  
-प्रकृति - तमःशब्दवाच्यां  
-तमःशब्दवाच्यां  
-तमःशब्दवाच्यां नामरूपविभागानर्हां  
-नामरूपविभागानर्हां  
-नामरूपविभागानर्हां,  
-कल्पक्षये  
-कल्पक्षये - चतुर्मुखावसानसमये  
-चतुर्मुखावसानसमये  
-चतुर्मुखावसानसमये मत्संकल्पा  
-मत्संकल्पा  
-मत्संकल्पाद्द्द्द् यान्ति  
-यान्ति  
-यान्ति । तानि  
-तानि  
-तानि एव  
-एव  
-एव भूतानि  
-भूतानि  
-भूतानि कल्पादौ  
-कल्पादौ  
-कल्पादौ पुनः  
-पुनः  
-पुनः विसृजामि  
-विसृजामि  
-विसृजामि अहम्  
-अहम्  
-अहम् । यथा  
-यथा  
-यथा आह  
-आह  
-आह मनुः  
-मनुः  
-मनुः -  
-'आसीदिदं  
-आसीदिदं  
-आसीदिदं तमोभूतम्  
-तमोभूतम्  
-तमोभूतम्' (  
-
-' (' (
-
-' (मनु  
-मनु  
-मनु. 1-5) '  
-
-5) '
-
-5) 'सोऽभिध्याय  
-सोऽभिध्याय  
-सोऽभिध्याय शरीरात्  
-शरीरात्  
-शरीरात् स्वात्स्  
-वात्स्  
-वात्' (  
-
-' (' (
-
-' (मनु  
-मनु  
-मनु. 1-8)  
-
-8)
-
-8) इति  
-इति  
-इति । श्रुतिरपि  
-श्रुतिरपि  
-श्रुतिरपि - 'यस्याव्य  
-क्तं  
-यस्याव्य  
-क्तं शरीरम्  
-शरीरम्  
-शरीरम्' (  
-
-' (' (
-
-' (सुसुसुसु. उ.  
-
-Page 16 of 88 [[P17]] 7)
-
-7) इत्यादिका  
-इत्यादिका  
-इत्यादिका, , , , 'अव्य  
-क्तमक्षरे  
-अव्य  
-क्तमक्षरे लीयते  
-लीयते  
-लीयते अक्षरं  
-अक्षरं  
-अक्षरं तमसि  
-तमसि  
-तमसि लीयते  
-लीयते  
-लीयते, , , , तमः  
-तमः  
-तमः परे  
-परे  
-परे देवे  
-देवे  
-देवे एकी  
-एकी  
-एकीभवति  
-भवति  
-भवति' (  
-
-' (' (
-
-' (सुसुसुसु. उ. 2) '  
-
-2) '
-
-2) 'तम  
-तम  
-तम आसीत्तमसा  
-आसीत्तमसा  
-गूढमग्रेऽप्रकेतम्  
-गूढमग्रेऽप्रकेतम्' (  
-
-' (' (
-
-' (ऋ. संसंसंसं. 8-7-17  
-
-17 17-3)
-
-3)
-
-3) इति  
-इति  
-इति च । स्  
-थावरजङ्गमात्मकानिस्  
-थावरजङ्गमात्मकानि सर्वाणि  
-सर्वाणि  
-सर्वाणि भूतानि  
-भूतानि  
-भूतानि, , , , मामिकां  
-मामिकां  
-मामिकां – मच्छरीरभूतां  
-मच्छरीरभूतां  
-मच्छरीरभूतां, , , , प्रकृति  
-प्रकृति  
-प्रकृति - तमःशब्दवाच्यां  
-तमःशब्दवाच्यां  
-तमःशब्दवाच्यां नामरूपविभागानर्हां  
-नामरूपविभागानर्हां  
-नामरूपविभागानर्हां, , , ,  
-कल्पक्षये  
-कल्पक्षये - चतुर्मुखावसानसमये  
-चतुर्मुखावसानसमये  
-चतुर्मुखावसानसमये मत्संकल्पाद्  
-मत्संकल्पाद्  
-मत्संकल्पाद् यान्ति  
-यान्ति  
-यान्ति – All beings existing i  
-
-All beings existing i All beings existing in the form of n the form of
-
-n the form of स्थावरस्  
-थावरस्  
-थावर and  
-
-and
-
-and जङ्गम  
-जङ्गम  
-जङ्गम –  
-
-movables and immovables attain MY Prakruti movables and immovables attain MY Prakruti – means that which is being my body and the means that which is being my body and the subtle state known by the word
-
-subtle state known by the word तमस्  
-तमस्  
-तमस् which is incapable of being divided into name and form, at  
-
-which is incapable of being divided into name and form, at the time of the end of Chaturmukha’s life the time of the end of Chaturmukha’s life, by my willing alone. , by my willing alone.
-
-तानि  
-तानि एव  
-एव  
-एव भूतानि  
-भूतानि  
-भूतानि कल्पादौ  
-कल्पादौ  
-कल्पादौ पुनः  
-पुनः  
-पुनः विसृजामि  
-विसृजामि  
-विसृजामि अहम्  
-अहम्  
-अहम् – The same beings I create again at the beginning of  
-
-The same beings I create again at the beginning of kalpa.
-
-यथा  
-यथा आह  
-आह  
-आह मनुः  
-मनुः  
-मनुः - 'आसीदिदं  
-आसीदिदं  
-आसीदिदं तमोभूतम्  
-तमोभूतम्  
-तमोभूतम्' (  
-
-' (' (
-
-' (मनु  
-मनु  
-मनु. 1-5) '  
-
-5) '
-
-5) 'सोऽभिध्याय  
-सोऽभिध्याय  
-सोऽभिध्याय शरीरात्  
-शरीरात्  
-शरीरात् स्वात्स्  
-वात्स्  
-वात्' (  
-
-' (' (
-
-' (मनु  
-मनु  
-मनु. 1-8)  
-
-8)
-
-8) इति  
-इति  
-इति – Manu hs told  
-
-Manu hs told thus thus – ‘This world existed in ‘This world existed in ‘This world existed in the form of Tamas’, ‘he willied and from the mixture of sentient and the form of Tamas’, ‘he willied and from the mixture of sentient and non non-sentients existing as HIS body in the state of unmanifest’. sentients existing as HIS body in the state of unmanifest’.
-
-श्रुतिरपि  
-श्रुतिरपि - 'यस्याव्य  
-क्तं  
-यस्याव्य  
-क्तं शरीरम्  
-शरीरम्  
-शरीरम्' (  
-
-' (' (
-
-' (सुसुसुसु. उ. 7)  
-
-7)
-
-7) इत्यादिका  
-इत्यादिका  
-इत्यादिका, ', ', ', 'अव्य  
-क्तमक्षरे  
-अव्य  
-क्तमक्षरे लीयते  
-लीयते  
-लीयते अक्षरं  
-अक्षरं  
-अक्षरं तमसि  
-तमसि  
-तमसि लीयते  
-लीयते  
-लीयते, , , , तमः  
-तमः  
-तमः परे  
-परे  
-परे देवे  
-देवे  
-देवे एकीभवति  
-एकीभवति  
-एकीभवति' ' ' '  
-(सुसुसुसु. उ. 2) '  
-
-2) '
-
-2) 'तम  
-तम  
-तम आसीत्तमसा  
-आसीत्तमसा  
-आसीत्तमसा गूढमग्रेऽप्रकेतम्  
-गूढमग्रेऽप्रकेतम्  
-गूढमग्रेऽप्रकेतम्' (  
-
-' (' (
-
-' (ऋ. संसंसंसं. 8-7-17  
-
-17 17-3)
-
-3)
-
-3) इति  
-इति  
-इति च – Shruti also says thus  
-
-Shruti also says thus Shruti also says thus – ‘for whom ‘for whom the unmanifest is the body’, ‘the unmanifest merges into Akshara, Akshara merges into Tamas, Tamas gets united with paramatman as one’, ‘before creation the Tamas gets united with paramatman as one’, ‘before creation the undifferentiated Tamas undifferentiated Tamas existed. Parabramhan existed having that Tamas as its body’ etc.
-
-existed. Parabramhan existed having that Tamas as its body’ etc. स्  
-थावरजङ्गमात्मकानि सर्वाणि भूतानि, मामिकां – मच्छरीरभूतां, - By the word मामिकाम्, the शेषत्व of  
-
-everything gets established. And this subservicence is by means of being the body as known
-
-from shruti ‘यस्य तम: शरीरम्’. So Bhashya is मच्छरीरभूताम्.  
-सर्वभूतानि – This word in sloka indicates everything existing as effect (कार्यावस्थे). And since it is  
-told as सर्व भूतानि and प्रकृति यान्ति – it means it is प्राकृत प्रलय which happens at the end of  
-Chaturmukha’s life span. It is not about दैनन्दिन प्रलय of चतुर्मुख is made clear. So Bhashya is  
-चतुर्मुखावसानसमये.  
-
-Page 17 of 88
-
-[[P18]] प्रकृति - तमःशब्दवाच्यां नामरूपविभागानर्हां, कल्पक्षये - चतुर्मुखावसानसमये मत्संकल्पाद् यान्ति – The meaning of  
-चतुर्मुखावसानसमये is अन्तिम-ब्रह्मदिवस-अवसानसमये – It can also be taken as end of all kalpas or कल्प  
-
-shabda here may be taken to mean the life span of Chaturmukha itself.
-
-यान्ति – The Vishnu purana says – संहर्ता च स्वयं प्रभु: (वि.पु. 1-2-67) and मनसैव जगत्सृष्टि संहारं च करोति  
-य: (वि.पु. 5-22-15). These establish that the dissolution and creation are done by Bhagavan only  
-
-and thru his own willing.
-
-तानि एव भूतानि कल्पादौ पुनः विसृजामि अहम् - Here also it is said पुन: तानि विसृजामि – which means  
-
-they should exist during pralaya also. So the meaning is Bhagavan makes everything attain a very very subtle state by HIS sankalpa.
-
-कौन्तेय – Swamy Deshika gives an explanation for usage of this word. Just as you know that you  
-are the son of Kunti through the word of आप्तs, in the same way know from ME the process of the  
-
-creation of the entire world from my body.
-
-यथा आह मनुः - 'आसीदिदं तमोभूतम्' (मनु॰ 1।5) 'सोऽभिध्याय शरीरात् स्वात्' (मनु॰ 1।8) इति । श्रुतिरपि -  
-'यस्याव्य  
-क्तं शरीरम्' (सु॰ उ॰ 7) इत्यादिका, 'अव्य  
-क्तमक्षरे लीयते अक्षरं तमसि लीयते, तमः परे देवे एकीभवति' (सु॰ उ॰  
-2) 'तम आसीत्तमसा गूढमग्रेऽप्रकेतम्' (ऋ॰ सं0 8।7।17।3) इति च ।  
-Bhashyakarar quotes from मनुधर्मशास्त्र the slokas which explain the fact of everything existing as  
-
-the body of Paramatman, being called as Tamas at the time of Pralaya. The slokas are quoted here:
-
-आसीदिदं तमोभूतम् अप्रज्ञातमलक्षणम् । अप्रतर्क्यम् अविज्ञेयं प्रसुप्तमिव सर्वत: ॥  
-तत: स्वयम्भूर्भगवान् अव्य  
-क्तो व्य  
-ञ्जयन्निदम् । महा भूतादि वृत्तौजा: प्रादुरासीत् तमोनुद: ॥  
-योऽसावतीन्द्रियग्राह्य  
-: सूक्ष्मेऽव्य  
-क्त: सनातन: । सर्वभूतमयोऽचिन्त्य: स एष: स्वयमुब्दभौ ॥  
-सोभिध्याय शरीरात् स्वात् सिसृक्षु: विविधा: प्रजा: । अप एव ससर्जादौ तासु वीर्यमपासृजत् ॥  
-तदण्डमभवद्धैमं सहस्रांशुसमप्रभम् । तस्मिन् जज्ञे स्वयं ब्रह्मा सर्वलोकपितामह: ॥  
-
-Page 18 of 88 [[P19]] In these slokas, the facts that Narayana is the ultimate cause of creation and HE only create everything starting with Chaturmukha Brahma are all very clearly established. Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

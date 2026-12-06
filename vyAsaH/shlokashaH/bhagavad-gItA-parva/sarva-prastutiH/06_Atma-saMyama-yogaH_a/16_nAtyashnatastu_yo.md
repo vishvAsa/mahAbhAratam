@@ -49,6 +49,20 @@ title = "16 नात्यश्नतस्तु योगोऽस्ति"
 अत्यशनादेर् योग-विरोधित्वं "**नात्यश्नतः**" इति श्लोकस्यार्थः।  
 मिताहारादेस्तु योगोपयुक्तत्वं "**युक्ताहार**" इति श्लोकेनोच्यत इति व्यतिरेकतोऽन्वयतश् च एक एवार्थः स्थिरीक्रियत इति विभागम् अभिप्रेत्याह -- **अत्यशने**ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवम् आत्मयोगम् आरभमाणस्य मनोनैर्मल्यहेतुभूतां मनसो भगवति शुभाश्रये स्थितिम् अभिधाय अन्यद् अपि योगोपकरणम् आह –
+
+Thus for a Karmayogi starting meditation on the Self, the cause of purification of mind was told i starting meditation on the Self, the cause of purification of mind was told as establishing the mind in the thought of Paramatman who is शुभाश्रय was told and now the other accessories to meditation are going to be told.
+
+Starting with selecting a suitable place and upto the meditation on the Supreme Lord’s auspicious divine form, all are accessories or aids to Yoga. These were told starting with sloka
+
+11 and till sloka 15. So here bhashya is अन्यदपि योगोपकरणम् - योगोपकरण means whatever is useful to practice of Yoga.
+
+अर्जुन Hey Arjuna, अत्यश्नतस्तु योगः नास्ति for one who overeats meditation on the Self will be impossible. अनश्नतः न चैकान्तम् For one who does not eat at all steadfastness on the Self would not be possible. अतिस्वप्नशीलस्य न For one who dreams too much, meditation would not be possible. जाग्रतः नैव For one who is always awake also, meditation is not possible. युक्ताहारविहारस्य One who is controlled in food intake and recreation कर्मसु युक्तचेष्टस्य and one who has controlled exertion in activities युक्तस्वप्नावबोधस्य for one who has limited sleep and vigil योगः दुःखहा भवति the meditation on the Self destroys all grief.
+
+</details>
 </details>
 
 अत्यशनानशने योग-विरोधिन्य्
@@ -74,6 +88,26 @@ So also are excessive recreation and non-recreation, too much of sleep and too m
 
 **युक्ताहार** इति श्लोके विहारायासयोर् अपि उक्तत्वात् पूर्वत्रापि हि ताव् अभिप्रेताव् इति दर्शयितुम् **अतिविहाराविहाराव् अत्यायासानायासाव्** इत्य् उक्तम्।  
 **जाग्रतः** इत्य् अत्राप्य् अतिर् अनुषञ्जनीयः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Overeating and fasting are both opposed to meditation on the Self. In the same way, excessive h opposed to meditation on the Self. In the same way, excessive recreation or non-recreation are also opposed to meditation. Excessive sleep and vigil are also opposed to Yoga. In the same way, overwork and idling are also opposed to meditation. Limited or controlled food intake, controlled recreation, controlled exertion at work, controlled sleep and vigil – one who has all these for such a person meditation on the Self becomes fruitful or gets fulfilled by way of destroying the bondage of samsara.
+
+The sloka ‘नात्यश्नतः’ teaches that over eating etc are opposed to Yoga or meditation. At the same time, ‘युक्ताहारविहारस्य’ teaches that controlled intake of food etc are useful to meditation. This way the same aspect is taught through अन्वय and व्य तिरेक. The purpose of both is to enable meditation.
+
+When proper amount of food is taken, yoga is possible. Yoga will not be possible if too much or no food is taken.
+
+(In logic anvaya and vyatirekavyapti are explained thus: यत् सत्त्वे यत् सत्त्वमिति अन्वय व्याप्तिः यदभावे यदभाव इति व्य तिरेक व्याप्तिः. कार्यसत्वे कारणसत्त्वमिति अन्वय व्याप्तिः, कारणाभावे कार्याभाव इति व्य तिरेक व्याप्तिः.
+
+When effect is present, there has to be a cause – this is called anvaya. When cause is absent, there cannot be effect – this is vyatireka. They are explained in English as concordance and discordance).
+
+The sloka युक्ताहारविहारस्य is teaching about विहार and आयास and so the same is meant in the sloka नात्यश्नतस्तु is indicated as अतिविहाराविहारौ, अत्यायासानायासौ. The word अति is applicable to जाग्रतो also. Also the meaning of युक्त in second sloka is meaning मित in accordance with usage of अति in the first sloka and so bhashya is मिताहारविहारस्य for युक्ताहारविहारस्य. These are all to be observed in the Bhashya. That one should limit food intake is told in shruti as यद्ध्यात्मसंमितमन्नं तदवति तन्न हिनस्ति, तद्यत्कनीयो न तदवति’ and in smruti as उदरस्यार्धमन्नस्य तृतीयमुदकस्य तु । वायोस्सञ्चरणार्थं
+
+तु चतुर्थमवशेषयेत् ॥. The word चेष्टा indicates आयास or exertion which causes fatigue. The word विहार is about moving around or some sport taken up to overcome laziness. सकलदुःखहा – The word दुःखहा in mula sloka is interpreted as सकलदुःखहा as it is to be taken without any reduction in scope and also due to the power of Yoga which can remove all sorts of grief.
+
+योगः संपन्नो भवति – The sloka has योगो भवति दुःखहा – which may give a wrong idea that yoga is readily available. In order to remove that doubt, bhashya is संपन्नो भवति – for such a Yogi, the meditation gets perfected.
+
 </details>
 </details>
 </details>
@@ -105,171 +139,6 @@ So also are excessive recreation and non-recreation, too much of sleep and too m
 <details><summary>Govindacharya</summary>
 
 'Meditation cannot be for him, Arjuna!, who much feasts or who much fasts; or to him who is given to much sleep or who keeps much awake'.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P24]] Sloka 16, 17
-
-एवम्  
-एवम् आत्मयोगम्  
-आत्मयोगम्  
-आत्मयोगम् आरभमाणस्य  
-आरभमाणस्य  
-आरभमाणस्य मनोनैर्मल्यहेतुभूतां  
-मनोनैर्मल्यहेतुभूतां  
-मनोनैर्मल्यहेतुभूतां मनसो  
-मनसो  
-मनसो भगवति  
-भगवति  
-भगवति शुभाश्रये  
-शुभाश्रये  
-शुभाश्रये स्थितिम्  
-स्थितिम्  
-स्थितिम् अभिधाय  
-अभिधाय  
-अभिधाय अन्यद्  
-अन्यद्  
-अन्यद् अपि  
-अपि  
-योगोपकरणम्  
-योगोपकरणम् आह  
-आह  
-आह –  
-
-Thus for a Karmayog Thus for a Karmayogi starting meditation on the Self, the cause of purification of mind was told i starting meditation on the Self, the cause of purification of mind was told as establishing the mind in the thought of Paramatman who is
-
-as establishing the mind in the thought of Paramatman who is शुभाश्रय  
-शुभाश्रय  
-शुभाश्रय was told and now the  
-
-was told and now the other accessories to meditation are going to be told.
-
-Starting with selecting a suitable place and upto the meditation on the Supreme Lord’s auspicious divine form, all are accessories or aids to Yoga. These were told starting with sloka
-
-11 and till sloka 15. So here bhashya is अन्यदपि योगोपकरणम् - योगोपकरण means whatever is  
-
-useful to practice of Yoga.
-
-नात्यश्नतस्तु  
-नात्यश्नतस्तु योगोऽस्ति  
-योगोऽस्ति  
-योगोऽस्ति न चैकान्तमनश्नतः  
-चैकान्तमनश्नतः  
-चैकान्तमनश्नतः ।  
-न चातिस्वप्नशीलस्य  
-चातिस्वप्नशीलस्य  
-चातिस्वप्नशीलस्य जाग्रतो  
-जाग्रतो  
-जाग्रतो नैव  
-नैव  
-नैव चार्जुन  
-चार्जुन  
-चार्जुन ।।।।।।।। 16 ॥  
-16 ॥  
-युक्ताहारविहारस्य  
-युक्ताहारविहारस्य युक्तचेष्टस्  
-य  
-युक्तचेष्टस्  
-य कर्मसु  
-कर्मसु  
-कर्मसु ।  
-युक्तस्वप्नावबोधस्य  
-युक्तस्वप्नावबोधस्य योगो  
-योगो  
-योगो भवति  
-भवति  
-भवति दुःखहा  
-दुःखहा  
-दुःखहा ।।।।।।।। 17 ॥  
-17 ॥  
-अर्जुन Hey Arjuna, अत्यश्नतस्तु योग: नास्ति for one who overeats meditation on the Self will be  
-impossible. अनश्नत: न चैकान्तम् For one who does not eat at all steadfastness on the Self would  
-not be possible. अतिस्वप्नशीलस्य न For one who dreams too much, meditation would not be  
-possible. जाग्रत: नैव For one who is always awake also, meditation is not possible. युक्ताहारविहारस्य  
-One who is controlled in food intake and recreation कर्मसु युक्तचेष्टस्  
-य and one who has controlled  
-exertion in activities युक्तस्वप्नावबोधस्य for one who has limited sleep and vigil योग: दु:खहा भवति the  
-
-meditation on the Self destroys all grief.
-
-Page 24 of 78
-
-[[P25]] अत्यशनानशने  
-अत्यशनानशने योगविरोधिनी  
-योगविरोधिनी  
-योगविरोधिनी, , , , अतिविहाराविहारौ  
-अतिविहाराविहारौ  
-अतिविहाराविहारौ च तथातिमात्रस्  
-वप्नजागर्ये  
-तथातिमात्रस्  
-वप्नजागर्ये; ; ; ; तथा  
-तथा  
-तथा अत्यायासानायासौ  
-अत्यायासानायासौ  
-अत्यायासानायासौ ।  
-मिताहारविहारस्य  
-मिताहारविहारस्य मितायासस्य  
-मितायासस्य  
-मितायासस्य मितस्वप्नावबोधस्य  
-मितस्वप्नावबोधस्य  
-मितस्वप्नावबोधस्य सकलदुःखहा  
-सकलदुःखहा  
-सकलदुःखहा बन्धनाशनो  
-बन्धनाशनो  
-बन्धनाशनो योगः  
-योगः  
-योगः संपन्नो  
-संपन्नो  
-संपन्नो भवति  
-भवति  
-भवति ।  
-
-Overeating and fasting are bot Overeating and fasting are both opposed to meditation on the Self. In the same way, excessive h opposed to meditation on the Self. In the same way, excessive recreation or non recreation or non-recreation are also opposed to meditation. Excessive sleep and vigil are also recreation are also opposed to meditation. Excessive sleep and vigil are also opposed to Yoga. In the same way, overwork and idling are also opposed to meditation. Limited or or controlled food intake, controlled recreation, controlled exertion at work, controlled sleep and controlled food intake, controlled recreation, controlled exertion at work, controlled sleep and vigil vigil – one who has all these for such a person meditation on the Self becomes fruitful or gets one who has all these for such a person meditation on the Self becomes fruitful or gets fulfilled by way of destroying the bondage of samsara.
-
-अत्यशनानशने योगविरोधिनी, अतिविहाराविहारौ च तथातिमात्रस्  
-वप्नजागर्ये; तथा अत्यायासानायासौ ।  
-मिताहारविहारस्य मितायासस्य मितस्वप्नावबोधस्य सकलदुःखहा बन्धनाशनो योगः संपन्नो भवति ।  
-The sloka ‘नात्यश्नत:’ teaches that over eating etc are opposed to Yoga or meditation. At the same  
-time, ‘युक्ताहारविहारस्य’ teaches that controlled intake of food etc are useful to meditation. This  
-way the same aspect is taught through अन्वय and व्य  
-तिरेक. The purpose of both is to enable  
-
-meditation.
-
-When proper amount of food is taken, yoga is possible. Yoga will not be possible if too much or no food is taken.
-
-(In logic anvaya and vyatirekavyapti are explained thus: यत् सत्त्वे यत् सत्त्वमिति अन्वय व्य  
-ाप्ति: यदभावे  
-यदभाव इति व्य  
-तिरेक व्य  
-ाप्ति:. कार्यसत्वे कारणसत्त्वमिति अन्वय व्य  
-ाप्ति:, कारणाभावे कार्याभाव इति व्य  
-तिरेक व्य  
-ाप्ति:.  
-
-When effect is present, there has to be a cause – this is called anvaya. When cause is absent, there cannot be effect – this is vyatireka. They are explained in English as concordance and discordance).
-
-The sloka युक्ताहारविहारस्य is teaching about विहार and आयास and so the same is meant in the  
-sloka नात्यश्नतस्तु is indicated as अतिविहाराविहारौ, अत्यायासानायासौ. The word अति is applicable to  
-जाग्रतो also. Also the meaning of युक्त in second sloka is meaning मित in accordance with usage of  
-अति in the first sloka and so bhashya is मिताहारविहारस्य for युक्ताहारविहारस्य. These are all to be  
-observed in the Bhashya. That one should limit food intake is told in shruti as यद्ध्यात्मसंमितमन्नं  
-तदवति तन्न हिनस्ति, तद्यत्कनीयो न तदवति’ and in smruti as उदरस्यार्धमन्नस्  
-य तृतीयमुदकस्य तु । वायोस्सञ्चरणार्थं  
-
-Page 25 of 78
-
-[[P26]] तु चतुर्थमवशेषयेत् ॥. The word चेष्टा indicates आयास or exertion which causes fatigue. The word  
-विहार is about moving around or some sport taken up to overcome laziness.  
-सकलदु:खहा – The word दु:खहा in mula sloka is interpreted as सकलदु:खहा as it is to be taken without  
-
-any reduction in scope and also due to the power of Yoga which can remove all sorts of grief.
-
-योग: संपन्नो भवति – The sloka has योगो भवति दु:खहा – which may give a wrong idea that yoga is  
-readily available. In order to remove that doubt, bhashya is संपन्नो भवति – for such a Yogi, the  
-
-meditation gets perfected.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

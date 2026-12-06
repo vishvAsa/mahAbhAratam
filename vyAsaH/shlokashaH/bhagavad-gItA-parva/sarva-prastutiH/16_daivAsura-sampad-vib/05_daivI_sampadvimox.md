@@ -51,6 +51,17 @@ title = "05 दैवी सम्पद्विमोक्षाय"
 अव्यवहित-हेतुत्व-विवक्षायां समाधि-पर्यन्त-शास्त्रार्थ-वैयर्थ्यं स्याद् इत्य् अभिप्रायेणाऽऽह -- **क्रमेणे**ति।  
 आत्म-साक्षात्कारादि-द्वारेति वा।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता ।  
+दैवी सम्पत् The daivee sampat विमोक्षाय will lead to release from bondage and आसुरी aasuree sampat निबन्धाय would bind one again and again मता is the meaning.
+
+दैवी - मदाज्ञानुवृत्तिरूपा संपत्, विमोक्षाय बन्धात् मुक्तये भवति; क्रमेण मत्प्राप्तये भवति इत्यर्थः - दैवी means nature of following my commands, विमोक्षाय - will lead to liberation from bondage. Means will result in attaining ME in an orderly way.
+
+n an orderly way.
+
+</details>
 </details>
 
 **आसुरी** मद्-आज्ञातिवृत्ति-रूपा सम्पन् **निबन्धाय** भवति;  
@@ -71,6 +82,14 @@ title = "05 दैवी सम्पद्विमोक्षाय"
 > अधो गच्छन्ति तामसाः \[14।18\]  
 
 इत्य् एतत् स्मारयति -- **अधो-गती**ति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आसुरी - मदाज्ञातिवृत्तिरूपा संपत्, निबन्धाय भवति - अधोगतिप्राप्तये भवति इत्यर्थः – Means the demoniac nature of transgressing my orders leads to bondage. Means it would lead one to inferior states.
+
+What was told earlier as ऊर्ध्वं गच्छन्ति सत्वस्थाः (14-18) is reminded here for the purpose of creating faith in inculcating daiva svabhaava and feelng desperate to change if one has aasura svabhaava.
+
 </details>
 </details>
 
@@ -100,6 +119,27 @@ To Arjuna who, on hearing this, became alarmed and anxious about the classficati
 अत्राप्य् अस्थाने शोकं त्वम् एवाहारयसीत्य् अभिप्रायेणाऽऽह -- **शोकं मा कृथा** इति।  
 न हि देव-प्रकृतीनां धर्मोत्तराणाम् आसुराः पुत्राः सम्भवन्तीत्य् अभिप्रायेण **पाण्डव**-शब्द-सम्बुद्धिर् इत्याह -- **धार्मिकाग्रेसरस्ये**ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+विमोक्षाय – Liberation culminates in attaining the desired goal and that is told as बन्धान्मुक्तये and this is not a direct means for liberation is indicated by क्रमेण मप्राप्तये भवति. That means through आत्मसाक्षात्कार and so on. निबन्धाय भवति - अधोगतिप्राप्तये भवति इत्यर्थः – निबन्ध means नियत बन्ध, Bondage that is bound to happen. That is explained in bhashya as अधोगतिप्राप्तये भवति as told earlier also अधोगच्छन्ति तामसाः (14-18). एतत् श्रुत्वा स्वप्रकृत्यनिर्धारणात् अतिभीताय अर्जुनाय एवम् आह – After learning about the distinguishing characteristics of दैव and आसुर प्रकृतिs, Arjuna got terribly scared not able to decide about his own nature. He was worried whether he was of demoniac nature.
+
+Having heard निबन्धायासुरी मता, though he was sure that he has not transgressed the boundary set by shastras, he was feeling that he had the quality of ego and was filled with grief out of fear.
+
+Bhagavan knew his fear and tells him that he is of दैवी prakruti and need not worry. मा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव ॥ 5 ॥  
+पाण्डव Hey Arjuna, दैवीं सम्पदम् अभिजातोऽसि you are born with an inclination towards daivee sampath. मा शुचः So do not grieve.
+
+शोकं मा कृथाः । त्वं तु दैवीं संपदम् अभिजातः असि । पाण्डव - धार्मिकाग्रेसरस्य हि पाण्डोः तनयः त्वम् इति अभिप्रायः ।
+
+Do not grieve. You are born with qualities of daivee samp Do not grieve. You are born with qualities of daivee sampath. Hey Arjuna, you are the son of th. Hey Arjuna, you are the son of Pandu who was the foremost among righteous persons is the meaning. o was the foremost among righteous persons is the meaning.
+
+Bhagavan says मा शुचः - this comes few times in Gita. At the end also in सर्वधर्मान् he says मा शुचः.
+
+Indicating Arjuna that his grief is misplaced, Krishna tells him not to feel sad. After hearing
+
+निबन्धायासुरी मता Arjuna was worried whether he belonged to one of आसुरी सम्पत् and feld sad. In order to get him rid of that grief, Krishna says मा शुचः here is the explanation of Bhashyakaarar. It also indicates that those who are of देवप्रकृतिs and are virtuous would not get children of असुरस्वभाव. That is why Arjuna is addressed as पाण्डव here.
+
+</details>
 </details>
 </details>
 
@@ -114,209 +154,6 @@ The Divine character (= daivī-sampat) is that character which consists in obedi
 Seeing Arjuna doubting and fearing what his own proper character may be, the Lord assures him thus:
 
 Sorrow not. As for thyself, thou belongest to the Divine lot, for art thou not Pāṇḍava? or the son of Pāṇḍu that most eminent amd righteous of men?
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P13]] Sloka 16.5
-
-दैवी  
-दैवी सम्पद्विमोक्षाय  
-सम्पद्विमोक्षाय  
-सम्पद्विमोक्षाय निबन्धायासुरी  
-निबन्धायासुरी  
-निबन्धायासुरी मता  
-मता  
-मता ।  
-दैवी सम्पत् The daivee sampat विमोक्षाय will lead to release from bondage and आसुरी aasuree  
-sampat निबन्धाय would bind one again and again मता is the meaning.  
-
-Page 13 of 52
-
-[[P14]] दैवी  
-दैवी - मदाज्ञानुवृत्तिरूपा  
-मदाज्ञानुवृत्तिरूपा  
-मदाज्ञानुवृत्तिरूपा संप  
-संप  
-संपत्त्त्त्, विमोक्षाय  
-विमोक्षाय  
-विमोक्षाय बन्धात्  
-बन्धात्  
-बन्धात् मुक्तये  
-मुक्तये  
-मुक्तये भवति  
-भवति  
-भवति; क्रमेण  
-क्रमेण  
-क्रमेण मत्प्राप्तये  
-मत्प्राप्तये  
-मत्प्राप्तये भवति  
-भवति  
-भवति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । आसुरी  
-आसुरी  
-आसुरी -  
-मदाज्ञातिवृत्तिरूपा  
-मदाज्ञातिवृत्तिरूपा संप  
-संप  
-संपत्त्त्त्, निबन्धाय  
-निबन्धाय  
-निबन्धाय भवति  
-भवति  
-भवति - अधोगतिप्रा  
-अधोगतिप्रा  
-अधोगतिप्राप्तयेप्तयेप्तयेप्तये भवति  
-भवति  
-भवति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-दैवी  
-दैवी - मदाज्ञानुवृत्तिरूपा  
-मदाज्ञानुवृत्तिरूपा  
-मदाज्ञानुवृत्तिरूपा संप  
-संप  
-संपत्त्त्त्, विमोक्षाय  
-विमोक्षाय  
-विमोक्षाय बन्धात्  
-बन्धात्  
-बन्धात् मुक्तये  
-मुक्तये  
-मुक्तये भवति  
-भवति  
-भवति; क्रमेण  
-क्रमेण  
-क्रमेण मत्प्राप्तये  
-मत्प्राप्तये  
-मत्प्राप्तये भवति  
-भवति  
-भवति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः - दैवी  
-दैवी  
-दैवी means nature  
-
-means nature of following my commands,
-
-of following my commands, विमोक्षाय  
-विमोक्षाय  
-विमोक्षाय - will lead to liberation from bondage. Means will result in  
-
-will lead to liberation from bondage. Means will result in attaining ME i attaining ME in an orderly way.
-
-n an orderly way.
-
-आसुरी  
-आसुरी - मदाज्ञातिवृत्तिरूपा  
-मदाज्ञातिवृत्तिरूपा  
-मदाज्ञातिवृत्तिरूपा संप  
-संप  
-संपत्त्त्त्, निबन्धाय  
-निबन्धाय  
-निबन्धाय भवति  
-भवति  
-भवति - अधोगतिप्राप्तये  
-अधोगतिप्राप्तये  
-अधोगतिप्राप्तये भवति  
-भवति  
-भवति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – Means the demoniac  
-
-Means the demoniac nature of transgressing my orders leads to bondage. Means it would lead one to inferior states.
-
-What was told earlier as ऊर्ध्वं गच्छन्ति सत्वस्था: (14-18) is reminded here for the purpose of  
-
-creating faith in inculcating daiva svabhaava and feelng desperate to change if one has aasura svabhaava.
-
-विमोक्षाय – Liberation culminates in attaining the desired goal and that is told as बन्धान्मुक्तये and  
-this is not a direct means for liberation is indicated by क्रमेण मप्राप्तये भवति. That means through  
-आत्मसाक्षात्कार and so on.  
-निबन्धाय भवति - अधोगतिप्राप्तये भवति इत्यर्थः – निबन्ध means नियत बन्ध, Bondage that is bound to  
-happen. That is explained in bhashya as अधोगतिप्राप्तये भवति as told earlier also अधोगच्छन्ति  
-तामसा: (14-18).  
-एतत्  
-एतत् श्रुत्वा  
-श्रुत्वा  
-श्रुत्वा स्वप्रकृत्यनिर्धारणास्  
-वप्रकृत्यनिर्धारणास्  
-वप्रकृत्यनिर्धारणात्त्त्त् अतिभीताय  
-अतिभीताय  
-अतिभीताय अर्जुनाय  
-अर्जुनाय  
-अर्जुनाय एवम्  
-एवम्  
-एवम् आह  
-आह  
-आह –  
-After learning about the distinguishing characteristics of दैव and आसुर प्रकृतिs, Arjuna got terribly  
-
-scared not able to decide about his own nature. He was worried whether he was of demoniac nature.
-
-Having heard निबन्धायासुरी मता, though he was sure that he has not transgressed the boundary  
-
-set by shastras, he was feeling that he had the quality of ego and was filled with grief out of fear.
-
-Bhagavan knew his fear and tells him that he is of दैवी prakruti and need not worry.  
-मा  
-मा शुचः  
-शुचः  
-शुचः सम्पदं  
-सम्पदं  
-सम्पदं दैवीमभिजातोऽसि  
-दैवीमभिजातोऽसि  
-दैवीमभिजातोऽसि पाण्डव  
-पाण्डव  
-पाण्डव ।।।।।।।। 5 ॥  
-5 ॥  
-पाण्डव Hey Arjuna, दैवीं सम्पदम् अभिजातोऽसि you are born with an inclination towards daivee  
-sampath. मा शुच: So do not grieve.  
-
-Page 14 of 52
-
-[[P15]] शोकं  
-शोकं मा  
-मा  
-मा कृथाः  
-कृथाः  
-कृथाः । त्वं  
-त्वं  
-त्वं तुतुतुतु दैवीं  
-दैवीं  
-दैवीं संपदम्  
-संपदम्  
-संपदम् अभिजातः  
-अभिजातः  
-अभिजातः असि  
-असि  
-असि । पाण्डव  
-पाण्डव  
-पाण्डव - धार्मिकाग्रेसरस्य  
-धार्मिकाग्रेसरस्य  
-धार्मिकाग्रेसरस्य हि  
-हि  
-हि पाण्डोः  
-पाण्डोः  
-पाण्डोः तनयः  
-तनयः  
-तनयः त्वम्  
-त्वम्  
-त्वम् इति  
-इति  
-इति अभिप्रायः  
-अभिप्रायः  
-अभिप्रायः ।  
-
-Do not grieve. You are born with qualities of daivee samp Do not grieve. You are born with qualities of daivee sampath. Hey Arjuna, you are the son of th. Hey Arjuna, you are the son of Pandu wh Pandu who was the foremost among righteous persons is the meaning. o was the foremost among righteous persons is the meaning.
-
-Bhagavan says मा शुच: - this comes few times in Gita. At the end also in सर्वधर्मान् he says मा शुच:.  
-
-Indicating Arjuna that his grief is misplaced, Krishna tells him not to feel sad. After hearing
-
-निबन्धायासुरी मता Arjuna was worried whether he belonged to one of आसुरी सम्पत् and feld sad. In  
-order to get him rid of that grief, Krishna says मा शुच: here is the explanation of Bhashyakaarar.  
-It also indicates that those who are of देवप्रकृतिs and are virtuous would not get children of  
-असुरस्वभाव. That is why Arjuna is addressed as पाण्डव here.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

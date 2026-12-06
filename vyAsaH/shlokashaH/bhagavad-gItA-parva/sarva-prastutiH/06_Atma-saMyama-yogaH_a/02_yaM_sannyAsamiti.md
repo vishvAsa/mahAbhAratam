@@ -58,6 +58,24 @@ title = "02 यं सन्न्यासमिति"
 समुदाय-वाचक-शब्दस् तद्-अंशे ऽपि प्रयुज्यत इति भावः।  
 **तं कर्म-योगम् एव विद्धीति** कर्म-योगान्तर्गतम् एव विद्धीत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+उक्तलक्षणे कर्मयोगे ज्ञानम् अपि अस्ति, इत्याह –
+
+In the Karmayoga which was taught, Jnana is also included is being told. Here Sanyasa is mentioned and it is ordained as Yoga which may cause some confusion that karmayoga is a part of Jnanayoga. But that would be contradicting the second part of this sloka where it is told न ह्य सन्यस्त सङ्कल्पः. So it would not be proper to take the meaning in that way.
+
+Considering that bhashya is making it clear that Jnana is included in Karmayoga.
+
+पाण्डव Hey Arjuna यं संन्यास इति प्राहुः what was told as Jnana nishthe तं योगं विद्धि know that as karmayoga nishthe. हि Because असन्यस्तसङ्कल्पः कश्च न anyone who has not got rid of the idea of Self in what is not the self (say body) योगी न भवति cannot become a karmayogi.
+
+यं संन्यास इति ज्ञानयोग इति, आत्मयाथात्म्यज्ञानम् इति प्राहुः, - The meaning of संन्यास is given as ज्ञानयोग according to context and its intention is आत्मयाथात्म्यज्ञान here. A word which implies a group of activities or collectivity can also be used in the sense of a part of it. That is told as
+
+समुदायवाचकशब्दः तदंशेऽपि प्रयुज्यते in tatparya chandrika. तं कर्मयोगम् एव विद्धि – The meaning of कर्मयोगमेव विद्धि is know it as कर्मयोगान्तर्गत. तद् उपपादयति, न ह्य संन्यस्तसंकल्पो योगी भवति कश्च न इति । आत्मयाथात्म्यानुसन्धानेन अनात्मनि प्रकृतौ आत्मसंकल्पः संन्यस्तः - परित्यक्तो येन स संन्यस्तसंकल्पः, अनेवंभूतः असंन्यस्तसंकल्पः – The word सङ्कल्प here is not in the sense of ‘I will do’ because if one has to leave such sankalpa, that would result in not doing karma itself. It is also no about फलाभिसन्धि - desire in fruits because even though it is alright, the purpose of establishing the fact that Jnanayoga is embedded in Karmayoga will not be served.
+
+And, it is also not the meaning as per what is found in Manu Smruti – सङ्कल्पमूलः कामो हि यज्ञाः सङ्कल्पसम्भवाः (मनु. 2-3) because this is the sankalpa which is the cause of desire and karmas. Considering all these, bhashya is एकीकृत्य कल्पः which is idea of identity and that in this context is thinking that body itself is the Self – एकीभाव of देह and आत्मा. Getting rid of such an idea is possible when one acquires the knowledge of the reality – तत्त्वज्ञान. Interpreting it this way only would provide proper meaning to the first half which says न ह्य सन्यस्तसङ्कल्पः.
+
+</details>
 </details>
 
 तद् उपपादयति --
@@ -98,6 +116,14 @@ Sri Krsna substantiates this by the words, 'For no one whose delusive identifica
 तत्-परित्यागश् च तत्त्व-ज्ञानात्।  
 एवं सत्य् एव **न हि** इत्यादेर् उक्तोपपादकत्वम् उपपद्येतेति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+What was told as संन्यास or ज्ञानयोग which is the knowledge of the true nature of the Self, know that as Karmayoga only. That is reasoned out as – न ह्य संन्यस्तसङ्कल्पोह्य संन्यस्तसङ्कल्पो योगी भवति कश्च न कश्च न. संन्यस्तसङ्कल्प is one who has done संन्यास or given up the idea of Self in the body which is प्रकृति through the contemplation of the real nature of the Self. One who has not done this is
+
+असंन्यस्तसङ्कल्पः. Because of all the Karmayogis told, none would become a karmayogi if he is:. Because of all the Karmayogis told, none would become a karmayogi if he is not like that – meaning one who is असंन्यस्तसङ्कल्प would not be a karmayogi. It was also told that
+
+</details>
 </details>
 
 न ह्य् उक्तेषु कर्म-योगिष्व् अनेवम्-भूतः कश्चन कर्म-योगी भवति --
@@ -123,6 +149,14 @@ One who is not of this kind cannot become a Karma Yogin of the type described he
 
 Sri Krsna now teaches that by Karma Yoga alone one succeeds in Yoga without the risk of fall.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यस्य सर्वे समारम्भाः कामसङ्कल्पवर्जिताः (4: (4: (4-19). 19).
+
+न हि उक्तेषु कर्मयोगिषु अनेवंभूतः कश्च न कर्मयोगी भवति 'यस्य सर्वे समारम्भाः कामसंकल्पवर्जिताः ।' (गीता 4।19) इति हि उक्तम् – What is told as कश्च न in mula sloka indicates the variety in karmayoga nishthas told earlier and so bhashya is उक्तेषु कर्मयोगिषु. The meaning of सङ्कल्प in this context is also found in the quoted sloka.
+
+</details>
 </details>
 </details>
 
@@ -137,258 +171,6 @@ The next verse undertakes to show that in the kind of Karma-yoga, just described
 (Arjuna)! know that what they call sannyāsa (renunciation) or Jñāna-yoga, or ātma-wisdom, is no other than Karma-yoga itself. How it is so is explained by : ‘For no one becometh a yogī who is not exempt from delusion. Delusion is the error one commits of mistaking matter for ātma. Sannyasta-saṅ-kalpaḥ is he who, by the power of his contemplation on true ātma-nature has given up this delusion. He who is otherwise is a-sannyasta-saṅkalpaḥ. No one who has not shaken off this delusion can be counted as a real Karma-yogī among Karma-yogīs, as shown in :
 
 That Karma-yoga alone leads, without danger, to yoga (contemplation or meditation) is now stated :—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P4]] Sloka 2
-
-उक्तलक्षणे  
-उक्तलक्षणे कर्मयोगे  
-कर्मयोगे  
-कर्मयोगे ज्ञानम्  
-ज्ञानम्  
-ज्ञानम् अपि  
-अपि  
-अपि अस्ति  
-अस्ति  
-अस्ति, , , , इत्याह  
-इत्याह  
-इत्याह –  
-
-In the Karmayoga which was taught, Jnana is also included is being told. Here Sanyasa is mentioned and it is ordained as Yoga which may cause some confusion that karmayoga is a part of Jnanayoga. But that would be contradicting the second part of this sloka
-
-where it is told न ह्य  
-सन्यस्त सङ्कल्प:. So it would not be proper to take the meaning in that way.  
-
-Considering that bhashya is making it clear that Jnana is included in Karmayoga.
-
-यंयंयंयं संन्यास  
-संन्यास  
-संन्यास इति  
-इति  
-इति प्राहुर्योगं  
-प्राहुर्योगं  
-प्राहुर्योगं तंतंतंतं विद्धि  
-विद्धि  
-विद्धि पाण्डव  
-पाण्डव  
-पाण्डव ।  
-न ह्य  
-स᳗यस्तसङ्कल्पोह्य  
-स᳗यस्तसङ्कल्पो योगी  
-योगी  
-योगी भवति  
-भवति  
-भवति कश्च  
-न  
-कश्च  
-न ।।।।।।।। 2 ॥  
-2 ॥  
-पाण्डव Hey Arjuna यं संन्यास इति प्राहु: what was told as Jnana nishthe तं योगं विद्धि know that as  
-karmayoga nishthe. हि Because असन्यस्तसङ्कल्प: कश्च  
-न anyone who has not got rid of the idea of  
-Self in what is not the self (say body) योगी न भवति cannot become a karmayogi.  
-
-Page 4 of 78
-
-[[P5]] यंयंयंयं संन्यास  
-संन्यास  
-संन्यास इति  
-इति  
-इति ज्ञानयोग  
-ज्ञानयोग  
-ज्ञानयोग इति  
-इति  
-इति, , , , आत्मयाथात्म्यज्ञानम्  
-आत्मयाथात्म्यज्ञानम्  
-आत्मयाथात्म्यज्ञानम् इति  
-इति  
-इति प्राहुः  
-प्राहुः  
-प्राहुः, , , , तंतंतंतं कर्मयोगम्  
-कर्मयोगम्  
-कर्मयोगम् एव  
-एव  
-एव विद्धि  
-विद्धि  
-विद्धि । तद्  
-तद्  
-तद् उपपादयति  
-उपपादयति  
-उपपादयति, , , , न ह्य  
-संन्यस्तसंकल्पोह्य  
-संन्यस्तसंकल्पो योगी  
-योगी  
-योगी भवति  
-भवति  
-भवति कश्च  
-न  
-कश्च  
-न इति  
-इति  
-इति । आत्मयाथात्म्यानुसन्धानेन  
-आत्मयाथात्म्यानुसन्धानेन  
-आत्मयाथात्म्यानुसन्धानेन अनात्मनि  
-अनात्मनि  
-अनात्मनि प्रकृतौ  
-प्रकृतौ  
-प्रकृतौ आत्मसंकल्पः  
-आत्मसंकल्पः  
-आत्मसंकल्पः संन्यस्तः  
-संन्यस्तः  
-संन्यस्तः -  
-परित्यक्तो  
-परित्यक्तो येन  
-येन  
-येन स संन्यस्तसंकल्पः  
-संन्यस्तसंकल्पः  
-संन्यस्तसंकल्पः, , , , अनेवंभूत  
-अनेवंभूत  
-अनेवंभूत: : : : असंन्यस्तसंकल्पः  
-असंन्यस्तसंकल्पः  
-असंन्यस्तसंकल्पः । न हि  
-हि  
-हि उक्तेषु  
-उक्तेषु  
-उक्तेषु कर्मयोगिषु  
-कर्मयोगिषु  
-कर्मयोगिषु अनेवंभूतः  
-अनेवंभूतः  
-अनेवंभूतः कश्च  
-न  
-कश्च  
-न कर्मयोगी  
-कर्मयोगी  
-कर्मयोगी भवति  
-भवति  
-'यस्य  
-यस्य  
-यस्य सर्वे  
-सर्वे  
-सर्वे समारम्भाः  
-समारम्भाः  
-समारम्भाः कामसंकल्पव  
-कामसंकल्पव  
-कामसंकल्पवर्जिताः  
-र्जिताः  
-र्जिताः ।' (  
-
-' (' (
-
-' (गीता  
-गीता  
-गीता 4।19)  
-
-19)
-
-19) इति  
-इति  
-इति हि  
-हि  
-हि उक्तम्  
-उक्तम्  
-उक्तम् ।  
-
-What was told as
-
-What was told as संन्यास  
-संन्यास  
-संन्यास or  
-
-or
-
-or ज्ञानयोग  
-ज्ञानयोग  
-ज्ञानयोग which is the knowledge of the true nature of the Self, know  
-
-which is the knowledge of the true nature of the Self, know that as Karmayoga only. That is reasoned out as
-
-that as Karmayoga only. That is reasoned out as – न ह्य  
-संन्यस्तसङ्कल्पोह्य  
-संन्यस्तसङ्कल्पो योगी  
-योगी  
-योगी भवति  
-भवति  
-भवति कश्च  
-न  
-कश्च  
-न. . . .  
-संन्यस्तसङ्कल्प  
-संन्यस्तसङ्कल्प is one who has  
-
-is one who has is one who has done done
-
-done संन्यास  
-संन्यास  
-संन्यास or given up the idea of Self in the body which is  
-
-or given up the idea of Self in the body which is
-
-or given up the idea of Self in the body which is प्रकृति  
-प्रकृति  
-
-through the contemplation of the real nature of the Self. One who has not done this is
-
-असंन्यस्तसङ्कल्प  
-असंन्यस्तसङ्कल्प:. Because of all the Karmayogis told, none would become a karmayogi if he is  
-
-:. Because of all the Karmayogis told, none would become a karmayogi if he is not not like that like that like that – meaning one who is meaning one who is
-
-meaning one who is असंन्यस्तसङ्कल्प  
-असंन्यस्तसङ्कल्प  
-असंन्यस्तसङ्कल्प would not be a karmayogi. It was also told that  
-
-would not be a karmayogi. It was also told that
-
-यस्य  
-यस्य सर्वे  
-सर्वे  
-सर्वे समारम्भा  
-समारम्भा  
-समारम्भा: : : : कामसङ्कल्पवर्जिता  
-कामसङ्कल्पवर्जिता  
-कामसङ्कल्पवर्जिता: (4  
-
-: (4 : (4-19).
-
-19).
-
-यं संन्यास इति ज्ञानयोग इति, आत्मयाथात्म्यज्ञानम् इति प्राहुः, - The meaning of संन्यास is given as ज्ञानयोग  
-according to context and its intention is आत्मयाथात्म्यज्ञान here. A word which implies a group of  
-
-activities or collectivity can also be used in the sense of a part of it. That is told as
-
-समुदायवाचकशब्द: तदंशेऽपि प्रयुज्यते in tatparya chandrika.  
-तं कर्मयोगम् एव विद्धि – The meaning of कर्मयोगमेव विद्धि is know it as कर्मयोगान्तर्गत.  
-तद् उपपादयति, न ह्य  
-संन्यस्तसंकल्पो योगी भवति कश्च  
-न इति । आत्मयाथात्म्यानुसन्धानेन अनात्मनि प्रकृतौ आत्मसंकल्पः  
-संन्यस्तः - परित्यक्तो येन स संन्यस्तसंकल्पः, अनेवंभूत: असंन्यस्तसंकल्पः – The word सङ्कल्प here is not in the  
-
-sense of ‘I will do’ because if one has to leave such sankalpa, that would result in not doing
-
-karma itself. It is also no about फलाभिसन्धि - desire in fruits because even though it is alright, the  
-
-purpose of establishing the fact that Jnanayoga is embedded in Karmayoga will not be served.
-
-And, it is also not the meaning as per what is found in Manu Smruti – सङ्कल्पमूल: कामो हि यज्ञा:  
-सङ्कल्पसम्भवा: (मनु. 2-3) because this is the sankalpa which is the cause of desire and karmas.  
-Considering all these, bhashya is एकीकृत्य कल्प: which is idea of identity and that in this context is  
-thinking that body itself is the Self – एकीभाव of देह and आत्मा. Getting rid of such an idea is  
-possible when one acquires the knowledge of the reality – तत्त्वज्ञान. Interpreting it this way only  
-would provide proper meaning to the first half which says न ह्य  
-सन्यस्तसङ्कल्प:.  
-
-Page 5 of 78
-
-[[P6]] न हि उक्तेषु कर्मयोगिषु अनेवंभूतः कश्च  
-न कर्मयोगी भवति 'यस्य सर्वे समारम्भाः कामसंकल्पवर्जिताः ।' (गीता 4।19) इति  
-हि उक्तम् – What is told as कश्च  
-न in mula sloka indicates the variety in karmayoga nishthas told  
-earlier and so bhashya is उक्तेषु कर्मयोगिषु. The meaning of सङ्कल्प in this context is also found in  
-
-the quoted sloka.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

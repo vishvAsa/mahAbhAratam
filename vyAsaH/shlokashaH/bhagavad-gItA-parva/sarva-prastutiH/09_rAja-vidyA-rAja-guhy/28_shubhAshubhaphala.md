@@ -50,6 +50,16 @@ Thus, eipped with a mind which is firmly set in Yoga, called Sannyasa, consideri
 **आत्मानम्** इत्यादि तद्-विवरणम्।  
 **लौकिकम्** इत्यादि स्वभावार्थ-प्राप्तयोः सामान्य-रूपम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवं This way सन्यासयोगयुक्तात्मा having a mind associated with the yoga of offering doership, enjoyership etc to ME शुभाशुभफलैः कर्मबन्धनैः मोक्ष्यसे will be released from the bondage of karmas having auspicious and inauspicious results विमुक्तः Having got rid of that माम् उपैष्यसि you will attain ME.
+
+Thus being endowed with a mind associated with the Yoga called Sanyasa, thinking of yourself as subservient to ME and that the main joy is being controlled by ME only, all karmas are MY worship only and with such thinking when you perform all लौकिक and वैदिक karmas, you will be rid of the complete bondage of karmas existing for long time and which are endless and are obstructing you from attaining ME. Having got rid of the karmas, you will attain ME only. ttaining ME. Having got rid of the karmas, you will attain ME only.
+
+एवं संन्यासाख्ययोगयुक्तमनाः - What is taught in previous sloka is again summarized here in order to tell about the fruits obtained from that. This is not about ज्ञानयोग or कर्मयोग. The word योग means अनुसन्धान here - thinking or contemplating. The समर्पण told in previous sloka is indicated by सन्यास shabda here.
+
+</details>
 </details>
 
 **शुभाशुभ-फलैर्** अनन्तैः प्राचीन-कर्माख्यैर् **बन्धनैर् मत्-प्राप्ति-विरोधिभिः सर्वैर् मोक्ष्यसे;**
@@ -70,6 +80,16 @@ you will free yourself from countless bonds, called ancient Karmas, productive o
 एतेनैव शुभ-फलस्यापि कर्मणो ऽतिशयित-फल-प्रतिबन्धकत्वाद् हेयत्वं निर्व्यूढम्।  
 **माम् उपैष्यसि** इत्य् एतत्-सामर्थ्यात् **सर्वैर्** इत्य् उक्तम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Fruits that are favourable and not favourable.
+
+अनन्तैः प्राचीनकर्माख्यैः बन्धनैः मत्प्राप्तिविरोधिभिः सर्वैः मोक्ष्यसे – The karmas done with समर्पणबुद्धि told now is not बन्धक at all. It does not bind one. So karmas other than those are प्राचीनकर्मs. How are they binding means they are opposed to attainmenet of Bhagavan. Bondage means not making us attain what we desire. So all karmas that lead to शुभाशुभफलs are obstructions to attaining the incomparable benefit which is भगवत्प्राप्ति and so they are to be rejected only. तैः विमुक्तो माम् एव उपैष्यसि – Since it is told मामुपैष्यसि – one gets rid of all karmas obstructing attainment of Bhagavan. So just as the doership is HIS, just as फलप्रदत्व is HIS, in the same way the फल is HIM only.
+
+So when one gives up attachment and performs all actions there will be no bondage. It is said
+
+</details>
 </details>
 
 तैर् **विमुक्तो माम्** एवोपैष्यसि।
@@ -88,6 +108,12 @@ Freed from them, you shall come to Me only.
 कर्तृत्व-फल-प्रदत्वादिवत् फलत्वम् अपि स्वस्यैवेत्य् अभिप्रायेण **माम् एवोपैष्यसीत्य्** उक्तम्।  
 यद् वा क्रमेण प्राप्त्या विलम्ब-व्यवच्छेदार्थ एव-कारः।  
 "माम् एवैष्यसि" \[9।34\] इति च वक्ष्यते।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एतं ह वाव न तपति । किमहं साधु नाकरवम् । किमहं पापमकरवमिति । उभे ह्ये वैष एते आत्मानं स्पृणुते । (स्पृणुते – रक्षति) – he does not worry ‘I did not do good deeds which lead to svarga and others or I done bad deeds which leads to hell’ and so on. Both punya and paapa does not taint such a one.
+
 </details>
 </details>
 
@@ -111,125 +137,6 @@ The yoga or method called sanyāsa, is the complete surrendering or the offering
 Thus, pondering on the ātma as solely My vassal, as solely under My rule, and calculating all act as My worship, do thou perform all acts, secular and scriptural. And thou shalt thus be freed from the fetters of all the deeds of the measureless past embodying good and evil fruits, barricading thy passage to Me. So rescued from them, thou shalt attain to Me.
 
 Listen now as to My paramount nature, transcending all that is worldly:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P67]] Sloka 9.28
-
-शुभा  
-शुभाशुभफलैरेवं  
-शुभफलैरेवं  
-शुभफलैरेवं मोक्ष्यसे  
-मोक्ष्यसे  
-मोक्ष्यसे कर्मबन्धनैः  
-कर्मबन्धनैः  
-कर्मबन्धनैः ।  
-संन्यासयोगयुक्तात्मा  
-संन्यासयोगयुक्तात्मा विमुक्तो  
-विमुक्तो  
-विमुक्तो मामुपैष्यसि  
-मामुपैष्यसि  
-मामुपैष्यसि ।।।।।।।। 28 ॥  
-28 ॥  
-एवं This way सन्यासयोगयुक्तात्मा having a mind associated with the yoga of offering doership,  
-enjoyership etc to ME शुभाशुभफलै: कर्मबन्धनै: मोक्ष्यसे will be released from the bondage of karmas  
-having auspicious and inauspicious results विमुक्त: Having got rid of that माम् उपैष्यसि you will  
-
-attain ME.
-
-एवं  
-एवं संन्यासाख्ययोगयुक्तमना  
-संन्यासाख्ययोगयुक्तमना  
-संन्यासाख्ययोगयुक्तमना: : : : आत्मानं  
-आत्मानं  
-आत्मानं मच्छेषता  
-मच्छेषता  
-मच्छेषता मन्नियाम्यतैकरसं  
-मन्नियाम्यतैकरसं  
-मन्नियाम्यतैकरसं कर्म  
-कर्म  
-कर्म च सर्वं  
-सर्वं  
-सर्वं मदाराधनम्  
-मदाराधनम्  
-मदाराधनम् अनुसंदधानो  
-अनुसंदधानो  
-अनुसंदधानो लौकिकं  
-लौकिकं  
-लौकिकं वैदिकं  
-वैदिकं  
-वैदिकं च  
-कर्म  
-कर्म कुर्वन्  
-कुर्वन्  
-कुर्वन् शुभाशुभफलैः  
-शुभाशुभफलैः  
-शुभाशुभफलैः अनन्तैः  
-अनन्तैः  
-अनन्तैः प्राचीनकर्माख्यैः  
-प्राचीनकर्माख्यैः  
-प्राचीनकर्माख्यैः बन्धनैः  
-बन्धनैः  
-बन्धनैः मत्प्राप्तिविरोधिभिः  
-मत्प्राप्तिविरोधिभिः  
-मत्प्राप्तिविरोधिभिः सर्वैः  
-सर्वैः  
-सर्वैः मोक्ष्यसे  
-मोक्ष्यसे  
-मोक्ष्यसे । तैः  
-तैः  
-तैः विमुक्तो  
-विमुक्तो  
-विमुक्तो माम्  
-माम्  
-माम् एव  
-एव  
-उपैष्यसि  
-उपैष्यसि ।  
-
-Thus being endowed with a mind associated with the Yoga called Sanyasa, thinking of yourself as subservient to ME and that the main joy as subservient to ME and that the main joy is being controlled by ME only, all karmas are MY is being controlled by ME only, all karmas are MY worship only and with such thinking when you perform all
-
-worship only and with such thinking when you perform all लौकिक  
-लौकिक  
-लौकिक and  
-
-and
-
-and वैदिक  
-वैदिक  
-वैदिक karmas, you will be  
-
-karmas, you will be Page 67 of 88 [[P68]] rid of the complete bondage of karmas existing for long time and which are endless and are obstructing you from a obstructing you from attaining ME. Having got rid of the karmas, you will attain ME only. ttaining ME. Having got rid of the karmas, you will attain ME only.
-
-एवं संन्यासाख्ययोगयुक्तमना: - What is taught in previous sloka is again summarized here in order to  
-tell about the fruits obtained from that. This is not about ज्ञानयोग or कर्मयोग. The word योग means  
-अनुसन्धान here - thinking or contemplating. The समर्पण told in previous sloka is indicated by सन्यास  
-
-shabda here.
-
-आत्मानं मच्छेषता मन्नियाम्यतैकरसं कर्म च सर्वं मदाराधनम् अनुसंदधानो लौकिकं वैदिकं च कर्म कुर्वन् शुभाशुभफलैः –  
-
-Fruits that are favourable and not favourable.
-
-अनन्तैः प्राचीनकर्माख्यैः बन्धनैः मत्प्राप्तिविरोधिभिः सर्वैः मोक्ष्यसे – The karmas done with समर्पणबुद्धि told now  
-is not बन्धक at all. It does not bind one. So karmas other than those are प्राचीनकर्मs. How are they  
-
-binding means they are opposed to attainmenet of Bhagavan. Bondage means not making us
-
-attain what we desire. So all karmas that lead to शुभाशुभफलs are obstructions to attaining the  
-incomparable benefit which is भगवत्प्राप्ति and so they are to be rejected only.  
-तैः विमुक्तो माम् एव उपैष्यसि – Since it is told मामुपैष्यसि – one gets rid of all karmas obstructing  
-attainment of Bhagavan. So just as the doership is HIS, just as फलप्रदत्व is HIS, in the same way  
-the फल is HIM only.  
-
-So when one gives up attachment and performs all actions there will be no bondage. It is said
-
-एतं ह वाव न तपति । किमहं साधु नाकरवम् । किमहं पापमकरवमिति । उभे ह्ये  
-वैष एते आत्मानं स्पृणुते । (स्पृणुते –  
-रक्षति) – he does not worry ‘I did not do good deeds which lead to svarga and others or I done  
-
-bad deeds which leads to hell’ and so on. Both punya and paapa does not taint such a one.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

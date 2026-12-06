@@ -45,6 +45,16 @@ There is no limit to the divine and auspicious manifestations of My will to rule
 दिव्य-शब्देन देश-विशेष-वर्तित्वादि-विवक्षायां पूर्वम् अनियत-देश-वर्तिनाम् अदिव्यानां प्रपञ्चनं विरुध्येतेत्य् अत उक्तं **कल्याणीनाम्** इति।  
 "विभूतीर् आत्मनः शुभाः" \[10।19\] इति ह्य् उपक्रान्तम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+परन्तप Hey Arjuna, मम दिव्यानां विभूतीनाम् अन्तः नास्ति there is no end to my auspicious vibhutis. मया एषः विभूतेः विस्तरस्तु उद्देशतः प्रोक्तः The expanse of my vibhutis were taught only briefly by ME. मम दिव्यानां कल्याणीनां विभूतीनाम् अन्तो न अस्ति । एष तु विभूतेः विस्तरो मया कैश्चि द् कैश्चि द् उपाधिभिः संक्षेपतः प्रोक्तः ।
+
+My Divine – meaning auspicious manifestations, there is no end to them. The teaching here of the vastness of my manifestations was done briefly due to some pretexts.
+
+नान्तोऽस्ति – What was told earlier as impossible is reminded again here as ‘there is no end’. दिव्यानाम् – This is not denoting द्युलोक and such specific places. That would negate all the teaching so far about all auspicious manifestations. So bhashya is कल्याणीनाम्. It is as per what was told in the beginning विभूतीरात्मनश्शुभाः (10-19). उद्देशतः - The bhaava is that one part of the manifestations is told here so as to be useful.
+
+</details>
 </details>
 
 
@@ -72,79 +82,6 @@ But it has been described to some extent by Me in brief by means of a few illust
 [^gov_v_10_40_1]: Vide Bh: Gī: VII-8-9.
 
 Of My glories, Divine or Auspicious, no end is there. As for the account of Glories, I have stated in brief here, they are those which are manifested under some limitation or other.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P73]] Sloka 10.40
-
-नान्तोऽस्ति  
-नान्तोऽस्ति मम  
-मम  
-मम दिव्य  
-ानां  
-दिव्य  
-ानां विभूतीनां  
-विभूतीनां  
-विभूतीनां परन्तप  
-परन्तप  
-परन्तप ।  
-एष  
-एष तूद्देशतः  
-तूद्देशतः  
-तूद्देशतः प्रोक्तो  
-प्रोक्तो  
-प्रोक्तो विभूतेर्विस्तरो  
-विभूतेर्विस्तरो  
-विभूतेर्विस्तरो मया  
-मया  
-मया ।।।।।।।। 40 ॥  
-40 ॥  
-
-Page 73 of 77
-
-[[P74]] परन्तप Hey Arjuna, मम दिव्य  
-ानां विभूतीनाम् अन्त: नास्ति there is no end to my auspicious vibhutis. मया  
-एष: विभूते: विस्तरस्तु उद्देशत: प्रोक्त: The expanse of my vibhutis were taught only briefly by ME.  
-मम  
-मम दिव्य  
-ानां  
-दिव्य  
-ानां कल्याणीनां  
-कल्याणीनां  
-कल्याणीनां विभूतीनाम्  
-विभूतीनाम्  
-विभूतीनाम् अन्तो  
-अन्तो  
-अन्तो न अस्ति  
-अस्ति  
-अस्ति । एष  
-एष  
-एष तुतुतुतु विभूतेः  
-विभूतेः  
-विभूतेः विस्तरो  
-विस्तरो  
-विस्तरो मया  
-मया  
-मया कैश्चि  
-द्  
-कैश्चि  
-द् उपाधिभिः  
-उपाधिभिः  
-उपाधिभिः संक्षेपतः  
-संक्षेपतः  
-संक्षेपतः प्रोक्तः  
-प्रोक्तः  
-प्रोक्तः ।  
-
-My Divine My Divine – meaning auspicious manifestations, there is no end to them. The teaching here of meaning auspicious manifestations, there is no end to them. The teaching here of the vastness of the vastness of my manifestations was done briefly due to some pretexts. my manifestations was done briefly due to some pretexts.
-
-नान्तोऽस्ति – What was told earlier as impossible is reminded again here as ‘there is no end’.  
-दिव्य  
-ानाम् – This is not denoting द्युलोक and such specific places. That would negate all the  
-teaching so far about all auspicious manifestations. So bhashya is कल्याणीनाम्. It is as per what  
-was told in the beginning विभूतीरात्मनश्शुभा: (10-19).  
-उद्देशत: - The bhaava is that one part of the manifestations is told here so as to be useful.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

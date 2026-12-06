@@ -45,6 +45,14 @@ title = "06 एतान्यपि तु"
 ॥18.6॥ एवं पावनत्वोक्त्या "त्याज्यं दोषवत्" \[18।3\] इति पक्षः प्रतिक्षिप्तः।  
 "निश्चयं शृणु" \[18।4\] इत्यादिनोक्त एवार्थ **एतान्य् अपि** इति श्लोकेन निर्दोषत्वाध्यवसायार्थं निगमनात्मना दृढीक्रियत इत्य् अपुनरुक्तिः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 18.6 18.6
+
+पार्थ Hey Arjuna, एतान्यपि कर्माणि these karmas also सङ्गं फलानि च त्यक्त्वा कर्तव्यानि are to be performed renouncing attachment and fruits इति मे निश्चि तम् उत्तमं मतम् that is my definitive and superior view.
+
+</details>
 </details>
 
 यस्मान् मनीषिणां यज्ञ-दान-तपः-प्रभृतीनि पावनानि;  
@@ -70,6 +78,38 @@ title = "06 एतान्यपि तु"
 **निश्चितम्** इति -- नात्र पुनस् त्वया संशयितव्यम् इति भावः।  
 **उत्तमम्** इति -- असर्वज्ञानाम् अन्येषाम् एतद्-विरुद्धं स्वरूप-त्यागादि-मतं सर्वम् अधमत्वाद् अनादरणीयम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यस्मात् मनीषिणां यज्ञदानतपःप्रभृतीनि पावनानि, तस्माद् - Because of the reason that Yajna, dana, tapas and such karmas result in purification,
+
+उपासनवद् एतानि अपि यज्ञादीनि कर्माणि – just like Upaasana, these karmas such as yajna and others,
+
+मदाराधनरूपाणि – that are forms of my worship,
+
+सङ्गं कर्मणि ममतां फलानि च त्यक्त्वा – having renounced the ownership of karma and their fruits,s,s,s,
+
+अहरहः आप्रयाणाद् – everyday for life long,
+
+उपासननिर्वृत्तये मुमुक्षुणा कर्तव्यानि – a mumukshu has to perform for fulfillment of Upasana,
+
+इति मम निश्चि तम् निश्चि तम् उत्तमं मतम् – is my final and superior view.
+
+यस्मात् मनीषिणां यज्ञदानतपःप्रभृतीनि पावनानि, तस्माद् – By telling that these karmas result in purification, the view which said त्याज्यं दोषवदित्येके’ (18-3) – that because all karmas are associated with defect which was told earlier – that view is rejected.
+
+उपासनवद् एतानि अपि – In the sloka, एतान्यपि तु कर्माणि is said. Here अपि indicates they are equal to upaasana and hence bhashya is उपासनवत्. यज्ञादीनि कर्माणि मदाराधनरूपाणि – If karmas result in purification, it has to be through pleasing
+
+Paramatman only. Only Paramatman’s preeti can result in purification. So explained as
+
+मदाराधनरूपाणि. Yajna means यज देवपूजायाम् is the meaning – they are all forms of worship of
+
+Bhagavan only.
+
+सङ्गं कर्मणि ममतां फलानि च त्यक्त्वा अहरहः आप्रयाणाद् उपासननिर्वृत्तये मुमुक्षुणा कर्तव्यानि इति मम निश्चि तम् उत्तमं मतम् – निश्चि तं मतम् – indicates one should not doubt it at all. उत्तमम् – Indicates that all other views are to be rejected as this is superior.
+
+Sloka
+
+</details>
 </details>
 </details>
 
@@ -78,194 +118,6 @@ title = "06 एतान्यपि तु"
 'That such works as these ought to be done, forsaking attachment and fruits, is, Pārtha! My best and veritable verdict.'
 
 Inasmuch as Yajña, Dāna, Tapas etc., are lustrational to the upāsakas, and partake of the nature of My worship, they must like the upāsana itself, be practised daily by the Moksha-aspirant till time of dissolution, forsaking attachment=idea of 'my-ness' (mamatā), and forsaking fruits. This is My true and best opinion.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P17]] Sloka 18.6 18.6
-
-एतान्यपि  
-एतान्यपि तुतुतुतु कर्माणि  
-कर्माणि  
-कर्माणि सङ्गं  
-सङ्गं  
-सङ्गं त्यक्त्वा  
-त्यक्त्वा  
-त्यक्त्वा फलानि  
-फलानि  
-फलानि च ।  
-कर्तव्य  
-ानीति  
-ानीति मेमेमेमे पार्थ  
-पार्थ  
-पार्थ निश्चि  
-तं  
-निश्चि  
-तं मतमुत्तमम्  
-मतमुत्तमम्  
-मतमुत्तमम् ।।।।।।।। 6 ॥  
-6 ॥  
-पार्थ Hey Arjuna, एतान्यपि कर्माणि these karmas also सङ्गं फलानि च त्यक्त्वा कर्तव्य  
-ानि are to be  
-performed renouncing attachment and fruits इति मे निश्चि  
-तम् उत्तमं मतम् that is my definitive and  
-
-superior view.
-
-यस्मात्  
-यस्मात् मनीषिणां  
-मनीषिणां  
-मनीषिणां यज्ञदानतपःप्रभृतीनि  
-यज्ञदानतपःप्रभृतीनि  
-यज्ञदानतपःप्रभृतीनि पावनानि  
-पावनानि  
-पावनानि, , , , तस्माद्  
-तस्माद्  
-तस्माद् उपासनवद्  
-उपासनवद्  
-उपासनवद् एतानि  
-एतानि  
-एतानि अपि  
-अपि  
-अपि यज्ञादीनि  
-यज्ञादीनि  
-यज्ञादीनि कर्माणि  
-कर्माणि  
-कर्माणि मदाराधन  
-मदाराधन  
-मदाराधनरूपाणि  
-रूपाणि  
-सङ्गं  
-सङ्गं कर्मणि  
-कर्मणि  
-कर्मणि ममतां  
-ममतां  
-ममतां फलानि  
-फलानि  
-फलानि च त्यक्त्वा  
-त्यक्त्वा  
-त्यक्त्वा अहरहः  
-अहरहः  
-अहरहः आप्रयाणाद्  
-आप्रयाणाद्  
-आप्रयाणाद् उपासननिर्वृत्तये  
-उपासननिर्वृत्तये  
-उपासननिर्वृत्तये मुमुक्षुणा  
-मुमुक्षुणा  
-मुमुक्षुणा कर्तव्य  
-ानि  
-कर्तव्य  
-ानि इति  
-इति  
-इति मम  
-मम  
-मम निश्चि  
-तम्  
-निश्चि  
-तम् उत्तमं  
-उत्तमं  
-मतम्  
-मतम् ।  
-यस्मात्  
-यस्मात् मनीषिणां  
-मनीषिणां  
-मनीषिणां यज्ञदानतपःप्रभृतीनि  
-यज्ञदानतपःप्रभृतीनि  
-यज्ञदानतपःप्रभृतीनि पावनानि  
-पावनानि  
-पावनानि, , , , तस्माद्  
-तस्माद्  
-तस्माद् - Because of the reason that Yajna, dana, tapas  
-
-Because of the reason that Yajna, dana, tapas and such karmas result and such karmas result in purification, in purification,
-
-उपासनवद्  
-उपासनवद् एतानि  
-एतानि  
-एतानि अपि  
-अपि  
-अपि यज्ञादीनि  
-यज्ञादीनि  
-यज्ञादीनि कर्माणि  
-कर्माणि  
-कर्माणि – just like Upaasana, these karmas such as yajna and others,  
-
-just like Upaasana, these karmas such as yajna and others,
-
-मदाराधनरूपाणि  
-मदाराधनरूपाणि – that are forms of my worship,  
-
-that are forms of my worship,
-
-सङ्गं  
-सङ्गं कर्मणि  
-कर्मणि  
-कर्मणि ममतां  
-ममतां  
-ममतां फलानि  
-फलानि  
-फलानि च त्यक्त्वा  
-त्यक्त्वा  
-त्यक्त्वा – having renounced the ownership of karma and their fruit  
-
-having renounced the ownership of karma and their fruit having renounced the ownership of karma and their fruits,s,s,s,
-
-अहरहः  
-अहरहः आप्रयाणाद्  
-आप्रयाणाद्  
-आप्रयाणाद् – everyday for life long,  
-
-everyday for life long,
-
-उपासननिर्वृत्तये  
-उपासननिर्वृत्तये मुमुक्षुणा  
-मुमुक्षुणा  
-मुमुक्षुणा कर्तव्य  
-ानि  
-कर्तव्य  
-ानि – a mumukshu has to perform for fulfillment of Upasana,  
-
-a mumukshu has to perform for fulfillment of Upasana,
-
-इति  
-इति मम  
-मम  
-मम निश्चि  
-तम्  
-निश्चि  
-तम् उत्तमं  
-उत्तमं  
-उत्तमं मतम्  
-मतम्  
-मतम् – is my final and superior view.  
-
-is my final and superior view.
-
-Page 17 of 83
-
-[[P18]] यस्मात् मनीषिणां यज्ञदानतपःप्रभृतीनि पावनानि, तस्माद् – By telling that these karmas result in  
-purification, the view which said त्याज्यं दोषवदित्येके’ (18-3) – that because all karmas are  
-
-associated with defect which was told earlier – that view is rejected.
-
-उपासनवद् एतानि अपि – In the sloka, एतान्यपि तु कर्माणि is said. Here अपि indicates they are equal to  
-upaasana and hence bhashya is उपासनवत्.  
-यज्ञादीनि कर्माणि मदाराधनरूपाणि – If karmas result in purification, it has to be through pleasing  
-
-Paramatman only. Only Paramatman’s preeti can result in purification. So explained as
-
-मदाराधनरूपाणि. Yajna means यज देवपूजायाम् is the meaning – they are all forms of worship of  
-
-Bhagavan only.
-
-सङ्गं कर्मणि ममतां फलानि च त्यक्त्वा अहरहः आप्रयाणाद् उपासननिर्वृत्तये मुमुक्षुणा कर्तव्य  
-ानि इति मम निश्चि  
-तम् उत्तमं  
-मतम् – निश्चि  
-तं मतम् – indicates one should not doubt it at all.  
-उत्तमम् – Indicates that all other views are to be rejected as this is superior.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

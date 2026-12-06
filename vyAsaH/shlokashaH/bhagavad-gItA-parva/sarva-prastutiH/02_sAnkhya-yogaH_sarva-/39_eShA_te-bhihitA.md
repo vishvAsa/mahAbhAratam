@@ -55,6 +55,18 @@ title = "39 एषा तेऽभिहिता"
 इत्यादिना ज्ञान-योगो वक्ष्यते।  
 **वक्तुम्** इति -- प्रसक्तं प्राधान्येन प्रपञ्चयितुम् इत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवम् आत्मयाथात्म्यज्ञानम् उपदिश्य तत्पूर्वकं मोक्षसाधनभूतं कर्मयोगं वक्तुम् आरभते
+
+– Thus having taught the real nature of Atmatatva, now Lord Krishna begins teaching karmayoga which includes the अत्मतत्वज्ञान and which is मोक्षसाधन.
+
+So, among the various reasons for removal of shoka, the main aspect is
+
+आत्मयाथात्म्यज्ञान and that is told as एवम्. With that the next prakarana is starting here.
+
+</details>
 </details>
 
 सङ्ख्या बुद्धिः+++(5)+++। बुद्ध्यावधारणीयम् आत्म-तत्त्वं साङ्ख्यम्।  
@@ -95,6 +107,27 @@ title = "39 एषा तेऽभिहिता"
 आत्म-तत्त्वाभिधान-प्रदेशम् अवच्छिद्याह -- **न त्वेवेति**।  
 ततः परस्तात् तु "स्वधर्मम्" (2।39) इत्यादिना धर्माधर्म-भ्रमास्थान-स्नेहयोर् आक्षेपो हि क्रियत इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तत्पूर्वकं – shows the order - आत्मज्ञान and कर्मयोग is mentioned. Here one doubt may arise – Should he not teach ज्ञानयोग which is the आत्मचिन्तनरूप after teaching आत्मयाथात्म्यज्ञान? The answer is that ज्ञानयोग can be started only through कर्मयोग and hence first karmayoga is taught. Later the fruits of karmayoga which is jn~Anayoga is taught in ‘प्रजहाति यदा कामान्’ (2-55) etc. वक्तुम् – Means whatever is applicable here is being explained as the prime aspect.
+
+पार्थ Hey Arjuna, सांख्ये with respect to Atmatatva एषा बुद्धिः this jnaanopadesha ते अभिहिता has been told to you. यया बुद्ध्या युक्तः Having gained which knowledge कर्मबन्धं प्रहास्यसि you will get rid of the bondage of samsara caused by karma इमां योगे शृणु Listen to this बुद्धियोग in कर्मानुष्ठान as a means to मोक्ष. संख्या बुद्धिः, बुद्ध्यावधारणीयम् आत्मतत्त्वं सांख्यम् । ज्ञातव्ये आत्मतत्त्वे तज्ज्ञानाय या बुद्धिः अभिधेया 'न त्वेवाहम् ' (गीता 2।12) इत्यारभ्य 'तस्मात् सर्वाणि भूतानि ' (गीता 2।30) इत्यन्तेन, सा एषा अभिहिता ।आत्मज्ञानपूर्वकमोक्षसाधनभूतकर्मानुष्ठाने यो बुद्धियोगो वक्तव्यः, स इह योगशब्देन उच्यते 'दूरेण वरंह्य वरं कम कर्म बुद्धियोगात्
+
+After teaching आत्मस्वरूप, कर्मयोगप्रकार is being taught. Here सांख्य means आत्मतत्त्वज्ञान. योग is कर्मानुष्ठानप्रकार. How one should do कर्मानुष्ठान, with what kind of jn~Ana etc is being taught. Whatever karma is to be done, how should one do, is being taught. This applies to all. आत्मज्जानपूर्वक,
+
+भगवदाराधनरूप, etc. It has to be done with the thinking that I am not connected to it in my svarupa.
+
+If one is all the time thinking (अभ्यास) it will be possible to get such a state of mind. That अनुष्ठानप्रकार is being started here. Till now ज्ञान was taught, now कर्मानुष्ठानप्रकार. सांख्ये – means the आत्मस्वरूप which is to be known firmly by बुद्धि. संख्या means बुद्धि. That which is to be known by बुद्धि is सांख्य. That आत्मतत्व which has to be grasped firmly by the mind is सांख्यम्. नित्यात्मासङ्गकर्मेहागोचरा सांख्ययोगधीः । द्वितीये स्थितधीलक्षा प्रोक्ता तन्मोहशान्तये ॥  
+Here also Alavandar says सांख्यधीः बुद्ध्या अवधारणीयमात्मतत्वं सांख्यम्, तद्विषयबुद्धिः सांख्यधीः । For Arjuna’s देहात्मादिभ्रमनिवृत्ति – तन्मोहशान्तये. So here it is made clear by this Bhashya that सांख्य and योग do not mean सांख्यदर्शन and योगदर्शन which are वेदविरुद्धमतs. Also, it does not mean ज्ञानयोग as will be told later in chapter 3, sloka ‘ज्ञानयोगेन सांख्यानाम्’ etc. निघण्टु states ‘बुद्धिः मतिः मेधा संख्या’ are all paryaayapadas. Also, सांख्य शब्द can be used with respect to जीवात्म also as told in मन्त्रिकोपनिषत् – ‘पुरुषं निर्गुणं सांख्यमथर्वशिरसो विदुः’ । This is explained in Uttamur Viraraghavacharya’s commentary.
+
+ज्ञातव्ये आत्मतत्त्वे – The एकवचन implies जाति and hence it is commented as आत्मतत्वे. तज्ज्ञानाय या बुद्धिः अभिधेया – Shows that आत्मतत्वनिर्णय is the immediate fruit. While doing such as निर्णय (Conclusion of nature of atman) there will be वाक्ययुक्तिs, परामर्शा etc done in the mind. Such a बुद्धि is told as बुद्धि here. Or, बुद्धि may also mean what is concluded from शास्त्र and तत्ज्ञानाय applies to साक्षात्कार etc. 'न त्वेवाहम् ' (गीता 2।12) इत्यारभ्य 'तस्मात् सर्वाणि भूतानि ' (गीता 2।30) इत्यन्तेन, सा एषा अभिहिता
+
+– This part of the teaching contains आत्मतत्वोपदेश. After that teachings about धर्माधर्म, अस्थानस्नेह etc. are present. आत्मज्ञानपूर्वकमोक्षसाधनभूतकर्मानुष्ठाने यो बुद्धियोगो वक्तव्यः, स इह योगशब्देन उच्यते । 'दूरेण वरंह्य वरं कम कर्म बुद्धियोगात्
+
+' (गीता 2।49) इति हि वक्ष्यते – इह means in this chapter through the slokas ‘दूरेण’ etc. where ‘बुद्धौ शरणमन्विच्छ’ - बुद्धियोग is told specifically. According to the प्रकरण here, योगशब्द means आत्मज्ञानपूर्वकमोक्षसाधनभूतकर्मानुष्ठाने यो बुद्धियोगो वक्तव्यः – While doing karma, thinking that ‘atman is of this nature’ and do the karma which is the means to moksha.
+
+</details>
 </details>
 
 आत्म-ज्ञान-पूर्वक-मोक्ष-साधन-भूत-कर्मानुष्ठाने यो बुद्धि-योगो वक्तव्यः, स इह योग-शब्देनोच्यते --
@@ -121,6 +154,14 @@ The disposition of mind (Buddhi) which is reired for the performance of works pr
 एतेन कर्म-योग-शब्दो ऽप्य् अत्र बुद्धि-विशेष-योग-मूल इति दर्शितम्।
 
 **बुद्ध्या यया** इत्य् अनयोर् वैयधिकरण्येन क्रिया-द्वयान्वय-भ्रमं निरस्यति -- **यया बुद्ध्या युक्त** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तत्र योगे या बुद्धिः वक्तव्या ताम् इमाम् अभिधीयमानां शृणु – Listen to that nature of बुद्धि which will generate the knowledge about how to do अनुष्ठान. By this it is clear that even कर्मयोगशब्द here is बुद्धिविशेषयोगमूल. यया बुद्ध्या युक्तः कर्मबन्धं प्रहास्यसि । कर्मणा बन्धः, संसारबन्ध इत्यर्थः ।- Here कर्मबन्ध is meaning कर्मणा बन्धः - the bondage which has come from karma. And, the word बन्ध means संसारबन्ध. So any karma will not cause बन्ध because he is going to teach him to do कर्म only. Hence संसारबन्ध is the meaning – that which binds one to संसार is to be got rid of. If a karma is done with a बुद्धि as will be taught, it will become कर्मयोग and does not bind one to संसार but becomes a means to get rid of संसार. If karma is done simply, it will become कर्म and bind one to संसार. So after ज्ञान, अनुष्ठानप्रकार was told. शास्त्रविषय has two विभागs – ज्ञान, अनुष्ठान. So anushhthana is to be done with specific jn~Ana.
+
+And, साधन is of two types – परंपरया साधन, साक्षात् साधन – भक्तियोग/प्रपत्ति are साक्षात्साधनs, कर्मयोग, ज्ञानयोग are परंपरयासाधनs as they lead one to भक्तियोग. So संसारबन्ध will go means परंपरया – after finally performing भक्तियोग.
+
 </details>
 </details>
 
@@ -160,245 +201,6 @@ and ending with:
 2. By the term yoga is meant that understanding or wisdom one has to acquire with regard to practising of works (karm-ānushṭhāna), which, founded on ātmā-knowledge (sāṅkhyam), is the path to emancipation. This understanding is what is declared in:—'(Fruit-seeking) karma is far inferior to wisdom-yoga¹.' (Bh: Gī, ii-49), Listen then to the wisdom that is contained in this yoga, which will be explained to thee. United to that wisdom, thou wilt cut asunder all karma-bonds (or knots of action).
 
 The virtue of work done with this wisdom is now shown:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P29]] Sloka 39 Page 29 of 57
-
-[[P30]] एवम्  
-आत्मयाथात्म्यज्ञानम्  
-उपदिश्य  
-तत्पूर्वकं  
-मोक्षसाधनभूतं  
-कर्मयोगं  
-वक्तुम्  
-आरभते  
-
-– Thus having taught the real nature of Atmatatva, now Lord Krishna
-
-begins teaching karmayoga which includes the अत्मतत्वज्ञान and which is  
-मोक्षसाधन.  
-
-So, among the various reasons for removal of shoka, the main aspect is
-
-आत्मयाथात्म्यज्ञान and that is told as एवम्. With that the next prakarana is  
-
-starting here.
-
-तत्पूर्वकं – shows the order - आत्मज्ञान and कर्मयोग is mentioned. Here one doubt  
-may arise – Should he not teach ज्ञानयोग which is the आत्मचिन्तनरूप after  
-teaching आत्मयाथात्म्यज्ञान? The answer is that ज्ञानयोग can be started only  
-through कर्मयोग and hence first karmayoga is taught. Later the fruits of  
-karmayoga which is jn~Anayoga is taught in ‘प्रजहाति यदा कामान्’ (2-55) etc.  
-वक्तुम् – Means whatever is applicable here is being explained as the  
-
-prime aspect.
-
-एषा  
-तेऽभिहिता  
-सांख्ये  
-बुद्धिर्योगे  
-त्विमां  
-शृणु  
-।  
-बुद्ध्या  
-युक्तो  
-यया  
-पाथ  
-पार्थ  
-कर्मबन्धं  
-प्रहास्यसि  
-॥ 39 ॥  
-पार्थ Hey Arjuna, सांख्ये with respect to Atmatatva एषा बुद्धि: this  
-jnaanopadesha ते अभिहिता has been told to you. यया बुद्ध्या युक्त: Having gained  
-which knowledge कर्मबन्धं प्रहास्यसि you will get rid of the bondage of samsara  
-caused by karma इमां योगे शृणु Listen to this बुद्धियोग in कर्मानुष्ठान as a means to  
-मोक्ष.  
-संख्या  
-बुद्धिः  
-, बुद्ध्यावधारणीयम्  
-आत्मतत्त्वं  
-सांख्यम्  
-। ज्ञातव्ये  
-आत्मतत्त्वे  
-तज्ज्ञानाय  
-या  
-बुद्धिः  
-अभिधेया  
-'न त्वेवाहम्  
-' (गीता  
-2।12) इत्यारभ्य  
-'तस्मात्  
-सर्वाणि  
-भूतानि  
-' (गीता  
-2।30) इत्यन्तेन  
-, सा  
-एषा  
-अभिहिता  
-।आत्मज्ञानपूर्वकमोक्षसाधनभूतकर्मानुष्ठाने  
-यो  
-बुद्धियोगो  
-वक्तव्य  
-ः  
-, स इह  
-योगशब्देन  
-उच्यते  
-'दूरेण  
-वरंह्य  
-वरं कम  
-कर्म  
-बुद्धियोगात्  
-
-'
-
-(गीता  
-2।49) इति  
-हि  
-वक्ष्यते  
-। तत्रतत्रतत्रतत्र योगे  
-या  
-बुद्धिः  
-वक्तव्य  
-ा  
-ताम्  
-इमाम्  
-अभिधीयमानां  
-शृणु  
-यया  
-बुद्ध्या  
-युक्तः  
-कर्मबन्धं  
-प्रहास्यसि  
-। कर्मणा  
-बन्धः  
-, संसारबन्ध  
-इत्यर्थः  
-। 39 ।  
-After teaching आत्मस्वरूप, कर्मयोगप्रकार is being taught. Here सांख्य means  
-आत्मतत्त्वज्ञान. योग is कर्मानुष्ठानप्रकार. How one should do कर्मानुष्ठान, with what kind  
-
-of jn~Ana etc is being taught. Whatever karma is to be done, how
-
-should one do, is being taught. This applies to all. आत्मज्जानपूर्वक,  
-
-Page 30 of 57
-
-[[P31]] भगवदाराधनरूप, etc. It has to be done with the thinking that I am not  
-
-connected to it in my svarupa.
-
-If one is all the time thinking (अभ्यास) it will be possible to get such  
-a state of mind. That अनुष्ठानप्रकार is being started here. Till now ज्ञान was  
-taught, now कर्मानुष्ठानप्रकार.  
-सांख्ये – means the आत्मस्वरूप which is to be known firmly by बुद्धि. संख्या means  
-बुद्धि. That which is to be known by बुद्धि is सांख्य. That आत्मतत्व which has to  
-be grasped firmly by the mind is सांख्यम्.  
-नित्यात्मासङ्गकर्मेहागोचरा सांख्ययोगधी: । द्वितीये स्थितधीलक्षा प्रोक्ता तन्मोहशान्तये ॥  
-Here also Alavandar says सांख्यधी: बुद्ध्या अवधारणीयमात्मतत्वं सांख्यम्, तद्विषयबुद्धि:  
-सांख्यधी: । For Arjuna’s देहात्मादिभ्रमनिवृत्ति – तन्मोहशान्तये.  
-So here it is made clear by this Bhashya that सांख्य and योग do not mean  
-सांख्यदर्शन and योगदर्शन which are वेदविरुद्धमतs. Also, it does not mean ज्ञानयोग as  
-will be told later in chapter 3, sloka ‘ज्ञानयोगेन सांख्यानाम्’ etc. निघण्टु  
-states ‘बुद्धि: मति: मेधा संख्या’ are all paryaayapadas. Also, सांख्य शब्द can be  
-used with respect to जीवात्म also as told in मन्त्रिकोपनिषत् – ‘पुरुषं निर्गुणं  
-सांख्यमथर्वशिरसो विदु:’ । This is explained in Uttamur Viraraghavacharya’s  
-
-commentary.
-
-ज्ञातव्ये  
-आत्मतत्त्वे  
-– The एकवचन implies जाति and hence it is commented as आत्मतत्वे.  
-तज्ज्ञानाय  
-या  
-बुद्धिः  
-अभिधेया  
-– Shows that आत्मतत्वनिर्णय is the immediate fruit. While  
-doing such as निर्णय (Conclusion of nature of atman) there will be  
-वाक्ययुक्तिs, परामर्शा etc done in the mind. Such a बुद्धि is told as बुद्धि here.  
-Or, बुद्धि may also mean what is concluded from शास्त्र and तत्ज्ञानाय applies to  
-साक्षात्कार etc.  
-'न त्वेवाहम्  
-' (गीता  
-2।12) इत्यारभ्य  
-'तस्मात्  
-सर्वाणि  
-भूतानि  
-' (गीता  
-2।30) इत्यन्तेन  
-, सा  
-एषा  
-अभिहिता  
-
-– This
-
-part of the teaching contains आत्मतत्वोपदेश. After that teachings about  
-धर्माधर्म, अस्थानस्नेह etc. are present.  
-आत्मज्ञानपूर्वकमोक्षसाधनभूतकर्मानुष्ठाने  
-यो  
-बुद्धियोगो  
-वक्तव्य  
-ः  
-, स इह  
-योगशब्देन  
-उच्यते  
-। 'दूरेण  
-वरंह्य  
-वरं कम  
-कर्म  
-बुद्धियोगात्  
-
-'
-
-(गीता  
-2।49) इति  
-हि  
-वक्ष्यते  
-– इह means in this chapter through the slokas ‘दूरेण’  
-etc. where ‘बुद्धौ शरणमन्विच्छ’ - बुद्धियोग is told specifically. According to  
-the प्रकरण here, योगशब्द means आत्मज्ञानपूर्वकमोक्षसाधनभूतकर्मानुष्ठाने यो बुद्धियोगो वक्तव्य  
-
-: – While doing karma, thinking that ‘atman is of this nature’ and do the karma which is the means to moksha.
-
-Page 31 of 57
-
-[[P32]] तत्रतत्रतत्रतत्र योगे  
-या  
-बुद्धिः  
-वक्तव्य  
-ा  
-ताम्  
-इमाम्  
-अभिधीयमानां  
-शृणु  
-– Listen to that nature of बुद्धि which  
-will generate the knowledge about how to do अनुष्ठान. By this it is clear  
-that even कर्मयोगशब्द here is बुद्धिविशेषयोगमूल.  
-यया  
-बुद्ध्या  
-युक्तः  
-कर्मबन्धं  
-प्रहास्यसि  
-। कर्मणा  
-बन्धः  
-, संसारबन्ध  
-इत्यर्थः  
-।- Here कर्मबन्ध is meaning कर्मणा  
-बन्ध: - the bondage which has come from karma. And, the word बन्ध means  
-संसारबन्ध. So any karma will not cause बन्ध because he is going to teach  
-him to do कर्म only. Hence संसारबन्ध is the meaning – that which binds one  
-to संसार is to be got rid of.  
-If a karma is done with a बुद्धि as will be taught, it will become कर्मयोग  
-and does not bind one to संसार but becomes a means to get rid of संसार.  
-If karma is done simply, it will become कर्म and bind one to संसार.  
-So after ज्ञान, अनुष्ठानप्रकार was told. शास्त्रविषय has two विभागs – ज्ञान, अनुष्ठान. So  
-
-anushhthana is to be done with specific jn~Ana.
-
-And, साधन is of two types – परंपरया साधन, साक्षात् साधन – भक्तियोग/प्रपत्ति are  
-साक्षात्साधनs, कर्मयोग, ज्ञानयोग are परंपरयासाधनs as they lead one to भक्तियोग. So  
-संसारबन्ध will go means परंपरया – after finally performing भक्तियोग.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

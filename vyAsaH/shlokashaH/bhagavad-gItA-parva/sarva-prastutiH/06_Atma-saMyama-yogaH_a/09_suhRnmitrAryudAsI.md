@@ -73,6 +73,19 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 
 जन्मतः सम्बन्धिनो बन्धव इत्य् एतावन्-मात्रस्य दुर्योधनादिष्व् अतिव्याप्तेर् **जन्मत एव हितैषिणो बन्धव** इत्य् उक्तम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सुहृत् A well wisher, मित्रं friend of same age अरिः enemy उदासीनः one who is indifferent मध्यस्थः one who is by birth indifferent द्वेष्यः one who by birth wishes bad things बन्धुषु and in relatives who are by birth well wishers साधुष्वपि the righteous पापेषु च and also in respect of sinners समबुद्धिः विशिष्यते one who has equal mental disposal is exceptionally suited for practicing Yoga. वयोविशेषानङ्गीकारेण स्वहितैषिणः सुहृदः, सवयसो हितैषिणो मित्राणि, अरयो निमित्ततःअनर्थेच्छवः, उभयहेत्वभावाद् उभयरहिता उदासीनाः, जन्मत एव उभयरहिता मध्यस्थाः, जन्मत एव अनिष्टेच्छवो द्वेष्याः, जन्मत एव हितैषिणो बान्धवाः,:,:, साधवो धर्मशीलाः, पापाः पापशीलाः, आत्मैकप्रयोजनतया सुहृन्मित्रादिभिः प्रयोजनाभावाद् विरोधाभावाच्च तेषु समबुद्धिः योगार्हत्वे विशिष्यते ।
+
+सुहृत् are those who are well wishers regardless of difference of age, friends are well wishers and of same age, enemies are those who for some reason wish ill, the indifferent are those who are devoid of both friendship and illfeeling due dship and illfeeling due to absence of cause for both, madhyasthas are those who by birth are devoid of friendship and ill feeling, the hateful are those who by birth wish ill, बान्धवाः are those who are well wishers by birth, sadhus are those who are virtuous, the: are those who are well wishers by birth, sadhus are those who are virtuous, the sinful are those given to sin. Being only interested in Self realization and for that reason not se given to sin. Being only interested in Self realization and for that reason not finding any gain from friends and others and no opposition from enemies and so on, one who has समबुद्धि - equal mental disposition towards all of them is exceptionally fit among those eligible for the practice of attaining the vision of Self.
+
+What was told previously as समलोष्टाश्मकाञ्चनः - with respect to inert materials is being told in respect of living beings or चेतनs. That is indicated in Bhashya as तथा च. The greatness of समदर्शित्व is highlighted here. वयोविशेषानङ्गीकारेण स्वहितैषिणः सुहृदः, सवयसो हितैषिणो मित्राणि, अरयो निमित्ततःअनर्थेच्छवः, उभयहेत्वभावाद् उभयरहिता उदासीनाः, जन्मत एव उभयरहिता मध्यस्थाः, जन्मत एव अनिष्टेच्छवो द्वेष्याः, जन्मत एव हितैषिणो बान्धवाः, साधवो धर्मशीलाः, पापाः पापशीलाः, आत्मैकप्रयोजनतया सुहृन्मित्रादिभिः प्रयोजनाभावाद् विरोधाभावाच्च तेषु समबुद्धिः योगार्हत्वे विशिष्यते ।  
+The words सुहृत्, मित्र, बन्धु and अरि, द्वेष्य as well as उदासीन, मध्यस्थ have been commented in such a way that there is no पुनरुक्ति or repetition.
+
+The gist is that since for a Yogi who is only interested in attaining vision of Self, there is no particular gain by all these people towards that and there is no loss or opposition as well and so a Yogi has समबुद्धि towards all of them, meaning he treats them equally. There may be a doubt here – साधुष्वपि च पापेषु – how can one treat these two as equal? One should aspire for साधुसङ्ग – the company of the wise because it helps to enrich knowledge. For this answer is – the Yogi told here is not in that stage. He is one who has heard shastras and has done his duties and is in a state where he is very fit for attaining the vision of the Self. For such a Yogi, there is no gain or loss from even the virtuous or sinners. For him a calm isolated place etc. are needed. So he has equal disposition towards all of them too is the bhava. The state where one is fit for Yoga was told earlier also. What is told here is about a Yogi who is in a much more advanced state which is indicated as विशिष्यते.
+
+</details>
 </details>
 
 **साधवो** धर्म-शीलाः,  
@@ -148,143 +161,6 @@ Sādhu = the virtuous man, or he who always walks in the path of rectitude.
 Pāpa(ḥ) = the vile or the wicked man who walks the path of iniquity.
 
 The Yuktaḥ is the man, who has ceased from all relationship with the world, i. e., who has to gain nothing from friends, foes, etc., And therefore he has an equal eye on all. In his case, all opposition or inimicality is absent. Such a person is competent to engage in meditative practice.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P15]] Sloka 9
-
-तथा  
-तथा च -  
-सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु  
-सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु ।  
-साधुष्व  
-साधुष्वपि  
-पि  
-पि च पापेषु  
-पापेषु  
-पापेषु समबुद्धिर्विशिष्यते  
-समबुद्धिर्विशिष्यते  
-समबुद्धिर्विशिष्यते ।।।।।।।। 9 ॥  
-9 ॥  
-सुहृत् A well wisher, मित्रं friend of same age अरि: enemy उदासीन: one who is indifferent मध्यस्थ: one  
-who is by birth indifferent द्वेष्य: one who by birth wishes bad things बन्धुषु and in relatives who are  
-by birth well wishers साधुष्वपि the righteous पापेषु च and also in respect of sinners समबुद्धि:  
-विशिष्यते one who has equal mental disposal is exceptionally suited for practicing Yoga.  
-वयोविशेषानङ्गीकारेण  
-वयोविशेषानङ्गीकारेण स्वहितैषिणःस्  
-वहितैषिणःस्  
-वहितैषिणः सुहृदः  
-सुहृदः  
-सुहृदः, , , , सवयसो  
-सवयसो  
-सवयसो हितैषिणो  
-हितैषिणो  
-हितैषिणो मित्राणि  
-मित्राणि  
-मित्राणि, , , , अरयो  
-अरयो  
-अरयो निमित्ततः  
-निमित्ततः  
-निमित्ततःअनर्थेच्छवः  
-अनर्थेच्छवः  
-अनर्थेच्छवः, , , , उभयहेत्वभावाद्  
-उभयहेत्वभावाद्  
-उभयरहिता  
-उभयरहिता उदासीनाः  
-उदासीनाः  
-उदासीनाः, , , , जन्मत  
-जन्मत  
-जन्मत एव  
-एव  
-एव उभयरहिता  
-उभयरहिता  
-उभयरहिता मध्यस्थाः  
-मध्यस्थाः  
-मध्यस्थाः, , , , जन्मत  
-जन्मत  
-जन्मत एव  
-एव  
-एव अनिष्टेच्छवो  
-अनिष्टेच्छवो  
-अनिष्टेच्छवो द्वेष्याः  
-द्वेष्याः  
-द्वेष्याः, , , , जन्मत  
-जन्मत  
-जन्मत एव  
-एव  
-एव हितैषिणो  
-हितैषिणो  
-बान्धवा  
-बान्धवा:,  
-
-:,
-
-:, साधवो  
-साधवो  
-साधवो धर्मशीलाः  
-धर्मशीलाः  
-धर्मशीलाः, , , , पापाः  
-पापाः  
-पापाः पापशीलाः  
-पापशीलाः  
-पापशीलाः, , , , आत्मैकप्रयोजनतया  
-आत्मैकप्रयोजनतया  
-आत्मैकप्रयोजनतया सुहृन्मित्रादिभिः  
-सुहृन्मित्रादिभिः  
-सुहृन्मित्रादिभिः प्रयोजनाभावाद्  
-प्रयोजनाभावाद्  
-प्रयोजनाभावाद् विरोधाभावाच्च  
-विरोधाभावाच्च  
-तेषु  
-तेषु समबुद्धिः  
-समबुद्धिः  
-समबुद्धिः योगार्ह  
-योगार्ह  
-योगार्हत्वे  
-त्वे  
-त्वे विशिष्यते  
-विशिष्यते  
-विशिष्यते ।  
-
-Page 15 of 78
-
-[[P16]] सुहृत्  
-सुहृत् are those who are well wishers regardless of difference of age, friends are well wishers and  
-
-are those who are well wishers regardless of difference of age, friends are well wishers and of same age, enemies are those who for some reason wish ill, the indifferent are those who are devoid of both frie devoid of both friendship and illfeeling due dship and illfeeling due dship and illfeeling due to absence of cause for both, madhyasthas are to absence of cause for both, madhyasthas are those who by birth are devoid of friendship and ill those who by birth are devoid of friendship and ill feeling, the hateful are those who by birth feeling, the hateful are those who by birth wish ill,
-
-wish ill, बान्धवा  
-बान्धवा  
-बान्धवा: are those who are well wishers by birth, sadhus are those who are virtuous, the  
-
-: are those who are well wishers by birth, sadhus are those who are virtuous, the sinful are tho sinful are those given to sin. Being only interested in Self realization and for that reason not se given to sin. Being only interested in Self realization and for that reason not finding any gain from friends and others and no opposition from enemies and so on, one who has
-
-has समबुद्धि  
-समबुद्धि  
-समबुद्धि - equal mental disposition towards all of them is exceptionally fit a  
-
-equal mental disposition towards all of them is exceptionally fit a equal mental disposition towards all of them is exceptionally fit among those mong those eligible for the practice of attaining the vision of Self.
-
-What was told previously as समलोष्टाश्मकाञ्चन: - with respect to inert materials is being told in  
-respect of living beings or चेतनs. That is indicated in Bhashya as तथा च. The greatness of  
-समदर्शित्व is highlighted here.  
-वयोविशेषानङ्गीकारेण स्वहितैषिणः सुहृदः, सवयसो हितैषिणो मित्राणि, अरयो निमित्ततःअनर्थेच्छवः, उभयहेत्वभावाद्  
-उभयरहिता उदासीनाः, जन्मत एव उभयरहिता मध्यस्थाः, जन्मत एव अनिष्टेच्छवो द्वेष्याः, जन्मत एव हितैषिणो  
-बान्धवा:, साधवो धर्मशीलाः, पापाः पापशीलाः, आत्मैकप्रयोजनतया सुहृन्मित्रादिभिः प्रयोजनाभावाद् विरोधाभावाच्च  
-तेषु समबुद्धिः योगार्हत्वे विशिष्यते ।  
-The words सुहृत्, मित्र, बन्धु and अरि, द्वेष्य as well as उदासीन, मध्यस्थ have been commented in such  
-a way that there is no पुनरुक्ति or repetition.  
-
-The gist is that since for a Yogi who is only interested in attaining vision of Self, there is no particular gain by all these people towards that and there is no loss or opposition as well and so
-
-a Yogi has समबुद्धि towards all of them, meaning he treats them equally.  
-There may be a doubt here – साधुष्वपि च पापेषु – how can one treat these two as equal? One  
-should aspire for साधुसङ्ग – the company of the wise because it helps to enrich knowledge. For  
-
-this answer is – the Yogi told here is not in that stage. He is one who has heard shastras and has done his duties and is in a state where he is very fit for attaining the vision of the Self. For such a Yogi, there is no gain or loss from even the virtuous or sinners. For him a calm isolated place etc. are needed. So he has equal disposition towards all of them too is the bhava. The Page 16 of 78 [[P17]] state where one is fit for Yoga was told earlier also. What is told here is about a Yogi who is in a
-
-much more advanced state which is indicated as विशिष्यते.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

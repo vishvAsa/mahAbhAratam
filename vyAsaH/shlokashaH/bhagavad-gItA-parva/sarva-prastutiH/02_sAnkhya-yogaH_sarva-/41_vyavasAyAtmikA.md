@@ -135,6 +135,31 @@ because here only this much knowledge of the self is sufficient - 'the self (as 
 आत्म-स्वरूप-याथात्म्यं चात्र  
 नित्यत्व-स्वयम्प्रकाशत्वानन्दत्व-भगवत्-प्रकारत्व-स्वाभाविकापहत-पाप्मत्वादि-रूपम् अभिप्रेतम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+037 काम्यकर्मविषयाया बुद्धेः मोक्षसाधनभूतकर्मविषयां बुद्धि विशिनि विशिनष्टि
+
+– By telling the greatness of karmayoga, the distinction of such karmayoga from other karmas was told. Now the mindset which is pertaining to such karmayoga is told as different from काम्यकर्मविषयबुद्धि in respect of हेतु and फल. वसायात्मिकाव्यवसायात्मिका बुद्धिः एकेह कुरुनन्दन ।  
+बहुशाखा नन्ताश्चह्य नन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥ 41 ॥  
+कुरुनन्दन Hey Arjuna इह in this निष्कामकर्मानुष्ठान doing of karma without desire in the fruits
+
+वसायात्मिका बुद्धिः the mind with firm knowledge of आत्मस्वरूप, nature of self एका हि is one only? अ वसायिनाम् For those who do not have a firm understanding of the nature of self बुद्धयः their mind is बहुशाखाः of different types (established in various other fruits) अनन्ताः and is innumerable.
+
+'
+
+- इह – एका इह in mula sloka is commented upon as शास्त्रीये सर्वस्मिन् कर्मणि – शस्त्रीय karma is different from लौकिककर्म which is not वेदविहित and which gives different fruits. OR, to make it clear that it is not just युद्ध and such karmas but all नित्य, नैमित्तिक, काम्य etc. मुमुक्षुणा अनुष्ठेये कर्मणि बुद्धिः वसायात्मिकाव्यवसायात्मिका बुद्धिः
+- For different karmas, the बुद्धि also should be different as विषयs are different. How can it be said एका – Based on the प्रकरण it is that which is meant for a मुमुक्षु – one who is desirous of getting मोक्ष. So the goal of every karma is only मोक्ष. So that kind of बुद्धि is एका. वसायोव्यवसायो नि यः निश्च वसाय does not mean firmness in action but it is mental decision – नि य. सा हि बुद्धिः आत्मयाथात्म्यनिश्चय -पूर्विका – That नि यात्मक बुद्धि is with the knowledge of the real nature of the atman.
+
+– If
+
+वसायात्मिका is such then what is अ वसायात्मिका is told now – it is काम्यकर्मविषया – that which is done for gaining specific fruits such as पशु, पुत्र, धन, आयुस् etc. काम्यकर्म means कामनया अधिक्रियते, कामेनाधिकारो यत्र इति कामाधिकारः काम्यकर्म. अधिकारित्व – मदभिलषित-साधनत्वात्-मदर्थं इदं कर्म इत्यभिमानः ।
+
+– If one has to engage in काम्यकर्म, one should know that there is an atman different from body because the fruits such as स्वर्ग etc are to be enjoyed in another world in another birth. So so it is not just that atman is different from body but also that atma is स्थिर should be known in order to take
+
+another body. That alone is enough and not आत्मस्वरूपयाथात्म्यनिश्चय – the real nature of atma svarupa which is नित्यत्व, स्वयंप्रकाशत्व, आनन्दत्व, भगवत्प्रकारत्व, वाभाविक-अपहतपाप्मत्व – all these aspects. In कामाधिकार, one need not know all these.
+
+</details>
 </details>
 
 स्वरूप-याथात्म्यानिश्चये ऽपि स्वर्गादि-फलार्थित्व--तत्-साधनानुष्ठान--तत्-फलानुभवानां सम्भवाद् अविरोधाच् च।  
@@ -200,6 +225,20 @@ For, even if there is no such knowledge, desires for heaven etc., can arise, the
 कथं च स्वरूपाविर्भाव-लक्षण-फलानुभवः स्व-निश्चय-शून्यस्य स्यात्? -- इति युक्ति-विरोधः।  
 चोदयन्ति च शास्त्राणि मोक्षस्य सर्व-विधोपकारकतया आत्म-तत्त्व-ज्ञानम्।  
 अतस् तद्-अभावे शास्त्र-विरोधः स्याद् इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+वरूपयाथात्म्यानिश्चयेस्ये अपि स्वर्गादिफलार्थित्वतत्साधनानुष्ठानतत्फलानुभवानां संभवाद् अविरोधाच्च – मुमुक्षुत्व is extremely difficult to get. Even if one does not have स्वरूपयाथात्म्यनिश्चय one can desire for स्वर्ग and such phalas. Not only interest in such fruits, one can also have interest in means to attain those fruits and would want to enjoy them too. And, it is not शास्त्रविरुद्ध because those karmas are also vaidika karmas only.
+
+Here an objection may arise – With respect to स्वर्ग and अपवर्ग – that are both to be enjoyed after this life – how can one need only knowledge that atman exists while the other needs complete knowledge of real nature of the atman?
+
+For a कामाधिकारि – He knows that स्वर्ग is a place without any दुःख from प्रमाणs and that is enough to desire such a world. The साधनानुष्ठान also can happen because he has body etc and knows he exists (आत्मास्तित्वज्ञान is there) and so just like a farmer who puts effort to grow paddy etc. he will also engage in those means. He also knows that if the means is executed without defects, the fruits would definitely come just like what we see in this world and so he would not need आत्मयाथात्म्यनिश्चयात्मकज्ञान – to enjoy those fruits. All these are summarized by संभवात् in bhashya. Also, there is no विधि that ‘आत्मानं तत्वतो जानीयात्’ just like ‘व्रीहीन् प्रोक्षति’. Vidhi exists for प्रोक्षण but not for आत्मयाथात्म्यज्ञान for a याग. What is ordained in वेदान्तs – उपनिषत्s is for gaining अतिशयितफल – मोक्ष and that is not शेष to कर्म and this is established in श्रीभाष्य etc. Even for those who do not know आत्मतत्व, स्वर्ग and other fruits are told as ‘प्लवा ते अदृढा यज्ञरूपाः अष्टादशोक्तमवरं येषु कर्म । एतत् श्रेयो येऽभिनन्दन्ति मूढाः’ (मु.उ.1-2- 7) etc.
+
+Even here ‘यामिमां पुष्पितां वाचं प्रवदन्ति अविपि तः’ is told. Also, for those who do not do upasane - स्वर्ग and others through धूममार्ग is told in upanishats. All these are summarized by Bhashyakarar as अविरोधाच्च. There is no
+
+शास्त्रविरोध.
+
 </details>
 </details>
 
@@ -317,6 +356,25 @@ In rituals like Darsapurnamasa (new moon and full moon sacrifice), even though a
 मोक्ष-शास्त्रे तु सर्वायुः-प्राप्त्यादिकम् अपि साधनानुष्ठानाद्य्-अर्थत्वेन मोक्षोपयोगितया  
 तद्-एक-फलान्तर्-भूतम् इत्य् उक्तम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+–
+
+He becomes शुद्धयाजि. For a मुमुक्षु कर्मयोग, for one who is not a मुमुक्षु, mere कर्म. कर्मयोग does not bind, helps one to get rid of samsara, while mere कर्म binds one to samsara.
+
+‘सर्वमायुरेति । ज्योग्जीवति । नास्य अब्रह्मवित् कुले भवति ।‘ यथा एकफलसाधनतया आग्नेयादीनां षण्णां सेतिकत ताकानाम् सेतिकर्तव्य एकशास्त्रार्थतया तद्विषया बुद्धिः एका, तद्वत् इत्यर्थः
+
+–
+
+आग्नेय, अग्नीषोमीय, उपांशुयाज, ऐन्द्र (2 yagas), ऐन्द्राग्नि – these are six आग्नेयाs. । अ वसायिनां अव्य तु स्वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानां बुद्धयः फलानन्त्याद् अनन्ताः, तत्रापि बहुशाखाः । एकस्मै फलाय चोदिते अपि दर्शपूर्णमासादौ कर्मणि 'आयुराशास्ते सुप्रजास्त्वमाशास्ते ' इत्याद्यवगतावान्तरफलभेदेन बहुशाखत्वं च विद्यते । अतः अ वसा अव्यवसायिनां यिनां बुद्धयः अनन्ता बहुशाखाश्च ।  
+It is said - आशापाशशतैर्बद्धाः, तृष्णा हि सर्वपापिष्ठा नित्योद्वेगकरी स्मृता, ये आशायाः दासाः ते दासाः सर्वलोकस्य । येशाम् आशा दासी तस्य दासायते लोकाः ॥
+
+But for a मुमुक्षु everything, every act should be directed towards a single fruit – moksha.
+
+It is extremely difficult to get मुमुक्षुत्व. निर्वेद has to come for मुमुक्षुत्व – It is said ‘परीक्ष्यलोकान् कर्मचितान् ब्राह्मणो निर्वेदमायात् । नास्ति अकृतः कृतेन । कृतेन कर्मणा अकृतः परमात्मा नास्ति‘. Shankaracharya says three things are very दुर्लभ – मनुष्यत्वं, मुमुक्षुत्वं, महापुरुषसंश्रयः. एतद् उक्तं भवति – एतदुक्तं भवति - संगृहीतस्य विस्तारः संग्रहो विस्तृतस्य च एतदुक्तं भवतिना ।
+
+</details>
 </details>
 
 अतो ऽव्यवसायिनां बुद्धयो ऽनन्ता बहुशाखाश् च।  
@@ -333,6 +391,12 @@ Therefore the Buddhi of irresolute ones has many branches and are endless.
 वैषम्य-द्वयोपपत्ति-स्थैर्याभिप्रायेण निगमयति -- **अत** इति।  
 प्रधानावान्तर-फल-भेदाद् इत्य् अर्थः।  
 आकाङ्क्षा-क्रमेणान्वय-प्रदर्शनाय **अनन्ता बहुशाखा** इति व्युत्क्रमेण व्याख्यातम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 41
+
 </details>
 </details>
 
@@ -393,6 +457,16 @@ The purport is: In performing obligatory and occasional rituals, all fruits, pri
 प्रयाजादिवद् इतिकर्तव्यता-स्थानीयैकैक-कर्मानुष्ठाने ऽपि  
 देशादि-वैगुण्य-कृतोत्तराननुष्ठान-परम् इति च दर्शितम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+For a मुमुक्षु even अवान्तरफलs will be only to aid in उपासना – what is told in छान्दोग्य – सर्वमायुरेति, ज्योग्जीवति etc are all only for the purposes of उपासना and not for any other purpose and it is अन्तर्भूत in the main मोक्षफल. एतद् उक्तं भवति – एतदुक्तं भवति - संगृहीतस्य विस्तारः संग्रहो विस्तृतस्य च एतदुक्तं भवतिना ।  
+नित्येषु नैमित्तिकेषु कर्मसु प्रधानफलानि अवान्तरफलानि च यानि श्रूयमाणानि तानि सर्वाणि परित्यज्य मोक्षैकफलतया सर्वाणि कर्माणि एकशास्त्रार्थतया अनुष्ठेयानि
+- Even in नित्य and नैमित्तिक karmas, whatever main and secondary fruits are mentioned, one should not desire for any of them, one should reject all of them and all the कर्मs should be done as having एकशास्त्रार्थ. That is विनियोगपृथक्त्व is told in purva mimamsa. A karma can be done with specific purpose/fruit in mind. Different people do those कर्मs for various purposes and so विनियोगभेद exists and so भिन्नफलत्व and भिन्नशास्त्रार्थत्व exists. While a मुमुक्षु has only one purpose in mind. So विनियोगभेद does not exist for all karmas and so फलैक्य, शास्त्रार्थैक्य is present. This can also be seen in ज्योतिष्टोम which can be done as नित्यकर्म or काम्यकर्म and so विनियोगपृथक्त्व exists. काम्यानि च स्ववर्णाश्रमोचितानि तत्तत्फलानि परित्यज्य मोक्षसाधनतया नित्यनैमित्तिकैः एकीकृत्य यथाबलम् अनुष्ठेयानि इति – Even काम्यकर्मs are those which are ordained for one’s station in life – स्ववर्णाश्रमोचितानि – those कर्मs can be done only by those अधिकारिs whatever be the fruit. The important thing to note here is that if one does for मोक्षैकफल can one do any कर्म even if it is not ordained for one’s
+
+वर्ण and आश्रम? Answer is no. For whatever fruits, only ordained कर्मs can be done. That is clearly stated in Bhashya as ‘स्ववर्णाश्रमोचितानि’. So a मुमुक्षु can also do काम्यकर्म it is not toally barred for him because they are also told in Vedas. But he should do it just like नित्य-नैमित्तिक कर्मs – in the same way - as मोक्षसाधन. That is told as नित्यनैमित्तिकैः एकीकृत्य. यथाबलम् – Shastra will tell only what is possible to do. As told in Manusmruti – ‘तद्धि कुर्वन् यथाशक्ति प्राप्नोति परमां गतिम्’. So From this an important observation is that when a मुमुक्षु does काम्यकर्म which is ordained for his वर्ण and आश्रम as मोक्षसाधन only, then even if there are some defects in what he does, there is no दोष.
+
+</details>
 </details>
 </details>
 
@@ -433,600 +507,6 @@ As for fructiferous rites (kāmya,) even those shall be performed, in the manner
 [^gov_2_41_7]: Cp. Īṣa. Up°. 2:—‘Kurvanneve-ha karmāṇi &c.’
 
 The engagers in fruit-breeding rites (i. e., hungering for fruits thereof) are now condemned :—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P34]] Sloka 41
-
-037 काम्यकर्मविषयाया  
-बुद्धेः  
-मोक्षसाधनभूतकर्मविषयां  
-बुद्धि  
-विशिनि  
-विशिनष्टि  
-
-– By telling the greatness of karmayoga, the distinction of such karmayoga from other karmas was told. Now the mindset which is
-
-pertaining to such karmayoga is told as different from काम्यकर्मविषयबुद्धि in  
-respect of हेतु and फल.  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धि  
-: एकेह  
-कुरुनन्दन  
-।  
-बहुशाखा  
-नन्ताश्चह्य  
-नन्ताश्च  
-बुद्धयोऽव्य  
-वसायिनाम्  
-॥ 41 ॥  
-कुरुनन्दन Hey Arjuna इह in this निष्कामकर्मानुष्ठान doing of karma without desire  
-
-in the fruits
-
-वसायात्मिका बुद्धि: the mind with firm knowledge of आत्मस्वरूप,  
-nature of self एका हि is one only ? अ  
-वसायिनाम् For those who do not have  
-a firm understanding of the nature of self बुद्धय: their mind is बहुशाखा:  
-of different types (established in various other fruits) अनन्ता: and is  
-
-innumerable.
-
-इह  
-शास्त्रीये  
-सर्वस्मिन्  
-कर्मणि  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-एका  
-। मुमुक्षुणा  
-अनुष्ठेये  
-कर्मणि  
-बुद्धिः  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-।  
-वसायोव्य  
-वसायो नि  
-यः  
-निश्च  
-, सा  
-हि  
-बुद्धिः  
-आत्मयाथात्म्यनिश्च  
-य  
--पूर्विका  
-। काम्यकर्मविषया  
-तुतुतुतु बुद्धिः  
-अ  
-वसायात्मिका  
-अव्य  
-। तत्रतत्रतत्रतत्र हि  
-कामाधिकारे  
-देहाद्  
-अतिरिक्तात्मास्तित्वमात्रम्  
-अपेक्षितम्  
-, न आत्मस्वरूपयाथात्म्यनिश्च  
-यः  
-, स्वरूपयाथात्म्यानिश्च  
-येस्  
-वरूपयाथात्म्यानिश्च  
-ये अपि  
-वर्गादिफलार्थित्वतत्साधनानुष्ठानतत्फलानुभवानांस्  
-वर्गादिफलार्थित्वतत्साधनानुष्ठानतत्फलानुभवानां संभवाद्  
-अविरोधाच्च  
-। सा  
-इयं  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-
-Page 34 of 57
-
-[[P35]] एकफलसाधन  
-एकफलसाधनवि  
-वि  
-विषयतया  
-षयतया  
-एका  
-। एकस्मै  
-मो  
-मोक्षाख्य  
-क्षाख्य  
-क्षाख्यफलाय  
-फलाय  
-हि  
-मुमुक्षोः  
-सर्वाणि  
-कर्माणि  
-विधीयन्ते  
-। अतः  
-शास्त्रार्थस्य  
-एकत्वात्  
-सर्वकर्मविषया  
-बुद्धिः  
-एका  
-एव  
-। यथा  
-एकफलसाधनतया  
-आग्नेयादीनां  
-षण्णां  
-सेतिकत  
-ताकानाम्  
-सेतिकर्तव्य  
-एकशास्त्रार्थतया  
-तद्विषया  
-बुद्धिः  
-एका  
-, तद्वत्  
-इत्यर्थः  
-। अ  
-वसायिनां  
-अव्य  
-तुतुतुतु स्वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानांस्  
-वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानांस्  
-वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानां बुद्धयः  
-फलानन्त्याद्  
-अनन्ताः  
-
-,
-
-तत्रापि  
-बहुशाखाः  
-। एकस्मै  
-फलाय  
-चोदिते  
-अपि  
-दर्शपूर्णमासादौ  
-कर्मणि  
-'आयुराशास्ते  
-सुप्रजास्त्वमाशास्ते  
-
-'
-
-इत्याद्यवगतावान्तरफलभेदेन  
-बहुशा  
-बहुशाखत्वं  
-त्वं  
-च विद्यते  
-। अतः  
-अ  
-वसायिनां  
-अव्य  
-बुद्धयः  
-अनन्ता  
-बहुशाखाश्च  
-।एतद्  
-उक्तं  
-भवति  
-नित्येषु  
-नैमित्तिकेषु  
-कर्मसु  
-प्रधानफलानि  
-अवान्तरफलानि  
-च यानि  
-श्रूयमाणानि  
-तानि  
-सर्वाणि  
-परित्यज्य  
-मोक्षैकफलतया  
-सर्वाणि  
-कर्माणि  
-एकशास्त्रार्थतया  
-अनुष्ठेयानि  
-। काम्यानि  
-च स्ववर्णाश्रमोचितानिस्  
-ववर्णाश्रमोचितानिस्  
-ववर्णाश्रमोचितानि तत्तत्फलानि  
-परित्यज्य  
-मोक्षसाधनतया  
-नित्यनैमित्तिकैः  
-एकीकृत्य  
-यथाबलम्  
-अनुष्ठेयानि  
-इति  
-। 41 ।  
-इह  
-शास्त्रीये  
-सर्वस्मिन्  
-कर्मणि  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-एका  
-- इह – एका इह in mula sloka is  
-commented upon as शास्त्रीये सर्वस्मिन् कर्मणि – शस्त्रीय karma is different from  
-लौकिककर्म which is not वेदविहित and which gives different fruits. OR, to  
-make it clear that it is not just युद्ध and such karmas but all नित्य,  
-नैमित्तिक, काम्य etc.  
-मुमुक्षुणा  
-अनुष्ठेये  
-कर्मणि  
-बुद्धिः  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-- For different karmas, the बुद्धि also  
-should be different as विषयs are different. How can it be said एका –  
-Based on the प्रकरण it is that which is meant for a मुमुक्षु – one who is  
-desirous of getting मोक्ष. So the goal of every karma is only मोक्ष. So  
-that kind of बुद्धि is एका.  
-वसायोव्य  
-वसायो नि  
-यः  
-निश्च  
-वसाय does not mean firmness in action but it is mental  
-decision – नि  
-य.  
-सा  
-हि  
-बुद्धिः  
-आत्मयाथात्म्यनिश्च  
-य  
--पूर्विका  
-– That नि  
-यात्मक बुद्धि is with the knowledge of the  
-
-real nature of the atman.
-
-काम्यकर्मविषया  
-तुतुतुतु बुद्धिः  
-अ  
-वसायात्मिका  
-अव्य  
-
-– If
-
-वसायात्मिका is such then what is  
-अ  
-वसायात्मिका is told now – it is काम्यकर्मविषया – that which is done for  
-gaining specific fruits such as पशु, पुत्र, धन, आयुस् etc.  
-काम्यकर्म means कामनया अधिक्रियते, कामेनाधिकारो यत्र इति कामाधिकार: काम्यकर्म.  
-अधिकारित्व – मदभिलषित-साधनत्वात्-मदर्थं इदं कर्म इत्यभिमान: ।  
-तत्रतत्रतत्रतत्र हि  
-कामाधिकारे  
-देहाद्  
-अतिरिक्तात्मास्तित्वमात्रम्  
-अपेक्षितम्  
-, न आत्मस्वरूपयाथात्म्यनिश्च  
-यः  
-
-– If one has to
-
-engage in काम्यकर्म, one should know that there is an atman different from  
-body because the fruits such as स्वर्ग etc are to be enjoyed in another  
-
-world in another birth. So so it is not just that atman is different
-
-from body but also that atma is स्थिर should be known in order to take  
-
-Page 35 of 57
-
-[[P36]] another body. That alone is enough and not आत्मस्वरूपयाथात्म्यनिश्च  
-य – the real  
-nature of atma svarupa which is नित्यत्व, स्वयंप्रकाशत्व, आनन्दत्व, भगवत्प्रकारत्व,  
-वाभाविक-अपहतपाप्मत्व – all these aspects. In कामाधिकार, one need not know  
-
-all these.
-
-वरूपयाथात्म्यानिश्च  
-येस्  
-ये अपि  
-स्वर्गादिफलार्थित्वतत्साधनानुष्ठानतत्फलानुभवानांस्  
-वर्गादिफलार्थित्वतत्साधनानुष्ठानतत्फलानुभवानांस्  
-वर्गादिफलार्थित्वतत्साधनानुष्ठानतत्फलानुभवानां संभवाद्  
-अविरोधाच्च  
-– मुमुक्षुत्व is  
-extremely difficult to get. Even if one does not have स्वरूपयाथात्म्यनिश्च  
-य  
-one can desire for स्वर्ग and such phalas. Not only interest in such  
-
-fruits, one can also have interest in means to attain those fruits and
-
-would want to enjoy them too. And, it is not शास्त्रविरुद्ध because those  
-
-karmas are also vaidika karmas only.
-
-Here an objection may arise – With respect to स्वर्ग and अपवर्ग – that are  
-
-both to be enjoyed after this life – how can one need only knowledge that atman exists while the other needs complete knowledge of real nature of the atman ?
-
-For a कामाधिकारि – He knows that स्वर्ग is a place without any दु:ख from  
-प्रमाणs and that is enough to desire such a world. The साधनानुष्ठान also can  
-happen because he has body etc and knows he exists (आत्मास्तित्वज्ञान is  
-
-there) and so just like a farmer who puts effort to grow paddy etc. he will also engage in those means. He also knows that if the means is executed without defects, the fruits would definitely come just like
-
-what we see in this world and so he would not need आत्मयाथात्म्यनिश्च  
-यात्मकज्ञान  
-– to enjoy those fruits. All these are summarized by संभवात् in bhashya.  
-Also, there is no विधि that ‘आत्मानं तत्वतो जानीयात्’ just like ‘व्रीहीन् प्रोक्षति’.  
-Vidhi exists for प्रोक्षण but not for आत्मयाथात्म्यज्ञान for a याग.  
-What is ordained in वेदान्तs – उपनिषत्s is for gaining अतिशयितफल – मोक्ष and  
-that is not शेष to कर्म and this is established in श्रीभाष्य etc.  
-Even for those who do not know आत्मतत्व, स्वर्ग and other fruits are told as  
-‘प्लवा  
-ते अदृढा यज्ञरूपा: अष्टादशोक्तमवरं येषु कर्म । एतत् श्रेयो येऽभिनन्दन्ति मूढा:’ (मु.उ.1-2-  
-
-7) etc.
-
-Even here ‘यामिमां पुष्पितां वाचं प्रवदन्ति अविपि  
-त:’ is told. Also, for those who  
-do not do upasane - स्वर्ग and others through धूममार्ग is told in upanishats.  
-All these are summarized by Bhashyakarar as अविरोधाच्च  
-
-. There is no
-
-शास्त्रविरोध.  
-
-Page 36 of 57
-
-[[P37]] While for मोक्षाधिकार – आत्मयाथात्म्यनिश्च  
-य is a must.  
-सा  
-इयं  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-एकफलसाधनविषयतया  
-एका  
-।  
-एकस्मै  
-मोक्षाख्यफलाय  
-हि  
-मुमुक्षोः  
-सर्वाणि  
-कर्माणि  
-विधीयन्ते  
-। अतः  
-शा  
-शास्त्रार्थस्य  
-स्त्रार्थस्य  
-एकत्वात्  
-सर्वकर्मविषया  
-बुद्धिः  
-एका  
-एव  
-
-–
-
-He becomes शुद्धयाजि. For a मुमुक्षु कर्मयोग, for one who is not a मुमुक्षु, mere कर्म.  
-कर्मयोग does not bind, helps one to get rid of samsara, while mere कर्म  
-
-binds one to samsara.
-
-‘सर्वमायुरेति । ज्योग्जीवति । नास्य अब्रह्मवित् कुले भवति ।‘  
-यथा  
-एकफलसाधनतया  
-आग्नेयादीनां  
-षण्णां  
-सेतिकत  
-ताकानाम्  
-सेतिकर्तव्य  
-एकशास्त्रार्थतया  
-तद्विषया  
-बुद्धिः  
-एका  
-, तद्वत्  
-इत्यर्थः  
-
-–
-
-आग्नेय, अग्नीषोमीय, उपांशुयाज, ऐन्द्र (2 yagas), ऐन्द्राग्नि – these are six आग्नेयाs.  
-। अ  
-वसायिनां  
-अव्य  
-तुतुतुतु स्वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानांस्  
-वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानांस्  
-वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानां बुद्धयः  
-फलानन्त्याद्  
-अनन्ताः  
-, तत्रापि  
-बहुशाखाः  
-। एकस्मै  
-फलाय  
-चोदिते  
-अपि  
-दर्शपूर्णमासादौ  
-कर्मणि  
-'आयुराशास्ते  
-सुप्रजास्त्वमाशास्ते  
-' इत्याद्यवगतावान्तरफलभेदेन  
-बहुशाखत्वं  
-च  
-विद्यते  
-। अतः  
-अ  
-वसा  
-अव्य  
-वसायिनां  
-यिनां  
-बुद्धयः  
-अनन्ता  
-बहुशाखाश्च  
-।  
-It is said - आशापाशशतैर्बद्धा:, तृष्णा हि सर्वपापिष्ठा नित्योद्वेगकरी स्मृता, ये आशाया: दासा: ते  
-दासा: सर्वलोकस्य । येशाम् आशा दासी तस्य दासायते लोका: ॥  
-But for a मुमुक्षु everything, every act should be directed towards a  
-
-single fruit – moksha.
-
-It is extremely difficult to get मुमुक्षुत्व. निर्वेद has to come for मुमुक्षुत्व – It  
-is said ‘परीक्ष्यलोकान् कर्मचितान् ब्राह्मणो निर्वेदमायात् । नास्ति अकृत: कृतेन । कृतेन कर्मणा अकृत:  
-परमात्मा नास्ति‘. Shankaracharya says three things are very दुर्लभ – मनुष्यत्वं,  
-मुमुक्षुत्वं, महापुरुषसंश्रय:.  
-एतद्  
-उक्तं  
-भवति  
-– एतदुक्तं भवति - संगृहीतस्य विस्तार: संग्रहो विस्तृतस्य च एतदुक्तं भवतिना ।  
-नित्येषु  
-नैमित्तिकेषु  
-कर्मसु  
-प्रधानफलानि  
-अवान्तरफलानि  
-च यानि  
-श्रूयमाणानि  
-तानि  
-सर्वाणि  
-परित्यज्य  
-मोक्षैकफलतया  
-सर्वाणि  
-कर्माणि  
-एकशास्त्रार्थतया  
-अनुष्ठेयानि  
-। काम्यानि  
-च स्ववर्णाश्रमोचितानिस्  
-ववर्णाश्रमोचितानिस्  
-ववर्णाश्रमोचितानि तत्तत्फलानि  
-परित्यज्य  
-मोक्षसाधनतया  
-नित्यनैमित्तिकैः  
-एकीकृत्य  
-यथाबलम्  
-अनुष्ठेयानि  
-इति  
-। 41 ।  
-
-Page 37 of 57 [[P38]] Sloka 41
-
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धि  
-: एकेह  
-कुरुनन्दन  
-।  
-बहुशाखा  
-नन्ताश्चह्य  
-नन्ताश्च  
-बुद्धयोऽव्य  
-वसायिनाम्  
-॥ 41 ॥  
-सा  
-इयं  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-एकफलसाधनविषयतया  
-एका  
-। एकस्मै  
-मोक्षाख्यफलाय  
-हि  
-मुमुक्षोः  
-सर्वाणि  
-कर्माणि  
-विधीयन्ते  
-। अतः  
-शास्त्रार्थस्य  
-एकत्वात्  
-सर्वकर्मविषया  
-बुद्धिः  
-एका  
-एव  
-। यथा  
-एकफलसाधनतया  
-आग्नेयादीनां  
-षण्णां  
-सेतिकत  
-ताकानाम्  
-सेतिकर्तव्य  
-एकशास्त्रार्थतया  
-तद्विषया  
-बुद्धिः  
-एका  
-, तद्वत्  
-इत्यर्थः  
-।  
-अ  
-वसायिनां  
-अव्य  
-तुतुतुतु स्वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानांस्  
-वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानांस्  
-वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानां बुद्धयः  
-फलानन्त्याद्  
-अनन्ताः  
-, तत्रापि  
-बहुशाखाः  
-। एकस्मै  
-फलाय  
-चोदिते  
-अपि  
-दर्शपूर्णमासादौ  
-कर्मणि  
-'आयुराशास्ते  
-सुप्रजास्त्वमाशास्ते  
-' इत्याद्यवगतावान्तरफलभेदेन  
-बहुशाखत्वं  
-च  
-विद्यते  
-। अतः  
-अ  
-वसायिनां  
-अव्य  
-बुद्धयः  
-अनन्ता  
-बहुशाखाश्च  
-।  
-For a मुमुक्षु even अवान्तरफलs will be only to aid in उपासना – what is told in  
-छान्दोग्य – सर्वमायुरेति, ज्योग्जीवति etc are all only for the purposes of उपासना  
-and not for any other purpose and it is अन्तर्भूत in the main मोक्षफल.  
-एतद्  
-उक्तं  
-भवति  
-– एतदुक्तं भवति - संगृहीतस्य विस्तार: संग्रहो विस्तृतस्य च एतदुक्तं भवतिना ।  
-नित्येषु  
-नैमित्तिकेषु  
-कर्मसु  
-प्रधानफलानि  
-अवान्तरफलानि  
-च यानि  
-श्रूयमाणानि  
-तानि  
-सर्वाणि  
-परित्यज्य  
-मोक्षैकफलतया  
-सर्वाणि  
-कर्माणि  
-एकशास्त्रार्थतया  
-अनुष्ठेयानि  
-- Even in नित्य and नैमित्तिक karmas, whatever main  
-
-and secondary fruits are mentioned, one should not desire for any of
-
-them, one should reject all of them and all the कर्मs should be done as  
-having एकशास्त्रार्थ. That is विनियोगपृथक्त्व is told in purva mimamsa. A karma  
-
-can be done with specific purpose/fruit in mind. Different people do
-
-those कर्मs for various purposes and so विनियोगभेद exists and so भिन्नफलत्व  
-and भिन्नशास्त्रार्थत्व exists. While a मुमुक्षु has only one purpose in mind. So  
-विनियोगभेद does not exist for all karmas and so फलैक्य, शास्त्रार्थैक्य is present.  
-This can also be seen in ज्योतिष्टोम which can be done as नित्यकर्म or काम्यकर्म  
-and so विनियोगपृथक्त्व exists.  
-काम्यानि  
-च स्ववर्णाश्रमोचितानिस्  
-ववर्णाश्रमोचितानिस्  
-ववर्णाश्रमोचितानि तत्तत्फलानि  
-परित्यज्य  
-मोक्षसाधनतया  
-नित्यनैमित्तिकैः  
-एकीकृत्य  
-यथाबलम्  
-अनुष्ठेयानि  
-इति  
-– Even काम्यकर्मs are those which are ordained for one’s station in  
-life – स्ववर्णाश्रमोचितानि – those कर्मs can be done only by those अधिकारिs  
-
-whatever be the fruit. The important thing to note here is that if one
-
-does for मोक्षैकफल can one do any कर्म even if it is not ordained for one’s  
-
-Page 38 of 57
-
-[[P39]] वर्ण and आश्रम ? Answer is no. For whatever fruits, only ordained कर्मs can  
-be done. That is clearly stated in Bhashya as ‘स्ववर्णाश्रमोचितानि’. So a मुमुक्षु  
-can also do काम्यकर्म it is not toally barred for him because they are  
-also told in Vedas. But he should do it just like नित्य-नैमित्तिक कर्मs – in  
-the same way - as मोक्षसाधन. That is told as नित्यनैमित्तिकै: एकीकृत्य.  
-यथाबलम् – Shastra will tell only what is possible to do. As told in  
-Manusmruti – ‘तद्धि कुर्वन् यथाशक्ति प्राप्नोति परमां गतिम्’. So From this an important  
-observation is that when a मुमुक्षु does काम्यकर्म which is ordained for his वर्ण  
-and आश्रम as मोक्षसाधन only, then even if there are some defects in what  
-he does, there is no दोष.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

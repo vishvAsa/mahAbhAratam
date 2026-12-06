@@ -40,6 +40,14 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 
 Those who are engaged in Karma Yoga by sustaining their bodies only by the ambrosia of sacrificial remains will go to the eternal Brahman. 'Go to Brahman' here means realise the self which has Brahman for Its soul.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+कुरुसत्तम Hey noble one of the Kuru clan, अयज्ञस्य for one who does not perform the Yajna of the form of nitya and naimittika karmas अयं लोकः नास्ति this world itself is not attainable. अन्यः कुतः where is the possibility of attaining the other Vaikuntha?
+
+अयज्ञस्य means for one who is not performing the nitya naimittika karmas along with the five Maha Yajnas, this world which is associated with Prakruti is not attainable. Meaning, the पुरुषार्थs such as धर्म, अर्थ, काम associated with this material world (प्राकृतलोक) are not attainable. That being the case, where is the possibility of attaining the पुरुषार्थ called Liberation (मोक्ष) which is different from these. Since it was mentioned in the beginning that Moksha is परमपुरुषार्थ – ultimate benefit to be attained, any other benefit than that is mentioned as ‘this world’. Other पुरुषार्थs are all material benefits only.
+
+</details>
 </details>
 
 **अयज्ञस्य** महा-यज्ञादि-पूर्वक--नित्य-नैमित्तिक-कर्म-रहितस्य **नायं लोकः** --  
@@ -67,6 +75,14 @@ Those who are engaged in Karma Yoga by sustaining their bodies only by the ambro
 **कुतो ऽन्य** इतीदं स्वर्गादि-परं किं न स्याद् इत्याशङ्क्याह -- **परम-पुरुषार्थतयेति**।  
 अयज्ञस्य मोक्षाभावे प्रतिपादिते हि तद्-अर्थं तद्-उपादानं स्याद् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अयज्ञस्य – महायज्ञादिपूर्वक – नित्यनैमित्तिककर्मरहितस्य – If one who is performing one of the Karmayogas feels proud that he is doing something great and leaves out the सामान्यधर्मs which are नित्य, नैमित्तिक कर्मs – such a person would not be eligible for any पुरुषार्थ – even the material ones is told here.
+
+न अयं लोकः न प्राकृतलोकः प्राकृतलोकसम्बन्धि-धर्मार्थकामाख्य पुरुषार्थो न सिध्यति – The पुरुषार्थs attainable in this world are told here as ‘this world’ itself. So it is not negating the लोकस्वरूप alone but the benefits attainable here such as धर्म, अर्थ and काम. कुतः इतः अन्यः मोक्षाख्यः पुरुषार्थः । परमपुरुषार्थतया मोक्षस्य प्रस्तुतत्वात् – If it is asked why can’t the meaning of अन्यः be स्वर्गलोक? Is answered in Bhashya. Because Moksha has been told as परमपुरुषार्थ and if it is made clear that that is not attainable if one does not perform nitya naimittika karmas only then, one would even be prompted to perform nitya, naimittika karmas etc. That is the meaning.
+
+</details>
 </details>
 
 परम-पुरुषार्थतया मोक्षस्य प्रस्तुतत्वात्  
@@ -84,6 +100,12 @@ As Moksa, man's supreme end, has been mentioned, other objectives different from
 मोक्ष-व्यतिरिक्त--दृष्टानुश्रविक-पुरुषार्थ-वर्ग-त्रयस्य **अयं लोक** इति निर्देश-हेतु-भूत-साधारणोपाधिं  
 प्रस्तुत-परम-पुरुषार्थ-विरुद्ध-रूपत्वं च व्यञ्जयितुम् आह -- **स हि प्राकृत** इति।  
 प्रकृति-परिणाम-विशेष-रूपत्वात् तत्-संसृष्टस्य प्राप्यत्वाच् च प्राकृतत्वोक्तिः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तदितरपुरुषार्थः 'अयं लोकः' इति निर्दिश्यते । स हि प्राकृतः – Everything that is other than Moksha is addressed as ‘अयं लोकः’ and to indicate that that is opposed to attainment of Moksha, Bhashya is स हि प्राकृतः. These are all associated with Prakruti and attainment of these would lead to attaining something material only and so they are called as प्राकृत.
+
 </details>
 </details>
 </details>
@@ -119,107 +141,6 @@ To the man, who is without yajña (sacrifice),—i.e., who does not perform the 
 [^gov_4_31_8]: Vide, note, 2, p: 96.
 
 Moksha is the Noblest Ambition for man. As all the discourse (of Gītā) is about moksha, the term 'this world' (ayam loka) is used with reference to the other (three) ambitions of man (dharma etc.), and these (latter) are material.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P81]] Sloka 31
-
-नायं  
-नायं लोकोऽस्त्ययज्ञस्य  
-लोकोऽस्त्ययज्ञस्य  
-लोकोऽस्त्ययज्ञस्य कुतोऽन्यः  
-कुतोऽन्यः  
-कुतोऽन्यः कुरुसत्तम  
-कुरुसत्तम  
-कुरुसत्तम ।।।।।।।। 31 ॥  
-31 ॥  
-कुरुसत्तम Hey noble one of the Kuru clan, अयज्ञस्य for one who does not perform the Yajna of the  
-form of nitya and naimittika karmas अयं लोक: नास्ति this world itself is not attainable. अन्य: कुत:  
-
-where is the possibility of attaining the other Vaikuntha?
-
-अयज्ञस्य  
-अयज्ञस्य – महायज्ञादिपूर्वक  
-महायज्ञादिपूर्वक  
-महायज्ञादिपूर्वक – नित्यनैमित्तिककर्मरहि  
-नित्यनैमित्तिककर्मरहि  
-नित्यनैमित्तिककर्मरहितस्य  
-तस्य  
-तस्य, , , , न अयं  
-अयं  
-अयं लोकः  
-लोकः  
-लोकः न प्राकृतलोकः  
-प्राकृतलोकः  
-प्राकृतलोकः प्राकृतलोकसम्बन्धि  
-प्राकृतलोकसम्बन्धि  
-प्राकृतलोकसम्बन्धि-  
-धर्मार्थकामाख्य  
-धर्मार्थकामाख्य पुरुषार्थो  
-पुरुषार्थो  
-पुरुषार्थो न सिध्यति  
-सिध्यति  
-सिध्यति; ; ; ; कुतः  
-कुतः  
-कुतः इतः  
-इतः  
-इतः अन्यः  
-अन्यः  
-अन्यः मोक्षाख्यः  
-मोक्षाख्यः  
-मोक्षाख्यः पुरुषार्थः  
-पुरुषार्थः  
-पुरुषार्थः । परमपुरुषार्थतया  
-परमपुरुषार्थतया  
-परमपुरुषार्थतया मोक्षस्य  
-मोक्षस्य  
-मोक्षस्य प्रस्तुतत्वात्  
-प्रस्तुतत्वात्  
-तदितरपुरुषार्थः  
-तदितरपुरुषार्थः 'अयं  
-अयं  
-अयं लोकः  
-लोकः  
-लोकः' ' ' ' इति  
-इति  
-इति निर्दिश्यते  
-निर्दिश्यते  
-निर्दिश्यते । । । । स हि  
-हि  
-हि प्राकृतः  
-प्राकृतः  
-प्राकृतः ।  
-अयज्ञस्य means for one who is not performing the nitya naimittika karmas along with the five  
-Maha Yajnas, this world which is associated with Prakruti is not attainable. Meaning, the पुरुषार्थs  
-such as धर्म, अर्थ, काम associated with this material world (प्राकृतलोक) are not attainable. That being  
-the case, where is the possibility of attaining the पुरुषार्थ called Liberation (मोक्ष) which is different  
-from these. Since it was mentioned in the beginning that Moksha is परमपुरुषार्थ – ultimate benefit  
-to be attained, any other benefit than that is mentioned as ‘this world’. Other पुरुषार्थs are all  
-
-material benefits only.
-
-Page 81 of 105
-
-[[P82]] अयज्ञस्य – महायज्ञादिपूर्वक – नित्यनैमित्तिककर्मरहितस्य – If one who is performing one of the Karmayogas  
-feels proud that he is doing something great and leaves out the सामान्यधर्मs which are नित्य,  
-नैमित्तिक कर्मs – such a person would not be eligible for any पुरुषार्थ – even the material ones is told  
-
-here.
-
-न अयं लोकः न प्राकृतलोकः प्राकृतलोकसम्बन्धि-धर्मार्थकामाख्य पुरुषार्थो न सिध्यति – The पुरुषार्थs attainable in  
-this world are told here as ‘this world’ itself. So it is not negating the लोकस्वरूप alone but the  
-benefits attainable here such as धर्म, अर्थ and काम.  
-कुतः इतः अन्यः मोक्षाख्यः पुरुषार्थः । परमपुरुषार्थतया मोक्षस्य प्रस्तुतत्वात् – If it is asked why can’t the  
-meaning of अन्य: be स्वर्गलोक? Is answered in Bhashya. Because Moksha has been told as  
-परमपुरुषार्थ and if it is made clear that that is not attainable if one does not perform nitya  
-
-naimittika karmas only then, one would even be prompted to perform nitya, naimittika karmas etc. That is the meaning.
-
-तदितरपुरुषार्थः 'अयं लोकः' इति निर्दिश्यते । स हि प्राकृतः – Everything that is other than Moksha is  
-addressed as ‘अयं लोक:’ and to indicate that that is opposed to attainment of Moksha, Bhashya is  
-स हि प्राकृत:. These are all associated with Prakruti and attainment of these would lead to  
-attaining something material only and so they are called as प्राकृत.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

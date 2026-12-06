@@ -44,6 +44,20 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 
 एकस्यैवैकं प्रति बन्धुत्वं रिपुत्वं च व्याहतम् इति शङ्का परिह्रियते -- **बन्धुरात्मेति** श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+येन आत्मना By whom आत्मैव जितः his mind only is won over तस्य आत्मनः for such a person आत्मा बन्धुः the mind only becomes a relative. अनात्मनस्तु For one who has not controlled the mind आत्मैव his mind only शत्रुवत् शत्रुत्वे वर्तेत remains in enemity just as an enemy.
+
+By which person his mind is won over by himself from indulging in sense experiences such min mind is his relative.
+
+d is his relative. अनात्मनः - for now who has a mind which is not won over, his mind only w who has a mind which is not won over, his mind only becomes his enemy and just like an enemy continues to be hostile. That means it will always be engaged in things which are opposed to liberation or experience of the Self in this context.
+
+Bhagavan Parashara also says the same as – Mind only is the cause of bondage and liberation for beings. A mind which is indulging in sense experiences is the cause of bondage and a mind which is detached from sense experiences becomes the cause of liberation.
+
+How can the same mind be a relative as well as an enemy is explained here.
+
+</details>
 </details>
 
 **येन** पुरुषेण स्वेनैव स्व-मनो विषयेभ्यो जितं, तन् मनस् **तस्य बन्धुः।**
@@ -82,6 +96,14 @@ In the case of one whose mind is not conered in this way, his own mind, like an 
 सम्प्रतिपन्नो बाह्य-शत्रुर् इह दृष्टान्तितः।  
 शत्रु-कृत्यम् इह शत्रुत्वं विवक्षितम् इत्याह -- **स्व-निश्श्रेयस-विपरीत** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+येन पुरुषेण स्वेन एव स्वमनो विषयेभ्यो जितं तन्मनः तस्य बन्धुः – Winning over the mind means making it to turn away from sense experiences and that is indicated in Bhashya as विषयेभ्यो जितम्. अनात्मनः - अजितमनसःस्वकीयम् एव मनः स्वस्य शत्रुवत् शत्रुत्वे वर्तेत - स्वनिःश्रेयसविपरीते वर्तेत इत्यर्थः – The mula sloka has आत्मैव. The meaning of एव is that is explained as स्वकीयमेव मनः. स्वकीयम् means the mind which is subservient to oneself, that itself has become an enemy is the bhava. One has to win over one’s mind by oneself. What was told earlier - Nigraha: kim karishyati – shastra also can not restrain one but can only provide the knowledge. And effort has to be put by oneself to control it is the bhava.
+
+The words शत्रुत्वे शत्रुवत् are commented as शत्रुवत् शत्रुत्वे वर्तेत to show there is no पुनरुक्ति. The word शत्रुवत् indicates the external enemies accepted by all. The word शत्रुत्वे indicates the effect which is nothing but being opposed to attainment of liberation.
+
+</details>
 </details>
 
 यथोक्तं भगवता पराशरेणापि --
@@ -105,6 +127,12 @@ It has been stated by Bhagavan Parasara also: 'The mind of man is the cause both
 कथं च मनसो जयादिः विषय-व्यावर्तनादि-रूपः
 
 इति शङ्कायां कर्म-कर्त्रादि-भेद-व्यपदेशौचित्यात् पूर्वोत्तरानुसन्धानाच् च सिद्धम् एवार्थं संवादेन द्रढयति -- **यथोक्तम्** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यथोक्तं भगवता पराशरेण अपि - 'मन एव मनुष्याणां कारणां बन्धमोक्षयोः । बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः ॥' (वि॰ पु॰ 6।7।28) इति – To answer the doubt how can winning over the mind mean turning it away from sense experiences, the reference from Vishnu Purana is given.
+
 </details>
 </details>
 
@@ -130,155 +158,6 @@ The meaning is, that the unsubdued or ungoverned mind interposes obstacles in th
 [^gov_6_6_1]: ‘Mana eva manushyāṇām kāraṇam bandha mokshayoḥ &c.’ *Vish: P.* VI-7-28; also see Amṛita-bind-Upanishad, beginning; *Manu*, VIII-84; *Bhāgavata*, III-25-15 and XI-8-41., *Mahābhārata*, Sanat-sujātīya, 15. &c. &c.
 
 The preliminary competency to be acquired before commencing yoga (meditation) is now stated:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P10]] Sloka 6
-
-बन्धुरात्मात्मनस्तस्य  
-बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना  
-येनात्मैवात्मना  
-येनात्मैवात्मना जितः  
-जितः  
-जितः ।  
-अनात्मनस्तु  
-अनात्मनस्तु शत्रुत्वे  
-शत्रुत्वे  
-शत्रुत्वे वर्तेतात्मैव  
-वर्तेतात्मैव  
-वर्तेतात्मैव शत्रुवत्  
-शत्रुवत्  
-शत्रुवत् ।।।।।।।। 6 ॥  
-6 ॥  
-येन आत्मना By whom आत्मैव जित: his mind only is won over तस्य आत्मन: for such a person आत्मा बन्धु:  
-the mind only becomes a relative. अनात्मनस्तु For one who has not controlled the mind आत्मैव his  
-mind only शत्रुवत् शत्रुत्वे वर्तेत remains in enemity just as an enemy.  
-
-Page 10 of 78
-
-[[P11]] येन  
-येन पुरुषेण  
-पुरुषेण  
-पुरुषेण स्वेनस्  
-वेनस्  
-वेन एव  
-एव  
-एव स्वमनोस्  
-वमनोस्  
-वमनो विषयेभ्यो  
-विषयेभ्यो  
-विषयेभ्यो जितं  
-जितं  
-जितं तन्मनः  
-तन्मनः  
-तन्मनः तस्य  
-तस्य  
-तस्य बन्धुः  
-बन्धुः  
-बन्धुः । । । । अनात्मनः  
-अनात्मनः  
-अनात्मनः - अजितमनसःस्वकीयम्  
-अजितमनसःस्वकीयम्  
-अजितमनसःस्वकीयम् एव  
-एव  
-एव मनः  
-मनः  
-मनः स्वस्यस्  
-वस्यस्  
-वस्य  
-शत्रुवत्  
-शत्रुवत् शत्रुत्वे  
-शत्रुत्वे  
-शत्रुत्वे वर्तेत  
-वर्तेत  
-वर्तेत - स्वनिःश्रेयस्  
-वनिःश्रेयस्  
-वनिःश्रेयसविपरीते  
-सविपरीते  
-सविपरीते वर्तेत  
-वर्तेत  
-वर्तेत इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । यथोक्तं  
-यथोक्तं  
-यथोक्तं भगवता  
-भगवता  
-भगवता पराशरेण  
-पराशरेण  
-पराशरेण अपि  
-अपि  
-अपि - 'मन  
-मन  
-मन एव  
-एव  
-एव मनुष्याणां  
-मनुष्याणां  
-मनुष्याणां कारणां  
-कारणां  
-बन्धमोक्षयोः  
-बन्धमोक्षयोः । बन्धाय  
-बन्धाय  
-बन्धाय विषयासङ्गि  
-विषयासङ्गि  
-विषयासङ्गि मुक्त्यै  
-मुक्त्यै  
-मुक्त्यै निर्विषयं  
-निर्विषयं  
-निर्विषयं मनः  
-मनः  
-मनः ।।।।।।।।' (  
-
-' (' (
-
-' (वि  
-वि  
-वि॰  
-
-0
-
-0 पु॰ 6  
-
-0 6
-
-0 6।7।28)  
-
-28)
-
-28) इति  
-इति  
-इति ।  
-
-By which person his mind is won over by himself from indulging in sense experiences such min mind is his relative.
-
-d is his relative.
-
-d is his relative. अनात्मन  
-अनात्मन  
-अनात्मन: : : : - for  
-
-for for now who has a mind which is not won over, his mind only w who has a mind which is not won over, his mind only becomes his enemy and just like an enemy continues to be hostile. That means it will always be engaged in things which are opposed to liberation or experience of the engaged in things which are opposed to liberation or experience of the Self in this context. Self in this context.
-
-Bhagavan Parashara also says the same as Bhagavan Parashara also says the same as – Mind only is the cause of bondage and liberation Mind only is the cause of bondage and liberation for beings. A mind which is indulging in sense experiences is the cause of bondage and a mind which is detached from sense experiences becomes which is detached from sense experiences becomes the cause of liberation. the cause of liberation.
-
-How can the same mind be a relative as well as an enemy is explained here.
-
-येन पुरुषेण स्वेन एव स्वमनो विषयेभ्यो जितं तन्मनः तस्य बन्धुः – Winning over the mind means making it to  
-turn away from sense experiences and that is indicated in Bhashya as विषयेभ्यो जितम्.  
-अनात्मनः - अजितमनसःस्वकीयम् एव मनः स्वस्य शत्रुवत् शत्रुत्वे वर्तेत - स्वनिःश्रेयसविपरीते वर्तेत इत्यर्थः – The  
-mula sloka has आत्मैव. The meaning of एव is that is explained as स्वकीयमेव मन:. स्वकीयम् means  
-
-the mind which is subservient to oneself, that itself has become an enemy is the bhava. One has to win over one’s mind by oneself. What was told earlier - Nigraha: kim karishyati – shastra also can not restrain one but can only provide the knowledge. And effort has to be put by oneself to control it is the bhava.
-
-The words शत्रुत्वे शत्रुवत् are commented as शत्रुवत् शत्रुत्वे वर्तेत to show there is no पुनरुक्ति. The word  
-शत्रुवत् indicates the external enemies accepted by all. The word शत्रुत्वे indicates the effect which  
-
-is nothing but being opposed to attainment of liberation.
-
-यथोक्तं भगवता पराशरेण अपि - 'मन एव मनुष्याणां कारणां बन्धमोक्षयोः । बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः  
-॥' (वि॰ पु॰ 6।7।28) इति – To answer the doubt how can winning over the mind mean turning it  
-
-away from sense experiences, the reference from Vishnu Purana is given. Page 11 of 78
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

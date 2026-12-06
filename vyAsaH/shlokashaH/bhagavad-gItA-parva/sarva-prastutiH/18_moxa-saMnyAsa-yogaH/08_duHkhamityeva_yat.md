@@ -46,6 +46,15 @@ title = "08 दुःखमित्येव यत्कर्म"
 
 "दुःखम् इत्य् एव" इत्य् अवधारणात् "काय-क्लेश-भयात्" इति चोक्तेर् अधर्मत्व-मोहोऽत्र नास्तीति फलितम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 18.8 18.8
+
+यत् कर्म Tha karma which ought to be done कायक्लेशभयात् due to fear of bodily strain दुखम् इत्येव त्यजेत् one who gives up as it causes grief only सः राजसं त्यागं कृत्वा such a person, having done raajasa tyaaga त्यागफलं the fruits of that tyaaga नैव लभेत् he will never get. यद्यपि परम्परया मोक्षसाधनभूतं कर्म; तथापि दुःखात्मक-द्रव्यार्जन-साध्यत्वात् बह्वायासरूपतया कायक्लेशकरत्वात् च मनसः अवसादकरम् इति तद्भीत्या योगनिष्पत्तये ज्ञानाभ्यास एव यतनीय इति यो महायज्ञा महायज्ञाद्याश्रमकर्म परित्यजेत्, स राजसं रजोमूलं त्यागं कृत्वा तद् अयथावस्थित-शास्त्रार्थरूपम् इति ज्ञानोत्पत्तिरूपं त्यागफलं न लभेत् । ' 'अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी ॥' (18 ' (18-31) इति हि वक्ष्यते । न हि कर्म दृष्टद्वारेण मनः प्रसादहेतुः । अपि तु भगवत्प्रसादद्वारेण ।  
+यद्यपि परम्परया मोक्षसाधनभूतं कर्म; - Even though karma is saadhana or me means to liberation ans to liberation successively,
+
+</details>
 </details>
 
 यद्यपि परम्परया मोक्ष-साधन-भूतं **कर्म**,  
@@ -62,6 +71,16 @@ title = "08 दुःखमित्येव यत्कर्म"
 
 "अर्थानाम् आर्जने दुःखम्" \[म.भा.3।2।44\] इत्याद्य्-अनुसारेणाऽऽह -- **दुःखात्मकेति**।  
 **मनसोऽवसादकरम्** इति -- अनवसादो हि विवेकादि-साधन-सप्तके गणित इति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तथापि दुःखात्मक-द्रव्यार्जन-साध्यत्वात् – because it is painful and can be done with lots of material,
+
+बह्वायासरूपतया कायक्लेशकरत्वात् च – being stressful it causes bodily strain,
+
+मनसः अवसादकरम् इति तद्भीत्या – so fearing that it causes mental depression,
+
 </details>
 </details>
 
@@ -84,6 +103,16 @@ If, on account of such fear, one decides that the practice of knowledge alone sh
 
 इत्य् अनुवाद-वाक्यान्य् अस्य मूलम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+योगनिष्पत्तये ज्ञानाभ्यास एव यतनीय इति – that for attaining perfection in yoga only practice of jnaana is to be attempted,
+
+यो महायज्ञाद्या महायज्ञाद्याश्रमकर्म परित्यजेत्, - one who abandons fully the karmas such as pancha maha yajna and others,
+
+स राजसं रजोमूलं त्यागं कृत्वा – he having made raajasa tyaaga or renounced out of rajas,
+
+</details>
 </details>
 
 तद् अयथावस्थित-शास्त्रार्थ-रूपम् इति ज्ञानोत्पत्ति-रूपं **त्याग-फलं न लभेत्।**
@@ -101,6 +130,12 @@ Since that is not the meaning of the Sastras, one cannot win the fruit of renunc
 वक्ष्यमाण-सात्त्विक-त्याग-फलम् इह त्याग-फल-शब्देन विवक्षितम्;  
 मुमुक्षु-प्रकरणत्वात् कर्म-त्यागे तत्-साध्य-स्वर्गादि-फलस्य प्रसङ्गाभावाच् चेत्य् अभिप्रायेणाऽऽह -- **ज्ञानोत्पत्ति-रूपम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तद् अयथावस्थित-शास्त्रार्थरूपम् इति ज्ञानोत्पत्तिरूपं त्यागफलं न लभेत् – he will not attain the fuits of such tyaaga of the form of rise of knowledge as such tyaaga is opposed to what is told in shastraas,
+
+</details>
 </details>
 
 > अयथावत् प्रजानाति बुद्धिः सा पार्थ राजसी॥ (गीता 18।31)
@@ -112,6 +147,12 @@ Since that is not the meaning of the Sastras, one cannot win the fruit of renunc
 <details><summary>आदिदेवानन्दः</summary>
 
 So it will be shown further one: 'That reason by which one erroneously knows, O Arjuna, is Rajasika' (18.31).
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+'अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी ॥' (18 ' (18-31) इति हि वक्ष्यते – It is going to be told, ‘Hey partha, that buddh buddhi w w which knows as opposed to what is true, that is raajasa buddhi’. hich knows as opposed to what is true, that is raajasa buddhi’.
+
 </details>
 </details>
 
@@ -130,6 +171,24 @@ In fact, actions do not directly cause purity of the mind but indirectly by winn
 दुःखात्मकत्वादि-प्रयुक्त-मनो-वसाद-शङ्कां परिहरति -- **न हीति**।  
 "फल-सम्बिभत्सया हि" इत्याद्य्-उक्त-क्रमेण कर्मभिः प्रसादितो भगवान् मनसोऽनवसादम् एव करोतीत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+न हि कर्म दृष्टद्वारेण मनः प्रसादहेतुः – karma is not the cause of happiness directly as we see it,
+
+अपि तु भगवत्प्रसादद्वारेण – but through the grace of Bhagavan.
+
+‘दुःखमित्येव, कायक्लेशभयात्’ – This indicates that it is not adharmatva moha but because it is painful etc. Earning money for performing karmas is filled with grief as told in, आर्थानाम् आर्जने दुःखम्’ (भा. व. 2-44). मनसः अवसादकरम् इति तद्भीत्या - अवसादः - ‘अनवसाद’ is one of the means told in साधनसप्तक – विवेक-विमोक-अभ्यास-क्रिया-कल्याण-अनवसाद-अनुद्धर्ष – Not having avasaada is anavasaada. Those who reject karma say that when there is clash between अन्तरङ्ग and बहिरङ्ग, one should give up बहिरङ्ग. Here अवसाद is caused in the mind – which is अन्तरङ्ग and so the बहिरङ्ग which is karma should be given up is the argument. There is a saying to that effect also – यथोक्तान्यपि कर्माणि परिहाय द्विजोत्तमः । आत्मज्ञाने शमे च स्यात् वेदाभ्यासे च यत्नवान्’ (मनु. 12-92). But in the opinion of
+
+Bhagavan here such tyaaga is raajasa. Giving up karmas due to fear of bodily strain and that earning the materials needed for performing karmas is painful and causes mental stress, such tyaaga is raajasa told as अयथावस्थित. ज्ञानोत्पत्तिरूपं त्यागफलं न लभेत् – Here त्यागफल means सात्त्विकत्यागफल that is going to be told.
+
+Because this is mumukshu prakarana, the question of svargaphala etc is not relevant and hence fruits of tyaaga are mentioned as ज्ञानोत्पत्तिरूप. न हि कर्म दृष्टद्वारेण मनः प्रसादहेतुः । अपि तु भगवत्प्रसादद्वारेण – Karmas that are performed properly would please Bhagavan and HE will see to it that there is no mental stress caused to the doer is the bhaava. This is told by Dramidacharya as फलसंबिभन्त्सया हि कर्मभिरात्मानं पिप्रीषन्ति । स प्रीतोऽलं फलायेति शास्त्रमर्यादा (द्र.भा.) – This is quoted by Bhashyakarar in vedartha sangraha, sribhashya
+
+etc. Karmas do not give the fruits themselves but Bhagavan who is worshipped by karmas gets pleased and graces the fruits is the bhaava.
+
+Sloka
+
+</details>
 </details>
 </details>
 
@@ -140,308 +199,6 @@ In fact, actions do not directly cause purity of the mind but indirectly by winn
 Doubtless, work by steps conduct to Moksha (release); but as it involves pain (or trouble) in the shape of having to earn money (etc.,) for its accomplishment, and (involves) chastisement of body in the shape of undergoing great fatigue, it is agonizing to the mind. Dreading this, should one confine himself to the practice of meditation alone (jñān-ābhyāsa) for achieving Yoga (=self-Cognition or God-cognition, refraining from doing the āśrama-proper duties, such as the Mahāyajñas etc., such abstention by him from work is due to Rajas; and such abstention is contrary to the sense of the Śāstras.
 
 The benefit from abandonment, or the acquisition of wisdom (—which he supposes as arising from surceasal of works—) never accrues to him. So it is shown further on : ‘That intellect, Pārtha! which apprehends wrongly is Rājasa’ (Gī: XVIII-31). And, forsooth, work does not by any visible means produce mind-purity, but by the medium of Bhagavān’s grace.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P22]] Sloka 18.8 18.8
-
-दुःखमित्येव  
-दुःखमित्येव यत्कर्म  
-यत्कर्म  
-यत्कर्म कायक्लेशभयात्त्यजेत्  
-कायक्लेशभयात्त्यजेत्  
-कायक्लेशभयात्त्यजेत् ।  
-स कृत्वा  
-कृत्वा  
-कृत्वा राजसं  
-राजसं  
-राजसं त्यागं  
-त्यागं  
-त्यागं नैव  
-नैव  
-नैव त्यागफलं  
-त्यागफलं  
-त्यागफलं लभेत्  
-लभेत्  
-लभेत् ।।।।।।।। 8 ॥  
-8 ॥  
-यत् कर्म Tha karma which ought to be done कायक्लेशभयात् due to fear of bodily strain दुखम् इत्येव  
-त्यजेत् one who gives up as it causes grief only स: राजसं त्यागं कृत्वा such a person, having done  
-raajasa tyaaga त्यागफलं the fruits of that tyaaga नैव लभेत् he will never get.  
-यद्यपि  
-यद्यपि परम्परया  
-परम्परया  
-परम्परया मोक्षसाधनभूतं  
-मोक्षसाधनभूतं  
-मोक्षसाधनभूतं कर्म  
-कर्म  
-कर्म; तथापि  
-तथापि  
-तथापि दुःखात्मक  
-दुःखात्मक  
-दुःखात्मक-द्रव्य  
-ार्जनद्रव्य  
-ार्जन-साध्यत्वात्  
-साध्यत्वात्  
-साध्यत्वात् बह्वायासरूपतया  
-बह्वायासरूपतया  
-बह्वायासरूपतया कायक्लेशकरत्वात्  
-कायक्लेशकरत्वात्  
-कायक्लेशकरत्वात् च  
-मनसः  
-मनसः अवसादकरम्  
-अवसादकरम्  
-अवसादकरम् इति  
-इति  
-इति तद्भीत्या  
-तद्भीत्या  
-तद्भीत्या योगनिष्पत्तये  
-योगनिष्पत्तये  
-योगनिष्पत्तये ज्ञानाभ्यास  
-ज्ञानाभ्यास  
-ज्ञानाभ्यास एव  
-एव  
-एव यतनीय  
-यतनीय  
-यतनीय इति  
-इति  
-इति यो  
-यो  
-यो महायज्ञा  
-महायज्ञा  
-महायज्ञाद्याश्रमकर्मद्य  
-ाश्रमकर्मद्य  
-ाश्रमकर्म परित्यजेत्  
-परित्यजेत्  
-परित्यजेत्, , , , स  
-राजसं  
-राजसं रजोमूलं  
-रजोमूलं  
-रजोमूलं त्यागं  
-त्यागं  
-त्यागं कृत्वा  
-कृत्वा  
-कृत्वा तद्  
-तद्  
-तद् अयथावस्थित  
-अयथावस्थित  
-अयथावस्थित-शास्त्रार्थरूपम्  
-शास्त्रार्थरूपम्  
-शास्त्रार्थरूपम् इति  
-इति  
-इति ज्ञानोत्पत्तिरूपं  
-ज्ञानोत्पत्तिरूपं  
-ज्ञानोत्पत्तिरूपं त्यागफलं  
-त्यागफलं  
-त्यागफलं न लभेत्  
-लभेत्  
-लभेत् । ' ' ' 'अयथावत्प्रजानाति  
-अयथावत्प्रजानाति  
-बुद्धिः  
-बुद्धिः सा  
-सा  
-सा पार्थ  
-पार्थ  
-पार्थ राजसी  
-राजसी  
-राजसी ।।।।।।।।' (18  
-
-' (18 ' (18-31)
-
-31)
-
-31) इति  
-इति  
-इति हि  
-हि  
-हि वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते । न हि  
-हि  
-हि कर्म  
-कर्म  
-कर्म दृष्टद्वारेण  
-दृष्टद्वारेण  
-दृष्टद्वारेण मनः  
-मनः  
-मनः प्रसादहेतुः  
-प्रसादहेतुः  
-प्रसादहेतुः । अपि  
-अपि  
-अपि तुतुतुतु भगवत्प्र  
-भगवत्प्र  
-भगवत्प्रसादद्वारेण  
-सादद्वारेण  
-सादद्वारेण ।  
-यद्यपि  
-यद्यपि परम्परया  
-परम्परया  
-परम्परया मोक्षसाधनभूतं  
-मोक्षसाधनभूतं  
-मोक्षसाधनभूतं कर्म  
-कर्म  
-कर्म; - Even though karma is  
-
-Even though karma is Even though karma is saadhana or saadhana or saadhana or me me means to liberation ans to liberation successively,
-
-तथापि  
-तथापि दुःखात्मक  
-दुःखात्मक  
-दुःखात्मक-द्रव्य  
-ार्जनद्रव्य  
-ार्जन-साध्यत्वात्  
-साध्यत्वात्  
-साध्यत्वात् – because it is painful and can be done with lots of material,  
-
-because it is painful and can be done with lots of material,
-
-बह्वायासरूपतया  
-बह्वायासरूपतया कायक्लेशकरत्वात्  
-कायक्लेशकरत्वात्  
-कायक्लेशकरत्वात् च – being stressful it causes bodily strain,  
-
-being stressful it causes bodily strain,
-
-मनसः  
-मनसः अवसादकरम्  
-अवसादकरम्  
-अवसादकरम् इति  
-इति  
-इति तद्भीत्या  
-तद्भीत्या  
-तद्भीत्या – so fearing that it causes mental depression,  
-
-so fearing that it causes mental depression,
-
-योगनिष्पत्तये  
-योगनिष्पत्तये ज्ञानाभ्यास  
-ज्ञानाभ्यास  
-ज्ञानाभ्यास एव  
-एव  
-एव यतनीय  
-यतनीय  
-यतनीय इति  
-इति  
-इति – that for attaining perfection in yoga only practice of jnaana  
-
-that for attaining perfection in yoga only practice of jnaana is to be attempted,
-
-यो  
-यो महायज्ञाद्या  
-महायज्ञाद्या  
-महायज्ञाद्याश्रमकर्म  
-श्रमकर्म  
-श्रमकर्म परित्यजेत्  
-परित्यजेत्  
-परित्यजेत्, , , , - one who abandons fully the karmas such as pancha maha yajna  
-
-one who abandons fully the karmas such as pancha maha yajna and others,
-
-स राजसं  
-राजसं  
-राजसं रजोमूलं  
-रजोमूलं  
-रजोमूलं त्यागं  
-त्यागं  
-त्यागं कृत्वा  
-कृत्वा  
-कृत्वा – he having made raajasa tyaaga or renounced out of rajas,  
-
-he having made raajasa tyaaga or renounced out of rajas, Page 22 of 83
-
-[[P23]] तद्  
-तद् अयथावस्थित  
-अयथावस्थित  
-अयथावस्थित-शास्त्रार्थरूपम्  
-शास्त्रार्थरूपम्  
-शास्त्रार्थरूपम् इति  
-इति  
-इति ज्ञानोत्पत्तिरूपं  
-ज्ञानोत्पत्तिरूपं  
-ज्ञानोत्पत्तिरूपं त्यागफलं  
-त्यागफलं  
-त्यागफलं न लभेत्  
-लभेत्  
-लभेत् – he will not attain the fuits of such  
-
-he will not attain the fuits of such tyaaga tyaaga of the form of rise of knowledge as such tyaaga is opposed to what is told in shastraas, of the form of rise of knowledge as such tyaaga is opposed to what is told in shastraas,
-
-'अयथावत्प्रजानाति  
-अयथावत्प्रजानाति  
-अयथावत्प्रजानाति बुद्धिः  
-बुद्धिः  
-बुद्धिः सा  
-सा  
-सा पार्थ  
-पार्थ  
-पार्थ राजसी  
-राजसी  
-राजसी ।।।।।।।।' (18  
-
-' (18 ' (18-31)
-
-31)
-
-31) इति  
-इति  
-इति हि  
-हि  
-हि वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते – It is going to be told, ‘Hey partha, that  
-
-It is going to be told, ‘Hey partha, that buddh buddhi w w which knows as opposed to what is true, that is raajasa buddhi’. hich knows as opposed to what is true, that is raajasa buddhi’.
-
-न हि  
-हि  
-हि कर्म  
-कर्म  
-कर्म दृष्टद्वारेण  
-दृष्टद्वारेण  
-दृष्टद्वारेण मनः  
-मनः  
-मनः प्रसादहेतुः  
-प्रसादहेतुः  
-प्रसादहेतुः – karma is not the cause of happiness directly as we see it,  
-
-karma is not the cause of happiness directly as we see it,
-
-अपि  
-अपि तुतुतुतु भगवत्प्रसादद्वारेण  
-भगवत्प्रसादद्वारेण  
-भगवत्प्रसादद्वारेण – but through the grace of Bhagavan.  
-
-but through the grace of Bhagavan.
-
-‘दु:खमित्येव, कायक्लेशभयात्’ – This indicates that it is not adharmatva moha but because it is painful  
-etc. Earning money for performing karmas is filled with grief as told in, आर्थानाम् आर्जने दु:खम्’ (भा.  
-व. 2-44).  
-मनसः अवसादकरम् इति तद्भीत्या - अवसाद: - ‘अनवसाद’ is one of the means told in साधनसप्तक – विवेक-  
-विमोक-अभ्यास-क्रिया-कल्याण-अनवसाद-अनुद्धर्ष – Not having avasaada is anavasaada.  
-Those who reject karma say that when there is clash between अन्तरङ्ग and बहिरङ्ग, one should  
-give up बहिरङ्ग. Here अवसाद is caused in the mind – which is अन्तरङ्ग and so the बहिरङ्ग which is  
-karma should be given up is the argument. There is a saying to that effect also – यथोक्तान्यपि  
-कर्माणि परिहाय द्विजोत्तम: । आत्मज्ञाने शमे च स्यात् वेदाभ्यासे च यत्नवान्’ (मनु. 12-92). But in the opinion of  
-
-Bhagavan here such tyaaga is raajasa. Giving up karmas due to fear of bodily strain and that earning the materials needed for performing karmas is painful and causes mental stress, such
-
-tyaaga is raajasa told as अयथावस्थित.  
-ज्ञानोत्पत्तिरूपं त्यागफलं न लभेत् – Here त्यागफल means सात्त्विकत्यागफल that is going to be told.  
-
-Because this is mumukshu prakarana, the question of svargaphala etc is not relevant and
-
-hence fruits of tyaaga are mentioned as ज्ञानोत्पत्तिरूप.  
-न हि कर्म दृष्टद्वारेण मनः प्रसादहेतुः । अपि तु भगवत्प्रसादद्वारेण – Karmas that are performed properly would  
-
-please Bhagavan and HE will see to it that there is no mental stress caused to the doer is the
-
-bhaava. This is told by Dramidacharya as फलसंबिभन्त्सया हि कर्मभिरात्मानं पिप्रीषन्ति । स प्रीतोऽलं  
-फलायेति शास्त्रमर्यादा (द्र.भा.) – This is quoted by Bhashyakarar in vedartha sangraha, sribhashya  
-
-Page 23 of 83 [[P24]] etc. Karmas do not give the fruits themselves but Bhagavan who is worshipped by karmas gets pleased and graces the fruits is the bhaava.
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

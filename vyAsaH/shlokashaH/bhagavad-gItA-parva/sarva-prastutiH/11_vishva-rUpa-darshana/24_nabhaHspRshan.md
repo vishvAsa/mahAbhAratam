@@ -61,6 +61,26 @@ The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond th
 ॥11.24॥ आकाश-पर्यायाणाम् अनेकेषां परस्मिन् पदे प्रयोगम् अभिप्रेत्याह -- **नभश्-शब्द** इति।  
 **त्रिगुणेति** विशेषणात् परम-व्योम्नः शुद्ध-सत्त्व-मयत्व-सूचनम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+नभःस्पृशं One who has touched the divine Vaikuntha, दीप्तम् has divine radiance, अनेकवर्णं of many colours, व्यात्ताननं having mouths open widely, दीप्तविशालनेत्रं having broad blazing eyes त्वां दृष्ट्वा having seen you who are such, प्रव्य थितान्तरात्मा my mind is filled with fear. विष्णो Hey Vishnu, धृति न विन्दामि I am unable to support myself शमं च and do not have peace of mind too. नभःशब्दः, ', 'तदक्षरे परमे व्योमन्' (महा. 1-2) 'आदित्यवर्णं तमसः परस्तात्' (श्वेश्वे. उ. 3-8,
+
+8,
+
+8, यजु. आ. 3-13-1) 'क्षयन्तमस्य रजसः पराके' (ऋक्स. 2-6-25
+
+25 25-5) 'यो अस्याध्यक्षः परमे व्योमन्' (ऋवसं. 8-9-17
+
+8,
+
+8, यजु. आ. 3-13-1) 'क्षयन्तमस्य रजसः पराके' (ऋक्स. 2-6-25
+
+25 25-5) 'यो अस्याध्यक्षः परमे व्योमन्' (ऋवसं0 8।9।17
+
+17।7) इत्यादिश्रुतिसिद्ध-त्रिगुणप्रकृत्यतीत-परमव्योमवाची, - The word नभः here means: here means परमव्योम or the Supreme Akasha paramapada which is superior to and different from the Prakruti Mandala made of Satva, Rajas and Tamas and well established in shrutis ‘In that Parama Vyoma which is imperishable’, ‘He who has the hue of Aditya and beyond Tamo loka which is prakruti mandala’, ‘One who resides hich is prakruti mandala’, ‘One who resides in the world beyond the Rajo loka or prakruti mandala’, ‘He who is the ruler of the Supreme Heaven’ and so on.
+
+</details>
 </details>
 
 
@@ -88,6 +108,16 @@ This can be understood as implied in the statement that 'the form touches the Su
 प्रसिद्ध-द्यु-पृथिव्यादि-सर्व-लोक-व्यापकत्वं हि तत्रोक्तम्, अन्यथा पुनरुक्तिः स्यात्।  
 अतः प्रकृति-पुरुषादि-सर्वाश्रय-वेषेण नभस्-स्पृक्त्वोक्तिः प्राकृत-व्योम-स्पर्शित्व-विषयेति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सविकारस्य प्रकृतितत्त्वस्य पुरुषस्य च सर्वावस्थस्य, कृत्स्नस्य आश्रयतया नभः स्पृशम् इति वचनात्, - bec because ause Bhagavan is addressed as नभः स्पृशम् – as HE is the support of everything including the Reality of Matter which is ever changing and the individual selves existing in all states such as baddha, mukta or jagrat, svapna and so on.
+
+नभःस्पृशम् – Bhashya quotes several shruti pramanas which show that the words which are synonymous with akasha mean paramapada. Here the word नभः similarly means paramapada and not the well known akasha or sky which is in prakruti mandala. It is also not like the word akasha which means मूलप्रकृति or primordial matter as used in Gargi vidya. Because this is the abode for even the reality of matter which is ever changing. The same is told here also as
+
+इहैकस्थं जगत् कृत्स्नम् (11-7) and बहून्यदृष्टपूर्वाणि (11-6) etc. It is also told here that it pervades the well known द्युलोक and पृथिवीलोक as द्यावापृथिव्योरिदमन्तरं (11-20). So when this विश्वरूप which is told as the support for everything such as प्रकृति, पुरुष etc. is said to touch नभस् it has to be taken to mean touching परमपद. This also shows there is no पुनरुक्ति. So it can be known that this विश्वरूप was pervading everything except नित्यविभूति.
+
+</details>
 </details>
 
 
@@ -109,6 +139,18 @@ This can be understood as implied in the statement that 'the form touches the Su
 "प्रव्यथित"-शब्दानतिरिक्त-प्रयोजनत्वाद् अत्रान्तरात्म-शब्देन मनो विवक्षितम्  
 इत्य् अभिप्रायेणोक्तम् -- **अत्यन्त-भीत-मना** इति।  
 अचेतने ऽप्य् अन्तःकरणे भीति-व्यपदेशश् चेतनत्वारोपेण भीत्य्-अतिशय-द्योतनार्थः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+’ (11 ’ (11-20) इति पूर्वोक्तत्वात् च – This is how it is because it was told earlier as ‘the entire space of dyuloka and prithivi loka is pervaded’.
+
+दीप्तम् अनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रं त्वां दृष्ट्वा - Having seen you who is radiant, are multi Having seen you who is radiant, are multicoloured, have your mouth wide open, have broad eyes which are burning bright, having seen such form of yours
+
+प्रव्य थितान्तरात्मा – अत्यन्तभीतमनाः धृति न विन्दामि - देहस्य धारणं न लभे; मनसश्चे न्द्रियाणां मनसश्चे न्द्रियाणां च शमं न लभे – I am extremely scared inside and cannot support by body and do not have peace of mind and other organs also.
+
+प्रव्य थितान्तरात्मा – Here the word अन्तरात्मा means मनस् or mind. With respect to अन्नमय, मनोमय is deeper. And प्रव्य थित does not indicate any attribute of चेतनस्वरूप. So bhashya is अत्यन्तभीतमनाः. The aspect of superimposing चेतनत्व on mind which is अचेतन indicates the greatness of fear. Though विष्णुशब्द here is संज्ञामात्रपर – indicates name, it is more useful to interpret it according to context and hence व्यापिन् is the bhashya. अतिमात्रम् means महापरिमाणम्.
+
 </details>
 </details>
 
@@ -148,6 +190,12 @@ O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in
 पिण्डितार्थम् आह -- **सर्व-व्यापिनम्** इति।  
 **अति-मात्रं** महा-परिमाणम् इत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+विष्णो – व्यापिन् । सर्वव्यापिनम् अत्यद्भुतम् अतिघोरं च त्वां दृष्ट्वा प्रशिथिल-सर्वावयवो व्याकुलेन्द्रियः च भवामि इत्यर्थः – Hey Vishno, the All Pervading, beholding you the pervading everything, of incomparable magnitude, most marvelous, most terrifying, all my limbs are weakened and organs are agitated. That is the meaning.
+
+</details>
 </details>
 </details>
 
@@ -186,470 +234,6 @@ Courage : To sustain bodily existence.
 Peace = Placidity for the senses. O Vishṇu=O Thou, Who art all-Pervading!
 
 At sight of Thy most Miraculous and Awful Apparition, all my limbs quiver and all my senses are aghast.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P37]] Sloka 11.24
-
-नभःस्पृशं  
-नभःस्पृशं दीप्तमनेकवर्णम्  
-दीप्तमनेकवर्णम्  
-दीप्तमनेकवर्णम् व्य  
-ात्ताननंव्य  
-ात्ताननं दीप्तविशालनेत्रम्  
-दीप्तविशालनेत्रम्  
-दीप्तविशालनेत्रम् ।  
-दृष्ट्वा  
-दृष्ट्वा हि  
-हि  
-हि त्वां  
-त्वां  
-त्वां प्रव्य  
-थितान्तरात्मा  
-प्रव्य  
-थितान्तरात्मा धृति  
-धृति  
-धृति न विन्दामि  
-विन्दामि  
-विन्दामि शमं  
-शमं  
-शमं च विष्णो  
-विष्णो  
-विष्णो ।।।।।।।। 24 ॥  
-24 ॥  
-नभ:स्पृशं One who has touched the divine Vaikuntha, दीप्तम् has divine radiance, अनेकवर्णं of many  
-colours, व्य  
-ात्ताननं having mouths open widely, दीप्तविशालनेत्रं having broad blazing eyes त्वां दृष्ट्वा  
-having seen you who are such, प्रव्य  
-थितान्तरात्मा my mind is filled with fear. विष्णो Hey Vishnu, धृति  
-न विन्दामि I am unable to support myself शमं च and do not have peace of mind too.  
-नभःशब्दः  
-नभःशब्दः, ', ', ', 'तदक्षरे  
-तदक्षरे  
-तदक्षरे परमे  
-परमे  
-परमे व्य  
-ोमन्व्य  
-ोमन्' (  
-
-' (' (
-
-' (महा  
-महा  
-महा. . . . 1-2) '  
-
-2) '
-
-2) 'आदित्यवर्णं  
-आदित्यवर्णं  
-आदित्यवर्णं तमसः  
-तमसः  
-तमसः परस्तात्  
-परस्तात्  
-परस्तात्' (  
-
-' (' (
-
-' (श्वे  
-श्वेश्वे  
-श्वे. उ. 3-8,  
-
-8,
-
-8, यजु  
-यजु  
-यजु. आ. . . . 3-13-1) '  
-
-) ') '
-
-) 'क्षयन्तमस्य  
-क्षयन्तमस्य  
-रजसः  
-रजसः पराके  
-पराके  
-पराके' (  
-
-' (' (
-
-' (ऋक्स  
-ऋक्स  
-ऋक्स. 2-6-25  
-
-25 25-5) ' 5) '
-
-5) 'यो  
-यो  
-यो अस्याध्यक्षः  
-अस्याध्यक्षः  
-अस्याध्यक्षः परमे  
-परमे  
-परमे व्य  
-ोमन्व्य  
-ोमन्' (  
-
-' (' (
-
-' (ऋवसं  
-ऋवसं  
-ऋवसं. 8-9-17  
-
-17 17-7)
-
-7)
-
-7) इत्यादिश्रुतिसिद्ध  
-इत्यादिश्रुतिसिद्ध  
-इत्यादिश्रुतिसिद्ध-  
-त्रिगुणप्रकृत्यतीत  
-त्रिगुणप्रकृत्यतीत-परमव्य  
-ोमवाची  
-परमव्य  
-ोमवाची, , , , सविकारस्य  
-सविकारस्य  
-सविकारस्य प्रकृतितत्त्वस्य  
-प्रकृतितत्त्वस्य  
-प्रकृतितत्त्वस्य पुरुषस्य  
-पुरुषस्य  
-पुरुषस्य च सर्वावस्थस्य  
-सर्वावस्थस्य  
-सर्वावस्थस्य, , , , कृत्स्नस्य  
-कृत्स्नस्य  
-कृत्स्नस्य आश्रयतया  
-आश्रयतया  
-आश्रयतया नभः  
-नभः  
-नभः स्पृशम्स्  
-पृशम्स्  
-पृशम्  
-इति  
-इति वचनात्  
-वचनात्  
-वचनात्, ‘  
-
-, ‘
-
-, ‘द्यावापृथिव्य  
-ोरिदमन्तरंद्य  
-ावापृथिव्य  
-ोरिदमन्तरं हि  
-हि  
-हि व्य  
-ाप्तम्व्य  
-ाप्तम्’ (11  
-
-’ (11 ’ (11-20)
-
-20)
-
-20) इति  
-इति  
-इति पूर्वोक्तत्वात्  
-पूर्वोक्तत्वात्  
-पूर्वोक्तत्वात् च । दीप्तम्  
-दीप्तम्  
-दीप्तम् अनेकवर्णं  
-अनेकवर्णं  
-अनेकवर्णं व्य  
-ात्ताननंव्य  
-ात्ताननं  
-दीप्तविशालनेत्रं  
-दीप्तविशालनेत्रं त्वां  
-त्वां  
-त्वां दृष्ट्वा  
-दृष्ट्वा  
-दृष्ट्वा प्रव्य  
-थितान्तरात्मा  
-प्रव्य  
-थितान्तरात्मा – अत्यन्तभीतमना  
-अत्यन्तभीतमना  
-अत्यन्तभीतमना: : : : धृति  
-धृति  
-धृति न विन्दामि  
-विन्दामि  
-विन्दामि - देहस्य  
-देहस्य  
-देहस्य धारणं  
-धारणं  
-धारणं न लभे  
-लभे  
-लभे; ; ; ;  
-मनसश्चे  
-न्द्रियाणां  
-न्द्रियाणां च शमंमंमंमं न लभे।  
-लभे।  
-लभे। विष्णो  
-विष्णो  
-विष्णो – व्य  
-ापिन्व्य  
-ापिन् । सर्वव्य  
-ापिनम्  
-सर्वव्य  
-ापिनम् अत्यद्भुतम्  
-अत्यद्भुतम्  
-अत्यद्भुतम् अतिघोरं  
-अतिघोरं  
-अतिघोरं च त्वां  
-त्वां  
-त्वां दृष्ट्वा  
-दृष्ट्वा  
-दृष्ट्वा प्रशिथिल  
-प्रशिथिल  
-प्रशिथिल-  
-सर्वावयवो  
-सर्वावयवो व्य  
-ाकुलेन्द्रियःव्य  
-ाकुलेन्द्रियः च भवामि  
-भवामि  
-भवामि इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-नभःशब्दः  
-नभःशब्दः, ', ', ', 'तदक्षरे  
-तदक्षरे  
-तदक्षरे परमे  
-परमे  
-परमे व्य  
-ोमन्व्य  
-ोमन्' (  
-
-' (' (
-
-' (महाना  
-महाना  
-महाना. 1-2) '  
-
-2) '
-
-2) 'आदित्यवर्णं  
-आदित्यवर्णं  
-आदित्यवर्णं तमसः  
-तमसः  
-तमसः परस्तात्  
-परस्तात्  
-परस्तात्' (  
-
-' (' (
-
-' (श्वे  
-श्वेश्वे  
-श्वे. उ. 3-8,  
-
-8,
-
-8, यजुजुजुजु. . . . आ. . . . 3-13-1) ) ) )  
-'क्षयन्तमस्य  
-क्षयन्तमस्य  
-क्षयन्तमस्य रजसः  
-रजसः  
-रजसः पराके  
-पराके  
-पराके' (  
-
-' (' (
-
-' (ऋक्स  
-ऋक्स  
-ऋक्स. 2-6-25  
-
-25 25-5) ' 5) '
-
-5) 'यो  
-यो  
-यो अस्याध्यक्षः  
-अस्याध्यक्षः  
-अस्याध्यक्षः परमे  
-परमे  
-परमे व्य  
-ोमन्व्य  
-ोमन्' (  
-
-' (' (
-
-' (ऋवसं  
-ऋवसं  
-ऋवसं0 8  
-
-0 8
-
-0 8।9।17  
-
-17
-
-17।7)  
-
-7)
-
-7) इत्यादिश्रुतिसिद्ध  
-इत्यादिश्रुतिसिद्ध  
-इत्यादिश्रुतिसिद्ध-  
-त्रिगुणप्रकृत्यतीत  
-त्रिगुणप्रकृत्यतीत-परमव्य  
-ोमवाची  
-परमव्य  
-ोमवाची, , , , - The word  
-
-The word
-
-The word नभ  
-नभ  
-नभ: here means  
-
-: here means
-
-: here means परमव्य  
-ोम  
-परमव्य  
-ोम or the Supreme Akasha  
-
-or the Supreme Akasha paramapada which is superior to and different from the Prakruti Mandala made of Satva, Rajas and Tamas and well established in shrutis ‘In that Parama Vyoma which is imperishable’, ‘He who has the hue of Aditya and beyond Tamo loka w who has the hue of Aditya and beyond Tamo loka which is prakruti mandala’, ‘One who resides hich is prakruti mandala’, ‘One who resides in the world beyond the Rajo loka or prakruti mandala’, ‘He who is the ruler of the Supreme Heaven’ and so on.
-
-सविकारस्य  
-सविकारस्य प्रकृतितत्त्वस्य  
-प्रकृतितत्त्वस्य  
-प्रकृतितत्त्वस्य पुरुषस्य  
-पुरुषस्य  
-पुरुषस्य च सर्वावस्थस्य  
-सर्वावस्थस्य  
-सर्वावस्थस्य, , , , कृत्स्नस्य  
-कृत्स्नस्य  
-कृत्स्नस्य आश्रयतया  
-आश्रयतया  
-आश्रयतया नभः  
-नभः  
-नभः स्पृशम्स्  
-पृशम्स्  
-पृशम् इति  
-इति  
-इति वचनात्  
-वचनात्  
-वचनात्, , , , - bec  
-
-bec because ause Bhagavan is addressed as
-
-Bhagavan is addressed as नभ  
-नभ  
-नभ: : : : स्पृशम्स्  
-पृशम्स्  
-पृशम् – as HE is the support of everything including the Reality  
-
-as HE is the support of everything including the Reality Page 37 of 89 [[P38]] of Matter which is ever changing and the individual selves existing in all states such as baddha, mukta or jagrat, svapna and so on.
-
-‘द्यावापृथिव्य  
-ोरिदमन्तद्य  
-ावापृथिव्य  
-ोरिदमन्तरंरंरंरं हि  
-हि  
-हि व्य  
-ाप्तम्व्य  
-ाप्तम्’ (11  
-
-’ (11 ’ (11-20)
-
-20)
-
-20) इति  
-इति  
-इति पूर्वोक्तत्वात्  
-पूर्वोक्तत्वात्  
-पूर्वोक्तत्वात् च – This is how it is because it was told  
-
-This is how it is because it was told earlier as ‘the entire space of dyuloka and prithivi loka is pervaded’.
-
-दीप्तम्  
-दीप्तम् अनेकवर्णं  
-अनेकवर्णं  
-अनेकवर्णं व्य  
-ात्ताननंव्य  
-ात्ताननं दीप्तविशालनेत्रं  
-दीप्तविशालनेत्रं  
-दीप्तविशालनेत्रं त्वां  
-त्वां  
-त्वां दृष्ट्वा  
-दृष्ट्वा  
-दृष्ट्वा - Having seen you who is radiant, are multi  
-
-Having seen you who is radiant, are multi Having seen you who is radiant, are multicoloured, have your mouth wide open, have broad eyes which are burning bright, having seen such form of yours
-
-प्रव्य  
-थितान्तरात्मा  
-थितान्तरात्मा – अत्यन्तभीतमना  
-अत्यन्तभीतमना  
-अत्यन्तभीतमना: : : : धृति  
-धृति  
-धृति न विन्दामि  
-विन्दामि  
-विन्दामि - देहस्य  
-देहस्य  
-देहस्य धारणं  
-धारणं  
-धारणं न लभे  
-लभे  
-लभे; ; ; ; मनसश्चे  
-न्द्रियाणां  
-मनसश्चे  
-न्द्रियाणां च शमं  
-शमं  
-शमं न लभे  
-लभे  
-लभे – I am  
-
-I am extremely scared inside and cannot support by body and do not have peace of mind and other organs also.
-
-विष्णो  
-विष्णो – व्य  
-ापिन्व्य  
-ापिन् । सर्वव्य  
-ापिनम्  
-सर्वव्य  
-ापिनम् अत्यद्भुतम्  
-अत्यद्भुतम्  
-अत्यद्भुतम् अतिघोरं  
-अतिघोरं  
-अतिघोरं च त्वां  
-त्वां  
-त्वां दृष्ट्वा  
-दृष्ट्वा  
-दृष्ट्वा प्रशिथिल  
-प्रशिथिल  
-प्रशिथिल-सर्वावयवो  
-सर्वावयवो  
-सर्वावयवो व्य  
-ाकुलेन्द्रियःव्य  
-ाकुलेन्द्रियः च भवामि  
-भवामि  
-इत्यर्थः  
-इत्यर्थः – Hey Vishno, the All Pervading, beholding you the pervading everything, of incomparable  
-
-Hey Vishno, the All Pervading, beholding you the pervading everything, of incomparable magnitude, most marvelous, most terrifying, all my limbs are weakened and organs are agitated. That is the meaning.
-
-नभ:स्पृशम् – Bhashya quotes several shruti pramanas which show that the words which are  
-synonymous with akasha mean paramapada. Here the word नभ: similarly means paramapada  
-
-and not the well known akasha or sky which is in prakruti mandala. It is also not like the word
-
-akasha which means मूलप्रकृति or primordial matter as used in Gargi vidya. Because this is the  
-
-abode for even the reality of matter which is ever changing. The same is told here also as
-
-इहैकस्थं जगत् कृत्स्नम् (11-7) and बहून्यदृष्टपूर्वाणि (11-6) etc. It is also told here that it pervades the well  
-known द्युलोक and पृथिवीलोक as द्यावापृथिव्य  
-ोरिदमन्तरं (11-20). So when this विश्वरूप which is told as  
-the support for everything such as प्रकृति, पुरुष etc. is said to touch नभस् it has to be taken to  
-mean touching परमपद. This also shows there is no पुनरुक्ति. So it can be known that this विश्वरूप  
-was pervading everything except नित्यविभूति.  
-
-Page 38 of 89
-
-[[P39]] प्रव्य  
-थितान्तरात्मा – Here the word अन्तरात्मा means मनस् or mind. With respect to अन्नमय, मनोमय is  
-deeper. And प्रव्य  
-थित does not indicate any attribute of चेतनस्वरूप. So bhashya is अत्यन्तभीतमना:.  
-The aspect of superimposing चेतनत्व on mind which is अचेतन indicates the greatness of fear.  
-Though विष्णुशब्द here is संज्ञामात्रपर – indicates name, it is more useful to interpret it according to  
-context and hence व्य  
-ापिन् is the bhashya.  
-अतिमात्रम् means महापरिमाणम्.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

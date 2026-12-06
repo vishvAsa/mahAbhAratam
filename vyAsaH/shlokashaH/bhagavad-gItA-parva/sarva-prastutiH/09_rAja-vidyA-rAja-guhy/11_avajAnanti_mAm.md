@@ -46,6 +46,22 @@ title = "11 अवजानन्ति माम्"
 
 ॥9.11॥ महात्मनां विशेषं वक्तुं मूढानां स्वभाव उच्यते -- **अवजानन्ति** इति श्लोक-द्वयेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 9.11 9.11
+
+भूत महेश्वरं मम परं भावम् My Supremacy which is exercising OverLordship of all beings अजानन्तः not knowing that, मूढाः the ignorant ones मानुषीं तनुम् आश्रितं माम् अवजानन्ति reject ME who has taken the body of a human.
+
+– Thus ME, who is the Ruler of all beings, who is omniscient, of True Willing, who is the sole cause of this entire world and who has taken the body of a human due to my nature of utmost compassion and in order that all can take refuge in ME, n take refuge in ME, स् वकृतैःस्वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – The ignorant ones due to the bad deeds done by themselves know ME
+
+ME
+
+ME as similar to a human found in this world.
+
+Not knowing this Supreme Nature of ME who is the Overlord of all beings, who is endowed with unlimited compassion, generosity, quality of mingling with the lowly as though equal, nature of not seeing any defect in others, and due to such divine qualities having resorted to a form fect in others, and due to such divine qualities having resorted to a form having the characteristics of humans,
+
+</details>
 </details>
 
 एवं **मां भूतमहेश्वरं** सर्वज्ञं सत्य-सङ्कल्पं निखिल-जगद्-एक-कारणं परम-कारुणिकतया सर्व-समाश्रयणीयत्वाय **मानुषीं तनुम् आश्रितं** स्वकृतैः पाप-कर्मभिर् **मूढा अवजानन्ति** -- प्राकृत-मनुष्य-समं मन्यन्ते।
@@ -67,6 +83,16 @@ Because of their evil actions (Karmas), fools disregard Me - the great Lord of a
 मौढ्यस्यापीश्वराधीनत्वेन तद्-दोष-व्युदासाय **स्वकृतैः पाप-कर्मभिर्** इत्य् उक्तम्।  
 अवज्ञा-कारणं दर्शयति -- **प्राकृतेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+मनुष्यत्व समाश्रयणमात्रेण माम् इतरसजातीयं मत्वा तिरस्कुर्वन्ति इत्यर्थः – just because I have taken the form of a human thinking that I am of the same class as other humans found here and they reject ME he same class as other humans found here and they reject ME is the meaning.
+
+In order to praise the nature of the greatminded ones, the nature of the ignorant ones is being told here first.
+
+एवं मां भूतमहेश्वरं – The word मां in first half of sloka is to be taken along with भूतमहेश्वरम् in second half as indicated in Bhashya. The word भूतमहेश्वरम् is explained with the attributes of सर्वज्ञं, सत्यसङ्कल्पम् etc. सर्वज्ञं सत्यसंकल्पं निखिलजगदेककारणं परमकारुणिकतया सर्वसमाश्रयणीयत्वाय मानुर्षी तनुम् आश्रितं – मानुषीम् means मनुष्यसम्बन्धि associated with humans. Having a form which is same as that of human class – मनुष्यरूप-सजातीयरूप. It is like a gold pot and a mud pot. Though the form of the pot is same, the material is different. The form is of same class as a pot. Similarly here also though Bhagavan takes the form of a human, he is in HIS own DIVINE Nature always. It is the same way even when Lord incarnates as a Fish, Tortoise and so on.
+
+</details>
 </details>
 
 **भूतमहेश्वरस्य** ममापार-कारुण्यौदार्य-सौशील्य-वात्सल्यादि-निबन्धनं मनुष्यत्व-समाश्रयण-लक्षणम् इमं **परं भावम् अजानन्तो** मनुष्यत्व-समाश्रयण-मात्रेण माम् इतर-सजातीयं मत्वा तिरस्कुर्वन्तीत्य् अर्थः।
@@ -87,6 +113,14 @@ The meaning is that they disregard Me, not knowing My higher nature which is an 
 तद् एतद् अखिलं विशदयति -- **भूतमहेश्वरस्येति**।  
 **मनुष्यत्व-समाश्रयण-लक्षणम्** इति -- अजहत्-स्वस्वभावस्य अनितर-साधारणम् एवं-विध-मनुष्यत्वाश्रयणम् अपि वस्तुतः परत्वानुप्रविष्टम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – If a question is raised is not Ishvara only the cause of ignorance? Answer is in Bhashya स्वकृतैः पापकर्मभिः it is due to ones’ own bad deeds. भूतमहेश्वरस्य मम अपार कारुण्यौदार्य-सौशील्यवात्सल्य निबन्धनं मनुष्यत्वसमाश्रयणलक्षणम् इमं परं भावम् अजानन्तो – परं भावम् अजानन्तः - The ignorant ones cannot know the difference between HIS Supremacy (परत्व) and ordinary human form (सामान्य मनुष्यरूप). So they get deluded when they see the same human form as found in all others here and that similarity in form makes them not perceive the Supreme nature of Bhagavan.
+
+मनुष्यत्व समाश्रयणमात्रेण माम् इतरसजातीयं मत्वा तिरस्कुर्वन्ति इत्यर्थः – And is this aspect of taking resort to a human form a defect? No. Bhagavan taking the form of a human without leaving HIS Supreme Nature is also considered a divine quality only. But just because HE has disguised HIMSELF with the human form, they think HE is a human only and disregard HIM. Sloka
+
+</details>
 </details>
 </details>
 
@@ -99,223 +133,6 @@ The meaning is that they disregard Me, not knowing My higher nature which is an 
 On account of their sins, ignorant dunces mistake Me—Who am in human semblance—to be like any other specimen of (ordinary) humanity;—Me the Great Lord of creatures, the Omniscient, The True-willed, the only Cause of the vast Kosmos,—Who assume the mask of humanity from motives of infinite compassion for creatures that they may have access to Me.
 
 Ignoring this My superior and singular hypostatic nature, disguised in human form,—assumed on purpose, to be within the reach of all, and a vehicle for the display of Divine qualities of shoreless mercy and bounty, simplicity, love, etc., pertaining to the Great Lord of beings—they despise and disregard Me as if I belonged to the human kind.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P25]] Sloka 9.11 9.11
-
-अवजानन्ति  
-अवजानन्ति मां  
-मां  
-मां मूढा  
-मूढा  
-मूढा मानुषीं  
-मानुषीं  
-मानुषीं तनुमाश्रितम्  
-तनुमाश्रितम्  
-तनुमाश्रितम् ।  
-परं  
-परं भावमजानन्तो  
-भावमजानन्तो  
-भावमजानन्तो मम  
-मम  
-मम भूतमहेश्वरम्  
-भूतमहेश्वरम्  
-भूतमहेश्वरम् ।।।।।।।। 11 ॥  
-11 ॥  
-भूत महेश्वरं मम परं भावम् My Supremacy which is exercising OverLordship of all beings अजानन्त: not  
-knowing that, मूढा: the ignorant ones मानुषीं तनुम् आश्रितं माम् अवजानन्ति reject ME who has taken  
-
-the body of a human.
-
-Page 25 of 88
-
-[[P26]] एवं  
-एवं मां  
-मां  
-मां भूतमहेश्वरं  
-भूतमहेश्वरं  
-भूतमहेश्वरं सर्वज्ञं  
-सर्वज्ञं  
-सर्वज्ञं सत्यसंकल्पं  
-सत्यसंकल्पं  
-सत्यसंकल्पं निखिलजगदेककारणं  
-निखिलजगदेककारणं  
-निखिलजगदेककारणं परमकारुणिकतया  
-परमकारुणिकतया  
-परमकारुणिकतया सर्वसमाश्रयणीयत्वाय  
-सर्वसमाश्रयणीयत्वाय  
-सर्वसमाश्रयणीयत्वाय मानुर्षी  
-मानुर्षी  
-मानुर्षी तनुम्  
-तनुम्  
-तनुम् आश्रितं  
-आश्रितं  
-आश्रितं स्  
-वकृतैःस्  
-वकृतैः पापकर्मभिः  
-पापकर्मभिः  
-पापकर्मभिः मूढा  
-मूढा  
-मूढा अवजानन्ति  
-अवजानन्ति  
-अवजानन्ति - प्राकृतमनुष्यसमं  
-प्राकृतमनुष्यसमं  
-प्राकृतमनुष्यसमं मन्यन्ते  
-मन्यन्ते  
-मन्यन्ते । भूतमहेश्व  
-भूतमहेश्व  
-भूतमहेश्वरस्य  
-रस्य  
-रस्य मम  
-मम  
-मम अपार  
-अपार  
-अपार कारुण्यौदार्य  
-कारुण्यौदार्य  
-कारुण्यौदार्य-  
-सौशील्यवात्स  
-सौशील्यवात्सल्य  
-ल्य  
-ल्य निबन्धनं  
-निबन्धनं  
-निबन्धनं मनुष्यत्वसमाश्रयणलक्षणम्  
-मनुष्यत्वसमाश्रयणलक्षणम्  
-मनुष्यत्वसमाश्रयणलक्षणम् इमं  
-इमं  
-इमं परं  
-परं  
-परं भावम्  
-भावम्  
-भावम् अजानन्तो  
-अजानन्तो  
-अजानन्तो मनुष्यत्व  
-मनुष्यत्व  
-मनुष्यत्व समाश्रयणमात्रेण  
-समाश्रयणमात्रेण  
-समाश्रयणमात्रेण माम्  
-माम्  
-इतरसजातीयं  
-इतरसजातीयं मत्वा  
-मत्वा  
-मत्वा तिरस्कुर्वन्ति  
-तिरस्कुर्वन्ति  
-तिरस्कुर्वन्ति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-एवं  
-एवं मां  
-मां  
-मां भूतमहेश्वरं  
-भूतमहेश्वरं  
-भूतमहेश्वरं सर्वज्ञं  
-सर्वज्ञं  
-सर्वज्ञं सत्यसंकल्पं  
-सत्यसंकल्पं  
-सत्यसंकल्पं निखिलजगदेककारणं  
-निखिलजगदेककारणं  
-निखिलजगदेककारणं परमकारुणिकतया  
-परमकारुणिकतया  
-परमकारुणिकतया सर्वसमाश्र  
-सर्वसमाश्र  
-सर्वसमाश्रयणीयत्वाय  
-यणीयत्वाय  
-यणीयत्वाय मानुर्षी  
-मानुर्षी  
-मानुर्षी तनुम्  
-तनुम्  
-तनुम् आश्रितं  
-आश्रितं  
-
-– Thus ME, who is the Ruler of all beings, who is omniscient, of True Willing, who is the sole Thus ME, who is the Ruler of all beings, who is omniscient, of True Willing, who is the sole cause of this entire world and who has taken the body of a human due to my nature of utmost compassion and in order that all ca compassion and in order that all can take refuge in ME, n take refuge in ME,
-
-n take refuge in ME, स्  
-वकृतैःस्  
-वकृतैः पापकर्मभिः  
-पापकर्मभिः  
-पापकर्मभिः मूढा  
-मूढा  
-मूढा अवजानन्ति  
-अवजानन्ति  
-अवजानन्ति - प्राकृतमनुष्यसमं  
-प्राकृतमनुष्यसमं  
-प्राकृतमनुष्यसमं मन्यन्ते  
-मन्यन्ते  
-मन्यन्ते – The ignorant ones due to the bad deeds  
-
-The ignorant ones due to the bad deeds done by themselves know done by themselves know ME
-
-ME  
-
-ME as as as similar to a human found in this world.
-
-similar to a human found in this world.
-
-भूतमहेश्वरस्य  
-भूतमहेश्वरस्य मम  
-मम  
-मम अपार  
-अपार  
-अपार कारुण्यौदार्य  
-कारुण्यौदार्य  
-कारुण्यौदार्य-सौशील्यवात्सल्य  
-सौशील्यवात्सल्य  
-सौशील्यवात्सल्य निबन्धनं  
-निबन्धनं  
-निबन्धनं मनुष्यत्वसमाश्रयणलक्षणम्  
-मनुष्यत्वसमाश्रयणलक्षणम्  
-मनुष्यत्वसमाश्रयणलक्षणम् इमं  
-इमं  
-इमं परं  
-परं  
-परं भावम्  
-भावम्  
-भावम् अजानन्तो  
-अजानन्तो  
-अजानन्तो –  
-
-Not knowing this Supreme Nature of ME who is the Overlord of all beings, who is endowed with unlimited compassion, generosity, quality of mingling with the lowly as though equal, nature of not seeing any de not seeing any defect in others, and due to such divine qualities having resorted to a form fect in others, and due to such divine qualities having resorted to a form having the characteristics of humans,
-
-मनुष्यत्व  
-मनुष्यत्व समाश्रयणमात्रेण  
-समाश्रयणमात्रेण  
-समाश्रयणमात्रेण माम्  
-माम्  
-माम् इतरसजातीयं  
-इतरसजातीयं  
-इतरसजातीयं मत्वा  
-मत्वा  
-मत्वा तिरस्कुर्वन्ति  
-तिरस्कुर्वन्ति  
-तिरस्कुर्वन्ति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – just because I have taken the form  
-
-just because I have taken the form of a human thinking that I am of t of a human thinking that I am of the same class as other humans found here and they reject ME he same class as other humans found here and they reject ME is the meaning.
-
-In order to praise the nature of the greatminded ones, the nature of the ignorant ones is being told here first.
-
-एवं मां भूतमहेश्वरं – The word मां in first half of sloka is to be taken along with भूतमहेश्वरम् in second  
-half as indicated in Bhashya. The word भूतमहेश्वरम् is explained with the attributes of सर्वज्ञं,  
-सत्यसङ्कल्पम् etc.  
-सर्वज्ञं सत्यसंकल्पं निखिलजगदेककारणं परमकारुणिकतया सर्वसमाश्रयणीयत्वाय  
-मानुर्षी तनुम् आश्रितं – मानुषीम् means मनुष्यसम्बन्धि associated with humans. Having a form which is  
-same as that of human class – मनुष्यरूप-सजातीयरूप. It is like a gold pot and a mud pot. Though  
-
-the form of the pot is same, the material is different. The form is of same class as a pot. Page 26 of 88 [[P27]] Similarly here also though Bhagavan takes the form of a human, he is in HIS own DIVINE Nature always. It is the same way even when Lord incarnates as a Fish, Tortoise and so on.
-
-वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – If a question is raised is not Ishvara only  
-the cause of ignorance? Answer is in Bhashya स्वकृतै: पापकर्मभि: it is due to ones’ own bad deeds.  
-भूतमहेश्वरस्य मम अपार कारुण्यौदार्य-सौशील्यवात्सल्य निबन्धनं मनुष्यत्वसमाश्रयणलक्षणम् इमं परं भावम् अजानन्तो –  
-परं भावम् अजानन्त: - The ignorant ones cannot know the difference between HIS Supremacy  
-(परत्व) and ordinary human form (सामान्य मनुष्यरूप). So they get deluded when they see the same  
-
-human form as found in all others here and that similarity in form makes them not perceive the Supreme nature of Bhagavan.
-
-मनुष्यत्व समाश्रयणमात्रेण माम् इतरसजातीयं मत्वा तिरस्कुर्वन्ति इत्यर्थः – And is this aspect of taking resort to  
-
-a human form a defect? No. Bhagavan taking the form of a human without leaving HIS Supreme Nature is also considered a divine quality only. But just because HE has disguised HIMSELF with the human form, they think HE is a human only and disregard HIM. Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

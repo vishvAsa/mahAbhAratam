@@ -48,6 +48,26 @@ Verbal austerity consists in using words that do not hurt others, are true, are 
 प्रियत्वम् अत्र स्वागत-धर्मानुमोदनादि-रूपेण अप्राप्त-विषय-स्तुत्यादि-रूप-प्रिय-वचनस्य निषिद्धत्वात्  
 तत्-परिहाराय **हितत्व**-वचनं पुरुषार्थ-पर्यवसायीत्य् अभिहितम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 17.15 17.15
+
+यत् वाक्यम् Speech which अनुद्वेगकरं does not cause stress to others सत्यं is truthful प्रियहितं is pleasing and does good that स्वाध्यायभ्यसनं च and that which involves study of Vedas वाङ्मयं तपः उच्यते such tapas is said to be vaangmaya – austerity of speech. परेषाम् अनुद्वेगकरं सत्यं प्रियहितं च यद् वाक्यं स्वाध्यायाभ्यसनं च इति एतद् वाङ्मयं तप उच्यते ।
+
+Speech that which does not cause stress to other, and is truthful, pleasing to others at the same hat which does not cause stress to other, and is truthful, pleasing to others at the same time leads to good and also that which involves vedaadhyayana – study of Vedas is said to be tapas of the form of speech.
+
+अनुद्वेगकरम् – That which does not expose secrets of others, does not cause suffering and pain to others, does not ridicule others and so on – such speech. And does not cause any fear in others.
+
+सत्यम् – Swamy deshikan says यथार्थदृष्टार्थविषयभूतहितवाक्यम् – Says what is reality and what does good to others – it is said सत्यं भूतहितं प्रोक्तम्. सत्य is one of the कल्याणागुणs told in साधनसप्तक by वाक्यकार टङ्काचार्य. Upanishat says सत्येन लभ्यः तपसा ह्ये ष आत्मा (मु. 3-1-5), तेषामसौ विजो ब्रह्मलोकः न येषु जिम्हमनृतं न मायाचेति (प्र. 1-16) – in whom there is no crookedness, no falsehood and no deceit –
+
+they attain brahmaloka of Supreme it is said.
+
+प्रियहितम् – Pleasing words which lead to some good to others. It is said सत्यं ब्रूयात् प्रियं ब्रूयात् न ब्रू यात् सत्यमप्रियम् । प्रियं च नानृतं ब्रूयात् एष धर्मः सनातनः ॥ Welcome with pleasant words, supporting dharma etc are all said to be priyavacana. One should not praise things which are irrelevant or unconnected – that is not hitavacana. Hita vacana is said to be that which is पुरुषार्थपर्यवसायि – leads to some good. स् वाध्यायाभ्यसनम् – This is वेदाभ्यास as prescribed – यथाविधि. It applies to only those who are eligible. This is said to be जपयज्ञ्.
+
+Sloka
+
+</details>
 </details>
 
 **स्वाध्यायाभ्यसनं च** इत्य् एतद् **वाङ्मयं तप उच्यते।**
@@ -71,87 +91,6 @@ It also involves studying scriptural texts.
 'That is called Oral Austerity, which consists in inoffensive truthful speech sweet and soft, and the reading of the Sacred Writ.'
 
 That is called Oral Tapas, or Austerity of speech, which offends not others, and which consists in uttering truth, and pleasing (priya = sweet) and gentle (hitam = soft or comforting) language, and the recitations of Scriptures (svādhyāya).
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P29]] Sloka 17.15 17.15
-
-अनुद्वेगकरं  
-अनुद्वेगकरं वाक्यं  
-वाक्यं  
-वाक्यं सत्यं  
-सत्यं  
-सत्यं प्रियहितं  
-प्रियहितं  
-प्रियहितं च यत्  
-यत्  
-यत् । स्  
-वाध्यायाभ्यसनंस्  
-वाध्यायाभ्यसनं चैव  
-चैव  
-चैव वाङ्मयं  
-वाङ्मयं  
-वाङ्मयं तप  
-तप  
-तप उच्यते  
-उच्यते  
-उच्यते ।।।।।।।। 15 ॥  
-यत् वाक्यम् Speech which अनुद्वेगकरं does not cause stress to others सत्यं is truthful प्रियहितं is  
-pleasing and does good that स्वाध्यायभ्यसनं च and that which involves study of Vedas वाङ्मयं तप:  
-उच्यते such tapas is said to be vaangmaya – austerity of speech.  
-परेषाम्  
-परेषाम् अनुद्वेगकरं  
-अनुद्वेगकरं  
-अनुद्वेगकरं सत्यं  
-सत्यं  
-सत्यं प्रियहितं  
-प्रियहितं  
-प्रियहितं च यद्  
-यद्  
-यद् वाक्यं  
-वाक्यं  
-वाक्यं स्वाध्यायाभ्यसनंस्  
-वाध्यायाभ्यसनंस्  
-वाध्यायाभ्यसनं च इति  
-इति  
-इति एतद्  
-एतद्  
-एतद् वाङ्मयं  
-वाङ्मयं  
-वाङ्मयं तप  
-तप  
-तप उच्यते  
-उच्यते  
-उच्यते ।  
-
-Speech t Speech that which does not cause stress to other, and is truthful, pleasing to others at the same hat which does not cause stress to other, and is truthful, pleasing to others at the same time leads to good and also that which involves vedaadhyayana time leads to good and also that which involves vedaadhyayana – study of Vedas is said to be study of Vedas is said to be tapas of the form of speech.
-
-अनुद्वेगकरम् – That which does not expose secrets of others, does not cause suffering and pain to  
-
-others, does not ridicule others and so on – such speech. And does not cause any fear in others.
-
-Page 29 of 48
-
-[[P30]] सत्यम् – Swamy deshikan says यथार्थदृष्टार्थविषयभूतहितवाक्यम् – Says what is reality and what does  
-good to others – it is said सत्यं भूतहितं प्रोक्तम्. सत्य is one of the कल्याणागुणs told in साधनसप्तक by  
-वाक्यकार टङ्काचार्य. Upanishat says सत्येन लभ्य: तपसा ह्ये  
-ष आत्मा (मु. 3-1-5), तेषामसौ विजो ब्रह्मलोक: न येषु  
-जिम्हमनृतं न मायाचेति (प्र. 1-16) – in whom there is no crookedness, no falsehood and no deceit –  
-
-they attain brahmaloka of Supreme it is said.
-
-प्रियहितम् – Pleasing words which lead to some good to others. It is said सत्यं ब्रूयात् प्रियं ब्रूयात् न ब्रू  
-यात् सत्यमप्रियम् । प्रियं च नानृतं ब्रूयात् एष धर्म: सनातन: ॥ Welcome with pleasant words, supporting  
-
-dharma etc are all said to be priyavacana. One should not praise things which are irrelevant or
-
-unconnected – that is not hitavacana. Hita vacana is said to be that which is पुरुषार्थपर्यवसायि –  
-leads to some good. स्  
-वाध्यायाभ्यसनम् – This is वेदाभ्यास as prescribed – यथाविधि. It applies to only those who are  
-eligible. This is said to be जपयज्ञ्.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

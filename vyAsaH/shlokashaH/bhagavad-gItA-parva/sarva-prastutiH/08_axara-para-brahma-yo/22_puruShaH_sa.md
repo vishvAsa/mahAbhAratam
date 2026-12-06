@@ -58,6 +58,12 @@ title = "22 पुरुषः स"
 विभक्तं विवेचकैर् इति शेषः।  
 विलक्षणम् इति वाऽर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 8.22 8.22
+
+</details>
 </details>
 
 > मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय।  
@@ -90,6 +96,22 @@ title = "22 पुरुषः स"
 
 इति श्रुति-स्मारणाय **येन च परेण पुरुषेणे**त्य् उक्तम्।  
 भक्तेर् अनन्यत्वं कीदृशम्? इत्य् अत्राह -- **अनन्य-चेता** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ज्ञानिनः प्राप्यं तु तस्माद् अत्यन्तविभक्तम् इत्याह –
+
+The ultimate goal attained by Jnani’s is very different and distinct is going to be told. ttained by Jnani’s is very different and distinct is going to be told.
+
+The word तु in this sloka ‘भक्त्या लभ्यः तु अनन्यया’, what is attained through अनन्यभक्ति – undivided devotion is different from and superior to what was told earlier. And that was clearly identified as distinct by the knowledgeable ones is the meaning of विभक्तम्. पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया ।  
+यस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम् ॥ 22 ॥  
+पार्थ Hey Arjuna, भूतानि all beings यस्य अन्तःस्थानि are embedded inside whom येन इदं सर्वं ततं by whom all these sentient and non-sentients are pervaded सः परः पुरुषः such Parama Purusha अनन्यया भक्त्या लभ्यः is attained through untainted single-minded devotion. 'मत्तः परतरं नान्यत् किञ्चिदस्ति धनञ्जय । मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव ॥' (7 ' (7-7)'मामेभ्यः परमव्य यम् परमव्य यम्' (7 ' (7-13)
+
+‘Hey Arjuna, there is nothing else higher than ME. Al ‘Hey Arjuna, there is nothing else higher than ME. All these are strung in ME just as a bunch of l these are strung in ME just as a bunch of gem stones in a thread’ (7-7), ‘ME who is superior to all these and who is immutable’ (7-13) – inside HIM who is addressed in these all the beings exist, by which Parama Purusha all these are pervaded, that Parama Purusha is attainable by single minded devotion as told in the 14 a Purusha is attainable by single minded devotion as told in the 14 th thth sloka ‘not letting their mind rest on anything else all the time’ (8-14). 14).
+
+The word पुरुष denotes Paramatman here. Because it is qualified by परः. It is as told in Purusha Sukta – सहस्र शीर्षा पुरुषः and such usages. The meaning of पुरुष as परमात्मन् is established by means of various aspects such as पुरिशयत्व, पूर्णत्व, पूर्वसद्भाव, पुरुदान and so on. यस्यान्तःस्थानि भूतानि – Though everything inside the sky, it does not have परत्व. Since the word यस्य is used here, it reminds of the supremacy told in previous slokas. So the sloka मत्तः परतरं नान्यत् is refered to in Bhashya. So there is unity in the meanings propounded in earlier and later slokas is the bhava.
+
 </details>
 </details>
 
@@ -160,6 +182,12 @@ It is taught in the Vidya (meditation) of Five Fires: 'Thus, indeed, in the fift
 <details><summary>आदिदेवानन्दः</summary>
 
 On account of the passage, 'He leads them to the Brahman' (Ibid., 4.15.5), which holds that the Brahman is attained by both the knower of real nature of the self and the devotees of the Supreme Person and also because of the axiom of 'results according to efforts' (Tat-kratu-nyaya), the entity self, separated from the inanimate matter, should be constantly meditated upon as having its sole joy in absolute subservience to the Supreme Brahman who is Its self. The self's nature of finding only joy consists in absolute subservience to the Surpeme Person. This is proved from the Srutis like 'He who dwells within the self … whose body is the self' (Sa. Bra., 14.6.5.5.30).
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+येन च परेण पुरुषेण सर्वमिदं ततम् – This is as per Shruti pramanas – यस्मात् परं नापरमस्ति किञ्चित् (श्वे. 3-9, महा) and तेनेदं पूर्णं पुरुषेण सर्वम् (श्वे. 3-9).
+
 </details>
 </details>
 </details>
@@ -239,149 +267,6 @@ As regards meditation being of the nature that ātma shall therein be regarded a
 ‘Who (Brahm) abides in ātma (as Soul……), of Whom ātma is body etc.’[^gov_8_22_13]
 
 [^gov_8_22_13]: Bṛi: Up°: V-7-22, Kāṇva-pāṭha (Ya ātmani tishṭhan……yasy-ātma śarīram &c.)
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P43]] Sloka 8.22 8.22
-
-ज्ञानिनः  
-ज्ञानिनः प्राप्यं  
-प्राप्यं  
-प्राप्यं तुतुतुतु तस्माद्  
-तस्माद्  
-तस्माद् अत्यन्तविभक्तम्  
-अत्यन्तविभक्तम्  
-अत्यन्तविभक्तम् इत्याह  
-इत्याह  
-इत्याह –  
-
-The ultimate goal a The ultimate goal attained by Jnani’s is very different and distinct is going to be told. ttained by Jnani’s is very different and distinct is going to be told.
-
-The word तु in this sloka ‘भक्त्या लभ्य: तु अनन्यया’, what is attained through अनन्यभक्ति – undivided  
-
-devotion is different from and superior to what was told earlier. And that was clearly identified as
-
-distinct by the knowledgeable ones is the meaning of विभक्तम्.  
-पुरुषः  
-पुरुषः स परः  
-परः  
-परः पार्थ  
-पार्थ  
-पार्थ भक्त्या  
-भक्त्या  
-भक्त्या लभ्यस्त्वनन्यया  
-लभ्यस्त्वनन्यया  
-लभ्यस्त्वनन्यया ।  
-यस्यान्तःस्थानि  
-यस्यान्तःस्थानि भूतानि  
-भूतानि  
-भूतानि येन  
-येन  
-येन सर्वमिदं  
-सर्वमिदं  
-सर्वमिदं ततम्  
-ततम्  
-ततम् ।।।।।।।। 22 ॥  
-22 ॥  
-पार्थ Hey Arjuna, भूतानि all beings यस्य अन्त:स्थानि are embedded inside whom येन इदं सर्वं ततं by  
-whom all these sentient and non-sentients are pervaded स: पर: पुरुष: such Parama Purusha  
-अनन्यया भक्त्या लभ्य: is attained through untainted single-minded devotion.  
-'मत्तः  
-मत्तः  
-मत्तः परतरं  
-परतरं  
-परतरं नान्यत्  
-नान्यत्  
-नान्यत् किञ्चिदस्ति  
-किञ्चिदस्ति  
-किञ्चिदस्ति धनञ्जय  
-धनञ्जय  
-धनञ्जय । मयि  
-मयि  
-मयि सर्वमिदं  
-सर्वमिदं  
-सर्वमिदं प्रोतं  
-प्रोतं  
-प्रोतं सूत्रेसूत्रेसूत्रेसूत्रे मणिगणा  
-णिगणा  
-णिगणा इव  
-इव  
-इव ।।।।।।।।' (7  
-
-' (7 ' (7-7)' 7)'
-
-7)'मामेभ्यः  
-मामेभ्यः  
-मामेभ्यः परमव्य  
-यम्  
-परमव्य  
-यम्' (7  
-
-' (7 ' (7-13)
-
-13)
-
-इत्यादिना  
-इत्यादिना निर्दिष्टस्  
-य  
-निर्दिष्टस्  
-य यस्यान्तःस्थानि  
-यस्यान्तःस्थानि  
-यस्यान्तःस्थानि सर्वाणि  
-सर्वाणि  
-सर्वाणि भूतानि  
-भूतानि  
-भूतानि, , , , येन  
-येन  
-येन च परेण  
-परेण  
-परेण पुरुषेण  
-पुरुषेण  
-पुरुषेण सर्वम्  
-सर्वम्  
-सर्वम् इदं  
-इदं  
-इदं ततं  
-ततं  
-ततं, स पर  
-पर  
-पर: : : : पुरुषो  
-पुरुषो  
-पुरुषो 'अनन्यचेताः  
-अनन्यचेताः  
-सततम्  
-सततम्' (8  
-
-' (8 ' (8-14)
-
-14)
-
-14) इति  
-इति  
-इति अनन्यया  
-अनन्यया  
-अनन्यया भक्त्या  
-भक्त्या  
-भक्त्या लभ्यः  
-लभ्यः  
-लभ्यः ।  
-
-‘Hey Arjuna, there is nothing else higher than ME. Al ‘Hey Arjuna, there is nothing else higher than ME. All these are strung in ME just as a bunch of l these are strung in ME just as a bunch of gem stones in a thread’ (7 gem stones in a thread’ (7-7), ‘ME who is superior to all these and who is immutable’ (7 7), ‘ME who is superior to all these and who is immutable’ (7 7), ‘ME who is superior to all these and who is immutable’ (7-13) 13)
-
-13) – inside HIM who is addressed in these all the beings exist, by which Parama Purusha all these Page 43 of 57 [[P44]] are pervaded, are pervaded, that Param that Param that Parama Purusha is attainable by single minded devotion as told in the 14 a Purusha is attainable by single minded devotion as told in the 14 th thth sloka ‘not letting their mind rest on anything else all the time’ (8 sloka ‘not letting their mind rest on anything else all the time’ (8-14). 14).
-
-The word पुरुष denotes Paramatman here. Because it is qualified by पर:. It is as told in Purusha  
-Sukta – सहस्र शीर्षा पुरुष: and such usages. The meaning of पुरुष as परमात्मन् is established by  
-means of various aspects such as पुरिशयत्व, पूर्णत्व, पूर्वसद्भाव, पुरुदान and so on.  
-यस्यान्त:स्थानि भूतानि – Though everything inside the sky, it does not have परत्व. Since the word  
-यस्य is used here, it reminds of the supremacy told in previous slokas. So the sloka मत्त: परतरं  
-नान्यत् is refered to in Bhashya. So there is unity in the meanings propounded in earlier and later  
-
-slokas is the bhava.
-
-येन च परेण पुरुषेण सर्वमिदं ततम् – This is as per Shruti pramanas – यस्मात् परं नापरमस्ति किञ्चित् (श्वे. 3-9,  
-महा) and तेनेदं पूर्णं पुरुषेण सर्वम् (श्वे. 3-9).
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

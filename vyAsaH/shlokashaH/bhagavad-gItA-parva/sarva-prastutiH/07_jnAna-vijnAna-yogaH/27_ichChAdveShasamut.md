@@ -48,6 +48,22 @@ As soon as beings are born they are deluded. This delusion springs from sense ex
 पदार्थम् अन्वयार्थं च दर्शयति -- **इच्छा-द्वेषाभ्याम्** इति।  
 इच्छा-द्वेषाभ्यां समुत्तिष्ठतीति **इच्छा-द्वेष-समुत्थः**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तथाहि –
+
+It is like that only.
+
+It was told that no one among people existing at all three times did know HIM and that was to highlight the rarity of a Jnani. Now the cause of such ignorance with respect to Bhagavan is going to be told.
+
+भारत Hey Arjuna, परंतप hey Parantapa, (one who make his enemies suffer) इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन By the Moha or misconception born of desire and hatred due to karma done in earlier births, सर्वभूतानि all beings सर्गे at the time of birth itself संमोहं यान्ति get deluded. इच्छाद्वेषाभ्यां समुत्थितेन शीतोष्णादिद्वन्द्वाख्येन मोहेन सर्वभूतानि सर्गे - जन्मकाल एव संमोहं यान्ति । एतद् उक्तं भवति
+- गुणमयेषु सुखदुःखादि द्वन्द्वेषु पूर्वपूर्वजन्मनि यद्विषयौ इच्छाद्वेषौ अभ्यस्तौ, तद्वासनया पुनरपि जन्मकाल एव तदेव द्वन्द्वाख्यम् इच्छाद्वेषविषयत्वेन समुत्थितं भूतानां मोहनं भवति; तेन मोहेन सर्वभूतानि संमोहं यान्ति, तद्विषयेच्छाद्वेषस्वभावानि भवन्ति, न मत्संश्लेषवियोगसुखदुःखस्वभावानि । ज्ञानी तु मत्संश्लेषवियोगैकसुखदुःखस्वभावः, न तत्स्वभावं किमपि भूतं जायते इति ।  
+इच्छाद्वेषाभ्यां समुत्थितेन शीतोष्णादिद्वन्द्वाख्येन मोहेन सर्वभूतानि सर्गे - जन्मकाल एव संमोहं यान्ति – All embodied bodied souls get deluded at the time of creation itself due to misconception called the dualities of life such as heat, cold etc. which arises from likes and dislikes.
+
+इच्छाद्वेषाभ्यां समुत्थितेन – The पदार्थ and अन्वयार्थ are shown by this. इच्छाद्वेषाभ्यां समुत्तिष्ठतीति इच्छाद्वेषसमुत्थः. These dualities arise out of likes and dislikes (or desire and hatred). How can such likes or dislikes happen at the time of birth itself? There can be no cause present at that time? Even if it is present, why can’t it be with respect to भगवद्संश्लेषविश्लेष? How can dualities be born of like or dislike as the dualities such as heat or cold happen only during specific seasons and so on and so they have their own causes.
+
+</details>
 </details>
 
 एतद् उक्तं भवति --  
@@ -80,6 +96,18 @@ The purport is this: Desire and hatred for the pairs of opposites like pleasure 
 मोह-शब्दस्य करणे व्युत्पत्त्या द्वन्द्वे प्रयोगः।  
 मोह-कारणस्य मोह-जनने च नात्माश्रयादिर् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एतद् उक्तं भवति - गुणमयेषु सुखदुःखादि द्वन्द्वेषु पूर्वपूर्वजन्मनि यद्विषयौ इच्छाद्वेषौ अभ्यस्तौ, - In the experience of dualities such as happiness and sorrow and others which are made of the three qualities satva, rajas and tamas, in the previous births, with respect to whichever objects the likes and dislikes were experienced repeatedly,
+
+तद्वासनया पुनरपि जन्मकाल एव तदेव द्वन्द्वाख्यम् इच्छाद्वेषविषयत्वेन समुत्थितं भूतानां मोहनं भवति; - by that vaasanaa or reminiscent impression again at the time of birth itself, the same dualities born having the same likes and dislikes as objects delusion of embodied souls happens.
+
+इच्छाद्वेषविषयत्वेन समुत्थितं भूतानां मोहनं भवति; - All these are answered as एतदुक्तं भवति. It is due to जन्मान्तरवासना, the reminiscent impressions formed in earlier births. With respect to whichever objects likes and dislikes were repeatedly experienced in earlier births, the impressions of those experiences with respect to those very objects would be present at the time of birth itself. And due to that there will be absence of experience of association or dissociation with respect to Bhagavan.
+
+The likes or dislikes by themselves are not the dualities. The dualities are heat-cold, happinesssorrow and so on which are the objects of likes and dislikes. They cause misconceptions. And misconception is nothing but having an idea of joy in something which is not really enjoyable and having an idea of sorrow in something which is not to be grieved over – अभोग्ये भोग्यताबुद्धिः, अद्वेष्ये च द्वेष्यता बुद्धिः. मोहेन संमोहं यान्ति – By the objects which cause misconceptions of the nature of dualities such as heat or cold, developing a nature of having like or dislike in those objects only.
+
+</details>
 </details>
 
 तद्-विषयेच्छा-द्वेष-स्वभावानि भवन्ति, न मत्-संश्लेष-वियोग--सुख-दुःख-स्वभावानि।
@@ -96,6 +124,14 @@ It becomes their nature to have love or hatred for such objects, in place of hav
 अभोग्ये भोग्यता-बुद्धिर् अद्वेष्ये च द्वेष्यता-बुद्धिर् इह सम्मोह इत्य् अभिप्रायेणाह -- **तद्-विषयेति**।  
 
 एवं-विध-सम्मोह-वशाद् इच्छा-द्वेषयोः साक्षात्-प्राप्त-विषय-परित्यागं दर्शयति -- **न मत्-संश्लेषेति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तेन मोहेन सर्वभूतानि संमोहं यान्ति, तद्विषयेच्छाद्वेषस्वभावानि भवन्ति, न मत्संश्लेषवियोग-सुखदुःखस्वभावानि – by that misconception all embodied souls become deluded means it becomes their nature to like or dislike those respective objects. They do not feel that enjoining with ME is happiness and e objects. They do not feel that enjoining with ME is happiness and separation from ME is grief.
+
+Because they come under the sway of such delusion, they reject what is directly visible to them.
+
 </details>
 </details>
 
@@ -116,6 +152,17 @@ The Jnanin, however, feels happiness when he is in union with Me and misery when
 > तत्-संश्लेष-वियोगैक-सुख-दुःखस् तद्-एक-धीः॥ \[गी.सं. 27\]  
 
 इति सङ्ग्रहः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ज्ञानी तु मत्संश्लेषवियोगैकसुखदुःखस्वभावः, न तत्स्वभावं किमपि भूतं जायते इति – While a Jnani is of the nature that he gets happiness only when he is in union with ME and feels misery only when separated ith ME and feels misery only when separated from ME. No being is born with such nature.
+
+The cause of ignorance about the nature of Bhagavan which is common to all embodied souls existing at all three times (past, present and future) is told here. By this again the rarity of a Jnani is told.
+
+ज्ञानी तु मत्संश्लेषवियोगैकसुखदुःखस्वभावः, न तत्स्वभावं किमपि भूतं जायते इति – But a Jnani is one who has likes and dislikes in proper aspects – he likes only union with Bhagavan and nothing else please him. Separation from Bhagavan only is displeasing to him. So he is very different from others and is very rare to find. That is told as ज्ञानी तु परमैकान्ती तदायत्तात्मजीवनः ।  
+तत्संश्लेषवियोगैकसुखदुःखस्तदेकधीः । (गी.सं.29) in Gitartha Sangraha by Bhagavad Yamunacharya. In Bhashya तत् in न तत्स्वभावं किमपि shows opposite of such nature. This also means when one attains such Jnana they will not be born again.
+
 </details>
 </details>
 
@@ -142,283 +189,6 @@ No other being is born with such a nature as found in the Jnanin.
 From the very start of incarnate existence, all creatures are inveigled into the trap set by the 'pairs'—cold-heats, joy-griefs etc¹—, generated by desires and aversions.
 
 The purport is, that in whatever guṇa-sated objects,—viz., the pairs of opposites, happiness, misery etc., in one's past birth,—he had experiences of lovings and hatings, they are transmitted to succeeding births as tendencies or predilections present at time of birth, and these same loving-and-hating-opposites develope and ensnare creatures. The creatures that were under this enchantment, appear as if constituted of those very natures, and feel foreign to the (spiritual) feelings of joy and grief consequent (respectively) on their union with, or separation from, Me. But the jñānī's or the God-saint's nature is essentially that of feeling joy only when in company with Me, and grief, only when severed from Me. Of such a nature, scarcely a creature is born.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P74]] Sloka 27
-
-तथाहि  
-तथाहि –  
-
-It is like that only.
-
-It was told that no one among people existing at all three times did know HIM and that was to highlight the rarity of a Jnani. Now the cause of such ignorance with respect to Bhagavan is going to be told.
-
-इच्छाद्वेषसमुत्थेन  
-इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन  
-द्वन्द्वमोहेन  
-द्वन्द्वमोहेन भारत  
-भारत  
-भारत ।  
-सर्वभूतानि  
-सर्वभूतानि सम्मोहं  
-सम्मोहं  
-सम्मोहं सर्गे  
-सर्गे  
-सर्गे यान्ति  
-यान्ति  
-यान्ति परन्तप  
-परन्तप  
-परन्तप ।।।।।।।। 27 ॥  
-27 ॥  
-भारत Hey Arjuna, परंतप hey Parantapa, (one who make his enemies suffer) इच्छाद्वेषसमुत्थेन  
-द्वन्द्वमोहेन By the Moha or misconception born of desire and hatred due to karma done in earlier  
-births, सर्वभूतानि all beings सर्गे at the time of birth itself संमोहं यान्ति get deluded.  
-इच्छाद्वेषाभ्यां  
-इच्छाद्वेषाभ्यां समुत्थितेन  
-समुत्थितेन  
-समुत्थितेन शीतोष्णादिद्वन्द्वाख्येन  
-शीतोष्णादिद्वन्द्वाख्येन  
-शीतोष्णादिद्वन्द्वाख्येन मोहेन  
-मोहेन  
-मोहेन सर्वभूतानि  
-सर्वभूतानि  
-सर्वभूतानि सर्गे  
-सर्गे  
-सर्गे - जन्मकाल  
-जन्मकाल  
-जन्मकाल एव  
-एव  
-एव संमोहं  
-संमोहं  
-संमोहं यान्ति  
-यान्ति  
-यान्ति । एतद्  
-एतद्  
-एतद् उक्तं  
-उक्तं  
-उक्तं भवति  
-भवति  
-- गुणमयेषु  
-गुणमयेषु  
-गुणमयेषु सुखदुःखादि  
-सुखदुःखादि  
-सुखदुःखादि द्वन्द्वेषु  
-द्वन्द्वेषु  
-द्वन्द्वेषु पूर्वपूर्वजन्मनि  
-पूर्वपूर्वजन्मनि  
-पूर्वपूर्वजन्मनि यद्विषयौ  
-यद्विषयौ  
-यद्विषयौ इच्छाद्वेषौ  
-इच्छाद्वेषौ  
-इच्छाद्वेषौ अभ्यस्तौ  
-अभ्यस्तौ  
-अभ्यस्तौ, , , , तद्वासनया  
-तद्वासनया  
-तद्वासनया पुनरपि  
-पुनरपि  
-पुनरपि जन्मकाल  
-जन्मकाल  
-जन्मकाल एव  
-एव  
-एव तदेव  
-तदेव  
-द्वन्द्वाख्यम्  
-द्वन्द्वाख्यम् इच्छाद्वेषविषयत्वेन  
-इच्छाद्वेषविषयत्वेन  
-इच्छाद्वेषविषयत्वेन समुत्थितं  
-समुत्थितं  
-समुत्थितं भूतानां  
-भूतानां  
-भूतानां मोहनं  
-मोहनं  
-मोहनं भवति  
-भवति  
-भवति; ; ; ; तेन  
-तेन  
-तेन मोहेन  
-मोहेन  
-मोहेन सर्वभूतानि  
-सर्वभूतानि  
-सर्वभूतानि संमोहं  
-संमोहं  
-संमोहं यान्ति  
-यान्ति  
-यान्ति, , , ,  
-तद्वि  
-तद्विषयेच्छाद्वेषस्वभावानि  
-षयेच्छाद्वेषस्वभावानि  
-षयेच्छाद्वेषस्वभावानि भवन्ति  
-भवन्ति  
-भवन्ति, , , , न मत्संश्लेषवियोगसुखदुःखस्वभावानि  
-मत्संश्लेषवियोगसुखदुःखस्वभावानि  
-मत्संश्लेषवियोगसुखदुःखस्वभावानि । ज्ञानी  
-ज्ञानी  
-ज्ञानी तुतुतुतु मत्संश्लेषवियोगैकसुखदुःखस्वभावः  
-मत्संश्लेषवियोगैकसुखदुःखस्वभावः  
-मत्संश्लेषवियोगैकसुखदुःखस्वभावः, , , , न  
-तत्स्वभावं  
-तत्स्वभावं किमपि  
-किमपि  
-किमपि भूतं  
-भूतं  
-भूतं जायते  
-जायते  
-जायते इति  
-इति  
-इति ।  
-इच्छाद्वेषाभ्यां  
-इच्छाद्वेषाभ्यां समुत्थितेन  
-समुत्थितेन  
-समुत्थितेन शीतोष्णादिद्वन्द्वाख्येन  
-शीतोष्णादिद्वन्द्वाख्येन  
-शीतोष्णादिद्वन्द्वाख्येन मोहेन  
-मोहेन  
-मोहेन सर्वभूतानि  
-सर्वभूतानि  
-सर्वभूतानि सर्गे  
-सर्गे  
-सर्गे - जन्मकाल  
-जन्मकाल  
-जन्मकाल एव  
-एव  
-एव संमोहं  
-संमोहं  
-संमोहं यान्ति  
-यान्ति  
-यान्ति – All em  
-
-All em All embodied bodied souls get deluded at the time of creation itself due to misconception called the dualities of life such as heat, cold etc. which arises from likes and dislikes. Page 74 of 81
-
-[[P75]] एतद्  
-एतद् उक्तं  
-उक्तं  
-उक्तं भवति  
-भवति  
-भवति - गुणमयेषु  
-गुणमयेषु  
-गुणमयेषु सुखदुःखादि  
-सुखदुःखादि  
-सुखदुःखादि द्वन्द्वेषु  
-द्वन्द्वेषु  
-द्वन्द्वेषु पूर्वपूर्वजन्मनि  
-पूर्वपूर्वजन्मनि  
-पूर्वपूर्वजन्मनि यद्विषयौ  
-यद्विषयौ  
-यद्विषयौ इच्छाद्वेषौ  
-इच्छाद्वेषौ  
-इच्छाद्वेषौ अभ्यस्तौ  
-अभ्यस्तौ  
-अभ्यस्तौ, , , , - In the experience of  
-
-In the experience of dualities such as happiness and sorrow and others which are made of the three qualities satva, rajas and tamas, in the previous births, with respect to whichever objects the likes and dislikes were experienced repeatedly,
-
-तद्वासनया  
-तद्वासनया पुनरपि  
-पुनरपि  
-पुनरपि जन्मकाल  
-जन्मकाल  
-जन्मकाल एव  
-एव  
-एव तदेव  
-तदेव  
-तदेव द्वन्द्वाख्यम्  
-द्वन्द्वाख्यम्  
-द्वन्द्वाख्यम् इच्छाद्वेषविषयत्वेन  
-इच्छाद्वेषविषयत्वेन  
-इच्छाद्वेषविषयत्वेन समुत्थितं  
-समुत्थितं  
-समुत्थितं भूतानां  
-भूतानां  
-भूतानां मोहनं  
-मोहनं  
-मोहनं भवति  
-भवति  
-भवति; ; ; ; - by that  
-
-by that vaasanaa or reminiscent impression again at the time of birth itself, the same dualities born having the same likes and dislikes as objects delusion having the same likes and dislikes as objects delusion of embodied souls happens. of embodied souls happens.
-
-तेन  
-तेन मोहेन  
-मोहेन  
-मोहेन सर्वभूतानि  
-सर्वभूतानि  
-सर्वभूतानि संमोहं  
-संमोहं  
-संमोहं यान्ति  
-यान्ति  
-यान्ति, , , , तद्विषयेच्छाद्वेषस्वभावानि  
-तद्विषयेच्छाद्वेषस्वभावानि  
-तद्विषयेच्छाद्वेषस्वभावानि भवन्ति  
-भवन्ति  
-भवन्ति, , , , न मत्संश्लेषवियोग  
-मत्संश्लेषवियोग  
-मत्संश्लेषवियोग-सुखदुःखस्वभावानि  
-सुखदुःखस्वभावानि  
-सुखदुःखस्वभावानि – by  
-
-by that misconception all embodied souls become deluded means it becomes their nature to like or dislike those respectiv dislike those respective objects. They do not feel that enjoining with ME is happiness and e objects. They do not feel that enjoining with ME is happiness and separation from ME is grief.
-
-ज्ञानी  
-ज्ञानी तुतुतुतु मत्संश्लेषवियोगैकसुखदुःखस्वभावः  
-मत्संश्लेषवियोगैकसुखदुःखस्वभावः  
-मत्संश्लेषवियोगैकसुखदुःखस्वभावः, , , , न तत्स्वभावं  
-तत्स्वभावं  
-तत्स्वभावं किमपि  
-किमपि  
-किमपि भूतं  
-भूतं  
-भूतं जायते  
-जायते  
-जायते इति  
-इति  
-इति – While a Jnani is of the nature  
-
-While a Jnani is of the nature that he gets happiness only when he is in union w that he gets happiness only when he is in union with ME and feels misery only when separated ith ME and feels misery only when separated from ME. No being is born with such nature.
-
-The cause of ignorance about the nature of Bhagavan which is common to all embodied souls existing at all three times (past, present and future) is told here. By this again the rarity of a Jnani is told.
-
-इच्छाद्वेषाभ्यां समुत्थितेन – The पदार्थ and अन्वयार्थ are shown by this. इच्छाद्वेषाभ्यां समुत्तिष्ठतीति  
-इच्छाद्वेषसमुत्थ:. These dualities arise out of likes and dislikes (or desire and hatred). How can  
-
-such likes or dislikes happen at the time of birth itself? There can be no cause present at that
-
-time? Even if it is present, why can’t it be with respect to भगवद्संश्लेषविश्लेष? How can dualities be  
-
-born of like or dislike as the dualities such as heat or cold happen only during specific seasons and so on and so they have their own causes.
-
-शीतोष्णादिद्वन्द्वाख्येन मोहेन सर्वभूतानि सर्गे - जन्मकाल एव संमोहं यान्ति । एतद् उक्तं भवति - गुणमयेषु सुखदुःखादि  
-द्वन्द्वेषु पूर्वपूर्वजन्मनि यद्विषयौ इच्छाद्वेषौ अभ्यस्तौ, तद्वासनया पुनरपि जन्मकाल एव तदेव द्वन्द्वाख्यम्  
-
-Page 75 of 81
-
-[[P76]] इच्छाद्वेषविषयत्वेन समुत्थितं भूतानां मोहनं भवति; - All these are answered as एतदुक्तं भवति. It is due to  
-जन्मान्तरवासना, the reminiscent impressions formed in earlier births. With respect to whichever  
-
-objects likes and dislikes were repeatedly experienced in earlier births, the impressions of those experiences with respect to those very objects would be present at the time of birth itself. And due to that there will be absence of experience of association or dissociation with respect to Bhagavan.
-
-The likes or dislikes by themselves are not the dualities. The dualities are heat-cold, happinesssorrow and so on which are the objects of likes and dislikes. They cause misconceptions. And misconception is nothing but having an idea of joy in something which is not really enjoyable
-
-and having an idea of sorrow in something which is not to be grieved over – अभोग्ये भोग्यताबुद्धि:,  
-अद्वेष्ये च द्वेष्यता बुद्धि:.  
-मोहेन संमोहं यान्ति – By the objects which cause misconceptions of the nature of dualities such as  
-
-heat or cold, developing a nature of having like or dislike in those objects only.
-
-तेन मोहेन सर्वभूतानि संमोहं यान्ति, तद्विषयेच्छाद्वेषस्वभावानि भवन्ति, न मत्संश्लेषवियोगसुखदुःखस्वभावानि –  
-
-Because they come under the sway of such delusion, they reject what is directly visible to them.
-
-ज्ञानी तु मत्संश्लेषवियोगैकसुखदुःखस्वभावः, न तत्स्वभावं किमपि भूतं जायते इति – But a Jnani is one who has  
-
-likes and dislikes in proper aspects – he likes only union with Bhagavan and nothing else please him. Separation from Bhagavan only is displeasing to him. So he is very different from others
-
-and is very rare to find. That is told as ज्ञानी तु परमैकान्ती तदायत्तात्मजीवन: ।  
-तत्संश्लेषवियोगैकसुखदु:खस्तदेकधी: । (गी.सं.29) in Gitartha Sangraha by Bhagavad Yamunacharya. In  
-Bhashya तत् in न तत्स्वभावं किमपि shows opposite of such nature. This also means when one  
-
-attains such Jnana they will not be born again.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

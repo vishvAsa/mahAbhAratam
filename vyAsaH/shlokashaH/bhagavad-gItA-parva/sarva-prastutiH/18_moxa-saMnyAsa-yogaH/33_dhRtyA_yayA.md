@@ -44,6 +44,17 @@ title = "33 धृत्या यया"
 
 That Dhrti by which one through unswerving Yoga sustains the activities of the mind and the vital force and the sense-organs is said to be of the nature of Sattva.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 18.33 18.33
+
+यया धृत्या By which dhruti मनःप्राणेन्द्रियक्रियाः the functions of mind, prana and senses, अव्य भिचारिण्या योगेन धारयते are supported or borne with single minded yoga, सा धृतिः that dhruti or steadfastness पार्थ Hey Arjuna, सात्त्विकी is saatvikee dhruti. यया धृत्या योगेन अव्य भिचारिण्या अव्य भिचारिण्या मनःप्राणेन्द्रियाणां क्रियाः पुरुषो धारयते, योगो - मोक्षसाधनभूतं भगवदुपासनम्, योगेन प्रयोजनभूतेन अव्य भिचारिण्या अव्य भिचारिण्या योगोद्देशेन प्रवृत्ताः तत्साधनभूता मनःप्रभृतीनां क्रियाः यया धृत्या धारयते, सा सात्त्विकी की इत्यर्थः ।  
+यया धृत्या योगेन अव्य भिचारिण्या अव्य भिचारिण्या – By which steadfastness, through unswerving single minded yoga,
+
+मनःप्राणेन्द्रियाणां क्रियाः पुरुषो धारयते, - a person supports or controls the functions of mind, praana and senses,
+
+</details>
 </details>
 
 योगो मोक्ष-साधन-भूतं भगवद्-उपासनम्।
@@ -60,6 +71,12 @@ That Dhrti by which one through unswerving Yoga sustains the activities of the m
 राजस-धृतौ त्रि-वर्गोक्तेर् अपवर्ग-साधन-भूतो योग इह विवक्षितः;  
 स चानन्योपासनम् एव प्राग् अनुशिष्टम् इत्याह --  
 **योगो मोक्ष-साधन-भूतं भगवद्-उपासनम्** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+योगो - मोक्षसाधनभूतं भगवदुपासनम्, - yoga here means upasana of Bhagavan which is the means to attaining moksha,
+
 </details>
 </details>
 
@@ -97,6 +114,30 @@ The meaning is that the Dhrti or fortitude by means of which one sustains the ac
 
 इत्यादिभिर् उत्थान-काल-भावि-योगाङ्ग-निषेवण-रूपेण प्रत्याहारे निरुध्यमान-रूपेण वा।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+योगेन प्रयोजनभूतेन अव्य भिचारिण्या अव्य भिचारिण्या योगोद्देशेन – by means of yoga which is useful, only for the purpose of achiving the end goal of yoga with single minded focus,
+
+प्रवृत्ताः तत्साधनभूता मनःप्रभृतीनां क्रियाः –the functions of the mind, praana and senses which are instruments for achiving it are engaged,
+
+यया धृत्या धारयते, सा सात्त्विकी इत्यर्थः - by which dhruti or steadfastness all these are carried through, that dhruti is saatvikee dhrutih - saatvika dhruti.
+
+योगो - मोक्षसाधनभूतं भगवदुपासनम् – In the next sloka the raajasa dhruti is told where yoga means traivargasaadhana. Hence here yoga is explained as apavarga saadhana –
+
+mokshasaadhanabhuto bhagavadupaasanam. It is same as what was told earlier अनन्योपासना. अव्य भिचारिण्या योगेन – vyabhicaara here is being interested in other benefits – फलान्तरसङ्ग.
+
+Because Yoga is of the nature of immense bliss by its very nature and also through the fruits that it yields. That is explained as योगेन प्रयोजनभूतेन. योगोद्देशेन प्रवृत्ताः - the mindm prana and senses are engaged as useful to achieving yoga. मनःप्राणेन्द्रियाणां क्रियाः - The function of the mind is साक्षात्करणम् – achieving direct perception.
+
+The function of praana is in performance of praanaayaama which helps in winning over the sins which are obstructions to Yoga. It is said, ‘यत्र मनः तत्र वायुः यत्र वायुः तत्र मनः’ meaning they go together always. Also, ‘पुनर्वायुपथं प्राप्य मनो भ्रमति वायुवत्’. Mind also moves around folloing the praana. Indicates that praana and manas go together.
+
+The function of external senses is as told, ‘स्वाध्यायाद्योगमासीत योगात् स्वाध्यायमामनेत् । स् वाध्याययोगसंपत्त्या परमात्मा प्रकाशते’ (वि. 6-6-2) – after getting up from Yoga उत्थानकाल – one should engage in योगाङ्गs - accessories to yoga – such as svaadhyaaya etc. and at the time of प्रत्याहार the senses should be withdrawn. These are the functions of senses towards achieving yoga. Dhruti is the specific expression of buddhi. It is knowledge which is of the nature of firm resolve being formed with discrimination – विवेकपूर्वकनिश्चयज्ञान. It helps one to take to completion whatever is started.
+
+So the steadfastness which one has controlling the mind, senses etc to engage in yoga till the final goal is achieved is saatvika dhruti.
+
+Sloka
+
+</details>
 </details>
 </details>
 
@@ -107,198 +148,6 @@ The meaning is that the Dhrti or fortitude by means of which one sustains the ac
 'That Purpose of unerring Yoga (concentratedness), by the strength of which a person sustains all the energies of manas (mind), prāṇa (vitality), and the senses,' is the paraphrase. Yoga = The meditation on Bhagavān, which is the Means for release (moksha). This Yoga is the only efficacious one and should be done with singleness of purpose: (the efficacy consisting in the effecting of the highest beatific bliss for man, and singleness consisting in the discarding of all other fruits antagonistic to moksha, vide., Tātparya-chandrika).
 
 Now, the mind, the vitality (or the organic life of the body), the senses and all acts of a person, to, as means, be made to be engrossed in the achievement of such a Yoga, is the Sātvika-Purpose or Will.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P71]] Sloka 18.33 18.33
-
-धृत्या  
-धृत्या यया  
-यया  
-यया धारयते  
-धारयते  
-धारयते मनःप्राणेन्द्रियक्रियाः  
-मनःप्राणेन्द्रियक्रियाः  
-मनःप्राणेन्द्रियक्रियाः ।  
-योगेनाव्य  
-भिचारिण्या  
-भिचारिण्या धृतिः  
-धृतिः  
-धृतिः सा  
-सा  
-सा पार्थ  
-पार्थ  
-पार्थ सात्त्विकी  
-सात्त्विकी  
-सात्त्विकी ।।।।।।।। 33 ॥  
-33 ॥  
-यया धृत्या By which dhruti मन:प्राणेन्द्रियक्रिया: the functions of mind, prana and senses, अव्य  
-भिचारिण्या  
-योगेन धारयते are supported or borne with single minded yoga, सा धृति: that dhruti or steadfastness  
-पार्थ Hey Arjuna, सात्त्विकी is saatvikee dhruti.  
-यया  
-यया धृत्या  
-धृत्या  
-धृत्या योगेन  
-योगेन  
-योगेन अव्य  
-भिचारिण्या  
-अव्य  
-भिचारिण्या मनःप्राणेन्द्रियाणां  
-मनःप्राणेन्द्रियाणां  
-मनःप्राणेन्द्रियाणां क्रियाः  
-क्रियाः  
-क्रियाः पुरुषो  
-पुरुषो  
-पुरुषो धारयते  
-धारयते  
-धारयते, , , , योगो  
-योगो  
-योगो - मोक्षसाधनभूतं  
-मोक्षसाधनभूतं  
-मोक्षसाधनभूतं भगवदुपासनम्  
-भगवदुपासनम्  
-भगवदुपासनम्, , , ,  
-योगेन  
-योगेन प्रयोजनभूतेन  
-प्रयोजनभूतेन  
-प्रयोजनभूतेन अव्य  
-भिचारिण्या  
-अव्य  
-भिचारिण्या योगोद्देशेन  
-योगोद्देशेन  
-योगोद्देशेन प्रवृत्ताः  
-प्रवृत्ताः  
-प्रवृत्ताः तत्साधनभूता  
-तत्साधनभूता  
-तत्साधनभूता मनःप्रभृतीनां  
-मनःप्रभृतीनां  
-मनःप्रभृतीनां क्रियाः  
-क्रियाः  
-क्रियाः यया  
-यया  
-यया धृत्या  
-धृत्या  
-धृत्या धारयते  
-धारयते  
-धारयते, , , , सा  
-सा  
-सात्त्वि  
-सात्त्विकी  
-की  
-की इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-यया  
-यया धृत्या  
-धृत्या  
-धृत्या योगेन  
-योगेन  
-योगेन अव्य  
-भिचारिण्या  
-अव्य  
-भिचारिण्या – By which steadfastness, through unswerving single minded yoga,  
-
-By which steadfastness, through unswerving single minded yoga,
-
-मनःप्राणेन्द्रियाणां  
-मनःप्राणेन्द्रियाणां क्रियाः  
-क्रियाः  
-क्रियाः पुरुषो  
-पुरुषो  
-पुरुषो धारयते  
-धारयते  
-धारयते, , , , - a person supports  
-
-a person supports a person supports or controls or controls or controls the functions of mind, praana the functions of mind, praana and senses, Page 71 of 83
-
-[[P72]] योगो  
-योगो - मोक्षसाधनभूतं  
-मोक्षसाधनभूतं  
-मोक्षसाधनभूतं भगव  
-भगव  
-भगवदुपासनम्  
-दुपासनम्  
-दुपासनम्, , , , - yoga here means upasana of Bhagavan which is the means to  
-
-yoga here means upasana of Bhagavan which is the means to attaining moksha,
-
-योगेन  
-योगेन प्रयोजनभूतेन  
-प्रयोजनभूतेन  
-प्रयोजनभूतेन अव्य  
-भिचारिण्या  
-अव्य  
-भिचारिण्या योगोद्देशेन  
-योगोद्देशेन  
-योगोद्देशेन – by means of yoga which is useful, only  
-
-by means of yoga which is useful, only by means of yoga which is useful, only for the purpose for the purpose of achiving of achiving the the the end goal end goal end goal of of of yoga with single minded focus yoga with single minded focus yoga with single minded focus,
-
-प्रवृत्ताः  
-प्रवृत्ताः तत्साधनभूता  
-तत्साधनभूता  
-तत्साधनभूता मनःप्रभृतीनां  
-मनःप्रभृतीनां  
-मनःप्रभृतीनां क्रियाः  
-क्रियाः  
-क्रियाः –the functions of the mind, praana and senses which are  
-
-the functions of the mind, praana and senses which are instruments for achiving it are engaged,
-
-यया  
-यया धृत्या  
-धृत्या  
-धृत्या धारयते  
-धारयते  
-धारयते, , , , सा  
-सा  
-सा सात्त्विकी  
-सात्त्विकी  
-सात्त्विकी इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः - by which dhruti or steadfastness all these are carried  
-
-by which dhruti or steadfastness all these are carried through, that dhruti through, that dhruti is saatvikee dhrutih is saatvikee dhrutih is saatvikee dhrutih - saatvika dhruti.
-
-saatvika dhruti.
-
-योगो - मोक्षसाधनभूतं भगवदुपासनम् – In the next sloka the raajasa dhruti is told where yoga means  
-
-traivargasaadhana. Hence here yoga is explained as apavarga saadhana –
-
-mokshasaadhanabhuto bhagavadupaasanam. It is same as what was told earlier अनन्योपासना.  
-अव्य  
-भिचारिण्या योगेन – vyabhicaara here is being interested in other benefits – फलान्तरसङ्ग.  
-
-Because Yoga is of the nature of immense bliss by its very nature and also through the fruits
-
-that it yields. That is explained as योगेन प्रयोजनभूतेन.  
-योगोद्देशेन प्रवृत्ता: - the mindm prana and senses are engaged as useful to achieving yoga.  
-मन:प्राणेन्द्रियाणां क्रिया: - The function of the mind is साक्षात्करणम् – achieving direct perception.  
-
-The function of praana is in performance of praanaayaama which helps in winning over the sins
-
-which are obstructions to Yoga. It is said, ‘यत्र मन: तत्र वायु: यत्र वायु: तत्र मन:’ meaning they go  
-together always. Also, ‘पुनर्वायुपथं प्राप्य मनो भ्रमति वायुवत्’. Mind also moves around folloing the  
-
-praana. Indicates that praana and manas go together.
-
-The function of external senses is as told, ‘स्वाध्यायाद्योगमासीत योगात् स्वाध्यायमामनेत् । स्  
-वाध्याययोगसंपत्त्या परमात्मा प्रकाशते’ (वि. 6-6-2) – after getting up from Yoga उत्थानकाल – one should  
-engage in योगाङ्गs - accessories to yoga – such as svaadhyaaya etc. and at the time of प्रत्याहार  
-
-the senses should be withdrawn. These are the functions of senses towards achieving yoga. Page 72 of 83 [[P73]] Dhruti is the specific expression of buddhi. It is knowledge which is of the nature of firm resolve
-
-being formed with discrimination – विवेकपूर्वकनिश्च  
-यज्ञान. It helps one to take to completion  
-
-whatever is started.
-
-So the steadfastness which one has controlling the mind, senses etc to engage in yoga till the final goal is achieved is saatvika dhruti.
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
