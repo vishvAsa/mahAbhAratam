@@ -1,10 +1,14 @@
 +++
 title = "16 बहिरन्तश्च भूतानामचरम्"
 +++
-
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[१८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

@@ -1,7 +1,6 @@
 +++
 title = "30 गाण्डीवं स्रंसते"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.30 The bow Gandiva slips from my hand and my skin is burning. I can stand no longer. My mind seems to reel.
@@ -29,7 +28,7 @@ title = "30 गाण्डीवं स्रंसते"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.30 गाण्डीवम् Gandiva; स्रंसते slips; हस्तात् from (my) hand; त्वक् (my) skin; च and; एव also; परिदह्यते burns all over; न not; च and; शक्नोमि (I) am able; अवस्थातुम्; to stand; भ्रमति इव seems whirling; च and; मे my; मनः mind.No Commentary.
+1.30 गाण्डीवम् Gandiva; स्रंसते slips; हस्तात् from (my) hand; त्वक् (my) skin; च and; एव also; परिदह्यते burns all over; न not; च and; शक्नोमि (I) am able; अवस्थातुम्; to stand; भ्रमति इव seems whirling; च and; मे my; मनः mind.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -61,7 +60,7 @@ Gândîva slips from my hand, and my skinburns all over, I am not able to stand,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Gâṇḍîva slips from my hand, and my skin burns all over ; I am not able to stand, and my mind is whirling, (30)
+Gâṇḍîva slips from my hand, and my skin burns all over ; I am not able to stand, and my mind is whirling, (30)
 
-** गांडीवं** Gâṇḍîva; **स्रंसते** slips; **हस्तात्** from hand; **त्वक्** skin; and;**एव** also; **परिदह्यते** bums all over;**न** not; **च** and; **शक्नोमि** (I) am able; **अवस्थातुं** to stand; **भ्रमति** wanders; **इव** like; **च** and; **मे** my; **मनः** mind.
+** गांडीवं** Gâṇḍîva; **स्रंसते** slips; **हस्तात्** from hand; **त्वक्** skin; and;**एव** also; **परिदह्यते** bums all over;**न** not; **च** and; **शक्नोमि** (I) am able; **अवस्थातुं** to stand; **भ्रमति** wanders; **इव** like; **च** and; **मे** my; **मनः** mind.
 </details>

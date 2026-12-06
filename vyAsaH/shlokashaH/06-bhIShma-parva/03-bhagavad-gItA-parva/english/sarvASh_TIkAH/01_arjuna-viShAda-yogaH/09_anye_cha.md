@@ -1,7 +1,6 @@
 +++
 title = "09 अन्ये च"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.9 And there are many other heroes who are determined to give up their lives for my sake. They all are experts in using manifold missiles and are dexterous in battle.
@@ -29,7 +28,7 @@ title = "09 अन्ये च"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.9 अन्ये others; च and; बहवः many; शूराः heroes; मदर्थे for my sake; त्यक्तजीविताः who are ready to give up their lives; नानाशस्त्रप्रहरणाः armed with various weapons and missiles; सर्वे all; युद्धविशारदाः wellskilled in battle.No Commentary.
+1.9 अन्ये others; च and; बहवः many; शूराः heroes; मदर्थे for my sake; त्यक्तजीविताः who are ready to give up their lives; नानाशस्त्रप्रहरणाः armed with various weapons and missiles; सर्वे all; युद्धविशारदाः wellskilled in battle.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

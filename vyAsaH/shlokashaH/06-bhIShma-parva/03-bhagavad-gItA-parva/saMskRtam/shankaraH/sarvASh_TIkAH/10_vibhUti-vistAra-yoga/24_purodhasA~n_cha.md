@@ -153,3 +153,9 @@ Brihaspati is the chief of priests, because he is the household priest of Indra.
 
 अस्मि।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.24॥**पुरोधसामिति।** पुरोधसां मध्ये देवपुरोहितत्वान्मुख्यं बृहस्पतिं मां विद्धि। सेनानीनां सेनापतीनां मध्ये देवसेनापतिः स्कन्दोऽहमस्मि। सरसां स्थिरजलाशयानां मध्ये समुद्रोऽस्मि।
+
+</details>

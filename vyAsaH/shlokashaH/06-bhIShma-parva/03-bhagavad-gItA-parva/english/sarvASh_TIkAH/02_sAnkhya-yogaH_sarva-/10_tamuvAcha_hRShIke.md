@@ -1,7 +1,6 @@
 +++
 title = "10 तमुवाच हृषीकेशः"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.10 O King, to him who was thus sorrowing between the two armies, Sri Krsna spoke the following words, as if smiling (by way of ridicule).
@@ -29,7 +28,7 @@ title = "10 तमुवाच हृषीकेशः"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.10 तम् to him; उवाच spoke; हृषीकेशः Hrishikesha; प्रहसन् smiling; इव as it were; भारत O Bharata; सेनयोः of the armies; उभयोः (of) both; मध्ये in the middle; विषीदन्तम् despondent; इदम् this; वचः word.No commentary.
+2.10 तम् to him; उवाच spoke; हृषीकेशः Hrishikesha; प्रहसन् smiling; इव as it were; भारत O Bharata; सेनयोः of the armies; उभयोः (of) both; मध्ये in the middle; विषीदन्तम् despondent; इदम् this; वचः word.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -58,7 +57,7 @@ Then HrishÎkesha, smiling, as it were, O Bhârata, spake these words to him, de
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then Hṛiṣhîkesha, smiling, as it were O Bhârata, spake these words, in the midst of the two armies, to him, despondent. (10)
+Then Hṛiṣhîkesha, smiling, as it were O Bhârata, spake these words, in the midst of the two armies, to him, despondent. (10)
 
-**तम्** to him; **उवाच** said; **हृषीकेशः**Hṛiṣhîkesha; **प्रहसन्** smiling; **इव** as it were; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **विषीदंतम** despondent; **इदं** this; **वचः** word.
+**तम्** to him; **उवाच** said; **हृषीकेशः**Hṛiṣhîkesha; **प्रहसन्** smiling; **इव** as it were; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **विषीदंतम** despondent; **इदं** this; **वचः** word.
 </details>

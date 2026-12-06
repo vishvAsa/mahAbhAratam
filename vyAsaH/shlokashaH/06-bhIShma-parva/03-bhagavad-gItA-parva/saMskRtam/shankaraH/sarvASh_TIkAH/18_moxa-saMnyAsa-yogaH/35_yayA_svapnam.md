@@ -139,3 +139,9 @@ The stupid man holds sensual gratification in high esteem and never gives up las
 
 ययेति । तामसी तमःप्रभवा ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.35॥ तामसीं धृतिमाह **-- ययेति।** दुष्टा अविवेकबहुला मेधा यस्य स दुर्मेधाः पुरुषः यया धृत्या स्वप्नादीन्न विमुञ्चति पुनःपुनरावर्तयति। स्वप्नोऽत्र निद्रा। सा धृतिस्तामसी।
+
+</details>

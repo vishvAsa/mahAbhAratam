@@ -1,7 +1,6 @@
 +++
 title = "16 किङ् कर्म"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 4.16 What is action; What is non-action; Even the wise are puzzled in respect of these. I shall declare to you that kind of action by knowing which you will be freed from evil.
@@ -29,7 +28,7 @@ title = "16 किङ् कर्म"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.16 किम् what; कर्म action; किम् what; अकर्म inaction; इति thus; कवयः wise; अपि also; अत्र in this; मोहिताः (are) deluded; तत् that; ते to thee; कर्म action; प्रवक्ष्यामि (I) shall teach; यत् which; ज्ञात्वा having known; मोक्ष्यसे (thou) shalt be liberated; अशुभात् from evil.No Commentary.
+4.16 किम् what; कर्म action; किम् what; अकर्म inaction; इति thus; कवयः wise; अपि also; अत्र in this; मोहिताः (are) deluded; तत् that; ते to thee; कर्म action; प्रवक्ष्यामि (I) shall teach; यत् which; ज्ञात्वा having known; मोक्ष्यसे (thou) shalt be liberated; अशुभात् from evil.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

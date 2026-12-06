@@ -1,7 +1,6 @@
 +++
 title = "13 ततः शङ्खाश्च"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.13 Then suddenly conchs and kettle drums, trumpets, tabors and blow horns blared forth; and the sound was terrific.
@@ -29,7 +28,7 @@ title = "13 ततः शङ्खाश्च"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.13 ततः then शङ्खाः conches; च and; भेर्यः kettledrums; च and; पणवानकगोमुखाः tabors; drums and cowhorns; सहसा एव ite suddenly; अभ्यहन्यन्त blared forth; सः that; शब्दः sound; तुमुलः tremendous; अभवत् was.No Commentary.
+1.13 ततः then शङ्खाः conches; च and; भेर्यः kettledrums; च and; पणवानकगोमुखाः tabors; drums and cowhorns; सहसा एव ite suddenly; अभ्यहन्यन्त blared forth; सः that; शब्दः sound; तुमुलः tremendous; अभवत् was.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

@@ -1,7 +1,6 @@
 +++
 title = "21 हृषीकेशन् तदा"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.21 And he spoke, O lord of earth, these words to Sri Krsna... Arjuna said: ...Draw up my chariot, O Krsna, between the two armies,
@@ -29,7 +28,7 @@ title = "21 हृषीकेशन् तदा"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.21 -- 1.22 सेनयोः of the armies; उभयोः of both; मध्ये in the middle; रथम् car; स्थापय place; मे my; अच्युत O Achyuta (O changeless; Krishna); यावत् while; एतान् these; निरीक्षे behold; अहम् I; योद्धुकामान् desirous to fight; अवस्थितान् standing; कैः with whom; मया by me; सह together; योद्धव्यम् must be fought; अस्मिन् in this; रणसमुद्यमे eve of battle.No Commentary.
+1.21 -- 1.22 सेनयोः of the armies; उभयोः of both; मध्ये in the middle; रथम् car; स्थापय place; मे my; अच्युत O Achyuta (O changeless; Krishna); यावत् while; एतान् these; निरीक्षे behold; अहम् I; योद्धुकामान् desirous to fight; अवस्थितान् standing; कैः with whom; मया by me; सह together; योद्धव्यम् must be fought; अस्मिन् in this; रणसमुद्यमे eve of battle.
 </details>
 
 <details><summary>Swarupananda</summary>
@@ -52,11 +51,11 @@ In the midst, between the two armies, stay mychariot, O Achyuta[^17],(21)
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-And spake this word to Hṛiṣhîkesha, O Lord of earth:
+And spake this word to Hṛiṣhîkesha, O Lord of earth:
 
 **Arjuna said:**
 
 “In the midst, between the two armies, stay my chariot, O Achyuta, (21)
 
-**हृषीकेशं**to Hṛiṣhîkesha; **तदा** then ; **वाक्यम्** sentence; **इदम्** this; **आह** said; **महीपते = मह्याः पते** of earth, O Lord; **अर्जुन** Arjuna; **उवाच** said; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **रथं** car; **स्थापय** stop; **मे** my; **अच्युत** O Immutable.
+**हृषीकेशं**to Hṛiṣhîkesha; **तदा** then ; **वाक्यम्** sentence; **इदम्** this; **आह** said; **महीपते = मह्याः पते** of earth, O Lord; **अर्जुन** Arjuna; **उवाच** said; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **रथं** car; **स्थापय** stop; **मे** my; **अच्युत** O Immutable.
 </details>

@@ -1,6 +1,10 @@
 +++
 title = "20 अथ व्यवस्थितान्"
 +++
+<details><summary>रामानुजः</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
 
 <details><summary>वेदान्तदेशिकः</summary>
 
@@ -47,11 +51,6 @@ title = "20 अथ व्यवस्थितान्"
 उत्तरस् तु श्लोकः प्रति-सैन्य-स्थित--धार्तराष्ट्र-सहाय-विषय इति व्यक्त एव।  
 
 प्राग् एव तेषां विदितत्वे ऽपि
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
 
 <details><summary>Govindacharya</summary>

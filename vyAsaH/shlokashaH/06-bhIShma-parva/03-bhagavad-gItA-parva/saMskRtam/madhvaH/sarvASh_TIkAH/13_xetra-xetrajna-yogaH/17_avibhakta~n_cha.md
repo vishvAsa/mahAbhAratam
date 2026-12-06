@@ -1,12 +1,6 @@
 +++
 title = "17 अविभक्तञ् च"
 +++
-
-<details><summary>मध्वः - मूलम्</summary>
-
-॥13.17॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 It is inside and outside all beings; it is unmoving as well as moving; being very subtle it is incomprehensible; it remains far and near.

@@ -1,7 +1,6 @@
 +++
 title = "09 एवमुक्त्वा हृषीकेशम्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.9 Sanjaya said Having spoken thus to Sri Krsna, Arjuna, the coneror of sleep and the scorcher of foes, said, 'I will not fight' and became silent.
@@ -29,7 +28,7 @@ title = "09 एवमुक्त्वा हृषीकेशम्"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.9 एवम् thus; उक्त्वा having spoken; हृषीकेशम् to Hrishikesha; गुडाकेशः Arjuna (the coneror of sleep); परन्तप destroyer of foes; न योत्स्ये I will not fight; इति thus; गोविन्दम् to Govinda; उक्त्वा having said; तूष्णीम् silent; बभूव ह became.No commentary.
+2.9 एवम् thus; उक्त्वा having spoken; हृषीकेशम् to Hrishikesha; गुडाकेशः Arjuna (the coneror of sleep); परन्तप destroyer of foes; न योत्स्ये I will not fight; इति thus; गोविन्दम् to Govinda; उक्त्वा having said; तूष्णीम् silent; बभूव ह became.
 </details>
 
 <details><summary>Telang</summary>
@@ -115,7 +114,7 @@ Gudâkesha, conqueror of his foes, having thusaddressed Hrishîkesha and said to
 
 **Saṅjaya said :**
 
-Guḍâkesha, conqueror of his foes, having thus addressed Hṛiṣhîkesha, and said to Govinda, “I will not fight !” became silent. (9)
+Guḍâkesha, conqueror of his foes, having thus addressed Hṛiṣhîkesha, and said to Govinda, “I will not fight !” became silent. (9)
 
-**एवं** thus; **उक्त्वा** having spoken; **हृषीकेशं** to Hṛiṣhîkesha; **गुडाकेश** : Guḍâkesha; **परंतपः** destroyer of foes; **न** not; **योत्स्ये**(I) will fight; **इति** thus; **गोविंदम्** to Govinda; **उक्त्वा** having said; **तूष्णीं**silent; **बभूव** became; **ह**(particle).
+**एवं** thus; **उक्त्वा** having spoken; **हृषीकेशं** to Hṛiṣhîkesha; **गुडाकेश** : Guḍâkesha; **परंतपः** destroyer of foes; **न** not; **योत्स्ये**(I) will fight; **इति** thus; **गोविंदम्** to Govinda; **उक्त्वा** having said; **तूष्णीं**silent; **बभूव** became; **ह**(particle).
 </details>

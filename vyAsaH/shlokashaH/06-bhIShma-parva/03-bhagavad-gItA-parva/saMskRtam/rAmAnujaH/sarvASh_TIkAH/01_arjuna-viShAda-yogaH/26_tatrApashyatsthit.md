@@ -1,6 +1,10 @@
 +++
 title = "26 तत्रापश्यत्स्थितान्पार्थः"
 +++
+<details><summary>रामानुजः</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
 
 <details><summary>वेदान्तदेशिकः</summary>
 
@@ -60,11 +64,6 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 **सेनयोर् उभयोर् अपि** -- एकैकस्यां +++(मुद्रणे 'एकै स्यां')+++ सेनायाम् एते सर्वे प्रायशो विद्यन्त इति भावः।  
 **समीक्ष्य** -- शास्त्र-लोक-यात्रा-युक्तम् अवलोक्येत्य् अर्थः।  
 **सर्वान् बन्धून्** -- न ह्य् अत्रानागतः कश्चिद् बन्धुर् अवशिष्यत इति भावः।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
 
 <details><summary>Govindacharya</summary>

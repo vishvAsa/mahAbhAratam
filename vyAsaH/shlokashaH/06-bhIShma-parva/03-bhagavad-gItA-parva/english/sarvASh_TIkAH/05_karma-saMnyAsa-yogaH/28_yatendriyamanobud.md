@@ -1,7 +1,6 @@
 +++
 title = "28 यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 5.28 The sage who has controlled his senses, mind and intellect, who is intent on release as his final goal, freed for ever from desire, fear and wrath - is indeed liberated forever.
@@ -9,7 +8,7 @@ title = "28 यतेन्द्रियमनोबुद्धिर्म�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.27-5.28 Keeping the external objects outside, the eyes at the juncture of the eye-brows, and making eal the outgoing and incoming breaths that move through the nostrils, the contemplative who has control over his organs, mind and intellect should be fully intent on Liberation and free from desire, fear and anger. He who is ever is verily free.
+[[२७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>

@@ -1,7 +1,6 @@
 +++
 title = "02 श्री भगवानुवाच"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.2 The Lord said Whence comes on you this despondency, O Arjuna, in this crisis; It is unift for a noble person. It is disgraceful and it obstructs one's attainment of heaven.
@@ -29,7 +28,7 @@ title = "02 श्री भगवानुवाच"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.2 कुतः whence; त्वा upon thee; कश्मलम् dejection; इदम् this; विषमे in perilous strait; समुपस्थितम् comes; अनार्यजुष्टम् unworthy (unaryanlike); अस्वर्ग्यम् heavenexcluding; अकीर्तिकरम् disgraceful; अर्जुन O Arjuna.No commentary.
+2.2 कुतः whence; त्वा upon thee; कश्मलम् dejection; इदम् this; विषमे in perilous strait; समुपस्थितम् comes; अनार्यजुष्टम् unworthy (unaryanlike); अस्वर्ग्यम् heavenexcluding; अकीर्तिकरम् disgraceful; अर्जुन O Arjuna.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -77,5 +76,5 @@ Whence hath this dejection befallen thee in this perilous strait, ignoble, heave
 
 **कुतः** whence; **त्वा**thee; **कश्मलम्** dejection; **इदं** this; **विषमे** in difficulty; **समुपस्थितम्**happened; **अनार्यजुष्टम् = अना-**
 
-**र्यैः जुष्टम्** by non-Âryans, rejoiced in ( practised ); **अस्वर्ग्यम्** unheavenly (not leading to Svarga); **अकीर्तिकरम्** un-famemaking **अर्जुन** O Arjuna.
+**र्यैः जुष्टम्** by non-Âryans, rejoiced in ( practised ); **अस्वर्ग्यम्** unheavenly (not leading to Svarga); **अकीर्तिकरम्** un-famemaking **अर्जुन** O Arjuna.
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "33 येषामर्थे काङ्क्षितम्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.33 Those for whose sake we do desire empire, enjoyment and pleasures, stand here in war renouncing life and wealth----
@@ -9,7 +8,7 @@ title = "33 येषामर्थे काङ्क्षितम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.32 1.34 O Govinda! What need do we have of a kingdom, or what (need) of enjoyments and livelihood; Those for whom kingdom, enjoyments and pleasures ae desired by us, viz teachers, uncles, fathers-in-law, grandsons, brothers-in-law as also relatives-those very ones stand arrayed for battle risking their lives and wealth.
+[[३२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -29,7 +28,7 @@ title = "33 येषामर्थे काङ्क्षितम्"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.33 येषाम् of whose; अर्थे sake; काङ्क्षितम् (is) desired; नः by us; राज्यम् kingdom; भोगाः enjoyment; सुखानि pleasures; च and; ते they; इमे these; अवस्थिताः stand; युद्धे in battle; प्राणान् life; त्यक्त्वा having abandoned; धनानि wealth; च and.No Commentary.
+1.33 येषाम् of whose; अर्थे sake; काङ्क्षितम् (is) desired; नः by us; राज्यम् kingdom; भोगाः enjoyment; सुखानि pleasures; च and; ते they; इमे these; अवस्थिताः stand; युद्धे in battle; प्राणान् life; त्यक्त्वा having abandoned; धनानि wealth; च and.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

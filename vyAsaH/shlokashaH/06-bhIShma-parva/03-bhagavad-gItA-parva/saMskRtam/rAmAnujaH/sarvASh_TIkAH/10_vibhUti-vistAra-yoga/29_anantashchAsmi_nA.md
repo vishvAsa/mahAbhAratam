@@ -1,7 +1,6 @@
 +++
 title = "29 अनन्तश्चास्मि नागानाम्"
 +++
-
 <details><summary>रामानुजः</summary>
 
 ॥10.29॥
@@ -23,19 +22,6 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 </details>
 
 **नागा** बहु-शिरसः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-Sarpas are single-headed snakes while Nagas are many-headed snakes.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-पर्याययोः सर्प-नाग-शब्दयोः कथं पृथग्-व्यपदेश इत्य् अत्राह -- **सर्पा एक-शिरसः नागा बहु-शिरस** इति।
-</details>
-</details>
 
 **यादांसि** जल-वासिनः; तेषां **वरुणो ऽहम्**; अत्रापि न निर्धारणे षष्ठी;
 

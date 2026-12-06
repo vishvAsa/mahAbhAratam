@@ -1,7 +1,6 @@
 +++
 title = "20 अथ व्यवस्थितान्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.20 Then Arjuna, who had Hanuman as his banner crest, on beholding the sons of Dhrtarastra in array, took up his bow, while missiles were beginning to fly.
@@ -29,7 +28,7 @@ title = "20 अथ व्यवस्थितान्"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.20 अथ now; व्यवस्थितान् standing arrayed; दृष्ट्वा seeing; धार्तराष्ट्रान् Dhritarashtras party; कपिध्वजः monkeyensigned; प्रवृत्ते about to begin; शस्त्रसंपाते discharge of weapons; धनुः bow; उद्यम्य having taken up; पाण्डवः the son of Pandu; हृषीकेशम् to Hrishikesha; तदा then; वाक्यम् word; इदम् this; आह said; महीपते O Lord of the earth.No Commentary.
+1.20 अथ now; व्यवस्थितान् standing arrayed; दृष्ट्वा seeing; धार्तराष्ट्रान् Dhritarashtras party; कपिध्वजः monkeyensigned; प्रवृत्ते about to begin; शस्त्रसंपाते discharge of weapons; धनुः bow; उद्यम्य having taken up; पाण्डवः the son of Pandu; हृषीकेशम् to Hrishikesha; तदा then; वाक्यम् word; इदम् this; आह said; महीपते O Lord of the earth.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -60,7 +59,7 @@ Then, beholding the sons of Dhritarâshtrastanding arrayed, and flight of missil
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then, beholding the sons of Dhṛîtarâṣhṭra standing arrayed, and the flight of missiles about to begin, he whose crest is an ape, the son of Pâṇḍu, took up his bow, (20)
+Then, beholding the sons of Dhṛîtarâṣhṭra standing arrayed, and the flight of missiles about to begin, he whose crest is an ape, the son of Pâṇḍu, took up his bow, (20)
 
-**अथ** now ; **व्यवस्थितान्** standing (in order); **दृष्ट्वा** having seen ; **धार्तराष्ट्रान्** the sons of Dhṛîtarâṣhṭra ; **कपिध्वजः = कपिः ध्वजे यस्य सः** an ape, in flag, whose, he; **प्रवृत्ते** in (the state of) having begun ; **शस्त्रसंपाते = शस्त्राणाम् संपाते** of weapons, in the falling; **धनुः** bow ; **उद्यम्य** having taken up; **पांडवः** the son of Pâṇḍu.
+**अथ** now ; **व्यवस्थितान्** standing (in order); **दृष्ट्वा** having seen ; **धार्तराष्ट्रान्** the sons of Dhṛîtarâṣhṭra ; **कपिध्वजः = कपिः ध्वजे यस्य सः** an ape, in flag, whose, he; **प्रवृत्ते** in (the state of) having begun ; **शस्त्रसंपाते = शस्त्राणाम् संपाते** of weapons, in the falling; **धनुः** bow ; **उद्यम्य** having taken up; **पांडवः** the son of Pâṇḍu.
 </details>

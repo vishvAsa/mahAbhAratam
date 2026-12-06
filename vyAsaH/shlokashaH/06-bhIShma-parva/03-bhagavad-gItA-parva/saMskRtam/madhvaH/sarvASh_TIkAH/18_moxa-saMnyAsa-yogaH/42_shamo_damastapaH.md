@@ -1,12 +1,6 @@
 +++
 title = "42 शमो दमस्तपः"
 +++
-
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.42॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Devotion to the Supreme Being, control over the senses, austerity, purity, forgiveness, and integrity (uprightness), knowledge and wisdom, faith, form the natural (course of) duty of the Brahmana caste.

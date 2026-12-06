@@ -1,7 +1,6 @@
 +++
 title = "31 आख्याहि मे"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 11.31 Tell me who You are with this terrible form; Salutation to You, O Supreme God. Be gracious. I desire to know You, the Primal One. I do not know Your activity.
@@ -29,7 +28,7 @@ title = "31 आख्याहि मे"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.31 आख्याहि tell; मे me; कः who (art); भवान् Thou; उग्ररूपः fierce in form; नमः salutation; अस्तु be; ते to Thee; देववर O God Supreme; प्रसीद have mercy; विज्ञातुम् to know; इच्छामि (I) wish; भवन्तम् Thee; आद्यम् the original Being; न not; हि indeed; प्रजानामि (I) know; तव Thy; प्रवृत्तिम् doing.No Commentary.
+11.31 आख्याहि tell; मे me; कः who (art); भवान् Thou; उग्ररूपः fierce in form; नमः salutation; अस्तु be; ते to Thee; देववर O God Supreme; प्रसीद have mercy; विज्ञातुम् to know; इच्छामि (I) wish; भवन्तम् Thee; आद्यम् the original Being; न not; हि indeed; प्रजानामि (I) know; तव Thy; प्रवृत्तिम् doing.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

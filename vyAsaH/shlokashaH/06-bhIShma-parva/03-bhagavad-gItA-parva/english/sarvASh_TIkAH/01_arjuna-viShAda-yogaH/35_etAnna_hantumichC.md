@@ -1,7 +1,6 @@
 +++
 title = "35 एतान्न हन्तुमिच्छामि"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.35 These I would not slay, though they might slay me, even for the sovereignty of the three worlds - how much less for this earth O Krsna;
@@ -29,7 +28,7 @@ title = "35 एतान्न हन्तुमिच्छामि"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.35 एतान् these; न not; हन्तुम् to kill; इच्छामि (I) wish; घ्नतःअपि even if they kill me; मधुसूदन O Madhusudana (the slayer of Madhu; a demon); अपि even; त्रैलोक्यराज्यस्य dominion over the three worlds; हेतोः for the sake of; किम् how; नु then; महीकृते for the sake of the earth.No Commentary.
+1.35 एतान् these; न not; हन्तुम् to kill; इच्छामि (I) wish; घ्नतःअपि even if they kill me; मधुसूदन O Madhusudana (the slayer of Madhu; a demon); अपि even; त्रैलोक्यराज्यस्य dominion over the three worlds; हेतोः for the sake of; किम् how; नु then; महीकृते for the sake of the earth.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -61,7 +60,7 @@ These I do not wish to kill, though myselfslain, O Madhusûdana[^20],even for th
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth? (35)
+These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth? (35)
 
-**एतान्** these; **न** not; **हेतुम्** to kill; **इच्छामि** (I) wish; **घ्नतः** slaying; **अपि** although; (i. e. although they be slaying me) **मधुसूदन** O Madhûshdana; **अपि** even; **त्रैलोक्यराज्यस्य = त्रैलोक्यस्य राज्यस्य** of three worlds, of kingdom; **हेतोः** of cause (for the sake of); **किं** how; **नु** then; **महीकृते** = **मह्याः कृते** of earth, for the sake.
+**एतान्** these; **न** not; **हेतुम्** to kill; **इच्छामि** (I) wish; **घ्नतः** slaying; **अपि** although; (i. e. although they be slaying me) **मधुसूदन** O Madhûshdana; **अपि** even; **त्रैलोक्यराज्यस्य = त्रैलोक्यस्य राज्यस्य** of three worlds, of kingdom; **हेतोः** of cause (for the sake of); **किं** how; **नु** then; **महीकृते** = **मह्याः कृते** of earth, for the sake.
 </details>

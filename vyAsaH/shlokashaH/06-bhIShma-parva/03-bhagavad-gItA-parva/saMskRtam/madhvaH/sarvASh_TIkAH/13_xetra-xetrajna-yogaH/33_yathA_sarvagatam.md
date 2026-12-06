@@ -1,12 +1,6 @@
 +++
 title = "33 यथा सर्वगतम्"
 +++
-
-<details><summary>मध्वः - मूलम्</summary>
-
-॥13.33॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma is changeless; though present in the body, O Kaunteya, He neither does, nor becomes attached to the consequences.

@@ -1,10 +1,9 @@
 +++
 title = "10 प्रयाणकाले मनसाऽचलेन"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
-8.9 - 8.10 He who, at the time of death, remembers with devotion—with a mind unwavering by the power of Yoga and with the Prāṇa fixed between the eyebrows—, the Omniscient, the Primeval, the Ruler, one subtler than the subtle, the creator of all, whose nature is inconceivable, who is sun-coloured, and who is beyond darkness, reaches that same Divine Supreme Person.
+[[९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>

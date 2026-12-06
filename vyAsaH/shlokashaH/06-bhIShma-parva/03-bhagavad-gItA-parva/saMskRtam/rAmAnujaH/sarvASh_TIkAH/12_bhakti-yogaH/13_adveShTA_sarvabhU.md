@@ -1,7 +1,6 @@
 +++
 title = "13 अद्वेष्टा सर्वभूतानाम्"
 +++
-
 <details><summary>रामानुजः</summary>
 
 अनभिसंहित-फल-कर्म-निष्ठस्योपादेयान् गुणान् आह --
@@ -185,6 +184,25 @@ He is 'content', namely, satisfied with whatever chance may bring him for the su
 
 इति प्राग्-उक्तत्वाच् च।
 </details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥12.14॥ स एव सन्तोषो ऽत्राप्यादरार्थं सङ्ग्रहेणोक्त इत्य् अभिप्रायेणाह -- **यदृच्छोपनतेन येन केनापी**ति।  
+अन्यत्रापि ह्य् उच्यते --  
+
+> येन केनचिद् आच्छन्नो येन केनचिद् आशितः।  
+> यत्र क्वचन-शायी स्यात् तं देवा ब्राह्मणं विदुः \[म.भा.12।245।12\]
+
+इति।  
+
+शास्त्रीयेष्व् अयत्नोपनतेषु प्रभूताल्प-सरस-विरसादि-वैषम्यं नानुसन्धेयम् इति भावः।  
+यथोक्तम् अजगरेण --  
+
+> न सन्निपतितं धर्म्यम् उपभोगं यदृच्छया।  
+> प्रत्याचक्षे न चाप्य् एनम् अनुरुन्धे सु-दुर्लभम् \[ \]
+
+इति।
+</details>
 </details>
 
 **सततं** योगी सततं प्रकृति-वियुक्तात्मानुसन्धान-परः;
@@ -194,6 +212,14 @@ He is 'content', namely, satisfied with whatever chance may bring him for the su
 <details><summary>आदिदेवानन्दः</summary>
 
 He 'ever meditates,' i.e., is constantly intent on contemplating on the self as separate from the body.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सततम्** इति योग-कालोपकारक-वासना-स्थैर्यार्थम्।  
+योग-शब्दश् चात्र योग-दर्शनानुग्राहक-प्राचीनानुसन्धान-परः;  
+साक्षाद्-योगस्य सर्वदा कर्तुम् अशक्यत्वाद्  
+इत्य् अभिप्रायेणाह -- **सततं प्रकृति-वियुक्ते**ति।
 </details>
 </details>
 
@@ -205,6 +231,12 @@ He 'ever meditates,' i.e., is constantly intent on contemplating on the self as 
 
 He is 'self-restrained', namely, he controls the activities of his mind.
 </details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सततम् आत्म-चिन्तनवद् अनात्म-चिन्तन-निवृत्तिर् अपि योगान्तरङ्गम्  
+इति **यतात्म**-शब्देनोच्यत इत्याह -- **नियमित-मनो-वृत्तिर्** इति।
+</details>
 </details>
 
 **दृढ-निश्चयः** -- अध्यात्म-शास्त्रोदितेष्व् अर्थेषु दृढ-निश्चयः;
@@ -214,6 +246,13 @@ He is 'self-restrained', namely, he controls the activities of his mind.
 <details><summary>आदिदेवानन्दः</summary>
 
 He is of 'firm conviction' regarding the meanings taught in the science of the self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अन्येषां यत्र सन्देह-प्रसङ्गः, तत्र ह्य् अस्य निश्चयो वाच्यः;  
+स चात्रानुष्ठानोपकारक एव ग्राह्यः।  
+तद् आह -- **अध्यात्म-शास्त्रे**ति।
 </details>
 </details>
 
@@ -226,6 +265,25 @@ He is of 'firm conviction' regarding the meanings taught in the science of the s
 
 His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicated to Me in the form 'Bhagavan Vasudeva alone is propitiated by disinterested activities, and when duly propitiated, He wil bring about for me the direct vision of the self.'
 </details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**मयि** इत्य् अनेन --  
+
+> अहं हि सर्व-यज्ञानां भोक्ता च प्रभुरेव च \[9।24\]
+
+इत्य् उक्तम् आराध्यत्वं फल-प्रदत्वं चात्र कर्म-योग-निष्ठस्य मनो-बुद्ध्य्-अर्पणार्थम्।  
+अपेक्षितम् अभिसंहितम् इत्य् अभिप्रायेणाह -- **भगवान्** इति।  
+
+भगवच्-छब्देन सकल-फल-प्रदत्त्वौपयिकोभय-लिङ्गत्वोक्तिः।  
+वासुदेव-शब्देन सर्व-कर्माराध्यत्वौपयिक-सर्व-देवतान्तर्यामित्वोक्तिः।  
+वक्तृ-रूप-विवक्षा वा।  
+
+आराध्यत्वेन चिन्तनम् अत्र मनसो ऽर्पणम्।  
+फल-प्रदत्वाध्यवसायो बुद्ध्य्-अर्पणम्।  
+यद् वा द्वयोर् अपि चिन्ताध्यवसायौ भाव्यौ।  
+मनसाध्यवसायो वा मनो-बुद्धिः।
+</details>
 </details>
 
 एवम्भूतो **मद्-भक्तः** एवम्भूतेन कर्म-योगेन मां भजमानो **यः स मे प्रियः।**
@@ -235,6 +293,19 @@ His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicate
 <details><summary>आदिदेवानन्दः</summary>
 
 Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear to Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उद्देश्यांशं निष्कर्षति -- **य एवम्भूतो मद्-भक्त** इति।  
+अशक्तस्य शक्य-निष्ठा-प्रतिपादन-प्रकरणत्वात् साक्षाद्-भक्ति-योग-निष्ठाद् व्यवच्छिन्दन्  
+श्लोक-द्वयस्य पिण्डितार्थम् आह -- **एवम्भूतेन कर्म-योगेने**ति।  
+
+उद्देश्य-विशेषणेष्व् अपि तात्पर्यं मीमांसकैर् एवाङ्गीकृतम्;  
+यत्र विशेषण-प्रयोगस्य गत्य्-अन्तरं नोपलब्धम् इति भावः।  
+
+**प्रियः** प्रीति-विषयः;  
+"प्रीतो ऽहं, तद्-अभिलषितं ददामि" इति भावः।
 </details>
 </details>
 </details>

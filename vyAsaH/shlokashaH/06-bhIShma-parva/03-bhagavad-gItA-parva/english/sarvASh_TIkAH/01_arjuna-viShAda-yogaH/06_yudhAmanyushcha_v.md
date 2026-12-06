@@ -1,7 +1,6 @@
 +++
 title = "06 युधामन्युश्च विक्रान्त"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.6 Yudhamanyu the valiant, and Uttamaujas the strong; and also the son of Subhadra and the sons of Draupadi, all mighty warriors.
@@ -29,7 +28,7 @@ title = "06 युधामन्युश्च विक्रान्त"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.6 युधामन्युः Yudhamanyu; च and; विक्रान्तः the strong; उत्तमौजाः Uttamaujas; च and; वीर्यवान् the brave; सौभद्रः the son of Subhadra; द्रौपदेयाः the sons of Draupadi; च and; सर्वे all; एव even; महारथाः great carwarriors.No Commentary.
+1.6 युधामन्युः Yudhamanyu; च and; विक्रान्तः the strong; उत्तमौजाः Uttamaujas; च and; वीर्यवान् the brave; सौभद्रः the son of Subhadra; द्रौपदेयाः the sons of Draupadi; च and; सर्वे all; एव even; महारथाः great carwarriors.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -52,13 +51,13 @@ Yudhamanyu the strong, and Uttamaujas thebrave; Saubhadra[^5]and the Draupadeyas
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Yudhâmanyu the strong, and Uttamaujâ the brave; Saubhadra and the Draupadeyas, all of great cars. (9)
+Yudhâmanyu the strong, and Uttamaujâ the brave; Saubhadra and the Draupadeyas, all of great cars. (9)
 
-** युधामन्युः** Yudhâmanya ; and; **विक्रांतः** the strong; **उत्तमौजाः** Uttamaujâ; **च** and ; **वीर्यवान्** valiant; **सौभद्रः** Saubhadra; **द्रौपदेयाः**
+** युधामन्युः** Yudhâmanya ; and; **विक्रांतः** the strong; **उत्तमौजाः** Uttamaujâ; **च** and ; **वीर्यवान्** valiant; **सौभद्रः** Saubhadra; **द्रौपदेयाः**
 
 Draupadeyas; **च** and; **सर्व** all; **एव** even; **महारथाः** great earwarriors.
 
 1 The bull, as the emblem of manly strength and vigour, is often used as an epithet of honour.
 
-2 Abhimanyu, the son of Sabhadrâ and Arjuna, and the sons of Draupadî.
+2 Abhimanyu, the son of Sabhadrâ and Arjuna, and the sons of Draupadî.
 </details>

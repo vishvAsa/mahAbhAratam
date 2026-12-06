@@ -1,7 +1,6 @@
 +++
 title = "29 भोक्तारं यज्ञतपसाम्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 5.29 Knowing Me as the enjoyer of all sacrifices and austerities, as the Supreme Lord of all the worlds, as the Friend of every being, he attains peace.
@@ -15,11 +14,6 @@ title = "29 भोक्तारं यज्ञतपसाम्"
 <details><summary>पुरोहितस्वामी</summary>
 
 5.29 Knowing me as Him who gladly receives all offerings of austerity and sacrifice, as the Might Ruler of all the Worlds and the Friend of all beings, he passes to Eternal Peace."
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-5.29. There is no such translation for this sloka.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>

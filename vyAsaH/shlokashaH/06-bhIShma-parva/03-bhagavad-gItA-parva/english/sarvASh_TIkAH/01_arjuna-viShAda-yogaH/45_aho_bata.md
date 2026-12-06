@@ -1,7 +1,6 @@
 +++
 title = "45 अहो बत"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.45 Alas! We have resolved to commit a great sin in that we are ready to slay our kith and kin out of desire for sovereignty and enjoyments.
@@ -29,7 +28,7 @@ title = "45 अहो बत"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.45 अहो बत alas; महत् great; पापम् sin; कर्तुम् to do; व्यवसिताः prepared; वयम् we; यत् that; राज्यसुखलोभेन by the greed of pleasure of kingdom; हन्तुम् to kill; स्वजनम् kinsmen; उद्यताः prepared.No Commentary.
+1.45 अहो बत alas; महत् great; पापम् sin; कर्तुम् to do; व्यवसिताः prepared; वयम् we; यत् that; राज्यसुखलोभेन by the greed of pleasure of kingdom; हन्तुम् to kill; स्वजनम् kinsmen; उद्यताः prepared.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

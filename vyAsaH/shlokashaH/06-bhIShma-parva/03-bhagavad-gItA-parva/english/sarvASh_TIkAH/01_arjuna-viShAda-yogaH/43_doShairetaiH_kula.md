@@ -1,7 +1,6 @@
 +++
 title = "43 दोषैरेतैः कुलघ्नानाम्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.43 By the sins of the clan-destroyers who bring about inter-mixture of classes, the ancient traditions of the clan and class are destroyed.
@@ -29,7 +28,7 @@ title = "43 दोषैरेतैः कुलघ्नानाम्"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.43 दोषैः by evil deeds; एतैः (by) these; कुलघ्नानाम् of the family destroyers; वर्णसङ्करकारकैः causing intermingling of castes; उत्साद्यन्ते are destroyed; जातिधर्माः religious rites of the caste; कुलधर्माः family religious rites; च and; शाश्वताः eternal.No Commentary.
+1.43 दोषैः by evil deeds; एतैः (by) these; कुलघ्नानाम् of the family destroyers; वर्णसङ्करकारकैः causing intermingling of castes; उत्साद्यन्ते are destroyed; जातिधर्माः religious rites of the caste; कुलधर्माः family religious rites; च and; शाश्वताः eternal.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

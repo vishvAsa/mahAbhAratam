@@ -1,7 +1,6 @@
 +++
 title = "14 ततः श्वेतैर्हयैर्युक्ते"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.14 Then Sri Krsna and Arjuna, stationed in their great chariot yoked with white horses, blew their divine conchs.
@@ -29,7 +28,7 @@ title = "14 ततः श्वेतैर्हयैर्युक्ते"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.14 ततः then; श्वेतैः (with) white; हयैः horses; युक्ते yoked; महति magnificent; स्यन्दने in the chariot; स्थितौ seated; माधवः Madhava; पाण्डवः Pandava; the son of Pandu; च and; एव also; दिव्यौ divine; शङ्खौ conches; प्रदध्मतुः blew.No Commentary.
+1.14 ततः then; श्वेतैः (with) white; हयैः horses; युक्ते yoked; महति magnificent; स्यन्दने in the chariot; स्थितौ seated; माधवः Madhava; पाण्डवः Pandava; the son of Pandu; च and; एव also; दिव्यौ divine; शङ्खौ conches; प्रदध्मतुः blew.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -60,11 +59,11 @@ Then, stationed in their great war-chariot,yoked to white horses, Mâdhava[^10]a
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then, stationed in their great war-chariot, yoked to white horses, Mâdhava[^4]and the son of Pâṇḍu[^5]blew their divine conches, (14)
+Then, stationed in their great war-chariot, yoked to white horses, Mâdhava[^4]and the son of Pâṇḍu[^5]blew their divine conches, (14)
 
-[^4]: "Shrî Kriṣhṇa."
+[^4]: "Shrî Kriṣhṇa."
 
 [^5]: "Arjuna."
 
-**ततः** then **; श्वेतैः** (with ) white ; **हयैः** with horses; **युक्ते** (in) yoked ; **महति** (in) great ; **स्यंदने** in war-chariot; **स्थितौ** (two) standing; **माधवः** Mâdhava ; **पांडवः** the son of Pâṇḍu; **च** and; **एव** also ; **दिव्यौ** (two) divine; **शंखौ** (two) conches; **प्रदध्मतुः** (two ) blew .
+**ततः** then **; श्वेतैः** (with ) white ; **हयैः** with horses; **युक्ते** (in) yoked ; **महति** (in) great ; **स्यंदने** in war-chariot; **स्थितौ** (two) standing; **माधवः** Mâdhava ; **पांडवः** the son of Pâṇḍu; **च** and; **एव** also ; **दिव्यौ** (two) divine; **शंखौ** (two) conches; **प्रदध्मतुः** (two ) blew .
 </details>

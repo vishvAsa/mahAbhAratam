@@ -1,7 +1,6 @@
 +++
 title = "04 कथम् भीष्ममहम्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.4 Arjuna said How can I, O slayer of foes, aim arrows in battle against Bhisma and Drona who are worthy of reverence;
@@ -29,7 +28,7 @@ title = "04 कथम् भीष्ममहम्"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.4 कथम् how; भीष्मम् Bhishma; अहम् I; संख्ये in battle; द्रोणम् Drona; च and; मधुसूदन O Madhusudana; इषुभिः with arrows; प्रतियोत्स्यामि shall fight; पूजार्हौ worthy to be worshipped; अरिसूदन O destroyer of enemies.No commentary.
+2.4 कथम् how; भीष्मम् Bhishma; अहम् I; संख्ये in battle; द्रोणम् Drona; च and; मधुसूदन O Madhusudana; इषुभिः with arrows; प्रतियोत्स्यामि shall fight; पूजार्हौ worthy to be worshipped; अरिसूदन O destroyer of enemies.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -65,9 +64,9 @@ How, O Madhusûdana, shall I attack Bhîshmaand Drona with arrows in battle, the
 
 Arjuna said :
 
-How, O Madhusûdana, shall I attack Bhîṣhma and Droṇa with arrows in battle? they who are worthy of reverence, O slayer of foes. (4)
+How, O Madhusûdana, shall I attack Bhîṣhma and Droṇa with arrows in battle? they who are worthy of reverence, O slayer of foes. (4)
 
-**कथं** how; **भीष्मम्** Bhîṣhma; **अहं** I; **संख्ये** in battle;**द्रोणं** Droṇa; **च** and; **मधुसूदन** O Madhusûdana; **इषुभिः** with arrows; **प्रतिथोत्स्यामि** shall I attack; **पूजार्हौ= पूजायाः अर्हौ =**
+**कथं** how; **भीष्मम्** Bhîṣhma; **अहं** I; **संख्ये** in battle;**द्रोणं** Droṇa; **च** and; **मधुसूदन** O Madhusûdana; **इषुभिः** with arrows; **प्रतिथोत्स्यामि** shall I attack; **पूजार्हौ= पूजायाः अर्हौ =**
 
 of worship, the deserving (two) : **अरिसूदन** = **अरीणाम् सूदन** of enemies, O slayer.
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "01 तन् तथा"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.1 Sanjaya said To him, who was thus overcome with pity, whose eyes were wet with tears, who was sorrow-stricken and who bore a bewildered look Sri Krsna spoke as follows:
@@ -29,7 +28,7 @@ title = "01 तन् तथा"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.1 तम् to him; तथा thus; कृपया with pity; आविष्टम् overcome; अश्रुपूर्णाकुलेक्षणम् with eyes filled with tears and agitated; विषीदन्तम् despondent; इदम् this; वाक्यम् speech; उवाच spoke; मघुसूदनः Madhusudana.No commentary.
+2.1 तम् to him; तथा thus; कृपया with pity; आविष्टम् overcome; अश्रुपूर्णाकुलेक्षणम् with eyes filled with tears and agitated; विषीदन्तम् despondent; इदम् this; वाक्यम् speech; उवाच spoke; मघुसूदनः Madhusudana.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -86,7 +85,7 @@ To him thus with pity overcome, with smartingbrimming eyes, despondent, Madhusû
 
 **Saṅjaya said:**
 
-To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words : (1)
+To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words : (1)
 
-**तं** to him; **तथा** thus; **कृपया** with pity; **आविष्टम्** penetrated; **अश्रुपूर्णाकुलेक्षणम् = अश्रुभिः पूर्णे च आकुले च ईक्षणे यस्य तंः** with tears, filled, and, restless (smarting), and, (two) eyes, whose, him; **विषीदतं** (to the) despondent; **इदं** this; **वाक्यम्** speech; **उवाच** spake; **मधुसूदनः** Madhusûdana.
+**तं** to him; **तथा** thus; **कृपया** with pity; **आविष्टम्** penetrated; **अश्रुपूर्णाकुलेक्षणम् = अश्रुभिः पूर्णे च आकुले च ईक्षणे यस्य तंः** with tears, filled, and, restless (smarting), and, (two) eyes, whose, him; **विषीदतं** (to the) despondent; **इदं** this; **वाक्यम्** speech; **उवाच** spake; **मधुसूदनः** Madhusûdana.
 </details>

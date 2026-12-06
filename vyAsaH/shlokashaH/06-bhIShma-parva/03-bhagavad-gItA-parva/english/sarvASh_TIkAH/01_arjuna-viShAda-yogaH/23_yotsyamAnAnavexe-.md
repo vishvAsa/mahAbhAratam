@@ -1,7 +1,6 @@
 +++
 title = "23 योत्स्यमानानवेक्षेऽहं य"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.23 I wish to see those gathered here ready to fight in this battle in order to please the evil-minded son of Dhrtarastra.
@@ -29,7 +28,7 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.23 योत्स्यमानान् with the object of fighting; अवेक्षे observe; अहम् I; ये who; एते those; अत्र here (in this Kurukshetra); समागताः assembled; धार्तराष्ट्रस्य of the son of Dhritarashtra; दुर्बुद्धेः of the evilminded; युद्धे in battle; प्रियचिकीर्षवः wishing to please.No Commentary.
+1.23 योत्स्यमानान् with the object of fighting; अवेक्षे observe; अहम् I; ये who; एते those; अत्र here (in this Kurukshetra); समागताः assembled; धार्तराष्ट्रस्य of the son of Dhritarashtra; दुर्बुद्धेः of the evilminded; युद्धे in battle; प्रियचिकीर्षवः wishing to please.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -62,7 +61,7 @@ And gaze on those here gathered together readyto fight, desirous of pleasing in 
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-And gaze on those here gathered together, ready to fight, desirous of pleasing in battle the evil-minded son of Dhṛîtarâṣhṭra. (23)
+And gaze on those here gathered together, ready to fight, desirous of pleasing in battle the evil-minded son of Dhṛîtarâṣhṭra. (23)
 
-**योत्स्यमानान्** these going to fight; **अवेक्षे** see; **अहं** I; **ये** who ; **एते** these ; **अत्र** here; **समागताः** gathered together ; **धार्तराष्ट्रस्य** of the son of Dhṛîtarâṣhṭra; **दुर्बुद्धेः** (of the) evilminded ; **युद्धे** in fight; **प्रियचिकीर्षवः= प्रियस्य चिकीर्षवः** of the pleasure, desirous to do.
+**योत्स्यमानान्** these going to fight; **अवेक्षे** see; **अहं** I; **ये** who ; **एते** these ; **अत्र** here; **समागताः** gathered together ; **धार्तराष्ट्रस्य** of the son of Dhṛîtarâṣhṭra; **दुर्बुद्धेः** (of the) evilminded ; **युद्धे** in fight; **प्रियचिकीर्षवः= प्रियस्य चिकीर्षवः** of the pleasure, desirous to do.
 </details>

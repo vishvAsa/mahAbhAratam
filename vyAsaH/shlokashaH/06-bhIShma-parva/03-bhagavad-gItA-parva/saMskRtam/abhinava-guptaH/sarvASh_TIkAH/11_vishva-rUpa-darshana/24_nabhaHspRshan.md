@@ -1,12 +1,6 @@
 +++
 title = "24 नभःस्पृशन्"
 +++
-
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.24॥ No commentary.,
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 नभःस्पृशं दीप्तमनेकवर्णं  

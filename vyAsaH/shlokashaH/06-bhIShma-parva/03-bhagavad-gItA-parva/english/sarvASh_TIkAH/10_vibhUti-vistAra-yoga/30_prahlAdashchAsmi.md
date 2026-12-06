@@ -1,7 +1,6 @@
 +++
 title = "30 प्रह्लादश्चास्मि"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 10.30 Of Daityas, I am Prahlada. Of reckoners, I am Death. Of beasts, I am the lion, and of birds I am Garuda the son of Vinata.
@@ -15,11 +14,6 @@ title = "30 प्रह्लादश्चास्मि"
 <details><summary>पुरोहितस्वामी</summary>
 
 10.30 And I am the devotee Prahlad among the heathen; of Time I am the Eternal Present; I am the Lion among beasts and the Eagle among birds.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.30. No such translation is available for this sloka.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>

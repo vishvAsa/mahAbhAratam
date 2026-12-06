@@ -180,3 +180,10 @@ Though the body of any creature whatever is killed, the Self cannot be killed; w
 
 अथेदानीं प्रकरणमुपसंह्रियते-तस्माद्भीष्मादीनि सर्वाणि भूतान्युद्दिश्य न त्वं शोचितुमर्हसि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.30॥ तदेवं दुर्बोधमात्मतत्त्वं संक्षेपेणोपदिशन्नशोच्यत्वमुपसंहरति **देहीति।  
+**
+
+</details>

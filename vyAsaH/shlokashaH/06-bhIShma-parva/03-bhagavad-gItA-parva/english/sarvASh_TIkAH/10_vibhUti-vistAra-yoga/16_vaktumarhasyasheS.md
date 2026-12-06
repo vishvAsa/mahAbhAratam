@@ -1,7 +1,6 @@
 +++
 title = "16 वक्तुमर्हस्यशेषेण दिव्या"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 10.16 You should tell Me without reserve Your divine manifestations whery You abide pervading all these worlds.
@@ -29,7 +28,7 @@ title = "16 वक्तुमर्हस्यशेषेण दिव्य�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.16 वक्तुम् to tell; अर्हसि (Thou) shouldst; अशेषेण without reminder; दिव्याः divine; हि indeed; आत्मविभूतयः Thy glories; याभिः by which; विभूतिभिः by glories; लोकान् worlds; इमान् these; त्वम् Thou; व्याप्य having pervaded; तिष्ठसि existest.No Commentary.
+10.16 वक्तुम् to tell; अर्हसि (Thou) shouldst; अशेषेण without reminder; दिव्याः divine; हि indeed; आत्मविभूतयः Thy glories; याभिः by which; विभूतिभिः by glories; लोकान् worlds; इमान् these; त्वम् Thou; व्याप्य having pervaded; तिष्ठसि existest.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

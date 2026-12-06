@@ -1,7 +1,6 @@
 +++
 title = "37 तस्मान्नार्हा वयम्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.37 Therefore, it is not befitting that we slay our kin, the sons of Dhrtarastra. For if we kill our kinsmen, O Krsna, how indeed can we be happy;
@@ -29,7 +28,7 @@ title = "37 तस्मान्नार्हा वयम्"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.37 तस्मात् therefore; न (are) not; अर्हाः justified; वयम् we; हन्तुम् to kill; धार्तराष्ट्रान् the sons of Dhritarashtra; स्वबान्धवान् our relatives; स्वजनम् kinsmen; हि indeed; कथम् how; हत्वा having killed; सुखिनः happy; स्याम may (we) be; माधव O Madhava.No Commentary.
+1.37 तस्मात् therefore; न (are) not; अर्हाः justified; वयम् we; हन्तुम् to kill; धार्तराष्ट्रान् the sons of Dhritarashtra; स्वबान्धवान् our relatives; स्वजनम् kinsmen; हि indeed; कथम् how; हत्वा having killed; सुखिनः happy; स्याम may (we) be; माधव O Madhava.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -65,7 +64,7 @@ Therefore we should not kill the sons of Dhritarâshtra, our relatives; for how,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Therefore we should not kill the sons of Dhṛîtarâṣhṭra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava? (37)
+Therefore we should not kill the sons of Dhṛîtarâṣhṭra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava? (37)
 
-**तम्मात्** therefore; **न** ( are) not; **अर्हाः** deserving, (ought); **वयम्** we; **हंतुं** to kill; **धार्तराष्ट्रान्** the sons of **Dhritarâṣhṭra;स्ववांधवान्** own relatives; **स्वजनं** kinsfolk; **हि** indeed; **कथं** how; **हत्वा** havingkilled; **सुखिनः**happy;**स्याम** may (we) be; **माधव** O Mâdhava. indeed.
+**तम्मात्** therefore; **न** ( are) not; **अर्हाः** deserving, (ought); **वयम्** we; **हंतुं** to kill; **धार्तराष्ट्रान्** the sons of **Dhritarâṣhṭra;स्ववांधवान्** own relatives; **स्वजनं** kinsfolk; **हि** indeed; **कथं** how; **हत्वा** havingkilled; **सुखिनः**happy;**स्याम** may (we) be; **माधव** O Mâdhava. indeed.
 </details>

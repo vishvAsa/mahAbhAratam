@@ -1,7 +1,6 @@
 +++
 title = "07 ममैवांशो जीवलोके"
 +++
-
 <details><summary>Subba Rau</summary>
 
 It is the Amsa only of Me that remains in the body of Jivas,—the Amsa which is the eternal Jiva ; he draws (carries with him) the organs which are six with the mind and which rest in Prakriti.
@@ -28,7 +27,5 @@ A. Does the Jiva perform all that by virtue of his own power ? " No " says Sri K
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-किञ्चित्सादृश्यमात्रेण भिन्नोऽप्यंश इवोच्यते .  
-ईश्वरस्तु यदा त्वस्य शरीरं विशति प्रभुः .  
-मनःषष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति .. ५-७ ..
+[[५-तमस्य व्याख्या दृश्या।]]
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "19 स घोषो"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.19 And that tumultuous uproar, resounding through heaven and earth, rent the hearts of Dhrtarastra's sons.
@@ -29,7 +28,7 @@ title = "19 स घोषो"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.19 सः that; घोषः uproar; धार्तराष्ट्राणाम् of Dhritarashtras party; हृदयानि hearts; व्यदारयत् rent; नभः sky; च and; पृथिवीम् earth; च and; एव also; तुमुलः tumultuous; व्यनुनादयन् resounding.No Commentary.
+1.19 सः that; घोषः uproar; धार्तराष्ट्राणाम् of Dhritarashtras party; हृदयानि hearts; व्यदारयत् rent; नभः sky; च and; पृथिवीम् earth; च and; एव also; तुमुलः tumultuous; व्यनुनादयन् resounding.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -83,7 +82,7 @@ That tumultuous uproar rent the hearts of thesons of Dhritarâshtra, filling the
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-That tumultuous uproar rent the hearts of the sons of Dhṛîtarâṣhṭra, filling the earth and sky with sound. (19)
+That tumultuous uproar rent the hearts of the sons of Dhṛîtarâṣhṭra, filling the earth and sky with sound. (19)
 
-**सः** that ; **घोषः** uproar; **धार्तराष्ट्राणां= धृतराष्ट्रस्य पुत्राणां** of Dhṛîtarâṣhṭra, of the sons; **हृदयानि** the hearts; **व्यदारयत्** rent ; **नभः** sky ; **च** and ; **पृथिवीम्** earth; **च** and ; **एव** also ; **तुमुलः** tumultuous ; **व्यनुनादयन्** filling with sound.
+**सः** that ; **घोषः** uproar; **धार्तराष्ट्राणां= धृतराष्ट्रस्य पुत्राणां** of Dhṛîtarâṣhṭra, of the sons; **हृदयानि** the hearts; **व्यदारयत्** rent ; **नभः** sky ; **च** and ; **पृथिवीम्** earth; **च** and ; **एव** also ; **तुमुलः** tumultuous ; **व्यनुनादयन्** filling with sound.
 </details>

@@ -1,10 +1,14 @@
 +++
 title = "54 भक्त्या त्वनन्यया"
 +++
-
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[५५-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

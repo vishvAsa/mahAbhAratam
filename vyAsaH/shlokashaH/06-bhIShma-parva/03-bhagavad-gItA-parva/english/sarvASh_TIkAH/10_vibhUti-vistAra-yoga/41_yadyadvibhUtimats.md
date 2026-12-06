@@ -1,7 +1,6 @@
 +++
 title = "41 यद्यद्विभूतिमत्सत्त्वं"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 10.41 Whatever being is possessed of power, or of splendour, or of energy, know that as coming from a fragment of My power.
@@ -29,7 +28,7 @@ title = "41 यद्यद्विभूतिमत्सत्त्वं"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.41 यत् यत् whatever; विभूतिमत् glorious; सत्त्वम् being; श्रीमत् prosperous; ऊर्जितम् powerful; एव also; वा or; तत् तत् that; एव only; अवगच्छ know; त्वम् thou; मम My; तेजोंऽशसंभवम् a manifestation of a part of My splendour.No Commentary.
+10.41 यत् यत् whatever; विभूतिमत् glorious; सत्त्वम् being; श्रीमत् prosperous; ऊर्जितम् powerful; एव also; वा or; तत् तत् that; एव only; अवगच्छ know; त्वम् thou; मम My; तेजोंऽशसंभवम् a manifestation of a part of My splendour.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

@@ -1,7 +1,6 @@
 +++
 title = "39 कथन् न"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.39 Why should we not learn to shun this crime - we who see the evil of ruining a clan, O Krsna;
@@ -9,7 +8,7 @@ title = "39 कथन् न"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.38 1.39 O Janardana, although these people, whose hearts have become perverted by greed, do not see the evil arising from destroying the family and sin in hostility towards, friends, yet how can we who clearly see the evil arising from destroying the family remain unaware of (the need of) abstaining from this sin;
+[[३८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>

@@ -1,7 +1,6 @@
 +++
 title = "63 क्रोधाद्भवति सम्मोहः"
 +++
-
 <details><summary>रामानुजः</summary>
 
 ॥2.63॥ **क्रोधाद् भवति सम्मोहः।** सम्मोहः कृत्याकृत्य-विवेक-शून्यता। तया सर्वं करोति।  
@@ -17,7 +16,6 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 </details>
 </details>
 
-
 **बुद्धि-नाशात्** पुनर् अपि संसारे निमग्नो नष्टो भवति।
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -27,11 +25,6 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 From the destruction of discrimination, one becomes lost, i.e., is sunk in Samsara or worldliness.
 </details>
 </details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-[[प्राक्तनं दृश्यताम्। ]]
 </details>
 
 <details><summary>Govindacharya</summary>

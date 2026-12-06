@@ -1,7 +1,6 @@
 +++
 title = "30 अपरे नियताहाराः"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 4.30 All these know the meaning of sacrifices and through sacrifices are their sins eradicated. Those who subsist on the ambrosial food, the remnants of sacrifices, go to eternal Brahman.
@@ -19,7 +18,7 @@ title = "30 अपरे नियताहाराः"
 
 <details><summary>शङ्करनारायणः</summary>
 
-4.29. - 4.30. \[Some sages\] offer the prana into the apana; like-wise others offer the apana into the prana. Having controlled both the courses of the prana and apana, the same sages, with their desire fulfilled by the above activities, and with their food restricted, offer the pranas into pranas. All these persons know what sacrifices are and have their sins destroyed by sacrifices.
+[[२९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>

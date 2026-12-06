@@ -1,12 +1,6 @@
 +++
 title = "32 मां हि"
 +++
-
-<details><summary>मध्वः - मूलम्</summary>
-
-॥9.32॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Partha, indeed even those who are of sinful birth, viz., women, Vaisyas and Sudras—even they depending upon Me (having devoted themselves to Me) attain to the highest goal.

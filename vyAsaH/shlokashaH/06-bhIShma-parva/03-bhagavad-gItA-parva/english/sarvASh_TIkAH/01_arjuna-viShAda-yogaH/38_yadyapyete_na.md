@@ -1,7 +1,6 @@
 +++
 title = "38 यद्यप्येते न"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.38 Though these people, whose minds are overpowered by greed, see no evil in the destruction of a clan and no sin in treachery to friends,
@@ -29,7 +28,7 @@ title = "38 यद्यप्येते न"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.38 यद्यपि though; एते these; न not; पश्यन्ति see; लोभोपहतचेतसः with intelligence overpowered by greed; कुलक्षयकृतम् in the destruction of families; दोषम् evil; मित्रद्रोहे in hostility to friends; च and; पातकम् sin.No Commentary.
+1.38 यद्यपि though; एते these; न not; पश्यन्ति see; लोभोपहतचेतसः with intelligence overpowered by greed; कुलक्षयकृतम् in the destruction of families; दोषम् evil; मित्रद्रोहे in hostility to friends; च and; पातकम् sin.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

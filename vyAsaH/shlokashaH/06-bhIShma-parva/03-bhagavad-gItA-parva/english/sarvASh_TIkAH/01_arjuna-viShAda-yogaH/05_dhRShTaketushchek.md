@@ -1,7 +1,6 @@
 +++
 title = "05 धृष्टकेतुश्चेकितानः"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.5 Dhrstaketu, Cekitana, and the valiant king of Kasi; Purujit and Kuntibhoja, and Saibya the best among men;
@@ -29,7 +28,7 @@ title = "05 धृष्टकेतुश्चेकितानः"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.5 धृष्टकेतुः Dhrishtaketu; चेकितानः Chekitana; काशिराजः king of Kasi; च and; वीर्यवान् valiant; पुरुजित् Purujit; कुन्तिभोजः Kuntibhoja; च and; शैब्यः son of Sibi; च and; नरपुङ्गवः the best of men.No Commentary.
+1.5 धृष्टकेतुः Dhrishtaketu; चेकितानः Chekitana; काशिराजः king of Kasi; च and; वीर्यवान् valiant; पुरुजित् Purujit; कुन्तिभोजः Kuntibhoja; च and; शैब्यः son of Sibi; च and; नरपुङ्गवः the best of men.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -46,7 +45,7 @@ Drishtaketu, Chekitâna and the valiant Kingof Kâshi Purujit and Kuntibhoja, an
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Dhṛiṣhṭaketu, Chekitâna, and the valiant Râjâ of Kâshî; Purujit and Kuntibhoja, and Shaibya, bull among men ; (5).
+Dhṛiṣhṭaketu, Chekitâna, and the valiant Râjâ of Kâshî; Purujit and Kuntibhoja, and Shaibya, bull among men ; (5).
 
-**धृष्टकेतुः** Dhṛiṣhṭaketu; **चेकितानः** Chekitana; **काशिराजः = काश्याः राजा** of Kâshî, the King; **च** and; **वीर्यवान्** valiant; **पुरुजित्** Purujit; **कुंतिभोजः** Kuntibhoja; **च** and; **शैब्यः** Shaibya; **च** and; **नरपुंगवः = नरेषु पुंगवः** among men, bull.
+**धृष्टकेतुः** Dhṛiṣhṭaketu; **चेकितानः** Chekitana; **काशिराजः = काश्याः राजा** of Kâshî, the King; **च** and; **वीर्यवान्** valiant; **पुरुजित्** Purujit; **कुंतिभोजः** Kuntibhoja; **च** and; **शैब्यः** Shaibya; **च** and; **नरपुंगवः = नरेषु पुंगवः** among men, bull.
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "02 अहिंसा"
 +++
-
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
@@ -9,5 +8,5 @@ title = "02 अहिंसा"
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.2 See Coment under 16.5
+[[५-तमस्य व्याख्या दृश्या।]]
 </details>

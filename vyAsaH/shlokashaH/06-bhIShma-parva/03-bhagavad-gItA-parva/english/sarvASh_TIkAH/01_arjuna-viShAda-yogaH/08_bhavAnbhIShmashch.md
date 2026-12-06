@@ -1,7 +1,6 @@
 +++
 title = "08 भवान्भीष्मश्च कर्णश्च"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.8 Yourself, Bhisma and Karna, the victorious Krpa, Asvatthama, Vikarna and Jayadratha the son of Somadatta;
@@ -29,7 +28,7 @@ title = "08 भवान्भीष्मश्च कर्णश्च"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.8 भवान् yourself; भीष्मः Bhishma; च and; कर्णः Karna; च and; कृपः Kripa; च and; समितिञ्जयः victorious in war; अश्वत्थामा Asvatthama; the son of Dronacharya; विकर्णः Vikarna; च and; सौमदत्तिः the son of Somadatta; तथा thus; एव even; च and.No Commentary.
+1.8 भवान् yourself; भीष्मः Bhishma; च and; कर्णः Karna; च and; कृपः Kripa; च and; समितिञ्जयः victorious in war; अश्वत्थामा Asvatthama; the son of Dronacharya; विकर्णः Vikarna; च and; सौमदत्तिः the son of Somadatta; तथा thus; एव even; च and.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -65,9 +64,9 @@ Thou, Lord, and BhÎshma, and Karna andKripa, conquering in battle; Ashvatthâm�
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Thou, lord and Bhîṣhma, and Karṇa, and Kṛipa, conquering in battle; Ashvatthâmâ, Vikarṇa, and Saumadatti[^3]also ; (8).
+Thou, lord and Bhîṣhma, and Karṇa, and Kṛipa, conquering in battle; Ashvatthâmâ, Vikarṇa, and Saumadatti[^3]also ; (8).
 
 [^3]: "The son of Somadatta."
 
-** भवान्** your honour; **भीष्मः** Bhîṣhma; **च** and; **कर्णः** Karṇa; **च** and; **कृपः** Kṛipa; **च** and; **समितिजयः** = **समिति जयति** assemblage, conquers; **अश्वत्थामा** Ashvatthâmâ; **विकर्णः** Vikarṇa; **च** and; **सौमदत्तिः** Sanmadatti; **तथा** thus; **एव** even; **च** and.
+** भवान्** your honour; **भीष्मः** Bhîṣhma; **च** and; **कर्णः** Karṇa; **च** and; **कृपः** Kṛipa; **च** and; **समितिजयः** = **समिति जयति** assemblage, conquers; **अश्वत्थामा** Ashvatthâmâ; **विकर्णः** Vikarṇa; **च** and; **सौमदत्तिः** Sanmadatti; **तथा** thus; **एव** even; **च** and.
 </details>

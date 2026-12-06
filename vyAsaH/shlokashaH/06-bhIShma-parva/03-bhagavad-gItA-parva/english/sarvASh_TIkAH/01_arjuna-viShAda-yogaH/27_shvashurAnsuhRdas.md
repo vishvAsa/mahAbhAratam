@@ -1,7 +1,6 @@
 +++
 title = "27 श्वशुरान्सुहृदश्चैव"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.27 Fathers-in-law and dear friends in both armies. When Arjuna saw all these kinsmen in array,
@@ -29,7 +28,7 @@ title = "27 श्वशुरान्सुहृदश्चैव"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.27 श्वशुरान् fathersinlaw; सुहृदः friends; च and; एव also; सेनयोः in armies; उभयोः (in) both; अपि also; तान् those; समीक्ष्य having seen; सः he; कौन्तेयः Kaunteya; सर्वान् all; बन्धून् relatives; अवस्थितान् standing (arrayed); कृपया by pity; परया deep; आविष्टः filled; विषीदन् sorrowfully; इदम् this; अब्रवीत् said.No Commentary.
+1.27 श्वशुरान् fathersinlaw; सुहृदः friends; च and; एव also; सेनयोः in armies; उभयोः (in) both; अपि also; तान् those; समीक्ष्य having seen; सः he; कौन्तेयः Kaunteya; सर्वान् all; बन्धून् relatives; अवस्थितान् standing (arrayed); कृपया by pity; परया deep; आविष्टः filled; विषीदन् sorrowfully; इदम् this; अब्रवीत् said.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -66,7 +65,7 @@ Fathers-in-law and friends also in both armies.
 
 Seeing all these kinsmen, thus standing arrayed, Kaunteya[^9], (27)
 
-[^9]: "The son of Kuntî, Arjuna."
+[^9]: "The son of Kuntî, Arjuna."
 
 **श्वशुरान्** fathers-in-law ; **सुहृदः** good-hearts; **च** and; **एव** also;**सेनयोः** in (two) armies; **उभयोः** (in) both; **अपि** also; **तान्** these; **समीक्ष्य** having seen; **सः** he; **कौंतेयः** Kannteya; **सर्वान्** all; **बंधून्** relatives; **अवस्थितान्** standing.
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "01 प्रकृतिम् पुरुषम्"
 +++
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ॥ अथ त्रयोदशोऽध्यायः ॥
@@ -11,11 +10,7 @@ title = "01 प्रकृतिम् पुरुषम्"
 
 <details><summary>Subba Rau</summary>
 
-This Chapter is devoted to summarising what has been taught in the first twelve chapters. To the close of the sixth chapter means to knowledge and wisdom is treated of. In the second especially, the soul has been shown to be of eternal existence. In the Adhyayas 7 to 12, the nature of the Supreme Being has been described; especially in the Seventh the Kshetra or the abode of the Supreme Being has been treated of. The information thus scattered in different corners is collected to facilitate its easy grasp and presented in the form of reply to Arjuna's inquiry.
-
-V. Purusha: the soul. Gnana: that which leads to knowledge. Kshetragna: the knower of Kshetra. (1.)
-
-A. From the foregoing it appears that a knowledge of the nature of the glorious Lord is the means to Mukti and so its treatment is necessary and proper. Why should Kshetra be described as seen from verse 6? The question is not correct. The necessary knowledge is of the Lord as Kshetragna and towards such knowledge it is necessary to know Kshetra first. Accordingly Kshetra, is named and Kshetragna is pointed out to be the Lord.
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>वादिराजः - लक्षालङ्कारः</summary>

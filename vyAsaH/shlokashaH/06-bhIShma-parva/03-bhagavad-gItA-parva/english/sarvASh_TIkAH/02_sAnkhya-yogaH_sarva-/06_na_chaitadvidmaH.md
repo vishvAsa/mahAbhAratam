@@ -1,7 +1,6 @@
 +++
 title = "06 न चैतद्विद्मः"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.6 We do not know, which of the two is better for us - whether our vanishing them, or their vanishing us. The very sons of Dhrtarastra, whom, if we slay, we should not wish to live, even they are standing in array against us.
@@ -29,7 +28,7 @@ title = "06 न चैतद्विद्मः"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.6 न not; च and; एतत् this; विद्मः (we) know; कतरत् which; नः for us; गरीयः better; यत् that; वा or; जयेम we should coner; यदि if; वा or; नः us; जयेयुः they should coner; यान् whom; एव even; हत्वा having slain; न not; जिजीविषामः we wish to live; ते those; अवस्थिताः (are) standing; प्रमुखे in face; धार्तराष्ट्राः sons of Dhritarashtra.No commentary.
+2.6 न not; च and; एतत् this; विद्मः (we) know; कतरत् which; नः for us; गरीयः better; यत् that; वा or; जयेम we should coner; यदि if; वा or; नः us; जयेयुः they should coner; यान् whom; एव even; हत्वा having slain; न not; जिजीविषामः we wish to live; ते those; अवस्थिताः (are) standing; प्रमुखे in face; धार्तराष्ट्राः sons of Dhritarashtra.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -61,7 +60,7 @@ Nor know I which for us be the better, thatwe conquer them or they conquer us-th
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Nor know I which for us be the better, that weconquer them or they conquer us—these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhṛîtarâṣhṭra.(6)
+Nor know I which for us be the better, that weconquer them or they conquer us—these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhṛîtarâṣhṭra.(6)
 
 **न** not; **च** and; **एतत्** this; **विद्मः**(we) know; **कतरत्** which; **नः** for us; **गरीयः** more important; **यत्** that; **वा** or; **जयेम** (we) should conquer; **यदि** if; **वा** or; **नः** us; **जयेयुः** (they) should conquer; **यान्**whom; **एव** even; **हत्वा** having slain; **न** not; **जिजीविषामः** (we) wish to live ; **ते** those; **अवस्थिताः** (are) standing
 
@@ -69,5 +68,5 @@ Nor know I which for us be the better, that weconquer them or they conquer us—
 
 in face; **धार्तराष्ट्राः**
 
-sons of Dhṛîtarâṣhṭra.
+sons of Dhṛîtarâṣhṭra.
 </details>

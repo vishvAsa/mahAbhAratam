@@ -1,10 +1,9 @@
 +++
 title = "02 अधियज्ञः कथम्"
 +++
-
 <details><summary>रामानुजः</summary>
 
-[[01 इति वीक्षताम्। ]]
+[[१-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
@@ -82,11 +81,6 @@ title = "02 अधियज्ञः कथम्"
 इत्यादौ। यद् वा **अत्र** इति यज्ञ-स्वरूप-परामर्शः।  
 **नियतात्मत्वं** त्रयाणाम् अपेक्षितम्।  
 अत्र बहु-वचनम् अधिकारि-त्रय-परम् इत्य् अभिप्रायेणोक्तम् -- **एभिस् त्रिभिर्** इति।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-8.1 8.2 Arjuna said What are that brahman, Adhyatma and Karma which have been mentioned as what should be known by those who aspire for release from old age and death while they take refuge with the Lord; What are Adhibuta and Adhidaiva, which should be known by the aspirants for wealth; Who is Adhiyajna that is to be known by the three groups as their dying hour. In what manner are You to be known by these three groups who are self-controlled;
 </details>
 
 <details><summary>Govindacharya</summary>

@@ -1,7 +1,6 @@
 +++
 title = "15 पाञ्चजन्यं हृषीकेशो"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.15 Sri Krsna blew his conch, Pancajanya, Arjuna his Devadatta and Bhima of terrible deeds his great conch Paundra.
@@ -29,7 +28,7 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.15 पाञ्चजन्यम् (the conch named) Panchajanya; हृषीकेशः (the Lord of the senses) Krishna; देवदत्तम् (the conch named) Devadatta; धनञ्जयः (the victor of wealth) Arjuna; पौण्ड्रम् (the conch named) Poundra; दध्मौ blew; महाशङ्खम् great conch; भीमकर्मा doer of terrible dees; वृकोदरः (having the belly of a wolf) Bhima.No Commentary.
+1.15 पाञ्चजन्यम् (the conch named) Panchajanya; हृषीकेशः (the Lord of the senses) Krishna; देवदत्तम् (the conch named) Devadatta; धनञ्जयः (the victor of wealth) Arjuna; पौण्ड्रम् (the conch named) Poundra; दध्मौ blew; महाशङ्खम् great conch; भीमकर्मा doer of terrible dees; वृकोदरः (having the belly of a wolf) Bhima.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -63,9 +62,9 @@ Pânchajanya by Hrishîkesha, and Devadattaby Dhananjaya[^12].[^12]Vrikodara[^14
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Pânchajanya by Hṛiṣhîkesha, and Devadatta by Dhanañjaya.³ Vṛikodara[^6], of terrible deeds, blew his mighty conch, Paundra ; (15)
+Pânchajanya by Hṛiṣhîkesha, and Devadatta by Dhanañjaya.³ Vṛikodara[^6], of terrible deeds, blew his mighty conch, Paundra ; (15)
 
-[^6]: "Bhîma ; the meaning of the name of his conch is doubtful."
+[^6]: "Bhîma ; the meaning of the name of his conch is doubtful."
 
 **पांचजन्यं** Pânchajanya ;**हृषीकेशः = हृषीकाणाम् ईशः** of the senses, the lord ; **देवदत्तं** Devadatta ; **धनंजयः = धनं जयति इति** wealth, wins, thus ; **पौड्रं** Paundra ; **दध्मौ**blew ; **महाशंखं** great conch ; **भीमकर्मा = भीमं कर्म यस्य सः** fearful, deed, whose, he; **वृकोदरः = वृकस्य इव उदरं यस्य सः** a wolf 's, like, stomach, whose, he.
 </details>

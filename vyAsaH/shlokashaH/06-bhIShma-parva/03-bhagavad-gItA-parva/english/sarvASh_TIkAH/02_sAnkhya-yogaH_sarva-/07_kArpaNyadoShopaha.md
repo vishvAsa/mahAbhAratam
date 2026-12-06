@@ -1,7 +1,6 @@
 +++
 title = "07 कार्पण्यदोषोपहतस्वभावः"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.7 With my heart stricken by the fault of weak compassion, with my mind perplexed about my duty, I reest you to say for certain what is good for me. I am your disciple. Teach me who have taken refuge in you.
@@ -29,7 +28,7 @@ title = "07 कार्पण्यदोषोपहतस्वभावः"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.7 कार्पण्यदोषोपहतस्वभावः with nature overpowered by the taint of pity; पृच्छामि I ask; त्वाम् Thee; धर्मसंमूढचेताः with a mind in confusion about duty; यत् which; श्रेयः good; स्यात् may be; निश्चितम् decisively; ब्रूहि say; तत् that; मे for me; शिष्यः disciple; ते Thy; अहम् I; शाधि teach; माम् me; त्वाम् to Thee; प्रपन्नम् taken refuge.No commentary.
+2.7 कार्पण्यदोषोपहतस्वभावः with nature overpowered by the taint of pity; पृच्छामि I ask; त्वाम् Thee; धर्मसंमूढचेताः with a mind in confusion about duty; यत् which; श्रेयः good; स्यात् may be; निश्चितम् decisively; ब्रूहि say; तत् that; मे for me; शिष्यः disciple; ते Thy; अहम् I; शाधि teach; माम् me; त्वाम् to Thee; प्रपन्नम् taken refuge.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

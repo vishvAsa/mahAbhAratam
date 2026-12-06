@@ -1,7 +1,6 @@
 +++
 title = "44 उत्सन्नकुलधर्माणाम्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.44 For those whose clan-laws are destroyed, dwelling in hell is ordained, O Krsna; thus have we heard.
@@ -29,7 +28,7 @@ title = "44 उत्सन्नकुलधर्माणाम्"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.44 उत्सन्नकुलधर्माणाम् whose family religious practices are destroyed; मनुष्याणाम् of the men; जनार्दन O Janardana; नरके in hell; अनियतं for unknown period; वासः dwelling; भवति is; इति thus; अनुशुश्रुम we have heard.No Commentary.
+1.44 उत्सन्नकुलधर्माणाम् whose family religious practices are destroyed; मनुष्याणाम् of the men; जनार्दन O Janardana; नरके in hell; अनियतं for unknown period; वासः dwelling; भवति is; इति thus; अनुशुश्रुम we have heard.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -61,7 +60,7 @@ The abode of the men whose family customs\*[^23]are extinguished, O Jar ârdana,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-The abode of the men whose family customs are extinguished, . O Janârdana, is everlastingly in hell. Thus have we heard. (44)
+The abode of the men whose family customs are extinguished, . O Janârdana, is everlastingly in hell. Thus have we heard. (44)
 
-** उत्सन्नकुलधर्माणां = उत्सन्नः कुलस्य धर्मः येषां ते** destroyed, of the family, customs, of whom, they; **मनुष्याणां** of men; **जनार्दन** O Janârdana; **नरके** in hell; **नियतं** fixed; **वासः** dwelling;**भवति** is; **इति** thus; **अनुशुश्रुम** we have heard.
+** उत्सन्नकुलधर्माणां = उत्सन्नः कुलस्य धर्मः येषां ते** destroyed, of the family, customs, of whom, they; **मनुष्याणां** of men; **जनार्दन** O Janârdana; **नरके** in hell; **नियतं** fixed; **वासः** dwelling;**भवति** is; **इति** thus; **अनुशुश्रुम** we have heard.
 </details>

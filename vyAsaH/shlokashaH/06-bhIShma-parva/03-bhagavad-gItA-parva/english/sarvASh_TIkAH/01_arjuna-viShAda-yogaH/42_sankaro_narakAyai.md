@@ -1,7 +1,6 @@
 +++
 title = "42 सङ्करो नरकायैव"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.42 This mixing of classes leads to hell the clan itself and its destroyers; for the spirits of their ancestors fall degraded, deprived of the ritual offerings of food and water.
@@ -31,7 +30,7 @@ title = "42 सङ्करो नरकायैव"
 
 1.42 सङ्करः confusion of castes; नरकाय for the hell; एव also; कुलघ्नानाम् of the slayers of the family;  
   
-कुलस्य of the family; च and; पतन्ति fall; पितरः the forefathers; हि verily; एषां their; लुप्तपिण्डोदकक्रियाः deprived of the offerings of ricall and water.No Commentary.
+कुलस्य of the family; च and; पतन्ति fall; पितरः the forefathers; हि verily; एषां their; लुप्तपिण्डोदकक्रियाः deprived of the offerings of ricall and water.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

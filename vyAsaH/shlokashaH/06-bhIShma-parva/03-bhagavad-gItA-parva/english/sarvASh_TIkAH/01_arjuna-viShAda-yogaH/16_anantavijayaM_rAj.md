@@ -1,7 +1,6 @@
 +++
 title = "16 अनन्तविजयं राजा"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.16 King Yudhisthira the son of Kunti blew his conch Anantavijaya and Nakula and Sahadeva blew their conchs Sughosa and Manipuspaka.
@@ -29,7 +28,7 @@ title = "16 अनन्तविजयं राजा"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.16 अनन्तविजयम् (the conch named) Anantavijayam; राजा the king; कुन्तीपुत्रः son of Kunti; युधिष्ठिरः Yudhishthira; नकुलः Nakula; सहदेवः Sahadeva; च and; सुघोषमणिपुष्पकौ (the conches named) Sughosha and Manipushpaka.No Commentary.
+1.16 अनन्तविजयम् (the conch named) Anantavijayam; राजा the king; कुन्तीपुत्रः son of Kunti; युधिष्ठिरः Yudhishthira; नकुलः Nakula; सहदेवः Sahadeva; च and; सुघोषमणिपुष्पकौ (the conches named) Sughosha and Manipushpaka.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -73,13 +72,13 @@ The King Yudhishthira, the son of Kuntî,blew Anantavijaya; Nakula and Sahadeva,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-The Râjâ Yudhiṣhṭhira, the son of Kunti, blew Anantavijaya; Nakula and Sahadeva, Sughoṣha and Maṇipuṣhpaka.(16)
+The Râjâ Yudhiṣhṭhira, the son of Kunti, blew Anantavijaya; Nakula and Sahadeva, Sughoṣha and Maṇipuṣhpaka.(16)
 
-** अनंतविजयं** Anantavijaya; **राजा** the King ; **कुंतीपुत्रो** = **कुन्त्याःपुत्रः** of Kuntî, the son ; **युधिष्ठिरः** Yudhiṣhṭhira ; **नकुलः** Nakula; **सहदेवः** Sahadeva; **च** and ; **सुघोषमणिपुष्पकौ = सुघोषं च मणिपुपकं च** Sughoṣha and Maṇipuṣhpaka. and.
+** अनंतविजयं** Anantavijaya; **राजा** the King ; **कुंतीपुत्रो** = **कुन्त्याःपुत्रः** of Kuntî, the son ; **युधिष्ठिरः** Yudhiṣhṭhira ; **नकुलः** Nakula; **सहदेवः** Sahadeva; **च** and ; **सुघोषमणिपुष्पकौ = सुघोषं च मणिपुपकं च** Sughoṣha and Maṇipuṣhpaka. and.
 
 1 Shri Krishna. 2 Arjuna
 
-3 Pânchajanya , Shrî Kriṣhṇa's conch, was made from the bones of the giant Pânchajanya, slain by Him; the title Hṛiṣhîkesha is given to SShrî Kriṣhṇa, and Dhanaṅjaya to Arjuna, whose conch is the “God- given.”
+3 Pânchajanya , Shrî Kriṣhṇa's conch, was made from the bones of the giant Pânchajanya, slain by Him; the title Hṛiṣhîkesha is given to SShrî Kriṣhṇa, and Dhanaṅjaya to Arjuna, whose conch is the “God- given.”
 
 4 Bhima ; the meaning of the name of his conch is doubtful.
 </details>

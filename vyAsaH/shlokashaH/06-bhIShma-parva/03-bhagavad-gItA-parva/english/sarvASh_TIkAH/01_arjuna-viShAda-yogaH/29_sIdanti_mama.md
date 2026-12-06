@@ -1,7 +1,6 @@
 +++
 title = "29 सीदन्ति मम"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.29 My limbs are weakened, my mouth gets parched, my body trembles and my hairs stand erect.
@@ -29,7 +28,7 @@ title = "29 सीदन्ति मम"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.29 सीदन्ति fail; मम my; गात्राणि limbs; मुखम् mouth; च and; परिशुष्यति is parching; वेपथुः shivering; च and; शरीरे in body; मे my; रोमहर्षः horripilation; च and; जायते arises.No Commentary.
+1.29 सीदन्ति fail; मम my; गात्राणि limbs; मुखम् mouth; च and; परिशुष्यति is parching; वेपथुः shivering; च and; शरीरे in body; मे my; रोमहर्षः horripilation; च and; जायते arises.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

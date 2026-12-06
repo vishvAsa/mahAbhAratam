@@ -1,7 +1,6 @@
 +++
 title = "17 काश्यश्च परमेष्वासः"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.17 And the King of Kasi the supreme bowman, Sikandi the mighty warrior, Dhrstadyumna and Virata; and Satyaki the invincible;
@@ -29,7 +28,7 @@ title = "17 काश्यश्च परमेष्वासः"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.17 काश्यः Kasya; the king of Kasi; च and; परमेष्वासः an excellent archer; शिखण्डी Sikhandi; च and; महारथः mighty carwarrior; धृष्टद्युम्नः Dhrishtadyumna; विराटः Virata; च and; सात्यकिः Satyaki; च and; अपराजितः unconered.No Commentary.
+1.17 काश्यः Kasya; the king of Kasi; च and; परमेष्वासः an excellent archer; शिखण्डी Sikhandi; च and; महारथः mighty carwarrior; धृष्टद्युम्नः Dhrishtadyumna; विराटः Virata; च and; सात्यकिः Satyaki; च and; अपराजितः unconered.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -60,9 +59,9 @@ And Kâshya[^16],of the great bow and Shikhandî, the mighty car-warrior, Drisht
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-And Kâshya[^7],of the great bow, and Shikhaṇḍî, the mighty car-warrior, Dhriṣhṭhadyumna and Virâṭa and Sâtyaki, the unconquered. (17)
+And Kâshya[^7],of the great bow, and Shikhaṇḍî, the mighty car-warrior, Dhriṣhṭhadyumna and Virâṭa and Sâtyaki, the unconquered. (17)
 
-[^7]: "The King of Kâshî, the modern Benares."
+[^7]: "The King of Kâshî, the modern Benares."
 
-**काश्यः**Kâshya; **च** and ; **परमेष्वासः = परमः इष्वासः यस्य सः** excellent, bow, whose, he; **शिखंडी** Shikhaṇḍî; **च** and; **महारथः** great ear-warrior; **धृष्टद्युम्नः** Dhriṣhṭhadyumna; **विराटः** Virâṭa; **च** and; **सात्यकिः** Sâtyaki; **च** and; **अपराजितः** unconquered.
+**काश्यः**Kâshya; **च** and ; **परमेष्वासः = परमः इष्वासः यस्य सः** excellent, bow, whose, he; **शिखंडी** Shikhaṇḍî; **च** and; **महारथः** great ear-warrior; **धृष्टद्युम्नः** Dhriṣhṭhadyumna; **विराटः** Virâṭa; **च** and; **सात्यकिः** Sâtyaki; **च** and; **अपराजितः** unconquered.
 </details>

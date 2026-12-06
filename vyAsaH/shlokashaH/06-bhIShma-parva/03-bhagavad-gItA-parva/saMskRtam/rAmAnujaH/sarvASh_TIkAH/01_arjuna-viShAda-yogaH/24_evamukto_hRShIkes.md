@@ -1,6 +1,10 @@
 +++
 title = "24 एवमुक्तो हृषीकेशो"
 +++
+<details><summary>रामानुजः</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
@@ -31,9 +35,4 @@ Sanjaya said: “O DhRutharaashtra! Thus requested by Arjuna (GudaakeSa – who 
 अयम् एवार्थ उचितः, अर्जुनं प्रति कृष्णेन "भवताम्" इत्य् एतावन्-मात्रस्य वक्तव्यत्वात्;  
 धृतराष्ट्रं प्रति तु **"भवत्-पुत्राणाम्"** (पृ. 40 रा.भा.) इति पूर्वोक्तवत् **"भवदीयान् विलोक्य"** (पृ. 46 रा.भा.) इति वक्ष्यमाणवच् चात्रापि भवदीय-निर्देशोपपत्तेः।  
 **"किम् अकुर्वत"** [1।1] इति गूढाभिसन्धेः पृच्छतो धृतराष्ट्रस्य गूढाभिसन्धिः सञ्जयो धार्तराष्ट्र-हृदय-विदारणादिकम् एवम् अकथयत्।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>

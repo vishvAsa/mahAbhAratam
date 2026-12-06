@@ -1,7 +1,6 @@
 +++
 title = "41 अधर्माभिभवात्कृष्ण"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.41 When lawlessness prevails, O Krsna, the women of the clan become corrupt; when women become corrupt, there arises intermixture of classes.
@@ -29,7 +28,7 @@ title = "41 अधर्माभिभवात्कृष्ण"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.41 अधर्माभिभवात् from the prevalence of impiety; कृष्ण O Krishna; प्रदुष्यन्ति become corrupt; कुलस्त्रियः the women of the family; स्त्रीषु in women; दुष्टासु (being) corrupt; वार्ष्णेय O Varshneya; जायते arises; वर्णसङ्करः casteadmixture.No Commentary.
+1.41 अधर्माभिभवात् from the prevalence of impiety; कृष्ण O Krishna; प्रदुष्यन्ति become corrupt; कुलस्त्रियः the women of the family; स्त्रीषु in women; दुष्टासु (being) corrupt; वार्ष्णेय O Varshneya; जायते arises; वर्णसङ्करः casteadmixture.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -53,7 +52,7 @@ Owing to predominance of lawlessness, OKrishna, the women of the family become c
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Owing to predominance of lawlessness, O Kriṣhṇa, the women of the family become corrupt; women corrupted, O Vârṣhṇeya, there ariseth caste-confusion; (41)
+Owing to predominance of lawlessness, O Kriṣhṇa, the women of the family become corrupt; women corrupted, O Vârṣhṇeya, there ariseth caste-confusion; (41)
 
-**अधर्माभिभवात् = अधर्मस्य अभिभवात्** of lawlessness, from prevalence; **कृष्ण** 0 Kriṣhṇa; **प्रदुष्यंति** become wicked; **कुलस्त्रियः** = **कुलस्य स्त्रियः** of the family, women; **स्त्रीषु** in (the state of) women; **दुष्टासु** (being) wicked; **वार्ष्णेय** O Vârṣhṇeya; **जायते** arises; **वर्णसंकरः** = **वर्णस्य संकरः**of caste, confusion.
+**अधर्माभिभवात् = अधर्मस्य अभिभवात्** of lawlessness, from prevalence; **कृष्ण** 0 Kriṣhṇa; **प्रदुष्यंति** become wicked; **कुलस्त्रियः** = **कुलस्य स्त्रियः** of the family, women; **स्त्रीषु** in (the state of) women; **दुष्टासु** (being) wicked; **वार्ष्णेय** O Vârṣhṇeya; **जायते** arises; **वर्णसंकरः** = **वर्णस्य संकरः**of caste, confusion.
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "03 क्लैब्यम् मा"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 2.3 Yield not to unmanliness, O Arjuna, it does not become you. Shake off this base faint-heartedness and arise, O scorcher of foes!
@@ -29,7 +28,7 @@ title = "03 क्लैब्यम् मा"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.3 क्लैब्यम् impotence; मा स्म गमः do not get; पार्थ O Partha; न not; एतत् this; त्वयि in thee; उपपद्यते is fitting; क्षुद्रम् mean; हृदयदौर्बल्यम् weakness of the heart; त्यक्त्वा having abandoned; उत्तिष्ठ stand up; परन्तप O scorcher of the foes.No commentary.
+2.3 क्लैब्यम् impotence; मा स्म गमः do not get; पार्थ O Partha; न not; एतत् this; त्वयि in thee; उपपद्यते is fitting; क्षुद्रम् mean; हृदयदौर्बल्यम् weakness of the heart; त्यक्त्वा having abandoned; उत्तिष्ठ stand up; परन्तप O scorcher of the foes.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -65,5 +64,5 @@ Yield not to impotence, O Partha ! it doth notbefit thee, Shake off this paltry 
 
 Yield not to impotence, O Pârtha! it doth not befit thee. Shake off this paltry faint-heartedness ! Stand up, Parantapa ! (3)
 
-**क्लैब्यं** to weakness; **मा** not; **स्म** (pleonastic particle,; **गमः** go; **पार्थ** O Pârtha : **न** not; **एतत्** this; **त्वयि** in thee; **उपपद्यते** is fitting; **क्षुद्रं** mean;**हृदयदौर्बल्यं = हृदयस्य दौर्बल्यं** of the heart, weakness;**त्यक्त्वा**having abandoned; **उत्तिष्ठ** stand up; **परंतप** = **परान्तपति**others (foes) consumes (he who).
+**क्लैब्यं** to weakness; **मा** not; **स्म** (pleonastic particle,; **गमः** go; **पार्थ** O Pârtha : **न** not; **एतत्** this; **त्वयि** in thee; **उपपद्यते** is fitting; **क्षुद्रं** mean;**हृदयदौर्बल्यं = हृदयस्य दौर्बल्यं** of the heart, weakness;**त्यक्त्वा**having abandoned; **उत्तिष्ठ** stand up; **परंतप** = **परान्तपति**others (foes) consumes (he who).
 </details>

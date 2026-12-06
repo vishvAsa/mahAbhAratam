@@ -1,7 +1,6 @@
 +++
 title = "11 अयनेषु च"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 1.11 Therefore all of you taking your places firmly in your respective divisions, guard Bhisma at all cost.
@@ -29,7 +28,7 @@ title = "11 अयनेषु च"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.11 अयनेषु in the arrays (of the army); च and; सर्वेषु in all; यथाभागम् according to division; अवस्थिताः being stationed; भीष्मम् Bhishma; एव alone; अभिरक्षन्तु protect; भवन्तः ye; सर्वे all; एव even; हि indeed.No Commentary.
+1.11 अयनेषु in the arrays (of the army); च and; सर्वेषु in all; यथाभागम् according to division; अवस्थिताः being stationed; भीष्मम् Bhishma; एव alone; अभिरक्षन्तु protect; भवन्तः ye; सर्वे all; एव even; हि indeed.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -69,9 +68,9 @@ Therefore in the rank and file let all, standingfirmly in their respective divis
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Therefore in the rank and file let all, standing firmly in their respective divisions, guard Bhîṣhma, even all ye Generals.” (11)
+Therefore in the rank and file let all, standing firmly in their respective divisions, guard Bhîṣhma, even all ye Generals.” (11)
 
-**अयनेषु** in the lines of troops; **च** and; **सर्वेषु** ( in ) all; **यथाभागम्** according to division ; **अवस्थिताः** standing ; **भीष्मम्** Bhîṣhma; **एव** even ; **अभिरक्षन्तु** guard; **भवंतः** your honours; **सर्वे**all ; **एव** even ; **हि** indeed (particle to complete metre).
+**अयनेषु** in the lines of troops; **च** and; **सर्वेषु** ( in ) all; **यथाभागम्** according to division ; **अवस्थिताः** standing ; **भीष्मम्** Bhîṣhma; **एव** even ; **अभिरक्षन्तु** guard; **भवंतः** your honours; **सर्वे**all ; **एव** even ; **हि** indeed (particle to complete metre).
 
-1 The commentators differ in their interpretation of this verse; Ânandagiri takes it to mean just the reverse of Shridhara Svâmí “aparyâptam” being taken by the one as “insufficient,” by the other as “unlimited.”
+1 The commentators differ in their interpretation of this verse; Ânandagiri takes it to mean just the reverse of Shridhara Svâmí “aparyâptam” being taken by the one as “insufficient,” by the other as “unlimited.”
 </details>

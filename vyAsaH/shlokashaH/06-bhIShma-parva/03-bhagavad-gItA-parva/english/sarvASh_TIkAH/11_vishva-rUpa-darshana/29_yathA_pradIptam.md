@@ -1,7 +1,6 @@
 +++
 title = "29 यथा प्रदीप्तम्"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 11.29 As moths rush swiftly into a blazing fire to their destruction, so do these men swiftly rush into Your mouths to meet their destruction.
@@ -29,7 +28,7 @@ title = "29 यथा प्रदीप्तम्"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.29 यथा as; प्रदीप्तम् blazing; ज्वलनम् fire; पतङ्गाः moths; विशन्ति enter; नाशाय to destruction; समृद्धवेगाः with ickened speed; तथा so; एव only; नाशाय to destruction; विशन्ति enter; लोकाः creatures; तव Thy; अपि also; वक्त्राणि mouths; समृद्धवेगाः with ickened speed.No Commentary.
+11.29 यथा as; प्रदीप्तम् blazing; ज्वलनम् fire; पतङ्गाः moths; विशन्ति enter; नाशाय to destruction; समृद्धवेगाः with ickened speed; तथा so; एव only; नाशाय to destruction; विशन्ति enter; लोकाः creatures; तव Thy; अपि also; वक्त्राणि mouths; समृद्धवेगाः with ickened speed.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

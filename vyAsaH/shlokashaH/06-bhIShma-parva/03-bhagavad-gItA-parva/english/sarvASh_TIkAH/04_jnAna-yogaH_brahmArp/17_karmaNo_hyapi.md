@@ -1,7 +1,6 @@
 +++
 title = "17 कर्मणो ह्यपि"
 +++
-
 <details><summary>आदिदेवानन्दः</summary>
 
 4.17 For, there is what ought to be known in action. Likewise there is what ought to be known in multi-form action. And there is what ought to be understood in non-action. Thus mysterious is the way of action.
@@ -29,7 +28,7 @@ title = "17 कर्मणो ह्यपि"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.17 कर्मणः of action; हि for; अपि also; बोद्धव्यम् should be known; बोद्धव्यम् should be known; च and; विकर्मणः of the forbidden action; अकर्मणः of inaction; च and; बोद्धव्यम् should be known; गहना deep; कर्मणः of action; गतिः the path.No Commentary.
+4.17 कर्मणः of action; हि for; अपि also; बोद्धव्यम् should be known; बोद्धव्यम् should be known; च and; विकर्मणः of the forbidden action; अकर्मणः of inaction; च and; बोद्धव्यम् should be known; गहना deep; कर्मणः of action; गतिः the path.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

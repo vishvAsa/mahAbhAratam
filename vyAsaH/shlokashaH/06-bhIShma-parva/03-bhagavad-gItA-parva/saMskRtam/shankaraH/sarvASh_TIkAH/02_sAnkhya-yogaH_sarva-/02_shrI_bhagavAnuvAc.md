@@ -1,13 +1,7 @@
 +++
 title = "02 श्री भगवानुवाच"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.2॥ No such translation is available. Translation starts from 2.10
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -165,4 +159,11 @@ Whence in (this) perilous strait has come upon thee this weakness cherished by t
 
 तदेव वाक्यं दर्शयति - कुत इति द्वाभ्याम् । हेऽर्जुन ! इदं कश्मलं मोहकलुषं विषमे सङ्कटे त्वां कुतो हेतोः समुपस्थितम् ? अनार्यजुष्टमार्यैरसेवितम्, अस्वर्ग्यं स्वर्गस्यासाधनम्, अकीर्तिकरमयशस्करम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.2॥ तदेव वाक्यमाह। श्रीभगवानुवाच **कुत इति।** कुतो हेतोः त्वा इति त्वाम्। विषमे संकटे इदं कश्मलं समुपस्थितमयं मोहः प्राप्तः। यत आर्यैरसेवितम्। अस्वर्ग्यमधर्म्यमयशस्करं च।
+
+</details>
+
 </details>

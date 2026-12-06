@@ -103,4 +103,11 @@ Drupada and the sons of Draupadî, O lord of earth, and the son of Subhadrâ, of
 
 द्रुपद इति । हे पृथिवीपते ! द्रुपदः, च परं द्रौपदेया द्रौपदीपुत्राः, च परं महाबाहुः सौभद्रः, एते सर्वे प्रत्येकं शङ्खान्दध्मुः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.18॥ द्रुपद इति।** हे पृथिवीपते हे धृतराष्ट्र।
+
+</details>
+
 </details>

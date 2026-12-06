@@ -1,12 +1,6 @@
 +++
 title = "01 प्रकृतिम् पुरुषम्"
 +++
-
-<details><summary>आदिदेवानन्दः</summary>
-
-13.1 There is no such translation for this sloka.
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
 13.1 Swami Gambhirananda has not translated this sloka. Many editions of the Bhagavadgita do not contain this sloka, including the commentary by Sankaracharya. If this sloka is included, the total number of slokas in the Bhagavadgita is 701.
@@ -15,11 +9,6 @@ title = "01 प्रकृतिम् पुरुषम्"
 <details><summary>पुरोहितस्वामी</summary>
 
 13.1 "Arjuna asked: My Lord! Who is God and what is Nature; what is Matter and what is the Self; what is that they call Wisdom, and what is it that is worth knowing; I wish to have this explained.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-13.1. No such translation is available for this sloka.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
