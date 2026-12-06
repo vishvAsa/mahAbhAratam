@@ -129,7 +129,7 @@ The embodied self proceeds to take up _new bodies_ discarding worn-out bodies.
 జీర్ణశరీరాన్నివిడిచిపెట్టినా,నూత్నశరీరాన్నిస్వీకరించినాఆత్మకుయేవికారమూఉండదు!,ఇతిభావః....mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 नरो मनुष्यः जीर्णानि दुर्बलतां गतानि प्राचीनानि वासांसि वस्त्राणि
 

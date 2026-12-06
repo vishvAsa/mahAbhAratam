@@ -23,3 +23,8 @@ There standing up in both the armies, Partha saw fathers (uncles) and grandfathe
 
 श्वशुरान् सुहृदश्चैव सेनयोरुभयोरपि ।
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+गी.वि --- तत्रेत्यस्य विवरणं सेनयोरुभयोरपीति। तथेति समुच्चये॥ 26 ॥
+</details>

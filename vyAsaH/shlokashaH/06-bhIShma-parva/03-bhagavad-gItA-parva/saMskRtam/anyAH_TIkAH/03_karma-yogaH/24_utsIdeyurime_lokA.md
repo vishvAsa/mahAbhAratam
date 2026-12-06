@@ -207,7 +207,7 @@ The confusion caused by my inaction will destroy the organisms. This will ill ac
 ఇతిభావః... mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 यदि लोके जनाः कर्म त्यजेयुस्तदा का हानिरित्यत्राह । अहं कर्म न कुर्यां चेदिमे लोकाः मामनुवर्तमानास्तेऽपि स्वस्वकर्तव्यं न कुर्युः । मम तु
 

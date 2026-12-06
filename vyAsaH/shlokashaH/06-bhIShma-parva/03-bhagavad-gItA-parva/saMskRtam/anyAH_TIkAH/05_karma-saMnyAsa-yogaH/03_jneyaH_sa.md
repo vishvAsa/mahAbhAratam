@@ -147,7 +147,7 @@ One who ismuch above such contraries gets liberated without much effort.
 सुखंసుఖం=అనాయాసంగా,బంధవిముక్తుడగును-ఇతిభావః...mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 कर्मयोगस्य श्रेष्ठत्वे हेतुमाह । स एव नित्यसंन्यासी यः न द्वेष्टि कुत्रापि द्वेषं न करोति न कांक्षति न किञ्चिदपि लौकिकं फलमिच्छति ।
 

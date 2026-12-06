@@ -171,7 +171,7 @@ This knowledge of Atma is covered by the non- Atma which is Craving.
 05 Aug 2023
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 धूमेन वह्निरग्निर्यथा आव्रियते व्याप्यते आदर्शो दर्पणो मलेनाशुद्ध्या यथा आव्रियते । गर्भः उल्बेन गर्भवेष्टनजरायुणा यथा आवृत आछादितः तथैव तेन कामेन इदं विश्वमावृतं व्याप्तमेव ॥ ३८ ॥
 </details>

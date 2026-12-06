@@ -54,3 +54,13 @@ A. In order to induce the individual to renounce desire and other passions, the 
 
 इदानीमपि परमात्मानि स्मृतमात्रे सुखं विन्दतीति यत्तदा स एव सम्यग्युक्तः किमु? ॥ २१-२३ ॥
 </details>
+
+<details><summary>पद्मनाभतीर्थः - प्रकाशिका</summary>
+
+बाह्यस्पर्शेष्वित्येतद्व्याचष्टे ॥ इदानीमिति ॥ २१ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - न्यायदीपकिरणावली</summary>
+
+कैमुत्येनेतिशेषः ॥ २१ ॥
+</details>

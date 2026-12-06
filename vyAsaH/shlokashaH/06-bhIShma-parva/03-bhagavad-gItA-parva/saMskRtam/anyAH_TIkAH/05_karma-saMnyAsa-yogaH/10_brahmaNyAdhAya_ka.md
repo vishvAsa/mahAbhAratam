@@ -103,7 +103,7 @@ He doesn't even have attachment tothe utmost fruit- liberation..
 ఇతిభావః....mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 कर्म कृत्वापि तस्य लेपनं यथा न स्यात्तत्प्रकरमेवात्र विवृणोति । युक्तः समाहितचित्तस्तत्त्ववित् आत्मयाथार्थ्यविन्नरो नैव किञ्चित्करोमीति
 

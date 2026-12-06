@@ -20,3 +20,8 @@ Absence of attachment, absence of intense attachment to sons, wives, houses and 
 
 (11) Not directed to any other: not referring to Ramâ, Brahma or any other by thinking them supreme. That is, the intensity of devotion to the Lord should be secured by clearly seeing that no other is supreme, and Ramâ, Brahma and all others are only the attendants of the Almighty Lord. Hence the devotion becomes unswerving.
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+अनन्ययोगेन रमाब्रह्मादिस्वातन्त्र्यासम्बन्धेन, तदविषयिणीति यावत् । अत एवव्यभिचारिणी मयि भक्तिः । विविक्तदेशसेवित्वं जनसम्मर्दहीनशुद्धस्थानस्थितिः ॥ 11 ॥
+</details>

@@ -23,3 +23,8 @@ The King Yudhishtira, the son of Kunti (blew his conch) Anantavijaya; and Nakula
 
 काश्यश्च परमेष्वासः शिखण्डी च महारथः ।
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+गी.वि --- अनन्तविजयं अनन्तविजयाख्यम्। नकुलः सुघोषाख्यं शङ्खं सहदेवो मणिपुष्पकाख्यं दध्मुरिति अन्वयः॥ 16 ॥
+</details>

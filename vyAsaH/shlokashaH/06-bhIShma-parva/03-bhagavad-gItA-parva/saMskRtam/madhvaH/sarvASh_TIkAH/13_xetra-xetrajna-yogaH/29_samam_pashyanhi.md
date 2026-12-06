@@ -33,3 +33,8 @@ V. Well-seated : present everywhere as the perfect. Brahman, full of all excelle
 
 A. If the Supreme Ruler is independent of Karma, the sole cause of the souls' passing through different wombs then there is partiality attaching to Him. But if He acts relatively to Karma, then He is not the sole cause. For the Agent of that Karma would have to be granted a separate and independent existence. To refute the objection Sri Krishna says :
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+साम्यादि ज्ञानस्य फलमाह- सममिति ॥ सर्वत्र समवस्थितं निर्दोषाशेषसद्गुणतया सम्यगवस्थितं ईश्वरं समं सर्वत्र निर्दोषाशेषसद्गुणतयैकप्रकारम् । ‘ओं नस्थानतोऽपि परस्योभयलिङ्गं सर्वत्र हि ॐ' (2-3-11) इति सूत्रोक्तदिशापश्यन् । आत्मना बुद्ध्या आत्मानं स्वात्मानं च न हिनस्ति । नरके न पातयति । ततो ज्ञानात्परां गतिं मुक्तिं च यातीत्यर्थः ॥ 29 ॥
+</details>

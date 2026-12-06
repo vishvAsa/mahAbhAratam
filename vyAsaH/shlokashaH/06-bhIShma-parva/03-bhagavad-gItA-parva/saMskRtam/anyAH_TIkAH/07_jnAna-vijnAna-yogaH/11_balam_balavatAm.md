@@ -117,7 +117,7 @@ The Real which is Brahma- Atma is non-dual.
 మహావాక్యావబోధతో కలిగే పరమార్థజ్ఞానము వ్యావహారిక, ప్రాతిభాసికములకు ఆధారము. This is the basic reality of the Vyavaharika and Pratibhaska knowledges which are superimpositions thereon at different levels.)ఇతిభావః...mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 हे भरतर्षभ अर्जुन बलवतां बलशालिनां कामरागविवर्जितं काम इच्छा रागः प्राप्ते भाग्ये आसक्तिः तदुभयवर्जितं बलं च अहमेव ।
 

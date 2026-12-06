@@ -199,7 +199,7 @@ Know them to be immature and ruined who deluded in respect of Brahma, in contras
 ప్రయోజనంप्रयोजनम्అంటేప్రవృత్తిహేతుఇచ్ఛావిషయము.)ఇతిభావః....mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 ये तु मानवाः एतन्मे मतमभ्यसूयन्तोऽसूयाविष्टा नानुतिष्ठन्ति तान्-
 

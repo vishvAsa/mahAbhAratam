@@ -162,7 +162,7 @@ You need not grieve for any being, therefore.
 ఇతిభావః....mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 ननु आत्मानमुद्दिश्य शोकं कर्तुमयुक्तत्वेऽपि जननमरणपरवशान् शरीरस्थान् जीवानुद्दिश्य शोको युज्यत एवेत्याशंकायां समाधानमाह -
 

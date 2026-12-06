@@ -119,7 +119,7 @@ their disciplines are sharp!
 ఇలాఎన్నోవిధాలుగాఉన్నది,ఇతిభావ:...mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 अपरे योगिनो द्रव्ययज्ञाः द्रव्यं संपाद्य तस्य सत्पात्रेषु विनियोगरूप-
 

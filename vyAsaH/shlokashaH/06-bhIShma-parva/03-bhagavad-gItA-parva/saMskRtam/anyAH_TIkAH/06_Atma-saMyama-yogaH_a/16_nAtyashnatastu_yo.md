@@ -142,7 +142,7 @@ There is no Yoga for him him who sleeps too much; nor,for him who keeps awake to
 అనేదిలేదని అంతరార్థము,ఇతిభావః...mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 अत्र शिवयोगनिरतेनानुष्ठीयमानान् नियमानाह । हे अर्जुन अत्यश्नतः अधिकं भुञ्जतः योगः नास्ति न सिद्ध्यति । एवमेव एकान्तमत्यन्त-
 

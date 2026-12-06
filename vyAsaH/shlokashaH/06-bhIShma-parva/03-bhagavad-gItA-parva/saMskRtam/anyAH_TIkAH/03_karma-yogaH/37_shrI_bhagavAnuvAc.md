@@ -249,7 +249,7 @@ This Kaama is voracious , a sinner . He should be recognized as enemy in this co
 04 Aug 2023
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 अर्जुनप्रश्नस्योत्तरमुवाच भगवान् । रजोगुणसमुद्भवो रजोगुणाज्जात एषः कामो विषयाभिलाषः पापं कर्तुं मानवान् प्रेरयति । अयमेव पापाचरणे हेतुः । एवं तन्मूलकः क्रोधश्च पापाचरणे मानवं प्रेरयति । स कामो
 

@@ -36,3 +36,8 @@ Absence of attachment to the objects of sense, absence of pride, constant percep
 
 ॥ १० ॥
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+पुत्रदारगृहादिषु असक्तः स्नेहाभावः । अनभिष्वङ्गः अतिपक्वस्नेहाभावः । इष्टानिष्टोपपत्तिषु । उपपत्तिः प्राप्तिः, तत्र नित्यं समचित्तत्वं हर्षविषादयोरभावः ॥ 10 ॥
+</details>
