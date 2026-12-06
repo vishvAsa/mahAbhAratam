@@ -4,21 +4,6 @@ title = "32 न काङ्क्षे"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.32 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.32 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.32॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.32॥ प्राप्तानां युयुत्सूनां हिंसया विजयो राज्यं सुखानि च लब्धुं शक्यानीति कुतो युद्धाद् उपर-तिरित्याशङ्क्याह **न काङ्क्ष इति।** किम् इति राज्यादिकं सर्वाकाङ्क्षितत्वान्न काङ्क्ष्यते तेन हि पुत्र-भ्रात्रादीनां स्वास्थ्यमाधातुं शक्यमित्याशङ्क्याह **किम् इति।** राज्यादीनामाक्षेपे हेतुम् आह **येषाम् इति।  

@@ -7,11 +7,6 @@ title = "13 ज्ञेयं"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.13 See Comment under 13.18
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 इति । तस्यां च सत्यां विविक्तदेशसेवित्वं विविक्तदेशस्य  

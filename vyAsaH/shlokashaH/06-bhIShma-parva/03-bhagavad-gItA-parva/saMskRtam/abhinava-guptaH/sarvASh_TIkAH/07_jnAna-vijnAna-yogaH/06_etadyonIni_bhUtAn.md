@@ -7,11 +7,6 @@ title = "06 एतद्योनीनि भूतानि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.6 See Comment under 7.7
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. १६०) सर्वभावानुगतसत्त्वादिगुणत्रयरूपा जडा या प्रकृतिः सा  

@@ -7,11 +7,6 @@ title = "65 प्रसादे सर्वदुःखानाम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.65 See Comment under 2.68
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्रसादे सर्वदुःखानां हानिरस्योपजायते ।  

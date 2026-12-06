@@ -4,21 +4,6 @@ title = "35 एतान्न हन्तुमिच्छामि"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.35 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.35 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.35॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.35॥ पृथिवी-प्राप्त्य्-अर्थं हि हननम् एतेषाम् इष्यते न च तत् प्राप्तिः समीहितेति कैमुतिक-न्यायेन दर्शयति **अपीति।** नहि महद् अपि त्रैलोक्य-लक्षणं राज्यं लब्धुं स्वजन-हिंसायै मनो मदीयं स्पृहयति पृथिवी-प्राप्त्य्-अर्थं पुनर् बन्धुवधं न श्रद्दधामीति किं वक्तव्यम् इत्यर्थः।  

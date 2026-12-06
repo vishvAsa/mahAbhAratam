@@ -4,21 +4,6 @@ title = "12 तस्य सञ्जनयन्हर्षम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.12 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.12 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.12॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.12॥ तम् एवम् आचार्यं-प्रति संवादं कुर्वन्तं भयाविष्टं राजानं दृष्ट्वा तद् अभ्याश-वर्ती पितामहस् तद् बुद्ध्य्-अनुरोधार्थम् इत्थं कृतवानित्याह **तस्येति।** राज्ञो दुर्योधनस्य हर्षं बुद्धि-गतम् उल्लास-विशेषं पर-परिभवद्वारा स्वकीय-विजय-द्वारकं सम्यग् उत्पादयन् भयं तदीयमपनिनी-पुरुच्चैः सिंहनादं कृत्वा शङ्खमापूरितवान्।  

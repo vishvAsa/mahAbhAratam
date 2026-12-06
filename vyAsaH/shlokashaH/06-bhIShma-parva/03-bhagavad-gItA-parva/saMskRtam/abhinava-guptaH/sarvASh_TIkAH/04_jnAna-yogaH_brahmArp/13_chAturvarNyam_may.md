@@ -7,11 +7,6 @@ title = "13 चातुर्वर्ण्यम् मया"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.13 See Comment under 4.14
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ९८) ननु त्वमेव चेदेकः कर्ता, तत् क्षेत्रज्ञभावेन कृतैः  

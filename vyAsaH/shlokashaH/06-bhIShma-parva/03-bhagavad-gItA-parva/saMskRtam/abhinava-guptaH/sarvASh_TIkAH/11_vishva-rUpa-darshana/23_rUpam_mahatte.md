@@ -2,16 +2,6 @@
 title = "23 रूपम् महत्ते"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.23॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.23 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यादृशं रूपं दृष्ट्वा ते एवंविधाः संवृत्ताः, तत्  

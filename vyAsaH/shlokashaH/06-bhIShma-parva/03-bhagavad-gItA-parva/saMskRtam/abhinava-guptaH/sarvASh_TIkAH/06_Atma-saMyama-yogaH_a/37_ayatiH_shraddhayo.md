@@ -7,11 +7,6 @@ title = "37 अयतिः श्रद्धयोपेतो"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.37 See Comment under 6.39
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अयतः श्रद्धयोपेतो योगाच्चलितमानसः ।  

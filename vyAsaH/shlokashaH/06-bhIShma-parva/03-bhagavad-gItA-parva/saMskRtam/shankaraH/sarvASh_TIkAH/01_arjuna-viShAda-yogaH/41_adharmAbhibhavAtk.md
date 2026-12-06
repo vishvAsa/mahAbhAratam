@@ -4,21 +4,6 @@ title = "41 अधर्माभिभवात्कृष्ण"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.41 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.41 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.41॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.41॥ वर्ण-संकरस्य दोष-पर्यवसायितामादर्शयति **संकर इति।** कुल-क्षय-कराणां दोषान्तरं समुच्चिनोति **पतन्तीति।** कुल-क्षय-कृतां पितरो निरय-गामिनः संभवन्तीत्यत्र हेतुम् आह **लुप्तेति।** पुत्रादीनां कर्तॄणामभावाल्लुप्ता पिण्डस्योदकस्य च क्रिया येषां ते तथा।  

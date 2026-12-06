@@ -7,11 +7,6 @@ title = "14 यदा सत्त्वे"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.14 See Comment under 14.15
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ३१०) इति जानीयात् । तथा रजसि प्रवृद्धे  

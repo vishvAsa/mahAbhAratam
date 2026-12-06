@@ -2,16 +2,6 @@
 title = "07 एतां विभूतिम्"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.7॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥10.7॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 विभूतिशब्देनाभिप्रेतमिति भावः । अस्तु योगशब्दस्योपायादिवाचित्वं तथाप्यत्र कोप्युपायो नोक्त इत्यतोऽत्र शक्तिरेवार्थः । सा चोक्तेति भावेनाह ॥ योग इति ॥

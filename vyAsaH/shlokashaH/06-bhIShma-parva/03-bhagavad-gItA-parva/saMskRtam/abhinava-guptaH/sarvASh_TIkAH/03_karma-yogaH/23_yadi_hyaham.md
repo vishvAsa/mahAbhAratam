@@ -7,11 +7,6 @@ title = "23 यदि ह्यहम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-3.23 See Comment under 3.25
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः ।  

@@ -4,21 +4,6 @@ title = "47 एवमुक्त्वाऽर्जुनः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.47 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.47 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.47॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>धनपतिः</summary>
 
 ॥1.47॥ एतद्वॄत्तान्तं संजयो धृतराष्ट्रं प्रत्यावेदितवानित्याह **संजय इति।** एवम् उक्त्वा उक्तेन प्रकारेण श्री-कृष्णं प्रति विज्ञापनं कृत्वा पूर्वं शूराणाम् अवलोकनायोत्थितोऽर्जुनः परया कृपयाविष्टः।  
@@ -62,7 +47,6 @@ title = "47 एवमुक्त्वाऽर्जुनः"
 
 ॥इति श्रीबेल्लङ्कोण्डोपनामकरामक-विकृते  
 श्री-भगवद्-गीता-भाष्यार्क-प्रकाशे प्रथमो ऽध्यायः॥१॥
-
 
 [^१_२७]: श्री-भगवद्-गीतासु इति पाठमवलम्ब्य  
 व्याचष्टे— श्री-भगवता इत्यादि।  

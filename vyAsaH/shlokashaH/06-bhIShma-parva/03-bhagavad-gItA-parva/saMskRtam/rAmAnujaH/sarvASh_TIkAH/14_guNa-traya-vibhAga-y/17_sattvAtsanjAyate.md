@@ -41,11 +41,6 @@ From Tamas similarly develops 'negligence' leading to evil deeds; and from this,
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.17॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'From Satvam springs forth wisdom; from Rajas avidity itself; inattention and infatuation come from Tamas, as well as unwisdom.'

@@ -4,21 +4,6 @@ title = "25 भीष्मद्रोणप्रमुखतः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.25 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.25 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.25॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.25॥ भीष्म-द्रोणादीनामन्येषां च राज्ञाम् अन्तिके रथं स्थापयित्वा भगवान् किं कृतवान् इति तद् आह **उवाचेति।  

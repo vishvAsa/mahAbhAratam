@@ -2,16 +2,6 @@
 title = "41 सखेति मत्वा"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.41॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.41॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 वायुर्यमोऽग्निरित्याद्यर्जुनस्तुतिवाक्ये वाय्वादिशब्दानां भगवति योगवृत्तिं स्मृत्यैव दर्शयति ॥ वायुर्ति ॥ वबयोरभेदाद् वकारो बलवाची । अयपय गताविति धातोः आयुशब्दो ज्ञानवाची । इदि परमैश्वर्य इति धातुः ॥

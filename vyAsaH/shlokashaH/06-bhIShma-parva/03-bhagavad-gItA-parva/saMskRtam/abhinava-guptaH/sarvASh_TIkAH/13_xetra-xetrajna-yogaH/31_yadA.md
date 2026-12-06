@@ -7,11 +7,6 @@ title = "31 यदा"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.31 See Comment under 13.34
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यदा भूतप्र्ठग्भावमेकस्थमनुपश्यति ।  

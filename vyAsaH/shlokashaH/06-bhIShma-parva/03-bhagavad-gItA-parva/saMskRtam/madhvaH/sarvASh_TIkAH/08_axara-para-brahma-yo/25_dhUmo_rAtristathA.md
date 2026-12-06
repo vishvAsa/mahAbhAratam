@@ -7,11 +7,6 @@ title = "25 धूमो रात्रिस्तथा"
 ॥8.25॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥8.25॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Smoke, night time, and the dark fortnight; the six months, the Southern path ; on this (road) (going forth) the yogi having reached the Jyotis of the Moon returneth.

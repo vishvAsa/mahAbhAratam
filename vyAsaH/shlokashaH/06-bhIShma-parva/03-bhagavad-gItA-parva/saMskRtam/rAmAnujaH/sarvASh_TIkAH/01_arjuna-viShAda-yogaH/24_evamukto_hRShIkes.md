@@ -2,11 +2,6 @@
 title = "24 एवमुक्तो हृषीकेशो"
 +++
 
-<details><summary>रामानुजः</summary>
-
-२५-तमस्य टीका दृश्या।
-</details>
-
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 Sanjaya said: “O DhRutharaashtra! Thus requested by Arjuna (GudaakeSa – who controlled his sleep and lethargy), Bhagavaan Sri-Krishna (HRushiikeSa) brought Arjuna’s Divine Chariot and positioned it between the two armies of Paandava-s and Kaurava-s.

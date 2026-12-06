@@ -4,21 +4,6 @@ title = "36 निहत्य धार्तराष्ट्रान्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.36 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.36 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.36॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.36॥ यदि पुनर् अमी दुर्योधनादयो न निगृह्येरन् भवन्तस् तर्हि तैर्निगृहीता दुःखिताः स्युर् इत्य् आशङ्क्याह **पापम् एवेति।** यदीमे दुर्योधनादयो निर्दोषानेवास्मानकस्माद् युद्ध-भूमौ हन्युः तदैतान्अग्निदो गरदश् च  

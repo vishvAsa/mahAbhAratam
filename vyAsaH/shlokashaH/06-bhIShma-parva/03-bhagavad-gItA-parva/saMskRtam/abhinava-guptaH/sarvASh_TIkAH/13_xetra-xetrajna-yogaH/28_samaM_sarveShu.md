@@ -7,11 +7,6 @@ title = "28 समं सर्वेषु"
 ॥13.28॥ अत एव -- ।
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.28 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. २९६) अस्य अपर्यवसानस्य नानाचराचरभावरूपस्य प्रपञ्चस्य  

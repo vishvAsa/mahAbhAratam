@@ -2,16 +2,6 @@
 title = "40 अज्ञश्चाश्रद्दधानश्च"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥4.40॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥4.40॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ज्ञानं स्तूयते "यत् इति । तत्र स्वस्मिन्, मयि चेत्यन्यथाप्रतीतिनिरासायाह ॥ आत्मनीति ॥ ईश्वरमन्तरेण सर्वभूताधारत्वस्यान्यत्रानुपपत्तेर्न प्रतीत एवार्थ इत्यर्थः । एवं चेत् "अथो "इति समुच्चयवाची शब्दो व्यर्थ इत्यत आह ॥ अथो इति ॥

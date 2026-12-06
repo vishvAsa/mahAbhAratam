@@ -7,11 +7,6 @@ title = "41 यद्यद्विभूतिमत्सत्त्वं"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.41 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यद्यद्विभूतिमत् सत्त्वं श्रीमदूर्जितमेव वा ।  

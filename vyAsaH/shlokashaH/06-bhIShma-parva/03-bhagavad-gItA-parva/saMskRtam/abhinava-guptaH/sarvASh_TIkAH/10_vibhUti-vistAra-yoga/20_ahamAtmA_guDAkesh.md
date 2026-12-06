@@ -7,11 +7,6 @@ title = "20 अहमात्मा गुडाकेश"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.20 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अहमात्मा गुडाकेश सर्वभूताशयस्थितः ।  

@@ -4,16 +4,6 @@ title = "02 श्री भगवानुवाच"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-2.2 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-2.2 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.2॥ No such translation is available. Translation starts from 2.10

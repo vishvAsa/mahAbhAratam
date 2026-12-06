@@ -9,11 +9,6 @@ title = "12 न त्वेवाहम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.12 See Comment under 2.13
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 त्वं ज्ञातिगुर्वादिवधपर्यवसायिनः समरव्यापारस्य  

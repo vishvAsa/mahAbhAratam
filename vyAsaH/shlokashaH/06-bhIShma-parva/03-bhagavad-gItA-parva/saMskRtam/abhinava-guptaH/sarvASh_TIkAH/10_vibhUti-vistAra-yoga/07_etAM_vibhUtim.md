@@ -7,11 +7,6 @@ title = "07 एतां विभूतिम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.7 See Comment under 10.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।  

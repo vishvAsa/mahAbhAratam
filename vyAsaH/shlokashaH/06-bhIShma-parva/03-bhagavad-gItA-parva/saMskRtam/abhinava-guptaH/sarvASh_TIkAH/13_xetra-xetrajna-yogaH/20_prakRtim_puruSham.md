@@ -7,11 +7,6 @@ title = "20 प्रकृतिम् पुरुषम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.20 See Comment under 13.23
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि ।  

@@ -2,16 +2,6 @@
 title = "37 तस्मान्नार्हा वयम्"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.37॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.37॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
 
 गी.वि --- बन्धुत्वेऽपि आततायिसम्बन्धित्वात् तेऽपि बन्धुजना हन्तव्या एवेत्यत आह। स्वजनं हीति। स्याम भवेम। तद्दर्शनस्पर्शनसम्भाषणादेरभाव प्राप्तेरिति भावः॥ 37 ॥

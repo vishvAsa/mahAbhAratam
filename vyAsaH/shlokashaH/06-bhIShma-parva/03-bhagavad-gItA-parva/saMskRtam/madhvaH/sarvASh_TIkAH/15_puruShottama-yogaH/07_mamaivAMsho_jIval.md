@@ -2,16 +2,6 @@
 title = "07 ममैवांशो जीवलोके"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥15.7॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥15.7॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 It is the Amsa only of Me that remains in the body of Jivas,—the Amsa which is the eternal Jiva ; he draws (carries with him) the organs which are six with the mind and which rest in Prakriti.

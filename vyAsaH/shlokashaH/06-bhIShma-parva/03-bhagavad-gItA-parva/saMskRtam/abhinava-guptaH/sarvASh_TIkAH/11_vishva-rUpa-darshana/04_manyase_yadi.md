@@ -2,16 +2,6 @@
 title = "04 मन्यसे यदि"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.4॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.4 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो ।  

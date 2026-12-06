@@ -2,16 +2,6 @@
 title = "30 लेलिह्यसे ग्रसमानः"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.30॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.30 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 लेलिह्यसे ग्रसमानः समन्ता-  

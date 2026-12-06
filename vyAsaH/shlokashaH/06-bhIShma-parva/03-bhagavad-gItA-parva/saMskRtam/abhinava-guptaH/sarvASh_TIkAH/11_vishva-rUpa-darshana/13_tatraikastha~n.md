@@ -2,16 +2,6 @@
 title = "13 तत्रैकस्थञ्"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.13॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.13 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तत्रैकस्थं जगत् कृत्स्नं प्रविभक्तमनेकधा ।  

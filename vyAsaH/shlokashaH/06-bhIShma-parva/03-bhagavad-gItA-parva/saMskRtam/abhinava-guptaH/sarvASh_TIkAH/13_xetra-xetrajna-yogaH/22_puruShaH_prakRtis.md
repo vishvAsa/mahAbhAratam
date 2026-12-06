@@ -7,11 +7,6 @@ title = "22 पुरुषः प्रकृतिस्थो"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.22 See Comment under 13.23
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान् गुणान् ।  

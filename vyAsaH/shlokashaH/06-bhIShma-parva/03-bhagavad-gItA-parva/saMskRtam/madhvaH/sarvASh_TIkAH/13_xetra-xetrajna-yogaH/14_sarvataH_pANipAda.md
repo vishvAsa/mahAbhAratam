@@ -2,16 +2,6 @@
 title = "14 सर्वतः पाणिपादम्"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥13.14॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥13.14॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 What I shall declare as the thing to be known, having known which one attains Moksha (immortality), is the perfect Brahman, destitute of all that has a beginning; it is called neither Sat nor Asat.

@@ -4,21 +4,6 @@ title = "03 पश्यैताम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.3 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.3 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.3॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.3॥ तद् एव वचनमुदाहरति **पश्येति।** एताम् अस्मद्-अभ्याशे महापुरुषान् अपि भवत्-प्रमुखानपरिगणय्य भय-लेश-शून्यामवस्थितां चमूमिमां सेनां पाण्डुपुत्रैर् युधिष्ठिरादिभिर् आनीतां महतीमनेकाक्षौहिणीसहिता-मक्षोभ्यां पश्येत्याचार्यं दुर्योधनो नियुङ्क्ते  

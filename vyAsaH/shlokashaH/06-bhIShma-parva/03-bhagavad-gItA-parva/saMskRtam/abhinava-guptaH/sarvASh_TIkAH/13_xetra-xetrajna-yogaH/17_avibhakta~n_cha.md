@@ -7,11 +7,6 @@ title = "17 अविभक्तञ् च"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-13.17 See Comment under 13.18
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अविभक्तं विभक्तेषु विभक्तमिव संस्थितम् ।  

@@ -7,11 +7,6 @@ title = "05 गुरूनहत्वा हि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.5 See Comment under 2.6
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 गुरूनहत्वा हि महानुभावान्  

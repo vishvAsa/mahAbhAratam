@@ -7,11 +7,6 @@ title = "33 किम् पुनर्ब्राह्मणाः"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-See Comment under 9.32
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 किं पुनर्ब्राह्मणाः पुण्या भक्ता राजर्षयस्तथा ।  

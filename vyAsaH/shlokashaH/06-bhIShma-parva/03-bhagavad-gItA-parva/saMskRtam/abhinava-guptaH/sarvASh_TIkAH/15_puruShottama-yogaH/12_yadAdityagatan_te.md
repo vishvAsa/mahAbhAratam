@@ -6,8 +6,3 @@ title = "12 यदादित्यगतन् तेजो"
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-15.12 See Comment under 15.14
-</details>

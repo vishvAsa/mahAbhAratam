@@ -30,11 +30,6 @@ title = "13 तत्रैकस्थञ्"
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.13॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas, all the Kosmos, divided out in various ways.

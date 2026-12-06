@@ -7,11 +7,6 @@ title = "11 सर्वद्वारेषु"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.11 See Comment under 14.13
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ एषां गुणानां विवृद्धत्वव्यञ्जनानि लिङ्गान्याह -

@@ -7,11 +7,6 @@ title = "24 अच्छेद्योऽयमदाह्योऽयमक�
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.24 See Comment under 2.25
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अच्छेद्योऽयमदाह्योयमक्लेद्योऽशोष्य एवच ।  

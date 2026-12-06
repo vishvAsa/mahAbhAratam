@@ -7,11 +7,6 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.23 See Comment under 9.26
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 येऽप्यन्यदेवता भक्ता यजन्ते श्रद्धयान्विताः ।  

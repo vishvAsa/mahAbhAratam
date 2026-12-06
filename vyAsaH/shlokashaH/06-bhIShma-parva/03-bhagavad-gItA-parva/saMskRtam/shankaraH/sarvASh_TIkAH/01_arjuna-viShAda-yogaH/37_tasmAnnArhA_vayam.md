@@ -4,21 +4,6 @@ title = "37 तस्मान्नार्हा वयम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.37 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.37 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.37॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.37॥ कथं तर्हि परेषां कुलक्षये स्व-जन-हिंसायां च प्रवृत्तिस् तत्राह **यद्य् अपीति।** लोभोपहत-बुद्धित्वात्तेषां कुलक्षयादि-प्रयुक्त-दोष-प्रतीत्य्-अभावात्  

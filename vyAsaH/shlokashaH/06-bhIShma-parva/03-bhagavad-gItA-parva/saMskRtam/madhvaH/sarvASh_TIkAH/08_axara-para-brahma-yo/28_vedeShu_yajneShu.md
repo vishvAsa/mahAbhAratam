@@ -2,16 +2,6 @@
 title = "28 वेदेषु यज्ञेषु"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥8.28॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥8.28॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 मार्गकथनस्य प्रयोजनमुच्यते "नैते "इति । तत्र परोक्षतः सृतिज्ञानमात्रेणेदं फलमित्यन्यथाप्रतीतिनिरासाय स्मृतेयैव व्याचष्टे ॥ मार्गाविति ॥ योगीत्यस्यार्थो ब्रह्म च पश्येदिति । वेदेष्वित्यस्यार्थः "सर्वपुण्यातिगो यात्यसौ ब्रह्म तत्परम् "इति ॥

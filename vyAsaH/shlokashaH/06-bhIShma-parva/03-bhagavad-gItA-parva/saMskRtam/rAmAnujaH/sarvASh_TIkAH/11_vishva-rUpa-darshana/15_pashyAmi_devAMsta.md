@@ -39,11 +39,6 @@ So also all the seers of whom the divine seers are the foremost; and lustrous sn
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.15॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'I see, Lord! all the Gods in Thy Frame, and likewise all the diverse hosts of beings; Brahmā, and Īśa who is seated in Brahmā; all the Rishis and all the shining races of serpents'.

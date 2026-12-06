@@ -7,11 +7,6 @@ title = "28 समं सर्वेषु"
 ॥13.28॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥13.28॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Whatever being, moving or unmoving, is born, know thou, O Chief of Bharatas, it is from the combination of Kshetra and Kshetragna, (the intelligent Prakriti and the Supreme Lord).

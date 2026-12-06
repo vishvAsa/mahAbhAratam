@@ -7,11 +7,6 @@ title = "16 कर्मणः सुकृतस्याहुः"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.16 See Comment under 14.20
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ३११) प्रयाणसमये सत्त्वादिगुणवृद्धौ फलनिर्देशार्थमाह -

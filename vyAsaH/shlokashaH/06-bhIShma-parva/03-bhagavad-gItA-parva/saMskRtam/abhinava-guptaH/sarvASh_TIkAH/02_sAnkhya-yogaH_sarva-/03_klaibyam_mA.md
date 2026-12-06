@@ -2,16 +2,6 @@
 title = "03 क्लैब्यम् मा"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥2.3॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-2.3 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 मा क्लैव्यं गच्छ कौन्तेय नैतत्त्वय्युपपद्यते ।  

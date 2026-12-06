@@ -7,11 +7,6 @@ title = "06 यं यम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.6 See Comment under 8.7
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यं यं वापि स्मरन् भावं त्यजत्यन्ते कलेवरम् ।  

@@ -2,16 +2,6 @@
 title = "03 एवमेतद्यथात्थ"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.3॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.3 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एवमेतद् यथात्थ त्वमात्मानं परमेश्वरम् ।  

@@ -2,16 +2,6 @@
 title = "20 इति गुह्यतमम्"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥15.20॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥15.20॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 उपजीव्यतया विश्वनरसम्बन्धो वैश्वानर इत्यर्थः । क्षरणं विनाशः । क्षर विनाशसन्ततदानयोरिति धातोः । अत्रात्मपदप्रयोगेण ’द्वाविमौ पुरुषौ’ इति पुरुषशब्दः चेतनार्थ इत्युक्तं भवति । ततश्च न श्रियः पुरुषत्वविरोधः ॥

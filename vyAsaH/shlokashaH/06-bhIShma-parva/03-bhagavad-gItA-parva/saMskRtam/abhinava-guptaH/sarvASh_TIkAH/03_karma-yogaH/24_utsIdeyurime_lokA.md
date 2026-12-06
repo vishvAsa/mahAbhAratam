@@ -7,11 +7,6 @@ title = "24 उत्सीदेयुरिमे लोका"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-3.24 See Comment under 3.25
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम् ।  

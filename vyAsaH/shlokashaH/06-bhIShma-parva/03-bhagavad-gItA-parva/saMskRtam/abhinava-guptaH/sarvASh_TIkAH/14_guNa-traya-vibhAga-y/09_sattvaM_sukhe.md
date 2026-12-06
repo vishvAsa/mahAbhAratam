@@ -7,11 +7,6 @@ title = "09 सत्त्वं सुखे"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.9 See Comment under 14.10
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत ।  

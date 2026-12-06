@@ -7,11 +7,6 @@ title = "25 नाहम् प्रकाशः"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.25 See Comment under 7.26
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. १७२) तदित्थमासुरं दैवं च सर्गं मयैव स्वेच्छया आपादितो लोको  

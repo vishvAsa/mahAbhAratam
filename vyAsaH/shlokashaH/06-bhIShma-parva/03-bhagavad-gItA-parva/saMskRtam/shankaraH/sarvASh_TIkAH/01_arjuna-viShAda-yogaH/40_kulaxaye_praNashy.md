@@ -4,21 +4,6 @@ title = "40 कुलक्षये प्रणश्यन्ति"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.40 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.40 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.40॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.40॥ कुलक्षय-कृते ऽवशिष्ट-कुलस्याधर्मप्रवणत्वे को दोषः स्याद् इति तत्राह **अधर्मेति।** पाप-प्रचुरे कुले प्रसूतानां स्त्रीणां प्रदुष्टत्वे किं दुष्यति तत्राह **स्त्रीष्व् इति।  

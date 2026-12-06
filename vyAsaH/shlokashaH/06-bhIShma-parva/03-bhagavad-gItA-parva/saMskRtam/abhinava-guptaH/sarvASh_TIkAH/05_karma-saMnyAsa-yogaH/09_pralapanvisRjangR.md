@@ -7,11 +7,6 @@ title = "09 प्रलपन्विसृजन्गृह्णन्न�
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-5.9 See Comment under 5.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि ।  

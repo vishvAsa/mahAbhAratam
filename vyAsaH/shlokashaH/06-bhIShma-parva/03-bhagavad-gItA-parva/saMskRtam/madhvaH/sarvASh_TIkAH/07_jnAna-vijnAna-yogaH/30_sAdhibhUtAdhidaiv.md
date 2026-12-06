@@ -2,16 +2,6 @@
 title = "30 साधिभूताधिदैवम् माम्"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥7.30॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥7.30॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 भगवज्ज्ञानेन किं भवतीत्यत उच्यते-जरेति । तत्र भगवता तद्ब्रह्मेत्युक्तेऽपि न ब्रह्मणो भगवतः सकाशादन्यत्वं शङ्कनीयम् । तदाशङ्कापरिहारायैव साधिभूताधिदैवं ब्रह्मेति वक्तव्ये मामित्युक्तत्वादिति भावेनाह ॥ तदिति ॥ इत्युक्ते जातामिति शेषः ॥

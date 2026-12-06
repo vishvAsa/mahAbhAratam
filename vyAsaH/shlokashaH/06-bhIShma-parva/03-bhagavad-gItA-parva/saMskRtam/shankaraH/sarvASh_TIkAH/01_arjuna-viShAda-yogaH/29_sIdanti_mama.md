@@ -4,21 +4,6 @@ title = "29 सीदन्ति मम"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.29 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.29 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.29॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.29॥ अङ्गेषु व्यथा मुखे परिशोषश् चेत्य् उभयं शोक-लिङ्गम् उक्तम् संप्रति वे पथुप्रभृतीनि भीति-लिङ्गान्य् उपन्यस्यति **वे पथुश् चेति।** रोम-हर्षो रोम्णां गात्रेषु पुलकितत्वम्।

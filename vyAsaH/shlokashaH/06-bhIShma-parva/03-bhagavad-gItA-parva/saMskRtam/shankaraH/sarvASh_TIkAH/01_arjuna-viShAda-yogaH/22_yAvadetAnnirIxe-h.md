@@ -4,21 +4,6 @@ title = "22 यावदेतान्निरीक्षेऽहं"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.22 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.22 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.22॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.22॥ मध्ये रथं स्थापयेत्युक्तं तद् एव रथ-स्थापन-स्थानं निर्धारयति **यावद् इति।** एतान् प्रतिपक्षे प्रतिष्ठितान् भीष्मद्रोणादीन् अस्माभिः सार्धं योद्धुमपेक्षावतो यावद् गत्वा निरीक्षितुम् अहं क्षमः स्यां तावति प्रदेशे रथस्य स्थापनं कर्तव्यम् इत्यर्थः।  

@@ -7,11 +7,6 @@ title = "06 महर्षयः सप्त"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.6 See Comment under 10.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा ।  

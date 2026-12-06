@@ -4,21 +4,6 @@ title = "34 आचार्याः पितरः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.34 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.34 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.34॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.34॥**मातुला इति।** श्याला भार्याणां भ्रातरो धृष्टद्युम्न-प्रभृतयः। वध्येष्व् अपि स्वराज्य-परिपन्थिष्वाततायिषु कृपाबुद्ध्या स्वधर्माद्युद्धात् पूर्वोक्त-मोहादि-वशात्प्रच्युतिं प्रदर्शयति **एतान् इति।**जिघांसन्तं जिघांसीयात् इति न्यायाद् एतेषां हिंसा न दोषायेत्याशङ्क्याह **घ्नतो ऽपीति।  

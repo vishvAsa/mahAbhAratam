@@ -7,11 +7,6 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.27 See Comment under 6.27
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् ।  

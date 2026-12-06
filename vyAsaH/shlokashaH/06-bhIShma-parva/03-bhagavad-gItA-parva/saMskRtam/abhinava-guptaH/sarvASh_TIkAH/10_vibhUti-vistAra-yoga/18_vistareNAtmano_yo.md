@@ -2,16 +2,6 @@
 title = "18 विस्तरेणात्मनो योगम्"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥10.18॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.18 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 विस्तरेणात्मनो योगं विभूतिं च जनार्दन ।  

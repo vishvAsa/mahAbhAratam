@@ -4,21 +4,6 @@ title = "07 अस्माकन् तु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.7 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.7 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.7॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.7॥ यद्य् एवं परकीयं बलम् अतिप्रभूतं प्रतीत्यातिभीतवद्-अभिदधासि हन्त संधिर् एव परैर् इष्यतामलं विग्रहाग्रहेणेत्याचार्याभिप्रायम् आशङ्क्य ब्रवीति **अस्माकम् इति।** तुशब्देनान्तरुत्पन्नम् अपि स्वकीयं भयं तिरोदधानो धृष्टतामात्मनो द्योतयति।  

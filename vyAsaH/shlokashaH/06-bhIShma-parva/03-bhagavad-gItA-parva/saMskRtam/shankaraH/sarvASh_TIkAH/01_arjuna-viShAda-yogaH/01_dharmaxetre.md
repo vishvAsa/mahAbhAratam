@@ -4,21 +4,6 @@ title = "01 धर्मक्षेत्रे"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.1 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.1 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.1॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.1॥ एवं गीताशास्त्रस्य साध्य-साधन-भूत-निष्ठा-द्वय-विषयस्य परापराभिधेय-प्रयोजनवतो व्याख्येयत्वं प्रतिपाद्य व्याख्यातु-कामः शास्त्रं तद् एक-देशस्य प्रथमाध्यायस्य द्वितीयाध्यायैक-देश-सहितस्य तात्पर्यम् आह **अत्र चेति।** गीताशास्त्रे प्रथमाध्याये प्रथमश्लोके कथा-संबन्ध-प्रदर्शन-परे स्थिते सतीति यावत्।  

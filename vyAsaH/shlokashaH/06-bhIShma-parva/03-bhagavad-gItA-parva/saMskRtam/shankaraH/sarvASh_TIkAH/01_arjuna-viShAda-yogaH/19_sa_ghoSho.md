@@ -4,21 +4,6 @@ title = "19 स घोषो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.19 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.19 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.19॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.19॥ तैस्तै राजभिः शङ्खानापूरयद्भिरापादितो महान् घोषस्तुमुलो ऽतिभैर् अवो न भश् चान्तरिक्षं पृथिवीं च भुवनं लोक-त्रयं सर्वम् एव विशेषेणानुक्रमेण नादयन्नाद-युक्तं कुर्वन् धार्तराष्ट्राणां दुर्योधनादीनां हृदयान्य् अन्तःकरणानि व्यदारयद्-विदारितवान्।  

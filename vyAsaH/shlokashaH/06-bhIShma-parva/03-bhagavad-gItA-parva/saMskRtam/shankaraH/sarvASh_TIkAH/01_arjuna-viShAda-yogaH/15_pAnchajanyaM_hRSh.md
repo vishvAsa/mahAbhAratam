@@ -4,21 +4,6 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.15 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.15 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.15॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.15॥ तयोः शङ्खयोर्दिव्यत्वमेवावेदयति **पाञ्चजन्यम् इति।** केशवार्जुनयोर् युद्धाभिमुख्यं दृष्ट्वा संहृष्टः सारस्येन समर-रसिको भीमसेनो ऽपि युद्धाभिमुखो ऽभूदित्याह **पौण्ड्रम् इति।  

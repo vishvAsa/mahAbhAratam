@@ -4,21 +4,6 @@ title = "45 अहो बत"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.45 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.45 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.45॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.45॥ यद्य् एवं युद्धे विमुखः सन् पर-परिभव-प्रतीकार-रहितो वर्तेथास् तर्हि त्वां शस्त्र-परिग्रह-रहितं शत्रुं शस्त्र-पाणयो धार्तराष्ट्रा निगृह्णीयुर् इत्य् आशङ्क्याह **यदीति।** प्राणत्राणाद् अपि प्रकृष्टो धर्मः प्राण-भृतामहिंसेति भावः।

@@ -7,11 +7,6 @@ title = "36 द्यूतञ् छलयतामस्मि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.36 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम् ।  

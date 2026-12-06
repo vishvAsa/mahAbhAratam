@@ -7,11 +7,6 @@ title = "12 ये चैव"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.12 See Comment under 7.13
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. १६३) एव आत्मा, स च अहम् । यत उक्तेन न्यायेन रस्यमानतया  

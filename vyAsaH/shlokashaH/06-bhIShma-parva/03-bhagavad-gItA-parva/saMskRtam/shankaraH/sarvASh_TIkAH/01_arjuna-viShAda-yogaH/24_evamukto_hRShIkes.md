@@ -4,21 +4,6 @@ title = "24 एवमुक्तो हृषीकेशो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.24 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.24 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.24॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.24॥ एवम् अर्जुनेन प्रेरितो भगवान-हिंसा-रूपं धर्मम् आश्रित्य प्रायशो युद्धात्तं निवर्तयिष्यतीति धृतराष्ट्रस्य मनीषां दुदूषयिषुः संजयो राजानं प्रत्युक्तवानित्याह **संजय इति।** भगवतो ऽपि भूभारापहारार्थं प्रवृत्तस्यार्जुनाभिप्राय-प्रतिपत्ति-द्वारेण स्वाभिसन्धिं प्रतिलभमानस्य परोक्तिम् अनुसृत्य स्वाभिप्रायानुकूलम् अनुष्ठानम् आदर्शयति **एवम् इति।  

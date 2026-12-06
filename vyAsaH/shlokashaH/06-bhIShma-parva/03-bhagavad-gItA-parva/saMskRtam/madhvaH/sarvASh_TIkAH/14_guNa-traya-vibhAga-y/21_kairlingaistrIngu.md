@@ -2,16 +2,6 @@
 title = "21 कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.21॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥14.21॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 इति ॥ अज्ञानजमित्यनेन अज्ञानमिति व्याख्यातं भवति । तेन केवलदुःखस्य तमःफलत्वोक्तिश्चार्थान्तरे बाधिकेति सूचितं भवति ॥

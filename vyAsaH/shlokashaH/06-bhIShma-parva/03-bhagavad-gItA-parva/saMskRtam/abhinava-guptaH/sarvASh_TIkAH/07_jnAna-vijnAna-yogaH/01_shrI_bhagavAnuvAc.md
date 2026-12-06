@@ -7,11 +7,6 @@ title = "01 श्री भगवानुवाच"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.1 See comment under 7.2
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ सप्तमोऽध्यायः ।

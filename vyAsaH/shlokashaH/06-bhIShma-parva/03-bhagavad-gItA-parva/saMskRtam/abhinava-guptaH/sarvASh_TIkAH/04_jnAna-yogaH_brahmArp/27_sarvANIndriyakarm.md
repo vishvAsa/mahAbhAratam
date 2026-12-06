@@ -7,11 +7,6 @@ title = "27 सर्वाणीन्द्रियकर्माणि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.27 See Comment under 4.28
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सर्वाणीन्द्रियकर्माणि प्राणकर्माणि चापरे ।  

@@ -7,11 +7,6 @@ title = "24 पुरोधसाञ् च"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.24 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम् ।  

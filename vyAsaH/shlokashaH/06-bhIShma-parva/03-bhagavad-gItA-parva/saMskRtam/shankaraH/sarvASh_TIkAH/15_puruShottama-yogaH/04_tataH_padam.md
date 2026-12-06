@@ -138,11 +138,6 @@ What kind of persons reach that State; This is being answered:
 येनेयं प्रवृत्तिर् दर्शिता तत्-प्रणामेनैव सा निवर्तिष्यत इत्य् अर्थः।
 </details>
 
-<details><summary>धनपतिः</summary>
-
-॥15.4॥ No commentary.
-</details>
-
 <details><summary>मधुसूदन-सरस्वती</summary>
 
 ॥15.4॥ तत इति।  

@@ -7,11 +7,6 @@ title = "62 ध्यायतो विषयान्पुंसः"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.62 See Comment under 2.63
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ध्यायतो विषयान्पुंसः संगस्तेषूपजायते ।  

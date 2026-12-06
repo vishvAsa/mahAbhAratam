@@ -7,11 +7,6 @@ title = "21 यद्यदाचरति"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-3.21 See Comment under 3.22
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।  

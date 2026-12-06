@@ -4,21 +4,6 @@ title = "21 हृषीकेशन् तदा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.21 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.21 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.21॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.21॥ तद् एव गाण्डीवधन्वनो वाक्यम् अनुक्रामति **सेनयोर् इति।** उभयोर् अपि सेनयोः संनिहितयोर् मध्ये मदीयं रथं स्थापय  

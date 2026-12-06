@@ -7,11 +7,6 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-5.10 See Comment under 5.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।  

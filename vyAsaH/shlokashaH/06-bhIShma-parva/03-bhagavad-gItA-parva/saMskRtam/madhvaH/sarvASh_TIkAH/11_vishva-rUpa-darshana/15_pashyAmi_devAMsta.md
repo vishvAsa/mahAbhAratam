@@ -2,16 +2,6 @@
 title = "15 पश्यामि देवांस्तव"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.15॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥11.15॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 I behold all the gods, O Lord, in Thy body and all the various classes of beings; Brahma the four-faced, and Rudra in Kamalâsana (Brahma); and the Rishis all and serpents the wonderful.;

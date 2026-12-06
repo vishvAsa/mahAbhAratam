@@ -7,11 +7,6 @@ title = "28 येषान् त्वन्तगतम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.28 See Comment under 7.30
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 के पुनस्त्वां भजन्ते इत्यत्र आह -

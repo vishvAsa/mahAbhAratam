@@ -7,11 +7,6 @@ title = "11 ये यथा"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.11 See Comment under 4.12
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम् ।  

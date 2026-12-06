@@ -2,16 +2,6 @@
 title = "17 किरीटिनङ् गदिनम्"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.17॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.17 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 इदमेव च ते पुरःस्थितं रूपं त्वदनुग्रहात्  

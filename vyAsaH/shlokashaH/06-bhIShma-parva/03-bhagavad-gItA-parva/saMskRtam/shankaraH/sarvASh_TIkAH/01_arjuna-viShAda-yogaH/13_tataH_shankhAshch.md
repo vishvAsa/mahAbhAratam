@@ -4,21 +4,6 @@ title = "13 ततः शङ्खाश्च"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.13 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.13 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.13॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.13॥ राजाभिप्रायं प्रतीत्य भीष्म-प्रवृत्त्य्-अनन्तरं तत्-पक्षैस्तैस्तै राजभिः शङ्खादयो वाद्य-विशेषा झटिति शब्दवन्तः संपादिताः।  

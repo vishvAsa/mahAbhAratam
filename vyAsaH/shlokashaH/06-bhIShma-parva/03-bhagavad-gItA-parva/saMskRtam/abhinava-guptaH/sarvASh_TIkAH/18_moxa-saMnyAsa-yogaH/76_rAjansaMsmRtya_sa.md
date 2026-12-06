@@ -6,8 +6,3 @@ title = "76 राजन्संस्मृत्य संस्मृत्�
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.76 See Comment under 18.78
-</details>

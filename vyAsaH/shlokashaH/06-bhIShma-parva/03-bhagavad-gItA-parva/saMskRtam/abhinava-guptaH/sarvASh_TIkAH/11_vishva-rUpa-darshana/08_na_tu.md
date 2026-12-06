@@ -2,16 +2,6 @@
 title = "08 न तु"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.8॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.8 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 न तु मां शक्यसे द्रष्टुमनेनैव स्वचक्षुषा ।  

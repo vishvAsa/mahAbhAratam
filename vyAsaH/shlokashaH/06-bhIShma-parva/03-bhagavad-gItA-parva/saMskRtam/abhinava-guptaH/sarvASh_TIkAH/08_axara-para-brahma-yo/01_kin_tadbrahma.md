@@ -7,11 +7,6 @@ title = "01 किन् तद्ब्रह्म"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.1 See Comment under 8.2
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ सप्तमेऽध्याये प्रतिपादितज्ञानविदो  

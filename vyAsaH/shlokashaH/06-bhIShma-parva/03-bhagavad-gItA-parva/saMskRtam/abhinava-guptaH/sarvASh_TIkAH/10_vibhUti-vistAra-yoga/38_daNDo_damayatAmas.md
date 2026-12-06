@@ -7,11 +7,6 @@ title = "38 दण्डो दमयतामस्मि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.38 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम् ।  

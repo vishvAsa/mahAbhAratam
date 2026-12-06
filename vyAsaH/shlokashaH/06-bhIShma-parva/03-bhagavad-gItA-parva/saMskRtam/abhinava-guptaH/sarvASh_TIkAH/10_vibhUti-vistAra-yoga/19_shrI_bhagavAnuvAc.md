@@ -7,11 +7,6 @@ title = "19 श्री भगवानुवाच"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.19 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एवमभ्यर्थितो भगवानुवाच -

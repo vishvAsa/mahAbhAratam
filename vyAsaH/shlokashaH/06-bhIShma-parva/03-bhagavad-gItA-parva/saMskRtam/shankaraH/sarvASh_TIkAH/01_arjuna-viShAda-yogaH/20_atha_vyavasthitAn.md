@@ -4,21 +4,6 @@ title = "20 अथ व्यवस्थितान्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.20 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.20 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.20॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.20॥ दुर्योधनादीनां धार्तराष्ट्राणाम् एवं भयप्राप्तिं प्रदर्श्य पार्थादीनां पाण्डवानां तद्वैपरीत्यमिदानीमुदाहरति **अथेत्यादिना।** भीति-प्रत्य्-उपस्थितेर् अनन्तरं पलायने प्राप्ते ऽपि वैपरीत्याद् व्यवस्थितानप्रचलितान् एव परान् प्रत्यक्षेणोपलभ्य हनूमन्तं वानर-वरं ध्वज-लक्षणत्वेनादायावस्थितो ऽर्जुनो भगवन्तमाहेति संबन्धः। किमाहेत्य् अपेक्षायाम् इदं वक्ष्यमाणं हेतुमद्वचनमित्याह वाक्यम् इदम् इति। कस्यामवस्थायामिदमुक्तवान् इति तत्राह **प्रवृत्त इति।** शस्त्राणाम् इषु प्रास-प्रभृतीनां संपातः समुदायस्तस्मिन् प्रवृत्ते। प्रयोगाभिमुखे सतीति यावत्।  

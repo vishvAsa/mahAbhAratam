@@ -2,16 +2,6 @@
 title = "41 योगसन्न्यस्तकर्माणञ्"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥4.41॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥4.41॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ज्ञानफलमुच्यते "योग " इति । तत्र "आत्मवन्तं "इत्यात्मा जीवश्चेत् स्वसम्बन्धोक्तिरयुक्ताऽनुपयुक्ता च । परमात्मा चेत्सर्वेषामपि तद्वत्त्वसाम्यात् को विशेषो ज्ञानिन इत्यत आह ॥ आत्मेति ॥

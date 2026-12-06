@@ -7,11 +7,6 @@ title = "09 न च"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.9 See Comment under 9.10
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 नच मां तानि कर्माणि निबध्नन्ति धनञ्जय ।  

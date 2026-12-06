@@ -4,21 +4,6 @@ title = "39 कथन् न"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.39 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.39 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.39॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.39॥ को ऽसौ कुल-क्षये दोषो यद् दर्शनाद्य्-उष्माकं युद्धाद् उपरतिरपेक्ष्यते तत्राह **कुलेति।** कुलस्य हि क्षये कुल-संबन्धिनश् चिरन्तना धर्मास् तत् तद् अग्निहोत्रादि-क्रिया-साध्यानाशमुपयान्ति।  

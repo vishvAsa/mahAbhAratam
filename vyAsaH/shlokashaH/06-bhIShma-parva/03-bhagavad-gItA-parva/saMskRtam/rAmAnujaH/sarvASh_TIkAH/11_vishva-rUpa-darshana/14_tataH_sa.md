@@ -26,11 +26,6 @@ With his hairs standing erect, he bowed down like a stick, and with folded hands
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.14॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'Then, struck with amazement, and hairs thrilling in ecstasy, did Dhanañjaya reverently bow his head to the Deva, and did, palms joined exclaim.

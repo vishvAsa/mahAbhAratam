@@ -9,12 +9,6 @@ title = "24 सङ्कल्पप्रभवान्कामांस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-6.24 See Commentary under 6.25
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥6.24॥

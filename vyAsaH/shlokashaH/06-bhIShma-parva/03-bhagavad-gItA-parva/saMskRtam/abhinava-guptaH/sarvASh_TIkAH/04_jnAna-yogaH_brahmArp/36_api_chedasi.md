@@ -7,11 +7,6 @@ title = "36 अपि चेदसि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.36 See Comment under 4.37
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अपि चेदसि पापेभ्यः सर्वेभ्यः पापकृत्तमः ।  

@@ -4,21 +4,6 @@ title = "30 गाण्डीवं स्रंसते"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.30 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.30 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.30॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.30॥ किं चाधैर्यम् अपि संवृत्तमित्याह **न चेति।** मोहो ऽपि महान् भवतीत्याह **भ्रमतीवेति।** विपरीत-निमित्त-प्रतीतेर् अपि मोहो भवतीत्याह **निमित्तानीति।** तानि विपरीतानि निमित्तानि यानि वामनेत्र-स्फुरणादीनि।

@@ -4,21 +4,6 @@ title = "38 यद्यप्येते न"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.38 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.38 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.38॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.38॥ परेषाम् इवास्माकम् अपि प्रवृत्ति-विस्रम्भः संभवेद् इति चेन्नेत्याह **कथम् इति।** **कुलक्षयेति।** कुल-क्षये मित्र-द्रोहे च दोषं प्रपश्यद्भिर् अस्माभिस् तद् दोष-शब्दितं पापं कथं न ज्ञातव्यं तदज्ञाने तत्-परिहारासंभवादतो ऽस्मात्पापान्निवृत्त्य्-अर्थं तज्-ज्ञानम् अपेक्षितम् इति पाप-परिहारार्थिनामस्माकं न युक्ता युद्धे प्रवृत्तिर् इत्यर्थः।

@@ -7,11 +7,6 @@ title = "06 अजोऽपि सन्नव्ययात्मा"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.6 See Comment under 4.9
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अजोऽपि सन्नव्ययात्मा भूतानामीश्वरोऽपि सन् ।  

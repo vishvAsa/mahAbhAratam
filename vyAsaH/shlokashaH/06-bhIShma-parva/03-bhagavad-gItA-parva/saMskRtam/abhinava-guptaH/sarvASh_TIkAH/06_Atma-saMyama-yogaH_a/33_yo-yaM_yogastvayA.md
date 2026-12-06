@@ -7,11 +7,6 @@ title = "33 योऽयं योगस्त्वया"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.33 See Comment under 6.34
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ सम्प्रति अननुभूतत्वादस्य सर्वसाम्यप्रतिपत्तिफलस्य  

@@ -7,11 +7,6 @@ title = "16 चतुर्विधा भजन्ते"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.16 See Comment under 7.19
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 चतुर्विधा भजन्ते मां जनाः सुकृतिनः सदा ।  

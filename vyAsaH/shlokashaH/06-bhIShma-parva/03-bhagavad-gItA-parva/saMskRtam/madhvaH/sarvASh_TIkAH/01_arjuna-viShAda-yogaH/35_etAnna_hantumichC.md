@@ -2,16 +2,6 @@
 title = "35 एतान्न हन्तुमिच्छामि"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.35॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.35॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– घ्नतोऽपि हन्तॄनपि । त्रैलोक्यराज्यस्यापि कृते इति बुद्ध्या विविक्तस्य सम्बन्धः । त्रैलोक्यराज्यस्य हेतोरपि त्रैलोक्यराज्यार्थमपीति वा । महीकृते कृते इत्यव्ययं तादर्थ्ये । महीमात्रार्थम् ॥ ३२–३५ ॥

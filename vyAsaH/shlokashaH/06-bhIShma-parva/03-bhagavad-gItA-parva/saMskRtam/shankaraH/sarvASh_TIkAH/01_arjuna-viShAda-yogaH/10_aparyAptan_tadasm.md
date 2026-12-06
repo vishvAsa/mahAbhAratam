@@ -4,21 +4,6 @@ title = "10 अपर्याप्तन् तदस्माकम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.10 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.10 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.10॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.10॥ राजा पुनर् अपि स्वकीय-भयाभावे हेत्वन्तरमाचार्यं प्रत्यावेदयति **अपर्याप्तम् इति।** अस्माकं खल्व् इदम् एकादश-संख्याकाक्षौहिणीपरिगणितमपरिमितं बलं भीष्मेण च प्रथित-महा-महिम्ना सूक्ष्म-बुद्धिना सर्वतो रक्षितं पर्याप्तं परेषां परिभवे समर्थम्।  

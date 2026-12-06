@@ -4,21 +4,6 @@ title = "09 अन्ये च"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.9 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.9 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.9॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.9॥ द्रोणादि-परिगणनस्य परिशिष्ट-परिसंख्यार्थत्वं व्यावर्तयति **अन्ये चेति।** सर्वे ऽपि भवन्तम् आरभ्य मदीय-पृतनायां प्रविष्टाः स्व-जीविताद् अपि मह्यं स्पृहयन्तीत्याह **मदर्थ इति।** यत् तु तेषां शूरत्वमुक्तं तद् इदानीं विशदयति **नानेति।** नाना-विधान्य् अनेक-प्रकाराणि शस्त्राण्यायुधानि प्रहरणानि प्रहरण-साधनानि येषां ते तथा।  

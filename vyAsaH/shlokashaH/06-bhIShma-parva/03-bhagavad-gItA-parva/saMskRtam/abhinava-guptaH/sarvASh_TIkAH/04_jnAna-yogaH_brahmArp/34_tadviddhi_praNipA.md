@@ -7,11 +7,6 @@ title = "34 तद्विद्धि प्रणिपातेन"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.34 See Comment under 4.35
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया ।  

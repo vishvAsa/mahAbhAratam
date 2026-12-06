@@ -2,16 +2,6 @@
 title = "50 इत्यर्जुनं"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.50॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.51 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 वेदानां यज्ञानां बहुत्वादधिगमबहुत्वम्,  

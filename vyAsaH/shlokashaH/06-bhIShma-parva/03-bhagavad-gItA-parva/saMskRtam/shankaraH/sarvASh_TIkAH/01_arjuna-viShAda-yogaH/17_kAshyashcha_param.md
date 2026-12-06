@@ -4,21 +4,6 @@ title = "17 काश्यश्च परमेष्वासः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.17 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.17 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.17॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.17॥ अन्येषाम् अपि तत्-पक्षीयाणां राज्ञामैकमत्यं विज्ञापयन् धृतराष्ट्रस्य दुराशां संजयो व्युदस्यति **काश्यश्चेत्यादिना।  

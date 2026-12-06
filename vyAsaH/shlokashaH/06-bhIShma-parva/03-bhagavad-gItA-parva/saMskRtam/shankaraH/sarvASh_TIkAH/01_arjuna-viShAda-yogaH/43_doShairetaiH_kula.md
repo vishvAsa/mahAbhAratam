@@ -4,21 +4,6 @@ title = "43 दोषैरेतैः कुलघ्नानाम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.43 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.43 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.43॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.43॥ किञ्च जाति-धर्मेषु कुल-धर्मेषु चोत्सन्नेषु तत् तद् धर्म-वर्जितानां मनुष्याणाम् अनधिकृतानां नरक-पतनध्रौव्यादनर्थ-करम् इदम् एव हेयमित्याह **उत्सन्नेति।** यथोक्तानां मनुष्याणां नरक-पातस्यावश्यकत्वे प्रमाणम् आह **इत्य् अनुशुश्रुम् एति।  

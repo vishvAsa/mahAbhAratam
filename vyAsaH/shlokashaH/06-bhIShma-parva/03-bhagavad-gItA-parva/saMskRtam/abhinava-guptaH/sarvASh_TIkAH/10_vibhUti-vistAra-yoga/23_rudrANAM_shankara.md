@@ -7,11 +7,6 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.23 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम् ।  

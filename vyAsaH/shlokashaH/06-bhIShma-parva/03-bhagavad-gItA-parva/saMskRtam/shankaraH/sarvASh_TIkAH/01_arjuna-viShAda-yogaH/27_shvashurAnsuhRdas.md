@@ -4,21 +4,6 @@ title = "27 श्वशुरान्सुहृदश्चैव"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.27 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.27 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.27॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.27॥ सेनाद्वये व्यवस्थितान् यथोक्तान् पितृ-पितामहादीन् आलोच्य परम-कृपापर-वशः सन्नर्जुनो भगवन्तमुक्तवान् इत्याह **तानिति।** विषीदन्।  

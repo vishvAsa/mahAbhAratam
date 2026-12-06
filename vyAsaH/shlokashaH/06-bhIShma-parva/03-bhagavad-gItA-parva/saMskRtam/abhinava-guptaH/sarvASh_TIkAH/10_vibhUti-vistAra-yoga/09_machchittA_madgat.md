@@ -7,11 +7,6 @@ title = "09 मच्चित्ता मद्गतप्राणा"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.9 See Comment under 10.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम् ।  

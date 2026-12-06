@@ -7,11 +7,6 @@ title = "42 इन्द्रियाणि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-3.42 See Comment under 3.43
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः ।  

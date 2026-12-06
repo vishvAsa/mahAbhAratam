@@ -4,21 +4,6 @@ title = "46 यदि मामप्रतीकारमशस्त्रम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.46 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.46 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.46॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.46॥ यथोक्तम् अर्जुनस्य वृत्तान्तं संजयो धृतराष्ट्रं राजानं प्रति प्रवेदितवांस्तम् एव प्रवेदन-प्रकारं दर्शयति **एवम् इति।** प्रदर्शितेन प्रकारेण भगवन्तं प्रति विज्ञापनं कृत्वा शोक-मोहाभ्यां परिभूत-मानसः सन्नर्जुनः संख्ये युद्ध-मध्ये शरेण सहितं गाण्डीवं त्यक्त्वा न योत्स्येऽहमिति ब्रुवन् मध्ये रथस्य संन्यासम् एव श्रेयस्करं  

@@ -7,11 +7,6 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-11.33 See comment under 11.34.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यत एवमेते संप्लवन्त्येव अवश्यंभाविना विनाशेन  

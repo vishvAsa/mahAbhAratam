@@ -27,18 +27,6 @@ title = "01 प्रकृतिम् पुरुषम्"
 
 इत्य् अत्रोक्तम्।
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-13.1 No commentary.
-</details>
-</details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥13.1॥ No commentary.
 </details>
 
 <details><summary>Govindacharya</summary>

@@ -7,11 +7,6 @@ title = "04 कथम् भीष्ममहम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.4 See Comment under 2.6
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 कथं भीष्ममहं संख्ये द्रोणं च मधुसूदन ।  

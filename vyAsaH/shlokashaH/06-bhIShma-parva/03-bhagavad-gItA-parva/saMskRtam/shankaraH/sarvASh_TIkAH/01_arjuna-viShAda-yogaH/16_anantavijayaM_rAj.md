@@ -4,21 +4,6 @@ title = "16 अनन्तविजयं राजा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.16 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.16 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.16॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.16॥ एतेषामीदृशीं प्रवृत्तिं प्रतीत्य परिपालनावकाशम् आसाद्य राज्ञो युद्धिष्ठिरस्यापि प्रवृत्तिं दर्शयति **अनन्तेति।** ज्यायसां भ्रातॄणाम् अनुसरणम् आवश्यकम् इति मत्वा  

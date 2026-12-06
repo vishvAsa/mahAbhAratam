@@ -7,11 +7,6 @@ title = "21 अव्यक्तोऽक्षर"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-8.21 See Comment under 8.22
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।  

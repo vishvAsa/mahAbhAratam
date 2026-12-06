@@ -2,16 +2,6 @@
 title = "38 सुखदुःखे समे"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.38॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.38॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 V. Considering as equal pleasure and gain; considering that pleasure is as unworthy to be sought after as pain; that is, considering that pleasure, too, pain. After the words gain and loss, victory and defeat, the adjective Sama should be supplied in the original changing the gender.

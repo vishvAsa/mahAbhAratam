@@ -4,21 +4,6 @@ title = "28 कृपया परयाऽऽविष्टो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.28 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.28 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.28॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.28॥ तद् एवेदं-शब्द-वाच्यं वचनमुदाहरति **दृष्ट्वेति।** आत्मीयं बन्धुवर्गं युद्धेच्छया युद्धभूमावुपस्थितम् उपलभ्य शोकप्रवृत्तिं दर्शयति **सीदन्तीति।** देवांशस्यैवार्जुनस्यानात्म-विदः स्व-परदेहेष्वात्मानात्मीयाभिमानवतस् तत्-प्रियस्य युद्धारम्भे तन्-मृत्युप्रसङ्ग-दर्शिनः शोको महान् आसीद् इत्यर्थः।

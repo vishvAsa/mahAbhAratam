@@ -2,16 +2,6 @@
 title = "42 सङ्करो नरकायैव"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.42॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.42॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– स एव दोष उच्यते– कुलक्षय इति ॥ सनातनाः– परम्परागताः । उत– प्रत्युत । अभिभवति– व्याप्नोति । ततश्च अधर्मातिशयवशात् कृष्ण । प्रदुष्यन्ति दूषिता भवन्ति कुलस्त्रियः ॥ ४०–४२ ॥

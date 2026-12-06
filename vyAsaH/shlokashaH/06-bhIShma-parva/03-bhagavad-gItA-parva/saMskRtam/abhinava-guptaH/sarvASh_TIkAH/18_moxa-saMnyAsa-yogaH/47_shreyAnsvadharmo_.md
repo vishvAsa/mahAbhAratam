@@ -6,8 +6,3 @@ title = "47 श्रेयान्स्वधर्मो विगुणः"
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.47 See Comment under 18.60
-</details>

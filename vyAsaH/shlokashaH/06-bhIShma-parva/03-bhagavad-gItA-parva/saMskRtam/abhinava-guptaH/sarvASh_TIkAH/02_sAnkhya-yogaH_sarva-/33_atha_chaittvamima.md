@@ -7,11 +7,6 @@ title = "33 अथ चैत्त्वमिमम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.33 See Comment under 2.37
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ चेत्त्वमिमं धर्म्यं संग्रामं न करिष्यसि ।  

@@ -7,11 +7,6 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-12.16 See Comment under 12.20
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः ।  

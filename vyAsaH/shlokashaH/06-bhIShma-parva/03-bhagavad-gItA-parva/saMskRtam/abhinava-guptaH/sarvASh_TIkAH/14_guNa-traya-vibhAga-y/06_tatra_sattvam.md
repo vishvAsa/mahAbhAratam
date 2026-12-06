@@ -7,11 +7,6 @@ title = "06 तत्र सत्त्वम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.6 See Comment under 14.8
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तत्र सत्त्वं निर्मलत्वात् प्रकाशकमनामयम् ।  

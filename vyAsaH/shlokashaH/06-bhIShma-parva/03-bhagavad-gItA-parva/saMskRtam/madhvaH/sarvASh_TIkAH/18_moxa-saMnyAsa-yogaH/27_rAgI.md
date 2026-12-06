@@ -2,16 +2,6 @@
 title = "27 रागी"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.27॥ Sri Madhvacharya did not comment on this sloka.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥18.27॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 गुणभेदतः कर्तुस्त्रैविध्मुच्यते- ’मुक्त ’ इति । तत्र कर्ता चेदनहंवादीति कथमित्यत आह ॥ सर्वस्येति ॥ कर्ताऽप्यहमेव कर्तेति सात्त्विको न वदति । तेन स्वकर्तृत्वादेः सर्वस्य भगवदधीनतया निश्चितत्वादित्यर्थः ॥

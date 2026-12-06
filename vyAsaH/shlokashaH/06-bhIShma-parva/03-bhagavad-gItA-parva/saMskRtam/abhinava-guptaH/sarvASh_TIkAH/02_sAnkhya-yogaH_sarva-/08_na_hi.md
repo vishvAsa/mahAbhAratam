@@ -7,11 +7,6 @@ title = "08 न हि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.8 See Comment under 2.10
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 न तं प्रपश्यामि ममापनुद्यात्  

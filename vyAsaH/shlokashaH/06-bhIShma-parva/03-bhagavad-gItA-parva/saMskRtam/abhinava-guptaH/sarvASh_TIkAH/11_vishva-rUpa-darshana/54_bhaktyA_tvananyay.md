@@ -7,11 +7,6 @@ title = "54 भक्त्या त्वनन्यया"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-11.54 See comment under 11.55
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 भक्त्या त्वनन्यया शक्यो ह्यहमेवंविधोऽर्जुन ।  

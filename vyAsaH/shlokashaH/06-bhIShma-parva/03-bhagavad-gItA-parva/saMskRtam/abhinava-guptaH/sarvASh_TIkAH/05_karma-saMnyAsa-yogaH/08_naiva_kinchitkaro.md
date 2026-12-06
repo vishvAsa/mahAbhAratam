@@ -7,11 +7,6 @@ title = "08 नैव किञ्चित्करोमीति"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-5.8 See Comment under 5.11
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 नैव किञ्चित्करोमीति योक्तो मन्येत तत्त्ववित् ।  

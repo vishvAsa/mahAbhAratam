@@ -7,11 +7,6 @@ title = "04 बुद्धिर्ज्ञानमसम्मोहः"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.4 See Comment under 10.5
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 बुद्धिर्ज्ञानमसंमोहः क्षमा सत्यं दमः शमः ।  

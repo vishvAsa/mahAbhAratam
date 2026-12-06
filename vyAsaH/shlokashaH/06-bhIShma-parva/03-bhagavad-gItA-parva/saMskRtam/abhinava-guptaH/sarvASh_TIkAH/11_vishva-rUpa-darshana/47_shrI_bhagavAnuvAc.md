@@ -2,16 +2,6 @@
 title = "47 श्री भगवानुवाच"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.47॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.47 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ एवंविधमुक्तो भगवानुवाच -

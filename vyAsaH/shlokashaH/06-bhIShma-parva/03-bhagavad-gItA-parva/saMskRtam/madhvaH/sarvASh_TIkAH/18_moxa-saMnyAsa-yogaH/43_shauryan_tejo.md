@@ -7,11 +7,6 @@ title = "43 शौर्यन् तेजो"
 ॥18.43॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥18.43॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Dauntlessness, majesty, courage, skill (dexterity), and also not fleeing from battle, generosity, the quality of a ruler (the ruling character), form the Kshatriya's duty born of his own nature.

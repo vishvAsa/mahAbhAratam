@@ -7,11 +7,6 @@ title = "17 यो न"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-12.17 See Comment under 12.20
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यो न हृष्यति न द्वेष्टि न शोचति न काङ्क्षति ।  

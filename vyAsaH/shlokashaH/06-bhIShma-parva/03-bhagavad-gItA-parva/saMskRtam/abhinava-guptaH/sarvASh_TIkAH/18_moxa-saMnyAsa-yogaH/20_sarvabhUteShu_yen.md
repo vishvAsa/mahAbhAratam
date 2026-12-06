@@ -6,8 +6,3 @@ title = "20 सर्वभूतेषु येनैकम्"
 
 [[अग्रे व्याख्यातम्]]
 </details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-18.20 See Comment under 18.22
-</details>

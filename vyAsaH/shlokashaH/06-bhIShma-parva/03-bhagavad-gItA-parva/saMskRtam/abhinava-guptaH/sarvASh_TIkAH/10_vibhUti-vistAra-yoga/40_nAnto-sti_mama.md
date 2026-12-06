@@ -7,11 +7,6 @@ title = "40 नान्तोऽस्ति मम"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.40 See Comment under 10.42
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. २३९) नान्तोऽस्ति मम दिव्यानां विभूतीनां परन्तप ।  

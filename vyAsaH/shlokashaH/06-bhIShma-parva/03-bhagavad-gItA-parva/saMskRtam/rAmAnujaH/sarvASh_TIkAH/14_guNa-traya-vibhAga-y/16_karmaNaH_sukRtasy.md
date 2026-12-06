@@ -44,11 +44,6 @@ But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Sams
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.16॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'The fruit of good works, they (the wise) say, is Sātvika-purity; but pain is the fruit of Rajas, and unwisdom the fruit of Tamas.'

@@ -2,16 +2,6 @@
 title = "10 तमुवाच हृषीकेशः"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥2.10॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥2.10॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– प्रहसन्निव मन्दस्मितेन विश्वासयन्निवेति ॥ १० ॥

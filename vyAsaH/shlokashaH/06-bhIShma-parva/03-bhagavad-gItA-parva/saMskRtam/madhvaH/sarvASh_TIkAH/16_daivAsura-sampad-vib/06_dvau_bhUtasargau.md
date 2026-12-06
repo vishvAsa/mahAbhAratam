@@ -7,11 +7,6 @@ title = "06 द्वौ भूतसर्गौ"
 ॥16.6॥ Sri Madhvacharya did not comment on this sloka.,
 </details>
 
-<details><summary>जयतीर्थः</summary>
-
-॥16.6॥ Sri Jayatirtha did not comment on this sloka.
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Twofold is the creation or nature of beings, namely, Deva and Asura (divine. and demoniacal). The divine nature has been described in detail. Hear from Me, O Partha, of the demoniacal.

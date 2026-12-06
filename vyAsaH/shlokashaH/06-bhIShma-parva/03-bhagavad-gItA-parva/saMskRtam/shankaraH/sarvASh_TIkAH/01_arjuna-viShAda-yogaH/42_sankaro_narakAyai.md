@@ -4,21 +4,6 @@ title = "42 सङ्करो नरकायैव"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.42 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.42 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.42॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.42॥ कुल-क्षय-कृतामेतैर् उदाहृतैर् दोषैर् वर्ण-संकर-हेतुभिर् जाति-प्रयुक्ता वंश-प्रयुक्ताश् च धर्माः सर्वे समुत्साद्यन्ते तेन कुल-क्षय-कारणाद्य्-उद्धाद् उपर तिरेव श्रेयसीत्याह **दोषैर् इति।  

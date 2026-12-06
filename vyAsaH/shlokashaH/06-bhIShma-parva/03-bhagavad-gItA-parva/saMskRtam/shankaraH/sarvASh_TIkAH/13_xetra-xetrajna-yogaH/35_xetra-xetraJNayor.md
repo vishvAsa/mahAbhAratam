@@ -65,21 +65,6 @@ MISSING. Alternate translation -
 
 </details>
 
-<details><summary>नीलकण्ठः</summary>
-
-MISSING
-</details>
-
-<details><summary>धनपतिः</summary>
-
-MISSING
-</details>
-
-<details><summary>मधुसूदन-सरस्वती</summary>
-
-MISSING
-</details>
-
 <details><summary>रामरायः - ३५</summary>
 
 क्षेत्रेति।  

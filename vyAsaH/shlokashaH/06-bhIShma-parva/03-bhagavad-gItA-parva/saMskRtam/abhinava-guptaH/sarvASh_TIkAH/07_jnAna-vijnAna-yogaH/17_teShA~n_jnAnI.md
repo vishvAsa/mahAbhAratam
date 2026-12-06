@@ -7,11 +7,6 @@ title = "17 तेषाञ् ज्ञानी"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-7.17 See Comment under 7.19
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।  

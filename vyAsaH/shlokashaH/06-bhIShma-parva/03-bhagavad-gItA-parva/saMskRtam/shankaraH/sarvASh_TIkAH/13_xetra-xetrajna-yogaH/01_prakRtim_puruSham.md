@@ -9,12 +9,6 @@ title = "01 प्रकृतिम् पुरुषम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-13.1 Sri Sankaracharya did not comment on this sloka.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥13.1॥
@@ -137,21 +131,6 @@ No translation.
 
 </details>
 
-</details>
-
-<details><summary>नीलकण्ठः</summary>
-
-॥13.1॥ No commentary.
-</details>
-
-<details><summary>धनपतिः</summary>
-
-॥13.1॥ No commentary.
-</details>
-
-<details><summary>मधुसूदन-सरस्वती</summary>
-
-॥13.1॥ No commentary.
 </details>
 
 <details><summary>रामरायः - १</summary>

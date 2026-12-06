@@ -7,11 +7,6 @@ title = "05 श्री भगवानुवाच"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.5 See Comment under 4.9
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ९४) अत्र भगवानुत्तरमुवाच

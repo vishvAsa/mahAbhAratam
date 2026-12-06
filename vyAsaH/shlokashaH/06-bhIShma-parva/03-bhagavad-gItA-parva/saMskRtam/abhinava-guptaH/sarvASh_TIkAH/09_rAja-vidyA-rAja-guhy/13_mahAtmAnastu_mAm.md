@@ -7,11 +7,6 @@ title = "13 महात्मानस्तु माम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.13 See Comment under 9.15
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एवमेकान्ततो मायाक्रोडीकृतानामासुरप्रकृत्याश्रितानां  

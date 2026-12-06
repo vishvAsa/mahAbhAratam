@@ -2,16 +2,6 @@
 title = "29 सीदन्ति मम"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.29॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.29॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– गात्राणि शरीरवाचकस्यापि गात्रशब्दस्य तदेकदेशकरचरणाद्यर्थत्वम् । सीदन्ते व्यथन्ते । वेपथुः कम्पः ॥

@@ -31,11 +31,6 @@ Just as the wind takes away scents with subtle parts from flower-garlands, sanda
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥15.8॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'Whichever body the lord (soul) enters or it quits, it takes them (the senses) and goes, like the wind the odour from its seat.'[^gov_v_15_8_1]

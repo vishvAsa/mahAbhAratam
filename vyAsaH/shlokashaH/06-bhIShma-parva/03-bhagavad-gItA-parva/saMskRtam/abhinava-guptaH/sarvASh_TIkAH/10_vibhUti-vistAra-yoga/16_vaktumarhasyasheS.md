@@ -2,16 +2,6 @@
 title = "16 वक्तुमर्हस्यशेषेण दिव्या"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥10.16॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.16 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 वक्तुमर्हस्यशेषेण विभूतीरात्मनः शुभाः ।  

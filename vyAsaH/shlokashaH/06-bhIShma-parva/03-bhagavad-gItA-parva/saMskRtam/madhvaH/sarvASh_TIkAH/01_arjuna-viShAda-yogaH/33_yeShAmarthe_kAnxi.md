@@ -2,16 +2,6 @@
 title = "33 येषामर्थे काङ्क्षितम्"
 +++
 
-<details><summary>मध्वः - मूलम्</summary>
-
-॥1.33॥ Sri Madhvacharya did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
-<details><summary>जयतीर्थः</summary>
-
-॥1.33॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 अक्षरार्थस्तु– त इमे बान्धवाः । त्यागस्य प्रत्यासन्नत्वात् प्राणांस्त्यक्त्वेत्युक्तम् ।

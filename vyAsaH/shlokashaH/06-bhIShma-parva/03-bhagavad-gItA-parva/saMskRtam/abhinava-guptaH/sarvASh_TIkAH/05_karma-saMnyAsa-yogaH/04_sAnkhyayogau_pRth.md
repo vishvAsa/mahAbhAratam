@@ -7,11 +7,6 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-5.4 See Comment under 5.5
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ११८) सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।  

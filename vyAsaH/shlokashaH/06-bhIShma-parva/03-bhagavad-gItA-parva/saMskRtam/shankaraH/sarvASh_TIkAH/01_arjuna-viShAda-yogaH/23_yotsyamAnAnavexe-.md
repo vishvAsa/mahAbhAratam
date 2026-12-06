@@ -4,21 +4,6 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.23 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.23 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.23॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.23॥ प्रतियोगिनाम् अभावे कथं तव युद्धौत्सुक्यं फलवद् भवेद् इति तत्राह **योत्स्यमानान् इति।** ये केचिद् एते राजानो नानादेशेभ्यो ऽत्र कुरुक्षेत्रे सम-वेतास् तानहं योत्स्यमानान् परिगृहीत-प्रहरणोपायानतितरां संग्राम-समुत्सुकानुपलभे।  

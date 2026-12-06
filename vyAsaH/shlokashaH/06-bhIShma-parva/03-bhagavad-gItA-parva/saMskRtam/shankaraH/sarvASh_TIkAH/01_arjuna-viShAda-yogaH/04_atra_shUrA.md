@@ -4,21 +4,6 @@ title = "04 अत्र शूरा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.4 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.4 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.4॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.4॥ अन्ये ऽपि प्रतिपक्षे पराक्रम-भाजो बहवः सन्तीत्य्-अनुपेक्षणीयत्वं पर-पक्षस्य विवक्षयन्नाह **अत्रेति।** अस्यां हि प्रतिपक्ष-भूतायां सेनायां शूराः स्वयम् अभीरवः शस्त्रास्त्र-कुशलाः भीमार्जुनाभ्यां सर्व-संप्रतिपन्न-वीर्याभ्यां तुल्या युद्धभूमावुपलभ्यन्ते।  

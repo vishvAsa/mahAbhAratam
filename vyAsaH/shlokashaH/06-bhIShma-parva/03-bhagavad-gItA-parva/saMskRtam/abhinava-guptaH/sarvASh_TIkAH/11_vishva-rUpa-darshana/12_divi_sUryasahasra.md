@@ -2,16 +2,6 @@
 title = "12 दिवि सूर्यसहस्रस्य"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.12॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.12 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 दिवि सूर्यसहस्रस्य भवेद् युगपदुत्थिता ।  

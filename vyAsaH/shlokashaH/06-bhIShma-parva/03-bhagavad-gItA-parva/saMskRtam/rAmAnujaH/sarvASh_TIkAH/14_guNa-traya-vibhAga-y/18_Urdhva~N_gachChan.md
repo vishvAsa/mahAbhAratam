@@ -54,11 +54,6 @@ Sri Krsna now teaches about the manner of those in whom the Sattva has gradually
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.18॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'Upward rise those fixed in Satva; in the middle stay those of Rajas; downward go those fixed in the low impulses of Tamas-quality.'

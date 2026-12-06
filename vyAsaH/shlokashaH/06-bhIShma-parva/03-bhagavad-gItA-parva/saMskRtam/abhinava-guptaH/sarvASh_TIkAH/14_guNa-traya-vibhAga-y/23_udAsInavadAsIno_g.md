@@ -7,11 +7,6 @@ title = "23 उदासीनवदासीनो गुणैर्यो"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-14.23 See Comment under 14.25
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ३१३) उदासीनवदासीनो गुणैर्यो न विचाल्यते ।  

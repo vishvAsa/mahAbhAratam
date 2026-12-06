@@ -2,16 +2,6 @@
 title = "14 ततः स"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.14॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.14 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः ।  

@@ -4,21 +4,6 @@ title = "44 उत्सन्नकुलधर्माणाम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.44 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.44 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.44॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.44॥ राज्य-प्राप्ति-प्रयुक्त-सुखोपभोग-लब्धतया स्व-जन-हिंसायां प्रवृत्तिर् अस्माकं गुण-दोष-विभाग-विज्ञानवतामतिकष्टेति परिभ्रष्ट-हृदयः सन्नाह **अहो बतेति।  

@@ -7,11 +7,6 @@ title = "04 सन्नियम्येन्द्रियग्राम�
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-12.4 See Comment under 12.5
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 संनियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः ।  

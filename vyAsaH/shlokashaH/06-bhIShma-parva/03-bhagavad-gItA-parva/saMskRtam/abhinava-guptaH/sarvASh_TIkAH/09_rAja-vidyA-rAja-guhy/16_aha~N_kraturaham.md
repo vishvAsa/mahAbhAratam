@@ -7,11 +7,6 @@ title = "16 अहङ् क्रतुरहम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.16 See Comment under 9.19
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अहं क्रतुरहं यज्ञः स्वधाहमहमौषधम् ।  

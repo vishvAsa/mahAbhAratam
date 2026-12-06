@@ -4,21 +4,6 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>शङ्करः</summary>
-
-1.26 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-1.26 Sri Sankaracharya did not comment on this sloka. The commentary starts from 2.10.
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥1.26॥ Sri Sankaracharya did not comment on this sloka.
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥1.26॥ एवं स्थिते महानधर्मो हिंसेति विपरीत-बुद्ध्या युद्धाद् उपरिरंसा पार्थस्य संप्रवृत्तेति कथयति **तत्रेत्यादिना।** सप्तम्या भगवद्-अभ्यनुज्ञाने समर-समारम्भाय संप्रवृत्ते सतीत्येतदुच्यते।  

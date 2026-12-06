@@ -7,11 +7,6 @@ title = "01 श्री भगवानुवाच"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-6.1 See Comment under 6.2
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 श्रीभगवानुवाच

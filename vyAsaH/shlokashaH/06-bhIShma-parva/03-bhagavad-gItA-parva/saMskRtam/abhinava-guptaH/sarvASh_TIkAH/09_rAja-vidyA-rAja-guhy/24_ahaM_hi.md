@@ -7,11 +7,6 @@ title = "24 अहं हि"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-9.24 See Comment under 9.26
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।  

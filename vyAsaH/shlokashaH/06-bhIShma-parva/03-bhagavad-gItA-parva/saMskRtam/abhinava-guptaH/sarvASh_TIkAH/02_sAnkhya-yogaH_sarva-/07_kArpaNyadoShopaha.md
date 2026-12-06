@@ -7,11 +7,6 @@ title = "07 कार्पण्यदोषोपहतस्वभावः"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-2.7 See Comment under 2.10
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 कार्पण्यदोषोपहतस्वभावः  

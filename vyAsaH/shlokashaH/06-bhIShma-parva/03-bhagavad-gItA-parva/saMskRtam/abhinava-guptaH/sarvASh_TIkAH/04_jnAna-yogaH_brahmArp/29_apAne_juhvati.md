@@ -7,11 +7,6 @@ title = "29 अपाने जुह्वति"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-4.29 See Comment under 4.30
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 इति । नच अतिशयोक्तिमात्रमेतत् यतो मुनिनैव मोक्षधर्मेषु  

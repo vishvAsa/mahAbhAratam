@@ -2,16 +2,6 @@
 title = "15 पश्यामि देवांस्तव"
 +++
 
-<details><summary>अभिनवगुप्तः - मूलम्</summary>
-
-॥11.15॥ No commentary.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-11.15 Sri Abhinavagupta did not comment upon this sloka.
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पश्यामि देवांस्तव देव देहे  

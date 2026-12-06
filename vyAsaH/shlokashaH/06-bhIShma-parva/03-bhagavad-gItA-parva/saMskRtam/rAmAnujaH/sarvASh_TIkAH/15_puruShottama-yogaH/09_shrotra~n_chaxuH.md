@@ -17,11 +17,6 @@ Presiding over these sense-organs, of which the mind is the sixth, the lord of t
 </details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥15.9॥ No commentary.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 'Presiding over hearing, sight, touch, taste and smell, and manas, it (soul) enjoys sense-objects.'

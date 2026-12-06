@@ -7,11 +7,6 @@ title = "03 यो मामजमनादिम्"
 [[अग्रे व्याख्यातम्]]
 </details>
 
-<details><summary>शङ्करनारायणः</summary>
-
-10.3 See Comment under 10.5
-</details>
-
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यो मामजमनादिं च वेत्ति लोकमहेश्वरम् ।  
