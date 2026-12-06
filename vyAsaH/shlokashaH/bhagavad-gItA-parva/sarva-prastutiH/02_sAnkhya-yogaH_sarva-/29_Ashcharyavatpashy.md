@@ -83,7 +83,7 @@ Among innumerable beings, someone, who by great austerity has got rid of sins an
 </details>
 </details>
 
-तथा-विधः कश्चित् परस्मै **वदति**, एवं कश्चिद् एव **श्रृणोति**,
+तथा-विधः कश्चित् परस्मै **वदति**, एवं कश्चिद् एव **शृणोति**,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -255,7 +255,7 @@ Page 11 of 57 [[P12]] Deshika says that this sloka where Atman is qualified by s
 । श्रुत्वा  
 अपि  
 एनं  
-य़थावद्  
+य़थावद्  
 अवस्थितं  
 तत्त्वतो  
 न कि  
@@ -347,7 +347,7 @@ he should have known first.
 [[P13]] श्रुत्वा  
 अपि  
 एनं  
-य़थावद्  
+य़थावद्  
 अवस्थितं  
 तत्त्वतो  
 न कि  

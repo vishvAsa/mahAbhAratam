@@ -230,9 +230,9 @@ prakruti or matter. It will be told later as ‘my cause is matter which is enor
 प्रकृतौ  
 प्रकृतौ 'पश्यन्  
 पश्यन्  
-पश्यन् श्रृण्वन्  
-श्रृण्वन्  
-श्रृण्वन्' ' ' ' इत्यादिना  
+पश्यन् शृण्वन्  
+शृण्वन्  
+शृण्वन्' ' ' ' इत्यादिना  
 इत्यादिना  
 इत्यादिना उक्तप्रकारेण  
 उक्तप्रकारेण  
@@ -333,7 +333,7 @@ here which has name and form are born. Keeping all these in mind, brahma shabda 
 इन्द्रियाणां प्रकृतिपरिणामविशेषरूपत्वेन इन्द्रियाकारेण अवस्थितायां प्रकृतौ – The explanation of the meanings  
 of previous sloka are given here. The word अवस्थितायाम् indicates the prakruti referred here is not  
 मूलप्रकृति but what is existing as modifications in the form of senses etc.  
-'पश्यन् श्रृण्वन्' इत्यादिना उक्तप्रकारेण – The word कर्माणि in mula sloka is in plural and so the varieties of  
+'पश्यन् शृण्वन्' इत्यादिना उक्तप्रकारेण – The word कर्माणि in mula sloka is in plural and so the varieties of  
 actions told earlier as पश्यन् etc is indicated.  
 कर्म ब्रह्मणि आधाय फलसङ्गं त्यक्त्वा 'नैव किंचित् करोमि' इति यः कर्माणि करोति, स प्रकृतिसंसृष्टतया वर्तमानः अपि –  
 The mula sloka says ‘करोति य:’ – indicating doership to Atman. In order to remind that such  

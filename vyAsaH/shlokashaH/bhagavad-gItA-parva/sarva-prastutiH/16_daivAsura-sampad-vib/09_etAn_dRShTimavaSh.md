@@ -83,13 +83,13 @@ Holding this view, viz., supporting this view, these men of lost souls do not re
 </details>
 </details>
 
-**अल्प-बुद्धयः** -- घटादिवज् ज्ञेय-भूते देहे ज्ञातृत्वेन देह-व्यतिरिक्त आत्मा नोपलभ्यत इति विवेकाकुशलाः।  
+**अल्प-बुद्धयः** -- घटादिवज् ज्ञेय-भूते देहे ज्ञातृत्वेन देह-व्यतिरिक्त आत्मोपलभ्यत इति विवेकाकुशलाः।  
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-They are of 'fele understanding,' they lack the discernment that the self is to be known as different from the body, because of Its being the knower in the body which is an object of knowledge such as jars etc.
+They are of 'feeble understanding,' they lack the discernment that the self is to be known as different from the body, because of Its being the knower in the body which is an object of knowledge such as jars etc.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
