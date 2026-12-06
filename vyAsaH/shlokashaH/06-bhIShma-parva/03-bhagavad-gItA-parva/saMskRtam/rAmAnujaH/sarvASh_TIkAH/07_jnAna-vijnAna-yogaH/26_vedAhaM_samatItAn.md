@@ -18,6 +18,17 @@ I know all being that have passed away, those that live now and those that will 
 ॥7.26॥ "अयं लोको नाभिजानातीत्य् एतावता वर्तमान-मात्र-परत्वं नाशङ्कनीयं; किन्तु त्रैकाल्य-वर्तीन्य् अपि भूतानि न जानन्तीत्य् उच्यते -- **वेदाहम्** इत्यादिना।  
 अत्र **अतीतानी**ति पृथङ्-निर्दिष्टत्वाद् **भूतानी**त्य् एतत् क्षेत्रज्ञ-परम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अर्जुन Hey Arjuna, अहं समतीतानि वर्तमानानि भविष्याणि च भूतानि वेद I know all beings which have passed, exist now and are going to exist in future. कश्च न मां तु न वेद Not a single one did know ME. अतीतानि वर्तमानानि अनागतानि च सर्वाणि भूतानि अहं वेद - जानामि । मां तु वेद न कश्च न कश्च न । मया अनुसन्धीयमानेषु कालत्रयवर्तिषु भूतेषु माम् एवंविधं वासुदेवं सर्वसमाश्रयणीयत्वाय अवतीर्णं विदित्वा माम् एव समाश्रयन् न कश्चि द् कश्चि उपलभ्यत इत्यर्थः । अतो ज्ञानी सुदुर्लभ एव ।  
+अतीतानि वर्तमानानि अनागतानि च सर्वाणि भूतानि अहं वेद - जानामि – I know all beings who have passed, exist now and those who have not yet existed meaning are going to exist in future. xist in future.
+
+Among all beings who are being known my ME existing at all there times I do not see anyone e being known my ME existing at all there times I do not see anyone who knows ME who exists thus as ‘Vaasudeva has manifested so that everyone can take refuge in HIM’ and come take refuge in ME. I do not see any one such. So a Jnani is very very rare only.
+
+In the previous sloka it was told that ‘अयं लोको नाभिजानाति’ and by that one should not think that only beings existing during HIS time did not know HIM. Because beings existing at all three times did not know ME HE says. And showing HIS वैलक्षण्य HE says अहं वेद. अतीतानि वर्तमानानि अनागतानि च सर्वाणि भूतानि अहं वेद - जानामि – This addressing those who have passed indicates embodied souls and so Bhashya is भूतानि.
+
+</details>
 </details>
 
 मयानुसन्धीयमानेषु काल-त्रय-वर्तिषु भूतेषु माम् एवं-विधं वासुदेवं सर्व-समाश्रयणीयतयावतीर्णं विदित्वा माम् एव समाश्रयन् न कश्चिद् उपलभ्यत इत्य् अर्थः।
@@ -49,6 +60,12 @@ Therefore, the one who knows Me really (Jnanin) is extremely difficult to be fou
 
 परम-प्रकृतेन सङ्गमयति -- **अत** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+मां तु वेद न क न । मया अनुसन्धीयमानेषु कालत्रयवर्तिषु भूतेषु माम् एवंविधं वासुदेवं सर्वसमाश्रयणीयत्वाय अवतीर्णं विदित्वा माम् एव समाश्रयन् न कश्चि द् उपलभ्यत इत्यर्थः । अतो ज्ञानी सुदुर्लभ एव – What is the benefit of knowing HIM thus is explained as taking refuge in HIM only. The meaning of न कश्च न is that except a Jnanai no one else has known ME thus. For that reason only a Jnanai is very rare to find is the भाव.
+
+</details>
 </details>
 </details>
 
@@ -63,188 +80,6 @@ Therefore, the one who knows Me really (Jnanin) is extremely difficult to be fou
 Hence, the jñāni or wisdom-ripe sage is very rare (See Proem to verse 20).
 
 Because:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P73]] Sloka 26
-
-वेदाहं  
-वेदाहं समतीतानि  
-समतीतानि  
-समतीतानि वर्तमानानि  
-वर्तमानानि  
-वर्तमानानि चार्जुन  
-चार्जुन  
-चार्जुन ।  
-भविष्याणि  
-भविष्याणि च भूतानि  
-भूतानि  
-भूतानि मां  
-मां  
-मां तुतुतुतु वेद  
-वेद  
-वेद न कश्च  
-न  
-कश्च  
-न ।।।।।।।। 26 ॥  
-26 ॥  
-अर्जुन Hey Arjuna, अहं समतीतानि वर्तमानानि भविष्याणि च भूतानि वेद I know all beings which have  
-passed, exist now and are going to exist in future. कश्च  
-न मां तु न वेद Not a single one did know ME.  
-अतीतानि  
-अतीतानि वर्तमानानि  
-वर्तमानानि  
-वर्तमानानि अनागतानि  
-अनागतानि  
-अनागतानि च सर्वाणि  
-सर्वाणि  
-सर्वाणि भूतानि  
-भूतानि  
-भूतानि अहं  
-अहं  
-अहं वेद  
-वेद  
-वेद - जानामि  
-जानामि  
-जानामि । मां  
-मां  
-मां तुतुतुतु वेद  
-वेद  
-वेद न कश्च  
-न  
-कश्च  
-न । मया  
-मया  
-मया अनुसन्धीयमानेषु  
-अनुसन्धीयमानेषु  
-कालत्रयवर्तिषु  
-कालत्रयवर्तिषु भूतेषु  
-भूतेषु  
-भूतेषु माम्  
-माम्  
-माम् एवंविधं  
-एवंविधं  
-एवंविधं वासुदेवं  
-वासुदेवं  
-वासुदेवं सर्वसमाश्रयणीयत्वाय  
-सर्वसमाश्रयणीयत्वाय  
-सर्वसमाश्रयणीयत्वाय अवतीर्णं  
-अवतीर्णं  
-अवतीर्णं विदित्वा  
-विदित्वा  
-विदित्वा माम्  
-माम्  
-माम् एव  
-एव  
-एव समाश्रयन्  
-समाश्रयन्  
-समाश्रयन् न कश्चि  
-द्  
-कश्चि  
-उपलभ्यत  
-उपलभ्यत इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । अतो  
-अतो  
-अतो ज्ञानी  
-ज्ञानी  
-ज्ञानी सुदुर्लभ  
-सुदुर्लभ  
-सुदुर्लभ एव  
-एव  
-एव ।  
-अतीतानि  
-अतीतानि वर्तमानानि  
-वर्तमानानि  
-वर्तमानानि अनागतानि  
-अनागतानि  
-अनागतानि च सर्वाणि  
-सर्वाणि  
-सर्वाणि भूतानि  
-भूतानि  
-भूतानि अहं  
-अहं  
-अहं वेद  
-वेद  
-वेद - जानामि  
-जानामि  
-जानामि – I know all beings who have passed,  
-
-I know all beings who have passed, exist now and those who have not yet existed meaning are going to e exist now and those who have not yet existed meaning are going to exist in future. xist in future.
-
-मां  
-मां तुतुतुतु वेद  
-वेद  
-वेद न कश्च  
-न  
-कश्च  
-न । मया  
-मया  
-मया अनुसन्धीयमानेषु  
-अनुसन्धीयमानेषु  
-अनुसन्धीयमानेषु कालत्रयवर्तिषु  
-कालत्रयवर्तिषु  
-कालत्रयवर्तिषु भूतेषु  
-भूतेषु  
-भूतेषु माम्  
-माम्  
-माम् एवंविधं  
-एवंविधं  
-एवंविधं वासुदेवं  
-वासुदेवं  
-वासुदेवं सर्वसमाश्रयणीयत्वाय  
-सर्वसमाश्रयणीयत्वाय  
-सर्वसमाश्रयणीयत्वाय अवतीर्णं  
-अवतीर्णं  
-विदित्वा  
-विदित्वा माम्  
-माम्  
-माम् एव  
-एव  
-एव समाश्रयन्  
-समाश्रयन्  
-समाश्रयन् न कश्चि  
-द्  
-कश्चि  
-द् उपलभ्यत  
-उपलभ्यत  
-उपलभ्यत इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । अतो  
-अतो  
-अतो ज्ञानी  
-ज्ञानी  
-ज्ञानी सुदुर्लभ  
-सुदुर्लभ  
-सुदुर्लभ एव  
-एव  
-एव - But no one knows ME.  
-
-But no one knows ME.
-
-Among all beings who ar Among all beings who are being known my ME existing at all there times I do not see anyone e being known my ME existing at all there times I do not see anyone who knows ME who exists thus as ‘Vaasudeva has manifested so that everyone can take refuge in HIM’ and come take refuge in ME. I do not see any one such. So a Jnani is very very rare only.
-
-In the previous sloka it was told that ‘अयं लोको नाभिजानाति’ and by that one should not think that  
-
-only beings existing during HIS time did not know HIM. Because beings existing at all three
-
-times did not know ME HE says. And showing HIS वैलक्षण्य HE says अहं वेद.  
-अतीतानि वर्तमानानि अनागतानि च सर्वाणि भूतानि अहं वेद - जानामि – This addressing those who have  
-passed indicates embodied souls and so Bhashya is भूतानि.  
-
-Page 73 of 81
-
-[[P74]] मां तु वेद न क  
-न । मया अनुसन्धीयमानेषु कालत्रयवर्तिषु भूतेषु माम् एवंविधं वासुदेवं सर्वसमाश्रयणीयत्वाय अवतीर्णं  
-विदित्वा माम् एव समाश्रयन् न कश्चि  
-द् उपलभ्यत इत्यर्थः । अतो ज्ञानी सुदुर्लभ एव – What is the benefit of  
-knowing HIM thus is explained as taking refuge in HIM only. The meaning of न कश्च  
-न is that  
-
-except a Jnanai no one else has known ME thus. For that reason only a Jnanai is very rare to
-
-find is the भाव.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

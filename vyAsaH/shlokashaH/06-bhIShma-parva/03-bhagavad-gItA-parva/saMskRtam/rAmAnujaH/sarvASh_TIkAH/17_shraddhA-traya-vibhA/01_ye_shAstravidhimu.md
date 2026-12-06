@@ -30,6 +30,19 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 
 इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 17.1 17.1
+
+अर्जुन उवाच
+
+कृष्ण Hey Krishna, ये शास्त्रविधिम् उत्सृज्य those who give up the way karmas are ordained in shastra शद्धयान्विताः यजन्ते performs sacrifices with lot of faith and urgency तेषां निष्ठा का what is their position? सत्त्वम् आहो रजः तमः Are they included in satva or rajas or tamas? शास्त्रविधिम् उत्सृज्य श्रद्धयान्विता ये यजन्ते, तेषां निष्ठा का? किं सत्वम्? आहो स्वित् रजः? अथ तमः? निष्ठा - स्थितिः, स् थीयतेस्थीयते अस्मिन् इति स्थितिः, सत्त्वादिः एव निष्ठा इति उच्यते । तेषां किं सत्त्वे स्थितिः? किं वा रजसि? किं वा तमसि?
+
+इत्यर्थः ।  
+शास्त्रविधिम् उत्सृज्य श्रद्धयान्विता ये यजन्ते, - Leaving aside the injunction of the shastra, those who perform yaga and others with lot of shraddha – faith/urgency, faith/urgency,
+
+</details>
 </details>
 
 ॥17.1॥ **अर्जुन उवाच** --  
@@ -51,6 +64,12 @@ Arjuna said Those who, 'filled with faith but laying aside the injunctions of th
 तु-शब्देन शास्त्रीय-निष्ठातः काम-कारतश् च व्यावृत्तिर् विवक्षिता।  
 विपरिणतस्य किं-शब्दस्य "अहो" इति पदस्य वा ऽत्रावृत्तिम् अभिप्रेत्याऽऽह -- **किं सत्त्वम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तेषां निष्ठा का? किं सत्वम्? आहो स्वित् रजः? अथ तमः? – what is their position of their action ction – is it satva or rajas or tamas?
+
+</details>
 </details>
 
 **निष्ठा** स्थितिः;  
@@ -69,6 +88,18 @@ Nistha means Sthiti. What is called Sthiti is that state in which one abides, ha
 
 विनाशाद्य्-अर्थ-व्यवच्छेदार्थं सत्त्वादि-सामानाधिकरण्याय चाधिकरण-व्युत्पत्तिम् अवतारयितुं पर्यायेण स्वरूपं व्यनक्ति -- **निष्ठा स्थितिर्** इति।  
 "तेषां निष्ठा तु का" इति पृष्ट एवार्थः "सत्त्वम्" इत्यादिना विशेष्यत इत्य् अभिप्रायेण फलितम् आह -- **तेषाम्** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+निष्ठा - स्थितिः, स्थीयते अस्मिन् इति स्थितिः, सत्त्वादिः एव निष्ठा इति उच्यते – निष्ठा means state - they are established firmly in this state – satva and others are only meant by nishthaa here.
+
+– Are they established in satva or is it rajasa or tamasa is the meaning.
+
+Here addressing Bhagavan as Krishna has a meaning – The निरुक्ति of word कृष्ण is given as कृषिर्भूवाचकश्शब्दो णश्च निर्वृतिवाचकः (भा. उ. 69-5) means – useful for attaining all that one desires. The word तु in तेषां निष्ठा तु का – eliminates that performed with शास्त्रीयनिष्ठा and that performed as कामकारतः. This is different from both is indicated by the word तु. यजन्ते – Indicates याग, दान etc. सत्त्वमाहो रजस्तमः - These qualify what was asked as तेषां निष्ठा का – so explained in bhashya as तेषां स्थितिः सत्वे किम् and so on.
+
+Sloka
+
 </details>
 </details>
 
@@ -92,244 +123,6 @@ Thus estioned, the Lord, for affirming the futility of faith and of sacrifices n
 Arjuna, forgetting the abortiveness of works done, in contravention to Śāstra, asks to know how such works Yāgas etc—if performed in faith,—differ in their fruits, as may be characterizable by the several qualities (guṇas) Satvam etc:
 
 What is that (spiritual) status (nishṭhā) which consists in one renouncing Śāstrā's biddings, but who yet performs a Sacrifice in full faith.—Is that characterizable as falling under any one of the three qualities (of matter) Satvam, or Rajas or Tamas?
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P1]] Sloka 17.1 17.1
-
-अर्जुन  
-अर्जुन उवाच  
-उवाच  
-
-Page 2 of 48
-
-[[P3]] येयेयेये शास्त्रविधिमुत्सृज्य  
-शास्त्रविधिमुत्सृज्य  
-शास्त्रविधिमुत्सृज्य यजन्ते  
-यजन्ते  
-यजन्ते श्रद्धयान्विताः  
-श्रद्धयान्विताः  
-श्रद्धयान्विताः ।  
-तेषां  
-तेषां निष्ठा  
-निष्ठा  
-निष्ठा तुतुतुतु का  
-का  
-का कृष्ण  
-कृष्ण  
-कृष्ण सत्त्वमाहो  
-सत्त्वमाहो  
-सत्त्वमाहो रजस्तमः  
-रजस्तमः  
-रजस्तमः ।।।।।।।। 1 ॥  
-कृष्ण Hey Krishna, ये शास्त्रविधिम् उत्सृज्य those who give up the way karmas are ordained in shastra  
-शद्धयान्विता: यजन्ते performs sacrifices with lot of faith and urgency तेषां निष्ठा का what is their  
-position? सत्त्वम् आहो रज: तम: Are they included in satva or rajas or tamas?  
-शास्त्रविधिम्  
-शास्त्रविधिम् उत्सृज्य  
-उत्सृज्य  
-उत्सृज्य श्रद्धयान्विता  
-श्रद्धयान्विता  
-श्रद्धयान्विता येयेयेये यजन्ते  
-यजन्ते  
-, तेषां  
-तेषां  
-तेषां निष्ठा  
-निष्ठा  
-निष्ठा का  
-का  
-का?  
-
-?
-
-? किंकिंकिंकिं सत्वम्  
-सत्वम्  
-सत्वम्?  
-
-?
-
-? आहो  
-आहो  
-आहो स्वित्  
-स्वित्  
-स्वित् रजः  
-रजः  
-रजः?  
-
-?
-
-? अथ  
-अथ  
-अथ तमः  
-तमः  
-तमः?  
-
-?
-
-? निष्ठा  
-निष्ठा  
-निष्ठा - स्थितिः  
-स्थितिः  
-स्थितिः, , , , स्  
-थीयतेस्  
-थीयते अस्मिन्  
-अस्मिन्  
-अस्मिन् इति  
-इति  
-इति स्थितिः  
-स्थितिः  
-स्थितिः, , , , सत्त्वादिः  
-सत्त्वादिः  
-सत्त्वादिः एव  
-एव  
-एव निष्ठा  
-निष्ठा  
-निष्ठा इति  
-इति  
-इति उच्यते  
-उच्यते  
-। तेषां  
-तेषां  
-तेषां किंकिंकिंकिं सत्त्वे  
-सत्त्वे  
-सत्त्वे स्थितिः  
-स्थितिः  
-स्थितिः?  
-
-?
-
-? किंकिंकिंकिं वा  
-वा  
-वा रजसि  
-रजसि  
-रजसि?  
-
-?
-
-? किंकिंकिंकिं वा  
-वा  
-वा तमसि  
-तमसि  
-तमसि?  
-
-?
-
-इत्यर्थः  
-इत्यर्थः ।  
-शास्त्रविधिम्  
-शास्त्रविधिम् उत्सृज्य  
-उत्सृज्य  
-उत्सृज्य श्रद्धयान्विता  
-श्रद्धयान्विता  
-श्रद्धयान्विता येयेयेये यजन्ते  
-यजन्ते  
-
-, - Leaving aside the injunction of the shastra, those who Leaving aside the injunction of the shastra, those who perform yaga and others with lot of shraddha perform yaga and others with lot of shraddha – faith/urgency, faith/urgency,
-
-तेषां  
-तेषां निष्ठा  
-निष्ठा  
-निष्ठा का  
-का  
-का?  
-
-?
-
-? किंकिंकिंकिं सत्वम्  
-सत्वम्  
-सत्वम्?  
-
-?
-
-? आहो  
-आहो  
-आहो स्वित्  
-स्वित्  
-स्वित् रजः  
-रजः  
-रजः?  
-
-?
-
-? अथ  
-अथ  
-अथ तमः  
-तमः  
-तमः?  
-
-?
-
-? – what is their position of their a what is their position of their a what is their position of their action ction ction – is it satva is it satva or rajas or tamas?
-
-निष्ठा  
-निष्ठा - स्थितिः  
-स्थितिः  
-स्थितिः, , , , स्थीयतेस्  
-थीयतेस्  
-थीयते अस्मिन्  
-अस्मिन्  
-अस्मिन् इति  
-इति  
-इति स्थितिः  
-स्थितिः  
-स्थितिः, , , , सत्त्वादिः  
-सत्त्वादिः  
-सत्त्वादिः एव  
-एव  
-एव निष्ठा  
-निष्ठा  
-निष्ठा इति  
-इति  
-इति उच्यते  
-उच्यते  
-– निष्ठा  
-निष्ठा means state  
-
-means state means state - they are they are established firmly in this state established firmly in this state – satva and others are only meant by nishthaa here. satva and others are only meant by nishthaa here.
-
-तेषां  
-तेषां किंकिंकिंकिं सत्त्वे  
-सत्त्वे  
-सत्त्वे स्थि  
-स्थि  
-स्थितिः  
-तिः  
-तिः?  
-
-?
-
-? किंकिंकिंकिं वा  
-वा  
-वा रजसि  
-रजसि  
-रजसि?  
-
-?
-
-? किंकिंकिंकिं वा  
-वा  
-वा तमसि  
-तमसि  
-तमसि?  
-
-?
-
-? इत्यर्थः  
-इत्यर्थः  
-
-– Are they established in satva or is it rajasa or tamasa is the meaning.
-
-Here addressing Bhagavan as Krishna has a meaning – The निरुक्ति of word कृष्ण is given as  
-कृषिर्भूवाचकश्शब्दो णश्च  
-निर्वृतिवाचक: (भा. उ. 69-5) means – useful for attaining all that one desires.  
-The word तु in तेषां निष्ठा तु का – eliminates that performed with शास्त्रीयनिष्ठा and that performed as  
-कामकारत:. This is different from both is indicated by the word तु.  
-यजन्ते – Indicates याग, दान etc.  
-सत्त्वमाहो रजस्तम: - These qualify what was asked as तेषां निष्ठा का – so explained in bhashya as तेषां  
-स्थिति: सत्वे किम् and so on.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

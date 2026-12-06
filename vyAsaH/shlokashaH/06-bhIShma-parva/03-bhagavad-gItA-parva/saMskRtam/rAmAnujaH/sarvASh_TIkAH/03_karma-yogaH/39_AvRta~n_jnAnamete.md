@@ -46,6 +46,38 @@ The knowledge, having the self for its subject, of this embodied person (the Jiv
 "**नित्य-वैरिणा**" -- आत्म-साक्षात्कारोत्तरावधिनाऽनादि-वैरिणेत्य् अर्थः।  
 नित्य-संसारि-सद्भाव-पक्षे चास्य केषुचिद् आत्मसु नित्य-वैरित्वं सिद्धम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आवरणप्रकारम् आह -
+
+The mode of envelopment is being taught by Lord here.
+
+It was told in previous sloka as तेनेदम् आवृतम्. Then naturally one would like to know by which is it covered? But more than knowing by which it is covered, how is it covered is to be known first and hence that is taught here.
+
+कौन्तेय Hey Arjuna, ज्ञानिनः the sentient being who is of the nature of consciousness ज्ञानं his knowledge about the Self is दुष्पूरेण अनलेन नित्यवैरिणा एतेन कामरूपेण आवृतम् covered by intense desire (काम) which is of the nature of undiminishing interest in objects which are not worthy and impossible of attaining (दुष्पूरेण), which does not have the idea of enoughness in those fruits obtained (अनलेन), which is an enemy from beginningless time (नित्यवैरिणा).
+
+The knowledge, about the self, of this embodied person (the Jiva) who is of the nature of consciousness, is enveloped by this constant enemy of the form of intense desire, which brings about infatuation for sense-objects. This intense desire is difficult to satisfy and has things unworthy of attainment as objects and is insatiable, i.e., never gets the idea of enoughness.
+
+अस्य जन्तोः ज्ञानिनो ज्ञानस्वभावस्य - ज्ञानिनः - This is not about one who has attained the end of
+
+Jnanayoga because for one who is in that state, knowledge covered by kaama would not be there. So this applies to all embodied souls who have not achieved Jnana yet. So Bhashya is
+
+ज्ञानस्वभावस्य – one whose nature is consciousness (स्वाभाविक) and this is established in shrutis. The मतुप् प्रत्यय shows नित्यसम्बन्ध told as स्वाभाविकसम्बन्ध here. That also means the covering by kaama is औपाधिक – due to some limiting adjunct such as karma. This covering is not natural for
+
+Self.
+
+आत्मविषयं ज्ञानम् – Knowledge about the Atman or the Self is covered. For an individual who is experiencing the fruits of karma, the sense experiences are not covered. So what is covered is made clear in the Bhashya as the knowledge about the Atman. This is his attributive knowledge.
+
+The Individual Self, or Atman has consciousness as his essential nature, called as स्वरूपज्ञान and he also has attributive consciousness – called as धर्मभूतज्ञान. This is known from The Brahma sutra – ज्ञः अत एव – says that for the same reason that it is established in the Shrutis, the individual Self is a knower. ज्ञानमस्य अस्तीति ज्ञः. एतेन कामाकारेण – The words in the commentary are so precise. The mula sloka says कामरूपेण –
+
+which has a general meaning that one which can take any desired form. The demons or
+
+Rakshasas can take any form such as bird etc. so they are कामरूपs. But that is not the meaning here. Here, in this context the meaning of कामरूपेण is ‘of the form of काम or intense desire’ told as कामाकारेण. विषयव्यामोहजननेन – Then how is it covering the knowledge about Atman? It is by creating deep interest in sense objects that it covers the knowledge of Self.
+
+नित्यवैरिणा आवृतं; - That which exists till Atma Sakshatkara happens and from beginningless time it is an enemy. So काम is called नित्यवैरि. दुष्पूरेण प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन – The meaning of अनल is अलंभावराहित्य. Absence of idea of enoughness in anything which is worthy of attaining. But the word दुष्पूर indicates the idea of enoughness here is in sense objects which are not worthy of attaining and which can never be attained fully – it is said सेवनात्तु विवर्धते. Can the sense organs be satisfied fully by experiencing the sense objects in great measure? No. It is said that the more the experience, the more the desire. So it is दुष्पूर and hence is it also said as अनल. So the Bhashya is दुष्पूरेण प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन. OR, the word अनल can mean अग्नि or fire which consumes anything without differentiation and any amount. In the same way, this काम also works.
+
+</details>
 </details>
 
 **दुष्पूरेण** पूर्त्य्-अनर्ह-विषयेण  
@@ -100,132 +132,6 @@ It is anala[^gov_3_39_1] or inexhaustible, i.e., nothing will completely satisfy
 [^gov_3_39_1]: Anala means also fire. In which case, lust is like fire, which, once it attacks a thing, will burn it outright. So lust burns a man out.
 
 What are the instruments by which lust takes possession of ātmā? It is said:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P99]] Sloka 39
-
-आवरणप्रकारम्  
-आवरणप्रकारम् आह  
-आह  
-आह -  
-
-The mode of envelopment is being taught by Lord here.
-
-It was told in previous sloka as तेनेदम् आवृतम्. Then naturally one would like to know by which is it  
-
-covered? But more than knowing by which it is covered, how is it covered is to be known first and hence that is taught here.
-
-आवृतं  
-आवृतं ज्ञानमेतेन  
-ज्ञानमेतेन  
-ज्ञानमेतेन ज्ञानिनो  
-ज्ञानिनो  
-ज्ञानिनो नित्यवैरिणा  
-नित्यवैरिणा  
-नित्यवैरिणा ।  
-कामरूपे  
-कामरूपेण कौन्तेय  
-कौन्तेय  
-कौन्तेय दुष्पूरेणानलेन  
-दुष्पूरेणानलेन  
-दुष्पूरेणानलेन च ।।।।।।।। 39 ॥  
-39 ॥  
-कौन्तेय Hey Arjuna, ज्ञानिन: the sentient being who is of the nature of consciousness ज्ञानं his  
-knowledge about the Self is दुष्पूरेण अनलेन नित्यवैरिणा एतेन कामरूपेण आवृतम् covered by intense  
-desire (काम) which is of the nature of undiminishing interest in objects which are not worthy and  
-impossible of attaining (दुष्पूरेण), which does not have the idea of enoughness in those fruits  
-obtained (अनलेन), which is an enemy from beginningless time (नित्यवैरिणा).  
-
-Page 99 of 110
-
-[[P100]] अस्य  
-अस्य जन्तोः  
-जन्तोः  
-जन्तोः ज्ञा  
-ज्ञा  
-ज्ञानिनो  
-निनो  
-निनो ज्ञानस्वभावस्य  
-ज्ञानस्वभावस्य  
-ज्ञानस्वभावस्य आत्मविषयं  
-आत्मविषयं  
-आत्मविषयं ज्ञानम्  
-ज्ञानम्  
-ज्ञानम् एतेन  
-एतेन  
-एतेन का  
-का  
-कामा  
-मा  
-माकारेण  
-कारेण  
-कारेण विषयव्य  
-ामोहजननेन  
-विषयव्य  
-ामोहजननेन नित्यवैरिणा  
-नित्यवैरिणा  
-नित्यवैरिणा आवृतं  
-आवृतं  
-आवृतं; ; ; ;  
-दुष्पूरेण  
-दुष्पूरेण प्राप्त्यनर्ह  
-प्राप्त्यनर्ह  
-प्राप्त्यनर्हविषयेण  
-विषयेण  
-विषयेण अनलेन  
-अनलेन  
-अनलेन च पर्याप्तिरहितेन  
-पर्याप्तिरहितेन  
-पर्याप्तिरहितेन ।  
-
-The knowledge, about the self, of this embodied person (the Jiva) who is of the nature of consciousness, is enveloped by this constant enemy of the form of intense desire, which brings about infatuation for sense-objects. This intense desire is difficult to satisfy and has things unworthy of attainment as objects and is insatiable, i.e., never gets the idea of enoughness.
-
-अस्य जन्तोः ज्ञानिनो ज्ञानस्वभावस्य - ज्ञानिन: - This is not about one who has attained the end of  
-
-Jnanayoga because for one who is in that state, knowledge covered by kaama would not be there. So this applies to all embodied souls who have not achieved Jnana yet. So Bhashya is
-
-ज्ञानस्वभावस्य – one whose nature is consciousness (स्वाभाविक) and this is established in shrutis.  
-The मतुप् प्रत्यय shows नित्यसम्बन्ध told as स्वाभाविकसम्बन्ध here. That also means the covering by  
-kaama is औपाधिक – due to some limiting adjunct such as karma. This covering is not natural for  
-
-Self.
-
-आत्मविषयं ज्ञानम् – Knowledge about the Atman or the Self is covered. For an individual who is  
-
-experiencing the fruits of karma, the sense experiences are not covered. So what is covered is made clear in the Bhashya as the knowledge about the Atman. This is his attributive knowledge.
-
-The Individual Self, or Atman has consciousness as his essential nature, called as स्वरूपज्ञान and  
-he also has attributive consciousness – called as धर्मभूतज्ञान. This is known from The Brahma  
-sutra – ज्ञ: अत एव – says that for the same reason that it is established in the Shrutis, the  
-individual Self is a knower. ज्ञानमस्य अस्तीति ज्ञ:.  
-एतेन कामाकारेण – The words in the commentary are so precise. The mula sloka says कामरूपेण –  
-
-which has a general meaning that one which can take any desired form. The demons or
-
-Rakshasas can take any form such as bird etc. so they are कामरूपs. But that is not the meaning  
-here. Here, in this context the meaning of कामरूपेण is ‘of the form of काम or intense desire’ told  
-as कामाकारेण.  
-विषयव्य  
-ामोहजननेन – Then how is it covering the knowledge about Atman? It is by creating deep  
-
-interest in sense objects that it covers the knowledge of Self. Page 100 of 110
-
-[[P101]] नित्यवैरिणा आवृतं; - That which exists till Atma Sakshatkara happens and from beginningless time  
-it is an enemy. So काम is called नित्यवैरि.  
-दुष्पूरेण प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन – The meaning of अनल is अलंभावराहित्य. Absence of  
-idea of enoughness in anything which is worthy of attaining. But the word दुष्पूर indicates the  
-
-idea of enoughness here is in sense objects which are not worthy of attaining and which can
-
-never be attained fully – it is said सेवनात्तु विवर्धते. Can the sense organs be satisfied fully by  
-
-experiencing the sense objects in great measure? No. It is said that the more the experience,
-
-the more the desire. So it is दुष्पूर and hence is it also said as अनल. So the Bhashya is दुष्पूरेण  
-प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन. OR, the word अनल can mean अग्नि or fire which consumes  
-anything without differentiation and any amount. In the same way, this काम also works.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

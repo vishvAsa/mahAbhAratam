@@ -43,6 +43,17 @@ But those who do not follow this view of Mine, namely, that the self has Me for 
 
 **नष्टान्** इति -- पुरुषार्थातियोग्यान् इत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+भगवदभिमतम् औपनिषदम् अर्थम् अननुतिष्ठताम् अश्रद्दधानाम् अभ्यसूयतां च दोषम् आह –
+
+The importance of the teachings in previous sloka is again highlighted by ridiculing those who do not follow them. The following sloka, though addresses two of the categories told earlier, those who do not have अनुष्ठान and those who have असूया – these can happen mainly due to not having श्रद्धा and hence that is indicated in bhashya as अश्रद्दधानाम्. ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम् ।
+
+येतु Others who, एतत् अभ्यसूयन्तः being envious of this system of thought of mine मे मतं नानितिष्ठन्ति do not put to practice these teachings of mine तान् सर्वज्ञानविमूढान् विद्धि know them as ignorant of all knowledge नष्टान् and so, lost अचेतसः विद्धि and not having the knowledge of reality. ये तु एतत् सर्वम् आत्मवस्तु मच्छरीरतया मदाधारं मच्छेषभूतं मदेकप्रवर्त्त्यम् इति मे मतं न अनुतिष्ठन्ति न एवम् अनुसन्धाय सर्वाणि कर्माणि कुर्वते, ये च न श्रद्दधते, ये च अभ्यसूयन्तो वर्तन्ते, तान् सर्वेषु ज्ञानेषु विशेषेण मूढान् तत एव नष्टान् अचेतसो विद्धि । चेतः कार्यं हि वस्तुयाथात्म्यनिश्चयः, तदभावाद् अचेतसः विपरीतज्ञानाः सर्वत्र विमूढाश्च ।  
+ये तु एतत् सर्वम् आत्मवस्तु मच्छरीरतया मदाधारं मच्छेषभूतं मदेकप्रवर्त्त्यम् – The three words मदाधारं, मच्छेषभूतं, मदेकप्रवर्त्यं are the three aspects defining शरीर – also told as आधेय, विधेय, शेषभूत. Means the स्वरूप, स्थिति, प्रवृत्ति all are under HIS command and control. This is told by Sri Alavandar as स्वाधीन त्रिविध चेतनाचेतन स्वरूप-स्थिति-प्रवृत्तिभेदम्. इति मे मतं न अनुतिष्ठन्ति न एवम् अनुसन्धाय सर्वाणि कर्माणि कुर्वते – The performance of another person’s मत – which is of the nature of the opinion or mental activities of another person is अनुसन्धान – as told in Bhashya एवम् अनुसन्धाय सर्वाणि कर्माणिकुर्वते. That is a follower should contemplate or be firm in his mind in that same way and do all acts.
+
+</details>
 </details>
 
 चेतः-कार्यं हि वस्तु-याथात्म्य-निश्चयस्,  
@@ -62,6 +73,18 @@ For, the function of the mind is the determination of the real nature of things,
 इत्य् अत्राह -- **चेतः-कार्यम्** इति।  
 कार्यादर्शनात् कारणं नास्तीत्य् उपचर्यत इति भावः।  
 फलितम् आह -- **विपरीत-ज्ञानाः सर्वत्र विमूढाश् चेति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ये च न श्रद्दधते, ये च अभ्यसूयन्तो वर्तन्ते, तान् सर्वेषु ज्ञानेषु विशेषेण मूढान् – Because they do not have the knowledge of the real nature of the Self, they do not know what is to be known in reality as the nature of objects in the usages such as अहं, मम etc. So they lack real knowledge in all the acts of knowing, with respect to everything they do. Anything that one does, the real knowledge of who is doing, who is the benefactor of fruits, who owns the acts and so on is lacking for them. This is the explanation of mula sloka सर्वज्ञानविमूढान्. तत एव नष्टान् अचेतसो विद्धि – They are lost – means they are not eligible for attaining any पुरुषार्थ –
+
+attaining what is to be desired by people. They are without a mind – does it mean those who do not have the knowledge of the reality are without अन्तःकरण or mind? Answer is-चेतः कार्यं हि वस्तुयाथात्म्यनिश्चयः, तदभावाद् अचेतसः विपरीतज्ञानाः सर्वत्र विमूढाश्च
+
+– That is explained here. It is said so in गौणार्थ – secondary sense. Because of absence of effect, cause is also absent is what is told here in secondary sense. The real function of the mind is not seen in them. The gist is that they are having wrong knowledge about everything. Those who have knowledge of reality
+
+(वस्तुयाथात्म्यनिश्चय) are called बुद्धिवन्तs and those who do not have such knowledge are without बुद्धि. That is the meaning here. If one is called knowledgeable, then such a person should have the knowledge of reality – because that is the effect of the presence of mind or that is the function of the mind.
+
 </details>
 </details>
 
@@ -120,165 +143,6 @@ Reflecting in this manner, Karma-Yoga is meet, both for him who is competent for
 Also it was pointed out how necessary it was for a man of distinction to specially engage in karma (as an example to the world).
 
 What the difficulties and the dangers are in respect of Jñāna-Yoga, are now explained in the remaining portion of this (third) Lecture:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P83]] Sloka 32
-
-भगवदभिमतम्  
-भगवदभिमतम् औपनिषदम्  
-औपनिषदम्  
-औपनिषदम् अर्थम्  
-अर्थम्  
-अर्थम् अननुतिष्ठताम्  
-अननुतिष्ठताम्  
-अननुतिष्ठताम् अश्रद्दधानाम्  
-अश्रद्दधानाम्  
-अश्रद्दधानाम् अभ्यसूयतां  
-अभ्यसूयतां  
-अभ्यसूयतां च दोषम्  
-दोषम्  
-दोषम् आह  
-आह  
-आह –  
-
-The importance of the teachings in previous sloka is again highlighted by ridiculing those who do not follow them. The following sloka, though addresses two of the categories told earlier,
-
-those who do not have अनुष्ठान and those who have असूया – these can happen mainly due to not  
-having श्रद्धा and hence that is indicated in bhashya as अश्रद्दधानाम्.  
-येयेयेये त्वेतदभ्यसूयन्तो  
-त्वेतदभ्यसूयन्तो  
-त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति  
-नानुतिष्ठन्ति  
-नानुतिष्ठन्ति मेमेमेमे मतम्  
-मतम्  
-मतम् ।  
-सर्वज्ञानविमूढांस्तान्  
-सर्वज्ञानविमूढांस्तान् विद्धि  
-विद्धि  
-विद्धि नष्टानचेतसः  
-नष्टानचेतसः  
-नष्टानचेतसः ।।।।।।।। 32 ॥  
-32 ॥  
-
-Page 83 of 110
-
-[[P84]] येतु Others who, एतत् अभ्यसूयन्त: being envious of this system of thought of mine मे मतं नानितिष्ठन्ति  
-do not put to practice these teachings of mine तान् सर्वज्ञानविमूढान् विद्धि know them as ignorant of  
-all knowledge नष्टान् and so, lost अचेतस: विद्धि and not having the knowledge of reality.  
-येयेयेये तुतुतुतु एतत्  
-एतत्  
-एतत् सर्वम्  
-सर्वम्  
-सर्वम् आत्मवस्तु  
-आत्मवस्तु  
-आत्मवस्तु मच्छरीरतया  
-मच्छरीरतया  
-मच्छरीरतया मदाधारं  
-मदाधारं  
-मदाधारं मच्छेषभूतं  
-मच्छेषभूतं  
-मच्छेषभूतं मदेकप्रवर्त्त्यम्  
-मदेकप्रवर्त्त्यम्  
-मदेकप्रवर्त्त्यम् इति  
-इति  
-इति मेमेमेमे मतं  
-मतं  
-मतं न अनुतिष्ठन्ति  
-अनुतिष्ठन्ति  
-अनुतिष्ठन्ति न एवम्  
-एवम्  
-अनुसन्धाय  
-अनुसन्धाय सर्वाणि  
-सर्वाणि  
-सर्वाणि कर्माणि  
-कर्माणि  
-कर्माणि कुर्वते  
-कुर्वते  
-कुर्वते, , , , येयेयेये च न श्रद्दधते  
-श्रद्दधते  
-श्रद्दधते, , , , येयेयेये च अभ्यसूयन्तो  
-अभ्यसूयन्तो  
-अभ्यसूयन्तो वर्तन्ते  
-वर्तन्ते  
-वर्तन्ते, , , , तान्  
-तान्  
-तान् सर्वेषु  
-सर्वेषु  
-सर्वेषु ज्ञानेषु  
-ज्ञानेषु  
-ज्ञानेषु विशेषेण  
-विशेषेण  
-विशेषेण मूढान्  
-मूढान्  
-मूढान् तत  
-तत  
-तत एव  
-एव  
-नष्टान्  
-नष्टान् अचेतसो  
-अचेतसो  
-अचेतसो विद्धि  
-विद्धि  
-विद्धि । चेतः  
-चेतः  
-चेतः कार्यं  
-कार्यं  
-कार्यं हि  
-हि  
-हि वस्तुयाथात्म्यनिश्च  
-यः  
-वस्तुयाथात्म्यनिश्च  
-यः, , , , तदभावाद्  
-तदभावाद्  
-तदभावाद् अचेतसः  
-अचेतसः  
-अचेतसः विपरीतज्ञानाः  
-विपरीतज्ञानाः  
-विपरीतज्ञानाः सर्वत्र  
-सर्वत्र  
-सर्वत्र विमूढाश्च  
-विमूढाश्च  
-।  
-ये तु एतत् सर्वम् आत्मवस्तु मच्छरीरतया मदाधारं मच्छेषभूतं मदेकप्रवर्त्त्यम् – The three words मदाधारं, मच्छेषभूतं,  
-मदेकप्रवर्त्यं are the three aspects defining शरीर – also told as आधेय, विधेय, शेषभूत. Means the स्वरूप,  
-स्थिति, प्रवृत्ति all are under HIS command and control. This is told by Sri Alavandar as स्वाधीन  
-त्रिविध चेतनाचेतन स्वरूप-स्थिति-प्रवृत्तिभेदम्.  
-इति मे मतं न अनुतिष्ठन्ति न एवम् अनुसन्धाय सर्वाणि कर्माणि कुर्वते – The performance of another person’s  
-मत – which is of the nature of the opinion or mental activities of another person is अनुसन्धान – as  
-told in Bhashya एवम् अनुसन्धाय सर्वाणि कर्माणिकुर्वते. That is a follower should contemplate or be firm  
-
-in his mind in that same way and do all acts.
-
-ये च न श्रद्दधते, ये च अभ्यसूयन्तो वर्तन्ते, तान् सर्वेषु ज्ञानेषु विशेषेण मूढान् – Because they do not have the  
-
-knowledge of the real nature of the Self, they do not know what is to be known in reality as the
-
-nature of objects in the usages such as अहं, मम etc. So they lack real knowledge in all the acts of  
-
-knowing, with respect to everything they do. Anything that one does, the real knowledge of who is doing, who is the benefactor of fruits, who owns the acts and so on is lacking for them. This is
-
-the explanation of mula sloka सर्वज्ञानविमूढान्.  
-तत एव नष्टान् अचेतसो विद्धि – They are lost – means they are not eligible for attaining any पुरुषार्थ –  
-
-attaining what is to be desired by people. They are without a mind – does it mean those who do
-
-not have the knowledge of the reality are without अन्त:करण or mind? Answer is-  
-चेतः कार्यं हि वस्तुयाथात्म्यनिश्च  
-यः, तदभावाद् अचेतसः विपरीतज्ञानाः सर्वत्र विमूढाश्च  
-
-– That is explained here. It
-
-is said so in गौणार्थ – secondary sense. Because of absence of effect, cause is also absent is  
-
-what is told here in secondary sense. The real function of the mind is not seen in them. The gist is that they are having wrong knowledge about everything. Those who have knowledge of reality Page 84 of 110
-
-[[P85]] (वस्तुयाथात्म्यनिश्च  
-य) are called बुद्धिवन्तs and those who do not have such knowledge are without  
-बुद्धि. That is the meaning here. If one is called knowledgeable, then such a person should have  
-
-the knowledge of reality – because that is the effect of the presence of mind or that is the function of the mind.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

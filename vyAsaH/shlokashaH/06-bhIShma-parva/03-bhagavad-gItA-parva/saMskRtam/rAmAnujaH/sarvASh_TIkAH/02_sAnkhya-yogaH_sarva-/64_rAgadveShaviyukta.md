@@ -12,6 +12,14 @@ title = "64 रागद्वेषवियुक्तैस्तु"
 
 अथ **तानि सर्वाणीत्य्** उक्तार्थ-करणेऽन्योन्याश्रय-परिहार-प्रकारः प्रयोजन-भूत-संसार-निवृत्तिश् च श्लोक-द्वयेन प्रपञ्च्यते -- **राग-द्वेषेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+रागद्वेषवियुक्तैः Having got detached from राग or desire and द्वेष or hatred, आत्मवश्यैः being under the control of the mind इन्द्रियैः by such sense organs विषयान् चरन् one who is present in the midst of such sense objects rejecting them विधेयात्मा and one who has brought his mind under control प्रसादम् अधिगच्छति such a person will attain purity or peace of mind. उक्तेन प्रकारेण मयि सर्वेश्वरे चेतसः शुभाश्रयभूते न्यस्तमना निर्दग्धाशेषकल्मषतया रागद्वेषवियुक्तैः आत्मवश्यैः इन्द्रियैः विषयान् चरन् विषया विषयान् तिरस्कृत्य वर्तमानो विधेयात्मा विधेयमनाः प्रसादम् अधिगच्छति । निर्मलान्तः करणो भवति इत्यर्थः ।
+
+Following the path as told, one who establishes his mind firmly in ME who is सर्वेश्वर and शुभाश्रय for the mind, all his पापs will get completely burnt. And so, the senses would be obedient to the mind being without
+
+</details>
 </details>
 
 
@@ -42,6 +50,22 @@ Having focussed, in the way already described, the mind on Me - the Lord of all 
 बाह्येन्द्रिय-तद्-विषय-विजयो हि मनो-विजयार्थ इत्य् अभिप्रायेणाह -- **विधेय-मना** इति।  
 **विधेयात्मेति** मनसः प्रसक्तत्वात् **प्रसन्न-चेतसः** इति वक्ष्यमाणत्वाच् च।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+राग-द्वेष. With such sense organs, one who stays rejecting all sense
+
+objects, having the mind under control will attain प्रसाद which is mind without any impurities.
+
+The way in which अन्योन्याश्रय will not happen if one follows as told in ‘तानि सर्वाणि संयम्य’ and how one can get the परमप्रयोजन which is getting rid of संसार is told in this and next sloka. रागद्वेषवियुक्तैः - The meaning of this in the moola sloka is explained as मयि न्यस्तमनाः. This being detached from राग and द्वेष causes the senses to be under the control of self. They become आत्मवश्यैः इन्द्रियैः. विषयान् इन्द्रियैः चरन् – It is made clear that the meaning of what is told in moola sloka is not विषयभोग by the Bhashya as ‘विषयान् तिरस्कृत्य वर्तमानः’. The word चरति is in गत्यर्थ. By this तिरस्कार is what is meant here. That is अनादर
+
+– neglecting.
+
+विधेयमनाः - The mind becomes obedient – this is told because the winning over of external sense organs and the sense organs themselves winning over the sense objects would lead to winning over the mind. So it is told like this in Bhashya.
+
+प्रसादम् – The meaning of this word is given in Bhashya as निर्मलान्तःकरणः or मनोनैर्मल्य. This is justified here because of the usage of विधेयात्मा which indicates mind and in the next sloka it is said प्रसन्न चेतसः.
+
+</details>
 </details>
 
 
@@ -70,108 +94,6 @@ The meaning is that his mind will be free of impurities.
 Whoso, as above declared (verse 61, ante), places his mind in Me, the Lord of all,—because I am the Holy Subject for thought—, all his taints are thoroughly expunged. The senses become destitute of cravings and loathings, and are mastered. He thus rejects from him all sense-delights; and has his mind under control. He gains pellucidness of mind (prasāda),[^gov_2_64_1] i. e., purity (plus cheerfulness) of the internal organ (antaḥ-karaṇa).
 
 [^gov_2_64_1]: Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P20]] Sloka 64
-
-रागद्वेषवियुक्तैस्तु  
-विषयानिन्द्रियैश्च  
-रन्  
-।  
-आत्मवश्यैर्विधेयात्मा  
-प्रसादमधिगच्छति  
-॥ 64 ॥  
-रागद्वेषवियुक्तै: Having got detached from राग or desire and द्वेष or hatred,  
-आत्मवश्यै: being under the control of the mind इन्द्रियै: by such sense organs  
-विषयान् चरन् one who is present in the midst of such sense objects  
-rejecting them विधेयात्मा and one who has brought his mind under control  
-प्रसादम् अधिगच्छति such a person will attain purity or peace of mind.  
-उक्तेन  
-प्रकारेण  
-मयि  
-सर्वेश्वरे  
-चेतसः  
-शुभाश्रयभूते  
-न्यस्तमना  
-निर्दग्धाशेषकल्मषतया  
-रागद्वेषवियुक्तैः  
-आत्मवश्यैः  
-इन्द्रियैः  
-विषयान्  
-चरन्  
-विषया  
-विषयान्न्न्न् तिरस्कृत्य  
-वर्तमानो  
-विधेयात्मा  
-विधेयमनाः  
-प्रसादम्  
-अधिगच्छति  
-। निर्मलान्तः  
-करणो  
-भवति  
-इत्यर्थः  
-।  
-
-Following the path as told, one who establishes his mind firmly in ME
-
-who is सर्वेश्वर and शुभाश्रय for the mind, all his पापs will get completely  
-
-burnt. And so, the senses would be obedient to the mind being without
-
-राग-द्वेष. With such sense organs, one who stays rejecting all sense  
-
-Page 20 of 33
-
-[[P21]] objects, having the mind under control will attain प्रसाद which is mind  
-
-without any impurities.
-
-उक्तेन  
-प्रकारेण  
-मयि  
-सर्वेश्वरे  
-चेतसः  
-शुभाश्रयभूते  
-न्यस्तमना  
-निर्दग्धाशेषकल्मषतया  
-रागद्वेषवियुक्तैः  
-आत्मवश्यैः  
-इन्द्रियैः  
-विषयान्  
-चरन्  
-विषयान्  
-तिरस्कृत्य  
-वर्तमानो  
-विधेयात्मा  
-विधेयमनाः  
-प्रसादम्  
-अधिगच्छति  
-। निर्मलान्तः  
-करणो  
-भवति  
-इत्यर्थः  
-।  
-The way in which अन्योन्याश्रय will not happen if one follows as told in  
-‘तानि सर्वाणि संयम्य’ and how one can get the परमप्रयोजन which is getting rid  
-of संसार is told in this and next sloka.  
-रागद्वेषवियुक्तै: - The meaning of this in the moola sloka is explained as मयि  
-न्यस्तमना:. This being detached from राग and द्वेष causes the senses to be  
-under the control of self. They become आत्मवश्यै: इन्द्रियै:.  
-विषयान् इन्द्रियै: चरन् – It is made clear that the meaning of what is told in  
-moola sloka is not विषयभोग by the Bhashya as ‘विषयान् तिरस्कृत्य वर्तमान:’. The  
-word चरति is in गत्यर्थ. By this तिरस्कार is what is meant here. That is अनादर  
-
-– neglecting.
-
-विधेयमना: - The mind becomes obedient – this is told because the winning  
-
-over of external sense organs and the sense organs themselves winning over the sense objects would lead to winning over the mind. So it is told like this in Bhashya.
-
-प्रसादम् – The meaning of this word is given in Bhashya as निर्मलान्त:करण: or  
-मनोनैर्मल्य. This is justified here because of the usage of विधेयात्मा which  
-indicates mind and in the next sloka it is said प्रसन्न चेतस:.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

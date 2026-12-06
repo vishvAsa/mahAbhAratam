@@ -29,6 +29,20 @@ The sun cannot illumine the light of the self, nor moon, nor fire.
 अत्रापि श्रुति-सिद्ध-स्वयञ्-ज्योतिष्ट्व-व्यञ्जक-धाम-शब्द-प्रयोगाज्  
 जीव-विषयो ऽयं श्लोक इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सूर्यः The Sun तत् न भासयते cannot illumine that pure nature of the Individual Self शशांकः न Neither can the Moon पावकः न nor fire. यद्गत्वा having achieved that realization of the nature of the Self, न निवर्तन्ते one does not get bound to samsara again तत् that मम परमं धाम exalted state is my glory, means it is the Jivatman or Individual Self who is my inseparable attribute.
+
+www.sadgopan.org
+
+तद् आत्मज्योतिः न सूर्यो भासयते, न शशाङ्को न पावकः च – Sun does not illumine that Light of the Self.
+
+तद् आत्मज्योतिः – To illumine the Self there is no need for any other light is indicated by interpreting the word तत् as अत्मज्योतिः. And this sloka is clearly about जीवात्मन् only because in previous sloka पदमव्य यं तत् was told as परिशुद्धात्मस्वरूप and the next sloka says ममैवांशो जीवलोके जीवभूतः also is about Jivatman only. So the Jivatma svarupa which is well established in shruti as स्वयंज्योति is only meant here also.
+
+www.sadgopan.org
+
+</details>
 </details>
 
 ज्ञानम् एव हि सर्वस्य प्रकाशकम्।
@@ -45,6 +59,14 @@ For, knowledge is indeed that which illumines them all.
 सूर्याद्यप्रकाश्यत्वं स्वभाव-वैपरीत्येन स्थापयति -- **ज्ञानम् एव हीति**।  
 **सर्वस्येति** -- प्रकाश्य-वर्गस्य;  
 तत्-प्रकाशकतया ऽभिमत-सूर्यादि-ज्योतिषो ऽपीति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ज्ञानम् एव हि सर्वस्य प्रकाशकम् – Knowledge only can enlighten everything.
+
+न सूर्यो भासयते, न शशाङ्को न पावकः च । ज्ञानम् एव हि सर्वस्य प्रकाशकम् – Why Sun or fire cannot illumine the Self is because of difference in nature. They are all inert objects and only ज्ञान can illumine everything. The word सर्वस्य indicates that it is not only atma svarupa but even the light sources such as sun, fire and others are illumined by ज्ञान only. बाह्यानि तु ज्योतींषि विषयेन्द्रिय संबन्धविरोधि तमोनिरसनद्वारेण उपकारकाणि – But in normal usage we say sunlight illumines everything. What it means is it removes the darkness between the object and sense organ that’s all.
+
 </details>
 </details>
 
@@ -65,6 +87,12 @@ External lights, however, are helpful only in removing the darkness which hinder
 इत्य् अत्राह -- **बाह्यानि त्व्** इति।  
 **सम्बन्ध-विरोधीति** सामग्री-मध्य-पाति-विशिष्ट-सम्बन्धाकार-विवक्षयोक्तम्।  
 न हि कुड्यादिवत् तमो व्यवधायकं; तमो-व्यवहितालोकस्थ-ग्रहणात्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+बाह्यानिानि तु ज्योतींषि विषयेन्द्रिय संबन्धविरोधि तमोनिरसनद्वारेण उपकारकाणि णि – The external lights aree all useful only through removal of darkness which is preventing the sense organs from sensing the objects.
+
 </details>
 </details>
 
@@ -91,6 +119,22 @@ What reveals this (i.e., the self) is Yoga (i.e., meditation) only. Beginningles
 तत्राह -- **तद्-विरोधीति**।  
 सांसारिकं कर्म योगोत्पत्ति-प्रतिबन्धकम् इत्य् अर्थः।  
 तर्हि सर्वेषां न सिद्ध्येद् इति शङ्कायां प्रकृतेन परिहरति -- **तन्-निवर्तनं चेति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अस्य च प्रकाशको योगः, - That which enlightens the effulgent Self is yoga.
+
+तद्विरोधि च अनादिकर्म, - And what is opposed to such enlightenment is beginningless karma.
+
+तन्निवर्तनं च उक्तं भगवत्प्रपत्तिमूलम् असङ्गादि – And it was told that what destroys that karma is nonattachment and others which arise on surrend attachment and others which arise on surrender er ering unto Bhagavan.
+
+ing unto Bhagavan.
+
+अस्य च प्रकाशको योगः, - If the आत्मज्योति enlightens everything, why is not illumining itself? How does that enlightenment happen is told as अस्य च प्रकाशको योगः. Though it is self-illumining, the bound selves can only grasp it through yoga as the means. So the view that Atman cannot be known at all is rejected by this.
+
+तद्विरोधि च अनादिकर्म, - And the next question that if Yoga is the means why is it not possible for all to achieve it is told as due to अनादिकर्म. Karma is the obstruction to योगोत्पत्ति. तन्निवर्तनं च उक्तं भगवत्प्रपत्तिमूलम् असङ्गादि – And it is not that the obstruction cannot be eliminated at all. It can be destroyed through non-attachment which again is possible by surrendering unto Bhagavan.
+
 </details>
 </details>
 
@@ -139,6 +183,20 @@ That supreme light, reaching which they do not return any more is the self, whic
 तच् च विशेषण-विशेष्य-भावेनावस्थितेष्व् अपि विशिष्टैक्ये **विशेषणांशः** इत्यादि-व्यपदेशेषु तुल्यम्।  
 तस्माद् अत्रात्यन्त-भिन्नयोर् जीव-परयोर् विभूति-तद्वद्-भावेन विशिष्टैक्याद् विशेषण-भूतो जीवो निष्कृष्य व्यपदिश्यमानः प्रधानापेक्षयांश इति व्यपदिश्यत इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यद् गत्वा पुनः न निवर्तन्ते, तत् परमं धाम - परमं ज्योतिः, - Having attained which one does not retun to samsara, that is exalted place, supreme light.
+
+मम - मदीयं मद्विभूतिभूतो ममांश इत्यर्थः – That is mine – that means being my glory it is part of MYSELF (inseparable attribute).
+
+यद् गत्वा पुनः न निवर्तन्ते, तत् परमं धाम - परमं ज्योतिः,- Here गत्वा means प्राप्य. धाम means the Atmajyoti. That is why anvaya for अद्धाम परमं मम is तत् परमं धाम मम. मम - मदीयं मद्विभूतिभूतो ममांश इत्यर्थः – Meaning of मम is explained clearly – मद्विभूतिभूतः - and the विभूति or wealth or glory is not like a house for a owner but it is being तदपृथक्सिद्धविशेषणांशत्वेन as explained by Swamy Deshikan in tatparyachandrika. Jivatman is told as अंश or part of Paramatman in sutra – अंशो नानाव्य पदेशात् अन्यथा चापि दाशकितवादित्वमधियत एके – There are two parts in an object – विशेष्यांश and विशेषणांश. Visheshya is the substratum and visheshana is the attribute. In that way Jivatma is विशेषणांश of Bhagavan. And that is again being an inseparable attribute. This is a very important aspect in our sidhanta.
+
+The अंशत्व is not being a part of the essential nature of a partless object निरवयव स्वरूप. But अंशस्य-एकवस्तु-एकदेशरूपत्वेन भेदाश्रयत्वात् अंशांशिभावः. Otherwise questions such as who is अंश and who is www.sadgopan.org
+
+अंशि will arise – he himself cannot be his own part and it cannot be भेदाभेद etc as all shruti pramanas are against it. So as per the pramanas, पदोऽस्य विश्वा भूतानि (पु.सू.), तस्यावयवभूतैस्तु व्याप्तं सर्वमिदं जगत् (श्वे, 4-10), यथाऽग्नेः क्षुद्रा वुष्पुलिङ्गा (tiny sparks) व्यु च्चरन्ति (fly) एवमेव अस्मादात्मनः सर्व एवात्मानो व्यु च्चरन्ति (बृ. 4-1-20) – from all such innumerable pramans what is known is that it is विशेषणांश of a विशिष्टवस्तु. That is established in sutra प्रकाशादिवत्तु नैवं परः (वे.सू. 2-3-45) where it is established that प्रकाशादिवत् जीवः परमात्मनः अंशः. Just as the brightness of the form of rays of the sun is an अंश of the Sun. And the class such as cowness of a cow is also an attribute and अंश. And for a human, body is अंश. All these are established clearly and in detail in sribhashya and other works according to shruti, smruti and sutra pramanas.
+
+</details>
 </details>
 
 आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम्।  
@@ -155,6 +213,20 @@ The supremacy of this light (i.e., individual self) consists in its capacity to 
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र निरङ्कुश-पारम्यवत्-परमात्म-व्यतिरिक्त-विषय-धाम-शब्द-निर्दिष्ट-ज्योतिर्-विशेषण-भूतं परमत्वं सन्निहित-ज्योतिरपेक्षयेति, तत्-फलितम् आह -- **आदित्यादीनाम् अपीति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम् – That Jivatma svarupa is said to be supreme because it can illumine even bright sources of light such as the Sun and others.
+
+आदित्यादीनि हि ज्योतींषि न ज्ञानज्योतिषः प्रकाशकानि, - Because light sources such as Sun and others ca cannot illumine radiant sources of the form of knowledge.
+
+nnot illumine radiant sources of the form of knowledge.
+
+ज्ञानम् एव हि सर्वस्य प्रकाशकम् – Only radiant sources of knowledge can reveal everything.
+
+आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम् । आदित्यादीनि हि ज्योतींषि न ज्ञानज्योतिषः प्रकाशकानि, ज्ञानम् एव हि सर्वस्य प्रकाशकम् – And it is said to be supreme because only Jnana can enlighten everything.
+
 </details>
 </details>
 </details>
@@ -174,362 +246,6 @@ Its antagonist is the time-less karma; and 'conquest' of this (antagonist), it w
 That light supreme (=paramam dhāma) is Mine, i. e., belongs to Me, i. e., belongs to My splendour; is a portion (aṁśa) of Myself.
 
 The supremacy (=paramatvam) of this light consists in its efficiency to light up (with its intelligence) even the sun etc., for, the lights, such as the sun and the rest can never illumine the light of intelligence (jñāna or consciousness); intelligence alone is the all-illuminator.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P18]] Sloka 15.6
-
-न तद्भासयते  
-तद्भासयते  
-तद्भासयते सूर्यो  
-सूर्यो  
-सूर्यो न शशाङ्को  
-शशाङ्को  
-शशाङ्को न पावकः  
-पावकः  
-पावकः ।  
-यद्गत्वा  
-यद्गत्वा न निवर्तन्ते  
-निवर्तन्ते  
-निवर्तन्ते तद्धाम  
-तद्धाम  
-तद्धाम परमं  
-परमं  
-परमं मम  
-मम  
-मम ।।।।।।।। 6 ॥  
-6 ॥  
-सूर्य: The Sun तत् न भासयते cannot illumine that pure nature of the Individual Self शशांक: न Neither  
-can the Moon पावक: न nor fire. यद्गत्वा having achieved that realization of the nature of the Self, न  
-निवर्तन्ते one does not get bound to samsara again तत् that मम परमं धाम exalted state is my glory,  
-
-means it is the Jivatman or Individual Self who is my inseparable attribute.
-
-तद्  
-तद् आत्मज्योतिः  
-आत्मज्योतिः  
-आत्मज्योतिः न सूर्यो  
-सूर्यो  
-सूर्यो भासयते  
-भासयते  
-भासयते, न शशाङ्को  
-शशाङ्को  
-शशाङ्को न पावकः  
-पावकः  
-पावकः च । ज्ञानम्  
-ज्ञानम्  
-ज्ञानम् एव  
-एव  
-एव हि  
-हि  
-हि सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रकाशकम्  
-प्रकाशकम्  
-प्रकाशकम् । बाह्य  
-ानि  
-बाह्य  
-ानि तुतुतुतु ज्योतींषि  
-ज्योतींषि  
-विषयेन्द्रिय  
-विषयेन्द्रिय संबन्धविरोधि  
-संबन्धविरोधि  
-संबन्धविरोधि तमोनिरसनद्वारेण  
-तमोनिरसनद्वारेण  
-तमोनिरसनद्वारेण उपकारकाणि  
-उपकारकाणि  
-उपकारकाणि । अस्य  
-अस्य  
-अस्य च प्रकाशको  
-प्रकाशको  
-प्रकाशको योगः  
-योगः  
-योगः, , , , तद्विरोधि  
-तद्विरोधि  
-तद्विरोधि च अनादिकर्म  
-अनादिकर्म  
-अनादिकर्म, , , , तन्निवर्तनं  
-तन्निवर्तनं  
-च उक्तं  
-उक्तं  
-उक्तं भगवत्प्रपत्तिमूलम्  
-भगवत्प्रपत्तिमूलम्  
-भगवत्प्रपत्तिमूलम् असङ्गादि  
-असङ्गादि  
-असङ्गादि । यद्  
-यद्  
-यद् गत्वा  
-गत्वा  
-गत्वा पुनः  
-पुनः  
-पुनः न निवर्तन्ते  
-निवर्तन्ते  
-निवर्तन्ते, तत्  
-तत्  
-तत् परमं  
-परमं  
-परमं धाम  
-धाम  
-धाम - परमं  
-परमं  
-परमं ज्योतिः  
-ज्योतिः  
-ज्योतिः, मम  
-मम  
-मम - मदीयं  
-मदीयं  
-मद्विभूतिभूतो  
-मद्विभूतिभूतो ममांश  
-ममांश  
-ममांश इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । आदित्यादीनाम्  
-आदित्यादीनाम्  
-आदित्यादीनाम् अपि  
-अपि  
-अपि प्रकाशकत्वेन  
-प्रकाशकत्वेन  
-प्रकाशकत्वेन तस्य  
-तस्य  
-तस्य परमत्वम्  
-परमत्वम्  
-परमत्वम् । आदित्यादीनि  
-आदित्यादीनि  
-आदित्यादीनि हि  
-हि  
-हि ज्योतींषि  
-ज्योतींषि  
-ज्योतींषि न  
-ज्ञानज्योतिषः  
-ज्ञानज्योतिषः प्रकाशकानि  
-प्रकाशकानि  
-प्रकाशकानि, , , , ज्ञानम्  
-ज्ञानम्  
-ज्ञानम् एव  
-एव  
-एव हि  
-हि  
-हि सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रकाशकम्  
-काशकम्  
-काशकम् ।  
-
-www.sadgopan.org Page 18 of 52
-
-[[P19]] तद्  
-तद् आत्मज्योतिः  
-आत्मज्योतिः  
-आत्मज्योतिः न सूर्यो  
-सूर्यो  
-सूर्यो भासयते  
-भासयते  
-भासयते, न शशाङ्को  
-शशाङ्को  
-शशाङ्को न पावकः  
-पावकः  
-पावकः च – Sun does not illumine that Light of the Self.  
-
-Sun does not illumine that Light of the Self.
-
-ज्ञानम्  
-ज्ञानम् एव  
-एव  
-एव हि  
-हि  
-हि सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रकाशकम्  
-प्रकाशकम्  
-प्रकाशकम् – Knowledge only can enlighten everything.  
-
-Knowledge only can enlighten everything.
-
-बाह्य  
-ानि  
-ानि तुतुतुतु ज्योतींषि  
-ज्योतींषि  
-ज्योतींषि विषयेन्द्रिय  
-विषयेन्द्रिय  
-विषयेन्द्रिय संबन्धविरोधि  
-संबन्धविरोधि  
-संबन्धविरोधि तमोनिरसनद्वारेण  
-तमोनिरसनद्वारेण  
-तमोनिरसनद्वारेण उपकारका  
-उपकारका  
-उपकारकाणि  
-णि  
-णि – The external lights aree all  
-
-The external lights aree all useful only through removal of darkness which is preventing the sense organs from sensing the objects.
-
-अस्य  
-अस्य च प्रकाशको  
-प्रकाशको  
-प्रकाशको योगः  
-योगः  
-योगः, , , , - That which enlightens the effulgent Self is yoga.  
-
-That which enlightens the effulgent Self is yoga.
-
-तद्विरोधि  
-तद्विरोधि च अनादिकर्म  
-अनादिकर्म  
-अनादिकर्म, , , , - And what is opposed  
-
-And what is opposed And what is opposed to such enlightenment is beginningless karma. to such enlightenment is beginningless karma.
-
-तन्निवर्तनं  
-तन्निवर्तनं च उक्तं  
-उक्तं  
-उक्तं भगवत्प्रपत्तिमूलम्  
-भगवत्प्रपत्तिमूलम्  
-भगवत्प्रपत्तिमूलम् असङ्गादि  
-असङ्गादि  
-असङ्गादि – And it was told that what destroys that karma is non  
-
-And it was told that what destroys that karma is non And it was told that what destroys that karma is nonattachment and others which arise on surrend attachment and others which arise on surrender er ering unto Bhagavan.
-
-ing unto Bhagavan.
-
-यद्  
-यद् गत्वा  
-गत्वा  
-गत्वा पुनः  
-पुनः  
-पुनः न निवर्तन्ते  
-निवर्तन्ते  
-निवर्तन्ते, तत्  
-तत्  
-तत् परमं  
-परमं  
-परमं धाम  
-धाम  
-धाम - परमं  
-परमं  
-परमं ज्योतिः  
-ज्योतिः  
-ज्योतिः, - Having attained which one does not retun to  
-
-Having attained which one does not retun to samsara, that is exalted place, supreme light.
-
-मम  
-मम - मदीयं  
-मदीयं  
-मदीयं मद्विभूतिभूतो  
-मद्विभूतिभूतो  
-मद्विभूतिभूतो ममांश  
-ममांश  
-ममांश इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – That is mine  
-
-That is mine That is mine – that means being my glory it is part of that means being my glory it is part of MYSELF (inseparable attribute).
-
-आदित्यादीनाम्  
-आदित्यादीनाम् अपि  
-अपि  
-अपि प्रकाशकत्वेन  
-प्रकाशकत्वेन  
-प्रकाशकत्वेन तस्य  
-तस्य  
-तस्य परमत्वम्  
-परमत्वम्  
-परमत्वम् – That Jivatma svarupa  
-
-That Jivatma svarupa That Jivatma svarupa is is is said to be said to be said to be supreme because supreme because it can illumine even bright sources of light such as the Sun and others.
-
-आदित्यादीनि  
-आदित्यादीनि हि  
-हि  
-हि ज्योतींषि  
-ज्योतींषि  
-ज्योतींषि न ज्ञानज्योतिषः  
-ज्ञानज्योतिषः  
-ज्ञानज्योतिषः प्रकाशकानि  
-प्रकाशकानि  
-प्रकाशकानि, , , , - Because light sources such as Sun and others  
-
-Because light sources such as Sun and others ca cannot illumine radiant sources of the form of knowledge.
-
-nnot illumine radiant sources of the form of knowledge.
-
-ज्ञानम्  
-ज्ञानम् एव  
-एव  
-एव हि  
-हि  
-हि सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रकाशकम्  
-प्रकाशकम्  
-प्रकाशकम् – Only radiant sources of knowledge can reveal everything.  
-
-Only radiant sources of knowledge can reveal everything.
-
-तद् आत्मज्योतिः – To illumine the Self there is no need for any other light is indicated by  
-interpreting the word तत् as अत्मज्योति:. And this sloka is clearly about जीवात्मन् only because in  
-previous sloka पदमव्य  
-यं तत् was told as परिशुद्धात्मस्वरूप and the next sloka says ममैवांशो जीवलोके  
-जीवभूत: also is about Jivatman only. So the Jivatma svarupa which is well established in shruti  
-as स्वयंज्योति is only meant here also.  
-
-www.sadgopan.org Page 19 of 52
-
-[[P20]] न सूर्यो भासयते, न शशाङ्को न पावकः च । ज्ञानम् एव हि सर्वस्य प्रकाशकम् – Why Sun or fire cannot illumine  
-the Self is because of difference in nature. They are all inert objects and only ज्ञान can illumine  
-everything. The word सर्वस्य indicates that it is not only atma svarupa but even the light sources  
-such as sun, fire and others are illumined by ज्ञान only.  
-बाह्य  
-ानि तु ज्योतींषि विषयेन्द्रिय संबन्धविरोधि तमोनिरसनद्वारेण उपकारकाणि – But in normal usage we say  
-
-sunlight illumines everything. What it means is it removes the darkness between the object and sense organ that’s all.
-
-अस्य च प्रकाशको योगः, - If the आत्मज्योति enlightens everything, why is not illumining itself? How  
-does that enlightenment happen is told as अस्य च प्रकाशको योग:. Though it is self-illumining, the  
-
-bound selves can only grasp it through yoga as the means. So the view that Atman cannot be known at all is rejected by this.
-
-तद्विरोधि च अनादिकर्म, - And the next question that if Yoga is the means why is it not possible for all  
-to achieve it is told as due to अनादिकर्म. Karma is the obstruction to योगोत्पत्ति.  
-तन्निवर्तनं च उक्तं भगवत्प्रपत्तिमूलम् असङ्गादि – And it is not that the obstruction cannot be eliminated at  
-
-all. It can be destroyed through non-attachment which again is possible by surrendering unto Bhagavan.
-
-यद् गत्वा पुनः न निवर्तन्ते, तत् परमं धाम - परमं ज्योतिः,- Here गत्वा means प्राप्य. धाम means the Atmajyoti.  
-That is why anvaya for अद्धाम परमं मम is तत् परमं धाम मम.  
-मम - मदीयं मद्विभूतिभूतो ममांश इत्यर्थः – Meaning of मम is explained clearly – मद्विभूतिभूत: - and the  
-विभूति or wealth or glory is not like a house for a owner but it is being तदपृथक्सिद्धविशेषणांशत्वेन as  
-explained by Swamy Deshikan in tatparyachandrika. Jivatman is told as अंश or part of  
-Paramatman in sutra – अंशो नानाव्य  
-पदेशात् अन्यथा चापि दाशकितवादित्वमधियत एके – There are two  
-parts in an object – विशेष्यांश and विशेषणांश. Visheshya is the substratum and visheshana is the  
-attribute. In that way Jivatma is विशेषणांश of Bhagavan. And that is again being an inseparable  
-
-attribute. This is a very important aspect in our sidhanta.
-
-The अंशत्व is not being a part of the essential nature of a partless object निरवयव स्वरूप. But अंशस्य-  
-एकवस्तु-एकदेशरूपत्वेन भेदाश्रयत्वात् अंशांशिभाव:. Otherwise questions such as who is अंश and who is  
-
-www.sadgopan.org Page 20 of 52
-
-[[P21]] अंशि will arise – he himself cannot be his own part and it cannot be भेदाभेद etc as all shruti  
-pramanas are against it. So as per the pramanas, पदोऽस्य विश्वा भूतानि (पु.सू.), तस्यावयवभूतैस्तु व्य  
-ाप्तं  
-सर्वमिदं जगत् (श्वे, 4-10), यथाऽग्ने: क्षुद्रा वुष्पुलिङ्गा (tiny sparks) व्यु  
-च्चरन्ति (fly) एवमेव अस्मादात्मन: सर्व  
-एवात्मानो व्यु  
-च्चरन्ति (बृ. 4-1-20) – from all such innumerable pramans what is known is that it is  
-विशेषणांश of a विशिष्टवस्तु. That is established in sutra प्रकाशादिवत्तु नैवं पर: (वे.सू. 2-3-45) where it is  
-established that प्रकाशादिवत् जीव: परमात्मन: अंश:. Just as the brightness of the form of rays of the  
-sun is an अंश of the Sun. And the class such as cowness of a cow is also an attribute and अंश.  
-And for a human, body is अंश. All these are established clearly and in detail in sribhashya and  
-
-other works according to shruti, smruti and sutra pramanas.
-
-आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम् । आदित्यादीनि हि ज्योतींषि न ज्ञानज्योतिषः प्रकाशकानि, ज्ञानम् एव  
-हि सर्वस्य प्रकाशकम् – And it is said to be supreme because only Jnana can enlighten everything.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

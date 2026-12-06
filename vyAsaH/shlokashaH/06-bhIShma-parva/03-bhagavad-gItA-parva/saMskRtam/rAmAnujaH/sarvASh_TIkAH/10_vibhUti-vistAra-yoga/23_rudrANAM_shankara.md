@@ -17,6 +17,14 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 
 ॥10.23॥ **रुद्राणाम्** इति। रुद्रेष्व् एकस्य शङ्कर-सञ्ज्ञयैवोत्कर्ष-द्योतनम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+रुद्राणां शङ्करश्च अस्मि I am Shankara among the eleven Rudras. यक्षरक्षसां वित्तेशः I am Kubera the son of Vishravas among Yaksha-Rakshasas. वसूनां पावकश्च अस्मि Among the eight Vasus I am agni. शिखरिणाम् अहं मेरुः Among the parvatas having peaks, I am the Meru. रुद्राणाम् एकादशानां शङ्करः अहम् अस्मि । यक्षरक्षसां वैश्रवणः अहम् । वसूनाम् अष्टानां पावकः अहम् । शिखरिणां शिखरशोभिनां पर्वतानां मध्ये मेरुः अहम् ।
+
+रुद्राणाम् एकादशानां शङ्करः अहम् अस्मि - I am Shankara among the eleven Rudras.
+
+</details>
 </details>
 
 **यक्ष-रक्षसां** वैश्रवणो ऽहम्;
@@ -34,6 +42,12 @@ Of Yaksas and Raksasas I am Kubera, son of Visravas.
 यद् वा "नक्षत्राणाम् अहं शशी" \[10।21\] इतिवज् जाति-द्वय-पतित्व-मात्रम् इह विवक्षितम्।  
 वित्तेश-सञ्ज्ञया च धनदस्यासाधारणैश्वर्योत्कर्ष-द्योतनम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यक्षरक्षसां वैश्रवणः अहम् - Among Yakshas and Rakshas, I am Kubera the son of Vishravas.
+
+</details>
 </details>
 
 **वसूनाम्** अष्टानां **पावको** ऽहम्;
@@ -43,6 +57,12 @@ Of Yaksas and Raksasas I am Kubera, son of Visravas.
 <details><summary>आदिदेवानन्दः</summary>
 
 Among the eight Vasus I am Agni.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+वसूनाम् अष्टानां पावकः अहम् – Among the eight Vasus, I am Agni.
+
 </details>
 </details>
 
@@ -62,6 +82,18 @@ Of mountains, namely, of those mountains which shine with peaks, I am Meru.
 प्रशंसा-परः प्रत्यय इति भावः।  
 प्रशस्त-रत्न-काञ्चनादि-मय-शिखर-विशेष-योगान् मेरोर् अतिशयः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+शिखरिणां शिखरशोभिनां पर्वतानां मध्ये मेरुः अहम् – Among the mountains which shine with peaks, I am the Meru parvata.
+
+Shankara has excellence among the eleven Rudras. Vishnu Purana mentions the eleven
+
+Rudras as – हर, बहुरूप, त्र्यम्बक, अपराजित, वृषाकपि, शम्भु, कपर्दी, रैवत, मृगव्याध, शर्व and कपाली (वि.पु. 1- 15-123,124). Among them, शम्भु indicates शङ्कर. Kubera is not a Rakshasa but he is known as the Lord of Wealth – वित्तेश. So he can be told to be the Lord of Yaksha and Rakshasa jaatis.
+
+Eight Vasus are mentioned as – आपः, ध्रुवः, सोमः, धर्मः, अनिलः (वायु), अनलः (अग्नि), प्रत्यूषः and प्रभासः (वि.पु. 1-15-111). मेरुः शिखरिणाम् – Later mountains without peaks are mentioned as स्थावराणां हिमालयः. So शिखरिणाम् is taken to mean mountains which shine with high peaks. And among them Meru is superior due to having Golden peaks etc.
+
+</details>
 </details>
 </details>
 
@@ -78,136 +110,6 @@ Of the eight Vasus[^gov_10_23_2], I am Pāvaka.
 [^gov_10_23_2]: (1) Āpa, (2) Dhruva, (3) Soma, (4) Dhava, (5) Anila, (6) Anala or Pāvaka, (7) Pratyūsha, (8) Prabhāsa. (See Vish: Pur:).
 
 Among the mountains crowned with peaks, I am Meru.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P55]] Sloka 10.23
-
-रुद्राणां  
-रुद्राणां शङ्करश्च  
-ास्मि  
-शङ्करश्च  
-ास्मि वित्तेशो  
-वित्तेशो  
-वित्तेशो यक्षरक्षसाम्  
-यक्षरक्षसाम्  
-यक्षरक्षसाम् ।  
-वसूनां  
-वसूनां पावकश्च  
-ास्मि  
-पावकश्च  
-ास्मि मेरुः  
-मेरुः  
-मेरुः शिखरिणामहम्  
-शिखरिणामहम्  
-शिखरिणामहम् ।।।।।।।। 23 ॥  
-23 ॥  
-रुद्राणां शङ्करश्च  
-अस्मि I am Shankara among the eleven Rudras. यक्षरक्षसां वित्तेश: I am Kubera the  
-son of Vishravas among Yaksha-Rakshasas. वसूनां पावकश्च  
-अस्मि Among the eight Vasus I am  
-agni. शिखरिणाम् अहं मेरु: Among the parvatas having peaks, I am the Meru.  
-रुद्राणाम्  
-रुद्राणाम् एकादशानां  
-एकादशानां  
-एकादशानां शङ्करः  
-शङ्करः  
-शङ्करः अहम्  
-अहम्  
-अहम् अस्मि  
-अस्मि  
-अस्मि । यक्षरक्षसां  
-यक्षरक्षसां  
-यक्षरक्षसां वैश्रवणः  
-वैश्रवणः  
-वैश्रवणः अहम्  
-अहम्  
-अहम् । वसूनाम्  
-वसूनाम्  
-वसूनाम् अष्टानां  
-अष्टानां  
-अष्टानां पावकः  
-पावकः  
-पावकः अहम्  
-अहम्  
-अहम् । शिखरिणां  
-शिखरिणां  
-शिखरशोभिनां  
-शिखरशोभिनां पर्वतानां  
-पर्वतानां  
-पर्वतानां मध्ये  
-मध्ये  
-मध्ये मेरुः  
-मेरुः  
-मेरुः अहम्  
-अहम्  
-अहम् ।  
-
-Page 55 of 77
-
-[[P56]] रुद्राणाम्  
-रुद्राणाम् एकादशानां  
-एकादशानां  
-एकादशानां शङ्करः  
-शङ्करः  
-शङ्करः अहम्  
-अहम्  
-अहम् अस्मि  
-अस्मि  
-अस्मि - I am Shankara among the eleven Rudras.  
-
-I am Shankara among the eleven Rudras.
-
-यक्षरक्षसां  
-यक्षरक्षसां वैश्रवणः  
-वैश्रवणः  
-वैश्रवणः अहम्  
-अहम्  
-अहम् - Among Yakshas and Rakshas, I am  
-
-Among Yakshas and Rakshas, I am Among Yakshas and Rakshas, I am Kubera the son of Vishravas. Kubera the son of Vishravas.
-
-वसूनाम्  
-वसूनाम् अष्टानां  
-अष्टानां  
-अष्टानां पावकः  
-पावकः  
-पावकः अहम्  
-अहम्  
-अहम् – Among the eight Vasus, I am Agni.  
-
-Among the eight Vasus, I am Agni.
-
-शिखरिणां  
-शिखरिणां शिखरशोभिनां  
-शिखरशोभिनां  
-शिखरशोभिनां पर्वतानां  
-पर्वतानां  
-पर्वतानां मध्ये  
-मध्ये  
-मध्ये मेरुः  
-मेरुः  
-मेरुः अहम्  
-अहम्  
-अहम् – Among the mountains which shine with peaks, I am  
-
-Among the mountains which shine with peaks, I am the Meru parvata.
-
-Shankara has excellence among the eleven Rudras. Vishnu Purana mentions the eleven
-
-Rudras as – हर, बहुरूप, त्र्यम्बक, अपराजित, वृषाकपि, शम्भु, कपर्दी, रैवत, मृगव्य  
-ाध, शर्व and कपाली (वि.पु. 1-  
-15-123,124). Among them, शम्भु indicates शङ्कर.  
-Kubera is not a Rakshasa but he is known as the Lord of Wealth – वित्तेश. So he can be told to  
-
-be the Lord of Yaksha and Rakshasa jaatis.
-
-Eight Vasus are mentioned as – आप:, ध्रुव:, सोम:, धर्म:, अनिल: (वायु), अनल: (अग्नि), प्रत्यूष: and प्रभास:  
-(वि.पु. 1-15-111).  
-मेरु: शिखरिणाम् – Later mountains without peaks are mentioned as स्थावराणां हिमालय:. So शिखरिणाम्  
-
-is taken to mean mountains which shine with high peaks. And among them Meru is superior due to having Golden peaks etc.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

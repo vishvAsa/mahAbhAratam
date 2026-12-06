@@ -20,6 +20,14 @@ title = "19 नान्यङ् गुणेभ्यः"
 आहार-विशेषादेः सत्त्व-विवृद्धि-हेतुत्वं पूर्वापर-सिद्धम्।  
 सांसारिक-त्रिगुणातिक्रमः, प्रवृद्धेन सत्त्वेनोर्ध्व-गमनं च सुसङ्गतम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आहारविशेषैः फलाभिसन्धिरहितसुकृतविशेषैः च परम्परया प्रवर्धितसत्त्वानां गुणात्ययद्वारेण ऊर्ध्वगमनप्रकारम् आह –
+
+Due to consumtion of food that is saatvika, and due to special virtuous deeds performed without any desire in fruits thereof, th any desire in fruits thereof, those who have their quality of satva increased successively go on ose who have their quality of satva increased successively go on the upward path by transcending the three qualities is being told now.
+
+</details>
 </details>
 
 एवं सात्त्विकाहार-सेवया  
@@ -47,6 +55,26 @@ The seer has in the first place to totally subdue his Rajas and Tamas and stay i
 तत्र कर्तुर् आत्मनो गुणेभ्यो ऽन्यत्व-निषेध-धीर् मा भूद् इत्य् आह -- **गुणा एवे**ति।  
 पुरुष-धर्म-भूत-प्रयत्नाश्रयत्व-लक्षण-कर्तृत्व-व्युदासायाह -- **स्वानुगुण-प्रवृत्तिषु कर्तार** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ऊर्ध्वं गच्छन्ति सत्वस्थाः - By this moksha has been told as the fruit for one who is established in satva. Now for one who has transcended the three qualities, अपवर्ग is going to be told. How can this be told – are they not contradicting as one is being in satva while the other is going beyond gunas - is the doubt which is answered here. It was told earlier that by consuming satvik food items satva guna increases. So with increased satva, one would go beyond the three qualities which are related to samsara and attain moksha is quite reasonable only is the bhaava. Such a one would increase his satva guna and through that he transcends the three qualities.
+
+यदा When he is established in the exalted satva guna गुणेभ्यः Apart from the three qualities अन्यं कर्तारं another different doer द्रष्टा न अनुपश्यति this knowledgeable one does not perceive, गुणेभ्यश्च and compared to the qualities परं वेत्ति he realizes that he is superior being very different सः then he मद्भावम् अधिगच्छति attains equality in attribute with me. एवं सात्त्विकाहार सात्त्विकाहारसेवया फलाभिसन्धिरहित-भगवदाराधनरूप-कर्मानुष्ठानैः च रजस्तमसी सर्वात्मना अभिभूय उत्कृष्टसत्त्वनिष्ठो यदा अयं द्रष्टा गुणेभ्यः अन्यं कर्तारं न अनुपश्यति; गुणा एव स्वानुगुणप्रवृत्तिषु कर्तारः इति पश्यति, गुणेभ्यः च परं वेत्ति - कर्तृभ्यो गुणेभ्यः च परम् - अन्यम् आत्मानम् अकर्तारं वेत्ति; स मद्भावम् अधिगच्छति, मम यो भावः तम् अधिगच्छति । एतद् उक्तं भवति - आत्मनः स्वतः परिशुद्धस्वभावस्य पूर्वपूर्वकर्ममूलगुणसङ्गनिमित्तं विविधकर्मसु कर्तृत्वम्; आत्मा स्वतः तु अकर्ता अपरिच्छिन्नज्ञानैकाकार इति एवम् आत्मानं यदा पश्यति, तदा मद्भावम् अधिगच्छति इति ।
+
+एवं सात्त्विकाहारसेवया फलाभिसन्धिरहित-भगवदाराधनरूप-कर्मानुष्ठानैः च – Thus by consuming satvik food and performance of karmas as a form of worship of Lord and without any desire in the fruits thereof,
+
+रजस्तमसी सर्वात्मना अभिभू अभिभूय उत्कृष्टसत्त्वनिष्ठो – completing subduing the qualities of rajas and tamas, one who is established in increased satva guna,
+
+यदा यदा अयं द्रष्टा गुणेभ्यः अन्यं कर्तारं न अनुपश्यति; - when such a knowledgeable one when does not see someone else other than the three qualities as the doer, e three qualities as the doer,
+
+गुणा एव स्वानुगुणप्रवृत्तिषु कर्तारः इति पश्यति, - On the other hand perceives that the qualities only are the doers in acts according to their nature,
+
+गुणा एव कर्तारः - Sloka says नान्यं गुणेभ्यः कर्तारम् – By this, the doership is negated for one who is different from Guna. This does not mean ‘other than Gunas, there is no does such as Self’. To remove any such doubts, it is explained as गुणा एव कर्तारः in bhashya with अवधारणा. गुणा एव स्वानुगुणप्रवृत्तिषु कर्तारः इति पश्यति, गुणेभ्यः च परं वेत्ति – Here Swamy Deshikan makes a nice observation – first he sees that Gunas are only doers. This can happen to those who are ignorant of existence of Atman because they see only body as atman and perceive only gunas as doers. To make it clear that one who is addressed here is not like that, bhashya says गुणेभ्यश्च परं वेत्ति - अन्यम् आत्मानम् अकर्तारं वेत्ति. अन्यम् – The meaning of this word is explained as अकर्तारम्. The objection – that Atman’s अकर्तृत्व is against the sutra which says कर्ता शास्त्रार्थवत्त्वात् and also there is no use in knowing कर्तृत्व of Gunas is answered in bhashya as एतदुक्तं भवति. This is Bhashyakarar’s typical usage – it is defined as – सङ्ग्रहस्य च विस्तारः सङ्ग्रहो विस्तृतस्य च एतदुक्तं भवतिना. It is used either to summarise or to expand. Here Bhashyakarar summarises the gist in one sentence.
+
+That is, the doership of Atman is not natural in respect of wordly and पुण्यपापरूपकर्मs. But being the substratum (आश्रय) for the effort (प्रयत्न) is पुरुषधर्म and is natural. So स्वतस्तु अकर्ता applies to anything done on account of गुणs. Otherwise the doership told of Atman in the state of Moksha would be contradicted. It is said जक्षत् क्रीडन् रममाणः etc in छा. So Atman’s अकर्तृत्व is with respect to गुणकृतविषयs. मद्भावम् – This does not denote तादात्म्य because that would be against many shruti and smruti vakyas such as परमं साम्यमुपैति (मु. 3-1-3) and in this chapter itself मम साधर्म्यमागताः (14-2) and so on. Even in the कठोपनिषत् it is said as यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति । एवं मुनेर्विजानतः आत्मा
+
+</details>
 </details>
 
 **गुणेभ्यश् च परं वेत्ति;**  
@@ -68,6 +96,16 @@ Further he perceives what is 'other than the Gunas,' i.e., perceives the Gunas w
 गुणानां परस्परम् इवान्यत्वे ऽपि कर्तृत्वम् अविरुद्धम् इत्य् अत्र प्रस्तुताकार-विरहो ऽन्य-शब्दाभिप्रेत इत्य् आह -- **अकर्तारम्** इति।  
 गुणाश्रय-प्रवृत्तीनाम् अनाश्रय-भूतं स्वतश् च तन्-मूल-प्रवृत्त्य्-अनर्हम् इत्य् अर्थः।  
 स्वरूपैक्य-भ्रम-व्युदासायानन्तर-ग्रन्थ इत्य् अभिप्रायेण मद्-भाव-शब्दार्थम् आह -- **मम यो भाव** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+गुणेभ्यः च परं वेत्ति - कर्तृभ्यो गुणेभ्यः च परम् - अन्यम् आत्मानम् अकर्तारं वेत्ति; - गुणेभ्यश्च परं वेत्ति means realizes that one who is different from the qualities which are the doers, that is the Atman, is not the agent of action,
+
+स मद्भावम् अधिगच्छति, मम यो भावः तम् अधिगच्छति – He attains मद्भाव – means whatever is my nature he will attain that.
+
+ature he will attain that.
+
 </details>
 </details>
 
@@ -114,6 +152,22 @@ The purport is this: The self, pure in nature by Itself, gains agency through va
 
 इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एतद् उक्तं भवति – This is the gist of this teaching -
+
+आत्मनः स्वतः परिशुद्धस्वभावस्य – ‘The Self who by himself is of very pure nature,
+
+पूर्वपूर्वकर्ममूलगुणसङ्गनिमित्तं विविधकर्मसु कर्तृत्वम्; - because of attachment to qualities which are due to karmas performed in prior births, gets to be the doer of various deeds.
+
+आत्मा स्वतः तु अकर्ता अपरिच्छिन्नज्ञानैकाकार इति एवम् आत्मानं यदा पश्यति, - But the Self by himself is not an agent and has unlimited consciousness only as his very essential nature – thus when he perceives the Self,
+
+तदा तदा मद्भावम् अधिगच्छति इति – then he attains my nature.
+
+Earlier what was told as यज्ञशिष्टाशिनः सन्तः मुच्यन्ते सर्वकिल्बिषैः (3-13), भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम् (5-29), रजस्तमश्चाभिभूय सत्त्वं भवति भारत (14-10) etc in line with them, here it is explained as एवं सात्त्विकाहारसेवया फलाभिसन्धिरहित-भगवदाराधनरूप-कर्मानुष्ठानैः च etc. सर्वात्मना अभिभूय – Subduing in such a way that the qualities of rajas and tamas will never rise high again.
+
+</details>
 </details>
 
 कर्तृभ्यो गुणेभ्यो ऽन्यम् अकर्तारम् आत्मानं पश्यन् भगवद्-भावम् अधिगच्छतीत्य् उक्तम्;  
@@ -124,6 +178,12 @@ The purport is this: The self, pure in nature by Itself, gains agency through va
 <details><summary>आदिदेवानन्दः</summary>
 
 It is stated that one attains to the likeness of the Lord after perceiving the self as a non-agent and as other than the Gunas. What is meant by the state of likeness to the Lord; Sri Krsna now describes it:
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+भवति गोतम (कठ. 2-4-15), meaning similarity of two waters mixed together and not identity – वरूपैक्य is not meant here. So मद्भावम् is to be taken as साम्य – similarity. By this the word परम् does not denote Paramatman is clear.
+
 </details>
 </details>
 </details>
@@ -137,394 +197,6 @@ Thus by eating food of Satva-description, and performing works without regard to
 The purport is that ātma per se is perfectly pure, that agency in performing various acts comes to it derived or as a result of the union with the qualities as may be predetermined by the past Karmas; that ātma by itself is no actor, and is essentially of the nature of infinitely expanding intelligence. When ātma-nature is thus realized, then is reached a state equal to My State.
 
 It is stated that after cognizing the actionless nature of ātma, which is beyond or other than, the action-full qualities, the state of the Blessed Lord is gained. What is this state like is now described:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P36]] Sloka 14.19
-
-आहारविशेषैः  
-आहारविशेषैः फलाभिसन्धिरहितसुकृतविशेषैः  
-फलाभिसन्धिरहितसुकृतविशेषैः  
-फलाभिसन्धिरहितसुकृतविशेषैः च परम्परया  
-परम्परया  
-परम्परया प्रवर्धितसत्त्वानां  
-प्रवर्धितसत्त्वानां  
-प्रवर्धितसत्त्वानां गुणात्ययद्वारेण  
-गुणात्ययद्वारेण  
-गुणात्ययद्वारेण ऊर्ध्वगमनप्रकारम्  
-ऊर्ध्वगमनप्रकारम्  
-ऊर्ध्वगमनप्रकारम् आह  
-आह  
-आह –  
-
-Due to consumtion of food that is saatvika, and due to special virtuous deeds performed without any desire in fruits thereof, th any desire in fruits thereof, those who have their quality of satva increased successively go on ose who have their quality of satva increased successively go on the upward path by transcending the three qualities is being told now.
-
-ऊर्ध्वं गच्छन्ति सत्वस्था: - By this moksha has been told as the fruit for one who is established in  
-satva. Now for one who has transcended the three qualities, अपवर्ग is going to be told. How can  
-
-this be told – are they not contradicting as one is being in satva while the other is going beyond gunas - is the doubt which is answered here. It was told earlier that by consuming satvik food items satva guna increases. So with increased satva, one would go beyond the three qualities which are related to samsara and attain moksha is quite reasonable only is the bhaava. Such a one would increase his satva guna and through that he transcends the three qualities.
-
-नान्यं  
-नान्यं गुणेभ्यः  
-गुणेभ्यः  
-गुणेभ्यः कर्तारं  
-कर्तारं  
-कर्तारं यदा  
-यदा  
-यदा द्रष्ट  
-ानुपश्यतिद्रष्ट  
-ानुपश्यति ।  
-गुणेभ्यश्च  
-परं  
-परं  
-परं वेत्ति  
-वेत्ति  
-वेत्ति मद्भावं  
-मद्भावं  
-मद्भावं सोऽधिगच्छति  
-सोऽधिगच्छति  
-सोऽधिगच्छति ।।।।।।।। 19 ॥  
-19 ॥  
-यदा When he is established in the exalted satva guna गुणेभ्य: Apart from the three qualities अन्यं  
-कर्तारं another different doer द्रष्ट  
-ा न अनुपश्यति this knowledgeable one does not perceive, गुणेभ्यश्च  
-and compared to the qualities परं वेत्ति he realizes that he is superior being very different स: then  
-he मद्भावम् अधिगच्छति attains equality in attribute with me.  
-एवं  
-एवं सात्त्विकाहार  
-सात्त्विकाहार  
-सात्त्विकाहारसेवया  
-सेवया  
-सेवया फलाभिसन्धिरहित  
-फलाभिसन्धिरहित  
-फलाभिसन्धिरहित-भगवदाराधनरूप  
-भगवदाराधनरूप  
-भगवदाराधनरूप-कर्मानुष्ठानैः  
-कर्मानुष्ठानैः  
-कर्मानुष्ठानैः च रजस्तमसी  
-रजस्तमसी  
-रजस्तमसी सर्वात्मना  
-सर्वात्मना  
-सर्वात्मना अभिभूय  
-अभिभूय  
-उत्कृष्टसत्त्वनिष्ठो  
-उत्कृष्टसत्त्वनिष्ठो यदा  
-यदा  
-यदा अयं  
-अयं  
-अयं द्रष्ट  
-ाद्रष्टाद्रष्टाद्रष्टा गुणेभ्यः  
-गुणेभ्यः  
-गुणेभ्यः अन्यं  
-अन्यं  
-अन्यं कर्तारं  
-कर्तारं  
-कर्तारं न अनुपश्यति  
-अनुपश्यति  
-अनुपश्यति; गुणा  
-गुणा  
-गुणा एव  
-एव  
-एव स्वानुगुणप्रवृत्तिषुस्  
-वानुगुणप्रवृत्तिषुस्  
-वानुगुणप्रवृत्तिषु कर्तारः  
-कर्तारः  
-कर्तारः इति  
-इति  
-इति पश्यति  
-पश्यति  
-पश्यति, , , ,  
-गुणेभ्यः  
-गुणेभ्यः च परं  
-परं  
-परं वेत्ति  
-वेत्ति  
-वेत्ति - कर्तृभ्यो  
-कर्तृभ्यो  
-कर्तृभ्यो गुणेभ्यः  
-गुणेभ्यः  
-गुणेभ्यः च परम्  
-परम्  
-परम् - अन्य  
-अन्य  
-अन्यम्म्म्म् आत्मानम्  
-आत्मानम्  
-आत्मानम् अकर्तारं  
-अकर्तारं  
-अकर्तारं वेत्ति  
-वेत्ति  
-वेत्ति; स मद्भावम्  
-मद्भावम्  
-मद्भावम् अधिगच्छति  
-अधिगच्छति  
-अधिगच्छति, , , , मम  
-मम  
-मम यो  
-यो  
-यो भावः  
-भावः  
-तम्  
-तम् अधिगच्छति  
-अधिगच्छति  
-अधिगच्छति । एतद्  
-एतद्  
-एतद् उक्तं  
-उक्तं  
-उक्तं भवति  
-भवति  
-भवति - आत्मनः  
-आत्मनः  
-आत्मनः स्वतःस्  
-वतःस्  
-वतः परिशुद्धस्वभावस्य  
-परिशुद्धस्वभावस्य  
-परिशुद्धस्वभावस्य पूर्वपूर्वकर्ममूलगुणसङ्गनिमित्तं  
-पूर्वपूर्वकर्ममूलगुणसङ्गनिमित्तं  
-पूर्वपूर्वकर्ममूलगुणसङ्गनिमित्तं विविधकर्मसु  
-विविधकर्मसु  
-कर्तृत्वम्  
-कर्तृत्वम्; आत्मा  
-आत्मा  
-आत्मा स्वतःस्  
-वतःस्  
-वतः तुतुतुतु अकर्ता  
-अकर्ता  
-अकर्ता अपरिच्छिन्नज्ञानैकाकार  
-अपरिच्छिन्नज्ञानैकाकार  
-अपरिच्छिन्नज्ञानैकाकार इति  
-इति  
-इति एवम्  
-एवम्  
-एवम् आत्मानं  
-आत्मानं  
-आत्मानं यदा  
-यदा  
-यदा पश्यति  
-पश्यति  
-पश्यति, , , , तदा  
-तदा  
-तदा मद्भावम्  
-मद्भावम्  
-मद्भावम् अधिगच्छति  
-अधिगच्छति  
-इति  
-इति ।  
-
-Page 36 of 53
-
-[[P37]] एवं  
-एवं सात्त्विकाहारसेवया  
-सात्त्विकाहारसेवया  
-सात्त्विकाहारसेवया फलाभिसन्धिरहित  
-फलाभिसन्धिरहित  
-फलाभिसन्धिरहित-भगवदाराधनरूप  
-भगवदाराधनरूप  
-भगवदाराधनरूप-कर्मानुष्ठानैः  
-कर्मानुष्ठानैः  
-कर्मानुष्ठानैः च – Thus by consuming satvik food  
-
-Thus by consuming satvik food and performance of karmas as a form of worship of Lord and without any desire in the fruits thereof,
-
-रजस्तमसी  
-रजस्तमसी सर्वात्मना  
-सर्वात्मना  
-सर्वात्मना अभिभू  
-अभिभू  
-अभिभूय उत्कृष्टसत्त्वनिष्ठो  
-उत्कृष्टसत्त्वनिष्ठो  
-उत्कृष्टसत्त्वनिष्ठो – completing subduing the qualities of rajas and tamas,  
-
-completing subduing the qualities of rajas and tamas, one who is established in increased satva guna,
-
-यदा  
-यदा अयं  
-अयं  
-अयं द्रष्ट  
-ाद्रष्टाद्रष्टाद्रष्टा गुणेभ्यः  
-गुणेभ्यः  
-गुणेभ्यः अन्यं  
-अन्यं  
-अन्यं कर्तारं  
-कर्तारं  
-कर्तारं न अनुपश्यति  
-अनुपश्यति  
-अनुपश्यति; - when such a knowledgeable one when does not see  
-
-when such a knowledgeable one when does not see someone else other than th someone else other than the three qualities as the doer, e three qualities as the doer,
-
-गुणा  
-गुणा एव  
-एव  
-एव स्वानुगुणप्रवृत्तिषुस्  
-वानुगुणप्रवृत्तिषुस्  
-वानुगुणप्रवृत्तिषु कर्तारः  
-कर्तारः  
-कर्तारः इति  
-इति  
-इति पश्यति  
-पश्यति  
-पश्यति, , , , - On the other hand perceives that the qualities only are  
-
-On the other hand perceives that the qualities only are the doers in acts according to their nature,
-
-गुणेभ्यः  
-गुणेभ्यः च परं  
-परं  
-परं वेत्ति  
-वेत्ति  
-वेत्ति - कर्तृभ्यो  
-कर्तृभ्यो  
-कर्तृभ्यो गुणेभ्यः  
-गुणेभ्यः  
-गुणेभ्यः च परम्  
-परम्  
-परम् - अन्यम्  
-अन्यम्  
-अन्यम् आत्मानम्  
-आत्मानम्  
-आत्मानम् अकर्ता  
-अकर्ता  
-अकर्तारंरंरंरं वेत्ति  
-वेत्ति  
-वेत्ति; ; ; ; - गुणेभ्यश्च  
-गुणेभ्यश्च  
-परं  
-परं  
-परं वेत्ति  
-वेत्ति  
-वेत्ति means realizes  
-
-means realizes that one who is different from the qualities which are the doers, that is the Atman, is not the agent of action,
-
-स मद्भावम्  
-मद्भावम्  
-मद्भावम् अधिगच्छति  
-अधिगच्छति  
-अधिगच्छति, , , , मम  
-मम  
-मम यो  
-यो  
-यो भावः  
-भावः  
-भावः तम्  
-तम्  
-तम् अधिगच्छति  
-अधिगच्छति  
-अधिगच्छति – He attains  
-
-He attains
-
-He attains मद्भाव  
-मद्भाव  
-मद्भाव – means whatever is my  
-
-means whatever is my nature he will attain that.
-
-ature he will attain that.
-
-एतद्  
-एतद् उक्तं  
-उक्तं  
-उक्तं भवति  
-भवति  
-भवति – This is the gist of this teaching  
-
-This is the gist of this teaching This is the gist of this teaching -
-
-आत्मनः  
-आत्मनः स्वतःस्  
-वतःस्  
-वतः परिशुद्धस्वभावस्य  
-परिशुद्धस्वभावस्य  
-परिशुद्धस्वभावस्य – ‘The Self who by himself is of very pure nature,  
-
-‘The Self who by himself is of very pure nature,
-
-पूर्वपूर्वकर्ममूलगुणसङ्गनिमित्तं  
-पूर्वपूर्वकर्ममूलगुणसङ्गनिमित्तं विविधकर्मसु  
-विविधकर्मसु  
-विविधकर्मसु कर्तृत्वम्  
-कर्तृत्वम्  
-कर्तृत्वम्; - because of attachment to qualities  
-
-because of attachment to qualities because of attachment to qualities which are due to which are due to karmas performed in prior births, gets to be the doer of various deeds.
-
-आत्मा  
-आत्मा स्वतःस्  
-वतःस्  
-वतः तुतुतुतु अकर्ता  
-अकर्ता  
-अकर्ता अपरिच्छिन्नज्ञानैकाकार  
-अपरिच्छिन्नज्ञानैकाकार  
-अपरिच्छिन्नज्ञानैकाकार इति  
-इति  
-इति एवम्  
-एवम्  
-एवम् आत्मानं  
-आत्मानं  
-आत्मानं यदा  
-यदा  
-यदा पश्यति  
-पश्यति  
-पश्यति, , , , - But the Self by himself is not  
-
-But the Self by himself is not an agent and has unlimited consciousness only as his very e an agent and has unlimited consciousness only as his very essential nature ssential nature ssential nature – thus when he thus when he perceives the Self,
-
-तदा  
-तदा मद्भावम्  
-मद्भावम्  
-मद्भावम् अधिगच्छति  
-अधिगच्छति  
-अधिगच्छति इति  
-इति  
-इति – then he attains my nature.  
-
-then he attains my nature.
-
-Page 37 of 53
-
-[[P38]] Earlier what was told as यज्ञशिष्टाशिन: सन्त: मुच्यन्ते सर्वकिल्बिषै: (3-13), भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम्  
-(5-29), रजस्तमश्च  
-ाभिभूय सत्त्वं भवति भारत (14-10) etc in line with them, here it is explained as एवं  
-सात्त्विकाहारसेवया फलाभिसन्धिरहित-भगवदाराधनरूप-कर्मानुष्ठानैः च etc.  
-सर्वात्मना अभिभूय – Subduing in such a way that the qualities of rajas and tamas will never rise  
-
-high again.
-
-गुणा एव कर्तार: - Sloka says नान्यं गुणेभ्य: कर्तारम् – By this, the doership is negated for one who is  
-
-different from Guna. This does not mean ‘other than Gunas, there is no does such as Self’. To
-
-remove any such doubts, it is explained as गुणा एव कर्तार: in bhashya with अवधारणा.  
-गुणा एव स्वानुगुणप्रवृत्तिषु कर्तारः इति पश्यति, गुणेभ्यः च परं वेत्ति – Here Swamy Deshikan makes a nice  
-
-observation – first he sees that Gunas are only doers. This can happen to those who are ignorant of existence of Atman because they see only body as atman and perceive only gunas
-
-as doers. To make it clear that one who is addressed here is not like that, bhashya says गुणेभ्यश्च  
-परं वेत्ति - अन्यम् आत्मानम् अकर्तारं वेत्ति.  
-अन्यम् – The meaning of this word is explained as अकर्तारम्. The objection – that Atman’s अकर्तृत्व is  
-against the sutra which says कर्ता शास्त्रार्थवत्त्वात् and also there is no use in knowing कर्तृत्व of  
-Gunas is answered in bhashya as एतदुक्तं भवति. This is Bhashyakarar’s typical usage – it is  
-defined as – सङ्ग्रहस्य च विस्तार: सङ्ग्रहो विस्तृतस्य च एतदुक्तं भवतिना. It is used either to summarise or  
-
-to expand. Here Bhashyakarar summarises the gist in one sentence.
-
-That is, the doership of Atman is not natural in respect of wordly and पुण्यपापरूपकर्मs. But being  
-the substratum (आश्रय) for the effort (प्रयत्न) is पुरुषधर्म and is natural. So स्वतस्तु अकर्ता applies to  
-anything done on account of गुणs. Otherwise the doership told of Atman in the state of Moksha  
-would be contradicted. It is said जक्षत् क्रीडन् रममाण: etc in छा. So Atman’s अकर्तृत्व is with respect to  
-गुणकृतविषयs.  
-मद्भावम् – This does not denote तादात्म्य because that would be against many shruti and smruti  
-vakyas such as परमं साम्यमुपैति (मु. 3-1-3) and in this chapter itself मम साधर्म्यमागता: (14-2) and so  
-on. Even in the कठोपनिषत् it is said as यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति । एवं मुनेर्विजानत: आत्मा  
-
-Page 38 of 53
-
-[[P39]] भवति गोतम (कठ. 2-4-15), meaning similarity of two waters mixed together and not identity –  
-वरूपैक्य is not meant here. So मद्भावम् is to be taken as साम्य – similarity. By this the word परम्  
-
-does not denote Paramatman is clear.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

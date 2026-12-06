@@ -14,6 +14,12 @@ title = "41 यद्यद्विभूतिमत्सत्त्वं"
 अनुक्तानाम् अवश्य-कर्तव्य-प्रधान-विभूतीनां सङ्ग्रहाभिप्रायेणोपसंहरति --  
 **यद् यद्** इति श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यद्यत् Whichever विभूतिमत् सत्त्वं group of beings is controlled श्रीमत् is shining forth ऊर्जितमेव वा or used in auspicious works तत्तत् all that मम तेजᲂश सम्भवम् एव अवगच्छ know as arising from a fraction of my tejas or inconceivable power of ruling.
+
+</details>
 </details>
 
 
@@ -39,6 +45,20 @@ Whatever host of beings has 'power', namely the capacity and means to rule over;
 ऊर्ज-शब्दो ह्य् अदीनत्वेन सन्नाह-शीलत्व-परः।  
 **विभूतिमद्** इत्यादि बलादिमतां प्रदर्शनम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यद्यद्विभूतिमत् - ईशितव्य संपन्नं ईशितव्य संपन्नं भूतजातं श्रीमत् – कान्तिमत्, धनधान्यसमृद्धं वा ऊर्जितं कल्याणारम्भेषु उद्युक्तं; तत्तत् मम तेजᲂऽशसंभवम् तेजᲂऽशसंभवम् इति अवगच्छ । तेजः - पराभिभवनसामर्थ्यम्, मम अचिन्त्यशक्तेः नियमनशक्त्या एकदेशसंभवम् इत्यर्थः ।
+
+Whichever is विभूतिमत् – means has the nature of being ruled over, such group of beings, श्रीमत् –
+
+means that is shining forth or has the prosperity of wealth, grains etc., ऊर्जितम् – is engaged in auspicious undertakings, know all of them as coming out of a fraction of my tejas. तेजः means: means capability to overpower others. It means know that as arising out of a fraction of my power of ruling over which is inconceivable.
+
+प्राधान्यतः कुरुश्रेष्ठ (10-19) – Starting with this, some of the Vibhutis which have excellence were told so far. In this sloka, whatever else needs to be essentially told but left out are all summarized.
+
+The meaning of विभूति according to context is ईशितव्य संपन्नम् – of the nature of being ruled over. Meaning of सत्त्व here is जन्तु. Earlier in सत्वं सत्त्ववतामहम्, सत्त्व was given meaning of महामनस्त्व. In order to avoid पुनरुक्ति in the words विभूतिमत् and श्रीमत् – the word श्रीमत् is interpreted as कान्तिमत्. ऊर्जितम् – This word denotes Sannaha sheelatva without deenatva - motivated engagement without the feeling of oppression. Bhashya is कल्याणारम्भेषु उद्युक्तम्. तेजᲂऽशसम्भवम् – Rejecting the meaning that everything was created form a part of the Tejas of Bhagavan’s divine auspicious form, the word तेजः is interpreted as पराभिभवनसामर्थ्यम् which is useful to the context here.
+
+</details>
 </details>
 
 
@@ -63,6 +83,12 @@ Power (Tejas) is the capacity to overcome opposition. The meaning is, know them 
 यथा शैलान्दोलिनश् चण्ड-मारुतस्य तृण-प्रेरणादिकं वेग-लेश-मात्र-भवम्; तद्-वद् इहेति भावः।  
 तेजसोऽंशः सम्भवो यस्य तत् तेजोऽंश-सम्भवम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+मम अचिन्त्यशक्तेः नियमनशक्त्या एकदेशसंभवम् इत्यर्थः - मम – It is not possible to understand the depth of my Tejas – is the bhaava. नियमनशक्त्या – Implies सर्वगोचरत्व, अभङ्गुरत्व, अघटितघटनात्व etc. It is similar to how moving a blade of grass happens by a fraction of the speed of a hurricane which can shake a mountain. That is the bhaava.
+
+</details>
 </details>
 </details>
 
@@ -77,127 +103,6 @@ Power (Tejas) is the capacity to overcome opposition. The meaning is, know them 
 (3) Whatever things are seen attended with enthusiasm and eclat in any undertaking;
 
 Know them all as arising from but a fraction of My glory. Glory or tejas is irresistible Energy or Power. All the glories that are manifested, know, as springing from a fragment of My directive Power, out of My inconceivable Power.'
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P74]] Sloka 10.41
-
-यद्यद्वि  
-यद्यद्विभूतिमत्सत्त्वं  
-भूतिमत्सत्त्वं  
-भूतिमत्सत्त्वं श्रीमदूर्जितमेव  
-श्रीमदूर्जितमेव  
-श्रीमदूर्जितमेव वा  
-वा  
-वा ।  
-तत्तदेवावगच्छ  
-तत्तदेवावगच्छ त्वं  
-त्वं  
-त्वं मम  
-मम  
-मम तेजᲂऽशसम्भवम्  
-तेजᲂऽशसम्भवम्  
-तेजᲂऽशसम्भवम् ।।।।।।।। 41 ॥  
-41 ॥  
-यद्यत् Whichever विभूतिमत् सत्त्वं group of beings is controlled श्रीमत् is shining forth ऊर्जितमेव वा or  
-used in auspicious works तत्तत् all that मम तेजᲂश सम्भवम् एव अवगच्छ know as arising from a fraction  
-
-of my tejas or inconceivable power of ruling.
-
-यद्यद्विभूतिमत्  
-यद्यद्विभूतिमत् - ईशितव्य  
-संपन्नं  
-ईशितव्य  
-संपन्नं भूतजातं  
-भूतजातं  
-भूतजातं श्रीमत्  
-श्रीमत्  
-श्रीमत् – कान्तिमत्  
-कान्तिमत्  
-कान्तिमत्, , , , धनधान्यसमृद्धं  
-धनधान्यसमृद्धं  
-धनधान्यसमृद्धं वा  
-वा  
-वा ऊर्जितं  
-ऊर्जितं  
-ऊर्जितं कल्याणारम्भेषु  
-कल्याणारम्भेषु  
-कल्याणारम्भेषु उद्युक्तं  
-उद्युक्तं  
-उद्युक्तं; ; ; ; तत्तत्  
-तत्तत्  
-तत्तत् मम  
-मम  
-तेजᲂऽशसंभवम्  
-तेजᲂऽशसंभवम् इति  
-इति  
-इति अवगच्छ  
-अवगच्छ  
-अवगच्छ । तेजः  
-तेजः  
-तेजः - पराभिभवनसामर्थ्य  
-पराभिभवनसामर्थ्य  
-पराभिभवनसामर्थ्यम्म्म्म्, , , , मम  
-मम  
-मम अचिन्त्यशक्तेः  
-अचिन्त्यशक्तेः  
-अचिन्त्यशक्तेः नियमनशक्त्या  
-नियमनशक्त्या  
-नियमनशक्त्या एकदेशसंभवम्  
-एकदेशसंभवम्  
-एकदेशसंभवम् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-
-Whichever is
-
-Whichever is विभूतिमत्  
-विभूतिमत्  
-विभूतिमत् – means has the nature of being ruled over, such group of beings,  
-
-means has the nature of being ruled over, such group of beings,
-
-means has the nature of being ruled over, such group of beings, श्रीमत्  
-श्रीमत्  
-श्रीमत् –  
-
-means that is shining forth or has the prosperity of wealth, grains etc.,
-
-means that is shining forth or has the prosperity of wealth, grains etc., ऊर्जितम्  
-ऊर्जितम्  
-ऊर्जितम् – is engaged in  
-
-is engaged in auspicious undertakings, know all of them as coming out of a fraction of my tejas.
-
-auspicious undertakings, know all of them as coming out of a fraction of my tejas. तेज  
-तेज  
-तेज: means  
-
-: means capability to overpower others. It means know that as arising out of a fraction of my power of ruling over which is inconceivable.
-
-Page 74 of 77
-
-[[P75]] प्राधान्यत: कुरुश्रेष्ठ (10-19) – Starting with this, some of the Vibhutis which have excellence were told  
-
-so far. In this sloka, whatever else needs to be essentially told but left out are all summarized.
-
-The meaning of विभूति according to context is ईशितव्य  
-संपन्नम् – of the nature of being ruled over.  
-Meaning of सत्त्व here is जन्तु. Earlier in सत्वं सत्त्ववतामहम्, सत्त्व was given meaning of महामनस्त्व.  
-In order to avoid पुनरुक्ति in the words विभूतिमत् and श्रीमत् – the word श्रीमत् is interpreted as  
-कान्तिमत्.  
-ऊर्जितम् – This word denotes Sannaha sheelatva without deenatva - motivated engagement  
-without the feeling of oppression. Bhashya is कल्याणारम्भेषु उद्युक्तम्.  
-तेजᲂऽशसम्भवम् – Rejecting the meaning that everything was created form a part of the Tejas of  
-Bhagavan’s divine auspicious form, the word तेज: is interpreted as पराभिभवनसामर्थ्यम् which is  
-
-useful to the context here.
-
-मम अचिन्त्यशक्तेः नियमनशक्त्या एकदेशसंभवम् इत्यर्थः - मम – It is not possible to understand the depth of  
-my Tejas – is the bhaava. नियमनशक्त्या – Implies सर्वगोचरत्व, अभङ्गुरत्व, अघटितघटनात्व etc. It is  
-
-similar to how moving a blade of grass happens by a fraction of the speed of a hurricane which can shake a mountain. That is the bhaava.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

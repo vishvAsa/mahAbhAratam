@@ -15,6 +15,14 @@ title = "30 देही नित्यमवध्योऽयम्"
 देवादि-शब्दाश् च देवत्वादि-विशिष्टात्म-पर्यन्ताः।  
 एवं नित्यानित्यत्वादि-लक्षण-वैषम्यम् अपि सम्भाव्येतेति शङ्का-निराकरणायोच्यते -- **देही**ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+भारत Hey Arjuna, सर्वस्य देहे वध्यमाने Even if everyone’s body is killed, अयं देही this Atman नित्यम् अवध्यः is never killed. तस्मात् त्वं सर्वाणि भूतानि शोचितुं न अर्हसि –
+
+So you should not grieve on account of all the beings.
+
+</details>
 </details>
 
 **सर्वस्य** देवादि-देहिनो **देहे** वध्यमाने ऽप्य् **अयं देही नित्यम् अवध्य** इति मन्तव्यः।
@@ -30,6 +38,24 @@ The self within the body of everyone such as gods etc., must be considered to be
 
 **वध्यमाने ऽपी**ति सामर्थ्यानीतम् उक्तं -- "**हन्यमाने शरीरे**" \[2।20\] इतिवत्।  
 अन्यथा "**देहे सर्वस्य**" इत्य् अस्य नैरर्थक्यं, "**देही**" इत्य् एतावतैव देह-वर्तित्व-सिद्धेः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सर्वस्य देवादिदेहिनो – In all the beings starting from देवाs and ending with स्थावर (देव, मनुष्य, जङ्गम, स्थावर) there are so many differences (वैषम्य) in their respective bodies, qualities, place, time, some are impossible to differentiate, some are possible to differentiate etc that in the same way even in the aspect of देहि (atman) the differences in the aspects of सुखित्व and दुखित्व etc are seen. And the words देव, मनुष्य etc are also
+
+indicative of ‘देवत्वादिविशिष्ट आत्मपर्यन्ताः’, that is they mean an atman who has a body of the class of देव etc. So, in the same way, doubts about differences in the aspects of नित्यत्व and अनित्यत्व etc. are also possible to get – if such a doubt comes, that is eliminated here by ‘देही नित्यमवध्योऽयं देहे सर्वस्य भारत’. देहे वध्यमाने अपि अयं देही नित्यम् अवध्य इति मन्तव्यः – वध्यमाने should be understood as ‘हन्यमाने शरीरे’ – when the bodies are getting separated or destroyed. तस्मात् सर्वाणि देवादिस्थावरान्तानि भूतानि विषमाकाराणि अपि – The word भूत is क्षेत्रज्ञपर्यन्त – meaning includes the self in a body. सर्वाणि – indicates the variations in their forms – विषमाकाराणि – due to the differences in the class such as देव, मनुष्य etc, the differences in सुख, दुख etc. उक्तेन स्वभावेन स्वरूपतः समानानि नित्यानि च – The स्वभाव told already such as सूक्ष्मत्व, अच्छेद्यत्व etc. The atmans are all equal in their स्वरूप in the aspects of नित्यत्व etc. So there should be no doubt about atmans having differences of नित्यत्व, अनित्यत्व etc. Just because they are found in different bodies such as देव, मनुष्य and are having varying सुख, दुख etc. देहगतं तु वैषम्यम् अनित्यत्वं च – The differences are all only due to the bodies in देव etc. The differences in सुख, दुख etc. which are experienced by the Atman in the respective bodies is due to the उपाधि of those bodies and happens due to the differences in the धर्मभूतज्ञान-अवस्थाविशेष. Then how come we call an atman who has a body of देव as देव itself? This is because the atmans are inseparably associated (अपिथक्सिद्ध-सम्बन्ध) with those bodies. So, we are not able to see the soul as पृथक् from the body. It is seen so tightly coupled together that we cannot separate and see.
+
+That is why when we say मनुष्य it means an Atman who has a मनुष्यदेह. देव is an atman who has the body of a देव. So the differences are on the bodies and the experiences of सुख and दुख are due to variations of attributive consciousness (धर्मभूतज्ञान). ततो देवादीनि सर्वाणि भूतानि उद्दिश्य न शोचितुम् अर्हसि न केवलं भीष्मादीन् प्रति
+
+– So the atmans are all equal in their svarupa of being nitya etc and hence you should not have any grief in respect of any being, not only भीष्म and others. You are having grief about killing भीष्म, द्रोण and others, while the reality is that in respect of ANY being, you should not have grief.
+
+Bhashyakarar gives the sangati to this prakarana by mentioning भीष्मादीन्.
+
+Shloka 31
+
+अपिच Also, स्वधर्मम् अवेक्ष्य having well seen/known your kshatriya dharma विकम्पितुं नार्हसि you should not be scared. धर्म्यात् युद्धात् Other than the yuddha which is in line with धर्म, क्षत्रियस्य अन्यत् श्रेयः न विद्यते – there is no other thing which gives श्रेयस् to a kshatriya. हि – Is not this well known. अपि च इदं प्रारब्धं युद्धं प्राणिमारणम् अपि अग्निषोमीयादिवत् स्वधर्मम् अवेक्ष्य न विकम्पितुम् अर्हसि धर्म्यात् न्यायतः प्रवृत्तात् युद्धाद् अन्यत् न हि क्षत्रियस्य श्रेयो विद्यते । 'शौय शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम् । दानमीश्वरभावश्च क्षात्रं कम कर्म स्वभावजम्' ॥ (गीता 18।43) इति हि वक्ष्यते । अग्निषोमीयादि दिषु च न हिसा पशोः,
+
 </details>
 </details>
 
@@ -50,6 +76,20 @@ Therefore, all beings from gods to immovable beings, even though they possess di
 **उक्तेन स्वभावेने**ति पूर्वोक्त-सूक्ष्मत्वाच्छेद्यत्वादिनेत्य् अर्थः।  
 **नित्यानि चे**ति -- न तु नित्यत्वानित्यत्व-लक्षण-वैषम्यं शङ्कनीयम् इत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+The purpose of the Shastropadesha as told by Yamanucharya is,
+
+‘अस्थानस्नेहकारुण्य धर्माधर्मधियाऽकुलम् । पार्थं प्रपन्नमुद्दिश्य शास्त्रावतरणं कृतम् ॥‘ is to be remembered for सङ्गति here. Starting with sloka 11, अशोच्यानन्वशोचस्त्वं, till sloka 30, ‘देही नित्यमवध्योयम् देहे सर्वस्य भारत । तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि’ – the first part which is ‘अस्थानस्नेहकारुण्य’ of Arjuna was removed. Now from this sloka till sloka 34, ‘अकीᳺत चापि भूतानि कथयिष्यन्ति तेऽ याम् । संभावितस्य चाकीर्तिः मरणादतिरिच्यते’, the next part धर्माधर्मधियाकुलम् is addressed and Arjuna is taught what is dharma and what is adharma and those doubts he had are cleared by Lord Krishna.
+
+The वर्णाश्रमधर्मs are all told in 18th chapter – चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागशः etc. For each
+
+अपि च इदं प्रारब्धं युद्धं प्राणिमारणम् अपि अग्निषोमीयादिवत् स्वधर्मम् अवेक्ष्य न विकम्पितुम् अर्हसि – फ़्Here ‘इदं युद्धम्’ gives the meaning of ‘धर्म्याद्धि युद्धात्’ which is the remaining part of the vakya ‘स्वधर्मम्’. स्वधर्मः means स्वो धर्मः or स्वस्य धर्मः. The meaning of मूल, विकम्पितुम् is given by प्रारब्धम् – that which has started already and now there is no way Arjuna can get scared. If it had not started, maybe there was scope for argument etc but since the war has already started, now he cannot turn back.
+
+प्राणिमारणम् – this is the normal cause for thinking it is अधर्म. Causing injury to beings or killing beings is अधर्म and it is barred by shastra as ‘न हिस्यात् सर्वा भूतानि’. But that is overruled by विशेषशास्त्र which shown by Bhashya as ‘अज्नीषोमीयादिवत्’. When there is a विशेषविधि the सामान्यनिषेध gets overruled. So the dharmayuddha is स्वधर्म for a क्षत्रिय just as अग्नीषोमीय and others. Considering this, you should not fear that this will lead to
+
+</details>
 </details>
 
 देह-गतं तु वैषम्यम् अनित्यत्वं च।
@@ -68,6 +108,30 @@ The ineality and the perishableness pertain only to the bodies.
 सुखादि-वैषम्यं त्वात्म-गतम् अपि तत्तद्-देहौपाधिक-धर्म-भूत-ज्ञानावस्था-विशेष-तारतम्यात्मकम्।  
 चेतनानां देहादि-शब्दैर् व्यपदेशस् तु शरीरस्यापृथक्-सिद्धि-मात्र-निबन्धन इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+– If Arjuna is thinking that engaging in anything other than dharmayuddha is shreyas for a kshatriya, Krishna is dispelling such a doubt and telling that there is no better श्रेयस् for a क्षत्रिय than engaging in धर्मयुद्ध. धर्म्य means ‘धर्मादनपेतं धर्म्यम्’ a yuddha which is inline with dharma and started for justice – न्यायतः - Part of the kingdom is the rightful share of the Pandavas which is to be given to them but was denied by the Kauravas and hence it is justified. They are not doing any unjust or unlawful activity by engaging in this war. So this is धर्मयुद्ध for them. Also, if a क्षत्रिय tries to kill someone who is निरायुध or निवृत्त (turned back) or शरणागत (who has surrendered), then it is not proper. But here it is not the case. So this is dharmayuddha only.
+
+'शौय शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम् । दानमीश्वरभावश्च क्षात्रं कम कर्म स्वभावजम्' ॥ (गीता 18।43) इति हि वक्ष्यते
+
+–
+
+The meaning of mula shloka हि as told in धर्म्याद्धि is explained here. शौर्यं – युद्धे निर्भयप्रवेशसामर्थ्यं, तेजः - यरैरनभिभवनीयता, धृतिः - आरब्धे कर्मणि विᲩोपनिपातेऽपि तत्समापनसामर्थ्यं, दाक्ष्यं – सर्वक्रियानिर्वृत्तिसामर्थ्यं, युद्धे चाप्प्यपलायनम् – युद्धे चात्ममरणनिश्चयेऽपि अनिवर्तनम्, दानम् – आत्मीयस्य धनस्य परस्वत्वापादनपर्यन्तः त्यागः, ईश्वरभावः - स्वव्य तिरिक्त-सकलजन-नियमनसामर्थ्यम् – these are क्षत्रियस्य स्वभावजं कर्म.
+
+But there can be an objection here: It cannot be said that it is like
+
+अग्नीषोमीय and others as there also हिसा is present and अधर्म cannot be avoided. The निषेध of हिसा as told in ‘न हिस्यात् सर्वा भूतानि’ is not औपाधिक because there is general barring of हिसा and it is present in agnishomiya etc. is the objection. This is answered next.
+
+' (यजुर्वेद 4।6।9।43) इति हि श्रूयते – Adharma would ensure on account of doing हिसा. But in अग्नीषोमीय etc there is no हिसा itself which can lead to अधर्म. This is told as निहीनतर…’. The लक्षण for हिसा is - any ापार which results in अनर्थ. That is the definition of हिसा. But here, the opposite is told in the
+
+shruti. Shruti says ‘न वा उ वे..’ ‘You will not die not get injured. You will only reach the devas by auspicious paths. Where only those who have done good deeds go and those who have done bad deeds do not go.
+
+Let God Savitaa take you there’. So what is told in अग्नीषोमीय etc is not हिसा. But still there can be an objection. Let it be so, but how can one say that in yuddha killing or causing injury is not himsaa and so adharma? In the shruti ‘अहिसन् सर्वभूतानि अन्यत्र तीर्थेभ्यः’ (छा.) also it is barred in acts other than अग्नीषोमीय and such yagas and not in yuddha. For this, the answer is:
+
+– This is dharmayuddha and in such dharmayuddha, it is told that those who die get more auspicious bodies and that is what is told in ‘वासांसि जीर्णानि…’ etc.
+
+</details>
 </details>
 
 ततो देवादीनि सर्वाणि भूतान्य् उद्दिश्य **न शोचितुम् अर्हसि**, न केवलं भीष्मादीन् प्रति।
@@ -84,6 +148,14 @@ Therefore, it is not fit for you to feel grief for any of the beings beginning f
 प्रकृत-सङ्गति-ज्ञापनाय "**सर्वाणि**" इत्य् अस्य व्यवच्छेद्यम् आह -- **न केवलं भीष्मादीन् प्रती**ति।  
 एवम् "**अशोच्यान् अन्वशोचस् त्वम्**" \[2।11\] इत्यादिना "**न त्वं शोचितुम् अर्हसि**"
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+So, just like in case of one who is having some disease, the treatment which may involve injuries would only do good and hence is done to protect one, even in अग्नीषोमीय etc it is done for good only. So, it does not mean that whatever leads to दुःख is हिसा because then even protective acts which involve दुःख due to pain etc would become हिसा but it is not so. It is also not mere प्राणवियोग or killing – because even acts such as robbing one of everything or subjecting one to punishments etc are also called हिसा only. So, the definition of हिसा is ‘अनर्थपर्यवसितः तादात्विकदुःखजनकोापारः’. So the objection raised for the shruti statement that ‘अन्यत्र तीर्थेभ्यः’ is by those who are not aware of the purushartha that is told by shruti that the yajna pashu will get.
+
+So there also there is no हिसा at all because Manu smruti says ‘तस्मात् यज्ञे वधो अवधः’. In the same if someone says the killing in a धर्मयुद्ध is हिसा that means they do not have तत्त्वज्ञान because even in a dharmayuddha killing is considered as अवध only.
+
+</details>
 </details>
 </details>
 
@@ -94,465 +166,6 @@ Therefore, it is not fit for you to feel grief for any of the beings beginning f
 The embodied (or the dweller in the body—ātmā)—whichever be the bodies tenanted, those of devās (gods) or others—remains eternal and invulnerable even though the bodies be slaughtered. Hence whatever diversity may be presented in the forms of bodies assumed by devas and down to the immovable (minerals &c.) creation, equality prevails as regards the essential ātmā-nature abiding there-in, and such ātmās are all eternal, whereas the bodily variety is transient.[^gov_2_30_1] While thou hast thus no ground to be regretful as regards devas and all beings, that it is so as regards Bhīshma &c, goes without saying.
 
 [^gov_2_30_1]: ‘Man’s nature—by which is meant the soul—is thus divine not corrupt, according to the Christian conception’ (Annie Besant’s Theosophy and Christianity).
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P14]] Sloka 30
-
-देही  
-नित्यमवध्योऽयं  
-देहे  
-सर्वस्य  
-भारत  
-।  
-तस्मात्  
-सर्वाणि  
-भूतानि  
-न त्वं  
-शोचितुमर्हसि  
-॥ 30 ॥  
-भारत Hey Arjuna, सर्वस्य देहे वध्यमाने Even if everyone’s body is killed, अयं देही  
-this Atman नित्यम् अवध्य: is never killed. तस्मात् त्वं सर्वाणि भूतानि शोचितुं न अर्हसि –  
-
-So you should not grieve on account of all the beings.
-
-सर्वस्य  
-देवादिदेहिनो  
-देहे  
-वध्यमाने  
-अपि  
-अयं  
-देही  
-नित्यम्  
-अवध्य  
-इति  
-मन्तव्य  
-ः  
-। तस्मात्  
-सर्वाणि  
-देवादिस्थावरान्तानि  
-भूतानि  
-विषमाकाराणि  
-अपि  
-उक्तेन  
-स्वभावेनस्  
-वभावेनस्  
-वभावेन स्वरूपतःस्  
-वरूपतःस्  
-वरूपतः समानानि  
-नित्यानि  
-च । देहगतं  
-तुतुतुतु वैषम्यम्  
-अनित्यत्वं  
-च । ततो  
-देवादीनि  
-सर्वाणि  
-भूतानि  
-उद्दिश्य  
-न शोचितुम्  
-अर्हसि  
-न केवलं  
-भीष्मादीन्  
-प्रति  
-।  
-सर्वस्य  
-देवादिदेहिनो  
-– In all the beings starting from देवाs and ending with स्थावर  
-(देव, मनुष्य, जङ्गम, स्थावर) there are so many differences (वैषम्य) in their  
-
-respective bodies, qualities, place, time, some are impossible to differentiate, some are possible to differentiate etc that in the same
-
-way even in the aspect of देहि (atman) the differences in the aspects of  
-सुखित्व and दुखित्व etc are seen. And the words देव, मनुष्य etc are also  
-
-Page 14 of 57
-
-[[P15]] indicative of ‘देवत्वादिविशिष्ट आत्मपर्यन्ता:’, that is they mean an atman who has  
-a body of the class of देव etc. So, in the same way, doubts about  
-differences in the aspects of नित्यत्व and अनित्यत्व etc. are also possible  
-to get – if such a doubt comes, that is eliminated here by ‘देही  
-नित्यमवध्योऽयं देहे सर्वस्य भारत’.  
-देहे  
-वध्यमाने  
-अपि  
-अयं  
-देही  
-नित्यम्  
-अवध्य  
-इति  
-मन्तव्य  
-ः  
-– वध्यमाने should be understood as ‘हन्यमाने  
-शरीरे’ – when the bodies are getting separated or destroyed.  
-तस्मात्  
-सर्वाणि  
-देवादिस्थावरान्तानि  
-भूतानि  
-विषमाकाराणि  
-अपि  
-– The word भूत is क्षेत्रज्ञपर्यन्त –  
-meaning includes the self in a body. सर्वाणि – indicates the variations  
-in their forms – विषमाकाराणि – due to the differences in the class such  
-as देव, मनुष्य etc, the differences in सुख, दुख etc.  
-उक्तेन  
-स्वभावेनस्  
-वभावेनस्  
-वभावेन स्वरूपतःस्  
-वरूपतःस्  
-वरूपतः समानानि  
-नित्यानि  
-च – The स्वभाव told already such as सूक्ष्मत्व,  
-अच्छेद्यत्व etc. The atmans are all equal in their स्वरूप in the aspects of  
-नित्यत्व etc. So there should be no doubt about atmans having differences  
-of नित्यत्व, अनित्यत्व etc. Just because they are found in different bodies  
-such as देव, मनुष्य and are having varying सुख, दुख etc.  
-देहगतं  
-तुतुतुतु वैषम्यम्  
-अनित्यत्वं  
-च – The differences are all only due to the bodies in  
-देव etc. The differences in सुख, दुख etc. which are experienced by the  
-Atman in the respective bodies is due to the उपाधि of those bodies and  
-happens due to the differences in the धर्मभूतज्ञान-अवस्थाविशेष. Then how come  
-we call an atman who has a body of देव as देव itself ? This is because  
-the atmans are inseparably associated (अपिथक्सिद्ध-सम्बन्ध) with those  
-bodies. So, we are not able to see the soul as पृथक् from the body. It  
-
-is seen so tightly coupled together that we cannot separate and see.
-
-That is why when we say मनुष्य it means an Atman who has a मनुष्यदेह. देव is  
-an atman who has the body of a देव. So the differences are on the bodies  
-and the experiences of सुख and दुख are due to variations of attributive  
-consciousness (धर्मभूतज्ञान).  
-ततो  
-देवादीनि  
-सर्वाणि  
-भूतानि  
-उद्दिश्य  
-न शोचितुम्  
-अर्हसि  
-न केवलं  
-भीष्मादीन्  
-प्रति  
-
-– So the atmans are all equal in their svarupa of being nitya etc and hence you should not
-
-have any grief in respect of any being, not only भीष्म and others. You  
-are having grief about killing भीष्म, द्रोण and others, while the reality  
-
-is that in respect of ANY being, you should not have grief.
-
-Bhashyakarar gives the sangati to this prakarana by mentioning भीष्मादीन्.  
-
-Page 15 of 57 [[P16]] Shloka 31
-
-वधर्ममपिस्  
-वधर्ममपि चावेक्ष्य  
-न विकम्पितुमर्हसि  
-।  
-धर्म्याद्धि  
-युद्धात्  
-श्रेयोऽन्यत्  
-क्षत्रियस्य  
-न विद्यते  
-॥ 31 ॥  
-अपिच Also, स्वधर्मम् अवेक्ष्य having well seen/known your kshatriya dharma  
-विकम्पितुं नार्हसि you should not be scared. धर्म्यात् युद्धात् Other than the yuddha  
-which is in line with धर्म, क्षत्रियस्य अन्यत् श्रेय: न विद्यते – there is no other  
-thing which gives श्रेयस् to a kshatriya. हि – Is not this well known.  
-अपि  
-च इदं  
-प्रारब्धं  
-युद्धं  
-प्राणिमारणम्  
-अपि  
-अग्निषोमीयादिवत्  
-स्वधर्मम्स्  
-वधर्मम्स्  
-वधर्मम् अवेक्ष्य  
-न विकम्पितुम्  
-अर्हसि  
-धर्म्यात्  
-न्यायतः  
-प्रवृत्तात्  
-युद्धाद्  
-अन्यत्  
-न हि  
-क्षत्रियस्य  
-श्रेयो  
-विद्यते  
-। 'शौय  
-शौर्यं  
-तेजो  
-धृतिर्दाक्ष्यं  
-युद्धे  
-चाप्यपलायनम्  
-। दानमीश्वरभावश्च  
-क्षात्रं  
-कम  
-कर्म  
-स्वभावजम्स्  
-वभावजम्स्  
-वभावजम्' ।।।।।।।। (गीता  
-18।43) इति  
-हि  
-वक्ष्यते  
-। अग्निषोमीया  
-अग्निषोमीयादि  
-दि  
-दिषुषुषुषु च न हिसा  
-पशो  
-
-:,
-
-निहीनतरच्छागादिदेहपरित्यागपूर्वककल्याणदेह  
--स्वर्गादिप्रापकत्वश्रुतेःस्  
-वर्गादिप्रापकत्वश्रुतेःस्  
-वर्गादिप्रापकत्वश्रुतेः संज्ञपनस्य  
-। 'न वा  
-उ वेतन्म्रियसे  
-न रिष्यसि  
-देवाँ  
-इदेषि  
-पथिभिः  
-सुगेभिः  
-। यत्रयत्रयत्रयत्र यन्ति  
-सुकृतो  
-नापि  
-दुष्कृतस्तत्र  
-त्वा  
-देवः  
-सविता  
-दधातु  
-' (यजुर्वेद  
-4।6।9।43) इति  
-हि  
-श्रूयते  
-। इह  
-च युद्धे  
-मृतानां  
-कल्याणतरदेहादिप्राप्तिः  
-उक्ता  
-'वासांसि  
-जीर्णानि  
-' (गीता  
-2।22) इत्यादिना  
-। अतः  
-चिकित्सककर्म  
-आतुरस्य  
-इव  
-अस्य  
-रक्षणम्  
-एव  
-अग्निषोमीयादिषु  
-संज्ञपनम्  
-।।।।।।।। 31 ।।।।।।।।  
-
-The purpose of the Shastropadesha as told by Yamanucharya is,
-
-‘अस्थानस्नेहकारुण्य धर्माधर्मधियाऽकुलम् । पार्थं प्रपन्नमुद्दिश्य शास्त्रावतरणं कृतम् ॥‘ is to be  
-remembered for सङ्गति here. Starting with sloka 11, अशोच्यानन्वशोचस्त्वं, till  
-sloka 30, ‘देही नित्यमवध्योयम् देहे सर्वस्य भारत । तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि’ –  
-the first part which is ‘अस्थानस्नेहकारुण्य’ of Arjuna was removed. Now from  
-this sloka till sloka 34, ‘अकीᳺत चापि भूतानि कथयिष्यन्ति तेऽ  
-याम् । संभावितस्य  
-चाकीर्ति: मरणादतिरिच्यते’, the next part धर्माधर्मधियाकुलम् is addressed and Arjuna  
-
-is taught what is dharma and what is adharma and those doubts he had are cleared by Lord Krishna.
-
-The वर्णाश्रमधर्मs are all told in 18th chapter – चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागश:  
-
-etc. For each
-
-अपि  
-च इदं  
-प्रारब्धं  
-युद्धं  
-प्राणिमारणम्  
-अपि  
-अग्निषोमीयादिवत्  
-स्वधर्मम्स्  
-वधर्मम्स्  
-वधर्मम् अवेक्ष्य  
-न विकम्पितुम्  
-अर्हसि  
-– फ़्Here ‘इदं  
-युद्धम्’ gives the meaning of ‘धर्म्याद्धि युद्धात्’ which is the remaining part of  
-the vakya ‘स्वधर्मम्’. स्वधर्म: means स्वो धर्म: or स्वस्य धर्म:. The meaning of मूल ,  
-विकम्पितुम् is given by प्रारब्धम् – that which has started already and now  
-
-there is no way Arjuna can get scared. If it had not started, maybe there was scope for argument etc but since the war has already started, now he cannot turn back.
-
-Page 16 of 57
-
-[[P17]] प्राणिमारणम् – this is the normal cause for thinking it is अधर्म. Causing  
-injury to beings or killing beings is अधर्म and it is barred by shastra  
-as ‘न हिस्यात् सर्वा भूतानि’. But that is overruled by विशेषशास्त्र which shown by  
-Bhashya as ‘अज्नीषोमीयादिवत्’. When there is a विशेषविधि the सामान्यनिषेध gets  
-overruled. So the dharmayuddha is स्वधर्म for a क्षत्रिय just as अग्नीषोमीय and  
-
-others. Considering this, you should not fear that this will lead to
-
-अधर्माचरण.  
-धर्म्यात्  
-न्यायतः  
-प्रवृत्तात्  
-युद्धाद्  
-अन्यत्  
-न हि  
-क्षत्रियस्य  
-श्रेयो  
-विद्यते  
-
-– If Arjuna is thinking that engaging in anything other than dharmayuddha is shreyas for a kshatriya, Krishna is dispelling such a doubt and telling that there
-
-is no better श्रेयस् for a क्षत्रिय than engaging in धर्मयुद्ध. धर्म्य means ‘धर्मादनपेतं  
-धर्म्यम्’ a yuddha which is inline with dharma and started for justice –  
-न्यायत: - Part of the kingdom is the rightful share of the Pandavas  
-
-which is to be given to them but was denied by the Kauravas and hence it is justified. They are not doing any unjust or unlawful activity by
-
-engaging in this war. So this is धर्मयुद्ध for them. Also, if a क्षत्रिय tries  
-to kill someone who is निरायुध or निवृत्त (turned back) or शरणागत (who has  
-
-surrendered), then it is not proper. But here it is not the case. So this is dharmayuddha only.
-
-'शौय  
-शौर्यं  
-तेजो  
-धृतिर्दाक्ष्यं  
-युद्धे  
-चाप्यपलायनम्  
-। दानमीश्वरभावश्च  
-क्षात्रं  
-कम  
-कर्म  
-स्वभावजम्स्  
-वभावजम्स्  
-वभावजम्' ।।।।।।।। (गीता  
-18।43) इति  
-हि  
-वक्ष्यते  
-
-–
-
-The meaning of mula shloka हि as told in धर्म्याद्धि is explained here.  
-शौर्यं – युद्धे निर्भयप्रवेशसामर्थ्यं, तेज: - यरैरनभिभवनीयता, धृति: - आरब्धे कर्मणि विᲩोपनिपातेऽपि  
-तत्समापनसामर्थ्यं, दाक्ष्यं – सर्वक्रियानिर्वृत्तिसामर्थ्यं, युद्धे चाप्प्यपलायनम् – युद्धे चात्ममरणनिश्च  
-येऽपि  
-अनिवर्तनम्, दानम् – आत्मीयस्य धनस्य परस्वत्वापादनपर्यन्त: त्याग:, ईश्वरभाव: - स्वव्य  
-तिरिक्त-  
-सकलजन-नियमनसामर्थ्यम् – these are क्षत्रियस्य स्वभावजं कर्म.  
-
-But there can be an objection here: It cannot be said that it is like
-
-अग्नीषोमीय and others as there also हिसा is present and अधर्म cannot be  
-avoided. The निषेध of हिसा as told in ‘न हिस्यात् सर्वा भूतानि’ is not औपाधिक  
-because there is general barring of हिसा and it is present in  
-
-agnishomiya etc. is the objection. This is answered next.
-
-अग्निषोमीया  
-अग्निषोमीयादि  
-दि  
-दिषुषुषुषु च न हिसा  
-पशो  
-:, निहीनतरच्छागादिदेहपरित्यागपूर्वककल्याणदेह  
--स्वर्गादिप्रापकत्वश्रुतेःस्  
-वर्गादिप्रापकत्वश्रुतेःस्  
-वर्गादिप्रापकत्वश्रुतेः संज्ञपनस्य  
-।  
-'न वा  
-उ वेतन्म्रियसे  
-न रिष्यसि  
-देवाँ  
-इदेषि  
-पथिभिः  
-सुगेभिः  
-। यत्रयत्रयत्रयत्र यन्ति  
-सुकृतो  
-नापि  
-दुष्कृतस्तत्र  
-त्वा  
-देवः  
-सविता  
-दधातु  
-
-'
-
-(यजुर्वेद  
-4।6।9।43) इति  
-हि  
-श्रूयते  
-– Adharma would ensure on account of doing हिसा. But  
-in अग्नीषोमीय etc there is no हिसा itself which can lead to अधर्म. This is  
-told as निहीनतर…’. The लक्षण for हिसा is - any  
-ापार which results in अनर्थ.  
-That is the definition of हिसा. But here, the opposite is told in the  
-
-Page 17 of 57
-
-[[P18]] shruti. Shruti says ‘न वा उ वे..’ ‘You will not die not get injured. You  
-
-will only reach the devas by auspicious paths. Where only those who have done good deeds go and those who have done bad deeds do not go.
-
-Let God Savitaa take you there’. So what is told in अग्नीषोमीय etc is not  
-हिसा. But still there can be an objection. Let it be so, but how can  
-
-one say that in yuddha killing or causing injury is not himsaa and so
-
-adharma? In the shruti ‘अहिसन् सर्वभूतानि अन्यत्र तीर्थेभ्य:’ (छा.) also it is  
-barred in acts other than अग्नीषोमीय and such yagas and not in yuddha. For  
-
-this, the answer is:
-
-इह  
-च युद्धे  
-मृतानां  
-कल्याणतरदेहादिप्राप्तिः  
-उक्ता  
-'वासांसि  
-जीर्णानि  
-' (गीता  
-2।22) इत्यादिना  
-
-– This is dharmayuddha and in such dharmayuddha, it is told that those who die
-
-get more auspicious bodies and that is what is told in ‘वासांसि जीर्णानि…’  
-
-etc.
-
-अतः  
-चिकित्सककर्म  
-आतुरस्य  
-इव  
-अस्य  
-रक्षणम्  
-एव  
-अग्निषोमीयादिषु  
-संज्ञपनम्  
-।।।।।।।। 31 ।।।।।।।।  
-
-So, just like in case of one who is having some disease, the treatment which may involve injuries would only do good and hence is done to
-
-protect one, even in अग्नीषोमीय etc it is done for good only. So, it does  
-not mean that whatever leads to दु:ख is हिसा because then even  
-protective acts which involve दु:ख due to pain etc would become हिसा but  
-it is not so. It is also not mere प्राणवियोग or killing – because even  
-
-acts such as robbing one of everything or subjecting one to
-
-punishments etc are also called हिसा only. So, the definition of हिसा is  
-‘अनर्थपर्यवसित: तादात्विकदु:खजनको  
-ापार:’. So the objection raised for the  
-shruti statement that ‘अन्यत्र तीर्थेभ्य:’ is by those who are not aware of  
-
-the purushartha that is told by shruti that the yajna pashu will get.
-
-So there also there is no हिसा at all because Manu smruti says ‘तस्मात् यज्ञे  
-वधो अवध:’. In the same if someone says the killing in a धर्मयुद्ध is हिसा  
-that means they do not have तत्त्वज्ञान because even in a dharmayuddha  
-killing is considered as अवध only.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -13,6 +13,12 @@ title = "27 यज्ञे तपसि"
 ॥17.27॥ एवं सच्छब्दस्य व्युत्पत्ति-प्रकारं प्रयोगं चोदाहृत्य  
 तदुपजीवनेनानन्तरं लिलक्षयिषिते ब्राह्मणादि-त्रिके तत्-प्रयोगोपपत्तिर् उपसंह्रियत इत्य् अभिप्रायेणाऽऽह -- **अत** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यज्ञे तपसि दाने च स्थितिः Means being rooted in Yajna, Daana and Tapas, or the anushthaana of Yajna, Daana and Tapas by traivarnikas ‘सत्’ इति उच्यते is said to be SAT. कर्म च Even the karmas performed by them तदर्थीयं and the portions of Veda useful to those karmas सत् इत्येव अभिधीयते are called by the word Sat only.
+
+</details>
 </details>
 
 अतो वैदिकानां त्रैवर्णिकानां **यज्ञे तपसि दाने च स्थितिः** कल्याणतया **सद् इत्य् उच्यते।**
@@ -30,6 +36,12 @@ Therefore, devotion of persons of the first three stations who follow the Vedas 
 अध्यायान्तेष्व् "ओं तत् सत्" इति पाठात् स्थिति-शब्दो ऽत्रान्त-पर इति व्याख्यान्तरं  
 प्रकृतोपयुक्त-प्रसिद्धतमार्थे सम्भवत्य् अयुक्तम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अतो वैदिकानां त्रैवर्णिकानांत्रै वर्णिकानां यज्ञे तपसि दाने च स्थितिः कल्याणतया सत् इति उच्यते – So the anushthaana in Yajna, Tapas and Daana which are told in the Vedas and are related to Traivarnikas is said to be ‘Sat’ because it leads to auspicious fruits.
+
+</details>
 </details>
 
 **कर्म च तदर्थीयं** त्रैवर्णिकार्थीयं यज्ञ-दानादिकं **सद् इत्य् एवाभिधीयते।**
@@ -46,6 +58,22 @@ Therefore, devotion of persons of the first three stations who follow the Vedas 
 प्रक्रान्ते यज्ञादाव् एव तदुक्तिर् इहोपपन्नेत्य् अभिप्रायेणाऽऽह -- **यज्ञ-दानादिकम्** इति।  
 **तदर्थीयम्** इति सामान्य-सङ्ग्रहावलम्बिना आदि-शब्देनाध्ययनादि-ग्रहणाद्  
 वेदानाम् अपि सच्छब्दान्वयो ऽत्र प्रदर्शित एव।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+कर्म च तदर्थीयं - त्रैवर्णिकार्थीयंत्रै वर्णिकार्थीयं यज्ञदानादिकम् सत् इति एव अभिधीयते – Means the karms such as Yajna, daana etc which are meant for traivarnikas are also said to be Sat only.
+
+तस्मात् वेदाः, वैदिकानि कर्माणि, ब्राह्मणशब्दनिर्दिष्टाः त्रैवर्णिकाःत्रै वर्णिकाः च, 'ॐ तत् सत्' इति शब्दान्वयरूपलक्षणेन
+
+– Hence because the Vedas, Vaidika karma Hence because the Vedas, Vaidika karmas and traivarnikas denoted by the word Braahmana s and traivarnikas denoted by the word Braahmana here are defined as being related to the three words Om, Tat and Sat,
+
+अवेदेभ्यः च अवैदिकेभ्यः च व्यावृत्ता वेदितव्याः वेदितव्य
+
+– They should be distinguished as different from guished as different from anything other than Veda and also karmas which are avaidika. s which are avaidika.
+
+After telling about the way the word ‘sat’ is derived and also its use, the fact that it is reasonable to be used in the three namely Yajna, Veda and Braahmana. Those who perform these karmas and those karmas themselves and the related portions of Vedas are all addressed as Sat is the bhaava.
+
 </details>
 </details>
 
@@ -73,6 +101,12 @@ So the Vedas, Vedic acts and the three stations, expressed by the term 'brahmana
 इति; एतद् एवं विवक्षितम् इत्य् अत्र न कश्चिद् धेतुः, न चोपयोगः;  
 लक्षणत्वाभिधानं त्व् अनुष्ठानोक्तम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यज्ञे तपसि दाने च स्थितिः - The meaning of sthiti is explained by Swamy Deshikan as स्थितिशब्देन स् थातॄणां स्थापकानां च वेदानां सच्छब्दार्थान्वयोऽर्थादुच्यते. By the word sthiti, those who are established in these and the Vedas which help one perform those karmas are meant. The purpose of telling this here is for the purpose of anushthaana.
+
+</details>
 </details>
 </details>
 
@@ -85,182 +119,6 @@ Hence the settlement of the three Vaidika Castes in Yajña, Tapas and Gifts, (be
 [^gov_17_27_1]: Vish: Sah: Nāma: (Mahā-bhā: Anu: Parva, 149 92)
 
 Hence the relation to (1) Vedas, (2) Vaidika works and (3) The Three Castes implied by the word Brāhmaṇa, of the symbols OM, TAT, and SAT, is denotative of how these differ from what are non-Vedas, and from such as are not Vaidikas.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P45]] Sloka 17.27 Page 45 of 48
-
-[[P46]] यज्ञे  
-यज्ञे तपसि  
-तपसि  
-तपसि दाने  
-दाने  
-दाने च स्थितिः  
-स्थितिः  
-स्थितिः सदिति  
-सदिति  
-सदिति चोच्यते  
-चोच्यते  
-चोच्यते ।  
-कर्म  
-कर्म चैव  
-चैव  
-चैव तदर्थीयं  
-तदर्थीयं  
-तदर्थीयं सदित्येवाभिधीयते  
-सदित्येवाभिधीयते  
-सदित्येवाभिधीयते ।।।।।।।। 27 ॥  
-यज्ञे तपसि दाने च स्थिति: Means being rooted in Yajna, Daana and Tapas, or the anushthaana of  
-Yajna, Daana and Tapas by traivarnikas ‘सत्’ इति उच्यते is said to be SAT. कर्म च Even the karmas  
-performed by them तदर्थीयं and the portions of Veda useful to those karmas सत् इत्येव अभिधीयते are  
-
-called by the word Sat only.
-
-अतो  
-अतो वैदिकानां  
-वैदिकानां  
-वैदिकानां त्रैवर्णिकानांत्रै  
-वर्णिकानांत्रै  
-वर्णिकानां यज्ञे  
-यज्ञे  
-यज्ञे तपसि  
-तपसि  
-तपसि दाने  
-दाने  
-दाने च स्थितिः  
-स्थितिः  
-स्थितिः कल्याणतया  
-कल्याणतया  
-कल्याणतया सत्त्त्त् इति  
-इति  
-इति उच्यते  
-उच्यते  
-उच्यते । कर्म  
-कर्म  
-कर्म च तदर्थीयं  
-तदर्थीयं  
-तदर्थीयं - त्रैवर्णिकार्थीयंत्रै  
-वर्णिकार्थीयंत्रै  
-वर्णिकार्थीयं  
-यज्ञदानादिकम्  
-यज्ञदानादिकम् सत्त्त्त् इति  
-इति  
-इति एव  
-एव  
-एव अभिधीयते  
-अभिधीयते  
-अभिधीयते । तस्मात्  
-तस्मात्  
-तस्मात् वेदा  
-वेदा  
-:, वैदिकानि  
-वैदिकानि  
-वैदिकानि कर्माणि  
-कर्माणि  
-, ब्राह्मणशब्दनिर्दिष्टाःब्र  
-ाह्मणशब्दनिर्दिष्टाःब्र  
-ाह्मणशब्दनिर्दिष्टाः त्रैवर्णिकाःत्रै  
-वर्णिकाःत्रै  
-वर्णिकाः च, 'ॐ  
-तत्  
-तत् सत्  
-सत्  
-सत्' ' ' ' इति  
-इति  
-इति शब्दान्वयरूपलक्षणेन  
-शब्दान्वयरूपलक्षणेन  
-शब्दान्वयरूपलक्षणेन अवेदेभ्यः  
-अवेदेभ्यः  
-अवेदेभ्यः अवैदिकेभ्यः  
-अवैदिकेभ्यः  
-अवैदिकेभ्यः च व्य  
-ावृत्ताव्य  
-ावृत्ता वेदितव्य  
-ाः  
-वेदितव्य  
-ाः ।  
-अतो  
-अतो वैदिकानां  
-वैदिकानां  
-वैदिकानां त्रैवर्णिकानांत्रै  
-वर्णिकानांत्रै  
-वर्णिकानां यज्ञे  
-यज्ञे  
-यज्ञे तपसि  
-तपसि  
-तपसि दाने  
-दाने  
-दाने च स्थितिः  
-स्थितिः  
-स्थितिः कल्या  
-कल्या  
-कल्याणतया  
-णतया  
-णतया सत्त्त्त् इति  
-इति  
-इति उच्यते  
-उच्यते  
-उच्यते – So the anushthaana in  
-
-So the anushthaana in Yajna, Tapas and Daana which are told in the Vedas and are related to Traivarnikas is said to be ‘Sat’ because it leads to auspicious fruits.
-
-कर्म  
-कर्म च तदर्थीयं  
-तदर्थीयं  
-तदर्थीयं - त्रैवर्णिकार्थीयंत्रै  
-वर्णिकार्थीयंत्रै  
-वर्णिकार्थीयं यज्ञदानादिकम्  
-यज्ञदानादिकम्  
-यज्ञदानादिकम् सत्त्त्त् इति  
-इति  
-इति एव  
-एव  
-एव अभिधीयते  
-अभिधीयते  
-अभिधीयते – Means the karms such as Yajna,  
-
-Means the karms such as Yajna, daana etc which are meant for traivarnikas are also said to be Sat only.
-
-तस्मात्  
-तस्मात् वेदा  
-वेदा  
-:, वैदिकानि  
-वैदिकानि  
-वैदिकानि कर्माणि  
-कर्माणि  
-, ब्राह्मणशब्दनिर्दिष्टाःब्र  
-ाह्मणशब्दनिर्दिष्टाःब्र  
-ाह्मणशब्दनिर्दिष्टाः त्रैवर्णिकाःत्रै  
-वर्णिकाःत्रै  
-वर्णिकाः च, 'ॐ तत्  
-तत्  
-तत् सत्  
-सत्  
-सत्' ' ' ' इति  
-इति  
-इति शब्दान्वयरूपलक्षणेन  
-शब्दान्वयरूपलक्षणेन  
-
-– Hence because the Vedas, Vaidika karma Hence because the Vedas, Vaidika karmas and traivarnikas denoted by the word Braahmana s and traivarnikas denoted by the word Braahmana here are defined as being related to the three words Om, Tat and Sat,
-
-अवेदेभ्यः  
-अवेदेभ्यः च अवैदिकेभ्यः  
-अवैदिकेभ्यः  
-अवैदिकेभ्यः च व्य  
-ावृत्ताव्य  
-ावृत्ता वेदितव्य  
-ाः  
-वेदितव्य  
-
-– They should be distin They should be distinguished as different from guished as different from anything other than Veda and also karma anything other than Veda and also karmas which are avaidika. s which are avaidika.
-
-After telling about the way the word ‘sat’ is derived and also its use, the fact that it is reasonable to be used in the three namely Yajna, Veda and Braahmana. Those who perform these karmas and those karmas themselves and the related portions of Vedas are all addressed as Sat is the bhaava.
-
-यज्ञे तपसि दाने च स्थिति: - The meaning of sthiti is explained by Swamy Deshikan as स्थितिशब्देन स्  
-थातॄणां स्थापकानां च वेदानां सच्छब्दार्थान्वयोऽर्थादुच्यते. By the word sthiti, those who are established in  
-
-these and the Vedas which help one perform those karmas are meant. The purpose of telling this here is for the purpose of anushthaana. Page 46 of 48
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

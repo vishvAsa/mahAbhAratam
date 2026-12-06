@@ -41,6 +41,36 @@ Whatever end of human endeavour is attained by mere austerity, by knowledge of d
 तपश्-शब्दार्थात् कर्म-शब्दार्थस्य वैषम्यं दर्शयितुम् **अश्वमेधाद्युपादानम्**।  
 तपः-प्रभृतीनां योगस्य च फल-द्वारा तारतम्यम् इह विवक्षितम् इति दर्शयितुं **पुरुषार्थाभिधानम्**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अतिशयितपुरुषार्थनिष्ठतया योगिनः सर्वस्माद् आधिक्यम् आह-A yogi who is steadfast in attaining अतिशयितपुरुषार्थ - superior benefit – he is superior to everyone else is told here.
+
+तपस्विभ्यः Compared to ascetics involved in penance desiring some benefits योगी अधिकः a Yogi who is contemplating on the Self is superior. ज्ञानिभ्योऽपि Compared to those acquiring knowledge other than the knowledge of the Self अधिकः मतः a Yogi is superior in my opinion. कर्मिभ्यश्च
+
+Compared to those performing karmas for attaining Svarga and such benefits, योगी अधिकः a Yogi is superioi. तस्मात् अर्जुन So, Arjuna योगी भव become a meditator on the Self. केवलतपोभिः यः पुरुषार्थः साध्यते – Whatever benefit is attained by mere penance, nefit is attained by mere penance,
+
+आत्मव्य तिरिक्तैः ज्ञानैः च यः – whatever benefit is attained by knowledge which is other than the knowledge of the Self,
+
+यः च केवलैः अश्वमेधादिभिः कर्मभिः – Whatever benefit is attained by mere karmas or rituals such as
+
+अश्वमेधयाग and others,
+
+तेभ्यः सर्वेभ्यः अधिकपुरुषार्थसाधनत्वात् योगस्य – Yoga being the means to attain the benefit which is superior to all those benefits or पुरुषार्थs, s,
+
+तपस्विभ्यः ज्ञानिभ्यः कर्मिभ्यश्च अधिको योगी – a Yogi is superior to ascetics, knowl a Yogi is superior to ascetics, knowledgeable ones and edgeable ones and those dedicated to karmas.
+
+तस्माद् योगी भव अर्जुन – For that reason, Arjuna, become a Yogi.
+
+This kind of greatness told so far which is present in Yoga is not there in anything else such as penance and others. So a Yogi is superior to an ascetic and others as told and is praised immensely here. By this, the teaching of जीवात्मयोग meditation on the nature of the Self is concluded.
+
+केवलतपोभिः यः पुरुषार्थः साध्यते – The word केवल is added to the terms तपस्विभ्यः, ज्ञानिभ्यः and कर्मिभ्यः found in mula sloka in order to distinguish and differenctiate a Yogi from others. Mere penance means that which is taken up with desire in some fruits – example Dhruva who did तपस् to attain kingdom.
+
+आत्मव्य तिरिक्तैः ज्ञानैः च यः – The knowledge of the Self is very much an integral part of Karmayoga and so the meaning of ज्ञानिभ्यः which is not qualified in mula sloka is commented as all knowledge other the knowledge of the Self. There are different Yoga shastras where the knowledge about other gods such as Sun, Moon and others is taught. There is knowledge about senses and other material aspects and so on. A yogi is superior to all of them since none of them is about the Self which is superior knowledge.
+
+यः च केवलैः अश्वमेधादिभिः कर्मभिः – The meaning of कर्म in sloka is different from तपस् and that is shown as अश्वमेधादिभिः कर्मभिः. तेभ्यः सर्वेभ्यः अधिकपुरुषार्थसाधनत्वात् योगस्य - Even the fruits attained from austerities is meager compared to the आत्मज्ञान which is attained by Yoga taught here and that is indicated as अधिकपुरुषार्थसाधनत्वात्. तपस्विभ्यः ज्ञानिभ्यः कर्मिभ्यश्च अधिको योगी; तस्माद् योगी भव अर्जुन – Krishna is instructing Arjuna to become a Yogi for that reason only.
+
+</details>
 </details>
 
 तद् एवं पर-विद्याङ्ग-भूतं प्रजापति-वाक्योदितं प्रत्यग्-आत्म-दर्शनम् उक्तम्।  
@@ -72,161 +102,6 @@ Thou, Arjuna!, become, therefore, this (kind of) yogī.
 So far, thus, the subject relating to (or how to acquire) ātma-intuition (or ātma-knowledge) as preliminary to the Higher knowledge (Para-vidyā = God-intuition, or God-wisdom or Theosophy) propounded by Prajāpati in the (Upanishad) passages, (Chh: Up. VIII-7, et seq:)[^gov_6_46_3], has been discoursed upon. This verse is a eulogy on this Higher Theosophy.
 
 [^gov_6_46_3]: The reader is referred to Rāmānuja's Proem to Lec: III and the Table of Vidyās appended at end of Lec: III.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P70]] Sloka 46
-
-अतिशयितपुरु  
-अतिशयितपुरुषार्थनिष्ठतया  
-षार्थनिष्ठतया  
-षार्थनिष्ठतया योगिनः  
-योगिनः  
-योगिनः सर्वस्माद्  
-सर्वस्माद्  
-सर्वस्माद् आधिक्यम्  
-आधिक्यम्  
-आधिक्यम् आह  
-आह  
-आह-  
-A yogi who is steadfast in attaining अतिशयितपुरुषार्थ - superior benefit – he is superior to everyone  
-
-else is told here.
-
-तपस्विभ्योऽधिको  
-तपस्विभ्योऽधिको योगी  
-योगी  
-योगी ज्ञानिभ्योऽपि  
-ज्ञानिभ्योऽपि  
-ज्ञानिभ्योऽपि मतोऽधिकः  
-मतोऽधिकः  
-मतोऽधिकः ।  
-कर्मिभ्यश्च  
-ाधिको  
-ाधिको योगी  
-योगी  
-योगी तस्माद्योगी  
-तस्माद्योगी  
-तस्माद्योगी भवार्जुन  
-भवार्जुन  
-भवार्जुन ।।।।।।।। 46 ॥  
-46 ॥  
-तपस्विभ्य: Compared to ascetics involved in penance desiring some benefits योगी अधिक: a Yogi  
-who is contemplating on the Self is superior. ज्ञानिभ्योऽपि Compared to those acquiring knowledge  
-other than the knowledge of the Self अधिक: मत: a Yogi is superior in my opinion. कर्मिभ्यश्च  
-
-Page 70 of 78
-
-[[P71]] Compared to those performing karmas for attaining Svarga and such benefits, योगी अधिक: a  
-Yogi is superioi. तस्मात् अर्जुन So, Arjuna योगी भव become a meditator on the Self.  
-केवलतपोभिः  
-केवलतपोभिः यः  
-यः  
-यः पुरुषार्थः  
-पुरुषार्थः  
-पुरुषार्थः साध्यते  
-साध्यते  
-साध्यते – Whatever be  
-
-Whatever be Whatever benefit is attained by mere penance, nefit is attained by mere penance,
-
-आत्मव्य  
-तिरिक्तैः  
-तिरिक्तैः ज्ञानैः  
-ज्ञानैः  
-ज्ञानैः च यः  
-यः  
-यः – whatever benefit is attained by knowledge which is other than the  
-
-whatever benefit is attained by knowledge which is other than the knowledge of the Self,
-
-यः  
-यः च केवलैः  
-केवलैः  
-केवलैः अश्वमेधादिभिः  
-अश्वमेधादिभिः  
-अश्वमेधादिभिः कर्मभिः  
-कर्मभिः  
-कर्मभिः – Whatever benefit is attained by mere karmas or rituals such as  
-
-Whatever benefit is attained by mere karmas or rituals such as
-
-अश्वमेधयाग  
-अश्वमेधयाग and others,  
-
-and others,
-
-तेभ्यः  
-तेभ्यः सर्वेभ्यः  
-सर्वेभ्यः  
-सर्वेभ्यः अधिकपुरुषार्थसाधनत्वात्  
-अधिकपुरुषार्थसाधनत्वात्  
-अधिकपुरुषार्थसाधनत्वात् योगस्य  
-योगस्य  
-योगस्य – Yoga being the means to attain the benefit which is  
-
-Yoga being the means to attain the benefit which is superior to all those benefits or
-
-superior to all those benefits or पुरुषार्थ  
-पुरुषार्थ  
-पुरुषार्थs,  
-
-s,
-
-तपस्विभ्यः  
-तपस्विभ्यः ज्ञानिभ्यः  
-ज्ञानिभ्यः  
-ज्ञानिभ्यः कर्मिभ्यश्च  
-कर्मिभ्यश्च  
-अधिको  
-अधिको  
-अधिको योगी  
-योगी  
-योगी – a Yogi is superior to ascetics, knowl  
-
-a Yogi is superior to ascetics, knowl a Yogi is superior to ascetics, knowledgeable ones and edgeable ones and those dedicated to karmas.
-
-तस्माद्  
-तस्माद् योगी  
-योगी  
-योगी भव  
-भव  
-भव अर्जुन  
-अर्जुन  
-अर्जुन – For that reason, Arjuna, become a Yogi.  
-
-For that reason, Arjuna, become a Yogi.
-
-This kind of greatness told so far which is present in Yoga is not there in anything else such as penance and others. So a Yogi is superior to an ascetic and others as told and is praised
-
-immensely here. By this, the teaching of जीवात्मयोग meditation on the nature of the Self is  
-
-concluded.
-
-केवलतपोभिः यः पुरुषार्थः साध्यते – The word केवल is added to the terms तपस्विभ्य:, ज्ञानिभ्य: and कर्मिभ्य:  
-
-found in mula sloka in order to distinguish and differenctiate a Yogi from others. Mere penance
-
-means that which is taken up with desire in some fruits – example Dhruva who did तपस् to attain  
-
-kingdom.
-
-आत्मव्य  
-तिरिक्तैः ज्ञानैः च यः – The knowledge of the Self is very much an integral part of Karmayoga  
-and so the meaning of ज्ञानिभ्य: which is not qualified in mula sloka is commented as all  
-
-knowledge other the knowledge of the Self. There are different Yoga shastras where the knowledge about other gods such as Sun, Moon and others is taught. There is knowledge about Page 71 of 78 [[P72]] senses and other material aspects and so on. A yogi is superior to all of them since none of them is about the Self which is superior knowledge.
-
-यः च केवलैः अश्वमेधादिभिः कर्मभिः – The meaning of कर्म in sloka is different from तपस् and that is  
-shown as अश्वमेधादिभि: कर्मभि:.  
-तेभ्यः सर्वेभ्यः अधिकपुरुषार्थसाधनत्वात् योगस्य - Even the fruits attained from austerities is meager  
-compared to the आत्मज्ञान which is attained by Yoga taught here and that is indicated as  
-अधिकपुरुषार्थसाधनत्वात्.  
-तपस्विभ्यः ज्ञानिभ्यः कर्मिभ्यश्च  
-अधिको योगी; तस्माद् योगी भव अर्जुन – Krishna is instructing Arjuna to  
-
-become a Yogi for that reason only.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -15,6 +15,16 @@ title = "28 अव्यक्तादीनि भूतानि"
 पूर्वोत्तरावस्थायां सुख-रूपत्व--दुःख-रूपत्वयोर् अन्यतर-विवेकानर्हानुपलभ्य-दशापत्त्या चाशोचनीयत्वम् उच्यते --  
 **अव्यक्तादीनी**ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सत्तो यद्रव्यस्य पूर्वावस्थाविरोध्यवस्थान्तरप्राप्तिदर्शनेन यः अल्पीयान् शोकः सोऽपिमनुष्यादिभूतेषु न संभवति इत्याह
+
+– In respect of a dravya which exists, the attaining of a different state which is opposed to the present state may lead to some small grief; but that is also completely absent in respect of manushya and others and that is what is being told now.
+
+That is, due to the well established nature of each object, the preceding and succeeding states can cause happiness or grief because we see them in those respective states. When a nice pot is broken, the state of the pot being broken can lead to some grief of the nature that such a nice object is broken etc. But in respect of the atman who is seen as manushya or deva etc. we do not see the succeeding state of the atman and hence there cannot be even such small grief.
+
+</details>
 </details>
 
 मनुष्यादि भूतानि सन्त्य् एव द्रव्याण्य्  
@@ -80,6 +90,38 @@ Human beings etc., (i.e., bodies) exist as entities; their previous stages are u
 "परिदेवना किन्निमित्ते"त्य् अर्थः।  
 तद् इदम् उक्तं -- "**न तत्र परिदेवनानिमित्तम् अस्ती**"ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अ क्तादीनि अव्य भूतानि क्तमध्यानिव्य क्तमध्यानि भारत ।  
+अ क्तनिधनान्येव अव्य तत्र का परिदेवना ॥ 28 ॥
+
+भारत Hey Arjuna भूतानि the bodies of manushya and others अ क्तादीनि are having an earlier state which is not seen
+
+क्तमध्यानि in-between they are seen अ क्त निधनान्येव and after death again are in a post-death-state which is not seen तत्र In that aspect का परिदेवना why should there be any shoka? मनुष्यादि भूतानि सन्ति एवाणिद्रव्याणि अनुपलब्धपूर्वावस्थानि उपलब्धमनुष्यत्वादि -मध्यमावस्थानि अनुपलब्धोत्तरावस्थानि स्वेषु स्वभावेषु वर्तन्ते इति न तत्र परिदेवनानिमित्तम् अस्ति ॥ 28 ॥  
+मनुष्यादि भूतानि सन्ति एवाणिद्रव्याणि अनुपलब्धपूर्वावस्थानि उपलब्धमनुष्यत्वादि -मध्यमावस्थानि अनुपलब्धोत्तरावस्थानि
+- The word भूत here means atman with a body. ‘भूतं स्थावर जङ्गमम्’ – an atman with a body is bhuta. The words अ क्त and क्त are not just implying the states of प्रकृति alone and also do not mean सत् and ब्रह्म as told by Yadavaprakasha because it is out of context here. Here the dehatma-viveka is being taught and not of paramatma svarupa etc. In Yadavaprakasha’s sidhanta, the one Brahman itself gets modified into chit, achit and ishvara etc. And, that is not implied here by avyakta and vyakta etc is being made clear by Deshika in tatparya chandrika.
+
+The manushya and other bhutas are existing dravyas. Their earlier state exists but is not seen and same is the case with succeeding state while the middle state is seen or known. It is as told in
+
+Mahabharata – अदर्शनादिहायातः पुनादर्शनं गतः । नासौ तव न तस्य त्वं वृथा किमनुशोचसि ॥
+
+(भा. स्त्री 2-12). (Vidura consoles dhrutarashtra after the death of duryodhana and all his other sons). This sloka is to be also interpreted on the same lines.
+
+– The states of manushya etc which are seen of these dravyas are not स्वभाव that is they are not the nature because we see that they get destroyed, modified etc. Even the earlier state which is not seen is also not स्वभाव because there also the division of manushya etc are possible of knowing. So, the सामान्य परिणामित्व is the स्वभाव. So the meaning is that for a dravya which keeps getting modified, the unseen earlier state and seen middle state are not to be grieved, the same way the unseen posterior state also is not to be grieved. That is the meaning conveyed here.
+
+The avadhaarane एव in अ क्तनिधनान्येव means it is अवर्जनीय. न तत्र परिदेवनानिमित्तम् अस्ति
+
+- So, Krishna is telling that if you think the
+
+वभावत्व that is nature of the objects itself is to be grieved, then Deshika says very nicely, ‘प्रतिनियत-विचि वभाव-अनन्तवस्तुसन्तते जगति सर्वस्य सर्वदा दुःखजलनिधावेव मज्जनमिति नेदानीं विशेषतः शोकनिमित्तमस्ति’. The प्रपञ्चस्वरूप - nature of this world is told here wonderfully. Each one and each thing has its own unique and well established nature, no mix up with each other. Then all the time everywhere all should have been immersed in an ocean of grief only. So there is no special reason for shoka here. The various meanings implied in this phrase of the Bhashya is explained by Deshika in detail: 1. Is it because the अ क्तावस्था is स्वभाव for deha? Then since देह has left that स्वभाव and got this मनुष्यत्व itself is to be grieved.
+2. If you say, मनुष्यत्व itself is स्वभाव? If so, then when this body goes, another manushya sharira only would come and so where is the scope for grief? 3. If you say, even if it is औपाधिक, the separation of body which is giving all happiness will lead to shoka only, then enemies and
+
+भिक्षाचर्य etc which you were talking about are causes of shoka and not killing of enemies and getting kingship because they will lead to happiness 4. If you say, destruction of your body which is an instrument for all kinds of enjoyment and happiness is reason for shoka, then you who are valiant should only work towards protecting your body as much as possible. 5. If you are scared of लोकापवाद which may come due to बन्धुवियोग, in that case you will get greater लोकापवाद by not protecting your bandhus who are on your side. You will also get अकीर्ति as you would be called a coward.
+
+This shoka is not something which you cannot avoid just like शीत-उष्ण etc but this is coming on account of wrong thinking that the body is most enjoyable and this shoka can be got rid of by not thinking so. All these are implied by this phrase of the bhashya. So Deshika writes, Krishna is asking Arjuna - ‘देहात्म-मोह-महाग्रह-गृहीतः त्वं लोकायतसमय-रहस्य-तत्त्व-विचारेणापि न कथञ्चिदपि शोचितुमर्हसि इति परिदेवना किं निमित्ता?’
+
+</details>
 </details>
 
 एवं शरीरात्म-वादे ऽपि नास्ति शोक-निमित्तम् इत्य् उक्त्वा  
@@ -105,149 +147,6 @@ Beings like mankind &c., though ever-existent entities, have a non-manifest (or 
 [^gov_2_28_1]: Cf. with Śrī Bhāgavata, (Śruti-Gītā, X, 87, 38), "na yadidam agra āsa, na bhavishy繁adato, nidhanād-anumitamantar tvayiā vibhūti &c.'
 
 Having thus shown that even if it were true that body itself was ātmā, even then there was no reason to grieve for, the next verse declares that seldom is a person found who would see, hear, converse, or who would be convinced from hearing (from others who know), about the wonderful nature of ātmā, which is distinct from body:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P9]] Sloka 28
-
-सत्तो  
-यद्रव्यस्यद्रव्यस्यद्रव्यस्य पूर्वावस्थाविरोध्यवस्थान्तरप्राप्तिदर्शनेन  
-यः  
-अल्पीयान्  
-शोकः  
-सोऽपिमनुष्यादिभूतेषु  
-न संभवति  
-इत्याह  
-
-– In respect of a dravya which exists, the attaining of a different state which is opposed to the present state may lead to some small grief; but that is also completely absent in respect of manushya and others and that is what is being told now.
-
-That is, due to the well established nature of each object, the preceding and succeeding states can cause happiness or grief because we see them in those respective states. When a nice pot is broken, the state of the pot being broken can lead to some grief of the nature that such a nice object is broken etc. But in respect of the atman who is seen as manushya or deva etc. we do not see the succeeding state of the atman and hence there cannot be even such small grief.
-
-अ  
-क्तादीनि  
-अव्य  
-भूतानि  
-क्तमध्यानिव्य  
-क्तमध्यानि भारत  
-।  
-अ  
-क्तनिधनान्येव  
-अव्य  
-तत्रतत्रतत्रतत्र का  
-परिदेवना  
-॥ 28 ॥  
-भारत Hey Arjuna भूतानि the bodies of manushya and others अ  
-क्तादीनि are  
-
-having an earlier state which is not seen
-
-क्तमध्यानि in-between they are  
-seen अ  
-क्त निधनान्येव and after death again are in a post-death-state which  
-is not seen तत्र In that aspect का परिदेवना why should there be any shoka ?  
-मनुष्यादि  
-भूतानि  
-सन्ति  
-एव  
-ाणिद्रव्य  
-ाणि अनुपलब्धपूर्वावस्थानि  
-उपलब्धमनुष्यत्वादि  
--मध्यमावस्थानि  
-अनुपलब्धोत्तरावस्थानि  
-स्वेषुस्  
-वेषुस्  
-वेषु स्वभावेषुस्  
-वभावेषुस्  
-वभावेषु वर्तन्ते  
-इति  
-न तत्रतत्रतत्रतत्र परिदेवनानिमित्तम्  
-अस्ति  
-।।।।।।।। 28 ।।।।।।।।  
-मनुष्यादि  
-भूतानि  
-सन्ति  
-एव  
-ाणिद्रव्य  
-ाणि अनुपलब्धपूर्वावस्थानि  
-उपलब्धमनुष्यत्वादि  
--मध्यमावस्थानि  
-अनुपलब्धोत्तरावस्थानि  
-- The word भूत here means atman with a body. ‘भूतं स्थावर  
-जङ्गमम्’ – an atman with a body is bhuta.  
-The words अ  
-क्त and  
-क्त are not just implying the states of प्रकृति alone  
-and also do not mean सत् and ब्रह्म as told by Yadavaprakasha because it is  
-
-out of context here. Here the dehatma-viveka is being taught and not of paramatma svarupa etc. In Yadavaprakasha’s sidhanta, the one Brahman itself gets modified into chit, achit and ishvara etc. And, that is not implied here by avyakta and vyakta etc is being made clear by Deshika in tatparya chandrika.
-
-Page 9 of 57 [[P10]] The manushya and other bhutas are existing dravyas. Their earlier state exists but is not seen and same is the case with succeeding state while the middle state is seen or known. It is as told in
-
-Mahabharata – अदर्शनादिहायात: पुन  
-ादर्शनं गत: । नासौ तव न तस्य त्वं वृथा किमनुशोचसि ॥  
-(भा. स्त्री 2-12). (Vidura consoles dhrutarashtra after the death of  
-
-duryodhana and all his other sons). This sloka is to be also interpreted on the same lines.
-
-वेषुस्  
-वेषु स्वभावेषुस्  
-वभावेषुस्  
-वभावेषु वर्तन्ते  
-इति  
-
-– The states of manushya etc which are seen of these
-
-dravyas are not स्वभाव that is they are not the nature because we see  
-
-that they get destroyed, modified etc. Even the earlier state which is
-
-not seen is also not स्वभाव because there also the division of manushya  
-etc are possible of knowing. So, the सामान्य परिणामित्व is the स्वभाव. So the  
-
-meaning is that for a dravya which keeps getting modified, the unseen earlier state and seen middle state are not to be grieved, the same way the unseen posterior state also is not to be grieved. That is the meaning conveyed here.
-
-The avadhaarane एव in अ  
-क्तनिधनान्येव means it is अवर्जनीय.  
-न तत्रतत्रतत्रतत्र परिदेवनानिमित्तम्  
-अस्ति  
-
-- So, Krishna is telling that if you think the
-
-वभावत्व that is nature of the objects itself is to be grieved, then  
-Deshika says very nicely, ‘प्रतिनियत-विचि  
-वभाव-अनन्तवस्तुसन्तते जगति सर्वस्य सर्वदा  
-दु:खजलनिधावेव मज्जनमिति नेदानीं विशेषत: शोकनिमित्तमस्ति’. The प्रपञ्चस्वरूप - nature of  
-
-this world is told here wonderfully. Each one and each thing has its own unique and well established nature, no mix up with each other. Then all the time everywhere all should have been immersed in an ocean of grief only. So there is no special reason for shoka here. The various meanings implied in this phrase of the Bhashya is explained by Deshika in detail :
-
-1. Is it because the अ  
-क्तावस्था is स्वभाव for deha? Then since देह has  
-left that स्वभाव and got this मनुष्यत्व itself is to be grieved.  
-2. If you say, मनुष्यत्व itself is स्वभाव ? If so, then when this body  
-
-goes, another manushya sharira only would come and so where is the scope for grief ?
-
-3. If you say, even if it is औपाधिक, the separation of body which is  
-
-giving all happiness will lead to shoka only, then enemies and
-
-भिक्षाचर्य etc which you were talking about are causes of shoka and  
-
-not killing of enemies and getting kingship because they will lead to happiness Page 10 of 57 [[P11]] 4. If you say, destruction of your body which is an instrument for all kinds of enjoyment and happiness is reason for shoka, then you who are valiant should only work towards protecting your body as much as possible.
-
-5. If you are scared of लोकापवाद which may come due to बन्धुवियोग, in  
-that case you will get greater लोकापवाद by not protecting your  
-bandhus who are on your side. You will also get अकीर्ति as you would  
-
-be called a coward.
-
-This shoka is not something which you cannot avoid just like शीत-उष्ण  
-
-etc but this is coming on account of wrong thinking that the body is most enjoyable and this shoka can be got rid of by not thinking so. All these are implied by this phrase of the bhashya. So Deshika
-
-writes, Krishna is asking Arjuna - ‘देहात्म-मोह-महाग्रह-गृहीत: त्वं लोकायतसमय-  
-रहस्य-तत्त्व-विचारेणापि न कथञ्चिदपि शोचितुमर्हसि इति परिदेवना किं निमित्ता ?’
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

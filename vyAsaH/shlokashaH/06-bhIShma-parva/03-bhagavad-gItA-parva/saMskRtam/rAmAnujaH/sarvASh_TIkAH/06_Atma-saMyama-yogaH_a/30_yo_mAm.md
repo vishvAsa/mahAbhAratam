@@ -26,6 +26,12 @@ title = "30 यो माम्"
 परमात्मना परम-साम्यानुसन्धानम् उच्यते -- **यो माम्** इति।  
 अस्यापि श्लोकस्य साम्य-विषयत्वे हेतुः प्राग् एवोक्तः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यः सर्वत्र मां पश्यति A yogi who sees similarity in nature with ME in all sentients मयि सर्वं च पश्यति and sees in ME similarity in nature with all sentients तस्य अहं न प्रणश्यामि for such a Yogi I will not be unseeable. स च मे न प्रणश्यति ततो विपाकदशापन्नो मम साधर्म्यम् उपागतः 'निऱञ्जनः परमं साम्यमुपैति' (मु॰ उ॰ 3।1।3) इत्युच्यमानं सर्वस्य आत्मवस्तुनो विधूतपुण्यपापस्य स्वरूपेण अवस्थितस्य मत्साम्यं पश्यन् - One who has reached a state higher than the previous, seeing similarity of all Individual Selves in their essential nature with me when they have shaken off all virtues and sins as told in Sruti ‘bei when they have shaken off all virtues and sins as told in Sruti ‘being without any impurities ng without any impurities attains similarity with me’.
+
+</details>
 </details>
 
 ततो विपाक-दशाम् आपन्नो मम साधर्म्यम् उपागतः,  
@@ -56,6 +62,18 @@ He who, having reached the highest stage of maturity, views similarity of nature
 तद्-अनुसन्धानं च विहितं, ततश् च तद्-अनुवादो ऽप्य् उपपन्न इति ज्ञापनाय --  
 **मत्-साम्यं पश्यन् यः सर्वत्रात्म-वस्तुनि मां पश्यतीत्य्** अवान्तर-वचन-व्यक्ति-भेदो दर्शितः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यः सर्वत्र आत्मवस्तुनि मां पश्यति, सर्वम् आत्मवस्तु च मयि पश्यति, - He sees similarity in all selves present everywhere with me, and sees in me similarity with all selves.
+
+ततो विपाकदशापन्नो मम साधर्म्यम् उपागतः 'निऱञ्जनः परमं साम्यमुपैति' (मु॰ उ॰ 3।1।3) इत्युच्यमानं सर्वस्य आत्मवस्तुनो विधूतपुण्यपापस्य स्वरूपेण अवस्थितस्य – The meaning of उपागतः is contemplating with his intellect. That is because he is still not liberated. The Mundaka shruti says ‘तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति’ (मु. 3-1-3) – telling about the similarity with Paramatman attained by the liberated soul. That state is realized in his intellect during meditation.
+
+The part of the sloka यो मां पश्यति is अनुवाद. This is valid as per the shruti pramana told here. The contemplation of that is ordained here. This is explained in Bhashya as ‘मत्साम्यं पश्यन् यः सर्वत्र आत्मवस्तुनि मां पश्यति’. But this part of the bhashya is to be understood properly according to context here. It may look as though it means a yogi sees Paramatman everywhere as the
+
+Supreme is all pervasive (सर्वव्यापि) and everything is supported by HIM. But such meaning is not possible in this context. So what is applicable here is साम्यदर्शन – he sees similarity in nature with Paramatman and not Paramatman Himself everywhere. It is परमात्मसाम्य and not साक्षात्परमात्मन्. सर्वम् आत्मवस्तु च मयि पश्यति, अन्योन्यसाम्याद् अन्यतरदर्शनेन अन्यतरद् अपि ईदृशम् इति पश्यति, - फ़्A doubt may arise here – in the advanced state of meditation which is of the form of contemplation on the nature of the Self, one should not be seeing Paramatman or other selves and so how is this explanation valid – is the doubt. That is cleared here as अन्योन्यसाम्यात् अन्यतरदर्शनेन अन्यतरदपि ईदृशमिति पश्यति. When one is seen the other is also seen. तस्य स्वात्मस्वरूपं पश्यतः अहं तत्साम्यात् न प्रणश्यामि, न अदर्शनम् उपयामि, - The meaning of प्रणश्यति is as per the धातु णश अदर्शने – not being seen. Because the Individual selves and the Supreme Self are all eternal entities. So there is no नाश in the sense of destruction but it means not being seen and that will not happen – means the individual Self will be able to realize the similarity in that state with Paramatman.
+
+</details>
 </details>
 
 अन्योन्य-साम्याद् अन्यतर-दर्शनेन अन्यतरद् अपीदृशम् इति पश्यति
@@ -75,6 +93,12 @@ That is, on viewing one of Them (selves), one views another also to be the same,
 तद् अप्य् अयुक्तं स्वात्मानुसन्धान-स्वरूप-योग-विपाके  
 परमात्मनो ऽन्येषां च स्फुरणाभावाद् इति पूर्ववच् छङ्कायाम् आह -- **अन्योन्येति**।  
 अन्यतर-दर्शनेनान्यतरद् अपीति -- एक-व्यक्ति-दर्शनेन व्यक्त्यन्तरम् अपीत्य् अर्थः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अन्योन्यसाम्याद् अन्यतरदर्शने अन्यतरदर्शनेन अन्यतरद् अपि ईदृशम् इति पश्यति, - Due to similarity existing mutually when he sees one of them he realizes that the other is also similar.
+
 </details>
 </details>
 
@@ -99,6 +123,12 @@ To him who perceives the nature of his own self, I am not lost on account of My 
 तद् एतद् दर्शयति -- **तस्येत्यादिना**।  
 तादृशत्वानुसन्धानस्याभावो निषिध्यत इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तस्य स्वात्मस्वरूपं पश्यतः अहं तत्साम्यात् न प्रणश्यामि, न अदर्शनम् उपयामि, - Thus for him who realizes his essenti essential nature I will not be unperceivable due to being of similar nature. al nature I will not be unperceivable due to being of similar nature.
+
+</details>
 </details>
 
 ममापि मां पश्यतः, मत्-साम्यात् स्वात्मानं मत्-समम् अवलोकयन् **स** नादर्शनम् उपयाति।
@@ -119,6 +149,20 @@ He (the Yogin) viewing his own self as similar to Me, always remains within My s
 तत्-स्वरूपम् अप्य् अनुसंहितं भवति हीत्य् अर्थः।  
 **स** इत्य् अनेन तद्-अवस्थस्य मुक्त-प्रायत्वं विवक्षितम् इति व्यञ्जयितुम् आह --  
 **मत्-साम्यात् स्वात्मानं मत्-समम् अवलोकयन्न्** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+मम अपि मां पश्यतः, मत्साम्यात् स्वात्मानं मत्समम् अवलोकयन् स न अदर्शनम् उपयाति – For me also, seeing me also due the same reason of similarity, he who is seeing his Self as of the same f also due the same reason of similarity, he who is seeing his Self as of the same form as mine, orm as mine, will not be away from my sight.
+
+In the previous sloka it was taught that when the differences of the form of deva, manushya etc which are due to modifications of matter or prakruti are eliminated the essential nature of the
+
+Self which is substantive consciousness (ज्ञानद्रव्य ) being same, the साधक should contemplate that all selves are similar.
+
+In this sloka, contemplation of the state of परमसाम्य with परमात्मन् which is attained when the Jivatman gets rid of the defects of the form of पुण्य and पाप which are the causes for differences such as deva, manushya etc. is taught. This is a more advanced state compared to the previous one.
+
+मम अपि मां पश्यतः, मत्साम्यात् स्वात्मानं मत्समम् अवलोकयन् स न अदर्शनम् उपयाति – The Lord who has the quality of perceiving everything directly also perceives the similarity in the essential nature and so a meditator who is seeing the similarity with paramatman will not be unseen by Paramatman as well.
+
 </details>
 </details>
 
@@ -146,214 +190,6 @@ Even more advanced (in yoga) is he who approaches nearer to My nature, in the ma
 [^gov_6_30_2]: Equivalent to: 'I seek him who seeks Me.'
 
 The still more mature stage of meditation is (now) described:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P44]] Sloka 30
-
-यो  
-यो मां  
-मां  
-मां पश्यति  
-पश्यति  
-पश्यति सर्वत्र  
-सर्वत्र  
-सर्वत्र सर्वं  
-सर्वं  
-सर्वं च मयि  
-मयि  
-मयि पश्यति  
-पश्यति  
-पश्यति ।  
-तस्याहं  
-तस्याहं न प्रणश्यामि  
-प्रणश्यामि  
-प्रणश्यामि स च मेमेमेमे न प्रणश्यति  
-प्रणश्यति  
-प्रणश्यति ।।।।।।।। 30 ॥  
-30 ॥  
-य: सर्वत्र मां पश्यति A yogi who sees similarity in nature with ME in all sentients मयि सर्वं च पश्यति and  
-sees in ME similarity in nature with all sentients तस्य अहं न प्रणश्यामि for such a Yogi I will not be  
-unseeable. स च मे न प्रणश्यति  
-ततो  
-ततो विपाकदशापन्नो  
-विपाकदशापन्नो  
-विपाकदशापन्नो मम  
-मम  
-मम साधर्म्यम्  
-साधर्म्यम्  
-साधर्म्यम् उपागतः  
-उपागतः  
-उपागतः 'निऱञ्जनः  
-निऱञ्जनः  
-निऱञ्जनः परमं  
-परमं  
-परमं साम्यमुपैति  
-साम्यमुपैति  
-साम्यमुपैति' (  
-
-' (' (
-
-' (मु॰  
-
-0
-
-0 उ॰ 3  
-
-0 3
-
-0 3।1।3)  
-
-3)
-
-3) इत्युच्यमानं  
-इत्युच्यमानं  
-इत्युच्यमानं सर्वस्य  
-सर्वस्य  
-आत्मवस्तुनो  
-आत्मवस्तुनो विधूतपुण्यपापस्य  
-विधूतपुण्यपापस्य  
-विधूतपुण्यपापस्य स्वरूपेणस्  
-वरूपेणस्  
-वरूपेण अवस्थितस्य  
-अवस्थितस्य  
-अवस्थितस्य मत्साम्यं  
-मत्साम्यं  
-मत्साम्यं पश्यन्  
-पश्यन्  
-पश्यन् - One who has reached a state higher  
-
-One who has reached a state higher than the previous, seeing similarity of all Individual Selves in their essential nature with me when they have shaken off all virtues and sins as told in Sruti ‘bei when they have shaken off all virtues and sins as told in Sruti ‘being without any impurities ng without any impurities attains similarity with me’.
-
-यः  
-यः सर्वत्र  
-सर्वत्र  
-सर्वत्र आत्मवस्तुनि  
-आत्मवस्तुनि  
-आत्मवस्तुनि मां  
-मां  
-मां पश्यति  
-पश्यति  
-पश्यति, , , , सर्वम्  
-सर्वम्  
-सर्वम् आत्मवस्तु  
-आत्मवस्तु  
-आत्मवस्तु च मयि  
-मयि  
-मयि पश्यति  
-पश्यति  
-पश्यति, , , , - He sees similarity in all selves present  
-
-He sees similarity in all selves present everywhere with me, and sees in me similarity with all selves.
-
-अन्योन्यसाम्याद्  
-अन्योन्यसाम्याद् अन्यतरदर्शने  
-अन्यतरदर्शने  
-अन्यतरदर्शनेन अन्यतरद्  
-अन्यतरद्  
-अन्यतरद् अपि  
-अपि  
-अपि ईदृशम्  
-ईदृशम्  
-ईदृशम् इति  
-इति  
-इति पश्यति  
-पश्यति  
-पश्यति, , , , - Due to similarity existing mutually when  
-
-Due to similarity existing mutually when he sees one of them he realizes that the other is also similar.
-
-तस्य  
-तस्य स्वात्मस्वरूपंस्  
-वात्मस्वरूपंस्  
-वात्मस्वरूपं पश्यतः  
-पश्यतः  
-पश्यतः अहं  
-अहं  
-अहं तत्साम्यात्  
-तत्साम्यात्  
-तत्साम्यात् न प्रणश्यामि  
-प्रणश्यामि  
-प्रणश्यामि, , , , न अदर्शनम्  
-अदर्शनम्  
-अदर्शनम् उपयामि  
-उपयामि  
-उपयामि, , , , - Thus for him who realizes his  
-
-Thus for him who realizes his essenti essential nature I will not be unperceivable due to being of similar nature. al nature I will not be unperceivable due to being of similar nature.
-
-मम  
-मम अपि  
-अपि  
-अपि मां  
-मां  
-मां पश्यतः  
-पश्यतः  
-पश्यतः, , , , मत्साम्यात्  
-मत्साम्यात्  
-मत्साम्यात् स्वात्मानंस्  
-वात्मानंस्  
-वात्मानं मत्समम्  
-मत्समम्  
-मत्समम् अवलोकयन्  
-अवलोकयन्  
-अवलोकयन् स न अदर्शनम्  
-अदर्शनम्  
-अदर्शनम् उपयाति  
-उपयाति  
-उपयाति – For me also, seeing me  
-
-For me also, seeing me also due the same reason of similarity, he who is seeing his Self as of the same f also due the same reason of similarity, he who is seeing his Self as of the same form as mine, orm as mine, will not be away from my sight.
-
-In the previous sloka it was taught that when the differences of the form of deva, manushya etc which are due to modifications of matter or prakruti are eliminated the essential nature of the
-
-Self which is substantive consciousness (ज्ञानद्रव्य  
-) being same, the साधक should contemplate that  
-
-all selves are similar.
-
-Page 44 of 78
-
-[[P45]] In this sloka, contemplation of the state of परमसाम्य with परमात्मन् which is attained when the  
-Jivatman gets rid of the defects of the form of पुण्य and पाप which are the causes for differences  
-
-such as deva, manushya etc. is taught. This is a more advanced state compared to the previous one.
-
-ततो विपाकदशापन्नो मम साधर्म्यम् उपागतः 'निऱञ्जनः परमं साम्यमुपैति' (मु॰ उ॰ 3।1।3) इत्युच्यमानं सर्वस्य  
-आत्मवस्तुनो विधूतपुण्यपापस्य स्वरूपेण अवस्थितस्य – The meaning of उपागत: is contemplating with his  
-intellect. That is because he is still not liberated. The Mundaka shruti says ‘तदा विद्वान् पुण्यपापे  
-विधूय निरञ्जन: परमं साम्यमुपैति’ (मु. 3-1-3) – telling about the similarity with Paramatman attained by  
-
-the liberated soul. That state is realized in his intellect during meditation.
-
-The part of the sloka यो मां पश्यति is अनुवाद. This is valid as per the shruti pramana told here. The  
-contemplation of that is ordained here. This is explained in Bhashya as ‘मत्साम्यं पश्यन् यः सर्वत्र  
-आत्मवस्तुनि मां पश्यति’. But this part of the bhashya is to be understood properly according to  
-
-context here. It may look as though it means a yogi sees Paramatman everywhere as the
-
-Supreme is all pervasive (सर्वव्य  
-ापि) and everything is supported by HIM. But such meaning is not  
-possible in this context. So what is applicable here is साम्यदर्शन – he sees similarity in nature with  
-Paramatman and not Paramatman Himself everywhere. It is परमात्मसाम्य and not साक्षात्परमात्मन्.  
-सर्वम् आत्मवस्तु च मयि पश्यति, अन्योन्यसाम्याद् अन्यतरदर्शनेन अन्यतरद् अपि ईदृशम् इति पश्यति, - फ़्A doubt  
-
-may arise here – in the advanced state of meditation which is of the form of contemplation on the nature of the Self, one should not be seeing Paramatman or other selves and so how is this
-
-explanation valid – is the doubt. That is cleared here as अन्योन्यसाम्यात् अन्यतरदर्शनेन अन्यतरदपि  
-ईदृशमिति पश्यति. When one is seen the other is also seen.  
-तस्य स्वात्मस्वरूपं पश्यतः अहं तत्साम्यात् न प्रणश्यामि, न अदर्शनम् उपयामि, - The meaning of प्रणश्यति is as  
-per the धातु णश अदर्शने – not being seen. Because the Individual selves and the Supreme Self are  
-all eternal entities. So there is no नाश in the sense of destruction but it means not being seen  
-
-and that will not happen – means the individual Self will be able to realize the similarity in that state with Paramatman.
-
-Page 45 of 78
-
-[[P46]] मम अपि मां पश्यतः, मत्साम्यात् स्वात्मानं मत्समम् अवलोकयन् स न अदर्शनम् उपयाति – The Lord who has the  
-
-quality of perceiving everything directly also perceives the similarity in the essential nature and so a meditator who is seeing the similarity with paramatman will not be unseen by Paramatman as well.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

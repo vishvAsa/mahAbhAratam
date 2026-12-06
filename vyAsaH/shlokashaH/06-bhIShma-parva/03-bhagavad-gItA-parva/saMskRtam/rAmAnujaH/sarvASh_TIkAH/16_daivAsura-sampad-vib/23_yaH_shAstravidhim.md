@@ -12,6 +12,12 @@ title = "23 यः शास्त्रविधिमुत्सृज्य"
 
 ॥16.23॥ आसुर-स्वभावेषु मूलतया प्रधान-भूतास् त्रय उक्ताः; तेभ्यो ऽपि प्रधानतमः परिहार्यो हेतुर् अनन्तरम् उच्यत इत्याह -- **शास्त्रानादर** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 16.23 16.23
+
+</details>
 </details>
 
 **शास्त्रं** वेदाः, **विधिर्** अनुशासनम्।
@@ -27,6 +33,16 @@ Here Sastra means Vedas. Vidhi stands for injunction.
 
 सर्वावस्थ-समस्त-पुरुष-हितानुशासनाच् छास्त्र-शब्दो वेदेष्व् एव प्रथमं प्राप्तः; तद्-अनुबन्धाद् अन्येष्व् इत्य् अभिप्रायेणाऽऽह -- **शास्त्रं वेदा** इति।  
 विधायक-वाक्यस्य शास्त्र-शब्देनोपात्तत्वात् तद्-व्यापारो ऽत्र विधि-शब्द-विवक्षित इत्याह -- **विधिर् अनुशासनम्** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+शास्त्रं वेदाः - सर्वावस्थ-समस्तपुरुष-हितानुशासनात् शास्त्रशब्दो वेदेष्वेव प्रथमतः प्राप्तः - Because Vedas ordain what is good to all at all times, the word shaastra means Vedas in the first place. वेदशास्त्रात् परं नास्ति it is said – meaning वेदाख्यं शास्त्रम् – so shaastra means veda only. Bhashyakarar begins
+
+Vedartha Sangraha – which is the commentary he wrote for vedas (including karma kanda and jnaana kanda and not only that including all four Vedas and their upanishats etc) – अशेष-जगत्-हितानुशासन-श्रुतिनिकरशिरसि समधिगतोयम् अर्थः he says. And it also applies to smruti, itihasa and purana because they all explain the Vedic teachings and hence are associated with Vedas.
+
+By the term shaastra here what is meant is विधायकवाक्य. Veda has mantras which ordain and so it consists of vidhaayaka vaakyas. That is told as shaastra. Or we can say shaastra is vidhi only.
+
 </details>
 </details>
 
@@ -53,6 +69,27 @@ He who abandons My injunction called Vedas and acts under the influence of desir
 
 शास्त्र-प्रतिपक्ष-भूतः काम-कारो ऽत्र न शास्त्रीय-वैकल्पिकादि-विषय इत्य् अभिप्रायेणाऽऽह -- **स्वच्छन्दानुगुण-मार्गेति**।  
 "अथ केन प्रयुक्तो ऽयं" [3।36], "काम एष क्रोध एषः" [3।37] इत्याद्य्-उक्त-काम-प्रयुक्तेत्य् उक्तं भवति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+शास्त्रानादरः अस्य नरकस्य प्रधानहेतुः इति आह –
+
+In addition to the three told, there is one more – anaadara in shaastra – not respecting shastra – which is the prime cause of falling into naraka. That is going to be told now. The three causes,kaama, krodha and lobha were told and now another cause that is more important and which can be avoided is going to be told.
+
+यः One who शास्त्रविधिम् उत्सृज्य abandons the command of the form of shastra कामकारतः वर्तते and acts according to his own wishes, सः सिद्धि न अवाप्नोति He does not attain any siddhi. न सुखम् nor happiness न परां गतिम् let alone the ultimate goal. शास्त्रं वेदाः, विधिः अनुशासनम्, वेदाख्यं मदनुशासनम् उत्सृज्य यः कामकारतो वर्तते - स्वच्छन्दानुगुणमार्गेण वर्तते, न स सिद्धिम् अवाप्नोति - न काम् अपि आमुष्मिकᳵ आमुष्मिकᳵ आमुष्मिकᳵ सिद्धिम् अवाप्नोति । न सुखं किचिद् अवाप्नोति । न परां गतिम् - कुतः परां गति प्राप्नोति इत्यर्थः ।  
+शास्त्रं वेदाः, विधिः अनुशासनम्, - shaastra means Vedas and vidhi means command.
+
+वेदाख्यं मदनुशासनम् उत्सृज्य – one who abandons my command called Veda,
+
+यः कामकारतो वर्तते - स्वच्छन्दानुगुणमार्गेण वर्तते, - means acts according to his own desire,
+
+वेदाख्यं मदनुशासनम् – Vedas do anushaasana of Bhagavan’s commands. Veda says सत्यं वद, धर्मं चर, मातृदेवो भव.. etc and finally एतदनुशासनम्, एवमुपासितव्य म्. This is anushaasana it says. Bhagavan says श्रुतिस्मृतिर्ममैवाज्ञा यस्तामुल्लङ्घ्यवर्तते । आज्ञच्छेदी ममद्रोही मद्भक्तोऽपि न वैष्णवः (वि.ध. 76- 31).
+
+यः कामकारतो वर्तते - स्वच्छन्दानुगुणमार्गेण वर्तते – What is opposed to following the orders of Vedas is acting as per one’s own desires. Why does one do so was told earlier – when Arjuna asked –
+
+अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः । अनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः । Bhagavan said काम एष क्रोध एषः रजोगुण समुद्भवः । महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥ (3-37). That is told as कामकारत्व explained as स्वच्छन्दानुगुणमार्गेण वर्तते. Manu says या वेदबाह्याः स्मृतयो याश्च काश्च कुदृष्टयः । सर्वास्ता निष्फलाः प्रेत्य तमोनिष्ठा हि ताः स्मृताः । (मनु. 12-95). So we seek Bhagavan’s pardon everyday saying कमोऽकार्षीत् मन्युरकार्षीत् नमो नमः – any transgression is due to kaama and krodha, please pardon us. One should realize that and renounce them and follow the shastras and not as per one’s own desire is told.
+
 </details>
 </details>
 
@@ -81,6 +118,20 @@ does not attain perfection, He does not reach any Siddhi in the next world, nor 
 
 इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+न स सिद्धिम् अवाप्नोति – he does not attain any siddhi,
+
+- न काम् अपि आमुष्मिकᳵ आमुष्मिकᳵ आमुष्मिकᳵ सिद्धिम् अवाप्नोति – that means he does not attain any fruits in other worlds, ns he does not attain any fruits in other worlds,
+
+न सुखं कि किञ्चित् अवाप्नोति – he does not attain even slightest happiness,
+
+न स सिद्धिमवाप्नोति – न कामपि आमुष्मिकᳵ सिद्धिम् – He will not know the means to attain happiness in other worlds is the bhaava. न सुखम् किञ्चित् – can be explained as ऐहिकसुख as it is किञ्चित्. He will not get any happiness here in this world also. Because even the happiness which comes in this world is also due to Bhagavan’s grace which arises on following the orders of shastras. That is why it is said अनाराधितगोविन्दाः ये नराः दुःखभागिनः (वि. ध. 19-13).
+
+Bhagavan clearly says here that one cannot do anything opposed to shastra. In the next chapter Arjuna raises another question related to this – which was not necessary but to confirm again – if one does karmas in a way opposed to what is ordained in shastra but with lot of shraddhe – what happens to them – we will see how Bhagavan answers this in next chapter. Sloka
+
+</details>
 </details>
 
 **न परां गतिं** -- कुतः परां गतिं प्राप्नोतीत्य् अर्थः।
@@ -96,6 +147,14 @@ let alone the attainment of the supreme state. It is not possible for him to do 
 
 कैमुत्य-प्रदर्शनायात्रान्य-सुख-समभिव्याहार इत्याह -- **कुतः परां गतिम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+न परां गतिम् - कुतः परां गति प्राप्नोति इत्यर्थः – and does not attain ultimate goal – means where is the question of he attaining ing the ultimate goal.
+
+he ultimate goal.
+
+</details>
 </details>
 </details>
 
@@ -110,239 +169,6 @@ That disregard of Śāstra is the sure cause of leading to Naraka is now pointed
 Vidhi = Rubric = a Scriptural injunction.
 
 Vedas are My Mandates. Whoso abandons them and drifts in the way his unlicensed will may lead, he will not attain to (1) siddhi = perfection = transmundane perfections; nor to (2) sukham=happiness of any kind (sublunary); never therefore to (3) Supreme Goal (the Acme of spiritual beatitude, joining God).
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P47]] Sloka 16.23 16.23
-
-शास्त्रानादरः  
-शास्त्रानादरः अस्य  
-अस्य  
-अस्य नरकस्य  
-नरकस्य  
-नरकस्य प्रधानहेतुः  
-प्रधानहेतुः  
-प्रधानहेतुः इति  
-इति  
-इति आह  
-आह  
-आह –  
-
-In addition to the three told, there is one more In addition to the three told, there is one more – anaadara in shaastra anaadara in shaastra anaadara in shaastra – not respecting shastra not respecting shastra not respecting shastra – which is the prime cause of falling into naraka. That is going to be told now. The three causes,kaama, krodha and lobha were told and now another cause that is more important and which can be avoided is going to be told.
-
-यः  
-यः शास्त्रविधिमुत्सृज्य  
-शास्त्रविधिमुत्सृज्य  
-शास्त्रविधिमुत्सृज्य वर्तते  
-वर्तते  
-वर्तते कामकारतः  
-कामकारतः  
-कामकारतः ।  
-न स सिद्धिमवाप्नोति  
-सिद्धिमवाप्नोति  
-सिद्धिमवाप्नोति न सुखं  
-सुखं  
-सुखं न परां  
-परां  
-परां गतिम्  
-गतिम्  
-गतिम् ।।।।।।।। 23 ॥  
-23 ॥  
-य: One who शास्त्रविधिम् उत्सृज्य abandons the command of the form of shastra कामकारत: वर्तते and  
-acts according to his own wishes, स: सिद्धि न अवाप्नोति He does not attain any siddhi. न सुखम् nor  
-happiness न परां गतिम् let alone the ultimate goal.  
-शास्त्रं  
-शास्त्रं वेदाः  
-वेदाः  
-वेदाः, विधिः  
-विधिः  
-विधिः अनुशासनम्  
-अनुशासनम्  
-अनुशासनम्, वेदाख्यं  
-वेदाख्यं  
-वेदाख्यं मदनुशासनम्  
-मदनुशासनम्  
-मदनुशासनम् उत्सृज्य  
-उत्सृज्य  
-उत्सृज्य यः  
-यः  
-यः कामकारतो  
-कामकारतो  
-कामकारतो वर्तते  
-वर्तते  
-वर्तते - स्वच्छन्दानुगुणमार्गेस्  
-वच्छन्दानुगुणमार्गेस्  
-वच्छन्दानुगुणमार्गेण वर्तते  
-वर्तते  
-वर्तते, , , , न स  
-सिद्धिम्  
-सिद्धिम् अवाप्नोति  
-अवाप्नोति  
-अवाप्नोति - न काम्  
-काम्  
-काम् अपि  
-अपि  
-अपि आमुष्मिकᳵ  
-आमुष्मिकᳵ  
-आमुष्मिकᳵ सिद्धिम्  
-सिद्धिम्  
-सिद्धिम् अवाप्नोति  
-अवाप्नोति  
-अवाप्नोति । न सुखं  
-सुखं  
-सुखं किचिद्  
-किचिद्  
-किचिद् अवाप्नोति  
-अवाप्नोति  
-अवाप्नोति । न परां  
-परां  
-परां गतिम्  
-गतिम्  
-गतिम् - कुतः  
-कुतः  
-कुतः परां  
-परां  
-गति  
-गति प्राप्नोति  
-प्राप्नोति  
-प्राप्नोति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-शास्त्रं  
-शास्त्रं वेदाः  
-वेदाः  
-वेदाः, विधिः  
-विधिः  
-विधिः अनुशासनम्  
-अनुशासनम्  
-अनुशासनम्, - shaastra means Vedas and vidhi means command.  
-
-shaastra means Vedas and vidhi means command.
-
-वेदाख्यं  
-वेदाख्यं मदनुशासनम्  
-मदनुशासनम्  
-मदनुशासनम् उत्सृज्य  
-उत्सृज्य  
-उत्सृज्य – one who abandons my command called Veda,  
-
-one who abandons my command called Veda,
-
-यः  
-यः कामकारतो  
-कामकारतो  
-कामकारतो वर्तते  
-वर्तते  
-वर्तते - स्वच्छन्दानुगुणमार्गेणस्  
-वच्छन्दानुगुणमार्गेणस्  
-वच्छन्दानुगुणमार्गेण वर्तते  
-वर्तते  
-वर्तते, , , , - means acts according to his own desire,  
-
-means acts according to his own desire,
-
-न स सिद्धिम्  
-सिद्धिम्  
-सिद्धिम् अवाप्नोति  
-अवाप्नोति  
-अवाप्नोति – he does not attain any siddhi,  
-
-he does not attain any siddhi,
-
-- न काम्  
-काम्  
-काम् अपि  
-अपि  
-अपि आमुष्मिकᳵ  
-आमुष्मिकᳵ  
-आमुष्मिकᳵ सिद्धिम्  
-सिद्धिम्  
-सिद्धिम् अवाप्नोति  
-अवाप्नोति  
-अवाप्नोति – that mea  
-
-that mea that means he does not attain any fruits in other worlds, ns he does not attain any fruits in other worlds,
-
-न सुखं  
-सुखं  
-सुखं कि  
-कि  
-किञ्चित्  
-ञ्चित्  
-ञ्चित् अवाप्नोति  
-अवाप्नोति  
-अवाप्नोति – he does not attain even slightest happiness,  
-
-he does not attain even slightest happiness,
-
-न परां  
-परां  
-परां गतिम्  
-गतिम्  
-गतिम् - कुतः  
-कुतः  
-कुतः परां  
-परां  
-परां गति  
-गति  
-गति प्राप्नोति  
-प्राप्नोति  
-प्राप्नोति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – and does not attain ultimate goal  
-
-and does not attain ultimate goal and does not attain ultimate goal – means means means where is the where is the question of he question of he attain attain attaining ing ing the ultimate goal.
-
-he ultimate goal.
-
-Page 47 of 52
-
-[[P48]] शास्त्रं वेदा: - सर्वावस्थ-समस्तपुरुष-हितानुशासनात् शास्त्रशब्दो वेदेष्वेव प्रथमत: प्राप्त: - Because Vedas ordain  
-what is good to all at all times, the word shaastra means Vedas in the first place . वेदशास्त्रात् परं  
-नास्ति it is said – meaning वेदाख्यं शास्त्रम् – so shaastra means veda only. Bhashyakarar begins  
-
-Vedartha Sangraha – which is the commentary he wrote for vedas (including karma kanda and
-
-jnaana kanda and not only that including all four Vedas and their upanishats etc) – अशेष-जगत्-  
-हितानुशासन-श्रुतिनिकरशिरसि समधिगतोयम् अर्थ: he says. And it also applies to smruti, itihasa and  
-
-purana because they all explain the Vedic teachings and hence are associated with Vedas.
-
-By the term shaastra here what is meant is विधायकवाक्य. Veda has mantras which ordain and so  
-
-it consists of vidhaayaka vaakyas. That is told as shaastra. Or we can say shaastra is vidhi only.
-
-वेदाख्यं मदनुशासनम् – Vedas do anushaasana of Bhagavan’s commands. Veda says सत्यं वद, धर्मं  
-चर, मातृदेवो भव.. etc and finally एतदनुशासनम्, एवमुपासितव्य  
-म्. This is anushaasana it says.  
-Bhagavan says श्रुतिस्मृतिर्ममैवाज्ञा यस्तामुल्लङ्घ्यवर्तते । आज्ञच्छेदी ममद्रोही मद्भक्तोऽपि न वैष्णव: (वि.ध. 76-  
-
-31).
-
-यः कामकारतो वर्तते - स्वच्छन्दानुगुणमार्गेण वर्तते – What is opposed to following the orders of Vedas is  
-
-acting as per one’s own desires. Why does one do so was told earlier – when Arjuna asked –
-
-अथ केन प्रयुक्तोऽयं पापं चरति पूरुष: । अनिच्छन्नपि वार्ष्णेय बलादिव नियोजित: । Bhagavan said काम एष क्रोध  
-एष: रजोगुण समुद्भव: । महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥ (3-37). That is told as कामकारत्व  
-explained as स्वच्छन्दानुगुणमार्गेण वर्तते. Manu says या वेदबाह्य  
-ा: स्मृतयो याश्च  
-काश्च  
-कुदृष्टय: । सर्वास्ता  
-निष्फला: प्रेत्य तमोनिष्ठा हि ता: स्मृता: । (मनु. 12-95). So we seek Bhagavan’s pardon everyday saying  
-कमोऽकार्षीत् मन्युरकार्षीत् नमो नम: – any transgression is due to kaama and krodha, please pardon  
-
-us. One should realize that and renounce them and follow the shastras and not as per one’s own desire is told.
-
-न स सिद्धिमवाप्नोति – न कामपि आमुष्मिकᳵ सिद्धिम् – He will not know the means to attain happiness in  
-other worlds is the bhaava. न सुखम् किञ्चित् – can be explained as ऐहिकसुख as it is किञ्चित्. He will  
-
-not get any happiness here in this world also. Because even the happiness which comes in this world is also due to Bhagavan’s grace which arises on following the orders of shastras. That is
-
-why it is said अनाराधितगोविन्दा: ये नरा: दु:खभागिन: (वि. ध. 19-13).  
-
-Page 48 of 52 [[P49]] Bhagavan clearly says here that one cannot do anything opposed to shastra. In the next chapter Arjuna raises another question related to this – which was not necessary but to confirm again – if one does karmas in a way opposed to what is ordained in shastra but with lot of shraddhe – what happens to them – we will see how Bhagavan answers this in next chapter. Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

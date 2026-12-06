@@ -22,6 +22,28 @@ title = "21 यो यो"
 इति न्यायेन अनर्थ-हेतुषु निषिद्धेषूपायेषु निमज्जेयुर् इति भयात्  
 परम-कारुणिको ऽहम् एव तत्तद्-आराधन-हेतु-श्रद्धा-विघ्न-शान्तिं तत्-फलं च प्रयच्छामीति श्लोक-द्वयेनाह -- **यो य** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यो यो भक्तः Whichever devotee यां यां तनुं श्रद्धया अर्चितुम् इच्छति likes to worship with faith whichever God who is the body of Paramatman तस्य for those devotees तामेव श्रद्धाम् that same faith अचलां विदधामि I will make firm.
+
+My devotees may like to worship other Gods. Whichever God they want to worship with faith, as those Gods are my body, I will make their faith stay firm with respect to those Gods.
+
+ता अपि देवताः मदीयाः तनवः 'य आदित्ये तिष्ठन्…
+
+…
+
+… यमादित्यो न वेद, यस्यादित्यः शरीरम्' (बृ. उ. 3-7-9)
+
+इत्यादिश्रुतिभिः प्रतिपादिताः । मदीयाः तनवः इति अजानन् अपि यो यां मदीयाम् इन्द्रादिकां तनुं भक्तः श्रद्वया अर्चितुम् इच्छति, तस्य अजानतः अपि मत्तनुविषया एषा श्रद्धा इति अहम् अनुसन्धाय ताम् एव अचलां निर्विᲩां निर्विᲩां विदधामि अहम् ।
+
+ता अपि देवताः मदीयाः तनवः 'य आदित्ये तिष्ठन्…
+
+…
+
+… यमादित्यो न वेद, यस्यादित्यः शरीरम्' (बृ. उ. 3-7-9)
+
+</details>
 </details>
 
 ता अपि देवता मदीयास् तनवः --
@@ -49,6 +71,12 @@ These divinities too constitute My body as taught in the Sruti text like: 'He wh
 तथा सति प्रतर्दन-विद्यादिष्व् इव परमात्मोपासनत्व-प्रसङ्गात्।  
 "न तु माम् अभिजानन्ति तत्त्वेन" (9।24) इति वक्ष्यमाणत्वाच् चेत्य् अभिप्रायेणाह -- **मदीयास् तनव** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+इत्यादिश्रुतिभिः प्रतिपादिताः – Those Gods are also my body only. This is established in shruti as ‘He who is in आदित्य, whom आदित्य did not know, for WHOM आदित्य is body’ etc.
+
+</details>
 </details>
 
 इत्य् अजानन्न् अपि **यो यो यां यां** मदीयाम् इन्द्रादिकां **तनुं भक्तः श्रद्धयार्चितुम् इच्छति**,  
@@ -69,6 +97,26 @@ Whichever devotee seeks to worship with faith whatever form of Mine, such as the
 
 जातायाः श्रद्धाया अचलत्वं नाम प्रतिबन्धक-राहित्येनाफल-लाभाय निरन्तर-सन्तन्यमानत्वम् इत्य् अभिप्रायेणोक्तं -- **निर्विघ्नाम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+मदीयाः तनवः इति अजानन् अपि यो यां मदीयाम् इन्द्रादिकां तनुं भक्तः श्रद्वया अर्चितुम् इच्छति, तस्य अजानतः अपि मत्तनुविषया एषा श्रद्धा इति अहम् अनुसन्धाय ताम् एव अचलां निर्विᲩां निर्विᲩां निर्विᲩां विदधामि अहम् – Though the devotees do not know that those Gods are the body of Paramatman and they worship with faith Gods such as Indra and others who are the body of Paramatman, inspite of they not knowing, I will think that ‘This faith is towards Gods who are my body only’ and I will grace them in such a way that their faith towards those Gods stays firm without any obstructions.
+
+Krishna says in this and next sloka that even to those who are interested in देवतान्तर (Gods other than ME) and फलान्तर (benefits other than attaining ME), I will see that their faith responsible for their worshipping those respective Gods stays firm without any obstacles and I will bestow the respective benefits to them. This only shows his utmost compassion towards all beings. What happens if Paramatman does not do so? Then those people would lose faith in other Gods also and would resort to unrighteous means to attain the benefits and would be lost. Paramatman who is परमकारुणिक – most compassionate, would not allow that to happen. ता अपि देवताः मदीयाः तनवः 'य आदित्ये तिष्ठन्… यमादित्यो न वेद, यस्यादित्यः शरीरम्' (बृ. उ. 3-7-9) इत्यादिश्रुतिभिः प्रतिपादिताः – Those Gods told as यां यां तनुम् – are HIS body only. It is not that
+
+Paramatman HIMSELF is present in those forms because those Gods are all different sentient beings but inseparably associated with Lord as HIS body – controlled, supported by HIM and are subservient to HIM. The fact that those Gods are also चेतनs is told clearly in the 23rd sloka here as देवान् देवयजो यान्ति मद्भक्ता यान्ति मामपि. So the word तनु here applies to the specific Individual Self (such as Indra, Agni and so on) existing as body of Paramatman. All the sentients are body to Paramatman and HE is the inner controller of them is told very clearly in Bruhadaranyaka Antaryami Brahmana refered here.
+
+मदीयाः तनवः इति अजानन् अपि यो यो यां यां मदीयाम् इन्द्रादिकां तनुं भक्तः श्रद्वया अर्चितुम् इच्छति, तस्य अजानतः अपि मत्तनुविषया एषा श्रद्धा इति अहम् अनुसन्धाय ताम् एव अचलां निर्विᲩां विदधामि अहम् ।
+
+So this worship is being done without the knowledge that those Gods are body of Paramatman.
+
+This is also told later as न तु मामभिजानन्ति तत्त्वेन (9-24). They do not know the reality fully. But even they do not have that knowledge, Paramatman thinks that the devotees worshipping HIS body only and makes sure their faith remains firm and they get the benefits they are seeking.
+
+अचलां श्रद्धाम् means – the faith remains steadfast without any obstacles till the benefits are obtained.
+
+When one garlands another person, the garland is decorating the body of the person but the Self is the one who rejoices. Even if the person garlanding is not aware that there is an atman inside, the person who is receiving the honour knows it and feels happy and will be favourably disposed towards the person who garlanded him. The same way, Paramatman does is what is told here.
+
+</details>
 </details>
 </details>
 
@@ -87,302 +135,6 @@ Even those other deities (Indra) constitute My body.[^gov_7_21_1] Though ignoran
 [^gov_7_21_3]: Cp. IV-11 Bh: Gi.
 
 Unwavering or firm faith=unhindered or undisturbed faith.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P60]] Sloka 21
-
-यो  
-यो यो  
-यो  
-यो यां  
-यां  
-यां यां  
-यां  
-यां तनुं  
-तनुं  
-तनुं भक्तः  
-भक्तः  
-भक्तः श्रद्धयार्चितुमिच्छ  
-श्रद्धयार्चितुमिच्छ  
-श्रद्धयार्चितुमिच्छति  
-ति  
-ति ।  
-तस्य  
-तस्य तस्याचलां  
-तस्याचलां  
-तस्याचलां श्रद्धां  
-श्रद्धां  
-श्रद्धां तामेव  
-तामेव  
-तामेव विदधाम्यहम्  
-विदधाम्यहम्  
-विदधाम्यहम् ।।।।।।।। 21 ॥  
-21 ॥  
-यो यो भक्त: Whichever devotee यां यां तनुं श्रद्धया अर्चितुम् इच्छति likes to worship with faith whichever  
-God who is the body of Paramatman तस्य तस्य for those devotees तामेव श्रद्धाम् that same faith  
-अचलां विदधामि I will make firm.  
-
-My devotees may like to worship other Gods. Whichever God they want to worship with faith, as those Gods are my body, I will make their faith stay firm with respect to those Gods.
-
-ता  
-ता अपि  
-अपि  
-अपि देवताः  
-देवताः  
-देवताः मदीयाः  
-मदीयाः  
-मदीयाः तनवः  
-तनवः  
-तनवः 'य आदित्ये  
-आदित्ये  
-आदित्ये तिष्ठ  
-तिष्ठ  
-तिष्ठन्न्न्न्…  
-
-…
-
-… यमादित्यो  
-यमादित्यो  
-यमादित्यो न वेद  
-वेद  
-वेद, , , , यस्यादित्यः  
-यस्यादित्यः  
-यस्यादित्यः शरीरम्  
-शरीरम्  
-शरीरम्' (  
-
-' (' (
-
-' (बृबृबृबृ. उ. 3-7-9)  
-
-9)
-
-इत्यादिश्रुतिभिः  
-इत्यादिश्रुतिभिः प्रतिपादिताः  
-प्रतिपादिताः  
-प्रतिपादिताः । मदीयाः  
-मदीयाः  
-मदीयाः तनवः  
-तनवः  
-तनवः इति  
-इति  
-इति अजानन्  
-अजानन्  
-अजानन् अपि  
-अपि  
-अपि यो  
-यो  
-यो यो  
-यो  
-यो यां  
-यां  
-यां यां  
-यां  
-यां मदीयाम्  
-मदीयाम्  
-मदीयाम् इन्द्रादिकां  
-इन्द्रादिकां  
-इन्द्रादिकां तनुं  
-तनुं  
-तनुं भक्तः  
-भक्तः  
-भक्तः श्रद्वया  
-श्रद्वया  
-अर्चितुम्  
-अर्चितुम् इच्छति  
-इच्छति  
-इच्छति, , , , तस्य  
-तस्य  
-तस्य तस्य  
-तस्य  
-तस्य अजानतः  
-अजानतः  
-अजानतः अपि  
-अपि  
-अपि मत्तनुविषया  
-मत्तनुविषया  
-मत्तनुविषया एषा  
-एषा  
-एषा श्रद्धा  
-श्रद्धा  
-श्रद्धा इति  
-इति  
-इति अहम्  
-अहम्  
-अहम् अनुसन्धाय  
-अनुसन्धाय  
-अनुसन्धाय ताम्  
-ताम्  
-ताम् एव  
-एव  
-एव अचलां  
-अचलां  
-अचलां निर्विᲩां  
-निर्विᲩां  
-विदधामि  
-विदधामि अहम्  
-अहम्  
-अहम् ।  
-
-Page 60 of 81
-
-[[P61]] ता  
-ता अपि  
-अपि  
-अपि देवताः  
-देवताः  
-देवताः मदीयाः  
-मदीयाः  
-मदीयाः तनवः  
-तनवः  
-तनवः 'य आदित्ये  
-आदित्ये  
-आदित्ये तिष्ठन्  
-तिष्ठन्  
-तिष्ठन्…  
-
-…
-
-… यमादित्यो  
-यमादित्यो  
-यमादित्यो न वेद  
-वेद  
-वेद, , , , यस्यादित्यः  
-यस्यादित्यः  
-यस्यादित्यः शरीरम्  
-शरीरम्  
-शरीरम्' (  
-
-' (' (
-
-' (बृबृबृबृ. उ. 3-7-9)  
-
-9)
-
-इत्यादिश्रुतिभिः  
-इत्यादिश्रुतिभिः प्रतिपादिताः  
-प्रतिपादिताः  
-प्रतिपादिताः – Those Gods are also my body only. This is established in shruti as ‘He  
-
-Those Gods are also my body only. This is established in shruti as ‘He who is in
-
-who is in आदित्य  
-आदित्य  
-आदित्य, , , , whom  
-
-whom
-
-whom आदित्य  
-आदित्य  
-आदित्य did not know, for WHOM  
-
-did not know, for WHOM
-
-did not know, for WHOM आदित्य  
-आदित्य  
-आदित्य is body’ etc.  
-
-is body’ etc.
-
-मदीयाः  
-मदीयाः तनवः  
-तनवः  
-तनवः इति  
-इति  
-इति अजानन्  
-अजानन्  
-अजानन् अपि  
-अपि  
-अपि यो  
-यो  
-यो यो  
-यो  
-यो यां  
-यां  
-यां यां  
-यां  
-यां मदीयाम्  
-मदीयाम्  
-मदीयाम् इन्द्रादिकां  
-इन्द्रादिकां  
-इन्द्रादिकां तनुं  
-तनुं  
-तनुं भक्तः  
-भक्तः  
-भक्तः श्रद्वया  
-श्रद्वया  
-श्रद्वया अर्चितुम्  
-अर्चितुम्  
-अर्चितुम् इच्छति  
-इच्छति  
-इच्छति, , , , तस्य  
-तस्य  
-तस्य तस्य  
-तस्य  
-अजानतः  
-अजानतः अपि  
-अपि  
-अपि मत्तनुविषया  
-मत्तनुविषया  
-मत्तनुविषया एषा  
-एषा  
-एषा श्रद्धा  
-श्रद्धा  
-श्रद्धा इति  
-इति  
-इति अहम्  
-अहम्  
-अहम् अनुसन्धाय  
-अनुसन्धाय  
-अनुसन्धाय ताम्  
-ताम्  
-ताम् एव  
-एव  
-एव अचलां  
-अचलां  
-अचलां निर्विᲩां  
-निर्विᲩां  
-निर्विᲩां विदधामि  
-विदधामि  
-विदधामि अहम्  
-हम्  
-हम् – Though the  
-
-Though the devotees do not know that those Gods are the body of Paramatman and they worship with faith Gods such as Indra and others who are the body of Paramatman, inspite of they not knowing, I will think that ‘This faith is towards Gods who are my will think that ‘This faith is towards Gods who are my body only’ and I will grace them in such a body only’ and I will grace them in such a way that their faith towards those Gods stays firm without any obstructions.
-
-Krishna says in this and next sloka that even to those who are interested in देवतान्तर (Gods other  
-than ME) and फलान्तर (benefits other than attaining ME), I will see that their faith responsible for  
-
-their worshipping those respective Gods stays firm without any obstacles and I will bestow the respective benefits to them. This only shows his utmost compassion towards all beings. What happens if Paramatman does not do so? Then those people would lose faith in other Gods also and would resort to unrighteous means to attain the benefits and would be lost. Paramatman
-
-who is परमकारुणिक – most compassionate, would not allow that to happen.  
-ता अपि देवताः मदीयाः तनवः 'य आदित्ये तिष्ठन्… यमादित्यो न वेद, यस्यादित्यः शरीरम्' (बृ. उ. 3-7-9)  
-इत्यादिश्रुतिभिः प्रतिपादिताः – Those Gods told as यां यां तनुम् – are HIS body only. It is not that  
-
-Paramatman HIMSELF is present in those forms because those Gods are all different sentient beings but inseparably associated with Lord as HIS body – controlled, supported by HIM and
-
-are subservient to HIM. The fact that those Gods are also चेतनs is told clearly in the 23rd sloka  
-here as देवान् देवयजो यान्ति मद्भक्ता यान्ति मामपि.  
-So the word तनु here applies to the specific Individual Self (such as Indra, Agni and so on)  
-
-existing as body of Paramatman. All the sentients are body to Paramatman and HE is the inner controller of them is told very clearly in Bruhadaranyaka Antaryami Brahmana refered here.
-
-मदीयाः तनवः इति अजानन् अपि यो यो यां यां मदीयाम् इन्द्रादिकां तनुं भक्तः श्रद्वया अर्चितुम् इच्छति, तस्य तस्य  
-अजानतः अपि मत्तनुविषया एषा श्रद्धा इति अहम् अनुसन्धाय ताम् एव अचलां निर्विᲩां विदधामि अहम् ।  
-
-Page 61 of 81 [[P62]] So this worship is being done without the knowledge that those Gods are body of Paramatman.
-
-This is also told later as न तु मामभिजानन्ति तत्त्वेन (9-24). They do not know the reality fully. But  
-
-even they do not have that knowledge, Paramatman thinks that the devotees worshipping HIS body only and makes sure their faith remains firm and they get the benefits they are seeking.
-
-अचलां श्रद्धाम् means – the faith remains steadfast without any obstacles till the benefits are  
-
-obtained.
-
-When one garlands another person, the garland is decorating the body of the person but the Self is the one who rejoices. Even if the person garlanding is not aware that there is an atman inside, the person who is receiving the honour knows it and feels happy and will be favourably disposed towards the person who garlanded him. The same way, Paramatman does is what is told here.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

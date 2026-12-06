@@ -99,6 +99,42 @@ title = "14 अनन्यचेताः सततम्"
 "यो मां स्मरति नित्यशः" इति।  
 एतद् अखिलम् अभिप्रेत्योक्तम् -- **एवम् ऐश्वर्यार्थिन** इत्यादि।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 8.14 8.14
+
+एवमैश्वर्यार्थिनः कैवल्यार्थिनश्च स्वप्राप्यानुगुणं भगवदुपासनप्रकार उक्तः । अथ ज्ञानिनो भगवदुपासनप्रकारं प्राप्तिप्रकारं चाह -
+
+Thus the mode of उपासना for an ऐश्वर्यार्थि and a कैवल्यार्थि as per their goal to be attained was taught. Next the mode of upasana for a ज्ञानि and the mode of his attainment ( mode of his attainment ( mode of his attainment (प्राप्य) is going to) is going to be told.
+
+The सङ्गति for this sloka is started with एवम्. That conveys several meanings as can be seen in the commentary here.
+
+It shows that though it looks as though the three types of seekers is not clear in the answers given to the questions starting with किं तत् ब्रह्म etc. and that अधियज्ञ and अन्तिमप्रत्यय are applicable to all three categories of seekers etc. there are many aspects which if we examine carefully will reveal that indeed there are upasana prakaras told for three types of seekers and that the latter ones among ऐश्वर्यार्थि, कैवल्यार्थि and ज्ञानि are superior to the former. All these are meant in this sangati bhashya.
+
+Though the अन्तिमस्मृति is common to ऐश्वर्यार्थि, कैवल्यार्थि and ज्ञानि, the mode of remembrance is different as their goals are different. Here the slokas 12, 13 and 14 are clearly talking of the modes of upasana for a कैवल्यार्थि and a ज्ञानि. So it gets established that slokas 8, 9 and 10 (starting with अभ्यासयोगयुक्तेन) are about a seeker after ऐश्वर्य.
+
+The words are very generic here and Swmay Deshika examines all these in detail. Words such as ब्रह्म, पुरुष and परमगति (told as परमां गतिम्) are words used in several contexts in different senses. Brahma is used to mean prakruti sometimes, Jivatma sometimes and Parabrahman in some places. So how to decide the meaning here is important. Other commentators mostly take it to mean parabrahman.
+
+There can be many questions here: as told in last sloka of 7th chapter ते ब्रह्म तद्विदुः, and in this chapter किं तद्ब्रह्म, अक्षरं ब्रह्म परमम् etc – why can’t the word be taken to mean Parabrahman in all these? And should not भूतभावोद्भवकरो विसर्गः be taken to mean जगत्सृष्टि? आधिभूत by the vyutpatti अधिभवति should mean प्राणिजात all beings. And slokas अन्तकाले च etc should be taken for a मुमुक्षु only. So there is only one अधिकारि addressed here and different ways of upasana are taught and not three adhikaris is the आक्षेप. Also, संसिद्धि परमां गताः (15), स याति परमां गतिम् (13), तमाहुः परमां गतिम् (21) – in all these the same meaning is to be taken. Also, परमं पुरुषं दिव्य म् (8), स तं परं पुरुषमुपैति दिव्य म् (10), पुरुषः स परः पार्थ भक्त्या लभ्यः त्वनन्यया (22) – all these cannot be interpreted as giving different meanings. All these are commented upon in other bhashyas in the same way and our bhashya is very different and unique. How can the interpretations be justified is the question. The answer is thus: In our bhashya all these slokas are very critically examined and the commentary establishes the meanings properly according to context and inline with Alavandar’s Gitartha Sangraha. There are three modes of upasana told here.
+
+Krishna clearly says अधियज्ञः अहमेव while it is not said अहमेव ब्रह्म and so just like अध्यात्म, ब्रह्म shabda should also be given different meaning. The words ब्रह्म and अक्षर are not abundantly used in रूढि to mean parabrahman. In the sloka, एवं सततयुक्ता ये भक्ताः त्वां पर्युपासते । येचाप्यक्षरमव्य क्तं
+
+तेषां के योगवित्तमाः (12-1), the अक्षर शब्द means प्रत्यगात्मस्वरूप who is अव्य क्त to चक्षुस् and other sense organs. Similarly, in द्वे रूपे ब्रह्मणस्तस्य मूर्तं चामूर्तमेव च । क्षराक्षरस्वरूपे ते सर्वभूतेषु च स्थिते । अक्षरं तत्परं ब्रह्म क्षरं सर्वमिदं जगत् (वि. 1-22-55, 56) the words अक्षर and ब्रह्म mean परिशुद्धात्मविषय as can be found in शारीरकभाष्य or श्रीभाष्य. So in किं तद्ब्रह्म the word ब्रह्म has to be different from paramtaman and can only be परिशुद्धात्म and is used as औपचारिक. Later here in 21st sloka it is said अ क्तोऽक्षर इत्युक्तः. Same way in slokas ये चाप्यक्षरमव्य क्तं (12-3), ये त्वक्षरमनिर्देश्यम्, क्षरश्चाक्षर एव च (15-16) – the word अक्षर means someone different from Paramtaman. The word संसिद्धि also is used along with परमगति and hence it should be taken as something different from परमगति. That is why स्वभाव and other words are commented according to the aspects to be known and put to practice by the three categories of seekers.
+
+The objection that अन्तिमस्मॄति is not needed for ऐश्वर्यार्थिs is set aside by the pramana in Shrimadbhagavata in Dhruva charita भक्ति हरौ भगवति प्रवहन् (भा.4-9-11) etc. And even though the words ब्रह्म-पुरुष-परगति etc mean परमात्मभजन-तत्प्राप्ति etc they cannot be taken to apply to one category of seeker alone.
+
+First it is said that the प्राण has to be positioned in between eyebrows and Paramatman has to be meditated upon there. Then it is said that प्राण has to be positioned in शिरस् and Paramatman has to be meditated upon in the lotus of the heart and that it is only related to the remembrance at the time of departing from the body. There is difference in स्थान or place where Prana and
+
+Paramtaman have to be positioned and meditated upon etc and so they cannot be for the same
+
+अधिकारि and they also do not apply for meditations which are prescribed at different times for the same अधिकारि also because the mode of उपासना itself is different. So these modes of उपासनाs which are quite opposed to each other can only apply to different अधिकारिs. And if we examine the Upanishats, in Chandogya it is said that when one departs the body through the मूर्धन्यनाडि one attains मोक्ष. When one departs through other places such as भ्रूमध्य they attain different गतिs – शतं चैका हृदयस्य नाड्यः तासां मूर्धानमभिनिस्सृतैका तयोर्ध्वमायन् अमृतत्वमेति विष्वङन्या उत्क्रमणे भवन्ति ।
+
+It was told in Bhashya earlier that the यत् शब्द found in slokas जरामरणमोक्षाय (7-29) and साधिभूताधिदैवं माम् (7-30) indicate different adhikaris. In the same way here also अणोरणीयांसमनुस्मरेत् यः (8-9), यः प्रयाति त्यजन् देहम् (13), यो मां स्मरति नित्यशः (14) indicate अधिकारिभेद. अनन्यचेताः सततं यो मां स्मरति नित्यशः ।  
+तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥ 14 ॥  
+पार्थ Hey Arjuna, नित्यशः from the time of starting upasana सततम् at all times अनन्यचेताः यः मां स्मरति not thinking of anything else in his mind whichever devotee contemplates on ME तस्य नित्ययुक्तस्य to such devotee who is always wanting nityayoga योगिनः such bhaktiyogi अहं सुलभः I am easy to attain; I am only the goal.
+
+</details>
 </details>
 
 **नित्यशो माम्** उद्योग-प्रभृति **सततं** सर्व-कालम् **अनन्य-चेता यः स्मरति**  
@@ -131,6 +167,17 @@ title = "14 अनन्यचेताः सततम्"
 भगवत्-प्राप्तेः फलान्तरेभ्योऽतिशयित-फलत्वात् तत्-प्राप्तौ प्रयासातिरेक-सम्भावना-व्यवच्छेदाय **सुलभ**-पदम् इत्य् अभिप्रायेणाह -- **सुप्रापश् चेति**।  
 अकृच्छ्रेण प्राप्य इत्य् अर्थः।  
 "ईषद्-दुस्-सुषु कृच्छ्राकृच्छ्रार्थेषु खल्" \[अष्टा.3।3।126\] इत्य् अनुशिष्यते।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+‘ (
+
+‘ (गी. 10. 10. 10-10, 11) इति ।  
+नित्यशः मामुद्योगप्रभृति सततं – सर्वकालम् अनन्यचेताः यः स्मरति – अत्यर्थमत्प्रियत्वेन मत्स्मृत्या विना आत्म आत्मधारणमलभमानो निरतिशयप्रियां स्मृति यः करोति, - Right from the time Upasana is started, all the time, because of having excessive devotion or love towards ME not able to sustain existence itself without contemplating on ME one who does most lovable contemplation on ME, lation on ME,
+
+– For him, who is desiring eternal association with ME, to such a Yogi I am only the goal of attainment and not my aspects of wealth and others. I am also easily attainable by HIM. ealth and others. I am also easily attainable by HIM.
+
 </details>
 </details>
 
@@ -168,6 +215,28 @@ I Myself grant him the capacity to attain full maturity in devotional practice n
 **अहम् एवेति** परम-कारुणिकस्य ममैवायं भर इत्य् अभिप्रायः।  
 **तस्याहं सुलभः** इत्यादेर् उक्तार्थ-परत्व-स्थिरीकरणाय अस्यैवार्थस्य वक्ष्यमाणं विस्तरम् उदाहृत-श्रुत्य्-उपबृंहण-रूपं दर्शयति -- **वक्ष्यते चेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तद्वियोगमसहमानो अहमेव तं वृणे । मत्प्राप्त्यनुगुण उपासविपाकं तद्विरोधिनिरसनम् अत्यर्थमत्प्रियत्वादिकं चाहमेव ददामि इत्यर्थः - Not able to tolerate separation from him, I will only take HIM to my fold. M Not able to tolerate separation from him, I will only take HIM to my fold. Means, the eans, the intensity of meditation needed to attain ME, destruction of any obstructions, the state of MY being most dear to HIM – all these I will grant HIM MYSELF.
+
+‘ (
+
+‘ (गी. 10. 10. 10-10, 11) इति – Does not shruti say this as ‘whoever this Paramatman choses, by HIM
+
+HIM only HE is attainable’. It will also be told later here as, ‘those who are नित्ययुक्तs, are worshipping ME with love, to such devotees I will grant that बुद्धियोग by which they can attain ME’. ‘To show MY compassion to them I will stay always in their very mind and with the shining Y compassion to them I will stay always in their very mind and with the shining light of knowledge I will dispel the darkness of the nature of indulgence in experience of sense objects which arises from ignorance’.
+
+नित्यशः मामुद्योगप्रभृति – From the time upasana is started. That means not desiring experience of individual self and others.
+
+सततं – सर्वकालम् – All the time. This shows there is no repetition – पुनरुक्ति here. अनन्यचेताः यः स्मरति – अत्यर्थमत्प्रियत्वेन मत्स्मृत्या विना आत्मधारणमलभमानो निरतिशयप्रियां स्मृति यः करोति, - The स्मृति told here is भक्तिरूपापन्न and that is indicated by अनन्यचेताः. Because it is not possible to live without such contemplation it is incessant – without any break – अविच्छिन्न. तस्य, नित्ययुक्तस्य – नित्ययोगं काङ्क्षमाणस्य – The fruit is also अव्यवहित – without any break in between योगिनोऽहं सुलभः - अहमेव प्राप्यः, न मद्भावः ऐश्वर्यादिकः सुप्रापश्च – The word अहम् is about ईश्वर. And because all other benefits other than attaining HIM are eliminated here, bhashya is अहम् एव. To the doubt that because attaining Bhagavan is the most coveted is it also the most difficult and should one toil much more compared to other benefits, the answer is योगिनोऽहं सुलभः. सुप्रापः means without much difficulty he is attainable.
+
+तद्वियोगमसहमानो अहमेव तं वृणे – The सौलभ्य of ईश्वर who is आश्रितवत्सल is due to HIS अनुराग and that is not अतिवाद and justified as there is also shruti pramana for the same – यमेवैष वृणुते तेन लभ्यः.
+
+मत्प्राप्त्यनुगुण उपासनविपाकं – The word वरण in यमेवैष वृणुते indicates this meaning. The word वरण does not mean accepting in शेषत्व, शरीरत्व and such forms because they are all always present. It is also not about प्राप्तिप्रदान because in that case तेन लभ्यः would become पुनरुक्ति. So it cannot with respect to any other form and hence explained as मत्प्राप्त्यनुगुण उपासनविपाकम्. Here विपाक means ध्रुवानुस्मृतिरूपत्व, दर्शनसमानाकारत्व and such aspects. तद्विरोधिनिरसनम् – Whatever is obstructing such attainment such as दुष्कृतs (bad deeds), रजस्, तमस्, राग, द्वेष etc. It is Bhagavan only who destroys them. अत्यर्थमत्प्रियत्वादिकं – means having unsurpassed love. The word आदि in मत्प्रियत्वादिकम् indicates whatever is needed till one attains the पर्यङ्क in परमपद. चाहमेव ददामि इत्यर्थः - अहमेव shows that Bhagavan is telling ‘all these are my responsibility and I only will take care’.
+
+I will most lovingly bestow that buddhi yoga by which they can attain ME. I will destroy the darkness of the nature of indulgence in sense experiences by the bright light of knowledge of my auspicious qualities.
+
+</details>
 </details>
 </details>
 
@@ -204,545 +273,6 @@ Out of feeling grace for them, I occupy the stream of their thoughts; and, by th
 [^gov_8_14_3]: The Mode of Meditation for the God-seeker, is explained away at full length in Lectures IX, X and XII (read verses IX-14, 15 for example). Read Bhāg: III-25-35.
 
 Now the remaining part of the Lecture is devoted to show that there is no return for the God-lover (jñānī), and soul-lover (kavaly-ārthi), but there is return for the fortune-lover (aiṣvary-ārthī).
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P26]] Sloka 8.14 8.14
-
-एवमैश्वर्यार्थिन  
-एवमैश्वर्यार्थिन: : : : कैवल्यार्थिनश्च  
-कैवल्यार्थिनश्च  
-स्वप्राप्यानुगुणंस्  
-वप्राप्यानुगुणंस्  
-वप्राप्यानुगुणं भगवदुपासनप्रकार  
-भगवदुपासनप्रकार  
-भगवदुपासनप्रकार उक्त  
-उक्त  
-उक्त: : : : । अथ  
-अथ  
-अथ ज्ञानिनो  
-ज्ञानिनो  
-ज्ञानिनो भगवदु  
-भगवदु  
-भगवदुपासनप्रकारं  
-पासनप्रकारं  
-पासनप्रकारं प्राप्तिप्रकारं  
-प्राप्तिप्रकारं  
-चाह  
-चाह -  
-
-Thus the mode of
-
-Thus the mode of उपासना  
-उपासना  
-उपासना for an  
-
-for an
-
-for an ऐश्वर्यार्थि  
-ऐश्वर्यार्थि  
-ऐश्वर्यार्थि and a  
-
-and a
-
-and a कैवल्यार्थि  
-कैवल्यार्थि  
-कैवल्यार्थि as per their goal to be attained was  
-
-as per their goal to be attained was taught. Next the mode of upasana for a
-
-taught. Next the mode of upasana for a ज्ञानि  
-ज्ञानि  
-ज्ञानि and  
-
-and and the the the mode of his attainment ( mode of his attainment (
-
-mode of his attainment (प्राप्य  
-प्राप्य  
-प्राप्य) is going to  
-
-) is going to be told.
-
-The सङ्गति for this sloka is started with एवम्. That conveys several meanings as can be seen in  
-
-the commentary here.
-
-It shows that though it looks as though the three types of seekers is not clear in the answers
-
-given to the questions starting with किं तत् ब्रह्म etc. and that अधियज्ञ and अन्तिमप्रत्यय are applicable  
-
-to all three categories of seekers etc. there are many aspects which if we examine carefully will reveal that indeed there are upasana prakaras told for three types of seekers and that the latter
-
-ones among ऐश्वर्यार्थि, कैवल्यार्थि and ज्ञानि are superior to the former. All these are meant in this  
-
-sangati bhashya.
-
-Page 26 of 57
-
-[[P27]] Though the अन्तिमस्मृति is common to ऐश्वर्यार्थि, कैवल्यार्थि and ज्ञानि, the mode of remembrance is  
-
-different as their goals are different. Here the slokas 12, 13 and 14 are clearly talking of the
-
-modes of upasana for a कैवल्यार्थि and a ज्ञानि. So it gets established that slokas 8, 9 and 10  
-(starting with अभ्यासयोगयुक्तेन) are about a seeker after ऐश्वर्य.  
-
-The words are very generic here and Swmay Deshika examines all these in detail. Words such
-
-as ब्रह्म, पुरुष and परमगति (told as परमां गतिम्) are words used in several contexts in different  
-
-senses. Brahma is used to mean prakruti sometimes, Jivatma sometimes and Parabrahman in some places. So how to decide the meaning here is important. Other commentators mostly take it to mean parabrahman.
-
-There can be many questions here: as told in last sloka of 7th chapter ते ब्रह्म तद्विदु:, and in this  
-chapter किं तद्ब्रह्म, अक्षरं ब्रह्म परमम् etc – why can’t the word be taken to mean Parabrahman in all  
-these? And should not भूतभावोद्भवकरो विसर्ग: be taken to mean जगत्सृष्टि? आधिभूत by the vyutpatti  
-अधिभवति should mean प्राणिजात all beings. And slokas अन्तकाले च etc should be taken for a मुमुक्षु  
-only. So there is only one अधिकारि addressed here and different ways of upasana are taught and  
-not three adhikaris is the आक्षेप. Also, संसिद्धि परमां गता: (15), स याति परमां गतिम् (13), तमाहु: परमां  
-गतिम् (21) – in all these the same meaning is to be taken. Also, परमं पुरुषं दिव्य  
-म् (8), स तं परं  
-पुरुषमुपैति दिव्य  
-म् (10), पुरुष: स पर: पार्थ भक्त्या लभ्य: त्वनन्यया (22) – all these cannot be interpreted as  
-
-giving different meanings. All these are commented upon in other bhashyas in the same way and our bhashya is very different and unique. How can the interpretations be justified is the question. The answer is thus: In our bhashya all these slokas are very critically examined and the commentary establishes the meanings properly according to context and inline with Alavandar’s Gitartha Sangraha. There are three modes of upasana told here.
-
-Krishna clearly says अधियज्ञ: अहमेव while it is not said अहमेव ब्रह्म and so just like अध्यात्म, ब्रह्म  
-shabda should also be given different meaning. The words ब्रह्म and अक्षर are not abundantly  
-used in रूढि to mean parabrahman. In the sloka, एवं सततयुक्ता ये भक्ता: त्वां पर्युपासते । येचाप्यक्षरमव्य  
-क्तं  
-
-Page 27 of 57
-
-[[P28]] तेषां के योगवित्तमा: (12-1), the अक्षर शब्द means प्रत्यगात्मस्वरूप who is अव्य  
-क्त to चक्षुस् and other sense  
-organs. Similarly, in द्वे रूपे ब्रह्मणस्तस्य मूर्तं चामूर्तमेव च । क्षराक्षरस्वरूपे ते सर्वभूतेषु च स्थिते । अक्षरं तत्परं ब्रह्म  
-क्षरं सर्वमिदं जगत् (वि. 1-22-55, 56) the words अक्षर and ब्रह्म mean परिशुद्धात्मविषय as can be found in  
-शारीरकभाष्य or श्रीभाष्य. So in किं तद्ब्रह्म the word ब्रह्म has to be different from paramtaman and can  
-only be परिशुद्धात्म and is used as औपचारिक. Later here in 21st sloka it is said अ  
-क्तोऽक्षर इत्युक्त:.  
-Same way in slokas ये चाप्यक्षरमव्य  
-क्तं (12-3), ये त्वक्षरमनिर्देश्यम्, क्षरश्च  
-ाक्षर एव च (15-16) – the word  
-अक्षर means someone different from Paramtaman.  
-The word संसिद्धि also is used along with परमगति and hence it should be taken as something  
-different from परमगति. That is why स्वभाव and other words are commented according to the  
-
-aspects to be known and put to practice by the three categories of seekers.
-
-The objection that अन्तिमस्मॄति is not needed for ऐश्वर्यार्थिs is set aside by the pramana in  
-Shrimadbhagavata in Dhruva charita भक्ति हरौ भगवति प्रवहन् (भा.4-9-11) etc. And even though the  
-words ब्रह्म-पुरुष-परगति etc mean परमात्मभजन-तत्प्राप्ति etc they cannot be taken to apply to one  
-
-category of seeker alone.
-
-First it is said that the प्राण has to be positioned in between eyebrows and Paramatman has to be  
-meditated upon there. Then it is said that प्राण has to be positioned in शिरस् and Paramatman has  
-
-to be meditated upon in the lotus of the heart and that it is only related to the remembrance at
-
-the time of departing from the body. There is difference in स्थान or place where Prana and  
-
-Paramtaman have to be positioned and meditated upon etc and so they cannot be for the same
-
-अधिकारि and they also do not apply for meditations which are prescribed at different times for the  
-same अधिकारि also because the mode of उपासना itself is different. So these modes of उपासनाs  
-which are quite opposed to each other can only apply to different अधिकारिs. And if we examine  
-the Upanishats, in Chandogya it is said that when one departs the body through the मूर्धन्यनाडि  
-one attains मोक्ष. When one departs through other places such as भ्रूमध्य they attain different गतिs  
-– शतं चैका हृदयस्य नाड्य: तासां मूर्धानमभिनिस्सृतैका तयोर्ध्वमायन् अमृतत्वमेति विष्वङन्या उत्क्रमणे भवन्ति ।  
-
-Page 28 of 57
-
-[[P29]] It was told in Bhashya earlier that the यत् शब्द found in slokas जरामरणमोक्षाय (7-29) and  
-साधिभूताधिदैवं माम् (7-30) indicate different adhikaris. In the same way here also  
-अणोरणीयांसमनुस्मरेत् य: (8-9), य: प्रयाति त्यजन् देहम् (13), यो मां स्मरति नित्यश: (14) indicate अधिकारिभेद.  
-अनन्यचेताः  
-अनन्यचेताः सततं  
-सततं  
-सततं यो  
-यो  
-यो मां  
-मां  
-मां स्मरतिस्  
-मरतिस्  
-मरति नित्यशः  
-नित्यशः  
-नित्यशः ।  
-तस्याहं  
-तस्याहं सुलभः  
-सुलभः  
-सुलभः पार्थ  
-पार्थ  
-पार्थ नित्ययुक्तस्य  
-नित्ययुक्तस्य  
-नित्ययुक्तस्य योगिनः  
-योगिनः  
-योगिनः ।।।।।।।। 14 ॥  
-14 ॥  
-पार्थ Hey Arjuna, नित्यश: from the time of starting upasana सततम् at all times अनन्यचेता: य: मां स्मरति  
-not thinking of anything else in his mind whichever devotee contemplates on ME तस्य नित्ययुक्तस्य  
-to such devotee who is always wanting nityayoga योगिन: such bhaktiyogi अहं सुलभ: I am easy to  
-
-attain; I am only the goal.
-
-नित्यश  
-नित्यश: : : : मामुद्योगप्रभृति  
-मामुद्योगप्रभृति  
-मामुद्योगप्रभृति सततं  
-सततं  
-सततं – सर्वकालम्  
-सर्वकालम्  
-सर्वकालम् अनन्यचेता  
-अनन्यचेता  
-अनन्यचेता: : : : य: : : : स्मरतिस्  
-मरतिस्  
-मरति – अत्यर्थमत्प्रियत्वेन  
-अत्यर्थमत्प्रियत्वेन  
-अत्यर्थमत्प्रियत्वेन मत्स्मृत्या  
-मत्स्मृत्या  
-मत्स्मृत्या विना  
-विना  
-आत्मधारणमलभमानो  
-आत्मधारणमलभमानो निरतिशयप्रियां  
-निरतिशयप्रियां  
-निरतिशयप्रियां स्मृतिस्  
-मृतिस्  
-मृति य: : : : करोति  
-करोति  
-करोति, , , , तस्य  
-तस्य  
-तस्य, , , , नित्ययुक्तस्य  
-नित्ययुक्तस्य  
-नित्ययुक्तस्य – नित्ययोगं  
-नित्ययोगं  
-नित्ययोगं काङ्क्षमाणस्य  
-काङ्क्षमाणस्य  
-काङ्क्षमाणस्य योगिनोऽहं  
-योगिनोऽहं  
-सुलभ  
-सुलभ: : : : - अहमेव  
-अहमेव  
-अहमेव प्राप्य  
-प्राप्य  
-प्राप्य:,  
-
-:,
-
-:, न मद्भाव  
-मद्भाव  
-मद्भाव: : : : ऐश्वर्यादिक  
-ऐश्वर्यादिक  
-ऐश्वर्यादिक:, सुप्रापश्च  
-सुप्रापश्च  
-। तद्वियोगमसहमानो  
-तद्वियोगमसहमानो  
-तद्वियोगमसहमानो अहमेव  
-अहमेव  
-अहमेव तंतंतंतं वृणे  
-वृणे  
-वृणे । मत्प्राप्त्यनुगुण  
-मत्प्राप्त्यनुगुण  
-उपास  
-उपासनविपाकं  
-विपाकं  
-विपाकं तद्विरोधिनिरसनम्  
-तद्विरोधिनिरसनम्  
-तद्विरोधिनिरसनम् अत्यर्थमत्प्रियत्वादिकं  
-अत्यर्थमत्प्रियत्वादिकं  
-अत्यर्थमत्प्रियत्वादिकं चाहमेव  
-चाहमेव  
-चाहमेव ददामि  
-ददामि  
-ददामि इत्यर्थ  
-इत्यर्थ  
-इत्यर्थ: : : : । ‘यमेवैष  
-यमेवैष  
-यमेवैष वृणुते  
-वृणुते  
-वृणुते तेन  
-तेन  
-तेन लभ्य  
-लभ्य  
-लभ्य:’ (  
-
-:’ (
-
-:’ (मुमुमुमु. 3  
-
-. 3 . 3-2-3)
-
-3)
-
-इति  
-इति हि  
-हि  
-हि श्रूयते  
-श्रूयते  
-श्रूयते । वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते च ‘तेषां  
-तेषां  
-तेषां सततयुक्तानां  
-सततयुक्तानां  
-सततयुक्तानां भजतां  
-भजतां  
-भजतां प्रीतिपूर्व  
-प्रीतिपूर्व  
-प्रीतिपूर्वकम्  
-कम्  
-कम् । ददामि  
-ददामि  
-ददामि बुद्धियोगं  
-बुद्धियोगं  
-बुद्धियोगं तंतंतंतं येन  
-येन  
-येन मामुपयान्ति  
-मामुपयान्ति  
-मामुपयान्ति तेतेतेते ॥  
-तेषामेवानुकम्पार्थम्  
-तेषामेवानुकम्पार्थम् अहमज्ञानजं  
-अहमज्ञानजं  
-अहमज्ञानजं तम  
-तम  
-तम: : : : । नाशयामि  
-नाशयामि  
-नाशयामि आत्मभावस्थो  
-आत्मभावस्थो  
-आत्मभावस्थो ज्ञानदीपेन  
-ज्ञानदीपेन  
-ज्ञानदीपेन भास्वता  
-भास्वता  
-भास्वता ॥‘ (  
-
-‘ (
-
-‘ (गी  
-गी  
-गी. 10  
-
-. 10 . 10-10, 11)
-
-10, 11)
-
-10, 11) इति  
-इति  
-इति ।  
-नित्यश  
-नित्यश: : : : मामुद्योगप्रभृति  
-मामुद्योगप्रभृति  
-मामुद्योगप्रभृति सततं  
-सततं  
-सततं – सर्वकालम्  
-सर्वकालम्  
-सर्वकालम् अनन्यचेता  
-अनन्यचेता  
-अनन्यचेता: : : : य: : : : स्मरतिस्  
-मरतिस्  
-मरति – अत्यर्थमत्प्रियत्वेन  
-अत्यर्थमत्प्रियत्वेन  
-अत्यर्थमत्प्रियत्वेन मत्स्मृत्या  
-मत्स्मृत्या  
-मत्स्मृत्या विना  
-विना  
-आत्म  
-आत्मधारणमलभमानो  
-धारणमलभमानो  
-धारणमलभमानो निरतिशयप्रियां  
-निरतिशयप्रियां  
-निरतिशयप्रियां स्मृतिस्  
-मृतिस्  
-मृति य: : : : करोति  
-करोति  
-करोति, , , , - Right from the time Upasana is started, all the  
-
-Right from the time Upasana is started, all the time, because of having excessive devotion or love towards ME not able to sustain existence itself without contemplating on ME one who does most lovable contemp itself without contemplating on ME one who does most lovable contemplation on ME, lation on ME,
-
-तस्य  
-तस्य, , , , नित्ययुक्तस्य  
-नित्ययुक्तस्य  
-नित्ययुक्तस्य – नित्ययोगं  
-नित्ययोगं  
-नित्ययोगं काङ्क्षमाणस्य  
-काङ्क्षमाणस्य  
-काङ्क्षमाणस्य योगिनोऽहं  
-योगिनोऽहं  
-योगिनोऽहं सुलभ  
-सुलभ  
-सुलभ: : : : - अहमेव  
-अहमेव  
-अहमेव प्राप्य  
-प्राप्य  
-प्राप्य:,  
-
-:,
-
-:, न मद्भाव  
-मद्भाव  
-मद्भाव: : : : ऐश्वर्यादिक  
-ऐश्वर्यादिक  
-ऐश्वर्यादिक:,  
-
-:,
-
-:, सुप्रापश्च  
-सुप्रापश्च  
-
-– For him, who is desiring eternal association with ME, to such a Yogi I am only the goal of attainment and not my aspects of w attainment and not my aspects of wealth and others. I am also easily attainable by HIM. ealth and others. I am also easily attainable by HIM.
-
-तद्वियोगमसहमानो  
-तद्वियोगमसहमानो अहमेव  
-अहमेव  
-अहमेव तंतंतंतं वृणे  
-वृणे  
-वृणे । मत्प्राप्त्यनुगुण  
-मत्प्राप्त्यनुगुण  
-मत्प्राप्त्यनुगुण उपासविपाकं  
-उपासविपाकं  
-उपासविपाकं तद्विरोधिनिरसनम्  
-तद्विरोधिनिरसनम्  
-तद्विरोधिनिरसनम् अत्यर्थमत्प्रियत्वादिकं  
-अत्यर्थमत्प्रियत्वादिकं  
-अत्यर्थमत्प्रियत्वादिकं चाहमेव  
-चाहमेव  
-चाहमेव ददामि  
-ददामि  
-इत्यर्थ  
-इत्यर्थ: : : : - Not able to tolerate separation from him, I will only take HIM to my fold. M  
-
-Not able to tolerate separation from him, I will only take HIM to my fold. M Not able to tolerate separation from him, I will only take HIM to my fold. Means, the eans, the Page 29 of 57 [[P30]] intensity of meditation needed to attain ME, destruction of any obstructions, the state of MY being most dear to HIM being most dear to HIM – all these I will grant HIM MYSELF. all these I will grant HIM MYSELF.
-
-‘यमेवैष  
-यमेवैष  
-यमेवैष वृणुते  
-वृणुते  
-वृणुते तेन  
-तेन  
-तेन लभ्य  
-लभ्य  
-लभ्य:’ (  
-
-:’ (
-
-:’ (मुमुमुमु. 3  
-
-. 3 . 3-2-3)
-
-3)
-
-3) इति  
-इति  
-इति हि  
-हि  
-हि श्रूयते  
-श्रूयते  
-श्रूयते । वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते च ‘तेषां  
-तेषां  
-तेषां सततयुक्तानां  
-सततयुक्तानां  
-सततयुक्तानां भजतां  
-भजतां  
-भजतां प्रीतिपूर्वकम्  
-प्रीतिपूर्वकम्  
-प्रीतिपूर्वकम् । ददामि  
-ददामि  
-बुद्धियोगं  
-बुद्धियोगं तंतंतंतं येन  
-येन  
-येन मामुपयान्ति  
-मामुपयान्ति  
-मामुपयान्ति तेतेतेते ॥ तेषामेवानुकम्पार्थम्  
-तेषामेवानुकम्पार्थम्  
-तेषामेवानुकम्पार्थम् अहमज्ञानजं  
-अहमज्ञानजं  
-अहमज्ञानजं तम  
-तम  
-तम: : : : । नाशयामि  
-नाशयामि  
-नाशयामि आत्मभावस्थो  
-आत्मभावस्थो  
-आत्मभावस्थो ज्ञानदीपेन  
-ज्ञानदीपेन  
-ज्ञानदीपेन भास्वता  
-भास्वता  
-॥‘ (  
-
-‘ (
-
-‘ (गी  
-गी  
-गी. 10  
-
-. 10 . 10-10, 11)
-
-10, 11)
-
-10, 11) इति  
-इति  
-इति – Does not shruti say this as ‘whoever this Paramatman choses,  
-
-Does not shruti say this as ‘whoever this Paramatman choses, Does not shruti say this as ‘whoever this Paramatman choses, by by by HIM
-
-HIM  
-
-only HE is attainable’. It only HE is attainable’. It will also be told later here as, ‘those who are will also be told later here as, ‘those who are
-
-will also be told later here as, ‘those who are नित्ययुक्त  
-नित्ययुक्त  
-नित्ययुक्तs, are worshipping  
-
-s, are worshipping ME with love, to such devotees I will grant that
-
-ME with love, to such devotees I will grant that बुद्धियोग  
-बुद्धियोग  
-बुद्धियोग by which  
-
-by which by which they can attain ME’. ‘To show they can attain ME’. ‘To show MY compassion to them I will stay always in their very mind and with the shining Y compassion to them I will stay always in their very mind and with the shining Y compassion to them I will stay always in their very mind and with the shining light of light of knowledge I will dispel the darkness of the nature of indulgence in experience of sense objects which arises from ignorance’.
-
-नित्यश: मामुद्योगप्रभृति – From the time upasana is started. That means not desiring experience of  
-
-individual self and others.
-
-सततं – सर्वकालम् – All the time. This shows there is no repetition – पुनरुक्ति here.  
-अनन्यचेता: य: स्मरति – अत्यर्थमत्प्रियत्वेन मत्स्मृत्या विना आत्मधारणमलभमानो निरतिशयप्रियां स्मृति य: करोति, -  
-The स्मृति told here is भक्तिरूपापन्न and that is indicated by अनन्यचेता:. Because it is not possible to  
-live without such contemplation it is incessant – without any break – अविच्छिन्न.  
-तस्य, नित्ययुक्तस्य – नित्ययोगं काङ्क्षमाणस्य – The fruit is also अव्य  
-वहित – without any break in between  
-योगिनोऽहं सुलभ: - अहमेव प्राप्य:, न मद्भाव: ऐश्वर्यादिक: सुप्रापश्च  
-– The word अहम् is about ईश्वर. And  
-because all other benefits other than attaining HIM are eliminated here, bhashya is अहम् एव. To  
-
-the doubt that because attaining Bhagavan is the most coveted is it also the most difficult and
-
-should one toil much more compared to other benefits, the answer is योगिनोऽहं सुलभ:. सुप्राप:  
-
-means without much difficulty he is attainable.
-
-तद्वियोगमसहमानो अहमेव तं वृणे – The सौलभ्य of ईश्वर who is आश्रितवत्सल is due to HIS अनुराग and that  
-is not अतिवाद and justified as there is also shruti pramana for the same – यमेवैष वृणुते तेन लभ्य:.  
-
-Page 30 of 57
-
-[[P31]] मत्प्राप्त्यनुगुण उपासनविपाकं – The word वरण in यमेवैष वृणुते indicates this meaning. The word वरण  
-does not mean accepting in शेषत्व, शरीरत्व and such forms because they are all always present.  
-It is also not about प्राप्तिप्रदान because in that case तेन लभ्य: would become पुनरुक्ति. So it cannot  
-with respect to any other form and hence explained as मत्प्राप्त्यनुगुण उपासनविपाकम्. Here विपाक  
-means ध्रुवानुस्मृतिरूपत्व, दर्शनसमानाकारत्व and such aspects.  
-तद्विरोधिनिरसनम् – Whatever is obstructing such attainment such as दुष्कृतs (bad deeds), रजस्,  
-तमस्, राग, द्वेष etc. It is Bhagavan only who destroys them.  
-अत्यर्थमत्प्रियत्वादिकं – means having unsurpassed love. The word आदि in मत्प्रियत्वादिकम् indicates  
-whatever is needed till one attains the पर्यङ्क in परमपद.  
-चाहमेव ददामि इत्यर्थ: - अहमेव shows that Bhagavan is telling ‘all these are my responsibility and I  
-
-only will take care’.
-
-‘यमेवैष वृणुते तेन लभ्य:’ (मु. 3-2-3) इति हि श्रूयते । वक्ष्यते च ‘तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम् । ददामि  
-बुद्धियोगं तं येन मामुपयान्ति ते ॥ तेषामेवानुकम्पार्थम् अहमज्ञानजं तम: । नाशयामि आत्मभावस्थो ज्ञानदीपेन भास्वता  
-॥‘ (गी. 10-10, 11) इति ।  
-
-I will most lovingly bestow that buddhi yoga by which they can attain ME. I will destroy the darkness of the nature of indulgence in sense experiences by the bright light of knowledge of my auspicious qualities.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

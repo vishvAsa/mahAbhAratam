@@ -99,6 +99,39 @@ Thus in the second chapter, the Lord wanted to remove the delusion of Arjuna, wh
 **स्थित-प्रज्ञता-योगेत्य्** अत्र स्थित-प्रज्ञता-शब्दो योग-शब्देन सह विशेषण-विशेष्य-भावेन द्वन्द्वेन वाऽत्र समस्यते;  
 "योगाख्यं फलम्" इत्य् अपि पूर्वं (2.53) पृथग् उक्तेः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+पार्थ Hey Arjuna, एषा ब्राह्मी स्थितिः this is the steady state which makes one attain the experience of the Atman, एनां प्राप्य having attained this steadfastness in निष्कामकर्म, न विमु ति will not be subjected to मोह again, meaning will not get into संसार again. अन्तकालेऽपि Even if it is during end stage of ones life अस्यां स्थित्वा if one is able to achieve this steadfastness निर्वाणं ब्रह्म ऋच्छति he will attain the Atman of the nature of pure bliss.
+
+Such a steady state makes one attain the experience of the Individual Self and having attained such steadfastness in the duties done without desire, one will not come into contact with the cycle of birth and death. Even if one attains such a state in old age, he will still attain the Individual Self if the nature of pure bliss.
+
+6) इति ।  
+This steadfastness in असङ्गकर्म with the knowledge of the Atman as eternal, gets one स्थितप्रज्ञता. This state is ब्राह्मीस्थितिः - means that this state is the way to get associated with Brahman. One who gets this steadfastness in निष्कामकर्म will never be lost or undergo मोह, meaning he will not get संसार of the nature of birth and death again. Even if one is able to attain this state in old age, he will get the experience of the blissful Brahman meaning the Atman who has only bliss as his nature.
+
+Thus Arjuna was not knowing the true nature of the Atman and the fact that the karma called yuddha is the means to realize such Atman and had decided to retire from waging the war due to the confused wrong knowledge that body only is the Atman. To such an Arjuna, in order to pacify his confusion or मोह, in this second chapter the following are
+
+taught: The knowledge about the real nature of the eternal Atman, the knowledge or steadfastmind that is to be attained which is pertaining to कर्मयोग of the form of असङ्गकर्मानुष्ठान done with the knowledge of the Atman, and that such कर्मयोग is the means to attain the ज्ञानयोग of the nature of स्थितप्रज्ञता. All these are told by Sri Yamunacharya as ‘The बुद्धि which leads one to realize नित्यात्मतत्त्व (सांख्यधीः) and the बुद्धि of the nature of असङ्गकर्मानुष्ठान (योगधीः), both have the goal as ज्ञानयोग of the nature of स्थितप्रज्ञता (स्थितधीलक्षा). And this was taught to pacify Arjuna’s मोह in second chapter’.
+
+This sloka does निगमन that is conclusion of the प्रकरण with the most important aspect in this context which is शान्ति or संसार निवृत्ति. It can also be said that the फल told in slokas 70, 71 and 72 as शान्ति, निर्वाण etc are having the same meaning. Also, in 4th chapter, Bhashyakarar comments ‘ज्ञानं लब्ध्वा परां शान्तिम् अचिरेणाधिगच्छति’ (4-39) as परं निर्वाणमाप्नोति. एषा ब्राह्मी स्थितिः - This sloka summarises all the aspects taught in the second chapter. Also it is clearly told that the fruits would come without fail.
+
+स्थितधीलक्षा – means the means to ज्ञानयोग of the nature of स्थितप्रज्ञता. ाह्मी – The सम्बन्धविशेष in this तद्धित is commented as ब्रह्मप्रापिका. The relation indicated by the तद्धित word is that it gets one association with
+
+Brahman.
+
+अन्तकाले – This is not about the moment when one leaves the body (प्राणवोयोगकाल). So it is commented as अन्तिमे वयसि. This is similar to what is told as अन्तिमे चेद्वयसि साधुवृत्तः’. Even if one has spent childhood, youth etc in experiencing the pleasures of the senses, if one retires from them in old age such a person also has the अधिकार for this yoga. Being so, one need not tell about those who have such steadfastness right from young age itself. The Kenopanishat says ‘इह चेदवेदीत् अथ सत्यमस्ति न चेदिहावेदीत् महती विनष्टिः’’ The words ब्रह्म, निर्वाण etc are about the Atman who is of blissful nature. This is told as सुखैकतानम् आत्मानम् in Bhashya.
+
+There could be an objection here – when the subject matter here is
+
+नित्यात्मतत्त्व and आत्मसाक्षात्कार of such Atman, how can it be told that this
+
+sloka is talking mainly about only कर्मनिष्ठा? How can it be concluded thus in this chapter is the doubt. The answer is – The main teachings are आत्मज्ञान and आत्मसाक्षात्कार and since कर्मनिष्ठा is connected to them, it is taught here. Also, the main foundation for getting rid of संसार is कर्मयोगानुष्ठान. Earlier आत्मतत्त्वज्ञान was taught in ‘एषा ते अभिहिता साङ्ख्ये’ (2-39). This ज्ञानयोग is to be attained through कर्मयोग and so कर्मयोग is told here separately.
+
+स्थितप्रज्ञतायोगसाधनभूता – The word योग is told along with स्थितप्रज्ञता here. This can be interpreted either as विशेषण-विशेष्यभाव or using द्वन्द्वसमास. In case of द्वन्द्वसमास it would mean स्थितप्रज्ञता and the योग of the form of आत्मसाक्षात्कार which is attained through स्थितप्रज्ञता. इति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायांब्र ह्मविद्यायांब्र ह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे सांख्ययोगो नाम द्वितीयोध्यायः
+
+समा समाप्तः
+
+</details>
 </details>
 
 तद् उक्तम् --
@@ -145,217 +178,6 @@ This doctrine is what is summarized in the verse :— ‘Ātmā is eternal, and 
 [^gov_2_72_5]: See note 1. p. 73, and note 2. p. 83. (supra).
 
 [^gov_2_72_6]: Verse 6, Yāmunāchārya's Gītārtha-Saṅgraha.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P31]] Sloka 72
-
-एषा  
-ब्राह्मीब्र  
-ाह्मीब्र  
-ाह्मी स्थिति  
-: पाथ  
-पार्थ  
-नैनां  
-प्राप्य  
-विमु  
-ति  
-विमुह्य  
-।  
-स्थित्वाऽस्याम्  
-अन्तकालेऽपि  
-ब्रह्मनिर्वाणमृच्छतिब्र  
-ह्मनिर्वाणमृच्छतिब्र  
-ह्मनिर्वाणमृच्छति ॥ 72 ॥  
-पार्थ Hey Arjuna, एषा ब्राह्मी स्थिति: this is the steady state which makes one  
-attain the experience of the Atman, एनां प्राप्य having attained this  
-steadfastness in निष्कामकर्म, न विमु  
-ति will not be subjected to मोह again,  
-meaning will not get into संसार again. अन्तकालेऽपि Even if it is during end  
-stage of ones life अस्यां स्थित्वा if one is able to achieve this  
-steadfastness निर्वाणं ब्रह्म ऋच्छति he will attain the Atman of the nature of  
-
-pure bliss.
-
-Such a steady state makes one attain the experience of the Individual Self and having attained such steadfastness in the duties done without desire, one will not come into contact with the cycle of birth and death. Even if one attains such a state in old age, he will still attain the Individual Self if the nature of pure bliss.
-
-एषा  
-नित्यात्मज्ञानपूर्विका  
-असङ्गकर्मणि  
-स्थितिः  
-स्थितधीलक्षणा  
-, ब्राह्मीब्र  
-ाह्मीब्र  
-ाह्मी ब्रह्मप्रापिकाब्र  
-ह्मप्रापिकाब्र  
-ह्मप्रापिका । ईदृशीं  
-कम  
-कर्म  
-कर्मणि  
-णि  
-स्थिति  
-प्राप्य  
-न  
-मुमुमुमु  
-ति  
-पुनः  
-संसारम्  
-न आप्नोति  
-। अस्यां  
-स्थित्याम्  
-अन्तिमे  
-अपि  
-वयसि  
-स्थित्वा  
-ब्रह्मब्र  
-ह्मब्र  
-ह्म निर्वाणं  
-ऋच्छति  
-निर्वाणमयं  
-ब्रह्मब्र  
-ह्मब्र  
-ह्म  
-गच्छति  
-, सुखैकतानम्  
-आत्मानम्  
-आत्मानम्अवा  
-अवा  
-अवाप्नोतिप्न  
-ोतिप्न  
-ोति इत्यर्थः  
-।  
-एवम्  
-आत्मयाथात्म्यं  
-युद्धाख्यस्य  
-कर्मणः  
-तत्प्राप्तिसाधनताम्  
-अजानतः  
-शरीरात्मज्ञानेन  
-मोहितस्य  
-तेन  
-च मोहेन  
-युद्धात्  
-निवृत्तस्य  
-मो  
-मोहशान्तये  
-हशान्तये  
-नित्यात्मविषया  
-या  
-सांख्यबुद्धिः  
-तत्पूर्विका  
-च असङ्गकर्मानुष्ठानरूपकर्मयोगविषया  
-बुद्धिः  
-स्थितप्रज्ञतायोगसाधनभूता  
-द्वितीयेऽध्याये  
-प्रोक्ता  
-। तदुक्तम्  
-- 'नित्यात्मासङ्गकर्मेहागोचरा  
-सांख्ययोगधीः  
-। द्वितीये  
-स्थितधील  
-स्थितधीलक्षा  
-क्षा  
-प्रोक्ता  
-तन्मोहशान्तये  
-' ।।।।।।।। (गीतार्थसंग्रहे  
-6) इति  
-।  
-This steadfastness in असङ्गकर्म with the knowledge of the Atman as  
-eternal, gets one स्थितप्रज्ञता. This state is ब्राह्मीस्थिति: - means that this  
-
-state is the way to get associated with Brahman. One who gets this
-
-steadfastness in निष्कामकर्म will never be lost or undergo मोह, meaning he  
-will not get संसार of the nature of birth and death again. Even if one  
-
-is able to attain this state in old age, he will get the experience of the blissful Brahman meaning the Atman who has only bliss as his nature.
-
-Thus Arjuna was not knowing the true nature of the Atman and the fact that the karma called yuddha is the means to realize such Atman and had decided to retire from waging the war due to the confused wrong knowledge that body only is the Atman. To such an Arjuna, in order to
-
-pacify his confusion or मोह, in this second chapter the following are  
-
-Page 31 of 33 [[P32]] taught: The knowledge about the real nature of the eternal Atman, the knowledge or steadfastmind that is to be attained which is pertaining
-
-to कर्मयोग of the form of असङ्गकर्मानुष्ठान done with the knowledge of the  
-Atman, and that such कर्मयोग is the means to attain the ज्ञानयोग of the  
-nature of स्थितप्रज्ञता. All these are told by Sri Yamunacharya as ‘The बुद्धि  
-which leads one to realize नित्यात्मतत्त्व (सांख्यधी:) and the बुद्धि of the nature  
-of असङ्गकर्मानुष्ठान (योगधी:), both have the goal as ज्ञानयोग of the nature of  
-स्थितप्रज्ञता (स्थितधीलक्षा). And this was taught to pacify Arjuna’s मोह in  
-
-second chapter’.
-
-This sloka does निगमन that is conclusion of the प्रकरण with the most  
-important aspect in this context which is शान्ति or संसार निवृत्ति. It can  
-also be said that the फल told in slokas 70, 71 and 72 as शान्ति, निर्वाण  
-
-etc are having the same meaning. Also, in 4th chapter, Bhashyakarar
-
-comments ‘ज्ञानं लब्ध्वा परां शान्तिम् अचिरेणाधिगच्छति’ (4-39) as परं निर्वाणमाप्नोति.  
-एषा ब्राह्मी स्थिति: - This sloka summarises all the aspects taught in the  
-
-second chapter. Also it is clearly told that the fruits would come without fail.
-
-स्थितधीलक्षा – means the means to ज्ञानयोग of the nature of स्थितप्रज्ञता.  
-ाह्मी – The सम्बन्धविशेष in this तद्धित is commented as ब्रह्मप्रापिका. The relation  
-indicated by the तद्धित word is that it gets one association with  
-
-Brahman.
-
-अन्तकाले – This is not about the moment when one leaves the body  
-(प्राणवोयोगकाल). So it is commented as अन्तिमे वयसि. This is similar to what  
-is told as अन्तिमे चेद्वयसि साधुवृत्त:’. Even if one has spent childhood, youth  
-
-etc in experiencing the pleasures of the senses, if one retires from
-
-them in old age such a person also has the अधिकार for this yoga. Being  
-
-so, one need not tell about those who have such steadfastness right
-
-from young age itself. The Kenopanishat says ‘इह चेदवेदीत् अथ सत्यमस्ति न  
-चेदिहावेदीत् महती विनष्टि:’’  
-The words ब्रह्म, निर्वाण etc are about the Atman who is of blissful nature.  
-This is told as सुखैकतानम् आत्मानम् in Bhashya.  
-
-There could be an objection here – when the subject matter here is
-
-नित्यात्मतत्त्व and आत्मसाक्षात्कार of such Atman, how can it be told that this  
-
-Page 32 of 33
-
-[[P33]] sloka is talking mainly about only कर्मनिष्ठा ? How can it be concluded  
-
-thus in this chapter is the doubt. The answer is – The main teachings
-
-are आत्मज्ञान and आत्मसाक्षात्कार and since कर्मनिष्ठा is connected to them, it is  
-taught here. Also, the main foundation for getting rid of संसार is  
-कर्मयोगानुष्ठान. Earlier आत्मतत्त्वज्ञान was taught in ‘एषा ते अभिहिता साङ्ख्ये’ (2-39).  
-This ज्ञानयोग is to be attained through कर्मयोग and so कर्मयोग is told here  
-
-separately.
-
-स्थितप्रज्ञतायोगसाधनभूता – The word योग is told along with स्थितप्रज्ञता here. This  
-can be interpreted either as विशेषण-विशेष्यभाव or using द्वन्द्वसमास. In case of  
-द्वन्द्वसमास it would mean स्थितप्रज्ञता and the योग of the form of आत्मसाक्षात्कार  
-which is attained through स्थितप्रज्ञता.  
-इति  
-श्रीमद्भगवद्गीतासु  
-उपनिषत्सु  
-ब्रह्मविद्यायांब्र  
-ह्मविद्यायांब्र  
-ह्मविद्यायां योगशास्त्रे  
-श्रीकृष्णार्जुनसंवादे  
-सांख्ययोगो  
-नाम  
-द्वितीयोध्याय  
-
-:
-
-समा  
-समाप्त  
-
-: Page 33 of 33
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

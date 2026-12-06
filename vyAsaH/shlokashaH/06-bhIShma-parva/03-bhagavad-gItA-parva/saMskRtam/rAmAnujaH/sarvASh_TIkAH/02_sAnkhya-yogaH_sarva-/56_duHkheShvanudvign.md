@@ -80,6 +80,33 @@ He is free from desire and anger; desire is longing for objects not yet obtained
 मनो-विकारो ऽत्र रजस्-तमस्-समुन्मेष-कृतो व्यापार-विशेषः।  
 तदधीनो ज्ञान-विशेष इह तच्-छब्देनोपचर्यते।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अनन्तरं ज्ञाननिष्ठस्य ततः अर्वाचीना अदूरविप्रकृष्टावस्था उच्यते
+
+–
+
+Now the third state which is one level earlier than वशीकारसंज्ञा and is known as एकेन्द्रियसंज्ञा is being told. This is the next nearest state for a संपूर्णज्ञानयोगि. दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।
+
+वीतरागभयक्रोधः स्थितधीः मुनिरुच्यते ॥ 56 ॥ (एकेन्द्रिय संज्ञा)
+
+दुखेषु When causes of grief occur अनुद्विग्नमनाः has a mind which does not have anxiety or does not get agitated सुखेषु when causes of happiness occur विगतस्पृहः he is without desire, वीतरागभयक्रोधः he does not have passion, fear or rage मुनिः such a muni स्थितधीः उच्यते is called as sthitaprajna. प्रियविश्लेषादि दुःखनिमित्तेषु उपस्थितेषु अनुद्विग्नमनाः न दुःखी भवति, सुखेषु विगतस्पृहःप्रियेषु सन्निहितेषु अपि निःस्पृहः,
+
+When Loss of something dear to him which can cause grief happens he will not feel sad. Though things which are dear to him are present, he is without desire in them. Having deep desire in something which one does not have is राग. He is without that - वीतराग. Similarly he is without भय and क्रोध. भय or fear is caused by grief which arises due to thinking about the causes of losing something dear or gaining something not dear. He is without such fear.
+
+क्रोध – It is स्वमनोविकार – it causes grief in someone else who may be the cause of losing something dear or gaining something not dear. He is without that.
+
+Such a मुनिः – आत्ममननशीलः - one who is all the time meditating on atman is called स्थितधीः
+
+Additional explanations from tatparyachandrikaa…
+
+प्रियविश्लेषादि दुःखनिमित्तेषु उपस्थितेषु अनुद्विग्नमनाः – The word अनुद्विग्नः means not having दुःख. So, दुःखेषु also means the causes of grief and is told as दुःखनिमित्तेषु. The word आदि in प्रयनिश्लेषादि includes अप्रियागमन. उपस्थितेषु – means those that have started to induce grief. न दुःखी भवति, सुखेषु विगतस्पृहःप्रियेषु सन्निहितेषु अपि निःस्पृहः
+- The word सुख also just like दुःख, includes the causes - हेतुपरत्व is there. So Bhashya is प्रियेषु सन्निहितेषु. वीतरागभयक्रोधः अनागतेषु स्पृहा रागस्तद्रहितः,- The sloka has the words विगतस्पृहः and वीतरागः. To show that this is not a पुनरुक्ति, Bhashya is अनागतेषु स्पृहा रागः. The words स्पृहा and राग apply to सामान्य-विशेष विषयs. When they are used together, they give different meanings. The meaning of सामान्यशब्द will be different from that known from विशेषशब्द. So स्पृहा is सन्निहितविषय and राग is अनागतविषय here. प्रियविश्लेषाप्रियागमनहेतुदर्शननिमित्तं दुःखं भयम्, तद्रहितः, प्रियविश्लेषाप्रियागमनहेतुभूत -चेतनान्तरगत-दुःखहे दुःखहेतुभूत तुभूत वमनोविकारःस्वमनोविकारः क्रोधः, तद्रहितः, - Here दर्शननिमित्तं दुःखम् – means The causes of प्रियविश्लेष or अप्रियागमन are seen or the knowledge of that can also be told and by that immediately they cause trembling and such effects, that is भय. While with respect to क्रोध it can be present at all times. The word चेतनान्तरगत-दुःखहेतुभूत – shows that one does not get क्रोध with respect to winds, severe sunlight or thorns etc which also cause grief. If someone gets angry with even those अचेतनs then it means they are seeing चेतन there चेतनाध्यास.
+
+Also चेतनान्तर says क्रोध will not happen for ones own causes and such वमनोविकार will be of the nature of निर्वेद. एवंभूतो मुनिः आत्ममननशीलः स्थितधीः इति उच्यते – The मननविषय is nothing but the atman is indicated as आत्ममननशीलः. This state is different from वशीकारसंज्ञा – because here there is some वासन causing औत्सुक्य - curiosity. In this state even though one knows that something causes सुख, something vauses दुःख etc. one does not feel for them. In the वशीकारसंज्ञा there will not even be the knowledge of the nature of this is सुख, this is दुःख etc.
+
+</details>
 </details>
 
 एवम्भूतो **मुनिः** आत्म-मनन-शीलः **स्थितधीः** इत्य् **उच्यते**।  
@@ -132,167 +159,6 @@ Anger (or hate) is that disturbed state of mind or irritated feelings, which is 
 Such man is the ‘muni’ or the man ‘of profound reflection (or contemplation) on ātmā. And he is called the steady-willed (sthita-dhīḥ or sthita-prajñaḥ).
 
 The next lower stage is now described:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P9]] Sloka 56
-
-अनन्तरं  
-ज्ञाननिष्ठस्  
-य  
-ततः  
-अर्वाचीना  
-अदूरविप्रकृष्टावस्था  
-उच्यते  
-
-–
-
-Now the third state which is one level earlier than वशीकारसंज्ञा and is  
-known as एकेन्द्रियसंज्ञा is being told. This is the next nearest state for a  
-संपूर्णज्ञानयोगि.  
-दुदुदुदु:खेष्वनुद्विग्नमना  
-: सुखेषु  
-विगतस्पृह  
-: ।  
-वीतरागभयक्रोध  
-: स्थितधी  
-: मुनिरुच्यते  
-॥ 56 ॥ (एकेन्द्रिय  
-संज्ञा  
-
-)
-
-दुखेषु When causes of grief occur अनुद्विग्नमना: has a mind which does not have  
-anxiety or does not get agitated सुखेषु when causes of happiness occur  
-विगतस्पृह: he is without desire, वीतरागभयक्रोध: he does not have passion,  
-fear or rage मुनि: such a muni स्थितधी: उच्यते is called as sthitaprajna.  
-प्रियविश्लेषादि  
-दुःखनिमित्तेषु  
-उपस्थितेषु  
-अनुद्विग्नमनाः  
-न दुःखी  
-भवति  
-, सुखेषु  
-विगतस्पृहःप्रियेषु  
-सन्निहितेषु  
-अपि  
-निःस्पृहः  
-
-,
-
-वीतरागभयक्रोधः  
-अनागतेषु  
-स्पृहास्  
-पृहास्  
-पृहा रागस्तद्रहितः  
-,प्रियविश्लेषाप्रियागमनहेतुदर्शननिमित्तं  
-दुःखं  
-भयम्  
-, तद्रहितः  
-
-,
-
-प्रियविश्लेषाप्रियागमनहेतुभूत  
--चेतनान्तरग  
-चेतनान्तरगत-दुःखहे  
-दुःखहेतुभूत  
-तुभूत  
--स्वमनोविकारःस्  
-वमनोविकारःस्  
-वमनोविकारः क्रोधः  
-, तद्रहितः  
-, एवंभूतो  
-मुनिः  
-आत्ममननशीलः  
-स्थितधीः  
-इति  
-उच्यते  
-।  
-
-Page 9 of 33 [[P10]] When Loss of something dear to him which can cause grief happens he will not feel sad. Though things which are dear to him are present, he is without desire in them. Having deep desire in something which one
-
-does not have is राग. He is without that - वीतराग.  
-Similarly he is without भय and क्रोध. भय or fear is caused by grief  
-
-which arises due to thinking about the causes of losing something dear or gaining something not dear. He is without such fear.
-
-क्रोध – It is स्वमनोविकार – it causes grief in someone else who may be the  
-
-cause of losing something dear or gaining something not dear. He is without that.
-
-Such a मुनि: – आत्ममननशील: - one who is all the time meditating on atman  
-is called स्थितधी:  
-
-Additional explanations from tatparyachandrikaa…
-
-प्रियविश्लेषादि  
-दुःखनिमित्तेषु  
-उपस्थितेषु  
-अनुद्विग्नमनाः  
-– The word अनुद्विग्न: means not having दु:ख.  
-So, दु:खेषु also means the causes of grief and is told as दु:खनिमित्तेषु. The  
-word आदि in प्रयनिश्लेषादि includes अप्रियागमन.  
-उपस्थितेषु – means those that have started to induce grief.  
-न दुःखी  
-भवति  
-, सुखेषु  
-विगतस्पृहःप्रियेषु  
-सन्निहितेषु  
-अपि  
-निःस्पृहः  
-- The word सुख also just like  
-दु:ख, includes the causes - हेतुपरत्व is there. So Bhashya is प्रियेषु सन्निहितेषु.  
-वीतरागभयक्रोधः  
-अनागतेषु  
-स्पृहास्  
-पृहास्  
-पृहा रागस्तद्रहितः  
-,- The sloka has the words विगतस्पृह: and  
-वीतराग:. To show that this is not a पुनरुक्ति, Bhashya is अनागतेषु स्पृहा राग:.  
-The words स्पृहा and राग apply to सामान्य-विशेष विषयs. When they are used  
-together, they give different meanings. The meaning of सामान्यशब्द will be  
-different from that known from विशेषशब्द. So स्पृहा is सन्निहितविषय and राग is  
-अनागतविषय here.  
-प्रियविश्लेषाप्रियागमनहेतुदर्शननिमित्तं  
-दुःखं  
-भयम्  
-, तद्रहितः  
-, प्रियविश्लेषाप्रियागमनहेतुभूत  
--चेतनान्तरग  
-चेतनान्तरगत-दुःखहे  
-दुःखहेतुभूत  
-तुभूत  
-वमनोविकारःस्  
-वमनोविकारः क्रोधः  
-, तद्रहितः  
-, - Here दर्शननिमित्तं दु:खम् – means The causes of प्रियविश्लेष or  
-अप्रियागमन are seen or the knowledge of that can also be told and by that  
-immediately they cause trembling and such effects, that is भय. While  
-with respect to क्रोध it can be present at all times. The word चेतनान्तरगत-  
-दु:खहेतुभूत – shows that one does not get क्रोध with respect to winds, severe  
-
-sunlight or thorns etc which also cause grief. If someone gets angry
-
-with even those अचेतनs then it means they are seeing चेतन there चेतनाध्यास.  
-
-Page 10 of 33
-
-[[P11]] Also चेतनान्तर says क्रोध will not happen for ones own causes and such  
-वमनोविकार will be of the nature of निर्वेद.  
-एवंभूतो  
-मुनिः  
-आत्ममननशीलः  
-स्थितधीः  
-इति  
-उच्यते  
-– The मननविषय is nothing but the atman  
-is indicated as आत्ममननशील:.  
-This state is different from वशीकारसंज्ञा – because here there is some वासन  
-causing औत्सुक्य - curiosity. In this state even though one knows that  
-something causes सुख, something vauses दु:ख etc. one does not feel for  
-them. In the वशीकारसंज्ञा there will not even be the knowledge of the  
-nature of this is सुख, this is दु:ख etc.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

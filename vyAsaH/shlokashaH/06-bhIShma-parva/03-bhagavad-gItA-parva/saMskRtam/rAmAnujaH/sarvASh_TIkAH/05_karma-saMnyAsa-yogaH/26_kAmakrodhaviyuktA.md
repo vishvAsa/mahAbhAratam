@@ -30,6 +30,22 @@ title = "26 कामक्रोधवियुक्तानां"
 काम-क्रोध-वियुक्ततोक्तिः "शक्नोति" \[5।23\] इति श्लोकार्थानुवादः।  
 क्रोध-निवृत्त्यैव सर्व-भूत-हिते-रतत्वम् इति सूचितम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+उक्तलक्षणानां ब्रह्मब्र ह्म अत्यन्तसुलभम् इत्याह -
+
+To those who possess the qualities told as above, the attainment of the vision of the Self is very easy is told here.
+
+कामक्रोधवियुक्तानां Those who have got rid of desire and anger, यतीनां who are endeavoring to attain the vision of the Self यतचेतसां have controlled their mind विजितात्मनां who have conquered their mind ब्रह्मनिर्वाणम् for such people, the bliss of Self experience अभितः वर्तते is right in front of them.
+
+Paathaantara here - Shankara Bhashya has – विदितात्मनाम् – those who have known the Self कामक्रोधवियुक्तानां यतीनां – यतनशीलानां, यतचेतसां – नियमितमनसां, विजितात्मनां विजितमनसां, ब्रह्मनिर्वाणब्र ह्मनिर्वाणम् अभितो वर्तते । एवंभूतानां हस्तस्थं ब्रह्मनिर्वाणम्ब्र ह्मनिर्वाणम् इत्यर्थः ।
+
+Those who are free from desire and anger, यतीनां means those who are constantly endeavouring, endeavouring, यतचेतसां – and have established their mind in the Self alone and have won over their mind, for th their mind, for them the joy of Self experience is em the joy of Self experience is अभितोवर्तते – very near – meaning the bliss of self experience is verily in their hands.
+
+After teaching the mode of practice to achive समदर्शित्व, in order to encourage them to start putting it to practice quickly, the fact that there will be no delay for them in achiving the results is told here.
+
+</details>
 </details>
 
 **यतीनां** यतन-शीलानां
@@ -60,6 +76,14 @@ whose 'thought is controlled,' i.e., whose minds are subdued;
 <details><summary>वेङ्कटनाथः</summary>
 
 **यत-चेतसाम्** इत्येतद् आत्मन्य् एव सर्वाकार-कल्पनानुवाद इति दर्शयितुं **नियमित-मनसाम्** इत्युक्तम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+The teaching of sloka शक्नोतीहैव यः सोढुं is repeated as कामक्रोधवियुक्तानां. Even the aspect of desiring for सर्वभूतहित was told for getting rid of anger. The meaning of sloka न प्रहृष्येत् is indicated as यतीनाम्. The word यति is not meaning सन्यासि here. The word यतचेतसाम् reminds what was told as योऽन्तःसुखोऽन्तरारामः - that one should think of all kinds of joy in the Self only. The word विजितात्मनाम् reminds of ये हि संस्पर्शजा भोगाः and indicates that one should control the mind by reflecting on the defects in external objects. The word अभितो वर्तते indicates that the results are achieved very soon by such a one.
+
+=== additional notes === Ramanuja Bhashya – those who have conquered their mind
+
 </details>
 </details>
 
@@ -95,6 +119,16 @@ to such persons the beatitude of the Brahman is close at hand. The beatitude of 
 **अभितो ... वर्तत** इत्यत्यन्तासन्न-कालत्वं विवक्षितम् इति दर्शयति -- **एवम्-भूतानाम्** इति।  
 हस्त-स्थं न तु हस्तोद्धृत-दण्डादि-ग्राह्य-फलादिवद् व्यवहित-लाभम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+कामोकार्षीत् मन्युरकार्षीत् – one should control them, आत्मा means मनस् here, Brahma is Jivatma, अभितः - परितः, सर्वतः - close by all around and so on – bhashya is हस्तस्थम् - पाणावामलकं यथा – one has full control on it
+
+अनुष्ठानप्रकार is told in 6 slokas – so that one can put into practice immediately without delay – the fruits are told. Yoga is practical and so how to achieve समदर्शित्व – practical way of attaining it is taught here. It has to be started immediately – इह चेदवेदीत् अथ सत्यमस्ति, नचेदिहावेदीत् महती विनष्टिः (केनोपनिषत्), उत्तिष्ठत जाग्रत प्राप्य वरान् निबोधत (कठ) । etc.
+
+The fact that the fruits are available here itself and soon is told to make one get interested in putting it to practice.
+
+</details>
 </details>
 
 उक्तं कर्म-योगं स्व-लक्ष्य-भूत-योग-शिरस्कम् उपसंहरति --
@@ -115,127 +149,6 @@ Sri Krsna concludes the examination of Karma Yoga already stated, as reaching th
 To them, the yatayaḥ, or plodders (on the Spiritual Path), who are exempt from greed and hate, who have controlled the mind, and who have subdued the mind, brahma-nirvāṇa (or ātma-bliss) is everywhere, i.e., bliss lies in their hand. (means: at hand and not far away).
 
 The subject of karma-yoga having for its aim, yoga (meditation = dhyāna) is now brought to a close:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P56]] Sloka 26
-
-उक्तलक्षणानां  
-उक्तलक्षणानां ब्रह्मब्र  
-ह्मब्र  
-ह्म अत्यन्तसुलभम्  
-अत्यन्तसुलभम्  
-अत्यन्तसुलभम् इत्याह  
-इत्याह  
-इत्याह -  
-
-To those who possess the qualities told as above, the attainment of the vision of the Self is very easy is told here.
-
-कामक्रोधवियुक्तानां  
-कामक्रोधवियुक्तानां यतीनां  
-यतीनां  
-यतीनां यतचेतसाम्  
-यतचेतसाम्  
-यतचेतसाम् ।  
-
-Page 56 of 63
-
-[[P57]] अभितो  
-अभितो ब्रह्मनिर्वाणंब्र  
-ह्मनिर्वाणंब्र  
-ह्मनिर्वाणं वर्तते  
-वर्तते  
-वर्तते विजितात्म  
-विजितात्म  
-विजितात्मनाम्  
-नाम्  
-नाम् ।।।।।।।। 26 ॥  
-26 ॥  
-कामक्रोधवियुक्तानां Those who have got rid of desire and anger, यतीनां who are endeavoring to  
-attain the vision of the Self यतचेतसां have controlled their mind विजितात्मनां who have conquered  
-their mind ब्रह्मनिर्वाणम् for such people, the bliss of Self experience अभित: वर्तते is right in front of  
-
-them.
-
-Paathaantara here - Shankara Bhashya has – विदितात्मनाम् – those who have known the Self  
-कामक्रोधवियुक्तानां  
-कामक्रोधवियुक्तानां यतीनां  
-यतीनां  
-यतीनां – यतनशीलानां  
-यतनशीलानां  
-यतनशीलानां, , , , यतचेतसां  
-यतचेतसां  
-यतचेतसां – नियमितमनसां  
-नियमितमनसां  
-नियमितमनसां, , , , विजितात्मनां  
-विजितात्मनां  
-विजितात्मनां विजितमनसां  
-विजितमनसां  
-विजितमनसां, , , , ब्रह्मनिर्वाणब्र  
-ह्मनिर्वाणब्र  
-ह्मनिर्वाणम्म्म्म्  
-अभितो  
-अभितो वर्तते  
-वर्तते  
-वर्तते । एवंभूतानां  
-एवंभूतानां  
-एवंभूतानां हस्तस्थं  
-हस्तस्थं  
-हस्तस्थं ब्रह्मनिर्वाणम्ब्र  
-ह्मनिर्वाणम्ब्र  
-ह्मनिर्वाणम् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।  
-
-Those who are free from desire and anger,
-
-Those who are free from desire and anger, यतीनां  
-यतीनां  
-यतीनां means those who are constantly  
-
-means those who are constantly endeavouring,
-
-endeavouring, यतचेतसां  
-यतचेतसां  
-यतचेतसां – and have established their mind in the Self alone and have won over  
-
-and have established their mind in the Self alone and have won over their mind, for th their mind, for them the joy of Self experience is em the joy of Self experience is
-
-em the joy of Self experience is अभितोवर्तते  
-अभितोवर्तते  
-अभितोवर्तते – very near  
-
-very near very near – meaning the bliss of meaning the bliss of self experience is verily in their hands.
-
-After teaching the mode of practice to achive समदर्शित्व, in order to encourage them to start  
-
-putting it to practice quickly, the fact that there will be no delay for them in achiving the results is told here.
-
-कामक्रोधवियुक्तानां यतीनां – यतनशीलानां, यतचेतसां – नियमितमनसां, विजितात्मनां विजितमनसां, ब्रह्मनिर्वाणम्  
-अभितो वर्तते । एवंभूतानां हस्तस्थं ब्रह्मनिर्वाणम् इत्यर्थः ।  
-The teaching of sloka शक्नोतीहैव य: सोढुं is repeated as कामक्रोधवियुक्तानां. Even the aspect of  
-desiring for सर्वभूतहित was told for getting rid of anger. The meaning of sloka न प्रहृष्येत् is indicated  
-as यतीनाम्. The word यति is not meaning सन्यासि here. The word यतचेतसाम् reminds what was told  
-as योऽन्त:सुखोऽन्तराराम: - that one should think of all kinds of joy in the Self only. The word  
-विजितात्मनाम् reminds of ये हि संस्पर्शजा भोगा: and indicates that one should control the mind by  
-reflecting on the defects in external objects. The word अभितो वर्तते indicates that the results are  
-
-achieved very soon by such a one.
-
-=== additional notes === Page 57 of 63 [[P58]] Ramanuja Bhashya – those who have conquered their mind
-
-कामोकार्षीत् मन्युरकार्षीत् – one should control them, आत्मा means मनस् here, Brahma is Jivatma,  
-अभित: - परित:, सर्वत: - close by all around and so on – bhashya is हस्तस्थम् - पाणावामलकं यथा – one  
-
-has full control on it
-
-अनुष्ठानप्रकार is told in 6 slokas – so that one can put into practice immediately without delay – the  
-fruits are told. Yoga is practical and so how to achieve समदर्शित्व – practical way of attaining it is  
-taught here. It has to be started immediately – इह चेदवेदीत् अथ सत्यमस्ति, नचेदिहावेदीत् महती विनष्टि:  
-(केनोपनिषत्), उत्तिष्ठत जाग्रत प्राप्य वरान् निबोधत (कठ) । etc.  
-
-The fact that the fruits are available here itself and soon is told to make one get interested in putting it to practice.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -13,6 +13,26 @@ title = "67 इन्द्रियाणां हि"
 अनेन श्लोकेन प्रत्याहारादि-योगावयव-चतुष्टयस्य तत्-फलस्य निश्श्रेयसस्य च यथा-सम्भवम् अभिधा-तात्पर्याभ्यां पूर्व-पूर्वाभावाद् उत्तरोत्तरस्यालाभः सूचितो भवति।  
 अथेन्द्रिय-निग्रहाभावे बुद्ध्य्-अभावस्य पूर्वोक्तस्य प्रकारः **इन्द्रियाणाम्** इत्य् अनन्तर-श्लोकेनोच्यत इत्य् अपुनरुक्तिः, आदरार्थं वा पुनरुक्तिर् इत्य् अभिप्रायेणाह -- **पुनरपीति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+पुनरपि उक्तेन प्रकारेण इन्द्रियनियमनम् अकुर्वतः अनर्थम् आह
+
+–
+
+Again the अनर्थ which can ensue for one who is not able to control the senses following the way told earlier is being explained –
+
+In the previous sloka the absence of बुद्धि when the senses are not under control was told. Now the प्रकार or mode of that is being told here. So there is no पुनरुक्ति. Or even if there is पुनरुक्ति it is because of the importance given to it and so there is no दोष.
+
+चरताम् इन्द्रियाणाम् अनु The sense organs which are moving among sense objects यत् मनः अनुविधीयते that mind which is made to follow them, तत् such a mind अम्भसि नावं वायुमिव just as the opposing wind carries away a boat in water by force, अस्य प्रज्ञाम् हरति makes his buddhi to be deeply interested in sense objects only.
+
+The gist is: Just as a boat floating on water is carried away by a wind blowing in the opposite direction by force, the mind of a person, which is made to follow the sense organs which are in turn among the sense objects, distracts him from thinking about the distinct Individual Self and makes him deeply interested in those sense objects only.
+
+One whose mind acts following the activities of the senses which are associated with the sense objects, such a mind attracts the प्रज्ञा or awareness or intelligence which is trying to establish in परिशुद्धात्म –
+
+means it will make him deeply immersed in the sense objects. This is similar to the way a strong wind blowing in an unfavourable direction pulls by force a boat which is being sailed or rowed on water.
+
+</details>
 </details>
 
 
@@ -48,6 +68,16 @@ That mind, which is allowed by a person to be submissive to, i.e., allowed to go
 स्वस्यैवायम् अविनय इति भावः।  
 अनभिसंहित-देश-प्रापणं हि दृष्टान्तेऽभिप्रेतम् इति प्रदर्शयन् **हरतेर्** विनाशनार्थता-भ्रम-व्युदासाय चाह -- **विषय-प्रवणाम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+इन्द्रियाणां विषयेषु चरतां विषयेषु वर्तमानानां – It is not mere स्पन्द (just a reaction etc) but actively engaged in the sense objects. The word वर्तमानानां indicates the औन्मुख्य or being agreeable to the sense objects. This is because all sense will not have विषयसञ्चार. This is also told later as ‘इन्द्रियाणि इन्द्रियार्थेषु वर्तन्ते कामकारतः’ (5-6). The words यत्, तत् used in this sloka are addressing the mind. Because that is the main thing responsible for losing knowledge. If the external sense organs follow the mind, there will not be प्रज्ञाहरण. This can also be seen in manu smruti as ‘इन्द्रियाणां तु सर्वेषां यद्येकं क्षरतीन्द्रियम् । तेनास्य क्षरति प्रज्ञा दृतेः पादादिवोदकम् ॥ (मनु.2-99) – Among all these senses, if one becomes slave to any one sense organ also such a person’s knowledge will drip away just like water from a torn skin-sack.
+
+विधीयते पुरुषेण अनुवर्त्यते – The verb विधीयते needs a doer. So it is told as पुरुषेण.
+
+प्रज्ञां हरति विषये प्रवणां करोति – The word हरति does not mean destroys. So it is commented as विषये प्रवणां करोति – it makes the mind deeply interested in sense objects. The example indicates that the boat is being carried away to a place which is against one’s liking and this is in accordance to that.
+
+</details>
 </details>
 
 
@@ -65,6 +95,12 @@ Just as a contrary wind forcibly carries away a ship moving on the waters, in th
 **अम्भसि** इत्य् अस्य **हरतिना**न्वय-भ्रान्तिम् अपाकरोति -- **अम्भसि नीयमानाम्** इति।  
 अनिष्ट-विषय-प्रापण-निदर्शनत्वायोक्तं -- **प्रतिकूल** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यथा अम्भसि नीयमानां नावं प्रतिकूलो वायुः प्रसह्य हरति – The word अम्भसि is not connected to हरति and that is indicated as अम्भसि नीयमानाम्. प्रतिकूलवायु means winds which are not favourable but blowing in some other direction.
+
+</details>
 </details>
 </details>
 
@@ -77,139 +113,6 @@ When the senses are wandering away amongst their delights, and when the person p
 The analogy to this state of things is that of a ship over the ocean violently tossed hither and thither by virulent winds.
 
 (Conclusion from this is):—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P23]] Sloka 67
-
-पुनरपि  
-उक्तेन  
-प्रकारेण  
-इन्द्रियनियमनम्  
-अकुर्वतः  
-अनर्थम्  
-आह  
-
-–
-
-Again the अनर्थ which can ensue for one who is not able to control the  
-
-senses following the way told earlier is being explained –
-
-In the previous sloka the absence of बुद्धि when the senses are not under  
-control was told. Now the प्रकार or mode of that is being told here. So  
-there is no पुनरुक्ति. Or even if there is पुनरुक्ति it is because of the  
-importance given to it and so there is no दोष.  
-
-Page 23 of 33
-
-[[P24]] इन्द्रियाणां  
-हि  
-चरतां  
-यन्मनोऽनुविधीयते  
-।  
-तदस्य  
-हरति  
-प्रज्ञां  
-वायुर्नावमिवाम्भसि  
-॥ 67 ॥  
-चरताम् इन्द्रियाणाम् अनु The sense organs which are moving among sense objects  
-यत् मन: अनुविधीयते that mind which is made to follow them, तत् such a mind  
-अम्भसि नावं वायुमिव just as the opposing wind carries away a boat in water  
-by force, अस्य प्रज्ञाम् हरति makes his buddhi to be deeply interested in  
-
-sense objects only.
-
-The gist is: Just as a boat floating on water is carried away by a wind blowing in the opposite direction by force, the mind of a person, which is made to follow the sense organs which are in turn among the sense objects, distracts him from thinking about the distinct Individual Self and makes him deeply interested in those sense objects only.
-
-इन्द्रियाणां  
-विषयेषु  
-चरतां  
-विषयेषु  
-वर्तमानानां  
-वर्तनम्  
-अनु  
-यन्मनः  
-विधीयते  
-पुरुषेण  
-अनुवर्त्यते  
-तत्  
-मनः  
-अस्य  
-विविक्तात्मप्रवणां  
-प्रज्ञां  
-हरति  
-विषये  
-प्रवणां  
-करोति  
-इत्यर्थः  
-। यथा  
-अम्भसि  
-नीयमानां  
-नावं  
-प्रतिकूलो  
-वायुः  
-प्रसह्य  
-हरति  
-।  
-
-One whose mind acts following the activities of the senses which are
-
-associated with the sense objects, such a mind attracts the प्रज्ञा or  
-awareness or intelligence which is trying to establish in परिशुद्धात्म –  
-
-means it will make him deeply immersed in the sense objects. This is similar to the way a strong wind blowing in an unfavourable direction pulls by force a boat which is being sailed or rowed on water.
-
-इन्द्रियाणां  
-विषयेषु  
-चरतां  
-विषयेषु  
-वर्तमानानां  
-– It is not mere स्पन्द (just a reaction etc)  
-but actively engaged in the sense objects. The word वर्तमानानां indicates  
-the औन्मुख्य or being agreeable to the sense objects. This is because all  
-sense will not have विषयसञ्चार. This is also told later as ‘इन्द्रियाणि इन्द्रियार्थेषु  
-वर्तन्ते कामकारत:’ (5-6).  
-The words यत्, तत् used in this sloka are addressing the mind. Because  
-
-that is the main thing responsible for losing knowledge. If the
-
-external sense organs follow the mind, there will not be प्रज्ञाहरण. This  
-can also be seen in manu smruti as ‘इन्द्रियाणां तु सर्वेषां यद्येकं क्षरतीन्द्रियम् । तेनास्य  
-क्षरति प्रज्ञा दृते: पादादिवोदकम् ॥ (मनु.2-99) – Among all these senses, if one  
-
-becomes slave to any one sense organ also such a person’s knowledge will drip away just like water from a torn skin-sack.
-
-विधीयते  
-पुरुषेण  
-अनुवर्त्यते  
-– The verb विधीयते needs a doer. So it is told as पुरुषेण.  
-
-Page 24 of 33
-
-[[P25]] प्रज्ञां  
-हरति  
-विषये  
-प्रवणां  
-करोति  
-– The word हरति does not mean destroys. So it is  
-commented as विषये प्रवणां करोति – it makes the mind deeply interested in  
-
-sense objects. The example indicates that the boat is being carried away to a place which is against one’s liking and this is in accordance to that.
-
-यथा  
-अम्भसि  
-नीयमानां  
-नावं  
-प्रतिकूलो  
-वायुः  
-प्रसह्य  
-हरति  
-– The word अम्भसि is not connected to  
-हरति and that is indicated as अम्भसि नीयमानाम्. प्रतिकूलवायु means winds which  
-
-are not favourable but blowing in some other direction.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

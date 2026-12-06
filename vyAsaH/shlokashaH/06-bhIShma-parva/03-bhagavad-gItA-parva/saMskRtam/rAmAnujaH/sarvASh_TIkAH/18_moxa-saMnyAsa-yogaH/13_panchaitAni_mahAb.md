@@ -39,6 +39,42 @@ title = "13 पञ्चैतानि महाबाहो"
 **परम-पुरुषस्यैवेति** -- षष्ठी स्व-स्वामि-भावाख्य-सम्बन्ध-विशेष-विश्रान्ता।  
 यथा पञ्जर-शकुन्त-पोषणादिकं तत्-सुखादिकं च सार्वभौमस्य शेष-भूतं; तथाऽत्रापीति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 18.13 18.13
+
+इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि कर्तृत्वानुसंधानेन आत्मनि अकर्तृत्वानुसंधानप्रकारम् आह - तत एव फल फलकर्मणोः अपि ममतापरित्यागो भवति इति । परमपुरुषो हि स्वकीयेन जीवात्मना स्वकीयैः च करणकलेवरप्राणैः स् वलीलाप्रयोजनायस्वलीलाप्रयोजनाय कर्माणि आरभते; अतो जीवात्मगतं क्षुन्निवृत्त्यादिकम् अपि फलं - तत्साधनभूतं च कर्म परमपुरुषस्य एव – इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि
+
+Now in the antaryaamin who is Bhagavan and who is n the antaryaamin who is Bhagavan and who is Purushttama,
+
+कर्तृत्वानुसंधानेन आत्मनि अकर्तृत्वानुसंधानप्रकारम् आह – attributing the doership to HIM, the way one can realize akartrutva of oneself is being told,
+
+- तत एव फलकर्मणोः अपि ममतापरित्यागो भवति इति – From that only the aspect of renouncing possessiveness in respect of fruits as well the karma also happens.
+
+परमपुरुषो हि स्वकीयेन जीवात्मना – Is it not that Paramapurusha only through Jivatman who belongs to HIM, स् वकीयैःस्वकीयैः च करणकलेवरप्राणैः – and body, sen and body, sense organs and praanas which are also HIS, se organs and praanas which are also HIS, स् वलीलाप्रयोजनायस्वलीलाप्रयोजनाय कर्माणि आरभते; - beings karmas for HIS own purpose of the nature of LEELA.
+
+अतो जीवात्मगतं क्षुन्निवृत्त्यादिकम् अपि फलं – So the fruits of acts such as getting rid of hunger etc which are pertaining to Jivatman, g to Jivatman,
+
+- तत्साधनभूतं च कर्म परमपुरुषस्य एव – and the acts such as eating etc which are means to getting rid of hunger etc., are also to be attributed to Paramapurusha only. Here the sangati for the next sloka with the previous sloka is being told. The previous sloka
+
+अनिष्टमिष्टं मिश्रं च etc – how is it related to the sloka being told पञ्चैतानि महाबाहो is explained in this sangati bhasshya.
+
+भगवति पुरुषोत्तमे – The antaryaami is mentioned here. Though HE is antaryaami in all objects, none of the defects of those respective objects touch HIM due to these two extraordinary attributes that HE is Bhagavan and Purushottam. That is indicated by these two words. Why Bhashyakarar uses these two words Bhagavati and purushottame before antaryaamini is explained Swamy Deshikan thus. Bhagavan means one whi is endowed with षाड्गुण्य and Purushottama is one who is different and distinct from everything else – उत्तमः पुरुषस्त्वन्यः it was told.
+
+प्रकारमाह – The nature of the अकर्तृत्वानुसन्धान that was taught starting from the third chapter is being searched further here and the nature of kartrutva which is one of the three kinds of tyaaga – namely kartrutva, phala and sanga – is being established here.
+
+परमपुरुषो हि स्वकीयेन जीवात्मना – In karmas, ऋत्विक्s such as adhvaryu, hotru etc perform the karma on behalf of yajamaana. There the phala and sanga is for the yajamaana and not the
+
+ऋत्विक्s. In the same way why can’t the fruits and ownership be with Jivatman only though it is being getting done by paramatman is the doubt here. That is cleared in this part of bhashya.
+
+Here हि indicates something that is well known.
+
+The fact that everything is subservient to Paramatman and that he engages everything in action through sense oragans which are subservient to HIM for this own purpose known as Leela through Jivatman who is also subservient to HIM is told in many places
+
+त्वं न्यञ्चद्भिरुदञ्चद्भिः कर्मसूत्रोपपादितैः । हरे विहरसि क्रीडाकन्दुकैरिव जन्तुभिः (शेषधर्म), ‘बालः क्रीडनकैरिव’ (भा. स. 61-31), ‘कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम्’ (भा. स. 41-23) etc. स् वकीयैः च करणकलेवरप्राणैः - Paramapurusha is told as स कारणं करणाधिपाधिपः - master of the master of senses. So even when senses are subservient to Jivatman, their subservience to Paramatman still exists.
+
+</details>
 </details>
 
 सङ्ख्या बुद्धिः;  
@@ -80,6 +116,31 @@ title = "13 पञ्चैतानि महाबाहो"
 "मम कारणानि" इत्य् असम्भवान् मदीयानि कारणानीत्य् उक्तेर् इह दैव-शब्द-निर्दिष्टस्य स्वस्य स्वकीयत्वाभावेनानन्वयाद् उचितम् अन्वयम् आह -- **मम सकाशाद् अनुसन्धत्स्वेति**।  
 वक्ष्यमाणानां पञ्चानां यथा-दर्शनं विविक्ते हेतु-भावे मनः-समाधान-विधानार्थम् इदम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+स्वलीलाप्रयोजनाय कर्माणि आरभते – Everything whether seen or unseen fruits are all under control of Paramatman’s leela. That was told as लोकवत्तु लीलाकैवल्यम् (वे.सू. 2-1-33). अतो जीवात्मगतं क्षुन्निवृत्त्यादिकम् अपि फलं - तत्साधनभूतं च कर्म परमपुरुषस्य एव - Because it is enjoined in shastra that all shaastreeya karmas are to be performed as परमपुरुषs समाराधन, whorship of
+
+Paramapurusha, one has to always contemplate on the idea that everything till the fruits in all acts belong to Paramapurusha. The षष्ठीविभक्ति परमपुरुषस्य एव – indicates स्व-स्वामिभावसम्बन्धविशेष. पञ्चैतानि महाबाहो कारणानि निबोध मे ।  
+साङ्ख्ये कृतान्ते प्रोक्तानि सिद्धये सर्वकर्मणाम् ॥ 13 ॥  
+महाबाहो Hey Arjuna, सर्वकर्मणां सिद्धये for the fulfillment of all karmas, सांख्ये कृतान्ते in the final decision arrived at according to what is told in the Vedas, एतानि पञ्चकारणानि these five causes प्रोक्तानि are told. मे निबोध Know them from ME. संख्या – बुद्धिः; सांख्ये कृतान्ते - यथावस्थित्त्वविषयया वैदिक्या बुद्ध्या, अनुसंहिते निर्णये सर्वकर्मणां सिद्धये – उत्पत्तये, प्रोक्तानि ᬹञ्चᬹ ञ्चᬹञ्चᬹ ञ्च एतानि कारणानि निबोध मे - मम सकाशात् अनुसंधत्स्व । वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति । ' 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः ( ( ( (श. प. 14
+
+14 14-5-30) 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3
+
+3 3-11 11 11-3) इत्यादिषु ।  
+संख्या – बुद्धिः; - sankhyaa means buddhi or intellect.
+
+सांख्ये कृतान्ते - यथावस्थित्त्वविषयया वैदिक्या बुद्ध्या,- So saankhye krutaante means with the intellect which is inline with what is established in Vedas in respect of the true nature of realities,
+
+अनुसंहिते निर्णये – in the final decision arrived after due contemplaton and deliberations by such intellect,
+
+सर्वकर्मणां सिद्धये – उत्पत्तये,- for fulfillment of all karmas – means for their origin,
+
+प्रोक्तानि ᬹञ्चᬹ ञ्चᬹञ्चᬹ ञ्च एतानि कारणानि निबोध मे – the five causes that were told ses that were told – know from ME,
+
+- मम सकाशात् अनुसंधत्स्व – means know and dwell on them.
+
+</details>
 </details>
 
 वैदिकी हि बुद्धिः  
@@ -108,6 +169,26 @@ But the understanding according to the Vedas (Vaidiki-buddhi) is that the Suprem
 शरीरेन्द्रिय-प्राण-जीवात्मोपकरणम् इति बहुव्रीहिः।  
 उपकरणं विवक्षित-कार्यार्थतयोपात्तः परिकरः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति – The buddhi which is vaidikee – that is follows what is told in Vedas, decides fi that is follows what is told in Vedas, decides firmly that Paramatman only is the doer rmly that Paramatman only is the doer having body, senses, praana and Jivatman as instruments.
+
+'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः (श. प. 14
+
+14 14-5-30) – ‘One who resides in the Atman, is the indweller of the atman, whom the atman does not know, to WHOM the atman is body, who controls the atman being inside, that antaryaami, amruta is your atman’, and
+
+'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3
+
+3 3-11 11 11-3) इत्यादिषु – HE who has entered inside, who is the ruler of all, he who is sarvaatman’ these are the shrutis which establish this.
+
+सांख्ये कृतान्ते – Here the saankhya siddhanta is not intended. Because they do not accept Ishvara.
+
+They do not accept kartrutva to Jivatman etc. So sankhya darshana is opposed to what is taught in the Vedas, there is no possibility of mentioning it here as example. So parts of Veda only which establish the true nature of realities are meant by ‘saankhye krutaanta’.
+
+मे निबोध – The word दैव in next sloka indicates that the meaning here मत्सकाशात् अनुसन्धत्स्व. वैदिकी हि बुद्धिः - The यौगिकार्थ is taken to explain the meaning of saankhye krutaante. That also establishes the fact that this prakarana is not conducive to sankhya sidhanta which accepts only 25 tattvas and in which doership is imposed on Jivatman. So doer is one who has sharira, indriyas, praana and Jivatman as instruments is explained here. Instrument or उपकरण is that which is used to execute an act that is intended to be performed. Slokas 18.14, 18
+
+</details>
 </details>
 </details>
 
@@ -128,487 +209,6 @@ This Vaidika-sense is verily that which conclusively regards, Paramātma alone a
 ‘Penetrating the interior, the Director of creatures, the Soul of all.’[^gov_18_13_2]
 
 [^gov_18_13_2]: Tait Araṇ: III-11-2.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P34]] Sloka 18.13 18.13
-
-इदानीं  
-इदानीं भगवति  
-भगवति  
-भगवति पुरुषोत्तमे  
-पुरुषोत्तमे  
-पुरुषोत्तमे अन्तर्यामिणि  
-अन्तर्यामिणि  
-अन्तर्यामिणि कर्तृत्वानुसंधानेन  
-कर्तृत्वानुसंधानेन  
-कर्तृत्वानुसंधानेन आत्मनि  
-आत्मनि  
-आत्मनि अकर्तृत्वानुसंधानप्रकारम्  
-अकर्तृत्वानुसंधानप्रकारम्  
-अकर्तृत्वानुसंधानप्रकारम् आह  
-आह  
-आह - तत  
-तत  
-तत एव  
-एव  
-एव फल  
-फल  
-फलकर्मणोः  
-कर्मणोः  
-अपि  
-अपि ममतापरित्यागो  
-ममतापरित्यागो  
-ममतापरित्यागो भवति  
-भवति  
-भवति इति  
-इति  
-इति । परमपुरुषो  
-परमपुरुषो  
-परमपुरुषो हि  
-हि  
-हि स्वकीयेनस्  
-वकीयेनस्  
-वकीयेन जीवात्मना  
-जीवात्मना  
-जीवात्मना स्वकीयैःस्  
-वकीयैःस्  
-वकीयैः च करणकलेवरप्राणैः  
-करणकलेवरप्राणैः  
-करणकलेवरप्राणैः स्  
-वलीलाप्रयोजनायस्  
-वलीलाप्रयोजनाय कर्माणि  
-कर्माणि  
-कर्माणि आरभते  
-आरभते  
-आरभते; अतो  
-अतो  
-अतो जीवात्मगतं  
-जीवात्मगतं  
-जीवात्मगतं क्षुन्निवृत्त्यादिकम्  
-क्षुन्निवृत्त्यादिकम्  
-क्षुन्निवृत्त्यादिकम् अपि  
-अपि  
-अपि फलं  
-फलं  
-फलं - तत्साधनभूतं  
-तत्साधनभूतं  
-तत्साधनभूतं च कर्म  
-कर्म  
-कर्म परमपुरुषस्य  
-परमपुरुषस्य  
-एव  
-एव –  
-इदानीं  
-इदानीं भगवति  
-भगवति  
-भगवति पुरुषोत्तमे  
-पुरुषोत्तमे  
-पुरुषोत्तमे अन्तर्यामिणि  
-अन्तर्यामिणि  
-अन्तर्यामिणि – Now i  
-
-Now i Now in the antaryaamin who is Bhagavan and who is n the antaryaamin who is Bhagavan and who is Purushttama,
-
-कर्तृत्वानुसंधानेन  
-कर्तृत्वानुसंधानेन आत्मनि  
-आत्मनि  
-आत्मनि अकर्तृत्वानुसंधानप्रकारम्  
-अकर्तृत्वानुसंधानप्रकारम्  
-अकर्तृत्वानुसंधानप्रकारम् आह  
-आह  
-आह – attributing the doership to HIM, the way one can  
-
-attributing the doership to HIM, the way one can realize akartrutva of oneself is being told,
-
-- तत  
-तत  
-तत एव  
-एव  
-एव फलकर्मणोः  
-फलकर्मणोः  
-फलकर्मणोः अपि  
-अपि  
-अपि ममतापरित्यागो  
-ममतापरित्यागो  
-ममतापरित्यागो भवति  
-भवति  
-भवति इति  
-इति  
-इति – From that only the aspect of renouncing  
-
-From that only the aspect of renouncing possessiveness in possessiveness in respect of respect of respect of fruits as well the karma also happens.
-
-fruits as well the karma also happens.
-
-परमपुरुषो  
-परमपुरुषो हि  
-हि  
-हि स्वकीयेनस्  
-वकीयेनस्  
-वकीयेन जीवात्मना  
-जीवात्मना  
-जीवात्मना – Is it not that Paramapurusha only through Jivatman who belongs  
-
-Is it not that Paramapurusha only through Jivatman who belongs to HIM,
-
-to HIM, स्  
-वकीयैःस्  
-वकीयैः च करणकलेवरप्राणैः  
-करणकलेवरप्राणैः  
-करणकलेवरप्राणैः – and body, sen  
-
-and body, sen and body, sense organs and praanas which are also HIS, se organs and praanas which are also HIS,
-
-se organs and praanas which are also HIS, स्  
-वलीलाप्रयोजनायस्  
-वलीलाप्रयोजनाय कर्माणि  
-कर्माणि  
-कर्माणि आरभते  
-आरभते  
-आरभते; - beings karmas for HIS own purpose of the nature of LEELA.  
-
-beings karmas for HIS own purpose of the nature of LEELA.
-
-अतो  
-अतो जीवात्मगतं  
-जीवात्मगतं  
-जीवात्मगतं क्षुन्निवृत्त्यादिकम्  
-क्षुन्निवृत्त्यादिकम्  
-क्षुन्निवृत्त्यादिकम् अपि  
-अपि  
-अपि फलं  
-फलं  
-फलं – So the fruits of acts such as getting rid of hunger etc which  
-
-So the fruits of acts such as getting rid of hunger etc which are pertainin are pertaining to Jivatman, g to Jivatman,
-
-- तत्साधनभूतं  
-तत्साधनभूतं  
-तत्साधनभूतं च कर्म  
-कर्म  
-कर्म परमपुरुषस्य  
-परमपुरुषस्य  
-परमपुरुषस्य एव  
-एव  
-एव – and the acts such as eating etc which are means to getting rid  
-
-and the acts such as eating etc which are means to getting rid of hunger etc., are also to be attributed to Paramapurusha only. Page 34 of 83 [[P35]] Here the sangati for the next sloka with the previous sloka is being told. The previous sloka
-
-अनिष्टमिष्टं मिश्रं च etc – how is it related to the sloka being told पञ्चैतानि महाबाहो is explained in this  
-
-sangati bhasshya.
-
-भगवति पुरुषोत्तमे – The antaryaami is mentioned here. Though HE is antaryaami in all objects,  
-
-none of the defects of those respective objects touch HIM due to these two extraordinary attributes that HE is Bhagavan and Purushottam. That is indicated by these two words. Why Bhashyakarar uses these two words Bhagavati and purushottame before antaryaamini is
-
-explained Swamy Deshikan thus. Bhagavan means one whi is endowed with षाड्गुण्य and  
-Purushottama is one who is different and distinct from everything else – उत्तम: पुरुषस्त्वन्य: it was  
-
-told.
-
-प्रकारमाह – The nature of the अकर्तृत्वानुसन्धान that was taught starting from the third chapter is  
-
-being searched further here and the nature of kartrutva which is one of the three kinds of tyaaga – namely kartrutva, phala and sanga – is being established here.
-
-परमपुरुषो हि स्वकीयेन जीवात्मना – In karmas, ऋत्विक्s such as adhvaryu, hotru etc perform the  
-
-karma on behalf of yajamaana. There the phala and sanga is for the yajamaana and not the
-
-ऋत्विक्s. In the same way why can’t the fruits and ownership be with Jivatman only though it is  
-
-being getting done by paramatman is the doubt here. That is cleared in this part of bhashya.
-
-Here हि indicates something that is well known.  
-
-The fact that everything is subservient to Paramatman and that he engages everything in action through sense oragans which are subservient to HIM for this own purpose known as Leela through Jivatman who is also subservient to HIM is told in many places
-
-त्वं न्यञ्चद्भिरुदञ्चद्भि: कर्मसूत्रोपपादितै: । हरे विहरसि क्रीडाकन्दुकैरिव जन्तुभि: (शेषधर्म), ‘बाल: क्रीडनकैरिव’ (भा. स.  
-61-31), ‘कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम्’ (भा. स. 41-23) etc. स्  
-वकीयैः च करणकलेवरप्राणैः - Paramapurusha is told as स कारणं करणाधिपाधिप: - master of the master  
-
-of senses. So even when senses are subservient to Jivatman, their subservience to Paramatman still exists.
-
-Page 35 of 83
-
-[[P36]] स्वलीलाप्रयोजनाय कर्माणि आरभते – Everything whether seen or unseen fruits are all under control of  
-Paramatman’s leela. That was told as लोकवत्तु लीलाकैवल्यम् (वे.सू. 2-1-33).  
-अतो जीवात्मगतं क्षुन्निवृत्त्यादिकम् अपि फलं - तत्साधनभूतं च कर्म परमपुरुषस्य एव - Because it is enjoined in  
-shastra that all shaastreeya karmas are to be performed as परमपुरुषs समाराधन, whorship of  
-
-Paramapurusha, one has to always contemplate on the idea that everything till the fruits in all
-
-acts belong to Paramapurusha. The षष्ठीविभक्ति परमपुरुषस्य एव – indicates स्व-स्वामिभावसम्बन्धविशेष.  
-पञ्चैतानि  
-पञ्चैतानि महाबाहो  
-महाबाहो  
-महाबाहो कारणानि  
-कारणानि  
-कारणानि निबोध  
-निबोध  
-निबोध मेमेमेमे ।  
-साङ्ख्ये  
-साङ्ख्ये कृतान्ते  
-कृतान्ते  
-कृतान्ते प्रोक्तानि  
-प्रोक्तानि  
-प्रोक्तानि सिद्धये  
-सिद्धये  
-सिद्धये सर्वकर्मणाम्  
-सर्वकर्मणाम्  
-सर्वकर्मणाम् ।।।।।।।। 13 ॥  
-13 ॥  
-महाबाहो Hey Arjuna, सर्वकर्मणां सिद्धये for the fulfillment of all karmas, सांख्ये कृतान्ते in the final  
-decision arrived at according to what is told in the Vedas, एतानि पञ्चकारणानि these five causes  
-प्रोक्तानि are told. मे निबोध Know them from ME.  
-संख्या  
-संख्या – बुद्धिः  
-बुद्धिः  
-बुद्धिः; सांख्ये  
-सांख्ये  
-सांख्ये कृतान्ते  
-कृतान्ते  
-कृतान्ते - यथावस्थिततत्त्वविषयया  
-यथावस्थिततत्त्वविषयया  
-यथावस्थिततत्त्वविषयया वैदिक्या  
-वैदिक्या  
-वैदिक्या बुद्ध्या  
-बुद्ध्या  
-बुद्ध्या, अनुसंहिते  
-अनुसंहिते  
-अनुसंहिते निर्णये  
-निर्णये  
-निर्णये सर्वकर्मणां  
-सर्वकर्मणां  
-सर्वकर्मणां सिद्धये  
-सिद्धये  
-सिद्धये –  
-उत्पत्तये  
-उत्पत्तये, प्रोक्तानि  
-प्रोक्तानि  
-प्रोक्तानि ᬹञ्चᬹ  
-ञ्चᬹञ्चᬹ  
-ञ्च एतानि  
-एतानि  
-एतानि कारणानि  
-कारणानि  
-कारणानि निबोध  
-निबोध  
-निबोध मेमेमेमे - मम  
-मम  
-मम सकाशात्  
-सकाशात्  
-सकाशात् अनुसंधत्स्व  
-अनुसंधत्स्व  
-अनुसंधत्स्व । वैदिकी  
-वैदिकी  
-वैदिकी हि  
-हि  
-हि बुद्धिः  
-बुद्धिः  
-शरीरेन्द्रि  
-शरीरेन्द्रियप्राणजीवात्मोपकरणं  
-यप्राणजीवात्मोपकरणं  
-यप्राणजीवात्मोपकरणं परमात्मानम्  
-परमात्मानम्  
-परमात्मानम् एव  
-एव  
-एव कर्तारम्  
-कर्तारम्  
-कर्तारम् अवधारयति  
-अवधारयति  
-अवधारयति । ' ' ' 'य आत्मनि  
-आत्मनि  
-आत्मनि तिष्ठन्न  
-ात्मनोऽन्तरो  
-तिष्ठन्न  
-ात्मनोऽन्तरो यमात्मा  
-यमात्मा  
-यमात्मा न वेद  
-वेद  
-वेद, , , ,  
-यस्यात्मा  
-यस्यात्मा शरीरम्  
-शरीरम्  
-शरीरम्, , , , य आत्मानमन्तरो  
-आत्मानमन्तरो  
-आत्मानमन्तरो यमयति  
-यमयति  
-यमयति, , , , स त आत्मान्तर्याम्यमृतः  
-आत्मान्तर्याम्यमृतः  
-आत्मान्तर्याम्यमृतः ( ( ( (श. प. 14  
-
-14 14-5-30) ' 30) '
-
-30) 'अन्तः  
-अन्तः  
-अन्तः प्रविष्टः  
-प्रविष्टः  
-प्रविष्टः शास्ता  
-शास्ता  
-शास्ता जनानां  
-जनानां  
-सर्वात्मा  
-सर्वात्मा' (  
-
-' (' (
-
-' (तैतैतैतै. आ. 3  
-
-3 3-11 11 11-3)
-
-3)
-
-3) इत्यादिषु  
-इत्यादिषु  
-इत्यादिषु ।  
-संख्या  
-संख्या – बुद्धिः  
-बुद्धिः  
-बुद्धिः; - sankhyaa means buddhi or intellect.  
-
-sankhyaa means buddhi or intellect.
-
-सांख्ये  
-सांख्ये कृतान्ते  
-कृतान्ते  
-कृतान्ते - यथावस्थिततत्त्वविषयया  
-यथावस्थिततत्त्वविषयया  
-यथावस्थिततत्त्वविषयया वैदिक्या  
-वैदिक्या  
-वैदिक्या बुद्ध्या  
-बुद्ध्या  
-बुद्ध्या,- So saankhye krutaante means with the intellect  
-
-So saankhye krutaante means with the intellect which is inline with what is established in Vedas in respect of the true nature of realities which is inline with what is established in Vedas in respect of the true nature of realities,
-
-अनुसंहिते  
-अनुसंहिते निर्णये  
-निर्णये  
-निर्णये – in the final decision arrived after due contemplaton and deliberations by such  
-
-in the final decision arrived after due contemplaton and deliberations by such intellect,
-
-सर्वकर्मणां  
-सर्वकर्मणां सिद्धये  
-सिद्धये  
-सिद्धये – उत्पत्तये  
-उत्पत्तये  
-उत्पत्तये,- for fulfillment of all karmas  
-
-for fulfillment of all karmas for fulfillment of all karmas – means means means for their for their for their origin origin origin,
-
-प्रोक्तानि  
-प्रोक्तानि ᬹञ्चᬹ  
-ञ्चᬹञ्चᬹ  
-ञ्च एतानि  
-एतानि  
-एतानि कारणानि  
-कारणानि  
-कारणानि निबोध  
-निबोध  
-निबोध मेमेमेमे – the five cau  
-
-the five cau the five causes that were told ses that were told ses that were told – know from ME, know from ME,
-
-- मम  
-मम  
-मम सकाशात्  
-सकाशात्  
-सकाशात् अनुसंधत्स्व  
-अनुसंधत्स्व  
-अनुसंधत्स्व – means know and dwell on them.  
-
-means know and dwell on them.
-
-Page 36 of 83
-
-[[P37]] वैदिकी  
-वैदिकी हि  
-हि  
-हि बुद्धिः  
-बुद्धिः  
-बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं  
-शरीरेन्द्रियप्राणजीवात्मोपकरणं  
-शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम्  
-परमात्मानम्  
-परमात्मानम् एव  
-एव  
-एव कर्तारम्  
-कर्तारम्  
-कर्तारम् अवधारयति  
-अवधारयति  
-अवधारयति – The buddhi which is  
-
-The buddhi which is vaidikee vaidikee – that is follows what is told in Vedas, decides fi that is follows what is told in Vedas, decides fi that is follows what is told in Vedas, decides firmly that Paramatman only is the doer rmly that Paramatman only is the doer having body, senses, praana and Jivatman as instruments.
-
-'य आत्मनि  
-आत्मनि  
-आत्मनि तिष्ठन्न  
-ात्मनोऽन्तरो  
-तिष्ठन्न  
-ात्मनोऽन्तरो यमात्मा  
-यमात्मा  
-यमात्मा न वेद  
-वेद  
-वेद, , , , यस्यात्मा  
-यस्यात्मा  
-यस्यात्मा शरीरम्  
-शरीरम्  
-शरीरम्, , , , य आत्मानमन्तरो  
-आत्मानमन्तरो  
-आत्मानमन्तरो यमयति  
-यमयति  
-यमयति, , , , स त आत्मान्तर्याम्यमृतः  
-आत्मान्तर्याम्यमृतः  
-(श. प. 14  
-
-14 14-5-30)
-
-30)
-
-30) – ‘One who resides in the Atman, is ‘One who resides in the Atman, is ‘One who resides in the Atman, is the indweller of the atman, whom the atman the indweller of the atman, whom the atman does not know, to WHOM the atman is body, who controls the atman being inside, that antaryaami, amruta is your atman’, and
-
-'अन्तः  
-अन्तः  
-अन्तः प्रविष्टः  
-प्रविष्टः  
-प्रविष्टः शास्ता  
-शास्ता  
-शास्ता जनानां  
-जनानां  
-जनानां सर्वात्मा  
-सर्वात्मा  
-सर्वात्मा' (  
-
-' (' (
-
-' (तैतैतैतै. आ. 3  
-
-3 3-11 11 11-3)
-
-3)
-
-3) इत्यादिषु  
-इत्यादिषु  
-इत्यादिषु – HE who has entered  
-
-HE who has entered HE who has entered inside, who is the inside, who is the ruler of all, he who is sarvaatman’ these are the shrutis which establish this.
-
-सांख्ये कृतान्ते – Here the saankhya siddhanta is not intended. Because they do not accept Ishvara.  
-
-They do not accept kartrutva to Jivatman etc. So sankhya darshana is opposed to what is taught in the Vedas, there is no possibility of mentioning it here as example. So parts of Veda only which establish the true nature of realities are meant by ‘saankhye krutaanta’.
-
-मे निबोध – The word दैव in next sloka indicates that the meaning here मत्सकाशात् अनुसन्धत्स्व.  
-वैदिकी हि बुद्धि: - The यौगिकार्थ is taken to explain the meaning of saankhye krutaante. That also  
-
-establishes the fact that this prakarana is not conducive to sankhya sidhanta which accepts only 25 tattvas and in which doership is imposed on Jivatman. So doer is one who has sharira,
-
-indriyas, praana and Jivatman as instruments is explained here. Instrument or उपकरण is that  
-
-which is used to execute an act that is intended to be performed. Slokas Slokas 18.14, 18
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

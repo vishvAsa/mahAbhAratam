@@ -45,6 +45,24 @@ The embodied self who is self-controlled, renounces all actions to the city of n
 सावयवत्व-निरवयवत्व--सच्छिद्रत्व-निश्छिद्रत्व--पृथुत्वाणुत्व--स्वतन्त्रत्व-परतन्त्रत्व--नियन्तृत्व-नियन्तव्यत्वादिभिर्  
 देहात्मनो विवेकस्य प्रदर्शनार्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अथ देहाकारपरिणतायां प्रकृतौ कर्तृत्वसंन्यास उच्यते – From now on one should reflect having attributed the doership to प्रकृति or matter which has modified into the body.
+
+After teaching the aspect of attributing the doership to senses and vital airs which are residing in the body, now the aspect of attributing the doership to the body itself which is the resort for them.
+
+देही The Self who has the body as resort सर्व कर्माणि all the karmas which he does नवद्वारे पुरे मनसा स᳗यस्य attributing in his mind to the body which has nine outlets वशी and having his senses under control, नैवकुर्वन् नकारयन् neither doing anything nor getting done सुख्म् आस्ते stays having his mind filled with peace.
+
+The doership which is present with respect to karmas is due to the association with body for which the pracheena karma (or karma of yore) is the cause. And it is not present in the essential nature of the Self. With this form of clear distinctive knowledge and conviction in the mind, one who performs acts attributing all the actions or karmas to the body which is like a city with nine gates, with the Self having controlled the senses, not performing actions which have the body as the support, not acting as per what the body makes him do, stays peaceful. === additional points==== Bhaagavata – purandaropakhyaana – to teach tattvas to purandara. The realities are taught giving analogy with body as a city and there is a king, citizens and so on.
+
+‘आत्मनः प्राचीनकर्ममूल-देहसम्बन्ध-प्रयुक्तम् इदं कर्मणां कर्तृत्वं न स्वरूपप्रयुक्तम्' इति विवेकविषयेण मनसा –It is not mere association with bodies such as Deva, Manushya etc. that the doership of the form of virtues and sins ensue but it is when one gets associated with those bodies in order to experience the fruits of karmas of yore. Even for one who is not under the sway of karmas
+
+(अकर्मवश्य), bodies such as God, Man, animals etc might come but that association is not due to Karma. When a bound self gets associated with such bodies it is due to प्राचीनकर्म and that is the cause of this kind of doership.
+
+सर्वणि कर्माणि नवद्वारे पुरे सन्यस्य देही स्वयं वशी देहाधिष्ठानप्रयत्नम् अकुर्वन् देहं च नैव कारयन् – There are seven outlets in the face – two eyes, two ears, two nostrils and mouth. There are two outlets in the lower body and including that it becomes nine. In कठोपनिषत् 2-5-1, it is told as ‘पुरमेकादशद्वारम्’. It says there are eleven outlets to the body which is like a city. There we have to include नाभि, navel and ब्रह्मरन्ध्र which is in the top centre portion of head. This illustration of नवद्वारे पुरे – a body as a city is for the purpose of teaching the distinctive characteristics of body and Self. The body has characteristics such as सावयवत्व, सच्छिद्रत्व, पृथुत्व, परतन्त्रत्व, नियन्तव्य त्व etc. while the Self has निरवयवत्व, निश्छिद्रत्व, अणुत्व, स्वतन्त्रत्व, नियन्तृत्व. Thus the distinction is shown between doby and Self.
+
+</details>
 </details>
 
 स्वयं देहाधिष्ठान-प्रयत्नम् **अकुर्वन्** देहेन **नैव कारयन् सुखम् आस्ते।**
@@ -68,6 +86,14 @@ The embodied self who is self-controlled, renounces all actions to the city of n
 देहात्म-भ्रमे हि पुरादिष्व् आसीनो ऽहम् इति मन्यते,  
 तन्-निवृत्तौ च देह एव पुर-स्थानीयो भवतीति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सुखम् आस्ते – Means not having the grief which comes due to कर्तृत्वाभिमान - the selfish feeling of doership etc. Without the selfish feeling that ‘I am doing’ or ‘I am making it to act’ etc. The body is compared to a city; senses are the citizens; paramatma is the Supreme Ruler –
+
+सार्वभौम; the individual Self is His servant. One who reflects thus will attain peace. When one has देहात्मभ्रमे, one thinks he himself is the master and the senses and vital airs are all present for his enjoyment and is subjected to all kinds of difficulties and suffers. स् वयं वशी देहाधिष्ठानप्रयत्नम् अकुर्वन् देहं च नैव कारयन् - The word स्वयम् in Bhashya means without being dependent on body – देहादिपारतन्त्र्यरहितः or परिशिद्धेन स्वेन रूपेण – in the form of his pure essential nature. He should understand that प्रयत्नाश्रयत्व and शरीरपरिस्पन्दादिहेतुत्व are both औपाधिक and not in आत्मस्वरूप. प्रयत्नाश्रयत्व means thinking that ‘because the body is the resort for Self, the Self should put efforts’ and शरीरपरिस्पन्दादिहेतुत्व means thinking that ‘Self should engage in action just as the body does’. So नैव कुर्वन्न कारयन् means not thinking that ‘I am acting through the body or I will make the body engage in action’
+
+</details>
 </details>
 </details>
 
@@ -78,154 +104,6 @@ The embodied self who is self-controlled, renounces all actions to the city of n
 Distinguishing in the mind that all authorship of work rests in the body,—with which ātma is conjoined as a result of past deeds—, and that, therefore, authorship does not proceed as an essential attribute of ātma, the embodied ātma shall assign all acts to the nine-gated city (body). Himself, independent (vaṣi or victor), remains happy, not doing aught as a consequence of his residing in the body, nor causing the body to act.
 
 What is really the true nature of (this independent) ātma? It is stated:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P27]] Sloka 13
-
-अथ  
-अथ देहाकारपरिणतायां  
-देहाकारपरिणतायां  
-देहाकारपरिणतायां प्रकृतौ  
-प्रकृतौ  
-प्रकृतौ कर्तृत्वसंन्यास  
-कर्तृत्वसंन्यास  
-कर्तृत्वसंन्यास उच्यते  
-उच्यते  
-उच्यते –  
-From now on one should reflect having attributed the doership to प्रकृति or matter which has  
-
-modified into the body.
-
-Page 27 of 63 [[P28]] After teaching the aspect of attributing the doership to senses and vital airs which are residing in the body, now the aspect of attributing the doership to the body itself which is the resort for them.
-
-सर्वकर्माणि  
-सर्वकर्माणि मनसा  
-मनसा  
-मनसा स᳗य  
-स᳗य  
-स᳗यस्यास्तेस्  
-यास्तेस्  
-यास्ते सुखं  
-सुखं  
-सुखं वशी  
-वशी  
-वशी ।  
-नवद्वारे  
-नवद्वारे पुरे  
-पुरे  
-पुरे देही  
-देही  
-देही नैव  
-नैव  
-नैव कुर्वन्न  
-कुर्वन्न  
-कुर्वन्न कारयन्  
-कारयन्  
-कारयन् ।।।।।।।। 13 ॥  
-13 ॥  
-देही The Self who has the body as resort सर्व कर्माणि all the karmas which he does नवद्वारे पुरे मनसा  
-स᳗यस्य attributing in his mind to the body which has nine outlets वशी and having his senses  
-under control, नैवकुर्वन् नकारयन् neither doing anything nor getting done सुख्म् आस्ते stays having his  
-
-mind filled with peace.
-
-‘आत्मनः  
-आत्मनः  
-आत्मनः प्राचीनकर्ममूल  
-प्राचीनकर्ममूल  
-प्राचीनकर्ममूल-देहसम्बन्ध  
-देहसम्बन्ध  
-देहसम्बन्ध-प्रयुक्तम्  
-प्रयुक्तम्  
-प्रयुक्तम् इदं  
-इदं  
-इदं कर्मणां  
-कर्मणां  
-कर्मणां कर्तृत्वं  
-कर्तृत्वं  
-कर्तृत्वं न स्वरूपप्रयुक्तम्स्  
-वरूपप्रयुक्तम्स्  
-वरूपप्रयुक्तम्' ' ' ' इति  
-इति  
-इति विवेकविषयेण  
-विवेकविषयेण  
-विवेकविषयेण मनसा  
-मनसा  
-मनसा सर्वणि  
-सर्वणि  
-कर्मा  
-कर्माणि  
-णि  
-णि नवद्वारे  
-नवद्वारे  
-नवद्वारे पुरे  
-पुरे  
-पुरे सन्यस्य  
-सन्यस्य  
-सन्यस्य देही  
-देही  
-देही स्वयंस्  
-वयंस्  
-वयं वशी  
-वशी  
-वशी देहाधिष्ठानप्रयत्नम्  
-देहाधिष्ठानप्रयत्नम्  
-देहाधिष्ठानप्रयत्नम् अकुर्वन्  
-अकुर्वन्  
-अकुर्वन् देदेदेदेहंहंहंहं च नैव  
-नैव  
-नैव कारयन्  
-कारयन्  
-कारयन् सुखम्  
-सुखम्  
-सुखम् आस्ते  
-आस्ते  
-आस्ते ।  
-
-The doership which is present with respect to karmas is due to the association with body for which the pracheena karma (or karma of yore) is the cause. And it is not present in the essential nature of the Self. With this form of clear distinctive knowledge and conviction in the mind, one who performs acts attributing all the actions or karmas to the body which is like a city with nine gates, with the Self having controlled the senses, not performing actions which have the body as the support, not acting as per what the body makes him do, stays peaceful. === additional points==== Bhaagavata – purandaropakhyaana – to teach tattvas to purandara. The realities are taught giving analogy with body as a city and there is a king, citizens and so on.
-
-‘आत्मनः प्राचीनकर्ममूल-देहसम्बन्ध-प्रयुक्तम् इदं कर्मणां कर्तृत्वं न स्वरूपप्रयुक्तम्' इति विवेकविषयेण मनसा –It is not  
-
-mere association with bodies such as Deva, Manushya etc. that the doership of the form of virtues and sins ensue but it is when one gets associated with those bodies in order to experience the fruits of karmas of yore. Even for one who is not under the sway of karmas Page 28 of 63
-
-[[P29]] (अकर्मवश्य), bodies such as God, Man, animals etc might come but that association is not due to  
-Karma. When a bound self gets associated with such bodies it is due to प्राचीनकर्म and that is the  
-
-cause of this kind of doership.
-
-सर्वणि कर्माणि नवद्वारे पुरे सन्यस्य देही स्वयं वशी देहाधिष्ठानप्रयत्नम् अकुर्वन् देहं च नैव कारयन् – There are seven  
-
-outlets in the face – two eyes, two ears, two nostrils and mouth. There are two outlets in the
-
-lower body and including that it becomes nine. In कठोपनिषत् 2-5-1, it is told as ‘पुरमेकादशद्वारम्’. It  
-says there are eleven outlets to the body which is like a city. There we have to include नाभि,  
-navel and ब्रह्मरन्ध्र which is in the top centre portion of head.  
-This illustration of नवद्वारे पुरे – a body as a city is for the purpose of teaching the distinctive  
-characteristics of body and Self. The body has characteristics such as सावयवत्व, सच्छिद्रत्व, पृथुत्व,  
-परतन्त्रत्व, नियन्तव्य  
-त्व etc. while the Self has निरवयवत्व, निश्छिद्रत्व, अणुत्व, स्वतन्त्रत्व, नियन्तृत्व. Thus the  
-
-distinction is shown between doby and Self.
-
-सुखम् आस्ते – Means not having the grief which comes due to कर्तृत्वाभिमान - the selfish feeling of  
-
-doership etc. Without the selfish feeling that ‘I am doing’ or ‘I am making it to act’ etc. The body is compared to a city; senses are the citizens; paramatma is the Supreme Ruler –
-
-सार्वभौम; the individual Self is His servant. One who reflects thus will attain peace. When one has  
-देहात्मभ्रमे, one thinks he himself is the master and the senses and vital airs are all present for his  
-enjoyment and is subjected to all kinds of difficulties and suffers. स्  
-वयं वशी देहाधिष्ठानप्रयत्नम् अकुर्वन् देहं च नैव कारयन् - The word स्वयम् in Bhashya means without being  
-dependent on body – देहादिपारतन्त्र्यरहित: or परिशिद्धेन स्वेन रूपेण – in the form of his pure essential  
-nature. He should understand that प्रयत्नाश्रयत्व and शरीरपरिस्पन्दादिहेतुत्व are both औपाधिक and not  
-in आत्मस्वरूप. प्रयत्नाश्रयत्व means thinking that ‘because the body is the resort for Self, the Self  
-should put efforts’ and शरीरपरिस्पन्दादिहेतुत्व means thinking that ‘Self should engage in action just  
-as the body does’. So नैव कुर्वन्न कारयन् means not thinking that ‘I am acting through the body or I  
-
-will make the body engage in action’
-
-Page 29 of 63
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

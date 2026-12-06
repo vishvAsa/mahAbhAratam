@@ -15,6 +15,22 @@ title = "22 वासांसि जीर्णानि"
 न च नूतनत्व-मात्रं सुखाय -- चिरन्तन-नरपति-गृह-परित्यागेनापि नूतन-कारागार-प्रवेशादेर् जीर्णांशुक-प्रहाणेन नूतन-गोणी-ग्रहणादेश् च दुःख-रूपत्वात्।  
 न च वयम् इह मानुषादि-शरीर-विलय-समनन्तरम् अभिनव-वसन-परिधानवद् अनिमिष-देहादि-सङ्ग्रहम् उपलभामह इत्याशङ्क्याह -- **धर्म-युद्धे** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+The next sloka is commented upon by first raising an objection. Even though Atmans are eternal and there is just the separation from body for them, even so it is cause for grief. Why? When one has a very good body which is an instrument for all kinds of enjoyments, if that body goes the next one can be नारकि-तिर्यक्-स्थावर etc. and so it can cause grief. And, another body may not come also like during pralaya. So losing this body can be cause for grief. Just because something new comes, it does not mean that it is better. Leaving an old palace if one has to stay in a new jail, it cannot be cause for joy. Similarly leaving an old pitambara, if one gets a brand new jute dress, how can it be cause for joy? It will bring only grief. So how can one say that separation from body is not to be grieved? For this doubt, Lord Krishna answers thus: Shloka 22:
+
+Man (narah), torn clothes (vaasaamsi jeernaani), he throws (vihaaya), just as (yathaa) and other new clothes (navaani aparaani) takes on (gruhnaati), in the same way (tathaa) the aatman (dehi) bodies which are used up (jeernaani shareeraani) having discarded (vihaaya), new and different bodies (anyaani navaani) takes on (samyaati).
+
+s (anyaani navaani) takes on (samyaati).
+
+धर्मयुद्धे शरीरं त्यजतां त्यक्त्तशरीराद् अधिकतरकल्याणशरीरग्रहणम् शास्त्राद् अवगम्यते इति । जीर्णानि वासं◌ासि वासं◌ासि वासं◌ासि विहाय नवानि कल्याणानि वासांसि गृᳮन्तम् गृᳮन्तम् गृᳮन्तम् इव हर्षनिमित्तम् एव अत्र उपलभ्यते ।
+
+It is not seen that we get new bodies immediately after leaving this मनुष्य and other bodies just like wearing new cloths after discarding old ones which happens immediately. If such a doubt arises, the answer is that शास्त्र says that for those who leave their bodies in धर्मयुद्ध get a much more superior body than what they had. The meaning of नवानि is कल्याणानि – more superior. It is हर्षनिमित्तमेव – means earlier Arjuna was having grief where there was no scope for grief but now he seems to be having grief with respect to something which is हर्षविषय - has scope for lot of joy.
+
+Krishna first told him that killing enemies in this dharmayuddha is not to be grieved and now He is showing that it should only bring happiness as one gets a much superior body.
+
+</details>
 </details>
 
 धर्म-युद्धे शरीरं त्यजतां त्यक्त-शरीराद् अधिकतर-कल्याण-शरीर-ग्रहणं शास्त्राद् अवगम्यत इति।
@@ -56,99 +72,6 @@ Casting off worn-out garments and taking new and beautiful ones, can be only a c
 We learn from the Śāstras that those who drop their bodies in a righteous war, receive other bodies of a surpassingly more blessed character. Such an event, in our opinion, is certainly matter for unmixed rejoicing, as is the case of one who doffs worn out raiment and dons a new and more decent one.
 
 Again, now, the subject of the indestructibility (of ātmā) enounced in verse: "Know that that verily is indestructible, by which all this is pervaded" (II-17), is developed for better comprehension, and the subject is emphasized as follows :—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-The next sloka is commented upon by first raising an objection. Even though Atmans are eternal and there is just the separation from body for them, even so it is cause for grief. Why? When one has a very good body which is an instrument for all kinds of enjoyments, if that body goes
-
-the next one can be नारकि-तिर्यक्-स्थावर etc. and so it can cause grief. And, another body may not  
-
-come also like during pralaya. So losing this body can be cause for grief. Just because something new comes, it does not mean that it is better. Leaving an old palace if one has to stay in a new jail, it cannot be cause for joy. Similarly leaving an old pitambara, if one gets a brand new jute dress, how can it be cause for joy? It will bring only grief. So how can one say that separation from body is not to be grieved? For this doubt, Lord Krishna answers thus: Shloka 22:
-
-वासांसि  
-वासांसि जीर्णानि  
-जीर्णानि  
-जीर्णानि यथा  
-यथा  
-यथा विहाय  
-विहाय  
-विहाय नवानि  
-नवानि  
-नवानि गृण्हाति  
-गृण्हाति  
-गृण्हाति नरोऽपराणि  
-नरोऽपराणि  
-नरोऽपराणि ।  
-तथा  
-तथा शरीराणि  
-शरीराणि  
-शरीराणि विहाय  
-विहाय  
-विहाय जीर्णानि  
-जीर्णानि  
-जीर्णानि अन्यानि  
-अन्यानि  
-अन्यानि संयाति  
-संयाति  
-संयाति नवानि  
-नवानि  
-नवानि देही  
-देही  
-देही ॥ 22 ॥  
-22 ॥  
-
-Man (narah), torn clothes (vaasaamsi Man (narah), torn clothes (vaasaamsi jeernaani), he throws (vihaaya), just as (yathaa) and other jeernaani), he throws (vihaaya), just as (yathaa) and other new clothes (navaani aparaani) takes on (gruhnaati), in the same way (tathaa) the aatman (dehi) bodies which are used up (jeernaani shareeraani) having discarded (vihaaya), new and different bodie different bodies (anyaani navaani) takes on (samyaati).
-
-s (anyaani navaani) takes on (samyaati).
-
-धर्मयुद्धे  
-धर्मयुद्धे शरीरं  
-शरीरं  
-शरीरं त्यजतां  
-त्यजतां  
-त्यजतां त्यक्त्तशरीराद्  
-त्यक्त्तशरीराद्  
-त्यक्त्तशरीराद् अधिकतरकल्याणशरीरग्रहणम्  
-अधिकतरकल्याणशरीरग्रहणम्  
-अधिकतरकल्याणशरीरग्रहणम् शास्त्राद्  
-शास्त्राद्  
-शास्त्राद् अवगम्यते  
-अवगम्यते  
-अवगम्यते इति  
-इति  
-इति । जीर्णानि  
-जीर्णानि  
-जीर्णानि वासं◌ासि  
-वासं◌ासि  
-वासं◌ासि विहाय  
-विहाय  
-नवानि  
-नवानि कल्याणानि  
-कल्याणानि  
-कल्याणानि वासांसि  
-वासांसि  
-वासांसि गृᳮन्तम्  
-गृᳮन्तम्  
-गृᳮन्तम् इव  
-इव  
-इव हर्षनिमित्तम्  
-हर्षनिमित्तम्  
-हर्षनिमित्तम् एव  
-एव  
-एव अत्रअत्रअत्रअत्र उपलभ्यते  
-उपलभ्यते  
-उपलभ्यते ।  
-It is not seen that we get new bodies immediately after leaving this मनुष्य and other bodies just  
-
-like wearing new cloths after discarding old ones which happens immediately. If such a doubt
-
-arises, the answer is that शास्त्र says that for those who leave their bodies in धर्मयुद्ध get a much  
-more superior body than what they had. The meaning of नवानि is कल्याणानि – more superior. It is  
-हर्षनिमित्तमेव – means earlier Arjuna was having grief where there was no scope for grief but now  
-he seems to be having grief with respect to something which is हर्षविषय - has scope for lot of joy.  
-
-Krishna first told him that killing enemies in this dharmayuddha is not to be grieved and now He is showing that it should only bring happiness as one gets a much superior body.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

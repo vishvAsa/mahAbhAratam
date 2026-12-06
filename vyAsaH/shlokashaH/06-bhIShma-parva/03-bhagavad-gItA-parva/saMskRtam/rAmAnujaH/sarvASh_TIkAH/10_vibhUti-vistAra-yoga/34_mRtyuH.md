@@ -18,6 +18,20 @@ I am also death which snatches away the life of all.
 ॥10.34॥ कर्मानुरूप-दण्ड-कालावच्छेदाधिकृतयोर् यम-कालाख्य-पुरुषयोर् उक्तत्वाद् यमादेश-कारि-प्राण-हरणाधिकृत-पुरुष-विशेष इह "**मृत्युः सर्व-हरः**" इत्य् उच्यत इति ज्ञापनाय **सर्व-प्राण-हर** इत्य् उक्तम्।  
 प्रलये सर्व-संहर्तेश्वर इह मृत्युर् इति कैश्चिद् उक्तं मन्दम्; "भूतानाम् अन्त एव च" \[10।20\] इत्य् उक्तत्वात्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सर्वहरः मृत्युः अहं I am Mrutyu who snatches everyone’s life. भविष्यताम् उद्भवश्च
+
+I am the act called birth for all going to be born. श्रीः I am the one named Sri. नारीणां कीर्तिः I am the one called Keerti among women. वाक् च I am the one called vaak. स्मृतिः मेधा धृतिः क्षमा I am the women called
+
+Smruti, Medha, dhruti and Kshama.
+
+सर्वप्राणहरः मृत्युः च अहम् । उत्पत्स्यमानाम् उद्भवाख्यं कर्म च अहम् । श्रीः अहं; नारीणां कीर्तिः च अहं; वाक् च अहं; स् मृतिःस्मृतिः च अहं; मेधा च अहं; धृतिः च अहं; क्षमा च अहम् ।
+
+I am so Mrutyu who snatches away the life of all. I am that which is called birth in all those that are born. I am Sri. Among women I am Keerthi. I am only speech. I am Medha. I am only Dhruti. I am only Kshama.
+
+</details>
 </details>
 
 उत्पत्स्यमानानाम् उद्भवाख्यं कर्म **चाहम्;**
@@ -55,6 +69,14 @@ Of women (i.e., of goddesses who are the powers of the Lord) I am prosperity (Sr
 एताश् च भगवद्-असाधारण-शक्तयः।  
 अन्यत्र तु तत्-तद्-अभिमान-विशेषात् तत्-तच्-छब्दः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सर्वप्राणहरः मृत्युः च अहम् – Mrutyu is a specific purusha who is responsible to take away the life of beings as per the orders of Yama. About Yama who punishes according to Karmas it has
+
+already been told. Kaala that counts is also told earlier. So here it is another पुरुषविशेष who takes away the lives. It is not about ईश्वर who withdraws into HIMSELF everything during dissolution because that is also told earlier as भूतानाम् अन्त एव च (10-20). उत्पत्स्यमानाम् उद्भवाख्यं कर्म च अहम् – The word उद्भवः denotes उत्पत्तिक्रिये. श्रीः अहं; नारीणां कीर्तिः च अहं; वाक् च अहं; स्मृतिः च अहं; मेधा च अहं; धृतिः च अहं; क्षमा च अहम् – The words कीर्तिः and others here are not specific qualities. Because these qualities are found in men also. And the word नारीणाम् is not about those of feminine gender as it can be taken in primary sense as among women. So it indicateस् specific persons in that class. Though sloka has कीर्तिः श्रीः, according to अर्थक्रम which is more important, श्रीः who is महालक्ष्मि and superior among all women is taken first in Bhashya. Others are all told to be भगवदसाधारण शक्तिस्वरूपिणिs.
+
+</details>
 </details>
 </details>
 
@@ -79,102 +101,6 @@ Of women (i.e., of goddesses who are the powers of the Lord) I am prosperity (Sr
 I am Death, the great Depriver of all life. And I am the act known as Birth of all that is going to be born. Of what is feminine (or known as feminine perfections, or the female Deities presiding over these qualities), I am Prosperity (Śrī), also Fame (Kīrti), also Speech (Vāk), also Memory (Smṛiti), also Intellect (Medhā), also courage (Dhṛitiḥ), also forbearance (Kshamā).[^gov_10_34_1]
 
 [^gov_10_34_1]: In Saṁskṛit, all these terms are of feminine gender.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P66]] Sloka 10.34
-
-मृत्युः  
-मृत्युः सर्वहरश्च  
-ाहमुद्भवश्च  
-सर्वहरश्च  
-भविष्यताम्  
-भविष्यताम्  
-भविष्यताम् ।  
-कीर्तिः  
-कीर्तिः श्रीर्वाक्च  
-श्रीर्वाक्च  
-श्रीर्वाक्च नारीणां  
-नारीणां  
-नारीणां स्मृतिर्मेधास्  
-मृतिर्मेधास्  
-मृतिर्मेधा धृतिः  
-धृतिः  
-धृतिः क्षमा  
-क्षमा  
-क्षमा ।।।।।।।। 34 ॥  
-34 ॥  
-सर्वहर: मृत्यु: अहं I am Mrutyu who snatches everyone’s life. भविष्यताम् उद्भवश्च  
-
-I am the act called
-
-birth for all going to be born. श्री: I am the one named Sri. नारीणां कीर्ति: I am the one called Keerti  
-among women. वाक् च I am the one called vaak. स्मृति: मेधा धृति: क्षमा I am the women called  
-
-Smruti, Medha, dhruti and Kshama.
-
-सर्वप्राणहरः  
-सर्वप्राणहरः मृत्युः  
-मृत्युः  
-मृत्युः च अहम्  
-अहम्  
-अहम् । । । । उत्पत्स्यमानाम्  
-उत्पत्स्यमानाम्  
-उत्पत्स्यमानाम् उद्भवाख्यं  
-उद्भवाख्यं  
-उद्भवाख्यं कर्म  
-कर्म  
-कर्म च अहम्  
-अहम्  
-अहम् । । । । श्रीः  
-श्रीः  
-श्रीः अहं  
-अहं  
-अहं; ; ; ; नारीणां  
-नारीणां  
-नारीणां कीर्तिः  
-कीर्तिः  
-कीर्तिः च अहं  
-अहं  
-अहं; ; ; ; वाक्  
-वाक्  
-वाक् च अहं  
-अहं  
-अहं; ; ; ; स्  
-मृतिःस्  
-मृतिः च अहं  
-अहं  
-अहं; ; ; ; मेधा  
-मेधा  
-मेधा च अहं  
-अहं  
-अहं; ; ; ; धृतिः  
-धृतिः  
-धृतिः च अहं  
-अहं  
-अहं; ; ; ; क्षमा  
-क्षमा  
-क्षमा च अहम्  
-अहम्  
-अहम् ।  
-
-I am so Mrutyu who snatches away the life of all. I I am so Mrutyu who snatches away the life of all. I am that which is called birth in all those that am that which is called birth in all those that are born. I am Sri. Among women I am Keerthi. I am only speech. I am Medha. I am only Dhruti. I am only Kshama.
-
-सर्वप्राणहरः मृत्युः च अहम् – Mrutyu is a specific purusha who is responsible to take away the life of  
-
-beings as per the orders of Yama. About Yama who punishes according to Karmas it has Page 66 of 77
-
-[[P67]] already been told. Kaala that counts is also told earlier. So here it is another पुरुषविशेष who takes  
-away the lives. It is not about ईश्वर who withdraws into HIMSELF everything during dissolution  
-because that is also told earlier as भूतानाम् अन्त एव च (10-20).  
-उत्पत्स्यमानाम् उद्भवाख्यं कर्म च अहम् – The word उद्भव: denotes उत्पत्तिक्रिये.  
-श्रीः अहं; नारीणां कीर्तिः च अहं; वाक् च अहं; स्मृतिः च अहं; मेधा च अहं; धृतिः च अहं; क्षमा च अहम् – The words  
-कीर्ति: and others here are not specific qualities. Because these qualities are found in men also.  
-And the word नारीणाम् is not about those of feminine gender as it can be taken in primary sense  
-as among women. So it indicateस् specific persons in that class. Though sloka has कीर्ति: श्री:,  
-according to अर्थक्रम which is more important, श्री: who is महालक्ष्मि and superior among all women  
-is taken first in Bhashya. Others are all told to be भगवदसाधारण शक्तिस्वरूपिणिs.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

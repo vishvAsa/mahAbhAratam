@@ -25,6 +25,26 @@ title = "12 परम् ब्रह्म"
 
 10.12 - 10.13 Arjuna said You are He whom the Srutis proclaim as the Supreme Brahman, the Supreme Light, the Supreme Sanctifier. Thus the Srutis assert: 'From whom all these beings are born, by whom, when born, they live and unto whom they go when they perish - desire to know that well. This is Brahman' (Tai. U., 3.1.1); 'He who knows Brahman attains the Highest' (Ibid., 2.1.1); and 'He who knows the Supreme Brahman becomes the Brahman' (Mun. U., 3.2.9).
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 10.12 10.12 10.12, 13, 13
+
+'यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत्प्रयन्त्यभिसंविशन्ति, तद्विजिज्ञासस्व, तद्ब्रह्मेति' (तै. उ. 3-1)
+
+– By whom all these beings are born, by whom all the being By whom all these beings are born, by whom all the beings that are born are living, staying in
+
+WHOM
+
+WHOM they merge unto HIM, meditate upon HIM. That is Brahman.
+
+'ब्रह्मविदाप्नोतिब्र ह्मविदाप्नोति परम्' (तै. उ. 2-1) – One who meditates on Brahman and realizes HIM, attains that Parabrahman only.
+
+'स यो ह वै तत्परमं ब्रह्मब्र ह्म वेद ब्रह्मैवब्र ह्मैव भवति' (मु. उ. 3-2-9) इति – One who does upasane on Brahman and asane on Brahman and perceives HIM, attains similarity with Brahman. Thus say the shrutis.
+
+यतो वा इमानि – This indicates the Brahman who is उपास्य – the object of meditation. In order to show that the Brahman who is the object of meditation is the one to be attained also and is
+
+</details>
 </details>
 
 तथा **परं धाम** -- धाम-शब्दो ज्योतिर्-वचनः, परं ज्योतिः --  
@@ -64,6 +84,25 @@ Likewise He is the Supreme Light. The term 'Dhaman' connotes light. He is the Su
 "**परं ज्योतिः**" इति विशिष्ट-प्रयोगश् च सिद्धः।  
 "तं (तत्) देवा ज्योतिषां ज्योतिः" \[बृ.उ.4।4।16\] इत्यादिना  
 देवोपास्यत्व-मुखेन ज्योतिषां ज्योतिष्ट्वेन च परत्वम् अर्थ-लब्धम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तथा परं धाम, धामशब्दो ज्योतिर्वचनः, परं ज्योतिः 'अथ यदतः परो दिव्यो ज्योतिर्दीप्यते' (छा. उ. 3-13
+
+13 13-7) – In the same way one who is extolled as परंधाम is you only. The word धाम means ज्योति – light or brilliance. ‘Now that Light which shines beyond the द्युलोकद्यु लोक’.’.’.’. 'परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते' (छा. उ. 8-12
+
+12 12-2) – Having reached the परंज्योति he reveals in his real natural form.
+
+'तद् देवा ज्योतिषां ज्योतिः' (बृ. उ. 4-4-16) इति – The gods meditate upon HIM as the light of lights.
+
+Thus praise the shrutis.
+
+परत्वविशिष्ट - qualified by supremacy – the shruti ब्रह्मविदाप्नोति परम्.
+
+Both these aspects are clearly known from the shruti vakya – स योह वै तत्परमं ब्रह्म वेद ब्रह्मैव भवति. Because of attaining similarity with Brahman it is told as ब्रह्मैव भवति. This is explained in Shribhashya as ब्रह्म-अत्यन्तसाम्यात् ब्रह्मव्य पदेशः - So it is साधर्म्यमूलव्य पदेश – due to similarity in some attributes. Or the word एव can be used in the sense of इव according to निघण्टु – इववद्द्वैवमेव. The well known shruti vakya वैष्णवं वामनमालभेत स्पर्धमानो विष्णुरेव भूत्वेमान् लोकान् अभिजयति (यजु. 2-1-3-16) also shows this usage. Here विष्णुरेव means विष्णुरिव. Just by doing the पशुयाग told here one does not become विष्णु. And one who is competing does not have eligibility for मोक्ष. And the shruti does not stop at विष्णुरेव भूत्वा but continues to say the fruit as इमान् लोकान् अभिजयति – which is सांसारिकफल. So such a person gets some qualities of Vishnu such as पराक्रम or valour etc is the meaning. In the same way ब्रह्मैव भवति is also to be understood. The shruti परमं साम्यमुपैति (मु. 3-1-
+3) tells the same clearly. In this shastra also मम साधर्म्यमागताः (14-2) is going to be told. परं धाम – The word धाम does not indicate place etc here but indicates ज्योति and the usage परंज्योतिः is well known. The shruti अथ यदतः परो दिवो ज्योतिः - shows अप्राकृतलोकादिविशिष्टत्व – that HE is qualified by the divine Vaikuntha and परंज्योतिरुपसंपद्य – shows मुक्तप्राप्यत्व – one attained by the liberated and it also indicates the well known usage of परंज्योतिः for Paramatman. The shruti तं देवा ज्योतिषां ज्योतिः - shows his परत्व or supremacy due to the aspects of being the object of meditation for even Gods and being Light of Lights.
+
 </details>
 </details>
 
@@ -108,6 +147,26 @@ So also He is the Supreme Sanctifier: He makes the meditator bereft of all the i
 
 **इति हि श्रुतयो वदन्तीत्य्** अत्र "यतो वा इमानि" इत्यादिकम् अखिलम् अन्वेतव्यम्  
 मध्ये तत्तद्-अर्थ-वैशद्यायावान्तर-वाक्यम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तथा च परमं पवित्रं - परमं पावनं; स्मर्तुः अशेषकल्मषाश्लेषकरं विनाशकं च – In the same way परमं पवित्रम् is also about you only. That means that which is most p about you only. That means that which is most pure. Means one who makes sure that the evils ure. Means one who makes sure that the evils that may happen in future do not touch and the evils which exist already get destroyed for one who thinks of HIM.
+
+'यथा पुष्करपलाश आपो न श्लिष्यन्त एवमेवंविदि पापं कर्म न श्लिष्यते' (छा. उ. 4-14
+
+14 14-3) – Just as the waters do not stick to a Lotus leaf, in the same way the evil deeds do not stick to one who meditates upon HIM’.
+
+तद्यथेषीकातूलमग्नौ प्रोतं प्रदूयेतैवँ हास्य सर्वे पाप्मानः प्रदूयन्ते' (छा. उ. 5-24
+
+24 24-3)- Just as the cotton which is present in इषीक grass gets burnt in fire, in the same way all his sins get burnt’.
+
+'नारायण परं ब्रह्मब्र ह्म तत्त्वं नारायणः परः । नारायण परो ज्योतिरात्मा नारायणः परः ॥' (महाना. 1-4) इति हि श्रुतयो वदन्ति – Narayana only is परंब्रह्म, Narayana only is परतत्व, Narayana only is परंज्योति, N, N, Narayana arayana only is परमात्मा. Is this what the shrutis say?. Is this what the shrutis say?
+
+पवित्रं परमम् – The aspect of परमपावनत्व – supreme purity is unique to Bhagavan. The qualification परमम् indicates it is only Paramatman. The meaning of प्रदूयन्ते in पाप्मानः प्रदूयन्ते is नश्यन्ति – get destroyed. It is as told in brahma sutra – तदधिगम उत्तरपूर्वाघयोः अश्लेषविनाशौ तद्व्यपदेशात् (ब्र. 4-1-13). That is told in bhashya as स्मर्तुः अशेषकल्मष-अश्लेषकरम् विनाशकरं च. The shruti vakyas नारायण परं ब्रह्म etc from नारायणानुवाक where तत्त्वनिर्णय is done as per Bhashyakarar shows the one who is addressed as भवान् here is नारायण only. Here the नारायण शब्द is लुप्तविभक्तिक – the प्रत्यय of प्रथमाविभक्ति is absent. It should be नारायणः परंब्रह्म as told in तत्वं नारायणः परः. In महोपनिषत् it is clearly said नारायणः परं ब्रह्म.
+
+Thus what is established clearly by shrutis is also established by the sayings of महर्षिs in स्मृति, इतिहास, पुराण etc and by the words of सर्वज्ञ, Sri Krishna, which do not need any other pramana to validate it just like the shrutis – Sri Krishna is directly telling also.
+
 </details>
 </details>
 
@@ -185,6 +244,20 @@ Sages are those who know in reality the higher truth (the Supreme Brahman), and 
 > एष सर्व-भूतान्तरात्माऽपहत-पाप्मा दिव्यो देव एको नारायणः \[सुबालो.7\]  
 
 इति श्रुतिः सूचिता।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ऋषयः च सर्वे परावरतत्त्वयाथात्म्यविदः त्वाम् एव शाश्वतं दिव्यं पुरुषम् आदिदेवम् अजं विभुम् आहुः । तथा एव देवार्षिः नारदः असितो देवलो व्यासः च – सर्वे ऋषयः - All the Rushis – indicates that they all opine the same way – एकाभिप्राय is present among them.
+
+परावरतत्त्वयाथात्म्यविदः - This is the meaning of the word ऋषि. They are आप्ततमs is also indicated. A ऋषि is one who is यथार्थदर्शि, यथार्थदृष्टार्थवादि. त्वाम् – Sloka says आहुः त्वाम् ऋषयः सर्वे – the word त्वाम् is commented as त्वाम् एव. That means Brahma, Rudra and others are excluded. The अवधारण in Bhashya indicates it. Or it could also mean You only who have manifested as Krishna now.
+
+शाश्वतं दिव्यं पुरुषम् – The order in sloka is पुरुषं शाश्वतं दिव्य म् which is commented in the order of शाश्वतं दिव्यं पुरुषम्. Prashnopanishat says – परात्परं पुरिशयं पुरुषमीक्षते (प्र. 5-5). Meaning of शाश्वतम् is नित्य. Meaning of दिव्यं is one who is in परमव्योम. As per पुरुषसूक्त which says त्रिपादस्यामृतं दिवि – The Purusha who is in Paramapada told as द्युलोक here is qualified by the त्रिपाद्विभूति which is अमृत. That is HIS शाश्वतत्व told here. आदिदेवम् – This word can be split as आदिश्चासौ देवश्च. आदिः means one who is जगत्कारणभूत and देव indicates as per व्यु त्पत्ति दिवु क्रीडायाम् – that creation is HIS sport. This is told as क्रीडतो बालक्स्येव चेष्टां तस्य निशामय (वि.पु. 1-2-18), क्रिडा हरेरिदं सर्वम् (भा.मो.), बालः क्रीडनकैरिव (भा.स.90-31) etc. And also in Brahma sutra – लोकवत्तु लीलाकैवल्यम् (ब्र. 2-1-33). By this it becomes clear that even
+
+Chaturmukha Brahma and others who are called Devas are instruments of HIS sport and are effects. It is said नारायणात् ब्रह्मा जायते नारायणाद्रुद्रो जायते (ना.उ.), एको ह वै नारायण आसीत् न ब्रह्मा नेशानः (महो. 1-1), तस्माच्च देवा बहवो संप्रसूताः साध्या मनुष्याः पशवो वयांसि (मु. 2-1-7) – from Him are born Gods of different kinds, sadhyas, humans, animals, birds etc. एतौ द्वौ विबुधश्रेष्ठौ प्रसादक्रोधजौ स्मृतौ (भा.व. 86-24)., आवां तवाङ्गे संभूतौ (भा.मो. 350-19) – the meaning of all these कारणवाक्यs are summarized by the word आदिदेवम्.
+
+अजम् विभुम् – These words indicate all the meanings of शोधकवाक्यs – which establish the स्वरूप of Bhagavan. अजम् means one who does not have birth etc due to Karma. With respect to HIS स् वरूप or essential nature, it means निर्विकारत्व. विभुम् – As told in आकाशवत् सर्वगतश्च नित्यः (ह.वि. 132-48) it may one who pervades everything. Or it can also mean controller – नियन्ता. This summarises the व्याप्ति, नियमन etc which are needed for being the cause of everything as told in अन्तर्यामिब्राह्मण and others. By these words, the Subalopanishad vakya एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्यो देव एको नारायणः (सु. 7) is indicated. देवर्षिः नारदः - Though सर्वे ऋषयः includes all Rushis, naming some here indicates their आप्ततमत्व. And mentioning देवर्षि also indicates his excellence. Later Krishna says here, देवर्षीणां च नारदः (10- 26). Devala is the father of Asita. Vyasa is son of Parashara.
+
 </details>
 </details>
 
@@ -292,6 +365,93 @@ So also divine sage Narada, Asita, Devala and Vyasa declare: 'This Narayana, Lor
 **तत् पुण्यम्** इत्यादिकं ब्रह्म-शब्दानुरोधेन नारायण-विषयं वा;  
 प्रकरण-विशेषेण तदाश्रित-स्थान-प्रशंसनं वा।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवं सकलेतरविसजातीयं भगवदसाधारणं शृण्वतां निरतिशया निरतिशयानन्दजनकं कल्याणगुणगणयोगं तदैश्वर्यवितति च श्रुत्वा तद्विस्तारं श्रोतुकामः अर्जुन उवाच –
+
+Thus Arjuna had the great fortune of listening directly to Bhagavan who is the ध्येय वस्तु standing in front of him and telling him about HIS greatness unique to HIM which is HIS
+
+HIS
+
+HIS nature being different and distinct from everything else, and all the innumerable groups of auspicious qualities which generate incomparable bliss to listeners and the expanse of HIS sovereignty etc. Having heard all these, Arjuna had a deep d Having heard all these, Arjuna had a deep desire to listen to all these aspects in great detail. So esire to listen to all these aspects in great detail. So he says thus.
+
+The सङ्गति for seven slokas starting with परं ब्रह्म परंधाम and till शृण्वतो नास्ति मेऽमृतम् with the previous prakarana here and the prakarana afterwords is summarized in this avatarike. Arjuna knew that Bhagavan’s nature was सकलेतरविसजातीय when Lord taught him यो माम् अजमनादिं च वेत्ति लोकमहेश्वरम् and that the greatness of HIS auspicious qualities is most blissful to listeners as well
+
+as to those who tell as told तुष्यन्ति च रमन्ति च. Now he wants to listen to these aspects in more detail and is requesting Krishna to tell about HIS greatness in detail.
+
+परंब्रह्म The Supreme Brahman, परंधाम the great abode of attainment परमं पवित्रं and the most pure one – whoever is praised thus by the shrutis भवान् that is none other then YOU only. सर्वे ऋषयः All the sages say that त्वां you are पुरुषं the ParamaPurusha शाश्वतं the eternal दिव्य म् one who is present in the divine Vaikuntha आदिदेवम् you are Deva, who is the primeval cause अजम् who is without any modifications such as being born etc आहुः the Rushis say thus. तथा In the same way देवर्षिः नारदः Narada who is a Devarshi, असितः Asita, देवलः Devala व्यासः and Vyasa say thus. स्वयं चैव मे ब्रवीषि and you are also telling the same to me. परं ब्रह्मब्र ह्म परं धाम परमं पवित्रम् इति यं श्रुतयो वदन्ति स हि भवान्। 'यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत्प्रयन्त्यभिसंविशन्ति, तद्विजिज्ञासस्व, तद्ब्रह्मेति' (तै. उ. 3-1) 'ब्रह्मविदाप्नोतिब्र ह्मविदाप्नोति परम्' (तै. उ. 2-1) 'स यो ह वै तत्परमं ब्रह्मब्र ह्म वेद ब्रह्मैवब्र ह्मैव भवति' (मु. उ. 3-2-9) इति । तथा परं धाम, धामशब्दो ज्योतिर्वचनः, परं ज्योतिः 'अथ यदतः परो दिव्यो ज्योतिर्दीप्यते' (छा. उ. 3-13
+
+13 13-7) 'परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते' (छा. उ. 8-12
+
+12 12-2) 'तद् देवा ज्योतिषां ज्योतिः' (बृ. उ. 4-4-16) इति । तथा च परमं पवित्रं - परमं पावनं; स्मर्तुः अशेषकल्मषाश्लेषकरं विनाशकं च ।  
+'यथा पुष्करपलाश आपो न श्लिष्यन्त एवमेवंविदि पापं कर्म न श्लिष्यते' (छा. उ. 4-14
+
+14 14-3) तद्यथेषीकातूलमग्नौ प्रोतं प्रदूयेतैवँ हास्य सर्वे पाप्मानः प्रदूयन्ते' (छा. उ. 5-24
+
+‘ (
+
+‘ (म. अरण्य. 86. 86. 86-28,25), ‘ 28,25), ‘
+
+सनातनः । आस्ते हरिरचिन्त्यात्मा तत्रैव मधुसूदनः ॥' (म. वन. 76
+
+28 28-32)
+
+कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (म. सभा. 38
+
+38 38-33)3) इति । तथा स् वयम्स्वयम् एव ब्रवीषिब्र वीषि च 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥' (7 ' (7-8)
+
+ऋषयः च सर्वे परावरतत्त्वयाथात्म्यविदः त्वाम् एव शाश्वतं दिव्यं पुरुषम् आदिदेवम् अजं विभुम् आहुः । तथा एव देवार्षिः नारदः असितो देवलो व्यासः च – All the sages who know as is the real nature of the higher and the her and the lower order of reality have told that you are the Eternal, you are the one having the Vaikuntha as your abode, you are called by the word Purusha, you are the primeval god, the Immutable, and you are all pervading. And Narada who is a Devarshi and Asita, Deval and Asita, Devala and Vyasa also say the same.
+
+'एष नारायणः श्रीमान् क्षीरार्णवनिकेतनः । नागपर्यङ्कमुत्सृज्य ह्यागतो मधुरां पुरीम् ।‘ (
+
+‘ (
+
+‘ (हरिवंश, विष्णुपर्व.123.123.123-62), 62), 62), - This one is Narayana who resides in क्षीराब्धि and who is inseparably associated with Godess Lakshmi. Now he has left that नागशयन and come to the city of Madhura o the city of Madhura.
+
+'पुण्या द्वारवती तत्र यत्रास्ते मधुसूदनः । साक्षाद्देवः पुराणोऽसौ स हि धर्मः सनातनः।‘ (
+
+‘ (
+
+‘ (म. अरण्य. 86. 86. 86-28,25), 28,25), 28,25), - The
+
+द्वारवतीक्षेत्र where Sri Krishna who is मधुसूदन lives is most sacred. He is the very same parama Purusha. This पुराणपुरुष is the embodiment of सनातनधर्म. ‘ये च वेदविदो विप्रा ये चाध्यात्मविदो जनाः । ते वदन्ति महात्मानं कृष्णं धर्मं सनातनम् ॥ पवित्राणां हि गोविन्दः पवित्रं परमुच्यते । पुण्यानामपि पुण्योऽसौ मङ्गलानां च मङ्गलम् ॥ त्रैलोत्रै लोक्यं पुण्डरीकाक्षो देवदेवः सनातनः । आस्ते हरिरचिन्त्यात्मा तत्रैव मधुसूदनः ॥' (म. वन. 76
+
+76 76-24 24 24-28) – The learned Brahmins who know the Vedas and those who have the knowledge of the Atman or know the अध्यात्मविद्या – they all say that the great Krishna is an embodiment of सनातनधर्म. Govinda is t. Govinda is the most pure among whatever is pure.
+
+he most pure among whatever is pure.
+
+He is the sacred among all that is sacred. The most auspicious among all that is auspicious. All the three worlds are this पुण्डरीकाक्ष who is the God of Gods and is सनातन. One who has a nature. One who has a nature beyond grasp, who is Madh beyond grasp, who is Madhusudana, that Hari lives there only. usudana, that Hari lives there only.
+
+तथा 'यत्र नारायणो देवः परमात्मा सनातनः । तत्र कृत्स्नं जगत्पार्थ तीर्थान्यायतनानि च ॥ तत्पुण्यं तत्परं ब्रह्मब्र ह्म तत्तीर्थं तत्तपोवनम् । तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः ।…
+
+…
+
+… आदिदेवो महायोगी यत्रास्ते मधुसूदनः । पुण्यानामपि तत्पुण्यं माभूत्ते संशयोऽत्र वै ॥' (म. वन. 90
+
+90 90-28 28 28-32) – In the same way, where ever is Narayana who is सनातन, परमात्मा and देव, hey Arjuna, there lies the entire world, all the पुण्यतीर्थs (sacred waters), पुण्यक्षेत्रs s (holy shrines), that only is the sacred place. That place only is परब्रह्म. That is. That is तपोवन. All the. All the
+
+देवर्षिs, s, s, सिद्धs, s, s, तपोधनाs all dwell there. Where ever dwells Madhusudana who is आदिदेव and
+
+महायोगि, that place is most sacred among all sacred places. You shall not have any doubt in thi, that place is most sacred among all sacred places. You shall not have any doubt in this s aspect.
+
+कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (महा. सभा. 38
+
+38 38-33) इति –
+
+Krishna only is the cause of the creation and delusion of all worlds. This world of movables and. This world of movables and immovables is created only for HIS Krishna’s sake.
+
+na’s sake.
+
+येच वेदविदो विप्रा ये च अध्यात्मविदो जनाः ते वदन्ति अहात्मानं कृष्णं धर्मं सनातनम् – Here वेदविदः means those who know the कर्मभाग and अध्यात्मविदः means those who know वेदान्तार्थs. The anvaya is कृष्णं महात्मानं सनातनं धर्मं वदन्ति. The word महात्म indicates सर्वातिशायिपरमैश्वर्यादिकम् – HIS supreme sovereignty which is superior to everything else. Or it may mean परमात्मत्व as per महान् आत्मा इति. Shruti says स वा एष महानज आत्मा (बृ. 6-4-22). The word सनातन qualifies धर्म. याग, दान etc are also told as धर्म but they give fruits that are short-lived and are limited by place, time etc. They themselves are अनित्य. While Krishna is निरतिशयफलदायी and नित्य and so said to be सनातन धर्म. The word पवित्र indicates HIS nature of destroying sins of others. And पुण्य indicates being the means to desired fruits. The word मङ्गल indicates the auspicious object which by its very presence can cause all kinds of prosperity.
+
+The sloka त्रिलोक्यं पुण्डरीकाक्षः (भा.व. 86-28) – tells सामानाधिकरण्य between all the three worlds and Bhagavan by means of cause-effect relation or body-soul relation. सामानाधिकरण्य is concomitant co-ordination. When it is said that three worlds in Pundarikaksha, it means HE is the cause and also the effect. HE only exists in both states qualified by the subtle and gross states of the worlds. Or HE is the inner self and everything is HIS mode being HIS body. The three worlds can also mean बद्ध, मुक्त and नित्यs. The word पुण्डरीकाक्ष indicates that HE has a divine auspicious form – दिव्य मङ्गलविग्रह as told in अन्तरादित्यविद्या – तस्य यथा कप्यासं पुण्डरीकमेवमक्षिणी (छा. 1-6-7). This
+
+is explained in Vedartha Sangraha by Bhashyakarar as गम्भीराम्भस्समुद्भूत-सुमृष्टनाल-रविकरविकसित-पुण्डरीकदलामलायतेक्षणः. The smruti vakya – एष नारायणः श्रीमान् क्षीरार्णव निकेतनः - Indicates the meanings of नारायणानुवाक. The words श्रीमान्, क्षीरार्णवनिकेतनः give the meanings of the shruti vakyas – ह्रीश्च ते लक्ष्मीश्च प᳁यौ (पु.सू.), अम्भस्य पारे (ना), यमन्तस्समुद्रे (ना) etc. स् वयमेव ब्रवीषि – You who are स्वतः सर्वज्ञ and for Brahma and other also you are the गुरु and you are also telling me. The slokas भूमिरापोऽनलो etc quoted in Bhashya indicate Bhagavan’s सर्वशेषित्व, सर्वकारणत्व, सर्वशरीरित्व and others.
+
+Sloka
+
+</details>
 </details>
 
 तथा स्वयम् एव ब्रवीषि च --  
@@ -317,6 +477,19 @@ And you yourself say so in the passage beginning with 'Earth, water, fire, ether
 **स्वयम् एवेति** -- स्वतः-सर्वज्ञो ब्रह्मादीनाम् अपि गुरुस् त्वम् एवेत्य् अर्थः।  
 
 "भूमिर् आपः" \[7।4\] इत्यादिषु सर्व-शेषित्वं सर्व-कारणत्वं सर्व-शरीरित्वम् इत्यादिकम् उक्तम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+इत्यादिना, ', 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इत्यन्तेन ।  
+परं ब्रह्मब्र ह्म परं धाम परमं पवित्रम् इति यं श्रुतयो वदन्ति स हि भवान् – You are the one extolled as परंब्रह्म, परंधाम, परमंपवित्रम् etc by shrutis.
+
+shrutis.
+
+तथा स्वयम् एव ब्रवीषिब्र वीषि च 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥' (7 ' (7-8)
+
+इत्यादिना, ', 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इत्यन्तेन – In the same way you also say, starting with ‘My prakruti is of eight-fold – earth, waters, fire, air, aakasha, mind, mahat mahat-tatva tatva and ahankaara-tatva tatva’ and ending with ‘I am the origin of the entire world and everything is made to ’ and ending with ‘I am the origin of the entire world and everything is made to function by ME only’.
+
 </details>
 </details>
 </details>
@@ -372,1711 +545,6 @@ Similarly, Paramam-Pavitram, the Superbly Holy or ‘Sanctifier, or He Who purif
 ‘Nārāyaṇa is Param-brahma, Nārāyaṇa is the Highest Truth, Nārāyaṇa is the Supreme Light, Nārāyaṇa is the Paramount Ātma.’[^gov_10_12_10]
 
 [^gov_10_12_10]: Tait: Up:° Nārā. 11. ‘Nārā-yaṇa Param-brahma, tatvam Nārāya-ṇaḥ paraḥ, Nārāyaṇa paro-jyotir ātmā Nārāyaṇaḥ paraḥ’.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P27]] Sloka 10.12 10.12 10.12, 13 , 13
-
-एवं  
-एवं सकलेतरविसजातीयं  
-सकलेतरविसजातीयं  
-सकलेतरविसजातीयं भगवदसाधारणं  
-भगवदसाधारणं  
-भगवदसाधारणं शृण्वतां  
-शृण्वतां  
-शृण्वतां निरतिशया  
-निरतिशया  
-निरतिशयानन्दजनकं  
-नन्दजनकं  
-नन्दजनकं कल्याणगुणगणयोगं  
-कल्याणगुणगणयोगं  
-कल्याणगुणगणयोगं तदैश्वर्यवितति  
-तदैश्वर्यवितति  
-तदैश्वर्यवितति च श्रुत्वा  
-श्रुत्वा  
-तद्विस्तारं  
-तद्विस्तारं श्रोतुकामः  
-श्रोतुकामः  
-श्रोतुकामः अर्जुन  
-अर्जुन  
-अर्जुन उवाच  
-उवाच  
-उवाच –  
-
-Thus Arjuna had the great fortune of listening directly to Bhagavan who is the
-
-Thus Arjuna had the great fortune of listening directly to Bhagavan who is the ध्येय  
-ध्येय  
-ध्येय वस्तु  
-वस्तु  
-वस्तु standing  
-
-standing in front of him and telling him about HIS greatness in front of him and telling him about HIS greatness unique to HIM unique to HIM unique to HIM which is which is which is HIS
-
-HIS  
-
-HIS nature being nature being different and distinct from everything else, and all the innumerable groups of auspicious qualities which generate incomparable bliss to listeners and the expanse of HIS sovereignty etc. Having heard all these, Arjuna had a deep d Having heard all these, Arjuna had a deep desire to listen to all these aspects in great detail. So esire to listen to all these aspects in great detail. So he says thus.
-
-The सङ्गति for seven slokas starting with परं ब्रह्म परंधाम and till शृण्वतो नास्ति मेऽमृतम् with the  
-
-previous prakarana here and the prakarana afterwords is summarized in this avatarike. Arjuna
-
-knew that Bhagavan’s nature was सकलेतरविसजातीय when Lord taught him यो माम् अजमनादिं च वेत्ति  
-लोकमहेश्वरम् and that the greatness of HIS auspicious qualities is most blissful to listeners as well  
-
-Page 27 of 77
-
-[[P28]] as to those who tell as told तुष्यन्ति च रमन्ति च. Now he wants to listen to these aspects in more  
-
-detail and is requesting Krishna to tell about HIS greatness in detail.
-
-अर्जुन  
-अर्जुन उवाच  
-उवाच  
-परं  
-परं ब्रह्मब्र  
-ह्मब्र  
-ह्म परं  
-परं  
-परं धाम  
-धाम  
-धाम पवित्रं  
-पवित्रं  
-पवित्रं परमं  
-परमं  
-परमं भवान्  
-भवान्  
-भवान् ।  
-पुरुषं  
-पुरुषं शाश्वतं  
-शाश्वतं  
-शाश्वतं दिव्य  
-मादिदेवमजं  
-दिव्य  
-मादिदेवमजं विभुम्  
-विभुम्  
-विभुम् ।।।।।।।। 12 ॥  
-12 ॥  
-आहुस्त्वामृषयः  
-आहुस्त्वामृषयः सर्वे  
-सर्वे  
-सर्वे देवर्षिर्नारदस्तथा  
-देवर्षिर्नारदस्तथा  
-देवर्षिर्नारदस्तथा ।  
-असितो  
-असितो देवलो  
-देवलो  
-देवलो व्य  
-ासःव्य  
-ासः स्वयंस्  
-वयंस्  
-वयं चैव  
-चैव  
-चैव ब्रवीषिब्र  
-वीषिब्र  
-वीषि मेमेमेमे ।।।।।।।। 13 ॥  
-13 ॥  
-परंब्रह्म The Supreme Brahman, परंधाम the great abode of attainment परमं पवित्रं and the most pure  
-one – whoever is praised thus by the shrutis भवान् that is none other then YOU only. सर्वे ऋषय:  
-All the sages say that त्वां you are पुरुषं the ParamaPurusha शाश्वतं the eternal दिव्य  
-म् one who is  
-present in the divine Vaikuntha आदिदेवम् you are Deva, who is the primeval cause अजम् who is  
-without any modifications such as being born etc आहु: the Rushis say thus. तथा In the same way  
-देवर्षि: नारद: Narada who is a Devarshi, असित: Asita, देवल: Devala व्य  
-ास: and Vyasa say thus. स्वयं  
-चैव मे ब्रवीषि and you are also telling the same to me.  
-परं  
-परं ब्रह्मब्र  
-ह्मब्र  
-ह्म परं  
-परं  
-परं धाम  
-धाम  
-धाम परमं  
-परमं  
-परमं पवित्रम्  
-पवित्रम्  
-पवित्रम् इति  
-इति  
-इति यंयंयंयं श्रुतयो  
-श्रुतयो  
-श्रुतयो वदन्ति  
-वदन्ति  
-वदन्ति स हि  
-हि  
-हि भवान्।  
-भवान्।  
-भवान्। 'यतो  
-यतो  
-यतो वा  
-वा  
-वा इमानि  
-इमानि  
-इमानि भूतानि  
-भूतानि  
-भूतानि जायन्ते  
-जायन्ते  
-जायन्ते, , , , येन  
-येन  
-येन जातानि  
-जातानि  
-जीवन्ति  
-जीवन्ति, , , , यत्प्रयन्त्यभिसंविशन्ति  
-यत्प्रयन्त्यभिसंविशन्ति  
-यत्प्रयन्त्यभिसंविशन्ति, , , , तद्वि  
-तद्वि  
-तद्विजिज्ञासस्व  
-जिज्ञासस्व  
-जिज्ञासस्व, , , , तद्ब्रह्मेति  
-तद्ब्रह्मेति  
-तद्ब्रह्मेति' (  
-
-' (' (
-
-' (तैतैतैतै. उ. 3-1) '  
-
-1) '
-
-1) 'ब्रह्मविदाप्नोतिब्र  
-ह्मविदाप्नोतिब्र  
-ह्मविदाप्नोति परम्  
-परम्  
-परम्' (  
-
-' (' (
-
-' (तैतैतैतै. उ. 2-1) '  
-
-1) '
-
-1) 'स यो  
-यो  
-यो ह वैवैवैवै  
-तत्परमं  
-तत्परमं ब्रह्मब्र  
-ह्मब्र  
-ह्म वेद  
-वेद  
-वेद ब्रह्मैवब्र  
-ह्मैवब्र  
-ह्मैव भवति  
-भवति  
-भवति' (  
-
-' (' (
-
-' (मुमुमुमु. उ. 3-2-9)  
-
-9)
-
-9) इति  
-इति  
-इति । तथा  
-तथा  
-तथा परं  
-परं  
-परं धाम  
-धाम  
-धाम, , , , धामशब्दो  
-धामशब्दो  
-धामशब्दो ज्योतिर्वचनः  
-ज्योतिर्वचनः  
-ज्योतिर्वचनः, , , , परं  
-परं  
-परं ज्योतिः  
-ज्योतिः  
-ज्योतिः 'अथ  
-अथ  
-अथ यदतः  
-यदतः  
-परो  
-परो दिव्य  
-ो  
-दिव्य  
-ो ज्योतिर्दीप्यते  
-ज्योतिर्दीप्यते  
-ज्योतिर्दीप्यते' (  
-
-' (' (
-
-' (छा  
-छा  
-छा. उ. 3-13  
-
-13 13-7) ' 7) '
-
-7) 'परं  
-परं  
-परं ज्योतिरु  
-ज्योतिरु  
-ज्योतिरुपसंपद्य  
-पसंपद्य  
-पसंपद्य स्वेनस्  
-वेनस्  
-वेन रूपेणाभिनिष्पद्यते  
-रूपेणाभिनिष्पद्यते  
-रूपेणाभिनिष्पद्यते' (  
-
-' (' (
-
-' (छा  
-छा  
-छा. उ. 8-12  
-
-12 12-2) ' 2) '
-
-2) 'तद्  
-तद्  
-तद् देवा  
-देवा  
-ज्योतिषां  
-ज्योतिषां ज्योतिः  
-ज्योतिः  
-ज्योतिः' (  
-
-' (' (
-
-' (बृबृबृबृ. उ. 4-4-16)  
-
-16)
-
-16) इति  
-इति  
-इति । तथा  
-तथा  
-तथा च परमं  
-परमं  
-परमं पवित्रं  
-पवित्रं  
-पवित्रं - परमं  
-परमं  
-परमं पावनं  
-पावनं  
-पावनं; स्मर्तुःस्  
-मर्तुःस्  
-मर्तुः अशेषकल्मषाश्लेषकरं  
-अशेषकल्मषाश्लेषकरं  
-अशेषकल्मषाश्लेषकरं विनाश  
-विनाश  
-विनाशकंकंकंकं च ।  
-'यथा  
-यथा  
-यथा पुष्करपलाश  
-पुष्करपलाश  
-पुष्करपलाश आपो  
-आपो  
-आपो न श्लिष्  
-यन्त  
-श्लिष्  
-यन्त एवमेवंविदि  
-एवमेवंविदि  
-एवमेवंविदि पापं  
-पापं  
-पापं कर्म  
-कर्म  
-कर्म न श्लिष्  
-यते  
-श्लिष्  
-यते' (  
-
-' (' (
-
-' (छा  
-छा  
-छा. उ. 4-14  
-
-14 14-3)
-
-3)
-
-3) तद्यथेषीकातूलमग्नौ  
-तद्यथेषीकातूलमग्नौ  
-तद्यथेषीकातूलमग्नौ प्रोतं  
-प्रोतं  
-प्रदूयेतैवँ  
-प्रदूयेतैवँ हास्य  
-हास्य  
-हास्य सर्वे  
-सर्वे  
-सर्वे पाप्मानः  
-पाप्मानः  
-पाप्मानः प्रदूयन्ते  
-प्रदूयन्ते  
-प्रदूयन्ते' (  
-
-' (' (
-
-' (छा  
-छा  
-छा. उ. 5-24  
-
-24 24-3)
-
-3)
-
-3)। 'नाराय  
-नाराय  
-नारायण परं  
-परं  
-परं ब्रह्मब्र  
-ह्मब्र  
-ह्म तत्त्वं  
-तत्त्वं  
-तत्त्वं नारायणः  
-नारायणः  
-नारायणः परः  
-परः  
-परः । नाराय  
-नाराय  
-नारायण परो  
-रोरो  
-रो  
-ज्योतिरात्मा  
-ज्योतिरात्मा नारायणः  
-नारायणः  
-नारायणः परः  
-परः  
-परः ।।।।।।।।' (  
-
-' (' (
-
-' (महाना  
-महाना  
-महाना. 1-4)  
-
-4)
-
-4) इति  
-इति  
-इति हि  
-हि  
-हि श्रुतयो  
-श्रुतयो  
-श्रुतयो वदन्ति  
-वदन्ति  
-वदन्ति ।  
-ऋषयः  
-ऋषयः च सर्वे  
-सर्वे  
-सर्वे परावरतत्त्वयाथात्म्यविदः  
-परावरतत्त्वयाथात्म्यविदः  
-परावरतत्त्वयाथात्म्यविदः त्वाम्  
-त्वाम्  
-त्वाम् एव  
-एव  
-एव शा  
-शा  
-शाश्वतं  
-श्वतं  
-श्वतं दिव्यं  
-दिव्यं  
-पुरुषम्  
-पुरुषम्  
-पुरुषम् आदिदेवम्  
-आदिदेवम्  
-आदिदेवम् अजं  
-अजं  
-अजं विभुम्  
-विभुम्  
-विभुम् आहुः  
-आहुः  
-आहुः । तथा  
-तथा  
-तथा एव  
-एव  
-एव देवार्षिः  
-देवार्षिः  
-नारदः  
-नारदः असितो  
-असितो  
-असितो देवलो  
-देवलो  
-देवलो व्य  
-ासःव्य  
-ासः च । 'एष  
-एष  
-एष नारायणः  
-नारायणः  
-नारायणः श्रीमान्  
-श्रीमान्  
-श्रीमान् क्षीरार्णवनिकेतनः  
-क्षीरार्णवनिकेतनः  
-क्षीरार्णवनिकेतनः । नागपर्यङ्कमुत्सृज्य  
-नागपर्यङ्कमुत्सृज्य  
-नागपर्यङ्कमुत्सृज्य ह्य  
-ागतोह्य  
-ागतो मधुधुधुधुरां  
-रांरां  
-रां पुरीम्  
-पुरीम्  
-पुरीम् ।‘ ‘ ‘ ‘  
-(हरिवंश  
-हरिवंश  
-हरिवंश, , , , विष्णुपर्व  
-विष्णुपर्व  
-विष्णुपर्व.123  
-
-.123 .123-62), 62),
-
-62), 'पुण्या  
-पुण्या  
-पुण्या द्वारवती  
-द्वारवती  
-द्वारवती तत्रतत्रतत्रतत्र यत्रास्ते  
-यत्रास्ते  
-यत्रास्ते मधुसूदनः  
-मधुसूदनः  
-मधुसूदनः । साक्षा  
-साक्षा  
-साक्षाद्देवः  
-द्देवः  
-द्देवः पुराणोऽसौ  
-पुराणोऽसौ  
-पुराणोऽसौ स हि  
-हि  
-हि धर्मः  
-धर्मः  
-धर्मः सनातनः।  
-सनातनः।  
-सनातनः।‘ (  
-
-‘ (
-
-‘ (म.  
-अरण्य  
-अरण्य. 86  
-
-. 86 . 86-28,25), ‘ 28,25), ‘
-
-28,25), ‘येयेयेये च वेदविदो  
-वेदविदो  
-वेदविदो विप्रा  
-विप्रा  
-विप्रा येयेयेये चाध्यात्मविदो  
-चाध्यात्मविदो  
-चाध्यात्मविदो जनाः  
-जनाः  
-जनाः । तेतेतेते वदन्ति  
-वदन्ति  
-वदन्ति महात्मानं  
-महात्मानं  
-महात्मानं कृष्णं  
-कृष्णं  
-कृष्णं धर्मं  
-धर्मं  
-धर्मं सनातनम्  
-सनातनम्  
-सनातनम् ।।।।।।।।  
-पवित्राणां  
-पवित्राणां हि  
-हि  
-हि गोविन्दः  
-गोविन्दः  
-गोविन्दः पवित्रं  
-पवित्रं  
-पवित्रं परमुच्यते  
-परमुच्यते  
-परमुच्यते । पुण्यानामपि  
-पुण्यानामपि  
-पुण्यानामपि पुण्योऽसौ  
-पुण्योऽसौ  
-पुण्योऽसौ मङ्गलानां  
-मङ्गलानां  
-मङ्गलानां च मङ्गलम्  
-मङ्गलम्  
-मङ्गलम् ।।।।।।।। त्रैलोत्रै  
-लोत्रै  
-लोक्यं  
-क्यं  
-क्यं पुण्डरी  
-पुण्डरी  
-पुण्डरीकाक्षो  
-काक्षो  
-काक्षो देवदेवः  
-देवदेवः  
-
-Page 28 of 77
-
-[[P29]] सनातनः  
-सनातनः । आस्ते  
-आस्ते  
-आस्ते हरिरचिन्त्यात्मा  
-हरिरचिन्त्यात्मा  
-हरिरचिन्त्यात्मा तत्रैव  
-तत्रैव  
-तत्रैव मधुसूदनः  
-मधुसूदनः  
-मधुसूदनः ।।।।।।।।' (  
-
-' (' (
-
-' (म. वन  
-वन  
-वन. 76  
-
-76 76- 24 24 24-28)
-
-28)
-
-28) तथा  
-तथा  
-तथा 'यत्रयत्रयत्रयत्र नारायणो  
-नारायणो  
-नारायणो देवः  
-देवः  
-देवः परमात्मा  
-परमात्मा  
-परमात्मा सनातनः  
-सनातनः  
-। तत्रतत्रतत्रतत्र कृत्स्नं  
-कृत्स्नं  
-कृत्स्नं जगत्पार्थ  
-जगत्पार्थ  
-जगत्पार्थ तीर्थान्यायतनानि  
-तीर्थान्यायतनानि  
-तीर्थान्यायतनानि च ।।।।।।।। तत्पुण्यं  
-तत्पुण्यं  
-तत्पुण्यं तत्परं  
-तत्परं  
-तत्परं ब्रह्मब्र  
-ह्मब्र  
-ह्म तत्तीर्थं  
-तत्तीर्थं  
-तत्तीर्थं तत्तपोवनम्  
-तत्तपोवनम्  
-तत्तपोवनम् । तत्रतत्रतत्रतत्र देवर्षयः  
-देवर्षयः  
-देवर्षयः सिद्धाः  
-सिद्धाः  
-सिद्धाः सर्वे  
-सर्वे  
-सर्वे चैव  
-चैव  
-तपो  
-तपोधनाः  
-धनाः  
-धनाः ।… आदिदेवो  
-आदिदेवो  
-आदिदेवो महायोगी  
-महायोगी  
-महायोगी यत्रास्ते  
-यत्रास्ते  
-यत्रास्ते मधुसूदनः  
-मधुसूदनः  
-मधुसूदनः । पुण्यानामपि  
-पुण्यानामपि  
-पुण्यानामपि तत्पुण्यं  
-तत्पुण्यं  
-तत्पुण्यं माभूत्ते  
-माभूत्ते  
-माभूत्ते संशयोऽत्र  
-संशयोऽत्र  
-संशयोऽत्र वैवैवैवै ।।।।।।।।' (  
-
-' (' (
-
-' (म. वन  
-वन  
-वन. 90-28  
-
-28 28-32)
-
-32)
-
-कृष्ण  
-कृष्ण एव  
-एव  
-एव हि  
-हि  
-हि लोकानामुत्पत्तिरपि  
-लोकानामुत्पत्तिरपि  
-लोकानामुत्पत्तिरपि चाप्ययः  
-चाप्ययः  
-चाप्ययः । कृष्णस्य  
-कृष्णस्य  
-कृष्णस्य हि  
-हि  
-हि कृते  
-कृते  
-कृते भूतमिदं  
-भूतमिदं  
-भूतमिदं विश्वं  
-विश्वं  
-विश्वं चराचरम्  
-चराचरम्  
-चराचरम् ।।।।।।।।' (  
-
-' (' (
-
-' (म. सभा  
-सभा  
-सभा. 38  
-
-38 38-33)
-
-3)
-
-3) इति  
-इति  
-इति । तथा  
-तथा  
-तथा स्  
-वयम्स्  
-वयम् एव  
-एव  
-एव ब्रवीषिब्र  
-वीषिब्र  
-वीषि च 'भूमिरापोऽनलो  
-भूमिरापोऽनलो  
-भूमिरापोऽनलो वायुः  
-वायुः  
-वायुः खंखंखंखं मनो  
-मनो  
-मनो बुद्धिरेव  
-बुद्धिरेव  
-बुद्धिरेव च । अहंकार  
-अहंकार  
-अहंकार इतीयं  
-इतीयं  
-इतीयं मेमेमेमे भिन्ना  
-भिन्ना  
-भिन्ना प्रकृतिरष्टधा  
-प्रकृतिरष्टधा  
-प्रकृतिरष्टधा ।।।।।।।।' (7  
-
-' (7 ' (7-8) ) ) )
-
-इत्यादिना  
-इत्यादिना, ', ', ', 'अहं  
-अहं  
-अहं सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रभवो  
-प्रभवो  
-प्रभवो मत्तः  
-मत्तः  
-मत्तः सर्वं  
-सर्वं  
-सर्वं प्रवर्तते  
-प्रवर्तते  
-प्रवर्तते' (10  
-
-' (10 ' (10-8)
-
-8)
-
-8) इत्यन्तेन  
-इत्यन्तेन  
-इत्यन्तेन ।  
-परं  
-परं ब्रह्मब्र  
-ह्मब्र  
-ह्म परं  
-परं  
-परं धाम  
-धाम  
-धाम परमं  
-परमं  
-परमं पवित्रम्  
-पवित्रम्  
-पवित्रम् इति  
-इति  
-इति यंयंयंयं श्रुतयो  
-श्रुतयो  
-श्रुतयो वदन्ति  
-वदन्ति  
-वदन्ति स हि  
-हि  
-हि भवान्  
-भवान्  
-भवान् – You are the one extolled as  
-
-You are the one extolled as
-
-You are the one extolled as परंब्रह्म  
-परंब्रह्म  
-परंब्रह्म, , , ,  
-परंधाम  
-रंधाम  
-रंधाम, , , , परमंपवित्रम्  
-परमंपवित्रम्  
-परमंपवित्रम् etc b  
-
-etc b etc by shrutis.
-
-shrutis.
-
-'यतो  
-यतो  
-यतो वा  
-वा  
-वा इमानि  
-इमानि  
-इमानि भूतानि  
-भूतानि  
-भूतानि जायन्ते  
-जायन्ते  
-जायन्ते, , , , येन  
-येन  
-येन जातानि  
-जातानि  
-जातानि जीवन्ति  
-जीवन्ति  
-जीवन्ति, , , , यत्प्रयन्त्यभिसंविशन्ति  
-यत्प्रयन्त्यभिसंविशन्ति  
-यत्प्रयन्त्यभिसंविशन्ति, , , , तद्विजिज्ञासस्व  
-तद्विजिज्ञासस्व  
-तद्विजिज्ञासस्व, , , , तद्ब्रह्मेति  
-तद्ब्रह्मेति  
-तद्ब्रह्मेति' (  
-
-' (' (
-
-' (तैतैतैतै. उ. 3-1)  
-
-1)
-
-– By whom all these beings are born, by whom all the being By whom all these beings are born, by whom all the being By whom all these beings are born, by whom all the beings that are born are living, staying in that are born are living, staying in
-
-WHOM  
-
-WHOM they merge unto HIM, meditate upon HIM. That is Brahman. they merge unto HIM, meditate upon HIM. That is Brahman.
-
-'ब्रह्मविदाप्नोतिब्र  
-ह्मविदाप्नोतिब्र  
-ह्मविदाप्नोति परम्  
-परम्  
-परम्' (  
-
-' (' (
-
-' (तैतैतैतै. उ. 2-1)  
-
-1)
-
-1) – One who meditates on Brahman and realizes HIM, attains that One who meditates on Brahman and realizes HIM, attains that Parabrahman only.
-
-'स यो  
-यो  
-यो ह वैवैवैवै तत्परमं  
-तत्परमं  
-तत्परमं ब्रह्मब्र  
-ह्मब्र  
-ह्म वेद  
-वेद  
-वेद ब्रह्मैवब्र  
-ह्मैवब्र  
-ह्मैव भवति  
-भवति  
-भवति' (  
-
-' (' (
-
-' (मुमुमुमु. उ. 3-2-9)  
-
-9)
-
-9) इति  
-इति  
-इति – One who does up  
-
-One who does up One who does upasane on Brahman and asane on Brahman and perceives HIM, attains similarity with Brahman. Thus say the shrutis.
-
-तथा  
-तथा परं  
-परं  
-परं धाम  
-धाम  
-धाम, , , , धामशब्दो  
-धामशब्दो  
-धामशब्दो ज्योतिर्वचनः  
-ज्योतिर्वचनः  
-ज्योतिर्वचनः, , , , परं  
-परं  
-परं ज्योतिः  
-ज्योतिः  
-ज्योतिः 'अथ  
-अथ  
-अथ यदतः  
-यदतः  
-यदतः परो  
-परो  
-परो दिव्य  
-ो  
-दिव्य  
-ो ज्योतिर्दीप्यते  
-ज्योतिर्दीप्यते  
-ज्योतिर्दीप्यते' (  
-
-' (' (
-
-' (छा  
-छा  
-छा. उ. 3-13  
-
-13 13-7)
-
-7)
-
-7) – In the In the same way one who is extolled as
-
-same way one who is extolled as परंधाम  
-परंधाम  
-परंधाम is you only. The  
-
-is you only. The is you only. The word word
-
-word धाम  
-धाम  
-धाम means  
-
-means
-
-means ज्योति  
-ज्योति  
-ज्योति – light or  
-
-light or brilliance. ‘Now that Light which shines beyond the
-
-brilliance. ‘Now that Light which shines beyond the द्युलोकद्यु  
-लोकद्यु  
-लोक’.’.’.’.  
-'परं  
-परं  
-परं ज्योतिरुपसंपद्य  
-ज्योतिरुपसंपद्य  
-ज्योतिरुपसंपद्य स्वेनस्  
-वेनस्  
-वेन रूपेणाभिनिष्पद्यते  
-रूपेणाभिनिष्पद्यते  
-रूपेणाभिनिष्पद्यते' (  
-
-' (' (
-
-' (छा  
-छा  
-छा. उ. 8-12  
-
-12 12-2)
-
-2)
-
-2) – Having reached the Having reached the
-
-Having reached the परंज्योति  
-परंज्योति  
-परंज्योति he  
-
-he he reveals in reveals in his real his real natural form natural form natural form.
-
-'तद्  
-तद्  
-तद् देवा  
-देवा  
-देवा ज्योतिषां  
-ज्योतिषां  
-ज्योतिषां ज्योतिः  
-ज्योतिः  
-ज्योतिः' ' ' ' (बृबृबृबृ. उ. 4-4-16)  
-
-16)
-
-16) इति  
-इति  
-इति – The gods meditate upon HIM as the light of lights.  
-
-The gods meditate upon HIM as the light of lights.
-
-Thus praise the shrutis.
-
-तथा  
-तथा च परमं  
-परमं  
-परमं पवित्रं  
-पवित्रं  
-पवित्रं - परमं  
-परमं  
-परमं पावनं  
-पावनं  
-पावनं; ; ; ; स्मर्तुःस्  
-मर्तुःस्  
-मर्तुः अशेषकल्मषाश्लेषकरं  
-अशेषकल्मषाश्लेषकरं  
-अशेषकल्मषाश्लेषकरं विनाशकं  
-विनाशकं  
-विनाशकं च – In the same way  
-
-In the same way
-
-In the same way परमं  
-परमं  
-परमं पवित्रम्  
-पवित्रम्  
-पवित्रम् is also  
-
-is also about you only. That means that which is most p about you only. That means that which is most pure. Means one who makes sure that the evils ure. Means one who makes sure that the evils Page 29 of 77 [[P30]] that may happen in future do not touch and the evils which exist already get destroyed for one who thinks of HIM.
-
-'यथा  
-यथा  
-यथा पुष्करपलाश  
-पुष्करपलाश  
-पुष्करपलाश आपो  
-आपो  
-आपो न श्लिष्  
-यन्त  
-श्लिष्  
-यन्त एवमेवंविदि  
-एवमेवंविदि  
-एवमेवंविदि पापं  
-पापं  
-पापं कर्म  
-कर्म  
-कर्म न श्लिष्  
-यते  
-श्लिष्  
-यते' (  
-
-' (' (
-
-' (छा  
-छा  
-छा. उ. 4-14  
-
-14 14-3)
-
-3)
-
-3) – Just as the Just as the Just as the waters do waters do not stick to a Lotus leaf, in the same way the evil deeds do not stick to one who meditates upon HIM’.
-
-तद्यथेषीकातूलमग्नौ  
-तद्यथेषीकातूलमग्नौ प्रोतं  
-प्रोतं  
-प्रोतं प्रदूयेतैवँ  
-प्रदूयेतैवँ  
-प्रदूयेतैवँ हास्य  
-हास्य  
-हास्य सर्वे  
-सर्वे  
-सर्वे पाप्मानः  
-पाप्मानः  
-पाप्मानः प्रदूयन्ते  
-प्रदूयन्ते  
-प्रदूयन्ते' (  
-
-' (' (
-
-' (छा  
-छा  
-छा. उ. 5-24  
-
-24 24-3)
-
-3)
-
-3)- Just as the cotton which is Just as the cotton which is present in
-
-present in इषीक  
-इषीक  
-इषीक grass gets  
-
-grass gets grass gets burnt in fire, in the same way all his sins get burnt’. burnt in fire, in the same way all his sins get burnt’.
-
-'नारायण  
-नारायण  
-नारायण परं  
-परं  
-परं ब्रह्मब्र  
-ह्मब्र  
-ह्म तत्त्वं  
-तत्त्वं  
-तत्त्वं नारायणः  
-नारायणः  
-नारायणः परः  
-परः  
-परः । नारायण  
-नारायण  
-नारायण परो  
-परो  
-परो ज्योतिरात्मा  
-ज्योतिरात्मा  
-ज्योतिरात्मा नारायणः  
-नारायणः  
-नारायणः परः  
-परः  
-परः ।।।।।।।।' (  
-
-' (' (
-
-' (महाना  
-महाना  
-महाना. 1-4)  
-
-4)
-
-4) इति  
-इति  
-इति हि  
-हि  
-हि श्रुतयो  
-श्रुतयो  
-वदन्ति  
-वदन्ति – Narayana only is  
-
-Narayana only is
-
-Narayana only is परंब्रह्म  
-परंब्रह्म  
-परंब्रह्म, Narayana only is  
-
-, Narayana only is
-
-, Narayana only is परतत्व  
-परतत्व  
-परतत्व, Narayana only is  
-
-, Narayana only is
-
-, Narayana only is परंज्योति  
-परंज्योति  
-परंज्योति, N  
-, N  
-
-, Narayana arayana only is
-
-only is परमात्मा  
-परमात्मा  
-परमात्मा. Is this what the shrutis say?  
-
-. Is this what the shrutis say?
-
-ऋषयः  
-ऋषयः च सर्वे  
-सर्वे  
-सर्वे परावरतत्त्वयाथात्म्यविदः  
-परावरतत्त्वयाथात्म्यविदः  
-परावरतत्त्वयाथात्म्यविदः त्वाम्  
-त्वाम्  
-त्वाम् एव  
-एव  
-एव शाश्वतं  
-शाश्वतं  
-शाश्वतं दिव्यं  
-दिव्यं  
-पुरुषम्  
-पुरुषम्  
-पुरुषम् आदिदेवम्  
-आदिदेवम्  
-आदिदेवम् अजं  
-अजं  
-अजं विभुम्  
-विभुम्  
-विभुम् आहुः  
-आहुः  
-आहुः । तथा  
-तथा  
-तथा एव  
-एव  
-एव देवार्षिः  
-देवार्षिः  
-नारदः  
-नारदः असितो  
-असितो  
-असितो देवलो  
-देवलो  
-देवलो व्य  
-ासःव्य  
-ासः च – All the sages who know as is the real nature of the hig  
-
-All the sages who know as is the real nature of the hig All the sages who know as is the real nature of the higher and the her and the lower order of reality have told that you are the Eternal, you are the one having the Vaikuntha as your abode, you are called by the word Purusha, you are the primeval god, the Immutable, and you are and you are all pervading. And Narada who is a Devarshi all pervading. And Narada who is a Devarshi all pervading. And Narada who is a Devarshi and Asita, Deval and Asita, Deval and Asita, Devala and Vyasa also say and Vyasa also say the same.
-
-'एष  
-एष  
-एष नारायणः  
-नारायणः  
-नारायणः श्रीमान्  
-श्रीमान्  
-श्रीमान् क्षीरार्णवनिकेतनः  
-क्षीरार्णवनिकेतनः  
-क्षीरार्णवनिकेतनः । नागपर्यङ्कमुत्सृज्य  
-नागपर्यङ्कमुत्सृज्य  
-नागपर्यङ्कमुत्सृज्य ह्य  
-ागतोह्य  
-ागतो मधुरां  
-मधुरां  
-मधुरां पुरीम्  
-पुरीम्  
-पुरीम् ।‘ (  
-
-‘ (
-
-‘ (हरिवंश  
-हरिवंश  
-हरिवंश, , , , विष्णुपर्व  
-विष्णुपर्व  
-विष्णुपर्व.123  
-
-.123 .123-62), 62), 62), - This one is Narayana who resides in
-
-This one is Narayana who resides in क्षीराब्धि  
-क्षीराब्धि  
-क्षीराब्धि and who is inseparably associated with Godess  
-
-and who is inseparably associated with Godess Lakshmi. Now he has left that
-
-Lakshmi. Now he has left that नागशयन  
-नागशयन  
-नागशयन and come t  
-
-and come t and come to the city of Madhura o the city of Madhura o the city of Madhura.
-
-'पुण्या  
-पुण्या  
-पुण्या द्वारवती  
-द्वारवती  
-द्वारवती तत्रतत्रतत्रतत्र यत्रास्ते  
-यत्रास्ते  
-यत्रास्ते मधुसूदनः  
-मधुसूदनः  
-मधुसूदनः । साक्षाद्देवः  
-साक्षाद्देवः  
-साक्षाद्देवः पुराणोऽसौ  
-पुराणोऽसौ  
-पुराणोऽसौ स हि  
-हि  
-हि धर्मः  
-धर्मः  
-धर्मः सनातनः।  
-सनातनः।  
-सनातनः।‘ (  
-
-‘ (
-
-‘ (म. अरण्य  
-अरण्य  
-अरण्य. 86  
-
-. 86 . 86-28,25), 28,25), 28,25), - The The
-
-द्वारवतीक्षेत्र  
-द्वारवतीक्षेत्र where Sri Krishna who is  
-
-where Sri Krishna who is
-
-where Sri Krishna who is मधुसूदन  
-मधुसूदन  
-मधुसूदन lives is most sacred. He is the very same parama  
-
-lives is most sacred. He is the very same parama Purusha. This
-
-Purusha. This पुराणपु  
-पुराणपु  
-पुराणपुरुष  
-रुष  
-रुष is the embodiment of  
-
-is the embodiment of
-
-is the embodiment of सनातनधर्म  
-सनातनधर्म  
-सनातनधर्म.  
-‘येयेयेये च वेदविदो  
-वेदविदो  
-वेदविदो विप्रा  
-विप्रा  
-विप्रा येयेयेये चाध्यात्मविदो  
-चाध्यात्मविदो  
-चाध्यात्मविदो जनाः  
-जनाः  
-जनाः । तेतेतेते वदन्ति  
-वदन्ति  
-वदन्ति महात्मानं  
-महात्मानं  
-महात्मानं कृष्णं  
-कृष्णं  
-कृष्णं धर्मं  
-धर्मं  
-धर्मं सनातनम्  
-सनातनम्  
-सनातनम् ।।।।।।।। पवित्राणां  
-पवित्राणां  
-पवित्राणां हि  
-हि  
-हि गोविन्दः  
-गोविन्दः  
-गोविन्दः पवित्रं  
-पवित्रं  
-परमुच्यते  
-परमुच्यते । पुण्यानामपि  
-पुण्यानामपि  
-पुण्यानामपि पुण्योऽसौ  
-पुण्योऽसौ  
-पुण्योऽसौ मङ्गलानां  
-मङ्गलानां  
-मङ्गलानां च मङ्गलम्  
-मङ्गलम्  
-मङ्गलम् ।।।।।।।। त्रैलोत्रै  
-लोत्रै  
-लोक्यं  
-क्यं  
-क्यं पुण्डरीकाक्षो  
-पुण्डरीकाक्षो  
-पुण्डरीकाक्षो देवदेवः  
-देवदेवः  
-देवदेवः सनातनः  
-सनातनः  
-सनातनः । आस्तेस्तेस्तेस्ते  
-हरिरचिन्त्यात्मा  
-हरिरचिन्त्यात्मा तत्रैव  
-तत्रैव  
-तत्रैव मधुसूदनः  
-मधुसूदनः  
-मधुसूदनः ।।।।।।।।' (  
-
-' (' (
-
-' (म. वन  
-वन  
-वन. 76  
-
-76 76-24 24 24-28)
-
-28)
-
-28) – The learned Brahmins who know the Vedas The learned Brahmins who know the Vedas Page 30 of 77 [[P31]] and those who have the knowledge of the Atman or know the
-
-and those who have the knowledge of the Atman or know the अध्यात्मविद्या  
-अध्यात्मविद्या  
-अध्यात्मविद्या – they all say that the  
-
-they all say that the great Krishna is an embodiment of
-
-great Krishna is an embodiment of सनातनधर्म  
-सनातनधर्म  
-सनातनधर्म. Govinda is t  
-
-. Govinda is t . Govinda is the most pure among whatever is pure.
-
-he most pure among whatever is pure.
-
-He is the sacred among all that is sacred. The most auspicious among all that is auspicious. All the three worlds are this
-
-the three worlds are this पुण्डरीकाक्ष  
-पुण्डरीकाक्ष  
-पुण्डरीकाक्ष who is the God of Gods and is  
-
-who is the God of Gods and is
-
-who is the God of Gods and is सनातन  
-सनातन  
-सनातन. One who has a nature  
-
-. One who has a nature beyond grasp, who is Madh beyond grasp, who is Madhusudana, that Hari lives there only. usudana, that Hari lives there only.
-
-तथा  
-तथा 'यत्रयत्रयत्रयत्र नारायणो  
-नारायणो  
-नारायणो देवः  
-देवः  
-देवः परमात्मा  
-परमात्मा  
-परमात्मा सनातनः  
-सनातनः  
-सनातनः । तत्रतत्रतत्रतत्र कृत्स्नं  
-कृत्स्नं  
-कृत्स्नं जगत्पार्थ  
-जगत्पार्थ  
-जगत्पार्थ तीर्थान्यायतनानि  
-तीर्थान्यायतनानि  
-तीर्थान्यायतनानि च ।।।।।।।। तत्पुण्यं  
-तत्पुण्यं  
-तत्पुण्यं तत्परं  
-तत्परं  
-तत्परं ब्रह्मब्र  
-ह्मब्र  
-ह्म तत्तीर्थं  
-तत्तीर्थं  
-तत्तपोवनम्  
-तत्तपोवनम् । तत्रतत्रतत्रतत्र देवर्षयः  
-देवर्षयः  
-देवर्षयः सिद्धाः  
-सिद्धाः  
-सिद्धाः सर्वे  
-सर्वे  
-सर्वे चैव  
-चैव  
-चैव तपोधनाः  
-तपोधनाः  
-तपोधनाः ।…  
-
-…
-
-… आदिदेवो  
-आदिदेवो  
-आदिदेवो महायोगी  
-महायोगी  
-महायोगी यत्रास्ते  
-यत्रास्ते  
-यत्रास्ते मधुसूदनः  
-मधुसूदनः  
-मधुसूदनः । पुण्या  
-पुण्या  
-पुण्यानामपि  
-नामपि  
-नामपि तत्पुण्यं  
-तत्पुण्यं  
-माभूत्ते  
-माभूत्ते संशयोऽत्र  
-संशयोऽत्र  
-संशयोऽत्र वैवैवैवै ।।।।।।।।' (  
-
-' (' (
-
-' (म. वन  
-वन  
-वन. 90  
-
-90 90-28 28 28-32)
-
-32)
-
-32) – In the same way, where ever is Narayana who is In the same way, where ever is Narayana who is
-
-In the same way, where ever is Narayana who is सनातन  
-सनातन  
-सनातन, , , ,  
-परमात्मा  
-परमात्मा and  
-
-and
-
-and देव  
-देव  
-देव, hey Arjuna, there lies the entire world, all the  
-
-, hey Arjuna, there lies the entire world, all the
-
-, hey Arjuna, there lies the entire world, all the पुण्यतीर्थ  
-पुण्यतीर्थ  
-पुण्यतीर्थs (sacred waters),  
-
-s (sacred waters),
-
-s (sacred waters), पुण्यक्षेत्र  
-पुण्यक्षेत्र  
-पुण्यक्षेत्रs  
-
-s s s (holy shrines), that only is (holy shrines), that only is the sacred place. That place only is the sacred place. That place only is
-
-the sacred place. That place only is परब्रह्म  
-परब्रह्म  
-परब्रह्म. That is  
-
-. That is
-
-. That is तपोवन  
-तपोवन  
-तपोवन. All the  
-
-. All the
-
-देवर्षि  
-देवर्षिs,  
-
-s,
-
-s, सिद्ध  
-सिद्ध  
-सिद्धs,  
-
-s,
-
-s, तपोधना  
-तपोधना  
-तपोधनाs all dwell there. Where ever dwells Madhusudana who is  
-
-s all dwell there. Where ever dwells Madhusudana who is
-
-s all dwell there. Where ever dwells Madhusudana who is आदिदेव  
-आदिदेव  
-आदिदेव and  
-
-and
-
-महायोगि  
-महायोगि, that place is most sacred among all sacred places. You shall not have any doubt in thi  
-
-, that place is most sacred among all sacred places. You shall not have any doubt in thi , that place is most sacred among all sacred places. You shall not have any doubt in this s aspect.
-
-कृष्ण  
-कृष्ण एव  
-एव  
-एव हि  
-हि  
-हि लोकानामुत्पत्तिरपि  
-लोकानामुत्पत्तिरपि  
-लोकानामुत्पत्तिरपि चाप्ययः  
-चाप्ययः  
-चाप्ययः । कृष्णस्य  
-कृष्णस्य  
-कृष्णस्य हि  
-हि  
-हि कृते  
-कृते  
-कृते भूतमिदं  
-भूतमिदं  
-भूतमिदं विश्वं  
-विश्वं  
-विश्वं चराचरम्  
-चराचरम्  
-चराचरम् ।।।।।।।।' (  
-
-' (' (
-
-' (महा  
-महा  
-महा. सभा  
-सभा  
-सभा. 38  
-
-38 38-33)
-
-33)
-
-33) इति  
-इति  
-इति –  
-
-Krishna only is the cause of the creation and delusion of all worlds Krishna only is the cause of the creation and delusion of all worlds. This world of movables and . This world of movables and immovables is created only for HIS Krish immovables is created only for HIS Krishna’s sake.
-
-na’s sake.
-
-तथा  
-तथा स्वयम्स्  
-वयम्स्  
-वयम् एव  
-एव  
-एव ब्रवीषिब्र  
-वीषिब्र  
-वीषि च 'भूमिरापोऽनलो  
-भूमिरापोऽनलो  
-भूमिरापोऽनलो वायुः  
-वायुः  
-वायुः खंखंखंखं मनो  
-मनो  
-मनो बुद्धिरेव  
-बुद्धिरेव  
-बुद्धिरेव च । अहंकार  
-अहंकार  
-अहंकार इतीयं  
-इतीयं  
-इतीयं मेमेमेमे भिन्ना  
-भिन्ना  
-भिन्ना प्रकृतिरष्टधा  
-प्रकृतिरष्टधा  
-प्रकृतिरष्टधा ।।।।।।।।' (7  
-
-' (7 ' (7-8)
-
-8)
-
-इत्यादिना  
-इत्यादिना, ', ', ', 'अहं  
-अहं  
-अहं सर्वस्य  
-सर्वस्य  
-सर्वस्य प्रभवो  
-प्रभवो  
-प्रभवो मत्तः  
-मत्तः  
-मत्तः सर्वं  
-सर्वं  
-सर्वं प्रवर्तते  
-प्रवर्तते  
-प्रवर्तते' (10  
-
-' (10 ' (10-8)
-
-8)
-
-8) इत्यन्तेन  
-इत्यन्तेन  
-इत्यन्तेन – In the same way you also say, starting  
-
-In the same way you also say, starting with ‘My prakruti is with ‘My prakruti is of eight of eight of eight-fold fold fold – earth, waters, fire, air, aakasha, mind, earth, waters, fire, air, aakasha, mind, earth, waters, fire, air, aakasha, mind, mahat mahat mahat-tatva tatva tatva and and ahankaara ahankaara-tatva tatva tatva’ and ending with ‘I am the origin of the entire world and everything is made to ’ and ending with ‘I am the origin of the entire world and everything is made to function by ME only’.
-
-यतो वा इमानि – This indicates the Brahman who is उपास्य – the object of meditation. In order to  
-
-show that the Brahman who is the object of meditation is the one to be attained also and is
-
-परत्वविशिष्ट - qualified by supremacy – the shruti ब्रह्मविदाप्नोति परम्.  
-
-Page 31 of 77
-
-[[P32]] Both these aspects are clearly known from the shruti vakya – स योह वै तत्परमं ब्रह्म वेद ब्रह्मैव भवति.  
-Because of attaining similarity with Brahman it is told as ब्रह्मैव भवति. This is explained in  
-Shribhashya as ब्रह्म-अत्यन्तसाम्यात् ब्रह्मव्य  
-पदेश: - So it is साधर्म्यमूलव्य  
-पदेश – due to similarity in some  
-attributes. Or the word एव can be used in the sense of इव according to निघण्टु – इववद्द्वैवमेव. The  
-well known shruti vakya वैष्णवं वामनमालभेत स्पर्धमानो विष्णुरेव भूत्वेमान् लोकान् अभिजयति (यजु. 2-1-3-16)  
-also shows this usage. Here विष्णुरेव means विष्णुरिव. Just by doing the पशुयाग told here one does  
-not become विष्णु. And one who is competing does not have eligibility for मोक्ष. And the shruti  
-does not stop at विष्णुरेव भूत्वा but continues to say the fruit as इमान् लोकान् अभिजयति – which is  
-सांसारिकफल. So such a person gets some qualities of Vishnu such as पराक्रम or valour etc is the  
-meaning. In the same way ब्रह्मैव भवति is also to be understood. The shruti परमं साम्यमुपैति (मु. 3-1-  
-3) tells the same clearly. In this shastra also मम साधर्म्यमागता: (14-2) is going to be told.  
-परं धाम – The word धाम does not indicate place etc here but indicates ज्योति and the usage  
-परंज्योति: is well known. The shruti अथ यदत: परो दिवो ज्योति: - shows अप्राकृतलोकादिविशिष्टत्व – that  
-HE is qualified by the divine Vaikuntha and परंज्योतिरुपसंपद्य – shows मुक्तप्राप्यत्व – one attained by  
-the liberated and it also indicates the well known usage of परंज्योति: for Paramatman. The shruti  
-तं देवा ज्योतिषां ज्योति: - shows his परत्व or supremacy due to the aspects of being the object of  
-
-meditation for even Gods and being Light of Lights.
-
-पवित्रं परमम् – The aspect of परमपावनत्व – supreme purity is unique to Bhagavan. The qualification  
-परमम् indicates it is only Paramatman. The meaning of प्रदूयन्ते in पाप्मान: प्रदूयन्ते is नश्यन्ति – get  
-destroyed. It is as told in brahma sutra – तदधिगम उत्तरपूर्वाघयो: अश्लेषविनाशौ तद्व्यपदेशात् (ब्र. 4-1-13).  
-That is told in bhashya as स्मर्तु: अशेषकल्मष-अश्लेषकरम् विनाशकरं च.  
-The shruti vakyas नारायण परं ब्रह्म etc from नारायणानुवाक where तत्त्वनिर्णय is done as per  
-Bhashyakarar shows the one who is addressed as भवान् here is नारायण only. Here the नारायण  
-शब्द is लुप्तविभक्तिक – the प्रत्यय of प्रथमाविभक्ति is absent. It should be नारायण: परंब्रह्म as told in तत्वं  
-नारायण: पर:. In महोपनिषत् it is clearly said नारायण: परं ब्रह्म.  
-
-Page 32 of 77
-
-[[P33]] Thus what is established clearly by shrutis is also established by the sayings of महर्षिs in स्मृति,  
-इतिहास, पुराण etc and by the words of सर्वज्ञ, Sri Krishna, which do not need any other pramana to  
-
-validate it just like the shrutis – Sri Krishna is directly telling also.
-
-ऋषयः  
-ऋषयः च सर्वे  
-सर्वे  
-सर्वे परावरतत्त्वयाथात्म्यविदः  
-परावरतत्त्वयाथात्म्यविदः  
-परावरतत्त्वयाथात्म्यविदः त्वाम्  
-त्वाम्  
-त्वाम् एव  
-एव  
-एव शाश्वतं  
-शाश्वतं  
-शाश्वतं दिव्यं  
-दिव्यं  
-पुरुषम्  
-पुरुषम्  
-पुरुषम् आदिदेवम्  
-आदिदेवम्  
-आदिदेवम् अजं  
-अजं  
-अजं विभुम्  
-विभुम्  
-विभुम् आहुः  
-आहुः  
-आहुः । तथा  
-तथा  
-तथा एव  
-एव  
-एव देवार्षिः  
-देवार्षिः  
-नारदः  
-नारदः असितो  
-असितो  
-असितो देवलो  
-देवलो  
-देवलो व्य  
-ासःव्य  
-ासः च –  
-सर्वे ऋषय: - All the Rushis – indicates that they all opine the same way – एकाभिप्राय is present  
-
-among them.
-
-परावरतत्त्वयाथात्म्यविद: - This is the meaning of the word ऋषि. They are आप्ततमs is also indicated. A  
-ऋषि is one who is यथार्थदर्शि, यथार्थदृष्टार्थवादि.  
-त्वाम् – Sloka says आहु: त्वाम् ऋषय: सर्वे – the word त्वाम् is commented as त्वाम् एव. That means  
-Brahma, Rudra and others are excluded. The अवधारण in Bhashya indicates it. Or it could also  
-
-mean You only who have manifested as Krishna now.
-
-शाश्वतं दिव्यं  
-पुरुषम् – The order in sloka is पुरुषं शाश्वतं दिव्य  
-म् which is commented in the order of  
-शाश्वतं दिव्यं  
-पुरुषम्. Prashnopanishat says – परात्परं पुरिशयं पुरुषमीक्षते (प्र. 5-5). Meaning of शाश्वतम् is  
-नित्य. Meaning of दिव्यं  
-is one who is in परमव्य  
-ोम. As per पुरुषसूक्त which says त्रिपादस्यामृतं दिवि – The  
-Purusha who is in Paramapada told as द्युलोक here is qualified by the त्रिपाद्विभूति which is अमृत.  
-That is HIS शाश्वतत्व told here.  
-आदिदेवम् – This word can be split as आदिश्च  
-ासौ देवश्च  
-. आदि: means one who is जगत्कारणभूत and देव  
-indicates as per व्यु  
-त्पत्ति दिवु क्रीडायाम् – that creation is HIS sport. This is told as क्रीडतो बालक्स्येव  
-चेष्टां तस्य निशामय (वि.पु. 1-2-18), क्रिडा हरेरिदं सर्वम् (भा.मो.), बाल: क्रीडनकैरिव (भा.स.90-31) etc. And also  
-in Brahma sutra – लोकवत्तु लीलाकैवल्यम् (ब्र. 2-1-33). By this it becomes clear that even  
-
-Chaturmukha Brahma and others who are called Devas are instruments of HIS sport and are
-
-effects. It is said नारायणात् ब्रह्मा जायते नारायणाद्रुद्र  
-ो जायते (ना.उ.), एको ह वै नारायण आसीत् न ब्रह्मा नेशान:  
-(महो. 1-1), तस्माच्च देवा बहवो संप्रसूता: साध्या मनुष्या: पशवो वयांसि (मु. 2-1-7) – from Him are born Gods  
-of different kinds, sadhyas, humans, animals, birds etc. एतौ द्वौ विबुधश्रेष्ठौ प्रसादक्रोधजौ स्मृतौ (भा.व.  
-86-24)., आवां तवाङ्गे संभूतौ (भा.मो. 350-19) – the meaning of all these कारणवाक्यs are summarized  
-by the word आदिदेवम्.  
-
-Page 33 of 77
-
-[[P34]] अजम् विभुम् – These words indicate all the meanings of शोधकवाक्यs – which establish the स्वरूप of  
-Bhagavan. अजम् means one who does not have birth etc due to Karma. With respect to HIS स्  
-वरूप or essential nature, it means निर्विकारत्व.  
-विभुम् – As told in आकाशवत् सर्वगतश्च  
-नित्य: (ह.वि. 132-48) it may one who pervades everything. Or it  
-can also mean controller – नियन्ता. This summarises the व्य  
-ाप्ति, नियमन etc which are needed for  
-being the cause of everything as told in अन्तर्यामिब्राह्मण and others. By these words, the  
-Subalopanishad vakya एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्य  
-ो देव एको नारायण: (सु. 7) is indicated.  
-देवर्षि: नारद: - Though सर्वे ऋषय: includes all Rushis, naming some here indicates their आप्ततमत्व.  
-And mentioning देवर्षि also indicates his excellence. Later Krishna says here, देवर्षीणां च नारद: (10-  
-
-26). Devala is the father of Asita. Vyasa is son of Parashara.
-
-येच वेदविदो विप्रा ये च अध्यात्मविदो जना: ते वदन्ति अहात्मानं कृष्णं धर्मं सनातनम् – Here वेदविद: means those  
-who know the कर्मभाग and अध्यात्मविद: means those who know वेदान्तार्थs. The anvaya is कृष्णं  
-महात्मानं सनातनं धर्मं वदन्ति. The word महात्म indicates सर्वातिशायिपरमैश्वर्यादिकम् – HIS supreme  
-sovereignty which is superior to everything else. Or it may mean परमात्मत्व as per महान् आत्मा इति.  
-Shruti says स वा एष महानज आत्मा (बृ. 6-4-22). The word सनातन qualifies धर्म. याग, दान etc are also  
-told as धर्म but they give fruits that are short-lived and are limited by place, time etc. They  
-themselves are अनित्य. While Krishna is निरतिशयफलदायी and नित्य and so said to be सनातन धर्म.  
-The word पवित्र indicates HIS nature of destroying sins of others. And पुण्य indicates being the  
-means to desired fruits. The word मङ्गल indicates the auspicious object which by its very  
-
-presence can cause all kinds of prosperity.
-
-The sloka त्रिलोक्यं पुण्डरीकाक्ष: (भा.व. 86-28) – tells सामानाधिकरण्य between all the three worlds and  
-Bhagavan by means of cause-effect relation or body-soul relation. सामानाधिकरण्य is concomitant  
-
-co-ordination. When it is said that three worlds in Pundarikaksha, it means HE is the cause and also the effect. HE only exists in both states qualified by the subtle and gross states of the worlds. Or HE is the inner self and everything is HIS mode being HIS body. The three worlds
-
-can also mean बद्ध, मुक्त and नित्यs. The word पुण्डरीकाक्ष indicates that HE has a divine auspicious  
-form – दिव्य  
-मङ्गलविग्रह as told in अन्तरादित्यविद्या – तस्य यथा कप्यासं पुण्डरीकमेवमक्षिणी (छा. 1-6-7). This  
-
-Page 34 of 77
-
-[[P35]] is explained in Vedartha Sangraha by Bhashyakarar as गम्भीराम्भस्समुद्भूत-सुमृष्टनाल-रविकरविकसित-  
-पुण्डरीकदलामलायतेक्षण:.  
-The smruti vakya – एष नारायण: श्रीमान् क्षीरार्णव निकेतन: - Indicates the meanings of नारायणानुवाक.  
-The words श्रीमान्, क्षीरार्णवनिकेतन: give the meanings of the shruti vakyas – ह्रीश्च  
-ते लक्ष्मीश्च  
-प᳁यौ  
-(पु.सू.), अम्भस्य पारे (ना), यमन्तस्समुद्रे (ना) etc. स्  
-वयमेव ब्रवीषि – You who are स्वत: सर्वज्ञ and for Brahma and other also you are the गुरु and you  
-are also telling me. The slokas भूमिरापोऽनलो etc quoted in Bhashya indicate Bhagavan’s  
-सर्वशेषित्व, सर्वकारणत्व, सर्वशरीरित्व and others.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

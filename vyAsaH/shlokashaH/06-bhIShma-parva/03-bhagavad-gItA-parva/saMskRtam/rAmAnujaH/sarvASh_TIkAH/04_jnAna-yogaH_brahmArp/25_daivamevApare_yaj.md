@@ -52,6 +52,18 @@ Some Karma Yogins resort to the sacrifice relating to gods, i.e., the sacrifice 
 इति नित्य-कर्मतया स्मरणाद् देवतार्चन-रूपो यज्ञः सर्वेषाम् अपि कर्म-योगिनाम् अवश्य-कर्तव्यः;  
 स कथं विकल्प्यत इत्य् अत्राह -- **तत्रैव निष्ठां कुर्वन्तीत्य् अर्थ** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Thus establishing that karma is of the form of knowledge (Jnaanaakaara), the varieties of karmayoga are going to be told in the next six slokas.
+
+अपरे योगिनः Some karmayogis दैवं यज्ञमेव पर्युपासते perform DaivaYajna itself with sincerity अपरे ब्र ह्माग्नौ Some others in the fire which is an effect of Brahman यज्ञं यज्ञेनैव उपजुह्वति perform homa with Yajna with the instruments or implements of Yajna itself.
+
+दैवम् means of the form of worship of Gods and some Karmayogis resort to it. They are steadfast in that only. Some others offer Yajna through Yajna in the fire which is of the form of an effect of Parabrahman. The word Yajna here is used in the sense of instruments such as ladle and others. As told earlier ब्रह्मार्पणं ब्रह्म हविः - they are steadfast in yagas and homas. दैवं – देवतार्चनरूपं यज्ञम्, - Daiva means related to Devas or Gods. And that is of the form of worshipping Gods. The avadharana दैवमेव and अपरे indicate that it is a separate variery in Karmayoga. Because of देवतार्चन it is different from Yaga or Homa etc. Though Yaga and homa are also in a way worship of gods, the word अर्चन is well know for worship of respective forms of the Gods directly.
+
+अपरे कर्मयोगिनः पर्युपासते – सेवन्ते । तत्र एव निष्ठां कुर्वन्ति इत्यर्थः – Since it is Karmayoga prakarana, योगिनः means कर्मयोगिनः. The same was also commented in 3rd chapter 3rd sloka – ‘ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम्’ (3-3). The word सेवन्ते in Bhashya indicates it is not यज्ञदृष्टि or दृष्टिविधि which is also a type of upasane. This is continuous performance of devatarchane. In this prakaran the words सेवा, उपासने etc indicate continuously being favourable towards the God worshipped by all three means – करणत्रय-अनुकूलवृत्ति – काया, वाचा, मनसा. So this is not mere meditation or ध्यान alone. The specialty of a Karmayogi is that he is steadfast in such performance as told in shastras which differentiates such a karmayogi from others who also do devatarchane in nitya karmas etc..
+
+</details>
 </details>
 
 **अपरे ब्रह्माग्नौ यज्ञं यज्ञेनैवोपजुह्वति।**  
@@ -98,6 +110,16 @@ Some Karma Yogins resort to the sacrifice relating to gods, i.e., the sacrifice 
 शब्द-वृत्ति-परिक्लेशाद् एव निरस्तानि।  
 कर्म-प्रकरणाच् चात्र सर्वत्र मानस-यज्ञत्व-कॢप्ति-पक्षो ऽप्य् अयुक्तः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अपरे ब्रह्माग्नौ यज्ञं यज्ञेन एव उपजुह्वति । अत्र यज्ञशब्दो हविःस्रुगादियज्ञसाधने वर्तते । ‘ब्रह्मार्पणं ब्रह्म हविः’ इति न्यायेन यागहोमयोर्निष्ठां कुर्वन्ति –A doubt arises here. In the sloka ब्रह्मार्पणं ब्रह्महविः - why can’t it be taken as telling a variety of karmayoga and here what is told as अपरे would refer to that only. The answer is that the sloka Brahmaarpanam does not talk of karmayoga bheda (or a type of karmayoga) but there it is taught that in all karmayogas one should do ब्रह्मात्मकत्वानुसन्धान – this quality should be present in all. It is generally told as ब्रह्मकर्मसमाधिना. So there is no variety of karmayoga told in that sloka.
+
+Here the word in dvitiya vibhakti - यज्ञं means Havis and in trutiya vibhakti - यज्ञेन – means sruk and others as it cannot mean यज्ञस्वरूप or परमात्म as they cannot be addressed as होतव्य or
+
+होमसाधन. So the words यज्ञ, जुह्वति are all indicating performance of yaaga, homa etc. And with the anusandhana that everything is भगवदात्मक and that is told in Bhashya as ‘ब्रह्मार्पणं ब्रह्म हविः’ इति न्यायेन यागहोमयोर्निष्ठां कुर्वन्ति. So this can be taken as a sub-variety of what was told as ब्र ह्मार्पणम् and that is how पुनरुक्ति is eliminated. Also, since this is a karmayoga prakarana, meanings cannot be taken as मानसयज्ञ as commented by others.
+
+</details>
 </details>
 </details>
 
@@ -118,150 +140,6 @@ Others, (karma-yogis), adopt for their practice the several yāgas[^gov_4_25_1] 
 [^gov_4_25_1]: Yāgas are the great Sacrificial rites inculcated in the Vedas, such as aśvamedha-yāga, rājasūya-yāga, garuḍa-chayana etc.,
 
 [^gov_4_25_2]: Homas are Sacrifices in which consecrated fire is a sine qua none, in which offerings (food etc.,) are burnt.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P71]] Sloka 25
-
-एवं  
-एवं कर्मणो  
-कर्मणो  
-कर्मणो ज्ञानाकारतां  
-ज्ञानाकारतां  
-ज्ञानाकारतां प्रतिपाद्य  
-प्रतिपाद्य  
-प्रतिपाद्य कर्मयोगभेदान्  
-कर्मयोगभेदान्  
-कर्मयोगभेदान् आह  
-आह  
-आह -  
-
-Thus establishing that karma is of the form of knowledge (Jnaanaakaara), the varieties of karmayoga are going to be told in the next six slokas.
-
-दैवमेवापरे  
-दैवमेवापरे यज्ञं  
-यज्ञं  
-यज्ञं योगिनः  
-योगिनः  
-योगिनः पर्युपासते  
-पर्युपासते  
-पर्युपासते । ब्र  
-ह्माग्नावपरेब्र  
-ह्माग्नावपरे यज्ञं  
-यज्ञं  
-यज्ञं यज्ञेनैवोपजुह्वति  
-यज्ञेनैवोपजुह्वति  
-यज्ञेनैवोपजुह्वति ।।।।।।।। 25 ॥  
-25 ॥  
-अपरे योगिन: Some karmayogis दैवं यज्ञमेव पर्युपासते perform DaivaYajna itself with sincerity अपरे ब्र  
-ह्माग्नौ Some others in the fire which is an effect of Brahman यज्ञं यज्ञेनैव उपजुह्वति perform homa  
-
-with Yajna with the instruments or implements of Yajna itself.
-
-दैवं  
-दैवं – देवतार्चनरूपं  
-देवतार्चनरूपं  
-देवतार्चनरूपं, , , , यज्ञम्  
-यज्ञम्  
-यज्ञम् अपरे  
-अपरे  
-अपरे कर्मयोगिनः  
-कर्मयोगिनः  
-कर्मयोगिनः पर्युपासते  
-पर्युपासते  
-पर्युपासते - सेवन्ते  
-सेवन्ते  
-सेवन्ते; ; ; ; तत्रतत्रतत्रतत्र एव  
-एव  
-एव निष्ठां  
-निष्ठां  
-निष्ठां कुर्वन्ति  
-कुर्वन्ति  
-कुर्वन्ति इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । अपरे  
-अपरे  
-अपरे ब्रह्माग्नौब्र  
-ह्माग्नौब्र  
-ह्माग्नौ यज्ञं  
-यज्ञं  
-यज्ञं यज्ञेन  
-यज्ञेन  
-एव  
-एव उपजुह्वति  
-उपजुह्वति  
-उपजुह्वति । अत्रअत्रअत्रअत्र यज्ञशब्दो  
-यज्ञशब्दो  
-यज्ञशब्दो हविःस्रुगादियज्ञसाधने  
-हविःस्रुगादियज्ञसाधने  
-हविःस्रुगादियज्ञसाधने वर्तते  
-वर्तते  
-वर्तते । ‘ब्रह्मार्पणंब्र  
-ह्मार्पणंब्र  
-ह्मार्पणं ब्रह्मब्र  
-ह्मब्र  
-ह्म हविः  
-हविः  
-हविः’ ’ ’ ’ इति  
-इति  
-इति न्यायेन  
-न्यायेन  
-न्यायेन यागहोमयोर्निष्ठां  
-यागहोमयोर्निष्ठां  
-यागहोमयोर्निष्ठां कुर्वन्ति  
-कुर्वन्ति  
-।  
-
-Page 71 of 105
-
-[[P72]] दैवम् means of the form of worship of Gods and some Karmayogis resort to it. They are steadfast  
-
-in that only. Some others offer Yajna through Yajna in the fire which is of the form of an effect of Parabrahman. The word Yajna here is used in the sense of instruments such as ladle and
-
-others. As told earlier ब्रह्मार्पणं ब्रह्म हवि: - they are steadfast in yagas and homas.  
-दैवं – देवतार्चनरूपं यज्ञम्, - Daiva means related to Devas or Gods. And that is of the form of  
-worshipping Gods. The avadharana दैवमेव and अपरे indicate that it is a separate variery in  
-Karmayoga. Because of देवतार्चन it is different from Yaga or Homa etc. Though Yaga and homa  
-are also in a way worship of gods, the word अर्चन is well know for worship of respective forms of  
-
-the Gods directly.
-
-अपरे कर्मयोगिनः पर्युपासते – सेवन्ते । तत्र एव निष्ठां कुर्वन्ति इत्यर्थः – Since it is Karmayoga prakarana,  
-योगिन: means कर्मयोगिन:. The same was also commented in 3rd chapter 3rd sloka – ‘ज्ञानयोगेन  
-साङ्ख्यानां कर्मयोगेन योगिनाम्’ (3-3). The word सेवन्ते in Bhashya indicates it is not यज्ञदृष्टि or दृष्टिविधि  
-
-which is also a type of upasane. This is continuous performance of devatarchane. In this
-
-prakaran the words सेवा, उपासने etc indicate continuously being favourable towards the God  
-worshipped by all three means – करणत्रय-अनुकूलवृत्ति – काया, वाचा, मनसा. So this is not mere  
-meditation or ध्यान alone. The specialty of a Karmayogi is that he is steadfast in such  
-
-performance as told in shastras which differentiates such a karmayogi from others who also do devatarchane in nitya karmas etc..
-
-अपरे ब्रह्माग्नौ यज्ञं यज्ञेन एव उपजुह्वति । अत्र यज्ञशब्दो हविःस्रुगादियज्ञसाधने वर्तते । ‘ब्रह्मार्पणं ब्रह्म हविः’ इति न्यायेन  
-यागहोमयोर्निष्ठां कुर्वन्ति –A doubt arises here. In the sloka ब्रह्मार्पणं ब्रह्महवि: - why can’t it be taken as  
-telling a variety of karmayoga and here what is told as अपरे would refer to that only. The answer  
-
-is that the sloka Brahmaarpanam does not talk of karmayoga bheda (or a type of karmayoga)
-
-but there it is taught that in all karmayogas one should do ब्रह्मात्मकत्वानुसन्धान – this quality should  
-be present in all. It is generally told as ब्रह्मकर्मसमाधिना. So there is no variety of karmayoga told in  
-
-that sloka.
-
-Here the word in dvitiya vibhakti - यज्ञं means Havis and in trutiya vibhakti - यज्ञेन – means sruk  
-and others as it cannot mean यज्ञस्वरूप or परमात्म as they cannot be addressed as होतव्य  
-
-or Page 72 of 105
-
-[[P73]] होमसाधन. So the words यज्ञ, जुह्वति are all indicating performance of yaaga, homa etc. And with  
-the anusandhana that everything is भगवदात्मक and that is told in Bhashya as ‘ब्रह्मार्पणं ब्रह्म हविः’  
-इति न्यायेन यागहोमयोर्निष्ठां कुर्वन्ति. So this can be taken as a sub-variety of what was told as ब्र  
-ह्मार्पणम् and that is how पुनरुक्ति is eliminated.  
-Also, since this is a karmayoga prakarana, meanings cannot be taken as मानसयज्ञ as  
-
-commented by others.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

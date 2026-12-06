@@ -12,6 +12,16 @@ title = "45 प्रयत्नाद्यतमानस्तु योग�
 
 ॥6.45॥ तद् एवं योग-भ्रष्टस्य पुनः संसिद्धौ यत्न-पर्यन्तम् उक्तम्; अथ तत एव तस्यात्म-प्राप्ति-लक्षण-परम-पुरुषार्थ-योगो ऽभिधीयते -- "**प्रयत्नात्**" इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ततः Because of that प्रयत्नात् यतमानस्तु योगी a Yogi who is putting effort and practicing it अनेक जन्मसंसिद्धः will get the benefits after several births संशुद्धकिल्बिषः and becomes purified having got rid of all sins परां गति याति and attains the vision of the Self. यत एवं योगमाहात्म्यम्; ततः –अनेक-जन्मार्जित-पुण्यसञ्चयैः संशुद्धकिल्बिषः, संसिद्धः संजातः प्रयत्नाद् यतमानः तु योगी चलितोऽपि पुनः परां गति याति एव ।
+
+The greatness of Yoga being such, because of that reason only, having got cleansed of all sins by the virtues earned and accumulated in several births, having taken such a noble birth, endeavouring to practice Yoga with great effort even though gets discontinued will again get the ultimate good which is realization of the Self.
+
+In the previous slokas it was told that a Yogi who has turned away from Yoga would again put effort to attain the benefit. In this sloka the fact that he will attain that ultimate benefit of the vision of the Self due to such effort is told.
+
+</details>
 </details>
 
 यत एवं योग-माहात्म्यम्, ततो **ऽनेक-जन्मा**र्जित-पुण्य-सञ्चयैः **संशुद्ध-किल्बिषः संसिद्धः** सञ्जातः **प्रयत्नाद् यतमानस् तु योगी** चलितो ऽपि पुनः **परां गतिं यात्य् एव।**
@@ -32,6 +42,16 @@ Because of such excellence of Yoga, through accumulation of merit collected in m
 **तु**-शब्द-द्योतितं पूर्वोक्तं व्यञ्जयितुं **चलितो ऽपी**त्य् उक्तम्।  
 **चलितो ऽपि पुनर्** इति वा **ततः**-शब्द-व्याख्या।  
 **परां गतिम्** इति -- योग एव वा तत्-साध्यात्म-प्राप्त्यादिर् वोच्यते।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यत एवं योगमाहात्म्यम्; ततः – The word ततः in mula sloka is taken in the sense of cause – हेतुपर and so Bhashya is यतः. अनेक-जन्मार्जित-पुण्यसञ्चयैः संशुद्धकिल्बिषः, संसिद्धः संजातः – The mula अनेक जन्मसंसिद्धः means he will become very fit to practice Yoga due to the efforts put in many births. The reason why he becomes fit is due to becoming pure after getting rid of all sins which were obstructing Yoga. So
+
+संशुद्धकिल्ब्बिषत्व is the cause of he becoming fit for Yoga. प्रयत्नाद् यतमानः तु योगी – One who is practicing Yoga by putting efforts to control the senses and so on is meant by प्रयत्नात् यतमानः. Or, प्रयत्न may mean one who is putting great effort. चलितोऽपि पुनः परां गति याति एव – Here परां गतिम् may mean Yoga itself or what is attained through
+
+Yoga which is self realization.
+
 </details>
 </details>
 
@@ -57,84 +77,6 @@ Such is the greatness or virtue of this Yoga that merit goes on accumulating as 
 Thus does he become more and more competent for prosecuting Yoga. And, by force of strenuous effort, despite (failures or breaks), he surely makes his way to the Supreme Goal.
 
 The superiority, above all others, of that yogī, who has chosen the Highest of human Ambitions (ātma-realisation) is now stated:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P69]] Sloka 45
-
-प्रयत्नाद्यतमानस्तु  
-प्रयत्नाद्यतमानस्तु योगी  
-योगी  
-योगी संशुद्धकिल्बिषः  
-संशुद्धकिल्बिषः  
-संशुद्धकिल्बिषः ।  
-अनेकजन्मसंसिद्धस्ततो  
-अनेकजन्मसंसिद्धस्ततो याति  
-याति  
-याति परां  
-परां  
-परां गतिम्  
-गतिम्  
-गतिम् ।।।।।।।। 45 ॥  
-45 ॥  
-तत: Because of that प्रयत्नात् यतमानस्तु योगी a Yogi who is putting effort and practicing it अनेक  
-जन्मसंसिद्ध: will get the benefits after several births संशुद्धकिल्बिष: and becomes purified having got  
-rid of all sins परां गति याति and attains the vision of the Self.  
-यत  
-यत एवं  
-एवं  
-एवं योगमाहात्म्यम्  
-योगमाहात्म्यम्  
-योगमाहात्म्यम्; ; ; ; ततः  
-ततः  
-ततः –अनेक  
-अनेक  
-अनेक-जन्मार्जित  
-जन्मार्जित  
-जन्मार्जित-पुण्यसञ्चयैः  
-पुण्यसञ्चयैः  
-पुण्यसञ्चयैः संशुद्धकिल्बिषः  
-संशुद्धकिल्बिषः  
-संशुद्धकिल्बिषः, , , , संसिद्धः  
-संसिद्धः  
-संसिद्धः संजातः  
-संजातः  
-संजातः प्रयत्नाद्  
-प्रयत्नाद्  
-प्रयत्नाद् यतमानः  
-यतमानः  
-यतमानः तुतुतुतु योगी  
-योगी  
-चलितोऽपि  
-चलितोऽपि पुनः  
-पुनः  
-पुनः परां  
-परां  
-परां गति  
-गति  
-गति याति  
-याति  
-याति एव  
-एव  
-एव ।  
-
-The greatness of Yoga being such, because of that reason only, having got cleansed of all sins by the virtues by the virtues earned and accumulated in several births, having taken such a noble birth, earned and accumulated in several births, having taken such a noble birth, endeavouring to practice Yoga with great effort even though gets discontinued will again get the ultimate good which is realization of the Self.
-
-Page 69 of 78 [[P70]] In the previous slokas it was told that a Yogi who has turned away from Yoga would again put effort to attain the benefit. In this sloka the fact that he will attain that ultimate benefit of the vision of the Self due to such effort is told.
-
-यत एवं योगमाहात्म्यम्; ततः – The word तत: in mula sloka is taken in the sense of cause – हेतुपर and  
-so Bhashya is यत:.  
-अनेक-जन्मार्जित-पुण्यसञ्चयैः संशुद्धकिल्बिषः, संसिद्धः संजातः – The mula अनेक जन्मसंसिद्ध: means he will  
-
-become very fit to practice Yoga due to the efforts put in many births. The reason why he becomes fit is due to becoming pure after getting rid of all sins which were obstructing Yoga. So
-
-संशुद्धकिल्ब्बिषत्व is the cause of he becoming fit for Yoga.  
-प्रयत्नाद् यतमानः तु योगी – One who is practicing Yoga by putting efforts to control the senses and  
-so on is meant by प्रयत्नात् यतमान:. Or, प्रयत्न may mean one who is putting great effort.  
-चलितोऽपि पुनः परां गति याति एव – Here परां गतिम् may mean Yoga itself or what is attained through  
-
-Yoga which is self realization.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

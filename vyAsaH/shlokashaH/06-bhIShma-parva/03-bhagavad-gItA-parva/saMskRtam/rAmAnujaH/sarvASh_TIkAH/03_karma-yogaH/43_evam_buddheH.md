@@ -27,6 +27,20 @@ title = "43 एवम् बुद्धेः"
 ॥3.43॥ "**सदृशं चेष्टते**" \[3।33\] इत्याद्य्-उपक्रान्त--ज्ञान-योग-सप्रमादतोपसंहार-द्वारा  
 मनसः कर्म-योगे ऽवस्थापनम् अभिधायाध्यायार्थो ऽप्य् उपसंह्रियते **एवम्** इति श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+महाबाहो Hey Arjuna, एवं बुद्धेः परं बुद्ध्वा knowing thus the intense desire which is more powerful than buddhi, आत्मना through the buddhi of the nature of knowledge arising from the knowledge of the differentiating nature of the Self (viveka jnana) आत्मानं संस्तभ्य having controlled well the mind दुरासदं कामरूपं शत्रुं जहि destroy the enemy of the form of intense desire which is most difficult to win over.
+
+Gist: Having known that intense desire or kaama is more powerful than buddhi get the knowledge of the differentiating characteristics of the Self and with buddhi of the nature of such knowledge, control you mind well and thus destroy the enemy of the form of kaama which is most difficult to win over.
+
+In this way, knowing as the enemy to attainment of knowledge of Self, the काम or intense desire, which is more powerful than buddhi, making the mind steadfast in karmayoga with the buddhi (determination), destroy this enemy of the form of Kaama which is most difficult to win over.
+
+एवं बुद्धेः अपि परं कामं ज्ञानयोगविरोधिनं वैरिणं बुद्ध्वा This is the answer to निग्रहः किं करिष्यति – if one asks is it possible by oneself, how is it possible etc. he will only go in the way of senses. One has to put effort and control oneself is told clearly here.
+
+Starting with सदृशं चेष्टते (33rd sloka), it was taught that Jnanayoga is filled with difficulties. That is being concluded here by teaching that the mind should be established steadfast in Karmayoga and thus the chapter is concluded.
+
+</details>
 </details>
 
 **एवं बुद्धेर्** अपि **परं** कामं ज्ञान-विरोधिनं वैरिणं **बुद्ध्वा**
@@ -55,6 +69,12 @@ and establishing the mind by means of the intellect in Karma Yoga,
 न पुनर् अत्यन्त-वशीकृतत्वं;  
 सति हि कामे मनसो ऽपि क्षोभः स्याद् इति पूर्वम् एवोक्तम् इत्य् अभिप्रायेण **कर्म-योगे ऽवस्थाप्ये**त्य् उक्तम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+आत्मानं - मनः, आत्मना - बुद्ध्या कर्मयोगे अवस्थाप्य एनं कामरूपं - Making the mind steadfast before winning over Kaama means establishing it in Karmayoga and not bringing thee mind under complete control. Because, when kaama is present mind does get disturbed. So Bhashya is
+
+</details>
 </details>
 
 एनं **काम-रूपं दुरासदं शत्रुं** **जहि** नाशयेति।
@@ -78,6 +98,18 @@ slay, i.e., destroy this foe, in the shape of desire which is difficult to overc
 इति श्री-कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु  
 श्रीमद्-भगवद्-गीता-रामानुज-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां तृतीयो ऽध्यायः॥3॥
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+कर्मयोगे अवस्थाप्य. दुरासदं शत्रुं जहि - नाशय इति – Those who have not adopted Karmayoga, not got rid of all sins, not having the protective shield of satva guna, even if they know that kaama is to be got rid of, cannot get rid of ti is the meaning.
+
+Deshika says for दुरासदम् - अननुष्ठितकर्मयोगैः अनिरस्तपापैः अगृहीत-सुदृढसत्त्वकवचैः दोषदर्शनेऽपि अपाकर्तुम् अशक्यम् इत्यर्थः शत्रुं जहि – Kaama which is insentient is told as enemy and that it should be tortured or killed. That means, it should be destroyed. Here नाशय is the Bhashya – meaning नश अदर्शने – absence.
+
+The sum and substance of third chapter is summarized using Bhashyakarar’s very own words by Swamy Deshika in Gitartharangraha Raksha as follows:
+
+असक्त्या लोकरक्षायै गुणेष्वारोप्य कर्तृताम् । सर्वेश्वरे वा न्यस्योक्ता तृतीये कर्मकार्यता ॥ (gitartha sangraha) Sloka 30 – इदानीमात्मनां परमपुरुषशरीरतया तन्नियाम्यत्वस्वरूपनिरूपणेन भगवति पुरुषोत्तमे सर्वात्मभूते गुणकृतं च कर्तृत्वमारोप्य कर्मकर्तव्य तोच्यते. The gist is: स्वकीयेनात्मना कर्त्रा स्वकीयैश्चोपकरणैः स्वाराधनैकप्रयोजनाय परमपुरुषः सर्वशेषी सर्वेश्वरः स्वयमेव स्वकर्माणि कारयति. This is the अनुसन्धान one has to do. इति भगवद्रामानुजविरचिते भगवद्गीताभाष्ये तृतीयोऽध्यायः समाप्तः
+
+</details>
 </details>
 </details>
 
@@ -86,137 +118,6 @@ slay, i.e., destroy this foe, in the shape of desire which is difficult to overc
 'O strong-armed! thus knowing this (lust = kāma) which surpasses buddhi, and steadying the manas with (thy) buddhi², destroy the irrepressible lust-shaped foe.*
 
 Thus knowing that desire is even prior to buddhi, know it to be the antagonist to jñāna-yoga. Do will, or firmly resolve, then, to keep thy mind firmly established in ātmā; and destroy this, thy inveterate foe in the guise of lust.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P109]] Sloka 43
-
-एवं  
-एवं बुद्धेः  
-बुद्धेः  
-बुद्धेः परं  
-परं  
-परं बुद्ध्वा  
-बुद्ध्वा  
-बुद्ध्वा संस्तभ्यात्मानमात्मना  
-संस्तभ्यात्मानमात्मना  
-संस्तभ्यात्मानमात्मना ।  
-जहि  
-जहि शत्रुंशत्रुंशत्रुंशत्रुं महाबाहो  
-महाबाहो  
-महाबाहो कामरूपं  
-कामरूपं  
-कामरूपं दुदुदुदुरासदम्  
-रासदम्  
-रासदम् ।।।।।।।। 43 ॥  
-43 ॥  
-महाबाहो Hey Arjuna, एवं बुद्धे: परं बुद्ध्वा knowing thus the intense desire which is more powerful  
-than buddhi, आत्मना through the buddhi of the nature of knowledge arising from the knowledge  
-of the differentiating nature of the Self (viveka jnana) आत्मानं संस्तभ्य having controlled well the  
-mind दुरासदं कामरूपं शत्रुं जहि destroy the enemy of the form of intense desire which is most difficult  
-
-to win over.
-
-Gist: Having known that intense desire or kaama is more powerful than buddhi get the knowledge of the differentiating characteristics of the Self and with buddhi of the nature of such knowledge, control you mind well and thus destroy the enemy of the form of kaama which is most difficult to win over.
-
-एवं  
-एवं बुद्धेः  
-बुद्धेः  
-बुद्धेः अपि  
-अपि  
-अपि परं  
-परं  
-परं कामं  
-कामं  
-कामं ज्ञान  
-ज्ञान  
-ज्ञानयोग  
-योग  
-योगविरोधि  
-विरोधि  
-विरोधिनंनंनंनं वैरिणं  
-वैरिणं  
-वैरिणं बुद्ध्वा  
-बुद्ध्वा  
-बुद्ध्वा आत्मानं  
-आत्मानं  
-आत्मानं - मनः  
-मनः  
-मनः, , , , आत्मना  
-आत्मना  
-आत्मना - बुद्ध्या  
-बुद्ध्या  
-बुद्ध्या कर्मयोगे  
-कर्मयोगे  
-कर्मयोगे अवस्थाप्य  
-अवस्थाप्य  
-अवस्थाप्य एनं  
-एनं  
-कामरूपं  
-कामरूपं दुरासदं  
-दुरासदं  
-दुरासदं शत्रुंशत्रुंशत्रुंशत्रुं जहि  
-जहि  
-जहि - नाशय  
-नाशय  
-नाशय इति  
-इति  
-इति ।  
-
-In this way, knowing as the enemy to attainment of knowledge of Self, the
-
-In this way, knowing as the enemy to attainment of knowledge of Self, the काम  
-काम  
-काम or intense desire  
-
-or intense desire , which is more powerful than buddhi, making , which is more powerful than buddhi, making the mind steadfast in karmayoga with the buddhi the mind steadfast in karmayoga with the buddhi (determination), destroy this enemy of the form of Kaama which is most difficult to win over.
-
-एवं बुद्धेः अपि परं कामं ज्ञानयोगविरोधिनं वैरिणं बुद्ध्वा  
-This is the answer to निग्रह: किं करिष्यति – if one asks is it possible by oneself, how is it possible  
-
-etc. he will only go in the way of senses. One has to put effort and control oneself is told clearly here.
-
-Page 109 of 110
-
-[[P110]] Starting with सदृशं चेष्टते (33rd sloka), it was taught that Jnanayoga is filled with difficulties. That is  
-
-being concluded here by teaching that the mind should be established steadfast in Karmayoga and thus the chapter is concluded.
-
-आत्मानं - मनः, आत्मना - बुद्ध्या कर्मयोगे अवस्थाप्य एनं कामरूपं - Making the mind steadfast before  
-
-winning over Kaama means establishing it in Karmayoga and not bringing thee mind under complete control. Because, when kaama is present mind does get disturbed. So Bhashya is
-
-कर्मयोगे अवस्थाप्य.  
-दुरासदं शत्रुं जहि - नाशय इति – Those who have not adopted Karmayoga, not got rid of all sins, not  
-
-having the protective shield of satva guna, even if they know that kaama is to be got rid of, cannot get rid of ti is the meaning.
-
-Deshika says for दुरासदम् - अननुष्ठितकर्मयोगै: अनिरस्तपापै: अगृहीत-सुदृढसत्त्वकवचै: दोषदर्शनेऽपि अपाकर्तुम्  
-अशक्यम् इत्यर्थ:  
-शत्रुं जहि – Kaama which is insentient is told as enemy and that it should be tortured or killed. That  
-means, it should be destroyed. Here नाशय is the Bhashya – meaning नश अदर्शने – absence.  
-
-The sum and substance of third chapter is summarized using Bhashyakarar’s very own words by Swamy Deshika in Gitartharangraha Raksha as follows:
-
-असक्त्या लोकरक्षायै गुणेष्वारोप्य कर्तृताम् । सर्वेश्वरे वा न्यस्योक्ता तृतीये कर्मकार्यता ॥ (gitartha sangraha)  
-Sloka 30 – इदानीमात्मनां परमपुरुषशरीरतया तन्नियाम्यत्वस्वरूपनिरूपणेन भगवति पुरुषोत्तमे सर्वात्मभूते गुणकृतं च  
-कर्तृत्वमारोप्य कर्मकर्तव्य  
-तोच्यते. The gist is: स्वकीयेनात्मना कर्त्रा स्वकीयैश्च  
-ोपकरणै: स्वाराधनैकप्रयोजनाय  
-परमपुरुष: सर्वशेषी सर्वेश्वर: स्वयमेव स्वकर्माणि कारयति. This is the अनुसन्धान one has to do.  
-इति  
-इति भगवद्रामानुजविरचिते  
-भगवद्रामानुजविरचिते  
-भगवद्रामानुजविरचिते भगवद्गीताभाष्ये  
-भगवद्गीताभाष्ये  
-भगवद्गीताभाष्ये तृतीयोऽध्याय  
-तृतीयोऽध्याय  
-तृतीयोऽध्याय: : : : समाप्त  
-समाप्त  
-समाप्त:  
-
-Page 110 of 110
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

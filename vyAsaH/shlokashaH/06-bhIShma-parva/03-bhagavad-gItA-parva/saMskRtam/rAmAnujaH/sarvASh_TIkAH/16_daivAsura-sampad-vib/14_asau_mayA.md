@@ -12,6 +12,17 @@ title = "14 असौ मया"
 
 ॥16.14॥ एवम् इष्ट-प्राप्ताव् अभिप्राय उक्तः; अथानिष्ट-निवृत्ताव् उच्यते -- **असौ मयेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+16.14
+
+असौ मया हतः शत्रुर्हनिष्ये चापरानपि ।  
+असौ शत्रुः This enemy of mine मया हतः was killed by me who is powerful. अपरान् अपि हनिष्ये I will only kill others also being all powerful.
+
+असौ मया बलवता हतः शत्रुः । अपरात् अपि शत्रून् अहं शूरो वीरश्च हनिष्ये । किमत्र मन्दधीभिः दुर्बलैः परिकल्पितेन अदृ अदृष्टपरिकरेण?
+
+</details>
 </details>
 
 **असौ मया** बलवता **हतः शत्रुः**।  
@@ -26,6 +37,14 @@ This enemy has been slain by me, powerful as I am.
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र **मया** इत्यादेः शत्रु-हननोपयुक्त-गुणवत्ताभिमान-गर्भताम् आह -- **बलवतेति**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+असौ मया बलवता हतः शत्रुः – This enemy also was killed by me only who is powerful.
+
+owerful.
+
 </details>
 </details>
 
@@ -42,6 +61,14 @@ I shall slay other enemies also - I who am heoric and valiant.
 
 **शूरः** व्याघ्रादिवत् पर-बलं तृणीकृत्य निर्भय-प्रवेश-शीलः; "शूरं भीरुं कविं जडम्" इति शूरस्य भीरु-प्रतियोगिकत्वेन पाठात्।  
 वीरो ऽत्र पराक्रमे ग्लान्यादि-विकार-रहितः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अपरात् अपि शत्रून् अहं शूरो वीरश्च हनिष्ये – Being valiant and powerful I will only kill other enemies ant and powerful I will only kill other enemies also.
+
+ईश्वरः अहं - स्वाधीनः अहम्, अन्येषां च अहम् एव नियन्ता – The word स्वाधीन implies that just as they do not accept the existence of Ishvara, they do not accept ईशितव्य also. They have the arrogance to think that they only control others also. The meaning is that if we tell them that ‘you are only controlling everything’ they feel very happy.
+
 </details>
 </details>
 
@@ -66,6 +93,30 @@ What is the use of the conception of destiny, which is only an imagination of we
 इति न्यायाद् इति भावः।  
 **परिकल्पितेनेति** -- न तु लोकायत-शब्द-विवक्षित-प्रत्यक्षान्वय-व्यतिरेक-रूप-प्रमाण-सिद्धेनेत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+किमत्र मन्दधीभिः दुर्बलैः परिकल्पितेन अदृष्टपरिकरेण? – Of what use is adrushta to me, which only the weak and dull minded ones resort to.
+
+मया – These words indicate their arrogance with respect to killing enemies etc. They say they do not need any other help and being powerful, they can kill their enemies solely by their own capability. One who is a शूर or valiant would break into the army of enemies just as a tiger attacks its opponents without fear.
+
+मन्दधीभिः दुर्बलैः - The asuras say of others who follow yajna, daana etc – that they are following something told in some text which teaches with hidden meanings and following them, they give up what is readily available. They say that powerful ones cannot be cheated by such teachings. Such is their audacity says Bhagavan.
+
+परिकल्पितेन – Imagined means the dull minded ones do not follow what is established by chaarvaakaas – that pratyaksha is the only pramaana they say. Instead the dull minded ones follow shastra which has hidden meanings and get cheated.
+
+Why Bhagavan Krishna is teaching these qualities in so much detail is for all to understand the ways of asuras so that we don’t become like that.
+
+तथा च
+
+In the same way,
+
+After telling that the asuras (means those who do not follow shastra) say इष्टप्राप्ति and अनिष्टनिवारण is under their own control now it is going to be told that the asuras say that their capability does not need any support from adrushta and such things.
+
+अहम् ईश्वरः I am my own Lord and am independent, अहं भोगी I am only the enjoyer. अहं सिद्धः I have attained my benefits without any one else’s help. बलवान् सुखी I am powerful and am happy by myself.
+
+अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः – Bhogee means भोगसामर्थ्य - capability to experience. अहं भोगी means by myself and not due to the nature of dharma. सिद्धः अहम् - स्वतः सिद्धः अहम्, न कस्माच्चिद् अदृष्टादेः – सिद्धः means ज्ञानाद्यतिशयसंपन्नः - I have great knowledge etc. is the meaning. Or it may mean that I have attained all my desires.
+
+</details>
 </details>
 
 तथा च -- **ईश्वरो ऽहं** स्वाधीनो ऽहम्, अन्येषां चाहम् एव नियन्ता।  
@@ -85,6 +136,14 @@ Similarly: I am 'the lord,' viz., I am independent, and I am also the ruler of o
 स्व-व्यतिरिक्त-समस्त-नियन्तृत्वाभिमानो ऽप्य् अत्राभिप्रेत इत्याह -- **अन्येषां चेति**।  
 "तवांस-कूटे भू-मण्डलम्; त्वं हि सर्वेषां नियन्ता" इत्य् उक्ते तथा-विधत्वाभिधानाद् एव हि तथा-विधानां प्रीत्यादि-सम्भवः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ईश्वरः अहं - स्वाधीनः अहम्, अन्येषां च अहम् एव नियन्ता । अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः । सिद्धः अहम् - स्वतः सिद्धः अहम्, न कस्माच्चिद् अदृष्टादेः । तथा स्वत एव बल बलवा वा वान्, स्वत एव सुखी ।
+
+ईश्वरः अहं - स्वाधीनः अहम्, अन्येषां च अहम् एव नियन्ता – Bhashyakarar explains the full meaning of these. I am the Lord means I have everything under my control. Not only that, I am only the controller of others also.
+
+</details>
 </details>
 
 **अहं भोगी** स्वत एवाहं भोगी; नादृष्टादिभिः।  
@@ -101,6 +160,12 @@ I am the 'enjoyer,' viz., I am the enjoyer through my own powers, and not throug
 पूर्वापरानुगुण्याद् **भोगी** इति भोग-सामर्थ्य-परं;  
 तत्राहं चेत् -- न धर्म-स्वभावाद् एवम्-भूत इत्य् अहं-शब्दाभिप्रायम् आह -- **स्वत एवेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः – I am an enjoyer purely by my own efforts and not by n efforts and not by any adrushta and other things.
+
+</details>
 </details>
 
 **सिद्धो ऽहम्** -- स्वतः सिद्धो ऽहं न कस्माच्चिद् अदृष्टादेः।  
@@ -115,6 +180,12 @@ I am 'successful,' viz., I am successful by myself and not through any destiny e
 <details><summary>वेङ्कटनाथः</summary>
 
 **सिद्धः** ज्ञानाद्य्-अतिशय-सम्पन्न इत्य् अर्थः। सिद्ध-समीहित इति वा।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सिद्धः अहम् - स्वतः सिद्धः अहम्, न कस्माच्चिद् अदृष्टादेः – I am a a success ss because of myself and not because of adrushta and others.
+
 </details>
 </details>
 
@@ -133,6 +204,16 @@ Likewise, I am strong and happy by myself.
 भोगि-सुख-शब्दयोर् हेतु-फल-विवक्षया वा पौनरुक्त्य-परिहारः।  
 एषाम् ईश्वरत्वादीनाम् अभिजनान्तानां भुक्त-शिष्ट-कर्म-मूलत्वं प्राग् एव श्रुति-स्मृतिभिर् उपपादितम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तथा स्वत एव बलवान्, स्वत एव सुखी – In the same way, I am strong and all powerful by myself and am happy my myself.
+
+तथा स्वत एव बलवान्, स्वत एव सुखी – Sukhee means one who has happiness associated with पुत्रजन्म
+
+- birth of child etc. There is no punarukti for bhogi and sukhi because bhogi means capability to experience and that is the cause and sukhee is the fruit of that. So one is हेतु and the other is फल. Swamy deshika makes a comment here – एषां ईश्वरत्वादीनाम् अभिजनान्तानां भुक्तशिष्टकर्ममूलत्वं प्रागेव श्रुतिस्मृतिभिः उपपादितम् – The shruti and smrutis say that based on karma only one’s birth, parents, education and all these are decided at the time of birth. Shruti says स्थाणुमन्ये अन्य्संयन्ति यथा कर्म यथा श्रुतम् । and so on. But those of aasura svabhaava who do not believe in shastras think they have everything under their control etc.
+
+</details>
 </details>
 </details>
 
@@ -141,312 +222,6 @@ Likewise, I am strong and happy by myself.
 (Say they): 'By me has this foe been slain; and others too I am going to slay. I am Lord, I am the enjoyer, I am self-existent, I am powerful and happy.'
 
 "Powerful as I am, this foe has been despatched by me; and hero and valiant as I am, I am going to do likewise to others. Are they not weak people and of little understanding who fancy and create a series of unseen causes (for all these matters)?." "Similarly, I am Lord, i. e, I am my own master, and also the ruler of others. I am the enjoyer, by my own making, not that by anything unseen I am so made! I am self-existent (siddha), not that I am made (or allowed) to exist by any Invisible Agency! Similarly, I am powerful and happy by my own self's means."
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P30]] 16.14
-
-असौ  
-असौ मया  
-मया  
-मया हतः  
-हतः  
-हतः शत्रुर्हनिष्ये  
-शत्रुर्हनिष्ये  
-शत्रुर्हनिष्ये चापरानपि  
-चापरानपि  
-चापरानपि ।  
-असौ शत्रु: This enemy of mine मया हत: was killed by me who is powerful. अपरान् अपि हनिष्ये I will  
-
-only kill others also being all powerful.
-
-असौ  
-असौ मया  
-मया  
-मया बलवता  
-बलवता  
-बलवता हतः  
-हतः  
-हतः शत्रुः  
-शत्रुः  
-शत्रुः । अपरात्  
-अपरात्  
-अपरात् अपि  
-अपि  
-अपि शत्रून्  
-शत्रून्  
-शत्रून् अहं  
-अहं  
-अहं शूरो  
-शूरो  
-शूरो वीरश्च  
-वीरश्च  
-हनिष्ये  
-हनिष्ये  
-हनिष्ये । किमत्र  
-किमत्र  
-किमत्र मन्दधीभिः  
-मन्दधीभिः  
-मन्दधीभिः दुर्बलैः  
-दुर्बलैः  
-दुर्बलैः परिकल्पितेन  
-परिकल्पितेन  
-अदृ  
-अदृष्टष्टष्टष्टपरिकरेण  
-परिकरेण  
-परिकरेण?  
-
-?
-
-असौ  
-असौ मया  
-मया  
-मया बलवता  
-बलवता  
-बलवता हतः  
-हतः  
-हतः शत्रुः  
-शत्रुः  
-शत्रुः – This enemy also was killed by me only who is p  
-
-This enemy also was killed by me only who is p This enemy also was killed by me only who is powerful.
-
-owerful.
-
-अपरात्  
-अपरात् अपि  
-अपि  
-अपि शत्रून्  
-शत्रून्  
-शत्रून् अहं  
-अहं  
-अहं शूरो  
-शूरो  
-शूरो वीरश्च  
-वीरश्च  
-हनिष्ये  
-हनिष्ये  
-हनिष्ये – Being val  
-
-Being val Being valiant and powerful I will only kill other enemies ant and powerful I will only kill other enemies also.
-
-किमत्र  
-किमत्र मन्दधीभिः  
-मन्दधीभिः  
-मन्दधीभिः दुर्बलैः  
-दुर्बलैः  
-दुर्बलैः परिकल्पितेन  
-परिकल्पितेन  
-परिकल्पितेन अदृष्टपरिकरेण  
-अदृष्टपरिकरेण  
-अदृष्टपरिकरेण?  
-
-?
-
-? – Of what use is adrushta to me, which only the Of what use is adrushta to me, which only the weak and dull minded ones resort to.
-
-Page 30 of 52
-
-[[P31]] मया – These words indicate their arrogance with respect to killing enemies etc. They say they do  
-
-not need any other help and being powerful, they can kill their enemies solely by their own
-
-capability. One who is a शूर or valiant would break into the army of enemies just as a tiger  
-
-attacks its opponents without fear.
-
-मन्दधीभि: दुर्बलै: - The asuras say of others who follow yajna, daana etc – that they are following  
-
-something told in some text which teaches with hidden meanings and following them, they give up what is readily available. They say that powerful ones cannot be cheated by such teachings. Such is their audacity says Bhagavan.
-
-परिकल्पितेन – Imagined means the dull minded ones do not follow what is established by  
-
-chaarvaakaas – that pratyaksha is the only pramaana they say. Instead the dull minded ones follow shastra which has hidden meanings and get cheated.
-
-Why Bhagavan Krishna is teaching these qualities in so much detail is for all to understand the ways of asuras so that we don’t become like that.
-
-तथा  
-तथा च  
-
-In the same way,
-
-After telling that the asuras (means those who do not follow shastra) say इष्टप्राप्ति and  
-अनिष्टनिवारण is under their own control now it is going to be told that the asuras say that their  
-
-capability does not need any support from adrushta and such things.
-
-ईश्वरोऽहमहं  
-ईश्वरोऽहमहं भोगी  
-भोगी  
-भोगी सिद्धोऽहं  
-सिद्धोऽहं  
-सिद्धोऽहं बलवान्सुखी  
-बलवान्सुखी  
-बलवान्सुखी ।।।।।।।। 14 ॥  
-14 ॥  
-अहम् ईश्वर: I am my own Lord and am independent, अहं भोगी I am only the enjoyer. अहं सिद्ध: I have  
-attained my benefits without any one else’s help. बलवान् सुखी I am powerful and am happy by  
-
-myself.
-
-ईश्वरः  
-ईश्वरः अहं  
-अहं  
-अहं - स्वाधीनःस्  
-वाधीनःस्  
-वाधीनः अहम्  
-अहम्  
-अहम्, अन्येषां  
-अन्येषां  
-अन्येषां च अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव नियन्ता  
-नियन्ता  
-नियन्ता । अहं  
-अहं  
-अहं भोगी  
-भोगी  
-भोगी - स्वतस्  
-वतस्  
-वत एव  
-एव  
-एव अहं  
-अहं  
-अहं भोगी  
-भोगी  
-भोगी, , , , न अदृष्टादिभिः  
-अदृष्टादिभिः  
-अदृष्टादिभिः । सिद्धः  
-सिद्धः  
-अहम्  
-अहम् - स्वतःस्  
-वतःस्  
-वतः सिद्ध  
-सिद्ध  
-सिद्ध: : : : अहम्  
-अहम्  
-अहम्, न कस्माच्चिद्  
-कस्माच्चिद्  
-कस्माच्चिद् अदृष्टादेः  
-अदृष्टादेः  
-अदृष्टादेः । तथा  
-तथा  
-तथा स्वतस्  
-वतस्  
-वत एव  
-एव  
-एव बल  
-बल  
-बलवा  
-वा  
-वान्न्न्न्, स्वतस्  
-वतस्  
-वत एव  
-एव  
-एव सुखी  
-सुखी  
-सुखी ।  
-
-Page 31 of 52
-
-[[P32]] ईश्वरः  
-ईश्वरः अहं  
-अहं  
-अहं - स्वाधीनःस्  
-वाधीनःस्  
-वाधीनः अहम्  
-अहम्  
-अहम्, अन्येषां  
-अन्येषां  
-अन्येषां च अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव नियन्ता  
-नियन्ता  
-नियन्ता – Bhashyakarar explains the full meaning of  
-
-Bhashyakarar explains the full meaning of these. I am the Lord means I have everything under my control. Not only that, I am only the controller of others also.
-
-अहं  
-अहं भोगी  
-भोगी  
-भोगी - स्वतस्  
-वतस्  
-वत एव  
-एव  
-एव अहं  
-अहं  
-अहं भोगी  
-भोगी  
-भोगी, , , , न अदृष्टादिभिः  
-अदृष्टादिभिः  
-अदृष्टादिभिः – I am an enjoyer purely by my ow  
-
-I am an enjoyer purely by my ow I am an enjoyer purely by my own efforts and not by n efforts and not by any adrushta and other things.
-
-सिद्धः  
-सिद्धः अहम्  
-अहम्  
-अहम् - स्वतःस्  
-वतःस्  
-वतः सिद्ध  
-सिद्ध  
-सिद्ध: : : : अहम्  
-अहम्  
-अहम्, न कस्माच्चिद्  
-कस्माच्चिद्  
-कस्माच्चिद् अदृष्टादेः  
-अदृष्टादेः  
-अदृष्टादेः – I am  
-
-I am I am a a a a succe succe success ss ss because of ecause of ecause of myself and not myself and not because of adrushta and others.
-
-तथा  
-तथा स्वतस्  
-वतस्  
-वत एव  
-एव  
-एव बलवान्  
-बलवान्  
-बलवान्, स्वतस्  
-वतस्  
-वत एव  
-एव  
-एव सुखी  
-सुखी  
-सुखी – In the same way, I am strong and all powerful  
-
-In the same way, I am strong and all powerful In the same way, I am strong and all powerful by myself and by myself and am happy my myself.
-
-ईश्वरः अहं - स्वाधीनः अहम्, अन्येषां च अहम् एव नियन्ता – The word स्वाधीन implies that just as they do  
-not accept the existence of Ishvara, they do not accept ईशितव्य  
-
-also. They have the arrogance to think that they only control others also. The meaning is that if we tell them that ‘you are only controlling everything’ they feel very happy.
-
-अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः – Bhogee means भोगसामर्थ्य - capability to experience. अहं  
-भोगी means by myself and not due to the nature of dharma.  
-सिद्धः अहम् - स्वतः सिद्ध: अहम्, न कस्माच्चिद् अदृष्टादेः – सिद्ध: means ज्ञानाद्यतिशयसंपन्न: - I have great  
-
-knowledge etc. is the meaning. Or it may mean that I have attained all my desires.
-
-तथा स्वत एव बलवान्, स्वत एव सुखी – Sukhee means one who has happiness associated with पुत्रजन्म  
-
-- birth of child etc. There is no punarukti for bhogi and sukhi because bhogi means capability to
-
-experience and that is the cause and sukhee is the fruit of that. So one is हेतु and the other is  
-फल.  
-Swamy deshika makes a comment here – एषां ईश्वरत्वादीनाम् अभिजनान्तानां भुक्तशिष्टकर्ममूलत्वं प्रागेव  
-श्रुतिस्मृतिभि: उपपादितम् – The shruti and smrutis say that based on karma only one’s birth,  
-parents, education and all these are decided at the time of birth. Shruti says स्थाणुमन्ये अन्य्संयन्ति  
-यथा कर्म यथा श्रुतम् । and so on. But those of aasura svabhaava who do not believe in shastras  
-
-think they have everything under their control etc.
-
-Page 32 of 52
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

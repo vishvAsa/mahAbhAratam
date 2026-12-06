@@ -39,6 +39,24 @@ title = "04 अपरम् भवतो"
 **कथम् एतद्** इत्य् आक्षेप-सूचितम् उक्तम् -- **असम्भावनीयम्** इति।  
 **विजानीयाम्** इत्य् अत्रोपसर्ग-विवक्षितम् आह -- **यथार्थम्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अस्मिन् प्रसङ्गे भगवदवतारयाथात्म्यं यथावत् ज्ञातुम् अर्जुन उवाच –
+
+In this context, Arjuna wanted to know the real nature of the secret of Lord’s incarnation and so spoke thus: In this context means when the fact of performance of karmayoga is to be firmly established. Knowing the Real nature of Lord’s incarnation is to know through valid reasonable means the aspects of not being under the influence of Karma etc. The word यथावत् indicates that it is not प्रातिभासिक etc. which is established by valid means supported by proper reasons. अवरं भवतो जन्म परं जन्म विवस्वतः ।  
+कथमेतद्विजानीयां त्वमादौ प्रोक्तवानिति ॥ 4 ॥  
+भवतो जन्म Your birth as son of Vasudeva अवरं is recent विवस्वतः जन्म The birth of Vivasvan परं is very much earlier to it. त्वम् आदौ प्रोक्तवान् इति एतत् This fact that you told this during the beginning of Manvantara कथं विजानीयाम् how can I know? कालसंख्यया अवरम् अस्मज्जन्मसमकालं हि भवतो जन्म । With respect to the elapsed time your birth is recent and is during the same time as ours.
+
+विवस्वतश्च जन्मकालसंख्यया परम् – अष्टाविशति-चतुर्युग-संख्यया संख्यातम् । - While the time of birth of Vivasvan is earlier with respect to count of time – that is it is counted as 28 Chaturyugas earlier.
+
+कालसंख्यया अवरम् – The meaning of words पर and अवर is explained thus. It does not indicate the difference in the nature of the classes देव, मनुष्य etc. because there cannot be an objection to such उपदेश. Krishna is known as the Lord of Lords देवानामपि देवः. The word जन्म denotes birth and does not indicate the जाति or class directly. The word आदौ in mula sloka also indicates the difference in time. Other slokas such as बहूनि मे व्य तीतानि, यदा यदा हि, युगेयुगे etc indicate the difference in time of the nature of being earlier or later. Keeping all these in mind, Bhashya is
+
+कालसंख्यया अवरम्. अस्मज्जन्मसमकालं – The reason for Arjuna to say अवरं भवतो जन्म is because Krishna is present during his time.
+
+हि भवतो जन्म । विवस्वतश्च जन्मकालसंख्यया परम् – अष्टाविशति-चतुर्युग-संख्यया संख्यातम् । त्वमेवादौ प्रोक्तवानिति कथमेतत् असंभावनीयं यथार्थं जानीयाम्? – The question in Mula sloka, कथमेतत् विजानीयाम् is commented as असम्भावनीयं. विजानीयाम् – The meaning of उपसर्ग वि is given as यथार्थम् जानीयाम्? ननु – Bhashyakarar makes the doubts of Arjuna as Purvapaksha to explain. His doubt about difference in time of births – it can be due to absence of other births, or not remembering what was experienced in another birth, or the listener does not know about it – all these cannot be possible in case of Krishna, so this purva paksha has arisen.
+
+</details>
 </details>
 
 
@@ -64,6 +82,16 @@ Now, there is no contradiction here, for it was ite possible that He had taught 
 **युज्यत** इति -- अनुभवेन संस्कारे प्राग् एव निष्पन्ने तस्य चादृष्ट-विशेषादि-वशाद् उद्बोधे जन्मान्तरानुभूत-स्मृतौ न काचिद् अयुक्तिः, यथा प्रथम-स्तन्य-पाने स्तन्यस्य पिपासा-शान्ति-हेतुत्व-स्मृताव् इति भावः।  
 महताम् अन्येषां स्मृतिः; ईश्वरस्य तु प्राचीन-वृत्तान्त-गोचरः साक्षात्कारः स्मृतिर् इत्य् उपचर्यते।  
 **कश्चिद्** इति काल-विप्रकर्ष-रूपो वा कारणाभावादि-रूपो वेत्यर्थः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+त्वमेवादौ प्रोक्तवानिति कथमेतत् असंभावनीयं यथार्थं जानीयाम्? – That being so, how can I believe this ng so, how can I believe this impossibility of you only telling this during the beginning of मन्वन्तर as true?
+
+ननु जन्मान्तरेणापि वक्तुं शक्यम्, जन्मान्तरस्य महतां स्मृतिश्च युज्यते इति नात्र कश्चि द्विरोध कश्चि द्विरोधः - One may say – Is it not possible to say what was told in one birth in some other birth? Because, for great men the memory of things done in earlier births can be present. So there is no contradiction here.
+
+जन्मान्तरेणापि वक्तुं शक्यम्, जन्मान्तरस्य महतां स्मृतिश्च युज्यते इति नात्र कश्चि द्विरोधः - Teaching to those who were present in some other birth which happened long back is possible – there is no contradiction there. And, not just for Krishna, but for other great people also, it is possible to have remembrance of class and experiences of earlier births. Manu says जाति स्मरति पौर्विकीम् (4- 148). So it is possible and there is no objection for that. This is like in case of a child just born, it remembers based on previous experience that driking mother’s milk will quench the thirst. For great people and others it is called स्मृति remembrance of previous experience while for Ishvara it is direct perception, साक्षात्कार and the usage of word स्मृति is only औपचारिक. कश्चि त् विरोधः means there is no contradiction either of the form of being at a much earlier time or because of there being no cause.
+
 </details>
 </details>
 
@@ -94,6 +122,16 @@ This should not be taken to mean that Arjuna does not know the son of Vasudeva, 
 उक्त-ज्ञान-सद्-भावं कार्येण व्यवहारेण कारणेनोपदेशेन च स्थापयति -- **यत एवम्** इति।  
 **एवम्** अनेकाप्ततमोपदेशादिभिर् ईश्वरत्व-निष्कर्ष-पूर्वकम् इत्यर्थः।  
 अर्जुनस्य स्व-वाक्येन स्वोक्त-महर्षि-गणोपदेशेन च ज्ञानानुमानम् उक्तम्;
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+न चासौ – The word असौ indicates that Arjuna is very learned and has done lot of service to old and elderly people etc.
+
+वक्तारमेनं वसुदेवतनयं सर्वेश्वरं न जानाति – Even though Krishna has hidden his परत्व through मनुष्य जन्म and मानुष व्यापार – he is doing everything just as any other person and his ईश्वर भाव – real nature of being the Lord of everything - is completely hidden, even then Arjuna knows this real nature of Krishna who is characterized by अतिमानुषचेष्टितs such as गोवर्धनोद्धरण and others. HE is सर्वेश्वर – HE is Ishvara to even Vivasvan and others. Even during अवतारदशा he had चतुर्भुज and other extraordinary characteristics. So looking at the words of Arjuna and also because he has been taught by great sages, one can know that he is a knowledgeable person. In several instances he has been taught by many who are dearest to him in many ways as it is told – बहुभ्यः श्रोतव्यं बहुधा श्रोतव्य म्.
+
+For this, Bhashyakarar quotes -
+
 </details>
 </details>
 
@@ -138,6 +176,32 @@ Arjuna had heard repeatedly from Bhisma and others during the Rajasuya sacrifice
 
 इत्यादिवत्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+(गी. 10. 10. 10-12, 13) इति । And
+
+And, not that this Arjuna does not know this son of Vasudeva who is teaching him as सर्वेश्वर – Lord of all. Because he himself is going to tell ‘O Krishna, you are
+
+परब्रह्म, you are परन्धाम, you are परमपवित्र. All sages, even. All sages, even देवर्षि नारद, and, and, and असित, देवल, व्यास and others also say that you are eternal पुरुष, divine, you are आदिदेव, you are without birth, विभु – you are omnipresent and you are also telling me the same thing’ ( are omnipresent and you are also telling me the same thing’ (गी.10.10.10-12 12 12-13). 13).
+
+युधिष्ठिर राजसूयादिषु भीष्मादिभ्यश्च असकृत् श्रुतम्, ‘, ‘, ‘, ‘कृष्ण एव हि लोकानाम् उत्तप्त्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतम् इदं विश्वं चराचरम् ॥‘ (
+
+‘ (
+
+‘ (भा.सभा. 38. 38. 38-26) इत्येवमादिषु । कृष्णस्य हि कृते इति कृष्णस्य शेषभूतमिदं कृत्स्नं जगदित्यर्थः - During the Rajasuya yaaga performed by Yudhishthira and other instances, it was told several times by Bhishma and others as – ‘Krishna only is the cause of Creation and Pralaya of this Universe. The entire moving and non-moving things are there only for His purpose’ and so on. The meaning of कृष्णस्य हि कृते means this entire world is subservient or
+
+शेषभूत to Krishna.
+
+युधिष्ठिर राजसूयादिषु भीष्मादिभ्यश्च असकृत् श्रुतम्, ‘कृष्ण एव हि लोकानाम् उत्तप्त्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतम् इदं विश्वं चराचरम् ॥‘ (भा.सभा. 38-26) इत्येवमादिषु । कृष्णस्य हि कृते इति कृष्णस्य शेषभूतमिदं कृत्स्नं जगदित्यर्थः । - From the words of Bhishma and others declaring that Krishna is the cause of creation, sustenance and destruction of this world. Not चतुर्मुखब्रह्म or रुद्र or प्रधान (matter). Or, कृष्ण एव हि may also be taken to mean – one, who is known as Krishna by लौकिकपुरुषाs or people of world, is none other than Sarveshvara. The word हि indicates HIS प्रसिद्धि that HE is well known as also told in एको ह वै नारायण आसीत् (महोपनिषत्). The word अपि च includes स्थितिहेतुत्व and others which are well known and so not expressely told. Thus the सर्वकारणत्व and other are told as already established by यतो वा इमानि भूतानि जायन्ते etc. which is the definition of Brahman. That is whay Arjuna says परं ब्रह्म and so on. The word हि in कृष्णस्य हि कृते – indicates the प्रसिद्धि known from pramanas such as पति विश्वस्य (महा.10-1), करणाधिपाधिपः (श्वे. 6-9). That is why Bhashya is कृष्णस्य शेषभूतमिदं कृत्स्नं जगदित्यर्थः. This
+
+also indicates that it is स्वाभाविक as per pramana दासभूताः स्वतस्सर्वे आत्मानः परमात्मनः । अतोऽहमपि ते दास इति मत्वा नमाम्यहम् (मन्त्रराजपदस्तोत्र). The words कृष्णस्य कृते भूतम् indicates all are having their existence for the purpose of Krishna only. The word इदम् is as per जन्माद्यस्य यतः (ब्र.सू.1-1-2), इमानि भूतानि (तै.उ) and includes entire चेतनाचेतनसमुदाय. So because everything is created by HIM, everything is for HIS purpose is also told as seen in Stotra Ratna – कस्योदरे and others. कस्योदरे हरविरिञ्चमुखः प्रपञ्चः को रक्षतीममजनिष्ट च कस्य नाभेः ।
+
+क्रान्त्वा निगीर्य पुनरुद्गिरति त्वदन्यः कः केन वैष परवानिति शक्यशङ्कः ॥ स्तो. 14 ॥
+
+Here a purvapaksha arises - having known all these, why should Arjuna to get such a doubt? That is answered thus:
+
+</details>
 </details>
 
 
@@ -162,6 +226,18 @@ This apparent contradiction may be explained as follows: Arjuna surely knows the
 तर्हि प्रश्नो निरवकाश इत्य् अत्राह -- **जानतो ऽपीति**।  
 नात्यन्ताज्ञातम् अनेन पृच्छ्यते, ज्ञातम् एव विशेषान्तर-जिज्ञासया परिपृष्टम् इति भावः।  
 **अजानत इवेत्य्** अनेन विनय-गर्भ-परिप्रश्न-प्रकारश् च सूचितः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अत्रोच्यते – जानात्येवायं भगवन्तं वसुदेवसूनुं पार्थः । जानतोऽपि अजानत इव पृच्छतोऽयमाशयः - This is how it is explained satisfactorily here. Partha or Arjuna definitely knows that the son of Vasudeva is e. Partha or Arjuna definitely knows that the son of Vasudeva is Bhagavan only. Inspite of knowing thus, the purpose of raising this question as though he does not know is this:
+
+अत्रोच्यते – जानात्येवायं भगवन्तं वसुदेवसूनुं पार्थः । - The purvapaksha is accepted that Arjuna is indeed knowledgeable and knows that Krishna, who is the son of Vasudeva, is साक्षात् भगवान्. The अवधारण एव indicates there is no dispute in this aspect. The word अयम् indicates what was told earlier in respect of Arjuna that he is knowledgeable one. The words वसुदेवसूनु and पार्थ indicate the relation in this world between Arjuna and Krishna and just like for others the fact of Krishna being the Ishvara is hidden, Arjuna knows Krishna as Sarveshvara because of his सुकृत and also from आचार्योपदेश. जानतोऽपि अजानत इव पृच्छतोऽयमाशयः - Then there should be no doubt? Bhashya says even though he knows, he is asking this doubt as though he does not know. Meaning, he wants to know some other specific aspects related to this. And he is asking question with great respect and
+
+विनय.
+
+A doubt arises that the birth and other things of Bhagavan can be Mithyaa-false. So His attributes are examined to clear this doubt. The words ending in षष्ठि vibhakti are all explaining HIS essential nature स्वरूप.
+
 </details>
 </details>
 
@@ -209,6 +285,34 @@ Can the birth of the Lord of all, who is antagonistic to all that is evil and wh
 **किम्-अर्थं चेति** किं सुख-दुःखोपभोगार्थम् उत साधु-परित्राणाद्यर्थम् इत्यर्थः।  
 इत्य् अयम् आशय इत्य् अन्वयः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Lord Krishna, whose nature is characterized by उभयलिङ्ग – that is being opposed to anything defiling and an abode to only innumerable auspicious qualities, who is सर्वेश्वर – overlord of all, सर्वज्ञ all-knowing, knowing,
+
+सत्यसङ्कल्प – whose willing always becomes true, who gets any desire fulfilled by mere willing or es true, who gets any desire fulfilled by mere willing or who has already got everything desirable, for such a Lord, Krishna, this birth which seems to be belonging to the same class such as देव, मनुष्य etc which are all under the control of Karma, is this birth false just as magic or illusion? Or is it True? If true, what is the nature of His birth? With what is this body ensouled? Who is the cause of this birth? When does this birth happen? For what purpose is this birth and so on. – in order to get clarity for all these doubts, Arjuna is ty for all these doubts, Arjuna is asking this question can be understood.
+
+निखिलहेयप्रत्यनीककल्याणैकतानस्य – HIS essential nature is opposed to anything defiling. Because of that only HE is capable of removing others’ defects too. When HE is able to remove the defects such as birth, old age etc. of others, how can HE himself get such defects? For one who is self-
+
+content with HIS essential nature itself which is of the nature of आनन्द, what is there to be attained by births etc?
+
+सर्वेश्वरस्य – HE is सर्वेश्वर. If HE had someone else as controller, births and other things might have existed but it is not so. HE is the overlord of everything and everyone.
+
+सर्वज्ञस्य – One who does not know one’s own हित and अहित – i.e. what is of utmost good and what is not, might engage in getting into birth and other things by willing just as children go and touch fire and get burnt. But HE is not so. HE is all knowing and knows everyone’s hita-ahita also.
+
+सत्यसङ्कल्पस्य – HE can protect the entire Universe by HIS mere willing or सङ्कल्प. For that HE need not incarnate HIMSELF. Even if one knows what is good and what is not, it is possible to get into slush thinking it is hard ground. But for Lord, who is सत्यसङ्कल्प, it is not possible. अवाप्तसमस्तकामस्य – As Krishna Himself says, नानवाप्तमवाप्तव्य म् – there is nothing that he needs to achieve or attain for which HE might need to be born as HE is अवाप्तसमस्तकाम. This can also be established by अनुमान as follows: ईश्वरो न वस्तुतो जन्मादिमान्, अकर्मवश्यत्वात्, मुक्तात्मवत्. Ishvara is not having births etc in reality because He is अकर्मवश्य (हेतु), just like the liberated ones (दृष्टन्त). Similarly a व्य तिरेकानुमान can also be framed: यो जन्मादिमान् स कर्मवश्यः, यथा संसारी. One who is having births etc is bound by karma, just as one who is in this cycle of births.
+
+Because HE does not have another Ishvara who will put him into this cycle of births based on karma. In all these, the general व्याप्ति is यो यत्कारणरहितः न स तत्कार्यवान्, यथा संप्रतिपन्नः. Because he does not have Karma which is the cause of births, he does not have births which are the effect of Karma. This is the general व्याप्ति or relation we may say. Swamy Deshika examines the various अनुमानs here. For one who is सर्वेश्वर etc. there is no दृष्टान्त itself. Here केवलव्य तिरेकि अनुमान is also not proper because it is rejected in our siddhanta by
+
+Yamnunacharya and others. Also, if it is said that because he does not get bodies like us, then there will be सपक्ष such as घट etc which also do not have bodies like us. So reasons such as देहपरिग्रहाद्यभावे संकुचितज्ञानशून्यत्वात्, प्रतिहतसङ्कल्परहितत्वात्, अपूर्णकामत्वरहितत्वात् etc which distinguish Ishvara from everything else such as घट, मुक्तात्मा etc. are to be applied. Or, making Muktas who have attained परमसाम्यापत्ति with Bhagavan as दृष्टान्त, हेतुs can be given as सर्वज्ञात्वात्, सत्यसङ्कल्पत्वात्, अवाप्तसमस्तकामत्वात् etc. So if one has जन्म etc then just like other sentients कर्मवश्यत्व, अनीश्वरत्व, असर्वज्ञ्त्व, असत्यसङ्कल्पत्व, अपूर्णकामत्व and others would ensue. So the aspects of सर्वेश्वरत्व and others are the reasons for HIS उभयलिङ्गत्व told here as निखिलहेयप्रत्यनीकत्व etc.
+
+which is established in this part of the Bhashya.
+
+कर्मपरवश-देवमनुष्यादि-सजातीयं जन्म किम् इन्द्रजालादिवत् मिथ्या? – These are opposed to what was just told about Ishvara and these are normally known in respect of those born. देव, मनुष्य etc are all कर्मपरवशs. Being सजातीय to them means appearing to be like them or having a form. Because the form is taken by Ishvara, is it इन्द्रजाल which is creating confusion or भ्रमे in others by one’s own will. आदि includes, imitating different characters like actors. उत सत्यम्? सत्यत्वे च कथं जन्मप्रकारः? किमात्मकोऽयं देहः? – The जन्मप्रकार etc are raised only in case of सत्यत्व because if it is मित्यात्व there is no need to talk about prakara etc. किमात्मकः means is it by giving up the characteristics of परमेश्वर or in some other way? Is HE त्रिगुणात्मक or अप्राकृत – is his FORM made of matter or शुद्धसत्व? अयं देहः - means this Krishna who seems like having a form made of five elements just like us and looks like it grows etc. so the usage देहः - दिह उपचये is the dhatu. कश्च जन्महेतुः? – Is it by HIS mere सङ्कल्प or even for Ishvara through पुण्य and पाप which HE has taken by HIS own will?
+
+कदा च जन्म? – Is it when the Punya and Paapa start giving fruits or when Dharma has reached a low?
+
+</details>
 </details>
 
 
@@ -227,6 +331,14 @@ The way in which Sri Krsna answers Arjuna's estion, justifies the construing of 
 अयम् अभिप्रायः -- न ह्य् अन्यस्य प्रश्ने तद्-अन्य-विषयतया प्रतिवचनम् उपपद्यते, तथा सति प्रतिवक्तुर् अनभिप्रायज्ञतादि-प्रसङ्गात्।  
 अतो यावद्-विषयं प्रतिवचनं तावद्-विषय एवायं प्रश्न इत्य् अभ्युपगन्तव्यम्।  
 अत्र च प्रतिवचने चतुर्भिः श्लोकैर् जन्म-सत्यत्वं, जन्म-प्रकारः, देह-याथात्म्यं, जन्मनो हेतु-काल-प्रयोजनानि च क्रमात् प्रतिपाद्यानि प्रतीयन्ते, अतस् तान्य् एव प्रष्टव्यतया ऽभिप्रेतानीति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+किमर्थं च जन्मेति परिहारप्रकारेण प्रश्नार्थो विज्ञायते – Is it for the purpose of experiencing सुख and दुःख or for the purposes of साधुपरित्राण etc? In order to clarify all these doubts which may arise and not for mere removal of contradiction in अवरं भवतो जन्म.
+
+These are the doubts that are clearly stated in the commentary and it is not about anything else. This can be understood by Krishna’s answer. The questions have to be understood from Krishna’s answer. If Krishna is not answering Arjuna’s doubts, it may mean that Krishna does not understand what Arjuna is asking which is not reasonable. So, Arjuna’s doubts here have to be inline with Krishna’s answers and that is what is clearly told in the Bhashya. Whatever krishna’s replies, questions have to be limited to those aspects only. Here Krishna answers in four shlokas जन्मसत्यत्व, जन्मप्रकार, देहयाथात्म्य and हेतुकालप्रयोजनs for जन्म in order. So Arjuna’s questions have to be understood as regarding these aspects only.
+
 </details>
 </details>
 </details>
@@ -286,710 +398,6 @@ Arjuna certainly knew that the son of Vasudeva (Kṛishṇa) was no other than t
 [^gov_4_4_13]: Cp. 'Devatve deva-deheyam manushyatve cha mānushī.' Vishṇu Purāṇa, I-9-145.
 
 Śrī Bhagavān (Lord Kṛishṇa) replied:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P6]] Sloka 4
-
-अस्मिन्  
-अस्मिन् प्रसङ्गे  
-प्रसङ्गे  
-प्रसङ्गे भगवदवतारयाथात्म्यं  
-भगवदवतारयाथात्म्यं  
-भगवदवतारयाथात्म्यं यथावत्  
-यथावत्  
-यथावत् ज्ञातुम्  
-ज्ञातुम्  
-ज्ञातुम् अर्जुन  
-अर्जुन  
-अर्जुन उवाच  
-उवाच  
-उवाच –  
-
-Page 6 of 105 [[P7]] In this context, Arjuna wanted to know the real nature of the secret of Lord’s incarnation and so spoke thus: In this context means when the fact of performance of karmayoga is to be firmly established. Knowing the Real nature of Lord’s incarnation is to know through valid reasonable means the
-
-aspects of not being under the influence of Karma etc. The word यथावत् indicates that it is not  
-प्रातिभासिक etc. which is established by valid means supported by proper reasons.  
-अवरं  
-अवरं भवतो  
-भवतो  
-भवतो जन्म  
-जन्म  
-जन्म परं  
-परं  
-परं जन्म  
-जन्म  
-जन्म विवस्वत  
-विवस्वत  
-विवस्वत: : : : ।  
-कथमेतद्विजानीयां  
-कथमेतद्विजानीयां त्वमादौ  
-त्वमादौ  
-त्वमादौ प्रोक्तवानिति  
-प्रोक्तवानिति  
-प्रोक्तवानिति ॥ 4 ॥  
-4 ॥  
-भवतो जन्म Your birth as son of Vasudeva अवरं is recent विवस्वत: जन्म The birth of Vivasvan परं is  
-very much earlier to it. त्वम् आदौ प्रोक्तवान् इति एतत् This fact that you told this during the beginning  
-of Manvantara कथं विजानीयाम् how can I know?  
-कालसंख्यया  
-कालसंख्यया अवरम्  
-अवरम्  
-अवरम् अस्मज्जन्मसमकालं  
-अस्मज्जन्मसमकालं  
-अस्मज्जन्मसमकालं हि  
-हि  
-हि भवतो  
-भवतो  
-भवतो जन्म  
-जन्म  
-जन्म । With respect to the elapsed time your birth is  
-
-With respect to the elapsed time your birth is recent and is during the same time as ours.
-
-विवस्वतश्च  
-जन्मकालसं  
-जन्मकालसं  
-जन्मकालसंख्यया  
-ख्यया  
-ख्यया परम्  
-परम्  
-परम् – अष्टाविशति  
-अष्टाविशति  
-अष्टाविशति-चतुर्युग  
-चतुर्युग  
-चतुर्युग-संख्यया  
-संख्यया  
-संख्यया संख्यातम्  
-संख्यातम्  
-संख्यातम् । - While the time of birth of  
-
-While the time of birth of Vivasvan is earlier with respect to count of time Vivasvan is earlier with respect to count of time – that is it is counted as 28 Chaturyugas earlier. that is it is counted as 28 Chaturyugas earlier.
-
-त्वमेवादौ  
-त्वमेवादौ प्रोक्तवानिति  
-प्रोक्तवानिति  
-प्रोक्तवानिति कथमेतत्  
-कथमेतत्  
-कथमेतत् असंभावनीयं  
-असंभावनीयं  
-असंभावनीयं यथार्थं  
-यथार्थं  
-यथार्थं जानीयाम्  
-जानीयाम्  
-जानीयाम्?  
-
-?
-
-? – That bei That bei That being so, how can I believe this ng so, how can I believe this impossibility of you only telling this during the beginning of
-
-impossibility of you only telling this during the beginning of मन्वन्तर  
-मन्वन्तर  
-मन्वन्तर as true?  
-
-as true?
-
-ननु  
-ननु जन्मान्तरेणापि  
-जन्मान्तरेणापि  
-जन्मान्तरेणापि वक्तुं  
-वक्तुं  
-वक्तुं शक्यम्  
-शक्यम्  
-शक्यम्, , , , जन्मान्तरस्य  
-जन्मान्तरस्य  
-जन्मान्तरस्य महतां  
-महतां  
-महतां स्मृतिश्चस्  
-मृतिश्चस्  
-मृतिश्च  
-युज्यते  
-युज्यते  
-युज्यते इति  
-इति  
-इति नात्र  
-नात्र  
-नात्र कश्चि  
-द्विरोध  
-कश्चि  
-द्विरोध: : : : - One may say  
-
-One may say One may say – Is it Is it not possible to say what was told in one birth in some other birth? Because, for great men the memory of things done in earlier births can be present. So there is no contradiction here.
-
-न चासौ  
-चासौ  
-चासौ वक्तारमेनं  
-वक्तारमेनं  
-वक्तारमेनं वसुदेवतनयं  
-वसुदेवतनयं  
-वसुदेवतनयं सर्वेश्वरं  
-सर्वेश्वरं  
-सर्वेश्वरं न जाना  
-जाना  
-जानाति  
-ति  
-ति य एवं  
-एवं  
-एवं वक्ष्यति  
-वक्ष्यति  
-वक्ष्यति, ‘  
-
-, ‘, ‘
-
-, ‘परं  
-परं  
-परं ब्रह्मब्र  
-ह्मब्र  
-ह्म परं  
-परं  
-परं धाम  
-धाम  
-धाम पवित्रं  
-पवित्रं  
-पवित्रं परमं  
-परमं  
-परमं भवान्  
-भवान्  
-भवान् । पुरुषं  
-पुरुषं  
-पुरुषं शाश्वतं  
-शाश्वतं  
-दिव्य  
-म्  
-म् आदिदेवमजं  
-आदिदेवमजं  
-आदिदेवमजं विभुम्  
-विभुम्  
-विभुम् ॥ आहुस्त्वाम्  
-आहुस्त्वाम्  
-आहुस्त्वाम् ऋषयस्सर्वे  
-ऋषयस्सर्वे  
-ऋषयस्सर्वे देवर्षि  
-देवर्षि  
-देवर्षि: : : : नारदस्तथा  
-नारदस्तथा  
-नारदस्तथा । असितो  
-असितो  
-असितो देवलो  
-देवलो  
-देवलो व्य  
-ासव्य  
-ास: : : : स्वयंस्  
-वयंस्  
-वयं चैव  
-चैव  
-चैव ब्रवीषिब्र  
-वीषिब्र  
-वीषि मेमेमेमे ॥  
-(गी  
-गी  
-गी. 10  
-
-. 10 . 10-12, 13)
-
-12, 13)
-
-12, 13) इति  
-इति  
-इति । And  
-
-And And, not that this Arjuna does not know this son of Vasudeva who is , not that this Arjuna does not know this son of Vasudeva who is Page 7 of 105 [[P8]] teaching him as
-
-teaching him as सर्वेश्वर  
-सर्वेश्वर  
-सर्वेश्वर – Lord of all. Because he himself is going to tell ‘O Krishna, you are  
-
-Lord of all. Because he himself is going to tell ‘O Krishna, you are
-
-परब्रह्म  
-परब्रह्म, you are  
-
-, you are
-
-, you are परन्धाम  
-परन्धाम  
-परन्धाम, you are  
-
-, you are
-
-, you are परमपवित्र  
-परमपवित्र  
-परमपवित्र. All sages, even  
-
-. All sages, even
-
-. All sages, even देवर्षि  
-देवर्षि  
-देवर्षि नारद  
-नारद  
-नारद, and  
-
-, and
-
-, and असित  
-असित  
-असित, , , , देवल  
-देवल  
-देवल, , , , व्य  
-ाव्याव्याव्यास and  
-
-and others also say that you are eternal
-
-others also say that you are eternal पुरुष  
-पुरुष  
-पुरुष, divine, you are  
-
-, divine, you are
-
-, divine, you are आदिदेव  
-आदिदेव  
-आदिदेव, you are without birth,  
-
-, you are without birth,
-
-, you are without birth, विभु  
-विभु  
-विभु – you  
-
-you are omnipresent and you are also telling me the same thing’ (
-
-are omnipresent and you are also telling me the same thing’ (गी  
-गी  
-गी.10  
-
-.10 .10-12 12 12-13).
-
-13).
-
-युधिष्ठिर  
-युधिष्ठिर राजसूयादिषु  
-राजसूयादिषु  
-राजसूयादिषु भीष्मादिभ्यश्च  
-भीष्मादिभ्यश्च  
-असकृत्  
-असकृत्  
-असकृत् श्रुतम्  
-श्रुतम्  
-श्रुतम्, ‘  
-
-, ‘, ‘
-
-, ‘कृष्ण  
-कृष्ण  
-कृष्ण एव  
-एव  
-एव हि  
-हि  
-हि लोकाना  
-लोकाना  
-लोकानाम्म्म्म् उत्तप्त्तिरपि  
-उत्तप्त्तिरपि  
-उत्तप्त्तिरपि चाप्यय  
-चाप्यय  
-चाप्यय: : : : । कृष्णस्य  
-कृष्णस्य  
-कृष्णस्य हि  
-हि  
-हि कृते  
-कृते  
-भूतम्  
-भूतम् इदं  
-इदं  
-इदं विश्वं  
-विश्वं  
-विश्वं चराचरम्  
-चराचरम्  
-चराचरम् ॥‘ (  
-
-‘ (
-
-‘ (भा  
-भा  
-भा.सभा  
-सभा  
-सभा. 38  
-
-. 38 . 38-26)
-
-26)
-
-26) इत्येवमादिषु  
-इत्येवमादिषु  
-इत्येवमादिषु । कृष्णस्य  
-कृष्णस्य  
-कृष्णस्य हि  
-हि  
-हि कृते  
-कृते  
-कृते इति  
-इति  
-इति कृष्णस्य  
-कृष्णस्य  
-कृष्णस्य शेषभूतमिदं  
-शेषभूतमिदं  
-शेषभूतमिदं कृत्स्नं  
-कृत्स्नं  
-जगदित्यर्थ  
-जगदित्यर्थ: : : : - During the Rajasuya yaaga performed by Yudhishthira and other instances, it was  
-
-During the Rajasuya yaaga performed by Yudhishthira and other instances, it was told several times by Bhishma and others as told several times by Bhishma and others as – ‘Krishna only is the cause of Creation and ‘Krishna only is the cause of Creation and Pralaya of this Universe. The entire moving and non Pralaya of this Universe. The entire moving and non-moving things are there only f moving things are there only f moving things are there only for His or His purpose’ and so on. The meaning of
-
-purpose’ and so on. The meaning of कृष्णस्य  
-कृष्णस्य  
-कृष्णस्य हि  
-हि  
-हि कृते  
-कृते  
-कृते means this entire world is subservient or  
-
-means this entire world is subservient or
-
-शेषभूत  
-शेषभूत to Krishna.  
-
-to Krishna.
-
-अत्रोच्यते  
-अत्रोच्यते – जानात्येवायं  
-जानात्येवायं  
-जानात्येवायं भगवन्तं  
-भगवन्तं  
-भगवन्तं वसुदेवसूनुं  
-वसुदेवसूनुं  
-वसुदेवसूनुं पार्थ  
-पार्थ  
-पार्थ: : : : । जानतोऽपि  
-जानतोऽपि  
-जानतोऽपि अजानत  
-अजानत  
-अजानत इव  
-इव  
-इव पृच्छतोऽयमाशय  
-पृच्छतोऽयमाशय  
-पृच्छतोऽयमाशय: : : : - This is how it is  
-
-This is how it is explained satisfactorily her explained satisfactorily here. Partha or Arjuna definitely knows that the son of Vasudeva is e. Partha or Arjuna definitely knows that the son of Vasudeva is Bhagavan only. Inspite of knowing thus, the purpose of raising this question as though he does not know is this:
-
-- निखिलहेयप्रत्यनीककल्याणैकतानस्य  
-निखिलहेयप्रत्यनीककल्याणैकतानस्य  
-निखिलहेयप्रत्यनीककल्याणैकतानस्य सर्वेश्वरस्य  
-सर्वेश्वरस्य  
-सर्वेश्वरस्य सर्वज्ञस्य  
-सर्वज्ञस्य  
-सर्वज्ञस्य सत्यसङ्कल्पस्य  
-सत्यसङ्कल्पस्य  
-सत्यसङ्कल्पस्य अवाप्त  
-अवाप्त  
-अवाप्तसमस्तकामस्य  
-समस्तकामस्य  
-समस्तकामस्य कर्मपरवश  
-कर्मपरवश  
-कर्मपरवश-  
-देवमनुष्यादि  
-देवमनुष्यादि-सजातीयं  
-सजातीयं  
-सजातीयं जन्म  
-जन्म  
-जन्म किम्  
-किम्  
-किम् इन्द्रजालादिवत्  
-इन्द्रजालादिवत्  
-इन्द्रजालादिवत् मिथ्या  
-मिथ्या  
-मिथ्या?  
-
-?
-
-? उत  
-उत  
-उत सत्यम्  
-सत्यम्  
-सत्यम्?  
-
-?
-
-? सत्यत्वे  
-सत्यत्वे  
-सत्यत्वे च कथं  
-कथं  
-कथं जन्मप्रकार  
-जन्मप्रकार  
-जन्मप्रकार:?  
-
-:?
-
-:? किमात्मकोऽयं  
-किमात्मकोऽयं  
-देह  
-देह:?  
-
-:?
-
-:? कश्चकश्चकश्चकश्च  
-जन्महेतु  
-जन्महेतु:?  
-
-:?
-
-:? कदा  
-कदा  
-कदा च जन्म  
-जन्म  
-जन्म?  
-
-?
-
-? किमर्थं  
-किमर्थं  
-किमर्थं च जन्मेति  
-जन्मेति  
-जन्मेति परिहारप्रकारेण  
-परिहारप्रकारेण  
-परिहारप्रकारेण प्रश्नार्थो  
-प्रश्नार्थो  
-प्रश्नार्थो विज्ञायते  
-विज्ञायते  
-विज्ञायते – Lord Krishna, whose  
-
-Lord Krishna, whose nature is characterized by
-
-nature is characterized by उभयलिङ्ग  
-उभयलिङ्ग  
-उभयलिङ्ग – that is being opposed to anything defiling and an abode  
-
-that is being opposed to anything defiling and an abode to only innumerable auspicious qualities, who is
-
-to only innumerable auspicious qualities, who is सर्वेश्वर  
-सर्वेश्वर  
-सर्वेश्वर – overlord of all,  
-
-overlord of all,
-
-overlord of all, सर्वज्ञ  
-सर्वज्ञ  
-सर्वज्ञ all  
-
-all all-knowing, knowing,
-
-सत्यसङ्कल्प  
-सत्यसङ्कल्प – whose willing always becom  
-
-whose willing always becom whose willing always becomes true, who gets any desire fulfilled by mere willing or es true, who gets any desire fulfilled by mere willing or who has already got everything desirable, for such a Lord, Krishna, this birth which seems to be belonging to the same class such as
-
-belonging to the same class such as देव  
-देव  
-देव, , , , मनुष्य  
-मनुष्य  
-मनुष्य etc which are all under the control of Karma, is  
-
-etc which are all under the control of Karma, is this this birth false just as magic or illusion? Or is it True? If true, what is the nature of His birth? birth false just as magic or illusion? Or is it True? If true, what is the nature of His birth? With what is this body ensouled? Who is the cause of this birth? When does this birth happen? For what purpose is this birth and so on.
-
-For what purpose is this birth and so on. – in order to get clari in order to get clari in order to get clarity for all these doubts, Arjuna is ty for all these doubts, Arjuna is asking this question can be understood.
-
-Page 8 of 105
-
-[[P9]] कालसंख्यया अवरम् – The meaning of words पर and अवर is explained thus. It does not indicate the  
-difference in the nature of the classes देव, मनुष्य etc. because there cannot be an objection to  
-such उपदेश. Krishna is known as the Lord of Lords देवानामपि देव:. The word जन्म denotes birth and  
-does not indicate the जाति or class directly. The word आदौ in mula sloka also indicates the  
-difference in time. Other slokas such as बहूनि मे व्य  
-तीतानि, यदा यदा हि, युगेयुगे etc indicate the  
-
-difference in time of the nature of being earlier or later. Keeping all these in mind, Bhashya is
-
-कालसंख्यया अवरम्.  
-अस्मज्जन्मसमकालं – The reason for Arjuna to say अवरं भवतो जन्म is because Krishna is present  
-
-during his time.
-
-हि भवतो जन्म । विवस्वतश्च  
-जन्मकालसंख्यया परम् – अष्टाविशति-चतुर्युग-संख्यया संख्यातम् । त्वमेवादौ प्रोक्तवानिति  
-कथमेतत् असंभावनीयं यथार्थं जानीयाम्? – The question in Mula sloka, कथमेतत् विजानीयाम् is commented  
-as असम्भावनीयं. विजानीयाम् – The meaning of उपसर्ग वि is given as यथार्थम् जानीयाम्?  
-ननु – Bhashyakarar makes the doubts of Arjuna as Purvapaksha to explain. His doubt about  
-
-difference in time of births – it can be due to absence of other births, or not remembering what was experienced in another birth, or the listener does not know about it – all these cannot be possible in case of Krishna, so this purva paksha has arisen.
-
-जन्मान्तरेणापि वक्तुं शक्यम्, जन्मान्तरस्य महतां स्मृतिश्च  
-युज्यते इति नात्र कश्चि  
-द्विरोध: - Teaching to those who  
-
-were present in some other birth which happened long back is possible – there is no contradiction there. And, not just for Krishna, but for other great people also, it is possible to
-
-have remembrance of class and experiences of earlier births. Manu says जाति स्मरति पौर्विकीम् (4-  
-
-148). So it is possible and there is no objection for that. This is like in case of a child just born, it remembers based on previous experience that driking mother’s milk will quench the thirst. For
-
-great people and others it is called स्मृति remembrance of previous experience while for Ishvara  
-it is direct perception, साक्षात्कार and the usage of word स्मृति is only औपचारिक. कश्चि  
-त् विरोध: means  
-
-there is no contradiction either of the form of being at a much earlier time or because of there being no cause.
-
-Page 9 of 105
-
-[[P10]] न चासौ – The word असौ indicates that Arjuna is very learned and has done lot of service to old  
-
-and elderly people etc.
-
-वक्तारमेनं वसुदेवतनयं सर्वेश्वरं न जानाति – Even though Krishna has hidden his परत्व through मनुष्य जन्म  
-and मानुष व्य  
-ापार – he is doing everything just as any other person and his ईश्वर भाव – real nature  
-
-of being the Lord of everything - is completely hidden, even then Arjuna knows this real nature
-
-of Krishna who is characterized by अतिमानुषचेष्टितs such as गोवर्धनोद्धरण and others. HE is सर्वेश्वर –  
-HE is Ishvara to even Vivasvan and others. Even during अवतारदशा he had चतुर्भुज and other  
-
-extraordinary characteristics. So looking at the words of Arjuna and also because he has been taught by great sages, one can know that he is a knowledgeable person. In several instances
-
-he has been taught by many who are dearest to him in many ways as it is told – बहुभ्य: श्रोतव्यं  
-बहुधा श्रोतव्य  
-म्.  
-
-For this, Bhashyakarar quotes -
-
-य एवं वक्ष्यति, ‘परं ब्रह्म परं धाम पवित्रं परमं भवान् । पुरुषं शाश्वतं दिव्य  
-म् आदिदेवमजं विभुम् ॥ आहुस्त्वाम् ऋषयस्सर्वे  
-देवर्षि: नारदस्तथा । असितो देवलो व्य  
-ास: स्वयं चैव ब्रवीषि मे ॥ (गी. 10-12, 13) इति ।  
-युधिष्ठिर राजसूयादिषु भीष्मादिभ्यश्च  
-असकृत् श्रुतम्, ‘कृष्ण एव हि लोकानाम् उत्तप्त्तिरपि चाप्यय: । कृष्णस्य हि कृते  
-भूतम् इदं विश्वं चराचरम् ॥‘ (भा.सभा. 38-26) इत्येवमादिषु । कृष्णस्य हि कृते इति कृष्णस्य शेषभूतमिदं कृत्स्नं  
-जगदित्यर्थ: । - From the words of Bhishma and others declaring that Krishna is the cause of  
-creation, sustenance and destruction of this world. Not चतुर्मुखब्रह्म or रुद्र or प्रधान (matter). Or, कृष्ण  
-एव हि may also be taken to mean – one, who is known as Krishna by लौकिकपुरुषाs or people of  
-world, is none other than Sarveshvara. The word हि indicates HIS प्रसिद्धि that HE is well known  
-as also told in एको ह वै नारायण आसीत् (महोपनिषत्). The word अपि च includes स्थितिहेतुत्व and others  
-which are well known and so not expressely told. Thus the सर्वकारणत्व and other are told as  
-already established by यतो वा इमानि भूतानि जायन्ते etc. which is the definition of Brahman. That is  
-whay Arjuna says परं ब्रह्म and so on.  
-The word हि in कृष्णस्य हि कृते – indicates the प्रसिद्धि known from pramanas such as पति विश्वस्य  
-(महा.10-1), करणाधिपाधिप: (श्वे. 6-9). That is why Bhashya is कृष्णस्य शेषभूतमिदं कृत्स्नं जगदित्यर्थ:. This  
-
-Page 10 of 105
-
-[[P11]] also indicates that it is स्वाभाविक as per pramana दासभूता: स्वतस्सर्वे आत्मान: परमात्मन: । अतोऽहमपि ते  
-दास इति मत्वा नमाम्यहम् (मन्त्रराजपदस्तोत्र).  
-The words कृष्णस्य कृते भूतम् indicates all are having their existence for the purpose of Krishna  
-only. The word इदम् is as per जन्माद्यस्  
-य यत: (ब्र.सू.1-1-2), इमानि भूतानि (तै.उ) and includes entire  
-चेतनाचेतनसमुदाय. So because everything is created by HIM, everything is for HIS purpose is also  
-told as seen in Stotra Ratna – कस्योदरे and others.  
-कस्योदरे हरविरिञ्चमुख: प्रपञ्च: को रक्षतीममजनिष्ट च कस्य नाभे: ।  
-क्रान्त्वा निगीर्य पुनरुद्गिरति त्वदन्य: क: केन वैष परवानिति शक्यशङ्क: ॥ स्तो. 14 ॥  
-
-Here a purvapaksha arises - having known all these, why should Arjuna to get such a doubt? That is answered thus:
-
-अत्रोच्यते – जानात्येवायं भगवन्तं वसुदेवसूनुं पार्थ: । - The purvapaksha is accepted that Arjuna is indeed  
-knowledgeable and knows that Krishna, who is the son of Vasudeva, is साक्षात् भगवान्. The  
-अवधारण एव indicates there is no dispute in this aspect. The word अयम् indicates what was told  
-earlier in respect of Arjuna that he is knowledgeable one. The words वसुदेवसूनु and पार्थ indicate  
-
-the relation in this world between Arjuna and Krishna and just like for others the fact of Krishna
-
-being the Ishvara is hidden, Arjuna knows Krishna as Sarveshvara because of his सुकृत and also  
-from आचार्योपदेश.  
-जानतोऽपि अजानत इव पृच्छतोऽयमाशय: - Then there should be no doubt? Bhashya says even though  
-
-he knows, he is asking this doubt as though he does not know. Meaning, he wants to know some other specific aspects related to this. And he is asking question with great respect and
-
-विनय.  
-
-A doubt arises that the birth and other things of Bhagavan can be Mithyaa-false. So His
-
-attributes are examined to clear this doubt. The words ending in षष्ठि vibhakti are all explaining  
-HIS essential nature स्वरूप.  
-
-Page 11 of 105
-
-[[P12]] निखिलहेयप्रत्यनीककल्याणैकतानस्य – HIS essential nature is opposed to anything defiling. Because of  
-
-that only HE is capable of removing others’ defects too. When HE is able to remove the defects such as birth, old age etc. of others, how can HE himself get such defects? For one who is self-
-
-content with HIS essential nature itself which is of the nature of आनन्द, what is there to be  
-
-attained by births etc?
-
-सर्वेश्वरस्य – HE is सर्वेश्वर. If HE had someone else as controller, births and other things might have  
-
-existed but it is not so. HE is the overlord of everything and everyone.
-
-सर्वज्ञस्य – One who does not know one’s own हित and अहित – i.e. what is of utmost good and  
-
-what is not, might engage in getting into birth and other things by willing just as children go and touch fire and get burnt. But HE is not so. HE is all knowing and knows everyone’s hita-ahita also.
-
-सत्यसङ्कल्पस्य – HE can protect the entire Universe by HIS mere willing or सङ्कल्प. For that HE  
-
-need not incarnate HIMSELF. Even if one knows what is good and what is not, it is possible to
-
-get into slush thinking it is hard ground. But for Lord, who is सत्यसङ्कल्प, it is not possible.  
-अवाप्तसमस्तकामस्य – As Krishna Himself says, नानवाप्तमवाप्तव्य  
-म् – there is nothing that he needs to  
-achieve or attain for which HE might need to be born as HE is अवाप्तसमस्तकाम.  
-This can also be established by अनुमान as follows: ईश्वरो न वस्तुतो जन्मादिमान्, अकर्मवश्यत्वात्,  
-मुक्तात्मवत्. Ishvara is not having births etc in reality because He is अकर्मवश्य (हेतु), just like the  
-liberated ones (दृष्टन्त). Similarly a व्य  
-तिरेकानुमान can also be framed: यो जन्मादिमान् स कर्मवश्य:, यथा  
-संसारी. One who is having births etc is bound by karma, just as one who is in this cycle of births.  
-
-Because HE does not have another Ishvara who will put him into this cycle of births based on
-
-karma. In all these, the general व्य  
-ाप्ति is यो यत्कारणरहित: न स तत्कार्यवान्, यथा संप्रतिपन्न:. Because he  
-
-does not have Karma which is the cause of births, he does not have births which are the effect
-
-of Karma. This is the general व्य  
-ाप्ति or relation we may say.  
-Swamy Deshika examines the various अनुमानs here. For one who is सर्वेश्वर etc. there is no दृष्टान्त  
-itself. Here केवलव्य  
-तिरेकि अनुमान is also not proper because it is rejected in our siddhanta by  
-
-Page 12 of 105 [[P13]] Yamnunacharya and others. Also, if it is said that because he does not get bodies like us, then
-
-there will be सपक्ष such as घट etc which also do not have bodies like us. So reasons such as  
-देहपरिग्रहाद्यभावे संकुचितज्ञानशून्यत्वात्, प्रतिहतसङ्कल्परहितत्वात्, अपूर्णकामत्वरहितत्वात् etc which distinguish  
-Ishvara from everything else such as घट, मुक्तात्मा etc. are to be applied. Or, making Muktas who  
-have attained परमसाम्यापत्ति with Bhagavan as दृष्टान्त, हेतुs can be given as सर्वज्ञात्वात्,  
-सत्यसङ्कल्पत्वात्, अवाप्तसमस्तकामत्वात् etc. So if one has जन्म etc then just like other sentients  
-कर्मवश्यत्व, अनीश्वरत्व, असर्वज्ञ्त्व, असत्यसङ्कल्पत्व, अपूर्णकामत्व and others would ensue. So the aspects  
-of सर्वेश्वरत्व and others are the reasons for HIS उभयलिङ्गत्व told here as निखिलहेयप्रत्यनीकत्व etc.  
-
-which is established in this part of the Bhashya.
-
-कर्मपरवश-देवमनुष्यादि-सजातीयं जन्म किम् इन्द्रजालादिवत् मिथ्या? – These are opposed to what was just  
-told about Ishvara and these are normally known in respect of those born. देव, मनुष्य etc are all  
-कर्मपरवशs. Being सजातीय to them means appearing to be like them or having a form. Because  
-the form is taken by Ishvara, is it इन्द्रजाल which is creating confusion or भ्रमे in others by one’s  
-own will. आदि includes, imitating different characters like actors.  
-उत सत्यम्? सत्यत्वे च कथं जन्मप्रकार:? किमात्मकोऽयं देह:? – The जन्मप्रकार etc are raised only in case of  
-सत्यत्व because if it is मित्यात्व there is no need to talk about prakara etc. किमात्मक: means is it by  
-giving up the characteristics of परमेश्वर or in some other way? Is HE त्रिगुणात्मक or अप्राकृत – is his  
-FORM made of matter or शुद्धसत्व?  
-अयं देह: - means this Krishna who seems like having a form made of five elements just like us  
-and looks like it grows etc. so the usage देह: - दिह उपचये is the dhatu.  
-कश्च  
-जन्महेतु:? – Is it by HIS mere सङ्कल्प or even for Ishvara through पुण्य and पाप which HE has  
-
-taken by HIS own will?
-
-कदा च जन्म? – Is it when the Punya and Paapa start giving fruits or when Dharma has reached a  
-
-low?
-
-Page 13 of 105
-
-[[P14]] किमर्थं च जन्मेति परिहारप्रकारेण प्रश्नार्थो विज्ञायते – Is it for the purpose of experiencing सुख and दु:ख or  
-for the purposes of साधुपरित्राण etc? In order to clarify all these doubts which may arise and not  
-for mere removal of contradiction in अवरं भवतो जन्म.  
-
-These are the doubts that are clearly stated in the commentary and it is not about anything else. This can be understood by Krishna’s answer. The questions have to be understood from Krishna’s answer. If Krishna is not answering Arjuna’s doubts, it may mean that Krishna does not understand what Arjuna is asking which is not reasonable. So, Arjuna’s doubts here have to be inline with Krishna’s answers and that is what is clearly told in the Bhashya. Whatever krishna’s replies, questions have to be limited to those aspects only. Here Krishna answers in
-
-four shlokas जन्मसत्यत्व, जन्मप्रकार, देहयाथात्म्य and हेतुकालप्रयोजनs for जन्म in order. So Arjuna’s  
-
-questions have to be understood as regarding these aspects only.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -30,6 +30,16 @@ Those who 'do not know the whole truth' are those persons who are trying for the
 "प्रकृतेर्" इत्य् अनेनान्वय एवोपपन्न  
 इत्य् अभिप्रायेणोक्तं -- **प्रकृतेर् गुणैर् यथावस्थितात्मनि सम्मूढा** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+प्रकृतेः गुणसंमूढाः Those who are confused about Atman by the qualities of Prakruti गुणकर्मसु सज्जन्ते get deeply attached to the karmas which are the effects of those qualities. कृत्स्नवित् One who has complete knowledge of the Self, तान् अकृत्स्नविदो मन्दान् न विचालयेत् should not distract them, who lack complete knowledge of the Self and hence are ignorant. Gist: People who are not clear about the qualities of Prakruti and are confused get deeply attached to the karmas which are the effects of those qualities. A knower of the Self should not distract or disturb those who lack complete knowledge of the Self and hence are ignorant from what they are doing.
+
+अकृत्स्नविदः तु आत्मदर्शनाय प्रवृत्ताः - In this sloka प्रकृतेः गुणसंमूढाः - the attachment that is told is not with karmas which are barred (निषिद्ध) because it is told न विचालयेत् – should not be disturbed or distracted. So the means applicable to some पुरुषार्थ only has to be told. Here what is intended is आत्मदर्शन – attaining the vision of the Self. So the attachment is in some means to attain what one who is not fully knowledgeable about Self is eligible for. That is how it is to be interpreted. Here what is told is for one who is aspiring for vision of the Self without having proper knowledge of the Self.
+
+प्रकृतिसंसृष्टतया प्रकृतेः गुणैः यथावस्थितात्मनि संमूढाः – In sloka 27 also the meaning of अहङ्कारविमूढात्मा was commented as confusion in respect of Atman – Self. So here also गुणैः संमूढाः is the समास for गुणसंमूढाः. The anvaya for गुण शब्द is with प्रकृतेः - so Bhashya is प्रकृतेः गुणैः यथावस्थितात्मनि संमूढाः. गुणकर्मसु क्रियासु एव सज्जन्ते – The word गुणकर्मसु is to be related to Karmayoga and hence क्रियासु is Bhashya. The word एव stresses that it is mainly involved in actions. न तद्विविक्तात्मस्वरूपे – Not in the nature of the Self which is different from action. अतः ते ज्ञानयोगाय न प्रभवन्ति – For that reason only they are not capable of engaging in Jnanayoga. इति कर्मयोगे एव तेषाम् अधिकारः । एवंभूतान् मन्दान् – Because they are by themselves ignorant, they follow those who are knowledgeable. The मन्दत्व or ignorance that is told here is that they are incapable of deciding आचार (practice) by themselves. Or it can be that they can easily be distracted or they are not courageous enough and so are lowly.
+
+</details>
 </details>
 
 **गुण-कर्मसु** क्रियास्व् एव **सज्जन्ते**  
@@ -149,6 +159,12 @@ The superiority of this Karma Yoga over Jnana Yoga even for those who are alifie
 ज्ञान-योगाधिकारिणः कर्म-योगे स्थितिर् निकृष्टाधिकार-परिग्रहः स्याद्  
 इत्याशङ्क्याह -- **ज्ञान-योगाधिकारिणो ऽपी**ति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+What is told as न विचालयेत् is included in ‘जोषयेत् सर्वकर्माणि विदान्युक्तः समाचरन्’ told earlier. ज्ञानयोगाधिकारिणः अपि ज्ञानयोगाद् अस्य एव ज्यायस्त्वं पूर्वम् एव उक्तम् – A doubt arises here - If one who is capable of Jnanayoga decides to adopt Karmayoga, does it mean that he is adopting something lowly than what he is capable of? Answer is it is not so - that even for such a person, the superiority of Karmayoga is already told earlier.
+
+</details>
 </details>
 
 अतो व्यपदेश्यो  
@@ -166,6 +182,14 @@ Therefore one who is a respected person of note should follow this Karma Yoga al
 स्व-कार्य-मात्र-समीक्षया ऽपि कर्तव्यं,  
 किम् उत परार्थ-समुच्चिते स्वार्थत्वे  
 इत्य् अभिप्रायेणाह -- **अत** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अतो व्य पदेश्यो लोकसंग्रहाय एतमेव कुर्यात् – Even if someone looks at what is the duty it would be
+
+Karmayoga only. That being so, even for the same of others (lokasangraha), only Karmayoga should be adopted.
+
 </details>
 </details>
 
@@ -186,6 +210,18 @@ The method of performing actions after attributing agency to the Gunas by discer
 वक्ष्यमाण-श्लोक-प्रकारेण तु सर्वेश्वरे सर्व-कर्म-सन्न्यासः कार्यः,  
 मध्ये गुणेषु कर्तृत्वानुसन्धान-कथनं तावता ऽपि देहात्म-विवेकादिकं सिद्ध्यतीत्य् अभिप्रायेणेति भावः।  
 **आरोप्य** -- अनुसन्धायेत्य् अर्थः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+प्रकृतिविविक्तात्मस्वभावनिरूपणेन गुणेषु कर्तृत्वम् आरोप्य कर्मानुष्ठानप्रकार उक्तः - This is like preamble for next sloka where it is going to be told that everything is to be offered to Supreme Lord. Before that teaching about attributing the doership to the Gunas of prakruti is for the purpose that even that would help in knowing the distinction between body and Self (देहात्मविवेक) etc. गुणेषु कर्तृत्वानुसन्धानं च इदम् - 'आत्मनो न स्वरूपप्रयुक्तम् इदम् कर्तृत्वम्, अपि तु गुणसम्पर्ककृतम्' इति प्राप्ताप्राप्तविवेकेन गुणकृतम् - इति अनुसन्धानम् – What is the meaning of attributing the doership to qualities (gunas) of Prakruti? Can an inert thing such as quality have ज्ञान, चिकीर्षा, प्रयत्न which are needed for doership? If one has to do anything, knowledge about it is needed – ज्ञान. Then one should have the interest or intent to act – कर्तुम् इच्छा चिकीर्षा. If there is not interest, one will not act. Then one should put efforts – one should act – प्रयत्न. All these are not possible in inert matter. So what is meant by गुणेषु कर्तृत्वम् आरोप्य is explained here. Though the Self only is having ज्ञान, चिकीर्षा, प्रवृत्ति – that is knowing, getting interst in doing and acting, it is not in the essential nature of the Self but all these are happening because of the association with Prakruti and the qualities of Prakruti make one do all these various acts. So युक्तायुक्तनिश्चय is to be made with अन्वय and व्य तिरेक.
+
+When prakruti is present (प्राप्त), one does all these acts. When the prakruti is absent (अप्राप्त), these are not there. In liberated state, one does not do these acts. So with the knowledge of these states (प्राप्ताप्राप्तविवेक) one should know that now one is associated with Prakruti and hence all these (इदम्) are being done due to that – that all these are done by he qualities of Prakruti –
+
+that is the gist.
+
+The अकर्तृत्व told here is not अकरण itself because actions are being done. So it means ‘thinking so’ – Bhashya is अनुसन्धानम्. Because the Atman or Individual Self has स्वाभाविक कर्तृत्व as told in कर्ता शास्त्रार्थवत्त्वात् (ब्र.सू. 2-3-33) – because shastra has meaning and is to be followed, the Self has doership. If he does not have doership at all, shastra would be futile. But in essential nature, Self does not have these kinds of acts which are influenced by the qualities such as satva, rajas etc of Prakruti. This is only due to association with Prakruti. That kind of thinking is to be adopted.
+
 </details>
 </details>
 
@@ -253,292 +289,6 @@ Reflect, that ātmā from its essential nature, cannot be actor, but action come
 It is next shown how works may be viewed by attributing authorship thereof--an attribution hitherto considered with reference to the guṇas,[^gov_3_29_3]—to Bhagavān, the Supreme Spirit, the all-Soul,—a consideration justified by the fact that all ātmas constitute His body, and are related to Him in the relation of the guided and the Guide.
 
 [^gov_3_29_3]: Vide : note 1, p: 67.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P73]] Sloka 29
-
-प्रकृतेर्गुणसम्मूढाः  
-प्रकृतेर्गुणसम्मूढाः सज्जन्ते  
-सज्जन्ते  
-सज्जन्ते गुणकर्मसु  
-गुणकर्मसु  
-गुणकर्मसु ।  
-तानकृत्स्नविदो  
-तानकृत्स्नविदो मन्दान्कृत्स्नविन्न  
-मन्दान्कृत्स्नविन्न  
-मन्दान्कृत्स्नविन्न विचालयेत्  
-विचालयेत्  
-विचालयेत् ॥ 29 ॥  
-॥ 29 ॥  
-प्रकृते: गुणसंमूढा: Those who are confused about Atman by the qualities of Prakruti गुणकर्मसु सज्जन्ते  
-get deeply attached to the karmas which are the effects of those qualities. कृत्स्नवित् One who has  
-complete knowledge of the Self, तान् अकृत्स्नविदो मन्दान् न विचालयेत् should not distract them, who  
-
-lack complete knowledge of the Self and hence are ignorant. Gist : People who are not clear about the qualities of Prakruti and are confused get deeply attached to the karmas which are the effects of those qualities. A knower of the Self should not distract or disturb those who lack complete knowledge of the Self and hence are ignorant from what they are doing.
-
-Page 73 of 110
-
-[[P74]] अकृत्स्नविदः  
-अकृत्स्नविदः तुतुतुतु आत्मदर्शनाय  
-आत्मदर्शनाय  
-आत्मदर्शनाय प्रवृत्ताः  
-प्रवृत्ताः  
-प्रवृत्ताः प्रकृतिसंसृष्टतया  
-प्रकृतिसंसृष्टतया  
-प्रकृतिसंसृष्टतया प्रकृतेः  
-प्रकृतेः  
-प्रकृतेः गुणैः  
-गुणैः  
-गुणैः यथावस्थितात्मनि  
-यथावस्थितात्मनि  
-यथावस्थितात्मनि संमूढाः  
-संमूढाः  
-संमूढाः गुणकर्मसु  
-गुणकर्मसु  
-गुणकर्मसु क्रियासु  
-क्रियासु  
-क्रियासु एव  
-एव  
-सज्जन्ते  
-सज्जन्ते, , , , न तद्विविक्तात्मस्वरूपे  
-तद्विविक्तात्मस्वरूपे  
-तद्विविक्तात्मस्वरूपे; ; ; ; अतः  
-अतः  
-अतः तेतेतेते ज्ञानयोगाय  
-ज्ञानयोगाय  
-ज्ञानयोगाय न प्रभवन्ति  
-प्रभवन्ति  
-प्रभवन्ति, , , , इति  
-इति  
-इति कर्मयोगे  
-कर्मयोगे  
-कर्मयोगे एव  
-एव  
-एव तेषाम्  
-तेषाम्  
-तेषाम् अधिकारः  
-अधिकारः  
-अधिकारः । एवंभूतान्  
-एवंभूतान्  
-एवंभूतान् तान्  
-तान्  
-मन्दान्  
-मन्दान् अकृत्स्नविदः  
-अकृत्स्नविदः  
-अकृत्स्नविदः कृत्स्नवित्  
-कृत्स्नवित्  
-कृत्स्नवित् स्वयंस्  
-वयंस्  
-वयं ज्ञानयोगावस्थानेन  
-ज्ञानयोगावस्थानेन  
-ज्ञानयोगावस्थानेन न विचालयेत्  
-विचालयेत्  
-विचालयेत् । तेतेतेते किल  
-किल  
-किल मन्दाः  
-मन्दाः  
-मन्दाः श्रेष्ठजनाचारानुवर्तिनः  
-श्रेष्ठजनाचारानुवर्तिनः  
-श्रेष्ठजनाचारानुवर्तिनः कर्मयोगाद्  
-कर्मयोगाद्  
-उत्थितम्  
-उत्थितम् एनं  
-एनं  
-एनं दृष्ट्वा  
-दृष्ट्वा  
-दृष्ट्वा कर्मयोगात्  
-कर्मयोगात्  
-कर्मयोगात् प्रचलितमनसो  
-प्रचलितमनसो  
-प्रचलितमनसो भवेयुः  
-भवेयुः  
-भवेयुः । अतः  
-अतः  
-अतः श्रेष्ठः  
-श्रेष्ठः  
-श्रेष्ठः स्वयम्स्  
-वयम्स्  
-वयम् अपि  
-अपि  
-अपि कर्मयोगे  
-कर्मयोगे  
-कर्मयोगे तिष्ठन्  
-तिष्ठन्  
-तिष्ठन् आत्मयाथात्म्यज्ञानेन  
-आत्मयाथात्म्यज्ञानेन  
-आत्मनः  
-आत्मनः अकर्तृत्वम्  
-अकर्तृत्वम्  
-अकर्तृत्वम् अनुसन्दधानः  
-अनुसन्दधानः  
-अनुसन्दधानः 'कर्मयोग  
-कर्मयोग  
-कर्मयोग एव  
-एव  
-एव आत्मावलोकने  
-आत्मावलोकने  
-आत्मावलोकने निरपेक्षसाधनम्  
-निरपेक्षसाधनम्  
-निरपेक्षसाधनम्' ' ' ' इति  
-इति  
-इति दर्शयित्वा  
-दर्शयित्वा  
-दर्शयित्वा तान्  
-तान्  
-तान् अकृत्स्नविदो  
-अकृत्स्नविदो  
-अकृत्स्नविदो मन्दान्  
-मन्दान्  
-जोषयेद्  
-जोषयेद् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः ।ज्ञानयोगाधिकारिणः  
-।ज्ञानयोगाधिकारिणः  
-।ज्ञानयोगाधिकारिणः अपि  
-अपि  
-अपि ज्ञानयोगाद्  
-ज्ञानयोगाद्  
-ज्ञानयोगाद् अस्य  
-अस्य  
-अस्य एव  
-एव  
-एव ज्यायस्त्वं  
-ज्यायस्त्वं  
-ज्यायस्त्वं पूर्वम्  
-पूर्वम्  
-पूर्वम् एव  
-एव  
-एव उक्तम्  
-उक्तम्  
-उक्तम् । अतो  
-अतो  
-अतो व्य  
-पदेश्योव्य  
-पदेश्यो  
-लोकसंग्र  
-लोकसंग्रहाय  
-हाय  
-हाय एतमेव  
-एतमेव  
-एतमेव कुर्यात्  
-कुर्यात्  
-कुर्यात् । प्रकृतिविविक्तात्मस्वभावनिरूपणेन  
-प्रकृतिविविक्तात्मस्वभावनिरूपणेन  
-प्रकृतिविविक्तात्मस्वभावनिरूपणेन गुणेषु  
-गुणेषु  
-गुणेषु कर्तृत्वम्  
-कर्तृत्वम्  
-कर्तृत्वम् आरोप्य  
-आरोप्य  
-आरोप्य कर्मानुष्ठानप्रकार  
-कर्मानुष्ठानप्रकार  
-कर्मानुष्ठानप्रकार उक्तः  
-उक्तः  
-उक्तः । गुणेषु  
-गुणेषु  
-कर्तृत्वानुसन्धानं  
-कर्तृत्वानुसन्धानं च इदम्  
-इदम्  
-इदम् - 'आत्मनो  
-आत्मनो  
-आत्मनो न स्वरूपप्रयुक्तम्स्  
-वरूपप्रयुक्तम्स्  
-वरूपप्रयुक्तम् इदम्  
-इदम्  
-इदम् कर्तृत्वम्  
-कर्तृत्वम्  
-कर्तृत्वम्, , , , अपि  
-अपि  
-अपि तुतुतुतु गुणस  
-गुणस  
-गुणसम्पर्क  
-म्पर्क  
-म्पर्ककृतम्  
-कृतम्  
-कृतम्' ' ' ' इति  
-इति  
-इति प्राप्ताप्राप्तविवेकेन  
-प्राप्ताप्राप्तविवेकेन  
-गुणकृतम्  
-गुणकृतम् - इति  
-इति  
-इति अनु  
-अनु  
-अनुसन्धानम्  
-सन्धानम्  
-सन्धानम् ।  
-अकृत्स्नविदः तु आत्मदर्शनाय प्रवृत्ताः - In this sloka प्रकृते: गुणसंमूढा: - the attachment that is told is not with  
-karmas which are barred (निषिद्ध) because it is told न विचालयेत् – should not be disturbed or  
-distracted. So the means applicable to some पुरुषार्थ only has to be told. Here what is intended is  
-आत्मदर्शन – attaining the vision of the Self. So the attachment is in some means to attain what  
-
-one who is not fully knowledgeable about Self is eligible for. That is how it is to be interpreted. Here what is told is for one who is aspiring for vision of the Self without having proper knowledge of the Self.
-
-प्रकृतिसंसृष्टतया प्रकृतेः गुणैः यथावस्थितात्मनि संमूढाः – In sloka 27 also the meaning of अहङ्कारविमूढात्मा  
-was commented as confusion in respect of Atman – Self. So here also गुणै: संमूढा: is the समास for  
-गुणसंमूढा:. The anvaya for गुण शब्द is with प्रकृते: - so Bhashya is प्रकृतेः गुणैः यथावस्थितात्मनि संमूढाः.  
-गुणकर्मसु क्रियासु एव सज्जन्ते – The word गुणकर्मसु is to be related to Karmayoga and hence क्रियासु is  
-Bhashya. The word एव stresses that it is mainly involved in actions.  
-न तद्विविक्तात्मस्वरूपे – Not in the nature of the Self which is different from action.  
-अतः ते ज्ञानयोगाय न प्रभवन्ति – For that reason only they are not capable of engaging in Jnanayoga.  
-इति कर्मयोगे एव तेषाम् अधिकारः । एवंभूतान् तान् मन्दान् – Because they are by themselves ignorant,  
-they follow those who are knowledgeable. The मन्दत्व or ignorance that is told here is that they  
-are incapable of deciding आचार (practice) by themselves. Or it can be that they can easily be  
-
-distracted or they are not courageous enough and so are lowly. Page 74 of 110
-
-[[P75]] अकृत्स्नविदः कृत्स्नवित् स्वयं ज्ञानयोगावस्थानेन न विचालयेत् । ते किल मन्दाः श्रेष्ठजनाचारानुवर्तिनः कर्मयोगाद् उत्थितम्  
-एनं दृष्ट्वा कर्मयोगात् प्रचलितमनसो भवेयुः । अतः श्रेष्ठः स्वयम् अपि कर्मयोगे तिष्ठन् आत्मयाथात्म्यज्ञानेन आत्मनः  
-अकर्तृत्वम् अनुसन्दधानः 'कर्मयोग एव आत्मावलोकने निरपेक्षसाधनम्' इति दर्शयित्वा तान् अकृत्स्नविदो मन्दान् जोषयेद्  
-इत्यर्थः – What is told as न विचालयेत् is included in ‘जोषयेत् सर्वकर्माणि विदान्युक्त: समाचरन्’ told earlier.  
-ज्ञानयोगाधिकारिणः अपि ज्ञानयोगाद् अस्य एव ज्यायस्त्वं पूर्वम् एव उक्तम् – A doubt arises here - If one who is  
-
-capable of Jnanayoga decides to adopt Karmayoga, does it mean that he is adopting something lowly than what he is capable of? Answer is it is not so - that even for such a person, the superiority of Karmayoga is already told earlier.
-
-अतो व्य  
-पदेश्यो लोकसंग्रहाय एतमेव कुर्यात् – Even if someone looks at what is the duty it would be  
-
-Karmayoga only. That being so, even for the same of others (lokasangraha), only Karmayoga should be adopted.
-
-प्रकृतिविविक्तात्मस्वभावनिरूपणेन गुणेषु कर्तृत्वम् आरोप्य कर्मानुष्ठानप्रकार उक्तः - This is like preamble for next  
-
-sloka where it is going to be told that everything is to be offered to Supreme Lord. Before that teaching about attributing the doership to the Gunas of prakruti is for the purpose that even that
-
-would help in knowing the distinction between body and Self (देहात्मविवेक) etc.  
-गुणेषु कर्तृत्वानुसन्धानं च इदम् - 'आत्मनो न स्वरूपप्रयुक्तम् इदम् कर्तृत्वम्, अपि तु गुणसम्पर्ककृतम्' इति  
-प्राप्ताप्राप्तविवेकेन गुणकृतम् - इति अनुसन्धानम् – What is the meaning of attributing the doership to  
-qualities (gunas) of Prakruti? Can an inert thing such as quality have ज्ञान, चिकीर्षा, प्रयत्न which are  
-needed for doership? If one has to do anything, knowledge about it is needed – ज्ञान. Then one  
-should have the interest or intent to act – कर्तुम् इच्छा चिकीर्षा. If there is not interest, one will not  
-act. Then one should put efforts – one should act – प्रयत्न. All these are not possible in inert  
-matter. So what is meant by गुणेषु कर्तृत्वम् आरोप्य is explained here. Though the Self only is having  
-ज्ञान, चिकीर्षा, प्रवृत्ति – that is knowing, getting interst in doing and acting, it is not in the essential  
-
-nature of the Self but all these are happening because of the association with Prakruti and the
-
-qualities of Prakruti make one do all these various acts. So युक्तायुक्तनिश्च  
-य is to be made with  
-अन्वय and व्य  
-तिरेक.  
-
-Page 75 of 110
-
-[[P76]] When prakruti is present (प्राप्त), one does all these acts. When the prakruti is absent (अप्राप्त),  
-
-these are not there. In liberated state, one does not do these acts. So with the knowledge of
-
-these states (प्राप्ताप्राप्तविवेक) one should know that now one is associated with Prakruti and hence  
-all these (इदम्) are being done due to that – that all these are done by he qualities of Prakruti –  
-
-that is the gist.
-
-The अकर्तृत्व told here is not अकरण itself because actions are being done. So it means ‘thinking  
-so’ – Bhashya is अनुसन्धानम्. Because the Atman or Individual Self has स्वाभाविक कर्तृत्व as told in  
-कर्ता शास्त्रार्थवत्त्वात् (ब्र.सू. 2-3-33) – because shastra has meaning and is to be followed, the Self  
-
-has doership. If he does not have doership at all, shastra would be futile. But in essential nature, Self does not have these kinds of acts which are influenced by the qualities such as satva, rajas etc of Prakruti. This is only due to association with Prakruti. That kind of thinking is to be adopted.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

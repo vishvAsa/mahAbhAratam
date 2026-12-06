@@ -23,6 +23,16 @@ title = "+रामानुजः"
 स्व-प्रकाशन-हेतुः कारुण्यादिकम्।  
 तदैव कार्य-सिद्ध्यर्थं सत्य-सङ्कल्पत्वोक्तिः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+To Arjuna, who wanted to get a direct perception of the unchallenged Supreme Lordship of Parabrahman who is none other than Bhagavan Narayana, the one to be attained by those steadfast in Bhaktiyoga,
+
+The Supreme Lordship was revealed as it is by Bhagavan who is of True Will and an ocean of attributes of unsurpassable excellence such as compassion, benevolence, affability etc.
+
+उक्तं च तत्त्वतो भगवज्ज्ञान-दर्शनप्राप्तीनाम् ऐकान्तिकात्यन्तिक-भगवद्भक्त्यैकलभ्यत्वम् – It was also told that the knowledge, vision and attainment of Bhagavan was possible only through absolute devotion that is single-minded and undiluted.
+
+</details>
 </details>
 
 अनन्तरम्, आत्म-प्राप्ति-साधन-भूताद् आत्मोपासनाद्  
@@ -44,6 +54,14 @@ title = "+रामानुजः"
 अति-प्रीतिः इत्यादिना सङ्गृहीतस्य द्वादशाध्यायान्तिम-श्लोकार्थस्य भाष्ये च-कारेण सङ्ग्रहः।  
 उपक्रान्तोपसंहार-मात्र-रूपत्वात् तस्य पृथग् अनुक्तिः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अनन्तरम् आत्मप्राप्तिसाधनभूतात् आत्मोपासनात् भक्तिरूपस्य भगवदुपासनस्य स्वसाध्यनिष्पादने शैᯚया शैᯚया शैᯚयात् सुसुखोपादानत्वात् च श्रैष्ठ्यम्; - And then here in this chapter, superiority of the loving meditation on Bhagavan over the meditation on Jivatman for attaining the nature of the Individual Self because of yielding the desired fruit sooner and also being adoptable without difficulty g adoptable without difficulty,
+
+भगवदुपासनोपायः च, तदशक्तस्य अक्षरनिष्ठता तदपेक्षिताः च उच्यन्ते – And the means to meditate on Bhagavan and for one who is incapable of that, steadfastness on the Individual Self as the means and its requisites are all going to be told.
+
+</details>
 </details>
 
 भगवद्-उपासनस्य प्राप्य-भूतोपास्य-श्रैष्ठ्याच् श्रैष्ठ्यं तु,  
@@ -62,6 +80,22 @@ title = "+रामानुजः"
 अस्मिन्न् अध्याये योगवित्तम-युक्ततमादि-शब्दैः प्रश्नोत्तर-गतैस् तारतम्य-मात्रम् उच्यते।  
 तच् चोपास्य-प्रकर्ष-हैतुक-फल-तारतम्य-निबन्धनं किं न स्यात् इत्य् अत्राह -- **भगवद्-उपासनस्ये**ति।  
 सम्प्रतिपन्नांशे पुनः प्रश्नो न युक्त इति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+भगवदुपासनस्य प्राप्यभूतोपास्यश्रैष्ठ्यात्, - The superiority of meditation of Bhagavan – भगवदुपासना is due to that fact of the superiority of the object of attainment itself;
+
+श्रैष्ठ्यं तु 'योगिनामपि सर्वेषां मद्गतेनान्तरात्मना । श्रद्धावान् भजते यो मां स मे युक्ततमो मतः ।' (6 ' (6-47) इत्यत्र उक्तम् –
+
+That superiority was told in, ‘Compared to all the Yogis told earlier and those steadfast in mere penance and other things, one who worships ME having established his mind on ME and has the urgency to attain, is superior among Yogis. That is my opinion’.
+
+The aspect of superiority of Bhakti is told in this chapter. The reason why Bhagavan revealed HIS consic form is Arjuna’s desire to have such vision. The cause of gracing Arjuna with the vision of Cosmic form was Bhagavan’s divine qualities such as unlimited compassion and others. Bhashyakarar indicates that reason why भगवदुपासना is superior is because of the superiority of the object of meditation. The main aspects of the teachings of this chapter are summarized in this भाष्यावतारिका. Bhagavad Yamunacharya summarises the teachings of 12th chapter as:
+
+भक्तेः श्रैष्ठ्यम् उपायोक्तिरशक्तस्य आत्मनिष्ठता । तत्प्रकारास्त्वतिप्रीतिः भक्तेः द्वादश उच्यते ॥
+
+The superiority of Bhakti and for those incapable of that, contemplation on Individual Self and the प्रकाराs for karmayoga and others told as अद्वेष्टा सर्वभूतानाम् etc and supreme loving devotion needed for Bhakti are told in this chapter.
+
 </details>
 </details>
 </details>
@@ -89,287 +123,4 @@ Next, in this Lecture (XII), the following points will be considered:
 The superiority of God-Love (Bhakti-Path) consists in the superiority of the Object of that Love, viz., God Himself. This superiority was briefly indicated in the Stanza: 'More even than the Yogīs and of all, is he said to be the most superior, who, in faith and with his inmost heart (manas) plunged in Me, worships Me.' (Gī: VI-47).[^gov_12_1_3]
 
 [^gov_12_1_3]: See Foot note under this stanza where it was stated that it was the index stanza to the Middle Division of Gīta (VI-XII).
-</details>
-
-<details><summary>नरसिंहन् (En) - अवतारिका</summary>
-
-भाष्यावतारिका  
-भाष्यावतारिका -  
-भक्तियोगनिष्ठानां  
-भक्तियोगनिष्ठानां प्राप्यभूतस्य  
-प्राप्यभूतस्य  
-प्राप्यभूतस्य परस्य  
-परस्य  
-परस्य ब्रह्मणोब्र  
-ह्मणोब्र  
-ह्मणो भगवतो  
-भगवतो  
-भगवतो नारायणस्य  
-नारायणस्य  
-नारायणस्य निरङ्कुशैश्वर्यं  
-निरङ्कुशैश्वर्यं  
-निरङ्कुशैश्वर्यं साक्षात्कर्तुकामाय  
-साक्षात्कर्तुकामाय  
-साक्षात्कर्तुकामाय अर्जुनाय  
-अर्जुनाय  
-अनवधिकातिशय  
-अनवधिकातिशय-कारुण्यौदार्य  
-कारुण्यौदार्य  
-कारुण्यौदार्य-सौशील्यादि  
-सौशील्यादि  
-सौशील्यादि-गुणसागरेण  
-गुणसागरेण  
-गुणसागरेण सत्यसंकल्पेन  
-सत्यसंकल्पेन  
-सत्यसंकल्पेन भगवता  
-भगवता  
-भगवता स्वैश्वर्यंस्  
-वैश्वर्यंस्  
-वैश्वर्यं यथावद्  
-यथावद्  
-यथावद् अवस्थितं  
-अवस्थितं  
-अवस्थितं दर्शितम्  
-दर्शितम्  
-दर्शितम् । उक्तं  
-उक्तं  
-च तत्त्वतो  
-तत्त्वतो  
-तत्त्वतो भगवज्ज्ञान  
-भगवज्ज्ञान  
-भगवज्ज्ञान-दर्शनप्राप्तीनाम्  
-दर्शनप्राप्तीनाम्  
-दर्शनप्राप्तीनाम् ऐकान्तिकात्यन्तिक  
-ऐकान्तिकात्यन्तिक  
-ऐकान्तिकात्यन्तिक-भगवद्भक्त्यैकलभ्यत्वम्  
-भगवद्भक्त्यैकलभ्यत्वम्  
-भगवद्भक्त्यैकलभ्यत्वम् । अनन्तरम्  
-अनन्तरम्  
-अनन्तरम् आत्मप्राप्तिसाधनभूता  
-आत्मप्राप्तिसाधनभूता  
-आत्मप्राप्तिसाधनभूतात्त्त्त्  
-आत्मोपासना  
-आत्मोपासनात्त्त्त् भक्तिरूपस्य  
-भक्तिरूपस्य  
-भक्तिरूपस्य भगवदुपासनस्य  
-भगवदुपासनस्य  
-भगवदुपासनस्य स्वसाध्यनिष्पादनेस्  
-वसाध्यनिष्पादनेस्  
-वसाध्यनिष्पादने शैᯚयात्  
-शैᯚयात्  
-शैᯚयात् सुसुसुसुसुसुसुसुखोपादानत्वात्  
-खोपादानत्वात्  
-खोपादानत्वात् च श्रैष्ठ्यम्  
-श्रैष्ठ्यम्  
-श्रैष्ठ्यम्; ; ; ;  
-भगवदुपासनोपायः  
-भगवदुपासनोपायः च, तदशक्तस्य  
-तदशक्तस्य  
-तदशक्तस्य अक्षरनिष्ठता  
-अक्षरनिष्ठता  
-अक्षरनिष्ठता तदपेक्षिताः  
-तदपेक्षिताः  
-तदपेक्षिताः च उच्यन्ते  
-उच्यन्ते  
-उच्यन्ते । भगवदुपासनस्य  
-भगवदुपासनस्य  
-भगवदुपासनस्य प्राप्यभूतोपास्यश्रैष्ठ्यात्  
-प्राप्यभूतोपास्यश्रैष्ठ्यात्  
-प्राप्यभूतोपास्यश्रैष्ठ्यात्, , , , श्रैष्ठ्यं  
-श्रैष्ठ्यं  
-तुतुतुतु 'योगिनामपि  
-योगिनामपि  
-योगिनामपि सर्वेषां  
-सर्वेषां  
-सर्वेषां मद्गतेनान्तरात्मना  
-मद्गतेनान्तरात्मना  
-मद्गतेनान्तरात्मना । श्रद्धा  
-श्रद्धा  
-श्रद्धावान्  
-वान्  
-वान् भजते  
-भजते  
-भजते यो  
-यो  
-यो मां  
-मां  
-मां स मेमेमेमे युक्ततमो  
-युक्ततमो  
-युक्ततमो मतः  
-मतः  
-मतः ।' (6  
-
-' (6 ' (6-47)
-
-47)
-
-47) इत्यत्र  
-इत्यत्र  
-इत्यत्र उक्तम्  
-उक्तम्  
-उक्तम् ।  
-भक्तियोगनिष्ठानां  
-भक्तियोगनिष्ठानां प्राप्यभूतस्य  
-प्राप्यभूतस्य  
-प्राप्यभूतस्य परस्य  
-परस्य  
-परस्य ब्रह्मणोब्र  
-ह्मणोब्र  
-ह्मणो भगवतो  
-भगवतो  
-भगवतो नारायणस्य  
-नारायणस्य  
-नारायणस्य निरङ्कुशैश्वर्यं  
-निरङ्कुशैश्वर्यं  
-निरङ्कुशैश्वर्यं साक्षात्कर्तुकामाय  
-साक्षात्कर्तुकामाय  
-साक्षात्कर्तुकामाय अर्जुनाय  
-अर्जुनाय  
-अर्जुनाय – To  
-
-To Arjuna, who wanted to get a direct perception of Arjuna, who wanted to get a direct perception of the the the unchallenged Supreme Lordship unchallenged Supreme Lordship unchallenged Supreme Lordship of of Parabrahman who is none other than Bhagavan Narayana, the one to be attained by those steadfast in Bhaktiyoga,
-
-अनवधिकातिशय  
-अनवधिकातिशय-कारुण्यौदार्य  
-कारुण्यौदार्य  
-कारुण्यौदार्य-सौशील्यादि  
-सौशील्यादि  
-सौशील्यादि-गुणसागरेण  
-गुणसागरेण  
-गुणसागरेण सत्यसंकल्पेन  
-सत्यसंकल्पेन  
-सत्यसंकल्पेन भगवता  
-भगवता  
-भगवता स्वैश्वर्यंस्  
-वैश्वर्यंस्  
-वैश्वर्यं यथावद्  
-यथावद्  
-यथावद् अवस्थितं  
-अवस्थितं  
-अवस्थितं दर्शितम्  
-दर्शितम्  
-दर्शितम् – The  
-
-The Supreme Lordship was revealed as it is by Bhagavan who is of True Will and an ocean of attributes of unsurpassable excellence such as compassion, benevolence, affability etc.
-
-उक्तं  
-उक्तं च तत्त्वतो  
-तत्त्वतो  
-तत्त्वतो भगवज्ज्ञान  
-भगवज्ज्ञान  
-भगवज्ज्ञान-दर्शनप्राप्तीनाम्  
-दर्शनप्राप्तीनाम्  
-दर्शनप्राप्तीनाम् ऐकान्तिकात्यन्तिक  
-ऐकान्तिकात्यन्तिक  
-ऐकान्तिकात्यन्तिक-भगवद्भक्त्यैकलभ्य  
-भगवद्भक्त्यैकलभ्य  
-भगवद्भक्त्यैकलभ्यत्वम्  
-त्वम्  
-त्वम् – It was also told that the  
-
-It was also told that the knowledge, vision and attainment of Bhagavan was possible only through absolute devotion that is single that is single-minded and undiluted.
-
-minded and undiluted.
-
-Page 1 of 40
-
-[[P2]] अनन्तरम्  
-अनन्तरम् आत्मप्राप्तिसाधनभूतात्  
-आत्मप्राप्तिसाधनभूतात्  
-आत्मप्राप्तिसाधनभूतात् आत्मोपासनात्  
-आत्मोपासनात्  
-आत्मोपासनात् भक्तिरूपस्य  
-भक्तिरूपस्य  
-भक्तिरूपस्य भगवदुपासनस्य  
-भगवदुपासनस्य  
-भगवदुपासनस्य स्वसाध्यनिष्पादनेस्  
-वसाध्यनिष्पादनेस्  
-वसाध्यनिष्पादने शैᯚया  
-शैᯚया  
-शैᯚयात्त्त्त्  
-सुसुखोपादानत्वात्  
-सुसुखोपादानत्वात् च श्रैष्ठ्यम्  
-श्रैष्ठ्यम्  
-श्रैष्ठ्यम्; - And then here in this chapter, superiority of the loving meditation on  
-
-And then here in this chapter, superiority of the loving meditation on Bhagavan over the meditation on Jivatman for attaining the nature of the Individual Self because of yielding the desired fruit sooner and also bein because of yielding the desired fruit sooner and also being adoptable without difficulty g adoptable without difficulty g adoptable without difficulty,
-
-भगवदुपासनोपायः  
-भगवदुपासनोपायः च, , , , तदशक्तस्य  
-तदशक्तस्य  
-तदशक्तस्य अक्षरनिष्ठता  
-अक्षरनिष्ठता  
-अक्षरनिष्ठता तदपेक्षिताः  
-तदपेक्षिताः  
-तदपेक्षिताः च उच्यन्ते  
-उच्यन्ते  
-उच्यन्ते – And the means to meditate on  
-
-And the means to meditate on Bhagavan and for one who is incapable of that, steadfastness on the Individual Self as the means and its requisites are all going means and its requisites are all going to be told.
-
-to be told.
-
-भगवदुपासनस्य  
-भगवदुपासनस्य प्राप्यभूतोपास्यश्रैष्ठ्यात्  
-प्राप्यभूतोपास्यश्रैष्ठ्यात्  
-प्राप्यभूतोपास्यश्रैष्ठ्यात्, , , , - The superiority of meditation of Bhagavan  
-
-The superiority of meditation of Bhagavan
-
-The superiority of meditation of Bhagavan – भगवदुपासना  
-भगवदुपासना  
-भगवदुपासना is  
-
-is due to that fact of the superiority of the object of attainment itself;
-
-श्रैष्ठ्यं  
-श्रैष्ठ्यं तुतुतुतु 'योगिनामपि  
-योगिनामपि  
-योगिनामपि सर्वेषां  
-सर्वेषां  
-सर्वेषां मद्गतेनान्तरात्मना  
-मद्गतेनान्तरात्मना  
-मद्गतेनान्तरात्मना । श्रद्धावान्  
-श्रद्धावान्  
-श्रद्धावान् भजते  
-जते  
-जते यो  
-यो  
-यो मां  
-मां  
-मां स मेमेमेमे युक्ततमो  
-युक्ततमो  
-युक्ततमो मतः  
-मतः  
-मतः ।' (6  
-
-' (6 ' (6-47)
-
-47)
-
-47) इत्यत्र  
-इत्यत्र  
-इत्यत्र उक्तम्  
-उक्तम्  
-उक्तम् –  
-
-That superiority was told in, ‘Compared to all the Yogis told earlier and those steadfast in mere penance and other things, one who worships ME having established his mind on ME and has the urgency to the urgency to attain, is superior among Yogis. That is my opinion’. attain, is superior among Yogis. That is my opinion’.
-
-The aspect of superiority of Bhakti is told in this chapter. The reason why Bhagavan revealed HIS consic form is Arjuna’s desire to have such vision. The cause of gracing Arjuna with the vision of Cosmic form was Bhagavan’s divine qualities such as unlimited compassion and
-
-others. Bhashyakarar indicates that reason why भगवदुपासना is superior is because of the  
-
-superiority of the object of meditation. The main aspects of the teachings of this chapter are
-
-summarized in this भाष्यावतारिका. Bhagavad Yamunacharya summarises the teachings of 12th  
-
-chapter as:
-
-भक्ते: श्रैष्ठ्यम् उपायोक्तिरशक्तस्य आत्मनिष्ठता । तत्प्रकारास्त्वतिप्रीति: भक्ते: द्वादश उच्यते ॥  
-
-The superiority of Bhakti and for those incapable of that, contemplation on Individual Self and
-
-the प्रकाराs for karmayoga and others told as अद्वेष्टा सर्वभूतानाम् etc and supreme loving devotion  
-
-needed for Bhakti are told in this chapter.
 </details>

@@ -17,6 +17,24 @@ title = "18 गतिर्भर्ता प्रभुः"
 
 ॥9.18॥ गति-शब्दस्याग्र्य-प्राय-न्यायेन द्रव्य-परत्वौचित्यान् नात्र भावार्थ-परत्वम् इत्य् अभिप्रायेण स्थान-परत्वम् आह -- **गम्यत इतीति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 9.18 9.18
+
+गतिः I am the place to be attained भर्ता supporter प्रभुः controller साक्षी one who sees everything directly निवासः place of residence शरणं the means सुहृत् well wisher प्रभव प्रलय स्थानं place where creation and dissolution happens निधानम् that which is created and withdrawn unto and अव्य यं बीजम् I am only the immutable cause. गम्यत इति गतिः - तत्र तत्र प्राप्यस्थानम् इत्यर्थः । भर्ता धारयिता, प्रभुः - शासिता, साक्षी - साक्षाद् द्रष्टा, निवासः - वासस्थानं वेश्मादि, शरणम् - इष्टस्य प्रापकतया अनिष्टस्य निवारणतया च समाश्रयणीयः चेतनः शरणम्, स च अहम् एव । सुहृत् - हितैषी, प्रभवप्रलयस्थानं - यस्य कस्यचित् यत्र कुत्रचित् उत्पत्तिप्रलययोः यत् स्थानं, तद् अहम् एव । निधानं निधीयत इति निधानम्, उत्पाद्यम् उपसंहार्यं च अहम् एव इत्यर्थः । अव्य यं अव्य यं बीजं - तत्र तत्र व्य यरहितंव्य यरहितं यत् कारणं तद् अहम् एव ।
+
+Th The place e place which is attained is gati. Whatever is the place to be attained from where ever. This can be स्वर्ग, पृथिवी etc.
+
+etc.
+
+Prabhu means one who commands or rules. साक्षी is one who sees everything directly and immediately.
+
+immediately. निवासः means place o: means place of f residence such as house etc. I am only all these.
+
+गम्यत इति गतिः - तत्र तत्र प्राप्यस्थानम् इत्यर्थः – गति word has several meanings such as गमनम्, अवसान, स् थान and so on and here according to context whatever is the place of attainment through any means, I am only that is what Krishna is telling.
+
+</details>
 </details>
 
 **भर्ता** धारयिता;
@@ -98,6 +116,14 @@ The 'refuge' is the intelligent being wh has to be sought, as he leads one to th
 इष्ट-प्राप्त्य्-अनिष्ट-निवारणयोर् यथेच्छं प्रत्येक-समुदायाभ्याम् अन्वयः।  
 "शरणं गृह-रक्षित्रोः" \[अमरः 3।3।52\] इति पाठाद् अत्र रक्षितृ-परः शरण-शब्दः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+शरणम् - इष्टस्य प्रापकतया अनिष्टस्य निवारणतया च समाश्रयणीयः चेतनः शरणम्, स च अहम् एव – An intelligent being who is to be resorted to for attaining the desirables and getting rid of the undesirables is
+
+शरण शरणम्. I am only such a person.. I am only such a person.
+
+</details>
 </details>
 
 **सुहृत्** हितैषी;
@@ -113,6 +139,16 @@ A 'friend' is one who wishes well.
 
 **हितैषीति** -- शोभन-हृदय-युक्तो हि सुहृत्;  
 शोभनत्वं च हृदयस्य हित-गोचरत्वम् इति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सुहृत् - हितैषी, प्रभवप्रलयस्थानं - यस्य कस्यचित् यत्र कुत्रचित् उत्पत्तिप्रलययोः यत् स्थानं, तद् अहम् एव – सुहृत् means a well wisher. For which ever object whatever is the place of origin and destruction, I am only that.
+
+भर्ता धारयिता, प्रभुः - शासिता, साक्षी - साक्षाद् द्रष्टा, निवासः - वासस्थानं वेश्मादि, - The word भर्ता does not mean husband here (like भर्ता-भार्या) as it is used here in the sense of being common all beings. So as per the धातु बिभर्ति the well known meaning of धारयिता is to be taken as the meaning here. शरणम् - इष्टस्य प्रापकतया अनिष्टस्य निवारणतया च समाश्रयणीयः चेतनः शरणम्, स च अहम् एव – The word गतिः was given the meaning of ‘place to be attained’ and निवासः as the place of residence. So शरणम् is in the sense of protector as per शरणं गृहरक्षित्रोः. सुहृत् - हितैषी, प्रभवप्रलयस्थानं - यस्य कस्यचित् यत्र कुत्रचित् उत्पत्तिप्रलययोः यत् स्थानं, तद् अहम् एव । निधानं निधीयत इति निधानम्, उत्पाद्यम् उपसंहार्यं च अहम् एव इत्यर्थः । अव्य यं बीजं - तत्र तत्र व्य यरहितं यत् कारणं तद् अहम् एव – निधानम् means whatever is created and whatever gets merged – उत्पाद्य, उपसंहार्य.
+
+Sloka
+
 </details>
 </details>
 
@@ -163,6 +199,12 @@ The imperishable seed is that exhaustless cause everywhere. I alone am that.
 "प्रभव-प्रलय-स्थानम्" इत्य् अस्योपादान-विवक्षायां बीज-शब्दः कारण-मात्र-परः;  
 तस्योपादान-परत्व-विवक्षायां बीजाधार-क्षित्यादि-देश-परः पूर्व इत्य् अभिप्रायेणाह -- **तत्र तत्रेति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+निधा निधानं निधीयत इति निधानम्, उत्पाद्यम् उपसंहार्यं च अहम् एव इत्यर्थः । अव्य यं अव्य यं बीजं - तत्र तत्र व्य यरहितंव्य यरहितं यत् कारणं तद् अहम् एव – निधानम् means that which is deposited निधीयते इति निधानम्. Means that which is. Means that which is created and withdrawn unto, I am only that. Everywhere whatever is the cause which is e whatever is the cause which is immutable, I am only that.
+
+</details>
 </details>
 </details>
 
@@ -187,345 +229,6 @@ Suhṛit = Friend, or Who wishes all well. Prabhava-pralaya-sthānam = The Seat,
 Nidhānam, That in which is deposited = the things that are born and disappear. Myself are they.
 
 Avyayam bījam = The Imperishable Seed, the Exhaustless Cause, wherever found.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P41]] Sloka 9.18 9.18
-
-गतिर्भर्ता  
-गतिर्भर्ता प्रभुः  
-प्रभुः  
-प्रभुः साक्षी  
-साक्षी  
-साक्षी निवासः  
-निवासः  
-निवासः शरणं  
-शरणं  
-शरणं सुहृत्  
-सुहृत्  
-सुहृत् ।  
-प्रभवः  
-प्रभवः प्रलयः  
-प्रलयः  
-प्रलयः स्थानंस्  
-थानंस्  
-थानं निधानं  
-निधानं  
-निधानं बीजमव्य  
-यम्  
-बीजमव्य  
-यम् ।।।।।।।। 18 ॥  
-18 ॥  
-गति: I am the place to be attained भर्ता supporter प्रभु: controller साक्षी one who sees everything  
-directly निवास: place of residence शरणं the means सुहृत् well wisher प्रभव प्रलय स्थानं place where  
-creation and dissolution happens निधानम् that which is created and withdrawn unto and अव्य  
-यं  
-बीजम् I am only the immutable cause.  
-गम्यत  
-गम्यत इति  
-इति  
-इति गतिः  
-गतिः  
-गतिः - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र प्राप्यस्थानम्  
-प्राप्यस्थानम्  
-प्राप्यस्थानम् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । भर्ता  
-भर्ता  
-भर्ता धारयिता  
-धारयिता  
-धारयिता, , , , प्रभुः  
-प्रभुः  
-प्रभुः - शासिता  
-शासिता  
-शासिता, , , , साक्षी  
-साक्षी  
-साक्षी - साक्षाद्  
-साक्षाद्  
-साक्षाद् द्रष्ट  
-ाद्रष्टाद्रष्टाद्रष्टा, , , , निवासः  
-निवासः  
-निवासः -  
-वासस्थानं  
-वासस्थानं वेश्मादि  
-वेश्मादि  
-वेश्मादि, , , , शरणम्  
-शरणम्  
-शरणम् - इष्टस्  
-य  
-इष्टस्  
-य प्रापकतया  
-प्रापकतया  
-प्रापकतया अनिष्टस्  
-य  
-अनिष्टस्  
-य निवारणतया  
-निवारणतया  
-निवारणतया च समाश्रयणीयः  
-समाश्रयणीयः  
-समाश्रयणीयः चेतनः  
-चेतनः  
-चेतनः शरणम्  
-शरणम्  
-शरणम्, , , , स च अहम्  
-अहम्  
-अहम् एव  
-एव  
-। सुहृत्  
-सुहृत्  
-सुहृत् - हितैषी  
-हितैषी  
-हितैषी, , , , प्रभवप्रलयस्थानं  
-प्रभवप्रलयस्थानं  
-प्रभवप्रलयस्थानं - यस्य  
-यस्य  
-यस्य कस्य  
-कस्य  
-कस्यचित्  
-चित्  
-चित् यत्रयत्रयत्रयत्र कुत्रचित्  
-कुत्रचित्  
-कुत्रचित् उत्पत्ति  
-उत्पत्ति  
-उत्पत्तिप्रलययोः  
-प्रलययोः  
-प्रलययोः यत्  
-यत्  
-यत् स्थानंस्  
-थानंस्  
-थानं, तद्  
-तद्  
-तद् अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव । निधानं  
-निधानं  
-निधीयत  
-निधीयत इति  
-इति  
-इति निधानम्  
-निधानम्  
-निधानम्, उत्पा  
-उत्पा  
-उत्पाद्यम्द्यम्द्यम्द्यम् उपसंहार्यं  
-उपसंहार्यं  
-उपसंहार्यं च अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । अव्य  
-यं  
-अव्य  
-यं बीजं  
-बीजं  
-बीजं - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र व्य  
-यरहितंव्य  
-यरहितं यत्  
-यत्  
-यत् कारणं  
-कारणं  
-कारणं तद्  
-तद्  
-तद् अहम्  
-अहम्  
-एव  
-एव ।  
-गम्यत  
-गम्यत इति  
-इति  
-इति गतिः  
-गतिः  
-गतिः - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र प्राप्यस्थानम्  
-प्राप्यस्थानम्  
-प्राप्यस्थानम् इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – Th  
-
-Th The place e place e place which is attained is gati. Whatever is the which is attained is gati. Whatever is the place to be attained place to be attained from where ever from where ever from where ever. This can be This can be
-
-This can be स्वस्वस्वस्वर्गर्गर्गर्ग, , , , पृथिवी  
-पृथिवी  
-पृथिवी etc.  
-
-etc.
-
-Page 41 of 88
-
-[[P42]] भता  
-भर्ता  
-भर्ता धारयिता  
-धारयिता  
-धारयिता, , , , प्रभुः  
-प्रभुः  
-प्रभुः - शासिता  
-शासिता  
-शासिता, , , , साक्षी  
-साक्षी  
-साक्षी - साक्षाद्  
-साक्षाद्  
-साक्षाद् द्रष्ट  
-ाद्रष्टाद्रष्टाद्रष्टा, , , , निवासः  
-निवासः  
-निवासः - वासस्थानं  
-वासस्थानं  
-वासस्थानं वेश्मादि  
-वेश्मादि  
-वेश्मादि, , , , - One who supports is  
-
-One who supports is
-
-One who supports is भर्ता  
-भर्ता  
-भर्ता. . . .  
-
-Prabhu means one who commands or rules.
-
-Prabhu means one who commands or rules. साक्षी  
-साक्षी  
-साक्षी is one who sees everything directly and  
-
-is one who sees everything directly and immediately.
-
-immediately. निवास  
-निवास  
-निवास: means place o  
-
-: means place o : means place of f residence residence residence such as house etc. I am only all these.
-
-such as house etc. I am only all these.
-
-शरणम्  
-शरणम् - इष्टस्  
-य  
-इष्टस्  
-य प्रापकतया  
-प्रापकतया  
-प्रापकतया अनिष्टस्  
-य  
-अनिष्टस्  
-य निवारणतया  
-निवारणतया  
-निवारणतया च समाश्रयणीयः  
-समाश्रयणीयः  
-समाश्रयणीयः चेतनः  
-चेतनः  
-चेतनः शरणम्  
-शरणम्  
-शरणम्, , , , स च अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव – An intelligent  
-
-An intelligent being who is to be resorted to for attaining the desirables and getting rid of the undesirables is
-
-शरण  
-शरणम्म्म्म्. I am only such a person.  
-
-. I am only such a person.
-
-सुहृत्  
-सुहृत् - हितैषी  
-हितैषी  
-हितैषी, , , , प्रभवप्रलयस्थानं  
-प्रभवप्रलयस्थानं  
-प्रभवप्रलयस्थानं - यस्य  
-यस्य  
-यस्य कस्यचित्  
-कस्यचित्  
-कस्यचित् यत्रयत्रयत्रयत्र कुत्रचित्  
-कुत्रचित्  
-कुत्रचित् उत्पत्तिप्रलययोः  
-उत्पत्तिप्रलययोः  
-उत्पत्तिप्रलययोः यत्  
-यत्  
-यत् स्थानंस्  
-थानंस्  
-थानं, , , , तद्  
-तद्  
-तद् अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव – सुहृत्  
-सुहृत्  
-
-means a well wisher. For which ever object whatever is the place of origin and destruction, I am only that.
-
-निधा  
-निधानंनंनंनं निधीयत  
-निधीयत  
-निधीयत इति  
-इति  
-इति निधानम्  
-निधानम्  
-निधानम्, , , , उत्पाद्यम्  
-उत्पाद्यम्  
-उत्पाद्यम् उपसंहार्यं  
-उपसंहार्यं  
-उपसंहार्यं च अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । अव्य  
-यं  
-अव्य  
-यं बीजं  
-बीजं  
-बीजं - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र व्य  
-यरहितंव्य  
-यरहितं यत्  
-यत्  
-यत् कारणं  
-कारणं  
-तद्  
-तद् अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव – निधानम्  
-निधानम्  
-निधानम् means that which is deposited  
-
-means that which is deposited
-
-means that which is deposited निधीयते  
-निधीयते  
-निधीयते इति  
-इति  
-इति निधानम्  
-निधानम्  
-निधानम्. Means that which is  
-
-. Means that which is created and withdrawn created and withdrawn unto unto unto, I am only that. Everywher , I am only that. Everywher , I am only that. Everywhere whatever is the cause which is e whatever is the cause which is immutable, I am only that.
-
-गम्यत इति गतिः - तत्र तत्र प्राप्यस्थानम् इत्यर्थः – गति word has several meanings such as गमनम्, अवसान, स्  
-थान and so on and here according to context whatever is the place of attainment through any  
-
-means, I am only that is what Krishna is telling.
-
-भर्ता धारयिता, प्रभुः - शासिता, साक्षी - साक्षाद् द्रष्ट  
-ा, निवासः - वासस्थानं वेश्मादि, - The word भर्ता does not  
-mean husband here (like भर्ता-भार्या) as it is used here in the sense of being common all beings.  
-So as per the धातु बिभर्ति the well known meaning of धारयिता is to be taken as the meaning here.  
-शरणम् - इष्टस्  
-य प्रापकतया अनिष्टस्  
-य निवारणतया च समाश्रयणीयः चेतनः शरणम्, स च अहम् एव – The word गति:  
-was given the meaning of ‘place to be attained’ and निवास: as the place of residence. So शरणम्  
-is in the sense of protector as per शरणं गृहरक्षित्रो:.  
-सुहृत् - हितैषी, प्रभवप्रलयस्थानं - यस्य कस्यचित् यत्र कुत्रचित् उत्पत्तिप्रलययोः यत् स्थानं, तद् अहम् एव । निधानं  
-निधीयत इति निधानम्, उत्पाद्यम् उपसंहार्यं च अहम् एव इत्यर्थः । अव्य  
-यं बीजं - तत्र तत्र व्य  
-यरहितं यत् कारणं तद् अहम्  
-एव – निधानम् means whatever is created and whatever gets merged – उत्पाद्य, उपसंहार्य.  
-
-Page 42 of 88 [[P43]] Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -38,61 +38,20 @@ The fire of knowledge concerning the real nature of the self reduces to ashes th
 **सर्व-कर्माणि** इति वचनाद् विरोधित्वेन स्थितस्य सांसारिक-पुण्य-विशेषस्यापि निवर्तकत्वम् अवगतम्।  
 **नाभुक्तम्** इत्यादि त्व् अन्य-परम्, अन्यथा प्रायश्चित्त-शास्त्राण्य् अपि कुप्येयुर् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अर्जुन Hey Arjuna, यथा समिद्धोग्निः just as fire which is burning brightly एधांसि भस्मसात्कुरुते burns away all the fuel sticks तथा ज्ञानाग्निः in the same way fire of the form of the knowledge of the Self सर्वकर्माणि भस्मसात्कुरुते burns all the karmas of yore of the form of vistues and sins. सम्यक् प्रवृद्धोऽग्निः इन्धनसञ्चयमिव आत्मयाथात्म्यज्ञानरूपः पः अग्निः जीवात्मगतम् अनादिकलप्रवृत्त-अनन्तकर्मसञ्चयं भस्मीकरोति – Just as fire that is burning bright and high burns a heap of fuel sticks in the same way, the fire of the form of knowledge of the real nature of the Self burns the heap of endless karmas of the Individual Self accumulated from time immemorial. f the Individual Self accumulated from time immemorial.
+
+A doube may arise here – it is said that ‘नाभुक्तं क्षीयते कर्म कल्पकोटिशतैरपि’ – karmas will not end with out one experiencing the fruits even if it takes hundreds of crores of kalpas. So jnana can only delay the fruits of karmas and how can it destroy is the doubt. Purvamimamsakas and Jains both accept that karmas cannot be got rid of without experiencing the fruits. This sloka answers this doubt. In the previous sloka it was told that a knower of Atman would cross over the ocean of karmas. Then there could be a possibility that he may enter into it again. In order to eliminate such doubts, it is made clear here that it is destroyed just as fuel sticks are completely destroyed by a glowing fire. So there is no possibility of karmas becoming active again. Destroying karmas here means making them not give the fruits.
+
+</details>
 </details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 ‘Like the kindled fire, Arjuna!, consuming a heap of sticks, the fire of wisdom reduces all action to ashes’, In the manner that fire, well-kindled, burns up a faggot of sticks, the fire of wisdom relating to true ātma-nature reduces all the long-accumulated mass of sin, attaching itself to jīvātma, into ashes.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P94]] Sloka 37
-
-यथैधांसि  
-यथैधांसि समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन  
-समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन  
-समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन ।  
-ज्ञानाग्निः  
-ज्ञानाग्निः सर्वकर्माणि  
-सर्वकर्माणि  
-सर्वकर्माणि भस्मसात्कुरुते  
-भस्मसात्कुरुते  
-भस्मसात्कुरुते तथा  
-तथा  
-तथा ।।।।।।।। 37 ॥  
-37 ॥  
-अर्जुन Hey Arjuna, यथा समिद्धोग्नि: just as fire which is burning brightly एधांसि भस्मसात्कुरुते burns away  
-all the fuel sticks तथा ज्ञानाग्नि: in the same way fire of the form of the knowledge of the Self  
-सर्वकर्माणि भस्मसात्कुरुते burns all the karmas of yore of the form of vistues and sins.  
-सम्यक्  
-सम्यक् प्रवृद्धोऽग्नि  
-प्रवृद्धोऽग्नि  
-प्रवृद्धोऽग्नि: : : : इन्धनसञ्चयमिव  
-इन्धनसञ्चयमिव  
-इन्धनसञ्चयमिव आत्मयाथात्म्यज्ञानरू  
-आत्मयाथात्म्यज्ञानरू  
-आत्मयाथात्म्यज्ञानरूपः  
-पः  
-पः अग्निः  
-अग्निः  
-अग्निः जीवात्मगतम्  
-जीवात्मगतम्  
-जीवात्मगतम् अनादिकलप्रवृत्त  
-अनादिकलप्रवृत्त  
-अनादिकलप्रवृत्त-अनन्तकर्मसञ्चयं  
-अनन्तकर्मसञ्चयं  
-भस्मीकरोति  
-भस्मीकरोति – Just as fire that is burning bright and high burns a heap of fuel sticks in the same  
-
-Just as fire that is burning bright and high burns a heap of fuel sticks in the same way, the fire of the form of knowledge of the real nature of the Self burns the heap of endless karmas o karmas of the Individual Self accumulated from time immemorial. f the Individual Self accumulated from time immemorial.
-
-Page 94 of 105
-
-[[P95]] A doube may arise here – it is said that ‘नाभुक्तं क्षीयते कर्म कल्पकोटिशतैरपि’ – karmas will not end with  
-
-out one experiencing the fruits even if it takes hundreds of crores of kalpas. So jnana can only delay the fruits of karmas and how can it destroy is the doubt. Purvamimamsakas and Jains both accept that karmas cannot be got rid of without experiencing the fruits. This sloka answers this doubt. In the previous sloka it was told that a knower of Atman would cross over the ocean of karmas. Then there could be a possibility that he may enter into it again. In order to eliminate such doubts, it is made clear here that it is destroyed just as fuel sticks are completely destroyed by a glowing fire. So there is no possibility of karmas becoming active again. Destroying karmas here means making them not give the fruits.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

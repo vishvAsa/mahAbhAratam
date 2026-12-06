@@ -22,6 +22,18 @@ Arjuna said Again Arjuna, being moved by love, compassion and fear, mistaking un
 उत्तरम् अवतारयति -- **पुनरपीति**।  
 उक्तार्थ-विषयतया **पुनरपीदम् उवाचेत्य्** उक्तम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Shlokas 4, 5: Arjuna said (Arjuna uvaacha):
+
+O
+
+O destroyer of enemies (arisoodana), O Madhusoodana (Madhusoodana), in this war (samkhye), how can I fight (katham pratiyotsyaami aham) with weapons (ishubhih), with Bheeshma, Drona (bheeshmam dronam cha) who need to be respected, worshipped (poojaarhou)? W (poojaarhou)? Without killing (ahatvaa) these persons deserving a lot of respect ithout killing (ahatvaa) these persons deserving a lot of respect (mahaanubhaavaan), and teachers (guroon) and others, in this world, (iha loke), even if I live by doing begging, (bhaikshyam chartum api), it is better (shreyah hi). Even if they are desirou doing begging, (bhaikshyam chartum api), it is better (shreyah hi). Even if they are desirous of s of wealth, (artha kaamaan tu) killing (hitvaa) these gurus (guroon), here itself (iha eva) how can I ever think of enjoying (bhunjeeya) the enjoyments (bhogaan), which are tainted with the blood of the gurus (rudhira pradigdhaan)?
+
+Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousness for righteousness, and not understanding, i.e., not knowing the beneficial words of Sri Krshna, said as follows: 'How can I slay Bhishma, Drona and others worthy of reverence? After slaying those elders, though they are intensely attached to enjoyments, how can I enjoy those very pleasures which are now being enjoyed by them? For, it will be mixed with their blood.
+
+</details>
 </details>
 
 भीष्म-द्रोणादिकान् बहु-मन्तव्यान् **गुरून्** कथम् अहं हनिष्यामि?
@@ -86,179 +98,28 @@ After slaying those elders, though they are intensely attached to enjoyments, ho
 गुरु-वध-साध्य-भोगा रुधिर-प्रदिग्ध-गुरु-स्मृति-हेतुत्वात् स्वयम् अपि तथा-विधा इव दुर्भोजा भवन्तीत्य् ऐहलौकिक-सुखम् अपि नास्तीति रुधिर-प्रदिग्ध-शब्दाभिप्राय इत्याह -- **तद्-रुधिरेणोपसिच्येति**।  
 उपसेचनं हि स्वयम् अद्यमानं सद् अन्यस्यादन-हेतुः; इह तद् उभयम् अपि विपरीतम् इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+पुनरपि पार्थः स्नेहकारुण्यधर्माधर्मभयाकुलो भगवदुक्तं हिततमम् अजानन् इदम् उवाच - Now Arjuna replies in an objectionalble tone to Krishna’s आक्षेप as he does not understand the fact that the युद्ध which Krishna asked him to do would lead him परंपरया to परमनिःश्रेयस् and hence it is हिततम. Arjuna had such अज्ञान due to अस्थानस्नेह etc. is indicated as ‘पुनरपि’ in bhashya. Here स्नेह – बन्धुस्नेह. भीष्मद्रोणादिकान् – आदि here is as per द्रोणं च in mula sloka where चकार gives अनुक्तसमुच्चयार्थ. गुरून् बहुमन्तव्यान् – In
+
+In
+
+In Mula sloka पूजार्हौ is indicated by बहुमन्तव्यान् or it could be for महानुभावान्. They are as it is बहुमन्तव्याः and being पितामह, धनुर्वेदाचार्य etc they are अत्यन्तबहुमन्तव्याः कथम् अहं हनिष्यामि – They deserve to be worshipped with flowers etc and not doing so itself is साहस and killing them would be अतिसाहस. Mula sloka – अहम् इषुभिः प्रतियोत्स्यामि – अहम् indicates famous dynasty etc.. I am supposed to fight against the opponents of गुरुs and how can I kill them? is the भाव of हनिष्यामि. मधुसूदन, अरिसूदन – Arjuna is telling Krishna that he did not do anything like that to his own Guru सान्दीपिनि etc. He killed मधु-कैटभ demons and he is also known as अरिसूदन – one who kills enemies.
+
+Here by the term मधुसूदन, one who had conquered रजस्, तमस् and was always rooted in सत्व is going to remove the रजस् and तमस् which are the causes of शोक is also indicated. कथन्तरां - The meaning of Mula sloka हत्वार्थकामांस्तु गुरून् – the तु shabda shows this is much more cruel compared to what was told in previous with कथं – so कथन्तराम्
+
+भोगेष्वतिमात्रसक्तान् हत्वा – अर्थं कामयन्ते or अर्थेषु कामो येषाम् - अर्थकामाः - If they had been निष्कामाs then stealing their भोग would be tolerated but this is like stealing food from one who is very hungry.
+
+तैः भुज्यमानान् तान् एव भोगान् तद्रुधिरेण उपसिच्य भुञ्जीय - It is more cruel than killing is meant here. The pleasures got by killing gurus would bring to memory their being soaked in blood and become themselves दूषित. तेषु आसनेषु उपविश्य भुञ्जीय - उपसेचन – स्वयम् अद्यमानं सत् अन्यस्य अदनहेतुः - sitting in their own places and having food which is रुधिरप्रदिग्धान् mixed with blood - becomes विपरीत. Arjuna says – it is better to take up भिक्षाचर्य which is Brahmana Dharma instead of this क्षत्रियधर्म.
+
+</details>
 </details>
 </details>
 
 <details><summary>Govindacharya</summary>
 
 Madhusūdana!footnote{See note 4, p. 18.} How can I, with darts, fight against Bhīshmafootnote{& 4. Both are preceptors of Pāṇḍavas and Kauravas. Bhīshma is the son of Śāntanu (See Geneal: Tree at end of Lec: I) and is a Kshatriya. He is called Bhīshma or "the Dreadful" because of his vow in abdicating the kingdom of his father in favor of a step-mother's sons. He is one of the leading characters of the Mahābhārata, a model of faithfulness and loyalty. In the great war he became the generalissimo of the Kaurava army. He was mortally wounded by Arjuna on the 10th day. Droṇa is a Brāhmaṇa by birth, the son of Rishi Bharadvāja. After his leaving the court of Pāñchāla in disgust, he was entrusted by Bhīshma with the education of the five Pāṇḍus and the hundred young Kuru princes. He assumed command of the Kuru army after Bhīshma's disablement.} and Droṇa?footnote{That is, Bhīshma and Droṇa.} O Striker of foes! are they not (on the other hand) fit to worship?
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-Shlokas 4, 5: Arjuna said (Arjuna uvaacha):
-
-O  
-
-O destroyer of enemies (arisoodana), O Madhusoodana (Madhusoodana), in this war destroyer of enemies (arisoodana), O Madhusoodana (Madhusoodana), in this war (samkhye), how can I (samkhye), how can I fight (katham pratiyotsyaami aham) with weapons (ishubhih), with fight (katham pratiyotsyaami aham) with weapons (ishubhih), with Bheeshma, Drona (bheeshmam dronam cha) who need to be respected, worshipped (poojaarhou)? W (poojaarhou)? Without killing (ahatvaa) these persons deserving a lot of respect ithout killing (ahatvaa) these persons deserving a lot of respect (mahaanubhaavaan), and teachers (guroon) and others, in this world, (iha loke), even if I live by doing begging, (bhaikshyam chartum api), it is better (shreyah hi). Even if they are desirou doing begging, (bhaikshyam chartum api), it is better (shreyah hi). Even if they are desirous of s of wealth, (artha kaamaan tu) killing (hitvaa) these gurus (guroon), here itself (iha eva) how can I ever think of enjoying (bhunjeeya) the enjoyments (bhogaan), which are tainted with the blood of the gurus (rudhira pradigdhaan)?
-
-पुनरपि  
-पुनरपि पार्थः  
-पार्थः  
-पार्थः स्नेहकारु  
-स्नेहकारु  
-स्नेहकारुण्यधर्माधर्मभयाकुलो  
-ण्यधर्माधर्मभयाकुलो  
-ण्यधर्माधर्मभयाकुलो भगवदुक्तं  
-भगवदुक्तं  
-भगवदुक्तं हिततमम्  
-हिततमम्  
-हिततमम् अजानन्  
-अजानन्  
-अजानन् इदम्  
-इदम्  
-इदम् उवाच  
-उवाच  
-उवाच । भीष्मद्रोणादिकान्  
-भीष्मद्रोणादिकान्  
-भीष्मद्रोणादिकान् गुरून्  
-गुरून्  
-बहुमन्तव्य  
-ान्  
-ान् कथम्  
-कथम्  
-कथम् अहं  
-अहं  
-अहं हनिष्यामि  
-हनिष्यामि  
-हनिष्यामि कथन्तरां  
-कथन्तरां  
-कथन्तरां भोगेष्वतिमात्रसक्तान्  
-भोगेष्वतिमात्रसक्तान्  
-भोगेष्वतिमात्रसक्तान् तान्  
-तान्  
-तान् हत्वा  
-हत्वा  
-हत्वा तैः  
-तैः  
-तैः भुज्यमानान्  
-भुज्यमानान्  
-भुज्यमानान् तान्  
-तान्  
-तान् एव  
-एव  
-एव भोगान्  
-भोगान्  
-भोगान् तद्रुधिरेण  
-तद्रुधिरेण  
-उपसिच्य  
-उपसिच्य तेषु  
-तेषु  
-तेषु आसनेषु  
-आसनेषु  
-आसनेषु उपविश्य  
-उपविश्य  
-उपविश्य भुञ्जीय  
-भुञ्जीय  
-भुञ्जीय ।  
-
-Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousness for righteousness, and not understanding, i.e., not knowing the beneficial words of Sri Krshna, said as follows: 'How can I slay Bhishma, Drona and others worthy of reverence? After slaying those elders, though they are intensely attached to enjoyments, how can I enjoy those very pleasures which are now being enjoyed by them? For, it will be mixed with their blood.
-
-पुनरपि  
-पुनरपि पार्थः  
-पार्थः  
-पार्थः स्नेहकारुण्यधर्माधर्मभयाकुलो  
-स्नेहकारुण्यधर्माधर्मभयाकुलो  
-स्नेहकारुण्यधर्माधर्मभयाकुलो भगवदुक्तं  
-भगवदुक्तं  
-भगवदुक्तं हिततमम्  
-हिततमम्  
-हिततमम् अजानन्  
-अजानन्  
-अजानन् इदम्  
-इदम्  
-इदम् उवाच  
-उवाच  
-उवाच - Now Arjuna replies in an  
-objectionalble tone to Krishna’s आक्षेप as he does not understand the fact that the युद्ध which  
-Krishna asked him to do would lead him परंपरया to परमनि:श्रेयस् and hence it is हिततम. Arjuna had  
-such अज्ञान due to अस्थानस्नेह etc. is indicated as ‘पुनरपि’ in bhashya. Here स्नेह – बन्धुस्नेह.  
-भीष्मद्रोणादिकान्  
-भीष्मद्रोणादिकान् – आदि here is as per द्रोणं च in mula sloka where चकार gives अनुक्तसमुच्चयार्थ.  
-गुरून्  
-गुरून् बहुमन्तव्य  
-ान्  
-बहुमन्तव्य  
-ान् – In  
-
-In
-
-In Mula sloka पूजार्हौ is indicated by बहुमन्तव्य  
-ान् or it could be for महानुभावान्.  
-They are as it is बहुमन्तव्य  
-ा: and being पितामह, धनुर्वेदाचार्य etc they are अत्यन्तबहुमन्तव्य  
-ा:  
-कथम्  
-कथम् अहं  
-अहं  
-अहं हनिष्यामि  
-हनिष्यामि  
-हनिष्यामि – They deserve to be worshipped with flowers etc and not doing so itself is  
-साहस and killing them would be अतिसाहस.  
-Mula sloka – अहम् इषुभि: प्रतियोत्स्यामि – अहम् indicates famous dynasty etc.. I am supposed to fight  
-against the opponents of गुरुs and how can I kill them? is the भाव of हनिष्यामि.  
-मधुसूदन, अरिसूदन – Arjuna is telling Krishna that he did not do anything like that to his own Guru  
-सान्दीपिनि etc. He killed मधु-कैटभ demons and he is also known as अरिसूदन – one who kills  
-
-enemies.
-
-Here by the term मधुसूदन, one who had conquered रजस्, तमस् and was always rooted in सत्व is  
-going to remove the रजस् and तमस् which are the causes of शोक is also indicated.  
-कथन्तरां  
-कथन्तरां - The meaning of Mula sloka हत्वार्थकामांस्तु गुरून् – the तु shabda shows this is much more  
-cruel compared to what was told in previous with कथं – so कथन्तराम्  
-
-
-भोगेष्वतिमात्रसक्तान्  
-भोगेष्वतिमात्रसक्तान् तान्  
-तान्  
-तान् हत्वा  
-हत्वा  
-हत्वा – अर्थं कामयन्ते or अर्थेषु कामो येषाम् - अर्थकामा: - If they had been निष्कामाs  
-then stealing their भोग would be tolerated but this is like stealing food from one who is very  
-
-hungry.
-
-तैः  
-तैः भुज्यमानान्  
-भुज्यमानान्  
-भुज्यमानान् तान्  
-तान्  
-तान् एव  
-एव  
-एव भोगान्  
-भोगान्  
-भोगान् तद्रुधिरेण  
-तद्रुधिरेण  
-तद्रुधिरेण उपसिच्य  
-उपसिच्य  
-उपसिच्य भुञ्जीय  
-भुञ्जीय  
-भुञ्जीय - It is more cruel than killing is meant here. The  
-
-pleasures got by killing gurus would bring to memory their being soaked in blood and become
-
-themselves दूषित.  
-तेषु  
-तेषु आसनेषु  
-आसनेषु  
-आसनेषु उपविश्य  
-उपविश्य  
-उपविश्य भुञ्जीय  
-भुञ्जीय  
-भुञ्जीय - उपसेचन – स्वयम् अद्यमानं सत् अन्यस्य अदनहेतु: - sitting in their own places  
-and having food which is रुधिरप्रदिग्धान् mixed with blood - becomes विपरीत.  
-Arjuna says – it is better to take up भिक्षाचर्य which is Brahmana Dharma instead of this क्षत्रियधर्म.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

@@ -17,6 +17,12 @@ title = "27 ब्रह्मणो हि"
 इति सामान्यतः सकल-फल-प्रदत्वं फलस्यानन्याधीनत्व-ख्यापनायोपपादितं;  
 तथात्रापि मध्यम-षट्क-प्रपञ्चित-फल-त्रय-प्रदातृत्वं प्रकृत-हेतुत्व-स्थापनार्थतयाऽनन्तर-श्लोकेनोच्यत इत्य् अभिप्रायेणाह -- **हि-शब्दो हेताव्** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अव्य यस्य That which never deteriorates अमॄतस्य is of the nature of not having re-birth ब्रह्मणश्च that realization of the true nature of Jivatman being dissociated from prakruti अहं प्रतिष्ठा for that also I am only the locus. शाश्वतस्य That which is the cause of benefit that is permanent धर्मस्य च for that Bhaktiyoga also I am only the cause. एकान्तिकस्य सुखस्य च I am only the cause of ultimate unparalleled bliss of eternal wealth.
+
+</details>
 </details>
 
 **हि** शब्दो हेतौ --  
@@ -78,6 +84,26 @@ The term 'hi' (for) denotes cause. I, who am to be served by unswerving Bhakti Y
 
 इति श्रुतिर् अपि दुःख-सहचारि-सुख-निषेध-परेति मन्तव्यम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+हि शब्दो हेतौ, - The word हि is in the sense of cause.
+
+यस्माद् अहम् अव्य भिचारिभक्तियोगेन अव्य भिचारिभक्तियोगेन सेवितः - for what reason I who is worshipped by bhaktiyoga that is unswerving and directed only towards ME,
+
+अमृतस्य अव्य यस्य च ब्रह्मणःब्र ह्मणः प्रतिष्ठा, - Am the support for a Jivatman in pure state being eternal, immutable and dissociated from Prakruti,
+
+तथा शाश्व शाश्वतस्य च धर्मस्य – And in the same way, for perfecting this Bhaktiyoga which is eternal dharma,
+
+अतिशयित नित्यैश्वर्यस्य ऐकान्तिकस्य च सुखस्य – And also for the bliss that is ultimate and of the form exceeding even the long lasting wealth,
+
+'वासुदेवः सर्वम्' (7 ' (7-19) इत्यादिना निर्दिष्टस्य ज्ञानिनः प्राप्यस्य सुखस्य इत्यर्थः – As told in ’Vasudeva is everything’ and other such pramanas, I am the Locus or support for the Bliss that is the ultimate goal of a Jnaani.
+
+Though here the word शाश्वतधर्म indicates the means, even then considering that what is told preceding and succeeding that is about the goal and since this is being taught along with them, this word is also to be taken to mean the goal only.
+
+'वासुदेवः सर्वम्' (7-19) इत्यादिना निर्दिष्टस्य ज्ञानिनः प्राप्यस्य सुखस्य इत्यर्थः – वासुदेवः सर्वमिति समहात्मा सुदुर्लभः - The Sukha which is attained by an एकान्ति, it is said as ऐकान्तिकसुख. What was told in 13th chapter while teaching the effects of क्षेत्र – such as इच्छाद्वेषः सुखं दुःखं.. एतत् क्षेत्रम् – it is not that sukha which is told here. What is said here is रसं ह्ये वायं लब्ध्वा आनन्दी भवति (तै.) and in chandogya, सुखम्त्वेव विजिज्ञासितव्य म् - भूमा वै तत् सुखम् etc. And the shruti अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः (8-12-1) – the प्रिय told is that which exists along with dukha. While the sukha in the state of liberation is निरतिशय and without any trace of dukha because there will no karma bandha.
+
+</details>
 </details>
 
 यद्यपि शाश्वत-धर्म-शब्दः प्रापक-वचनः,  
@@ -109,6 +135,16 @@ Although the expression 'eternal Dharma' is indicative of the conduct to be obse
 तद्-उभय-मध्य-पाठाद् अग्र्य-प्राय-न्यायेन प्राग्-उक्तम् ऐश्वर्यम् इह विवक्षितम् इति तत्-साधन-वाचिना तल्-लक्षणा युक्ता।  
 अत एवानेन कार्त-युग-धर्मो ऽपि न विवक्षितः।  
 ऐकान्तिक-सुख-साधनत्वेन तु पृथक् सो ऽनुसन्धातव्य इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+शाश्वत धर्म शब्दः - We have to note that here it is indicating प्राप्य and not प्रापक. It is said नारायणः शाश्वतधर्मगोप्ता (भा.मो. 343-5), कृष्णं धर्मं सनातनम्, रामो विग्रहवान् धर्मः etc. And अव्य भिचरितभक्तियोग here includes Prapatti also as a means but as an accessory to
+
+Bhaktiyoga here observes Swamy Deshikan.
+
+ॐतत्सदिति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायांब्र ह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे गुणत्रयविभागयोगो नाम चतुर्दशोऽध्यायः
+
 </details>
 </details>
 
@@ -145,6 +181,25 @@ The purport is this: It has been stated that seeking refuge with the Lord is the
 इति श्रीकवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु  
 श्रीमद्-भगवद्-रामानुज-प्रणीत-श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां चतुर्दशोऽध्यायः॥14॥
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एतद् उक्तं भवति - पूर्वत्र 'दैवी ह्ये षाह्ये षा गुणमयी मम माया दुरत्यया । मामेव ये प्रपद्यन्ते' (7 ' (7-14) इत्यारभ्य – This is the gist – earlier it was told starting with ‘This divine maaya which is mine only and w earlier it was told starting with ‘This divine maaya which is mine only and which is made of hich is made of three ualities and which can be perceived directly, is impossible to cross over. Those who surrender unto ME only become capable of crossing this maaya (7-14)’, 14)’,
+
+गुणात्ययस्य तत्पूर्वकाक्षरैश्वर्यभगवत्प्राप्तीनां च – For transcending the Prakruti made of three gunas and kruti made of three gunas and having achieved that, attaining wealth or self realization or Bhagavan, for all these,
+
+भगवत्प्रपत्त्येकोपायतायाः प्रतिपादितत्वात् – It was established that the only means is to surrender unto Bhagavan,
+
+तदेकान्तभगवत्प्रपत्त्येकोपायो गुणात्ययः तत्पूर्वकब्रह्मभावः च इति – for transcending the three qualities also and then attaining Brahma or Individual Self realization also, surrendering unto Bhagavan as the sole destination is the means.
+
+In this sloka, it is established that Paramatman is only the bestower of the three types of fruits taught in मध्यमषट्क - the mid six chapters. This is very similar to what is established in Brahma Sutra फलमत उपपत्तेः (वे.सू. 3-2-38). ब्र ह्मणः प्रतिष्ठा – The word ब्रह्म does not denote साक्षात् परब्रह्म here but it denotes Jivatman. Then Bhagavaan would not have said अहं ब्रह्मणः प्रतिष्ठा. What was told in ब्रह्मभूयाय कल्पते (14-26) as the pure essential nature of Jivatman is told by the word ब्रह्म here in secondary sense. The gist is Bhagavan is telling that HE is the support for such परिशुद्ध जीवात्म स्वरूप. In shastras two means are told for a मुमुक्षु – one desirous of getting liberated from samsara – as सिद्धोपाय and साध्योपाय. साध्योपाय is प्रपत्ति or भक्तियोग and सिद्धोपाय is Bhagavan HIMSELF. It is said श्रीमतः पूर्वसिद्धत्वात् सिद्धोपाय इहोच्यते – HE is the readily available means to attain HIMSELF. Here it is made clear that सिद्धोपाय is the main means for attaining HIM. HE is the ultimate resort.
+
+Bhaktiyoga or Prapatti cannot get moksha without Bhagavan’s grace but they help in securing HIS grace. So ultimately HIS grace is onlyt he means is the bhaava. For everything we have to surrender unto HIM. For starting bhaktiyoga, for taking it through without disturbances and for completion etc. At every step there will be obstructions due to our प्राचीन कर्म and वासना and at every step we need HIS grace to proceed. It is said तस्मिन् प्रसन्ने किमिहास्त्यलभ्यं धर्मार्थकामैरलमल्पकास्ते । समाश्रितात् ब्रह्मतरोरनन्तात् निस्संशयः मुक्तिफलप्रपातः ॥  
+Here the word प्रतिष्ठा is in the sense of आधार or support or locus etc. This includes controllership also नियमनत्व. It is well established in the Brahma Sutras and Upanishads that even for शुद्धात्मस्वरूप or pure essential nature of Jivatman, Paramatman only is the controller. Upanishad says एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः (बृ. 3-8-9) and the Brahma Sutra सा च प्रशासनात् (वे.सू. 1-3-11). अतिशयित-नित्यैश्वर्यस्य – The excellence is incomparable when compared to the pleasures experienced by Indra and other Gods which are meager. The word नित्य here only indicates that
+
+the pleasures of Indra and others last for a long time. But compared to the Sukha of the experience of Bhagavan, they are all very meager. Upanishad says
+
+</details>
 </details>
 </details>
 
@@ -167,409 +222,6 @@ Although the expression ‘Eternal Dharma’ (the eternal laws, promulgated in t
 [^gov_14_27_3]: The End, viz., Svarga etc., which would be gained by following the laws (rituals etc.,) laid down in the Vedas.
 
 The purport is that as declared in the Stanza: ‘Verily is this, My divine māyā, guṇā-imbued, and hard to surmount; but those who resort to Me alone as their Refuge pass this māyā’ (Gī: VII-14), and other stranzas following it, the surmounting of the qualities first and thence the securing of any of the goals (1) akshara (soul-gain), (2) aiṣvarya (material prosperity), (3) Bhagavat-prāpti (joining the Blessed Lord Himself), depends upon the Only Means being employed, viz: loving devotion to the Lord and praying Him to grant them. Thus it has now been shown that by means of Bhakti-yoga, the qualities are to be surmounted (Gī: XIV-26) and thence Brahma-state is attained (Gī: XIV-27).
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P50]] Sloka 14.27
-
-Sloka 14.27 ब्र  
-ह्मणोब्र  
-ह्मणो हि  
-हि  
-हि प्रतिष्ठाहममृतस्याव्य  
-यस्य  
-प्रतिष्ठाहममृतस्याव्य  
-यस्य च ।  
-शाश्वतस्य  
-शाश्वतस्य च धर्मस्य  
-धर्मस्य  
-धर्मस्य सुखस्यैकान्तिकस्य  
-सुखस्यैकान्तिकस्य  
-सुखस्यैकान्तिकस्य च ।।।।।।।। 27 ॥  
-27 ॥  
-अव्य  
-यस्य That which never deteriorates अमॄतस्य is of the nature of not having re-birth ब्रह्मणश्च  
-
-that
-
-realization of the true nature of Jivatman being dissociated from prakruti अहं प्रतिष्ठा for that also I  
-am only the locus. शाश्वतस्य That which is the cause of benefit that is permanent धर्मस्य च for that  
-Bhaktiyoga also I am only the cause. एकान्तिकस्य सुखस्य च I am only the cause of ultimate  
-
-unparalleled bliss of eternal wealth.
-
-हि  
-हि शब्दो  
-शब्दो  
-शब्दो हेतौ  
-हेतौ  
-हेतौ, , , , यस्माद्  
-यस्माद्  
-यस्माद् अहम्  
-अहम्  
-अहम् अव्य  
-भिचारिभक्तियोगेन  
-अव्य  
-भिचारिभक्तियोगेन सेवितः  
-सेवितः  
-सेवितः अमृतस्य  
-अमृतस्य  
-अमृतस्य अव्य  
-यस्य  
-अव्य  
-यस्य च ब्रह्मणःब्र  
-ह्मणःब्र  
-ह्मणः प्रतिष्ठा  
-प्रतिष्ठा  
-प्रतिष्ठा, , , , तथा  
-तथा  
-तथा शाश्वतस्य  
-शाश्वतस्य  
-शाश्वतस्य च  
-धर्मस्य  
-धर्मस्य अतिशयित  
-अतिशयित  
-अतिशयित नित्यैश्वर्यस्य  
-नित्यैश्वर्यस्य  
-नित्यैश्वर्यस्य ऐकान्तिकस्य  
-ऐकान्तिकस्य  
-ऐकान्तिकस्य च सुखस्य  
-सुखस्य  
-सुखस्य - 'वासुदेवः  
-वासुदेवः  
-वासुदेवः सर्वम्  
-सर्वम्  
-सर्वम्' (7  
-
-' (7 ' (7-9)
-
-9)
-
-9) इत्यादिना  
-इत्यादिना  
-इत्यादिना निर्दिष्ट  
-निर्दिष्ट  
-निर्दिष्टस्  
-यस्यस्यस्य ज्ञानिनः  
-ज्ञानिनः  
-ज्ञानिनः प्राप्यस्य  
-प्राप्यस्य  
-सुखस्य  
-सुखस्य इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । यद्यपि  
-यद्यपि  
-यद्यपि शाश्वतधर्मशब्दः  
-शाश्वतधर्मशब्दः  
-शाश्वतधर्मशब्दः प्रापकवचनः  
-प्रापकवचनः  
-प्रापकवचनः, , , , तथापि  
-तथापि  
-तथापि पूर्वोत्तरयोः  
-पूर्वोत्तरयोः  
-पूर्वोत्तरयोः प्राप्यरूपत्वेन  
-प्राप्यरूपत्वेन  
-प्राप्यरूपत्वेन तत्साहचर्याद्  
-तत्साहचर्याद्  
-तत्साहचर्याद् अयम्  
-अयम्  
-अयम् अपि  
-अपि  
-प्राप्यलक्षकः  
-प्राप्यलक्षकः । एतद्  
-एतद्  
-एतद् उक्तं  
-उक्तं  
-उक्तं भवति  
-भवति  
-भवति - पूर्वत्र  
-पूर्वत्र  
-पूर्वत्र 'दैवी  
-दैवी  
-दैवी ह्ये  
-षाह्ये  
-षा गुणमयी  
-गुणमयी  
-गुणमयी मम  
-मम  
-मम माया  
-माया  
-माया दुरत्यया  
-दुरत्यया  
-दुरत्यया । मामेव  
-मामेव  
-मामेव येयेयेये प्रपद्यन्ते  
-प्रपद्यन्ते  
-प्रपद्यन्ते' (7  
-
-' (7 ' (7-14)
-
-14)
-
-14) इत्यारभ्य  
-इत्यारभ्य  
-गुणात्ययस्य  
-गुणात्ययस्य तत्पूर्वकाक्षरैश्वर्यभगवत्प्राप्तीनां  
-तत्पूर्वकाक्षरैश्वर्यभगवत्प्राप्तीनां  
-तत्पूर्वकाक्षरैश्वर्यभगवत्प्राप्तीनां च भगवत्प्रपत्त्येकोपायतायाः  
-भगवत्प्रपत्त्येकोपायतायाः  
-भगवत्प्रपत्त्येकोपायतायाः प्रतिपादितत्वात्  
-प्रतिपादितत्वात्  
-प्रतिपादितत्वात् तदेकान्तभगवत्प्रपत्त्येकोपायो  
-तदेकान्तभगवत्प्रपत्त्येकोपायो  
-गुणात्ययः  
-गुणात्ययः तत्पूर्वकब्रह्मभावः  
-तत्पूर्वकब्रह्मभावः  
-तत्पूर्वकब्रह्मभावः च इति  
-इति  
-इति ।।।।।।।।  
-
-Page 50 of 53
-
-[[P51]] हि  
-हि शब्दो  
-शब्दो  
-शब्दो हेतौ  
-हेतौ  
-हेतौ, , , , - The word  
-
-The word
-
-The word हि  
-हि  
-हि is in the sense of cause.  
-
-is in the sense of cause.
-
-यस्माद्  
-यस्माद् अहम्  
-अहम्  
-अहम् अव्य  
-भिचारिभक्तियोगेन  
-अव्य  
-भिचारिभक्तियोगेन सेसेसेसेवितः  
-वितः  
-वितः - for what reason I who is worshipped by bhaktiyoga that is  
-
-for what reason I who is worshipped by bhaktiyoga that is unswerving and directed only towards ME,
-
-अमृतस्य अव्य  
-यस्य  
-यस्य च ब्रह्मणःब्र  
-ह्मणःब्र  
-ह्मणः प्रतिष्ठा  
-प्रतिष्ठा  
-प्रतिष्ठा, , , , - Am the support for a Jivatman in pure state being eternal,  
-
-Am the support for a Jivatman in pure state being eternal, immutable and dissociated from Prakruti,
-
-तथा  
-तथा शाश्व  
-शाश्व  
-शाश्वतस्य  
-तस्य  
-तस्य च धर्मस्य  
-धर्मस्य  
-धर्मस्य – And in the same way, for perfecting this Bhaktiyoga which is eternal  
-
-And in the same way, for perfecting this Bhaktiyoga which is eternal dharma,
-
-अतिशयित  
-अतिशयित नित्यैश्वर्यस्य  
-नित्यैश्वर्यस्य  
-नित्यैश्वर्यस्य ऐकान्तिकस्य  
-ऐकान्तिकस्य  
-ऐकान्तिकस्य च सुखस्य  
-सुखस्य  
-सुखस्य – And also for the bliss that is ultimate and and of the  
-
-And also for the bliss that is ultimate and and of the form exceeding even the long lasting wealth,
-
-'वासुदेवः  
-वासुदेवः  
-वासुदेवः सर्व  
-सर्व  
-सर्वम्म्म्म्' (7  
-
-' (7 ' (7-19)
-
-19)
-
-19) इत्यादिना  
-इत्यादिना  
-इत्यादिना निर्दिष्टस्  
-य  
-निर्दिष्टस्  
-य ज्ञानिनः  
-ज्ञानिनः  
-ज्ञानिनः प्राप्यस्य  
-प्राप्यस्य  
-प्राप्यस्य सुखस्य  
-सुखस्य  
-सुखस्य इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – As told in ’Vasudeva is  
-
-As told in ’Vasudeva is everything’ and other such pramanas, I am the Locus or support for the Bliss that is the ultimate goal of a Jnaani.
-
-यद्यपि  
-यद्यपि शाश्वतधर्मशब्दः  
-शाश्वतधर्मशब्दः  
-शाश्वतधर्मशब्दः प्रापकवचनः  
-प्रापकवचनः  
-प्रापकवचनः, , , , तथापि  
-तथापि  
-तथापि पूपूपूपूर्वोत्तरयोः  
-र्वोत्तरयोः  
-र्वोत्तरयोः प्राप्यरूपत्वेन  
-प्राप्यरूपत्वेन  
-प्राप्यरूपत्वेन तत्साहचर्याद्  
-तत्साहचर्याद्  
-तत्साहचर्याद् अयम्  
-अयम्  
-अयम् अपि  
-अपि  
-अपि प्राप्यलक्षकः  
-प्राप्यलक्षकः  
-प्राप्यलक्षकः – Though  
-
-Though here the word
-
-here the word शाश्वतधर्म  
-शाश्वतधर्म  
-शाश्वतधर्म indicates the means, even then considering that what is told preceding  
-
-indicates the means, even then considering that what is told preceding and succeeding that is about the goal and since this is being taught along with them, and succeeding that is about the goal and since this is being taught along with them, this word this word is also to be taken to mean the goal only.
-
-एतद्  
-एतद् उक्तं  
-उक्तं  
-उक्तं भवति  
-भवति  
-भवति - पूर्वत्र  
-पूर्वत्र  
-पूर्वत्र 'दैवी  
-दैवी  
-दैवी ह्ये  
-षाह्ये  
-षा गुणमयी  
-गुणमयी  
-गुणमयी मम  
-मम  
-मम माया  
-माया  
-माया दुरत्यया  
-दुरत्यया  
-दुरत्यया । मामेव  
-मामेव  
-मामेव येयेयेये प्रपद्यन्ते  
-प्रपद्यन्ते  
-प्रपद्यन्ते' (7  
-
-' (7 ' (7-14)
-
-14)
-
-14) इत्यारभ्य  
-इत्यारभ्य  
-इत्यारभ्य – This is the  
-
-This is the gist gist – earlier it was told starting with ‘This divine maaya which is mine only and w earlier it was told starting with ‘This divine maaya which is mine only and w earlier it was told starting with ‘This divine maaya which is mine only and which is made of hich is made of three ualities and which can be perceived directly, is impossible to cross over. Those who surrender unto ME only become capable of crossing this maaya (7 surrender unto ME only become capable of crossing this maaya (7-14)’, 14)’,
-
-गुणात्ययस्य  
-गुणात्ययस्य तत्पूर्वकाक्षरैश्वर्यभगवत्प्राप्तीनां  
-तत्पूर्वकाक्षरैश्वर्यभगवत्प्राप्तीनां  
-तत्पूर्वकाक्षरैश्वर्यभगवत्प्राप्तीनां च – For transcending the Pra  
-
-For transcending the Pra For transcending the Prakruti made of three gunas and kruti made of three gunas and having achieved that, attaining wealth or self realization or Bhagavan, for all these,
-
-भगवत्प्रपत्त्येकोपायतायाः  
-भगवत्प्रपत्त्येकोपायतायाः प्रतिपादितत्वात्  
-प्रतिपादितत्वात्  
-प्रतिपादितत्वात् – It was established that the only means is to surrender unto  
-
-It was established that the only means is to surrender unto Bhagavan, Page 51 of 53
-
-[[P52]] तदेकान्तभगवत्प्रपत्त्येको  
-तदेकान्तभगवत्प्रपत्त्येकोपायो  
-पायो  
-पायो गुणात्ययः  
-गुणात्ययः  
-गुणात्ययः तत्पूर्वकब्रह्मभावः  
-तत्पूर्वकब्रह्मभावः  
-तत्पूर्वकब्रह्मभावः च इति  
-इति  
-इति – for transcending the three qualities also  
-
-for transcending the three qualities also and then attaining Brahma or Individual Self realization also, surrendering unto Bhagavan as the sole destination is the means.
-
-In this sloka, it is established that Paramatman is only the bestower of the three types of fruits
-
-taught in मध्यमषट्क - the mid six chapters. This is very similar to what is established in Brahma  
-Sutra फलमत उपपत्ते: (वे.सू. 3-2-38). ब्र  
-ह्मण: प्रतिष्ठा – The word ब्रह्म does not denote साक्षात् परब्रह्म here but it denotes Jivatman. Then  
-Bhagavaan would not have said अहं ब्रह्मण: प्रतिष्ठा. What was told in ब्रह्मभूयाय कल्पते (14-26) as the  
-pure essential nature of Jivatman is told by the word ब्रह्म here in secondary sense. The gist is  
-Bhagavan is telling that HE is the support for such परिशुद्ध जीवात्म स्वरूप.  
-In shastras two means are told for a मुमुक्षु – one desirous of getting liberated from samsara – as  
-सिद्धोपाय and साध्योपाय. साध्योपाय is प्रपत्ति or भक्तियोग and सिद्धोपाय is Bhagavan HIMSELF. It is said  
-श्रीमत: पूर्वसिद्धत्वात् सिद्धोपाय इहोच्यते – HE is the readily available means to attain HIMSELF. Here it  
-is made clear that सिद्धोपाय is the main means for attaining HIM. HE is the ultimate resort.  
-
-Bhaktiyoga or Prapatti cannot get moksha without Bhagavan’s grace but they help in securing HIS grace. So ultimately HIS grace is onlyt he means is the bhaava. For everything we have to surrender unto HIM. For starting bhaktiyoga, for taking it through without disturbances and for
-
-completion etc. At every step there will be obstructions due to our प्राचीन कर्म and वासना and at  
-every step we need HIS grace to proceed. It is said तस्मिन् प्रसन्ने किमिहास्त्यलभ्यं  
-धर्मार्थकामैरलमल्पकास्ते । समाश्रितात् ब्रह्मतरोरनन्तात् निस्संशय: मुक्तिफलप्रपात: ॥  
-Here the word प्रतिष्ठा is in the sense of आधार or support or locus etc. This includes controllership  
-also नियमनत्व. It is well established in the Brahma Sutras and Upanishads that even for  
-शुद्धात्मस्वरूप or pure essential nature of Jivatman, Paramatman only is the controller. Upanishad  
-says एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठत: (बृ. 3-8-9) and the Brahma Sutra सा च  
-प्रशासनात् (वे.सू. 1-3-11).  
-अतिशयित-नित्यैश्वर्यस्य – The excellence is incomparable when compared to the pleasures  
-experienced by Indra and other Gods which are meager. The word नित्य here only indicates that  
-
-Page 52 of 53 [[P53]] the pleasures of Indra and others last for a long time. But compared to the Sukha of the experience of Bhagavan, they are all very meager. Upanishad says
-
-'वासुदेवः सर्वम्' (7-19) इत्यादिना निर्दिष्टस्  
-य ज्ञानिनः प्राप्यस्य सुखस्य इत्यर्थः – वासुदेव: सर्वमिति समहात्मा सुदुर्लभ: -  
-The Sukha which is attained by an एकान्ति, it is said as ऐकान्तिकसुख.  
-What was told in 13th chapter while teaching the effects of क्षेत्र – such as इच्छाद्वेष: सुखं दु:खं .. एतत्  
-क्षेत्रम् – it is not that sukha which is told here. What is said here is रसं ह्ये  
-वायं लब्ध्वा आनन्दी भवति (तै.)  
-and in chandogya, सुखम्त्वेव विजिज्ञासितव्य  
-म् - भूमा वै तत् सुखम् etc. And the shruti अशरीरं वाव सन्तं न  
-प्रियाप्रिये स्पृशत: (8-12-1) – the प्रिय told is that which exists along with dukha. While the sukha in  
-the state of liberation is निरतिशय and without any trace of dukha because there will no karma  
-
-bandha.
-
-शाश्वत धर्म शब्द: - We have to note that here it is indicating प्राप्य and not प्रापक. It is said नारायण:  
-शाश्वतधर्मगोप्ता (भा.मो. 343-5), कृष्णं धर्मं सनातनम्, रामो विग्रहवान् धर्म: etc.  
-And अव्य  
-भिचरितभक्तियोग here includes Prapatti also as a means but as an accessory to  
-
-Bhaktiyoga here observes Swamy Deshikan.
-
-ॐतत्सदिति  
-ॐतत्सदिति श्रीमद्भगवद्गीतासु  
-श्रीमद्भगवद्गीतासु  
-श्रीमद्भगवद्गीतासु उपनिषत्सु  
-उपनिषत्सु  
-उपनिषत्सु ब्रह्मविद्यायांब्र  
-ह्मविद्यायांब्र  
-ह्मविद्यायां योगशास्त्रे  
-योगशास्त्रे  
-योगशास्त्रे श्रीकृष्णार्जुनसंवादे  
-श्रीकृष्णार्जुनसंवादे  
-श्रीकृष्णार्जुनसंवादे गुणत्रयविभागयोगो  
-गुणत्रयविभागयोगो  
-गुणत्रयविभागयोगो नाम  
-नाम  
-चतुर्दशोऽध्यायः  
-
-Page 53 of 53
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

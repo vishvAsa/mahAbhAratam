@@ -26,6 +26,22 @@ Others endeavour towards the restraint of the senses like ear and the rest, i.e.
 तथा निष्ठा-शब्दे ऽपि।  
 अत्र प्रतीन्द्रियं संयम-भेदात् **संयमाग्निषु** इति बहु-वचनम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अन्ये Some other Karmayogis श्रोत्रादीनि इन्द्रियाणि संयमाग्निषु जुह्वति perform Homa with Indriyas such as shrotra etc. in the fire of restraint अन्ये Some others, शब्दादीन् विषयान् इन्द्रियाग्निषु जुह्वति perform homa with the objects of senses such as shabda, sparsha etc. in the fires of indriyas or sense organs.
+
+Some other Karmayogis put efforts to control the sense organs such as sense of hearing and others. Some other Yogis concentrate on eliminating the tendency of deep involvement of the senses in the objects of senses such as sound, touch and others.
+
+Here there is a depiction of performance of Yaga with the sense organs as havis etc. The sense organs of hearing etc are not materials which are offered in sacrifices. The act of controlling told as fire (संयमाग्नि) here is also not in real sense. So the meaning is to be taken as controlling the sense organs from all activities and this is common to all karmayogis. So जुह्वति is commented as प्रयतन्ते. The plural संयमाग्निषु – shows the act of controlling is different for each sense organ.
+
+शब्दादीन् विषयानन्ये इन्द्रियाग्निषु जुह्वति is not offering the sense objects to the sense organs but it is about preventing the senses from involving in sense objects with interest.
+
+The word श्रोत्रादीनि talks of controlling the sense organs. The part शब्दादीन् विषयान् is about sense objects and controlling the mind. This is inline with what is told in Kathopanishat – इन्द्रियेभ्यः पराः ह्य र्थाः अर्थेभ्यश्च परं मनः (कठ. 1-3-10). Controlling with respect to objects of senses (विषय नियमन) is avoiding contact with those objects by which interest in them is removed.
+
+The meaning of होम in इन्द्रियाग्निs of शब्दादिविषयs is destroying the association with objects. When havis is offered in homa, it gets destroyed. Similarly destroying the contact with sense objects is told here. The first half is about preventing the senses from coming into contact with the objects while the second half is about making the sense objects not have any effect even if they come into contact.
+
+</details>
 </details>
 
 **शब्दादीन् विषयान् अन्ये** योगिन इन्द्रियाणां शब्दादि-विषय-प्रवणता-निवारणे प्रयतन्ते।
@@ -57,6 +73,12 @@ Other Yogins endeavour to prevent the attachment of the senses to sound and othe
 **विषय-प्रवणता-निवारण** इत्य् अनेनात्यन्त-समस्त-विषय-निवृत्तेर् दुष्करत्वान्  
 निषिद्धादिभ्यो ऽत्यन्त-निवारणं, धर्माविरुद्धेष्व् अति-सङ्ग-निवृत्तिश् च विवक्षिता।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+विषयप्रवणतानिवारण – Since it is not possible to completely eliminate the contact with all sense objects or their effects, it is mainly about those which are prohibited and with respect to those which are not against dharma (धर्म-अविरुद्ध), not being too involved.
+
+</details>
 </details>
 </details>
 
@@ -71,86 +93,6 @@ Other Yogins endeavour to prevent the attachment of the senses to sound and othe
 I. e., Others engage in endeavours to control the senses.
 
 Other (karma)-yogīs strive to appease the appetites which the senses feel towards gratifying themselves by coming in contact with their respective objects.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P73]] Sloka 26
-
-श्रोत्रादीनीन्द्रियाण्यन्ये  
-श्रोत्रादीनीन्द्रियाण्यन्ये संयमाग्निषु  
-संयमाग्निषु  
-संयमाग्निषु जुह्वति  
-जुह्वति  
-जुह्वति ।  
-शब्दादीन्विषयान  
-शब्दादीन्विषयानन्ये  
-न्ये  
-न्ये इन्द्रियाग्निषु  
-इन्द्रियाग्निषु  
-इन्द्रियाग्निषु जुह्वति  
-जुह्वति  
-जुह्वति ।।।।।।।। 26 ॥  
-26 ॥  
-अन्ये Some other Karmayogis श्रोत्रादीनि इन्द्रियाणि संयमाग्निषु जुह्वति perform Homa with Indriyas such  
-as shrotra etc. in the fire of restraint अन्ये Some others, शब्दादीन् विषयान् इन्द्रियाग्निषु जुह्वति perform  
-
-homa with the objects of senses such as shabda, sparsha etc. in the fires of indriyas or sense organs.
-
-अन्ये  
-अन्ये श्रोत्रादीनाम्  
-श्रोत्रादीनाम्  
-श्रोत्रादीनाम् इन्द्रियाणां  
-इन्द्रियाणां  
-इन्द्रियाणां संयमने  
-संयमने  
-संयमने प्रयतन्ते  
-प्रयतन्ते  
-प्रयतन्ते । अन्ये  
-अन्ये  
-अन्ये योगिनः  
-योगिनः  
-योगिनः इन्द्रियाणां  
-इन्द्रियाणां  
-इन्द्रियाणां शब्दादिविषयप्रवणतानिवारणे  
-शब्दादिविषयप्रवणतानिवारणे  
-शब्दादिविषयप्रवणतानिवारणे प्रयतन्ते  
-प्रयतन्ते  
-प्रयतन्ते ।  
-
-Some other Karmayogis put efforts to control the sense organs such as sense of hearing and others. Some other Yogis concentrate on eliminating the tendency of deep involvement of the senses in the objects of senses such as sound, touch and others.
-
-अन्ये श्रोत्रादीनाम् इन्द्रियाणां संयमने प्रयतन्ते । अन्ये योगिनः इन्द्रियाणां शब्दादिविषयप्रवणतानिवारणे प्रयतन्ते ।  
-
-Here there is a depiction of performance of Yaga with the sense organs as havis etc. The sense organs of hearing etc are not materials which are offered in sacrifices. The act of controlling told
-
-as fire (संयमाग्नि) here is also not in real sense. So the meaning is to be taken as controlling the  
-sense organs from all activities and this is common to all karmayogis. So जुह्वति is commented  
-as प्रयतन्ते.  
-The plural संयमाग्निषु – shows the act of controlling is different for each sense organ.  
-
-Page 73 of 105
-
-[[P74]] शब्दादीन् विषयानन्ये इन्द्रियाग्निषु जुह्वति is not offering the sense objects to the sense organs but it is  
-
-about preventing the senses from involving in sense objects with interest.
-
-The word श्रोत्रादीनि talks of controlling the sense organs. The part शब्दादीन् विषयान् is about sense  
-objects and controlling the mind. This is inline with what is told in Kathopanishat – इन्द्रियेभ्य: परा: ह्य  
-र्था: अर्थेभ्यश्च  
-परं मन: (कठ. 1-3-10). Controlling with respect to objects of senses (विषय नियमन) is  
-
-avoiding contact with those objects by which interest in them is removed.
-
-The meaning of होम in इन्द्रियाग्निs of शब्दादिविषयs is destroying the association with objects. When  
-
-havis is offered in homa, it gets destroyed. Similarly destroying the contact with sense objects is told here. The first half is about preventing the senses from coming into contact with the objects while the second half is about making the sense objects not have any effect even if they come into contact.
-
-विषयप्रवणतानिवारण – Since it is not possible to completely eliminate the contact with all sense  
-
-objects or their effects, it is mainly about those which are prohibited and with respect to those
-
-which are not against dharma (धर्म-अविरुद्ध), not being too involved.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

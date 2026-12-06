@@ -19,6 +19,14 @@ title = "16 तत्रैवं सति"
 नियन्त्रन्तर-निरपेक्ष-स्वाभाविक-कर्तृत्व-भ्रमस्य  
 देहाद्यात्म-भ्रमवतां चानेकाधीने कर्मण्य् अनन्याधीनत्वाभिमानस्य निवारणम् अकर्तृत्वानुसन्धानम् इत्य् उच्यते -- **तत्रैवम्** इति श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 18.16 18.16
+
+एवं सति Thus Jivatma’s doership being given by Paramatman, तत्र in karma यः one who केवलम् आत्मानं तु कर्तारं पश्यति thinks that only his self is the doer सः दुर्मतिः such a one with the wrong understanding अकृतबुद्धित्वात् because of not having the true understanding न पश्यति does not see the doer as should be seen.
+
+</details>
 </details>
 
 **एवं** वस्तुतः परमात्मानुमति-पूर्वके जीवात्मनः कर्तृत्वे **सति तत्र** कर्मणि  
@@ -52,6 +60,22 @@ title = "16 तत्रैवं सति"
 इत्यादिभिः शास्त्रैर् द्रव्यान्तरेण संहननस्य  
 ज्ञान-चिकीर्षाद्याधारतया सहकारिभिः सम्भूय-कर्तृत्वस्य च स्थापनात्।  
 अन्यथाऽत्रापि "पञ्चैते तस्य हेतवः" \[18।15\] इति कर्तुरपि हेतुत्वेन परिगणनस्य भङ्ग-प्रसङ्गाद् इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवं वस्तुतः परमात्मानुमतिपूर्वके जीवात्मनः कर्तृत्वे सति,- Thus in reality Jivatman having doership ity Jivatman having doership supported by Paramatman’s consent,
+
+तत्र - कर्मणि– tatra means in karmas that are performed,
+
+केवलम् आत्मानम् एव कर्तारं यः पश्यति, - one who sees self only as the doer,
+
+स दुर्मतिः - विपरीतमतिः, - such a one with wrong understanding, ing,
+
+अकृतबुद्धित्वात् - अनिष्पन्नयथावस्थितवस्तु-बुद्धित्वात्, - due to not having the right knowledge about things,
+
+आत्मानम् – means one’s own self अकृतबुद्धित्वात् – Here अकृतबुद्धिः means the intellect that is not formed or refined from the study of adhyaatma shastras.
+
 </details>
 </details>
 
@@ -93,6 +117,22 @@ For, It does not perceive the agent as It really is, since It possesses an 'uncu
 स्वभावार्थ-शास्त्र-प्राप्त-व्यतिरिक्तेषु न प्रवर्तेत;  
 अवश्य-कर्तव्येषु स्वभावादि-प्राप्तेष्व् अपि स्वस्मिन्न् अधिष्ठानादिषु च यथांशं कर्म-बन्धनम् अस्य प्रवर्तेतेति हृदयम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+न पश्यति - न यथावस्थितं कर्तारं पश्यति – does not see – means does not perceive the doer as should be perceived.
+
+A doubt may arise here: Thus despite the existence of five causes, Atman is the actual doer. While being so, if one has to think that Atman is not the doer – does it not lead to bhraanti (confusion or false perception) is the question. One cannot given up doership for the sake of protecting vidhi, nishedha etc. It cannot be said that the doership that does not recognize body, senses etc as the supporting instruments is negated because that question does not arise here. Because no one can think that they can do work without body, senses, and other instruments etc.
+
+The answer is: The essence of अकर्तृत्वानुसन्धान is getting rid of the thought that one has natural doership without the need for another controller. The thought which makes one to get rid of the idea that a karma which is dependent on several entities is controlled by only Self is akartrutvaanusandhaana. That is explained in this sloka.
+
+यः पश्यति सः न पश्यति – It may look like contradicting here – it says one who sees does not see.
+
+The meaning is that though one sees since it is not as per reality it is as good as not seeing. So explained in bhashya as न यथावस्थितं पश्यति. And what is it that one does not see properly – that is कर्तारम् the agent.
+
+Sloka
+
+</details>
 </details>
 </details>
 
@@ -101,167 +141,6 @@ For, It does not perceive the agent as It really is, since It possesses an 'uncu
 'It being so, whoso looketh on his mere self as the actor, is one of warped will. He seeth not, since enlightenment hath not dawned (on him as yet).'
 
 In verity, the agentship of Jīvātma is subject to the sanction of Paramātma; and such being the case, should one fancy that one's own self is the actor in all independence, he is to be considered as durmati, or one whose understanding (or will) is perverted. And since no enlightenment (or wisdom) has yet bloomed in his case, he sees not, i.e., sees not every other necessary factor that is needed to constitute his agentship.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P47]] Sloka 18.16 18.16
-
-तत्रैवं  
-तत्रैवं सति  
-सति  
-सति कर्तारमात्मानं  
-कर्तारमात्मानं  
-कर्तारमात्मानं केवलं  
-केवलं  
-केवलं तुतुतुतु यः  
-यः  
-यः ।  
-पश्यत्यकृतबुद्धित्वान्न  
-पश्यत्यकृतबुद्धित्वान्न स पश्यति  
-पश्यति  
-पश्यति दुर्मतिः  
-दुर्मतिः  
-दुर्मतिः ।।।।।।।। 16 ॥  
-16 ॥  
-एवं सति Thus Jivatma’s doership being given by Paramatman, तत्र in karma य: one who केवलम्  
-आत्मानं तु कर्तारं पश्यति thinks that only his self is the doer स: दुर्मति: such a one with the wrong  
-understanding अकृतबुद्धित्वात् because of not having the true understanding न पश्यति does not see  
-
-the doer as should be seen.
-
-एवं  
-एवं वस्तुतः  
-वस्तुतः  
-वस्तुतः परमात्मानुमतिपूर्वके  
-परमात्मानुमतिपूर्वके  
-परमात्मानुमतिपूर्वके जीवात्मनः  
-जीवात्मनः  
-जीवात्मनः कर्तृ  
-कर्तृ  
-कर्तृत्वे  
-त्वे  
-त्वे सति  
-सति  
-सति, तत्रतत्रतत्रतत्र - कर्मणि  
-कर्मणि  
-कर्मणि केवलम्  
-केवलम्  
-केवलम् आत्मानम्  
-आत्मानम्  
-आत्मानम् एव  
-एव  
-एव कर्तारं  
-कर्तारं  
-कर्तारं यः  
-यः  
-यः पश्यति  
-पश्यति  
-पश्यति, , , , स  
-दुर्मतिः  
-दुर्मतिः - विपरीतमतिः  
-विपरीतमतिः  
-विपरीतमतिः, , , , अकृतबुद्धित्वात्  
-अकृतबुद्धित्वात्  
-अकृतबुद्धित्वात् - अनिष्पन्नयथावस्थितवस्तु  
-अनिष्पन्नयथावस्थितवस्तु  
-अनिष्पन्नयथावस्थितवस्तु-बुद्धित्वात्  
-बुद्धित्वात्  
-बुद्धित्वात्, न पश्यति  
-पश्यति  
-पश्यति - न यथावस्थितं  
-यथावस्थितं  
-यथावस्थितं कर्तारं  
-कर्तारं  
-कर्तारं पश्यति  
-पश्यति  
-।  
-एवं  
-एवं वस्तुतः  
-वस्तुतः  
-वस्तुतः परमात्मानुमतिपूर्वके  
-परमात्मानुमतिपूर्वके  
-परमात्मानुमतिपूर्वके जीवात्मनः  
-जीवात्मनः  
-जीवात्मनः कर्तृत्वे  
-कर्तृत्वे  
-कर्तृत्वे सति  
-सति  
-सति,- Thus in real  
-
-Thus in real Thus in reality Jivatman having doership ity Jivatman having doership supported by Paramatman’s supported by Paramatman’s consent consent consent,
-
-तत्रतत्रतत्रतत्र - कर्मणि  
-कर्मणि  
-कर्मणि– tatra means in karmas that are performed,  
-
-tatra means in karmas that are performed,
-
-केवलम्  
-केवलम् आत्मानम्  
-आत्मानम्  
-आत्मानम् एव  
-एव  
-एव कर्तारं  
-कर्तारं  
-कर्तारं यः  
-यः  
-यः पश्यति  
-पश्यति  
-पश्यति, , , , - one who sees self only as the doer,  
-
-one who sees self only as the doer,
-
-स दुर्मतिः  
-दुर्मतिः  
-दुर्मतिः - विपरीतमतिः  
-विपरीतमतिः  
-विपरीतमतिः, , , , - such a one with wrong understand  
-
-such a one with wrong understand such a one with wrong understanding, ing,
-
-अकृतबुद्धित्वात्  
-अकृतबुद्धित्वात् - अनिष्पन्नयथावस्थितवस्तु  
-अनिष्पन्नयथावस्थितवस्तु  
-अनिष्पन्नयथावस्थितवस्तु-बुद्धित्वात्  
-बुद्धित्वात्  
-बुद्धित्वात्, - due to not having the right knowledge about  
-
-due to not having the right knowledge about things,
-
-न पश्यति  
-पश्यति  
-पश्यति - न यथावस्थितं  
-यथावस्थितं  
-यथावस्थितं कर्तारं  
-कर्तारं  
-कर्तारं पश्यति  
-पश्यति  
-पश्यति – does not see  
-
-does not see does not see – means does not perceive the doer as should means does not perceive the doer as should be perceived.
-
-A doubt may arise here: Thus despite the existence of five causes, Atman is the actual doer. While being so, if one has to think that Atman is not the doer – does it not lead to bhraanti (confusion or false perception) is the question. One cannot given up doership for the sake of protecting vidhi, nishedha etc. It cannot be said that the doership that does not recognize body, senses etc as the supporting instruments is negated because that question does not arise here. Because no one can think that they can do work without body, senses, and other instruments etc.
-
-Page 47 of 83
-
-[[P48]] The answer is : The essence of अकर्तृत्वानुसन्धान is getting rid of the thought that one has natural  
-
-doership without the need for another controller. The thought which makes one to get rid of the idea that a karma which is dependent on several entities is controlled by only Self is akartrutvaanusandhaana. That is explained in this sloka.
-
-आत्मानम् – means one’s own self  
-अकृतबुद्धित्वात् – Here अकृतबुद्धि: means the intellect that is not formed or refined from the study of  
-
-adhyaatma shastras.
-
-य: पश्यति स: न पश्यति – It may look like contradicting here – it says one who sees does not see.  
-
-The meaning is that though one sees since it is not as per reality it is as good as not seeing. So
-
-explained in bhashya as न यथावस्थितं पश्यति. And what is it that one does not see properly – that  
-is कर्तारम् the agent.  
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

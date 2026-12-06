@@ -19,6 +19,22 @@ title = "25 लभन्ते"
 सर्व-भूत-हिते-रतत्वं नाम सम-दर्शित्वेऽत्यन्तान्तरङ्गं साधनम् उपदिश्यते --  
 **लभन्त** इति श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+छिन्नद्वैधाः Having cutoff the effects of the dualities or pairs of opposites यतात्मानः and established the mind in the Self alone सर्वभूतहितेरताः being always interested in the welfare of everyone just like looking after oneself ऋषयः capable of attaining the vision of the Self क्षीणकल्मषाः having got rid of defects which are obstructing self realization ब्रह्मनिर्वाणं लभन्ते attain the bliss of the experience of the Self.
+
+छिन्नद्वैधाः means those who do not get affected by the dualities of life such as heat, cold and so: means those who do not get affected by the dualities of life such as heat, cold and so on, on, यतात्मानः - means those who have established their mind in the Self only, सर्वभूतहितेरताः -
+
+those who are devoted to only doing good to others just as one does for oneself, ust as one does for oneself, ऋषयः - those who perceive directly - meaning those interested in getting the vision of the Self, they attain the vision of the Self having got rid of all obstacles to self realization.
+
+The practices that one should adopt to perfect the knowledge of the form of समदर्शित्व –
+
+perceiving everyone as equal due to their essential nature of consciousness was taught in five slokas from 20th till 25th. In the 20th sloka, न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम्, getting rid of ovejoy or anxiety towards likes and dislikes was taught. In the 21st sloka, बा पर्शेष्वसक्तात्मा विन्दत्यात्मनि यः सुखम् - detachment from external senses was taught. In the 22nd, ये हि संस्पर्शजा भोगा दुःखयोनय एव ते – seeing the defects in external senses was taught, in the 24th sloka, शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात् – controlling the force of desire and anger was taught as necessary and in the 25th, योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः – such a one should find all kinds of enjoyments in the experience of the self alone was taught. Now the first of them, namely tolerating the dualities is reminded and the aspect of
+
+सर्वभूतहितेरतिव which is a very close and immediate means to achieving समदर्शित्व is taught. छिन्नद्वैधाः - शीतोष्णादिद्वन्द्वैः विमुक्ताः – The word छिन्नद्वैधाः is not meaning negation of the nature of duality. So Bhashya says those who have got rid of dualities or pairs of opposites such as heat, cold and so on.
+
+</details>
 </details>
 
 **छिन्न-द्वैधाः** शीतोष्णादि-द्वन्द्वैर् विमुक्ताः,
@@ -52,6 +68,12 @@ title = "25 लभन्ते"
 नियन्तव्येषु प्रधानं मन इहात्म-शब्देनोच्यते।  
 नियमनं च तस्योचित-विषय-व्यवस्थापनम् इत्य् अभिप्रायेणात्मन्य् एव  
 **नियमित-मनस** इत्युक्तम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यतात्मानः - आत्मनि एव नियमितमनसः – Among those which need to be controlled, mind is primary one. That is indicated by the word आत्म here. Controlling the mind means making it to be established in the right object. So आत्मन्येव नियतमनसः is bhashya. सर्वभूतहिते रताः - आत्मवत् सर्वेषां भूतानां हितेषु एव निरताः – As told in Mahabharata, Deshika says by the परमर्षि, the seer of पन्ञ्चमवेद – ‘श्रूयतां धर्मसर्वस्वं श्रुत्वा चाप्यवधार्यताम् । आत्मनः प्रतिकूलानि परेषां न समाचरेत् ॥‘, Bhashya uses आत्मवत् and हितेष्वेव with अवधारण. The word सर्व in सर्वभूतहितेरताः includes oneself and other selves too. After listening to all instructions from a preceptor, one should make them firm in his mind and then should obstain from doing anything which is not desirable to one to others also.
+
 </details>
 </details>
 
@@ -89,6 +111,12 @@ The sages are seers who are devoted to the vision of the self.
 एवम् अवस्थितस्य परिशुद्धान्योन्य-सदृशात्म-स्वरूप-साक्षात्कार-वत्त्वम्  
 अपि शब्देन विवक्षितम् इति ज्ञापनायाह -- **द्रष्टार** इति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ऋषयः - द्रष्टारः, आत्मावलोकनपरा – Indicates perceiving directly the nature of the Self which is most pure and is similar in all.
+
+</details>
 </details>
 
 य एवम्-भूतास् ते **क्षीणा**शेषात्म-प्राप्ति-विरोधि-**कल्मषा ब्रह्म-निर्वाणं लभन्ते।**
@@ -107,6 +135,12 @@ Those persons who are like this have all their impurities, which are incompatibl
 > न हि ज्ञानेन सदृशं पवित्रम् इह विद्यते \[4।38\]
 
 इति ज्ञानस्य कल्मष-निवर्तकत्वं प्रागेवोक्तम् इह स्मारितम्।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+ये एवंभूताः ते क्षीणाशेषात्मप्राप्तिविरोधिकल्मषाः ब्रह्मनिर्वाणं लभन्ते – As a result of attaining such vision of the Self, one would get rid of all obstacles is indicated by क्षीणकल्मषाः which is अनिष्टनिवृत्ति and the इष्टप्राप्ति is indicated as ब्रह्मनिर्वाणं लभन्ते – the bliss of the experience of Self. ब्रह्म here is Jivatman. It also reminds that knowledge is purifying in nature as told न हि ज्ञानेन सदृशम् पवित्रमिह विद्यते.
+
 </details>
 </details>
 
@@ -136,137 +170,6 @@ Sarva-bhūta-hite ratāḥ = Those who ever wish for all other creatures, the ha
 Rishis are the intent Seers of ātma. Those who are of this description get rid of all the impurities that are hostile to the realization of ātma, and then obtain brahma-nirvāṇa (ātma-bliss).
 
 That brahma (ātma) is very accessible (i.e., most easily reached) is now explained:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P55]] Sloka 25
-
-लभन्ते  
-लभन्ते ब्रह्मनिर्वाणमृषयःब्र  
-ह्मनिर्वाणमृषयःब्र  
-ह्मनिर्वाणमृषयः क्षीणकल्मषाः  
-क्षीणकल्मषाः  
-क्षीणकल्मषाः ।  
-छिन्नद्वैधा  
-छिन्नद्वैधा यतात्मानः  
-यतात्मानः  
-यतात्मानः सर्वभूतहिते  
-सर्वभूतहिते  
-सर्वभूतहिते रताः  
-रताः  
-रताः ।।।।।।।। 25 ॥  
-25 ॥  
-छिन्नद्वैधा: Having cutoff the effects of the dualities or pairs of opposites यतात्मान: and established  
-the mind in the Self alone सर्वभूतहितेरता: being always interested in the welfare of everyone just  
-like looking after oneself ऋषय: capable of attaining the vision of the Self क्षीणकल्मषा: having got  
-rid of defects which are obstructing self realization ब्रह्मनिर्वाणं लभन्ते attain the bliss of the  
-
-experience of the Self.
-
-छिन्नद्वैधाः  
-छिन्नद्वैधाः - शीतोष्णादिद्वन्द्वैः  
-शीतोष्णादिद्वन्द्वैः  
-शीतोष्णादिद्वन्द्वैः विमुक्ताः  
-विमुक्ताः  
-विमुक्ताः, , , , यतात्मानः  
-यतात्मानः  
-यतात्मानः - आत्मनि  
-आत्मनि  
-आत्मनि एव  
-एव  
-एव नियमितमनसः  
-नियमितमनसः  
-नियमितमनसः, , , , सर्वभूतहिते  
-सर्वभूतहिते  
-सर्वभूतहिते रताः  
-रताः  
-रताः - आत्मवत्  
-आत्मवत्  
-आत्मवत् सर्वेषां  
-सर्वेषां  
-भूतानां  
-भूतानां हितेषु  
-हितेषु  
-हितेषु एव  
-एव  
-एव निरताः  
-निरताः  
-निरताः, , , , ऋषयः  
-ऋषयः  
-ऋषयः - द्रष्ट  
-ारःद्रष्ट  
-ारः, , , , आत्मावलोकनपरा  
-आत्मावलोकनपरा  
-आत्मावलोकनपरा येयेयेये एवंभूताः  
-एवंभूताः  
-एवंभूताः तेतेतेते क्षीणाशेषात्मप्राप्तिविरोधिकल्मषाः  
-क्षीणाशेषात्मप्राप्तिविरोधिकल्मषाः  
-क्षीणाशेषात्मप्राप्तिविरोधिकल्मषाः ब्र  
-ह्मनिर्वाणंब्र  
-ह्मनिर्वाणं लभन्ते  
-भन्ते  
-भन्ते ।  
-छिन्नद्वैधा  
-छिन्नद्वैधा: means those who do not get affected by the dualities of life such as heat, cold and so  
-
-: means those who do not get affected by the dualities of life such as heat, cold and so on,
-
-on, यतात्मान  
-यतात्मान  
-यतात्मान: : : : - means those who have established their mind in the Self only,  
-
-means those who have established their mind in the Self only,
-
-means those who have established their mind in the Self only, सर्वभूतहितेरता  
-सर्वभूतहितेरता  
-सर्वभूतहितेरता: : : : -  
-
-those who are devoted to only doing good to others j those who are devoted to only doing good to others just as one does for oneself, ust as one does for oneself,
-
-ust as one does for oneself, ऋषय  
-ऋषय  
-ऋषय: : : : - those  
-
-those who perceive directly who perceive directly - meaning those interested in getting the vision of the Self, they attain the meaning those interested in getting the vision of the Self, they attain the vision of the Self having got rid of all obstacles to self realization.
-
-The practices that one should adopt to perfect the knowledge of the form of समदर्शित्व –  
-
-perceiving everyone as equal due to their essential nature of consciousness was taught in five
-
-slokas from 20th till 25th. In the 20th sloka, न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम्, getting rid of  
-ovejoy or anxiety towards likes and dislikes was taught. In the 21st sloka, बा  
-पर्शेष्वसक्तात्मा  
-विन्दत्यात्मनि य: सुखम् - detachment from external senses was taught. In the 22nd, ये हि संस्पर्शजा  
-भोगा दुःखयोनय एव ते – seeing the defects in external senses was taught, in the 24th sloka,  
-शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात् – controlling the force of desire and anger was taught as  
-necessary and in the 25th, योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः – such a one should find all kinds  
-
-of enjoyments in the experience of the self alone was taught. Page 55 of 63 [[P56]] Now the first of them, namely tolerating the dualities is reminded and the aspect of
-
-सर्वभूतहितेरतिव which is a very close and immediate means to achieving समदर्शित्व is taught.  
-छिन्नद्वैधाः - शीतोष्णादिद्वन्द्वैः विमुक्ताः – The word छिन्नद्वैधा: is not meaning negation of the nature of  
-
-duality. So Bhashya says those who have got rid of dualities or pairs of opposites such as heat, cold and so on.
-
-यतात्मानः - आत्मनि एव नियमितमनसः – Among those which need to be controlled, mind is primary  
-one. That is indicated by the word आत्म here. Controlling the mind means making it to be  
-established in the right object. So आत्मन्येव नियतमनस: is bhashya.  
-सर्वभूतहिते रताः - आत्मवत् सर्वेषां भूतानां हितेषु एव निरताः – As told in Mahabharata, Deshika says by  
-the परमर्षि, the seer of पन्ञ्चमवेद – ‘श्रूयतां धर्मसर्वस्वं श्रुत्वा चाप्यवधार्यताम् । आत्मन: प्रतिकूलानि परेषां न  
-समाचरेत् ॥‘, Bhashya uses आत्मवत् and हितेष्वेव with अवधारण. The word सर्व in सर्वभूतहितेरता:  
-
-includes oneself and other selves too. After listening to all instructions from a preceptor, one should make them firm in his mind and then should obstain from doing anything which is not desirable to one to others also.
-
-ऋषयः - द्रष्ट  
-ारः, आत्मावलोकनपरा – Indicates perceiving directly the nature of the Self which is most  
-
-pure and is similar in all.
-
-ये एवंभूताः ते क्षीणाशेषात्मप्राप्तिविरोधिकल्मषाः ब्रह्मनिर्वाणं लभन्ते – As a result of attaining such vision of  
-the Self, one would get rid of all obstacles is indicated by क्षीणकल्मषा: which is अनिष्टनिवृत्ति and the  
-इष्टप्राप्ति is indicated as ब्रह्मनिर्वाणं लभन्ते – the bliss of the experience of Self. ब्रह्म here is Jivatman.  
-It also reminds that knowledge is purifying in nature as told न हि ज्ञानेन सदृशम् पवित्रमिह विद्यते.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

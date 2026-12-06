@@ -43,6 +43,12 @@ title = "+रामानुजः"
 भक्ति-स्वरूप-निष्कर्षे ऽध्यायस्य तात्पर्यं  
 तद्-अन्विततया ऽन्यद् अत्रोच्यत इत्य् अभिप्रायः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+The distinguishing characteristics which differentiate the four types of seekers w ishing characteristics which differentiate the four types of seekers were ere told. Now the greatness or eminence of Paramapurusha, the Supreme Person who is the object of meditation and the distinction of Jnanis will be researched and the nature of meditation which is earched and the nature of meditation which is of the form of Devotion or Bhakti is going to be told.
+
+</details>
 </details>
 </details>
 
@@ -53,39 +59,4 @@ title = "+रामानुजः"
 THE fundamental principles distinguishing the different kinds of (God)-devotees (upāsakas), were discussed (in Lect: VIII).
 
 Now (in Lect IX) (1), the glorious greatness of Parama-Purusha, the Object of devotion ;—(2) The importance of the jñānīs (God-Saints) ; and (3) The nature of devotion called Bhakti or Upāsana (God-love), will be examined into :
-</details>
-
-<details><summary>नरसिंहन् (En) - अवतारिका</summary>
-
-उपासकभेदनिबन्धना  
-उपासकभेदनिबन्धना विशेषाः  
-विशेषाः  
-विशेषाः प्रतिपादिताः  
-प्रतिपादिताः  
-प्रतिपादिताः । इदानीं  
-इदानीं  
-इदानीं उपास्यस्य  
-उपास्यस्य  
-उपास्यस्य परमपुरुषस्य  
-परमपुरुषस्य  
-परमपुरुषस्य माहात्म्यं  
-माहात्म्यं  
-माहात्म्यं, , , , ज्ञानिनां  
-ज्ञानिनां  
-ज्ञानिनां विशेषं  
-विशेषं  
-विशेषं च विशोध्य  
-विशोध्य  
-भक्तिरूपस्य  
-भक्तिरूपस्य उपा  
-उपा  
-उपासनस्य  
-सनस्य  
-सनस्य स्वरूपम्स्  
-वरूपम्स्  
-वरूपम् उच्यते  
-उच्यते  
-उच्यते –  
-
-The disting The distinguishing characteristics which differentiate the four types of seekers w ishing characteristics which differentiate the four types of seekers w ishing characteristics which differentiate the four types of seekers were ere ere told. Now told. Now the greatness the greatness or eminence or eminence or eminence of Paramapurusha of Paramapurusha of Paramapurusha, the Supreme Person , the Supreme Person , the Supreme Person who is the object of who is the object of meditation and the distinction of Jnanis will be res meditation and the distinction of Jnanis will be researched and the nature of meditation which is earched and the nature of meditation which is of the form of Devotion or Bhakti is going to be told.
 </details>

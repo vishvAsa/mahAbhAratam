@@ -25,6 +25,22 @@ title = "03 सत्त्वानुरूपा सर्वस्य"
 आनुरूप्यं विवृणोति -- **अन्तःकरणं यादृश-गुण-युक्तम्** इति।  
 यद्-विषय-रुचि-जनक-वासनोत्तम्भक-सत्त्वादि-युक्तम् इत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 17.3 17.3
+
+भारत Hey Arjuna, सर्वस्य श्रद्धा for everyone shraddhaa सत्वानुरूपा भवति would be as per their respective mind. अयं पुरुषः This embodied soul kshetrajna, श्रद्धामयः is a form of modification of shraddhaa. यः यत् श्रद्धः whatever is one’s shraddhaa सः स एव he will be verily according to that only.
+
+For all persons shraddha will be just like their mind.
+
+अन्तःकरणं यादृशगुणयुक्तम्, तद्विषया श्रद्धा जायते इत्यर्थः – That means whatever guna their mind is made of, their shraddha will be in those related objects.
+
+सत्त्वानुरूपा – Here the word satva does not mean satva guna. Because sloka says सत्त्वानुरूपा सर्वस्य श्रद्धा भवति – if the word सत्त्व here means satva guna then there will no scope for division of shraddhaa into satva, rajas and tamas. It is not even that satva assists in all other types also. Because that would equally apply to qualities of rajas and tamas also. Then those two also would influence everything else. So these three would be existing in the form of main and accessory – अङ्ग-अङ्गि भाव. Hence for all these three types of shraddhaa what is commonly told as satva here in this sloka can only be अन्तःकरण as explained in bhashya and it is also indicative of देह, इन्द्रिय etc. श्रद्धामयः अयं पुरुषः - here the मयट् pratyaya is in विकारार्थ. The मयट् प्रत्यय has three applications – स् वार्थ, प्राचुर्यार्थ, and विकारार्थ. Like in अन्नमय it is विकारार्थ, in प्राणमय it is in स्वार्थ, and in आनन्दमय it is in प्राचुर्यार्थ. Here it is in विकारार्थ because other two do not make in this context. After telling in general that fruits are as per shraddhaa for all, the specific फलविशेष for those who have specific kind of shraddhaa is told as यो यत् श्रद्धः स एव सः. The reason why तादृशध्रद्धापरिणामः was told in bhashya – modification of shraddhaa – that if one performs punya karmas, one attains good fruits and so the fruits are primarily dependent on the nature of shraddhaa one has. Arjuna wanted to know what is the difference in the fruits obtained by people having different kinds of shraddhaa is the bhaava.
+
+Sloka
+
+</details>
 </details>
 
 सत्त्व-शब्दः पूर्वोक्तानां देहेन्द्रियादीनां प्रदर्शनार्थः।
@@ -45,6 +61,12 @@ The term Sattva covers here body, senses etc., already mentioned.
 नापि समुच्चयः -- नैरपेक्ष्य-प्रतीतेर् इत्य् अत्राऽऽह -- **सत्त्व-शब्द** इति।  
 सामग्री-मध्य-पातिषु तत्र-तत्रान्यतम-निर्देशो नानुपपन्न इति भावः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+सत्त्वशब्दः पूर्वोक्तानां देहेन्द्रियादीनां प्रदर्शनार्थः – The word sattva here is indicative of body, senses and others also told earlier.
+
+</details>
 </details>
 
 **श्रद्धामयो ऽयं पुरुषः;**  
@@ -62,6 +84,12 @@ Man consists of faith, viz., is the product of his faith.
 **श्रद्धामयः** इत्य् अत्र मयटः स्वार्थिकत्वे निष्प्रयोजनत्वात्,  
 प्राचुर्याद्य्-अर्थत्वे ऽपि प्रकृतानुपयोगाच्  
 छ्रद्धा-फलान्वय-विवक्षया विकारार्थत्वम् आह -- **श्रद्धा-परिणाम** इति।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+– This purusha is shraddhaa maya means is the product of shraddha.
+
 </details>
 </details>
 
@@ -83,6 +111,17 @@ Of whatever faith he is, viz., with whatever faith a man is possessed, that veri
 "आयुर् घृतम्" \[यजुः 2।3।2।2\] इत्यादिवत् कार्य-कारण-भावातिशय-विवक्षया "**स एव सः**" इति निरूढो ऽयम् आरोप इत्याह -- **स तादृश-श्रद्धा-परिणाम** इति।  
 एतेन "**स एव सः**" इत्य् अत्र विधेय-भेदाभावात् पुनरुक्ति-शङ्का ऽपि परिहृता।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यो यच्छ्रद्धः
+- यः पुरुषो यादृश्या श्रद्धया युक्तः, - Whatever is one’s shraddhaa – means whatever kind of shraddha one has,
+
+स एव सः - स तादृश श्रद्धापरिणामः – he will be that only. Means he will become according to that shraddha.
+
+shraddha. This is explained further r -
+
+</details>
 </details>
 
 पुण्य-कर्म-विषये श्रद्धायुक्तश् चेत् पुण्य-कर्म-फल-संयुक्तो भवतीति  
@@ -99,6 +138,14 @@ The purport is this: If the person is associated with faith in auspicious acts h
 
 पुरुषस्य नित्यत्वाद्, धर्म-भूत-ज्ञान-विकासादेश् चेन्द्रिय-द्वारा व्यवस्थितत्वाद्, देहादेश् चाचित्-परिणाम-विशेषत्वात् किम् अपेक्ष्यस्य श्रद्धा-परिणामत्वोक्तिर् इत्य् अत्राऽऽह -- **पुण्य-कर्मेति**।  
 फल-भेद-बुभुत्सया ह्य् अत्र प्रश्नोदय इति च भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+पुण्यकर्मविषये श्रद्धायुक्तः चेत्, पुण्यकर्मफलसंयुक्तः भवति – If a person has faith and urgency with respect to meritorious deeds, he will acquire the fruits of those meritorious deeds.
+
+– So the nature of fruits one attains is primarily dependent ts one attains is primarily dependent on the nature of shraddhaa one has is what is told by this.
+
 </details>
 </details>
 
@@ -124,265 +171,6 @@ Satvam = Antaḥ-karaṇam = (The inner-sense), the mind As is the mind, so is t
 Śraddhāmayaḥ or the man saturated with faith: means that man is the embodiment of faith itself.
 
 Of whatever faith he is united to, into that faith he becomes transformed. The sense is that if a person is filled with faith for a meritorious work, he becomes entitled to meritorious fruit thereof; so that faith of any kind leads to a fruit corresponding to that faith.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P7]] Sloka 17.3 17.3
-
-सत्त्वानुरूपा  
-सत्त्वानुरूपा सर्वस्य  
-सर्वस्य  
-सर्वस्य श्रद्धा  
-श्रद्धा  
-श्रद्धा भवति  
-भवति  
-भवति भारत  
-भारत  
-भारत ।  
-श्रद्धा  
-द्धा  
-द्धामयोऽयं  
-मयोऽयं  
-मयोऽयं पुरुषो  
-पुरुषो  
-पुरुषो यो  
-यो  
-यो यच्छ्रद्धः  
-यच्छ्रद्धः  
-यच्छ्रद्धः स एव  
-एव  
-एव सः  
-सः  
-सः ।।।।।।।। 3 ॥  
-भारत Hey Arjuna, सर्वस्य श्रद्धा for everyone shraddhaa सत्वानुरूपा भवति would be as per their  
-respective mind. अयं पुरुष: This embodied soul kshetrajna, श्रद्धामय: is a form of modification of  
-shraddhaa. य: यत् श्रद्ध: whatever is one’s shraddhaa स: स एव he will be verily according to that  
-
-only.
-
-सत्त्वम्  
-सत्त्वम् - अन्तःकरणम्  
-अन्तःकरणम्  
-अन्तःकरणम्, , , , सर्वस्य  
-सर्वस्य  
-सर्वस्य पुरुषस्य  
-पुरुषस्य  
-पुरुषस्य अन्तःकरणानुरूपा  
-अन्तःकरणानुरूपा  
-अन्तःकरणानुरूपा श्रद्धा  
-श्रद्धा  
-श्रद्धा भवति  
-भवति  
-; अन्तःकरणं  
-अन्तःकरणं  
-अन्तःकरणं यादृशगुणयुक्तम्  
-यादृशगुणयुक्तम्  
-यादृशगुणयुक्तम्, , , , तद्विषया  
-तद्विषया  
-तद्विषया श्रद्धा  
-श्रद्धा  
-जायते  
-जायते इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः । सत्त्वशब्दः  
-सत्त्वशब्दः  
-सत्त्वशब्दः पूर्वोक्तानां  
-पूर्वोक्तानां  
-पूर्वोक्तानां देहेन्द्रियादीनां  
-देहेन्द्रियादीनां  
-देहेन्द्रियादीनां प्रदर्शनार्थः  
-प्रदर्शनार्थः  
-प्रदर्शनार्थः । श्रद्धामयः  
-श्रद्धामयः  
-श्रद्धामयः अयं  
-अयं  
-अयं पुरुषः  
-पुरुषः  
-पुरुषः, , , , श्रद्धामयः  
-श्रद्धामयः  
-श्रद्धामयः – श्रद्धापरिणामः  
-श्रद्धापरिणामः  
-। यो  
-यच्छ्रद्धः  
-- यः  
-यः  
-यः पुरुषो  
-पुरुषो  
-पुरुषो यादृश्या  
-यादृश्या  
-यादृश्या श्रद्धया  
-श्रद्धया  
-श्रद्धया युक्तः  
-युक्तः  
-युक्तः, , , , स एव  
-एव  
-एव सः  
-सः  
-सः - स तादृश  
-तादृश  
-श्रद्धापरिणामः  
-श्रद्धापरिणामः । पुण्यकर्मविषये  
-पुण्यकर्मविषये  
-पुण्यकर्मविषये श्रद्धायुक्तः  
-श्रद्धायुक्तः  
-श्रद्धायुक्तः चेत्  
-चेत्  
-
-,
-
-पुण्यकर्मफलसंयुक्तः  
-पुण्यकर्मफलसंयुक्तः भवति  
-भवति  
-भवति इति  
-इति  
-इति श्रद्धाप्रधानः  
-श्रद्धाप्रधानः  
-श्रद्धाप्रधानः फलसंयोग  
-फलसंयोग  
-फलसंयोग इति  
-इति  
-इति उक्तं  
-उक्तं  
-उक्तं भवति  
-भवति  
-भवति ।  
-सत्त्वम्  
-सत्त्वम् - अन्तःकरणम्  
-अन्तःकरणम्  
-अन्तःकरणम्, , , , सर्वस्य  
-सर्वस्य  
-सर्वस्य पुरुषस्य  
-पुरुषस्य  
-पुरुषस्य अन्तःकरणानुरूपा  
-अन्तःकरणानुरूपा  
-अन्तःकरणानुरूपा श्रद्धा  
-श्रद्धा  
-श्रद्धा भवति  
-वति  
-
-; - Satva means antah karana or mind.
-
-Satva means antah karana or mind.
-
-For all persons shraddha will be For all persons shraddha will be just like their mind.
-
-just like their mind.
-
-अन्तःकरणं  
-अन्तःकरणं यादृशगुणयुक्तम्  
-यादृशगुणयुक्तम्  
-यादृशगुणयुक्तम्, , , , तद्विषया  
-तद्विषया  
-तद्विषया श्रद्धा  
-श्रद्धा  
-श्रद्धा जायते  
-जायते  
-जायते इत्यर्थः  
-इत्यर्थः  
-इत्यर्थः – That means whatever  
-
-That means whatever That means whatever guna guna guna their mind is made their mind is made of, their shraddha will be in those of, their shraddha will be in those related objects related objects related objects.
-
-सत्त्व  
-सत्त्वशब्दः  
-शब्दः  
-शब्दः पूर्वोक्तानां  
-पूर्वोक्तानां  
-पूर्वोक्तानां देहेन्द्रियादीनां  
-देहेन्द्रियादीनां  
-देहेन्द्रियादीनां प्रदर्शनार्थः  
-प्रदर्शनार्थः  
-प्रदर्शनार्थः – The word sattva here is indicative of body, senses and  
-
-The word sattva here is indicative of body, senses and others also told earlier.
-
-श्रद्धामयः  
-श्रद्धामयः अयं  
-अयं  
-अयं पुरुषः  
-पुरुषः  
-पुरुषः, , , , श्रद्धामयः  
-श्रद्धामयः  
-श्रद्धामयः – श्रद्धापरिणामः  
-श्रद्धापरिणामः  
-
-– This purusha is shraddhaa maya means is the product of shraddha.
-
-यो  
-यो यच्छ्रद्धः  
-यच्छ्रद्धः  
-- यः  
-यः  
-यः पुरुषो  
-पुरुषो  
-पुरुषो यादृश्या  
-यादृश्या  
-यादृश्या श्रद्धया  
-श्रद्धया  
-श्रद्धया युक्तः  
-युक्तः  
-युक्तः, , , , - Whatever is one’s shraddhaa  
-
-Whatever is one’s shraddhaa Whatever is one’s shraddhaa – means whatever kind of means whatever kind of shraddha one has,
-
-स एव  
-एव  
-एव सः  
-सः  
-सः - स तादृश  
-तादृश  
-श्रद्धापरिणामः  
-श्रद्धापरिणामः – he will be that only. Means he will become according to that  
-
-he will be that only. Means he will become according to that shraddha.
-
-shraddha. This is explained furthe This is explained furthe This is explained further r - Page 7 of 48
-
-[[P8]] पुण्यकर्मविषये  
-पुण्यकर्मविषये श्रद्धायुक्तः  
-श्रद्धायुक्तः  
-श्रद्धायुक्तः चेत्  
-चेत्  
-, पुण्यकर्मफलसंयुक्तः  
-पुण्यकर्मफलसंयुक्तः  
-पुण्यकर्मफलसंयुक्तः भवति  
-भवति  
-भवति – If a person has faith and urgency with respect  
-
-If a person has faith and urgency with respect to meritorious deeds, he will acquire the fruits of those meritorious deeds.
-
-इति  
-इति श्रद्धाप्रधानः  
-श्रद्धाप्रधानः  
-श्रद्धाप्रधानः फलसंयोग  
-फलसंयोग  
-फलसंयोग इति  
-इति  
-इति उक्तं  
-उक्तं  
-उक्तं भवति  
-भवति  
-
-– So the nature of frui So the nature of fruits one attains is primarily dependent ts one attains is primarily dependent on the nature of shraddhaa one has is what is told by this.
-
-सत्त्वानुरूपा – Here the word satva does not mean satva guna. Because sloka says सत्त्वानुरूपा  
-सर्वस्य श्रद्धा भवति – if the word सत्त्व here means satva guna then there will no scope for division of  
-
-shraddhaa into satva, rajas and tamas. It is not even that satva assists in all other types also. Because that would equally apply to qualities of rajas and tamas also. Then those two also would influence everything else. So these three would be existing in the form of main and
-
-accessory – अङ्ग-अङ्गि भाव. Hence for all these three types of shraddhaa what is commonly told  
-as satva here in this sloka can only be अन्त:करण as explained in bhashya and it is also indicative  
-of देह, इन्द्रिय etc.  
-श्रद्धामय: अयं पुरुष: - here the मयट् pratyaya is in विकारार्थ. The मयट् प्रत्यय has three applications – स्  
-वार्थ, प्राचुर्यार्थ, and विकारार्थ. Like in अन्नमय it is विकारार्थ, in प्राणमय it is in स्वार्थ, and in आनन्दमय it is  
-in प्राचुर्यार्थ. Here it is in विकारार्थ because other two do not make in this context.  
-After telling in general that fruits are as per shraddhaa for all, the specific फलविशेष for those who  
-have specific kind of shraddhaa is told as यो यत् श्रद्ध: स एव स:. The reason why तादृशध्रद्धापरिणाम:  
-
-was told in bhashya – modification of shraddhaa – that if one performs punya karmas, one attains good fruits and so the fruits are primarily dependent on the nature of shraddhaa one has. Arjuna wanted to know what is the difference in the fruits obtained by people having different kinds of shraddhaa is the bhaava.
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

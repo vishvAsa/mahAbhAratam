@@ -89,387 +89,59 @@ title = "42 यामिमाम् पुष्पिताम्"
 
 <details><summary>नरसिंहन् (En)</summary>
 
-[[P39]] Sloka 42, 43, 44
-
-अथ  
-काम्यकर्माधिकृतान्  
-निन्दति  
-
 –
 
-Thus having taught the मोक्षसाधनभूतकर्मविषयबुद्धि – the अधिकारिs who are  
-interested in only those fruits as told in काम्यकर्मs are inferior is  
-being told. They are having स्वार्थबुद्धि because they want to gain what is  
+Thus having taught the मोक्षसाधनभूतकर्मविषयबुद्धि – the अधिकारिs who are interested in only those fruits as told in काम्यकर्मs are inferior is being told. They are having स्वार्थबुद्धि because they want to gain what is desired by them for their own enjoyment and so engage in that way in the काम्यकर्मs. The purpose is to make one get वसायात्मिका बुद्धि quickly and also make one get disinterested in other fruits. This is told in the next three slokas.
 
-desired by them for their own enjoyment and so engage in that way in
+पार्थ Hey Arjuna, अविपि तः those who have little knowledge – अल्पज्ञाः, वेदवादरताः - who have interest in the काम्यकर्मs told in the Veda Vakyas नान्यदस्तीति वादिनः - and arguing that there is nothing better than the enjoyments of स्वर्गs and other such fruits, कामात्मानः are deeply interested in काम sensuous desires only स्वर्गपराः thinking that स्वर्ग only is important, such people जन्मकर्मफलप्रदां that which gives the fruits of the nature of birth and कर्म, क्रियाविशेषबहुलां having abundance of doing - क्रियाकलाप
+- without ज्ञान भोगैश्वर्यगति प्रति talking of means which beget only enjoyments and wealth -भोग and ऐश्वर्य, पुष्पितां which looks beautiful like mere flower याम् इमां वाचं प्रवदन्ति tell these words तया अपहृतचेतसां having lost their mind to those words भोगैश्वर्यप्रसक्तानां the people who are deeply interested in enjoyments and wealth only, for them
 
-the काम्यकर्मs. The purpose is to make one get  
-वसायात्मिका बुद्धि quickly and  
+वसायात्मिका बुद्धिः the knowledge of the form of आत्मयाथात्म्यनिश्चय, समाधौ न विधीयते does not happen in their mind ।
 
-also make one get disinterested in other fruits. This is told in the next three slokas.
+याम् इमां पुष्पितां पुष्पमात्रफलाम् आपातरमणीयां वाचम् अविपि तः अविपश्चि अल्पज्ञा – पुष्पितां means what stays as flower only and does not become fruit. That shows it has दुःख only and indicated as आपातरमणीयाम्. Looks good only on the surface like a flower but instead of becoming a fruit, it falls off and does not yield fruit.
 
-यामिमां  
-पुष्पितां  
-वाचं  
-प्रवदन्ति  
-अविपि  
-त  
-अविपश्चि  
-: ।  
-वेदवादरता  
-: पाथ  
-पार्थ  
-नन्यदस्तीति  
-वादिन  
-: ॥ 42 ॥  
-कामात्मान  
-: स्वर्गपरास्  
-वर्गपरास्  
-वर्गपरा: जन्मकर्मफलप्रदाम्  
-।  
-क्रियाविशेषबहुलां  
-भोगैश्वर्यगति  
-प्रति  
-॥ 43 ॥  
-भोगैश्वर्यप्रसक्तानां  
-तयापहृतचेतसाम्  
-।  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धि  
-: समाधौ  
-न विधीयते  
-॥ 44 ॥  
-पार्थ Hey Arjuna, अविपि  
-त: those who have little knowledge – अल्पज्ञा:,  
-वेदवादरता: - who have interest in the काम्यकर्मs told in the Veda Vakyas  
-नान्यदस्तीति वादिन: - and arguing that there is nothing better than the  
-enjoyments of स्वर्गs and other such fruits, कामात्मान: are deeply  
+विपि त् means विविधं पश्यत् चित्त्वम् – that is बहुज्ञत्वम् – having lot of knowledge. अविपि त् means absence of that knowledge of what is स्थिर and what is अस्थिर which can be known from the उपनिषद्s. That is अल्पज्ञत्व is told in commentary.
 
-Page 39 of 57
+भोगैश्वर्यगति प्रति वर्तमानां प्रवदन्ति – The वेदवाक्यs which are focused on the paths of भोग and ऐश्वर्य – So वाचं means what they talk about विधिवाक्यs which are काय्मपर. Which ordain kamya karmas. They tell about those Veda Vakyas. वेदवादरताः वेदेषु ये स्वर्गादिफलवादाः – Here वेदवाद means वेदवाक्य. Earlier वाचं means पुरुषवाक्य told by those people. So, no पुनरुक्ति. Those वेदवाक्यs which ordain वर्गादिफलs. So there is no सामान्यनिन्दा of Vedas. Here वेद means pertaining to कर्मभाग – there is a distinction done as वेद and वेदान्त – ‘वेदेषु वेदान्तेषु च गीयते’ (विष्णु.). So they are only वेदवादरताः and not वेदतत्त्वार्थ or वेदतात्पर्य. तेषु सक्ताः न अन्यद् अस्ति इति वादिनः तत्सङ्गातिरेकेण स्वर्गादेः अधिकं फलं न अन्यद् अस्ति इति वदन्तः
 
-[[P40]] interested in काम sensuous desires only स्वर्गपरा: thinking that स्वर्ग only  
-is important, such people जन्मकर्मफलप्रदां that which gives the fruits of the  
-nature of birth and कर्म, क्रियाविशेषबहुलां having abundance of doing - क्रियाकलाप  
-- without ज्ञान भोगैश्वर्यगति प्रति talking of means which beget only enjoyments  
-and wealth -भोग and ऐश्वर्य, पुष्पितां which looks beautiful like mere flower  
-याम् इमां वाचं प्रवदन्ति tell these words तया अपहृतचेतसां having lost their mind  
-to those words भोगैश्वर्यप्रसक्तानां the people who are deeply interested in  
-
-enjoyments and wealth only, for them
-
-वसायात्मिका बुद्धि: the knowledge of  
-the form of आत्मयाथात्म्यनिश्च  
-य, समाधौ न विधीयते does not happen in their mind  
-।  
-याम्  
-इमां  
-पुष्पितां  
-पुष्पमात्रफलाम्  
-आपातरमणीयां  
-वाचम्  
-अविपि  
-तः  
-अविपश्चि  
-अल्पज्ञा  
-भोगैश्वर्यगति  
-प्रति  
-वर्तमानां  
-प्रवदन्ति  
-
-,
-
-वेदवादरताः  
-वेदेषु  
-येयेयेये स्वर्गादिफलवादाःस्  
-वर्गादिफलवादाःस्  
-वर्गादिफलवादाः तेषु  
-सक्ताः  
-न अन्यद्  
-अस्ति  
-इति  
-वादिनः  
-तत्सङ्गातिरेकेण  
-स्वर्गादेःस्  
-वर्गादेःस्  
-वर्गादेः अधिकं  
-फलं  
-न  
-अन्यद्  
-अस्ति  
-इति  
-वदन्तः  
-। कामात्मानः  
-कामप्रवणमनसः  
-स्वर्गपराःस्  
-वर्गपराःस्  
-वर्गपराः स्वर्गपरायणाःस्  
-वर्गपरायणाःस्  
-वर्गपरायणाः स्वर्गादिफलावसास्  
-वर्गादिफलावसास्  
-वर्गादिफलावसानेनेनेने  
-पुनर्जन्मकर्माख्यफलप्रदां  
-क्रियाविशेषबहुलां  
-तत्त्वज्ञानरहिततया  
-क्रियाविशेषप्रचुरां  
-तेषां  
-भोगैश्वर्यगति  
-प्रति  
-वर्तमानां  
-याम्  
-इमां  
-वाचं  
-येयेयेये प्रवदन्ति  
-इति  
-सम्बन्धः  
-।  
-तेषां  
-भोगैश्वर्यप्रसक्तानां  
-तया  
-वाचा  
-भोगैश्वर्यविषयया  
-अपहृतात्मज्ञानानां  
-यथोदिता  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-समाधौ  
-मनसि  
-न  
-विधीयते  
-, न उत्पद्यते  
-। समाधीयते  
-अस्मिन्  
-आत्मज्ञानम्  
-इति  
-समाधिः  
-मनः  
-। तेषां  
-मनसि  
-आत्मयाथात्म्यनिश्च  
-यज्ञानपूर्वमोक्षसाधनभूत  
--कर्मविषया  
-बुद्धिः  
-कदाचिद्  
-अपि  
-न उत्पद्यते  
-इत्यर्थः  
-। अतः  
-काम्येषु  
-कर्मसु  
-मुमुक्षुणा  
-न सङ्गः  
-कत  
-ः  
-कर्तव्य  
-।  
-याम्  
-इमां  
-पुष्पितां  
-पुष्पमात्रफलाम्  
-आपातरमणीयां  
-वाचम्  
-अविपि  
-तः  
-अविपश्चि  
-अल्पज्ञा  
-– पुष्पितां means what stays  
-as flower only and does not become fruit. That shows it has दु:ख only  
-and indicated as आपातरमणीयाम्. Looks good only on the surface like a  
-
-flower but instead of becoming a fruit, it falls off and does not yield fruit.
-
-विपि  
-त् means विविधं पश्यत् चित्त्वम् – that is बहुज्ञत्वम् – having lot of knowledge.  
-अविपि  
-त् means absence of that knowledge of what is स्थिर and what is अस्थिर  
-which can be known from the उपनिषद्s. That is अल्पज्ञत्व is told in  
-
-commentary.
-
-भोगैश्वर्यगति  
-प्रति  
-वर्तमानां  
-प्रवदन्ति  
-– The वेदवाक्यs which are focused on the paths of  
-भोग and ऐश्वर्य – So वाचं means what they talk about विधिवाक्यs which are  
-काय्मपर. Which ordain kamya karmas. They tell about those Veda Vakyas.  
-वेदवादरताः  
-वेदेषु  
-येयेयेये स्वर्गादिफलवादाःस्  
-वर्गादिफलवादाःस्  
-वर्गादिफलवादाः – Here वेदवाद means वेदवाक्य. Earlier वाचं means  
-पुरुषवाक्य told by those people. So, no पुनरुक्ति. Those वेदवाक्यs which ordain  
-वर्गादिफलs. So there is no सामान्यनिन्दा of Vedas. Here वेद means pertaining  
-
-Page 40 of 57
-
-[[P41]] to कर्मभाग – there is a distinction done as वेद and वेदान्त – ‘वेदेषु वेदान्तेषु च  
-गीयते’ (विष्णु.). So they are only वेदवादरता: and not वेदतत्त्वार्थ or वेदतात्पर्य.  
-तेषु  
-सक्ताः  
-न अन्यद्  
-अस्ति  
-इति  
-वादिनः  
-तत्सङ्गातिरेकेण  
-स्वर्गादेःस्  
-वर्गादेःस्  
-वर्गादेः अधिकं  
-फलं  
-न अन्यद्  
-अस्ति  
-इति  
-वदन्तः  
-
-– Why they
-
-say नान्यदस्ति it is because of deep interest in those स्वर्गादिफलs. They say  
+– Why they say नान्यदस्ति it is because of deep interest in those स्वर्गादिफलs. They say
 
 Vedas say only that, svarga and such fruits are the main things told in Vedas etc.
 
-कामात्मानः  
-का  
-कामप्रवणमनसः  
-मप्रवणमनसः  
-– कामेषु आत्मा मनो येषां ते कामात्मान: - that is why Bhashya is  
-कामप्रवणमनस:. Their mind is focused on only enjoyments.  
-वर्गपराःस्  
-वर्गपराः स्वर्गपरायणाःस्  
-वर्गपरायणाःस्  
-वर्गपरायणाः – स्वर्ग: पर: परायणं परमप्राप्यं येषां ते स्वर्गपरा: - they are मोक्षविमुखा: is  
-the meaning. These two कामात्मान: and स्वर्गपरा: are सामान्य-विशेष shabdas.  
+कामात्मानः का कामप्रवणमनसः – कामेषु आत्मा मनो येषां ते कामात्मानः - that is why Bhashya is कामप्रवणमनसः. Their mind is focused on only enjoyments. वर्गपराःस्वर्गपराः स्वर्गपरायणाः – स्वर्गः परः परायणं परमप्राप्यं येषां ते स्वर्गपराः - they are मोक्षविमुखाः is the meaning. These two कामात्मानः and स्वर्गपराः are सामान्य-विशेष shabdas.
 
 (general interest in enjoyments is told as svarga specifically). They think svarga is the ultimate to be gained.
 
-वर्गादिफलावसानेस्  
-वर्गादिफलावसाने – After enjoying the fruits of svarga etc. when that ends.  
-So, there is no जन्म in between enjoyment of स्वर्गफल etc is indicated as  
-फलावसाने.  
-पुनर्जन्मकर्माख्यफलप्रदां  
+वर्गादिफलावसानेस्वर्गादिफलावसाने – After enjoying the fruits of svarga etc. when that ends. So, there is no जन्म in between enjoyment of स्वर्गफल etc is indicated as फलावसाने. पुनर्जन्मकर्माख्यफलप्रदां
 
-– They come back after exhausting the fruits of svarga is
+– They come back after exhausting the fruits of svarga is told as ‘यावत्संपातमुषित्वा अथैतमेवाध्वानं पुनर्निवर्तन्ते’ (छा.5-10-5), ‘प्राप्यान्तं कर्मणस्तस्य यत्किञ्चेह करोत्ययम् । तस्माल्लोकात् पुनरेत्य अस्मै लोकाय कर्मणे’ (बृ.6-4-6), ‘आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोर्जुन’ (गी.-16), ‘स्वर्गेऽपि पातभीतस्य क्षयिष्णोः नास्ति निर्वृतिः’ (वि.6-5-50) in shruti and smrutis.
 
-told as ‘यावत्संपातमुषित्वा अथैतमेवाध्वानं पुनर्निवर्तन्ते’ (छा.5-10-5), ‘प्राप्यान्तं कर्मणस्तस्य  
-यत्किञ्चेह करोत्ययम् । तस्माल्लोकात् पुनरेत्य अस्मै लोकाय कर्मणे’ (बृ.6-4-6), ‘आब्रह्मभुवनाल्लोका:  
-पुनरावर्तिनोर्जुन’ (गी.-16), ‘स्वर्गेऽपि पातभीतस्य क्षयिष्णो: नास्ति निर्वृति:’ (वि.6-5-50) in  
+Karma also – after exhausting the fruits of some karmas in svarga and other lokas, whatever karma is left over, to enjoy that one has to come back here as told in ‘कृतात्यये अनुशयवान् दृ मृतिभ्यां यथेतमनेवं च’(ब्र.सू.3-1-8). Also, ‘योनिमन्ये प्रपद्यन्ते शरीरत्वाय देहिनः । स्थाणुमन्ये अनुसंयन्ति यथा कर्म यथा श्रुतम्’ (कठ.5- 7). According to karma and ज्ञान one gets स्थावरत्व or जङ्गमत्व - different births. So what birth they take, what kind of acts they do is all based on left over karmas.
 
-shruti and smrutis.
+From leftover karmas, one gets either higher or lower births is told as ‘प्लवा ते अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म । एतत् श्रेयो येऽभिनन्दन्ति मूढाः जरां मृत्युं ते पुनरेवापि यन्ति’ (मु.1-2-7), and ‘तद्य इह रमणीयचरणा अभ्याशो ह यत्ते रमणीयां योनिमापद्येरन्ाह्मणयोनि वा क्षत्रिययोनि वा वैश्ययोनि वा अथ य इह कपूय चरणाः अभ्याशो ह यत्ते कपूयां योनिमापद्येरन् श्वयोनि वा सूकरयोनि वा चण्डालयोनि वा’ (छा.5-10-7) etc. So, जन्म and कर्म are all due to left over कर्म – ‘वर्णा आश्रमाश्च स्वकर्मनिष्ठाः प्रेत्य स्वकर्मफलमनुभूय ततश्शेषेण विशिष्ट-देश-जाति-कुल-रूप-आयुः-श्रुत-वृत्त-वित्त-सुख-मेधसो जन्म प्रतिपद्यन्ते । विष्वञ्चो विपरीता नश्यन्ति’ (गौ.2-11-10,11). It is also told in Apastamba sutra.
 
-Karma also – after exhausting the fruits of some karmas in svarga and other lokas, whatever karma is left over, to enjoy that one has to
-
-come back here as told in ‘कृतात्यये अनुशयवान् दृ  
-मृतिभ्यां यथेतमनेवं च’(ब्र.सू.3-1-8).  
-Also, ‘योनिमन्ये प्रपद्यन्ते शरीरत्वाय देहिन: । स्थाणुमन्ये अनुसंयन्ति यथा कर्म यथा श्रुतम्’ (कठ.5-  
-7). According to karma and ज्ञान one gets स्थावरत्व or जङ्गमत्व - different  
-
-births. So what birth they take, what kind of acts they do is all based on left over karmas.
-
-From leftover karmas, one gets either higher or lower births is told
-
-as ‘प्लवा  
-ते अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म । एतत् श्रेयो येऽभिनन्दन्ति मूढा: जरां मृत्युं ते  
-पुनरेवापि यन्ति’ (मु.1-2-7), and ‘तद्य इह रमणीयचरणा अभ्याशो ह यत्ते रमणीयां योनिमापद्येरन्  
-ाह्मणयोनि वा क्षत्रिययोनि वा वैश्ययोनि वा अथ य इह कपूय चरणा: अभ्याशो ह यत्ते कपूयां  
-योनिमापद्येरन् श्वयोनि वा सूकरयोनि वा चण्डालयोनि वा’ (छा.5-10-7) etc. So, जन्म and कर्म  
-are all due to left over कर्म – ‘वर्णा आश्रमाश्च  
-स्वकर्मनिष्ठा: प्रेत्य स्वकर्मफलमनुभूय  
-ततश्शेषेण विशिष्ट-देश-जाति-कुल-रूप-आयु:-श्रुत-वृत्त-वित्त-सुख-मेधसो जन्म प्रतिपद्यन्ते । विष्वञ्चो  
-विपरीता नश्यन्ति’ (गौ.2-11-10,11). It is also told in Apastamba sutra.  
-
-Page 41 of 57
-
-[[P42]] क्रियाविशेषबहुलां  
-तत्त्वज्ञानरहिततया  
-क्रियाविशेषप्रचुरां  
-– For ज्ञानिs whatever karma they do will  
-be ज्ञानप्रचुर – with good knowledge of tattvas and so they are different  
-from those for whom क्रियाचिशेषप्राचुर्य is there. ज्ञानिs do not do karmas which  
-are not useful to मोक्ष.  
-तेषां  
-भोगैश्वर्यगति  
-प्रति  
-वर्तमानां  
-याम्  
-इमां  
-वाचं  
-येयेयेये प्रवदन्ति  
-इति  
-सम्बन्धः  
+क्रियाविशेषबहुलां तत्त्वज्ञानरहिततया क्रियाविशेषप्रचुरां – For ज्ञानिs whatever karma they do will be ज्ञानप्रचुर – with good knowledge of tattvas and so they are different from those for whom क्रियाचिशेषप्राचुर्य is there. ज्ञानिs do not do karmas which are not useful to मोक्ष. तेषां भोगैश्वर्यगति प्रति वर्तमानां याम् इमां वाचं ये प्रवदन्ति इति सम्बन्धः
 
 – Those who tell such vedavakyas which tell the gains of svarga etc for enjoyment and riches,
 
-तेषां  
-भोगैश्वर्यप्रसक्तानां  
-तया  
-वाचा  
-भोगैश्वर्यविषयया  
-अपहृतात्मज्ञानानां  
-– अपहृतचेतसां means having lost  
-
-their mind due to deep interest in bhoga and aishvarya after listening to words of those who are focused on doing only such karmas and who extol those vedavakyas telling that the Vedas teach only that etc.
-
-यथोदिता  
-वसायात्मिकाव्य  
-वसायात्मिका बुद्धिः  
-समाधौ  
-मनसि  
-न विधीयते  
-, न उत्पद्यते  
+तेषां भोगैश्वर्यप्रसक्तानां तया वाचा भोगैश्वर्यविषयया अपहृतात्मज्ञानानां – अपहृतचेतसां means having lost their mind due to deep interest in bhoga and aishvarya after listening to words of those who are focused on doing only such karmas and who extol those vedavakyas telling that the Vedas teach only that etc.
 
 – As per what was told earlier here such
 
-वसायात्मिका बुद्धि will not happen to them by any cause. Means  
+वसायात्मिका बुद्धि will not happen to them by any cause. Means such a mental-state does not arise in them by any means or cause.
 
-such a mental-state does not arise in them by any means or cause.
-
-केनचिद्धेतुना न क्रियते.  
-समाधीयते  
-अस्मिन्  
-आत्मज्ञानम्  
-इति  
-समाधिः  
-मनः  
-- Meaning of समाधि is मन: explained here.  
+केनचिद्धेतुना न क्रियते. समाधीयते अस्मिन् आत्मज्ञानम् इति समाधिः मनः
+- Meaning of समाधि is मनः explained here.
 
 This is unique to our bhashya.
 
-तेषां  
-मनसि  
-आत्मयाथात्म्यनिश्च  
-यज्ञानपूर्वमोक्षसाधनभूत  
--कर्मविषया  
-बुद्धिः  
-कदाचिद्  
-अपि  
-न उत्पद्यते  
-इत्यर्थः  
+– Mula sloka has ‘विधीयते’ in present tense – वर्तमाननिर्देश. So it is commented as कदाचिदपि. In the minds of those who are interested in भोग and ऐश्वर्य and whose minds are lost to the काम्यकर्मविषय, वसायात्मक बुद्धि will never arise. अतः काम्येषु कर्मसु मुमुक्षुणा न सङ्गः कतः कर्तव्य
+- So why should one ridicule them – अतः for that reason that it is opposed to
 
-– Mula
-
-sloka has ‘विधीयते’ in present tense – वर्तमाननिर्देश. So it is commented as  
-कदाचिदपि. In the minds of those who are interested in भोग and ऐश्वर्य and  
-whose minds are lost to the काम्यकर्मविषय,  
-वसायात्मक बुद्धि will never arise.  
-अतः  
-काम्येषु  
-कर्मसु  
-मुमुक्षुणा  
-न सङ्गः  
-कत  
-ः  
-कर्तव्य  
-- So why should one ridicule them – अत: for  
-
-that reason that it is opposed to
-
-वसायात्मक बुद्धि. So a मुमुक्षु should not  
-have सङ्ग with काम्यकर्मs, should not have interest in them. Means if he is  
-without सङ्ग, even काम्यकर्मs can be done. ‘मोक्षेच्छा अस्तिचेत् बन्धकेच्छा न कार्या इत्युक्तं  
-भवति’ – Mere स्वरूप of such काम्यकर्म is not opposed to मोक्ष. So if the same  
-karma is done without सङ्ग then it does not bind one. If one has  
-
-interest in Moksha, one should not have any interest in the karmas which bind one.
+वसायात्मक बुद्धि. So a मुमुक्षु should not have सङ्ग with काम्यकर्मs, should not have interest in them. Means if he is without सङ्ग, even काम्यकर्मs can be done. ‘मोक्षेच्छा अस्तिचेत् बन्धकेच्छा न कार्या इत्युक्तं भवति’ – Mere स्वरूप of such काम्यकर्म is not opposed to मोक्ष. So if the same karma is done without सङ्ग then it does not bind one. If one has interest in Moksha, one should not have any interest in the karmas which bind one.
 
 This is the meaning of ‘असङ्गकर्मेहा’.
+
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

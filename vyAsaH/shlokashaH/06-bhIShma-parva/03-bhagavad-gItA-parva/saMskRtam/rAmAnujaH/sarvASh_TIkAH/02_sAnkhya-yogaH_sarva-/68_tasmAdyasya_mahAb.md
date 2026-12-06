@@ -12,6 +12,16 @@ title = "68 तस्माद्यस्य महाबाहो"
 
 **यदा संहरते** \[2।58\] इत्याद्य्-उपक्रान्त इन्द्रिय-निग्रहोपदेश उपसंह्रियते -- **तस्माद्** इति श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तस्मात् For that reason, महाबाहो hey Arjuna of powerful shoulders यस्य इन्द्रियाणि one whose sense organs इन्द्रियार्थेभ्यः सर्वशः निगृहीतानि are completely controlled from sense objects तस्य प्रज्ञा प्रतिष्ठिता his awareness or mind is steadfast.
+
+So, powerful Arjuna, the mind of a person whose sense organs are completely controlled from the sense objects is steadfast.
+
+Therefore, as told earlier, one whose mind is established in Me having शुभाश्रय, the most auspicious object of meditation, and whose senses are completely restrained from sense-objects, in his mind alone wisdom is firmly set.
+
+</details>
 </details>
 
 
@@ -28,6 +38,14 @@ Therefore, in the way described above, he whose mind is focussed on Me the auspi
 
 **तस्माद्** इति इन्द्रियानुविधायिनो मनसः प्रज्ञा-प्रतिष्ठा-विरोधित्वाद् इत्य् अर्थः।  
 निग्रह-हेतुं प्राग्-उक्तम् अनुकर्षति -- **उक्तेनेत्यादिना**।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+यदा संहरते (2-58) – The teaching on controlling the senses which was started from sloka 58 as यदा संहरते चायं कूर्मोङ्गानीव सर्वशः.. is concluded here. तस्मात् – For that reason which is that the mind which follows the senses is opposed to getting steadfast knowledge or wisdom.
+
+उक्तेन प्रकारेण मयि निविष्टमनसो – What was earlier told that for controlling the senses only a mind which is firmly established in Lord is the cause is reminded here.
+
 </details>
 </details>
 
@@ -50,65 +68,6 @@ Sri Krsna now speaks of the state of attainment by one whose senses are subdued 
 Therefore in the manner expounded by Me thus, whoso, with his mind entered into Me—a Holy Subject for contemplation—has his senses in every way completely abstracted from their objects, to him belongs the establishment (or installation) of his wisdom (or will) in ātmā.
 
 The attainments of the man who has subjugated senses, and whose mind is in pure serenity, is now mentioned:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P25]] Sloka 68
-
-तस्माद्यस्  
-य  
-महाबाहो  
-निगृहीतानि  
-सर्वश  
-: ।  
-इन्द्रियाणीन्द्रियार्थेभ्य  
-: तस्य  
-प्रज्ञा  
-प्रतिष्ठिता  
-॥ 68 ।  
-तस्मात् For that reason, महाबाहो hey Arjuna of powerful shoulders यस्य  
-इन्द्रियाणि one whose sense organs इन्द्रियार्थेभ्य: सर्वश: निगृहीतानि are completely  
-controlled from sense objects तस्य प्रज्ञा प्रतिष्ठिता his awareness or mind is  
-
-steadfast.
-
-So, powerful Arjuna, the mind of a person whose sense organs are completely controlled from the sense objects is steadfast.
-
-तस्माद्  
-उक्तेन  
-प्रकारेण  
-शुशुशुशुभाश्रये  
-भाश्रये  
-मयि  
-निविष्टमनसो  
-यस्य  
-इन्द्रियाणि  
-इन्द्रियार्थेभ्यः  
-सर्वशो  
-निगृहीतानि  
-तस्य  
-एव  
-आत्मनि  
-प्रज्ञा  
-प्रतिष्ठिता  
-भवति  
-।  
-Therefore, as told earlier , one whose mind is established in Me having शुभाश्रय, the most  
-
-auspicious object of meditation, and whose senses are completely restrained from sense-objects, in his mind alone wisdom is firmly set.
-
-यदा संहरते (2-58) – The teaching on controlling the senses which was  
-started from sloka 58 as यदा संहरते चायं कूर्मोङ्गानीव सर्वश:.. is concluded here.  
-तस्मात् – For that reason which is that the mind which follows the senses  
-
-is opposed to getting steadfast knowledge or wisdom.
-
-उक्तेन प्रकारेण मयि निविष्टमनसो – What was earlier told that for controlling the  
-
-senses only a mind which is firmly established in Lord is the cause is reminded here.
-
-Page 25 of 33
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

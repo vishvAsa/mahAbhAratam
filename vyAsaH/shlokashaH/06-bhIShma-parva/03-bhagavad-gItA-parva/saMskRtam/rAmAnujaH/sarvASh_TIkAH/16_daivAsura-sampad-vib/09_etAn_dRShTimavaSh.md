@@ -30,6 +30,16 @@ title = "09 एतान् दृष्टिमवष्टभ्य"
 एवं कल्पे-कल्पे प्रवृत्तम् ईश्वर-शिल्पिनो जगन्-नगर-वृत्तान्तं सम्भावितम् अपि  
 तीव्रौषध-कल्प-शास्त्र-प्रद्वेषाद् अपलपन्तीत्य् उक्तं भवति।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 16.9 16.9
+
+एतां दृष्टिम् अवष्टभ्य Having taken resort in such views नष्टात्मानः having lost their selves, अल्पबुद्धयः having low intellect, अशुभाः being inauspicious, उग्रकर्माणः torturing everyone, जगतः क्षयाय प्रभवन्ति they become the cause of destruction of the world.
+
+एतां दृष्टिम् अवष्टभ्य - अवलम्ब्य, - Having firmly resorted to such contradicting views. Meaning of avashtabhya is avalambya and in this context it does not mean attacking etc.
+
+</details>
 </details>
 
 **एतां दृष्टिम् अवष्टभ्य** अवलम्ब्य,  
@@ -49,6 +59,20 @@ Holding this view, viz., supporting this view, these men of lost souls do not re
 नित्यस्यात्मनो विनाशाभावात् "णश अदर्शने" \[धा.पा.4।88\] इति धात्वर्थो ऽत्र विवक्षित इत्याह -- **अदृष्टेति**।  
 स्वयञ्-ज्योतिषः प्रत्यग्-आत्म-स्वरूपस्य देहाध्यासाधिष्ठानतया नित्यम् उपलम्भाद् देहातिरिक्तत्वेन विशेषितम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एतां दृष्टि दृष्टिम् अवष्टभ्य - अवलम्ब्य, - Having resorted to such views, avashtabhya means avalambya,
+
+नष्टात्मानः - अदृष्टदेहातिरिक्तात्मानः, - since Atman is eternal, atman cannot be destroyed. So meaning of nashtaatmaana: is not perceiving the Self who is different from the body,
+
+नष्टात्मानः - अदृष्टदेहातिरिक्तात्मानः, - The word नष्ट is from the root णश अदर्शने – means not able to perceive the self who exists being distinct and different from the body. The Self who is स्वयंप्रकाश is always known being the locus for the देहात्मभ्रम. So नष्ट आत्मानः - here means he is not known as different from body. Hence bhashya says अदृष्ट देह अतिरिक्त आत्मानः. अल्पबुद्धयः - घटादिवत् ज्ञेयभूते देहे ज्ञातृत्वेन देहव्य तिरिक्त आत्मा उपलभ्यते, इति विवेकाकुशलाः – To show that अल्पबुद्धित्व is not the cause of nashtaatmaana:, there is no punarukti, hence this is explained as घटादिवत् etc. alpabuddhaya: shows they do not have the capability to know the self as distinct from body just as animals are not able to know.
+
+Thus the wrong understanding of aasura svabhaavas with respect to para and avara aatma is told. They have परावरात्मविषयविपरीतदृष्टि. उग्रकर्माणः - सर्वेषां हिसकाः,– प्रभवन्ति उग्रकर्माणः says what is the result of such wrong knowledge. They become ugrakarmas – they torture everyone. The word उग्रकर्माणः may also mean those who are performing karmas which are very tough like ugra tapas etc. That is not the meaning here is explained in bhashya as सर्वेषां हिसकाः which shows that anyone coming in contact with them also become evil. It is said संसर्गजा दोषगुणा भवन्ति. i जगतः क्षयाय प्रभवन्ति – They transgress the limits of dharma required in this world and established by Bhagavan as told in, अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक् (3-10), परस्परं भावयन्तः श्रेयः परमवाप्स्यथ (3-11) etc. And those who follow such asura svabhavas are also ignorant ones as they follow their practices, and get attracted and believe in their teachings. Then they would not be eligible for any purushartha and they only suffer from तापत्रयs and thus they ruin the whole world is the meaning.
+
+Sloka
+
+</details>
 </details>
 
 **अल्प-बुद्धयः** -- घटादिवज् ज्ञेय-भूते देहे ज्ञातृत्वेन देह-व्यतिरिक्त आत्मोपलभ्यत इति विवेकाकुशलाः।  
@@ -65,6 +89,12 @@ They are of 'feeble understanding,' they lack the discernment that the self is t
 नष्टात्मत्व-हेतुर् इहाल्प-बुद्धित्वम् उच्यत इति पुनरुक्ति-परिहाराभिप्रायेणाह -- **घटादिवद्** इति।  
 यद् वा पशु-मृगादिवत् कर्म-वशात् स्वारसिको विविक्तात्मानुपलम्भः।  
 **अल्प-बुद्धय** इति तु तत्-परिहाराशक्तिर् उच्यत इति भावः।
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+alpabuddhyaya: means not having the discriminatory knowledge that in the body which is an object of knowledge just like pot and others, there is t knowledge just like pot and others, there is the Self who is the knower and who is different and he Self who is the knower and who is different and distinct from the body – not having such discriminatory knowledge.
+
 </details>
 </details>
 
@@ -93,6 +123,14 @@ These are of 'cruel deeds' viz., they do much harm to everybody; they are born t
 तद्-अनुवर्तिनश् चान्ये ऽपि मन्दास् तद्-आचारोपदेशादि-विस्रम्भादि-क्रमेण  
 सर्वस्य जगतस् त्रिवर्गापवर्ग-रूप-वृद्धि-विरहिणस् त्रिविध-तापाहति-रूपाय क्षयाय भवन्तीत्य् अर्थः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+उग्रकर्माणः - सर्वेषां हिसकाः, - ugrakarmaana: means terrorists – they torture everyone
+
+जगतः क्षयाय प्रभवन्ति – and thus end up being the cause of destruction of the world.
+
+</details>
 </details>
 </details>
 
@@ -109,171 +147,6 @@ Nasht-ātmānaḥ = Soul-lost, or those who have lost their souls, or who have n
 Alpa-buddhayaḥ = Small-witted = those who cannot cognize that there is a 'cognizer'—Ātma—in the 'cognized body, which is like a pot (which one sees as a separate object). .. Ugra-karmāṇaḥ = Deed-cruel = Those who are persecutors or molesters of all beings, by their cruel acts.
 
 These creatures are pests who undermine the Universe
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P23]] Sloka 16.9 16.9
-
-एतां  
-एतां दृष्टिमवष्टभ्य  
-दृष्टिमवष्टभ्य  
-दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः  
-नष्टात्मानोऽल्पबुद्धयः  
-नष्टात्मानोऽल्पबुद्धयः ।  
-प्रभवन्त्युग्रकर्माणः  
-प्रभवन्त्युग्रकर्माणः क्षयाय  
-क्षयाय  
-क्षयाय जगतोऽहिताः  
-जगतोऽहिताः  
-जगतोऽहिताः ।।।।।।।। 9 ॥  
-9 ॥  
-एतां दृष्टिम् अवष्टभ्य Having taken resort in such views नष्टात्मान: having lost their selves, अल्पबुद्धय:  
-having low intellect, अशुभा: being inauspicious, उग्रकर्माण: torturing everyone, जगत: क्षयाय प्रभवन्ति  
-
-they become the cause of destruction of the world.
-
-एतां  
-एतां दृष्टिम्  
-दृष्टिम्  
-दृष्टिम् अवष्टभ्य  
-अवष्टभ्य  
-अवष्टभ्य - अवलम्ब्य  
-अवलम्ब्य  
-अवलम्ब्य, , , , नष्टात्मानः  
-नष्टात्मानः  
-नष्टात्मानः - अदृष्टदेहातिरिक्तात्मानः  
-अदृष्टदेहातिरिक्तात्मानः  
-अदृष्टदेहातिरिक्तात्मानः, , , , अल्पबुद्धयः  
-अल्पबुद्धयः  
-अल्पबुद्धयः - घटादिव  
-घटादिव  
-घटादिवत्त्त्त् ज्ञेयभूते  
-ज्ञेयभूते  
-ज्ञेयभूते देहे  
-देहे  
-देहे ज्ञातृत्वेन  
-ज्ञातृत्वेन  
-देहव्य  
-तिरिक्त  
-तिरिक्त आत्मा  
-आत्मा  
-आत्मा उपलभ्यते  
-उपलभ्यते  
-उपलभ्यते, , , , इति  
-इति  
-इति विवेकाकुशलाः  
-विवेकाकुशलाः  
-विवेकाकुशलाः । उग्रकर्माणः  
-उग्रकर्माणः  
-उग्रकर्माणः - सर्वेषां  
-सर्वेषां  
-सर्वेषां हिसकाः  
-हिसकाः  
-हिसकाः, , , , जगतः  
-जगतः  
-जगतः क्षयाय  
-क्षयाय  
-क्षयाय प्रभवन्ति  
-प्रभवन्ति  
-प्रभवन्ति ।  
-एतां  
-एतां दृष्टि  
-दृष्टि  
-दृष्टिम्म्म्म् अवष्टभ्य  
-अवष्टभ्य  
-अवष्टभ्य - अवलम्ब्य  
-अवलम्ब्य  
-अवलम्ब्य, , , , - Having resorted to such views, avashtabhya means avalambya,  
-
-Having resorted to such views, avashtabhya means avalambya,
-
-नष्टात्मानः  
-नष्टात्मानः - अदृष्टदेहातिरिक्तात्मानः  
-अदृष्टदेहातिरिक्तात्मानः  
-अदृष्टदेहातिरिक्तात्मानः, , , , - since Atman is eternal, atman cannot be destroyed. So meaning  
-
-since Atman is eternal, atman cannot be destroyed. So meaning of nashtaatmaana: is not perceiving the Self who is different from of nashtaatmaana: is not perceiving the Self who is different from the body, the body,
-
-अल्पबुद्धयः  
-अल्पबुद्धयः - घटादिवत्  
-घटादिवत्  
-घटादिवत् ज्ञेयभूते  
-ज्ञेयभूते  
-ज्ञेयभूते देहे  
-देहे  
-देहे ज्ञातृत्वेन  
-ज्ञातृत्वेन  
-ज्ञातृत्वेन देहव्य  
-तिरिक्त  
-देहव्य  
-तिरिक्त आत्मा  
-आत्मा  
-आत्मा उपलभ्यते  
-उपलभ्यते  
-उपलभ्यते, , , , इति  
-इति  
-इति विवेकाकुशलाः  
-विवेकाकुशलाः  
-विवेकाकुशलाः – alpabuddhyaya:  
-
-alpabuddhyaya: means not having the discriminatory knowledge that in the body which is an object of knowledge just like pot and others, there is t knowledge just like pot and others, there is the Self who is the knower and who is different and he Self who is the knower and who is different and distinct from the body distinct from the body – not having such discriminatory knowledge. not having such discriminatory knowledge.
-
-Page 23 of 52
-
-[[P24]] उग्रकर्माणः  
-उग्रकर्माणः - सर्वेषां  
-सर्वेषां  
-सर्वेषां हिसकाः  
-हिसकाः  
-हिसकाः, , , , - ugrakarmaana: means terrorists  
-
-ugrakarmaana: means terrorists ugrakarmaana: means terrorists – they torture everyone they torture everyone
-
-जगतः  
-जगतः क्षयाय  
-क्षयाय  
-क्षयाय प्रभवन्ति  
-प्रभवन्ति  
-प्रभवन्ति – and thus end up being the  
-
-and thus end up being the and thus end up being the cause of destruction of the world. cause of destruction of the world.
-
-एतां दृष्टिम् अवष्टभ्य - अवलम्ब्य, - Having firmly resorted to such contradicting views. Meaning of  
-
-avashtabhya is avalambya and in this context it does not mean attacking etc.
-
-नष्टात्मानः - अदृष्टदेहातिरिक्तात्मानः, - The word नष्ट is from the root णश अदर्शने – means not able to  
-perceive the self who exists being distinct and different from the body. The Self who is स्वयंप्रकाश  
-is always known being the locus for the देहात्मभ्रम. So नष्ट आत्मान: - here means he is not known  
-as different from body. Hence bhashya says अदृष्ट देह अतिरिक्त आत्मान:.  
-अल्पबुद्धयः - घटादिवत् ज्ञेयभूते देहे ज्ञातृत्वेन देहव्य  
-तिरिक्त आत्मा उपलभ्यते, इति विवेकाकुशलाः – To show that  
-अल्पबुद्धित्व is not the cause of nashtaatmaana:, there is no punarukti, hence this is explained as  
-घटादिवत् etc. alpabuddhaya: shows they do not have the capability to know the self as distinct  
-
-from body just as animals are not able to know.
-
-Thus the wrong understanding of aasura svabhaavas with respect to para and avara aatma is
-
-told. They have परावरात्मविषयविपरीतदृष्टि.  
-उग्रकर्माणः - सर्वेषां हिसकाः,– प्रभवन्ति उग्रकर्माण: says what is the result of such wrong knowledge.  
-They become ugrakarmas – they torture everyone. The word उग्रकर्माण: may also mean those  
-
-who are performing karmas which are very tough like ugra tapas etc. That is not the meaning
-
-here is explained in bhashya as सर्वेषां हिसका: which shows that anyone coming in contact with  
-them also become evil. It is said संसर्गजा दोषगुणा भवन्ति. i  
-जगतः क्षयाय प्रभवन्ति – They transgress the limits of dharma required in this world and established  
-by Bhagavan as told in, अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक् (3-10), परस्परं भावयन्त: श्रेय: परमवाप्स्यथ  
-
-(3-11) etc. And those who follow such asura svabhavas are also ignorant ones as they follow their practices, and get attracted and believe in their teachings. Then they would not be eligible
-
-for any purushartha and they only suffer from तापत्रयs and thus they ruin the whole world is the  
-
-meaning.
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

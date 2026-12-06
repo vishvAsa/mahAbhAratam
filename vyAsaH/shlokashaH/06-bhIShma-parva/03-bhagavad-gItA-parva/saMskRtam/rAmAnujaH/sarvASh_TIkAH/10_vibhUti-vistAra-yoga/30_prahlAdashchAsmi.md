@@ -16,6 +16,16 @@ title = "30 प्रह्लादश्चास्मि"
 
 इत्यादिना प्रह्लादोत्कर्षः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 10.30 0.30
+
+दैत्यानां Among daityas, प्रह्लादः च अस्मि I am Prahlada. कलयताम् Among those who count with intention to cause something bad अहं कालः I am Mrutyu. मृगाणाम् Among animals, अहं मृगेन्द्रः I am their king, the Lion. पक्षिणां वैनतेयश्च
+
+Among birds, I am Garuda.
+
+</details>
 </details>
 
 अनर्थ-प्रेप्सुतया गणयतां मध्ये **कालः** मृत्युर् अहम्।
@@ -40,6 +50,16 @@ Of those who reckon with the desire to cause evil, I am the god of death - (here
 मृगेन्द्र-शब्देनैव सिंहस्यातिशयः सिद्धः।  
 पक्षिषु वैनतेयस्य वेगातिशयाद् वेद-मयत्वादिना चोत्कर्षः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अनर्थप्रेप्सुतया गणयतां मध्ये कालः मृत्युः अहम् – Among those who keep track desiring to cause something bad, I am Mrutyu.
+
+प्रह्लादः - Among daityas, Prahlada has excellence is well known as उपमानं अशेषाणां साधूनां यः सदाभवत् (वि.पु. 1-15-156). कालः - Later the reality of Time which is eternal is going to be told as अहमेवाक्षयः कालः, and earlier यम has been told and so here a specific god who is different from both of them is told as मृत्युः. काल which is अचेतन cannot keep track by itself as it does not have consciousness and so पुरुषविशेष is meant here. And कलयतां is not mere attribute of knowing because among all knowers Kaala cannot be in निर्धारणार्थ. Hence अनर्थप्रेप्सुतया is bhashya. There is no अनर्थ greater than मरण is the bhaava.
+
+Lion is well known as king of animals and among birds, Vainateya is well known for his superiority due to speed and for वेदमयत्व.
+
+</details>
 </details>
 </details>
 
@@ -50,63 +70,6 @@ Of those who reckon with the desire to cause evil, I am the god of death - (here
 [^gov_v_10_30_1]: The Projeny of Diti.
 
 Kāla = Time = Mṛityu = Death, one of those agencies that keep reckoning at time to cause catastrophes.
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P61]] Sloka 10.30 0.30
-
-प्रह्लादश्च  
-ास्मि  
-ास्मि दैत्यानां  
-दैत्यानां  
-दैत्यानां कालः  
-कालः  
-कालः कलयतामहम्  
-कलयतामहम्  
-कलयतामहम् ।  
-मृगाणां  
-मृगाणां च मृगेन्द्रोऽहं  
-मृगेन्द्रोऽहं  
-मृगेन्द्रोऽहं वैनतेयश्च  
-वैनतेयश्च  
-पक्षिणाम्  
-पक्षिणाम्  
-पक्षिणाम् ।।।।।।।। 30 ॥  
-30 ॥  
-दैत्यानां Among daityas, प्रह्लाद: च अस्मि I am Prahlada. कलयताम् Among those who count with  
-intention to cause something bad अहं काल: I am Mrutyu. मृगाणाम् Among animals, अहं मृगेन्द्र: I am  
-their king, the Lion. पक्षिणां वैनतेयश्च  
-
-Among birds, I am Garuda.
-
-अनर्थप्रेप्सुतया  
-अनर्थप्रेप्सुतया गणयतां  
-गणयतां  
-गणयतां मध्ये  
-मध्ये  
-मध्ये कालः  
-कालः  
-कालः मृत्युः  
-मृत्युः  
-मृत्युः अहम्  
-अहम्  
-अहम् – Among those who keep track desiring to cause  
-
-Among those who keep track desiring to cause something bad, I am Mrutyu.
-
-प्रह्लाद: - Among daityas, Prahlada has excellence is well known as उपमानं अशेषाणां साधूनां य:  
-सदाभवत् (वि.पु. 1-15-156).  
-काल: - Later the reality of Time which is eternal is going to be told as अहमेवाक्षय: काल:, and earlier  
-यम has been told and so here a specific god who is different from both of them is told as मृत्यु:.  
-काल which is अचेतन cannot keep track by itself as it does not have consciousness and so  
-पुरुषविशेष is meant here. And कलयतां is not mere attribute of knowing because among all  
-knowers Kaala cannot be in निर्धारणार्थ. Hence अनर्थप्रेप्सुतया is bhashya. There is no अनर्थ greater  
-than मरण is the bhaava.  
-
-Lion is well known as king of animals and among birds, Vainateya is well known for his
-
-superiority due to speed and for वेदमयत्व.
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

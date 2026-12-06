@@ -12,6 +12,18 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 
 ॥8.7॥ एवम् अन्तिम-प्रत्ययाधीने फले, अन्तिम-प्रत्यये चानवरत-भावनाधीने, भवताऽपि तथाविध-भावना तद्-अनुग्राहकं कर्म च कर्तव्यम् इत्य् उच्यते -- **तस्मात्** इति श्लोकेन।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Sloka 8.7 8.7
+
+तस्मात् For that reason सर्वेषुकालेषु माम् अनुस्मर keeping remembering ME again and again all the time युध्य च and engage in war also. मय्यर्पित मनोबुद्धिः Having surrendered your mind and buddhi unto ME मामेव एष्यसि You will attain ME only. असंशयः There is no doubt in this aspect. यस्मात् पूर्वकालाभ्यस्तविषये एव अन्त्यप्रत्ययो जायते -तस्मात् सर्वेषु कालेषु आप्रयाणाद् अहरहः माम् अनुस्मर ।
+
+Because of what reason the knowledge at the time of death is only in the aspect of whatever was continuously practiced in the period before death, for that reason only you remember ME repeatedly all the time every single day till death.
+
+l death.
+
+</details>
 </details>
 
 **तस्मात् सर्वेषु कालेषु** आप्रयाणाद् अहरहर् **माम् अनुस्मर**;
@@ -62,6 +74,12 @@ Engage yourself in actions appropriate to your station and stage in life, which 
 **चोदितम्** इत्य् अनेन शमादि-विधेश् चोदित-व्यतिरिक्त-विषयत्वं सूचितम्।  
 **नित्य-नैमित्तिक**-शब्देन फलाभिसन्धि-पूर्व-कर्म-व्युदासः।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अहरहः अनुस्मृतिकरं युद्धादिकं वर्णाश्रमानुबन्धि श्रुतिस्मृतिचोदितं नित्यनैमित्तिकं च कर्म कुरु - Also perform the mandatory daily and ocaasional duties ordained by shruti and smruti in accordance to one’s station in life ( station in life (वर्णाश्रम) such as wagin) such as wagin ) such as waging war etc. which help one in thinking about ME again and g war etc. which help one in thinking about ME again and again ( again (अनुस्मृतिकर), every day.), every day.
+
+</details>
 </details>
 
 एतद्-उपायेन **मय्यर्पित-मनो-बुद्धिर्** अन्त-काले च **माम् एव** स्मरन् यथाभिलषित-प्रकारं मां प्राप्स्यसि, नात्र संशयः।
@@ -93,6 +111,36 @@ Thus, by this means, with your mind and intellect set on Me, you will remember M
 
 इत्यादिकम् अत्रानुसन्धेयम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+Thus by means of having fixed your mind and intellect in ME and thinking about ME only at the time nd thinking about ME only at the time of death also you will attain whatever you desire in the way desired. In this aspect, there is no doubt.
+
+The fruits obtained are controlled by the thoughts at the time of death. The final thoughts are controlled by whatever was contemplated upon repeatedly while living. So you should also practice such contemplation and perform whatever is required to be done which aids such contemplation. These are taught in this sloka.
+
+यस्मात् पूर्वकालाभ्यस्तविषये एव अन्त्यप्रत्ययो जायते -तस्मात् सर्वेषु कालेषु आप्रयाणाद् अहरहः माम् अनुस्मर – The aspect of necessity of such continuous remembrance during the entire life is well established in
+
+shruti, sutra and other testimonies. In Chandogya it is said, स खल्वेवं वर्तयन् यावदायुषं ब्र ह्मलोकमभसम्पद्यते’ (छा. 8-15-1), in Prashna Upanishat, प्रायणान्तम् ओङ्कारमभिध्यायीत (प्र. 5-1) etc. The brahma sutra, आप्रयाणात् तत्रापि हि दृष्टम् (ब्र.सू.4-1-12) also says this aspect. The word अहरहः indicates that it is do be done every single day during a particular time when सत्वगुण is more and not once in a week or fortnight or month etc.
+
+नारायणेति नामास्ति वागस्ति वशवर्तिनि तथापि नरके वासः किमाश्च र्यमितः परम्? तं पृच्छत स जगामा स वेद (ऋ). अहरहः अनुस्मृतिकरं युद्धादिकं वर्णाश्रमानुबन्धि श्रुतिस्मृतिचोदितं नित्यनैमित्तिकं च कर्म कुरु – The word युध्य is according to context here where Krishna is teaching Arjuna. But it actually means whatever
+
+वर्णाश्रमधर्मs are applicable to one. They are ordained duties and have to be done. By telling that it is नित्यनैमित्तिक कर्म, all karmas done for some benefit (फलाभिसन्धिपूर्वक कर्म)is excluded. एवमुपायेन – Thus by means of karma and such things or by repeated contemplation made possible by performance of such karmas.
+
+मय्यर्पित मनोबुद्विः – Here two aspects are indicated – अर्पण of मनस् and बुद्धि. अर्पण of the mind is repeated contemplation only. अर्पण of बुद्धि or intellect is having firm determination that it leads to the desired benefit.
+
+अन्तकाले च माम् एव स्मरन् यथाभिलषितप्रकारं मां प्राप्स्यसि; – This is common to all the three categories of seekers.
+
+न अत्र संशयः – The fact that it would yield the benefit is without any doubt. This aspect of having firm belief or faith is extremely important. Only when one has such firm belief and performs the required means, one gains the benefits. One who doubts will perish only was told earlier also as
+
+संशयात्मा विनश्यति. Shruti also says एतमितः प्रेत्य अभिसम्भवितास्मीति यस्य स्यात् अद्धा, न विचिकित्सा अस्ति (छा. 3-14-4) in Shandilya vidya. having left this body I am going to attain communion with
+
+Bhagavan and in this aspect one should have अद्धा – विश्वास faith and there should be no विचिकित्सा – संशय - no doubt about this aspect that he will attain Brahman and such a one will get all good. It is also said निस्संशयेष सर्वेष नित्यं वसति वै हरिः. This is taught directly by none other than
+
+Bhagavan here.
+
+Sloka
+
+</details>
 </details>
 
 एवं सामान्येन स्व-प्राप्यावाप्तिर् अन्त्य-प्रत्ययाधीना इत्य् उक्त्वा,  
@@ -119,225 +167,6 @@ And fight. This means, do the work that is before thee, and all other Śruti-and
 [^gov_8_7_1]: with one idea. In consequence of this predominant feeling at such a season, he was born again in the Jambūmārga forest, as a deer, with the faculty of recollecting his former life.' H. H. Wilson. Also Bhāgavata 'mṛiyaśarīram avāpa' V-8-24. 1. Chh: Up°: III-4-1.
 
 Having now stated that to all in common, the attainment of their particular wishes is dependent on the last thought, the different modes of meditative devotion (upāsanā), appropriate for each class, compatible with the aim they cherish to attain to, are now described. Of these, the mode of meditation to be practised by the fortuneseeker among them, and the kind of last thought consistent with the mode of meditation adopted, are now stated:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P13]] Sloka 8.7 8.7 Page 13 of 57
-
-[[P14]] तस्मात्सर्वेषु  
-तस्मात्सर्वेषु कालेषु  
-कालेषु  
-कालेषु मामनुस्मर  
-मामनुस्मर  
-मामनुस्मर युध्य  
-युध्य  
-युध्य च ।  
-मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयः  
-मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयः ।।।।।।।। 7 ॥  
-7 ॥  
-तस्मात् For that reason सर्वेषुकालेषु माम् अनुस्मर keeping remembering ME again and again all the  
-time युध्य च and engage in war also. मय्यर्पित मनोबुद्धि: Having surrendered your mind and buddhi  
-unto ME मामेव एष्यसि You will attain ME only. असंशय: There is no doubt in this aspect.  
-यस्मात्  
-यस्मात् पूर्वकालाभ्यस्तविषये  
-पूर्वकालाभ्यस्तविषये  
-पूर्वकालाभ्यस्तविषये एव  
-एव  
-एव अन्त्यप्रत्ययो  
-अन्त्यप्रत्ययो  
-अन्त्यप्रत्ययो जायते  
-जायते  
-जायते -तस्मात्  
-तस्मात्  
-तस्मात् सर्वेषु  
-सर्वेषु  
-सर्वेषु कालेषु  
-कालेषु  
-कालेषु आप्रयाणाद्  
-आप्रयाणाद्  
-आप्रयाणाद् अहरहः  
-अहरहः  
-अहरहः माम्  
-माम्  
-माम् अनुस्मर  
-अनुस्मर  
-अनुस्मर । । । ।  
-अहरहः  
-अहरहः अनुस्मृतिकरं  
-अनुस्मृतिकरं  
-अनुस्मृतिकरं युद्धादिकं  
-युद्धादिकं  
-युद्धादिकं वर्णाश्रमानुबन्धि  
-वर्णाश्रमानुबन्धि  
-वर्णाश्रमानुबन्धि श्रुतिस्मृतिचोदितं  
-श्रुतिस्मृतिचोदितं  
-श्रुतिस्मृतिचोदितं नित्यनैमित्तिकं  
-नित्यनैमित्तिकं  
-नित्यनैमित्तिकं च कर्म  
-कर्म  
-कर्म कुरु  
-कुरु  
-कुरु । एवमुपायेन  
-वमुपायेन  
-वमुपायेन मय्यर्पित  
-मय्यर्पित  
-मनोबुद्विः  
-मनोबुद्विः अन्तकाले  
-अन्तकाले  
-अन्तकाले च माम्  
-माम्  
-माम् एव  
-एव  
-एव स्मरन्स्  
-मरन्स्  
-मरन् यथाभिलषितप्रकारं  
-यथाभिलषितप्रकारं  
-यथाभिलषितप्रकारं मां  
-मां  
-मां प्राप्स्यसि  
-प्राप्स्यसि  
-प्राप्स्यसि; न अत्रअत्रअत्रअत्र संशयः  
-संशयः  
-संशयः ।  
-यस्मात्  
-यस्मात् पूर्वकालाभ्यस्तविषये  
-पूर्वकालाभ्यस्तविषये  
-पूर्वकालाभ्यस्तविषये एव  
-एव  
-एव अन्त्यप्रत्ययो  
-अन्त्यप्रत्ययो  
-अन्त्यप्रत्ययो जायते  
-जायते  
-जायते -तस्मात्  
-तस्मात्  
-तस्मात् सर्वेषु  
-सर्वेषु  
-सर्वेषु कालेषु  
-कालेषु  
-कालेषु आप्र  
-आप्र  
-आप्रयाणाद्  
-याणाद्  
-याणाद् अहरहः  
-अहरहः  
-अहरहः माम्  
-माम्  
-माम् अनुस्मर  
-अनुस्मर  
-अनुस्मर -  
-
-Because of what reason the knowledge at the time of death is only in the aspect of whatever was continuously practiced in the period before death, for that reason only you remember ME repeatedly all the time every single day til repeatedly all the time every single day till death.
-
-l death.
-
-अहरहः  
-अहरहः अनुस्मृतिकरं  
-अनुस्मृतिकरं  
-अनुस्मृतिकरं युद्धादिकं  
-युद्धादिकं  
-युद्धादिकं वर्णाश्रमानुबन्धि  
-वर्णाश्रमानुबन्धि  
-वर्णाश्रमानुबन्धि श्रुतिस्मृतिचोदितं  
-श्रुतिस्मृतिचोदितं  
-श्रुतिस्मृतिचोदितं नित्यनैमित्तिकं  
-नित्यनैमित्तिकं  
-नित्यनैमित्तिकं च कर्म  
-कर्म  
-कर्म कुरु  
-कुरु  
-कुरु - Also perform the  
-
-Also perform the mandatory daily and ocaasional duties ordained by shruti and smruti in accordance to one’s station in life (
-
-station in life (वर्णाश्रम  
-वर्णाश्रम  
-वर्णाश्रम) such as wagin  
-
-) such as wagin ) such as waging war etc. which help one in thinking about ME again and g war etc. which help one in thinking about ME again and again (
-
-again (अनुस्मृतिकर  
-अनुस्मृतिकर  
-अनुस्मृतिकर), every day.  
-
-), every day.
-
-एवमुपायेन  
-एवमुपायेन मय्यर्पित  
-मय्यर्पित  
-मय्यर्पित मनोबुद्विः  
-मनोबुद्विः  
-मनोबुद्विः अन्तकाले  
-अन्तकाले  
-अन्तकाले च माम्  
-माम्  
-माम् एव  
-एव  
-एव स्मरन्स्  
-मरन्स्  
-मरन् यथाभिलषितप्रकारं  
-यथाभिलषितप्रकारं  
-यथाभिलषितप्रकारं मां  
-मां  
-मां प्राप्स्यसि  
-प्राप्स्यसि  
-प्राप्स्यसि; ; ; ; न अत्रअत्रअत्रअत्र संशयः  
-संशयः  
-संशयः – Thus  
-
-Thus by means of by means of having fixed your mind and having fixed your mind and having fixed your mind and intellect intellect intellect in ME in ME in ME and thinking about ME only at the time nd thinking about ME only at the time of death also you will attain whatever you desire in the way desired. In this aspect, there is no doubt.
-
-The fruits obtained are controlled by the thoughts at the time of death. The final thoughts are controlled by whatever was contemplated upon repeatedly while living. So you should also practice such contemplation and perform whatever is required to be done which aids such contemplation. These are taught in this sloka.
-
-यस्मात् पूर्वकालाभ्यस्तविषये एव अन्त्यप्रत्ययो जायते -तस्मात् सर्वेषु कालेषु आप्रयाणाद् अहरहः माम् अनुस्मर – The  
-
-aspect of necessity of such continuous remembrance during the entire life is well established in Page 14 of 57
-
-[[P15]] shruti, sutra and other testimonies. In Chandogya it is said, स खल्वेवं वर्तयन् यावदायुषं ब्र  
-ह्मलोकमभसम्पद्यते’ (छा. 8-15-1), in Prashna Upanishat, प्रायणान्तम् ओङ्कारमभिध्यायीत (प्र. 5-1) etc.  
-The brahma sutra, आप्रयाणात् तत्रापि हि दृष्टम् (ब्र.सू.4-1-12) also says this aspect. The word अहरह:  
-indicates that it is do be done every single day during a particular time when सत्वगुण is more and  
-
-not once in a week or fortnight or month etc.
-
-नारायणेति नामास्ति वागस्ति वशवर्तिनि तथापि नरके वास: किमाश्च  
-र्यमित: परम्?  
-तं पृच्छत स जगामा स वेद (ऋ).  
-अहरहः अनुस्मृतिकरं युद्धादिकं वर्णाश्रमानुबन्धि श्रुतिस्मृतिचोदितं नित्यनैमित्तिकं च कर्म कुरु – The word युध्य is  
-
-according to context here where Krishna is teaching Arjuna. But it actually means whatever
-
-वर्णाश्रमधर्मs are applicable to one. They are ordained duties and have to be done. By telling that  
-it is नित्यनैमित्तिक कर्म, all karmas done for some benefit (फलाभिसन्धिपूर्वक कर्म)is excluded.  
-एवमुपायेन – Thus by means of karma and such things or by repeated contemplation made  
-
-possible by performance of such karmas.
-
-मय्यर्पित मनोबुद्विः – Here two aspects are indicated – अर्पण of मनस् and बुद्धि. अर्पण of the mind is  
-repeated contemplation only. अर्पण of बुद्धि or intellect is having firm determination that it leads to  
-
-the desired benefit.
-
-अन्तकाले च माम् एव स्मरन् यथाभिलषितप्रकारं मां प्राप्स्यसि; – This is common to all the three categories  
-
-of seekers.
-
-न अत्र संशयः – The fact that it would yield the benefit is without any doubt. This aspect of having  
-
-firm belief or faith is extremely important. Only when one has such firm belief and performs the required means, one gains the benefits. One who doubts will perish only was told earlier also as
-
-संशयात्मा विनश्यति. Shruti also says एतमित: प्रेत्य अभिसम्भवितास्मीति यस्य स्यात् अद्धा, न विचिकित्सा अस्ति  
-(छा. 3-14-4) in Shandilya vidya. having left this body I am going to attain communion with  
-
-Page 15 of 57
-
-[[P16]] Bhagavan and in this aspect one should have अद्धा – विश्वास faith and there should be no  
-विचिकित्सा – संशय - no doubt about this aspect that he will attain Brahman and such a one will get  
-all good. It is also said निस्संशयेष सर्वेष नित्यं वसति वै हरि:. This is taught directly by none other than  
-
-Bhagavan here.
-
-Sloka
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

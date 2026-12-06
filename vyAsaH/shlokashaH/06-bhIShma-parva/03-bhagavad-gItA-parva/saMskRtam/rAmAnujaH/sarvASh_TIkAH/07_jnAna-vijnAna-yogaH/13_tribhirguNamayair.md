@@ -35,6 +35,13 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 "**भूमिर् आपो ऽनलः**" \[7।4\] इत्यारभ्योक्तं यथावस्थित-स्वरूपं गुण-मय-भावेभ्यः परत्व-प्रदर्शनायानूदितम् इति दर्शयितुम् आह -- **तद् एवम् इति**।  
 उत्पत्ति-प्रलययोर् अविरोधं सर्वेषु कल्पेषु तस्यैव कारणत्वं चाभिप्रेत्योक्तं -- **काले काल इति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+त्रिभिः गुणमयैः Having an abundance of the qualities which are three namely saatvika, raajasa and taamasa, एभिः भावैः by these substances मोहितम् इदं सर्वं जगत् this entire world being confused एभ्यः परम् different from all these being superior to all अव्य यं being of the same form without any modifications मां नाभिजानाति is not knowing ME. तदेवं चेतनाचेतनात्मकं कृत्स्नं जगत् मदीयं काले मत्त एव उत्पद्यते, मयि च प्रलीयते, मयि एव अवस्थितं, मच्छरीरभूतं मदात्मकं च, इति अहम् एव कारणावस्थायां कार्यावस्थायां च सर्वशरीरतया सर्वप्रकारोऽवस्थितः । अतः कारणत्वेन शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण-गुणगणैः च अहम् एव सर्वैः प्रकारैः परतरः । मत्तः अन्यत् केन अपि कल्याणगुणगणेन परतरं न विद्यते । एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भो तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् अव्य यं अव्य यं सदा एकरूपम् अपि तैः एव त्रिभिः गुणमयैः निहीनतरैः क्षणध्वंसिभिः पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन अवस्थितैः पदार्थैः मोहितं देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितम् सर्वं इदं जगत् न अभिजानाति ।  
+तदेवं चेतनाचेतनात्म चेतनाचेतनात्मकं कृत्स्नं जगत् मदीयं काले मत्त एव उत्पद्यते, मयि च प्रलीयते, मयि एव अवस्थितं, मच्छरीरभूतं मदात्मकं च, इति अहम् एव कारणावस्थायां कार्यावस्थायां च सर्वशरीरतया सर्वप्रकारोऽवस्थितः - As told above, the entire world consisting of the sentients and the non-sentients being MINE, get created again and again at specific times by ME only. It unites into ME during pralaya. Always resides in ME only. Being my body, it has ME as its Self. For this reason I am having everything as my body in the causal state as well as the state of effect and so I am only present being qualified by all modes.
+
+</details>
 </details>
 
 अतः कारणत्वेन शेषित्वेन च  
@@ -48,6 +55,12 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, in regard to all these modes, I am superior to them, as I am their cause, principal, and as I possess a complex of countless auspicious attributes like knowledge, strength etc. In every way I remain as the highest being. There exists none higher than Myself.
+</details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+अतः कारणत्वेन शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण-गुणगणैः च अहम् एव सर्वैः प्रकारैः परतरः । मत्तः अन्यत् केन अपि कल्याणगुणगणेन परतरं न विद्यते - So being the cause of everything other than ME and being the Master of everything and being an abode of innumerable auspicious qualities such as ble auspicious qualities such as ज्ञान and others I am only superior in all aspects. There is nothing other than ME which is superior to ME even in respect of any of the auspicious qualities.
+
 </details>
 </details>
 
@@ -90,6 +103,12 @@ Such being the case, I am superior to these entities composed of the alities of 
 प्रत्येकं भोग्यतायाम् अनवधिकातिशय-परत्व-विशिष्ट इति भावः।  
 एवं निर्दिष्ट-भोग्यतम-स्वरूपस्याविकारित्वेन कालावच्छेद-व्युदास-परो ऽव्यय-शब्द इत्य् अभिप्रायेणाह -- **सदैकरूपम् इति**।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् अव्य यं अव्य यं सदा एकरूपम् अपि - Thus being superior to all objects which are having the qualities of satva, rajas and tamas, being associated with unique groups of auspicious qualities, by means of the most enjoyable modes of those auspicious qualities, being superior and always being of the same unchanged form, even then,
+
+</details>
 </details>
 
 तैर् एव **त्रिभिर् गुणमयैः** निहीनतरैः क्षण-विध्वंसिभिः  
@@ -129,6 +148,24 @@ How is it possible that all experiencing beings think as enjoyable objects which
 
 इत्यादिकम् अत्रानुसन्धेयम्।
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+तैः एव त्रिभिः गुणमयैः निहीनतरैः क्षणध्वंसिभिः पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन अवस्थितैः पदार्थैः मोहितं देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितम् सर्वं इदं जगत् न अभिजानाति - this entire world existing in the four forms of deva, tiryak, manushya and sthavara, being deluded by the respective substances which are of the same three qualities of satva, rajas and tamas, which are ul which are of the same three qualities of satva, rajas and tamas, which are ulterior, which get terior, which get destroyed in very short time, which exist as the body, senses and enjoyable forms in accordance with previous karmas, do not know such ME.
+
+Paramatman taught HIS real nature in previous slokas. Now HE teaches the aspect that HIS real nature is hidden by Prakruti or matter.
+
+The sloka has मामेभ्यः परमव्य यम् – Here माम् indicates that bhagavat svarupa told starting with भूमिरापोऽनलो वायुः exceeds the substances which are made of the three qualities of satva, rajas and tamas.
+
+तदेवं चेतनाचेतनात्मकं कृत्स्नं जगत् मदीयं काले मत्त एव उत्पद्यते, - To show that there is no contradiction to creation and withdrawal (प्रलय) and in all कल्पs HE only does all these, the commentary says काले मत्त एव उत्पद्यते. मयि च प्रलीयते, मयि एव अवस्थितं, मच्छरीरभूतं मदात्मकं च, इति अहम् एव कारणावस्थायां कार्यावस्थायां च सर्वशरीरतया सर्वप्रकारोऽवस्थितः – The three terms त्रिभिः गुणमयैः एभिः - indicate that they are mixed with grief, are impermanent and they are not निरतिशय or without a parallel. Because they are mixed the two qualities of रजस्, तमस् they are दुःखमिश्र – mixed with grief. The three qualities are
+
+of the nature of happiness, sorrow and delusion and they are impermanent because they are effects. Because they are within the access of senses, they are lowly.
+
+The terms एभ्यः, परम्, अव्य यम् – indicate Paramatman’s अखिलहेयप्रत्यनीकस्वरूपत्व that HIS nature is opposed to anything defiling, निरतिशयानन्दत्व of incomparable bliss and नित्यत्व is eternal. अतः कारणत्वेन शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण-गुणगणैः च अहम् एव सर्वैः प्रकारैः परतरः – This bhashya sukti shows भगवत्स्वरूप. Because HE is कारण or the sole cause of everything, he treats the upliftment of HIS subservient as HIS own benefit. Being endowed with divine qualities such as सर्वज्ञत्व, सर्वशक्तित्व and others HE does अनिष्टनिवर्तन eliminating the defects and इष्टप्रापण bestowing all good, being अन्यनिरपेक्ष – without depending on anyone else. This is to be understood from एवं भूतं माम्. मत्तः अन्यत् केन अपि कल्याणगुणगणेन परतरं न विद्यते । एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् – The meaning of परम् in एभ्यः परम् is उत्कृष्टतमम् – most exalted. It is not to be taken to mean place beyond the prakrutimandala as told in तमसः परस्तात् where it means beyond prakruti mandala. तत्तद्भोग्यताप्रकारैश्च परम् उत्कृष्टतमम् – The upanishat says यच्चास्येहास्ति यच्च नास्ति सर्वं तदस्मिन् समाहितम् (छा. 8-1-3). Enerything that is here and also not here is all contained in Brahman known by the word दहराकाश or small ether. So the कल्याणगुणाs of Paramatman are superior to everything else and what to say of the प्राकृतभावs which are त्रिगुणात्मक? The material things are enjoyable in the form of शब्द, स्पर्श etc. But Paramatman is enjoyable due to the most auspicious infinite groups of qualities such as ज्ञान, शक्ति etc. and which are very different from the material qualities such as शब्द and others and most blissful. Even the material qualities such as शब्द become incomparably enjoyable when they teach the wonderful divine nature of Paramatman and by themselves become divine is the भाव. उत्कृष्टतमत्व is to be understood thus. अव्य यं सदा एकरूपम् अपि तैः एव त्रिभिः गुणमयैः निहीनतरैः क्षणध्वंसिभिः पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन अवस्थितैः पदार्थैः मोहितं – अव्य यम् means HE is not limited by time due to being unchangeable and that is commented as सदैकरूपम्. The word मोहितम् applies to all three qualities. A doubt may arise here – how can सत्व cause मोह or delusion? It is like food which is mixed with poison which may
+
+generate desire for one who is unintelligent and does not know. Same way, this world which is only full of defects as it has come according to one’s karma creates a feeling of happiness due to satva and thus causes मोह or misconception that it is good. तैरेव means by the same three defects told earlier such as दुःखमिश्रत्व etc. The word त्रिभिः indicates the three qualities though are present in unequal proportions exist all the time together – their अविनाभावत्व. They are क्षणध्वंसिभिः - cannot live for a second also when the karma comes to an end. देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितम् सर्वं इदं जगत् न अभिजानाति – The mula sloka सर्वमिदं जगत् includes even ब्रह्म, रुद्र and others. The word जगत् indicates the beings living in this world अचिद्विशिष्ट चेतनs and so commented as देव, तिर्यक् etc. It is as said in Vishnu purana, ब्रह्माद्याः सकला देवाः मनुष्याः पशवस्तथा । विष्णुमायामहावर्त मोहान्धतमसावृताः । (वि.पु. 5-30-17).
+
+</details>
 </details>
 </details>
 
@@ -149,408 +186,6 @@ Avyaya = The Exhaustless = The Infinite = The Changeless.
 Though I am Such, the ignorant world, consisting of devas, man, animals, trees (etc)., fascinated by the trivial and ephemeral tri-quality-full objects,—appearing as bodies and senses, adopted to furnish enjoyments to creatures according to the dispensations of old (prior) karmas—recognises Me not as Such.
 
 (If Arjuna should ask:—). 'How is it that, when Thou dost exist—the Immeasurable Beatitude, the Eternal, the Changeless, Who surpassest every delight that world-objects are capable of affording,—(how is it) desire arises in all enjoying ātmas for the most vulgar, guṇa-impregnated, and inconstant pleasures?', the answer is:—
-</details>
-
-<details><summary>नरसिंहन् (En)</summary>
-
-[[P33]] Sloka 13
-
-त्रिभिर्गुणमयैर्भावैरेभिः  
-त्रिभिर्गुणमयैर्भावैरेभिः सर्वमिदं  
-सर्वमिदं  
-सर्वमिदं जगत्  
-जगत्  
-जगत् ।  
-मोहितं  
-मोहितं नाभिजानाति  
-नाभिजानाति  
-नाभिजानाति मामेभ्यः  
-मामेभ्यः  
-मामेभ्यः परमव्य  
-यम्  
-परमव्य  
-यम् ।।।।।।।। 13 ॥  
-13 ॥  
-त्रिभि: गुणमयै: Having an abundance of the qualities which are three namely saatvika, raajasa and  
-taamasa, एभि: भावै: by these substances मोहितम् इदं सर्वं जगत् this entire world being confused  
-एभ्य: परम् different from all these being superior to all अव्य  
-यं being of the same form without any  
-modifications मां नाभिजानाति is not knowing ME.  
-तदेवं  
-तदेवं चेतनाचेतनात्मकं  
-चेतनाचेतनात्मकं  
-चेतनाचेतनात्मकं कृत्स्नं  
-कृत्स्नं  
-कृत्स्नं जगत्  
-जगत्  
-जगत् मदीयं  
-मदीयं  
-मदीयं काले  
-काले  
-काले काले  
-काले  
-काले मत्त  
-मत्त  
-मत्त एव  
-एव  
-एव उत्पद्यते  
-उत्पद्यते  
-उत्पद्यते, , , , मयि  
-मयि  
-मयि च प्रलीयते  
-प्रलीयते  
-प्रलीयते, , , , मयि  
-मयि  
-मयि एव  
-एव  
-एव अवस्थितं  
-अवस्थितं  
-अवस्थितं, , , ,  
-मच्छरीरभूतं  
-मच्छरीरभूतं मदात्मकं  
-मदात्मकं  
-मदात्मकं च, , , , इति  
-इति  
-इति अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव कारणावस्थायां  
-कारणावस्थायां  
-कारणावस्थायां कार्यावस्थायां  
-कार्यावस्थायां  
-कार्यावस्थायां च सर्वशरीरतया  
-सर्वशरीरतया  
-सर्वशरीरतया सर्व  
-सर्व  
-सर्वप्रकारोऽवस्थितः  
-प्रकारोऽवस्थितः  
-प्रकारोऽवस्थितः । अतः  
-अतः  
-कारणत्वेन  
-कारणत्वेन शेषित्वेन  
-शेषित्वेन  
-शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण  
-ज्ञानाद्यसंख्येयकल्याण  
-ज्ञानाद्यसंख्येयकल्याण-गुणगणैः  
-गुणगणैः  
-गुणगणैः च अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव सर्वैः  
-सर्वैः  
-सर्वैः प्रकारैः  
-प्रकारैः  
-प्रकारैः परतरः  
-परतरः  
-परतरः । मत्तः  
-मत्तः  
-मत्तः अन्यत्  
-अन्यत्  
-अन्यत् केन  
-केन  
-केन अपि  
-अपि  
-कल्याणगुणगणेन  
-कल्याणगुणगणेन परतरं  
-परतरं  
-परतरं न विद्यते  
-विद्यते  
-विद्यते । एवंभूतं  
-एवंभूतं  
-एवंभूतं मां  
-मां  
-मां त्रिभ्यः  
-त्रिभ्यः  
-त्रिभ्यः सात्त्विकराजसतामस  
-सात्त्विकराजसतामस  
-सात्त्विकराजसतामस-गुणमयेभ्यः  
-गुणमयेभ्यः  
-गुणमयेभ्यः भावेभ्यः  
-भावेभ्यः  
-भावेभ्यः परं  
-परं  
-परं मदसाधारणैः  
-मदसाधारणैः  
-कल्याणगुणगणैः  
-कल्याणगुणगणैः तत्तद्भो  
-तत्तद्भो  
-तत्तद्भोग्यताप्रकारैः  
-ग्यताप्रकारैः  
-ग्यताप्रकारैः च परम्  
-परम्  
-परम्-उत्कृष्टतमम्  
-उत्कृष्टतमम्  
-उत्कृष्टतमम् अव्य  
-यं  
-अव्य  
-यं सदा  
-सदा  
-सदा एकरूपम्  
-एकरूपम्  
-एकरूपम् अपि  
-अपि  
-अपि तैः  
-तैः  
-तैः एव  
-एव  
-एव त्रिभिः  
-त्रिभिः  
-त्रिभिः गुणमयैः  
-गुणमयैः  
-गुणमयैः निहीनतरैः  
-निहीनतरैः  
-क्षणध्वंसिभिः  
-क्षणध्वंसिभिः पूर्वकर्मानुगुण  
-पूर्वकर्मानुगुण  
-पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन  
-देहेन्द्रियभोग्यत्वेन  
-देहेन्द्रियभोग्यत्वेन अवस्थितैः  
-अवस्थितैः  
-अवस्थितैः पदार्थैः  
-पदार्थैः  
-पदार्थैः मोहितं  
-मोहितं  
-मोहितं देवतिर्यङ्मनुष्यस्थावरात्मना  
-देवतिर्यङ्मनुष्यस्थावरात्मना  
-देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितम्  
-अवस्थितम्  
-अवस्थितम् सर्वं  
-सर्वं  
-सर्वं इदं  
-इदं  
-जगत्  
-जगत् न अभिजानाति  
-अभिजानाति  
-अभिजानाति ।  
-तदेवं  
-तदेवं चेतनाचेतनात्म  
-चेतनाचेतनात्म  
-चेतनाचेतनात्मकंकंकंकं कृत्स्नं  
-कृत्स्नं  
-कृत्स्नं जगत्  
-जगत्  
-जगत् मदीयं  
-मदीयं  
-मदीयं काले  
-काले  
-काले काले  
-काले  
-काले मत्त  
-मत्त  
-मत्त एव  
-एव  
-एव उत्पद्यते  
-उत्पद्यते  
-उत्पद्यते, , , , मयि  
-मयि  
-मयि च प्रलीयते  
-प्रलीयते  
-प्रलीयते, , , , मयि  
-मयि  
-मयि एव  
-एव  
-एव अवस्थितं  
-अवस्थितं  
-अवस्थितं, , , ,  
-मच्छरीरभूतं  
-मच्छरीरभूतं मदात्मकं  
-मदात्मकं  
-मदात्मकं च, , , , इति  
-इति  
-इति अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव कारणावस्थायां  
-कारणावस्थायां  
-कारणावस्थायां कार्यावस्थायां  
-कार्यावस्थायां  
-कार्यावस्थायां च सर्वशरीरतया  
-सर्वशरीरतया  
-सर्वशरीरतया सर्वप्रकारोऽवस्थितः  
-सर्वप्रकारोऽवस्थितः  
-सर्वप्रकारोऽवस्थितः - As told  
-
-As told above, the entire world consisting of the sentients and the above, the entire world consisting of the sentients and the non non non-sentients being MINE, get sentients being MINE, get created again and again at specific times by ME only. It unites into ME during pralaya. Always resides in ME only. Being my body, it has ME as its Self. For this reason I am having everything as my body in the causal state as as my body in the causal state as well as the state of effect and so I am only present being well as the state of effect and so I am only present being qualified by all modes.
-
-अतः  
-अतः कारणत्वेन  
-कारणत्वेन  
-कारणत्वेन शेषित्वेन  
-शेषित्वेन  
-शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण  
-ज्ञानाद्यसंख्येयकल्याण  
-ज्ञानाद्यसंख्येयकल्याण-गुणगणैः  
-गुणगणैः  
-गुणगणैः च अहम्  
-अहम्  
-अहम् एव  
-एव  
-एव सर्वैः  
-सर्वैः  
-सर्वैः प्रकारैः  
-प्रकारैः  
-प्रकारैः परतरः  
-परतरः  
-परतरः । मत्तः  
-मत्तः  
-मत्तः अन्यत्  
-अन्यत्  
-अन्यत् केन  
-केन  
-केन अपि  
-अपि  
-कल्याणगुणगणेन  
-कल्याणगुणगणेन परतरं  
-परतरं  
-परतरं न विद्यते  
-विद्यते  
-विद्यते - So being the cause of everything other than ME and being the  
-
-So being the cause of everything other than ME and being the Page 33 of 81 [[P34]] Master of everything and being an abode of innumera Master of everything and being an abode of innumerable auspicious qualities such as ble auspicious qualities such as
-
-ble auspicious qualities such as ज्ञान  
-ज्ञान  
-ज्ञान and  
-
-and others I am only superior in all aspects. There is nothing other than ME which is superior to ME even in respect of any of the auspicious qualities.
-
-एवंभूतं  
-एवंभूतं मां  
-मां  
-मां त्रिभ्यः  
-त्रिभ्यः  
-त्रिभ्यः सात्त्विकराजसतामस  
-सात्त्विकराजसतामस  
-सात्त्विकराजसतामस-गुणमयेभ्यः  
-गुणमयेभ्यः  
-गुणमयेभ्यः भावेभ्यः  
-भावेभ्यः  
-भावेभ्यः परं  
-परं  
-परं मदसाधारणैः  
-दसाधारणैः  
-दसाधारणैः कल्याणगुणगणैः  
-कल्याणगुणगणैः  
-कल्याणगुणगणैः तत्तद्भोग्यताप्रकारैः  
-तत्तद्भोग्यताप्रकारैः  
-तत्तद्भोग्यताप्रकारैः च  
-परम्  
-परम्-उत्कृष्टतमम्  
-उत्कृष्टतमम्  
-उत्कृष्टतमम् अव्य  
-यं  
-अव्य  
-यं सदा  
-सदा  
-सदा एकरूपम्  
-एकरूपम्  
-एकरूपम् अपि  
-अपि  
-अपि - Thus being superior to all objects which are having the  
-
-Thus being superior to all objects which are having the qualities of satva, rajas and tamas, being associated with unique groups of auspicious qualities, by means of by means of the most enjoyable modes of those auspicious qualities, being superior and always the most enjoyable modes of those auspicious qualities, being superior and always being of the same unchanged form, even then,
-
-तैः  
-तैः एव  
-एव  
-एव त्रिभिः  
-त्रिभिः  
-त्रिभिः गुणमयैः  
-गुणमयैः  
-गुणमयैः निहीनतरैः  
-निहीनतरैः  
-निहीनतरैः क्षणध्वंसिभिः  
-क्षणध्वंसिभिः  
-क्षणध्वंसिभिः पूर्वकर्मानुगुण  
-पूर्वकर्मानुगुण  
-पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन  
-देहेन्द्रियभोग्यत्वेन  
-देहेन्द्रियभोग्यत्वेन अवस्थितैः  
-अवस्थितैः  
-अवस्थितैः पदार्थैः  
-पदार्थैः  
-पदार्थैः मोहितं  
-मोहितं  
-देवतिर्यङ्मनुष्यस्था  
-देवतिर्यङ्मनुष्यस्थावरात्मना  
-वरात्मना  
-वरात्मना अवस्थितम्  
-अवस्थितम्  
-अवस्थितम् सर्वं  
-सर्वं  
-सर्वं इदं  
-इदं  
-इदं जगत्  
-जगत्  
-जगत् न अभिजानाति  
-अभिजानाति  
-अभिजानाति - this entire world existing in the four  
-
-this entire world existing in the four forms of deva, tiryak, manushya and sthavara, being deluded by the respective substances which are of the same three qualities of satva, rajas and tamas, which are ul which are of the same three qualities of satva, rajas and tamas, which are ulterior, which get terior, which get destroyed in very short time, which exist as the body, senses and enjoyable forms in accordance with previous karmas, do not know such ME.
-
-Paramatman taught HIS real nature in previous slokas. Now HE teaches the aspect that HIS real nature is hidden by Prakruti or matter.
-
-The sloka has मामेभ्य: परमव्य  
-यम् – Here माम् indicates that bhagavat svarupa told starting with  
-भूमिरापोऽनलो वायु: exceeds the substances which are made of the three qualities of satva, rajas  
-
-and tamas.
-
-तदेवं चेतनाचेतनात्मकं कृत्स्नं जगत् मदीयं काले काले मत्त एव उत्पद्यते, - To show that there is no contradiction  
-to creation and withdrawal (प्रलय) and in all कल्पs HE only does all these, the commentary says  
-काले काले मत्त एव उत्पद्यते.  
-मयि च प्रलीयते, मयि एव अवस्थितं, मच्छरीरभूतं मदात्मकं च, इति अहम् एव कारणावस्थायां कार्यावस्थायां च  
-सर्वशरीरतया सर्वप्रकारोऽवस्थितः – The three terms त्रिभि: गुणमयै: एभि: - indicate that they are mixed  
-with grief, are impermanent and they are not निरतिशय or without a parallel. Because they are  
-mixed the two qualities of रजस्, तमस् they are दु:खमिश्र – mixed with grief. The three qualities are  
-
-Page 34 of 81 [[P35]] of the nature of happiness, sorrow and delusion and they are impermanent because they are effects. Because they are within the access of senses, they are lowly.
-
-The terms एभ्य:, परम्, अव्य  
-यम् – indicate Paramatman’s अखिलहेयप्रत्यनीकस्वरूपत्व that HIS nature is  
-opposed to anything defiling, निरतिशयानन्दत्व of incomparable bliss and नित्यत्व is eternal.  
-अतः कारणत्वेन शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण-गुणगणैः च अहम् एव सर्वैः प्रकारैः परतरः – This bhashya sukti  
-shows भगवत्स्वरूप. Because HE is कारण or the sole cause of everything, he treats the upliftment  
-of HIS subservient as HIS own benefit. Being endowed with divine qualities such as सर्वज्ञत्व,  
-सर्वशक्तित्व and others HE does अनिष्टनिवर्तन eliminating the defects and इष्टप्रापण bestowing all  
-good, being अन्यनिरपेक्ष – without depending on anyone else. This is to be understood from एवं  
-भूतं माम्.  
-मत्तः अन्यत् केन अपि कल्याणगुणगणेन परतरं न विद्यते । एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः  
-परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् – The meaning of परम् in एभ्य: परम् is  
-उत्कृष्टतमम् – most exalted. It is not to be taken to mean place beyond the prakrutimandala as told  
-in तमस: परस्तात् where it means beyond prakruti mandala.  
-तत्तद्भोग्यताप्रकारैश्च  
-परम् उत्कृष्टतमम् – The upanishat says यच्चास्येहास्ति यच्च नास्ति सर्वं तदस्मिन् समाहितम्  
-(छा. 8-1-3). Enerything that is here and also not here is all contained in Brahman known by the  
-word दहराकाश or small ether. So the कल्याणगुणाs of Paramatman are superior to everything else  
-and what to say of the प्राकृतभावs which are त्रिगुणात्मक? The material things are enjoyable in the  
-form of शब्द, स्पर्श etc. But Paramatman is enjoyable due to the most auspicious infinite groups of  
-qualities such as ज्ञान, शक्ति etc. and which are very different from the material qualities such as  
-शब्द and others and most blissful. Even the material qualities such as शब्द become incomparably  
-
-enjoyable when they teach the wonderful divine nature of Paramatman and by themselves
-
-become divine is the भाव. उत्कृष्टतमत्व is to be understood thus.  
-अव्य  
-यं सदा एकरूपम् अपि तैः एव त्रिभिः गुणमयैः निहीनतरैः क्षणध्वंसिभिः पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन अवस्थितैः  
-पदार्थैः मोहितं – अव्य  
-यम् means HE is not limited by time due to being unchangeable and that is  
-commented as सदैकरूपम्. The word मोहितम् applies to all three qualities. A doubt may arise here  
-– how can सत्व cause मोह or delusion? It is like food which is mixed with poison which may  
-
-Page 35 of 81 [[P36]] generate desire for one who is unintelligent and does not know. Same way, this world which is only full of defects as it has come according to one’s karma creates a feeling of happiness due
-
-to satva and thus causes मोह or misconception that it is good. तैरेव means by the same three  
-defects told earlier such as दु:खमिश्रत्व etc. The word त्रिभि: indicates the three qualities though  
-are present in unequal proportions exist all the time together – their अविनाभावत्व. They are  
-क्षणध्वंसिभि: - cannot live for a second also when the karma comes to an end.  
-देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितम् सर्वं इदं जगत् न अभिजानाति – The mula sloka सर्वमिदं जगत् includes  
-even ब्रह्म, रुद्र and others. The word जगत् indicates the beings living in this world अचिद्विशिष्ट चेतनs  
-and so commented as देव, तिर्यक् etc. It is as said in Vishnu purana, ब्रह्माद्या: सकला देवा: मनुष्या:  
-पशवस्तथा । विष्णुमायामहावर्त मोहान्धतमसावृता: । (वि.पु. 5-30-17).
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
