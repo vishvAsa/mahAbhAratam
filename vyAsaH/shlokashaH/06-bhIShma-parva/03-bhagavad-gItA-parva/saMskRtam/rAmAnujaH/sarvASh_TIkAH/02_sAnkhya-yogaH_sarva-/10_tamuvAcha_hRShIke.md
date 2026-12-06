@@ -129,6 +129,289 @@ Smilingly means, (that Kṛishṇa discoursed on these most abstruse subjects of
 Śrī Bhagavān (Kṛishṇa), to Arjuna:—
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+Shloka 10:
+
+तमुवाच  
+तमुवाच हृषीकेश  
+हृषीकेश  
+हृषीकेश: : : : प्रहसन्निव  
+प्रहसन्निव  
+प्रहसन्निव भारत  
+भारत  
+भारत ।  
+
+
+सेनयोरुभयोर्मध्ये  
+सेनयोरुभयोर्मध्ये विषीदन्तमिदं  
+विषीदन्तमिदं  
+विषीदन्तमिदं वच  
+वच  
+वच: : : : ॥  
+
+O Dhritaraashtra (Bhaarata), in the middle of the two armies (ubhayoh senayoh madhye), Arjuna who was lamenting (seedamaanam tam), Krishna (hrusheekeshah) as though smiling (prahasan iva) told these words (idam vachah uvaacha).
+
+एवं  
+एवं देहात्मनोः  
+देहात्मनोः  
+देहात्मनोः याथात्म्याज्ञा  
+याथात्म्याज्ञा  
+याथात्म्याज्ञाननिमित्तशोकाविष्टं  
+ननिमित्तशोकाविष्टं  
+ननिमित्तशोकाविष्टं देहातिरिक्तात्मज्ञाननिमित्तं  
+देहातिरिक्तात्मज्ञाननिमित्तं  
+देहातिरिक्तात्मज्ञाननिमित्तं च धर्मं  
+धर्मं  
+धर्मं भाषमाणं  
+भाषमाणं  
+भाषमाणं परस्पर  
+परस्पर  
+परस्पर विरुद्धगुणान्वितम्  
+विरुद्धगुणान्वितम्  
+उभयोः  
+उभयोः सेनयोः  
+सेनयोः  
+सेनयोः युद्धाय  
+युद्धाय  
+युद्धाय उद्युक्तयोः  
+उद्युक्तयोः  
+उद्युक्तयोः मध्ये  
+मध्ये  
+मध्ये अकस्मात्  
+अकस्मात्  
+अकस्मात् निरुद्योगं  
+निरुद्योगं  
+निरुद्योगं पार्थम्  
+पार्थम्  
+पार्थम् आलोक्य  
+आलोक्य  
+आलोक्य परमपुरुषः  
+परमपुरुषः  
+परमपुरुषः प्रहसन्  
+प्रहसन्  
+प्रहसन् इव  
+इव  
+इव इदम्  
+इदम्  
+इदम् उवाच  
+उवाच  
+उवाच ।  
+परिहासवाक्यं  
+परिहासवाक्यं वदन्  
+वदन्  
+वदन् इव  
+इव  
+इव आत्मपरमात्मयाथात्म्यतत्प्राप्त्युपायभूतकर्मयोगज्ञानयोगभक्तियोगगोचरम्  
+आत्मपरमात्मयाथात्म्यतत्प्राप्त्युपायभूतकर्मयोगज्ञानयोगभक्तियोगगोचरम्  
+आत्मपरमात्मयाथात्म्यतत्प्राप्त्युपायभूतकर्मयोगज्ञानयोगभक्तियोगगोचरम् 'न त्वेवाहं  
+त्वेवाहं  
+त्वेवाहं जातु  
+जातु  
+जातु नासम्  
+नासम्  
+नासम्' ' ' '  
+(गीता  
+गीता  
+गीता 2-12)  
+
+12)
+
+12) इत्यारभ्य  
+इत्यारभ्य  
+इत्यारभ्य 'अहं  
+अहं  
+अहं त्वा  
+त्वा  
+त्वा सर्वपापेभ्यो  
+सर्वपापेभ्यो  
+सर्वपापेभ्यो मोक्षयिष्यामि  
+मोक्षयिष्यामि  
+मोक्षयिष्यामि मा  
+मा  
+मा शुचः  
+शुचः  
+शुचः ।' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 18  
+
+18 18-66)
+
+66)
+
+66) इत्येतदन्तम्  
+इत्येतदन्तम्  
+इत्येतदन्तम् वचनम्  
+वचनम्  
+वचनम् उवाच  
+उवाच  
+इत्यर्थः  
+इत्यर्थः ।  
+
+The Supreme Person spoke these words as if smiling, and looking at Arjuna, who was thus overcome by grief resulting from ignorance about the real nature of the body and the self, but was nevertheless speaking about duty as if he had an understanding
+
+एवं  
+एवं – In Mula, तम् – indicates he who is परिहासयोग्य. That is meant here  
+युद्धाय  
+युद्धाय उद्युक्तयोः  
+उद्युक्तयोः  
+उद्युक्तयोः उभयोः  
+उभयोः  
+उभयोः सेनयोः  
+सेनयोः  
+सेनयोः मध्ये  
+मध्ये  
+मध्ये – for Mula सेनयोरुभयोर्मध्ये, The word मध्ये indicates that it is not  
+
+proper to retire from waging the war
+
+अकस्मात्  
+अकस्मात् निरुद्योगं  
+निरुद्योगं  
+निरुद्योगं – Meaning of सीदमानम् in mula. अधर्म and others or पराजय etc are all not proper  
+
+reasons for retiring from waging the war. If he turns away from war without any reason, he will
+
+become परिहास्ययोग्य.  
+देहात्मनोः  
+देहात्मनोः याथात्म्याज्ञाननिमित्तशोकाविष्टं  
+याथात्म्याज्ञाननिमित्तशोकाविष्टं  
+याथात्म्याज्ञाननिमित्तशोकाविष्टं देहातिरिक्तात्मज्ञाननिमित्तं  
+देहातिरिक्तात्मज्ञाननिमित्तं  
+देहातिरिक्तात्मज्ञाननिमित्तं च धर्मं  
+धर्मं  
+धर्मं भाषमाणं  
+भाषमाणं  
+भाषमाणं परस्पर  
+परस्पर  
+परस्पर विरुद्धगुणान्वितम्  
+विरुद्धगुणान्वितम्  
+विरुद्धगुणान्वितम् –  
+This indicates that Krishna got the opportunity to do उपदेश  
+
+Arjuna’s state was like this:
+
+1. He was अप्रकृति गत: - due to अस्थानस्नेहकारुण्य (known from उपहत स्वभाव: etc)  
+2. He thought yuddha, which is परमधर्म as अधर्म (धर्मसंमूढचेता:) etc.  
+
+
+3. Was having deep grief as he did not have यथार्थज्ञान of देह and आत्मा (एतान्न हन्तुमिच्छामि  
+Ჩतोऽपि)  
+
+4. But he was talking as though he know that body and soul are different – as though he
+
+had one who has देहातिरिक्तात्मज्ञान (सङ्करो नरकायैव, पतन्ति पितरो ह्ये  
+षां लुप्तपिण्डोदकक्रिया:) etc.  
+परमपुरुषः  
+परमपुरुषः पार्थम्  
+पार्थम्  
+पार्थम् आलोक्य  
+आलोक्य  
+आलोक्य प्रहसन्  
+प्रहसन्  
+प्रहसन् इव  
+इव  
+इव – Shows सर्ववैलक्षण्य of वक्ता – He is different and distinct from  
+everyone. Though he is हृषीकेश and can control everyone’s senses and can just by mere सङ्कल्प  
+he can make Arjuna engage in this war and achieve His purpose of भूभारावतरण, He does not do  
+so. Because He is जगदुपकृतिमर्त्य: - He has come in this human form to do उपकार to entire world.  
+So he is doing this शास्त्रप्रवर्तन by which Partha and everyone one else also get to know the  
+means to get all the पुरुषार्थs.  
+OR, He has brought the Bold Arjuna to this sad state as HE is हृषीकेश and as though smiling, did  
+this शास्त्रोपदेश for doing जगदुपकार.  
+
+Partha has a special relation with Krishna and due to this, he looked at him and as though smiling did upadesha.
+
+When one does Sharanagati, HE does not see दोष or गुण. So HE is not smiling looking at the  
+defects of Partha. So प्रहसन् इव shows ‘सरसत्वम्, सुग्रहत्वम्, निखिलनिगमान्तगह्वरनिलीनस्य महतोऽर्थजातस्य  
+अनायासभाषणम्’ – all these. Meaning the upadesha he is going to do is enjoyable, made easily  
+
+graspable and that HE is telling all the deep and esoteric meanings hidden in the caves of the
+
+entire Upanishads effortlessly. These are all indicated by प्रहसन्निव.  
+After all they are friends, so परिहास is common.  
+OR it is as though Krishna is telling Arjuna ‘You said न योत्स्ये, now see how I will make you wage  
+the war with your own सङ्कल्प !’  
+इदम्  
+इदम् उवाच  
+उवाच  
+उवाच – This indicates that what is going to be taught is entirely Bhagavan’s वाक्.  
+
+
+'न त्वेवाहं  
+त्वेवाहं  
+त्वेवाहं जातु  
+जातु  
+जातु नासम्  
+नासम्  
+नासम्' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 2-12)  
+
+12)
+
+12) इत्यारभ्य  
+इत्यारभ्य  
+इत्यारभ्य 'अहं  
+अहं  
+अहं त्वा  
+त्वा  
+त्वा सर्वपापेभ्यो  
+सर्वपापेभ्यो  
+सर्वपापेभ्यो मोक्षयिष्यामि  
+मोक्षयिष्यामि  
+मोक्षयिष्यामि मा  
+मा  
+मा शुचः  
+शुचः  
+शुचः ।' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 18  
+
+18 18-66)
+
+66)
+
+इत्येतदन्तम्  
+इत्येतदन्तम् वचनम्  
+वचनम्  
+वचनम् उवाच  
+उवाच  
+उवाच इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – The 11th sloka ‘अशोच्यानन्वशोचस्त्वम्’ – also is not साक्षात् शास्त्र and  
+
+hence Bhashyakarar indicates here that shastra actually starts from sloka 12 as the sloka 11
+
+also has परिहासच्छाये  
+OR, The sloka ‘अशोच्यान्..’ is the subject matter for ‘प्रहसन् इव’ and the sloka ‘न त्वेवाहम्..’ is the  
+meaning of ‘इदम्’ in the Bhashya.  
+आत्मपरमात्मयाथात्म्य  
+आत्मपरमात्मयाथात्म्य-तत्प्राप्त्युपायभूतकर्मयोगज्ञानयोगभक्तियोगगोचरम्  
+तत्प्राप्त्युपायभूतकर्मयोगज्ञानयोगभक्तियोगगोचरम्  
+तत्प्राप्त्युपायभूतकर्मयोगज्ञानयोगभक्तियोगगोचरम् - मा  
+मा  
+मा शुचः  
+शुचः  
+शुचः इत्येतदन्तम्  
+इत्येतदन्तम्  
+इत्येतदन्तम् – For all the  
+sadhakas the prapatti which is told in चरमश्लोक is required and it is going to be told as specifically  
+required for getting rid of everything that is भक्तिविरोधि.
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 “O DhRutharaashtra! Bhagavaan Sri-Krishna (HRushiikeSa, the inducer of all senses) spoke to Arjuna, who was grieving, sitting between the armies, in a smiling way”.

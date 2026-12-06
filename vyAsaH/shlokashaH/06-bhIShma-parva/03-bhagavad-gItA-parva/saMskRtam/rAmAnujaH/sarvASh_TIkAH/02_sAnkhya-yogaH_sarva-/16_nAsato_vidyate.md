@@ -356,6 +356,525 @@ It is to show this that the verse: ‘As respects bodies or as respects ātmas &
 But how is ātmā's (or the soul's) indestructibility known? This verse tells us:—
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+Shloka 16:
+
+यत्तु  
+यत्तु आत्मनां  
+आत्मनां  
+आत्मनां नित्यत्वं  
+नित्यत्वं  
+नित्यत्वं देहानां  
+देहानां  
+देहानां स्वाभाविकंस्  
+वाभाविकंस्  
+वाभाविकं नाशित्वं  
+नाशित्वं  
+नाशित्वं च शोकानिमित्तमुक्तं  
+शोकानिमित्तमुक्तं  
+शोकानिमित्तमुक्तं – ‘गतासूनगतासूंश्च  
+गतासूनगतासूंश्च  
+नानुशोचन्ति  
+नानुशोचन्ति  
+नानुशोचन्ति पन्डिता  
+पन्डिता  
+पन्डिता:’ (2  
+
+:’ (2 :’ (2- 11)
+
+11) इति  
+इति  
+इति तदुपपादयितुम्  
+तदुपपादयितुम्  
+तदुपपादयितुम् आरभते  
+आरभते  
+आरभते ।  
+यत्तु आत्मनां नित्यत्वं देहानां स्वाभाविकं नाशित्वं च शोकानिमित्तमुक्तं – ‘गतासूनगतासूंश्च  
+नानुशोचन्ति पन्डिता:’ (2-  
+11) इति तदुपपादयितुम् आरभते ।  
+Bhashyakarar begins to establish the meaning of the sloka ‘नासतो विद्यते भाव: नाभावो विद्यते सत:’  
+
+which is in line with the context here.
+
+देहानां स्वाभाविकं नाशित्वं – स्वाभाविक Means the nature of undergoing change is definite and not  
+
+that without a cause also it changes.
+
+
+शोकानिमित्तमुक्तं – Opposed to शोकनिमित्त or शोक-अभाव-निमित्त – these are reasons why atman and  
+
+body are not to be grieved
+
+तदुपपादयितुम् आरभते – Till now the nature was just told but from now on it is going to be  
+established with valid reasons. Even this sloka is making a प्रतिज्ञा that it is going to be  
+established and hence आरभते. It is being started by making the statement here.  
+नासतो  
+नासतो विद्यते  
+विद्यते  
+विद्यते भाव  
+भाव  
+भाव: : : : नाभावो  
+नाभावो  
+नाभावो विद्यते  
+विद्यते  
+विद्यते सत  
+सत  
+सत: : : : ।  
+उभयोरपि  
+उभयोरपि दृष्टोऽतस्त्वनयो  
+दृष्टोऽतस्त्वनयो  
+दृष्टोऽतस्त्वनयो: : : : तत्त्वदर्शिभि  
+तत्त्वदर्शिभि  
+तत्त्वदर्शिभि: : : : ॥ 16 ॥  
+16 ॥  
+
+For the body (asatah), firmness, sthiratva, ekaroopatva (bhaavah) is not present (na vidyate). For the aatman (satah), the nature of undergoing change (abhaavah) does not exist (na vidyate). For both the body and aatman (anayoh), both of them (ubhayoh api), the final conclusion (antah), by those who see reality (tattva darshibhih), is seen (drushtah). For the body, firmness is not present. For the aatman, the nature of undergoing ch For the body, firmness is not present. For the aatman, the nature of undergoing change does ange does not exist. For both the body and aatman, the final conclusion is seen by those who see the reality.
+
+असतो  
+असतो देहस्य  
+देहस्य  
+देहस्य सद्भाव  
+सद्भाव  
+सद्भाव: : : : न विद्यते  
+विद्यते  
+विद्यते । सतश्च  
+सतश्च  
+आत्मनो  
+आत्मनो  
+आत्मनो नासद्भाव  
+नासद्भाव  
+नासद्भाव: : : : । उभयो  
+उभयो  
+उभयो: : : : देहात्मनो  
+देहात्मनो  
+देहात्मनो: : : : उपलभ्यमानयो  
+उपलभ्यमानयो  
+उपलभ्यमानयो: : : : यथोपलब्धि  
+यथोपलब्धि  
+तत्त्वदर्शिभि  
+तत्त्वदर्शिभि: : : : अन्तो  
+अन्तो  
+अन्तो दृष्टदृष्टदृष्टदृष्ट: : : : - निर्णयान्तत्त्वात्  
+निर्णयान्तत्त्वात्  
+निर्णयान्तत्त्वात् निरूपणस्य  
+निरूपणस्य  
+निरूपणस्य निर्णय  
+निर्णय  
+निर्णय इह  
+इह  
+इह अन्त  
+अन्त  
+अन्त शब्देनोच्यते  
+शब्देनोच्यते  
+शब्देनोच्यते । देहस्य  
+देहस्य  
+देहस्य अचिद्वस्तुनो  
+अचिद्वस्तुनो  
+अचिद्वस्तुनो असत्त्वमेव  
+असत्त्वमेव  
+असत्त्वमेव स्  
+वरूपम्स्  
+वरूपम् ; ; ; ; आत्मनश्चे  
+तनस्य  
+आत्मनश्चे  
+तनस्य सत्त्वमेव  
+सत्त्वमेव  
+सत्त्वमेव स्वरूपमितिस्  
+वरूपमितिस्  
+वरूपमिति निर्णयो  
+निर्णयो  
+निर्णयो दृष्टदृष्टदृष्टदृष्ट इत्यर्थ  
+इत्यर्थ  
+इत्यर्थ: : : : । विनाश  
+विनाश  
+विनाश स्वहावोस्  
+वहावोस्  
+वहावो हि  
+हि  
+हि असत्त्वम्  
+असत्त्वम्  
+असत्त्वम् । अविनाशस्वभावश्च  
+अविनाशस्वभावश्च  
+सत्त्वम्  
+सत्त्वम् । यथोक्तं  
+यथोक्तं  
+यथोक्तं भगवता  
+भगवता  
+भगवता पराशरेण  
+पराशरेण  
+पराशरेण – ‘तस्मान्न  
+तस्मान्न  
+तस्मान्न विज्ञानमृतेऽस्ति  
+विज्ञानमृतेऽस्ति  
+विज्ञानमृतेऽस्ति किञ्चि  
+किञ्चि  
+किञ्चित्त्त्त् क्वचित्  
+क्वचित्  
+क्वचित् कदाचित्  
+कदाचित्  
+कदाचित् द्विज  
+द्विज  
+द्विज वस्तुजातम्  
+वस्तुजातम्  
+वस्तुजातम्’ (  
+
+’ (
+
+’ (वि  
+वि  
+वि.पुपुपुपु.2  
+
+.2 .2-12 12 12- 43), ‘
+
+43), ‘सद्भाव  
+सद्भाव  
+सद्भाव एषो  
+एषो  
+एषो भवतो  
+भवतो  
+भवतो मयोक्तो  
+मयोक्तो  
+मयोक्तो ज्ञानं  
+ज्ञानं  
+ज्ञानं यथा  
+यथा  
+यथा सत्यमसत्यमन्यत्  
+सत्यमसत्यमन्यत्  
+सत्यमसत्यमन्यत्’ (  
+
+’ (
+
+’ (वि  
+वि  
+वि.पुपुपुपु.2  
+
+.2 .2-12 12 12-45), ‘ 45), ‘
+
+45), ‘अनाशी  
+अनाशी  
+अनाशी परमार्थश्च  
+परमार्थश्च  
+प्राज्ञैरभ्युपगम्यते  
+प्राज्ञैरभ्युपगम्यते  
+प्राज्ञैरभ्युपगम्यते ।  
+तत्तु  
+तत्तु नाशि  
+नाशि  
+नाशि न सन्देहो  
+सन्देहो  
+सन्देहो नाशिद्रव्य  
+ोपपादितम्  
+नाशिद्रव्य  
+ोपपादितम्’ (  
+
+’ (
+
+’ (वि  
+वि  
+वि.पुपुपुपु.2  
+
+.2 .2-14 14 14-24), ‘ 24), ‘
+
+24), ‘यत्तु  
+यत्तु  
+यत्तु कालान्तरेणापि  
+कालान्तरेणापि  
+कालान्तरेणापि नान्यसंज्ञामुपै  
+नान्यसंज्ञामुपै  
+नान्यसंज्ञामुपै ति  
+ति  
+ति वै।  
+वै।  
+वै। परिणामादि  
+परिणामादि  
+संभूतां  
+संभूतां तद्वस्तु  
+तद्वस्तु  
+तद्वस्तु नृप  
+नृप  
+नृप तच्च  
+तच्च  
+तच्च किम्  
+किम्  
+किम्’ (  
+
+’ (
+
+’ (वि  
+वि  
+वि.पुपुपुपु.2  
+
+.2 .2-13 13 13-100)
+
+100)
+
+100) इति  
+इति  
+इति । अत्रापि  
+अत्रापि  
+अत्रापि – ‘अन्तवन्त  
+अन्तवन्त  
+अन्तवन्त इमे  
+इमे  
+इमे देहा  
+देहा  
+देहा:’ (  
+
+:’ (
+
+:’ (गी  
+गी  
+गी.2  
+
+.2 .2-18), ‘ 18), ‘
+
+18), ‘अविनाशि  
+अविनाशि  
+अविनाशि तुतुतुतु तद्विद्धि  
+तद्विद्धि  
+तद्विद्धि’ ’ ’ ’  
+(गी  
+गी  
+गी.2  
+
+.2 .2-17)
+
+17)
+
+17) इति  
+इति  
+इति ह्युच्यतेह्  
+युच्यतेह्  
+युच्यते । तदेव  
+तदेव  
+तदेव सत्त्वासत्त्व  
+सत्त्वासत्त्व  
+सत्त्वासत्त्व व्य  
+पदेशव्य  
+पदेश हेतुरिति  
+हेतुरिति  
+हेतुरिति गम्यते  
+गम्यते  
+गम्यते ।  
+अत्रतु  
+अत्रतु सत्कार्यस्य  
+सत्कार्यस्य  
+सत्कार्यस्य अप्रस्तुतत्वात्  
+अप्रस्तुतत्वात्  
+अप्रस्तुतत्वात् न तत्परोऽयं  
+तत्परोऽयं  
+तत्परोऽयं श्लोकश्ल  
+ोकश्ल  
+ोक: : : : । देहात्मस्वभाव  
+देहात्मस्वभाव  
+देहात्मस्वभाव-अज्ञानमोहितस्य  
+अज्ञानमोहितस्य  
+अज्ञानमोहितस्य तन्मोहशान्तये  
+तन्मोहशान्तये  
+तन्मोहशान्तये हि  
+हि  
+हि उभयो  
+उभयो  
+उभयो: : : :  
+नाशित्वानाशित्वरूप  
+नाशित्वानाशित्वरूप-स्वभावस्  
+वभावस्  
+वभाव-विवेक  
+विवेक  
+विवेक एव  
+एव  
+एव वक्तव्य  
+वक्तव्य  
+: : : : । स एव  
+एव  
+एव ‘गतासूनगतासून्  
+गतासूनगतासून्  
+गतासूनगतासून्’ (  
+
+’ (
+
+’ (गी  
+गी  
+गी.2  
+
+.2 .2-10), ‘ 10), ‘
+
+10), ‘अन्तवन्त  
+अन्तवन्त  
+अन्तवन्त इमे  
+इमे  
+इमे देहा  
+देहा  
+देहा:’ (  
+
+:’ (
+
+:’ (गी  
+गी  
+गी.2  
+
+.2 .2-18), 18),
+
+इत्यनन्तरम्  
+इत्यनन्तरम् उपपाद्यते  
+उपपाद्यते  
+उपपाद्यते । अतो  
+अतो  
+अतो यथोक्त  
+यथोक्त  
+यथोक्त एवार्थ  
+एवार्थ  
+एवार्थ: : : : ।  
+
+
+असतो देहस्य सद्भाव: न विद्यते । सतश्च  
+आत्मनो नासद्भाव: । - The special meanings of the words सत्, असत्,  
+भाव, अभाव are being explained according to context by Bhashyakarar. The words are to be  
+grouped as ‘असत: सतश्च  
+’. They mean देहस्य and आत्मन: according to context here. So the meaning  
+of असत् and सत् is body and atman and भाव and अभाव mean स्थिरत्व (nature of not changing) and  
+अस्थिरत्व (of the nature of changing).  
+उभयो: देहात्मनो: उपलभ्यमानयो: - The word अनयो: addressing these two is explained as उपलभ्यमानयो:  
+
+- which are both known here
+
+यथोपलब्धि तत्त्वदर्शिभि: - As known by the तत्त्वदर्शिs. Those who see or understand reality as it is  
+perceived. दृष्टोऽन्त: तु – in sloka the word तु shows उपलम्भ-अनिवृत्ति of तत्त्वदर्शन – that is the  
+
+tattvadarshana is definitely known or perceived or obtained. By this
+
+अन्तो दृष्ट: तु - The eternal principle which is addressed by the word सत् here is Atman and it does  
+not get destroyed, so न असद्भाव: ; That is the meaning of अन्त:. That is what is concluded with  
+respect to सत् which is आत्म. similarly the देह which is अनित्य does not have सद्भाव. That is the  
+conclusion, अन्त with respect to असत् which is देह.  
+निर्णयान्तत्त्वात् निरूपणस्य निर्णय इह अन्त शब्देनोच्यते – In this देहात्मविवेकप्रकरण, the words तत्त्वदर्शिभि: etc.  
+also mean the same. That the final conclusion of a निरूपण is निर्णयान्त. That is only meant by the  
+word अन्त here.  
+देहस्य अचिद्वस्तुनो असत्त्वमेव स्वरूपम् ; आत्मनश्चे  
+तनस्य सत्त्वमेव स्वरूपमिति निर्णयो दृष्ट इत्यर्थ: - Here a doubt is  
+raised – ‘It is not correct to say that देह does not have सद्भाव because it is against प्रत्यक्ष – what is  
+directly perceived here. We see body existing. Similarly it is not correct to say that आत्म does not  
+have असद्भाव because there is a shruti pramana ‘असदेवेदमग्र आसीत् (छा.6-2-1) which says that  
+during pralaya Atman is called by the name असत्. Even from a point of view of अवस्थाविशेष – सत्त्व  
+and असत्त्व are equal to both देह and आत्म. So, just as commented upon by others, this should be  
+taken as talking about सत्कार्यवाद etc.’ is the objection here.  
+
+
+That objection is answered by this part of the Bhashya. The words अचिद्वस्तुन: and चेतनस्य show  
+the cause for the स्वभाव (nature) of सत्त्व and असत्त्व. The usage of the word सत् and असत् as having  
+चित् and अचित् as subject matter is also indicated.  
+Even then if such an objection is raised that it is not proper to say that सत् and असत् mean आत्म  
+and देह, , the answer is  
+विनाश स्वभावो हि असत्त्वम् । अविनाशस्वभावश्च  
+सत्त्वम् – The word हि indicates its well known usage  
+(प्रयोगप्रसिद्धि). असत्त्व means having the nature of विनाश – that by nature it gets destroyed. And,  
+सत्त्व means by nature it does not get destroyed. The प्रयोगप्रसिद्धि in दशश्लोकी of विष्णुपुराण is quoted  
+next. These slokas are dealt with extensively in SriBhashya पुराणघट्ट in जिज्ञासाधिकरण which is the  
+first adhikarana. There the meaning of words वस्तु-अवस्तु, अस्ति-नास्ति and सत्य-असत्य is established  
+quoting from Vishnu Purana. There Bhashyakarar has established quoting the sloka मही घटत्वम्  
+(वि.पु.2-12-42) etc. as follows: अवस्तुशब्द is because of सविकारत्व. So, नित्यत्व, and चेतन are  
+निर्विकारविषय and अनित्यत्व and अचेतन are सविकारविषय.  
+यथोक्तं भगवता पराशरेण – ‘तस्मान्न विज्ञानमृतेऽस्ति किञ्चित् क्वचित् कदाचित् द्विज वस्तुजातम्’ (वि.पु.2-12-43), (the  
+next part of sloka not quoted here is विज्ञानमेकं निजकर्मभेदविभिन्नचित्तै: बहुधाभ्युपेतम्) – the meaning of  
+this sloka is ‘(because अचिद्वस्तु is not seen as एकरूप) there is no वस्तुजात which can be called by  
+the word अस्तिशब्द anywhere at anytime other than the Atman which is ज्ञानस्वरूप’.  
+The explanation as given in SriBhashya : ‘here In this world which is mixed with चेतन and अचेतन,  
+the चिदंश which is वाङ्मनसागोचर and स्वसंवेद्य स्वरूप is different in its essential nature from the  
+अचिदंश. As this चिदंश is ज्ञानैकाकार, it is untouched by the changes and differences happening due  
+to the contact with matter अचिदंश. So it does not have विनाश and hence is called by अस्तिशब्द.  
+The अचिदंश has परिणामभेद due to the karmas of the चिदंश and is विनाशि and hence called by  
+नास्तिशब्द. Both these are शरीरभूत to paramatma and have HIM as their Atma).  
+‘सद्भाव एषो भवतो मयोक्तो ज्ञानं यथा सत्यमसत्यमन्यत्’ (वि.पु.2-12-45), (एतत् तु यत् संव्य  
+वहारभूतं तत्रापि चोक्तं  
+भुवनाश्रितं ते). The meaning is ‘The Atman who is ज्ञानस्वरूप is सत्यशब्दवाच्य and the other which is  
+अचित् is असत्यशब्दवाच्य. Thus you have been told the सद्भाव of Atman by me’.  
+
+
+If an objection is raised that how can the words सत् and असत् be having the same meaning as  
+सत्य and असत्य which have परमार्थ and अपरमार्थ as विषय ? This is answered by quoting a sloka  
+where the words परमार्थ and अपरमार्थ are used in the sense of नाश and अनाश as in :  
+‘अनाशी परमार्थश्च  
+प्राज्ञैरभ्युपगम्यते । तत्तु नाशि न सन्देहो नाशिद्रव्य  
+ोपपादितम्’ (वि.पु.2-14-24),  
+‘The आत्मतत्त्व which does not have नाश is accepted as परमार्थ by ज्ञानिs. The अचित् which is made  
+of नाशिद्रव्य  
+- material which gets destroyed is subjected to नाश, there is no doubt in this aspect.’.  
+The परिणाम, वृद्धि etc which are indicated by the word विनाश, getting a different name and state  
+by leaving the previous state is called by अवस्तुशब्द. Absence of such a thing is known by  
+वस्तुशब्द. This is seen in the pramana below:  
+‘यत्तु कालान्तरेणापि नान्यसंज्ञामुपैति वै। परिणामादि संभूतां तद्वस्तु नृप तच्च किम्’ (वि.पु.2-13-100) इति । The  
+
+meaning of this sloka is ‘That which does not get a different name which comes due to changes
+
+at any point of time that is the आत्मवस्तु. And, which is that ? (means it is not anything among  
+
+those which can be seen).
+
+(the matter takes different names and forms such as river, sea, hill, etc while the atman is always same. The same mud becomes pot, kapaala, churna, anu etc. and does not retain same name and form always. Each state has different kaala, form, name, vyavahaara-use etc. while atman is always jnaana svarupa and never gets a different name or form. Different name and form is obtained by prakruti – it gets vruddhi etc. Atman is same – ekaroopa always, he does not have sthoola, madhyama avasthaas etc.) Mula prakruti is nitya only but get modified into different forms and names and is not ekaroopa always – get modifications all the time –
+
+सततपरिणामि.  
+
+This the same told in Gita also is shown by:
+
+अत्रापि – ‘अन्तवन्त इमे देहा:’ (गी.2-18), ‘अविनाशि तु तद्विद्धि’ (गी.2-17) इति ह्युच्यते – By this, sometimes  
+the चेतन being refered by असत्-शब्द is also due to leaving the name and state of देव etc. and  
+taking different अवस्थाs and that is essentially happening to the body and it is due to the karma  
+of the chetana. The essential nature (स्वरूप) is always निर्विकार and called by सत्-शब्द only.  
+
+Bhashyakarar refers to the 18th sloka first and 17th sloka next only because the Mula sloka talks
+
+of नासत: first referring to देह.  
+तदेव सत्त्वासत्त्व व्य  
+पदेश हेतुरिति गम्यते – The reason for establishing the प्रतिज्ञातार्थ (what is known) is  
+
+normally told after establishing the facts only. So when the reason is known naturally one cannot leave that and give different meanings to words.
+
+अत्रतु सत्कार्यस्य अप्रस्तुतत्वात् न तत्परोऽयं श्लोक: - सत्कार्यवाद is not relevant here. नासत: विद्यते भाव: etc is  
+not talking of सत्कार्यवाद as it is देहात्मविवेकप्रकरण and not about cause-effect etc. Because, by  
+knowing सत्कार्यवाद, one cannot get देहात्मविवेक or मोहशान्ति.  
+देहात्मस्वभाव-अज्ञानमोहितस्य तन्मोहशान्तये हि उभयो: नाशित्वानाशित्वरूप-स्वभाव-विवेक एव वक्तव्य  
+: । स एव  
+‘गतासूनगतासून्’ (गी.2-10), ‘अन्तवन्त इमे देहा:’ (गी.2-18), इत्यनन्तरम् उपपाद्यते । अतो यथोक्त एवार्थ: । - The  
+मोह which has come due to an अज्ञान can be removed by giving ज्ञान about it only. Arjuna had  
+
+moha due to not knowing the nature of deha and atman and that can be removed only by
+
+teaching the नाशित्व-अनाशित्वरूप-स्वभाव of the deha and atma.  
+[ Here the word ‘तन्मोहशान्तये’ indicates the gist of the second adhyaya as told by Srimad  
+yamunacharya in Gitartha sangraha ‘नित्यात्मासङ्गकर्मेहागोचरा सांख्ययोगधी: । द्वितीये स्थितधीलक्षा प्रोक्ता  
+तन्मोहशान्तये ॥‘ (The Atmatatva which is to be known from संख्या which is बुद्धि is सांख्यधी:, means  
+आत्मविषयकधी: which is obtained by knowing Atman is nitya. It is नित्यात्मगिचरा. असङ्गकर्मेहागोचरा is  
+योगधी: - which is knowledge of कर्मयोग known from असङ्गकर्म. From these what is to be attained is  
+स्थितप्रज्ञता – ज्ञाननिष्ठा.  
+
+]
+
+[
+
+सत्कार्यवाद is that कार्य exists in कारण. This is accepted by सांख्यs also but their सत्कार्यवाद is different  
+from our सत्कार्यवाद. सांख्यs say ‘सदेव नीयते व्य  
+क्तिम् असत: सम्भव: कुत:’ etc. they say that even the form  
+
+etc exists as is in the cause.
+
+
+We say that the cause has the शक्ति to become कार्य. अवस्थान्तरापत्ति is only कार्य. कार्य is अनन्य from  
+कारण (तदनन्यत्वं आरम्भणशब्दादिभ्य:).  
+The Vaisheshikas say असत्कार्यवाद is taught here. Their sidhanta is that karya does not exist and  
+
+is created from karana. The pot which is made of mud did not exist earlier and was newly
+
+created. शरीर (अवयवि) is different and अवयवs are different etc.  
+Here there is no room for thinking that the वैशेषिकवाद is refuted or that एकविज्ञानेन सर्वविज्ञान प्रतिज्ञा  
+or सांख्यसिद्धान्त etc.  
+The meanings given for असत्, सत्, भाव, अभाव by यज्ञस्वामि as ‘रजस् तमस् and their effect which is  
+दु:ख’, ‘सत्त्व and its effect सुख’, अभ्युदय and अनभ्युदय are not proper as they are not in accordance to  
+the प्रकरण.  
+
+]
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 “The nonexistent (unreal, virtual, temporary – the body) can never come into being the eternal. The real (the sentient, Chethana, the eternal – Soul) will never cease to exist. This truth about the real and the unreal (Soul and Body) is realized by the realized persons who are fit to attain Salvation.

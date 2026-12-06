@@ -163,6 +163,489 @@ The soul is not that which springs anew into existence, as a product of material
 To begin with, listen to the nature of souls.
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+Shloka 11:
+
+श्रीभगवानुवाच  
+अशोच्यानन्वशोचस्त्वं  
+अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च  
+प्रज्ञावादांश्च  
+भाषसे  
+भाषसे  
+भाषसे ।  
+गतासूनगतासूंश्च  
+नानुशोचन्ति  
+नानुशोचन्ति  
+नानुशोचन्ति पण्डिता  
+पण्डिता  
+पण्डिता: : : : ॥  
+
+Sri Bhagavaan told (Sri Bhagavaan uvaacha): Regarding those who are not worthy of lamentation (ashochyaan) Regarding those who are not worthy of lamentation (ashochyaan) you (tvam) are lamenting you (tvam) are lamenting (anvashochah). The language of the highly learned (prajnyaavaadaam cha) (anvashochah). The language of the highly learned (prajnyaavaadaam cha) - you are speaking you are speaking (bhaashase). The highly learned (panditaah)
+
+(bhaashase). The highly learned (panditaah) - about the bodies (gataasoon), or about the about the bodies (gataasoon), or about the aatmans (agataasoon)
+
+aatmans (agataasoon) - do not lament (na anushocha do not lament (na anushocha do not lament (na anushochanti).
+
+nti).
+
+You are lamenting about those who are not worthy of lamentation. And, you are speaking the language of the highly learned. The highly learned ones do not lament about the bodies, or about the aatmans.
+
+अशोच्यान्  
+अशोच्यान् प्रति  
+प्रति  
+प्रति अनुशोचसि  
+अनुशोचसि  
+अनुशोचसि । 'पतन्ति  
+पतन्ति  
+पतन्ति पितरो  
+पितरो  
+पितरो ह्ये  
+षांह्ये  
+षां लुप्तपिण्डोदकक्रियाः  
+लुप्तपिण्डोदकक्रियाः  
+लुप्तपिण्डोदकक्रियाः ।' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 1।41)  
+
+41)
+
+41) इत्यादिकान्  
+इत्यादिकान्  
+देहात्मस्वभावप्रज्ञानिमित्तवादान्  
+देहात्मस्वभावप्रज्ञानिमित्तवादान् च भाषसे  
+भाषसे  
+भाषसे । देहात्मस्वभावज्ञानवतां  
+देहात्मस्वभावज्ञानवतां  
+देहात्मस्वभावज्ञानवतां न अत्रअत्रअत्रअत्र किंचित्िं  
+कचित्िं  
+कचित् शोकनिमित्तम्  
+शोकनिमित्तम्  
+शोकनिमित्तम् अस्ति  
+अस्ति  
+अस्ति । गतासून्  
+गतासून्  
+गतासून् देहान्  
+देहान्  
+अगतासून्  
+अगतासून् आत्मनश्च  
+आत्मनश्च  
+प्रति  
+प्रति तयोः  
+तयोः  
+तयोः स्वभावयाथात्म्यविदोस्  
+वभावयाथात्म्यविदोस्  
+वभावयाथात्म्यविदो न शोचन्ति  
+शोचन्ति  
+शोचन्ति । अतः  
+अतः  
+अतः त्वयि  
+त्वयि  
+त्वयि विप्रतिषि  
+विप्रतिषि  
+विप्रतिषिद्धम्  
+द्धम्  
+द्धम् इदम्  
+इदम्  
+इदम् उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते, , , , यद्  
+यद्  
+यद् 'एतान्  
+एतान्  
+
+
+हनिष्यामि  
+हनिष्यामि' ' ' ' इति  
+इति  
+इति अनुशोचनं  
+अनुशोचनं  
+अनुशोचनं यत्  
+यत्  
+यत् च देहातिरिक्तात्मज्ञानकृतं  
+देहातिरिक्तात्मज्ञानकृतं  
+देहातिरिक्तात्मज्ञानकृतं धर्माधर्मभाषणम्  
+धर्माधर्मभाषणम्  
+धर्माधर्मभाषणम् । अतो  
+अतो  
+अतो देहस्वभावं  
+देहस्वभावं  
+देहस्वभावं च न जानासि  
+जानासि  
+जानासि, , , ,  
+तदतिरिक्तम्  
+तदतिरिक्तम् आत्मानं  
+आत्मानं  
+आत्मानं च नित्यम्  
+नित्यम्  
+नित्यम्, , , , तत्प्राप्त्युपायभूतं  
+तत्प्राप्त्युपायभूतं  
+तत्प्राप्त्युपायभूतं युद्धादिकं  
+युद्धादिकं  
+युद्धादिकं धर्मं  
+धर्मं  
+धर्मं च । इदं  
+इदं  
+इदं च युद्धं  
+युद्धं  
+युद्धं फलाभिसन्धिरहितम्  
+फलाभिसन्धिरहितम्  
+आत्मयाथात्म्यावाप्त्युपायभूतम्  
+आत्मयाथात्म्यावाप्त्युपायभूतम् । आत्मा  
+आत्मा  
+आत्मा हि  
+हि  
+हि न जन्माधीनसद्भावो  
+जन्माधीनसद्भावो  
+जन्माधीनसद्भावो न मरणाधीनविनाशश्च  
+मरणाधीनविनाशश्च  
+; ; ; ; तस्य  
+तस्य  
+तस्य जन्ममरणयोः  
+जन्ममरणयोः  
+जन्ममरणयोः अभावात्  
+अभावात्  
+अभावात्; ; ; ;  
+अतः  
+अतः स न शोकस्थानम्  
+शोकस्थानम्  
+शोकस्थानम् । देहः  
+देहः  
+देहः तुतुतुतु अचेतनः  
+अचेतनः  
+अचेतनः परिणामस्वभावः  
+परिणामस्वभावः  
+परिणामस्वभावः, , , , तस्य  
+तस्य  
+तस्य उत्पत्तिविनाशयोगः  
+उत्पत्तिविनाशयोगः  
+उत्पत्तिविनाशयोगः स्वाभाविकःस्  
+वाभाविकःस्  
+वाभाविकः, , , , इति  
+इति  
+इति सोऽपि  
+सोऽपि  
+सोऽपि न  
+शोकस्थानम्  
+शोकस्थानम् इति  
+इति  
+इति अभिप्रायः  
+अभिप्रायः  
+अभिप्रायः ।  
+विप्रतिषेध  
+विप्रतिषेध – contradiction  
+
+contradiction
+
+अशोच्यान्  
+अशोच्यान् प्रति  
+प्रति  
+प्रति – It is made very clear by Bhashyakarar that it is with respect to those who are not  
+to be grieved. The apparent meaning can be that अशोच्यान् अनु अशोच: - some who are अशोच्याs  
+are grieving and following them this person is also grieving. To remove this doubt, प्रति is used.  
+अनुशोचसि  
+अनुशोचसि – The usage in mula sloka is ‘अन्वशोच:’ – which is in लङ् लकार – past tense. To show  
+that it is in to be interpreted as in present tense, अनुशोचसि is used. OR, To show that it is  
+चिरानुवृत्त – being followed for a long time now, it has the upasarga अनु with past tense.  
+'पतन्ति  
+पतन्ति  
+पतन्ति पितरो  
+पितरो  
+पितरो ह्ये  
+षांह्ये  
+षां लुप्तपिण्डोदकक्रियाः  
+लुप्तपिण्डोदकक्रियाः  
+लुप्तपिण्डोदकक्रियाः ।' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 1।41)  
+
+41)
+
+41) इत्यादिकान्  
+इत्यादिकान्  
+इत्यादिकान् देहात्मस्वभावप्रज्ञानिमित्तवादान्  
+देहात्मस्वभावप्रज्ञानिमित्तवादान्  
+देहात्मस्वभावप्रज्ञानिमित्तवादान् च भाषसे  
+भाषसे  
+भाषसे । -  
+प्रज्ञा shabda here means स्वभावज्ञान of देह and आत्मा.  
+प्रज्ञानिमित्त – प्रज्ञयाकृता व्य  
+वहारा: प्रज्ञावादा: - Arjuna is telling about all things (व्य  
+वहार) one does only if  
+one knows that देह and आत्म are different. If one has देहात्मभेदज्ञान only then पिण्डोदकक्रिया for पितृs  
+is done and if there are लोपs in that kriya, then there will be प्रत्यवाय – indicated by पतन्ति पितरो …  
+
+So all these are possible for one who has this knowledge of deha and atma bheda.
+
+देहात्मस्वभावज्ञानवतां  
+देहात्मस्वभावज्ञानवतां  
+देहात्मस्वभावज्ञानवतां न अत्रअत्रअत्रअत्र किंचित्िं  
+कचित्िं  
+कचित् शोकनिमित्तम्  
+शोकनिमित्तम्  
+शोकनिमित्तम् अस्ति  
+अस्ति  
+अस्ति - For such persons there is nothing here which  
+
+can cause grief.
+
+गतासून्  
+गतासून् देहान्  
+देहान्  
+देहान् अगतासून्  
+अगतासून्  
+अगतासून् आत्मनश्च  
+आत्मनश्च  
+प्रति  
+प्रति  
+प्रति तयोः  
+तयोः  
+तयोः स्वभावयाथात्म्यविदोस्  
+वभावयाथात्म्यविदोस्  
+वभावयाथात्म्यविदो न शोचन्ति  
+शोचन्ति  
+शोचन्ति । अतः  
+अतः  
+अतः त्वयि  
+त्वयि  
+त्वयि विप्रतिषिद्वम्  
+विप्रतिषिद्वम्  
+विप्रतिषिद्वम् इदम्  
+इदम्  
+उपलभ्यते  
+उपलभ्यते, , , , यद्  
+यद्  
+यद् 'एतान्  
+एतान्  
+एतान् हनिष्यामि  
+हनिष्यामि  
+हनिष्यामि' ' ' ' इति  
+इति  
+इति अनुशोचनं  
+अनुशोचनं  
+अनुशोचनं यत्  
+यत्  
+यत् च देहातिरिक्तात्मज्ञानकृतं  
+देहातिरिक्तात्मज्ञानकृतं  
+देहातिरिक्तात्मज्ञानकृतं धर्माधर्मभाषणम्  
+धर्माधर्मभाषणम्  
+धर्माधर्मभाषणम् ।  
+The words गतासून्, अगतासून् though mean गतप्राणान्, अगतप्राणान् (निष्प्राण-सप्राणवाचकौ) – this is how  
+
+all other commentaries treat these words – living and dead are not to be grieved. But our
+
+Bhashya has a very special unique interpretation for these words – गतासून् देहान् अगतासून् आत्मनश्च  
+
+
+In Mahabharata and Vishnupurana etc there are instances where even पण्डितs have shown शोक  
+with respect to सप्राण-निष्प्राणविषय – ‘अविश्रान्तमनालम्बमपाथेयमदेशिकम् । तम:कान्तारमध्वानं कथमेको  
+गमिष्यसि’ (भा.मो.330-34) and ‘बद्धवैराणि भूतानि द्वेषं कुर्वन्ति चेत्तत: । शोच्यान्यहोऽतिमोहेन व्य  
+ाप्तानीति  
+मनीषिणा’ (वि.1-17-82) (if one hates others due to enemity, a jnaani feels pity towards such  
+
+people thinking these are covered by moha).
+
+But considering what is going to be taught by Krishna here such as ‘अव्य  
+क्तोयमचिन्त्योयम्  
+अविकार्योयमुच्यते । तस्मादेवं विदित्वैनं नानुशोचितुमर्हसि’, ‘अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम् । तथाऽपि त्वं  
+महाबाहो नैवं शोचितुमर्हसि’ etc. (नित्यजातं नित्यमृतं देहम्), Krishna is telling that Atma which is nitya and  
+
+deha which is anitya are not to be grieved. So, the meaning as given by Bhashyakarar is only apt.
+
+So, पण्डित does not grieve for deha or atma. देहास्तावन्न शोचनीया: नश्वरत्वात्, आत्मानोऽपि तथा  
+अनश्वरत्वात् इत्यूहापोहक्षमाबुद्धिरूपा पण्डा येषां तेऽत्र पण्डिता: । (‘ऊहापोहक्षमाधी: पण्डा । सास्य सञ्जाता इति  
+पण्डित:’)  
+अतो  
+अतो देहस्वभावं  
+देहस्वभावं  
+देहस्वभावं च न जानासि  
+जानासि  
+जानासि, , , , तदतिरिक्तम्  
+तदतिरिक्तम्  
+तदतिरिक्तम् आत्मानं  
+आत्मानं  
+आत्मानं च नित्यम्  
+नित्यम्  
+नित्यम्, , , , तत्प्राप्त्युपायभूतं  
+तत्प्राप्त्युपायभूतं  
+तत्प्राप्त्युपायभूतं युद्धादिकं  
+युद्धादिकं  
+युद्धादिकं धर्मं  
+धर्मं  
+धर्मं च ।  
+It is as though Krishna is telling शोकस्तु सिद्ध:; प्रज्ञा तु वादमात्रस्  
+था इति । - You have shoka but your  
+
+prajna is only in vaada and not in jnaana.
+
+The aspects which Arjuna did not know due to shoka which is opposed to or contradicting the prajnavaada are:
+
+What is the nature of deha - देहस्वभाव,  
+
+How is the atman different from the body and how is he nitya (How is it that these two are not to be grieved)
+
+and, how can the ghastly Yuddha and others be dharma and are means to realizing the atman That is explained further
+
+इदं  
+इदं च युद्धं  
+युद्धं  
+युद्धं फलाभिसन्धिरहितम्  
+फलाभिसन्धिरहितम्  
+फलाभिसन्धिरहितम् आत्मयाथात्म्यावाप्त्युपायभूतम्  
+आत्मयाथात्म्यावाप्त्युपायभूतम्  
+आत्मयाथात्म्यावाप्त्युपायभूतम् ।  
+
+This same yuddha if performed with a mind that is qualified by special intention (state of
+
+thought) - बुद्धिविशेषसंस्कृत – that is without desire for fruits, becomes a means to self realization.  
+
+That is the nature of the mind. If there is a desire for any other fruit, it binds one strongly to
+
+samsara only. It becomes प्रतिबन्धक to atma prapti.  
+आत्मा  
+आत्मा हि  
+हि  
+हि न जन्माधीनसद्भावो  
+जन्माधीनसद्भावो  
+जन्माधीनसद्भावो न मरणाधीनविनाशश्च  
+मरणाधीनविनाशश्च  
+; ; ; ; तस्य  
+तस्य  
+तस्य जन्ममरणयोः  
+जन्ममरणयोः  
+जन्ममरणयोः अभावात्  
+अभावात्  
+अभावात्; ; ; ; अतः  
+अतः  
+अतः स न शोकस्थानम्  
+शोकस्थानम्  
+शोकस्थानम् ।  
+Here the word हि shows प्रसिद्धि – that it is already well know from Kathopanishat etc न जायते म्रियते  
+वा विपश्चि  
+त् (katha.2-18).  
+Though Atman has संयोग and वियोग with देह which is called जन्म-मरण, there is no उत्पत्ति-विनाशरूप  
+जन्ममरण. So Atman is not to be grieved.  
+देहेन्द्रिय-मन:-प्राण-धीभ्यो अन्य: अनन्यसाधन: । नित्यो व्य  
+ापी प्रतिक्षेत्रम् आत्मा भिन्न: स्वत:सुखी ॥  
+देहः  
+देहः  
+देहः तुतुतुतु अचेतनः  
+अचेतनः  
+अचेतनः परिणामस्वभावः  
+परिणामस्वभावः  
+परिणामस्वभावः, , , , तस्य  
+तस्य  
+तस्य उत्पत्तिविनाशयोगः  
+उत्पत्तिविनाशयोगः  
+उत्पत्तिविनाशयोगः स्वाभाविकःस्  
+वाभाविकःस्  
+वाभाविकः, , , , इति  
+इति  
+इति सोऽपि  
+सोऽपि  
+सोऽपि न शोकस्थानम्  
+शोकस्थानम्  
+शोकस्थानम् इति  
+इति  
+इति अभिप्रायः  
+अभिप्रायः  
+अभिप्रायः ।  
+
+11
+
+11 ।  
+Here the word तु shows वैलक्षण्य with respect to Atman – That देह is प्रत्यक्षादिसिद्ध. Since it grows as  
+देह and deteriorates as शरिर etc. and it is अचेतन (is not ज्ञानाश्रय), it undergoes changes just like a  
+pot etc. (घटादिवत् परिणामस्वभाव:).  
+देह – has षड्भावविकार – six types of vikaras – अस्ति, जायते, वर्धते, विपरिणमते, अपक्षीयते, नश्यति. While  
+Atman does not have such vikaras. The अस्तित्व of Atman is also very different from that of Deha  
+– Atman is nitya. The primordial matter (मूल प्रकृति) is nitya and it undergoes modifications during  
+सृष्टि and from it पञ्चभूत, इन्द्रिय, देह are all formed and during pralaya, they all merge in their causes  
+
+in the reverse order. So deha’s astitva is when body is created from pancha bhutas. Atmans are all the time existing in the same form in their essential nature and it is only its attributive nature that changes (svabhava).
+
+अचेतना परार्था च नित्या सततविक्रिया । त्रिगुणा धर्मिणां क्षेत्रं प्रकृते रूपमुच्यते ॥  
+
+Gitarthasangraha is like this:
+
+From karma yoga, one will get jnaana yoga and after that आत्मावलोकन or आत्मसाक्षात्कार. Or this  
+
+can be got directly from Karma Yoga itself without Jnana Yoga. Once a sadhaka gets
+
+आत्मयाथात्म्यज्ञान, he becomes eligible to start Bhakti Yoga. From Bhakti Yoga he gets Moksha.  
+
+For those who are not capable of doing all this, sharanagati is also taught here. The main aspect of Gita Shastra is,
+
+एकान्तात्यन्त-दास्यैकरति: तत्पदमाप्नुयात् । तत्प्रधानमिदं शास्त्रम् इति गीतार्थसंग्रह: ॥  
+This shastra of 18 chapters can be divided into three षट्कs:  
+ज्ञानकर्मात्मिके निष्ठे योगलक्ष्ये सुसंस्कृते । आत्मानुभूतिसिद्ध्यर्थे पूर्वषट्केन चोदिते ॥  
+In Purva Shatka, ज्ञानात्मिका निष्ठा and कर्मात्मिका निष्ठा – meaning ज्ञानयोग and कर्मयोग are to be done  
+is told (विधि, injunction). They have yoga as साध्य. Yoga is चित्तसमाधान विशेषरूप-व्य  
+ापार. It has  
+आसन and other special accessories and is called आत्मावलोकन. This has to be done for  
+आत्मसाक्षात्कार. The साक्षात्कार that is attained with such means can itself be called योग. सुसंस्कृत –  
+Means done with the बुद्धिविशेष, idea of परमात्माधीन, it is only for परमात्मप्रीति and not having  
+interest in any other फल. This kind of Yoga has to be done for the Prayojana of of the form of  
+Jivatma Sakshatkaara which is अत्यन्तसुख, very different from the enjoyments of the objects of  
+senses (वैषयिक-आनन्दविलक्षण) and there will not be desire in anything other than this. The first six  
+chapters instruct one with these कर्तव्य  
+s – चोदिते – vidhi.  
+मध्यमे भगवत्-तत्व-याथात्म्यावाप्तिसिद्धये । ज्ञानकर्माभिनिर्वर्त्यो भक्तियोग: प्रकीर्तित: ॥  
+The middle shatka is about the means to attain परतत्त्व. The word भगवत् indicates the subject  
+matter of the middle shatka – every akshara of the word भगवान् as well as the प्रकृति and प्रत्यय  
+and also by रूढि denotes परब्रह्मन् having निखिलजगदेककारणत्व-निर्दोषत्व-कल्याणगुणाकरत्व as told by  
+पराशर and others. Also told in Sribhashya. भगवत्तत्वम् means भगवानेव तत्त्वम्. तत्त्वम् means प्रामाणिक  
+पदार्थ:. याथात्म्य-अवाप्ति means experiencing the boundless joy of the real nature of Paramatman –  
+that is पुरुषार्थकाष्ठा. ज्ञानकर्माभिनिर्वर्त्यो – shows the importance and necessity of the order of first and  
+
+second shatkas.
+
+
+The first shatka teaches the प्रत्यगात्मसाक्षात्कार उपाय which is karma and jnaana yoga. Second  
+shatka teaches परमात्मोपासना to get परब्रह्म श्रीमन्नारायण.  
+भक्तियोग – भक्ति means परब्रह्मभूतपरमपुरुषस्वरूप and तदुपासना. भक्तिरेव योग: भक्तियोग: - bhakti is used  
+as उपाय.  
+
+This sloka has been commented upon by Bhashyakarar at the beginning of 7th chapter.
+
+प्रधानपुरुषव्य  
+क्त-सर्वीश्वर-विवेचनम् । कर्मधीर्भक्तिरित्यादि: पूर्वशेषोऽन्तिमोदित: ॥  
+प्रधान – कारणावस्थम् अचि᳐व्य  
+म्, पुरुष: - अचिन्मिश्रावस्थो विशुद्धावस्थश्च  
+, व्य  
+क्तम् – अव्य  
+क्त is महदादिविशेषान्तं,  
+तदारब्धदेवतिर्यङ्मनुष्यादिरूपं च कार्यजातम् व्य  
+क्तम् । सर्वेश्वर: - पुरुषोत्तम: ।  
+विवेचन – परस्परव्य  
+ावर्तको धर्म: - differentiating characteristics of these. Or understanding them as  
+
+distinct and different based on the characteristics.
+
+पूर्वशेष – eliminates the पुनरुक्ति and shows more characteristics of these yogas are taught here.  
+
+This sloka has been commented upon by Bhashyakarar at the beginning of the 13th chapter. So four aspects are very important:
+
+1. One should have a desire to cross over the संसार knowing well that it is filled with only  
+दु:ख.  
+2. Believing that Paramatman exists and that His compassion (कारुण्य) is essential for us.  
+3. The shastra that is taught here is भगवद्वाणि and having firm belief that there is श्रेयस् in  
+
+this.
+
+4. That our Atman exists and it has पुनर्जन्म and such unbearable difficulties.  
+
+One who believes in the above and gets deep anxiety out of this are eligible for learning this shastra.
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 Bhagavaan Sri-Krishna said: “You are grieving for those who should not be grieved for and yet you speak words of wisdom. The wise grieve neither for the dead nor for the living (who are going to die, if not today, tomorrow or some other day in the future).

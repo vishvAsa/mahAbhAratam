@@ -134,6 +134,295 @@ The Ṣāstra-injunctions such as:
 are but expressions indicating that, unlawfully, no separation of ātmās from bodies shall be caused.
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+Shloka 19:
+
+य एनं  
+एनं  
+एनं वेत्ति  
+वेत्ति  
+वेत्ति हन्तारं  
+हन्तारं  
+हन्तारं यश्चै  
+नं  
+यश्चै  
+नं मन्यते  
+मन्यते  
+मन्यते हतम्  
+हतम्  
+हतम् ।  
+उभौ  
+उभौ तौ  
+तौ  
+तौ न विजानीतो  
+विजानीतो  
+विजानीतो नायं  
+नायं  
+नायं हन्ति  
+हन्ति  
+हन्ति न हन्यते  
+हन्यते  
+हन्यते ॥ 19  
+
+19
+
+19 ॥  
+
+That person (yah), this aatman (enam), considers as a cause fo That person (yah), this aatman (enam), considers as a cause fo killing (hantaaram vetti), and killing (hantaaram vetti), and that person (yah cha), this aatman (enam) thinks as the one killed (hatam manyate), both of them (ubhou tou) are not knowledgeable in this matter (na vijaaneetah). Because he does not kill (ayam na hanti), nor does he get ki kill (ayam na hanti), nor does he get killed (na hanyate). lled (na hanyate).
+
+That person who considers this aatman as a cause for killing, and that person who thinks of this aatman as the one killed aatman as the one killed - both of them are not knowledgeable in this matter. The reality is that both of them are not knowledgeable in this matter. The reality is that the aatman does not kill, nor does he get the aatman does not kill, nor does he get killed.
+
+killed.
+
+एनम्  
+एनम् – उक्तस्वभावमात्मानं  
+उक्तस्वभावमात्मानं  
+उक्तस्वभावमात्मानं प्रति  
+प्रति  
+प्रति, , , , हन्तारं  
+हन्तारं  
+हन्तारं हननहेतुं  
+हननहेतुं  
+हननहेतुं कमपि  
+कमपि  
+कमपि यो  
+यो  
+यो मन्यते  
+मन्यते  
+मन्यते ; ; ; ; यश्चै  
+नं  
+यश्चै  
+नं केनापि  
+केनापि  
+केनापि हेतुना  
+हेतुना  
+हेतुना हतं  
+हतं  
+हतं मन्यते  
+मन्यते  
+मन्यते ; ; ; ; तावुभौ  
+तावुभौ  
+तावुभौ न  
+विजानीत  
+विजानीत:,  
+
+:,
+
+:, उक्तैर्हेतुभिरस्य  
+उक्तैर्हेतुभिरस्य  
+उक्तैर्हेतुभिरस्य नित्यत्वादेव  
+नित्यत्वादेव  
+नित्यत्वादेव अयं  
+अयं  
+अयं हननहेतुर्न  
+हननहेतुर्न  
+हननहेतुर्न भवति  
+भवति  
+भवति । अत  
+अत  
+अत एव  
+एव  
+एव च अयमात्मा  
+अयमात्मा  
+अयमात्मा न हन्यते  
+हन्यते  
+हन्यते । हन्तिधातुरप्यात्मकर्मक  
+हन्तिधातुरप्यात्मकर्मक  
+हन्तिधातुरप्यात्मकर्मक: : : :  
+
+
+शरीरवियोगकरणवाची  
+शरीरवियोगकरणवाची । * * * * न हिस्यात्  
+हिस्यात्  
+हिस्यात् सर्वा  
+सर्वा  
+सर्वा भूतानि  
+भूतानि  
+भूतानि, *  
+, *  
+,  ब्राह्मणोब्र  
+ाह्मणोब्र  
+ाह्मणो न हन्तव्य  
+हन्तव्य  
+: : : : इत्यादीन्यपि  
+इत्यादीन्यपि  
+इत्यादीन्यपि शास्त्राणि  
+शास्त्राणि  
+शास्त्राणि अविहित  
+अविहित  
+अविहित शरीर  
+शरीर  
+शरीर वियोग  
+वियोग  
+करणविषयाणि  
+करणविषयाणि ॥  
+What was told in अविनाशि तु तद्विद्धि and what is going to be told later as नैनं छिन्दन्ति शस्त्राणि.. that  
+शस्त्रs cannot kill and Atmans can not get killed is being told here by way of condemning those  
+
+who know it otherwise.
+
+एनम्  
+एनम् - उक्तस्वभावमात्मानं  
+उक्तस्वभावमात्मानं  
+उक्तस्वभावमात्मानं प्रति  
+प्रति  
+प्रति – The word प्रति is to remove the doubt of सामानाधिकरण्य between एनं  
+and हन्तारं – that is to make it clear that the meaning is not एनं हन्तारं वेत्ति (think he is the killer) but  
+एनं आत्मानं प्रति हन्तारं.  
+हन्तारं  
+हन्तारं हननहेतुं  
+हननहेतुं  
+हननहेतुं कमपि  
+कमपि  
+कमपि यो  
+यो  
+यो मन्यते  
+मन्यते  
+मन्यते ; ; ; ; यश्चै  
+नं  
+यश्चै  
+नं केनापि  
+केनापि  
+केनापि हेतुना  
+हेतुना  
+हेतुना हतं  
+हतं  
+हतं मन्यते  
+मन्यते  
+मन्यते ; ; ; ; तावुभौ  
+तावुभौ  
+तावुभौ न विजानीत  
+विजानीत  
+विजानीत: : : : – Anything cannot be  
+cause (हेतु) of killing the atman. Means among छेदन and other हेतुs, anything cannot be the cause  
+
+for killing atman.
+
+What was told earlier as ‘विनाशमव्य  
+यस्यास्य न कश्चि  
+त् कर्तुमर्हति’, the word कश्चि  
+त् is addressed here as  
+कमापि (तद्व्यतिरिक्तो  
+तद्व्यतिरिक्तो  
+तद्व्यतिरिक्तो न कश्चि  
+त्  
+कश्चि  
+त् पदार्थो  
+पदार्थो  
+पदार्थो विनाशं  
+विनाशं  
+विनाशं कर्तुम्  
+कर्तुम्  
+कर्तुम् अर्हति  
+अर्हति  
+अर्हति)  
+This Sloka is the explanation (उपबृंहण - विशदीकरण) of कठश्रुति – ‘हन्ता चेन्मन्यते हन्तुं हतश्चे  
+न्मन्यते हतम् ।  
+उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥ (क.1-2-19). That shruti is commented upon by पूर्वपक्षि in the  
+sutra ‘कर्ता शास्त्रार्थवत्वात् (2-3-33)’ as atman does not have हन्तृत्व or हन्तव्य  
+त्व and it is primarily to  
+negate कर्तृत्व itself for Atman. But in our siddhanta, we accept that Atman has कर्तृत्व but he is not  
+
+killed or does not kill because atman is nitya is the message in this mantra and so our siddhanta
+
+is that it is not talking about whether atman has कर्तृत्व or not here.  
+So is it proper to say हननहेतुं कमपि instead of samanadhikaranya for एनं हन्तारं? Deshika justifies  
+
+what Bhashyakarar has told in SriBhashya and here as proper.
+
+Bhashyakarar also comments thus ‘यदुक्तं हन्ता चेन्मन्यते इत्यादिना हननक्रियायामकर्तृत्वम् आत्मन: श्रूयते’  
+and further clarifies this as, ‘तदात्मनो नित्यत्वेन हन्तव्य  
+त्व अभावादुच्यते’. And thus the अकर्तृत्व which  
+
+seems to be implied was explained by Bhashyakarar.
+
+But here, एनं हन्तारं is commented as ‘हननहेतुं कमपि’ and not taking सामानाधिकरण्य into account.  
+
+Deshika clarifies that there is no contradiction in these.
+
+‘अत्र हि यस्य कस्यापि हेतो: आत्महननहेतुत्वं नास्तीत्युक्तम् । तथा सति आत्मनोऽपि आत्महननहेतुत्वं नास्तीत्युक्तं भवति ।  
+एवं च अत्र सामान्योक्तस्य विशेषनिष्ठतां अभ्युपेत्य उक्तं शारीरके’. In the Brahmasutrabhashya, Atman does  
+not have कर्तृत्व in हननक्रिया was told is a special case of what is told in general here as by any  
+means for any reason atman cannot be destroyed because he is nitya. So there is no विरोध  
+between Sutra bhashya and this. Here, according to the प्रकरण it is told as सामान्यविषय that  
+
+Atman cannot be killed by anyone or anything because Atman is nitya. The aspect that an
+
+Atman also cannot kill another is also told in ‘वेदाविनाशिनम्..’, the 21st sloka here.  
+उक्तैर्हेतुभिरस्य  
+उक्तैर्हेतुभिरस्य नित्यत्वादेव  
+नित्यत्वादेव  
+नित्यत्वादेव अयं  
+अयं  
+अयं हननहेतुर्न  
+हननहेतुर्न  
+हननहेतुर्न भवति  
+भवति  
+भवति अत  
+अत  
+अत एव  
+एव  
+एव च अयमात्मा  
+अयमात्मा  
+अयमात्मा न हन्यते  
+हन्यते  
+हन्यते । – By the causes as already  
+
+told, because Atman is nitya only he will not become also the cause of killing.
+
+Here अयं हननहेतु:, अयम् आत्मा – these usages of अयं are in accordance with न अयं हन्ति, न अयं हन्यते  
+in the mula sloka and the first is to show कर्तृत्व and the second कर्मत्व.  
+हन्तिधातुरप्यात्मकर्मक  
+हन्तिधातुरप्यात्मकर्मक: : : : शरीरवियोगकरणवाची  
+शरीरवियोगकरणवाची  
+शरीरवियोगकरणवाची ।  
+Deshika explains the objection here shown by the word आत्मकर्मक: in bhashya:  
+How about the usage ‘मनुष्यं हन्ति’? It is not mere शरीरमात्रहननविषय because we also see usages  
+such as पितृहा, मातृहा etc. with respect to those who are dead. And, words such as मनुष्य etc are  
+आत्मपर्यन्त in our siddhanta. The usage ‘मां जिघांसति’ – kills me – gives the meaning of Atman  
+being the object. So the कर्म for हिसा should be चेतन only and how can we explain नायं हन्ति न  
+हन्यते.  
+The धातु हन्ति is आत्मकर्मक only but it does not tell the destruction of the स्वरूप of the atman itself  
+but is about मारण - killing. That is how in लोक and वेद it is widely used. मारण is of the nature of  
+separation from body. The dhatu मृङ प्राणत्यागे shows this. That is how the usage is handled. So it  
+is not स्वरूपनाश but शरीरवियोग which is meant by हन्ति, हन्यते etc.  
+* * * * न हिस्यात्  
+हिस्यात्  
+हिस्यात् सर्वा  
+सर्वा  
+सर्वा भूतानि  
+भूतानि  
+भूतानि, *  
+, *  
+,  ब्राह्मणोब्र  
+ाह्मणोब्र  
+ाह्मणो न हन्तव्य  
+हन्तव्य  
+: : : : इत्यादीन्यपि  
+इत्यादीन्यपि  
+इत्यादीन्यपि शास्त्राणि  
+शास्त्राणि  
+शास्त्राणि अविहित  
+अविहित  
+अविहित शरीर  
+शरीर  
+शरीर वियोग  
+वियोग  
+वियोग करणविषयाणि  
+करणविषयाणि  
+करणविषयाणि - Then  
+what about न हिस्यात् सर्वा भूतानि? This is also explained by Bhashyakarar because one may  
+assume that whatever it means (सामान्य or विशेष) it anyway does निषेध of killing and hence  
+should not be done. These are talking about not killing outside of विहितविषय which is in yajna  
+
+
+etc. as in ‘अग्नीषोमीयं पशुमालभेत’ (a pashu should be offered to gods agni and soma). In Yajna,  
+dharmayuddha etc. the killing of पशु, शत्रु etc is हिततम only and though there is हिसात्व, शास्त्र says  
+यज्ञे वध: अवध:. Outside of these (that is where it is not विहित but अविहित), killing should not be  
+done is the meaning. This again means शरीरवियोगकरण – separating the body from the Atman.
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 “Anyone who thinks that Soul is killing someone, or someone who thinks that the Soul is being killed, both are ignorant (have not understood the true nature of the Soul). Because, the Soul neither kills nor gets killed (by any weapon or by any means).

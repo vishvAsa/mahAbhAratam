@@ -113,6 +113,277 @@ To men who are so environed, the experiences of pleasure and pain are unavoidabl
 This is explained in the following verse:—
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+Shloka 13:
+
+देहिनोऽस्मिन्  
+देहिनोऽस्मिन् यथा  
+यथा  
+यथा देहे  
+देहे  
+देहे कौमारं  
+कौमारं  
+कौमारं यौवनं  
+यौवनं  
+यौवनं जरा  
+जरा  
+जरा ।  
+तथा  
+तथा देहान्तरप्राप्ति  
+देहान्तरप्राप्ति  
+देहान्तरप्राप्ति: : : : धीरस्तत्र  
+धीरस्तत्र  
+धीरस्तत्र न मुह्य  
+ति  
+मुह्य  
+ति ॥  
+
+For the embodied soul (dehinah), in this body (asmin dehe), just as (yathaa) childhood (koumaaram), youth (youvanam), and old age (jaraa) happen, in the same way (tathaa) getting anoth another body also happens (dehaantara praaptih). A viveki, dheera, one who has the er body also happens (dehaantara praaptih). A viveki, dheera, one who has the discrimination that the aatman and body are different (dheerah), in this regard (tatra), does not get confused (na muhyati).
+
+For the embodied soul in the body, just as childhood, youth and old age happen, in the same way getting another body also happens. A dheera does not get confused in this regard.
+
+एकस्मिन्  
+एकस्मिन् देहे  
+देहे  
+देहे वर्तमानस्य  
+वर्तमानस्य  
+वर्तमानस्य देहिनः  
+देहिनः  
+देहिनः कौमारावस्थां  
+कौमारावस्थां  
+कौमारावस्थां विहाय  
+विहाय  
+विहाय यौवनाद्यवस्थाप्राप्तौ  
+यौवनाद्यवस्थाप्राप्तौ  
+यौवनाद्यवस्थाप्राप्तौ आत्मनः  
+आत्मनः  
+आत्मनः स्थिरबुद्ध्या  
+स्थिरबुद्ध्या  
+स्थिरबुद्ध्या यथा  
+यथा  
+यथा आत्मा  
+आत्मा  
+आत्मा नष्टनष्टनष्टनष्ट इति  
+इति  
+इति न  
+शोचति  
+शोचति, , , , देहाद्  
+देहाद्  
+देहाद् देहान्तरप्राप्तौ  
+देहान्तरप्राप्तौ  
+देहान्तरप्राप्तौ अपि  
+अपि  
+अपि तथा  
+तथा  
+तथा एव  
+एव  
+एव स्थिर  
+स्थिर  
+स्थिर आत्मा  
+आत्मा  
+आत्मा इति  
+इति  
+इति बुद्धिमान्  
+बुद्धिमान्  
+बुद्धिमान् न शोचति  
+शोचति  
+शोचति । अत  
+अत  
+अत आत्मनां  
+आत्मनां  
+आत्मनां नित्यत्वाद्  
+नित्यत्वाद्  
+नित्यत्वाद् आत्मानो  
+आत्मानो  
+आत्मानो न  
+शोकस्थानम्  
+शोकस्थानम् ।  
+एतावद्  
+एतावद् अत्रअत्रअत्रअत्र कर्तव्य  
+म्  
+कर्तव्य  
+म् आत्मनां  
+आत्मनां  
+आत्मनां नित्यानाम्  
+नित्यानाम्  
+नित्यानाम् एव  
+एव  
+एव अनादिकर्मवश्यतया  
+अनादिकर्मवश्यतया  
+अनादिकर्मवश्यतया तत्तत्कर्मोचित  
+तत्तत्कर्मोचित  
+तत्तत्कर्मोचित-देहसंस्पृष्टा  
+देहसंस्पृष्टा  
+देहसंस्पृष्टानां  
+नां  
+नां तैरेव  
+तैरेव  
+तैरेव देहैः  
+देहैः  
+देहैः बन्धनिवृत्तये  
+बन्धनिवृत्तये  
+शास्त्रीयं  
+शास्त्रीयं स्ववर्णोचितंस्  
+ववर्णोचितंस्  
+ववर्णोचितं युद्धादिकम्  
+युद्धादिकम्  
+युद्धादिकम् अनभिसंहितफलं  
+अनभिसंहितफलं  
+अनभिसंहितफलं कर्म  
+कर्म  
+कर्म कुर्वताम्  
+कुर्वताम्  
+कुर्वताम् अवर्जनीयतया  
+अवर्जनीयतया  
+अवर्जनीयतया इन्द्रियैः  
+इन्द्रियैः  
+इन्द्रियैः इन्द्रियार्थस्पर्शाः  
+इन्द्रियार्थस्पर्शाः  
+शीतोष्णादिप्रयुक्तसुखदुःखदा  
+शीतोष्णादिप्रयुक्तसुखदुःखदा भवन्ति  
+भवन्ति  
+भवन्ति, , , , तेतेतेते तुतुतुतु यावच्छास्त्रीयकर्मसमाप्ति  
+यावच्छास्त्रीयकर्मसमाप्ति  
+यावच्छास्त्रीयकर्मसमाप्ति क्षन्तव्य  
+ा  
+क्षन्तव्य  
+ा इति  
+इति  
+इति ।  
+एकस्मिन् देहे वर्तमानस्य देहिनः कौमारावस्थां विहाय यौवनाद्यवस्थाप्राप्तौ आत्मनः स्थिरबुद्ध्या यथा आत्मा नष्ट इति न  
+शोचति, देहाद् देहान्तरप्राप्तौ अपि तथा एव स्थिर आत्मा इति बुद्धिमान् न शोचति । अत आत्मनां नित्यत्वाद् आत्मानो न  
+शोकस्थानम् ।  
+
+Krishna first taught Arjuna that Atmans are Nitya so that he should not have grief with respect to them getting destroyed etc. Now a doubt may arise that we see in this world that Devadatta is born, Yajnadatta died and such vyavaharas. How is it that Atman is nitya ? For that the answer is given here.
+
+One does not think that the Atman who is residing inside the body has died and when the body goes through childhood, youth and old age etc. A person leaves childhood and enters into youth and leaving youth enters into old age. These are all causes for grief because the earlier phase  is lost when going to the new phase. But during this change, they do not grieve thinking that there is any loss to the Atman as they know that the same atman is continuing to exist and hence do not grieve thinking that atman is lost.
+
+In the same way, when one leaves the earlier body and gets into another body, the leaving of the earlier body is not cause for grief because the Atman is continuing to exist in the same way.
+
+The meaning of the word धीर is here given by Bhashyakarar as ‘one who knows that Atman is  
+स्थिर’ (unchanging, firm) according to the context here.  
+So because the Atmans are nityas, they are not शोकस्थान – not to be grieved. This is the  
+explanation for the sloka ‘अशोच्यान् अन्वशोचंस्त्वम्’.  
+एतावद्  
+एतावद् अत्रअत्रअत्रअत्र कर्तव्य  
+म्  
+कर्तव्य  
+म् आत्मनां  
+आत्मनां  
+आत्मनां नित्यानाम्  
+नित्यानाम्  
+नित्यानाम् एव  
+एव  
+एव अनादिकर्मवश्यतया  
+अनादिकर्मवश्यतया  
+अनादिकर्मवश्यतया तत्तत्कर्मोचित  
+तत्तत्कर्मोचित  
+तत्तत्कर्मोचित-देहसंस्पृष्टानां  
+देहसंस्पृष्टानां  
+देहसंस्पृष्टानां तैरेव  
+तैरेव  
+तैरेव देहैः  
+देहैः  
+देहैः बन्धनिवृत्तये  
+बन्धनिवृत्तये  
+शास्त्रीयं  
+शास्त्रीयं स्ववर्णोचितंस्  
+ववर्णोचितंस्  
+ववर्णोचितं युद्धादिकम्  
+युद्धादिकम्  
+युद्धादिकम् अनभिसंहितफलं  
+अनभिसंहितफलं  
+अनभिसंहितफलं कर्म  
+कर्म  
+कर्म कुर्वताम्  
+कुर्वताम्  
+कुर्वताम् अवर्जनीयतया  
+अवर्जनीयतया  
+अवर्जनीयतया इन्द्रियैः  
+इन्द्रियैः  
+इन्द्रियैः इन्द्रियार्थस्पर्शाः  
+इन्द्रियार्थस्पर्शाः  
+शीतोष्णादिप्रयुक्तसुखदुःखदा  
+शीतोष्णादिप्रयुक्तसुखदुःखदा भवन्ति  
+भवन्ति  
+भवन्ति, , , , तेतेतेते तुतुतुतु यावच्छास्त्रीयकर्मसमाप्ति  
+यावच्छास्त्रीयकर्मसमाप्ति  
+यावच्छास्त्रीयकर्मसमाप्ति क्षन्तव्य  
+ा  
+क्षन्तव्य  
+ा इति  
+इति  
+इति ।  
+Thus by two slokas the प्राप्य and निवर्त्य are indicated. प्राप्य is the idea that atmans are nitya,  
+several and there is difference between Jiva and Ishvara. निवर्त्य is shoka with respect to Atmans  
+
+because atmans are eternal which is shown by the example of kaumaara, youvana etc.
+
+Now the sangati is being told here as एतावदत्र कर्तव्य  
+म्... The next two slokas (मात्रास्पर्शास्तु कौन्तेय  
+शितोष्णसुखदु:खदा: । आगमापायिनोऽनित्या: तान् तितिक्षस्व भारत ॥)  
+and यं हि न व्य  
+थयन्त्येते पुरुषं पुरुषर्षभ । समदु:खसुखं धीरं सोऽमृतत्वाय कल्पते ॥)  
+are about प्रापक (means) and the meaning of these two slokas is combined here as sangati.  
+एतावद् अत्र कर्तव्य  
+म् आत्मनां नित्यानाम् एव अनादिकर्मवश्यतया तत्तत्कर्मोचित-देहसंस्पृष्टानां तैरेव देहैः बन्धनिवृत्तये –  
+This part of the bhashya explains the meaning of अमृतत्वाय.  
+अनादिकर्मवश्यतया – The word अनादि shows that karma exists from beginningless time. This is also  
+established in brahma sutras (न कर्म अविभागादिति चेन्न अनादित्वात् उपपद्यते च उपलभ्यते च (2-1-35)).  
+From this questions such as a Jiva who is by nature शुद्धस्वभाव when did he get into karma  
+
+bandha etc are answered. Karma has been existing ever since and there is no beginning to it, it is anaadi.
+
+And, it is due to the bondage of karma samsaara has come and not due to अनिर्वचनीय-अज्ञान etc.  
+The अविद्या or अज्ञान defined in advaita darshana is अनिर्वचनीय meaning it cannot be said to be सत्  
+or असत् (सदसद्विलक्षण). If you say सत् it should remain for ever but it does not remain forever. If you  
+say असत् it should be there at all but it is present. So it exists but it gets stultified also. Hence it  
+cannot be said to be सदसद्विलक्षण is what is told in advaita darshana.  
+Bhashyakarar has answered this in अनिर्वचनीयत्वानुपपत्ति. There is no प्रमाण for such a thing and  
+
+the statement that it is anirvachaneeya itself cannot be told (this itself becomes anirvachaneeya). Every object is according to the act of knowing it and everything can be
+
+known as सदाकार or असदाकार. If an object is सदसद्विलक्षण it would mean everything should become  
+
+object of every knowledge.
+
+तत्तत्कर्मोचित-देहसंस्पृष्टानां – Though by nature all Atmans are अत्यन्तसमानs, the various differences in  
+
+body etc are due to their own karmas. One gets associated with a body in accordance to one’s own karma.
+
+तैरेव देहैः बन्धनिवृत्तये – The body is serves two purposes – one can get into bondage due to the  
+
+body and one can also get rid of the bondage with the same body. So, the same body which
+
+one has got due to anaadi karma is to be used to get rid of the bondage also – तैरेव देहै:. Doing  
+
+karma with the same bodies, one can get rid of it also.
+
+That time the body which causes bondage will become the means for liberation and this is
+
+indicated by the avadhaarana ‘एव’ in तैरेव देहै:.  
+शास्त्रीयं स्ववर्णोचितं युद्धादिकम् – If one does not do karmas which are शास्त्रीय – in accordance to the  
+shastra which is the Vedas, then one will be punished by the Lord for breaking his शासन, order.  
+And the शास्त्र tells many karmas. Among them, one has to chose those which are ordained for  
+ones वर्ण (ब्राह्मण, क्षत्रिय etc) and आश्रम (गृहस्थ, सन्यासि etc) only. So Krishna is telling Arjuna that he  
+
+
+cannot leave युद्ध and others which are meant for क्षत्रिय वर्ण and follow भैक्ष्य which is meant for ब्र  
+ाह्मणs. That is not श्रेयस् for him.  
+अनभिसंहितफलं कर्म कुर्वताम् – When the karmas are done without any desire for fruits therein, it will  
+lead one to अमृतत्व.  
+अवर्जनीयतया इन्द्रियैः इन्द्रियार्थस्पर्शाः शीतोष्णादिप्रयुक्तसुखदुःखदा भवन्ति, ते तु यावच्छास्त्रीयकर्मसमाप्ति क्षन्तव्य  
+ा इति  
+– For those which are not favouring us, what should be done is told here. The word तु removes  
+
+that doubt. Bhashyakarar says those which cannot be avoided have to be tolerated. So that is what is to be done as ones duty. The objects of senses come into contact with the sense organs and due to heat, cold etc. cause happiness and grief. These have to be tolerated till the
+
+completion of any शास्त्रीयकर्म that is being done. The heat that comes due to sun or cold that  
+
+comes cannot be controlled or avoided by us and one has to tolerate them. Their nature is being explained in detail in coming slokas.
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 “The Soul residing in a body, goes through various stages in life as childhood, youth and old age. So also the soul passes on to another body (after leaving this body) and a wise person is not deluded by this routine course of events.

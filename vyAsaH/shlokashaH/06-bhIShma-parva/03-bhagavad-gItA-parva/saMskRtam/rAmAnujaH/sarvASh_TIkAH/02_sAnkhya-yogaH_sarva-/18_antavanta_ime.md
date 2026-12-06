@@ -312,6 +312,691 @@ Because it is not an object (of demonstration) (aprameya). For ātmā is to be k
 Hence, because ‘body’ is of perishable nature, and because ātmā is of eternal nature, neither of them can be just ground for regret. And therefore, with fortitude, bear the unavoidable sharp contacts of arrows &c., falling on thee, and bear it in others; and thus going to war &c., but without desire for fruit thereof, prepare thyself for reaching immortality.
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+Shloka 18:
+
+देहानां  
+देहानां तुतुतुतु विनाशित्वम्  
+विनाशित्वम्  
+विनाशित्वम् एव  
+एव  
+एव स्वभावःस्  
+वभावःस्  
+वभावः इत्याह  
+इत्याह  
+इत्याह –  
+What was told in नासत: is being explained in detail and the words स्वभाव and अवधारण एव show  
+that विनाश is for only देह which is told by the word असत्.  
+अन्तवन्त  
+अन्तवन्त इमे  
+इमे  
+इमे देहा  
+देहा  
+देहा नित्यस्योक्ता  
+नित्यस्योक्ता  
+नित्यस्योक्ता: : : : शरीरिण  
+शरीरिण  
+शरीरिण: : : : ।  
+अनाशिनोऽप्रमेयस्य  
+अनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व  
+तस्माद्युध्यस्व  
+तस्माद्युध्यस्व भारत  
+भारत  
+भारत ॥ 18 ॥  
+18 ॥  
+
+For the eternal (nityasya), indestructible (anaashinah), that which cannot be grasped by the senses (aprameyasya senses (aprameyasya), aatman (shareerinah), these bodies (dehaah) are told to be having ), aatman (shareerinah), these bodies (dehaah) are told to be having destruction (antavanta uktaah). Therefore (tasmaat), O Arjuna (bhaarata), engage in this war (yudhyasva).
+
+For the eternal, indestructible aatman, which cannot be grasped by the senses, th For the eternal, indestructible aatman, which cannot be grasped by the senses, these bodies ese bodies are told to be having destruction. Therefore, O Arjuna, engage in war.
+
+'दिह  
+दिह  
+दिह उपचये  
+उपचये  
+उपचये' (  
+
+' (' (
+
+' (धातुपाठे  
+धातुपाठे  
+धातुपाठे 1015)  
+
+1015)
+
+1015) इति  
+इति  
+इति उपचयरूपा  
+उपचयरूपा  
+उपचयरूपा इमे  
+इमे  
+इमे देहा  
+देहा  
+देहा अन्तवन्तः  
+अन्तवन्तः  
+अन्तवन्तः विनाशस्वभावाः  
+विनाशस्वभावाः  
+विनाशस्वभावाः, , , , उपचयात्मका  
+उपचयात्मका  
+उपचयात्मका हि  
+हि  
+हि घटादयः  
+घटादयः  
+अन्तवन्तो  
+अन्तवन्तो दृष्टाः  
+दृष्टाः  
+दृष्टाः । नित्यस्य  
+नित्यस्य  
+नित्यस्य शरीरिणः  
+शरीरिणः  
+शरीरिणः कर्मफलभोगार्थतया  
+कर्मफलभोगार्थतया  
+कर्मफलभोगार्थतया भूतसंघातरूपा  
+भूतसंघातरूपा  
+भूतसंघातरूपा देहाः  
+देहाः  
+देहाः 'पुण्यः  
+पुण्यः  
+पुण्यः पुण्येन  
+पुण्येन  
+पुण्येन' (  
+
+' (' (
+
+' (बृबृबृबृ॰  
+
+0
+
+0 उ॰ 4  
+
+0 4
+
+0 4।4।5)  
+
+5)
+
+इत्यादिशास्त्रैः  
+इत्यादिशास्त्रैः उक्ताः  
+उक्ताः  
+उक्ताः कर्मावसानविनाशिनः  
+कर्मावसानविनाशिनः  
+कर्मावसानविनाशिनः । आत्मा  
+आत्मा  
+आत्मा तुतुतुतु अविनाशी  
+अविनाशी  
+अविनाशी, , , , कुतः  
+कुतः  
+कुतः अप्रमेयत्वात्  
+अप्रमेयत्वात्  
+अप्रमेयत्वात् । न हि  
+हि  
+हि आत्मा  
+आत्मा  
+आत्मा प्रमेयतया  
+प्रमेयतया  
+प्रमेयतया उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते, , , ,  
+अपि  
+अपि तुतुतुतु प्रमातृतया  
+प्रमातृतया  
+प्रमातृतया । तथा  
+तथा  
+तथा च वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते - 'एतद्यो  
+एतद्यो  
+एतद्यो वेत्ति  
+वेत्ति  
+वेत्ति तंतंतंतं प्राहुः  
+प्राहुः  
+प्राहुः क्षेत्रज्ञ  
+क्षेत्रज्ञ  
+क्षेत्रज्ञ इति  
+इति  
+इति तद्विदः  
+तद्विदः  
+तद्विदः ।।।।।।।।' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 13  
+
+13
+
+13।1)  
+
+1)
+
+1) इति  
+इति  
+इति । न च  
+अनेकोपचयात्मक  
+अनेकोपचयात्मक आत्मा  
+आत्मा  
+आत्मा उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते । सर्वत्र  
+सर्वत्र  
+सर्वत्र देहे  
+देहे  
+देहे 'अहम्  
+अहम्  
+अहम् इदं  
+इदं  
+इदं जानामि  
+जानामि  
+जानामि' ' ' ' इति  
+इति  
+इति देहाद्  
+देहाद्  
+देहाद् अन्यस्य  
+अन्यस्य  
+अन्यस्य प्रमातृतया  
+प्रमातृतया  
+प्रमातृतया एकरूपेण  
+एकरूपेण  
+एकरूपेण उपलब्धेः  
+उपलब्धेः  
+उपलब्धेः ।  
+
+
+न च देहादेः  
+देहादेः  
+देहादेः इव  
+इव  
+इव प्रदेशभेदे  
+प्रदेशभेदे  
+प्रदेशभेदे प्रमातुः  
+प्रमातुः  
+प्रमातुः आकारभेद  
+आकारभेद  
+आकारभेद उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते, , , , अत  
+अत  
+अत एकरूपत्वेन  
+एकरूपत्वेन  
+एकरूपत्वेन अनुपचयात्मकत्वात्  
+अनुपचयात्मकत्वात्  
+अनुपचयात्मकत्वात् प्रमातृत्वाद्  
+प्रमातृत्वाद्  
+प्रमातृत्वाद् व्य  
+ापकत्वात्व्य  
+ापकत्वात् च  
+आत्मा  
+आत्मा नित्यः  
+नित्यः  
+नित्यः । देहः  
+देहः  
+देहः तुतुतुतु उपचयात्मकत्वात्  
+उपचयात्मकत्वात्  
+उपचयात्मकत्वात् शरीरिणः  
+शरीरिणः  
+शरीरिणः कर्मफलभोगार्थत्वाद्  
+कर्मफलभोगार्थत्वाद्  
+कर्मफलभोगार्थत्वाद् अनेकरूपत्वाद्  
+अनेकरूपत्वाद्  
+अनेकरूपत्वाद् व्य  
+ाप्यत्वात्व्य  
+ाप्यत्वात् च विनाशी  
+विनाशी  
+विनाशी । तस्माद्  
+तस्माद्  
+देहस्य  
+देहस्य विनाशस्वभावत्वाद्  
+विनाशस्वभावत्वाद्  
+विनाशस्वभावत्वाद् आत्मनो  
+आत्मनो  
+आत्मनो नित्यस्वभावत्वात्  
+नित्यस्वभावत्वात्  
+नित्यस्वभावत्वात् च उभौ  
+उभौ  
+उभौ अपि  
+अपि  
+अपि न शोकस्थानम्  
+शोकस्थानम्  
+शोकस्थानम् इति  
+इति  
+इति शस्त्रपातादिपरुषस्पर्शान्  
+शस्त्रपातादिपरुषस्पर्शान्  
+अवर्जनीयान्  
+अवर्जनीयान् स्वगतान्स्  
+वगतान्स्  
+वगतान् अन्यगतांश्च  
+अन्यगतांश्च  
+धैर्येण  
+धैर्येण  
+धैर्येण सो᭚वा  
+सो᭚वा  
+सो᭚वा अमृतत्वप्राप्त  
+अमृतत्वप्राप्त  
+अमृतत्वप्राप्तयेयेयेये अनभिसंहितफलं  
+अनभिसंहितफलं  
+अनभिसंहितफलं युद्धाख्यं  
+युद्धाख्यं  
+युद्धाख्यं कर्म  
+कर्म  
+कर्म आरभस्व  
+आरभस्व  
+आरभस्व ।  
+'दिह  
+दिह  
+दिह उपचये  
+उपचये  
+उपचये' (  
+
+' (' (
+
+' (धातुपाठे  
+धातुपाठे  
+धातुपाठे 1015)  
+
+1015)
+
+1015) इति  
+इति  
+इति उपचयरूपा  
+उपचयरूपा  
+उपचयरूपा इमे  
+इमे  
+इमे देहा  
+देहा  
+देहा अन्तवन्तः  
+अन्तवन्तः  
+अन्तवन्तः – The हेतु reason for telling अन्तवन्त: is in  
+the word देह itself which is the धर्मिप्रतिपादक and is derived as दिह उपचये. What ever is उपचयरूप is  
+सावयव is indicated. The word देह is by रूढि (रूढ्यर्थ) धर्मिप्रतिपादक and by योग (यौगिकार्थ) it is  
+हेतुप्रतिपादक. So whatever is उपचयरूप is अन्तवन्त is told in bhashya.  
+विनाशस्वभावाः  
+विनाशस्वभावाः – The meaning of प्रकृति and प्रत्यय of the word अन्तवन्त: is given here. Here the word  
+अन्त is not giving the meaning of निर्णय as in निरूपण or परिमाण as in देश (indicating conclusion or  
+end of a region etc) etc. The प्रत्यय मतुप् gives the meaning of नित्ययोग here. This meaning is only  
+
+proper is shown in the example,
+
+उपचयात्मका  
+उपचयात्मका हि  
+हि  
+हि घटादयः  
+घटादयः  
+घटादयः अन्तवन्तो  
+अन्तवन्तो  
+अन्तवन्तो दृष्टाः  
+दृष्टाः  
+दृष्टाः – The meaning of the word अन्तवन्त: is विनाशस्वभाव is shown  
+with the example of pot and others which are of the nature of increasing etc उपचयात्मक and they  
+
+are of the nature of getting destroyed sometime or the other and are not eternal.
+
+नित्यस्य  
+नित्यस्य शरीरिणः  
+शरीरिणः  
+शरीरिणः कर्मफलभोगार्थतया  
+कर्मफलभोगार्थतया  
+कर्मफलभोगार्थतया भूतसंघातरूपा  
+भूतसंघातरूपा  
+भूतसंघातरूपा देहाः  
+देहाः  
+देहाः 'पुण्यः  
+पुण्यः  
+पुण्यः पुण्येन  
+पुण्येन  
+पुण्येन' (  
+
+' (' (
+
+' (बृबृबृबृ॰  
+
+0
+
+0 उ॰ 4  
+
+0 4
+
+0 4।4।5)  
+
+5)
+
+5) इत्यादिशास्त्रैः  
+इत्यादिशास्त्रैः  
+इत्यादिशास्त्रैः उक्ताः  
+उक्ताः  
+कर्मावसानविनाशिनः  
+कर्मावसानविनाशिनः – The शरीरि or आत्मा who is nitya. Here is the words नित्य and शरीरि show श्रुति  
+and अर्थापत्ति प्रमाणs. (shruti and sutra pramanas – नित्यो नित्यानां चेतनश्चे  
+तनानां.. अजो नोत्य: शाश्वत:…  
+नात्मा श्रुते: नित्यत्वाच्च ताभ्य:..) अर्थापत्ति is a pramaana accepted in advaita darshana as an  
+independent pramaana. We include it in the three namely प्रत्यक्ष, अनुमान and शब्द itself. Here the  
+shruti नित्यो नित्यानाम् etc show atman is nitya and since it is just now established that देह is अनित्य,  
+देहि or शरीरि is nitya is understood and established by that itself (like देवदत्त: पीन: दिवा न भुङ्क्ते – it  
+is understood that devadatta eats in the night). When we say शरीरि is nitya, shariri is addressing  
+
+atman with a sharira. When we say shariri is nitya, who of these two is nitya ? Since sharira is
+
+anitya, atman has to be nitya. This is the अर्थापत्ति प्रमाण. Even then we may get a doubt about  
+
+how did the atman get connected with the sharira ? So how is it known from these words? This
+
+is explained in कर्मफल.. etc The सम्बन्ध which is known from षष्ठी विभक्ति of शरीरिण: is with कर्म and  
+that is the हेतु.  
+
+
+Here by the word इमे in इमे देहा: – all things seen in front are addressed and this excludes ईश्वर  
+who has a body and His body is not due to कर्म as HE is अकर्मवश्य.  
+भूतसंघातरूपा – The sankhya kaarika says सङ्घातपरार्थत्वात् – the भूतसङ्घात also shows it is anitya.  
+The निर्वचन of the word शरीर which is विशरणस्वभाव is shown by कर्मावसानविनाशिन: in bhashya.  
+Some darshanas say उत्पत्ति and विनाश for देह. Some say it is only due to कर्म. In all these cases,  
+when the karma ends, देह will also get नाश. That the deha comes due to karma is shown by  
+shruti pramana (Bruhadaranyaka shaariraka brahmana) – ‘साधुकारी साधुर्भवति पापकारी पापो भवति  
+पुण्य: पुण्येन कर्मणा भवति पाप: पापेन’ etc as taught by Yajnyavalkya to Janaka.  
+Like this, इमे, देहा:, शरीरिण: - these three words indicate भूतसङ्घातरूपत्व, सावयवत्व, कर्मफलभोगार्थत्व –  
+and all these are reasons for knowing that शरीर is anitya.  
+आत्मा  
+आत्मा तुतुतुतु अविनाशी  
+अविनाशी  
+अविनाशी, , , , कुतः  
+कुतः  
+कुतः अप्रमेयत्वात्  
+अप्रमेयत्वात्  
+अप्रमेयत्वात् - Now, the nityatva of atman is explained by अनाशिन: and  
+अप्रमेयस्य in the mula sloka – first one is साध्य and second is हेतु for the same. Here the words  
+नित्यस्य, अनाशिन: are not having पुनरुक्ति. This is to show that what is नित्य is नाश-अनर्ह and hence to  
+make that point clear the word अनाशिन: is told.  
+Heree a doubt may arise – in our siddhanta, atman is also प्रमाविषय and hence how can he be  
+addresses as अप्रमेय? That is answerd as,  
+न हि  
+हि  
+हि आत्मा  
+आत्मा  
+आत्मा प्रमेयतया  
+प्रमेयतया  
+प्रमेयतया उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते, , , , अपि  
+अपि  
+अपि तुतुतुतु प्रमातृतया  
+प्रमातृतया  
+प्रमातृतया – The negation here नञ् is in the sense of पर्युदास –  
+that is it indicates things other than प्रमेयत्व here. प्रसज्य-प्रतिषेध and पर्युदास – one negates directly  
+
+and ther other means everything other than what is indicated. Eg. One is negation and the other
+
+is inclusion of the other group. It is like अन्यत्र अधर्मात् in where अधर्म is धर्मेतरत् – धर्म is उपाय and  
+what is other than धर्म is उपेय. (like अनचि च – the word अनचि says that it is present in what is not  
+अच्. And is not for negation of अच् but inclusion of those other than अच्.)  
+To eliminate शरीर and other things which are only प्रमेयस्वभाव (those which can only known by  
+someone else) and establish प्रमातृत्व (one who can has knowership ज्ञातृत्व) – that the शरीर does  
+not have the capacity to know anything and so it is only of the nature of प्रमेयस्वभाव – It does not  
+
+
+have ज्ञातृत्व as the देहाs are inert – अचेतन. Whereas the Atman is प्रमाता one who knows other  
+things – he is not प्रमेय but प्रमाता – so addressed here as अप्रमेय: – न प्रमेय: अपितु प्रमाता.  
+This is how the diferentiation is told between क्षेत्र and क्षेत्रज्ञ is told -  
+तथा  
+तथा च वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते - 'एतद्यो  
+एतद्यो  
+एतद्यो वेत्ति  
+वेत्ति  
+वेत्ति तंतंतंतं प्राहुः  
+प्राहुः  
+प्राहुः क्षेत्रज्ञ  
+क्षेत्रज्ञ  
+क्षेत्रज्ञ इति  
+इति  
+इति तद्विदः  
+तद्विदः  
+तद्विदः ।।।।।।।।' (  
+
+' (' (
+
+' (गीता  
+गीता  
+गीता 13  
+
+13
+
+13।1)  
+
+1)
+
+1) इति  
+इति  
+इति – आत्मा is भोक्ता. शरीर is भोग्य and  
+atman is भोक्ता is shown here. प्रमेयत्व is here concluded as भोग्यत्व and प्रमातृत्व is भोक्तृत्व.  
+न च अनेकोपचयात्मक  
+अनेकोपचयात्मक  
+अनेकोपचयात्मक आत्मा  
+आत्मा  
+आत्मा उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते – This is to show that there exists योग्यानुपलब्धि for सावयवत्व.  
+योग्यानुपलब्धि is also a pramana – no one has seen an atma which has growth etc. like a body  
+
+even though there are instruments such as mind or light etc and hence it has to be accepted that an atman which has growth etc is not valid.
+
+सर्वत्र  
+सर्वत्र देहे  
+देहे  
+देहे 'अहम्  
+अहम्  
+अहम् इदं  
+इदं  
+इदं जानामि  
+जानामि  
+जानामि' ' ' ' इति  
+इति  
+इति देहाद्  
+देहाद्  
+देहाद् अन्यस्य  
+अन्यस्य  
+अन्यस्य प्रमातृतया  
+प्रमातृतया  
+प्रमातृतया एकरूपेण  
+एकरूपेण  
+एकरूपेण उपलब्धेः  
+उपलब्धेः  
+उपलब्धेः – Here सर्वत्र is to be taken as  
+covering entirety of deha. At each and every point of the देह there is this awareness of ‘I know  
+this’ by which we can conclude that प्रमातृ who is atman and different from देह is known as one in  
+the same way – एकरूप उपलब्धि. Though we say that my head-ache is fully relieved but I have  
+pain in the leg etc. such व्य  
+वहारs of सुख, दु:ख in specific parts of body, the atman is निरवयवि only  
+because everywhere in the body it is known as ‘I know this’ अहम् इदं जानामि only.  
+OR, सर्वत्र देहे may also mean that in the multitude of varieties of bodies such as देव, मनुष्य etc.  
+nowhere in any body the सावयवत्व of atman is experienced or known.  
+The word अहम् in एकवचन (singular usage) in any body shows the एकत्व of the atman. By this, the  
+fact that देह, इन्द्रिय, मन:, प्राण, धीभ्योऽअन्यो is also established.  
+The word इदम् shows that देह is just like गृह, क्षेत्र etc – house, land etc. The usage of स्थूलोऽहम् etc  
+are with an idea of अपृथक्सिद्ध for one who is knowledgeable, and due to भ्रान्ति for one who does  
+not have the knowledge and so there is no दोष.  
+प्रमातृतया – while knowing something atman is always known as प्रमातृ only. When not knowing  
+anything also, न किञ्चिदहम् अज्ञासिषम् shows that he is known as प्रमातृ only. While knowing himself  
+also, ‘अहं मां जानामि’ – shows that he is known as प्रमातृ clearly.  
+
+
+Atman cannot be known directly but for his existence and is known as एकत्व, अनुकूलत्व and  
+प्रत्यक्त्व. Other aspects such as अणुत्व, शेषत्व, ज्ञानस्वरूपत्व, कर्मवश्यत्व etc are to be known only from  
+शास्त्र.  
+न च अनेकोपचयात्मक  
+अनेकोपचयात्मक  
+अनेकोपचयात्मक आत्मा  
+आत्मा  
+आत्मा उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते । सर्वत्र  
+सर्वत्र  
+सर्वत्र देहे  
+देहे  
+देहे 'अहम्  
+अहम्  
+अहम् इदं  
+इदं  
+इदं जानामि  
+जानामि  
+जानामि' ' ' ' इति  
+इति  
+इति देहाद्  
+देहाद्  
+देहाद् अन्यस्य  
+अन्यस्य  
+अन्यस्य प्रमातृतया  
+प्रमातृतया  
+प्रमातृतया एकरूपेण  
+एकरूपेण  
+उपलब्धेः  
+उपलब्धेः ।  
+न च देहादेः  
+देहादेः  
+देहादेः इव  
+इव  
+इव प्रदेशभेदे  
+प्रदेशभेदे  
+प्रदेशभेदे प्रमातुः  
+प्रमातुः  
+प्रमातुः आकारभेद  
+आकारभेद  
+आकारभेद उपलभ्यते  
+उपलभ्यते  
+उपलभ्यते – The same thing is being told in a different way. In  
+the देहs which are made of पञ्चभूतs, the difference related to respective भूतs such as पृथिवि, अप्  
+etc is seen in skin, blood, muscle etc. and this is not seen in the प्रमातृ who is atma. It is also told  
+in shruti as ‘कृत्स्न: प्रज्ञानघन एव (बृ. 6-5-13) etc.  
+OR आकारभेद may also mean पाणि, पाद and such positional differences.  
+अत  
+अत एकरूपत्वेन  
+एकरूपत्वेन  
+एकरूपत्वेन अनुपचयात्मकत्वात्  
+अनुपचयात्मकत्वात्  
+अनुपचयात्मकत्वात् प्रमातृत्वाद्  
+प्रमातृत्वाद्  
+प्रमातृत्वाद् व्य  
+ापकत्वात्व्य  
+ापकत्वात् च आत्मा  
+आत्मा  
+आत्मा नित्यः  
+नित्यः  
+नित्यः । देहः  
+देहः  
+देहः तुतुतुतु उपचयात्मकत्वात्  
+उपचयात्मकत्वात्  
+उपचयात्मकत्वात् शरीरिणः  
+शरीरिणः  
+कर्मफलभोगार्थत्वाद्  
+कर्मफलभोगार्थत्वाद् अनेकरूपत्वाद्  
+अनेकरूपत्वाद्  
+अनेकरूपत्वाद् व्य  
+ाप्यत्वात्व्य  
+ाप्यत्वात् च विनाशी  
+विनाशी  
+विनाशी - Thus Bhashyakarar summarises for easy  
+understanding the four reasons (हेतुs) for establishing नित्यत्व of आत्म and विनाशित्व of देह as told in  
+the two slokas अविनाशि तु तद्विद्धि and अन्तवन्त इमे देहा:.  
+अत एकरूपत्वेन – Means it is not due to the सङ्घात of पञ्चभूतs (combination of the elements).  
+अनुपचयात्मकत्वात् - Because it is निरवयव.  
+देह is उपचयात्मक being अनेकरूप, शरीरि’s कर्मफलभोगार्थ, व्य  
+ाप्य  
+आत्मा is अनुपचयात्मक being एकरूप, प्रमातृ, व्य  
+ापक  
+Now Deshika puts several objections to all the above group of हेतुs (reasons) and answers them  
+properly too. He lists eight प्रयोजनs for establishing these facts about देह and आत्म as done in  
+
+these slokas:
+
+1. The anumanas that establish नित्यत्व of आत्मा are possible with व्य  
+तिरेकव्य  
+ाप्तिप्रदर्शन as in ‘यत्  
+शस्त्राधीनविनाशं तत् सावयवं यथा शरीरम्’.  
+
+
+2. From that only the विरुद्ध-धर्मs of देह and आत्मा are shown and thereby the भेद between  
+
+deha and atma is established
+
+3. The power of रसायन etc with which the effects of शस्त्र and others can be eliminated and  
+so whether it is possible to attain नित्यत्व – removing such a doubt is the third use. The  
+
+answer is NO.
+
+4. Establishing the नाश and the causes of नाश of the देहs helps one to get वैराग्य in ones own  
+
+body.
+
+5. Other bodies are also anitya just as ones body. So Arjuna kills someone and gets a feeling that only because of him the other person got killed, it is not true because whether Arjuna kills him or not, the other person’s deha is anitya and has to get destroyed for some reason or other. So the destruction and its cause are not Arjuna
+
+alone who is causing it but by nature bodies are non-eternal and hence स्वतन्त्रकर्तृत्वाभिमान  
+
+is removed.
+
+6. When there is reason for destruction, deha will definitely get destroyed. By knowing this, one can also know that if one does karmas without desire for fruits, the cause of the bodies which is karma will end and the connection with the body can be destroyed for ever.
+
+(Prarabdha karma – abhyupagata, anabhyupagata
+
+Deha is कर्मावसानविनाशि – an Atman gets a body to enjoy fruits of certain karmas and  
+
+once those are finished, that body goes. Then some other karma may come into force and he may get another body according to that karma. When all the karmas get totally destroyed he gets rid of connection with deha forever and that is moksha or liberation.)
+
+7. Not getting grief knowing that by nature deha is नश्वर is the seventh prayojana.  
+
+8. One has to engage in means which will liberate one from samsara is the eighth use. Similarly many other uses can be thought of.
+
+
+तस्माद्  
+तस्माद् देहस्य  
+देहस्य  
+देहस्य विनाशस्वभावत्वाद्  
+विनाशस्वभावत्वाद्  
+विनाशस्वभावत्वाद् आत्मनो  
+आत्मनो  
+आत्मनो नित्यस्वभावत्वात्  
+नित्यस्वभावत्वात्  
+नित्यस्वभावत्वात् च उभौ  
+उभौ  
+उभौ अपि  
+अपि  
+अपि न शोकस्थानम्  
+शोकस्थानम्  
+शोकस्थानम् इति  
+इति  
+इति – This part of the  
+bhashya explains the meaning of the mula ‘तस्मात्’ in ‘तस्मात् युद्ध्यस्व भरत’.  
+शस्त्रपातादिपरुषस्पर्शान्  
+शस्त्रपातादिपरुषस्पर्शान् अवर्जनीयान्  
+अवर्जनीयान्  
+अवर्जनीयान् स्वगतान्स्  
+वगतान्स्  
+वगतान् अन्यगतांश्च  
+अन्यगतांश्च  
+धैर्येण  
+धैर्येण  
+धैर्येण सो᭚वा  
+सो᭚वा  
+सो᭚वा – What was taught in मात्रास्पर्शास्तु and  
+यं हि न व्य  
+थयन्त्येते - these two slokas that one has to tolerate the dualities such as शीत-उष्ण etc to  
+get अमृतत्वरूपफल is told here. Just because it is शास्त्रीय, स्वगत दु:ख is also to be tolerated or  
+endured. स्वगत दु:ख is दु:ख that is part of the karma which being done such as यज्ञ, युद्ध etc. This  
+also includes यज्ञपशु, शत्रुs etc.  
+अमृतत्वप्राप्तये  
+अमृतत्वप्राप्तये – To show that this युद्ध is not to be waged for undesired lowly fruits of the nature of  
+kingdom, its enjoyments etc., the fruit that was told in the beginning of this प्रकरण is again told  
+here as अमृतत्वप्राप्तये.  
+अनभिसंहितफलं  
+अनभिसंहितफलं युद्धाख्यं  
+युद्धाख्यं  
+युद्धाख्यं कर्म  
+कर्म  
+कर्म आरभस्व  
+आरभस्व  
+आरभस्व – The meaning of the word युद्ध्यस्व is given as युद्धाख्यं कर्म आरभस्व  
+
+without desire for fuits thereof.
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 “O Bhaaratha! (Arjuna, the descendent of Bharatha VamSa) These temporary bodies of the embodied Souls are going to have an end (death). But the Soul itself is eternal, cannot be destroyed and beyond any comprehension. Therefore, get up and fight.

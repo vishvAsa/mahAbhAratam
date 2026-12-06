@@ -258,6 +258,400 @@ Daivī-Sampat = Virtues or accomplishments that would belong to such as the Deva
 Abhijātaḥ = He who is born conformable to this Divine character, or in harmony with the Divine, or who is born to walk the Divine Path indicated.
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+तेजः  
+तेजः क्षमा  
+क्षमा  
+क्षमा धृतिः  
+धृतिः  
+धृतिः शौचमद्रोहो  
+शौचमद्रोहो  
+शौचमद्रोहो नातिमानिता  
+नातिमानिता  
+नातिमानिता ।  
+भवन्ति  
+भवन्ति सम्पदं  
+सम्पदं  
+सम्पदं दैवीमभिजा  
+दैवीमभिजा  
+दैवीमभिजातस्य  
+तस्य  
+तस्य भारत  
+भारत  
+भारत ।।।।।।।। 3 ॥  
+3 ॥  
+तेजः  
+तेजः - दुर्जनैः  
+दुर्जनैः  
+दुर्जनैः अनभिभवनीयत्वम्  
+अनभिभवनीयत्वम्  
+अनभिभवनीयत्वम् । क्षमा  
+क्षमा  
+क्षमा - परनिमित्तपीडानुभवे  
+परनिमित्तपीडानुभवे  
+परनिमित्तपीडानुभवे अपि  
+अपि  
+अपि परेषु  
+परेषु  
+परेषु तंतंतंतं प्रति  
+प्रति  
+प्रति चित्तविकाररहितता  
+चित्तविकाररहितता  
+चित्तविकाररहितता । धृतिः  
+धृतिः  
+धृतिः - महत्याम्  
+महत्याम्  
+अपि  
+अपि आपदि  
+आपदि  
+आपदि कृत्यकर्तव्य  
+तावधारणम्  
+कृत्यकर्तव्य  
+तावधारणम् । शौचं  
+शौचं  
+शौचं - बाह्य  
+ान्तःकरणानां  
+बाह्य  
+ान्तःकरणानां कृत्ययोग्यता  
+कृत्ययोग्यता  
+कृत्ययोग्यता शास्त्रीया  
+शास्त्रीया  
+शास्त्रीया । अद्रोहः  
+अद्रोहः  
+अद्रोहः - परेषु  
+परेषु  
+परेषु अनुपरोधः  
+अनुपरोधः  
+अनुपरोधः; ; ; ; परेषु  
+परेषु  
+परेषु स्  
+वच्छस्  
+वच्छन्दवृत्तिनिरोधरहितत्वम्  
+न्दवृत्तिनिरोधरहितत्वम्  
+न्दवृत्तिनिरोधरहितत्वम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । नातिमानिता  
+नातिमानिता  
+नातिमानिता - अस्थाने  
+अस्थाने  
+अस्थाने गर्वः  
+गर्वः  
+गर्वः अतिमानित्वम्  
+अतिमानित्वम्  
+अतिमानित्वम्, , , , तद्रहितता  
+तद्रहितता  
+तद्रहितता । एते  
+एते  
+एते गुणा  
+गुणा  
+गुणा दैवीं  
+दैवीं  
+दैवीं संपदम्  
+संपदम्  
+अभिजातस्य  
+अभिजातस्य भवन्ति  
+भवन्ति  
+भवन्ति । देवसम्बन्धिनी  
+देवसम्बन्धिनी  
+देवसम्बन्धिनी संपत्  
+संपत्  
+संपत् दैवी  
+दैवी  
+दैवी; ; ; ; देवा  
+देवा  
+देवा भगवदाज्ञानुवृत्तिशीलाः  
+भगवदाज्ञानुवृत्तिशीलाः  
+भगवदाज्ञानुवृत्तिशीलाः, , , , तेषां  
+तेषां  
+तेषां संपत्  
+संपत्  
+संपत् । सा  
+सा  
+सा च भगवदाज्ञानुवृत्तिः  
+भगवदाज्ञानुवृत्तिः  
+भगवदाज्ञानुवृत्तिः एव  
+एव  
+एव, , , ,  
+ताम्  
+ताम् अभिजातस्य  
+अभिजातस्य  
+अभिजातस्य - ताम्  
+ताम्  
+ताम् अभिमुखीकृ  
+अभिमुखीकृ  
+अभिमुखीकृत्य  
+त्य  
+त्य जातस्य  
+जातस्य  
+जातस्य, तां  
+तां  
+तां निर्वर्तयितुं  
+निर्वर्तयितुं  
+निर्वर्तयितुं जातस्य  
+जातस्य  
+जातस्य भवन्ति  
+भवन्ति  
+भवन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+तेजः  
+तेजः - दुर्जनैः  
+दुर्जनैः  
+दुर्जनैः अनभिभवनीयत्वम्  
+अनभिभवनीयत्वम्  
+अनभिभवनीयत्वम् – not getting overpowered by even bad people.  
+
+not getting overpowered by even bad people.
+
+क्षमा  
+क्षमा - परनिमित्तपीडानुभवे  
+परनिमित्तपीडानुभवे  
+परनिमित्तपीडानुभवे अपि  
+अपि  
+अपि परेषु  
+परेषु  
+परेषु तंतंतंतं प्रति  
+प्रति  
+प्रति चित्तविकाररहितता  
+चित्तविकाररहितता  
+चित्तविकाररहितता – Not having ill feeling even towards those  
+
+Not having ill feeling even towards those who have made u who have made us suffer.
+
+s suffer.
+
+धृतिः  
+धृतिः - महत्याम्  
+महत्याम्  
+महत्याम् अपि  
+अपि  
+अपि आपदि  
+आपदि  
+आपदि कृत्यकर्तव्य  
+तावधारणम्  
+कृत्यकर्तव्य  
+तावधारणम् – Being very sure of what ought to be done even  
+
+Being very sure of what ought to be done even when faced with great calamity.
+
+Vibhishana asks for a boon
+
+Vibhishana asks for a boon – महदापद्गतस्यापि  
+महदापद्गतस्यापि  
+महदापद्गतस्यापि धर्मे  
+धर्मे  
+धर्मे मम  
+मम  
+मम मतिर्भवेत्  
+मतिर्भवेत्  
+मतिर्भवेत् – like that.  
+
+like that.
+
+शौचं  
+शौचं - बा  
+ान्तःकरणानां  
+बाह्य  
+ान्तःकरणानां कृत्ययोग्यता  
+कृत्ययोग्यता  
+कृत्ययोग्यता शा  
+शा  
+शास्त्रीया  
+स्त्रीया  
+स्त्रीया – Acquiring purity of internal and external senses as  
+
+Acquiring purity of internal and external senses as prescribed for performance of shastriya karmas.
+
+अपवित्र  
+अपवित्र: : : : पवित्रो  
+पवित्रो  
+पवित्रो वा  
+वा  
+वा सर्वावस्थाङ्गतोऽपि  
+सर्वावस्थाङ्गतोऽपि  
+सर्वावस्थाङ्गतोऽपि वा  
+वा  
+वा । य: : : : स्मरेत्स्  
+मरेत्स्  
+मरेत् पुण्डरीकाक्षं  
+पुण्डरीकाक्षं  
+पुण्डरीकाक्षं स भाह्य  
+ाभ्यन्तर  
+भाह्य  
+ाभ्यन्तर: : : : शुचि  
+शुचि  
+शुचि: : : : । - this is shaastriya  
+
+this is shaastriya mantra snaana.
+
+
+अद्रोहः  
+अद्रोहः - परेषु  
+परेषु  
+परेषु अनुपरोधः  
+अनुपरोधः  
+अनुपरोधः; ; ; ; परेषु  
+परेषु  
+परेषु स्वच्छन्दवृत्तिनिरोधरहितत्वम्स्  
+वच्छन्दवृत्तिनिरोधरहितत्वम्स्  
+वच्छन्दवृत्तिनिरोधरहितत्वम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Not obstructing others. Not interfering  
+
+Not obstructing others. Not interfering and causing obstruction to others as per one’s own free will.
+
+नातिमानिता  
+नातिमानिता - अस्थाने  
+अस्थाने  
+अस्थाने गर्वः  
+गर्वः  
+गर्वः अतिमानित्वम्  
+अतिमानित्वम्  
+अतिमानित्वम्, , , , तद्रहितता  
+तद्रहितता  
+तद्रहितता – Having pride with respect to wrong aspects  
+
+Having pride with respect to wrong aspects Having pride with respect to wrong aspects is or is or misplaced pride is
+
+misplaced pride is अतिमानित्व  
+अतिमानित्व  
+अतिमानित्व. Not having that is  
+
+. Not having that is
+
+. Not having that is नातिमानिता  
+नातिमानिता  
+नातिमानिता.  
+एते  
+एते गुणा  
+गुणा  
+गुणा दैवीं  
+दैवीं  
+दैवीं संपदम्  
+संपदम्  
+संपदम् अभिजातस्य  
+अभिजातस्य  
+अभिजातस्य भवन्ति  
+भवन्ति  
+भवन्ति – These qualities are found in those who are born with daivee  
+
+These qualities are found in those who are born with daivee sampat.
+
+देवसम्बन्धिनी  
+देवसम्बन्धिनी संपत्  
+संपत्  
+संपत् दैवी  
+दैवी  
+दैवी; ; ; ; देवा  
+देवा  
+देवा भगवदाज्ञानुवृत्तिशीलाः  
+भगवदाज्ञानुवृत्तिशीलाः  
+भगवदाज्ञानुवृत्तिशीलाः, , , , तेषां  
+तेषां  
+तेषां संपत्  
+संपत्  
+संपत् – daivee sam  
+
+daivee sam daivee sampat is that which is related to pat is that which is related to deva. And devas are those who act in accordance to the commandments of Bhagavan. Their wealth or sampat is daivee sampath wealth or sampat is daivee sampath – that is they are endowed with all these divine qualities. that is they are endowed with all these divine qualities.
+
+सा  
+सा च भगवदाज्ञानुवृत्तिः  
+भगवदाज्ञानुवृत्तिः  
+भगवदाज्ञानुवृत्तिः एव  
+एव  
+एव, , , , ताम्  
+ताम्  
+ताम् अभिजातस्य  
+अभिजातस्य  
+अभिजातस्य - ताम्  
+ताम्  
+ताम् अभिमुखीकृत्य  
+अभिमुखीकृत्य  
+अभिमुखीकृत्य जातस्य  
+जातस्य  
+जातस्य, तां  
+तां  
+तां निर्वर्तयितुं  
+निर्वर्तयितुं  
+निर्वर्तयितुं जातस्य  
+जातस्य  
+जातस्य भवन्ति  
+भवन्ति  
+भवन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः –  
+
+And that is performing acts inline with Bhagavan’s commands. One who is born having a favourable disposition towards it and that means one who is born seeking to attain those.
+
+शास्त्रवि  
+शास्त्रविहितबुद्धय  
+हितबुद्धय  
+हितबुद्धय: : : : देवा  
+देवा  
+देवा:,  
+
+:,
+
+:, स्वभावस्  
+वभावस्  
+वभाव-विहित  
+विहित  
+विहित बुद्धय  
+बुद्धय  
+बुद्धय: : : : असुरा  
+असुरा  
+असुरा:  
+क्षमा - If one has स्वरूपनिष्ठा this can be practiced. If some one is torturing, we should think it is  
+
+due to our karma only or bhagavat sankalpa, and we should be grateful to them that they are
+
+showing our defect so that we can correct them and so on.This is different from अक्रोध: told  
+
+earlier. We may get angry towards those who do not do wrong to us. Kshama is not having illfeeling towards even those who have injured us.
+
+धृतिः - महत्याम् अपि आपदि कृत्यकर्तव्य  
+तावधारणम् – There is सात्विक धृति which is going to be told as  
+धृत्या यया धारयते मन: प्राणेन्द्रियक्रिया: । योगेनाव्य  
+भिचारिण्या धृति: सा पार्थ सात्विकी (18-33). Here  
+योगेनाव्य  
+भिचारिण्या means worshipping Bhagavan as means of attaining liberation and without  
+
+desiring any other benefit.
+
+शौचं - बाह्य  
+ान्तःकरणानां कृत्ययोग्यता शास्त्रीया – The word शास्त्रीया in bhashya is very significant.  
+
+External senses becoming capable of doing their work can also mean the normal functioning of senses when they are in good condition. That is not meant here as it is the cleanliness needed to make the senses eligible to perform duties ordained in shastra.
+
+अद्रोहः - परेषु अनुपरोधः; परेषु स्वच्छन्दवृत्तिनिरोधरहितत्वम् इत्यर्थः – Here also the word परेषु in bhashya is  
+
+significant. The weak ones are controlled by strong ones and as per their will they direct the
+
+weak ones or stop them from doing certain things etc. Not doing that is told as अद्रोह here.  
+
+Controlling one’s own activities is needed for yoga and that is said to be tapas and hence
+
+bhashya explaines it as परेषु स्वच्छन्दवृत्तिनिरोधरहितत्वम्.  
+नातिमानिता – Pride that is misplaced is only barred here. Feeling proud about being born in a  
+noble clan and wanting to live upto the standards set etc. is सात्विकाभिमान and is not addressed  
+here and hence bhashya is अस्थाने गर्व:.  
+देवसम्बन्धिनी संपत् दैवी; देवा भगवदाज्ञानुवृत्तिशीलाः, तेषां संपत् – दैवी सम्पत् may appear to give the  
+
+meaning the wealth of gods. In order to make it clear that is not what is meant here, bhashya is
+
+देव सम्बन्धिनी. As said सत्त्वं देवगुणं विद्यात् इतरौ आसुरगुणौ (भा. मो. 218-22) and सत्त्वात् सञ्जायते ज्ञानम् (14-  
+18) etc. Bhagavan said earlier माहात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिता: । भजन्ति अनन्यमनसो ज्ञात्वा  
+भूतादिमव्य  
+यम् (9-13). In Vishnu Dharma purana, विष्णुभक्तिपरो देव: (वि.ध. 109-84).  
+सा च भगवदाज्ञानुवृत्तिः एव, ताम् अभिजातस्य - ताम् अभिमुखीकृत्य जातस्य, तां निर्वर्तयितुं जातस्य भवन्ति इत्यर्थः –  
+Here ताम् अभिजातस्य - ताम् अभिमुखीकृत्य जातस्य – means one who is born having done deeds which  
+would bestow a nature associated with divine. That such nature comes by birth is told as जायमानं  
+हि पुरुषं यं पश्येन्मधुसूदन: । सात्विक: स तु विज्ञेय: स वै मोक्षार्थचिन्तक: । (भा. 349-83).  
+
+What are all to be inculcated was told and now what is to be given up is told.
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 “O Bhaaratha! (Arjuna, born in the Bharatha-VamSa) Splendour, forgiveness, determination (to follow the Dharma even in extremely adverse conditions), purity (of thought, speech and actions), free-from-hatred, no Over-Self-pride, these qualities belong to the persons born with a Divine nature (Dhaivii-Sampaththi).
