@@ -33,63 +33,6 @@ title = "01 मदनुग्रहाय परमम्"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-एवं भक्ति-योग-निष्पत्तये तद्-विवृद्धये च सकलेतर-विलक्षणेन स्वाभाविकेन भगवद्-असाधारणेन कल्याण-गुण-गणेन सह भगवतः सर्वात्मत्वं,  
-तत एव तद्-व्यतिरिक्तस्य कृत्स्नस्य चिद्-अचिद्-आत्मकस्य वस्तु-जातस्य तच्-छरीरतया तद्-आयत्त-स्वरूप-स्थिति-प्रवृत्तित्वं चोक्तम्।  
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-विश्वरूपाध्यायम् अवतारयितुं विभूत्यध्यायार्थं सङ्गृह्याह -- **एवम्** इति।  
-**भक्ति-योग-निष्पत्तये तद्-विवृद्धये चे**ति प्रयोजन-कथनेनानन्तरम् अर्जुनस्य दिदृक्षा भक्ति-विवृद्ध्य्-अधीनेति सूचितम्।  
-**सकलेतर-विलक्षणेने**ति सकलेतर-वैलक्षण्य-रूपेणेत्य् अर्थः, यद् वा सकलेतर-स्वभाव-विलक्षणेनेत्य् अर्थः।  
-एतेनानवधिकातिशयत्वम् उक्तं भवति।  
-"अनन्य-साधारणं स्वाभाविकम् अनवधिकातिशयम्" इति पूर्वोक्तस्यात्र प्रातिलोम्येन प्रत्यभिज्ञानात्,  
-**सकलेतर-विलक्षणेन भगवद्-असाधारणेने**त्य् अनयोर् यथेष्टं हेतु-साध्य-भावेनान्वयात्, समाधिक-राहित्य-तात्पर्याच् च नानर्थक्यम्।
-</details>
-</details>
-
-तम् एतं भगवद्-असाधारणं स्वभावं कृत्स्नस्य तद्-आयत्त-स्वरूप-स्थिति-प्रवृत्तितां च भगवत्-सकाशाद् उपश्रुत्य,  
-एवम् एवेति नित्यश् च तथा-भूतं भगवन्तं साक्षात्कर्तु-कामो ऽर्जुन उवाच।  
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-श्रुतार्थ-निश्चयाधीन-भक्ति-विवृद्धि-फल-भूत-दिदृक्षा-मूलम् उत्तराध्यायोपोद्धात-रूपम् अर्जुन-वाक्यम् अवतारयति -- **तम् एतम्** इति।  
-**तं** सर्वातिशायिनम्; **एतम्** उक्त-प्रकारम्।  
-**भगवत्-सकाशाद्** इत्यनेन निश्चय-हेतु-भूतम् आप्तत्वं सूचितं,  
-न ह्य् आचार्यान्तर-सकाशाद् उपश्रवणे दिदृक्षायां सत्याम् अपि दर्शन-प्रार्थनं घटत इति च भावः।  
-"एवम् एतत्" इत्यादि-श्लोकार्थाभिप्रायेणाह -- **एवम् एवेति निश्चित्ये**ति।
-</details>
-</details>
-
-तथैव भगवत्-प्रसादाद् अनन्तरं द्रक्ष्यति।  
-
-> "सर्वाश्चर्य-मयं देवम् अनन्तं विश्वतो-मुखम् …  
-> तत्रैकस्थं जगत् कृत्स्नं प्रविभक्तम् अनेकधाः" \[गीता 11।11, 13\]  
-
-इति हि वक्ष्यते।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-ननु "एवम् एतद् यथात्थ" इति पूर्वोक्तम् अभ्युपगम्य "द्रष्टुम् इच्छामि ते रूपम् ऐश्वरम्" \[11।3\] इत्य् अर्थान्तरस्य रूप-विशेषस्य दिदृक्षा-वचनम् इव भाति,  
-ततश् च कथं तथा-भूतं भगवन्तं साक्षात्कर्तु-काम इत्य् उच्यते?  
-तत्राह -- **तथैवे**ति। श्रुत-प्रकारेणेत्य् अर्थः।  
-तद् विवृणोति -- **सर्वाश्चर्ये**ति।  
-
-> "अहं सर्वस्य प्रभवः" \[10।8\]  
-
-इत्यादिना  
-
-> "विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत्" \[10।42\]  
-
-इत्यन्तेन प्रतिपादितो ह्य् अर्थो ऽत्र विग्रह-विशेषानुबन्धेन प्रत्यक्षं प्रत्यभिज्ञायत इति भावः।
-</details>
-</details>
-
 ॥11.1॥ 
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -137,11 +80,7 @@ Arjuna said To show favour to me, who is deluded by the misconception that the b
 
 Thus closes The Tenth Discourse, Named The Vibhūti-Vistara-Yoga, Or The Book of Divine Glories, With Śrī Rāmānuja's Commentary thereon, In the colloquy Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Divine Knowledge of the Upanishads, Or the Chants of Śrī Bhagavān, The Bhagavad-Gītā.
 
-'Th' Eleventh mentions Eye Divine, Arjun to view. That Love's sole means to know, to see, to reach, God true.' Śrī Yogī Pārthasārathi Aiyangār.
-
-THUS, in order to kindle affection for the Divine (bhakti), and inflame the same, the nature of Divinity as ensouling all things, accompanied with the expression of the multitude of blessed Divine attributes,—unique, and essentially characterising that Divine nature—was dwelt upon; and that contingent on such Nature, the relation to It as body, of all the differing natures viz., the sum of chit Intelligent (chit) and Non-intelligent (achit) entities, and their derivation from Divine Nature, of their very substance, being and movement, were also dwelt on.
-
-Having heard thus from the Blessed Lord Himself, the singularity of Divine Nature, and the dependence of all things on Him for their very being, living and moving, Arjuna brought home to himself the conviction that such was the truth; but desirous of perceptually demonstrating to himself the same, Arjuna queries again : [Conformable to Arjuna's desire, he is going to sight Divinity, as will be apparent further on in verse : ‘All-wonderful, Resplendent, Infinite, All-faced, (Gī: XI-11). ‘The whole Kosmos located There in a part, and diversifiedly manifold’ (Gī: XI-13).] Arjuna spake thus:—
+ Arjuna spake thus:—
 
 I have hitherto been labouring under the misapprehension of loving my body as if that were the ātma. But Thy speech constituting the Supreme Mystery, concerning ātma, has removed this misapprehension with regard to ātma; in other words, my misconception has been far dispelled. The Adhyātma or knowledge regarding ātma is that which is embodied in the Gītā, beginning with : ‘Never at all was that I was not’, (II-12) and ending with : ‘Therefore become thou yogī, O Arjuna!’ (VI-46).[^gov_11_1_1] Likewise also :
 
@@ -152,282 +91,6 @@ I have hitherto been labouring under the misapprehension of loving my body as if
 
 [[P1]] Sloka 11.1
 
-भाष्यावतारिका  
-एवं  
-एवं भक्तियोगनिष्पत्तये  
-भक्तियोगनिष्पत्तये  
-भक्तियोगनिष्पत्तये तद्विवृद्धये  
-तद्विवृद्धये  
-तद्विवृद्धये च सकलेतरविलक्षणेन  
-सकलेतरविलक्षणेन  
-सकलेतरविलक्षणेन स्वाभाविकेनस्  
-वाभाविकेनस्  
-वाभाविकेन भगवदसाधारणेन  
-भगवदसाधारणेन  
-भगवदसाधारणेन कल्याणगुणगणेन  
-कल्याणगुणगणेन  
-कल्याणगुणगणेन सह  
-सह  
-सह भगवतः  
-भगवतः  
-सर्वात्मत्वं  
-सर्वात्मत्वं तत  
-तत  
-तत एव  
-एव  
-एव तद्व्यतिरिक्तस्य  
-तद्व्यतिरिक्तस्य  
-तद्व्यतिरिक्तस्य कृत्स्नस्य  
-कृत्स्नस्य  
-कृत्स्नस्य चिदचिदात्मकस्य  
-चिदचिदात्मकस्य  
-चिदचिदात्मकस्य वस्तुजातस्य  
-वस्तुजातस्य  
-वस्तुजातस्य तच्छरीरतया  
-तच्छरीरतया  
-तच्छरीरतया तदायत्तस्वरूपस्थितिप्रवृत्तित्वं  
-तदायत्तस्वरूपस्थितिप्रवृत्तित्वं  
-तदायत्तस्वरूपस्थितिप्रवृत्तित्वं च  
-उक्तम्  
-उक्तम् । तम्  
-तम्  
-तम् एतं  
-एतं  
-एतं भगवदसाधारणं  
-भगवदसाधारणं  
-भगवदसाधारणं स्वभावंस्  
-वभावंस्  
-वभावं कृत्स्नस्य  
-कृत्स्नस्य  
-कृत्स्नस्य तदायत्त  
-तदायत्त  
-तदायत्त स्वरूपस्  
-वरूपस्  
-वरूप-स्थिति  
-स्थिति  
-स्थिति-प्रवृत्तितां  
-प्रवृत्तितां  
-प्रवृत्तितां च भगवत्सकाशाद्  
-भगवत्सकाशाद्  
-भगवत्सकाशाद् उपश्रुत्य  
-उपश्रुत्य  
-उपश्रुत्य एवम्  
-एवम्  
-एवम् एव  
-एव  
-इति  
-इति निश्चि  
-त्य  
-निश्चि  
-त्य तथाभूतं  
-तथाभूतं  
-तथाभूतं भगवन्तं  
-भगवन्तं  
-भगवन्तं साक्षात्कर्तुकामः  
-साक्षात्कर्तुकामः  
-साक्षात्कर्तुकामः अर्जुन  
-अर्जुन  
-अर्जुन उवाच  
-उवाच  
-उवाच । तथा  
-तथा  
-तथा एव  
-एव  
-एव भगवत्प्रसादाद्  
-भगवत्प्रसादाद्  
-भगवत्प्रसादाद् अनन्तरं  
-अनन्तरं  
-अनन्तरं द्रक्ष्  
-यतिद्रक्ष्  
-यति । 'सर्वाश्च  
-र्यमयं  
-सर्वाश्च  
-देवमनन्तं  
-देवमनन्तं विश्वतोमुखम्  
-विश्वतोमुखम्  
-विश्वतोमुखम् ।।।।।।।।' '' '' '' 'तत्रैकस्थं  
-तत्रैकस्थं  
-तत्रैकस्थं जगत्कृत्स्नं  
-जगत्कृत्स्नं  
-जगत्कृत्स्नं प्रविभक्तमनेकधा  
-प्रविभक्तमनेकधा  
-प्रविभक्तमनेकधा ।' (11  
-
-' (11
-
-' (11।11,13)  
-
-11,13)
-
-11,13) इति  
-इति  
-इति हि  
-हि  
-हि वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते ।  
-एवं  
-एवं भक्तियोगनिष्पत्तये  
-भक्तियोगनिष्पत्तये  
-भक्तियोगनिष्पत्तये तद्विवृद्धये  
-तद्विवृद्धये  
-तद्विवृद्धये च – Thus for the onset of Bhaktiyoga and for its gradual progress,  
-
-Thus for the onset of Bhaktiyoga and for its gradual progress,
-
-सकलेतरविलक्षणेन  
-सकलेतरविलक्षणेन स्वाभाविकेनस्  
-वाभाविकेनस्  
-वाभाविकेन भगवदसाधारणेन  
-भगवदसाधारणेन  
-भगवदसाधारणेन कल्याणगुणगणेन  
-कल्याणगुणगणेन  
-कल्याणगुणगणेन सह  
-सह  
-सह – Along with the hosts of auspicious  
-
-Along with the hosts of auspicious qualities which are unique to Bhagavan that are natural to HIM and that are distinct and different from from the qualities of every other entity the qualities of every other entity the qualities of every other entity,
-
-भगवतः  
-भगवतः सर्वात्मत्वं  
-सर्वात्मत्वं  
-सर्वात्मत्वं तत  
-तत  
-तत एव  
-एव  
-एव तद्व्यतिरिक्तस्य  
-तद्व्यतिरिक्तस्य  
-तद्व्यतिरिक्तस्य कृत्स्नस्य  
-कृत्स्नस्य  
-कृत्स्नस्य चिदचिदात्मकस्य  
-चिदचिदात्मकस्य  
-चिदचिदात्मकस्य वस्तुजातस्य  
-वस्तुजातस्य  
-वस्तुजातस्य तच्छरीरतया  
-तच्छरीरतया  
-तच्छरीरतया – Bhagavan’s  
-
-Bhagavan’s presence as the inner Self of all and due to that only the entire group of substances consisting of sentient and non of sentient and non-sentients, that are different from Bhagavan being HIS body, sentients, that are different from Bhagavan being HIS body,
-
-तदायत्तस्वरूपस्थितिप्रवृत्तित्वं  
-तदायत्तस्वरूपस्थितिप्रवृत्तित्वं च उक्तम्  
-उक्तम्  
-उक्तम् – they all  
-
-they all they all have their essential nature, sustenance and have their essential nature, sustenance and functioning depending on HIM was told.
-
-तम्  
-तम् एतं  
-एतं  
-एतं भगवदसाधारणं  
-भगवदसाधारणं  
-भगवदसाधारणं स्वभावंस्  
-वभावंस्  
-वभावं कृत्स्नस्य  
-कृत्स्नस्य  
-कृत्स्नस्य तदायत्त  
-तदायत्त  
-तदायत्त स्वरूपस्  
-वरूपस्  
-वरूप-स्थिति  
-स्थिति  
-स्थिति-प्रवृत्तितां  
-प्रवृत्तितां  
-प्रवृत्तितां च भगवत्सकाशाद्  
-भगवत्सकाशाद्  
-भगवत्सकाशाद् उपश्रुत्य  
-उपश्रुत्य  
-उपश्रुत्य एवम्  
-एवम्  
-एवम् एव  
-एव  
-एव इति  
-इति  
-निश्चि  
-त्य  
-त्य तथाभूतं  
-तथाभूतं  
-तथाभूतं भगवन्तं  
-भगवन्तं  
-भगवन्तं साक्षात्कर्तुकामः  
-साक्षात्कर्तुकामः  
-साक्षात्कर्तुकामः अर्जुन  
-अर्जुन  
-अर्जुन उवाच  
-उवाच  
-उवाच – This unique characteristic of Bhagavan that  
-
-This unique characteristic of Bhagavan that everything is depending on HIM for their existence, their sustenance and functioning everything is depending on HIM for their existence, their sustenance and functioning – having having Page 1 of 89 [[P2]] heard this directly from Bhagavan HIMSELF, having resolved firmly that it is true and like this only, Arjuna desired only, Arjuna desired to see that Bhagavan’s form directly and said to see that Bhagavan’s form directly and said to see that Bhagavan’s form directly and said -
-
-तथा  
-तथा एव  
-एव  
-एव भगवत्प्रसादाद्  
-भगवत्प्रसादाद्  
-भगवत्प्रसादाद् अनन्तरं  
-अनन्तरं  
-अनन्तरं द्रक्ष्  
-यतिद्रक्ष्  
-यति । 'सर्वाश्च  
-र्यमयं  
-सर्वाश्च  
-र्यमयं देवमनन्तं  
-देवमनन्तं  
-देवमनन्तं विश्वतोमुखम्  
-विश्वतोमुखम्  
-विश्वतोमुखम् ।।।।।।।।' '' '' '' 'तत्रैकस्थं  
-तत्रैकस्थं  
-तत्रैकस्थं जगत्कृत्स्नं  
-जगत्कृत्स्नं  
-जगत्कृत्स्नं प्रविभक्तमनेकधा  
-प्रविभक्तमनेकधा  
-।' (11  
-
-' (11
-
-' (11।11,13)  
-
-11,13)
-
-11,13) इति  
-इति  
-इति हि  
-हि  
-हि वक्ष्यते  
-वक्ष्यते  
-वक्ष्यते – In the same way he sees Bhagavan with HIS grace.  
-
-In the same way he sees Bhagavan with HIS grace.
-
-In the same way he sees Bhagavan with HIS grace. It is going to be It is going to be told as told as ‘That Lord who is of most wonderful nature, limitless and vishvatomukha’ (11 ‘That Lord who is of most wonderful nature, limitless and vishvatomukha’ (11 ‘That Lord who is of most wonderful nature, limitless and vishvatomukha’ (11-11), ‘ 11), ‘ 11), ‘I saw I saw this entire varied world existing in a part of HIS body’ (11 this entire varied world existing in a part of HIS body’ (11-13). 13).
-
-This is the सङ्गतिभाष्य – which gives the सङ्गति or transition from the previous chapter to the  
-
-current chapter. That is indicated by Bhashyakarar. Krishna taught Arjuna all these without any
-
-interruption – धाराकार but the prakaranas (or chapters) are indicated in Bhashya based on  
-
-subject matter for our understanding. The eleventh chapter is hailed by all acharyas –
-
-श्रीशङ्कराचार्य, भगवद्रामानुजाचार्य, श्रीमध्वाचार्य all. It is said that the first ten chapters are commenced  
-
-only for Bhagavan to reveal HIS vishvarupa.
-
-In order to begin the विश्वरूपाध्याय the meanings of the विभूत्यध्याय are summarized as एवं  
-भक्तियोगनिष्पत्तये. Having heard and known the विभूति of Bhagavan, Arjuna developed devotion  
-
-and his devotion increased steadily. And that lead to his desire to see Bhagavan’s real form directly. Arjuna heard the glory of Bhagavan’s vibhuti directly from Bhagavan HIMSELF. That
-
-indicates his आप्ततमत्व. And that made Arjuna realize tha whatever Lord Krishna taught him was  
-
-all true and as is. If he had heard from anyone else, inspite of desiring to see Bhagavan, he could not have prayed this way for a direct vision. As per what Bhagavan taught Arjuna starting
-
-with अहं सर्वस्य प्रभव: (10-8) and establishing that विष्टभ्याहमिदं कृत्स्नम् एकांशेन स्थितो जगत् (10-42), HE  
-
-reveals his Vishvarupa to Arjuna.
-
-Bhagavan’s कल्याणगुणयोग is स्वाभाविक. Even Jivatmas hava अष्टगुणs but it is given by Bhagavan  
-and not स्वाभाविक. But Bhagavan’s is स्वाभाविक.  
 अर्जुन  
 अर्जुन उवाच  
 उवाच  
@@ -658,7 +321,6 @@ Further,
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -681,12 +343,7 @@ Further,
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥11.1॥  
-  
-न नेत्राकृतिर् यत्र यस्या न चान्तो न चादिश्च तैरन्यता नो विभूतेः।  
-  
-ममाभेदता येन दत्ता ऽव्यवाया गुरुं काशिराजं भजे ऽजं स्वराजम्॥  
-पूर्वाध्याये नाना-विभूतीर् उक्त्वाविष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत् इति विश्वात्मकं पारमेश्वरं रूपं भगवतान्ते ऽभिहितं श्रुत्वा परमोत्कण्ठितस्तत्-साक्षात्-कर्तुमिच्छन्पूर्वोक्तमभिनन्दन्नर्जुन उवाच -- मद्-अनुग्रहायेति।  
+॥11.1॥ पूर्वाध्याये नाना-विभूतीर् उक्त्वाविष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत् इति विश्वात्मकं पारमेश्वरं रूपं भगवतान्ते ऽभिहितं श्रुत्वा परमोत्कण्ठितस्तत्-साक्षात्-कर्तुमिच्छन्पूर्वोक्तमभिनन्दन्नर्जुन उवाच -- मद्-अनुग्रहायेति।  
 ममानुग्रहाय शोक-निवृत्त्य्-उपकाराय परमं निरतिशय-पुरुषार्थ-पर्यवसायि गुह्यं गोप्यं यस्मैकस्मैचिद्वक्तुमनर्हम् अपि अध्यात्म-संज्ञितं अध्यात्मम् इति शब्दितमात्मानात्म-विवेक-विषयमशोच्यानन्वशोचस्त्वमित्यादि-षष्ठाध्याय-पर्यन्तं त्वं-पदार्थ-प्रधानं यत्त्वया परम-कारुणिकेन सर्वज्ञेनोक्तं वचो वाक्यं तेन वाक्येनाहमेषां हन्ता मयैते हन्यन्त इत्यादि-विविध-विपर्यास-लक्षणो मोहो ऽयमनुभव-साक्षिको विगतो विनष्टो मम।  
 तत्रासकृद् आत्मनः सर्व-विक्रिया-शून्यत्वोक्तेः।
 </details>
@@ -797,10 +454,7 @@ Moreover,
 
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
-॥11.1॥ विभूतिवैभवं प्रोच्य कृपया परया हरिः। दिदृक्षोरर्जुनस्याथ विश्वरूपमदर्शयत्॥1॥  
-  
-पूर्वाध्यायान्तेविष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत् इति विश्वात्मकं पारमेश्वरं रूपमुपक्षिप्तं तद्दिदृक्षुः पूर्वोक्तमभिनन्दन्नर्जुन उवाच **-- मदनुग्रहायेति चतुर्भिः।** ममानुग्रहाय शोकनिवृत्तये परमं परमार्थनिष्ठं गुह्यं गोप्यमप्यध्यात्ममितिसंज्ञितमात्मानात्मविवेकविषयं यत्त्वयोक्तं वचःअशोच्यानन्वशोचस्त्वम् इत्यादि षष्ठाध्यायपर्यन्तं यद्वाक्यं तेन ममायं मोहोऽहं हन्ता एते हन्यन्त इत्यादिलक्षणो भ्रमो विगतो विनष्टः; आत्मनः कर्तृत्वाद्यभावोक्तेः।
-
+॥11.1॥ पूर्वाध्यायान्तेविष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत् इति विश्वात्मकं पारमेश्वरं रूपमुपक्षिप्तं तद्दिदृक्षुः पूर्वोक्तमभिनन्दन्नर्जुन उवाच **-- मदनुग्रहायेति चतुर्भिः।** ममानुग्रहाय शोकनिवृत्तये परमं परमार्थनिष्ठं गुह्यं गोप्यमप्यध्यात्ममितिसंज्ञितमात्मानात्मविवेकविषयं यत्त्वयोक्तं वचःअशोच्यानन्वशोचस्त्वम् इत्यादि षष्ठाध्यायपर्यन्तं यद्वाक्यं तेन ममायं मोहोऽहं हन्ता एते हन्यन्त इत्यादिलक्षणो भ्रमो विगतो विनष्टः; आत्मनः कर्तृत्वाद्यभावोक्तेः।
 </details>
 </details>
 
@@ -823,7 +477,7 @@ Moreover,
 
 Arjuna said : What word, out of compassion for me, the supreme secret called the Adhyatma, has been spoken by Thee, by that my present delusion is gone.
 
-At the close of the last preceding chapter the contemplation of the all-pervading form of the Lord has been briefly mentioned. That is not sufficient for proper comprehension so as to induce deep meditation. For that purpose a connected view of the all-pervading form is given in this chapter. Hence the sequence of this chapter, which as explaining a topic just mentioned differs from the previous one. Before he would request the imparting of further knowledge, Arjuna recapitulates what he has been taught.
+Before he would request the imparting of further knowledge, Arjuna recapitulates what he has been taught.
 
 V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Delusion, viz., my false attachment to kinsmen, &c. (1.)
 </details>
@@ -839,15 +493,6 @@ V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Del
 यत् त्वयोक्तं वचस्तेन मोहोऽयं विगतो मम ॥ १ ॥
 </details>
 
-<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
-
-प्रणम्य यादवाचार्यगुरूणां पदपङ्कजे ।
-
-कुर्म एकादशाध्यायटीकां **भावप्रदीपिका**म् ॥
-
-॥ अनुवादेनेति ॥ ‘अनुवादरूपेण’ इत्यर्थः ॥ १ ॥
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 ‘एतदध्याय’ इत्यतः पूर्वं ‘पूर्वसङ्गतिं सूचयन्’ इति शेषः । तामेव भाष्यसूचितां सङ्गतिं व्यक्तीकर्तुं तदर्थमाह– दशमान्त इति ॥ ध्यानम् उपासनम् । ‘यथा’ इत्यस्यार्थः– यथाभूत इति ॥ ‘श्रुते’ इत्यस्य विशेष्यपूरणम््– व्याप्तरूप इति ॥ ध्यानं शक्यं भवतीति ॥ तथा च पूर्वाध्यायोक्तध्यानसमर्थनार्थत्वाद् अस्याध्यायस्य सिध्यति तेन सङ्गतिरिति भावः । ‘पश्य मे पार्थ रूपाणि’ इत्यादिना विश्वरूपस्य प्रदर्शनमेव कृतम्, न तु वचनम् । तत्कथं ‘तथाभूतस्वरूपस्थितिरुच्यते’ इत्युक्तिः? इत्यत उक्तम्– अर्जुनाय प्रदर्शितस्यानुवादेनेति ॥ एतच्च अध्यायविशेषणम् । उच्यते ‘अनेकबाहूदरवक्त्रनेत्रम्’ इत्यादिना । ‘मायादिना’ इत्यत्रादिशब्देन न्यायदीपिकोक्तं प्रधानं ग्राह्यम् ॥ १३ ॥
@@ -855,16 +500,6 @@ V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Del
 **गीताक्षरार्थस्तु** दशमान्ते ‘विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्’ इति व्याप्तोपासनं संक्षेपेणोेक्तम् । न च संक्षेपेणोक्तस्य ध्यानं कर्तुं शक्यम्, बुद्धावनारोहात् । अतो यथाभूते व्याप्तरूपे विस्तरेण श्रुते ध्यानं शक्यं भवति तथाभूत-स्वरूपस्थितिर् अर्जुनाय प्रदर्शितस्यानुवादेन अनेनैकादशाध्यायेन विस्तरेणोच्यत इति, पूर्वाध्यायानन्तर्यम् अर्थभेदश्चेति द्रष्टव्यम् ।
 
 विश्वरूपं दिदृक्षुरर्जुनः प्रागुक्तमभिनन्दन् आहेत्युच्यते अर्जुन उवाच, मदनुग्रहायेत्यादि चतुःश्लोक्या । हे कमलपत्राक्ष, मदनुग्रहाय माम् अनुग्रहीतुं परमं निरतिशयं गुह्यं गोप्यम् अध्यात्मसंज्ञितम् आत्मानं भगवन्तं जीवं वाऽधिकृत्य स्थितमध्यात्मम्, तन्नामकम् आत्मज्ञानतदुपायकर्मयोग, समाधियोगप्रतिपादकम् ‘अशोच्यानन्वशोचस्त्वम्’ इत्यादि आषष्ठ-समाप्ति यद् वचस् त्वयोक्तं तेनायं बन्धुस्नेहादिरूपमोहो मम विगतः मत्तोऽपगतः ॥ १ ॥
-</details>
-
-<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
-
-॥ तथाभूतस्वरूपस्थितिरिति ॥ अस्य ‘उच्यते’ इत्यने-नान्वयः ॥ ‘अनुवादेन’ इति अध्यायविशेषणम् ॥
-</details>
-
-<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
-
-अध्यायप्रतिपाद्यमाह– यथेति ॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
@@ -1088,18 +723,12 @@ V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Del
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.1॥ अथातोऽष्टभिरध्यायैर्गुणैराश्रयधर्मतः। पुष्ट्यात्मना भगवता मोचितः स इतीर्यते॥1॥  
-  
-स्वनिगमवचसा महिमज्ञाने भक्त्या स्वधर्ममर्यादा। कुण्डलावृतमुखभगवत्समाश्रयेणैव धर्मतः पुष्टिः॥2॥  
-  
-मर्यादावचने पुष्टिः स्वकार्यार्थप्रदर्शने। इति मर्यादया मिश्रं पुष्टिरूपं प्रदर्श्यते॥3॥ पूर्वाध्यायान्ते परमासाधारणयोगः विभूतेरक्षरैश्वर्यस्य स्वस्य विष्टभ्याहमिति श्लोके योगाख्यमैश्वर्यमुदीरितं तद्विशिष्टरूपं दिदृक्षुः पूर्वोक्तमभिनन्दयन्नर्जुन उवाच मदनुग्रहायेति चतुर्भिः। गुह्यमध्यात्मसंज्ञितंअहं सर्वस्य प्रभवः \[10।8\] इति स्वमाहात्म्यनिरूपकं मर्यादारूपं यत्त्वयोक्तं वचस्तेन मम गतो मोहः ऐश्वर्याज्ञानरूपः। माहात्म्यनिरूपकं वाक्यमेव ते श्रुतं; न तु तथा स्वरूपं दृष्टं तवेति भावः।
+॥11.1॥ पूर्वाध्यायान्ते परमासाधारणयोगः विभूतेरक्षरैश्वर्यस्य स्वस्य विष्टभ्याहमिति श्लोके योगाख्यमैश्वर्यमुदीरितं तद्विशिष्टरूपं दिदृक्षुः पूर्वोक्तमभिनन्दयन्नर्जुन उवाच मदनुग्रहायेति चतुर्भिः। गुह्यमध्यात्मसंज्ञितंअहं सर्वस्य प्रभवः \[10।8\] इति स्वमाहात्म्यनिरूपकं मर्यादारूपं यत्त्वयोक्तं वचस्तेन मम गतो मोहः ऐश्वर्याज्ञानरूपः। माहात्म्यनिरूपकं वाक्यमेव ते श्रुतं; न तु तथा स्वरूपं दृष्टं तवेति भावः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥11.1॥ कृष्णात्मत्वं हि जगतो विभूतिकथनान्नरः। अवगत्य च तद्रूपं द्रष्टुं हरिमथाऽब्रवीत्॥1॥  
-  
-पूर्वाध्यायान्तेविष्टम्याहं \[10।42\] इत्यनेन स्वक्रीडात्मकत्वेन विश्वस्य स्वात्मकत्वं प्रतिपादितम्; तद्रूपदर्शनेच्छुरर्जुनो भगवन्तं विज्ञापयति -- मदनुग्रहायेति चतुर्भिः। मदनुग्रहाय मम स्वीयत्वेन ग्रहणाय परमं परः पुरुषोत्तमो मीयते अनुमीयते यस्मात्तादृशम्। अतएव गुह्यं सर्वेषामनाख्येयम्। अध्यात्मसंज्ञितं आत्मानात्मविवेकविषयत्वेन सर्वात्मरूपं यत् त्वया वचोविष्टभ्याहं इत्युक्तं; तेन ममाऽयं रूपे मोहो विशेषेण गतो नष्ट इत्यर्थः।
+॥11.1॥ पूर्वाध्यायान्तेविष्टम्याहं \[10।42\] इत्यनेन स्वक्रीडात्मकत्वेन विश्वस्य स्वात्मकत्वं प्रतिपादितम्; तद्रूपदर्शनेच्छुरर्जुनो भगवन्तं विज्ञापयति -- मदनुग्रहायेति चतुर्भिः। मदनुग्रहाय मम स्वीयत्वेन ग्रहणाय परमं परः पुरुषोत्तमो मीयते अनुमीयते यस्मात्तादृशम्। अतएव गुह्यं सर्वेषामनाख्येयम्। अध्यात्मसंज्ञितं आत्मानात्मविवेकविषयत्वेन सर्वात्मरूपं यत् त्वया वचोविष्टभ्याहं इत्युक्तं; तेन ममाऽयं रूपे मोहो विशेषेण गतो नष्ट इत्यर्थः।
 </details>
 </details>
 
@@ -1111,16 +740,10 @@ V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Del
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-एकादशे विश्वरूपं दृष्ट्वा सम्भ्रान्त-धीः स्तुवन् ।  
-पार्थ आनन्दितो दर्शयित्वा स्वं हरिणा पुनः ॥
-
 पूर्वाध्यायान्ते विष्टभ्याहम् इदं कृत्स्नम् एकांशेन स्थितो जगत् इति सर्व-विभूत्य्-आश्रयम् आदि-पुरुषं स्व-प्रिय-सखस्यांशं श्रुत्वा परमानन्द-निमग्नस् तद्-रूपं दिदृक्षमाणो भगवद्-उक्तम् अभिनन्दति मद्-अनुग्रहायेति त्रिभिः । अध्यात्मं इति सप्तम्य्-अर्थे अव्ययीभावाद् आत्मनीत्य् अर्थः । आत्मनि या या सञ्ज्ञा विभूति-लक्षणा सा सञ्जाता यस्य तद्-वचः । मोहस् तद्-ऐश्वर्याज्ञानम् ॥१॥
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
-
-एकादशे विश्व-रूपं विलोक्य त्रस्त-धीः स्तुवन् ।  
-दर्शयित्वा स्वकं रूपं हरिणा हर्षितो ऽर्जुनः ॥
 
 पूर्वत्र अहम् आत्मा गुडाकेश सर्व-भूताशय-स्थितः इति विभूति-कथनोपक्रमे विष्टभ्याहम् इदं कृत्स्नम् इति तद्-उपसंहारे च निखिल-विभूत्य्-आश्रयो महत्-स्रष्टा पुरुषः स्वस्य कृष्णस्यावतारः, स तु महत्-स्रष्टादि-सर्वावतारीति तन्-मुखात् प्रतीत्य सख्यानन्द-सिन्धु-निमग्नो ऽर्जुनस् तत्-पुरुष-रूपं दिदृक्षुः कृष्णोक्तम् अनुवदति मद् इति । मद्-अनुग्रहायाध्यात्म-सञ्ज्ञितम् विभूति-विषयकं यद् वचस् त्वयोक्तं तेन मम मोहः कथं विद्याम् इत्य्-आद्य्-उक्तो विगतो नष्टः । अध्यात्मम् आत्मनि परमात्मनि त्वयि या विभूति-लक्षणा सञ्ज्ञा सा जाता । यस्य तद्-वचः विभक्त्य्-अर्थे ऽव्ययीभावः । परमं गुह्यम् अतिरहस्यं त्वद्-अन्यागम्यम् इत्य् अर्थः ॥१॥
 </details>
@@ -1188,8 +811,6 @@ V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Del
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna said : By the supreme and secret discourse known as Adhyātma that You have delivered for favouring me, this delusion of mine has been destroyed.
-
-The Lord Hari, having declared out of extreme compassion the greatness of His glory, next showed His universal form to Arjuna, who was eager to see it.
 
 At the end of the last chapter in, "I exist pervading this entire universe by a portion of Myself," the universal form of the Lord has been mentioned. Arjuna, who desired to see it, applauded what had been spoken before (by the Lord) and said in the four verses beginning with: By the supreme etc. By the supreme, devoted to the highest reality, discourse known as Adhyātma, dealing with the discrimination between the Self and the non-Self, which though secret, esoteric, You have delivered for favouring me, for removing my grief—i.e., the talk beginning from, "You have been sorrowing for those who should not be grieved for", etc. (II. 11), and ending with the sixth chapter—this delusion of mine, consisting in erroneous ideas like, 'I am the slayer', 'These are slain', has been removed or destroyed, since the Self has been taught to be a non-agent, etc.
 </details>
@@ -1282,8 +903,6 @@ This word of the Supreme Secret concerning the SELF, Thou hast spoken out of com
 </details>
 
 <details><summary>गोरक्षपुर-अनुवादः</summary>
-
-सम्बन्ध—गीताके दसवें अध्यायके सातवें श्लोकतक भगवान्ने अपनी विभूति तथा योगशक्तिका और उनके जाननेके माहात्म्यका संक्षेपमें वर्णन करके ग्यारहवें श्लोकतक भक्तियोग और उसके फलका निरूपण किया। इसपर बारहवेंसे अठारहवें श्लोकतक अर्जुनने भगवान्की स्तुति करके उनसे दिव्य विभूतियोंका और योगशक्तिका विस्तृत वर्णन करनेके लिये प्रार्थना की। तब भगवान्ने चालीसवें श्लोकतक अपनी विभूतियोंका वर्णन समाप्त करके अन्तमें योगशक्तिका प्रभाव बतलाते हुए समस्त ब्रह्माण्डको अपने एक अंशमें धारण किया हुआ कहकर अध्यायका उपसंहार किया। इस प्रसंगको सुनकर अर्जुनके मनमें उस महान् स्वरूपको, जिसके एक अंशमें समस्त विश्व स्थित है, प्रत्यक्ष देखनेकी इच्छा उत्पन्न हो गयी। इसीलिये इस ग्यारहवें अध्यायके आरम्भमें पहले चार श्लोकोंमें भगवान्की और उनके उपदेशकी प्रशंसा करते हुए अर्जुन उनसे विश्वरूपका दर्शन करानेके लिये प्रार्थना करते हैं—
 
 _अर्जुन बोले—_ मुझपर अनुग्रह करनेके लिये आपने जो परम गोपनीय अध्यात्मविषयक वचन[१] अर्थात् उपदेश कहा, उससे मेरा यह अज्ञान नष्ट हो गया है[२]॥
 </details>

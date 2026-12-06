@@ -1,15 +1,332 @@
 +++
 title = "+१७ श्रद्धा-त्रय-विभा"
 +++
+<div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/_index.md">
+
+<details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+देवासुर-विभागोक्ति-मुखेन प्राप्य-तत्त्व-ज्ञानं तत्-प्राप्त्य्-उपाय-ज्ञानं च वेदैक-मूलम् इत्य् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥17.1॥ उक्त-शेषतया सप्तदशम् अवतारयितुम् उक्तम् उद्गृह्णाति -- **देवासुरेति**।
+</details>
+</details>
+
+इदानीम् अशास्त्र-विहितस्यासुरत्वेनाफलत्वं,  
+शास्त्र-विहितस्य च गुणतस् त्रैविध्यं,  
+शास्त्र-सिद्धस्य लक्षणं चोच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रकृतस्य मुख-भेदेन प्रपञ्चन-परतया सङ्गतिम् आह -- **इदानीम्** इति।  
+हेयोपादेय-व्यवस्थायाः शास्त्रैक-मूलत्वोक्ति-समनन्तरम् इत्य् अर्थः।
+
+> अशास्त्रम् आसुरं कृत्स्नं शास्त्रीयं गुणतः पृथक्।  
+> लक्षणं शास्त्र-सिद्धस्य त्रिधा सप्तदशोदितम्॥ \[गी.सं.21\]
+
+इति सङ्ग्रह-श्लोकं विवृणोति -- **अशास्त्र-विहितस्येत्यादिना**।  
+अत्र सामान्यतो विशेषतश् च शास्त्रीयार्थ-विभजनम् अध्यायानुवृत्तार्थः।  
+"सप्तदशोदितम्" इत्य् एतत् सङ्ग्रह-श्लोक-वाक्य-त्रये ऽपि प्रत्येकम् अन्वेतव्यम्।  
+"एतत् सर्वं सप्तदशोदितम्" इति सर्वोपसंहारेण वा ऽन्वयः।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘Lecture Sev’nteenth; ‘what Law bids not’s from rebels, vain.’  
+‘Law, suiting qual’ties bids;’ ‘what’s bid three-marked,’ says plain.’  
+Śrī Yogi S. Pārthasārathi Aiyangār.
+
+BY a treatment of the two classes of the Divine and the Non-divine natures, it has been shown that a knowledge regarding the truth of the Goal (for man), and knowledge regarding the Means by which to reach that Goal, are based solely on the Vedas, (Vide., Stanza: 24, Lecture XVI).
+
+And now, it will be shown, (1) that works performed in contravention of Śāstra,—being of the nature of the Non-divine,—prove abortive; (2) that works (etc.,) performed in accordance with Śāstra, are by reason of their nature, (or motive with which they are performed), divisible into three kinds; and (3) what (or how) are such works known to be in agreement with Śāstra.
+</details>
 
 <details><summary>नरसिंहन् (En) - अवतारिका</summary>
 
-[[P1]] Sri: Srimad Ramanuja Gita Bhashyam Srimad Ramanuja Gita Bhashyam – 17th thth Chapter Chapter (Explanations from Tatparya Chandrika of Swamy Deshikan)
+भाष्यावतारिका  
+देवासुरविभागोक्तिमुखेन  
+देवासुरविभागोक्तिमुखेन प्रा  
+प्रा  
+प्राप्यतत्त्वज्ञानं  
+प्यतत्त्वज्ञानं  
+प्यतत्त्वज्ञानं तत्प्राप्त्युपायज्ञानं  
+तत्प्राप्त्युपायज्ञानं  
+तत्प्राप्त्युपायज्ञानं च वेदैकमूलम्  
+वेदैकमूलम्  
+वेदैकमूलम् इति  
+इति  
+इति उक्तम्  
+उक्तम्  
+उक्तम् । इदानीम्  
+इदानीम्  
+इदानीम् अशास्त्र  
+अशास्त्र  
+अशास्त्रविहितस्य  
+विहितस्य  
+आसुरत्वेन  
+आसुरत्वेन अफलत्वं  
+अफलत्वं  
+, शास्त्रविहितस्य  
+शास्त्रविहितस्य  
+शास्त्रविहितस्य च गुणतः  
+गुणतः  
+गुणतः त्रैविध्यंत्रै  
+विध्यंत्रै  
+विध्यं, शास्त्रसिद्धस्य  
+शास्त्रसिद्धस्य  
+शास्त्रसिद्धस्य लक्षणं  
+लक्षणं  
+लक्षणं च उच्यते  
+उच्यते  
+उच्यते । तत्रतत्रतत्रतत्र अशास्त्रविहितस्य  
+अशास्त्रविहितस्य  
+निष्फलत्वम्  
+निष्फलत्वम् अजानन्  
+अजानन्  
+अजानन् अशास्त्रविहिते  
+अशास्त्रविहिते  
+अशास्त्रविहिते श्रद्धासंयुक्ते  
+श्रद्धासंयुक्ते  
+श्रद्धासंयुक्ते यागादौ  
+यागादौ  
+यागादौ सत्त्वादिनिमित्त  
+सत्त्वादिनिमित्त  
+-फलभेद  
+-बुभुत्सया  
+बुभुत्सया अर्जुनः  
+अर्जुनः  
+अर्जुनः पृच्छति  
+पृच्छति  
+पृच्छति –  
+देवासुरविभागोक्तिमुखेन  
+देवासुरविभागोक्तिमुखेन प्रा  
+प्रा  
+प्राप्यतत्त्वज्ञानं  
+प्यतत्त्वज्ञानं  
+प्यतत्त्वज्ञानं तत्प्राप्त्युपायज्ञानं  
+तत्प्राप्त्युपायज्ञानं  
+तत्प्राप्त्युपायज्ञानं च वेदैकमूलम्  
+वेदैकमूलम्  
+वेदैकमूलम् इति  
+इति  
+इति उक्तम्  
+उक्तम्  
+उक्तम् – Bhagavan taught the  
 
-अथ  
-अथ सप्तदशोध्याय  
-सप्तदशोध्याय  
-सप्तदशोध्याय:  
+Bhagavan taught the division of devas and asuras and through that he taught that the source of knowledge of reality that is to be attained and the knowledge of the means to attain that goal that is to be attained and the knowledge of the means to attain that goal is only Vedas. is only Vedas.
 
-Sloka
+इदानीम्  
+इदानीम् अशास्त्रविहितस्य  
+अशास्त्रविहितस्य  
+अशास्त्रविहितस्य आसुरत्वेन  
+आसुरत्वेन  
+आसुरत्वेन अफलत्वं  
+अफलत्वं  
+
+,- And now the fact that what is not ordained in shastra is aasura and hence does not yield any fruits,
+
+शास्त्रविहितस्य  
+शास्त्रविहितस्य च गुणतः  
+गुणतः  
+गुणतः त्रैविध्यंत्रै  
+विध्यंत्रै  
+विध्यं, - and what is ordained in shastras are of three types baed  
+
+and what is ordained in shastras are of three types baed and what is ordained in shastras are of three types baed on the on the three qualities satva, rajas and tamas,
+
+शास्त्रसिद्धस्य  
+शास्त्रसिद्धस्य लक्षणं  
+लक्षणं  
+लक्षणं च उच्यते  
+उच्यते  
+उच्यते – and the definition of  
+
+and the definition of and the definition of what is established in shastra what is established in shastra what is established in shastra – all these are all these are going to be told.
+
+तत्रतत्रतत्रतत्र अशास्त्रविहितस्य  
+अशास्त्रविहितस्य  
+अशास्त्रविहितस्य निष्फलत्वम्  
+निष्फलत्वम्  
+निष्फलत्वम् अजानन्  
+अजानन्  
+अजानन् – Not  
+
+ot ot being being being aware of the futility of performin aware of the futility of performin aware of the futility of performing karmas in a g karmas in a way opposed to what is ordained in shastra,
+
+अशास्त्रविहिते  
+अशास्त्रविहिते श्रद्धासंयुक्ते  
+श्रद्धासंयुक्ते  
+श्रद्धासंयुक्ते यागादौ  
+यागादौ  
+यागादौ – while performing yaga and other karmas not as per what is  
+
+while performing yaga and other karmas not as per what is ordained in shastra but with lot of shraddha,
+
+सत्त्वादिनिमित्त  
+-फलभेद  
+-बुभुत्सया  
+बुभुत्सया अर्जुनः  
+अर्जुनः  
+अर्जुनः पृच्छति  
+पृच्छति  
+पृच्छति – Arj  
+
+Arj Arjuna wa una wa una wanted to know the difference in fruits ted to know the difference in fruits according to satva, rajas and tamas in such karmas and asks Bhagavan Krishna about it.
+
+Aspects which are related to and coming under the दैवासुर विभाग are addressed here.  
+
+Page 1 of 48 [[P2]] Bhagavad Yamunacharya says in Gitartha Sangraha the summary of this chapter thus –
+
+अशास्त्रमासुरं कृत्स्नं शास्त्रीयं गुणत: पृथक् । लक्षणं शास्त्रसिद्धस्य त्रिधा सप्तदशोदितम् (गी.सं. 21). The meaning of  
+this sloka is explained in bhashya as इदानीम् अशास्त्रविहितस्य आसुरत्वेन अफलत्वं, शास्त्रविहितस्य च गुणतः त्रै  
+विध्यं, शास्त्रसिद्धस्य लक्षणं च उच्यते.  
+Bhagavan said ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि (16-24) Whatever one accepts or rejects  
+should be according to shastra only. So only after studying the shastra the question of हेय and  
+उपादेय arises. Hence the doubt is how can this question ये शास्त्रविधिमुत्सृज्य यजन्ते - that what is the  
+fruit for karmas which are अशास्त्र, is it relevant? Answer to that is indicated in bhashya as  
+अशास्त्रविहितस्य निष्फलत्वम् अजानन् – he was not aware that such karmas that are not as ordained in  
+
+shastra are futile he is asking the question.
+
+Swamy Deshikan explains the thinking behind Arjuna’s question – प्रेक्षावतां स्वत: प्रयोजने तदुपाये वा  
+बुभुत्सा – people who observe others doing something would then like to do it themselves for their  
+
+use. We see in this world people trying to do themselves farming or treating diseases etc. and many times they succeed in attaining the desired. Even shastriya karmas are learnt from seeing others perform only. And whatever is done cannot be without some fruit. Otherwise no one would do any karma seeing others. And if one performs with lot of shraddhaa, even if some
+
+अङ्गवैकल्य (deficiency/imperfection) is there, there should be some fruit for the work done  
+because it is being done with lot of shraddhaa. So what was told earlier as य: शास्त्रविधिमुत्सृज्य  
+वर्तते कामकारत: । न स सिद्धिमवाप्नोति न सुखं न परां गतिम् । should that be taken to mean that one would  
+
+not get great benefits but the karma done should yield some benefits if done with shraddhaa –
+
+etc. this is what is the thinking in the mind of Arjuna. Yaaga told includes दान, देवपूजा and all that.  
+श्रद्धासंयुक्ते यागादौ - The word श्रद्धयान्विता: which is कर्तृविशेषण (adjective) is explained as क्रियाविशेषण  
+
+(adverb) here to show that the doubt is valid – the karmas such as Yaaga and others which are performed with shraddha – how can they not yield any fruit?
+
+Arjuna wants to know if one has श्रद्धा should not there be some benefit for it, though karmas are  
+
+not performed as told in shastra?
 </details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/_index.md">
+
+<details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>श्रीधर-स्वामी (सुबोधिनी) - अवतारिका</summary>
+
+उक्ताधिकारहेतूनां श्रद्धा मुख्या तु सात्त्विकी। इति सप्तदशे गौणश्रद्धाभेदस्त्रिधोच्यते॥1॥
+</details>
+
+<details><summary>धनपतिः - अवतारिका</summary>
+
+गीता-भाष्य-प्राकाशेन जगद्-उद्धारकौ परौ।  
+वन्दे परस्-परात्मानौ देवौ श्री-कृष्ण-शंकरौ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/_index.md">
+
+<details open><summary><h2>मध्वः …{Loading}…</h2></summary>
+<details><summary>Subba Rau</summary>
+
+In the fourteenth Adhyaya from verse 19 it has been said that all modifications are the effect of gunas. The same is here treated of at length by drawing the distinction between the various forms of Sraddha or faith, which are also caused by the gunas, between the kinds of food, Tapas, (austerity) and other courses of the different classes of souls, and by showing what is good or bad in each case.
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+गुणैर्भेदाः श्रद्धाहारयज्ञतपःप्रभृतीनामिति विग्रहमुपेत्याह– गुण-निमित्ता इति ॥ इत्युक्तत्वादिति ॥ ‘परिणामः सर्वोऽपि गुणकृतः’ इत्युक्तत्वाच्चतुर्दश इत्यर्थः ॥ प्रपञ्चनं किमर्थम् इत्यत आह– सात्विकानामिति॥ धर्माणामित्यर्थः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ गुणनमित्ता इति ॥ अनेन गुणैर्भेदानिति विग्रहः श्रद्धादीना-मिति शेषः सूचितो भवति । इत्युक्तत्वादिति ॥ परिणामिकर्तारं गुणेभ्योऽन्यं न पश्यतीति व्याख्यातत्वादिति भावः ।
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+॥ अथ सप्तदशोऽध्यायः ॥ हरिः ॐ ॥ सदसत्कर्मविवेकः ॥ १-२ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+॥ अथ सप्तदशोऽध्यायः ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/_index.md">
+
+<details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
+<details><summary>पुरुषोत्तमः</summary>
+
+शास्त्रविध्ययुता श्रद्धा निर्गुणैवोत्तमा मता। इति दर्शयितुं श्रद्धा त्रिविधाऽन्न निरूप्यते॥1॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/17_shraddhA-traya-vibhA/_index.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+अथ सप्तदशे वस्तु सात्त्विकं राजसं तथा ।  
+तामसं च विविच्योक्तं पार्थ-प्रश्नोत्तरं यथा ॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+सात्त्विकं राजसं वस्तु तामसं च विवेकतः ।  
+कृष्णः सप्तदशे ऽवादीत् पार्थ-प्रश्नानुसारतः ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/17_shraddhA-traya-vibhA/_index.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+पूर्वाध्याये तत्त्वज्ञानाधिकारार्थं मुमुक्षुणा सत्त्वैकनिष्ठेन भाव्यमित्येतदर्थं हेयोपादेययोर्देवासुरसंपदोर्विभागमुक्त्वा तयोर्हेयोपादेयज्ञानासाधारणं कारणं शास्त्रमेवोपादेयं, तदुक्तमेव कार्यं तद्विरुद्धं निषिद्धं चाधमगतिदं नाचर्णीयमित्यन्ते निर्णीतम् । इदानीं सात्त्विकश्रद्धयाऽनुष्ठितस्यैव श्रेयोहेतुत्वं राजसतामसश्रद्धयाऽनुष्ठितस्यासुरत्वात्संसारहेतुत्वमिति श्रद्धाऽऽहारयज्ञतपोदानादेस्त्रैविध्यदर्शनाय सप्तदशाध्याय आरभ्यते ।
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/17_shraddhA-traya-vibhA/_index.md">
+
+<details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Among the causes described above leading to the fitness for true knowledge, the Sāttvika faith is the foremost. Therefore in the seventeenth chapter the threefold secondary differentiation of faith is being stated.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/17_shraddhA-traya-vibhA/_index.md">
+
+<details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सम्बन्ध—गीताके सोलहवें अध्यायके आरम्भमें श्रीभगवान्ने निष्कामभावसे सेवन किये जानेवाले शास्त्रविहित गुण और आचरणोंका दैवीसम्पदाके नामसे वर्णन करके फिर शास्त्रविपरीत आसुरी सम्पत्तिका कथन किया। साथ ही आसुरस्वभाववाले पुरुषोंको नरकोंमें गिरानेकी बात कही और यह बतलाया कि काम, क्रोध, लोभ ही आसुरीसम्पदाके प्रधान अवगुण हैं और ये तीनों ही नरकोंके द्वार हैं; इनका त्याग करके जो आत्मकल्याणके लिये साधन करता है, वह परम गतिको प्राप्त होता है। इसके अनन्तर यह कहा कि जो शास्त्रविधिका त्याग करके मनमाने ढंगसे अपनी समझसे जिसको अच्छा कर्म समझता है, वही करता है, उसे अपने उन कर्मोंका फल नहीं मिलता, यह तो ठीक ही है; परंतु ऐसे लोग भी तो हो सकते हैं, जो शास्त्रविधिका तो न जाननेके कारण अथवा अन्य किसी कारणसे त्याग कर बैठते हैं तथा यज्ञ-पूजादि शुभ कर्म श्रद्धापूर्वक करते हैं, उनकी क्या स्थिति होती है? इस जिज्ञासाको व्यक्त करते हुए अर्जुन भगवान्से पूछते हैं—
+</details>
+</details>
+
+</div>
+

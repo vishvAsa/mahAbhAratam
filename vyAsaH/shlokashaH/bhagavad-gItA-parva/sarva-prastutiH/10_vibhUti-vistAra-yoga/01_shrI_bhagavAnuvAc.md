@@ -33,26 +33,6 @@ title = "01 श्री भगवानुवाच"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-भक्ति-योगः सपरिकर उक्तः।  
-इदानीं भक्त्य्-उत्पत्तये तद्-विवृद्धये च भगवतो निरङ्कुशैश्वर्यादि-कल्याण-गुण-गणानन्त्यम्,  
-कृत्स्नस्य जगतस् तच्-छरीरतया तद्-आत्मकत्वेन तत्-प्रवर्त्यत्वं च प्रपञ्च्यते --
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-॥10.1॥ दशम-सङ्गतिं वक्तुं नवमार्थं सप्तम-प्रभृत्य्-अध्याय-त्रयार्थं वा सङ्गृह्याह -- **भक्तियोग** इति।
-
-> स्व-कल्याण-गुणानन्त्यं कृत्स्न-स्वाधीनता-मतिः।  
-> भक्त्य्-उत्पत्ति-विवृद्ध्य्-अर्था विस्तीर्णा दशमोदिता \[गी.सं.14\]
-
-इति सङ्ग्रह-श्लोकं व्याकुर्वन् सङ्गतिम् आह -- **इदानीम्** इति।  
-पूर्वत्र सपरिकर-भक्ति-योग-स्वरूप-प्रपञ्चन-परतया स्व-कल्याण-गुणादेः सङ्ग्रहेण कथनम्,  
-इह तु तत्-प्रपञ्चनम् इत्य् अवसर-प्राप्तिर् अपौनरुक्त्यं च **विस्तीर्णा** इत्य् अनेन विवक्षितम् इति दर्शयितुम् --  
-**इदानीं प्रपञ्च्यते** इति पद-द्वयम्।
-</details>
-</details>
-
 ॥10.1॥ **श्री भगवानुवाच** --  
 मम माहात्म्यं श्रुत्वा **प्रीयमाणाय ते** मद्-भक्त्य्-उत्पत्ति-विवृद्धि-रूप-हित-कामनया  
 **भूयो** मन्-माहात्म्य-प्रपञ्च-विषयम् **एव परमं वचो यद् वक्ष्यामि तद्** अवहित-मनाः **शृणु।**
@@ -100,11 +80,6 @@ The Lord said: Listen with rapt attention to these words which I shall utter - w
 
 Thus closes The Ninth Discourse, Named, Rāja-vidyā-Rāja-guhya-Yoga, Or The Book of Kingly Wisdom, Kingly Mystery, With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Divine Wisdom of the Upanishads, Or the Chants of Śrī Bhagavān., The Bhagavad-Gītā.
 
-'To cause and fan God-love, Book Ten takes to discuss;  
-His Pow'r over all, and His Glories num'rous.
-
-BHAKTI or God-love with its requirements was treated (in Lecture IX). In order to engender such loving devotion, and nourish it, this Lecture undertakes to expatiate on the subject of the infinity of infinite Glories of Bhagavān such as unrivalled Sovereignty (or inviolable Power=aiṣvarya), and the governance of the Kosmos vesting in Him as its Soul,—the Kosmos constituting His body.
-
 ŚRĪ BHAGAVĀN Continued:—
 
 My beloved, because thou becomest delighted at hearing My greatness. To thee then, for thy benefit,—viz., to awaken in thee loving devotion and fan it to flame,—I shall again sublimely harangue on the amplification of My Greatness. Listen to it with rapt attention.
@@ -113,53 +88,6 @@ My beloved, because thou becomest delighted at hearing My greatness. To thee the
 <details><summary>नरसिंहन् (En)</summary>
 
 [[P1]] Sloka 10.1
-
-भक्तियोगः  
-भक्तियोगः सपरिकर  
-सपरिकर  
-सपरिकर उक्तः  
-उक्तः  
-उक्तः । इदानीं  
-इदानीं  
-इदानीं भक्त्युत्पत्तये  
-भक्त्युत्पत्तये  
-भक्त्युत्पत्तये तद्विवृद्धये  
-तद्विवृद्धये  
-तद्विवृद्धये च भगवतो  
-भगवतो  
-भगवतो निरङ्कुशैश्वर्यादि  
-निरङ्कुशैश्वर्यादि  
-निरङ्कुशैश्वर्यादि-कल्याण  
-कल्याण  
-कल्याण-गुणगणानन्त्यं  
-गुणगणानन्त्यं  
-गुणगणानन्त्यं, , , , कृत्स्नस्य  
-कृत्स्नस्य  
-जगतः  
-गतः  
-गतः तच्छरीरतया  
-तच्छरीरतया  
-तच्छरीरतया तदात्मकत्वेन  
-तदात्मकत्वेन  
-तदात्मकत्वेन तत्प्रवर्त्यत्वं  
-तत्प्रवर्त्यत्वं  
-तत्प्रवर्त्यत्वं च प्रपᲲयते  
-प्रपᲲयते  
-प्रपᲲयते –  
-
-So far Bhaktiyoga was taught with all accessories. Now in order to induce such devotion and to nourish it so that it becomes abundant, the eternity of the groups of auspicious qualities such as unchallenged sovereignty etc. of Bhagavan and that everything is being HIS body has HIM only as the Self and is governed by HIM is being explained in detail.
-
-This is the सङ्गति or सम्बन्धभाष्य giving the transition from previous chapter. Here the gist of the  
-7th, 8th and 9th chapters is summarized as भक्तियोग: उक्त:. The teachings of the tenth chapter are  
-summarized in Gitartha Sangraha by Sri Alavandar as स्वकल्याणगुणानन्त्यं कृत्स्नस्वाधीनतामति: ।  
-भक्त्युत्पत्तिविवृद्ध्यर्था विस्तीर्णा दशमोदिता ॥ (गी.सं.14).  
-
-In the previous chapters, the divine auspisioucs qualities of Bhagavan were told briefly while teaching Bhaktiyoga along with all disciplines in detail. Now it is being told in detail and so there
-
-is no defect of the form of पुनरुक्ति or repetition. Now Bhagavan tells about his infinite auspicious  
-attributes such as HIS निरङ्कुशैश्वर्य and others – that HE is the Supreme Ruler and HIS rule is  
-
-unchallenged, and the entire world is HIS body – meaning - is controlled by HIM, meant for HIS purpose as HE is the master and is supported by HIM and being the inner self HE controls it.
 
 श्रीभगवानुवाच  
 भूय  
@@ -366,7 +294,6 @@ You become greatly pleased by My utterance, like one drinking ambrosia. Hence, I
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -393,12 +320,7 @@ You become greatly pleased by My utterance, like one drinking ambrosia. Hence, I
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥10.1॥ यद् राज-विद्या किल राज-गुह्यं पवित्रमेकं निज-रूप-रूपम्।  
-येनोपदिष्टं श्रुति-वाक्यमाद्यं तं काशिराजं गुरु-राजम् ईडे॥  
-एवं सप्तम् आष्टम् अनवमैस् तत्-पदार्थस्य भगवतस् तत्त्वं सोपाधिकं निरुपाधिकं च दर्शितं; तस्य च विभूतयः सोपाधिकस्य ध्याने निरुपाधिकस्य ज्ञाने चोपायभूताःरसो ऽहमप्सु कौन्तेय इत्य्-आदिना सप्तमे;अहं क्रतुरहं यज्ञः इत्य्-आदिना नवमे च सङ्क्षेपेणोक्ताः।  
-अथेदानीं तासां विस्तरो वक्तव्यो भगवतो ध्यानाय; तत्त्वम् अपि दुर्विज्ञेयत्वात्  
-पुनस् तस्य वक्तव्यं ज्ञानायेति दशमो ऽध्याय आरभ्यते।  
-तत्र प्रथमम् अर्जुनं प्रोत्साहयितुं श्री-भगवानुवाच -- भूयएव पुनर् अपि हे महा-बाहो; शृणु मे मम परमं प्रकृष्टं वचः।  
+॥10.1॥ तत्र प्रथमम् अर्जुनं प्रोत्साहयितुं श्री-भगवानुवाच -- भूयएव पुनर् अपि हे महा-बाहो; शृणु मे मम परमं प्रकृष्टं वचः।  
 यत्ते तुभ्यं प्रीयमाणाय मद्-वचनाद् अभृत-पानाद् इव प्रीतिमनुभवते  
 वक्ष्याम्य् अहं परमाप्तस् तव हित-काम्ययेष्टप्राप्तीच्छया॥
 </details>
@@ -483,10 +405,7 @@ Why should He speak of it ?—The Lord says :
 
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
-॥10.1॥ उक्ताः संक्षेपतः पूर्वं सप्तमादौ विभूतयः। दशमे ता वितन्यन्ते सर्वत्रेश्वरदृष्टये॥1॥  
-  
-एवं तावत्सप्तमादिभिस्त्रिभिरध्यायैर्भजनीयं परमेश्वररूपं निरूपितम्। तद्विभूतयश्च सप्तमेरसोऽहमप्सु कौन्तेय इत्यादिना संक्षेपतो दर्शिताः। अष्टमे चअधियज्ञोऽहमेवात्र इत्यादिना; नवमे चअहं ऋतुरहं यज्ञः इत्यादिना। अथेदानीं ता एव विभूतीः प्रपञ्चयिष्यन् स्वभक्तेश्चावश्यंकरणीयत्वं वर्णयिष्यन् श्रीभगवानुवाच **-- भूय एवेति।** महान्तौ युद्धादिस्वधर्मानुष्ठाने महत्परिचर्यायां वा कुशलौ बाहू यस्य हे महाबाहो; भूयएव पुनरपि मे वचः शृणु। कथंभूतम्। परमं परमात्मनिष्ठं मद्वचनामृतेनैव प्रीतिं प्राप्नुवते ते तुभ्यं हितकाम्यया हितेच्छया यदहं वक्ष्यामि तत्।
-
+॥10.1॥ एवं तावत्सप्तमादिभिस्त्रिभिरध्यायैर्भजनीयं परमेश्वररूपं निरूपितम्। तद्विभूतयश्च सप्तमेरसोऽहमप्सु कौन्तेय इत्यादिना संक्षेपतो दर्शिताः। अष्टमे चअधियज्ञोऽहमेवात्र इत्यादिना; नवमे चअहं ऋतुरहं यज्ञः इत्यादिना। अथेदानीं ता एव विभूतीः प्रपञ्चयिष्यन् स्वभक्तेश्चावश्यंकरणीयत्वं वर्णयिष्यन् श्रीभगवानुवाच **-- भूय एवेति।** महान्तौ युद्धादिस्वधर्मानुष्ठाने महत्परिचर्यायां वा कुशलौ बाहू यस्य हे महाबाहो; भूयएव पुनरपि मे वचः शृणु। कथंभूतम्। परमं परमात्मनिष्ठं मद्वचनामृतेनैव प्रीतिं प्राप्नुवते ते तुभ्यं हितकाम्यया हितेच्छया यदहं वक्ष्यामि तत्।
 </details>
 </details>
 
@@ -514,10 +433,6 @@ Why should He speak of it ?—The Lord says :
 
 The Blessed Lord said : Once more, O mighty-armed, listen to My excellent word; which, desiring thy good, I shall tell thee who art delighted (with My words.)
 
-In the Sixth Chapter the Yoga of contemplation has been treated of. In the last sentence of the Ninth it has been called to memory. It requires the object to be contemplated. So, what are called the Vibhùtirùpas of the Lord are about to be described in this Adhyaya (from verse 19). First it is shown that the Lord is the great cause that creates Buddhi and other faculties, the great saints and other Mahatmas with extraordinary powers. The object of contemplation has been indeed pointed out in the beginning and at the end of the Fifth. The resuming of the topic here again is to give further details of the Lord's glories necessary for contemplation by the eligible of higher ranks. The aforesaid power of creating extraordinary faculties and beings is also a matter for the contemplation by the great souls. Hence the description in this chapter.
-
-Why, the Vibhùtirùpas also have been already mentioned in "I am Rasa in water," "I am the Kratu," &c. But the same are spoken of here at greater length with further details. Hence this is called Vibhuti Adhyaya.
-
 In order to show that Arjuna is a fit student, Sri Krishna addresses him with special epithets in premising the topic to be discussed.
 
 V. Excellent word: excellent because of describing the glories of God. Thee who art delighted: by this clause the fitness of the pupil to hear and learn is suggested. (1.)
@@ -542,13 +457,6 @@ A. The promised glory is described.
 भूय एव महाबाहो शृणु मे परमं वचः ।
 
 यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया ॥ १ ॥
-</details>
-
-<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
-
-प्रणम्य यादवाचार्यगुरूणां पदपङ्कजे ।
-
-दशमाध्यायटीकायाः क्रियते
 </details>
 
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
@@ -628,17 +536,6 @@ A. The promised glory is described.
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
-अथ दशमोऽध्यायः ।
-
-एवं  
-नवमाध्यायप्रयन्तग्रन्थग्रथितप्रसन्नगम्भीरभणितिभेदाभिहित-  
-ज्ञानविज्ञानादिपरमरहस्यरूपार्थश्रवणादुपजातपरितोष-  
-विशेषतामत्यन्तदुरवधारपरमार्थत्वादस्य अर्थस्य  
-असंतुष्टहृदयतां च अर्जुनस्य उपलक्ष्य,  
-प्रसादातिशयमनुकम्पां च  
-उपगच्छन्ननेकदेशयथोक्तपरतत्त्वसाक्षात्कारकारणभूतनिरति-  
-शयानुग्रहचिकीर्षाविष्कारि वाक्यं भगवानुवाच -
-
 भूय एव महाबाहो शृणु मे परमं वचः ।  
 यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया ॥ १ ॥
 
@@ -667,18 +564,12 @@ A. The promised glory is described.
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥10.1॥ अथोक्तभक्तिवृद्ध्यर्थं स्वयोगप्रभवं हरिः। भूय एवाहानुपृष्टो विभूतिं चापि केशवः॥1॥  
-  
-सच्चिदानन्दसम्भूतं जगदेतत्सदा(मदा)त्मकम्। इति सर्वात्मदृष्ट्यर्थं सर्वस्याह विभूतिताम्॥2॥  
-  
-पूर्णस्य तत्पूर्णमदः पूर्णमेवावशिष्यते। इति श्रुत्यांशिनो विष्णोस्तथात्वे नास्त्यपूर्णता॥3॥  
-  
-समुद्रस्येव पूर्णस्य कोटिब्रह्माण्डदेहिनः। सर्वा विभूतयस्तस्य मुख्या एवात्र कीर्त्तिताः॥4॥ तथाहि श्रीभगवानुवाच -- भूय एवेति। स्वधर्मानुष्ठानार्थं विद्यमानौ महान्तौ बाहू यस्य हे महाबाहो भूयस्तन्मे वचः श्रृणु; यत्तेऽहं वक्ष्यामि हितकाम्यया। किम्भूताय मन्माहात्म्यं श्रुत्वा प्रीयमाणाय। वचश्च किम्भूतं परमं मद्योगवैभवज्ञापनविषयकम्।
+॥10.1॥ तथाहि श्रीभगवानुवाच -- भूय एवेति। स्वधर्मानुष्ठानार्थं विद्यमानौ महान्तौ बाहू यस्य हे महाबाहो भूयस्तन्मे वचः श्रृणु; यत्तेऽहं वक्ष्यामि हितकाम्यया। किम्भूताय मन्माहात्म्यं श्रुत्वा प्रीयमाणाय। वचश्च किम्भूतं परमं मद्योगवैभवज्ञापनविषयकम्।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥10.1॥ नवमे भक्तिरूपं यदुक्तं तत्सिद्धये हरिः। स्वविभूतिस्वरूपं च कृपया दशमेऽब्रवीत्॥1॥ पूर्वाध्याये सर्वकर्मसमर्पणमुक्तं; ततश्च भक्तिकरणमाज्ञप्तम्; तच्च स्वरूपाज्ञानेन कृतमप्यकृतप्रायमिति स्वरूपज्ञानार्थं स्वस्वरूपं स्वविभूतिरूपं वदन् पार्थं श्रवणार्थं सावधानतया सम्मुखीकुर्वन् प्रतिजानीते -- श्रीभगवानुवाच भूय एवेति। हे महाबाहो भजनौपयिककृपाशक्तिमन् भूय एव पुनरपि मम वचनश्रवणेन प्रीयमाणाय परमानन्दं प्राप्नुवते ते हितकाम्यया यदहं वक्ष्यामि तत् परमं परो मीयते ज्ञायतेऽनेनेति परमार्थरूपमुत्कृष्टं मे वचः शृणु। प्रीयमाणाय इति पदेनान्येभ्योऽवक्तव्यत्वं गोप्यत्वं च ज्ञापितम्। हितकाम्यया इतिपदेन परमकृपा दर्शिता।
+॥10.1॥ पूर्वाध्याये सर्वकर्मसमर्पणमुक्तं; ततश्च भक्तिकरणमाज्ञप्तम्; तच्च स्वरूपाज्ञानेन कृतमप्यकृतप्रायमिति स्वरूपज्ञानार्थं स्वस्वरूपं स्वविभूतिरूपं वदन् पार्थं श्रवणार्थं सावधानतया सम्मुखीकुर्वन् प्रतिजानीते -- श्रीभगवानुवाच भूय एवेति। हे महाबाहो भजनौपयिककृपाशक्तिमन् भूय एव पुनरपि मम वचनश्रवणेन प्रीयमाणाय परमानन्दं प्राप्नुवते ते हितकाम्यया यदहं वक्ष्यामि तत् परमं परो मीयते ज्ञायतेऽनेनेति परमार्थरूपमुत्कृष्टं मे वचः शृणु। प्रीयमाणाय इति पदेनान्येभ्योऽवक्तव्यत्वं गोप्यत्वं च ज्ञापितम्। हितकाम्यया इतिपदेन परमकृपा दर्शिता।
 </details>
 </details>
 
@@ -690,16 +581,10 @@ A. The promised glory is described.
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-ऐश्वरं ज्ञापयित्वोचे भक्तिं यत् सप्तमादिषु ।  
-स-रहस्यं तद् एवोक्तं दशमे स-विभूतिकम् ॥
-
 आराध्यत्व-ज्ञान-कारणम् ऐश्वर्यं यद् एव पूर्वत्र सप्तमादिषूक्तम् । तद् एव स-विशेषं भक्ति-मताम् आनन्दार्थं प्रपञ्चयिष्यन् परोक्ष-वादा ऋषयः परोक्षं च मम प्रियम् [भ्प् ११।२१।३५] इति न्यायेन किञ्चिद् दुर्बोधतयैवाह भूय इति । पुनर् अपि राज-विद्या-राज-गुह्यम् इदम् उच्यते इत्य् अर्थः । हे महाबाहो ! इति यथा बाहु-बलः सर्वाधिक्येन त्वया प्रकाशितम्, तथैवैतद् बुद्ध्या बुद्धि-बलम् अपि सवार्धिक्येन प्रकाशयितव्यम् इति भावः । शृण्व् इति शृण्वन्तम् अपि तं वक्ष्यमाणे ऽर्थे सम्यग् अवधारणार्थम् । परमं पूर्वोक्ताद् अप्य् उत्कृष्टम् । ते त्वाम् अतिविस्मितीकर्तुं क्रियार्थोपपदस्य च [पाण् २।३।१४] इति चतुर्थी । यतः प्रीयमाणाय प्रेमवते ॥१॥
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
-
-सप्तमादौ निजैश्वर्यं भक्ति-हेतुं यद् ईरितम् ।  
-विभूति-कथनेनात्र दशमे तत् प्रपुष्यते ॥
 
 पूर्व-पूर्वत्र स्वैश्वर्य-निरूपण-सम्भिन्ना सपरिकरा स्व-भक्तिर् उपदिष्टा । इदानीं तस्या उत्पत्तये विवृद्धये च स्वासाधरणीः प्राक् सङ्क्षिप्योक्ताः स्व-विभूति-विस्तरेण वर्णयिष्यन् भगवान् उवाच भूय इति । हे महाबाहो ! भूय एव पुनर् अपि मे परमं वचः शृणु । शृण्वन्तं प्रति शृण्व् इत्य् उक्तिर् उपदेश्ये ऽर्थे समवधानाय । परमं श्रीमत् मद्-दिव्य-विभूति-विषयकं यद् वचस् ते तुभ्यम् अहं हित-काम्यया वक्ष्यामि । क्रियार्थोपपद इत्य् आदि सूत्राच् चतुर्थी । विज्ञम् अपि त्वां विस्मितं कर्तुम् इत्य् अर्थः । हित-काम्यया मद्-भक्त्य्-उत्पत्ति-तद्-वृद्धि-रूप-त्वत्-कल्याण-वाञ्छा । ते कीदृशायेत्य् आह प्रीयमाणायेति पीयूष-पानाद् इव मद्-वाक्यात् प्रीतिं विन्दते ॥१॥
 </details>
@@ -714,7 +599,7 @@ A. The promised glory is described.
 
 <details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
 
-तदेवं सप्तमाष्टमाध्याययोर्भजनीयस्य परमेश्वरस्वरूपस्य भक्तिप्राप्यतयोक्तस्यैव नवमेऽध्याये ज्ञानमाहात्म्यकथनपूर्वकंमभक्तनिन्दया भक्तानां परमफलानिरूपणेन च भक्तेर्माहात्म्यं द्योतितमिदानीं भक्त्युत्पत्तये तद्वृद्धये च निरङ्कुशं स्वैश्वर्यं वक्तुं तावदुक्तस्यापि महिम्नो बहुभिर्दुर्ज्ञेयत्वात्स्वभक्तहिताकाङ्क्षया पुनर्जुनं संबोधयति(न् ?) श्रीभगवानुवाच-भूय एवेति । भूय एव पुनरपि हे महाबाहो मे मदीयं परमं प्रकृष्टं सपरिकरपरमतत्त्वप्रकाशकं वचो वाक्यं मम महिमानं श्रुत्वा प्रीयमाणाय अमृतपानेनैव निरतिशयप्रीतिमते ते तुभ्यं हितकाम्यया भक्तिप्राप्तिवृद्धिरूपत्वद्धितकामनया यदहं वक्ष्यामि तदेकाग्रेण मनसा शृणु ।
+इिदानीं भक्त्युत्पत्तये तद्वृद्धये च निरङ्कुशं स्वैश्वर्यं वक्तुं तावदुक्तस्यापि महिम्नो बहुभिर्दुर्ज्ञेयत्वात्स्वभक्तहिताकाङ्क्षया पुनर्जुनं संबोधयति(न् ?) श्रीभगवानुवाच-भूय एवेति । भूय एव पुनरपि हे महाबाहो मे मदीयं परमं प्रकृष्टं सपरिकरपरमतत्त्वप्रकाशकं वचो वाक्यं मम महिमानं श्रुत्वा प्रीयमाणाय अमृतपानेनैव निरतिशयप्रीतिमते ते तुभ्यं हितकाम्यया भक्तिप्राप्तिवृद्धिरूपत्वद्धितकामनया यदहं वक्ष्यामि तदेकाग्रेण मनसा शृणु ।
 </details>
 
 <details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
@@ -764,8 +649,6 @@ A. The promised glory is described.
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said: Hear again, O Mighty-armed one, My supreme word, which I, wishing your welfare, shall tell you who take delight in it.
-
-The glories of the Lord have previously been stated in brief in chapters seven, etc. In the tenth these are being expanded for the vision of God in everything.
 
 Thus in the three chapters, the seventh and the next two, the form of the Lord which is to be worshipped has been determined. And His glories have been briefly stated in the seventh chapter in, 'I am, O son of Kunti, sapidity in waters', etc. (VII. 8) and the following verses. In the eighth chapter in the verse, "What is that Brahman, what is Adhyātma", etc. (VIII. 1) and the next one seven entities have been introduced by Arjuna. They are verily glories of the Lord, since it is mentioned, "Those who know Me together with what concerns beings", etc. (VII. 30). In the ninth chapter in, "I am Kratu, I am Yajna", etc. (IX. 16( and the following verses, His glories have been pointed out. Now in order to delineate those very glories and state that devotion to the Lord must be practised, the Blessed Lord said: Hear again, etc. O mighty-armed one, one whose hands are mighty, dexterous in the performance of one's duty like fighting, and service to the great, hear again My word. What kind of word? Supreme word, word relating to the supreme Truth, which I, wishing your welfare, shall tell you who take delight in My words as in nectar.
 </details>
@@ -867,8 +750,6 @@ Again, O mighty-armed, hear thou My supreme word, that, desiring thy welfare, I 
 </details>
 
 <details><summary>गोरक्षपुर-अनुवादः</summary>
-
-सम्बन्ध—गीताके सातवें अध्यायसे लेकर नवें अध्यायतक विज्ञानसहित ज्ञानका जो वर्णन किया गया, उसके बहुत गम्भीर हो जानेके कारण अब पुनः उसी विषयको दूसरे प्रकारसे भलीभाँति समझानेके लिये दसवें अध्यायका आरम्भ किया जाता है। यहाँ पहले श्लोकमें भगवान् पूर्वोक्त विषयका ही पुनः वर्णन करनेकी प्रतिज्ञा करते हैं—
 
 _श्रीभगवान् बोले—_ हे महाबाहो! फिर भी मेरे परम रहस्य और प्रभावयुक्त वचनको सुन,[१] जिसे मैं तुझ अतिशय प्रेम रखनेवालेके लिये हितकी इच्छासे कहूँगा॥१॥  
 सम्बन्ध—पहले श्लोकमें भगवान्ने जिस विषयपर कहनेकी प्रतिज्ञा की है, उसका वर्णन आरम्भ करते हुए वे पहले पाँच श्लोकोंमें योगशब्दवाच्य प्रभावका और अपनी विभूतिका संक्षिप्त वर्णन करते हैं—

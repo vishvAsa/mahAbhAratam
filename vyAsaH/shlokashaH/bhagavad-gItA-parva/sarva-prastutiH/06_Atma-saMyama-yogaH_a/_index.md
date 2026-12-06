@@ -74,6 +74,156 @@ title = "+०६ आत्म-संयम-योगः अ"
 
 </details>
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+At the close of the next preceding Discourse, Dhyána-Yoga—Yoga by meditation,—which is the proximate means to right knowledge has been taught in a few aphoristic verses (v. 27-29). Here commences the Sixth Discourse which occupies the position of a commentary thereon. Now, action, (karma) is an external aid to Dhyâna-Yoga; and a grihastha, (householder) on whom action is enjoined, should perform it till he is able to attain to Dhyàna-yoga; and bearing this in mind, the Lord extols action in vi. 1.
+
+(Objection) :—[^ms_6_1_1]Now, since action which is enjoined should be performed throughout life, what is the meaning of the limitation, ‘till he is able to attain to Dhyàna-Yoga’?
+
+[^ms_6_1_1]: The Samuchchaya-Vâdin maintains that knowledge should be conjoined with action if it should produce the intended result.
+
+(Answer) :—This objection does not apply here, because of the specification that, ‘for the sage who wishes to attain to Yoga, action is the means’ (vi. 3); and because it is also said that he who has attained Yoga has only to resort to renunciation (sama). If it were meant that each of them—he who wishes to attain to Yoga as well as he who has attained to Yoga—should resort to both action and renunciation, then it would be useless to specify that action and renunciation are respectively intended for him who wishes to attain Yoga and for him who has attained Yoga, or to divide them into two distinct classes.
+
+(The opponent):—Among religious devotees (àsramins=grihasthas), one class comprises persons who wish to attain Yoga, another class comprises persons who have already attained Yoga, while the rest are those who neither wish to attain Yoga nor have attained Yoga; and it is but right that the first two classes should be specified and shown separately as distinguished from the third. [^ms_6_1_2]
+
+[^ms_6_1_2]: The opponent drives at this conclusion, that while the first and third classes of aspirants are bound to perform Karma, those who have attained Yoga should not, as belonging to the order of grihasthas, renounce Karma, though they may practise Yoga with a view to realise the true nature of the Self.
+
+(Answer):—No; the words ‘for the same devotee (in vi. 3) and the repetition of ‘yoga’ in the clause ‘when he has attained to Yoga’ imply this, that the same person who at first wished to attain to Yoga has only to renounce action when he has attained Yoga, this renunciation leading to the fruition of Yoga. Thus, no action forms a necessary duty throughout life.
+
+Failures in Yoga are also spoken of here (vi. 37, 38). If, in the Sixth Discourse, Yoga were meant for a grihastha, then there could be no occasion for the supposition of his ruin, inasmuch as he, though a failure in Yoga, may obtain the fruit of Karma. An action done, whether interested (kàmya), or obligatory and disinterested (nitya), must produce its effect;—(it cannot of course produce) moksha, which, being eternal, cannot be produced by an action. We have also said [^ms_6_1_3] that the obligatory duty (nitya-karma), as taught by so great an authority as the Veda, must produce a result of its own, since, otherwise, the Veda would serve no purpose. Neither would it be proper to speak of a grihastha as a failure in both ways; for he would still perform Karma and there would therefore be no occasion for a failure therein.
+
+[^ms_6_1_3]: Vide commentary on iv. 18.
+
+(The opponent):—The Karma which has been done has been offered to the Lord; wherefore, such Karma can bring in no result to the author.
+
+(Answer):—No; for, the offering of Karma to the Lord must lead to still greater results.
+
+(The opponent):—It leads only to moksha.—The offering of all actions to the Lord, when conjoined with Yoga, leads to moksha and to no other result; but, since he has failed in Yoga, it is but right to suppose that such a man will be ruined.
+
+(Answer):—No; for, the verses vi. 10, 14, enjoin renunciation of action. It is not possible to think of any kind of wife's aid at the time of Dhyâna; if it were possible, then it might be argued that loneliness is enjoined (vi. 10) with a view to prohibit that aid[^ms_6_1_4]. And what is taught in vi. 10—"without desire, without property"—is not compatible with the life of a grihastha. The question (vi. 38), too, regarding him who may prove a failure in both ways would not arise.
+
+[^ms_6_1_4]: That is to say, Dhyâna-Yoga as taught in the sequel is not meant for a grihastha who is engaged in works; for he cannot fulfil the conditions laid down in vi. 10, 14, etc.
+
+(The opponent):—In vi. 1, a man of action (Karmin) is said to be both a Samnyâsin and a Yogin, and it is further said that he who does no action or keeps no fire cannot be a Yogin or a Samnyâsin.
+
+(Answer):—No; vi. 1, merely extols the abandonment of attachment for results of actions, performance of which forms an external aid (bahiraṅga) to Dhyâna-Yoga, (i. e. which leads one to Dhyâna-Yoga in due course).—It is not he alone who is without fire and without action that is both a Saṃnyâsin and a Yogin, but also one devoted to action, who, abandoning attachment for the results of actions, performs them for the purification of the mind (sattva-śuddhi). Thus by way of praise the latter is said to be a Saṃnyâsin and a Yogin. It is, moreover, not proper to hold that one and the same proposition,[^ms_6_1_5] both praises the abandonment of attachment for results of actions and forbids the fourth order. Further, the Lord cannot contradict the śruti, the smṛiti, the Purâṇas, the Itihâsa and the Yoga-śâstras, which clearly teach that a man who is without fire and without action—i.e who is literally a saṃnyâsin—is a Saṃnyâsin and a Yogin. To forbid the fourth order would contradict what the Lord Himself teaches in iv. 13, xii. 16, 19, ii. 71.
+
+[^ms_6_1_5]: Vide note † on p. 140.
+
+Therefore, for the sage who wishes to attain Yoga and has already entered on the career of a gṛihastha, action (such as the Agnihotra) performed without a desire for its fruit becomes, by way of purifying the mind, a means to Dhyâna-Yoga. On this ground he is said to be a Saṃnyâsin and a Yogin by way of praise.
+</details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी) - अवतारिका</summary>
+
+चित्ते शुद्धेऽपि न ध्यानं विना संन्यासमात्रतः। मुक्तिः स्यादिति षष्ठेऽस्मिन्ध्यानयोगो वितन्यते॥1॥
+</details>
+
+<details><summary>मधुसूदन-सरस्वती - अवतारिका</summary>
+
+योग-सूत्रं त्रिभिः श्लोकैः पञ्चमान्ते यवदीरितम्। षष्ठस् त्वारभ्यते ऽध्यायस् तद् व्याख्यानाय विस्तरात्॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/_index.md">
+
+<details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>Govindacharya</summary>
+
+Karma-yoga with all its constituents has so far been expounded. The rules for the practice of yoga or meditation to secure ātma-vision, through Jñāna-yoga and Karma-yoga, will now be declared.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/_index.md">
+
+<details open><summary><h2>मध्वः …{Loading}…</h2></summary>
+<details><summary>Subba Rau</summary>
+
+In verse 49 of the Second Adhyaya an account of Yoga has been promised. The Yoga which is to be dwelt upon in the next six chapters is the means of knowing the glorious Lord. It is of two kinds, viz. : (1) Karmayoga, how to perform duties and what their performance means; (2) Dhyanayoga, contemplation as a means of securing direct knowledge of God. Of these the first is an external and preliminary condition for knowledge; so it has been briefly described ( ) in the Second, and more fully in the Third and subsequent Chapters. Now as the result of Karmayoga and the immediate step towards knowledge--which step is about to be explained—Samadhiyoga briefly referred to in verse 27 of the preceding Chapter is fully expounded in this Adhayaya.
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+स्पर्शान् कृत्वेति समाधेरुक्तत्वात्पुनरुक्तिदोष इत्यत आह– पञ्चमान्त इति ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/_index.md">
+
+<details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
+<details><summary>वल्लभः - मूलम्</summary>
+
+उक्तौभयैकार्थसिद्धिरात्मसंयमधर्मतः। भवत्येवमिदं वक्तुं पार्थायाह हरिः पुनः॥1॥
+</details>
+
+<details><summary>पुरुषोत्तमः</summary>
+
+कृत्वाऽपि सर्वसन्न्यासं जडवच्चरणादिह।  
+  
+न भक्तिं प्राप्नुयात्तस्माद्ध्यानयोगमुवाच ह॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/06_Atma-saMyama-yogaH_a/_index.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+षष्ठेषु योगिनो योग-प्रकार-विजितात्मनः ।  
+मनसश् चञ्चलस्यापि नैश्चल्योपाय उच्यते ॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+षष्ठे योग-विधिः कर्म-शुद्धस्य विजितात्मनः ।  
+स्थैर्योपायश् च मनसो ऽस्थिरस्यापीति कीर्त्यते ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/06_Atma-saMyama-yogaH_a/_index.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+पञ्चमेऽध्याये कर्मयोगो ज्ञानयोगश्च सप्रशंसं निरूपितः । तदन्तरङ्गो ध्यानयोगस्तदन्ते संक्षेपेण द्वाभ्यां श्लोकाभ्यां निरूपितः । तद्विस्तारार्थं षष्ठाध्यायारम्भः ।
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+( षष्ठाध्यायप्रतिपाद्यनिरूपणम्  )
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/_index.md">
+
+<details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even though the mind be purified, yet without meditation Liberation cannot result from mere renunciation (of action); hence the Yoga of meditation is expounded in this sixth (chapter).
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/06_Atma-saMyama-yogaH_a/_index.md">
+
+<details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सम्बन्ध—पाँचवें अध्यायके आरम्भमें अर्जुनने ‘कर्मसंन्यास’ (सांख्ययोग) और ‘कर्मयोग’—इन दोनोंमेंसे कौन-सा एक साधन मेरे लिये सुनिश्चित कल्याणप्रद है? यह बतलानेके लिये भगवान्से प्रार्थना की थी। इसपर भगवान्ने दोनों साधनोंको कल्याणप्रद बतलाया और फलमें दोनोंकी समानता होनेपर भी साधनमें सुगमता होनेके कारण ‘कर्मसंन्यास’ की अपेक्षा ‘कर्मयोग’-की श्रेष्ठताका प्रतिपादन किया। तदनन्तर दोनों साधनोंके स्वरूप, उनकी विधि और उनके फलका भलीभाँति निरूपण करके दोनोंके लिये ही अत्यन्त उपयोगी एवं परमात्माकी प्राप्तिका प्रधान उपाय समझकर संक्षेपमें ध्यानयोगका भी वर्णन किया; परंतु दोनोंमेंसे कौन-सा साधन करना चाहिये, इस बातको न तो अर्जुनको स्पष्ट शब्दोंमें आज्ञा ही की गयी और न ध्यानयोगका ही अंग- प्रत्यंगोंसहित विस्तारसे वर्णन हुआ। इसलिये अब ध्यानयोगका अंगोंसहित विस्तृत वर्णन करनेके लिये छठे अध्यायका आरम्भ करते हुए सबसे पहले अर्जुनको भक्तियुक्त कर्मयोगमें प्रवृत्त करनेके उद्देश्यसे कर्मयोगकी प्रशंसा करते हैं—
+</details>
 </details>
 
 </div>

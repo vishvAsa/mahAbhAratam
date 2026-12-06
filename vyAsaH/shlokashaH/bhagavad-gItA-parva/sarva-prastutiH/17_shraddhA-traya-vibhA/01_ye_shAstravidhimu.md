@@ -40,37 +40,6 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-देवासुर-विभागोक्ति-मुखेन प्राप्य-तत्त्व-ज्ञानं तत्-प्राप्त्य्-उपाय-ज्ञानं च वेदैक-मूलम् इत्य् उक्तम्।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-॥17.1॥ उक्त-शेषतया सप्तदशम् अवतारयितुम् उक्तम् उद्गृह्णाति -- **देवासुरेति**।
-</details>
-</details>
-
-इदानीम् अशास्त्र-विहितस्यासुरत्वेनाफलत्वं,  
-शास्त्र-विहितस्य च गुणतस् त्रैविध्यं,  
-शास्त्र-सिद्धस्य लक्षणं चोच्यते।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-प्रकृतस्य मुख-भेदेन प्रपञ्चन-परतया सङ्गतिम् आह -- **इदानीम्** इति।  
-हेयोपादेय-व्यवस्थायाः शास्त्रैक-मूलत्वोक्ति-समनन्तरम् इत्य् अर्थः।
-
-> अशास्त्रम् आसुरं कृत्स्नं शास्त्रीयं गुणतः पृथक्।  
-> लक्षणं शास्त्र-सिद्धस्य त्रिधा सप्तदशोदितम्॥ \[गी.सं.21\]
-
-इति सङ्ग्रह-श्लोकं विवृणोति -- **अशास्त्र-विहितस्येत्यादिना**।  
-अत्र सामान्यतो विशेषतश् च शास्त्रीयार्थ-विभजनम् अध्यायानुवृत्तार्थः।  
-"सप्तदशोदितम्" इत्य् एतत् सङ्ग्रह-श्लोक-वाक्य-त्रये ऽपि प्रत्येकम् अन्वेतव्यम्।  
-"एतत् सर्वं सप्तदशोदितम्" इति सर्वोपसंहारेण वा ऽन्वयः।
-</details>
-</details>
-
 तत्राशास्त्र-विहितस्य निष्फलत्वम् अजानन्न् अशास्त्र-विहिते श्रद्धा-संयुक्ते यागादौ  
 सत्त्वादि-निमित्त-फल-भेद-बुभुत्सया अर्जुनः पृच्छति --
 
@@ -156,14 +125,6 @@ Thus estioned, the Lord, for affirming the futility of faith and of sacrifices n
 
 'How is that Sacrifice characterized, Kṛishṇa! which by men, is done in faith (śraddhā), but incompatible with Śāstra's canons?'
 
-‘Lecture Sev’nteenth; ‘what Law bids not’s from rebels, vain.’  
-‘Law, suiting qual’ties bids;’ ‘what’s bid three-marked,’ says plain.’  
-Śrī Yogi S. Pārthasārathi Aiyangār.
-
-BY a treatment of the two classes of the Divine and the Non-divine natures, it has been shown that a knowledge regarding the truth of the Goal (for man), and knowledge regarding the Means by which to reach that Goal, are based solely on the Vedas, (Vide., Stanza: 24, Lecture XVI).
-
-And now, it will be shown, (1) that works performed in contravention of Śāstra,—being of the nature of the Non-divine,—prove abortive; (2) that works (etc.,) performed in accordance with Śāstra, are by reason of their nature, (or motive with which they are performed), divisible into three kinds; and (3) what (or how) are such works known to be in agreement with Śāstra.
-
 Arjuna, forgetting the abortiveness of works done, in contravention to Śāstra, asks to know how such works Yāgas etc—if performed in faith,—differ in their fruits, as may be characterizable by the several qualities (guṇas) Satvam etc:
 
 What is that (spiritual) status (nishṭhā) which consists in one renouncing Śāstrā's biddings, but who yet performs a Sacrifice in full faith.—Is that characterizable as falling under any one of the three qualities (of matter) Satvam, or Rajas or Tamas?
@@ -172,171 +133,6 @@ What is that (spiritual) status (nishṭhā) which consists in one renouncing Ś
 <details><summary>नरसिंहन् (En)</summary>
 
 [[P1]] Sloka 17.1 17.1
-
-भाष्यावतारिका  
-देवासुरविभागोक्तिमुखेन  
-देवासुरविभागोक्तिमुखेन प्रा  
-प्रा  
-प्राप्यतत्त्वज्ञानं  
-प्यतत्त्वज्ञानं  
-प्यतत्त्वज्ञानं तत्प्राप्त्युपायज्ञानं  
-तत्प्राप्त्युपायज्ञानं  
-तत्प्राप्त्युपायज्ञानं च वेदैकमूलम्  
-वेदैकमूलम्  
-वेदैकमूलम् इति  
-इति  
-इति उक्तम्  
-उक्तम्  
-उक्तम् । इदानीम्  
-इदानीम्  
-इदानीम् अशास्त्र  
-अशास्त्र  
-अशास्त्रविहितस्य  
-विहितस्य  
-आसुरत्वेन  
-आसुरत्वेन अफलत्वं  
-अफलत्वं  
-, शास्त्रविहितस्य  
-शास्त्रविहितस्य  
-शास्त्रविहितस्य च गुणतः  
-गुणतः  
-गुणतः त्रैविध्यंत्रै  
-विध्यंत्रै  
-विध्यं, शास्त्रसिद्धस्य  
-शास्त्रसिद्धस्य  
-शास्त्रसिद्धस्य लक्षणं  
-लक्षणं  
-लक्षणं च उच्यते  
-उच्यते  
-उच्यते । तत्रतत्रतत्रतत्र अशास्त्रविहितस्य  
-अशास्त्रविहितस्य  
-निष्फलत्वम्  
-निष्फलत्वम् अजानन्  
-अजानन्  
-अजानन् अशास्त्रविहिते  
-अशास्त्रविहिते  
-अशास्त्रविहिते श्रद्धासंयुक्ते  
-श्रद्धासंयुक्ते  
-श्रद्धासंयुक्ते यागादौ  
-यागादौ  
-यागादौ सत्त्वादिनिमित्त  
-सत्त्वादिनिमित्त  
--फलभेद  
--बुभुत्सया  
-बुभुत्सया अर्जुनः  
-अर्जुनः  
-अर्जुनः पृच्छति  
-पृच्छति  
-पृच्छति –  
-देवासुरविभागोक्तिमुखेन  
-देवासुरविभागोक्तिमुखेन प्रा  
-प्रा  
-प्राप्यतत्त्वज्ञानं  
-प्यतत्त्वज्ञानं  
-प्यतत्त्वज्ञानं तत्प्राप्त्युपायज्ञानं  
-तत्प्राप्त्युपायज्ञानं  
-तत्प्राप्त्युपायज्ञानं च वेदैकमूलम्  
-वेदैकमूलम्  
-वेदैकमूलम् इति  
-इति  
-इति उक्तम्  
-उक्तम्  
-उक्तम् – Bhagavan taught the  
-
-Bhagavan taught the division of devas and asuras and through that he taught that the source of knowledge of reality that is to be attained and the knowledge of the means to attain that goal that is to be attained and the knowledge of the means to attain that goal is only Vedas. is only Vedas.
-
-इदानीम्  
-इदानीम् अशास्त्रविहितस्य  
-अशास्त्रविहितस्य  
-अशास्त्रविहितस्य आसुरत्वेन  
-आसुरत्वेन  
-आसुरत्वेन अफलत्वं  
-अफलत्वं  
-
-,- And now the fact that what is not ordained in shastra is aasura and hence does not yield any fruits,
-
-शास्त्रविहितस्य  
-शास्त्रविहितस्य च गुणतः  
-गुणतः  
-गुणतः त्रैविध्यंत्रै  
-विध्यंत्रै  
-विध्यं, - and what is ordained in shastras are of three types baed  
-
-and what is ordained in shastras are of three types baed and what is ordained in shastras are of three types baed on the on the three qualities satva, rajas and tamas,
-
-शास्त्रसिद्धस्य  
-शास्त्रसिद्धस्य लक्षणं  
-लक्षणं  
-लक्षणं च उच्यते  
-उच्यते  
-उच्यते – and the definition of  
-
-and the definition of and the definition of what is established in shastra what is established in shastra what is established in shastra – all these are all these are going to be told.
-
-तत्रतत्रतत्रतत्र अशास्त्रविहितस्य  
-अशास्त्रविहितस्य  
-अशास्त्रविहितस्य निष्फलत्वम्  
-निष्फलत्वम्  
-निष्फलत्वम् अजानन्  
-अजानन्  
-अजानन् – Not  
-
-ot ot being being being aware of the futility of performin aware of the futility of performin aware of the futility of performing karmas in a g karmas in a way opposed to what is ordained in shastra,
-
-अशास्त्रविहिते  
-अशास्त्रविहिते श्रद्धासंयुक्ते  
-श्रद्धासंयुक्ते  
-श्रद्धासंयुक्ते यागादौ  
-यागादौ  
-यागादौ – while performing yaga and other karmas not as per what is  
-
-while performing yaga and other karmas not as per what is ordained in shastra but with lot of shraddha,
-
-सत्त्वादिनिमित्त  
--फलभेद  
--बुभुत्सया  
-बुभुत्सया अर्जुनः  
-अर्जुनः  
-अर्जुनः पृच्छति  
-पृच्छति  
-पृच्छति – Arj  
-
-Arj Arjuna wa una wa una wanted to know the difference in fruits ted to know the difference in fruits according to satva, rajas and tamas in such karmas and asks Bhagavan Krishna about it.
-
-Aspects which are related to and coming under the दैवासुर विभाग are addressed here.  
-
-Page 1 of 48 [[P2]] Bhagavad Yamunacharya says in Gitartha Sangraha the summary of this chapter thus –
-
-अशास्त्रमासुरं कृत्स्नं शास्त्रीयं गुणत: पृथक् । लक्षणं शास्त्रसिद्धस्य त्रिधा सप्तदशोदितम् (गी.सं. 21). The meaning of  
-this sloka is explained in bhashya as इदानीम् अशास्त्रविहितस्य आसुरत्वेन अफलत्वं, शास्त्रविहितस्य च गुणतः त्रै  
-विध्यं, शास्त्रसिद्धस्य लक्षणं च उच्यते.  
-Bhagavan said ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि (16-24) Whatever one accepts or rejects  
-should be according to shastra only. So only after studying the shastra the question of हेय and  
-उपादेय arises. Hence the doubt is how can this question ये शास्त्रविधिमुत्सृज्य यजन्ते - that what is the  
-fruit for karmas which are अशास्त्र, is it relevant? Answer to that is indicated in bhashya as  
-अशास्त्रविहितस्य निष्फलत्वम् अजानन् – he was not aware that such karmas that are not as ordained in  
-
-shastra are futile he is asking the question.
-
-Swamy Deshikan explains the thinking behind Arjuna’s question – प्रेक्षावतां स्वत: प्रयोजने तदुपाये वा  
-बुभुत्सा – people who observe others doing something would then like to do it themselves for their  
-
-use. We see in this world people trying to do themselves farming or treating diseases etc. and many times they succeed in attaining the desired. Even shastriya karmas are learnt from seeing others perform only. And whatever is done cannot be without some fruit. Otherwise no one would do any karma seeing others. And if one performs with lot of shraddhaa, even if some
-
-अङ्गवैकल्य (deficiency/imperfection) is there, there should be some fruit for the work done  
-because it is being done with lot of shraddhaa. So what was told earlier as य: शास्त्रविधिमुत्सृज्य  
-वर्तते कामकारत: । न स सिद्धिमवाप्नोति न सुखं न परां गतिम् । should that be taken to mean that one would  
-
-not get great benefits but the karma done should yield some benefits if done with shraddhaa –
-
-etc. this is what is the thinking in the mind of Arjuna. Yaaga told includes दान, देवपूजा and all that.  
-श्रद्धासंयुक्ते यागादौ - The word श्रद्धयान्विता: which is कर्तृविशेषण (adjective) is explained as क्रियाविशेषण  
-
-(adverb) here to show that the doubt is valid – the karmas such as Yaaga and others which are performed with shraddha – how can they not yield any fruit?
-
-Arjuna wants to know if one has श्रद्धा should not there be some benefit for it, though karmas are  
-
-not performed as told in shastra?
 
 अर्जुन  
 अर्जुन उवाच  
@@ -748,7 +544,6 @@ Therefore, by 'those who, endued with faith, adore by ignoring the injunctions o
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -766,9 +561,7 @@ Therefore, by 'those who, endued with faith, adore by ignoring the injunctions o
 
 <details><summary>धनपतिः</summary>
 
-॥17.1॥ गीता-भाष्य-प्राकाशेन जगद्-उद्धारकौ परौ।  
-वन्दे परस्-परात्मानौ देवौ श्री-कृष्ण-शंकरौ॥  
-यः शास्त्रविधिमुत्सृत्य;तस्माच् छास्त्रं प्रमाणं ते इति भगवद्-वाक्यात् ये शास्त्रविधिं परित्यज्य  
+॥17.1॥ यः शास्त्रविधिमुत्सृत्य;तस्माच् छास्त्रं प्रमाणं ते इति भगवद्-वाक्यात् ये शास्त्रविधिं परित्यज्य  
 काम-कारतः प्रवृत्तास् ते नास्तिका असुराः; ये तु शास्त्रविधिमनुरुध्य विहितानुष्ठानाय प्रतिषिद्ध-प्रहाणाय च श्रद्-दधानतया प्रवृत्तास् ते आस्तिकाः सुरा इति ज्ञात्वा श्रद्धावतां शास्त्रानबिज्ञानां निष्ठां जिज्ञासुर् अर्जुन उवाच।  
 ये केचिद् असुराणां देवानां च विशेषणैर् अविशेषिताः शास्त्रविधिं श्रुतिस्भृत्यादि-शास्त्र-विधानम् उत्सृज्यालस्यादिना ऽपश्यन्तो वृद्ध-व्यवहाराद् एव श्रद्धया आस्तिक्य-बुद्य्धान्विताः संयुक्ताः सन्तो देवादीन्यजन्ति पूजयन्ति।  
 ये तु किंचिच्छास्त्र-विधिमुपलभमाना एवाश्रद्ध-धानतया तम् उत्सृज्यायथा-विधि देवादीन् पूजयन्ति तेत्र न गृह्यन्ते। श्रद्धयान्विता इति विशेणात्।  
@@ -922,10 +715,7 @@ Whoso: not exactly specified. It must refer to those who, endued with faith, i. 
 
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
-॥17.1॥ उक्ताधिकारहेतूनां श्रद्धा मुख्या तु सात्त्विकी। इति सप्तदशे गौणश्रद्धाभेदस्त्रिधोच्यते॥1॥  
-  
-पूर्वाध्यायान्तेयः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः। न स सिद्धिमवाप्नोति इत्यनेन शास्त्रोक्तविधिमुत्सृज्य कामकारेण वर्तमानस्य ज्ञानेऽधिकारो नास्तीत्युक्तम्। तत्र शास्त्रविधिमुत्सृज्य कामकारं विना श्रद्धया वर्तमानानां किमधिकारोऽस्ति नास्ति वेति बुभुत्सया अर्जुन उवाच **-- य इति।** अत्र शास्त्रविधिमुत्सृज्य यजन्ते इत्यनेन शास्त्रार्थं बुध्वा तमुल्लङ्घ्य वर्तमानाश्च गृह्यन्ते; तेषां श्रद्धया यजनानुपपत्तेः। आस्तिक्यबुद्धिर्हि श्रद्धा। न चासौ शास्त्रज्ञानवतां शास्त्रविरुद्धेऽर्थे संभवति। तानेवाधिकृत्यत्रिविधा भवति श्रद्धा;यजन्ते सात्त्विका देवान् इत्याद्युत्तरानुपपत्तेश्च। अतो नात्र शास्त्रातिलङ्घिनो गृह्यन्ते अपितु क्लेशबुद्ध्या आलस्याद्वा शास्त्रार्थज्ञाने प्रयत्नमकृत्वा केवलमाचारपरम्परावशेन श्रद्धया क्वतिद्देवताराधनादौ प्रवर्तमाना गृह्यन्ते। अतोऽयमर्थःये शास्त्रविधिमुत्सृज्य दुःखबुद्ध्या आलस्याद्वा अनादृत्य केवलमाचारप्रामाण्येन श्रद्धयान्विताः सन्तो यजन्ते तेषां तु का निष्ठा का स्थितिः क आश्रयः तामेव विशेषेण पृच्छति किं सत्त्वं; आहो किं वा रजः; अथवा तम इति। तेषां तादृशी देवपूजादिप्रवृत्तिः किं सत्त्वसंश्रिता रजःसंश्रिता वा तमःसंश्रिता वेत्यर्थः। श्रद्धायाः सात्त्विकत्वात्; क्लेशबुद्ध्या आलस्येन च शास्त्रानादरस्य च राजसतामसत्वात्त्रेधा संदेहः। यदि सत्त्वभावसंश्रितास्तर्हि तेषामपि सात्त्विकत्वाद्यथोक्तात्मज्ञानेऽधिकारः स्यात् अन्यथा नेति प्रश्नतात्पर्यार्थः।
-
+॥17.1॥ पूर्वाध्यायान्तेयः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः। न स सिद्धिमवाप्नोति इत्यनेन शास्त्रोक्तविधिमुत्सृज्य कामकारेण वर्तमानस्य ज्ञानेऽधिकारो नास्तीत्युक्तम्। तत्र शास्त्रविधिमुत्सृज्य कामकारं विना श्रद्धया वर्तमानानां किमधिकारोऽस्ति नास्ति वेति बुभुत्सया अर्जुन उवाच **-- य इति।** अत्र शास्त्रविधिमुत्सृज्य यजन्ते इत्यनेन शास्त्रार्थं बुध्वा तमुल्लङ्घ्य वर्तमानाश्च गृह्यन्ते; तेषां श्रद्धया यजनानुपपत्तेः। आस्तिक्यबुद्धिर्हि श्रद्धा। न चासौ शास्त्रज्ञानवतां शास्त्रविरुद्धेऽर्थे संभवति। तानेवाधिकृत्यत्रिविधा भवति श्रद्धा;यजन्ते सात्त्विका देवान् इत्याद्युत्तरानुपपत्तेश्च। अतो नात्र शास्त्रातिलङ्घिनो गृह्यन्ते अपितु क्लेशबुद्ध्या आलस्याद्वा शास्त्रार्थज्ञाने प्रयत्नमकृत्वा केवलमाचारपरम्परावशेन श्रद्धया क्वतिद्देवताराधनादौ प्रवर्तमाना गृह्यन्ते। अतोऽयमर्थःये शास्त्रविधिमुत्सृज्य दुःखबुद्ध्या आलस्याद्वा अनादृत्य केवलमाचारप्रामाण्येन श्रद्धयान्विताः सन्तो यजन्ते तेषां तु का निष्ठा का स्थितिः क आश्रयः तामेव विशेषेण पृच्छति किं सत्त्वं; आहो किं वा रजः; अथवा तम इति। तेषां तादृशी देवपूजादिप्रवृत्तिः किं सत्त्वसंश्रिता रजःसंश्रिता वा तमःसंश्रिता वेत्यर्थः। श्रद्धायाः सात्त्विकत्वात्; क्लेशबुद्ध्या आलस्येन च शास्त्रानादरस्य च राजसतामसत्वात्त्रेधा संदेहः। यदि सत्त्वभावसंश्रितास्तर्हि तेषामपि सात्त्विकत्वाद्यथोक्तात्मज्ञानेऽधिकारः स्यात् अन्यथा नेति प्रश्नतात्पर्यार्थः।
 </details>
 </details>
 
@@ -947,8 +737,6 @@ Whoso: not exactly specified. It must refer to those who, endued with faith, i. 
 <details><summary>Subba Rau</summary>
 
 Arjuna said: But what is the position or course, O Krishna, for those who without attending to the Sastraic rules, worship with faith alone, is it Satva, Rajas, or Tamas?
-
-In the fourteenth Adhyaya from verse 19 it has been said that all modifications are the effect of gunas. The same is here treated of at length by drawing the distinction between the various forms of Sraddha or faith, which are also caused by the gunas, between the kinds of food, Tapas, (austerity) and other courses of the different classes of souls, and by showing what is good or bad in each case.
 
 When it has been said that duties ought to be done with a proper knowledge of the rules of Sastra, Arjuna finds an opportunity to inquire what the course of procedure is for those who are ignorant of the rules of Sastra.
 
@@ -985,29 +773,9 @@ A. Indeed there are souls of all the three classes. So faith or Sraddha which ha
 **भावदीपिका**यां तु गुणभेदज्ञानमन्तरेण श्रद्धादिसाधनानुष्ठानासम्भवात् साधनमेवोक्तं भवतीत्यध्यायार्थप्रतिपादकभाष्यभाव उक्तः । ‘शास्त्रविधिं वेदविधानं श्रुतिस्मृतिचोदनां परित्यज्य’ इति शङ्करभाष्यं सपरिकरं हृदि कृत्वोक्तम् – इत्यर्थप्रतीतिमिति ॥ भाष्यस्थैवकारतात्पर्यमाह– अज्ञानमेवेति ॥ एवं च सति चैवं प्रतीतार्थस् त्यागरूपोऽर्थः । नाज्ञात्वेतीति ॥ ‘अर्थः’ इति शेषः ॥
 </details>
 
-<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
-
-गुणैर्भेदाः श्रद्धाहारयज्ञतपःप्रभृतीनामिति विग्रहमुपेत्याह– गुण-निमित्ता इति ॥ इत्युक्तत्वादिति ॥ ‘परिणामः सर्वोऽपि गुणकृतः’ इत्युक्तत्वाच्चतुर्दश इत्यर्थः ॥ प्रपञ्चनं किमर्थम् इत्यत आह– सात्विकानामिति॥ धर्माणामित्यर्थः ॥
-</details>
-
-<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
-
-॥ गुणनमित्ता इति ॥ अनेन गुणैर्भेदानिति विग्रहः श्रद्धादीना-मिति शेषः सूचितो भवति । इत्युक्तत्वादिति ॥ परिणामिकर्तारं गुणेभ्योऽन्यं न पश्यतीति व्याख्यातत्वादिति भावः ।
-</details>
-
 <details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
 
 एतदध्यायप्रतिपाद्यं दर्शयति– गुणेति ॥ गुणभेदज्ञान-मन्तरेण साधनानुष्ठानासम्भवात् साधनमेवोक्तं भवति । ये शास्त्रविधिमुत्सृज्य इत्यत्र हेयताबुद्ध्या विसर्ग इत्यन्यथाप्रतीतिनिरासायाह– शास्त्रेति ॥ प्राप्तस्यैव त्याज्यत्वात् कथमज्ञाने विसर्गशब्दः ? इत्यत आह– वेद इति ॥
-</details>
-
-<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
-
-॥ अथ सप्तदशोऽध्यायः ॥ हरिः ॐ ॥ सदसत्कर्मविवेकः ॥ १-२ ॥
-</details>
-
-<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
-
-॥ अथ सप्तदशोऽध्यायः ॥
 </details>
 
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
@@ -1049,7 +817,7 @@ A. Indeed there are souls of all the three classes. So faith or Sraddha which ha
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥17.1॥ शास्त्रविध्ययुता श्रद्धा निर्गुणैवोत्तमा मता। इति दर्शयितुं श्रद्धा त्रिविधाऽन्न निरूप्यते॥1॥ पूर्वाध्याये शास्त्रविधिरहितकामकारतः कर्मसु वर्त्तमानस्य न फलमित्युक्तं; तत्र कामकाराभावे शास्त्रविधिरहितस्य श्रद्धया वर्त्तमानानामग्रे सात्त्विकत्वाद्याश्रयेण किमपि ज्ञानादिकं सत्फलं भवति न वा इति जिज्ञासुरर्जुनः पृच्छति -- ये शास्त्रेति। ये सर्वत्यागादनन्यत्वादिशास्त्रविधिं दुस्तरत्वेनोत्सृज्य परम्पराचारप्रवाहप्रवृत्तभजनादिषु श्रद्धया आदरेण युक्ताः यजन्ते देवादिपूजनं कुर्वन्ति; हे कृष्ण तेषां का निष्ठा क आश्रयः सत्त्वं आहो रजः तमो वा। अयं भावः -- पूर्वं चेत् सत्त्वाश्रयस्तदा तत एव ज्ञानोदयः; पूर्वं चेद्रजस्तदा; तथा कुर्वतोऽग्रे सात्त्विकत्वं; पूर्वं चेत्तमस्तदाऽग्रे राजसत्वं ततस्तथा कुर्वतोऽग्रे सात्त्विकत्त्वं; ततो ज्ञानोदयस्ततो निर्गुणत्वेन त्वत्प्राप्तिः। फलात्मकनामसम्बोधनेन फलाभावे तत्कारणं व्यर्थमेव तदाचारादिप्रामाण्यं निष्प्रयोजनकमतस्तेषामाश्रय स्वरूपं वक्तव्यमिति भावो व्यञ्जितः।
+॥17.1॥ पूर्वाध्याये शास्त्रविधिरहितकामकारतः कर्मसु वर्त्तमानस्य न फलमित्युक्तं; तत्र कामकाराभावे शास्त्रविधिरहितस्य श्रद्धया वर्त्तमानानामग्रे सात्त्विकत्वाद्याश्रयेण किमपि ज्ञानादिकं सत्फलं भवति न वा इति जिज्ञासुरर्जुनः पृच्छति -- ये शास्त्रेति। ये सर्वत्यागादनन्यत्वादिशास्त्रविधिं दुस्तरत्वेनोत्सृज्य परम्पराचारप्रवाहप्रवृत्तभजनादिषु श्रद्धया आदरेण युक्ताः यजन्ते देवादिपूजनं कुर्वन्ति; हे कृष्ण तेषां का निष्ठा क आश्रयः सत्त्वं आहो रजः तमो वा। अयं भावः -- पूर्वं चेत् सत्त्वाश्रयस्तदा तत एव ज्ञानोदयः; पूर्वं चेद्रजस्तदा; तथा कुर्वतोऽग्रे सात्त्विकत्वं; पूर्वं चेत्तमस्तदाऽग्रे राजसत्वं ततस्तथा कुर्वतोऽग्रे सात्त्विकत्त्वं; ततो ज्ञानोदयस्ततो निर्गुणत्वेन त्वत्प्राप्तिः। फलात्मकनामसम्बोधनेन फलाभावे तत्कारणं व्यर्थमेव तदाचारादिप्रामाण्यं निष्प्रयोजनकमतस्तेषामाश्रय स्वरूपं वक्तव्यमिति भावो व्यञ्जितः।
 </details>
 </details>
 
@@ -1061,9 +829,6 @@ A. Indeed there are souls of all the three classes. So faith or Sraddha which ha
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-अथ सप्तदशे वस्तु सात्त्विकं राजसं तथा ।  
-तामसं च विविच्योक्तं पार्थ-प्रश्नोत्तरं यथा ॥
-
 नन्व् आसुर-सर्गम् उक्त्वा तद्-उपसंहारे -
 
 यः शास्त्र-विधिम् उत्सृज्य वर्तते कामचारतः ।  
@@ -1073,9 +838,6 @@ A. Indeed there are souls of all the three classes. So faith or Sraddha which ha
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
-
-सात्त्विकं राजसं वस्तु तामसं च विवेकतः ।  
-कृष्णः सप्तदशे ऽवादीत् पार्थ-प्रश्नानुसारतः ॥
 
 वेदम् अधीत्य तद्-विधिना तद्-अर्थानुतिष्ठन्तः शास्त्रीय-श्रद्धा-युक्ता देवाः । वेदम् अवज्ञाय यथेच्छा-चारिणो वेद-बाह्यास् त्व् आसुरा इति पूर्वस्मिन्न् अध्याये त्वयोक्तम् । अथेयं मे जिज्ञासा ये शास्त्रेति । ये जनाः पाठतो ऽर्थतश् च दुर्गमं वेदं विदित्वालस्यादिना तद्-विधिम् उत्सृज्य लोकाचार-जातया श्रद्धयान्विताः सन्तो देवादीन् यजन्ते, तेषां शास्त्र-विध्य्-उपेक्षा-श्रद्धाभ्यां पूर्व-निर्णीत-दैवासुर-विलक्षणानां का निष्ठा । सत्त्वं संश्रया तेषां स्थितिर् अथवा रजस् तमः संश्रयेति कोटि-द्वयावबोधायाहो-शब्दो मध्ये निवेशितः ॥१॥
 </details>
@@ -1090,7 +852,7 @@ A. Indeed there are souls of all the three classes. So faith or Sraddha which ha
 
 <details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
 
-पूर्वाध्याये तत्त्वज्ञानाधिकारार्थं मुमुक्षुणा सत्त्वैकनिष्ठेन भाव्यमित्येतदर्थं हेयोपादेययोर्देवासुरसंपदोर्विभागमुक्त्वा तयोर्हेयोपादेयज्ञानासाधारणं कारणं शास्त्रमेवोपादेयं, तदुक्तमेव कार्यं तद्विरुद्धं निषिद्धं चाधमगतिदं नाचर्णीयमित्यन्ते निर्णीतम् । इदानीं सात्त्विकश्रद्धयाऽनुष्ठितस्यैव श्रेयोहेतुत्वं राजसतामसश्रद्धयाऽनुष्ठितस्यासुरत्वात्संसारहेतुत्वमिति श्रद्धाऽऽहारयज्ञतपोदानादेस्त्रैविध्यदर्शनाय सप्तदशाध्याय आरभ्यते । तत्र ये शास्त्रविधिं कुतश्चित्कारणाद्विहाय शिष्टाचारमात्रेण निषिद्धत्यागपूर्वकं श्रद्धया यज्ञादि कर्मानुतिष्ठन्ति तेषु शास्त्रविध्युपेक्षालक्षणस्यासुरधर्मस्य श्रद्धापूर्वक्यानुष्ठानलक्षणस्य दैवधर्मस्य च दर्शनात् किं तेऽसुरेष्वन्तर्भवन्ति देवेषु वेत्येककोटिं निश्चेतुमशक्नुवंस्तन्निर्णयबुभुत्सुरर्जुन उवाच-ये शास्त्रविधिमिति । ये केचिच्छास्त्रविधिमज्ञानादुत्सृज्य श्रद्धयाऽन्विताः सन्तो यजन्ते देवताराधनादौ प्रवर्तन्ते । अत्र ये शास्त्रविधिमुत्सृज्येत्यनेन ये दुःखबुद्ध्या आलस्याद्वा शास्त्रविधिमुत्सृज्य शास्त्रज्ञाने श्रममकृत्वा केवलं शिष्टाचारपरंपरावशेन श्रद्धयाऽन्विताः सन्तो देवताराधनादौ प्रवर्तमाना गृह्यन्ते, न तु ये शास्त्रं सम्यग् ज्ञात्वा बुद्धिपूर्वकं तमनादृत्य यथेष्टाचारेण वर्तमाना गृह्यन्ते । कुतः ? श्रद्धयाऽन्वितत्वविशेषणात् । आस्तिक्यबुद्धिर्हि श्रद्धेत्युच्यते । सा च यथेष्टाचारिणां न संभवति । तस्माद्ये शास्त्रविधिमुत्सृज्येत्यत्र पूर्वोक्ता ज्ञेया । तेषां का निष्ठा स्थितिः ? हे कृष्णेति सामान्यतः पृष्ट्वा किं रेअलित्य् शब्देन प्रश्नस्थं विशेषं स्वयमेव व्यनक्ति-सत्त्वमाहो रजस्तम इति । उक्तप्रकारेण देवपूजादौ ये प्रवृत्तास्तेषां सत्त्वादिषु का निष्ठा आश्रयः ? सत्त्वं-ते सत्त्वाश्रयाः आहोस्वित् रजोनिष्ठा रजसि संश्रितास्तमःसंश्रिता वा इति विवेचनीयमिति भावः ।
+तत्र ये शास्त्रविधिं कुतश्चित्कारणाद्विहाय शिष्टाचारमात्रेण निषिद्धत्यागपूर्वकं श्रद्धया यज्ञादि कर्मानुतिष्ठन्ति तेषु शास्त्रविध्युपेक्षालक्षणस्यासुरधर्मस्य श्रद्धापूर्वक्यानुष्ठानलक्षणस्य दैवधर्मस्य च दर्शनात् किं तेऽसुरेष्वन्तर्भवन्ति देवेषु वेत्येककोटिं निश्चेतुमशक्नुवंस्तन्निर्णयबुभुत्सुरर्जुन उवाच-ये शास्त्रविधिमिति । ये केचिच्छास्त्रविधिमज्ञानादुत्सृज्य श्रद्धयाऽन्विताः सन्तो यजन्ते देवताराधनादौ प्रवर्तन्ते । अत्र ये शास्त्रविधिमुत्सृज्येत्यनेन ये दुःखबुद्ध्या आलस्याद्वा शास्त्रविधिमुत्सृज्य शास्त्रज्ञाने श्रममकृत्वा केवलं शिष्टाचारपरंपरावशेन श्रद्धयाऽन्विताः सन्तो देवताराधनादौ प्रवर्तमाना गृह्यन्ते, न तु ये शास्त्रं सम्यग् ज्ञात्वा बुद्धिपूर्वकं तमनादृत्य यथेष्टाचारेण वर्तमाना गृह्यन्ते । कुतः ? श्रद्धयाऽन्वितत्वविशेषणात् । आस्तिक्यबुद्धिर्हि श्रद्धेत्युच्यते । सा च यथेष्टाचारिणां न संभवति । तस्माद्ये शास्त्रविधिमुत्सृज्येत्यत्र पूर्वोक्ता ज्ञेया । तेषां का निष्ठा स्थितिः ? हे कृष्णेति सामान्यतः पृष्ट्वा किं रेअलित्य् शब्देन प्रश्नस्थं विशेषं स्वयमेव व्यनक्ति-सत्त्वमाहो रजस्तम इति । उक्तप्रकारेण देवपूजादौ ये प्रवृत्तास्तेषां सत्त्वादिषु का निष्ठा आश्रयः ? सत्त्वं-ते सत्त्वाश्रयाः आहोस्वित् रजोनिष्ठा रजसि संश्रितास्तमःसंश्रिता वा इति विवेचनीयमिति भावः ।
 </details>
 
 <details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
@@ -1138,8 +900,6 @@ A. Indeed there are souls of all the three classes. So faith or Sraddha which ha
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna said: Those who setting aside the ordinances of the Scriptures perform sacrifices with faith (Shraddhā)—what is their status, O Krishna? Is it Sattva, or Rajas, or Tamas?
-
-Among the causes described above leading to the fitness for true knowledge, the Sāttvika faith is the foremost. Therefore in the seventeenth chapter the threefold secondary differentiation of faith is being stated.
 
 At the end of the last chapter it was said: "He who, setting aside the ordinance of the Scriptures, acts under the impulse of desire, attains neither perfection" etc. (XVI. 23). By this (statement) it has been declared that he who sets aside the ordinances of the Scriptures and acts under the impulse of desire is not fit for knowledge. Now, with a view to knowing whether one who sets aside the ordinances of the Scriptures, but acts with faith and not under the impulse of desire, is fit for knowledge or not, Arjuna said; Those who etc. Here the words, "(Those who) setting aside the ordinances of the Scriptures perform sacrifices," do not mean those who in spite of knowing the meaning of the Scriptures transgress them, for such people cannot be said to sacrifice with faith. Faith is belief in sacred tradition, and this, to one who has knowledge of the Scriptures, is not possible with regard to things that are contrary to them. Moreover, with respect to such people, the reply, "Threefold is that faith;" "Sāttvika (men) worship the gods (Devas)," etc., will not be compatible. Therefore the transgressors of the Scriptures are not meant here, but only those who, without striving to know the injunctions of the Scriptures either from a sense of trouble or from sheer laziness, just follow tradition and occasionally worship some deity with faith. Therefore this is the meaning: Those who setting aside the ordinances of the Scriptures, being indifferent to them either because they consider them to be troublesome or out of sheer laziness, and following the authority of mere tradition, perform sacrifices with faith—what is their status, resort? This is being inquired into in detail: Is it Sattva, or Rajas, or Tamas? That is to say, is such desire of theirs to worship deities etc., based on Sattva, or Rajas, or Tamas? The doubt is threefold, because faith is Sāttvika, while indifference to the Scriptures from a sense of trouble or sheer laziness is Rājasika and Tāmasika respectively. If it is based on Sattva, then even these people, being Sāttvika, are entitled to the knowledge of the Self that has been described; otherwise not. This is the idea behind this question.
 </details>
@@ -1195,7 +955,7 @@ Those that sacrifice full of faith,[^313]but casting aside the ordinances of the
 
 Those that sacrifice full of faith, but casting aside the ordinances of the Scriptures, what is verily their condition, O Kṛiṣhṇa? Is it one of Purity, Passion or Darkness?(1)
 
-** ये** who; **शास्त्रविधिम्** the rule of the Shâstras; **उत्सृज्य** having cast away; **यजंते** sacrifice; **श्रद्धया** with faith; **अन्विताः** endowed; **तेषाम्** of them; **निष्ठा** state; **तु** indeed; **का** what; **कृष्णा** O Kṛiṣhṇa; **सत्वं** Satva; **आहो** or; **रजः** Rajah; **तमः** Tamah.
+** ये** who; **शास्त्रविधिम्** the rule of the Shâstras; **उत्सृज्य** having cast away; **यजंते** sacrifice; **श्रद्धया** with faith; **अन्विताः** endowed; **तेषाम्** of them; **निष्ठा** state; **तु** indeed; **का** what; **कृष्णा** O Kṛiṣhṇa; **सत्वं** Satva; **आहो** or; **रजः** Rajah; **तमः** Tamah.
 </details>
 </details>
 
@@ -1225,8 +985,6 @@ Those that sacrifice full of faith, but casting aside the ordinances of the Scri
 </details>
 
 <details><summary>गोरक्षपुर-अनुवादः</summary>
-
-सम्बन्ध—गीताके सोलहवें अध्यायके आरम्भमें श्रीभगवान्ने निष्कामभावसे सेवन किये जानेवाले शास्त्रविहित गुण और आचरणोंका दैवीसम्पदाके नामसे वर्णन करके फिर शास्त्रविपरीत आसुरी सम्पत्तिका कथन किया। साथ ही आसुरस्वभाववाले पुरुषोंको नरकोंमें गिरानेकी बात कही और यह बतलाया कि काम, क्रोध, लोभ ही आसुरीसम्पदाके प्रधान अवगुण हैं और ये तीनों ही नरकोंके द्वार हैं; इनका त्याग करके जो आत्मकल्याणके लिये साधन करता है, वह परम गतिको प्राप्त होता है। इसके अनन्तर यह कहा कि जो शास्त्रविधिका त्याग करके मनमाने ढंगसे अपनी समझसे जिसको अच्छा कर्म समझता है, वही करता है, उसे अपने उन कर्मोंका फल नहीं मिलता, यह तो ठीक ही है; परंतु ऐसे लोग भी तो हो सकते हैं, जो शास्त्रविधिका तो न जाननेके कारण अथवा अन्य किसी कारणसे त्याग कर बैठते हैं तथा यज्ञ-पूजादि शुभ कर्म श्रद्धापूर्वक करते हैं, उनकी क्या स्थिति होती है? इस जिज्ञासाको व्यक्त करते हुए अर्जुन भगवान्से पूछते हैं—
 
 _अर्जुन बोले—_ हे कृष्ण! जो श्रद्धासे युक्त मनुष्य शास्त्रविधिको त्यागकर देवादिका पूजन करते हैं,[२] उनकी स्थिति फिर कौन-सी है? सात्त्विकी है अथवा राजसी किंवा तामसी[१]॥१॥
 

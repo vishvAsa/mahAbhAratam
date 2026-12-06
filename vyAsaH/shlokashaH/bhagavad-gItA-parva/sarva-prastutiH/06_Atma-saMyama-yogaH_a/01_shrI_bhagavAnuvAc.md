@@ -148,8 +148,6 @@ Thus closes Lecture Five, Named Karma-Sannyāsa-Yoga, Or the Path of (mind)-reno
 
 ŚRĪ BHAGAVĀN Continued :—
 
-Karma-yoga with all its constituents has so far been expounded. The rules for the practice of yoga or meditation to secure ātma-vision, through Jñāna-yoga and Karma-yoga, will now be declared.
-
 This verse is a short recapitulatory re-assertion of what has already been stated, viz., that (1) Karma-yoga is the immediate (or unaided) means (for ātma-attainment); that (2) it has in it the wisdom-aspect; and that (3) Karma-yoga has for its aim yoga (meditation which precedes ātma-vision).
 
 Independently of the rewards of works, such as svarga etc., whosoever performs work as a duty, with no other idea than that it is worshipful service rendered to the Supreme Spirit,—Who is in every way our Real Loving Friend,—he is the sannyāsī or the Jñāna-yogī; and he is the true yogī or Karma-yogī. Such a person may be considered as walking both the paths (of Karma and of Jñāna), leading to ātma-realization.
@@ -776,7 +774,6 @@ Objection: How is that; Reply: His being monk is by virtue of his having given u
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -806,9 +803,7 @@ Objection: How is that; Reply: His being monk is by virtue of his having given u
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥6.1॥ योग-सूत्रं त्रिभिः श्लोकैः पञ्चमान्ते यवदीरितम्। षष्ठस् त्वारभ्यते ऽध्यायस् तद् व्याख्यानाय विस्तरात्॥  
-  
-तत्र सर्व-कर्म-त्यागेन योगं विधास्य् अंस्त्याज्यत्वेन  
+॥6.1॥ तत्र सर्व-कर्म-त्यागेन योगं विधास्य् अंस्त्याज्यत्वेन  
 हीनत्वम् आशङ्क्य कर्मयोगं स्तौति द्वाभ्याम् श्री-भगवानुवाच कर्मणां फल-मनाश्रितो ऽनपेक्षमाणः फलाभिसंधि-रहितः सन् कार्यं कर्तव्यतया शास्त्रेण विहितं नित्यम् अग्निहोत्रादि कर्म करोति यः स कर्म्यपि सन् संन्यासी योगी चेति स्तूयते।  
 संन्यासो हि त्यागः।  
 चित्त-गतविक्षेपाभावश् च योगः।  
@@ -924,42 +919,6 @@ Objection: How is that; Reply: His being monk is by virtue of his having given u
 
 He who, without depending on the fruits of action, performs his bounden duty, he is a Saṃnyâsin and a Yogin: not he who is without fire and without action.
 
-At the close of the next preceding Discourse, Dhyána-Yoga—Yoga by meditation,—which is the proximate means to right knowledge has been taught in a few aphoristic verses (v. 27-29). Here commences the Sixth Discourse which occupies the position of a commentary thereon. Now, action, (karma) is an external aid to Dhyâna-Yoga; and a grihastha, (householder) on whom action is enjoined, should perform it till he is able to attain to Dhyàna-yoga; and bearing this in mind, the Lord extols action in vi. 1.
-
-(Objection) :—[^ms_6_1_1]Now, since action which is enjoined should be performed throughout life, what is the meaning of the limitation, ‘till he is able to attain to Dhyàna-Yoga’?
-
-[^ms_6_1_1]: The Samuchchaya-Vâdin maintains that knowledge should be conjoined with action if it should produce the intended result.
-
-(Answer) :—This objection does not apply here, because of the specification that, ‘for the sage who wishes to attain to Yoga, action is the means’ (vi. 3); and because it is also said that he who has attained Yoga has only to resort to renunciation (sama). If it were meant that each of them—he who wishes to attain to Yoga as well as he who has attained to Yoga—should resort to both action and renunciation, then it would be useless to specify that action and renunciation are respectively intended for him who wishes to attain Yoga and for him who has attained Yoga, or to divide them into two distinct classes.
-
-(The opponent):—Among religious devotees (àsramins=grihasthas), one class comprises persons who wish to attain Yoga, another class comprises persons who have already attained Yoga, while the rest are those who neither wish to attain Yoga nor have attained Yoga; and it is but right that the first two classes should be specified and shown separately as distinguished from the third. [^ms_6_1_2]
-
-[^ms_6_1_2]: The opponent drives at this conclusion, that while the first and third classes of aspirants are bound to perform Karma, those who have attained Yoga should not, as belonging to the order of grihasthas, renounce Karma, though they may practise Yoga with a view to realise the true nature of the Self.
-
-(Answer):—No; the words ‘for the same devotee (in vi. 3) and the repetition of ‘yoga’ in the clause ‘when he has attained to Yoga’ imply this, that the same person who at first wished to attain to Yoga has only to renounce action when he has attained Yoga, this renunciation leading to the fruition of Yoga. Thus, no action forms a necessary duty throughout life.
-
-Failures in Yoga are also spoken of here (vi. 37, 38). If, in the Sixth Discourse, Yoga were meant for a grihastha, then there could be no occasion for the supposition of his ruin, inasmuch as he, though a failure in Yoga, may obtain the fruit of Karma. An action done, whether interested (kàmya), or obligatory and disinterested (nitya), must produce its effect;—(it cannot of course produce) moksha, which, being eternal, cannot be produced by an action. We have also said [^ms_6_1_3] that the obligatory duty (nitya-karma), as taught by so great an authority as the Veda, must produce a result of its own, since, otherwise, the Veda would serve no purpose. Neither would it be proper to speak of a grihastha as a failure in both ways; for he would still perform Karma and there would therefore be no occasion for a failure therein.
-
-[^ms_6_1_3]: Vide commentary on iv. 18.
-
-(The opponent):—The Karma which has been done has been offered to the Lord; wherefore, such Karma can bring in no result to the author.
-
-(Answer):—No; for, the offering of Karma to the Lord must lead to still greater results.
-
-(The opponent):—It leads only to moksha.—The offering of all actions to the Lord, when conjoined with Yoga, leads to moksha and to no other result; but, since he has failed in Yoga, it is but right to suppose that such a man will be ruined.
-
-(Answer):—No; for, the verses vi. 10, 14, enjoin renunciation of action. It is not possible to think of any kind of wife's aid at the time of Dhyâna; if it were possible, then it might be argued that loneliness is enjoined (vi. 10) with a view to prohibit that aid[^ms_6_1_4]. And what is taught in vi. 10—"without desire, without property"—is not compatible with the life of a grihastha. The question (vi. 38), too, regarding him who may prove a failure in both ways would not arise.
-
-[^ms_6_1_4]: That is to say, Dhyâna-Yoga as taught in the sequel is not meant for a grihastha who is engaged in works; for he cannot fulfil the conditions laid down in vi. 10, 14, etc.
-
-(The opponent):—In vi. 1, a man of action (Karmin) is said to be both a Samnyâsin and a Yogin, and it is further said that he who does no action or keeps no fire cannot be a Yogin or a Samnyâsin.
-
-(Answer):—No; vi. 1, merely extols the abandonment of attachment for results of actions, performance of which forms an external aid (bahiraṅga) to Dhyâna-Yoga, (i. e. which leads one to Dhyâna-Yoga in due course).—It is not he alone who is without fire and without action that is both a Saṃnyâsin and a Yogin, but also one devoted to action, who, abandoning attachment for the results of actions, performs them for the purification of the mind (sattva-śuddhi). Thus by way of praise the latter is said to be a Saṃnyâsin and a Yogin. It is, moreover, not proper to hold that one and the same proposition,[^ms_6_1_5] both praises the abandonment of attachment for results of actions and forbids the fourth order. Further, the Lord cannot contradict the śruti, the smṛiti, the Purâṇas, the Itihâsa and the Yoga-śâstras, which clearly teach that a man who is without fire and without action—i.e who is literally a saṃnyâsin—is a Saṃnyâsin and a Yogin. To forbid the fourth order would contradict what the Lord Himself teaches in iv. 13, xii. 16, 19, ii. 71.
-
-[^ms_6_1_5]: Vide note † on p. 140.
-
-Therefore, for the sage who wishes to attain Yoga and has already entered on the career of a gṛihastha, action (such as the Agnihotra) performed without a desire for its fruit becomes, by way of purifying the mind, a means to Dhyâna-Yoga. On this ground he is said to be a Saṃnyâsin and a Yogin by way of praise.
-
 The Blssed Lord said :
 
 He who desires the fruits of actions is dependent thereon; but different from him is the man in question; he is not dependent on the fruits of actions.
@@ -1019,10 +978,7 @@ He who is thus free from a desire for the fruits of actions and performs action,
 
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
-॥6.1॥ चित्ते शुद्धेऽपि न ध्यानं विना संन्यासमात्रतः। मुक्तिः स्यादिति षष्ठेऽस्मिन्ध्यानयोगो वितन्यते॥1॥  
-  
-पूर्वाध्यायान्ते संक्षेपेणोक्तं योगं प्रपञ्चयितुं षष्ठाध्यायारम्भः। तत्र तावत्सर्वकर्माणि मनसेत्यारभ्य संन्यासपूर्विकाया ज्ञाननिष्ठायास्तात्पर्येणाभिधानाद्दुःखस्वरूपत्वाच्च कर्मणः सहसा संन्यासातिप्रसङ्गं प्राप्तं वारयितुं संन्यासादपि श्रेष्ठत्वेन कर्मयोगं स्तौति। श्रीभगवानुवाच **अनाश्रित इति द्वाभ्याम्।** कर्मफलमनाश्रितोऽनपेक्षमाणः अवश्यं कर्तव्यतया विहितं कर्म यः करोति स एव संन्यासी योगी च नतु निरग्निः अग्निसाध्येष्टाख्यकर्मत्यागी न चाक्रियोऽनग्निसाध्यपूर्ताख्यकर्मत्यागी च।
-
+॥6.1॥ पूर्वाध्यायान्ते संक्षेपेणोक्तं योगं प्रपञ्चयितुं षष्ठाध्यायारम्भः। तत्र तावत्सर्वकर्माणि मनसेत्यारभ्य संन्यासपूर्विकाया ज्ञाननिष्ठायास्तात्पर्येणाभिधानाद्दुःखस्वरूपत्वाच्च कर्मणः सहसा संन्यासातिप्रसङ्गं प्राप्तं वारयितुं संन्यासादपि श्रेष्ठत्वेन कर्मयोगं स्तौति। श्रीभगवानुवाच **अनाश्रित इति द्वाभ्याम्।** कर्मफलमनाश्रितोऽनपेक्षमाणः अवश्यं कर्तव्यतया विहितं कर्म यः करोति स एव संन्यासी योगी च नतु निरग्निः अग्निसाध्येष्टाख्यकर्मत्यागी न चाक्रियोऽनग्निसाध्यपूर्ताख्यकर्मत्यागी च।
 </details>
 </details>
 
@@ -1049,8 +1005,6 @@ He who is thus free from a desire for the fruits of actions and performs action,
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said: He is both Yogin and Sanyasin who not resorting to the fruit of action does what should be done, but not he who is without fire and without action.
-
-In verse 49 of the Second Adhyaya an account of Yoga has been promised. The Yoga which is to be dwelt upon in the next six chapters is the means of knowing the glorious Lord. It is of two kinds, viz. : (1) Karmayoga, how to perform duties and what their performance means; (2) Dhyanayoga, contemplation as a means of securing direct knowledge of God. Of these the first is an external and preliminary condition for knowledge; so it has been briefly described ( ) in the Second, and more fully in the Third and subsequent Chapters. Now as the result of Karmayoga and the immediate step towards knowledge--which step is about to be explained—Samadhiyoga briefly referred to in verse 27 of the preceding Chapter is fully expounded in this Adhayaya.
 
 Posture and other conditions are accessory to it and they will also be presently spoken of. However they are all meant to promote only Dhyana or contemplation, which therefore is the main topic for consideration. This topic is commenced in verse 5 ; first, in order to show that he who is well-practised and conformed in Sanyasayoga is really fit for this meditation, the Lord summarises the description of Sanyasa which consists in eschewing Love, Hate and other passions, and that of Yoga which is performing one's own duties as the worship of the Lord:
 
@@ -1111,11 +1065,6 @@ A. The use of the terms Sanyasin and Yogin may cause the mistake that Sanyasa is
 <details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
 
 भाष्यमित्युुपलक्षणं मत्वाऽह– तत्साध्यत्वादिति ॥ कर्मयोग-साध्यत्वादित्यर्थः ॥ स्पर्शान् कृत्वा (५.२७) इत्यत्र ध्यानयोगस्योक्तत्वात् पुनरुक्तिदोषमा-शङ्क्याऽह– पञ्चमान्तेति ॥ विधातुमिति ॥ योगी युञ्जीत इत्यादिनेति योज्यम् ॥ प्राग्विवक्षितमिति ॥ ज्ञेयः स नित्यसन्न्यासी इत्यत्रेति भावः ॥ ननु कामहीनकर्मानुष्ठानं योगः, कामवर्जनं सन्न्यासः । ‘योगेन सह आह’ इति कथम् इत्यतोऽत्र योगशब्द एकदेशपर इति भावेनाऽह– ईश्वरेति ॥ १ ॥
-</details>
-
-<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
-
-स्पर्शान् कृत्वेति समाधेरुक्तत्वात्पुनरुक्तिदोष इत्यत आह– पञ्चमान्त इति ॥
 </details>
 
 <details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
@@ -1255,14 +1204,12 @@ A. The use of the terms Sanyasin and Yogin may cause the mistake that Sanyasa is
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥6.1॥ उक्तौभयैकार्थसिद्धिरात्मसंयमधर्मतः। भवत्येवमिदं वक्तुं पार्थायाह हरिः पुनः॥1॥ श्रीभगवानुवाच अनाश्रित इति। साङ्ख्ययोगयोरेकार्थतां तस्मै कर्मयोगे दर्शयति। यः कर्मफलमनाश्रितः कर्तव्यत्वात्कार्यं कर्म अग्निहोत्रादिकं करोति तदोभयोरेकार्थरूपसिद्धिः फलत्यागात्साङ्ख्यस्य कर्मकरणाच्च योगस्यैकार्थ्यमुपदिष्टं भवति। तदाह स सन्न्यासी स योगी चेति। नह्यग्निहोत्रादिसकलकर्मरहितः सन्न्यासी मे मतः। न चानग्निसाध्यपूर्त्तकर्मरहितोऽपि तथा। अनेनात्मसंयमयोगेन कर्मणां कर्त्ताऽभिमतो लक्षितः।
+॥6.1॥ श्रीभगवानुवाच अनाश्रित इति। साङ्ख्ययोगयोरेकार्थतां तस्मै कर्मयोगे दर्शयति। यः कर्मफलमनाश्रितः कर्तव्यत्वात्कार्यं कर्म अग्निहोत्रादिकं करोति तदोभयोरेकार्थरूपसिद्धिः फलत्यागात्साङ्ख्यस्य कर्मकरणाच्च योगस्यैकार्थ्यमुपदिष्टं भवति। तदाह स सन्न्यासी स योगी चेति। नह्यग्निहोत्रादिसकलकर्मरहितः सन्न्यासी मे मतः। न चानग्निसाध्यपूर्त्तकर्मरहितोऽपि तथा। अनेनात्मसंयमयोगेन कर्मणां कर्त्ताऽभिमतो लक्षितः।
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥6.1॥ कृत्वाऽपि सर्वसन्न्यासं जडवच्चरणादिह।  
-  
-न भक्तिं प्राप्नुयात्तस्माद्ध्यानयोगमुवाच ह॥ पूर्वाध्याये सन्न्यासमुक्त्वाऽध्यायान्ते इच्छादिविहीनो विषयमोक्षेच्छुर्विषयभोक्तृत्वात्तेभ्यो विमुक्तो भवेदित्युक्तम् ततस्तद्विमुक्तिरेव न फलं किन्तु तद्विमुक्त्या भगवद्ध्यानेन भगवदावेशः फलमिति ध्यानस्वरूपमाह भगवान् अनाश्रित इति। कर्मफलं स्वर्गादिरूपमनाश्रितः कार्यं कर्म भगवदुक्तत्वादवश्यकर्तव्यं कर्म सेवादिरूपं यः करोति स सन्न्यासी त्यागवान् च पुनर्योगी च भवतीति शेषः। न निरग्निः न गार्हपत्यादित्यागवान् सन्न्यासी। न च अक्रियः न सेवादिरहितो योगी भवतीत्यर्थः।
+॥6.1॥ पूर्वाध्याये सन्न्यासमुक्त्वाऽध्यायान्ते इच्छादिविहीनो विषयमोक्षेच्छुर्विषयभोक्तृत्वात्तेभ्यो विमुक्तो भवेदित्युक्तम् ततस्तद्विमुक्तिरेव न फलं किन्तु तद्विमुक्त्या भगवद्ध्यानेन भगवदावेशः फलमिति ध्यानस्वरूपमाह भगवान् अनाश्रित इति। कर्मफलं स्वर्गादिरूपमनाश्रितः कार्यं कर्म भगवदुक्तत्वादवश्यकर्तव्यं कर्म सेवादिरूपं यः करोति स सन्न्यासी त्यागवान् च पुनर्योगी च भवतीति शेषः। न निरग्निः न गार्हपत्यादित्यागवान् सन्न्यासी। न च अक्रियः न सेवादिरहितो योगी भवतीत्यर्थः।
 </details>
 </details>
 
@@ -1274,16 +1221,10 @@ A. The use of the terms Sanyasin and Yogin may cause the mistake that Sanyasa is
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-षष्ठेषु योगिनो योग-प्रकार-विजितात्मनः ।  
-मनसश् चञ्चलस्यापि नैश्चल्योपाय उच्यते ॥
-
 अष्टाङ्ग-योगाभ्यासे प्रवृत्तेनापि चित्त-शोधकं निष्काम-कर्म न त्याज्यम् इत्य् आह कर्म-फलम् आश्रितो ऽनपेक्षमाणः कार्यम् अवश्य-कर्तव्यत्वेन शास्त्र-विहितं कर्म यः करोति, स एव कर्म-फल-सन्न्यासात् सन्न्यासी, स एव विषय-भोगेषु चित्ताभावाद् योगी चोच्यते । न च निरग्निर् अग्निहोत्रादि-कर्म-मात्र-त्यागवान् एव सन्न्यास्य् उच्यते । न चाक्रियो न दैहिक-चेष्टा-शून्यो ऽर्ध-निमीलित-नेत्र एव योगी चोच्यते ॥१॥
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
-
-षष्ठे योग-विधिः कर्म-शुद्धस्य विजितात्मनः ।  
-स्थैर्योपायश् च मनसो ऽस्थिरस्यापीति कीर्त्यते ॥
 
 प्रोक्तं कर्म-योगम् अष्टाङ्ग-योग-शिरस्कम् उपदेक्ष्यन्न् आदौ तौ तद्-उपायत्वात् तं कर्म-योगम् स्तौति भगवान् अनाश्रित इति द्वाभ्याम् । कर्म-फलम् पश्व्-अन्न-पुत्र-स्वर्गादि-कामनाश्रितो ऽनिच्छन् कार्यम् अवश्य-कर्तव्यतया विहितं कर्म यः करोति, स सन्न्यासी ज्ञान-योग-निष्ठः, योगी चाष्टाङ्ग-योग-निष्ठः स एव । कर्म-योगेनैव तयोः सिद्धिर् इति भावः । न निरग्निर् अग्निहोत्रादि-कर्म-त्यागी यति-वेशः सन्न्यासी न चाक्रियः शरीर-कर्म-त्यागी अर्ध-मुद्रित-नेत्रो योगी । अत्र योगम् अष्टाङ्गं चिकीर्षूणां सहसा कर्म न त्याज्यम् इति मतम् ॥१॥
 </details>
@@ -1298,7 +1239,7 @@ A. The use of the terms Sanyasin and Yogin may cause the mistake that Sanyasa is
 
 <details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
 
-पञ्चमेऽध्याये कर्मयोगो ज्ञानयोगश्च सप्रशंसं निरूपितः । तदन्तरङ्गो ध्यानयोगस्तदन्ते संक्षेपेण द्वाभ्यां श्लोकाभ्यां निरूपितः । तद्विस्तारार्थं षष्ठाध्यायारम्भः । तत्र तावत् सर्वकर्माणि मनसा संन्यस्यास्ते इत्यादिना सर्वकर्मत्यागेन संन्यासारायज्ञानयोगविधानाद्धीनत्वेन कर्मत्याज्यमिति शङ्कनवारणाय कर्मयोगस्य संन्यासरूपत्वेनोपादेयतामभिधास्यन् श्रीभगवानुवाच-अनाश्रित इति । कर्मणां फलं स्वर्गादिकमनाश्रितोऽनपेक्षमाणः सन् कार्यमवश्यकर्तव्यतया विहितं कर्म नित्यनैमित्तिकरूपं यः करोति स संन्यासी च ज्ञानयोगनिष्ठश्च योगी च कर्मयोगनिष्ठश्च अत एव न निरग्निः अग्निसाध्यकर्मत्यागी न भवति न चाक्रियः अग्निनिरपेक्षक्रियाहीनश्च न भवति, अथवा निरग्निरक्रियश्च संन्यासी योगी च न मन्तव्यः किंतु सर्वकर्मफलत्यागपूर्वककर्मानुष्ठाय्येव संन्यासी योगी च मन्तव्यः तस्योभयनिष्ठासिद्धेरिति भावः ।  
+तत्र तावत् सर्वकर्माणि मनसा संन्यस्यास्ते इत्यादिना सर्वकर्मत्यागेन संन्यासारायज्ञानयोगविधानाद्धीनत्वेन कर्मत्याज्यमिति शङ्कनवारणाय कर्मयोगस्य संन्यासरूपत्वेनोपादेयतामभिधास्यन् श्रीभगवानुवाच-अनाश्रित इति । कर्मणां फलं स्वर्गादिकमनाश्रितोऽनपेक्षमाणः सन् कार्यमवश्यकर्तव्यतया विहितं कर्म नित्यनैमित्तिकरूपं यः करोति स संन्यासी च ज्ञानयोगनिष्ठश्च योगी च कर्मयोगनिष्ठश्च अत एव न निरग्निः अग्निसाध्यकर्मत्यागी न भवति न चाक्रियः अग्निनिरपेक्षक्रियाहीनश्च न भवति, अथवा निरग्निरक्रियश्च संन्यासी योगी च न मन्तव्यः किंतु सर्वकर्मफलत्यागपूर्वककर्मानुष्ठाय्येव संन्यासी योगी च मन्तव्यः तस्योभयनिष्ठासिद्धेरिति भावः ।  
 त्वंपदार्थो भगवता साधनक्रमयोगतः ॥ अस्मिन्नध्यायषट्के वै भक्तोत्कर्षश्च वर्णितः ।
 </details>
 
@@ -1340,8 +1281,6 @@ A. The use of the terms Sanyasin and Yogin may cause the mistake that Sanyasa is
 </details>
 
 <details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
-
-( षष्ठाध्यायप्रतिपाद्यनिरूपणम्  )
 
 कर्मफलं  - कर्मणां फलम् ( स्वर्गादिकम् )
 
@@ -1512,8 +1451,6 @@ Rejection of household fires and not doing any work do not qualify a person to b
 
 The Blessed Lord said : He who does the prescribed work without caring for its fruit, is a Sannyāsi as also a Yogi, and not he who is without the (sacred) fire and without action.
 
-Even though the mind be purified, yet without meditation Liberation cannot result from mere renunciation (of action); hence the Yoga of meditation is expounded in this sixth (chapter).
-
 In order to explain in detail the Yoga referred to in brief at the end of the last chapter, the sixth chapter is begun. As the practice of knowledge preceded by renunciation of action has been depicted there as the main theme in the verses beginning with, “The self-controlled, embodied being, renouncing all actions through his mind” etc. (V. 13), and as performance of work is painful, lest one should commit the mistake of suddenly renouncing action the Blessed Lord, in order to prevent such a contingency, said, praising the way of action as superior to renunciation, in the two verses beginning with: He who etc. He who does the work prescribed as obligatory, without caring for or desiring its fruit, he is a Sannyāsi as also a Yogi, and not he who is without the (sacred) fire, i.e., who has renounced sacrificial rites called Ishta performed in the (sacred) fire, and without action, i.e., who has given up the philanthropic acts called Purta, performed without the aid of any fire.
 </details>
 
@@ -1560,7 +1497,7 @@ The Blessed Lord said:
 
 He that performeth such action as is duty, independently of the fruit of action, he is an ascetic, he is a Yogî, not he that is without fire and without rites.¹(1)
 
-**अनाश्रितः** not-relying (on); **कर्मफलं=कर्मणः फलं** of action, the fruit; **कार्यं** that ought to be done; **कर्म** action; **करोति** does; **यः** who; **सः** he; **सन्यासी** Sannyâsî; **च** and; **योगी** Yogî; **च** and; **न** not; **निरग्निः** without fire; **न** not; **च** and; **अक्रियः** without action.
+**अनाश्रितः** not-relying (on); **कर्मफलं=कर्मणः फलं** of action, the fruit; **कार्यं** that ought to be done; **कर्म** action; **करोति** does; **यः** who; **सः** he; **सन्यासी** Sannyâsî; **च** and; **योगी** Yogî; **च** and; **न** not; **निरग्निः** without fire; **न** not; **च** and; **अक्रियः** without action.
 </details>
 </details>
 
@@ -1590,8 +1527,6 @@ He that performeth such action as is duty, independently of the fruit of action,
 </details>
 
 <details><summary>गोरक्षपुर-अनुवादः</summary>
-
-सम्बन्ध—पाँचवें अध्यायके आरम्भमें अर्जुनने ‘कर्मसंन्यास’ (सांख्ययोग) और ‘कर्मयोग’—इन दोनोंमेंसे कौन-सा एक साधन मेरे लिये सुनिश्चित कल्याणप्रद है? यह बतलानेके लिये भगवान्से प्रार्थना की थी। इसपर भगवान्ने दोनों साधनोंको कल्याणप्रद बतलाया और फलमें दोनोंकी समानता होनेपर भी साधनमें सुगमता होनेके कारण ‘कर्मसंन्यास’ की अपेक्षा ‘कर्मयोग’-की श्रेष्ठताका प्रतिपादन किया। तदनन्तर दोनों साधनोंके स्वरूप, उनकी विधि और उनके फलका भलीभाँति निरूपण करके दोनोंके लिये ही अत्यन्त उपयोगी एवं परमात्माकी प्राप्तिका प्रधान उपाय समझकर संक्षेपमें ध्यानयोगका भी वर्णन किया; परंतु दोनोंमेंसे कौन-सा साधन करना चाहिये, इस बातको न तो अर्जुनको स्पष्ट शब्दोंमें आज्ञा ही की गयी और न ध्यानयोगका ही अंग- प्रत्यंगोंसहित विस्तारसे वर्णन हुआ। इसलिये अब ध्यानयोगका अंगोंसहित विस्तृत वर्णन करनेके लिये छठे अध्यायका आरम्भ करते हुए सबसे पहले अर्जुनको भक्तियुक्त कर्मयोगमें प्रवृत्त करनेके उद्देश्यसे कर्मयोगकी प्रशंसा करते हैं—
 
 _श्रीभगवान् बोले—_ जो पुरुष कर्मफलका आश्रय न लेकर[१] करनेयोग्य कर्म करता है,[२] वह संन्यासी तथा योगी है[३] और केवल अग्निका त्याग करनेवाला संन्यासी नहीं है[४] तथा केवल क्रियाओंका त्याग करनेवाला योगी नहीं है[५]॥१॥  
 सम्बन्ध—पहले श्लोकमें भगवान्ने कर्मफलका आश्रय न लेकर कर्म करनेवालेको संन्यासी और योगी बतलाया। उसपर यह शंका हो सकती है कि यदि ‘संन्यास’ और ‘योग’ दोनों भिन्न-भिन्न स्थिति हैं तो उपर्युक्त साधक दोनोंसे सम्पन्न कैसे हो सकता है; अतः इस शंकाका निराकरण करनेके लिये दूसरे श्लोकमें ‘संन्यास’ और ‘योग’ की एकताका प्रतिपादन करते हैं—

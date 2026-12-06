@@ -94,6 +94,209 @@ title = "+०५ कर्म-संन्यास-योगः"
 
 </details>
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+In iv. 18, 19, 21, 22, 24, 32, 33, 37 and 41, the Lord has spoken of the renunciation of all actions; and in iv. 42 He has exhorted Arjuna to engage in Yoga, in performance of action. Owing to the mutual opposition between performance of action and renunciation thereof as between motion and rest, the two cannot be accomplished by an individual at one and the same time. Neither have two distinct periods of time been prescribed for their respective observance. By inference, therefore, only one of them forms Arjuna's duty; so that thinking that, of the two,—performance of action and renunciation thereof,—he should resort to the better of the two to the exclusion of the other, Arjuna asks (v. 1) of the Lord with a desire to know which is the better of the two.
+
+(Objection):—As going to speak of entire devotion to Jñāna-yoga on the part of him who has realised the Self, the Lord has taught, in the passages quoted above, that such a man has to renounce action, but not he who has not realised the Self. Since performance of action and renunciation of action thus pertain to two distinct classes of people respectively, Arjuna's question with a view to know which of the two is better than the other is irrelevant.
+
+(Answer):—Yes; from your standpoint the question is irrelevant. But from the questioner's (Arjuna's) own standpoint, the question, we say, is quite relevant.—How?—In the passages quoted above, the Lord enjoins renunciation as a duty (in the form "Let the wise man renounce"); and it cannot be enjoined as a duty unless it (the term 'renounce') is more important than the agent (i.e., the term 'wise'); so that this injunction of renunciation should be extended so as to apply to that man also who has not realised the Self, because renunciation is elsewhere enjoined on him also.[^ms_5_1_1] It cannot be made out that renunciation of action is here intended for that man only who has realised the Self.[^ms_5_1_2] Thus arguing, Arjuna thinks that an ignorant man may either perform action or renounce it. But, owing to the mutual opposition of the two courses as shown above, only one of them can form the duty (of an individual at a time). And inasmuch as it is the better one of the two that should be followed, but not the other, the question with a view to know which of the two is the better is not irrelevant.
+
+[^ms_5_1_1]: When he is full of vairâgya or indifference to all worldly concerns.—(A).
+
+[^ms_5_1_2]: The Mîmâmsakas hold that a single proposition can embody but a single injunction. Accordingly, if the proposition "The wise should renounce" be meant to enjoin renunciation, it cannot at the same time enjoin that renunciation should be resorted to by the wise alone Else it would involve the fallacy of a double injunction in a single proposition.
+
+That this is the meaning of Arjuna's question is also evident from an examination of the meaning of the words in reply.—How?—The reply runs as follows: "Saṃnyāsa and Karma-Yoga both lead to the highest bliss; but Karma- Yoga is the better of the two" (v.2). We should now ascertain: Is it in reference to the Karma-Yoga and the Karma-Samnyâsa resorted to by a man who has realised the Self that it is said that they lead to the highest bliss as their result, and that the Karma-Yoga is for some reason the better of the two? Or is it in reference to those resorted to by a man who has not realised the Self that the statement is made?—What then?[^ms_5_1_3]—Listen: As a man who has realised the Self resorts to neither Karma-Yoga nor Samnyâsa, it is not right to speak of them as alike leading to the highest bliss, or of the superiority of his Karma-Yoga to his Karma-Samnyâsa. If, for a man who has realised the Self, Karma-Samnyâsa and its opposite—Karma-Yoga (performance of action)—were possible, then it would have been right to speak of them as alike leading to the highest bliss or to speak of the superiority of his Karma-Yoga to his Karma-Samnyâsa. Inasmuch as, however, neither Karma-Samnyâsa nor Karma-Yoga is possible for a man who has realised the Self, it is not right to speak of them as alike leading to the highest bliss, or to say that Karma-Yoga is better than Karma-Samnyâsa.
+
+[^ms_5_1_3]: How is the former supposition liable to objection? or how is the latter reasonable?—(Anandagiri) [Here the two suppositions are repeated in the Bhâshya, but they have been omitted in the translation].
+
+(Question):—Are both Karma-Yoga and Karma-Samnyâsa impossible, or is only one of them impossible, for a man who has realised the Self? If only one of them, is it Karma-Yoga or Karma-Samnyása? What is the reason for the impossibility?
+
+(Answer):—Since the man who has realised the Self is free from illusory knowledge, Karma-Yoga which is based upon illusion must be impossible for him. Here, in the Gîtâ-sàstra, in the sections treating of the real nature of the Self, it is said that a man who knows the Self, who knows himself to be the Self that is devoid of all changes of birth, &c., and is actionless, and whose illusory knowledge has been replaced by right knowledge,—that such a man has to renounce all actions, ever dwelling in the true actionless Self; and it is further said that, owing to the opposition between right knowledge and illusory knowledge as well as between their effects, he has nothing to do with Karma-Yoga, the reverse of Karma-Saṃnyâsa, presupposing an active Self and based on the idea of agency caused by illusory knowledge. Wherefore it is but right to say that, for him who has realised the Self and who is free from illusory knowledge, Karma-Yoga which is based upon illusory knowledge is impossible.
+
+(Question):—What, then, are the sections treating of the real nature of the Self in which the man who knows the Self is said to have no action to do?
+
+(Answer):—In ii. 17, in ii. 19 and ii. 21, and in other places here and there, the man who has realised the Self is said to have no action to do.
+
+(Objection):—Karma-Yoga is also taught here and there in the sections treating of the real nature of the Self, e.g., in ii. 18, 31, 47, &c. How, then, can Karma-Yoga be said to be impossible for a man who has realised the Self?
+
+(Answer):—It is so, because there is an opposition between right knowledge and illusory knowledge as well as between their effects. In iii. 3 it is said that the Sānkhyas who have realised the true nature of the Self apply themselves to devotion in the path of wisdom—ever dwelling in the actionless Self—as distinguished from devotion in the path of action which is intended for those who have not realised the Self. The man who has realised the Self has no longer any object to gain, since he has achieved all. In iii. 17 it is said that he has no more duties to perform. In such passages as iii. 4 and v. 6 Karma-Yoga is enjoined as an accessory to the acquisition of the knowledge of the Self, while in vi. 3 it is said that the man who has obtained right knowledge has no longer anything to do with Karma-Yoga. Further, in iv. 21 all action is denied to him except that which is required for bodily maintenance; and even with reference to such acts of hearing and seeing as may be required for mere bodily maintenance, the man who knows the true nature of the Self is directed in v. 8 always to meditate with a concentrated mind on the idea that ‘it is not I that do it.’ It is not possible to imagine even in a dream that the man who knows the Self can have anything to do with Karma-Yoga, so opposed to right knowledge and entirely based upon illusory knowledge. Wherefore it is the Samnyāsa and the Karma-Yoga of the man who has not realised the Self that are spoken of (in this connection) as leading alike to moksha. This Samnyāsa, which consists in renouncing a few actions only while yet there is an idea of agency,[^ms_5_1_4] is different from the one already spoken of, from the renunciation of all actions,—which is resorted to by the man who has realised the Self. The former becomes very difficult of performance as it is further associated with 'yama' and 'ni-yama' and the like (which are the various forms of self-control). Karma-Yoga is comparatively easier of performance and is therefore spoken of as the better of the two. Thus an examination of the meaning of the words in reply leads also to the same conclusion as has been arrived at before as regards the meaning of Arjuna's question.
+
+[^ms_5_1_4]: He thinks that he has yet to learn what the Vedāntas or the Upanishads teach, to reason about it and to meditate upon it. He has renounced only those actions which are specially enjoined on the grihasthas or the second religious order (āsrama). This sort of renunciation is thus partial and is meant to afford to the aspirant greater leisure to apply himself to the acquisition of spiritual wisdom.
+
+At the beginning of the Third Discourse, Arjuna, seeing that knowledge and action could not coexist in one man, asked the Lord "tell me that which is the better of the two;" and in reply the Lord declared decisively that devotion in the path of knowledge was meant for the Sànkhyas—the renouncers, the Saṃnyásins,—and that devotion in the path of action was meant for the Yogins. And from the statement "nor by mere renunciation does he attain perfection," (iii. 4) it is clear that, in the view of the Lord, renunciation with knowledge is a means of attaining perfection. And Karma-Yoga, too, must lead to perfection, inasmuch as it has been enjoined (iv. 42). Arjuna now asks with a view to know as to which one of them, Karma-Yoga or Saṃnyàsa, is better for a man who has no knowledge.
+
+Thou teachest renunciation of those actions which are enjoined in the sástras, and Thou teachest also that performance of those very actions is necessary. I have, therefore, a doubt as to which of them is better, performance of (prescribed) actions or renunciation of those actions. It is the better course which must be followed. Wherefore tell me conclusively that one,—it being impossible for one man to resort to both at the same time,—be it performance of actions or renunciation of actions, by which you think I may attain to perfection.
+</details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी) - अवतारिका</summary>
+
+निर्वाय संशयं जिष्णोः कर्मसंन्यासयोगयोः। जितेन्द्रियस्य च यतेः पञ्चमे मुक्तिमब्रवीत्॥1॥
+</details>
+
+<details><summary>मधुसूदन-सरस्वती - अवतारिका</summary>
+
+अध्यायाभ्यां कृतो द्वाभ्यां निर्णयः कर्म-बोधयोः। कर्म तत्-त्यागयोर्द्वाभ्यां निर्णयः क्रियते ऽधुना॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/_index.md">
+
+<details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+चतुर्थे ऽध्याये कर्म-योगस्य ज्ञानाकारता-पूर्वक-स्वरूप-भेदो ज्ञानांशस्य च प्राधान्यम् उक्तम्;  
+ज्ञान-योगाधिकारिणो ऽपि कर्म-योगस्यान्तर्गतात्म-ज्ञानत्वाद् अप्रमादत्वात् सुकरत्वान् निरपेक्षत्वाच् च ज्यायस्त्वं तृतीय एवोक्तम्।  
+इदानीं कर्म-योगस्यात्म-प्राप्ति-साधनत्वे ज्ञान-निष्ठायाश् शैघ्र्यं,  
+कर्म-योगान्तर्गताकर्तृत्वानुसन्धान-प्रकारं च प्रतिपाद्य तन्-मूलं ज्ञानं च विशोध्यते॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अथ पञ्चमस्यांशतस् तृतीय-चतुर्थाभ्यां सङ्गति-प्रदर्शनायोक्तानुक्तांश-विवेकेन  
+पञ्चमस्यानुक्तांशे तात्पर्य-प्रदर्शनाय चाह -- **चतुर्थे ऽध्याय** इति।  
+**कर्म-योगस्य ज्ञानाकारतेत्य्** आदिकं चतुर्थाध्याय-प्रधानार्थो ऽयम् इति द्योतनार्थं सङ्गति-प्रदेश-प्रदर्शनार्थं च।  
+**तृतीय एवेति** कर्तव्यतोपदेश-लक्षण एवेत्य् अर्थः।  
+पञ्चमार्थम् आह -- **इदानीम्** इति।  
+अत्रैवं सङ्ग्रह-श्लोकः --  
+
+> कर्म-योगस्य सौकर्यं शैघ्र्यं काश्चन तद्विधाः।  
+> ब्रह्म-ज्ञान-प्रकारश् च पञ्चमाध्याय उच्यते॥ (गी.सं.9)  
+
+इति।  
+अत्र "सौकर्यं शैघ्र्यम्" इति सङ्गृहीतत्वे ऽपि भाष्ये शैघ्र्य-मात्र-वचनं  
+सौकर्यस्य तृतीयाध्यायोक्तस्यैवानुवादः पञ्चमे शैघ्र्यौपयिकतया क्रियत इति ज्ञापनार्थं;  
+शैघ्र्यं तु तत्रानुक्तत्वाद् अत्र साक्षात् प्रतिपाद्यम्।  
+"काश्चन तद्विधाः" "ब्रह्म-ज्ञान-प्रकारश् च" इत्य् उभयोर् व्याख्यान-रूपेण **कर्म-योगेत्यादिना** तृतीय-चतुर्थाभ्याम् अंशतः सङ्गतिर् उक्ता भवति।  
+**ज्ञान-निष्ठाया** इति पञ्चमी।  
+तत्र **प्रकार**-शब्देन **विशोध्यत** इति वचनाच् चानुक्तांश-तात्पर्येणापौनरुक्त्यं दर्शितम्।  
+**तन्-मूलं ज्ञानम्** इति विपाक-दशापन्न-ज्ञानं विवक्षितम्।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘To show, that mode of works, bings soon the fruit, to men, Book Five begins, and then dwells on the Brahma-Ken.’
+
+IN Lecture Four, the wisdom-(or knowledge) aspect of Karma-Yoga was treated of, with special reference to the importance of the wisdom-element in it.
+
+In Lecture Three, it was shown that even to the person who may be qualified to practise Jñāna-Yoga, Karma-Yoga (or method of works) was still preferable, inasmuch as jñāna or ātma-wisdom is involved therein; inasmuch as works are destitute of accidents (such as attend jñāna-yoga), easy to perform, and constitute per se an independent Means.
+
+In the Present (Fifth) Lecture, Karma-Yoga is examined in its character of expeditiousness as compared with Jñāna-Yoga,—in effecting ātma-attainment; and as to how it should be practised by eliminating the element there-from of ones' being the actor.
+
+How jñāna (wisdom) is seen from this stand-point is also investigated.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/_index.md">
+
+<details open><summary><h2>मध्वः …{Loading}…</h2></summary>
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+हरिः ॐ ॥ एतदध्यायप्रतिपाद्यमर्थं दर्शयति ॥ योगेति ॥ पूर्वं समुच्चितः कर्मयोगो निरूपितः । सच योगसंन्यासभेदेन
+
+द्विविधः । द्विविधयोश्च स्वरूपं सङ्क्षेपेण "कुरु कर्मणि ","सङ्गं त्यक्त्वा "इत्यादावुक्तम् । तदेवानेनाध्यायेन स्पष्टयतीत्यर्थः । प्रश्नवाक्यं साभिप्रायमवतारयति ॥ योगेति ॥ "योगसंन्यस्तकर्माणम् "इत्यादौ पठितो न्यासशब्दो यत्याश्रमविषयो "योगमातिष्ठ "इत्यादौ श्रुतो योगशब्दो गृहस्थाश्रमविषय इति कल्पयित्वा यतीनां सर्वकर्मत्यागेन ज्ञानमात्राधिकारित्वात् गृहिणां ज्ञानपरित्यागेन कर्ममात्राधिकारित्वात् तयोरेकपुन्निष्ठत्वं न युज्यत इति भावेन योगसंन्यासयोर्मध्ये श्रेयः पृच्छति । उभयस्यापि कर्तव्यतया विहितत्वादेकेनैवानुष्ठातुमशक्यत्वात् अन्यतरपरित्यागेनान्यतरग्रहणे श्रेयस एव ग्राह्यत्वादिति भावः ॥
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Karma Yoga has been briefly dealt with in the Second, in verses 'Standing on yoga' &c.; it is more fully explained in the beginning of the Third. It consists in renouncing the desire of fruits, &c., and in the discharge of duties to be offered in worship to the Lord. Thus it has the two parts, (1) the renouncing of desire &c. (2) the discharge of duties with devotion. Both these phases dwelt upon in the Third Chapter are here explained at greater length.
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+॥ उपचारेणेति ॥ कर्मयोगशब्दमुख्यार्थभूतविशिष्टगतस्य ज्ञानसाधन-त्वादिगुणस्यैकदेशेऽपि विद्यमानत्वादुपचारेणेत्यर्थः ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+हरिः ॐ ॥ योगसंन्यासयोर्लक्षणं स्पष्टयत्यनेनाध्यायेन । "योगसंन्यस्तकर्माणं" इत्यादौ न्यासशब्दः सर्वकर्मत्यागविषय इत्याशंक्य योगसंन्यासयोर्भिन्नपुन्निष्ठत्वाभिप्रायेण पृच्छति-संन्यासमिति ॥ १ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - प्रकाशिका</summary>
+
+एतदध्यायप्रतिपाद्यं दर्शयित्वा संन्यासमिति अर्जुनप्रश्नं विवृणोति । योगेति ॥ १ ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - न्यायदीपकिरणावली</summary>
+
+नन्वत्रयोगसंन्यासयोर्लक्षणं स्पष्टयतीत्यध्यायार्थ उच्यते । भाष्येतु तृतीयाध्यायोक्तं कर्मयोगं प्रपञ्चयत्यनेनाध्यायेनेति । अतो विरोध इत्यत उक्तम् ॥ समुच्चित इति ॥ कामादिवर्जनेश्वरार्पणबुध्द्या कर्मानुष्ठान लक्षणाङ्गाङ्गिसमुच्चित इत्यर्थः । ततश्च किमित्यत आह ॥ सचेति ॥ द्विविधो द्व्यंश इत्यर्थः । ननु योगसंन्यासयोःकर्मयोगांशत्वे संन्यासःकर्मयोगश्चनिःश्रेयसकराविति कथमिति चेन्न । तत्र कर्मयोग शब्दस्योपचारेणतदंशयोगपरत्वात् । तथाचैकवाक्यतेति भावः । उक्तं च प्रमेयदीपिकायाम् । फलकामनात्यागेनेश्वरार्पणबुद्ध्या वर्णाश्रमविहितकर्मानुष्ठानमेव कर्मयोगोऽत्र प्रपञ्चते । द्व्यंशश्चायं कर्मयोगः कामादिवर्जनमीश्वरार्पण बुद्ध्या कर्मानुष्ठानं चेति । तत्राद्यं संन्यासशब्दोक्तं द्वितीयमुपचारेण कर्मयोगशब्दोक्तम् । तदभिप्रायेण योगसन्न्यासयो र्लक्षणं स्पष्टयतीत्यन्यत्रोक्तमिति ॥ संन्यस्तकर्माणमित्यादौ पठितो न्यासशब्द इति ॥ न्यस्तशब्दस्य न्यासलक्षणक्रियायाः कर्मणि निष्पन्नत्वात् । क्रियावाचीन्यासशब्दस्तदन्तर्गत इति भावः । संन्यासयोगशब्दार्थयोर्विरुद्धत्वेन तथा भिन्नपुन्निष्ठत्वाभिप्रायेण प्रश्नश्चेत्परस्परविरोधोपपादनाय स्थानप्रदर्शन पूर्वकं योगशब्दस्यार्थान्तरं वक्तव्यम् । तदभावान्न्यूनतेत्याशङ्क्यमूलमुपलक्षणमित्यभिप्रेत्याह ॥ योगमातिष्ठेत्यादाविति ॥ आशङ्क्येत्यस्य प्रतिपदं कल्पयित्वेति ॥ एकपुन्निष्ठत्वमिति ॥ कुरुकर्मैवतस्मात्त्वं सङ्गं त्यक्त्वा धनंजयेत्युक्तमेकपुन्निष्ठत्वमित्यर्थः । नन्वेकपुन्निष्ठत्वाभावेऽन्यतरं कुरु उभयं वा परित्यज । अन्यतरश्रेयः प्रश्नस्त्वयुक्त इत्यत आह ॥ उभयस्यापीति ॥ १ ॥
+</details>
+
+<details><summary>सत्यप्रज्ञतीर्थः - न्यायदीपिकाभावप्रकाशः</summary>
+
+तृतीयाध्यायोक्तमेव कर्मयोगं प्रपञ्चयतीति भाष्यं मनसि निधायाह ॥ पूर्वं समुच्चित इति ॥ तृतीये फलकामनादिपरित्यागेनेश्वरार्पणबुध्या वर्णाश्रमविहितकर्मानुष्टानरूपः कर्मयोगो निरूपित इत्यर्थः । द्व्यंशश्चायं कर्मयोगः ॥ कामादिवर्जनमीश्वरार्पणबुध्या कर्मानुष्टानञ्चेति ॥ तत्राद्यं संन्यासशब्देन द्वितीयमुपचारेण योगशब्देन गृहीत्वा योगसंन्यासयोरिति मूलं प्रवृत्तमित्यभिप्रेत्य तदनुसारेण विभजति । स च योगसंन्यासभेदेनेति ॥ पठितो न्यासशब्द इति । वृत्यन्तर्गतो न्यासशब्द इत्यर्थः । ननु सन्यासशब्दस्य सर्वकर्मत्यागविषयत्वेऽपि योगसंन्यासयोर्भिन्नपुंनिष्टत्वं कुत इत्यत आह । योगमातिष्टेत्यादाविति ॥ नन्वेकपुन्निष्टत्वानुपपत्तावुभयपरित्यागो वाऽन्यतरानुष्ठानं वा भवतु इति अन्यतरश्रेयःप्रश्नस्त्वनुपपन्न इत्यत आह । उभयस्यापीति ॥ १ ॥
+</details>
+
+<details><summary>सत्यनाथतीर्थः - वाक्यविवेकः</summary>
+
+पूर्वाध्यायार्थयोर्योगसंन्यासयोर् लक्षणप्रपञ्चनं प्रासङ्गिकम् अध्यायप्रतिपाद्यार्थस्तु अन्य एवेति शङ्कानिरासाय मूलमवतारयति । एतदध्यायेति । ननु संन्यासयोगयोरुभयोरप्यनुष्टेयत्वात् किं श्रेय इति प्रश्नोऽनुपपन्न इत्याशङ्ककापरिहाराय प्रश्नवाक्याभिप्रायमाह ॥ सन्यस्तकर्माणमित्यादाविति । यतीनामिति । सन्यासग्रहाणानन्तरं सर्वकर्मपरित्यागेन ज्ञाननिष्टायाः कर्तव्यत्त्वात् तथा गार्हस्थ्यग्रहणानन्तरं ज्ञानमार्गपरित्यागेन कर्मनिष्टायाः कर्तव्यत्त्वाद् उभयस्वीकरणमेकस्य नोपपद्यते । कालभेदेनोभयस्वीकारे एकस्योपपन्नोऽपि स्वीकृतनिष्टाविघातकत्त्वान् नाङ्गीकार्य इति भावः । सन्यासगार्हस्थयोरस्तु विरोधस् तथापि प्रयोजनाभावात् श्रेयः प्रश्नो व्यर्थ इत्याशङ्कापरिहाराय प्रश्नकर्त्तुरभिप्रायं विवृणोति उभयस्यापीति ॥ १ ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/_index.md">
+
+<details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
+<details><summary>वल्लभः - मूलम्</summary>
+
+साङ्ख्ययोगैकार्थमतं स्वकर्मकरणं बहिः। इत्यबुद्ध्वा निजश्रेयोनिश्चये पृच्छति क्षमम्॥1॥
+</details>
+
+<details><summary>पुरुषोत्तमः</summary>
+
+सन्न्यासं कर्मयोगं च श्रीकृष्णोक्तं धनञ्जयः।  
+  
+श्रुत्वा संशयमापन्नः पुनः प्रश्नं चकार ह॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/05_karma-saMnyAsa-yogaH/_index.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+प्रोक्तं ज्ञानाद् अपि श्रेष्ठं कर्म तद्-दाऋढ्य-सिद्धये ।  
+तत्-पदार्थस्य च ज्ञानं साम्याद् या अपि पञ्चमे ॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+ज्ञानतः कर्मणः श्रैष्ठ्यं सुकरत्वादिना हरिः ।  
+शुद्धस्य तद्-अकर्तृत्वं त्वेत्य् आदि प्राह पञ्चमे ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/_index.md">
+
+<details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In the fifth chapter, the Lord, removing the doubt about the path of action and the renunciation of action, declares that Liberation is attained by the Sannyāsin who has conquered the senses.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/05_karma-saMnyAsa-yogaH/_index.md">
+
+<details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सम्बन्ध—गीताके तीसरे और चौथे अध्यायमें अर्जुनने भगवान्के श्रीमुखसे अनेकों प्रकारसे कर्मयोगकी प्रशंसा सुनी और उसके सम्पादनकी प्रेरणा तथा आज्ञा प्राप्त की। साथ ही यह भी सुना कि ‘कर्मयोगके द्वारा भगवत्स्वरूपका तत्त्वज्ञान अपने-आप ही हो जाता है’ (गीता ४।३८); गीताके चौथे अध्यायके अन्तमें भी उन्हें भगवान्के द्वारा कर्मयोगके सम्पादनकी ही आज्ञा मिली। परंतु बीच-बीचमें उन्होंने भगवान्के श्रीमुखसे ही ‘ब्रह्मार्पणं ब्रह्म हविः (गीता ४।२४)’ ‘ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोपजुह्वति (गीता ४।२५)’ ‘तद् विद्धि प्रणिपातेन (गीता ४।३४)’ आदि वचनोंद्वारा ज्ञानयोग अर्थात् कर्मसंन्यासकी भी प्रशंसा सुनी। इससे अर्जुन यह निर्णय नहीं कर सके कि इन दोनोंमेंसे मेरे लिये कौन-सा साधन श्रेष्ठ है। अतएव अब भगवान्के श्रीमुखसे ही उसका निर्णय करानेके उद्देश्यसे अर्जुन उनसे प्रश्न करते हैं—
+</details>
 </details>
 
 </div>
