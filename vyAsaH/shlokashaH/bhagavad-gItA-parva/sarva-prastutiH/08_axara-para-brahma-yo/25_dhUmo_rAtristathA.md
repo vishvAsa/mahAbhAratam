@@ -352,6 +352,12 @@ Smoke, night-time, and the dark fortnight, the six months of the southern solsti
 
 धूमो रात्रिइश्चन्द्रलोकाभिमुखस्य कर्मिणः स्वर्गं प्रापयति साऽतिवाहिकी देवतोच्यते । धूमो धूमाभिमानिनी देवता । रात्री रात्र्यभिमानिनी देवता, साऽप्यातिवाहिकी धूमात्परमतिवहति । तथा कृष्णपक्षाभिमानिनी देवता रात्रेः परमतिवहति । षण्मासा दक्षिणायनमातिवाहिकी देवता कृष्णपक्षात्परमतिवहति, गृहीत्वा गच्छतीत्यर्थः । तत्र प्रयाताः कृष्णकर्माणः । चन्द्रमस इदं चान्द्रमसं ज्योतिः कर्मणा योगी प्राप्य निवर्तते, पुनः शरीरान्तरं मनुष्यलोके गृह्णातीत्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥8.25॥ आवृत्तिमार्गमाह -- धूम इति। धूमाभिमानिनी देवता। रात्र्यादिशब्दैश्च पूर्ववदेव रात्रिकृष्णपक्षदक्षिणायनरूपषण्मासाभिमानिन्यस्तिस्रो देवता उपलक्ष्यन्ते। एताभिर्देवताभिरुपलक्षितो मार्गस्तत्र प्रयातः कर्मयोगी चान्द्रमसं ज्योतिस्तदुपलक्षितं स्वर्गलोकं प्राप्य तत्रेष्टापूर्तकर्मफलं भुक्त्धा पुनरावर्तते। अत्रापि श्रुतिःते धूममभिसंभवन्ति धूमाद्रात्रिं रात्रेपरपक्षमपरपक्षाद्यान्षण्मासान्दक्षिणादित्य एति मासेभ्यः पितृलोकं पितृलोकाच्चन्द्रं ते चन्द्रं प्राप्यान्नं भवन्ति इत्यादिः। तदेवं निवृत्तिकर्मसहितोपासनया क्रममुक्तिः काम्यकर्मभिश्च स्वर्गभोगानन्तरमावृत्तिः निषिद्धकर्मभिस्तु नरकभोगानन्तरमावृत्तिः क्षुद्रकर्मणां जन्तूनां त्वत्रैव पुनः पुनर्जन्मेति द्रष्टव्यम्।
+
+</details>
 </details>
 
 </div>
@@ -359,11 +365,6 @@ Smoke, night-time, and the dark fortnight, the six months of the southern solsti
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/08_axara-para-brahma-yo/25_dhUmo_rAtristathA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥8.25॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Smoke, night time, and the dark fortnight; the six months, the Southern path ; on this (road) (going forth) the yogi having reached the Jyotis of the Moon returneth.
@@ -390,12 +391,7 @@ A. The description of the path is concluded,
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-यत्र कालाभिमानिदेवतासु मृत्यनन्तरं प्रयाताः . अग्निज्योतिर्धूमानामकालाभिमानित्वेऽपि कालप्राचुर्यात् काल इत्युच्यते .  
-" अग्निर्ज्योतिरिति द्वेधा वह्नेः पुत्रो व्यवस्थितः .  
-तं प्राप्य याति ब्रह्मिष्ठो दिवसाद्यभिमानिनः .. "  
-इति सत्तत्त्वे . तत्कालमरणविवक्षायामग्निज्योतिर्धूमानामयोगः .  
-" अथ यो दक्षिणे प्रमीयते पितृणामेव महिमान् गत्वा चन्द्रमसः सायुज्यसलोकतामाप्नोत्येतौ१ वै सूर्याचन्द्रमसोर्महिमानो ब्राह्मणो विद्वानभिजयति तस्माद्ब्राह्मणो महिमानमाप्नोति " इति विदुषो दक्षिणायनमरणेऽप्यपुनरावृत्त्या ब्रह्मप्राप्तिश्रुतेः .  
-" विद्वान् ब्रह्म समाप्नोति यत्र तत्र मृतोऽपि सन् . " इति पाद्मे .. २३-२६ ..
+[[२३-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -468,16 +464,6 @@ A. The description of the path is concluded,
 
 ॥8.25॥ आवृत्तिकालरूपमाह -- धूम इति। धूमस्तापरूपाग्न्यात्मकप्रतिबन्धरूपः रात्रिर्निशा कृष्णः पक्षः एवं षण्मासा दक्षिणायनम्। तत्र योगी सकामः प्रयातः सन् चान्द्रमसं स्वर्गादिसुखं शीतलात्मकं प्राप्य सुखभोगं कृत्वा निवर्तते पुनर्जन्म प्राप्नोतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/08_axara-para-brahma-yo/25_dhUmo_rAtristathA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥8.25॥ आवृत्तिमार्गमाह -- धूम इति। धूमाभिमानिनी देवता। रात्र्यादिशब्दैश्च पूर्ववदेव रात्रिकृष्णपक्षदक्षिणायनरूपषण्मासाभिमानिन्यस्तिस्रो देवता उपलक्ष्यन्ते। एताभिर्देवताभिरुपलक्षितो मार्गस्तत्र प्रयातः कर्मयोगी चान्द्रमसं ज्योतिस्तदुपलक्षितं स्वर्गलोकं प्राप्य तत्रेष्टापूर्तकर्मफलं भुक्त्धा पुनरावर्तते। अत्रापि श्रुतिःते धूममभिसंभवन्ति धूमाद्रात्रिं रात्रेपरपक्षमपरपक्षाद्यान्षण्मासान्दक्षिणादित्य एति मासेभ्यः पितृलोकं पितृलोकाच्चन्द्रं ते चन्द्रं प्राप्यान्नं भवन्ति इत्यादिः। तदेवं निवृत्तिकर्मसहितोपासनया क्रममुक्तिः काम्यकर्मभिश्च स्वर्गभोगानन्तरमावृत्तिः निषिद्धकर्मभिस्तु नरकभोगानन्तरमावृत्तिः क्षुद्रकर्मणां जन्तूनां त्वत्रैव पुनः पुनर्जन्मेति द्रष्टव्यम्।
-
 </details>
 
 </div>
@@ -593,11 +579,11 @@ Smoke, night-time, the dark fortnight also, the six months of the southern path\
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Smoke, night-time, the dark fortnight also, the six months of the southern path—then the Yogî, obtaining the moonlight[^22], returneth. (25)
+Smoke, night-time, the dark fortnight also, the six months of the southern path—then the Yogî, obtaining the moonlight[^22], returneth. (25)
 
 [^22]: "The lunar, or astral, body. Until this is slain the soul returns to birth."
 
-**धूमः** smoke; **रात्रिः** night; **तथा** so; **कृष्णः** dark (fortnight); **षण्मासा** six months; **दक्षिणायनम्** the southern going (of the sun); **तत्र** there; **चांद्रमसं = चंद्रमसः इदं** of the moon, this; **ज्योतिः** light; **योगी** the yogî; **प्राप्य** having obtained; **निवर्तते** returns.
+**धूमः** smoke; **रात्रिः** night; **तथा** so; **कृष्णः** dark (fortnight); **षण्मासा** six months; **दक्षिणायनम्** the southern going (of the sun); **तत्र** there; **चांद्रमसं = चंद्रमसः इदं** of the moon, this; **ज्योतिः** light; **योगी** the yogî; **प्राप्य** having obtained; **निवर्तते** returns.
 </details>
 </details>
 

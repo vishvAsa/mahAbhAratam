@@ -253,6 +253,12 @@ The lord of beasts: the lion or the tiger. Vainateya: Vinatâ's son, Garutmat.
 मध्ये प्रह्लादः हिरण्यकशिपोः पुत्रः नारसिंहभक्तः अहं अस्मि । कलयतां कलयंति ते कलयंतः तेषां वशीकर्तृणां मध्ये कालः परमाण्यादिसंवत्सरांताख्यः अहं अस्मि । मृगाणां वनगोचराणां मध्ये मृगाणां इंद्रः मृगेंद्रः सिंहः अहं अस्मि । पक्षिणां पक्षाः येषां संति ते पक्षिणः तेषां पतत्रिणां मध्ये वैनतेयः विनतायाः अपत्यं पुमान् वैनतेयः गरुडः अहं अस्मि ।  
 सर्गाणामिति । किं च सर्गाणां सृज्यंत इति सर्गाः तेषां आकाशादिविशेषाणां आदिः सृष्टिः चेत्यपरं अंतः प्रलयः चेत्यपरं मध्यं पालनं अहं अस्मि । हे अर्जुन! शुद्धत्वेन अध्यात्मविद्याधिकारद्योतनार्थं संबोधन ज्ञेयम् । विद्यानां मध्ये कर्मोपासनाज्ञानानां मध्ये अध्यात्मविद्या आत्मज्ञानं अहं अस्मि । प्रवदतां मध्ये वादकर्तृणां मध्ये वादः एकार्थनिश्चयः अहं अस्मि । वादकर्तृणां तिस्रः कथाः वादज-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.30॥**प्रह्लाद इति।** कलयतां वशीकुर्वतां गणयतां वा मध्ये कालोऽहम्। मृगेन्द्रः सिंहः। पक्षिणां मध्ये गरुडोऽस्मि।
+
+</details>
 </details>
 
 </div>
@@ -293,6 +299,11 @@ V. The word Kâla comes from the root Kala which has very many senses. So the se
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्रह्लादश्चास्मि दैत्यानां कालः कलयतामहम् ।  
@@ -314,16 +325,6 @@ V. The word Kâla comes from the root Kala which has very many senses. So the se
 
 ॥10.30॥ दैत्यानां च असम्भावितत्वात् मध्ये दैत्यकुलोद्धारकः प्रह्लादोऽस्मि। कलयतां व्याकुर्वतां,कालोऽहमस्मि। मृगाणां मृगेन्द्रः सिंहः। पक्षिणां पक्षवतां मध्ये वैनतेयस्तेषां राजा गरुडोऽस्मि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/30_prahlAdashchAsmi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.30॥**प्रह्लाद इति।** कलयतां वशीकुर्वतां गणयतां वा मध्ये कालोऽहम्। मृगेन्द्रः सिंहः। पक्षिणां मध्ये गरुडोऽस्मि।
-
 </details>
 
 </div>
@@ -381,11 +382,6 @@ V. The word Kâla comes from the root Kala which has very many senses. So the se
 <details><summary>पुरोहितस्वामी</summary>
 
 10.30 And I am the devotee Prahlad among the heathen; of Time I am the Eternal Present; I am the Lion among beasts and the Eagle among birds.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-10.30. No such translation is available for this sloka.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>

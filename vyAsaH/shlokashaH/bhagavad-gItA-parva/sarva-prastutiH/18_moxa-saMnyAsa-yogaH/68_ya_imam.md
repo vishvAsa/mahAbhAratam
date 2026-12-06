@@ -383,6 +383,12 @@ This Supreme Secret: the Secret Doctrine taught above in the form of a dialogue 
 
 एतैः दोषैः विरहितेभ्यः मद्भक्तेभ्यः गीताशास्त्रोपदेष्टुः फलं आह । य इदमिति । यः पुरुषः मदुपदिष्टतत्त्वज्ञानानुयायी परमं सर्वशास्त्रसारं गुह्यं उक्तप्रकारं इदं गीताशास्त्रं मद्भक्तेषु मम परमात्मनः भक्ताः अनन्योपासकाः मद्भक्ताः तेषु मद्भक्तेषु मद्भक्तेभ्यः अभिधास्यति वक्ष्यति सः पुरुषः मयि परमात्मनि परां परमां भक्तिं कृत्वा संपाद्य असंशयः नास्ति संशयो यस्य सः असंशयः निःसंदेहः सन् मामेव एष्यति प्राप्नोति । मद्भक्तेः फलं अहमेव नान्यदस्तीत्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.68॥ एतैर्दोषैर्विरहितेभ्यो मद्भक्तेभ्योगीताशास्त्रोपदेष्टुः फलमाह **-- य इति।** मद्भक्तेष्वभिधास्यति मद्भक्तेभ्यो यो वक्ष्यति स मयि परां भक्तिं करोति। ततो निःसंशयः सन् मामेव प्राप्नोतीत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -390,11 +396,6 @@ This Supreme Secret: the Secret Doctrine taught above in the form of a dialogue 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/68_ya_imam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.68॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who shall with intense devotion declare this supreme secret among My devotees,—he without doubt shall come unto Me only.
@@ -430,6 +431,11 @@ He who shall with intense devotion declare this supreme secret among My devotees
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[७२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -446,16 +452,6 @@ He who shall with intense devotion declare this supreme secret among My devotees
 
 ॥18.68॥ एवमेतद्दोषयुक्तेभ्यो न वाच्यं; एतद्दोषरहितेभ्यश्च सर्वथा वाच्यमित्येतदुपदेशनफलमाह -- य इदमिति। यः कश्चन दुर्लभः मद्भक्तिरसाविष्टं इमं पूर्वश्लोकोक्तं परमं सर्वोत्कृष्टं गुह्यं गोप्यं मद्भक्तेषु पूर्वोक्तदोषरहिततद्गुणसुसम्पन्नेषु अभिधास्यति वक्ष्यति श्रोता वक्ता चैतच्छ्रवणेन असंशयः सन्देहरहितः सन् परां सर्वोत्कृष्टां पूर्वोक्तां मयि भक्तिं कृत्वा मामेव एष्यति; प्राप्नोतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/68_ya_imam.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.68॥ एतैर्दोषैर्विरहितेभ्यो मद्भक्तेभ्योगीताशास्त्रोपदेष्टुः फलमाह **-- य इति।** मद्भक्तेष्वभिधास्यति मद्भक्तेभ्यो यो वक्ष्यति स मयि परां भक्तिं करोति। ततो निःसंशयः सन् मामेव प्राप्नोतीत्यर्थः।
-
 </details>
 
 </div>

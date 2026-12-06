@@ -418,6 +418,12 @@ Why and how do they enter? — Arjuna says:
 वेगाः प्रवाहाः समुद्रमेव लवणार्णवमेव अभिमुखाः संतः आभिमुख्येन प्रवर्त्तमानाः संतः द्रवंति प्रतिबंधराहित्येन समुद्रं प्रविशंति । तथा तेन प्रकारेण अमी प्रसिद्धाः नरलोकवीराः नराणां लोकः नरलोकः नरलोके वीराः शूराः तव वक्त्राणि मुखानि विशंति प्रविशंति । कथंभूतानि वक्त्राणि । अभिविज्वलंति अभि आसमंताद्भागे विशेषेण ज्वलंति प्रदीप्यमानानि भवंति तानि अभिविज्वलंति ।  
 हे भगवन्! अन्यदपि आश्चर्य दृष्टं तत् आह । लेलिह्यस इति। हे विष्णो! हे व्यापकशील! त्वं महाध्वरेषु महायज्ञेषु प्रक्षिप्तं हविर्द्रव्यं
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.28॥ प्रवेशमेव दृष्टान्तेनाह **-- यथेति।** नदीनामनेकमार्गप्रवृत्तानां बहवोऽम्बूनां वारीणां वेगाः प्रवाहाः समुद्राभिमुखाः सन्तो यथा समुद्रमेव द्रवन्ति प्रविशन्ति तथा अमी ये नरलोकवीरास्तेऽभिविज्वलन्ति सर्वतः प्रदीप्यमानानि वक्त्राणि प्रविशन्ति।
+
+</details>
 </details>
 
 </div>
@@ -425,11 +431,6 @@ Why and how do they enter? — Arjuna says:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/28_yathA_nadInAm.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.28॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Just as the numerous currents of water of rivers run towards the sea alone, so do these warroirs of the mortal world enter the flaming mouths of Thine.
@@ -486,16 +487,6 @@ Just as the numerous currents of water of rivers run towards the sea alone, so d
 
 ॥11.28॥ प्रवेशे दृष्टान्तमाह -- यथेति। यथा नदीनां बहुधा प्रसरन्तीनां बहवोऽम्बुवेगाः जलप्रवाहाः समुद्रमेव स्वलयस्थानमेव अभिमुखाः सन्मुखाः सन्तो द्रवन्ति प्रविशन्ति तथा अमी नरलोकवीराः अभिविज्वलन्ति परितो दीप्यमानानि तव वक्त्राणि विशन्ति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/28_yathA_nadInAm.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.28॥ प्रवेशमेव दृष्टान्तेनाह **-- यथेति।** नदीनामनेकमार्गप्रवृत्तानां बहवोऽम्बूनां वारीणां वेगाः प्रवाहाः समुद्राभिमुखाः सन्तो यथा समुद्रमेव द्रवन्ति प्रविशन्ति तथा अमी ये नरलोकवीरास्तेऽभिविज्वलन्ति सर्वतः प्रदीप्यमानानि वक्त्राणि प्रविशन्ति।
-
 </details>
 
 </div>

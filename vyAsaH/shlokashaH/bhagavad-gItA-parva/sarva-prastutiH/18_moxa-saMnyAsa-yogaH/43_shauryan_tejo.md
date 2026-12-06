@@ -303,6 +303,12 @@ Fortitude: that by which upheld one is not subject to depression under any circu
 
 शौर्यमिति । शौर्यं मरणनिर्भयत्वम् । तेजः प्रतापः । धृतिर्धैर्यम् । दाक्ष्यं निपुणता । अपलायनं शत्रूणामभिमुखावस्थानम् । दानं हिरण्यादेः पात्रे समर्पणम् । क्षत्रियस्येदं क्षात्रं, स्वभावजं प्रकृतिभवम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.43॥ क्षत्रियस्य स्वाभाविकानि कर्माण्याह **-- शौर्यमिति।** शौर्यं पराक्रमः; तेजः प्रागल्भ्यम्; धृतिर्धैर्यम्; दाक्ष्यं कौशलं; युद्धे चाप्यपलायनपराङ्मुखता; दानमौदार्यम्; ईश्वरभावो नियमनशक्तिः; एतत्क्षत्रियस्य स्वभावजं कर्म।
+
+</details>
 </details>
 
 </div>
@@ -310,11 +316,6 @@ Fortitude: that by which upheld one is not subject to depression under any circu
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/43_shauryan_tejo.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.43॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Dauntlessness, majesty, courage, skill (dexterity), and also not fleeing from battle, generosity, the quality of a ruler (the ruling character), form the Kshatriya's duty born of his own nature.
@@ -363,6 +364,11 @@ V. Generosity: the tendency to give away what he possesses to the worthy. The ru
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -379,16 +385,6 @@ V. Generosity: the tendency to give away what he possesses to the worthy. The ru
 
 ॥18.43॥ क्षत्ति्रयस्याऽऽह -- शौर्यमिति। शौर्यं पराक्रमः; तेजः प्रगल्भता; धृतिर्धैर्यं; दाक्ष्यं सर्वकर्मकौशलं; युद्धे चापि अपलायनं अपराङ्मुखता। अपिशब्देन सर्वत्राऽपलायनत्वं; चकारेण द्यूतादपीति। दानं दानशीलता; च पुनः ईश्वरभावः नियमनैकस्वभावत्वम्; एतत् क्षात्त्रं कर्म क्षत्ति्रयस्य स्वभावजं स्वस्वभावाज्जातं कर्म।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/43_shauryan_tejo.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.43॥ क्षत्रियस्य स्वाभाविकानि कर्माण्याह **-- शौर्यमिति।** शौर्यं पराक्रमः; तेजः प्रागल्भ्यम्; धृतिर्धैर्यम्; दाक्ष्यं कौशलं; युद्धे चाप्यपलायनपराङ्मुखता; दानमौदार्यम्; ईश्वरभावो नियमनशक्तिः; एतत्क्षत्रियस्य स्वभावजं कर्म।
-
 </details>
 
 </div>

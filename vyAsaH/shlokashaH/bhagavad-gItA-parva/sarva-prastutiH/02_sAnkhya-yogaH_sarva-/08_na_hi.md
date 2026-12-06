@@ -111,11 +111,6 @@ Sañjaya continued:—
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.8॥ No such translation is available. Translation starts from 2.10
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥2.8॥ कुतो निःश्रेयसम् एवेच्छसि तत्राह **नहीति।** यस्मान्न प्रपश्यामि। किं न पश्यसि।  
@@ -310,6 +305,13 @@ I do not indeed see what can dispel the grief which burns up my senses, even aft
 
 त्वमेव विचारवान्युक्तं तत्कुर्विति चेत्तत्राऽऽह- न हीति । क्षत्रियाणां युद्धं स्वधर्मप्रदं, तदेव निश्चयेन कर्तव्यमिति भगवदुपदेशं स्वयमेवाऽऽशङ्कयाऽऽह- युद्धे क्रियमाणे जयस्तावत्पाक्षिकः । निश्चयपक्षेऽपि युद्धफलं भूमौ राज्यं तच्चासपत्नं निष्कण्टकं च, तदवाप्यापि यन्मम शोकं मदीयं यत्कर्माण्युत्पादप नयेत्तदहं न हि प्रपश्यामि । किंविशिष्टं शोकम् ? इन्द्रियाणामुच्छोषणमिति शोषकरम् । न केवलं भूमौ राज्यं शोकविच्छेदकरं भवति, सुराणामप्याधिपत्यं युद्धे मरणपक्षे प्राप्तमिति जन्मान्तरेऽपि स्वजनवधनिमित्तशोकशान्तिं न पश्यामीत्यर्थः । भूमावसपत्नमृद्धं राज्यं चापरं सुराणामप्याधिपत्यमवाप्य यत्कर्म कृतं तन्ममेन्द्रियाणामुच्छोषणं शोकमपनुद्यादपनयेत्तन्न हि प्रपश्यामीत्यन्वयः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.8॥ त्वमेव विचार्य यद्युक्तं तत्कुर्विति चेत्तत्राह **नहीति।** इन्द्रियाणामुच्छोषणमतिशोषणकरं मदीयं शोकं यत्कर्मापनुद्यादपनयेत्तदहं न प्रपश्यामि। यद्यपि भूमौ निष्कण्टकं समृद्धं राज्यं प्राप्स्यामि। तथा सुरेन्द्रत्वमपि यदि प्राप्स्यामि। एवमभीष्टं तत्सर्वमवाप्यापि शोकापनोदनोपायं न प्रपश्यामीत्यन्वयः।
+
+</details>
+
 </details>
 </details>
 
@@ -354,6 +356,11 @@ Indeed I see not what could drive away the grief that withers my senses, even if
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 न तं प्रपश्यामि ममापनुद्यात्  
@@ -379,7 +386,7 @@ Indeed I see not what could drive away the grief that withers my senses, even if
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.6 2.8॥ न चैतदिति प्रश्नस्त्रिभिः। स्पष्टार्थः।
+[[६-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -391,16 +398,6 @@ Indeed I see not what could drive away the grief that withers my senses, even if
 अतः किं विज्ञापयामीति भावः।  
 **हीति** युक्तश्चायमर्थः। यतो दुरापूराणीन्द्रियाणि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/08_na_hi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.8॥ त्वमेव विचार्य यद्युक्तं तत्कुर्विति चेत्तत्राह **नहीति।** इन्द्रियाणामुच्छोषणमतिशोषणकरं मदीयं शोकं यत्कर्मापनुद्यादपनयेत्तदहं न प्रपश्यामि। यद्यपि भूमौ निष्कण्टकं समृद्धं राज्यं प्राप्स्यामि। तथा सुरेन्द्रत्वमपि यदि प्राप्स्यामि। एवमभीष्टं तत्सर्वमवाप्यापि शोकापनोदनोपायं न प्रपश्यामीत्यन्वयः।  
-
 </details>
 
 </div>
@@ -524,7 +521,7 @@ _धर्मस्य जयोऽस्तु ; अधर्मस्य न�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.8 न हि not; प्रपश्यामि I see; मम my; अपनुद्यात् would remove; यत् that; शोकम् grief; उच्छोषणम् drying up; इन्द्रियाणाम् of my senses; अवाप्य having obtained; भूमौ on the earth; असपत्नम् unrivalled; ऋद्धम् prosperous; राज्यम् dominion; सुराणाम् over the gods; अपि even; च and; आधिपत्यम् lordship.No commentary.
+2.8 न हि not; प्रपश्यामि I see; मम my; अपनुद्यात् would remove; यत् that; शोकम् grief; उच्छोषणम् drying up; इन्द्रियाणाम् of my senses; अवाप्य having obtained; भूमौ on the earth; असपत्नम् unrivalled; ऋद्धम् prosperous; राज्यम् dominion; सुराणाम् over the gods; अपि even; च and; आधिपत्यम् lordship.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

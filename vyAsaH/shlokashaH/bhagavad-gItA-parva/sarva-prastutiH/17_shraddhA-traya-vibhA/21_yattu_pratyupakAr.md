@@ -236,6 +236,12 @@ With a view, &c : hoping that he (the donee) will in time return the service, or
 
 यत्त्विति । दीयते प्रत्युपकारार्थमुपकृतवानुपकरिष्यतीति प्रत्युपकारं फलं स्वर्गादिफलमुद्दिश्य वा । परिक्लिष्टं क्लेशयुक्तम् । तद्दानं राजसं स्मृतम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.21॥ राजसं दानमाह **-- यत्त्विति।** कालान्तरेऽयं मां प्रत्युपकारं करिष्यतीत्येवमर्थम्; फलं वा स्वर्गादिकमुद्दिश्य यत्पुनर्दानं दीयते परिक्लिष्टं चित्तक्लेशयुक्तं यथा भवत्येवंभूतं तद्दानं राजसमुदाहृतं कथितम्।
+
+</details>
 </details>
 
 </div>
@@ -243,11 +249,6 @@ With a view, &c : hoping that he (the donee) will in time return the service, or
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.21॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 But what is given out of ill-gotten wealth with the hope of getting a return, or for some other reward,—that gift is known to be Râjasa.
@@ -283,6 +284,11 @@ But what is given out of ill-gotten wealth with the hope of getting a return, or
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[२२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -294,16 +300,6 @@ But what is given out of ill-gotten wealth with the hope of getting a return, or
 
 ॥17.21॥ यत्त्विति। तुशब्देन तादृग्दानस्यानुचितत्वं ज्ञाप्यते। यत्तु प्रत्युपकारार्थं महाराजकृपापात्रब्राह्मणाय अग्रे स्वोपकारकादित्वोद्देशेन दानं वा पुनः फलधर्मादिचतुष्टयमुद्दिश्य परिक्लिष्टं चित्तक्लेशयुक्तं फलोपकारासन्देहेन दीयते तत् दानं राजसमुदाहृतं; कथितमित्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/21_yattu_pratyupakAr.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.21॥ राजसं दानमाह **-- यत्त्विति।** कालान्तरेऽयं मां प्रत्युपकारं करिष्यतीत्येवमर्थम्; फलं वा स्वर्गादिकमुद्दिश्य यत्पुनर्दानं दीयते परिक्लिष्टं चित्तक्लेशयुक्तं यथा भवत्येवंभूतं तद्दानं राजसमुदाहृतं कथितम्।
-
 </details>
 
 </div>
@@ -416,7 +412,7 @@ That given with a view to receiving in return, or looking for fruit again, or gr
 
 That given with a view to receiving in return, or looking for fruit again, or grudgingly, that alms is accounted of passion. (21)
 
-**यत्** which; **तु** indeed; **प्रत्युपकारार्थे = प्रत्युपकारस्य अर्थं** of return-benefit, for the sake; **फलं** fruit; **उद्दिश्य** having looked for; **वा** or; **पुनः** again; **दीयते** is given; **च** and; **परिक्लिष्टं** painful (grudgingly); **तत्** that; **दानं** gift; **राजसं** râjasic; **स्मृतम्** is remenabered.
+**यत्** which; **तु** indeed; **प्रत्युपकारार्थे = प्रत्युपकारस्य अर्थं** of return-benefit, for the sake; **फलं** fruit; **उद्दिश्य** having looked for; **वा** or; **पुनः** again; **दीयते** is given; **च** and; **परिक्लिष्टं** painful (grudgingly); **तत्** that; **दानं** gift; **राजसं** râjasic; **स्मृतम्** is remenabered.
 </details>
 </details>
 

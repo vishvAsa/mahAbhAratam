@@ -2294,6 +2294,12 @@ Now finding no means other than Self-knowledge for the deliverance of Arjuna who
 
 हे भारत ! हृषीकेशः श्रीकृष्णः प्रहसन्निव प्रहसतीति प्रहसन् प्रहसति उत्कर्षेण हसति तं अर्जुनं इदं वक्ष्यमाणं वचः वाक्यं उवाच उक्तवान् । कथंभूतं तम् । उभयोः द्वयोः सेनयोः मध्ये मध्यभागे विषीदंतं विषीदति खेदं प्राप्नुवतीति विषीदन् तं विषीदंतम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.10॥ ततः किं वृत्तमित्यपेक्षायामाह **तमुवाचेति।** प्रहसन्निव प्रसन्नमुखः सन्नित्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -2353,16 +2359,6 @@ Now finding no means other than Self-knowledge for the deliverance of Arjuna who
 
 ॥2.10॥ ततो भगवान् किमुत्तरितवानित्याकाङ्क्षायामाह तमुवाचेति। हृषीकेशः विषीदन्तमर्जुनं प्रहसन्निव उभयोः सेनयोर्मध्ये इदं वचोऽग्रे वक्ष्यमाणमुवाच। स्वोक्ताकारिष्वपि स्वीयेषु भगवान् पुनर्वदति विश्वासार्थं सम्बोधने भारतेति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/10_tamuvAcha_hRShIke.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.10॥ ततः किं वृत्तमित्यपेक्षायामाह **तमुवाचेति।** प्रहसन्निव प्रसन्नमुखः सन्नित्यर्थः।  
-
 </details>
 
 </div>
@@ -2450,7 +2446,7 @@ Now finding no means other than Self-knowledge for the deliverance of Arjuna who
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.10 तम् to him; उवाच spoke; हृषीकेशः Hrishikesha; प्रहसन् smiling; इव as it were; भारत O Bharata; सेनयोः of the armies; उभयोः (of) both; मध्ये in the middle; विषीदन्तम् despondent; इदम् this; वचः word.No commentary.
+2.10 तम् to him; उवाच spoke; हृषीकेशः Hrishikesha; प्रहसन् smiling; इव as it were; भारत O Bharata; सेनयोः of the armies; उभयोः (of) both; मध्ये in the middle; विषीदन्तम् despondent; इदम् this; वचः word.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -2479,9 +2475,9 @@ Then HrishÎkesha, smiling, as it were, O Bhârata, spake these words to him, de
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then Hṛiṣhîkesha, smiling, as it were O Bhârata, spake these words, in the midst of the two armies, to him, despondent. (10)
+Then Hṛiṣhîkesha, smiling, as it were O Bhârata, spake these words, in the midst of the two armies, to him, despondent. (10)
 
-**तम्** to him; **उवाच** said; **हृषीकेशः**Hṛiṣhîkesha; **प्रहसन्** smiling; **इव** as it were; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **विषीदंतम** despondent; **इदं** this; **वचः** word.
+**तम्** to him; **उवाच** said; **हृषीकेशः**Hṛiṣhîkesha; **प्रहसन्** smiling; **इव** as it were; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle; **विषीदंतम** despondent; **इदं** this; **वचः** word.
 </details>
 </details>
 

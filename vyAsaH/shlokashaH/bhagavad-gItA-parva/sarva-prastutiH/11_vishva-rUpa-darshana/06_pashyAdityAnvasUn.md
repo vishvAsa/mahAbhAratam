@@ -430,6 +430,12 @@ Not this alone:
 
 पश्येति । हे पार्थ ! त्वं इदानीं आदित्यान् सर्वानपि अदितिसुतान् साक्षात् प्रत्यक्षं मम देहे पश्य। तथा वसून् अष्टसंख्याकान् वसून् पश्य । तथा रुद्रान् एकादशसंख्याकान् रुद्रगणान् पश्य । तथा अश्विनौ द्वौ अश्विनीकुमारौ देववैद्यौ पश्य । तथा मरुतः एकोनपंचाशत् मरुद्गणान् पश्य । किं च हे भारत ! त्वं अदृष्टपूर्वाणि त्वया पूर्वं न दृष्टानि इति अदृष्टपूर्वाणि बहूनि आश्चर्याणि अभिनवरूपाणि यथेच्छं मम देहे पश्य । कार्पण्यं मा कुरु इत्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.6॥ तान्येवाह **-- पश्येति।** आदित्यादीन्मम देहे पश्य। मरुत एकोनपञ्चाशद्देवविशेषान्। अदृष्टपूर्वाणि त्वया वान्येन वा पूर्वमदृष्टानि रूपाणि आश्चर्याण्यत्यद्भुतानि।
+
+</details>
 </details>
 
 </div>
@@ -437,11 +443,6 @@ Not this alone:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.6॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Behold the Adityas, the Vasus, the two Asvins and the Maruts; behold, O Bharata, many marvels never seen ere this.
@@ -489,16 +490,6 @@ Behold the Adityas, the Vasus, the two Asvins and the Maruts; behold, O Bharata,
 
 ॥11.6॥ तान्येव पश्येति नामभिर्विशेषेणाह -- पश्येति। आदित्यान् द्वादशात्मकान्; वसून् अष्टसङ्ख्याकान्; रुद्रानेकादशसङ्ख्यान्; अश्विनौ अश्विनीकुमारौ; मरुतः देवगणविशेषान् तथा बहून्यसङ्ख्येयानि अदृष्टपूर्वाणि सर्वैः; आश्चर्याणि अलौकिकानि हे भारत उत्तमवंशोद्भव योग्यत्वात् पश्य।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/06_pashyAdityAnvasUn.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.6॥ तान्येवाह **-- पश्येति।** आदित्यादीन्मम देहे पश्य। मरुत एकोनपञ्चाशद्देवविशेषान्। अदृष्टपूर्वाणि त्वया वान्येन वा पूर्वमदृष्टानि रूपाणि आश्चर्याण्यत्यद्भुतानि।
-
 </details>
 
 </div>

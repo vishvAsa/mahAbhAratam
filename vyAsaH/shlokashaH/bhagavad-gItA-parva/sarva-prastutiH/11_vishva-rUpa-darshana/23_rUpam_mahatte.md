@@ -345,6 +345,12 @@ Here follows the cause (of my terror):
 बहूदरं बहूनि उदराणि यस्मिन् तत् बहूदरम् । पुनः कथंभूतं रूपम् । बहुदंष्ट्राकरालं बहवः अपरिमिताश्च ताः दंष्ट्राश्च बहुदंष्ट्राः बहुदंष्ट्राभिः करालं भयानकं बहुदंष्ट्राकरालम् ।  
 दंष्ट्राकरालानीति । किं च हे देवेश! देवानां ईशः देवेशः तत्संबुद्धौ हे देवेश! अहं ते
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.23॥ किंच **-- रूपमिति।** हे महाबाहो; महदत्यूर्जितं तव रूपं दृष्ट्वा लोकाः सर्वे प्रव्यथिता अतिभीताः; तथाहं प्रव्यथितोऽस्मि। कीदृशं रूपं दृष्ट्वा। बहूनि वक्त्राणि नेत्राणि च यस्मिंस्तत्; बहवो बाहव ऊरवः पादाश्च यस्मिंस्तत्; बहूनि उदराणि यस्मिंस्तत्; बहुभिर्दंष्ट्राभिः करालं विकृतं। रौद्रमित्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -352,11 +358,6 @@ Here follows the cause (of my terror):
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/23_rUpam_mahatte.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.23॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thighs and feet, of many breasts, terrific with fearful teeth, the worlds are terror-struck, as also am I.
@@ -408,16 +409,6 @@ Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thi
 
 ॥11.23॥ किञ्चरूपमिति। हे महाबाहो महत्कृपाशक्तियुक्त ते रूपं दृष्ट्वा लोकास्त्वत्स्वरूप एव स्थिताः प्रव्यथिताः; भीता इत्यर्थः। तथाऽहं च प्रव्यथितः। भयजनकत्वेन रूपं वर्णयति -- बह्वित्यादिविशेषणैः। बहूनि वक्त्राणि नेत्राणि च यस्मिन्। बहवः बाहव ऊरवः पादाश्च यस्मिन्। बहूनि उदराणि यस्मिन्। बह्वीभिर्द्रंष्ट्राभिः करालं भयानकम्। वक्त्रबाहुल्येन गिलनसामर्थ्यं; नेत्रबाहुल्येन सर्वतो दर्शनसामर्थ्यं; तेन निलायनाद्यशक्यत्वम्; क्रियाबाहुल्येन ग्रहणसामर्थ्यम्; ऊरुपादबाहुल्येन धावनसामर्थ्यं; तेन पलायनाद्यशक्तत्वम् उदरबाहुल्येन जारणसामर्थ्यम्; दंष्ट्राबाहुल्येन चर्वणसामर्थ्यं द्योतितम्। अत एवंविधं दृष्ट्वा त्वद्रूपस्थाश्चेल्लोकाः प्रव्यथितास्तदा मम कः सन्देह इति तथेति पदेन द्योतितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/23_rUpam_mahatte.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.23॥ किंच **-- रूपमिति।** हे महाबाहो; महदत्यूर्जितं तव रूपं दृष्ट्वा लोकाः सर्वे प्रव्यथिता अतिभीताः; तथाहं प्रव्यथितोऽस्मि। कीदृशं रूपं दृष्ट्वा। बहूनि वक्त्राणि नेत्राणि च यस्मिंस्तत्; बहवो बाहव ऊरवः पादाश्च यस्मिंस्तत्; बहूनि उदराणि यस्मिंस्तत्; बहुभिर्दंष्ट्राभिः करालं विकृतं। रौद्रमित्यर्थः।
-
 </details>
 
 </div>
@@ -531,6 +522,11 @@ and, in which, that; **बहूदरं = बहूनि उदराणि �
 <details><summary>रामसुखदासः - टीका</summary>
 
 ॥11.23॥***व्याख्या--***\[पन्द्रहवेंसे अठारहवें श्लोकतक विश्वरूपमें 'देव'-रूपका, उन्नीसवेंसे बाईसवें श्लोकतक 'उग्र'-रूपका और तेईसवेंसे तीसवें श्लोकतक 'अत्यन्त उग्र'-रूपका वर्णन हुआ है। \]
+</details>
+
+<details><summary>चिन्मयानन्दः</summary>
+
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

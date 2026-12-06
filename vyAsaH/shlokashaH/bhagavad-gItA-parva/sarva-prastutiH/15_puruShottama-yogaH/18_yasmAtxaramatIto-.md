@@ -782,6 +782,12 @@ Because I transcend the perishable, the Tree of illusory samsâra called Asvatth
 तन्नामनिर्वचनार्थमाह - यस्मादिति । यस्मात्क्षरं पुरुषमतीतोऽतिक्रम्य स्थितः । अक्षरादपि पुरुषादुत्कृष्टतमः, सर्वेभ्यः पाप्मभ्य उदितत्वात् । तथा च श्रुतिः- "उदिति नाम स (एव) एष सर्वेभ्यः पाप्मभ्य उदितः" [छां. उ. १।  
 ६।७] इति । अतो हेतोरस्मिꣳल्लोके वेदे च पुरुषोत्तम इति प्रथितः । तस्मादहं सर्वलोकप्रसिद्ध इत्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥15.18॥ एवंभूतं पुरुषोत्तमत्वमात्मनो नामनिर्वचनेन दर्शयति **-- यस्मादिति।** यस्मात्क्षरं जडवर्गमतिक्रान्तोऽहं नित्यमुक्तत्वात्; अक्षराच्चेतनवर्गादप्युत्तमश्च नियन्तृत्वात्; अतो लोके वेदे च पुरुषोत्तम इति प्रथितः प्रख्यातोऽस्मि। तथाच श्रुतिःस वा अयमात्मा सर्वस्य वशी सर्वस्येशानः सर्वस्याधिपतिः सर्वमिदं प्रशास्ति इत्यादिः।
+
+</details>
 </details>
 
 </div>
@@ -789,11 +795,6 @@ Because I transcend the perishable, the Tree of illusory samsâra called Asvatth
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥15.18॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 For the reason that I am above the Kshara and far above the Akshara-also,—for this reason I am well known as Purushottama, both in the Vedas and in the holy works of the world.
@@ -870,16 +871,6 @@ A. In order to impress that what has been said is His real meaning the benefit o
 
 ॥15.18॥ तद्रूपश्चाऽयमेवातः सोऽहमेवेत्याह -- यस्मादिति। यस्मात् क्षरं जडादिदेहधर्मं अतीतोऽतिक्रान्तोऽहं परिदृश्यमान आनन्दरूपः। अक्षरादपि कूटस्थचेतनात्मकादपि उत्तमोऽस्मि; अतो लोके चतुर्दशभुवनात्मके; वेदे; चकारेण सूत्रस्मृत्यादिष्वपि पुरुषोत्तमः प्रथितः कथितो विख्यात इति भावः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥15.18॥ एवंभूतं पुरुषोत्तमत्वमात्मनो नामनिर्वचनेन दर्शयति **-- यस्मादिति।** यस्मात्क्षरं जडवर्गमतिक्रान्तोऽहं नित्यमुक्तत्वात्; अक्षराच्चेतनवर्गादप्युत्तमश्च नियन्तृत्वात्; अतो लोके वेदे च पुरुषोत्तम इति प्रथितः प्रख्यातोऽस्मि। तथाच श्रुतिःस वा अयमात्मा सर्वस्य वशी सर्वस्येशानः सर्वस्याधिपतिः सर्वमिदं प्रशास्ति इत्यादिः।
-
 </details>
 
 </div>

@@ -171,7 +171,7 @@ Page 68 of 77
 mere movement of the pawns, victory or loss is decided. That is indicated in bahshya as
 
 अक्षादिलक्षणम्. Instead of telling दीव्य  
-तां द्यूतम् Krishna says छलयतां द्य़ऴुतम्. So it indicates the अतिशय  
+तां द्यूतम् Krishna says छलयतां द्य़ऴुतम्. So it indicates the अतिशय  
 or superiority of द्यूत compared to war, selling, buying, giving loan, dividing property and such  
 
 things. Here there is no war waged etc but by mere counting of numbers displayed on the dice, victory or loss is decided and hence it is of the nature of cheating it is said. This applies to all kinds of gambling. And it applies specially to gambling using pawns which are without life. The
@@ -329,6 +329,12 @@ Gambling: such as dice-play. I am the victory of the victorious; I am the effort
 
 द्यूतमिति । किं च छलयतां छलयंति ते छलयंतः तेषां अन्योन्यवंचनपराणां संबंधि द्यूतं पणनिबंधेन पाशक्रीडा अहं अस्मि । तेजस्विनां प्रशस्तं तेजो येषां ते तेजस्विनः तेषां प्रागल्भ्यवतां अथवा प्रभावतां तेजः प्रागल्भ्यं अथवा प्रभा अहं अस्मि । जिगीषूणां संबंधि जयः अहं अस्मि । व्यवसायिनां संबंधि व्यवसायः अहं अस्मि । सत्त्ववतां सत्त्वगुणयुक्तानां सात्त्विकबलयुक्तानां सत्त्वं अहं अस्मि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.36॥ **द्यूतमिति।** छलयतामन्योन्यवञ्चनपराणां संबन्धि द्यूतमस्मि। तेजस्विनां प्रभावतां तेजः प्रभावोऽस्मि। जेतॄणां जयोऽस्मि। व्यवसायिनामुद्यमवतां व्यवसाय उद्यमोऽस्मि। सत्त्ववतां सात्त्विकानां सत्त्वमहम्।
+
+</details>
 </details>
 
 </div>
@@ -362,6 +368,11 @@ Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am 
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम् ।  
@@ -383,16 +394,6 @@ Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am 
 
 ॥10.36॥ द्यूतमिति। छलयतां वञ्चकानां मध्ये द्यूतमस्मि; येन क्रीडाक्षात्त्रादिधर्मज्ञानेन मोहितो जानन्नपि वञ्चति। तेजस्विनां प्रभावतां मध्ये तेजः प्रभा अहमस्मि। जयतां मध्ये जयोऽस्मि। व्यवसायिनामुद्यमवतां निश्चयवतां वा व्यवसायः उद्यमः निश्चयो वाऽस्मि। सत्त्ववतां सात्त्विकानां मध्ये सत्त्वमहम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/36_dyUta~n_ChalayatA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.36॥ **द्यूतमिति।** छलयतामन्योन्यवञ्चनपराणां संबन्धि द्यूतमस्मि। तेजस्विनां प्रभावतां तेजः प्रभावोऽस्मि। जेतॄणां जयोऽस्मि। व्यवसायिनामुद्यमवतां व्यवसाय उद्यमोऽस्मि। सत्त्ववतां सात्त्विकानां सत्त्वमहम्।
-
 </details>
 
 </div>

@@ -412,6 +412,12 @@ Thou shouldstfootnote{Since Thy nature, which it is necessary to know, is invisi
 
 वक्तुमिति । आत्मविभूतयो दिव्या अप्राकृतास्तस्मात्स्वयमेव वक्तुमर्हसि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.16॥ यस्मात्तवाभिव्यक्तिं त्वमेव वेत्सि न देवादयस्तस्माद्वक्तुमर्हसीति या आत्मनस्तव दिव्या अत्यद्भुता विभूतयस्ताः सर्वा वक्तुं त्वमेवार्हसि योग्यो भवसि। याभिरिति विभूतीनां विशेषणं स्पष्टार्थम्।
+
+</details>
 </details>
 
 </div>
@@ -503,16 +509,6 @@ A. Next Arjuna says that he cannot perceive the glories even by constant contemp
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.16॥ यस्मात्तवाभिव्यक्तिं त्वमेव वेत्सि न देवादयस्तस्माद्वक्तुमर्हसीति या आत्मनस्तव दिव्या अत्यद्भुता विभूतयस्ताः सर्वा वक्तुं त्वमेवार्हसि योग्यो भवसि। याभिरिति विभूतीनां विशेषणं स्पष्टार्थम्।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/16_vaktumarhasyasheS.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
@@ -582,7 +578,7 @@ A. Next Arjuna says that he cannot perceive the glories even by constant contemp
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.16 वक्तुम् to tell; अर्हसि (Thou) shouldst; अशेषेण without reminder; दिव्याः divine; हि indeed; आत्मविभूतयः Thy glories; याभिः by which; विभूतिभिः by glories; लोकान् worlds; इमान् these; त्वम् Thou; व्याप्य having pervaded; तिष्ठसि existest.No Commentary.
+10.16 वक्तुम् to tell; अर्हसि (Thou) shouldst; अशेषेण without reminder; दिव्याः divine; हि indeed; आत्मविभूतयः Thy glories; याभिः by which; विभूतिभिः by glories; लोकान् worlds; इमान् these; त्वम् Thou; व्याप्य having pervaded; तिष्ठसि existest.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

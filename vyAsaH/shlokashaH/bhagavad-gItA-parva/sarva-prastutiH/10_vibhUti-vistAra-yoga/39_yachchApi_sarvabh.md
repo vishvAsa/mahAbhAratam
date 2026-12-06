@@ -793,6 +793,12 @@ To conclude the present section, the Lord summarises His Glory (vibhùti) as fol
 
 यच्चापीति । किं च सर्वभूतानां चराचराणां यत् बीजं प्ररोहकारणं अस्ति तत् प्ररोहकारणं अहं अस्मि । किं बहुनोक्तेन मद्विना किमपि नास्तीत्याह । हे अर्जुन! यत् चराचरभूतं स्यात् चेत्यपरं भवेत् तत् भूतं चराचरभूतं मया विना नास्ति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.39॥ **यदिति।** यदपि च सर्वभूतानां बीजं प्ररोहकारणं तदहम्। तत्र हेतुः मया विना यत्स्याद्भवेत् तच्चराचरं भूतं नास्त्येवेति।
+
+</details>
 </details>
 
 </div>
@@ -852,6 +858,11 @@ A. Sri Krishna concludes with a reason for being brief.
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यच्चापि सर्वभूतानां बीजं तदहमर्जुन ।  
@@ -885,16 +896,6 @@ A. Sri Krishna concludes with a reason for being brief.
 
 ॥10.39॥ यदिति। यत्सर्वभूतानां बीजमुत्पत्तिकारणं तदपि अहमेव। अपिशब्देन योनिस्तद्रूपं चाऽहमेवेति व्यञ्जितम्। यत् चराचरं भूतं तज्जातं तन्मया विना किञ्चिन्नास्ति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/39_yachchApi_sarvabh.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.39॥ **यदिति।** यदपि च सर्वभूतानां बीजं प्ररोहकारणं तदहम्। तत्र हेतुः मया विना यत्स्याद्भवेत् तच्चराचरं भूतं नास्त्येवेति।
-
 </details>
 
 </div>

@@ -211,6 +211,25 @@ He is 'content', namely, satisfied with whatever chance may bring him for the su
 
 इति प्राग्-उक्तत्वाच् च।
 </details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥12.14॥ स एव सन्तोषो ऽत्राप्यादरार्थं सङ्ग्रहेणोक्त इत्य् अभिप्रायेणाह -- **यदृच्छोपनतेन येन केनापी**ति।  
+अन्यत्रापि ह्य् उच्यते --  
+
+> येन केनचिद् आच्छन्नो येन केनचिद् आशितः।  
+> यत्र क्वचन-शायी स्यात् तं देवा ब्राह्मणं विदुः \[म.भा.12।245।12\]
+
+इति।  
+
+शास्त्रीयेष्व् अयत्नोपनतेषु प्रभूताल्प-सरस-विरसादि-वैषम्यं नानुसन्धेयम् इति भावः।  
+यथोक्तम् अजगरेण --  
+
+> न सन्निपतितं धर्म्यम् उपभोगं यदृच्छया।  
+> प्रत्याचक्षे न चाप्य् एनम् अनुरुन्धे सु-दुर्लभम् \[ \]
+
+इति।
+</details>
 </details>
 
 **सततं** योगी सततं प्रकृति-वियुक्तात्मानुसन्धान-परः;
@@ -220,6 +239,14 @@ He is 'content', namely, satisfied with whatever chance may bring him for the su
 <details><summary>आदिदेवानन्दः</summary>
 
 He 'ever meditates,' i.e., is constantly intent on contemplating on the self as separate from the body.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**सततम्** इति योग-कालोपकारक-वासना-स्थैर्यार्थम्।  
+योग-शब्दश् चात्र योग-दर्शनानुग्राहक-प्राचीनानुसन्धान-परः;  
+साक्षाद्-योगस्य सर्वदा कर्तुम् अशक्यत्वाद्  
+इत्य् अभिप्रायेणाह -- **सततं प्रकृति-वियुक्ते**ति।
 </details>
 </details>
 
@@ -231,6 +258,12 @@ He 'ever meditates,' i.e., is constantly intent on contemplating on the self as 
 
 He is 'self-restrained', namely, he controls the activities of his mind.
 </details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सततम् आत्म-चिन्तनवद् अनात्म-चिन्तन-निवृत्तिर् अपि योगान्तरङ्गम्  
+इति **यतात्म**-शब्देनोच्यत इत्याह -- **नियमित-मनो-वृत्तिर्** इति।
+</details>
 </details>
 
 **दृढ-निश्चयः** -- अध्यात्म-शास्त्रोदितेष्व् अर्थेषु दृढ-निश्चयः;
@@ -240,6 +273,13 @@ He is 'self-restrained', namely, he controls the activities of his mind.
 <details><summary>आदिदेवानन्दः</summary>
 
 He is of 'firm conviction' regarding the meanings taught in the science of the self.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अन्येषां यत्र सन्देह-प्रसङ्गः, तत्र ह्य् अस्य निश्चयो वाच्यः;  
+स चात्रानुष्ठानोपकारक एव ग्राह्यः।  
+तद् आह -- **अध्यात्म-शास्त्रे**ति।
 </details>
 </details>
 
@@ -252,6 +292,25 @@ He is of 'firm conviction' regarding the meanings taught in the science of the s
 
 His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicated to Me in the form 'Bhagavan Vasudeva alone is propitiated by disinterested activities, and when duly propitiated, He wil bring about for me the direct vision of the self.'
 </details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**मयि** इत्य् अनेन --  
+
+> अहं हि सर्व-यज्ञानां भोक्ता च प्रभुरेव च \[9।24\]
+
+इत्य् उक्तम् आराध्यत्वं फल-प्रदत्वं चात्र कर्म-योग-निष्ठस्य मनो-बुद्ध्य्-अर्पणार्थम्।  
+अपेक्षितम् अभिसंहितम् इत्य् अभिप्रायेणाह -- **भगवान्** इति।  
+
+भगवच्-छब्देन सकल-फल-प्रदत्त्वौपयिकोभय-लिङ्गत्वोक्तिः।  
+वासुदेव-शब्देन सर्व-कर्माराध्यत्वौपयिक-सर्व-देवतान्तर्यामित्वोक्तिः।  
+वक्तृ-रूप-विवक्षा वा।  
+
+आराध्यत्वेन चिन्तनम् अत्र मनसो ऽर्पणम्।  
+फल-प्रदत्वाध्यवसायो बुद्ध्य्-अर्पणम्।  
+यद् वा द्वयोर् अपि चिन्ताध्यवसायौ भाव्यौ।  
+मनसाध्यवसायो वा मनो-बुद्धिः।
+</details>
 </details>
 
 एवम्भूतो **मद्-भक्तः** एवम्भूतेन कर्म-योगेन मां भजमानो **यः स मे प्रियः।**
@@ -261,6 +320,19 @@ His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicate
 <details><summary>आदिदेवानन्दः</summary>
 
 Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear to Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उद्देश्यांशं निष्कर्षति -- **य एवम्भूतो मद्-भक्त** इति।  
+अशक्तस्य शक्य-निष्ठा-प्रतिपादन-प्रकरणत्वात् साक्षाद्-भक्ति-योग-निष्ठाद् व्यवच्छिन्दन्  
+श्लोक-द्वयस्य पिण्डितार्थम् आह -- **एवम्भूतेन कर्म-योगेने**ति।  
+
+उद्देश्य-विशेषणेष्व् अपि तात्पर्यं मीमांसकैर् एवाङ्गीकृतम्;  
+यत्र विशेषण-प्रयोगस्य गत्य्-अन्तरं नोपलब्धम् इति भावः।  
+
+**प्रियः** प्रीति-विषयः;  
+"प्रीतो ऽहं, तद्-अभिलषितं ददामि" इति भावः।
 </details>
 </details>
 </details>
@@ -849,6 +921,12 @@ He hates nothing, not even that which causes him pain. He regards all beings as 
 
 १३–१६ ॥ विवृणोतीति । पौनरुक्त्यनिरासाय
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥12.13॥ एवंभूतस्य भक्तस्य क्षिप्रमेव परमेश्वरप्रसादहेतून्धमानाह **-- अद्वेष्टेत्यष्टभिः।** सर्वभूतानां यथायथमद्वेष्टा; मैत्रः; करुणश्च उत्तमेषु द्वेषशून्यः; समेषु मित्रतया वर्तत इति मैत्रः। हीनेषु कृपालुरित्यर्थः। निर्ममो निरहंकारश्च। कृपालुत्वादेवान्यैः सह समे दुःखसुखे यस्य सः। क्षमी क्षमावान्।
+
+</details>
 </details>
 
 </div>
@@ -856,11 +934,6 @@ He hates nothing, not even that which causes him pain. He regards all beings as 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/13_adveShTA_sarvabhU.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.13॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who does not think evil to any being, who is friendly and full of compassion, without attachment and egoism, equal (possessing equanimity) under pleasure and pain, and is forgiving, ever content and practising the yoga of duties and contemplation, with the mind restrained firm in conclusions, who with the mind and reason (Buddhi) entrusted to Me becomes My devotee,—he is beloved of Me
@@ -889,6 +962,11 @@ V. Firm in conclusions: whose conclusions with regard to truth are not assailed 
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१४-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।  
@@ -910,16 +988,6 @@ V. Firm in conclusions: whose conclusions with regard to truth are not assailed 
 
 ॥12.13॥ तस्य स्वरूपमाह -- अद्वेष्टेति। सर्वभूतानां प्राणिमात्राणां मत्क्रीडात्मकत्वात् अद्वेष्टा आधिक्यादिदर्शने द्वेषरहितः मैत्रः भक्तेषु मित्रतया वर्त्तमानः करुणः भक्तिरहितेषु संसारदुःखनिश्चयात् करुणः उपदेशादिदानार्थं करुणावान्। एकारेण न कदाचित् कर्कशस्तिष्ठेदिति ज्ञापितम्। निर्ममः उपदेशदानानन्तरं तेषु सर्वत्र च ममत्वरहितः; निरहङ्कारः स्वस्योत्तमत्वज्ञानेनाऽहङ्काररहितः समदुःखसुखः समे दुःखसुखे वियोगसंयोगात्मके यस्य; क्षमी क्षमावान् दुष्टकृतावमानादिसहनशीलः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/12_bhakti-yogaH/13_adveShTA_sarvabhU.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥12.13॥ एवंभूतस्य भक्तस्य क्षिप्रमेव परमेश्वरप्रसादहेतून्धमानाह **-- अद्वेष्टेत्यष्टभिः।** सर्वभूतानां यथायथमद्वेष्टा; मैत्रः; करुणश्च उत्तमेषु द्वेषशून्यः; समेषु मित्रतया वर्तत इति मैत्रः। हीनेषु कृपालुरित्यर्थः। निर्ममो निरहंकारश्च। कृपालुत्वादेवान्यैः सह समे दुःखसुखे यस्य सः। क्षमी क्षमावान्।
-
 </details>
 
 </div>
@@ -1089,11 +1157,12 @@ He who beareth no ill-will to any being, friendly and compassionate, without att
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-॥12.13॥***व्याख्या --*'अद्वेष्टा सर्वभूतानाम्'--** अनिष्ट करनेवालोंके दो भेद हैं -- (1) इष्टकी प्राप्तिमें अर्थात् धन, मान-बड़ाई, आदर-सत्कार आदिकी प्राप्तिमें बाधा पैदा करनेवाले और (2) अनिष्ट पदार्थ, क्रिया, व्यक्ति, घटना आदिसे संयोग करानेवाले। भक्तके शरीर, मन, बुद्धि, इन्द्रियाँ और सिद्धान्तके प्रतिकूल चाहे कोई कितना ही, किसी प्रकारका व्यवहार करे -- इष्टकी प्राप्तिमें बाधा डाले, किसी प्रकारकी आर्थिक और शारीरिक हानि पहुँचाये, पर भक्तके हृदयमें उसके प्रति कभी किञ्चिन्मात्र भी द्वेष नहीं होता। कारण कि वह प्राणिमात्रमें अपने प्रभुको ही व्याप्त देखता है, ऐसी स्थितिमें वह विरोध करे तो किससे करे --,**'निज प्रभुमय देखहिं जगत केहि सन करहिं बिरोध॥ '** (मानस 7। 112 ख)। इतना ही नहीं; वह तो अनिष्ट करनेवालोंकी सब क्रियाओंको भी भगवान्का कृपापूर्ण मङ्गलमय विधान ही मानता है!  
-  
-प्राणिमात्र स्वरूपसे भगवान्का ही अंश है। अतः किसी भी प्राणीके प्रति थोड़ा भी द्वेषभाव रहना भगवान्के प्रति ही द्वेष है। इसलिये किसी प्राणीके प्रति द्वेष रहते हुए भगवान्से अभिन्नता तथा अनन्यप्रेम नहीं हो सकता। प्राणिमात्रके प्रति द्वेषभावसे रहित होनेपर ही भगवान्में पूर्ण प्रेम हो सकता है। इसलिये भक्तमें प्राणिमात्रके प्रति द्वेषका सर्वथा अभाव होता है।  
-  
-**'मैत्रः करुण एव च' (टिप्पणी प॰ 648)--** भक्तके अन्तःकरणमें प्राणिमात्रके प्रति केवल द्वेषका अत्यन्त अभाव ही नहीं होता, प्रत्युत सम्पूर्ण प्राणियोंमें भगवद्भाव होनेके नाते उसका सबसे मैत्री और दयाका व्यवहार भी होता है। भगवान् प्राणिमात्रके सुहृद् हैं --**'सुहृदं सर्वभूतानाम्'** (गीता 5। 29)। भगवान्का स्वभाव भक्तमें अवतरित होनेके कारण भक्त भी सम्पूर्ण प्राणियोंका सुहृद् होता है --**'सुहृदः सर्वदेहिनाम्'** (श्रीमद्भागवत 3। 25। 21)। इसलिये भक्तका भी सभी प्राणियोंके प्रति बिना किसी स्वार्थके स्वाभाविक ही मैत्री और दयाका भाव रहता है --
+[[१४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>चिन्मयानन्दः</summary>
+
+[[१४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

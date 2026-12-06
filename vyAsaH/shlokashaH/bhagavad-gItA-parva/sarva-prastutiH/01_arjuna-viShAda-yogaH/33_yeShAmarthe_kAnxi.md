@@ -28,9 +28,9 @@ title = "33 येषामर्थे काङ्क्षितम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/33_yeShAmarthe_kAnxi.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -116,6 +116,13 @@ They for whose sake dominion, enjoyments and pleasures are sought by us are here
 
 येषामर्थ इति । येषां स्वजनानामर्थे प्रयोजनाय नोऽस्माकं राज्यं भोगाश्च पुनः सुखानि एतत्सर्वं कांक्षितं वाञ्छितं त इमे युद्धे युद्धनिमित्तं प्राणानान्तरप्राणान्धनानि बाह्यप्राणांश्च त्यक्त्वाऽवस्थिताः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥ 1.33** विजयादिकं फलं किं न पश्यसीति चेत्तत्राह **न काङ्क्ष इति।** एतदेव प्रपञ्चयति **किं न इति** सार्धाभ्याम्। यदर्थमस्माकं राज्यादिकमपेक्षितं त एते प्राणधनानि त्यक्त्वा त्यागमङ्गीकृत्य युद्धार्थमवस्थिताः। अतः किमस्माकं राज्यादिभिः कृत्यमित्यर्थः।
+
+</details>
+
 </details>
 </details>
 
@@ -154,7 +161,7 @@ They for whose sake dominion, enjoyments and pleasures are sought by us are here
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.30 1.34 Na ca sreyah, etc., upto mahikrte. Those who are wrongly conceived as object of slaying, with the individualizing idea that 'these are my teachers etc.'8 would necessarily generate sin. Similarly, the act of slaying even of those deserving to be slain in the battle-if undertaken with the idea that 'This battle is to be fought for the apparent results like pleasures, happiness etc.'- then it generates sin necessarily. This idea lurks in the objection \[of Arjuna\]. That is why a reply is going to be given \[by Bhagavat\] as 'You must undertake actions simply as your own duty, and not with an individualizing idea'.
+[[३४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -175,18 +182,6 @@ They for whose sake dominion, enjoyments and pleasures are sought by us are here
   
 इमे प्राणान् धनानि च त्यक्त्वा युद्धे सङ्ग्रामे **मर()**णार्थमवस्थिता इत्यर्थः। तस्मादेतन्मारणेन लौकिकसिद्धिरपि नास्माकमिति भावः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/33_yeShAmarthe_kAnxi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥ 1.33** विजयादिकं फलं किं न पश्यसीति चेत्तत्राह **न काङ्क्ष इति।** एतदेव प्रपञ्चयति **किं न इति** सार्धाभ्याम्। यदर्थमस्माकं राज्यादिकमपेक्षितं त एते प्राणधनानि त्यक्त्वा त्यागमङ्गीकृत्य युद्धार्थमवस्थिताः। अतः किमस्माकं राज्यादिभिः कृत्यमित्यर्थः।  
-  
-  
-
 </details>
 
 </div>
@@ -281,7 +276,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.32 1.34 O Govinda! What need do we have of a kingdom, or what (need) of enjoyments and livelihood; Those for whom kingdom, enjoyments and pleasures ae desired by us, viz teachers, uncles, fathers-in-law, grandsons, brothers-in-law as also relatives-those very ones stand arrayed for battle risking their lives and wealth.
+[[३२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -301,7 +296,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.33 येषाम् of whose; अर्थे sake; काङ्क्षितम् (is) desired; नः by us; राज्यम् kingdom; भोगाः enjoyment; सुखानि pleasures; च and; ते they; इमे these; अवस्थिताः stand; युद्धे in battle; प्राणान् life; त्यक्त्वा having abandoned; धनानि wealth; च and.No Commentary.
+1.33 येषाम् of whose; अर्थे sake; काङ्क्षितम् (is) desired; नः by us; राज्यम् kingdom; भोगाः enjoyment; सुखानि pleasures; च and; ते they; इमे these; अवस्थिताः stand; युद्धे in battle; प्राणान् life; त्यक्त्वा having abandoned; धनानि wealth; च and.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

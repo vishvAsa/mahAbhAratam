@@ -800,6 +800,12 @@ Or thus: — An ignorant man may even suppose that, though the fruits of obligat
 फलाभिलाषत्यागः सात्त्विकः सत्त्वगुणात्मकः । मम मह्यं इति शेषः । मतः मान्यः । अस्ति इति शेषः ।  
 देहाभिमानवता अशेषकर्म त्यक्तुं अशक्यं इत्यभिप्रायेण कर्मफलत्यागिनं स्तौति । न हीति । देहभृता देहं बिभर्तीति देहभृत् तेन देहभृता देहाभिमानवता अशेषतः निरवशेषेण आत्मज्ञानं विना इति शेषः कर्माणि नित्यनैमित्तिकानि यथाधिकारप्राप्तानि त्यक्तुं परिहातुं न शक्यं न योग्यं भवति ॥ यावत् देहबुद्धिः अस्ति तावत् प्राप्तकर्माकरणे दोषः अस्ति । ननु-भोजने कृते सति
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.9॥ सात्त्विकं त्यागमाह **-- कार्यमिति।** कार्यमित्येवं बुद्ध्वा नियतमवश्यकर्तव्यतया विहितं कर्म सङ्गं फलं च त्यक्त्वा क्रियत इति यत् तादृशस्त्यागः सात्त्विको मतः।
+
+</details>
 </details>
 
 </div>
@@ -807,11 +813,6 @@ Or thus: — An ignorant man may even suppose that, though the fruits of obligat
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/09_kAryamityeva_yatk.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.9॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ’त्यागो हि’ इत्युक्तं प्रपञ्च्यते-ऽनियतस्य’ इति । तत्र कर्मत्यागस्य स्वयमेव स्तूयमानत्वात् कथं मोहनिमित्तत्वमुच्यत इत्यत आह ॥ सङ्गेति ॥ स्वरूपत्यागस्यापि मोहनिमित्तत्वं कुतः? योनायमर्थः स्यादित्यत आह ॥ स्वेति ॥ ननु पुरुषार्थसाधने।पि कर्मणि दुःखसाधनमिति मिथ्याज्ञानेन तत्स्वरूपपरित्यागस्य राजसत्वकथनात् कथं तामसत्वमित्यत आह ॥ मोहमिति ॥ नोहं विनेति ॥ परत्रापीदं दुःखसाधनमिति मिथ्याज्ञानं विनेत्यर्थः । दुःखशब्देन शरीरायास उच्यत इत्यन्यथाप्रतीतिनिरासायाह ॥ दुःखेति ॥ केवलमिति ॥ शरीरायासद्वारा प्राप्तं न चेत्यर्थः । शरीरायास एवार्थः किं न स्यादित्यत आह ॥ कार्येति ॥ न केवलमन्यथा पुनरुक्तिप्रसङ्गादत्र दुःखशब्दो मानसदुःखार्थः । किन्तु तथा वचनाच्चेत्याह ॥ दुःखमिति ॥ अर्थविशेषविवक्षायामेवं ज्ञेयम् । तदभावे द्वयमपि शब्दद्वयेनोच्यत इति भावः ॥
@@ -851,6 +852,11 @@ A. The characteristics of him who is capable of such Sâtvika tyâga are:
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[११-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -867,16 +873,6 @@ A. The characteristics of him who is capable of such Sâtvika tyâga are:
 
 ॥18.9॥ सात्त्विकमाह -- कार्यमित्येवेति। नियतं भक्त्यङ्गत्वेन कार्यमित्येव मदाज्ञात्वेनावश्यकर्त्तव्यमेव; एवं ज्ञात्वा सङ्गं त्यक्त्वा तत्कर्तृत्वाभिमानं फलं तज्जं स्वर्गादिसुखं च त्यक्त्वा यत्कर्म क्रियते स त्याग एव सात्त्विकः; मदाज्ञारूपकरणेन स्वार्थफलाभावात् सात्त्विकः। अतएव मतः मत्सम्मत इत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/09_kAryamityeva_yatk.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.9॥ सात्त्विकं त्यागमाह **-- कार्यमिति।** कार्यमित्येवं बुद्ध्वा नियतमवश्यकर्तव्यतया विहितं कर्म सङ्गं फलं च त्यक्त्वा क्रियत इति यत् तादृशस्त्यागः सात्त्विको मतः।
-
 </details>
 
 </div>
@@ -977,7 +973,7 @@ He who performeth a prescribed action, saying, “ it cught to be done, " O Arju
 
 He who performeth a prescribed action, saying, “It ought to be done,” O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure. (9)
 
-**कार्यम्** ought to be done; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **नियतं** prescribed; **क्रियते** is done; **अर्जुन** 0 Arjuna; **संगं** attachment; **त्यक्त्वा** having abandoned; **फलं** fruit; **च** and; **एव** even; **सः** that; **त्यागः** abandonment; **सात्त्विकः** sâttvic;**मतः** is thought.
+**कार्यम्** ought to be done; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **नियतं** prescribed; **क्रियते** is done; **अर्जुन** 0 Arjuna; **संगं** attachment; **त्यक्त्वा** having abandoned; **फलं** fruit; **च** and; **एव** even; **सः** that; **त्यागः** abandonment; **सात्त्विकः** sâttvic;**मतः** is thought.
 </details>
 </details>
 

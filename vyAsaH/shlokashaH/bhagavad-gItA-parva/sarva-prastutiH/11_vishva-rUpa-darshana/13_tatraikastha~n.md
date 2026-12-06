@@ -619,6 +619,12 @@ There; in that Form. Many groups: Devas, Piṭris, men and other sorts of beings
 
 ७ हू. पै. भा.— तत्र देवस्य शरीरे कृत्स्नं जगदनेकधा प्रविभक्तमेकस्थमपश्यदिति व्यवहितेन सम्बन्धः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.13॥ ततः किं वृत्तमित्यपेक्षायामाह संजयः **-- तत्रेति।** अनेकधा प्रविभक्तं नानाविभागेनावस्थितं कृत्स्नं जगद्देवदेवस्य शरीरे तदवयवत्वेनैकत्रैव स्थितं तदा पाण्डवोऽर्जुनोऽपश्यत्।
+
+</details>
 </details>
 
 </div>
@@ -626,11 +632,6 @@ There; in that Form. Many groups: Devas, Piṭris, men and other sorts of beings
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.13॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 There the Pâṇḍava then beheld the whole world of distinct things standing together in the body of the Deity of deities.
@@ -688,16 +689,6 @@ There the Pâṇḍava then beheld the whole world of distinct things standing t
 
 ॥11.13॥ तत्र तस्मिन्नेव रूपे; एकस्थमेकत्र स्थितं कृत्स्नं सम्पूर्णं जगत्; अनेकधा प्रविभक्तं नानाप्रकारविभागयुक्तं दर्शयामासेति पूर्वेणैवान्वयः। यदा दर्शितं तदा देवदेवस्य पूज्यानामपि पूज्यस्य शरीरे पूर्वप्रतीयमानसूक्ष्मरूप एव पाण्डवः अर्जुनः अपश्यत् दृष्टवान्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/13_tatraikastha~n.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.13॥ ततः किं वृत्तमित्यपेक्षायामाह संजयः **-- तत्रेति।** अनेकधा प्रविभक्तं नानाविभागेनावस्थितं कृत्स्नं जगद्देवदेवस्य शरीरे तदवयवत्वेनैकत्रैव स्थितं तदा पाण्डवोऽर्जुनोऽपश्यत्।
-
 </details>
 
 </div>

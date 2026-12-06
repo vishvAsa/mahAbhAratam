@@ -28,9 +28,9 @@ title = "45 अहो बत"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/45_aho_bata.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -139,6 +139,13 @@ Alas! we have resolved to commit a great sin, inasmuch as we are endeavouring to
 
 बन्धुवधाध्यवसायेन सन्तप्यमानतयाऽऽह—अहो बतेति । अहो बत कष्टं यत्परमेश्वरस्य तव सन्निधानेऽपि वयं महत्पापं कर्तुं व्यवसिता व्यवसायं निश्चयं गताः । किं तन्महत्पापं कर्तुं ? यद्राज्यसुखलोभेन स्वजनं हन्तुमुद्यताः उदतिशयेन यत्नवन्तो यताः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.45॥** बन्धु-वधाध्यवसायेन सन्त्य् उपमाने आह अहो बतेत्यादि । स्वजनं हन्तुम् उद्यता इति यत् एतन्-महत्-पापं कर्तुम् अध्यवसायं कृतवन्तो वयम् । अहो बत महत् कष्टम् इत्य् अर्थः ॥४४॥
+
+</details>
+
 </details>
 </details>
 
@@ -200,16 +207,6 @@ Alas! to commit a great sin we have made up our mind, in that we, desirous of th
 
 ॥1.45॥ नन्वेतादृशी बुद्धिश्चेत्तदा पूर्वं कथं युद्धव्यवसायः कृतः इत्याशङ्क्य पूर्वमज्ञानात्कृतमिति पश्चात्तापं करोति अहो बतेति। बतेति खेदे। वयं महत्पापं कर्तुं व्यवसिताः अध्यवसायं कृतवन्त इत्यर्थः। पापस्वरूपमेवाह यद्राज्येति। यद्यस्मात्कारणाद्राज्यसुखलोभेन स्वजनं हन्तुमुद्यताः उद्यमं कृतवन्त इत्यर्थः। अहो इत्याश्चर्यम्। यतो राज्यसुखं तु स्वजनैः सहैव स्वजनार्थं वा तानेव हन्तुमुद्यता इत्याश्चर्यम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/45_aho_bata.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.45॥** बन्धु-वधाध्यवसायेन सन्त्य् उपमाने आह अहो बतेत्यादि । स्वजनं हन्तुम् उद्यता इति यत् एतन्-महत्-पापं कर्तुम् अध्यवसायं कृतवन्तो वयम् । अहो बत महत् कष्टम् इत्य् अर्थः ॥४४॥
-
 </details>
 
 </div>
@@ -324,7 +321,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.45 अहो बत alas; महत् great; पापम् sin; कर्तुम् to do; व्यवसिताः prepared; वयम् we; यत् that; राज्यसुखलोभेन by the greed of pleasure of kingdom; हन्तुम् to kill; स्वजनम् kinsmen; उद्यताः prepared.No Commentary.
+1.45 अहो बत alas; महत् great; पापम् sin; कर्तुम् to do; व्यवसिताः prepared; वयम् we; यत् that; राज्यसुखलोभेन by the greed of pleasure of kingdom; हन्तुम् to kill; स्वजनम् kinsmen; उद्यताः prepared.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

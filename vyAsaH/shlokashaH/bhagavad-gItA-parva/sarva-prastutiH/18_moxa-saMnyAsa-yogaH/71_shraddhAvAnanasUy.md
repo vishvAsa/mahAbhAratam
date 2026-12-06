@@ -279,6 +279,12 @@ Even he: much more so he who understands the doctrine. Liberated: from sin. The 
 विद्यते यस्य सः श्रद्धावान् श्रवणेन अहं कृतार्थः स्यां इति विश्वासवान् अत एव अनसूयः- न विद्यते असूया दोषदृष्टिः यस्य सः अनसूयः- गीतावाक्येषु गुणदोषदृष्टिरहितः ।  
 अर्जुनः एवं भगवतः अभिप्रायं ज्ञात्वा कृतार्थोऽहं इति उक्तिः अनुचितापि भवदनुज्ञया त्वत्कृपया कृतार्थः अस्मि इति अभिप्रायेण उत्तरं उवाच इति आह । नष्टो मोह इति अच्युताश्रयेण मोहहेतुः च्युतिः कथं स्थास्यंति इति अच्युतसंबोधनाभिप्रायः । हे अच्युत ! मदीयेन अवधार-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.71॥ अन्यस्य जपतो योऽन्यः कश्चिच्छृणोति तस्यापि फलमाह **-- श्रद्धावानिति।** यो नरः श्रद्धायुक्तः केवलं श्रृणुयादपि श्रद्धावानपि कश्चित्किमर्थमुच्चर्जपति अबद्धं जपतीति वा दोषदृष्टिं करोति तद्व्यावृत्त्यर्थमाह। अनसूयश्च असूयारहितो यः श्रृणुयात्सोऽपि सर्वैः पापैर्मुक्तः सन् अश्वमेधादिपुण्यकृताल्ँ लोकान्प्राप्नुयात्।
+
+</details>
 </details>
 
 </div>
@@ -286,11 +292,6 @@ Even he: much more so he who understands the doctrine. Liberated: from sin. The 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/71_shraddhAvAnanasUy.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.71॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The man who full of faith and uncarping may even listen to this,—even he being liberated may attain to the happy worlds (reached by) those who perform righteous deeds.
@@ -325,6 +326,11 @@ A. Sri Krishna enquires Arjuna whether His precepts have had or are likely to ha
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[७२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -341,16 +347,6 @@ A. Sri Krishna enquires Arjuna whether His precepts have had or are likely to ha
 
 ॥18.71॥ एवंरूपज्ञानेनैकस्य पठतो योऽन्यः कश्चिच्छृणोति तस्यापि फलतीत्याह -- श्रद्धावानिति। यो नरः श्रद्धावान्एतच्छ्रवणेनाहं कृतार्थो भविष्यामि इत्यत्यादरयुक्तः शृणुयादप्यर्थानवबोधेनापि स शुभान् मोक्षप्रापकान् लोकान् प्राप्नुयात्। च पुनः अनसूयः किमिति दम्भार्थमुच्चैः पाषण्डी पठतीत्याद्यसूयारहितः सम्यक् गीतां पठतीत्याद्यनुमोदते मनसि सोऽपि मुक्तः संसारात् पुण्यकर्मणां लोकान् स्वर्गादीन् प्राप्नुयात्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/71_shraddhAvAnanasUy.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.71॥ अन्यस्य जपतो योऽन्यः कश्चिच्छृणोति तस्यापि फलमाह **-- श्रद्धावानिति।** यो नरः श्रद्धायुक्तः केवलं श्रृणुयादपि श्रद्धावानपि कश्चित्किमर्थमुच्चर्जपति अबद्धं जपतीति वा दोषदृष्टिं करोति तद्व्यावृत्त्यर्थमाह। अनसूयश्च असूयारहितो यः श्रृणुयात्सोऽपि सर्वैः पापैर्मुक्तः सन् अश्वमेधादिपुण्यकृताल्ँ लोकान्प्राप्नुयात्।
-
 </details>
 
 </div>

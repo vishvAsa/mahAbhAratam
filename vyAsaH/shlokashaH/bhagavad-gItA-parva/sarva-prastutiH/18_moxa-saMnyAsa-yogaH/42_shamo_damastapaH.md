@@ -406,6 +406,12 @@ Serenity, self-restraint, austerity, purity, forgiveness, and also uprightness, 
 अवतरणम्-वैश्यस्य शूद्रस्य च कर्माण्याह-कृषीति ।  
 व्याख्या-कृषिगौरक्ष्यवाणिज्यं कृषिश्च गोरक्ष्यं च वाणिज्यं च तेषां समाहारः कृषिगौरक्ष्यवाणिज्यम् । कृषिर्भूमेर्विलंलेखनम् । गा रक्षतीति गोरक्ष-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.42॥ तत्र ब्राह्मणस्य स्वाभाविकानि कर्मण्याह **-- शम इति।** शमश्चित्तोपरमः; दमो बाह्येन्द्रियोपरमः; तपः पूर्वोक्तं शारीरादि; शौचं बाह्याभ्यन्तरम्; क्षान्तिः क्षमा; आर्जवमवक्रता; ज्ञानं शास्त्रीयम्; विज्ञानमनुभवः; आस्तिक्यमस्तिपरलोक इति निश्चयः। एतच्छमादि ब्राह्मणस्य स्वभावाज्जातं कर्म।
+
+</details>
 </details>
 
 </div>
@@ -413,11 +419,6 @@ Serenity, self-restraint, austerity, purity, forgiveness, and also uprightness, 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/42_shamo_damastapaH.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.42॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Devotion to the Supreme Being, control over the senses, austerity, purity, forgiveness, and integrity (uprightness), knowledge and wisdom, faith, form the natural (course of) duty of the Brahmana caste.
@@ -475,6 +476,11 @@ Devotion to the Supreme Being, control over the senses, austerity, purity, forgi
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -491,16 +497,6 @@ Devotion to the Supreme Being, control over the senses, austerity, purity, forgi
 
 ॥18.42॥ तत्र प्रथमं ब्राह्मणस्य स्वाभाविकानि कर्माण्याह -- शम इति। शमः शान्तिः मत्परैकचित्तत्वं; दम इन्द्रियोपसंयमः; तपः शरीरक्लेशः; शौचं बाह्याभ्यन्तरभेदेन द्विविधं; क्षान्तिः क्षमा; आर्जवं सरलता। एवकारेण कुटिलेष्वपि चेत्यर्थः। ज्ञानं शास्त्रीयं; विज्ञान अनुभवः; आस्तिक्यं प्रमाणोक्तफलोत्कर्षे अस्तीति निश्चयबुद्धिः; एवमेतत्सर्वं ब्राह्मणस्य स्वभावजं स्वभावाज्जातं कर्म।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/42_shamo_damastapaH.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.42॥ तत्र ब्राह्मणस्य स्वाभाविकानि कर्मण्याह **-- शम इति।** शमश्चित्तोपरमः; दमो बाह्येन्द्रियोपरमः; तपः पूर्वोक्तं शारीरादि; शौचं बाह्याभ्यन्तरम्; क्षान्तिः क्षमा; आर्जवमवक्रता; ज्ञानं शास्त्रीयम्; विज्ञानमनुभवः; आस्तिक्यमस्तिपरलोक इति निश्चयः। एतच्छमादि ब्राह्मणस्य स्वभावाज्जातं कर्म।
-
 </details>
 
 </div>

@@ -323,6 +323,12 @@ The pleasure which at first and in the sequel is delusive of the self, arising f
 
 यदग्र इति । यदग्रेऽवसाने च मोहनकरं निद्रालस्यप्रमादोत्थं तत्तामसं सुखम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.39॥ तामसं सुखमाह **-- यदिति।** अग्रे प्रथमक्षणेऽनुबन्धे च पश्चादपि यत्सुखमात्मनो मोहकरम्। तदेवाह। निद्रा चालस्यं च प्रमादश्च कर्तव्यार्थावधानराहित्येन मनोराज्यमेतेभ्य उत्तिष्ठति यत्सुखं तत्तामसमुदाहृतम्।
+
+</details>
 </details>
 
 </div>
@@ -330,11 +336,6 @@ The pleasure which at first and in the sequel is delusive of the self, arising f
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/39_yadagre_chAnuband.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.39॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ’सुखं ’ इति प्रतिज्ञातमुच्यते- ’अभ्यासात् ’ इति । तत्र ’आत्मबुद्धिप्रसादजं ’ इत्यस्य स्वमनःप्रसादजमित्यन्यथाप्रतीतिनिरासाय स्मृत्यैवार्थमाह ॥ विष्णोरिति ॥ जातमिति शेषः । मनःप्रसादो नाम मनसः स्वतोऽपि प्रायो विषयागति ः ॥
@@ -410,16 +411,6 @@ A. All Jivas being in the bonds of the Triguna fall into these three classes,—
 
 ॥18.39॥ तामसमाह -- यदग्रे इति। यत् अग्रे प्रथमं च पुनः अनुबन्धे पश्चात् परिणामदशायां च निद्रालस्यप्रमादोत्थं निद्रा इन्द्रियापटुत्वेन सुखदुःखाभावात्मकानन्ददशात्मिका; आलस्यं क्रियाकरणेन शैथिल्येन स्थितिः; सुखाभिमानः प्रमादः कर्त्तव्यपूजाध्ययनकर्मानवधाने तूष्णींस्थितिरूपाज्ञानस्यानन्दभ्रमः; एतेभ्य उत्थितम्; आत्मनो जीवस्य मोहनं मोहकारकं भगवद्विस्मरणकारकं सुखं तामसं निष्फलं समुदाहृतं सम्यक्प्रकारेण उदाहृतम् ज्ञानिभिरिति शेषः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/39_yadagre_chAnuband.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.39॥ तामसं सुखमाह **-- यदिति।** अग्रे प्रथमक्षणेऽनुबन्धे च पश्चादपि यत्सुखमात्मनो मोहकरम्। तदेवाह। निद्रा चालस्यं च प्रमादश्च कर्तव्यार्थावधानराहित्येन मनोराज्यमेतेभ्य उत्तिष्ठति यत्सुखं तत्तामसमुदाहृतम्।
-
 </details>
 
 </div>

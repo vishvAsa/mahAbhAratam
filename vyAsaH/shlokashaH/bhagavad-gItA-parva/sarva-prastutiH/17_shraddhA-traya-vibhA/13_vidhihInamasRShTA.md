@@ -402,6 +402,12 @@ Distributed : to brâhmaṇas. Devoid of mantras : with hymns defective in utter
 
 विधिहीनमिति । विधिहीनमशास्त्रचोदितम्, असृष्टान्नंमन्नदानादिरहितम्, मन्त्रहीनं मन्त्रवर्जितम्, अदक्षिणं दक्षिणारहितं यज्ञं तामसं परिचक्षते कथयन्ति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.13॥ तामसं यज्ञमाह **-- विधिहीनमिति।** विधिहीनं शास्त्रोक्तविधिशून्यम्। असृष्टान्नं ब्राह्मणादिभ्यो न सृष्टं न निष्पादितमन्नं यस्मिंस्तम्। मन्त्रहीनं यथोक्तदक्षिणारहितं च श्रद्धाशून्यं यज्ञं तामसं परिचक्षते कथयन्ति शिष्टाः।
+
+</details>
 </details>
 
 </div>
@@ -409,11 +415,6 @@ Distributed : to brâhmaṇas. Devoid of mantras : with hymns defective in utter
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.13॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 They declare it Tâmasa Yagna—that which is performed without rules, without the distribution of food, without mantra's and Dakshina and without any faith.
@@ -467,16 +468,6 @@ A. The threefold distinction among Jivas is explained also with reference to the
 
 ॥17.13॥ तामसमाह -- विधिहीनमिति। वेदोक्तविधिरहितम्; असृष्टान्नं पात्रान्नरहितं; मन्त्रैर्देवताह्वानादिरूपैर्हीनं शून्यम्; अदक्षिणं वैधदक्षिणारहितं; श्रद्धया आदरेण विरहितं शून्यं यज्ञं तामसं परिचक्षते कथयन्ति महान्त इति शेषः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/13_vidhihInamasRShTA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.13॥ तामसं यज्ञमाह **-- विधिहीनमिति।** विधिहीनं शास्त्रोक्तविधिशून्यम्। असृष्टान्नं ब्राह्मणादिभ्यो न सृष्टं न निष्पादितमन्नं यस्मिंस्तम्। मन्त्रहीनं यथोक्तदक्षिणारहितं च श्रद्धाशून्यं यज्ञं तामसं परिचक्षते कथयन्ति शिष्टाः।
-
 </details>
 
 </div>

@@ -340,6 +340,12 @@ Why is the Self quite changeless? The Lord says:
 
 आत्मनो नित्यत्वं प्रतिज्ञातं शरीरेषु तत्कथं नश्यत्स्वित्यत्राऽऽह- वासांसीति । यथा नरो जीर्णानि वासांसि विहाय नवानि वस्त्राणि गृह्णाति स्वयं विद्यमान एव; तथा जीर्णानि शरीराणि विहायान्यान्यपि नवानि संयाति देही स्वयं पूर्वदेहविनाशेऽप्यविक्रियो विनाशरहितः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.22॥ नन्वात्मनोऽविनाशित्वेऽपि तदीयशरीरनाशं पर्यालोच्य शोचामीति चेत्तत्राह **वासांसीति।** कर्मनिबन्धनभूतानां देहानामवश्यंभावित्वान्न जीर्णदेहनाशे शोकावकाश इत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -472,16 +478,6 @@ A. Though by mere force of time or by the interruption of any of the conditions 
 
 ॥2.22॥ ननु भगवत्क्रीडार्थं सृष्टदेहादीनां मारणमपि दोषरूपं अतः शोचामीति चेत्तत्राह वासांसीति। यथा जीर्णानि कार्यानुपयुक्तानि वासांसि विहाय नवानि कार्योपयोगीनि अपराणि पूर्वविलक्षणानि नरो गृह्णाति तथा जीर्णानि मत्क्रीडानुपयुक्तानि शरीराणि विहाय नवानि अन्यानि मत्क्रीडार्थं विलक्षणरसोत्पादकानि देही संयाति मदिच्छया प्राप्नोती त्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/22_vAsAMsi_jIrNAni.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.22॥ नन्वात्मनोऽविनाशित्वेऽपि तदीयशरीरनाशं पर्यालोच्य शोचामीति चेत्तत्राह **वासांसीति।** कर्मनिबन्धनभूतानां देहानामवश्यंभावित्वान्न जीर्णदेहनाशे शोकावकाश इत्यर्थः।  
-
 </details>
 
 </div>
@@ -683,7 +679,7 @@ The embodied self proceeds to take up _new bodies_ discarding worn-out bodies.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.22 वासांसि clothes; जीर्णानि worn out; यथा as; विहाय having cast away; नवानि new; गृह्णाति takes; नरः man; अपराणि others; तथा so; शरीराणि bodies; विहाय having cast away; जीर्णानि wornout; अन्यानि others; संयाति enters; नवानि new; देही the embodied (one).No commentary.
+2.22 वासांसि clothes; जीर्णानि worn out; यथा as; विहाय having cast away; नवानि new; गृह्णाति takes; नरः man; अपराणि others; तथा so; शरीराणि bodies; विहाय having cast away; जीर्णानि wornout; अन्यानि others; संयाति enters; नवानि new; देही the embodied (one).
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

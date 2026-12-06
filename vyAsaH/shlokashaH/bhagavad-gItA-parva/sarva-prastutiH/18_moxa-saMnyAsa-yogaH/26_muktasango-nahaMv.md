@@ -415,6 +415,12 @@ Success: Attainment of the fruit of the action done. Unaffected: as having been 
 
 इदानीं कर्तृत्रैविध्यं वदन् सन् प्रथमं सात्त्विकं कर्त्तारं आह। मुक्तसंग इति । हे पार्थ ! ज्ञानिभिः इति शेषः । सात्त्विकः सत्त्वगुणात्मकः कर्त्ता कर्मकर्त्ता उच्यते कथ्यते । कथंभूतः कर्ता । मुक्तसंगः मुक्तः त्यक्तः संगः कर्तृत्वाभिमानः येन सः मुक्तसंगः । पुनः कथंभूतः । अनहंवादी अहंकारेण गर्वोक्त्या वदतीति अहंवादी अहंवादी न भवतीति अनहंवादी गर्वोक्तिशून्यः । पुनः कथंभूतः । धृत्युत्साहसमन्वितः धृतिः स्वधर्मानुष्ठाने वैकल्यरहित्येन धैर्यं च उत्साहः स्वधर्मानुष्ठानहर्षोद्यमः धृत्युत्साहौ धृत्युत्साहाभ्यां समन्वितः युक्तः धृत्युत्साहसमन्वितः । पुनः कथंभूतः कर्ता । सिद्धयसिद्ध्योः सिद्धिः कर्मसमाप्तिः च असिद्धिः केनचित्प्रतिबंधेन असमाप्तिः सिद्धयसिद्धी तयोः सिद्धयसिद्ध्योः निर्विकारः हर्षाविषादशून्यः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.26॥ कर्तारं त्रिविधमाह **-- मुक्तसङ्ग इति त्रिभिः।** मुक्तसङ्गस्त्यक्ताभिनिवेशः; अनहंवादी गर्वोक्तिरहितः; धृतिर्धैर्यम्; उत्साह उद्यमः; ताभ्यां समन्वितः संयुक्तः; आरब्धस्य कर्मणः सिद्धावसिद्धौ च निर्विकारो हर्षविषादशून्यः एवंभूतः कर्ता सात्त्विक उच्यते।
+
+</details>
 </details>
 
 </div>
@@ -422,11 +428,6 @@ Success: Attainment of the fruit of the action done. Unaffected: as having been 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/26_muktasango-nahaMv.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.26॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Freed from attachment and from egotism, full of fortitude and enterprise, unperturbed in success or failure, the actor is called Sâtvika.
@@ -479,6 +480,11 @@ V. Not boasting of self: neither thinking nor declaring that he is the doer. (26
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[२८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -495,16 +501,6 @@ V. Not boasting of self: neither thinking nor declaring that he is the doer. (26
 
 ॥18.26॥ कर्म निरूप्य कर्तारं त्रिविधमाह -- मुक्तसङ्ग इति। मुक्तसङ्गः त्यक्तासक्तिः; अनहंवादी साभिमानोक्तिशून्यः; धृत्युत्साहसमन्वितः धृतिर्धैर्यं दुःखादिसहनरूपम्; उत्साहः उत्तमत्वज्ञानेनोद्यमस्ताभ्यां समन्वितो युक्तः; सिद्ध्यसिद्ध्योः कृतकर्मफलाफलयोर्निर्विकारः हर्षविषादरहितः; एतादृशः कर्त्ता सात्त्विक उच्यते।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/26_muktasango-nahaMv.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.26॥ कर्तारं त्रिविधमाह **-- मुक्तसङ्ग इति त्रिभिः।** मुक्तसङ्गस्त्यक्ताभिनिवेशः; अनहंवादी गर्वोक्तिरहितः; धृतिर्धैर्यम्; उत्साह उद्यमः; ताभ्यां समन्वितः संयुक्तः; आरब्धस्य कर्मणः सिद्धावसिद्धौ च निर्विकारो हर्षविषादशून्यः एवंभूतः कर्ता सात्त्विक उच्यते।
-
 </details>
 
 </div>

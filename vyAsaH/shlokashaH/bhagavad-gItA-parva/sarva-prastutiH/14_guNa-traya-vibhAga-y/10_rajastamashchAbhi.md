@@ -588,6 +588,12 @@ When Sattva increases, predominating over both Rajas and Tamas, then, asserting 
 
 अभिभूय ( न्यग्भावयित्वा ) अन्यद्ग्राह्यं भवति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥14.10॥ तत्र हेतुमाह **-- रज इति**। रजस्तमश्चेति गुणद्वयमभिभूय तिरस्कृत्य सत्त्वं भवत्यदृष्टवशादुद्भवति। ततः,स्वकार्ये सुखज्ञानादौ संयोजयतीत्यर्थः। एवं रजोऽपि सत्त्वं तमश्चेति गुणद्वयमभिभूयोद्भवति। ततः स्वकार्ये तृष्णाकर्मादौ संयोजयति। एवं तमोऽपि सत्त्वं रजश्चाभिभूयोद्भवति। ततश्च स्वकार्ये प्रमादालस्यादौ संयोजयतीत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -595,11 +601,6 @@ When Sattva increases, predominating over both Rajas and Tamas, then, asserting 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.10॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Satva remains overpowering Rajas and Tamas, O Bharata; Rajas also overpowering Satva and Tamas; likewise Tamas overpowering Satva and Rajas.
@@ -666,16 +667,6 @@ A. What is there to indicate the increase or predominance of this or that Guna? 
 
 ॥14.10॥ ननु सुखदुःखाद्यदृष्टसाधनत्वे सति स्वकार्यकरणमन्यथाभावकत्वं कथं इत्याशङ्क्य तेषां तथा सामर्थ्यं मया दत्तमस्तीति ज्ञापनाय सिद्धवत्कारेणानुवदति -- रजस्तम इति। रजस्तमः दुःखाज्ञानात्मकगुणद्वयमभिभूय तिरस्कृत्य सत्त्वं भवतीत्यर्थः। भारत इतिसम्बोधनेन यथा मदिच्छया सर्वपराभवेन त्वं जयसि तथेत्यर्थो द्योतितः। एवं रजोऽपि सत्त्वं तमश्चेति गुणद्वयाभिभवेन भवति। एवकारेण तमसो मोहकसामर्थ्याधिक्येऽपि तथाकर्तृत्वं व्यज्यते। तथा तमः सत्त्वं रजश्चाभिभूय भवतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/14_guNa-traya-vibhAga-y/10_rajastamashchAbhi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥14.10॥ तत्र हेतुमाह **-- रज इति**। रजस्तमश्चेति गुणद्वयमभिभूय तिरस्कृत्य सत्त्वं भवत्यदृष्टवशादुद्भवति। ततः,स्वकार्ये सुखज्ञानादौ संयोजयतीत्यर्थः। एवं रजोऽपि सत्त्वं तमश्चेति गुणद्वयमभिभूयोद्भवति। ततः स्वकार्ये तृष्णाकर्मादौ संयोजयति। एवं तमोऽपि सत्त्वं रजश्चाभिभूयोद्भवति। ततश्च स्वकार्ये प्रमादालस्यादौ संयोजयतीत्यर्थः।
-
 </details>
 
 </div>

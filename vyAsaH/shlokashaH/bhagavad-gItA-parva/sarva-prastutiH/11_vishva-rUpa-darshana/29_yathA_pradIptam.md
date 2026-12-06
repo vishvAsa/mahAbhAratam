@@ -32,46 +32,7 @@ title = "29 यथा प्रदीप्तम्"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-॥11.29॥ 
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-॥ 11.29॥ **त्वरमाणाः** \[11।27\] इत्य् उक्त-स्व-व्यापार-मूल-विनाशत्वे,  
-सर्वेषां चैकस्मिन्न् एवोपसंहारे,  
-तस्य चैकस्य सर्व-संहारानुगुण-सामान्याकारेणावस्थान-मात्रे च  
-दृष्टान्त-द्वयं श्लोक-द्वयेनोच्यते -- **यथे**ति।
-</details>
-</details>
-
-एते राज-**लोका, बहवो नदीनाम्** अम्बु-प्रवाहाः **समुद्रम्** इव, **प्रदीप्त-ज्वलनम्** इव च शलभास्, **तव वक्त्राण्य् अभिविज्वलन्ति** स्वयम् एव त्वरमाणा आत्म-**नाशाय** विशन्ति।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-These innumerable kings rush to their destruction in Your flaming mouths, even as many torrents of rivers flow towards the ocean and moths rush into a blazing fire.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-पाण्डवादीनां सर्वेषाम् अपि विनाशानभिधानाज्,  
-जगत् प्रतपन्तीत्य् एतावन्-मात्रस्य चानन्तरम् उक्तेः,  
-**नर-लोक-वीराः** इत्य् उक्त एवार्थो **लोकाः** इत्य् उक्त इत्य् अभिप्रायेण **एते राज-लोका** इति सङ्कलय्य कथितम्।  
-**अम्बु-वेगाः** इत्य् अत्र वेग-शब्दस्यात्र वेगवद्-विषयत्व-व्यञ्जनाय **प्रवाह**-शब्दः।  
-पतङ्ग-शब्दस्यानेकार्थस्यात्र शकुन्तादि-विषयत्व-व्यावर्तनाय **शलभा** इत्य् उक्तम्।  
-**अभिविज्वलन्ति** इति पदं पूर्व-श्लोकस्थम् अपि समनन्तर-श्लोक-गत-ज्वलन-दृष्टान्तौपयिकम् इति व्यञ्जनाय ज्वलन-दृष्टान्ताद् अनन्तरं पठितम्।  
-**समृद्ध-वेगाः** इत्य् एतत् प्राग्-उक्त-**त्वरमाण**-पद-समानार्थम् इत्य् अभिप्रेत्य **स्वयम् एव त्वरमाणा** इत्य् उक्तम्।  
-पतङ्गानां प्रदीपादिषु पक्ष-वेगादिभिर् नाशकत्वस्यापि सम्भवात् तद्-व्यवच्छेदः **प्रदीप्त-ज्वलनम्** इति वचनेन विवक्षित इति व्यञ्जनाय **आत्म-नाशाये**त्य् उक्तम्।  
-नदी-प्रवाहस्य नाशो नाम पृथग्-भूत-प्रवाहाकार-त्यागः, येन नदी-प्रवाह-व्यपदेशस् तस्मिन्न् एव द्रव्ये निवर्तते;  
-पतङ्गानां तु द्रव्यान्तर-व्यपदेश-योग्य-भस्मताद्यापत्तिर् इति प्रकार-भेद-प्रदर्शनाय दृष्टान्त-द्वयाभिधानम्।  
-यद् वा स्वेच्छया निवर्तितुम् अशक्यम् इत्य् एवम्-अभिप्रायः प्रवाह-दृष्टान्तः;  
-तथा-विधस्य विनाशस्य स्वेच्छा-मूल-व्यापार-हेतुकत्व-व्यञ्जनाय पतङ्ग-दृष्टान्तः।  
-ईश्वरस्यापि च सर्व-प्रवेशे ऽप्य् अपरिपूर्णत्व-विवक्षया समुद्र-निदर्शनम्;  
-सहसा विध्वंसनाय तु ज्वलनोदाहरणम्।
-</details>
-</details>
+[[२८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -219,6 +180,12 @@ As moths hurriedly rush into a blazing fire for destruction, just so do these cr
 
 बुद्धिपूर्वकप्रवेशे दृष्टांतमाह । यथा प्रदीप्तमिति । यथा येन प्रकारेण पतंगाः पतं शीघ्रं गच्छंति ते पतंगाः शलभाः नाशाय मृत्यवे मरणायेत्यर्थः । समृद्धवेगाः संतः समृद्धः तीव्रः वेगो येषां ते प्रदीप्तं प्रकर्षेण दीप्तः जाज्वल्यमानः तं ज्वलनं ज्वलतीति ज्वलनः तं दावानलं विशंति प्रविशंति । तथैव तेनैव दृष्टांतेन लोकाः लोकयंते अवलोकयंते इति लोकाः उभयचमूस्थाः शूराः समृद्धवेगाः संतः समृद्धः तीव्रः वेगो येषां ते नाशाय मरणाय तव वक्त्राणि दावानलतुल्यानि विशंति प्रविशंति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.29॥ अवशत्वेन प्रवेशे नदीवेगो दृष्टान्त उक्तः। बुद्धिपूर्वकप्रवेशे दृष्टान्तमाह **-- यथेति।** प्रदीप्तं ज्वलनमग्निं पतङ्गाः सूक्ष्मपक्षिविशेषाः बुद्धिपूर्वकं समृद्धो वेगो येषां ते यथा नाशाय मरणायैव विशन्ति तथैव लोका एते जना अपि तव मुखानि प्रविशन्ति।
+
+</details>
 </details>
 
 </div>
@@ -226,11 +193,6 @@ As moths hurriedly rush into a blazing fire for destruction, just so do these cr
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/29_yathA_pradIptam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.29॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Just as to the blazing fire moths run with increasing rapidity, so also these enter into Thy mouths for their own destruction.
@@ -283,23 +245,13 @@ V. So also, &c.: these are indeed being rapidly devoured by the Lord and as such
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥11.28 -- 11.29॥ यथा नदीनामिति। अम्बुवेगाः समुद्रमिव ते वक्त्राण्यभिमुखं तत्रैव चेमे नरलोकवीरा नाशाय विशन्ति।
+[[२८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥11.29॥ नदीदृष्टान्ते प्रकटतया नाशो न दृश्यत इति नाशार्थप्रवेशे दृष्टान्तान्तरमाह -- यथेति। यथा पतङ्गाः सूक्ष्मकीटाः शलभाः स्वपक्षवेगमदावलिप्ताः नाशाय मरणार्थं प्रदीप्यमानं ज्वलनमग्निं विशन्ति तथैव समृद्धवेगाः मदावलिप्ता एते लोकाः पूर्वोक्ता नाशाय मरणाय तवापि वक्त्राणि विशन्ति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/29_yathA_pradIptam.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.29॥ अवशत्वेन प्रवेशे नदीवेगो दृष्टान्त उक्तः। बुद्धिपूर्वकप्रवेशे दृष्टान्तमाह **-- यथेति।** प्रदीप्तं ज्वलनमग्निं पतङ्गाः सूक्ष्मपक्षिविशेषाः बुद्धिपूर्वकं समृद्धो वेगो येषां ते यथा नाशाय मरणायैव विशन्ति तथैव लोका एते जना अपि तव मुखानि प्रविशन्ति।
-
 </details>
 
 </div>
@@ -365,7 +317,7 @@ V. So also, &c.: these are indeed being rapidly devoured by the Lord and as such
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.29 यथा as; प्रदीप्तम् blazing; ज्वलनम् fire; पतङ्गाः moths; विशन्ति enter; नाशाय to destruction; समृद्धवेगाः with ickened speed; तथा so; एव only; नाशाय to destruction; विशन्ति enter; लोकाः creatures; तव Thy; अपि also; वक्त्राणि mouths; समृद्धवेगाः with ickened speed.No Commentary.
+11.29 यथा as; प्रदीप्तम् blazing; ज्वलनम् fire; पतङ्गाः moths; विशन्ति enter; नाशाय to destruction; समृद्धवेगाः with ickened speed; तथा so; एव only; नाशाय to destruction; विशन्ति enter; लोकाः creatures; तव Thy; अपि also; वक्त्राणि mouths; समृद्धवेगाः with ickened speed.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

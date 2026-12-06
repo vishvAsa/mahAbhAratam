@@ -450,6 +450,12 @@ Death is of two sorts, he who seizes wealth, etc., and he who seizes life. Of th
 ल्पवितंडाख्या : द्वाभ्यां वादकर्तृभ्यां प्रमाणेन उत च युक्त्या स्वपक्षस्थापनं परपक्षदूषणं क्रियते सा जल्पकथा । एकः स्वपक्षं केवलं स्थापयति अपरस्तु छलजातिनिग्रहैः कुतर्कैः स्वपक्षस्थापनं विना परपक्षं दूषयति सा वितंडा नाम कथा । वादस्तु वीतरागयोः शिष्याचार्ययोः अथवा अन्ययोः तत्त्वनिर्णयफलः एकार्थनिश्चयवादः सद्भिर्भूतः ।  
 मृत्युरिति । किं च संहारकाणां मध्ये सर्वहरः सर्वान् हरति संहरतीति सर्वहरः संहर्त्ता मृत्युः मारयतीति मृत्युः अहं अस्मि । भविष्यतां भविष्यंति ते भविष्यंतः तेषां भाविजन्मवतां प्राणिनां उद्भवः उदयः अहं अस्मि । नारीणां मध्ये कीर्त्तिः यशः चेत्यपरं श्रीः संपत् च वाक्श्रोतृमनोहारिणी वाणी च स्मृतिः पूर्वापरानुसंधानं मेधा ग्रंथार्थधारणा धृतिः
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.34॥ **मृत्युरिति।** संहारकारिणां मध्ये सर्वहरो मृत्युरहम्। भविष्यतां भाविकल्याणानां प्राणिनामुद्भवोऽभ्युदयोऽहम्। नारीणां स्त्रीणां मध्ये कीर्त्याद्याः सप्त देवतारूपाः स्त्रियोऽहम्। यासामाभासमात्रयोगेन प्राणिनः श्लाघ्या भवन्ति ताः कीर्त्याद्याः स्त्रियो मद्विभूतयः।
+
+</details>
 </details>
 
 </div>
@@ -457,11 +463,6 @@ Death is of two sorts, he who seizes wealth, etc., and he who seizes life. Of th
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/34_mRtyuH.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.34॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And Mrityu the devourer of all am I; and I the origin of all to come; of women I am fame, prosperity, speech, memory, intelligence, fortitude and forgiveness;
@@ -500,6 +501,11 @@ V. Of women: of the attributes of women spoken of as women; (34.)
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 मृत्युः सर्वहरश्चाहमुद्भवश्च भविष्यताम् ।  
@@ -521,16 +527,6 @@ V. Of women: of the attributes of women spoken of as women; (34.)
 
 ॥10.34॥ मृत्युरिति। संहारिणां मध्ये सर्वसंहारकोऽहम्। च पुनः मृत्युरपि। भविष्यतां निखिलानां प्राणिनां पदार्थानां उद्भवोऽभ्युदयः भाग्यरूपोऽहम्। कीर्तिरिति। कीर्तिः धर्मस्य स्त्री; श्रीः लक्ष्मीः; वाक् सरस्वती श्रीभागवतादिरूपा; स्मृतिर्भगवत्स्मरणात्मिका; मेधा बुद्धिः भगवद्गुणैकनिष्ठा; धृतिः आपत्सु धर्मैकनिष्ठता; क्षमा सर्वातिक्रमसहनरूपा; नारीणां मध्ये एता मद्विभूतिरूपाः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/34_mRtyuH.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.34॥ **मृत्युरिति।** संहारकारिणां मध्ये सर्वहरो मृत्युरहम्। भविष्यतां भाविकल्याणानां प्राणिनामुद्भवोऽभ्युदयोऽहम्। नारीणां स्त्रीणां मध्ये कीर्त्याद्याः सप्त देवतारूपाः स्त्रियोऽहम्। यासामाभासमात्रयोगेन प्राणिनः श्लाघ्या भवन्ति ताः कीर्त्याद्याः स्त्रियो मद्विभूतयः।
-
 </details>
 
 </div>

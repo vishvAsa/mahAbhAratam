@@ -449,6 +449,12 @@ Now, when you fight with Karṇa and others,
 दान् षंढतिलादिरूपशब्दान् वदिष्यंति । कथंभूताः अहिताः । तव सामर्थ्यं स्तुतियोग्यपराक्रमं निंदंतः निंदंति ते निंदंतः ततस्तस्मात् निंदाश्रवणापेक्षया दुःखतरं अतिशयेन दुःखं इति दुःखतरं किं नु ।  
 इह निष्कामकर्मयोगे अभिक्रमनाशः अभिक्रमस्य प्रारंभस्य नाशः अभिक्रमनाशः निष्फलत्वं नास्ति । प्रत्यवायः वैगुण्यं न विद्यते ईश्वरोद्देशेनेति भावः । किं च अस्य प्रसिद्धस्य धर्मस्य निष्कामकर्मयोगस्य स्वल्पमपि आरंभमात्रमपि महतः अपारात् भयात् संसारभयात् त्रायते भगवत्प्रसादसंपादनेन अनुष्ठातारं रक्षति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.36॥ किंच **अवाच्येति।** अवाच्यान्वादान्वचनानर्हाञ्शब्दांस्तवाहितास्त्वच्छत्रवो वदिष्यन्ति।
+
+</details>
 </details>
 
 </div>
@@ -484,6 +490,11 @@ A. With regard to the uncertainty of success or defeat which Arjuna has advanced
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[३७-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः ।  
@@ -505,16 +516,6 @@ A. With regard to the uncertainty of success or defeat which Arjuna has advanced
 
 ॥2.36॥ किञ्च। तव सामर्थ्यं निन्दन्तस्तवाऽहिताः शत्रवः बहून् अवाच्यवादान् कथनायायोग्यानि वाक्यानि वदिष्यन्ति। नु इति निश्चयेन। ततो दुःखतरं किम् न किमपीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/36_avAchyavAdAMshcha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.36॥ किंच **अवाच्येति।** अवाच्यान्वादान्वचनानर्हाञ्शब्दांस्तवाहितास्त्वच्छत्रवो वदिष्यन्ति।  
-
 </details>
 
 </div>

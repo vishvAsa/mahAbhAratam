@@ -1018,6 +1018,12 @@ Now as regards the contention that just as the actions which have begun their ef
 
 गुणैर्विकारैः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥13.24॥ एवं प्रकृतिपुरुषविवेकज्ञानिनं स्तौति **-- य एवमिति।** एवमुपद्रष्टृत्वादिरुपेण पुरुषं यो वेत्ति; प्रकृतिं च गुणैः सुखदुःखादिपरिणामैः सहितां यो वेत्ति; स पुरुषः सर्वथा विधिमतिलङ्घ्य वर्तमानोऽपि पुनर्नाभिजायते। मुच्यत एवेत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -1090,16 +1096,6 @@ A. What is the important step towards seeing the Supreme Person, &c.?
 
 ॥13.24॥ एवमनूद्यैवंविदः संसाराभावमाह -- य एवमिति। एवं पूर्वोक्तप्रकारेण यः पुरुषं प्रकृतिं च गुणैः सह भगवद्रूपं वेत्ति जानाति; ज्ञात्वा तथा सर्वथा वर्तमानोऽपि तथाऽऽचरणशीलो यो भवति; स भूयो नाभिजायते संसारे नोत्पन्नो भवति। किन्तु मुक्त एव भवतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/13_xetra-xetrajna-yogaH/24_ya_evam.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥13.24॥ एवं प्रकृतिपुरुषविवेकज्ञानिनं स्तौति **-- य एवमिति।** एवमुपद्रष्टृत्वादिरुपेण पुरुषं यो वेत्ति; प्रकृतिं च गुणैः सुखदुःखादिपरिणामैः सहितां यो वेत्ति; स पुरुषः सर्वथा विधिमतिलङ्घ्य वर्तमानोऽपि पुनर्नाभिजायते। मुच्यत एवेत्यर्थः।
-
 </details>
 
 </div>

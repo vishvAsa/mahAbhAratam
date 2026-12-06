@@ -498,6 +498,12 @@ Delusion: born of ajñána or ignorance, the cause of the whole evil of samsára
 णेन इति शेषः । मम मोहः अनात्मविषयः अविवेकः नष्टः गतः सूर्यप्रकाशात् रात्रिगतं तम इव । किंच त्वत्प्रसादात् तव प्रसादः अनुग्रहः त्वत्प्रसादः तस्मात् मम स्मृतिः एक एव अहं आत्मा सर्वक्रियाशून्यः निर्विकार इति अनुसंधानरूपा स्मृतिः लब्धा प्राप्ता अहं गतसंदेहः सन् गतः ध्वस्तः संदेहः संशयः यस्य सः गतसंदेहः स्थितः अस्मि स्वरूपेण अवस्थानं प्राप्तोस्मि । इदानीं अहं तव उपदेशकर्तुः वचनं आज्ञां करिष्ये करिष्यामि अत्र संशयो नास्ति ।  
 ननु-मन्निकटे वर्तमानस्य तव देशांतरवृत्तश्रवणं कथं इत्याशंक्य हेतुत्वेन कारणत्वेन श्लोकं अवतारयति । व्यासेति । अहं तव निकटस्थः सन्नपि
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.73॥ कृतार्थः सन्नर्जुन उवाच **-- नष्ट इति।** आत्मविषयो मोहो नष्टः। यतोऽयमहमस्मीति स्वरूपानुसंधानरूपा स्मृतिस्त्वप्रसादान्मया लब्धा। अतः स्थितोऽस्मि युद्धायोपस्थितोऽस्मि। गतो धर्मविषयः संदेहो यस्य सोऽहं तवाज्ञां करिष्य इति।
+
+</details>
 </details>
 
 </div>
@@ -505,11 +511,6 @@ Delusion: born of ajñána or ignorance, the cause of the whole evil of samsára
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/73_naShTo_mohaH.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.73॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Arjuna said: Destroyed is my delusion; through Thy grace, O Achyuta, knowledge is gained by Me. I stand forth freed from doubt; I will act according to Thy Word.
@@ -570,16 +571,6 @@ A. All the while Dhritarashtra was at heart wondering how Sanjaya was reporting 
 
 ॥18.73॥ एवं प्रश्ने नष्टमोहः सन् अर्जुन उत्तरं प्राह -- नष्टो मोह इति। अज्ञानकृतो मोहो नष्टः; त्वदुक्तिश्रवणेनेति शेषः। अधिकमपि जातं हे अच्युत सर्वत्र च्युतिरहित मया अहङ्काराज्ञानसहितेन त्वत्प्रसादात् स्मृतिः तत्स्वरूपात्मिका लब्धा प्राप्ता। प्रसादात् इति कथनेन साधनालभ्यतोक्ता। अहो दासस्य प्रभ्वाज्ञाकरणमेव धर्मः; न त्वन्योऽपि धर्माधर्मविचारः। एवं गतसन्देहः संस्तवाग्रे दासत्वेन स्थितोऽस्मि इदानीं,तव वचनं पूर्वोक्तं युद्धादिरूपं सर्वधर्मत्यागरूपं त्वद्भक्तेष्वेतदुपदेशरूपं च करिष्ये।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/73_naShTo_mohaH.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.73॥ कृतार्थः सन्नर्जुन उवाच **-- नष्ट इति।** आत्मविषयो मोहो नष्टः। यतोऽयमहमस्मीति स्वरूपानुसंधानरूपा स्मृतिस्त्वप्रसादान्मया लब्धा। अतः स्थितोऽस्मि युद्धायोपस्थितोऽस्मि। गतो धर्मविषयः संदेहो यस्य सोऽहं तवाज्ञां करिष्य इति।
-
 </details>
 
 </div>

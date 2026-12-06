@@ -28,9 +28,9 @@ title = "03 पश्यैताम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/03_pashyaitAm.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+[[१९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -167,6 +167,13 @@ title = "03 पश्यैताम्"
 स्पष्ट॰ अन्वयः । पाण्डुपुत्राणां महतीं चमूं पश्येत्यनेन स्वस्य भयकारणं तन्निमित्तमागमनं च दर्शितम् । ननु वद्भक्षौहिणीपतेस्तवैव महती सेना, न त्वियम् ; तत्कुतो बिभेषि ? तत्राह— एतामिति । न संख्याकृतमिह सेनामहत्त्वम्, ऽशतमप्यन्धानां न पश्यतिऽ इति न्यायात् ; किं तु विशिष्टसेनान्यधिष्ठिततत्वपरदलाभेद्यव्यूहविशेषतेजः- शौर्योत्साहादिसंपन्नत्वरूपम् ; तच्चात्र प्रत्यक्षमेवेत्यङ्गुल्या निर्देशमूचकोऽयमेतच्छब्दः । द्रुपदपुत्रेण धृष्टद्युम्नेन व्यूढां व्यूहरचनयाधिष्ठिता- मित्यनेन त्वद्बधार्थं द्रुपदेनोत्पादितोऽयं धृष्टद्युम्नः पुरतः सेनामधिष्ठाय तिष्ठन्क्षणमपि त्वया नोपेक्षणीयः किं तु हन्तव्य एतेत्ययमर्थो दर्शितः । तव शिष्येणेति च तद्बधोपायोक्तिः । त्वया हि धनुर्विद्यामध्यापितोऽयं तव शिष्यः ; तस्य च मर्म त्वमेव वेत्सि ; तथा च यदस्त्रमनेन नासीच्छिक्षितं यस्य चोपरि नास्य प्रत्यस्त्रं विद्यते, तादृशं किंचिद्- आचार्य तेन हन्तव्य इति भावः । धीमतेत्यनेन एतादृशव्यूहरचनाकुशलेऽस्मिन्निहते नैवंविधः पाण्डवानामन्यः सेनापतिर्बुद्धिमान्भविष्यतीति सर्वमिदं बलं विफलमिति ज्ञापितम् ।  
 एवमुक्तवति स्वस्मिन्नप्रतिवचनमाचार्यमुपलभ्य किमयमसमान- युद्धप्रवर्तनबुद्ध्या मां न भाषत इति वितर्क्य समानजनयुद्धमेवेति दर्शयन्नाह ऽअत्र शूराःऽ इति त्रिभिः:—
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.3॥** तदेव वाक्यमाह **पश्यैतामित्यादिनवभिः श्लोकैः।** भो आचार्य पाण्डवानां विततां चमूं सेनां पश्य। द्रुपदपुत्रेण धृष्टद्युम्नेन व्यूढां व्यूहरचनया अधिष्ठिताम्।
+
+</details>
+
 </details>
 </details>
 
@@ -230,24 +237,13 @@ title = "03 पश्यैताम्"
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.2 1.11॥ दुर्योधनोऽपि वृकोदरादिभी रक्षितं पाण्डवानां बलं भीष्माभिरक्षितं स्वीयं च बलं विलोक्य आत्मजविजये तद्बलस्य पर्याप्ततां आत्मबलस्य तद्बिजयेऽपर्याप्ततां च आचार्ये निवेद्यान्तरेव विष्ण्णोऽभूत्।
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.3॥ तद्वाक्यमेवाह पश्येत्यादिनवभिः। तत्र भीष्मस्याभिषिक्तत्वात्स्वत एवोत्साहः द्रोणस्यौदासीन्यमालक्ष्य प्रोत्साहयति परोत्कर्षवर्णनैः एतां निकटस्थाम्। युधिष्ठिरस्य राजत्वाभावादविशेषेण पाण्डुपुत्राणामित्युक्तम्। हे आचार्य यद्यपि त्वमुभयोः समस्तथापि तेषां सेनायाः प्रबलत्वादस्मत्पक्षपातं कुर्वित्यतः सम्बोधनम्। पाण्डुपुत्राणां महतीं स्वभयजनिकां चमूं धीमता व्यूहरचनाकृतिना द्रुपदपुत्रेण धृष्टद्युम्नेन व्यूढां व्यूहरचनया सम्मार्जितां पश्य। तव शिष्येणेति विशेषणेन स्वस्य भयजनकत्वसामर्थ्यं द्योतितम्। तस्य भयाभावः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/03_pashyaitAm.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.3॥** तदेव वाक्यमाह **पश्यैतामित्यादिनवभिः श्लोकैः।** भो आचार्य पाण्डवानां विततां चमूं सेनां पश्य। द्रुपदपुत्रेण धृष्टद्युम्नेन व्यूढां व्यूहरचनया अधिष्ठिताम्।  
-  
-
 </details>
 
 </div>
@@ -367,7 +363,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.3 पश्य behold; एताम् this; पाण्डुपुत्राणाम् of the sons of Pandu; आचार्य O Teacher; महतीम् great; चमूम् army; व्यूढाम् arrayed; द्रुपदपुत्रेण son of Drupada; तव शिष्येण by your disciple; धीमता wise.No Commentary.
+1.3 पश्य behold; एताम् this; पाण्डुपुत्राणाम् of the sons of Pandu; आचार्य O Teacher; महतीम् great; चमूम् army; व्यूढाम् arrayed; द्रुपदपुत्रेण son of Drupada; तव शिष्येण by your disciple; धीमता wise.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

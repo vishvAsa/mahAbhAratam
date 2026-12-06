@@ -396,6 +396,12 @@ It takes quite a perverted view of all things to be known.
 
 अधर्ममिति । अधर्ममश्रेयस्करं धर्ममिति धर्मस्वरूपेण । विपरीतान्विपर्यस्तान् । सा तामसी ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.32॥ तामसीं बुद्धिमाह **-- अधर्ममिति।** विपरीतग्राहिणी बुद्धिस्तामसीत्यर्थः। बुद्धिरन्तःकरणं पूर्वोक्तम्। ज्ञानं तु तद्वृत्तिः। धृतिरपि तद्वृत्तिरेव। यद्वा -- अन्तःकरणस्य धर्मिणो बुद्धिरप्यध्यवसायलक्षणाद्वृत्तिरेव। इच्छाद्वेषादीनां तद्वृत्तीनां बहुत्वेऽपि धर्माधर्मभयाभयसाधनत्वेन प्राधान्यादेतासां त्रैविध्यमुक्तम्। उपलक्षणं चैतदन्यासाम्।
+
+</details>
 </details>
 
 </div>
@@ -403,11 +409,6 @@ It takes quite a perverted view of all things to be known.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/32_adharman_dharmami.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.32॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That Buddhi which, enveloped in Nescience, takes what is unrighteous to be righteous, and all things in the contrary light,—that Buddhi is Tâmasa, O Partha.
@@ -466,16 +467,6 @@ That Buddhi which, enveloped in Nescience, takes what is unrighteous to be right
 
 ॥18.32॥ तामसीमाह -- अधर्ममिति। या तमसा अज्ञानेनाऽऽवृता सती अधर्मं भगवदिच्छाननुरूपमकर्तव्यं धर्मं फलदातृ कर्तव्यमिति मन्यते; च पुनः सर्वार्थान् अकार्यकार्याभयभयादीन् विपरीतान् मन्यते; हे पार्थ सा बुद्धिस्तामसी मन्तव्येत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/32_adharman_dharmami.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.32॥ तामसीं बुद्धिमाह **-- अधर्ममिति।** विपरीतग्राहिणी बुद्धिस्तामसीत्यर्थः। बुद्धिरन्तःकरणं पूर्वोक्तम्। ज्ञानं तु तद्वृत्तिः। धृतिरपि तद्वृत्तिरेव। यद्वा -- अन्तःकरणस्य धर्मिणो बुद्धिरप्यध्यवसायलक्षणाद्वृत्तिरेव। इच्छाद्वेषादीनां तद्वृत्तीनां बहुत्वेऽपि धर्माधर्मभयाभयसाधनत्वेन प्राधान्यादेतासां त्रैविध्यमुक्तम्। उपलक्षणं चैतदन्यासाम्।
-
 </details>
 
 </div>
@@ -577,7 +568,7 @@ That which, enwrapped in darkness, thinketh wrong[^336] to be right §[^23] and 
 
 That which, enwrapped in darkness, thinketh Wrong to be Right, and seeth all things subverted, that Reason O Pârtha, is of darkness. (32)
 
-** अधर्मं** wrong; **धर्मं** right; **इति** thus; **या** which **मन्यते** thinks; **तमसा** with darkness; **वृत्ता** covered; **सर्वार्थान् = सर्वान्** **अर्थान्** all, things; **विपरीतान्** perverted **बुद्धिः** reason **सा** that; **पार्य** 0 Pârtha; **तामसी** tâmasic.
+** अधर्मं** wrong; **धर्मं** right; **इति** thus; **या** which **मन्यते** thinks; **तमसा** with darkness; **वृत्ता** covered; **सर्वार्थान् = सर्वान्** **अर्थान्** all, things; **विपरीतान्** perverted **बुद्धिः** reason **सा** that; **पार्य** 0 Pârtha; **तामसी** tâmasic.
 </details>
 </details>
 

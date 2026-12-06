@@ -44,9 +44,9 @@ title = "06 न चैतद्विद्मः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/06_na_chaitadvidmaH.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-2.6 - 2.8 If you say, 'After beginning the war, if we withdraw from the battle, the sons of Dhrtarastra will slay us all forcibly', be it so. I think that even to be killed by them, who do not know the difference between righteousness and unrighteousness, is better for us than gaining unrighteous victory by killing them. After saying so, Arjuna surrendered himself at the feet of the Lord, overcome with dejection, saying. 'Teach me, your disciple, who has taken refuge in you, what is good for me.'
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -66,11 +66,6 @@ Those same hosts of Dhṛitarāshtra, by killing whom we desire not to live, are
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.6॥ No such translation is available. Translation starts from 2.10
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -199,6 +194,13 @@ And we know not whichfootnote{Which of the two—living upon alms without slayin
 
 किञ्च यद्यधर्ममपि अङ्गीकरिष्यामस्तथाप्यस्माकं जयः पराजयो वा भवेदिति न ज्ञायते । अपि च तयोः कतरच्छ्रेयः ? इत्याह- न चैतदिति । च पुनरेतद्द्वयं न विद्मो न जानीमः । नोऽस्माकं कतरत्किं नाम गुरूणां हननं वाऽहननं गरीयः ? किमधिकतरं भविष्यति इति न विद्मः । यद्वैतान्वयं जयेम जेष्यामः, यदि वा नोऽस्मान्नेव ते जयेयुर्जेष्यन्तीति न विद्मः । किञ्च अस्माकं जयोऽपि फलतः पराजय एवेत्याह- यानेवेति । किञ्च जयपक्षेऽपि जयप्रवृत्तिरस्माकं न युक्ता, यस्माद्यानेव धार्तराष्ट्रान्हत्वा वयं न जिजीविषामो न जीवितुमिच्छामः, एवं च राज्यादिभोगस्य शङ्काऽपि का ? । त एव धार्तराष्ट्राः प्रमुखेऽग्रे युद्धार्थमवस्थिता वर्तन्ते ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.6॥ किंच यद्यप्यधर्ममङ्गीकरिष्यामस्तथाऽपि किमस्माकं जयः पराजयो वा भवेदिति न ज्ञायत इत्याह **नचेति।** एतद्द्वयोर्मध्ये नोऽस्माकं कतरत् किं नाम गरीयोऽधिकतरं भविष्यतीति न विद्मः। तदेव द्वयं दर्शयति। यद्वा एतान्वयं जयेम जेष्यामः यदि वा नोऽस्मानेते जयेयुर्जेष्यन्तीति। किं चास्माकं वा जयोऽपि फलतः पराजय एवेत्याह। यानेव हत्वा जीवितुं नेच्छामस्त एवैते संमुखेऽवस्थिताः।
+
+</details>
+
 </details>
 </details>
 
@@ -285,16 +287,6 @@ Nor do we know which is more probable, that we conquer them or that they conquer
 
 ॥2.6॥ किञ्च अधर्माङ्गीकारेणापि तथा कर्त्तव्यं यद्यस्मज्जय एवेत्यस्माकं हि तज्ज्ञानं निश्चितं स्यादित्याह न चैतदिति। वयमेतच्च न विद्मः यद्वयोर्मध्ये कतरत् नोऽस्माकं गरीयः श्रेष्ठमधिकं भवति यद्वयं तान् जयेम यदि वा एते नोऽस्मान् जयेयुः जेष्यन्ति। अस्मद्विचारेण त्वस्माकं जयादपि तेषामेव जयो गरीयस्त्वेन भातीत्याह यानेवेति। यान् हत्वा वयं न जिजीविषामो न तु जीवितुमिच्छामस्त एवैते धार्त्तराष्ट्राः पितृव्यजा भ्रातरः प्रमुखे युद्धार्थमवस्थिताः। अत एतान् हत्वा किं करिष्यामः इत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/06_na_chaitadvidmaH.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.6॥ किंच यद्यप्यधर्ममङ्गीकरिष्यामस्तथाऽपि किमस्माकं जयः पराजयो वा भवेदिति न ज्ञायत इत्याह **नचेति।** एतद्द्वयोर्मध्ये नोऽस्माकं कतरत् किं नाम गरीयोऽधिकतरं भविष्यतीति न विद्मः। तदेव द्वयं दर्शयति। यद्वा एतान्वयं जयेम जेष्यामः यदि वा नोऽस्मानेते जयेयुर्जेष्यन्तीति। किं चास्माकं वा जयोऽपि फलतः पराजय एवेत्याह। यानेव हत्वा जीवितुं नेच्छामस्त एवैते संमुखेऽवस्थिताः।  
-
 </details>
 
 </div>
@@ -411,7 +403,7 @@ _धर्मस्य जयोऽस्तु ; अधर्मस्य न�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.6 न not; च and; एतत् this; विद्मः (we) know; कतरत् which; नः for us; गरीयः better; यत् that; वा or; जयेम we should coner; यदि if; वा or; नः us; जयेयुः they should coner; यान् whom; एव even; हत्वा having slain; न not; जिजीविषामः we wish to live; ते those; अवस्थिताः (are) standing; प्रमुखे in face; धार्तराष्ट्राः sons of Dhritarashtra.No commentary.
+2.6 न not; च and; एतत् this; विद्मः (we) know; कतरत् which; नः for us; गरीयः better; यत् that; वा or; जयेम we should coner; यदि if; वा or; नः us; जयेयुः they should coner; यान् whom; एव even; हत्वा having slain; न not; जिजीविषामः we wish to live; ते those; अवस्थिताः (are) standing; प्रमुखे in face; धार्तराष्ट्राः sons of Dhritarashtra.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -443,7 +435,7 @@ Nor know I which for us be the better, thatwe conquer them or they conquer us-th
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Nor know I which for us be the better, that weconquer them or they conquer us—these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhṛîtarâṣhṭra.(6)
+Nor know I which for us be the better, that weconquer them or they conquer us—these, whom having slain we should not care to live, even these arrayed against us, the sons of Dhṛîtarâṣhṭra.(6)
 
 **न** not; **च** and; **एतत्** this; **विद्मः**(we) know; **कतरत्** which; **नः** for us; **गरीयः** more important; **यत्** that; **वा** or; **जयेम** (we) should conquer; **यदि** if; **वा** or; **नः** us; **जयेयुः** (they) should conquer; **यान्**whom; **एव** even; **हत्वा** having slain; **न** not; **जिजीविषामः** (we) wish to live ; **ते** those; **अवस्थिताः** (are) standing
 
@@ -451,7 +443,7 @@ Nor know I which for us be the better, that weconquer them or they conquer us—
 
 in face; **धार्तराष्ट्राः**
 
-sons of Dhṛîtarâṣhṭra.
+sons of Dhṛîtarâṣhṭra.
 </details>
 </details>
 

@@ -464,6 +464,12 @@ Ruined souls: having lost all chances of going to the higher worlds. Their intel
 
 एतां दृष्टिं लोकायतदर्शनमवष्टभ्याऽऽश्रित्य नष्टात्मानोऽल्पबुद्धयो विषयेषु भोग्यभोक्तृप्रतिपत्तिमात्रयुक्ताः प्रभवन्ति जायन्ते । उग्रकर्माणो वधबन्धादिकर्मनिरताः क्षयाय जगतः प्रभवन्तीति सम्बन्धः । अहिता आपत्कराः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.9॥ किंच **--** **एतामिति।** एतां लोकायतिकानां दृष्टिं दर्शनमाश्रित्य नष्टात्मानो मलिनचित्ताः सन्तोऽल्पबुद्धयो दृष्टार्थमात्रमतयः अतएव उग्रं हिंस्रं कर्म येषां तेऽहिता वैरिणो भूत्वा; जगतः क्षयाय प्रभवन्ति। उद्भवन्तीत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -504,7 +510,7 @@ Embracing this view the evil-minded souls of small understanding, of fierce deed
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.9 See Coment under 16.12
+[[१२-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -526,28 +532,18 @@ Embracing this view the evil-minded souls of small understanding, of fierce deed
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/09_etAn_dRShTimavaSh.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.9॥ किंच **--** **एतामिति।** एतां लोकायतिकानां दृष्टिं दर्शनमाश्रित्य नष्टात्मानो मलिनचित्ताः सन्तोऽल्पबुद्धयो दृष्टार्थमात्रमतयः अतएव उग्रं हिंस्रं कर्म येषां तेऽहिता वैरिणो भूत्वा; जगतः क्षयाय प्रभवन्ति। उद्भवन्तीत्यर्थः।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/16_daivAsura-sampad-vib/09_etAn_dRShTimavaSh.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-एवं वादिनो ऽसुराः केचिन् नष्टात्मानः केचिद् अल्पज्ञानाः केचिद् उग्र-कर्माणः स्वच्छन्दाचारा महा-नारकिनो भवन्तीत्य् आह । एताम् इत्य् एकादशभिः । अवष्टभ्य आलम्ब्य ॥९॥
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-स्व-स्व-मत-निर्णायकानि दर्शनानि च तैः कृतानि यान्य् आस्थाय जगद्-विनश्यतीत्य् आह एताम् इति जात्यैक-वचनम् । एतानि दर्शनान्य् अवष्टभ्यालम्ब्याल्प-बुद्धयो नष्टात्मानो ऽदृष्ट-देहादि-विविक्तात्म-तत्त्वा उग्र-कर्माणो हिंसा-पैशुन्य-पारुष्यादि-कर्म-निष्ठा जगतो ऽहिताः शत्रवश् च सन्तस्य क्षयाय प्रभवन्ति पर्मार्थाज् जगद्-भ्रंशयन्तीत्य् अर्थः ॥९॥
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>

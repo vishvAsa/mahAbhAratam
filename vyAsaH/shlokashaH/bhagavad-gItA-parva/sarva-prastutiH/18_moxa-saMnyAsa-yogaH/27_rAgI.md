@@ -408,6 +408,12 @@ Greedy: thirsting for another's property, not giving away one's own property to 
 
 रागोऽस्यास्तीति रागी, लुब्धो दक्षिणात्यागवर्जितः, हर्षशोकाभ्यामन्वितो हर्षशोकान्वितः, एवम्भूतः कर्ता राजसः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.27॥ राजसं कर्तारमाह **-- रागीति।** रागी पुत्रादिप्रीतिमान्; कर्मफलप्रेप्सुः कर्मफलकामी; लुब्धः परस्वाभिलाषी; हिंसात्मको मारकस्वभावः; अशुचिर्विहितशौचशून्यः; लाभालाभयोर्हर्षशोकाभ्यामन्वितः कर्ता राजसः परिकीर्तितः।
+
+</details>
 </details>
 
 </div>
@@ -455,6 +461,11 @@ Passionately seeking the reward for his work, niggardly, troublesome, wanting in
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[२८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -471,16 +482,6 @@ Passionately seeking the reward for his work, niggardly, troublesome, wanting in
 
 ॥18.27॥ राजसमाह -- रागीति। रागी स्वसम्बन्धित्वज्ञानभ्रमेण तदर्थप्रयत्नेन लौकिकासक्तः; कर्मफलप्रेप्सुः कर्मफलाभिलाषप्रवृत्तिमान्; लुब्धः बहुफलाल्पकर्मश्रुतप्रामाण्यविधृतसर्वाभिलाषप्रवृत्तः; हिंसात्मकः परपीडनस्वभावः; अशुचिः स्नानाचमनादिशौचविहीनः; हर्षशोकान्वितः फलसिद्धौ हर्षः असिद्धौ शोकस्ताभ्यामन्वितः; एतादृशः कर्त्ता राजसः विक्षिप्तस्वभावः परिकीर्तितः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/27_rAgI.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.27॥ राजसं कर्तारमाह **-- रागीति।** रागी पुत्रादिप्रीतिमान्; कर्मफलप्रेप्सुः कर्मफलकामी; लुब्धः परस्वाभिलाषी; हिंसात्मको मारकस्वभावः; अशुचिर्विहितशौचशून्यः; लाभालाभयोर्हर्षशोकाभ्यामन्वितः कर्ता राजसः परिकीर्तितः।
-
 </details>
 
 </div>
@@ -588,7 +589,7 @@ Impassioned, desiring to obtain the fruit of actions, greedy, harmful, impure, m
 
 Impassioned, desiring to obtain the fruit of actions, greedy, harmful, impure, moved by joy and sorrow, such an actor is pronounced passionate. (27)
 
-** रागी** passionate; **कर्मफलप्रेप्सुः = कर्मणः फलस्य प्रेप्सुः** of action, of the fruit, desirous; **लुब्धः** greedy**; हिंसात्मकः = हिंसा आत्मानि यस्य सः** cruelty, in self, whose, he; **अशुचिः** impure; **हर्षशोकान्वितः = हर्षेण च शोकेन च अन्वितः** with joy, and, with sorrow, and, followed, **कर्ता** actor; **राजसः** râjasic; **परिकीर्तितः** is named.
+** रागी** passionate; **कर्मफलप्रेप्सुः = कर्मणः फलस्य प्रेप्सुः** of action, of the fruit, desirous; **लुब्धः** greedy**; हिंसात्मकः = हिंसा आत्मानि यस्य सः** cruelty, in self, whose, he; **अशुचिः** impure; **हर्षशोकान्वितः = हर्षेण च शोकेन च अन्वितः** with joy, and, with sorrow, and, followed, **कर्ता** actor; **राजसः** râjasic; **परिकीर्तितः** is named.
 </details>
 </details>
 

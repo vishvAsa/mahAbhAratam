@@ -613,6 +613,12 @@ Tell me who thou art, so fierce in form. I bow to Thee, O God Supreme; have merc
 एवमुग्ररूपो भवान्कः? मह्यमाख्याहि; देववर ते तुभ्यं नमोऽस्तु । प्रसीद मह्यम् । मया हि ऽदर्शयात्मानमव्ययम्ऽ इति त्वदीयं रूपं प्रार्थितम् । त्वया त्वतिघोरमीदृशं रूपं प्रदर्श्यते । न ह्याश्रितवत्सलस्य तवेदमुचितम् । अतो वक्तव्यममुको ऽहमेतत्कर्तु प्रवृत्तोस्मीति । अन्यथा न मे समाधानं स्यादित्यभिप्रायः । एतदेव वितृणोति— विज्ञातुमिति । आद्यं विश्वरूपप्रदर्शनावृतपरब्रह्मभावं भवन्तं विशेषेण अमुको देव इदं कर्तुं प्रवृत्त इत्येवंरूपेण ज्ञातुमिच्छामि । हि यस्मात् तवाभिमतां प्रवृत्तिं न जानामि ।  
 एवं पार्थेन प्रार्थितो यः स्वयं यदर्था च स्वप्रवृत्तिस्तत्सर्वं त्रिभिः
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.31॥ यत एवं तस्मात् **-- आख्याहीति।** भवानुग्ररूपः क इत्याख्याहि कथय। तुभ्यं नमोऽस्तु। हे देववर; प्रसीद प्रसन्नो भव। भवन्तमाद्यं पुरुषं विशेषेण ज्ञातुमिच्छामि। यतस्तव प्रवृत्तिं चेष्टां किमर्थमेवं प्रवृत्तोऽसीति न जानामि। एवंभूतस्य तव प्रवृत्तिं वार्तामपि न जानामीति वा।
+
+</details>
 </details>
 
 </div>
@@ -749,16 +755,6 @@ A. The Lord replies.
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/31_AkhyAhi_me.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.31॥ यत एवं तस्मात् **-- आख्याहीति।** भवानुग्ररूपः क इत्याख्याहि कथय। तुभ्यं नमोऽस्तु। हे देववर; प्रसीद प्रसन्नो भव। भवन्तमाद्यं पुरुषं विशेषेण ज्ञातुमिच्छामि। यतस्तव प्रवृत्तिं चेष्टां किमर्थमेवं प्रवृत्तोऽसीति न जानामि। एवंभूतस्य तव प्रवृत्तिं वार्तामपि न जानामीति वा।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/31_AkhyAhi_me.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
@@ -822,7 +818,7 @@ A. The Lord replies.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.31 आख्याहि tell; मे me; कः who (art); भवान् Thou; उग्ररूपः fierce in form; नमः salutation; अस्तु be; ते to Thee; देववर O God Supreme; प्रसीद have mercy; विज्ञातुम् to know; इच्छामि (I) wish; भवन्तम् Thee; आद्यम् the original Being; न not; हि indeed; प्रजानामि (I) know; तव Thy; प्रवृत्तिम् doing.No Commentary.
+11.31 आख्याहि tell; मे me; कः who (art); भवान् Thou; उग्ररूपः fierce in form; नमः salutation; अस्तु be; ते to Thee; देववर O God Supreme; प्रसीद have mercy; विज्ञातुम् to know; इच्छामि (I) wish; भवन्तम् Thee; आद्यम् the original Being; न not; हि indeed; प्रजानामि (I) know; तव Thy; प्रवृत्तिम् doing.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

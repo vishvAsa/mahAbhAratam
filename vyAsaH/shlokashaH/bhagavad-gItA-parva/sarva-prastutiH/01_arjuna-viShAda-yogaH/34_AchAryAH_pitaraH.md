@@ -45,9 +45,9 @@ title = "34 आचार्याः पितरः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/34_AchAryAH_pitaraH.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -138,6 +138,13 @@ Preceptors and sires, sires' sons and sires' sires, maternal uncles and fathers-
 
 आचार्या इति । आचार्यादयो यथाव्याख्याताः, पितरः पुत्रास्तथा पितामहा मातुलाः श्वशुराः पौत्राः, श्यालाः पत्न्या भ्रातरः, स्वस्य सम्बन्धिनो विवाहादिसम्बन्धवन्तः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.34॥** ननु यदि कृपया त्वमेतान्न हंसि त्वामेते राज्यलोभेन हनिष्यन्त्येव। अतस्त्वमेवैतान्हत्वा राज्यं भुङ्क्ष्व तत्राह **एतान्नेति** सार्धेन। घ्नतोऽप्यस्मान्घातयतोऽप्येतांस्त्रैलोक्यराज्यस्यापि हेतोस्तत्प्राप्त्यर्थमप्यहं हन्तुं नेच्छामि। किं पुनर्महीमात्रप्राप्त्यर्थमित्यर्थः।
+
+</details>
+
 </details>
 </details>
 
@@ -194,28 +201,13 @@ Preceptors and sires, sires' sons and sires' sires, maternal uncles and fathers-
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/34_AchAryAH_pitaraH.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.34॥** ननु यदि कृपया त्वमेतान्न हंसि त्वामेते राज्यलोभेन हनिष्यन्त्येव। अतस्त्वमेवैतान्हत्वा राज्यं भुङ्क्ष्व तत्राह **एतान्नेति** सार्धेन। घ्नतोऽप्यस्मान्घातयतोऽप्येतांस्त्रैलोक्यराज्यस्यापि हेतोस्तत्प्राप्त्यर्थमप्यहं हन्तुं नेच्छामि। किं पुनर्महीमात्रप्राप्त्यर्थमित्यर्थः।  
-  
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/34_AchAryAH_pitaraH.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-गोविन्देति । गाः सर्वेन्द्रिय-वृत्तीः विन्दसीति त्वम् एव मे मनोगतं प्रतीहीत्य् अर्थः । राज्याद्य्-अनाकाङ्क्षायां हेतुम् आह येषाम् इति । प्राणान् प्राणाशां धनानि९ धनाशाम् इति लक्सणया बोध्यम् । स्व-प्राण-व्यये ऽपि स्व-बन्धु-सुखार्था राज्य-स्पृहा स्यात् तेषाम् अप्य् अत्र नाश-प्राप्तेर् अपार्थैव युद्धे प्रवृत्तिर् इति भावः ।
-
-ननु त्वं चेत् कारुणिकस् एतान् न हन्यास् तर्हि ते स्व-राज्यं निष्कण्टकं कर्तुं त्वाम् एव हन्युर् इति चेत् तत्राह् एतान् इति । मां घ्नतो ऽपि हिंसतो ऽप्य् एतान् हन्तुम् अहं नेच्छामि । त्रैलोक्य-राज्यस्य प्राप्तये ऽपि किं पुनर् भू-मात्रस्य ।
-
-नन्व् अन्वयान् हित्वा धृतराष्ट्र-पुत्रा एव हन्तव्या, बहु-दुःख-दातॄणां तेषां घाते सुख-सम्भवाद् इति चेत् तत्राह निहत्येति । धार्तराष्ट्रान् दुर्योधनादीन् निहत्य स्थितानां नः पाण्डावानां का प्रीतिः प्रसन्नता स्यान् न कापीति अचिर-सुखाभास-स्पृहया चिरतर-नरक-हेतु-भ्राऋहो न योग्य इति भावः । हे जनार्दनेति यद्य् एते हन्तव्यास् तर्हि भूभारापहारी त्वम् एव तान् हहि परेशस्य ते पाप-गन्ध-सम्बन्धो न भवेद् इति व्यज्यते ॥३२-३५॥
+[[३३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>
@@ -293,7 +285,7 @@ _धर्मस्य जयोऽस्तु अधर्मस्य ना�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.32 1.34 O Govinda! What need do we have of a kingdom, or what (need) of enjoyments and livelihood; Those for whom kingdom, enjoyments and pleasures ae desired by us, viz teachers, uncles, fathers-in-law, grandsons, brothers-in-law as also relatives-those very ones stand arrayed for battle risking their lives and wealth.
+[[३२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -313,7 +305,7 @@ _धर्मस्य जयोऽस्तु अधर्मस्य ना�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.34 आचार्याः teachers; पितरः fathers; पुत्राः sons; तथा thus; एव also; च and; पितामहाः grandfathers; मातुलाः maternal uncles; श्वशुराः fathersinlaw; पौत्राः grandsons; श्यालाः brothersinlaw; सम्बन्धिनः relatives; तथा as well as.No Commentary.
+1.34 आचार्याः teachers; पितरः fathers; पुत्राः sons; तथा thus; एव also; च and; पितामहाः grandfathers; मातुलाः maternal uncles; श्वशुराः fathersinlaw; पौत्राः grandsons; श्यालाः brothersinlaw; सम्बन्धिनः relatives; तथा as well as.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

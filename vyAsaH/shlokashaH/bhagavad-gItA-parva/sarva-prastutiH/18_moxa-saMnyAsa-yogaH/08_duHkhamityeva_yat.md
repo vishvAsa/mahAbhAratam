@@ -616,6 +616,12 @@ He does not obtain moksha, which is the fruit of the renunciation of all actions
 
 दुःखमिति । यत्कर्म कायक्लेशभयाद्दुःखं दुःखतरमिति त्यजेत्स राजसं रजसि भवं त्यागं कृत्वा नैव ज्ञानपूर्वत्यागफलं मोक्षं लभेत ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.8॥ राजसं त्यागमाह **-- दुःखमिति।** अकर्त्रात्मबोधं विना केवलं दुःखमित्येवं ज्ञात्वा शरीरायासभयान्नित्यं कर्म त्यजेदिति यत्तादृशस्त्यागो राजसः; दुःखस्य राजसत्वात्। अतस्तं राजसं त्यागं कृत्वा राजसः पुरुषस्त्यागस्य फलं ज्ञाननिष्ठालक्षणं नैव लभत इत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -623,11 +629,6 @@ He does not obtain moksha, which is the fruit of the renunciation of all actions
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/08_duHkhamityeva_yat.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.8॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That one should abandon Karma (duty or action), thinking it to be painful and from fear of bodily suffering (constitutes Râjasa-tyâga); having made Râjasa-tyâga, he shall not at all attain the benefit of Tyâga.
@@ -685,6 +686,11 @@ That one should abandon Karma (duty or action), thinking it to be painful and fr
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[११-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -701,16 +707,6 @@ That one should abandon Karma (duty or action), thinking it to be painful and fr
 
 ॥18.8॥ राजसमाह -- दुःखमित्येवेति। त्यागो भगवदासक्त्या भगवदर्थक इत्यज्ञात्वा दुःखमित्येव लौकिकराजससुखप्रतिबन्धकं ज्ञात्वा कायक्लेशभयात् आयाससाध्यभयेन यत्कर्म यस्त्यजेत्; स राजसं त्यागं कृत्वा त्यागफलं मत्प्रसादादिरूपं न लभेदेव; न प्राप्नोत्येवेत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/08_duHkhamityeva_yat.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.8॥ राजसं त्यागमाह **-- दुःखमिति।** अकर्त्रात्मबोधं विना केवलं दुःखमित्येवं ज्ञात्वा शरीरायासभयान्नित्यं कर्म त्यजेदिति यत्तादृशस्त्यागो राजसः; दुःखस्य राजसत्वात्। अतस्तं राजसं त्यागं कृत्वा राजसः पुरुषस्त्यागस्य फलं ज्ञाननिष्ठालक्षणं नैव लभत इत्यर्थः।
-
 </details>
 
 </div>
@@ -812,7 +808,7 @@ He who relinquisheth an action from fear of physical suffering, saying "Painful,
 
 He who relinquisheth an action from fear of physical suffering, saying, “Painful,” thus performing a passionate relinquishment, obtaineth not the fruit of relin-quishment. (8)
 
-**दुःखं** pain; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **कायक्लेशभयात् = कायस्य क्लेशस्य भयात्** of body, of pain, from fear; **त्यजेत्** may abandon **सः** he; **कृत्वा** having done; **राजसं** râjasic; **त्यागं** abandonment; **न** not; **एव** even **त्यागफलं = त्यागस्य फलं**of abandonment, the fruit; **लभते** may obtain.
+**दुःखं** pain; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **कायक्लेशभयात् = कायस्य क्लेशस्य भयात्** of body, of pain, from fear; **त्यजेत्** may abandon **सः** he; **कृत्वा** having done; **राजसं** râjasic; **त्यागं** abandonment; **न** not; **एव** even **त्यागफलं = त्यागस्य फलं**of abandonment, the fruit; **लभते** may obtain.
 </details>
 </details>
 

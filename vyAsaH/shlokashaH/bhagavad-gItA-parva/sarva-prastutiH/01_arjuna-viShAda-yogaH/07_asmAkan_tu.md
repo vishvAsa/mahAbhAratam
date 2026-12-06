@@ -35,9 +35,9 @@ title = "07 अस्माकन् तु"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/07_asmAkan_tu.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+[[१९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -193,6 +193,13 @@ Know, now, Dvija-chief!footnote{Dvija=twice-born, the Brāhmaṇa, and other cla
 
 अस्माकमिति । हे द्विजोत्तम ! तु पुनर्यैऽस्माकं धार्तराष्ट्राणां विशिष्टाः पाण्डवसेनावीरेभ्योऽपि श्रेष्ठास्तान्निबोधावधारय । मम सैन्यस्य नायका जेतारस्तांस्ते तुभ्यं संज्ञार्थं ब्रवीमि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.7॥ अस्माकमिति।** निबोध बुध्यस्व। नायका नेतारः। संज्ञार्थं सम्यग्ज्ञानार्थमित्यर्थः।
+
+</details>
+
 </details>
 </details>
 
@@ -252,24 +259,13 @@ Know, now, Dvija-chief!footnote{Dvija=twice-born, the Brāhmaṇa, and other cla
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.2 1.11॥ दुर्योधनोऽपि वृकोदरादिभी रक्षितं पाण्डवानां बलं भीष्माभिरक्षितं स्वीयं च बलं विलोक्य आत्मजविजये तद्बलस्य पर्याप्ततां आत्मबलस्य तद्बिजयेऽपर्याप्ततां च आचार्ये निवेद्यान्तरेव विष्ण्णोऽभूत्।
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.7॥ एवं तत्सैनिकानुक्त्वा स्वीयानाह प्रोत्साहनार्थं अस्माकमित्यादिभिः। अस्माकं ये विशिष्टाः महान्तस्तान्निबोध बुध्यस्व। द्विजोत्तमेति विस्मृतिसम्भावनया सम्बोधनम्। मम सैन्यस्य नायकाः नेतारः तान्संज्ञानार्थं मया विशेषेण स्वरूपतो ज्ञायन्ते न वेति ते ब्रवीमि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/07_asmAkan_tu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.7॥ अस्माकमिति।** निबोध बुध्यस्व। नायका नेतारः। संज्ञार्थं सम्यग्ज्ञानार्थमित्यर्थः।  
-  
-
 </details>
 
 </div>
@@ -383,7 +379,7 @@ Know, now, Dvija-chief!footnote{Dvija=twice-born, the Brāhmaṇa, and other cla
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.7 अस्माकम् ours; तु also; विशिष्टाः the best; ये who (those); तान् those; निबोध know (thou); द्विजोत्तम (O) best among the twicorn ones; नायकाः the leaders; मम my; सैन्यस्य of the army; संज्ञार्थम् for information; तान् them; ब्रवीमि speak; ते to thee.No Commentary.
+1.7 अस्माकम् ours; तु also; विशिष्टाः the best; ये who (those); तान् those; निबोध know (thou); द्विजोत्तम (O) best among the twicorn ones; नायकाः the leaders; मम my; सैन्यस्य of the army; संज्ञार्थम् for information; तान् them; ब्रवीमि speak; ते to thee.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

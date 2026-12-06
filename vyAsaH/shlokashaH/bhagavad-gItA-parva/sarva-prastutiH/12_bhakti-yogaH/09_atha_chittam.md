@@ -568,6 +568,12 @@ If you cannot fix your thought on Me steadily in the manner I have mentioned, th
 
 मनोबुद्धिनिवेशने असमर्थश्चेत्तथाकरणे सुगमोपायं शृणु इति अभिप्रायेणाह । अथेति । हे धनंजय ! अथ यदि त्वं मयि सर्वात्मके स्थिरं निश्चलं चित्तं संकल्पाध्यवसायात्मकं अंतःकरणं समाधातुं सम्यक् आधातुं अवस्थापयितुं न शक्नोषि चेत् न समर्थो भवसि चेत् ततः तर्हि अभ्यासयोगेन अभ्यासस्य पुनः पुनः ममानुस्मरणलक्षणस्य योगः प्रत्ययावृत्तिः अभ्यासयोगः तेन मां सर्वात्मानं आप्तुं प्राप्तुं इच्छां कुरु । प्रयत्नं कुर्वित्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥12.9॥ अत्राशक्तं प्रति सुगमोपायमाह **-- अथेति।** स्थिरं यथाभवत्येवं मयि चित्तं धारयितुं यदि शक्तो न भवसि तर्हि विक्षिप्तं चित्तं पुनः प्रत्याहृत्य ममानुस्मरणलक्षणो योगाभ्यासस्तेन मां प्राप्तुमिच्छ प्रयत्नं कुरु।
+
+</details>
 </details>
 
 </div>
@@ -575,11 +581,6 @@ If you cannot fix your thought on Me steadily in the manner I have mentioned, th
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/09_atha_chittam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.9॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Or if thou canst not steadily fix thy mind on Me, seek then to reach Me by means of constant practice, O Dhananjaya.
@@ -643,16 +644,6 @@ V. By means...........practice: of withdrawing the mind from other things and co
 तदा **अभ्यासयोगेन** मच्-छ्रवणानुस्मरणादि-रूपेण माम् **आप्तुं** प्राप्तुं **इच्छ** यतस्व।  
 विचार्य प्रयत्नपरो भवेत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/12_bhakti-yogaH/09_atha_chittam.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥12.9॥ अत्राशक्तं प्रति सुगमोपायमाह **-- अथेति।** स्थिरं यथाभवत्येवं मयि चित्तं धारयितुं यदि शक्तो न भवसि तर्हि विक्षिप्तं चित्तं पुनः प्रत्याहृत्य ममानुस्मरणलक्षणो योगाभ्यासस्तेन मां प्राप्तुमिच्छ प्रयत्नं कुरु।
-
 </details>
 
 </div>

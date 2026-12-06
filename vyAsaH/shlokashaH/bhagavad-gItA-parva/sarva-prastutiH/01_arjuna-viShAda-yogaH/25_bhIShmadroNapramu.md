@@ -231,6 +231,13 @@ As all the great heroes Bhishma, DhroNa and other important kings are watching, 
 
 ततः किं वृत्तमित्यपेक्षायामाह - एवमिति युग्मेन । हे भारत धृतराष्ट्र ! गुडाकेशेंनार्जुनेनैवं यथावर्णितमुक्तो हृषीकेश उभयोः सेनयोर्मध्ये रथोत्तमं स्थापयित्वोवाच । भीष्मेति । भीष्मद्रोणयोः प्रमुखेऽग्रे तथा सर्वेषां च महीक्षितां भूमण्डलाध्यक्षयोधवराणामग्र इत्युवाच । इतीति किम् ? हे पार्थ ! एतान्समवेतान्- द्रष्टुमङ्गत्या निर्दिशति- भीष्मद्रोणकर्णकृपादीन् कुरूनवस्थितान् योधाम् पश्य इति भगवानुवाच ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.25॥ भीष्मद्रोणेति।** महीक्षितां पितामहद्रोणराज्ञां च प्रमुखतः संमुखे रथं स्थापयित्वा हे पार्थ एतान्कुरून्पश्येत्युवाच।
+
+</details>
+
 </details>
 </details>
 
@@ -271,7 +278,7 @@ And having stayed it in front of. Bhishma, Drona and all the princes of earth, s
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.24 1.25॥ एवमुक्तः स भगवान् वासुदेवः सर्वेषां भीष्मादीनां प्रमुखतश्च यथोक्तं दर्शयन् चकार।
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -282,31 +289,18 @@ And having stayed it in front of. Bhishma, Drona and all the princes of earth, s
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/25_bhIShmadroNapramu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.25॥ भीष्मद्रोणेति।** महीक्षितां पितामहद्रोणराज्ञां च प्रमुखतः संमुखे रथं स्थापयित्वा हे पार्थ एतान्कुरून्पश्येत्युवाच।  
-  
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/25_bhIShmadroNapramu.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-हृषीकेशः सर्वेन्द्रिय-नियन्ताप्य् एवम् उक्तो ऽर्जुनेनादिष्टः । अर्जुन-वाग्-इन्द्रिय-मात्रेणापि नियम्यो ऽभूद् इत्य् अहो प्रेअ-वश्यत्वं भगवत इति भावः । गुडाकेशेन गुडा यथा माधुर्य-मात्र-प्रकाशकास् तत् तथा स्वीय-स्नेह-रसास्वाद-प्रकाशका अकेशा विष्णु-ब्रह्म-शिवा यस्य तेन अकारो विष्णुः को ब्रह्मा ईशो महा-देवः । यत्र सर्वावतारि-चूडामणीन्द्रः स्वयं भगवान् श्री-कृष्ण एव प्रेमाधीनः सन्न् आज्ञानुवर्ती बभूव । तत्र गुणावतारत्वात् तद्-अंशाः विष्णु-ब्रह्म-रुद्राः कथम् ऐश्वर्यं प्रकाशयन्तु । किन्तु स्वकर्तृकं स्नेह-रसं प्रकाश्यैव स्वं स्वं कृतार्थं मन्यन्त इत्य् अर्थः । यद् उक्तं श्री-भगवता पर-व्योम-नाथेनापि द्विजात्ममजा मे युवयोर् दिदृक्षुणा इति ।
-
-यद् वा, गुडाको निद्रा तस्या ईशेन जित-निद्रेनेत्य् अर्थः । अत्रापि व्याख्यायां साक्षान् मायाया अपि नियन्ता यः श्री-कृष्णः स चापि येन प्रेम्णा विजित्य वशीकृतस् तेनार्जुनेन माया-वृत्तिर् निद्रा वराकी जितेति किं चित्रम् इति भावः । भीष्म-द्रोणयोः प्रमुखतः प्रमुखे सम्मुखे सर्वेषां महीक्षितां राज्ञां च । प्रमुखतः इति समास-प्रविष्टे ऽपि प्रमुखतः-शब्द आकृष्यते ॥२४-२५॥
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-ततः किं वृत्तम् इत्य् अपेक्षायां सञ्जयः प्राह एवम् इति । गुडाका निद्रा तस्या ईशः स्व-सख-श्री-भगवद्-गुण-लावण्य-स्मृति-निवेशेन विजित-निद्रस् तत्-परम-भक्तस् तेनार्जुनेनैवम् उक्तः प्रवर्तितो हृषीकेशस् तच्-चित्त-वृत्त्य्-अभिज्ञो भगवान् सेनयोर् मध्ये भीष्म-द्रोणयोः सर्वेषां च महीक्षितां भू-भुजां च प्रमुखतः सम्मुखे रथोत्तमं अग्निदत्तं रथं स्थापयित्वोवाच हे पार्थ समवेतान् एतान् कुरून् पश्येति । पार्थ-हृषीकेश-शब्दाभ्याम् इदं सूच्यते मतिपितृ-स्वसृ-पुत्रत्वात् त्वत्-सारथ्यम् अहं करिष्याम्य् एव त्वं त्व् अधुनैव युयुत्सां त्यक्ष्यसीति किं शत्रु-सैन्य-वीक्षणेनेति सोपहासो भावः ॥२४-२५॥
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>
@@ -370,12 +364,12 @@ And having stayed it in front of. Bhishma, Drona and all the princes of earth, s
 <details open><summary><h2>English …{Loading}…</h2></summary>
 <details><summary>आदिदेवानन्दः</summary>
 
-1.24 - 1.25 Sanjaya said: Thus addressed by Arjuna, Sri Krsna drew up that best of chariots between the two armies before the view of Bhisma and Drona and all the other kings, O Dhrtarastra, and said, 'O Arjuna, behold these assembled Kauravas.'
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.24 1.25 Sanjay said O scion of the line of Bharata (Dhrtararastra), Hrsikesa, being told so by Gudakesa (Arjuna), placed the excellent chariot between the two armies, in front of Bhisma and Drona as also all the rulers of the earth, and said, 'O Partha (Arjuna), see these assempled people of the Kuru dynasty.'
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -395,7 +389,7 @@ And having stayed it in front of. Bhishma, Drona and all the princes of earth, s
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.25 भीष्मद्रोणप्रमुखतः in front of Bhishma and Drona; सर्वेषाम् of all; च and; महीक्षिताम् rulers of the earth; उवाच said; पार्थ O Partha; पश्य behold; एतान् these; समवेतान् gathered; कुरून् Kurus; इति thus.No Commentary.
+1.25 भीष्मद्रोणप्रमुखतः in front of Bhishma and Drona; सर्वेषाम् of all; च and; महीक्षिताम् rulers of the earth; उवाच said; पार्थ O Partha; पश्य behold; एतान् these; समवेतान् gathered; कुरून् Kurus; इति thus.
 </details>
 
 <details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
@@ -405,9 +399,9 @@ Over against Bhîshma, Drona and all the rulersof the world, said : “0 Pârtha
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Over against Bhîṣhma, Droṇa and all the rulers of the world, said: “O Pârtha, behold these Kurus gathered together.” (25)
+Over against Bhîṣhma, Droṇa and all the rulers of the world, said: “O Pârtha, behold these Kurus gathered together.” (25)
 
-**भीष्मद्रोणप्रमुखतः = भीष्मस्य च द्रोणस्य च प्रमुखतः** of Bhîṣhma, and of Droṇa, and, in presence; **सर्वेषां** of all ; **च** and; **महीक्षिताम् = महीं क्षियति इति महीक्षित् तेषां** the earth, sees, such, (is) the protector of the earth, of them ; **उवाच** said ; **पार्थ** O Pârtha; **पश्य** behold; **एतान्** these ; **समवेतान्** gathered ; **कुरून्** Kurus; **इति** thus .
+**भीष्मद्रोणप्रमुखतः = भीष्मस्य च द्रोणस्य च प्रमुखतः** of Bhîṣhma, and of Droṇa, and, in presence; **सर्वेषां** of all ; **च** and; **महीक्षिताम् = महीं क्षियति इति महीक्षित् तेषां** the earth, sees, such, (is) the protector of the earth, of them ; **उवाच** said ; **पार्थ** O Pârtha; **पश्य** behold; **एतान्** these ; **समवेतान्** gathered ; **कुरून्** Kurus; **इति** thus .
 </details>
 </details>
 
@@ -418,7 +412,7 @@ Over against Bhîṣhma, Droṇa and all the rulers of the world, said: “O Pa
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-॥1.24 -- 1.25॥ संजय बोले - हे भरतवंशी राजन्! निद्राविजयी अर्जुन के द्वारा इस तरह कहने पर अन्तर्यामी भगवान् श्रीकृष्ण ने दोनों सेनाओं के मध्यभाग में पितामह भीष्म और आचार्य द्रोण के सामने तथा सम्पूर्ण राजाओं के सामने श्रेष्ठ रथको खड़ा करके इस तरह कहा कि 'हे पार्थ! इन इकट्ठे हुए कुरुवंशियोंको देख'।
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>

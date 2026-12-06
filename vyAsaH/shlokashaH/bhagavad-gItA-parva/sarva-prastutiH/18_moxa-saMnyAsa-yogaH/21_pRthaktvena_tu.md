@@ -388,6 +388,12 @@ By differentiation : regarding them as different in different bodies. Entities :
 
 पृथक्त्वेन भेदेन नानाभावान्पृथग्विधांस्त्रिप्रकारान्वेत्ति जानाति । करणं कर्तृत्वेनोपचर्यते सर्वेषु भूतेषु । तज्ज्ञानं विद्धि राजसम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.21॥ राजसं ज्ञानमाह **-- पृथक्त्वेनेति।** पृथक्त्वेन तु यज्ज्ञानमित्यस्यैव विवरणं सर्वेषु भूतेषु देहेषु नानाभावान्वस्तुत एवानेकान्क्षेत्रज्ञान् पृथग्विधान्सुखीदुःखीत्यादिरूपेण विलक्षणान् येन ज्ञानेन वेत्ति तज्ज्ञानं राजसं विद्धि।
+
+</details>
 </details>
 
 </div>
@@ -395,11 +401,6 @@ By differentiation : regarding them as different in different bodies. Entities :
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/21_pRthaktvena_tu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.21॥ Sri Madhvacharya did not comment on this sloka. ,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The knowledge, which merely apprehends separateness in all beings, i.e., the various things to be of different nature, that knowledge know thou to be Ràjasa.
@@ -464,6 +465,11 @@ V. The Râjasa knowledge is correct so for as it goes, but does not go beyond th
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[२२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -480,16 +486,6 @@ V. The Râjasa knowledge is correct so for as it goes, but does not go beyond th
 
 ॥18.21॥ राजसमाह -- पृथक्त्वेनेति। ज्ञानस्य सात्त्विकात्मकत्वाद्वक्ष्यमाणज्ञानस्य शब्दमात्रसाम्यज्ञापनाय तुशब्दः। पृथक्त्वेन क्रीडामयैकराहित्येन तु नानाभावान् अनेकान् जीवान् पृथग्विधान् नानाभिलाषरूपान् सुखिदुःखीत्यादिपशुपक्षिमनुजतृणस्तम्बादीन् सर्वेषु भूतेषु येन पश्यति तज्ज्ञानं राजसं विक्षिप्तमानसात्मकं विद्धि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/21_pRthaktvena_tu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.21॥ राजसं ज्ञानमाह **-- पृथक्त्वेनेति।** पृथक्त्वेन तु यज्ज्ञानमित्यस्यैव विवरणं सर्वेषु भूतेषु देहेषु नानाभावान्वस्तुत एवानेकान्क्षेत्रज्ञान् पृथग्विधान्सुखीदुःखीत्यादिरूपेण विलक्षणान् येन ज्ञानेन वेत्ति तज्ज्ञानं राजसं विद्धि।
-
 </details>
 
 </div>
@@ -598,7 +594,7 @@ several manifold existences in all beings as separate, that knowledge know thou 
 
 But that knowledge which regardeth the several manifold existences in all beings as separate, that knowledge know thou as of passion. (21)
 
-**पृथक्त्वेन** by separateness; **तु** indeed; **यत्** which; **ज्ञानं** wisdom; **नाना** various; **भावान्** natures; **पृथग्विधान्** of various kinds; **वेत्ति** kuows; **सर्वेषु** (in) all; **भूतेषु** in beings; **तत्** that; **ज्ञानं** knowledge; **विद्धि** know; **राजसं** râjasic.
+**पृथक्त्वेन** by separateness; **तु** indeed; **यत्** which; **ज्ञानं** wisdom; **नाना** various; **भावान्** natures; **पृथग्विधान्** of various kinds; **वेत्ति** kuows; **सर्वेषु** (in) all; **भूतेषु** in beings; **तत्** that; **ज्ञानं** knowledge; **विद्धि** know; **राजसं** râjasic.
 </details>
 </details>
 

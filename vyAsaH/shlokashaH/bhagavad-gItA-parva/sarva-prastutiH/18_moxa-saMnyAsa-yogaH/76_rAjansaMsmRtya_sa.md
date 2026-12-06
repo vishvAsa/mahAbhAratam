@@ -197,6 +197,12 @@ King: Dhritarâshtra. Holy: as the mere hearing of it destroys sin.
 
 तत् श्रुत्वा तव किं इत्यत आह। राजन्निति। हे राजन् ! हे धृतराष्ट्र ! अहं संजयः केशवार्जुनयोः केशवश्च अर्जुनश्च केशवार्जुनौ तयोः केशवार्जुनयोः श्रीकृष्णार्जुनयोः इमं प्रस्तुतं संवादं सम्यक् उत्तमप्रकारेण वादः आत्मविचारः यस्मिन् सः संवादः तं संवादं संस्मृत्य स्मृत्वा चेत्यपरं संस्मृत्य स्मृत्वा मुहुर्मुहुः वारं वारं हृष्यामि, रोमांचितो भवामि हर्षं प्राप्नोमि । कथंभूतं संवादम् । अद्भुतं अलौकिकम् । पुनः कथंभूतम् । पुण्यं पवित्रम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.76॥ किंच **-- राजन्निति।** हृष्यामि रोमाञ्चितो भवामि हर्षं प्राप्नोमीति वा। स्पष्टमन्यत्।
+
+</details>
 </details>
 
 </div>
@@ -204,11 +210,6 @@ King: Dhritarâshtra. Holy: as the mere hearing of it destroys sin.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/76_rAjansaMsmRtya_sa.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.76॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 King, remembering; remembering this marvellous and sacred dialogue between Kesava and Arjuna, I rejoice again and again.
@@ -241,6 +242,11 @@ V. Sacred: that which leads to the blessings in the world hereafter. (76.)
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[७८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -257,16 +263,6 @@ V. Sacred: that which leads to the blessings in the world hereafter. (76.)
 
 ॥18.76॥ किञ्च -- राजन्निति। हे राजन् इमं केशवार्जुनयोः संवादं अद्भुतं लौकिकोपपत्तिरहितं पुण्यजनकं संस्मृत्य संस्मृत्य सादरं संस्मृत्य सादरं संस्मृत्य मुहुर्मुहुः वारंवारं हृष्यामि हर्षं प्राप्नोमि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/76_rAjansaMsmRtya_sa.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.76॥ किंच **-- राजन्निति।** हृष्यामि रोमाञ्चितो भवामि हर्षं प्राप्नोमीति वा। स्पष्टमन्यत्।
-
 </details>
 
 </div>

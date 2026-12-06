@@ -34,9 +34,9 @@ title = "05 धृष्टकेतुश्चेकितानः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/05_dhRShTaketushchek.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+[[१९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -69,17 +69,7 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 <details><summary>धनपतिः</summary>
 
-॥1.4 1.5॥ शत्रु-सैन्ये प्रसिद्धाञ्शूरान् दर्शयन्नुपेक्षणीयत्वं वारयति **अत्रेति।** महान्त इष्वासा धनूंषि येषां ते।  
-तेषां युद्धाकुशलतां निरस्याति **युधीति।** युद्धे भीमार्जुन-समा इति।  
-भीमार्जुनाभ्यां तुल्याः।  
-युयुधानः सात्यकिः।  
-महारथ इति संनिहितस्य द्रुपदस्यैव विशेषणम् एकवचन-स्वारस्यात्।  
-एवम् अग्रे ऽपि बोध्यम्।  
-एतेन युयुधानादीनां महारथ इति विशेषणं धृष्टकेत्वादीनां वीर्य-वानिति पुरुजिदादीनां नर-पुंगव इति पक्षान्तरं प्रत्युक्तम्।  
-आवृत्तेश् च प्रयोजन-शून्य-गौरवग्रस्तत्वेनाङ्गीकारायोगात्।  
-यद् अपि अथवा सर्वाणि विशेषणानि समुच्चित्य सर्वत्र योजनीयानीति।  
-तद् अपि न।  
-महारथ इत्य् अस्य वीर्य-वानित्यस्य च पौनरुक्त्यापत्तेः।
+[[४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
@@ -169,6 +159,13 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 धृष्टेति । धृष्टकेतुर्धृष्टः प्रगल्भः शत्रुविनाशनः केतुश्चिह्नं ध्वजादिर्यस्य, धृष्टानां रणे प्रगल्भानां केतुर्विनाशक इति वा धृष्टकेतुः । चेकितानः संग्रामे कुशलः । काशिराजः-काशो ब्रह्मतत्त्वप्रकाशो यस्यां निवसत सुलभः, सा काशी, तस्या राजा काशिराजो वैरिपुरविजयी शैब्यः संग्रामविजयी संग्रामविजयार्हः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.5॥** किंच **धृष्टकेतुरिति।** चेकितानो नाम एको राजा। नरपुङ्गवो नरश्रेष्ठः शैब्यः।
+
+</details>
+
 </details>
 </details>
 
@@ -212,23 +209,13 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.2 1.11॥ दुर्योधनोऽपि वृकोदरादिभी रक्षितं पाण्डवानां बलं भीष्माभिरक्षितं स्वीयं च बलं विलोक्य आत्मजविजये तद्बलस्य पर्याप्ततां आत्मबलस्य तद्बिजयेऽपर्याप्ततां च आचार्ये निवेद्यान्तरेव विष्ण्णोऽभूत्।
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
-॥ 1.5एवं सेनां दर्शयित्वा तस्याः प्रबलत्वसूचनाय तत्स्थितान् शूरान् वर्णयति अत्रेति। अत्र अस्यां सेनायां इषवो अस्यन्ते एभिरितीष्वासाश्चापाः। महान्त इष्वासा येषां ते महेष्वासाः। शूरा महेष्वासा इति पदद्वयेन स्वतः शिक्षातश्च सामर्थ्यं दर्शितम्। युधि संग्रामे भीमार्जुनसमाः शूराः सन्ति। भीमार्जुनावतिबलाविति तत्समत्वेन वर्णिताः। युधीति पदेनान्यत्र न तत्समा दानादिष्वित्यर्थः। तानेव गणयतियुयुधान इत्यादिभिः। युयुधानः सात्यकिः। विराटद्रुपदौ राजानौ धृष्टकेतुप्रभृतयो राजानोऽसंबद्धा अस्मच्छत्रवश्च। वीर्यवानिति प्रत्येकं सर्वेषां विशेषणम्।
+[[४-तमस्य व्याख्या दृश्या।]]
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/05_dhRShTaketushchek.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.5॥** किंच **धृष्टकेतुरिति।** चेकितानो नाम एको राजा। नरपुङ्गवो नरश्रेष्ठः शैब्यः।
-
 </details>
 
 </div>
@@ -239,12 +226,7 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-अत्र चम्वाम् । महान्तः शत्रुभिश् छेत्तुम् अशक्या इष्वासा धनूंषि येषां ते । युयुधानः सात्यकिः । सौभद्रो ऽभिमन्युः । द्रौपदेया युधिष्ठिरादिभ्यः पञ्चभ्यो जाताः प्रतिविन्ध्यादयः । महारथादीनां लक्षणम् -
-
-एको दश सहस्राणि योधयेद् यस् तु धन्विनाम् ।  
-शस्त्र-शास्त्र-प्रवीणश् च महार्थ इति स्मृतः ॥  
-अमितान् योधयेद् यस् तु सम्प्रोक्तो ऽतिरथस् तु सः ।  
-चैकेन यो युध्येत् तन्-न्यूनो ऽर्ध-रथः स्मृतः ॥ इति ॥४-६॥
+[[४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>
@@ -330,7 +312,7 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.5 धृष्टकेतुः Dhrishtaketu; चेकितानः Chekitana; काशिराजः king of Kasi; च and; वीर्यवान् valiant; पुरुजित् Purujit; कुन्तिभोजः Kuntibhoja; च and; शैब्यः son of Sibi; च and; नरपुङ्गवः the best of men.No Commentary.
+1.5 धृष्टकेतुः Dhrishtaketu; चेकितानः Chekitana; काशिराजः king of Kasi; च and; वीर्यवान् valiant; पुरुजित् Purujit; कुन्तिभोजः Kuntibhoja; च and; शैब्यः son of Sibi; च and; नरपुङ्गवः the best of men.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -347,9 +329,9 @@ Drishtaketu, Chekitâna and the valiant Kingof Kâshi Purujit and Kuntibhoja, an
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Dhṛiṣhṭaketu, Chekitâna, and the valiant Râjâ of Kâshî; Purujit and Kuntibhoja, and Shaibya, bull among men ; (5).
+Dhṛiṣhṭaketu, Chekitâna, and the valiant Râjâ of Kâshî; Purujit and Kuntibhoja, and Shaibya, bull among men ; (5).
 
-**धृष्टकेतुः** Dhṛiṣhṭaketu; **चेकितानः** Chekitana; **काशिराजः = काश्याः राजा** of Kâshî, the King; **च** and; **वीर्यवान्** valiant; **पुरुजित्** Purujit; **कुंतिभोजः** Kuntibhoja; **च** and; **शैब्यः** Shaibya; **च** and; **नरपुंगवः = नरेषु पुंगवः** among men, bull.
+**धृष्टकेतुः** Dhṛiṣhṭaketu; **चेकितानः** Chekitana; **काशिराजः = काश्याः राजा** of Kâshî, the King; **च** and; **वीर्यवान्** valiant; **पुरुजित्** Purujit; **कुंतिभोजः** Kuntibhoja; **च** and; **शैब्यः** Shaibya; **च** and; **नरपुंगवः = नरेषु पुंगवः** among men, bull.
 </details>
 </details>
 
@@ -360,12 +342,12 @@ Dhṛiṣhṭaketu, Chekitâna, and the valiant Râjâ of Kâshî; Purujit and 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-॥1.4 -- 1.6॥ यहाँ (पाण्डवों की सेना में) बड़े-बड़े शूरवीर हैं, जिनके बहुत बड़े-बड़े धनुष हैं तथा जो युद्ध में भीम और अर्जुनके समान हैं। उनमें युयुधान (सात्यकि), राजा विराट और महारथी द्रुपद भी हैं। धृष्टकेतु और चेकितान तथा पराक्रमी काशिराज भी हैं। पुरुजित् और कुन्तिभोज--ये दोनों भाई तथा मनुष्योंमें श्रेष्ठ शैब्य भी हैं। पराक्रमी युधामन्यु और पराक्रमी उत्तमौजा भी हैं। सुभद्रापुत्र अभिमन्यु और द्रौपदी के पाँचों पुत्र भी हैं। ये सब-के-सब महारथी हैं।
+[[४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-॥1.4 --1.6॥***व्याख्या--*'अत्र शूरा महेष्वासा भीमार्जुनसमा युधि'--**जिनसे बाण चलाये जाते हैं, फेंके जाते हैं, उनका नाम 'इष्वास' अर्थात् धनुष है। ऐसे बड़े-बड़े इष्वास (धनुष) जिनसे पास हैं, वे सभी 'महेष्वास' हैं। तात्पर्य है कि बड़े धनुषोंपर बाण चढ़ाने एवं प्रत्यञ्चा खींचनेमें बहुत बल लगता है। जोरसे खींचकर छोड़ा गया बाण विशेष मार करता है। ऐसे बड़े-बड़े धनुष पासमें होनेके कारण ये सभी बहुत बलवान् और शूरवीर हैं। ये मामूली योद्धा नहीं हैं। युद्धमें ये भीम और अर्जुनके समान हैं अर्थात् बलमें ये भीमके समान और अस्त्र-शस्त्रकी कलामें ये अर्जुनके समान हैं।
+[[४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

@@ -611,6 +611,12 @@ That unconquerable enemy, say Devadatta by name, has been slain by me, and other
 
 असाविति । किंच यथा मया असौ शत्रुः वैरी हतः घातितः तथा अहं अपरान् अन्यान् अवशिष्टान् सर्वान् हनिष्ये नाशायिष्यामि । ननु-तव किं सामर्थ्यं इत्याशंक्य तत्र करतलेन बाहुस्फोटनं कृत्वा आह । अहं शत्रुहनने ईश्वरः समर्थः अस्मि। किंच अहं अहमेव भोगी भोगो ऽस्यास्तीति भोगी भोगवान् अस्मि । चेत्यपरं अहं सिद्धः कृतार्थः अस्मि । अहमेव बलवान् बलं विद्यते यस्य सः बलवान् शरीरद्रव्यबलेन संपन्नः अस्मि । अहमेव सर्वस्मादपि सुखी सुखमस्यास्तीति सुखी सुखवान् अस्मि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.14॥ किंच **--** **असाविति।** सिद्धः कृतकृत्यः। स्पष्टमन्यत्।
+
+</details>
 </details>
 
 </div>
@@ -618,11 +624,6 @@ That unconquerable enemy, say Devadatta by name, has been slain by me, and other
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/14_asau_mayA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.14॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 "I have slain that foe and I shall slay others also; the Lord am I; I am the (blessed) enjoyer; I am accomplished of all purpose, full of strength (powerful) and happy;
@@ -661,7 +662,7 @@ That unconquerable enemy, say Devadatta by name, has been slain by me, and other
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.14 See Coment under 16.16
+[[१६-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -679,16 +680,6 @@ That unconquerable enemy, say Devadatta by name, has been slain by me, and other
 
 ॥16.14॥ असौ अयं मम शत्रुर्मया हतः; अपरानपि तादृशान् हनिष्ये; भगवदिच्छया विपरीतं न जानन्ति। ईश्वरोऽहं सर्वकरणसमर्थः; अहं भोगी भोगसाधनवान् कर्त्ता च; सिद्धोऽहं कृतकृत्यः; बलवान् परोपकारमर्दनसमर्थः; सुखी सिद्धेष्टसाधनः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/14_asau_mayA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.14॥ किंच **--** **असाविति।** सिद्धः कृतकृत्यः। स्पष्टमन्यत्।
-
 </details>
 
 </div>

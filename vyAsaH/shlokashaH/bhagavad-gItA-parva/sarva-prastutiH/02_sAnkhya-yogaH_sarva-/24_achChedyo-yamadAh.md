@@ -36,12 +36,7 @@ title = "24 अच्छेद्योऽयमदाह्योऽयमक�
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-[[२३-तमे दृश्यताम्। ]]
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-2.23 - 2.24 Weapons, fire, water and air are incapable of cleaving, burning, wetting and drying the self; for, the nature of the self is to pervade all elements; It is present everywhere; for, It is subtler than all the elements; It is not capable of being pervaded by them; and cleaving, burning, wetting and drying are actions which can take place only by pervading a substance. Therefore the self is eternal. It is stable, immovable and primeval. The meaning is that It is unchanging, unshakable and ancient.
+[[२३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -441,6 +436,12 @@ No charge of tautology can be brought against the verses (ii. 21-24) on the grou
 
 अयोग्यः अशोष्यः अस्ति । नित्यः । छेदादियोग्यो न भवति । अतः हेतोः नित्यः अविनाशी सर्वगतः सर्वेषु गतः स्थाणुः स्थिरस्वभावः अचलः रूपांतरापत्तिशून्यः सनातनः अनादिः ।  
 हे भारत हे अर्जुन! अव्यक्तमेव प्रधानमेव आदि उत्पत्तिस्थानं येषां तानि अव्यक्तादीनि भूतानि शरीराणि संति । तथा व्यक्तमध्यानि व्यक्तं स्पष्टं मध्यं जन्ममरणस्थितिलक्षणं येषां तानि शरीराणि संति । किं च अव्यक्तनिधनान्येव अव्यक्ते प्रधाने निधनं लयः येषां तानि अव्यक्तनिधनानि भूतानि शरीराणि संति । तत्र भूतेषु का परिदेवना कः शोकनिमित्तो विलापः अस्ति ? अपि तु नास्त्येव ।
+</details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.24॥ तत्र हेतूनाह **अच्छेद्य इति** सार्धेन। निरवयवत्वादच्छेद्योऽयमक्लेद्यश्च। अमूर्तत्वात् अदाह्यो द्रवत्वाभावादशोष्य इति भावः। अतश्च छेदादियोग्यो न भवति। यतो नित्यः अविनाशी सर्वत्रगतः स्थाणुः स्थिरस्वभावः रूपान्तरापत्तिशून्यः अचलः पूर्वरूपापरित्यागी सनातनोऽनादिः।
+
 </details>
 </details>
 
@@ -979,6 +980,11 @@ A. If the Supreme Being is the support of the atomic soul, why is He not then se
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अच्छेद्योऽयमदाह्योयमक्लेद्योऽशोष्य एवच ।  
@@ -1005,16 +1011,6 @@ A. If the Supreme Being is the support of the atomic soul, why is He not then se
 
 ॥2.24॥ एते च्छेदनादिधर्मयुक्ता अपि मदिच्छां विना तन्न कुर्वन्ति मदिच्छयैव च त्याज्यदेहादिषु तथा कुर्वन्त्यतस्त्त्वमप्येतेष्वच्छेद्यादिधर्मान् ज्ञात्वा प्रवृत्तो भवेत्युक्त्वाऽच्छेद्यत्वादिधर्मानाह अच्छेद्य इति। अच्छेद्यादिधर्मवानयमित्यर्थः। अच्छेद्यादिधर्मवत्त्वे कारणमाह नित्यः अविनाशी सर्वगतः व्यापकः स्थाणुः स्थिरस्वभावः अचलः सर्वदैकरूपः सनातनः अनादिः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/24_achChedyo-yamadAh.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.24॥ तत्र हेतूनाह **अच्छेद्य इति** सार्धेन। निरवयवत्वादच्छेद्योऽयमक्लेद्यश्च। अमूर्तत्वात् अदाह्यो द्रवत्वाभावादशोष्य इति भावः। अतश्च छेदादियोग्यो न भवति। यतो नित्यः अविनाशी सर्वत्रगतः स्थाणुः स्थिरस्वभावः रूपान्तरापत्तिशून्यः अचलः पूर्वरूपापरित्यागी सनातनोऽनादिः।  
-
 </details>
 
 </div>

@@ -488,6 +488,12 @@ Gods: such as the Rudras and the Âdityas. Vâsava: i.e., Indra. Of the eleven s
 
 अपि च अहम् -वेदानाम् ऋग्यजुःसामाऽऽथर्वणानां मन्त्रब्राह्मणसमुदायानां मध्ये अहं सामवेदोऽस्मि । तत्र ऽअग्निमीले पुरोहितम्ऽ इत्यादि ऋग्वेदः । ऽइषेत्वोर्जेत्वाऽ इत्यादिर्यजुर्वेदः । ऽअग्न आयाहि वीतयेऽ इत्यादिः सामवेदः । ऽशं नो देवीरभीष्टयेऽ इत्यादिश्थर्ववेदः । तत्र भगवान् सामवेदत्वेन ध्यातव्यः । ऽगानेन रमणीयत्वात्सामवेदस्यऽ इति नीलकण्ठः । ऽगानमाधुर्येण अतिरमणीयः सामवेदो भगवान् इति मधुसूदनसरस्वती । देवानां रुद्रादित्यादीनां मध्ये वासव इन्द्रोऽस्मि । इन्द्रियाणां एकादशानां मनश्चक्षुःश्रोत्रनासिकात्वग्रसनापायूपस्थहस्तपादवानां मध्ये अहं मनः संकल्पविकल्पात्मकम् अन्तःकरणम् अस्मि । (तथा) भूतानां प्राणिनां संबन्धिनी, चेतना कार्यकारणसंघाते जीवा-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.22॥**वेदानामिति।** वासव इन्द्रः। भूतानां संबन्धिनी चेतना ज्ञानशक्तिरहमस्मि।
+
+</details>
 </details>
 
 </div>
@@ -495,11 +501,6 @@ Gods: such as the Rudras and the Âdityas. Vâsava: i.e., Indra. Of the eleven s
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.22॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the senses I am the Mind (Manas); of living beings I am the Consciousness.;
@@ -534,6 +535,11 @@ Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the se
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -576,16 +582,6 @@ Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the se
 
 ॥10.22॥ वेदानां चतुर्णामपि मध्ये सामवेदोऽस्मि। गानात्मकमाधुर्यरसवत्त्वेनाऽधिक्यं तत्रेति भावः। देवानां मध्ये वासव इन्द्रोऽस्मि; शतमखत्वेन सर्वक्रियांशभोक्तृत्वेन राज्यभोक्तृत्वेन च। इन्द्रियाणां आधिदैविकेन्द्रियरूपोऽस्मि। च पुनः सर्वप्रेरकत्वान्मनोऽस्मि। भूतानां चेतनानां चेतना ज्ञानशक्तिरस्मि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/22_vedAnAM_sAmavedo-.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.22॥**वेदानामिति।** वासव इन्द्रः। भूतानां संबन्धिनी चेतना ज्ञानशक्तिरहमस्मि।
-
 </details>
 
 </div>

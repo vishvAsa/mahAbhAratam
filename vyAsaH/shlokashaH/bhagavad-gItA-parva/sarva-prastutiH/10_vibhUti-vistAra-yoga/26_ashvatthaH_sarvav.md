@@ -361,7 +361,7 @@ Gandharvanam, among the gandharvas, I am the gandharva called Citraratha. Siddha
 
 <details><summary>नीलकण्ठः</summary>
 
-॥10.25 -- 10.26॥ एकमक्षरमोंकाराख्यम्। जपयज्ञो हिंसाशून्यत्वात्। स्थावराणां स्थितिमताम्।
+[[२५-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>धनपतिः</summary>
@@ -420,6 +420,12 @@ Divine Rishis: Who are Devas and are at the same time Rishis or seers of mantras
 <details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
 
 किं च अश्वत्थ इति सर्ववृक्षाणां सर्वे च ते वृक्षाश्च सर्ववृक्षाः तेषां मध्ये सर्ववनस्पतीनां मध्ये अश्वत्थः शमीगर्भः अहं अस्मि । देवर्षीणां मध्ये देवाश्च ते ऋषयश्च देवर्षयः तेषां देवर्षीणां मध्ये नारदः ब्रह्मपुत्रः, सर्वात्मदृक् अहं अस्मि । गंधर्वाणां मध्ये देवगायकानां मध्ये चित्ररथः चित्ररथगंधर्वः अहं अस्मि । सिद्धानां मध्ये उत्पन्नज्ञानवतां मध्ये कपिलः कर्दमात् देवहूत्यां आविर्भूतः मुनिः मननशीलः मुनिः अहं अस्मि ।
+</details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.26॥**अश्वत्थ इति।** देवा एव सन्तो मन्त्रदर्शनेन य ऋषित्वं प्राप्तास्तेषां मध्ये नारदोऽस्मि। सिद्धानामुत्पत्तित एवाधिगतपरमार्थतत्त्वानां मध्ये कपिलाख्यो मुनिरस्मि।
+
 </details>
 </details>
 
@@ -493,6 +499,11 @@ Divine Rishis: Who are Devas and are at the same time Rishis or seers of mantras
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः ।  
@@ -518,23 +529,13 @@ Divine Rishis: Who are Devas and are at the same time Rishis or seers of mantras
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.26॥**अश्वत्थ इति।** देवा एव सन्तो मन्त्रदर्शनेन य ऋषित्वं प्राप्तास्तेषां मध्ये नारदोऽस्मि। सिद्धानामुत्पत्तित एवाधिगतपरमार्थतत्त्वानां मध्ये कपिलाख्यो मुनिरस्मि।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/10_vibhUti-vistAra-yoga/26_ashvatthaH_sarvav.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-पूज्यत्वेन सर्व-वृक्षाणां मध्ये श्रेष्ठो ऽश्वत्थो ऽहं देवर्षीणां मध्ये परम-भक्तत्वेनोत्कृष्टो नारदो ऽहम् । गन्धर्वाणां मध्ये ऽतिगायकत्वेनोत्कृष्टत्वाच् चित्ररथो ऽहम् । सिद्धानां स्वाभाविकाणिमादिमतां कपिलः कार्दमिर् मुनिर् अहम् ॥२६॥
+[[२५-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>

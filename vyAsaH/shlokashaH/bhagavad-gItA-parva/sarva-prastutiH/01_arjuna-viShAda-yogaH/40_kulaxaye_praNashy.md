@@ -28,14 +28,14 @@ title = "40 कुलक्षये प्रणश्यन्ति"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/40_kulaxaye_praNashy.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.40॥ **अधर्मो ऽभिभवति** इति मानस-दोषोक्तिः।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -144,6 +144,13 @@ On the extinction of a family, the immemorial dharmas of that family disappear. 
 
 उक्तदोषमुपसंहरति दोषैरिति द्वाभ्याम् — एतैर्धर्मनाशाधर्माभिभवादिलक्षणैर्वर्णसङ्करकारकैरदोषैः कुलघ्नानां जातिधर्माः क्षत्रियत्वप्रयुक्ता धर्मास्तथा शाश्वताः कुलधर्माः पारम्पर्यागता वंशधर्माश्चोत्साद्यन्ते लुप्यन्ते, तेषामाचरणं न भवति । चकारादाश्रमधर्मादयो गृह्यन्ते ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.40॥** तम् एव दोषं दर्शयति कुल-क्षय इत्य् आदि । सनातनाः परस्पराप्राप्ताः । उत अपि अवशिष्टं कृत्स्नम् अपि कुलम् अधर्मो ऽभिभवति व्याप्नोतीत्य् अर्थः ॥३९॥
+
+</details>
+
 </details>
 </details>
 
@@ -180,7 +187,7 @@ In the destruction of the race, the virtues of the race handed down from time im
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+[[४४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -201,16 +208,6 @@ In the destruction of the race, the virtues of the race handed down from time im
   
 तस्माच्छौर्यक्षात्रधर्मानाशकत्वेन युद्धकरणमेवोचितमित्यत आह धर्मे नष्ट इति। उत कृत्स्नमवशिष्टमपि कुलं धर्मे नष्टे सति अधर्मोऽभिभवति व्याप्नोतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/40_kulaxaye_praNashy.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.40॥** तम् एव दोषं दर्शयति कुल-क्षय इत्य् आदि । सनातनाः परस्पराप्राप्ताः । उत अपि अवशिष्टं कृत्स्नम् अपि कुलम् अधर्मो ऽभिभवति व्याप्नोतीत्य् अर्थः ॥३९॥
-
 </details>
 
 </div>

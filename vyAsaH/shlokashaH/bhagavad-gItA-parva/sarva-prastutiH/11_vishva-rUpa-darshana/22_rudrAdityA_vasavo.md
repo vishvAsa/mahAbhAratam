@@ -315,6 +315,12 @@ Moreover,
 
 रुद्रादित्या इति । विश्वे हि विश्वेदेवाः । ऊष्मपाः पितरः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.22॥ किंच **-- रुद्रेति।** रुद्राश्चादित्याश्च वसवश्च ये च साध्यानाम देवाः; विश्वेदेवा अश्विनौ देवौ; मरुतो मरुद्गणाः; ऊष्माणं पिबन्तीत्यूष्मपाः पितरः;ऊष्मभागा हि पितरः इत्यादिश्रुतेः। स्मृतिश्चयावदुष्णं भवेदन्नं यावदश्नन्ति वाग्यताः। पितरस्तावदश्नन्ति यावन्नोक्ता हविर्गुणाः॥ इति। गन्धर्वाश्च यक्षाश्चासुराश्च विरोचनादयः; सिद्धानां सङ्घाश्च ते सर्व एव विस्मिताः सन्तः त्वां वीक्षन्त इत्यन्वयः।
+
+</details>
 </details>
 
 </div>
@@ -322,11 +328,6 @@ Moreover,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/22_rudrAdityA_vasavo.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.22॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The Rudras, Adityas, Vasus, and those who are called Sadhyas, Visvedevas, the two Aswins and the Maruts and the Pitris; the thronging Gandharvas Yakshas, Asuras, Siddhas, behold Thee all immersed in wonder and in wonder only.
@@ -365,16 +366,6 @@ The Rudras, Adityas, Vasus, and those who are called Sadhyas, Visvedevas, the tw
 ज्ञानविशेषसंभवे सति त्वां वीक्षन्ते पश्यन्ति घोरत्वादपूर्वस्य  
 रूपस्य विस्मयाविष्टाः इति ॥ २२ ॥
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/22_rudrAdityA_vasavo.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.22॥ किंच **-- रुद्रेति।** रुद्राश्चादित्याश्च वसवश्च ये च साध्यानाम देवाः; विश्वेदेवा अश्विनौ देवौ; मरुतो मरुद्गणाः; ऊष्माणं पिबन्तीत्यूष्मपाः पितरः;ऊष्मभागा हि पितरः इत्यादिश्रुतेः। स्मृतिश्चयावदुष्णं भवेदन्नं यावदश्नन्ति वाग्यताः। पितरस्तावदश्नन्ति यावन्नोक्ता हविर्गुणाः॥ इति। गन्धर्वाश्च यक्षाश्चासुराश्च विरोचनादयः; सिद्धानां सङ्घाश्च ते सर्व एव विस्मिताः सन्तः त्वां वीक्षन्त इत्यन्वयः।
-
 </details>
 
 </div>

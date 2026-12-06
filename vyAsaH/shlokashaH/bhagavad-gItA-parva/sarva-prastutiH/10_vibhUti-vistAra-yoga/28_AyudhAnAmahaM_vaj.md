@@ -278,6 +278,12 @@ The thunderbolt: the Vajra made of Dadhîchi's bone. Kâmadhuk: that cow of Vasi
 
 आयुधानामिति । प्रजनः प्रजनयिता ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.28॥ **आयुधानामिति।** आयुधानां मध्ये वज्रम्। कामान्दोग्धीति कामधुक्। प्रजनः प्रजोत्पत्तिहेतुः कंदर्पः कामोऽस्मि। न केवलं संभोगप्रधानः कामो मद्विभूतिः अशास्त्रीयत्वात्। सर्पाणां सविषाणां राजा वासुकिरस्मि।
+
+</details>
 </details>
 
 </div>
@@ -285,11 +291,6 @@ The thunderbolt: the Vajra made of Dadhîchi's bone. Kâmadhuk: that cow of Vasi
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.28॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yields anything desired); and I am Kandarpa the great progenitor; of serpents I am Vasuki;
@@ -321,6 +322,11 @@ Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yie
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 आयुधानामहं वज्रं धेनूनामस्मि कामधुक् ।  
@@ -342,16 +348,6 @@ Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yie
 
 ॥10.28॥ आयुधानां शस्त्राणां मध्ये वज्रं अस्मि। धेनूनां दोग्ध्रीणां कामधुक् कामधेनुरस्मि। प्रजनः प्रजोत्पादकः कन्दर्पश्च कामोऽस्मि। चकारेण केवलसम्भोगहेतुर्निवारितः। सर्पाणां विषधराणां गतिमतां वा वासुकिरस्मि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/28_AyudhAnAmahaM_vaj.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.28॥ **आयुधानामिति।** आयुधानां मध्ये वज्रम्। कामान्दोग्धीति कामधुक्। प्रजनः प्रजोत्पत्तिहेतुः कंदर्पः कामोऽस्मि। न केवलं संभोगप्रधानः कामो मद्विभूतिः अशास्त्रीयत्वात्। सर्पाणां सविषाणां राजा वासुकिरस्मि।
-
 </details>
 
 </div>

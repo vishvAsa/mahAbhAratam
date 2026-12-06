@@ -396,6 +396,12 @@ The embodied one: the Self. The Highest: the Mahat and the like principles (Tatt
 
 इदानीं मरणावसरे यस्मिन् गुणे विवृद्धे सति यत्फलं भविष्यति तत् आह द्वाभ्याम् । यदेति । यदा यस्मिन् मरणावसरे सत्त्वगुणे प्रवृद्धे सति वृद्धिंगते सति देहभृत् देहं बिभर्तीति देहभृत् जीवः प्रलयं प्रकर्षेण लयः मृत्युः प्रलयः तं मरणं याति प्राप्नोति तदा तस्मिन् मरणावसरे देहभृत् जीवः उत्तमविदां उत्तमं अश्वमेधादिना प्राप्य कार्यं ब्रह्म विदंति जानंति ते उत्तमविदः तेषां उत्तमविदां अथवा उत्तमान् हिरण्यगर्भादीन् विदंति उपासते तेषां लोकान् भोग्यत्वेन लोक्यंत इति लोकाः तान प्रतिपद्यते प्राप्नोति । कथंभूतान् लोकान् । अमलान् न विद्यंते मलाः येषु ते अमलाः तान् अमलान् रजस्तमप्रतिबंधराहित्येन सत्त्वाधिक्यात् प्रकाशमयान् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥14.14॥ मरणसमय एव वृद्धानां सत्त्वाद्रीनां फलविशेषमाह **-- यदेति द्वाभ्याम्**। सत्त्वे प्रवृद्धे सति यदा जीवो मृत्युं प्राप्नोति तदा उत्तमान् हिरण्यगर्भादीन्विदन्ति उपासत इत्युत्तमविदस्तेषां ये अमलाः प्रकाशमया लोकाः सुखोपभोगस्थानविशेषास्तान्प्रतिपद्यते प्राप्नोति।
+
+</details>
 </details>
 
 </div>
@@ -403,11 +409,6 @@ The embodied one: the Self. The Highest: the Mahat and the like principles (Tatt
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.14॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 If Satva especially prevails when the embodied one goes to dissolution, then he attains to the pure worlds of those that know the Highest.
@@ -446,6 +447,11 @@ V. Attains to the pure worlds: attains to the pure bodies, i.e., is born in the 
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. ३१०) इति जानीयात् । तथा रजसि प्रवृद्धे  
@@ -481,16 +487,6 @@ V. Attains to the pure worlds: attains to the pure bodies, i.e., is born in the 
 
 ॥14.14॥ एवं विवृद्धौ सत्यां मरणान्तं तेन यान्त्यतस्तत्सम्बन्धिदेहाप्तिर्भवतीत्याह -- यदेतिपद्येन। सत्त्वे प्रवृद्धे -- तुशब्दोऽन्यव्यवच्छेदकः -- यदा देहभृज्जीवः प्रलयं याति मृत्युमवाप्नोति तदोत्तमविदान् उत्तमैर्ज्ञानिभिर्ये ज्ञातुं योग्यास्तान् लोकान् अमलान् वैष्णवब्राह्मणादीन् प्रतिपद्यते प्राप्नोतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/14_guNa-traya-vibhAga-y/14_yadA_sattve.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥14.14॥ मरणसमय एव वृद्धानां सत्त्वाद्रीनां फलविशेषमाह **-- यदेति द्वाभ्याम्**। सत्त्वे प्रवृद्धे सति यदा जीवो मृत्युं प्राप्नोति तदा उत्तमान् हिरण्यगर्भादीन्विदन्ति उपासत इत्युत्तमविदस्तेषां ये अमलाः प्रकाशमया लोकाः सुखोपभोगस्थानविशेषास्तान्प्रतिपद्यते प्राप्नोति।
-
 </details>
 
 </div>

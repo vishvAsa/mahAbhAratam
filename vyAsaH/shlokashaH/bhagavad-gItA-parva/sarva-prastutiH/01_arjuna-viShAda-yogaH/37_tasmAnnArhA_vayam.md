@@ -34,9 +34,9 @@ title = "37 तस्मान्नार्हा वयम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/37_tasmAnnArhA_vayam.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -171,6 +171,13 @@ We had then better not slay our own kinsmen, the sons of Dhritarâshtra; for, ho
 
 ननु चैतेषामपि बन्धुवधदोषे समाने सति यथैवैते बन्धुत्वानङ्गीकारेण युद्धे प्रवर्तन्ते तथैव भवानपि प्रवर्ततां, किमनेन विषादेन ? इत्याक्षिप्तमविवेकिविवेकितभेदेन परिहरतियद्यपीति । हे कृष्ण ! यद्यप्येते धार्तराष्ट्रा लोभोपहतचेतसः, लोभः परद्रव्याद्यभिलाषः, लुनाति नाशयति लोकद्वयं प्राणिनामिति लोभः, तेनोपहतचेतसः तिरस्कृतकर्त्तव्याकर्त्तव्यविवेकविज्ञानाः सन्तः कुलक्षयकृतं गोत्रवधनिमित्तदोषं मित्रद्रोहे च पातकं न पश्यन्ति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.37॥** ननु तवैतेषामपि बन्धुवधदोषे समाने सति यथैवैते बन्धुवधदोषमङ्गीकृत्य युद्धे प्रवर्तन्ते तथैव भवानपि प्रवर्ततां किमनेन विषादेनेत्यत आह **यद्यपीति** द्वाभ्याम्। राज्यलोभेनोपहतं भ्रष्टविवेकं चेतो येषां त एते दुर्योधनादयो यद्यपि दोषं न पश्यन्ति तथाप्यस्माभिर्दोषं प्रपश्यद्भिरस्मात्पापान्निवर्तितुं कथं न ज्ञेयम्। निवृत्तावेव बुद्धिः कर्तव्येत्यर्थः।
+
+</details>
+
 </details>
 </details>
 
@@ -202,7 +209,7 @@ We had then better not slay our own kinsmen, the sons of Dhritarâshtra; for, ho
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+[[४४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -225,24 +232,13 @@ We had then better not slay our own kinsmen, the sons of Dhritarâshtra; for, ho
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/37_tasmAnnArhA_vayam.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.37॥** ननु तवैतेषामपि बन्धुवधदोषे समाने सति यथैवैते बन्धुवधदोषमङ्गीकृत्य युद्धे प्रवर्तन्ते तथैव भवानपि प्रवर्ततां किमनेन विषादेनेत्यत आह **यद्यपीति** द्वाभ्याम्। राज्यलोभेनोपहतं भ्रष्टविवेकं चेतो येषां त एते दुर्योधनादयो यद्यपि दोषं न पश्यन्ति तथाप्यस्माभिर्दोषं प्रपश्यद्भिरस्मात्पापान्निवर्तितुं कथं न ज्ञेयम्। निवृत्तावेव बुद्धिः कर्तव्येत्यर्थः।  
-  
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/37_tasmAnnArhA_vayam.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-ननु अग्निदो गरदश् चैव शस्त्र-पाणिर् धनापहः । क्षेत्र-दारापहारी च षड् एते ह्य् आततायिनः ॥ इति । आततायिनम् आयान्तं हन्याद् एवाविचारयन् । नाततायि-वधे दोषो हन्तुर् भवति कश्चन ॥ इत्य् आदि-वचनाद् एषां वध उचित एवेति । तत्राह पापम् इति । एतान् हत्वा स्थितान् अस्मान् । आततायिनम् आयान्तम् इत्य् आदिकम् अर्थ-शास्त्रं धर्म-शास्त्रात् दुर्बलम् । यद् उक्तं याज्ञवल्क्येन अर्थ-शास्त्रात् तु बलवद् धर्म-शास्त्रम् इति स्मृतम् ॥ इति । तस्माद् आचार्यादीनां वधे पापं स्याद् एव । न चैहिकं सुखम् अपि स्याद् इत्य् आह स्वजनम् इति ॥३६॥
+[[३६-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
@@ -333,7 +329,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.37 तस्मात् therefore; न (are) not; अर्हाः justified; वयम् we; हन्तुम् to kill; धार्तराष्ट्रान् the sons of Dhritarashtra; स्वबान्धवान् our relatives; स्वजनम् kinsmen; हि indeed; कथम् how; हत्वा having killed; सुखिनः happy; स्याम may (we) be; माधव O Madhava.No Commentary.
+1.37 तस्मात् therefore; न (are) not; अर्हाः justified; वयम् we; हन्तुम् to kill; धार्तराष्ट्रान् the sons of Dhritarashtra; स्वबान्धवान् our relatives; स्वजनम् kinsmen; हि indeed; कथम् how; हत्वा having killed; सुखिनः happy; स्याम may (we) be; माधव O Madhava.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -369,9 +365,9 @@ Therefore we should not kill the sons of Dhritarâshtra, our relatives; for how,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Therefore we should not kill the sons of Dhṛîtarâṣhṭra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava? (37)
+Therefore we should not kill the sons of Dhṛîtarâṣhṭra, our relatives; for how, killing our kinsmen, may we be happy, O Mâdhava? (37)
 
-**तम्मात्** therefore; **न** ( are) not; **अर्हाः** deserving, (ought); **वयम्** we; **हंतुं** to kill; **धार्तराष्ट्रान्** the sons of **Dhritarâṣhṭra;स्ववांधवान्** own relatives; **स्वजनं** kinsfolk; **हि** indeed; **कथं** how; **हत्वा** havingkilled; **सुखिनः**happy;**स्याम** may (we) be; **माधव** O Mâdhava. indeed.
+**तम्मात्** therefore; **न** ( are) not; **अर्हाः** deserving, (ought); **वयम्** we; **हंतुं** to kill; **धार्तराष्ट्रान्** the sons of **Dhritarâṣhṭra;स्ववांधवान्** own relatives; **स्वजनं** kinsfolk; **हि** indeed; **कथं** how; **हत्वा** havingkilled; **सुखिनः**happy;**स्याम** may (we) be; **माधव** O Mâdhava. indeed.
 </details>
 </details>
 

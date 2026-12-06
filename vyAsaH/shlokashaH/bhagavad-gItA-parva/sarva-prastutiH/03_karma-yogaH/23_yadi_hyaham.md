@@ -355,6 +355,12 @@ And what harm is there in that?—The Lord says:
 
 यदीति । हे पार्थ ! यदि पुनः अहं अतंद्रितः सन् तंद्रा निद्रा संजाता यस्य सः तंद्रितः तंद्रितः न भवतीति अतंद्रितः अनलसः सन् कर्मणि वेदोक्ते कर्मणि जातु कदाचिदपि न वर्त्तेयं नानुतिष्ठेयम् । मनुष्याः कर्माधिकारिणः मम श्रेष्ठस्य वर्त्म मार्गं सर्वशः सर्वप्रकारैः अनुवर्त्तन्ते अनुवर्त्तेरन् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥3.23॥ अकरणे लोकस्य नाशं दर्शयति **यदीति।** जातु कदाचिदतन्द्रितोऽनलसः सन्यदि कर्मणि न वर्तेयं कर्म नानुतिष्ठेयं तर्हि ममैव वर्त्म मार्गं मनुष्या अनुवर्तन्ते। अनुवर्तेरन्नित्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -505,6 +511,11 @@ A. What harm is there? The Lord replies.
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः ।  
@@ -533,16 +544,6 @@ A. What harm is there? The Lord replies.
 
 ॥3.23॥ ननु त्वदकरणे किं स्यात् इत्यत आह यदीति। अहं जातु कदाचिदपि कर्मणि अतन्द्रितो निरालस्यः सन् न वर्तेय न प्रवृत्तो भवामि तदा मनुष्याः सर्वशः मम वर्त्म भक्तिमार्गमनुवर्त्तन्त इत्यर्थः। अतस्तेषां ततो निवृत्त्यर्थं कर्ममार्गप्रवृत्त्यर्थं कर्म करोमीति भावः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/03_karma-yogaH/23_yadi_hyaham.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥3.23॥ अकरणे लोकस्य नाशं दर्शयति **यदीति।** जातु कदाचिदतन्द्रितोऽनलसः सन्यदि कर्मणि न वर्तेयं कर्म नानुतिष्ठेयं तर्हि ममैव वर्त्म मार्गं मनुष्या अनुवर्तन्ते। अनुवर्तेरन्नित्यर्थः।
-
 </details>
 
 </div>
@@ -790,9 +791,9 @@ For if I mingled not ever in action unwearied, men all around would follow My pa
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-For if I mingled not ever in action, unwearied, men all around would follow My path, O son of Pṛithâ. (23)
+For if I mingled not ever in action, unwearied, men all around would follow My path, O son of Pṛithâ. (23)
 
-**यदि** if; **हि** indeed; **अहं** I; न not; **वर्तेयं** should exist; **जातु** (always); **कर्मणि** in action; **अतंद्रितः** unwearied; **मम** my; **वर्त्म** path; **अनुवर्तंते** follow; **मनुष्याः** men; **पार्थ** O Pârtha; **सर्वशः** everywhere.
+**यदि** if; **हि** indeed; **अहं** I; न not; **वर्तेयं** should exist; **जातु** (always); **कर्मणि** in action; **अतंद्रितः** unwearied; **मम** my; **वर्त्म** path; **अनुवर्तंते** follow; **मनुष्याः** men; **पार्थ** O Pârtha; **सर्वशः** everywhere.
 </details>
 </details>
 
@@ -808,7 +809,7 @@ For if I mingled not ever in action, unwearied, men all around would follow My p
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-3.23॥***व्याख्या--*** \[बाईसवें श्लोकमें भगवान्ने अन्वय-रीतिसे कर्तव्य-पालनकी आवश्यकताका प्रतिपादन किया और इन श्लोकोंमें भगवान् व्यतिरेक-रीतिसे कर्तव्य-पालन न करनेसे होनेवाली हानिका प्रतिपादन करते हैं। \]
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>

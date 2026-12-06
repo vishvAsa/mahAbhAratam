@@ -45,6 +45,11 @@ title = "09 एवमुक्त्वा हृषीकेशम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/09_evamuktvA_hRShIke.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥2.9॥ "**एवम् उक्त्वा**" इति श्लोके **हृषीकेश**-पदेन सदर्थ-श्रवणायार्जुन-हृषीक-प्रेरकत्वं  
@@ -108,11 +113,6 @@ title = "09 एवमुक्त्वा हृषीकेशम्"
 तस्माद् युक्तम् इदम् **अध्यात्म-शास्त्रावतरणम्** इति।
 </details>
 
-<details><summary>आदिदेवानन्दः</summary>
-
-2.9 - 2.10 Sanjaya said Thus, the Lord, the Supreme Person, introduced the Sastra regarding the self for the sake of Arjuna - whose natural courage was lost due to love and compassion in a misplaced situation, who thought war to be unrighteous even though it was the highest duty for warriors (Ksatriyas), and who took refuge in Sri Krsna to know what his right duty was -, thinking that Arjuna's delusion would not come to an end except by the knowledge of the real nature of the self, and that war was an ordained duty here which, when freed from attachment to fruits, is a means for self-knowledge. Thus, has it been said by Sri Yamunacarya: 'The introduction to the Sastra was begun for the sake of Arjuna, whose mind was agitated by misplaced love and compassion and by the delusion that righteousness was unrighteousness, and who took refuge in Sri Krsna.' The Supreme Person spoke these words as if smiling, and looking at Arjuna, who was thus overcome by grief resulting from ignorance about the real nature of the body and the self, but was nevertheless speaking about duty as if he had an understanding that the self is distinct from the body, and while he (Arjuna), torn between contradictory ideas, had suddenly become inactive standing between the two armies that were getting ready to fight. Sri Krsna said, as if in ridicule, to Arjuna the words beginning with, 'There never was a time when I did not exist' (II. 12), and ending with 'I will release you from all sins; grieve not!' (XVIII. 66) - which have for their contents the real nature of the self, of the Supreme Self, and of the paths of work (Karma), knowledge (Jnana) and devotion (Bhakti) which constitute the means for attaining the highest spiritual fulfilment.
-</details>
-
 <details><summary>Govindacharya</summary>
 
 So speaking to Hṛishīkeṣa,[^gov_v_2_9_1] Guḍākeṣa[^gov_v_2_9_2] the Harasser of foes, saying to Govinda[^gov_v_2_9_3] : 'I will not fight', kept silent. Strange indeed!
@@ -150,11 +150,6 @@ Sanjaya said: “GudaakeSa (Arjuna, who conquered his sleep i.e.,indirectly – 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.9॥ No such translation is available. Translation starts from 2.10
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥2.9॥ एवम् अर्जुनेन स्वाभिप्रायं भगवन्तं प्रति प्रकाशितं संजयो राजानम् आवेदितवानित्याह **संजय इति।** एवं प्राग्-उक्त-प्रकारेण भगवन्तं प्रत्युक्त्वा परं-तपो ऽर्जुनो न योत्स्ये न संप्रहरिष्ये ऽत्यन्तासह्य-शोक-प्रसङ्गाद् इति गोविन्दम् उक्त्वा तूष्णीमब्रुवन्बभूव किलेत्यर्थः।
@@ -162,8 +157,7 @@ Sanjaya said: “GudaakeSa (Arjuna, who conquered his sleep i.e.,indirectly – 
 
 <details><summary>नीलकण्ठः</summary>
 
-॥2.8 2.9॥ ननु क्षुद्रं हृदय-दौर्बल्यं त्यक्त्वोत्तिष्ठ परं-तपेति युद्धम् एव श्रेय इत्य् उक्तं किं पुनः पृच्छसीत्यत आह **नहीति।** बन्धु-नाश-निमित्तः शोको राज्य-लाभेन स्वर्गाधिपत्य-लाभेन वा न निवर्तयिष्यत इति युद्धाद् अन्यं कंचित् निवृत्ति-रूपं शमोपायं ब्रूहीत्याशयः।  
-अत्रार्जुन-विषाद-व्याजेन ब्रह्म-विद्याधिकारि-विशेषणं भैक्षचर्या इहामुत्रार्थ-फल-भोग-विरागश् च दर्शितः।
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>धनपतिः</summary>
@@ -248,6 +242,13 @@ Having spoken thus to Hrishîkesa, Gudâkesa, the tormenter of foes, said to Gov
 
 एवमुक्त्वाऽर्जुनः किं कृतवानित्यपेक्षायामाह- एवमिति । गुडाकेशोऽर्जुनो हृषीकेशं श्रीकृष्णं प्रति एवं पूर्वोक्तप्रकारेण ऽकथं भीष्ममहं सङ्ख्ये योत्स्यामिऽ [ २।४ ] इत्यादि हे परन्तप हे धृतराष्ट्र ! अहं न योत्स्ये युद्धं न करिष्यामीति गोविन्दं प्रत्युक्त्वा तूष्णीं बभूव मौनमाश्रितवान् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.9॥ एवमुक्त्वाऽर्जुनः किं कृतवानित्यपेक्षायां संजय उवाच। एवमिति स्पष्टार्थः।
+
+</details>
+
 </details>
 </details>
 
@@ -284,6 +285,11 @@ With the knowledge of the greatness of the Lord and devotion to Him, whatever is
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 संजय उवाच
@@ -307,16 +313,6 @@ With the knowledge of the greatness of the Lord and devotion to Him, whatever is
 
 ॥2.9॥ एवमुक्त्वाऽर्जुनः किं कृतवानित्यत आह एवमुक्त्वेति। गुडाकेशोऽर्जुनः हृषीकेशं तथेन्द्रियप्रेरकमेवमुक्त्वा पूर्वोक्तप्रकारमुक्त्वा गोविन्दं भक्तपरिपालकंन योत्स्ये इत्युक्त्वा तूष्णीं बभूव। ह इत्याश्चर्ये। भगवदुक्तोऽपि न राज्यस्य स्पृहालुर्जातः। परन्तप उत्कृष्टं तपो यस्येति सम्बोधनम् त्वदीयाः श्रीकृष्णसम्मुखे जीवितं त्यक्त्वा कृतार्था भविष्यन्ति इत्यभिप्रायेण। अत एवपार्थास्त्रपूताः पदमापुरस्य भाग.3।2।20 इति वचनं गीयते।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/09_evamuktvA_hRShIke.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.9॥ एवमुक्त्वाऽर्जुनः किं कृतवानित्यपेक्षायां संजय उवाच। एवमिति स्पष्टार्थः।  
-
 </details>
 
 </div>
@@ -407,7 +403,7 @@ With the knowledge of the greatness of the Lord and devotion to Him, whatever is
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.9 एवम् thus; उक्त्वा having spoken; हृषीकेशम् to Hrishikesha; गुडाकेशः Arjuna (the coneror of sleep); परन्तप destroyer of foes; न योत्स्ये I will not fight; इति thus; गोविन्दम् to Govinda; उक्त्वा having said; तूष्णीम् silent; बभूव ह became.No commentary.
+2.9 एवम् thus; उक्त्वा having spoken; हृषीकेशम् to Hrishikesha; गुडाकेशः Arjuna (the coneror of sleep); परन्तप destroyer of foes; न योत्स्ये I will not fight; इति thus; गोविन्दम् to Govinda; उक्त्वा having said; तूष्णीम् silent; बभूव ह became.
 </details>
 
 <details><summary>Telang</summary>
@@ -493,9 +489,9 @@ Gudâkesha, conqueror of his foes, having thusaddressed Hrishîkesha and said to
 
 **Saṅjaya said :**
 
-Guḍâkesha, conqueror of his foes, having thus addressed Hṛiṣhîkesha, and said to Govinda, “I will not fight !” became silent. (9)
+Guḍâkesha, conqueror of his foes, having thus addressed Hṛiṣhîkesha, and said to Govinda, “I will not fight !” became silent. (9)
 
-**एवं** thus; **उक्त्वा** having spoken; **हृषीकेशं** to Hṛiṣhîkesha; **गुडाकेश** : Guḍâkesha; **परंतपः** destroyer of foes; **न** not; **योत्स्ये**(I) will fight; **इति** thus; **गोविंदम्** to Govinda; **उक्त्वा** having said; **तूष्णीं**silent; **बभूव** became; **ह**(particle).
+**एवं** thus; **उक्त्वा** having spoken; **हृषीकेशं** to Hṛiṣhîkesha; **गुडाकेश** : Guḍâkesha; **परंतपः** destroyer of foes; **न** not; **योत्स्ये**(I) will fight; **इति** thus; **गोविंदम्** to Govinda; **उक्त्वा** having said; **तूष्णीं**silent; **बभूव** became; **ह**(particle).
 </details>
 </details>
 

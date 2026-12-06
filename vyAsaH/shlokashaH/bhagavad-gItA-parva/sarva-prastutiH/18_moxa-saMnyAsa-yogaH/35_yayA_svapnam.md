@@ -459,6 +459,12 @@ The stupid man holds sensual gratification in high esteem and never gives up las
 
 ययेति । तामसी तमःप्रभवा ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.35॥ तामसीं धृतिमाह **-- ययेति।** दुष्टा अविवेकबहुला मेधा यस्य स दुर्मेधाः पुरुषः यया धृत्या स्वप्नादीन्न विमुञ्चति पुनःपुनरावर्तयति। स्वप्नोऽत्र निद्रा। सा धृतिस्तामसी।
+
+</details>
 </details>
 
 </div>
@@ -466,11 +472,6 @@ The stupid man holds sensual gratification in high esteem and never gives up las
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/35_yayA_svapnam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.35॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That by which one of corrupt understanding does not give up sleep, fear, grief, despondency and intoxication,—that Dhriti, O Partha, is of Tâmasa nature.
@@ -533,16 +534,6 @@ A. Now follows the three-fold variety of Sukha (happiness or pleasure).
 
 ॥18.35॥ तामसीमाह -- ययेति। दुर्मेधाः दुर्बुद्धिः यया आग्रहरूपया स्वप्नं निद्रां मोहरूपां; भयं भगवदिच्छाज्ञानेन शत्रुचौरादिभ्यो मृत्युतो वा; शोकं भगवत्कृतार्थस्यासमीचीनज्ञानेन चिन्तनं; विषादं सखेदं; मदं स्वाज्ञानरूपम् -- एवकारेण मांसादिभक्षणं च -- न विमुञ्चति विशेषेण सदोषत्वज्ञानाभावेनापि करणम् एवं या न त्यजति हे पार्थ सा धृतिस्तामसी निष्फलेत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/35_yayA_svapnam.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.35॥ तामसीं धृतिमाह **-- ययेति।** दुष्टा अविवेकबहुला मेधा यस्य स दुर्मेधाः पुरुषः यया धृत्या स्वप्नादीन्न विमुञ्चति पुनःपुनरावर्तयति। स्वप्नोऽत्र निद्रा। सा धृतिस्तामसी।
-
 </details>
 
 </div>

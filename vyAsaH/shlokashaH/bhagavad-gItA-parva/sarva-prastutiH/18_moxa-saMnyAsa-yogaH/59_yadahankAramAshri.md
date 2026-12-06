@@ -252,6 +252,12 @@ Also because,
 निश्चयेन अहं विनंक्ष्यामि बंधुभिः सह युद्धं न करिष्यामि इति चेत्तन्नाह । यदिति । हे पार्थ ! त्वं मदुक्तं अनादृत्य केवलं अहꣳकारं अहमेव युक्तायुक्ताभिज्ञाता इति अभिमानं आश्रित्य अवलंब्य गोत्रवधदोषं प्रकटयित्वा न योत्स्ये स्वधर्मेण प्राप्तं युद्धं न करिष्यामि इति मन्यसे चेत् निश्चयं करिष्यसि चेत् तर्हि यत् ते तव एषः प्रसिद्धः व्यवसायः निश्चयः मिथ्या मृषैव । यद्यपि धर्मयुद्धं मोहात् न करिष्यामि इति मन्यसे तथापि प्रकृतिः क्षत्रियस्वभावः त्वां युद्धे नियोक्ष्यति बलात् प्रवर्तायिष्यति स्वहननाय प्रवृत्तान् भीष्मादीन् अवलोक्य त्वं अतिभूरत्वेन संभावितः सन् निरुद्योगः कथं भविष्यसि इत्यर्थः ।  
 तर्हि स्वभावबद्धः कथं मुक्तः स्यात् इत्याशंक्य सर्वस्यापि ईश्वरवर्त्तित्वात् तमेव ईश्वरमेव
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.59॥ कामं विनङ्क्ष्यामि नतु बन्धुभिर्युद्धं करिष्यामीति चेत्तत्राह **-- यदिति।** मदुक्तमनादृत्य केवलमहंकारमवलम्ब्य युद्धं न करिष्यामीति त्वं यन्मन्यसेऽध्यवस्यसि एष तेऽध्यवसायो मिथ्यैव; अस्वतन्त्रत्वात्तव। तदेवाह -- प्रकृतिस्त्वां रजोगुणरूपेण,परिणता सती नियोक्ष्यति युद्धे प्रवर्तयिष्यत्येव।
+
+</details>
 </details>
 
 </div>
@@ -259,11 +265,6 @@ Also because,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/59_yadahankAramAshri.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.59॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 What thou through Ahankara thinkest 'I will not fight'—that resolve of thee is but futile (in vain) ; (for) Prakṛiti will direct thee. . .
@@ -308,6 +309,11 @@ A. The last statement is explained by showing that the will of the Supreme Being
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -324,16 +330,6 @@ A. The last statement is explained by showing that the will of the Supreme Being
 
 ॥18.59॥ किञ्च -- यदहङ्कारमिति। यत् पूर्वोक्तं गुर्वादिहननाद्यधर्मरूपं अहङ्कारं तदज्ञानमाश्रित्य मद्वाक्याश्रवणेन न योत्स्ये न युद्धं करिष्यामीति मन्यसे अध्यवस्यसे; एष ते व्यवसायो निश्चयो मिथ्या; असद्रूपो निष्फल इत्यर्थः। पराधीनत्वादित्याह -- प्रकृतिः मदधीना मदाज्ञाविमुखं त्वां नियोक्ष्यति युद्धे प्रवर्त्तयिष्यतीत्यर्थः। अत्रायं भावः -- मदाज्ञाविमुखस्य प्राकृतत्वेन ज्ञाते प्रकृतिनियोज्यत्वं; मदाज्ञाप्रवर्तमानस्य तदनियोज्यत्वम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/59_yadahankAramAshri.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.59॥ कामं विनङ्क्ष्यामि नतु बन्धुभिर्युद्धं करिष्यामीति चेत्तत्राह **-- यदिति।** मदुक्तमनादृत्य केवलमहंकारमवलम्ब्य युद्धं न करिष्यामीति त्वं यन्मन्यसेऽध्यवस्यसि एष तेऽध्यवसायो मिथ्यैव; अस्वतन्त्रत्वात्तव। तदेवाह -- प्रकृतिस्त्वां रजोगुणरूपेण,परिणता सती नियोक्ष्यति युद्धे प्रवर्तयिष्यत्येव।
-
 </details>
 
 </div>

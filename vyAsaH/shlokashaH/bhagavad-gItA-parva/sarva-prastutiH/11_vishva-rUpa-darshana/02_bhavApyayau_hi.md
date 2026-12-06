@@ -500,6 +500,12 @@ In detail: not in brevity. Lotus-eyed: having eyes like lotus-leaves.
 
 भवेति । भवाप्ययावुत्पत्तिप्रलयौ ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.2॥ किंच **-- भवाप्ययाविति।** भूतानां भवाप्ययौ सृष्टिप्रलयौ त्वत्तः सकाशादेव भवत इति श्रुतौ मयाअहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा इत्यादौ विस्तरशः पुनः पुनः। कमलपत्रे इव सुप्रसन्ने विशाले अक्षिणी यस्य सः हे कमलपत्राक्ष; माहात्म्यमपि चाव्ययमक्षयं श्रुतम्। विश्वसृष्ट्यादिकर्तृत्वेऽपि शुभाशुभकर्मकारयितृत्वेऽपि बन्धमोक्षादिविचित्रफलदातृत्वेऽप्यविकारावैषम्यासङ्गौदासीन्यादिलक्षणमपरिमितं महत्त्वं श्रुतम्अव्यक्तं व्यक्तिमापन्नं मन्यन्ते;मया ततमिदं सर्वं;न च मां तानि कर्माणि निबध्नन्ति;समोऽहं सर्वभूतेषु इत्यादिना। अतस्त्वत्परतन्त्रत्वादपि जीवानामहं कर्तेत्यादिर्मदीयो मोहो विगत इति भावः।
+
+</details>
 </details>
 
 </div>
@@ -507,11 +513,6 @@ In detail: not in brevity. Lotus-eyed: having eyes like lotus-leaves.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/02_bhavApyayau_hi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.2॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 In fact, from Thee, the origination and dissolution of beings have been heard at length by me, O One that has eyes broad as the lotus leaf; also Thine undiminishing glory.
@@ -569,16 +570,6 @@ A. Praising the Lord's words Arjuna solicits for revelation of the Visvarupa.
 
 ॥11.2॥ किञ्च -- भवाप्ययाविति। भूतानां भवाप्ययौ उत्पत्तिनाशौअहमादिश्च \[10।20\] इत्यादिना हे कमलपत्राक्ष दृष्ट्यैव तापनाशक त्वत्तो मया विस्तरशः श्रुतौ। अव्ययं स्थितिरूपं पालनरूपं माहात्म्यं महत्त्वं नाशानन्तरपालनरूपं चापि श्रुतं;तेन मोहो नष्टः इति पूर्वेणैवान्वयः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/02_bhavApyayau_hi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.2॥ किंच **-- भवाप्ययाविति।** भूतानां भवाप्ययौ सृष्टिप्रलयौ त्वत्तः सकाशादेव भवत इति श्रुतौ मयाअहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा इत्यादौ विस्तरशः पुनः पुनः। कमलपत्रे इव सुप्रसन्ने विशाले अक्षिणी यस्य सः हे कमलपत्राक्ष; माहात्म्यमपि चाव्ययमक्षयं श्रुतम्। विश्वसृष्ट्यादिकर्तृत्वेऽपि शुभाशुभकर्मकारयितृत्वेऽपि बन्धमोक्षादिविचित्रफलदातृत्वेऽप्यविकारावैषम्यासङ्गौदासीन्यादिलक्षणमपरिमितं महत्त्वं श्रुतम्अव्यक्तं व्यक्तिमापन्नं मन्यन्ते;मया ततमिदं सर्वं;न च मां तानि कर्माणि निबध्नन्ति;समोऽहं सर्वभूतेषु इत्यादिना। अतस्त्वत्परतन्त्रत्वादपि जीवानामहं कर्तेत्यादिर्मदीयो मोहो विगत इति भावः।
-
 </details>
 
 </div>

@@ -170,8 +170,8 @@ By knowing Me as such (viz: Purushottama), he may assure himself of My love (for
 भारत Hey Arjuna, य: One who असंमूढ: being without any delusion एवं पुरुषोत्तमं मां जानाति knows ME  
 who is Purushottama as told earlier स: he सर्ववित् having known everything needed to attain ME  
 सर्वभावेन मां भजति worships ME in every way prescribed such as devotion etc.  
-य़ः  
-य़ः एवम्  
+य़ः  
+य़ः एवम्  
 एवम्  
 एवम् - उक्तेन  
 उक्तेन  
@@ -275,8 +275,8 @@ who is Purushottama as told earlier स: he सर्ववित् having know
 
 www.sadgopan.org Page 47 of 52
 
-[[P48]] य़ः  
-य़ः एवम्  
+[[P48]] य़ः  
+य़ः एवम्  
 एवम्  
 एवम् - उक्तेन  
 उक्तेन  
@@ -604,6 +604,12 @@ A knowledge of the true nature of the Lord having been imparted in this discours
 वेत्तीति सर्ववित् सर्वज्ञः सन् सर्वभावेन सर्वेषु ब्रह्मादिस्तंबपर्यंतेषु सत्तारूपेण वर्त्तत इति सर्वभावः तेन सर्वभावेन मां पुरुषोत्तमं भजति । अनन्यत्वेन मां सेवते इत्यर्थः । भारतेति संबोधनेन शुद्धवंशत्वात् तवापि अत्र अधिकारः अस्ति इति ध्वनितम् ।  
 मूलाज्ञाने वर्धतेऽश्वत्थवृक्षो ज्ञाते तस्मिन् लीयते स्थाणुपुंवत् । इत्येवं यत् सर्वशास्त्रार्थसारं येनावादि श्रीहरिं तं नमामि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥15.19॥ एवंभूतेश्वरस्याज्ञातुः फलमाह **-- यो मामिति।** एवमुक्तप्रकारेणासंमूढो निश्चितमतिः सन् यो मां पुरुषोत्तमं जानाति स सर्वभावेन सर्वप्रकारेण मामेव भजति ततः सर्ववित् सर्वज्ञो भवति।
+
+</details>
 </details>
 
 </div>
@@ -611,11 +617,6 @@ A knowledge of the true nature of the Lord having been imparted in this discours
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/19_yo_mAmevamasammUD.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥15.19॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who undeluded thus understands Me to be Purushottama, he is the knower of all and, O Bharata, he worships Me with all his heart.
@@ -688,16 +689,6 @@ A. Sri Krishna says that this should not be taught to any body and every body.
 
 ॥15.19॥ अतोऽहं पुरुषोत्तमः; अतो मज्ज्ञानवान् सर्वज्ञः सोऽन्यभजनरहितो मां भजतीत्याह -- यो मामिति। यो दुर्लभो मामसम्मूढो मोहादिदोषरहितो व्यवसितमतिरेवं पूर्वोक्तप्रकारेण पुरुषोत्तमं जानाति; स सर्ववित् सर्वज्ञ इत्यर्थः; सर्वविद्भवतीति वा। सर्वज्ञत्वलक्षणमाह मां सर्वभावेन भजति। भारतेति विश्वासाय।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/15_puruShottama-yogaH/19_yo_mAmevamasammUD.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥15.19॥ एवंभूतेश्वरस्याज्ञातुः फलमाह **-- यो मामिति।** एवमुक्तप्रकारेणासंमूढो निश्चितमतिः सन् यो मां पुरुषोत्तमं जानाति स सर्वभावेन सर्वप्रकारेण मामेव भजति ततः सर्ववित् सर्वज्ञो भवति।
-
 </details>
 
 </div>
@@ -800,9 +791,9 @@ He who undeluded knoweth Me thus as the Supreme Spirit,[^308] he, all-knowing, w
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-He who undeluded knoweth Me thus as the Supreme spirit he, all-knowing, worshippeth Me with his whole being, O Bhârata.(19)
+He who undeluded knoweth Me thus as the Supreme spirit he, all-knowing, worshippeth Me with his whole being, O Bhârata.(19)
 
-**यः** who; **माम्** me; **एवं** thus; **असंमूढः** undeluded; **जानाति** knows; **पुरुषोत्तमम्** the highest spirit; **सः** he; **सर्वावित्** allknowing; **भजति** worships; **माम्** me; **सर्वभावेन = सर्वेण भावेन** (with) all, with being; **भारत** O Bhârata.
+**यः** who; **माम्** me; **एवं** thus; **असंमूढः** undeluded; **जानाति** knows; **पुरुषोत्तमम्** the highest spirit; **सः** he; **सर्वावित्** allknowing; **भजति** worships; **माम्** me; **सर्वभावेन = सर्वेण भावेन** (with) all, with being; **भारत** O Bhârata.
 </details>
 </details>
 

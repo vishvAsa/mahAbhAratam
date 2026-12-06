@@ -317,6 +317,12 @@ Such being the case, therefore,
 
 एवं श्रोतारं संमुखीकृत्य प्रतिज्ञातं सिद्धिप्राप्तिप्रकारं दर्शयति । यत इति । हे पार्थ! यतः यस्मादिति यतः यस्मात् अंतर्यामिणः परमात्मनः सकाशात् भूतानां अध्यात्मादिभेदभिन्नानां चराचराणां प्रवृत्तिः नियतव्यापारेषु प्रवर्त्तनं भवति । येन सत्यज्ञान {नंतेन परमात्मना सर्वं संपूर्ण इदं चराचरं विश्वं ततं व्यापन्नम् । यथा सुवर्णेन कुंडलादि । मानवः मनोः मैथुनसृष्टौ उत्पन्नः मानवः स्वकर्माधिकारी स्वकर्मणा स्वस्य आत्मनः कर्म स्वकर्म तेन स्वकर्मणा यथावर्णाश्रमविहितानुष्ठानेन तं परमात्मानं अभ्यर्च्य पूजयित्वा सिद्धिं क्रमेण मुक्तिं विंदति प्राप्नोति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.46॥ तमेवाह **-- यत इति।** यतोऽन्तर्यामिणः परमेश्वराद्भूतानां प्राणिनां प्रवृत्तिश्चेष्टा भवति। येन च कारणात्मना सर्वमिदं विश्वं ततं व्याप्तं तमीश्वरं स्वकर्मणाऽभ्यर्च्य पूजयित्वा सिद्धिं लभते मनुष्यः।
+
+</details>
 </details>
 
 </div>
@@ -324,11 +330,6 @@ Such being the case, therefore,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/46_yataH_pravRttirbh.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.46॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Him from whom beings derive their activity, by whom all this is pervaded, having worshipped Him, the wise man obtains Moksha.
@@ -363,6 +364,11 @@ A. Sri Krishna argues out that it is indispensable to devote oneself to duties d
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -379,16 +385,6 @@ A. Sri Krishna argues out that it is indispensable to devote oneself to duties d
 
 ॥18.46॥ तं प्रकारमेवाऽऽह -- यत इति। यतो भगवतः भूतानां प्राणिनां प्रवृत्तिरुत्पत्तिर्भवति; सर्वकर्मसु वा यतः प्रवृत्तिः प्रकर्षेण वर्तनमनुसरणं भवति; येन कारणरूपेण इदं सर्वं विश्वं ततं व्याप्तं; तं भगवन्तं स्वकर्मणा आत्मकर्मणा भक्त्या अभ्यच्य सम्पूज्य मानवः मनोर्जातो मनुष्यः सद्धर्मरूपः सिद्धिं विन्दति लभत इत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/46_yataH_pravRttirbh.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.46॥ तमेवाह **-- यत इति।** यतोऽन्तर्यामिणः परमेश्वराद्भूतानां प्राणिनां प्रवृत्तिश्चेष्टा भवति। येन च कारणात्मना सर्वमिदं विश्वं ततं व्याप्तं तमीश्वरं स्वकर्मणाऽभ्यर्च्य पूजयित्वा सिद्धिं लभते मनुष्यः।
-
 </details>
 
 </div>

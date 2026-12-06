@@ -635,6 +635,12 @@ Ostentation: pretending to be righteous. Arrogance: pride of learning, wealth, h
 
 सर्वेति । सर्वयोनिषु देवाद्यासु मूर्तयः संस्थानानि विशिष्टानि भूतानि । तासां महद्योनिरहं ब्रह्म वासुदेवः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.4॥ आसुरीं संपदमाह **--** **दम्भ इति।** दम्भो धर्मध्वजित्वम्; दर्पो धनविद्यादिनिमित्तश्चित्तस्योत्सेकः; अभिमानो व्याख्यातः; क्रोधः प्रसिद्धः; पारुष्यं निष्ठुरत्वम्; अज्ञानमविवेकः; आसुरीमित्युपलक्षणम्। असुराणां राक्षसानां च या संपत् तामासुरीमभिलक्ष्य जातस्यैतानि दम्भादीनि भवन्तीत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -677,7 +683,7 @@ A. Having declared the destinies of the Deva and Asura natures, Sri Krishna assu
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.4 See Coment under 16.5
+[[५-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -695,16 +701,6 @@ A. Having declared the destinies of the Deva and Asura natures, Sri Krishna assu
 
 ॥16.4॥ एवं सलक्षणां दैवीं सम्पदमुक्त्वा आसुरीमाह -- दम्भ इति। दम्भो धर्मध्वजित्वं अन्तस्तदभावेन बहिर्धर्मप्रकटनम्; दर्पो विद्यामदेन स्वात्मविस्मरणेन सर्वोपमर्दतयाऽऽधिक्येन स्थितिः; क्रोधः स्वबलाधिक्यभावनया निष्ठुरवाक्यतानिष्टचिन्तनं च; पारुष्यं कार्कश्यं परदुःखानभिज्ञता। एवकारेण (न) क्वचिदपि कदाचिदप्यपारुष्यमिति ज्ञापितम्। च पुनः अज्ञानं सर्वस्वरूपानभिज्ञता। आसुरीं सम्पदमभिजातस्य मदिच्छया जातस्यैतानि लक्षणानि भवन्तीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/04_dambho_darpo-bhim.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.4॥ आसुरीं संपदमाह **--** **दम्भ इति।** दम्भो धर्मध्वजित्वम्; दर्पो धनविद्यादिनिमित्तश्चित्तस्योत्सेकः; अभिमानो व्याख्यातः; क्रोधः प्रसिद्धः; पारुष्यं निष्ठुरत्वम्; अज्ञानमविवेकः; आसुरीमित्युपलक्षणम्। असुराणां राक्षसानां च या संपत् तामासुरीमभिलक्ष्य जातस्यैतानि दम्भादीनि भवन्तीत्यर्थः।
-
 </details>
 
 </div>
@@ -822,7 +818,7 @@ Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom are his 
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom, are his who is born, O Pârtha, with demoniacal properties,(4)
+Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom, are his who is born, O Pârtha, with demoniacal properties,(4)
 
 **दंभः** hypocrisy; **दर्पः** arrogance **अभिमानः** pride; **च** and; **कोधः** wrath **पारुष्यं** harshness; एव even; **च** and; **अज्ञानं** ignorance; **च** and **अभिजातस्य** of the born, **पार्थ** O Pârtha; **सपदं** to the endowment; **आसुरीम्** (to) demoniacal.
 </details>

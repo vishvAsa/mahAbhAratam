@@ -40,6 +40,11 @@ title = "14 ततः श्वेतैर्हयैर्युक्ते"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/14_tataH_shvetairhay.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.14॥ "**ततः श्वेतैः**" इत्यादिकं "**धनञ्जयः**" इत्य्-अन्तं व्याचष्टे -- **ततस् तम्** इति।  
@@ -53,11 +58,6 @@ title = "14 ततः श्वेतैर्हयैर्युक्ते"
 **त्रैलोक्यं कम्पयन्ताव्** इति -- तयोः स्यन्दने स्थिति-मात्रम् अपि त्रैलोक्य-कम्पन-हेतुर् इति भावः।  
 यद् वा "**दिव्यौ शङ्खौ प्रदध्मतुः**" इत्याद्य्-उक्त-प्रकृष्टाध्मान-मूलक-शङ्ख-घोषातिशयेन  
 "**नभश् च पृथिवीं चैव**" \[1।19\] इति वक्ष्यमाणेन च फलितम् इदम्।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -201,6 +201,13 @@ Then, too, Mâdhava and the son of Pându, seated in a grand chariot yoked to wh
 
 ततः पाण्डवसैन्ये प्रवृत्तं युद्धोत्सवमाह तत इति पञ्चभिः - ततो दुर्योधनस्य सैन्ये वाद्यकोलाहलानन्तरम् । श्वेतैः शुक्ल्रैः कैलासाचलकल्पैः परसैन्योत्कर्षतनूकरणसामर्थ्यवद्भिः हयैः- अतिवेगातिरेकात्स्वभावतो वा ह आकाशे यान्तीति हया विशिष्टा अश्वास्तैर्युक्ते संयोजिते महत्यादित्यमण्डलकल्पे पूज्ये स्यन्दने संग्रामभूमिप्रद्रवणशीले रथवरे स्थितौ वर्तमानौ । माधवः - मा लक्ष्मीस्तस्या धवः पतिर्माधवः कृष्णः, पाण्डवोऽर्जुनश्चापि दिव्यौ दिवि भवौ शङ्खौ प्रदध्मतुः प्रकर्षेण परकीयवाद्यकोलाहलाभिभवसम्पादनेन दध्मतुः आपूरितवन्तौ ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.14॥** ततः पाण्डवसैन्ये प्रवृत्तं युद्धोत्सवमाह **तत इति पञ्चभिः।** ततः कौरवसैन्यवाद्यकोलाहलानन्तरं स्यन्दने रथे स्थितौ सन्तौ कृष्णार्जुनौ दिव्यौ शङ्खौ प्रकर्षेण दध्मतुर्वादयामासतुः।
+
+</details>
+
 </details>
 </details>
 
@@ -259,25 +266,9 @@ Then seated in their great chariot yoked to white horses, Mâdhava and the Pând
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/14_tataH_shvetairhay.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.14॥** ततः पाण्डवसैन्ये प्रवृत्तं युद्धोत्सवमाह **तत इति पञ्चभिः।** ततः कौरवसैन्यवाद्यकोलाहलानन्तरं स्यन्दने रथे स्थितौ सन्तौ कृष्णार्जुनौ दिव्यौ शङ्खौ प्रकर्षेण दध्मतुर्वादयामासतुः।  
-  
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/14_tataH_shvetairhay.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
-
-<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
-
-नोथिन्ग् ॥१४॥
-</details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
@@ -366,7 +357,7 @@ Then seated in their great chariot yoked to white horses, Mâdhava and the Pând
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.14 ततः then; श्वेतैः (with) white; हयैः horses; युक्ते yoked; महति magnificent; स्यन्दने in the chariot; स्थितौ seated; माधवः Madhava; पाण्डवः Pandava; the son of Pandu; च and; एव also; दिव्यौ divine; शङ्खौ conches; प्रदध्मतुः blew.No Commentary.
+1.14 ततः then; श्वेतैः (with) white; हयैः horses; युक्ते yoked; महति magnificent; स्यन्दने in the chariot; स्थितौ seated; माधवः Madhava; पाण्डवः Pandava; the son of Pandu; च and; एव also; दिव्यौ divine; शङ्खौ conches; प्रदध्मतुः blew.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -397,13 +388,13 @@ Then, stationed in their great war-chariot,yoked to white horses, Mâdhava[^10]a
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then, stationed in their great war-chariot, yoked to white horses, Mâdhava[^4]and the son of Pâṇḍu[^5]blew their divine conches, (14)
+Then, stationed in their great war-chariot, yoked to white horses, Mâdhava[^4]and the son of Pâṇḍu[^5]blew their divine conches, (14)
 
-[^4]: "Shrî Kriṣhṇa."
+[^4]: "Shrî Kriṣhṇa."
 
 [^5]: "Arjuna."
 
-**ततः** then **; श्वेतैः** (with ) white ; **हयैः** with horses; **युक्ते** (in) yoked ; **महति** (in) great ; **स्यंदने** in war-chariot; **स्थितौ** (two) standing; **माधवः** Mâdhava ; **पांडवः** the son of Pâṇḍu; **च** and; **एव** also ; **दिव्यौ** (two) divine; **शंखौ** (two) conches; **प्रदध्मतुः** (two ) blew .
+**ततः** then **; श्वेतैः** (with ) white ; **हयैः** with horses; **युक्ते** (in) yoked ; **महति** (in) great ; **स्यंदने** in war-chariot; **स्थितौ** (two) standing; **माधवः** Mâdhava ; **पांडवः** the son of Pâṇḍu; **च** and; **एव** also ; **दिव्यौ** (two) divine; **शंखौ** (two) conches; **प्रदध्मतुः** (two ) blew .
 </details>
 </details>
 

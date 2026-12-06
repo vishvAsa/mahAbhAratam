@@ -475,6 +475,12 @@ What is that unshaken Yoga with which they are endowed?—The answer follows:
 
 एतामिति । एतां विभूतिं विस्तारं योगं च विभूतिहेतुभूतं मदीयं यो वेत्ति तत्त्वतो यथावत् , सोऽविकम्पेन योगेन समाधिना युज्यते ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.7॥ यथोक्तविभूत्यादितत्त्वज्ञानस्य फलमाह **-- एतामिति।** एतां भृग्वादिलक्षणां मम विभूतिं; योगं चैश्वर्यलक्षणं तत्त्वतो यो वेत्ति सोऽविकम्पेन निःसंशयेन योगेन सम्यग्दर्शनेन युक्तो भवति। नास्त्यत्र संशयः।
+
+</details>
 </details>
 
 </div>
@@ -552,6 +558,11 @@ A. To engender faith in the promised efficacy of the knowledge of the Lord's glo
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[११-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।  
@@ -584,16 +595,6 @@ A. To engender faith in the promised efficacy of the knowledge of the Lord's glo
 
 ॥10.7॥ एतन्निरूपणप्रयोजनमाह -- एतामिति। एतां मदनुभावरूपां भृग्वादिलक्षणां तां मम विभूतिं क्रीडार्थैकप्रकटिताम् च पुनः क्रीडार्थप्रकटितसामग्र्या मम योगं तत्त्वतः मल्लीलारूपेण यो वेत्ति सः; अविकम्पेन निश्चलेन मद्वियोगादिरहितेन योगेन मत्संयोगेन भक्तिरूपेण युज्यते; युक्तो भवतीत्यर्थः। नात्र संशयः; अत्र सन्देहो नास्तीत्यर्थः। अनेन सन्देहे सति न भवतीति ज्ञापितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/07_etAM_vibhUtim.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.7॥ यथोक्तविभूत्यादितत्त्वज्ञानस्य फलमाह **-- एतामिति।** एतां भृग्वादिलक्षणां मम विभूतिं; योगं चैश्वर्यलक्षणं तत्त्वतो यो वेत्ति सोऽविकम्पेन निःसंशयेन योगेन सम्यग्दर्शनेन युक्तो भवति। नास्त्यत्र संशयः।
-
 </details>
 
 </div>

@@ -358,6 +358,12 @@ That austerity which is practised out of a foolish notion, with self-torture, or
 
 मूढेति । मूढग्राहेणाविवेकनिश्चयेनाऽऽत्मनः स्वस्य पीडया यत्तपः क्रियते परस्यान्यस्योत्सादनार्थं विनाशार्थं वा, तत्तामसमुदाहृतमुक्तमित्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.19॥ तामसं तप आह **-- मूढेति।** मूढग्राहेणाविवेककृतेन दुराग्रहेणात्मनः पीडया यत्तपः क्रियते परस्योत्सादनार्थं वाऽन्यस्य विनाशार्थमभिचाररूपं तत्तामसमुदाहृतं कथितम्।
+
+</details>
 </details>
 
 </div>
@@ -365,11 +371,6 @@ That austerity which is practised out of a foolish notion, with self-torture, or
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.19॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 What is practised with foolish pertinacity and self-tormentation, or for the purpose of ruining another,—that Tapas is declared Tâmasa.
@@ -421,16 +422,6 @@ What is practised with foolish pertinacity and self-tormentation, or for the pur
 
 ॥17.19॥ तामसमाह -- मूढेति। मूढग्राहेण मूर्खताजनितदुराग्रहेण आत्मना जीवस्य पीडया यत्तपः क्रियते; वा परस्योत्सादनार्थं अन्यस्य विनाशार्थं तत्तामसमुदाहृतं; सम्यक् न युक्तमित्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/19_mUDhagrAheNAtmano.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.19॥ तामसं तप आह **-- मूढेति।** मूढग्राहेणाविवेककृतेन दुराग्रहेणात्मनः पीडया यत्तपः क्रियते परस्योत्सादनार्थं वाऽन्यस्य विनाशार्थमभिचाररूपं तत्तामसमुदाहृतं कथितम्।
-
 </details>
 
 </div>

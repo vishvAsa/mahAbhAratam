@@ -664,6 +664,12 @@ This śâstra has been taught to you by Me for your good, for the destruction of
 नहीनाय न वाच्यं न कथनीयम् । चेत्यपरं अभक्ताय न भक्तः अभक्तः तस्मै अभक्ताय स्वधर्मानुष्ठानयुक्तोऽपि यः मयि अभक्तः तस्मै न वाच्यं न वक्तव्यम् । चेत्यपरं कदाचन कदापि अशुश्रूषवे आलस्येन श्रोतुं इच्छुः शुश्रूषुः तथा न भवतीति अभुश्रूषुः तस्मै न वाच्यं न वक्तव्यम् । यः विशेषणत्रययुक्तः मां परमेश्वरं अभ्यसूयति मनुष्यदृष्ट्या दोषारोपेण निंदति तस्मै पुरुषाय कदाचन कदापि न वाच्यं न कथनीयम् । इत्यनेन संप्रदायशुद्धिर्दर्शिता ।  
 तमेव अभिनंदति । न चेति । हे अर्जुन ! मनुष्येषु मध्ये तस्मात् मद्भक्तेभ्यो गीताशास्त्रस्य व्याख्यातुः सकाशात् कश्चित् पुरुषः मे मम प्रियकृत्तमः प्रियं इष्टं करोतीति प्रियकृत् अतिशयेन प्रियकृत् इति प्रियकृत्तमः अत्यंतं प्रियकारी अतिसंतोषकर्त्ता न नास्ति । चेत्यपरं तस्मात् उक्तपुरुषात् भुवि पृथिव्यां वा लोकत्रयेपि अन्यः
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.67॥ एवं गीतार्थतत्त्वमुपदिश्य तत्संप्रदायप्रवर्तने नियममाह **-- इदमिति।** इदं गीतार्थतत्त्वं ते त्वयाऽतपस्काय स्वधर्मानुष्ठानहीनाय न वाच्यं; न चाभक्ताय गुरौ ईश्वरे च भक्तिशून्याय कदाचिदपि न वाच्यं; न चाशुश्रूषवे परिचर्यामकुर्वत वाच्यं; मां परमेश्वरं योऽभ्यसूयति मनुष्यदृष्ट्या दोषारोपेण निन्दति तस्मै च न वाच्यम्।
+
+</details>
 </details>
 
 </div>
@@ -671,11 +677,6 @@ This śâstra has been taught to you by Me for your good, for the destruction of
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/67_idan_te.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.67॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 This ought not by thee to be imparted to one without Tapas, never to one that is not devoted; and not to him who does no service; nor to him who hates Me.
@@ -738,16 +739,6 @@ V. Here the unworthy are named in the ascending order of ineligibility. Those th
 
 ॥18.67॥ एवं सकलशास्त्रार्थगीतार्थतत्त्वमुपदिश्य लोकोद्धारार्थमेतदुपदेशनेन मार्गप्रवर्तनार्थमधिकारिणमाह -- इदं ते इति। इदं सर्वशास्त्ररहस्यं ते त्वया अतपस्काय स्वाचारहीनाय न वाच्यम्। न च अभक्ताय मद्भक्तिरहिताय कदाचन वाच्यम्। कदाचन इतिपदेनाभक्तसंसर्गिणे भक्तायाऽपि न वाच्यमिति ज्ञापितम्। न च पुनः अशुश्रूषवे श्रवणेच्छारहिताय; अनासक्तायेत्यर्थः। यद्वा मत्परिचर्याहीनाय च न वाच्यम्। यो मां पुरुषोत्तमं बाहिर्मुख्येण अभ्यसूयति दोषारोपपूर्वकं कौटिल्येन निन्दति तस्मै च न च वाच्यम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/67_idan_te.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.67॥ एवं गीतार्थतत्त्वमुपदिश्य तत्संप्रदायप्रवर्तने नियममाह **-- इदमिति।** इदं गीतार्थतत्त्वं ते त्वयाऽतपस्काय स्वधर्मानुष्ठानहीनाय न वाच्यं; न चाभक्ताय गुरौ ईश्वरे च भक्तिशून्याय कदाचिदपि न वाच्यं; न चाशुश्रूषवे परिचर्यामकुर्वत वाच्यं; मां परमेश्वरं योऽभ्यसूयति मनुष्यदृष्ट्या दोषारोपेण निन्दति तस्मै च न वाच्यम्।
-
 </details>
 
 </div>

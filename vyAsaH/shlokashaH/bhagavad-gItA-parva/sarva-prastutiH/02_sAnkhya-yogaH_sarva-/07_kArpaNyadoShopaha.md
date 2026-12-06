@@ -38,9 +38,9 @@ title = "07 कार्पण्यदोषोपहतस्वभावः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/02_sAnkhya-yogaH_sarva-/07_kArpaNyadoShopaha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-2.6 - 2.8 If you say, 'After beginning the war, if we withdraw from the battle, the sons of Dhrtarastra will slay us all forcibly', be it so. I think that even to be killed by them, who do not know the difference between righteousness and unrighteousness, is better for us than gaining unrighteous victory by killing them. After saying so, Arjuna surrendered himself at the feet of the Lord, overcome with dejection, saying. 'Teach me, your disciple, who has taken refuge in you, what is good for me.'
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -62,11 +62,6 @@ My disposition troubled as to whether it is not selfishness (to kill and live), 
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.7॥ No such translation is available. Translation starts from 2.10
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -230,6 +225,13 @@ My heart contaminated by the taint of helplessness, my mind confounded about Dha
 
 तस्मात् संशयानो निर्णयं पृच्छति- कार्पण्येति । एतान्हत्वा कथं जीविष्यामः इति कार्पण्यं, दोषश्चास्य कुलस्य क्षयकृतः, ताभ्यामुपहृतः स्वभावः शौर्यलक्षणो यस्य सोऽहं कार्पण्यदोषोपहतस्वभावः । अथवा कृपणस्य भावः कार्पण्यं दैन्यमज्ञाननिमित्तं तदेव दोषस्तेनोपहतः स्वभावो यस्य स त्वां पृच्छामि । कथम्भूतः ? धर्मसम्मूढचेताः-धर्मे सम्मूढं चेतो यस्य, विवेकज्ञानानुदयात् । अथवा धर्मसम्मूढचेताः-- युद्धं त्यक्त्वा भिक्षाटनमपि क्षत्रियस्य धर्मोऽधर्मो वेति सन्दिग्धं चेतश्चित्तं यस्य सोऽहं धर्मसम्मूढचेताः, अतो यन्मे श्रेयो हितं स्यात्तन्निश्चितं ब्रूहि । किञ्च ते त्वाहं शिष्यः शासनाहः, अतस्त्वां प्रपन्नं शरणमागतं मां शाधि शिक्षय ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.7॥**कार्पण्येति।** तस्मात्कार्पण्यदोषोपहतस्वभावः। एतान्हत्वा कथं जीविष्याम इति कार्पण्यं दोषश्च स्वकुलक्षयकृतः ताभ्यामुपहतोऽभिभूतः स्वभावः शौर्यादिलक्षणो यस्य सोऽहं त्वां पृच्छामि। तथा धर्मे संमूढं चेतो यस्य सः। युद्धं त्यक्त्वा भिक्षाटनमपि क्षत्रियस्य धर्मो वाऽधर्मो वेति संदिग्धचित्तः सन्नित्यर्थः। अतो मे यन्निश्चितं श्रेयो युक्तं स्यात्तद्ब्रूहि। किंच तेऽहं शिष्यः शासनार्हः। अतस्त्वां प्रपन्नं शरणागतं मां शाधि शिक्षय।
+
+</details>
+
 </details>
 </details>
 
@@ -269,6 +271,11 @@ My very nature, natural courage, is overpowered with the vice of faint-heartedne
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 कार्पण्यदोषोपहतस्वभावः  
@@ -292,7 +299,7 @@ My very nature, natural courage, is overpowered with the vice of faint-heartedne
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.6 2.8॥ न चैतदिति प्रश्नस्त्रिभिः। स्पष्टार्थः।
+[[६-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -301,16 +308,6 @@ My very nature, natural courage, is overpowered with the vice of faint-heartedne
   
 त्वत्प्रसादरूपं स्यात्तन्मे निश्चितं ब्रूहि। अहं ते शिष्यः न तु मित्रं अतस्त्वां प्रपन्नं शरणागतं धर्मजिज्ञासया मां त्वं शाधि शिक्षय।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/07_kArpaNyadoShopaha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.7॥**कार्पण्येति।** तस्मात्कार्पण्यदोषोपहतस्वभावः। एतान्हत्वा कथं जीविष्याम इति कार्पण्यं दोषश्च स्वकुलक्षयकृतः ताभ्यामुपहतोऽभिभूतः स्वभावः शौर्यादिलक्षणो यस्य सोऽहं त्वां पृच्छामि। तथा धर्मे संमूढं चेतो यस्य सः। युद्धं त्यक्त्वा भिक्षाटनमपि क्षत्रियस्य धर्मो वाऽधर्मो वेति संदिग्धचित्तः सन्नित्यर्थः। अतो मे यन्निश्चितं श्रेयो युक्तं स्यात्तद्ब्रूहि। किंच तेऽहं शिष्यः शासनार्हः। अतस्त्वां प्रपन्नं शरणागतं मां शाधि शिक्षय।  
-
 </details>
 
 </div>
@@ -422,7 +419,7 @@ My very nature, natural courage, is overpowered with the vice of faint-heartedne
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.7 कार्पण्यदोषोपहतस्वभावः with nature overpowered by the taint of pity; पृच्छामि I ask; त्वाम् Thee; धर्मसंमूढचेताः with a mind in confusion about duty; यत् which; श्रेयः good; स्यात् may be; निश्चितम् decisively; ब्रूहि say; तत् that; मे for me; शिष्यः disciple; ते Thy; अहम् I; शाधि teach; माम् me; त्वाम् to Thee; प्रपन्नम् taken refuge.No commentary.
+2.7 कार्पण्यदोषोपहतस्वभावः with nature overpowered by the taint of pity; पृच्छामि I ask; त्वाम् Thee; धर्मसंमूढचेताः with a mind in confusion about duty; यत् which; श्रेयः good; स्यात् may be; निश्चितम् decisively; ब्रूहि say; तत् that; मे for me; शिष्यः disciple; ते Thy; अहम् I; शाधि teach; माम् me; त्वाम् to Thee; प्रपन्नम् taken refuge.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

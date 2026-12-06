@@ -34,9 +34,9 @@ title = "10 अपर्याप्तन् तदस्माकम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/10_aparyAptan_tadasm.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+[[१९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -165,6 +165,13 @@ Our strength under Bhīshma's command would seem inefficient before their streng
 
 सैन्यद्वयपरिकल्पनप्रयोजनमाह — अपर्याप्तमिति । तदिति तत्तथाभूतैर्वीरैर्युक्तमपि भीष्मेणाभितो रक्षितमप्यस्माकं बलं सैन्यमपर्याप्तं तैः सह योद्धुमसमर्थं भाति । इदं तेषां पाण्डवानां बलं भीमेनाभितो रक्षितं सत्पर्याप्तं समर्थं भाति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.10॥** ततः किमित्यत आह **अपर्याप्तमिति।** तत् तथाभूतैर्वीरैयुक्तमपि भीष्मेणाभिरक्षितमप्यस्माकं बलं सैन्यमपर्याप्तं तैः सह योद्धुमसमर्थं भाति। इदं तु एतेषां पाण्डवानां बलं भीमेनाभिरक्षितं सत् पर्याप्तं समर्थं भाति। भीष्मस्योभयपक्षपातित्वात्। अस्मद्बलं पाण्डवसैन्यं प्रत्यसमर्थम्। भीमस्यैकपक्षपातित्वात्।
+
+</details>
+
 </details>
 </details>
 
@@ -231,24 +238,13 @@ Our strength under Bhīshma's command would seem inefficient before their streng
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.2 1.11॥ दुर्योधनोऽपि वृकोदरादिभी रक्षितं पाण्डवानां बलं भीष्माभिरक्षितं स्वीयं च बलं विलोक्य आत्मजविजये तद्बलस्य पर्याप्ततां आत्मबलस्य तद्बिजयेऽपर्याप्ततां च आचार्ये निवेद्यान्तरेव विष्ण्णोऽभूत्।
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.10॥ एवं सर्वाननूद्यैतद्रक्षितमप्यस्मद्बलं तद्बलयुद्धासमर्थं मम भातीत्याह अपर्याप्तमिति। भीष्माभिरक्षितमप्यस्माकं बलं अपर्याप्तं तैः सह योद्धुमसमर्थं भाति। द्रोणः कदाचित्कुप्येदिति भीष्माभिरक्षितमेवोक्तम्। पाण्डवानां च बलमस्मामिर्योद्धुं समर्थं भातीत्याह पर्याप्तमिति। इदं तेषां पाण्डवानां बलं भीमेनाभितः सर्वतो रक्षितं सत् पर्याप्तं समर्थं प्रतिभाति। तुशब्देनापर्याप्तपक्षो निराकृतः। यद्वा तत्प्रसिद्धमस्माकं बलं अपर्याप्तं अत्यधिकम्। किञ्च भीष्मेणाभितो रक्षितम्। तेषां तु बलं शूरभूयिष्ठमपि पर्याप्तम् अक्षौहिणीसप्तकमितत्वात्। किञ्च भीमेनाभिरक्षितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/10_aparyAptan_tadasm.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.10॥** ततः किमित्यत आह **अपर्याप्तमिति।** तत् तथाभूतैर्वीरैयुक्तमपि भीष्मेणाभिरक्षितमप्यस्माकं बलं सैन्यमपर्याप्तं तैः सह योद्धुमसमर्थं भाति। इदं तु एतेषां पाण्डवानां बलं भीमेनाभिरक्षितं सत् पर्याप्तं समर्थं भाति। भीष्मस्योभयपक्षपातित्वात्। अस्मद्बलं पाण्डवसैन्यं प्रत्यसमर्थम्। भीमस्यैकपक्षपातित्वात्।  
-  
-
 </details>
 
 </div>
@@ -398,9 +394,9 @@ Yet insufficient seems this army of ours, thoughmarshalled by Bhîshma, while th
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Yet insufficient seems this army of ours, though marshalled by Bhîṣhma, while that army of theirs seems sufficient, though marshalled by Bhîṣhma¹; (10)
+Yet insufficient seems this army of ours, though marshalled by Bhîṣhma, while that army of theirs seems sufficient, though marshalled by Bhîṣhma¹; (10)
 
-**अपर्याप्तं** insufficient ; **तद्** that ; **अस्माकं** our ; **बलं** force ; **भीष्माभिरक्षितम्** = **भीष्मेण अभिरक्षितम्** by Bhîṣhma, commanded (or protected) ; **पर्याप्तं** sufficient ; **तु** indeed ; **इदम्** this; **एतेषां** of theirs ; **भीमाभिरक्षितम्** = **भीमेन अभिरक्षितम्** by Bhîma, commanded.
+**अपर्याप्तं** insufficient ; **तद्** that ; **अस्माकं** our ; **बलं** force ; **भीष्माभिरक्षितम्** = **भीष्मेण अभिरक्षितम्** by Bhîṣhma, commanded (or protected) ; **पर्याप्तं** sufficient ; **तु** indeed ; **इदम्** this; **एतेषां** of theirs ; **भीमाभिरक्षितम्** = **भीमेन अभिरक्षितम्** by Bhîma, commanded.
 </details>
 </details>
 

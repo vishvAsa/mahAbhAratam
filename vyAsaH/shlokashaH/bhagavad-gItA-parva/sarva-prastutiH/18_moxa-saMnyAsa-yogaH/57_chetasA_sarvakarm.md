@@ -284,6 +284,12 @@ Mentally: with discriminative faith.[^ms_18_57_1] All actions: producing visible
 
 यस्मादेवं तस्मात् त्वमपि एवं भव इत्याह । चेतसेति । हे पार्थ ! त्वं चेतसा अंतःकरणविवेकेन यथा अवकाशबलेनैव सर्वव्यापाराः भवंति अवकाशे एव पर्यवसानं प्राप्नुवंति तथा सर्वाणि कर्माणि मत्सत्तया भवंति मय्येव प्रविशंति इति विवेकेन सर्वकर्माणि नित्यनैमित्तिककर्माणि मयि परमेश्वरे संन्यस्य मदर्पणबुद्ध्या संकल्प्य मत्परः अहमेव परः प्राप्यः पुरुषार्थो यस्य सः मत्परः भव । ननु-त्वत्परं चित्ताधीनं तत्तु चांचल्यात् अनेकपरं, कथं त्वत्परं भवेत् इत्यपेक्षायामाह । त्वं बुद्धियोगं बुद्धेः योगः वासुदेवः सर्वमिति निश्चयः बुद्धियोगः तं बुद्धियोगं उपाश्रित्य आश्रयित्वा सततं निरंतरं मच्चित्तः मयि परमेश्वरे चित्तं अंतःकरणं यस्य सः मच्चित्तः भव ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.57॥ यस्मादेवं तस्मात् **-- चेतसेति।** सर्वकर्माणि चेतसा मयि संन्यस्य समर्प्य मत्परः अहमेव परः प्राप्यः पुरुषार्थो यस्य सः व्यवसायात्मिकया बुद्ध्या योगमाश्रित्य सततं कर्मानुष्ठानकालेऽपिब्रह्मार्पणं ब्रह्महविः इति न्यायेन मय्येव चित्तं यस्य तथाभूतो भव।
+
+</details>
 </details>
 
 </div>
@@ -291,11 +297,6 @@ Mentally: with discriminative faith.[^ms_18_57_1] All actions: producing visible
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/57_chetasA_sarvakarm.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.57॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Having mentally rested in Me all the duties, having come to think Me to be the Supreme Being; having embraced Buddhi Yoga, be always with thy mind fixed in Me.
@@ -335,6 +336,11 @@ V. Buddhi Yoga: The Yoga of Buddhi; the means of withdrawing thought from all ot
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -351,16 +357,6 @@ V. Buddhi Yoga: The Yoga of Buddhi; the means of withdrawing thought from all ot
 
 ॥18.57॥ यस्मान्मदाश्रितस्य कर्मकरणेऽपि तद्बाधरहितं फलं भवत्यतस्त्वमप्येवं कुर्वित्याह -- चेतसेति। चेतसा बहिरप्रदर्शयन् निष्कपटतया सर्वकर्माणि सन्न्यस्य मयि सम्यक् प्रकारेण स्थापयित्वा समर्प्येति यावत्। मदाज्ञया कुर्वाणो मत्परः अहमेव परो मुख्यः प्राप्यो यस्यैतादृशः सन् बुद्ध्या व्यवसायात्मिकया योगमुक्तप्रकारं उपाश्रित्य सतृतं निरन्तरं मच्चित्तः मय्येव चित्तं यस्य तादृशो भव।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/57_chetasA_sarvakarm.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.57॥ यस्मादेवं तस्मात् **-- चेतसेति।** सर्वकर्माणि चेतसा मयि संन्यस्य समर्प्य मत्परः अहमेव परः प्राप्यः पुरुषार्थो यस्य सः व्यवसायात्मिकया बुद्ध्या योगमाश्रित्य सततं कर्मानुष्ठानकालेऽपिब्रह्मार्पणं ब्रह्महविः इति न्यायेन मय्येव चित्तं यस्य तथाभूतो भव।
-
 </details>
 
 </div>

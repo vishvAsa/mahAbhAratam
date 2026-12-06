@@ -50,19 +50,6 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 
 **नागा** बहु-शिरसः;
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-Sarpas are single-headed snakes while Nagas are many-headed snakes.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-पर्याययोः सर्प-नाग-शब्दयोः कथं पृथग्-व्यपदेश इत्य् अत्राह -- **सर्पा एक-शिरसः नागा बहु-शिरस** इति।
-</details>
-</details>
-
 **यादांसि** जल-वासिनः; तेषां **वरुणो ऽहम्**; अत्रापि न निर्धारणे षष्ठी;
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -135,12 +122,6 @@ Nāgas = Serpents or many-headed snakes. Yādāmsi = inhabitants of water; of th
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥10.29॥ नागोंके नाना भेदोंमें मैं अनन्त हूँ अर्थात् नागराज शेष हूँ और जलसम्बन्धी देवोंमें उनका राजा वरुण मैं हूँ।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-॥10.29॥ प्रजनयतीति व्युत्पत्तिमाश्रित्याह -- **प्रजनयितेति।**
 
 </details>
 
@@ -272,6 +253,12 @@ Ananta: the king of snakes. Varuṇa: the king of water-gods. Water-beings: the 
 
 अनन्त इति । यादसां जलौकसाम् । संयमतां संयमनं कुर्वताम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.29॥ **अनन्त इति।** नागानां निर्विषाणां राजा अनन्तः शेषोऽस्मि। यादसां जलचराणां राजा वरुणोऽस्मि। पितॄणां राजा अर्यमास्मि। संयमतां नियमनं कुर्वतां मध्ये यमोऽस्मि।
+
+</details>
 </details>
 
 </div>
@@ -279,11 +266,6 @@ Ananta: the king of snakes. Varuṇa: the king of water-gods. Water-beings: the 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.29॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And Ananta am I of Nagas (many-headed serpents); Varuna, of the dwellers in water, am I; and of Pitris I am Aryaman; Yama, of those that govern, am I;
@@ -315,6 +297,11 @@ And Ananta am I of Nagas (many-headed serpents); Varuna, of the dwellers in wate
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. २३५) अनन्तश्चास्मि नागानां वरुणो यादसामहम् ।  
@@ -336,16 +323,6 @@ And Ananta am I of Nagas (many-headed serpents); Varuna, of the dwellers in wate
 
 ॥10.29॥ नागानां अविषाणां स्थिराणां मध्ये अनन्तस्तेषामधीशः शेषोऽस्मि। यादसां जलचराणां पतिर्वरुणोऽस्मि। पितॄणां मुख्यः अर्यमा चास्मि। चकारेण सर्वेषां पितृरूपत्वमपि ज्ञापितम्। संयमतां नियमं कुर्वतां मुख्यो यमोऽस्मि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/29_anantashchAsmi_nA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.29॥ **अनन्त इति।** नागानां निर्विषाणां राजा अनन्तः शेषोऽस्मि। यादसां जलचराणां राजा वरुणोऽस्मि। पितॄणां राजा अर्यमास्मि। संयमतां नियमनं कुर्वतां मध्ये यमोऽस्मि।
-
 </details>
 
 </div>

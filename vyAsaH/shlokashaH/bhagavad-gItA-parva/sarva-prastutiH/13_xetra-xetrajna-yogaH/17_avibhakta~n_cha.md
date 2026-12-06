@@ -521,6 +521,12 @@ It is undivided in the different bodies, It is one like the âkâsa. Still, it a
 तरितमिव स्थितं अंतर्दृष्टीनां तत् ज्ञेयं अंतिके समीपे स्वरूपमेव स्थितं भवति ।  
 उक्तं क्षेत्रज्ञानज्ञेयस्वरूपं सफलमुप-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥13.17॥ किंच **-- अविभक्तमिति।** भूतेषु स्थावरजङ्गमात्मकेषु अविभक्तं कारणात्मना अभिन्नं; कार्यात्मना विभक्तं च भिन्नमिवावस्थितं च। समुद्राज्जातं फेनादि समुद्रादन्यन्न भवति तत्पूर्वोक्तं स्वरूपं च ज्ञेयम्। भूतानां भर्तृ च पोषकं स्थितिकाले; प्रलयकाले च ग्रसिष्णु ग्रसनशीलम्; सृष्टिकाले च प्रभविष्णु नानाकार्यात्मना प्रभवनशीलम्।
+
+</details>
 </details>
 
 </div>
@@ -528,11 +534,6 @@ It is undivided in the different bodies, It is one like the âkâsa. Still, it a
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥13.17॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 It is inside and outside all beings; it is unmoving as well as moving; being very subtle it is incomprehensible; it remains far and near.
@@ -573,6 +574,11 @@ V. As if it were, &c., : to the ignorant Brahman seems divisible matter, not rea
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अविभक्तं विभक्तेषु विभक्तमिव संस्थितम् ।  
@@ -594,16 +600,6 @@ V. As if it were, &c., : to the ignorant Brahman seems divisible matter, not rea
 
 ॥13.17॥ किञ्च -- अविभक्तमिति। भूतेषु स्थावरजङ्गमेषु स्वलीलार्थस्वस्वरूपात्मकत्वेन सर्वस्य प्रकटितत्वात् अभिन्नं रसार्थं द्वितीयरूपेण कृतत्वात् विभक्तमिव भिन्नमिव स्थितम्। इवपदेन स्वेच्छया तथा प्रदर्शयतीति ज्ञापितम्। किञ्च तत् पूर्वोक्तं ज्ञेयं भूतानां भर्तृ रक्षकं पोषकम्। भर्तृपदेन रमणशीलत्वं ज्ञापितं; तेन रमणार्थमेव स्थितिकाले रक्षकमित्यर्थः। वियोगात्मकप्रलयकाले ग्रसिष्णु ग्रसनशीलं; स्वस्मिन्नवरोधकमित्यर्थः। च पुनः सृष्टिकाले लीलात्मकरसदानात्मके प्रभविष्णु नानास्वरूपैः प्रभवनशीलम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/13_xetra-xetrajna-yogaH/17_avibhakta~n_cha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥13.17॥ किंच **-- अविभक्तमिति।** भूतेषु स्थावरजङ्गमात्मकेषु अविभक्तं कारणात्मना अभिन्नं; कार्यात्मना विभक्तं च भिन्नमिवावस्थितं च। समुद्राज्जातं फेनादि समुद्रादन्यन्न भवति तत्पूर्वोक्तं स्वरूपं च ज्ञेयम्। भूतानां भर्तृ च पोषकं स्थितिकाले; प्रलयकाले च ग्रसिष्णु ग्रसनशीलम्; सृष्टिकाले च प्रभविष्णु नानाकार्यात्मना प्रभवनशीलम्।
-
 </details>
 
 </div>

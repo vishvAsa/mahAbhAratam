@@ -28,9 +28,9 @@ title = "46 यदि मामप्रतीकारमशस्त्रम�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -144,6 +144,13 @@ It would be better for me, if the sons of Dhritarâshtra, with arms in hand, sho
 
 एवं सन्तप्तो मृत्युमेवाऽऽशासानोऽर्जुन आह--यदीति । यदि शस्त्रपाणयो धार्तराष्ट्रा अप्रतीकारं प्रतियुद्धमकुर्वाणं मामशस्त्रं रणे सङ्ग्रामे हन्युर्हनिष्यन्ति चेत्तर्हि तद्धननं मे मम क्षेमतरं पापस्यानुत्पत्तेर्हेतोरत्यन्तं हिततरं भवेत् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.46॥** एवं सन्तप्तः सन् मृत्युम् एवाशंसमान आह यदि माम् इत्य् आदि । अप्रतीकारं तुष्णीम् उपविष्टं मां यदि हनिष्यन्ति तर्हि तद्-धननं मम क्षेमतरम् अत्यन्तं हितं भवेत् पापानिष्पत्तेः ॥४५॥
+
+</details>
+
 </details>
 </details>
 
@@ -183,16 +190,6 @@ It would be better for me, if the sons of Dhritarâshtra, with arms in hand, sho
 
 ॥1.46॥ ननु त्वं चेन्न हनिष्यसि तदैते त्वां हनिष्यन्त्येवेति चेत्तत्राह यदि मामिति। धार्त्तराष्ट्रा अन्धापत्यानि यदि वा अप्रतीकारमकृतप्रतीकारमशस्त्रं शस्त्ररहितं मां शस्त्रपाणयः सन्तो हन्युः हनिष्यन्ति तन्मे क्षेमतरं भवेत् कल्याणरूपं भवेदित्यर्थः। पूर्वकृतव्यवसायप्रायश्चित्तरूपं भवेदित्यर्थः। अजिघांसन्तं मां हनिष्यन्ति चेत्तदा क्षेमरूपं भवेत् तव सन्निधौ मरणे च क्षेमतरं भवेदिति भावः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/46_yadi_mAmapratIkAr.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.46॥** एवं सन्तप्तः सन् मृत्युम् एवाशंसमान आह यदि माम् इत्य् आदि । अप्रतीकारं तुष्णीम् उपविष्टं मां यदि हनिष्यन्ति तर्हि तद्-धननं मम क्षेमतरम् अत्यन्तं हितं भवेत् पापानिष्पत्तेः ॥४५॥
-
 </details>
 
 </div>
@@ -309,7 +306,7 @@ _धर्मस्य जयोऽस्तु ; अधर्मस्य न�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.46 यदि if; माम् me; अप्रतीकारम् unresisting; अशस्त्रम् unarmed; शस्त्रपाणयः with weapons in hand; धार्तराष्ट्राः the sons of Dhritarashtra; रणे in the battle हन्युः should slay; तत् that; मे of me; क्षेमतरम् better; भवेत् would be.No Commentary.
+1.46 यदि if; माम् me; अप्रतीकारम् unresisting; अशस्त्रम् unarmed; शस्त्रपाणयः with weapons in hand; धार्तराष्ट्राः the sons of Dhritarashtra; रणे in the battle हन्युः should slay; तत् that; मे of me; क्षेमतरम् better; भवेत् would be.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -361,9 +358,9 @@ If the sons of Dhritarâshtra, weapon in hand,should slay me, unresisting, unarm
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-If the sons of Dhṛîtarâṣhṭra, weapon-in-hand, should slay me, unresisting, unarmed, in the battle, that would for me be the better. (46)
+If the sons of Dhṛîtarâṣhṭra, weapon-in-hand, should slay me, unresisting, unarmed, in the battle, that would for me be the better. (46)
 
-**यदि** if; **मां** me;**अप्रतीकारं** without retaliation (unresisting); **अशस्त्रं** weaponless; **शस्त्रपाणयः** = **शस्त्राणि पाणिषु येषां ते** weapons, in hands, whose, they; **धार्तराष्ट्राः** the sons of Dhṛîtarâṣhṭra; **रणे** in the battle; **हन्युः** may slay; **तत्** that; **मे** of me; **क्षेमतरं**better; **भवेत्** would be .
+**यदि** if; **मां** me;**अप्रतीकारं** without retaliation (unresisting); **अशस्त्रं** weaponless; **शस्त्रपाणयः** = **शस्त्राणि पाणिषु येषां ते** weapons, in hands, whose, they; **धार्तराष्ट्राः** the sons of Dhṛîtarâṣhṭra; **रणे** in the battle; **हन्युः** may slay; **तत्** that; **मे** of me; **क्षेमतरं**better; **भवेत्** would be .
 </details>
 </details>
 

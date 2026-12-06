@@ -247,6 +247,12 @@ That which is offered, O best of the Bharatas, with a view to reward and for ost
 
 अभिसन्धायेति । अभिसन्धाय तु फलं ऽ एतत्फलं मे स्यात् ऽ इत्यभिसन्धाय सङ्कल्प्य दम्भार्थमपि चैव यद्धार्मिकत्वख्यापनार्थमेव यो यज्ञ इज्यते निर्वर्त्यते तं यज्ञं राजसं विद्धि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.12॥ राजसं यज्ञमाह **-- अभिसंधायेति।** फलमभिसंधायोद्दिश्य यस्त्विज्यते यज्ञः क्रियते; दम्भार्थं स्वमहत्त्वख्यापनार्थं; यज्ञं राजसं विद्धि।
+
+</details>
 </details>
 
 </div>
@@ -254,11 +260,6 @@ That which is offered, O best of the Bharatas, with a view to reward and for ost
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.12॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 But that which is performed with the hope of some reward, as also for ostentation, O the foremost of Bharatas, understand that Yagna to be Rajasa.
@@ -315,6 +316,11 @@ But that which is performed with the hope of some reward, as also for ostentatio
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[१३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -330,24 +336,9 @@ But that which is performed with the hope of some reward, as also for ostentatio
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.12॥ राजसं यज्ञमाह **-- अभिसंधायेति।** फलमभिसंधायोद्दिश्य यस्त्विज्यते यज्ञः क्रियते; दम्भार्थं स्वमहत्त्वख्यापनार्थं; यज्ञं राजसं विद्धि।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/17_shraddhA-traya-vibhA/12_abhisandhAya_tu.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
-
-<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
-
-नोथिन्ग् ॥१२॥
-</details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
@@ -465,7 +456,7 @@ The sacrifice offered with a view verily to fruit, and also indeed for selfglori
 
 The sacrifice offered with a view verily to fruit, and also indeed for self-glorification, O best of the Bharatas; know thou that to be of passion.(12)
 
-**अभिसंधाय** having aimed at; **तु** indeed; **फलं** fruit; **दंभार्थम् = दंभस्य अर्थे** of hypocrisy, for the sake; **अपि** also; **एव** even; **च** and; **यत्** which; **इज्यते** is offered; **भरतश्रेष्ठ** O best of the Bharatas; **तं** that; **यज्ञं** sacrifice; **विद्धि** know; **राजसम्** râjasic.
+**अभिसंधाय** having aimed at; **तु** indeed; **फलं** fruit; **दंभार्थम् = दंभस्य अर्थे** of hypocrisy, for the sake; **अपि** also; **एव** even; **च** and; **यत्** which; **इज्यते** is offered; **भरतश्रेष्ठ** O best of the Bharatas; **तं** that; **यज्ञं** sacrifice; **विद्धि** know; **राजसम्** râjasic.
 </details>
 </details>
 

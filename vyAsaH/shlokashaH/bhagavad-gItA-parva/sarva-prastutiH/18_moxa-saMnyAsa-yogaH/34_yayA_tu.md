@@ -439,6 +439,12 @@ Dharma &c.: when a person is firmly convinced at heart that dharma, pleasure and
 
 यया त्विति । यया तु धर्मकामार्थान्धारयते बिभर्ति । प्रसङ्गेन प्रसक्त्या, न तु नित्यमित्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.34॥ राजसीं धृतिमाह **-- यया त्विति।** यया तु धृत्या धर्मार्थकामान्प्राधान्येन धारयते न विमुञ्चति तत्प्रसङ्गेन फलाकाङ्क्षी च भवति सा राजसी धृतिः।
+
+</details>
 </details>
 
 </div>
@@ -446,11 +452,6 @@ Dharma &c.: when a person is firmly convinced at heart that dharma, pleasure and
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/34_yayA_tu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.34॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That Dhriti by which he holds up the thoughts of Dharma, Kama and Artha, and with great attachment wishes for the fruits, that Dhriti, O Partha, is of the Râjasa character.
@@ -490,6 +491,11 @@ V. Dharma: the duties enjoined upon man. Kama: desire; the fulfilment of desires
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[३५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -506,16 +512,6 @@ V. Dharma: the duties enjoined upon man. Kama: desire; the fulfilment of desires
 
 ॥18.34॥ राजसीमाह -- ययेति। तु पुनः; हे अर्जुन नाम्नैव मुक्त्यधिकारिन् यया धृत्या फलाकाङ्क्षी फलाभिलाषयुक्तः सन् प्रसङ्गेन फलप्रसङ्गेन -- न तु मद्भजनौपयिकत्वेन -- धर्मार्थकामान् धारयते पोषयति तद्बुद्ध्युक्तसाधनैः हे पार्थ सा धृतिः राजसी रजस्सम्बन्धिस्वभोगादिरूपफला; उच्यत इत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/34_yayA_tu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.34॥ राजसीं धृतिमाह **-- यया त्विति।** यया तु धृत्या धर्मार्थकामान्प्राधान्येन धारयते न विमुञ्चति तत्प्रसङ्गेन फलाकाङ्क्षी च भवति सा राजसी धृतिः।
-
 </details>
 
 </div>
@@ -612,9 +608,9 @@ But the firmness, O Arjuna, by which, from attachment desirous of fruit, one hol
 
 But the firmness, O Arjuna, by which, from attachment desirous of fruit, one holdeth fast duty, desire
 
-and wealth, that firmness, O Pârtha, is passionate. (34)
+and wealth, that firmness, O Pârtha, is passionate. (34)
 
-** यया** (by) which; **तु** indeed; **धर्मकामार्थान्** **= धर्मः च कामः च अर्थः च तान्** duty, and, pleasure, and, wealth, and, them; **धृत्या** by firmness **धारयते** holds **अर्जुन** O Arjnna; **प्रसंगेन** by attachment; **फलाकांक्षी फलस्य आकांक्षी** of fruit, desirous; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
+** यया** (by) which; **तु** indeed; **धर्मकामार्थान्** **= धर्मः च कामः च अर्थः च तान्** duty, and, pleasure, and, wealth, and, them; **धृत्या** by firmness **धारयते** holds **अर्जुन** O Arjnna; **प्रसंगेन** by attachment; **फलाकांक्षी फलस्य आकांक्षी** of fruit, desirous; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
 </details>
 </details>
 

@@ -502,6 +502,12 @@ Thus do I, penetrating the Earth, support the moving and unmoving objects. Moreo
 
 मन्त्रवर्णः- ऽयेन द्यौरुप्रा पृथिवी च दृढाऽ (तै० सं० ४।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥15.13॥ किंच **-- गामाविश्येति।** गां पृथ्वीमोजसा बलेनाधिष्ठाय अहमेव चराचराणि भूतानि धारयामि; अहमेव रसमयः सोमो भूत्वा व्रीह्याद्यौषधीः सर्वाः संवर्धयामि।
+
+</details>
 </details>
 
 </div>
@@ -511,7 +517,7 @@ Thus do I, penetrating the Earth, support the moving and unmoving objects. Moreo
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
 <details><summary>मध्वः - मूलम्</summary>
 
-॥15.12 -- 15.14॥ पूर्वोक्तमेव ज्ञानं प्रपञ्चयति -- यदादित्यगतमित्यादिना। गां भूमिम्।
+[[१२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>जयतीर्थः</summary>
@@ -568,6 +574,11 @@ V. Having become Soma: under the name of Soma so-called because of gentleness. I
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[१४-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -588,28 +599,18 @@ V. Having become Soma: under the name of Soma so-called because of gentleness. I
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/15_puruShottama-yogaH/13_gAmAvishya_cha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥15.13॥ किंच **-- गामाविश्येति।** गां पृथ्वीमोजसा बलेनाधिष्ठाय अहमेव चराचराणि भूतानि धारयामि; अहमेव रसमयः सोमो भूत्वा व्रीह्याद्यौषधीः सर्वाः संवर्धयामि।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/15_puruShottama-yogaH/13_gAmAvishya_cha.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-गां पृथ्वीम् ओजसा स्व-शक्त्याविश्याधिष्ठायाहम् एव चराचराणि भूतानि धारयामि । तथाहम् एवामृत-रसमयः सोमो भूत्वा ब्रीह्य्-आद्य्-औषधीः सर्वाः संवर्धयामि ॥१३॥
+[[१२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-गाम् इति पांशु-मुष्टि-तुल्यां गां पृथिवीम् ओजसा स्व-शक्त्याविश्य दृढीकृत्य भूतानि स्थिर-चराणि धारयामि । मन्त्र-वर्णश् चैवम् आह -- येन द्यौर् उग्रा पृथिवी च दृढा [ऋक् ८.७.३.१] इति । अन्यथासौ सिकता-मुष्टिवद्-विशीर्येण निमज्जेद् वेति भावः । तथाहम् एव रसात्मकः सोमो ऽमृतमयश् चन्द्रो भूत्वा सर्वा औषधीर् निखिला ब्रीह्य्-आद्याः पुष्णामि । स्वादु-विविध-रस-पूर्णाः करोमि । तथा च भूमिलोके स्थितस्य जीवस्य विविध-प्रासाद-बाटिका-तडागादि-क्रीडा-स्थानानि निर्माय नाना-रसान् भुञ्जानस्य तत्-तत्-साधनम् अहम् एवेति ॥१३॥
+[[१२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>

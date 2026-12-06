@@ -437,6 +437,12 @@ In future: in the coming year this wealth also shall be mine, and thereby I shal
 
 इदमद्येति । इदं द्रव्यं सुवर्णाद्यस्मिन्नहनि प्राप्तम्, इमं मनोरथं प्राप्स्येऽहम् ; मनोरथमभिमतविषयम् ; इदं धनमस्ति, इदमपि धनं भविष्यति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.13॥ तेषां मनोराज्यं कथयन्नरकप्राप्तिमाह **--** **इदमद्येति चतुर्भिः।** प्राप्स्ये प्राप्स्यामि। मनोरथं मनसः प्रियम्। शेषं स्पष्टम्। एषां त्रयाणां श्लोकानामित्यज्ञानविमोहिताः सन्तो नरके पतन्तीति चतुर्थेनान्वयः।
+
+</details>
 </details>
 
 </div>
@@ -444,11 +450,6 @@ In future: in the coming year this wealth also shall be mine, and thereby I shal
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/13_idamadya_mayA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.13॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 "To-day I have gained this and this wish I shall achieve (to-morrow); this I have got and this too shall be my wealth (my possession);
@@ -477,7 +478,7 @@ In future: in the coming year this wealth also shall be mine, and thereby I shal
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.13 See Coment under 16.16
+[[१६-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -499,23 +500,13 @@ In future: in the coming year this wealth also shall be mine, and thereby I shal
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/13_idamadya_mayA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.13॥ तेषां मनोराज्यं कथयन्नरकप्राप्तिमाह **--** **इदमद्येति चतुर्भिः।** प्राप्स्ये प्राप्स्यामि। मनोरथं मनसः प्रियम्। शेषं स्पष्टम्। एषां त्रयाणां श्लोकानामित्यज्ञानविमोहिताः सन्तो नरके पतन्तीति चतुर्थेनान्वयः।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/16_daivAsura-sampad-vib/13_idamadya_mayA.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-तेषां धनाशानुवृत्तिं मनोराज्योक्त्या विवृण्वन् नरक-निपातम् आह इदम् इति चतुर्भिः । इदं क्षेत्रं पशु-पुत्रादि मयैवाद्य स्व-धी-बलेन लब्धम् । इमं मनोरथं मनः-प्रियम् अर्थम् अहम् एव स्व-बलेन प्राप्स्यामि, स्वबलेनैव लब्धम् इदं धनं मम सम्प्रत्य् अस्ति । इदम् इष्यमाणं धनम् आगामि-वर्षे मद्-बलेनैव मे भविष्यति । न त्व् अदृष्ट-बलेन ईश्वर-प्रसादेन वेत्य् अर्थः । एवं धन-तृष्णां प्रपञ्च्य दुष्टं भावं प्रपञ्चयति असाव् इति । यज्ञ-दत्ताख्यो ऽसौ शत्रुर् मयातिबलिना हतः । अपरान् अपि शत्रून् अहम् एव हनिष्यामि । तेषां दार-धनादि च नेष्यामीति च-शब्दात् मत्तो न को ऽपि जीवेद् इति भावः । नन्व् ईश्वरेच्छाम् अदृष्टं च केचिज् जय-हेतुम् आहुस् तत्राहअहम् एवेश्वरः स्वतन्त्रो यद् अहं भोगी स्वतो निखिल-भोग-सम्पन्नः सिद्धो ऽस्मीति । यदि कश्चिद् ईश्वरं कल्पयति । तर्हि स माम् एवेश्वरं कल्पयतु न तु मत्तो ऽन्यम् अनुपलब्धेर् इति भावः ॥१३॥
+[[१२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>

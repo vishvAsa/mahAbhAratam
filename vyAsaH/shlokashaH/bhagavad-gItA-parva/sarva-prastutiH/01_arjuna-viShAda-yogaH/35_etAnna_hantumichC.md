@@ -36,9 +36,9 @@ title = "35 एतान्न हन्तुमिच्छामि"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/35_etAnna_hantumichC.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -168,6 +168,13 @@ These, O slayer of Madhu, I do not wish to kill, though they kill me, even for t
 
 यदि कृपया त्वमेतान्न हन्यास्तर्हि त्वामेते राज्यलोभेन हनिष्यन्त्येव, अतस्त्वमेतान् हत्वा राज्यं भुंक्ष्व तत्राऽऽह सार्धेन- एतानिति । हे मधुसूदन ! एतानाचार्यादीन् घ्नतोऽप्यस्मान्घात-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥ 1.35** ननु यदि कृपया त्वमेतान्न हंसि त्वामेते राज्यलोभेन हनिष्यन्त्येव। अतस्त्वमेवैतान्हत्वा राज्यं भुङ्क्ष्व तत्राह **एतान्नेति** सार्धेन। घ्नतोऽप्यस्मान्घातयतोऽप्येतांस्त्रैलोक्यराज्यस्यापि हेतोस्तत्प्राप्त्यर्थमप्यहं हन्तुं नेच्छामि। किं पुनर्महीमात्रप्राप्त्यर्थमित्यर्थः।
+
+</details>
+
 </details>
 </details>
 
@@ -206,7 +213,7 @@ These, O slayer of Madhu, I do not wish to kill, though they kill me, even for t
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.35 – 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+[[४४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -229,29 +236,13 @@ These, O slayer of Madhu, I do not wish to kill, though they kill me, even for t
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/35_etAnna_hantumichC.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥ 1.35** ननु यदि कृपया त्वमेतान्न हंसि त्वामेते राज्यलोभेन हनिष्यन्त्येव। अतस्त्वमेवैतान्हत्वा राज्यं भुङ्क्ष्व तत्राह **एतान्नेति** सार्धेन। घ्नतोऽप्यस्मान्घातयतोऽप्येतांस्त्रैलोक्यराज्यस्यापि हेतोस्तत्प्राप्त्यर्थमप्यहं हन्तुं नेच्छामि। किं पुनर्महीमात्रप्राप्त्यर्थमित्यर्थः।  
-  
-  
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/35_etAnna_hantumichC.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-गोविन्देति । गाः सर्वेन्द्रिय-वृत्तीः विन्दसीति त्वम् एव मे मनोगतं प्रतीहीत्य् अर्थः । राज्याद्य्-अनाकाङ्क्षायां हेतुम् आह येषाम् इति । प्राणान् प्राणाशां धनानि९ धनाशाम् इति लक्सणया बोध्यम् । स्व-प्राण-व्यये ऽपि स्व-बन्धु-सुखार्था राज्य-स्पृहा स्यात् तेषाम् अप्य् अत्र नाश-प्राप्तेर् अपार्थैव युद्धे प्रवृत्तिर् इति भावः ।
-
-ननु त्वं चेत् कारुणिकस् एतान् न हन्यास् तर्हि ते स्व-राज्यं निष्कण्टकं कर्तुं त्वाम् एव हन्युर् इति चेत् तत्राह् एतान् इति । मां घ्नतो ऽपि हिंसतो ऽप्य् एतान् हन्तुम् अहं नेच्छामि । त्रैलोक्य-राज्यस्य प्राप्तये ऽपि किं पुनर् भू-मात्रस्य ।
-
-नन्व् अन्वयान् हित्वा धृतराष्ट्र-पुत्रा एव हन्तव्या, बहु-दुःख-दातॄणां तेषां घाते सुख-सम्भवाद् इति चेत् तत्राह निहत्येति । धार्तराष्ट्रान् दुर्योधनादीन् निहत्य स्थितानां नः पाण्डावानां का प्रीतिः प्रसन्नता स्यान् न कापीति अचिर-सुखाभास-स्पृहया चिरतर-नरक-हेतु-भ्राऋहो न योग्य इति भावः । हे जनार्दनेति यद्य् एते हन्तव्यास् तर्हि भूभारापहारी त्वम् एव तान् हहि परेशस्य ते पाप-गन्ध-सम्बन्धो न भवेद् इति व्यज्यते ॥३२-३५॥
+[[३३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>
@@ -344,7 +335,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.35 एतान् these; न not; हन्तुम् to kill; इच्छामि (I) wish; घ्नतःअपि even if they kill me; मधुसूदन O Madhusudana (the slayer of Madhu; a demon); अपि even; त्रैलोक्यराज्यस्य dominion over the three worlds; हेतोः for the sake of; किम् how; नु then; महीकृते for the sake of the earth.No Commentary.
+1.35 एतान् these; न not; हन्तुम् to kill; इच्छामि (I) wish; घ्नतःअपि even if they kill me; मधुसूदन O Madhusudana (the slayer of Madhu; a demon); अपि even; त्रैलोक्यराज्यस्य dominion over the three worlds; हेतोः for the sake of; किम् how; नु then; महीकृते for the sake of the earth.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -376,9 +367,9 @@ These I do not wish to kill, though myselfslain, O Madhusûdana[^20],even for th
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth? (35)
+These I do not wish to kill, though myself slain, O Madhusûdana, even for the sake of the kingship of the three worlds; how then for earth? (35)
 
-**एतान्** these; **न** not; **हेतुम्** to kill; **इच्छामि** (I) wish; **घ्नतः** slaying; **अपि** although; (i. e. although they be slaying me) **मधुसूदन** O Madhûshdana; **अपि** even; **त्रैलोक्यराज्यस्य = त्रैलोक्यस्य राज्यस्य** of three worlds, of kingdom; **हेतोः** of cause (for the sake of); **किं** how; **नु** then; **महीकृते** = **मह्याः कृते** of earth, for the sake.
+**एतान्** these; **न** not; **हेतुम्** to kill; **इच्छामि** (I) wish; **घ्नतः** slaying; **अपि** although; (i. e. although they be slaying me) **मधुसूदन** O Madhûshdana; **अपि** even; **त्रैलोक्यराज्यस्य = त्रैलोक्यस्य राज्यस्य** of three worlds, of kingdom; **हेतोः** of cause (for the sake of); **किं** how; **नु** then; **महीकृते** = **मह्याः कृते** of earth, for the sake.
 </details>
 </details>
 
@@ -389,14 +380,12 @@ These I do not wish to kill, though myself slain, O Madhusûdana, even for the 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-॥1.34 -- 1.35॥ (टिप्पणी प॰ 24.1) आचार्य, पिता, पुत्र और उसी प्रकार पितामह, मामा, ससुर, पौत्र, साले तथा अन्य जितने भी सम्बन्धी हैं, मुझपर प्रहार करने पर भी मैं इनको मारना नहीं चाहता, और हे मधुसूदन! मुझे त्रिलोकी का राज्य मिलता हो, तो भी मैं इनको मारना नहीं चाहता, फिर पृथ्वीके लिये तो (मैं इनको मारूँ ही) क्या;
+[[३४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-॥1.35॥***व्याख्या--***\[भगवान् आगे सोलहवें अध्यायके इक्कीसवें श्लोकमें कहेंगे कि काम, क्रोध और लोभ--ये तीनों ही नरकके द्वार हैं। वास्तवमें एक कामके ही ये तीन रूप हैं। ये तीनों सांसारिक वस्तुओं, व्यक्तियों आदिको महत्त्व देनेसे पैदा होते हैं। काम अर्थात् कामनाकी दो तरहकी क्रियाएँ होती हैं--इष्टकी प्राप्ति और अनिष्टकी निवृत्ति। इनमेंसे इष्टकी प्राप्ति भी दो तरहकी होती है--संग्रह करना और सुख भोगना। संग्रहकी इच्छाका नाम 'लोभ' है और सुखभोगकी इच्छाका नाम 'काम' है। अनिष्टकी निवृत्तिमें बाधा पड़नेपर 'क्रोध' आता है अर्थात् भोगोंकी, संग्रहकी प्राप्तिमें बाधा देनेवालोंपर अथवा हमारा अनिष्ट करनेवालोंपर, हमारे शरीरका नाश करनेवालोंपर क्रोध आता है जिससे अनिष्ट करनेवालोंका नाश करनेकी क्रिया होती है। इससे सिद्ध हुआ कि युद्धमें मनुष्यकी दो तरहसे ही प्रवृत्ति होती है --अनिष्टकी निवृत्तिके लिये अर्थात् अपने 'क्रोध' को सफल बनानेके लिये और इष्टकी प्राप्तिके लिये अर्थात् 'लोभ' की पूर्तिके लिये। परन्तु अर्जुन यहाँ इन दोनों ही बातोंका निषेध कर रहे हैं\]  
-**'आचार्याः पितरः… किं नु महीकृते'--**--अगर हमारे ये कुटुम्बीजन अपनी अनिष्ट-निवृत्तिके लिये क्रोधमें आकर मेरेपर प्रहार करके मेरा वध भी करना चाहें, तो भी मैं अपनी अनिष्ट-निवृत्तिके लिये क्रोधमें आकर इनको मारना नहीं चाहता। अगर ये अपनी इष्टप्राप्तिके लिये राज्यके लोभमें आकर मेरेको मारना चाहें, तो भी मैं अपनी इष्टप्राप्तिके लिये लोभमें आकर इनको मारना नहीं चाहता। तात्पर्य यह हुआ कि क्रोध और लोभमें आकर मेरेको नरकोंका दरवाजा मोल नहीं लेना है।  
-यहाँ दो बार **अपि** पदका प्रयोग करनेमें अर्जुनका आशय यह है कि मैं इनके स्वार्थमें बाधा ही नहीं देता तो ये मुझे मारेंगे ही क्यों; पर मान लो कि पहले इसने हमारे स्वार्थमें बाधा दी' है ऐसे विचारसे ये मेरे शरीरका नाश करनेमें प्रवृत्त हो जायँ तो भी **(घ्नतोऽपि)** मैं इनको मारना नहीं चाहता। दूसरी बात इनको मारनेसे मुझे
+[[३४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>

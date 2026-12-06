@@ -456,6 +456,12 @@ For, finding refuge in Me, they also who, O son of Pṛithâ, may be of a sinful
 भगवद्-भक्तेः जाति-कुल-वैशिष्ट्य-नियमाभावद्योतको हि शब्दः ।  
 यतः पाप-योनयो ऽपि माम् उपाश्रित्य परां गतिं यान्ति, अतः सत्कुल-प्रसूताः सदाचार-संपन्नाः परां गतिं यान्तीति किं वक्तव्यमित्याह —
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥9.32॥ आचारभ्रष्टं मद्भक्तिः पवित्रीकरोतीति किमत्र चित्रम्; यतो मद्भक्तिर्दुष्कुलानप्यनधिकारिणोऽपि संसारान्मोचयतीत्याह **-- मां हीति।** येऽपि पापयोनयः स्युः निकृष्टजन्मानोऽन्त्यजादयो भवेयुः; येऽपि वैश्याः केवलं कृष्यादिनिरताः; स्त्रियः; शूद्रादयश्चाध्ययनादिरहिताः; तेऽपि मां व्यपाश्रित्य संसेव्य परां गतिं यान्ति। हि निश्चितम्।
+
+</details>
 </details>
 
 </div>
@@ -463,11 +469,6 @@ For, finding refuge in Me, they also who, O son of Pṛithâ, may be of a sinful
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/32_mAM_hi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥9.32॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Partha, indeed even those who are of sinful birth, viz., women, Vaisyas and Sudras—even they depending upon Me (having devoted themselves to Me) attain to the highest goal.
@@ -571,16 +572,6 @@ The present sentence \[of the Lord\] intends to glorify the twice-born and membe
 
 ॥9.32॥ नन्वेवं भक्ते हीनाधिकारित्वं स्यादित्यत आह -- मां हीति। हे पार्थ मातृसम्बन्धेनोत्पन्नभक्तिरूप हीति निश्चयेन मां व्यपाश्रित्य विशेषेण आश्रित्य संसेव्य ये पापयोनयोऽपि स्युः नीचयोनयः अन्त्यजादयो म्लेच्छादयश्च; स्त्रियः परतन्त्रैकयोनयः; वैश्याः केवलं कृष्यादिपरा उदरम्भराः; तथा शूद्राः शोकेन द्रवीभूता अनुपदेश्याः तेऽपि परां गतिं मोक्षं सायुज्यं यान्ति प्राप्नुवन्तीत्यर्थः। तत्रये इतिपदेन स्वसेवार्थोत्पादितातिरिक्ता इति ज्ञापितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/09_rAja-vidyA-rAja-guhy/32_mAM_hi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥9.32॥ आचारभ्रष्टं मद्भक्तिः पवित्रीकरोतीति किमत्र चित्रम्; यतो मद्भक्तिर्दुष्कुलानप्यनधिकारिणोऽपि संसारान्मोचयतीत्याह **-- मां हीति।** येऽपि पापयोनयः स्युः निकृष्टजन्मानोऽन्त्यजादयो भवेयुः; येऽपि वैश्याः केवलं कृष्यादिनिरताः; स्त्रियः; शूद्रादयश्चाध्ययनादिरहिताः; तेऽपि मां व्यपाश्रित्य संसेव्य परां गतिं यान्ति। हि निश्चितम्।
-
 </details>
 
 </div>

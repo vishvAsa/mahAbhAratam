@@ -493,6 +493,12 @@ Moreover,
 
 ऽअकीर्ति चापि भूतानिऽ इत्यादिना ऽततो दुःखतरं नु किम्ऽ इत्यन्तेन च श्लोकत्रयेण रुधिरप्रदिग्धपदसूचितं युद्धपक्षेऽपयशो निरस्तम् । इदानीम् ऽन चैतद्विद्मः कतरन्नो गरीयःऽ इत्येतत्त्रिभिरुक्तं निरस्यति—
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.34॥ किंच **अकीर्तिमिति।** अव्ययां शाश्वतीम्। संभावितस्य बहुमानितस्याकीर्तिर्मरणादतिरिच्यतेऽधिकतरा भवति।
+
+</details>
 </details>
 
 </div>
@@ -535,6 +541,11 @@ A. Arjuna expects other people to think that he retires from the battlefield on 
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[३७-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अकीर्तिं चापि भूतानि कथयिष्यन्ति तेऽव्ययाम् ।  
@@ -556,16 +567,6 @@ A. Arjuna expects other people to think that he retires from the battlefield on 
 
 ॥2.34॥ किञ्च पापात्परलोकनाश एव भविष्यतीति न किन्त्विह लोकेऽप्यपकीर्तिर्भविष्यतीत्याह अकीर्तिं चापीति। भूतानि अपि ते अकीर्तिमव्ययां सदानुवर्त्तमानां कथयिष्यन्ति। भूतानीति नपुंसकलिङ्गकथनेन तथा कथनायोग्या अपि कथयिष्यन्तीति व्यञ्जितम्। नन्वकीर्तिकथनेन किं स्यादित्यत आह सम्भावितस्येति। सम्भावितस्य युद्धादौ अकीर्तिः मरणात् अतिरिच्यते अधिका भवतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/34_akIrti~n_chApi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.34॥ किंच **अकीर्तिमिति।** अव्ययां शाश्वतीम्। संभावितस्य बहुमानितस्याकीर्तिर्मरणादतिरिच्यतेऽधिकतरा भवति।  
-
 </details>
 
 </div>

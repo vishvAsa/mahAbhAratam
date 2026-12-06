@@ -28,6 +28,11 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/15_pAnchajanyaM_hRSh.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.15॥ दिव्यत्वोक्ति-दर्शित-शङ्खातिशय-वैशद्याय पाञ्चजन्य--देवदत्त-सञ्ज्ञोक्तिः।  
@@ -41,11 +46,6 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 घोषस्य शस्त्रादिवद् हृदय-विदारणत्वं कथम् इत्य् अत्राह -- **अद्यैवेति**।  
 स्व-बलस्य विजयित्वम् अध्यवस्यतां तन्-नाश-बुद्धिर् एव हि हृदय-भेद इति भावः।  
 धार्तराष्ट्र-विजय-बुभुत्सया पृच्छते धृतराष्ट्राय प्राग्-उक्त-प्रकारेण तद्-अपजय-सूचकम् एव सञ्जयो ऽकथयद् इत्याह -- **एवम्** इति।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -153,6 +153,13 @@ Hrishîkesa blew the Pâñchajanya, and Arjuna blew the Devadatta. Bhîma, (the 
 
 तदेव विभागेन दर्शयन्नाह- पाञ्चजन्यमिति । हृषीकाणामिन्द्रियाणामीशोऽधिष्ठाता लीलगृहीतदेहो भगवान् विष्णुः । पाञ्चजन्यं पञ्चजनाह्वयदैत्यदेहोद्भवं, धनञ्जयो देवदत्तं, वृकोदरो भीमं घोरं कर्म यस्य सः भीमकर्मा महाशङ्खं पौण्ड्रं दध्मौ, आपूरितवान् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.15॥** तदेव विभागेन दर्शयन्नाह **पाञ्चजन्यमिति।** पाञ्चजन्यादीनि श्रीकृष्णादिशङ्खानां नामानि। भीमं घोरं कर्म यस्य सः वृकवदुदरं यस्य स वृकोदरो महाशङ्खं पौण्ड्रं दध्माविति।
+
+</details>
+
 </details>
 </details>
 
@@ -214,17 +221,6 @@ Hrishikesa (the ruler of the senses) blew his Panchajanya and Dhananjaya his Dev
   
 तत्तद्गुणविशिष्टास्तत्तदुपाख्यानैरवगन्तव्याः। सर्वेषामिन्द्रियप्रवर्त्तकस्य युद्धप्रवृत्तौ सर्वेन्द्रियाणि स्वत एव प्रवर्त्तेरन्निति हृषीकेश इत्युक्तम्। धनञ्जयः देवदत्तं वादितवान्। धनं जयोऽस्य जये यस्येति वा। पौण्ड्रं महाशङ्खं स्वरूपतो गुरुतरं भीमकर्मा भयानककर्मकर्ता वृकोदरो भीमसेनो दध्मौ वादितवान्। भक्तिर्ज्ञानं सवैराग्यं प्रज्ञा मेधा धृतिः स्थितिः। योगः प्राणो बलं चैव वृकोदर इति स्मृतः। एतद्दशात्मको वायुस्तस्माद्भीमस्तदात्मकः। इति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/15_pAnchajanyaM_hRSh.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.15॥** तदेव विभागेन दर्शयन्नाह **पाञ्चजन्यमिति।** पाञ्चजन्यादीनि श्रीकृष्णादिशङ्खानां नामानि। भीमं घोरं कर्म यस्य सः वृकवदुदरं यस्य स वृकोदरो महाशङ्खं पौण्ड्रं दध्माविति।  
-  
-
 </details>
 
 </div>
@@ -316,7 +312,7 @@ Hrishikesa (the ruler of the senses) blew his Panchajanya and Dhananjaya his Dev
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.15 पाञ्चजन्यम् (the conch named) Panchajanya; हृषीकेशः (the Lord of the senses) Krishna; देवदत्तम् (the conch named) Devadatta; धनञ्जयः (the victor of wealth) Arjuna; पौण्ड्रम् (the conch named) Poundra; दध्मौ blew; महाशङ्खम् great conch; भीमकर्मा doer of terrible dees; वृकोदरः (having the belly of a wolf) Bhima.No Commentary.
+1.15 पाञ्चजन्यम् (the conch named) Panchajanya; हृषीकेशः (the Lord of the senses) Krishna; देवदत्तम् (the conch named) Devadatta; धनञ्जयः (the victor of wealth) Arjuna; पौण्ड्रम् (the conch named) Poundra; दध्मौ blew; महाशङ्खम् great conch; भीमकर्मा doer of terrible dees; वृकोदरः (having the belly of a wolf) Bhima.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -350,9 +346,9 @@ Pânchajanya by Hrishîkesha, and Devadattaby Dhananjaya[^12].[^12]Vrikodara[^14
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Pânchajanya by Hṛiṣhîkesha, and Devadatta by Dhanañjaya.³ Vṛikodara[^6], of terrible deeds, blew his mighty conch, Paundra ; (15)
+Pânchajanya by Hṛiṣhîkesha, and Devadatta by Dhanañjaya.³ Vṛikodara[^6], of terrible deeds, blew his mighty conch, Paundra ; (15)
 
-[^6]: "Bhîma ; the meaning of the name of his conch is doubtful."
+[^6]: "Bhîma ; the meaning of the name of his conch is doubtful."
 
 **पांचजन्यं** Pânchajanya ;**हृषीकेशः = हृषीकाणाम् ईशः** of the senses, the lord ; **देवदत्तं** Devadatta ; **धनंजयः = धनं जयति इति** wealth, wins, thus ; **पौड्रं** Paundra ; **दध्मौ**blew ; **महाशंखं** great conch ; **भीमकर्मा = भीमं कर्म यस्य सः** fearful, deed, whose, he; **वृकोदरः = वृकस्य इव उदरं यस्य सः** a wolf 's, like, stomach, whose, he.
 </details>

@@ -271,6 +271,12 @@ It: what I have told thee. Heard: have you heard it without distraction and unde
 
 कच्चिदिति । कच्चिदिति प्रश्ने । यथोक्तं श्रुतमिति सम्बन्धः । अज्ञानमनिश्चयस्तन्निमित्तः संशयः सम्मोहः स कच्चित्प्रणष्टः ? ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.72॥ सम्यग्बोधानुत्पत्तौ पुनरुषदेक्ष्यामीत्याशयेनाह **-- कच्चिदिति।** कच्चिदिति प्रश्नार्थे। अज्ञानसंमोहः तत्त्वाज्ञानकृतो विपर्ययः। स्पष्टमन्यत्।
+
+</details>
 </details>
 
 </div>
@@ -278,11 +284,6 @@ It: what I have told thee. Heard: have you heard it without distraction and unde
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/72_kachchidetachChru.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.72॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Has this been heard, O Partha, by thee with mind concentrated? Has thy great delusion caused by Nescience been destroyed, O Dhananjaya.
@@ -338,16 +339,6 @@ A. Thus questioned Arjuna replies.
 
 ॥18.72॥ एवं संसारमुक्तिः शुभलोकप्राप्तिश्च मोहनाशो भवति; स च भगवन्मुखाच्छ्रवणेऽर्जुनस्यैव ततः पुनर्युद्धादिकरणात्तदा कथमन्यस्य भवेत् इति बहिर्मुखशङ्कामपनुदन् भगवानर्जुनं पृच्छति -- कश्चिदेतदिति। हे पार्थ श्रद्धयैतच्छ्रवणयोग्य कच्चिदिति प्रश्नार्थः। त्वया एकाग्रेण चेतसा प्रणिहितेन मनसा एतन्मयोक्तं श्रुतं तेन श्रवणेन हे धनञ्जय ते अज्ञानसम्मोहः अज्ञानेन मत्स्वरूपेङ्गिताज्ञानेन जनितो यः सम्मोहः आसुरमारणजपापोत्पत्तिरूपः सम्यक्प्रकारको मोहो भ्रमो नष्टः। ते तवेत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/72_kachchidetachChru.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.72॥ सम्यग्बोधानुत्पत्तौ पुनरुषदेक्ष्यामीत्याशयेनाह **-- कच्चिदिति।** कच्चिदिति प्रश्नार्थे। अज्ञानसंमोहः तत्त्वाज्ञानकृतो विपर्ययः। स्पष्टमन्यत्।
-
 </details>
 
 </div>

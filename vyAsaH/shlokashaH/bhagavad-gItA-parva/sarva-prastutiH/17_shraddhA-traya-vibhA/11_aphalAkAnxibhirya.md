@@ -386,6 +386,12 @@ That they should merely worship : that their duty lies in the mere performance o
 
 अफलेति । यष्टव्यमेवेति मनः कृत्वा यज्ञः सात्त्विकः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.11॥ यज्ञोऽपि त्रिविधः तत्र सात्त्विकं यज्ञमाह  ***-- अफलाकाङ्क्षिभिरिति त्रिभिः।*** फलाकाङ्क्षारहितैः पुरुषैर्विधिना दृष्ट आवश्यकतया विहितो यो यज्ञ इज्यतेऽनुष्ठीयते स सात्त्विको यज्ञः। कथमिज्यते यष्टव्यमेवेति यज्ञानुष्ठानमेव कार्यं नान्यत्फलं साधनीयमित्येवं मनः समाधाय। एकाग्रं कृत्वेत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -393,11 +399,6 @@ That they should merely worship : that their duty lies in the mere performance o
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.11॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 It is the Sâtvika yagna which is performed as prescribed in Sastra by those that do not desire the fruit, with the resolution of mind that sacrifices ought to be made by all means.
@@ -428,6 +429,11 @@ It is the Sâtvika yagna which is performed as prescribed in Sastra by those tha
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[१३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -444,16 +450,6 @@ It is the Sâtvika yagna which is performed as prescribed in Sastra by those tha
 
 ॥17.11॥ आहारानन्तरं यज्ञस्य प्रतिज्ञातत्वात् \[17।7\] त्रिविधयज्ञरूपमाह -- अफलेति। न विद्यतेऽन्यत्फलं यस्मात्तादृशः स्वयमेव फलरूपो भगवत्प्रसादस्तदाकाङ्क्षिभिः पुरुषैः विधिना अवश्यकर्त्तव्यत्वेन दृष्टो बोधितो यो यज्ञो भगवदाज्ञप्तत्वात्यष्टव्यमेव; न तु फलानुसन्धानेन इति मनः समाधाय निश्चलं कृत्वा इज्यते अनुष्ठीयते स यज्ञः सात्त्विक इत्यर्थः। एतादृग्यज्ञकर्ता सात्त्विको ज्ञेयः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/11_aphalAkAnxibhirya.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.11॥ यज्ञोऽपि त्रिविधः तत्र सात्त्विकं यज्ञमाह  ***-- अफलाकाङ्क्षिभिरिति त्रिभिः।*** फलाकाङ्क्षारहितैः पुरुषैर्विधिना दृष्ट आवश्यकतया विहितो यो यज्ञ इज्यतेऽनुष्ठीयते स सात्त्विको यज्ञः। कथमिज्यते यष्टव्यमेवेति यज्ञानुष्ठानमेव कार्यं नान्यत्फलं साधनीयमित्येवं मनः समाधाय। एकाग्रं कृत्वेत्यर्थः।
-
 </details>
 
 </div>
@@ -558,9 +554,9 @@ The sacrifice which is offered by men without desire for fruit, as enjoined by t
 
 The sacrifice which is offered by men without desire for fruit as enjoined by the ordinances, under the firm belief that sacrifice is a duty, that is pure.(11)
 
-**अफलाकांक्षिाभिः = न फलस्य कांक्षिभिः** not, of fruit, by the desirous; **यज्ञः** sacrifice; **विधिदृष्टः = विधौ** **दृष्टः** in the rule (of the Shâstra), seen (prescribed); **यः** which; **इज्यते** is offered; **यष्टव्यम्**
+**अफलाकांक्षिाभिः = न फलस्य कांक्षिभिः** not, of fruit, by the desirous; **यज्ञः** sacrifice; **विधिदृष्टः = विधौ** **दृष्टः** in the rule (of the Shâstra), seen (prescribed); **यः** which; **इज्यते** is offered; **यष्टव्यम्**
 
-ought to be offered; **एव** even; **इति** thus; **मनः** the mind; **समाधाय** having fixed; **सः** that; **सात्विकः** sâttvic.
+ought to be offered; **एव** even; **इति** thus; **मनः** the mind; **समाधाय** having fixed; **सः** that; **सात्विकः** sâttvic.
 </details>
 </details>
 

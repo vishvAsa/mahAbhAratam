@@ -34,9 +34,9 @@ title = "09 अन्ये च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/09_anye_cha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+[[१९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -180,6 +180,13 @@ And heroes, many, ready to lay down their lives for me, armed with bows and othe
 
 अन्ये चेति । अन्येऽपरे सहायत्वेन समागता भगदत्तशल्यप्रभृतयो बहवः शूरा मदर्थे मम विजयसाधनार्थं त्यक्तं जीवितं यैस्ते सर्वे युद्धविशारदा युद्धकुशलाः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.9॥** **अन्ये चेति।** मदर्थे मत्प्रयोजनार्थं जीवितं त्यक्तुमध्यवसिता इत्यर्थः। नाना अनेकानि शस्त्राणि प्रहरणसाधनानि येषां ते। युद्धे विशारदाः। निपुणा इत्यर्थः।
+
+</details>
+
 </details>
 </details>
 
@@ -240,7 +247,7 @@ And heroes, many, ready to lay down their lives for me, armed with bows and othe
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.2 1.11॥ दुर्योधनोऽपि वृकोदरादिभी रक्षितं पाण्डवानां बलं भीष्माभिरक्षितं स्वीयं च बलं विलोक्य आत्मजविजये तद्बलस्य पर्याप्ततां आत्मबलस्य तद्बिजयेऽपर्याप्ततां च आचार्ये निवेद्यान्तरेव विष्ण्णोऽभूत्।
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -251,29 +258,18 @@ And heroes, many, ready to lay down their lives for me, armed with bows and othe
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/09_anye_cha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.9॥** **अन्ये चेति।** मदर्थे मत्प्रयोजनार्थं जीवितं त्यक्तुमध्यवसिता इत्यर्थः। नाना अनेकानि शस्त्राणि प्रहरणसाधनानि येषां ते। युद्धे विशारदाः। निपुणा इत्यर्थः।  
-  
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/09_anye_cha.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-सौमदत्तिर् भूरिश्रवाः । त्यक्त-जीविता इति जीवित-त्यागेनापि यदि मद्-उपकारः स्यात् तदा तद् अपि कर्तुं प्रवृत्ता इत्य् अर्थः । वस्तुतस् तु मयैवैते निहताः पूर्वम् एव निमित्त-मात्रं भव सव्यसाचिन् इति भगवद्-उक्तेर् दुर्योधन-सरस्वती सत्यम् एवाह स्म ॥ ८-९॥
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-भवान् इति । भवान् द्रोणः । विकर्णो मद्-भ्राता कनिष्ठः । सौमदत्तिर् भूरिश्रवाः । समितिञ्जयः सङ्ग्राम-विजयीति द्रोणादीनां सप्तानां विशेषणम् । नन्व् एतावन्त एव मत्-सैन्ये विशिष्टाः किन्त्व् असङ्ख्येयाः सन्तीत्य् आह अन्ये चेति । बहवो जयद्रथ-कृतवर्म-शल्य-प्रभृतयः । त्यक्तेत्य्-आदि कर्मणि निष्ठा जीवितानि त्यक्तुं कृत-निश्चया इत्य् अर्थः । इत्थं च तेषां सर्वेषां मयि स्नेहातिरेकात् शौर्यातिरेकाद् युद्ध-पाण्डित्याच् च मद्-विजयः सिद्ध्येद् एवेति द्योत्यते ॥८-९॥
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>
@@ -361,7 +357,7 @@ And heroes, many, ready to lay down their lives for me, armed with bows and othe
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.9 अन्ये others; च and; बहवः many; शूराः heroes; मदर्थे for my sake; त्यक्तजीविताः who are ready to give up their lives; नानाशस्त्रप्रहरणाः armed with various weapons and missiles; सर्वे all; युद्धविशारदाः wellskilled in battle.No Commentary.
+1.9 अन्ये others; च and; बहवः many; शूराः heroes; मदर्थे for my sake; त्यक्तजीविताः who are ready to give up their lives; नानाशस्त्रप्रहरणाः armed with various weapons and missiles; सर्वे all; युद्धविशारदाः wellskilled in battle.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

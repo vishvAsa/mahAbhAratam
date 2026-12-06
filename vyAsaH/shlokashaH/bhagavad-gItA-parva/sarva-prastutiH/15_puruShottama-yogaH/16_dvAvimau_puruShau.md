@@ -492,7 +492,7 @@ and including all the beings which are associated with matter an with matter and
 इति  
 इति एकत्वनिर्देशः  
 एकत्वनिर्देशः  
-एकत्वनिर्देशः – फ़्फ़्फ़्फ़्They are being addressed in singular as  
+एकत्वनिर्देशः – फ़्फ़्फ़्फ़्They are being addressed in singular as  
 
 They are being addressed in singular as Purusha because Purusha because they are all associated with one limiting adjunct of the form of association with they are all associated with one limiting adjunct of the form of association with matter.
 
@@ -594,7 +594,7 @@ It is not that only one person was liberated prior to now from beginningless tim
 
 10)
 
-10) – फ़्फ़्फ़्फ़्It was earlier as, ‘Many have attained  
+10) – फ़्फ़्फ़्फ़्It was earlier as, ‘Many have attained  
 
 It was earlier as, ‘Many have attained similarity with ME in nature having got purified by the penance of knowledge of my incarnations’,
 
@@ -901,6 +901,12 @@ Distinct from these two,—the perishable and the imperishable,—and untainted 
 कूटस्थः चेतनो᳙ जीवो ऽक्षरः पुरुष उच्यते विवेकिभिर् देहातिरेकेण पुरुष-ग्रहणात् ।  
 यद् अर्थम् एतौ विवक्षितौ तद् एतत् क्षराक्षरातीतत्वेन नित्य-शुद्ध-बुद्ध-परम् आनन्द-स्वभावं परमाक्षरं क्षराक्षरोपाधि-गुण-दोषास्पृष्टत्वात् स्वस्य निष्कलं भावमुपदिशति—
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥15.16॥ इदानींतद्धाम परमं मम इति यदुक्तं तत्स्वकीयं सर्वोत्तमत्वं दर्शयति **-- द्वाविमाविति त्रिभिः।** क्षरश्चाक्षरश्चेति द्वाविमौ पुरुषौ लोके प्रसिद्धौ। तावेवाह। तत्र क्षरः पुरुषो नाम सर्वाणि भूतानि ब्रह्मादिस्थावरान्तानि शरीराणि; अविवेकिलोकस्य शरीरेष्वेव पुरुषत्वप्रसिद्धेः। कूटः शिलाराशिः पर्वत इव देहेषु नश्यत्स्वपि निर्विकारतया तिष्ठतीति कूटस्थश्चेतनो भोक्ता। स तु अक्षरः पुरुष इत्युच्यते विवेकिभिः।
+
+</details>
 </details>
 
 </div>
@@ -1014,6 +1020,11 @@ V. Kshara: perishable in respect of body. That which..... unchanging: the intell
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -1034,28 +1045,18 @@ V. Kshara: perishable in respect of body. That which..... unchanging: the intell
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/15_puruShottama-yogaH/16_dvAvimau_puruShau.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥15.16॥ इदानींतद्धाम परमं मम इति यदुक्तं तत्स्वकीयं सर्वोत्तमत्वं दर्शयति **-- द्वाविमाविति त्रिभिः।** क्षरश्चाक्षरश्चेति द्वाविमौ पुरुषौ लोके प्रसिद्धौ। तावेवाह। तत्र क्षरः पुरुषो नाम सर्वाणि भूतानि ब्रह्मादिस्थावरान्तानि शरीराणि; अविवेकिलोकस्य शरीरेष्वेव पुरुषत्वप्रसिद्धेः। कूटः शिलाराशिः पर्वत इव देहेषु नश्यत्स्वपि निर्विकारतया तिष्ठतीति कूटस्थश्चेतनो भोक्ता। स तु अक्षरः पुरुष इत्युच्यते विवेकिभिः।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/15_puruShottama-yogaH/16_dvAvimau_puruShau.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-यस्माद् अहम् एव वेदवित् तस्मात् सर्व-वेदार्थ-निष्कर्षं सङ्क्षेपेण ब्रवीमि शृणु इत्य् आह द्वाव् इमाव् इति त्रिभिः । लोके चतुर्दश-भुवनात्मके जड-प्रपञ्चे इमौ द्वौ पुरुषौ चेतनौ स्तः । कौ ताव् अत आह क्षरं स्व-स्वरूपात् क्षरति विच्युतो भवतीति क्षरो जीवः । स्व-स्वरूपान् न क्षरतीत्य् अक्षर ब्रह्मैव । एतद् वै तद् अक्षरं गार्गि ब्राह्मणा विविदिषन्ति । इति श्रुतेः । अक्षरं ब्रह्म परमम् इति स्मृतेश् च अक्षर-शब्दो ब्रह्म-वाचक एव दृष्टः । क्षराक्षरयोर् अर्थं पुनर् विशदयति सर्वाणि भूतानि एको जीव एव अनाद्य्-अविद्यया स्वरूप-विच्युतः सन् कर्म-परतन्त्रः समष्ट्य्-आत्मको ब्रह्मादि-स्थावरान्तानि भूतानि भवतीत्य् अर्थः । जात्या वा एकवचनम् । द्वितीय-पुरुषो ऽक्षरस् तु कूटस्थ एकेनैव स्वरूपेणविच्युतिमता सर्व-काल-व्यापी । एकरूपतया तु यः काल-व्यापी स कूटस्थः इत्य् अमरः ॥१६॥
+[[१५-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-बादरायणात्मना निर्णीतं वेदार्थं सङ्क्षिप्याह द्वाव् इति । लोक्यते तत्त्वम् अनेन इति व्युत्पत्तेर् लोके वेदे । द्वौ पुरुषौ प्रथितौ इमाव् इति प्रमाण-सिद्धता सूच्यते । तौ काव् इत्य् आह क्षरश् चेति । शरीर-क्षरणात् क्षरो ऽनेकावस्थो बद्धो ऽचित्-संसर्गैक-धर्म-सम्बन्धाद् एकत्वेन निर्दिष्टः । अक्षरस् तद्-अभावाद् एकावस्थो मुक्तो ऽचिद्-वियोगैक-धर्म-सम्बन्धाद् एकत्वेन निर्दिष्टः । क्षराक्षरौ स्फुटयति सर्वाणि ब्रह्मादि-स्तम्बान्तानि भूतानि क्षरः । कूतस्थः सदिअकावस्थो मुक्तस् त्व् अक्षरः । एकत्व-निर्देशः प्राग्-उक्त-युक्तेर् बोध्यः । बहवो ज्ञान-तपसा इत्य् आदेः । इदं ज्ञानम् उपाश्रित्य इत्य् आदेश् च बहुत्व-सङ्ख्याकः सः ॥१६॥
+[[१५-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>

@@ -786,6 +786,12 @@ The Supreme Lord exists, without any difference, in all living beings, from Brah
 यः अविद्यापटेन अनावृतदृष्टिः यतिः सर्वेषु संपूर्णेषु भूतेषु स्थावरजंगमेषु समं समरूपेण तिष्ठंतं तिष्ठतीति तिष्ठन् तं विद्यमानं परमेश्वरं परमात्मानं पश्यति साक्षात् अवलोकयति सः पुरुषः सम्यक् स्वरूपदर्शनात् चक्षुष्मान् सन् पश्यति अन्यः न पश्यति । कथंभूतं परमेश्वरम् । सर्वेषु भूतेषु विनश्यत्सु सत्सु नाशं गतेषु सत्सु अविनश्यन्तं न विनश्यतीति अविनश्यन् तं नाशरहितम् ।  
 प्रकृत्यैवेति । एवं प्रकृतिपुरुषविवेके किं फलति इति आह द्वाभ्याम् । यः यतिः प्रकृत्यैव कार्यकारणरूपयैव न तु आत्मना । सर्वशः सर्वप्रकारेण कर्माणि कर्तुं योग्यानि कर्माणि । कर्तुः इष्टतमानि क्रियमा-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥13.28॥ अविवेककृतं संसारोद्भवमुक्त्वा तन्निवृत्तये विविक्तात्मविषयं सम्यग्दर्शनमाह **-- सममिति।** स्थावरजङ्गमात्मकेषु भूतेषु निर्विशेषं सद्रूपेण समं यथा भवत्येवं तिष्ठन्तं परमात्मानं यः पश्यति; अतएव तेषु विनश्यत्स्वप्यविनश्यन्तं यः पश्यति स एव सम्यवपश्यति नान्यः।
+
+</details>
 </details>
 
 </div>
@@ -793,11 +799,6 @@ The Supreme Lord exists, without any difference, in all living beings, from Brah
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥13.28॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Whatever being, moving or unmoving, is born, know thou, O Chief of Bharatas, it is from the combination of Kshetra and Kshetragna, (the intelligent Prakriti and the Supreme Lord).
@@ -894,16 +895,6 @@ A. The importance of seeing Brahman equal in everything is pointed out thus :
 
 ॥13.28॥ एतदेव फलरूपत्वेन विशदयति -- सममिति। सर्वेषु प्रपञ्चान्तःपातिस्थावरजङ्गमात्मकेषु भूतेषु लीलया अनेकविधरसभोगार्थं तिष्ठन्तं रसानुभवार्थं नीचोच्चादिधर्मरहितं समं; तेषु विनश्यत्सु च अविनश्यन्तं तादृग्लीलावबोधरहितत्वाद्विनाशं प्राप्तेषु अन्यथाभावेन क्रोधादिराहित्येन तथैव लीलानुभवं कुर्वन्तं यः पश्यति; स परमेश्वरं पश्यति। अत एवंदर्शनाभावे सापराधो भवत्येव।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥13.28॥ अविवेककृतं संसारोद्भवमुक्त्वा तन्निवृत्तये विविक्तात्मविषयं सम्यग्दर्शनमाह **-- सममिति।** स्थावरजङ्गमात्मकेषु भूतेषु निर्विशेषं सद्रूपेण समं यथा भवत्येवं तिष्ठन्तं परमात्मानं यः पश्यति; अतएव तेषु विनश्यत्स्वप्यविनश्यन्तं यः पश्यति स एव सम्यवपश्यति नान्यः।
-
 </details>
 
 </div>

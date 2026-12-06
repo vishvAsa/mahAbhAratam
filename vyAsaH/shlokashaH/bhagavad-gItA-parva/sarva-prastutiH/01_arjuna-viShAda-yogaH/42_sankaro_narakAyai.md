@@ -28,14 +28,9 @@ title = "42 सङ्करो नरकायैव"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>वेदान्तदेशिकः</summary>
+<details><summary>रामानुजः</summary>
 
-॥1.42॥ **प्रदुष्यन्ति** इति कायिक-दोषोक्तिः।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -156,6 +151,13 @@ Confusion of castes leads the family of these destroyers of families also to hel
 
 सङ्कर इति । सङ्कर एषां कुलघ्नानां चापरं कुलस्यैव नरकाय भवतीति । हि यस्मादेषां कुलघ्नानां कुलहन्तॄणाम् । न केवलं तेषां कुलस्यैव नरकाय भवति, किन्तु एषां कुलघ्नानां स्वर्गारूढाः पितरो लुप्तपिण्डोदकक्रियाः सन्तः पतन्तीत्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.42॥** एवं सति सङ्कर इत्य् आदि । एषां कुल-घ्नानां पितरः पतन्ति । हि यस्मात् लुप्ताः पिण्डोदक-क्रिया येषां ते तथा ।
+
+</details>
+
 </details>
 </details>
 
@@ -193,7 +195,7 @@ Confusion of castes leads the family of these destroyers of families also to hel
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+[[४४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -212,16 +214,6 @@ Confusion of castes leads the family of these destroyers of families also to hel
 
 ॥1.42॥ सङ्कराच्च नरक एव स्यादित्याह सङ्कर इति। सङ्करः कुलस्य नरकायैव भवति। एवकारेण पापभोगानन्तरं नरकोद्धरणाद्यभावो ज्ञापितः। कुलघ्नामेषां पितरश्च पतन्ति स्वधर्मोपार्जिताजादिलोकेम्यः। हीति युक्तश्चायमर्थः। यतो लुप्तपिण्डोदकक्रियाः लुप्ताः पिण्डोदकः क्रिया येषाम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/42_sankaro_narakAyai.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.42॥** एवं सति सङ्कर इत्य् आदि । एषां कुल-घ्नानां पितरः पतन्ति । हि यस्मात् लुप्ताः पिण्डोदक-क्रिया येषां ते तथा ।
-
 </details>
 
 </div>
@@ -333,7 +325,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 1.42 सङ्करः confusion of castes; नरकाय for the hell; एव also; कुलघ्नानाम् of the slayers of the family;  
   
-कुलस्य of the family; च and; पतन्ति fall; पितरः the forefathers; हि verily; एषां their; लुप्तपिण्डोदकक्रियाः deprived of the offerings of ricall and water.No Commentary.
+कुलस्य of the family; च and; पतन्ति fall; पितरः the forefathers; हि verily; एषां their; लुप्तपिण्डोदकक्रियाः deprived of the offerings of ricall and water.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

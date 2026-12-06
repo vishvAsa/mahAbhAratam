@@ -401,6 +401,12 @@ Moreover,
 सर्वकरणद्वारकं प्रकाशरूपं ज्ञानं सत्त्वात्संजायते; अतस्तदनुरूपं सात्त्विकस्य कर्मणः प्रकाशबहुलं सुखं फलं भवति । रजसो लोभो जायते; तस्य च दुःखहेतुत्वाद्राजसस्य कर्मणो दुःखं फलं भवति । तमसस्तु प्रमादमोहाज्ञानानि भवन्ति; अतस्तामसस्य कर्मणस्तामसज्ञानादिप्रायमेव फलमिति युक्तमेवैतदित्यर्थः ।  
 इदानीं सत्त्वादिवृत्तशीलानां फलभेदमाह—
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥14.17॥ तत्रैव हेतुमाह **-- सत्त्वादिति।** सत्त्वाज्ज्ञानं संजायते। अतः सात्त्विकस्य कर्मणः प्रकाशबहुलं सुखं फलं भवति। रजसो लोभो जायते। तस्य च दुःखहेतुत्वात्; तत्पूर्वकस्य कर्मणो दुःखं फलं भवति। तमसस्तु प्रमादमोहाज्ञानानि भवन्ति। ततस्तामसस्य कर्मणोऽज्ञानप्रापकं फलं भवतीति युक्तमेवेत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -408,11 +414,6 @@ Moreover,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.17॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 From Satva knowledge is produced; and from Rajas is produced only desire; heedlessness and delusion are from Tamas, as also ignorance.
@@ -450,6 +451,11 @@ A. Though knowledge, desire, heedlessness, &c., are the product of the three Gun
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[२०-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 सत्त्वात् संजायते ज्ञानं रजसो लोभ एव च ।  
@@ -471,16 +477,6 @@ A. Though knowledge, desire, heedlessness, &c., are the product of the three Gun
 
 ॥14.17॥ ननु स्वरूपज्ञानाभावे कथं तादृक्कर्मकरणं सम्भवति इत्यत आह -- सत्त्वादिति। सत्त्वात् ज्ञानं सञ्जायते; तादृक्स्वभावविशिष्टस्यैव प्रकटनात्। तथा रजसो रजोगुणाल्लोभः पापमूलको भवतीति। तस्य च दुःखात्मकत्वात्तदेव भवति। तमसस्तामसगुणात् प्रमादमोहौ भवतः। ततस्ताभ्यां चाज्ञानमेव भवतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/14_guNa-traya-vibhAga-y/17_sattvAtsanjAyate.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥14.17॥ तत्रैव हेतुमाह **-- सत्त्वादिति।** सत्त्वाज्ज्ञानं संजायते। अतः सात्त्विकस्य कर्मणः प्रकाशबहुलं सुखं फलं भवति। रजसो लोभो जायते। तस्य च दुःखहेतुत्वात्; तत्पूर्वकस्य कर्मणो दुःखं फलं भवति। तमसस्तु प्रमादमोहाज्ञानानि भवन्ति। ततस्तामसस्य कर्मणोऽज्ञानप्रापकं फलं भवतीति युक्तमेवेत्यर्थः।
-
 </details>
 
 </div>

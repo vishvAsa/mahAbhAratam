@@ -144,11 +144,6 @@ Arjuna Said: “O MaDhu-suudhana! How can I attack and shoot arrows at Bhishma a
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.4॥ No such translation is available. Translation starts from 2.10
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥2.4॥ एवं भगवता प्रतिबोध्यमानो ऽपि शोकाभिभूत-चेतस्त्वाद-प्रतिबुध्यमानः सन्नर्जुनः स्वाभिप्रायम् एव प्रकृतं भगवन्तं प्रत्युक्तवान् **कथम् इत्य्-आदिना।** भीष्मं पितामहं द्रोणं चाचार्यं संख्ये रणे हे मधुसूदन इषुभिर् यत्र वाचापि योत्स्यामीति वक्तुम् अनुचितं  
@@ -290,6 +285,13 @@ O slayer of Madhu, how shall I assail in battle with arrows Bhīshma and Droṇa
 अहं न कातरतया युद्धादुपरतोऽस्मि किन्तु युद्धस्यान्याय्यत्वादिति प्रतिवचनमाहकथमिति । हेऽरिसूदन ! अहं सङ्ग्रामे भीष्मं च पुन द्रोणमिषुभिः कथं योत्स्यामि? यौ भीष्मद्रोणौ प्रति वाचाऽपि योत्स्यामीति वक्तुमनुचितं ताविषुभिः कथं योत्स्यामीत्यर्थः । यतस्तौ पूजाहौं ।  
 तर्हि तव स्थितिरपि न स्यादिति चेत्तत्राऽऽह - गुरूनिति । हि यस्मात् गुरून्हत्वा । गुरवः शास्त्रोपदेष्टारो मुख्यवृत्त्या, ऽप्राकृतैः संस्कृतैश्चैव गद्यपद्याक्षरैस्तथा । देशभाषादिभिः शिष्यं बोधयेत्स गुरुः स्मृतःऽ [ ] इत्युक्तत्वात्; अन्येऽपि तत्सुल्या जनकादयस्तेऽपि गुरवः, तान् महानुभावान्द्रोणादीन्गुरून् अहत्वा, परलोकविरुद्धं गुरुवधमकृत्वेह लोके भैक्ष्यं भिक्षामात्रमपि भोक्तुं श्रेय उचितम् । न केवलं परत्र दुःखं, इहापि नरकदुःखमनुभवितव्यमित्याहहत्वेति । तु पुनरर्थकामान् अर्थोऽभिलाषस्तत्परान्गुरून् हत्वा इहास्मिन्नेव शरीरे गुरूणां रुधिरेण प्रदिग्धान्प्रकर्षेण लिप्तान्ताऽऽस्रकामान्मरणानन्तरं नरके भोक्तव्यान् भोगाञ्जीवन्नेवाहं कथं भुञ्जीय भोक्ष्यामि ? इत्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.4॥ नाहं कातर्येण शुद्धादुपरतोऽस्मि किंतु युद्धस्यान्याय्यत्वादित्यर्जुन उवाच **कथमिति।** भीष्मद्रोणौ पूजायामर्हौ योग्यौ तौ प्रति कथमहं योत्स्यामि। तत्रापीषुभिः। यत्र वाचापि योत्स्यामीति वक्तुमनुचितं तत्र बाणैः कथं योत्स्यामीत्यर्थः। हे अरिसूदन शत्रुसूदन।
+
+</details>
+
 </details>
 </details>
 
@@ -329,6 +331,11 @@ Arjuna said :—O Madhusudana, how in battle shall I attack the venerable Bhishm
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[६-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 कथं भीष्ममहं संख्ये द्रोणं च मधुसूदन ।  
@@ -360,16 +367,6 @@ Arjuna said :—O Madhusudana, how in battle shall I attack the venerable Bhishm
 
 ॥2.4॥ एवमुत्तोलकभगवद्वाक्यं श्रुत्वाअहं कातर्येण युद्धान्नापक्रान्तः किन्तु धर्मबुद्ध्या इत्यर्जुनो भगवन्तं विज्ञापयामास कथमित्यादिषड्भिः। हे मधुसूदन मधुदैत्यमारणेन मथुरास्थापनेन भक्तपरिपालक अहं सङ्ख्ये सङ्ग्रामे भीष्मं द्रोणं च इषुभिः शरैः कथं प्रतियोत्स्यामि प्रतिकूलतया योत्स्यामीत्यर्थः। भीष्मस्य भक्तत्वान्मरणमनुचितं द्रोणस्यापि गुरुत्वात्तथेति द्रोणं चेत्यनेन ज्ञापितम्। भीष्मद्रोणौ च पूजार्हौ पूर्वोक्तप्रकारेण। हे अरिसूदन शत्रुमारक अनेन सम्बोधनेनैतौ भक्तद्विजौ नतु शत्रू ततः कथं मारणार्थं मां प्रवर्त्तयसीति ज्ञापितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/04_katham_bhIShmamah.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.4॥ नाहं कातर्येण शुद्धादुपरतोऽस्मि किंतु युद्धस्यान्याय्यत्वादित्यर्जुन उवाच **कथमिति।** भीष्मद्रोणौ पूजायामर्हौ योग्यौ तौ प्रति कथमहं योत्स्यामि। तत्रापीषुभिः। यत्र वाचापि योत्स्यामीति वक्तुमनुचितं तत्र बाणैः कथं योत्स्यामीत्यर्थः। हे अरिसूदन शत्रुसूदन।  
-
 </details>
 
 </div>
@@ -467,7 +464,7 @@ _इषुभिः प्रतियोत्स्यामि_ - तत्�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.4 कथम् how; भीष्मम् Bhishma; अहम् I; संख्ये in battle; द्रोणम् Drona; च and; मधुसूदन O Madhusudana; इषुभिः with arrows; प्रतियोत्स्यामि shall fight; पूजार्हौ worthy to be worshipped; अरिसूदन O destroyer of enemies.No commentary.
+2.4 कथम् how; भीष्मम् Bhishma; अहम् I; संख्ये in battle; द्रोणम् Drona; च and; मधुसूदन O Madhusudana; इषुभिः with arrows; प्रतियोत्स्यामि shall fight; पूजार्हौ worthy to be worshipped; अरिसूदन O destroyer of enemies.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -503,9 +500,9 @@ How, O Madhusûdana, shall I attack Bhîshmaand Drona with arrows in battle, the
 
 Arjuna said :
 
-How, O Madhusûdana, shall I attack Bhîṣhma and Droṇa with arrows in battle? they who are worthy of reverence, O slayer of foes. (4)
+How, O Madhusûdana, shall I attack Bhîṣhma and Droṇa with arrows in battle? they who are worthy of reverence, O slayer of foes. (4)
 
-**कथं** how; **भीष्मम्** Bhîṣhma; **अहं** I; **संख्ये** in battle;**द्रोणं** Droṇa; **च** and; **मधुसूदन** O Madhusûdana; **इषुभिः** with arrows; **प्रतिथोत्स्यामि** shall I attack; **पूजार्हौ= पूजायाः अर्हौ =**
+**कथं** how; **भीष्मम्** Bhîṣhma; **अहं** I; **संख्ये** in battle;**द्रोणं** Droṇa; **च** and; **मधुसूदन** O Madhusûdana; **इषुभिः** with arrows; **प्रतिथोत्स्यामि** shall I attack; **पूजार्हौ= पूजायाः अर्हौ =**
 
 of worship, the deserving (two) : **अरिसूदन** = **अरीणाम् सूदन** of enemies, O slayer.
 </details>

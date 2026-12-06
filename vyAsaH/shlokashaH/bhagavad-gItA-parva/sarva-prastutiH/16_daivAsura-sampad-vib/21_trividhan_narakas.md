@@ -561,6 +561,12 @@ Here follows the praise of this abandonment:
 
 एतत्त्रयत्यागे किं फलं ? इत्यत्राऽऽह— एतैरिति । एतैस्तमोद्वारैर्नर कद्वारैर्विमुक्त आचरति अनुतिष्ठत्यनुगच्छति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.21॥ उक्तानामासुरदोषाणां मध्ये सकलदोषमूलभूतं दोषत्रयं सर्वथा वर्जनीयमित्याह **-- त्रिविधमिति।** कामः क्रोधो लोभश्चेतीदं त्रिविधं नरकस्य द्वारम्। अतएवात्मनो नाशनं नीचयोनिप्रापकम्। तस्मादेतत्त्रयं सर्वात्मना त्यजेत्।
+
+</details>
 </details>
 
 </div>
@@ -568,11 +574,6 @@ Here follows the praise of this abandonment:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/21_trividhan_narakas.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.21॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Triple is this gate to hell, ruinous to the soul, viz., desire, wrath and covetousness; therefore this triple gate is to be avoided.
@@ -615,7 +616,7 @@ A. Avoiding these three evils the man not only escapes falling into hell, but at
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.21 See Coment under 16.22
+[[२२-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -633,16 +634,6 @@ A. Avoiding these three evils the man not only escapes falling into hell, but at
 
 ॥16.21॥ तेषु तदभावात्तथा उक्तासुरसङ्गात्तन्मुख्यधर्मत्रयोत्पत्तिः स्यात्तच्च नरकद्वारं तत्र गमनसाधनरूपमतस्तत्सङ्गत्यागमाह -- त्रिविधमिति। इदमग्रे वक्ष्यमाणं त्रिविधं नरकस्य द्वारं प्रवेशसाधनमित्यर्थः। कीदृशं द्वारम् आत्मनो जीवस्य नाशनं विनाशकर्तृ; संसारपातनात् तद्विवेचयतिकामः क्रोधस्तथा लोभः इति। कामः स्वरमणानन्देच्छारूपः; क्रोधः अकारणहृत्तापरूपः; लोभः सर्वगुणनाशकपरस्वप्राप्तीच्छारूपः; तस्मात् असुरात् () एतत् त्रितयं स्यादतस्त्यजेत् तत्सङ्गमिति शेषः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/21_trividhan_narakas.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.21॥ उक्तानामासुरदोषाणां मध्ये सकलदोषमूलभूतं दोषत्रयं सर्वथा वर्जनीयमित्याह **-- त्रिविधमिति।** कामः क्रोधो लोभश्चेतीदं त्रिविधं नरकस्य द्वारम्। अतएवात्मनो नाशनं नीचयोनिप्रापकम्। तस्मादेतत्त्रयं सर्वात्मना त्यजेत्।
-
 </details>
 
 </div>

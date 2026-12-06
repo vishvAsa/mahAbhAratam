@@ -399,6 +399,12 @@ Darkness: absence of discrimination. Inertness: Extreme inactivity, the result o
 
 अप्रकाशोऽज्ञानम् । अप्रवृत्तिरालस्यम् । प्रमादः प्राप्ताप्रतिपत्तिः । मोहोऽविवेकः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥14.13॥ किंच **-- अप्रकाश इति**। अप्रकाशो विवेकभ्रंशः; अप्रवृत्तिरनुद्यमः; प्रमादः कर्तव्यार्थानुसंधानराहित्यं; मोहो मिथ्याभिनिवेशः; तमसि प्रवृद्धे एतानि लिङ्गानि चिन्हानि जायन्ते। एतैस्तमसो वृद्धिं जानीयादित्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -406,11 +412,6 @@ Darkness: absence of discrimination. Inertness: Extreme inactivity, the result o
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/13_aprakAsho-pravRtt.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.13॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ॥ अथ चतुर्दशोऽध्यायः ॥
@@ -479,16 +480,6 @@ A. In the next is shown the difference of goal or destination reached by the dif
 
 ॥14.13॥ तमसो ज्ञानायाऽऽह -- अप्रकाश इति। अप्रकाशश्चित्ताप्रसादः। अप्रवृत्तिः भगवत्सेवनभगवदीयसङ्गाद्यनुद्यमः। प्रमादो भगवद्भजनाननुसन्धानम्। मोहः संसारासक्तिः। हे कुरुनन्दन तमसि विवृद्धे सत्येतानि जायन्ते।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/14_guNa-traya-vibhAga-y/13_aprakAsho-pravRtt.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥14.13॥ किंच **-- अप्रकाश इति**। अप्रकाशो विवेकभ्रंशः; अप्रवृत्तिरनुद्यमः; प्रमादः कर्तव्यार्थानुसंधानराहित्यं; मोहो मिथ्याभिनिवेशः; तमसि प्रवृद्धे एतानि लिङ्गानि चिन्हानि जायन्ते। एतैस्तमसो वृद्धिं जानीयादित्यर्थः।
-
 </details>
 
 </div>

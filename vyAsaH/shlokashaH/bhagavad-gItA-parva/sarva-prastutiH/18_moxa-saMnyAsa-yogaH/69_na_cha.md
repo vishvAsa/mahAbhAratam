@@ -289,6 +289,12 @@ Nor, &c.: There is none in the present generation. He: the man who hands down th
 
 न चेति । न च तस्माच्छास्त्रसम्प्रदायकृतो मनुष्येषु मध्ये कश्चिन्मे प्रियकृत्तमोऽतिशयेन प्रियकृदन्यो नास्तीति प्रकृतेन सम्बन्धः । न च भविता तस्मादन्यः प्रियतरो भुवि भूमौ ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.69॥ किंच **-- नचेति।** तस्मान्मद्भक्तेभ्यो गीताशास्त्रव्याख्यातुः सकाशादन्यो मनुष्येषु मध्यें कश्चिदपि मम प्रियकृत्तमोऽत्यन्तं परितोषकर्ता नास्ति। नच कालातरे भविता भविष्यति। ममापि तस्मादन्यः प्रियतरोऽधुना भुवि तावन्नास्ति। नच कालान्तरेऽपि भविष्यतीत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -296,11 +302,6 @@ Nor, &c.: There is none in the present generation. He: the man who hands down th
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/69_na_cha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.69॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And there is none among men, more than he, that does what is most dear to Me; and there will be none else (other than he) dearer to Me in the world.
@@ -328,6 +329,11 @@ V. By saying ‘among men’ it is indicated that the gods have greater benefit 
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[७२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -344,16 +350,6 @@ V. By saying ‘among men’ it is indicated that the gods have greater benefit 
 
 ॥18.69॥ ननु कथमेतत्कथनश्रवणमात्रेण त्वां प्राप्नोति इत्यत आह -- न चेति। तस्मादेतद्वक्तुः सकाशात् मनुष्येषु अधिकारिषु मे प्रियकृत्तमः प्रियकर्तृषु मध्ये अतिशयितो नच; नास्तीत्यर्थः। मद्भक्तानां मत्सङ्गार्थयत्नप्रर्दशकत्वादिति भावः। च पुनः तस्मात् श्रोतुः सकाशात् श्रुत्वा मदाज्ञप्तसेवादिकरणात् अन्यो भुवि प्रियतरो भविता नेत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/69_na_cha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.69॥ किंच **-- नचेति।** तस्मान्मद्भक्तेभ्यो गीताशास्त्रव्याख्यातुः सकाशादन्यो मनुष्येषु मध्यें कश्चिदपि मम प्रियकृत्तमोऽत्यन्तं परितोषकर्ता नास्ति। नच कालातरे भविता भविष्यति। ममापि तस्मादन्यः प्रियतरोऽधुना भुवि तावन्नास्ति। नच कालान्तरेऽपि भविष्यतीत्यर्थः।
-
 </details>
 
 </div>

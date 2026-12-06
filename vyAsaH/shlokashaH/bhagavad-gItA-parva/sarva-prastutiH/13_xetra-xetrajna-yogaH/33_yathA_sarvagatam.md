@@ -268,6 +268,12 @@ As the one sun illumines all this world, so does the embodied One, O Bhârata, i
 
 धूमतुषारादिभिर्नोपलिप्यते ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥13.33॥ तत्र दृष्टान्तमाह **-- यथेति।** यथा सर्वत्र पङ्कादिष्वपि स्थितमाकाशं सौक्ष्यादसङ्गत्वात्पङ्कादिभिर्नोपलिप्यते तथा सर्वत्र उत्तमे मध्यमेऽधमे वा देहेऽवस्थितोऽप्यात्मा नोपलिप्यते। दैहिकैर्गुणदोषैर्न युज्यत इत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -275,11 +281,6 @@ As the one sun illumines all this world, so does the embodied One, O Bhârata, i
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥13.33॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma is changeless; though present in the body, O Kaunteya, He neither does, nor becomes attached to the consequences.
@@ -325,6 +326,11 @@ A. In the following is illustrated the importance of Kshetragna who, it has been
 ॥13.31 -- 13.33॥ यदि वा -- यदेत्यादि नोपलिप्यत इत्यन्तम्। विस्तीर्णत्वेन सर्वव्याप्त्या यदा भूतानां पृथक्तां भिन्नताम् +++(S चित्रताम्)+++ आत्मन्येव पश्यति; आत्मन एव च उदितां तां मन्यते; तदापि सर्वकर्तृत्त्वात् न लेपभाक् यतः असौ परमात्मैव शरीरस्थोऽपि न लिप्यते आकाशवत्।
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[३४-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यथा सर्वगतं सौक्ष्म्यादाकाशं नोपलिप्यते ।  
@@ -358,16 +364,6 @@ A. In the following is illustrated the importance of Kshetragna who, it has been
 
 ॥13.33॥ एतदर्थं दृष्टान्तमाह -- यथेति। यथा सर्वगतं सर्वत्र जडजीवान्तर्गतमाकाशं सौक्ष्म्यात् स्वरूपाभावात् सङ्गरहितं तेन सह नोपलिप्यते; तथा सर्वत्र उच्चनीचोऽपि देहावस्थितोऽप्यात्मा न लिप्यते।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥13.33॥ तत्र दृष्टान्तमाह **-- यथेति।** यथा सर्वत्र पङ्कादिष्वपि स्थितमाकाशं सौक्ष्यादसङ्गत्वात्पङ्कादिभिर्नोपलिप्यते तथा सर्वत्र उत्तमे मध्यमेऽधमे वा देहेऽवस्थितोऽप्यात्मा नोपलिप्यते। दैहिकैर्गुणदोषैर्न युज्यत इत्यर्थः।
-
 </details>
 
 </div>

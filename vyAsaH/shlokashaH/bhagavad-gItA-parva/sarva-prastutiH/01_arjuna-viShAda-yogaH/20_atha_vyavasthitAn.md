@@ -28,6 +28,11 @@ title = "20 अथ व्यवस्थितान्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/20_atha_vyavasthitAn.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.20॥ **अथ व्यवस्थितान्** इत्यादेः **कुरून्** \[1।25\] इत्य् अन्तस्यार्थम् आह -- **अथेत्यादिना** **इति चावोचद्** इत्य् अन्तेन।  
@@ -73,11 +78,6 @@ title = "20 अथ व्यवस्थितान्"
 उत्तरस् तु श्लोकः प्रति-सैन्य-स्थित--धार्तराष्ट्र-सहाय-विषय इति व्यक्त एव।  
 
 प्राग् एव तेषां विदितत्वे ऽपि
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -204,6 +204,13 @@ Then seeing the people of Dhritarâshtra's party regularly marshalled, while the
 
 तस्मिन्समये श्रीकृष्णं प्रत्यर्जुनेन यदुक्तं तत्तत्त्रिभिः श्लोकैः सञ्जय आह- अथेति । अथ शङ्खपूरणानन्तरम् । कपिध्वजः पाण्डवो व्यवस्थितान्विशेषेणावस्थितान् स्वशङ्खनादाद्धोरतरादपि अपरित्रस्तान्धार्तराष्ट्रान् दृष्ट्वा शस्त्रसम्पाते उच्चमाहवस्थले च धार्तराष्ट्राणां प्रवृत्ते सति धनुरुद्यम्य सज्जीकृत्य हृषीकेशं प्रति वाक्यमाहेति द्वितीयेनान्वयः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.20॥** तस्मिन्समये श्रीकृष्णमर्जुनो विज्ञापयामासेत्याह **अथेति** चतुर्भिः। व्यवस्थितान्युद्धोद्योगेन स्थितान्। कपिध्वजोऽर्जुनः।
+
+</details>
+
 </details>
 </details>
 
@@ -254,17 +261,6 @@ Then having seen the sons of Dhritarashtra standing in battle order, the throwin
 
 ॥1.20॥ एवं कृष्णार्जुनसमागमनार्थं सेनाद्वयेऽपि युद्धोत्सवमुक्त्वा प्रेरितकृष्णार्जुनयन्त्रणेन युद्धमध्ये प्रवृत्तस्य बन्धुनाशदर्शनेन वैराग्यं वक्तुमर्जुनस्य सहेतुकं कृष्णप्रेरणमाह अथेति चतुर्भिः। तत्र प्रेरणे प्रथमं हेतुदर्शनमाह। अथ भिन्नक्रमेण भयाभावेन धार्तराष्ट्रान् व्यवस्थितान् विशेषेण अवगता स्थितिर्येषां तादृशान् दृष्ट्वा कपिध्वजोऽर्जुनः कपिध्वज इति शस्त्रलाघवं सूचितम् शस्त्रसम्पाते प्रवृत्ते सति धनुरुद्यम्य पाण्डवः पाण्डोः पुत्रः स्वराज्याप्तिकाम्यया हृषीकेशं तथैवेन्द्रियप्रेरकं तदा तत्समये इदं वाक्यं वक्ष्यमाणमाह। महीपत इति सम्बोधनं राज्ञां तथैव धर्म इति ज्ञापनार्थम्। तद्वाक्यान्येवाह सेनयोरित्यादिना। हे अच्युत उभयोः सेनयोर्मध्ये रथं स्थापय।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/20_atha_vyavasthitAn.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.20॥** तस्मिन्समये श्रीकृष्णमर्जुनो विज्ञापयामासेत्याह **अथेति** चतुर्भिः। व्यवस्थितान्युद्धोद्योगेन स्थितान्। कपिध्वजोऽर्जुनः।  
-  
-
 </details>
 
 </div>
@@ -374,7 +370,7 @@ Then having seen the sons of Dhritarashtra standing in battle order, the throwin
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.20 अथ now; व्यवस्थितान् standing arrayed; दृष्ट्वा seeing; धार्तराष्ट्रान् Dhritarashtras party; कपिध्वजः monkeyensigned; प्रवृत्ते about to begin; शस्त्रसंपाते discharge of weapons; धनुः bow; उद्यम्य having taken up; पाण्डवः the son of Pandu; हृषीकेशम् to Hrishikesha; तदा then; वाक्यम् word; इदम् this; आह said; महीपते O Lord of the earth.No Commentary.
+1.20 अथ now; व्यवस्थितान् standing arrayed; दृष्ट्वा seeing; धार्तराष्ट्रान् Dhritarashtras party; कपिध्वजः monkeyensigned; प्रवृत्ते about to begin; शस्त्रसंपाते discharge of weapons; धनुः bow; उद्यम्य having taken up; पाण्डवः the son of Pandu; हृषीकेशम् to Hrishikesha; तदा then; वाक्यम् word; इदम् this; आह said; महीपते O Lord of the earth.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -405,9 +401,9 @@ Then, beholding the sons of Dhritarâshtrastanding arrayed, and flight of missil
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Then, beholding the sons of Dhṛîtarâṣhṭra standing arrayed, and the flight of missiles about to begin, he whose crest is an ape, the son of Pâṇḍu, took up his bow, (20)
+Then, beholding the sons of Dhṛîtarâṣhṭra standing arrayed, and the flight of missiles about to begin, he whose crest is an ape, the son of Pâṇḍu, took up his bow, (20)
 
-**अथ** now ; **व्यवस्थितान्** standing (in order); **दृष्ट्वा** having seen ; **धार्तराष्ट्रान्** the sons of Dhṛîtarâṣhṭra ; **कपिध्वजः = कपिः ध्वजे यस्य सः** an ape, in flag, whose, he; **प्रवृत्ते** in (the state of) having begun ; **शस्त्रसंपाते = शस्त्राणाम् संपाते** of weapons, in the falling; **धनुः** bow ; **उद्यम्य** having taken up; **पांडवः** the son of Pâṇḍu.
+**अथ** now ; **व्यवस्थितान्** standing (in order); **दृष्ट्वा** having seen ; **धार्तराष्ट्रान्** the sons of Dhṛîtarâṣhṭra ; **कपिध्वजः = कपिः ध्वजे यस्य सः** an ape, in flag, whose, he; **प्रवृत्ते** in (the state of) having begun ; **शस्त्रसंपाते = शस्त्राणाम् संपाते** of weapons, in the falling; **धनुः** bow ; **उद्यम्य** having taken up; **पांडवः** the son of Pâṇḍu.
 </details>
 </details>
 

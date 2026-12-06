@@ -551,6 +551,12 @@ Fix thy mind (manas)—thy purposes and thoughts—in Me, the Lord in the Univer
 
 तस्मात् त्वमपि एवं भव इत्याह । मय्येवेति । हे पार्थ ! त्वं मय्येव सर्वात्मके एव मनः कामादिवृत्ति संकल्पविकल्पात्मकं मनः आधत्स्व स्थिरीकुरु न तु अन्यत्र । सर्वैः उपायैः मामेव स्मरेत्यर्थः । चेत्यपरं बुद्धिं वासुदेवः सर्वमिति अध्यवसायात्मिकां बुद्धिं मयि सर्वात्मके निवेशय प्रवेशय । एवं सति किं स्यात्तत्राह । त्वं एवं कुर्वन् सन् मत्प्रसादेन लब्धज्ञानः सन् अत ऊर्ध्वं देहांते मयि सर्वकारणे निवसिष्यसि वासं करिष्यसि । जन्ममरणविनिर्मुक्तः सन् मां प्राप्स्यसि । मयि व्यावहारिकं सुखं त्यक्त्वा भगवति मनोबुद्धिसमर्पणेन भगवत्प्राप्तिः भविष्यति न वेति संशयो न कार्यः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥12.8॥ यस्मादेवं तस्मात्। **मय्येवेति।** मय्येव संकल्पविकल्पात्मकं मन आधत्स्व स्थिरीकुरु। बुद्धिमपि व्यवसायात्मिकां मय्येव निवेशय। एवं कुर्वन्मत्प्रसादेन लब्धज्ञानः सन्नत ऊर्ध्वं देहान्ते मरणान्तरं मय्येव निवसिष्यसि निवत्स्यसि मदात्मना वासं करिष्यसि नात्र संशयः। तथाच श्रुतिःदेहान्ते देवस्तारकं परब्रह्म व्याचष्टे इति।
+
+</details>
 </details>
 
 </div>
@@ -558,11 +564,6 @@ Fix thy mind (manas)—thy purposes and thoughts—in Me, the Lord in the Univer
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/08_mayyeva_mana.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.8॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 On Me alone fix thy mind, in Me let your reason abide; thereafter, no doubt, thou shalt live in Me alone.
@@ -676,16 +677,6 @@ V. Contemplate Me only. Increase thy knowledge of Me; when thou hast thus known 
 अत ऊर्ध्वं बुद्धि-प्रवेशानन्तरं **मय्य् एव** पुरुषोत्तमे **निवसिष्यसि** नितरां सेवादियोग्यतया निकट एव स्थास्यसि।  
 **न संशयः** - अत्र न सन्देहः। संशयं मा कुर्य्या इत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/12_bhakti-yogaH/08_mayyeva_mana.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥12.8॥ यस्मादेवं तस्मात्। **मय्येवेति।** मय्येव संकल्पविकल्पात्मकं मन आधत्स्व स्थिरीकुरु। बुद्धिमपि व्यवसायात्मिकां मय्येव निवेशय। एवं कुर्वन्मत्प्रसादेन लब्धज्ञानः सन्नत ऊर्ध्वं देहान्ते मरणान्तरं मय्येव निवसिष्यसि निवत्स्यसि मदात्मना वासं करिष्यसि नात्र संशयः। तथाच श्रुतिःदेहान्ते देवस्तारकं परब्रह्म व्याचष्टे इति।
-
 </details>
 
 </div>

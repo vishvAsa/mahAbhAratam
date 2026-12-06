@@ -28,9 +28,9 @@ title = "36 निहत्य धार्तराष्ट्रान्न�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/36_nihatya_dhArtarAS.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -188,6 +188,15 @@ O Janârdana, what delight shall be ours after killing the sons of Dhritarâshtr
 
 हे भगवन् ! एतान् पुरोवर्तिनः आततायिनः “अग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः । क्षेत्रदारहरश्चैव षडेते ह्वाततायिनःऽ ॥ तान् हत्वा पापमेव अस्मान् आश्रयेत् तस्मात् कारणात् वयं धार्त्तराष्ट्रान् हंतुं नार्हाः न योग्याः। कथंभूतान् धार्त्तराष्ट्रान् । सबांधवान् बांधवैः सहिताः सबांधवाः तान् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.36॥** ननु च अग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः। क्षेत्रदारापहर्ता च षडेते ह्याततायिनः॥ इति स्मरणात्। अग्निद इत्यादिभिः षड्भिरपि हेतुभिरेते तावदाततायिनः। आततायिनां च वधो युक्त एव। आततायिनमायान्तं हन्यादेवाविचारयन्। नाततायिवधे दोषो हन्तुर्भवति कश्चन॥ इति वचनात्तत्राह सार्धेन **पापमिति।**अततायिनमायान्तम् इत्यादिकमर्थशास्त्रं धर्मशास्त्राद्दुर्बलम्। यथोक्तं याज्ञवल्क्येन स्मृत्योर्विरोधे न्यायस्तु बलवान्व्यवहारतः। अर्थशास्त्रात्तु बलवद्धर्मशास्त्रमिति स्थितिः॥ तस्मादाततायिनामप्येतेषामार्यादीनां वधेऽस्माकं पापमेव भवेदन्याय्यत्वादधर्मत्वाच्चैतद्वधस्य न चेह सुखं स्यादित्याह **स्वजनं** **हीति।  
+  
+**
+
+</details>
+
 </details>
 </details>
 
@@ -241,7 +250,7 @@ Only sin will take hold of us in slaying these, for though they are ruffians, we
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+[[४४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -264,18 +273,6 @@ Only sin will take hold of us in slaying these, for though they are ruffians, we
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/36_nihatya_dhArtarAS.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.36॥** ननु च अग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः। क्षेत्रदारापहर्ता च षडेते ह्याततायिनः॥ इति स्मरणात्। अग्निद इत्यादिभिः षड्भिरपि हेतुभिरेते तावदाततायिनः। आततायिनां च वधो युक्त एव। आततायिनमायान्तं हन्यादेवाविचारयन्। नाततायिवधे दोषो हन्तुर्भवति कश्चन॥ इति वचनात्तत्राह सार्धेन **पापमिति।**अततायिनमायान्तम् इत्यादिकमर्थशास्त्रं धर्मशास्त्राद्दुर्बलम्। यथोक्तं याज्ञवल्क्येन स्मृत्योर्विरोधे न्यायस्तु बलवान्व्यवहारतः। अर्थशास्त्रात्तु बलवद्धर्मशास्त्रमिति स्थितिः॥ तस्मादाततायिनामप्येतेषामार्यादीनां वधेऽस्माकं पापमेव भवेदन्याय्यत्वादधर्मत्वाच्चैतद्वधस्य न चेह सुखं स्यादित्याह **स्वजनं** **हीति।  
-  
-**
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/36_nihatya_dhArtarAS.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
@@ -287,11 +284,7 @@ Only sin will take hold of us in slaying these, for though they are ruffians, we
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-गोविन्देति । गाः सर्वेन्द्रिय-वृत्तीः विन्दसीति त्वम् एव मे मनोगतं प्रतीहीत्य् अर्थः । राज्याद्य्-अनाकाङ्क्षायां हेतुम् आह येषाम् इति । प्राणान् प्राणाशां धनानि९ धनाशाम् इति लक्सणया बोध्यम् । स्व-प्राण-व्यये ऽपि स्व-बन्धु-सुखार्था राज्य-स्पृहा स्यात् तेषाम् अप्य् अत्र नाश-प्राप्तेर् अपार्थैव युद्धे प्रवृत्तिर् इति भावः ।
-
-ननु त्वं चेत् कारुणिकस् एतान् न हन्यास् तर्हि ते स्व-राज्यं निष्कण्टकं कर्तुं त्वाम् एव हन्युर् इति चेत् तत्राह् एतान् इति । मां घ्नतो ऽपि हिंसतो ऽप्य् एतान् हन्तुम् अहं नेच्छामि । त्रैलोक्य-राज्यस्य प्राप्तये ऽपि किं पुनर् भू-मात्रस्य ।
-
-नन्व् अन्वयान् हित्वा धृतराष्ट्र-पुत्रा एव हन्तव्या, बहु-दुःख-दातॄणां तेषां घाते सुख-सम्भवाद् इति चेत् तत्राह निहत्येति । धार्तराष्ट्रान् दुर्योधनादीन् निहत्य स्थितानां नः पाण्डावानां का प्रीतिः प्रसन्नता स्यान् न कापीति अचिर-सुखाभास-स्पृहया चिरतर-नरक-हेतु-भ्राऋहो न योग्य इति भावः । हे जनार्दनेति यद्य् एते हन्तव्यास् तर्हि भूभारापहारी त्वम् एव तान् हहि परेशस्य ते पाप-गन्ध-सम्बन्धो न भवेद् इति व्यज्यते ॥३२-३५॥
+[[३३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>
@@ -434,13 +427,13 @@ Slaying these sons of Dhritarâshtra, what pleasure can be ours, O Janârdana?Ki
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Slaying these sons of Dhṛîtarâṣhṭra, what pleasure can be ours, O Janârdana ?² killing these desperadoes sin will but take hold of us.(36)
+Slaying these sons of Dhṛîtarâṣhṭra, what pleasure can be ours, O Janârdana ?² killing these desperadoes sin will but take hold of us.(36)
 
-**निहत्य** having slain; **धार्तराष्ट्रान्** sons of Dhritarâṣhṭra; **नः** to us; **का** what; **प्रीतिः** pleasure; **स्यात्** may be; **जनार्दन** O Janârdana; **पापम्** sin**; एव** also; **आश्रयेत्** would attach; **अस्मान्** to us; **हत्वा**having killed; **एतान्** these ; **आततायिनः** desperadoes.
+**निहत्य** having slain; **धार्तराष्ट्रान्** sons of Dhritarâṣhṭra; **नः** to us; **का** what; **प्रीतिः** pleasure; **स्यात्** may be; **जनार्दन** O Janârdana; **पापम्** sin**; एव** also; **आश्रयेत्** would attach; **अस्मान्** to us; **हत्वा**having killed; **एतान्** these ; **आततायिनः** desperadoes.
 
 1 The slayer of Madhu, a demon.
 
-2 “Destroyer of the people.” Shrî Kriṣhṇaas the warrior conquering all forms of evil.
+2 “Destroyer of the people.” Shrî Kriṣhṇaas the warrior conquering all forms of evil.
 </details>
 </details>
 

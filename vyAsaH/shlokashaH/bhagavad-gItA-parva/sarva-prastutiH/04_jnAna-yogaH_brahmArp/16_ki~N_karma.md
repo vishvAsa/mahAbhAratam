@@ -519,6 +519,12 @@ The answer follows:
 
 अध्यात्मज्ञानेन कर्मफलं प्राप्तं मन्यमानः स्वयमेव कर्मणामाध्यात्मिकस्वरूपाविष्करणार्थमाह-किमिति । किं कर्म किमकर्मेति । कर्माकर्मस्वरूपमजानन्तः कवयोऽपि मोहिताः परममूढाः । तत्त्वतस्तत्ते कर्म प्रवक्ष्यामि, यत्कर्मस्वरूपं ज्ञात्वाऽशुभात्संसाराद्विमोक्ष्यसे ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥4.16॥ तच्च तत्त्वविद्भिः सह विचार्य कर्तव्यं न लोकपरम्परामात्रेणेत्याह **किं कर्मेति।** किं कर्म कीदृशं कर्मकरणम् किमकर्म कीदृशं कर्माकरणमित्येतस्मिन्नर्थे विवेकिनोऽपि मोहिताः अतो यज्ज्ञात्वानुष्ठाय अशुभात्संसारान्ममोक्ष्यसे मुक्तो भविष्यसि तत्कर्माकर्म च तुभ्यमहं प्रवक्ष्यामि श्रृणु।
+
+</details>
 </details>
 
 </div>
@@ -608,6 +614,11 @@ A. In the next, the importance of having an accurate knowledge of the nature of 
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१७-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 किं कर्म किमकर्मेति कवयोऽप्यत्र मोहिताः ।  
@@ -636,16 +647,6 @@ A. In the next, the importance of having an accurate knowledge of the nature of 
 
 ॥4.16॥ ननु लौकिकफलसाधकं कर्मरूपमेवेति चेत्तत्राह किं कर्मेति। किं कर्म कीदृशं कर्म कर्तव्यम् अकर्म किम् अकर्म कीदृशं अकर्तव्यम् इत्यत्र एतज्ज्ञाने कवयोऽपि शब्दार्थज्ञातारोऽपि मोहिता मोहं भ्रमं प्राप्ताः। तत्तस्मात्कारणात्ते कर्म कर्तव्यं प्रवक्ष्यामि प्रकर्षेण सन्देहाभावपूर्वकं कथयामीत्यर्थः। यत्कर्म ज्ञात्वा अशुभादकर्मणो लौकिकफलसाधकात् मोक्ष्यसे मुक्तो भविष्यसि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/04_jnAna-yogaH_brahmArp/16_ki~N_karma.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥4.16॥ तच्च तत्त्वविद्भिः सह विचार्य कर्तव्यं न लोकपरम्परामात्रेणेत्याह **किं कर्मेति।** किं कर्म कीदृशं कर्मकरणम् किमकर्म कीदृशं कर्माकरणमित्येतस्मिन्नर्थे विवेकिनोऽपि मोहिताः अतो यज्ज्ञात्वानुष्ठाय अशुभात्संसारान्ममोक्ष्यसे मुक्तो भविष्यसि तत्कर्माकर्म च तुभ्यमहं प्रवक्ष्यामि श्रृणु।
-
 </details>
 
 </div>
@@ -921,7 +922,7 @@ _____ _____
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.16 किम् what; कर्म action; किम् what; अकर्म inaction; इति thus; कवयः wise; अपि also; अत्र in this; मोहिताः (are) deluded; तत् that; ते to thee; कर्म action; प्रवक्ष्यामि (I) shall teach; यत् which; ज्ञात्वा having known; मोक्ष्यसे (thou) shalt be liberated; अशुभात् from evil.No Commentary.
+4.16 किम् what; कर्म action; किम् what; अकर्म inaction; इति thus; कवयः wise; अपि also; अत्र in this; मोहिताः (are) deluded; तत् that; ते to thee; कर्म action; प्रवक्ष्यामि (I) shall teach; यत् which; ज्ञात्वा having known; मोक्ष्यसे (thou) shalt be liberated; अशुभात् from evil.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

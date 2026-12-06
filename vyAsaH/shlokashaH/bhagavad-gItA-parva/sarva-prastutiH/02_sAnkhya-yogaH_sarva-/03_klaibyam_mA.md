@@ -36,98 +36,7 @@ title = "03 क्लैब्यम् मा"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-॥2.3॥
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-॥2.3॥ अथ शोकापनोदन-विषयो द्वितीयो ऽध्याय आरभ्यते।  
-सञ्जय-वाक्याविच्छेदे ऽपि "**सञ्जय उवाच**" इति निर्देशो  
-ऽध्यायान्तरारम्भ-रूपतया ऽन्योक्ति-शङ्का-परिहाराय।  
-"**तं तथा**" इत्यादि श्लोक-त्रयं व्याख्याति -- **एवम्** इति।
-</details>
-</details>
-
-सञ्जय उवाच --  
-श्रीभगवान् उवाच --  
-एवम् उपविष्टे पार्थे
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-Sanjaya said - Lord said When Arjuna thus sat,
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-"**विषीदन्तम्**" इत्य् अन्तस्य पूर्वाध्यायोक्तानुवादत्वं सूचयितुम् **एवम् उपविष्टे पार्थे** इत्य् उक्तम्।  
-"**तथा**" इति अस्थान इत्य् अर्थः।  
-**कृपा** च आन्तरो विषादः, ततः "**अश्रु-पूर्णाकुलेक्षणं**" बाह्य-शोकेनाप्य् आविष्टम् इत्य् अर्थः।  
-"**विषीदन्तं**" पूर्वाध्यायोक्त-रीत्या विषादं प्राप्योपविष्टम्।  
-**मधु-सूदन**-शब्देन शोक-मूल-रजस्-तमो-निबर्हणत्वं सूचितम्।
-</details>
-</details>
-
-कुतो ऽयम् अस्थाने समुत्थितः शोक इत्य् आक्षिप्य
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-the Lord, opposing his action, said: 'What is the reason for your misplaced grief;
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-**अस्थाने** इति **विषम**-शब्दोपचरितार्थः।  
-"**कश्मलम्**" इह मूर्च्छा-कल्पः शोकः --
-
-> शोक-संविग्न-मानसः (1।47)
-
-इति प्रकृतत्वात्।
-
-प्रख्यात-वंश-वीर्य-श्रुतादि-सूचकाः "**अर्जुन--पार्थ--परन्तपे**"ति शब्दाः  
-**कौन्तेय**त्वात् त्वयि आक्षेप-काकु-गर्भा इत्य् अभिप्रायेण **आक्षिप्य** इत्य् उक्तम्।  
-**कुतः**-शब्दश् च हेत्वाभासस्य हेतुतां प्रक्षिपन् धिक्कार-गर्भः।  
-परान् तापयतीति **परन्तपः**।
-</details>
-</details>
-
-तम् इमं विषमस्थं शोकम् अविद्वत्-सेवितं पर-लोक-विरोधिनम् अकीर्ति-करम् अति-क्षुद्रं हृदय-दौर्बल्य-कृतं परित्यज्य युद्धायोत्तिष्ठेति श्रीभगवान् उवाच।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-Arise for battle, abandoning this grief, which has arisen in a critical situation, which can come only in men of wrong understanding, which is an obstacle for reaching heaven, which does not confer fame on you, which is very mean, and which is caused by faint-heartedness.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-"**क्लैब्यम्**" इह कातर्यं, तद् **हृदय-दौर्बल्य**-शब्देन विवृतम्।  
-पूर्व-श्लोकस्थ-विशेषणानाम् अप्य् अत्र कातर्य-त्याज्यता-हेतुत्वाद्  
-अर्थतस् तान्य् अप्य् अत्र सङ्गमयति -- **तम् इमं विषमस्थम्** इत्यादिना।
-
-अतत्त्वेभ्य आराद् दूराद् याता बुद्धिर् येषां ते **आर्या** विद्वांसः,  
-तद्-अन्ये त्व् **अनार्याः**।
-
-"**अस्वर्ग्यम्**" इत्य् अत्राविशेषात् स्वर्ग-शब्दः पर-लोक-मात्रोपलक्षकः।  
-नञश् चात्र विरोधि-परतया स्वर्ग्य-शब्द-निर्दिष्ट-स्वर्ग-हेतु-विरोधित्वे  
-ऽर्थतस् तत्-फल-विरोधात् **पर-लोक-विरोधिनम्** इत्य् उक्तम्।
-
-**क्षुद्र**-शब्दस्यात्र सङ्कोचकाभावेनापेक्षिक-क्षुद्र-विषयत्वायोगात्,  
-महत्तरस्यार्जुनस्य तथा-विधावस्था-पर्यालोचनाच् च  
-काष्ठा-प्राप्तं क्षुद्रत्वं विवक्षितम् इति दर्शयितुम् **अति-क्षुद्रम्** इत्य् उक्तम्।
-
-कार्ये कारणोपचार इति वा  
-कारण-त्यागस्य कार्य-त्यागार्थतया पूर्वोत्तर-श्लोक-फलितार्थ-विवक्षया वा  
-**हृदय-दौर्बल्य-कृतम्** इत्य् उक्तम् -- अदृढ-हृदयत्व-कृतम् इत्य् अर्थः।
-
-"**परन्तप**" इत्य् अनेन ज्ञापितं प्राकरणिकम् अर्थम् अध्याहृत्योक्तं -- **युद्धायोत्तिष्ठेति**।
-</details>
-</details>
+[[१-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -159,11 +68,6 @@ Arjuna not appreciating the wise counsellings of Bhagavān,—because he was sti
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.3॥ No such translation is available. Translation starts from 2.10
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -293,6 +197,13 @@ Yield not to unmanliness, O son of Pṛithā. It does not become thee. Cast off 
 
 तस्माद्यत्कर्तव्यं तदाह - क्लैब्यमिति । हे पार्थ ! क्लैब्यं मा स्म गमः कार्पयं मा प्राप्नुहि । त्वयि विषम एतन्नोपपद्यते युक्तं न भवति । हे परन्तप ! क्षुद्रं तुच्छं हृदयदौर्बल्यं कातर्यं त्यक्त्वोत्तिष्ठ ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.3॥ तस्मात् **क्लैब्यमिति।** हे पार्थ क्लैब्यं कातर्यं मा स्म गमः न प्राप्नुहि। यतस्त्वय्येतन्नोपपद्यते योग्यं न भवति। क्षुद्रं तुच्छं हृदयदौर्बल्यं कातर्यं त्यक्त्वा युद्धायोत्तिष्ठ। हे परन्तप शत्रुतापन।
+
+</details>
+
 </details>
 </details>
 
@@ -345,23 +256,13 @@ To despondency do not give thyself up, O Partha; it does not become in thee. Sha
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥2.2 2.3॥ मोहमधुहन्ता वाक्यं वक्ष्यमाणमुवाच कुतस्त्वेति। विषमे सङ्कटे हे अर्जुन शुद्धस्वरूप कुत इदं च कश्मलं समुपस्थितम्।
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥2.3॥ अयं धर्मस्तव नोचित इत्याह हे पार्थ क्षत्ति्रयकुलोद्भव क्लैब्यं नपुंसकधर्मकातर्यं मा स्म गमः मा प्राप्नुहि। एतत् त्वयि न उपपद्यते। क्षुद्रं तुच्छं अक्षुद्रे न स्यात्। हे परन्तप शत्रुतापन हृदयदौर्बल्यं त्यक्त्वा उत्तिष्ठ सावधानो भव युद्धायेति शेषः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/03_klaibyam_mA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.3॥ तस्मात् **क्लैब्यमिति।** हे पार्थ क्लैब्यं कातर्यं मा स्म गमः न प्राप्नुहि। यतस्त्वय्येतन्नोपपद्यते योग्यं न भवति। क्षुद्रं तुच्छं हृदयदौर्बल्यं कातर्यं त्यक्त्वा युद्धायोत्तिष्ठ। हे परन्तप शत्रुतापन।  
-
 </details>
 
 </div>
@@ -478,7 +379,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ______________________________
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.3 क्लैब्यम् impotence; मा स्म गमः do not get; पार्थ O Partha; न not; एतत् this; त्वयि in thee; उपपद्यते is fitting; क्षुद्रम् mean; हृदयदौर्बल्यम् weakness of the heart; त्यक्त्वा having abandoned; उत्तिष्ठ stand up; परन्तप O scorcher of the foes.No commentary.
+2.3 क्लैब्यम् impotence; मा स्म गमः do not get; पार्थ O Partha; न not; एतत् this; त्वयि in thee; उपपद्यते is fitting; क्षुद्रम् mean; हृदयदौर्बल्यम् weakness of the heart; त्यक्त्वा having abandoned; उत्तिष्ठ stand up; परन्तप O scorcher of the foes.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -514,7 +415,7 @@ Yield not to impotence, O Partha ! it doth notbefit thee, Shake off this paltry 
 
 Yield not to impotence, O Pârtha! it doth not befit thee. Shake off this paltry faint-heartedness ! Stand up, Parantapa ! (3)
 
-**क्लैब्यं** to weakness; **मा** not; **स्म** (pleonastic particle,; **गमः** go; **पार्थ** O Pârtha : **न** not; **एतत्** this; **त्वयि** in thee; **उपपद्यते** is fitting; **क्षुद्रं** mean;**हृदयदौर्बल्यं = हृदयस्य दौर्बल्यं** of the heart, weakness;**त्यक्त्वा**having abandoned; **उत्तिष्ठ** stand up; **परंतप** = **परान्तपति**others (foes) consumes (he who).
+**क्लैब्यं** to weakness; **मा** not; **स्म** (pleonastic particle,; **गमः** go; **पार्थ** O Pârtha : **न** not; **एतत्** this; **त्वयि** in thee; **उपपद्यते** is fitting; **क्षुद्रं** mean;**हृदयदौर्बल्यं = हृदयस्य दौर्बल्यं** of the heart, weakness;**त्यक्त्वा**having abandoned; **उत्तिष्ठ** stand up; **परंतप** = **परान्तपति**others (foes) consumes (he who).
 </details>
 </details>
 

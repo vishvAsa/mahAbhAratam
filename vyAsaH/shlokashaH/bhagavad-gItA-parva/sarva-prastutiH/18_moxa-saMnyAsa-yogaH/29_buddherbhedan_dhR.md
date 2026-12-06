@@ -502,6 +502,12 @@ Qualities: Gunas, such as Sattva. The first half of the verse contains in an aph
 प्रोच्यतेऽसौ प्रोच्यमानः तं प्रोच्यमानं कथ्यमानम् । कथंभूतेन पृथक्त्वेन । अशेषेण समग्रेण गुणभेदेन त्रिधा भवति तमवधारयेत्यर्थः ।  
 राजसीं बुद्धिं आह । ययेति । हे पार्थ ! पुरुषः इति शेषः । यया बुद्ध्या धर्मं धर्मरूपं कर्म चेत्यपरं अधर्मं अधर्मरूपं कर्म चेत्यपरं कार्यं कर्त्तुं योग्यं कार्यं कर्त्तव्यं चेत्यपरं अकार्यं कर्त्तुं योग्यं न भवति तत् अकार्यं अकर्तव्यं अयथावत् यथावत् यथाशास्त्रं न भवति तत् अयथावत् संशयास्पदत्वेन प्रजानाति प्रकर्षेण जानाति सा प्रसिद्धा बुद्धिः राजसी रजोगुणात्मिका भवेत् । धर्माधर्मौ सात्त्विकीबुद्धिवत् राजसी विजानाति । अत्र
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.29॥ इदानीं बुद्धेर्धृतेश्चापि त्रैविध्यं प्रतिजानीते **-- बुद्धिरिति।** स्पष्टार्थः।
+
+</details>
 </details>
 
 </div>
@@ -509,11 +515,6 @@ Qualities: Gunas, such as Sattva. The first half of the verse contains in an aph
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/29_buddherbhedan_dhR.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.29॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The difference by Gunas in Buddhi and Dhriti also is threefold; listen to it, O Dhananjaya, to be separately and fully explained.
@@ -570,16 +571,6 @@ The difference by Gunas in Buddhi and Dhriti also is threefold; listen to it, O 
 
 ॥18.29॥ ज्ञानं ज्ञेयं \[18।18\] इत्यत्र ज्ञेयपरिज्ञात्रोश्चोल्लेखः कृतः; सोऽत्र कर्तृत्रैविध्ये परिज्ञातुः प्रवेशः कर्मत्रैविध्ये च ज्ञेयस्य। करणस्य निरूपणार्थं बुद्धेर्धृतेश्च त्रैविध्ये प्रतिजानीते -- बुद्धेरिति। बुद्धेरिन्द्रियात्मिकाया धृतेश्चैव गुणतस्त्रिविधं भेदं पृथक्त्वेन भिन्नत्वेन -- मयेति शेषः -- प्रोच्यमानं अशेषेण हे धनञ्जय सर्वत्रोत्कर्षयुक्त शृणु।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/29_buddherbhedan_dhR.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.29॥ इदानीं बुद्धेर्धृतेश्चापि त्रैविध्यं प्रतिजानीते **-- बुद्धिरिति।** स्पष्टार्थः।
-
 </details>
 
 </div>

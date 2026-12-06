@@ -560,7 +560,7 @@ how can सर्वेश्वर or anyone can be the cause of something whic
 Page 20 of 81
 
 [[P21]] Answer: The fact that प्रकृति and पुरुष are both created is established from shruti because the  
-same shruti says they both unite into Paramatman during प्रलय़. But the union of prakruti and  
+same shruti says they both unite into Paramatman during प्रलय़. But the union of prakruti and  
 purusha with Paramatman is like नीर-क्षीर न्याय – water mixed with milk. Though they both exist  
 
 together, it is not possible to separate them. It is said that the Hamsa has that capability. So it is like water mixed with milk. But the essential nature of the elements is eternal and so there is no
@@ -832,6 +832,12 @@ Wherefore,
 प्रकृत्यां सर्वोपि जडवर्गः अंतर्भवति ।  
 एतद्योनीनीति । त्वं एतद्योनीनि एते परापरे प्रकृती योनी कारणे येषां तानि एतद्योनीनि सर्वाणि चेतनाचेतनात्मकानि निखिलाणि भूतानि कार्यकारणरूपाणि इति अनेन प्रकारेण उपधारय अविस्मरणेन मनसि बुद्धयस्व । अहं परमेश्वरः सर्वज्ञः अनंतशक्तिमायोपाधिः परमात्मा कृत्स्नस्य चराचरात्मकस्य जगतः गच्छतीति जगत् तस्य जगतः आगमापायिरूपस्य प्रपंचस्य प्रभवः प्रभवति यस्मादिति प्रभवः कार्यकारणरूपः तथा प्रलयः प्रकर्षेण सर्वं लीयते यस्मिन्निति प्रलयः विनाशकारणं अस्मि । स्वप्नतुल्यस्येव प्रपंचस्य
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥7.6॥ अनयोः प्रकृतित्वं दर्शयन्स्वस्य तद्द्वारा सृष्ट्यादिकारणत्वमाह **एतदिति।** एते क्षेत्रक्षेत्रज्ञरूपे प्रकृती योनी कारणभूते येषां तान्येतद्योनीनि स्थावरजंगमात्मकानि सर्वाणि भूतानीत्युपधारय बुध्यस्व। तत्र जडा प्रकृतिर्देहरूपेण परिणमते। चेतना तु मदंशभूता भोक्तृत्वेन देहेषु प्रविश्य स्वकर्मणा तानि धारयति। ते च मदीये प्रकृती मत्तः संभूते। अतोऽहमेव कृत्स्नस्य सप्रकृतिकस्य जगतः प्रभवः प्रकर्षेण भवत्यस्मादिति प्रभवः। परं कारणमहमित्यर्थः। तथा प्रलीयतेऽनेनेति प्रलयः संहर्ताप्यहमेवेति भावः।
+
+</details>
 </details>
 
 </div>
@@ -962,6 +968,11 @@ A. When the lower and higher Prakritis are said to be dependent upon the Lord. H
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[७-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 प्. १६०) सर्वभावानुगतसत्त्वादिगुणत्रयरूपा जडा या प्रकृतिः सा  
@@ -1017,16 +1028,6 @@ A. When the lower and higher Prakritis are said to be dependent upon the Lord. H
 
 ॥7.6॥ एतज्ज्ञानेन किं स्यादित्यत आह एतदिति। सर्वाणि भूतानि स्थावरजङ्गमात्मकानि एतद्योनीनि एते प्रकृती योनी कारणरूपे येषां तथा तदुपधारय उप समीपे हृदये पोषय। एतद्योनिज्ञानेन मत्क्रीडौपयिकत्वं सर्वेषु भविष्यतीति भावः। यतस्तद्योनीनि सर्वाणि ते च मदंशे अतः कृत्स्नस्य सम्पूर्णस्य जगतोऽहं प्रभवः प्रकर्षेण भवत्यस्मादिति प्रभव उत्पत्तिस्थानं मूलकारणमित्यर्थः। तथा प्रकर्षेण लीयते अनेनेति लयस्थानं प्रलयकर्ताऽप्यहमेवेत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/07_jnAna-vijnAna-yogaH/06_etadyonIni_bhUtAn.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥7.6॥ अनयोः प्रकृतित्वं दर्शयन्स्वस्य तद्द्वारा सृष्ट्यादिकारणत्वमाह **एतदिति।** एते क्षेत्रक्षेत्रज्ञरूपे प्रकृती योनी कारणभूते येषां तान्येतद्योनीनि स्थावरजंगमात्मकानि सर्वाणि भूतानीत्युपधारय बुध्यस्व। तत्र जडा प्रकृतिर्देहरूपेण परिणमते। चेतना तु मदंशभूता भोक्तृत्वेन देहेषु प्रविश्य स्वकर्मणा तानि धारयति। ते च मदीये प्रकृती मत्तः संभूते। अतोऽहमेव कृत्स्नस्य सप्रकृतिकस्य जगतः प्रभवः प्रकर्षेण भवत्यस्मादिति प्रभवः। परं कारणमहमित्यर्थः। तथा प्रलीयतेऽनेनेति प्रलयः संहर्ताप्यहमेवेति भावः।
-
 </details>
 
 </div>

@@ -72,35 +72,7 @@ title = "01 प्रकृतिम् पुरुषम्"
 
 <details><summary>Govindacharya</summary>
 
-‘Matter,—germ and patent; Soul,—bound and free; all's Lord;  
-Work; Mind; Love; such Discourse, Last Division doth afford’.  
-Śrī yogī S. Pārthasārathi Aiyangār.
-
-Of (1) Matter-stuff, of (2) Soul, and (3) How to find the Soul, (4) How Soul is bound, (5) its lib'ration, is Thirteenth's goal.
-
-IN the First Division comprising the First Six Lectures (Psychocrasy), it was shown that there were two Paths, viz., Karma-Yoga and Jñāna-Yoga by which an aspirant can achieve actual soul-realization.
-
-It was also shown that such soul-realization or soul-cognition is ancillary (or stepping-stone) to God-Love known as Bhakti, or the Means by which to reach the Supreme Goal, viz: the Blessed Lord Vāsudeva, Who is Parabrahma.
-
-Next, in the Middle Division, (comprising the Six Lectures, Seven to Twelve, or Theocrasy), the Path of Bhakti or Bhakti-Yoga was propounded,—Bhakti or God-Love, intense and one-pointed, preceded by a true knowledge of the Blessed Lord, and His glory-full Greatness,—the Lord, the aspirant's Exalted End.
-
-It was also shown (in the Middle Division) that Bhakti-Yoga constitutes the Means (also) by which those, ambitious of acquiring wealth (aiṣvarya) and those aspiring for mere soul-enjoyment (kaivalya), can gain their respective desires.
-
-And now in the present (and last) Division, comprising the Third Six Lectures (or Theo-Philosophy, XIII-XVIII.) the topics propounded in the First Two Divisions will be further examined, grouped under the heads of: matter and spirit (prakṛiti-purusha), their union constituting the manifested Kosmos, the nature of Īṣvara (God), the nature of (the Paths, or Means of Salvation) Karma (works), of Jñāna (knowledge), and of Bhakti (Love or Devotion), and how to acquire (and practise) these several Methods.
-
-Of this Third Division, the Thirteenth Lecture undertakes to discuss the following points:
-
-(1). The nature of body (matter) and soul;
-
-(2). The examination into the nature of body (matter);
-
-(3). The means by which to realize the soul (chit) in distinction from body (matter or achit);
-
-(4). The examination into the nature of soul as discriminated from body (matter);
-
-(5). The cause of such distinctive soul's association with matter and,
-
-(6). How the soul per se, may be meditated on.
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -221,12 +193,6 @@ Of this Third Division, the Thirteenth Lecture undertakes to discuss the followi
 <details><summary>गम्भीरानन्दः</summary>
 
 Many editions of the Bhagavadgita do not contain this sloka. If this sloka is included, the total number of slokas in the Bhagavadgita is 701.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-No translation.
 
 </details>
 
@@ -372,11 +338,7 @@ That Prakṛiti which is composed of the three guṇas transforms itself into al
 
 <details><summary>Subba Rau</summary>
 
-This Chapter is devoted to summarising what has been taught in the first twelve chapters. To the close of the sixth chapter means to knowledge and wisdom is treated of. In the second especially, the soul has been shown to be of eternal existence. In the Adhyayas 7 to 12, the nature of the Supreme Being has been described; especially in the Seventh the Kshetra or the abode of the Supreme Being has been treated of. The information thus scattered in different corners is collected to facilitate its easy grasp and presented in the form of reply to Arjuna's inquiry.
-
-V. Purusha: the soul. Gnana: that which leads to knowledge. Kshetragna: the knower of Kshetra. (1.)
-
-A. From the foregoing it appears that a knowledge of the nature of the glorious Lord is the means to Mukti and so its treatment is necessary and proper. Why should Kshetra be described as seen from verse 6? The question is not correct. The necessary knowledge is of the Lord as Kshetragna and towards such knowledge it is necessary to know Kshetra first. Accordingly Kshetra, is named and Kshetragna is pointed out to be the Lord.
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>वादिराजः - लक्षालङ्कारः</summary>
@@ -495,16 +457,6 @@ A. From the foregoing it appears that a knowledge of the nature of the glorious 
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/13_xetra-xetrajna-yogaH/01_prakRtim_puruSham.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥13.1॥ No commentary.
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/13_xetra-xetrajna-yogaH/01_prakRtim_puruSham.md">
 
 <details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
@@ -521,11 +473,6 @@ A. From the foregoing it appears that a knowledge of the nature of the glorious 
 <div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/01_prakRtim_puruSham.md">
 
 <details open><summary><h2>English …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
-
-13.1 There is no such translation for this sloka.
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
 13.1 Swami Gambhirananda has not translated this sloka. Many editions of the Bhagavadgita do not contain this sloka, including the commentary by Sankaracharya. If this sloka is included, the total number of slokas in the Bhagavadgita is 701.
@@ -534,11 +481,6 @@ A. From the foregoing it appears that a knowledge of the nature of the glorious 
 <details><summary>पुरोहितस्वामी</summary>
 
 13.1 "Arjuna asked: My Lord! Who is God and what is Nature; what is Matter and what is the Self; what is that they call Wisdom, and what is it that is worth knowing; I wish to have this explained.
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-13.1. No such translation is available for this sloka.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -586,11 +528,6 @@ Matter and Spirit[^253]even the Field and the Knower of the Field, wisdom and th
 <div class="js_include" newlevelforh1="2" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/01_prakRtim_puruSham.md">
 
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
-<details><summary>रामसुखदासः - अनुवादः</summary>
-
-॥13.1॥ No Translation
-</details>
-
 <details><summary>चिन्मयानन्दः</summary>
 
 ॥13.1॥ गीता की अनेक पाण्डुलिपियों में यह श्लोक नहीं मिलता है; जबकि कुछ अन्य हस्तलिपियों में यह अर्जुन की जिज्ञासा के रूप में दिया हुआ है। प्रकृति और पुरुष भारतीय साङ्ख्य दर्शन के प्रणेता कपिल मुनि जी ने जड़ और चेतन तत्त्वों का निर्देश क्रमश प्रकृति और पुरुष इन दो शब्दों से किया है। इन दोनों के संयोग से ही उस सृष्टि का निर्माण हुआ है इन्हें अर्जुन जानना चाहता है। क्षेत्र और क्षेत्रज्ञ इन दो शब्दों का अर्थ इस अध्याय की प्रस्तावना में स्पष्ट किया गया है। ज्ञान और ज्ञेय इस अध्याय में ज्ञान शब्द से तात्पर्य उस शुद्धान्तकरण से हैं; जिसके द्वारा ही आत्मतत्त्व का अनुभव किया जा सकता है। यह आत्मा ही ज्ञेय अर्थात् जानने योग्य वस्तु है। अर्जुन की इस जिज्ञासा के उत्तर को जानना सभी साधकों को लाभदायक होगा।

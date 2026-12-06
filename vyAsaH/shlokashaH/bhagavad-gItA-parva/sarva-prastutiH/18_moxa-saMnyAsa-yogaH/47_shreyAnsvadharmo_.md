@@ -388,6 +388,12 @@ Just as a poisonous substance does not injure the worm born in that substance, s
 
 श्रेयानिति । श्रेयान्प्रशस्यतरः । विगुणो गुणरहितः । शोभनं समग्रमनुष्ठितो यस्तस्मात्परधर्मात्स्वधर्मो विगुणोऽपि श्रेयान् । स्वभावनियतं कर्म कुर्वन्नाऽऽप्नोति किल्बिषं पापम् । तस्य दोषाय न भवति । विषजातस्य कृमेः सहजं विषं न मरणाय भवति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.47॥ स्वकर्मणेति विशेषणस्य फलमाह **-- श्रेयानिति।** विगुणोऽपि स्वधर्मः सम्यगनुष्ठितादपि परधर्माच्छ्रेयाञ्छ्रेष्ठः। नच बन्धुवधादियुक्ताद्युद्धादेः स्वधर्माद्भिक्षाटनादिपरधर्मः श्रेष्ठ इति मन्तव्यम्। यतः स्वभावेन पूर्वोक्तेन नियतं नयमेनोक्तं कर्म कुर्वन्किल्बिषं नाप्नोति।
+
+</details>
 </details>
 
 </div>
@@ -395,11 +401,6 @@ Just as a poisonous substance does not injure the worm born in that substance, s
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/47_shreyAnsvadharmo_.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.47॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Better is one's own duty, though defective (in performance) than another's duty, though well practised; for, doing the duty fixed by nature he does not incur sin.
@@ -436,6 +437,11 @@ A. Further Sri Krishna points out that nowhere perfection can be claimed in the 
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -452,16 +458,6 @@ A. Further Sri Krishna points out that nowhere perfection can be claimed in the 
 
 ॥18.47॥ स्वकर्मार्चने विशेषमाह -- श्रेयानिति। स्वनुष्ठितात् सुष्ठु अनुष्ठितात् परधर्मात् कर्ममार्गीयात् विगुणोऽपि स्वधर्मः श्रेयान्; श्रेष्ठ इत्यर्थः। ननु विगुणत्वात् कथं श्रेष्ठत्वं इत्यत आह -- स्वभावेति। स्वभावनियतं भगवद्भावनियमोक्तं कर्म कुर्वन् वैगुण्यजमन्यत्यागजं च किल्बिषं न आप्नोति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/47_shreyAnsvadharmo_.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.47॥ स्वकर्मणेति विशेषणस्य फलमाह **-- श्रेयानिति।** विगुणोऽपि स्वधर्मः सम्यगनुष्ठितादपि परधर्माच्छ्रेयाञ्छ्रेष्ठः। नच बन्धुवधादियुक्ताद्युद्धादेः स्वधर्माद्भिक्षाटनादिपरधर्मः श्रेष्ठ इति मन्तव्यम्। यतः स्वभावेन पूर्वोक्तेन नियतं नयमेनोक्तं कर्म कुर्वन्किल्बिषं नाप्नोति।
-
 </details>
 
 </div>

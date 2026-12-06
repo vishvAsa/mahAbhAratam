@@ -454,6 +454,12 @@ Well-born: born in a family learned in the scriptures for seven generations. Eve
 
 अनेकेति । अनेकचित्तविभ्रान्ता अनवस्थिताः । मोहो जालमिव जालं मोहजालम् । पतन्ति निषीदन्ति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.16॥ एवंभूता यत्प्राप्नुवन्ति तच्छृणु **-- अनेकेति।** अनेकेषु मनोरथेषु प्रवृत्तं चित्तमनेकचित्तं तेन विभ्रान्ताः विक्षिप्ताः मोहमयेन जालेन समावृताः; मत्स्या इव सूत्रमयेन जानेन यन्त्रिताः। एवं कामभोगेषु सक्ता अभिनिविष्टाः सन्तोऽशुचौ कश्मले नरके पतन्ति।
+
+</details>
 </details>
 
 </div>
@@ -461,11 +467,6 @@ Well-born: born in a family learned in the scriptures for seven generations. Eve
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/16_anekachittavibhrA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.16॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Bewildered by many such notions, enveloped in the meshes of delusion, immersed in the enjoyment of pleasures, they fall into the hell of abomination.
@@ -514,16 +515,6 @@ A. When they are seen performing sacrifices, &c., what is it that dooms them to 
 
 ॥16.16॥ एवमभिनिविष्टानां फलमाह -- अनेकेति। अनेकेषु क्षुद्रादिदेवेषु मनोरथेषु वा व्याप्तं चित्तं तेन,विभ्रान्ताः विशेषेण भ्रान्ता विक्षिप्ताः; तेनैव भ्रान्तिपरिकल्पितेन मोहमयेन जालेन समावृताः सम्यगावृताः शकुन्ता इव सूत्रजाले ततो निस्सरणासमर्थाः -- तत्रापि चेन्मत्स्मरणादिकं कुर्युस्तदा तु न पतेरन्; किन्तु खगादिवत् स्वकुटुम्बचिन्तनपराः; कामभोगेषु पूर्वोक्तरीत्या प्रसक्ताः सन्तः; अशुचौ पापात्मके परमदुःखनिधाने नरके विषयसुखात्मके आसक्त्युत्पादके पतन्ति। पतनोक्त्या वैवश्यं ज्ञापितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/16_anekachittavibhrA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.16॥ एवंभूता यत्प्राप्नुवन्ति तच्छृणु **-- अनेकेति।** अनेकेषु मनोरथेषु प्रवृत्तं चित्तमनेकचित्तं तेन विभ्रान्ताः विक्षिप्ताः मोहमयेन जालेन समावृताः; मत्स्या इव सूत्रमयेन जानेन यन्त्रिताः। एवं कामभोगेषु सक्ता अभिनिविष्टाः सन्तोऽशुचौ कश्मले नरके पतन्ति।
-
 </details>
 
 </div>

@@ -28,9 +28,9 @@ title = "04 अत्र शूरा"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/04_atra_shUrA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+[[१९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -167,6 +167,13 @@ Here are heroes, famous in archery, equal in fight to Bhīmafootnote{The brother
 
 अत्रेति । अत्रास्यां चमूवाम् । अमी शूराः शौर्येण शत्रुधर्मेणोपेताः, महेष्वासाःइषवो बाणा अस्यन्ते यैस्तानि धनूंषि महान्ति येषां ते महेष्वासाः । कथम्भूताः ? युधि संग्रामे भीमार्जुनसमाः--भिया भयेन मीयत इति चकितैरैव वीरान्तरैर्विलोक्यत इति भीमः, अर्जुनः-पशुपतिसंग्रामोपार्जितयशोविभूतिभिरर्जुनं पाण्डुरं सम्पादितं विश्वं येन सोऽयमर्जुनः, ताभ्यां समास्तुल्याः । युयुधानो वीरवररेव मिश्रीभावेन युद्धाविष्टः, युध मिश्रण इति धातुपाठात् । विराटो विनतो विपक्षभूतो वा राट् राजा यस्य शत्रूसूदनस्य स विराटः । द्रुपदो द्रुवद्वृक्षवत्संग्रामे निश्चले पदे यस्य स द्रुपदः । महारथः, प्रत्येकं महारथत्वविशेषणम् । युयुधानो महारथ इत्यादि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.4॥** **अत्र शूरा इति।** अत्रास्यां चम्वां इषवो बाणा अस्यन्ते क्षिप्यन्ते एभिरितीष्वासाः धनूंषि। महान्त इष्वासा येषां ते तथा। भीमार्जुनौ तावदत्रातिप्रसिद्धौ योद्धारौ ताभ्यां समाः शूराः शौर्येण क्षात्रधर्मेणोपेताः सन्ति। तानेव नामाभिर्निर्दिशति। युयुधानः सात्यकिः।
+
+</details>
+
 </details>
 </details>
 
@@ -215,24 +222,13 @@ Here are heroes, famous in archery, equal in fight to Bhīmafootnote{The brother
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.2 1.11॥ दुर्योधनोऽपि वृकोदरादिभी रक्षितं पाण्डवानां बलं भीष्माभिरक्षितं स्वीयं च बलं विलोक्य आत्मजविजये तद्बलस्य पर्याप्ततां आत्मबलस्य तद्बिजयेऽपर्याप्ततां च आचार्ये निवेद्यान्तरेव विष्ण्णोऽभूत्।
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
 
 ॥1.4॥ एवं सेनां दर्शयित्वा तस्याः प्रबलत्वसूचनाय तत्स्थितान् शूरान् वर्णयति अत्रेति। अत्र अस्यां सेनायां इषवो अस्यन्ते एभिरितीष्वासाश्चापाः। महान्त इष्वासा येषां ते महेष्वासाः। शूरा महेष्वासा इति पदद्वयेन स्वतः शिक्षातश्च सामर्थ्यं दर्शितम्। युधि संग्रामे भीमार्जुनसमाः शूराः सन्ति। भीमार्जुनावतिबलाविति तत्समत्वेन वर्णिताः। युधीति पदेनान्यत्र न तत्समा दानादिष्वित्यर्थः। तानेव गणयतियुयुधान इत्यादिभिः। युयुधानः सात्यकिः। विराटद्रुपदौ राजानौ धृष्टकेतुप्रभृतयो राजानोऽसंबद्धा अस्मच्छत्रवश्च। वीर्यवानिति प्रत्येकं सर्वेषां विशेषणम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/04_atra_shUrA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.4॥** **अत्र शूरा इति।** अत्रास्यां चम्वां इषवो बाणा अस्यन्ते क्षिप्यन्ते एभिरितीष्वासाः धनूंषि। महान्त इष्वासा येषां ते तथा। भीमार्जुनौ तावदत्रातिप्रसिद्धौ योद्धारौ ताभ्यां समाः शूराः शौर्येण क्षात्रधर्मेणोपेताः सन्ति। तानेव नामाभिर्निर्दिशति। युयुधानः सात्यकिः।  
-  
-
 </details>
 
 </div>
@@ -385,11 +381,11 @@ Heroes are these, mighty bowmen, to Bhîmaand Arjuna equal in battle: Yuyudhâna
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Heroes are these, mighty bowmen, to Bhîma and Arjuna equal in battle; Yuyudhâna, Virâta, and Drupada of the great car:[^2] (4)
+Heroes are these, mighty bowmen, to Bhîma and Arjuna equal in battle; Yuyudhâna, Virâta, and Drupada of the great car:[^2] (4)
 
 [^2]: "Technically, one able to fight alone ten thousand bowmen."
 
-**अत्र** here; **शूराः** heroes; **महेष्वासाः = महांतः इष्वासाः येषां ते,** great, bows, whose (are), they **(इष्वासः = यः इषुं अस्यति** that which, the ariow, throws); **भीमार्जुनसमाः = भीमस्य अर्जुनस्य समाः** of Bhîma, of Arjuna, equal; **युधि** in battle; **युयुधानः** Yuyudhâna; **विराटः** Virata; **च** and; **द्रुपदः** Drupada; **च** and; **महारथः= महान् रथो यस्य सः** great, chariot, whose, he.
+**अत्र** here; **शूराः** heroes; **महेष्वासाः = महांतः इष्वासाः येषां ते,** great, bows, whose (are), they **(इष्वासः = यः इषुं अस्यति** that which, the ariow, throws); **भीमार्जुनसमाः = भीमस्य अर्जुनस्य समाः** of Bhîma, of Arjuna, equal; **युधि** in battle; **युयुधानः** Yuyudhâna; **विराटः** Virata; **च** and; **द्रुपदः** Drupada; **च** and; **महारथः= महान् रथो यस्य सः** great, chariot, whose, he.
 </details>
 </details>
 

@@ -529,6 +529,12 @@ Excessively: should be construed with all, thus, excessively bitter, excessively
 
 कट्वम्लेति । कट्वम्ललवणा रसविशेषाः । अतिशब्द उष्णादिभिः प्रत्येकमभिसम्बध्यते । एते कट्वादय आहारा दुःखशोकामयप्रदा राजसस्य पुरुषस्येष्टा अभिमताः । स्वयमपि राजसाः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.9॥ तथा ***-- कट्विति।*** अतिशब्दः कट्वादिषु सप्तस्वपि संबध्यते। अतिकटुर्निम्बादिः। अत्यम्लोऽतिलवणोऽत्युष्णश्च प्रसिद्धः; अतितीक्ष्णो मरीचादिः; अतिरूक्षः कङ्गुकोद्रवादिः; अतिविदाही सर्षपादिः; अतिकट्वादय आहारा राजसस्येष्टाः प्रियाः। दुःखं तात्कालिकं हृदयसंतापादि; शोकः पश्चाद्भाविदौर्मनस्यं; आमयो रोगः; एतान् प्रददति प्रयच्छन्तीति तथा।
+
+</details>
 </details>
 
 </div>
@@ -536,11 +542,6 @@ Excessively: should be construed with all, thus, excessively bitter, excessively
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/09_kaTvamlalavaNAtyu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.9॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The foods that are very pungent, very sour, over-saline, over-hot, caustic, rough and burning, producing pain, grief (uneasiness of mind) and diseases are favourite with the Rajasas.
@@ -583,6 +584,11 @@ V. Producing pain, &c.: this restricts the sense of the predicate. When such art
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -599,16 +605,6 @@ V. Producing pain, &c.: this restricts the sense of the predicate. When such art
 
 ॥17.9॥ राजसानाह -- कट्विति। अतिशब्दः सर्वत्रानुसम्बद्ध्यते कट्वादिषु। अतिकटुः कारवेल्लादिः; अत्यम्ल आम्रातकादिः; अतिलवणः क्षारबहुलरोचकशाकादिः; अत्युष्णः सबाष्पपक्वान्नादिः; अतितीक्ष्णो मरिचादिः; अतिरूक्षश्चणकमसूरकोद्रवादिः; अतिविदाही राजकादिः। एवमेतेऽतिकट्वादयः पञ्चयज्ञादिरहिताः स्वार्थकृता आहारा राजसस्येष्टाः प्रियाः। दुःखशोकामयप्रदाः दुःखं भक्षणसमय एव रसनाविकारादिरूपं; शोको भक्षणानन्तरमजीर्णोद्गारादिना भक्षितपश्चात्तापादिरूपः; आमयो रोगो ज्वरादिः; एतानि सर्वाणि प्रददति यच्छन्तीति तथा। एतादृगाहारकर्त्तारो राजसा ज्ञेया इत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/09_kaTvamlalavaNAtyu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.9॥ तथा ***-- कट्विति।*** अतिशब्दः कट्वादिषु सप्तस्वपि संबध्यते। अतिकटुर्निम्बादिः। अत्यम्लोऽतिलवणोऽत्युष्णश्च प्रसिद्धः; अतितीक्ष्णो मरीचादिः; अतिरूक्षः कङ्गुकोद्रवादिः; अतिविदाही सर्षपादिः; अतिकट्वादय आहारा राजसस्येष्टाः प्रियाः। दुःखं तात्कालिकं हृदयसंतापादि; शोकः पश्चाद्भाविदौर्मनस्यं; आमयो रोगः; एतान् प्रददति प्रयच्छन्तीति तथा।
-
 </details>
 
 </div>
@@ -714,7 +710,7 @@ The passionate desire foods that are bitter, sour, saline, over-hot, pungent, dr
 
 The passionate desire foods that are bitter, sour, saline, over-hot, pungent, dry and burning, and which produce pain, grief and sickness. (9)
 
-** कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः = कटुः च अम्लः च लवणः च अत्युष्णः च तीक्ष्णः च रूक्षः च विदाही च** bitter, and, sour, and, salt, and, very hot, and, pungent, and, dry, and, burning, and; **अहाराः** foods; **राजसस्य** of the râjasic; **इष्टाः** desired; **दुःखशोकामयप्रदाः = दुःखं च शोकं च आमयं च** **प्रददति इति** sorrow, and, grief, and, disease, give, thus.
+** कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः = कटुः च अम्लः च लवणः च अत्युष्णः च तीक्ष्णः च रूक्षः च विदाही च** bitter, and, sour, and, salt, and, very hot, and, pungent, and, dry, and, burning, and; **अहाराः** foods; **राजसस्य** of the râjasic; **इष्टाः** desired; **दुःखशोकामयप्रदाः = दुःखं च शोकं च आमयं च** **प्रददति इति** sorrow, and, grief, and, disease, give, thus.
 </details>
 </details>
 

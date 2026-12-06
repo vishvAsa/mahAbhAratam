@@ -805,6 +805,12 @@ Ploughing, cattle-rearing, and trade are the duties of the Vaiśyas, born of nat
 
 कृषीति । गवां रक्षा रक्षणं गौरक्ष्यम् । वणिक् क्रयविक्रयी तस्य भावो वाणिज्यम् । एतद्वैश्यस्य स्वभावजम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.44॥ वैश्यशूद्रयोः कर्माह **-- कृषीति।** कृषिः कर्षणम्; गाः रक्षतीति गोरक्षस्तस्य भावो गौरक्ष्यं पाशुपाल्यमित्यर्थः। वाणिज्यं क्रयविक्रयादि; एतद्वैश्यस्य स्वभावजं कर्म। त्रैवर्णिकपरिचर्यात्मकं शूद्रस्यापि स्वभावजं कर्म।
+
+</details>
 </details>
 
 </div>
@@ -812,11 +818,6 @@ Ploughing, cattle-rearing, and trade are the duties of the Vaiśyas, born of nat
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/44_kRShigauraxyavANi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.44॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Ploughing, the tending of kine, and trade are the Vaisya duty by nature; of Sudra also the duty by nature consists in service.
@@ -907,6 +908,11 @@ A. What is the effect of this description of the several duties and their distin
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -923,16 +929,6 @@ A. What is the effect of this description of the several duties and their distin
 
 ॥18.44॥ वैश्यस्याऽऽह -- कृषीति। कृषिः कर्षणं; गोरक्ष्यं पशुपालनं; वाणिज्यं क्रयविक्रयात्मकम्; एतत् वैश्यस्य स्वभावाज्जातं कर्म। शूद्रस्याऽऽह -- परिचर्यात्मकमिति। त्रैवर्णिकसेवनात्मकं शूद्रस्यापि स्वभावजं स्वभावाज्जातं कर्म; यद्वा मत्परिचर्यात्मकं कर्म सर्वेषां पूर्वोक्तानां शूद्रस्यापीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/44_kRShigauraxyavANi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.44॥ वैश्यशूद्रयोः कर्माह **-- कृषीति।** कृषिः कर्षणम्; गाः रक्षतीति गोरक्षस्तस्य भावो गौरक्ष्यं पाशुपाल्यमित्यर्थः। वाणिज्यं क्रयविक्रयादि; एतद्वैश्यस्य स्वभावजं कर्म। त्रैवर्णिकपरिचर्यात्मकं शूद्रस्यापि स्वभावजं कर्म।
-
 </details>
 
 </div>

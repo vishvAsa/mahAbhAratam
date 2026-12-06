@@ -340,6 +340,12 @@ They are attracted here and there, bound by a hundred bands of false hopes. They
 
 आश्रोति । पाश इव पाशः । बद्धा आकृष्यमाणाः । कामक्रोधौ परमयनं येषां ते कामक्रोधपरायणाः, कामक्रोधवशा इत्यर्थः । ईहन्त आर्जयन्ति कामभोगप्रयोजनार्थमन्यायेनशास्त्रविहितोपायैरर्थसञ्चयान्द्रव्यसञ्चयान् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.12॥ अतएव **-- आशेति।** आशा एव पाशास्तेषां शतानि तैर्बद्धा इतस्तत आकृष्यमाणाः; कामक्रोधौ परमयनमाश्रयो येषां ते; कामभोगार्थमन्यायेन चौर्यादिनाऽर्थानां संचयाव्राशीनीहन्ते इच्छन्ति।
+
+</details>
 </details>
 
 </div>
@@ -347,11 +353,6 @@ They are attracted here and there, bound by a hundred bands of false hopes. They
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.12॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Bound down by a hundred ties of hope, abiding solely in (addicted to) lust and revenge, they seek to hoard wealth by unjust means for the purpose of sensual enjoyment (for the gratification of their lust.) ;
@@ -408,16 +409,6 @@ Bound down by a hundred ties of hope, abiding solely in (addicted to) lust and r
 
 ॥16.12॥ तदर्थमेव आशा एव पाशास्तेषां शतानि तैर्बद्धास्तद्वशेनाऽनेकतुच्छदैवाद्याश्रयणशीलाः; कामक्रोधावेव परमयनं मूलं आश्रयणं येषां तादृशाः। कामोपभोगस्य कृतपुरुषार्थनिश्चयत्वेन कामभोगार्थमन्यायेन चौर्यापहारहिंसादिना अर्थसञ्चयान् ईहन्ते इच्छन्ति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/12_AshApAshashatairb.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.12॥ अतएव **-- आशेति।** आशा एव पाशास्तेषां शतानि तैर्बद्धा इतस्तत आकृष्यमाणाः; कामक्रोधौ परमयनमाश्रयो येषां ते; कामभोगार्थमन्यायेन चौर्यादिनाऽर्थानां संचयाव्राशीनीहन्ते इच्छन्ति।
-
 </details>
 
 </div>

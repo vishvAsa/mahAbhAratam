@@ -467,6 +467,12 @@ They give themselves up to care.[^ms_16_11_1] Sensual enjoyment: Enjoyment of se
 
 चिन्तामिति । अपरिमेयामवच्छेदस्रहितां प्रलयान्तामुपाश्रिताः, सदा चिन्तापरा इत्यर्थः । कामोपभोगपरमा विषयोपभोगप्रधानाः । एतावदिति निश्चिता एतावान्पुरुषार्थो यदुत शब्दादिविषयोपभोग इति निश्चिताः कृताध्यवसायाः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.11॥ किंच **-- चिन्तामिति।** प्रलयो मरणमेवान्तो यस्यास्ताम्। अपरिमेयां परिमातुमशक्यां चिन्तामाश्रिताः। नित्यचिन्तापरायणा इत्यर्थः। कामोपभोग एव परमो येषां ते; एतावदिति कामोपभोग एव परमः पुरुषार्थो नान्यदस्तीति कृतनिश्चयाः; अर्थसंचयानीहन्त इत्युत्तरेणान्वयः। तथाच बार्हस्पत्यं सूत्रम् -- काम एवैकः पुरुषार्थः इति;चैतन्यविशिष्टः कामः पुरुषः इति च।
+
+</details>
 </details>
 
 </div>
@@ -474,11 +480,6 @@ They give themselves up to care.[^ms_16_11_1] Sensual enjoyment: Enjoyment of se
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/11_chintAmaparimeyA~.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.11॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Giving themselves over to unmeasured anxiety which ends with death, making the enjoyment of pleasures their goal, and come to the conclusion that this is all;
@@ -512,7 +513,7 @@ Giving themselves over to unmeasured anxiety which ends with death, making the e
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.11 See Coment under 16.12
+[[१२-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -530,16 +531,6 @@ Giving themselves over to unmeasured anxiety which ends with death, making the e
 
 ॥16.11॥ किञ्च -- चिन्तामिति। अपरिमेयां परिमातुमशक्यां प्रलयान्तां मरणान्तां चिन्तामुपाश्रिताः; अहर्निशं चिन्तापरा इत्यर्थः। कामोपभोग एव परमः फलरूपो येषां; एतावत्पुरुषार्थकामोपभोग एवेति निश्चिताः कृतनिश्चयाः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/11_chintAmaparimeyA~.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.11॥ किंच **-- चिन्तामिति।** प्रलयो मरणमेवान्तो यस्यास्ताम्। अपरिमेयां परिमातुमशक्यां चिन्तामाश्रिताः। नित्यचिन्तापरायणा इत्यर्थः। कामोपभोग एव परमो येषां ते; एतावदिति कामोपभोग एव परमः पुरुषार्थो नान्यदस्तीति कृतनिश्चयाः; अर्थसंचयानीहन्त इत्युत्तरेणान्वयः। तथाच बार्हस्पत्यं सूत्रम् -- काम एवैकः पुरुषार्थः इति;चैतन्यविशिष्टः कामः पुरुषः इति च।
-
 </details>
 
 </div>

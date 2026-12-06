@@ -495,6 +495,12 @@ Pleasures: as fruits of action. The Egotistic: not as distinguished from one who
 
 यत्तु कामेप्सुना फलार्थिना साहङ्कारेण कृतात्मसम्भावनेनापरमार्थज्ञानेन बहुलायासं तद्राजसम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.24॥ राजसं कर्माह **-- यत्त्विति।** यत्तु कर्म कामेप्सुना फलं प्राप्तुमिच्छता; साहंकारेण वा मत्समः कोऽन्यः श्रोत्रियोऽस्तीत्येवं निरूढाहंकारयुक्तेन च क्रियते; यच्च पुनर्बहुलायासमतिक्लेशयुक्तं तत्कर्म राजसमुदाहृतम्।
+
+</details>
 </details>
 
 </div>
@@ -502,11 +508,6 @@ Pleasures: as fruits of action. The Egotistic: not as distinguished from one who
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/24_yattu_kAmepsunA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.24॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 But the action which is performed by one bent upon some desire with Abhimana, which involves great labour—that is called Râjasa.
@@ -537,6 +538,11 @@ But the action which is performed by one bent upon some desire with Abhimana, wh
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -553,16 +559,6 @@ But the action which is performed by one bent upon some desire with Abhimana, wh
 
 ॥18.24॥ राजसं कर्माऽऽह -- यत्त्विति। यत् पुनः कर्म कामेप्सुना फलप्राप्त्यभिलाषेण वा; फलाभिलाषरहितेन साहङ्कारेण लोकेषु स्वमहत्त्वख्यापनाय पुनः बहुलायासं अतिक्लेशयुक्तं शारीरोपद्रवसहितं क्रियते तत् कर्म राजस मुदाहृतम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/24_yattu_kAmepsunA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.24॥ राजसं कर्माह **-- यत्त्विति।** यत्तु कर्म कामेप्सुना फलं प्राप्तुमिच्छता; साहंकारेण वा मत्समः कोऽन्यः श्रोत्रियोऽस्तीत्येवं निरूढाहंकारयुक्तेन च क्रियते; यच्च पुनर्बहुलायासमतिक्लेशयुक्तं तत्कर्म राजसमुदाहृतम्।
-
 </details>
 
 </div>
@@ -666,7 +662,7 @@ desires, or again with egoism, or with much effort, that is declared to be passi
 
 But that action that is done by one longing for desires, or again with egoism, or with much effort, that is declared to be passionate. (24)
 
-**यत्** which; **तु** indeed **कामेप्सुना = कामस्य ईप्सुना** of desire, by desirer; **कर्म** action; **साहंकारेण = अहंकारः यस्य अस्ति तेन** egoism, whose, is by him; **वा** or; **पुनः** again; **क्रियते** is, done; **बहुलायासं = बहुलः आयासः यस्मिन् तत्** great, labor, in which, that; **तत्** that; **राजसं** râjasic; **उदाहृतं** is called.
+**यत्** which; **तु** indeed **कामेप्सुना = कामस्य ईप्सुना** of desire, by desirer; **कर्म** action; **साहंकारेण = अहंकारः यस्य अस्ति तेन** egoism, whose, is by him; **वा** or; **पुनः** again; **क्रियते** is, done; **बहुलायासं = बहुलः आयासः यस्मिन् तत्** great, labor, in which, that; **तत्** that; **राजसं** râjasic; **उदाहृतं** is called.
 </details>
 </details>
 

@@ -28,9 +28,9 @@ title = "06 युधामन्युश्च विक्रान्त"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/06_yudhAmanyushcha_v.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+[[१९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -164,6 +164,13 @@ The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and A
 
 युधामन्युरिति । युधामन्युश्च परं विक्रान्तः, वीर्यवानुत्तमौजाः, सौभद्रश्च परं द्रौपदेया द्रौपदीस्तनयाः प्रतिविन्ध्यादयः, एते सर्वे महारथाः । एते च महाय युद्धोत्सवाय आ समन्ताद्रथाः शस्त्रास्त्रप्रभृता येषां ते महारथाः । "एको दश सहस्राणि योधयेद्यस्तु धन्विनाः । अस्त्रशस्त्रप्रवीणश्च महारथ इति स्मृतः ॥ अमितान्योधयेद्यस्तु सम्प्रोक्तोऽतिरथस्तु सः । रथी त्वेकेन यो युध्येत्तन्न्यूनोऽर्धरथो मतः" [ म. भा. ] इति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.6॥** **युधामन्युश्चेति।** विक्रान्तो युधामन्युर्नामैकः। सौभद्रोऽभिमन्युः। द्रौपदेयाः द्रोपद्यां पञ्चभ्यो युधिष्ठिरादिभ्यो जाताः प्रतिविन्ध्यादयः पञ्च। महारथादीनां लक्षणम् एको दशसहस्त्राणि योधयेद्यस्तु धन्विनाम्। शस्त्रशास्त्रप्रवीणश्च महारथ इति स्मृतः॥ अमितान्यो धयेद्यस्तु संप्रोक्तोऽतिरथस्तु सः। रथी त्वेकेन यो युद्ध्येत्तन्न्यूनोऽर्धरथी मतः॥ इति।
+
+</details>
+
 </details>
 </details>
 
@@ -221,7 +228,7 @@ The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and A
 <details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
 <details><summary>वल्लभः - मूलम्</summary>
 
-॥1.2 1.11॥ दुर्योधनोऽपि वृकोदरादिभी रक्षितं पाण्डवानां बलं भीष्माभिरक्षितं स्वीयं च बलं विलोक्य आत्मजविजये तद्बलस्य पर्याप्ततां आत्मबलस्य तद्बिजयेऽपर्याप्ततां च आचार्ये निवेद्यान्तरेव विष्ण्णोऽभूत्।
+[[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पुरुषोत्तमः</summary>
@@ -232,29 +239,13 @@ The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and A
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/06_yudhAmanyushcha_v.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.6॥** **युधामन्युश्चेति।** विक्रान्तो युधामन्युर्नामैकः। सौभद्रोऽभिमन्युः। द्रौपदेयाः द्रोपद्यां पञ्चभ्यो युधिष्ठिरादिभ्यो जाताः प्रतिविन्ध्यादयः पञ्च। महारथादीनां लक्षणम् एको दशसहस्त्राणि योधयेद्यस्तु धन्विनाम्। शस्त्रशास्त्रप्रवीणश्च महारथ इति स्मृतः॥ अमितान्यो धयेद्यस्तु संप्रोक्तोऽतिरथस्तु सः। रथी त्वेकेन यो युद्ध्येत्तन्न्यूनोऽर्धरथी मतः॥ इति।  
-  
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/01_arjuna-viShAda-yogaH/06_yudhAmanyushcha_v.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-अत्र चम्वाम् । महान्तः शत्रुभिश् छेत्तुम् अशक्या इष्वासा धनूंषि येषां ते । युयुधानः सात्यकिः । सौभद्रो ऽभिमन्युः । द्रौपदेया युधिष्ठिरादिभ्यः पञ्चभ्यो जाताः प्रतिविन्ध्यादयः । महारथादीनां लक्षणम् -
-
-एको दश सहस्राणि योधयेद् यस् तु धन्विनाम् ।  
-शस्त्र-शास्त्र-प्रवीणश् च महार्थ इति स्मृतः ॥  
-अमितान् योधयेद् यस् तु सम्प्रोक्तो ऽतिरथस् तु सः ।  
-चैकेन यो युध्येत् तन्-न्यूनो ऽर्ध-रथः स्मृतः ॥ इति ॥४-६॥
+[[४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>
@@ -339,7 +330,7 @@ The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and A
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.6 युधामन्युः Yudhamanyu; च and; विक्रान्तः the strong; उत्तमौजाः Uttamaujas; च and; वीर्यवान् the brave; सौभद्रः the son of Subhadra; द्रौपदेयाः the sons of Draupadi; च and; सर्वे all; एव even; महारथाः great carwarriors.No Commentary.
+1.6 युधामन्युः Yudhamanyu; च and; विक्रान्तः the strong; उत्तमौजाः Uttamaujas; च and; वीर्यवान् the brave; सौभद्रः the son of Subhadra; द्रौपदेयाः the sons of Draupadi; च and; सर्वे all; एव even; महारथाः great carwarriors.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -362,15 +353,15 @@ Yudhamanyu the strong, and Uttamaujas thebrave; Saubhadra[^5]and the Draupadeyas
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Yudhâmanyu the strong, and Uttamaujâ the brave; Saubhadra and the Draupadeyas, all of great cars. (9)
+Yudhâmanyu the strong, and Uttamaujâ the brave; Saubhadra and the Draupadeyas, all of great cars. (9)
 
-** युधामन्युः** Yudhâmanya ; and; **विक्रांतः** the strong; **उत्तमौजाः** Uttamaujâ; **च** and ; **वीर्यवान्** valiant; **सौभद्रः** Saubhadra; **द्रौपदेयाः**
+** युधामन्युः** Yudhâmanya ; and; **विक्रांतः** the strong; **उत्तमौजाः** Uttamaujâ; **च** and ; **वीर्यवान्** valiant; **सौभद्रः** Saubhadra; **द्रौपदेयाः**
 
 Draupadeyas; **च** and; **सर्व** all; **एव** even; **महारथाः** great earwarriors.
 
 1 The bull, as the emblem of manly strength and vigour, is often used as an epithet of honour.
 
-2 Abhimanyu, the son of Sabhadrâ and Arjuna, and the sons of Draupadî.
+2 Abhimanyu, the son of Sabhadrâ and Arjuna, and the sons of Draupadî.
 </details>
 </details>
 
@@ -381,12 +372,12 @@ Draupadeyas; **च** and; **सर्व** all; **एव** even; **महार�
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-॥1.4 -- 1.6॥ यहाँ (पाण्डवों की सेना में) बड़े-बड़े शूरवीर हैं, जिनके बहुत बड़े-बड़े धनुष हैं तथा जो युद्ध में भीम और अर्जुनके समान हैं। उनमें युयुधान (सात्यकि), राजा विराट और महारथी द्रुपद भी हैं। धृष्टकेतु और चेकितान तथा पराक्रमी काशिराज भी हैं। पुरुजित् और कुन्तिभोज--ये दोनों भाई तथा मनुष्योंमें श्रेष्ठ शैब्य भी हैं। पराक्रमी युधामन्यु और पराक्रमी उत्तमौजा भी हैं। सुभद्रापुत्र अभिमन्यु और द्रौपदी के पाँचों पुत्र भी हैं। ये सब-के-सब महारथी हैं।
+[[४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-॥1.4 -- 1.6॥***व्याख्या--*****'अत्र शूरा महेष्वासा भीमार्जुनसमा युधि'--**जिनसे बाण चलाये जाते हैं, फेंके जाते हैं, उनका नाम 'इष्वास' अर्थात् धनुष है। ऐसे बड़े-बड़े इष्वास (धनुष) जिनसे पास हैं, वे सभी 'महेष्वास' हैं। तात्पर्य है कि बड़े धनुषोंपर बाण चढ़ाने एवं प्रत्यञ्चा खींचनेमें बहुत बल लगता है। जोरसे खींचकर छोड़ा गया बाण विशेष मार करता है। ऐसे बड़े-बड़े धनुष पासमें होनेके कारण ये सभी बहुत बलवान् और शूरवीर हैं। ये मामूली योद्धा नहीं हैं। युद्धमें ये भीम और अर्जुनके समान हैं अर्थात् बलमें ये भीमके समान और अस्त्र-शस्त्रकी कलामें ये अर्जुनके समान हैं।
+[[४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>चिन्मयानन्दः</summary>

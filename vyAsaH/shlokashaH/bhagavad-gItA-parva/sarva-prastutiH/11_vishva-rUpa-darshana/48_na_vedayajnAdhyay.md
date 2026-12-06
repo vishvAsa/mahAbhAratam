@@ -457,6 +457,12 @@ Though a regular study of the four Vedas includes that of the sacrifices also, t
 
 नेति । अध्ययनैर्यज्ञाध्ययनैः । न च क्रियाभिर्गुरुपरिचर्यादिभिः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.48॥ एतद्दर्शनमतिदुर्लभं लब्ध्वा त्वं कृतार्थोऽसीत्याह **-- नेति।** वेदाध्ययनातिरेकेण यज्ञाध्ययनस्याभावात्। यज्ञशब्देन यज्ञविद्यायाः कल्पसूत्राद्या लक्ष्यन्ते। वेदानां यज्ञविद्यानां चाध्ययनैरित्यर्थः। नच दानैर्न च क्रियाभिरग्निहोत्रादिभिर्न चोग्रैस्तपोभिश्चान्द्रायणादिभिरेवंरूपोऽहं त्वदन्येन मनुष्यलोके द्रष्टुं शक्यः; अपितु त्वमेव केवलं मत्प्रसादेन दृष्ट्वा कृतार्थोऽसि।
+
+</details>
 </details>
 
 </div>
@@ -464,11 +470,6 @@ Though a regular study of the four Vedas includes that of the sacrifices also, t
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/48_na_vedayajnAdhyay.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.48॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Neither by the study of Vedas and sacrifices, nor by charitable gifts, nor by righteous works, nor by severe austerities, I of such form, am possible to be seen by any other than thyself, O warrior of Kuru race.
@@ -535,16 +536,6 @@ V. By any other, &c., i.e., by any inferior in the scale of eligibility, in the 
 
 ॥11.48॥ एवं त्वदिच्छयैवेदं रूपं दर्शितं; इदानीं च पूर्वतनमेव रूपं पश्य; दर्शनीयस्य रूपस्य दुर्लभत्वायाऽर्जुने कृपाधिक्यमाह -- न वेदेति। न वेदयज्ञाध्ययनैः वेदानां सार्थकशब्दात्मकानां यज्ञानामानुपूर्व्यादिसहितविद्याक्रियाणां अध्ययनैः; न दानैः तुलापुरुषादिभिः; न च क्रियाभिरग्निहोत्रादिरूपाभिः; न तपोभिरुग्रैः कृच्छ्रचान्द्रायणादिभिः नृलोके मनुष्यलोके एवंरूपः अहं पुरुषोत्तमः हे कुरुप्रवीर भक्तकुलश्रेष्ठ त्वदन्येन त्वामपहायान्येन द्रष्टुं पूर्वोक्तैः साधनैरपि न शक्यः न समर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/48_na_vedayajnAdhyay.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.48॥ एतद्दर्शनमतिदुर्लभं लब्ध्वा त्वं कृतार्थोऽसीत्याह **-- नेति।** वेदाध्ययनातिरेकेण यज्ञाध्ययनस्याभावात्। यज्ञशब्देन यज्ञविद्यायाः कल्पसूत्राद्या लक्ष्यन्ते। वेदानां यज्ञविद्यानां चाध्ययनैरित्यर्थः। नच दानैर्न च क्रियाभिरग्निहोत्रादिभिर्न चोग्रैस्तपोभिश्चान्द्रायणादिभिरेवंरूपोऽहं त्वदन्येन मनुष्यलोके द्रष्टुं शक्यः; अपितु त्वमेव केवलं मत्प्रसादेन दृष्ट्वा कृतार्थोऽसि।
-
 </details>
 
 </div>

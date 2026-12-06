@@ -428,6 +428,12 @@ For what purpose?
 
 - तच्च जन्म कदा किमर्थं च ? इत्यत्रोच्यते- - यदा यदा यस्मिन्यस्मिन्काले धर्मस्य प्राणिनामभ्युदयस्य निश्श्रेयससाधनस्य ग्लानिर्भवति । अधर्मस्य यदाऽभ्युत्थानमुद्भवो भवति तदाऽहमात्मानं सृजाम्युत्पत्त्यामीति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥4.7॥ कदा संभवसीत्यपेक्षायामाह **यदा यदेति।** धर्मस्य ग्लानिर्हानिः। अधर्मस्याभ्युत्थानमाधिक्यम्।
+
+</details>
 </details>
 
 </div>
@@ -456,6 +462,11 @@ Whenever there is the decay of Dharma, Oh Bharata, and there is the triumph of A
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[९-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।  
@@ -477,16 +488,6 @@ Whenever there is the decay of Dharma, Oh Bharata, and there is the triumph of A
 
 ॥4.7॥ एतदेव प्रकटयति यदा यदेति। हे भारत यदा यदा धर्मस्य मद्भक्त्यादिरूपस्य ग्लानिः सङ्कोचो भवति। अधर्मस्य ज्ञानादिनाशकस्याभ्युत्थानमुत्पत्तिर्भवति। हीति निश्चयेन। तदा आत्मानं लीलोपयोग्याञ्जीवान् ज्ञानोपयोग्याँश्चाहं सृजामि। भारतेति सम्बोधनाद्यथेदानीं धर्मरक्षार्थं त्वं सृष्टोऽसीति ज्ञाप्यते। आत्मानं इत्यत्रैकवचनं मुख्यात्माभिप्रायेण वा।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/04_jnAna-yogaH_brahmArp/07_yadA_yadA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥4.7॥ कदा संभवसीत्यपेक्षायामाह **यदा यदेति।** धर्मस्य ग्लानिर्हानिः। अधर्मस्याभ्युत्थानमाधिक्यम्।
-
 </details>
 
 </div>
@@ -749,9 +750,9 @@ Whenever there is decay of righteousness[^101]O Bhârata, and there is exaltatio
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Whenever there is decay of righteousness, O Bhârata, and there is exaltation of unrighteousness, then I Myself come forth; (7)
+Whenever there is decay of righteousness, O Bhârata, and there is exaltation of unrighteousness, then I Myself come forth; (7)
 
-**यदा** when; **यदा** when; **हि** indeed; **धर्मस्य** of duty; **ग्लानिः** decay; **भवति** is; **भारत** O Bhârata; **अभ्युत्थानम्** rising up; **अधर्मस्य** of sin; **तदा** then; **आत्मानम्** myself; **सृजामि** send forth; **अहं** I
+**यदा** when; **यदा** when; **हि** indeed; **धर्मस्य** of duty; **ग्लानिः** decay; **भवति** is; **भारत** O Bhârata; **अभ्युत्थानम्** rising up; **अधर्मस्य** of sin; **तदा** then; **आत्मानम्** myself; **सृजामि** send forth; **अहं** I
 
 1 Mâyâ, the power of thought that produces form, which is transient and therefore unreal compared with the eternal Reality : hence Mâyâ comes to be taken as the power of producing illusion.
 </details>

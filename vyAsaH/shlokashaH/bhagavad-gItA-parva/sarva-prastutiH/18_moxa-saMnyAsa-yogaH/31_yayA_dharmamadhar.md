@@ -236,6 +236,12 @@ Dharma is what is ordained in the scriptures and a-dharma is what is prohibited 
 एवं क्रियाकारकाणां त्रैविध्यमुक्त्वा तत्फलस्य सुखस्य त्रैविध्यं प्रतिजानीते— स्पष्टोऽर्थः ।  
 तत्र सात्त्विकं सुखमाह सार्धेन—
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.31॥ राजसीं बुद्धिमाह **-- ययेति।** अयथावत्संदेहास्पदत्वेनेत्यर्थः। स्पष्टमन्यत्।
+
+</details>
 </details>
 
 </div>
@@ -300,6 +306,11 @@ That Buddhi is Rajasa by which he does not necessarily perceive as they are, wha
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[३२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -316,16 +327,6 @@ That Buddhi is Rajasa by which he does not necessarily perceive as they are, wha
 
 ॥18.31॥ राजसीमाह -- ययेति। यथा बुद्ध्या धर्मं भगवदिच्छारूपम्; अधर्मं अनिच्छात्मकं; कार्यं भगवद्भजनम्; अकार्यं तदतिरिक्तं कर्म; अयथावत् सन्दिग्धम्; अन्यथा वा प्रजानाति; हे पार्थ सा बुद्धिः,राजसी।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/31_yayA_dharmamadhar.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.31॥ राजसीं बुद्धिमाह **-- ययेति।** अयथावत्संदेहास्पदत्वेनेत्यर्थः। स्पष्टमन्यत्।
-
 </details>
 
 </div>
@@ -427,7 +428,7 @@ That by which one understandeth away Right and Wrong[^334] and also what ought t
 
 That by which one understandeth awry Right and Wrong, and also what ought to be done and what ought not to be done, that Reason, O Pârtha, is passionate.(31)
 
-** यया** by which; **धर्मम्** right; **अधर्मम्** wrong; **च** and; **कार्यं** what should be done; **च** and; **अकार्यं** what should not be done; **एव** even; **च** and; **अयथावत्** incorrectly; **प्रजानाति** understands; **बुद्धिः** reason; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
+** यया** by which; **धर्मम्** right; **अधर्मम्** wrong; **च** and; **कार्यं** what should be done; **च** and; **अकार्यं** what should not be done; **एव** even; **च** and; **अयथावत्** incorrectly; **प्रजानाति** understands; **बुद्धिः** reason; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
 </details>
 </details>
 

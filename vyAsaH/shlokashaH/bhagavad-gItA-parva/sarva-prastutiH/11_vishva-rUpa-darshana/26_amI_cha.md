@@ -774,6 +774,12 @@ How do they enter into Thy mouth? — Arjuna says:
 इत्याशंक्य यद्यपि तन्मरणे क्षतिर्नास्ति तथापि अस्मदीयैः सह भीष्मादिनिधनेनं शंकितोस्मि इत्यभिप्रायेणाह । यथा दुर्योधनादयः तव वक्त्राणि विशंति तथा भीष्मः मत्पितामहः त्वद्भक्तः द्रोणः गुरुः असौ प्रसिद्धः कर्णः सूतपुत्रः भ्राता एते अस्मदीयैः अस्माकं इमे अस्मदीयाः तैः योधमुख्यैः योधानां भटानां मुख्याः योधमुख्याः तैः शिखंडिधृष्टद्युम्नादिभिः सह ते वक्त्राणि प्रविशंति ।  
 तेषां प्रवेशं दृष्टांतेनाह । यथेति । यथा येन प्रकारेण नदीनां अनेकमार्गप्रवृत्तानां गंगाद्यानां बहवः अनेकाः अंबुवेगाः अंबूनां उदकानां
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.26॥ यच्चान्यद्द्रष्टुमिच्छसीत्यनेनास्मिन्संग्रामे भाविजयपराजयादिकं च मम देहे पश्येति यद्भगवतोक्तं तदिदानीं पश्यन्नाह **-- अमी चेति पञ्चभिः।** अमी धृतराष्ट्रस्य पुत्रा दुर्योधनादयः सर्वे अवनिपालानां जयद्रथादीनां राज्ञां सहैव तव वक्त्राणि विशन्तीत्युत्तरेणान्वयः। तथा भीष्मश्च द्रोणश्चासौ सूतपुत्रः कर्णश्च। न केवलं त एव विशन्ति अपितु प्रतियोद्वारो येऽस्मदीया योधमुख्याः शिखण्डिधृष्टद्युम्नादयः तैः सह।
+
+</details>
 </details>
 
 </div>
@@ -781,11 +787,6 @@ How do they enter into Thy mouth? — Arjuna says:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/26_amI_cha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.26॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And these sons of Dhritarashtra, all with the multitudes of princes of earth, Bhishma, Drona and this Karna also along with the foremost warriors on our side too
@@ -867,16 +868,6 @@ And these sons of Dhritarashtra, all with the multitudes of princes of earth, Bh
 
 ॥11.26॥ एवं भगवत्स्वरूपस्थं जगद्दृष्ट्वा विज्ञाप्ययच्चान्यद्द्रष्टुमिच्छसि \[11।7\] इति भगवतोक्तं तदर्थं बाह्यस्थः स्वपरसैन्यस्वरूपज्ञानदर्शनेच्छया दृष्ट्वा विज्ञापयति -- अमी चेति पञ्चभिः। च पुनः। बाह्यस्थाः अमी परिदृश्यमानाः धृतराष्ट्रस्य पुत्रा आलोचनरहिताः सर्वे अवनिपालसङ्घैः जयद्रथादिसमूहैः सह; भीष्मो योद्धा च; द्रोणः शास्त्रविशारदः; सूतपुत्रः कर्णः अस्मदीयैरपि योधमुख्यैः घृष्टद्युम्नादिभिः सह।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/26_amI_cha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.26॥ यच्चान्यद्द्रष्टुमिच्छसीत्यनेनास्मिन्संग्रामे भाविजयपराजयादिकं च मम देहे पश्येति यद्भगवतोक्तं तदिदानीं पश्यन्नाह **-- अमी चेति पञ्चभिः।** अमी धृतराष्ट्रस्य पुत्रा दुर्योधनादयः सर्वे अवनिपालानां जयद्रथादीनां राज्ञां सहैव तव वक्त्राणि विशन्तीत्युत्तरेणान्वयः। तथा भीष्मश्च द्रोणश्चासौ सूतपुत्रः कर्णश्च। न केवलं त एव विशन्ति अपितु प्रतियोद्वारो येऽस्मदीया योधमुख्याः शिखण्डिधृष्टद्युम्नादयः तैः सह।
-
 </details>
 
 </div>
@@ -1016,7 +1007,7 @@ The sons of Dhṛitarâshtra, and with them The multitude of all these kings of 
 
 <details><summary>चिन्मयानन्दः</summary>
 
-॥11.26॥ च्ड्ढड्ढ क्दृथ्र्थ्र्ड्ढदद्यठ्ठद्धन्र् द्वदड्डड्ढद्ध 11.27
+[[२७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

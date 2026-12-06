@@ -34,98 +34,7 @@ title = "02 श्री भगवानुवाच"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-॥2.2॥
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-॥2.2॥ अथ शोकापनोदन-विषयो द्वितीयो ऽध्याय आरभ्यते।  
-सञ्जय-वाक्याविच्छेदे ऽपि "**सञ्जय उवाच**" इति निर्देशो  
-ऽध्यायान्तरारम्भ-रूपतया ऽन्योक्ति-शङ्का-परिहाराय।  
-"**तं तथा**" इत्यादि श्लोक-त्रयं व्याख्याति -- **एवम्** इति।
-</details>
-</details>
-
-सञ्जय उवाच --  
-श्रीभगवान् उवाच --  
-एवम् उपविष्टे पार्थे
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-Sanjaya said - Lord said When Arjuna thus sat,
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-"**विषीदन्तम्**" इत्य् अन्तस्य पूर्वाध्यायोक्तानुवादत्वं सूचयितुम् **एवम् उपविष्टे पार्थे** इत्य् उक्तम्।  
-"**तथा**" इति अस्थान इत्य् अर्थः।  
-**कृपा** च आन्तरो विषादः, ततः "**अश्रु-पूर्णाकुलेक्षणं**" बाह्य-शोकेनाप्य् आविष्टम् इत्य् अर्थः।  
-"**विषीदन्तं**" पूर्वाध्यायोक्त-रीत्या विषादं प्राप्योपविष्टम्।  
-**मधु-सूदन**-शब्देन शोक-मूल-रजस्-तमो-निबर्हणत्वं सूचितम्।
-</details>
-</details>
-
-कुतो ऽयम् अस्थाने समुत्थितः शोक इत्य् आक्षिप्य
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-the Lord, opposing his action, said: 'What is the reason for your misplaced grief;
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-**अस्थाने** इति **विषम**-शब्दोपचरितार्थः।  
-"**कश्मलम्**" इह मूर्च्छा-कल्पः शोकः --
-
-> शोक-संविग्न-मानसः (1।47)
-
-इति प्रकृतत्वात्।
-
-प्रख्यात-वंश-वीर्य-श्रुतादि-सूचकाः "**अर्जुन--पार्थ--परन्तपे**"ति शब्दाः  
-**कौन्तेय**त्वात् त्वयि आक्षेप-काकु-गर्भा इत्य् अभिप्रायेण **आक्षिप्य** इत्य् उक्तम्।  
-**कुतः**-शब्दश् च हेत्वाभासस्य हेतुतां प्रक्षिपन् धिक्कार-गर्भः।  
-परान् तापयतीति **परन्तपः**।
-</details>
-</details>
-
-तम् इमं विषमस्थं शोकम् अविद्वत्-सेवितं पर-लोक-विरोधिनम् अकीर्ति-करम् अति-क्षुद्रं हृदय-दौर्बल्य-कृतं परित्यज्य युद्धायोत्तिष्ठेति श्रीभगवान् उवाच।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-Arise for battle, abandoning this grief, which has arisen in a critical situation, which can come only in men of wrong understanding, which is an obstacle for reaching heaven, which does not confer fame on you, which is very mean, and which is caused by faint-heartedness.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-"**क्लैब्यम्**" इह कातर्यं, तद् **हृदय-दौर्बल्य**-शब्देन विवृतम्।  
-पूर्व-श्लोकस्थ-विशेषणानाम् अप्य् अत्र कातर्य-त्याज्यता-हेतुत्वाद्  
-अर्थतस् तान्य् अप्य् अत्र सङ्गमयति -- **तम् इमं विषमस्थम्** इत्यादिना।
-
-अतत्त्वेभ्य आराद् दूराद् याता बुद्धिर् येषां ते **आर्या** विद्वांसः,  
-तद्-अन्ये त्व् **अनार्याः**।
-
-"**अस्वर्ग्यम्**" इत्य् अत्राविशेषात् स्वर्ग-शब्दः पर-लोक-मात्रोपलक्षकः।  
-नञश् चात्र विरोधि-परतया स्वर्ग्य-शब्द-निर्दिष्ट-स्वर्ग-हेतु-विरोधित्वे  
-ऽर्थतस् तत्-फल-विरोधात् **पर-लोक-विरोधिनम्** इत्य् उक्तम्।
-
-**क्षुद्र**-शब्दस्यात्र सङ्कोचकाभावेनापेक्षिक-क्षुद्र-विषयत्वायोगात्,  
-महत्तरस्यार्जुनस्य तथा-विधावस्था-पर्यालोचनाच् च  
-काष्ठा-प्राप्तं क्षुद्रत्वं विवक्षितम् इति दर्शयितुम् **अति-क्षुद्रम्** इत्य् उक्तम्।
-
-कार्ये कारणोपचार इति वा  
-कारण-त्यागस्य कार्य-त्यागार्थतया पूर्वोत्तर-श्लोक-फलितार्थ-विवक्षया वा  
-**हृदय-दौर्बल्य-कृतम्** इत्य् उक्तम् -- अदृढ-हृदयत्व-कृतम् इत्य् अर्थः।
-
-"**परन्तप**" इत्य् अनेन ज्ञापितं प्राकरणिकम् अर्थम् अध्याहृत्योक्तं -- **युद्धायोत्तिष्ठेति**।
-</details>
-</details>
+[[१-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -145,11 +54,6 @@ Bhagavaan Sri-Krishna (Bhagavaan, shaadguNya pari-puurna – with all 6 Opulence
 
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.2॥ No such translation is available. Translation starts from 2.10
-</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -307,6 +211,13 @@ Whence in (this) perilous strait has come upon thee this weakness cherished by t
 
 तदेव वाक्यं दर्शयति - कुत इति द्वाभ्याम् । हेऽर्जुन ! इदं कश्मलं मोहकलुषं विषमे सङ्कटे त्वां कुतो हेतोः समुपस्थितम् ? अनार्यजुष्टमार्यैरसेवितम्, अस्वर्ग्यं स्वर्गस्यासाधनम्, अकीर्तिकरमयशस्करम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.2॥ तदेव वाक्यमाह। श्रीभगवानुवाच **कुत इति।** कुतो हेतोः त्वा इति त्वाम्। विषमे संकटे इदं कश्मलं समुपस्थितमयं मोहः प्राप्तः। यत आर्यैरसेवितम्। अस्वर्ग्यमधर्म्यमयशस्करं च।
+
+</details>
+
 </details>
 </details>
 
@@ -383,16 +294,6 @@ The blessed Lord said :—Whence has this infatuation thus inopportunely invaded
 
 ॥2.2॥ भगवद्वाक्यमेवाह कुतस्त्वोमिति। विषमे असमयेअयं युद्धोत्साहसमयः नतु दयायाः इत्यस्मिन्समये हे अर्जुन त्वामिदं कश्मलं कुतः समुपस्थितं अयं तव मोहः कुतः प्राप्तः। स्वेच्छाज्ञानादस्य कश्मलत्वमुक्त भगवता। कश्मलं विशिनष्टि विशेषणत्रयेण अनार्यजुष्टं न विद्यते आर्यत्वं येषु तैः सेवितम् अस्वर्ग्यं न विद्यते स्वर्गो यस्मात् तेन धर्मप्रतिपक्षतोक्ता। अकीर्त्तिकरं कीर्तिनाशकं तेन क्षात्त्रधर्मनाशकत्वेन कुलधर्मप्रतिपक्षकत्वमुक्तम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/02_shrI_bhagavAnuvAc.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.2॥ तदेव वाक्यमाह। श्रीभगवानुवाच **कुत इति।** कुतो हेतोः त्वा इति त्वाम्। विषमे संकटे इदं कश्मलं समुपस्थितमयं मोहः प्राप्तः। यत आर्यैरसेवितम्। अस्वर्ग्यमधर्म्यमयशस्करं च।  
-
 </details>
 
 </div>
@@ -518,7 +419,7 @@ _धर्मस्य विजयोऽस्तु  ;  अधर्मस्�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.2 कुतः whence; त्वा upon thee; कश्मलम् dejection; इदम् this; विषमे in perilous strait; समुपस्थितम् comes; अनार्यजुष्टम् unworthy (unaryanlike); अस्वर्ग्यम् heavenexcluding; अकीर्तिकरम् disgraceful; अर्जुन O Arjuna.No commentary.
+2.2 कुतः whence; त्वा upon thee; कश्मलम् dejection; इदम् this; विषमे in perilous strait; समुपस्थितम् comes; अनार्यजुष्टम् unworthy (unaryanlike); अस्वर्ग्यम् heavenexcluding; अकीर्तिकरम् disgraceful; अर्जुन O Arjuna.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -566,7 +467,7 @@ Whence hath this dejection befallen thee in this perilous strait, ignoble, heave
 
 **कुतः** whence; **त्वा**thee; **कश्मलम्** dejection; **इदं** this; **विषमे** in difficulty; **समुपस्थितम्**happened; **अनार्यजुष्टम् = अना-**
 
-**र्यैः जुष्टम्** by non-Âryans, rejoiced in ( practised ); **अस्वर्ग्यम्** unheavenly (not leading to Svarga); **अकीर्तिकरम्** un-famemaking **अर्जुन** O Arjuna.
+**र्यैः जुष्टम्** by non-Âryans, rejoiced in ( practised ); **अस्वर्ग्यम्** unheavenly (not leading to Svarga); **अकीर्तिकरम्** un-famemaking **अर्जुन** O Arjuna.
 </details>
 </details>
 

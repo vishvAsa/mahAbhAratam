@@ -430,6 +430,12 @@ Gates to darkness: leading to hell (naraka) which is full of pain and delusion. 
 
 (अवः) कामक्रोधलोभत्यागस्य फलमाह- एतैरिति । हे कौन्तेय, एतैः कामक्रोधलोभैस्त्रिभिः त्रिसंख्याकैस्तमोद्वारैः तमसो नरकस्थ दुःखमोहात्मकस्य द्वारैः प्रवेशमार्गैः, विमुक्तः परित्यक्तो नरः पुरुषः, आत्मनः स्वस्य श्रेयः कल्याणसाधनम् ईश्वराराधनादिकम्, आचरति करोति प्रतिबन्धकनिवृत्तेरित्याशयः । ततः श्रेयःसाधनानुष्ठानात् परां गतिं मोक्षाख्याम् (अपि) याति प्राप्नोति किमु वक्तव्यम् लौकिकं सुखं यातीति । भाष्ये मोक्षम् अपीति पाठाद् अपिना लौकिकसुखप्राप्तेः समुच्चय इत्यानन्दगिरिः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.22॥ त्यागे च विशिष्टफलमाह **-- एतैरिति।** तमसो नरकस्य द्वारभूतैरेतैस्त्रिभिः कामादिभिर्विमुक्तो नरः आत्मनः श्रेयःसाधनं तपोयोगादि कर्माचरति ततश्च मोक्षं प्राप्नोति।
+
+</details>
 </details>
 
 </div>
@@ -437,11 +443,6 @@ Gates to darkness: leading to hell (naraka) which is full of pain and delusion. 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.22॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Getting away from these three gates to hell, O Kaunteya, the man works for his own welfare; thence he reaches the highest goal.
@@ -521,16 +522,6 @@ A. In mentioning another accessory step towards the highest good Sri Krishna dec
 
 ॥16.22॥ तत्सङ्गत्यागेन तत्ति्रतयरहितः स्यादित्याह -- एतैरिति। कौन्तेय सत्सङ्गगुणसम्पन्न तत्तत्सङ्गत्यागे एतैस्त्रिभिस्तमोद्वारैर्विमुक्तो नरः आत्मनः श्रेयो भजनादिकमाचरति; ततस्तेन परां गतिं याति प्राप्नोति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/22_etairvimuktaH_kau.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.22॥ त्यागे च विशिष्टफलमाह **-- एतैरिति।** तमसो नरकस्य द्वारभूतैरेतैस्त्रिभिः कामादिभिर्विमुक्तो नरः आत्मनः श्रेयःसाधनं तपोयोगादि कर्माचरति ततश्च मोक्षं प्राप्नोति।
-
 </details>
 
 </div>
@@ -624,7 +615,7 @@ A man liberated from these three gates of darkness, O son of Kunti, accomplishet
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-A man liberated from these three gates of darkness, O son of Kuntî, accomplisheth his own welfare and thus reacheth the highest goal.(22)
+A man liberated from these three gates of darkness, O son of Kuntî, accomplisheth his own welfare and thus reacheth the highest goal.(22)
 
 **एतैः** by these, **विमुक्तः** liberated; **कौंतेय** 0 Kaunteya; **तमोद्वारैः**=**तमसः** **द्वारैः** of darkness; by gates: **त्रिभिः** (by) three; **नरः** the man; **आचरति** acts; **आत्मनः** own; **श्रेयः** bliss; **ततः** thence;**याति** goes **परां** highest; **गतिम्** path.
 </details>

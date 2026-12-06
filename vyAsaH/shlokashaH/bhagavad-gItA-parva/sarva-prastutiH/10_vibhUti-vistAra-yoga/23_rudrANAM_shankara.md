@@ -270,12 +270,6 @@ is taken to mean mountains which shine with high peaks. And among them Meru is s
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
-
-॥10.23॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति। ध्यानान्तरमुदाहरति -- **वेदानाम् इति।**
-
-</details>
-
 <details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
 पदिऩोरु रुत्तिरर्गळुळ् नाऩ् सङ्गरऩाग इरुक्किऱेऩ्। यक्षर्गळ् राक्षसर्गळुळ् तऩेस्वरऩागिय कुबेरऩाग इरुक्किऱेऩ्। ऎट्टु वसुक्कळिल् अक्ऩियाग इरुक्किऱेऩ्। मलैगळुक्कुळ् (सिगरम् उडैयवैगळुळ्) मेरुमलैयाग इरुक्किऱेऩ्।
@@ -299,13 +293,6 @@ Vasunam, among the eight Vasus; I am pavakah, Fire; and sikharinam, among the pe
 <details><summary>हरिकृष्णदासः</summary>
 
 आठ वसुओंमें मैं पावक -- अग्नि हूँ। शिखरवालोंमें ( पर्वतोंमें ) मैं सुमेरु पर्वत हूँ।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-संघाते  
-जीवाधिष्ठिते यावत्-पञ्चत्वं सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
 
 </details>
 
@@ -392,6 +379,12 @@ The Rudras are eleven in number, and the Vasus eight. The Lord of wealth: Kubera
 
 रुद्राणामिति । रुद्राणामेकादशानां शङ्करश्चास्मि । वित्तेश्रो वैश्रवणः । वसूनां मध्ये पावकोऽस्मि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.23॥**रुद्राणामिति।** यक्षरक्षसामिति। राक्षसानामपि क्रूरत्वादिसाम्याद्यक्षैः सहैकीकृत्य निर्देशः। तेषां मध्ये वित्तेशः कुबेरोऽस्मि। पावकोऽग्निः। शिखरिणां शिखरवतामुच्छ्रितानां मध्ये मेरुः।
+
+</details>
 </details>
 
 </div>
@@ -399,11 +392,6 @@ The Rudras are eleven in number, and the Vasus eight. The Lord of wealth: Kubera
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.23॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas and Rakshasas; and of the Vasus I am Pâvaka; of mountains, Meru am I;
@@ -433,6 +421,11 @@ And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas 
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 [[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -470,16 +463,6 @@ And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas 
 
 ॥10.23॥ रुद्राणां तामसानामेकादशानां च मध्ये शङ्करः सुखकरः सर्वेषां भक्तिज्ञानोपदेशकोऽस्मि। यक्षरक्षसां वित्तेशः कुबेरोऽस्मि। वसूनां मध्ये मुख्यतया द्रोणोऽस्मि। अतएवद्रोणो वसूनां प्रवरः इति श्रीभागवते \[10।8।48\] उक्तम्। च पुनः पावकः अग्निरस्मि। शिखरिणां शिखरवतामुच्चानां मध्ये मेरुरहमस्मि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/23_rudrANAM_shankara.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.23॥**रुद्राणामिति।** यक्षरक्षसामिति। राक्षसानामपि क्रूरत्वादिसाम्याद्यक्षैः सहैकीकृत्य निर्देशः। तेषां मध्ये वित्तेशः कुबेरोऽस्मि। पावकोऽग्निः। शिखरिणां शिखरवतामुच्छ्रितानां मध्ये मेरुः।
-
 </details>
 
 </div>

@@ -525,6 +525,12 @@ Scriptural ordinance: the command of the Veda in the form of injunctions and pro
 
 अन्यथा दोषमाह । य इति । यः असुरभावमापन्नः शास्त्रविधिं शास्त्रस्य विधिः शास्त्रविधिः तं शास्त्रविधिं शास्त्रेण कर्त्तव्यतया उपदिष्टं श्रेयोऽनुष्ठानं उत्सृज्य त्यक्त्वा कामकारतः यथेच्छं वर्त्तते वर्त्तनं करोति सः असुरभावसंपन्नः सिद्धिं कामादित्रयनिरसकद्वारहेतुभूतां चित्तशुद्धिं न आप्नोति न प्राप्नोति । चेत्यपरं सुखं चित्तशुद्ध्यभावेन ऐहिकं निरीहजन्यं अनुकूलसंवेदनीयं आनंदवृत्तिविशेषं सुखं न प्राप्नोति । तथा परां आमुष्मिकीं गतिं गम्यत इति गतिः तां गतिं फलं न प्राप्नोति तत्साधनोपायमपि न प्राप्नोति । तत्र कुतस्तत्प्राप्तिरित्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.23॥ कामादित्यागश्च स्वधर्माचरणं विना न भवतीत्याह **-- य इति।** शास्त्रविधिं वेदविहितं धर्ममुत्सृज्य यः कामकारतो यथेच्छं वर्तते स सिद्धिं तत्त्वज्ञानं न प्राप्नोति। नच सुखमुपशमं नच परां गतिं मुक्तिं प्राप्नोति।
+
+</details>
 </details>
 
 </div>
@@ -532,11 +538,6 @@ Scriptural ordinance: the command of the Veda in the form of injunctions and pro
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/23_yaH_shAstravidhim.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.23॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who violating the rule of Sastra proceeds as he chooses,—he attains no Siddhi; neither happiness nor the highest goal.
@@ -577,7 +578,7 @@ V. Siddhi: the means by which the end is accomplished, knowledge, &c., Happiness
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.23 See Coment under 16.24
+[[२४-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -595,16 +596,6 @@ V. Siddhi: the means by which the end is accomplished, knowledge, &c., Happiness
 
 ॥16.23॥ किञ्च -- असुराश्च अशास्त्रविहिताः असत्कर्मणि निरता अतो यश्चैतत्सङ्गत्यागी न किन्तु तद्भक्तोऽशास्त्रं कर्म करोति न स मुक्तिं प्राप्नोतीत्याह -- यः शास्त्रेति। आसुरसङ्गात्तु यः शास्त्रविधिमुत्सृज्य अवगणय्य कामकारतः स्वेच्छातः अशास्त्रेषु वर्तते; स न सिद्धिं स्वमनोभिलाषं; न सुखं मनोनिर्वृतिं; न परां गतिं मोक्षं प्राप्नोतीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/23_yaH_shAstravidhim.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.23॥ कामादित्यागश्च स्वधर्माचरणं विना न भवतीत्याह **-- य इति।** शास्त्रविधिं वेदविहितं धर्ममुत्सृज्य यः कामकारतो यथेच्छं वर्तते स सिद्धिं तत्त्वज्ञानं न प्राप्नोति। नच सुखमुपशमं नच परां गतिं मुक्तिं प्राप्नोति।
-
 </details>
 
 </div>
@@ -706,7 +697,7 @@ He who, having cast aside the ordinances of the Scriptures, followeth the prompt
 
 He who having cast aside the ordinances of the Scriptures, followeth the promptings of desire, attaineth not to perfection, nor happiness, nor the highest goal.(23)
 
-**यः** who; **शास्त्रविधिं = शास्त्राणाम् विधिं** of the Shâstras, the rule; **उत्सृज्य** having cast away; **वर्तते** goes: **कामकारतः** from the impulsion of desire; **न** not; **सः** he; **सिद्धिम्** perfection; **आप्नोति** obtains; **न** not **सुखं** pleasure; **न** not; **परां** highest; **गतिम्** path.
+**यः** who; **शास्त्रविधिं = शास्त्राणाम् विधिं** of the Shâstras, the rule; **उत्सृज्य** having cast away; **वर्तते** goes: **कामकारतः** from the impulsion of desire; **न** not; **सः** he; **सिद्धिम्** perfection; **आप्नोति** obtains; **न** not **सुखं** pleasure; **न** not; **परां** highest; **गतिम्** path.
 </details>
 </details>
 

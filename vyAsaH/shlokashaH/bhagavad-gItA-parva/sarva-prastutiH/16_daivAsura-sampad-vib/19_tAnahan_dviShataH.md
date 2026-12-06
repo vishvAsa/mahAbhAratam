@@ -476,6 +476,12 @@ These: the enemies of the right path and haters of the righteous. Worst: because
 
 तानिति । आसुरीषु सिंहव्याघ्रवराहादिषु ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.19॥ तेषां कदाचिदप्यासुरस्वभावप्रच्युतिर्न भवतीत्याह **-- तानिति द्वाभ्याम्।** तानहं मां द्विषतः क्रूरान्संसारेषु जन्ममृत्युमार्गेषु; तत्रापि आसुरीष्वेवातिक्रूरासु व्याघ्रादियोनिषु अजस्रमनवरतं क्षिपामि। तेषां पापकर्मणां तादृशं फलं ददामीत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -483,11 +489,6 @@ These: the enemies of the right path and haters of the righteous. Worst: because
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/19_tAnahan_dviShataH.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.19॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Haters of cruel purpose, the worst of human beings, the evil-natured,—I always cast them into Samsāras (cycles of birth and death) and only into Asura wombs.
@@ -523,7 +524,7 @@ V. As stated in verse 16 they fall not only into hell, but they go to the hell o
 
 <details><summary>शङ्करनारायणः</summary>
 
-16.19 See Coment under 16.20
+[[२०-तमस्य व्याख्या दृश्या।]]
 </details>
 </details>
 
@@ -541,16 +542,6 @@ V. As stated in verse 16 they fall not only into hell, but they go to the hell o
 
 ॥16.19॥ सर्वफलदाता च स्वयमेव; अतः स्वभक्तद्वेषिणां फलं न प्रयच्छामीत्याह -- तानहमिति। अहं तान् द्विषतः क्रूरान् कठिनान् नराधमान् तामसान् संसारेषु अहम्ममाप्तरूपेषु जन्ममरणादिरूपेषु वा; तेष्वप्यासुरीष्वेव मत्प्रतिपक्षरूपासु योनिषु अजस्रं निरन्तरं क्षिपामि पातयामीत्यर्थः। क्षिपामीत्युक्त्या क्रोधः सूचितः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/19_tAnahan_dviShataH.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.19॥ तेषां कदाचिदप्यासुरस्वभावप्रच्युतिर्न भवतीत्याह **-- तानिति द्वाभ्याम्।** तानहं मां द्विषतः क्रूरान्संसारेषु जन्ममृत्युमार्गेषु; तत्रापि आसुरीष्वेवातिक्रूरासु व्याघ्रादियोनिषु अजस्रमनवरतं क्षिपामि। तेषां पापकर्मणां तादृशं फलं ददामीत्यर्थः।
-
 </details>
 
 </div>

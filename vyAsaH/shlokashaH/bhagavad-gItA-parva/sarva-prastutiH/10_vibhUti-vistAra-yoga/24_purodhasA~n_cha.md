@@ -341,6 +341,12 @@ Brihaspati is the chief of priests, because he is the household priest of Indra.
 
 अस्मि।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.24॥**पुरोधसामिति।** पुरोधसां मध्ये देवपुरोहितत्वान्मुख्यं बृहस्पतिं मां विद्धि। सेनानीनां सेनापतीनां मध्ये देवसेनापतिः स्कन्दोऽहमस्मि। सरसां स्थिरजलाशयानां मध्ये समुद्रोऽस्मि।
+
+</details>
 </details>
 
 </div>
@@ -348,11 +354,6 @@ Brihaspati is the chief of priests, because he is the household priest of Indra.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.24॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 O Partha, know Me to be Brihaspati the foremost of Purohitás (priests); of generals I am Skanda; of reservoirs of water I am the Ocean;
@@ -384,6 +385,11 @@ O Partha, know Me to be Brihaspati the foremost of Purohitás (priests); of gene
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम् ।  
@@ -412,16 +418,6 @@ O Partha, know Me to be Brihaspati the foremost of Purohitás (priests); of gene
 
 ॥10.24॥ हे पार्थ पुरोधसां च मध्ये मुख्यं बृहस्पतिं मां विद्धि। पार्थेति सम्बोधनेन पृथासम्बन्धेन त्वयि कृपां करोमि। तथा निन्दिते पौरोहित्येऽपि देवक्रियया तस्मिन् बुद्ध्यादिशक्तिरूपेण तिष्ठामि; तेन मत्स्वरूपं विद्धीति व्यञ्जितम्। सेनानीनां सेनामध्ये देवसेनापतित्वात् स्कन्दोऽस्मि। सरसां रसयुतानां स्थिरजलानां मध्ये सागरः समुद्रोऽस्मि; रत्नाकर इत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/24_purodhasA~n_cha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.24॥**पुरोधसामिति।** पुरोधसां मध्ये देवपुरोहितत्वान्मुख्यं बृहस्पतिं मां विद्धि। सेनानीनां सेनापतीनां मध्ये देवसेनापतिः स्कन्दोऽहमस्मि। सरसां स्थिरजलाशयानां मध्ये समुद्रोऽस्मि।
-
 </details>
 
 </div>

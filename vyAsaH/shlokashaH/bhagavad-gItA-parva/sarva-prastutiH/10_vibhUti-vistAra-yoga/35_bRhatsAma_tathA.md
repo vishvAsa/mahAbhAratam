@@ -437,6 +437,12 @@ Of Sâmans also I am the Brihat-Sâman, of metres Gâyatrî am I, of months I am
 
 बृहत्सामेति । किंच साम्नां सप्तसंख्याकानां ‘त्वामिंद्र हवामहे’ इत्यस्यां ऋचि यद्गीयमानं बृहत् श्रेष्ठं साम तत् अहं अस्मि । छंदसां मध्ये छंदोविशिष्टानां मंत्राणां मध्ये गायत्री चतुर्विंशत्यक्षरात्मकः द्विजत्वप्रतिपादको मंत्रः अहं अस्मि । तथा मासानां मध्ये चैत्रादिफाल्गुनांतानां द्वादश मासानां मध्ये मार्गशीर्षः मासः अहं अस्मि । ऋतूनां मध्ये हेमंतादिशरदंतानां मध्ये कुसुमाकरः कुसुमानां पुष्पाणां आकरो यस्मिन् सः कुसुमाकरः वसंतः अहं अस्मि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.35॥**बृहत्सामेति।**त्वामिद्धि हवामहे इत्यस्यामृचि गीयमानं बृहत्साम तेन चेन्द्रः सर्वेश्वरत्वेन स्तूयत इति श्रैष्ठ्यं दर्शितम्। छन्दोविशिष्टानां मन्त्राणां मध्ये गायत्र्यहम्; द्विजत्वापादकत्वेन सोमाहरणेन च श्रेष्ठत्वात्। कुसुमाकरो वसन्तः।
+
+</details>
 </details>
 
 </div>
@@ -444,11 +450,6 @@ Of Sâmans also I am the Brihat-Sâman, of metres Gâyatrî am I, of months I am
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.35॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Of the Sama hymns also, Brihat saman; Gayatri, of metres am I; of months I am Margasirsha; of seasons, that of flowers (Kusumakara);
@@ -482,6 +483,11 @@ V. Kusumakara: is Vasanta or spring (35.)
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 बृहत्साम तथा साम्नां गायत्री च्छन्दसामहम् ।  
@@ -503,16 +509,6 @@ V. Kusumakara: is Vasanta or spring (35.)
 
 ॥10.35॥ साम्नां सामऋचां मध्ये बृहत्साम मद्विभूतिरित्यर्थः। छन्दसां मध्ये गायत्री मद्विभूतिः। मासानां मध्ये मार्गशीर्षोऽहम्। ऋतूनां मध्ये कुसुमाकरो वसन्तोऽस्मि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/35_bRhatsAma_tathA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.35॥**बृहत्सामेति।**त्वामिद्धि हवामहे इत्यस्यामृचि गीयमानं बृहत्साम तेन चेन्द्रः सर्वेश्वरत्वेन स्तूयत इति श्रैष्ठ्यं दर्शितम्। छन्दोविशिष्टानां मन्त्राणां मध्ये गायत्र्यहम्; द्विजत्वापादकत्वेन सोमाहरणेन च श्रेष्ठत्वात्। कुसुमाकरो वसन्तः।
-
 </details>
 
 </div>

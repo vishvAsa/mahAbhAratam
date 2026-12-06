@@ -36,191 +36,7 @@ title = "14 सन्तुष्टः सततम्"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-॥12.14॥ **अद्वेष्टा सर्व-भूतानां** विद्विषताम् अपकुर्वताम् अपि सर्वेषां भूतानाम् अद्वेष्टा,  
-मद्-अपराधानुगुणम् ईश्वर-प्रेरितान्य् एतानि भूतानि द्विषन्त्य् अपकुर्वन्ति चेत्य् अनुसन्दधानः;  
-तेषु द्विषत्स्व् अपकुर्वत्सु च सर्व-भूतेषु मैत्रीं मतिं कुर्वन् **मैत्रः;**
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-In these and succeeding verses the Lord mentions the nature of the Karma Yogi who adores Him through his works. In other words the Bhakti element in Karma Yoga is emphasised. He never hates any being even though they hate him and do him wrong. For he thinks that the Lord impels these beings to hate him and do him wrong for atoning for his transgressions. He is 'friendly', evincing a friendly disposition towards all beings whether they hate him or do him wrong.
-</details>
-</details>
-
-तेष्व् एव दुःखितेषु करुणां कुर्वन् **करुणः;**
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-He is 'compassionate', evincing compassion towards their sufferings.
-</details>
-</details>
-
-**निर्ममः** -- देहेन्द्रियेषु तत्-सम्बन्धिषु च निर्ममः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-He is free from the 'feeling of mine,' i.e., he is not possessive with regard to his body, senses and all things associated with them.
-</details>
-</details>
-
-**निरहङ्कारः** -- देहात्माभिमान-रहितः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-He is free from the feeling of 'I', i.e., is free from the delusion that his body is the self.
-</details>
-</details>
-
-तत एव **सम-दुःख-सुखः** सुख-दुःखागमयोः साङ्कल्पिकयोर् हर्षोद्वेग-रहितः;  
-**क्षमी** स्पर्श-प्रभवयोर् अवर्जनीययोर् अपि तयोर् विकार-रहितः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-Therefore, 'pain and pleasure are the same to him,' i.e., he is free from distress and delight resulting from pain and pleasure arising from his deeds. He is 'enduring', unaffected even by those two (i.e., pleasure and pain) due to the inevitable contact of sense-objects.
-</details>
-</details>
-
-**सन्तुष्टः** यदृच्छोपनतेन येन केनापि देह-धारण-द्रव्येण सन्तुष्टः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-He is 'content', namely, satisfied with whatever chance may bring him for the sustenance of his body.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-॥12.14॥ स एव सन्तोषो ऽत्राप्यादरार्थं सङ्ग्रहेणोक्त इत्य् अभिप्रायेणाह -- **यदृच्छोपनतेन येन केनापी**ति।  
-अन्यत्रापि ह्य् उच्यते --  
-
-> येन केनचिद् आच्छन्नो येन केनचिद् आशितः।  
-> यत्र क्वचन-शायी स्यात् तं देवा ब्राह्मणं विदुः \[म.भा.12।245।12\]
-
-इति।  
-
-शास्त्रीयेष्व् अयत्नोपनतेषु प्रभूताल्प-सरस-विरसादि-वैषम्यं नानुसन्धेयम् इति भावः।  
-यथोक्तम् अजगरेण --  
-
-> न सन्निपतितं धर्म्यम् उपभोगं यदृच्छया।  
-> प्रत्याचक्षे न चाप्य् एनम् अनुरुन्धे सु-दुर्लभम् \[ \]
-
-इति।
-</details>
-</details>
-
-**सततं** योगी सततं प्रकृति-वियुक्तात्मानुसन्धान-परः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-He 'ever meditates,' i.e., is constantly intent on contemplating on the self as separate from the body.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-**सततम्** इति योग-कालोपकारक-वासना-स्थैर्यार्थम्।  
-योग-शब्दश् चात्र योग-दर्शनानुग्राहक-प्राचीनानुसन्धान-परः;  
-साक्षाद्-योगस्य सर्वदा कर्तुम् अशक्यत्वाद्  
-इत्य् अभिप्रायेणाह -- **सततं प्रकृति-वियुक्ते**ति।
-</details>
-</details>
-
-**यतात्मा** नियमित-मनो-वृत्तिः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-He is 'self-restrained', namely, he controls the activities of his mind.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-सततम् आत्म-चिन्तनवद् अनात्म-चिन्तन-निवृत्तिर् अपि योगान्तरङ्गम्  
-इति **यतात्म**-शब्देनोच्यत इत्याह -- **नियमित-मनो-वृत्तिर्** इति।
-</details>
-</details>
-
-**दृढ-निश्चयः** -- अध्यात्म-शास्त्रोदितेष्व् अर्थेषु दृढ-निश्चयः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-He is of 'firm conviction' regarding the meanings taught in the science of the self.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-अन्येषां यत्र सन्देह-प्रसङ्गः, तत्र ह्य् अस्य निश्चयो वाच्यः;  
-स चात्रानुष्ठानोपकारक एव ग्राह्यः।  
-तद् आह -- **अध्यात्म-शास्त्रे**ति।
-</details>
-</details>
-
-**मय्यर्पित-मनो-बुद्धिः** भगवान् वासुदेव एवानभिसंहित-फलेनानुष्ठितेन कर्मणाराध्यते,  
-आराधितश् च ममात्मापरोक्ष्यं साधयिष्यतीति मय्यर्पित-मनो-बुद्धिः;
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicated to Me in the form 'Bhagavan Vasudeva alone is propitiated by disinterested activities, and when duly propitiated, He wil bring about for me the direct vision of the self.'
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-**मयि** इत्य् अनेन --  
-
-> अहं हि सर्व-यज्ञानां भोक्ता च प्रभुरेव च \[9।24\]
-
-इत्य् उक्तम् आराध्यत्वं फल-प्रदत्वं चात्र कर्म-योग-निष्ठस्य मनो-बुद्ध्य्-अर्पणार्थम्।  
-अपेक्षितम् अभिसंहितम् इत्य् अभिप्रायेणाह -- **भगवान्** इति।  
-
-भगवच्-छब्देन सकल-फल-प्रदत्त्वौपयिकोभय-लिङ्गत्वोक्तिः।  
-वासुदेव-शब्देन सर्व-कर्माराध्यत्वौपयिक-सर्व-देवतान्तर्यामित्वोक्तिः।  
-वक्तृ-रूप-विवक्षा वा।  
-
-आराध्यत्वेन चिन्तनम् अत्र मनसो ऽर्पणम्।  
-फल-प्रदत्वाध्यवसायो बुद्ध्य्-अर्पणम्।  
-यद् वा द्वयोर् अपि चिन्ताध्यवसायौ भाव्यौ।  
-मनसाध्यवसायो वा मनो-बुद्धिः।
-</details>
-</details>
-
-एवम्भूतो **मद्-भक्तः** एवम्भूतेन कर्म-योगेन मां भजमानो **यः स मे प्रियः।**
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear to Me.
-</details>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-उद्देश्यांशं निष्कर्षति -- **य एवम्भूतो मद्-भक्त** इति।  
-अशक्तस्य शक्य-निष्ठा-प्रतिपादन-प्रकरणत्वात् साक्षाद्-भक्ति-योग-निष्ठाद् व्यवच्छिन्दन्  
-श्लोक-द्वयस्य पिण्डितार्थम् आह -- **एवम्भूतेन कर्म-योगेने**ति।  
-
-उद्देश्य-विशेषणेष्व् अपि तात्पर्यं मीमांसकैर् एवाङ्गीकृतम्;  
-यत्र विशेषण-प्रयोगस्य गत्य्-अन्तरं नोपलब्धम् इति भावः।  
-
-**प्रियः** प्रीति-विषयः;  
-"प्रीतो ऽहं, तद्-अभिलषितं ददामि" इति भावः।
-</details>
-</details>
+[[१३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -530,6 +346,12 @@ It was hinted in the Seventh Chapter, 'For I am very much dear to the man of Kno
 
 संतुष्ट इति । किंच पुनः कथंभूतः । सततं लाभे च अलाभे संतुष्टः प्रसन्नचित्तः न तु जायापुत्रादिभिः । अत एव योगी योगो तत्त्वंपदलक्ष्यैक्यलक्षणो योगः यस्यास्तीति योगी । तत्र हेतुः । यतात्मा यतः आत्मनिष्ठितः आत्मा अहंभावो येन सः यतात्मा । ननु-तमःस्वभावादेव पराङ्मुखत्वात् केनचिन्निमित्तेन पुनः आत्मनिष्ठंतः सन् प्रच्युतिः स्यादेव तत्राह । दृढव्रतः दृढं बद्धमूलनिश्चयं व्रतं यस्य सः मन्निश्चयनिश्चयः अत एव मयि परमानंदे अर्पितमनोबुद्धिः मनश्च बुद्धिश्च मनोबुद्धी अर्पिते समर्पिते मनोबुद्धी येन सः परमानंदलाभेन निवृत्ते मनोबुद्धी यस्य सः एतादृशः मद्भक्तः मे प्रियः अस्ति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥12.14॥ **संतुष्ट इति।** सततं लाभेऽलाभे च संतुष्टः प्रसन्नचित्तो योग्यप्रमत्तो यतात्मा संयतस्वभावः दृढो मद्विषयो निश्चयो यस्य मय्यर्पिते मनोबुद्धी येन एवंभूतो यो मद्भक्तः स मे प्रियः।
+
+</details>
 </details>
 
 </div>
@@ -537,11 +359,6 @@ It was hinted in the Seventh Chapter, 'For I am very much dear to the man of Kno
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/14_santuShTaH_satata.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.14॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 **गीताक्षरार्थस्तु–** सन्तुष्टः यदृच्छालब्धेन योगी ध्यानरूप-ज्ञानोपायवान् यतात्मा निगृहीतचित्तः दृढनिश्चयो ऽप्रामाण्यशङ्काकलङ्करहिततत्त्वनिश्चयवान् । अर्पितमनोबुद्धिः ‘बुध्यतेऽनया’ इति बुद्धिर्वाक् । मानसं वाक् च मय्येव अर्पिते यस्य स तथा । मनःशब्देन मननम््, बुद्धिशब्देन मनोवृत्तिविशेषो निदिध्यासनं गृह्यत इत्यपि आहुः । मद्भक्तश् च स मे प्रियः ॥ १४ ॥
@@ -615,44 +432,18 @@ It was hinted in the Seventh Chapter, 'For I am very much dear to the man of Kno
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/12_bhakti-yogaH/14_santuShTaH_satata.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥12.14॥ **संतुष्ट इति।** सततं लाभेऽलाभे च संतुष्टः प्रसन्नचित्तो योग्यप्रमत्तो यतात्मा संयतस्वभावः दृढो मद्विषयो निश्चयो यस्य मय्यर्पिते मनोबुद्धी येन एवंभूतो यो मद्भक्तः स मे प्रियः।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/12_bhakti-yogaH/14_santuShTaH_satata.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-एतादृश्याः शान्त्या भक्तः कीदृशो भवतीत्य् अपेक्षायां बहुविध-भक्तानां स्वभाव-भेदान् आह अद्वेष्टेत्य् अष्टभिः । अद्वेष्टा द्विषत्स्व् अपि द्वेषं न करोति प्रत्युत मित्रो मित्रतया वर्तते । करुण एषाम् असद्-गतिर् मा भवत्व् इति बुद्ध्या तेषु कृपालुः । ननु कीदृशेन विवेकेन द्विषत्स्व् अपि मैत्री-कारुण्ये स्याताम् । तत्र विवेकं विनैवेत्य् आह निर्ममो निरहङ्कार इति पुत्र-कलत्रादिषु ममत्वाभावाद् देहे चाहङ्काराभावात् तस्य मद्-भक्तस्य क्वापि द्वेष एव नैव फलति । कुतः पुनर् द्वेष-जनित-दुःख-शान्त्य्-अर्थं तेन विवेकः स्वीकर्तव्य इति भावः ।
-
-ननु तद् अप्य् अन्य-कृत-पादुक-मुष्टि-प्रहारादिभिर् देह-व्यथादीनं दुःखं किञ्चिद् भवत्य् एव ? तत्राह सम-दुःख-सुखम् । यद् उक्तं भगवता चन्द्रार्ध-शेखरेण -
-
-नारायण-पराः सर्वे न कुतश्चन बिभ्यति ।  
-स्वर्गापवर्ग-नरकेष्व् अपि तुल्यार्थ-दर्शिनः ॥ [भ्प् ६।१७।२८] इति ।
-
-सुख-दुःखयोः साम्यं सम-दर्शित्वम् । तच् च मम प्रारब्ध-फलम् इदम् अव्श्य-भोग्यम् इति भावना-मयम् । साम्ये ऽपि सहिष्णुवैव दुःखं सह्यत इत्य् आह क्षमी क्षमवान् । क्षम् सहने धातुः ।
-
-नन्व् एतादृशस्य भक्तस्य जीविका कथं सिध्येत् ? तत्राह सन्तुष्टः । यदृच्छोपस्थिते किञ्चिद् यत्नोपस्थिते वा भक्ष्य-वस्तुनि सन्तुष्टः ।
-
-ननु सम-दुःख-सुखम् इत्य् उक्तम् । तत् कथं स्वभक्षम् आलक्ष्य सन्तुष्ट इति तत्राह सततं योगी भक्ति-योग-युक्तो भक्ति-सिद्धार्थम् इति भावः । यद् उक्तम्-
-
-आहारार्थं यततैव युक्तं तत्-प्राण-धारणम् ।  
-तत्त्वं विमृश्यते तेन तद् विज्ञाय परं व्रजेत् ॥ इति ।
-
-किं च देइवाद् अप्राप्त-भैक्ष्यो ऽपि यतात्मा संयत-चित्तः क्षोभ-रहित इत्य् अर्थः । दैवाच् चित्त-क्षोभे सत्य् अपि तद्-उपशमार्थम् अष्टाङ्ग-योगाभ्यासादिकं नैव करोतीत्य् आह दृढ-निश्चयो ऽनन्य-भक्तिर् एव मे कर्तव्येति निश्चयस् तस्य न शिथिलीभवतीत्य् अर्थः । सर्वत्र हेतुः मय्य् अर्पित-मनो-बुद्धिर् मत्-स्मरण-मनन-परायण इत्य् अर्थः । ईदृशो भक्तस् तु मे प्रियो माम् अतिप्रीणयतीत्य् अर्थः ॥१३-१४॥
+[[१३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-एवम् एकान्ति-भक्तान् परिनिष्ठितादीन् अनेकान्ति-भक्तान् सनिष्ठांश् च तत्-तत्-साधन-भेदैर् उपवर्ण्य तेषां सर्वोपरञ्जकान् गुणान् विदधाति अद्वेष्टेति सप्तभिः । सर्व-भूतानाम् अद्वेष्टा द्वेषं कुर्वत्स्व् अपि तेषु मत्-प्रारभ्दानुगुण-परेश-प्रेरितान्य् अमूनि मह्यं द्विषन्तीति द्वेष-शून्यः । परेशाधिष्ठानान्य् अमूनीति तेषु मैत्रः स्निग्धः । केनचिन् निमित्तेन खिन्नेषु माभूद् एषां खेद इति करुणः । देहादिषु निर्ममः प्रकृतेर् अमी विकारा न ममेति तेषु ममता-शून्यः । निरहङ्कारस् तेष्व् आत्माभिमान-रहितः । सम-दुःख-सुखः सुखे सति हर्षेण दुःखे सति उद्वेगेन चाव्याकुलः । यतः क्षमी तत्-तत्-सहिष्णुः । सततं सन्तुष्टो लाभे ऽलाभे च प्रसन्न-चित्तः । यतो योगी गुरूपदिष्टोपाय-निष्ठः । यतात्मा विजितेन्द्रिय-वर्गः । दृढ-निश्चयो दृढः कुतर्कैर् अभिभवितुम् अशक्यतया स्थिरो निश्चयो हरेः किङ्करो ऽस्मीति अध्यवसायो यस्य सः । अतो मय्य् अर्पित-मनो-बुद्धिः । एवं-भूतो यो मद्-भक्तः स मे प्रियः प्रीति-कर्ता ॥१३-१४॥
+[[१३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>
@@ -737,7 +528,7 @@ Ever content, harmonious, with the self controlled, resolute, with mind and Reas
 <details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
 <details><summary>रामसुखदासः - अनुवादः</summary>
 
-॥12.14॥ सब प्राणियोंमें द्वेषभावसे रहित, सबका मित्र (प्रेमी) और दयालु, ममतारहित, अहंकाररहित, सुखदुःखकी प्राप्तिमें सम, क्षमाशील, निरन्तर सन्तुष्ट,योगी, शरीरको वशमें किये हुए, दृढ़ निश्चयवाला, मेरेमें अर्पित मन-बुद्धिवाला जो मेरा भक्त है, वह मेरेको प्रिय है।
+[[१३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामसुखदासः - टीका</summary>

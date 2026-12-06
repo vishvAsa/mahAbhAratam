@@ -514,6 +514,12 @@ Even if thou doest mere actions for My sake without practising yoga, thou shalt 
 च मदर्थत्वेन अनुसंधानं उक्तम् । इह तु सर्वकर्मावसाने कृष्णार्पणबुद्ध्या फलत्यागः इति विवेकः ।  
 एवंभूतस्य भक्तस्य क्षिप्रमेव परमेश्वरप्रसादहेतून् धर्मान् आह । अद्वेष्टा इति अष्टभिः । यः एतादृशः मद्भक्तः मम भक्तः मद्भक्तः सर्वभावेन भजन् सन् भजतीति भजन् वर्त्तते सः भक्तः मे मम परमात्मनः प्रियः प्रियत्वेन प्रसिद्धः । अस्ति इति शेषः । सः ममात्मा एवेत्यर्थः । इति द्वितीयेनान्वयः । कथंभूतः यः । सर्वभूतानां सर्वाणि च तानि भूतानि च सर्वभूतानि तेषां अद्वेष्टा द्वेष्टीति द्वेष्टा न द्वेष्टा अद्वेष्टा । पुनः कथंभूतः । सर्वभूतानां मैत्रः उत्तमेषु द्वेषशून्यः समेषु मित्रतया वर्तत
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥12.10॥ यदि पुनर्नैवं तत्राह **-- अभ्यास इति।** अभ्यासेऽति यद्यशक्तोऽसि तर्हि मत्प्रीत्यार्थानि यानि कर्माण्येकादश्युपवासव्रतचर्यानामसंकीर्तनादीनि तदनुष्ठानमेव परमं यस्य तादृशो भव। एवंभूतानि कर्माण्यपि मदर्थं कुर्वन्मोक्षं प्राप्स्यसि।
+
+</details>
 </details>
 
 </div>
@@ -521,11 +527,6 @@ Even if thou doest mere actions for My sake without practising yoga, thou shalt 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/10_abhyAse-pyasamart.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.10॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 If thou art not able constantly to practise even, be it thy chief thing (aim) to do duties towards Me; even (by doing duties for My sake) thou shalt obtain the reward (lit. what is sought after).
@@ -591,16 +592,6 @@ If thou art not able constantly to practise even, be it thy chief thing (aim) to
 
 एवं **मदर्थं** मत्-प्रीत्यर्थं; न तु फल-कामनया **कर्माण्य् अपि** कुर्वन् **सिद्धिम्** अभ्यास-सिद्धिं प्राप्स्यसि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/12_bhakti-yogaH/10_abhyAse-pyasamart.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥12.10॥ यदि पुनर्नैवं तत्राह **-- अभ्यास इति।** अभ्यासेऽति यद्यशक्तोऽसि तर्हि मत्प्रीत्यार्थानि यानि कर्माण्येकादश्युपवासव्रतचर्यानामसंकीर्तनादीनि तदनुष्ठानमेव परमं यस्य तादृशो भव। एवंभूतानि कर्माण्यपि मदर्थं कुर्वन्मोक्षं प्राप्स्यसि।
-
 </details>
 
 </div>

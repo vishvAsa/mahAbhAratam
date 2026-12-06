@@ -525,6 +525,12 @@ The three sorts of action should be performed; for, they cause purity in the wis
 
 यज्ञाति । यज्ञदानतपःकर्म न त्याज्यं, सत्त्वशुद्धयर्थमीश्वराराधनार्थं च कार्यं मेव तत् । यज्ञो दानं तपश्चैव पावनानि उपात्तदुरितक्षयार्थानि मनीषिणां ज्ञानिनाम् । यस्मान्नित्यां यज्ञदानतपांसि उपात्तदुरितक्षयार्थं तस्मात्कार्याण्येवेत्यभिप्रायः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.5॥ प्रथमं तावन्निश्चयमाह **-- यज्ञदानेति द्वाभ्याम्।** मनीषिणां विवेकिनां पावनानि चित्तशुद्धिकराणि।
+
+</details>
 </details>
 
 </div>
@@ -532,11 +538,6 @@ The three sorts of action should be performed; for, they cause purity in the wis
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/05_yajnadAnatapaHkar.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.5॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sacrifice, charitable gift, austerity and (other duties) are not to be omitted, but ought to be practised indeed; for, sacrifice, charitable gifts and austerity are purifying duties for the wise.
@@ -601,6 +602,11 @@ A. Now it has been said that sacrifice, &c., should not be omitted, but this see
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[११-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -617,16 +623,6 @@ A. Now it has been said that sacrifice, &c., should not be omitted, but this see
 
 ॥18.5॥ त्रिविधत्वं पश्चाद्वक्ष्यति \[18।79\] पूर्वं निश्चयमाह -- यज्ञदानेति द्वयेन। यज्ञादिकं कर्म न त्याज्यं यतः कार्यमवश्यं कर्त्तव्यं तत् प्रत्यवायपरिहारार्थम्। यज्ञो यजनं; दानं तपश्च मनीषिणां ज्ञानिनां तत्स्वरूपविदुषां स्वरूपज्ञाने कृतान्येतानि पावनान्येव चित्तशोधकानि; अत एतत् त्रितयात्मकं कर्म कार्यम्। एवकारेण नान्यफलाभिलाषया कर्त्तव्यानीति व्यञ्जितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/05_yajnadAnatapaHkar.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.5॥ प्रथमं तावन्निश्चयमाह **-- यज्ञदानेति द्वाभ्याम्।** मनीषिणां विवेकिनां पावनानि चित्तशुद्धिकराणि।
-
 </details>
 
 </div>

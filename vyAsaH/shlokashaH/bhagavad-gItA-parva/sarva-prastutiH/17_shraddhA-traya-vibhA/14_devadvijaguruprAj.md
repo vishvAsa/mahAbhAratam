@@ -480,6 +480,12 @@ The bodily austerity : that which is accomplished by the body, i. e., in which t
 
 इदानीं त्रिविधं तपः कायिकादि दर्शयितुमाह — देवेति । देवाश्च द्विजाश्च गुरवश्च प्राज्ञाश्च देवद्विजगुरुप्राज्ञाः— देवा अग्न्यादयः, प्राज्ञास्तत्त्वविदः— तेषां पूजनम् । शौचं मृज्जलादिसाध्यम् । आर्जवमवक्रचित्तता । ब्रह्मचर्यं स्त्रीभोगवर्जितत्वम् । अहिंसाऽपीडनं प्राणिनां शरीरसाध्यं तपो विधीयते ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.14॥ तपसः सात्त्विकादिभेदं दर्शयितुं प्रथमं तावच्छरीरादिभेदेन तस्य त्रैविध्यमाह **-- देवद्विजेति त्रिभिः।** प्राज्ञा गुरुव्यतिरिक्ता अन्येऽपि तत्त्वविदः। देवब्राह्मणादिपूजनं शौचादिकं शारीरं शरीरनिवर्त्यं तप उच्यते।
+
+</details>
 </details>
 
 </div>
@@ -487,11 +493,6 @@ The bodily austerity : that which is accomplished by the body, i. e., in which t
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/14_devadvijaguruprAj.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.14॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The worship of Devas (the deities), Brahmanas, preceptors, and men of wisdom, purity, uprightness, Brahmacharya (celibacy) and harmlessness, constitute the Tapas relating to the body.
@@ -522,6 +523,11 @@ The worship of Devas (the deities), Brahmanas, preceptors, and men of wisdom, pu
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[१६-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -542,28 +548,18 @@ The worship of Devas (the deities), Brahmanas, preceptors, and men of wisdom, pu
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/14_devadvijaguruprAj.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.14॥ तपसः सात्त्विकादिभेदं दर्शयितुं प्रथमं तावच्छरीरादिभेदेन तस्य त्रैविध्यमाह **-- देवद्विजेति त्रिभिः।** प्राज्ञा गुरुव्यतिरिक्ता अन्येऽपि तत्त्वविदः। देवब्राह्मणादिपूजनं शौचादिकं शारीरं शरीरनिवर्त्यं तप उच्यते।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/17_shraddhA-traya-vibhA/14_devadvijaguruprAj.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-तपसस् त्रैविध्यं वदन प्रथमं सात्त्विकस्य तपसस् त्रैविध्यम् आह देवेत्य् आदि त्रिभिः ॥१४॥
+[[१३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-क्रम-प्राप्तस्य तपसः सात्त्विकादि-भेदं वक्तुं तस्यादौ शारीरादि-भावेन त्रैविध्यम् आह देवेति त्रिभिः । देवा वसु-रुद्रादयो द्विजा ब्राह्मण-श्रेष्ठा गुरवो मातृ-पितृ-देशिकाः प्राज्ञा विदित-वेद-वेदाङ्गाः परे ऽत्र तेषां पूजनम् । शौचं द्विविधम् उक्तम् । आर्जवं विहित-निषिद्धयोर् ऐक्य-रूप्येण प्रवृत्ति-निवृत्तत्वम् । ब्रह्मचर्यं विहित-मैथुनं च । एतच् छारीरं शरीर-निर्वर्त्यं तपः ॥१४॥
+[[१३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>

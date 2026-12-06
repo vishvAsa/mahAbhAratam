@@ -893,6 +893,12 @@ Stale: Half-cooked. 'Yâtayâma' (lit. cooked three hours ago) meaning 'powerles
 
 इदानीं तामसाहारान् दर्शयति । हे पार्थ ! यत् अन्नं यातयामं मंदपक्वं यद्वा यातः अतिक्रांतः यामः प्रहरः यस्य तत् यातयामं शैत्यावस्थां आपन्नं अस्ति । चेत्यपरं यत् अन्नं गतरसं गतः रसो यस्य तत् गतरसं शैत्यावस्थां आपन्नस्य स्वादुरसाभावात् गतसारं ओदनव्यंजनादि अस्ति । किंच यत् अन्नं पूति गंधयुक्तं सूपादि अस्ति । किंच यत् अन्नं पर्युषितं दिनांतरपक्वं अस्ति । किंच यत् अन्नं उच्छिष्टं बालकादिभुक्तावशिष्टं यद्वा दंतैः अत्रखंडितावशिष्टं अस्ति । किंच यत् अन्नं अमेध्यं भक्षणायोग्यं पलांडुलशुनादि अस्ति एवंभूतं भोजनं तामसप्रियं तामसस्य तमोगुणयुक्तस्य प्रियं इष्टं तामसप्रियम् । भवति इति शेषः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.10॥ तथा **-- यातयाममिति।** यातो यामः प्रहरो यस्य पक्वस्योदनादेस्तद्यातयामम्; शैत्यावस्थां प्राप्तमित्यर्थः। गतरसं निष्पीडितसारम्; पूति दुर्गन्धं; पर्युषितं दिनान्तरपक्वम्; उच्छिष्टमन्यभुक्तावशिष्टम्; अमेध्यमभक्ष्यं कलञ्जादि; एवंभूतं भोजनं भोज्यं तामसस्य प्रियम्।
+
+</details>
 </details>
 
 </div>
@@ -900,11 +906,6 @@ Stale: Half-cooked. 'Yâtayâma' (lit. cooked three hours ago) meaning 'powerles
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/10_yAtayAma~N_gatara.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.10॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The favourite food of Tâmasa people is what has been left to remain over a Yâma or has lost its previous flavour, what is stinking, or what was cooked days before, the leavings and what is unclean.
@@ -984,16 +985,6 @@ A. Next comes the distinction based on the Yagnas or sacrifices performed by the
 
 ॥17.10॥ अथ तामसमाह -- यातयाममिति। यातो व्यतीतो यामः प्रहरो यस्य तादृशं पक्वान्नकृषिरादिकं; शैत्यादिना भक्षणायोग्यमित्यर्थः। गतरसं शुष्कं; पूति दुर्गन्धं; पर्युपितं व्यतीतरात्रम्; उच्छिष्टं अन्यभुक्तावशिष्टम्; अमेध्यं कलिङ्गमूलकबिम्बादिकम्। एतादृशं भोजनं तामसानां प्रियम्। एतस्य फलकीर्तनं स्वरूपत एव दुष्टत्वात्। एवंभोजनप्रियो तामसो ज्ञेय इत्यर्थः। निर्गुणाहारकैर्मदुच्छिष्टभोक्तृभिः पूर्वोक्तत्रिविधमभोजनं तद्भोजिनश्च त्याज्या इत्यर्थश्चैतन्निरूपणेन ज्ञापितः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/10_yAtayAma~N_gatara.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.10॥ तथा **-- यातयाममिति।** यातो यामः प्रहरो यस्य पक्वस्योदनादेस्तद्यातयामम्; शैत्यावस्थां प्राप्तमित्यर्थः। गतरसं निष्पीडितसारम्; पूति दुर्गन्धं; पर्युषितं दिनान्तरपक्वम्; उच्छिष्टमन्यभुक्तावशिष्टम्; अमेध्यमभक्ष्यं कलञ्जादि; एवंभूतं भोजनं भोज्यं तामसस्य प्रियम्।
-
 </details>
 
 </div>

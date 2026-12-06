@@ -252,6 +252,12 @@ Through the grace of Vyâsa: by obtaining from him the divya-chakshus or divine 
 
 व्यासेनेति । व्यासो भगवान् कृष्णद्वैपायनः । परं प्रकृष्टं, परमात्मविषयत्वात् । योगं सम्यग्ज्ञानम् । योगेश्वराद्योगा योगिनस्तेषामीश्वरात् । साक्षात्प्रत्यक्षं कथयतः । स्वयं स्वमुखेन ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.75॥ आत्मनस्तच्छ्रवणे संभावनामाह **-- व्यासप्रसादादिति।** भगवता व्यासेन दिव्यं चक्षुःश्रोत्रादि मह्यं दत्तम्; अतो व्यासस्य प्रसादादेतदहं श्रुतवानस्मि। किं तदित्यपेक्षायामाह परं योगम्। परत्वमाविष्करोति। योगेश्वराच्छ्रीकृष्णात्स्वयमेव साक्षात्कथयतः श्रुतवानिति।
+
+</details>
 </details>
 
 </div>
@@ -259,11 +265,6 @@ Through the grace of Vyâsa: by obtaining from him the divya-chakshus or divine 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/75_vyAsaprasAdAchChr.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.75॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Through the grace of Vyasa I have heard this supreme secret, this Yoga, directly from Krishna, the Master of Yogas, Himself explaining it.
@@ -298,6 +299,11 @@ A. Sanjaya describes the effect which that hearing produced on him.
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[७८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -314,16 +320,6 @@ A. Sanjaya describes the effect which that hearing produced on him.
 
 ॥18.75॥ ननु द्वेषभावसम्बन्धे सति कथं श्रुतं इत्यत आह -- व्यासप्रसादादिति। व्यासस्य भगवज्ज्ञानावतारस्य प्रसादात् चक्षुश्श्रोत्रादिकं व्यासेनालौकिकं दिव्यं दत्तं; तेन श्रुतवानस्मि। किं तदिति श्रुतं इत्यत आह। एतत् परिदृश्यमानं गुह्यं गोप्यं परं सर्वोत्कृष्टं योगं योगेश्वरात् कृष्णात् साक्षात् स्वयं कथयतःश्रुतवानस्मि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/75_vyAsaprasAdAchChr.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.75॥ आत्मनस्तच्छ्रवणे संभावनामाह **-- व्यासप्रसादादिति।** भगवता व्यासेन दिव्यं चक्षुःश्रोत्रादि मह्यं दत्तम्; अतो व्यासस्य प्रसादादेतदहं श्रुतवानस्मि। किं तदित्यपेक्षायामाह परं योगम्। परत्वमाविष्करोति। योगेश्वराच्छ्रीकृष्णात्स्वयमेव साक्षात्कथयतः श्रुतवानिति।
-
 </details>
 
 </div>
@@ -423,9 +419,9 @@ By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Kṛiṣhṇa Himself speaking before mine eyes.(75)
+By the favour of Vyâsa I listened to this secret and supreme yoga from the Lord of Yoga, Kṛiṣhṇa Himself speaking before mine eyes.(75)
 
-**व्यासप्रसादात् = व्यासस्य प्रसादात्** of Vyâsa, from the favour; **श्रुतवान्** heard; **एतत्** this; **गुह्यं** secret; **अहं** I; **परे** highest: **योगे** yoga ; **योगेश्वरात् = योगस्य ईश्वरात्** of yoga, from the Lord; **कृष्णात्** from Kṛiṣhṇa ; **साक्षात्** directly; **कथयतः** (from) the declaring; **स्वयम्** Himself.
+**व्यासप्रसादात् = व्यासस्य प्रसादात्** of Vyâsa, from the favour; **श्रुतवान्** heard; **एतत्** this; **गुह्यं** secret; **अहं** I; **परे** highest: **योगे** yoga ; **योगेश्वरात् = योगस्य ईश्वरात्** of yoga, from the Lord; **कृष्णात्** from Kṛiṣhṇa ; **साक्षात्** directly; **कथयतः** (from) the declaring; **स्वयम्** Himself.
 </details>
 </details>
 

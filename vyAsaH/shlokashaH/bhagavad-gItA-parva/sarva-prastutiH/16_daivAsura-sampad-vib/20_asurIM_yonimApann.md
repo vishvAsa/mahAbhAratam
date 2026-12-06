@@ -482,6 +482,12 @@ These deluded creatures are born, birth after birth, only in Tâmasic wombs and 
 
 आसुरीमिति । आपन्नाः प्राप्ताः । मां सर्वज्ञमीश्वरम् । अधमां निकृष्टां, नरकमित्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥16.20॥ किंच **-- आसुरीमिति।** ते च मामप्राप्यैवेत्येवकारेण मत्प्राप्तिशङ्का कुतस्तेषां। मत्प्राप्त्युपायं सन्मार्गमप्यप्राप्य ततोऽप्यधमां गतिं कृमिकीटादियोनिं यान्तीत्युक्तम्। शेषं स्पष्टम्।
+
+</details>
 </details>
 
 </div>
@@ -489,11 +495,6 @@ These deluded creatures are born, birth after birth, only in Tâmasic wombs and 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥16.20॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Having fallen into the Asura wombs and been deluded in every life, never attaining to Me, O Kunti's son, they go to the lowest depths.
@@ -554,16 +555,6 @@ A. Of the many aforesaid obstacles to Moksha there are three chief ones to be ab
 
 ॥16.20॥ तद्योनिप्राप्तानां फलमाह -- आसुरीमिति। जन्मनि जन्मनि -- तथात्वज्ञापनाय वीप्सा -- हे कौन्तेय आसुरीं योनिं मद्धर्माचरणप्रतिकूलां योनिं प्राप्य मत्प्राप्तिसाधनाभावात् मामप्राप्यैव ततो जन्मसमाप्तौ अधमां गतिमन्धन्तमःप्रवेशरूपां यान्ति; प्राप्नुवन्तीत्यर्थः। एवकारेणाऽवतारदशायां सर्वदर्शनयोग्यायामपि स्वरूपाज्ञानान्मद्दर्शनमप्राप्य गच्छन्तीति ज्ञापितम्। कौन्तेयेति सम्बोधनाद्भक्त गृहजन्मप्राप्त्या स्वप्राप्तियोग्यत्वं ज्ञापितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/16_daivAsura-sampad-vib/20_asurIM_yonimApann.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥16.20॥ किंच **-- आसुरीमिति।** ते च मामप्राप्यैवेत्येवकारेण मत्प्राप्तिशङ्का कुतस्तेषां। मत्प्राप्त्युपायं सन्मार्गमप्यप्राप्य ततोऽप्यधमां गतिं कृमिकीटादियोनिं यान्तीत्युक्तम्। शेषं स्पष्टम्।
-
 </details>
 
 </div>

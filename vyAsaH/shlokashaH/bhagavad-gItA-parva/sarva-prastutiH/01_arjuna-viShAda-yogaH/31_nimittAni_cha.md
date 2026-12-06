@@ -28,9 +28,9 @@ title = "31 निमित्तानि च"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/31_nimittAni_cha.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -173,6 +173,13 @@ And, O Kesava, I see omens foreboding evil. Nor do I see any good from killing m
 
 च परं मे मनः कर्तव्यकर्तव्यबोधसाधनमन्तःकरणं भ्रमतीव भ्रमं गच्छति निर्धारणं कर्तुं न शक्नोति । च पुनरवस्थातुं स्थितिं कर्तुं न शक्नोमि । निमित्तानीति । हे केशव ! च पुनर्विपरीतानि अहितसूचकानि निमित्तानि शकुनानि पश्यामि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.31॥** किंच **न चेति।** स्वजनं आहवे युद्धे हत्वा श्रेयः फलं न पश्यामि।
+
+</details>
+
 </details>
 </details>
 
@@ -216,7 +223,7 @@ And, O Kesava, I see omens foreboding evil. Nor do I see any good from killing m
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.30 1.34 Na ca sreyah, etc., upto mahikrte. Those who are wrongly conceived as object of slaying, with the individualizing idea that 'these are my teachers etc.'8 would necessarily generate sin. Similarly, the act of slaying even of those deserving to be slain in the battle-if undertaken with the idea that 'This battle is to be fought for the apparent results like pleasures, happiness etc.'- then it generates sin necessarily. This idea lurks in the objection \[of Arjuna\]. That is why a reply is going to be given \[by Bhagavat\] as 'You must undertake actions simply as your own duty, and not with an individualizing idea'.
+[[३४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -235,17 +242,6 @@ And, O Kesava, I see omens foreboding evil. Nor do I see any good from killing m
 
 ॥1.31॥ तदेवाह न चेति। स्वजनमाहवे सङ्ग्रामे हत्वा अनु पश्चात् श्रेयो न पश्यामि। श्रेयो भगवत्कृपात्मिकां भक्तिमित्यर्थः। अत **एवं भगवतोक्तम्.** तस्मान्मद्भक्तियुक्तस्य योगिनो वै मदात्मनः। न **ज्ञानं.**  न च वैराग्यं प्रायः श्रेयो भवेदिह भाग.11।20।31 इति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/31_nimittAni_cha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.31॥** किंच **न चेति।** स्वजनं आहवे युद्धे हत्वा श्रेयः फलं न पश्यामि।  
-  
-
 </details>
 
 </div>

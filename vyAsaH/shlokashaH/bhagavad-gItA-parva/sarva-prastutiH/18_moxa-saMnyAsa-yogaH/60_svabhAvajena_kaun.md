@@ -249,6 +249,12 @@ For,
 
 स्वभावजेनेति । स्वभावजेन स्वभावसिद्धेन निबद्धो नियोगतो बद्धः सन् स्वेनाऽऽत्मीयेन कर्मणा क्रियया कर्तुं निर्वर्तयितुं नेच्छसि त्वं यत्स्वभावसिद्धं कर्म ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.60॥ किंच **-- स्वभावेति।** स्वभावः क्षत्रियत्वे हेतुः पूर्वकर्मसंस्कारस्तस्माज्जातेन स्वकीयेन कर्मणा शौर्यादिना पूर्वोक्तेन निबद्धो यन्त्रितस्त्वं मोहाद्यत्कर्म युद्धलक्षणं कर्तुं नेच्छसि; अवशोऽपि तत्कर्म करिष्यस्येव।
+
+</details>
 </details>
 
 </div>
@@ -256,11 +262,6 @@ For,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/60_svabhAvajena_kaun.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.60॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 O, Kaunteya, what thou, bound by thine own inborn Karma, dost not wish to do through delusion—that thou shalt do at least from control beyond thyself.
@@ -321,16 +322,6 @@ A. It is necessary to understand whether the Supreme Being is really directing o
 
 ॥18.60॥ किञ्च -- स्वभावजेनेति। हे कौन्तेय स्नेहपात्र स्वभावजेन मत्क्रीडोत्पन्नेन स्वेन क्षात्त्रकर्मणा शौर्यादिरूपेण निबद्धो यन्त्रितो यत् मोहात् युद्धं कर्तुं नेच्छसि; तत् अवशोऽपि करिष्यसि अतो मदाज्ञयैव कुर्वित्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/60_svabhAvajena_kaun.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.60॥ किंच **-- स्वभावेति।** स्वभावः क्षत्रियत्वे हेतुः पूर्वकर्मसंस्कारस्तस्माज्जातेन स्वकीयेन कर्मणा शौर्यादिना पूर्वोक्तेन निबद्धो यन्त्रितस्त्वं मोहाद्यत्कर्म युद्धलक्षणं कर्तुं नेच्छसि; अवशोऽपि तत्कर्म करिष्यस्येव।
-
 </details>
 
 </div>

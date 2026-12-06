@@ -549,6 +549,12 @@ Then,
 
 ब्रह्मभूतः कैः लक्षणैः ज्ञायते इत्यत आह । ब्रह्मभूत इति । हे कौंतेय ! ब्रह्मभूतः ब्रह्मरूपेण भूततः जातः ब्रह्मभूतः प्रसन्नात्मा सन् प्रसन्नः आनंदरूपः आत्मा स्वरूपं यस्य सः प्रसन्नात्मा प्रसन्नचित्तः न शोचति नष्टं प्रति न शोकं करोति स्वस्य सत्यत्वेन नाशाभावात् चेत्यपरं न कांक्षति किमपि नेच्छति। चित्स्वरूपेण सर्वत्र परिपूर्णत्वात्। कथंभूतो ब्रह्मभूतः। सर्वेषु समस्तेषु भूतेषु ब्रह्मादिस्थावरांतेषु समः समदृष्टिः कटककुंडलादिषु सुवर्णमिव सः ब्रह्मभूतः परां मद्भावलक्षणां मद्भक्ति मयि परमात्मनि भक्तिः भजनं मद्भक्तिः तां मद्भक्तिं लभते तादात्म्यं प्राप्नोति ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.54॥ ब्रह्माहमित्येवं नैश्चल्येनावस्थानस्य फलमाह **-- ब्रह्मभूत इति।** ब्रह्मभूतो ब्रह्मण्यवस्थितः प्रसन्नचित्तो नष्टं न शोचति। न चाप्राप्तं काङ्क्षति देहाद्यभिमानाभावात्। अतएव सर्वेष्वपि भूतेषु समः सन् रागद्वेषादिकृतविक्षेपाभावात्सर्वभूतेषु मद्भावनालक्षणां परां मद्भक्तिं लभते।
+
+</details>
 </details>
 
 </div>
@@ -556,11 +562,6 @@ Then,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/54_brahmabhUtaH_pras.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.54॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Having thus set the mind on Brahman (after reaching Apara Brahman) he comes to possess a serene mind; neither grieves nor desires; he is the same towards all beings and attains the highest devotion to Me.
@@ -628,6 +629,11 @@ V. Serenity of mind is the absence of inclination to go to the objects, and that
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -644,16 +650,6 @@ V. Serenity of mind is the absence of inclination to go to the objects, and that
 
 ॥18.54॥ ब्रह्मात्मावस्थितेः फलमाह -- ब्रह्मभूत इति। ब्रह्मात्मावस्थितः; प्रसन्नः आनन्दयुक्त आत्मा चेतो यस्य तादृशः सन्; नष्टपदार्थेषु भगवल्लीलाज्ञानेन न शोचति; प्राप्तव्यं तदिच्छां विना न काङ्क्षति। सर्वेषु भूतेषु कार्यात्मकस्वरूपज्ञानेन समः परां प्रेमलक्षणां मद्भक्तिं लभते।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/54_brahmabhUtaH_pras.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.54॥ ब्रह्माहमित्येवं नैश्चल्येनावस्थानस्य फलमाह **-- ब्रह्मभूत इति।** ब्रह्मभूतो ब्रह्मण्यवस्थितः प्रसन्नचित्तो नष्टं न शोचति। न चाप्राप्तं काङ्क्षति देहाद्यभिमानाभावात्। अतएव सर्वेष्वपि भूतेषु समः सन् रागद्वेषादिकृतविक्षेपाभावात्सर्वभूतेषु मद्भावनालक्षणां परां मद्भक्तिं लभते।
-
 </details>
 
 </div>

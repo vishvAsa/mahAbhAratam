@@ -31,7 +31,7 @@ title = "42 यामिमाम् पुष्पिताम्"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः</summary>
 
-अग्रिमे टीका दृश्या।
+[[४३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
@@ -108,11 +108,6 @@ title = "42 यामिमाम् पुष्पिताम्"
 एषां निन्दा किम्-अर्थम् इत्य् अत आह -- **अत** इति; व्यवसायात्मक-बुद्धि-विरोधाद् इत्य् अर्थः।  
 **मुमुक्षुणा न सङ्गः कर्तव्य** इति निस्-सङ्गेन काम्यानाम् अपि करणम् अनुमन्यते, स्वरूप-मात्रस्य मोक्ष-विरोधित्वाभावात्।  
 मोक्षेच्छा ऽस्ति चेद् बन्धकेच्छा न कार्येत्य् उक्तं भवति।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-2.42 - 2.44 The ignorant, whose knowledge is little, and who have as their sole aim the attainment of enjoyment and power, speak the flowery language i.e., having its flowers (show) only as fruits, which look apparently beautiful at first sight. They rejoice in the letter of the Vedas i.e., they are attached to heaven and such other results (promised in the Karma-kanda of the Vedas). They say that there is nothing else, owing to their intense attachment to these results. They say that there is no fruit superior to heaven etc. They are full of worldly desires and their minds are highly attached to secular desires. They hanker for heaven, i.e. think of the enjoyment of the felicities of heaven, after which one can again have rirth which offers again the opportunity to perform varied rites devoid of true knowledge and leads towards the attainment of enjoyments and power once again. With regard to those who cling to pleasure and power and whose understanding is contaminated by that flowery speech relating to pleasure and lordly powers, the aforesaid mental disposition characterised by resolution, will not arise in their Samadhi. Samadhi here means the mind. The knowledge of the self will not arise in such minds. In the minds of these persons, there cannot arise the mental disposition that looks on all Vedic rituals as means for liberation based on the determined conviction about the real form of the self. Hence, in an aspirant for liberation, there should be no attachment to rituals out of the conviction that they are meant for the acisition of objects of desire only. It may be estioned why the Vedas, which have more of love for Jivas than thousands of parents, and which are endeavouring to save the Jivas, should prescribe in this way rites whose fruits are infinitesimal and which produce only new births. It can also be asked if it is proper to abandon what is given in the Vedas. Sri Krsna replies to these estions.
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -801,6 +796,12 @@ They are unwise; they are wanting in discrimination. They are enamoured of the V
 एवर्वादिनः वदंति ते वादिनः वादशीलाः । कथंभूतां वाचम् । पुष्पितां पुष्पाणि संजातानि यस्यां सा पुष्पिता तां विषलतावत् आपातरमणीयाम् ।  
 हे अर्जुन ! त्रैगुण्यविषयाः त्रैगुण्याः सकामाः विषयाः येषां ते तथोक्ताः वेदाः विष - याणां कर्मफलसंबंधप्रतिपादकाः संति । त्वं तु निस्त्रैगुण्यः निष्कामः भव । तत्रोपायमाह तत्र निष्कामे उपायं अहं वदामि । निर्द्वंद्वः निर्गतानि द्वंद्वानि सुखदुःखशीतोष्णादीनि यस्य सः भव । किं च नित्यसत्त्वस्थः नित्यं च तत् सत्त्वं शुद्धसत्त्वं च नित्यसत्त्वं नित्यसत्त्वे तिष्ठतीति तथोक्तः । किं च निर्योगक्षेमः योगः अप्राप्तस्वीकारः च क्षेमं प्राप्तपालनं योगक्षेमौ निर्गतौ योगक्षेमौ यस्य सः तथोक्तः । किं च आत्मवान् आत्मा विद्यते यस्य सः आत्मवान् अप्रमत्तः भव ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.42॥ ननु कामिनोऽपिकष्टान्कामान्विहाय व्यवसायात्मिकामेव बुद्धिं किं न कुर्वन्ति तत्राह **यामिति।** पुष्पितां विषलतावदापातरमणीयां प्रकृष्टां परमार्थफलपरामेव वदन्ति वाचं स्वर्गादिफलश्रुतिं ये तेषां तया वाचापहृतचेतसां व्यवसायात्मिका बुद्धिर्न विधीयत इति तृतीयेनान्वयः। किमिति तथा वदन्ति। यतोऽविपश्चितो मूढाः। तत्र हेतुः। वेदे ये वादा अर्थवादाःअक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवतिअपाम सोमममृता अभूम इत्याद्यास्तेष्वेव रताः प्रीताः। अतएव अतः परमन्यदीश्वरतत्त्वं प्राप्यं नास्तीति वचनशीलाः।
+
+</details>
 </details>
 
 </div>
@@ -909,7 +910,12 @@ A. Having thus set forth the importance of the promised Yoga and having disposed
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-2.44 इत्यत्र दृश्यताम्।
+[[४४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[४४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -933,16 +939,6 @@ A. Having thus set forth the importance of the promised Yoga and having disposed
 
 ॥2.42॥ नन्वेवं फलोत्तमतां ज्ञात्वा सर्व एवमेव व्यवसायात्मिकां बुद्धिं कथं न कुर्वन्तीत्याशङ्क्याह यामिमामिति त्रयेण। ये इमां पुष्पितां यां वाचं फलादिरहितां कुत्सितपुष्पयुक्तलतावददूरदृष्टरम्यां प्रवदन्ति प्रकर्षेण फलरूपतया वन्दति तेषां व्यवसायात्मिका बुद्धिर्न विधीयते नोत्पद्यत इत्यर्थः। ननु तेऽपि शास्त्रोक्तज्ञानवन्तः कथं तथा वदन्ति इत्याकाङ्क्षायामाह अविपश्चित इति। मूर्खा अज्ञाना इत्यर्थः। तेषां मूढत्वं विशेषणैः प्रकटयति वेदवादरता इति वेदोक्तफलककर्मकरणमेवोचितं न तु निष्कामतया ते तथा अत एव नान्यदस्तीति वादिनः वेदोक्तव्यतिरिक्तं कर्मफलं नास्तीति वदनशीलाः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/42_yAmimAm_puShpitAm.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.42॥ ननु कामिनोऽपिकष्टान्कामान्विहाय व्यवसायात्मिकामेव बुद्धिं किं न कुर्वन्ति तत्राह **यामिति।** पुष्पितां विषलतावदापातरमणीयां प्रकृष्टां परमार्थफलपरामेव वदन्ति वाचं स्वर्गादिफलश्रुतिं ये तेषां तया वाचापहृतचेतसां व्यवसायात्मिका बुद्धिर्न विधीयत इति तृतीयेनान्वयः। किमिति तथा वदन्ति। यतोऽविपश्चितो मूढाः। तत्र हेतुः। वेदे ये वादा अर्थवादाःअक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवतिअपाम सोमममृता अभूम इत्याद्यास्तेष्वेव रताः प्रीताः। अतएव अतः परमन्यदीश्वरतत्त्वं प्राप्यं नास्तीति वचनशीलाः।  
-
 </details>
 
 </div>
@@ -1122,9 +1118,9 @@ Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas[^
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: “There is naught but this.” (42)
+Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: “There is naught but this.” (42)
 
-** याम्** which; **इमां** this; **पुष्पितां**Flowery;**वाचं** speech; **प्रवदंति**utter; **अविपश्चितः** the un-wise;**वेदवादरताः = वेदस्य वादे रताः** of the Veda, in the word, rejoicing; **पार्थ** Pârtha; **न** not; **अन्यत्** other; **अस्ति** is; **इति** thus ; **वादिनः** saying.
+** याम्** which; **इमां** this; **पुष्पितां**Flowery;**वाचं** speech; **प्रवदंति**utter; **अविपश्चितः** the un-wise;**वेदवादरताः = वेदस्य वादे रताः** of the Veda, in the word, rejoicing; **पार्थ** Pârtha; **न** not; **अन्यत्** other; **अस्ति** is; **इति** thus ; **वादिनः** saying.
 </details>
 </details>
 

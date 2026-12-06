@@ -572,6 +572,12 @@ These hosts of Suras: these warriors now fighting, all of them Devas,—the Vasu
 इति त्वदुत्पन्नाः त्वय्येव लीनाः बभूवुरित्यर्थः । केचित् स्वपरसैन्ये विद्यमानाः त्वत्तः भीताः स्वामिनं कथं योत्स्याम इति भयं प्राप्ताः संतः प्रांजलयः प्रकर्षेण अंजलयः करसं गथेर् पुटाः येषां ते प्रांजलयः त्वां गृणंति स्तुवंति। हे भगवन्! त्वयैव अवतारिताः वयं त्वत्समक्षाः तिष्ठाम नास्माकं अपराधः इति सविनयं वदंति । महर्षिसिद्धसंघाः महर्षयः भृग्वादयः च सिद्धाः कपिलादयः महर्षिसिद्धानां संघाः समुदायाः स्वस्ति कल्याणं अस्तु इति उक्त्वा इति उच्चार्य पुष्कलाभिः अप्रमेयार्थवतीभिः स्तुतिभिः स्तवनपरैः श्रुतिवाक्यैः त्वां विश्वरूपिणं स्तुवंति ।  
 अन्यदपि आश्चर्यं पश्यामीत्याह । रुद्रादित्या इति । एते सर्वे एव समस्ता एव विस्मिताः संतः विस्मयः संजातो येषां ते विस्मिताः त्वां विश्वरूपिणं वीक्षंते अवलोकयंति इति अन्वयः । मौनेनैव पश्यंतीत्यर्थः । एते के । रुद्रादित्याः रुद्राः एकादशरुद्राः च आदित्याः द्वादशादित्याः रुद्रादित्याः चेत्यपरं वसवः अष्टौ वसवः च ये प्रसिद्धाः साध्याः साध्यदेवाः च विश्वे विश्वेदेवाः च अश्विनौ अश्विनीकुमारौ चेत्यपरं मरुतः मरुद्गणाः च ऊष्मपाः ऊष्माणं उष्णान्नं पिबंति भक्षंति ते ऊष्मपाः पितरः यमादयः चेत्यपरं गंधर्वयक्षासुरसिद्धसंघाः गंधर्वाः चित्ररथादयः यक्षाः कुबेरादयः असुराः विरोचनादयः सिद्धाः उत्पत्तित एव ज्ञानसंपन्नाः गंधर्वयक्षा-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.21॥ किंच **-- अमी हीति।** अमी सुरसङ्घा भीताः सन्तः त्वां विशन्ति शरणं प्रविशन्ति। तेषां मध्ये केचिदतिभीताः दूरत एव स्थित्वा कृतसंपुटकरयुगुलाः सन्तो गृणन्ति जयजय रक्षरक्षेति प्रार्थयन्ते। स्पष्टमन्यत्।
+
+</details>
 </details>
 
 </div>
@@ -579,11 +585,6 @@ These hosts of Suras: these warriors now fighting, all of them Devas,—the Vasu
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/21_amI_hi.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.21॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 These throngs of gods indeed enter Thee; some afraid with joined hands praise Thee; crying 'all hail' the multitudes of Maharshis and Siddhas sing Thee (fullest) praises pregnant (with) Thy excellent qualities.
@@ -642,16 +643,6 @@ V. These throngs of gods: these are muktas; these can freely enter into the Lord
 
 ॥11.21॥ किञ्चअमी हीति। अमी सुरसङ्घाः देवसमूहाः त्वां त्वत्समीपे विशन्ति शरणमागच्छन्तीत्यर्थः। हीति युक्तमेव पुरुषोत्तमशरणागमनं देवानाम्। केचित् इतरे असुरा इत्यर्थः; भीताः सन्तः प्राञ्जलयो बद्धाञ्जलिपुटाः गृणन्ति; रक्षेति वदन्तीत्यर्थः। महर्षिसिद्धसङ्घाः महर्षीणां सिद्धानां च समूहाःस्वस्ति अस्माकमस्तु इत्युक्त्वा पुष्कलाभिः पूर्णाभिः स्तुतिभिस्त्वां स्तुवन्ति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/21_amI_hi.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.21॥ किंच **-- अमी हीति।** अमी सुरसङ्घा भीताः सन्तः त्वां विशन्ति शरणं प्रविशन्ति। तेषां मध्ये केचिदतिभीताः दूरत एव स्थित्वा कृतसंपुटकरयुगुलाः सन्तो गृणन्ति जयजय रक्षरक्षेति प्रार्थयन्ते। स्पष्टमन्यत्।
-
 </details>
 
 </div>

@@ -36,9 +36,9 @@ title = "32 न काङ्क्षे"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/32_na_kAnxe.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -186,6 +186,13 @@ I desire not victory, O Krishṇa, nor kingdom, nor pleasures. Of what avail is 
 
 च पुनः हे कृष्ण ! अहं विजयं विशिष्टं जयं सङ्ग्रामोत्कर्षं न काङ्क्षे न प्रार्थये । च पुना राज्यमाधिपत्यं सुखानि च विषयजन्यान्यप्रमोदान्न प्रार्थये । हे गोविन्द ! नोऽस्माकं राज्येन किम् ? भोगैर्विषयसुखैः किम् ? जीवितेनापि किम् ? । गोभिः श्रुतिभिर्वेदान्तवाक्यैर्विद्यते परमार्थरूपेण लभ्यत इति गोविन्दः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.32॥** विजयादिकं फलं किं न पश्यसीति चेत्तत्राह **न काङ्क्ष इति।** एतदेव प्रपञ्चयति **किं न इति** सार्धाभ्याम्। यदर्थमस्माकं राज्यादिकमपेक्षितं त एते प्राणधनानि त्यक्त्वा त्यागमङ्गीकृत्य युद्धार्थमवस्थिताः। अतः किमस्माकं राज्यादिभिः कृत्यमित्यर्थः।
+
+</details>
+
 </details>
 </details>
 
@@ -214,7 +221,7 @@ I desire not victory, O Krishṇa, nor kingdom, nor pleasures. Of what avail is 
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.30 1.34 Na ca sreyah, etc., upto mahikrte. Those who are wrongly conceived as object of slaying, with the individualizing idea that 'these are my teachers etc.'8 would necessarily generate sin. Similarly, the act of slaying even of those deserving to be slain in the battle-if undertaken with the idea that 'This battle is to be fought for the apparent results like pleasures, happiness etc.'- then it generates sin necessarily. This idea lurks in the objection \[of Arjuna\]. That is why a reply is going to be given \[by Bhagavat\] as 'You must undertake actions simply as your own duty, and not with an individualizing idea'.
+[[३४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -233,17 +240,6 @@ I desire not victory, O Krishṇa, nor kingdom, nor pleasures. Of what avail is 
 
 ॥1.32॥ तद्विनाऽहं विजयं राज्यं च न काङ्क्षे तज्जनितानि सुखान्यपि। चकारेण भक्तावपि सुखानि न काङ्क्षे यतो भगवत्तोषहेतुस्ताप एवेति भावः। पुनर्विस्तरेण तदाकाङ्क्षित्वाभावः प्रपञ्चयति किं नो राज्येनेति। नः राज्येन किं भोगैर्वा किं जीवितेन वा किं हे गोविन्द त्वां विना एतैर्न किञ्चित्प्रयोजनमस्माकमिति भावः। गोविन्देति सम्बोधनेन यथा व्रजवासिनां त्वमिन्द्रो भूत्वा सुखभोगं कारितवान् तथैव भक्तानामुचितमिति भावो ज्ञाप्यते।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/32_na_kAnxe.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.32॥** विजयादिकं फलं किं न पश्यसीति चेत्तत्राह **न काङ्क्ष इति।** एतदेव प्रपञ्चयति **किं न इति** सार्धाभ्याम्। यदर्थमस्माकं राज्यादिकमपेक्षितं त एते प्राणधनानि त्यक्त्वा त्यागमङ्गीकृत्य युद्धार्थमवस्थिताः। अतः किमस्माकं राज्यादिभिः कृत्यमित्यर्थः।  
-  
-
 </details>
 
 </div>
@@ -356,7 +352,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.32 न not; काङ्क्षे (I) desire; विजयम् victory; कृष्ण O Krishna; न not; च and; राज्यम् kingdom; सुखानि pleasures; च and; किम् what; नः to us; राज्येन by kindom; गोविन्द O Govinda; किम् what; भोगैः by pleasures; जीवितेन life; वा or.No Commentary.
+1.32 न not; काङ्क्षे (I) desire; विजयम् victory; कृष्ण O Krishna; न not; च and; राज्यम् kingdom; सुखानि pleasures; च and; किम् what; नः to us; राज्येन by kindom; गोविन्द O Govinda; किम् what; भोगैः by pleasures; जीवितेन life; वा or.
 </details>
 
 <details><summary>Telang</summary>

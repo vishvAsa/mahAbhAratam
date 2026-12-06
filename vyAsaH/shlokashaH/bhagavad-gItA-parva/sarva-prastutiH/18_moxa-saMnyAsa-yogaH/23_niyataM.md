@@ -443,6 +443,12 @@ Ordained: Obligatory (nitya). It is not an action done by one impelled by love o
 सात्त्विकं उच्यते कथ्यते । कथंभूतं कर्म । नियतं नित्यत्वेन युक्तम् । पुनः कथंभूतम् । संगरहितं संगेन कर्तृत्वाभिनिवेशनेन रहितं शून्यं संगरहितम् । पुनः कथंभूतम् । अरागद्वेषतः रागः पुत्रादिप्रीत्यनुबंधः च द्वेषः परकर्मोत्कर्षासहनं रागद्वेषौ रागद्वेषौ न भवतः तौ अरागद्वेषौ अरागद्वेषाभ्यां इति अरागद्वेषतः रागद्वेषशून्येन कृतम् ।  
 तामसं कर्म आह । अनुबंधमिति । पुरुषेण इति शेषः । यत् प्रसिद्धं कर्म मोहात् केवलं अविवेकेन आरभ्यते क्रियते किं कृत्वा अनुबंधं अनु अनुलक्ष्येण बद्ध्यत इति अनुबंधः तं अनुबंधं पश्चाद्भाविशुभाशुभं चेत्यपरं क्षयं शरीरवित्तव्ययं चेत्यपरं हिंसां परपीडां चेत्यपरं पौरुषं स्वसामर्थ्यं अनवेक्ष्य नावलोक्य तत् कर्म तामसं तमसः तमोगुणस्य इदं तामसं उदाहृतं कथितम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.23॥ इदानीं त्रिविधं कर्माह **-- नियतमिति त्रिभिः।** नियतं नित्यतया विहितं; सङ्गरहितमभिनिवेशशून्यं; अरागद्वेषतः पुत्रादिप्रीत्या वा शत्रुद्वेषेण वा यत्कृतं न भवति फलं प्राप्तुमिच्छतीति फलप्रेप्सुस्तद्विलक्षणेन निष्कामेण कर्त्रा यत्कृतं कर्म,तत्सात्त्विकमुच्यते।
+
+</details>
 </details>
 
 </div>
@@ -450,11 +456,6 @@ Ordained: Obligatory (nitya). It is not an action done by one impelled by love o
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/23_niyataM.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.23॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The enjoined duty which is performed without attachment, without love or hatred, by one who does not desire to gain the fruit thereof, is called Satvika.
@@ -528,6 +529,11 @@ V. That duty is said to be enjoined which one according to Varna and Asrama has 
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -544,16 +550,6 @@ V. That duty is said to be enjoined which one according to Varna and Asrama has 
 
 ॥18.23॥ एवं ज्ञानस्वरूपमुक्त्वा त्रिविधकर्मरूपमाह -- नियतमिति। नियतं नित्यं; सङ्गरहितम् अज्ञानासक्तिरहितम्; अरागद्वेषतः कृतं संसारानुरागेण शत्रुमारणाद्यर्थं द्वेषेण रहितम्; अफलप्रेप्सुना फलानभिलाषेण भगवत्तोषहेतुत्वेन कृतं कर्म (यत्) तत् सात्त्विकमुच्यते।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/23_niyataM.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.23॥ इदानीं त्रिविधं कर्माह **-- नियतमिति त्रिभिः।** नियतं नित्यतया विहितं; सङ्गरहितमभिनिवेशशून्यं; अरागद्वेषतः पुत्रादिप्रीत्या वा शत्रुद्वेषेण वा यत्कृतं न भवति फलं प्राप्तुमिच्छतीति फलप्रेप्सुस्तद्विलक्षणेन निष्कामेण कर्त्रा यत्कृतं कर्म,तत्सात्त्विकमुच्यते।
-
 </details>
 
 </div>

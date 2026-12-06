@@ -395,6 +395,12 @@ The characteristic marks of predominant Rajas are these:
 
 सर्वद्वारेषु सर्वेन्द्रियेषु । प्रकाशो ज्ञानं प्रकाशशब्दवाच्यम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥14.11॥ इदानीं सत्त्वादीनां वृद्धानां लिङ्गान्याह त्रिभिः **-- सर्वद्वारेष्विति**। अस्मिन्नात्मनो भोगायतने देहे सर्वेष्वपि द्वारेषु श्रोत्रादिषु यदा शब्दादिज्ञानात्मकः प्रकाश उपजायते उत्पद्यते तदा अनेन प्रकाशलिङ्गेन सत्त्वं विवृद्धं विद्याज्जानीयत्। उतशब्दात्सुखादिलिङ्गेनापि जानीयादित्युक्तम्।
+
+</details>
 </details>
 
 </div>
@@ -402,11 +408,6 @@ The characteristic marks of predominant Rajas are these:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/11_sarvadvAreShu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.11॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 When in this body there arises light in all the gates,—the light of knowledge, too,—then he should know that Satva has greatly increased.
@@ -445,6 +446,11 @@ V. Knowledge : of sound, &c. By the particle too, happiness, &c., are implied. (
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१३-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ एषां गुणानां विवृद्धत्वव्यञ्जनानि लिङ्गान्याह -
@@ -468,16 +474,6 @@ V. Knowledge : of sound, &c. By the particle too, happiness, &c., are implied. (
 
 ॥14.11॥ ननु तदभिभवेन तत्तदुत्पत्तिः कथं न ज्ञातव्या इत्यत आह -- सर्वद्वारेष्विति। अस्मिन् देहे साधनात्मके सर्वद्वारेषु श्रोत्रादिषु यदा भगवत्सम्बन्धित्वेन प्रकाशो दर्शनमुपजायते; अथवा ज्ञानं; तदा सत्त्वं विवृद्धं विशेषेण भगवत्सम्बन्धित्वेन विवृद्धं विद्यात्। अयमर्थः -- श्रोत्रद्वारेण भगवत्कथाश्रवणात्मकः; वचनद्वारेण च कीर्तनात्मकः; प्रसादग्रहणात्मकः; नासाद्वारेण च गन्धादिग्रहणम्। एवं सर्वत्रेति भावः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/14_guNa-traya-vibhAga-y/11_sarvadvAreShu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥14.11॥ इदानीं सत्त्वादीनां वृद्धानां लिङ्गान्याह त्रिभिः **-- सर्वद्वारेष्विति**। अस्मिन्नात्मनो भोगायतने देहे सर्वेष्वपि द्वारेषु श्रोत्रादिषु यदा शब्दादिज्ञानात्मकः प्रकाश उपजायते उत्पद्यते तदा अनेन प्रकाशलिङ्गेन सत्त्वं विवृद्धं विद्याज्जानीयत्। उतशब्दात्सुखादिलिङ्गेनापि जानीयादित्युक्तम्।
-
 </details>
 
 </div>

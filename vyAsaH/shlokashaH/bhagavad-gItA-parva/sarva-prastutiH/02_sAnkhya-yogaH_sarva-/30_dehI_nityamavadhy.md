@@ -772,6 +772,13 @@ Though the body of any creature whatever is killed, the Self cannot be killed; w
 
 अथेदानीं प्रकरणमुपसंह्रियते-तस्माद्भीष्मादीनि सर्वाणि भूतान्युद्दिश्य न त्वं शोचितुमर्हसि ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.30॥ तदेवं दुर्बोधमात्मतत्त्वं संक्षेपेणोपदिशन्नशोच्यत्वमुपसंहरति **देहीति।  
+**
+
+</details>
 </details>
 
 </div>
@@ -947,17 +954,6 @@ A. With reference to what Arjuna has said in verse (29) the Lord observes
 
 ॥2.30॥ पूर्वोक्तमुपसंहरन् शोकाभावमुपदिशति देहीति। देही सर्वस्य देहे अवध्यस्तस्मात्सर्वाणि भूतानि जातदेहानि नतु देही जायत इति त्वं शोचितुं नार्हसि। भारतेति सम्बोधनात्तथाज्ञानभवत्वं बोध्यते।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/30_dehI_nityamavadhy.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.30॥ तदेवं दुर्बोधमात्मतत्त्वं संक्षेपेणोपदिशन्नशोच्यत्वमुपसंहरति **देहीति।  
-**
-
 </details>
 
 </div>

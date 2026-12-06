@@ -1186,6 +1186,12 @@ Moreover,
 
 ऽत्यागो हि पुरुषव्याघ्र त्रिविधः संप्रकीर्त्तितऽ इत्युक्तं त्यागत्रैविध्यं इदानीं दर्शयन् प्रथमं तामसं त्यागमाह । नियतस्येति । हे पार्थ! नियतस्य वेदप्रतिपादितस्य नित्यस्य कर्मणः कर्तुं योग्यं कर्म तस्य कर्मणः नित्यानुष्ठानस्य संन्यासः सम्यक् न्यासः त्यागः संन्यासः नोपपद्यते न योग्यो भवति । चित्तशुद्धिद्वारा ज्ञानोत्पत्तिहेतुकत्वात् नित्यस्य त्यागो ऽनुचित इति भावः । तस्य नित्यस्य कर्मणः परित्यागः मोहात् अविवेकेन अथवा औत्कंठ्येन कृतश्चेत् तर्हि शिष्टैः तामसः तमसः अयं तामसः त्यागः परिकीर्तितः कथितः । उभयलोकविघातकत्वात् स त्यागः कृत इत्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.7॥ प्रतिज्ञातं त्यागस्य त्रैविध्यमिदानीं दर्शयति **-- नियतस्येति त्रिभिः।** काम्यस्य कर्मणो बन्धकत्वात्संन्यासो युक्तः। नियतस्य तु नित्यस्य पुनः कर्मणः संन्यासस्त्यागो नोपपद्यते; सत्त्वशुद्धिद्वारा मोक्षहेतुत्वात्। अतस्तस्य परित्यागः उपादेयेऽपि त्याज्यमित्येवं लक्षणान्मोहादेव भवेत्। स च मोहस्य तामसत्वात्तामसः परिकीर्तितः।
+
+</details>
 </details>
 
 </div>
@@ -1193,11 +1199,6 @@ Moreover,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/07_niyatasya_tu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.7॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Surely the omission of the enjoined duties is not justified; the omission of them altogether from delusion is declared to be Tâmasa-tyâga.
@@ -1261,6 +1262,11 @@ V. For, such omission it is declared by authorities, leads to hell, From delusio
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[११-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -1277,16 +1283,6 @@ V. For, such omission it is declared by authorities, leads to hell, From delusio
 
 ॥18.7॥ एवं निश्चितार्थमुक्त्वा पूर्वोक्तत्रैविध्यमाह -- नियतस्येति त्रयेण। नियतस्य तु; नियतस्य भक्त्यङ्गत्वेनोक्तस्य पुनः कर्मणः सन्न्यासस्त्यागो नोपपद्यते न उप समीपे भगवतः पद्यते; प्राप्तो भवतीत्यर्थः। अतस्तादृशकर्मणस्त्याग एव मोक्षार्थक इति मोहात् भ्रमेण यस्तस्य परित्यागः स तामसः अज्ञानात्मकः परिकीर्तितः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/07_niyatasya_tu.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.7॥ प्रतिज्ञातं त्यागस्य त्रैविध्यमिदानीं दर्शयति **-- नियतस्येति त्रिभिः।** काम्यस्य कर्मणो बन्धकत्वात्संन्यासो युक्तः। नियतस्य तु नित्यस्य पुनः कर्मणः संन्यासस्त्यागो नोपपद्यते; सत्त्वशुद्धिद्वारा मोक्षहेतुत्वात्। अतस्तस्य परित्यागः उपादेयेऽपि त्याज्यमित्येवं लक्षणान्मोहादेव भवेत्। स च मोहस्य तामसत्वात्तामसः परिकीर्तितः।
-
 </details>
 
 </div>

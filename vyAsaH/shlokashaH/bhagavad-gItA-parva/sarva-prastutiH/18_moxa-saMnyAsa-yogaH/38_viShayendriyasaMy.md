@@ -402,6 +402,12 @@ In the end like poison: after indulgence, the (sensual) pleasure proves to be li
 
 विषयेति । विषयेन्द्रियसंयोगाच्छ्रोत्रादीनां शब्दादिभिः संयोगाद्यत्सुखमग्रेऽमृतोपमं परिणामे कालान्तरे विषमिव तद्राजसम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.38॥ राजसं सुखमाह **-- विषयेन्द्रियेति।** विषयाणामिन्द्रियाणां च संयोगाद्यत्तत्प्रसिद्धं स्त्रीसङ्गादि सुखममृतमुपमा यस्य तादृशं भवत्यग्रे प्रथमम्। परिणामे तु विषतुल्यमिहामुत्र च दुःखहेतुत्वात्तत्सुखं राजसं स्मृतम्।
+
+</details>
 </details>
 
 </div>
@@ -409,11 +415,6 @@ In the end like poison: after indulgence, the (sensual) pleasure proves to be li
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/38_viShayendriyasaMy.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.38॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That which from the contact of the senses with their objects is as nectar, but in the end (in its ultimate effect) is like poison, that pleasure is known to be Râjasa.
@@ -444,6 +445,11 @@ That which from the contact of the senses with their objects is as nectar, but i
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[३९-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -460,16 +466,6 @@ That which from the contact of the senses with their objects is as nectar, but i
 
 ॥18.38॥ राजसमाह -- विषयेन्द्रियेति। विषयाणामिन्द्रियाणां च संयोगात् तत् प्रसिद्धं स्रग्गन्धवस्त्राभरणस्त्रीसङ्गादिरूपं भगवत्सम्बन्धरहितसुखं अग्रे प्रथमं आपाततः अमृतोपमं अतिमिष्टतमं; परिणामे फलदशायां विषमिव भगवद्विस्मृतिकारकत्वेन जीवहरणैकस्वभावं तत्सुखं राजसं स्मृतं; प्रसिद्धमित्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/38_viShayendriyasaMy.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.38॥ राजसं सुखमाह **-- विषयेन्द्रियेति।** विषयाणामिन्द्रियाणां च संयोगाद्यत्तत्प्रसिद्धं स्त्रीसङ्गादि सुखममृतमुपमा यस्य तादृशं भवत्यग्रे प्रथमम्। परिणामे तु विषतुल्यमिहामुत्र च दुःखहेतुत्वात्तत्सुखं राजसं स्मृतम्।
-
 </details>
 
 </div>
@@ -578,7 +574,7 @@ That which from the union of the senses with their objects at first is as nectar
 
 That which from the union of the senses with their objects at first is as nectar, but in the end is like venom, that pleasure is accounted passionate. (38)
 
-** विषयोंद्रियसंयोगात् = विषयेभ्यः इंद्रियाणाम् संयोगात्** with the objects, of the senses, from union; **यत्** which; **तत्** that; **अग्रे** in the beginning;**अमृतोपमम्** like nectar; **परिणामे** in the end; **विषम्** poison; **इव** like;**तत्** that; **सुखं** pleasure;**राजसं** râjasic; **स्मृतम्** remembered.
+** विषयोंद्रियसंयोगात् = विषयेभ्यः इंद्रियाणाम् संयोगात्** with the objects, of the senses, from union; **यत्** which; **तत्** that; **अग्रे** in the beginning;**अमृतोपमम्** like nectar; **परिणामे** in the end; **विषम्** poison; **इव** like;**तत्** that; **सुखं** pleasure;**राजसं** râjasic; **स्मृतम्** remembered.
 </details>
 </details>
 

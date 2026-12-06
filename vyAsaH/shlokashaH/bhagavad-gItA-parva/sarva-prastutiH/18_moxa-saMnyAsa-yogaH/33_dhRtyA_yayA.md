@@ -480,6 +480,12 @@ Yoga: samâdhi or concentration of mind. Held fast: restrained from rushing into
 
 धृत्येति । धृत्या धैर्येण धारयति बिभर्ति । प्राणा असवः तेषां क्रिया व्यापारान् । योगेन समाधिना । अव्यभिचारिण्या नित्यया । सा धृतिः सात्त्विकी ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.33॥ इदानीं धृतेस्त्रैविध्यमाह **-- धृत्येति त्रिभिः।** योगेन चित्तैकाग्र्येण हेतुनाव्यभिचारिण्या विषयान्तरमधारयन्त्या यया धृत्या मनसः प्राणस्येन्द्रियाणां च क्रिया धारयते नियच्छति सा धृतिः सात्त्विकी।
+
+</details>
 </details>
 
 </div>
@@ -487,11 +493,6 @@ Yoga: samâdhi or concentration of mind. Held fast: restrained from rushing into
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/33_dhRtyA_yayA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.33॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined to Yoga, he sustains the operations of the mind, of Prâna (Breath) and of the organs.
@@ -549,6 +550,11 @@ That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[३५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -565,16 +571,6 @@ That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined
 
 ॥18.33॥ अथ धृतेस्त्रैविध्यमाह -- धृत्येति। यया अव्यभिचारिण्या विषयान्तराभिलाषरहितया धृत्या; योगेन सर्वतो मनस्सङ्गनिवृत्तिपूर्वकभगवदेकपरचित्तेन मनःप्राणेन्द्रियक्रियाः मनसश्चाञ्चल्यरूपाः; प्राणस्य क्षुदुद्बोधरूपा इन्द्रियाणां विषयाभिलाषरूपाः; क्रियाः धारयते नियच्छति; हे पार्थ सा धृतिः सात्त्विकी उच्यत इत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/33_dhRtyA_yayA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.33॥ इदानीं धृतेस्त्रैविध्यमाह **-- धृत्येति त्रिभिः।** योगेन चित्तैकाग्र्येण हेतुनाव्यभिचारिण्या विषयान्तरमधारयन्त्या यया धृत्या मनसः प्राणस्येन्द्रियाणां च क्रिया धारयते नियच्छति सा धृतिः सात्त्विकी।
-
 </details>
 
 </div>
@@ -693,7 +689,7 @@ of the life breaths and of the sense-organs, that firmness, O Pârtha, is pure.(
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-The unwavering firmness by which, through yoga, one restraineth the activity of the mind, of the life-breaths and of the sense-organs, that firmness, O Pârtha, is pure. (33)
+The unwavering firmness by which, through yoga, one restraineth the activity of the mind, of the life-breaths and of the sense-organs, that firmness, O Pârtha, is pure. (33)
 
 ** धृत्या** by firmness; **यया** (by) which **धारयते** holds; **मनःप्राणेंद्रियक्रियाः = मनसः च प्राणानाम् च इंद्रियाणाम् च कियाः** of the mind, and, of the life-breaths, and, of the sense-organs, and. actions; **योगेन** by yoga; **अव्यभिचारिण्या** (by) unwavering; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha **सात्विकी** sâtvic.
 </details>

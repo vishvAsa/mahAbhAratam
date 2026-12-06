@@ -615,6 +615,12 @@ Not by Vedas, nor by austerity, nor by gifts, nor by sacrifice, can I be seen in
 
 भक्तिं विना अन्यैः साधनैः अहं दृग्गोचरो न भवामि इति अनुवदति द्वाभ्याम् । हे पार्थ ! यथा त्वं मां दृष्टवानसि अवलोकितवानसि तथा अहं वेदैः स्वाध्यायैः एवंविधः त्वद्दृष्टप्रकारः द्रष्टुं न शक्यः न समर्थः । तथा अहं तपसा कृच्छ्रचांद्रायणादिना द्रष्टुं न शक्यः । तथा दानेन सत्पात्रधनार्पणेन द्रष्टुं न शक्यः । तथा अहं इज्यया यागादिना द्रष्टुं न शक्यः न समर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.53॥ तत्र हेतुः **-- नाहमिति।** स्पष्टार्थः।
+
+</details>
 </details>
 
 </div>
@@ -622,11 +628,6 @@ Not by Vedas, nor by austerity, nor by gifts, nor by sacrifice, can I be seen in
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/53_nAhaM_vedairna.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.53॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Neither by the Vedas nor by austerity, nor by gift, nor by sacrificial eminence, I can be seen such as thou hast seen Me to be.
@@ -686,16 +687,6 @@ A. By what means is this vision possible to gain?
 
 ॥11.53॥ ननु ते वेदाद्युक्तसाधनैः कथं न पश्यन्ति इत्यत आह -- नाहमिति। यथा त्वं मां दृष्टवानसि एवंविधः पुरुषोत्तमोऽहं परिदृश्यमानवेदैः वेदोक्तसाधनैः वेदैरेव वा न अतएव यतो वाचो निवर्त्तन्ते अप्राप्य मनसा सह \[तै.उ.2।4।12।9।1\] इत्युक्तम्। तपसा क्लेशात्मकेनाऽपि न; दानेन सर्वस्वदक्षिणात्मकेन न; इज्यया यागेन न द्रष्टुं शक्यः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/53_nAhaM_vedairna.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.53॥ तत्र हेतुः **-- नाहमिति।** स्पष्टार्थः।
-
 </details>
 
 </div>

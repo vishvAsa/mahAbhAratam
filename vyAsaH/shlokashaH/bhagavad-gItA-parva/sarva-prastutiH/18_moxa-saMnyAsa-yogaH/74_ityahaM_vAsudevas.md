@@ -229,6 +229,12 @@ The teaching of the śāstra is over. Now, in order to connect it with the main 
 
 इत्यहमिति । इमं यथोक्तम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.74॥ तदेवं धृतराष्ट्रं प्रति श्रीकृष्णार्जुनसंवादं कथयित्वा प्रस्तुतां कथामनुसंदधानः संजय उवाच **-- इतीति।** रोमहर्षणं रोमाञ्चकरं संवादमश्रौषं श्रुतवानहम्। स्पष्टमन्यत्।
+
+</details>
 </details>
 
 </div>
@@ -236,11 +242,6 @@ The teaching of the śāstra is over. Now, in order to connect it with the main 
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/74_ityahaM_vAsudevas.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.74॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Sanjaya said: Such I heard this wonderful dialogue between Vasudeva and Partha of great understanding, which causes my hair to stand on end.
@@ -273,6 +274,11 @@ V. Such: as has been reported through these eighteen chapters. Wonderful: for su
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[७८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -289,16 +295,6 @@ V. Such: as has been reported through these eighteen chapters. Wonderful: for su
 
 ॥18.74॥ एवं धृतराष्ट्रपृष्टश्रीकृष्णार्जुनसंवादं सफलमशेषतः कथयित्वा भगवति सासूयत्वात् धृतराष्ट्रस्य फलाभावकथनार्थं स्वस्य च तदग्रे कथनावश्यकत्वाय स्वस्य श्रवणानन्दभवनकारणज्ञापनाय स्तुतकथानुसन्धानेन सञ्जय उवाच -- इतीति। इति अमुना प्रकारेण अहं त्वदीयत्वेन द्वेषसम्बन्धयुक्तोऽपि वासुदेवस्य मोक्षदातुः महात्मनो भगवद्भक्तस्य पार्थस्य च इमं मया पूर्वोक्तं संवादम् उत्तरप्रत्युत्तररूपं अद्भुतम्; अलौकिकं रोमहर्षणं रोमहर्षकरम् आनन्दोद्बोधकं अश्रौषं श्रुतवानस्मि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/74_ityahaM_vAsudevas.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.74॥ तदेवं धृतराष्ट्रं प्रति श्रीकृष्णार्जुनसंवादं कथयित्वा प्रस्तुतां कथामनुसंदधानः संजय उवाच **-- इतीति।** रोमहर्षणं रोमाञ्चकरं संवादमश्रौषं श्रुतवानहम्। स्पष्टमन्यत्।
-
 </details>
 
 </div>
@@ -434,9 +430,9 @@ I heard this marvellous dialogue of Vâsudeva, and of the great-souled Partha, c
 
 **Saṅjaya said:**
 
-I heard this marvellous dialogue of Vâsudeva and of the great-souled Pârtha, causing my hair to stand on end;(74)
+I heard this marvellous dialogue of Vâsudeva and of the great-souled Pârtha, causing my hair to stand on end;(74)
 
-**इति** thus; **अहं** I; **वासुदेवस्य** of Vâsudeva; **पार्थस्य** of Pârtha; **च** and **महात्मनः** of the great-souled **संवादं** dialogue;
+**इति** thus; **अहं** I; **वासुदेवस्य** of Vâsudeva; **पार्थस्य** of Pârtha; **च** and **महात्मनः** of the great-souled **संवादं** dialogue;
 
 **इमम्** this; **अश्रौषम्** heard; **अद्भुतं** marvellous; **रोमहर्षणम् = रोम्णां हर्षणम् यस्मात् तत्** of the hair, excitement, from which, that.
 </details>

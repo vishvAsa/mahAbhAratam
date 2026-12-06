@@ -315,6 +315,12 @@ Using the manas along with each sense separately, the Dweller in the body enjoys
 
 तानि अधिष्ठायऽऽश्रित्य मनश्चायं क्षेत्रज्ञो विषयाञ्छब्दादीनुपसेवते उपलभते ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥15.9॥ तान्येवेन्द्रियाणि दर्शयन्यदर्थं गृहीत्वा गच्छति तदाह **-- श्रोत्रमिति।** श्रोत्रादीनि बाह्येन्द्रियाणि मनश्चान्तःकरणमधिष्ठायाश्रित्य शब्दादीन्विषयानयं जीव उपभुङ्क्ते।
+
+</details>
 </details>
 
 </div>
@@ -411,6 +417,11 @@ A. If it be asked whether the Lord partakes of the inauspicious or undesirable e
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[११-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -435,28 +446,18 @@ A. If it be asked whether the Lord partakes of the inauspicious or undesirable e
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/15_puruShottama-yogaH/09_shrotra~n_chaxuH.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥15.9॥ तान्येवेन्द्रियाणि दर्शयन्यदर्थं गृहीत्वा गच्छति तदाह **-- श्रोत्रमिति।** श्रोत्रादीनि बाह्येन्द्रियाणि मनश्चान्तःकरणमधिष्ठायाश्रित्य शब्दादीन्विषयानयं जीव उपभुङ्क्ते।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/15_puruShottama-yogaH/09_shrotra~n_chaxuH.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
 
 <details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
 
-तत्र गत्वा किं करोतीत्य् अत आह श्रोत्रम् इति । श्रोत्रादीनीन्द्रियाणि मनश् चाधिष्ठायाश्रित्य विषयान् शब्दादीन् उपभुङ्क्ते ॥९॥
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 
-तानि गृहीत्वा किम् अर्थं याति । तत्राह श्रोत्रम् इति । श्रोत्रादीनि समनस्कान्य् अधिष्ठायाश्रित्यायं जीवो विषयान् शब्दादीन् उपभुङ्क्ते । तद् अर्थं तद्-ग्रहणम् इत्य् अर्थः । च-शब्दात् कर्मेन्द्रियाणि च पञ्च प्राणांश् चाधिष्ठाये त्य् अवगम्यम् ॥९॥
+[[८-तमस्य व्याख्या दृश्या।]]
 </details>
 
 </details>

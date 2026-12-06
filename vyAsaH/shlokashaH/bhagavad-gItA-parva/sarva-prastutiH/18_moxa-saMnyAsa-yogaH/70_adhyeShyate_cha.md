@@ -327,6 +327,12 @@ Or, we may regard this passage as revealing what the real effect (of the act enj
 
 अध्येष्यत इति । अध्येष्यते पठिष्यति य इममावयोः संवादं धर्म्यं धर्मादनपेतं, तेन पाठकेन ज्ञानयज्ञेन द्रव्यजपोपांशुयज्ञेभ्यः फलैः सहस्रगुणेभ्यो विशिष्टतमेनाहमिष्टः पूजितः स्यां भवेयमिति मे मतिर्निश्चयः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.70॥ पठतः फलमाह **-- अध्येष्यत इति।** आवयोः कृष्णार्जुनयोः इमं धर्म्यं धर्मादनपेतं संवादं योऽध्येष्यते जपरूपेण पठिष्यति तेन पुंसा सर्वयज्ञेभ्यः श्रेष्ठेन ज्ञानयज्ञेनाहमिष्टः स्यां भवेयमिति मे मतिः। यद्यप्यसौ गीतार्थमबुध्यमान एव केवलं,जपति तथापि मम तच्छ्रण्वतो मामेवासौ प्रकाशयतीति बुद्धिर्भवति। यथा लोके यदृच्छयापि कश्चित्कदाचित्कस्यचिन्नाम गृह्णाति तदासौ मामेवायमाह्वयतीति मत्वा तत्पार्श्वमागच्छति; तथाहमपि तस्य सन्निहितो भवेयम्। अतएव अजामिलक्षत्रबन्धुप्रमुखानां कथंचिन्नामोच्चारणमात्रेण प्रसन्नोऽस्मि; तथैवास्यापि प्रसन्नो भवेयमित्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -334,11 +340,6 @@ Or, we may regard this passage as revealing what the real effect (of the act enj
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/70_adhyeShyate_cha.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.70॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who will study this holy discourse between us,—by him I shall have been worshipped by Gnana-Yagna. Such is My mind.
@@ -373,6 +374,11 @@ A. Sri Krishna says that even the hearing of this exposition is fruitful.
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[७२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -389,16 +395,6 @@ A. Sri Krishna says that even the hearing of this exposition is fruitful.
 
 ॥18.70॥ एवमुपदेष्टुः श्रोतुश्च फलमुक्त्वा पाठकर्तुः फलमाह -- अध्येष्यत इति। आवयोः श्रीकृष्णार्जुनयोः धर्म्यं धर्मयुक्तं धर्मोत्पादकं वा संवादं सोत्तरप्रत्युत्तरं गीतात्मकं सम्यक्प्रकारेण वदनात्मकं यश्च अध्येष्यते ध्यानं कृत्वा जपरूपेण पठिष्यति; तेनाध्ययनेन सर्वयज्ञश्रेष्ठेन ज्ञानयज्ञेन ज्ञानात्मकमद्यजनेन अहं तस्य इष्टः प्रियः स्यां; भवेयमित्यर्थः। इति एवम्प्रकारिका मे मम मतिः बुद्धिरित्यर्थः। स्वमतित्वकथनेनैतत्पाठस्याऽऽवश्यकत्वं करणे च स्वप्रसादावश्यकत्वं ज्ञापितमिति भावः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/70_adhyeShyate_cha.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.70॥ पठतः फलमाह **-- अध्येष्यत इति।** आवयोः कृष्णार्जुनयोः इमं धर्म्यं धर्मादनपेतं संवादं योऽध्येष्यते जपरूपेण पठिष्यति तेन पुंसा सर्वयज्ञेभ्यः श्रेष्ठेन ज्ञानयज्ञेनाहमिष्टः स्यां भवेयमिति मे मतिः। यद्यप्यसौ गीतार्थमबुध्यमान एव केवलं,जपति तथापि मम तच्छ्रण्वतो मामेवासौ प्रकाशयतीति बुद्धिर्भवति। यथा लोके यदृच्छयापि कश्चित्कदाचित्कस्यचिन्नाम गृह्णाति तदासौ मामेवायमाह्वयतीति मत्वा तत्पार्श्वमागच्छति; तथाहमपि तस्य सन्निहितो भवेयम्। अतएव अजामिलक्षत्रबन्धुप्रमुखानां कथंचिन्नामोच्चारणमात्रेण प्रसन्नोऽस्मि; तथैवास्यापि प्रसन्नो भवेयमित्यर्थः।
-
 </details>
 
 </div>

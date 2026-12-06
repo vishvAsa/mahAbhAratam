@@ -485,6 +485,12 @@ He does not rejoice on attaining what is desirable. He does not fret on attainin
 
 १७–२० ॥ इति श्रीमद्धर्मदत्तशर्मणा विरचिते गूढार्थदीपिका लोके द्वादशोऽध्यायः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥12.17॥ किंच **-- येनेति।** प्रियं प्राप्य यो न हृष्यति; अप्रियं प्राप्य यो न द्वेष्टि; इष्टार्थनाशे सति यो न शोचति; अप्राप्तमर्थं न काङ्क्षति; शुभाशुभे पुण्यपापे परित्यक्तुं शीलं यस्य एवंभूतो भूत्वा यो मद्भक्तिमान्स मे प्रियः।
+
+</details>
 </details>
 
 </div>
@@ -492,11 +498,6 @@ He does not rejoice on attaining what is desirable. He does not fret on attainin
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/12_bhakti-yogaH/17_yo_na.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥12.17॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who neither loves nor hates, nor grieves nor desires, who renounces both the auspicious and the inauspicious, and is full of devotion to Me, he is beloved of Me.
@@ -548,7 +549,7 @@ V. Neither Loves, &c.: the negative added to the present-tense gives the sense o
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-अवाष्णवसर्वारम्भपरित्यागी । सर्वारम्भाभिमानत्यागेन फलत्यागेन भगवत्समर्पणरूपेण च त्यागी । " सर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणाः । " " मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा । " इत्यादेः । " भक्तिं ज्ञानं च वाराग्यमृते यो नेच्छति क्वचित् । शुभाशुभपरित्यागी विद्वद्भिः कीर्तितो हि सः ॥ " इति च । " प्रायः सुखादिषु समः प्रायो हर्षादिवर्जितः । तथोच्यते यथाऽल्पस्वो निःस्व इत्युच्यते जनैः१ ॥ न हिमुख्यतया साम्यं कस्यचित्सुखदुःखयोः । न च हर्षादिसन्त्यागो यावन्मुक्तिः कुतश्चन ॥ इति च । " ह्रतिर्मदादधर्माय हर्षो नाम प्रकीर्तितः । " इति शब्दनिर्णये ॥ १७-१९ ॥
+[[११-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>पद्मनाभतीर्थः - प्रकाशिका</summary>
@@ -584,6 +585,11 @@ V. Neither Loves, &c.: the negative added to the present-tense gives the sense o
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[२०-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 यो न हृष्यति न द्वेष्टि न शोचति न काङ्क्षति ।  
@@ -605,16 +611,6 @@ V. Neither Loves, &c.: the negative added to the present-tense gives the sense o
 
 ॥12.17॥ किञ्च -- यो नेति। यः लौकिकप्रियाप्त्या न हृष्यति; तथैवाप्रियादिना न द्वेष्टि तथाच सेवार्थवस्तुनाशे न शोचति; न तदाकाङ्क्षति। शुभाशुभे स्वर्गनरकादिरूपे त्यजति। सर्वत्र भगवदिच्छां ज्ञात्वा लीलात्वेन व्यवहरतीत्यर्थः। एतादृशो यो भक्तिमान् भक्तियुक्तः स मे प्रियः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/12_bhakti-yogaH/17_yo_na.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥12.17॥ किंच **-- येनेति।** प्रियं प्राप्य यो न हृष्यति; अप्रियं प्राप्य यो न द्वेष्टि; इष्टार्थनाशे सति यो न शोचति; अप्राप्तमर्थं न काङ्क्षति; शुभाशुभे पुण्यपापे परित्यक्तुं शीलं यस्य एवंभूतो भूत्वा यो मद्भक्तिमान्स मे प्रियः।
-
 </details>
 
 </div>

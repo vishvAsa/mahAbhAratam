@@ -420,6 +420,12 @@ Thus ends the Fifth Chapter named Samnyaasa-Yoga, in the Upanishath - Bhagavad-G
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु समाहिद (ऒरुनिलैप्पट्ट मऩदिऩाल्) सित्तत्तिऩाल् ऎऩ्ऩ अऱियवेण्डुम् ऎऩ्ऱु कूऱुवोम्।
+
+(मऩिदऩ्) नारायणऩाऩ ऎऩ्ऩैक् कर्त्ता रूबमागवुम् तेवदा रूबमागवुम् इरुन्दु ऎल्ला यक्ञम्, तबसुगळुक्कुम् पोक्ता वागवुम्, ऎल्ला लोगङ्गळुक्कुम् मेलाऩ ईस्वरऩागवुम्, ऎल्लाप् पिराणिगळुक्कुम् अवर्गळ् केट्कामले नऩ्मै (उबगारम्) सॆय्बवरागवुम्, ऎल्लाप् पिराणिगळुडैय इरुदयत्तिल् इरुप्प वरायुम्, मेलुम् ऎल्ला सङ्गल्बङ्गळुक्कुम् साक्षि याय् इरुप्पदाग अऱिन्दु सान्दियै अडैगिऱाऩ् ऎऩ्ऱाल् संसारत्तिलिरुन्दु विडुबडुगिऩ्ऱाऩ् ऎऩ्बदु पॊरुळ्।
+</details>
 </details>
 
   
@@ -435,6 +441,10 @@ Thus ends the Fifth Chapter named Samnyaasa-Yoga, in the Upanishath - Bhagavad-G
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदिदि श्रीमत्पगवत्कीदासू उबनिषत्सु प्रह्मवित् यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩ संवादे कर्मसन् यासयोगो नाम पञ्जमोत्याय:
+</details>
 </details>
 
 </details>
@@ -595,6 +605,12 @@ I am Nârâyana, the Lord of all sacrifices and austerities, both as their autho
 एवं समाहितचित्तेन किञ्चिज्ज्ञेयमुच्यते — भोक्तारमिति । यज्ञानां तपसां च कर्तृरूपेण देवतारूपेण च भोक्तारं सर्वलोकमहेश्वरं सर्वलोकानां महान्तमीश्वरं सर्वलोकमहेश्वरम् । सुहृदं सर्वभूतानां सर्वप्राणिनां प्रत्युपकारनिरपेक्षतयोपकारिणं सर्वभूतहृदयेशं सर्वकर्मफलाध्यक्षं सर्वप्रत्ययसाक्षिणं सकललोकबीजभूतं सदा शुद्धरूपमत्यन्तसुविमलं ज्योतिषां परमात्मानं नारायणं मां ज्ञात्वा शान्ति संसारोपरतिमृच्छति प्राप्नोति ।  
 इति श्रीमद्धनुमद्विरचिते पैशाचभाष्याख्ये श्रीमद्भगवद्गीताव्याख्याने पञ्चमोऽध्यायः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥5.29॥ नन्वेवमिन्द्रियादिसंयममात्रेण कथं मुक्तिः स्यान्न तावन्मात्रेण किंतु ज्ञानद्वारेणेत्याह **भोक्तारमिति।** यज्ञानां तपसां च मद्भक्तैः समर्पितानां यदृच्छया भोक्तारं पालकमिति वा सर्वेषां लोकानां महान्तमीश्वरं सर्वेषां भूतानां सुहृदं निरपेक्षोपकारिणमन्तर्यामिणं मां ज्ञात्वा मत्प्रसादेन शान्तिं मोक्षमृच्छति प्राप्नोति।
+
+</details>
 </details>
 
 </div>
@@ -734,16 +750,6 @@ Thus ends the Fifth Adhyaya of the Upanishads of the Bhagavad Gîta entitled the
   
 सन्न्यासरूपकथनान्मनोवैकल्पिकं भ्रमम्। नाशयामास कौन्तेयप्रश्नव्याजान्नतोऽस्मि तम्॥5॥
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/05_karma-saMnyAsa-yogaH/29_bhoktAraM_yajnata.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥5.29॥ नन्वेवमिन्द्रियादिसंयममात्रेण कथं मुक्तिः स्यान्न तावन्मात्रेण किंतु ज्ञानद्वारेणेत्याह **भोक्तारमिति।** यज्ञानां तपसां च मद्भक्तैः समर्पितानां यदृच्छया भोक्तारं पालकमिति वा सर्वेषां लोकानां महान्तमीश्वरं सर्वेषां भूतानां सुहृदं निरपेक्षोपकारिणमन्तर्यामिणं मां ज्ञात्वा मत्प्रसादेन शान्तिं मोक्षमृच्छति प्राप्नोति।
-
 </details>
 
 </div>
@@ -952,11 +958,6 @@ One attains peace knowing Me, I am the partaker of sacrifices and penances, I am
 <details><summary>पुरोहितस्वामी</summary>
 
 5.29 Knowing me as Him who gladly receives all offerings of austerity and sacrifice, as the Might Ruler of all the Worlds and the Friend of all beings, he passes to Eternal Peace."
-</details>
-
-<details><summary>शङ्करनारायणः</summary>
-
-5.29. There is no such translation for this sloka.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>

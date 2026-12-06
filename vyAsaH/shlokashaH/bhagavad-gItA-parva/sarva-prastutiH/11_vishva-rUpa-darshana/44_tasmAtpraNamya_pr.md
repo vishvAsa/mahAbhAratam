@@ -508,6 +508,12 @@ As the father, etc. As a father forgives his son's offences.
 
 तस्मादिति । प्रणिधाय प्रकर्षेण नीचैर्दण्डवद्भूभौ कायं निपात्य । सोढुमपचारान् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.44॥ यस्मादेवं **-- तस्मादिति।** तस्मात्त्वामीशं जगतः स्वामिनमीड्यं स्तुत्यं प्रसादये प्रसादयामि। कथम्। कायं प्रणिधाय दण्डवन्निपात्य प्रणम्य प्रकर्षेण नत्वा। अतस्त्वं ममापराधं सोढुं क्षन्तुमर्हसि। कस्य क इव। पुत्रस्यापराधं कृपया पिता यथा सहते; सख्युर्मित्रस्यापराधं सखा निरुपाधिबन्धुर्यथा; प्रियश्च प्रियाया अपराधं तत्प्रियार्थं यथा तद्वत्।
+
+</details>
 </details>
 
 </div>
@@ -515,11 +521,6 @@ As the father, etc. As a father forgives his son's offences.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/44_tasmAtpraNamya_pr.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.44॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Therefore I bow to Thee laying my body prostrate; I pray to Thee, the Ruler, the praiseworthy, for Thy favour; may Thou be pleased to bear with me as father with the son, friend with friend, and lover with the beloved.
@@ -569,16 +570,6 @@ Therefore I bow to Thee laying my body prostrate; I pray to Thee, the Ruler, the
 
 ॥11.44॥ यतः सर्वेषां पिता गुरुः पूज्यश्च त्वमेवाऽतो ममापि सर्वं त्वमेवेति मदपराधं क्षन्तुमर्हसीति विज्ञापयति -- तस्मादिति। तस्मात्कारणात् अहं त्वां ईशं प्रभुं ईड्यं स्तुत्यं कायं प्रणिधाय दण्डवत् पतित्वा प्रणम्य नत्वा प्रसादये प्रसादयामि। हे देव जगत्पूज्य त्वं पूर्वोक्तान् ममापराधान् सोढुम् अर्हसि। क इव पुत्रस्य पितेव सख्युर्मित्रस्य सखा इव; प्रियायाः प्रीतियोग्यायाः स्त्रियाः प्रिय इव।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/44_tasmAtpraNamya_pr.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.44॥ यस्मादेवं **-- तस्मादिति।** तस्मात्त्वामीशं जगतः स्वामिनमीड्यं स्तुत्यं प्रसादये प्रसादयामि। कथम्। कायं प्रणिधाय दण्डवन्निपात्य प्रणम्य प्रकर्षेण नत्वा। अतस्त्वं ममापराधं सोढुं क्षन्तुमर्हसि। कस्य क इव। पुत्रस्यापराधं कृपया पिता यथा सहते; सख्युर्मित्रस्यापराधं सखा निरुपाधिबन्धुर्यथा; प्रियश्च प्रियाया अपराधं तत्प्रियार्थं यथा तद्वत्।
-
 </details>
 
 </div>

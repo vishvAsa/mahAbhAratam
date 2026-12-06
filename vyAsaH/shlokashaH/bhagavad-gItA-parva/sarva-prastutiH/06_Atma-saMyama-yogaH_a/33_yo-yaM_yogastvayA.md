@@ -275,6 +275,12 @@ This is a well-known fact:
 
 सर्वयोगिनामेतस्य यथोक्तस्य समदर्शनलक्षणस्य योगस्य दुस्सम्पादतामासाद्य शुश्रूषुस्तत्प्राप्युपायमर्जुन उवाच - योऽयमिति । योऽयं योगस्त्वया प्रोक्तः साम्येन, एतस्य योगस्याहं न पश्यामि नोपलभे चञ्चलत्वान्मनसः स्थितिं स्थिरामचञ्चलाम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥6.33॥ उक्तलक्षणस्य योगस्यासंभवं मन्वानोऽर्जुन उवाच **योऽयमिति।** साम्येन मनसो लयविक्षेपशून्यतया केवलात्माकारावस्थानेन योऽयं योगस्त्वया प्रोक्त एतस्य योगस्य स्थिरां दीर्घकालं स्थितिं न पश्यामि। मनसश्चञ्चलत्वात्।
+
+</details>
 </details>
 
 </div>
@@ -360,6 +366,11 @@ In raising this doubt, Arjuna further urges that the stability of Yoga cannot be
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[३४-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ सम्प्रति अननुभूतत्वादस्य सर्वसाम्यप्रतिपत्तिफलस्य  
@@ -384,16 +395,6 @@ In raising this doubt, Arjuna further urges that the stability of Yoga cannot be
 
 ॥6.33॥ उक्तभावसिद्ध्यर्थं साधनमर्जुनः पृच्छति अर्जुन उवाचयोयं योग इति। हे मधुसूदन दुष्टनिराकरणसमर्थ अयं योगस्त्वया साम्येन सुखदुःखसाम्येन स्वसाम्येन सर्वेषु प्रोक्तः। एतस्य योगस्याऽहं अभिमानयुक्तत्वान्मनसश्चञ्चलत्वात् स्थितिं स्थिरां निश्चलां न पश्यामि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/06_Atma-saMyama-yogaH_a/33_yo-yaM_yogastvayA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥6.33॥ उक्तलक्षणस्य योगस्यासंभवं मन्वानोऽर्जुन उवाच **योऽयमिति।** साम्येन मनसो लयविक्षेपशून्यतया केवलात्माकारावस्थानेन योऽयं योगस्त्वया प्रोक्त एतस्य योगस्य स्थिरां दीर्घकालं स्थितिं न पश्यामि। मनसश्चञ्चलत्वात्।
-
 </details>
 
 </div>
@@ -628,7 +629,7 @@ This yoga which Thou hast declared to be by equanimity, O Madhusûdana, I see no
 
 Arjuna said:
 
-This yoga which Thou hast declared to be by equanimity, O Madhusûdana, I see not a stable foundation for it, owing to restlessness;(33)
+This yoga which Thou hast declared to be by equanimity, O Madhusûdana, I see not a stable foundation for it, owing to restlessness;(33)
 
 **यः** which; **अयं** this; **योगः** yoga; **त्वया** by thee; **प्रोक्तः** declared; **साम्येन** by equality; **मधुसूदन** O slayer of Madhu; **एतस्य** of this; **अहं** **I**; **न** not; **पश्यामि** see; **चंचलत्वात्** from restlessness; **स्थितिं** stability; **स्थिराम्** firm.
 </details>

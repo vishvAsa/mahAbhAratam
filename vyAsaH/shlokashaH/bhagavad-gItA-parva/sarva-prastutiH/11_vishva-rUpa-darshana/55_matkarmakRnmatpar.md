@@ -916,6 +916,12 @@ A servant works for his master, but he does not look upon that master as the hig
 मदर्थे कर्माणि श्रौतस्मार्तानि करोतीति मत्कर्मकृत् । मदर्थकर्मानुष्ठानमपि मदेकोद्देण कर्तव्यं न तु फलोद्देशेनेत्याह— मत्परम इति। अहमेव परमः प्राप्यपुरुषार्थतया श्रेष्ठो यस्य स मत्परमः। इदं च मत्परमत्वं रागद्वेषवतो न संभवतीति तद्राहित्यस्य तद्धेतुत्वं दर्शयति— सङ्गवर्जितो निर्वैरः सर्वभूतेष्विति। एवंभूतो यः स मद्भक्तो मामेति। तथा च ऽनाहं वेदैःऽ इत्यादिनिषेधो मद्भजनात्मककर्मविषय इति भावः ।  
 इति श्रीमत्परमहंसपरिव्राजकसार्वभौमश्रीमद्द्वैतविद्याप्रतिष्ठापनाभिनवशंकराचार्यसर्वतन्त्रस्वतन्त्रश्रीमद्रामब्रह्मानन्दतीर्थभगवत्पूज्यपादानां शिष्येण श्रीवेंकटनायेन कृते ब्रह्मानन्दगिर्याख्याने भगवद्गीताव्याख्याने एकादशोऽध्यायः ॥ एकादशोऽध्याये भगवतो विश्वरूपं प्रदर्शितम्। द्वादशे तु तदेव सगुणब्रह्मरूपं मुमुक्षुभिः प्रथममुपास्यमिति प्रतिपाद्यते। तत्र मुक्त्यर्थमादौ किं सगुणब्रह्मनिष्ठा कर्तव्या किं वा निर्गुणब्रह्मनिष्ठैवेति संदिहानः
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.55॥ अतः सर्वशास्त्रसारं परमं रहस्यं शृण्वित्याह **-- मत्कर्मकृदिति।** मदर्थं कर्म करोतीति मत्कर्मकृत्; अहमेव परमः पुरुषार्थो यस्य सः; ममैव भक्तो मामेवाश्रितः; पुत्रादिषु सङ्गवर्जितो; निर्वैरश्च सर्वभूतेषु एवंभूतो यः स मां प्राप्नोति नान्य इति।
+
+</details>
 </details>
 
 </div>
@@ -923,13 +929,6 @@ A servant works for his master, but he does not look upon that master as the hig
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/55_matkarmakRnmatpar.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>जयतीर्थः</summary>
-
-॥11.55॥ Sri Jayatirtha did not comment on this sloka.  
-  
-,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 He who doth duties to Me, to whom I am the Supreme Being, who is My devotee and destitute of attachment to fruits, who is no enemy to all beings, (to whom there is no enemy among all beings),—he cometh unto to Me, O Pandava.
@@ -996,16 +995,6 @@ Thus ends the Eleventh Adhyaya of the Upanishads of Bhagavad Gitâ entitled the 
 
 ॥11.55॥ नन्वनन्यभक्तः कथं ज्ञेयः इत्याकाङ्क्षायामाह -- मत्कर्मकृदिति। मदर्थं स्वस्य सहजदासत्वेन; न तु कामनया; कर्म सेवादिरूपं करोति स तथा। मत्परमः अहमेव परमः सर्वस्वं यस्य। मद्भक्तः मद्भजनकृत् मदाश्रितो वा। सङ्गवर्जितः पुत्रादिलौकिकावैष्णवादिसङ्गवर्जितः। सर्वभूतेषु निर्वैरः द्वेषरहितः। हे पाण्डव,उत्पत्त्यैव भक्त एवंविधो यः स मामेति प्राप्नोति; सोऽनन्यो ज्ञातव्य इति भावः। प्रदर्श्य विश्वरूपं स्वं दृढीकृत्याऽर्जुनाय वै। श्रीकृष्णः साधनासाध्यं स्वस्वरूपमदर्शयत्॥1॥
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/55_matkarmakRnmatpar.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.55॥ अतः सर्वशास्त्रसारं परमं रहस्यं शृण्वित्याह **-- मत्कर्मकृदिति।** मदर्थं कर्म करोतीति मत्कर्मकृत्; अहमेव परमः पुरुषार्थो यस्य सः; ममैव भक्तो मामेवाश्रितः; पुत्रादिषु सङ्गवर्जितो; निर्वैरश्च सर्वभूतेषु एवंभूतो यः स मां प्राप्नोति नान्य इति।
-
 </details>
 
 </div>

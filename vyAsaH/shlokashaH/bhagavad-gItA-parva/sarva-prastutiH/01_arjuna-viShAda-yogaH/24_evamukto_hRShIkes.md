@@ -32,6 +32,11 @@ title = "24 एवमुक्तो हृषीकेशो"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/24_evamukto_hRShIkes.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 Sanjaya said: “O DhRutharaashtra! Thus requested by Arjuna (GudaakeSa – who controlled his sleep and lethargy), Bhagavaan Sri-Krishna (HRushiikeSa) brought Arjuna’s Divine Chariot and positioned it between the two armies of Paandava-s and Kaurava-s.
@@ -61,11 +66,6 @@ Sanjaya said: “O DhRutharaashtra! Thus requested by Arjuna (GudaakeSa – who 
 अयम् एवार्थ उचितः, अर्जुनं प्रति कृष्णेन "भवताम्" इत्य् एतावन्-मात्रस्य वक्तव्यत्वात्;  
 धृतराष्ट्रं प्रति तु **"भवत्-पुत्राणाम्"** (पृ. 40 रा.भा.) इति पूर्वोक्तवत् **"भवदीयान् विलोक्य"** (पृ. 46 रा.भा.) इति वक्ष्यमाणवच् चात्रापि भवदीय-निर्देशोपपत्तेः।  
 **"किम् अकुर्वत"** [1।1] इति गूढाभिसन्धेः पृच्छतो धृतराष्ट्रस्य गूढाभिसन्धिः सञ्जयो धार्तराष्ट्र-हृदय-विदारणादिकम् एवम् अकथयत्।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
 </details>
 
@@ -176,6 +176,13 @@ O descendant of Bharata, Hrishîkesa (Krishna) thus addressed by Gudâkesa (Arju
 
 हे भारत हे धृतराष्ट्र! हृषीकेशः हृषीकाणां ईशः स्वामी एवं पूर्वोक्तप्रकारेण गुडाकेशेन गुडाकायाः निद्रायाः ईशः गुडाकेशः तेन जितनिद्रेणार्जुनेन उक्तः सन् भाषितः सन् उभयोः सेनयोः चेत्यपरं सर्वेषां संपूर्णानां महीक्षितां राज्ञां चेत्यपरं भीष्मद्रोणप्रमुखतः भीष्मश्च द्रोणश्च भीष्मद्रोणौ भीष्मद्रोणयोः प्रमुखतः संमुखे रथोत्तमं सर्वेषां रथानां उत्तमः रथोत्तमः तं स्थापयित्वा इति एवं उवाच उक्तवान् । इतीति किम् । हे पार्थ हे अर्जुन ! त्वं एतान् कुरून् कुरुवं-
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.24॥** ततः किं प्रवृत्तमित्यपेक्षायां संजय उवाच **एवमिति।** गुडाका निद्रा तस्या ईशेन जितनिद्रेणार्जुनेनैवमुक्तः सन् हे भारत धृतराष्ट्र सेनयोर्मध्ये रथानामुत्तमम् रथं हृषीकेशः स्थापितवान्।
+
+</details>
+
 </details>
 </details>
 
@@ -230,17 +237,6 @@ Sanjaya said:—Thus spoken to by Gudakesa (one that has overcome sleep), O Bhar
 
 ॥1.24॥ एवमर्जुनवाक्यं श्रुत्वोभयोः सेनयोर्मध्ये रथमास्थाप्यार्जुनं प्रत्युवाच भगवान् इत्याह सञ्जयो द्वाभ्यां एवमुक्त इति। एवं गुडाकेशेन जितनिद्रेणार्जुनेन उक्तो हृषीकेशः उभयोः सेनयोर्मध्ये रथोत्तमं स्थापयित्वाऽर्जुनं प्रत्युवाच। हृषीकेशत्वात्तत्प्रेरकः स्वयमेवेति न विमनस्कत्वम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/24_evamukto_hRShIkes.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.24॥** ततः किं प्रवृत्तमित्यपेक्षायां संजय उवाच **एवमिति।** गुडाका निद्रा तस्या ईशेन जितनिद्रेणार्जुनेनैवमुक्तः सन् हे भारत धृतराष्ट्र सेनयोर्मध्ये रथानामुत्तमम् रथं हृषीकेशः स्थापितवान्।  
-  
-
 </details>
 
 </div>
@@ -340,7 +336,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.23. - 1.24. Sanjaya said O descendant of Bharata (Dhrtarastra) ! Thus instructed by Gudakesa (Arjuna), Hrsikesa halted the best chariot at a place in between the two armies, in front of Bhisma and Drona and of all the rulers of the earth; and the said: O son of Prtha! Behold these Kurus, assembled.
+[[२३-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -350,7 +346,7 @@ _धर्मस्य विजयोऽस्तु ; अधर्मस्य
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.24 एवम् thus; उक्तः addressed; हृषीकेशः Hrishikesha; गुडाकेशेन by Gudakesha (the coneror of sleep; Arjuna); भारत O Bharata (descendant of king Bharata; Dhritarashtra); सेनयोः of the armies; उभयोः of both; मध्ये in the middle; स्थापयित्वा having stationed; रथोत्तमम् best of chariots.No Commentary.
+1.24 एवम् thus; उक्तः addressed; हृषीकेशः Hrishikesha; गुडाकेशेन by Gudakesha (the coneror of sleep; Arjuna); भारत O Bharata (descendant of king Bharata; Dhritarashtra); सेनयोः of the armies; उभयोः of both; मध्ये in the middle; स्थापयित्वा having stationed; रथोत्तमम् best of chariots.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -457,9 +453,9 @@ Thus addressed by Gudâkesha[^18],Hrishîkesha,O Bhârata, having stayed that be
 
 Sanjaya said:
 
-Thus addressed by Guḍâkesha[^5],Hṛiṣhîkesha, O Bhârata, having stayed that best of chariots in the midst, between the two armies, (24)
+Thus addressed by Guḍâkesha[^5],Hṛiṣhîkesha, O Bhârata, having stayed that best of chariots in the midst, between the two armies, (24)
 
-**एवम्** thus ; **उक्तः** addressed; **हृषीकेशः** Hṛiṣhîkesha**; गुडाकेशेन = गुड़ाकायाः** **ईशेन** of sleep, by the lord; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle ; **स्थापयित्वा** having stayed; **रथोत्तमम्** = **रथानां उत्तमम्** of chariots, the best.
+**एवम्** thus ; **उक्तः** addressed; **हृषीकेशः** Hṛiṣhîkesha**; गुडाकेशेन = गुड़ाकायाः** **ईशेन** of sleep, by the lord; **भारत** O Bhârata; **सेनयोः** of the (two) armies; **उभयोः** (of) both; **मध्ये** in the middle ; **स्थापयित्वा** having stayed; **रथोत्तमम्** = **रथानां उत्तमम्** of chariots, the best.
 </details>
 </details>
 
@@ -475,15 +471,7 @@ Thus addressed by Guḍâkesha[^5],Hṛiṣhîkesha, O Bhârata, having staye
 
 <details><summary>रामसुखदासः - टीका</summary>
 
-1.24॥***व्याख्या--*'गुडाकेशेन'--'गुडाकेश'**शब्दके दो अर्थ होते हैं (1) **'गुडा'** नाम मुड़े हुएका है और **'केश'** नाम बालोंका है। जिसके सिरके बाल मुड़े हुए अर्थात् घुँघराले हैं उसका नाम **'गुडाकेश'** है। (2) **'गुडाका'** नाम निद्राका है और **'ईश'** नाम स्वामीका है। जो निद्राका स्वामी है अर्थात् निद्रा ले चाहे न ले--ऐसा जिसका निद्रापर अधिकार है, उसका नाम **'गुडाकेश'**है। अर्जुनके केश घुँघराले थे और उनका निद्रापर आधिपत्य था; अतः उनको **'गुडाकेश'** कहा गया है।  
-**'एवमुक्तः'--**जो निद्रा-आलस्यके सुखका गुलाम नहीं होता और जो विषय-भोगोंका दास नहीं होता, केवल भगवान्का ही दास (भक्त) होता है, उस भक्तकी बात भगवान् सुनते हैं; केवल सुनते ही नहीं, उसकी आज्ञाका पालन भी करते हैं। इसलिये अपने सखा भक्त अर्जुनके द्वारा आज्ञा देनेपर अन्तर्यामी भगवान् श्रीकृष्णने दोनों सेनाओंके बीचमें अर्जुनका रथ खड़ा कर दिया।  
-**'हृषीकेशः'--**इन्द्रियोंका नाम **'हृषीक'**है। जो इन्द्रियोंके ईश अर्थात् स्वामी हैं, उनको हृषीकेश कहते हैं। पहले इक्कीसवें श्लोकमें और यहाँ **'हृषीकेश'** कहनेका तात्पर्य है कि जो मन, बुद्धि, इन्द्रियाँ आदि सबके प्रेरक हैं सबको आज्ञा देनेवाले हैं, वे ही अन्तर्यामी भगवान् यहाँ अर्जुनकी आज्ञाका पालन करनेवाले बन गये हैं! यह उनकी अर्जुनपर कितनी अधिक कृपा है!  
-**'सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम्'--**दोनों सेनाओंके बीचमें जहाँ खाली जगह थी, वहाँ भगवान्ने अर्जुनके श्रेष्ठ रथको खड़ा कर दिया।  
-**'भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्'--**उस रथको भी भगवान्ने विलक्षण चतुराईसे ऐसी जगह खड़ा किया, जहाँसे अर्जुनको कौटुम्बिक सम्बन्धवाले पितामह भीष्म, विद्याके सम्बन्धवाले आचार्य द्रोण एवं कौरवसेनाके मुख्य-मुख्य राजालोग सामने दिखायी दे सकें।  
-**'उवाच पार्थ पश्यैतान्समवेतान्कुरुनिति'--'कुरु'**पदमें धृतराष्ट्रके पुत्र और पाण्डुके पुत्र--ये दोनों आ जाते हैं क्योंकि ये दोनों ही कुरुवंशी हैं। युद्धके लिये एकत्र हुए इन कुरुवंशियोंको देख-- ऐसा कहनेका तात्पर्य है कि इन कुरुवंशियोंको देखकर अर्जुनके भीतर यह भाव पैदा हो जाय कि हम सब एक ही तो हैं! इस पक्षके हों, चाहे उस पक्षके हों; भले हों, चाहे बुरे हों; सदाचारी हों, चाहे दुराचारी हों पर हैं सब अपने ही कुटुम्बी। इस कारण अर्जुनमें छिपा हुआ कौटुम्बिक ममतायुक्त मोह जाग्रत् हो जाय और मोह जाग्रत् होनेसे अर्जुन जिज्ञासु बन जाय, जिससे अर्जुनको निमित्त बनाकर भावी कलियुगी जीवोंके कल्याणके लिये गीताका महान् उपदेश किया जा सके-- इसी भावसे भगवान्ने यहाँ **पश्यैतान् समवेतान् कुरुन्' कहा है। नहीं तो भगवान् **'पश्यैतान् धार्तराष्ट्रान् समानिति'--** ऐसा भी कर सकते थे; परन्तु ऐसा कहनेसे अर्जुनके भीतर युद्ध करनेका जोश आता; जिससे गीताके प्राकट्यका अवसर ही नहीं आता! और अर्जुनके भीतरका प्रसुप्त कौटुम्बिक मोह भी दूर नहीं होता, जिसको दूर करना भगवान् अपनी जिम्मेवारी मानते हैं। जैसे कोई फोड़ा हो जाता है तो वैद्यलोग पहले उसको पकानेकी चेष्टा करते हैं और जब वह पक जाता है, तब उसको चीरा देकर साफ कर देते हैं; ऐसे ही भगवान् भक्तके भीतर छिपे हुए मोहको पहले जाग्रत् करके फिर उसको मिटाते हैं। यहाँ भी भगवान् अर्जुनके भीतर छिपे हुए मोहको '**कुरुन् पश्य'**कहकर जाग्रत् कर रहे हैं, जिसको आगे उपदेश देकर नष्ट कर देंगे।  
-  
-अर्जुनने कहा था कि 'इनको मैं देख लूँ'**'निरीक्षे'**(1। 22) **'अवेक्षे'** (1। 23); अतः यहाँ भगवान्को **'पश्य'** (तू देख ले)--ऐसा कहनेकी जरूरत ही नहीं थी। भगवान्को तो केवल रथ खड़ा कर देना चाहिये था। परन्तु  
-भगवान्ने रथ खड़ा करके अर्जुनके मोहको जाग्रत् करनेके लिये ही **'कुरुन् पश्य'** (इन कुरुवंशियोंको देख)--ऐसा कहा है।**
+[[२५-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>तेजोमयानन्दः - अनुवादः</summary>

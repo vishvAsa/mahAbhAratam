@@ -486,6 +486,12 @@ Greed: a desire to appropriate the property of another. Activity: action in gene
 
 लोभ इति । लोभः शास्त्रेण प्राप्तत्यागानामत्यागः । तथा शास्त्रेण निषिद्धपरिग्रहणपरिग्रहश्च । प्रवृत्तिः प्रकर्षेण वर्तनं चेष्टा स्वभावतः । आरम्भः कर्मणां लौकिकवैदिकानाम् । अशमः क्रोधहर्षादिसाम्यम्, तदभावः । स्पृहेच्छा ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥14.12॥ किंच **-- लोभ इति।** लोभो धनाद्यागमे बहुधा जायमानेऽपि पुनः पुनर्वर्धमानोऽभिलाषः; प्रवृत्तिर्नित्यं कुर्वद्रूपता; कर्मणामारम्भो गृहादिनिर्माणोद्यमः; अशमः इदं कृत्वा इदं करिष्यामीत्यादिसंकल्पविकल्पानुपरमः; स्पृहा उच्चावचेषु दृष्टमात्रेषु वस्तुष्वितस्ततो जिघृक्षा; रजसि प्रवृद्धे सति एतानि लिङ्गानि जायन्ते। एतैर्लिङ्गै रजोगुणस्य वृद्धिं विद्यादित्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -493,11 +499,6 @@ Greed: a desire to appropriate the property of another. Activity: action in gene
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥14.12॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Greed or the desire not to spend, useless activity, performance of Kamya Karma, absence of peacefulness, eagerness to gain more, these grow when Rajas is increased, O the best of Bharatas.
@@ -534,6 +535,11 @@ Greed or the desire not to spend, useless activity, performance of Kamya Karma, 
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[१३-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 लोभः प्रवृत्तिरारम्भः कर्मणामशमश्च तृट् ।  
@@ -555,16 +561,6 @@ Greed or the desire not to spend, useless activity, performance of Kamya Karma, 
 
 ॥14.12॥ एवं सत्त्वज्ञानमुक्त्वा रजोज्ञानरूपमाह -- लोभ इति। लोभो भगवत्सेवार्थं स्वेच्छया दत्ताप्तव्यवहारयोगद्रव्ये सत्यपि लौकिकासक्त्या पुनर्द्रव्येच्छयेतस्ततो मनोधावनेन तद्यत्नादिकरणे प्रवृत्तिः क्रियाकरणम्। आरम्भः कर्मणां लौकिकस्वोपभोग्यवस्तुकरणम्; अशमः अशान्तिःप्रातरिदं कर्त्तव्यमद्येदं कृतं इत्यादिविचारेण चित्तोद्वेगः; स्पृहा स्वायोग्यवस्तुन्यपीच्छा; रजसि विवृद्धे एतानि जायन्ते। एतदुत्पत्तौ रजोविवृद्धिं विद्यादित्यर्थः। भरतर्षभ इति सम्बोधनं राज्याद्यर्थस्पृहाभावेनैतद्दोषराहित्याय।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/14_guNa-traya-vibhAga-y/12_lobhaH_pravRttirA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥14.12॥ किंच **-- लोभ इति।** लोभो धनाद्यागमे बहुधा जायमानेऽपि पुनः पुनर्वर्धमानोऽभिलाषः; प्रवृत्तिर्नित्यं कुर्वद्रूपता; कर्मणामारम्भो गृहादिनिर्माणोद्यमः; अशमः इदं कृत्वा इदं करिष्यामीत्यादिसंकल्पविकल्पानुपरमः; स्पृहा उच्चावचेषु दृष्टमात्रेषु वस्तुष्वितस्ततो जिघृक्षा; रजसि प्रवृद्धे सति एतानि लिङ्गानि जायन्ते। एतैर्लिङ्गै रजोगुणस्य वृद्धिं विद्यादित्यर्थः।
-
 </details>
 
 </div>

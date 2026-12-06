@@ -228,11 +228,6 @@ Sanjaya said: “MaDhu-sudhana (Bhagavaan Sri-Krishna, who killed the demon Madh
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-॥2.1॥ No such translation is available. Translation starts from 2.10
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥2.1॥ अहिंसा परमो धर्मो भिक्षाशनं चेत्य्-एवं-लक्षणया बुद्ध्या युद्ध-वैमुख्यम् अर्जुनस्य श्रुत्वा  
@@ -348,6 +343,13 @@ To him who was thus overcome with pity and afflicted, and whose eyes were full o
 श्रीः । हे धृतराष्ट्र ! मधुसूदनः मधुं मधुनामानं दैत्यं सूदयतीति मधुसूदनः श्रीकृष्णः तं अर्जुनं प्रति इदं वक्ष्यमाणं वाक्यं उवाच उक्तवान् । कथंभूतं तम् । कृपया दयया आविष्टं व्याप्तम् । पुनः कथंभूतं तम् । अश्रुपूर्णाकुलेक्षणं अश्रुभिः पूर्णे आकुले व्याकुले ईक्षणे नेत्रे यस्य सः अश्रुपूर्णाकुलेक्षणः तम् । पुनः कथंभूतं तम् । तथा उक्तप्रकारेण विषीदंतं विषीदतीति विषीदन् तम् ।  
 हे मधुसूदन हे मधुदैत्यारिसूदन ! अहं संख्ये संग्रामे भीष्मं पितामहं चेत्यपरं द्रोणं गुरुं इषुभिः बाणैः कथं योत्स्यामि कथं युद्धं करोमि ? अपि तु न करिष्यामि । कथंभूतौ भीष्मद्रोणौ पूजाहौं पूजायां अर्हौ योग्यौ स्तः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.1॥ ततः किं वृत्तमित्यपेक्षायां संजय उवाच  **तं तथेति।** अश्रुभिः पूर्णे आकुले ईक्षणे यस्य तम्। तथोक्तप्रकारेण विषीदन्तमर्जुनं प्रति मधुसूदन इदं वाक्यमुवाच।
+
+</details>
+
 </details>
 </details>
 
@@ -416,17 +418,6 @@ Sanjaya said :—To him (Arjuna), thus overcome with pity, with eyes dimmed with
 
 ॥2.1॥ श्रीकृष्णाय नमः॥ शोकसागरसम्मग्नं पार्थं स्वीयत्वभावतः। कृष्णः स्वसाङ्ख्ययोगाभ्यामुज्जहार दयापरः॥ पूर्वाध्याये शोकसंविग्नमानसोऽर्जुनः सशरं चापमुत्सृज्योपाविशदित्युक्तम् ततः किं जातमित्याकांक्षायां सञ्जय आह तथेति। तमर्जुनमाविष्टं स्वस्मिन् अश्रुभिः पूर्णे आकुले ईक्षणे यस्य तं तथा विषीदन्तं पूर्वोक्तप्रकारेण खिद्यन्तं मधुसूदनः सर्वमारणसमर्थः कृपया इदं वाक्यमग्रे उच्यमानमुवाच।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/01_tan_tathA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-  
-॥2.1॥ ततः किं वृत्तमित्यपेक्षायां संजय उवाच  **तं तथेति।** अश्रुभिः पूर्णे आकुले ईक्षणे यस्य तम्। तथोक्तप्रकारेण विषीदन्तमर्जुनं प्रति मधुसूदन इदं वाक्यमुवाच।  
-
 </details>
 
 </div>
@@ -552,7 +543,7 @@ _आत्मगुणाः_
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.1 तम् to him; तथा thus; कृपया with pity; आविष्टम् overcome; अश्रुपूर्णाकुलेक्षणम् with eyes filled with tears and agitated; विषीदन्तम् despondent; इदम् this; वाक्यम् speech; उवाच spoke; मघुसूदनः Madhusudana.No commentary.
+2.1 तम् to him; तथा thus; कृपया with pity; आविष्टम् overcome; अश्रुपूर्णाकुलेक्षणम् with eyes filled with tears and agitated; विषीदन्तम् despondent; इदम् this; वाक्यम् speech; उवाच spoke; मघुसूदनः Madhusudana.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -609,9 +600,9 @@ To him thus with pity overcome, with smartingbrimming eyes, despondent, Madhusû
 
 **Saṅjaya said:**
 
-To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words : (1)
+To him thus with pity overcome, with smarting brimming eyes, despondent, Madhusûdana spake these words : (1)
 
-**तं** to him; **तथा** thus; **कृपया** with pity; **आविष्टम्** penetrated; **अश्रुपूर्णाकुलेक्षणम् = अश्रुभिः पूर्णे च आकुले च ईक्षणे यस्य तंः** with tears, filled, and, restless (smarting), and, (two) eyes, whose, him; **विषीदतं** (to the) despondent; **इदं** this; **वाक्यम्** speech; **उवाच** spake; **मधुसूदनः** Madhusûdana.
+**तं** to him; **तथा** thus; **कृपया** with pity; **आविष्टम्** penetrated; **अश्रुपूर्णाकुलेक्षणम् = अश्रुभिः पूर्णे च आकुले च ईक्षणे यस्य तंः** with tears, filled, and, restless (smarting), and, (two) eyes, whose, him; **विषीदतं** (to the) despondent; **इदं** this; **वाक्यम्** speech; **उवाच** spake; **मधुसूदनः** Madhusûdana.
 </details>
 </details>
 

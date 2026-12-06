@@ -307,6 +307,12 @@ Arjuna said: Having seen this Thy gentle human form, O Janârdana, now I have gr
 
 अनवधिकातिशयसौन्दर्यसौकुमार्यादिभिस्तवैवासाधारणं मनुष्यत्वसंस्थानमधिगतमतिसौम्यमिदं रूपं दृष्ट्वा इदानीं सचेताः प्रसन्नचित्तः संवृत्तोऽस्मि, प्रकृतिं भयन्यारअहित्येन स्वास्थ्यं च गतोऽस्मि ॥ स्वकृतस्यानुग्रहस्यातिदुर्लभत्वं दर्शयन्
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.51॥ ततो निर्भयः सन्नर्जुन उवाच **-- दृष्ट्वेति।** सचेताः प्रसन्नचित्त इदानीं संवृत्तः जातोऽस्मि। प्रकृतिं स्वास्थ्यं च प्राप्तोऽस्मि। शेषं स्पष्टम्।
+
+</details>
 </details>
 
 </div>
@@ -314,11 +320,6 @@ Arjuna said: Having seen this Thy gentle human form, O Janârdana, now I have gr
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.51॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>जयतीर्थः - न्यायदीपिका</summary>
 
 ॥ ननु "दृष्ट्वेदं मानुषं रूपं "इति कृष्णरूपस्य मानुषत्वोक्तेः कथं नावरत्वमित्यत आह ॥ किञ्चिदिति ॥ अन्यथोदाहृतवाक्यविरोधः स्यादित्यर्थः ॥
@@ -410,16 +411,6 @@ A. If it be asked why the awful form was displayed, the Lord tells him of the gr
 
 ॥11.51॥ दर्शितस्वरूपं दृष्ट्वाऽर्जुनो विज्ञापयति -- दृष्ट्वेति। हे जनार्दन अविद्यानाशक इदं पुरतो दृश्यमानं मानुषं मनुष्यैर्द्रष्टुं योग्यं सौम्यं दयापरीतं दयायुक्तं तव रूपं दृष्ट्वा इदानीमधुना सचेताः सावधानचित्तः संवृत्तः जातोऽस्मि। प्रकृतिं भक्तिरूपां गतः प्राप्तोऽस्मि (च)।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/51_dRShTvedam_mAnuSh.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.51॥ ततो निर्भयः सन्नर्जुन उवाच **-- दृष्ट्वेति।** सचेताः प्रसन्नचित्त इदानीं संवृत्तः जातोऽस्मि। प्रकृतिं स्वास्थ्यं च प्राप्तोऽस्मि। शेषं स्पष्टम्।
-
 </details>
 
 </div>

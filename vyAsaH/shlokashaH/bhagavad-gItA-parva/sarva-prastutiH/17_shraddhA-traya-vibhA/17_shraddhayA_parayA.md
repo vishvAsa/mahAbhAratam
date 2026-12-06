@@ -283,6 +283,12 @@ Threefold : having respectively to do with the three seats—body, speech, and m
 
 श्रद्धयेति । श्रद्धयाऽऽस्तिक्यबुद्ध्या परया प्रकृष्टया तप्तमार्जितं त्रिविधं तपः कायिकादि नरैः पुरुषैः फलनिरपेक्षैर्युक्तैः सात्त्विकमित्यभिधीयते ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.17॥ तदेवं शरीरवाङ्मनोभिर्निर्वर्त्यं त्रिविधं तपो दर्शितम्। त्रिविधस्यापि तपसः सात्त्विकादिभेदेन त्रैविध्यमाह **-- श्रद्धयेति त्रिभिः।** त्रिविधमपि तपः श्रेष्ठया श्रद्धया फलाकाङ्क्षाशून्यैर्युक्तैरेकाग्रचित्तैर्नरैस्तप्तं तत्सात्त्विकं कथयन्ति।
+
+</details>
 </details>
 
 </div>
@@ -290,11 +296,6 @@ Threefold : having respectively to do with the three seats—body, speech, and m
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/17_shraddhayA_parayA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.17॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Such three-fold Tapas practised with intense faith by men not desiring the fruits and constant in Yoga, they declare to be Sâtvika.
@@ -337,6 +338,11 @@ V. Yoga: is offering one's acts to the Lord and performing the duties with devot
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -353,16 +359,6 @@ V. Yoga: is offering one's acts to the Lord and performing the duties with devot
 
 ॥17.17॥ एवं शारीरादित्रैविध्यं तपस उक्त्वा सात्त्विकादिभेदत्रैविध्यमाह -- श्रद्धयेति। तत्तपः त्रिविधं शारीरादिकं; परया श्रद्धया अनन्यादरेण; अफलाकाङ्क्षिभिः फलापेक्षारहितैः युक्तैः शास्त्राज्ञाकारिभिः तप्तं सात्त्विकं परिचक्षते कथयन्ति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/17_shraddhayA_parayA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.17॥ तदेवं शरीरवाङ्मनोभिर्निर्वर्त्यं त्रिविधं तपो दर्शितम्। त्रिविधस्यापि तपसः सात्त्विकादिभेदेन त्रैविध्यमाह **-- श्रद्धयेति त्रिभिः।** त्रिविधमपि तपः श्रेष्ठया श्रद्धया फलाकाङ्क्षाशून्यैर्युक्तैरेकाग्रचित्तैर्नरैस्तप्तं तत्सात्त्विकं कथयन्ति।
-
 </details>
 
 </div>

@@ -283,6 +283,12 @@ Given to one, etc : to one who cannot return the good, or to one from whom, thou
 
 दातव्यमिति । दातव्यमिति यद्दानं दीयते हिरण्यादि अनुपकारिणेऽनुपकाराय देशे पुण्यदेशे कालेऽयनसंक्रान्त्यादौ पात्रे षडङ्गवेदविदादौ तद्दानं सात्त्विकं स्मृतम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥17.20॥ पूर्वं प्रतिज्ञातमेव दानस्य त्रैविध्यमाह **-- दातव्यमिति।** दातव्यमित्येवं निश्चयेन यद्दानं दीयते; अनुपकारिणे,प्रत्युपकारासमर्थाय। देशे कुरुक्षेत्रादौ; काले ग्रहणादौ; पात्रे चेति देशकालादिसाहचर्यात्सप्तमी प्रयुक्ता। पात्रभूताय तपःश्रुतादिसंपन्नाय ब्राह्मणायेत्यर्थः। यद्वा पात्र इति चतुर्थ्येवैषा। पात्रे इति तृजन्तं। रक्षकायेत्यर्थः। स हि सर्वस्मादापद्गणाद्दातारं पातीति। यदेवंभूतं दानं तत्सात्त्विकम्।
+
+</details>
 </details>
 
 </div>
@@ -290,11 +296,6 @@ Given to one, etc : to one who cannot return the good, or to one from whom, thou
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/17_shraddhA-traya-vibhA/20_dAtavyamiti_yaddA.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥17.20॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The giving with the belief that charitable gifts ought to be made, and that, to one from whom no return is expected, and that too, at the proper place and time and to the worthy recipient—that gift is known to be Sâtvika.
@@ -325,6 +326,11 @@ The giving with the belief that charitable gifts ought to be made, and that, to 
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[२२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -341,16 +347,6 @@ The giving with the belief that charitable gifts ought to be made, and that, to 
 
 ॥17.20॥ अथ पूर्वप्रतिज्ञातदानत्रैविध्यमाह -- दातव्यमिति। धनं मूलमनर्थानां इत्यादिवाक्यैः सञ्चितानर्थकारित्वज्ञानपूर्वकदत्तेष्टभक्त्यादिसाधकत्वज्ञानेन दातव्यमिति ज्ञात्वा अनुपकारिणे प्रत्युपकारासमर्थाय दीनायसीदत्कुटुम्बेभ्यः इत्याद्युक्तधर्मविशिष्टाय यद्दानं दीयते; देशे कुरुक्षेत्रादौ ग्रहणादौ चकारेण अकाले विवाहाद्युपस्थितौ याचमानाय पात्रे वेदविशारदाय चकारेण अपात्रे बुभुक्षिताय यत्तद्दानं सात्त्विकं स्मृतं प्रसिद्धमित्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/17_shraddhA-traya-vibhA/20_dAtavyamiti_yaddA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥17.20॥ पूर्वं प्रतिज्ञातमेव दानस्य त्रैविध्यमाह **-- दातव्यमिति।** दातव्यमित्येवं निश्चयेन यद्दानं दीयते; अनुपकारिणे,प्रत्युपकारासमर्थाय। देशे कुरुक्षेत्रादौ; काले ग्रहणादौ; पात्रे चेति देशकालादिसाहचर्यात्सप्तमी प्रयुक्ता। पात्रभूताय तपःश्रुतादिसंपन्नाय ब्राह्मणायेत्यर्थः। यद्वा पात्र इति चतुर्थ्येवैषा। पात्रे इति तृजन्तं। रक्षकायेत्यर्थः। स हि सर्वस्मादापद्गणाद्दातारं पातीति। यदेवंभूतं दानं तत्सात्त्विकम्।
-
 </details>
 
 </div>
@@ -466,7 +462,7 @@ That alms given to one who does nothing in return, believing that a gift ought t
 
 That alms given to one who does nothing in return, believing that a gift ought to be made, in a fit place and time, to a worthy person, that alms is accounted pure.(20)
 
-**दातव्याम्** onght to be given; **इति** thus; **यत्** that; **दानं** gift; **दीयते** is given; **अनुपकारिणे** to the non-requiting; **देशे** in place: **काले** in time; **च** and; **पात्रे** in a right person and **तत्** that; **धने** gift; **सात्विकं**sâtvic; **स्मृतं** is remembered.
+**दातव्याम्** onght to be given; **इति** thus; **यत्** that; **दानं** gift; **दीयते** is given; **अनुपकारिणे** to the non-requiting; **देशे** in place: **काले** in time; **च** and; **पात्रे** in a right person and **तत्** that; **धने** gift; **सात्विकं**sâtvic; **स्मृतं** is remembered.
 </details>
 </details>
 

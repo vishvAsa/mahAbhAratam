@@ -28,9 +28,9 @@ title = "44 उत्सन्नकुलधर्माणाम्"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/44_utsannakuladharmA.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -132,6 +132,13 @@ We have heard, O Janârdana, that necessary is the dwelling in hell of the men w
 
 उत्सन्नेति । भो जनार्दन ! उत्सन्नकुलधर्माणां विनष्टकुलवर्णाश्रमादिधर्माणां मनुष्याणां नरके नियतं नियमेन वासो भवतीत्यनु वारंवारं व्यासादिभ्यः शुश्रुम श्रुतवन्तो वयम् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.44॥** उत्सन्नेति । उत्सन्नाः कुल-धर्मा येषाम् इति उत्सन्न-जाति-धर्मानाम् अप्य् उपलक्षणम् । अनुशुश्रुम श्रुतवन्तो वयम् । प्रायश्चित्तम् अकुर्वाणाः पापेषु निरता नराः । अपशात्-तापिनः कष्टान् निरयान् यान्ति दारुणान् ॥ इत्य् आदि वचनेभ्यः ॥४३॥
+
+</details>
+
 </details>
 </details>
 
@@ -184,16 +191,6 @@ We have heard, O Janârdana, that necessary is the dwelling in hell of the men w
 
 ॥1.44॥ एवं सर्वधर्मलोपात्सर्वेषां नरकलोको भवतीत्याह उत्सन्नकुलधर्माणामिति। हे जनार्दन उत्सन्नकुलधर्माणां मनुष्याणां नियतं नरके वासो भवतीति वयमनुशुश्रुम श्रुतवन्त इत्यर्थः। जनार्दनेति सम्बोधनेन त्वत्सम्बन्धरहितास्तथा भवन्ति अविद्यासम्बन्धादिति ज्ञापितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/44_utsannakuladharmA.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.44॥** उत्सन्नेति । उत्सन्नाः कुल-धर्मा येषाम् इति उत्सन्न-जाति-धर्मानाम् अप्य् उपलक्षणम् । अनुशुश्रुम श्रुतवन्तो वयम् । प्रायश्चित्तम् अकुर्वाणाः पापेषु निरता नराः । अपशात्-तापिनः कष्टान् निरयान् यान्ति दारुणान् ॥ इत्य् आदि वचनेभ्यः ॥४३॥
-
 </details>
 
 </div>
@@ -300,7 +297,7 @@ _धर्मस्य जयोऽस्तु ; अधर्मस्य न�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.44 उत्सन्नकुलधर्माणाम् whose family religious practices are destroyed; मनुष्याणाम् of the men; जनार्दन O Janardana; नरके in hell; अनियतं for unknown period; वासः dwelling; भवति is; इति thus; अनुशुश्रुम we have heard.No Commentary.
+1.44 उत्सन्नकुलधर्माणाम् whose family religious practices are destroyed; मनुष्याणाम् of the men; जनार्दन O Janardana; नरके in hell; अनियतं for unknown period; वासः dwelling; भवति is; इति thus; अनुशुश्रुम we have heard.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -332,9 +329,9 @@ The abode of the men whose family customs\*[^23]are extinguished, O Jar ârdana,
 
 <details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
 
-The abode of the men whose family customs are extinguished, . O Janârdana, is everlastingly in hell. Thus have we heard. (44)
+The abode of the men whose family customs are extinguished, . O Janârdana, is everlastingly in hell. Thus have we heard. (44)
 
-** उत्सन्नकुलधर्माणां = उत्सन्नः कुलस्य धर्मः येषां ते** destroyed, of the family, customs, of whom, they; **मनुष्याणां** of men; **जनार्दन** O Janârdana; **नरके** in hell; **नियतं** fixed; **वासः** dwelling;**भवति** is; **इति** thus; **अनुशुश्रुम** we have heard.
+** उत्सन्नकुलधर्माणां = उत्सन्नः कुलस्य धर्मः येषां ते** destroyed, of the family, customs, of whom, they; **मनुष्याणां** of men; **जनार्दन** O Janârdana; **नरके** in hell; **नियतं** fixed; **वासः** dwelling;**भवति** is; **इति** thus; **अनुशुश्रुम** we have heard.
 </details>
 </details>
 

@@ -313,6 +313,12 @@ Each to his own duty: as ordained according to his nature. Man: he who is qualif
 
 स्वे स्व इति । स्वकीये कर्मण्यभिरतः सिद्धिं यथा विन्दति तच्छृणु ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.45॥ एवंभूतस्य ब्राह्मणादिकर्मणो ज्ञानहेतुत्वमाह **-- स्वे स्व इति।** स्वस्वाधिकारविहितकर्मण्यभिरतः परिनिष्ठितो नरः संसिद्धिं ज्ञानयोग्यतां लभते। कर्मणां ज्ञानप्राप्तिप्रकारमाह **-- स्वकर्मेति सार्धेन।** स्वकर्मपरिनिष्ठितो यथा येन प्रकारेण तत्त्वज्ञानं लभते तं प्रकारं श्रृणु।
+
+</details>
 </details>
 
 </div>
@@ -320,11 +326,6 @@ Each to his own duty: as ordained according to his nature. Man: he who is qualif
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/45_sve_sve.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.45॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Man attains the highest object (mukti), each being devoted to his own peculiar duty. How man firm in his own duty attains to the goal, that listen thou.
@@ -357,6 +358,11 @@ V. Every one is expected to stick to the post of duty devolving upon him, and by
 
 [[अग्रे व्याख्यातम्]]
 </details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+[[६०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -377,24 +383,9 @@ V. Every one is expected to stick to the post of duty devolving upon him, and by
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/45_sve_sve.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.45॥ एवंभूतस्य ब्राह्मणादिकर्मणो ज्ञानहेतुत्वमाह **-- स्वे स्व इति।** स्वस्वाधिकारविहितकर्मण्यभिरतः परिनिष्ठितो नरः संसिद्धिं ज्ञानयोग्यतां लभते। कर्मणां ज्ञानप्राप्तिप्रकारमाह **-- स्वकर्मेति सार्धेन।** स्वकर्मपरिनिष्ठितो यथा येन प्रकारेण तत्त्वज्ञानं लभते तं प्रकारं श्रृणु।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/18_moxa-saMnyAsa-yogaH/45_sve_sve.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
-
-<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
-
-नो चोम्मेन्त्
-</details>
 
 <details><summary>बलदेवः (गीताभूषणम्)</summary>
 

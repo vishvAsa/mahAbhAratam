@@ -116,6 +116,33 @@ The clause, restricting of diet, applies to all the three types of persons devot
 
 All these, according to their liking and capacity are engaged in performing the various kinds of Karma Yoga beginning from the sacrifice of material objects to the control of breath. They know and are devoted to sacrifices comprising obligatory and occasional rituals preceded by the performance of 'the great sacrifices' (Panca-Maha-Yajna), as alluded to in 'Creating men along with the sacrifices' (3.10). Because of this only, their sins are done away with.
 </details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+किम् एतेषाम् उच्चावच--कर्म-योग-भेद-निष्ठानाम् अवान्तर-फल-भेदो ऽस्ति,  
+किं प्राणायाम-निष्ठानां यज्ञादिकं त्याज्यम् --  
+इति शङ्का-द्वयं निराक्रियते **सर्वे ऽपीति** श्लोकेन।
+
+**स्व-समीहितेष्व्** इति वचनाद् अविशिष्ट-फलतया विकल्पे न्याय्ये  
+तत्तत्-सामर्थ्याद्य्-अनुसारिणी स्वेच्छैव हि विशेष-नियामिकेति सूचितम्।  
+सामान्यस्य यज्ञ-शब्दस्यासङ्कोच-प्रदर्शनाय **सह-यज्ञैर्** इत्यादिकम् उक्तम्।
+
+**यज्ञ-क्षपित-कल्मषाः, यज्ञ-शिष्टामृत-भुज** इत्याभ्यां
+
+> यज्ञ-शिष्टाशिनः सन्तो मुच्यन्ते सर्व-किल्बिषैः \[3।13\]
+
+इत्यादि-प्रागुक्त-प्रत्यभिज्ञानात्  
+तत्-प्रकरणे च यज्ञ-शिष्टाशनस्य शरीर-यात्रार्थत्व-प्रपञ्चनात्  
+तत्-स्मरणायोक्तं -- **यज्ञ-शिष्टामृतेन शरीर-धारणं कुर्वन्त एवेति**।  
+प्राणायामादिषु निष्ठावताम् अपि नित्यत्वादिना यज्ञादिकम् अवश्य-कार्यम् इत्य् अपि सिद्धम्।  
+एव-कारेण नैवं-विध--शरीर-धारणादि-व्यापार आत्मावलोकन-विरोधी, किन्तूपयुक्त इत्य् अभिप्रेतम्।  
+**व्यापृता** इति -- अन्यथा व्यापार एवाशक्य इति भावः।
+
+> ब्रह्मैव तेन गन्तव्यम् \[4।24\]
+
+इति पूर्व-व्याख्यात-तुल्यार्थत्वाद्  
+उपसंहार-स्थं **सनातनं ब्रह्म यान्तीत्य्** एतद् अपि व्याख्यातम्।
+</details>
 </details>
 </details>
 
@@ -501,6 +528,12 @@ Moreover,
 वायुं जुह्वति रेचककाले अपानं प्राणेन एकीकुर्वंति । तथा प्राणापानगतीः प्राणश्च अपानश्च प्राणापानौ प्राणापानयोः गतयः ऊर्ध्वाऽधोगतयः प्राणापानगतयः ताः रुद्ध्वा कुंभकाख्यं प्राणायामं कृत्वा रेचककाले अपानवायुं प्राणवायौ जुह्वति एकीकुर्वंति। अयं प्राणायामंयज्ञः ।  
 यज्ञशिष्टेति । यज्ञशिष्टामृतभुजः यज्ञान् कृत्वा पश्चात् शिष्टं यज्ञशिष्टं यज्ञशिष्टमेव अमृतं अमृतरूपं अन्नं यज्ञशिष्टामृतं यज्ञशिष्टामृतं भुंजंति ते सनातनं नित्यं ब्रह्म यांति ज्ञानद्वारेण प्राप्नुवंति । अयं अल्पसुखः लोकः मनुष्यलोकः अयज्ञस्य नास्ति यज्ञो यस्य सः अयज्ञः तस्य यज्ञानुष्ठानशून्य̍स्य नास्ति । हे कुरुसत्तम ! अन्यः परलोकः कुतः। अतः हेतोः यज्ञाः सर्वथा कर्त्तव्याः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥4.29॥ किंच **अपान इति।** अपाने अधोवृत्तौ प्राणमूर्ध्ववृत्तिं पूरकेण जुह्वति पूरककाले प्राणमपानेनैकीकुर्वन्ति। तथा कुम्भकेन प्राणापानयोरूर्ध्वाधोगती रुद्ध्वा रेचककालेऽपानं प्राणे जुह्वति। एवं पूरककुम्भकरेचकैः प्राणायामपरायणा अपरे इत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -591,6 +624,11 @@ V. This describes the state of Kumbhaka when those practising Yoga or controllin
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[३०-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 इति । नच अतिशयोक्तिमात्रमेतत् यतो मुनिनैव मोक्षधर्मेषु  
@@ -646,16 +684,6 @@ V. This describes the state of Kumbhaka when those practising Yoga or controllin
 
 ॥4.29॥ अपरे योगिनोऽपानेऽधस्स्थे प्राणं ऊर्ध्वस्थं पूरकविधिना जुह्वति। तथा अपरे रेचकविधिना अपानं प्राणे। कुम्भकविधिना प्राणापानयोर्गतिनिरोधं कृत्वा प्राणायामपराः ईश्वरचिन्तननिष्ठा भवन्ति।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/04_jnAna-yogaH_brahmArp/29_apAne_juhvati.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥4.29॥ किंच **अपान इति।** अपाने अधोवृत्तौ प्राणमूर्ध्ववृत्तिं पूरकेण जुह्वति पूरककाले प्राणमपानेनैकीकुर्वन्ति। तथा कुम्भकेन प्राणापानयोरूर्ध्वाधोगती रुद्ध्वा रेचककालेऽपानं प्राणे जुह्वति। एवं पूरककुम्भकरेचकैः प्राणायामपरायणा अपरे इत्यर्थः।
-
 </details>
 
 </div>
@@ -912,7 +940,7 @@ incoming breaths, solely absorbed in the control of breathing[^108] (29)
 
 Yet others pour as sacrifice the outgoing breath in the incoming, and the incoming in the outgoing, restraining the flow of the outgoing and incoming breaths, solely absorbed in the control of breathing; (29)
 
-**अपाने** in incoming breath; **जुह्वति** sacrifice; **प्राणं** outgoing breath; **प्राणे** in outgoing breath; **अपानं** incoming breath; **तथा** thus; **अपरे** others; **प्राणापानगती = प्राणस्य च अपानस्य च गती,** of prâṇa, and, of apâna, (the two) courses; **रुद्धा** having restrained; **प्राणायामपरायणाः = प्राणायामः परायणं येषां ते** prâṇâyâma, final refuge, whose, they.
+**अपाने** in incoming breath; **जुह्वति** sacrifice; **प्राणं** outgoing breath; **प्राणे** in outgoing breath; **अपानं** incoming breath; **तथा** thus; **अपरे** others; **प्राणापानगती = प्राणस्य च अपानस्य च गती,** of prâṇa, and, of apâna, (the two) courses; **रुद्धा** having restrained; **प्राणायामपरायणाः = प्राणायामः परायणं येषां ते** prâṇâyâma, final refuge, whose, they.
 </details>
 </details>
 

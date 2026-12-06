@@ -355,6 +355,12 @@ But,
 स्थम् । पुनः कथंभूतम् । सचराचरं चरंति ते चराः जंगमादयः न चरंति ते अचराः स्थावरादयः चराश्च अचराश्च चराचराः चराचरैः सहितं सचराचरम् । किंच यत् अन्यदपि ऽ इमे भीष्मद्रोणकर्णादयः मां जयेयुः अथवा अहं एतान् सर्वान् जयेमऽ इत्यादि द्रष्टुं इच्छसि तदपि सर्वं इहैव मम देहे पश्येत्यन्वयः । कार्पण्यं मा कुरु इत्यर्थः ।  
 ततः किम् ? इत्यपेक्षायां धृतराष्ट्रं प्रति संजयः उवाच इति आह । एवमुक्त्वेति । हे राजन् ! हे धृतराष्ट्र ! एवं उक्तप्रकारेण उक्त्वा सानुग्रहं ऽदिव्यं ददामि ते चक्षुःऽ
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.7॥ किंच **-- इहेति।** तत्र तत्र परिभ्रमता वर्षकोटिभिरपि द्रष्टुमशक्यं कृत्स्नमपि चराचरसहितं जगदिहास्मिन्मम देहेऽवयवरूपेणैकत्रैव स्थितमद्याधुनैव पश्य। यच्चान्यज्जगदाश्रयभूतं कारणस्वरूपम्। जगतश्चावस्थाविशेषादिकम्। जयपराजयादिकं च यदप्यन्यद्द्रष्टुमिच्छसि तत्सर्वं पश्य।
+
+</details>
 </details>
 
 </div>
@@ -362,11 +368,6 @@ But,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.7॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Here, in My body, behold to-day all the world with the moving and unmoving standing together in one place, O Gudakesa; and (behold) what else thou desirest to see.
@@ -438,16 +439,6 @@ Here, in My body, behold to-day all the world with the moving and unmoving stand
 
 </div>
 
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.7॥ किंच **-- इहेति।** तत्र तत्र परिभ्रमता वर्षकोटिभिरपि द्रष्टुमशक्यं कृत्स्नमपि चराचरसहितं जगदिहास्मिन्मम देहेऽवयवरूपेणैकत्रैव स्थितमद्याधुनैव पश्य। यच्चान्यज्जगदाश्रयभूतं कारणस्वरूपम्। जगतश्चावस्थाविशेषादिकम्। जयपराजयादिकं च यदप्यन्यद्द्रष्टुमिच्छसि तत्सर्वं पश्य।
-
-</details>
-
-</div>
-
 <div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/11_vishva-rUpa-darshana/07_ihaikastha~n_jaga.md">
 
 <details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
@@ -472,7 +463,7 @@ Here, in My body, behold to-day all the world with the moving and unmoving stand
 
 <details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
 
-किंच-इहैकस्थमिति । इहास्मिन्मम देहे तत्राप्येकस्थम् एकस्मिन्नवयवदेशे स्थितं कृत्स्नं सचराचरं जङ्गमस्थावरसहितं जगत् अद्याधुनैव पश्य । हे गुडाकेश यच्चान्यद्द्वाभयोर्द्भवनानाज़यपरा जयादिकं द्रष्टुमिच्छसि तदप्येकदेहे देश एव संदेहनिरासाय पश्य ।
+किंच-इहैकस्थमिति । इहास्मिन्मम देहे तत्राप्येकस्थम् एकस्मिन्नवयवदेशे स्थितं कृत्स्नं सचराचरं जङ्गमस्थावरसहितं जगत् अद्याधुनैव पश्य । हे गुडाकेश यच्चान्यद्द्वाभयोर्द्भवनानाज़यपरा जयादिकं द्रष्टुमिच्छसि तदप्येकदेहे देश एव संदेहनिरासाय पश्य ।
 </details>
 
 <details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>

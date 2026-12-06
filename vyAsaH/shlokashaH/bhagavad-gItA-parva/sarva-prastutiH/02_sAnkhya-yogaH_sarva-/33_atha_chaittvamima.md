@@ -388,6 +388,13 @@ Not only will you have given up your duty and fame, but also,
 धर्मः स्वधर्मः तं क्षात्रधर्मं चेत्यपरं कीर्तिं हित्वा त्यक्त्वा पापं अवाप्स्यसि । कथंभूतं संग्रामम् । धर्म्यं धर्मरूपं प्राप्स्यसि ।  
 हे कौंतेय ! त्वं संग्रामे हतः सन् मृतः सन् स्वर्गं प्राप्स्यसि अथवा युद्धे शत्रून् जित्वा महीं पृथिवीं भोक्ष्यसे तस्मात् उभयपक्षयोरपि लाभात् कृतनिश्चयः सन् कृतः निश्चयो येन सः युद्धाय युद्धं कर्तुं उत्तिष्ठ ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥2.33॥ विपक्षे दोषमाह **अथ चेत्त्वमिति।  
+**
+
+</details>
 </details>
 
 </div>
@@ -428,6 +435,11 @@ A. The Lord tells Arjuna that he will further become ignominious.
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[३७-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 अथ चेत्त्वमिमं धर्म्यं संग्रामं न करिष्यसि ।  
@@ -449,17 +461,6 @@ A. The Lord tells Arjuna that he will further become ignominious.
 
 ॥2.33॥ एवं स्वधर्मावेक्षणेन मदुक्तसङ्ग्रामाकरणे तव बाधकं स्यादित्याह अथ चेदिति। अथ स्वधर्मावेक्षणानन्तरमपि इमं मदग्रे धर्म्यं मदाज्ञारूपं सङ्ग्रामं चेन्न करिष्यसि तदा स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसीत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/02_sAnkhya-yogaH_sarva-/33_atha_chaittvamima.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥2.33॥ विपक्षे दोषमाह **अथ चेत्त्वमिति।  
-**
-
 </details>
 
 </div>

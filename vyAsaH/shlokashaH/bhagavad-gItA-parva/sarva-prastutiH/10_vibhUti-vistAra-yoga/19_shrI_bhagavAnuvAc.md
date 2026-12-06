@@ -810,6 +810,12 @@ Now, listen to this, in the first place:
 
 हन्तेति । हन्त ! ते । प्राधान्यतः प्राधान्यात् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥10.19॥ एवं प्रार्थितः सन् श्रीभगवानुवाच **-- हन्तेति।** हन्तेत्यनुकम्पासंबोधनम्। दिव्या या मम विभूतयस्ताः प्राधान्येन तुभ्यं कथयिष्यामि। यतोऽवान्तरस्य विभूतिविस्तरस्य मदीयस्यान्तो नास्त्यतः प्रधानभूताः कतिचिद्वर्णयिष्यामि।
+
+</details>
 </details>
 
 </div>
@@ -817,11 +823,6 @@ Now, listen to this, in the first place:
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥10.19॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Gladly I will tell thee; indeed the most excellent are My glories; (I shall tell such as are important, O the foremost of Kurus; there is no limit to the extent of My (glories).
@@ -870,6 +871,11 @@ A. As the Lord is to be contemplated in all beings, the Lord's presence in all i
 [[अग्रे व्याख्यातम्]]
 </details>
 
+<details><summary>शङ्करनारायणः</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
 
 एवमभ्यर्थितो भगवानुवाच -
@@ -901,16 +907,6 @@ A. As the Lord is to be contemplated in all beings, the Lord's presence in all i
 
 ॥10.19॥ एवं जिज्ञासुनाऽर्जुनेन प्रार्थित आह -- हन्तेति। स्वस्वरूपज्ञानार्थकतादृक्प्रार्थनया हन्तेति हर्षे। हे कुरुश्रेष्ठ भक्तवंशोद्भव दिव्याः क्रीडारूपा विभूतयः ते प्राधान्यतस्त्वद्योग्यास्त्वदर्थं कथयिष्यामि। ननु विस्तरेण कथं नोच्यते इत्यत आह -- नास्तीति। मे विभूतीनां विस्तरस्य अन्तो नास्ति। अतस्त्वत्पृष्टत्वाद्योग्या एव कथयिष्यामीति भावः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/10_vibhUti-vistAra-yoga/19_shrI_bhagavAnuvAc.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥10.19॥ एवं प्रार्थितः सन् श्रीभगवानुवाच **-- हन्तेति।** हन्तेत्यनुकम्पासंबोधनम्। दिव्या या मम विभूतयस्ताः प्राधान्येन तुभ्यं कथयिष्यामि। यतोऽवान्तरस्य विभूतिविस्तरस्य मदीयस्यान्तो नास्त्यतः प्रधानभूताः कतिचिद्वर्णयिष्यामि।
-
 </details>
 
 </div>

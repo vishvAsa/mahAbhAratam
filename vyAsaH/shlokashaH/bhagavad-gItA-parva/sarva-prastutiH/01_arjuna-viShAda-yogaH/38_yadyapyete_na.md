@@ -34,9 +34,9 @@ title = "38 यद्यप्येते न"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/38_yadyapyete_na.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>रामानुजः</summary>
 
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
+[[४७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -146,6 +146,13 @@ Though these, whose intelligence is stricken by greed, perceive no evil in the e
 यत्यप्येदे न पच्यन्दि लोबोबहदसेदस: ।  
 कुलक्षयक्रुदम् तोषम् मित्रत्रोहे स पादगम् ॥ ३८ ॥
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.38॥** ननु तवैतेषाम् अपि बन्धु-वध-दोषे समाने सति यथैवैते बन्धु-वध-दोषम् अङ्गीकृत्यापि युद्धे प्रवर्तते । तथैव भवान् अपि प्रवर्ततां किम् अनेन विषादेनेत्य् अत आह यद्यपीति द्वाभ्याम् । राज्य-लोभेनोपहतं भ्रष्ट-विवेकं चेतो येषां ते एते दुर्योधनादयो यद्यपि दोषं न पश्यन्ति, तथापि अस्माभिर् दोषं प्रपश्यद्भिर् अस्मात् पापात् निवर्तितुं कथं न ज्ञेयं निवृत्ताव् एव बुद्धिः कर्तव्येत्य् अर्थः ॥३७-३८॥
+
+</details>
+
 </details>
 </details>
 
@@ -172,7 +179,7 @@ Though these, whose intelligence is stricken by greed, perceive no evil in the e
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+[[४४-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
@@ -191,16 +198,6 @@ Though these, whose intelligence is stricken by greed, perceive no evil in the e
 
 ॥1.38॥ ननु ये स्वजनत्वादिवधदोषमविचार्य प्रवृत्तास्ते निवृत्तमपि त्वां हनिष्यन्त्यतस्त्वमप्यविचार्यैवैतान्मारयेत्याशङ्क्याह यद्यप्येत इति द्वाभ्याम्। लोभेन उपहतं विभ्रंशितं चेतो मनो येषां ते एते धार्त्तराष्ट्राः कुलक्षयकृतं कुलक्षयकरणं दोषं यद्यपि न पश्यन्ति मित्रद्रोहे च यत्पातकं तन्न पश्यन्ति तथापि पातकं तु भविष्यत्येवेत्यर्थः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/38_yadyapyete_na.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.38॥** ननु तवैतेषाम् अपि बन्धु-वध-दोषे समाने सति यथैवैते बन्धु-वध-दोषम् अङ्गीकृत्यापि युद्धे प्रवर्तते । तथैव भवान् अपि प्रवर्ततां किम् अनेन विषादेनेत्य् अत आह यद्यपीति द्वाभ्याम् । राज्य-लोभेनोपहतं भ्रष्ट-विवेकं चेतो येषां ते एते दुर्योधनादयो यद्यपि दोषं न पश्यन्ति, तथापि अस्माभिर् दोषं प्रपश्यद्भिर् अस्मात् पापात् निवर्तितुं कथं न ज्ञेयं निवृत्ताव् एव बुद्धिः कर्तव्येत्य् अर्थः ॥३७-३८॥
-
 </details>
 
 </div>
@@ -300,7 +297,7 @@ _धर्मस्य जयोऽस्तु ; अधर्मस्य न�
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.38 यद्यपि though; एते these; न not; पश्यन्ति see; लोभोपहतचेतसः with intelligence overpowered by greed; कुलक्षयकृतम् in the destruction of families; दोषम् evil; मित्रद्रोहे in hostility to friends; च and; पातकम् sin.No Commentary.
+1.38 यद्यपि though; एते these; न not; पश्यन्ति see; लोभोपहतचेतसः with intelligence overpowered by greed; कुलक्षयकृतम् in the destruction of families; दोषम् evil; मित्रद्रोहे in hostility to friends; च and; पातकम् sin.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

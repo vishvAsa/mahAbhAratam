@@ -28,6 +28,11 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/26_tatrApashyatsthit.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
+<details><summary>रामानुजः</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>वेदान्तदेशिकः</summary>
 
 ॥1.26॥ अथाध्याय-शेषस्य सङ्कलितार्थम् आह -- **स त्व्** इति।  
@@ -86,11 +91,6 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 **सेनयोर् उभयोर् अपि** -- एकैकस्यां +++(मुद्रणे 'एकै स्यां')+++ सेनायाम् एते सर्वे प्रायशो विद्यन्त इति भावः।  
 **समीक्ष्य** -- शास्त्र-लोक-यात्रा-युक्तम् अवलोक्येत्य् अर्थः।  
 **सर्वान् बन्धून्** -- न ह्य् अत्रानागतः कश्चिद् बन्धुर् अवशिष्यत इति भावः।
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
 
 <details><summary>Govindacharya</summary>
@@ -194,6 +194,13 @@ Then the son of Prithâ saw arrayed there in both the armies fathers and grandfa
 
 ततः किं वृत्तमित्यत आह - तत्रेति । अथानन्तरम्। पार्थोऽर्जुनः तत्रोभयोः सेनयोः [मध्ये] स्थितान्पितॄन् - पिबन्ति चुम्बन्ति लालयन्ति तर्पयन्त्यपत्यानीति पितरस्तान्रिपतृन्। अत्र च पितृकक्ष्याः पितृव्यादयः संग्राह्याः । पितामहान् गाङ्गेयादीन्, आचार्यान्द्रोणादीन्, मातुलान्-मात्रा जनन्या सार्धं येषां ते मातुलाः शल्यादयस्तान्, भ्रातॄन्सोदरान्, पुत्रान् पुंनाम्नो नरकात्पितॄणां त्राणात्पुत्राः, तानपश्यत् । श्वशुरानिति । च पुनः श्वशुरान्सुहृदश्चापश्यत् ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+**॥1.26॥** ततः किं प्रवृत्तमित्यत आह। पितॄन्। पितृव्यादीनित्यर्थः। पुत्रान्पौत्रानिति। दुर्योधनादीनां ये पुत्राः पौत्राश्च तानित्यर्थः। सखीन्मित्राणि। सुहृदः कृतोपकारांश्चापश्यत्।
+
+</details>
+
 </details>
 </details>
 
@@ -246,17 +253,6 @@ There standing up in both the armies, Partha saw fathers (uncles) and grandfathe
 
 ॥1.26॥ एवं भगवदुक्तोऽर्जुनस्तान्दृष्टवानित्याह सार्धेन तत्रेति। तत्र सङ्ग्रामाजिरे उभयोः सेनयोरपि मध्ये स्थितानेतानपश्यत्। पितॄन् पितृव्यादीन् इत्यर्थः। सखीन् बाल्ये क्रीडायां सम्मतान् सुहृदो मित्राणि।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/01_arjuna-viShAda-yogaH/26_tatrApashyatsthit.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-**॥1.26॥** ततः किं प्रवृत्तमित्यत आह। पितॄन्। पितृव्यादीनित्यर्थः। पुत्रान्पौत्रानिति। दुर्योधनादीनां ये पुत्राः पौत्राश्च तानित्यर्थः। सखीन्मित्राणि। सुहृदः कृतोपकारांश्चापश्यत्।  
-  
-
 </details>
 
 </div>
@@ -392,7 +388,7 @@ There standing up in both the armies, Partha saw fathers (uncles) and grandfathe
 
 1.26 तत्र there; अपश्यत् saw; स्थितान् stationed; पार्थः Partha; पितॄन् fathers; अथ also; पितामहान्  
   
-grandfathers; आचार्यान् teachers; मातुलान् maternal uncles; भ्रातॄन् brothers; पुत्रान् sons; पौत्रान् grandsons; सखीन् friends; तथा too.No Commentary.
+grandfathers; आचार्यान् teachers; मातुलान् maternal uncles; भ्रातॄन् brothers; पुत्रान् sons; पौत्रान् grandsons; सखीन् friends; तथा too.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

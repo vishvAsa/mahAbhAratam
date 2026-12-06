@@ -625,6 +625,12 @@ Because it is so,
 ख्ये त्वत्समः त्वया समः त्वत्समः त्वत्तुल्यः अन्यः पुरुषः नास्ति । त्वत्तः अभ्यधिकः अधिकपराक्रमः कुतः कस्मात् हेतोः भवति ? अपि तु न भवतीत्यर्थः ।  
 एवं क्षमापयित्वा प्रार्थनां कुरुते अदृष्टपूर्वमिति । अहं अदृष्टपूर्वं केनापि
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥11.43॥ अचिन्त्यप्रभावमेवाह **-- पितेति।** न विद्यते उपमा यस्य सोऽप्रतिमः तथाविधः प्रभावो यस्य तव हे अप्रतिमप्रभाव; त्वमस्य चराचरस्य लोकस्य पिता जनकोऽसि। अतएव पूज्यश्च गुरुश्च गुरोरपि गरीयान् गुरुतरः अतो लोकत्रयेऽपि त्वत्सम एव तावदन्यो नास्ति परमेश्वरस्यान्यस्याभावात्; त्वत्तोऽभ्यधिकः पुनः कुतः स्यात्।
+
+</details>
 </details>
 
 </div>
@@ -632,11 +638,6 @@ Because it is so,
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/11_vishva-rUpa-darshana/43_pitAsi_lokasya.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥11.43॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 Father Thou art of the world that moves and stands; Thou art the worshipful and supreme Preceptor of this world, there is none equal to Thee. Whence could there be another that surpasseth Thee? O Thou of matchless glory in all the three worlds.
@@ -686,16 +687,6 @@ Father Thou art of the world that moves and stands; Thou art the worshipful and 
 
 ॥11.43॥ क्षमापने सन्बन्धस्यावश्यकत्वायाह -- पितेति। अस्य चराचरस्य स्थावरजङ्गमात्मकस्य ब्राह्मणक्षत्रिययोर्वापिता उत्पादकः; च पुनः गरीयान् पूज्यः देवोत्तमः तद्द्रष्टा गुरुः त्वमसि। तर्हि त्वत्समो भविष्यतीति नेत्याह। हे अप्रतिमप्रभाव उपमारहितानुभाव लोकत्रये अन्यस्त्वत्समोऽपि नास्ति कुतोऽभ्यधिको भवेत् येन त्वं तत्समः स्याः।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/11_vishva-rUpa-darshana/43_pitAsi_lokasya.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥11.43॥ अचिन्त्यप्रभावमेवाह **-- पितेति।** न विद्यते उपमा यस्य सोऽप्रतिमः तथाविधः प्रभावो यस्य तव हे अप्रतिमप्रभाव; त्वमस्य चराचरस्य लोकस्य पिता जनकोऽसि। अतएव पूज्यश्च गुरुश्च गुरोरपि गरीयान् गुरुतरः अतो लोकत्रयेऽपि त्वत्सम एव तावदन्यो नास्ति परमेश्वरस्यान्यस्याभावात्; त्वत्तोऽभ्यधिकः पुनः कुतः स्यात्।
-
 </details>
 
 </div>

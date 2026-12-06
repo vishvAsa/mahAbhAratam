@@ -320,6 +320,12 @@ Being: animate or inanimate. Guṇas: such as Sattva. On earth: among men.
 
 न तदिति । न तदस्ति पृथिव्यां वा दिव्यन्तरिक्षे देवेषु देवैरिन्द्रादिभिः उपलक्षिते स्वर्गे वा सत्त्वं वस्तु एभिः प्रकृतिजैर्गुणैः सत्त्वरजस्तमोभिर्विना यत्स्यात् । सर्वं सत्त्वं वस्तुजातं सत्त्वरजस्तमोगुणमयमेवेत्यर्थः ।
 </details>
+
+<details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
+
+॥18.40॥ अनुक्तमपि संगृह्णन्प्रकरणार्थमुपसंहरति **-- न तदस्तीति।** एभिः प्रकृतिसंभवैः सत्त्वादिभिस्त्रिभिर्गुणैर्मुक्तं हीनं सत्त्वं प्राणिजातमन्यद्वा यत्स्यात्तत्पृथिव्यां मनुष्यलोकादिषु दिवि देवेषु च क्वापि नास्तीत्यर्थः।
+
+</details>
 </details>
 
 </div>
@@ -327,11 +333,6 @@ Being: animate or inanimate. Guṇas: such as Sattva. On earth: among men.
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/18_moxa-saMnyAsa-yogaH/40_na_tadasti.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>मध्वः - मूलम्</summary>
-
-॥18.40॥ Sri Madhvacharya did not comment on this sloka.,
-</details>
-
 <details><summary>Subba Rau</summary>
 
 There is no class of Jivas on earth or even in heaven among the gods, that is left unassailed by these three qualities born of Prakriti.
@@ -450,16 +451,6 @@ A. Now the works or the acts performed by the Brâhmaṇa and other eligible Jiv
 
 ॥18.40॥ एवं यज्ञादीनां सर्वेषां त्रिविधरूपमुक्त्वाऽप्यथ स्वसम्बन्धातिरिक्तस्य त्रिगुणात्मकतां सर्वस्याऽऽह -- न तदस्तीति। एभिः प्रकृतिजैः प्रकृत्युद्भवैस्त्रिभिः सात्त्विकादिभिर्गुणैर्मुक्तं रहितं सत्त्वं प्राणिजातं यत्स्थावरादिकमन्यद्वा पृथिव्यां मनुष्येषु; वाशब्देन नागादिलोकेषु च दिवि देवलोके वा पुनः देवेषु स्यात् तत्,नास्तीत्यर्थः। सात्त्विकादिष्वपि त्रैविध्यमस्तीतिवा पुनः इत्यनेन केवलसात्त्विकत्वाद्देवेष्वसम्भावितत्वादस्त्येवेति निर्धारितम्।
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/18_moxa-saMnyAsa-yogaH/40_na_tadasti.md">
-
-<details open><summary><h2>श्रीधर-स्वामी …{Loading}…</h2></summary>
-
-॥18.40॥ अनुक्तमपि संगृह्णन्प्रकरणार्थमुपसंहरति **-- न तदस्तीति।** एभिः प्रकृतिसंभवैः सत्त्वादिभिस्त्रिभिर्गुणैर्मुक्तं हीनं सत्त्वं प्राणिजातमन्यद्वा यत्स्यात्तत्पृथिव्यां मनुष्यलोकादिषु दिवि देवेषु च क्वापि नास्तीत्यर्थः।
-
 </details>
 
 </div>
