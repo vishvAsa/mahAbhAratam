@@ -61,7 +61,7 @@ title = "20 ये तु"
 अनेनैव च श्लोकेन मध्यम-षट्क-प्रधानार्थ-भक्ति-योगोपसंहारश् च कृतो भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्मादात्मनिष्ठात् भक्तियोगनिष्ठस्य श्रैष्ठ्यं प्रतिपादयन् यथोपक्रमम् उपसंहरति –
 
@@ -143,7 +143,7 @@ such devotees are exceedingly dear to Me.
 इति कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 धर्म्यामृतम् – By the word धर्म it is said that Bhaktiyoga is a साधन or means. By अमृत it is meant that being the means to अमृतत्व, it is most enjoyable like अमृत which is the goal itself. That is told in bhashya as प्राप्यसमम्. यथोक्तम् – This is not referring to Karmayoga which was addressed in previous slokas. To indicate that bhashya mentions मय्यावेश्य मनो ये माम् which is about Bhaktiyogi. And such Bhaktiyogis are told as ते भक्ताः here to differentiate from others who also have Bhakti. Towards Karmanishthas Bhagavan has प्रियत्व and उदारत्व while with respect to Bhaktiyoganishtha he says ज्ञानी त्वात्मैव मे मतम्, so sloka says अतीव मे प्रियाः and explained as अतितरां मम प्रियाः. ॐतत्सदिति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायांब्र ह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे भक्तियोगो नाम द्वादशोऽध्यायः
 

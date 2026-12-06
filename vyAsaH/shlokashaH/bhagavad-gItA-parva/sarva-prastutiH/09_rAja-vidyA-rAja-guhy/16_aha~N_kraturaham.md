@@ -41,7 +41,7 @@ title = "16 अहङ् क्रतुरहम्"
 "अहं क्रतुः" इत्यादि-श्लोक-चतुष्टयस्य प्रकृत-सङ्गतम् अर्थं चाह -- **तथा हीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.16 9.16
 
@@ -66,7 +66,7 @@ I am the Kratu, namely, I am Jyotistoma and other Vedic sacrifices. I alone am t
 अविशेषाद् एव-कारः सर्वत्रान्वेतव्यः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा हि विश्वशरीरः अहम् एव अवस्थितः, इति आह-
 
@@ -118,7 +118,7 @@ I am the Mantra. I alone am the clarified butter. This implies other illustratio
 एवम् उत्तरेष्व् अपि पितामहादि-कथनं प्रपितामहादि-प्रदर्शनार्थं ग्राह्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहम् एव पितृगण-पुष्टिदा स्वधा । औषधं - हविः च अहम् एव – I am only the Havis or offering given to satisfy the group of Pitrus. I am the औषध or Havis also.
 
@@ -144,7 +144,7 @@ I am the fire such as Ahavaniya etc. I am the act of offering into fire.
 हविषां प्राग्-उक्तत्वाद् अत्र हुत-शब्दो भावार्थ इत्य् आह -- **होमश् चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहम् आहवनीयादिको अग्निः । होमश्च अहम् एव – I am only the Fire called आहवनीय and others. Hom and others. Homa or sacrifice is also I am only.
 

@@ -52,7 +52,7 @@ Here, other alified persons distinct from those already mentioned (i.e., those w
 प्रश्नोत्तर-वशाच् चाधिकारि-भेदः सेत्स्यति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये Those who साधिभूताधिदैवं along with adhibhoota and adhidaiva साधियज्ञं च and also adhiyajna मां विदुः know ME also युक्त चेतसः such ones who have achieved equipoise of mind ते च and also those told in previous sloka प्रयाणकालेऽपि मां विदुः will know ME even at the time of death while they leave their body.
 
@@ -107,7 +107,7 @@ The statement of knowing Me as being connected with the sacrifice is also enjoin
 अन्यथा "सन्ध्याहीनो ऽशुचिर् नित्यम् अनर्हः सर्व-कर्मसु" इत्यादि-क्रमेण कर्मानर्हत्वादि-प्रसङ्ग इत्य् अभिप्रायेणाह -- **अवर्जनीयम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्र ‘ये’ इति पुनर्निर्देशात् पूर्वनिर्दिष्टेभ्यः अन्ये अधिकारिणो ज्ञायन्ते – What is told in this sloka is applicable to a seeker after wealth – ऐश्वर्यार्थि and that is made clear in Bhashya by the explanation of word ये which comes again here. The series of questions and answers shows clearly the difference in the अधिकारिs or seekers.
 
@@ -167,7 +167,7 @@ By this, even the Jnanin knows Me as being connected with the sacrifice on accou
 इति कवि-तार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु श्रीमद्-गीता-भाष्य-टीकायां सप्तमो ऽध्यायः॥ 7 ॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Though साधियज्ञम् is here told for one specific अधिकारि, by the very nature of the intention of the object meant here it applies to all three categories of seekers. That is the word यज्ञ is well know to be applicable to all categories of अधिकारिs. This is know from pramanas such as सन्ध्याहीनः अशुचिः नित्यम् अनर्हः सर्व कर्मसु (द.स्मृ) – one who does not perform सन्ध्यावन्दन is not eligible for any vaidika karma. युक्त चेतसः - This indicates that the अन्तिम प्रत्यय or knowledge at the time of leaving body will be according to the end goal which each seeker is after.
 

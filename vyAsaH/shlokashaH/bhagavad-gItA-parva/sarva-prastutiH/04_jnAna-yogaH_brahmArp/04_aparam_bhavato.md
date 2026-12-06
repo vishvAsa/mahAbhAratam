@@ -76,7 +76,7 @@ title = "04 अपरम् भवतो"
 **विजानीयाम्** इत्य् अत्रोपसर्ग-विवक्षितम् आह -- **यथार्थम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्मिन् प्रसङ्गे भगवदवतारयाथात्म्यं यथावत् ज्ञातुम् अर्जुन उवाच –
 
@@ -120,7 +120,7 @@ Now, there is no contradiction here, for it was ite possible that He had taught 
 **कश्चिद्** इति काल-विप्रकर्ष-रूपो वा कारणाभावादि-रूपो वेत्यर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वमेवादौ प्रोक्तवानिति कथमेतत् असंभावनीयं यथार्थं जानीयाम्? – That being so, how can I believe this ng so, how can I believe this impossibility of you only telling this during the beginning of मन्वन्तर as true?
 
@@ -160,7 +160,7 @@ This should not be taken to mean that Arjuna does not know the son of Vasudeva, 
 अर्जुनस्य स्व-वाक्येन स्वोक्त-महर्षि-गणोपदेशेन च ज्ञानानुमानम् उक्तम्;
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न चासौ – The word असौ indicates that Arjuna is very learned and has done lot of service to old and elderly people etc.
 
@@ -213,7 +213,7 @@ Arjuna had heard repeatedly from Bhisma and others during the Rajasuya sacrifice
 इत्यादिवत्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 (गी. 10. 10. 10-12, 13) इति । And
 
@@ -264,7 +264,7 @@ This apparent contradiction may be explained as follows: Arjuna surely knows the
 **अजानत इवेत्य्** अनेन विनय-गर्भ-परिप्रश्न-प्रकारश् च सूचितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्रोच्यते – जानात्येवायं भगवन्तं वसुदेवसूनुं पार्थः । जानतोऽपि अजानत इव पृच्छतोऽयमाशयः - This is how it is explained satisfactorily here. Partha or Arjuna definitely knows that the son of Vasudeva is e. Partha or Arjuna definitely knows that the son of Vasudeva is Bhagavan only. Inspite of knowing thus, the purpose of raising this question as though he does not know is this:
 
@@ -322,7 +322,7 @@ Can the birth of the Lord of all, who is antagonistic to all that is evil and wh
 इत्य् अयम् आशय इत्य् अन्वयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Lord Krishna, whose nature is characterized by उभयलिङ्ग – that is being opposed to anything defiling and an abode to only innumerable auspicious qualities, who is सर्वेश्वर – overlord of all, सर्वज्ञ all-knowing, knowing,
 
@@ -369,7 +369,7 @@ The way in which Sri Krsna answers Arjuna's estion, justifies the construing of 
 अत्र च प्रतिवचने चतुर्भिः श्लोकैर् जन्म-सत्यत्वं, जन्म-प्रकारः, देह-याथात्म्यं, जन्मनो हेतु-काल-प्रयोजनानि च क्रमात् प्रतिपाद्यानि प्रतीयन्ते, अतस् तान्य् एव प्रष्टव्यतया ऽभिप्रेतानीति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किमर्थं च जन्मेति परिहारप्रकारेण प्रश्नार्थो विज्ञायते – Is it for the purpose of experiencing सुख and दुःख or for the purposes of साधुपरित्राण etc? In order to clarify all these doubts which may arise and not for mere removal of contradiction in अवरं भवतो जन्म.
 

@@ -48,7 +48,7 @@ title = "33 सदृशञ् चेष्टते"
 "नानुतिष्ठन्ति" इत्य् अस्य हेतुर् अपि "**सदृशम्**" इत्यादिनाभिप्रेतः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं प्रकृतिसंसर्गिणः तद्गुणो तद्गुणोद्रेककृतंद्रे ककृतं कर्तृत्वं तच्च परमपुरुषायत्तम् इति अनुसन्धाय कर्मयोगयोग्येन ज्ञानयोगयोग्येन च कर्मयोगस्य सुशकत्वाद् अप्रमादत्वाद् अन्तर्गतात्मज्ञानतया निरपेक्षत्वाद् इतरस्य दुःशकत्वात् सप्रमादत्वात् शरीरधारणाद्यर्थतया कर्मापेक्षत्वात् कर्मयोग एव कर्तव्यः । व्य पदेव्य पदेश्यस्य तु विशेषतः स एव कर्तव्य इति च उक्तम् । अतः परम् अध्यायशेषेण ज्ञानयोगस्य दुःशकतया सप्रमादता उच्यते – एवं
 
@@ -81,7 +81,7 @@ Such and such is the nature of the self, which is different from the Prakrti - t
 **सर्वदे**ति आ-फलावाप्तेर् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृतिसंसर्गिणः तद्गुणोद्रेककृतं कर्तृत्वं – The word प्रकृतिसंसर्गिणः excludes the Liberated (मुक्तs) as their doership is not under the influence of the qualities of matter.
 
@@ -122,7 +122,7 @@ Even a person who knows this, acts in relation to material objects only accordin
 शब्दादि-विषय-वासनया पुनर् अपि तत्रैव प्रवर्तत इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इति च शास्त्राणि प्रतिपादयन्ति; इति ज्ञानवान् अपि स्वस्याः प्रकृतेः प्राचीनवासनायाः– The various activities of a Self are due to राग and द्वेष is going to be told next. The cause of that is प्राचीनवासना only. So the meaning of प्रकृति in mula sloka is प्राचीनवासाना. सदृशं प्राकृतविषयेषु – The meaning of सदृशं is प्राकृतविषयेषु – Due to the reminiscent impressions of शब्द and other sense objects, one tends to get attracted towards them only. एव चेष्टते; कुतः? – Why? If one is ज्ञानवान् then one should act according to knowledge, why should one follow प्रकृति? प्रकृति यान्ति भूतानि - अचित्संसृष्टा जन्तवः अनादिकालप्रवृत्तवासनाम् एव यान्ति – Because the beings which are associated with matter will only follow the reminiscent impressions which are continuing from beginningless time. जन्तु means that which is born – जनी प्रादुर्भावे is the dhatu. तानि वासनानुयायीनि भूतानि शास्त्रकृतो निग्रहः किं करिष्यति - Swamy Deshika says – अनादिकालप्रवृत्त-अचित्संसर्गकृत-अपरोक्ष-अभङ्गुर-भ्रमजनिताम् अत्यन्तप्रचितां वासनाम् अद्यतन परोक्षशास्त्रजन्यज्ञानं न सहसैव निरोद्धुं क्षमम् इत्यभिप्रायः ।
 
@@ -146,7 +146,7 @@ How is this; 'All beings follow their nature.'
 अत्रोत्तरं -- "**प्रकृतिं यान्ति भूतानि**" इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृति यान्ति भूतानि - अचित्संसृष्टा जन्तवः अनादिकालप्रवृत्तवासनाम् एव यान्ति, तानि वासनानुयायीनि भूतानि शास्त्रकृतो निग्रहः किं करिष्यति । Sentients who are associated with matter always act according to the reminiscent impressions which are continuing from time immemorial. And, of what use is the restraint of shastras against such sentients who are just following the reminiscent impressions?
 
@@ -193,7 +193,7 @@ What can the control enjoined by Sastras, do to these beings who follow their su
 **किं करिष्यती**ति न किञ्चन किञ्चिद् अपि निरोद्धुं शक्यम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निग्रहः - नियमनम् – restraint of the shastras – what can it do? Deshika notes that what is told in Shankara Bhashya as – मम वा अन्यस्य is not suitable and the restraint of shastras is only appropriate even according to what is going to be told later as अनिच्छन्नपि वार्ष्णेय etc. िं क करिष्यति? – नकिञ्चिदपि निरोद्धुं शक्यम् – one cannot prevent at all the force of karma vaasanaa.
 

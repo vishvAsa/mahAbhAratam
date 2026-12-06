@@ -53,7 +53,7 @@ title = "20 त्रैविद्या माम्"
 **अज्ञानाम्** इत्य् अनेन "परं भावम् अजानन्तः" \[9।11\] इति प्राग्-उक्ता एवात्र फल्गु-फल-योगादिभिः प्रपञ्च्यन्त इति सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.20 9.20 9.20, 9.21, 9.21
 
@@ -85,7 +85,7 @@ The three Vedas consist of the Rk, Yajus and Saman. The followers of the three V
 सर्व-वेद-विषयत्वे विरोधात् कर्म-मात्र-विषयत्व-ज्ञापनाय **केवल**-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः । भजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्य यम् (9-13) The characteristics of the ignorant ones is similar to what was told in अवजानन्ति मां मूढाः मानुषीं तनुमाश्रितम् । परं भावमजानन्तः मम भूतमहेश्वरम् (9-11). And the fruits attained by such ignorant ones is so meager is explained here.
 
@@ -134,7 +134,7 @@ but they are not devoted to Vedanta (or Trayyanta). The great souls, who rely on
 इति च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्रैय्यन्तनिष्ठा हि महात्मानः पूर्वोक्तप्रकारेण अखिलवेदवेद्यं माम् एव ज्ञात्वा अतिमात्रमद्भक्ति-कारितकीर्तनादिभिः ज्ञानयज्ञेन च मदेकप्राप्या माम् एव उपासते – The greatminded ones are established in the teachings of the Upanishads, having known as taught earlier ME only who is the ONE to be known from all Vedas, and due to their utmost love towards ME, they meditate on ME with chanting and others, also with the sacrifice of the form of Knowledge, having ME only as the ultimate object to be attained.
 
@@ -163,7 +163,7 @@ But the followers of the three Vedas drink the Soma beverage, forming the remain
 पापान् मुक्ता इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पूतपापाः - स्वर्गादिप्राप्तिविरोधि-पापात् पूताः, With that they get rid of their sins – means those sins whic which were blocking them from attaining the fruits such as svargaloka etc. h were blocking them from attaining the fruits such as svargaloka etc.
 
@@ -191,7 +191,7 @@ In these sacrifices, in which Indra etc., are regarded as divinties, they really
 अत **इष्ट्वा प्रार्थयन्त** इति क्रमोपपत्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तैः केवलेन्द्रादिदैवत्यतया अनुसंहितैः यज्ञैः वस्तुतः तद्रूपं माम् इष्ट्वा तथा अवस्थितं माम् अजानन्तः स्वर्गति प्रार्थयन्ते –
 
@@ -229,7 +229,7 @@ After attaining the world of Indra, which is free from unhappiness, they enjoy e
 **अश्नन्ति** भुञ्जते; अनुभवन्तीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते पुण्यं - दुःखासंभिन्नं सुरेन्द्रलोकं प्राप्य तत्र तत्र दिव्यान् देवभोगान् अश्नन्ति – They enjoy the various divine pleasures having attained the Surendra Loka which is पुण्य means दुःखासंभिन्न without any grief.
 

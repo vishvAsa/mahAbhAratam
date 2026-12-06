@@ -57,7 +57,7 @@ When the 'Sattva prevails' i.e., while the Sattva continues to be prevalent, if 
 ॥14.14॥ **यदे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदा When सत्वे प्रवृद्धे तु the quality of satva is pronounced देहभृत् this embodied soul - kshetrajna प्रलयं याति if he dies, तदा then अमलान् those who are pure, उत्तमविदां those who have realized the knowledge of paramatman-jivatman लोकान् प्रतिपद्यते he attains the group of such exalted souls. यदा यदा सत्त्वं प्रवृद्धं, तदा सत्त्वे प्रवृद्धे देहभृत् प्रलयं - मरणं याति चेत्, उत्तमविदाम् – उत्तमतत्त्वविदाम्, आत्मयाथात्म्यविदां, लोकान् - समूहान् अमलान् – मलरहितान्, अज्ञानरहितान् प्रतिपद्यते - प्राप्नोति । सत्त्वे प्रवृद्धे तु मृतः आत्मविदां कुलेषु जनित्वा, आत्मयाथात्म्यज्ञानसाधनेषु पुण्यकर्मसु अधिकरोति इति उक्तं भवति ।  
 यदा यदा सत्त्वं प्रवृद्धं, - When the quality of satva is high (means suppressing rajas and tamas),
@@ -81,7 +81,7 @@ When the quality of satva is high (means suppressing rajas and tamas),
 The purport is this: If Satva preponderates in a person at the time of death, he will be rorn in the families of those who have the knowledge of the self, and thus be alified to perform auspicious acts which are the means of attaining the true knowledge of the self.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत्त्वे प्रवृद्धे तु मृतः आत्मविदां कुलेषु जनित्वा – that means when one dies while the satva guna is high, he will be born in the families of those who have realized the nature of Self,
 

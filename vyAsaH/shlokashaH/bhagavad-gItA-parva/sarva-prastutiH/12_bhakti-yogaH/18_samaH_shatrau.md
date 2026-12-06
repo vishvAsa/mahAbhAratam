@@ -39,7 +39,7 @@ title = "18 समः शत्रौ"
 ॥12.18॥ **समः शत्रौ च** इत्यादिना श्लोक-द्वयेन बहु-विधं स-हेतुकं साम्यम् उच्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शत्रौ च मित्रे च समः Being equally disposed towards a friend and a foe तथा मानापमानयोः समः and in the same way treating honour and dishhonour equally सङ्गवर्जितः not attached to anything तुल्यनिन्दास्तुतिः viewing praise and abuse equally मौनी keeping quiet by not praising or abusing anyone सन्तुष्टो येन केनचित् being satisfied with whatever is obtained अनिकेतः not interested in house and others स्थिरमतिः believing that the Self is eternal भक्तिमान् नरः मे प्रियः such a
 
@@ -79,7 +79,7 @@ The absence of hate etc., towards foes, friends etc., has already been taught in
 यद् वा अन्य-स्तुति-तात्पर्येण वा निन्दन्ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'अद्वेष्टा सर्वभूतानाम्' (12 ' (12-13) इत्यादिना शत्रुमित्रादिषु द्वेषादिरहितत्वम् उक्तम् – It was told previously as ‘
 
@@ -118,7 +118,7 @@ Who has no 'home', namely, who is not attached to home, etc., as he possesses fi
 अत एव "अद्वेष्टा" \[12।13\] इत्यादीनां सर्वेषाम् अप्य् अक्षरोपासक-सन्न्यासि-विषयत्वं शङ्करोक्तं निरस्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनिकेत because he is not interested in house and such things due to his frm understanding that the Self exists for ever unlike house and such things. And for that reason only he treats honour and dishonor equally.
 
@@ -157,7 +157,7 @@ He who is devoted to Me and who is like this - he is dear to Me.
 पूर्व-श्लोकेष्व् इवात्रापि यत्-तच्-छब्दाध्याहारेणोद्देश्य-विधेयांश-विभागं दर्शयति -- **य एवम्-भूतो भक्तिमान् स मे प्रिय** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 य एवंभूतो भक्तिमान्, स मे प्रियः – A devotee who is such is dear to ME Krishna says.
 

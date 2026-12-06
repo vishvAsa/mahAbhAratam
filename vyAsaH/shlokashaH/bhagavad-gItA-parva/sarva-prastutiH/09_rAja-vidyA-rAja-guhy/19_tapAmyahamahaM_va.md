@@ -52,7 +52,7 @@ I send out 'heat' in the form of fire, the sun etc. I 'hold back' the rain durin
 "अहं क्रतुः" \[9।16\] इत्य् उपक्रम्य एतावताधियज्ञाधिप्रजाधिवेदाध्यात्माधिदैवत-विवक्षेति केचित्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.19 9.19
 
@@ -86,7 +86,7 @@ I am 'immortality as well as death' - I am both these conditions through which t
 अमृत-सह-पाठाच् च मृत्यु-शब्दस्य वैवस्वतादि-परत्वम् अयुक्तम् इत्य् अभिप्रायेणाह -- **येनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अमृतं च एव मृत्युः च येन जीवति लोको येन च म्रियते, तद् उभयम् अहम् एव – By which the people of the world live and by which they die, I am only both of them.
 
@@ -115,7 +115,7 @@ Why say more; I am 'the being and the non-being.' Being is that which exists in 
 अथवा **सर्वेत्यादिकम्**, "अहं क्रतुः" \[9।16\] इत्याद्य्-उक्त-कृत्स्न-वाक्यार्थ-कथनम् अनुध्येयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किम् अत्र बहुना ना उक्तेन? सद् असत् च अहम् एव – What more to say? I am only all that exists now and all that does not exist now.
 
@@ -148,7 +148,7 @@ In this way, they (the wise) worship Me, contemplating, through the realisation 
 प्रस्तुत-ज्ञान-यज्ञत्व-स्मारणाय **ज्ञानेनानुसन्दधाना** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं बहुधा पृथक्त्वेन विभक्तनामरूपावस्थित कृत्स्नजगच्छरीरतया तत्प्रकारः अहम् एव अवस्थित इति एकत्वज्ञानेन अनुसंदधानाः च माम् उपासते – Thus having the entire world existing severally and separately aving the entire world existing severally and separately differentiated into name and form as my body, I am only existing as their mode. Thus they ing as their mode. Thus they contemplate upon ME with this knowledge that I am ONLY existing, and do my Upasana.
 

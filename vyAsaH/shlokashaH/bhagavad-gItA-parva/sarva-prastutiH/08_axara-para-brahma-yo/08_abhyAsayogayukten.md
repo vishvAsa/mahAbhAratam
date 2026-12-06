@@ -68,7 +68,7 @@ title = "08 अभ्यासयोगयुक्तेन चेतसा"
 तत्-साम्यापत्तिर् एव हि तत्-प्राप्तितया "**यं यम्**" \[8।6\] इति श्लोकेनोदाहृतेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं सामान्येन स्वप्राप्यावाप्तिः अन्तिमप्रत्ययाधीना इति उक्त्वा तदर्थं त्रयाणाम्त्र याणाम् उपासनप्रकारभेदं वक्तुम् उपक्रमते । तत्र ऐश्वर्यार्थिनाम् उपासनप्रकारं यथोपासनम् अन्तिमप्रत्ययप्रकारं च आह –
 
@@ -122,7 +122,7 @@ Yoga is the meditation practised day by day at the time of Yoga practice in the 
 **यथोक्तम्** इति अत्यर्थ-प्रिय-विशदतम-प्रत्यक्षतापन्नम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगः तु अहरहःयोगकाले अनुष्ठीयमानं यथोक्तलक्षणम् उपासनम् – The word योग here is about अङ्गि and so explained as यथोक्तलक्षणम् उपासनम् and that means अत्यर्थप्रिय-विशदतम-प्रत्यक्षतापन्न – a vivid perception of the most dear form of Bhagavan.
 

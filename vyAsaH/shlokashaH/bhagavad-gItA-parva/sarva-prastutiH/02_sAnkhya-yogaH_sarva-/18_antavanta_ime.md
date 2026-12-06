@@ -54,7 +54,7 @@ title = "18 अन्तवन्त इमे"
 अवधारणेन स्वभाव-शब्देन चासद्-व्यपदेशैकान्त्यं सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देहानां तु विनाशित्वम् एव स्वभावः इत्याह – What was told in नासतः is being explained in detail and the words स्वभाव and अवधारण एव show that विनाश is for only देह which is told by the word असत्. अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः ।
 
@@ -86,7 +86,7 @@ The root 'dih' means 'to grow.' Hence these bodies (Dehas) are characterised by 
 व्याप्ति-दृष्टान्ताव् आह -- **उपचयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'दिह उपचये' (धातुपाठे1015) इति उपचयरूपा इमे देहा अन्तवन्तः – The हेतु reason for telling अन्तवन्तः is in the word देह itself which is the धर्मिप्रतिपादक and is derived as दिह उपचये. What ever is उपचयरूप is सावयव is indicated. The word देह is by रूढि (रूढ्यर्थ) धर्मिप्रतिपादक and by योग (यौगिकार्थ) it is हेतुप्रतिपादक. So whatever is उपचयरूप is अन्तवन्त is told in bhashya. विनाशस्वभावाः – The meaning of प्रकृति and प्रत्यय of the word अन्तवन्तः is given here. Here the word अन्त is not giving the meaning of निर्णय as in निरूपण or परिमाण as in देश (indicating conclusion or end of a region etc) etc. The प्रत्यय मतुप् gives the meaning of नित्ययोग here. This meaning is only proper is shown in the example,
 
@@ -120,7 +120,7 @@ The bodies of the embodied self, which are made of conglomerated elements, serve
 एवं च **इमे देहाः शरीरिण** इति पद-त्रयेण सूचितं भूत-सङ्घात-रूपत्व--सावयवत्व--कर्म-फल-भोगार्थत्व-रूपं शरीरानित्यत्वे हेतु-त्रयम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नित्यस्य शरीरिणः कर्मफलभोगार्थतया भूतसंघातरूपा देहाः 'पुण्यः पुण्येन' (बृ॰ उ॰ 4।4।5) इत्यादिशास्त्रैः उक्ताः कर्मावसानविनाशिनः – The शरीरि or आत्मा who is nitya. Here is the words नित्य and शरीरि show श्रुति and अर्थापत्ति प्रमाणs. (shruti and sutra pramanas – नित्यो नित्यानां चेतनश्चे तनानां.. अजो नोत्यः शाश्वतः… नात्मा श्रुतेः नित्यत्वाच्च ताभ्यः..) अर्थापत्ति is a pramaana accepted in advaita darshana as an independent pramaana. We include it in the three namely प्रत्यक्ष, अनुमान and शब्द itself. Here the shruti नित्यो नित्यानाम् etc show atman is nitya and since it is just now established that देह is अनित्य, देहि or शरीरि is nitya is understood and established by that itself (like देवदत्तः पीनः दिवा न भुङ्क्ते – it is understood that devadatta eats in the night). When we say शरीरि is nitya, shariri is addressing atman with a sharira. When we say shariri is nitya, who of these two is nitya? Since sharira is anitya, atman has to be nitya. This is the अर्थापत्ति प्रमाण. Even then we may get a doubt about how did the atman get connected with the sharira? So how is it known from these words? This is explained in कर्मफल.. etc The सम्बन्ध which is known from षष्ठी विभक्ति of शरीरिणः is with कर्म and that is the हेतु.
 
@@ -331,7 +331,7 @@ Therefore the self is eternal, for (1) It is not a complex being of a single for
 एवं यथोचितम् अन्यद् अपि भाव्यम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वत्र देहे 'अहम् इदं जानामि' इति देहाद् अन्यस्य प्रमातृतया एकरूपेण उपलब्धेः – Here सर्वत्र is to be taken as covering entirety of deha. At each and every point of the देह there is this awareness of ‘I know this’ by which we can conclude that प्रमातृ who is atman and different from देह is known as one in the same way – एकरूप उपलब्धि. Though we say that my head-ache is fully relieved but I have pain in the leg etc. such व्यवहारs of सुख, दुःख in specific parts of body, the atman is निरवयवि only because everywhere in the body it is known as ‘I know this’ अहम् इदं जानामि only. OR, सर्वत्र देहे may also mean that in the multitude of varieties of bodies such as देव, मनुष्य etc. nowhere in any body the सावयवत्व of atman is experienced or known. The word अहम् in एकवचन (singular usage) in any body shows the एकत्व of the atman. By this, the fact that देह, इन्द्रिय, मनः, प्राण, धीभ्योऽअन्यो is also established. The word इदम् shows that देह is just like गृह, क्षेत्र etc – house, land etc. The usage of स्थूलोऽहम् etc are with an idea of अपृथक्सिद्ध for one who is knowledgeable, and due to भ्रान्ति for one who does not have the knowledge and so there is no दोष. प्रमातृतया – while knowing something atman is always known as प्रमातृ only. When not knowing anything also, न किञ्चिदहम् अज्ञासिषम् shows that he is known as प्रमातृ only. While knowing himself also, ‘अहं मां जानामि’ – shows that he is known as प्रमातृ clearly.
 
@@ -368,7 +368,7 @@ Therefore, as the body is by nature perishable and the self by nature is eternal
 अयम् अर्थः सेश्वर-मीमांसायां प्रपञ्चितो ऽस्माभिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्माद् देहस्य विनाशस्वभावत्वाद् आत्मनो नित्यस्वभावत्वात् च उभौ अपि न शोकस्थानम् इति – This part of the bhashya explains the meaning of the mula ‘तस्मात्’ in ‘तस्मात् युद्ध्यस्व भरत’. शस्त्रपातादिपरुषस्पर्शान् अवर्जनीयान् स्वगतान् अन्यगतांश्च धैर्येण सो᭚वा सो᭚वा सो᭚वा – What was taught in मात्रास्पर्शास्तु and यं हि न व्य थयन्त्येते - these two slokas that one has to tolerate the dualities such as शीत-उष्ण etc to get अमृतत्वरूपफल is told here. Just because it is शास्त्रीय, स्वगत दुःख is also to be tolerated or endured. स्वगत दुःख is दुःख that is part of the karma which being done such as यज्ञ, युद्ध etc. This also includes यज्ञपशु, शत्रुs etc. अमृतत्वप्राप्तये – To show that this युद्ध is not to be waged for undesired lowly fruits of the nature of kingdom, its enjoyments etc., the fruit that was told in the beginning of this प्रकरण is again told here as अमृतत्वप्राप्तये. अनभिसंहितफलं युद्धाख्यं कर्म आरभस्व – The meaning of the word युद्ध्यस्व is given as युद्धाख्यं कर्म आरभस्व without desire for fuits thereof.
 

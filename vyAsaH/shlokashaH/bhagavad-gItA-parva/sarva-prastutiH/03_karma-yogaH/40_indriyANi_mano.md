@@ -74,7 +74,7 @@ The senses, the mind and the intellect are the instruments of desire in so far a
 "**एतैर् विमोहयतीति**" ह्य् उच्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कैः उपकरणैः अयं काम आत्मानम् अधितिष्ठति इति अत्र आह –
 
@@ -111,7 +111,7 @@ By means of these, viz., the senses, the mind and the intellect, which have been
 "**प्रकृति-संसृष्टम्**" इति **देहि**-शब्देनेन्द्रियादेर् अवर्जनीयत्वं गुण-वश्यत्वं च सूच्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 काम or intense desire covers or controls the self through senses which are like instruments. The senses, the mind and the बुद्धि (another mode of mind when it takes a firm decision) are the instruments of desire and it overpowers the self through them. By means of these, viz., the senses, the mind and the बुद्धि, which are like the base for desire to act and which are always strongly after sense objects, the काम captivates the Self who is associated strongly with Prakruti, in various ways by enveloping his knowledge of Self. Meaning, it makes him turn away from contemplating on the Atman and makes him engage in the experience of the senses.
 

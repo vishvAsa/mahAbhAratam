@@ -65,7 +65,7 @@ O Mahatman, for what reason should Brahma and others not bow down to You, who ar
 "पञ्चशिखाय तथेश्वरकृष्णायैते नमस्यामः" इत्यादिवत्॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 11.37 Sloka 11.37 – First half
 

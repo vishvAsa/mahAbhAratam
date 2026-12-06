@@ -57,7 +57,7 @@ The demoniac men do not know the 'path of action and renunciation,' viz., the Ve
 अपितु शत-कृत्वः प्रतिपादिते ऽपि तमः-प्राचुर्याद् अपरिज्ञानम् इत्य् अभिप्रायेणाऽऽह -- **न जानन्ती**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आसुराः जनाः People of aasura nature प्रवृत्ति च means needed for achieving wordly prosperity निवृत्ति च and means needed for moksha न विदुः both they do not know. तेषु शौचं न विद्यते They do not have the purity which is required as per shastra. आचारोऽपि न They do not have good conduct too. सत्यं न and they do not have satya also. प्रवृत्ति च निवृत्ति च - अभ्युदयसाधनं मोक्षसाधनं च वैदिकं धर्मम् आसुरा न विदुः - न जानन्ति । शौचं - वैदिककर्मयोग्यत्वं शास्त्रसिद्धम्, तत् बाह्य म् बाह्य म् आन्तरं च असुरेषु न विद्यते । न अपि च आचारः - तत् बाह्यान्तरशौचं येन सन्ध्यावन्दनादिना आचारेण जायते, सः अपि आचारः तेषु न विद्यते । यथा उक्तम् - 'सन्ध्याहीनोऽशुचिर्नित्यमनर्हः सर्वकर्मसु ।' (दक्षस्मृति. 2-23) इति । तथा सत्यं च तेषु न विद्यते - यथार्थज्ञानं भूतहितरूपभाषणं तेषु न विद्यते ।  
 प्रवृत्ति च निवृत्ति च - अभ्युदयसाधनं मोक्षसाधनं च वैदिकं धर्मम् आसुरा न विदुः - न जानन्ति – pravrutti is abhyudaya saadhana – means to attain wordly prosperity and nivrutti is – means to attain moksha – both as told in the Vedas – those of aasura prakruti do not know.
@@ -99,7 +99,7 @@ The demoniac men do not know the 'path of action and renunciation,' viz., the Ve
 इदं नित्य-कर्मान्तर-हानाद् अपि ग्राह्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शौचं - वैदिककर्मयोग्यत्वं शास्त्रसिद्धम्, तत् बाह्य म् बाह्य म् आन्तरं च असुरेषु न विद्यते – eligibility as ordained in the lity as ordained in the shastra needed for performance of vaidika karmas. That is external as well as internal – both are absent in those having aasura prakruti.
 
@@ -129,7 +129,7 @@ Likewise, 'truth' is not found among them, viz., that truthful speech, which is 
 हिंसा-स्वभावत्वाद् धित-रूप-भाषणाभावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा सत्यं च तेषु न विद्यते - यथार्थज्ञानं भूतहितरूपभाषणं तेषु न विद्यते – In the same way, they do not ha In the same way, they do not have ve satya also – means they do not speak the truth that does good to other beings.
 

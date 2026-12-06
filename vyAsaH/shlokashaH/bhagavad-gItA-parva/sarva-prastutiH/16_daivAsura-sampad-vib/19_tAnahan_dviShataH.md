@@ -45,7 +45,7 @@ title = "19 तानहन् द्विषतः"
 ॥16.19॥ एवं-विध-प्रद्वेषादि-पूर्वक-यागादेर् अपि यथोचित-प्रतिकूल-फल-प्रदो ऽहम् एवेत्य् उच्यते -- **तान् अहम्** इत्यादि-श्लोक-द्वयेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.19 16.19
 
@@ -82,7 +82,7 @@ Those who hate Me in this manner, I hurl them, the cruel, inauspicious and the v
 तद्-बहुत्वोक्तिश् चक्र-परिवृत्त्यानन्त्याद् इत्य् आह -- **जन्म-जरेत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तान् क्रूरान् नराधमान् अशुभान् – Bhagavan gives three attributes of such people an gives three attributes of such people – cruel, vilest of humans and of inauspicious deeds,
 
@@ -120,7 +120,7 @@ and even there into demoniac wombs. I hurl them into births, antagonistic to any
 ईदृशं प्रतिकूल-जन्म देवादि-चतुर्-विध-योनिष्व् अपि द्रष्टव्यम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र अपि आसुरीषु एव योनिषु क्षिपामि – Even there, I will throw them into births of demoniac nature only,
 
@@ -146,7 +146,7 @@ The meaning is that I shall connect them to cruel minds as would impel them to a
 पाप-प्रवृत्ति-हेतु-भूत-क्रूर-बुद्ध्यादि-प्रदानम् अपि प्राचीन-प्रद्वेषादि-फल-भूतत्वान् नेश्वरस्य वैषम्य-नैर्घृण्यापादकम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्तज्जन्मप्राप्त्यनुगुण-प्रवृत्तिहेतुभूत-बुद्धिषु क्रूरासु अहम् एव संयोजयामि इत्यर्थः – that means I will only associate them with such cruel mindset which causes them to function so as to attain those respective cruel births.
 

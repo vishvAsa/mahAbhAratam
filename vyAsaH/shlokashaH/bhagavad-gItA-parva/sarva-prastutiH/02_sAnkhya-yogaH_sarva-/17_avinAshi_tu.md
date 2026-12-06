@@ -94,7 +94,7 @@ Know that the self in its essential nature is imperishable. The whole of insenti
 इत्य् उभयथापि नात्माणुत्व-विरोधः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मनः तु अविनाशित्वं कथम् अवगम्यते इति अत्र आह – आत्मनः तु अविनाशित्वं कथम् अवगम्यते इति अत्र आह – Though in the sloka नासतः, the atma tatva is told in the end, it is most essential to remove शोक and hence it is first being established here.
 
@@ -165,7 +165,7 @@ Because of pervasiveness and extreme subtlety, the self cannot be destroyed; for
 तस्यासिद्धि-परिहारायोक्तं **तद्-व्याप्यतयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् आत्मतत्त्वम् अविनाशि इति विद्धि, - The mula sloka has तद्विद्धि – here तत् means आत्मतत्त्वम्. अविनाशि means न विनष्टुं शीलमस्य – येन आत्मतत्त्वेन चेतनेन तद्व्यतिरिक्तम् इदम् अचेतनतत्त्वं सर्वं ततं व्याप्तम् – The second paada of the sloka विनाशमव्य यस्यास्य न कश्चि त् कर्तुमर्हति teaches हेत्वंश – reason for being avinashi. The word सर्व is given a meaning with reduced scope (like सर्वं वै पूर्णाहुतिः) which is in line with the anvaya here. इदम् means that which is different from atman and outside it and is पराक् तत्त्व. While the Atman has चेतनत्व and for that reason only the चेतन is व्याप्त as आत्म in अचेतन. ततम् means व्याप्तम् – pervaded. The अचेतनसमुदाय - the entirety of matter is pervaded completely by the चेतन समुदाय just like तिल-तैल, दारु-वन्हि etc.
 

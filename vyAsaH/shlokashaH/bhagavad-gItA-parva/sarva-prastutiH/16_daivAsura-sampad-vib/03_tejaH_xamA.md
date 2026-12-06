@@ -52,7 +52,7 @@ title = "03 तेजः क्षमा"
 तच् च दुर्जनावकाश-प्रदायि-कार्पण्याभाव-द्वारेत्य् अभिप्रायेणाह -- **दुर्जनैर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेजः - दुर्जनैः अनभिभवनीयत्वम् – not getting overpowered by even bad people.
 
@@ -81,7 +81,7 @@ title = "03 तेजः क्षमा"
 **परेषु तं प्रती**ति -- परेषां पीडानुभवं प्रतीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 क्षमा - परनिमित्तपीडानुभवे अपि परेषु तं प्रति चित्तविकाररहितता – Not having ill feeling even towards those who have made us suffer.
 
@@ -116,7 +116,7 @@ s suffer.
 योगेनाव्यभिचारिण्या मोक्ष-साधन-भूत-भगवद्-उपासनाख्य-प्रयोजनेन प्रयोजनान्तर-निरपेक्षयेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 धृतिः - महत्याम् अपि आपदि कृत्यकर्तव्य तावधारणम् कृत्यकर्तव्य तावधारणम् – Being very sure of what ought to be done even when faced with great calamity.
 
@@ -144,7 +144,7 @@ Vibhishana asks for a boon – महदापद्गतस्यापि ध
 प्रत्यक्ष-सिद्ध-करण-पाटवादि-रूप-कृत्य-योग्यता-व्यवच्छेदायाह -- **शास्त्रीये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शौचं - बाान्तःकरणानां बाह्यान्तःकरणानां कृत्ययोग्यता शा शास्त्रीया – Acquiring purity of internal and external senses as prescribed for performance of shastriya karmas.
 
@@ -175,7 +175,7 @@ External senses becoming capable of doing their work can also mean the normal fu
 अतः "**परेष्व्**" इति विशेषितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अद्रोहः - परेषु अनुपरोधः; परेषु स्वच्छन्दवृत्तिनिरोधरहितत्वम् इत्यर्थः – Not obstructing others. Not interfering and causing obstruction to others as per one’s own free will.
 
@@ -208,7 +208,7 @@ What are all to be inculcated was told and now what is to be given up is told.
 सोपसर्ग-मान-निषेध इत्याह -- **अस्थाने गर्व** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नातिमानिता - अस्थाने गर्वः अतिमानित्वम्, तद्रहितता – Having pride with respect to wrong aspects is or misplaced pride is अतिमानित्व. Not having that is. Not having that is नातिमानिता. एते गुणा दैवीं संपदम् अभिजातस्य भवन्ति – These qualities are found in those who are born with daivee sampat.
 
@@ -252,7 +252,7 @@ The destiny associated with the divinities is divine. The divinities are those w
 इति। अन्यत्र च "विष्णु-भक्ति-परो देवः" \[वि.ध.109।74; अ.पु.373।12\] इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देवसम्बन्धिनी संपत् दैवी; देवा भगवदाज्ञानुवृत्तिशीलाः, तेषां संपत् – daivee sampat is that which is related to pat is that which is related to deva. And devas are those who act in accordance to the commandments of Bhagavan. Their wealth or sampat is daivee sampath – that is they are endowed with all these divine qualities.
 
@@ -282,7 +282,7 @@ The meaning is that these are endowments in those who are born with a tendency o
 इति। तद् इदम् आह -- **तां निर्वर्तयितुं जातस्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 And that is performing acts inline with Bhagavan’s commands. One who is born having a favourable disposition towards it and that means one who is born seeking to attain those.
 

@@ -72,7 +72,7 @@ The three Gunas of Prakrti - Sattva, Rajas and Tamas - are inherent in the essen
 गुण-शब्द-प्रसिद्धिस् तन्-मते विरुद्धेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं सर्गादौ प्राचीनकर्मवशाद् अचित्संसर्गे अचित्संसर्गेण देवादियोनिषु जातानां पुनः पुनः देवादिभावेन जन्महेतुम् आह –
 
@@ -119,7 +119,7 @@ They can be known only through their effects such as 'brightness' etc.
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकाशादिकार्यैक-निरूपणीयाः, - They can be known only through their respective effects such as brightness etc.
 
@@ -147,7 +147,7 @@ They are not apparent in the unevolved state of Prakrti but become apparent in i
 **तद्-विकारेष्व्** इत्यादि -- परिणाम-वशात् पुष्प-फलादिषु गन्धाद्य्-उद्भववद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृत्यवस्थायाम् अनुद्भूताः तद्वि तद्विकारेषु महदादिषु उद्भूताः,- they are not revealed in the state of prakruti and they are revealed in the modified states of mahat mahat-tatva tatva and others.
 
@@ -186,7 +186,7 @@ They bind the self, which is conjoined with bodies such as those of divinities, 
 इति भावः। यथा त्वद्-भुज-बलेन परेषां बन्ध इति वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महदादिविशेषान्तैः आरब्ध-देवमनुष्यादि देहसंबन्धिनम् – One who is associated with bodies such as that of deva, m deva, manush and others which are formed starting with mahat and till the anush and others which are formed starting with mahat and till the five elements, (mahat-ahankaara-pancha tanmaatras-pancha bhutas, indriyas, indriyas, indriyas)
 

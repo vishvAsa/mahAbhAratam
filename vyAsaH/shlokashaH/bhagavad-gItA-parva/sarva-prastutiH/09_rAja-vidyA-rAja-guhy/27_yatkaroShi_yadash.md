@@ -43,7 +43,7 @@ title = "27 यत्करोषि यदश्नासि"
 इमम् एव च श्लोकं **यत् करोमि** इत्य् उपक्रम्य **भगवन्** इति सम्बुद्ध्या **त्वद्-अर्पणम्** इत्य् उक्तं मन्त्रम् एव केचिद् अनुसन्दधते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्माद् ज्ञानिनां महात्मनां वाङ्मनसागोचरः अयं विशेषः तस्मात् त्वं च ज्ञानी भूत्वा उक्तलक्षणभक्तिभारावनमित आत्मात्मीयः कीर्तनयतनार्चन प्रणामादिकं सततं कुर्वाणो लौकिकं वैदिकं च नित्यनैमित्तिकं कर्म च इत्थं कुरु इति आह-यत्करोषि यदश्नासि यज्जुहोषि ददासि यत् ।
 
@@ -72,7 +72,7 @@ Whatsoever worldly work you do for the sustenance of the body, whatsoever you se
 अत्र यच्-छब्दाः सर्वे क्रिया-विशेषाः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत् देहयात्रादिशेषभूतं लौकिकं कर्म करोषि, यत् च देहधारणाय अश्नासि, यत् च वैदिकं होमदानतपःप्रभृति नित्यनैमित्तिकं कर्म करोषि, तत् सर्वं मदर्पणं कुरुष्व - अर्प्यत इति अर्पणम्; - यत् – means whatever worldly acts you do for the purpose of living, and whatever you eat to support the body, and whatever vedic rituals ordained as obligatory and occasional duties that you do such as Homa, Dana, Tapas etc., all that you surrender unto ME.
 
@@ -102,7 +102,7 @@ etc., all that you surrender unto ME. अर्प्यते इति अर�
 तच् चात्र क्षणिके कर्मणि कथम् इत्य् अत्राह -- **सर्वस्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The gist is this – All the deities who appear to be objects of worship in karmas such as याग, दान and others, and you who are performing the karma and en enjoying thee fruits thereof joying thee fruits thereof – all these belong to ME and all these have their essential nature, existence and functioning are all controlled by my Willing, and for that reason offer everything including yourself who is the doer, enjoyer and worshipper and t including yourself who is the doer, enjoyer and worshipper and the group of deities being he group of deities being worshipped by you, the group of acts performed as worship – everything unto ME who is the Supreme Master and Ultimate Doer.
 
@@ -138,7 +138,7 @@ The import is this: The divinities etc., who are the objects of sacrificial wors
 परम-कर्तृत्वात् कर्तृत्व-समर्पणं, परम-शेषित्वाद् आराध्यत्वादि-समर्पणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Here the doubt is – Jivatma is told as कर्ता in shastras – कर्ता शास्त्रार्थवत्त्वात् (ब्र.सू. 2-3-33) says Jivatman is कर्ता because shastra is purposeful. And Indra and other deities are objects of
 

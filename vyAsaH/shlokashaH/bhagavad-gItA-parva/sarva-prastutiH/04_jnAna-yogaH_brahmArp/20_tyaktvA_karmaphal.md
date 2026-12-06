@@ -39,7 +39,7 @@ title = "20 त्यक्त्वा कर्मफलासङ्गम्"
 ॥4.20॥ अनन्तर-श्लोकस्यार्थान्तर-परत्व-पौनरुक्त्ययोर् व्युदासायाह -- **एतद् एव विवृणोतीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मफलासङ्गं त्यक्त्वा Having given up desire in the fruits of karma निराश्रयः not having the idea of support in the impermanent body नित्यतृप्तः having fully satisfied in the contemplation of the eternal Self कर्मण्यभिप्रवृत्तोऽपि सः such a person, though engaged with all willingness in the karma नैव किञ्चित् करोति remains as though he has not done anything. कर्मफलसङ्गं त्यक्त्वा नित्यतृप्तो नित्ये स्वात्मनि एव तृप्तः, निराश्रयः अस्थिरप्रकृतौ आश्रयबुद्धिरहितो यः कर्माणि करोति
 
@@ -68,7 +68,7 @@ Whoever performs actions, renouncing attachment to their fruits and is satisfied
 तद्-वृत्तस्याकाङ्क्षया **य** इत्य् अध्याहृतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स कर्मणि आभिमुख्येन प्रवृत्तः अपि न एव किंचित्िं कचित्िं कचित् कर्म करोति; कर्मापदेशेन ज्ञानाभ्यासम् एव करोति इत्यर्थः – though such a person does karmas with lot of willingness, does not actually do any karma – means with the pretext of doing karma he will actually be doing ज्ञानाभ्यास only – that is continuous contemplation of Self only.
 
@@ -100,7 +100,7 @@ such a perosn, even though fully engaged in actions, does not act at all.
 "**नैव किञ्चित्**" इत्य् उक्ते सामान्यतो ज्ञानम् अपि निषिद्धं स्याद् इति तद्-व्युदासायोचितं विशेष्यम् आह -- **नैव किञ्चित् कर्मेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स कर्मणि आभिमुख्येन प्रवृत्तः अपि न एव किंचित् कर्म करोति; - The meaning of अभि in अभिप्रवृत्तोऽपि is given as आभिमुख्य or तदेकपरते – single mindedness or with lot of willingness. The mula sloka just says नैव किञ्चित् करोति – it actually means नैव किञ्चित् कर्म करोति as it does not negate ज्ञान. कर्मापदेशेन ज्ञानाभ्यासम् एव करोति इत्यर्थः – Even if such a person is doing karma, he does not do any karma – sounds contradicting – so explained as he actually does ज्ञानाभ्यास only with the pretext of karma. He will be performing karma but he is so steadfast at the same time in the contemplation of Self that he actually does that only. So karmayoga is actually only making the senses involve in objects which are favourable and prevents the senses from विपरीतविषयसंचरण.
 

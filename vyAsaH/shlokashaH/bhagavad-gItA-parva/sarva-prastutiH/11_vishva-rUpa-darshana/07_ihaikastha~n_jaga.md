@@ -47,7 +47,7 @@ title = "07 इहैकस्थञ् जगत्कृत्स्नम्"
 यद् वा, कृत्स्नस्य एकस्थत्व-वचनात् तद्-एक-देश-स्थितिः फलिता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गुडाकेश Hey Arjuna, मम इह देहे in this one body of mine एकस्थं and even in that in a minute part सचराचरं जगत् कृत्स्नं the entire world consisting of the movables and the immovables यच्चान्यत् द्रष्टु मिच्छसि and anything else other than them that you wish to see अद्य पश्य see them also today.
 
@@ -75,7 +75,7 @@ Whatever else you desire to see (i.e., Arjuna's chances of victory), behold that
 तत्रापि समुच्चय-सामर्थ्याद् देहैक-देशाश्रितत्वम् आह -- **तद् अपी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भूः पादौ यस्य नाभिः वियत् असुरनिलः चन्द्रसूर्यौ च नेत्रे कर्णावाशाः शिरोद्यौः मुखमपि दहनो यस्त वास्तोयमब्धिः अन्तस्थं यस्यं विश्वं सुरनरखगगोभोगिगन्धर्वदैत्यैः चित्रं रं रंयते तं त्रिभुवनवपुषं विष्णुं – Vishnu who has the entire three worlds as HIS body. WE meditate on Vishnu having the earth as feet, navel as sky etc. But here the entire world is in one small part of HIS form.
 

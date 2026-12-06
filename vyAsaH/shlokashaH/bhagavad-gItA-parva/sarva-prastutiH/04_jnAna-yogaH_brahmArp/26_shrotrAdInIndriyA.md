@@ -54,7 +54,7 @@ Others endeavour towards the restraint of the senses like ear and the rest, i.e.
 अत्र प्रतीन्द्रियं संयम-भेदात् **संयमाग्निषु** इति बहु-वचनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्ये Some other Karmayogis श्रोत्रादीनि इन्द्रियाणि संयमाग्निषु जुह्वति perform Homa with Indriyas such as shrotra etc. in the fire of restraint अन्ये Some others, शब्दादीन् विषयान् इन्द्रियाग्निषु जुह्वति perform homa with the objects of senses such as shabda, sparsha etc. in the fires of indriyas or sense organs.
 
@@ -101,7 +101,7 @@ Other Yogins endeavour to prevent the attachment of the senses to sound and othe
 निषिद्धादिभ्यो ऽत्यन्त-निवारणं, धर्माविरुद्धेष्व् अति-सङ्ग-निवृत्तिश् च विवक्षिता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विषयप्रवणतानिवारण – Since it is not possible to completely eliminate the contact with all sense objects or their effects, it is mainly about those which are prohibited and with respect to those which are not against dharma (धर्म-अविरुद्ध), not being too involved.
 

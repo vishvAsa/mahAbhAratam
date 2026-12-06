@@ -47,7 +47,7 @@ title = "12 मोघाशा मोघकर्माणो"
 ॥9.12॥ **मोघाशाः** इति श्लोकेन प्रस्तुतस्य हेतु-फले प्रतिपाद्येते। मोहिनी-प्रकृत्याश्रयणं हि मोघाशत्वादौ हेतुर् इति पूर्वम् उत्तरार्ध-व्याख्या।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.12 9.12
 
@@ -78,7 +78,7 @@ Sloka 9.12 9.12
 **मोहिनीम्** इत्य् अनेन भगवत्-परत्व-तिरोधानादिकम् अभिप्रेतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मम मनुष्यत्वे परमकारुण्यादि परत्वतिरोधानकरीं – In my manifestation taking the human form that which hides my attributes such as utmost compassion and others which indicate my Supremacy
 
@@ -109,7 +109,7 @@ Men yielding to the deluding nature characteristics of Asuras and Raksas and not
 वैपरीत्यं च अस्वतन्त्रे स्वतन्त्रत्वम्, अन्यदीये स्वकीयत्वम्, अजडे नित्ये जडत्वानित्यत्वादिकम्, अस्थिरे स्थिरत्वम् इत्यादिकं द्रष्टव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मोघकर्माणः – मोघारम्भाः – they start to engage in actions which do not yield any benefit s which do not yield any benefit
 
@@ -146,7 +146,7 @@ They are ignorant on account of their being devoid of knowledge of truth everywh
 **मोघ-ज्ञानाः** इति ज्ञान-विशेषस्य विहितत्वात् तत एव तत्-कारणस्य च निषेद्धुम् अशक्यत्वाद् **विचेतसः** इति निषेधस् तद्-अतिरिक्त-ज्ञान-पर इत्य् अभिप्रायेणाह -- **सर्वत्र विगत-याथात्म्य-ज्ञाना** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विचेतसः तथा सर्वत्र विगतयाथा विगतयाथात्म्यज्ञानाः – and with respect to everything their knowledge will not be true knowledge as things exist.
 
@@ -168,7 +168,7 @@ Whatever they do regarding Me, the Lord of all, is done with an attitude that I 
 अत्र यथार्थ-ज्ञानाभावान् मोघ-ज्ञानत्वं, तत एव मोघाशत्व-मोघारम्भत्वे इति क्रमः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मां सर्वेश्वरम् इतरसमं मत्वा, मयि यत् कर्तुम् इच्छन्ति, यदुद्दिश्य आरम्भान् कुर्वते, तत् सर्वं मोघं भवति इत्यर्थः – that that means thinking ME who is the Supreme Lord as equal to others, whatever they desire to do with respect to ME, wanting to achieve whatever they start karmas, all those become futile.
 

@@ -64,7 +64,7 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 फलितम् आह -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.16 8.16
 
@@ -103,7 +103,7 @@ On the contrary there is no rirth to those who attain Me, the Omniscient, who ha
 असर्वज्ञम् असत्य-सङ्कल्पं कार्य-कोटि-घटितं (तमनिर्गुणं) निर्घृणं रजस्तमो-मूल-राग-द्वेषादि-नाना-विकार-शालिनं कञ्चन क्षुद्र-दैवतं प्राप्तानां हि तद्-अन्येन तेनैव वा पुनरावृत्तिः स्याद् इति विशेषणानां तात्पर्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मां - सर्वज्ञं सत्यसङ्कल्पं निखिलजगदुत्पत्तिस्थितिलयलीलं परमकारुणिकं सदैकरूपं प्राप्तानां विनाशप्रसङ्गाभावात् तेषां पुनर्जन्म न विद्यते – The word तु in मामुपेत्य तु shows the other पक्ष – which is अपुनरावृत्ति and the special reasons associated with it are explained in Bhashya starting with the attribute सर्वज्ञं. Attaining the worlds of gods who do not have these attributes would lead to पुनरावृत्ति.
 

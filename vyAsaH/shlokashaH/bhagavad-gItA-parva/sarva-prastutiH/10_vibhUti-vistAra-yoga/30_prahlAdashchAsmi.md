@@ -43,7 +43,7 @@ title = "30 प्रह्लादश्चास्मि"
 इत्यादिना प्रह्लादोत्कर्षः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.30 0.30
 
@@ -77,7 +77,7 @@ Of those who reckon with the desire to cause evil, I am the god of death - (here
 पक्षिषु वैनतेयस्य वेगातिशयाद् वेद-मयत्वादिना चोत्कर्षः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनर्थप्रेप्सुतया गणयतां मध्ये कालः मृत्युः अहम् – Among those who keep track desiring to cause something bad, I am Mrutyu.
 

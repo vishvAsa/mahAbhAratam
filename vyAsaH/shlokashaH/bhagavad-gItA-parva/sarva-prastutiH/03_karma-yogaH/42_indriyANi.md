@@ -55,7 +55,7 @@ title = "42 इन्द्रियाणि"
 इत्य् अभिप्रायेणाह - ज्ञानविरोधिष्विति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The important ones among those which are opposed to Jnana are going to be told now: The need for controlling the sense organs was told. Now compared to the senses, the need for controlling mind and buddhi is much more and so they are bigger enemies is going to be told.
 
@@ -123,7 +123,7 @@ The senses are called the important obstacles of knowledge, because when the sen
 अस्य तेभ्यः परत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानविरोधे प्रधानानि इन्द्रियाणि आहुः, यतः इन्द्रियेषु विषयव्यापृतेषु आत्मनि ज्ञानं न प्रवर्तते, - It is said that s said that among those which are opposed to Jnana sense are the primary enemies. That is because, when the senses are engrossed in their respective sense objects, the knowledge of the Self does not arise.
 
@@ -170,7 +170,7 @@ The senses are called the important obstacles of knowledge, because when the sen
 एवं-विध-वैलक्षण्यार्थो वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मन मनसस्तु परा बुद्धिः, मनसि वृत्त्यन्तरविमुखे अपि विपरीताध्यवसायप्रवृ विपरीताध्यवसायप्रवृत्तौ सत्यां ज्ञानं न प्रवर्तते - Buddhi (the determination of mind) is superior to mind. Because even if the mind is turned away from sense objects, if one is determined to engage in wrong things, knowledge of Self doe objects, if one is determined to engage in wrong things, knowledge of Self does not arise. s not arise.
 
@@ -220,7 +220,7 @@ But even if all of them upto the intellect are ietened from their activity, stil
 रजस्-समुद्भवो वर्तयित्वेति पदाभ्यां कामस्याध्यवसायादि-निरपेक्षोत्पत्तिकत्व--  तद्-उपकरणत्व-लक्षणं वैषम्यं तु-शब्द-द्योतितं विवृतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वेषु बुद्धिपर्यन्तेषु उपरतेषु अपि इच्छापर्यायः कामो रजस्स जस्समुद्भवो वर्तते चेत्, स एव एतानि इन्द्रियादीनि अपि स्वविषये वर्तयित्वा आत्मज्ञानं निरुणद्धि – Even when these upto the buddhi are all made to calm down, ‘desire’ or इच्छा which is another name for kaama which is born of Rajas, if that exists, that alone makes her name for kaama which is born of Rajas, if that exists, that alone makes even these senses to engage in the sense objects and prevents one to get the knowledge of the Self.
 
@@ -294,7 +294,7 @@ Thus it is said here: 'But what is greater than intellect is that.' What is grea
 तथा सत्य् उत्तर-श्लोकस्थात्म-शब्दोऽप्य् एतद्-अनुरोधेन वर्णनीयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदिदम् उच्यते - यो बुद्धेः परतः तु सः, इति, बुद्धेः अपि यः परः सः कामः इत्यर्थः – That is told as यो बुद्धेः परतस्तु सः. That which is more powerful than buddhi among the enemies of Jnana is kaama.:. That which is more powerful than buddhi among the enemies of Jnana is kaama.
 

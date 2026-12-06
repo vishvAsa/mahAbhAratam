@@ -72,7 +72,7 @@ title = "09 कट्वम्ललवणात्युष्णतीक्�
 एतेन प्राग्-उक्त-युक्ताहारत्वं च विवृतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.9 17.9
 
@@ -98,7 +98,7 @@ The foods that are bitter, sour, very salty, over-hot, very pungent, dry and bur
 कट्वादीनां विदाहिन इति भ्रम-व्युदासायात्र समासोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कटुरसाः, अम्लरसाः, लवणोत्कटाः, अत्युष्णाः, अतितीक्ष्णाः, रूक्षाः, विदाहिनः च इति कट्वम्लवणात्युष्णतीक्ष्णरूक्षविदाहिनः, - The vigraha for this samasta pada is indicated in bhashya.
 
@@ -132,7 +132,7 @@ Pungent foods are those which are unsuitable and difficult to be taken by others
 अतो ऽत्र प्रयोग-क्षण-प्रभृति प्रतिकूलतमानि द्रव्याणि तीक्ष्णानीत्य् अभिप्रायेणोदाहरति -- **अतिशैत्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतिशैत्यातितैक्ष्ण्यादिना दुरुपयोगाः तीक्ष्णाः, - Those that are तीक्ष्ण are ones which are not fit for use due to being very cold or burning due to pungent spices.
 
@@ -156,7 +156,7 @@ Dry things are those which cause the feeling of dryness in the eater.
 वात-कोपनत्वम् अनेन सिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शोषकराः रूक्षाः – रूक्ष means that which dries up the mouth or drains liquids from body etc.
 
@@ -200,7 +200,7 @@ Foods of this kind are relished by men of Rajasik nature.
 **एवंविधा** इति पूर्ववत्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवंविधाः आहारा राजसस्य इष्टाः – These types of food items are liked by people of raajasa prakruti. f raajasa prakruti.
 
@@ -226,7 +226,7 @@ They promote pain, sorrow and disease.
 न केवलम् अत्रैव तमोवद् दुःखादि-हेतुत्वम्, अपि तु परम्परया पर-लोके देहान्तरे ऽपीत्य् अभिप्रायेण सत्त्व-वर्धक-सात्त्विकाहार-समान-न्याय-सिद्धम् अर्थम् आह -- **रजो-वर्धनाश् चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते च रजोमयत्वाद् दुःखशो क-आमय वर्धनाः रजोवर्धनाः च – And because of having excess of रजोगुण they caused increased mental stress, grief and diseases and thereby result in increased रजोगुण. कटुरसाः, अम्लरसाः, लवणोत्कटाः, अत्युष्णाः, अतितीक्ष्णाः, रूक्षाः, विदाहिनः च इति कट्वम्लवणात्युष्णतीक्ष्णरूक्षविदाहिनः, - The Sloka just says कटु, अम्ल etc and since they are all used to indicate tamarind and such food items, these terms are explained in bhashya as कटुरस, अम्लरस etc.
 

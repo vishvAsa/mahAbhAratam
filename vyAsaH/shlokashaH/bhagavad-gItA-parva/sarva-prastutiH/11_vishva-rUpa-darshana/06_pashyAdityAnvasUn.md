@@ -51,7 +51,7 @@ Behold in My single form (i.e., the many forms in the one form revealed to Arjun
 **पश्यादित्यान्** इत्यादिना प्रधान-देवास् त्रयस्त्रिंशत् प्रथमं निर्दिश्यन्त इत्य् अभिप्रायेण **द्वादशे**त्यादि-सङ्ख्या-विशेष-प्रदर्शनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, आदित्यान् See the Adityas, वसून् the Vasus, रुद्रान् the Rudras, अश्विनौ Ashwini devatas, तथा and मरुतः the Maruts अदृष्टपूर्वाणि and any form not seen before आश्च र्याणि बहूनि and many wonders पश्य behold them. मम एकस्मिन् रूपे पश्य आदित्यान् द्वादश, वसून् अष्टौ, रुद्रान् एकादश, अश्विनौ देवौ, मरुतः च एकोनपञ्चाशतम् ।
 
@@ -76,7 +76,7 @@ This is just illustrative.
 वक्ष्यमाणानुसारेण दृष्ट-मात्राश्रयत्व-व्युदासायाह -- **प्रदर्शनार्थम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रदर्शनार्थमिदम् – These are upalakshana for the rest and were told only for mere indication.
 
@@ -100,7 +100,7 @@ Behold all those things directly perceived in this world and those described in 
 एतेनातीन्द्रिये वस्तुनि सामान्यतः शास्त्रावगते ऽपि साक्षात्कारैक-समधिगम्या बहवो विशेषाः सन्तीति सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इह जगति प्रत्यक्षदृष्टानि शास्त्रदृष्टानि च यानि वस्तूनि – In this world, whichever objects are directly seen or whichever objects are known through shastras, all those,
 

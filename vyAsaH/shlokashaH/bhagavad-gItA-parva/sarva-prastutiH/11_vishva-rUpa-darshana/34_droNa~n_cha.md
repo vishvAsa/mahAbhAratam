@@ -57,7 +57,7 @@ title = "34 द्रोणञ् च"
 ॥11.34॥ अर्जुनस्यास्थान-स्नेह-कारुण्य-धर्माधर्म-भय-मूलं "**कथं भीष्मम्**" [2।4] इत्यादिकं साक्षात् प्रतिवक्ति -- **द्रोणं चे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मया हतान् Already killed by ME द्रोणं च भीष्मं च जयद्रथं च कर्णं Drona, Bhishma, Jayadratha, Karna तथा अन्यान् योधमुख्यान् अपि and also other important warriors त्वं जहि you win over. युध्यस्व Engage in
 
@@ -74,7 +74,7 @@ title = "34 द्रोणञ् च"
 Say Drona, Bhisma, Karna, etc., who have ben chosen for destruction by me alone, as they have transgressed the law of righteousness.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतः ते कृतापराधाः मया एव हनने विनियुक्ताः । अतो निर्विशङ्को युध्यस्व । रणे सपत्नान् जेतासि – जेष्यसि । न एतेषां वधे नृशंसतागन्धः । अपि तु जय एव लभ्यते इत्यर्थः । द्रोणभीष्मकर्णादीन् कृतापराधतया मया एव हनने विनियुक्तान् त्वं जहि, त्वं हन्याः – Drona, Bhishma, Karna and others, because of having sinned, who have been assigned or ordered to be destroyed by ME only, you win over them – means you kill them.
 
@@ -98,7 +98,7 @@ Be not distressed, considering, 'How can I slay these teachers, relations and ot
 अत्र च धर्माधर्म-भयादि-व्यर्थता-हेतुर् इत्याह -- **तान् उद्दिश्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतान् गुरून् बन्धून् च अन्यान् अपि भोगसक्तान् कथं हनिष्यामि? इति मा व्य थिष्ठाःव्य थिष्ठाः – Do not feel distressed thinking ‘how can I kill these Gurus and others who are deeply attached to enjoyments?’
 
@@ -125,7 +125,7 @@ These persons are guilty of unrighteousness by siding with the evil-minded Duryo
 तर्हि मा भैषीर् इत्य् अभिप्रायेण "**मा व्यथिष्ठाः**, **युध्यस्व**" इत्यादिकम् उच्यत इत्याह -- **यतस् त** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतः ते कृतापराधाः मया एव हनने विनियुक्ताः – Because they have committed sins, they have been assigned by ME only to be killed.
 
@@ -151,7 +151,7 @@ You shall conqer your enemies in battle.
 तत्रानद्यतन-विवक्षापि नास्तीत्य् अभिप्रायेणाह -- **जेष्यसी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रणे सपत्नान् जेतासि – जेष्यसि – You will become one who has won over enemies – means you will win over them.
 
@@ -175,7 +175,7 @@ In slaying them, there is not the slighest trace of cruelty. The purport is that
 अनुकूलेषु ह्य् आनृशंस्यम् इत्य् अभिप्रायेण **सपत्न-शब्द** इति चाभिप्रेतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न एतेषां वधे नृशंसतागन्धः । अपि तु जय एव लभ्यते इत्यर्थः – There is no scent of cruelty in killing them. On the other hand, you will attain victory only.
 

@@ -52,7 +52,7 @@ title = "38 विषयेन्द्रियसंयोगाद्यत�
 That which at the 'beginning,' i.e., at the time of experience looks like elixir because of the contact of senses with their objects agreable to them,
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत्तत् That sukha which विषयेन्द्रियसंयोगात् due to the contact of senses with their objects अग्रे अमृतोपमं is equal to amruta at the time of experience परिणामे विषमिव and is like poison at the end तत् सुखं that sukha राजसं स्मृतम् is said to be raajasa. अग्रे - अनुभववेलायां विषयेन्द्रियसंयोगाद् यत् तद् अमृतम् इव भवति, परिणामे - विपाके विषयाणां सुखतानिमित्तक्षुधादौ निवृत्ते तस्य च सुखस्य निरयादिनिमित्तत्वाद् विषम् इव पीतं भवति; तत् सुखं राजसं स्मृतम् ।  
 अग्रे - अनुभववेलायां – ‘agre’ means at the time of experience of sense objects,
@@ -94,7 +94,7 @@ but 'at the end,' i.e., when satiation or further incapacity to enjoy due to ove
 **निरयादि-निमित्तत्वाद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परिणामे - विपाके – and in the end when it is giving the fruits,
 

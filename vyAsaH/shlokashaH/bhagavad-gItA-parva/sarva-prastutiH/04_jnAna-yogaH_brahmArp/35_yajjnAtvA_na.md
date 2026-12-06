@@ -39,7 +39,7 @@ title = "35 यज्ज्ञात्वा न"
 ॥4.35॥ कर्मान्तर्भूतस्यात्म-याथात्म्य-ज्ञानस्य विपाकानुगुणं कालेन वेदनीयस्य साक्षात्कारावस्थायाश् चिह्नं **यज् ज्ञात्वा** इत्य् अनेन श्लोकेनोच्यत इत्याह -- **आत्म-याथात्म्येति।**
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 35 And the benefit of acquiring such knowledge is that there will be no मोह or confusion again is told along with the nature of such realization.
 
@@ -61,7 +61,7 @@ Having which knowledge, you will not again fall into this delusion of mistaking 
 **एवम्** इत्य् अस्यार्थो **देहेत्यादिनोक्तः।**
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मयाथात्म्यविषयस्य ज्ञानस्य साक्षात्काररूपस्य लक्षणम् आह –
 
@@ -99,7 +99,7 @@ By this (knowledge) you will see in yourself all the beings which appear in dive
 "पुमान् न देवो न नरः" (वि.पु.2।13।98), "नायं देवो न मर्त्यो वा" इत्याद्य् अनुसारेणाह -- **ज्ञानैकाकारतयेति।**
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 येन च देवमनुष्याद्याकारेण अनुसंहितानि सर्वाणि भूतानि स्वात्मनि एव द्रक्ष्यसि – Being endowed with which knowledge you will see all the Individual Selves which are being perceived as of the form of m of देव, मनुष्य and others in your own Self meaning equal to your own Individual Self.
 
@@ -128,7 +128,7 @@ Sri Krsna will later on instruct that the nature of the self, dissociated from t
 स्वात्मनि सर्वानुसन्धान-हेतुतयोक्तं साम्यं परस्ताद् वक्ष्यमाणत्वाद् इहानुक्तम् इत्य् अभिप्रायेणाह -- **प्रकृति-संसर्गेति।**
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतः तवअन्येषां च भूतानां प्रकृतिवियुक्तानां ज्ञानैकाकारतया साम्यम्, प्रकृतिसंसर्गदोषविनिर्मुक्त-आत्मस्वरूपं सर्वं समम् इति च वक्ष्यते - 'निर्दोषं हि समं ब्रह्मब्र ह्म तस्मात् ब्रह्मणिब्र ह्मणि ते स्थिताः' (:' (:' (गीता 5-19) इति – That is because I am going to teach you later that your Self and also other individual selves are all equal being of the nature of consciousness alone when the conjunction with matter is not there. The nature of all the Individual Selves when it gets rid of the defect of the nature of association with matter is equal. This will be taught in next chapter as '
 
@@ -157,7 +157,7 @@ And then you will see all beings without any exception in Me, because of the sim
 अनीश्वराणां कर्म-वश्यानां कथम् ईश्वर-निदर्शनेनानुसन्धानम् इत्य् अत्राह -- **मत्-स्वरूप-साम्यात् परिशुद्धस्येति।**
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथो मयि सर्वभूतानि अशेषेण द्रक्ष्यसि, मत्स्वरूपसाम्यात् परिशुद्धस्य सर्वस्य आत्मवस्तुनः – So you will see all sentients as equal to me. Because the nature of Self which is pure is equal to my nature which is also consciousness. The equality is in both being of the nature of consciousness.
 
@@ -207,7 +207,7 @@ So the euality of the selves, devoid of name and form, with the nature of the Su
 **नाम-रूप-विनिर्मुक्तस्येति** पदेन "तथा विद्वान् नाम-रूपाद् विमुक्तः" (मुं.उ.3।2।8) इति तत्रत्यं वाक्यान्तरम् अपि स्मारितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा 'तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति' (मु॰उ॰ 3 0 3-1-3) इत्येवमादिषु नामरूपविनिर्मुक्तस्य आत्मवस्तुनः परस्वरूपसाम्यम् अवगम्यते; - In the same way, At that time a knower of Brahman (
 
@@ -243,7 +243,7 @@ Therefore all selves dissociated from Prakrti are eal in nature to one another a
 अतः स्वात्मनि परेषां दर्शनं सर्व-समानाकारानुसन्धानम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यद् ज्ञानं ज्ञात्वा पुनः एवं देहाद्यात्माभिमानरूपं तत्कृतं ममताद्यास्पदं च मोहं न यास्यसि,येन च देवमनुष्याद्याकारेण अनुसंहितानि सर्वाणि भूतानि स्वात्मनि एव द्रक्ष्यसि - The mula sloka says आत्मनि अथो मयि – to make it clear that there is no सामानाधिकरण्य between आत्मनि and मयि, Bhashya is स्वात्मन्येव. The साक्षात्कार here is with respect to one’s own Self and अथो मयि is indicated separately and it is also a state of maturity of समदर्शित्व which will be told later. Considering all these, सामानाधिकरण्य is not proper is the bhava.
 

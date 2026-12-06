@@ -50,7 +50,7 @@ title = "18 अहङ्कारम् बलम्"
 भगवत्-प्रसादाद् एवेष्ट-प्राप्त्य्-अनिष्ट-परिहाराव् इत्य् अस्य विपरीतौ काम-क्रोधाव् इति क्रमेण दाम्भिक-यज्ञेतिकर्तव्यता-क्रमं विवृणोति -- **अनन्यापेक्ष** इत्यादिभिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.18 16.18
 
@@ -72,7 +72,7 @@ And they perform Yajnas being endowed with the demoniac nature as told next. Her
 They depend on their egoism in the form of 'I can do everything without the help of anyone';
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्यापेक्षः अहम् एव सर्वं करोमि इति एवंरूपम् अहङ्कारम् आश्रिताः, - Having resorted to egoistic feeling that without anyone’s help I will do everything myself,
 
@@ -88,7 +88,7 @@ They depend on their egoism in the form of 'I can do everything without the help
 likewise, in performing everything they depend on their power, 'My power is sufficient';
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा सर्वस्य करणे मब्दलम् एव पर्याप्तम् इति च बलम्, - in the same way depending on their own power thinking ‘my own strength is enough for achieving everything’, verything’,
 
@@ -104,7 +104,7 @@ likewise, in performing everything they depend on their power, 'My power is suff
 hence pride takes the following form, 'There is nobody like myself.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो 'मत्सदृशो न कश्चि द् कश्चि द् अस्ति' इति च दर्पम्, - Because of that, having the arrogance that ‘there is no one equal to me’,
 
@@ -120,7 +120,7 @@ hence pride takes the following form, 'There is nobody like myself.
 Desire takes the form of, 'Because I am so, everything is fulfilled by my mere desire.'
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'एवंभूतस्य मम काममात्रेण सर्वं संपत्स्यते' इति कामम्, - having the desire that ‘everything will be fu having the desire that ‘everything will be fulfilled by mere wanting by me who is such’,
 
@@ -136,7 +136,7 @@ Desire takes the form of, 'Because I am so, everything is fulfilled by my mere d
 'Wrath consits in conceiving, 'I shall slay those who cause evil to me.'
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मम ये अनिष्टकारिणः तान् सर्वान् हनिष्यामि' इति च क्रोधम्, - exhibiting anger of the form, ‘I will destroy everyone who cause evil to me’,
 
@@ -211,7 +211,7 @@ they evince malice towards Me, the Supreme Person abiding in their own bodies as
 इत्यादि चात्रानुसन्धेयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् एतान् संश्रिताः – thus having resorted to all these, ted to all these, स् वदेहेषुस्वदेहेषु परदेहेषु च अवस्थितं सर्वस्य कारयितारं पुरुषोत्तमं माम् अभ्यसूयकाः - प्रद्विषन्तः – hating ME who is Purushottama, who is responsible for getting all actions done and who is present in their own body and also in others’ bodies,
 
@@ -252,7 +252,7 @@ they perform all acts like sacrifices etc., depending only on their egoism.
 **नाम-यज्ञैः** [16।17] इत्य् अस्योपलक्षणम् आह -- **यागादिकं सर्वम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहङ्कारादिकान् संश्रिताः, - resorting to egoism and other bad qualities,
 

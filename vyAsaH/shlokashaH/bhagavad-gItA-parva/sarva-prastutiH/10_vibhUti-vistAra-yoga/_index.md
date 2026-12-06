@@ -25,7 +25,7 @@ title = "+१० विभूति-विस्तार-योग"
 **इदानीं प्रपञ्च्यते** इति पद-द्वयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 So far Bhaktiyoga was taught with all accessories. Now in order to induce such devotion and to nourish it so that it becomes abundant, the eternity of the groups of auspicious qualities such as unchallenged sovereignty etc. of Bhagavan and that everything is being HIS body has HIM only as the Self and is governed by HIM is being explained in detail.
 

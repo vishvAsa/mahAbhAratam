@@ -45,7 +45,7 @@ title = "26 मुक्तसङ्गोऽनहंवादी"
 तत एव कर्मणि स्वकीयतानुसन्धान-रूप-सङ्गोऽपि प्रतिषिद्धः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 18.26
 
@@ -75,7 +75,7 @@ Sloka
 तत्र मनः-पूर्वा हि वाग् इत्य् अभिप्रायेणाऽऽह -- **कर्तृत्वाभिमान-रहित** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनहंवादी दी - कर्तृत्वाभिमानरहितः, - one who does not have the selfish feeling of agency,
 
@@ -99,7 +99,7 @@ He is endued with 'steadiness and zeal.' 'Steadiness' is perseverance in regard 
 प्रयत्न-रूपस्योत्साहस्य कर्तृ-शब्देनैव सिद्धत्वाद् राजसादि-कर्तृ-साधारण्याच् च विशेष-विवक्षाम् आह -- **उद्युक्त-चेतस्त्वम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 धृत्युत्साहसमन्वितः – endowed with dhruti and utsaaha,
 
@@ -128,7 +128,7 @@ One who is enduded with these, and whose mind remains firm, untouched by success
 मुक्त-सङ्गत्व-फलं वा निर्विकारत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सिद्ध्योः निर्विकारः – unaffected by siddhi and asiddhi,
 

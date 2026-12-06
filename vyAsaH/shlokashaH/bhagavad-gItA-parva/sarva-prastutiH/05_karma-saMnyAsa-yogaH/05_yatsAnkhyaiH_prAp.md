@@ -69,7 +69,7 @@ title = "05 यत्साङ्ख्यैः प्राप्यते"
 अत्र साङ्ख्य-योग-शब्दौ नोपाय-परौ, बहुवचनानौचित्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् एव विवृणोति –
 
@@ -105,7 +105,7 @@ He alone is wise who sees that Sankhya and the Yoga are one and the same because
 **स पश्यति** इत्य् एतत् "न पण्डिताः" \[5।4\] इत्य् एतत्-प्रतिरूपं दर्शयति -- **स एव पण्डित** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् एकफलत्वेन एकं वैकल्पिकं सांख्यं च योगं च यः पश्यति, स पश्यति, स एव पण्डितःइत्यर्थः – When two means are not mutually accessories (अङ्गाङ्गिभाव is not there) and one does not depend on other for end result, the ऐक्य is for अनुष्ठानविकल्प – option to chose anyone for practice. This can also be seen in Brahmavidyas found in Upanishads. There are 32 and the end result of Moksha is same for all and if a doubt arises whether a mumukshu should chose one or more than one etc, sutrakara says विकल्पोऽविशिष्टफलत्वात् – there is vikalpa means option to choose any one as the fruit achieved by all is the same.
 

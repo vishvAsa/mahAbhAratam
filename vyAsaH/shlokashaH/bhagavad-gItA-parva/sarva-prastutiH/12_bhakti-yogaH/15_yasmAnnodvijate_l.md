@@ -39,7 +39,7 @@ title = "15 यस्मान्नोद्विजते लोको"
 ॥12.15॥ अथ निर्ममत्वादि-फल-भूतं लोकोद्वेग-कर-कर्म-त्याग-रूपं गुणं विदधत् तत्-फल-योगं च दर्शयति -- **यस्मात्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्मात् Due to which karmayogi लोकः नोद्विजते the people of the world do not get stressed, यः लोकात् नोद्विजते and that karmayogi who does not get stressed due to the people, यः हर्षामर्षभयोद्वेगैः मुक्तः who is rid of happiness, anger, fear and stress सः मे प्रियः such a yogi is dear to ME. यस्मात् कर्मनिष्ठात् पुरुषान्निमित्तभूतात् लोको न उद्विजते, यः लोकोद्वेगकरं कर्म किंचिद्िं कचिद्िं कचिद् अपि न करोति इत्यर्थः । लोकात् च निमित्तभूताद् यः न उद्विजते, यम् उद्दिश्य सर्वलोको न उद्वेगकरं कर्म करोति, सर्वाविरोधित्वनिश्चयात् । अत एव कंचन प्रति हर्षेण, कंचन प्रति अमर्षेण, कंचन प्रति भयेन, कंचन प्रति उद्वेगेन मुक्तः एवंभूतः यः सः अपि मम प्रियः ।  
 यस्मात् कर्मनिष्ठात् पुरुषान्निमित्तभूतात् लोको न उद्विजते, - Because of which person established in
@@ -88,7 +88,7 @@ He has no cause to 'fear the world,' i.e., no action on the part of others can c
 यथा सर्वाविरोधित्वेन कर्म-निष्ठं लोको निश्चिनुयात्, तथा ऽसौ कर्म-निष्ठो वर्तेतेत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः लोकोद्वेगकरं कर्म किंचिद्िं कचिद्िं कचिद् अपि न करोति इत्यर्थः – means one who does not resort to any act which causes stress to others,
 
@@ -114,7 +114,7 @@ Therefore he is not in the habit of showing favour towards someone and intoleran
 पूर्व-श्लोकोक्त-मैत्रत्व-करुणत्वादि-गुण-गणाभावे ऽपि लोकोद्वेग-कर-कर्म-निवृत्ति-मात्रेणापि प्रीतो भवामीति "स च" इत्यादिनोच्यत इत्याह -- **सो ऽपी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Because of the people of the world one who does not get distressed, means all beings of the world do not engage in any act which causes stress to such a person due to the understanding th that he is not unfriendly to anyone, at he is not unfriendly to anyone,
 

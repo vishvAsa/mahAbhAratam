@@ -52,7 +52,7 @@ Of those who practise fraud with a view to defeat each other, I am gambling such
 तस्य चातिशयितत्वम् अनायासेन धर्माविरोधेनाभ्युपगमाद् एव समस्त-धन-हरणादेः शक्यत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 छलयतां Among those who cheat द्यूतम् अस्मि I am the game of chance played with dice or gambling. तेजस्विनां तेजः अहम् I am the glory of the glorious ones. जयोऽस्मि I am the victory of those who achieve victory व्यवसायोऽस्मि I am the final resolution among of those who establish the nature of realities. सत्ववतां सत्वम् अहम् I am the magnanimity of those who possess magnanimity of mind.
 
@@ -97,7 +97,7 @@ I am the magnanimity of those who possess magnanimity of mind.
 एतेन पराभिभव-सामर्थ्यादि-लक्षणात् तेजसो ऽपि सत्त्वस्यात्र भेद उक्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत्त्वम् – There are many meanings to this word. It means व्यवसाय, द्रव्य, जन्तु etc. Because व्यवसाय is told earlier, this is given the meaning महामनस्त्व. तेजस् – Is defined as पराभिभवन्सामर्थ्य. The very presence of one makes the enemy shiver with fear. Example given is the way मारीच used to shiver at the very thought of श्रीराम.
 

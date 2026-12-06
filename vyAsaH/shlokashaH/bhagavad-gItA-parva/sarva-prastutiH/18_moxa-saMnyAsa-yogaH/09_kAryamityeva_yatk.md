@@ -39,7 +39,7 @@ title = "09 कार्यमित्येव यत्कर्म"
 ॥18.9॥ अथ "त्यागो हि" \[18।4\] इत्यादिना स्मारितम् एवोद्धृत्य सत्त्व-कार्य-यथावस्थित-ज्ञान-मूलतया तस्यैव शास्त्रीयत्वं द्रढयति -- **कार्यम् इत्य् एव** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.9 18.9
 
@@ -71,7 +71,7 @@ Sloka 18.9 18.9
 अत एव ह्य् अनन्तर-श्लोके **त्यागी** इति शब्दः सङ्ग-फल-कर्तृत्व-त्यागीति व्याख्यायते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नित्यनैमित्तिकमहायज्ञादिवर्णाश्रमविहितं कर्म मदाराधनरूपतया कार्यं - स्वयंप्रयोजनम् इति मत्वा – With the knowledge that the nitya and naimittika karmas or daily and occasional duties that are ordained r daily and occasional duties that are ordained as obligatory for one’s station in life are to be performed as forms of MY worship means just for their own sake (for pleasing Bhagavan alone),
 
@@ -98,7 +98,7 @@ Sloka
 It is noted in Sattva. The idea is that it is rooted in the knowledge of the meaning of the Sastras as it really is.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथावस्थित शास्त्रार्थज्ञानमूल इत्यर्थः – which means it is out of proper knowledge of the meanings of shastra.
 
@@ -124,7 +124,7 @@ It is noted in Sattva. The idea is that it is rooted in the knowledge of the mea
 That Sattva generates the knowledge of things as they really are, has been taught in: 'From Sattva arises knowledge' (14.17), and it will be further declared: 'That reason by which one knows action and renunciation, what ought to be done and what ought not to be done, fear and fearlessness, bondage and release, O Arjuna, is Sattvika' (18.30).
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत्त्वं हि यथावस्थितवस्तुज्ञानम् उत्पादयति इति उक्तम् – It was told that satva gives rise to knowledge of the true nature of objects,
 

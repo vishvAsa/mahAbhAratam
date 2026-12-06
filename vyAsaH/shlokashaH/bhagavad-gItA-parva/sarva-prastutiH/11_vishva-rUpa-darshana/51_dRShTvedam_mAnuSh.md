@@ -47,7 +47,7 @@ Arjuna said Having beheld this pleasing and unie form of Yours, human in configu
 **मानुषं रूपम्** इत्य् अस्य कर्म-जन्य-प्राकृत-रूप-परत्व-भ्रम-व्युदासायेदं-शब्दाभिप्रेतं वदंस् तद् व्याचष्टे -- **अनवधिकातिशय-सौन्दर्येत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जनार्दन Hey Janardana, तव सौम्यम् इदं your this pleasant मानुषं रूपं दृष्ट्वा human form, having seen this, इदानीं now सचेताः becoming calm minded संवृत्तः feeling alive प्रकृतिङ्गतः अस्मि I have become peaceful.
 

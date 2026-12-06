@@ -39,7 +39,7 @@ title = "02 राजविद्या राजगुह्यम्"
 उपायान्तरेभ्यो ऽस्योपायस्यातिशयं दर्शयति -- **राज-विद्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.2 9.2
 
@@ -86,7 +86,7 @@ This is a 'royal science', the king among sciences; 'the royal mystery', the kin
 **राज-गुह्यम्** इत्य् अस्यापि सप्रयोजनत्वायौपचारिकार्थत्वं दर्शयति -- **महा-मनस एव ही**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 राज्ञां विद्येति वा राजविद्या, राजानो हि विस्तीर्णागाधमनसः, महामनसाम् इयं विद्या इत्यर्थः – Or it is the knowledge possessed by the Kings. Kings are known to be having a mind that is vast and deep. So it is the knowledge acquired by such great minded people. people.
 
@@ -113,7 +113,7 @@ This is 'supreme purifier'; for it removes completely all blemishes opposed to t
 उत्तम-शब्द-विशेषित--पवित्र-शब्द-विवक्षितम् आह -- **मत्-प्राप्ती**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदम् उत्तमम् पवित्रं मत्प्राप्तिविरोध्यशेषकल्मषापहं – पवित्र means that which removes blemishes and purifies. So this vidya is pavitra because it destroys all sins which are opposed to attaining ME Krishna says.
 
@@ -148,7 +148,7 @@ It is realised by 'direct perception'. Avagama' is that which is apprehended - t
 **तदानीम् एवे**त्य् आसक्ति-वशाद् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रत्यक्षावगम – meaning of अवगमः is: is विषयः - that which is known. From which knowledge the object is directly perceivable, that knowledge is told as प्रत्यक्षावगम. भक्तिरूपेण उपासनेन उपास्यमानः अहं तदानीम् एव उपासितुः प्रत्यक्षताम् उपागतो भवामि इत्यर्थः – That means I, who is the objec That means I, who is the object of meditation t of meditation in भक्तिरूप-उपासना – am directly perceived by such meditator.
 
@@ -193,7 +193,7 @@ Even so, it is in 'accord with Dharma' or inseparable from Dharma. What is calle
 इति नैघण्टुक-पाठाच् च **निरतिशये**त्यादिकम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथापि धर्म्यं - धर्माद् अनपेतं, धर्मत्वं हि निःश्रेयससाधनत्वम् – Even being so, it never deviates from dharma. Being a means to attain मोक्ष or परब्रह्मप्राप्ति is its धर्मत्व. स् वस्वरूपेण एव अत्यर्थप्रियत्वेन तदानीम् एव मद्दर्शनापादनतया च स्वयं निःश्रेयसरूपम् अपि निरतिशय-निःश्रेयसरूपात्यन्तिक-मत्प्राप्तिसाधनम् इत्यर्थः – By very nature it is most loving and it reveals ME (Bhagavan Krishna says) at the time of practice itself or during meditation itelf and because of ng meditation itelf and because of that though it by itself is of the form of नि निःश्रेयस् (ultimate benefit which is liberation), it is also the means to incomparable नि निःश्रेयस् which is attaining ME completely.
 
@@ -224,7 +224,7 @@ Because of this, it is 'pleasurable' to practise; its adoption is a matter of su
 स्वरूपतो विषयतश् चात्यर्थानुकूलत्वात् सुखेनानुष्ठेयम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत एव सुसुखं कर्तुं – सुसुखोपादानम् । अत्यर्थप्रियत्वेन उपादेयम् – For that reason only it is most enjoyable to perform.
 
@@ -255,7 +255,7 @@ It is 'abiding', imperishable. It does not perish even after leading to My attai
 तर्हि किम् अन्यद् अधिकं साध्यम् इति शङ्कायाम् अभिप्रेतम् आह -- **एवं-रूपम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अव्य यम् – अक्षयं, मत्प्राप्ति साधयित्वा अपि स्वयं न क्षीयते – It does not end even after making the seeker attain ME.
 

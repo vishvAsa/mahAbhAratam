@@ -39,7 +39,7 @@ title = "45 प्रयत्नाद्यतमानस्तु योग�
 ॥6.45॥ तद् एवं योग-भ्रष्टस्य पुनः संसिद्धौ यत्न-पर्यन्तम् उक्तम्; अथ तत एव तस्यात्म-प्राप्ति-लक्षण-परम-पुरुषार्थ-योगो ऽभिधीयते -- "**प्रयत्नात्**" इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः Because of that प्रयत्नात् यतमानस्तु योगी a Yogi who is putting effort and practicing it अनेक जन्मसंसिद्धः will get the benefits after several births संशुद्धकिल्बिषः and becomes purified having got rid of all sins परां गति याति and attains the vision of the Self. यत एवं योगमाहात्म्यम्; ततः –अनेक-जन्मार्जित-पुण्यसञ्चयैः संशुद्धकिल्बिषः, संसिद्धः संजातः प्रयत्नाद् यतमानः तु योगी चलितोऽपि पुनः परां गति याति एव ।
 
@@ -70,7 +70,7 @@ Because of such excellence of Yoga, through accumulation of merit collected in m
 **परां गतिम्** इति -- योग एव वा तत्-साध्यात्म-प्राप्त्यादिर् वोच्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत एवं योगमाहात्म्यम्; ततः – The word ततः in mula sloka is taken in the sense of cause – हेतुपर and so Bhashya is यतः. अनेक-जन्मार्जित-पुण्यसञ्चयैः संशुद्धकिल्बिषः, संसिद्धः संजातः – The mula अनेक जन्मसंसिद्धः means he will become very fit to practice Yoga due to the efforts put in many births. The reason why he becomes fit is due to becoming pure after getting rid of all sins which were obstructing Yoga. So
 

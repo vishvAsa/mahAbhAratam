@@ -136,7 +136,7 @@ because here only this much knowledge of the self is sufficient - 'the self (as 
 नित्यत्व-स्वयम्प्रकाशत्वानन्दत्व-भगवत्-प्रकारत्व-स्वाभाविकापहत-पाप्मत्वादि-रूपम् अभिप्रेतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 037 काम्यकर्मविषयाया बुद्धेः मोक्षसाधनभूतकर्मविषयां बुद्धि विशिनि विशिनष्टि
 
@@ -227,7 +227,7 @@ For, even if there is no such knowledge, desires for heaven etc., can arise, the
 अतस् तद्-अभावे शास्त्र-विरोधः स्याद् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वरूपयाथात्म्यानिश्चयेस्ये अपि स्वर्गादिफलार्थित्वतत्साधनानुष्ठानतत्फलानुभवानां संभवाद् अविरोधाच्च – मुमुक्षुत्व is extremely difficult to get. Even if one does not have स्वरूपयाथात्म्यनिश्चय one can desire for स्वर्ग and such phalas. Not only interest in such fruits, one can also have interest in means to attain those fruits and would want to enjoy them too. And, it is not शास्त्रविरुद्ध because those karmas are also vaidika karmas only.
 
@@ -357,7 +357,7 @@ In rituals like Darsapurnamasa (new moon and full moon sacrifice), even though a
 तद्-एक-फलान्तर्-भूतम् इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 –
 
@@ -393,7 +393,7 @@ Therefore the Buddhi of irresolute ones has many branches and are endless.
 आकाङ्क्षा-क्रमेणान्वय-प्रदर्शनाय **अनन्ता बहुशाखा** इति व्युत्क्रमेण व्याख्यातम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 41
 
@@ -458,7 +458,7 @@ The purport is: In performing obligatory and occasional rituals, all fruits, pri
 देशादि-वैगुण्य-कृतोत्तराननुष्ठान-परम् इति च दर्शितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 For a मुमुक्षु even अवान्तरफलs will be only to aid in उपासना – what is told in छान्दोग्य – सर्वमायुरेति, ज्योग्जीवति etc are all only for the purposes of उपासना and not for any other purpose and it is अन्तर्भूत in the main मोक्षफल. एतद् उक्तं भवति – एतदुक्तं भवति - संगृहीतस्य विस्तारः संग्रहो विस्तृतस्य च एतदुक्तं भवतिना ।  
 नित्येषु नैमित्तिकेषु कर्मसु प्रधानफलानि अवान्तरफलानि च यानि श्रूयमाणानि तानि सर्वाणि परित्यज्य मोक्षैकफलतया सर्वाणि कर्माणि एकशास्त्रार्थतया अनुष्ठेयानि

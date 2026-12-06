@@ -51,7 +51,7 @@ Serenity of mind, viz., absence of wrath etc., practice of benevolence, viz., th
 इह च मानस-तपो-विभजनान् **मनस** इति बुद्ध्या निष्कृष्यानुषञ्जितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.16 17.16
 
@@ -117,7 +117,7 @@ purity of mind, viz., absence of thought about subjects other than the self - th
 अन्यथा "पञ्चैते तस्य हेतवः" \[18।15\] इत्य् अनेन विरोधात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भावसंशुद्धिः - Though it means purity of thought, emotions etc, in order to avoid पुनरुक्ति of मनःप्रसाद etc, it is explained as not thinking about anything other than the Atman. भाव means अभिप्राय, संशुद्धि means rejection of everything else. And the division of tapas into शारीर etc indicates that shareera, manas and vaak are प्रधान or primary in these and does not mean one is not involved in the other. Because it is going to be told that in any act five elements are involved – indriya, manas, sharira, atman and Ishvara and so there is no विरोध with that.
 

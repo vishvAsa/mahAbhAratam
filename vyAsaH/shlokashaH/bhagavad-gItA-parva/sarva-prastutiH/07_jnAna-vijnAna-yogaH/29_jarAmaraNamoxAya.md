@@ -50,7 +50,7 @@ Those who take refuge in Me and strive for deliverance from old age and death, i
 अत्र "**विदुः**" इति सिद्धवन् निर्देशो वर्तमानापदेशो ऽपि विध्यर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्र त्रयाणांत्र याणां भगवन्तं भजमानानां ज्ञातव्य विशेषान् ज्ञातव्य विशेषान् उपादेयांश्च प्रस्तौति –
 

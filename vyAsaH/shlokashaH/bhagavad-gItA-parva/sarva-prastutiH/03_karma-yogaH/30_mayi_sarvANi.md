@@ -66,7 +66,7 @@ title = "30 मयि सर्वाणि"
 तुल्य-विकल्पो नाभिमत इत्य् अपि सूचितं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदानीम् आत्मनां परमपुरुषशरीरतया तन्नियाम्यत्वस्वरूपनिरूपणेन भगवति पुरुषोत्तमे सर्वात्मभूते गुणकृतं च कर्तृत्वम् आरोप्य कर्मकर्तव्य ता कर्मकर्तव्य ता उच्य च्य च्यते – The Brahmasutra कर्ता शास्त्रार्थवत्त्वात् establishes that Atman (Individual Self) has doership. The next adhikarana starts with the sutra, परात् तु तत् श्रुतेः (ब्र.सू.2-3-40). The meaning of that adhikarana is going to be taught here. नियाम्यत्व is told as स्वरूप of all Atmans because it is their स् वरूपनिरूपकधर्म – among the qualities which define the nature of Atman. All the Selves are like sharira to paramapurusha. The definition of शरीर is यस्य चेतनस्य यत् द्रव्यं सर्वात्मना स्वार्थे नियन्तुं धारयितुं च शक्यं तत् शेषतैकस्वरूपं च तत् तस्य शरीरम्; इतरः शरीरी । This शरीर-शरीरि भाव is called as प्रधानप्रतितन्त्र in our siddhanta. That is something which is unique to our siddhanta.
 
@@ -170,7 +170,7 @@ That this individual self constitutes the body of the Supreme Self and is actuat
 तद् उच्यते -- **प्रवर्तयितारम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मयि सर्वेश्वरे सर्वभूतान्तरात्मभूते सर्वाणि कर्माणि – By सर्वाणि कर्माणि includes स्वकृतानि and गुणकृतानि. युद्धादिकम् – What is in mula sloka as युध्यस्व is उपलक्षण to all the शास्त्रीयकर्मs and so Bhashya is युद्धादिकम् सर्वं चोदितं कर्म. अध्यात्मचेतसा संन्यस्य निराशीः निर्ममो विगतज्वरः युद्धादिकं सर्वं चोदितं कर्म कुरुष्व । आत्मनि यत् चेतः तद् अध्यात्मचेतः, आत्मस्वरूपविषयेण श्रुतिशतसिद्धेन ज्ञानेन इत्यर्थः - Here for the word अध्यात्मचेतसा it is सप्तम्यर्थे समासः. So it is split as आत्मनि यत् चेतः तत् अध्यात्मचेतः, आत्मस्वरूपविषयेण श्रुतिशतसिद्धेन ज्ञानेन इत्यर्थः. The meaning of word चेतः is explained as ज्ञानगोचरत्व which is तत्वानुसन्धानरूप and is established in hundreds of Shruti vakyas – श्रुतिशतसिद्धेन. That is explained in Bhashya as आत्मस्वरूपविषयेण. 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा...अन्तः प्रविष्टं कर्तारमेतम्' (तै॰ आ॰ 3।11) 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः' (बृ॰ 5।7 मा॰ दि॰) इत्येवमाद्याः श्रुतयः परमपुरुषप्रवर्त्यं तच्छरीरभूतम् एनम् आत्मानं परमपुरुषं च प्रवर्तयितारम् आचक्षते - The pramanas for telling that it is established in hundreds of Shrutis is also given as अन्तः प्रविष्टः etc. By the aspects of अन्तःप्रविष्टत्व and शासितृत्व it is established that it is different from what is done by गगन and नृप etc. Gagana (space) may have अन्तःप्रविष्टत्व as it is present inside things also but does not have शासितृत्व. King as शासितृत्व – he rules over his kingdom but does not do that through अन्तःप्रवेश.
 
@@ -196,7 +196,7 @@ Smrti texts also speak in the same manner: 'Him who is the ruler of all' (Manu, 
 मन्व्-आद्य्-उपबृंहणानुग्रहम् आह -- **स्मृतयश् चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स्मृतयश्च 'प्रशासितारं सर्वेषाम्' (मनु॰ 12।122) इत्याद्याः - The meanings of the Shruti vakys shown as example are further justified using words of Manu and others found in the स्मृतिs. 'सर्वस्य चाहं हृदि सन्निविष्टः' (गीता 15।15) 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति । भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥' (गीता 18।61) इति वक्ष्यते – Even in this Shastra, the aspect of repetition (अभ्यास) which is a mark of the subject matter (तात्पर्यलिङ्ग) of a shastra is using the aspects of सर्वान्तरात्मत्व, नियन्तृत्व through अन्तःप्रवेश etc. Here सर्वस्य चाहम् and ईश्वरः सर्वभूतानाम् etc show that Parthasarathy, Krishna who is addressed as मयि, अहम् etc and ईश्वरः also are all pertaining to One only. अतो मच्छरीरतया मत्प्रवर्त्यात्मस्वरूपानुसन्धानेन सर्वाणि कर्माणि मया एव क्रियमाणानि इति मयि परमपुरुषे संन्यस्य तानि च केवलं मदाराधनानि इति कृत्वा तत्फले निराशीः तत एव तत्र कर्मणि ममतारहितो भूत्वा विगतज्वरो युद्धादिकं कुरुष्व – The words सन्यस्य, निराशीः, निर्ममः indicate in order कर्तृत्वत्याग (giving up the idea of doership), फलत्याग (giving up the desire in the fruits thereof), स्वकीयतासङ्गत्याग (giving up the idea of attachment due to ownership) and that the earlier ones are the causes of later ones. This is as per पाठक्रम – as in Mula sloka. अतः here means because all these are established in the Shrutis and Smrutis. मयैव क्रियमाणानि इति – Being done by ME directly and indirectly (सद्वारक-अद्वारक) similar to a King who gets things done through his servants. A servant is directly controlled by a King and all acts of a Servant are also under the control of the King.
 
@@ -266,7 +266,7 @@ Hence, dedicate to Me, the Supreme Person, all actions considering them as done 
 "मद्-अर्थम् इदं कर्म" इति कर्मण्य् ऐश्वर्य-बोधो ह्य् "अधिकार" इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तानि च केवलं मदाराधनानि इति कृत्वा तत्फले निराशीः – If one gets a doubt that is it similar to a ऋत्विक् who makes the Yajamana perform the Yagna and though the Rutvik gets it done, the fruits come to Yajamana only. That is negated here and the meaning of निराशीः is explained. तत एव तत्र कर्मणि ममतारहितो भूत्वा – The ownership of a karma is through the fruits obtained only. Once the desire in fruits are given up, ownership also is given up. The अधिकार of the nature of I own this karma is because – that this karma is mine because this is the means to obtain the fruits desired by me.
 
@@ -392,7 +392,7 @@ Perform Karma Yoga with ease, for the Supreme Person Himself, worshipped by acts
 His Lordship and Principalship over all are settled by Sruti texts like: 'Him who is the supreme and great Lord of lords, Him the Supreme Divinity of divinities' (Sve. U., 6.7), 'The Lord of the Universe' (Tai. Na., 11.3), 'The Supreme Ruler of rulers' (Sve. U., 6.6-7).
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परमपुरुषः सर्वेश्वरः सर्वशेषी – The word सर्वशेषी in Bhashya indicates the meanings of स्वकीयेन – that everything belongs to HIM and HE is the Lord of everything. स् वयम् एव – The आराध्य only is getting done HIS आराधन is known from this. The word एव shows that there is no other controller. स् वकर्माणि कारयति – Though HE is सर्वेश्वर and according to HIS will he has the powers to do everything that he desires by Himself, he makes the Jivas as the doers in order to establish the aspects of शास्त्रवश्यत्व, तत्फलभोक्तृत्व etc. इति अनुसन्धाय कर्मसु ममतारहितः प्राचीनेन अनादिकालप्रवृत्तानन्तपापसञ्चयेन 'कथम् अहं भविष्यामि' इत्येवं भूतान्तर्ज्वरविनिर्मुक्तः 'परमपुरुष एव कर्मभिः आराधितो बन्धात् मोचयिष्यति' इति सुखेन कर्मयोगम् एवकुरुष्व इत्यर्थः – The significance of विगतज्वरः which is told in this prakarana is explained here. - 'तमीश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम् ।' (श्वेता3।7) 'पति विश्वस्य' (म॰ ना॰ 3।1) 'पति पतीनाम्' (श्वेता॰ 6।7) इत्यादिश्रुतिसिद्धं हि सर्वेश्वरत्वं सर्वशेषित्वं च । ईश्वरत्वं नियन्तृत्वम्, शेषित्वम् पतित्वम् – The नियन्तृत्व
 

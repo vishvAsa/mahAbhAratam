@@ -51,7 +51,7 @@ That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverse
 **तमसाऽऽवृता सती**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.32 18.32
 
@@ -101,7 +101,7 @@ The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent
 निरूपित-स्वरूप-विशेषक-धर्म-वैपरीत्ये तु राजसता यथा पीत-शङ्ख-भ्रम इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अधर्मं धर्मं, धर्मं च अधर्मम्, - It thinks adharma as dharma, dharma as adharma
 

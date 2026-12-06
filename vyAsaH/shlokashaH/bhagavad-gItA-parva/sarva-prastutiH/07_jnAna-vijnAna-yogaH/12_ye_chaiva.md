@@ -74,7 +74,7 @@ title = "12 ये चैव"
 कारणत्वेन सह सामानाधिकरण्य-निबन्धन-नियमन-गर्भं शरीरत्वेन तद्-अधीन्यम् अपि सप्तम्या विवक्षितम् इति दर्शयितुं **मच्-छरीरतया मय्य् एवावस्थिता** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये चैव सात्विका भावाः All those feelings known as सात्विक भावs which arise due to abundance of satva तामसाश्च and all those feelings which are taamasa तान् मत्त एव इति विद्धि know that all of them are caused by ME. अहं तु तेषु न But I am not in them. ते मयि they are in ME. किं विशिष्य अभिधीयते? सात्त्विकाः राजसाः तामसाः च जगति देहत्वेन इन्द्रियत्वेन भोग्यत्वेन तत्तद्धेतुत्वेन अवस्थिता ये भावाः तान् सर्वान् मत्त एव उत्पन्नान् विद्धि । ते मच्छरीरतया मयि एव अवस्थिता इति च । न तु अहं तेषु - न अहं कदाचिद् अपि तदायत्तस्थितिः, अन्यत्र आत्मायत्तस्थितित्वे अपि शरीरस्य, शरीरेण आत्मनः स्थितौ अपि उपकारो विद्यते, मम तु तैःन कश्चि द् कश्चि द् तथाविध उपकारः; केवल लीला एव प्रयोजनम् इत्यर्थः ।
 
@@ -127,7 +127,7 @@ Krishna that HE is the sole efficient and material cause of everything.
 अभिप्रेतम् उपकारान्तरम् अहं-शब्दाभिप्रेत-परिपूर्णत्व-मुखेन दर्शयति -- **केवलेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्यत्र आत्मायत्तस्थितित्वे अपि शरीरस्य, शरीरेण आत्मनः स्थितौ अपि उपकारो विद्यते, मम तु तैःन कश्चि द् तथाविध उपकारः; केवल लीला एव प्रयोजनम् इत्यर्थः – This is to show that though the Jivatmans have some benefit from their bodies, I do not have any such benefit from all things which are my body. Does that mean there is absolutely no use at all in which case the creation itself becomes futile?
 

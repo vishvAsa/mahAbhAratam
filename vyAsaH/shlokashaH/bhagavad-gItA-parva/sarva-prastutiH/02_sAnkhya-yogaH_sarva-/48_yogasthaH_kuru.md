@@ -62,7 +62,7 @@ Abandoning the attachment to kingdom, relatives etc., and established in Yoga, e
 **युद्धादीनीति** प्रकृत-विशेष-प्रदर्शनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् एव स्पष्टीकरोति - The अवधारण shows it is not to be interpreted in any other way. And, it is not पुनरुक्ति but is told for clarity. योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।  
 सिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥ 48 ॥  
@@ -127,7 +127,7 @@ Yoga is eanimity of mind which takes the form of evenness in success and failure
 इदम् अपि समत्वं तद्-रूपम् इति योग-शब्दार्थ इत्याकूतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगः सिद्ध्योः समत्वरूपं चित्तसमाधानम् – If one asks where is the प्रमाण for the use of the word योग as meaning सिद्ध्यसिद्धिसाम्य – it is indicated here as चित्तसमाधानम् – in पतञ्जलयोगसूत्रs, the first chapter starts with समाधि पाद and there ‘अथ योगानुशासनम्’ is the first sutra and the second sutra is ‘योगः चित्तवृत्तिनिरोधः’. This is also to be understood in the same way and is indicated as चित्तसमाधानम्.
 

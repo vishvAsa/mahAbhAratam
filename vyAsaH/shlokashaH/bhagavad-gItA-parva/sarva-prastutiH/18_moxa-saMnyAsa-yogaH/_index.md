@@ -30,7 +30,7 @@ title = "+१८ मोक्ष-संन्यास-योगः"
 क्रमाद् एते सात्त्विक-राजस-तामसा इति विभागस् तु कस्यचिद् उत्प्रेक्षा-कल्पित इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रीभगवद्गीताभाष्ये अष्टादशोऽध्यायः (Part One)
 
@@ -81,7 +81,7 @@ fruits.
 इति सङ्ग्रहारम्भोक्त-प्रधान-कर्तव्य-परो ऽत्र शास्त्र-सारार्थ-शब्द इत्य् अभिप्रायेणाऽऽह -- **सारार्थो भक्ति-योग** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्तरं मोक्षसाधनतया निर्दिष्टयोः त्यागसंन्यासयोः ऐक्यं, - Next the identity of tyaaga and sanyaasa which are told as means to attaining moksha.
 

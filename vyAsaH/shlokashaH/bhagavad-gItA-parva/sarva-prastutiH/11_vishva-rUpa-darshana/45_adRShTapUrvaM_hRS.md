@@ -55,7 +55,7 @@ Seeing Your form, never seen before, extremely marvellous and awe-inspiring, I a
 **भयेन च** इत्य् अत्र च-शब्दस्य निष्प्रयोजनत्वाद् उक्त-व्यथा-हेत्व्-अन्तर-समुच्चयार्थत्वम् अयुक्तम् इत्य् उक्त-प्रीति-समुच्चयार्थत्वम् अभिप्रेत्य व्यवहितान्वयम् आह -- **प्रव्यथितं च मे मन** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देवेश O Lord of all gods, जगन्निवास the abode of entire world अदृष्टपूर्वं दृष्ट्वा having seen the Vishvarupa never seen earlier हृषितोऽस्मि I am overjoyed. भयेन च मे मनः प्रव्य थितम् my mind is distressed with fear too. देव O Lord, तदेव रूपं मे दर्शय please reveal that very same form to me. प्रसीद Be pleased. अदृष्टपूर्वम् अत्यद्भुतम् अत्युग्रं च तव रूपं दृष्ट्वा हृषितः अस्मि - प्रीतः अस्मि । भयेन प्रव्य थितं प्रव्य थितं च मे मनः । अतः तद् एव तव सुप्रसन्नं रूपं मे दर्शय । प्रसीद देवेश जगन्निवास - मयि प्रसादं कुरु, देवानां ब्रह्मादीनाम्ब्र ह्मादीनाम् अपि ईश, निखिल जगदाश्रयभूत ।  
 अदृष्टपूर्वम् अत्यद्भुतम् अत्युग्रं च तव रूपं दृष्ट्वा हृषितः अस्मि - प्रीतः अस्मि – Having seen your form which is never seen before, which is most marvelous, most fearsome, I am joyed meaning delighted.
@@ -84,7 +84,7 @@ Hence reveal to me only Your most gracious form.
 प्रपन्नस्य रक्षणम् अवश्यं कार्यम् इत्य् अभिप्रायेण **मे दर्शयेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भयेन प्रव्य थितं प्रव्य थितं च मे मनः । अतः तद् एव तव सुप्रसन्नं रूपं मे दर्शय - My mind is troubled with fear too. So please reveal that same most pleasing form of yours.
 
@@ -119,7 +119,7 @@ Be gracious, O Lord of all gods! O Abode of the universe! Show me that form, O g
 इति जगद्-आश्रयत्वेन दृश्यमानत्वाज् **जगन्निवास** इत्य् अनेन तद् उच्यत इत्य् अभिप्रयन्न् आह -- **जगद्-आश्रय-भूतेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रसीद देवेश जगन्निवास - मयि प्रसादं कुरु, देवानां ब्रह्मादीनाम्ब्र ह्मादीनाम् अपि ईश, निखिल जगदाश्रयभूत – Have mercy on me, O Lord of even Gods such as Brahma and others, the abode of the entire world.
 

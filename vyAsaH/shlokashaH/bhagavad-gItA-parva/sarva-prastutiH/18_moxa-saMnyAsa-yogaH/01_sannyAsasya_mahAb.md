@@ -53,7 +53,7 @@ title = "01 सन्न्यासस्य महाबाहो"
 वादि-विप्रतिपत्त्यादिभिः स्वरूप-विशेषानिश्चयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.1 18.1
 
@@ -91,7 +91,7 @@ I would like to know separately.
 अतः प्राप्ताप्राप्त-विवेकेन विशेषणे तत्-साधनत्व-व्यपदेशः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्यागसंन्यासौ हि मोक्षसाधनतया विहितौ - ' 'न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः' (महाना. 8
 
@@ -134,7 +134,7 @@ I want to know separately the truth, viz., whether Tyaga and Sannyasa are synony
 "पृथक्त्वम् अस्ति चेत् तद् वेदितुम् इच्छामि" इति वा वाक्यावृत्तिर् इत्य् अभिप्रायेणाऽऽह -- **किम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्य संन्यासस्य त्यागस्य च तत्त्वं - याथात्म्यं पृथग् वेदितुम् इच्छामि – I would like to know that real nature of sanyaasa and tyaaga separately.y.y.y.
 
@@ -158,7 +158,7 @@ knowing the nature of something without any doubt or wrong perception etc.
 The import is this. Do these two terms Sannyasa and Tyaga have different meanings or do they signify the same thing; If they signify different things, I want to know their different natures. If they are synonymous, their identical nature should be elucidated.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अयम् अभिप्रायः - किम् एतौ संन्यासत्यागशब्दौ पृथगर्थौ, उत एकार्थौ एव? – The meaning is this – do these two, namely sanyaasa and tyaaga, mean different or do they have the same meaning?
 

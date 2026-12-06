@@ -66,7 +66,7 @@ Therefore, I deem all this to be a statement of facts as they are in reality, an
 **स्वाभाविकम्** इत्य् अनन्याधीनत्वं विवक्षितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.14 10.14
 
@@ -104,7 +104,7 @@ Therefore, O Lord, O Treasure of unsurpassed knowledge, power, strength, soverei
 **परिमित-ज्ञाना** इति शब्द-तात्पर्योक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो भगवन् - निरतिशय ज्ञानशक्तिबलैश्वर्यवीर्यतेजसां निधे, ते व्य क्तिव्य क्ति – व्य ञ्जनप्रकारंव्य ञ्जनप्रकारं; न हि परिमितज्ञाना देवा दानवाः च विदुः – So hey Bhagavan, who is an abode to unsurpassed knowledge, power, strength, strength, sovereignty, valour and radiance, neither Gods nor demons who possess limited knowledge know your manifestation – the way in which you manifest Yourself.
 

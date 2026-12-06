@@ -46,7 +46,7 @@ title = "15 एवञ् ज्ञात्वा"
 ॥4.15॥ तत्-पूर्वकं कर्म-योगं शिष्टानुष्ठान-प्रदर्शनेन द्रढयन्न् अर्जुनं प्रत्य् अनुशास्ति -- **एवम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं ज्ञात्वा Having known thus, पूर्वैरपि मुमुक्षुभिः by those who lived in earlier times and were desirous of getting liberated कर्म कृतम् karmayoga was adopted and practiced. तस्मात् So त्वं you पूर्वैः कृतं पूर्वतरं कर्म एव कुरु do the karmayoga only which is age-old and which was done by ancestors.
 
@@ -71,7 +71,7 @@ Actions of the kind described above were performed even by the aspirants of old 
 कर्म-शब्दो ऽत्र मुमुक्षु-कर्तव्य-विषयत्वाद् व्यवहितम् अपि प्रधान-प्रकृतं कर्म-योगम् अवलम्बत इत्य् अभिप्रायेण **उक्त-लक्षणम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं मां ज्ञात्वा विमुक्तपापैः पूर्वैः अपि मुमुक्षुभिः उक्तलक्षणं कर्म कृतम् – Thus having got rid of their sins by knowing ME like this, even by earlier greats who were Mumukshus or desirous of liberation the karmayoga as told was followed.
 
@@ -97,7 +97,7 @@ Therefore, after having got rid of the sins by knowledge of Me in the aforesaid 
 कर्म-योग-स्वरूप-निष्कर्षोपोद्घात-रूपत्वाद् अस्य **वक्ष्यमाणाकारम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् त्वम् उक्तप्रकारमद्विषयज्ञानविधूतपापः पूर्वैः विवस्वन्मन्वादिभिः कृतं पूर्वतरं पुरातनं तदानीम् एव मया उक्तं वक्ष्यमाणाकारं कर्म एव कुरु - So you also, having got rid of your sins with the knowledge about ME, do Karmayoga only as taught to you and as going to be taught further, which is very old and which was adopted by ancestors such as Vivasvan, Manu and others (as told earlier विवस्वान् मनवे प्राह and so on).
 

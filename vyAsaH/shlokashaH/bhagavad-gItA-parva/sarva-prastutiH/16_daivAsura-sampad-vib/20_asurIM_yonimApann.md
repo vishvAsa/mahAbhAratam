@@ -51,7 +51,7 @@ title = "20 असुरीं योनिमापन्ना"
 ॥16.20॥ उत्तरोत्तरम् अपकर्ष-परम्परोच्यते -- **आसुरीम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.20 16.20
 
@@ -78,7 +78,7 @@ Sloka 16.20 16.20
 स च वाक्यार्थानुगुण्यात् स्व-विषयो विशेषितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुनः पुनः अपि जन्मनि मूढा मद्विपरीतज्ञानाः – again and again in each birth they are deluded by wrong knowledge about Bhagavan,
 
@@ -101,7 +101,7 @@ Never 'attaining Me,' viz., never arriving at the knowledge that Vasudeva, the L
 तत्र शास्त्र-जन्य-ज्ञानत्व-व्यक्त्य्-अर्थम् आह -- **अस्ति भगवान्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 माम् अप्राप्य एव – and without attaining ME,
 
@@ -131,7 +131,7 @@ they go farther and farther down, from that birth, to the lowest level.
 Sri Krsna proceeds to explain the root-cause of the ruin to the self of demoniac nature:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः ततो जन्मनः अधमाम् एव गति यान्ति – they successively attain lower births only from there on.
 

@@ -62,7 +62,7 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 उत्पत्ति-प्रलययोर् अविरोधं सर्वेषु कल्पेषु तस्यैव कारणत्वं चाभिप्रेत्योक्तं -- **काले काल इति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्रिभिः गुणमयैः Having an abundance of the qualities which are three namely saatvika, raajasa and taamasa, एभिः भावैः by these substances मोहितम् इदं सर्वं जगत् this entire world being confused एभ्यः परम् different from all these being superior to all अव्य यं being of the same form without any modifications मां नाभिजानाति is not knowing ME. तदेवं चेतनाचेतनात्मकं कृत्स्नं जगत् मदीयं काले मत्त एव उत्पद्यते, मयि च प्रलीयते, मयि एव अवस्थितं, मच्छरीरभूतं मदात्मकं च, इति अहम् एव कारणावस्थायां कार्यावस्थायां च सर्वशरीरतया सर्वप्रकारोऽवस्थितः । अतः कारणत्वेन शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण-गुणगणैः च अहम् एव सर्वैः प्रकारैः परतरः । मत्तः अन्यत् केन अपि कल्याणगुणगणेन परतरं न विद्यते । एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भो तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् अव्य यं अव्य यं सदा एकरूपम् अपि तैः एव त्रिभिः गुणमयैः निहीनतरैः क्षणध्वंसिभिः पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन अवस्थितैः पदार्थैः मोहितं देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितम् सर्वं इदं जगत् न अभिजानाति ।  
 तदेवं चेतनाचेतनात्म चेतनाचेतनात्मकं कृत्स्नं जगत् मदीयं काले मत्त एव उत्पद्यते, मयि च प्रलीयते, मयि एव अवस्थितं, मच्छरीरभूतं मदात्मकं च, इति अहम् एव कारणावस्थायां कार्यावस्थायां च सर्वशरीरतया सर्वप्रकारोऽवस्थितः - As told above, the entire world consisting of the sentients and the non-sentients being MINE, get created again and again at specific times by ME only. It unites into ME during pralaya. Always resides in ME only. Being my body, it has ME as its Self. For this reason I am having everything as my body in the causal state as well as the state of effect and so I am only present being qualified by all modes.
@@ -83,7 +83,7 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 Thus, in regard to all these modes, I am superior to them, as I am their cause, principal, and as I possess a complex of countless auspicious attributes like knowledge, strength etc. In every way I remain as the highest being. There exists none higher than Myself.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः कारणत्वेन शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण-गुणगणैः च अहम् एव सर्वैः प्रकारैः परतरः । मत्तः अन्यत् केन अपि कल्याणगुणगणेन परतरं न विद्यते - So being the cause of everything other than ME and being the Master of everything and being an abode of innumerable auspicious qualities such as ble auspicious qualities such as ज्ञान and others I am only superior in all aspects. There is nothing other than ME which is superior to ME even in respect of any of the auspicious qualities.
 
@@ -130,7 +130,7 @@ Such being the case, I am superior to these entities composed of the alities of 
 एवं निर्दिष्ट-भोग्यतम-स्वरूपस्याविकारित्वेन कालावच्छेद-व्युदास-परो ऽव्यय-शब्द इत्य् अभिप्रायेणाह -- **सदैकरूपम् इति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् अव्य यं अव्य यं सदा एकरूपम् अपि - Thus being superior to all objects which are having the qualities of satva, rajas and tamas, being associated with unique groups of auspicious qualities, by means of the most enjoyable modes of those auspicious qualities, being superior and always being of the same unchanged form, even then,
 
@@ -175,7 +175,7 @@ How is it possible that all experiencing beings think as enjoyable objects which
 इत्यादिकम् अत्रानुसन्धेयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तैः एव त्रिभिः गुणमयैः निहीनतरैः क्षणध्वंसिभिः पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन अवस्थितैः पदार्थैः मोहितं देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितम् सर्वं इदं जगत् न अभिजानाति - this entire world existing in the four forms of deva, tiryak, manushya and sthavara, being deluded by the respective substances which are of the same three qualities of satva, rajas and tamas, which are ul which are of the same three qualities of satva, rajas and tamas, which are ulterior, which get terior, which get destroyed in very short time, which exist as the body, senses and enjoyable forms in accordance with previous karmas, do not know such ME.
 

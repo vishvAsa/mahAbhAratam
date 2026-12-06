@@ -56,7 +56,7 @@ Gifts given without thought of return of favours and with the feelings, 'These g
 इत्यादिभिर् विवक्षितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.20 17.20
 

@@ -62,7 +62,7 @@ He who exists 'without being born' at any particular time unlike other beings is
 ईश्वरस्यापि सर्व-शरीरतया तत्तद्-अचित्-संसर्गस्य विद्यमानत्वात् तद्-व्युदासाय **कर्म-कृतेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 संसारिचेतनस्य हि कर्मकृताचित्संसर्गो जन्म – That which is not born is अज. By this that fact that HE is. By this that fact that HE is different and distinct from the nonsentient which undergoes modifications and from the bound es modifications and from the bound Self who is enjoined with matter. For a bound Self birth is nothing but association with matter due to karmas.
 
@@ -97,7 +97,7 @@ The temr 'Anadi', or without beginning, is used to distinguish the state of the 
 काल-विशेषावच्छेद-रहित-निरवद्यत्व-विधायक-श्रुत्या च अयम् अर्थः सिद्ध इत्याह -- **निरवद्यम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनादिम् इति अनेन पदेन आदिमतः अजात् मुक्तात्मनः विसजातीयत्वम् उक्तम् । मुक्तात्मनो हि अजत्वम् आदिमत्, तस्य हेय हेयसम्बन्धस्य पूर्ववृत्तत्वात् तदर्हता अस्ति –And by the word अनादि the fact that Bhagavan is different and distinct from the Liberated Self who is without birth but has a beginning is told. For a. For a मुक्त or liberated self is अज or unborn but has a beginning and so is not d so is not अनादि. Prior to being liberated. Prior to being liberated he was associated with matter and can be said to be having a beginning.
 
@@ -135,7 +135,7 @@ Thus, he who is undeluded among the mortals understands Me as 'the great Lord of
 इत्य् अनन्तरम् एव वक्ष्यमाणत्वाद् अत्रापि तद्-उपयुक्त-पाप-विमोक्ष एवाभिप्रेत इत्य् अभिप्रायेण **मद्-भक्त्य्-उत्पत्ति-विरोधिभिर्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदेतत् देवाद्यचिन्त्य-स्वयाथात्म्यविषयज्ञानं भक्त्युत्पत्तिविरोधि-पापविमोचनोपायम् आह –
 
@@ -215,7 +215,7 @@ The meaning is this: In this world, the king who rules over men is only like all
 इत्यादिभिर् विरोधात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 All of th thisisisis can be summarized thus: In this world the king who rules over men is of the same class as all other lass as all other men. Only he got such rulership due to some good karma.
 
@@ -244,7 +244,7 @@ But I, the Supreme Being, is the great Lord of the worlds. He who is not subject
 **नियमनैक-स्वभावतयेति** ईश्वर-शब्दस्य।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वपापैः प्रमुच्यते – Because the fruit of acquiring that knowledge is told as getting rid of all sins that are binding, it is to be understood that it is ordained as the means for the same.
 

@@ -56,7 +56,7 @@ The sun cannot illumine the light of the self, nor moon, nor fire.
 जीव-विषयो ऽयं श्लोक इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सूर्यः The Sun तत् न भासयते cannot illumine that pure nature of the Individual Self शशांकः न Neither can the Moon पावकः न nor fire. यद्गत्वा having achieved that realization of the nature of the Self, न निवर्तन्ते one does not get bound to samsara again तत् that मम परमं धाम exalted state is my glory, means it is the Jivatman or Individual Self who is my inseparable attribute.
 
@@ -87,7 +87,7 @@ For, knowledge is indeed that which illumines them all.
 तत्-प्रकाशकतया ऽभिमत-सूर्यादि-ज्योतिषो ऽपीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानम् एव हि सर्वस्य प्रकाशकम् – Knowledge only can enlighten everything.
 
@@ -115,7 +115,7 @@ External lights, however, are helpful only in removing the darkness which hinder
 न हि कुड्यादिवत् तमो व्यवधायकं; तमो-व्यवहितालोकस्थ-ग्रहणात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बाह्यानिानि तु ज्योतींषि विषयेन्द्रिय संबन्धविरोधि तमोनिरसनद्वारेण उपकारकाणि णि – The external lights aree all useful only through removal of darkness which is preventing the sense organs from sensing the objects.
 
@@ -147,7 +147,7 @@ What reveals this (i.e., the self) is Yoga (i.e., meditation) only. Beginningles
 तर्हि सर्वेषां न सिद्ध्येद् इति शङ्कायां प्रकृतेन परिहरति -- **तन्-निवर्तनं चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्य च प्रकाशको योगः, - That which enlightens the effulgent Self is yoga.
 
@@ -210,7 +210,7 @@ That supreme light, reaching which they do not return any more is the self, whic
 तस्माद् अत्रात्यन्त-भिन्नयोर् जीव-परयोर् विभूति-तद्वद्-भावेन विशिष्टैक्याद् विशेषण-भूतो जीवो निष्कृष्य व्यपदिश्यमानः प्रधानापेक्षयांश इति व्यपदिश्यत इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यद् गत्वा पुनः न निवर्तन्ते, तत् परमं धाम - परमं ज्योतिः, - Having attained which one does not retun to samsara, that is exalted place, supreme light.
 
@@ -241,7 +241,7 @@ The supremacy of this light (i.e., individual self) consists in its capacity to 
 अत्र निरङ्कुश-पारम्यवत्-परमात्म-व्यतिरिक्त-विषय-धाम-शब्द-निर्दिष्ट-ज्योतिर्-विशेषण-भूतं परमत्वं सन्निहित-ज्योतिरपेक्षयेति, तत्-फलितम् आह -- **आदित्यादीनाम् अपीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम् – That Jivatma svarupa is said to be supreme because it can illumine even bright sources of light such as the Sun and others.
 

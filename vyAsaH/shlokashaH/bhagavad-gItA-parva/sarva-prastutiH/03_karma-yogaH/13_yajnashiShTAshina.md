@@ -43,7 +43,7 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 उत्तरार्धं तु "**तैर् दत्तान्**" इत्य्-आद्य्-उक्त-चोरत्व-प्रपञ्चन-रूपम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यज्ञशिष्टाशिनः सन्तः Those who carryon their living by partaking what is left over after offering to the Lord in sacrifices सर्वकिल्बुषैः मुच्यन्ते they will get rid of all blimishes that are being accumulated from beginningless time and which are opposed to attaining the vision of the Individual Self. ये पापाः आत्मकारणात् पचन्ति Those sinners who cook food (given by परमपुरुष for His worship through the Gods) for selfish needs and eat ते तु अघं भुञ्जते they eat sin only (meaning cook food for attaining hell only being turned away from realizing the Self). Gist: Gist: Those who live only by partaking what is left over after offering to the Lord will get rid of all their accumulated blemishes which is stopping them from realizing the Individual Self. But those use all things given to them for worshipping the Lord for their own selfish needs, will only go to hell being turned away from realizing the Self. They eat sins means they eat food not offered to the Lord and so it becomes the cause of sin and hence called as sin itself.
 
@@ -83,7 +83,7 @@ Gods also. द्रव्याणि उपादाय विपच्य –
 यद् वा **सन्तः** इति पदम् उत्तरार्धस्थ-पाप-शब्द-प्रति-स्थानीयत्वात् साधु-विषयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तैः यथावस्थितं परमपुरुषम् आराध्य – The mula sloka has ये पचन्ति आत्मकारणात् clearly telling that it should not be done for one’s own purposes. The word यथावस्थितं परमपुरुषं in Bhashya indicates that while worshipping mere Indra and other Gods also, one should have the idea that Supreme Lord is present as inner-self in all of them. Even though if one worships mere Indra and other Gods, it is in fact the worship of Supreme Self only if it is not done so, it would not be. So one should have an idea that HE is present as inner-self in those Gods also. That is the meaning of
 
@@ -126,7 +126,7 @@ Lord. The word सन्तः may also mean साधुs or सज्जनs a
 पूर्वोत्तराघ-विघातिनो भक्ति-योगाद् विशेष-सूचनाय -- **उपार्जितेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते तु अनादिकालोपार्जितैः किल्बिषैःआत्मयाथात्म्यावलोकनविरोधिभिः सर्वैः विमुच्यन्ते – The separation of साध्य-साधनांश is known from यत्-तत् shabdas indicated in Bhashya by ये-ते. So the first part of sloka has two sentences (वाक्यs). Is is known from shastra that when food is offered to Lord and then consumed, one gets rid of sins accumulated due to पञ्चसूनाs – that is by pounding, rinsing, cooking etc grains we may torture so many living beings without our knowledge. It is said
 
@@ -220,7 +220,7 @@ Sri Krsna says that, from the standpoint of the world as well as that of the scr
 न पुनर् ऐहिकायामुष्मिकाय वा सुखायेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इति कर्मसाधनभूतं शरीरम् अक्षरसमुद्भवम् – So it is not mere body which is told to be created by Jivatman but the meaning of कर्म ब्रह्मोद्भवम् is कर्मसाधनभूतम् – The body is the instrument using which actions are performed. The body becomes an ainstrument for actions only because it is supported by the Self. And the Jivatman gets strength to support the body only by consuming food etc. So the body which is qualified as being an instrument of action is due to it being supported by Jivatman and hence it is told as अक्षरसमुद्भवम्. तस्मात् सर्वगतं ब्रह्म सर्वाधिकारिगतं शरीरं नित्यं यज्ञे प्रतिष्ठितम् यज्ञमूलम् इत्यर्थः – So the कर्तव्य of the Jivatman, who has to abide by the Shastra, in order to maintain this चक्र – circular chain. So the body which is present for all Jivas who have not just eligibility got doing karmayoga but also Jnanayoga (सर्वाधिकारिगतं) is to be engaged in performance of यज्ञ always meaning it is having sacrifice as the root cause.
 

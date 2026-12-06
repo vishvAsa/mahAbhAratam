@@ -66,7 +66,7 @@ If You think that Your form as all-creator, as all-ruler and as all-supporter, c
 **त्वाम्** इति आत्म-शब्दस्यार्थान्तरं त्व् अयुक्तं, **माम्** इति च वक्ष्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रभो O Lord, योगेश्वर O Master of the yoga of auspicious qualities, तत् that divine wonderful form of yours मया द्रष्टुं शक्यम् इति यदि मन्यसे if you think it is possible for me to see ततः for that reason त्वम् आत्मानं मे अव्य यं दर्शय you reveal to me your form. तत् - सर्वस्य स्रष्टृ, सर्वस्य प्रशासितृ, सर्वस्य आधारभूतं त्वद्रूपं मया द्रष्टुं शक्यम् इति यदि मन्यसे, ततो योगेश्वर - योगो ज्ञानादिकल्याणगुणयोगः; 'पश्य मे योगमैश्वरम्' (11
 

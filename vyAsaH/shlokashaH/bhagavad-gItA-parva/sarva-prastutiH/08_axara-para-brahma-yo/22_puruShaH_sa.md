@@ -59,7 +59,7 @@ title = "22 पुरुषः स"
 विलक्षणम् इति वाऽर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.22 8.22
 
@@ -98,7 +98,7 @@ Sloka 8.22 8.22
 भक्तेर् अनन्यत्वं कीदृशम्? इत्य् अत्राह -- **अनन्य-चेता** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानिनः प्राप्यं तु तस्माद् अत्यन्तविभक्तम् इत्याह –
 
@@ -184,7 +184,7 @@ It is taught in the Vidya (meditation) of Five Fires: 'Thus, indeed, in the fift
 On account of the passage, 'He leads them to the Brahman' (Ibid., 4.15.5), which holds that the Brahman is attained by both the knower of real nature of the self and the devotees of the Supreme Person and also because of the axiom of 'results according to efforts' (Tat-kratu-nyaya), the entity self, separated from the inanimate matter, should be constantly meditated upon as having its sole joy in absolute subservience to the Supreme Brahman who is Its self. The self's nature of finding only joy consists in absolute subservience to the Surpeme Person. This is proved from the Srutis like 'He who dwells within the self … whose body is the self' (Sa. Bra., 14.6.5.5.30).
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 येन च परेण पुरुषेण सर्वमिदं ततम् – This is as per Shruti pramanas – यस्मात् परं नापरमस्ति किञ्चित् (श्वे. 3-9, महा) and तेनेदं पूर्णं पुरुषेण सर्वम् (श्वे. 3-9).
 

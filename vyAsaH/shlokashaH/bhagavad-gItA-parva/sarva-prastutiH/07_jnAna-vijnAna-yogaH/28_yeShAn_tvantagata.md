@@ -66,7 +66,7 @@ However, there are some whose sins, accruing from beginningless time, which caus
 अन्तर्गत-शब्देनाल्पावशिष्टत्वं विवक्षितम् इत्य् अभिप्रायेणोक्तं -- **क्षीणम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तु But पुण्यकर्मणां येषां जनानां those who have done meritorious deeds पापम् अन्तगतं whose sins have come to an end ते they द्वन्द्वमोहनिर्मुक्ताः being released from the delusion of the dualities मां दृढव्रताः भजन्ते worship ME being endowed with firm determination. येषां तु अनेकजन्मार्जितेन उत्कृष्टपुण्यसञ्चयेन गुणमय-द्वन्द्वेच्छाद्वेषहेतुभूतं मदौन्मुख्यविरोधि चअनादिकालप्रवृत्तं पापम् अन्तगतं – क्षीणम्; ते पूर्वोक्तेन सुकृततारतम्येन मां शरणम् अनुप्रपद्य गुणमयात् मोहात् विनिर्मुक्ताः जरामरणमोक्षाय, महते च ऐश्वर्याय, मत्प्राप्तये च दृढव्रताः - दृढसंकल्पा माम् एव भजन्ते ।  
 येषां तु अनेकजन्मार्जितेन उत्कृष्टपुण्यसञ्चयेन – For who due to the accumulation of superior meritorious deeds earned over several births,
@@ -96,7 +96,7 @@ They resort to Me, devoid of delusion produced by the Gunas, and worship Me alon
 "मां भजन्ते" इत्य् अनेनैव भजनाङ्ग-व्रतादेर् अपि सिद्धत्वात् **मत्-प्राप्तये च** इत्य् अन्तेन दृढ-सङ्कल्पत्वं स्वाभिमत-फल-विषयतया वा व्याख्यातम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते पूर्वोक्तेन सुकृततारतम्येन मां शरणम् अनुप्रपद्य – they due to the abundance of good deeds compared to sins as told earlier, having surrendered unto ME,
 

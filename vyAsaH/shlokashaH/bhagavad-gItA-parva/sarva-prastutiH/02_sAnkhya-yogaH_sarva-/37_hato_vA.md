@@ -43,7 +43,7 @@ title = "37 हतो वा"
 **श्रेयस** इत्य् अनेन यथेच्छं स्वर्ग-राज्यादि-सुखापवर्गान् सङ्गृह्णाति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः शूरस्य आत्मना परेषां हननम् आत्मनो वा परैः हननम् उभयम् अपि श्रेयसे भवतिइति आह
 
@@ -101,7 +101,7 @@ If you are slain in a righteous war by enemies, you shall thery attain supreme b
 मुमुक्षोर् हि राज्य-भोगादिर् आनुषङ्गिकः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परान् वा हत्वा – स्It is told in mula sloka ‘जित्वा’ and in Bhashya हत्वा. Swamy
 
@@ -134,7 +134,7 @@ Therefore, arise, assured that engagement in war (here the duty) is the means fo
 न च शुद्ध-क्षेत्र-जन्मना त्वया महीयसो धर्मस्य विच्छेदः कार्य इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुन्तीपुत्रस्य तव एतद् एव युक्तम् इत्यभिप्रायः – You are सिहीसुत the son of a lioness and should not behave like हरिणीकुमार - born of a she-deer. You are born in a noble clan and should not move away from the path of धर्म.
 

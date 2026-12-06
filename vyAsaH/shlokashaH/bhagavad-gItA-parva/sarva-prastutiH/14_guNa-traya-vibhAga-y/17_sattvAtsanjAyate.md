@@ -48,7 +48,7 @@ title = "17 सत्त्वात्सञ्जायते"
 From the increase of Sattva, knowledge i.e., 'true and direct knowledge' of the self arises.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Which are those fruits attained that are without any blemish and are due to increased satva guna is being told now.
 
@@ -67,7 +67,7 @@ Which are those fruits attained that are without any blemish and are due to incr
 From Rajas develops likewise 'intense desire' for heaven etc.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा प्रवृद्धाच्च रजसः स्वर्गादिफललोभो जायते – In the same way, from increased rajas, desire to experience the fruits of svarga and others arises.
 
@@ -86,7 +86,7 @@ From Rajas develops likewise 'intense desire' for heaven etc.
 From Tamas similarly develops 'negligence' leading to evil deeds; and from this, delusion, i.e., erroneous knowledge; and from that still more Tamas; and thence ignorance, namely absence of knowledge.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा प्रवृद्धात् च तमसः प्रमादः अनवधाननिमित्तासत्कर्मणि प्रवृत्तिः – In the same way, from increased tamas engagement in evil deeds due to non ds due to non-attention or negligence happens.
 

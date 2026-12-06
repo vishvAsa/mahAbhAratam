@@ -49,7 +49,7 @@ title = "42 अथवा योगिनामेव"
 ॥6.42॥ **अथवे**ति व्यवस्थित-विकल्पार्थम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथवा If a Yogi who is in advanced stage of Yoga falls away from that path धीमतां Those who have the knowledge to teach Yoga योगिनाम् एव and performing Yoga themselves कुले भवति in those कुल or clan he will be born. लोके ईदृशं जन्म यत् एतत् this kind of birth in this world that happens to one दुर्लभतरं हि is extremely rare only? परिपक्वयोगः चलितः चेद् योगिनां धीमतां योगं कुर्वतां स्वयम् एव योगोपदेशक्षमाणां महतां कुले भवति - If one who is in advanced state of Yoga falls away from that path of meditation, he will be born in the house of योगिनां, धीमताम् – those who are by themselves and those who are capable of teaching Yoga f teaching Yoga in the family of such great people one who has become योगभ्रष्ट during परिपक्वावस्था will be born.
 
@@ -83,7 +83,7 @@ If one swerves from the right path at an advanced stage of Yoga, he will be born
 पूर्व-श्लोकस्थ-गेह-शब्द-तुल्यार्थत्वाद् अत्रापि कुल-शब्दो गृह-वाची।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् एतद् उभयविधं योगयोग्यानां योगिनां च कुले जन्म, लोके प्राकृतानां दुर्लभतरम्, - This aspect of being born in the house of these two types of great people namely f great people namely योगयोग्यs and योगिs s – that is those who can teach yoga and those who are themselves practicing Yoga is very very difficult for oranidary people of this world.
 

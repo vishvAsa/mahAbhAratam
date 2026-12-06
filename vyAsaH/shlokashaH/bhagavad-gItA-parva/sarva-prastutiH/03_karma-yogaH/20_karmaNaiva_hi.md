@@ -80,7 +80,7 @@ It is also declared that Karma Yoga alone Janaka and others reached perfection. 
 पूर्व-प्रसक्त-ज्ञानयोग-नैरपेक्ष्य-परम् अवधारणम् अप्य् उपपन्नं भवति।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The superiority of कर्मयोग is established with an example of even great persons adopting it as the means. The word हि in कर्मणैव हि in mula sloka indicates that the people who are going to be cited as examples are ज्ञानयोगाधिकारिs – were eligible for performing ज्ञानयोग and the bhashya is ज्ञानयोगाधिकारिणोऽपि, राजर्षयः, ज्ञानिनामग्रेसराः etc. राजर्षि means ‘विस्तीर्णागधमनसः ऋषित्वात् अतीन्द्रियार्थद्रष्टारः’. They could perceive things which are beyond the material senses. And, they were having the knowledge of the Atman – आत्मविदः. They had control of the senses by nature or always and hence had सत्त्व etc grown in abundance and hence they were counted as the most prominent among those who are self-aware.
 
@@ -122,7 +122,7 @@ Thus, having first declared previously that Karma Yoga must be practised by an a
 उत्तर-सङ्गत्यर्थम् उक्तं सङ्ग्रहेणोद्गृह्णाति — "एवम्" इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 लोकसंग्रहं पश्यन् अपि कर्म एव कर्तुम् अर्हसि – The Bhashya is not just लोकसंग्रहं अपि, but पश्यन् अपि – so there is no reduced importance to Lokasangraha but it gets more weightage in performance of duties compared to even all reasons told earlier.
 
@@ -148,7 +148,7 @@ The word अर्हसि in mula sloka indicates that the reason for performi
 इत्य् अन्तम् अविच्छिन्नम्। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रेष्ठः – The meaning is प्रशस्यतमः according to grammar. Most superior one. One who practices which are worth emulating by others.
 
@@ -220,7 +220,7 @@ At least for the guidance of the world, you should do work even if there is no n
 कर्म-योगैकानुष्ठान-कारणम् अर्जुनस्य वैशिष्ट्यं द्योत्यते।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनुष्ठीयमानम् अपि कर्म श्रेष्ठो यत्प्रमाणं यदङ्गयुक्तम् अनुतिष्ठति – स यत् प्रमाणं कुरुते – If it is said that whatever shastra he shows as valid will be followed by people, then it will lead to पुनरुक्ति – repetition.
 

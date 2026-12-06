@@ -112,7 +112,7 @@ title = "02 अधश्चोर्ध्वम्"
 पुनर् अधश् चोर्ध्वं च प्रसृतेः किं मूलम् इति शङ्काभिप्रायेणाह -- **कथम् इत्य् अत्राहेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्य शाखाः The branches of this ashvattha tree गुणप्रवृद्धाः having grown being nourished by satva and other qualities विषयप्रवालाः and having the objects of senses such as shabda, sparsha, rupa, rasa and gandha as its tendershoots, ऊर्ध्वम् अधश्च प्रसृताः are spread upwards and downwards too. अधश्च The branches spread downwards मनुष्यलोके कर्मानुबन्धीनि मूलानि having become the roots which are the abode to the karmas of chetanas in this human world अनुसन्तनानि and have spread joined with lower branches.
 
@@ -161,7 +161,7 @@ www.sadgopan.org
 यद्वा सुदृढाविच्छिन्नानीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तानि च कर्मानुबन्धीनि - कर्माणि एव अनुबन्धीनि मूलानि – And they are the roots which binding are for formed of karmas of sentients only.
 

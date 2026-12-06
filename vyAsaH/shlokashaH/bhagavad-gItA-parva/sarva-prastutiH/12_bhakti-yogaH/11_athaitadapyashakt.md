@@ -41,7 +41,7 @@ title = "11 अथैतदप्यशक्तोऽसि कर्तुम�
 तद्-उपाय-परम्परा-काष्ठा-भूतं कर्मयोगं प्रत्यभिज्ञापयत्य् **अथैतद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Having adopted my Yoga oga if you are not capable of performing this also – means having adopted Bhaktiyoga which is of the form of loving devotion only in ME, such love arising out of contemplat contemplation on MY auspicious qualities, ion on MY auspicious qualities, भक्तियोगाङ्कुररूपम् एतन्मत्कर्मापि कर्तुं न शक्नोषि, - if you are incapable of performing karmas which sprout up to Bhaktiyoga,
 
@@ -118,7 +118,7 @@ As a means for practice of this (Aksara Yoga), renounce the fruit of every actio
 **तद्-उपायतयेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परभक्तिजननम् – अक्षरयोग is the contemplation of the nature of the Self. This is not a direct means to Moksha but it leads to परभक्ति. पूर्वषट्कोदितम् – This indicates it is not the अक्षरयोग taught in the mid-6 chapters – मध्यमषट्क. सर्वकर्मफलत्यागम् – This also does not lead to Bhaktiyoga directly. This is a means to Bhaktiyoga. The आत्मसाक्षात्कार which is the result of this leads to start of bhakti. यतात्मवान् – First Krishna said मय्येव मन आधत्स्व – which ordains fixing the mind in Paramatman only. For one who is incapable of that, karmas are taught that lead to अक्षरयोग. When one performs karmas as taught in the first six-chapters, one will be able to achieve मनोनियमन or control of mind. That is indicated in bhashya as यतमनस्कः. सर्वकर्मफलत्यागम् – Renounce the fruits derived from karma but involve in साधनानुष्ठान. That is explained as अनभिसंहितफलेन मदाराधनरूपेण. By this आत्मध्यान is attained. निवृत्त अविद्यादिसर्वतिरोधाने – अविद्या is the karma responsible for संसार. This is told in Vishnu Purana as अविद्या कर्मसंज्ञान्या तृतीया शक्तिरिष्यते । यया क्षेत्रज्ञशक्तिस्सा वेष्टिता’. The word आदि in अविद्यादि indicates अन्यथाज्ञान, विपरीतज्ञान etc such as अनात्मनि आत्मबुद्धिर्या अस्वे स्वमिति या मतिः (वि.पु. 6-7-11). Or अविद्या can be taken as देहात्मभ्रमे also in which case आदि would indicate वासना, रुचि etc. मच्छेषताइकस्वरूपे प्रत्यगात्मनि साक्षात्कृते – If one has to attain परभक्ति, the aspect of the Self being subservient to Paramatman has to be realized. It is as per राजकुमारन्याय – a prince who is lost and grows up with hunters in the forest thinks he belongs to hunter tribe only. When some ministers some day see him and tell him he is a prince and has to go and reach his father, he realizes his real nature and feels immense love towards his real father and desires to reach his father. Similarly a seeker realizes through आचार्योपदेश that the nature which is subservient to
 
@@ -153,7 +153,7 @@ The state of mind that holds Me as the only worthy object of attainment and love
 भक्त्य्-उत्पत्त्य्-उपयोगित्व-प्रकारं प्रकरणान्तरोक्तं दर्शयति -- **मत्-प्रियत्वेनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्प्रियत्वेन मदेक प्राप्यताबुद्धिर्हि प्रक्षीणाशेषपापस्यैव जायते – The knowledge that I am only the ultimate goal due to being most dear - will that not arise only to one whose sins are destroyed completely?
 
@@ -180,7 +180,7 @@ The state of mind that holds Me as the only worthy object of attainment and love
 इत्य् अभिप्रायेण यतमनस्क इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतात्मवान् – यतमनस्कः - यतात्मवान् means one who has controlled his mind.
 
@@ -283,7 +283,7 @@ Or if the Jiva gets immersed in Its own bliss, It will attain Kaivalya.\]
 स एव ह्य् अत्रापि प्रथमषट्कोक्तोऽक्षरयोगः प्रस्पष्टम् उच्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततोऽनभिसंहितफलेन मदाराधनरूपेण अनुष्ठितेन कर्मणा – So by means of karmas performed as my worship and without any desire in the fruits thereof,
 
@@ -390,7 +390,7 @@ and ending with
 इत्य् आरभ्येत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मद्योगमाश्रितः - This is to be taken along with अथैतदपशक्तोऽसि and not with अक्षरयोग which is told in the second half of the sloka. That is explained in bhashya as अथ मद्योगमाश्रित्य एतदपि कर्तुं न शक्नोषि. The karmas of the form of भगवत्कैङ्कर्य told in previous sloka as मत्कर्म (परमो भव) are the अङ्कुररूप of Bhaktiyoga. It is not the state previous to the various specific states of bhaktiyoga.
 

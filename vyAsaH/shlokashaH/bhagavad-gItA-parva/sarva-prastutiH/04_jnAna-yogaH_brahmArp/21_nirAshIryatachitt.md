@@ -59,7 +59,7 @@ title = "21 निराशीर्यतचित्तात्मा"
 कर्म-पौष्कल्यादि-विषय-सर्वाशीर्-निषेध-परत्व-व्युदासाय **निर्गत-फलाभिसन्धिर्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुनः पुनः अपि कर्मणो ज्ञानाकारता एव विशोध्यते –
 
@@ -121,7 +121,7 @@ The aspect of knowledge in karma was taught in sloka यस्य सर्व�
 इति वैजयन्ती।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निराशीः निर्गतफलाभिसन्धिः – The meaning of निराशीः is not giving up every desire such as attaining कर्मपौष्कल्य that is abundance of karmayoga which is to be desired. So it is commented as निर्गतफलाभिसन्धिः – not having desire in fruits of karma which are done. यतचित्तात्मा यतचित्तमनाः, - The word यतचित्तात्मा indicates what is to be controlled and so the difference between what is controlled and the controller has to be highlighted. So the meaning of आत्मा is to be noted here. It means मनस् or mind here. चित्त means a particular state of the mind - अवस्थाविशेष. The same meaning can be seen in SriBhashya (2-4-5) while commenting on the sutra ‘हस्तादयस्तु स्थितेऽतो नैवम्’ where the Brihadaranyaka mantra ‘दशेमे पुरुषे प्राणाः आत्मा एकादशः (बृ. 5-9-4)’ the word आत्मा is given the meaning मनस्. Bhashyakarar comments there – ‘अध्यवसाय-अभिमान-चिन्तावृत्ति-भेदात् मन एव बुद्ध्यहङ्कार-चित्त-शब्दैः व्य पदिश्यते इति एकादशेन्द्रियाणि’. So the meaning is विषयान्तरचिन्तारहितमनाः - having a mind which does not think of anything other than the Self. In
 
@@ -150,7 +150,7 @@ One who is thus engaged in bodily work alone as long as he lives, does not incur
 किल्बिष-शब्द-फलितम् उक्तं -- **संसारम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यावज्जीवं केवलं शारीरम् एव कर्म कुर्वन् किल्बिषं संसारं न आप्नोति – The word शारीर indicates that it is as long as one has शरीर. So commented as यावज्जीवम् – as long as one lives or lifelong. For a शरीरि the association of things related to शरीर is difficult to give up. Or it can be taken as not having interest in fruits of karma etc which are related to the mind. Or, it can also mean शारीरं केवलं कर्म may also mean only for purposes of supporting the body and not for purposes of स्वर्ग etc. Or it can also be taken to indicate the distinction from Jnanayoga. Other commentators have taken the meaning as pertaining to a sanyasi but Bhashyakarar applies it to all.
 
@@ -171,7 +171,7 @@ He gets the vision of the self by Karma Yoga of this kind itself, and need not r
 "शारीरं केवलं कर्म" इत्य् उक्ते यज्ञादि-कर्मणो ऽपि निषेधः प्रतीयेतेति तद्-व्युदासार्थं केवल-शब्दस्यात्र व्यवधान-निषेध-परत्वम् आह -- **ज्ञानेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञाननिष्ठाव्यवधानरहितः केवलकर्मयोगेन एवं रूपेण आत्मानं पश्यति इत्यर्थः – The meaning of केवलं कर्म is also significant. This does not exclude यज्ञ and such karmas. So the word केवलं is commented as व्यवधानरहितः and केवलं कर्म means ज्ञाननिष्ठाव्यवधानरहितः केवलकर्मयोगेन. This is significant in our
 

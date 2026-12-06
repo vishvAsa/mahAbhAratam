@@ -49,7 +49,7 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 विपर्यय-ज्ञानस्य तमो-जनकत्वं पापानुष्ठानादि-द्वारा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, तमः The quality of tamas अज्ञानजं विद्धि know that it causes ignorance. सर्वदेहिनां मोहनम् Know that it causes delusion to all embodied selves. तत् That quality of tamas प्रमादालस्य निद्राभिः निब᳔ाति binds the selves deeply through erroneous acts, indolence or laziness and sleep.
 
@@ -80,7 +80,7 @@ It deludes all embodied selves. Delusion is erroneous knowledge. The meaning is 
 प्रत्ययस्यात्र हेतु-मात्र-परताम् आह -- **विपर्यय-ज्ञान-हेतुर् इत्य् अर्थ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मोहनं सर्वदेहिनाम् - मोहो विपर्ययज्ञानम्; विपर्ययज्ञानहेतुः इत्यर्थः – It causes moha to all embodied souls.
 
@@ -114,7 +114,7 @@ Being the cause of negligence, indolence and sleep, it binds the embodied self t
 आलस्य-शब्दस्यात्र सप्रयोजने ऽपि विषये प्रवृत्ति-विरोधि-स्वभाव-परताम् आह -- **स्तब्धतेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत् - तमः प्रमादालस्यनिद्राहेतुतया तद्द्वारेण देहिनं निब᳔ाति निब᳔ाति निब᳔ाति – how does it bind one is told now. It binds through pramaada, alasya and nidraa being their cause.
 
@@ -150,7 +150,7 @@ itself. स्तब्धता means not moving or just lying down without eng
 उक्तं च -- "युक्त-स्वप्नावबोधस्य" \[6।17\] इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुरुषस्य इन्द्रियप्रव इन्द्रियप्रवर्तनश्रान्त्या सर्वेन्द्रियप्रवर्तनोपरतिः निद्रा – Due to exhaustion or tiredness of sense organs from functioning, resting of all senses is called nidraa.
 

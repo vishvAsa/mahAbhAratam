@@ -47,7 +47,7 @@ title = "60 यततो ह्यपि"
 अथानिवृत्ते विषय-रागे दुर्जयानीन्द्रियाणीत्य् उच्यते -- **यततः** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कौन्तेय Hey Arjuna, विपि तः one who has the विवेकज्ञान or discriminatory knowledge यततः अपि and who is laboring towards it, even then पुरुषस्य प्रमाथीनि इन्द्रियाणि a person’s powerful senses मनः प्रसभं हरन्ति distract the mind by force.
 
@@ -81,7 +81,7 @@ Except by the experience of the self, the hankering for objects will not go away
 इन्द्रियाणां बलं च रागादिर् एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मदर्शनेन विना विषयरागो न निवर्तते, - It is told here that the senses cannot be won over if the desire or interest in sense-objects does not subside.
 
@@ -105,7 +105,7 @@ Thus, the subduing of the senses depends on the vision of the self, and the visi
 उक्त-श्लोक-द्वय-तात्पर्य-सिद्धम् अन्योन्याश्रयणं तत्-फलं चाह -- **एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – Those which are powerful have the capability to cause turbulence. It is said ‘बलवानिन्द्रियग्रामो विद्वांसमपि कर्षति’ (मनु.2-215). The बल of the senses is nothing but राग and others. मनः प्रसह्य हरन्ति । एवम् इन्द्रियजयः आत्मदर्शनाधीनः, आत्मदर्शनम् इन्द्रियजयाधीनम्; इति ज्ञाननिष्ठा दुष्प्राप्या
 

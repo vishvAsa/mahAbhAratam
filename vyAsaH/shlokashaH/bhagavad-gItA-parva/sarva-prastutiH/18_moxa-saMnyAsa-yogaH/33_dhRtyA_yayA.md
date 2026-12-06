@@ -45,7 +45,7 @@ title = "33 धृत्या यया"
 That Dhrti by which one through unswerving Yoga sustains the activities of the mind and the vital force and the sense-organs is said to be of the nature of Sattva.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.33 18.33
 
@@ -73,7 +73,7 @@ Sloka 18.33 18.33
 **योगो मोक्ष-साधन-भूतं भगवद्-उपासनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगो - मोक्षसाधनभूतं भगवदुपासनम्, - yoga here means upasana of Bhagavan which is the means to attaining moksha,
 
@@ -115,7 +115,7 @@ The meaning is that the Dhrti or fortitude by means of which one sustains the ac
 इत्यादिभिर् उत्थान-काल-भावि-योगाङ्ग-निषेवण-रूपेण प्रत्याहारे निरुध्यमान-रूपेण वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगेन प्रयोजनभूतेन अव्य भिचारिण्या अव्य भिचारिण्या योगोद्देशेन – by means of yoga which is useful, only for the purpose of achiving the end goal of yoga with single minded focus,
 

@@ -41,7 +41,7 @@ title = "10 तेषां सततयुक्तानाम्"
 भगवत्-प्रसादावान्तर-व्यापारकम् उच्यते -- **तेषाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषां सततयुक्तानां भजतां To such devotees who meditate upon ME desiring eternal communion with ME ते येन माम् उपयान्ति by which Buddhi Yoga they attain ME तं बुद्धियोगं that Buddhi Yoga प्रीतिपूर्वकं ददामि I will give them lovingly. तेषां सततयुक्तानां - मयि सततयोगम् आशंसमानानां मां भजमानानाम् अहं तमेव बुद्धियोगं विपाकदशापन्नं प्रीतिपूर्वकम् ददामि; येन ते माम् उपयान्ति ।
 
@@ -79,7 +79,7 @@ To those 'ceaselessly united with Me,' namely, those who desire ceaseless union 
 **माम् उपयान्तीत्य्** अत्रापरामृष्ट-पद-पदार्थैर् मूढैर् ऐक्यापत्तिर् व्याख्याता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सततयुक्तानाम् – Though the word युक्तानाम् means having attained already, it is not to be taken that way in this context as such सततयोग is still not attained by the devotee. सतत is not to be used along with Bhajana Yoga here. And सतत cannot be taken to mean ‘daily’ also here. सतत भजने is not what is prayed here but सतत प्राप्ति of Bhagavan. And that is desired by such devotees. Considering all these, bhashya is सततयोगम् आशंसमानानाम् – those desiring eternal communion.
 

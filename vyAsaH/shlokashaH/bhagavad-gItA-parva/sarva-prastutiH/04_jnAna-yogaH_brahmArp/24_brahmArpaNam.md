@@ -53,7 +53,7 @@ title = "24 ब्रह्मार्पणम्"
 प्रत्यक्षादि-विरोध-प्रकृतासङ्गत्यादिभिर् निरसनीयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृतिवियुक्तात्मस्वरूपानुसन्धानयुक्ततया कर्मणो ज्ञानाकारत्वम् उक्तम् । इदानीं सर्वस्य सपरिकरस्य कर्मणः परब्रह्मभूतपरमपुरुषात्मकत्वानुसन्धानयुक्ततया ज्ञानाकारत्वम् आह –
 
@@ -88,7 +88,7 @@ The expression 'Brahman is the instrument to offer with' (It is to be remembered
 **ब्रह्म-कार्यत्वाद् ब्रह्म ... स्वयं च ब्रह्मभूतं ... ब्रह्मभूते ऽग्नाव्** इत्याद्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परब्रह्मभूतपरमपुरुषात्मक. सर्वस्य – in Bhashya means all karmas of the form of नित्य, नैमित्तिक and so on. सपरिकरस्य – means karmas having स्रुक्, स्रुव, हविस् and other things. These are the दर्विs used such as प्रधानदर्वि, उपदर्वि etc. the ladle with which havis is offered. परब्रह्मभूतपरमपुरुषात्मकत्वानुसन्धानयुक्ततया – The word ब्रह्म in the primary sense means पुरुषोत्तम is established in Sribhashya in the beginning itself. Even here when primary sense is applicable one should not resort to secondary sense and so bhashya is according to that. It is also established by shastra that everything is having Paramapurusha as inner-controller. ब्र ह्मार्पणंब्र ह्मार्पणं ब्रह्मब्र ह्म हविर्ब्रह्माग्नौ ब्रह्मणाब्र ह्मणा हुतम् । ब्र ह्मैवब्र ह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिनाब्र ह्मकर्मसमाधिना ॥ 24 ॥
 
@@ -167,7 +167,7 @@ All actions performed by an aspirant for release have the form of knowledge beca
 **साक्षाच्**-छब्देन **न ज्ञान-निष्ठा** इत्यादिना चैवकारार्थो विवृतः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मुमुक्षुणा क्रियमाणं कर्म परब्रह्मात्मकम् एव इत्यनुसन्धानयुक्ततया ज्ञानाकारं – So the karma being performed by a Mumukshu (one who is desirous of attaining liberation) is ज्ञानाकार or of the form of knowledge of the Atman due to the contemplation that it is परब्रह्मात्मक. साक्षादात्मावलोकनसाधनम् – That is a direct means to attaining the vision of the individual Self.
 

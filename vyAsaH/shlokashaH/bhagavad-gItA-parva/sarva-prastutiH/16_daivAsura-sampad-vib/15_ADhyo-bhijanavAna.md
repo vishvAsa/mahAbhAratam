@@ -39,7 +39,7 @@ title = "15 आढ्योऽभिजनवानस्मि"
 'I am rich by myself.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 16.15
 
@@ -72,7 +72,7 @@ Who else is there in this world like me gaining all glory with his own ability;
 इतिवद् भाव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्मिन् लोके मया सदृशः कः अन्यः स्वसामर्थ्यलब्ध-सर्वविभवो विद्यते? – In this world who else is there like me who has acquired all the wealth by his own capability?
 
@@ -96,7 +96,7 @@ I myself shall sacrifice, I shall give alms and I shall rejoice' - thus they thi
 **इत्य् अज्ञान-विमोहिता** इत्य् एव पर्याप्तम्; **मन्यन्त** इति तु वैशद्यार्थम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहं स्वयम् एव यक्ष्ये, दास्यामि, मोदिष्ये इति अज्ञानविमोहिताः – They say being greatly deluded by ignorance, ignorance, ‘I only perform sacr ‘I only perform sacrifices, I only donate, I enjoy b ifices, I only donate, I enjoy by myself’.
 

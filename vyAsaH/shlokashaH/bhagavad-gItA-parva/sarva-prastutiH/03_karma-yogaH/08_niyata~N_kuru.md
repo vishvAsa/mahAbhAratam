@@ -55,7 +55,7 @@ title = "08 नियतङ् कुरु"
 इत्य् आदेः साक्षाद् उत्तरम् आह - "नियतम्" इत्य् आदिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 So Karmayoga is superior to Jnanayoga because it is सुकर, निष्प्रमाद and दुस्त्यज – cannot be left out while ज्ञानयोग is दुष्कर, सप्रमादगर्भ, not पूर्वाभ्यस्त (one is not used to doing this earlier while one is used to doing karmas all the time) and so the answer to what Arjuna asked ज्यासी चेत् कर्मणस्ते.., एकं वद येन अहं निश्चित्य श्रेयः आप्नुयाम् is given here: नियतं कुरु कर्म त्वं कर्म ज्यायो ह्य कर्मणःह्य कर्मणः ।  
 शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥ 8 ॥  
@@ -101,7 +101,7 @@ Compared to अकर्म or ज्ञाननिष्ठा, karmayoga is s
 प्रकृति-संसृष्टेनेति।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नियतं व्याप्तम् – It is given the meaning of समानाधिकरण – व्याप्तम् which is more meaningful and useful. This concomitant relation happens by nature of the karma or through शास्त्र or both. If both are applicable it is best. While commenting on शरीरयात्रापि च ते – शास्त्रीयकर्मनियम is meant and so here स्वभावतो नियतत्वम् is meant. When the difficulty in doing ज्ञाननिष्ठा was told, naturally the ease of doing karmayoga would follow and keeping all these in mind Bhashyakarar gives the meaning व्याप्तम् for नियतम्.
 
@@ -166,7 +166,7 @@ Because of the instruction at the beginning (of this context), 'No man experienc
 इत्य् अर्थः। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृतिसंसृष्टेन हि व्याप्तं कर्म, प्रकृतिसंसृष्टस्त्वम् अनादिवासनया नियतत्वेन सुशकत्वाद् असंभावितप्रमादत्वाच्च कर्मणः, कर्म एव कुरु; - The relation for the व्याप्ति is told as प्रकृतिसंसृष्टेन. अकर्मणः ज्ञाननिष्ठाया अपि कर्म एव ज्यायः । 'नैष्कर्म्यं पुरुषोऽश्रुते' (गीता 3।4) इति प्रक्रमात् अकर्मशब्देन ज्ञाननिष्ठा एव उच्यते; ज्ञाननिष्ठाधिकारिणः अपि अनभ्यस्तपूर्वतया हि अनियतत्वेन दुःशकत्वात् सप्रमादत्वाच्च ज्ञाननिष्ठायाः कर्मनिष्ठा एव ज्यायसी - Earlier in कर्मण्येवाधिकारस्ते मा ते सङ्गोऽस्त्वकर्मणि – the word अकर्म was commented upon as not doing karma (कर्माभाव). So in order to make sure the same meaning is not applicable here, the sloka नैष्कर्म्यं is quoted. The meaning of नैष्कर्म्य was given earlier as निष्क्रान्तकर्मयोगः पर्यवसितकर्मयोगः ज्ञाननिष्ठः निष्कर्मा तस्य भावः नैष्कर्म्यम् - So it is not अनुष्ठानत्याग but stressing that अनुष्ठान only is superior. In this context, the comparison between karma and jnanayoga is mentioned in the beginning in respect of superiority and hence here that is the meaning to be given.
 
@@ -332,7 +332,7 @@ The body has to be necessarily sustained until the means are executed to the ful
 इति भावः। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मणि क्रियमाणे च आत्मयाथात्म्यज्ञानेन आत्मनः अकर्तृत्वानुसंधानम् अनन्तरम् एव वक्ष्यते; अतः आत्मज्ञानस्य अपि कर्मयोगान्तर्गतत्वात् स एव ज्यायान् इत्यर्थः – This is another reason why karmayoga is told as superior to jnanayoga. आत्मयाथात्म्यज्ञान is very much part of karmayoga. कर्मणो ज्ञाननिष्ठाया ज्यायस्त्ववचनं ज्ञाननिष्ठायाम् अधिकारे सति एव उपपद्यते – Here Swamy Deshika makes an observation that ज्ञानयोग is not compared with कर्मयोग here but one who is trying to start ज्ञानयोग without doing कर्मयोग is compared with one who is going to कर्मयोग and then ज्ञानयोग. If one is so qualified only it will be possible is the भाव. यदि सर्वं कर्म परित्यज्य केवलं ज्ञाननिष्ठायाम् अधिकरोषि तर्हि अकर्मणः ते ज्ञाननिष्ठस्य ज्ञाननिष्ठोपकारिणी शरीरयात्रा अपि न सेत्स्यति – The explanation of second half of the sloka starts here (शरीरयात्रापि च ते न प्रसिद्ध्येत् अकर्मणः). Here the word अकर्मणः is in बहुव्रीहिसमास – अकर्मणि स्थितिः यस्य सः अकर्मा तस्य अकर्मणः ज्ञाननिष्ठस्य. यावत्साधनसमाप्ति शरीरधारणं च अवश्यं कार्यम्; - A doubt may arise here: If someone gives up all karmas (सर्वकर्मपरित्यागि) and for him शरीरयात्रा does not happen, does that mean he will become मुक्त, because his उपाय or means is fulfilled and all impediments are removed and so without any effort such a person should be liberated? Answer is no because if it is simply interpreted as absence of karma, then it will be easily possible to achieve that during states such as सुषुप्ति.
 
@@ -360,7 +360,7 @@ Performing 'great sacrifices' with the help of honestly earned wealth, the body 
 एवकारेण न्यायार्जन--यज्ञ-शिष्टाशनादेर् नियम-विधित्वं द्योतितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न्यायार्जितधनेन महायज्ञादिकं कृत्वा तच्छिष्टाशनेन एव शरीरधारणं कार्यम्; - Now another doubt may arise: let us say शरीरधारण, that is having the body, is necessary. Even then one cannot keep the body for a long time, that is as long as one wishes. And by mere neglecting also it cannot be got rid of. Because the body will exist as long as the karmas which are responsible for that body are not fully exhausted. Or, let us say body can be kept as per one’s wishes. Even then the body can be maintained easily by doing any लौकिककर्म. To this the answer in Bhashya is न्यायार्जितधनेन… The gist is: The fruits of karma are two fold – नियत and अनियत. Those that are a result of some strong curse etc are नियत while others are अनियत. The अनियतत्व is also not by स्वरूप because by nature they are niyata only but based on देश, काल etc the fruits may come at any time. And for such fruits which are अनियत, one may do प्रयश्चि त्तs, medicine, mantra etc Else, if it is accepted that one has no freedom to do anything, one will not resort to any medicine while ill or even shastra will become futile because then कर्तृत्व itself will not be present. So you who are now trying to start ज्ञानयोग directly are disproving that there is any influence of कर्म in this world and the मोक्ष will then become possible to achieve without any effort. तच्छिष्टाशनेन एव – Here the word एव indicates that earning through right means and eating only what is left over after offering to Lord in the Yajna is नियमविधि – means it has to be done only that way – अनेकसाधनसाध्ये अप्राप्तस्य प्रापको विधिः नियमविधिः. If the शरीर is not maintained this way, it will simply deteriorate is indicated by the word शरीर itself as विशरणस्वभाव.
 
@@ -388,7 +388,7 @@ This is made clear from scriptural texts like, 'When the food is pure, the Sattv
 इत्य् अभिप्रायेण आहाराशुद्धि-श्रुत्य्-उपादानम्।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'आहारशुद्धौ सत्वशुद्धिः सत्त्वशुद्धौ ध्रुवा स्मृतिः ।' (छा॰ उ॰ 7।26।2) इत्यादिश्रुतेः – This particular shruti quoted shows that even during भक्तियोग (ध्रुवास्मृतिः) which is achieved through ज्ञानयोग, शरीरधारण is to be done this way only.
 
@@ -413,7 +413,7 @@ Sri Krsna himself will declare: 'The sinful ones who cook food for their own sak
 वक्ष्यमाणताम् आह "ते त्व् अघम्" इति।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'ते त्वघं भुञ्जते पापाः ये पचन्ति आत्मकारणात्' (गीता 3।13) इति वक्ष्यते । अतो ज्ञाननिष्ठस्य अपि कर्म अकुर्वतो देहयात्रापि न सेत्स्यति – A quote from Gita is also selected to show that even this shastra is detailing what is told in the shruti only.
 
@@ -478,7 +478,7 @@ Besides, the understanding of the true nature of the self is incorporated in Kar
 If it is contended that any action such as earning money implies 'I-ness', 'My-ness' etc., and will therefore be disturbing to the senses, and that such a person devoted often to works will be in bondage through subtle impressions of his acts, Sri Krsna says:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 All the reasons give earlier are all summarized here clearly. Even for one who is eligible for ज्ञानयोग directly, resorting to कर्मयोग is better. So even if you are eligible for jnanayoga directly, do only karmayoga is one meaning. OR, right now you are not eligible for jnanayoga and so the only way for you is karmayoga. This is meant by त्वम्.
 

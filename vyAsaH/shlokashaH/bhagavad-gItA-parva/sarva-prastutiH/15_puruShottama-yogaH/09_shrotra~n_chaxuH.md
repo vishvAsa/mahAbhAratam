@@ -41,7 +41,7 @@ title = "09 श्रोत्रञ् चक्षुः"
 Presiding over these sense-organs, of which the mind is the sixth, the lord of the body drives the organs towards their corresponding objects like sound and the rest and enjoys them.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कानि पुनः तानि इन्द्रियाणि? इत्यत्राह -
 

@@ -54,7 +54,7 @@ title = "20 परस्तस्मात्तु"
 अत एव तत्-परम् एवेदं श्लोक-द्वयम् -- इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.20 8.20 8.20, 21, 21
 
@@ -80,7 +80,7 @@ Sloka 8.20 8.20 8.20, 21, 21
 भाव-शब्दो ऽत्र पदार्थ-मात्र-वाची।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ कैवल्यं प्राप्तानाम् अपि पुनरावृत्तिः न विद्यते इति आह-
 
@@ -132,7 +132,7 @@ It is unmanifest because It cannot be apprehended by any means of knowledge (Pra
 प्रमाणान्तराणि हि साधारण्येन तत्-प्रतिपादकानीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सः अव्य क्तः अक्षर इति उक्तः - 'ये त्वक्षरमनिर्देश्यमव्य क्तं पर्युपासते ।' (12।3) 'कूटस्थोऽक्षर उच्यते ॥' (15।16) इत्यादिषु; तं वेदविदः परमां गतिम् आहुः – In both these pramanas shows here the word अक्षर is about Jiva. It is further made clear as उत्तमः पुरुषस्त्वन्यः by differentiating Paramatman from baddhas and muktas. Because of that even in this chapter, the word अक्षर in अक्षरं ब्रह्मपरमम् and अव्य क्तोऽक्षर इत्युक्तः is taken to mean परिशुद्धजीव only. अयम् एव 'यः प्रयाति त्यजन् देहं स याति परमां गतिम् ॥ (8-13)' इत्यत्र परमगतिशब्दनिर्दिष्टः अक्षरः । प्रकृति संसर्ग वियुक्त स्वरूपेण अवस्थित आत्मा इत्यर्थः – Jivatma is told as परमगति meaning he is eligible to be called as superior goal.
 
@@ -175,7 +175,7 @@ when all material elements like ether, etc., with their causes and effects are a
 ततश् च **सर्वेषु भूतेषु नश्यत्स्व्** इत्य् अस्यैव सामर्थ्य-लब्धम् उक्तं -- **तत्र तत्र स्थितो ऽपी**ति -- **यः स सर्वेषु** \[
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यम् एवंभूतं स्वरूपेणावस्थितम् प्राप्य न निवर्तन्ते । तत् मम परमं धाम - परमं नियमनस्थानम् । अचेतनप्रकृतिः एकं नियमनस्थानम्; तत्संसृष्टरूपा जीवप्रकृतिः द्वितीयं नियमनस्थानम्; अचित्संसर्गवियुक्तं स्वरूपेणावस्थितं मुक्तस्वरूपं परमं नियमनस्थानम् इत्यर्थः – The sloka says तत् मम परमं धाम. Here the word धाम is commented as नियमन स् थानम्. This is as per pramana – य आत्मनि तिष्ठन् आत्मनोऽन्तरो यं आत्मा न वेद य आत्मानमन्तरो यमयति – यमयति means नियमयति he controls Jivatman being present inside Jivatman etc. So the place where Paramatman exists is denoted as धाम and that is told as noyamana sthaana. Because it is said as परमं धाम, the other नियमन स्थान that is differentiated from this is told as अचेतन प्रकृतिः एकं नियमन स्थानम्. And the word परम also indicates it is about परिशुद्धात्म विषय and hence the Individual Self associated with matter or अशुद्धजीव is told as another नियमन स्थान. तत् च अपुनरावृत्तिरूपम् – To the doubt that since even mukta is subservient to Paramatman, will Paramatman send him back to संसार? Answer is तच्च अपुनरावृत्तिरूपम्. The cause of संसार are अविद्या and others and not पारतन्त्र्य. Because अविद्या and others get destroyed and that Paramatman is परमकारुणिक there is no पुनरावृत्ति is the bhaava. So it is told here that even attaining
 

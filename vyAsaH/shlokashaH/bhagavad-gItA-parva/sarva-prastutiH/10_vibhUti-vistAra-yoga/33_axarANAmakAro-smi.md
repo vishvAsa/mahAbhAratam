@@ -49,7 +49,7 @@ Of letters I am the alphabet 'a', which is the base of all letters as establishe
 इति श्रुत्यैव प्रपञ्चितं प्रकृतित्वम् आह -- **सर्व-वर्णानां प्रकृतिर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अक्षराणाम् अकारः अस्मि I am अकार among letters. सामासिकस्य द्वन्द्वः Among the group of samasa’s I am the dvandva samasa. अक्षयः कालः अहमेव I am only the eternal Kaala. विश्वतोमुखः Having face in all four directions धाता and being the creator अहम् I am that chaturmukha brahma. अक्षराणां मध्ये 'अकारोऽयं सर्वा वाक्' (ऐ. आ. 3-2-3) इति श्रुतिसिद्धः, सर्ववर्णानां प्रकृतिः अकारः अहम् । सामासिकः - समाससमूहः, तस्य मध्ये द्वन्द्वसमासः अहम् । स हि उभयपदार्थ-प्रधानत्वेन उत्कृष्टः । कलामुहूर्तादिमयः अक्षयः कालः अहम् एव । सर्वस्य स्रष्टा हिरण्यगर्भः चतुर्मुखः अहम् ।
 
@@ -73,7 +73,7 @@ Samasika means collection of compound words. In it, I am the Dvandva compound; i
 पूर्वोत्तरान्य-पदार्थ-प्रधानेभ्यो ऽव्ययीभाव--तत्पुरुष--बहुव्रीहिभ्यो द्वन्द्वस्योत्कर्षम् आह -- **स ह्य् उभयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सामासिकः - समाससमूहः, तस्य मध्ये द्वन्द्वसमासः अहम् । स हि उभयपदार्थ-प्रधानत्वेन उत्कृष्टः - सामासिक means the group of समासs or compound words. In that I am t s or compound words. In that I am the he द्वन्द्वसमास. That has excellence due to its. That has excellence due to its giving equal importance to the meanings of both the constituents forming the compound.
 
@@ -99,7 +99,7 @@ I am Myself imperishable Time composed of (divisions like) Kala, Muhurta etc.
 इत्यादिभिर् इदं कालाधिष्ठातृत्वं व्यक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कलामुहूर्तादिमयः अक्षयः कालः अहम् एव । सर्वस्य स्रष्टा हिरण्यगर्भः चतुर्मुखः अहम् - I am only the imperishable
 
@@ -130,7 +130,7 @@ I am the four-faced Hiranyagarbha who is the creator of all.
 वेद-चतुष्टय-प्रवर्तनादिकं चानेन सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य स्रष्टा हिरण्यगर्भः चतुर्मुखः अहम् – The word विश्वतोमुखः qualified by धाता indicates हिरण्यगर्भ. Here विश्वतः denotes the four directions only and that is shown in Bhashya with the usage चतुर्मुखः.
 

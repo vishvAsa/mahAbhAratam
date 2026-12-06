@@ -51,7 +51,7 @@ title = "22 यदृच्छालाभसन्तुष्टो"
 दृष्ट-फलेष्व् असङ्ग उच्यते -- **यदृच्छेति** श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदृच्छालाभसन्तुष्टः One who is fully contented with whatever comes by itself द्वन्द्वातीतः one who is untouched by the dualities such as cold, heat etc. विमत्सरः one who is without envy or jealousy सिद्धौ असिद्धौ च समः one who treats equallly gains and losses कृत्वापि न निबध्यते such a person does not get bound though performing karma.
 
@@ -78,7 +78,7 @@ Content with whatever chance may bring for the maintenance of the body;
 तदा ततो ऽतिशयित-माधुर्यादि-विशिष्टेषु न प्रवर्तितव्यम् इत्य् उपदिष्टं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदृच्छोपनतशरीरधारणहेतु-वस्तुसन्तुष्टः – The word यदृच्छालाभसंतुष्टः is commented thus. It indicates giving up any efforts specifically for purposes of supporting the body and just being contended with whatever comes by itself. So it does not bar all activities but अभिसन्धि - having an interest is only barred in engaging in acts to support body etc.. In Ramayana we find a mention of sages who were हस्तादानाः मुखादानाः etc – they were performing penance. Some would just stretch their hands to receive any food given if someone comes and gives them there. Some would not even do that. They would just open their mouth if anyone gives food directly into their mouth. Etc. If no ones comes to give food, they are least bothered. यदृच्छालाभसंतुष्टः is like that. It means if something is obtained to support the body, one should not again try to get something else more likeable, having better taste and so on.
 
@@ -99,7 +99,7 @@ Content with whatever chance may bring for the maintenance of the body;
 **यावद्-इत्यादिना** "मात्रा-स्पर्शास् तु" \[2।14\] इत्यादि पूर्व-प्रपञ्चितं स्मारितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 द्वन्द्वातीतः यावत्साधनसमाप्ति अवर्जनीय-शीतोष्णादिसहः – Was told earlier as मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः etc. विमत्सरः अनिष्टोपनिपातहेतुभूत-स्वकर्मनिरूपणेन परेषु विगतमत्सरः – Does not envy others. Because of justifying with reasons that अनिष्ट - anything bad happens to one only due to one’s own karmas and not due to others. Things such as Sun’s heat etc cause pain due to one’s own karma and similarly any अनिष्ट is treated. समः सिद्धौ असिद्धौ च युद्धादिकर्मसु जयादिसिद्ध्योः समचित्तः – It is similar to what was told earlier in slokas सुखदुःखे समेकृत्वा लाभालाभौ जयाजयौ (2-38), सिद्ध्योः समो भूत्वा (2-48) etc. कर्म एव कृत्वा अपि – Mula sloka just has कृत्वापि and here it means कर्मैव कृत्वापि. ज्ञाननिष्ठां विना अपि – न निबध्यते does not mean even if the causes of bondage exist one does not get bound. So it is made clear as ज्ञाननिष्ठां विना अपि. It means without engaging in ज्ञानयोग after कर्मयोग but directly by Karmayoga itself without even entering into Jnanayoga. The contemplation on the Self which is very much part of Karmayoga itself would lead one to the vision of the Self is the meaning.
 
@@ -159,7 +159,7 @@ such a person 'is not bound,' i.e., he does not fall into Samsara, though devote
 **न निबध्यत** इत्य् अस्य कर्मणैव ज्ञान-निष्ठा-फल-सिद्धौ तात्पर्यम् आह -- **न संसारम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न निबध्यते, न संसारं प्रतिपद्यते – So when gets the end result of ज्ञाननिष्ठा through Karmayoa itself, one does not get bound to samsara.
 

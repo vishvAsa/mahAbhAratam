@@ -52,7 +52,7 @@ title = "23 नैनञ् छिन्दन्ति"
 भाष्ये पृथग् अनुपात्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sh Shlokas 23, 24: lokas 23, 24:
 
@@ -87,7 +87,7 @@ Weapons, fire, water and air are incapable of cleaving, burning, wetting and dry
 तद्-अर्हत्वं शस्त्रादेः प्रतिषिध्यत इति दर्शयति—**न शक्नुवन्ति** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शस्त्राग्न्यम्बुवायवः छेदनदहनक्लेदनशोषणानि आत्मानं प्रति कर्तुं◌ं कर्तुं◌ं कर्तुं◌ं न शक्नुवन्ति – Weapons, fire, water and air are incapable of cutting, burning, wetting and drying the Atman. The reason is
 
@@ -119,7 +119,7 @@ for, the nature of the self is to pervade all elements; It is present everywhere
 **सर्वेभ्य** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वगतत्वाद् आत्मनः – Atman has capability to go anywhere. How can the Jivatman who is अणु, subtle go everywhere?
 

@@ -53,7 +53,7 @@ title = "19 यथा दीपो"
 ॥6.19॥ अथ योग-दशा लक्ष्यते -- **यथा** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा Just as निवातस्थो दीपः नेङ्गते a lamp located in a place without air movement does not flicker सोपमा that simile योगिनः one who is a karmayogi यतचित्तस्य has controlled the thoughts of the mind योगं युञ्जतः is engaged in the meditation on the Self आत्मनः स्मृता is used to in respect of the soul of such a Yogi.
 
@@ -78,7 +78,7 @@ As a lamp does not flicker in a windless place, i.e., does not move, but remains
 निश्चलत्वे पर्वतादि-निदर्शन-सद्भावेऽपि दीप-दृष्टान्ताभिप्रेतम् अर्थं दर्शयितुम् आह -- **अचलः सप्रभस् तिष्ठती**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निवातस्थो दीपो यथा नेङ्गते न चलति, अचलः सप्रभः तिष्ठति, - The reason for the lamp not to flicker is there being no wind. Though in the Upanishads we find a mountain being given as example for being steady and unwavering – ध्यायतीव पिथिवी लेलायतीव etc – where the earth or mountain which does not move is thought of as though meditating, here the example of lamp is more significant. It has brightness also unlike mountain etc. and the Self also has attributive consciousness.
 
@@ -111,7 +111,7 @@ this is the simile used to illustrate the nature of the self of the Yogin who ha
 **योगिनः आत्मन** इति व्यधिकरणे षष्ठ्यौ।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतचित्तस्य निवृत्तसकलेतरमनोवृत्तेः, योगिनः, आत्मनि योगं युञ्जतः, - The word चित्त indicates just mind. The explanation निवृत्तसकलेतरमनोवृत्तेः shows सकल-इतर-मनोवृत्ति that is the mind is active with respect to Atman or Self. Else, what is told as युञ्जतो योगम् - practicing meditation on Self would not make sense.
 
@@ -160,7 +160,7 @@ The meaning is that the self remains with its steadily illumining light of knowl
 **स्मृता** -- समाधि-दशा-सन्दर्शिभिर् योगिभिर् इति शेषः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वत्र निरुद्धं चित्तं यत्र योगे उपरमते - अतिशयितसुखम् इदम् इति रमते, – The word यत्र is connected with योग संज्ञितम् and so यत्र योगे is the bhashya. The meaning of यत्र is not in the sense of time. Also, उपरमते is meaning अतिशयितं सुखमिदम् इति रमते and not in the sense of getting detached from something. The उपसर्ग उप gives the meaning of abundance. यत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥ 20 ॥  
 यत्र च योगे आत्मना - मनसा आत्मानं पश्यन् अन्यनिरपेक्षम् आत्मनि एव तुष्यति, - The mula sloka has यत्र चैव – the avadharana एव stresses the fact that he is interested only in the Atman and so अन्यनिरपेक्षम्. The word आत्मनि means in जीवात्मन् according to the context. सुखमात्यन्तिकं यत् तत् बुद्धिग्राह्य मतीन्द्रियम् बुद्धिग्राह्य मतीन्द्रियम् ।  

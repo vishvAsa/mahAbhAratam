@@ -50,7 +50,7 @@ title = "16 नात्यश्नतस्तु योगोऽस्ति"
 मिताहारादेस्तु योगोपयुक्तत्वं "**युक्ताहार**" इति श्लोकेनोच्यत इति व्यतिरेकतोऽन्वयतश् च एक एवार्थः स्थिरीक्रियत इति विभागम् अभिप्रेत्याह -- **अत्यशने**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् आत्मयोगम् आरभमाणस्य मनोनैर्मल्यहेतुभूतां मनसो भगवति शुभाश्रये स्थितिम् अभिधाय अन्यद् अपि योगोपकरणम् आह –
 
@@ -90,7 +90,7 @@ So also are excessive recreation and non-recreation, too much of sleep and too m
 **जाग्रतः** इत्य् अत्राप्य् अतिर् अनुषञ्जनीयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Overeating and fasting are both opposed to meditation on the Self. In the same way, excessive h opposed to meditation on the Self. In the same way, excessive recreation or non-recreation are also opposed to meditation. Excessive sleep and vigil are also opposed to Yoga. In the same way, overwork and idling are also opposed to meditation. Limited or controlled food intake, controlled recreation, controlled exertion at work, controlled sleep and vigil – one who has all these for such a person meditation on the Self becomes fruitful or gets fulfilled by way of destroying the bondage of samsara.
 

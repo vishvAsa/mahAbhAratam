@@ -71,7 +71,7 @@ title = "45 त्रैगुण्यविषया वेदा"
 **कथं वेति** -- वेद-विरुद्धं हि त्याज्यतयोपदेश्यं, न तु वेद-विहितम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 –
 
@@ -165,7 +165,7 @@ If the Vedas had not explained to these persons the means for the attainment of 
 **अत** इति -- उक्त-प्रकारेण काम्योपदेशस्य हिततमत्वाद् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 - Here the meaning of
 
@@ -229,7 +229,7 @@ Be you free from the three Gunas. Try to acire Sattva in abundance; increase tha
 रजस्-तमः-प्राचुर्य-हेतु-भूताहारादिकं परित्यजेत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वं तदेव वर्धय – So you should try to increase that सत्वगुण only and not तमस् and रजस् by विहित-अकरण, and निषिद्धकरण. नान्योन्यसंकीर्णगुणत्रयप्रचुरो भव –Bhashya makes it very clear the meaning of निस्त्रिगुण्यो भव. Though the निषेध in निस्त्रिगुण्यो applies equally to all three gunas, how can it be taken only for सत्व? If such a doubt arises, Bhashyakarar answers it by this. The निषेध applies to all three gunas but it is सङ्कीर्णविषय – mixing up of all three gunas. Sometimes tamas being high, sometimes rajas being high etc. So the meaning of निस्त्रैगुण्यो भव is that eliminating dominance of तमस् and रजस्, always try to have icreased सत्व guna alone. If such a meaning is not given, the word नित्यसत्वस्थः cannot be explained properly.
 
@@ -271,7 +271,7 @@ Be free from the pairs of opposites; be free from all the characteristics of wor
 सत्त्व-सम्बन्ध-मात्रस्य सर्व-क्षेत्रज्ञ-साधारणत्वान् **नित्य-प्रवृद्धेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Now the अधिकारिभेद is being made clear with a निदर्शन - न च वेदोदितं सर्वं सर्वस्य उपादेयम् – The धर्मs which are found in the Vedas are all meant for specific वर्ण, आश्रम, प्रवर, चरण etc. – for specific adhikAri specific karmas are told. This is well established in the Vedas.
 
@@ -311,7 +311,7 @@ If it is estioned how that is possible, the reply is as follows. Never care to a
 यद्वा स्वरूपान्वेषणाद् एव ह्य् अयम् आत्मानं लभते, अन्यथा आत्म-हानिर् एव स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् सर्वेषु च वेदेषु ब्राह्मणस्य विजानतः वैदिकस्य मुमुक्षोः यदेव मोक्षसाधनं तद् एव उपादेयम्, न अन्यत् - The चकार in सर्वेषु च shows that it has everything – what is needed and not needed for a specific adhikari. That which is not needed for one might be needed for another.
 

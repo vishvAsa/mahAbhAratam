@@ -40,7 +40,7 @@ title = "06 एतद्योनीनि भूतानि"
 "**अहं कृत्स्नस्य**" इति तु समष्टि-व्यष्ट्योः सङ्कलितयोः कार्यत्वादिकथनम्, "**सर्वाणि भूतानि**" इति चिद्-अचिन्-मय-कार्य-निर्देशात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वाणि भूतानि Know that all the beings or embodied souls एतद्योनीनि इति उपधारय are having only these two प्रकृतिs as कारण or causes. तथा That way, अहं कृत्स्नस्य जगतः प्रभवः प्रलयः I am the cause of creation and withdrawal of entire universe.
 
@@ -66,7 +66,7 @@ title = "06 एतद्योनीनि भूतानि"
 भगवद्-अभिप्रायस्थ-वचन-रूपत्वाद् अत्र मदीय-शब्दोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतच्चेतनाचेतन-समष्टिरूपमदीय-प्रकृतिद्वय-योनीनि ब्रह्मादिस्तम्बपर्यन्तानिब्र ह्मादिस्तम्बपर्यन्तानि उच्चावचभावेन अवस्थितानि चिदचिन्मिश्राणि मदीयानि सर्वाणि भूतानि इति उपधारय । मदीय प्रकृतिद्वय योनीनि हि तानि मदीयानि नि एव - All beings which have the these prakrutis sentient and non-sentients in collective form ( sentients in collective form ( sentients in collective form (समष्टिरूप) and having the) and having the mixture of sentient and non-sentient of the higher and lower order and consisting of चतुर्मुखब्रह्म upto the lowest insect, know all these as mine. These two which have my two prakrutis as causes are also MINE only.
 
@@ -90,7 +90,7 @@ So, know that because the entire universe has its origination in these two Prakr
 प्रभव-प्रलय-शब्दाव् अत्रोत्पत्ति-लय-स्थान-परौ।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा प्रकृतिद्वय योनित्वेन कृत्स्नस्य जगतः, तयोः द्वयोः अपि मद्योनित्वेन मदीयत्वेन च कृत्स्नस्यः जगतः अहम् एव प्रभवः अहम् एव च प्रलयः अहम् एव च शेषी इति उपधारय - Because the entire universe has these two e entire universe has these two प्रकृतिs as its cause, and these two प्रकृतिs are having ME as their cause, the entire universe belongs to ME and so I am the cause for the creation of this entire universe; I am also the cause of withdrawal (लय); and know M); and know M ); and know ME as the Master or Lord ( E as the Master or Lord (
 
@@ -146,7 +146,7 @@ It is proved on the basis of the Srutis and Smrtis that these two, Prakrti and P
 स्वाभिमतार्थे स्फुटार्थं वचनम् उदाहरति -- **प्रकृतिर् इति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तयोः चिदचित्समष्टिभूतयोः प्रकृतिपुरुषयोः अपि परमपुरुषयोनित्वं श्रुतिस्मृतिसिद्धम् – And it is well established by shrutis and smrutis that the Paramapurusha is the cause of prakruti and purusha made of
 

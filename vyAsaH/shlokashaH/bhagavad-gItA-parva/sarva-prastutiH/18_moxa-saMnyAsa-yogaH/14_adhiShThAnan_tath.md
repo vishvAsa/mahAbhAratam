@@ -101,7 +101,7 @@ For all actions, performed through body, words or mind, whether they be authoriz
 तथापि क्षेत्रज्ञ-कर्तृकेषु परमात्मना स्वेच्छयैवम् उपकरणी-कृतान्य् एतानीत्य् अभिप्रायेण हेत्व्-अन्तरोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न्याय्ये – शास्त्रसिद्धे, विपरीते - प्रतिषिद्धे वा सर्वस्मिन् कर्मणि शारीरे, वाचिके, मानसे च पञ्च एते हेतवः – In all acts tha that are either nyaayya t are either nyaayya – meaning as per what is enjoined in the shastras, or vipareeta – what is prohibited by shruti, all acts performed with the body or speech or mind – these five are causes.
 
@@ -143,7 +143,7 @@ For all actions, performed through body, words or mind, whether they be authoriz
 तत्-सङ्कोचायाऽऽह -- **महा-भूत-सङ्घात-रूपम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 First is adhishthaana – shareera or body. It is presided over by Jivatman and is the conglomeration of the five great elements. That shareera is said to be adhishthaana.
 
@@ -184,7 +184,7 @@ because Jivatman is also mentioned separately like indriyas etc. sharira is expl
 श्रुत्यादेर् अपि तत एवाकर्षणात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा कर्ता – जीवात्मा; - In the same way, the d In the same way, the doer oer – who is Jivatman.
 
@@ -239,7 +239,7 @@ Paramatman here. Just as HE is the Atman to all, HE does not have another as Atm
 वागादिष्व् एकैकस्य वचनादान-विहरणोत्सर्गानन्द-सङ्कल्पादि-क्रिया-व्यापारो हि मिथो विलक्षणः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 करणं च पृथग्विधम् - वाक्पाणिपादादिपञ्चकं समनस्कं कर्मेन्द्रियम्,– The next is ‘karanam ca pruthakvidham’ – karanam means the karmendriyas or five organs of action driyas or five organs of action – vaak, paani, paada, paayu and upastha and mind,
 
@@ -272,7 +272,7 @@ Paramatman here. Just as HE is the Atman to all, HE does not have another as Atm
 **चेष्टा-शब्देनेति** पूर्वेणान्वयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विविधा च पृथक् चेष्टा - चेष्टाशब्देन पञ्चात्मा वायुः अभिधीयते, तद्वृत्तिवाचिना – The word ‘cheshtaa’ means functions of vaayu and by that the vaayu which is of five forms is told.
 
@@ -308,7 +308,7 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 पञ्च-वृत्तित्वोक्तिश् च नाग-कूर्म-कृकर-देवदत्त-धनञ्जय-रूप-वृत्त्य्-अन्तर-पञ्चकस्यापि प्रदर्शिका।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शरीरेन्द्रियधारकस्य प्राणापानादिभेदभिन्नस्य वायोः पञ्चात्मनो विविधा च चेष्टा - विविधा वृत्तिः – So vividhaa ca pruthak pruthak cheshtaa – vaayu which supports the body and sense organs, vaayu which exists in five distinct forms such as praana, apaana etc that five-fold vaayu’s various functions are meant by this.
 
@@ -410,7 +410,7 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 तथा शरीरादेः प्रवृत्तौ जीवः प्रधान-हेतुः, तथा तस्याप्य् असाव् इत्य् अभिप्रायेणाऽन्तर्यामित्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 18.14, 18.14, 18.15.15
 
@@ -451,7 +451,7 @@ It has been already affirmed: 'I am seated in the hearts of all. From Me are mem
 तद्-विवक्षाम् अत्र पूर्वापराभ्यां स्थापयति -- **उक्तं हीत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उक्तं हि ' 'सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च ।' (15 ' (15-15) इति – That was told already as ‘I am present in everyone’s heart. Because of ME only remembrance, knowledge and loss of knowledge happen’,
 
@@ -494,7 +494,7 @@ The agency of the individual self is dependent on the Supreme Self as establishe
 इति शारीरके स्थापितम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परमात्मायत्तं च जी जीवात्मनः कर्तृत्वम् - ' 'परात्तु तच्छुतेः' (ब्र. सू. 2
 
@@ -534,7 +534,7 @@ Now an objection may be raised in this way: If the agency of the individual self
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ननु एवं, परमात्मायत्ते जीवात्मनः कर्तृत्वे जीवात्मा कर्मणि अनियोज्यो भवति – If that is so, a doubt would arise – If the doership of Jivatman is dependent on Paramatman, it would not be possible for shastras to impose responsibility of performan man mance of karma on ce of karma on Jivatman’.
 
@@ -579,7 +579,7 @@ The objection is disposed off by the author of the Vedanta-Sutras in the aphoris
 इति शङ्कायां सूत्रस्याभिप्रायिकम् अर्थम् आह -- **एतद् उक्तम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदम् अपि चोद्यं सूत्रकारेण एव परिहृतम् – This objection is also resolved by sutrakara (bhagavan tion is also resolved by sutrakara (bhagavan badarayana) himself as,
 
@@ -677,7 +677,7 @@ The purport is this: By means of his senses, body etc., granted by the Supreme S
 **तं** -- कृत-प्रयत्नम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इति । वक्ष्यति च - ' 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति । भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥' (18 ' (18-61) इति ।  
 परमात्मायत्तं च जीवात्मनः कर्तृत्वम् - ' 'परात्तु तच्छुतेः' (ब्र. सू. 2

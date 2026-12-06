@@ -51,7 +51,7 @@ I know all being that have passed away, those that live now and those that will 
 अत्र **अतीतानी**ति पृथङ्-निर्दिष्टत्वाद् **भूतानी**त्य् एतत् क्षेत्रज्ञ-परम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, अहं समतीतानि वर्तमानानि भविष्याणि च भूतानि वेद I know all beings which have passed, exist now and are going to exist in future. कश्च न मां तु न वेद Not a single one did know ME. अतीतानि वर्तमानानि अनागतानि च सर्वाणि भूतानि अहं वेद - जानामि । मां तु वेद न कश्च न कश्च न । मया अनुसन्धीयमानेषु कालत्रयवर्तिषु भूतेषु माम् एवंविधं वासुदेवं सर्वसमाश्रयणीयत्वाय अवतीर्णं विदित्वा माम् एव समाश्रयन् न कश्चि द् कश्चि उपलभ्यत इत्यर्थः । अतो ज्ञानी सुदुर्लभ एव ।  
 अतीतानि वर्तमानानि अनागतानि च सर्वाणि भूतानि अहं वेद - जानामि – I know all beings who have passed, exist now and those who have not yet existed meaning are going to exist in future. xist in future.
@@ -93,7 +93,7 @@ Therefore, the one who knows Me really (Jnanin) is extremely difficult to be fou
 परम-प्रकृतेन सङ्गमयति -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मां तु वेद न क न । मया अनुसन्धीयमानेषु कालत्रयवर्तिषु भूतेषु माम् एवंविधं वासुदेवं सर्वसमाश्रयणीयत्वाय अवतीर्णं विदित्वा माम् एव समाश्रयन् न कश्चि द् उपलभ्यत इत्यर्थः । अतो ज्ञानी सुदुर्लभ एव – What is the benefit of knowing HIM thus is explained as taking refuge in HIM only. The meaning of न कश्च न is that except a Jnanai no one else has known ME thus. For that reason only a Jnanai is very rare to find is the भाव.
 

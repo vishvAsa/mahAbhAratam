@@ -65,7 +65,7 @@ title = "05 श्री भगवानुवाच"
 तत्-सम्भवे वा कृष्ण-जन्मनि कुतो ऽस्य संशय इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, मे बहूनि जन्मानि व्य तीतानि for me several births have gone by. तव च for you also it is so. तानि सर्वाणि अहं वेद I know about all these. परन्तप Hey Arjuna, the tormentor of enemies, त्वं न वेत्थ you will not know. अनेन जन्मनः सत्यत्वम् उक्तम्, ‘, ‘, ‘, ‘बहूनि मे व्य तीतानिव्य तीतानि जन्मानि’ ’ ’ ’ इति वचनात्, ‘, ‘, ‘, ‘तव च’ ’ ’ ’ इति दृष्टान्ततया उपादानाच्च ।
 

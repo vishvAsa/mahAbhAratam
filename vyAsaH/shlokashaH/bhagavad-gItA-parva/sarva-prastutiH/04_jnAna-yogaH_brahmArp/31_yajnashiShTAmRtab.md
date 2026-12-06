@@ -41,7 +41,7 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 Those who are engaged in Karma Yoga by sustaining their bodies only by the ambrosia of sacrificial remains will go to the eternal Brahman. 'Go to Brahman' here means realise the self which has Brahman for Its soul.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुरुसत्तम Hey noble one of the Kuru clan, अयज्ञस्य for one who does not perform the Yajna of the form of nitya and naimittika karmas अयं लोकः नास्ति this world itself is not attainable. अन्यः कुतः where is the possibility of attaining the other Vaikuntha?
 
@@ -76,7 +76,7 @@ Those who are engaged in Karma Yoga by sustaining their bodies only by the ambro
 अयज्ञस्य मोक्षाभावे प्रतिपादिते हि तद्-अर्थं तद्-उपादानं स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अयज्ञस्य – महायज्ञादिपूर्वक – नित्यनैमित्तिककर्मरहितस्य – If one who is performing one of the Karmayogas feels proud that he is doing something great and leaves out the सामान्यधर्मs which are नित्य, नैमित्तिक कर्मs – such a person would not be eligible for any पुरुषार्थ – even the material ones is told here.
 
@@ -102,7 +102,7 @@ As Moksa, man's supreme end, has been mentioned, other objectives different from
 प्रकृति-परिणाम-विशेष-रूपत्वात् तत्-संसृष्टस्य प्राप्यत्वाच् च प्राकृतत्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदितरपुरुषार्थः 'अयं लोकः' इति निर्दिश्यते । स हि प्राकृतः – Everything that is other than Moksha is addressed as ‘अयं लोकः’ and to indicate that that is opposed to attainment of Moksha, Bhashya is स हि प्राकृतः. These are all associated with Prakruti and attainment of these would lead to attaining something material only and so they are called as प्राकृत.
 

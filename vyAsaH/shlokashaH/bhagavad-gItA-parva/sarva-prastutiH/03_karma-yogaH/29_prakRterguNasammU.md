@@ -63,7 +63,7 @@ Those who 'do not know the whole truth' are those persons who are trying for the
 इत्य् अभिप्रायेणोक्तं -- **प्रकृतेर् गुणैर् यथावस्थितात्मनि सम्मूढा** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृतेः गुणसंमूढाः Those who are confused about Atman by the qualities of Prakruti गुणकर्मसु सज्जन्ते get deeply attached to the karmas which are the effects of those qualities. कृत्स्नवित् One who has complete knowledge of the Self, तान् अकृत्स्नविदो मन्दान् न विचालयेत् should not distract them, who lack complete knowledge of the Self and hence are ignorant. Gist: People who are not clear about the qualities of Prakruti and are confused get deeply attached to the karmas which are the effects of those qualities. A knower of the Self should not distract or disturb those who lack complete knowledge of the Self and hence are ignorant from what they are doing.
 
@@ -192,7 +192,7 @@ The superiority of this Karma Yoga over Jnana Yoga even for those who are alifie
 इत्याशङ्क्याह -- **ज्ञान-योगाधिकारिणो ऽपी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 What is told as न विचालयेत् is included in ‘जोषयेत् सर्वकर्माणि विदान्युक्तः समाचरन्’ told earlier. ज्ञानयोगाधिकारिणः अपि ज्ञानयोगाद् अस्य एव ज्यायस्त्वं पूर्वम् एव उक्तम् – A doubt arises here - If one who is capable of Jnanayoga decides to adopt Karmayoga, does it mean that he is adopting something lowly than what he is capable of? Answer is it is not so - that even for such a person, the superiority of Karmayoga is already told earlier.
 
@@ -216,7 +216,7 @@ Therefore one who is a respected person of note should follow this Karma Yoga al
 इत्य् अभिप्रायेणाह -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो व्य पदेश्यो लोकसंग्रहाय एतमेव कुर्यात् – Even if someone looks at what is the duty it would be
 
@@ -244,7 +244,7 @@ The method of performing actions after attributing agency to the Gunas by discer
 **आरोप्य** -- अनुसन्धायेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृतिविविक्तात्मस्वभावनिरूपणेन गुणेषु कर्तृत्वम् आरोप्य कर्मानुष्ठानप्रकार उक्तः - This is like preamble for next sloka where it is going to be told that everything is to be offered to Supreme Lord. Before that teaching about attributing the doership to the Gunas of prakruti is for the purpose that even that would help in knowing the distinction between body and Self (देहात्मविवेक) etc. गुणेषु कर्तृत्वानुसन्धानं च इदम् - 'आत्मनो न स्वरूपप्रयुक्तम् इदम् कर्तृत्वम्, अपि तु गुणसम्पर्ककृतम्' इति प्राप्ताप्राप्तविवेकेन गुणकृतम् - इति अनुसन्धानम् – What is the meaning of attributing the doership to qualities (gunas) of Prakruti? Can an inert thing such as quality have ज्ञान, चिकीर्षा, प्रयत्न which are needed for doership? If one has to do anything, knowledge about it is needed – ज्ञान. Then one should have the interest or intent to act – कर्तुम् इच्छा चिकीर्षा. If there is not interest, one will not act. Then one should put efforts – one should act – प्रयत्न. All these are not possible in inert matter. So what is meant by गुणेषु कर्तृत्वम् आरोप्य is explained here. Though the Self only is having ज्ञान, चिकीर्षा, प्रवृत्ति – that is knowing, getting interst in doing and acting, it is not in the essential nature of the Self but all these are happening because of the association with Prakruti and the qualities of Prakruti make one do all these various acts. So युक्तायुक्तनिश्चय is to be made with अन्वय and व्य तिरेक.
 

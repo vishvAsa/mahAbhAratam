@@ -58,7 +58,7 @@ title = "02 श्री भगवानुवाच"
 अत्र श्रद्धा-भेदात् सत्त्वादि-निष्ठा-भेद-निर्णय इत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.2 17.2
 
@@ -88,7 +88,7 @@ The Lord said 'Threefold is the faith among all' embodied beings. And it arises 
 साधारणेषु शास्त्रेषु तत्-प्ररोचकेष्व् अर्थ-वादादिषु च कथं पुरुष-भेद-नियत-श्रद्धा-भेदः? इति शङ्कायां "**सा स्वभावजा**" इति वाक्यान्तरम् इत्य् अभिप्रायेणाऽऽह -- **सा चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हृदिनिधाय – Bhashyakarar says Bhagavan kept Arjuna’s question in mind as HE wanted to answer that properly. At the same time to indicate that the question is not relevant, HE did not give an answer right away. So श्रद्धा told here is only शास्त्रीय श्रद्धा. In अशास्त्रीयकर्मs there is no guna etc. as it is against what is ordained in the first place.
 
@@ -125,7 +125,7 @@ What is called Svabhava is the state unie to one's own nature. It is the special
 भाव-शब्दो ऽत्र धर्म-विशेष-परः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्राचीनवासनानिमित्तः तत्तद्रुचिविशेषः, - And what is that unique nature, how is it unique – it is the interest or desire that arises in each person due to the reminiscent impressions of their age old karma.
 
@@ -147,7 +147,7 @@ To whatever one's predilection is directed, there faith is born in respect of it
 रुचि-श्रद्धयोः कार्य-कारण-भावो ऽन्वय-व्यतिरेक-सिद्ध इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत्र रुचिः तत्र श्रद्धा जायते – Where there is desire or interest, shraddha arises towards that.
 
@@ -169,7 +169,7 @@ For 'faith' is zeal or eagerness about any means in the belief that it is the wa
 "श्रद्धा विश्वास-काङ्क्षयोः" इति त्वरा-पर्यन्त-विश्वासे ऽपि हि श्रद्धा-शब्दं नैघण्टुकाः पठन्ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – Bhashyakarar defines shraddhaa here. Its is the tvaraa – urgency combined with faith/belief that urgency combined with faith/belief that urgency combined with faith/belief that ‘this will achieve my desired goal’.
 
@@ -195,7 +195,7 @@ Vasana (subtle impression), Ruci (taste) and Sraddha (faith) are the alities of 
 शुद्ध-स्वभावस्यैवात्मनः कर्म-मूल-गुण-मय-प्रकृति-संसर्गोपाधिक-धर्म-भूत-ज्ञान-परिणति-विशेषा इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वासना रुचिः च श्रद्धा च आत्मधर्माः गुणसंसर्गजाः – All these vaasanaa, ruche and shraddhaa are all aatmadharmas – attributes of the self and they arise from the association of Gunas – means satva/rajas/tamas of prakruti satva/rajas/tamas of prakruti.
 
@@ -221,7 +221,7 @@ The Sattva and the other Gunas are the alities of the body, the senses, the inte
 अतीन्द्रियाणाम् अननुभूतानां कथं वासना-हेतुत्वम्? इत्य् अत्राऽऽह -- **सत्त्वादि-गुण-युक्तेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषाम् आत्मधर्माणां वासनादीनां जनकाः देहेन्द्रियान्तःकरणविषयगता धर्माः – The source of these aatmadharmas namely vaasanaa, ruchi and shraddhaa are the qualities of the objects related to body, sense and mind. How do we perceive them?
 
@@ -252,7 +252,7 @@ Thus faith is threefold as marked by Sattva, Rajas and Tamas.
 मूल-कारणापेक्षया श्रद्धायाः सात्त्विकादि-सञ्ज्ञा-भेद इत्याह -- **ततश् चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः च इयं श्रद्धा सात्त्विकी रा रारा राजसी तामसी च इति त्रिविधा – Due to that reason, this shraddhaa is of three types – satvikee, raajasee and taamasee.
 
@@ -275,7 +275,7 @@ Listen about this faith.
 स्वरूपस्य सामान्यतस् त्रैविध्यस्य च विदितत्वाद् अविदित-प्रकार-विशेषाभिप्रायेण "**शृणु**" इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ताम् इमां श्रद्धां शृणु । सा श्रद्धा यत्स्वभावा, तं स्वभावं शृणु इति अर्थः – Listen to that shraddhaa. That means what is the nature of that shraddhaa, listen to that.
 

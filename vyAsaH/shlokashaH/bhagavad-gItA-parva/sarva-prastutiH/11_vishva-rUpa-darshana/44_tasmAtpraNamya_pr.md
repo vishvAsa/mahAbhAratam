@@ -65,7 +65,7 @@ Therefore, bowing down and prostrating, I implore You, O adorable Lord, for Your
 **प्रणम्य प्रसादये** -- प्रसादार्थं प्रणमामीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् For that reason, अहं प्रणम्य I having bowed down to you in reverence, कायं प्रणिधाय and falling at your feet like a stick, ईशम् ईड्यं त्वां प्रसादये pray you who is All Controller, and worthy of being prayed to, to be pleased with me. देव O Lord, पिता पुत्रस्य सखा सख्युः इव just as a father tolerates the blunders of a son and a friend tolerates the mistakes of a friend, in the same way
 
@@ -95,7 +95,7 @@ Just as, when entreated with salutation, a father will show mercy to his son, or
 **प्रसादये, सोढुम्** इत्याभ्याम् अर्थ-सिद्धं वदन् दृष्टान्त-दार्ष्टान्तिकयोः साधर्म्यम् उपपादयति -- **यथा कृतापराधस्यापीत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा कृतापराधस्य अपि पुत्रस्य, यथा च सख्युः प्रणामपूर्वकम् प्रार्थितः पिता वा सखा वा प्रसीदति; - just as a father who is prayed to by the son who has committed a sin, bowing down in reverence shows mercy, and a friend towards a friend who has sinned but is bowing down in reverence shows mercy, in the same way,
 

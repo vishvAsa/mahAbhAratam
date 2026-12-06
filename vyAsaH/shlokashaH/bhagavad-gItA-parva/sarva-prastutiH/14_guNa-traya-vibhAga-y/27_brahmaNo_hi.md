@@ -44,7 +44,7 @@ title = "27 ब्रह्मणो हि"
 तथात्रापि मध्यम-षट्क-प्रपञ्चित-फल-त्रय-प्रदातृत्वं प्रकृत-हेतुत्व-स्थापनार्थतयाऽनन्तर-श्लोकेनोच्यत इत्य् अभिप्रायेणाह -- **हि-शब्दो हेताव्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अव्य यस्य That which never deteriorates अमॄतस्य is of the nature of not having re-birth ब्रह्मणश्च that realization of the true nature of Jivatman being dissociated from prakruti अहं प्रतिष्ठा for that also I am only the locus. शाश्वतस्य That which is the cause of benefit that is permanent धर्मस्य च for that Bhaktiyoga also I am only the cause. एकान्तिकस्य सुखस्य च I am only the cause of ultimate unparalleled bliss of eternal wealth.
 
@@ -111,7 +111,7 @@ The term 'hi' (for) denotes cause. I, who am to be served by unswerving Bhakti Y
 इति श्रुतिर् अपि दुःख-सहचारि-सुख-निषेध-परेति मन्तव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हि शब्दो हेतौ, - The word हि is in the sense of cause.
 
@@ -163,7 +163,7 @@ Although the expression 'eternal Dharma' is indicative of the conduct to be obse
 ऐकान्तिक-सुख-साधनत्वेन तु पृथक् सो ऽनुसन्धातव्य इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शाश्वत धर्म शब्दः - We have to note that here it is indicating प्राप्य and not प्रापक. It is said नारायणः शाश्वतधर्मगोप्ता (भा.मो. 343-5), कृष्णं धर्मं सनातनम्, रामो विग्रहवान् धर्मः etc. And अव्य भिचरितभक्तियोग here includes Prapatti also as a means but as an accessory to
 
@@ -208,7 +208,7 @@ The purport is this: It has been stated that seeking refuge with the Lord is the
 श्रीमद्-भगवद्-रामानुज-प्रणीत-श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां चतुर्दशोऽध्यायः॥14॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् उक्तं भवति - पूर्वत्र 'दैवी ह्ये षाह्ये षा गुणमयी मम माया दुरत्यया । मामेव ये प्रपद्यन्ते' (7 ' (7-14) इत्यारभ्य – This is the gist – earlier it was told starting with ‘This divine maaya which is mine only and w earlier it was told starting with ‘This divine maaya which is mine only and which is made of hich is made of three ualities and which can be perceived directly, is impossible to cross over. Those who surrender unto ME only become capable of crossing this maaya (7-14)’, 14)’,
 

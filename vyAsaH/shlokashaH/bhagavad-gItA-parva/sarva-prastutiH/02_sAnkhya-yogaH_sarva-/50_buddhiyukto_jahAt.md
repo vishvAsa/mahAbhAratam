@@ -69,7 +69,7 @@ He, who is established in evenness of mind in the performance of actions, relini
 इत्यादिभिः प्रतिपादितम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बुद्धियुक्तः One who is having such बुद्धियोग told above इह he will, in this birth itself, सुकृतदुष्कृते उभे जहाति gets rid of both punya and papa. तस्मात् For that reason, योगाय युज्यस्व for that बुद्धियोग, do the required things. कर्मसु In the कर्मs that are done, योगः कौशलम् this type of बुद्धियोग can be achieved by great capability.
 
@@ -96,7 +96,7 @@ Therefore acire this aforesaid evenness of mind (Buddhi Yoga).
 युज्यस्व -- सन्नह्यस्व, उद्युक्तो भवेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्माद् उक्ताय बुद्धियोगाय युज्यस्व – Mula sloka has तस्मात् योगाय युज्यस्व – to make it clear that बुद्धियिक्तः and योगाय are not meaning different, bhashya is तस्मात् उक्ताय बुद्धियोगाय. युज्यस्व means स व, उद्युक्तो भव – get ready, get prepared is the meaning. योगः कर्मसु कौशलं कर्मसु क्रियमाणेषु अयं बुद्धियोगः कौशलम्, अतिसामर्थ्यम्; - कौशलम् means अतिसामर्थ्यम्. It is said नायमात्मा बलहीनेन लभ्यः (मु.3-2-4). Doing karmayoga requires lot of mental strength – मनोबल is needed. अतिसामर्थ्यसाध्यः इत्यर्थः
 - If one gets a doubt how can बुद्धियोग be कर्मसामर्थ्यात्मक answer is अतिसामर्थ्यसाध्यः. The कारणशब्द is used in औपचारिक sense as कार्य itself. In this sloka the elimination of सुकृत and दुष्कृत which are binding one is told.

@@ -49,7 +49,7 @@ title = "29 बुद्धेर्भेदन् धृतेश्चैव"
 एतेन "ज्ञानं बुद्धेर् वृत्तिः; बुद्धिस् तु वृत्तिमती" इति परोक्तं (शं.) निरस्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.29 18.29
 
@@ -81,7 +81,7 @@ The three kinds of knowledge were told. Now the three-fold nature of buddhi is g
 विवेक-पूर्वं पक्षान्तर-प्रतिक्षेप-पर्यन्त-विचार-पूर्वम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बुद्धिः - विवेकपूर्वकं निश्चयरूपं ज्ञानम्, धृतिः - आरब्धायाः क्रियायाः विᲩोपनिपाते विᲩोपनिपाते विᲩोपनिपाते अपि धारणम्, तयोः सत्त्वादिगुणतः त्रिविधं भेदं पृथक्त्वेन प्रोच्यमानं यथावत् शृणु ।
 
@@ -107,7 +107,7 @@ The three kinds of knowledge were told. Now the three-fold nature of buddhi is g
 अयम् अपि सङ्कल्प-दार्ढ्यादि-रूपो बुद्धि-स्वभाव-विशेष एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 धृतिः - आरब्धायाः क्रियायाः विᲩोपनिपाते विᲩोपनिपाते विᲩोपनिपाते अपि धारणम्, - dhruti means to continue with perseverance the kriyaa which is started inspite of many obstacles.
 
@@ -137,7 +137,7 @@ Of these two, hear now the threefold division according to Sattva and other Guna
 दिग्विजये मानुष-दैव-धनवच् छमादि-धनं च जेतव्यम् इति सम्बुद्धेर् भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तयोः सत्त्वादिगुणतः त्रिविधं भेदं पृथक्त्वेन प्रोच्यमानं यथावत् शृणु – The three varieties in both these, namely, namely buddhi and dhruti, which happens due to the three gunas such as satva and others, being told separately, hear from ME as they exist.
 

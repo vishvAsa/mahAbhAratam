@@ -60,7 +60,7 @@ Arjuna said Again Arjuna, being moved by love, compassion and fear, mistaking un
 उक्तार्थ-विषयतया **पुनरपीदम् उवाचेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Shlokas 4, 5: Arjuna said (Arjuna uvaacha):
 
@@ -136,7 +136,7 @@ After slaying those elders, though they are intensely attached to enjoyments, ho
 उपसेचनं हि स्वयम् अद्यमानं सद् अन्यस्यादन-हेतुः; इह तद् उभयम् अपि विपरीतम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुनरपि पार्थः स्नेहकारुण्यधर्माधर्मभयाकुलो भगवदुक्तं हिततमम् अजानन् इदम् उवाच - Now Arjuna replies in an objectionalble tone to Krishna’s आक्षेप as he does not understand the fact that the युद्ध which Krishna asked him to do would lead him परंपरया to परमनिःश्रेयस् and hence it is हिततम. Arjuna had such अज्ञान due to अस्थानस्नेह etc. is indicated as ‘पुनरपि’ in bhashya. Here स्नेह – बन्धुस्नेह. भीष्मद्रोणादिकान् – आदि here is as per द्रोणं च in mula sloka where चकार gives अनुक्तसमुच्चयार्थ. गुरून् बहुमन्तव्यान् – In
 

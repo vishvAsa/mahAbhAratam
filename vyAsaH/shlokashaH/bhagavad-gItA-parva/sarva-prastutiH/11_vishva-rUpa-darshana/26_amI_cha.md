@@ -71,7 +71,7 @@ title = "26 अमी च"
 यद्वा वर्तिष्यमाणम् अपि साक्षात्काराद् वर्तमानवद् व्यपदिशतीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भाष्यावतारिका एवं सर्वस्य जगतः स्वायत्तस्थितिप्रवृत्तित्वं दर्शयन् पार्थसारथी राजवेषच्छद्म ना राजवेषच्छद्म ना अवस्थितानां धार्त्तराष्ट्राणां यौधिष्ठिरेषु अनुप्रविष्टानां च असुरांशानां संहारेण भूभारावतरणं स्वमनीषितं स्वेन एव करिष्यमाणं पार्थाय दर्शयामास । स च पार्थो भगवतः स्रष्टृत्वादिकं सर्वैश्वर्यं साक्षात्कृत्य तस्मिन् एव भगवति सर्वात्मनि धार्तराष्ट्रादीनाम् उपसंहारम् अनागतम् अपि तत्प्रसादलब्धेन दिव्ये न दिव्ये न चक्षुषा पश्यन् इदं प्रोवाच - एवं सर्वस्य जगतः स्वायत्तस्थितिप्रवृत्तित्वं दर्शयन्
 
@@ -117,7 +117,7 @@ All these sons of Dhrtarastra like Duryodhana and others like Bhisma, Drona, and
 रक्षणार्थं भगवति प्रवेश-व्युदासाय वक्ष्यमाण-परामर्शाद् **विनाशायेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 राजवेषच्छद्म ना अवस्थितानां धार्त्तराष्ट्राणां यौधिष्ठिरेषु अनुप्रविष्टानां च असुरांशानां – all those of belonging to the side of धृतराष्ट्र and who were of demonic nature and were present in the guise of Kings and also those of demonis nature who had joined the side of युधिष्ठिर, संहारेण भूभारावतरणं स्वमनीषितं स्वेन एव करिष्यमाणं पार्थाय दर्शयामास – how Lord would achieve the reduction of भूभार by destroying all of them - which being HIS desire would be achieved by
 
@@ -207,7 +207,7 @@ some, caught between the teeth are seen with their heads crushed to powder.
 अर्वाचीनास् त्व् अविश्वसनीया इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र केचित् चूर्णितैः उत्तमाङ्गैः दशनान्तरेषु विलग्नाः संदृश्यन्ते – and there some are seen caught in between teeth with their heads crushed to powder.
 

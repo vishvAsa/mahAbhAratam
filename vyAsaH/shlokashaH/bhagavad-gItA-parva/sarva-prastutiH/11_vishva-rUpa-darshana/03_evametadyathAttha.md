@@ -51,7 +51,7 @@ O Supreme Lord, it is certain that it is even as you have described Yourself.
 तद्-व्यञ्जनाय स्व-संवाद-मात्रार्थत्व-व्युदासेन श्रुत-प्रतिष्ठापनाय चाह -- **एवम् एतद् इत्य् अवधृतम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परमेश्वर O Lord, Supreme, आत्मानं त्वं यथा आत्थ whatever you have told about yourself in so many ways, पुरुषोत्तम Oh Purushottama, एतत् एवम् that is verily like that only. ते ऐश्वर रूपं That unique and distinct form of your द्रष्टु म् इच्छामि I desire to see. हे परमेश्वर, एवम् एतद् इति अवधृतं, यथा आत्थ त्वम् - आत्मानं ब्रवीषिब्र वीषि । पुरुषोत्तम, आश्रितवात्सल्यजलधे तव ऐश्वरं त्वदसाधारणं सर्वस्य प्रशासितृत्वे, पालयितृत्वे, स्रष्टृत्वे, संहर्तृत्वे, भर्तृत्वे, कल्याणगुणाकरत्वे, परतरत्वे, सकलेतरविसजातीयत्वे च अवस्थितं रूपं द्रष्टु म्द्रष्टुम् - साक्षात्कर्तुम् इच्छामि ।  
 हे परमेश्वर, एवम् एतद् इति अवधृतं, यथा आत्थ त्वम् - आत्मानं ब्रवीषिब्र वीषि – O Supreme Lord, I have a firm understanding that what all you have told about yourself in so many ways, it is certainly so. । पुरुषोत्तम, आश्रितवात्सल्यजलधे तव ऐश्वरं त्वदसाधारणं - O Lord, O ocean of compassion towards those who take refuge in you, your ऐश्वरम् – means that which is unique to you only,
@@ -102,7 +102,7 @@ O Supreme Person, O ocean of compassion for your dependants! I, however, wish to
 **द्रष्टुम्** इत्य् उक्ते दर्शन-समानाकारे ऽपि ज्ञाने दर्शन-शब्द-प्रयोगात् तद्-व्यवच्छेदार्थं, चाक्षुष-ज्ञान-मात्र-परत्वं च व्यवच्छेत्तुं **साक्षात्कर्तुम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य प्रशासितृत्वे, पालयितृत्वे, स्रष्टृत्वे, संहर्तृत्वे, भर्तृत्वे, कल्याणगुणाकरत्वे, परतरत्वे, सकलेतरविसजातीयत्वे च अवस्थितं रूपं द्रष्टु म्द्रष्टुम् - साक्षात्कर्तुम् इच्छामि – that form of yours which rests in ruling over or controlling, sustenance, creation, withdrawal, protection, being a mine of auspicious qualities, which is most Supreme and different and distinct from everything other than you, that form I wish to see ything other than you, that form I wish to see directly.
 

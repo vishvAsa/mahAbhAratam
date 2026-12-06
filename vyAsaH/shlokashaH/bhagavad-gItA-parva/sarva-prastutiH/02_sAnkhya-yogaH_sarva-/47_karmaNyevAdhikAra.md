@@ -47,7 +47,7 @@ Based on other factors (eg. karma), results can be logistically, linearly, quadr
 नाप्य् अन्येच्छोर् अन्योपाय-प्रवृत्ति-दोषः, तत्तत्-फल-परित्यागेन साधारण-स्वरूप-मात्रस्योपादेयत्वाद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 –
 
@@ -82,7 +82,7 @@ As for obligatory, occasional and desiderative acts taught in the Vedas and asso
 **ते** इति शब्दस्य प्रकृतान्वितं तात्पर्यम् आह -- **नित्य-सत्त्व-स्थस्य मुमुक्षोर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।  
 मा कर्मफलहेतुर्भूः मा ते सङ्गोऽस्त्वकर्मणि ॥ 47 ॥  
@@ -128,7 +128,7 @@ Acts done with a desire for fruit bring about bondage. But acts done without an 
 तत्र हेतुः -- **मद्-आराधन-रूपस्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्संबन्धितया अवगतेषु फलेषु न कदाचिद् अपि अधिकारः
 - So the general rule is फलविशेषेण संबन्धितया श्रूयमाणे कर्मणि. In all those karmas, whatever they be, for a mumukshu the अधिकार is in कर्ममात्र and not the associated fruits.
@@ -165,7 +165,7 @@ Do not become an agent of acts with the idea of being the reaper of their fruits
 नात्र वस्तुतो हेतुत्वं निषिध्यते, अपि तु हेतुत्वानुसन्धानम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वया अनुष्ठीयमाने अपि कर्मणि नित्यसत्त्वस्थस्य मुमुक्षोः तवाकर्तृत्वम् अपि अनुसन्धेयम् – The mula sloka has कर्मण्येवाधिकारस्ते and मा ते सङ्गोस्त्वकर्मणि – in which case how can कर्महेतुत्व be barred here? The answer is नात्र वस्तुतो हेतुत्वं निषिध्यते; अपि तु हेतुत्वानुसन्धानम् ।  
 फलस्य अपि क्षुन्निवृत्त्यादेः न त्वं हेतुः इति अनुसन्धेयम् - Is the फलहेतुनिषेध पुनरुक्ति because it is already told as मा फलेषु कदाचन – If one says that the fruit of eating is elimination of hunger. So if one has to be not interested in such fruits of removing hunger, one should not be interested in eating also – in which case even living will become not possible and how will one do उपायानुष्ठान? So, it is the अनुसन्धान that even for removal of hunger etc. I am not the cause, that is to be thought of. So there is no पुनरुक्ति and that is made explicit by न त्वं हेतुः इति अनुसन्धेयम्. So here also the स्वरूप of क्षुन्निवृत्ति is not निषिद्ध because it exists but what is निषिद्ध is that thinking
@@ -231,7 +231,7 @@ Later on it will be said that both of these, agency of action and desire for fru
 इत्य् अधिकरणे स्थापितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् उभयं गुणेषु वा सर्वेश्वरे मयि वा अनुसन्धेयम् इति उत्तरत्र वक्ष्यते – Here one doubt may arise – when one is actually the cause of कर्म and हेतु, how can it be thought of that one is not the cause? Will it not lead to what चार्वाकs say as निर्हेतुकत्व? For them, it is the स्वभाव of the vastus that they exist like that, that’s all. Then, again उपायानुष्ठान will not ensue because if everything is अहेतुक then one need not put any effort. This is answered by bhashyakarar as – तदुभयं गुणॆषु वा सर्वेश्वरे मयि वा अनुसन्धेयम् – कर्महेतुत्व and फलहेतुत्व both. This is the main aspect of the third chapter and will be told there in detail. This is also as per Yamunacharya
 
@@ -265,7 +265,7 @@ Thinking thus, do work.
 गुणेश्वराधीनत्व-बुद्धाव् अपि "किं मे परित्यक्त-फलेन दुःख-स्वरूपेण भोजनादि-कर्मणा" इति त्वया नोदासितव्यम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य चाहं हृदि सन्निविष्टः मत्तः स्मृतिः ज्ञानमपोहनं च(15-15), ईश्वरः सर्वभूतानां हृद्देशे अर्जुन तिष्टति। भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥ (18-61), being antaryami, he controls everyone. etc.
 
@@ -307,7 +307,7 @@ The meaning is let your interest be only in the discharge of such obligatory dut
 अकर्म-सङ्ग-निषेध-फलितम् अन्यत्र सङ्गम् आह -- **उक्तेनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अकर्मणि अननुष्ठाने न योत्स्यामि इति यत् त्वया अभिहितं न तत्र ते सङ्गः अस्तु । उक्तेन प्रकारेण युद्धादिकर्मणि एव सङ्गः अस्तु इत्यर्थः – So अकर्मणि is not अभाव of कर्म as कर्मशब्द here is क्रियावाचि. So it is
 

@@ -55,7 +55,7 @@ He who is 'alike in pleasure and pain,' namely, whose mind is eal in pleasure an
 तद्-अभिप्रेतम् आह -- **स्वात्मैक-प्रियत्वेने**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 समदुःखसुखः One who has equanimity of mind being undisturbed in respect of happiness and sorrow, स्वस्थः firmly established in the Self, समलोष्टाश्म काञ्चनः has equal disposition towards a lump of mud, stone and gold, तुल्यप्रियाप्रियः treats good and bad things equally, धीरः understands the discriminatory between body and Self, तुल्यनिन्दात्मसंस्तुतिः is equally disposed towards abuse and praise of himself, मानापमानयोः तुल्यः treats equally honour and dishonour, तुल्यः मित्रारिपक्षयोः is equally disposed towards those who exhibit friendliness or enemity, सर्वारम्भपरित्यागी has abandoned starting all actions related to samsara, सः गुणातीतः उच्यते he is said to be gunaateeta. समदुःखसुखः - सुखदुःखयोः समचित्तः, स्वस्थः स्वस्मिन् स्थितः तः स्वात्मैकप्रियत्वेन तद्व्यतिरिक्त पुत्रादि जन्ममरणादि सुखदुःखयोः समचित्त इत्यर्थः ॥ तत एव समलोष्टाश्मकाञ्चनः । तत एव च तुल्यप्रियाप्रियः - तुल्यप्रियाप्रियविषयः ॥ धीरः प्रकृत्यात्मविवेककुशलः । तत एव तुल्यनिन्दात्मसंस्तुतिः - आत्मनि मनुष्यत्वाद्यभिमानकृत गुणागुणनिमित्त स्तुतिनिन्दयोः स् वासंबन्धानुसंधानेनस्वासंबन्धानुसंधानेन तुल्यचित्तः । तत्प्रयुक्त मानापमानयोः तत्प्रयुक्त मित्रारिपक्षयोः अपि स्वसंबन्धाभावाद् एव तुल्यचित्तः । तथा देहित्वप्रयुक्त सर्वारम्भपरित्यागी । य एवंभूतः स गुणातीत उच्यते ।  
 समदुःखसुखः - सुखदुःखयोः समचित्तः, - He is same towards happiness and sorrow means has equanimity of mind towards happiness and grief,
@@ -81,7 +81,7 @@ and who, because of this, 'looks upon a clod, a stone and a piece of gold as of 
 **तत एवे**ति -- स्वस्थत्वाद् एवेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत एव समलोष्टाश्मकाञ्चनः – And for that reason only he treats a lump of mud, stone and gold as equal.
 
@@ -108,7 +108,7 @@ who is 'intelligent,' namely, proficient in discrimination between the Prakrti a
 "**धीरः**" इत्य् अन्तैर् आन्तर-लक्षणान्य् उक्तानि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 धीरः प्रकृत्यात्मविवेककुशलः – धीरः means understands well the discrimination between prakruti and: means understands well the discrimination between prakruti and atman.
 
@@ -152,7 +152,7 @@ who, therefore, regards blame and praise as alike, namely, who treats with ealit
 त एव च गुणात्ययोपाया इति प्रश्न-त्रयं प्रत्युक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत एव तुल्यनिन्दात्मसंस्तुतिः - आत्मनि मनुष्यत्वाद्यभिमानकृत गुणागुणनिमित्त स्तुतिनिन्दयोः स्वासंबन्धानुसंधानेन तुल्यचित्तः – And because of that discriminatory knowledge, he is equ And because of that discriminatory knowledge, he is equally disposed towards praise ally disposed towards praise or abuse – that means he understand that praise and disrespect towards self happen due to good and bad qualities that are due to identifying self with bodies such as human, god etc. and that they are not really related to the nature of Self, ature of Self,
 

@@ -126,7 +126,7 @@ Thus in the second chapter, the Lord wanted to remove the delusion of Arjuna, wh
 "योगाख्यं फलम्" इत्य् अपि पूर्वं (2.53) पृथग् उक्तेः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Arjuna, एषा ब्राह्मी स्थितिः this is the steady state which makes one attain the experience of the Atman, एनां प्राप्य having attained this steadfastness in निष्कामकर्म, न विमु ति will not be subjected to मोह again, meaning will not get into संसार again. अन्तकालेऽपि Even if it is during end stage of ones life अस्यां स्थित्वा if one is able to achieve this steadfastness निर्वाणं ब्रह्म ऋच्छति he will attain the Atman of the nature of pure bliss.
 

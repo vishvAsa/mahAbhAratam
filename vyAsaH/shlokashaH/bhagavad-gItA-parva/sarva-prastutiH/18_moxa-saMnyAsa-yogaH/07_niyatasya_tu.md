@@ -45,7 +45,7 @@ title = "07 नियतस्य तु"
 ॥18.7॥ अथ **नियतस्य** इत्यादिना मतान्तराणाम् अधमत्वं स्व-मतस्योत्तमत्वं च प्रपञ्च्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.7 18.7
 
@@ -73,7 +73,7 @@ When some siddhanta has to be established, pramaanas are first important. If the
 स एव हि "मोहात् तस्य परित्यागः" इत्य् उत्तरार्धेन निन्द्यत इत्य् अभिप्रायेण **सन्न्यासस् त्याग** इत्य् उक्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नियतस्य - नित्यनैमित्तिकस्य महायज्ञादेः कर्मणः, संन्यासः - त्यागो न उपपद्यते । ' 'शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ।' (3
 
@@ -114,7 +114,7 @@ for without actions even the sustenance of the body would be impossible, as alre
 केवलाशनादिनाऽपि लौकिक-देह-यात्रा सिद्ध्येद् इत्य् अत्राऽऽह -- **शरीर-यात्रा हीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ।' (3 ' (3-8) इति शरीरयात्राया एव असिद्धेः – Because in that case as told ‘hey Arjuna, if you do not perform karmas even the body cannot be sustained’ (3-8) – living with the body itself becomes impossible.
 
@@ -151,7 +151,7 @@ For, as declared in the Sruti, 'The mind consists of food' (Cha. U., 6.5.4), the
 विशदतमत्वात् साक्षात्कारोक्तिर् इह भाव्या।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्यथा ' ते त्वघं भुञ्जते पापाः भुञ्जते पापाः भुञ्जते पापाः' (3 ' (3-13) इति अयज्ञशिष्टाघरूपाशनाप्यायनं मनसो विपरीतज्ञानाय भवति – otherwise as told, ‘those sinners eat sin only’, enjoying the food that is consumed without offering to Bhagavan in yajnas would only cause errorneous knowledge in the mind.
 
@@ -191,7 +191,7 @@ Hence the great sacrifices and such other obligatory and occasional rites are wo
 **नोपपद्यत** इत्य् अस्य कारणाभावे कथं कार्यं स्यात् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् महायज्ञादि नित्यनैमित्तिकं कर्म आप्रायाणात् ब्रह्मब्र ह्मज्ञानाय एव उपादेयम् इति तस्य त्यगो न उपपद्यते – For the reason that nitya and naimittika karmas such as pancha maha yajnas are to be performed as long as one departs only for attaining the knowledge of Brahman, their abandonment is not reasonable and not proper.
 
@@ -215,7 +215,7 @@ Thus, the relinishment of these acts which produce knowledge through the delusio
 "त्याज्यं दोषवत्" \[18।3\] इत्य् अनूदितस्य मतस्यैतद् दूषणम् इत्य् अभिप्रायेणाऽऽह -- **बन्धकत्व-मोहाद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Thus abandoning the karmas that are causes of such knowledge, out of delusion that they bind one is said to be taamasa.
 
@@ -241,7 +241,7 @@ Tamasika renunciation has its roots in Tamas. Since such renunciation has its ro
 तद्-अर्थैव; न ह्य् उक्तस्यैव पुनश् शब्दान्तर-व्यञ्जने प्रयोजनम्; अधिक-बोधनं तु युक्तं; अविरुद्धं चेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तमोमूलः त्यागः तामसः, तमःकार्य-अज्ञानमूलत्वेन त्यागस्य तमो तमोमूलत्वम् – Tyaaga which has its roots in tamas is taamasa tyaaga. Since such tyaaga is out of ignorance which is the effect of tamas, such tyaaga has its roots in tamas.
 
@@ -269,7 +269,7 @@ For Tamas is the root of ignorance as has been stated: 'From Tamas arise neglige
 इत्थं -- ज्ञानाभावस्यापि वृत्ति-हेतुत्वं विपरीत-ज्ञान-द्वारेति प्रदर्शनार्थं श्लोकस्थ-मोह-शब्दस्य प्रयोजनान्तर-विवक्षया वा श्लोकस्थस्याज्ञान-शब्दस्य मोह-विषयत्व-ज्ञापनार्थं वेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तमो हि अज्ञानस्य मूलम् ' 'प्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥' (14 ' (14-17) इति अत्र उक्तम् – The fact that tamas causes ignorance was told as, ‘pramaada and moha are caused by tamas. In the same way ignorance too is caused.’
 
@@ -297,7 +297,7 @@ So, it will be taught, 'That reason which, enveloped in Tamas, regards wrong as 
 तामस-बुद्धेः कर्म-त्याग-हेतुतां वक्ष्यमाणेन व्यनक्ति -- **तथा चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा च वक्ष्यते - ' 'अधर्मं धर्ममिति या मन्यते तमसावृता । सर्वार्थान्विपरीतांश्च बुद्धिः सा पार्थ तामसी ॥' (18 ' (18-32) इति –
 
@@ -323,7 +323,7 @@ It is for this reason that the renunciation of obligatory and occasional actions
 "अयथावत्" \[18।31\] इति हि राजस-बुद्धिर् वक्ष्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो नित्यनैमित्तिकादेः कर्मणः त्यागो विपरीतज्ञानमूल एव इत्यर्थः – So abandonment of nitya and naimittika karmas has its roots in erroneous knowledge is the meaning.
 

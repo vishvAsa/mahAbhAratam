@@ -75,7 +75,7 @@ But that knowledge which clings to a 'single type of act' as what ought to be do
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.22 18.22
 

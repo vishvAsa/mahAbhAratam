@@ -56,7 +56,7 @@ Of all beings, in whatever condition they may exist, whether manifest or not, I 
 अप्रतीयमानम् अनुमानादि-वेद्यम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, सर्वभूतानां for all beings यच्चापि बीजं whatever is the cause तत् अहम् that I am only. मयाविना Without ME यत् चराचरभूतं whatever being movable or immovable स्यात् whether exists if asked तत् नास्ति that does not exist. सर्वभूतानां सर्वावस्थावस्थितानां तत्तदवस्थाबीजभूतं प्रतीयमानम् अप्रतीयमानं च यत्, तदहम् एव । भूतजातं मया आत्मतया अवस्थितेन विना यत् स्यात् न तद् अस्ति । 'अहमात्मा गुडोकेश सर्वभूताशयस्थितः ।' (10 ' (10-20) इति प्रक्रमात्, 'न तदस्ति विना यत्स्यान्मया या भूतं चराचरम् ।' इति अत्र अपि आत्मतया अवस्थानम् एव विवक्षितम् । सर्वं वस्तुजातं सर्वावस्थं मया आत्मभूतेन युक्तं स्यात् इत्यर्थः । अनेन सर्वस्य अस्य सामानाधिकरण्यनिर्देशस्य आत्मतया अवस्थितिः एव हेतुः इति प्रकटयति ।  
 सर्वभूतानां सर्वावस्थावस्थितानां तत्तद तत्तदवस्थाबीजभूतं प्रतीयमानम् अप्रतीयमानं च यत्, तदहम् एव – For all beings existing in all states the cause of those respective states where seen or unseen, whatever it is, I am only that.
@@ -84,7 +84,7 @@ Whatever host of beings are said to exist, they do not exist without Me as their
 उपक्रम-विरोध्य्-उपसंहारो नोदेतुम् अलम् इत्य् अभिप्रायेणाह -- **भूत-जातम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भूतजातं मया आत्मतया अवस्थितेन विना यत् स्यात् न तद् अस्ति – If it is asked whether there is any being ed whether there is any being that does not have me as the inner Self, answer is such a thing does not exist.
 
@@ -114,7 +114,7 @@ In the statement, 'Nothing that moves or does not move exists without Me', it is
 आत्मतयावस्थितेनाविनाभावम् उपपादयति -- **अहम् आत्मेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'अहमात्मा गुडोकेश सर्वभूताशयस्थितः ।' (10 ' (10-20) इति प्रक्रमात्, ', 'न तदस्ति विना यत्स्यान्मया भूतं चराचरम् ।' इति अत्र अपि आत्मतया अवस्थानम् एव विवक्षि विवक्षितम् – In the beginning it was told that ‘Hey Arjuna, I am residing in the heart of all beings as the Self’ and even here my existence as the Self only is meant as told ‘There is no being movable or immovable that is without ME’.
 
@@ -138,7 +138,7 @@ The purport is that the entire host of beings in every state, is united with Me,
 व्यतिरेकोक्ति-फलितम् अन्वय-विशेषं दर्शयति -- **सर्वम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वं वस्तुजातं सर्वावस्थं मया आत्मभूतेन युक्तं स्यात् इत्यर्थः - That means the entire group of substances are existing united with ME only in all states.
 
@@ -161,7 +161,7 @@ By this He makes it clear that He, being the Self of all things, is the ground f
 क्वचित् क्वचिद् द्रव्य-व्यतिरिक्तैः सामानाधिकरण्यम् अपि तद्-आश्रय-द्रव्यस्य भगवच्-छरीरत्वाद् इति प्राग् एव प्रपञ्चितम् अस्माभिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनेन सर्वस्य अस्य सामानाधिकरण्यनिर्देशस्य आत्मतया अवस्थितिः एव हेतुः इति प्रकटयति – By telling thus, the basis for addressing Bhagavan as everything in concomitant co-ordination is the fact of HIS existing as the Self in everything is indicated here.
 

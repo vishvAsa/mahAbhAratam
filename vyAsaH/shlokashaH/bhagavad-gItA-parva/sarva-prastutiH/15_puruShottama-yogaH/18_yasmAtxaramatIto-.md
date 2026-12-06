@@ -48,7 +48,7 @@ title = "18 यस्मात्क्षरमतीतोऽहमक्ष�
 एतेन पूर्व-श्लोके पराक्त्व-निर्देशो ऽपि स्व-विषय एवेति दर्शितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्मात् For what reason, अहं क्षरम् अतीतः I transcend the bound Selves, अक्षरादपि उत्तमः and am superior to the liberated selves अतः because of that reason only लोके in the Smrutis वेदे and in the Vedas पुरुषोत्तमः इति प्रथितः I am well known as Purushottama. यस्माद् एवम् उक्तैः स्वभावैः क्षरं पुरुषम् अतीतः अहम्, अक्षरात् मुक्ताद् अपि उक्तैः हेतुभिः उत्कृष्टतमः, अतः अहं लोके वेदे च पुरुषोत्तमः इति प्रथितः अस्मि । वेदार्थावलोकनात् लोक इति स्मृतिः इह उच्यते । श्रुतौ स्मृतौ च इत्यर्थः । श्रुतौ तावत् - 'परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते स उत्तमः पुरुषः' (छा. उ. 8-12
 
@@ -93,7 +93,7 @@ Inasmuch as I transcend the perishable (i.e., bound) Person of the aforesaid nat
 **पुरुषोत्तम इति** इति इतिकरणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अक्षरात् मुक्ताद् अपि उक्तैः हेतुभिः उत्कृष्टतमः, - in the same way for the reasons stated I am superior to the liberated selves also,
 
@@ -130,7 +130,7 @@ The Smrti is called Loka by reason of its leading to the meaning of the Vedas. T
 परमात्मतम-मन्वादि-प्रणीता प्रमाणम् एवेति तया वेदार्थावलोकनं युक्तम् -- इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वेदार्थावलोकनात् लोक इति स्मृतिः इह उच्यते – Because smruti examines and explains the meanings told in the Vedas, the word loka here means smruti.
 
@@ -223,7 +223,7 @@ In the Smrti we have texts like 'I will approach Him (Sri Krsna), the Supreme Pe
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रुतौ तावत् - 'परं ज्योतिरुपसंपद्य स्वेन रूपेणाभिनिष्पद्यते स उत्तमः पुरुषः' (छा. उ. 8-12
 

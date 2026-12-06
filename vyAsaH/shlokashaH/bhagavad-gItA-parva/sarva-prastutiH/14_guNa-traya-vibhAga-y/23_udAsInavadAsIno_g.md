@@ -58,7 +58,7 @@ He who sits like one 'unconcerned,' namely, whose satisfaction consists in the v
 आत्म-व्यतिरिक्तौदासीन्यं च गुण-कार्य-द्वेषाकाङ्क्षा-निवृत्ति-हेतुः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उदासीनवत् आसीनः Being present as though unconcerned, गुणैः from the effects of the qualities satva and others, यः न विचाल्यते one who stays firm unaffected in mind, गुणाः वर्तन्ते इत्येव यः अवतिष्ठति one who stays knowing well that only qualities of satva and others are exhibiting their nature, नेङ्गते – one who does not come under the sway of satva and other qualities is said to be गुणातीत – one who has transcended satva and other qualities of matter. उदासीनवद् आसीनः - गुणव्य तिरिक्तात्मावलोकनतृप्त्या गुणव्य तिरिक्तात्मावलोकनतृप्त्या अन्यत्र उदासीनवद् आसीनः, गुणैः द्वेषाकाᮗक्षाद्वारेण द्वेषाकाᮗक्षाद्वारेण द्वेषाकाᮗक्षाद्वारेण यो न विचाल्यते; गुणाः स्वेषु कार्येषु प्रकाशादिषु वर्तन्ते इति अनुसंधाय यः तूष्णीम् अवतिष्ठते । नेङ्गते - न गुणकार्यानुगुणं चेष्टते ।  
 उदासीनवद् आसीनः - गुणव्य तिरिक्तात्मावलोकनतृप्त्या गुणव्य तिरिक्तात्मावलोकनतृप्त्या अन्यत्र उदासीनवद् आसीनः, - Because of being satisfied se of being satisfied with only the experiencing of the Self, which is different from the Gunas, staying unconcerned with respect to everything else,
@@ -81,7 +81,7 @@ and is not therefore disturbed by the Gunas through hatred and longing
 अविचाल्यत्व-विवरणाय **द्वेषाकाङ्क्षा-द्वारेणे**ति विचलन-प्रकारोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गुणैः द्वेषाकाᮗक्षाद्वारेण द्वेषाकाᮗक्षाद्वारेण द्वेषाकाᮗक्षाद्वारेण यो न विचाल्यते; - in the same way, does not get mentally disturbed by satva and other gunas through hatred or liking towards everything else (other than Atman),
 
@@ -111,7 +111,7 @@ and who remains iet, reflecting: 'The Gunas function in their effects like illum
 तद् एतद् औदासीन्य-विवरणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गुणाः स्वेषु कार्येषु प्रकाशादिषु वर्तन्ते इति अनुसंधाय यः तूष्णीम् अवतिष्ठते – contemplating on the aspect that satva and other qualities are present in their respective effects प्रकाश, प्रवृत्ति and मोह, he stays quiet,
 
@@ -136,7 +136,7 @@ and so 'rests unshaken,' i.e, does not act in accordance with the effects of the
 न द्वेषाकाङ्क्षानुगुणं प्रवर्तत इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नेङ्गते - न गुणकार्यानुगुणं चेष्टते – means does not act in accordance with the effects of Gunas, such a one is said to be a गुणातीत – one who has crossed over the gunas.
 

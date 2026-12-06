@@ -53,7 +53,7 @@ title = "30 यो माम्"
 अस्यापि श्लोकस्य साम्य-विषयत्वे हेतुः प्राग् एवोक्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः सर्वत्र मां पश्यति A yogi who sees similarity in nature with ME in all sentients मयि सर्वं च पश्यति and sees in ME similarity in nature with all sentients तस्य अहं न प्रणश्यामि for such a Yogi I will not be unseeable. स च मे न प्रणश्यति ततो विपाकदशापन्नो मम साधर्म्यम् उपागतः 'निऱञ्जनः परमं साम्यमुपैति' (मु॰ उ॰ 3।1।3) इत्युच्यमानं सर्वस्य आत्मवस्तुनो विधूतपुण्यपापस्य स्वरूपेण अवस्थितस्य मत्साम्यं पश्यन् - One who has reached a state higher than the previous, seeing similarity of all Individual Selves in their essential nature with me when they have shaken off all virtues and sins as told in Sruti ‘bei when they have shaken off all virtues and sins as told in Sruti ‘being without any impurities ng without any impurities attains similarity with me’.
 
@@ -89,7 +89,7 @@ He who, having reached the highest stage of maturity, views similarity of nature
 **मत्-साम्यं पश्यन् यः सर्वत्रात्म-वस्तुनि मां पश्यतीत्य्** अवान्तर-वचन-व्यक्ति-भेदो दर्शितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः सर्वत्र आत्मवस्तुनि मां पश्यति, सर्वम् आत्मवस्तु च मयि पश्यति, - He sees similarity in all selves present everywhere with me, and sees in me similarity with all selves.
 
@@ -121,7 +121,7 @@ That is, on viewing one of Them (selves), one views another also to be the same,
 अन्यतर-दर्शनेनान्यतरद् अपीति -- एक-व्यक्ति-दर्शनेन व्यक्त्यन्तरम् अपीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्योन्यसाम्याद् अन्यतरदर्शने अन्यतरदर्शनेन अन्यतरद् अपि ईदृशम् इति पश्यति, - Due to similarity existing mutually when he sees one of them he realizes that the other is also similar.
 
@@ -150,7 +150,7 @@ To him who perceives the nature of his own self, I am not lost on account of My 
 तादृशत्वानुसन्धानस्याभावो निषिध्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्य स्वात्मस्वरूपं पश्यतः अहं तत्साम्यात् न प्रणश्यामि, न अदर्शनम् उपयामि, - Thus for him who realizes his essenti essential nature I will not be unperceivable due to being of similar nature. al nature I will not be unperceivable due to being of similar nature.
 
@@ -177,7 +177,7 @@ He (the Yogin) viewing his own self as similar to Me, always remains within My s
 **मत्-साम्यात् स्वात्मानं मत्-समम् अवलोकयन्न्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मम अपि मां पश्यतः, मत्साम्यात् स्वात्मानं मत्समम् अवलोकयन् स न अदर्शनम् उपयाति – For me also, seeing me also due the same reason of similarity, he who is seeing his Self as of the same f also due the same reason of similarity, he who is seeing his Self as of the same form as mine, orm as mine, will not be away from my sight.
 

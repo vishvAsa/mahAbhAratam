@@ -51,7 +51,7 @@ title = "27 जातस्य हि"
 **जातस्य** इत्यादिकं व्याख्याति -- **उत्पन्नस्येत्यादि**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जातस्य For that which is created मृत्युः destruction of that state is ध्रुवो हि definite only. मृतस्य च In the same way, that which is destroyed जन्म attaining another state ध्रुवम् is definite. तस्मात् So, अपरिहार्ये अर्थे in this unavoidable aspect त्वं शोचितुं नार्हसि you should not grieve. उत्पन्नस्य विनाशो ध्रुवःध्रु वः अवर्जनीय उपलभ्यते । तथा विन य विनष्टस् अपि जन्म अवर्जनीयम् । कथम् इदम् उपलभ्यते विनष्टस्य उत्पत्तिः इति । सत एव उत्पत्त्युपलब्धेः, असतः च अनुपलब्धेः – उत्पत्तिविनाशादयः सतो यअवस्थाविशेषाःद्रव्यस्यअवस्थाविशेषाः । तन्तुप्रभृतीनिाणिद्रव्याणि सन्ति एव रचनाविशेषयुक्तानि पटादीनि उच्यन्ते । असत्कार्यवादिना अपि एतावद् एव उपलभ्यते । न हि तत्र तन्तुसंस्थान विशेषातिरेकेणान्तरंद्रव्यान्तरं प्रतीयते ।  
 कारकापारनामान्तरभजनव्यवहारविशेषाणाम् कारकव्य एतावता एव उपपत्तेः । न चान्तरकल्पनायुक्ताद्रव्यान्तरकल्पनायुक्ता अत उत्पत्तिविनाशादयः सतो यद्रव्यस्य अवस्थाविशेषाः । उत्पत्त्याख्याम् अवस्थाम् उपयातस्य यद्रव्यस्य तद्विरोध्यवस्थान्तरप्राप्तिः विनाश इति उच्यते । मृ य मृ᳐व्यस्पिण्डत्वघटत्वकपालत्वचूर्णत्वादिवत् परिणामिद्रव्यस्य परिणामपरम्परा अवर्जनीया । तत्र पूर्वावस्थस्य यद्रव्यस्य उत्तरावस्थाप्राप्तिः विनाशः; सा एव तदवस्थस्य च उत्पत्तिः । एवम् उत्पत्तिविनाशाख्यपरिणामपरम्परा परिणामिनो यद्रव्यस्य अपरिहार्या इति न तत्र शोचितुम् अर्हसि ॥
@@ -313,7 +313,7 @@ With regard to an entity which has entered into a stage known as origination, it
 अस्ति-नास्तीत्यादि-व्यवहार-वैचित्र्यम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत एव उत्पत्त्युपलब्धेः, असतः च अनुपलब्धेः – उत्पत्तिविनाशादयः सतो यअवस्थाविशेषाःद्रव्यस्यअवस्थाविशेषाः । तन्तुप्रभृतीनिाणिद्रव्याणि सन्ति एव रचनाविशेषयुक्तानि पटादीनि उच्यन्ते
 
@@ -392,7 +392,7 @@ Of an evolving entity, a seqence of evolutionary stages is inevitable. For insta
 व्याख्यातं च शारीरक-भाष्ये।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 असत्कार्यवादिना अपि एतावद् एव उपलभ्यते – So even those who accept असत्कार्यवाद have to accept this much that the avayavi which is created from avayavas is nothing but रचनाविशेषयुक्तत्वमात्र. The naiyyayikas who are असत्कार्यवादिs say that the avayavi which is made of avayavas is different and newly created.
 

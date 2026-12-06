@@ -41,7 +41,7 @@ title = "34 मन्मना भव"
 सङ्गतिं दर्शयति -- **भक्ति-स्वरूपम् आहेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मद्भक्तः Having unsurpassable love in ME मन्मना भव become one who has fixed his mind in ME. मद्याजी Be performing sacrifices having ME only as object of worship. मां नमस्कुरु Pay obeisance to ME. मत्परायणः With the knowledge that I am only the ultimate goal, एवम् आत्मानं युक्त्वा in this way uniting your mind in ME माम् एव एष्यसि you will attain ME only. मन्मना भव - मयि सर्वेश्वरेश्वरे निखिलहेयप्रत्यनीक कल्याणैकताने, सर्वज्ञे, सत्यसंकल्पे, निखिल-जगदेककारणे, परस्मिन् ब्र ह्मणि, पुरुषोत्तमे, पुण्डरीकदलामलायताक्षे, स्वच्छनीलजीमूतसंकाशे, युगपदुदित-दिनकरसहस्रसदृशतेजसि, लावण्यामृतमहोदधौ, उदारपीवरचतुर्बाहौ, अत्युᲰवल अत्युᲰवल अत्युᲰवल-पीताम्बरे, अमलकिरीट-मकरकुण्डल-हारकेयूर-कटकभूषिते, अपारकारुण्य-सौशील्य-सौन्दर्य-माधुर्य-गाम्भीर्यौदार्य-वात्सल्यजलधौ, अनालोचित-विशेषाशेष-लोकशरण्ये सर्वस्वामिनि तैलधारावद् अविच्छेदेन निविष्टमना भव । तद् एव विशिनष्टि - मद्भक्तः - अर्त्यथमत्प्रियत्वेन युक्तो मन्मना भव इत्यर्थः ।
 
@@ -200,7 +200,7 @@ Focus your mind on Me; fix your mind on Me uninterruptedly like a continous stre
 ततश् च तैल-धारादिवद् अविच्छेदो ऽपि फलित इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निखिलजगत् मच्छेषतैकरसम् इति च अनुसंदधानः, अत्यर्थप्रियमद्गुणगणं च अनुसंधाय अहरहः उक्तलक्षणम् इदम् उपासनम् उपाददानो माम् एव प्राप्स्यसि ।  
 मन्मना भव - मयि सर्वेश्वरेश्वरे निखिलहेयप्रत्यनीक कल्याणैकताने, सर्वज्ञे, सत्यसंकल्पे, निखिल-जगदेककारणे, परस्मिन् ब्र ह्मणिब्र ह्मणि, पुरुषोत्तमे, पुण्डरीकदलामलायताक्षे, स्वच्छनीलजीमूतसंकाशे, युगपदुदित-दिनकरसहस्रसदृशतेजसि, - means ‘be one whose mind is firmly fixed in ME who is the Overlord of all Lords, has a na ‘be one whose mind is firmly fixed in ME who is the Overlord of all Lords, has a nature opposed to evil and an abode to only all the auspicious qualities, omniscient, of True Will, the sole cause of the entire world, Supreme Brahman, Purushottama, one who has pure and broad ey of the entire world, Supreme Brahman, Purushottama, one who has pure and broad eyes like s like the petals of a Lotus, has the hue of clear dark clouds, has the brilliance similar to that of a thousand suns arisen at a time,
@@ -308,7 +308,7 @@ What is called worship is the conduct of one who realises that he is absolutely 
 आदि-शब्देन सान्दृष्टिक-दीपादि-ग्रहणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 औपचारिक – These are नीराजन, अर्घ्य, पाद्य, आचमनीय etc. सांस्पर्शिक – Offering garland, sandal paste etc. आभ्यवहारिक – Offering food – निवेदन and others. शेषवृत्तौ अपर्यवस्यन् – Now that which is beyond what was told earlier is being explained and so bhashya says ‘not stopping at kainkarya’.
 
@@ -357,7 +357,7 @@ Again Sri Krsna expounds the same: Bow down to Me. Do not be satisfied only with
 ज्ञान-विशेषकत्व-व्यक्त्यर्थं व्यवसाय-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मयि अत्यन्तम्-अतिमात्र-प्रह्वीभाव-व्यवसायम् कुरु – The word अत्यन्तम् indicates that दास्य is स्वरूपप्राप्त by our nature we are subservient. अतिमात्रम् indicates such subservience which is present by very nature is incomparably joyful. The meaning of नमस्कार is त्रिविधप्रणाम and as per dhatu णमु प्रह्वीभावे it is explained. The word व्यवसाय in bhashya indicates it is ज्ञानविशेष – one should contemplate such that I am very lowly etc. The word नमः is explained as प्रेक्षावतः प्रवृत्तिर्या प्रह्वीभावात्मिका स्वतः । उत्कृष्टं परमुद्दिश्य तन्नमः परिकीर्त्यते ॥ (अहि. 52-10). मत्परायणः - The word पर is commented as अहमेव based on शब्दस्वारस्य – it indicates Bhagavan
 
@@ -408,7 +408,7 @@ Having disciplined the mind in this way and considering Me as the supreme goal, 
 ध्यानादिकं **मद्-भक्त** इति विशेषणाद् भोग-रूपम् इत्य् अभिप्रायेण **माम् अनुभूयेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मशब्दो हि अत्र मनोविषयः । एवंरूपेण मनसा मां ध्यात्वा माम् अनुभूय माम् इष्ट्वा मां नमस्कृत्य मत्परायणो माम् एव प्राप्स्यसि इत्यर्थः - Here the word आत्म means mind. Meditating on ME with such a mind, experiencing ME, worshiping ME only, prostrating to ME, having ME as the Supreme Goal to be attained, you will attain ME only is the meaning.
 
@@ -454,7 +454,7 @@ Thus, with such a turn of mind you carry on, for pleasing Me alone, your secular
 इति कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां नवमो ऽध्यायः॥9॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 लावण्यामृतमहोदधौ, उदारपीवरचतुर्बाहौ, अत्युᲰवल अत्युᲰवल अत्युᲰवल-पीताम्बरे, अमलकिरीट-मकरकुण्डल-हारकेयूर-कटकभूषिते, अपारकारुण्य-सौशील्य-सौन्दर्य-माधुर्य-गाम्भीर्यौदार्य-वात्सल्यजलधौ, – who is a great ocean of nectar called t ocean of nectar called Lavanya, has four long and strong arms, who adorns the most beautiful Pitambara, is bedecked with spotless crown, ear-rings of the design of crocodile, garland, arm-band, hand rings, who is an ocean of unlimited qualities such as compassion, sausheelya, beauty, sweetness, ompassion, sausheelya, beauty, sweetness, grandeaur, benevolence, motherly love,
 

@@ -59,7 +59,7 @@ I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and 'constantly m
 **त्वाम्** इति धर्मि-विशेषस्य प्रतिपन्नत्वात् प्रकार-विशेषेषु बुभुत्सेति ज्ञापनायोक्तम् -- **परिपूर्णे**त्यादि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.17 10.17
 
@@ -93,7 +93,7 @@ And in what varied modes of mental dispositions, which are as yet untold and whi
 **भावेषु** इति सप्तम्य्-अभिप्रेतोक्तिः; प्रकृतानुकर्षणं वा -- **नियन्तृत्वेने**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 चिन्तयन् – This is commented as चिन्तयितुं प्रवृत्तः - have started to engage in meditation. That is because first वेदन should be done and then only चिन्तन is possible. And in sloka कथं विद्याम् indicates this knowing leads to चिन्तन. Considering these चिन्तयितुं प्रवृत्तः is the bhashya.
 

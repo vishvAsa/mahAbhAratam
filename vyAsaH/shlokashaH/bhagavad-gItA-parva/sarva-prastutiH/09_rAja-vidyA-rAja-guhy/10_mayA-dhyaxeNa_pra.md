@@ -45,7 +45,7 @@ title = "10 मयाऽध्यक्षेण प्रकृतिः"
 ॥9.10॥ यदि कर्मानुगुणा विषम-सृष्टिः, तर्हि प्रकृतिर् एव परिणाम-शीला तद्-अनुगुणं परिणमतां; किं त्वया? इत्य् अत्रोच्यते -- **मयाऽध्यक्षेणेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.10 9.10
 
@@ -83,7 +83,7 @@ Therefore, My Prakrti, looked at by Me, through My will and under My supervision
 इत्यादि-श्रुतिः स्मारिता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् क्षेत्रज्ञकर्मानुगुणं मदीया प्रकृतिः सत्यसंकल्पेन मया अध्यक्षेण ईक्षिता सचराचरं जगत् सूयते – So, in accordance to the karmas of embodied souls, the Prakruti which is associated with ME, being d with ME, being willed by ME who is of true willing and who is presiding, gives rise to this world having movables and immovables.
 
@@ -107,7 +107,7 @@ Because of this, namely, My look at Prakrti in conformity with the Karma of indi
 तेनाध्यक्ष-शब्दस्यात्र अधिक्रियाया निर्विकार-चैतन्य-परतां वदन्तः प्रत्युक्ताः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनेन क्षेत्रज्ञकर्मानुगुण-मदीक्षणेन हेतुना जगत् परिवर्तते; इति मत्स्वाम्यं सत्यसंकल्पत्वं नैर्घृण्यादिदोषरहितत्वम् इत्येवमादिकं मम वसुदेवसूनोः ऐश्वरं योगं पश्य – As the world is revolving due to this reason of my willing according to the karmas of embodies souls, see the Yoga of the nature of Overlordship ( according to the karmas of embodies souls, see the Yoga of the nature of Overlordship (ऐश्वरं योगम्) of ME who is the son of Vasudeva having the characteristic) of ME who is the son of Vasudeva having the characteristic ) of ME who is the son of Vasudeva having the characteristics of Lordship, True willing and s of Lordship, True willing and not having any defect of the nature of cruelty etc.
 
@@ -138,7 +138,7 @@ Behold in this wonderful phenomena the lordly power inherent to Me, the son of V
 युज्यत इति व्युत्पत्त्या स्वाम्यादेर् अत्र योग-शब्दार्थतोक्ता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 10) इति – What was started in the fifth sloka न च मत्स्थानि भूतानि पश्य मे योगमैश्वरम् is being taught here also and so Bhashya is मम ऐश्वरं योगं पश्य. And the bhashya वसुदेव सूनोः is according to what is going to be told in next sloka अवजानन्ति मां मूढाः. This indicates HIS अवतारस्वरूप which hides HIS nature of Supreme Lordship due to HIS unsurpassable सौलभ्य.
 
@@ -166,7 +166,7 @@ So declare the Srutis: 'The possessor of Maya projects this universe out of this
 प्रकृतेर् ईश्वराधीन-परिणामत्वे जीवानां कर्मानुगुण-प्रकृति-वशत्वे च श्रुतिम् उदाहरति -- **यथाऽऽहेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथाह श्रुतिः - 'अस्मान्मायी सृजते विश्वमेतत् तस्मिश्चान्यो मायया संनिरुद्धः ।' 'मायां तु प्रकृति विद्यात् मायिनं तु महेश्वरम्' (श्वेश्वे. 4-9-10) इति – The same aspect is also told by shrutis as ‘The Supreme Lord who is o told by shrutis as ‘The Supreme Lord who is the controller creates this world with this Prakruti and in that the other one who is the Jiva is bound by the same Prakruti’. ‘One should know माया as prakruti and मायि as सर्वेश्वर – the Supreme Lord’.
 

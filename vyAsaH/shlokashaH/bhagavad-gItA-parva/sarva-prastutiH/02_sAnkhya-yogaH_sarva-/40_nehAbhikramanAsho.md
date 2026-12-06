@@ -50,7 +50,7 @@ title = "40 नेहाभिक्रमनाशोऽस्ति"
 उपक्रमे माहात्म्य-कथनेन बुभुत्सातिशय-जननाय प्ररोचना क्रियत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – Here the greatness of the Karmayoga is going to be told at the beginning as it would create lot of interest to know.
 
@@ -79,7 +79,7 @@ Here, in Karma Yoga, there is no loss of 'Abhikrama' or of effort that has been 
 तात्पर्यम् आह -- **आरब्धस्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इह कर्मयोगे – The वैलक्षण्य of what is being told from other karmas is mentioned as कर्मयोग. न अभिक्रमनाशः अस्ति । अभिक्रम आरम्भः नाशः फलसाधनभावनाशः – The meaning of अभिक्रम is आरम्भ similar to उपक्रम. अभिक्रम is क्रियारूप – so what is meant by its अविनाशित्व? नाशः is explained as फलसाधनभावनाशः - Whatever karma is done as karmayoga, even if it is given up after starting, it does not lose its nature of being a means to phala (फलसाधनभाव). It will still be a means to phala.
 
@@ -104,7 +104,7 @@ No evil result is acired if the continuity of work is broken.
 प्रत्यवाय-शङ्का-हेतुं दर्शयन् द्वितीयं पादं व्याकरोति -- **आरब्धस्य विच्छेदे** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आरब्धस्य विच्छेदे प्रत्यवायः अपि न विद्यते – There is no दोष also even if it is started and left in the middle.
 
@@ -150,7 +150,7 @@ The same purport is explained later thus: 'Neither in this world nor the next, O
 सङ्ग्रह-विस्तर-रूपत्वेन वक्ष्यमाणापौनरुक्त्यं चाह -- **अयम् अर्थ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्य कर्मयोगाख्यस्य स्वधर्मस्य स्वल्पांशः अपि महतो भयात् संसारभयात् त्रायते – What is told in महतो भयात् – the meaning of महतो is given as संसारभयात् as that is the greatest fear. Even a small part of the svadharma called karmayoga, will protect one from संसारभय. अयम् अर्थः
 - 'पाथ पार्थ नैवेह नामु नामुत्र विनाशस्तस्य विद्यते ' । (गीता 6।40) इति उत्तरत्र प्रपञ्चयिष्यते । - फ़्A doubt may arise – how can even a small part of such karmayoga be a cause for

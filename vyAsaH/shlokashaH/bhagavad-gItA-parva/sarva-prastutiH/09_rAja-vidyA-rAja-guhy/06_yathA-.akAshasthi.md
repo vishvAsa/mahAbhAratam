@@ -41,7 +41,7 @@ title = "06 यथाऽऽकाशस्थितो नित्यम्"
 आकाशस्य वाय्व्-अपेक्षया नियमन-धारणयोर् अभावात् तथा-विध-स्थितेर् इह प्रकृतत्वेन तन्-निदर्शनार्थत्वस्यैवौचित्याच् चेत्य् अभिप्रायेणाह -- **सर्वस्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.6 9.6
 
@@ -66,7 +66,7 @@ The 'powerful air' remains and moves everywhere in the ether (Akasa) without any
 यथा निरालम्बने विहायसि विहङ्गम-शरीरादेश् चेतन-विशेषाधिष्ठेयत्वं; एवम् एव वाय्वादेर् अपीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य अस्य स्वसंकल्पायत्त स्थिति प्रवृत्तित्वे निदर्शनम् आह-
 
@@ -93,7 +93,7 @@ Even so know that all entities abide in Me, who am invisible to them, and that t
 **तैर् अदृष्ट** इत्य् अनेन अनुपलम्भ-बाध-निरासाय पूर्वोक्त-श्रुत्यादि-सिद्धायोग्यत्व-प्रदर्शनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवमेव सर्वाणि भूतानि तैः अदृष्टे मयि स्थितानि मया एव धृतानि इति उपधारय – In the same way all beings existing in ME unseen by them, know well that they are all supported by ME only.
 
@@ -129,7 +129,7 @@ The knowers of the Veda declare thus: 'The origin of clouds, the waters of the o
 माया-शब्दस्य मिथ्यार्थत्व-निरसनायाह -- **विष्णोर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा आहुः वेदविदः- 'मेघोदयः सागरसन्निवृत्तिरिन्दोर्विभागाः स्फुरितानि वायोः। विद्युद्विभङ्गो गतिरुष्णरश्मेः विष्णोर्विचित्राः प्रभवन्ति मायाः ॥' इति । विष्णोः अनन्यसाधारणानि महाश्च र्याणि महाश्च र्याणि इत्यर्थः – The learned ones he learned ones who have studied the Vedas say thus – ‘The formation of clouds, the ocean not exceeding its limits, the waning and the waxing of the Moon, the sounds of winds, the bursts of lightening, the impact of thunder, the movement of the Sun – all these marvelous manifestations are due to wonderful willing of Vishnu. That means these are the unique wonders of Vishnu not possible for anyone else.
 

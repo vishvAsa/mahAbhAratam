@@ -66,7 +66,7 @@ The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest
 **एष मद्-भाव इत्य् अर्थ** इति -- एष इति न पुनः श्रुत्यादि-विरुद्ध इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्तृभ्यो गुणेभ्यः अन्यम् अकर्तारम् आत्मानं पश्यन् भगवद्भावम् अधिगच्छति इति उक्तम्; स भगवद्भावः कीदृशः? इत्यत आह - गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान् ।  
 जन्म जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते ॥ 20 ॥
@@ -94,7 +94,7 @@ The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest
 Arjuna now wants to know about the characteristics of one who has transcended the Gunas and the means of such transcendence:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अमृतमश्नुते – What was told earlier as मद्भावं सोऽधिगच्छति is explained as विमुक्तो अमृतमश्नुते here. This is commented as आत्मानम् अनुभवति, एष मद्भावः. This is not against shrutis because मद्भावः has this meaning.
 

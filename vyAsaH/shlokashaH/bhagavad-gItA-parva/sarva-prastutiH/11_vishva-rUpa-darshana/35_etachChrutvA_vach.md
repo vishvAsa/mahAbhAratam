@@ -44,7 +44,7 @@ title = "35 एतच्छ्रुत्वा वचनम्"
 ॥11.35॥ **एतच् छ्रुत्वे**ति श्लोके नमस्कार-द्वय-हेतुं विप्रकीर्णानां पदानाम् उचितान्वय-प्रकारं च दर्शयति -- **एतद् आश्रिते**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 केशवस्य एतत् वचनं श्रुत्वा Having heard these words of Krishna, किरीटी Arjuna कृताञ्जलिः with folded hands वेपमानः trembling कृष्णं भूय एव नमस्कृत्वा havind done obeisance again and again भीतभीतः and extremely frightened प्रणम्य prostrating in reverence सगद्गदम् आह spoke with choked voice. एतत् आश्रितवात्सल्यजलधेः केशवस्य वचनं श्रुत्वा अर्जुनः तस्मै नमस्कृत्य भीतभीतः अतिभीतः भूयः तं प्रणम्य कृताञ्जलिः वेपमानः किरीटी सगद्गदम् आह ।
 
@@ -71,7 +71,7 @@ Sanjaya said Having heard the speech of Krsna, ocean of affection for the seeker
 ब्रह्मेश-रक्षकत्वादिभिः **केशवः**, आश्रित-संसार-कर्षणादिभिः **कृष्णः**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आश्रितवात्सल्यजलधेः - Krishna revealed HIS most wonderful divine form to Arjuna just because
 

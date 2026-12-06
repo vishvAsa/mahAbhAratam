@@ -40,7 +40,7 @@ title = "14 न कर्तृत्वम्"
 अथ स्वस्मिन्न् अनुसन्धेय-स्वाभाविक-रूपम् उच्यत इति सङ्गत्यभिप्रायेणाह -- **साक्षाद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The actual nature of the Self is being taught in the next sloka directly.
 
@@ -80,7 +80,7 @@ When the world of embodied selves exists in conjunction with the Prakrti in the 
 **न सृजतीत्य्** अत्र "सृज विसर्गे" इति धातोस् त्यागार्थत्वे कर्तृत्वादि-त्रयं स्वीकरोतीति वाक्यार्थः स्याद् इति तद्-व्युदासायाह -- **नोत्पादयतीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्य देवतिर्यङ्मनुष्यस्थावरात्मना प्रकृतिसंसर्गेण वर्तमानस्य लोकस्य – The word लोकस्य means the various types of people existing in this world and so to teach the varieties in this world it is said as देव, तिर्यक्, मनुष्य, स्थावर. देवाद्यसाधारणं कर्तृत्वं, तत्तदसाधारणानि कर्माणि तत्तत् कर्म जन्य - देवादिफलसंयोगं च, अयं प्रभुः अकर्मवश्यःस्वाभाविकस्वरूपेण अवस्थितः आत्मा न सृजति, नोत्पादयति; कर्तृत्व – Means प्रयत्न etc. effort. कर्माणि means activities of senses and body. If the doership and others were natural to the Atman (Self), it should have been identical in case all selves. But it is not so. That is indicated as देवादि-असाधारणं कर्तृत्वम्.
 
@@ -135,7 +135,7 @@ The meaning is that agency, etc., do not originate from the natural or pristine 
 **वासना-कृतं** वासनाख्य-विशेष-हेतूपाधिकम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कः तर्हि? स्वभावः तु प्रवर्तते, स्वभावः प्रकृतिवासना; अनादिकालप्रवृत्त-पूर्वपूर्वकर्मजनित-देवाद्याकारप्रकृतिसंसर्गकृत-तत्तदात्माभिमान-जनितवासनाकृतम् ईदृशं कर्तृत्वादिकं सर्वम्, नस्वरूपप्रयुक्तम् इत्यर्थः - Then who creates them or who is responsible for them. The स्वभाव is responsible for that. स्वभाव means वासना or reminiscent impression which is formed due to association with प्रकृति or bodies. The karmas which are being done from beginningless time cause association with प्रकृति of the form of देव, मनुष्य etc. The reminscient impressions of the egoistic feeling (Atmaabhimaana) nurtured in
 

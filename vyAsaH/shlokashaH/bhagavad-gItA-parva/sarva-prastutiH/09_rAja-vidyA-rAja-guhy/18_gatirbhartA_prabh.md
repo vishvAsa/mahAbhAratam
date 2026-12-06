@@ -44,7 +44,7 @@ title = "18 गतिर्भर्ता प्रभुः"
 ॥9.18॥ गति-शब्दस्याग्र्य-प्राय-न्यायेन द्रव्य-परत्वौचित्यान् नात्र भावार्थ-परत्वम् इत्य् अभिप्रायेण स्थान-परत्वम् आह -- **गम्यत इतीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.18 9.18
 
@@ -143,7 +143,7 @@ The 'refuge' is the intelligent being wh has to be sought, as he leads one to th
 "शरणं गृह-रक्षित्रोः" \[अमरः 3।3।52\] इति पाठाद् अत्र रक्षितृ-परः शरण-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शरणम् - इष्टस्य प्रापकतया अनिष्टस्य निवारणतया च समाश्रयणीयः चेतनः शरणम्, स च अहम् एव – An intelligent being who is to be resorted to for attaining the desirables and getting rid of the undesirables is
 
@@ -167,7 +167,7 @@ A 'friend' is one who wishes well.
 शोभनत्वं च हृदयस्य हित-गोचरत्वम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सुहृत् - हितैषी, प्रभवप्रलयस्थानं - यस्य कस्यचित् यत्र कुत्रचित् उत्पत्तिप्रलययोः यत् स्थानं, तद् अहम् एव – सुहृत् means a well wisher. For which ever object whatever is the place of origin and destruction, I am only that.
 
@@ -226,7 +226,7 @@ The imperishable seed is that exhaustless cause everywhere. I alone am that.
 तस्योपादान-परत्व-विवक्षायां बीजाधार-क्षित्यादि-देश-परः पूर्व इत्य् अभिप्रायेणाह -- **तत्र तत्रेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निधा निधानं निधीयत इति निधानम्, उत्पाद्यम् उपसंहार्यं च अहम् एव इत्यर्थः । अव्य यं अव्य यं बीजं - तत्र तत्र व्य यरहितंव्य यरहितं यत् कारणं तद् अहम् एव – निधानम् means that which is deposited निधीयते इति निधानम्. Means that which is. Means that which is created and withdrawn unto, I am only that. Everywhere whatever is the cause which is e whatever is the cause which is immutable, I am only that.
 

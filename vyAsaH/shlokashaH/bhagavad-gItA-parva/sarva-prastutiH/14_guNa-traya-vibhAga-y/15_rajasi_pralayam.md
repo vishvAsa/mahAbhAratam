@@ -39,7 +39,7 @@ title = "15 रजसि प्रलयम्"
 ॥14.15॥ **यदे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते ।  
 रजसि When the quality of Rajas is pronounced प्रलयं गत्वा when one dies, कर्म सङ्गिषु जायते that kshetrajna would be born among those who perform karma desiring some fruits.
@@ -59,7 +59,7 @@ title = "15 रजसि प्रलयम्"
 (a) Meeting with death when Rajas is preponderant, one is rorn in the families of those who act for the sake of fruits for themselves. Being rorn in such families, he becomes alified to perform auspicious acts which constitute the way for attaining heaven and the like.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र जनित्वा स्वर्गादिफलसाधन-कर्मसु अधिकरोति इत्यर्थः – That also means having born in such families he will be qualified to perform karmas which would lead to attaining svarga and other fruits. orm karmas which would lead to attaining svarga and other fruits.
 
@@ -81,7 +81,7 @@ title = "15 रजसि प्रलयम्"
 (b) Similarly, one who dies when Tamas is preponderant is born in the wombs of beings lacking in intelligence, namely, in the wombs of dogs, pigs etc. The meaning is that he is rorn as one incapable of realising any human end.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा तमसि प्रवृद्धे मृतो मूढयोनिषु - श्वसूकरादियोनिषु जायते – In the same way if one dies when the quality of tamas is high, he would take on births which lack intelligence such as dog, pig etc.
 

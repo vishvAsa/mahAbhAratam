@@ -69,7 +69,7 @@ title = "28 अयुक्तः प्राकृतः"
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.28 18.28
 
@@ -93,7 +93,7 @@ who is 'unrefined', means one uninstructed;
 शास्त्राध्ययन-तदर्थोपदेशादि-जनित-सात्त्विक-कर्मानुष्ठानानुगुण-विशेष-राहित्यं प्राकृत-शब्देन विवक्षितम् इत्याह -- **अनधिगतविद्य** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्राकृतः - अनधिगतविद्यः, - who does not possess knowledge of shastras, स् तब्धःस्तब्धः - अनारम्भशीलः, - rigid or has lot of inertia – means has the nature of not starting karmas, s the nature of not starting karmas,
 
@@ -144,7 +144,7 @@ who is dishonest is one who is treacherous;
 पुनरुक्ति-परिहाराय माया-प्रतारणादि-लौकिक-कर्म-द्वारा नैकृतिकत्वम् आह -- **वञ्चनपर** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शठः - अभिचारादिकर्मरुचिः, - has great desire in abhichaara and such karmas, aara and such karmas,
 
@@ -170,7 +170,7 @@ who is 'indolent' is one who is not inclined to carry out actions undertaken;
 तत्रानारम्भस्य स्तब्ध-शब्देनोक्तत्वाद् **आरब्धेष्व्** इति विशेषितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अलसः - आरब्धेषु अपि कर्मसु मन्दप्रवृत्तिः, - lazy – slows down even karmas which he has begun to perform,
 
@@ -197,7 +197,7 @@ who is 'despondent' is one given to excessive despondency;
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विषादी - अतिमात्रावसादशीलः, - undergoes severe depressions,
 
@@ -222,7 +222,7 @@ and one who is 'dilatory', is a person who, while engaged in black magic, etc., 
 निरपराध-शकुन्तादि-ग्रहणार्थ-दीर्घ-सूत्र-कर्तृ-समानतया दीर्घ-सूत्रीत्य् औपचारिक-ग्रहणं तु मन्दम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दीर्घसूत्री - अभिचारादिकर्म कुर्वन् परेषु दीर्घकालवर्त्यनर्थ-पर्यालोचनशीलः, - engaged in abhicaara and such karmas – blackmagic and so on, he plots for a long time to cause evil to others, others,
 
@@ -245,7 +245,7 @@ Indrajaala. Some are for getting rid of gandharvas, spirits which seize people a
 Thus, has been told the threefold division in terms of the Gunas of the knowledge about the work that ought to be performed, and about the agent of work. Now, Sri Krsna describe s the threefold division of Buddhi and Dhrti (fortitude) on the basis of Gunas. These faculties give the determinate knowledge of all realities in existence and of all ends of human life (Purusarthas).
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शुक्लेन्द्रजाल – some say पौष्टिकसूक्तs are शुक्लेन्द्रजाल suktas. They are for अभ्युदय only - attaining happiness in life.
 

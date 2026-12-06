@@ -47,7 +47,7 @@ title = "58 यदा संहरते"
 अथ यतमान-सञ्ज्ञाख्या प्रथमा दशोच्यत इत्याह -- **ततो ऽर्वाचीन-दशेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः अर्वाचीनदशा अर्वाचीनदशामाह माह
 
@@ -86,7 +86,7 @@ When one is able to draw the senses away from the sense-objects on every side wh
 तत्-साध्यात्म-गोचर-मनो-वस्थापन-पर्यन्ता विवक्षितेत्याह -- **मन आत्मनीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदा इन्द्रियाणि इन्द्रियार्थान् स्प्रष्टुम् उद्युक्तानि
 - This is the first state called यतमान. Here Bhashya says उद्युक्तानि and this separates this state from those where the senses do not touch the objects such as when one is sick or weak or during सुषुप्ति etc. Hence it is told as ‘When senses are ready to contact the objects’.

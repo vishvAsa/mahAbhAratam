@@ -46,7 +46,7 @@ title = "04 यजन्ते सात्त्विका"
 तत् फल-विशेषणानां श्रद्धा-विशेषाणां श्रद्धा-विशेष-निबन्धनत्वम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.4 17.4
 
@@ -78,7 +78,7 @@ After telling that Shraddhaa is of three types, saatvika, raajasa and taamasa an
 तत्र **सात्त्विक्या श्रद्धयेति** पुरुषस्य सात्त्विकत्व-कथनेनार्थ-सिद्ध-हेतु-कथनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सात्त्विकाः - While all are having the three gunas, addressing saatvikass or raajasaas etc specifically is due to those having excess of that respective guna.
 
@@ -101,7 +101,7 @@ The meaning is this: The faith in the worship (sacrifice) of the gods which caus
 एवम् उत्तरयोर् अपि भाव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दुःखासंभिन्नोत्कृष्टसुखहेतुभूतदेव-यागविषया श्रद्धा सात्त्विकी इति उक्तं भवति – That means the shraddha in s the shraddha in yaagas worshipping the host of Devas which leads to abundant happiness unmixed with sorrow is saatvika shraddhaa.
 
@@ -128,7 +128,7 @@ The Rajasika types worship Yaksas and Raksasas. And the others, i.e., the Tamasi
 भूत-गणा रुद्र-पार्षदादयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 राजसा यक्षरक्षांसि यजन्ते – And those having abundance of raajasa guna worship yakshas and rakshasas.
 
@@ -147,7 +147,7 @@ The Rajasika types worship Yaksas and Raksasas. And the others, i.e., the Tamasi
 The faith born of Rajas brings about limited joy mixed with pain, while the faith born of Tamas gives rise to extremely limited joy which verges almost on pain.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दुःखसंभिन्नाल्पसुखजननी राजसी श्रद्धा, - Shraddhaa which is said to be raajasee is that which gives rise to very meager happiness mixed with sorrow.
 

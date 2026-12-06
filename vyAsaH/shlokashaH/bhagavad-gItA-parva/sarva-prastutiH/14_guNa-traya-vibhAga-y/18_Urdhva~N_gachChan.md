@@ -57,7 +57,7 @@ title = "18 ऊर्ध्वङ् गच्छन्ति"
 Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, they attain liberation from the bonds of Samsara gradually.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत्त्वस्थाः Those established in satva guna ऊर्ध्वं गच्छन्ति will move upwards and get liberated from samsara. राजसाः Those having excess of rajasa guna मध्ये तिष्ठन्ति will stay in the middle of samara only. जघन्यगुणवृत्तिस्थाः Those in very lowly quality and lowly activities तामसाः who are established in the quality of tamas अधोगच्छन्ति go downwards. एवम् उक्तेन प्रकारेण सत्त्वस्था ऊर्ध्वं गच्छन्ति - क्रमेण संसारबन्धात् मोक्षं गच्छन्ति । रजसः स्वर्गादिफललोभकरत्वाद् राजसाः फलसाधनभूतं कर्म अनुष्ठाय तत्फलम् अनुभूय पुनः अपि जनित्वा तदेव कर्म अनुतिष्ठन्ति इति मध्ये तिष्ठन्ति ।  
 पुनरावृत्तिरूपतया दुःखप्रायम् एव तत् । तामसाः तु जघन्यगुणवृत्तिस्था उत्तरोत्तर-निकृष्ट-तमोगुणवृत्तिषु स्थिता अधो गच्छन्ति - अन्त्यत्वम्, ततः तिर्यक्त्वम्, ततः कृमिकीटादिजन्म, ततः स्थावरत्वम्, ततः अपि गुल्मलतात्वम्, ततः च शिलाकाष्ठलोष्टतृणादित्वं गच्छन्ति इत्यर्थः ।  
@@ -82,7 +82,7 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 Those who, 'abiding in Rajas' which produces greed for heaven etc., engage themselves in actions which constitute the means for obtaining such results. Experiencing those results, they are born again and engage in, and perform, the very same acts. So they remain in the 'middle'. This is mostly suffering, as it is characterised by rirths.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रजसः स्वर्गादिफललोभकरत्वाद् राजसाः फलसाधनभूतं कर्म अनुष्ठाय – The effect of the quality of rajas is to generate desire for experience of pleasures in heavens and others and so those who have excess rajas perform karmas which are means to attaining such fruits,
 
@@ -108,7 +108,7 @@ Those who, 'abiding in Rajas' which produces greed for heaven etc., engage thems
 Those of Tamasic nature 'stoop down' into lower levels, as Tamas grows ever worse in them. They go 'downwards' i.e., to the lowest state among human beings, then to the condition of animals; then to that of worms; insects etc., then of immovable things, and even to the condition of shrubs and creepers, and ultimately to the condition of stones, wood, clod of earth, straw etc.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तामसाः तु जघन्यगुणवृत्तिस्था उत्तरोत्तर-निकृष्ट-तमोगुणवृत्तिषु स्थिता अधो गच्छन्ति – While those who have excess of quality of tamas would be firmly engaged in the activities which are of inferior quality and they successively keep performing inferior activities due to tamas and go down.
 

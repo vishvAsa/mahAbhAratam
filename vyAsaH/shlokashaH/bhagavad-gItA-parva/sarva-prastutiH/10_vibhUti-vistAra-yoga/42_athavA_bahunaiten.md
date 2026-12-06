@@ -46,7 +46,7 @@ title = "42 अथवा बहुनैतेन"
 अथ सङ्क्षेपाद् अपि सङ्क्षेपेण प्रधानाप्रधान-समस्त-विभूति-सङ्ग्रहम् आह -- **अथवा** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, बहुना एतेन ज्ञानेन तव किं प्रयोजनम् what is the use of this knowledge taught in detail to you. अहम् इदं कृत्स्नं जगत् विष्टभ्य Ruling over this entire world having brought it under control एकांशेन स्थितः I am present with a small part of MYSELF.
 
@@ -69,7 +69,7 @@ What is the use to you of this detailed knowledge taught by Me;
 विभूति-पर्यवसान-ज्ञान-रूपं प्रयोजनं न सिध्येद् इत्य् अभिप्रायेणाह -- **किं प्रयोजनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बहुना एतेन उच्यमानेन ज्ञानेन किं प्रयोजनम्? - What is the use of this knowledge that is going to be taught in more detail?
 
@@ -103,7 +103,7 @@ I sustain this universe with an infinitesimal fraction of My power - this univer
 स्तम्भनम् अत्र स्वैरान् निवारणं स्व-वशीकरण-रूपम् अधिष्ठानं वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदं चिदचिदात्मकं कृत्स्नं जगत् कार्यावस्थं कारणावस्थं स्थूलं सूक्ष्मं च स्वरूपसद्भावे, स्थितौ, प्रवृत्तिभेदे च यथा मत्संकल्पं न अतिवर्तेत, तथा मम महिम्नः अयुतायुतांशेन विष्टभ्य अहम् अवस्थितः - This entire world consisting of the sentient and non-sentients, in the causal s sentients, in the causal state as well as the state of effect, in the gross form tate as well as the state of effect, in the gross form and subtle form, in their getting their essential nature, sustenance and engaging in various functions, in all these I am supporting them with a ten thousandth part of MYSELF in such a way that they do not violate my WILL.
 
@@ -151,7 +151,7 @@ As said by Bhagavan Parasara: 'On an infinitesimal fraction of this energy, this
 इति कवि-तार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एकांशेन – The word एक indicates very very minute part and so commented as अयुतायुतांशेन. विष्टभ्य अहम् अवस्थितः – Means restraining or arresting. That means controlling them from being independent and making them to function a per HIS WILL. It can also mean making them being subservient to HIM. यथा उक्तं भगवता पराशरेण - 'यस्यायुतायुतांशांशे विश्वशक्तिरियं स्थिता ।' (वि. पु. 1-9-53) इति ।
 

@@ -121,7 +121,7 @@ He is free from desire and anger; desire is longing for objects not yet obtained
 तदधीनो ज्ञान-विशेष इह तच्-छब्देनोपचर्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्तरं ज्ञाननिष्ठस्य ततः अर्वाचीना अदूरविप्रकृष्टावस्था उच्यते
 

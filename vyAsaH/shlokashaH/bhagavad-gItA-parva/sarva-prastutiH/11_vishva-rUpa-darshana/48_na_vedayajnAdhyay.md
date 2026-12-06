@@ -72,7 +72,7 @@ title = "48 न वेदयज्ञाध्ययनैर्न"
 मनुष्यादि-सजातीयत्व-प्राकृतत्वादिरूपेणायथावस्थित-दर्शनम् एवेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भाष्यावतारिका – अनन्यभक्तिव्य तिरिक्तैः सर्वैः अपि उपायैः यथावद् अवस्थितः अहं द्रष्टुं न शक्य इति आह –
 
@@ -101,7 +101,7 @@ To the question – ‘why no one other than me has seen such form? Is it not po
 इत्य् उत्तर-ग्रन्थ-विरोधापत्त्या भक्तिमद्-अन्यत्व-मात्रं विवक्षितम् इत्याह -- **एकान्त-भक्ति-रहितेन केनापीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ऐकान्तिकात्यन्तिक-भक्तिरहितेन केन अपि पुरुषेण वेदयज्ञादिभिः केवलैः द्रष्टुं न शक्यः – means by anyone who is nyone who is without the devotion that rests in one and has single purpose, it is not possible to see ME directly with mere Veda, Yajna and others.
 
@@ -128,7 +128,7 @@ In this form, which represents My real nature, I cannot be realised by such mean
 इति श्रुत्या वेद-यज्ञादीनां भक्ति-द्वारा दर्शन-साधनत्व-प्रतीतेः कथमयं निषेध इति शङ्का-वारणाय **केवलैर्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथावदवस्थितः - Sloka says एवं रूपः न शक्य अहं नृलोके – If एवं रूपः is taken to mean अप्राकृतरूप, then HIS form being seen as such by all in Krishnavatara will not be reasonable. So यथावदवस्थितोऽहम् is the explanation with respect to Arjuna who has such bhakti. The form seen by Arjuna is
 

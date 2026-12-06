@@ -45,7 +45,7 @@ title = "20 न जायते"
 एतेन प्रतिज्ञा-मात्रत्व-शङ्का परास्ता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 This jeevaatman (ayam) at any point of time (kadaachit), is not born, and does not die (na jaayate, mriyate vaa). This aatman (ayam), having existed once (bhootvaa) again in the future (punah) cannot be told as not existing (na bhavitaa vaa na). The aatman is not born (ajah), is indestructible (nityah), exists as eka roopa always (shaashvatah) seen as new always, though beginningless (puraanah). Even if the body gets destroyed (hanyamaane shareere), the aatman does not get killed (na hanyate).
 
@@ -87,7 +87,7 @@ As the self is eternal for the reasons mentioned (above), and hence free from mo
 न तु देह-संयोग-वियोग-लक्षण-जनित-मरण-प्रतिक्षेपः क्रियत इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उक्तैरेव हेतुभिः - For the same reasons as told earlier. This is told to remove any doubts that whether there is पुनरुक्ति with respect to the sloka in कठोपनिषत् and whether there is प्रत्यक्षविरोध –
 
@@ -151,7 +151,7 @@ The statement 'Having come into being once, It never ceases to be' means that th
 अतः कल्पाद्य्-अन्तयोर् अपि ज्ञान-सङ्कोच-विकास-कर-देह-विश्लेष-संश्लेष-मात्रम् एव, न पुनः स्वरूपोत्पत्तिर् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नित्यत्वेन अपरिणामित्वात् – As Atman is अविनाशि, there is absolutely no विकार. Here ‘विनाश means पूर्वावस्थाप्रहाणरूप-नामान्तरभजन-अर्ह-अवस्थान्तरापत्तिः’. Just as a घट takes कपालावस्था. Getting ready to get into that state is its अपक्षय. The same द्रव्य is created as कपालावस्थद्रव्य. In the same way वृद्धि, परिणाम etc are to be cited. This is told as ‘मृत्तिकेत्येव सत्यम्’. This is being told in detail in ‘जातस्य हि ध्रु वो मृत्युः’. Thus by refuting विनाशित्व, जनन and others also (अर्थतः) stand refuted for the Atman. आत्मनो जननमरणादयः सर्व एव अचेतनदेहधर्मा न सन्तीत्युच्यते – The words ‘सर्व एव’ show that there is no पुनरुक्ति. The meaning of एव here is अपि. That is how पुनरुक्ति is absent is shown. Not only हन्तव्य त्व but also (अपि तु) जनन and others is the meaning. What is told in mula sloka as ‘हन्यमाने शरीरे’ is commented upon as ‘देहधर्माः’ and it indicates जनन, मरण and such usage (व्यवहारविषयः). The cause (हेतु) for it is because it is अचेतन. Arjuna was thinking that the Atman has जनन, मरण and such देहधर्मs as they are seen in प्रत्यक्ष and to him Krishna is teaching that the देहधर्मs such as जनन, मरण etc are not there in Atman. This
 
@@ -220,7 +220,7 @@ It is primeval; the meaning is that It existed from time immemorial; It is even 
 यद् वा सावयवानाम् अवयवाप्यायनादिना नवीकरणं स्यात्; अयं तु निरवयवत्वेनानवीकार्यतया पुरापि नव इत्य् उपपादितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुराणः पुरापि नवः सर्वदा अपूर्ववदनुभाव्य इत्यर्थः - The word नव shows आश्च र्यत्व. It is told later here as ‘आश्च र्यवत् पश्यति कश्चि देनम्’. Everytime the atma tatva is experienced as new. One cannot say I have experienced completedly now there is nothing more to it. Every experience of the atman is new experience is the meaning. Such is the nature of the atman.
 
@@ -241,7 +241,7 @@ Therefore, when the body is slain the self is not slain.
 इमम् अर्थम् अर्जुनस्य शङ्क्यमान-विषये निगमयतीत्य् अभिप्रायेणाह -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः शरीरे हन्यमाने न हन्यते अयम् आत्मा – For these reasons the Atman does not get killed when the body gets killed.
 

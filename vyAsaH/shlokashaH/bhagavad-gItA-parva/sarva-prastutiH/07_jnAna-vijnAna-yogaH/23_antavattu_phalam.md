@@ -50,7 +50,7 @@ The men of 'small understanding' means those whose understanding is poor, who wo
 अल्प-मेधस्त्वाद् एव तत्-फलस्याप्य् अल्पत्वं सिद्धम् इति कृत्वा -- **अल्पम् अन्तवच् च भवतीत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषाम् अल्पमेधसाम् - अल्पबुद्धीनाम् इन्द्रादिमात्रयाजिनां तदाराधनफलं अल्पम् अन्तवत् च भवति – For the dull minded ones means those who worship only the gods such as indra and others, the benefits obtained from such worship will be meager and having an end too.
 
@@ -72,7 +72,7 @@ Why; The worshippers of divinities like Indra go to the divinities.
 अथवा मनुष्यादि-सह-पठित-कर्म-वश्य-देव-जाति-विशेष-पर इत्य् अभिप्रायेण -- **इन्द्रादीन् देवांस् तद्-याजिन** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुतः? देवान् देवयजो यान्ति - यत इन्द्रादीन् देवान् तद्याजिनो यान्ति – Why? Those wh Why? Those who worship Indra and other gods would attain those respective gods only.
 
@@ -96,7 +96,7 @@ And Indra and other divinities possess limited joy and live only for a limited t
 तत इन्द्रादि-भोगस्य परिमित-स्वरूपत्वात् परिमित-काल-वर्तित्वाच् च तत्-समानस् तद्-उपासक-भोगो ऽपि तथा-विध एव भवेद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इन्द्रादयो हि परिच्छिन्नभोगाः परिमितकालवर्तिनश्च । ततः तत्सायुज्यं प्राप्ताः तैः सह प्रच्यवन्ते – Indra and other gods are all endowed with limited enjoyments only and they also live for a limited period of time. or a limited period of time.
 
@@ -144,7 +144,7 @@ but My devotees, knowing that their acts are of the nature of My worship, renoun
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मद्भक्ता अपि तेषाम् एव कर्मणां मदाराधनरूपतां ज्ञात्वा परिच्छिन्नफलसङ्गं त्यक्त्वा मत्प्रीणनैकप्रयोजनाः माम् प्राप्नुवन्ति; न च पुनर्निवर्तन्ते । '। '। '। 'मामुपेत्य तु कौन्तेय पुनर्जन्म नविद्यते' (8 ' (8-16) इति हि वक्ष्यते – Those who are also my devotees, having known the fact that the very same karmas or rituals are of the form of my worship only, having given up attachment to those limited benefits attain ME only contemplating that the main benefit is to please ME only; and do not revert back. It is going to be said later as, ‘Hey Son of Kunti, after having attained ME, there will be no re-birth’. birth’.
 

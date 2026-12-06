@@ -46,7 +46,7 @@ There is no limit to the divine and auspicious manifestations of My will to rule
 "विभूतीर् आत्मनः शुभाः" \[10।19\] इति ह्य् उपक्रान्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परन्तप Hey Arjuna, मम दिव्यानां विभूतीनाम् अन्तः नास्ति there is no end to my auspicious vibhutis. मया एषः विभूतेः विस्तरस्तु उद्देशतः प्रोक्तः The expanse of my vibhutis were taught only briefly by ME. मम दिव्यानां कल्याणीनां विभूतीनाम् अन्तो न अस्ति । एष तु विभूतेः विस्तरो मया कैश्चि द् कैश्चि द् उपाधिभिः संक्षेपतः प्रोक्तः ।
 

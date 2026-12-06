@@ -47,7 +47,7 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 प्राग्-उक्त-निद्रादि-रूप इहायम् अभिप्रेतः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अप्रकाशः True knowledge not arising अप्रवृत्तिश्च keeping quiet प्रमादः not knowing the damage done by not performing what ought to be done or performing prohibited acts मोह एव च and wrong knowledge or delusion एतानि all these कुरुनन्दन Hey Arjuna, तमसिविवृद्धे जायन्ते happen when the quality of tamas has become high suppressing satva and rajas.
 
@@ -72,7 +72,7 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 **अप्रवृत्तिश् च** प्राग्-उक्तम् आलस्यम् इत्याह -- **स्तब्धतेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अप्रवृत्तिः च - स्तब्धता – Not engaging in any action or keeping quiet due to laziness basically. basically.
 
@@ -95,7 +95,7 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 मोह-प्रमादाव् अपि हि ताव् एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रमादः अकार्यप्रवृत्तिफलम् अनवधानम् – Being ignorant of the fact that engaging in prohibited acts would yield unwanted results.
 

@@ -41,7 +41,7 @@ title = "34 अकीर्तिञ् चापि"
 अकीर्तिर् इह दुष्कीर्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अकीᳺत चापि भूतानि कथयिष्यन्ति तेऽ याम् तेऽव्य ।  
 संभावितस्य चाकीर्तिः मरणादतिरिच्यते ॥ 34 ॥
@@ -79,7 +79,7 @@ You will then incur not merely the loss of all happiness and honour but will be 
 अपि-शब्दान्वय-बलाच् चोक्तं **समर्थान्य् असमर्थान्य् अपीत्यादि**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 –
 

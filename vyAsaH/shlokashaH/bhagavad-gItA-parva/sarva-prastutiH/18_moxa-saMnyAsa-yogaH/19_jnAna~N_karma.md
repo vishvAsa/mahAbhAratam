@@ -43,7 +43,7 @@ title = "19 ज्ञानङ् कर्म"
 करणं तु कर्मानुप्रविष्टत्वान् न पृथग् विभजिष्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.19 18.19
 
@@ -73,7 +73,7 @@ The knowledge of action which ought to be done, the act to be performed, and the
 **गुण-कार्य-गणन** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कत कर्मविषयं कर्तव्य कर्मविषयं ज्ञानम्, - Knowledge of the karma that has to be performed,
 
@@ -103,7 +103,7 @@ Listen about these, which are differentiated according to the Gunas.
 **यथावत्** इति विवक्षितं प्रकारम् आह -- **गुणतो भिन्नानीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथावत् शृणु तानि अपि - तानि गुणतो भिन्नानि ज्ञानादीनि यथावत् शृणु – listen from ME as s isisisis – means listen from ME about that knowledge and others which exist differently based on Gunas with attention.
 

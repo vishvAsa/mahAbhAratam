@@ -45,7 +45,7 @@ title = "06 द्वौ भूतसर्गौ"
 ॥16.6॥ स्वरूपादिभिः समेषु सर्वेष्व् आत्मसु दैवासुर-विभागस्य किं निदानम् इति शङ्कां सविशेषानुवादेन परिहरन्न् अत्यन्त-परिहर्तव्यत्व-ज्ञापनाय प्रसक्तस्यासुर-वृत्तान्तस्य विस्तरम् उपलक्षयति -- "**द्वौ भूत-सर्गौ**" इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्मिन् लोके In this world, दैव आसुर एव च द्वौ भूतसर्गौ two types of creations are present namely daiva and aasura. पार्थ Hey Arjuna, दैवः विस्तरशः प्रोक्तः The nature of daiva was told in detail. आसुरं मे शृणु now listen to the aasura svabhaava from ME.
 
@@ -70,7 +70,7 @@ In this world of works, there are 'two tpyes' of created beings who perform acti
 कर्म-लोक-विवक्षया वा **अस्मिन्** इति विशेषणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्मिन् कर्मलोके कर्मकराणं भूतानां सर्गौ द्वौ - द्विविधौ, दैवः च आसुरः च इति – In this karmaloka, the creation of beings who have performed karma is of two types d karma is of two types – daiva and aasura.
 
@@ -98,7 +98,7 @@ Creation is production. By the force of old Karma of the nature of good and evil
 सर्ग-शब्दस्य स्वभाव-परत्वं सृज्यमान-परत्वं चाप्रसिद्धत्वाद् अनादृत्य प्रसिद्ध-सृष्टि-परत्वेन व्याख्यातम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्गः - उत्पत्तिः, प्राचीन-पुण्यपापरूप-कर्मवशात् भगवदाज्ञानुवृत्ति तद्विपरीतकरणाय उत्पत्तिकाले एव विभागेन भूतानि उत्पद्यन्ते इत्यर्थः – sarga means creation. Due to the ageold karmas of the form of good and bad deeds, in order to engage in karmas that are as per the orders of Bhagavan and karmas contrary to that, beings are born with the division of deva and asura decided at the time of birth itself.
 
@@ -130,7 +130,7 @@ Of these, the divine destiny has been told at length. For the purpose of working
 "**अभयं सत्त्व-संशुद्धिः**" \[16।1\] इत्यादिकं प्राग् विस्तरेणोक्तस्य सङ्ग्रहणम् इत्य् अभिप्रायेण कर्म-योगादि-ग्रहणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र दैवसर्गो विस्तरशः प्रोक्तः – Among them, the creation of b Among them, the creation of beings having daivee prakruti was told by eings having daivee prakruti was told by me in detail.
 
@@ -162,7 +162,7 @@ To follow what conducts leads to the creation of demons - listen about that cond
 अतो ऽत्र सावधानो भवेत्य् अभिप्रायेण **शृणु** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 असुराणां सर्गः च यदाचारार्थः, तम् आचारं मे शृणु - मम सकाशात् शृणु – Now listen to the creation of asuras – means the conduct that they are to adopt, listen about them from ME is the meaning. When all individual selves are equal in respect of essential nature etc. what is the cause of this division of deva and asura at the timeof birth is explained as प्राचीनपुण्यपापरूपकर्मवशात्. And aasura prakruti is going to be told in detail as that is what is abundant in the world and that is to be got rid of.
 

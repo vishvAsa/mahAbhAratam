@@ -52,7 +52,7 @@ title = "03 सत्त्वानुरूपा सर्वस्य"
 यद्-विषय-रुचि-जनक-वासनोत्तम्भक-सत्त्वादि-युक्तम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.3 17.3
 
@@ -88,7 +88,7 @@ The term Sattva covers here body, senses etc., already mentioned.
 सामग्री-मध्य-पातिषु तत्र-तत्रान्यतम-निर्देशो नानुपपन्न इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत्त्वशब्दः पूर्वोक्तानां देहेन्द्रियादीनां प्रदर्शनार्थः – The word sattva here is indicative of body, senses and others also told earlier.
 
@@ -112,7 +112,7 @@ Man consists of faith, viz., is the product of his faith.
 छ्रद्धा-फलान्वय-विवक्षया विकारार्थत्वम् आह -- **श्रद्धा-परिणाम** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – This purusha is shraddhaa maya means is the product of shraddha.
 
@@ -138,7 +138,7 @@ Of whatever faith he is, viz., with whatever faith a man is possessed, that veri
 एतेन "**स एव सः**" इत्य् अत्र विधेय-भेदाभावात् पुनरुक्ति-शङ्का ऽपि परिहृता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यो यच्छ्रद्धः
 - यः पुरुषो यादृश्या श्रद्धया युक्तः, - Whatever is one’s shraddhaa – means whatever kind of shraddha one has,
@@ -166,7 +166,7 @@ The purport is this: If the person is associated with faith in auspicious acts h
 फल-भेद-बुभुत्सया ह्य् अत्र प्रश्नोदय इति च भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुण्यकर्मविषये श्रद्धायुक्तः चेत्, पुण्यकर्मफलसंयुक्तः भवति – If a person has faith and urgency with respect to meritorious deeds, he will acquire the fruits of those meritorious deeds.
 

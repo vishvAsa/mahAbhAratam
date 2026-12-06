@@ -72,7 +72,7 @@ title = "13 पञ्चैतानि महाबाहो"
 यथा पञ्जर-शकुन्त-पोषणादिकं तत्-सुखादिकं च सार्वभौमस्य शेष-भूतं; तथाऽत्रापीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.13 18.13
 
@@ -149,7 +149,7 @@ The fact that everything is subservient to Paramatman and that he engages everyt
 वक्ष्यमाणानां पञ्चानां यथा-दर्शनं विविक्ते हेतु-भावे मनः-समाधान-विधानार्थम् इदम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स्वलीलाप्रयोजनाय कर्माणि आरभते – Everything whether seen or unseen fruits are all under control of Paramatman’s leela. That was told as लोकवत्तु लीलाकैवल्यम् (वे.सू. 2-1-33). अतो जीवात्मगतं क्षुन्निवृत्त्यादिकम् अपि फलं - तत्साधनभूतं च कर्म परमपुरुषस्य एव - Because it is enjoined in shastra that all shaastreeya karmas are to be performed as परमपुरुषs समाराधन, whorship of
 
@@ -202,7 +202,7 @@ But the understanding according to the Vedas (Vaidiki-buddhi) is that the Suprem
 उपकरणं विवक्षित-कार्यार्थतयोपात्तः परिकरः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति – The buddhi which is vaidikee – that is follows what is told in Vedas, decides fi that is follows what is told in Vedas, decides firmly that Paramatman only is the doer rmly that Paramatman only is the doer having body, senses, praana and Jivatman as instruments.
 

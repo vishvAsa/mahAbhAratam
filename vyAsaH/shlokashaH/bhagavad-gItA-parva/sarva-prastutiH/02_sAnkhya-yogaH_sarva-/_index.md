@@ -11,7 +11,7 @@ title = "+०२ साङ्ख्य-योगः सर्व-"
 Yogī S. Pārthasārathi Aiyangār.
 </details>
 
-<details><summary>नरसिंहन् (En) - अवतारिका</summary>
+<details><summary>नरसिंहः (En) - अवतारिका</summary>
 
 अथ द्वितीयोध्यायः
 

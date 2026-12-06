@@ -62,7 +62,7 @@ The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond th
 **त्रिगुणेति** विशेषणात् परम-व्योम्नः शुद्ध-सत्त्व-मयत्व-सूचनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नभःस्पृशं One who has touched the divine Vaikuntha, दीप्तम् has divine radiance, अनेकवर्णं of many colours, व्यात्ताननं having mouths open widely, दीप्तविशालनेत्रं having broad blazing eyes त्वां दृष्ट्वा having seen you who are such, प्रव्य थितान्तरात्मा my mind is filled with fear. विष्णो Hey Vishnu, धृति न विन्दामि I am unable to support myself शमं च and do not have peace of mind too. नभःशब्दः, ', 'तदक्षरे परमे व्योमन्' (महा. 1-2) 'आदित्यवर्णं तमसः परस्तात्' (श्वेश्वे. उ. 3-8,
 
@@ -109,7 +109,7 @@ This can be understood as implied in the statement that 'the form touches the Su
 अतः प्रकृति-पुरुषादि-सर्वाश्रय-वेषेण नभस्-स्पृक्त्वोक्तिः प्राकृत-व्योम-स्पर्शित्व-विषयेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सविकारस्य प्रकृतितत्त्वस्य पुरुषस्य च सर्वावस्थस्य, कृत्स्नस्य आश्रयतया नभः स्पृशम् इति वचनात्, - bec because ause Bhagavan is addressed as नभः स्पृशम् – as HE is the support of everything including the Reality of Matter which is ever changing and the individual selves existing in all states such as baddha, mukta or jagrat, svapna and so on.
 
@@ -141,7 +141,7 @@ This can be understood as implied in the statement that 'the form touches the Su
 अचेतने ऽप्य् अन्तःकरणे भीति-व्यपदेशश् चेतनत्वारोपेण भीत्य्-अतिशय-द्योतनार्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ’ (11 ’ (11-20) इति पूर्वोक्तत्वात् च – This is how it is because it was told earlier as ‘the entire space of dyuloka and prithivi loka is pervaded’.
 
@@ -191,7 +191,7 @@ O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in
 **अति-मात्रं** महा-परिमाणम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विष्णो – व्यापिन् । सर्वव्यापिनम् अत्यद्भुतम् अतिघोरं च त्वां दृष्ट्वा प्रशिथिल-सर्वावयवो व्याकुलेन्द्रियः च भवामि इत्यर्थः – Hey Vishno, the All Pervading, beholding you the pervading everything, of incomparable magnitude, most marvelous, most terrifying, all my limbs are weakened and organs are agitated. That is the meaning.
 

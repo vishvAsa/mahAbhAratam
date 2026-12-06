@@ -59,7 +59,7 @@ title = "16 द्वाविमौ पुरुषौ"
 इत्यादिकम् अभिप्रेतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः मत्त एव सर्ववेदानां सारभूतम् अर्थं शृणु –
 
@@ -93,7 +93,7 @@ Of the two, the Persons designated by the term 'perishable' (Ksara) are beings c
 बद्धात्मनां स्वरूपतो भेदाभावे सर्व-दुःख-सुख-प्रतिसन्धानं सर्वेषां स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् इतिहासपुराण-धर्मशास्त्र-उपबृह्मित-साङ्गवेद वेद्यः परब्रह्मभूतो नारायणः,:,:, निखिलहेयप्रत्यनीकः,:,:, सकलेतर विलक्षणः,:,:, अपरिच्छिन्नज्ञानानन्दैकस्वरूपः,:,:, स्वाभाविकानवधिक-अतिशय-असंख्येय कल्याणगुणगणाकरः,:,:, स् वसङ्कल्पानुविधायिस्वसङ्कल्पानुविधायि स्वरूपस्थितिप्रवृत्तिभेद चिदचिद्वस्तुजातः,:,:, अपरिच्छेद्यस्वरूपस्वभाव अनन्तमहाविभूतिः नानाविध-अनन्त-चेतनाचेतनात्मकप्रपञ्च-लीलोपकरणः इति प्रतिपादितम् ।
 
@@ -147,7 +147,7 @@ That which is the 'imperishable' (Aksara) is called 'unchanging' (Kutastha), thi
 तथा च कूटवत् तिष्ठतीति कूटस्थ इति व्युत्पत्तिर् अपि सूचिता। साधारणाकारत्वम् एवात्र कूट-सादृश्यम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अक्षरशब्दनिर्दिष्टः कूटस्थः, अचित्संसर्गवियुक्तः, स्वेन रूपेण अवस्थितो मुक्तात्मा – One who is addressed by the word Akshara is KuTastha: - means being dissociated from matter and existing in his own true rom matter and existing in his own true form, who is the liberated Self.
 
@@ -184,7 +184,7 @@ Here also the designation of the term in singular (as expressing a generic class
 उक्तार्थे हेत्व्-अभिप्रायेण मुक्तात्म-बहुत्वं स-प्रमाणम् आह -- **पूर्वम् अनादौ काल** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्र अपि एकत्वनिर्देशः अचिद्वियोगरूपैकोपाधिना अभिहितः – Even in the case of Akshara, the use of word Purusha in singular is because of the one form of being detached from the limiting adjunct of e one form of being detached from the limiting adjunct of matter which is common to all the liberated selves.
 

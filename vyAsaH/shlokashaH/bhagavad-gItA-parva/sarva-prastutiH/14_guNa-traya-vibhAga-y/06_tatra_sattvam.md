@@ -58,7 +58,7 @@ title = "06 तत्र सत्त्वम्"
 आवरण-स्वभाव-रहितानाम् अप्य् आकाश-वाय्वादीनां न प्रकाशकत्वम् इत्य् अत्राह -- **प्रकाश-सुख-जननैकान्त-स्वभावतयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 14.6 loka 14.6
 
@@ -105,7 +105,7 @@ nature of objects. That is the effect of satva. Swamy deshikan says, even the kn
 आमयाख्य-कार्य-निषेधो ऽत्र फलतस् तद्-विपरीत-कार्यान्तर-विध्यभिप्रायेणेत्याह -- **अरोगता-हेतुर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकाशो - वस्तुयाथात्म्यावबोधः, - प्रकाश means enlightening the real nature of substances.
 
@@ -135,7 +135,7 @@ The Guna, called Sattva, however, binds the self by attachment to happiness and 
 बन्धावान्तर-व्यापारत्वम् इह विवक्षितम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एष सत्त्वाख्यो गुणो देहिनम् एनं सुखसङ्गेन ज्ञानसङ्गेन च ब᳔ाति ब᳔ाति ब᳔ाति – This quality called satva binds the embodies self through attachment to happiness and attachment to knowledge.
 
@@ -168,7 +168,7 @@ When attachment to knowledge and happiness is born, one engages oneself in secul
 "न काङ्क्षे विजयम्" \[1।31\] इत्यादिवद् अतस् तव न सङ्ग इत्य् अभिप्रायेणा**नघ**-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानसुखयोः सङ्गे हि जाते तत्साधनेषु लौकिकवैदिकेषु प्रवर्तते – Because only when one gets attached to knowledge and happiness, one starts to engage in their means which are लौकिक-वैदिक कार्यs s - wordly and Vedic activities.
 

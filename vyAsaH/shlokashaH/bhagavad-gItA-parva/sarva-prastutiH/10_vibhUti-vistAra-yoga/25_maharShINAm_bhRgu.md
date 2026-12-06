@@ -50,7 +50,7 @@ title = "25 महर्षीणाम् भृगुरहम्"
 ॥10.25॥ "देवर्षीणां" \[10।26\], "मुनीनाम्" \[10।37\] इत्यादेर् वक्ष्यमाणत्वाद् अत्र महच्-छब्देन विशेषणाच् च **महर्षीणाम्** इति ऋषि-गण-विशेषो विवक्षित इत्य् अभिप्रायेण **मरीच्यादीनाम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महर्षीणां Among Maharshis भृगुरहं I am Bhrugu maharshi. गिराम् Among words एकम् अक्षरम् अस्मि I am the Pranava which has one syllable. यज्ञानां जपयज्ञोऽस्मि Among Yajnas, I am the Japayajna. स् थावराणां हिमालयः Among mountains I am the Himalaya. महर्षीणां मरीच्यादीनां भृगुः अहम् । अर्थाभिधायिनः शब्दा गिरः, तासाम् एकाक्षरं प्रणवः अहम् अस्मि । यज्ञानाम् उत्कृष्टो जपयज्ञः अस्मि । पर्वतमात्राणां हिमवान् अहम् ।
 
@@ -79,7 +79,7 @@ Words are sounds that convey meaning. Of such words, I am the single-lettered wo
 अर्थाभिधायिषु प्रणवस्योत्कर्षः सर्वोत्कृष्टार्थाभिधायित्वादिना, "शङ्कुना पर्णानाम् इव सर्वासां वाचां प्रणवेन सन्तृण्णत्व"-श्रुतेश् च \[छां.उ.2।23।3\]।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्थाभिधायिनः शब्दा गिरः, तासाम् एकाक्षरं प्रणवः अहम् अस्मि – Meaning of गिराम् is not mere sound. Becaue such usage is not seen in respect of sound made by Ocean etc. That is told as घोष –
 
@@ -131,7 +131,7 @@ Of the sacrifices, I am the sacrifice of Japa (sacred formula silently repeated)
 इति विधुरादेर् अपि सिद्धि-हेतुत्वाच् च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यज्ञानाम् उत्कृष्टो जपयज्ञः अस्मि – The Japayajna is superior among all yajnas as told by manu, विधियज्ञाज्जपयज्ञो विशिष्टो दशभिर्गुणैः (मनु. 2-85). And Manu says, कुर्यात् घृतपशुं संख्येसङ्गे कुर्यात्पिष्टपशुं तथा । न त्वेव तु वृथा हन्तुं पशुमिच्छेत् कथंचन (मनु. 5- 37). In Bharata, पशुयज्ञैः कथं हिस्रैः मादृशो यष्टुमर्हति (म.भा.मो.175-34), हिसात्मकैस्तु किं तस्य यज्ञैः कार्यं महात्मनः । प्रस्वापे च प्रबोधे च पूजितो येन केशवः ॥
 
@@ -160,7 +160,7 @@ Of immovables or mountains, I am the Himalaya.
 पर्वत-विशेषाणां पूर्वम् उक्तत्वात् (23), वृक्षाणां वक्ष्यमाणत्वाच् च (26), तद्-उभय-व्यवच्छेदार्थं हिमवतः शैल-राजत्व-प्रसिद्ध्य्-अनुरोधार्थं चोक्तं -- **पर्वत-मात्राणाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पर्वतमात्राणां हिमवान् अहम् – Himavan is well known as king among mountains and since वृक्षs are going to be told and शिखरिs were already told, it is commented as पर्वतमात्राणाम्.
 

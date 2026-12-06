@@ -59,7 +59,7 @@ Those pleasures which result from the contact of sense objects with the senses, 
 संस्पर्शजत्वात् पर-लोके ऽपि दुःख-योनित्वं स्वध्यवसानम् इत्य् एव-काराभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्राकृतस्य भोगस्य सुत्यजतामाह –
 
@@ -134,7 +134,7 @@ He who knows what they themselves are, i.e., know themselves as Atman, will not 
 उक्तं च तुष्टि-प्रकरणे साङ्ख्यैर् अपि -- "बाह्या विषयोपरमात् पञ्च" \[सां.का.50\] इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भोगदोष – as it is said, न जातु कामः कामानामुपभोगेन शाम्यति । हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते (वि. 4-10- 22) – sensual enjoyments never get satisfied and the more one indulges in them the more the cravings for them just like a fire which only increases as more fuel is added to it. All these normally involve परहिसा or violence in some way and so all the grief coming from enjoyments here and in other worlds are all हिसादोषs. All these five types of defects can be known directly by everyone and even if they are continuing from beginningless time, ought to be given up by one. Abstinence from sense objects is possible when one understands the defects in them. This is also told in सांख्य कारिका -50 as बाह्या विषयोपरमात्पञ्च च नव तुष्टयो अभिमताः । They teach nine forms of contentments out of which five are due to abstinence from sense objects by seeing the defects in them.
 

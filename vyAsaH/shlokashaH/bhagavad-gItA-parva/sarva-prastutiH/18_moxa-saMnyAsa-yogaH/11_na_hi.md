@@ -41,7 +41,7 @@ title = "11 न हि"
 "**न हि**" इति श्लोकेन निगम्यत इत्याह -- **तद् आहेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.11 18.11
 
@@ -73,7 +73,7 @@ It is impossible for one who has a body and has to nourish it. 'to abandon actio
 **शक्यम्** इति त्यजन-परत्वान् नपुंसकत्वैकत्वे; सामान्य-रूप-विवक्षणाद् वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न हि देहभृता - ध्रियमाणशरीरेण – dehabhrutaa means one who is supporting the body,
 
@@ -98,7 +98,7 @@ for eating, drinking etc., reired for nourshing the body and other acts connecte
 "तद्-अनुबन्धिनो ऽर्थार्जनादयो भवन्तु लौकिकानि किं शास्त्रीयैः" इत्य् अत्राऽऽह -- **तद्-अर्थं चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्माणि अशेषतः त्यक्तुं शक्यम्, - it is not possible to abandon karmas completely.
 
@@ -126,7 +126,7 @@ He who has given up the fruits of the five great sacrifices, is said to have ren
 **अभिधीयते** इत्य् अस्य "कैः" इत्य् आकाङ्क्षा-शमनाय "**त्यागेनैके**" इत्यादि-श्रुत्य्-उपपादनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 8 8-14) इत्यादि शास्त्रेषु त्यागी इति अभिधीयते – And one who has renounced the desire for fruits in those mahayajna and other karmas, he is only told as tyaagi in ‘some attained moksha only through tyaaga’.
 
@@ -155,7 +155,7 @@ Renunciation of fruits of actions is illustrative; it implies much more. It impl
 प्रक्रान्त-निगमन-परत्वेन प्रदर्शनार्थतां द्रढयति -- **त्रिविध** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 फलत्यागी इति प्रदर्शनार्थः, फलकर्तृत्वकर्मसङ्गानां त्यागी इति, ', 'त्रिविधः संप्रकीर्तितः' इति प्रक्रमात् – here what is said as phalatyaagi is just indicative. It implies renunciation of phala, kartrutva and sanga becau because it was begun as ‘tyaaga is explained as of three kinds‘. se it was begun as ‘tyaaga is explained as of three kinds‘.
 

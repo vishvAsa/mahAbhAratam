@@ -58,7 +58,7 @@ This person who has fallen away from Yoga is borne on towards Yoga alone by his 
 **पार्थ--कुरुनन्दन**-शब्दाभ्याम् उभय-कुल-शुद्ध्यादि-सूचकाभ्याम् अर्जुनस्यापि "**शुचीनां श्रीमताम्**" इत्याद्य् अन्वयः सूचितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 44 – second half
 
@@ -88,7 +88,7 @@ Even a person, who has not engaged in Yoga but has only been desirous of knowing
 यद् वा कर्म-योग उपक्रमो यस्यात्म-साक्षात्कार-रूपस्य योगस्य स तथोक्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अप्रवृत्तयोगो योगे जिज्ञासुः अपि ततः चलितमानसः पुनरपि ताम् एव जिज्ञासां प्राप्य कर्मयोगादिकं योगम् अनुष्ठाय शब्दब्रह्म अतिवर्तते - One who has not started to practice Yoga and one who is interested in realizing the nature of the Self through practice of Yoga – even they get distracted and turn away from such thoughts, will again get that same desire and will practice Yoga which has beginning in Karmayoga and then transcends ends शब्दब्रह्म - this world of Prakruti.
 
@@ -163,7 +163,7 @@ The meaning is that having been liberated from the bonds of Prakrti, he attains 
 इत्यादिकम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मयोगादिकं योगम् अनुष्ठाय – Meaning of कर्मयोगादिकम् in Bhashya is karma yoga, Jnanayoga etc. Or, the karmayoga which is the starting phase of Yoga which leads to आत्मावलोकन. शब्दब्रह्म अतिवर्तते । शब्दब्रह्म – देव मनुष्य पृथिव्य न्तरिक्ष स्वर्गादि शब्दाभिलापयोग्यं ब्रह्म - प्रकृतिः, प्रकृतिबन्धाद् विमुक्तो देवमनुष्यादिशब्दाभिलापानर्हं ज्ञानानन्दैकतानम् आत्मानं प्राप्नोति इत्यर्थः – The meaning of शब्दब्रह्म is to be understood according to context. Here ब्रह्म does not mean परब्रह्म as it is qualified by शब्द and the aspect of अतिवर्तते would not be proper too. It is also not about जीवात्मा or वेद due to the same reason, though in other contexts the word ब्रह्म might mean any of these. शब्दब्रह्म might mean
 

@@ -41,7 +41,7 @@ title = "25 अव्यक्तोऽयमचिन्त्योऽयम�
 **अव्यक्तः** इति श्लोकं व्याख्याति -- **छेदनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 This aatman (ayam) cannot be established from pramaanaas as an object which is seen (avyakto), cannot be established by inference (ayam achintyah). This aatman is said to be incapable of undergoing change (ayam avikaaryah uchyate). Therefore (tasmaat), knowing this aatman from the shaastraas (enam viditvaa enam) do not grieve for the aatman's sake (anushochitum na arhasi).
 
@@ -79,7 +79,7 @@ The self is not made manifest by those Pramanas (means of knowledge) by which ob
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 छेदनादियोग्यानि वस्तूनि यैः प्रमाणैः व्य ज्यन्तेव्य ज्यन्ते तैः अयम् आत्मा न व्य ज्यतेव्य ज्यते इति अव्य क्तः अव्य क्तः – Removing any doubts that Atman can be inferred as told in previous sloka also, the answer to all the objections are given by this bhashya that Atman cannot be seen by those प्रमाणs by which the objects which can be cut, burnt, wet, dried etc can be seen/known. So Atman is called अव्य क्त. अतः छेद्यादिविसजातीयः – For that reason only he is of a different class than those objects which can be cut etc. The body and others are known to be possible of getting cut etc. Atman is not known like that. Atman is known only as ‘I know’ – ‘जानामि इत्यादिरूपेणैव उपलम्भः’. Other aspects of the Atman such as नित्यत्व, अणुत्व, ज्ञानस्वरूपत्व, शेषत्व etc are known only from Shastra and hence he can never be known by any other means used for knowing achetana vastu.
 
@@ -133,7 +133,7 @@ It is inconceivable, being different in kind from all objects. As It does not po
 भूल-शैथिल्यम् +++(मूल-शैथिल्यम्)+++ उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अचिन्त्यः च सर्ववस्तुविजातीयत्वेन तत्तत्स्वभावयुक्तया चिन्तयितुम् अपि न अर्हः – Atman being of a different class compared to any other object, he cannot be even thought of as having such nature as those objects which are sensed by sense organs. Atman by nature is consciousness and the achetana dravya is inert and belongs to a different जाति. So it is told सहेतुकं सप्रकारं – the reason हेतु is it is of a different class from all other tattvas and the so it cannot be thought of as having the nature of those tattvas – such as akasha, vayu, tejas, prithivi or jala – a tejas dravya has a form and can be seen but Atman is not so, vayu has sparsha but Atman does not have and so on. So Atman cannot be thought of as having the nature of these tattvas as it is of a different
 
@@ -168,7 +168,7 @@ Therefore, It is unchanging, incapable of modifications.
 तत्-परिहारकं प्रत्ययार्थं विवृणोति -- **विकारानर्ह** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः च अविकार्यः विकारानर्हः - For that reason only he does not undergo any changes. The अचेतन is all the time undergoing changes – सततविक्रिया – prakruti, mahat, ahankara, akasha tattva, vayu tatva, agni tatva etc and pancha bhutas made of these tatvas after panchikarana and then bhautika padarthas etc. Seed, tree, cotton, thread, cloth, gets burnt/destroyed, gets deteriorated and merges into pancha bhutas etc and in this way, the achetana is all the time undergoing changes in its essential nature itself while the Atman does not undergo any change and is
 
@@ -197,7 +197,7 @@ So knowing this self to be possessed of the above mentioned alities, it does not
 **अर्हसि** -- आत्म-वेदिनस् ते शोक-योग्यतैव न स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्माद् उक्त्तलक्षणम् एनम् आत्मानं विदित्वा तत्कृते न अनुशोचितुम् अर्हसि – So having known such an Atman as established, you should not grieve with respect to it. The भाव is that ‘Arjuna, you who know the nature of the Atman, do not deserve to grieve on its account’ – आत्मवेदिनस्ते शोकयोग्यता एव न स् यात् is implied here.
 

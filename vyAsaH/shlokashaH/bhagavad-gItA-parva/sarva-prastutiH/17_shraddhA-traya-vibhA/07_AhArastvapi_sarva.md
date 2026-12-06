@@ -62,7 +62,7 @@ title = "07 आहारस्त्वपि सर्वस्य"
 आहारस्य सत्त्वस्य चात्र रजस्-तमो-राहित्यं शुद्धिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.7 17.7
 
@@ -95,7 +95,7 @@ Even the food which is dear to the host of all beings is of three kinds because 
 इति प्रागुक्त-चातुर्विध्याविरोधाय चतुर्विधे ऽप्य् एतद्-गुण-कृत-त्रैविध्यम् इहोच्यत इत्य् अभिप्रायेणाऽऽह -- **सत्त्वादि-गुण-त्रयान्वयेने**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विशेषं प्रपञ्चयति – Bhashya says प्रपञ्चयति – which shows there is no repetition पुनरुक्ति – as it is detailed explaination that is done now.
 
@@ -118,7 +118,7 @@ Sloka
 Similarly, sacrifices also are of three kinds. So too austerity and charity.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा एव यज्ञः अपि त्रिविधः, तथा तपो दानं च – And in the same way Yajna is also of three kinds and also tapas and daana.
 
@@ -142,7 +142,7 @@ Listen about this distinction, which is being described, about foods, sacrifices
 गुणानां स्व-विशिष्टानुभव-जनित-वासना-द्वारा स्वानुरूप-विषय-रुचि-जननात् तत्तद्-आहाराणां तत्तद्-गुण-विशिष्ट-प्रियत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – Listen to these differences that will be taught now in food, yajna, tapas and daana based on the different gunas, satva, rajas and tamas.
 

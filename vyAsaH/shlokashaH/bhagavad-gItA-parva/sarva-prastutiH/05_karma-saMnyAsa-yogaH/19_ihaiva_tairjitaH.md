@@ -52,7 +52,7 @@ Between these verses the Vulgate reads the 10th verse of Ch. VI of the present e
 समदर्शिनां प्रशंसा क्रियते -- **इहैवेति** श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 येषां मनः Those whose mind साम्ये स्थितं is established in the perception of the similarity of Selves तैः सर्गः by them, this samsara is इहैव जितः won over during the time of practicing or execution of the means itself (साधनानुष्ठानकाल). निर्दोषं while devoid of the defect of being enjoined with prakruti, ब्र ह्म समम् the Selves are mutually similar. तस्मात् Due to that reason only ते ब्रह्मणि स्थिताः they are established in the Self.
 
@@ -85,7 +85,7 @@ By those whose minds rest in ealness with regard to all selves in the aforesaid 
 निरुपाधिकात्म-स्वरूपं ज्ञानैकाकारतया समम् इति पूर्व-भाष्योक्त-प्रकारेणेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इह एव - साधनानुष्ठानदशायाम् एव – Though it may mean in this world, it is more appropriate to relate to the specific state of the karmayogins and so bhashya is highlighting the state of practice of means.
 
@@ -125,7 +125,7 @@ If they are fixed in the eality of all selves, they verily abide in Brahman. The
 ब्रह्म-शब्दो ऽत्र शुद्धात्मनि ब्रह्म-साम्यात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मसाम्ये स्थिताः चेद् ब्रह्मणि स्थिता एव ते । ब्रह्मणि स्थितिः एव हि संसारजयः; – A doubt may arise here – Is it no that being established in the Self alone is winning over संसार and not being established in the perception of similarity of selves? This is answered here - due to the similarity with परब्रह्मन्, those who are established in the perception of similarity of selves are verily established in
 
@@ -148,7 +148,7 @@ Those who contemplate on the sameness of all selves, because of their having the
 अत्र फलितं पिण्डितार्थम् आह -- **आत्मस्व्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मसु ज्ञानैकाकारतया साम्यम् एव अनुसन्दधाना मुक्ता एव इत्यर्थः – This is the gist. Such karmayogins are equal to the liberated ones.
 

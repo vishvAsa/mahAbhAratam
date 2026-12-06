@@ -54,7 +54,7 @@ title = "36 अथ केन"
 अत्र "अनिच्छमानो ऽपि बलाद् आताड्येव नियोजितः" इति यादव-प्रकाश-पाठो ऽपपाठः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ If that is so, वार्ष्णेय Hey Krishna, केन प्रयुक्तः inspired by what or prompted by what अयं पुरुषः this person अनिच्छन्नपि though he does not desire बलात् नियोजित इव as if deployed by force पापं चरति does sinful acts.
 

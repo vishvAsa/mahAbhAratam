@@ -41,7 +41,7 @@ title = "10 सहयज्ञाः प्रजाः"
 **सर्व-पुरुषार्थ-साधन-निष्ठानाम्** इत्य् अनेन **प्रजाः सृष्ट्वा** इति सामान्य-निर्देश-फलितम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 3.10 oka 3.10
 
@@ -124,7 +124,7 @@ As there is the scriptural text beginning with 'The Lord of Universe' (Tai. Na.,
 एवं श्यामैकरूप-सप्तदशायातयामाज्य-दैवत-विष्णु-विषय-प्रजापति-शब्द-श्रुतिर् अप्य् अनुसन्धेया।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 As heard in shruti text beginning with 'The Lord of entire Universe' (Tai.Na., 11.3) and others, Prajapati which is used unconditionally indicates Narayana who is the Overlord, the creator of the Universe, inner controller of the entire world and the ultimate goal of all. Long back, means at the time of creation that प्रजापति who is भगवान् (भगवानिति शब्दोऽयं तथा पुरुष इत्यपि । निरुपाधी च वर्तेते
 
@@ -200,7 +200,7 @@ secondary.Sameway even in future wherever such addressing is seen.
 असद्-व्यपदेश एकत्व-व्यपदेशादिश् च निर्व्यूढः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनादिकालप्रवृत्ताचित्संसर्गविवशा - Everywhere while telling about सृष्टि, संहार is first told and so here also.
 
@@ -230,7 +230,7 @@ They were incapable of attaining the major ends of human existence, being almost
 स्व-प्रकाशत्वे ऽप्य् अत्यन्त-ज्ञान-सङ्कोचात् तत्-कल्पत्वं, न तु ज्ञान-विनाशात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सकलपुरुषार्थानर्हाः – This makes it clear that leaving out name and form is not Moksha let alone any other purushartha (सकलपुरुषार्थ-अनर्हाः). And joining with Paramatman with एकीभाव is also not Moksha. A chetana joins with paramatman during सुषुप्ति, मरण and प्रलय and in all these states he does not have any experience of paramatman – it is told सति सम्पद्य न विदुः सति सम्पत्स्यामह इति, सत आगत्य न विदुः सत आगच्छामह इति etc.
 
@@ -260,7 +260,7 @@ In the beginning, i.e., during the creation, He, the Lord of beings, saw all bei
 इत्य् आदिकम् अभिप्रेतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रजाः समीक्ष्य – The word प्रजाः includes हिरण्यगर्भ and others. Having seen them favourably – समीक्ष्य – सम्यगवलोक्य – as said ‘जायमानं हि पुरुषं यं पश्येन्मधुसूदनः । सात्विकः स तु विज्ञेयः स वै मोक्षार्थचिन्तकः’ (भा.मो.348-72), and in stotraratna Alavandar says नावेक्षसे यदि ततो भुवनान्यमूनि नालं प्रभो भवितुमेव कुतः प्रवृत्तिः ।
 
@@ -296,7 +296,7 @@ He, the supremely compassionate, with a desire to resuscitate them, created them
 अतः सन्तत्य्-उपलक्षिता स्व-निष्पाद्या समृद्धिर् अत्र विवक्षितेत्य् अभिप्रायेणाह -- **आत्मनो वृद्धिं कुरुध्वम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदुज्जिजीवयिषया – The Lord who is अवाप्तसमस्तकाम – why should he do srushti at all? It is said सोऽकामयत – He desired/willed - did he have some wish unfulfilled? No. He did srushti so that chetanas can uplift themselves – so it is paraartha and not for himself. Those who are compassionate are interested in others welfare and they themselves are स्वार्थनिरपेक्ष. That only is HIS लीला and so it is reasonable. स् वाराधनभूतयज्ञनिर्वृत्तये यज्ञैः सह ताः सृष्ट्वा एवम् उवाच – The word स्वाराधनभूतयज्ञ shows it is for uplifting all, that he created यज्ञs also. अनेन यज्ञेन – The singular indicates जाति or class. There are two पाठs – सह यज्ञाः and सह यज्ञैः and as per Ramanuja it is यज्ञैः.
 

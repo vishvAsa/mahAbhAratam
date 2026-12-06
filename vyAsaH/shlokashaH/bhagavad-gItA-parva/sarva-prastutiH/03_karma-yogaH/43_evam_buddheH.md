@@ -59,7 +59,7 @@ title = "43 एवम् बुद्धेः"
 मनसः कर्म-योगे ऽवस्थापनम् अभिधायाध्यायार्थो ऽप्य् उपसंह्रियते **एवम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महाबाहो Hey Arjuna, एवं बुद्धेः परं बुद्ध्वा knowing thus the intense desire which is more powerful than buddhi, आत्मना through the buddhi of the nature of knowledge arising from the knowledge of the differentiating nature of the Self (viveka jnana) आत्मानं संस्तभ्य having controlled well the mind दुरासदं कामरूपं शत्रुं जहि destroy the enemy of the form of intense desire which is most difficult to win over.
 
@@ -101,7 +101,7 @@ and establishing the mind by means of the intellect in Karma Yoga,
 सति हि कामे मनसो ऽपि क्षोभः स्याद् इति पूर्वम् एवोक्तम् इत्य् अभिप्रायेण **कर्म-योगे ऽवस्थाप्ये**त्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मानं - मनः, आत्मना - बुद्ध्या कर्मयोगे अवस्थाप्य एनं कामरूपं - Making the mind steadfast before winning over Kaama means establishing it in Karmayoga and not bringing thee mind under complete control. Because, when kaama is present mind does get disturbed. So Bhashya is
 
@@ -130,7 +130,7 @@ slay, i.e., destroy this foe, in the shape of desire which is difficult to overc
 श्रीमद्-भगवद्-गीता-रामानुज-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां तृतीयो ऽध्यायः॥3॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मयोगे अवस्थाप्य. दुरासदं शत्रुं जहि - नाशय इति – Those who have not adopted Karmayoga, not got rid of all sins, not having the protective shield of satva guna, even if they know that kaama is to be got rid of, cannot get rid of ti is the meaning.
 

@@ -40,7 +40,7 @@ title = "19 यो मामेवमसम्मूढो"
 पुरुषोत्तमत्व-वेदनं स्तौति -- **यो माम् एवम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, यः One who असंमूढः being without any delusion एवं पुरुषोत्तमं मां जानाति knows ME who is Purushottama as told earlier सः he सर्ववित् having known everything needed to attain ME सर्वभावेन मां भजति worships ME in every way prescribed such as devotion etc. य़ः एवम् - उक्तेन प्रकारेण पुरुषोत्तमं माम् असंमूढो जानाति - क्षराक्षरपुरुषाभ्याम् अव्य यस्वभावतया अव्य यस्वभावतया व्यापनभरणैश्वर्यादियोगेन च विसजातीयं जानाति, स सर्ववित् - मत्प्राप्त्युपायतया यद् वेदित वेदितव्यं तत् सर्वं वेद । भजति मां सर्वभावेन - ये च मत्प्राप्त्युपायतया मद्भजनप्रकारा निर्दिष्टाः तैः च सर्वैः भजनप्रकारैः मां भजते । सर्वैः मद्विषयैः वेदनैः मम या प्रीतिः या च मम सर्वैः मद्विषयैः भजनैः उभयविधा सा प्रीतिः अनेन वेदनेन मम जायते ।  
 www.sadgopan.org
@@ -71,7 +71,7 @@ He who, without delusion, knows the Supreme Person as Myself, as already stated,
 प्रकृति-पुरुषेश्वर-भेदस्य पारमार्थिकत्वं च व्यञ्जितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 य़ः एवम् - उक्तेन प्रकारेण पुरुषोत्तमं माम् असंमूढो जानाति – Thus one who knows ME as Purushottam in the way told without any delusion,
 
@@ -101,7 +101,7 @@ such a devotee knows all. He knows all that is to be known as the means of attai
 भजनानुष्ठानोपयोगि-विषयतया नियच्छति -- **मत्-प्राप्त्य्-उपायतयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स सर्ववित् – such as person is all-knowing, मत्प्राप्त्युपायतया यद् वेदितव्यं तत् सर्वं वेद – means he will know everything that is to be known as the means to attain ME.
 
@@ -131,7 +131,7 @@ He worships Me in 'every way,' i.e., whatever ways of worshipping Me have been p
 भाव-शब्दो ऽत्र क्रिया-वाची पदार्थ-मात्र-वाची वा सन् प्रकाराख्य-विशेषे विश्रान्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भजति मां सर्वभावेन – he will also worship ME in all ways, ये च मत्प्राप्त्युपायतया मद्भजनप्रकारा निर्दिष्टाः तैः च सर्वैः भजनप्रकारैः मां भजते – means whatever is prescribed as the ways of worshipping ME as the means to attain ME, in all those ways he will worship ME.
 
@@ -159,7 +159,7 @@ Whatever love is evoked in Me towards one approaching Me by all forms of knowled
 न चात्र हेतु-फल-भाव-विवक्षा -- "एतद् बुद्ध्वा बुद्धिमान् स्यात्"
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वैः मद्विषयैः वेदनैः मम या प्रीतिः – My love which arises because of knowing everything about ME, या च मम सर्वैः मद्विषयैः भजनैः – and also move love which arises because of worshipping ME, उभयविधा सा प्रीतिः अनेन वेदनेन मम जायते – both these kinds of love arises in ME towards him who has this kind of knowledge.
 

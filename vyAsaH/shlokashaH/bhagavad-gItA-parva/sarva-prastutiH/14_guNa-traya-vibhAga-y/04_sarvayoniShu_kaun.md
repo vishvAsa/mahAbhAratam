@@ -73,7 +73,7 @@ In all wombs such as those of gods, Gandharvas, Yaksas, Raksasas, men, animals, 
 विशेषाः पञ्च-भूतानि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कार्यावस्थोऽपि चिदचित्प्रकृतिसंसर्गो मया एव कृतः इत्याह –
 
@@ -116,7 +116,7 @@ I am the sowing father. The meaning is that I am the imbedder of the multiplex o
 तत्र गर्भ-शब्द-स्थानीयो बीज-शब्दस् तत्तत्-सृष्ट्य्-अनुगुण-चेतन-वाचीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहं बीजप्रदः पिता - तत्र तत्र च तत्तत्कर्मानुगुण्येन चेतनवर्गस्य संयोजकः च अहम् इत्यर्थः – I am the father who m the father who sows the seed – means I am the one who forms this union of the sentients according to their karmas of yore at the time of getting those respective wonderful bodies. Mere prakruti which is inert, by itself cannot be the cause without being associated with sentients and without having Bhagavan as the locus. This is told in bhashya as मया संयोजित चेतनवर्गाः. In महदादिविशेषान्तावस्थाः - विशेषाः indicate पञ्चभूतs.
 

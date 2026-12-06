@@ -54,7 +54,7 @@ I behold You as without beginning, middle and end.
 अथवा ऽत्र कालाभिमानि-रूप-दर्शनात् "अनादिर् भगवान् कालः" \[वि.पु.1।2।26\] इत्यादिवत् कालाख्य-विभूति-नित्यत्व-विवक्षा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनादि-मध्यान्तम् One who has no beginning or middle or end, अनन्तवीर्यम् has unlimited valour अनन्तबाहुं innumerable shoulders शशिसूर्यनेत्रं having the Sun and Moon as eyes दीप्तहुताशवक्त्रम् having mouth like raging fire इदं विश्वं स्वतेजसा तपन्तं scorching this entire world with tejas त्वां पश्यामि I am seeing you as such. अनादिमध्यान्तम् – आदिमध्यान्तरहितम् । अनन्तवीर्यम् – अनवधिकातिशयवीर्यम्; वीर्यशब्दः प्रदर्शनार्थः ।
 
@@ -85,7 +85,7 @@ Your might is infinite, of unsurpassed excellence. Here the term 'might' is used
 निर्दिष्ट-मात्र-परत्व-व्युदासाय सन्नियोग-शिष्टानाम् अन्यतरोक्ताव् इतरद् अपि सिद्ध्यतीत्य् अभिप्रायेणाह -- **वीर्य-शब्दः प्रदर्शनार्थ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनादिमध्यान्तम् – आदिमध्यान्तरहितम् – Means without beginning or middle or end. अनन्तवीर्यम् – अनवधिकातिशयवीर्यम् – one whose valour is of unlimited excellence; वीर्यशब्दः प्रदर्शनार्थः – The word
 
@@ -188,7 +188,7 @@ The meaning is this: 'I directly realise You' as taught before as the Creator of
 पूर्वं श्रुतम् अनन्तरं दिव्य-चक्षुषा साक्षात्-कृतं सर्वम् आकारं सङ्कलय्याह -- **एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सोऽपि प्रदर्शनार्थः – this is also for illustration. अनन्तबाहूदरपादवक्त्रादिकम् – means one who has infinite arms, stomachs, feet, months etc. शशिसूर्यनेत्रं - शशिवत् सूर्यवत् च प्रसादप्रतापयुक्तसर्वनेत्रम् – means one whose all eyes are pleasant like the moon and burning like the Sun. देवादीन् अनुकूलान् नमस्कारादि कुर्वाणान् प्रति प्रसादः – being pleasant and gracing the Gods who do salutations etc. to HIM ।  
 being pleasant and gracing the Gods who do salutations etc. to HIM ।  
@@ -231,7 +231,7 @@ How, in one divine body, can there be many stomachs etc.; This is possible in th
 **एकस्मिन् मुखे नेत्र-द्वयम्** इति -- एकैकस्मिन्न् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एकस्मिन् दिव्य देहे दिव्य देहे अनेकोदरादिकं कथम्? – In one divine body how can many stomachs etc be present?
 

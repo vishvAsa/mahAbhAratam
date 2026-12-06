@@ -41,7 +41,7 @@ title = "41 यद्यद्विभूतिमत्सत्त्वं"
 **यद् यद्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यद्यत् Whichever विभूतिमत् सत्त्वं group of beings is controlled श्रीमत् is shining forth ऊर्जितमेव वा or used in auspicious works तत्तत् all that मम तेजᲂश सम्भवम् एव अवगच्छ know as arising from a fraction of my tejas or inconceivable power of ruling.
 
@@ -72,7 +72,7 @@ Whatever host of beings has 'power', namely the capacity and means to rule over;
 **विभूतिमद्** इत्यादि बलादिमतां प्रदर्शनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यद्यद्विभूतिमत् - ईशितव्य संपन्नं ईशितव्य संपन्नं भूतजातं श्रीमत् – कान्तिमत्, धनधान्यसमृद्धं वा ऊर्जितं कल्याणारम्भेषु उद्युक्तं; तत्तत् मम तेजᲂऽशसंभवम् तेजᲂऽशसंभवम् इति अवगच्छ । तेजः - पराभिभवनसामर्थ्यम्, मम अचिन्त्यशक्तेः नियमनशक्त्या एकदेशसंभवम् इत्यर्थः ।
 
@@ -110,7 +110,7 @@ Power (Tejas) is the capacity to overcome opposition. The meaning is, know them 
 तेजसोऽंशः सम्भवो यस्य तत् तेजोऽंश-सम्भवम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मम अचिन्त्यशक्तेः नियमनशक्त्या एकदेशसंभवम् इत्यर्थः - मम – It is not possible to understand the depth of my Tejas – is the bhaava. नियमनशक्त्या – Implies सर्वगोचरत्व, अभङ्गुरत्व, अघटितघटनात्व etc. It is similar to how moving a blade of grass happens by a fraction of the speed of a hurricane which can shake a mountain. That is the bhaava.
 

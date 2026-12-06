@@ -41,7 +41,7 @@ title = "11 ये यथा"
 अत्र कृष्णावतार-वृत्तान्तेन सहार्चावतार-वृत्तान्तो ऽपि सङ्गृहीतः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये Who ever, यथा in whatever way, मां प्रपद्यन्ते take refuge by surrendering unto me तान् तथैव अहं भजामि I bestow all good to them in the same way or I reveal myself to them. पार्थ Hey Arjuna, मनुष्याः ममवर्त्म सर्वशः अनुवर्तन्ते people follow my nature experiencing me in all ways. न केवलं देवमनुष्यादिरूपेण अवतीर्य मत्समाश्रयणापेक्षाणां परित्राणं करोमि – It is not that I just protect those devotees who are desirous of taking refuge in me by manifesting myself in the form of देव, मनुष्य etc.
 
@@ -73,7 +73,7 @@ Whoever desirous of resorting to Me, in whatever manner they think of Me accordi
 सेवकान् प्रति सेव्यस्य भजनं नाम सुलभ-दर्शनत्वम् इत्य् अभिप्रायेण -- **मां दर्शयामीत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपि तु -ये मत्समाश्रयणापेक्षा यथा येन प्रकारेण स्वापेक्षानुरूपं मां संकल्प्य प्रपद्यन्ते समाश्रयन्ते तान् प्रति तथैव तन्मनीषितप्रकारेण भजामि मां दर्शयामि – But for those who are desirous of attaining me, in whichever form in accordance to their desire they take refuge in me, to those specific devotees, I show myself exactly in the way they desired to see me or have my anugraha. It is not according to my wish but according to the wish of the devotees.
 
@@ -194,7 +194,7 @@ Why say much here! All men who are intent on following Me do experience, with th
 इत्यादि-वचन-बलाच् चाभिनय-मात्रं मन्तव्यम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वे मनुष्या मदनुवर्तनैकमनोरथा – All persons who have their mind steadfast in ME alone,
 

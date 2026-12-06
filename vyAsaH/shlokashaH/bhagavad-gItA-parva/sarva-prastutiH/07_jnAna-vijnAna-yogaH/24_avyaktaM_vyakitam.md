@@ -60,7 +60,7 @@ Ignorant people do not know My higher nature, immutable and unsurpassed. They do
 अस्माद् उत्तमं नास्तीत्य् **अनुत्तमम्** -- अनवधिकातिशयम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इतरे तु सर्वसमाश्रयणीयत्वाय मम मनुष्यादिषु अवतारम् अपि अकिञ्चित्करं कुर्वन्ति इत्याह –
 
@@ -111,7 +111,7 @@ They consider Me as only a worldly prince who was not manifest before and who ha
 **अबुद्धय** इत्य् अनेन परमात्म-तद्-अवतारादि-विषय-श्रवण-मननादि-राहित्यं वैलक्षण्य-ज्ञापक-लिङ्ग-दर्शने ऽपि तद्-ऊह-शक्ति-वैकल्यं च विवक्षितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 माम् – This word in mula means Krishna who is Bhagavan’s special manifestation. So these are general and specific addressing – अव्य क्तं व्य क्तिमापन्नम् and माम्. प्राकृतराजसूनुसमानम् इतः पूर्वम् अनभिव्य क्तम् इदानीं कर्मवशाद् जन्मविशेषं प्राप्य व्य क्तिम् आपन्नं - प्राप्तं माम् अबुद्धयो मन्यन्ते; – The mula has अव्व्य क्तं व्य क्तिमापन्नम् which is true even in case of the individual selves who are born taking specific body, indriyas etc. They are not seen earlier as they are in subtle form and they become seen after being born as human, god etc with a form. In order to show that what is told here is about Bhagavan, Bhashya is कर्मवशात् जन्मविशेषं प्राप्य व्य क्तिमापन्नमिति अबुद्धयः
 
@@ -141,7 +141,7 @@ Therefore, they do not resort to Me, nor do they worship Me.
 आश्रयणम् अत्र प्रपत्ति-पूर्वक-भजनं; तद्-अभावाच् च तद्-अङ्गतया वर्णाश्रमादि-धर्मान् स्तुति-नमस्कारादींश् च न कुर्वत इत्याह -- **न कर्मभिर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो मां न आश्रयन्ते, न कर्मभिः आराधयन्ति च – माम् नाश्रयन्ते means do not worship ME by surrendering unto ME – that is they do not do प्रपत्तिपूर्वक उपासना. Because प्रपत्ति told here is as an accessory to upasana. Because they do not take refuge in Bhagavan, it is implied that they do not follow
 

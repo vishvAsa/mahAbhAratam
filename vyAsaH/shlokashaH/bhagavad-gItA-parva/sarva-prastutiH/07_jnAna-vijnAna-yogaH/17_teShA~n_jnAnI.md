@@ -48,7 +48,7 @@ title = "17 तेषाञ् ज्ञानी"
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषां Of the four types of devotees नित्ययुक्तः एकभक्तिः ज्ञानी विशिष्यते the Jnaanee who is always meditating on ME and is devoted to only ME is exceptionally great compared to others. अहं ज्ञानिनः अत्यर्थं प्रियः I am most dear to a jnaani. स च मम प्रियः That jnaani is most dear to ME also. तेषां ज्ञानी विशिष्यते । कुतः नित्ययुक्तः एकभक्तिः इति च । ज्ञानिनो हि मदेकप्राप्यस्य मया योगो नित्यः; इतरयोस्तु यावत्स्वाभिलषितप्राप्ति मया योगः । तथा ज्ञानिनो मयि एकस्मिन् एव भक्तिः, इतरयोः तु स्वाभिलषिते तत्साधनत्वेन मयि च । अतः स एव विशिष्यते । किं च, प्रियो हि ज्ञानिनोऽत्यर्थम् अहम् - अत्र अर्थशब्दो अभिधेयवचनः, ज्ञानिनः अहं
 
@@ -88,7 +88,7 @@ Why; Because of being ever with Me in Yoga and devoted to the One only.
 वैशिष्ट्य-हेतु-परं विशेषण-द्वयम् इत्य् आह -- **नित्य-युक्त एक-भक्तिर् इति चे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषां ज्ञानी विशिष्यते । कुतः नित्ययुक्तः एकभक्तिः इति च । ज्ञानिनो हि मदेकप्राप्यस्य मया योगो नित्यः; इतरयोस्तु यावत्स्वाभिलषितप्राप्ति मया योगः - Among them the ज्ञानि is distinct and superior. Because he is
 
@@ -132,7 +132,7 @@ But to the man of knowledge, there is single-minded devotion to Me only. Unlike 
 एक-शब्दाभिप्रेतम् उपास्य-फलयोर् अभेदं दर्शयितुम् **एकस्मिन्न् एवे**त्य् अवधारणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इतरयोः तु स्वाभिलषिते तत्साधनत्वेन मयि च । अतः स एव विशिष्यते – The word इतरयोः in bhashya indicates two other categories - meaning आर्त and अर्थार्थि are included as one group – ऐश्वर्यार्थिs and जिज्ञासु is the other group. िं क च, प्रियो हि ज्ञानिनोऽत्यर्थम् अहम् - अत्र अर्थशब्दो अभिधेयवचनः, ज्ञानिनः अहं यथा प्रियः, तथा मया सर्वज्ञेन सर्वशक्तिना अपि अभिधातुं न शक्यते इत्यर्थः, प्रियत्वस्य इयत्ता-राहित्यत्वात् – Meaning of अत्यर्थ is impossible to express. Because Krishna who is the Supreme Lord is telling this HIMSELF, it is commented as even for Krishna who is सर्वज्ञ, सर्वशक्त etc cannot express this. This does not cause any harm to HIS सर्वज्ञत्व. This is told by Sri Kurattalvan in Sristava – देवि त्वन्महिमावधिः न हरिणा नापि त्वया ज्ञायते ।  
 यद्यप्येवमथापि नैव युवयोः सर्वज्ञाता हीयते । यन्नास्त्येव तदज्ञतामनुगुणां सर्वज्ञताया विदुः । व्योमाभोजमिदन्तया किल विदन् भ्रान्तोयमित्युच्यते ॥  
@@ -163,7 +163,7 @@ Further I am very dear to the man of knowledge. Here the term 'artha' in relatio
 इयत्ताया अभावाद् एव तद्-वाचकः शब्दोऽपि नास्तीति तद्-अप्रयोगोऽपि नाशक्ति-हेतुर् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 And for a ज्ञानि devotion is only towards ME. For the other two, however devotion is in the desired benefits as well as ME as I am the means to gain those benefits. For these reasons, a ज्ञानि is very special and the most exalted of the lot. किं च, प्रियो हि ज्ञानिनोऽत्यर्थम् अहम् - अत्र अर्थशब्दो अभिधेयवचनः, ज्ञानिनः अहं यथा प्रियः, तथा मया सर्वज्ञेन सर्वशक्तिना अपि अभिधातुं न शक्यते इत्यर्थः, प्रियत्वस्य इयत्ता-राहित्यत्वात् - And for a ज्ञानि I am most dear.
 
@@ -199,7 +199,7 @@ As in the case of Prahlada, the foremost among men of knowledge, it is said: 'Bu
 आत्म-ज्ञानम् अपि तदानीं मृग्यं, किं पुनर् गृहादि-कल्प-शरीर-ज्ञानम् इति **आत्मनो गात्रम्** इत्य् अस्य भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा ज्ञानिनाम् अग्रेसरस्य प्रहृलादस्य - 'सत्वासक्तमतिः कृष्णे दश्यमानो महोरगैः । न विवेदात्मनो गात्रं तत्स्मृत्याह्लादसंस्थितः' (वि. पु. 1-17
 
@@ -235,7 +235,7 @@ I reciprocate this love infinitely.
 **स च मम प्रियः** इत्य् अत्र निरतिशय-प्रीतिं कुर्वतोऽपि महोदारस्येश्वरस्यापि तत्-प्रीत्य्-उपाधिक-प्रीति-करणाद् अतृप्तिः सूचितेति केचिद् आचार्याः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वे च्यवनधर्माणः प्रतिबुद्धस्तु मोक्षभाक् ॥ (भा. मो. 342-33, 35). तेषां ज्ञानी विशिष्यते । कुतः नित्ययुक्तः एकभक्तिः इति च – विशिष्यते means most exalted – श्रेष्ठतम. The qualities which make such a one superior are नित्ययुक्तः and एकभक्तिः. ज्ञानिनो हि मदेकप्राप्यस्य मया योगो नित्यः; इतरयोस्तु यावत्स्वाभिलषितप्राप्ति मया योगः । तथा ज्ञानिनो मयि एकस्मिन् एव भक्तिः - The नित्ययोग for a ज्ञानि is explained thus – for him the प्रापक only is प्राप्य. So just as during उपायदशा he is associated in the meditation of Paramatman, in the फलदशा also he is incessantly associated with Paramatman. By this we can conclude that for ऐश्वर्यार्थि and आत्मार्थि, the experience of Paramatman is absent during फलदशा – when they experience the benefits gained. For a Jnani, the benefit attained is experience of Paramatman only.
 

@@ -59,7 +59,7 @@ The Lord said This Karma Yoga declared to you should not be considered as having
 "कुरु कर्म" \[4।15\] इत्यादि-वक्ष्यमाण-विरुद्धं चेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 - प्रामाणिकत्वप्रसङ्गः - उत्पत्ति प्रलयं चैव भूतानामागति गति । वेत्ति विद्यामविद्यां च स वाच्यो भगवानिति ।  
 श्री भगवानुवाच इमं विवस्वते योगं प्रोक्तवानहमव्य यम् प्रोक्तवानहमव्य यम् । विवस्वान् मनवे प्राह मनुरिक्ष्वाकवेऽब्रवीत् ॥ 1
@@ -112,7 +112,7 @@ I Myself had taught this Yoga to Vivasvan at the commencement of Manu's age as a
 किन्तु सर्व-वेदात्मने विवस्वत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मन्वन्तरादावेव निखिल जगदुद्धरणाय परमपुरुषार्थलक्षण-मोक्षसाधनतया इमं योगम् अहमेव विवस्वते प्रोक्तवान्, - I told this myself to Vivasvaan during at the start of the Manvantara itself as the means to attain uring at the start of the Manvantara itself as the means to attain liberation which is the most coveted Purushaartha needed for the upliftment of entire mankind.
 
@@ -158,7 +158,7 @@ Vivasvan taught it to Manu, and Manu to Iksvaku. The royal sages of old knew thi
 ते चाश्वपति--जनकाम्बरीष-प्रभृतयः सर्वे ऽप्य् अविगानेनेमं कर्म-योगम् अनुष्ठितवन्त इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विवस्वांश्च मनवे, मनुरिक्ष्वाकवे, इत्येवं सम्प्रदायपरंपरया प्राप्तमिमं योगं पूर्वे राजर्षयो विदुः - Then Vivasvaan taught this to Manu, Manu to Ikshvaaku and so on. Thus the Raja-rishis of earlier times knew this Yoga which is being propagated without break continuously through the sampradaayaparampara OR tradition of succession of masters and d parampara OR tradition of succession of masters and disciples. isciples.
 
@@ -190,7 +190,7 @@ Because of long lapse of time and because of the dullness of the intellect of th
 व्यास--भीष्माक्रूरादेर् इदानीम् अपि विद्यमानत्वाद् इत्य् अभिप्रायेणोक्तं -- **विनष्ट-प्रायो ऽभूद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सः महताकालेन तत्तत् श्रोतृ बुद्धिमान्द्यात् विनष्टप्रायोऽभूत्, - This yoga was as though lost due to the diminishing intelligence of learners over a long period of time.
 

@@ -39,7 +39,7 @@ title = "17 कर्मणो ह्यपि"
 ॥4.17॥ "**तत् ते कर्म प्रवक्ष्यामि**" (4।16) इत्य् उक्ते अनन्तरं कर्मैवोपदेश्यं; "**कर्मणो ह्य् अपि**" इत्यादि तु कस्याम् आकाङ्क्षायाम् उच्यते? इत्य् अत्राह -- **कुतो ऽस्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुतः अस्य दुर्ज्ञानता? इति अत्र आह-What was told earlier as कवयोऽप्यत्र मोहिताः - why is it that it is so difficult to understand the nature of karma is going to be taught now. The reason is that there are several aspects to be known about karma, vikarma, akarma and so on. That is explained in Bhashya starting with यस्मात् – कर्मणो ह्य पिह्य पि बोद्धव्यं च विकर्मणः ।  
 अकर्मणश्च बोद्धव्यं गहना कर्मणो गतिः ॥ 17 ॥  
@@ -81,7 +81,7 @@ there is also to be known about ज्ञान or knowledge कर्मणः 
 गहनत्वं दुष्प्रवेशत्वं, तच् चात्र ज्ञानत इत्य् अभिप्रायेण **दुर्विज्ञाने**त्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गहना – inscrutable, inobtrusive, unfathomable, impossible of investigation यस्मात् मोक्षसाधनभूते कर्मस्वरूपे बोद्धव्य म् बोद्धव्य म् अस्ति; - The reason due to which there is to be known about the nature of Karma which is the means to liberation;
 

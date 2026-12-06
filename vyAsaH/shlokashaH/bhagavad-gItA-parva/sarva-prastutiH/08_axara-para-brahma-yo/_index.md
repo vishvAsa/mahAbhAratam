@@ -73,7 +73,7 @@ title = "+०८ अक्षर-पर-ब्रह्म-यो"
 जीव-स्वरूपादि-ज्ञातव्यस्योपासनाद्य्-अनुष्ठेयस्य च भेद-जिज्ञासयाऽर्जुन उवाच -- **किं तद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 In the Seventh Chapter, it was taught that Vaasudeva who is the Supreme Brahman is the object of meditation, HE is the master of all the sentient and non-sentient entities, HE is the sole cause of this Universe, HE is the support for everything, HE is denoted by all words due to the fact of having everything as HIS mode due to everything being HIS body, HE is the sole controller of everything and HE being most supreme due to being the abode of groups of entire set of auspicious qualities. And that such wonderful nature of Supreme Brahman is concealed by entities which exist in the form of objects of enjoyment and as body and senses having abundance of the three qualities of Satva, Rajas and Tamas as a result of the flood of bad deeds being done from beginningless time. Then the different types of devotees or seekers or
 

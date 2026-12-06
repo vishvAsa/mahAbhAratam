@@ -48,7 +48,7 @@ title = "30 लेलिह्यसे ग्रसमानः"
 संहरणादेर् निदानं तत्तच्-चेतनानां व्यापार-विशेषः, तत्तद्-उपाधिक-कोपादि-विशिष्टस् तु भगवान् संहृत्यादिकं करोतीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विष्णो Hey Vishnu, समग्रान् लोकान् groups of all kings ज्वलद्भिः वदनैः with you blazing mouths समन्तात् ग्रसमानः devouring from all sides लेलिह्य से you are licking them up. तव उग्राः भासः Your fiery rays of radiance तेजोभिः आपूर्य being filled with brilliance जगत्समग्रं प्रतपन्ति are scorching the entire world completely.
 
@@ -73,7 +73,7 @@ Devouring all these kings with Your flaming mouths, You lick them up, namely, li
 क्रिया-समभिहारे हि यङो विधानं, पौनःपुन्यं भृशार्थो वा क्रिया-समभिहार इत्य् अभिप्रायेणाह -- **पुनः पुनर् लेहनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 राजलोकान् समग्रान् ज्वलद्भिः वदनैः ग्रसमानः – The entirety of the collections of kings swallowing with your blazing mouths,
 
@@ -99,7 +99,7 @@ Your fiery rays scorch the universe by the brilliant flow of radiance filling th
 यद् वा ब्रह्मादीनाम् अपि पश्यतां दुस्सहत्व-मात्रे तात्पर्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तव अतिघोरा भासो - रश्मयः तेजोभिः - स्वकीयैः प्रकाशैः जगत् समग्रम् आपूर्य प्रतपन्ति – Your most fierce rays are scorching the world filling it completely with their brilliance. स् वयमेव त्वरमाणाः आत्मनाशाय विशन्ति - Was told in bhashya of previous sloka, does it mean Bhagavan has nothing to do with this act of destruction? That is answered as लेलिह्य से - you are licking them up again and again. And the cause of such destruction is the karmas of the respective beings. Getting angered with their karmas, Bhagavan does such destruction and such acts.
 

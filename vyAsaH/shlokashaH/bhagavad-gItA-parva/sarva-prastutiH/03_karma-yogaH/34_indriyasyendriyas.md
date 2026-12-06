@@ -68,7 +68,7 @@ An unavoidable attraction has been fixed for organs of sense like ear towards th
 न तु वासनान्तरम् अस्तीत्य् अपि सूचितं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृत्यनुयायित्वप्रकारम् आह –
 
@@ -136,7 +136,7 @@ Such an aspirant fails to get the experience of the self, and therefore becomes 
 इत्य् अन्तं पूर्व-प्रपञ्चितम् अवसरे स्मारयति -- **ततश् चायम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः च अयम् आत्मस्वरूपानुभवविमुखो विनष्टो भवति – It reminds of what was told earlier as ‘संगात्सञ्जायते कामः, कामात् क्रोधोबिवर्धते..बुद्धिनाशात् प्रणश्यति’. ज्ञानयोगारम्भेण रागद्वेषवशम् आगम्य न विनश्येत् – The Bhashya is very significant here. By starting
 
@@ -183,7 +183,7 @@ These two, attachment and aversion, are indeed his unconerable foes that deter h
 मुक्ति-घण्टा-पथे लुण्टाकवद् अवस्थिताव् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तौ हि रागद्वेषौ अस्य दुर्जयौ शत्रू ज्ञानाभ्यासं वारयतः – How do desire and hatred become enemies means they are stating like great thorns obstructing the path to liberation. Swamy Deshika says
 

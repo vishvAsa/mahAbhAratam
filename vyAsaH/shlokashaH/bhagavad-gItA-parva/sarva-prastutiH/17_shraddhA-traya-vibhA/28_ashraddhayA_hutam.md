@@ -42,7 +42,7 @@ title = "28 अश्रद्धया हुतम्"
 शास्त्रीयस्यापि श्रद्धा-रहितस्यासत्त्वम् उच्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Arjuna, अश्रद्धया without faith यत् हुतं कृतं whatever was offered as aahuti in Yajnas दत्तं whatever was given as daana तपः तप्तं whatever tapas was performed तत् असत् इत्युच्यते that is said to be asat or inferior karma. तत् प्रेत्य न That will be of no use after death. इह न And will be of no use even in this world.
 
@@ -66,7 +66,7 @@ Offerings etc., when performed without faith, are Asat (i.e., unreal, bereft of 
 एवं कृत-शब्दस्य विशेषणतयाऽन्वये ऽपेक्षिते सामान्य-विषय-परोपकारादि-विषयत्व-कॢप्तिर् अयुक्तेति च भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अश्रद्धया कृतं शास्त्रीयम् अपि होमादिकम् अस असत् इति उच्यते – Homa and others that are performed without faith are known as ‘asat’ even if they are as ordained in the shastras.
 
@@ -106,7 +106,7 @@ Why so; Because it is naught here or hereafter; it will not lead to release nor 
 भगवद्-रामानुज-विरचित-श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां सप्तदशोऽध्यायः॥17॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुतः? न च तत् प्रेत्य, नो इह, - न मोक्षाय न सांसारिकाय च फलाय इति – Why is it so? Because it will be useful to attain Moksha or any wordly benefits here.
 

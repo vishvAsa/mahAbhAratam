@@ -68,7 +68,7 @@ Whatever end of human endeavour is attained by mere austerity, by knowledge of d
 तपः-प्रभृतीनां योगस्य च फल-द्वारा तारतम्यम् इह विवक्षितम् इति दर्शयितुं **पुरुषार्थाभिधानम्**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतिशयितपुरुषार्थनिष्ठतया योगिनः सर्वस्माद् आधिक्यम् आह-A yogi who is steadfast in attaining अतिशयितपुरुषार्थ - superior benefit – he is superior to everyone else is told here.
 

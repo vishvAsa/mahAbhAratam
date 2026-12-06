@@ -53,7 +53,7 @@ title = "09 कविम् पुराणमनुशासितार"
 > एतस्य वा अक्षरस्य प्रशासने गार्गि द्यावा-पृथिव्यौ विधृते तिष्ठतः \[बृ.उ.3।8।9\]
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.9 8.9 8.9, 8.10, 8.10
 
@@ -135,7 +135,7 @@ He who focusses his life-breath between the eyrows at the time of death with a m
 "तं तम् एवैति" \[8।6\] इत्य् अवधारण-दर्शनात् "**स तं परं पुरुषम्**" इत्य् अत्रापि **तम्** इतीतर-व्यवच्छेद-परम् इत्य् अभिप्रायेणाह -- **स तम् एवोपैतीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तम् एवंभूतम् अहरहः अभ्यस्यमान-भक्तियुक्त-योगबलेन आरूढसंस्कारतया – such a one having such unique स् वरूपस्वरूप, रूप etc., due to the संस्कार obtained by the योगबल combined with devotion performed every single day repeatedly,
 

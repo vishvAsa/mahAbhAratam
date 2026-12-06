@@ -53,7 +53,7 @@ title = "24 सङ्कल्पप्रभवान्कामांस्�
 अपि च सङ्कल्प-प्रभवत्वेन विशेषणम् एवासङ्कल्प-प्रभव-काम-सूचकम् इत्य् अभिप्रायेण विभजते -- **स्पर्शजा** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सङ्कल्पप्रभवान् सर्वान् कामान् All the desires born of willing अशेषतः मनसैव त्यक्त्वा having given up through the mind only इन्द्रियग्रामं the group of sense organs समन्ततः विनियम्य controlling from everyside धृतिगृहीतया बुद्ध्या with the intellect held by firm resolution शनैः शनैः little by little मनः आत्मसंस्थं कृत्वा making the mind concentrate on the Self किञ्चिदपि न चिन्तयेत् one should not think of anything else. स् पर्शजाःस्पर्शजाः सङ्कल्पजाश्च इति द्विविधाः कामाः, स्पर्शजाः शीतोष्णादयः, सङ्कल्पजाः पुत्रक्षेत्रादयः, - The desires are of two types – those born of contact and those born out of one’s own willing. Those born of ng. Those born of contact between senses and sense objects are heat, cold etc. Those born of willing are children, land etc.
 
@@ -88,7 +88,7 @@ Of these, the latter type of desires are by their own nature relinishable. Relin
 काम-त्याग-करणस्य मनसो ऽवान्तर-व्यापार-तद्-अनन्वयानुसन्धानं -- कर्मोपाधिक-शरीरान्विता हि पुत्रादयः, न त्व् आत्म-स्वरूपान्विता इत्य् अनुसन्धानेनेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र सङ्कल्पप्रभवाः स्वरूपेण एव त्यक्तुं शक्याः, तान् सर्वान् मनसा एव तदनन्वयानुसन्धानेन त्यक्त्वा - Of these, the desires that are born of one’s own willing are possible of giving up by their own nature. One e born of one’s own willing are possible of giving up by their own nature. One should relinquish such desires in mind with the constant thinking that there is no relation between them and one’s own Self स् पर्शजेषुस्पर्शजेषु अवर्जनीयेषु तन्निमित्तहर्षोद्वेगौ त्यक्त्वा समन्ततः सर्वस्माद् विषयात् सर्वम् इन्द्रियग्रामं विनियम्य – and then with respect to the desires which are not possible of giving up such as heat, cold etc caused from external sense objects, one should give up their effects such as joy or anxiety result from external sense objects, one should give up their effects such as joy or anxiety resulting ing from such contact and controlling the entire group of senses from all sense objects and
 
@@ -143,7 +143,7 @@ one should think of nothing else, i.e., other than the self. Little by little 'w
 **किञ्चिद् अपीति** -- आत्म-व्यतिरिक्तम् अनुकूल-प्रतिकूलोदासीनं सर्वम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शनैः शनैः धृतिगृहीतया - विवेकविषयया बुद्ध्या सर्वस्माद् आत्मव्य तिरिक्ताद् आत्मव्य तिरिक्ताद् उपरम्य आत्मसंस्थं मनः कृत्वा न किञ्चिद् अपि चिन्तयेत् - little by little with the intellect equipped with the discriminatory knowledge and t equipped with the discriminatory knowledge and having firm resolution, kepping the mind away from all sense objects which different from the Self, one should fix the mind in the contemplation of the Self and stay without thinking of anything else.
 

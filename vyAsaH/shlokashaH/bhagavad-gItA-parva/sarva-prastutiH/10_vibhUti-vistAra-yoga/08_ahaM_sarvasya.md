@@ -64,7 +64,7 @@ I am the 'origin', namely, the cause of originating everything in this universe 
 अत्र वक्ष्यमाण-प्रकारेण सृष्ट्य्-उपयुक्त-कल्याण-गुण-योगो ऽपि गर्भितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य प्रभवः - The word सर्वस्य here is to be taken without any reduction in sense and hence it is explained as including everything such as the Brahma and others who are also effects. So bhashya is विचित्रचिदचिद्प्रपञ्चस्य. The word प्रभवः is not meaning mere act of creation but being the cause of creation. So उत्पत्तिकारणम् is bahshya. It includes the association of all auspicious qualities such as सर्वज्ञत्व, सर्वशक्तित्व, वात्सल्य, दया etc which are all useful for creation. मत्तः सर्वं प्रवर्तते – This shows even all the powers that Brahma and others have are also under my control. स् वाभाविकं निरङ्कुशैश्वर्यम् – The word स्वाभाविकम् eliminates all other Demigods who are known as ईश्वरs. This ऐश्वर्य of Lord is established by shruti itself and not obtained from someone else and there is nothing above this. Shruti says न तस्य ईशे कश्च न. There is no other ईश्वर for HIM – no other ruler. He is the Supreme ruler and such Supremacy is natural to HIM.
 
@@ -111,7 +111,7 @@ Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endow
 **माम्** इत्य् अनेनात्र भजन-दशानुसन्धेय-गुण-गण-विशिष्ट-स्वरूपं विवक्षितम् इत्य् अभिप्रायेणोक्तं -- **सर्व-कल्याण-गुणान्वितम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विभूतिज्ञानविपाकरूपां भक्तिवृद्धि दर्शयति –
 
@@ -142,7 +142,7 @@ Increase in Bhakti of the form of perfection of the knowledge of Bhagavan’s so
 तम् एव विशेषं विशदयति -- **मयि स्पृहयालव** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भावः - मनोवृत्तिविशेषः । मयि स्पृहयालवो वो मां भजन्त इत्यर्थः – The meaning of भाव in भावसमन्विताः is a: is a particular function of the mind. That is explained as – desiring ME only they meditate upon ME is the meaning.
 

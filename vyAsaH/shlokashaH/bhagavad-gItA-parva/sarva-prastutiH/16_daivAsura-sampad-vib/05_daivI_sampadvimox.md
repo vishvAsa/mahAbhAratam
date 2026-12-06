@@ -52,7 +52,7 @@ title = "05 दैवी सम्पद्विमोक्षाय"
 आत्म-साक्षात्कारादि-द्वारेति वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता ।  
 दैवी सम्पत् The daivee sampat विमोक्षाय will lead to release from bondage and आसुरी aasuree sampat निबन्धाय would bind one again and again मता is the meaning.
@@ -84,7 +84,7 @@ n an orderly way.
 इत्य् एतत् स्मारयति -- **अधो-गती**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आसुरी - मदाज्ञातिवृत्तिरूपा संपत्, निबन्धाय भवति - अधोगतिप्राप्तये भवति इत्यर्थः – Means the demoniac nature of transgressing my orders leads to bondage. Means it would lead one to inferior states.
 
@@ -120,7 +120,7 @@ To Arjuna who, on hearing this, became alarmed and anxious about the classficati
 न हि देव-प्रकृतीनां धर्मोत्तराणाम् आसुराः पुत्राः सम्भवन्तीत्य् अभिप्रायेण **पाण्डव**-शब्द-सम्बुद्धिर् इत्याह -- **धार्मिकाग्रेसरस्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विमोक्षाय – Liberation culminates in attaining the desired goal and that is told as बन्धान्मुक्तये and this is not a direct means for liberation is indicated by क्रमेण मप्राप्तये भवति. That means through आत्मसाक्षात्कार and so on. निबन्धाय भवति - अधोगतिप्राप्तये भवति इत्यर्थः – निबन्ध means नियत बन्ध, Bondage that is bound to happen. That is explained in bhashya as अधोगतिप्राप्तये भवति as told earlier also अधोगच्छन्ति तामसाः (14-18). एतत् श्रुत्वा स्वप्रकृत्यनिर्धारणात् अतिभीताय अर्जुनाय एवम् आह – After learning about the distinguishing characteristics of दैव and आसुर प्रकृतिs, Arjuna got terribly scared not able to decide about his own nature. He was worried whether he was of demoniac nature.
 

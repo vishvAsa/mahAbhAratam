@@ -54,7 +54,7 @@ title = "06 न चैतद्विद्मः"
 Those same hosts of Dhṛitarāshtra, by killing whom we desire not to live, are confronting us. We do not know whether we may conquer them, or they us. Which then is better for us? (begged food or blood-bought food?)
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Shloka 6: After all, we may win the war (yad vaa jayema), or they may win over us (yadi vaa no jayayuh) - which of these is better (katarat gareeyah) for us (nah) - this (etat) we do not know (na vidmah).
 

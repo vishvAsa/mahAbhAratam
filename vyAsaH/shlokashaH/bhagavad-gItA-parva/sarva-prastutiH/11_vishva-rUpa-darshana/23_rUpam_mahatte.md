@@ -70,7 +70,7 @@ Beholding Your mighty form, as described earlier, which is an exceedingly terrif
 **व्यथिताः** चलिताः; भीता वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महाबाहो Hey Mahaabaahu, बहुवक्त्रनेत्रं having many faces and eyes, बहु बाहूरुपादं and many arms, thighs and feet, बहूदरं many stomachs, बहुदंष्ट्राकरालं and being fierce with many large protruding teeth ते महत् रूपं this mighty form of yours दृष्ट्वा having seen लोकाः तथा अहं प्रव्य थिताः all the people told earlier and myself are extremely scared.
 

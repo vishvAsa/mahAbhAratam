@@ -94,7 +94,7 @@ These hosts of superior Devas beholding You as the foundation of the universe, r
 वक्ष्यमाण-वक्त्र-प्रवेश-व्यवच्छेदायाह -- **त्वत्-समीपम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अमी सुरसङ्घाः These groups of gods त्वा विशन्ति हि do enter into you, is it not? केचित् भीताः प्राञ्जलयः गृणन्ति some being scared, pray to you with folded hands. महर्षिसिद्धसङ्घाः The groups of great seers and siddhas स्वस्ति इत्युक्त्वा chanting ‘svasti’ पुष्कलाभिः स्तुतिभिः त्वां स्तुवन्ति eulogise you with appropriate powerful prayers.
 
@@ -128,7 +128,7 @@ Among them, some in fear, on seeing Your extremely terrible and wonderful form, 
 एतेनापि **केचिद्** इत्यस्य देव-विशेष-विषयत्वं सिद्धम्, अन्येषां तु भूतानां पलायनस्य वक्ष्यमाणत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषु एव केचिद् अति उग्रम् अति अद्भुतं च तव आकारम् आलोक्य भीताः प्राञ्जलयः स्वज्ञानानुगुणं स्तुतिरूपाणि वाक्यानि गृणन्ति - उच्चारयन्ति – Among them only some being extremely frightened on seeing your extremely scary and most marvelous form, utter sentences of the form of prayers according to their knowledge with folded hands.
 
@@ -160,7 +160,7 @@ Others, the bands of seers and Siddhas, knowers of the truth, higher and lower, 
 अत्र स्तुतेः पौष्कल्यं प्रामाणिक-सर्वेश्वरत्वादि-कथनम् इत्य् अभिप्रायेणाह -- **भगवद्-अनुरूपाभिर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपरे महर्षिसंघाः सिद्धसंघाः च परावरतत्त्व-याथात्म्यविदः स्वस्ति इति उक्त्वा पुष्कलाभिः भगवदनुरूपाभिः स्तुतिभिः स् तुवन्तिस्तुवन्ति – Other groups of great seers and siddhas, who are knowledgeable about the lower and higher orders of reality, uttering the wor higher orders of reality, uttering the word ‘svasti’ eulogise you with hymns of praise that are d ‘svasti’ eulogise you with hymns of praise that are appropriate to the Supreme Person.
 

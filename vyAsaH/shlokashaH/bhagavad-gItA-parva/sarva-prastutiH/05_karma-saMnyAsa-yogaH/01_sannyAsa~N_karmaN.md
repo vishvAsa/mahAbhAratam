@@ -85,7 +85,7 @@ This is what is objected to: In the second chapter, you have said that Karma Yog
 "कर्म ज्यायो ह्य् अकर्मणः" \[3।8\] इति ज्यायस्त्वेन शंसनम् इत्य् अभिप्रायेणाह -- **प्रशंससीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन उवाच संन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि ।  
 यच्छ्रेय एतयोरेकं तन्मे ब्रूहिब्रू हि सुनिश्चि तम् सुनिश्चि तम् ॥ 1 ॥  
@@ -123,7 +123,7 @@ Therefore, of these two, Jnana Yoga and Karma Yoga - tell me precisely which by 
 अत्रैक-फल-साधनत्वाद् विकल्पे प्राप्ते सौकर्यादि-गुण-योगाच् छ्रेयस्त्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र एतयोः ज्ञानयोगकर्मयोगयोः आत्मप्राप्तिसाधनभावे यद् एकं सौकर्यात् शैᯚयात् च श्रेयः श्रेष्ठम् इति सुनिश्चि तम्, तत् मे ब्रू हि - The line of thought for interpreting the part एतयोरेकं सुनिश्चि तं श्रेयः is like this - If karmayoga is to be given up, how can it be worthy of practicing? If Jnanayoga is the means for the vision of the Self, how can Karmayoga also be such a means? In the second chapter it was told that Jnanayoga is direct means to vision of self without the need for anything else in between –
 

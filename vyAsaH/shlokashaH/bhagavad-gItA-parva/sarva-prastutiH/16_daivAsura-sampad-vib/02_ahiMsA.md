@@ -58,7 +58,7 @@ title = "02 अहिंसा"
 स्व-पीडा ऽपि मूर्खाणां पर-पीडाभिप्रायेति वा भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहिसा - परपीडावर्जनम् – Abstaining from causing injury to others.
 
@@ -82,7 +82,7 @@ Either in vak, manas or kaa Either in vak, manas or kaaya ya –Injury caused by
 तथापि "सत्यं भूत-हितं प्रोक्तम्" इति नियमाद् भूत-हितोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत्यं - यथादृष्टार्थगोचरभूतहितवाक्यम् – Satyam means words that do good to other beings and that are known through valid means. (सत्यं भूतहितं प्रोक्तम्) अक्रोधः - परपीडाफलचित्तविकाररहितत्वम् – Not having a negative mindset of finding benefit only in making others suffer.
 
@@ -120,7 +120,7 @@ suffer.
 स्वभावार्थ-शास्त्र-प्राप्तानां निद्राशन-महायज्ञ-दण्ड-कुण्डिकादीनां त्यागायोगाद् विशेषे नियच्छति -- **आत्म-हित-प्रत्यनीके**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्यागः – आत्महित प्रत्यनीकपरिग्रहविमोचनम् – renouncing possessions opposed to one’s good.
 
@@ -142,7 +142,7 @@ suffer.
 "शान्तो दान्तः" \[बृ.उ.4।4।23\] इत्यादिष्व् इव शान्तिर् इह बाह्येन्द्रिय-गतेत्य् अभिप्रायेणाह -- **इन्द्रियाणाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शान्तिः - इन्द्रियाणां विषयप्रावण्यनिरोधसंशीलनम् – Practice of controlling the senses from indulging in sense experiences is tranquility.
 
@@ -165,7 +165,7 @@ suffer.
 अक्रोधाहिंसादिष्व् इव प्रतियोगि-लक्षण-द्वारेण अपैशुनं लक्षयति -- **परानर्थे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपैशुनं – परानर्थकर वाक्यनिवेदन अकरणम् – Refraining from speaking what causes damage to others ing from speaking what causes damage to others is apaishuna.
 
@@ -200,7 +200,7 @@ Even if someone has some defects, if we tell that it may cause अनर्थ t
 दुःखासहिष्णुत्वं तन्-निराकरणेच्छेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दया -भूतेषु - सर्वेषु दुःखासहिष्णुत्वम् – Nature of not being able to tolerate grief caused to any being.
 
@@ -229,7 +229,7 @@ It is said बलवान् इन्द्रियग्रामः वि�
 अयोग्य-स्पृहा-रूपं लौल्यम् इह निषिध्यत इत्य् अभिप्रायेणाह -- **विषयेष्व्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अलोलुप्त्वम् – अलोलुपत्वम् । अलोलुत्वम् इति वा पाठः, विषयेषु निःस्पृहत्वम् इत्यर्थः – It is alolupatva or alolutva.
 
@@ -255,7 +255,7 @@ Not desiring sense experiences.
 तद्-व्यतिरेक-विवक्षया फलतो मार्दवं व्यनक्ति -- **साधु-जने**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मार्दवम् - अकाठिन्यम्, साधुजनसंश्लेषार्हता इत्यर्थः – Not being of harsh nature. Means worthy of mingling with good natured ones.
 
@@ -282,7 +282,7 @@ Not speaking harsh words – vak should be स्वात्मानं वा
 प्रख्याताभिजन-विद्या-वृत्ता हि महान्तः परेष्व् अप्य् अकार्य-कारिष्व् अपत्रपन्ते, स्वयं तु किम् उतेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ह्रीः - अकार्यकरणे व्रीडा – ‘hreeh’ means sense of shame in doing what ought not to be done.
 
@@ -304,7 +304,7 @@ Not speaking harsh words – vak should be स्वात्मानं वा
 एतेन क्रीडा-परिहास-मृगयाक्षादिष्व् अप्रसङ्गो ऽपि दर्शितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अचापलं - स्पृहणीयविषयसन्निधौ अच अचञ्चलत्वम् – not getting attracted to sense objects worthy of desire even when they are present right in front.
 

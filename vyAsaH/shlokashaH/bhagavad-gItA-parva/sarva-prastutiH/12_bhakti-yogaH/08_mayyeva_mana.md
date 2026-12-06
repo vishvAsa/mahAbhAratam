@@ -47,7 +47,7 @@ title = "08 मय्येव मन"
 सङ्गति-प्रदर्शनायाह -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मनः मयि एव आधत्स्व Keep your mind in ME only. बुद्धि मयि निवेशय Keep your buddhi in ME only. अतः ऊर्ध्वं मय्येव निवसिष्यसि After that you will be living in ME only. न संशयः There is no doubt in this aspect.
 
@@ -73,7 +73,7 @@ title = "08 मय्येव मन"
 **मयि मनः समाधानं कुर्व्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः अतिशयितपुरुषार्थत्वात्, सुलभत्वात्, अचिरलभ्यत्वात् च– For that reason, because I am the most exalted benefit that is sought after, and also because I can be attained very soon,
 
@@ -98,7 +98,7 @@ Let your Buddhi 'enter into Me,' strengthened by the conviction that I alone am 
 **अहम् एवेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मयि बुद्धि निवेशय - अहम् एव परमप्राप्य इति अध्यवसायं कुरु – have firm resolution that I am only the ultimate object of attainment.
 
@@ -136,7 +136,7 @@ Then you will 'live in Me alone,' i.e., You will live in Me alone immediately af
 तस्मिन् मय्य् अध्यवसायं कुरुष्वेति चार्जुनं प्रत्य् अनुशिष्टम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत ऊर्ध्वं मयि एव निवसिष्यसि - अहम् एव परमप्राप्य इति अध्यवसायपूर्वक-मनोनिवेशनानन्तरम् एव मयि निवसिष्यसि इत्यर्थः – Immediately on fixing your mind in ME with the form resolution that I am only the ultimate purpose, you will be living in ME.
 

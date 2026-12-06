@@ -51,7 +51,7 @@ Thus, eipped with a mind which is firmly set in Yoga, called Sannyasa, consideri
 **लौकिकम्** इत्यादि स्वभावार्थ-प्राप्तयोः सामान्य-रूपम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं This way सन्यासयोगयुक्तात्मा having a mind associated with the yoga of offering doership, enjoyership etc to ME शुभाशुभफलैः कर्मबन्धनैः मोक्ष्यसे will be released from the bondage of karmas having auspicious and inauspicious results विमुक्तः Having got rid of that माम् उपैष्यसि you will attain ME.
 
@@ -81,7 +81,7 @@ you will free yourself from countless bonds, called ancient Karmas, productive o
 **माम् उपैष्यसि** इत्य् एतत्-सामर्थ्यात् **सर्वैर्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Fruits that are favourable and not favourable.
 
@@ -110,7 +110,7 @@ Freed from them, you shall come to Me only.
 "माम् एवैष्यसि" \[9।34\] इति च वक्ष्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतं ह वाव न तपति । किमहं साधु नाकरवम् । किमहं पापमकरवमिति । उभे ह्ये वैष एते आत्मानं स्पृणुते । (स्पृणुते – रक्षति) – he does not worry ‘I did not do good deeds which lead to svarga and others or I done bad deeds which leads to hell’ and so on. Both punya and paapa does not taint such a one.
 

@@ -62,7 +62,7 @@ O Being of matchless greatness! You are the father of this world, of all that mo
 निरुपाधिक-पितृत्व-गुरुत्वे पूज्यतमत्व-हेतुर् इत्य् अभिप्रायेणाह -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 11.43 11.43
 
@@ -122,7 +122,7 @@ There is none eal to You. How then could there be in the three worlds another gr
 अनेन साम्यैक्योत्तीर्ण-व्यक्त्य्-अन्तरत्व-पक्षा निरस्ता वेदितव्याः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न त्वत्समः अस्ति अभ्यधिकः कुतः अन्यः लोकत्रये अपि – in all three worlds, there is no one e in all three worlds, there is no one equal to you qual to you and how can there be anyone else greater than you?
 

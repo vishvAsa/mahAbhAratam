@@ -46,7 +46,7 @@ title = "22 वेदानां सामवेदोऽस्मि"
 अतो ऽत्र चन्द्रस्य नक्षत्र-जातीयत्वाभावात् षष्ठ्य्-अभिहितस्य सम्बन्ध-सामान्यस्य प्रमाण-सिद्ध-विशेषे पर्यवसानम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वेदानां सामवेदः अस्मि Among the four Vedas, I am the Sama Veda. देवानां वासवः अस्मि Among the Gods I am Indra. इन्द्रियाणां मनश्च अस्मि Among the sense organs I am the mind. भूतानां चेतना अस्मि I am the consciousness in the beings.
 
@@ -76,7 +76,7 @@ title = "22 वेदानां सामवेदोऽस्मि"
 इति च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वेदानाम् - ऋग्यजुःसामाथर्वणां य उत्कृष्टः सामवेदः सः अहम् – Among the Vedas which are Rig Veda, yajur veda, Sama Veda and Atharvana Veda, I am the Sama Veda which is the paramount.
 
@@ -98,7 +98,7 @@ Of the gods, I am Indra.
 वासव-शब्दस्येन्द्र-शब्देन व्याख्यानम् अतिशय-द्योतनार्थम् -- "इदि परमैश्वर्ये" \[धा.पा.1।63\] इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देवानाम् इन्द्रः अहम् अस्मि – I am Indra among Gods.
 
@@ -123,7 +123,7 @@ Of eleven sense-organs, I am the sense-organ called Manas which is most paramoun
 अयम् अभिप्रायः -- "इन्द्रियाणि दशैकं च" \[13।5\], "एकादशं मनश् चात्र" \[वि.पु.1।2।46\] इत्यादिषु मनसो ऽपीन्द्रियत्वेन व्यपदेशात् क्वाचित्कः पृथग्-व्यपदेशो गो-बलीवर्द-न्यायाद् इति निर्धारणोपपत्तिः -- इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एकादशानाम् इन्द्रियाणां यत् उत्कृष्टं मन इन्द्रियं तदहम् अस्मि – Among the eleven sense organs, I am the Mind which is Superior to others.
 
@@ -166,7 +166,7 @@ Of living beings, namely, of those with consciousness, I am that consciousness. 
 अतस् सम्बन्ध-मात्र-विवक्षयैवात्र षष्ठी युक्तेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भूतानामस्मि चेतना – Here the षष्ठी विभक्ति is not in निर्धारणार्थ – but it is in सम्बन्धसामान्य. There is no being called चेतना and so it means the consciousness in beings. The bhashya is चेतनावतां चेतना just like तेजस्तेजस्विनामहम् (10-36), सत्वं सत्ववताम् (10-36) where the most prominent quality of a qualified object is intended.
 

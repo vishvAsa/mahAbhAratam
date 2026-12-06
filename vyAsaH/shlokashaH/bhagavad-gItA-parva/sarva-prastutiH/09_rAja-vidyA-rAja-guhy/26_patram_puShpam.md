@@ -81,7 +81,7 @@ Whoever offers to Me with true devotion a leaf, or a flower, or a fruit or water
 इत्यादि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मद्याजिनाम् अयमपि विशेषोऽस्तीत्याह –
 
@@ -120,7 +120,7 @@ That true devotion is love of such an exalted kind that the devotee cannot susta
 तद् व्यञ्जयति -- **अत्यर्थम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्यर्थमत्प्रियत्वेन तत् प्रदानेन विना आत्मधारणमलभमानतया तदेकप्रयोजनो यो मे पत्रादिकं ददाति; - means with utmost love towards ME, not able to sustain self without offering ME, and treating that kind of offering alone as the benefit he who offers ME patra and others
 
@@ -164,7 +164,7 @@ Such an offering coming from a heart rendered pure with that singleness of purpo
 फलाभिलाषिणाम् अपि काचिद् भक्तिर् अस्तीति तद्-व्युदासाय तच्-छब्द इत्य् अभिप्रायेण **तथा-विध-भक्त्युपहृतम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्य प्रयता प्रयतात्मन त्मनः तत् प्रदानैकप्रयोजनत्वरूप शुद्धियुक्त मनसः,:,:, - of such a person who thinks that offering with love to Bhagavan is the ultimate benefit and being endowed with a mind having such purity,
 
@@ -205,7 +205,7 @@ I, the Lord of the universe, whose sport consists in the origin, maintenance and
 **अश्नामि** इत्य् उपभोग-मात्र-लक्षणा; तेन निवेद्याभावे पत्रादिकम् अपि निवेद्यं स्याद् इति व्यज्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहं – सर्वेश्वरो निखिलजगदुदय-विभवलयलीलो अवाप्तसमस्तकामः सत्यसङ्कल्पः अनवधिकातिशयासंख्येय कल्याणगुणगणः - I who is the Overlord of all, have as sport the creation, sustenance and dissolution of entire world, one whose all desires are fulfill dissolution of entire world, one whose all desires are fulfilled, of True Will, an abode to ed, of True Will, an abode to innumerable groups of limitless unsurpassed auspicious qualities, स् वाभाविकानवधिकातिशयानन्दस्वाभाविकानवधिकातिशयानन्द – स्वानुभवे वर्तमानोऽपि – though established in the unlimited unsurpassed bliss of self experience,
 
@@ -240,7 +240,7 @@ Thus it is declared in the Moksa-dharma: "Whatever acts are consecrated by those
 परमैकान्ति-जन-दत्तानां भगवतात्यादरेण शिरसा प्रतिग्रहो मोक्ष-धर्मे ऽभिहित इत्याह -- **यथोक्तम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथोक्तं मोक्षधर्मे – ‘याः क्रियाः संप्रयुक्ता स्युः एकान्तगतबुद्धिभिः । तस्सर्वाः शिरसा देवः प्रतिगृण्हाति वै स्वयम्’ (
 

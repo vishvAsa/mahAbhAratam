@@ -54,7 +54,7 @@ title = "31 ये मे"
 प्राधान्यं चात्र मोक्ष-साधने ज्यायस्त्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अयम् एव साक्षाद् उपनिषत्सारभूतः अर्थः इति आह -
 
@@ -101,7 +101,7 @@ There are those persons who are alified to understand the Sastras and decide for
 अपि-शब्दो वर्ग-त्रय-समुच्चय-पर इति -- **ते सर्व** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये मानवाः शास्त्राधिकारिणः 'अयम् एव शास्त्रार्थः' इत्येतत् मे मतं निश्चित्य तथा अनुतिष्ठन्ति, ये च अननुतिष्ठन्तः अपि अस्मिन् शास्त्रार्थे श्रद्दधाना भवन्ति, ये च अश्रद्दधाना अपि 'एवं शास्त्रार्थो न संभवति' इति न अभ्यसूयन्ति, अस्मिन् महागुणे शास्त्रार्थे दोषमनाविष्कुर्वन्तो भवन्ति इत्यर्थः; ते सर्वे बन्धहेतुभिः अनादिकाल आरब्धैः सर्वैः कर्मभिः मुच्यन्ते ।  
 ‘तेऽपि पि कर्मभिः’ ’ ’ ’ इति अपिशब्दाद् एषां पृथक्करणम् । इदानीम् अननुतिष्ठन्तः अपि अस्मिन् शास्त्रार्थे श्रद्दधाना अनभ्यसूयवः च श्रद्धया च अनसूयया च क्षीणपापा अचिरेण इमम् एव शास्त्रार्थम् अनुष्ठाय मुच्यन्ते इत्यर्थः ।
@@ -158,7 +158,7 @@ By the term, api (even) in 'te pi karmabhih' ('even they from Karmas'), these me
 इत्यादि-सिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदानीम् अननुतिष्ठन्तः अपि – Again one more objection may be raised. If those who have shraddhe and do not have असूया are equal to those who are doing अनुष्ठान also in addition, then will not the shastra which ordains अनुष्ठान become futile? In order to answer that objection Bhashya is – इदानीं अन्ननुतिष्ठन्तोऽपि – very subtle aspect is highlighted by Swamy Deshika here. अस्मिन् शास्त्रार्थे श्रद्दधाना अनभ्यसूयवः च श्रद्धया च अनसूयया च क्षीणपापा अचिरेण इमम् एव शास्त्रार्थम् अनुष्ठाय मुच्यन्ते इत्यर्थः – How can mere श्रद्धा and अनसूया be causes of getting rid of all sins? Deshika quotes Mahabharata sloka – धर्मः श्रुतो वा दृष्टो वा स्मृतो वा कथितोऽपि वा । अनुमोदितो वा राजेन्द्र पुनाति पुरुषं सदा ॥ (भा. आश्व. 94-29). This interpretation shows the उदारस्वभाव of भगवान् as well as भाष्यकारर् who has given hope to all categories of people. What is seen in other commentaries that all these are combined in one category is not accepted by us. Those who do not have anushthaana, do not have shraddha but do not have asuyaa would get shraddhaa over a period of time due to the fact of not having asuyaa itself as shown in Mahabharata pramana. That is a special interpretation by
 

@@ -39,7 +39,7 @@ title = "19 स घोषो"
 Dhrtarastra said - Sanjaya said
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 sloka 19.
 
@@ -62,7 +62,7 @@ Pandavas had 7 akshouhini and kauravas 11 akshauhini sainya, he says so. It is f
 Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्र शूरा महेष्वासा – They are valiant, having huge bows धनुस्, all are equal to Bhima and Arjuna. Drupada – महारथः – one who was at the highest level as a warrior. वीर्यवान्, नरपुङ्गवः (श्रेष्ठः), विक्रान्तः - शूरः, सर्व एव महारथाः - Duryodhana uses big adjectives for all
 
@@ -141,7 +141,7 @@ All the sounds (Sa ghoshah) sounded one after another, pierced through (vyadaara
 Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्य विषादम् आलोक्य भीष्मः तस्य हर्षं जनयितुं सिहनादं शङ्खाध्मानं च कृत्वा शङ्खभेरीनिनादैः च विजयाभिशंसिनं घोषं च अकारयत् - On seeing Duryodhana’s despondency, Bhishma roared like a lion, blew his conch and made others sound loudly various instruments such as Bheri and others generating a resounding noise indicating their desired victory.
 
@@ -165,7 +165,7 @@ Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords
 एवं भीमसेनादि-शङ्ख-चतुष्टय-विशेषे नाम-निर्देशो ऽपि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Lord of Lords, Sri Krishna, who was charioteer of Arjuna and Arjuna sitting in that great chariot which was capable of winning over the three worlds, blew their divine conches Srimat Panchajanya and Devadatta shaking all the three worlds.
 
@@ -188,7 +188,7 @@ Then, both Yudhisthira and Bhima blew their respective conchs separately.
 यद् वा यथा-स्वं प्रहर्ष-द्योतनाय क्रमात् प्रदध्मुर् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततो युधिष्ठिरवृकोदरादयः च स्वकीयान् शङ्खान् पृथक् पृथक् प्रदध्मुः – Then Yudhishtira and Vrukodara and others blew their conches oe after the other.
 
@@ -214,7 +214,7 @@ That tumult rent asunder the hearts of your sons, led by Duryodhana.
 "व्यदारथत्" इत्य् अस्य वक्ष्यमाणाभिप्राय-द्योतकं प्रतिपदं **बिभेद** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स घोषो दुर्योधनप्रमुखानां सर्वेषाम् एव भवत्पुत्राणां हृदयानि बिभेद – That great tumult pierced the hearts of all your sons starting with Duryodhana.
 
@@ -311,7 +311,7 @@ So said Sanjaya to Dhrtarastra who was longing for their victory.
 Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदीक्षणक्षमे स्थाने – for सेनयोरुभयोर्मध्ये –– A place where he can see them clearly स् थापय – Bhashya is अचोदयत् – this means नियोग – आज्ञा – like vidhi. अचोदयत् shows आश्च र्य that SriKrishna who is सर्वप्रशासिता as said ‘प्रशासितारं सर्वेषां अणीयांसम् अणीयसाम्’ became a नियोज्य. सञ्जय उवाच एवमुक्तो हृषीकेशो गुडाकेशेन भारत ।
 

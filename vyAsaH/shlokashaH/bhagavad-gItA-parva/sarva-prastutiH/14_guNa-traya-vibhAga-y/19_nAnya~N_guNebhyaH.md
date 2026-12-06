@@ -47,7 +47,7 @@ title = "19 नान्यङ् गुणेभ्यः"
 सांसारिक-त्रिगुणातिक्रमः, प्रवृद्धेन सत्त्वेनोर्ध्व-गमनं च सुसङ्गतम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आहारविशेषैः फलाभिसन्धिरहितसुकृतविशेषैः च परम्परया प्रवर्धितसत्त्वानां गुणात्ययद्वारेण ऊर्ध्वगमनप्रकारम् आह –
 
@@ -82,7 +82,7 @@ The seer has in the first place to totally subdue his Rajas and Tamas and stay i
 पुरुष-धर्म-भूत-प्रयत्नाश्रयत्व-लक्षण-कर्तृत्व-व्युदासायाह -- **स्वानुगुण-प्रवृत्तिषु कर्तार** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ऊर्ध्वं गच्छन्ति सत्वस्थाः - By this moksha has been told as the fruit for one who is established in satva. Now for one who has transcended the three qualities, अपवर्ग is going to be told. How can this be told – are they not contradicting as one is being in satva while the other is going beyond gunas - is the doubt which is answered here. It was told earlier that by consuming satvik food items satva guna increases. So with increased satva, one would go beyond the three qualities which are related to samsara and attain moksha is quite reasonable only is the bhaava. Such a one would increase his satva guna and through that he transcends the three qualities.
 
@@ -124,7 +124,7 @@ Further he perceives what is 'other than the Gunas,' i.e., perceives the Gunas w
 स्वरूपैक्य-भ्रम-व्युदासायानन्तर-ग्रन्थ इत्य् अभिप्रायेण मद्-भाव-शब्दार्थम् आह -- **मम यो भाव** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गुणेभ्यः च परं वेत्ति - कर्तृभ्यो गुणेभ्यः च परम् - अन्यम् आत्मानम् अकर्तारं वेत्ति; - गुणेभ्यश्च परं वेत्ति means realizes that one who is different from the qualities which are the doers, that is the Atman, is not the agent of action,
 
@@ -179,7 +179,7 @@ The purport is this: The self, pure in nature by Itself, gains agency through va
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् उक्तं भवति – This is the gist of this teaching -
 
@@ -206,7 +206,7 @@ Earlier what was told as यज्ञशिष्टाशिनः सन्त
 It is stated that one attains to the likeness of the Lord after perceiving the self as a non-agent and as other than the Gunas. What is meant by the state of likeness to the Lord; Sri Krsna now describes it:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भवति गोतम (कठ. 2-4-15), meaning similarity of two waters mixed together and not identity – वरूपैक्य is not meant here. So मद्भावम् is to be taken as साम्य – similarity. By this the word परम् does not denote Paramatman is clear.
 

@@ -54,7 +54,7 @@ title = "14 दैवी ह्येषा"
 उत्कृष्टापकृष्ट-सन्निधाव् उत्कृष्ट-ग्रहण-शीलता **भोक्तृ-वर्गस्येत्य्** अनेन सूचिता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 14 – first half
 
@@ -96,7 +96,7 @@ By your very nature you are of unsurpassable, supreme bliss, are eternal, unchan
 दुःखेनातिक्रमणीया भगवत्-प्रपत्ति-रहितैर् लङ्घयितुम् अशक्यैव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मम एषा गुणमयी सत्त्वरजस्तमोमयी माया यस्माद् दैवी देवेन क्रीडाप्रवृत्तेन मया एव निर्मिता, तस्मात्सर्वैः दुरत्यया दुरतिक्रमा - Because this maaya of mine which is made of qualities – means satva, rajas and tamas being दैवी माया that is having been created by ME who is sporting, is impossible to overcome for all.
 
@@ -143,7 +143,7 @@ The word Maya is used for the effects of the three Gunas, because it has got the
 माया-शब्द-प्रयोगस्य सत्य-विषयत्वाद् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 19 19-19 19 19,20) इत्यादौ – This prakruti has got the name माया due to its capability to create wonderful effects just like the st like the आसुरास्त्र, राक्षसास्त्र etc. which are also called by similar name due to their effects. There is also usage like that. In Vishnu Purana it is said thus: ‘Then to protect him (Prahlada) came the supreme chakra ordered by Bhagavan and sporting a a garland of flames, having the name Sudarshana and most coveted. Moving fast knowing the steps of Shambarasura, that Sudarshana chakra which was protecting the boy destroyed the thousands of wonderful effects created by Shambarasura one by one’.
 
@@ -191,7 +191,7 @@ Even with regard to magicians, when the term, Mayavin (one who possesses Maya) i
 अतो युक्तं विचित्र-कार्य-करत्वम् एव माया-शब्द-प्रवृत्ति-निमित्तम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो माया मायाशब्दो न मिथ्यार्थवाची । ऐन्द्रजालिकादिषु अपि केनचिद् मन्त्रौषधादिना मिथ्यार्थविषयायाः पारमार्थिक्या एव बुद्धेः उत्पादकत्वेन मायावी इति प्रयोगः - So the word माया does not mean मिथ्या or false. Even in case of magic ( of magic (इन्द्रजाल) by using some mantra or medi) by using some mantra or medi ) by using some mantra or medicine an idea of reality is created in the mind in cine an idea of reality is created in the mind in respect of things which are false and so the usage of मायावी for those who do that is found.
 
@@ -244,7 +244,7 @@ The Maya of the Lord, which is absolutely real and which consists of the Gunas, 
 इति। चोद्य-परिहारतां दर्शयन्न् उपसंहरति -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 It is said about this माया of Bhagavan which is made of three gunas and which is real as ‘One should know माया as प्रकृति and one who posses possesses that Maya as ses that Maya as महेश्वर’ (
 
@@ -290,7 +290,7 @@ Sri Krsna teaches the way of deliverance from Maya: (b) But those who take refug
 उपासन-प्रकरणत्वाद् वक्ष्यमाणार्तादि-चतुष्टय-साधारणत्वाच् चोपासनाङ्ग-भूता प्रपत्तिर् अत्रोच्यत इत्य् अभिप्रायेणाह -- **मायाम् उत्सृज्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 When Krishna says that the entire world does not know HIS wonderful nature due to the delusion caused by Prakruti, Arjuna would naturally ask ‘then what is way to escape this bondag bondage of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad e of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad Yamunacharya
 

@@ -55,7 +55,7 @@ Now, hear about the pleasure to which the knowledge, action, agent etc., already
 **इदानीम्** इति -- साधन-भेदस्योक्तस्य साध्य-भेदाकाङ्क्षावसर इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.36 Sloka 18.36 – first half
 
@@ -98,7 +98,7 @@ o practicing for a long time.
 दुःख-शब्दस्यात्र सङ्कोचकाभावात् कृत्स्न-विषयत्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दुःखान्तं च निगच्छति - निखिलस्य सांसारिकस्य दुःखस्य अन्तं निगच्छति – and reaches the end of sorrow – that means reaches the end of all the sorrows of samsara.
 

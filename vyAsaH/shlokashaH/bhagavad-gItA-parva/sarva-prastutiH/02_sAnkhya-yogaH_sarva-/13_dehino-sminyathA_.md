@@ -77,7 +77,7 @@ title = "13 देहिनोऽस्मिन्यथा देहे"
 "अशोच्यान्" \[2।11\] इत्यादिना प्राग्-उक्तेन सङ्गमयति -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 For the embodied soul (dehinah), in this body (asmin dehe), just as (yathaa) childhood (koumaaram), youth (youvanam), and old age (jaraa) happen, in the same way (tathaa) getting anoth another body also happens (dehaantara praaptih). A viveki, dheera, one who has the er body also happens (dehaantara praaptih). A viveki, dheera, one who has the discrimination that the aatman and body are different (dheerah), in this regard (tatra), does not get confused (na muhyati).
 
@@ -135,7 +135,7 @@ This much has to be done here; the eternal selves because of Their being subject
 इत्य् **एतावद् अत्र कर्तव्यम्** इत्य् अन्वयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्तत्कर्मोचित-देहसंस्पृष्टानां – Though by nature all Atmans are अत्यन्तसमानs, the various differences in body etc are due to their own karmas. One gets associated with a body in accordance to one’s own karma.
 

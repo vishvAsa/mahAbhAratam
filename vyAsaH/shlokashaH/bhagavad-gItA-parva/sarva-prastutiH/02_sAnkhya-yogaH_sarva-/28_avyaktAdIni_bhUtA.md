@@ -42,7 +42,7 @@ title = "28 अव्यक्तादीनि भूतानि"
 **अव्यक्तादीनी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत्तो यद्रव्यस्य पूर्वावस्थाविरोध्यवस्थान्तरप्राप्तिदर्शनेन यः अल्पीयान् शोकः सोऽपिमनुष्यादिभूतेषु न संभवति इत्याह
 
@@ -117,7 +117,7 @@ Human beings etc., (i.e., bodies) exist as entities; their previous stages are u
 तद् इदम् उक्तं -- "**न तत्र परिदेवनानिमित्तम् अस्ती**"ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अ क्तादीनि अव्य भूतानि क्तमध्यानिव्य क्तमध्यानि भारत ।  
 अ क्तनिधनान्येव अव्य तत्र का परिदेवना ॥ 28 ॥

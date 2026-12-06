@@ -59,7 +59,7 @@ Arjuna said: These are two types of spiritual aspirants who are contrasted thus:
 तद् आह -- **परिपूर्णम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं In this way, सतत युक्ताः ये भक्ताः the Bhaktiyogis who are always thinking of you as the utmost goal त्वां पर्युपासते meditate on you totally च येऽपि and those अव्य क्तम् अक्षरं who meditate on the nature of the Individual Self who is unseen by our eyes and other senses तेषां के योगवित्तमाः among these two types of meditators, who attains their goal sooner?
 
@@ -93,7 +93,7 @@ Arjuna said: These are two types of spiritual aspirants who are contrasted thus:
 इति यम-स्मृति-वचने ऽपि पुरुषोत्तमाद् अर्वाचीन एवाव्यक्त-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये च अपि अक्षरं – प्रत्यगात्मस्वरूपं, तदेव च अव्य क्तं अव्य क्तं – चक्षुरादिकरण-अनभिव्य क्तस्वरूपम् अनभिव्य क्तस्वरूपम् उपासते; - and those again who meditate on the nature of अक्षर - the Individual Self which is अव्य क्त अव्य क्त the unmanifest – as it is not perceived by eye and other senses,
 

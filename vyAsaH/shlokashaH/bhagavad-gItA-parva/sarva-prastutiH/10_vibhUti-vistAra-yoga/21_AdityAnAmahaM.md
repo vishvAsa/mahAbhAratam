@@ -70,7 +70,7 @@ title = "21 आदित्यानामहं"
 इति सर्व-शरीर-वर्तिनां जीवानां ब्रह्म-स्वरूपैक्यम् उच्यत इति कुदृष्टि-मतम् उन्मूलितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भाष्यावतारिका एवं भग भगवतः स्वविभूतिभूतेषु सर्वेषु आत्मतया अवस्थानं तत्तच्छब्दसामानाधिकरण्यनिर्देशहेतुं प्रतिपाद्य विभूतिविशेषान् सामानाधिकरण्येन व्य पदिशतिव्य पदिशति । भगवति आत्मतया अवस्थिते हि सर्वे शब्दाः तस्मिन् एव पर्यवस्यन्ति । यथा देवो मनुष्यः पक्षी वृक्ष इत्यादयः शब्दाः शरीराणि प्रतिपादयन्तः तत्तदात्मनि पर्यवस्यन्ति । भगवतः तत्तदात्मतया अवस्थानम् एव तत्तच्छब्द-सामानाधिकरण्यनिबन्धनम्, इति विभूत्युपसंहारे वक्ष्यति - 'न तदस्ति विना यत्स्यान्मया भूतं चराचरम्।' (10 ' (10- 39), 39), इति सर्वेषां स्वेन अविनाभाववचनात् । अविनाभावश्च नियाम्यतया इति 'मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इति उपक्रमोदितम् ।
 
@@ -116,7 +116,7 @@ Answer – There is no place for imagining the power of words here – शब्
 क्वचिद् अव्यवहितं, क्वचिज् जीव-व्यवहितं च सामानाधिकरण्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आदित्यानाम् – Means among the sons of अदिति. Twelve आदित्यs are born of कश्यप and अदिति – विष्णु, इन्द्र, अर्यमा, धाता, त्वष्टा, पूषा, विवस्वान्, सविता, मैत्र, वरुण, अंशु and भग. They are called द्वादशादित्यs (वि.पु. 1-15-132,133). यः उत्कृष्टः - The genitive case – षष्ठी विभक्ति is in निर्धारणार्थ here – specifying one among them. That is indicated as उत्कृष्टः. Among various substances mentioned here for some their excellence is directly known while for some it is temporary. So सामानाधिकरण्य is some cases is direct while in some cases it is through जीवात्मा. ज्योतिषां रविः अंशुमान् – The meaning of ज्योतिषाम् is told as प्रकाशकानाम् in a general sense. The adjective जगति told makes it clear that it is not परंज्योति who is Paramatman because the brilliance of Sun is negligible in front of Bhagavan and it is given by HIM only – तस्य भासा सर्वमिदं विभाति. So जगति is used to indicate it. The word रविः applies equally to all the आदित्यs and hence bhashya is आदित्यगणः. मरीचिः मरुताम् – There are 49 मरुत्s. They are sons of दिति. They are present as seven groups of seven each.
 
@@ -140,7 +140,7 @@ Of luminuous bodies, namely, among luminaries in the world, I am the sun, the mo
 रवि-शब्दस्य द्वादशादित्य-साधारणत्वाद् एक-वचनं समुदायाभिप्रायम् इति प्रदर्शनायोक्तम् -- **आदित्य-गण** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वेषां स्वेन अविनाभाववचनात् । अविनाभावश्च नियाम्यतया इति 'मत्तः सर्वं प्रवर्तते' (10।8) इति उपक्रमोदितम् – A doubt is raised here – In statements such as – यज्ञदत्तं विना अन्ये गृहे न सन्ति, रज्जुं विना सर्पादिकं नास्ति –
 
@@ -168,7 +168,7 @@ Of Maruts I am the paramount Marici.
 मरुतो वायव एकोनपञ्चाशद् दिति-पुत्राः; येषां सप्तकाः सप्त गणा भवन्ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मरुताम् उत्कृष्टो मरीचिः यः सः अहम् अस्मि – Among the Maruts, I am Marichi who is the superior.
 
@@ -204,7 +204,7 @@ Of constellations, I am the moon. The genitive case here is not to specify one o
 मुख्ये सम्भवति लक्षणा न न्याय्या; न चात्र सर्वत्र निर्धारणार्थता -- "भूतानाम् अस्मि चेतना" \[10।22\], "सर्गाणाम् आदिर् अन्तश् च मध्यं चैवाहमर्जुन" \[10।32\], "वादः प्रवदताम् अहम्" \[10।32\], "अहम् एवाक्षयः कालः" \[10।33\], "उद्भवश् च भविष्यताम्" \[10।34\], "द्यूतं छलयताम् अस्मि" \[10।36\], "तेजस् तेजस्विनाम् अहम्" \[7।10\], "जयो ऽस्मि व्यवसायो ऽस्मि" \[10।36\] इत्यादिषु निर्धारणाभावात्; अतो ऽत्र चन्द्रस्य नक्षत्र-जातीयत्वाभावात् षष्ठ्य्-अभिहितस्य सम्बन्ध-सामान्यस्य प्रमाण-सिद्ध-विशेषे पर्यवसानम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नक्षत्राणाम् अहं शशी; न इयं निर्धारणे षष्ठी, ', 'भूतानाम् अस्मि चेतना' (गी.10.10.10-22) इतिवत् । नक्षत्राणां पतिः यः चन्द्रः सः अहम् अस्मि – Among the constellations I am the Moon. This is not in the sense of निर्धारण or definitive because Moon is not a star. It is like the usage “I am the consciousness in beings” told in the next sloka. I am the Moon who is the Lord of stars.
 

@@ -43,7 +43,7 @@ title = "21 त्रिविधन् नरकस्येदम्"
 मूल-च्छेदात् सर्वो ऽप्य् आसुर-स्वभावश् छिन्न एवेत्य् अभिप्रायेणाऽऽह -- **मूल-हेतुम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 16.21
 
@@ -76,7 +76,7 @@ Those three which constitute the 'gateway of this hell' in the shape of demoniac
 **आत्मनो नाशनम्** इति -- "असन्न् एव स भवति" [तै.उ.2।6।1] इत्यादि-क्रमेणेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आसुरस्वभावरूपस्य नरकस्य – This indicates there is no other hell than the three kaama, krodha and lobha. Why is Bhagavan teaching this? – So that one can get rid of aasura svabhaava. That is the reason why Bhagavan is teaching all these here. Kaama, krodha and lobha are explained right from 2nd chapter itself – dhyaayato vishayaan pumas: etc. kaamaat krodhobhijaayate and all that.
 
@@ -108,7 +108,7 @@ The nature of these has already been explained.
 द्वारं नाशनं प्रविशन्न् एव नश्यतीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत् च आत्मनो नाशनम्, कामः, क्रोधः, लोभ इति – And they cause destruction of Self. They are kaama, krodha and lobha. त्र याणांत्र याणां स्वरूपं पूर्वम् एव व्याख्यातम् – The nature of these twere explained earlier itself.
 
@@ -135,7 +135,7 @@ Therefore, one should renounce these three. Therefore, since they constitute the
 सर्वस्यासुर-स्वभावस्य परित्याज्यत्वे ऽपि विशेष-निषेधो ऽत्यन्त-परिहरणीयत्व-ज्ञापनायेत्याह -- **दूरतः परित्यजेद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् एतत् त्रयं त्यजेत् – because of that they have to be renounced.
 

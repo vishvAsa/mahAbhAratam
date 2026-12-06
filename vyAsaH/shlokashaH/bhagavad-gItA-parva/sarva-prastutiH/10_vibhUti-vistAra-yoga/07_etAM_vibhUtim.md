@@ -44,7 +44,7 @@ title = "07 एतां विभूतिम्"
 तद्-अनुसारेण पदार्थ-वाक्यार्थाव् आह -- **विभूतिर् ऐश्वर्यम्** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मम एतां विभूति This sovereignty of MINE योगं च and Yoga, यः तत्त्वतः वेत्ति one who knows as it exists सः such a one अविकम्प्येन योगेन युज्यते will be enjoined with unshakable Bhaktiyoga. अत्र न संशयः There is no doubt about this. विभूतिः - एश्वर्यम्, एतां सर्वस्य मदायत्तोत्पत्तिस्थितिप्रवृत्तिरूपां विभूति, मम हेयप्रत्यनीक-कल्याणगुण कल्याणगुणगण गण गणरूपं योगं च यः तत्त्वतो वेत्ति, सः अविकम्प्ये म्प्येन अप्रकम्प्ये म्प्येन भक्तियोगेन युच्यते । न अत्र संशयः । मद्विभूतिविषयं कल्याणगुणविषयं च ज्ञानं भक्तियोगवर्धनम् इति स्वयम् एव द्रक्ष्यसि इत्यभिप्रायः ।  
 विभूतिः - means sovereignty, this sovereignty of mine of the form of having the creation, sustenance and functioning of everything being subordinated to ME and my योग which is my being associated with the groups of auspicious qualities and being opposed to everything evil, one who knows these as they are to be known, such a person will be enj one who knows these as they are to be known, such a person will be enjoined with the oined with the Bhaktiyoga which is अविकम्प्य – meaning unshakable.
@@ -108,7 +108,7 @@ such a person becomes united with the Yoga or Bhakti of an unshakable nature. Of
 पूर्वापर-परामर्शाद् उपासकान्वित-योग-शब्दस्य योग-विशेष-निष्ठताम् आह -- **भक्तियोगेनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगेन युज्यते – The word योग somes twice here. Same word has different meanings when applied to different things. With respect to Bhagavan, Yoga told here is उभयलिङ्गत्वयोग. With respect to a साधक the Yoga is भक्तियोग. So योगेन युज्यते is steadfastness in the special means adopted for the उपासक. नात्रसंशयः - The explanation given is very interesting in bhashya. Bhashyakarar explains it as स् वयमेव द्रक्ष्यसि – even though it is established by shastra, it is properly understood with all clarity when it is directly perceived – that is साक्षात्कार gives most clarity. So मद्विभूतिविषयं कल्याणगुणविषयं च ज्ञानं भक्तियोगवर्धनम् इति स्वयम् एव द्रक्ष्यसि is the bhashya.
 

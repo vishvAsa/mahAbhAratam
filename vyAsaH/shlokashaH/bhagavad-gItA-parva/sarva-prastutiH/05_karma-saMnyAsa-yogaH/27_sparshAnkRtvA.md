@@ -97,7 +97,7 @@ seated with his trunk straightened in a posture fit for meditation (Yoga);
 **भ्रुवोर् अन्तरे कृत्वा** इत्यस्यैकार्थ्यम् आह -- **नासाग्र** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उक्तं कर्मयोगं स्वलक्ष्यभूतयोगशिरस्कम् उपसंहरति – The Karmayoga that was taught so far has योग which is of the nature of आत्मावलोकन or experience of the self as the prominent part is told here in conclusion. This also reminds of the
 
@@ -151,7 +151,7 @@ making the senses, Manas and intellect no longer capable of anything except the 
 "**यतेन्द्रिय**" इत्यादौ तु तत्-फल-भूता प्रवृत्त्य्-अनर्हतेत्यपुनरुक्तिर् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बाान् विषयस्पर्शान् बहिः कृत्वा - बाह्ये न्द्रियव्यापारं सर्वम् उपसंहृत्य,– The mula has बाह्यान् स्पर्शान् – since the word स्पर्श indicates experience and brings to memory the objects of experience, it is commented as बाह्यान् विषयस्पर्शान्. The meaning of बहिः कृत्वा is thus commented as withdrawing all the functions of the outward senses. He should be like पश्यन्नपि न पश्यति, श्रुण्वन्नपि न शृणोति etc. This is pratyaahaara. आहार is anything taken in through any sense organ. योगयोग्यासने ऋजुकाय उपविश्य, चक्षुषी भ्रुवोः अन्तरे - नासाग्रे विन्यस्य, - The meaning is explained as योगयोग्यासने and नासाग्रे विन्यस्य in line with what is going to be told in next chapter as उपविश्यासने युᲴयात् (6-12) and संप्रेक्ष्य नासिकाग्रम् (6-13). If the sight is fixed inbetween eyebrows, one would not see anything else.
 

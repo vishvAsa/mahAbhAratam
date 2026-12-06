@@ -85,7 +85,7 @@ Even though he has transgressed rules that ought to be followed and has failed t
 पूर्वोक्तैर् महात्मभिर् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सुदुराचारः अपि Though a person of very bad conduct माम् अनन्यभाक् भजते चेत् if such a person worships me thinking that there is no other benefit than just worshipping ME साधुरेव स मन्तव्यः he is a pious one foremost among vaishnavas and should be honoured with respect. सः सम्यग्व्यवसितः he is one who made the right resolution with a firm mind. तत्र तत्र जातिविशेषे जातानां यः समाचार उपादेयः परिहरणीयः च; तस्माद् अतिवृत्तः अपि उक्तप्रकारेण मा माम् अनन्यभाक् भजनैकप्रयोजनो भजते चेत्; साधुः एव सः – वैष्णवाग्रेसर एव सः,:,:, मन्तव्यः – बहुमन्तव्यः, पूर्वोक्तैः सम इत्यर्थः । कुत एतत्? सम्यग् व्यवसितो हि सः - यतः अस्य व्यवसायः सुसमीचीनः । भगवान् निखिलजगदेककारणभूतः परंब्रह्म नारायणः चराचरपतिः अस्मत्स्वामी मम गुरुः मम सुहृद् मम परमं भोग्यम् इति सर्वैः दुष्प्रापः अयं व्यवसायः तेन कृतः, तत्कार्यं च अनन्यप्रयोजनं निरन्तरं भजनं तस्य अस्ति, अतः साधुः एव; बुहुमन्तव्यः च । अस्मिन् व्यवसाये तत्कार्ये च उक्तप्रकारभजने संपन्ने सति तस्य आचारव्य तिक्रमः आचारव्य तिक्रमः स्वल्पवैकल्यम् इति न तावता अनादरणीयः, अपि तु बहुमन्तव्य एव इत्यर्थः ।  
 तत्र तत्र जातिविशेषे जातानां यः समाचार उपादेयः परिहरणीयः च; तस्माद् अतिवृत्तः अपि उक्तप्रकारेण माम् अनन्यभाक् भजनैकप्रयोजनो भजते चेत्; साधुः एव सः – वैष्णवाग्रेसर एव सः,:,:, - Though he has transgressed all the prescribed and prohibited duties and rules of conduct for those born in respective classes, if such a person worships ME with the idea that worshipping ME is the only benefit, he is the foremost among Vaishnavas
@@ -155,7 +155,7 @@ What can be the reason for this; The reason is that, he has rightly resolved, i.
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुत एतत्? सम्यग् व्यवसितो हि सः - यतः अस्य व्यवसायः सुसमीचीनः - Why is it so, if it is asked, because he is सम्यग्व्यवसित ग्व्यवसितः - his firm understanding or resolve is proper.
 
@@ -233,7 +233,7 @@ No, if it be said that transgression of rules will annul the flow of worship, as
 स्वस्य तु कार्यासिद्धिर् इति शङ्का-पूर्वकम् अनन्तर-श्लोकम् अवतारयति -- ननु नाविरत इति। न केवलं प्राप्ति-मात्र-निषेधः श्रुतौ अपितु प्रज्ञानस्यापि निषेधो ऽभिप्रेत इत्य् अभिप्रायेणोक्तम् उत्तरोत्तर-भजनोत्पत्ति-प्रवाहं निरुणद्धीति। तथा चोच्यते -- पापं प्रज्ञां नाशयति क्रियमाणं पुनः पुनः। नष्ट-प्रज्ञः पापम् एव पुनर् आरभते द्विज (नरः) \[म.भा.५।३५।६१६२\] इति। प्रतिबन्धक-रजस्-तमो-मूलभूत-पाप-निरासाय ह्य् आचारः तस्मिंश् च पापे मद्-भजनेन विनिवृत्ते सति नोपासन-प्रतिबन्ध इत्य् अभिप्रायेणाह मत्-प्रियत्वेति। विकलस्य विलम्ब-शङ्का-प्रतिक्षेपार्थः क्षिप्र-शब्दः। धर्म-शब्दो ऽत्र प्रकरणाद् अनन्य-भजन-परः। आत्म-शब्दश् च तत्-करण-भूत-मनो-विषयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बहुमन्तव्यः. – बहुमान - He should be honoured with great respect. And he is equal to the devotees told earlier. The अवधारण एव in साधुरेव gives meaning of साम्य – so it is to be taken to mean साधुरिव. It is like विष्णुरेव भूत्वा इमान् लोकान् अभिजयति (यजु. 2-1-3-16). कुत एतत्? सम्यग् व्यवसितो हि सः - यतः अस्य व्यवसायः सुसमीचीनः – How can one of proper conduct and one with improper conduct be equal? How can one who has abundant means and one whose means is very weak be equal? If there is no equality in the means, there should not be equality in fruits also. The answer given is ‘सम्यग्व्यवसितो हि सः’. The word हि indicates the reason why there is equality. The reason why his firm resolution is very proper, for the same reason he becomes equal and deserves to be honoured with respect.
 

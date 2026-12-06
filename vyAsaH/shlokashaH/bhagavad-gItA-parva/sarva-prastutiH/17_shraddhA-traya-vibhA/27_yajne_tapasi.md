@@ -45,7 +45,7 @@ title = "27 यज्ञे तपसि"
 तदुपजीवनेनानन्तरं लिलक्षयिषिते ब्राह्मणादि-त्रिके तत्-प्रयोगोपपत्तिर् उपसंह्रियत इत्य् अभिप्रायेणाऽऽह -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यज्ञे तपसि दाने च स्थितिः Means being rooted in Yajna, Daana and Tapas, or the anushthaana of Yajna, Daana and Tapas by traivarnikas ‘सत्’ इति उच्यते is said to be SAT. कर्म च Even the karmas performed by them तदर्थीयं and the portions of Veda useful to those karmas सत् इत्येव अभिधीयते are called by the word Sat only.
 
@@ -68,7 +68,7 @@ Therefore, devotion of persons of the first three stations who follow the Vedas 
 प्रकृतोपयुक्त-प्रसिद्धतमार्थे सम्भवत्य् अयुक्तम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो वैदिकानां त्रैवर्णिकानांत्रै वर्णिकानां यज्ञे तपसि दाने च स्थितिः कल्याणतया सत् इति उच्यते – So the anushthaana in Yajna, Tapas and Daana which are told in the Vedas and are related to Traivarnikas is said to be ‘Sat’ because it leads to auspicious fruits.
 
@@ -91,7 +91,7 @@ Therefore, devotion of persons of the first three stations who follow the Vedas 
 वेदानाम् अपि सच्छब्दान्वयो ऽत्र प्रदर्शित एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्म च तदर्थीयं - त्रैवर्णिकार्थीयंत्रै वर्णिकार्थीयं यज्ञदानादिकम् सत् इति एव अभिधीयते – Means the karms such as Yajna, daana etc which are meant for traivarnikas are also said to be Sat only.
 
@@ -133,7 +133,7 @@ So the Vedas, Vedic acts and the three stations, expressed by the term 'brahmana
 लक्षणत्वाभिधानं त्व् अनुष्ठानोक्तम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यज्ञे तपसि दाने च स्थितिः - The meaning of sthiti is explained by Swamy Deshikan as स्थितिशब्देन स् थातॄणां स्थापकानां च वेदानां सच्छब्दार्थान्वयोऽर्थादुच्यते. By the word sthiti, those who are established in these and the Vedas which help one perform those karmas are meant. The purpose of telling this here is for the purpose of anushthaana.
 

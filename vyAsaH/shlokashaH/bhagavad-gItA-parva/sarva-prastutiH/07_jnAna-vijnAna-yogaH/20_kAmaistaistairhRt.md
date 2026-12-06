@@ -48,7 +48,7 @@ title = "20 कामैस्तैस्तैर्हृतज्ञान�
 देवतान्तर-फलान्तर-सङ्गादिकं प्रतिबन्धकम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Again the fact that such a Jnani is very rare to find is going to be told.
 
@@ -75,7 +75,7 @@ All men of this world are 'controlled', i.e., constantly accompanied by their ow
 नियतत्वं नामादृष्ट-व्यभिचारः सम्बन्ध इत्य् अभिप्रायेणोक्तं -- **नित्यान्विता** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कामैस्तैस्तैर्हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः ।  
 तं तं नियममास्थाय प्रकृत्या नियताः स्वया ॥ 20 ॥ स् वया प्रकृत्या नियताः Being always associated with their respective karma vasanas तैः तैः कामैः by the sense objects of their desires which is according to the karma vasanas हृतज्ञानाः having lost their knowledge of Paramatman अन्य देवताः deities other than Paramatman तं तं नियमम् आस्थाय प्रपद्यन्ते they surrender unto following the rituals of those respective deities or gods.
@@ -109,7 +109,7 @@ Their knowledge about My essential nature is robbed by various Karmas, i.e., by 
 तद् एव चान्य-देवता-भजन-कारणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तैः स्ववासनानुरूपैः गुणमयैः एव कामैः इच्छाविषयभूतैः – कामैः means the sense objects of desire: means the sense objects of desire
 
@@ -148,7 +148,7 @@ Paramatman is lost. That is the reason why one resorts to worshipping other deit
 इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्तत्कामसिद्ध्यर्थम् अन्यदेवताः - मद्व्यतिरिक्ताः केवलेन्द्रादिदेवताः – When gods such as Indra and others are worshipped with the idea that Bhagavan is their antaryaami, it would lead to इन्द्रादिदेवताविशिष्ट-भगवदनुसन्धान. That is worshipping Bhagavan qualified by respective Gods such as Indra etc. But what is told here is about those who do not have this idea when they worship Indra and other Gods and they see only those Gods dissociated from Bhagavan. They are different from the four categories of devotees told here as they resort to other Gods without the idea of Bhagavan.
 
@@ -174,7 +174,7 @@ In order to fulfil these various kinds of desires they take refuge in, i.e., see
 श्रद्धयाऽर्चितुम् इच्छति
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रपद्यन्ते - ता एव आश्रित्य अर्चयन्ते – The meaning of प्रपद्यन्ते is given as आश्रित्य अर्चयन्ते. This is also as per what is told in the next sloka as श्रद्धयार्चितुमिच्छति – so surrendering is an accessory to अर्चन or worship. They pray with faith that fruits should be bestowed and they please the respective
 

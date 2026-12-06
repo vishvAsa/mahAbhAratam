@@ -44,7 +44,7 @@ That Dhrti by which a person who, desirous of fruits, i.e., through intense atta
 प्रसङ्ग-शब्दो ऽत्र न प्रासङ्गिकत्वार्थः; तद्-अनुपयोगात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.34 18.34
 
@@ -74,7 +74,7 @@ By the terms 'Dharma-kam'artha,' the activities of the mind, vital force and sen
 धृतेः स्व-व्यापार-विषयत्वाय प्रकृत-प्रक्रियानुसाराय च धर्मादि-शब्दैस् तत्तत्-साधन-लक्षणोक्ता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 धर्मकामार्थ-शब्देन तत्साधनभूता मनःप्राणेन्द्रियक्रिया लक्ष्यन्ते – The word धर्मार्थकाम denotes the acts of mind, praana and senses to attain dharma, kaama and artha.
 
@@ -96,7 +96,7 @@ Even in the expression, 'One desirous of fruits,' that term indicates duty, desi
 **फलाकाङ्क्षीत्य् अत्रापी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'फलाकाङ्क्षी' इति अत्र अपि फलशब्देन राजसत्वाद् धर्मकामार्था एव विवक्षिताः – Even in phalaakaankshee, the word phala denotes dharma, kaama and artha only because of raajasa nature of purusha.
 
@@ -118,7 +118,7 @@ Therefore, what is said amounts to this: the Dhrti by which one maintains activi
 **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो धर्मकामार्थापेक्षया मनःप्रभृतीनां क्रियाः यया धृत्या धारयते, सा राजसी इति उक्तं भवति – So whatever dhruti supports the activities of mind, praana and senses with a desire to attain dharma, kaama and art artha, such dhruti is raajasee dhruti is the meaning.
 

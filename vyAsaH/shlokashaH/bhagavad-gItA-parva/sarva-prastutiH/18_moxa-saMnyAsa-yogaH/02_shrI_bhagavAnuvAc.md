@@ -50,7 +50,7 @@ title = "02 श्री भगवानुवाच"
 स्व-मतस्य "निश्चयं शृणु" \[17।4\] इति वक्ष्यमाणत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.2 18.2
 
@@ -87,7 +87,7 @@ Sloka 18.2 18.2
 तस्मात् स्वर्गादि-सञ्ज्ञ--नरक-हेतवः काम्याः क्रिया मुमुक्षुभिर् नानुष्ठेया इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 केचन विद्वांसः काम्यानां कर्मणां न्यासं स्वरूपत्यागं संन्यासं विदुः – Some learned ones think that ‘nyaasa’ or svarupa tyaaga or outright rejection of kaamya karmas is sanyaasa.
 
@@ -135,7 +135,7 @@ Some other wise men say that the meaning of the term Tyaga, according to the Sas
 अतो नित्य-नैमित्तिकानाम् इव काम्यानाम् अपि न स्वरूप-त्याग इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ अनयोः एकम् एव स्वरूपम्, तत् च ईदृशम् इति निर्णेतुं वादिविप्रतिपत्ति दर्शयन् श्रीभगवानुवाच –
 
@@ -183,7 +183,7 @@ Here, the problem is, whether the Tyaga taught in the Sastras concern desiderati
 इत्यादिना फल-संयोगो ऽवगतः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र शास्त्रीयत्यागः काम्यकर्मस्वरूपविषयः, सर्वकर्मफलविषयः, इति विवादं प्रदर्शयन् एकत्र संन्यासशब्दम् इतरत्र त्यागशब्दं प्रयुक्तवान्, अतः त्यागसंन्यासशब्दयोः एकार्थत्वम् अङ्गीकृतम् इति ज्ञायते – This is an important explanation in bhashya. Always our Acharyas support pramanas with nyaaya – logic also which is not against pramaana. That we can see here. Tyaaga told in shastras is of two kinds – kaamya karma svarupa tyaaga or sarva karma phala tyaaga – this is the difference in opinion present – vivaada. Here Bhagavan indicates by using the word sanyaasa in the first case and tyaaga in the second case, that they are actually synonyms. This is the significant observation of Bhashyakaarar as told in bhaashya. This is like in SriBhashya bhashyakaarar shows how वेदन and उपासन are synonyms based on usage – In Chandogya it is said in the beginning as मनो ब्र ह्मेत्युपासीत… and concludes as भाति च तपति च कीर्त्या यशसा ब्रह्मवर्चसेन य एवं वेद (छा. 3-18-1, 3). So उपासीत and वेद mean the same. In the same way another place, न स वेद अकृत्स्नो ह्ये षः..ends with अत्मेत्येवोपासीत (बृ. 1-4-7) and so on. In the beginning the word ‘Veda’ is told and ends with
 
@@ -227,7 +227,7 @@ Likewise, the decisive teaching is about Tyaga alone in the statement: 'Hear My 
 इति प्रतिवक्त्रा भगवतेति शेषः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ‘अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् । भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित् ॥ (18-12) इति परस्पर पर्यायता दर्शनात् च तयोः एकार्थत्वमङ्गीकृतम् इति निश्चीयते ।
 

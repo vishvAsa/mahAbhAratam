@@ -54,7 +54,7 @@ As do not accept the need for the help of past Karma and the Lord for their achi
 यद् वा विभ्रान्तिर् विपरीत-ज्ञानम्; मोहस् त्व् अज्ञानम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनेक चित्त विभ्रान्ताः Having many kinds of mental delusion, मोहजाल समन्विताः being associated with the host of sensual desires called delusion or moha कामभोगेषु प्रसक्ताः deeply addicted to sensual enjoyments अशुचौ नरके पतन्ति they fall into grave hell. अदृष्टेश्वरादिसहकारम् ऋते स्वेन एव सर्वं कर्तुं शक्यम् इति कृत्वा एवं कुर्याम्, एतत् च कुर्याम्, अन्यत् च कुर्याम्, इति अनेकचित्तविभ्रान्ताः, एवंरूपेण मोहजालेन समावृताः, कामभोगेषु प्रकर्षेण सक्ताः, मध्ये मृताः, अशुचौ नरके पतन्ति ।  
 अदृष्टेश्वरादिसहकारम् ऋते – Without the help of अदृष्ट, ईश्वर and others स् वेनस्वेन एव सर्वं कर्तुं शक्यम् इति कृत्वा – they think that they can achieve everything by themselves,
@@ -86,7 +86,7 @@ In this way they are ensnared by the net of delusion.
 अथवा "अन्यथा चिन्तितं कार्यं देवेन कृतम् अन्यथा" इति न्यायाच् चिन्तानाम् एव भ्रान्ति-रूपत्वम् आह -- **एवं-रूपेणेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवंरूपेण मोहजालेन समावृताः, - thus being ensnared by the net of delusion, et of delusion,
 
@@ -110,7 +110,7 @@ Highly addicted to sensual enjoyments,
 इत्य् अयम् अर्थ उपसर्गेण द्योत्यत इत्याह -- **प्रकर्षेण सक्ता** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कामभोगेषु प्रकर्षेण सक्ताः, - deeply attached to sensual enjoyments,
 
@@ -136,7 +136,7 @@ they die in the middle of such enjoyments and fall into foul Naraka \[Naraka is 
 पूय-रुधिर-वसादि-मयत्वं चाशुचित्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मध्ये मृताः, अशुचौ नरके पतन्ति ।- having died in the middle, they fall into foul naraka.
 

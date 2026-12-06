@@ -39,7 +39,7 @@ title = "11 चिन्तामपरिमेयाञ् च"
 ॥16.11॥ एवं प्रवर्तकानाम् उपर्य्-उपरि मनो-विकारादय उच्यन्ते -- **चिन्ताम् अपरिमेयाम्** इत्यादिभिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.11 16.11
 
@@ -68,7 +68,7 @@ Those who are sure to die today or tomorrow 'obsess themselves with cares' in re
 असङ्ख्येयेषु चिन्ता-विषयेष्व् एकैको ऽपि दुस्साध्य इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अद्य श्वो वा मुमूर्षवः – Though they are going to die today or tomorrow, hey are going to die today or tomorrow,
 
@@ -104,7 +104,7 @@ Likewise, they look upon 'enjoyment of desires' as their highest aim, viz., they
 तदाह -- **कामोपभोग एवेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा कामोपभोगपरमाः - कामोपभोग एव परमपुरुषार्थः इति मन्वानाः – In the same way, thinking that enjoyment of sensual pleasures is only the ultimate goal to be attained,
 
@@ -128,7 +128,7 @@ They are convinced that this is all, viz., they are assured that there is no val
 **सञ्जात-निश्चया** इति। अत्र निश्चित-शब्दे "भुक्ता ब्राह्मणाः" इतिवत् कर्तरि क्त इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतावद् इति निश्चि ताः निश्चि ताः - इतः अधिकः पुरुषार्थो न विद्यते इति संजातनिश्चयाः – they are very sure that there is no other greater benefit to be attained.
 

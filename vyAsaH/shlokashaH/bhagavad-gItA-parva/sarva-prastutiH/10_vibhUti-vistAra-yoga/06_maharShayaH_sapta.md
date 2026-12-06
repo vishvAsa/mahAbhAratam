@@ -87,7 +87,7 @@ title = "06 महर्षयः सप्त"
 ब्रह्म-सावर्णो, रुद्र-सावर्णो, धर्म-सावर्णो, दक्ष-सावर्णः इति दक्षस्य दुहितरि तैश् चतुर्भिर् मानसा जनिताः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य भूतजातस्य सृष्टिस्थित्योः प्रवर्तयितारः च मत्संकल्पायत्तप्रवृत्तय इत्याह –
 
@@ -130,7 +130,7 @@ All creatures in the world are their progeny. So they are the generators of this
 **उत्पादिका** इत्यादि-स्त्री-लिङ्ग-पाठे तु तत्तत्-प्रजाभिर् यथा-सम्भवम् अन्वयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 येषां संतानमये लोके जाता इमाः सर्वाः प्रजाः, - All these people born in the world filled with the progeny of whom,
 
@@ -159,7 +159,7 @@ These Bhrgu etc., and the Manus, derive their mental condition from Me. Their di
 स्वाच्छन्द्याद् अभिप्राय-साम्यं भृत्यादिवद् बुद्धि-पूर्वानुवर्तन-मात्रं च व्युदस्यति -- **मत्-सङ्कल्पानुवर्तिन** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 च मद्भावाः - मम यो भावः स एव येषां भावः ते मद्भावाः, मन्मते स्थिताः, मत्संकल्पानुवर्तिन इत्यर्थः – are all मद्भावाः means – they function as per MY
 

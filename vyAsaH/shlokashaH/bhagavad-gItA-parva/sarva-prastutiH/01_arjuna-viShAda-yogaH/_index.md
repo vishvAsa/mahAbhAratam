@@ -4,7 +4,7 @@ title = "+०१ अर्जुन-विषाद-योगः"
 <div class="js_include" newlevelforh1="2" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/01_arjuna-viShAda-yogaH/_index.md">
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
-<details><summary>नरसिंहन् (En) - अवतारिका</summary>
+<details><summary>नरसिंहः (En) - अवतारिका</summary>
 
 प्रथमोऽध्यायः भाष्यम् – एवं ज्ञात्वापि सर्वात्मना अन्धो धृतराष्ट्रः सुयोधनविजयबुभुत्सया सञ्जयं पप्रच्छ –
 

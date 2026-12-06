@@ -64,7 +64,7 @@ title = "01 श्री भगवानुवाच"
 तद् ध्य् उपास्यादि-विशेष-ज्ञानम्; उपासन-गत-विशेषः; उपासन-प्रकारः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.1 9.1
 
@@ -113,7 +113,7 @@ The import is this: You have heard of My eminence, which is distinct in kind fro
 **प्रवक्ष्यामि** कृत्स्नं लघु व्यक्तं च वक्ष्यामीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनसूयवे ते प्रवक्ष्यामि । मद्विषयं सकलेतरविसजातीयम् अपरिमितप्रकारं माहात्म्यं श्रुत्वा एवम् एव संभवति इति मन्वानाय ते प्रवक्ष्यामि इत्यर्थः – As told in इदं ते नातपस्काय.. One who is jealous should never be told. असूया is गुणे दोषत्वबुद्धिः - seeing defects in good qualities and that is the worst enemy. One who has असूया should never be taught Krishna says and because Arjuna does not have any असूया he has firm faith in what Krishna is teaching. Krishna is teaching about Bhakti which has HIM only as the object of meditation. And Krishna knows that Arjuna does not find fault in the teachings and on the other hand firmly belives that ‘what Krishna is telling is the truth and it has to be like this only’. That is explained wonderfully in Bhashya. It is मद्विषयम्, सकलेतरविसजातीयम्, अपरिमितप्रकारं माहात्म्यम् – so listening to such excellent characteristics of Bhakti, Arjuna fully believes that is true and so is eligible to receive this knowledge which is गुह्य तम. And not mere teaching, Krishna says प्रवक्ष्यामि – प्रकर्षेण वक्ष्यामि with all details in depth.
 
@@ -147,7 +147,7 @@ To you whose mind is thus prepared, I shall declare that knowledge by aciring wh
 **सर्वस्माद्** इत्य् अनेन विवक्षितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्प्राप्तिविरोधिनः सर्वस्माद् अशुभात् मोक्ष्यसे – The accessories such as कर्मयोग and ज्ञानयोग help one to get rid of sins which are opposed to realizing भक्ति. While भक्ति destroys all sins which are opposed to attaining Bhagavan HIMSELF. The word अशुभ also includes पुण्य or good deeds with which one gets स्वर्ग etc. That is because they are also प्रतिबन्धकs to भगवत्प्राप्ति. So all obstructions are included in अशुभ which are opposed to attaining Bhagavan. Shruti says तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति (मु. 3-1-3). Both पुण्य and पाप have to get got rid of in order to attain परमसाम्य with Bhagavan.
 

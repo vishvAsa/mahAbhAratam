@@ -72,7 +72,7 @@ title = "12 इष्टान्भोगान्हि वो"
 बहु-वचनासङ्कोचम् अभिप्रेत्योक्तं -- **सर्वान्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यज्ञभाविताः Being worshipped through the Yajnas, देवाः the Gods इष्टान् भोगान् वः दास्यन्ते will bestow unto you all the desired fruits. यः One who, तैः दत्तान् the fruits thus given for purposes of worship, एभ्यः अप्रदाय भुङ्क्ते enjoys without offering to the Gods, सः स्तेन एव he is a thief only.
 
@@ -155,7 +155,7 @@ What is called 'theft' is indeed taking what belongs to another as one's own and
 तत्र कर-प्रदान-विमुखाः पुरुषा इव हविर्-आदिकम् अप्रयच्छन्तो दण्ड्या एवेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 चौर्यं हि नाम अन्यदीये तत्प्रयोजनाय एवपरिकॢप्ते वस्तुनि स्वकीयताबुद्धि कृत्वा तेन स्वात्मपोषणम् – The definition of thief is given by Bhashyakarar here – what is the theft done here is the question. Here the performer of sacrifices is not stealing the enjoyments of the Gods without their knowledge. And how can enjoying what is given by the Gods and obtained by the worshipper be called stealing? The servants who enjoy what is give by Kings are not punished as thieves. In that case everyone who enjoys the fruits of the sacrifices will become a thief. This is answered by giving the definition for the act of stealing. Something which belongs to someone else and is meant for someone else’s use only is being thought of as for belonging to own and is used for selfish needs – that is stealing. An object belongs to someone else and is meant for that person’s use. But someone takes that as his own and starts using it for selfish enjoyments, he becomes a thief. This excludes two cases – that which belongs to one and is given to someone else to own and use AND that which belongs to someone else but he authorizes us for our use. This is indicated by two words – अन्यदीये तत्प्रयोजनाय एव परिक्लृपे. Simply said it is अन्यदीये स् वकीयताबुद्धिकरणम् – thinking something which is someone else’s as one’s own. The word वस्तुनि indicates that even one who make another person do such an act becomes a thief.
 
@@ -188,7 +188,7 @@ Sri Krsna expands the same:
 योग्यानुपलम्भ-बाधाभावः सूचितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः अस्य न परमपुरुषार्थानर्हतामात्रम् – The प्रत्यवाय is not only one becomes ineligible or incapable of obtaining पुरुषार्थ – it means not doing the विहितक्रमs will make one ineligible for performing Bhaktiyoga etc, one loses the अधिकार itself for purushartha. अपि तु निरयगामित्वं च भविष्यति इत्यभिप्रायः – In addition, one will also go to hell. The word भविष्यति indicates the punishment will come in another life and so it cannot be refuted just because it is not seen here.
 

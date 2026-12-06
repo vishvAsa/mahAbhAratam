@@ -46,7 +46,7 @@ They say that sacrifice is Tamasa, which is bereft of the authority of injunctio
 शास्त्रोदित एवार्थः सद्भिर् अनुशिष्टोऽनुष्ठेय इतीमम् अर्थं विवृणोति -- **सदाचारेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.13 17.13
 
@@ -86,7 +86,7 @@ which is 'Asrstanna' viz., which uses offerings (materials) not sanctioned by th
 > यजमानो हि भिक्षित्वा प्रेत्य चण्डालतां व्रजेत् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मन्त्रहीनम् अदक्षि अदक्षिणं, - Without reciting mantras and without offering dakshina or gifts,
 
@@ -106,7 +106,7 @@ Sloka
 which is performed without recitation of hymns; and which is bereft of gifts and faith.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अचोदितद्रव्य म्,मन्त्रहीनम् अदक्षिणं, श्रद्धाविरहितं च यज्ञं तामसं परिचक्षते ।  
 विधिहीनं – ब्राह्मणोक्ति क्तिहिनं, - Vidhiheenam means not having explicit permission of Brahmins for going ahead with the yajna.

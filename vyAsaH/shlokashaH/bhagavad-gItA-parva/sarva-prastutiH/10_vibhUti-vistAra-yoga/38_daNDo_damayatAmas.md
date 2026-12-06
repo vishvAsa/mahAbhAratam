@@ -45,7 +45,7 @@ I am the power of punishment of those who punish, if law is transgressed.
 अदण्ड्य-विषय-दण्डस्यातिशयेन नरक-हेतुत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दमयतां दण्डः अस्मि I am the punishment of those who punish. जिगीषतां नीतिः अस्मि I am the policy of those who desire victory. गुह्यानां च मौनम् अस्मि I am silence among those factors responsible for maintaining secrecy. ज्ञानवतां ज्ञानम् अहम् I am the knowledge of the knowledgeable ones. नियमातिक्रमणे दण्डं कुर्वतां दण्डः अहम् । विजिगीषूणां जयोपायभूता नीतिः अस्मि । गुह्यानां सम्ब सम्बन्धिषु गोपनेषु मौनम् अस्मि । ज्ञानवतां ज्ञानं च अहम् ।  
 नियमातिक्रमणे दण्डं कुर्वतां दण्डः अहम् - Whatever punishment is given by those who have the powers to punish during transgressions, I am that punishment.
@@ -72,7 +72,7 @@ In regard to those who seek victory I am policy which is the means of getting vi
 **विजिगीषूणां जयोपाय-भूता नीतिर्** इति बुद्धि-व्यापार-विशेषो विवक्षितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विजिगीषूणां जयोपायभूता नीतिः अस्मि - I am the policy which is the means by which those desiring victory achieve victory.
 
@@ -103,7 +103,7 @@ Of factors associated with secrecy. I am silence.
 ततश् चात्र सम्बन्ध-मात्रे षष्ठी गोप्य-गोपक-भाव-रूप-विशेषे विश्रान्ता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गुह्यानांानां सम्बन्धिषु गोपनेषु मौनम् अस्मि - I am silence among the methods by which secrecy is maintained in respect of those which are kept secret.
 
@@ -127,7 +127,7 @@ I am the wisdon of those who are wise.
 "तज् ज्ञानम् अज्ञानम् अतोऽन्यद् उक्तम्" (तज् ज्ञानम् एवाह तपोऽन्य-रूपं) \[वि.पु.6।5।87\] इतिवत्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानवतां ज्ञानं च अहम् - I am also the wisdom among the knowledgeable ones.
 

@@ -42,7 +42,7 @@ title = "30 देही नित्यमवध्योऽयम्"
 एवं नित्यानित्यत्वादि-लक्षण-वैषम्यम् अपि सम्भाव्येतेति शङ्का-निराकरणायोच्यते -- **देही**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, सर्वस्य देहे वध्यमाने Even if everyone’s body is killed, अयं देही this Atman नित्यम् अवध्यः is never killed. तस्मात् त्वं सर्वाणि भूतानि शोचितुं न अर्हसि –
 
@@ -66,7 +66,7 @@ The self within the body of everyone such as gods etc., must be considered to be
 अन्यथा "**देहे सर्वस्य**" इत्य् अस्य नैरर्थक्यं, "**देही**" इत्य् एतावतैव देह-वर्तित्व-सिद्धेः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य देवादिदेहिनो – In all the beings starting from देवाs and ending with स्थावर (देव, मनुष्य, जङ्गम, स्थावर) there are so many differences (वैषम्य) in their respective bodies, qualities, place, time, some are impossible to differentiate, some are possible to differentiate etc that in the same way even in the aspect of देहि (atman) the differences in the aspects of सुखित्व and दुखित्व etc are seen. And the words देव, मनुष्य etc are also
 
@@ -103,7 +103,7 @@ Therefore, all beings from gods to immovable beings, even though they possess di
 **नित्यानि चे**ति -- न तु नित्यत्वानित्यत्व-लक्षण-वैषम्यं शङ्कनीयम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The purpose of the Shastropadesha as told by Yamanucharya is,
 
@@ -135,7 +135,7 @@ The ineality and the perishableness pertain only to the bodies.
 चेतनानां देहादि-शब्दैर् व्यपदेशस् तु शरीरस्यापृथक्-सिद्धि-मात्र-निबन्धन इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – If Arjuna is thinking that engaging in anything other than dharmayuddha is shreyas for a kshatriya, Krishna is dispelling such a doubt and telling that there is no better श्रेयस् for a क्षत्रिय than engaging in धर्मयुद्ध. धर्म्य means ‘धर्मादनपेतं धर्म्यम्’ a yuddha which is inline with dharma and started for justice – न्यायतः - Part of the kingdom is the rightful share of the Pandavas which is to be given to them but was denied by the Kauravas and hence it is justified. They are not doing any unjust or unlawful activity by engaging in this war. So this is धर्मयुद्ध for them. Also, if a क्षत्रिय tries to kill someone who is निरायुध or निवृत्त (turned back) or शरणागत (who has surrendered), then it is not proper. But here it is not the case. So this is dharmayuddha only.
 
@@ -175,7 +175,7 @@ Therefore, it is not fit for you to feel grief for any of the beings beginning f
 एवम् "**अशोच्यान् अन्वशोचस् त्वम्**" \[2।11\] इत्यादिना "**न त्वं शोचितुम् अर्हसि**"
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 So, just like in case of one who is having some disease, the treatment which may involve injuries would only do good and hence is done to protect one, even in अग्नीषोमीय etc it is done for good only. So, it does not mean that whatever leads to दुःख is हिसा because then even protective acts which involve दुःख due to pain etc would become हिसा but it is not so. It is also not mere प्राणवियोग or killing – because even acts such as robbing one of everything or subjecting one to punishments etc are also called हिसा only. So, the definition of हिसा is ‘अनर्थपर्यवसितः तादात्विकदुःखजनकोापारः’. So the objection raised for the shruti statement that ‘अन्यत्र तीर्थेभ्यः’ is by those who are not aware of the purushartha that is told by shruti that the yajna pashu will get.
 

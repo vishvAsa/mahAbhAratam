@@ -118,7 +118,7 @@ When your intellect, which, by hearing from us, has become specially enlightened
 इत्यादिभिर् अनेकार्थतया प्रसिद्धो ऽयं शब्दस् तत्तद्-वाक्यानुकूलम् अनुसन्धेयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'योगे त्विमां शृणु ' इत्यादिना उक्तस्य आत्मयाथात्म्यज्ञानपूर्वकस्य बुद्धिविशेषसंस्कृत -धर्मानुष्ठानस्य लक्ष्यभूतं योगाख्यं फलम् आह
 
@@ -181,7 +181,7 @@ What is said is this: Karma Yoga, which presupposes the knowledge of the real na
 प्रथमं शास्त्रतस् तत्त्व-ज्ञानं, ततः स्मृति-सन्तति-रूपम् उपासनं, ततस् तन्-मूल-साक्षात्कार इति ज्ञान-पर्व-भेदः प्रदर्शितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् उक्तं भवति
 - शास्त्रजन्यात्मज्ञानपूर्वककर्मयोगः स्थितप्रज्ञताख्यज्ञाननिष्ठाम् आपादयति,ज्ञाननिष्ठारूपा स्थितप्र स्थितप्रज्ञता तु योगाख्यम् आत्मावलोकनं साधयति इति – The word कर्मयोग and योगाख्यम् आत्मावलोकनम् clarify the first doubt. आत्माश्रयदोष is set to naught by शास्त्रजन्य-आत्मज्ञानपूर्वककर्मयोगः - the आत्मज्ञान that is required for कर्मयोग is शास्त्रजन्य and the आत्मावलोकन is साध्य of कर्मयोग and that is स्थितप्रज्ञताख्य ज्ञाननिष्ठा and योग is आत्मावलोकन and that is फल – so there is no विरोध. The third doubt is set to naught by the words आत्मज्ञान (which is श्रवणमात्रसिद्ध) and ज्ञाननिष्ठा (which is तत्त्वनिश्चय) – this is told in तात्पर्यचन्द्रिका as श्रवणमात्रसिद्धतत्त्वनिश्चय-ज्ञानयोगविषयाभ्याम्. First शास्त्रतः तत्त्वज्ञानम्, तत्पूर्वक-कर्मयोगः, स्थितप्रज्ञताख्यज्ञाननिष्ठा (स्मृतिसन्ततिरूपमुपासनम्), तन्मूलः साक्षात्कारः. Thus we can see ज्ञानपर्वभेद differences in the degree of आत्मज्ञान in these phases. The आत्मज्ञान first can be had only from शास्त्र – नायं भूत्वा भविता वा न भूयः, अजो नित्यः शाश्वतोयं पुराणः - all these were told – only through the shastra this atma jnaana can be had. There is no other way. Just knowing atman exists is not sufficient, atma’s svarupa has to be know well from shastra. Then with that buddhi karmayoga has to be done and then mind gets rid of the impurities of the nature of moha and it becomes pure. Then continuous remembrance will be possible. Then finally atmasaakshaatkaara will happen.

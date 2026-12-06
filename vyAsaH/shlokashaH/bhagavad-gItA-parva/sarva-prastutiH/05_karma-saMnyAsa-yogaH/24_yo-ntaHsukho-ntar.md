@@ -49,7 +49,7 @@ title = "24 योऽन्तःसुखोऽन्तरारामस्�
 **योऽन्तस्सुख** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः अन्तःसुखः One who has only the peace of experience of Self अन्तरारामः one who has only the Self as the pleasure garden तथा यः अन्तर्ज्योतिरेव and one who has the knowledge established in the Self alone सः ब्रह्मभूतः योगी such a karmayogi who is established in the Self ब्रह्मनिर्वाणम् अधिगच्छति attains the unsurpassable bliss of the vision of the Self. यो बाह्य विषयानुभवं बाह्य विषयानुभवं सर्वं विहाय अन्तःसुखः आत्मानुभवैकसुखः अन्तरारामः आत्मैकोद्यानः स्वगुणैः आत्मा एव सुखवर्धको यस्य स तथोक्तः, तथा अन्तर्ज्योतिः आत्मैकज्ञानो यो वर्तते, स ब्रह्मभूतोब्र ह्मभूतो योगी ब्रह्मनिर्वाणम् - आत्मानुभवसुखं प्राप्नोति ।
 
@@ -123,7 +123,7 @@ Abandoning everything external, he gets joy only with the experience of what is 
 यद्वा प्रकाशकान्तर-नैरपेक्ष्यं बाह्यं प्रकाशाभाव-मात्रं वाऽत्र विवक्षितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्तः - This excludes everything external and so it is implying the Self. आत्मैव आत्मन्येव वा सुखं यस्य सः अन्तःसुखः. The अवधारण एव applies to all and so Bhashya says एकसुखः, एकोद्यानः, एकज्ञानः. अन्तरारामः - आराम means garden and it gives pleasure through shade, sprouts, flowers, fruits etc. In the same way here also the qualities of the Self such as अपहतपाप्मत्व, ज्ञान, आनन्द etc are the topics of conversation, writing etc and are blissful and that is indicated with the word आराम. Thus the object of enjoyment is the Self and the place of enjoyment is also the Self only. The instruments of enjoyment are also Self is indicated by अन्तर्ज्योतिः. अन्तर्ज्योतिः - Object of enjoyment (भोग्यवस्तु) as well as the instrument of enjoyment (भोगोपकरण) is
 

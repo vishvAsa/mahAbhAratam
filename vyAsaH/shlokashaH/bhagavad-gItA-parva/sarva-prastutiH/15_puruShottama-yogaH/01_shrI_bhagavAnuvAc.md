@@ -89,7 +89,7 @@ title = "01 श्री भगवानुवाच"
 "**अधश् चोर्ध्वं च**" ... +++(शेष-टीका अग्रिमे श्लोक-पत्रे द्रष्टव्या।)+++
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 15.1
 
@@ -131,7 +131,7 @@ The two shruti vakyas selected indicated generally that samsara is compared to a
 It has its roots above since it has its roots in Brahma (the Creator otherwise known as Hiranyagarbha) who is seated above the seven worlds. It has 'branches below' ending with denizens like men, animals, beasts, worms, insects, birds and immovables. It is 'immutable' since it cannot be felled, being of the form of a continual flow. It can be felled only at the dawn of perfect knowledge which causes detachment.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सप्तलोकोपरि निविष्ट चतुर्मुखादित्वेन तस्य ऊर्ध्वमूलत्वम् – And it has its roots on top because it has chaturmukha brahma who is placed above the seven worlds as the foremost among beings.
 
@@ -162,7 +162,7 @@ www.sadgopan.org
 They say that the leaves of this Asvattha tree constitute the Vedas. 'The Vedas are said to be the leaves', since this tree of Samsara increases by actions prompted by worldly desires as taught in certain Srutis as, 'He who desires prosperity should sacrifice a white animal to Vayu' (Taitt. Sam., 2.1.1) and 'The desirer of offspring shall offer to Indra and Agni a sacrifice with eleven cups of rice-cakes' (Ibid., 2.2.1). Indeed the tree flourishes with the help of leaves.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्य च अश्वत्थस्य छन्दांसि पर्णानि आहुः – And also whose leaves are said to be the chandas.
 
@@ -202,7 +202,7 @@ Since later it is going to be said that this tree has to be cut off with अस�
 He who knows the Asvattha of such a nature 'knows the Vedas'. The Vedas also set forth the means of felling this tree of Samsara. He who understands this is called the knower of the Vedas, since knowledge of the nature of the tree to be cut off is helpful to the knowledge concerning the means of felling the tree.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः तम् एवंभूतम् अश्वत्थं वेद, स वेदवित् – One who knows the ashvattha in this way knows the Vedas.
 

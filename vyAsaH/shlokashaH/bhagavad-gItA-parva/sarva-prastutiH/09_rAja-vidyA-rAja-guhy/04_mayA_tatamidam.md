@@ -47,7 +47,7 @@ title = "04 मया ततमिदम्"
 इत्य् अभिप्रायेणाह -- **शृणु तावद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.4 9.4 9.4, 9.5, 9.5
 
@@ -90,7 +90,7 @@ Sloka 9.4 9.4 9.4, 9.5, 9.5
 पृथिव्य्-उदाहरणं तत्-प्रकरणोक्त-सर्वाचेतनोपलक्षणार्थम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शृणु तावत् प्राप्यभूतस्य मम अचिन्त्य महिमानम् –
 
@@ -165,7 +165,7 @@ Therefore 'all beings abide in Me'; all beings rest in Me who am their inner con
 इत्य् अभिप्रायेणाह -- **शेषित्वं चे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततो मत्स्थानि सर्व भूतानि – सर्वाणि भूतानि मयि अन्तर्यामिणि स्थितानि – For that reason, all entities are existing in ME – means all entities are existing in ME who is the antaryami.
 
@@ -217,7 +217,7 @@ Sloka
 **न कश्चिद्** इति स्वरूपतः सङ्कल्पादृष्टादिना वेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ‘न चाहं तेष्ववस्थितः’:’:’:’ – अहं तु न तदायत्त स्थितिः,:,:, मत्स्थितौ तैः न कश्चि दुपकार कश्चि दुपकारः इत्यर्थः - ‘I am not existing in them’ them’ – means I am never existing being dependent on them, I am not dependent on them for my existence, from them I have no help for existence.
 

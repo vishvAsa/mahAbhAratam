@@ -52,7 +52,7 @@ title = "35 यया स्वप्नम्"
 **निद्राम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.35 18.35
 
@@ -97,7 +97,7 @@ That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, 
 आगाम्यनवेक्षणेन दुर्मतेस् तद्-धेत्वनुवर्तन-परत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मदं - विषयानुभवजनितं मदं – मदम् means infatuation fatuation from experience of senses, nses, nses, स् वप्नमदौस्वप्नमदौ उद्दिश्य प्रवृत्ता मनःप्राणादीनां क्रियाः – the activities of mind, praana and others to attain svapna and mada,
 
@@ -138,7 +138,7 @@ The terms fear, grief and depression indicate the objects generating fear, grief
 That Dhrti by which one maintains the activities of the mind, the vital force etc., as a means for these, is of the nature of Tamas.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यया धारयते, सा धृतिः तामसी – with w ith whichever dhruti these activities are supported that dhruti is taamasee dhruti. स् वप्नम् – svapna shabda also denotes सषुप्ति, hence the meaning is specifically given as निद्राम्. मदम् – This is explained as विषयानुभवजनितं मदम् – as it has its roots in perverse mindedness. स् वप्नमदौ उद्दिश्य प्रवृत्ता मनःप्राणादीनां क्रियाः – dream and such things are not under our control. So how to support them is explained thus – they do not mean svapna itself but the activities of the mind, praana etc which are carried out towards attaining them.
 

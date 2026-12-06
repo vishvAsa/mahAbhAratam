@@ -59,7 +59,7 @@ I am the Self dwelling in the heart of all beings who constitute My body.
 ततश् च वृत्त्य्-अन्तर्गतो ऽपि भूत-शब्दो बुद्ध्या निष्कृष्यान्वेतव्य इत्य् अभिप्रायेण **सर्वेषां भूतानां मम शरीर-भूतानाम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र सर्वभूतानां प्रवर्तनरूपं नियमनम् आत्मतया अवस्थाय इति इमम् अर्थं योगशब्दनिर्दिष्टं सर्वस्य स्रष्टृत्वं पालयितृत्वं संहर्तृत्वं च इति सुस्पष्टम् आह -
 
@@ -98,7 +98,7 @@ What is called 'Self' is in every way the supporter, controller and the principa
 चैतन्य-विशिष्टं प्रत्य् अपृथक्-सिद्ध-विशेषण-भूत-द्रव्यं शरीरम् इति भाष्याभिप्रेतो ऽस्माकं निष्कर्षः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मा हि नाम शरीरस्य सर्वात्मना आधारो नियन्ता शेषी च – Atma is one who in all ways is the support, controller and master of the body.
 
@@ -152,7 +152,7 @@ It is further declared: 'And I am seated in the hearts of all; from Me are memor
 हृद्-देश-स्थित्या च "मयि सर्वम् इदं प्रोतम्" \[7।7\] इत्याद्य्-उक्त-धारकत्वादि सूचितम् एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा वक्ष्यते - 'सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च' (15 ' (15-15) 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।  
 भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥' (18 ' (18-61) इति – The same is going to be told later as ‘I am residing in the heart of all and memory, knowledge, its removal are all due to ME’, ‘Hey Arjuna, residing in the place of heart of all beings, Ishvara, makes them spin around being associated with matter, as if they are dolls mounted on a rotating machine’.
@@ -214,7 +214,7 @@ The Srutis also declare: 'He who, dwelling in all beings, is within all beings, 
 चिद्-अंशं प्रति शरीरित्वं प्रपञ्चयद् वाक्यम् उपादत्ते -- **य आत्मनी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तैत्तिरीय – तत्सृष्ट्वा, तदेवानुप्राविशत्, तदनुप्रविश्य, सच्चत्यच्चाभवत्, निरुक्तं चानिरुक्तं च, निलयनं चानिलयनं च, विज्ञानं चाविज्ञानंच, सत्यं चानृतं च सत्यमभवत् महानारायणोपनिषत् – योऽहमस्मि ब्रह्माहमस्मि, अणोरणीयान् महतो महीयान् आत्मा गुहायां निहितोऽस्य जन्तोः, अतश्च विश्वा ओषधयो रसाश्च येनैष भूतस्तिष्ठत्यन्तरात्मा, य आविवेश भुवनानि विश्वा, पति विश्वस्यात्मेश्वरम्, विश्वमेवेदं पुरुषः, यच्च किञ्चित् जगत्यस्मिन् दृश्यते श्रूयतेऽपि वा, अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः श्वेताश्वतरोपनिषत् – सर्वाजीवे सर्वसंस्थे बृहन्ते तस्मिन् हंसो भ्राम्यते ब्रह्म चक्रे, (भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया), एतत् ज्ञेयं नित्यमेवात्मसंस्थं नातः परं वेदितव्यं हि किञ्चित्, (Brahman is dwelling eternally in the Jivatman as the inner self), भोक्ता भोग्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्ममेतत् – everything is summarized here.
 
@@ -261,7 +261,7 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 Thus, having explained that the Lord's immanence in all beings, which are His manifestations having Him, as their Self, is the ground for naming them in the manner of Samanadhikaranya or co-ordinate predication with Him (i.e., predication that they are He Himself), Sri Krsna proceeds to present some specific or distinguished manifestations in the same style of co-ordinate predication. As the Lord abides as the Self in all, the final significance of all terms culminates in Him. Terms such as god, man, bird, tree etc., though they signify the respective physical forms of those objects, they culminate through them in the selves in them as their final significance.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहमात्मा – Though the word आत्मा has several meanings, it is well known as soul as related to body and so in Bhashya आत्मा is associated with भूत and explained as सर्वेषां भूतानां मम शरीरभूतानाम्. To the question how can Ishvara be the Self for the bodies of Jivas and also Jivas, the answer is given with a definition of Atma – आत्मा हि नाम शरीरस्य सर्वात्मना आधारः, नियन्ता, शेषी.
 
@@ -291,7 +291,7 @@ included. Swamy Deshika gives an alternate definition giving the same meaning �
 Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as 'grammatical co-ordination.' It is a context in which a number of words, usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः सर्वेषु भूतेषु तिष्ठन् – Here सर्वभूत indicates that the entire world consisting of चित् and अचित् is body to Paramatman.
 

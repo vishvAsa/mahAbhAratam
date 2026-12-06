@@ -47,7 +47,7 @@ Those who possess this evenness of mind while performing actions and relinish th
 **अनामयं पदं** स्थान-विशेषो वा, परम-प्राप्यं परमात्म-स्वरूपं वा, प्रकरण-वशाद् अत्र ब्रह्म-पर्यन्त-जीव-स्वरूपं वा -- पद्यते गम्यत इति पदम्; त्रयम् अपि हि साक्षाद् अन्यथा वा मुक्त-प्राप्यत्वात् पद-शब्द-वाच्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बुद्धियुक्ताः People who are having the बुद्धियोग as told earlier मनीषिणः such knowledgeable ones कर्मजं फलं त्यक्त्वा having rejected the fruits coming from karmas, जन्मबन्धविनिर्मुक्ताः having been released from the bondage of samsara of the type of births अनामयं पदं गच्छन्ति go to the place where there is no grief.
 

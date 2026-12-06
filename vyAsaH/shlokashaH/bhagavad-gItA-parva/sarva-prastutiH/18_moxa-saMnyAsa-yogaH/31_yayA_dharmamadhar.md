@@ -45,7 +45,7 @@ That Buddhi by which one does not know exactly the twofold Dharma previously men
 ॥18.31॥ धृति-साधनं धर्म इति व्युत्पत्त्या धर्म-शब्दस्य प्रवृत्ति-निवृत्ति-साधारण्याद् उभय-प्रसङ्गाच् च -- **पूर्वोक्तं द्विविधम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.31 18.31
 

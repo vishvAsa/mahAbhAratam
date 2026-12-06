@@ -49,7 +49,7 @@ title = "01 श्री भगवानुवाच"
 अथ भजनीयतया "**माम्**" \[6।47\] इति प्रस्तुतं स्वात्मानं भजन-निर्वृत्तये यथावस्थितम् उपदिशामीति भगवान् उवाच -- **मय्य् आसक्त-मना** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Arjuna, मयि आसक्तमनाः having a mind interested in ME only मदाश्रयः having taken ME as refuge असंशयं समग्रं without any doubt, complete with form, attributes, glory etc. माम् यथा ज्ञास्यसि with which knowledge you will know तत् श्रुणु listen to that knowledge. मयि आभिमुख्येन सक्तमनाः मत्प्रियत्वातिरेकेण मत्स्वरूपेण गुणैः च चेष्टितेन मद्विभूत्या विश्लेषे सति तत्क्षणाद् एव विशीर्यमाण-स्वरूपतया मयि सुगाढं बद्धमनाः - Being favourable to ME
 
@@ -91,7 +91,7 @@ ME very firmly as his essential nature itself would completely be lost when ther
 तेन चात्र मनो विशेष्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्प्रियत्वातिरेकेण – One for whom I am the object of Loving worship is मत्प्रिय. Being like that is मत्प्रियत्व. That is due to excessive love towards Paramatman. मत्स्वरूपेण गुणैः च चेष्टितेन मद्विभूत्या – The word विभूति or glory indicates HIS retinue, followers, divine weapons etc which are unique to HIM.
 
@@ -111,7 +111,7 @@ ME very firmly as his essential nature itself would completely be lost when ther
 मद्-अनुभवैक-धारक इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा मदाश्रयः-स्वयं च मया विना विशीर्यमाणतया मदाश्रयो मदेकाधारः, -As else even his very existence would be lost without ME
 
@@ -134,7 +134,7 @@ ME and so is fully dependant on ME and so having ME only as the support,
 योगात् पूर्वम् एव तत्त्वतो ज्ञातव्यत्वार्थं **योग-विषय-भूतम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मद्योगं युञ्जन् - योक्तुं प्रवृत्तो योगविषयभूतं माम् असंशयं निःसंशयं, समग्रं –सकलं, – endeavouring to meditate on ME and knowing ME who is the object of meditation without any doubts, completely,
 
@@ -167,7 +167,7 @@ The Lord said Listen attentively to My words imparting knowledge to you, by whic
 श्रूयमाण-विषयस्यादृष्ट-चरत्वाच् छ्रोतुरवधान-करणं प्रथम-श्लोक-प्रयोजनम् इति दर्शयति -- **अवहित-मना** इति॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा ज्ञास्यसि-येन ज्ञानेन उक्तेन ज्ञास्यसि; तद् ज्ञानम् अवहितमनाः त्वं शृणु – by the instruction of which on of which knowledge you will know, that knowledge having a concentrated calm mind listen to ME
 

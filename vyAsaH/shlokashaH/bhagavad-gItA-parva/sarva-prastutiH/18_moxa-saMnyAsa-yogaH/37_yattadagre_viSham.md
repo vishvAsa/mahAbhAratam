@@ -67,7 +67,7 @@ That pleasure, which 'at the beginning,' i.e., at the time of beginning of Yoga,
 अनेन मन्द-मतीनां जिहासास्पदत्वं दर्शितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् एव विशिनष्टि –
 
@@ -105,7 +105,7 @@ but which after long practice fructifies in the blissful experience of the self
 **अभ्यास-बलेन विविक्तात्म-स्वरूपाविर्भाव** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परिणामे अमृतोपमं - परिणामे - विपाके – and at the time of fructification,
 
@@ -131,7 +131,7 @@ but which after long practice fructifies in the blissful experience of the self
 **निवृत्त-सकलेतर-विषयत्वम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत् च आत्मबुद्दिप्रसादजम् - आत्मविषया बुद्धिः आत्मबुद्धिः, - and that is born of the pleasantness of the knowledge of Self – here आत्मबुद्धि means intellect focused on the Self;
 
@@ -160,7 +160,7 @@ The joy born of the experience of the self in its distinct nature, when all obje
 पर-शेषतैकरस-स्व-स्वरूपस्य यथावद् आविर्भावे परमात्मानुभव-सुखस्यान्तर्नीतत्वाद् इह पृथग् अनुक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निवृत्त सकलेतरविषय बुद्ध्या – With the intellect which is turned away from all other objects,
 

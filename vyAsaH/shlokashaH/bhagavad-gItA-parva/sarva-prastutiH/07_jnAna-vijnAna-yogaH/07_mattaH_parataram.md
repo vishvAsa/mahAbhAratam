@@ -51,7 +51,7 @@ title = "07 मत्तः परतरम्"
 **शेषित्वेनेत्य्** अन्तमर्थ-स्थिति-प्रदर्शनम्; **कारणतया शेषितया चेति** परतरत्व-प्रकार-कथनम् इत्य् अपुनरुक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्तः परतरं नान्य नान्यत्किञ्चिदस्ति धनञ्जय । (First half of 7 th thth Sloka)
 
@@ -94,7 +94,7 @@ There is no entity other than Me with such attributes of an eal or superior natu
 "**मत्तः परतरम्**" इत्य् अनेन तु त्रि-मूर्त्य्-ऐक्य--साम्योत्तीर्ण--व्यक्त्य्-अन्तर--प्रवाहेश्वर-पक्षाः प्रतिक्षिप्ताः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्तः अन्यत् मद्व्यतिरिक्तं ज्ञानबलादिगुणान्तरयोगि किञ्चिद् अपि परतरं न अस्ति – By telling किञ्चिदपि, there is no one superior including चतुर्मुखब्रह्म, रुद्र, इन्द्र and others as well as परिशुद्धात्म or pure Individual Self. The aspects told starting with the fourth sloka (भूमिरापोनलो) till now can be summarized as: 1. That the निरपेक्षप्रकृतिपरिणामवाद is not correct. That is the postulation that matter gets modified by itself into this wonderful world of innumerable things. That is not acceptable. 2. It is not proper to
 
@@ -127,7 +127,7 @@ The aggregate of all the animate and inanimate things, whether in their causal s
 प्रोत-शब्देन सूत्रवद् बहिर्-व्याप्त्य्-अभाव-प्रतीति-व्युदासायाह -- **आश्रितम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न खलु तव सदृशाभ्यधिकाः नाथ त्वमेव सर्वलोकशरण्यः ।  
 एतावत् ज्ञानसारमिति ज्ञातुं त्रिदशनाथ इतर विचिन्ता ॥ (अच्युत शतकम्) मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव ॥ 7 ॥ (second half of sloka 7) 7 ॥ (second half of sloka 7) सूत्रे मणिगणा इव Just like the gems strung into a thread इदं सर्वं मयि प्रोतम् all these are having ME as their abode.

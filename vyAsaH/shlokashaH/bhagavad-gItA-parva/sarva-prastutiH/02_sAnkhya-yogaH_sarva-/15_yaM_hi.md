@@ -76,7 +76,7 @@ title = "15 यं हि"
 **त्वादृशः** -- अस्थान-स्नेहाद्याकुलः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Shloka 15: 15: Maatraasparshaas are aagamaapaayi so they have to be tolerated. When cold wind blows or hot sun is burning, sheeta, ushna etc happen as maatrasparsha happens. The wind and sun rays come into contact and cause this sukha and dukha etc. these are not u rays come into contact and cause this sukha and dukha etc. these are not under our control and nder our control and have to be tolerated. They come and go and are not nitya but anitya.
 
@@ -121,7 +121,7 @@ As the selves are immortal, what is to be done here, is this much only. This is 
 **कर्तव्यम्** इति -- अकरणे त्व् अपवर्ग-रूप-फलाभावः, स्व-धर्म-परित्यागेन प्रत्यवायः, धैर्याद्य्-अभाव-निमित्ताकीर्त्यादि-प्रसङ्गश् च स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतावद्– This is what is to be done – means तितिक्षामात्रं न तु शोकादि – tolerating or enduring only and not grieving etc.
 

@@ -42,7 +42,7 @@ title = "19 य एनम्"
 तद्-विपर्यय-वेदि-निन्दया द्रढयति -- **य एनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 19
 
@@ -132,7 +132,7 @@ Though the root 'han' (to slay) has the self for its object, it signifies causin
 "मृङ् प्राण-त्यागे" इति चानुशिष्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एनम् - उक्तस्वभावमात्मानं प्रति – The word प्रति is to remove the doubt of सामानाधिकरण्य between एनं and हन्तारं – that is to make it clear that the meaning is not एनं हन्तारं वेत्ति (think he is the killer) but एनं आत्मानं प्रति हन्तारं. हन्तारं हननहेतुं कमपि यो मन्यते; यश्चै नं यश्चै नं केनापि हेतुना हतं मन्यते; तावुभौ न विजानीतः – Anything cannot be cause (हेतु) of killing the atman. Means among छेदन and other हेतुs, anything cannot be the cause for killing atman.
 

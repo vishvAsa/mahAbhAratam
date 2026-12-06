@@ -54,7 +54,7 @@ That gift which is given grudgingly, viz., gift of useless things with a sly exp
 अश्रद्धाहतत्वाद् वा द्रव्यस्याकल्याणत्वम् इह परिक्लिष्ट-शब्दार्थ इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.21 17.21
 

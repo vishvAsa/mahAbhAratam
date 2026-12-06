@@ -76,7 +76,7 @@ But those who do not follow this view of Mine, namely, that the self has Me for 
 **नष्टान्** इति -- पुरुषार्थातियोग्यान् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भगवदभिमतम् औपनिषदम् अर्थम् अननुतिष्ठताम् अश्रद्दधानाम् अभ्यसूयतां च दोषम् आह –
 
@@ -107,7 +107,7 @@ For, the function of the mind is the determination of the real nature of things,
 फलितम् आह -- **विपरीत-ज्ञानाः सर्वत्र विमूढाश् चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये च न श्रद्दधते, ये च अभ्यसूयन्तो वर्तन्ते, तान् सर्वेषु ज्ञानेषु विशेषेण मूढान् – Because they do not have the knowledge of the real nature of the Self, they do not know what is to be known in reality as the nature of objects in the usages such as अहं, मम etc. So they lack real knowledge in all the acts of knowing, with respect to everything they do. Anything that one does, the real knowledge of who is doing, who is the benefactor of fruits, who owns the acts and so on is lacking for them. This is the explanation of mula sloka सर्वज्ञानविमूढान्. तत एव नष्टान् अचेतसो विद्धि – They are lost – means they are not eligible for attaining any पुरुषार्थ –
 

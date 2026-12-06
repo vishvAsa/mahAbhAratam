@@ -51,7 +51,7 @@ title = "40 श्री भगवानुवाच"
 ॥6.40॥ अथोभय-पुरुषार्थान्वय-मुखेन उभय-विभ्रष्टतां परिहरति -- **पार्थे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Partha, तस्य for such a person who has fallen away from Yoga इह अमुत्र here in this world or in other world विनाशः न विद्यते there will no loss. तात Hey dear one, कल्याणकृत् कश्चि त् no one who has performed such good deed दुर्गति न गच्छति हि will attain a state of distress is well known only?
 
@@ -81,7 +81,7 @@ The Lord said Neither here nor there is destruction for him who has begun Yoga w
 विनाश-शब्दः "**प्रत्यवायो न विद्यते**" \[2।40\] इति प्राग्-उक्तम् अप्य् अत्र सर्वं सङ्गृह्णातीत्याह -- **प्रत्यवायाख्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रद्धया योगे प्रक्रान्तस्य तस्मात् प्रच्युतस्य – What is told as तस्य in mula sloka is explained as for one who has started to perform Yoga with faith and has fallen away from it.
 
@@ -108,7 +108,7 @@ Therefore no one who practises this incomparably auspicious Yoga ever comes to a
 न हि योगे प्रक्रान्तस्य कस्यचित् कस्मिंश्चित् काले दुर्गति-प्राप्तिः कुतश्चित् प्रमाणात् सिद्धेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कालत्रये अपि दुर्गति गच्छति – The word गच्छति in indicative present tense is commented as कालत्रयेऽपि. The justification for कालत्रयेऽपि is given by Swamy Deshika. Yoga is possible for one who has accumulated unlimited virtues for a long time and that shows there is no destruction in the past. In the present one is engaged in Yoga and so there is no harm now and in future also such a Yogi will attain auspicious worlds, perfection of Yoga and will be liberated and so there will be no harm in future also.
 

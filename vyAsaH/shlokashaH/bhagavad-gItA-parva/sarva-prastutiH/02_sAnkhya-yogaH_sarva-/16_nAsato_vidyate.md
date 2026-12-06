@@ -43,7 +43,7 @@ title = "16 नासतो विद्यते"
 अस्यापि श्लोकस्योपपादनार्थं प्रतिज्ञा-मात्र-रूपत्वाद् **आरभत** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत्तु आत्मनां नित्यत्वं देहानां स्वाभाविकं नाशित्वं च शोकानिमित्तमुक्तं – ‘गतासूनगतासूंश्च नानुशोचन्ति पन्डिताः’ (2:’ (2:’ (2-11) इति तदुपपादयितुम् आरभते ।  
 यत्तु आत्मनां नित्यत्वं देहानां स्वाभाविकं नाशित्वं च शोकानिमित्तमुक्तं – ‘गतासूनगतासूंश्च नानुशोचन्ति पन्डिताः’ (2-
@@ -74,7 +74,7 @@ Bhashyakarar begins to establish the meaning of the sloka ‘नासतो व
 तस्य प्रकरणादि-विशेषितार्थ-प्रतिपादनं **देहस्यात्मन** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शोकानिमित्तमुक्तं – Opposed to शोकनिमित्त or शोक-अभाव-निमित्त – these are reasons why atman and body are not to be grieved
 
@@ -126,7 +126,7 @@ The finale about these, the body and the self, which can be experienced, has bee
 एतेन "तद् ब्रह्म तद्-भावस् तत्त्वम्" इति शङ्करोक्तम् अपहसितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथोपलब्धि तत्त्वदर्शिभिः - As known by the तत्त्वदर्शिs. Those who see or understand reality as it is perceived. दृष्टोऽन्तः तु – in sloka the word तु shows उपलम्भ-अनिवृत्ति of तत्त्वदर्शन – that is the tattvadarshana is definitely known or perceived or obtained. By this
 
@@ -224,7 +224,7 @@ The meaning is this: Non-existence (i.e., perishableness) is the real nature of 
 तद्-अभावाच् च वस्तु-शब्द-वाच्यत्वम् इत्य् अस्मिन्न् अर्थे स्पष्टोक्तिं दर्शयति -- **यत् त्व्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्तो दृष्टः तु - The eternal principle which is addressed by the word सत् here is Atman and it does not get destroyed, so न असद्भावः; That is the meaning of अन्तः. That is what is concluded with respect to सत् which is आत्म. similarly the देह which is अनित्य does not have सद्भाव. That is the conclusion, अन्त with respect to असत् which is देह. निर्णयान्तत्त्वात् निरूपणस्य निर्णय इह अन्त शब्देनोच्यते – In this देहात्मविवेकप्रकरण, the words तत्त्वदर्शिभिः etc. also mean the same. That the final conclusion of a निरूपण is निर्णयान्त. That is only meant by the word अन्त here. देहस्य अचिद्वस्तुनो असत्त्वमेव स्वरूपम्; आत्मनश्चे तनस्य सत्त्वमेव स्वरूपमिति निर्णयो दृष्ट इत्यर्थः - Here a doubt is raised – ‘It is not correct to say that देह does not have सद्भाव because it is against प्रत्यक्ष – what is directly perceived here. We see body existing. Similarly it is not correct to say that आत्म does not have असद्भाव because there is a shruti pramana ‘असदेवेदमग्र आसीत् (छा.6-2-1) which says that during pralaya Atman is called by the name असत्. Even from a point of view of अवस्थाविशेष – सत्त्व and असत्त्व are equal to both देह and आत्म. So, just as commented upon by others, this should be taken as talking about सत्कार्यवाद etc.’ is the objection here.
 
@@ -338,7 +338,7 @@ This (declaration) is introduced in the following way: 'For the dead, or for the
 **प्रस्तुत**, **उपपाद्यत** इति शब्दाभ्याम् अपौनरुक्त्यं दर्शितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्रापि – ‘अन्तवन्त इमे देहाः’ (गी.2-18), ‘अविनाशि तु तद्विद्धि’ (गी.2-17) इति ह्युच्यते – By this, sometimes the चेतन being refered by असत्-शब्द is also due to leaving the name and state of देव etc. and taking different अवस्थाs and that is essentially happening to the body and it is due to the karma of the chetana. The essential nature (स्वरूप) is always निर्विकार and called by सत्-शब्द only.
 
@@ -400,7 +400,7 @@ Bhashyakarar refers to the 18th sloka first and 17th sloka next only because the
 अतो महा-प्रकरण-पूर्वापरादि-सङ्गतेर् **यथोक्त एवार्थः**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्रतु सत्कार्यस्य अप्रस्तुतत्वात् न तत्परोऽयं श्लोकः - सत्कार्यवाद is not relevant here. नासतः विद्यते भावः etc is not talking of सत्कार्यवाद as it is देहात्मविवेकप्रकरण and not about cause-effect etc. Because, by knowing सत्कार्यवाद, one cannot get देहात्मविवेक or मोहशान्ति. देहात्मस्वभाव-अज्ञानमोहितस्य तन्मोहशान्तये हि उभयोः नाशित्वानाशित्वरूप-स्वभाव-विवेक एव वक्तव्यः । स एव ‘गतासून्’ (गी.2-10), ‘अन्तवन्त इमे देहाः’ (गी.2-18), इत्यनन्तरम् उपपाद्यते । अतो यथोक्त एवार्थः । - The मोह which has come due to an अज्ञान can be removed by giving ज्ञान about it only. Arjuna had moha due to not knowing the nature of deha and atman and that can be removed only by teaching the नाशित्व-अनाशित्वरूप-स्वभाव of the deha and atma. [ Here the word ‘तन्मोहशान्तये’ indicates the gist of the second adhyaya as told by Srimad yamunacharya in Gitartha sangraha ‘नित्यात्मासङ्गकर्मेहागोचरा सांख्ययोगधीः । द्वितीये स्थितधीलक्षा प्रोक्ता तन्मोहशान्तये ॥‘ (The Atmatatva which is to be known from संख्या which is बुद्धि is सांख्यधीः, means आत्मविषयकधीः which is obtained by knowing Atman is nitya. It is नित्यात्मगिचरा. असङ्गकर्मेहागोचरा is योगधीः - which is knowledge of कर्मयोग known from असङ्गकर्म. From these what is to be attained is स्थितप्रज्ञता – ज्ञाननिष्ठा.
 

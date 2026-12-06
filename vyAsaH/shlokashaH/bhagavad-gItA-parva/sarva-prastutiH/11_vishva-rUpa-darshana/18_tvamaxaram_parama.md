@@ -55,7 +55,7 @@ You alone are the Supreme 'Imperishable Person' indicated as that which ought to
 **निर्दिष्टम्** इति -- "अथ परा यया तद् अक्षरम् अधिगम्यते" \[मुं.उ.1।9।5\] इत्यादिनेति शेषः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वं You are वेदितव्यं what is to be realised by mumukshus परमम् अक्षरम् that Supreme immutable Brahman अस्य विश्वस्य For this world परं निधानं त्वं you are the supreme support. त्वं अव्य यः You are imperishable. शाश्वत धर्मगोप्ता The protector of eternal Dharma. त्वं सनातनः पुरुषः You are the sanaatana purusha मे मतः that is what I believe. उपनिषत्सु, ', 'द्वे विद्ये वेदितव्ये
 
@@ -93,7 +93,7 @@ You alone are the 'Supreme Substratum' of the universe, i.e., supreme support of
 इति हि श्रूयते। अनन्याधारत्वाय परम-शब्देन व्याक्रिया।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्य विश्वस्य परं निधानं - विश्वस्य अस्य परमाधारभूतः त्वम् एव - You are only the supreme locus or substratum or support for this world.
 
@@ -117,7 +117,7 @@ You are 'immutable', namely, not liable to mutation. Whatever might be your attr
 अत्र विभव-शब्देन नित्य-विभूतिर् विवक्षिता, विभूति-युगल-विवक्षायां तु द्रव्य-स्वरूपस्यान्यूनानतिरिक्तत्व-मात्रम् इह विवक्षितम् इति भाव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वम् अव्य यः अव्य यः – व्य यरहितःव्य यरहितः; यत्स्वरूपो यद्गुणो यद्विभवश्च त्वं तेन एव रूपेण सर्वदा अवतिष्ठसे - You are imperishable. You remain immutable with whatever is your essential nature, your attributes and your sovereignty, with the same nature, attributes and glory all the time.
 
@@ -142,7 +142,7 @@ You alone are the guardian of 'the eternal law' - You who protect the eternal Dh
 प्रत्यक्ष-शास्त्राभ्याम् अवगतो ऽयम् अर्थ उच्यत इत्य् अभिप्रायेण -- **एवम्-आदिभिर् अवतारैर्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शाश्वतधर्मगोप्ता शाश्वतस्य नित्यस्य वैदिकस्य धर्मस्य एवमादिभिः अवतारैः त्वम् एव गोप्ता - You are protector of the eternal vaidika dharma through your manifestations such as Krishnaavatara and others.
 
@@ -169,7 +169,7 @@ I know you are the everlasting Person. I know You are the eternal Person, descri
 **मत** इति स्वाभिमान-मात्र-प्रतीति-व्युदासायाह -- **ज्ञात** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सनातनः त्वं पुरुषो मतो मे 'वेदाहमेतं पुरुषं महान्तम्' (तै.आ. 3. 3. 3-12 12 12-7) 'परात्परं पुरुषम्' (मु. उ. 3-2-8) इत्यादिषु उदितः सनातनपुरुषः त्वम् एव इति मे मतः - ज्ञातः । यदुकुलतिलकः त्वम् एवंभूतः इदानीं साक्षात्कृतो मया इत्यर्थः - I believe you are the sanaatana purusha. I realized that you are the sanaatana purusha eulogized in shrutis such as ‘I know this great Purusha’, ‘The purusha who is higher than the high’ and others. I have realized that you who are the gem among the Yadu clan haven been perceived by me directly as of this nature – that is the meaning.
 
@@ -193,7 +193,7 @@ You, who were till now known to me as the most distinguished of the race of Yadu
 मत-शब्दो ऽत्र सामान्य-रूपः **पश्यामि** इत्य् उक्त-साक्षात्काराख्य-विशेष-पर्यवसित इत्य् अभिप्रायेण -- **इदानीं साक्षात्कृत** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मतः - Arjuna is not telling that it is his view but means that he has understood or known so. That is explained in bhashya as ज्ञातः.. The word मतः which is in general sense is now culminating in direct vivid perception of Lord – explained in bhashya as इदानीं साक्षात्कृतो मया इत्यर्थः. Brahmanandagiribhashya says – एतावन्तं कालम् अपरिमितबलपराक्रमशाली सर्वलोकमान्यस्त्वं महापुरुष इत्येव स्थितम् । इदानीम् एतदैश्वर्यप्रदर्शनात्परं ब्रह्मैव त्वमिति निश्चयो मम जात इत्यर्थः ।
 

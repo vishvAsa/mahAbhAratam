@@ -65,7 +65,7 @@ title = "26 कामक्रोधवियुक्तानां"
 क्रोध-निवृत्त्यैव सर्व-भूत-हिते-रतत्वम् इति सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उक्तलक्षणानां ब्रह्मब्र ह्म अत्यन्तसुलभम् इत्याह -
 
@@ -112,7 +112,7 @@ whose 'thought is controlled,' i.e., whose minds are subdued;
 **यत-चेतसाम्** इत्येतद् आत्मन्य् एव सर्वाकार-कल्पनानुवाद इति दर्शयितुं **नियमित-मनसाम्** इत्युक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The teaching of sloka शक्नोतीहैव यः सोढुं is repeated as कामक्रोधवियुक्तानां. Even the aspect of desiring for सर्वभूतहित was told for getting rid of anger. The meaning of sloka न प्रहृष्येत् is indicated as यतीनाम्. The word यति is not meaning सन्यासि here. The word यतचेतसाम् reminds what was told as योऽन्तःसुखोऽन्तरारामः - that one should think of all kinds of joy in the Self only. The word विजितात्मनाम् reminds of ये हि संस्पर्शजा भोगाः and indicates that one should control the mind by reflecting on the defects in external objects. The word अभितो वर्तते indicates that the results are achieved very soon by such a one.
 
@@ -154,7 +154,7 @@ to such persons the beatitude of the Brahman is close at hand. The beatitude of 
 हस्त-स्थं न तु हस्तोद्धृत-दण्डादि-ग्राह्य-फलादिवद् व्यवहित-लाभम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कामोकार्षीत् मन्युरकार्षीत् – one should control them, आत्मा means मनस् here, Brahma is Jivatma, अभितः - परितः, सर्वतः - close by all around and so on – bhashya is हस्तस्थम् - पाणावामलकं यथा – one has full control on it
 

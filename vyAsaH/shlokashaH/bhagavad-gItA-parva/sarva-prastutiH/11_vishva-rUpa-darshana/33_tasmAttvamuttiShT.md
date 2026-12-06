@@ -42,7 +42,7 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 मद्-भक्तस्य ते जय-यशो-राज्यादि-लाभार्थं त्वद्-उद्योजनम् इति परिहाराशयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् For that reason, त्वम् उत्तिष्ठ you get up. शत्रून् जित्वा यशः लभस्व Havingyou’re your enemies, attain fame. समृद्धं राज्यम्ं भुङ्क्ष्व Enjoy the prosperous kingdom. एते All these पूर्वमेव मयैव निहताः have been already killed by me. सव्य साचिन् Hey Arjuna who is savyasaachi, निमित्तमात्रं भव you become merely an instrument.
 
@@ -65,7 +65,7 @@ Therefore, arise for fighting against them. Conering your enemies, win glory and
 **जित्वा शत्रून्** इति यशो-राज्ययोः साधारण-हेतुः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् त्वम् तान् प्रति यद्धाय उत्तिष्ठ – उत्तिष्ठ means get up for war against your enemies, तान् शत्रून् जित्वा यशो लभस्व – having won over the enemies, attain fame.
 
@@ -95,7 +95,7 @@ All those who have sinned have been already annihilated by Me.
 अत्राशंसायाम् आदिकर्मणि क्त इत्य् एके।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मया एव एते कृतापराधाः पूर्वम् एव निहताः - हनने विनियुक्ताः, - All these who have sinned have already been killed by me – means have been ordered for destruction.
 
@@ -120,7 +120,7 @@ Be you merely an instrument (Nimitta) of Mine in destroying them - just like a w
 मात्र-शब्दः प्राधान्य-व्यवच्छेदार्थ इत्य् अभिप्रायेणाह -- **शस्त्रादि-स्थानीय** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वं तु तेषां हनने निमित्तमात्रं भव; - You become mere instrument in their killing.
 
@@ -151,7 +151,7 @@ O Savyasacin! The root 'Sac' means 'fastening'. A 'savyasacin' is one who is cap
 भू-भार-निर्हरणार्थं तवेदृशं सामर्थ्यं मया सङ्कल्पितम् इति समर्थ-शब्दाभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सव्य साचिन्; 'षच समवाये'(धा. पा. 1-1.22) सव्ये न सव्ये न शरसचनशीलः सव्य साची सव्य साची, सव्ये नव्येन अपि करेण शरसमवायकरः, करद्वयेन योद्धुं समर्थ इत्यर्थः – Hey Arjuna who is well known as Savyasachin. The root षच has the meaning of enjoining. Savya means left. One who can mount and shoot an arrow even with his left hand is savyasachin. That means one who is capable of waging war using bow and arrow even with left hand.
 

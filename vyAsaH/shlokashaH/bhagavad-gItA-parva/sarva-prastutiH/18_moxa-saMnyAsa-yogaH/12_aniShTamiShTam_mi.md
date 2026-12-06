@@ -48,7 +48,7 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 तस्माद् अमृत-रसार्थिनो विष-तरु-बीजावाप-तुल्यो ऽयं कर्म-कलाप इत्य् अभिप्रायेण फलितं स्वरूप-त्यागम् आह -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.12 18.12
 
@@ -95,7 +95,7 @@ The 'undesirable result' is Naraka etc., 'the desirable' is heaven etc., 'the mi
 अत्राप्य् अनिष्ट-फलानन्वयः पूर्वोक्त-रीत्या प्रामादिक-कर्म-विषयो मन्तव्यः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः तत्तत्फलसाधनस्वभावतया अवगतानां कर्मणाम् अनुष्ठाने – So if such karmas which are known to be means to attain those respective fruits are performed,
 
@@ -161,7 +161,7 @@ Here the purport is this: Agnihotra, the great sacrifices etc. are obligatory th
 अव्यवहित-साधन-विवक्षया तु "**नान्यः पन्थाः**" \[श्वेता.3।8, 6।15, ना.प.9।1, त्रि.म.ना.4।3, महाना.3, चित्त्यु.12।7\] इत्यादिभिर् निषेध इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् उक्तं भवति – this is Bhashyakarar’s way of summarizing what was told so far in this sloka. This is also used when something told is going to be explained in detail. Here it is summarizing.
 
@@ -207,7 +207,7 @@ Such giving up agency etc., are relevant only with regard to acts that are actua
 त्याग-सन्न्यास-पृथक्त्व-शङ्का च परिहृतेत्याह -- **स एव च त्याग** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् एवं क्रियमाणेषु एव कर्मसु – such being the case, in respect of karmas only which are being performed, performed, तत् means because svarupa tyaaga is taamasa and एवम् means due to varnaashrama dharmas being unavoidable, ble,
 
@@ -228,7 +228,7 @@ Such giving up agency etc., are relevant only with regard to acts that are actua
 Sri Krsna now explains the manner of realising that one is non-agent, by attributing all agency to God, who is the Supreme Person and the Inner Ruler, By cultivating this attitude, an aspirant can attain the renunciation of possessiveness with regard to actions and also their fruits. For it is the Supreme Person who performs all actions through the individual selves who belong to Him. The organs, bodies and Pranas of embodied beings are His. They exist for the sake of His own sport as the only purpose. Therefore, even the appeasement of hunger etc., and such other acts which affect the life of the individual souls and their works constitute only the means for accomplishing that purpose, namely, the sport of the Highest Purusa Himself. The purport of the argument is this: The analogy of seeds producing the tree and its fruits is not applicable to the actions of release-seekers. Their actions may look like those of fruit-seekers externally. But as mentally they do not entertain any such purpose, the conseence of their actions can be ite different. The purpose served by their actions is only affording sport for the Supreme Being.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स एव च त्याग इति उक्तः – that only is told as tyaaga also. Because sanyaasi is used in the sense of being opposed to atyaagi. So conclusion in bhashya is posed to atyaagi. So conclusion in bhashya is स एव त्याग इति उक्तः.:.:.:. नरकादिफलम् – For those who are not mumukshus, three kinds of fruits ensue which are those that are desirable, those that are undesirable and those that are mixed. For mumukshus even fruits such as svarga and others are anishta only.
 

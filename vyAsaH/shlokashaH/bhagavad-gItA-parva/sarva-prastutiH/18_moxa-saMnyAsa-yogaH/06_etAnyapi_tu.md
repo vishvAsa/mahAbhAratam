@@ -46,7 +46,7 @@ title = "06 एतान्यपि तु"
 "निश्चयं शृणु" \[18।4\] इत्यादिनोक्त एवार्थ **एतान्य् अपि** इति श्लोकेन निर्दोषत्वाध्यवसायार्थं निगमनात्मना दृढीक्रियत इत्य् अपुनरुक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.6 18.6
 
@@ -79,7 +79,7 @@ Sloka 18.6 18.6
 **उत्तमम्** इति -- असर्वज्ञानाम् अन्येषाम् एतद्-विरुद्धं स्वरूप-त्यागादि-मतं सर्वम् अधमत्वाद् अनादरणीयम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्मात् मनीषिणां यज्ञदानतपःप्रभृतीनि पावनानि, तस्माद् - Because of the reason that Yajna, dana, tapas and such karmas result in purification,
 

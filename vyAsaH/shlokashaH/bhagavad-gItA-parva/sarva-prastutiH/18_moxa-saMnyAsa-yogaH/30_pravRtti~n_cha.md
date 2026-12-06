@@ -64,7 +64,7 @@ title = "30 प्रवृत्तिञ् च"
 राजस-तामस-बुद्ध्योर् **अयथावत्** इत्यादि-विशेषणाद् इहार्थतस् तन्-निवृत्तेर् विवक्षितत्व-ज्ञापनाय यथावस्थितत्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.30 18.30
 
@@ -103,7 +103,7 @@ Further, such a Buddhi is capable of distinguishing between what ought to be don
 अत्र शक्याशक्ययोर् अपि कार्याकार्य-शब्दाभ्याम् एव ग्रहणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कार्याकार्ये - सर्ववर्णानां प्रवृत्तिनिवृत्तिधर्मयोः, अन्यतरनिष्ठानां देशकालावस्थाविशेषेषु, ' 'इदं कार्यम् इदम् अकार्यम्' इति च या वेत्ति, - kaaryaakaarye means for all varnas who have resorted to one of the two – pravrutti or nivrutti dharmas, the buddhi which k nivrutti dharmas, the buddhi which knows nows to discriminate as ‘this is to be done, this is not to be done’ done’ inininin specific desha, kaala and avasthaas, the same may not be applicable at all times or all places all avasthas etc.
 
@@ -128,7 +128,7 @@ Such a Buddhi discerns transgression of the Sastras as the cause of fear and obs
 ततस् तद्-आज्ञानुवृत्त्य्-अतिवृत्ती एव भयाभय-निमित्तम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भयाभये - शास्त्रातिवृत्तिः भयस्थानं, तदनुवृत्तिः अभयस्थानं, - bhayaabhaye means – transgressing the commands of shastra leads to fear and following it leads to being fearless,
 
@@ -150,7 +150,7 @@ It enables one to distinguish between bondage and release, the true nature of Sa
 **वेत्तीति** कर्तृत्वोपचारः स्वाच्छन्द्येन विषयीकरोतीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बन्धं मोक्षं च - संसारयाथात्म्यं तद्विगमयाथात्म्यं च – bandha, moksha means the real nature of samsara and also the nature of getting rid of samsara,
 

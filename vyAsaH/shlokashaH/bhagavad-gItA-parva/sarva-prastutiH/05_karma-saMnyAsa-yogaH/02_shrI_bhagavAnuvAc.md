@@ -64,7 +64,7 @@ title = "02 श्री भगवानुवाच"
 अतः पृथक्-स्वातन्त्र्य-गर्भः समुच्चय एवात्र चार्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 संन्यासः Jnanayoga कर्मयोगश्च and Karmayoga उभौ निःश्रेयसकरौ both these means beget one Liberation. तयोस्तु But between them कर्मसंन्यासात् कर्मयोगः विशिष्यते Karmayoga is worthy of selection compared to Jnanayoga due to its wonderful characteristics.
 

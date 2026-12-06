@@ -51,7 +51,7 @@ That gift which is given to unworthy recipients at wrong place and time, without
 देशादि-सम्पत्ताव् अप्य् असत्कृतत्वादि परिहर्तव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.22 17.22
 

@@ -80,7 +80,7 @@ title = "03 अश्रद्दधानाः पुरुषा"
 उपसर्गाणां चानेकार्थत्वान् **नितरां वर्तन्त** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.3 9.3
 
@@ -120,7 +120,7 @@ O how strange it is - this hindrance caused by evil Karma! Such is the meaning. 
 अश्रद्धा-हेतव आन्तर-शत्रवो ऽपि त्वया निराकार्या इति **परन्तप** इति सम्बुद्धेर् भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहो – This expression indicates that the effect of दुष्कर्मs is most regrettable. Addressing Arjuna as परन्तप shows that Arjuna is capable of capturing external enemies and now he has to also overcome inernal enemies which cause अश्रद्धा.
 

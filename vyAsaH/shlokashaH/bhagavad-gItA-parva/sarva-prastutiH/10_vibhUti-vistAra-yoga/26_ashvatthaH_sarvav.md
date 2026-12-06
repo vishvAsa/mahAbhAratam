@@ -46,7 +46,7 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 पारिजातादीनाम् अप्य् अश्वत्थवत् पूज्यत्वं नास्तीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्ववृक्षाणाम् Among all trees अहं अश्वत्थः I am the Ashvattha tree. देवर्षीणां Among all devarshis च नारदः I am Narada. गन्धर्वाणां चित्ररथः Among Gandharvas I am Chitraratha. सिद्धानां कपिलो मुनिः
 
@@ -71,7 +71,7 @@ Of celestial seers I am Narada.
 देवा मन्त्र-दर्शिनो देवर्षयः; देवर्षिषु नारदस्य बहु-प्रकारो ऽतिशयो बहुषु प्रदेशेषु महाभारते एव प्रपञ्चितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वृक्षाणां पूज्योऽश्वत्थोऽहम् । देवर्षीणां नारदोऽहम् । कामधुक् – दिव्या सुरभिः । जननहेतुः कन्दर्पश्चाहमस्मि । सर्पाः एकशिरसः । नागाः बहुशिरसः । यादांसि – जलवासिनः,:,:, तेषां वरुणोऽहम् । दण्डयतां वैवस्वतोऽहम् ।
 
@@ -95,7 +95,7 @@ Among trees, I am the Ashvatha which is worthy of worship. Among Devarshis I am 
 चित्ररथो गन्धर्व-राजः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 चित्ररथ – Is the king of Gandharvas. सिद्धानाम् – Siddhas are those who by birth have various सिद्धिs or special powers such as अणिमा etc. due to some meritorious deeds done earlier. His greatness is told as ऋषि प्रसूतं कपिलं महान्तम् (श्वे.5-2) and ददृशुः कपिलं तत्र वासुदेवं सनातनम् (रा.बा.40-24). He is also like परशुराम – आवेशावतार of विष्णु. He is not the founder of सांख्यदर्शन but he is Bhagavan’s avatara only. अमृतोद्भवम् – Sloka says born of अमृत. That indicates जन्मतः प्रकर्ष – superiority by birth. The meaning is either अमृत is to be taken to mean जल or while churning to get Amruta, it was born. गजेन्द्र – This denotes दिग्गजs. Among them Indra who is the Lord of दिक्पालकs has ऐरावत as his vehicle and that is superior to others. Since ऐरावत also came during churning of the ocean, अमृतोद्भवम् can be associated to this also. नराणां नराधिपम् – The word नराधिपम् indicates excellence of the nature of controlling. आयुधानाम् – This applies to weapons which are more recent because eternal weapons such as सुदर्शन are superior to Vajrayudha which was created from the bones of दधीचि ऋषि.
 
@@ -121,7 +121,7 @@ Among trees, I am the Ashvatha which is worthy of worship. Among Devarshis I am 
 अयम् अपि परशु-रामादिवत्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्यमा – Is the king of Pirtus.
 

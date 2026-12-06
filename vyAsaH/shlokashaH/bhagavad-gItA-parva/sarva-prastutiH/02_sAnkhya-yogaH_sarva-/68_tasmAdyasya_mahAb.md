@@ -47,7 +47,7 @@ title = "68 तस्माद्यस्य महाबाहो"
 **यदा संहरते** \[2।58\] इत्याद्य्-उपक्रान्त इन्द्रिय-निग्रहोपदेश उपसंह्रियते -- **तस्माद्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् For that reason, महाबाहो hey Arjuna of powerful shoulders यस्य इन्द्रियाणि one whose sense organs इन्द्रियार्थेभ्यः सर्वशः निगृहीतानि are completely controlled from sense objects तस्य प्रज्ञा प्रतिष्ठिता his awareness or mind is steadfast.
 
@@ -74,7 +74,7 @@ Therefore, in the way described above, he whose mind is focussed on Me the auspi
 निग्रह-हेतुं प्राग्-उक्तम् अनुकर्षति -- **उक्तेनेत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदा संहरते (2-58) – The teaching on controlling the senses which was started from sloka 58 as यदा संहरते चायं कूर्मोङ्गानीव सर्वशः.. is concluded here. तस्मात् – For that reason which is that the mind which follows the senses is opposed to getting steadfast knowledge or wisdom.
 

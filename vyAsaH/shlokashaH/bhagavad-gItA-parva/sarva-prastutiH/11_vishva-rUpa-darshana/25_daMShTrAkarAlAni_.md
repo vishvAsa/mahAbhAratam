@@ -56,7 +56,7 @@ title = "25 दंष्ट्राकरालानि च"
 स्वस्याति-भीतत्व-प्रदर्शनेन प्रसादनार्थं च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते दंष्ट्राकरालानि कालानलसंनिभानि मुखानि Your mouths which are fierce with protruding teeth and like the blaze that arises during dissolution दृष्ट्वैव just by seeing them दिशो न जाने I have totally lost the sense of direction – I don’t know where to go. शर्म च न लभे I do not feel comfortable or happy. देवेश O Lord of Devas जगन्निवास the support of all worlds प्रसीद do grace me. युगान्तकालानलवत् सर्वसंहारे प्रवृत्तानि अतिघोराणि तव मुखानि दृष्ट्वा दिशो न जाने; सुखं च न लभे । जगतां निवास, देवेश - ब्रह्मादीनाम्ब्र ह्मादीनाम् ईश्वराणाम् अपि परममहेश्वर मां प्रति प्रसन्नो भव । यथा अहं प्रकृति गतो भवामि, तथा कुरु इत्यर्थः ।  
 युगान्तकालानलवत् सर्वसंहारे प्रवृत्तानि अतिघोराणि तव मुखानि दृष्ट्वा दिशो न जाने; सुखं च न लभे – Having seen your mouths which are most fierce and engaged in devouring everything like the blazing fire that exists at the end of a Yuga, I have totally lost the sense of direction and am not at peace either. f a Yuga, I have totally lost the sense of direction and am not at peace either.
@@ -106,7 +106,7 @@ O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even g
 किम् अर्जुने भगवतः क्रोधः, येन प्रसादः प्रार्थ्यते इत्यत्र प्रसाद-फलम् आह -- **यथाहम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जगतां निवास, देवेश - ब्रह्मादीनाम्ब्र ह्मादीनाम् ईश्वराणाम् अपि परममहेश्वर मां प्रति प्रसन्नो भव – O Lord who is the abode to all the worlds, O Lord of Devas – means Supreme Lord of even चतुर्मुखब्रह्म and others who are Rulers, be gracious unto me.
 

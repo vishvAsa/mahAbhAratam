@@ -69,7 +69,7 @@ title = "40 नमः पुरस्तादथ"
 "नमो नमस् ते ऽस्तु" इत्यादिनोक्त-नमने विश्व-रूप-प्रदर्शन-प्रकटित-परत्व-सौलभ्यानुभव-जनित-भय-हर्षाव् एव हेतुरित्य् अभिप्रायेणाह -- **अत्यद्भुताकारम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 11.40 (second half)
 
@@ -113,7 +113,7 @@ You, of infinite prowess and measureless heroic action, pervade all beings as th
 अपि तु शरीरात्म-भाव-निबन्धन-विशिष्टैक्य-परम् इत्य् उक्तम् इत्य् अभिप्रायेणाह -- **यतस् त्वम्** इत्यादि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्तवीर्य – अ(परि)मितवीर्य, अपरिमित पराक्रमस्त्वं सर्वम् आत्मतया समाप्नोषि, - O Lord of unlimited valour, you are of infinite prowess and you have pervaded everything as their Self.
 

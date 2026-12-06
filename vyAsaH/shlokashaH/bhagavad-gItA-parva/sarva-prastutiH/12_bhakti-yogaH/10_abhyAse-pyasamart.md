@@ -52,7 +52,7 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 **एवंविधत्वं** निरतिशय-प्रेम-गर्भत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अभ्यासेऽपि असमर्थोऽसि If you are incapable of practicing this kind of repeated contemplation also मत्कर्मपरमः भव engage single-mindedly in acts performed for my sake. मदर्थं कर्माणि कुर्वन्नपि सिद्धिम् अवाप्स्यसि you will attain your purpose when engaged in karmas performed only for my satisfaction.
 
@@ -94,7 +94,7 @@ If you are incapable of practising remembrance in the above manner, then devote 
 तत्-स्थान-प्राप्त्या प्रतीयते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ एवंविध-स्मृत्यभ्यासे अपि असमर्थः असि, मत्कर्मपरमो भव – If you are incapable of practicing this kind of repeated remembrance, i of repeated remembrance, involve in acts performed to please ME. nvolve in acts performed to please ME.
 
@@ -127,7 +127,7 @@ Even performing such works which are exceedingly dear to Me, you will, before lo
 इत्य् अभिप्रायेण अचिराद् इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्यर्थप्रियत्वेन मदर्थं कर्माणि कुर्वन् अपि अचिराद् अभ्यासयोगपूर्विकां मयि स्थिरां चित्तस्थिति लब्ध्वा मत्प्राप्ति मत्प्राप्तिरूपां सिद्धिम् अवाप्स्यसि – Even by performing all these acts for my sake with great loving devotion you will attain equanimity of mind preceded by the practice of repeated remembrance and then you will attain the benefit of the form of attaining ME.
 

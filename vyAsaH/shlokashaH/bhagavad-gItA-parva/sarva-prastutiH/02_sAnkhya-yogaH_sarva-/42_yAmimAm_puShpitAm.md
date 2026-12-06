@@ -115,7 +115,7 @@ title = "42 यामिमाम् पुष्पिताम्"
 ‘The unwise, Pārtha!footnote{Arjuna's name.} who talk such flowery language are those who are addicted to Veda-praised rewards, and who argue: “Nothing else exists.”
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 –
 

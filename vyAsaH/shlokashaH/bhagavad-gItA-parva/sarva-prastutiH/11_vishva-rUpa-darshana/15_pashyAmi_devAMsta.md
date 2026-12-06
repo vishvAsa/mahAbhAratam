@@ -54,7 +54,7 @@ title = "15 पश्यामि देवांस्तव"
 Arjuna said O Lord! I behold in Your body all gods and all classes of living beings as also Brahma, the four-faced ruler of the cosmic egg.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देव O Lord, तव देहे in your body देवान् all the gods तथा and in the same way सर्वान् भूतविशेषसंघान् the entire gamut of beings ब्रह्माणं and Chaturmukha Brahma कमलासनस्थम् ईशं and Ishvara who abides by Brahma’s wishes सर्वान् ऋषींश्च and all sages दिव्यान् उरगांश्च and divine serpents पश्यामि I behold.
 

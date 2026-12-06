@@ -78,7 +78,7 @@ The whole universe beginning with Brahma and ending with a cluster of grass, wit
 एवं देव-तिर्यङ्-मनुष्यादि-जातिषु वाराह-पाद्मेशान-कल्पादिषु च पुराणेषु प्रपञ्चितस् तत्तद्-गुणोद्रिक्तो विषम-सृष्टि-प्रकारो द्रष्टव्यः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथोक्तकर्मयोगारम्भविरोधिपापक्षयहेतुम् आह –
 
@@ -119,7 +119,7 @@ The mention of 'creation' is for illustration. The universe is protected by Me a
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सृष्टिग्रहणं प्रदर्शनार्थम्, मया एव रक्ष्यते, मया एव च उपसंह्रियते – In Shruti and other pramanas, it is ordained that Ishvara has to be known as the cause of everything such as creation, sustenance, protection and withdrawal during delusion and so on. That is indicated in Bhashya as सृष्टिग्रहणं प्रदर्शनार्थम्. Even the creation done through Chaturmukhabrahma is done by Bhagavan only. By this it can be known that Bhagavan is the one who does व्य ष्टिसृष्टि, स्थिति etc through चतुर्मुखब्रह्म as told in Vishnu Dharma सृष्टि ततः करिष्यामि त्वामाविश्य प्रजापते (वि.ध. 68-51). This is also established in Brahma Sutra – संज्ञामूर्तिक्लृप्तिस्तु त्रिवृत्करणत उपदेशात् (ब्र.सू. 2-4-17). तस्य विचित्रसृष्ट्यादेः कर्तारम् अपि अकर्तारं मां विद्धि – Though I am the doer of the acts of creation etc.
 

@@ -37,7 +37,7 @@ title = "+१५ पुरुषोत्तम-योगः"
 प्रकृताभ्यां बद्ध-मुक्ताभ्यां विभूतिमत्त्वम् इह वर्ण्यत इत्य् अपि प्रकृताध्याय-द्वय-सङ्गतिर् अभिप्रेता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 A summary of the 13 th thth chapter is given first in the avataarikaa of this chapter. In the thirteenth chapter known as क्षेत्राध्याय, the differences in the nature of prakruti and purusha told as क्षेत्र and क्षेत्रज्ञ was told with good amount analysis
 

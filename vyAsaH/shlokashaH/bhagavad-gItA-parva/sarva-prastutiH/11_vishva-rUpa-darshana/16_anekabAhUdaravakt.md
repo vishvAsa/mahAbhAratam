@@ -53,7 +53,7 @@ I behold Your infinite form on all sides with many arms, stomachs, mouths and ey
 **सर्वतः पश्यामि** इत्य् अन्वयस् तु दिव्य-चक्षुर्-लाभानुगुणत्वाद् युक्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनेक बाहूदरवक्त्रनेत्रम् Having many arms, stomachs, mouths and eyes, अनन्तरूपं having infinite forms त्वां सर्वतः पश्यामि such form of your I dehold all around. विश्वेश्वर O Ruler of the World, विश्वरूप One who has the entire world as body, नान्तं पश्यामि I see no end to your form पुनः तव आदिं न and do not see the beginning of your form मध्यं न and do not see the middle too. अनेकबाहूदरवक्त्रनेत्रम् अनन्तरूपं त्वां सर्वतः पश्यामि; विश्वेश्वर - विश्वस्य नियन्तः; विश्वरूप – विश्वशरीर, यतः त्वम् अनन्तः, अतः तव न अन्तं न मध्यं, न पुनः तव आदिं च पश्यामि ।
 
@@ -103,7 +103,7 @@ As You are infinite, therefore, I see no end, no middle and no beginning for You
 आद्यन्त-रूपावच्छेदाभावात् तद्-उभय-निरूपणीय-मध्याभावो ऽपि सिद्धः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नान्तं न मध्यम् – It does not mean that it is not visible even if present. Because Arjuna has दिव्य चक्षुस् and so it is because there is no end or beginning or middle to Lord’s form. This is also known from विश्वरूप. So देशतः and कालतः the absence of आदि, मध्य and अन्त is meant. Veda says विश्वतश्च क्षुरुत विश्वतो मुखो विश्वतो हस्त उत विश्वतस्पात् ।, परात्परं यन्महतो महान्तम् यदेकमव्य क्तमनन्तरूपम्. एकम्, अनन्तरूपम्. Everything is in it – उभे अस्मिन् द्यावापृथिवी अन्तरेव समाहिते उभावग्निश्च वायुश्च सूर्याचन्द्रमसावुभौ । And such wonderful form of Bhagavan cannot be understood or proved through logic – Vishnu Purana says अचिन्त्याः खलु ये भावाः न तान् तर्केण योजयेत्, Kathopanishat says नैषा तर्केण मतिरापनेया etc. Such is the wonderful form of Lord which Arjuna saw.
 

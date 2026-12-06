@@ -73,7 +73,7 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 अतो **बालाः** इत्य् उक्ते ऽपि तद्-अभावोक्तिर् न पुनरुच्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानयोगकर्मयोगयोः आत्मप्राप्तिसाधनभावे अन्योन्य नैरपेक्ष्यम् आह – In respect of being the means to आत्मसाक्षात्कार or vision of Self, both Karmayoga and Jnanayoga do not have mutual dependence. This is explained here.
 

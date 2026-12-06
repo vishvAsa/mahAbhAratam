@@ -39,7 +39,7 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 'Respect' means recognition by others. 'Praise' means verbal adulation. 'Reverence' means corporeal actions such as prostration etc.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.18 17.18
 
@@ -85,7 +85,7 @@ It is unsteady and impermanent, because of the temporary nature of its rewards l
 अत्र चल-शब्देनानित्य-फलत्वम्; अध्रुव-शब्देन प्रतिबन्ध-सम्भवाद् अनैकान्तिक-फलत्वं चोच्यत इत्य् अयुक्तम्; अन्यत्रापि प्रतिबन्ध-सम्भवस्याविशेषाद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 चलत्वं - पातभयेन चलनहेतुत्वम्, - चलत्व means it is unsteady because of being associated with the fear of falling from it anytime.
 

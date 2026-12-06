@@ -48,7 +48,7 @@ title = "+०७ ज्ञान-विज्ञान-योगः"
 जीव-ज्ञानं कर्मानुष्ठानं च तन्-निवर्तकत्वेन परम्परयोपाय इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 In the first six chapters Sri Krishna taught the realization of the प्राप्ता who is the Individual Self and that it can be attained through the practice of Karmayoga embedding the knowledge of the Self as an accessory to meditation on the Paramatman. This was told in order to begin the teaching on परमात्मोपासन which is the means to attain the Supreme Srimannarayana who is the e Srimannarayana who is the ultimate goal, परब्रह्मन् or Supreme Brahman, is without any defects, is the sole cause of the entire universe, is all knowing or omniscient, is सर्वभूत or is existing as everything being the inner controller, is सत्यसङ्कल्प, of, of, of true willing, is the Lord of the mighty उभयविभूतिs the eternal divine paramapada and the material world and so on.
 
@@ -118,7 +118,7 @@ Individual Self, practice of Karma etc are all useful as accessories to that Upa
 भक्तेः कर्मानुष्ठान-साध्यात्म-दर्शन-हेतुकत्वम् अष्टादशे वक्ष्यत इत्याह -- **तद् एतद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदानीं मध्यमेन षट्केन परब्रह्मभूतपरमपुरुषस्वरूपं तदुपासनं च भक्तिशब्दवाच्यम् उच्यते – Now in the mid-six chapters (six chapters starting wit chapters (six chapters starting with the seventh), the nature of The Supreme Purusha who is the h the seventh), the nature of The Supreme Purusha who is the Supreme Brahman and परमात्मोपासना or devout meditation on the Supreme known by the term
 
@@ -167,7 +167,7 @@ Now the first aspect is established as -
 **वेदान्त-वाक्य-सिद्धम्** इति -- एतच् चतुष्टयम् अपि वेदान्त-वाक्यैर् एव सिद्धं न तु कल्प्यं नाप्य् उपबृंहण-सापेक्षम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उपासनं तु भक्तिरूपापन्नम् एव परप्राप्त्युपायभूतम् इति वेदान्तवाक्यसिद्धम् – The fact that meditation known as
 
@@ -224,7 +224,7 @@ Now the first aspect is established as -
 एवं च स्मृति-दर्शन-शब्दयोर् ऐकार्थ्ये सिद्धे "द्रष्टव्यः … निदिध्यासितव्यः" इत्य् अनयोर् एक-वाक्यस्थयोर् अपि सामान्य-विशेष-रूपेणैकार्थ्यम् एवेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः' (बृ. उ. 2-4-5) – ’The Supreme Self is to be heard, reflected upon, meditated upon and seen directly’, ' reflected upon, meditated upon and seen directly’, 'आत्मानमेव लोकमुपासीत' (बृ. उ. 1-4-15) ‘Meditate on the Supreme as the one to be attained’, ' on the Supreme as the one to be attained’, 'सत्त्वशुद्धौ ध्रुवाध्रु वा स्मृतिः, स्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षः' (छा. उ. 7-26
 
@@ -278,7 +278,7 @@ etc.
 पुँल्लिङ्गतया वा पठितव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुनश्च
 - 'नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥' (मु. उ. 3-2-3) इति विशेषणात् परेण आत्मना वरणीयताहेतुभूतं स्मर्यमाणविषयस्य अत्यर्थप्रियत्वेन स्वयम् अपि अत्यर्थप्रियरूपं स्मृतिसंतानम् एव उपासनशब्दवाच्यम् इति हि निश्चीयते – And again, as it is expressly told ‘This Self is not attainable by m ‘This Self is not attainable by mere reflection, mere contemplation or by lot of hearing. Who ever ere reflection, mere contemplation or by lot of hearing. Who ever this Paramatman chooses, to such a person only HE is attainable. To him Paramatman reveals HIMSELF’, the continuous remembrance of the Supreme which is the cause of an aspirant being chosen by Paramatman is only called by the term उपासना can be definitely decided.
@@ -307,7 +307,7 @@ So one has to meditate on the divine auspicious form of Paaramatman continuously
 महनीय-विषये स्नेह-पूर्वम् अनुध्यानम् इति भाव्यम्; अन्यथा स्नेह-पूर्व-स्व-प्रियतमानुध्यानस्यापि भक्तित्व-प्रसङ्गात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् एव हि भक्तिः इत्युच्यते, ', 'स्नेहपूर्वमनुध्यानं भक्तिरित्यभिधीयते' (लैङ्ग. उ. खं.) इति वचनात् - Such meditation only is known as भक्ति. It is also said as ‘Repeated remembrance with love only is known as. It is also said as ‘Repeated remembrance with love only is known as bhakti’ in लैङ्गपुराण. अतः 'तमेवं विद्वानमृत इह भवति, नान्यः पन्था अयनाय विद्यते' (पुरुषसूक्त), '), '), 'नाहं वेदैर्न तपसा न दानेन न चेज्यया ।  
 शक्य एवंविधो द्रष्टुं दृष्टवानसि मां यथा ॥‘, ‘
@@ -354,7 +354,7 @@ So one has to meditate on the divine auspicious form of Paaramatman continuously
 अथर्वशिरः-प्रतर्दन-विद्यादिष्व् अपि रुद्रेन्द्राद्य्-अन्तर्यामि-परम-पुरुषोपासनम् एव विधेयम् इति स्थापितं शारीरके।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः – For that reason – means, the word वेदन which is the means to liberation being of the form of भक्ति. 'तमेवं विद्वानमृत इह भवति, नान्यः पन्था अयनाय विद्यते' (पुरुषसूक्त), 'नाहं वेदैर्न तपसा न दानेन न चेज्यया । शक्य एवंविधो द्रष्टुं दृष्टवानसि मां यथा ॥‘, ‘भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन । ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परंतप ॥' (11-53, 54) इत्यनयोः एकार्थत्वं सिद्धं भवति । – By establishing that there is no other ‘upaya’ than परमात्मन् HIMSELF, it is also established according to shrutis that there is no other means than the knowledge of the nature of परमात्मन्. In स्मृति it is told that there is no other means than Bhakti towards HIM. Thus the words वेदन and भक्ति having same meaning is established. The other two aspects – that the upaya is not समुच्चित and that उपास्य is परमात्मन् only are अर्थतः सिद्ध – understood by these pramanas. By barring anything other than वेदन as the means, समुच्चयपक्ष is refuted and it also gets established that कर्म is only needed as अङ्ग or accessory. By treating the वाक्यs of श्वेताश्वतर उपनिषत् (तमेव विदित्वा अतिमृत्युमेति) and पुरुषसूक्त as addressing एकविषय, it gets established that the meanings of पुरुषसूक्त are inline with what is told in all other upanishats. Purushasukta is found in all four Vedas, that is its greatness.
 
@@ -378,7 +378,7 @@ So one has to meditate on the divine auspicious form of Paaramatman continuously
 इति सङ्ग्रह-श्लोको ऽपि व्याख्यातः॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र सप्तमे तावद् उपास्यभूत-परमपुरुष-स्वरूपयाथात्म्यं, प्रकृत्या तत्तिरोधानं, तन्निवृत्तये भगवत्प्रपत्तिः उपासकविधाभेदो, ज्ञानिनः श्रैष्ठ्यं चोच्यते – Now in the seventh chapter, the real nature of the Supreme Purusha who is the object of meditation, that nature of the Supreme being hidden or covered by matter, surrendering unto the Supreme in order to get rid of that concealment by matter, four types of meditators and the supremacy of the ज्ञानिs among them is going to be told.
 

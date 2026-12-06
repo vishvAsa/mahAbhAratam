@@ -67,7 +67,7 @@ title = "04 बुद्धिर्ज्ञानमसम्मोहः"
 बुद्धि-ज्ञान-शब्दयोर् अध्यवसाय-मोक्ष-धी-विषयत्वेन व्याख्यानं शब्द-द्वय-सङ्कोचादि-प्रसङ्गाद् अनादृतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं स्वस्वभावानुसंधानेन भक्त्युत्पत्तिविरोधिपापनिरसनं, विरोधिनिरसनाद् एव अर्थतो भक्त्युत्पत्ति च प्रतिपाद्य स्वैश्वर्य-स्वकल्याणगुणगण-प्रपञ्चानुसंधानेन भक्तिविवृद्धिप्रकारम् आह -
 
@@ -100,7 +100,7 @@ Intellect – capability of the mind to determine, knowledge – firm understand
 इदं च स्मर्यमाणाध्यासोदाहरणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 असंमोहः – पूर्व-गृहीताद् रजतादेः विसजातीये शुक्तिकादिवस्तुनि सजातीयता बुद्धिनिवृत्तिः – Not having the wrong understanding that the conch and other substances that are recognized from the earlier cognized silver as belonging to same class.
 
@@ -131,7 +131,7 @@ Intellect – capability of the mind to determine, knowledge – firm understand
 तथा प्रबल-विवेकाख्य-प्रतिबन्धकेन कोप-सामग्र्या दुर्निवारायाः स्तम्भनाद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 क्षमा – This does not just say absence of anger. It indicates absence of anger when causes of anger are present. A question may arise here – when there is a cause there has to be an effect, how can that be avoided? The answer is that there is no such rule. When there is no obstruction effect will happen. So the instrument of anger is to be controlled through the obstruction of the form of विवेक or discriminatory knowledge and then it would be nullified. सत्यम् – Proper perception is also needed for truth. Even if one perceives wrongly, telling what is perceived as it is not wrong. But when something is perceived perfectly if it causes harm to some being, telling it as it is will not be called truth. It is said सत्यं भूतहितं प्रोक्तम् (व्या.स्मृ). So bhashya is भूतहितरूपम्. This is also about the act of mind. The sloka has भवन्ति भावाः and the word भाव is well known to indicate मनोवृत्ति – function of mind.
 
@@ -158,7 +158,7 @@ There is a story – some robbers are chasing one and he comes to the Ashrama of
 भाव-शब्दस्य मनो-वृत्तौ प्रसिद्धि-प्रकर्ष-बलम् अग्र्य-प्राय-नयं चाभिप्रेत्य सत्य-शब्दस्यात्र लाक्षणिकत्वम् आह -- **तद्-अनुगुणे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Forbearance – being undisturbed in mind even when causes of disturbace are present, Truthfulness – speaking what is seen as is and also being good to beings; having a mind following such disc beings; having a mind following such discipline is meant here according to the context. ipline is meant here according to the context.
 
@@ -184,7 +184,7 @@ Forbearance – being undisturbed in mind even when causes of disturbace are pre
 "**तथा**" इति -- अनर्थ-विषयेभ्य एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दमः - बाह्य करणानाम् बाह्य करणानाम् अनर्थविषयेभ्यो नियमनम् । शमः - अन्तःकरणस्य तथा नियमनम् – दमः is r: is restraint of external senses from their tendencies to move towards sense objects which cause harm. शमः is: is Control Controlling the int ing the internal sense organ which is the mind in the same way. ernal sense organ which is the mind in the same way.
 
@@ -207,7 +207,7 @@ Forbearance – being undisturbed in mind even when causes of disturbace are pre
 तथापि मनो-वृत्ति-रूपत्व-सिद्ध्य्-अर्थम् अनुभव-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सुखम् - आत्मानुकूलानुभवः । दुःखं - प्रतिकूलानुभवः – Happiness is experience which is agreeable to self.
 
@@ -250,7 +250,7 @@ experience.
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भवः is: is भवनम् – happening or coming into being. The state of mind attained due to agreeable experiences.
 
@@ -293,7 +293,7 @@ experiences. अभाव is the depressed state of mind caused by disagreeable 
 अभयाहिंसयोर् अभाव-रूपयोर् अपि भावान्तरत्व-वेषेण मनो-वृत्ति-रूपत्वं भाव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भयम् - आगामिनो दुःखस्य हेतुदर्शनजं दुःखम्, तन्निवृत्तिः - अभयम् । अहिसा - परदुःखाहेतुत्वम् – भय is the grief caused by the perception of causes of future grief. अभय is removal of such grief. अहिसा is not being a source of sorrow to others.
 
@@ -325,7 +325,7 @@ experiences. अभाव is the depressed state of mind caused by disagreeable 
 **अर्थानर्थयोर्** इति -- आत्मार्थ-परार्थयोर् आत्मानर्थ-परानर्थयोश् चेत्यादि भाव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 समता - आत्मनि सुहृत्सु विपक्षेषु च अर्थानर्थयोः सममतित्वम् । तुष्टिः - सर्वेषु आत्मसु दृष्टेषु तोषस्वभावत्वम् – समता is having equanimity of mind in respect of good and bad things that may happen to self or friends or enemies. तुष्टि is being pleased by nature with respect to all beings seen.
 
@@ -349,7 +349,7 @@ experiences. अभाव is the depressed state of mind caused by disagreeable 
 इदं च मैत्र्यादिषु चतुर्षु मुदिताख्य-चित्त-परिकर्म।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अयशः - The bhashya नैर्गुण्यप्रथा – means सदोषत्वप्रथा – infamy coming from defects or bad nature etc.
 
@@ -395,7 +395,7 @@ So anywhere this kind of kartrutva etc are discussed, it has to be understood un
 शास्त्र-सिद्धस्यैव भोग-सङ्कोचस्य व्याध्यादि-वशाद् अक्लेशात्मकत्वे तपस्त्वं नास्तीति व्यञ्जनाय **काय-क्लेश** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तपः - शास्त्रीयो यो भोगसंकोचरूपः कायक्लेशः – तपस् is subjecting the body to hardship of the form of denied pleasures while following scriptural mandates.
 
@@ -417,7 +417,7 @@ So anywhere this kind of kartrutva etc are discussed, it has to be understood un
 **परस्मै प्रतिपादनं** पर-स्वत्वापादनम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दानं - स्वकीयभोग्यानां परस्मै प्रतिपादनम् – Offering to others, things which provides enjoyment to self.
 
@@ -458,7 +458,7 @@ The workings of the mind which are in accordance with fame and infamy must be un
 सिंहावलोकितकेनाह -- **तपो-दाने च तथे**ति -- मनो-वृत्ति-विशेषाव् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यशः - गुणवत्ताप्रथा, अयशः - नैर्गुण्यप्रथा, एतच्चोभयं तदनुगुण मनोवृत्ति द्वयं मन्तव्यं तत् प्रकरणात् – यशस् is attaining fame as good natured. Infamy of the form of not being good-natured. Both these should be known as states of mind of the respective form because this section deals with the functions of the mind.
 
@@ -487,7 +487,7 @@ All these mental faculties - these functioning of the mind - resulting either in
 पृथग्-विधानां परस्पर-विरुद्धानाम् अप्य् अहम् एको हेतुर् इत्य् एव-काराभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवमाद्याः सर्वेषां भूतानां भावाः प्रवृत्तिनिवृत्तिहेतवो मनोवृत्तयो मत्त एव - मत्संकल्पायत्ताः भवन्ति – All these and such states of mind of beings responsible for acting and withdrawal ings responsible for acting and withdrawal – are generated being controlled by MY WILLING.
 

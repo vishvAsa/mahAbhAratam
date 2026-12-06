@@ -45,7 +45,7 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 ॥12.16॥ आत्म-मात्रापेक्षत्वेन शास्त्रीय-मात्र-जागरूकत्वं तद्-व्यतिरिक्तेष्व् अत्यन्त-निरीहत्वं चाह -- **अनपेक्षः** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनपेक्षः One who has not interest in anything other than the Atman शुचिः who is pure, दक्षः capable of performing shastriya karmas उदासीनः disinterested in other aspects गतव्य थः free from agony with difficulties faced while performing shastriya karmas सर्वारम्भपरित्यागी does not engage in acts other than those told in shastra यः मद्भक्तः सः मे प्रियः such a devotee of mine is dear to ME. अनपे अनपेक्षः - आत्मव्य तिरिक्ते आत्मव्य तिरिक्ते कृत्स्ने वस्तुनि अनपेक्षः, शुचिः - शास्त्रविहितद्रव्यवर्धितकायः, दक्षः - शास्त्रीयक्रियोपादानसमर्थः अन्यत्र उदासीनः, गतव्य थः गतव्य थः - शास्त्रीयक्रियानिर्वृत्तौ अवर्जनीय शीतोष्ण-परुषस्पर्शादिदुःखेषु व्य थारहितःव्य थारहितः, सर्वारम्भपरित्यागी - शास्त्रीयव्य तिरिक्त शास्त्रीयव्य तिरिक्त-सर्वकर्मारम्भपरित्यागी, य एवंभूतो मद्भक्तः स मे प्रियः ।
 
@@ -67,7 +67,7 @@ He who is free from 'desires', i.e., who has no longing for anything except the 
 अन्येषु सङ्कोचकाभावात् **कृत्स्न** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनपेक्षः - आत्मव्य तिरिक्ते आत्मव्य तिरिक्ते कृत्स्ने वस्तुनि अनपेक्षः, - Not having any desire or interest in any object other than the Atman,
 
@@ -88,7 +88,7 @@ who is 'pure', namely, whose body is nourished on the food prescribed by the Sas
 फली-भूतस्य शुचित्वस्य स्वरूपेण विधातुम् अशक्यत्वात् तद्-हेतौ तात्पर्यम् इत्याह -- **शास्त्र-विहिते**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शुचिः - शास्त्रविहितद्रव्यवर्धितकायः, - maintaining his body only with things prescribed in the shastras,
 
@@ -128,7 +128,7 @@ who is 'indifferent', i.e., not interested in matters other than those enjoined 
 अपक्षपातित्वम् इहौदासीन्यं वदन्तः "समः शत्रौ च" \[12।18\] इत्यादि-वक्ष्यमाण-पौनरुक्त्यान् निरस्ताः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दक्षः - शास्त्रीयक्रियोपादानसमर्थः अन्यत्र उदासीनः, - capable of executing karmas ordained by the shastras and indifferent to others not enjoined by the shastras,
 
@@ -149,7 +149,7 @@ who is free from 'agony', i.e., of pain caused by heat, cold, contact with coars
 निषिध्यमान-व्यथा-प्रसङ्गं दर्शयति -- **शास्त्रीय-क्रिया-निर्वृत्ताव्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गतव्य थः - शास्त्रीयक्रियानिर्वृत्तौ अवर्जनीय शीतोष्ण-परुषस्पर्शादिदुःखेषु व्य थारहितःव्य थारहितः, - does not feel pained by the agony caused due to heat, cold, contact with harsh objects etc which are unavoidable while performing karmas ordained by the shastras.
 
@@ -175,7 +175,7 @@ who renounces all 'undertakings,' i.e., who renounces all undertakings except th
 तस्योपादानं वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वारम्भपरित्यागी - शास्त्रीयव्य तिरिक्त शास्त्रीयव्य तिरिक्त-सर्वकर्मारम्भपरित्यागी, - has renounced all karmas and does not even start anything other than those prescribed in the shastras
 
@@ -204,7 +204,7 @@ the devotee who is like this is dear to Me.
 एतद् अखिलम् अपि मद्-भक्ति-विशिष्टतयैव प्रियत्व-कारणम् इति मद्-भक्त-शब्देन विवक्षितम् इत्याह -- **य एवम्-भूतो मद्-भक्त** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 य एवंभूतो मद्भक्तः स मे प्रियः – a devotee who is such is dear to ME.
 

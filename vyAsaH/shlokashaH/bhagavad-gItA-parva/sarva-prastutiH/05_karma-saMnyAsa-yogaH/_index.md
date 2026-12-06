@@ -177,7 +177,7 @@ Thou teachest renunciation of those actions which are enjoined in the sástras, 
 **तन्-मूलं ज्ञानम्** इति विपाक-दशापन्न-ज्ञानं विवक्षितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पञ्चमोऽध्यायः
 

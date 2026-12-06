@@ -44,7 +44,7 @@ title = "17 उत्तमः पुरुषस्त्वन्यः"
 अप्राप्तत्वाद् अन्यत्वस्य विधेयत्वं वदन् तस्य प्रतियोगि-सापेक्षत्वात् प्रकृत-क्षराक्षर-पुरुषयोर् एव प्रतियोगित्वम् आह -- **उत्तमः पुरुषस् तु ताभ्याम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 www.sadgopan.org
 
@@ -74,7 +74,7 @@ All Srutis call Him the Supreme Self. But by that very designation as the Suprem
 "तस्याः शिखाया मध्ये परमात्मा व्यवस्थितः" \[महाना॰ 9।13, वासु॰ 6, महो॰ 1।9, चतुर्वेदो॰ 6\], "आत्मा नारायणः परः" \[महाना॰ 9।4\] इत्यादिष्व् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Here
 
@@ -108,7 +108,7 @@ How; 'Entering the threefold world,' supports it. 'Loka' (world) is that which i
 **स** इति -- परमात्मेति निर्दिष्ट इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कथम्? – How is it known?
 
@@ -154,7 +154,7 @@ Further He is different, as He is imperishable and as He is the Lord. Being impe
 योग्यता नाम सहकारि-सन्निधौ कुर्वत्-स्वभावत्वं, सहकार्य्-अभाव-प्रयुक्त-कार्याभाववत्त्वं वा। सा च मुक्तस्याप्य् अस्तीति स्वभाव-विरोधस् तत्राप्य् अविशिष्ट इत्याह -- **अचित्-सम्बन्ध-योग्यतया पूर्व-सम्बन्धिन** इति। अनवच्छिन्नात्म-व्ययत्वं मुक्तस्यापि नास्तीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सः तस्मात् व्याप्यात् भर्तव्यात् च अर्थान्तरभूतः – For that atat at reason only, HE is a a different entity from that which is pervaded and supported by HIM.
 
@@ -190,7 +190,7 @@ Similarly, He is the Lord of these 'three worlds,' a category distinct from thos
 अपि चात्र **य** इति व्याप्त्याद्य्-अनुवादे "मयि सर्वम् इदं प्रोतम्" \[7।7\] इत्यादि-पुरोवाद-परामर्शात् तत्-प्रकरणे "भूमिर् आपः" \[7।4\] इत्यादिनोक्तं शेषित्वम् अप्य् आकृष्यत इति "पतिं विश्वस्यात्मेश्वरम्" \[महाना॰ 1।6\] इति पति-शब्द-स्थाने चेश्वर-शब्दः प्रयुक्त इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा एतस्य लोकत्रयस्य ईश्वरः ईशितव्यात् तस्मात् अर्थान्तरभूतः – In the same way, HE is the Lord of the loka trayas. Being the controller, HE is dif Being the controller, HE is different from that which is controlled. ferent from that which is controlled.
 
